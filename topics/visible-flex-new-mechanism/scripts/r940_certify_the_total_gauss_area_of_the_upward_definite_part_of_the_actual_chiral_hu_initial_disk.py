@@ -171,7 +171,11 @@ def bound(surface,h,n):
         C=surface.modes(rr,z,zr,zrr)
         X,R,T,RR,RT,TT=[evaluate(C,ang,p,q) for p,q in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))]
         N=cross(R,T);d2=mag2(N)[0]
-        if np.min(d2)<=0:raise ArithmeticError('subdivide an immersion cell')
+        if np.min(d2)<=0:
+            bad=int(np.argmin(d2))
+            def tip(Q):return [[float(v[0][bad]),float(v[1][bad])] for v in Q]
+            print('UNRESOLVED ACTUAL JACOBIAN AT RADIAL CELL',cnt//n,'r',str(rr),'height',str(z),'derivatives',str(zr),str(zrr),'angle',bad,'XY',tip(X),'first',tip(R),tip(T),'cross',tip(N),flush=True)
+            raise ArithmeticError('subdivide an immersion cell')
         l,m,p=dot(N,RR),dot(N,RT),dot(N,TT)
         num=minus(mult(l,p),sq(m))[1];den=dn(d2*dn(np.sqrt(d2)))
         density=np.where((l[1]>0)&(p[1]>0),up(np.maximum(0.,num)/den),0.)
@@ -186,7 +190,7 @@ def main(iv,folder,output):
     nc=len(json.loads(path.read_text())['records'])
     coef=np.load(path.parent/('complete-chiral-hu-cap-and-metric-%02d.npz'%nc))['coefficient']
     S=Surface(lib,coef);output=Path(output);output.mkdir(parents=True,exist_ok=True);rows=[]
-    for h,n in ((.0015,256),(.00055,640),(.00022,1200)):
+    for h,n in ((.00021,901),(.000075,1501)):
         try:row=bound(S,h,n)
         except ArithmeticError as exc:
             rows.append(dict(radial=h,angles=n,failure=str(exc)));print('REFINING A DIRECTED NONREGULAR CELL',h,n,exc,flush=True);continue
