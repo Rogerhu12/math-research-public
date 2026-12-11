@@ -87,3 +87,5 @@
 - [R1845](results/R1845-an-initial-mirror-meridian-of-the-raised-saddle-body-is-too-short-for-any-isometric-terminal-image.md) rules out every exact common-metric completion of the R1879 raised input having the initial positive-x mirror geodesic, positive radial ordering and the J images of its interior balls. The initial length is below 7.933r+1.252 while the same geodesic in any terminal placement exceeds 7.85+1.41r for r=D0/10, without terminal symmetry.
 
 - [R1895](results/R1895-two-actual-geodesic-fronts-and-a-terminal-length-gate-on-the-aligned-raised-saddle.md) gives two physical geodesic developments and their common oblique disk incidence. Four full closed blends failed, with all final lengths below a proved terminal curvature-and-heading lower bound.
+
+- [R1832](results/R1832-the-exact-volume-coefficient-and-macroscopic-labels-of-two-fitted-spheres.md) The nine-parameter volume difference is a single cofactor coefficient. Both fitted Gaussian endpoints have strict signed-volume change and four-label displacement above one fifth of their actual initial diameter.
