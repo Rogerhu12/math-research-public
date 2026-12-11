@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1915（Isolated actual terminal vertices for many complete ramified logarithm sums）**。在 w 远大于辅助素数的范围，取判别式 −w 上范数 t≡3 mod 4 的素理想源。借 j=1728 处的整四元格，证明当 qrt<√w 时每个 q 邻点在全部源与全部所选辅助素数中只有这一条边。几乎所有给定进度 w 同时有大量这样的 t 和 q。故保留实际终点时，各 q 的完整正号对数和在模掉所有原点误差后仍线性无关，尚需与指定 Y 配对。[完整证明](results/R1915-isolated-actual-terminal-vertices-for-many-complete-ramified-logarithm-sums.md)。
+
 - **R1914（All prescribed second logarithms and disjoint complete residue systems inside the actual columns）**。在每个预定的第二对数纤维里，有互不相交的等长原列组使第一矩跑遍整个环，组间之差给全部增广方向。两对数的完整收缩还可精确删去比例趋一的整组，只剩有显式界的余列。[完整证明](results/R1914-all-prescribed-second-logarithms-and-disjoint-complete-residue-systems-inside-the-actual-columns.md)。
 
 - **R1913（The entire two-prime Brandt table in a product of binary series at all indices）**。把两条新素数的全部幂次及其他素数的非本原指标都计入，取倍数项的二元范数级数乘积逐项给原对角表乘同一个固定新形式。两条路径有任一偶长度即全消失。[完整证明](results/R1913-the-entire-two-prime-brandt-table-in-a-product-of-binary-series-at-all-indices.md)。
