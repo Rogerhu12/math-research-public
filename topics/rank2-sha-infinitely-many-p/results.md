@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1965（A composite Jacobi angle on one full CM division group and its exact values on Lang maps）**。构造满 CM 除子群上的 p 阶 Jacobi 角，计算所有圆分乘积、Fermat 商、弦与等差和的角值。在惯性研究射线上，保留全部 648 旧标记的 Lang 范数精确乘以一个增广一阶因子；普通研究素数的两个实际 Frobenius 在同一商上的角值之和为 1。[完整证明](results/R1965-a-composite-jacobi-angle-on-one-full-cm-division-group-and-its-exact-values-on-lang-maps.md)。
+
 - **R1964（An integral equivariant cofactor at inert study primes with every tame auxiliary allowed）**。在惯性研究素数，用两变量严格 Selmer 的 μ=0、全部辅助处的局部 Frobenius 和 JLK 的奇异高度一整单位下降，得到原完整椭圆单位的等变余子式。异常辅助、多轴及辅助幂均保原增广 I^r 和首可能项的有限主部整除。[完整证明](results/R1964-an-integral-equivariant-cofactor-at-inert-study-primes-with-every-tame-auxiliary-allowed.md)。
 
 - **R1963（Keeping both tame Euler factors omitted at anomalous auxiliaries for ordinary study primes）**。对每个充分大的普通研究素数，完整旧标记在任意分裂辅助射线商上的两省略 Euler 行列式均落入 I^r，首可能项另被 p^t 整除。异常辅助素数、辅助幂和混合轴同样保留原完整精度。[完整证明](results/R1963-keeping-both-tame-euler-factors-omitted-at-anomalous-auxiliaries-for-ordinary-study-primes.md)。

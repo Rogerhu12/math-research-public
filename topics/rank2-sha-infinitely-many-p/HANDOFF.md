@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：11b605e3326d9671157f6c3c80344670e886aeca
+最近读过的提交：730f8926381175815db105e4e677f978ca552c5b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -16,10 +16,6 @@
 - [同阶素数簇的有界阶检验](notes/2026-12-11-bounded-orders-on-simultaneous-prime-tuples-and-exact-differences-in-ring-class-fields.md)仍给另一入口，完整 Heegner 导数点在 $q_i=d_i n-1$ 的约化若有无界阶即可。四元整格的原方向全和、[分歧野层的六维商](notes/2026-12-10-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)、[固定 Hankel 阵的原换列](notes/2026-12-10-the-marked-column-from-one-fixed-two-variable-array-at-the-actual-prime-index.md)均保留在 open 及来源笔记。各自还需原指定全和或指定行列式的首个非零值。
 
 ## 新增数学结论
-
-### R1959：One fixed integral 1-motive through every layer of the marked Prym tower
-
-在每个 p^a 次标记循环覆盖上，以基域上真实商同源将原 usual Sha[p^a] 识别为相应 Prym Selmer 的精确核。全部核的过渡同构于一个固定整 1-motive 的除点系统；由 Jossen 的整局部–整体定理，任何非零相容通常类在良辅助位模真正四标记点格的局部阶必无界。[完整证明](results/R1959-one-fixed-integral-one-motive-through-every-layer-of-the-marked-prym-tower.md)。
 
 ### R1960：Exact old-conductor norms for upper triangular Frobenius and twenty-four old character traces
 
@@ -40,3 +36,7 @@
 ### R1964：An integral equivariant cofactor at inert study primes with every tame auxiliary allowed
 
 在惯性研究素数，用两变量严格 Selmer 的 μ=0、全部辅助处的局部 Frobenius 和 JLK 的奇异高度一整单位下降，得到原完整椭圆单位的等变余子式。异常辅助、多轴及辅助幂均保原增广 I^r 和首可能项的有限主部整除。[完整证明](results/R1964-an-integral-equivariant-cofactor-at-inert-study-primes-with-every-tame-auxiliary-allowed.md)。
+
+### R1965：A composite Jacobi angle on one full CM division group and its exact values on Lang maps
+
+构造满 CM 除子群上的 p 阶 Jacobi 角，计算所有圆分乘积、Fermat 商、弦与等差和的角值。在惯性研究射线上，保留全部 648 旧标记的 Lang 范数精确乘以一个增广一阶因子；普通研究素数的两个实际 Frobenius 在同一商上的角值之和为 1。[完整证明](results/R1965-a-composite-jacobi-angle-on-one-full-cm-division-group-and-its-exact-values-on-lang-maps.md)。
