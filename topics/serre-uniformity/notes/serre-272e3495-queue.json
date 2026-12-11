@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-two-simultaneous-characters-without-any-restriction-on-the-actual-cartan-field",
+  "summary": "对 p≡7 mod 12 或 p≡9 mod 16 且表列 Bernoulli 数模 p 非零的原点，同时取两个有极点修正的特征。允许实际二次域任意变化和所有迹零标记。若 N=⌊p^{1/11}⌋ 且 1≤t≤N/100，全部 t 个未达二层的极点元组必须满足相对密度 ≤p^{−N/32} 的同一条件，q≡±1 任意混合。",
+  "gap": "消除指定 Bernoulli 数限制，并排除确实通过这些条件的一条原曲线。",
+  "more": "研究低指标发生极点消去时能否用不同的投影或实际比值代替，兼顾 t=0。",
+  "msg": "sieve both pole signs by two simultaneous characters with unrestricted Cartan fields"
+ }
+]
