@@ -359,3 +359,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.548.** [The entire usual primary group vanishes in all sufficiently high primitive layers](results/R57-548.md). 对每个充分大且在 K 中分裂的 q，在纯 11 塔的所有足够高原始层，普通 Heegner 迹在每个 qᵃ 精度都生成全部通常下降。相邻层整个通常 Ш[q∞] 限制同构，基域主部仍保留。
 
 - **R57.549.** [Auxiliary supersingular witnesses without any splitting requirement on the study prime](results/R57-549.md). 先在另一个使 q 分裂的 CM 域选取两个典范提升标记，再用 Kummer 和同时超奇异约化搬回原塔。对所有充分大的 q，两条曲线的高原始 11 层通常 Ш[q∞] 都为零，逐层原主部限制最终同构。
+
+- **R57.550.** [Many large coefficient primes with many simultaneous auxiliary places](results/R57-550.md). 保持 ℓ≡−1 mod 476，可同时要求 q∥ℓ+1、q>X^0.67，每个 q 有至少常数倍 X/(q log X) 枚 ℓ，允许预删稀疏集。固定有限表中每个有理非扭点都生成约化的 q 部。
