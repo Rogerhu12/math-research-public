@@ -163,7 +163,7 @@ jobs:
         run: |
           set -eu
           python - <<'PY'
-          import hashlib,json,os,subprocess,zipfile
+          import hashlib,json,os,subprocess,time,zipfile
           from pathlib import Path
           allowed={'topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-angles.json':'angles','topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-height.json':'height','topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-horizontal-fibers.json':'fibers','topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-directed-star.json':'star','topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-angular-radial-ball.json':'radial','topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-finite-squared-radius.json':'square','topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-reversible-horizontal-circles.json':'circles','topics/visible-flex-new-mechanism/computations/2026-12-11-fifth-sphere-actual-axes-and-induced-initial-ball.json':'free_axes'}
           pinned=os.environ.get('RECOVERED_PARENT_RUN','')
@@ -280,8 +280,16 @@ jobs:
           for u,dest_hash,dest in items:
               if not u.isdecimal() or len(dest_hash)!=64 or any(x not in '0123456789abcdef' for x in dest_hash):
                   raise ValueError('invalid archived physical data')
-              with open('input.zip','wb') as out:
-                  subprocess.run(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+u+'/zip'],stdout=out,check=True)
+              endpoint='repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+u+'/zip'
+              for wait in (0,75,150,300,600,900,1200,1800):
+                  if wait:time.sleep(wait)
+                  with open('input.zip','wb') as out:
+                      restored=subprocess.run(['gh','api',endpoint],stdout=out,stderr=subprocess.PIPE)
+                  if restored.returncode==0:break
+                  message=restored.stderr.decode(errors='replace')
+                  if not any(w in message.lower() for w in ('rate limit','rate-limit','quota','too many requests','http 429')):
+                      raise RuntimeError(message)
+              if restored.returncode!=0:raise RuntimeError(message)
               with open('input.zip','rb') as handle:actual=hashlib.file_digest(handle,'sha256').hexdigest()
               if actual!=dest_hash:raise ValueError(('wrong archive',u))
               with zipfile.ZipFile('input.zip') as z:
