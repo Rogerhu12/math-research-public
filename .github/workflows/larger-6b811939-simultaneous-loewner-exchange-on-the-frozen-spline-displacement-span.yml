@@ -1,0 +1,236 @@
+name: Solve simultaneous finite span inequalities on a fixed closed metric
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-simultaneous-loewner-exchange-on-the-frozen-spline-displacement-span.yml]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  sphere:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 210
+    strategy:
+      fail-fast: false
+      matrix:
+        level: [0, 1]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LEVEL: ${{ matrix.level }}
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "2"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=d453520866032d09e2fc5b8ef34eb6db1ee01ffb
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 1e181a8a138367316f92707e3a5cd37fff8ce84c
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48822680241
+          name: coupled-complete-cap-quint-0
+          path: ${{ runner.temp }}/r2087/state
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48837739053
+          name: r2087-full-time-angular-${{ matrix.level }}-48837739053
+          path: ${{ runner.temp }}/r2087/old
+      - name: Restore the two material atlases and the true polar jets
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="$RUNNER_TEMP/r2087"
+          cd "$RUNNER_TEMP/physical-reference"
+          src=9489d851212e9073c3d6ef7fdc22506bc136aad5
+          git fetch --quiet --depth=1 --filter=blob:none origin "$src"
+          git show "$src":.github/workflows/larger-6b811939-spatial-four-fans-1661.yml > "$base/supplier.yml"
+          test "$(git hash-object "$base/supplier.yml")" = 853efbd1e0551faf21f959b539e204d34a2bc25d
+          cd "$base"
+          cp "$(find state -name coupled-state.npz -print -quit)" coupled-state.npz
+          cp "$(find old -name alltime-controls.npz -print -quit)" alltime-controls.npz
+          cp "$(find old -name report.json -print -quit)" returned-report.json
+          cp "$(find old -name alltimes.py -print -quit)" alltimes.py
+          python - <<'PY'
+          from pathlib import Path
+          src=Path("supplier.yml").read_text().splitlines()
+          for name,tag in [("angular_panels.py","ANGULAR_SOURCE"),("seam_sweep.py","SEAM_SWEEP"),("physical_jets.py","TRUE_JETS")]:
+              start=src.index("          cat > "+name+" <<'"+tag+"'")+1
+              stop=src.index("          "+tag,start)
+              Path(name).write_text("\n".join(line[10:] for line in src[start:stop])+"\n")
+          PY
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3
+      - name: Solve global time coefficients and audit the selected whole motion
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/r2087"
+          cat > span.py <<'GLOBAL_SPAN'
+          """Minimize the spectral Gram error over time in the returned displacement span."""
+          from hashlib import sha256
+          from pathlib import Path
+          import gc
+          import json
+          import os
+          import numpy as np
+          import scipy.sparse as sp
+          from scipy.optimize import linprog
+          import angular_panels as ap
+          import seam_sweep
+          import physical_jets as phys
+          
+          src=Path("alltimes.py").read_bytes().removesuffix(b"\n")
+          assert __import__("hashlib").sha1(b"blob "+str(len(src)).encode()+b"\0"+src).hexdigest()=="032d05d216c558374ed5b2a885db597627eec858"
+          helpers={}
+          exec(src.decode().split('reference = Path("sweep.npz")')[0],helpers)
+          time_cell,where=helpers["time_cell"],helpers["where"]
+          level=int(os.environ["LEVEL"])
+          receipt=json.loads(Path("returned-report.json").read_text())
+          assert receipt["status"]=="complete" and receipt["controls_sha256"]==sha256(Path("alltime-controls.npz").read_bytes()).hexdigest()
+          with np.load("alltime-controls.npz",allow_pickle=False) as data:
+              shape=tuple(data["shape"]);previous=data["times"];basis=data["controls"][1:].copy()
+          knots=np.unique(np.r_[np.linspace(0,1,17+16*level),previous,.25,.75])
+          records={"shape":list(map(int,shape)),"knots":list(knots),"iterations":[],"dense":[],"cells":[]}
+          def write():
+              Path("loewner.json").write_text(json.dumps(records,allow_nan=False))
+          def segment(t):
+              j=min(len(knots)-2,int(np.searchsorted(knots,t,side="right")-1))
+              return j,(t-knots[j])/(knots[j+1]-knots[j])
+          def weights(c,t):
+              j,a=segment(t);return (1-a)*c[j]+a*c[j+1]
+          def metric(F):
+              return F@F.transpose(0,2,1)-np.eye(2)
+          def spectrum(E):
+              return abs(.5*(E[:,0,0]+E[:,1,1]))+np.hypot(.5*(E[:,0,0]-E[:,1,1]),E[:,0,1])
+          
+          atlas=ap.Atlas(shape,2,.413)
+          ts=np.unique(np.r_[knots,np.linspace(0.,1.,97+96*level),
+                             .5*(knots[:-1]+knots[1:])])
+          initial=[atlas.original(t) for t in ts]
+          dictionary=np.stack([atlas.transform(z) for z in basis])
+          nb,nk=len(basis),len(knots)
+          nc=nk*nb
+          size=2*nc+1
+          def sparse_rows(rows):
+              idx=[];col=[];val=[]
+              for i, entries in enumerate(rows):
+                  for j,v in entries:
+                      idx.append(i);col.append(j);val.append(v)
+              return sp.coo_matrix((val,(idx,col)),shape=(len(rows),size)).tocsr()
+          rows=[];rhs=[]
+          for k in range(nk):
+              ids=np.arange(k*nb,(k+1)*nb)
+              for i in ids:
+                  rows.extend([[(i,1),(nc+i,-1)],[(i,-1),(nc+i,-1)]])
+                  rhs.extend([0.,0.])
+              rows.append([(nc+i,1) for i in ids]);rhs.append(2.)
+          static=sparse_rows(rows)
+          lhs=[static];right=[np.array(rhs)]
+          bounds=([(0.,0.)]*nb+[(-1.25,1.25)]*(nc-nb)+[(0.,1.25)]*nc+[(0.,None)])
+          objective=np.r_[np.zeros(nc),np.full(nc,2e-4/nk),1.]
+          hist=[]
+          def scan(c,add=False):
+              linmax=0.;truemax=0.;newrows=[];rhs=[]
+              for t,F in zip(ts,initial):
+                  j,a=segment(t)
+                  delta=(weights(c,t)@dictionary.reshape(nb,-1)).reshape(F.shape)
+                  E0=metric(F); cross=delta@F.transpose(0,2,1)
+                  E=E0+cross+cross.transpose(0,2,1)
+                  actual=E+delta@delta.transpose(0,2,1)
+                  linear=spectrum(E);nonlinear=spectrum(actual)
+                  linmax=max(linmax,float(linear.max()*1e6))
+                  truemax=max(truemax,float(nonlinear.max()*1e6))
+                  if not add:continue
+                  # Global and separated meridian blocks supply both eigen directions.
+                  ids=set(np.argpartition(linear,-4)[-4:].tolist())
+                  for part in np.array_split(np.arange(len(linear)),6):
+                      ids.add(int(part[np.argmax(linear[part])]))
+                      ids.add(int(part[np.argmax(nonlinear[part])]))
+                  ids=np.array(sorted(ids))
+                  _,evec=np.linalg.eigh(E[ids])
+                  for side,sign in ((0,-1.),(1,1.)):
+                      v=evec[:,:,side]
+                      base=np.einsum("ia,iaj->ij",v,F[ids])
+                      deriv=2e6*sign*np.einsum("ij,ia,kiaj->ik",base,v,dictionary[:,ids])
+                      offset=1.e6*sign*np.einsum("ia,iab,ib->i",v,E0[ids],v)
+                      for d,b in zip(deriv,offset):
+                          entries=[(j*nb+k,(1-a)*x) for k,x in enumerate(d) if (1-a)*x]
+                          entries += [((j+1)*nb+k,a*x) for k,x in enumerate(d) if a*x]
+                          newrows.append(entries+[(size-1,-1.)]);rhs.append(-b)
+              if add:
+                  lhs.append(sparse_rows(newrows));right.append(np.array(rhs))
+              return linmax,truemax
+          c=np.zeros((nk,nb))
+          pool=[c.copy()]
+          for it in range(8):
+              before=scan(c,True)
+              sol=linprog(objective,A_ub=sp.vstack(lhs),b_ub=np.concatenate(right),
+                          bounds=bounds,method="highs")
+              if not sol.success:raise RuntimeError(sol.message)
+              c=sol.x[:nc].reshape(nk,nb)
+              pool.append(c.copy())
+              records["iterations"].append([it,*before,float(sol.x[-1]),int(sol.nit)])
+              np.savez_compressed("phase-span.npz",knots=knots,coefficients=c,basis=basis,shape=shape)
+              print("EXCHANGE",records["iterations"][-1],flush=True);write()
+          # Each candidate is a single continuous motion. Select globally, never per frame.
+          choices=[]
+          for j,candidate in enumerate(pool):
+              for factor in ([1.] if j==0 else [.25,.5,.75,1.]):
+                  choices.append((scan(factor*candidate)[1],j,factor))
+          peak,j,factor=min(choices)
+          c=factor*pool[j]
+          records["choice"]=[peak,j,factor];records["zero"]=choices[0][0]
+          print("SELECT",records["choice"],"ZERO",records["zero"],flush=True)
+          np.savez_compressed("phase-span.npz",knots=knots,coefficients=c,basis=basis,shape=shape)
+          def path(t):return weights(c,t)@basis
+          del atlas,initial,dictionary,lhs,pool
+          gc.collect()
+          audit=ap.Atlas(shape,4,.217)
+          for t in np.unique(np.r_[knots,np.linspace(0.,1.,65)]):
+              z=path(t);geom=phys.facts(audit.coords,phys.fjet(shape,audit.coords,t,z))
+              stats=audit.report(t,z)
+              records["dense"].append(dict(t=float(t),stats=stats,geometry=geom))
+              print("VALID",t,stats,geom,flush=True)
+          write()
+          del audit
+          gc.collect()
+          audit=ap.Atlas(shape,2,.271)
+          for lo,hi in zip(knots[:-1],knots[1:]):
+              row=time_cell(audit,path,lo,hi)
+              records["cells"].append(row);write()
+              print("CELL",row,flush=True)
+          records["controls_sha256"]=sha256(Path("phase-span.npz").read_bytes()).hexdigest()
+          write()
+          print("WHOLE_SPAN",max(r["upper"][0] for r in records["cells"]),
+                max(r["stats"]["last"]["peak"] for r in records["dense"]),
+                records["controls_sha256"],flush=True)
+          GLOBAL_SPAN
+          python -u span.py
+          sha256sum loewner.json phase-span.npz span.py
+      - name: Save the actual global coefficients and error reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r2091-simultaneous-span-${{ matrix.level }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/r2087/phase-span.npz
+            ${{ runner.temp }}/r2087/loewner.json
+            ${{ runner.temp }}/r2087/span.py
+          retention-days: 90
+          if-no-files-found: warn
