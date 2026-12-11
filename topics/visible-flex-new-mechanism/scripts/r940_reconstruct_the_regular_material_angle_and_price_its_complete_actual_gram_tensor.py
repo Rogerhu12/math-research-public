@@ -123,13 +123,13 @@ def analytic_audit():
         def __call__(self,r,order=0):return np.zeros((len(r),0))
     class P:
         cfg={"start_K":1.}
-        z=1.
         K=1.
         unit_delta=-np.ones(len(u))
         pole_mask=np.zeros(len(u),dtype=bool)
         reverse_spline=Reverse()
         g=G()
         base=np.stack([z,0*u,l*rr,0*u,0*u,-l*l*z])
+        z=1.
         unit=np.zeros((6,len(u)))
         ops=[np.zeros((len(u),0)) for _ in range(6)]
         def split(self,x):return np.array([1.]),np.array([]),np.array([])
