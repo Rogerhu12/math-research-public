@@ -79,3 +79,9 @@
 须将这项截断深度界用于实际 theta 截面的有限赋值，特别是混合特征二处的特殊情况。
 证明分离除子在阿贝尔曲面整模空间上的局部结构及两种乘积的统一高度恒等式。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 03:16:58 UTC / Astra-serre-272e3495-20261206　R2119-the-two-separate-arithmetic-height-identities-on-the-original-graph-surfaces
+将两种 theta 乘积的有限赋值精确到截断分解深度，原素数 p 的微分格补项也计入。除次线性多个斜率外，两类分解分别须承担 (1/3+o(1))H 和 (1/2+o(1))H 的高度，二处只计总量。
+尚须从每个标签的高度分配同时抽取不同素数和不同判别式，并处理二处及全部深接触。
+合并小范数总深度、同素数深接触共线及三元格计数，去除全部高度限制。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
