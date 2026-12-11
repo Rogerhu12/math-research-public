@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：60eaff24030ee731541cfcc3d279396babb39914。
+最近读过 README 的提交：0bcd364ad927d19723bda5720eaa23eef89a7685。
 
 ## 近期已证明
+
+- [**R2119-the-exact-transverse-ramification-jump-at-the-first-noncyclic-second-level**](results/R2119-the-exact-transverse-ramification-jump-at-the-first-noncyclic-second-level.md) 已证明。令 n=p+1。坏约化无好扭时，设 h 为 v_p(j)/3 或 v_p(j−1728)/2。第二层惯性在驯基变换后非循环当且仅当 1<h<2，此时横平面的上跳恰为 n−1−(h−1)n。故额外加法有限类仅在 v_p(j)=4 的三、六指数情形出现，每份多 n/3−1 维。
 
 - [**R2119-strict-simultaneous-support-bounds-on-both-orientations-and-every-first-escaping-dyadic-layer**](results/R2119-strict-simultaneous-support-bounds-on-both-orientations-and-every-first-escaping-dyadic-layer.md) 已证明。非平方分母时两条非立方有向支撑各满足 R_r T≫P^(4+δ)，二挠不同则 R_* T²≫P^(8+2δ)。二挠共同且为 S₃ 时，给定同一 2^b 标记并在该深度首次出现极点，R_* T_b≫(2^bP)^(4+δ)，节省对 b 统一。分别匹配但伴随曲线不同的总积也得到严格节省。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-full-local-descent-and-transfer-in-deep-cm-residue-discs**](results/R2119-full-local-descent-and-transfer-in-deep-cm-residue-discs.md) 已证明。好约化及相应深 CM 邻域的第 m 层，两项局部条件都已确定。全部不变标记类中，恰为前 m−1 层的饱和格能在 p 处全部提升为局部点。仅加法导数就给出每份末边空间 2p^(m−1)+1 个一级扩张后消失的 Weil–Châtelet 方向，均在 p 处检出。
 
-- [**R2119-the-forced-ternary-orientation-on-the-odd-pure-cubic-unit-line**](results/R2119-the-forced-ternary-orientation-on-the-odd-pure-cubic-unit-line.md) 已证明。整 B2 且 3∥p+1 时，在 J=6912c³(1−c³)、c 为奇整数的分支证明 k=−m、p∤c、c_m=0 并确定另一投影。反向支撑 L 在三处为立方，L 的每个素因子都使 2 成为局部立方。若 L≠1，其根基至少为常数倍 p^(4+δ)。
-
 ## 当前缺口和工作文件
 
-该支撑可以随曲线增长。平方分母且二挠相同时，若没有可检测的首次深度和符号，仍须另用原点条件。
+有确切局部例子，仍须处理全局异常对上这些类能否来自点。
 
-把严格估计和实际端点条件结合，并处理没有共同伴随曲线的原始层。
+比较全部有限处，在第二层上分离实际标记之外的秩和相对 Sha。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
