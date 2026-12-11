@@ -154,7 +154,7 @@ def main():
         if not sol.success:break
         val=score(abs(spec).max(),mag,rb);accept=False
         for step in .5**np.arange(12):
-            v=sol.x[:N]*step;sn=pure(s0+np.r_[0.,D@v[:K]]);cc=c+v[K:].reshape(-1,3)
+            proposal=sol.x[:N]*step;sn=pure(s0+np.r_[0.,D@proposal[:K]]);cc=c+proposal[K:].reshape(-1,3)
             a,j,rn,yy=wsgrid.evaluate(cc,sn);rad=gb.budget(sn)
             if min(j)<=.0001 or min(rn)<=.12:continue
             ma=[smooth_motion(wsgrid.x,yy[1],w,s)[0] for w,s in zip(weights,(1,-1))]
