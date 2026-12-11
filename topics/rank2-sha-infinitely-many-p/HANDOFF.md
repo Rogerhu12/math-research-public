@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：31313c1ad7a2d3d412bc3cc43de3a074e44a62dc
+最近读过的提交：1d1c45646eb6ea4e5157a0dd56a1e05a700cf338
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -24,10 +24,6 @@
 
 ## 新增数学结论
 
-### R2106：The same global classes on one fixed elliptic curve in all angular division fields
-
-同一固定曲线 E_{1/225} 和其全部角射线域上，原严格 Selmer 整格的同一批类组成相容的真 Sha 子群。全部方向合计损失精确受真实 Mordell–Weil 格上 det(γ−a) 控制，普通为 m、惯性为 ⌊m/2⌋。原主部若无穷，两类研究素数均给线性增长下界，并有未经系数扩张的固定原子空间每层生存。[完整证明](results/R2106-the-same-global-classes-on-one-fixed-elliptic-curve-in-all-angular-division-fields.md)。
-
 ### R2108：Two fixed inert primes detect the off-diagonal Frobenius of the two rank-two curves at every ordinary study prime
 
 两条原秩二 CM 线的同一权零扩张在任意有限列预先选定的惯性辅助素上的 Frobenius 值，其代数线性关系空间至多一维。因此任意两处至少一处 Frobenius 非半单，对每个好普通研究素数同时成立。证明使用原全局单位、算术互反及强六指数定理。[完整证明](results/R2108-two-fixed-inert-primes-detect-the-off-diagonal-frobenius-of-the-two-rank-two-curves-at-every-ordinary-study-prime.md)。
@@ -35,3 +31,7 @@
 ### R2109：The exact lost line and the stable kernel of transfer to the inverse sextic twist
 
 同一严格格到固定逆六次扭全塔的真 Sha 映射，其核由负号插值点的坐标理想求出。充分深层有一条固定直和线损失 k_m−s，余下各方向只损失固定的有限长度。两型极限核均恰含一条可除线，固定补空间每个本原向量在本层有 p^{m−O(1)} 阶。[完整证明](results/R2109-the-exact-lost-line-and-the-stable-kernel-of-transfer-to-the-inverse-sextic-twist.md)。
+
+### R2107：Linear shell length at every precision for the original ordinary derivative and one global product
+
+将原普通一导模 $p^h$ 压到固定整数表前 $O(ph)$ 个壳的全局范数一积。两端插值使极深只随 $h$ 线性增长，$X_0$ 的有理迹和单尖点微分基给出真实对数系数，乘法 $[\#B(\mathbf F_{p^2})]$ 把全部额外残数移到与原极互斥的扭点纤维。未取模的有理权重和共同分母对数一致为 $O(p^5h)$。[完整证明](results/R2107-linear-shell-length-at-every-precision-for-the-original-ordinary-derivative-and-one-global-product.md)。
