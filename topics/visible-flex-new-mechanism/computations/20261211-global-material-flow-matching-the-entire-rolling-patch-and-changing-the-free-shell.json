@@ -1,0 +1,43 @@
+{
+  "steps": 40,
+  "phases": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "flows": [
+    [
+      4,
+      0.5,
+      0
+    ],
+    [
+      4,
+      0.8,
+      0.8
+    ],
+    [
+      9,
+      0.85,
+      1
+    ],
+    [
+      9,
+      1.15,
+      1
+    ]
+  ],
+  "carried_radius": 4.52,
+  "physical": [
+    0,
+    0.025,
+    0.09,
+    0.25,
+    0.55
+  ],
+  "parent": "gated-material-saddle-and-two-complete-sphere-clocks",
+  "parent_run": 48692376169,
+  "parent_zip_sha256": "899815231289d64b76c7419fc09908dd3a3c4454ec9d7b034c05974e696636c3"
+}

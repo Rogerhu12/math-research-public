@@ -1,8 +1,8 @@
-name: Evaluate the physical two-frame continuation on the free gated exterior
+name: Continue the free closed sphere with a global material flow and physical offsets
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261211-the-free-exterior-carried-in-two-rolling-frames-from-four-thick-physical-steps.json
+      - topics/visible-flex-new-mechanism/computations/20261211-global-material-flow-matching-the-entire-rolling-patch-and-changing-the-free-shell.json
 permissions:
   contents: read
   actions: read
@@ -14,6 +14,8 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_entire_free_material_sphere_by_a_positive_flow_and_carry_the_physical_offsets.py
+            /topics/visible-flex-new-mechanism/computations/20261211-global-material-flow-matching-the-entire-rolling-patch-and-changing-the-free-shell.json
             /topics/visible-flex-new-mechanism/scripts/r940_carry_the_true_free_exterior_displacements_in_the_two_rolling_material_frames.py
             /topics/visible-flex-new-mechanism/computations/20261211-the-free-exterior-carried-in-two-rolling-frames-from-four-thick-physical-steps.json
             /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_single_rotating_saddle_and_its_gated_connected_material_sector.py
@@ -46,9 +48,9 @@ jobs:
           github-token: ${{ github.token }}
           path: parent-actual
       - name: Carry the genuine off-cylinder displacement and test the full Cartesian jets
-        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_carry_the_true_free_exterior_displacements_in_the_two_rolling_material_frames.py topics/visible-flex-new-mechanism/computations/20261211-the-free-exterior-carried-in-two-rolling-frames-from-four-thick-physical-steps.json parent-actual topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261211-one-material-saddle-and-a-geometrically-gated-cylinder-with-a-longer-return.json report
+        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_move_the_entire_free_material_sphere_by_a_positive_flow_and_carry_the_physical_offsets.py topics/visible-flex-new-mechanism/computations/20261211-global-material-flow-matching-the-entire-rolling-patch-and-changing-the-free-shell.json parent-actual topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261211-one-material-saddle-and-a-geometrically-gated-cylinder-with-a-longer-return.json report
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: physical-corotating-exterior-and-two-clock-distance
+          name: positive-global-material-flow-and-changing-exterior
           path: report/
