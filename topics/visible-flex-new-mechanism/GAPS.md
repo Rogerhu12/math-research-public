@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[闭球中心面积的可积误差界与四个真实联合物步](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-computable-orbital-bound-from-the-two-integrated-chart-defects-and-four-actual-joint-steps)。从18步真末件同时改实体32向、全局光滑材图147列，独格全谱对数峰3.00859431→2.08755356，两个有保证光滑支撑的有限材幅2.44210/2.95835。整根误差与该新物连续厚度待付。
+
 [同一7.5ppm两端已接成全时厚球](results/R940-the-seven-and-a-half-ppm-end-spheres-are-connected-by-a-full-tube-with-the-waist-and-both-polar-metrics-fixed.md)。D₀<2.989、reach≥.299、末两号>.901894879且δE>0；两端全盘对同一g误差<7.5ppm，腰与两极在全时精确。修复后的25/49钟[实际面积积分](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#actual-repaired-tensor-all-latitudes-and-intrinsic-area-of-the-tube-path)范围25.04754754389至25.22040969698，表明任重登记估计误差至少.00343881396，尚待有向积分；该路径内盘尚无全时1ppm界。
 
 [真实两端的光滑球图与十八步物形](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#smooth-centered-charts-on-the-certified-family-and-a-separate-physical-continuation)。42段全管球两端的独网协方差谱差.07322578，1ppm旋转必要预算同网.03965816；此无标信号需整域包围。另18步真实物改独网全谱.09851至10.42549，两号材幅2.44240/2.91773，不能继承父证。
