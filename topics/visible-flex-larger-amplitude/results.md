@@ -71,3 +71,5 @@
 - [R2105](results/R2105-an-integrated-rotation-test-for-the-finite-sphere.md) A closed rotation integral gives a necessary first-derivative correction for exact metric recovery. The finite motion suggests a scale .000149 at the first eighth of the time interval.
 
 - [R2083](results/R2083-five-downloadable-material-meshes-of-the-fixed-quintic-sphere.md) Five downloadable fixed-label triangulations of the certified R2118 sphere, each 915466 bytes, pass outward orientation, closedness and exact-predicate self-intersection checks.
+
+- [R2063](results/R2063-the-best-common-metric-at-a-material-point-of-an-unchanged-resonant-film.md) Exact convex formulation and smooth-center criterion; complete coarse and fine original grids resolve opposite-time polar strains that a coarser spatial grid misses.
