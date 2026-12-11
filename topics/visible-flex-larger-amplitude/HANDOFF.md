@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 49da965b02bb87e5c3a220a8da315ecf5cdf5716
+Latest README comparison: d7176f3c9680c7aa7259b681cdc4034bf26b287e
 
 ### 当前真实闭族与缺口
 
@@ -49,3 +49,5 @@ Latest README comparison: 49da965b02bb87e5c3a220a8da315ecf5cdf5716
 [R2017](results/R2017-a-smooth-isometric-exit-from-a-wholly-planar-rim-with-a-separating-image-invariant.md) A diagonal hyperbolic system grows an all-orders flat edge into a common negatively curved strip on an actual belt panel. Its curvature-normalized scalar rules out repeated unmarked images except at finitely many times.
 
 [R2021](results/R2021-relative-spectrum-and-directional-widths-on-the-full-product-cap-filling.md) The relative eigenvalue objective narrows the independent seventeen-phase spectrum to .6372 through 1.2556. Raw RMS and thickness remain inadequate.
+
+[R2019](results/R2019-two-signed-separator-meshes-and-their-full-moving-edge-metric-returns.md) obtains two one-rim disk meshes from the signed-center separator and records their failed complete moving-metric and ball corrections.
