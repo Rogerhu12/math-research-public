@@ -285,3 +285,5 @@
 - [R1979](results/R1979-an-elliptical-cylinder-and-the-quadratic-transfer-of-a-compact-metric-pulse.md) gives a thick closed elliptical reference, exact finite-width periodic Gauss–Codazzi development, and its full quadratic outgoing twist. The crowns still need a common metric.
 
 - [R1949](results/R1949-exact-terminal-targets-for-the-counterturn-and-first-upright-diagonal-fits.md) A direct clipped-wall integration bounds the full terminal area in (204.930858,204.930984) and the integrated curvature sum in (114.204861,114.204943). Six full-height upright searches locate a nearby diagonal fit.
+
+- [R2026](results/R2026-a-rational-phase-grid-for-the-full-space-time-relative-gram-operator.md) 严证共享有理分母的全时谱误差乘性采样界，且以同一格点的初始度量条件数把它延至整片多项式曲面。
