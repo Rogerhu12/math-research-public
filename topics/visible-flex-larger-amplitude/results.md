@@ -137,3 +137,5 @@
 - [R1915](results/R1915-an-initially-realized-common-metric-with-moving-saddle-collars-and-exact-codazzi-and-integral-balances.md) One thick geometric sphere realizes the common initial metric, moving saddle disks, full Codazzi, the mean integral and two shoulder determinant integrals. A measured initial shortcut excludes its full isometric continuation.
 
 - [R1919](results/R1919-a-long-initial-intrinsic-crossing-on-a-four-turn-sphere-with-moving-saddle-disks.md) A new closed four-turn reference has true initial distance above 9.05 on the whole sphere and 9.90 in its upper disk for the former shortcut pair. Its separated hard union has unit reach.
+
+- [R1852](results/R1852-the-full-curvature-admissible-turning-interval-at-the-spatial-waist.md) characterizes every positive horizontal turn rate within the true spectral curvature bound and gives the corresponding exact waist collars, polar translations and complete longitudinal metric.
