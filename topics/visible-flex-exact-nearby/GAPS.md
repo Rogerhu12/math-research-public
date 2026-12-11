@@ -276,3 +276,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [同一对径向调节同时作用于多个真实位置](results/R634-one-radial-metric-variation-acting-on-several-actual-positions.md)未保开握，也没有关于全部时间的统一收敛及同一精确零。
 
 [Hu 闭球族的整像一阶系数与直径握持](results/R634-the-whole-image-first-variation-on-the-hu-r520-sphere.md)此支还须在许可的同一参数达到整像 .05D，不能以小振幅代替。
+
+[从两端实缘控制整张闭面的正常管](results/R634-a-whole-closed-normal-tube-from-the-two-physical-rims.md)需在接合的同一闭面上验证支撑和全局曲率。

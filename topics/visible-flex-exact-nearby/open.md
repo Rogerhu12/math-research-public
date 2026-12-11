@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[从两端实缘控制整张闭面的正常管](results/R634-a-whole-closed-normal-tube-from-the-two-physical-rims.md)需在接合的同一闭面上验证支撑和全局曲率。
+
 [Hu 闭球族的整像一阶系数与直径握持](results/R634-the-whole-image-first-variation-on-the-hu-r520-sphere.md)此支还须在许可的同一参数达到整像 .05D，不能以小振幅代替。
 
 [原北正盘首个真实混合谐波的整盘接收](results/R634-a-whole-original-north-disk-for-the-first-actual-mixed-harmonic.md)尚未对全混合行付清导数门，还须配另一条角曲率行。
