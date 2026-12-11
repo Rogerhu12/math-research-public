@@ -249,3 +249,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [全角接合的单侧弱不等式判别](results/R634-a-one-sided-viscosity-test-for-the-entire-projected-cap.md)弱试函数仍须存在，严格松弛的下屏障不能满足全部真迹。
 
 [两实际接收盘的整圈有界逆及唯一极点条件](results/R634-a-whole-angle-inverse-with-one-pole-condition-at-both-actual-height-disks.md)须由共用度量实现所需的控制方向及有限改变量。
+
+[任一真实转折圈出发的双向解析稳定性](results/R634-two-way-analytic-stability-from-either-physical-turn.md)另一端输出由传播决定，仍须联立接盘。
