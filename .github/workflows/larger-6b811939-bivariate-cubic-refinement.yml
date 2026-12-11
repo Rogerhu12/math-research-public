@@ -1,0 +1,196 @@
+name: Bivariate cubic world fields on three physical projections of the closed sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-bivariate-cubic-refinement.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9,10,11]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          fourier_commit=e16a1c0f873d3a21cd4b42745a579ce096ab440d
+          cubic_commit=b2426d60c870d65419c8aa3a48b858fc502202d8
+          hessian_commit=9d415e4b95ff8f86a4a14a73e57378d25f8ced46
+          directional_commit=c70448686ab6172f1f5917b185a1b3647a2c4884
+          anchor_commit=5809f5dbd1fb091eca54a5dadb9ccbab26bfec36
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$fourier_commit" "$cubic_commit" "$hessian_commit" "$directional_commit" "$anchor_commit"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$fourier_commit:.github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml" > r2195.yml
+          git -C rules-main show "$cubic_commit:.github/workflows/larger-6b811939-continuous-cubic-world-fields.yml" > r2199.yml
+          git -C rules-main show "$hessian_commit:.github/workflows/larger-6b811939-projected-hessian-material-net.yml" > r2211.yml
+          git -C rules-main show "$directional_commit:.github/workflows/larger-6b811939-directional-gram-reweighted-cubic.yml" > r2215.yml
+          git -C rules-main show "$anchor_commit:.github/workflows/larger-6b811939-accepted-shapes-two-chart-correction.yml" > r2231.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          s=Path('r2195.yml').read_text().split("<<'WORLD'\n",1)[1].split("\n          WORLD",1)[0]
+          Path('smooth_world_update.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2199.yml').read_text().split("<<'CUBIC'\n",1)[1].split("\n          CUBIC",1)[0]
+          Path('spatial_cubic.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2211.yml').read_text().split("<<'HESS'\n",1)[1].split("\n          HESS",1)[0]
+          Path('projected_hessian.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2215.yml').read_text().split("<<'DIRECTION'\n",1)[1].split("\n          DIRECTION",1)[0]
+          Path('directional.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2231.yml').read_text().split("<<'ANCHOR'\n",1)[1].split("\n          ANCHOR",1)[0]
+          Path('anchor_fields.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2195-nonaffine-*
+          run-id: 48892142824
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fourier
+      - name: Fit a continuous global spatial update and compare on an offset material grid
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > plane_words.py <<'PLANE'
+          """Two-coordinate cardinal fields with parity-preserving transverse factors."""
+          import itertools,math
+          import numpy as np
+          from scipy import sparse
+          import directional as D
+          B,H=D.B,D.H
+          def factors(x,axis,output,band,second=False):
+              omega=(1.2 if output==axis else 0.) if band==0 else 2.4
+              v=omega*x
+              if output==axis:
+                  t=np.sin(v);d=omega*np.cos(v)
+              else:
+                  t=np.cos(v);d=-omega*np.sin(v)
+              return (t,d,-omega**2*t) if second else (t,d)
+          def basis2(xx,h):
+              ix,w,d=B.card(xx,h)
+              z=xx/h;u=z-np.floor(z)
+              dd=np.stack([1.-u,3*u-2.,1.-3*u,u],axis=1)/h**2
+              return ix,w,d,dd
+          def operators(x,W,h):
+              n=int(np.ceil(1.8/h))+3;N=len(x)
+              axis=[B.card(x[:,k],h) for k in range(3)]
+              parts=[[[],[]] for _ in range(3)]
+              for k in range(3):
+                  p=(k+1)%3;q=(k+2)%3
+                  ia,a,ad=axis[p];ib,b,bd=axis[q]
+                  assert np.max(abs(ia))<n and np.max(abs(ib))<n
+                  ip=np.repeat(ia,4,axis=1);iq=np.tile(ib,(1,4))
+                  cols=np.ascontiguousarray((abs(ip)*n+abs(iq)).ravel(),dtype=np.int32)
+                  ptr=np.arange(N+1,dtype=np.int32)*16
+                  def tensor(t,u):return (t[:,:,None]*u[:,None,:]).reshape(N,16)
+                  ab=tensor(a,b);ap=tensor(ad,b);aq=tensor(a,bd)
+                  for bnd in (0,1):
+                      for j in range(3):
+                          sign=np.sign(ip) if j==p else np.sign(iq) if j==q else 1.
+                          tx,dt=factors(x[:,k],k,j,bnd)
+                          for v in (0,1):
+                              val=sign*(tx[:,None]*(W[:,v,p,None]*ap+W[:,v,q,None]*aq)+
+                                        (dt*W[:,v,k])[:,None]*ab)
+                              M=sparse.csr_matrix((val.ravel(),cols,ptr),shape=(N,n*n),copy=True)
+                              M.sum_duplicates();M.eliminate_zeros();parts[j][v].append(M)
+              return n,[[sparse.hstack(a,format='csr') for a in row] for row in parts]
+          def all_bounds(c,n,h,order):
+              vals=c.reshape(3,3,2,n,n)
+              powers=[a for a in itertools.product(range(order+1),repeat=3) if sum(a)<=order]
+              bounds={a:0. for a in powers}
+              i=np.arange(-(n+2),n+3);at=np.clip(abs(i),0,n-1)
+              for k in range(3):
+                  p=(k+1)%3;q=(k+2)%3
+                  for band in (0,1):
+                      box=vals[:,k,band][:,at[:,None],at[None,:]].copy()
+                      box[p]*=np.sign(i)[:,None];box[q]*=np.sign(i)[None,:]
+                      box[:,abs(i)>=n,:]=0;box[:,:,abs(i)>=n]=0
+                      for a in powers:
+                          z=np.diff(np.diff(box,n=a[p],axis=1),n=a[q],axis=2)/h**(a[p]+a[q])
+                          weights=np.array([((1.2 if j==k else 0.) if band==0 else 2.4)**a[k] for j in range(3)])
+                          bounds[a]+=float(np.sqrt(np.sum((z*weights[:,None,None])**2,axis=0).max()))
+              out=[]
+              for o in range(order+1):
+                  out.append(math.sqrt(sum(math.factorial(o)/math.prod(math.factorial(t) for t in a)*v*v
+                                           for a,v in bounds.items() if sum(a)==o)))
+              return np.array(out)
+          def projected_field(x,E,c,n,h):
+              vals=c.reshape(3,3,2,n,n);ans=[]
+              for l in range(0,len(x),2048):
+                  sl=slice(l,l+2048);xx=x[sl];nn=len(xx)
+                  hs=np.zeros((nn,3,3,3))
+                  aa=[basis2(xx[:,k],h) for k in range(3)]
+                  for k in range(3):
+                      p=(k+1)%3;q=(k+2)%3
+                      ip,ap,dp,ddp=aa[p];iq,aq,dq,ddq=aa[q]
+                      for band in (0,1):
+                          ts=[factors(xx[:,k],k,j,band,True) for j in range(3)]
+                          tx,dt,ddt=(np.stack([t[b] for t in ts],axis=1) for b in range(3))
+                          plane=vals[:,k,band]
+                          for u,v in itertools.product(range(4),repeat=2):
+                              ipt=ip[:,u];iqt=iq[:,v]
+                              coeff=plane[:,abs(ipt),abs(iqt)].T.copy()
+                              coeff[:,p]*=np.sign(ipt);coeff[:,q]*=np.sign(iqt)
+                              a=ap[:,u];b=aq[:,v];g=dp[:,u];w=dq[:,v]
+                              hs[:,:,p,p]+=coeff*tx*(ddp[:,u]*b)[:,None]
+                              hs[:,:,q,q]+=coeff*tx*(a*ddq[:,v])[:,None]
+                              hs[:,:,k,k]+=coeff*ddt*(a*b)[:,None]
+                              for j,m,mult in [(p,q,tx*(g*w)[:,None]),(p,k,dt*(g*b)[:,None]),
+                                               (q,k,dt*(a*w)[:,None])]:
+                                  value=coeff*mult;hs[:,:,j,m]+=value;hs[:,:,m,j]+=value
+                  ans.append(H.projected(hs,E[sl]))
+              return np.concatenate(ans)
+          def main(part):
+              B.operators=operators;B.budget=lambda c,n,h:all_bounds(c,n,h,2)
+              H.cubthird=lambda c,n,h:all_bounds(c,n,h,3)[3]
+              H.cubproject=projected_field
+              D.MESH=((.14,.34),(.07,.45),(.035,.64),(.018,1.))
+              import anchor_fields as A
+              A.main(part)
+          if __name__=='__main__':
+              import sys
+              main(int(sys.argv[1]))
+          PLANE
+          python -u plane_words.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2235-plane-words-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/anchored-${{ matrix.part }}.json
