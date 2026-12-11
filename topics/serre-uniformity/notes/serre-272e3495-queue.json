@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-unconditional-multiplicative-rank-on-the-original-rational-theta-values",
+  "summary": "无高度限制，两种迹对应的原有理 theta 比值在每个正比例子族都可同时选出 p^{1/2−ε} 个跨组乘法独立值。即使忽略任意 O(p^{1−ε}) 个素数的赋值仍成立。用筛选后的稀疏支撑配对完整赋值矩阵，保留真实乘法关系。",
+  "gap": "数目增加本身不能给矛盾。要限制原赋值向量能出现的有理子群、算术共轭和单位关系，或限制大素数的相容性。",
+  "more": "分析强迫的高秩在 Frobenius 符号、单位和降维问题上的后果。",
+  "msg": "force unconditional simultaneous multiplicative rank by pairing sparse supports with the full valuation matrix"
+ }
+]
