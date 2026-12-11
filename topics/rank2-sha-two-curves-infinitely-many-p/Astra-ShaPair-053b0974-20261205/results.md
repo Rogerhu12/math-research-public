@@ -427,3 +427,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.582.** [Projective change of denominator and small representatives for almost all indices in a disk](results/R57-582.md). 固定 a 为 (1+i)³ 的倍数，若两分母的行列式被 8dN(a) 整除，系数严格相等。范数 X 的分母上，半径 X^α、α<1/2 的下标中除幂次节省的例外外，每项均能换到与原范数互素、长度至多 X^(α+δ) 的分母。
 
 - **R57.583.** [Simultaneous copying of finite arrays with independent logs and vanishing full moments](results/R57-583.md). 给定有限旧表、任意充分大 q 和任意深度 b，在正密度新素元上同时逐项复制两行，可指定所有复制下标模 q^b 的对数，并令两个完整一次矩都为零。旧表可选成两行部分和均有满阶 q^b。
+
+- **R57.584.** [A single ordinary modular product on squares, including the full prime-power towers](results/R57-584.md). 全部相容分母都有精确倒数公式。以 n² 为分母时符号恒正，只用 W 的虚部作普通整数指数，在模 N(n)² 的乘法群内作一次乘积即可。只取 n 为素元也精确保留原通常主部半长的最小亏量及全部大素数支撑。
