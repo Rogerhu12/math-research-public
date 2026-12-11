@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-large-ranks-or-large-tate-shafarevich-exponent-over-each-of-many-intermediate-fields**](results/R2119-large-ranks-or-large-tate-shafarevich-exponent-over-each-of-many-intermediate-fields.md) 已证明。原射影塔第 2j 层取 (p²−p−1)p^{2j−2} 个不同中间域，所有 p 处保留完整局部深度。若其中哪怕一个域的指定循环类在 Sha 的像阶至多 p^D 且 j−2D>h，则新秩至少 (1−1/p)p^{4j−6D−3h}。相反，小秩迫使所有这些域的像阶一致增长。
+
+限制到更高域后这些类仍可能消失，不能单凭此式排除原点。
+
 [**R2119-a-power-of-two-order-forced-by-splitting-at-the-opposite-cm-invariant-on-the-eight-marking**](results/R2119-a-power-of-two-order-forced-by-splitting-at-the-opposite-cm-invariant-on-the-eight-marking.md) 已证明。K=D 的八级三行中若 p 在另一 CM 域分裂，则 γ=−(1+√2)² 的模 p 阶为二幂，p≡1 模八且 J≡J₀ 模 p。三行中此类 p≤X 共 O(√X/log X) 个，无高度限制。三组反共轭多项式的结式公因子全部复算。
 
 仍须处理另一 CM 域惰性以及二幂阶情形。

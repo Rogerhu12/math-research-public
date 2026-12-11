@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：4ca314ae2016a66c67fc5cb2264bd439240b8afd。
+最近读过 README 的提交：9e2e973f7a9c84cada3c437e009e845970be4917。
 
 ## 近期已证明
+
+- [**R2119-large-ranks-or-large-tate-shafarevich-exponent-over-each-of-many-intermediate-fields**](results/R2119-large-ranks-or-large-tate-shafarevich-exponent-over-each-of-many-intermediate-fields.md) 已证明。原射影塔第 2j 层取 (p²−p−1)p^{2j−2} 个不同中间域，所有 p 处保留完整局部深度。若其中哪怕一个域的指定循环类在 Sha 的像阶至多 p^D 且 j−2D>h，则新秩至少 (1−1/p)p^{4j−6D−3h}。相反，小秩迫使所有这些域的像阶一致增长。
 
 - [**R2119-a-power-of-two-order-forced-by-splitting-at-the-opposite-cm-invariant-on-the-eight-marking**](results/R2119-a-power-of-two-order-forced-by-splitting-at-the-opposite-cm-invariant-on-the-eight-marking.md) 已证明。K=D 的八级三行中若 p 在另一 CM 域分裂，则 γ=−(1+√2)² 的模 p 阶为二幂，p≡1 模八且 J≡J₀ 模 p。三行中此类 p≤X 共 O(√X/log X) 个，无高度限制。三组反共轭多项式的结式公因子全部复算。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-an-oriented-cyclotomic-factor-of-positive-height-forced-into-a-cm-order-at-the-eight-marking**](results/R2119-an-oriented-cyclotomic-factor-of-positive-height-forced-into-a-cm-order-at-the-eight-marking.md) 已证明。在八级整点且 K=D 时，补齐 67、163 两个剩余同余条件。由每行实际 Pell 指数构造只含分裂素数的定向 CM 整数，其范数对数为 (d−1)H/(32d)+O(1)，除 O((H+log p)/p) 外的全部质量落在导子 p 的 CM 阶的主素理想。
 
-- [**R2119-two-simultaneous-fundamental-units-determined-by-an-integral-nonsplit-marking-at-eight**](results/R2119-two-simultaneous-fundamental-units-determined-by-an-integral-nonsplit-marking-at-eight.md) 已证明。八级标记的两条 Pell 列同时给出实二次域 d 与 2d 的基本单位。用细参数线性对数界压住指数，再对有限个奇素次覆盖算亏格。大点的二分符号域唯一确定 J，且 d≫H²/log²(2+H)。
-
 ## 当前缺口和工作文件
 
-仍须处理另一 CM 域惰性以及二幂阶情形。
+限制到更高域后这些类仍可能消失，不能单凭此式排除原点。
 
-考察三四对齐的 Pell 列中同一翻转和多组定向范数。
+继续检查不同中间域中的共同限制核和原始点类。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
