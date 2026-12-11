@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-a-single-explicit-residual-extension-and-its-integral-local-models-at-every-height",
+  "summary": "预选辅助素数及2非Wieferich层的实际二维剩余扩张在 p 野惯性上非零，分裂域统一为 Q(ζ_p,η^(1/p))，η 为明确 ω² 权圆分单位。其各阶实际连通有限平坦模型由该阶泛纤维唯一决定。",
+  "gap": "剩余模统一未确定固定端点下的扩张标量或高阶泛纤维。仍须算实际单位在全局高阶下降像中的位置，并对全部变化域建立统一排除。",
+  "more": "继续求同一实际单位的明确二阶同源障碍和 CM 迹的 p 整除条件，同时追踪 B2 两支修正。",
+  "msg": "identify the universal wild residual extension and prove finite flat uniqueness at every height"
+ }
+]
