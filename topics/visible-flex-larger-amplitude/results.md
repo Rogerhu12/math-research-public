@@ -65,3 +65,5 @@
 - [R2079](results/R2079-one-enclosed-two-time-polar-tangent-rules-out-a-one-ppm-centre-for-the-original-resonant-film.md) On the frozen R2106 section-two cap, an enclosed two-time material length quotient strictly exceeds 1.0010177 ppm for any reference metric.
 
 - [R2121](results/R2121-continuous-descent-on-one-metric-inside-the-thick-R2118-class.md) A geometric step bound and convex scalar minimizer preserve the R2118 diameter, both displacements, whole reach and one ppm for every real phase of every finite iterate. The chosen sampled objective decreases at nonstationary phases.
+
+- [R1960](results/R1960-realized-shoulder-curvature-and-compactness-at-fixed-metric.md) The one-field development controls its realized principal curvatures and yields a compact fixed-metric limit under explicit residual and continuity hypotheses.
