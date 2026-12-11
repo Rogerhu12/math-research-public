@@ -284,3 +284,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1796](results/R1796-thick-isometric-endpoints-with-distinct-enclosed-volumes.md) gives a quantitative nine-parameter neighborhood of thick marked isometric endpoint pairs and distinguishes their embedded images by an explicit volume integral.
 
 - [R1834](results/R1834-actual-common-metric-normalization-for-the-complete-movie.md) differentiates the actual mean metric through all times and uses its coordinate-invariant Frobenius norm. Two completed 64-step continuations reduce true half-time Gram discrepancies to about 2–3 percent. Their full independent checks still have metric and curvature gaps, and the common metric remains in the design stage.
+
+- [R1838](results/R1838-four-complete-movies-with-free-intermediate-size-and-chords.md) completes four 64-step whole-movie continuations with only endpoint chord constraints and an initial radius constraint. Intermediate sizes are free. The best displayed half-time operator discrepancy is .01574, while metric and quantitative tube gaps remain. All original states and byte-exact source restoration are retained.
