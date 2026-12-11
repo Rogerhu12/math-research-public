@@ -1,4 +1,4 @@
-name: Whole-sphere mean curvature response and a directed focal bound
+name: One mixed angular metric and physical curvatures for the whole macroscopic stroke
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,15 +11,15 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        word: [0, 1, 2, 3, 4]
+        word: [0, 1, 2, 3]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       WORD: ${{ matrix.word }}
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 60db52b693bb8f29db11461164d7dc706bcb8c5f
-      LAST_READ: 5b1a480fac6b14fdccc6c55246cf12be97cf35a6
+      NEW_SOURCE: 5e96bb14563ee5f36e6ec5c409d1503772d8fa31
+      LAST_READ: 480ea6eac1efe1a4ccfcbf02c8aa91d3aee85792
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -53,7 +53,7 @@ jobs:
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path in ("trace_global.py","point_focal.py")
+              assert path == "shared_conformal.py"
               pathlib.Path(path).write_text(code)
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
@@ -88,23 +88,23 @@ jobs:
           import json,pathlib
           pathlib.Path("mixed_cap.py").write_text(json.loads(pathlib.Path("mixed-source.json").read_text())["mixed_cap.py"])
           PY
-          python -m py_compile mixed_cap.py two_modes.py trace_global.py point_focal.py
-          pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-      - name: Solve the physical closed-sphere trace response or certify the frozen focal point
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 707534e3495296484862bd91ae10eef76ea2ab89
+          git -C source show 707534e3495296484862bd91ae10eef76ea2ab89:topics/visible-flex-larger-amplitude/scripts/r1724/closed-trace-and-focal-source.json > closed-source.json
+          test "$(git hash-object closed-source.json)" = "60db52b693bb8f29db11461164d7dc706bcb8c5f"
+          python - <<'PY'
+          import json,pathlib
+          pathlib.Path("trace_global.py").write_text(json.loads(pathlib.Path("closed-source.json").read_text())["trace_global.py"])
+          PY
+          python -m py_compile mixed_cap.py two_modes.py trace_global.py shared_conformal.py
+          pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3
+      - name: Jointly fit the one material metric and all actual frame curvatures
         shell: bash
-        run: |
-          set -euo pipefail
-          if [ "$WORD" -lt 4 ]; then
-            python trace_global.py
-          else
-            python point_focal.py
-          fi
+        run: python shared_conformal.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: elliptic-trace-and-focal-${{ matrix.word }}
+          name: one-common-physical-conformal-${{ matrix.word }}
           path: |
-            trace-global-result.json
-            trace-physical-frames.npz
-            point-focal-certificate.json
+            common-conformal-physical.json
+            common-conformal-and-traces.npz
           retention-days: 30
