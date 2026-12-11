@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[同一真实环带两入射口的整圈副法向逆](results/R634-simultaneous-binormal-inverses-at-both-genuine-incoming-curves.md)仍需真实共用度量实现控制并跨过全部有限失配。
+
 [任一真实转折圈出发的双向解析稳定性](results/R634-two-way-analytic-stability-from-either-physical-turn.md)另一端输出由传播决定，仍须联立接盘。
 
 [两实际接收盘的整圈有界逆及唯一极点条件](results/R634-a-whole-angle-inverse-with-one-pole-condition-at-both-actual-height-disks.md)须由共用度量实现所需的控制方向及有限改变量。

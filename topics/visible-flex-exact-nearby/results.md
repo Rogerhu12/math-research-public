@@ -325,3 +325,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 两实际接收盘的整圈有界逆及唯一极点条件](results/R634-a-whole-angle-inverse-with-one-pole-condition-at-both-actual-height-disks.md)，自由副法向变形对整圈导数余量恰有一维核与总转角余维一，固定极高得到同构。运输切向变化后在未配合的真实口也有整圈非线性局部逆。
 
 - **已证明** [R634 任一真实转折圈出发的双向解析稳定性](results/R634-two-way-analytic-stability-from-either-physical-turn.md)，固定整个 R607 环带度量，任一端充分近的解析闭空间圈都传播到另一真根并保正角宽。出口奇异系数对实角导最大值耗散。
+
+- **已证明** [R634 同一真实环带两入射口的整圈副法向逆](results/R634-simultaneous-binormal-inverses-at-both-genuine-incoming-curves.md)，固定原双根间度量，任意近的一张真实环带可同时在南北两入射口取得整角有界逆，缩层极限不退化。
