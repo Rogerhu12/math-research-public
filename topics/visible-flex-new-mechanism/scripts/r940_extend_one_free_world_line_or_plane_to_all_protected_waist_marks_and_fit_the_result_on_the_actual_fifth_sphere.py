@@ -723,6 +723,22 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
         height_rows[str(float(t))]=free_projected_height(z0[witness_sites,0],points)
         rimt=common(body,float(t),np.zeros_like(rim_v),rim_v)[0][:,0]
         rim_rows[str(float(t))]=protected_rim_horizontal_gap(rim0,rimt)
+        # On the reflected partner of any northern foot, subtract the two
+        # scalar heights. Translation and both horizontal-axis terms cancel.
+        # The true centered height on the rim supplies the horizontal block.
+        Z=[[Fraction.from_float(float(v)), -Fraction.from_float(float(w))]
+           for v,w in zip(np.r_[z0[witness_sites,0,2],rim0[0,2]],
+                          np.r_[points[:,2],rimt[0,2]])]
+        count=len(Z)
+        aa=sum(p*p for p,q in Z)/count;ab=sum(p*q for p,q in Z)/count
+        bb=sum(q*q for p,q in Z)/count
+        vz=(aa*bb-ab*ab)/(aa+bb) if aa+bb else Fraction()
+        hz=Fraction(*rim_rows[str(float(t))]['squared_rms_per_sum_of_horizontal_squared_axis_lengths'])
+        gap=2*hz*vz/(hz+vz) if hz+vz else Fraction()
+        rim_rows[str(float(t))].update(
+            reflected_heights_lower_for_vertical_squared_axis_lengths=[vz.numerator,vz.denominator],
+            squared_global_sup_gap_over_all_pairs_of_axes=[gap.numerator,gap.denominator],
+            last_vertical_pair=[float(rim0[0,2]),float(rimt[0,2])])
     report['free_horizontal_axes_on_the_protected_equal_speed_waist']={'material':rim_v.tolist(),'phases':rim_rows}
     report['minimum_registered_height_over_both_world_axes']={
         'material':xy[witness_sites].tolist(),'phases':height_rows}
