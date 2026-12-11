@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 56abbdb4b2a1570f47d3f19542bbac6759af0b7c
+Latest README comparison: 088173319a9c19de513e4ff1dad94a4a49817db1
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/07bb7ad8e4d3a3cdeb4caef40f37cad7f2a45813/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -27,3 +27,5 @@ Latest README comparison: 56abbdb4b2a1570f47d3f19542bbac6759af0b7c
 [R2201](results/R2201-certified-terminal-strain-of-the-native-angular-projections.md) A fixed material tangent gives at least 2.378 and 3.205 ppm terminal relative strain after the order-19 and order-25 angular projections, respectively, for every damping fraction in [1/8, 1].
 
 [R2012](results/R2012-the-first-parabolic-latitude-lies-strictly-between-1p6875-and-1p7.md) The full balanced metric has strictly negative Gaussian curvature through x=1.6875 and strictly positive curvature at marked points by x=1.7 throughout the balancing bracket.
+
+[R2016](results/R2016-three-physical-spectral-developments-on-one-strictly-hyperbolic-shoulder.md) Three nested same-metric grids give 328.37, 27.75 and 3.59 ppm Fourier peaks at the final hyperbolic latitude, with all material traces saved.

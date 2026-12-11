@@ -177,3 +177,5 @@
 - [R2201](results/R2201-certified-terminal-strain-of-the-native-angular-projections.md) A fixed material tangent gives at least 2.378 and 3.205 ppm terminal relative strain after the order-19 and order-25 angular projections, respectively, for every damping fraction in [1/8, 1].
 
 - [R2012](results/R2012-the-first-parabolic-latitude-lies-strictly-between-1p6875-and-1p7.md) The full balanced metric has strictly negative Gaussian curvature through x=1.6875 and strictly positive curvature at marked points by x=1.7 throughout the balancing bracket.
+
+- [R2016](results/R2016-three-physical-spectral-developments-on-one-strictly-hyperbolic-shoulder.md) Three nested same-metric grids give 328.37, 27.75 and 3.59 ppm Fourier peaks at the final hyperbolic latitude, with all material traces saved.
