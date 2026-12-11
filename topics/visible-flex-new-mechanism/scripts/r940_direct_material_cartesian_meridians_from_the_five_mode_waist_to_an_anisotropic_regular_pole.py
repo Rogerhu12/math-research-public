@@ -35,6 +35,36 @@ def oval_points(cfg,t,p):
     z=primitive(np.asarray(p))+np.array([anchor,0])
     return np.column_stack([z,np.zeros(len(p))])
 
+
+def waist_angles(cfg,t,p,w):
+    c=dict(cfg,arclength_modes=np.array(cfg["arclength_modes"])+w)
+    C=C0(cfg)
+    a,rho,rp,rpp=waist(c,t,p)
+    if not np.iscomplexobj(w) and np.min(C/rho)<.04:raise ValueError("waist turn")
+    N=np.array([np.cos(a),np.sin(a)]);T=np.array([-np.sin(a),np.cos(a)])
+    O=[oval_points(c,t,p)[:,:2].T,C*T,-C*C*N/rho]
+    jet=[rho*N,rp*N+C*T,(rpp-C*C/rho)*N+C*rp/rho*T]
+    return np.stack([O,jet])
+
+def measured(cfg,w,info=False):
+    c=dict(cfg,arclength_modes=np.array(cfg["arclength_modes"])+w)
+    phi=np.linspace(0,np.pi/2,201)
+    turns=np.concatenate([C0(cfg)/waist(c,t,phi)[1] for t in (0.,1.)])
+    P=oval_points(c,0.,np.array([0.]))[0,0]
+    Q=oval_points(c,1.,np.array([np.pi/2]))[0,1]
+    high=turns*cfg["R"]/C0(cfg)
+    if info:
+        return dict(p=float(P),q=float(Q),gap=float(P-Q),min_turn=float(turns.min()),
+            max_focus=float(high.max()),maxima=high.reshape(2,-1).max(axis=1).tolist(),
+            amplitudes=c["arclength_modes"].tolist())
+    def hinge(z,h):return .5*(z+np.sqrt(z*z+h*h))
+    return np.r_[cfg["gap_weight"]*hinge(cfg["gap"]-P+Q,.0002),
+        cfg["turn_weight"]*hinge(.128-turns,.003),
+        cfg["turn_weight"]*hinge(high-.978,.0018)]
+
+def jacobian(fun,w):
+    return np.stack([fun(w+1.e-22j*z).imag*1.e22 for z in np.eye(len(w))],axis=-1)
+
 class Profile:
     def __init__(self,cfg,v):
         L=self.L=cfg["length"];C=C0(cfg)
@@ -50,7 +80,8 @@ class Profile:
         self.D=np.stack([P(v,i)/L**i for i in range(3)])
         self.k0=self.D.shape[-1]
         self.speeds=spline(cfg,"speed_knots",3,3)(v)
-        self.k=self.k0+self.speeds.shape[1]
+        self.k1=self.k0+self.speeds.shape[1]
+        self.k=self.k1+len(cfg['arclength_modes'])
     def fields(self,x):
         J,Jp,Jpp=self.B+self.D@x[:self.k0]
         if np.min(J)<=0:raise ValueError("radial collapse")
@@ -112,11 +143,28 @@ class Surface:
                 -scale*L**2*tensor(right(g),unit),-scale*L**2*tensor(right(g),C2)]))
         self.pole=np.stack(self.pole)
         self.bases=np.stack(self.bases)
-    def jets(self,x,jac):
+        self.orig=waist_angles(cfg,t,phi,np.zeros(len(cfg["arclength_modes"])))
+        self.active=[]
+        r=P([0.,0.,0.,10.,-15.,6.])
+        for i,j in self.inputs:
+            # Quintic Hermite data at the waist. Use powers of the distance
+            # to the pole and scale angular derivatives before contraction.
+            d=(C*(1-v))**(-j)*(-1.)**i/L**i
+            self.active.append(np.stack([r.deriv(i)(1-v)*d,-K*L*L*g.deriv(i)(v)*d]))
+    def correction(self,w,jac):
+        def angles(z):return waist_angles(self.cfg,self.t,self.phi,z)
+        b=angles(w)-self.orig
+        a=np.stack([np.einsum("iv,ica->cva",l,b[:,j]).reshape(2,-1) for l,(_,j) in zip(self.active,self.inputs)])
+        if jac:
+            u=jacobian(angles,w)
+            self.angle_der=np.stack([np.einsum("iv,icad->cvad",l,u[:,j]).reshape(2,-1,len(w)) for l,(_,j) in zip(self.active,self.inputs)])
+        return a
+    def jets(self,x,jac,w):
         eta=x[1]
         if abs(eta)>3:raise ValueError("pole ratio")
         h=self.sigma*np.cosh(eta);d=self.sigma*np.sinh(eta)
         z=self.bases+np.stack([np.stack([a@b for a,b in zip(row,x[2:].reshape(3,-1))]) for row in self.operators])
+        z[:,:2]+=self.correction(w,jac)
         z[:,2]+=np.einsum("ikj,k->ij",self.pole,[x[0],h,d])
         if jac:self.tail=np.stack([self.pole[:,0],d*self.pole[:,1]+h*self.pole[:,2]],axis=-1)
         return z
@@ -167,8 +215,8 @@ class Surface:
         J=self.q.fields(z[:k])[0]
         scale=C0(self.cfg)*(1-self.v)
         r=np.repeat(J/scale,len(self.phi))
-        X=self.jets(z[k:],jac)
-        speed=np.repeat(1.+self.q.speeds@z[self.q.k0:k],len(self.phi))
+        X=self.jets(z[k:],jac,z[self.q.k1:k])
+        speed=np.repeat(1.+self.q.speeds@z[self.q.k0:self.q.k1],len(self.phi))
         if min(speed)<=.25:raise ValueError("speed profile")
         val=self.local(X,r,speed,info)
         if info:
@@ -193,7 +241,7 @@ class Surface:
         for j,f in enumerate(val):
             keep=np.flatnonzero(np.abs(f)>1.e-9)
             if not len(keep):continue
-            O=[weight(P,dr[j]),weight(S,ds[j]),sp.csr_matrix(np.einsum("ij,ijk->jk",d[j,:,2],self.tail))]
+            O=[weight(P,dr[j]),weight(S,ds[j]),sp.csr_matrix(np.einsum('icn,icnk->nk',d[j,:,:2],self.angle_der)),sp.csr_matrix(np.einsum("ij,ijk->jk",d[j,:,2],self.tail))]
             for col in range(3):
                 Q=sum(weight(self.operators[i][col],d[j,i,col]) for i in range(6) if np.any(d[j,i,col]))
                 if not sp.issparse(Q):Q=sp.csr_matrix((self.nodes,b))
@@ -221,7 +269,13 @@ class Family:
             if jac:
                 grad+=T.T@y[2]
                 H+=np.asarray(T.T@np.asarray(T.T@y[3]).T)
-        if jac:return cost,peak,grad,H
+        span=slice(self.terms[0].q.k1,self.k)
+        w=x[span]
+        def obs(z):return measured(self.cfg,z)
+        d=obs(w);cost+=d@d;peak=max(peak,np.max(abs(d)))
+        if jac:
+            T=jacobian(obs,w);grad[span]+=T.T@d;H[span,span]+=T.T@T
+            return cost,peak,grad,H
         return cost,peak
 
 def verify(cfg,x,times):
@@ -291,7 +345,7 @@ def expand_direct(cfg,P,p,data):
     old=data["time_controls"];m=int(data["modes"])+1
     n=cfg["modes"]+1
     assert n>=m
-    k=P.k0
+    k=P.k1
     profile=np.r_[x[:k],np.zeros(P.k-k)]
     z=x[k:].reshape(len(old),-1)
     q=z[:,2:].reshape(len(old),3,-1,m)
@@ -310,7 +364,7 @@ def latitude_window(cfg,x,times):
     fields=[]
     for t in times:
         o=Surface(cfg,y,phi,t)
-        X=o.jets(U(t),False)
+        X=o.jets(U(t),False,x[o.q.k1:k])
         p=X[1];q=X[2]
         dots=np.stack([(p*p).sum(axis=0),(p*q).sum(axis=0),(q*q).sum(axis=0)])
         fields.append(dots.reshape(3,len(y),-1))
@@ -378,7 +432,8 @@ def main():
         del o
         rows=verify(cfg,x,np.arange(cfg["slabs"]+1)/cfg["slabs"])
         window=latitude_window(cfg,x,np.arange(cfg["slabs"]+1)/cfg["slabs"])
-        row=dict(stage=j,sha=sha,checks=rows,window=window)
+        desc=measured(cfg,x[Profile(cfg,u).k1:Profile(cfg,u).k],True)
+        row=dict(stage=j,sha=sha,checks=rows,window=window,waist=desc)
         log("DIRECT_ACTUAL",**row);reports.append(row)
         (out/"direct.json").write_text(json.dumps(reports))
         for r in rows:
