@@ -256,3 +256,5 @@
 - [R1730](results/R1730-straight-generators-trapped-by-simple-moving-zeros.md) A swept interval of simple normal curvature zeros on a common curvature line forces entire straight generators at spatial C⁴,¹, by six one-sided evaluations and Codazzi. This excludes every such completion of the R1722 waist, including nonanalytic interiors in arbitrary topology. General C² and different Cauchy data remain open.
 
 - [R1726](results/R1726-integrating-the-angular-tangent-on-complete-threefold-films.md) An exact angular primitive removes the finite Cartesian obstruction. Five closed polar tests have roundoff G, maximum E errors ≥.12512 and focal ratios <.075. R1730 applies to all five smooth returns.
+
+- [R1719](results/R1719-inward-balls-of-two-aligned-saddle-caps-force-a-larger-diameter.md) proves that two aligned saddle caps of radius 0.60 require total diameter above 1.80 if reach is at least one tenth of the diameter. Their eight-point witness is 0.36. The quarter-staggered placement has a separate positive cross-disk estimate.

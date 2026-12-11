@@ -339,3 +339,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1730. Proved propagation of straight generators along a whole interval of moving inflections without a time derivative or analytic continuation.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1726. Integrated exact circumferential speed through both pole returns and tested all five whole movies against the true initial metrics.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1719. The inward rolling balls exclude the eight-mark certificate of every aligned mirror height. All three aligned whole-shoulder fits miss the target. Quarter staggering changes the hard-disk separation.
