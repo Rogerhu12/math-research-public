@@ -1,0 +1,9 @@
+{
+  "directions": 384,
+  "bisections": 8,
+  "phases": [
+    ".86",
+    ".43",
+    "0"
+  ]
+}
