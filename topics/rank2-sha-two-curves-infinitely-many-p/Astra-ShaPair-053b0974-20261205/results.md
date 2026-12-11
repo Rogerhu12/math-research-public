@@ -535,3 +535,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.636.** [One dyadic sign for the genuine unary derivatives at all weights](results/R57-636.md). 解决R401末尾保留的符号相容性。四条实际一元theta导数在提取公共乘积后均在整个二进闭盘解析，因此各行相对R392平方根的符号只须以j=1校准一次。原两行和各自参考行的带符号比在所有权上同时成立。
 
 - **R57.637.** [Exact dyadic valuations and nonvanishing in every size for both original signed Hankel matrices](results/R57-637.md). 逐阶证明v₂D_N=5N²−2N+Σ_{k<N}(k+v₂(k!))−⌊N/2⌋。二项式基变换与R636带符号分支把归一化矩阵的最小赋值项变成相邻配对，奇数阶最后一项也为精确值。R634上界对所有阶数有效并再减log2。
+
+- **R57.638.** [A strict archimedean improvement for the original 219 Hankel determinants](results/R57-638.md). 由原219半周期变号，实直线算子的奇数维纤维行列式恒零。构造高斯衰减的核向量并投回原来模4的Hermite块，得正比例奇异值指数小。于是R634实处上界再减固定ηN²，未证常数足够。
