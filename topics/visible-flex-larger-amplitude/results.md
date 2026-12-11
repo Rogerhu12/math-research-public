@@ -39,3 +39,5 @@
 - [R2104](results/R2104-testing-both-shoulder-strips-from-the-true-original-waist.md) removes the numerical R2016 input by testing the entire shoulder from the original exact waist. The attained independent ratios fall to .697231 and .684716, so the outer-slice overload has not transferred to this original-boundary test.
 
 - [R2112](results/R2112-a-strict-continuum-overload-for-the-frozen-waist-and-the-true-repaired-caps.md) rigorously excludes a $c=3.014$ Codazzi–Gauss shoulder at each of the two critical times for the specified full R2016 Fourier waist trace and the true R2080 cap. The certified absolute load gaps exceed .1136 and .1271.
+
+- [R2108](results/R2108-a-physical-diameter-chord-and-curvature-thresholds-for-the-frozen-waist.md) proves $D_0>3.29174739$, hence the required reach forces both principal curvatures below 3.037901 in magnitude. The waist-only numerical thresholds exceed 3.30 on the finest grid. Four directed weights convert future flux gaps into bounds on required trace changes.
