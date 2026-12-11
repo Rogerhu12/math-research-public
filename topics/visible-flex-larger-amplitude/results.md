@@ -279,3 +279,5 @@
 - [R2068](results/R2068-an-exact-complete-balanced-cap-at-the-central-repaired-heights.md) proves full exact embedded polar disks for every time from t30 to t32 on the prescribed changed heights. A four-region directed proof including the pole certifies a strict Darboux barrier with gradient gap above .02537.
 
 - [R2191](results/R2191-affine-changes-of-both-images-cannot-repair-the-fourth-level-convex-hull.md) At 5/256 every fixed-label fourth-level convex choice has error greater than .446658 ppb after arbitrary independent affine changes of both images. A free common metric still leaves more than .223328 ppb.
+
+- [R2170](results/R2170-an-unconstrained-waist-marker-on-the-same-four-physical-sections.md) Releasing the waist coordinate changes the held spectral maxima by less than 4.2e-14 in all eight fits at four clocks and two resolutions.
