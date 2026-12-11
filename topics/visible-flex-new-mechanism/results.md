@@ -459,3 +459,5 @@
 - R940 已证明 [极点输运与实腰修正](results/R940-polar-orthogonal-frame-transport-with-exact-waist-jet-repair-and-a-global-metric-bound.md) 两个形场与一共同J即可精确拼腰极，Gauss与Codazzi残差两次积分给整球谱上界，不损导数。
 
 - [全332段法管可继承的仿射实物](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md#a-continuously-thick-affine-movie-with-a-lower-fixed-target-peak) 初径≤2.582792535、双签>.30239833/.57068196D₀，1416时同靶全谱峰.32192911→.31877619；正锥内仍有>.03471230的内蕴误差下界。
+
+- [同面积同总平均曲率的平行球实物与连续积分证法](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-balanced-signed-parallel-has-positive-finite-tube-and-marked-margins)。97时采样新r/D₀=.104988、初末径差.142058、双号2.67296/2.52980；原材图全谱.02270..45.66214。全时有向证与共同g分别推进。 [独立闭T²最近全管与登记下界](results/R940-a-saved-world-and-material-direction-lowers-both-extreme-registered-strains-on-the-ninth-torus.md#complete-normal-tube-for-the-changed-all-knot-world)属另一物。
