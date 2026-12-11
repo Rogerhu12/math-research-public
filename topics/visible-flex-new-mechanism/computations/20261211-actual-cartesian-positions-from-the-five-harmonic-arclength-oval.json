@@ -5,7 +5,7 @@
   "start_K": -0.25,
   "pole_curvature": 1.4904758947841807,
   "length": 2.285732426255858,
-  "R": 0.2982,
+  "R": 0.299,
   "knots": [
     0,
     0.008,
@@ -55,74 +55,46 @@
   ],
   "schedule": [
     {
-      "steps": 16,
-      "angles": 51,
-      "shift": 0.089,
+      "steps": 34,
+      "angles": 46,
       "off": [
-        0.049,
-        0.329,
-        0.669,
-        0.912
+        0.053,
+        0.321,
+        0.648,
+        0.885
       ],
-      "times": [
-        0,
-        0.125,
-        0.25,
-        0.375,
-        0.5,
-        0.625,
-        0.75,
-        0.875,
-        1
-      ],
-      "focus": 0.965,
-      "bend": 4.8,
-      "orient": 2,
-      "hinge": 0.0045,
-      "spec": 3.6,
-      "threshold": 0.015,
-      "price": 24,
-      "mu": 0.0014,
-      "slabs": 32
+      "shift": 0.257,
+      "spec": 2.3,
+      "threshold": 0.009,
+      "hinge": 0.005,
+      "price": 26,
+      "orient": 2.8,
+      "mu": 0.00012,
+      "bend": 3.5,
+      "focus": 0.964
     },
     {
-      "steps": 26,
-      "angles": 63,
-      "shift": 0.511,
+      "steps": 64,
+      "angles": 69,
       "off": [
-        0.022,
-        0.154,
-        0.429,
-        0.694,
-        0.955
+        0.012,
+        0.215,
+        0.492,
+        0.732,
+        0.951
       ],
-      "times": [
-        0,
-        0.075,
-        0.159,
-        0.25,
-        0.33333,
-        0.375,
-        0.45,
-        0.565,
-        0.643,
-        0.75,
-        0.849,
-        0.933,
-        1
-      ],
-      "focus": 0.972,
-      "bend": 5.3,
-      "orient": 2.2,
-      "hinge": 0.0032,
-      "spec": 4.4,
-      "threshold": 0.012,
-      "price": 26,
-      "mu": 0.00054,
-      "slabs": 36
+      "shift": 0.724,
+      "spec": 3.4,
+      "threshold": 0.005,
+      "hinge": 0.003,
+      "price": 30,
+      "orient": 3,
+      "mu": 0.000009,
+      "bend": 4.2,
+      "focus": 0.974
     }
   ],
-  "continuation": "Release 14 new physical arclength harmonics of the waist on the exact last stage, keeping the first cosine affine and the perimeter fixed. Reprice the full moving-relative spectra and all offset and focal checks at the interstitial times and the previously missed first waist segment. Use local column contractions for the normal matrix.",
+  "continuation": "Continue the last 42-step physical fields at both ends. Free the shared Gaussian pole determinant. Keep the full arclength marking and both witnesses. Eliminate every component of the common material tensor exactly by the arithmetic mean of the real endpoint first forms. Differentiate both sides, including the comparison, while imposing the actual curvature and cylindrical tests at R=.299. This run tests the end pair only.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -152,7 +124,10 @@
     0.24367155,
     3.010934041140854,
     2.8979271113514886,
-    2.7397174
+    2.7397174,
+    0.00495,
+    2.85272,
+    2.87533
   ],
   "ys": [
     0.069749,
@@ -176,9 +151,12 @@
     0.00782,
     0.0093,
     0.17025,
-    0.199857
+    0.199857,
+    0.012081,
+    0.078731,
+    0.093953
   ],
-  "outer": 1.487,
+  "outer": 1.4875,
   "speed_knots": [
     0,
     0.032,
@@ -199,15 +177,15 @@
   ],
   "sources": [
     {
+      "id": 16547128572,
+      "zip": "072be05f63a39ed38aa21d45a8c15f1f1152feded748fbf0f28efe446a172512",
       "input": "annulus/direct-1.npz",
-      "sha": "d546590128e0fd594bfba50915ee5702288e295f36c99a0ec29f2bc65c5e9a2d",
-      "id": 16542143545,
-      "zip": "287d27f60de5d8dda0fe26a2b70575fabfbb3561291f6748a590f30447cf288d"
+      "sha": "9640b8c9d92bb83bc543c88bccf3576820aeb4ecd0a00b6f430ec1a1bc029b69"
     }
   ],
   "gap": 0.8988,
-  "turn_weight": 15,
-  "gap_weight": 1480,
+  "turn_weight": 13,
+  "gap_weight": 2500,
   "source_knots": [
     0,
     0.008,
@@ -246,5 +224,5 @@
     1
   ],
   "odd_terms": 5,
-  "chunk": 480
+  "chunk": 380
 }
