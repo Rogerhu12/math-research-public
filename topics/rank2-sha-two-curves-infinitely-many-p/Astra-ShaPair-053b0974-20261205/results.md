@@ -435,3 +435,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.586.** [The fourth denominator after inversion, its exact height, and arbitrarily bad content](results/R57-586.md). 两次换分母中间取倒数，第四个分母必为高斯整数，有精确的实线性高度乘法公式。即使原三分母都是素元，第四角也可被任意高的固定奇素数幂整除。例子未要求中间分母最大。
 
 - **R57.587.** [Arbitrarily high strict peaks at nonzero values with a nonprimitive opposite denominator](results/R57-587.md). 在每条原始行上，能保持路径权非零且使中间分母按普通长度和实线性高度都比两端大任意倍，而第四角为任意大固定分裂素数的无界次幂。故严格峰与非零性合用仍不足以保证第四角可作分母。
+
+- **R57.588.** [A second projective period using a new common factor on the two sides of inversion](results/R57-588.md). 记 G(a,j)=W(fa/n)，固定旧射线且 n̄/n≡−j mod a。其值只依赖 j mod a；固定 j 时在互素范围内又只依赖 a 模 4(N(j)−1) 的射影类。通过另选公因子使两个中间分母同时合格，覆盖全部原单位下标。
