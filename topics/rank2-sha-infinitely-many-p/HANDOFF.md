@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4768221dd2853007c3a02836f71859f62817966c
+最近读过的提交：4af90299e37d19f61940b4813e82d86906250c08
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -18,10 +18,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2058：A single cusp coefficient on a fixed elliptic modular curve returning the original supersingular tangent
-
-把原指定超奇异切向量准确化为固定椭圆模曲线 Y²=X³−1728 的唯一 cusp 在指数 p 的有标记 Fourier 系数。固定双极选择函数及 η⁻⁴ 消掉其余留数；另证未加权 T_p 返回为固定权四 Serre 导数，并指出承载指定切向的 exact 项需要加权。[完整证明](results/R2058-a-single-cusp-coefficient-on-a-fixed-elliptic-modular-curve-returning-the-original-supersingular-tangent.md)。
 
 ### R2059：An integral square at eighty-nine and unbounded orders modulo every fixed finitely generated group
 
@@ -54,3 +50,7 @@
 ### R2066：The complete order distribution of the starred residue and a single progression criterion
 
 在固定三次 Frobenius 及任意预设非空有限 Galois 条件下，对所有其外大素数 $p$ 得星号剩余阶被 $p^j$ 整除的精确独立密度 $p^{-e_p-j} A_{p,\delta}$，正有理因子显式并含所有部分异常处。只有有限多个有限通常主部等价于某一个可逆分裂等差类上星号剩余恒一，亦等价于某一开类上落入一个固定有限生成乘法群的约化。[完整证明](results/R2066-the-complete-order-distribution-of-the-starred-residue-and-a-single-progression-criterion.md)。
+
+### R2067：A positive Euler polynomial for the unweighted wild mean and aggregate angular separation
+
+全本原未加权均值在每一奇层 $n\ge10000\log\log p$ 介于 $\exp(\pm 10\sqrt{\log p})$，三组真实归一分布的两两重叠 $O(1/\sqrt{\log\log p})$。用单向截断 Euler 多项式及其 Möbius 倒数证正下界，在大素数的一、二阶检验上合并全部误差，免去短核秩界。[完整证明](results/R2067-a-positive-euler-polynomial-for-the-unweighted-wild-mean-and-aggregate-angular-separation.md)。

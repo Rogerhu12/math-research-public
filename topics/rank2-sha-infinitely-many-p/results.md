@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2067（A positive Euler polynomial for the unweighted wild mean and aggregate angular separation）**。全本原未加权均值在每一奇层 $n\ge10000\log\log p$ 介于 $\exp(\pm 10\sqrt{\log p})$，三组真实归一分布的两两重叠 $O(1/\sqrt{\log\log p})$。用单向截断 Euler 多项式及其 Möbius 倒数证正下界，在大素数的一、二阶检验上合并全部误差，免去短核秩界。[完整证明](results/R2067-a-positive-euler-polynomial-for-the-unweighted-wild-mean-and-aggregate-angular-separation.md)。
+
 - **R2066（The complete order distribution of the starred residue and a single progression criterion）**。在固定三次 Frobenius 及任意预设非空有限 Galois 条件下，对所有其外大素数 $p$ 得星号剩余阶被 $p^j$ 整除的精确独立密度 $p^{-e_p-j} A_{p,\delta}$，正有理因子显式并含所有部分异常处。只有有限多个有限通常主部等价于某一个可逆分裂等差类上星号剩余恒一，亦等价于某一开类上落入一个固定有限生成乘法群的约化。[完整证明](results/R2066-the-complete-order-distribution-of-the-starred-residue-and-a-single-progression-criterion.md)。
 
 - **R2065（Simultaneous Hasse ideals and a nonzero discriminant determinant of the original harmonic rows）**。原整谐多项式在每个普通与惯性素位都满足 (p,T_p) 的全阶理想整除，并有显式 Smith 坐标。取 R=ℓ+4（ℓ 分裂）可限制全部特征零根的重数，构造同一非零 Sylvester 判别式系数，含外分母的归一对数范数介于 R²logR/12−O(R²) 与 R²logR/6+O(R²)。[完整证明](results/R2065-simultaneous-hasse-ideals-and-a-nonzero-discriminant-determinant-of-the-original-harmonic-rows.md)。
