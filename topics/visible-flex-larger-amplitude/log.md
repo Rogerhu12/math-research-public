@@ -361,3 +361,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1733. matches two moving upper platforms over the full clock by an isometric bridge. Both vertical sides fail different closed-surface tests.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1742. Integrated a whole sliding nonplanar geodesic strip and localized metric and curvature defects on six closed reversed-time returns.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1728. Optimized one mixed angular material metric together with the frame curvatures, checked nonconstant inversion independently, and measured both sides of the actual developed interface.
