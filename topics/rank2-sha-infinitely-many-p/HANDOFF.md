@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：fe461241d573478af87b0dbebbdf482613ed4d8e
+最近读过的提交：de6a6842e614cc898fb1f11ae63c6213609e5ac8
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,10 @@
 
 ## 新增数学结论
 
-### R2176：Arbitrary-depth simultaneous capitulation of prescribed original classes in two-generator tame fields
-
-固定 E225 大分裂 p，任意精度 P 的整个通常 Sha[P] 在次数 P² 的反射域主化，所有混合短 Smith 原类在全深循环单轴得到确切 WC 根，全部真 MW 整格直和、迹与截断可核查。两种精度时降低次数到前两大阶之积。[完整证明](results/R2176-arbitrary-depth-simultaneous-capitulation-of-prescribed-original-classes-in-two-generator-tame-fields.md)。
-
 ### R2178：One profinitely dense set of rational marked points and its unramified pro-$p$ path information at every large ordinary prime
 
 同一个有理标点集 D 在整个 profinite Mordell–Weil 格中稠密。每个充分大普通 p，D 的完整 pro-p 路径群胚在切基点域上与相应未分歧塔的交恰等于经典 Kummer 域的相交。R2165 密度一坏 p 的指数级中央范数秩仍保持。[完整证明](results/R2178-one-profinitely-dense-set-of-rational-marked-points-and-its-unramified-pro-p-path-information-at-every-large-ordinary-prime.md)。
+
+### R2179：An everywhere unramified cyclic extension killing the entire ordinary truncation over the middle field
+
+横对角中域 D 的 Sel_p 来自原群，每个有限 Smith 长度加 m、可除余秩不变。处处未分歧的循环 P 扩张 U/D 的完整 WC 核是 $\Sha(E/D)[P]$。中间迹给保持 Cassels–Tate 配对的规范整单射，原有限约化群在顶层成为正交直和项。[完整证明](results/R2179-an-everywhere-unramified-cyclic-extension-killing-the-entire-ordinary-truncation-over-the-middle-field.md)。
