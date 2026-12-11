@@ -51,3 +51,20 @@ Here the positive central slope and \(s\le1\) give \(\int_{\rm center}\nu^2\,ds\
  0.390[b^2+bt+t^2/3]+1.425(0.003)^2\}<0.03511 .
 \]
 All these numerical comparisons are rational after squaring positive factors. Even at one ppm, \(2\sqrt{1.000001(1.425+0.03511)^2-1.425^2}<0.637\), hence the ratio is below \(0.179\). The obstruction persists under small changes of the slope profile by continuity of \(L\). In particular one may take the all-frequency profile corrections and nonzero branch parameter sufficiently small for the exclusion to hold on each resulting frozen metric. The previously proved positive marked and unmarked motions still hold. For a different freely chosen radial metric the test uses its own full \(L\), its actual fixed circle, and its exterior. [Compact two-mode sphere](R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md).
+
+
+## A different short-radius reference leaves more than 0.16 of intrinsic meridian excess
+
+One can keep the same certified central profile, while changing the metric to pass the two length tests with room. Take \(R=1.06,\ a=0.04,\ \rho=0.29,\ H=0.42,\ \eta=0.001\). Put the main slope excursion on the *inner* side of the unchanged central interval. The central left normal slope is \(q=1/\sqrt{17}\). Starting outside the inner flat disk, raise the normal slope from zero to \(p=0.94\) and lower it to \(q\), with absolute speed \(m=3.4\) in radius. The ideal piecewise linear profile has width, height gain and excess
+\[
+ W=(2p-q)/m<0.482,\quad
+ h=[2(1-\sqrt{1-p^2})-(1-\sqrt{1-q^2})]/m<0.38,
+\]
+\[
+ E_{\rm in}=[2(\arcsin p-p)-(\arcsin q-q)]/m>0.163 .
+\]
+For the last inequality use \(\sin(1.22)<0.94,\ \sin(0.246)>q>0.2425\), for example by alternating Taylor bounds. The available inner interval has width greater than \(0.4981\). There is slack to insert a weak positive layer and match the actual central germ. The corners can be smoothed with the same strict derivative budget \(1/0.29>3.44\): smooth the peak by convolution, blend the *derivative* at the germ by a convex cutoff on a shrinking collar, and adjust the length of a constant-slope leg to match its prescribed end value. Its derivative of the end value with respect to that length has magnitude \(m\). The height and excess integrals converge because all slopes stay bounded away from one. Stay at a microscopic positive slope on unused intervals; on the outer width \(0.06\) taper the already sub-\(0.001\) terminal slope to its actual flat end. Take the smoothings and weak layers small enough that \(E>0.16\) and \(h_{\rm total}<0.41\), including the central height below \(0.019300\). The bounds \(|\nu'|<1/\rho\) and \(\nu(0)=0\) also give \(|\nu(s)|/s<1/\rho\). The closure at the start of this article now gives an actual smooth reference of reach at least \(0.29\), with
+\[
+ D\le0.58+\sqrt{(2.122)^2+0.42^2}<2.744.
+\]
+This specifies a new intrinsic radial metric. Its opposite-radius upper bound is above \(1.20\). The prior small-inner-port upper bound is above \(1.03\), both above \(0.30(2.744)\); here one substitutes the *lower* excess \(0.16\) into the increasing right sides of those upper-bound formulas solely to test the formulas. The rotational embedding itself gives zero motion. The central transfer data are unchanged, but crossing this large inner lobe changes the two natural lines. A finite-amplitude branch requires its own matching, physical embedding, tube and attained displacement. Old nonlinear coefficients do not apply to this reference.
