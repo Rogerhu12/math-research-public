@@ -375,3 +375,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 同一真实闭球上的非旋转等距极盘](results/R634-actual-nonrotational-isometric-polar-cores-of-prescribed-meridional-radii.md)，原双根体与两正领不动，南 .20、北 .09 的完整极盘全角等距，曲率面积在整球精确。
 
 - **已证明** [R634 原非线性极盘与独立宏观等距环并存](results/R634-two-original-isometric-pole-disks-and-larger-independent-isometric-annuli.md)，同一闭球保留原两极及南 [.0203,.20]、北 [.0108,.09] 的非旋转整角等距环。
+
+- **已证明** [R634 两个原极盘的真实定量外延](results/R634-quantitative-outward-isometric-continuation-of-the-original-two-pole-disks.md)，原 R607 非线性盘各向外精确延拓 .00325 共形时间，南北增加经长分别>.0000594、.0000315。
