@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-the-actual-rational-torsion-correction-realizing-the-unramified-b2-heisenberg-layer",
+  "summary": "指定实际三分点 Q 的唯一非歧修正为 Q+sP，其中 s=overline((9Z)^−1)。其真实三除域即实现所需非歧 Heisenberg 层，深处原三除域已完全分裂，浅处原惯性恰为三阶。两支修正之和精确等于原块 −T(S₀)^3/9 的剩余值。",
+  "gap": "两支修正相消等价于实际块再深一个形式层，现有 ΣS_j=0 不迫此条件。仍需真实 Hecke 对应的更精确三进展开或另一个统一全局约束。",
+  "more": "追踪同一点两支修正的相容性，同时推进明确 p 主下降与变化类群的相互作用。",
+  "msg": "realize the B2 unramified Heisenberg field by an explicit actual rational third"
+ }
+]
