@@ -1,7 +1,7 @@
 """Restore byte-exact legacy source from readable line edits.
 
 The original source is assembled and verified before it is compiled.
-Only historical independent sources without referenced hash or loader pins
+Only historical independent sources without executable hash or loader pins
 are shared. No scientific budget is executed by this restoration module.
 """
 from pathlib import Path
