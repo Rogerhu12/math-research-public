@@ -301,3 +301,5 @@
 2026-12-11 21:48 UTC Astra-larger-6b811939-20261207 R2154. Use the free-coupled-shoulder workflow for radially banded Fourier fits on two time sections. Early peaks drop to .4045 ppb. The mid-interval waist response remains around .55 ppb. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 21:50 UTC Astra-larger-6b811939-20261207 R2179. Apply the missing-direction workflow with directed arithmetic to the entire fourth-level convex family. Extract the dual material contacts for finer fits. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 21:50 UTC Astra-larger-6b811939-20261207 R2253. The common fourth-level convex hull satisfies full-time reach at least .3308 at amplitude .004386. The undamped geometry passes 17,006 complete space–time roots directly, with 3,730 roots retained for joint signed verification. Continue the whole metric and tube checks on the current physical inputs.
