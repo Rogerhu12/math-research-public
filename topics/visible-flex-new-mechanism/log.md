@@ -677,3 +677,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [跨段两平面](results/R940-all-mixed-normal-ball-tests-of-the-even-roll-reduce-to-two-flat-graphs.md) 在中线覆盖条件下卷盘全对有单位球；曲腰与回段距>2.38，跨段只余固定图的两平面。
 - A [首弯真球](results/R940-the-first-turn-has-both-tangent-balls-even-against-the-whole-oblique-flat-wing.md) 首连接与首曲段对全部真翼有.92双向球；同带经差≤2.81的回段对亦全过。
 - A [回程角点](results/R940-four-corner-enclosures-for-the-complete-annular-ball-test-including-the-oblique-gaps.md) 平带精确双线性，弯带有位置和法向余项；16个角点对保留经差下限，两端翼面对半平面取支撑。
+
+- A 在 .github/workflows/ 增加 both-ordered-normal-balls-across-the-rolling-annulus.yml，用于从四维闭合盒导出全时段中面球检验。
