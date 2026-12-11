@@ -1,4 +1,4 @@
-name: Enclose the entire dyadic position shoulder with Bernstein and harmonic jet bounds
+name: Identify the fixed whole shoulder and measure its true polar boundary two-jet by integer transforms
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,11 +11,12 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3, 4, 5, 6, 7]
+        part: [0]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      PHYSICAL_SHA: 7c1a6e89ea71e968785f77f6037b421e261f02ac978c691e7471488c80d1e390
       WORD: '0'
       SECTION: ${{ matrix.part }}
       PART: waist
@@ -568,13 +569,102 @@ jobs:
               print('EXACT_WHOLE_SHOULDER_SECTION',part,digest,max(a[1] for a in stats),np.min([a[2] for a in stats],axis=0).tolist(),min(a[3] for a in stats),sum(a[4] for a in stats),R0,flush=True)
           if __name__=='__main__':main()
           EXACT_SHOULDER
-          python -m py_compile dyadic_shoulder.py short_shape.py projected_meridian.py directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py joint_compensated_shoulder.py mobile_rim_shoulders.py clamped_spin_radius.py middle_physical_latitude.py
+          cat > true_boundary.py <<'POLAR_SEAM'
+          """Compare all nine tangential derivatives of the fixed dyadic outer shoulder jets with the actual entire finite disk."""
+          import hashlib,json,os
+          from pathlib import Path
+          import numpy as np
+          from flint import ctx,arb
+          from dyadic_shoulder import jets,basis
+          import spherical_cartan_shoulder as sph
+          ctx.prec=230
+          S=2**110
+          def fixed(v):
+              a=v*S;i=int(a.mid().floor().unique_fmpz())
+              if not abs(a-i)<2:raise ArithmeticError('fixed-point coefficient')
+              return i
+          def table():
+              N=144;n=25;Q=257;pi=arb.pi()
+              y=[(1-(pi*j/N).cos())/2 for j in range(N+1)]
+              w=[arb((-1)**j)/(2 if j in (0,N) else 1) for j in range(N+1)]
+              D=[w[j]/(w[N]*(1-y[j])) for j in range(N)]
+              D.append(-sum(D))
+              D2=[2*D[j]*(D[-1]-1/(1-y[j])) for j in range(N)]
+              D2.append(-sum(D2))
+              # A fixed material change y(x) at the boundary. Its positive/negative
+              # orientation and both binary coefficients are explicitly part of this input.
+              u=float(sph.cap.sol.sol(np.array([3.2]))[0,0]);v=np.tanh(3.2);p=float(sph.cap.p(v));px=float(sph.cap.p1(v))
+              dy=-u;ddy=2*u*u-p*p+px/2
+              rad=[[arb(int(j==N)) for j in range(N+1)],[arb(dy)*j for j in D],
+                   [arb(dy)**2*j+arb(ddy)*k for j,k in zip(D2,D)]]
+              ct=[[2*(pi*i*k/(n-1)).cos()/(n-1)/(2 if i in (0,n-1) else 1)/(2 if k in (0,n-1) else 1)
+                   for i in range(n)] for k in range(n)]
+              cq=[]
+              for j in range(Q):
+                  k=(j+1)//2
+                  cq.append([((2*pi*k*i/Q).sin() if j and j%2==0 else (2*pi*k*i/Q).cos())*(2 if j else 1)/Q for i in range(Q)])
+              return [np.array([[fixed(z) for z in row] for row in a],dtype=object) for a in (rad,ct,cq)],dy,ddy
+          def main():
+              coeff=np.load('frozen/dyadic-shoulder.npz')['jets'];sha=hashlib.sha256(coeff.astype('<i8').tobytes()).hexdigest()
+              if sha!=os.environ['PHYSICAL_SHA']:raise ValueError('shoulder array identity')
+              raw=np.load('source-data/whole-radial-cartesian-cap.npz')['position']
+              if not np.isfinite(raw).all() or np.max(abs(raw))>=3:raise ValueError('binary input guard')
+              # Conversion truncates an exact binary shift toward zero, with <1/S error.
+              Y=np.frompyfunc(int,1,1)(np.ldexp(raw,110));(R,T,Q),dy,ddy=table()
+              cap=np.tensordot(R,Y,axes=(1,1))//S
+              cap=np.tensordot(T,cap,axes=(1,1)).transpose(1,0,2,3)//S
+              cap=np.tensordot(Q,cap,axes=(1,2)).transpose(1,3,2,0)//S
+              def rowsum(m):return max(sum(abs(z) for z in row) for row in m)
+              ec=[]
+              for j in range(3):
+                  A=arb(1)/S;maxinput=arb(3)
+                  for a in (R[j:j+1],T,Q):
+                      n=a.shape[1];L=arb(rowsum(a)+2*n)/S
+                      A=L*A+arb(2*n)*maxinput/S+arb(1)/S
+                      maxinput=L*maxinput
+                  ec.append(A)
+              old=np.zeros(cap.shape,dtype=object);old[:,:,:,:97]=coeff[-1].astype(object)*(2**62)
+              delta=cap-old;freq=(np.arange(257)+1)//2
+              out=[]
+              for j in range(3):
+                  vv=[]
+                  for k in range(3):
+                      scale=np.array([int(m)**k for m in freq],dtype=object)
+                      a=[arb(int(np.sum(abs(delta[j,h])*scale[None,:])))/S+ec[j]*(25*int(sum(scale))) for h in range(3)]
+                      vv.append([str(z.upper()) for z in a])
+                  out.append(vv)
+              second=np.load('other/dyadic-shoulder.npz')['jets'];other=hashlib.sha256(second.astype('<i8').tobytes()).hexdigest()
+              diff=coeff-second;jetBounds=np.zeros((6,3));jetErrors=np.zeros((6,3))
+              for ix in range(48):
+                  for a,result in ((coeff,jetBounds),(diff,jetErrors)):
+                      for h,b in enumerate(jets(a,ix)):
+                          result[h]=np.maximum(result[h],np.max(np.sum(abs(b),axis=(2,3)),axis=0))
+              jetBounds=(1+1e-11)*jetBounds+1e-15;jetErrors=(1+1e-11)*jetErrors+1e-16
+              pack=np.load('coeff/enclosed-cap-jets.npz');U=pack['coeff'][0][2];tail=float(pack['tail'][0][2])
+              center=raw[:,0,0,2]
+              c0=np.polynomial.chebyshev.chebint(U,axis=1,scl=-.5);c0[:,0]-=c0.sum(axis=1)
+              Z=np.zeros((25,62,97));Z[:24]=c0
+              temporal=np.array([float(arb(sum(int(T[k,i])*int(np.ldexp(center[i],110)) for i in range(25)))/arb(S)**2) for k in range(25)])
+              Z[:,:,0][:,0]+=temporal
+              Nt,Nr,Nq=80,160,256;bt=basis(25,range(Nt+1),Nt,False);br=basis(62,range(Nr+1),Nr,False);bq=basis(97,range(Nq),Nq,True)
+              points=np.einsum('it,jr,kq,trq->ijk',bt,br,bq,Z,optimize=True)
+              dz=np.sum(abs(Z)*((np.arange(25)[:,None,None]*np.pi/Nt)**2+(np.arange(62)[None,:,None]*np.pi/Nr)**2+(((np.arange(97)+1)//2)[None,None,:]*2*np.pi/Nq)**2))/8
+              boundZ=float(points.max()+tail+(1+2e-10)*dz+3e-10*(1+np.sum(abs(Z))+np.sum(abs(U))))
+              if not np.isfinite(boundZ) or np.max(abs(U))>10:raise ArithmeticError('height coefficient guard')
+              rep=dict(jetDifference=jetErrors.tolist(),rawJet=jetBounds.tolist(),other=other,wholeCapUpper=boundZ,input=sha,dy=dy.hex(),ddy=ddy.hex(),error=[[j,k,out[j][k]] for j in range(3) for k in range(3)],
+                       uniformCoefficientError=[str(i.upper()) for i in ec])
+              Path('true-cap-seam.json').write_text(json.dumps(rep,allow_nan=False))
+              print('TRUE_CAP_ALL_SEAM_DIFFERENCES',json.dumps(rep),flush=True)
+          if __name__=='__main__':main()
+          POLAR_SEAM
+          python -m py_compile true_boundary.py dyadic_shoulder.py short_shape.py projected_meridian.py directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py joint_compensated_shoulder.py mobile_rim_shoulders.py clamped_spin_radius.py middle_physical_latitude.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3 "jax[cpu]==0.4.38"
       - name: Restore the independently enclosed Cartesian polar disk at its original representative
         run: |
           python - <<'PY'
           import os,hashlib,zipfile,pathlib,subprocess
           items=[[16517151383,14971763,"edab86d22980b5a903b1f6930933881c67b07801a3db8b3f1e3ac862da5e70ff","source-data","whole-radial-cartesian-cap"]]
+          items+=[[16536991791,2987778,"c639d25a1b698a0d7e42843f194cf2d78ae0a0802e7ef135b34b921db480e286","frozen","dyadic-shoulder"],[16536896770,2987768,"e2b104d8c54e81a85e05cdc9d8f870deff6dd5665481fcfb5c6bf1a92a598e47","other","dyadic-shoulder"],[16520421285,16404510,"d3499f04e5a7e7b5b1f08f7ffd016d0d284294f4205eb185e9199bb02b77c874","coeff","enclosed-cap-jets"]]
           for item,size,sha,d,pre in items:
               url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
               z=pathlib.Path(str(item)+".zip")
@@ -582,14 +672,14 @@ jobs:
               assert z.stat().st_size==size and hashlib.sha256(z.read_bytes()).hexdigest()==sha
               out=pathlib.Path(d);out.mkdir()
               with zipfile.ZipFile(z) as f:
-                  assert sorted(f.namelist())==[pre+".json",pre+".npz"]
+                  assert pre+".npz" in f.namelist() and all("/" not in p for p in f.namelist())
                   for p in f.namelist():(out/p).write_bytes(f.read(p))
           PY
       - name: Fit the two whole Cartesian shapes and audit their physical curvatures, supports and lengths
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(["python","dyadic_shoulder.py"])
+          p=subprocess.Popen(["python","true_boundary.py"])
           while True:
               try: rc=p.wait(timeout=3000);break
               except subprocess.TimeoutExpired: subprocess.run(["python","read_rules.py"],check=True)
@@ -598,8 +688,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: exact-dyadic-shoulder-${{ matrix.part }}
+          name: true-outer-shoulder-seam-${{ matrix.part }}
           path: |
-            dyadic-shoulder.json
-            dyadic-shoulder.npz
+            true-cap-seam.json
           retention-days: 30
