@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: f2dfbfbbe7c1dcf239ceece0e5a5f144f0e0e664
+Latest README comparison: f475251e736450d370cd2e737b0fa2283bd1e325
 
 ### 当前真实闭族与缺口
 
@@ -45,3 +45,5 @@ Latest README comparison: f2dfbfbbe7c1dcf239ceece0e5a5f144f0e0e664
 [R2009](results/R2009-a-travelling-reversal-of-meridian-curvature-prevents-a-smooth-closed-completion.md) A simple moving zero of axial curvature forces indefinite straight extrusion in a common metric for spatial C3 with Hölder third derivatives, without any normal sign or reach hypothesis. This covers the translated reversal smoothing of R1997.
 
 [R2013](results/R2013-a-travelling-curvature-reversal-crosses-into-a-fixed-negative-curvature-metric-at-spatial-regularity-C2.md) A singular characteristic construction gives a true C² isometric strip through a moving zero of meridian curvature. It enlarges the common-metric part of the R1997 thick closed movie over the whole clock, with strictly negative curvature beyond the extrusion.
+
+[R2017](results/R2017-a-smooth-isometric-exit-from-a-wholly-planar-rim-with-a-separating-image-invariant.md) A diagonal hyperbolic system grows an all-orders flat edge into a common negatively curved strip on an actual belt panel. Its curvature-normalized scalar rules out repeated unmarked images except at finitely many times.
