@@ -232,3 +232,5 @@
 - [R1712](results/R1712-a-nonlinear-right-inverse-for-the-complete-low-angular-metric-on-a-physical-middle-cylinder.md) solves the nonlinear three-row projected metric on a full middle cylinder and develops the exact fixed-metric waist through two physical macroscopic paths.
 
 - [R1716](results/R1716-one-analytic-longitude-clock-separates-every-finite-angular-order-on-the-same-physical-sphere.md) uses one material longitude clock on the same closed physical family to solve each finite angular projection of its entire middle-cylinder metric.
+
+- [R1706](results/R1706-a-moving-enneper-disk-crosses-every-closed-analytic-panel-boundary-in-any-genus.md) propagates even a short Enneper phase interval through arbitrary closed smooth seams of analytically extendible image pieces, in any genus with unrestricted common metric. For analytic seams infinitely many phases suffice. With extra jet continuity a quarter turn also permits vertices.
