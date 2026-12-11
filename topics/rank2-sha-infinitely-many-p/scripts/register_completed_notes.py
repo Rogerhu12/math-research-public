@@ -517,6 +517,36 @@ if request.get("read_fixed_twist_data") is True:
     checked.check_returncode()
     save_latest_revision("fixed-twist-source-read", head, when)
 
+
+# Locate prior proofs of the fixed half-integral theta identities.
+if request.get("locate_half_integral_theta") is True:
+    head, when = pull()
+    print("HALF_THETA_START", flush=True)
+    pattern = re.compile(
+        r"rankin.{0,5}cohen|unary theta|theta cycle|theta-cycle|coval?riant derivative"
+        r"|half.integral weight|normalized derivatives?|corrected derivative"
+        r"|cohen bracket|bol.s identity|一元.{0,5}theta|半整数权", re.I
+    )
+    count = 0
+    for filename in sorted((TOPIC / "notes").glob("*.md")):
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}-[a-z0-9-]+\.md", filename.name):
+            continue
+        if filename.is_symlink() or not filename.is_file():
+            continue
+        matches = []
+        for number, line in enumerate(filename.read_text().splitlines(), 1):
+            found = pattern.search(line)
+            if found:
+                matches.append((number, line[max(0,found.start()-95):found.end()+150]))
+        if not matches:
+            continue
+        print("HALF_THETA_NOTE", filename.name, len(matches))
+        for number, content in matches[:2]:
+            print("HALF_THETA_LINE", number, content)
+        count += len(matches)
+    print("HALF_THETA_END", count, flush=True)
+    save_latest_revision("half-theta-reading", head, when)
+
 for item in request.get("entries", []):
     number = int(item["number"])
     head, when = pull()
