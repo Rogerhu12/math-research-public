@@ -310,3 +310,5 @@
 - A [隐式全导与稳定法矩阵](results/R940-corrected-implicit-physical-derivatives-and-normal-matrices-on-the-actual-registered-cap.md) 先合真实修正导再平方，负谱−.00068回至−3.23e−15内，独立三相材料谱仍.474。时间样条可严格包含原场。
 
 - A 在 .github/workflows/ 增加 analytic-oval-free-regular-material-angle.yml，用于实际新材料角必须有非零腰二喷，极点允许二阶项。恢复原物及全部势后价三分量和双侧谱。。
+
+- A [腰角二喷与自由材料角](results/R940-the-exact-waist-angle-second-derivative-and-a-free-regular-material-angle-on-the-actual-cap.md) 实腰必有Θuu=−K₀D²ρa/C，原直接钟遗漏。以自由角及势的三个一阶分量直接求相对双谱，保极点与双整体。
