@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2053（A positive circular unit giving the exact anticyclotomic descent of the three primitive CM central values）**。对每个惯 p 以正圆单位逐层给出原反圆分域的精确 Kummer 生成元，付清惯性变号、首层本原性及全层互反定向。三条原 CM 中央值除以同一单位根后进入实圆分域，有限除子整降并成为主理想。[完整证明](results/R2053-a-positive-circular-unit-giving-the-exact-anticyclotomic-descent-of-the-three-primitive-cm-central-values.md)。
+
 - **R2052（An integral Rankin–Cohen form returning the original divided digit at the supersingular CM point）**。构造真正整的权 7p+2 Rankin–Cohen 模形式，全部 Fourier 展开仅用固定权七 CM 形式、Euler 差及五个 p-单位原函数。除六次 Hasse 后在原超奇异 CM 整局部环正则，取值估值精确等于 v_p(u_(p+1)(C))−1；其未除 Hasse 的截面在完整超奇异除子上另有无条件非零点。[完整证明](results/R2052-an-integral-rankin-cohen-form-returning-the-original-divided-digit-at-the-supersingular-cm-point.md)。
 
 - **R2051（The directed norm-one product and independence from any fixed list of algebraic units）**。用同一整数旧表构造 $Q_s=\prod_{Na+Nb=s,ab\ne0} b^{w(a,b;\pi)}$，有 $NQ_s=1$ 且 $Q_s^2=Z_s^{12}$ 于所选剩余域，列出各分裂素位的实际模形式系数。固定任意有限非扭代数数表，借紧 Poincaré 提升的满 Heisenberg 交换子与常数 Kummer 独立性，可迫 $Z_s,Z_s^*$ 都为 $p$ 次幂而候选及所有共轭无一为之。反向可迫常数全是 $p^h$ 次幂、真实 $H_s$ 为单位，若该主部有限则真表读数的阶有无界 $p$ 部分。[完整证明](results/R2051-the-directed-norm-one-product-and-independence-from-any-fixed-list-of-algebraic-units.md)。

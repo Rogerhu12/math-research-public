@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：398d86537dd9c8e95fbaa656390ca1b17f00bc9d
+最近读过的提交：e8333b500a6e0d41974f738b94869acdcd5044d8
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -17,10 +17,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2044：Transcendence of the original wild companion quotient over all group elements and the energy of its integral differences
-
-对每个保留的惯研究素数，真实 Θ、算术标记 F₀ 和 V 各自超越于所有群元素生成的未完备群环分式域，且 1、ΘΘ†、V 在该域上线性独立。原 j 次规范反差分的真实中央值权二次矩发散，在固定分裂 Frobenius 方向有 E^(2j−1) 的一致下界。[完整证明](results/R2044-transcendence-of-the-original-wild-companion-quotient-over-all-group-elements-and-the-energy-of-its-integral-differences.md)。
 
 ### R2045：A single Poincaré fiber at every split auxiliary including partially anomalous places
 
@@ -53,3 +49,7 @@
 ### R2052：An integral Rankin–Cohen form returning the original divided digit at the supersingular CM point
 
 构造真正整的权 7p+2 Rankin–Cohen 模形式，全部 Fourier 展开仅用固定权七 CM 形式、Euler 差及五个 p-单位原函数。除六次 Hasse 后在原超奇异 CM 整局部环正则，取值估值精确等于 v_p(u_(p+1)(C))−1；其未除 Hasse 的截面在完整超奇异除子上另有无条件非零点。[完整证明](results/R2052-an-integral-rankin-cohen-form-returning-the-original-divided-digit-at-the-supersingular-cm-point.md)。
+
+### R2053：A positive circular unit giving the exact anticyclotomic descent of the three primitive CM central values
+
+对每个惯 p 以正圆单位逐层给出原反圆分域的精确 Kummer 生成元，付清惯性变号、首层本原性及全层互反定向。三条原 CM 中央值除以同一单位根后进入实圆分域，有限除子整降并成为主理想。[完整证明](results/R2053-a-positive-circular-unit-giving-the-exact-anticyclotomic-descent-of-the-three-primitive-cm-central-values.md)。
