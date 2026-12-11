@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-a-generic-supersingular-local-point-with-both-legendre-parameters-pth-powers**（已证明）：[完整证明](results/R2119-a-generic-supersingular-local-point-with-both-legendre-parameters-pth-powers.md)。精确有限域计算在 p=937、j≡882 处给出超奇且非 0、1728 的完整六点轨道，同时满足有限对数为零。由 Teichmüller 提升构造真正的 Q_p 局部点，其两个 Legendre 参数均为未分歧二次域中的 p 次幂，局部 p 像仍在非分裂正规化子。
+
 - **R2119-uniform-height-and-matched-pole-mass-on-the-zero-legendre-kummer-branch**（已证明）：[完整证明](results/R2119-uniform-height-and-matched-pole-mass-on-the-zero-legendre-kummer-branch.md)。在所有变化的实际二分点域上，Legendre 两参数同时为 p 次幂时有 log⁺|J|≪(1+H/p)log p。原分母除 O(H/p+1) 的质量外都在二分点域无歧、与 Cartan 同号且深度为 2p 倍数的素数上，故这些素数承载 (1−O(log p/p))H，并排除大 p 的整 j 零 Kummer 支。
 
 - **R2119-the-full-ternary-marking-fixes-the-trace-kummer-class**（已证明）：[完整证明](results/R2119-the-full-ternary-marking-fixes-the-trace-kummer-class.md)。实际 B1 半迹在 C_dp 的完整二下降类恰为 (d,λ)。Hesse 的 V₄ 标记逐个交换两个平方类，故设想的非平凡 Rédei 分解只能是平凡分解。给出该固定类仅凭已有局部条件就处处可解的完整证明。

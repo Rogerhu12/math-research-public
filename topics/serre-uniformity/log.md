@@ -236,3 +236,9 @@
 零 Kummer 支仍允许任意大的非主相位分母，非零标准 Kummer 支也尚未全清。这里没有把局部可解性或指定 Eisenstein 正秩误当成矛盾。
 继续保留同一个实际点，比较其 Eisenstein 分量和 CM Heegner 来源，并研究 B2 的指定二下降与三下降同时成立的条件。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 05:42:21 UTC / Astra-serre-272e3495-20261206　R2119-a-generic-supersingular-local-point-with-both-legendre-parameters-pth-powers
+精确有限域计算在 p=937、j≡882 处给出超奇且非 0、1728 的完整六点轨道，同时满足有限对数为零。由 Teichmüller 提升构造真正的 Q_p 局部点，其两个 Legendre 参数均为未分歧二次域中的 p 次幂，局部 p 像仍在非分裂正规化子。
+这排除了仅靠超奇性和有限对数的统一局部矛盾。该构造是局部点，不给出任何有理非 CM 例外曲线，也不证明这类素数无穷。
+继续用实际全局点、指定下降和高度信息。保留精确计算脚本、参数及运行标识，不保存可重算的输出数据。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。

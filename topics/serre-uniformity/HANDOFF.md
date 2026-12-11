@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：b0ab8738a86ec84ed0b0f9d7b2e83bd797990621。
+最近读过 README 的提交：73b228d455ae0e9fcc1803ed33802ec280485e23。
 
 ## 近期已证明
+
+- **R2119-a-generic-supersingular-local-point-with-both-legendre-parameters-pth-powers**（已证明）：[完整证明](results/R2119-a-generic-supersingular-local-point-with-both-legendre-parameters-pth-powers.md)。精确有限域计算在 p=937、j≡882 处给出超奇且非 0、1728 的完整六点轨道，同时满足有限对数为零。由 Teichmüller 提升构造真正的 Q_p 局部点，其两个 Legendre 参数均为未分歧二次域中的 p 次幂，局部 p 像仍在非分裂正规化子。
 
 - **R2119-uniform-height-and-matched-pole-mass-on-the-zero-legendre-kummer-branch**（已证明）：[完整证明](results/R2119-uniform-height-and-matched-pole-mass-on-the-zero-legendre-kummer-branch.md)。在所有变化的实际二分点域上，Legendre 两参数同时为 p 次幂时有 log⁺|J|≪(1+H/p)log p。原分母除 O(H/p+1) 的质量外都在二分点域无歧、与 Cartan 同号且深度为 2p 倍数的素数上，故这些素数承载 (1−O(log p/p))H，并排除大 p 的整 j 零 Kummer 支。
 
@@ -20,12 +22,10 @@
 
 - **R2119-the-conductor-p-cm-value-is-always-a-double-norm-for-p-three-mod-four**（已证明）：[完整证明](results/R2119-the-conductor-p-cm-value-is-always-a-double-norm-for-p-three-mod-four.md)。当 p≡3 mod4 且 p 在任意虚二次 F 分裂，导子 p 的类多项式值同时是两个指定实二次域的全局范数，继而是 KF 的全局范数。证明涵盖全部坏素、无穷处和 CM 根碰撞。故先前奇偶限制在此分支的所有局部符号已自动相消。
 
-- **R2119-ramified-cm-torsion-gives-exact-parity-and-the-1728-square-is-forced**（已证明）：[完整证明](results/R2119-ramified-cm-torsion-gives-exact-parity-and-the-1728-square-is-forced.md)。对导子含 p 的 CM 类多项式，所有好素处 χ_F≠χ_K 的因子必须有偶赋值，类根碰撞不影响此结论。若 p 在 F 分裂，p 处类多项式值为单位。另证明 H_{Dp²}(1728) 总为整数平方，解释在 K 分歧处用 Elkies 负值思路为何不能直接产生矛盾。
-
 ## 当前缺口和工作文件
 
-零 Kummer 支仍允许任意大的非主相位分母，非零标准 Kummer 支也尚未全清。这里没有把局部可解性或指定 Eisenstein 正秩误当成矛盾。
+这排除了仅靠超奇性和有限对数的统一局部矛盾。该构造是局部点，不给出任何有理非 CM 例外曲线，也不证明这类素数无穷。
 
-继续保留同一个实际点，比较其 Eisenstein 分量和 CM Heegner 来源，并研究 B2 的指定二下降与三下降同时成立的条件。
+继续用实际全局点、指定下降和高度信息。保留精确计算脚本、参数及运行标识，不保存可重算的输出数据。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端离线，以远端 git 稀疏检出逐条推送。
