@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：7ef4e6fe2dbe5721efb1378e273bda80ec017cfe
+最近读过的提交：b0c9aed4ee8c54300392b3ca57ab348e66f90d8a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -22,10 +22,6 @@
 
 ## 新增数学结论
 
-### R2098：Exact growth of the exterior denominator cost and differential transcendence of the ordinary series
-
-两套普通指数级数在射线外的全分母满足 $\log D_{\rm ext}(x)=x^{2+o(1)}$，一条固定进度的 $l\sim x$ 已给下界；研究射线部分仅为 R2090 的精确线性率。外部素数首次分母在 $n=l+A_0$，阶 $72e(n)|w|$，由新分母线性化证两级数均在 $\mathbf C(X)$ 上微分超越。[完整证明](results/R2098-exact-growth-of-the-exterior-denominator-cost-and-differential-transcendence-of-the-ordinary-series.md)。
-
 ### R2099：Every finite wild character in the exponent-one ordinary component of the original marked Abel logarithm
 
 在原充分大强分裂普通素数上，指定驯权一与每个有限野角色的原 Abel 对数全部非零。十五旧角中选一个真正非零旧向量，以行列式扭合成单一 CM 表示，研究位 toric 因子严格为 vol(1+pⁿ)(1−Φ(2))；两有向因子中，原椭圆坐标由唯一负号因子给出。结论使用满驯角的固定旧补偿非零定理，尚未给出移位中心一导的估值上界。[完整证明](results/R2099-every-finite-wild-character-in-the-exponent-one-ordinary-component-of-the-original-marked-abel-logarithm.md)。
@@ -37,3 +33,7 @@
 ### R2101：Two calibrated wild characters and the global circular unit of the ratio of two rank-two sections
 
 两条真秩二曲线的原质量单位在一侧两种固定校准同时消失，等价于三个明确的 Wieferich 同余。在全分点的范数方向，给出每层正实圆分单位的无分母等式和固定的整群环因子；惯性首除法与分裂二次除法都得到非零的全局 Kum(p)，分裂标尺精确对上原定向单位的一导。[完整证明](results/R2101-two-calibrated-wild-characters-and-the-global-circular-unit-of-the-ratio-of-two-rank-two-sections.md)。
+
+### R2102：One residual Selmer space in entire families of finite Tate–Shafarevich groups of analytic ranks zero and one
+
+真有限角 ψ_{1/225}η⁻¹ 与原 E225 的残余表示相同。惯性奇层的有限变曲 Sha[𝔓] 正好是原整个 Selₚ，所有负号层只改变一条局部线并除去一个 Mordell–Weil 方向。统一诱导表示的完美双曲局部配对给两条整 Λ 线；饱和点线、每一固定厚度和全部深层 Smith 指数有统一描述。惯性正层有限总长的截距上界原中心 Selmer 秩。[完整证明](results/R2102-one-residual-selmer-space-in-entire-families-of-finite-tate-shafarevich-groups-of-analytic-ranks-zero-and-one.md)。
