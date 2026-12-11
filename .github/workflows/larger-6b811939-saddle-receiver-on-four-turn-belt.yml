@@ -377,6 +377,7 @@ jobs:
                       NN=s*s*curv*N;MY=-c*s*curv*N
                   out.append([F,E,T,NN,MY])
               return np.asarray(out).transpose(1,0,2)
+          
           ORIGINAL_RIM
           test "$(git hash-object four_turn_rim.py)" = a45486b7b97a713bbf9804388d394f834f1d6793
           python -u physical_word.py
