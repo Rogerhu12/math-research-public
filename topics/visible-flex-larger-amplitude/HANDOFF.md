@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 880e23fb90d158aed6ceed21b334fa8184c99fdd
+Latest README comparison: 4fb81bd64fa8fdb2898f186409c2efbb0653141d
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/febca7ef6a44d6f430d9642cbbbe6a7eda8fae51/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -35,3 +35,5 @@ Latest README comparison: 880e23fb90d158aed6ceed21b334fa8184c99fdd
 [R1756](results/R1756-the-full-admissible-waist-and-image-separation-for-a-completed-sphere.md) parameterizes all positively curved half-turn planar waist data, proves image separation for any full common-metric path on the four physical metrics, and tests both moving boundary functions against the true annular Gram.
 
 [R1786](results/R1786-exterior-laurent-rings-after-free-angular-arclength.md) Even arbitrary moving angular coordinates force a circular waist for finite exterior Laurent rings with finite raw height. The proof treats flat onsets and exact leading cancellations. Six full designs with elliptic and free traces peak in different regions and all miss the Gram and curvature targets.
+
+[R1751](results/R1751-two-sided-reach-on-four-pairs-of-closed-isometric-jacobi-spheres.md) certifies four noncongruent pairs of closed isometric spheres, each with initial diameter below 3.2, both endpoint reaches at least .32, and full Euclidean material displacement at least .64607.

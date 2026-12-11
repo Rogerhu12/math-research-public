@@ -336,3 +336,5 @@
 - [R1756](results/R1756-the-full-admissible-waist-and-image-separation-for-a-completed-sphere.md) parameterizes all positively curved half-turn planar waist data, proves image separation for any full common-metric path on the four physical metrics, and tests both moving boundary functions against the true annular Gram.
 
 - [R1786](results/R1786-exterior-laurent-rings-after-free-angular-arclength.md) Even arbitrary moving angular coordinates force a circular waist for finite exterior Laurent rings with finite raw height. The proof treats flat onsets and exact leading cancellations. Six full designs with elliptic and free traces peak in different regions and all miss the Gram and curvature targets.
+
+- [R1751](results/R1751-two-sided-reach-on-four-pairs-of-closed-isometric-jacobi-spheres.md) certifies four noncongruent pairs of closed isometric spheres, each with initial diameter below 3.2, both endpoint reaches at least .32, and full Euclidean material displacement at least .64607.
