@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-the-conductor-p-cm-value-is-always-a-double-norm-for-p-three-mod-four",
+  "summary": "当 p≡3 mod4 且 p 在任意虚二次 F 分裂，导子 p 的类多项式值同时是两个指定实二次域的全局范数，继而是 KF 的全局范数。证明涵盖全部坏素、无穷处和 CM 根碰撞。故先前奇偶限制在此分支的所有局部符号已自动相消。",
+  "gap": "在 p≡3 mod4 的导子 p CM 族上尝试用单一二次范数反证整条路线被排除，不能把其已自动成立的条件当新障碍。",
+  "more": "转向真分歧判别式的非恒定 Brauer 类、以及与原二挠标记相关的更高下降。",
+  "msg": "prove a global double norm identity for conductor p CM values when p is three mod four"
+ }
+]
