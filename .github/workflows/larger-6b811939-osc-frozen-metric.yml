@@ -1,112 +1,102 @@
-name: Complete the two endpoint integrals with distinct physical speed intervals
+name: Spherical physical shape and material conformal co-design
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
-    paths: [.github/workflows/larger-6b811939-osc-frozen-metric.yml]
+    paths: ['.github/workflows/larger-6b811939-osc-frozen-metric.yml']
 permissions:
   contents: read
-  actions: read
 jobs:
-  continue_physical_movie:
+  spherical:
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '0', word: endpoint-Willmore-0}
-          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '1', word: endpoint-Willmore-1}
-          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '2', word: endpoint-Willmore-2}
-          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '3', word: endpoint-Willmore-3}
-          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '4', word: endpoint-Willmore-4}
-          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '5', word: endpoint-Willmore-5}
-          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '6', word: endpoint-Willmore-6}
-          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '7', word: endpoint-Willmore-7}
-          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '8', word: endpoint-Willmore-8}
-          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '9', word: endpoint-Willmore-9}
-          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '10', word: endpoint-Willmore-10}
-          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '11', word: endpoint-Willmore-11}
-          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '12', word: endpoint-Willmore-12}
-          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '13', word: endpoint-Willmore-13}
-          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '14', word: endpoint-Willmore-14}
-          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '15', word: endpoint-Willmore-15}
-          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '16', word: endpoint-Willmore-16}
-          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '17', word: endpoint-Willmore-17}
-          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '18', word: endpoint-Willmore-18}
-          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '19', word: endpoint-Willmore-19}
+        word: [0, 1, 2, 3]
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 240
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      WORD: ${{ matrix.word }}
+      ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
+      NEW_SOURCE: 23c3f587dff9384b39bb066dacd61193254f9ee6
+      READ_PLAN: 9b67695de2717f7d483ba88a71837e67479e7689
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-          fetch-depth: 32
-          filter: blob:none
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /README.md
-            /topics/visible-flex-larger-amplitude/README.md
-            /topics/visible-flexible-closed-surface/README.md
-      - name: Read current project instructions and compare all three documents
-        shell: bash
-        run: |
-          set -euo pipefail
-          git pull --rebase origin main
-          date -u +'%FT%T.%NZ actual-pull'
-          git rev-parse HEAD
-          base=73f9c3cefbadeeeb51fb8f00563ffcb24b39e8c0
-          git fetch --quiet --filter=blob:none --depth=1 origin "$base"
-          for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
-            old=$(git rev-parse "$base:$p")
-            now=$(git rev-parse "HEAD:$p")
-            if [ "$old" != "$now" ]; then git diff "$base" HEAD -- "$p"; fi
-            echo "READ-MATCH $p $(wc -c < "$p") $(git rev-parse HEAD:"$p")"
-          done
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Restore the exact two parents and changed physical signed collars
+      - name: Partial pull, compare all three rules, and restore exact source
         shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          mkdir -p "$RUNNER_TEMP/osc-frenet"
-          cd "$RUNNER_TEMP/osc-frenet"
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
+          export GIT_CONFIG_VALUE_0
+          git clone --quiet --depth=32 --filter=blob:none --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" source
           python - <<'PY'
-          import subprocess,os,pathlib,json,hashlib,base64
-          repo=os.environ['GITHUB_WORKSPACE']
-          entries=subprocess.check_output(['git','-C',repo,'ls-tree','-r','HEAD','--','topics/visible-flex-larger-amplitude/scripts']).splitlines()
-          preserved={line.split(b' ',2)[2].split(b'\t',1)[0].decode() for line in entries if b' blob ' in line}
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('507ed9ffe18e023d0b97b03115b27b0e23700255',11533),('72d2f1ef54061ea9d7493c15061d961a09deaf55',10394),('5e07dddf2513e90c128a4b77133957e935d518e1',4290),('73db805da801a2a969e0ba43d2e58a02b2d8b347',2865),('aa2b1a5537d56cac70419efdc1367e238d5dc248',5635),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('45fadc4cd328c29787e1ba73ba82ca222994a5d9',9145),('0cedb92f0a07457c0a62accfff7d686d739344fe',9374),('93321273a7d230eb046c8f8776b416e70948d0ae',11592),('7a74b3cafb095daa7dd155691dc1a98cbc61267e',16032),('51fc0e17a6d7efb3ea0dab3394cd8f7003d5df39',3547),('4aeb4dda9d12bb91cdc4e4bf079fc040baaa0452',638)]:
-              assert 0<size<100000
-              if oid in preserved:
-                  b=subprocess.check_output(['git','-C',repo,'cat-file','blob',oid])
-              else:
-                  meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
-                  assert meta['size']==size
-                  b=base64.b64decode(meta['content'])
-              assert len(b)==size and hashlib.sha1(b'blob '+str(size).encode()+b'\0'+b).hexdigest()==oid
-              for name,text in json.loads(b)['files'].items():
-                  assert pathlib.Path(name).name==name and name.endswith(('.py','.js','.md'))
-                  pathlib.Path(name).write_text(text)
+          import hashlib,json,os,pathlib,subprocess
+          from base64 import b64decode
+          from urllib.request import Request,urlopen
+          def fetch(oid):
+              req=Request("https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,
+                          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              with urlopen(req,timeout=60) as f: obj=json.load(f)
+              assert 0<obj["size"]<100000,(oid,obj["size"])
+              raw=b64decode(obj["content"])
+              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
+              return raw
+          plan=json.loads(fetch(os.environ["READ_PLAN"]))
+          assert len(plan["rules"])==3
+          pathlib.Path("rules.json").write_text(json.dumps(plan["rules"]))
+          pathlib.Path("old-read").write_text(plan["baseline"]+"\n")
+          package=json.loads(fetch(os.environ["NEW_SOURCE"]))
+          for path,code in package.items():
+              assert path in ("spherical_physical.py","spherical_charts.py")
+              pathlib.Path(path).write_text(code)
+          pathlib.Path("coupled_physical.py").write_bytes(fetch(os.environ["ORIGINAL_SPHERE_SOURCE"]))
           PY
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0 numba==0.61.2
-          python -m py_compile *.py
-      - name: Sum directed curvature and area densities over every material panel
+          python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
+          import json
+          for path in json.load(open("rules.json")): print("/"+path)
+          PY
+          git -C source checkout --quiet main
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin "$(cat old-read)"
+          cat > read_rules.py <<'PY'
+          import datetime,json,pathlib,subprocess
+          def git(*a): return subprocess.check_output(["git","-C","source",*a],text=True).strip()
+          old=pathlib.Path("old-read").read_text().strip()
+          git("pull","--quiet","--rebase","origin","main")
+          new=git("rev-parse","HEAD")
+          rules=json.load(open("rules.json"))
+          for path,expected in rules.items():
+              actual=git("rev-parse",new+":"+path)
+              diff=git("diff",old,new,"--",path)
+              if diff: print(diff,flush=True)
+              assert actual==expected,(path,actual,expected)
+          print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
+          pathlib.Path("old-read").write_text(new+"\n")
+          PY
+          python read_rules.py
+          python -m py_compile coupled_physical.py spherical_charts.py spherical_physical.py
+          pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3
+      - name: Original full-metric material and physical inverse problem
         shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
-          OPENBLAS_NUM_THREADS: '1'
-          MKL_NUM_THREADS: '1'
-          OMP_NUM_THREADS: '1'
         run: |
           set -euo pipefail
-          cd "$RUNNER_TEMP/osc-frenet"
-          mkdir -p runtime
-          python ${{ matrix.driver }} ${{ matrix.args }} | tee runtime/registered-scalars.log
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
+          export GIT_CONFIG_VALUE_0
+          (while sleep 3500; do python read_rules.py; done) & watcher=$!
+          trap 'kill "$watcher" 2>/dev/null || true' EXIT
+          python -u spherical_physical.py | tee "spherical-stdout-$WORD.txt"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-actual-azimuth-atlas-all-position-material-metric-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
-          path: ${{ runner.temp }}/osc-frenet/runtime/
-          if-no-files-found: warn
-          retention-days: 30
+          name: coupled-spherical-material-${{ matrix.word }}
+          path: |
+            spherical-word-*.json
+            spherical-common-lines-*.json
+            spherical-fields-*.npz
+            spherical-stdout-*.txt
+          retention-days: 21
