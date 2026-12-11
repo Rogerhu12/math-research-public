@@ -228,6 +228,12 @@ jobs:
           run-id: 48875644306
           github-token: ${{ github.token }}
           path: parent/last-five-shapes
+      - uses: actions/download-artifact@v4
+        with:
+          name: real-spherical-area-spatial-moments-and-the-same-registered-motion
+          run-id: 48878986486
+          github-token: ${{ github.token }}
+          path: parent/saved-terminal-angle-search
       - name: Fit the spherical moments and the true inverse terminal marks on the new physical movie
         run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_move_the_five_recentered_spheres_against_their_common_angular_area_moments_and_the_same_inverse_chart_marks.py topics/visible-flex-new-mechanism/computations/20261211-common-rotated-spherical-area-moments-and-the-same-inverse-mark-correspondence.json parent report
       - uses: actions/upload-artifact@v4
