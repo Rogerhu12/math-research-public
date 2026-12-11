@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: f94187fb3f7c2c4e8d90581e9503741ad54782cc
+Latest README comparison: 21c676bc1498d73797cd6f8d2cf3a129cd77e637
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/010a1ef5e738c66ab426d7301e5febbfd595e513/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -40,7 +40,7 @@ Latest README comparison: f94187fb3f7c2c4e8d90581e9503741ad54782cc
 
 [R2185](results/R2185-certified-curvature-and-normal-tubes-for-damped-local-time-expansions.md) Complete second-jet bounds certify reach at least .33069 for the coarse, middle and fine R2161 blends at fractions 2^-18, 2^-16 and 2^-14. Smaller explicit fractions retain the uniform one-ppm bound.
 
-[R2127](results/R2127-two-mirror-arc-lengths-obstruct-refinement-of-the-unchanged-images.md) At the last phase the fixed images force more than .0339063 ppm error under arbitrary similarity and mirror-arc-preserving registration at the fixed initial metric.
+[R2127](results/R2127-two-mirror-arc-lengths-obstruct-refinement-of-the-unchanged-images.md) The mirror arcs give a quantitative error floor at fixed marking. On the same images a positive, unquantified uniform error floor persists even with arbitrary registration, scaling and common metrics.
 
 [R1992](results/R1992-the-affine-balanced-direction-fails-at-the-waist-and-admits-an-exact-collar-correction.md) The true balanced waist excludes the affine conjugate direction at every interior phase. An arbitrarily small angular C¹ direction correction restores an exact fixed-metric waist collar.
 

@@ -142,7 +142,7 @@
 
 - [R2185](results/R2185-certified-curvature-and-normal-tubes-for-damped-local-time-expansions.md) Complete second-jet bounds certify reach at least .33069 for the coarse, middle and fine R2161 blends at fractions 2^-18, 2^-16 and 2^-14. Smaller explicit fractions retain the uniform one-ppm bound.
 
-- [R2127](results/R2127-two-mirror-arc-lengths-obstruct-refinement-of-the-unchanged-images.md) At the last phase the fixed images force more than .0339063 ppm error under arbitrary similarity and mirror-arc-preserving registration at the fixed initial metric.
+- [R2127](results/R2127-two-mirror-arc-lengths-obstruct-refinement-of-the-unchanged-images.md) The mirror arcs give a quantitative error floor at fixed marking. On the same images a positive, unquantified uniform error floor persists even with arbitrary registration, scaling and common metrics.
 
 - [R1992](results/R1992-the-affine-balanced-direction-fails-at-the-waist-and-admits-an-exact-collar-correction.md) The true balanced waist excludes the affine conjugate direction at every interior phase. An arbitrarily small angular C¹ direction correction restores an exact fixed-metric waist collar.
 
