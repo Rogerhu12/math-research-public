@@ -100,11 +100,11 @@ def main():
             rho=np.linalg.norm(m[kk],axis=1);z=(5.60-rho)/.28;grad=-sp(z)[:,None]*(m[kk,None,:]@dm0)[:,0]/(.28*np.maximum(rho,1e-12)[:,None]);y[t,kk]=step(z)[:,None]*delta;G[t,kk]=step(z)[:,None,None]*dJ+outer(delta,grad)
         for lam in cfg['physical']:
             Y=x.copy();A=b.copy();Y[:,kk]+=lam*y[:,kk];A[:,kk]+=lam*G[:,kk];sv=np.linalg.svd(A[:,good]@inv,compute_uv=False)**2;delta=abs(sv-1).max(axis=2)
-            chord=np.linalg.norm(Y[:,0]-Y[:,1],axis=-1);N=unit(np.cross(A[:,:,0],A[:,:,1]));contact=0.
+            chord=np.linalg.norm(Y[:,0]-Y[:,1],axis=-1);N=unit(np.cross(A[...,0],A[...,1]));contact=0.
             for j in range(len(times)):
                 eu=Y[j,good][None,:,:]-Y[j,good][:,None,:];d2=np.sum(eu*eu,axis=2);val=2*.88402*np.abs(np.einsum('ik,ijk->ij',N[j,good],eu))/np.where(d2>1e-8,d2,np.inf);contact=max(contact,float(val.max()))
             row=dict(flow=spec,physical=lam,checked=int(good.sum()),total=len(v),jac_sample=jacmin,hard_error=err,peak=float(delta.max()),log_peak=float(np.abs(np.log(sv)).max()),p95=float(np.quantile(delta,.95)),two_foot=contact,pair=chord.tolist(),move=float(np.linalg.norm(Y-x,axis=-1).max()))
             rows.append(row);print(json.dumps(row),flush=True)
-            np.savez_compressed(out/('last-registered-%d.npz'%len(rows)),v=v,positions=Y[:,-16:],differentials=A[:,-16:])
+            np.savez_compressed(out/('last-registered-%d.npz'%len(rows)),v=v,positions=Y,differentials=A,valid=good,times=times,initial_material=v,positive_sphere_flow=np.asarray([item[0] for item in history]),flow_differentials=np.asarray([item[1] for item in history]))
     (out/'actual-global-flows.json').write_text(json.dumps(rows,indent=2))
 if __name__=='__main__':main()
