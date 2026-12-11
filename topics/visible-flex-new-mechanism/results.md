@@ -526,3 +526,5 @@
 - [双坡球帽的部分相移与任意共同度量](results/R940-two-strong-excursions-of-the-full-hu-meridian-change-the-fixed-exterior-material-obstruction.md#a-moving-circle-obstruction-with-an-arbitrary-common-metric-and-a-partial-phase-sweep)给出匀速空间圆纬整族的材幅上界 $ .194D_0$；[第五球第十七个实际复合层](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#两足位移与腰领三阶起步的实际结果)在新时空网有焦峰1.095604。
 
 - [三轴1/16整管](results/R940-three-monotone-spatial-profiles-lower-two-fixed-tensor-errors-on-the-genuinely-changed-quarter-torus.md) 的322个实际时钟胞关清173450个遗焦胞；全332段法管、双签和正像差同物成立，固定靶采样峰仍为.32074405。
+
+- R940 已证明 [共同内区的光滑整族目标](results/R940-a-regular-common-metric-functional-with-strict-physical-descent-in-a-shared-interior-region-of-the-moving-disks.md) 允许初形也变。调和面积测度的指数核方差加各相邻列举时钟的共轭边界面积，正值可在任一共用自由内区严格降低。极小若取得则任意共同g方程全解。
