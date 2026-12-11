@@ -725,3 +725,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [全纬材料幅](results/R940-a-single-envelope-over-both-actual-lids-can-determine-the-exact-quarter-period-material-displacement.md) 互补纬八标的双刚姿平方误共用一个倾角变量。可在实盖内选保护标替代固定.8845轴差，给出整载体幅精确判据。
 
 - A 在 .github/workflows/ 增加 annular-closure-with-stationary-ruling-endpoints.yml，用于验证全时同一材料结点、九个固定斜率的真连续回带。
+
+- A 在 .github/workflows/ 增加 distance-to-both-tilted-plates-of-the-stationary-seams.yml，用于耦合斜平口与实回带的全时双序球，定量核对初径下界。
