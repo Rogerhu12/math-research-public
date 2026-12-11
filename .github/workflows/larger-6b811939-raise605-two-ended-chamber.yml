@@ -1,0 +1,623 @@
+name: Fit the complete two-ended raised Cartesian saddle shoulder
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-raise605-two-ended-chamber.yml]
+permissions:
+  contents: read
+jobs:
+  whole:
+    name: Fit the complete two-ended raised Cartesian saddle shoulder ${{ matrix.word }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    strategy:
+      fail-fast: false
+      matrix:
+        word: ["arc","fair","dense","long"]
+    env:
+      OPEN_WORD: ${{ matrix.word }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      JAX_ENABLE_X64: "true"
+      XLA_FLAGS: "--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=bdab7eebbdc642fb49824da411fb4a9f18078dfb
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run the complete new parameter word
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cat > four_turn_rim.py <<'TRUE_RIM'
+          import numpy as np
+          from scipy.integrate import quad
+          from functools import lru_cache
+          TAU=2*np.pi
+          @lru_cache(None)
+          def constants(t,j):
+              gamma=-np.arcsin(.7)+(np.pi/2+np.arcsin(.7))*t
+              k=np.sin(gamma)*(-1)**j;h=np.cos(gamma);c=1/np.sqrt(1+k*k);s=k*c
+              B=np.arccos(h/np.sqrt(2));eps=.0002;S=B+eps/2;u0=B-eps/2
+              def chi(v):
+                  if v<=0:return 0.
+                  if v>=1:return 1.
+                  a=-1/v;b=-1/(1-v)
+                  if b-a>700:return 0.
+                  if a-b>700:return 1.
+                  return 1/(1+np.exp(b-a))
+              def phi(v):return u0+eps*(v-quad(chi,0.,v,epsabs=2e-14,epsrel=2e-14)[0])
+              Ic=quad(lambda v:np.cos(phi(v)),0.,1.,epsabs=2e-14,epsrel=2e-14)[0]
+              Is=quad(lambda v:np.sin(phi(v)),0.,1.,epsabs=2e-14,epsrel=2e-14)[0]
+              M=np.sin(u0)+eps*Ic
+              b=6.54/2-S/c
+              A=b+2*s*k*S+np.sqrt(2)*M*c*h
+              Z=-s*h*S+np.sqrt(2)*M*s
+              return k,h,c,s,B,S,u0,b,A,Z,M,Is,phi
+          
+          def rim(t,n):
+              q=np.arange(n)*TAU/n;X=q*(4*6.54)/TAU;Y=1.04;out=[]
+              for xx in X:
+                  j=int(np.floor(xx/6.54));x=xx-j*6.54
+                  k,h,c,s,B,S,u0,b,A,Z,M,Is,ph=constants(float(t),j)
+                  a=j*np.pi/2;e=np.array([np.cos(a),np.sin(a),0.]);f=np.array([-np.sin(a),np.cos(a),0.]);z=np.array([0.,0.,1.])
+                  if x<=b+k*Y:
+                      F=x*e-A*f+Z*z+Y*(k*f+h*z);T=e;E=k*f+h*z;N=h*f-k*z;NN=np.zeros(3);MY=np.zeros(3)
+                  elif x>=6.54-b+k*Y:
+                      x-=6.54;e,f=f,-e;k=-k;Z=-Z
+                      F=x*e-A*f+Z*z+Y*(k*f+h*z);T=e;E=k*f+h*z;N=h*f-k*z;NN=np.zeros(3);MY=np.zeros(3)
+                  else:
+                      p=(e-f)/np.sqrt(2);qq=(e+f)/np.sqrt(2);R=np.sqrt(2)*s*qq+c*h*z;D=c*h*qq-np.sqrt(2)*s*z
+                      u=c*(x-6.54/2)-s*Y;v=s*(x-6.54/2)+c*Y
+                      au=abs(u)
+                      if au<=u0:
+                          angle=u;mm=np.sin(u);aa=np.cos(u)-np.cos(u0)+.0002*Is;curv=1.
+                      else:
+                          w=np.clip((au-u0)/.0002,0.,1.);angle=np.sign(u)*ph(w)
+                          mm=np.sign(u)*(np.sin(u0)+.0002*quad(lambda zz:np.cos(ph(zz)),0.,w,epsabs=3e-14,epsrel=3e-14)[0])
+                          aa=.0002*quad(lambda zz:np.sin(ph(zz)),w,1.,epsabs=3e-14,epsrel=3e-14)[0]
+                          if w<=0:curv=1.
+                          elif w>=1:curv=0.
+                          else:
+                              a0=-1/w;b0=-1/(1-w)
+                              curv=0. if a0-b0>700 else 1. if b0-a0>700 else 1/(1+np.exp(a0-b0))
+                      F=((b+A)/np.sqrt(2)+aa)*p+v*R+mm*D
+                      W=-np.sin(angle)*p+np.cos(angle)*D
+                      T=c*W+s*R;E=-s*W+c*R;N=-np.cos(angle)*p-np.sin(angle)*D
+                      NN=s*s*curv*N;MY=-c*s*curv*N
+                  out.append([F,E,T,NN,MY])
+              return np.asarray(out).transpose(1,0,2)
+          
+          TRUE_RIM
+          test "$(git hash-object four_turn_rim.py)" = a45486b7b97a713bbf9804388d394f834f1d6793
+          cat > star_port_geometry.py <<'TRUE_GEOMETRY'
+          """Registered radial-graph data for the entire four-turn shoulder; Cartesian material coordinates."""
+          from functools import lru_cache
+          import numpy as np
+          from scipy.integrate import quad
+          import four_turn_rim as ref
+          
+          TAU=2*np.pi
+          HC=4*6.54/TAU
+          K=1/36
+          R=1.2
+          EPS=.0002
+          ez=np.array([0.,0.,1.])
+          E=np.array([[1.,0,0],[0,1.,0],[-1.,0,0],[0,-1.,0]])
+          F=np.roll(E,-1,axis=0)
+          dot=lambda x,y:(x*y).sum(axis=-1)
+          norm=lambda a:np.sqrt(dot(a,a))
+          cross=lambda a,b:a[:,0]*b[:,1]-a[:,1]*b[:,0]
+          wrap=lambda x:(x+np.pi)%TAU-np.pi
+          
+          
+          def belt(t,y,q):
+              y,q=np.broadcast_arrays(y,q);Y=y.ravel();X=(q.ravel()%TAU)*HC
+              j=np.minimum(np.floor(X/6.54).astype(int),3);x=X-j*6.54
+              const=[ref.constants(float(t),i) for i in range(4)]
+              par=lambda z:np.array([c[z] for c in const])[j]
+              k,h,c,s,B,S,u0,b,A,Z,M,Is=[par(i) for i in range(12)]
+              first=x<=b+k*Y;last=x>=6.54-b+k*Y;plane=first|last
+              jj=(j+last.astype(int))%4;e=E[jj];f=F[jj]
+              kp=np.where(last,-k,k);zp=np.where(last,-Z,Z)
+              P=(x-6.54*last)[:,None]*e+(-A+kp*Y)[:,None]*f+(zp+h*Y)[:,None]*ez
+              Ty=kp[:,None]*f+h[:,None]*ez;Tx=e.copy()
+              yy=np.zeros_like(P);xy=np.zeros_like(P);xx=np.zeros_like(P)
+              g=~plane
+              if np.any(g):
+                  ee,ff=E[j[g]],F[j[g]]
+                  p=(ee-ff)/np.sqrt(2);qq=(ee+ff)/np.sqrt(2)
+                  rr=np.sqrt(2)*s[g,None]*qq+(c[g]*h[g])[:,None]*ez
+                  dd=(c[g]*h[g])[:,None]*qq-np.sqrt(2)*s[g,None]*ez
+                  u=c[g]*(x[g]-6.54/2)-s[g]*Y[g];v=s[g]*(x[g]-6.54/2)+c[g]*Y[g]
+                  av=abs(u);angle=u.copy();mm=np.sin(u)
+                  aa=np.cos(u)-np.cos(u0[g])+EPS*Is[g];curv=np.ones(len(u))
+                  for z in np.flatnonzero(av>u0[g]):
+                      w=np.clip((av[z]-u0[g][z])/EPS,0.,1.);uf=u0[g][z]
+                      ph=const[j[g][z]][12]
+                      angle[z]=np.sign(u[z])*ph(w)
+                      mm[z]=np.sign(u[z])*(np.sin(uf)+EPS*quad(lambda t:np.cos(ph(t)),0,w)[0])
+                      aa[z]=EPS*quad(lambda t:np.sin(ph(t)),w,1.)[0]
+                      if w<=0:curv[z]=1.
+                      elif w>=1:curv[z]=0.
+                      else:curv[z]=1/(1+np.exp(np.clip(-1/w+1/(1-w),-700,700)))
+                  W=-np.sin(angle)[:,None]*p+np.cos(angle)[:,None]*dd
+                  N=-np.cos(angle)[:,None]*p-np.sin(angle)[:,None]*dd
+                  P[g]=((b[g]+A[g])/np.sqrt(2)+aa)[:,None]*p+v[:,None]*rr+mm[:,None]*dd
+                  Tx[g]=c[g,None]*W+s[g,None]*rr;Ty[g]=-s[g,None]*W+c[g,None]*rr
+                  yy[g]=(s[g]**2*curv)[:,None]*N;xy[g]=(-s[g]*c[g]*curv)[:,None]*N
+                  xx[g]=(c[g]**2*curv)[:,None]*N
+              return np.stack([P,Ty,HC*Tx,yy,HC*xy,HC**2*xx])
+          
+          
+          def height(t,hi):
+              if hi:return 4.35+.77*t
+              _,h,_,_,B,S,_,_,_,_,M,*_=ref.constants(float(t),0)
+              return 1.22+h*(S/np.sqrt(2)+1.044)+M-np.sin(B)
+          
+          
+          def primitive(r):
+              return .5*(r*np.sqrt(1-K*r*r)+np.arcsin(np.sqrt(K)*r)/np.sqrt(K))
+          
+          
+          def disk(t,s,q,hi):
+              s,q=np.broadcast_arrays(s,q);s=s.ravel();q=q.ravel()
+              r=R-s/np.sqrt(1-K*R*R)
+              for _ in range(3):
+                  r-=(primitive(r)-primitive(R)+s)/np.sqrt(1-K*r*r)
+              a=1/8+(2/9-1/8)*t;b=-K/a
+              cx=np.sin(q);cy=-np.cos(q);x=r*cx;y=r*cy
+              def comp(z,k):
+                  d=K+k*k;A=np.sqrt(1-d*z*z)
+                  return (z*A+np.arcsin(np.sqrt(d)*z)/np.sqrt(d))/2,A,-d*z/A
+              u,A,Ax=comp(x,a);v,B,By=comp(y,b)
+              z0=np.zeros_like(r);one=np.ones_like(r);stack=np.column_stack
+              P=stack([u,v,height(t,hi)+(a*x*x+b*y*y)/2])
+              px=stack([A,z0,a*x]);py=stack([z0,B,b*y])
+              pxx=stack([Ax,z0,a*one]);pyy=stack([z0,By,b*one])
+              T=px*cx[:,None]+py*cy[:,None];W=-px*cy[:,None]+py*cx[:,None]
+              rcol=r[:,None];cc=cx[:,None];ss=cy[:,None]
+              rs=-1/np.sqrt(1-K*r*r);rss=K*r/(1-K*r*r)**2
+              return np.stack([P,T*rs[:,None],rcol*W,
+                               (pxx*cc**2+pyy*ss**2)*rs[:,None]**2+T*rss[:,None],
+                               (W+rcol*(pyy-pxx)*cc*ss)*rs[:,None],
+                               rcol**2*(pxx*ss**2+pyy*cc**2)-rcol*T])
+          
+          
+          def lift(P,q):
+              base=q-np.pi/2
+              return base+wrap(np.arctan2(P[:,1],P[:,0])-base)
+          
+          
+          def inverse(hard,theta):
+              x0=np.floor((theta+np.pi/2)/(np.pi/2))*(np.pi/2)
+              lo=x0.copy();up=x0+np.pi/2
+              x=np.clip(theta+np.pi/2,lo,up)
+              for _ in range(22):
+                  z=hard(x);e=lift(z[0],x)-theta
+                  if np.max(abs(e))<2e-13:break
+                  v=cross(z[0],z[2])/np.sum(z[0,:,:2]**2,axis=-1)
+                  cand=x-e/v
+                  lo=np.where(e<0,x,lo);up=np.where(e>0,x,up)
+                  good=(cand>=lo)&(cand<=up)
+                  x=np.where(abs(e)<4e-14,x,np.where(good,cand,(lo+up)/2))
+              z=hard(x)
+              if np.max(abs(lift(z[0],x)-theta))>1.e-7:
+                  raise ValueError('registered angle inverse')
+              return z
+          
+          
+          def slopejet(z):
+              P,S,T,SS,ST,TT=z;U=P[:,:2];r=norm(U)
+              rs=dot(U,S[:,:2])/r;rt=dot(U,T[:,:2])/r
+              ths=cross(U,S)/r**2;tht=cross(U,T)/r**2
+              p=P[:,2]/r;ps=(S[:,2]-p*rs)/r;pt=(T[:,2]-p*rt)/r
+              ds=-ths/tht
+              def second(X,Y,XY,rx,ry,px,py,thx):
+                  rxy=(dot(X[:,:2],Y[:,:2])+dot(U,XY[:,:2])-rx*ry)/r
+                  txy=(cross(Y,X)+cross(U,XY))/r**2-2*ry*thx/r
+                  return (XY[:,2]-p*rxy-px*ry-py*rx)/r,txy
+              pss,tss=second(S,S,SS,rs,rs,ps,ps,ths)
+              pst,tst=second(S,T,ST,rs,rt,ps,pt,ths)
+              ptt,ttt=second(T,T,TT,rt,rt,pt,pt,tht)
+              dds=-(tss+2*ds*tst+ds**2*ttt)/tht
+              return p,ps+pt*ds,pss+2*ds*pst+ds**2*ptt+pt*dds
+          
+          
+          def integrated(z,j):
+              return sum(c*z**(2*i+j+1)/(2*i+j+1) for i,c in enumerate((1,-4,6,-4,1)))
+          
+          
+          def slope(l,L,z0,z1):
+              p0,v0,w0=z0;p1,v1,w1=z1
+              gap=p1-p0
+              if min(v0.min(),v1.min(),gap.min())<=0:raise ValueError('slope orientation')
+              r0=w0/v0;r1=-w1/v1
+              d=1/(3/L+3*(v0+v1)/gap+np.sqrt(1+r0*r0)+np.sqrt(1+r1*r1))
+              def integral(z,v,r):
+                  return v*d*(integrated(z,0)+r*d*integrated(z,1)+(.5*r*d)**2*integrated(z,2))
+              z=np.clip(l/d,0,1);zz=np.clip((L-l)/d,0,1)
+              a=(gap-integral(1.,v0,r0)-integral(1.,v1,r1))/(L-2*d*integrated(1.,0))
+              g0=integral(z,v0,r0)-a*d*integrated(z,0)
+              g1=integral(1.,v1,r1)-integral(zz,v1,r1)-a*d*(integrated(1.,0)-integrated(zz,0))
+              return (a*l+g0+g1)/gap
+          
+          
+          def features(t,l,q,L,hi):
+              l,q=np.broadcast_arrays(l,q);l=l.ravel();q=q.ravel()
+              raw=l.copy();l=np.clip(l,0,L);s=l/L;b=s**3*(10-15*s+6*s*s)
+              O=belt(t,1.04+.002*np.tanh(l/.002),q)[0]
+              I=disk(t,.002*np.tanh((l-L)/.002),q,hi)[0]
+              th=(1-b)*lift(O,q)+b*lift(I,q)
+              p0=slopejet(inverse(lambda ph:belt(t,1.04,ph),th))
+              p1=slopejet(inverse(lambda ph:disk(t,0.,ph,hi),th))
+              u=slope(l,L,p0,p1)
+              lr=(1-b)*np.log(norm(O))+b*np.log(norm(I))
+              gap=p1[0]-p0[0]
+              pb=p0[0].copy()
+              inside=((raw>=0)&(raw<=L)).astype(float)
+              for mask,fn in [(raw<0,lambda m:belt(t,1.04+raw[m],q[m])[0]),
+                              (raw>L,lambda m:disk(t,raw[m]-L,q[m],hi)[0])]:
+                  if mask.any():
+                      P=fn(mask);th[mask]=lift(P,q[mask]);lr[mask]=np.log(norm(P))
+                      pb[mask]=P[:,2]/norm(P[:,:2]);u[mask]=0.;gap[mask]=1.
+              return np.stack([s,th,pb,gap,u,lr,inside],axis=-1)
+          
+          
+          def raw_cloud(t,nq,hi):
+              q=TAU*np.arange(nq)/nq
+              pieces=[belt(t,y,q) for y in np.linspace(-1.04,1.04,7)]
+              D=[]
+              for r in np.linspace(.001,R,9):
+                  D.append(disk(t,primitive(R)-primitive(r),q,hi))
+              def posn(Z):
+                  p=np.concatenate([y[0] for y in Z])
+                  n=np.concatenate([np.cross(y[2],y[1]) for y in Z])
+                  return p,n/norm(n)[:,None]
+              b,n=posn(pieces);p,m=posn(D)
+              J=np.array([[0.,-1,0],[1.,0,0],[0,0,-1.]])
+              return np.concatenate([b,p,p@J.T]),np.concatenate([n,m,m@J.T])
+          
+          
+          def calibration():
+              err=0.
+              for t in (0.,.23,.61,1.):
+                  q=np.arange(193)*TAU/193
+                  a=belt(t,1.04,q)
+                  b=ref.rim(t,len(q))
+                  err=max(err,np.max(abs(a[0]-b[0])),np.max(abs(a[1]-b[1])),
+                          np.max(abs(a[2]/HC-b[2])),np.max(abs(a[3]-b[3])),np.max(abs(a[4]/HC-b[4])))
+              print('HARD_SOURCE_ERROR',err,flush=True)
+              assert err<1e-10
+          TRUE_GEOMETRY
+          test "$(git hash-object star_port_geometry.py)" = ac2782a287bb5d80b99775030240410f7eda7dca
+          cat > raised_chamber.py <<'RAISED_CHAMBER_WORD'
+          """Two-ended arclength registration of the complete raised 6.05 shoulder in Cartesian space."""
+          import json
+          import os
+          from pathlib import Path
+          
+          import jax
+          jax.config.update('jax_enable_x64', True)
+          import jax.numpy as j
+          import numpy as np
+          from scipy.interpolate import CubicSpline
+          from scipy.optimize import minimize
+          
+          import star_port_geometry as g
+          
+          R=.997
+          VPORT=1.
+          WORDS={'arc':(0,4,4,1.0),'fair':(1,4,4,1.25),'dense':(0,5,6,1.0),'long':(1,5,6,1.35)}
+          dot=lambda a,b:j.sum(a*b,axis=-1)
+          norm=lambda a:j.sqrt(j.maximum(dot(a,a),1e-24))
+          unit=lambda a:a/norm(a)[...,None]
+          jmat=np.array([[0.,-1,0.],[1.,0,0.],[0.,0,-1.]])
+          
+          
+          def height(t):
+              x=2*t
+              if x<=0:return 4.35
+              if x>=1:return 6.05
+              v=1/(1+np.exp(np.clip(1/x-1/(1-x),-700,700)))
+              return 4.35+1.7*v
+          
+          
+          def saddle(t,s,q):
+              z=g.disk(t,s,q,True)
+              z[0,:,2]+=height(t)-g.height(t,True)
+              return z
+          
+          
+          def cut(x):
+              x=np.clip(x,0.,1.)
+              return x**3*(10-15*x+6*x**2)
+          
+          
+          def design(t,q,ss,sw):
+              n=len(q);A=g.belt(t,1.04,q);B=saddle(t,0.,q)
+              v=sw*np.linalg.norm(B[0]-A[0],axis=1)
+              qpad=2*np.pi*np.arange(1024)/1024
+              coeff=np.fft.rfft(g.belt(t,1.04,qpad)[1],axis=0)/len(qpad)
+              freq=np.arange(len(coeff))
+              spec=np.exp(1j*q[:,None]*freq)
+              spec[:,1:-1]*=2
+              width=.18*ss
+              filt=np.exp(-.5*(width[:,None]*freq)**2)
+              sm=np.real(np.einsum('qm,sm,mc->qsc',spec,filt,coeff,optimize=True))
+              s=ss[None,:,None]
+              V=v[:,None,None]
+              P=((1-3*s*s+2*s**3)*A[0,:,None]+(3*s*s-2*s**3)*B[0,:,None]
+                 +(s-2*s*s+s**3)*V*sm+(-s*s+s**3)*V*B[1,:,None])
+              # The actual hard extension is evaluated only in its registered domain.
+              ob=v[:,None]*ss;di=v[:,None]*(1-ss)
+              qrep=np.broadcast_to(q[:,None],ob.shape)
+              for mask,aff,terminal in [(ob<.0016,ob,False),(di<.035,di,True)]:
+                  if not mask.any():continue
+                  av=aff[mask];qa=qrep[mask]
+                  hard=saddle(t,-av,qa)[0] if terminal else g.belt(t,1.04+av,qa)[0]
+                  blend=cut((av-(.006 if terminal else .00035))/(.029 if terminal else .00125))
+                  P[mask]=hard+(P[mask]-hard)*blend[:,None]
+              return P,A,B,v
+          
+          
+          def basis(x,k):
+              a=abs((k-1)*x[:,None]-np.arange(k))
+              return np.where(a<1,(4-6*a*a+3*a**3)/6,np.where(a<2,(2-a)**3/6,0.))
+          
+          
+          def derivmat(x):
+              return np.gradient(np.eye(len(x)),x,axis=0,edge_order=2)
+          
+          
+          def physical_hard(t,nq):
+              p,n=g.raw_cloud(t,nq,True)
+              start=7*nq;m=9*nq;dz=height(t)-g.height(t,True)
+              p[start:start+m,2]+=dz;p[start+m:,2]-=dz
+              poles=np.array([[0,0,height(t)],[0,0,-height(t)]])
+              return np.vstack((p,poles)),np.vstack((n,[[0,0,1],[0,0,-1]]))
+          
+          
+          class Chamber:
+              def __init__(self,word,nt,nq,nu,nraw):
+                  self.word=word; self.ts=np.linspace(0,1,nt);self.q=2*np.pi*np.arange(nq)/nq
+                  self.u=np.linspace(0,1,nu);self.nt=nt;self.nq=nq;self.nu=nu
+                  mode,ks,m,sw=WORDS[word];self.ks=ks;self.m=m
+                  self.raw=np.unique(np.r_[np.linspace(0,1,nraw),[.000025,.000075,.00014,.00023,.0004,.0008,.0016,.0032,.0064,.0128],1-np.array([.0001,.0004,.0016,.0032,.0064,.0128])])
+                  gates=[design(t,self.q,self.raw,sw) for t in self.ts]
+                  self.base=j.asarray(np.array([x[0] for x in gates]))
+                  self.p0=np.array([x[1][0] for x in gates]);self.p1=np.array([x[2][0] for x in gates])
+                  self.init_t=np.array([x[1][1] for x in gates]);self.end_t=np.array([x[2][1] for x in gates])
+                  self.init_q=np.array([x[1][2] for x in gates]);self.end_q=np.array([x[2][2] for x in gates])
+                  self.ts_basis=j.asarray(CubicSpline(np.linspace(0,1,5),np.eye(5),axis=0,bc_type='natural')(self.ts))
+                  self.bs=j.asarray(basis(self.raw,ks)*cut((self.raw-.012)/.10)[:,None]*cut((.988-self.raw)/.10)[:,None])
+                  ph=2*self.q[:,None]*np.arange(m+1)[None,:]
+                  self.cs=j.asarray(np.cos(ph));self.sn=j.asarray(np.sin(ph))
+                  cq,sq=np.cos(self.q),np.sin(self.q)
+                  self.er=j.asarray(np.stack([sq,-cq,np.zeros(nq)],axis=-1))
+                  self.et=j.asarray(np.stack([cq,sq,np.zeros(nq)],axis=-1))
+                  self.w=j.asarray(cut((self.u-.014)/.972))
+                  self.du=j.asarray(derivmat(self.u));self.dq=nq/(2*np.pi)
+                  self.jp=j.asarray(jmat)
+                  hard=[physical_hard(t,nq) for t in self.ts]
+                  self.hard_p=j.asarray(np.stack([a for a,b in hard]));self.hard_n=j.asarray(np.stack([b for a,b in hard]))
+                  self.xshape=(5,ks,m+1,3)
+                  self.lossgrad=jax.jit(jax.value_and_grad(self.loss));self.status=jax.jit(self.field)
+                  self.shape_cost=.7 if mode else .18
+          
+              def geom(self,x):
+                  c=x.reshape(self.xshape)
+                  coeff=j.einsum('ti,sj,ijmc->tsmc',self.ts_basis,self.bs,c)
+                  radial=j.einsum('tsm,qm->tqs',coeff[...,0],self.cs)
+                  tangent=j.einsum('tsm,qm->tqs',coeff[...,1],self.sn)
+                  z=j.einsum('tsm,qm->tqs',coeff[...,2],self.cs)
+                  P=self.base+radial[...,None]*self.er[None,:,None]+tangent[...,None]*self.et[None,:,None]+z[...,None]*j.array([0.,0.,1.])
+                  d=P[:,:,1:]-P[:,:,:-1];ds=norm(d)
+                  A=j.concatenate([j.zeros_like(ds[:,:,:1]),j.cumsum(ds,axis=2)],axis=2)
+                  L=A[:,:,-1]
+                  ell=VPORT*j.asarray(self.u)[None,None,:]+(L[:,:,None]-VPORT)*self.w[None,None,:]
+                  def row(a,p,xs):
+                      k=j.clip(j.searchsorted(a,xs,side='right')-1,0,len(a)-2)
+                      f=(xs-a[k])/j.maximum(a[k+1]-a[k],1.e-14)
+                      return (1-f[:,None])*p[k]+f[:,None]*p[k+1]
+                  F=jax.vmap(jax.vmap(row))(A,P,ell)
+                  return F,L
+          
+              def field(self,x):
+                  F,L=self.geom(x)
+                  U=j.einsum('ij,tqjk->tqik',self.du,F)
+                  Q=.5*self.dq*(j.roll(F,-1,axis=1)-j.roll(F,1,axis=1))
+                  # Evaluate hard seam derivatives analytically; the true open collars
+                  # have unit material meridian speed at both ends.
+                  U=U.at[:,:,0].set(self.init_t).at[:,:,-1].set(self.end_t)
+                  Q=Q.at[:,:,0].set(self.init_q).at[:,:,-1].set(self.end_q)
+                  UU=j.einsum('ij,tqjk->tqik',self.du,U)
+                  UQ=.5*self.dq*(j.roll(U,-1,axis=1)-j.roll(U,1,axis=1))
+                  QQ=self.dq**2*(j.roll(F,-1,axis=1)-2*F+j.roll(F,1,axis=1))
+                  N=unit(j.cross(Q,U))
+                  E=dot(U,U);M=dot(U,Q);G=dot(Q,Q)
+                  det=j.maximum(dot(j.cross(Q,U),j.cross(Q,U)),1e-11)
+                  ell=dot(N,UU);mixed=dot(N,UQ);second=dot(N,QQ)
+                  mean=(ell*G-2*mixed*M+second*E)/(2*det)
+                  K=(ell*second-mixed**2)/det
+                  curve=j.abs(mean)+j.sqrt(j.maximum(mean*mean-K,1e-12))
+                  return F,L,U,Q,N,j.stack([E,M,G],axis=-1),curve
+          
+              def closed(self,F,N):
+                  P=F.reshape(self.nt,-1,3);A=N.reshape(self.nt,-1,3)
+                  return (j.concatenate([P,P@self.jp.T,self.hard_p],axis=1),
+                          j.concatenate([A,A@self.jp.T,self.hard_n],axis=1))
+          
+              def active(self,x,kk=4):
+                  F,L,U,Q,N,X,K=self.status(j.asarray(x))
+                  pp,nn=map(np.asarray,self.closed(F,N));ans=[];worst=[]
+                  for P,A in zip(pp,nn):
+                      winners=[];peak=0.
+                      for st in range(0,len(P),80):
+                          dis=P[None,:,:]-P[st:st+80,None,:]
+                          ds=np.einsum('ijk,ijk->ij',dis,dis)
+                          nd=abs(np.einsum('ijk,ik->ij',dis,A[st:st+80]))
+                          score=np.divide(2*R*nd,ds,out=np.zeros_like(ds),where=ds>1.e-12)
+                          ii=np.argpartition(score,-kk,axis=1)[:,-kk:]
+                          winners.append(ii);peak=max(peak,float(np.max(score)))
+                      ans.append(np.vstack(winners));worst.append(peak)
+                  return j.asarray(np.stack(ans)),worst
+          
+              def errors(self,forms):
+                  E,M,G=forms[...,0],forms[...,1],forms[...,2]
+                  Em=j.mean(E,axis=0);Gm=j.mean(G,axis=0);Mm=j.mean(M,axis=0)
+                  den=j.maximum(Em*Gm-Mm*Mm,1e-9)
+                  # Common metric arithmetic mean in this fixed physical chamber.
+                  a=(E-Em)/j.maximum(Em,1e-9)
+                  b=((M-Mm)-Mm*a)/j.sqrt(den)
+                  c=((G-Gm)*Em-2*Mm*(M-Mm)+Mm*Mm*a)/den
+                  return j.stack([a,b,c],axis=-1)
+          
+              def loss(self,x,ii,rollweight):
+                  F,L,U,Q,N,X,K=self.field(x);err=self.errors(X)
+                  pp,nn=self.closed(F,N);index=j.arange(self.nt)[:,None,None]
+                  d=pp[index,ii]-pp[:,:,None];s2=j.maximum(dot(d,d),1.e-12)
+                  score=2*R*j.abs(dot(d,nn[:,:,None]))/s2
+                  hi=lambda y:j.maximum(y,0.)
+                  # Protected seam second derivatives are analytic; train near the seams
+                  # and reserve the boundary rows for independent closure/collar audits.
+                  k=hi(K[:,:,1:-1]-1/R);r=hi(norm(F[0])-4.981)
+                  support=hi(.012-dot(F,N));w=self.shape_cost
+                  lengths=(L-j.mean(L,axis=0))/j.mean(L,axis=0)
+                  return (j.mean(err**2)+.025*j.max(j.abs(err))**2+.65*j.mean(lengths**2)
+                          +w*(j.mean(k*k)+.018*j.max(k)**2)+1.5*j.mean(r*r)+.15*j.max(r)**2
+                          +.35*j.mean(support**2)+rollweight*(j.mean(hi(score-1)**2)+.014*j.max(hi(score-1))**2)
+                          +.00003*j.mean(x*x))
+          
+              def fit(self,x,ii,nit,ww):
+                  def fg(v):
+                      f,d=self.lossgrad(j.asarray(v),ii,ww)
+                      return float(f),np.asarray(d)
+                  r=minimize(fg,x,method='L-BFGS-B',jac=True,bounds=[(-2.5,2.5)]*len(x),
+                             options={'maxiter':nit,'maxls':28,'ftol':1e-12,'gtol':1e-8})
+                  return r.x,[int(r.nit),int(r.nfev),float(r.fun),str(r.message)]
+          
+              def report(self,x,kk=3):
+                  F,L,U,Q,N,X,K=self.status(j.asarray(x));_,peaks=self.active(x,kk)
+                  F,L,U,Q,N,X,K=map(np.asarray,(F,L,U,Q,N,X,K))
+                  err=np.asarray(self.errors(j.asarray(X)))
+                  pmin=np.sum(F*N,axis=-1).min(axis=(1,2))
+                  jac=np.linalg.norm(np.cross(Q,U),axis=-1).min(axis=(1,2))
+                  return dict(phase=self.ts.tolist(),gram=np.max(abs(err),axis=(1,2)).tolist(),
+                              length_relative_max=float(np.max(abs(L-L.mean(axis=0))/L.mean(axis=0))),
+                              initial_radius=float(np.max(np.linalg.norm(F[0],axis=-1))),
+                              max_curvature=K[:,:,1:-1].max(axis=(1,2)).tolist(),min_support=pmin.tolist(),
+                              min_jacobian=jac.tolist(),ordered_ball_ratio=peaks,
+                              closure=float(max(np.max(abs(F[:,:,0]-self.p0)),np.max(abs(F[:,:,-1]-self.p1)))),
+                              max_time_disagreement=float(np.max(abs(err))))
+          
+          def microaudit(word,x):
+              from scipy.interpolate import PchipInterpolator
+              ts=[0.,.25,.5,.75,1.]; step=2.e-5; a_step=7e-7
+              # Fixed material angles sampled at the actual smoothed cylinder joins
+              # of three phases, then followed through all the other times.
+              qs=[]
+              for t in (0.,.5,1.):
+                  for block in (0,1):
+                      k,h,c,sk,B,S,lo,*_=g.ref.constants(t,block)
+                      for sg in (-1,1):
+                          for offs in (.19,.74):
+                              y=sg*(lo+offs*g.EPS)
+                              qs.append((block*6.54+(y+sk*1.04)/c+6.54/2)/g.HC)
+              q=np.array(qs);ns=321
+              raw=np.unique(np.r_[np.linspace(0,1,ns),[.000025,.000075,.00014,.00023,.0004,.0008,.0016,.0032,.0064,.0128],1-np.array([.0001,.0004,.0016,.0032,.0064,.0128])])
+              mode,ks,m,sw=WORDS[word];allforms=[];peaks=[];norms=[]
+              bs=basis(raw,ks)*cut((raw-.012)/.10)[:,None]*cut((.988-raw)/.10)[:,None]
+              us=np.array([.065,.28,.62,.89])
+              material_q=np.r_[q-a_step,q,q+a_step]
+              A0=np.arange(len(q));A1=A0+len(q);A2=A1+len(q)
+              for t in ts:
+                  P,B,D,v=design(t,material_q,raw,sw)
+                  ct=CubicSpline(np.linspace(0,1,5),x.reshape(5,ks,m+1,3),axis=0,bc_type='natural')(t)
+                  cf=np.einsum('sk,kmc->smc',bs,ct);ph=2*material_q[:,None]*np.arange(m+1)
+                  e=np.stack([np.sin(material_q),-np.cos(material_q),np.zeros(len(material_q))],axis=-1)
+                  et=np.stack([np.cos(material_q),np.sin(material_q),np.zeros(len(material_q))],axis=-1)
+                  P+=np.einsum('sm,qm->qs',cf[...,0],np.cos(ph))[...,None]*e[:,None]
+                  P+=np.einsum('sm,qm->qs',cf[...,1],np.sin(ph))[...,None]*et[:,None]
+                  P[...,2]+=np.einsum('sm,qm->qs',cf[...,2],np.cos(ph))
+                  uv=np.r_[us-step,us,us+step];U0=np.arange(len(us));U1=U0+len(us);U2=U1+len(us)
+                  points=[];ga,gw=np.polynomial.legendre.leggauss(5)
+                  for row in P:
+                      interp=CubicSpline(raw,row,axis=0)
+                      z=(raw[1:,None]+raw[:-1,None])/2+np.diff(raw)[:,None]*ga/2
+                      vl=np.linalg.norm(interp(z,1),axis=-1)
+                      A=np.r_[0.,np.cumsum(np.diff(raw)*np.sum(vl*gw,axis=1)/2)]
+                      ss=PchipInterpolator(A,raw)(VPORT*uv+(A[-1]-VPORT)*cut((uv-.014)/.972))
+                      points.append(interp(ss))
+                  X=np.array(points)
+                  mid=X[A1][:,U1];xu=(X[A1][:,U2]-X[A1][:,U0])/(2*step)
+                  xq=(X[A2][:,U1]-X[A0][:,U1])/(2*a_step)
+                  xuu=(X[A1][:,U2]-2*mid+X[A1][:,U0])/step**2
+                  xqq=(X[A2][:,U1]-2*mid+X[A0][:,U1])/a_step**2
+                  xuq=(X[A2][:,U2]-X[A2][:,U0]-X[A0][:,U2]+X[A0][:,U0])/(4*step*a_step)
+                  n=np.cross(xq,xu);mag=np.linalg.norm(n,axis=-1);n/=np.maximum(mag[...,None],1e-14)
+                  pro=lambda a,b:np.sum(a*b,axis=-1)
+                  E=pro(xu,xu);F=pro(xu,xq);G=pro(xq,xq);det=np.maximum(mag**2,1e-15)
+                  b0=pro(n,xuu);b1=pro(n,xuq);b2=pro(n,xqq)
+                  H=(b0*G-2*b1*F+b2*E)/(2*det);K=(b0*b2-b1*b1)/det
+                  allforms.append(np.stack((E,F,G),axis=-1));peaks.append(float(np.max(abs(H)+np.sqrt(np.maximum(H*H-K,0.)))))
+                  norms.append(float(np.min(pro(n,mid))))
+              e=np.asarray(Chamber.errors(None,j.asarray(np.stack(allforms))))
+              return dict(times=ts,azimuths=len(q),normalized_arclength=us.tolist(),
+                          max_gram=np.max(abs(e),axis=(1,2)).tolist(),curvature=peaks,min_support=norms)
+          
+          def main():
+              g.calibration()
+              word=os.environ['OPEN_WORD'];data={};hist=[];x=None
+              for level,(nt,nq,nu,nraw,nit) in enumerate(((5,24,19,83,30),(7,32,25,121,38))):
+                  c=Chamber(word,nt,nq,nu,nraw)
+                  if x is None:x=np.zeros(np.prod(c.xshape))
+                  init=c.report(x);msgs=[]
+                  for weight in [.002,.012]:
+                      idx,_=c.active(x)
+                      x,ret=c.fit(x,idx,nit,weight);msgs.append(ret)
+                  f=Chamber(word,2*nt-1,2*nq,2*nu-1,2*nraw-1)
+                  end=f.report(x)
+                  rec=dict(level=level,before=init,fit=msgs,fine=end)
+                  print('RAISED_CHAMBER',json.dumps(rec,allow_nan=False),flush=True)
+                  hist.append(rec);data['control'+str(level)]=x
+                  Path('raised_chamber.json').write_text(json.dumps(hist,allow_nan=False)+'\n')
+                  np.savez_compressed('raised_chamber.npz',**data)
+              audit=microaudit(word,x)
+              Path('micro_ports.json').write_text(json.dumps(audit,allow_nan=False)+'\n')
+              print('RAISED_MICRO',json.dumps(audit,allow_nan=False),flush=True)
+          
+          if __name__=='__main__':
+              main()
+          RAISED_CHAMBER_WORD
+          test "$(git hash-object raised_chamber.py)" = 760abf7f966a263ed9433089eb50388e734a9ec0
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 'jax[cpu]==0.4.38'
+          python -u raised_chamber.py
+          wc -c raised_chamber.json raised_chamber.npz micro_ports.json
+          sha256sum raised_chamber.json raised_chamber.npz micro_ports.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: raised-open-chamber-${{ matrix.word }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/raised_chamber.json
+            ${{ runner.temp }}/raised_chamber.npz
+            ${{ runner.temp }}/micro_ports.json
+          retention-days: 90
