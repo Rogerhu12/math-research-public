@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-a-positive-part-second-moment-for-all-the-true-pole-phases-together",
+  "summary": "双零分支在每个尖点对所有射影向量同时得到带显式常数和中心的二次矩上界，任意固定比例的极点质量至少分散在常数倍 min(p²,H/(p log p)) 个不同向量及素数上。",
+  "gap": "仍容许接近全部射影向量同时出现。给定高度的个别向量界和新的二次矩并未排除总质量约为 H。",
+  "more": "辅助函数在实际点可以有零点。用到 J 直线的范数控制其重数，另在其余十一个尖点施加导数同余，再对首个非零系数使用乘积公式。",
+  "msg": "bound all projective pole phases by a centered second moment and derivative congruences"
+ }
+]

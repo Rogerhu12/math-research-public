@@ -1,0 +1,83 @@
+name: Serre serial fast-forward rebase
+on:
+  push:
+    branches: ['serre-272e3495-rebase-20261211-162']
+permissions:
+  contents: write
+concurrency:
+  group: serre-272e3495-only
+  cancel-in-progress: false
+jobs:
+  rebase:
+    if: github.repository == 'Rogerhu12/math-research-public' && github.ref == 'refs/heads/serre-272e3495-rebase-20261211-162'
+    runs-on: ubuntu-latest
+    timeout-minutes: 32
+    steps:
+      - name: Sparse pulls, rule diffs and individual fast-forwards
+        shell: bash
+        env:
+          RESEARCH_TOKEN: ${{ github.token }}
+          SOURCE_HEAD: ${{ github.sha }}
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          set -euo pipefail
+          export GIT_CONFIG_COUNT=1
+          export GIT_CONFIG_KEY_0='http.https://github.com/.extraheader'
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$RESEARCH_TOKEN" | base64 -w0)"
+          git clone -q --no-checkout --branch main --filter=blob:none --depth 1 https://github.com/Rogerhu12/math-research-public.git serre
+          cd serre
+          git config user.name 'Astra-serre-272e3495-20261206'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git fetch -q --no-tags --filter=blob:none --depth 4 origin "refs/heads/serre-272e3495-rebase-20261211-162:refs/remotes/origin/source"
+          test "$(git rev-parse origin/source)" = "$SOURCE_HEAD"
+
+          git sparse-checkout set --no-cone --stdin <<'PATTERNS'
+          /README.md
+          /topics/serre-uniformity/README.md
+          /topics/serre-uniformity/HANDOFF.md
+          /topics/serre-uniformity/open.md
+          /topics/serre-uniformity/GAPS.md
+          /topics/serre-uniformity/results.md
+          /topics/serre-uniformity/log.md
+          PATTERNS
+          git checkout -q main
+          latest_known="$(git rev-parse HEAD)"
+          files='topics/serre-uniformity'
+          prove_rules() {
+            if [ "$(git rev-parse HEAD:README.md)" != "a789bb81b2df14a80818ecee4a5ff814b0a42d0e" ] || [ "$(git rev-parse HEAD:$files/README.md)" != "df59a6bfadb0ae5dd37f24ad9c26f7cb6f9bdbc3" ]; then
+              git diff "$latest_known" HEAD -- README.md "$files/README.md"
+              exit 53
+            fi
+            git diff --quiet "$latest_known" HEAD -- README.md "$files/README.md"
+            latest_known="$(git rev-parse HEAD)"
+          }
+          pull_checked() {
+            git pull -q --rebase origin main
+            prove_rules
+          }
+          git show "origin/source:topics/serre-uniformity/notes/serre-272e3495-queue.json" > "$RUNNER_TEMP/queue.json"
+          git show "origin/source:topics/serre-uniformity/notes/serre-272e3495-release.py" > "$RUNNER_TEMP/release.py"
+          for idx in 0; do
+            pull_checked
+            echo "SERRE_CHECKED=$latest_known"
+            slug=$(python3 "$RUNNER_TEMP/release.py" "$idx" slug)
+            [[ "$slug" =~ ^R2119-[a-z0-9-]+$ ]]
+            result_path="$files/results/$slug.md"
+            if git cat-file -e "HEAD:$result_path" 2>/dev/null; then
+              test "$(git rev-parse "HEAD:$result_path")" = "$(git rev-parse "origin/source:$result_path")"
+              continue
+            fi
+            git restore --source=origin/source --staged --worktree --ignore-skip-worktree-bits -- "$result_path"
+            python3 "$RUNNER_TEMP/release.py" "$idx" edit "$latest_known"
+            if git diff --cached --name-only | grep -qvE "^topics/serre-uniformity/"; then exit 62; fi
+            git commit -q -m "serre: $(python3 "$RUNNER_TEMP/release.py" "$idx" msg)"
+            until git push -q origin HEAD:refs/heads/main; do
+              git pull -q --rebase origin main
+              prove_rules
+              latest_known="$(git rev-parse origin/main)"
+              python3 "$RUNNER_TEMP/release.py" "$idx" head "$latest_known"
+              git commit --amend -q --no-edit
+            done
+            echo "SERRE_RESULT=$(git rev-parse HEAD) $result_path"
+          done
+          echo "SERRE_LAST_PUSH=$(git rev-parse HEAD)"
