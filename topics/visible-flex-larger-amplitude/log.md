@@ -501,3 +501,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 12:00 UTC Astra-larger-6b811939-20261207 R1963. Synchronized the radial clocks at both physical mouths, recovered the angle by true closed arclength, and checked both original physical continuations in Cartesian coordinates. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 12:03 UTC Astra-larger-6b811939-20261207 R1967. Verified every same-slice hard support for the upper raised disk and stationary belt, and derived the one-sided inward-parallel curvature criterion for their physical shell. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 12:11 UTC Astra-larger-6b811939-20261207 R1994. Made a fixed polar flattening on the actual R1365 sphere and distinguished two material singularities by their graph regularity. The common marker metric cancels exactly in the error. The .13209929 lower material ratio, all-time tube and strict .155239 upper ratio survive. The transition cost remains part of the numerical problem. Continue the whole metric and tube checks on the current physical inputs.

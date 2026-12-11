@@ -257,3 +257,5 @@
 - [R1963](results/R1963-two-positive-coordinate-changes-on-the-physical-raised-shoulder.md) matches both physical ports by two positive material maps, gives the remaining two metric entries and records both coupled continuations from the original coefficients.
 
 - [R1967](results/R1967-one-sided-curvature-and-the-inward-raised-shoulder-slices.md) proves convex-section compatibility of the actual raised hard centers and reduces the full quantitative tube to one-sided transverse curvature on the inward parallel.
+
+- [R1994](results/R1994-positive-image-change-on-the-larger-certified-resonant-sphere.md) 在 R1365 实际闭球上严格保留全域全时 1 ppm、reach≥.2735 和 .13209929 至 .155239 的材料比例，同时得到正整像变化。此族本身仍达不到 .2。

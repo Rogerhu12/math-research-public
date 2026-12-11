@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 956098b01ffa3abbcf18e9763da43e6fa4b2b647
+Latest README comparison: 6375f1afb1d0c29ca6ef71a029ada9efe89f8a98
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/e5df1be5c0fb411f462ace23a41a2cebf1ac5ffa/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -31,3 +31,5 @@ Latest README comparison: 956098b01ffa3abbcf18e9763da43e6fa4b2b647
 [R1963](results/R1963-two-positive-coordinate-changes-on-the-physical-raised-shoulder.md) matches both physical ports by two positive material maps, gives the remaining two metric entries and records both coupled continuations from the original coefficients.
 
 [R1967](results/R1967-one-sided-curvature-and-the-inward-raised-shoulder-slices.md) proves convex-section compatibility of the actual raised hard centers and reduces the full quantitative tube to one-sided transverse curvature on the inward parallel.
+
+[R1994](results/R1994-positive-image-change-on-the-larger-certified-resonant-sphere.md) 在 R1365 实际闭球上严格保留全域全时 1 ppm、reach≥.2735 和 .13209929 至 .155239 的材料比例，同时得到正整像变化。此族本身仍达不到 .2。
