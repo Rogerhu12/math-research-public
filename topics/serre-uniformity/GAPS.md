@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-independent-full-congruence-images-on-every-finite-list-of-fundamental-levels**](results/R2119-independent-full-congruence-images-on-every-finite-list-of-fundamental-levels.md) 已证明。固定 p，任意有限多个不同的基本分裂辅助层同时看，在共同模 π 表示和圆分行列式之外，所有高阶矩阵完全独立。每个 r 处惯性在联合像中正规生成该层整个 SL₂ 第一同余核，每升一级 π 贡献 p³。即使系数位分歧亦然。
+
+这些是固定辅助层上的联合 Galois 像，尚需同时控制原点的有理除点域和实际 Kummer 像。
+
 [**R2119-transcendence-of-the-two-cubic-logarithm-directions-at-every-coefficient-embedding**](results/R2119-transcendence-of-the-two-cubic-logarithm-directions-at-every-coefficient-embedding.md) 已证明。分裂 Steinberg 新形式商任意一组在系数域上线性无关的代数点，在每个有限位同一系数嵌入上的对数值均在代数数上线性无关。任一非挠三次标准点仅有一个二进位时，两坐标之比在每个嵌入超越。允许 p 在三次域分歧和内扭。
 
 方向超越不能排除两条超越方向相等，也不排除整格约化后两坐标全零。
