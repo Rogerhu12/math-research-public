@@ -1,4 +1,4 @@
-name: Certify explicit polar caps relative to the complete waist in the spherical shoulder input
+name: Couple the local signed Gauss defect to the developed full-shoulder metric on the transferred physical mother
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -7,17 +7,20 @@ permissions:
   contents: read
   actions: read
 jobs:
-  cap_position:
+  spherical:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       WORD: '0'
-      SECTION: '0'
-      COEFFICIENT_JOB: '1'
+      SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 92b5debf5932dc0491ac75611e3e6f3f4da4dbe5
+      NEW_SOURCE: 3dec5cc054303503201732f3cda9704c4ed1420e
       LAST_READ: 2de71e3bf1aaa60060cbadd3150a65245e862cbb
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -52,8 +55,14 @@ jobs:
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "cap_position.py"
+              assert path == "joint_compensated_shoulder.py"
               pathlib.Path(path).write_text(code)
+          for key,name in [("acb9874458fdee9d2e79605c3490d8e454288b2d","spherical_cartan_shoulder.py"),("89d2193f2aeae805862ca54424edb1f24d4ead3b","compensated_meridian.py"),("4dc5f92c958b29c1fade317d8fec18e011c6dedb","broad_physical_potential.py")]:
+              pathlib.Path(name).write_text(json.loads(fetch(key))[name])
+          held=json.loads(fetch("6f6d619b1cab987347a1e1f829e2b4ef16169201"))
+          pathlib.Path("mixed_defect_coupling.py").write_text(held["mixed_defect_coupling.py"])
+          prior=json.loads(fetch("52af37d2364bbb543aa6c62e4d01b04e02e098cd"))
+          pathlib.Path("fixed_dirichlet_cap.py").write_text(prior["fixed_dirichlet_cap.py"])
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
           import json
@@ -77,14 +86,42 @@ jobs:
           pathlib.Path("old-read").write_text(new+"\n")
           PY
           python read_rules.py
-          python -m py_compile cap_position.py
-          pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3
-      - name: Restore the original complete Cartesian disk, including its polar row
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin a1c4f270894a104e87c19379f30bddcac8bb375f
+          git -C source show a1c4f270894a104e87c19379f30bddcac8bb375f:topics/visible-flex-larger-amplitude/scripts/r1600/directed_geometry.py > directed_geometry.py
+          test "$(git hash-object directed_geometry.py)" = "599883ee447ad5cc1875674d2ee712b32bc98396"
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 535e5befde9951b516aec5aa8d0aaa277bb2fe8c
+          git -C source show 535e5befde9951b516aec5aa8d0aaa277bb2fe8c:topics/visible-flex-larger-amplitude/scripts/r1736/selected-endpoint-certificate.json > selected.json
+          test "$(git hash-object selected.json)" = "955068b2feaae8c500e1cb375d900f0c0fdadb8d"
+          python - <<'PY'
+          import pathlib,json
+          pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 30e5bf8967c6dee8d7a7d992872d05d83dbae56d
+          git -C source show 30e5bf8967c6dee8d7a7d992872d05d83dbae56d:.github/workflows/larger-6b811939-osc-frozen-metric.yml > mobile-parent.yml
+          python - <<'PY_RESTORE'
+          from pathlib import Path
+          import json,textwrap
+          raw=Path('mobile-parent.yml').read_text()
+          a="          cat > mobile_rim_shoulders.py <<'PY_MOBILE'\n"
+          b="\n          PY_MOBILE\n"
+          assert raw.count(a)==1
+          src=textwrap.dedent(raw.split(a)[1].split(b)[0])+'\n'
+          patches=json.loads("[[\"        self.strongBase=(G,rad)\",\"        self.strongBase=(G,rad);self.xx=xx\"],[\"    def build(self,c):\",\"    def put_seed(self,seed):\\n        # Add the previous polynomial as an exact separate summand. All its\\n        # x-endpoint jets through order two vanish. No fit into new knots occurs.\\n        q=linspaceq(self.nq);sx=sph.space(self.xx,6);ang=sph.angle(q,4);T=sph.timebase(self.times,2)\\n        C=np.einsum('ti,ijk->tjk',T,seed.reshape((2,6,5)))\\n        ma=np.einsum('dxj,tjk->dtxk',sx,C)\\n        vv=np.einsum('dtxk,qk->dtxq',ma,ang[0])\\n        vq=np.einsum('txk,qk->txq',ma[0],ang[1])\\n        self.field.rad=j.asarray(self.strongBase[1]+np.stack((vv[0],vv[1],vq,vv[2])))\\n    def build(self,c):\"],[\"    old=sph.Field(12,23,np.array([0.,.5,1.]),(6,4,2),False)\\n    c=np.zeros(a.nvar);c[:a.nfield]=prolong(seed,old,a.field)\",\"    if word!=1:raise ValueError('only the unspent direction-one budget')\\n    # The accepted earlier 24-step input is recorded but is not optimized again.\\n    prior=json.loads(Path('word-zero/mobile-physical-rims.json').read_text())\\n    mat=np.asarray(prior['validation']['gramByTime'])\\n    print('ORIGINAL_MOBILE_EXTRA_TIME',np.max(mat,axis=0).tolist(),np.argmax(mat,axis=0).tolist(),flush=True)\\n    a.put_seed(seed);probe.put_seed(seed);c=np.zeros(a.nvar)\"],[\"    if min(audit[:5])<=0 or not np.isfinite(audit).all():raise ValueError(('invalid primary seed',audit))\",\"    if min(audit[:5])<=0 or not np.isfinite(audit).all():\\n        # If the exact transferred summand also needs a correction for the\\n        # new cap placement, restore a positive scalar graph at frozen real rims.\\n        from scipy.optimize import minimize\\n        def feasibility(z):\\n            cc=j.concatenate((z,j.zeros(a.nvar-a.nfield)))\\n            vals=[]\\n            for obj in (a,probe):\\n                ff,*_=obj.build(cc);_,_,_,_,_,gap,ax,y,*_=ff.run(cc[:a.nfield])\\n                vals.extend([j.mean(j.minimum(0.,gap-.04)**2),j.mean(j.minimum(0.,ax-.04)**2),\\n                             j.mean(j.minimum(0.,y-.20)**2)])\\n            return sum(vals)+1.e-11*j.sum(z*z)\\n        fg=jax.jit(jax.value_and_grad(feasibility))\\n        def pair(z):\\n            v,d=fg(z);return float(v),np.asarray(d)\\n        repaired=minimize(pair,c[:a.nfield],jac=True,method='L-BFGS-B',options=dict(maxiter=140,ftol=1e-17,gtol=1e-12))\\n        c[:a.nfield]=repaired.x;audit=np.asarray(st(c))\\n        print('RESTORED_POSITIVE_SEED',int(repaired.nit),audit.tolist(),flush=True)\\n        if min(audit[:5])<=0 or not np.isfinite(audit).all():raise ValueError(('positive recovery unresolved',audit))\"],[\"    obs=np.asarray(jax.jit(F.stat)(c));full=F.calib(c)\",\"    F.put_seed(seed);obs=np.asarray(jax.jit(F.stat)(c));full=F.calib(c)\"],[\"np.savez_compressed('mobile-physical-rims.npz',controls=c,mother=base,orders=[modes,6,order])\",\"np.savez_compressed('mobile-physical-rims.npz',controls=c,fixedSeed=seed,mother=base,orders=[modes,6,order])\"]]")
+          for original,revised in patches:
+              assert src.count(original)==1
+              src=src.replace(original,revised,1)
+          Path('mobile_rim_shoulders.py').write_text(src)
+          PY_RESTORE
+          python -m py_compile directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py joint_compensated_shoulder.py mobile_rim_shoulders.py mixed_defect_coupling.py
+          pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3 "jax[cpu]==0.4.38"
+      - name: Restore the independently enclosed Cartesian polar disk at its original representative
         run: |
           python - <<'PY'
           import os,hashlib,zipfile,pathlib,subprocess
           items=[[16517151383,14971763,"edab86d22980b5a903b1f6930933881c67b07801a3db8b3f1e3ac862da5e70ff","source-data","whole-radial-cartesian-cap"]]
-          items.append([16520421285,16404510,"d3499f04e5a7e7b5b1f08f7ffd016d0d284294f4205eb185e9199bb02b77c874","coeff","enclosed-cap-jets"])
+          import os
+          word=int(os.environ["SECTION"])
+          items.append([16523015471,10932,"8da7929f059891fa6b805679765d904496b7efa2b000491ec9c043339077db3a","positive-first","mobile-physical-rims"])
           for item,size,sha,d,pre in items:
               url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
               z=pathlib.Path(str(item)+".zip")
@@ -95,18 +132,21 @@ jobs:
                   assert sorted(f.namelist())==[pre+".json",pre+".npz"]
                   for p in f.namelist():(out/p).write_bytes(f.read(p))
           PY
-      - name: Integrate the certified radial jet and enclose true cap height and initial radius
+      - name: Transport the actual waist frame and fit the full spherical annulus to the fixed cap rim
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(["python","cap_position.py"])
+          p=subprocess.Popen(["python","mixed_defect_coupling.py"])
           while True:
               try: rc=p.wait(timeout=3000);break
               except subprocess.TimeoutExpired: subprocess.run(["python","read_rules.py"],check=True)
           raise SystemExit(rc)
           PY
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: actual-position-radii
-          path: actual-position-radii.json
+          name: signed-Gauss-whole-shoulder-${{ matrix.part }}
+          path: |
+            mixed-spherical-shoulder.json
+            mixed-spherical-shoulder.npz
           retention-days: 30
