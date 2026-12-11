@@ -1400,7 +1400,10 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
             def price(z):
                 upper=z[:n][mask];south_reflection=z[n:][mask]*np.array([1.,1.,-1.])
                 pts=np.concatenate((upper,south_reflection))
-                return float(np.max(cs.price(pts,np.zeros((*pts.shape,0)))[0]))
+                scores=cs.price(pts,np.zeros((*pts.shape,0)))[0];side,j=np.unravel_index(np.argmax(scores),scores.shape)
+                count=len(upper);i=np.flatnonzero(mask)[j%count]
+                return float(scores[side,j]),dict(hemisphere='north' if j<count else 'south',material=sites[i].tolist(),
+                                                  reflected_upper_cylinder_branch=(-1,1)[side])
             return price
         hints=[]
         for a in row.get('trials',[]):
