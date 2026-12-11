@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-small-division-points-and-the-total-pole-mass-with-trivial-poincare-pairing**](results/R2119-small-division-points-and-the-total-pole-mass-with-trivial-poincare-pairing.md) 已证明。用 Poincaré 线丛比较两个小除点，在排除高重根后合计同一理想上所有亏秩方向的极质量，去掉分裂二挠极点的熵项。对固定几何数据及大饱和范数，承载固定高度比例的分裂真极几乎全在近乎整个饱和理想上有恒等 Frobenius。
+
 - [**R2119-all-elementary-divisors-of-the-actual-undivided-translation-image**](results/R2119-all-elementary-divisors-of-the-actual-undivided-translation-image.md) 已证明。对原始未饱和整球标记，完整计算联合平移像的全部初等因子与任意 p^a 深度的精确次数。关键是可除 p^i 后仍缺失的乘法投影恰等于半径 M−2i 与前一球饱和商之差。
 
 - [**R2119-the-exact-joint-translation-lattice-of-the-whole-ball-over-all-original-torsion**](results/R2119-the-exact-joint-translation-lattice-of-the-whole-ball-over-all-original-torsion.md) 已证明。在原曲线全部挠点与所有基本混合线性塔的合成域上，整球饱和标记的除点平移格精确为 T 的 B 份和另一稳定格 T′ 的 D−B 份。所有加法导数仍独立。任意有限批好辅助层可同时取，无须好扭或最大异常素数。

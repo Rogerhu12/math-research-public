@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-small-division-points-and-the-total-pole-mass-with-trivial-poincare-pairing**](results/R2119-small-division-points-and-the-total-pole-mass-with-trivial-poincare-pairing.md) 已证明。用 Poincaré 线丛比较两个小除点，在排除高重根后合计同一理想上所有亏秩方向的极质量，去掉分裂二挠极点的熵项。对固定几何数据及大饱和范数，承载固定高度比例的分裂真极几乎全在近乎整个饱和理想上有恒等 Frobenius。
+
+高度常数仍随 p 和商改变，几何对象固定时的大参数结论本身并不排除单个任大 p。 寻找独立于 p 的低层曲线及其同点小除点，或对相应辅助截面与极大理想给出显式的常数。
+
 [**R2119-all-elementary-divisors-of-the-actual-undivided-translation-image**](results/R2119-all-elementary-divisors-of-the-actual-undivided-translation-image.md) 已证明。对原始未饱和整球标记，完整计算联合平移像的全部初等因子与任意 p^a 深度的精确次数。关键是可除 p^i 后仍缺失的乘法投影恰等于半径 M−2i 与前一球饱和商之差。
 
 满平移像能排除额外的全局除点关系，仍须把这些约束转化为实际极点深度或各层相对 Sha 的矛盾。 检测实际点强迫的局部标量 Frobenius 条件在变化分母上所能承载的质量。
