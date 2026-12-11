@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2150（The horizontal lift of the ordinary étale tower and algebraic independence of the shifted physical logarithms）**。求出普遍向量扩张上整条普通同源逆塔的水平提升及周期 −j/(90Ω)，建立真实 Cauchy 与对数测度，证明一切非零局部代数离支撑标记除 μ₆ 对称外均代数独立，推广至固定有理点族及正密度二次域标记，并从单一小移位 Frobenius 轨道重构原量。[完整证明](results/R2150-the-horizontal-lift-of-the-ordinary-etale-tower-and-algebraic-independence-of-the-shifted-physical-logarithms.md)。
+
 - **R2149（Canonical affine principalization and the geometric mean of the faithful residues）**。反射仿射域 B 与整个指数 p 的未分歧部分 H 满足 [B:H]=p。各线由 p 次非正规域主化，未分歧统一主化商最多一维且有最后全局单位判据。另证忠实 L(1) 几何均值趋一及类数调节子乘积的精确二阶渐近。[完整证明](results/R2149-canonical-affine-principalization-and-the-geometric-mean-of-the-faithful-residues.md)。
 
 - **R2161（A retraction for all finite CM rotation relations and the exact Hilbert threshold）**。对原次数九十及所有无分裂因子的偶次数，用共同格平移投影构造全体 CM 范一旋转不变的有限求和左逆。任意次数、任意零点值的有限 CM 缩放差都不能给出原截面，并有固定素数集上的非阿基米德误差下界。复 Hilbert 完备化中同一差分方程可解恰需至少三个分裂素旋转，并给最小能量。[完整证明](results/R2161-a-retraction-for-all-finite-cm-rotation-relations-and-the-exact-hilbert-threshold.md)。
