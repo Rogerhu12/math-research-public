@@ -285,3 +285,5 @@
 2026-12-11 21:24 UTC Astra-larger-6b811939-20261207 R2237. Certified signed first- and second-derivative differences from R2118 on all 576 radial cells, 12 material-angle sectors and 12 physical-time subintervals. The shoulder and disk radial Hessian components stay below .04048 and 1.338. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 21:24 UTC Astra-larger-6b811939-20261207 R2167. Use the continuous-choice workflow to control the inter-node losses of the fourth refinement and update the open mathematical gaps. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 21:32 UTC Astra-larger-6b811939-20261207 R2241. A whole-domain pass verified both absolute principal curvatures below 3.0229 on 19,801 of the 20,736 original radial/angle/time roots of the fine sphere. All 935 remaining roots are enumerated. Continue the whole metric and tube checks on the current physical inputs.

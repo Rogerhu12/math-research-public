@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 9cf9a3fb55159891d59bf4f78a54870ccb1451ff
+Latest README comparison: c3dc18d2b46e1adb463b90cc393e62f88e387499
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/fb684b82f920e96bfe81ecac75c726c0e2ce65b6/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -27,3 +27,5 @@ Latest README comparison: 9cf9a3fb55159891d59bf4f78a54870ccb1451ff
 [R2237](results/R2237-the-full-second-derivative-difference-on-the-fixed-fine-sphere.md) encloses the full difference of spatial first and second derivatives on the fixed fine sphere in every native radial cell, including the regular polar limits.
 
 [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) On 263 phases the independent fourth-level peak decreases to $1.681571\cdot10^{-9}$. A continuous selection controls every time on its selection grid.
+
+[R2241](results/R2241-certified-fine-sphere-curvature-on-19801-of-20736-material-roots.md) proves both principal curvatures below 3.0229 on 19,801 complete material space–time roots of the fixed fine sphere, with 935 roots remaining.
