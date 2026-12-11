@@ -181,3 +181,5 @@
 - [R1885](results/R1885-four-wide-meridian-strips-meet-at-each-pole-and-reach-the-reversing-four-turn-belt.md) A shorter belt reversing through equal inclinations carries four exact positive-width isometric bridges at each end. Their common half-length is 6.10 and the initial assembled diameter is below 9.93. Eight intervening faces need filling and the whole normal tube remains to be checked.
 
 - [R1935](results/R1935-frozen-shoulder-direction-and-radius-on-two-physical-grids.md) Derives the two-dimensional eigenvalue reconstruction and reports both complete frozen-belt whole-shoulder fits. True boundary two-jets agree and both final metric and reach checks fail.
+
+- [R1939](results/R1939-intrinsic-curvature-and-five-direction-reconstructions-on-the-original-two-controls.md) Uses the original arrays to find intrinsic curvature above 1600 and trace the unique candidate radii through five prescribed directions. These metrics are too sharply curved for the hard marks.
