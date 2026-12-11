@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 6e9f8d817556c9ec8d5e0ab2461a63b09c6c7143
+Latest README comparison: 3e4f81d8195875ef9fe0f6238e0b2dc003204fcf
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/ad213e9e57aebe428becf530f48723ed466381ba/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -57,3 +57,5 @@ Latest README comparison: 6e9f8d817556c9ec8d5e0ab2461a63b09c6c7143
 [R2089](results/R2089-separating-positive-and-negative-bends-through-an-actual-thick-exchange.md) A thick closed motion has initial diameter below 9.94 and full quotient above 2.07. Fixed material intervals separate the bending signs through every phase. A new transverse cut changes the spherical approach.
 
 [R2093](results/R2093-broad-exact-shoulders-with-two-curvature-signs-across-all-the-staggered-turns.md) One common metric on the actual broad shoulders adds over 43 units of nonzero Gaussian-curvature area. A fourth power in Fermi coordinates permits Cauchy continuation through every sign cut and any finite number of bands. The eight remaining sectors are open.
+
+[R2097](results/R2097-signed-shoulders-with-two-simultaneous-moving-polar-caps.md) Six of eight simultaneous product-cap scans retain the signed arm windows at all 18001 sampled inclinations. Two rigorous boxes independently check the final R2089 interval.
