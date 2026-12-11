@@ -150,7 +150,7 @@ class Surface:
             # Quintic Hermite data at the waist. Use powers of the distance
             # to the pole and scale angular derivatives before contraction.
             d=(C*(1-v))**(-j)*(-1.)**i/L**i
-            self.active.append(np.stack([r.deriv(i)(1-v)*d,-K*L*L*g.deriv(i)(v)*d]))
+            self.active.append(np.stack([r.deriv(i)(1-v)*d,-K*L*L*g.deriv(i)(v)*d*(-1.)**i]))
     def correction(self,w,jac):
         def angles(z):return waist_angles(self.cfg,self.t,self.phi,z)
         b=angles(w)-self.orig
@@ -396,6 +396,27 @@ def latitude_window(cfg,x,times):
     log("RADIAL_LATITUDE_WINDOW",**row)
     return row
 
+def selected_jet_check(cfg,x):
+    rng=np.random.default_rng(27)
+    phi=np.array([.031,.312,.992,1.424])
+    y=np.array([.023,.092,.148,.372,.55,.83,.95])
+    q=Profile(cfg,y);k=q.k
+    w=x[q.k1:k]+rng.normal(size=k-q.k1)*.0017
+    h=x[k:].reshape(len(cfg["time_controls"]),-1)[0]
+    def jets(v,a):
+        j=Surface(cfg,v,a,0.).jets(h,False,w)
+        scale=np.repeat(C0(cfg)*(1-v),len(a))
+        j[2]*=scale;j[4]*=scale;j[5]*=scale**2
+        return j
+    b=jets(y,phi);errs=[]
+    for eps in [1.e-5,2.e-6,4.e-7]:
+        r=(jets(y+eps,phi)-jets(y-eps,phi))/(2*eps*cfg["length"])
+        s=(jets(y,phi+eps)-jets(y,phi-eps))/(2*eps)
+        errs.append([float(np.max(abs(r[:3]-b[[1,3,4]]))),
+                     float(np.max(abs(s[:3]-b[[2,4,5]])))])
+    log("PHYSICAL_JET_DIFFERENCES",errors=errs)
+    if min(map(max,errs))>1.e-5:raise ValueError("physical derivatives")
+
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
     x=None;reports=[]
@@ -413,6 +434,7 @@ def main():
             file=Path(cfg["sources"][0]["input"])
             assert hashlib.sha256(file.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
             with np.load(file,allow_pickle=False) as data:x=expand_direct(cfg,o.terms[0].q,o.p,data)
+            selected_jet_check(cfg,x)
             latitude_window(cfg,x,np.arange(9)/8)
             log("DIRECT_START",sha=save(out/"direct-input.npz",x),sites=o.N,variables=len(x),rows=verify(cfg,x,[0.,1.]))
             v=np.random.default_rng(501).normal(size=len(x));v/=np.linalg.norm(v)
