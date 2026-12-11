@@ -12,55 +12,37 @@
 
 [实闭球全时几何](results/R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md) 19326 盒覆整域；C²、初径<2.96、厚度≥.296、双签材幅≥.895、真异像同物成立。仍缺同g和加密。
 
-[水平支撑整管](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 凸平截闭面主率与固定水平法角的∂zN_z同受1/R约束即可全局达管。逆图度量须取两谱倒数，极端正则喷已列。
-
-[水平截面实算](notes/R940-a-closed-moving-horizontal-support-fit-with-a-common-polar-profile-and-inverse-labels.md) 五相相对误差 .042298、焦率 .966004、嵌套 .964027，初半径 1.477602，待全域包围。
-
 [整球谱严界](results/R940-a-six-percent-uniform-common-metric-bound-and-a-strict-strain-witness-on-the-actual-closed-horizontal-sphere.md) 同一已证实闭面 ε在(.042285,.06)，含双极和全部时刻。初径进一步<2.958990144。须改实际解，不能只加密。
 
 [五相实网格](notes/R940-five-materially-corresponding-meshes-for-the-closed-horizontal-sphere.md) 各 32618 点、65232 面、1239609 字节，固定标号双极到双极；尚非同g。
 
-[消去全经度](results/R940-eliminate-the-longitude-by-a-single-primitive-for-the-entire-nonradial-material-metric.md) 给定实体与材料纬圈，用弧长和平均切向速度恢复唯一零均剪切注册；共同g等价周长、横速、余剪切同时相同。镜圈连续移钟则迫径向。
-
 [共同面积势](results/R940-a-shared-area-potential-gives-the-common-metric-and-a-direct-cartesian-hessian-solver-on-the-entire-cap.md) 一张W(f)、每物一个f和真实XYZ代替双坐标；极点及圈周期、真实Jac和有限缺陷传播均有明式。
 
-[仿射物理场](notes/R940-affine-time-physical-fields-and-two-spectral-hinges-on-the-whole-oval-cap.md) 九相 .029690、焦率 .983693、初半径 1.475536，均为采样。
+[Gauss与势范数两标量](results/R940-the-common-cap-metric-follows-from-the-area-potential-norm-and-gaussian-curvature.md) 真腰测地及正向势配准后Jacobi方程唯一给df²/W+Wdθ²，含C²物与正规极；可从实末形改解更小的完整方程组。
 
-[非径向六盘](notes/R940-the-full-material-mean-of-three-clocks-with-six-new-physical-solves-in-moving-knots.md) 原三相 .02174，增解六相 .108373，另八时刻 .268533。
-
-[完整肩带后整盖](notes/R940-propagating-the-moving-hyperbolic-shoulder-to-the-actual-exit-before-the-polar-solve.md) 九相传播复核混合二喷差 <2.19e-9，新盘谱误差 .047283、焦率 1.005070。
-
-[释极与腰谱](notes/R940-a-shared-elliptic-pole-and-free-gap-preserving-curvature-spectrum-in-the-horizontal-sphere.md) 实形峰 .027772 后约停滞，下一改全局小块求导，整管须重新付。
-
-[三次全时实体](notes/R940-one-cubic-time-physical-path-and-a-full-material-fourier-tensor-at-seventeen-clocks.md) 十七相谱 .028065，焦1.180514，初半径1.479464。下一在实物极点守共同Gauss喷。
-
-[解析全局导](notes/R940-analytic-global-jet-derivatives-on-the-released-pole-do-not-remove-the-whole-cap-residual.md) 五相最大谱 .031213，初半径1.482715，尚未改善共同g。
-
-[零可行罚](notes/R940-an-exactly-inactive-geometric-penalty-on-the-real-pole-and-waist-family.md) 全物仍 .042169，局部焦1.002534/嵌套1.001622。未把改变目标当完成。
-
-[整盘面积势](notes/R940-the-full-physical-area-potential-solve-and-its-attained-two-jet-residuals.md) 真实Hess峰4.09降到.346686，norm差.032497，仍焦1.177093；现从实末场精确共用极点Gauss喷。
-
-[旧固定极点不可达整管](results/R940-the-fixed-polar-jet-of-the-cubic-tensor-family-exceeds-the-reach-curvature-bound.md) 旧张量极点 K∈[-17.644231,-17.644230]，腰直径强制 |K|≤12.585086，故不得冻结此 profile 求精确或趋零精化，已换可调共同极点数据。
+[正规极材料图](results/R940-a-fixed-regular-polar-material-correction-and-its-exact-relative-gram-tensor.md) 只减梯度角极限的非刚部分，保O(r²)真尾；固定截断在精确解上消失。给全部径向、混合、角向相对Gram公式供新实解复价。
 
 [旧完整极盘误差下界](results/R940-the-complete-fixed-polar-tensor-has-a-rigorous-three-ppm-metric-error-floor.md) 完整保存张量与 mandatory reach 的整盘面积矛盾给 ε>3.0338182492e−6，已严排此固定输入的一次1ppm；需改共同极点数据。
-
-[全角腰部三阶面积势](results/R940-the-horizontal-cap-forces-a-full-angular-third-area-jet-at-the-moving-waist.md) 真帽强制 f_uuu=CD³(K0²rho_t²−K0)−CDℓ²，含40频与二次时间，已显式保留且从757维实回件续到三标量时间控制。
 
 [水平支撑总H的严格凸式](results/R940-total-mean-curvature-is-a-strictly-convex-functional-of-horizontal-support-with-fixed-height.md) 固定z、z_u>0的真镜球 ∫Hmean=2πH+∫h_u atan(h_u/z_u)；非恒affine h与光滑等距总H不变相冲突，改解面积/总H双标量隐式物理修正。
 
 [共同与物理极点相容修正](results/R940-a-regular-common-tensor-correction-and-an-exact-polar-determinant-remove-the-fixed-pole-obstruction.md) 新共同 aa 添−(κ−κold)L²r²y³e^(−48r)/3取κ=−.2，物理极 H 由sinh/cosh全时detκ，完整M与三次XYZ仍自由，实续48721737757。
 
-[双全局隐式物理续算](notes/R940-two-global-physical-integrals-are-matched-by-an-actual-implicit-support-correction.md) 真数组两控解面积/总H，9时根雅可比最小奇异值>.9246，粗细积分差<1.34e−15；已承接1279维末解成1280维非线性物理时间，仍欠全g。
-
-[实盖经度消元](notes/R940-the-attained-physical-cap-after-eliminating-each-material-longitude.md) 真空间三段继续后共同Gram仍.047463、焦值1.04641；保留末形，不重复冻结实物的同一次求解。
+[真实极点原型](notes/R940-the-first-physical-pole-family-and-the-corrected-mixed-coefficient.md) 原型真谱.03537、焦1.039未达标，实际混合系数差因子2已更正；保留全部内场并投影真实Hessian后续算。
 
 [整盖两全局积分](results/R940-exact-cartesian-two-jet-derivatives-of-area-and-total-mean-curvature.md) 真两喷给面积与总平均曲率离散精确Jac；两内部XYZ场隐式配齐A,S，保腰极二喷，用于已保存整盖的完整共同度量继续。
 
-[真Cartesian两积分根](notes/R940-the-actual-cartesian-global-invariants-and-the-resolved-curvature-direction-test.md) 九相真空间分布场配齐A,S，σmin>.9656；积分加密仍有1.45e−4差，完整PDE在其实际末形上继续。
+[实样条分区积分](notes/R940-physical-spline-panel-quadrature-for-the-actual-cartesian-cap-integrals.md) 同实际场径角加密后总H差1.626e−7；只限初径的定义已贯穿后继，仍需完整共同g与全时管。
 
-固定同一材料钟 t∈[0,1]，腰标角移 πt/2。现有同物已满足两种振幅和管。须求新的真实水平支撑、极点二次型、正向反坐标和共同 B 或更一般同一张量，使三分量误差同时达标，随即冻结 g 与解支做全域加密。允许同改腰形和角向加速，保持 K<0 的镜腰、腰标轴差和正向 chart。旧三相非径均张量解不作全时解用。完整旧 cubic 张量已被整极盘面积证排除1ppm，须改变极点二阶数据。新分支显式改共同极点 K 到−.2且物理 Hessian 行列式全时相同，同时继续修正极点三阶势和整角腰部三阶势的真实帽。每一项均从已保存末数组接续，新的几何与 g 需重新全域验证。水平支撑的有限多项式物理时间已受总H严格凸式限制，当前已改用面积/总H两系数的隐式非线性物理时间，所有局部共同g方程仍须实解。自由Cartesian帽也已以分布内部场在九相配齐有限求积A,S，独立加密总H尚差1.45e−4。局部Hess导数已分块核，有限差分异常集中于曲率过渡。完整Cartesian共同势已从其实际末数组继续；尚无新全时管证明。
+[两标量真帽实返](notes/R940-the-actual-gauss-and-norm-cap-reveals-the-need-to-control-the-material-angle.md) Gauss标价.1447及范数.0424仍有Hess135，保存末形并改用可积分角curl直接价完整Gram。
 
-[此前真卷十六补片、等轴空间腰、解析鞍腰等证据](https://github.com/Rogerhu12/math-research-public/blob/4b1025c4c4d0dca365963ab116e1f6a44d2f940c/topics/visible-flex-new-mechanism/open.md)。
+[两组Cartesian真解](notes/R940-two-actual-cartesian-implicit-integral-continuations-and-the-material-angle-successor.md) Hess支.2778及范数.0374、Gauss支Hess103，焦均未达；从Hess真实末场改解curl及相对范数，积分改分区精算。
+
+[材料角curl的有符号原函数与完整相对谱](results/R940-an-integrated-angular-curl-and-the-potential-norm-control-the-complete-registered-metric-without-differentiating-the-norm-error.md) 给无需微分范数残差的有限误差公式，含腰通量与极点修正全部导数。当前已从各自真实末数组切换为 Q/W−1 和角curl，并在水平盖上独立积分真实腰弧钟至极点，价重配后的完整三Gram。Cartesian两整体积分使用样条分区12径阶、每角段16子区，另以24径阶32子区复价。
+
+固定材料钟 t∈[0,1]，腰标角移 πt/2。既有闭球宏观几何已证，其共同度量只达到百分数级。旧完整极张量已被极盘面积证排除1ppm，后继改变了共同极点曲率并更正实际混合系数。当前的自由完整张量与径向共同势为两条真实输入路线。水平支撑已用面积和总平均曲率的两系数隐式根允许非线性物理时间。全部后继只限制初形直径，保留全时管约束。须继续求出同一个真实闭面上的全时共同g、两种振幅和管，再冻结g与全部参数作同一问题的加密。有限采样、两标量小残差以及积分收敛均未代替这项完成条件。
+
+[此前运动鞍腰、全域几何与连续物理帽记录](https://github.com/Rogerhu12/math-research-public/blob/47b9fa0458c38cde87b8d6b5205ee49fa106e328/topics/visible-flex-new-mechanism/open.md)。
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
