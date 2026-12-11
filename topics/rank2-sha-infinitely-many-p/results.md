@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1823（Exact layer growth and the first denominator of every normalized inverse from one étale series）**。每个归一逆差分的首个分母层及此后增长由同一平展级数给出。三次只用原二、三次系数，更高阶有截断对数修正。[完整证明](results/R1823-exact-layer-growth-and-the-first-denominator-of-every-normalized-inverse-from-one-etale-series.md)。
+
 - **R1822（A self-dual integral Fourier law and equal denominators at both primes in the entire CM tower）**。任意阶归一逆差分在全核上的有限 Fourier 变换交换共轭方向，连通与平展两处的最小系数赋值逐层完全相同。[完整证明](results/R1822-a-self-dual-integral-fourier-law-and-equal-denominators-at-both-primes-in-the-entire-cm-tower.md)。
 
 - **R1821（One trace-normalized third inverse in the full integral tower of every sifted conductor）**。每条筛过的除点塔有唯一逐层迹零的三次逆差分，满足精确分布。塔外分母恒定，原主部均无限时连同原点的整插值在各层同时成立。[完整证明](results/R1821-one-trace-normalized-third-inverse-in-the-full-integral-tower-of-every-sifted-conductor.md)。

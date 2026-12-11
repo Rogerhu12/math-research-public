@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4f53a430aa8c86f6fe7169f669e049e89e177a39
+最近读过的提交：4a6feac9b027e04cbe0d458fd07738c0bd9ec40a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -24,10 +24,6 @@
 
 ## 新增数学结论
 
-### R1819：A joint residue obstruction for all four maps and linear degree on every division orbit
-
-四个映射有同一保留原标记的留数泛函，排除任意有理函数的共同差分表示。即使自动可解的二次差分在有限轨道也需要至少线性次数。[完整证明](results/R1819-a-joint-residue-obstruction-for-all-four-maps-and-linear-degree-on-every-division-orbit.md)。
-
 ### R1820：The connected and étale ordinary axes of the fixed rational function at every large split prime
 
 取实际复乘 Frobenius 生成元，旧标记可置换而保留原权。每个充分大分裂素数的连通及平展两轴都满足原通常 Selmer 阶数下界。[完整证明](results/R1820-the-connected-and-etale-ordinary-axes-of-the-fixed-rational-function-at-every-large-split-prime.md)。
@@ -39,3 +35,7 @@
 ### R1822：A self-dual integral Fourier law and equal denominators at both primes in the entire CM tower
 
 任意阶归一逆差分在全核上的有限 Fourier 变换交换共轭方向，连通与平展两处的最小系数赋值逐层完全相同。[完整证明](results/R1822-a-self-dual-integral-fourier-law-and-equal-denominators-at-both-primes-in-the-entire-cm-tower.md)。
+
+### R1823：Exact layer growth and the first denominator of every normalized inverse from one étale series
+
+每个归一逆差分的首个分母层及此后增长由同一平展级数给出。三次只用原二、三次系数，更高阶有截断对数修正。[完整证明](results/R1823-exact-layer-growth-and-the-first-denominator-of-every-normalized-inverse-from-one-etale-series.md)。
