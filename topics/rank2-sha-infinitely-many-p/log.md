@@ -83,3 +83,5 @@
 2026-12-11 07:59:40 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1973。构造W⋊T上λ-log全k[E[p]]字符并真正归纳到W⋊G，精确算nonsplit完整字符。初等证明原小cusp column的Φ像不交换，故经abelian Kummer cover的同column lift在二阶受阻。完整CM p-divisibility付乘积字符=1，未付加法高阶trace，并给二/三阶具体反例，保留真全Ind作为可研究对象。
 
 2026-12-11 08:03:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜文献校正。为处处紧标记动机的复常值添加原椭圆曲线解析秩恰二的直接下界证明链接，保留原陈述及全部局部因子。
+
+2026-12-11 08:03:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜文献校正。将同一解析秩直接证明链接同步到R1969完整结论卷。
