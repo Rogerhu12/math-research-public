@@ -41,23 +41,26 @@ def correct(section,c,refdirs,tab,R,limit,margin):
         if not ok:break
     raise ValueError('the active physical faces did not close')
 
-def main():
+def main(contact_type=None):
     cfg=json.loads(Path(sys.argv[1]).read_text());src=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(exist_ok=True,parents=True)
     get=lambda name:np.load(next(src.rglob(name)))
     cur=get('complete-three-integral-contact-corrected-spherical-motion.npz')
     bal=get('actual-balanced-three-integral-sphere-with-new-positive-registration.npz')
     parent=get('physical-shortcut-exchange-on-the-terminal-three-integral-sphere.npz')
+    seed=parent['coefficients'][-1]
+    if 'saved_parent' in cfg:seed=get(cfg['saved_parent'])['coefficients'][-1]
     alpha=get('analytic-reciprocal-sphere-6-0.npz')['axes'];m=joint.Model(6)
     m.centers=list(np.split(alpha,np.cumsum([2*j+1 for j in range(6)])))
     v=cur['donor'];ang,w=joint.quad(cfg['quad']);tab=m.tab(ang);raw=last.RawGeometry(alpha,ang)
     _,_,A,M,_=geo.moments(raw.B@cur['coeff'][0],np.zeros_like(raw.B@cur['coeff'][0]),raw.B@v,w,0.,0.,True)
     ref=np.array([M,M*M-4*np.pi*A]);offset=float(bal['offset']);target=float(cur['target']);R=cfg['radius']
     def section(c):return prev.Section(m,prev.fit_mass(c,v,tab,w,target)[0],offset,tab,w,v,ref)
-    ss=section(parent['coefficients'][-1]);marks=parent['terminal_directions'][:6]
+    ss=section(seed);marks=parent['terminal_directions'][:6]
     # Two genuine independent address banks, cross-connected as one graph.
     dirs=np.vstack([parent['terminal_directions'],joint.sphere(4)[0]@np.array([[0,1,0],[0,0,1],[1,0,0.]])])
     key=np.round(dirs,12);_,firstids=np.unique(key,axis=0,return_index=True);dirs=dirs[np.sort(firstids)]
     body=joint.sphere(4)[0];grid=last.RawGeometry(alpha,joint.sphere(5)[0]);gt=m.tab(body)
+    contact=contact_type(m,R,joint.sphere(5)[0]) if contact_type is not None else None
     macro=8.11832962420-.6*8.15285089-.005
     states=[];rows=[];tries=[];bank=[];scale=cfg['coefstep']
     for it in range(cfg['steps']+1):
@@ -69,8 +72,12 @@ def main():
             if value is not None:vals.append(value);der.append(dp);live.append(path)
         bank=live;now=first.arc(xx,None,fresh[0],R)[0];c,dc=first.chord(xx,dX)
         vals=np.array(vals);der=np.array(der);ix=np.argsort(vals)[:48]
+        if contact is not None:
+            _,addresses=contact.separate(ss);contact.add(addresses)
+        active_body=contact.chart(body) if contact is not None else body
+        gt=m.tab(active_body)
         vals_guard=actual.guards(ss,gt,R)
-        ids=np.unique(np.argpartition(vals_guard,25,axis=0)[:25].ravel());v0,J=actual.guards(ss,m.tab(body[ids]),R,True)
+        ids=np.unique(np.argpartition(vals_guard,25,axis=0)[:25].ravel());v0,J=actual.guards(ss,m.tab(active_body[ids]),R,True)
         states.append(ss.c.copy());rows.append([int(it),float(now),float(c),*map(float,grid.budget(ss))])
         print('ACTUAL PROJECTED CHORD AND INDEPENDENT PATH ADDRESSES',rows[-1],len(bank),len(xx),flush=True)
         np.savez_compressed(out/'projected-terminal-physical-coefficients-and-independent-addresses.npz',coefficients=states,steps=rows,attempts=tries,directions=dirs)
@@ -83,12 +90,16 @@ def main():
         for half in range(12):
             f=.5**half;cc=ss.c.copy();cc[1:]+=f*sol.x[:-1]
             try:
-                trial,ncorr,err=correct(section,cc,marks,gt,R,macro,cfg['face'])
+                if contact is None:
+                    trial,ncorr,err=correct(section,cc,marks,gt,R,macro,cfg['face'])
+                else:
+                    trial,ncorr,err=contact.project(section,cc,marks,body,macro,cfg['face'])
                 rad=grid.budget(trial)
                 if min(rad)<R+.0001:raise ValueError('independent focal or support')
                 tx,_=first.true_X(trial,dirs,False);new=first.paths(tx,R,1)
                 upper=first.arc(tx,None,new[0],R)[0];tc=first.chord(tx,None)[0]
             except (AssertionError,ValueError,FloatingPointError,np.linalg.LinAlgError) as exc:
+                if half in (0,6,11):print('Rejected physical proposal',it,f,str(exc),flush=True)
                 tries.append([it,f,-1,0,0,0]);continue
             tries.append([it,f,upper,tc,ncorr,float(min(rad))]);bank=list(dict.fromkeys(new+bank))[:100]
             if upper>now+5e-6:
