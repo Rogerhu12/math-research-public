@@ -416,3 +416,5 @@
 - [192步真实球面的全时正高斯质量根](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md)。旧83与新47整区间覆盖全时；七处重接在两根箱凸包上导数同负，故给唯一连续选根。
 
 - [217个真实三积分中间截面修正与独立半格价](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-physical-correction-at-all-31-intermediate-sections-restores-part-of-the-two-signed-focal-budgets)。中相第二本征量.26206至.32602，整曲线负焦最弱处15/64，.70635低于.82451。
+
+- 2026-12-11 11:33:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 [二次角频率的对数权](results/R940-one-slack-jet-in-one-tangent-graph-suffices-for-a-logarithmically-weighted-harmonic-disk-minimum.md) 改目标后，非零局部极小迫每个极点切图在每个非零梯度可微点触界。一个切图中一个严格点足以迫全盘精确径向。还需排除这种饱和、提升C²并满足整管。 已在原直接坐标workflow接八腰系数重新求解，另接自由共同面积、总H和镜长。
