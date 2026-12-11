@@ -35,11 +35,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16507246606/zip" > parent.zip
-          echo '4a73a8680f338e056341da84a09f888fb597b47565a9a9efde22f38940935101  parent.zip' | sha256sum -c -
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16509361634/zip" > parent.zip
+          echo 'f5a03157a8e97c8026626387542eb74d4b32f6f4b71a59238702ce0870931efd  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'latitude-live.npz' > 'annulus/latitude-live.npz'
-          echo 'ed5afa3459bfac95157329eae51d0cc879f1000658370ee218cfa625bdb20383  annulus/latitude-live.npz' | sha256sum -c -
+          unzip -p parent.zip 'latitude-0.npz' > 'annulus/latitude-0.npz'
+          echo '9093d842a92d7f66f198906d1e4331142805016f80336735a5d6f180e8a865cc  annulus/latitude-0.npz' | sha256sum -c -
       - name: Solve three physical ring quantities and all shape guards
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_solve_physical_latitudes_with_variable_heights_and_eliminate_every_longitude_and_both_common_scales.py' 'topics/visible-flex-new-mechanism/computations/20261211-nonplanar-latitudes-on-the-actual-repaired-sphere-with-eliminated-longitude.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
