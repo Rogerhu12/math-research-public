@@ -391,3 +391,6 @@
 - R940 已证明 [三时窗真补片](results/R940-a-true-common-negative-metric-goes-past-the-crossing-height-with-global-balls-in-three-time-windows.md) 共同负K真补到.002230，越过实相交点；三正长时窗整带与两片双序法球.8979，仍须越过扫端。
 
 - R940 已证明 [全纬材料幅](results/R940-a-single-envelope-over-both-actual-lids-can-determine-the-exact-quarter-period-material-displacement.md) 互补纬八标的双刚姿平方误共用一个倾角变量。可在实盖内选保护标替代固定.8845轴差，给出整载体幅精确判据。
+
+- R940 已证明 [固定接点闭带](results/R940-a-continuous-return-with-every-ruling-direction-and-material-junction-fixed-on-the-whole-time-interval.md) 新21.5周期固定斜率与两口全部接点，2048盒闭合，曲率<1.070。5–8段全时严格正，材料幅>2.7729。
+- R940 已证明 [固定口全时法球](results/R940-the-annulus-with-all-junctions-fixed-has-global-balls-on-the-entire-time-interval.md) 全时嵌入与双向.914球已证，保带的达标闭补须D₀>8.9058；先保D₀<9.14。
