@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d7539e589e830524cc47873f8e0569fca45a63d4
+最近读过的提交：9a598e2f519c11b8899d098a54163159db096eb9
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -16,10 +16,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2030：The integral wild companion quotient and its exact norm at every odd layer
-
-惰性研究素数处把两套真实伴点在奇层逐级整除偶次分圆因子，原点与交换点得唯一整商 $\Theta$。底层 $Q$ 以互反直接生成放宽的整体模，在同一局部 Kummer 线上证交换源的另一投影全零。每个奇层本原角色都有 $|\Theta(\chi)|^2=D_0 L(\psi_{225}\chi,1)/L(\psi_{25}\chi,1)$，常数与裂辅助完全相同。[完整证明](results/R2030-the-integral-wild-companion-quotient-and-its-exact-norm-at-every-odd-layer.md)。
 
 ### R2031：The exact wild linear term of the companion quotient from the original inert rows
 
@@ -56,3 +52,7 @@
 ### R2039：A single split ray logarithm with its exact sign at every auxiliary depth
 
 固定另一惯素数的一枚非零奇层角色标记。在它对 $\mathfrak s$ 非平凡的全部活跃分裂辅助 $s$，用实际 split Weil 平移、相反轴 Fourier、混合点与标记处的 Euler 迹消去每枚角色的独立符号，得到 $\sum_x\ell_s(x) f_A(x)=c(p)\Delta_{s,h}/k\bmod p^h$，$f_A$ 是原 225 截面在 $E_1[\mathfrak s]$ 的刚化值。任意大惯或裂 $p$、任意 $h$ 都可正密度取标记非平凡且行列式为单位的 $s$，读数保留通常主部的精确阶。[完整证明](results/R2039-a-single-split-ray-logarithm-with-its-exact-sign-at-every-auxiliary-depth.md)。
+
+### R2040：The split point derivative and the elliptic theta logarithm in the fixed Mordell–Weil pairing
+
+在任意 $p^h\mid s-1,\ p\nmid\#A(\mathbf F_s)$ 用真实 $D_r$ 混合类与处处紧的 Poincaré 纤维同提，计算全部局部障碍，得 $D_sW_{B,s}=2(a_s(C)-\delta-\bar\delta)\bar\xi\,c(p)H_sQ$。若 $B,C$ 也非异常，去掉前稿的额外标记及活跃条件，原单射线一阶和精确为 $-(\psi_A(\mathfrak s)-1)c(p)H_s/(\lambda k)$。$2H_s$ 是旧固定标记的实际驯配对，未改变其 Euler 因子或擅取平方根。[完整证明](results/R2040-the-split-point-derivative-and-the-elliptic-theta-logarithm-in-the-fixed-mordell-weil-pairing.md)。
