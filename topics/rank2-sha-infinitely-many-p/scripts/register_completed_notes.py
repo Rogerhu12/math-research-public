@@ -382,6 +382,46 @@ def current_page(path, number, when, staged):
     return fresh
 
 
+# Update the current research entry without accumulating superseded open items.
+frontier = request.get("frontier")
+if frontier:
+    import hashlib
+    head, when = pull()
+    handoff = TOPIC / "HANDOFF.md"
+    old = handoff.read_text()
+    start = "## 当前直接入口\n"
+    end = "## 新增数学结论\n"
+    if old.count(start) != 1 or old.count(end) != 1:
+        raise ValueError("unexpected handoff headings")
+    before, remainder = old.split(start)
+    body, after = remainder.split(end)
+    raw = body.strip().encode()
+    digest = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
+    if digest != frontier["previous_blob"]:
+        raise ValueError("research overview changed; retain the other researcher's text")
+    fresh = before + start + "\n" + frontier["overview"].strip() + "\n\n"
+    if len(fresh.encode()) > 8250 or revision_line.search(frontier["overview"]):
+        raise ValueError("invalid research overview")
+    problems = TOPIC / "open.md"
+    opened = problems.read_text()
+    previous = frontier["previous_problem"].strip()
+    replacement = frontier["problem"].strip()
+    if opened.count(previous) != 1 or not replacement.startswith("## "):
+        raise ValueError("current open item changed")
+    revised = opened.replace(previous, replacement, 1)
+    if len(revised.encode()) >= 30000:
+        raise ValueError("open page too long")
+    write_checked(handoff, fresh + end + after)
+    write_checked(problems, revised)
+    log = TOPIC / "log.md"
+    write_checked(log, log.read_text() + "\n" + when + "｜" + session
+                  + "｜更新当前直接入口及待证条件。" + frontier["summary"] + "\n")
+    update_handoff(handoff, head)
+    staged = [str(p.relative_to(ROOT)) for p in (handoff, problems, log)]
+    git("add", "--sparse", "--", *staged)
+    git("commit", "-m", "Update the current exact criterion and open arithmetic test")
+    publish_with_rebase("current-criterion", handoff)
+
 for item in request.get("entries", []):
     number = int(item["number"])
     head, when = pull()
