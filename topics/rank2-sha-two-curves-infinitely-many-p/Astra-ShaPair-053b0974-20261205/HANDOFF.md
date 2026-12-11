@@ -52,6 +52,10 @@ R527–529 全塔剩余系统等于经典 Heegner 导数。任一非零则上述
 
 [全证](results/R57-536.md)。若 v 是 ℓ+1 的 q 赋值，s 是 Heegner 迹非零的纯 q 角色层数，e 是其循环格的饱和商不变量长度，则 b=v−s+e。经典导数模 qᵃ 的阶恰为 q^max(0,a−b)，只需 2b<v 即证原主部有限。
 
+## R537 — 一次、二次导数可用全部精度，单素数只需 e<s
+
+[全证](results/R57-537.md)。用一个任意深的新素数同时检出导数和互补符号测试类，整体互反只留两项。可以逐个替换辅助因子且不降低导数阶，R528 的额外精度条件完全去掉。故单导子只需迹零格中点的余不变量非零。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -60,6 +64,6 @@ R527–529 全塔剩余系统等于经典 Heegner 导数。任一非零则上述
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：把该整格指数化为有限域约化的联合读数，并研究能否直接迫使其小于 v 的一半。
+下一步：用同一配对双向比较所有单素数的固定精度读数，提取与辅助素数无关的全局映射。
 
-最近读点：82704e9038174e5c35f353a1b3af33adfa0830e6
+最近读点：4d253337b934362394a06b947d8338dcc3319e54
