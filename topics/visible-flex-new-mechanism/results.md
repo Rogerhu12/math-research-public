@@ -512,3 +512,5 @@
 - [在新初球对42步末球上，513个正球面图经双向短路联合筛，实四标两号>1.641766/1.643958；再16次物形和材图联动后的量价](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#two-sided-distance-tests-change-the-selected-macroscopic-witness-on-the-complete-physical-spheres)
 
 - [第276站起的42次真实改形：全时精确保面积和总均曲率、reach≥.80762>D₀/10、双宏>.30011D₀、去标>.1536；原两标仍严排1ppm](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-exact-two-integral-continuation-has-a-complete-normal-tube-at-the-actual-required-radius)
+
+- [释放新双积分球两端的全部对应，六真标两号位移>2.261873/2.381020，六个纬向扭转全局插值](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#six-freely-matched-material-points-have-an-explicit-positive-global-spherical-interpolation-on-the-two-invariant-physical-spheres)
