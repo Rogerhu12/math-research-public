@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: febca7ef6a44d6f430d9642cbbbe6a7eda8fae51
+Latest README comparison: 5cc3128b83ee6378778409e378b71f28b820d0f4
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/febca7ef6a44d6f430d9642cbbbe6a7eda8fae51/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -19,3 +19,5 @@ Latest README comparison: febca7ef6a44d6f430d9642cbbbe6a7eda8fae51
 [R1748](results/R1748-two-admissible-waist-clocks-and-the-unit-clock-focal-obstruction.md) Both smaller nonsymmetric clocks retain waist curvature below two throughout on the four realized metrics. The unit clock violates their target reach at one explicit midpoint. The full angular transfer record identifies a separate world-axis initialization defect.
 
 [R1735](results/R1735-two-low-jacobi-modes-and-a-positive-curvature-obstruction.md) constructs equal-metric two/eight-mode spheres, isolates the opposite signs of their second forms at one elliptic material point, and records all three complete position searches.
+
+[R1778](results/R1778-two-finite-tangent-angles-force-circular-parallels.md) Finite angular series in both angles of the unit tangent force circular registration for a nonconstant rotational radius. Six exact-speed inverse designs all have sampled contrasts above .20D but curvature products above ten and spectral errors above .01379.

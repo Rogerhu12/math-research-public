@@ -320,3 +320,5 @@
 - [R1748](results/R1748-two-admissible-waist-clocks-and-the-unit-clock-focal-obstruction.md) Both smaller nonsymmetric clocks retain waist curvature below two throughout on the four realized metrics. The unit clock violates their target reach at one explicit midpoint. The full angular transfer record identifies a separate world-axis initialization defect.
 
 - [R1735](results/R1735-two-low-jacobi-modes-and-a-positive-curvature-obstruction.md) constructs equal-metric two/eight-mode spheres, isolates the opposite signs of their second forms at one elliptic material point, and records all three complete position searches.
+
+- [R1778](results/R1778-two-finite-tangent-angles-force-circular-parallels.md) Finite angular series in both angles of the unit tangent force circular registration for a nonconstant rotational radius. Six exact-speed inverse designs all have sampled contrasts above .20D but curvature products above ten and spectral errors above .01379.
