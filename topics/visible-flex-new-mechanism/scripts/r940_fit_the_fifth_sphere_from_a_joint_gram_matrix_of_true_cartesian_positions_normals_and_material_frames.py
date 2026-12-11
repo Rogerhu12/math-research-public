@@ -355,7 +355,7 @@ def advance_hull(initial_world,grid,cylinder,r,out,archive,times,contact,basis,i
             trial=push(worlds[j],W,rotation(t,k),c)
             if not regular(trial,worlds[j]):return np.full(4,np.inf),[]
             try:m,info=contact(trial,target,r,cys[j])
-            except (FloatingPointError,np.linalg.LinAlgError):return np.full(4,np.inf),[]
+            except (ArithmeticError,np.linalg.LinAlgError):return np.full(4,np.inf),[]
             if not np.all(np.isfinite(m)):return np.full(4,np.inf),[]
             stats.append(m);where.append(info if carry else {})
         return np.max(stats,axis=0),where
@@ -524,7 +524,7 @@ def continue_full_spacetime(initial_world,grid,cylinder,r,output,hfile,times,con
             z=actual(coeff,j,field,mats,rows)
             try:
                 metric,rr=contact(z,field[0],r,cyl[j])
-            except (np.linalg.LinAlgError,FloatingPointError):
+            except (np.linalg.LinAlgError,ArithmeticError):
                 return np.full(4,np.inf),[],[],[]
             if not np.all(np.isfinite(metric)):return np.full(4,np.inf),[],[],[]
             i=int(np.argmax(rr['dscore']));ell=int(rr['endpoint'][i])%len(z)
