@@ -1,4 +1,4 @@
-name: Develop the whole fixed polar cap by radial horizontal transport and audit its actual Cartesian Grams
+name: Certify the frozen Cartesian disk polynomial on its entire material and time domain
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1]
+        part: [0, 1, 2, 3, 4, 5]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -20,8 +20,8 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: e0b3c2ac54292e5e424c63d18b1dcebdc573804c
-      LAST_READ: 2e81f4953ec6b76470d39dcdf3cbe8f32976ecba
+      NEW_SOURCE: 9f6f733f9f75b7cfdf7f3f9ab0ad9c5760f17f2a
+      LAST_READ: 071a6b922513a7052a6e6bc4d663b84154441113
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -55,10 +55,8 @@ jobs:
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "whole_radial_cap.py"
+              assert path == "certify_cartesian_tensor.py"
               pathlib.Path(path).write_text(code)
-          prior=json.loads(fetch("52af37d2364bbb543aa6c62e4d01b04e02e098cd"))
-          pathlib.Path("fixed_dirichlet_cap.py").write_text(prior["fixed_dirichlet_cap.py"])
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
           import json
@@ -82,23 +80,13 @@ jobs:
           pathlib.Path("old-read").write_text(new+"\n")
           PY
           python read_rules.py
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin a1c4f270894a104e87c19379f30bddcac8bb375f
-          git -C source show a1c4f270894a104e87c19379f30bddcac8bb375f:topics/visible-flex-larger-amplitude/scripts/r1600/directed_geometry.py > directed_geometry.py
-          test "$(git hash-object directed_geometry.py)" = "599883ee447ad5cc1875674d2ee712b32bc98396"
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin 535e5befde9951b516aec5aa8d0aaa277bb2fe8c
-          git -C source show 535e5befde9951b516aec5aa8d0aaa277bb2fe8c:topics/visible-flex-larger-amplitude/scripts/r1736/selected-endpoint-certificate.json > selected.json
-          test "$(git hash-object selected.json)" = "955068b2feaae8c500e1cb375d900f0c0fdadb8d"
-          python - <<'PY'
-          import pathlib,json
-          pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
-          PY
-          python -m py_compile directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py whole_radial_cap.py
+          python -m py_compile certify_cartesian_tensor.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3
-      - name: Restore the unchanged physical Dirichlet height controls
+      - name: Restore the original complete Cartesian disk, including its polar row
         run: |
           python - <<'PY'
           import os,hashlib,zipfile,pathlib,subprocess
-          items=[[16506048369,1594399,"5063c269ad48b4c10b6e00a8fc867953856c8ae363521baab88d4671a7e96815","current","holonomy-cap"]]
+          items=[[16517151383,14971763,"edab86d22980b5a903b1f6930933881c67b07801a3db8b3f1e3ac862da5e70ff","source-data","whole-radial-cartesian-cap"]]
           for item,size,sha,d,pre in items:
               url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
               z=pathlib.Path(str(item)+".zip")
@@ -109,11 +97,11 @@ jobs:
                   assert sorted(f.namelist())==[pre+".json",pre+".npz"]
                   for p in f.namelist():(out/p).write_bytes(f.read(p))
           PY
-      - name: Integrate the actual radial parallel frame and periodic Cartesian position over the complete marked disk
+      - name: Bound all three metric components of the center-corrected material position polynomial
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(["python","whole_radial_cap.py"])
+          p=subprocess.Popen(["python","certify_cartesian_tensor.py"])
           while True:
               try: rc=p.wait(timeout=3000);break
               except subprocess.TimeoutExpired: subprocess.run(["python","read_rules.py"],check=True)
@@ -122,8 +110,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: whole-ray-developed-cap-${{ matrix.part }}
-          path: |
-            whole-radial-cartesian-cap.json
-            whole-radial-cartesian-cap.npz
+          name: cartesian-cap-continuous-metric-${{ matrix.part }}
+          path: whole-polynomial.json
           retention-days: 30
