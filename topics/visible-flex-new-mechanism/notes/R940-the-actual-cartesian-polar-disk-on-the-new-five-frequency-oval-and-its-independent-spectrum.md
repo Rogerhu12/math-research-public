@@ -30,3 +30,7 @@ The final peak for the optimized common latitude is at $v=.069749$ with active w
 Stage zero reached a negative horizontal curvature. Stage one returned a minimum of .011661 but a nesting ratio of 1.782411. The primary curvature and radius also miss the intended limits. The smaller measured error on the fixed reported profiles did not lead to a smaller optimized radial tolerance between the two physical stages. The clock lists differ, but the last stage's active pair already lies in the initial clock.
 
 Archive 16513599906 SHA-256 d8e5c2a3f7cb32d7d754b769c4ab82e8258eb258282b7763d1894b7013d47f3f, `direct-0.npz` and `direct-1.npz` SHA-256 216ca36a1212b082741e539c727638784af6967f534f33ca4a36a46c25cc6ca2 and e6dad061fd2183c51d583f1d2414eebf8a5e897e0d7a84e2c0afb265914ed338.
+
+## Rejected first eight-mode variation
+
+Run 48771202561 is excluded. Its added normal-acceleration Hermite term at the waist used the sign of a reversed radial derivative on the odd derivative of a polynomial already expressed in the forward variable. A coefficient derivative of the same incorrect expression cannot detect this. The corrected calculation restarts from the preceding valid five-mode field. It checks derivatives with respect to each physical parameter through second order before the eight-coefficient optimization.
