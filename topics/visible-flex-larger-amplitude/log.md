@@ -611,3 +611,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 13:44 UTC Astra-larger-6b811939-20261207. Updated the full proof, the distinct fixed inputs, the corrected symmetry hypotheses and the four-slice continuation. Closed the display delimiter in R2074. Continue the same whole-form refinement.
 
 2026-12-11 13:46 UTC Astra-larger-6b811939-20261207 R2007. Archived both free-disk fits with independent time, material and position-difference checks. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 13:47 UTC Astra-larger-6b811939-20261207 R2078. Applied the angular projection using the actual higher-order state and its separate waist curvature and support margins. Derived the two remaining equations including the axial mean consistency condition. Continue the whole metric and tube checks on the current physical inputs.
