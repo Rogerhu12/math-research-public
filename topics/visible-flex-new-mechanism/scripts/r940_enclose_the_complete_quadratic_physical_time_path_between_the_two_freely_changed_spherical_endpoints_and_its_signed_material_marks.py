@@ -13,18 +13,50 @@ initial=bridge.initial;mass=bridge.mass;dy=mass.dy;core=movie.core
 
 
 def time_moments(a,b,cm):
-    # cm is the middle Bezier control, not the middle physical value.
-    far=[initial.price.m.limits(y,96) for y in (a,cm,b)]
+    return polynomial_moments([a,cm,b],[(b-a)/2,(b+a-2*cm)/8])
+
+
+def quartic_controls(a,b,middle,odd,even):
+    return [a,.75*a+.25*b+middle-odd,(a+b)/2+4*middle/3+8*even/3,
+            .25*a+.75*b+middle+odd,b]
+
+
+def restrict_bezier(controls,l,h):
+    def split(points,t):
+        left=[points[0]];right=[points[-1]];level=points
+        while len(level)>1:
+            level=[(1-t)*x+t*y for x,y in zip(level,level[1:])]
+            left.append(level[0]);right.append(level[-1])
+        return left,list(reversed(right))
+    left=split(controls,h)[0] if h!=1 else controls
+    return split(left,l/h)[1] if l else left
+
+
+def quartic_moments(controls):
+    from math import comb
+    # Bernstein coefficients -> powers of t -> powers of x=2t-1 -> Chebyshev.
+    delta=list(controls);power=[]
+    for j in range(5):
+        power.append(comb(4,j)*delta[0])
+        delta=[v-u for u,v in zip(delta,delta[1:])]
+    centered=[sum(comb(j,k)*power[j]/2**j for j in range(k,5)) for k in range(5)]
+    u,v,w,x=centered[1:]
+    return polynomial_moments(controls,[u+.75*w,(v+x)/2,w/4,x/8])
+
+
+def polynomial_moments(controls,nonconstant):
+    far=[initial.price.m.limits(y,96) for y in controls]
     lo=min(row[0] for row in far);W=max(row[1] for row in far);H=max(row[2] for row in far)
-    A1=(b-a)/2;A2=(b+a-2*cm)/8
-    _,V1,B1=initial.price.m.limits(A1,96);_,V2,B2=initial.price.m.limits(A2,96)
+    bounds=[initial.price.m.limits(y,96)[1:] for y in nonconstant]
     choices=[]
     for h in np.arange(.25,4,.125):
-        eta=dy(h);real=dy(V1)*(eta.cosh()-1)+dy(V2)*((2*eta).cosh()-1)
-        im=dy(V1)*eta.sinh()+dy(V2)*(2*eta).sinh()
+        eta=dy(h)
+        real=sum(dy(row[0])*((k*eta).cosh()-1) for k,row in enumerate(bounds,1))
+        im=sum(dy(row[0])*(k*eta).sinh() for k,row in enumerate(bounds,1))
         low=dy(lo)-real;den=low*low-im*im
         if not low>0 or not den>0:continue
-        amp=dy(W)+real+im;second=dy(H)+dy(B1)*(eta.exp()-1)+dy(B2)*((2*eta).exp()-1)
+        amp=dy(W)+real+im
+        second=dy(H)+sum(dy(row[1])*((k*eta).exp()-1) for k,row in enumerate(bounds,1))
         bound=4*arb.pi()*max(amp/low**3,second*(2+amp*amp/den)/(2*low**2))
         bound=max(bound,bound*bound+4*arb.pi()*bound)
         N=max(7,int(np.ceil(np.log(4*float(bound.upper())/(1-np.exp(-h))/2e-7)/h)))
@@ -37,7 +69,11 @@ def time_moments(a,b,cm):
     vals=[];nodes=[];err=arb('2e-7')+B*arb('2e-14')/(eta.cosh()-1)
     for i in range(N):
         phase=arb.pi()*(2*i+1)/(2*N);x=(1+phase.cos())/2;t=float(x.mid())
-        X=(1-t)**2*a+2*t*(1-t)*cm+t*t*b
+        if len(controls)==3:
+            a,cm,b=controls
+            X=(1-t)**2*a+2*t*(1-t)*cm+t*t*b
+        else:
+            X=restrict_bezier(controls,0.,t)[-1]
         v,_,_=initial.price.true_moments(X)
         A,M=v
         vals.append([M+arb(0,1)*err,M*M-4*arb.pi()*A+arb(0,1)*err]);nodes.append(phase)
