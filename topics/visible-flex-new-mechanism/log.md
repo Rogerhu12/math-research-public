@@ -196,3 +196,5 @@
 - [非紧回流的二维材鞍已接入真正帽](results/R940-a-broader-common-saddle-on-a-closed-rolling-sphere-exports-a-nonzero-normal-displacement-into-the-actual-positive-cap-in-every-phase.md)在各相的原正帽内点产生 $>9.90919\,10^{-7}$ 的实法移。此新闭球同一面积、全时 reach $>.88432049167>D_0/10$、初径 $<8.84029628713$，同末双号 $>2.8409948,2.9173711$ 且去标幅正。固定半径 .70 的整材盘及硬区相对同一 $g$ 误 $<2.680\,10^{-9}$，更长的裸柱通道误 $<2.868\,10^{-8}$；真实弯曲补域的共同 $g$ 与冻结精化仍欠。
 
 - A 在 .github/workflows/ 增加 analytic-oval-area-potential-with-an-exact-polar-jet.yml，用于共享真实极点二次型，并按同一函数末端曲率反求唯一轮廓系数。
+
+- A [整盘面积势](notes/R940-the-full-physical-area-potential-solve-and-its-attained-two-jet-residuals.md) 真实Hess峰4.09降到.346686，norm差.032497，仍焦1.177093；现从实末场精确共用极点Gauss喷。
