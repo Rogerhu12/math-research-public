@@ -2,9 +2,9 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 61f289e0eec7b7930a7c3afa7e42bdf71103cd67
+Latest README comparison: b439645ad581935c118e4c65d6bab028a226884c
 
-[Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/443b50a26b47e6b91aa02604f027668335777e10/topics/visible-flex-larger-amplitude/HANDOFF.md), [full result index](results.md), and [outstanding mathematical obligations](GAPS-Astra-larger-6b811939-20261207.md).
+[Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/e07f1da04c779771ebf5371fc9b71c6613874294/topics/visible-flex-larger-amplitude/HANDOFF.md), [full result index](results.md), and [outstanding mathematical obligations](GAPS-Astra-larger-6b811939-20261207.md).
 
 [R1665](results/R1665-a-pointwise-area-preserving-movie-and-a-forced-image-excursion.md) preserves the entire material area form, enclosed volume and integrated mean curvature during a thick macroscopic R1600 movie with arbitrarily small positive image excursion. The fixed-metric problem on the two intervening annuli has a strictly positive image-excursion or upper-stretch threshold. [Full-shell trials](notes/2026-12-10-r1665-full-shell-arclength-and-dual-designs.md).
 
@@ -18,12 +18,12 @@ Latest README comparison: 61f289e0eec7b7930a7c3afa7e42bdf71103cd67
 
 [R1673](results/R1673-four-continued-rays-separated-by-their-whole-tangent-disks.md) excludes four continued rays at radial distance up to $2.375$ reaches if length $1.03$ gives adjacent intrinsic distances at least $4.422$. This covers the $.421<V<.422$ four-sector trace ranges even at reach $.2505$ by a weaker distance threshold, for arbitrary closures.
 
-[R1668](results/R1668-spherical-patches-and-harmonic-area-moments-on-the-full-marked-torus.md) changes the R1640 mother by four spherical patches while retaining the marked conformal class, fixed area, reach $>.1D$, material motion $>.45D$ and image separation $>.07D$. The patches give explicit controls for every finite compatible set of area moments and for the complete folded density on one frequency sublattice. Each fixed finite sufficiently high longitudinal block can be matched exactly to its initial values throughout the stroke.
+[R1668](results/R1668-spherical-patches-and-harmonic-area-moments-on-the-full-marked-torus.md) retains marked conformal class, area, reach $>.1D$, material motion $>.45D$ and image gap $>.07D$, and exactly matches each fixed finite sufficiently high longitudinal moment block.
 
 
 [R1667](results/R1667-a-local-minimum-of-marked-area-preserving-stretch-is-an-isometry.md) proves that every smooth local minimum of marked stretch at fixed material area is fully isometric. Under the matching and normal-contact hypotheses, a nonisometric stationary state has a negative stress direction, and a regular positive peak over the R1665 movie can be lowered while retaining the three hard pieces, tube, volume and integrated mean curvature. Attainment and uniform decay remain open. [Physical tests](notes/2026-12-10-r1667-dirichlet-energy-in-physical-area-coordinates.md).
 
-The two new exact angular modes on a common meridian have regular polar tails. Initial shoulder experiments 48664370219 and 48665163099 have returned. Their same-object continuous fixed-metric branch, full macroscopic curvature margin and source ledger remain open. Runs 48655311019 and 48655888532 have also returned, with complete source and accounting reserved for the scalar area test.
+The two shared meridian modes have regular polar tails. The continuous fixed-metric branch and its macroscopic curvature margin remain open. The preceding handoff preserves the shoulder experiments and scalar area accounting.
 
 [R1674](results/R1674-the-radial-derivative-must-exceed-one.md) forces $r_v>1$ by distance $.15r_0$ from either measured rim under explicit moment bounds. A positive independent scale keeps the characteristic equations regular there. [Steering and continuation trials](notes/2026-12-10-r1674-steered-fans-and-unit-speed.md) still fail the full cap test.
 
@@ -45,4 +45,6 @@ The two new exact angular modes on a common meridian have regular polar tails. I
 
 [R1684](results/R1684-two-period-tests-for-angular-heights-and-radial-potentials-on-a-torus.md) proves that on a twisted rotational torus with $r_s^2+r r_{ss}<j^2$ any finite nonradial height or half squared distance of top order $j$ needs two or more positive harmonics and a winding helical leading term. A single travelling mode fails even with unrestricted horizontal coordinates.
 
-[R1681](results/R1681-the-full-ambient-conformal-orbit-of-the-marked-broad-torus.md) reduces simultaneous ambient conformal corrections of whole first forms to five half-density columns, proves a near-isometry test for arbitrary material registrations, and transports both signed normal chords exactly. A degree argument matches three non-small area moments throughout a connecting movie. [The four complete physical trials](notes/2026-12-10-r1681-ambient-conformal-orbit-trials.md) retain material amplitude and still miss full common $g$.
+[R1681](results/R1681-the-full-ambient-conformal-orbit-of-the-marked-broad-torus.md) reduces ambient conformal corrections to five half-density columns and gives arbitrary-registration distortion and signed-chord tests. Three moments match through the stroke; the four full Gram trials still miss.
+
+[R1682](results/R1682-the-broad-endpoint-images-remain-distinct-throughout-their-conformal-orbits.md) separates the two broad endpoint images under independent ambient conformal maps. The directed Willmore gap exceeds $1.22212$. Equal area and the reach bound give a uniform positive normalized image gap. The [three physical trials](notes/2026-12-10-r1682-endpoint-curvature-and-hard-material-walls.md) retain macroscopic material motion and miss the full Gram target.
