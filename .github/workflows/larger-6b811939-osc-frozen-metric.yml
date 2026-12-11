@@ -1,4 +1,4 @@
-name: March the physical hyperbolic Cauchy equations on the actual balanced shoulder
+name: Continue the balanced physical Cauchy fields through the sampled change of curvature
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -129,11 +129,12 @@ jobs:
 
 
           class Cauchy:
-              def __init__(self,d,angles,phases):
+              def __init__(self,d,angles,phases,modes):
                   self.q=np.arange(angles)*(2*np.pi/angles)
                   self.dq=2*np.pi/angles
                   self.t=((1-np.cos(np.linspace(0,np.pi,phases)))/2)[:,None]
                   self.P,self.M=Actual(d,0),Actual(d,1)
+                  self.modes=modes
                   self.maxstep=1.6/angles
                   self.cache={}
 
@@ -150,8 +151,6 @@ jobs:
                   h0,m0,k0=[dot(z,n0) for z in p[3:]]
                   h1,m1,k1=[dot(z,n1) for z in m[3:]]
                   delta=h0*k0-m0**2
-                  if np.max(delta)>=0:
-                      raise DomainExit("Gaussian curvature reached zero on the sampled material circle")
                   def christoffel(D2):
                       u,v=dot(U,D2),dot(V,D2)
                       return (G*u-F*v)/D,(E*v-F*u)/D
@@ -183,7 +182,7 @@ jobs:
                       raise DomainExit("negative angular second-form chart approached zero")
                   m=mb+dm
                   dh=(miss+2*mb*dm+dm**2-hb*dn)/n
-                  speed=(abs(m)+np.sqrt(-delta))/(-n)
+                  speed=(abs(m)+np.sqrt(abs(delta)))/(-n)
                   return n,m,hb+dh,dh,speed,ch,frame
 
               def rhs(self,x,state):
@@ -204,7 +203,12 @@ jobs:
                                      -times(gamma,T)+times(normal_v,N),-times(normal_t,T)-times(normal_v,V)),axis=2)
                   if not np.isfinite(velocity).all() or not np.isfinite(r2).all():
                       raise FloatingPointError("nonfinite physical evolution")
-                  return np.stack((r1,r2)),velocity
+                  rate=np.stack((r1,r2))
+                  if x>=1.6:
+                      spectrum=np.fft.rfft(rate,axis=-1)
+                      spectrum[...,self.modes+1:]=0
+                      rate=np.fft.irfft(spectrum,n=len(self.q),axis=-1)
+                  return rate,velocity
 
               def audit(self,x,state):
                   tensor,position=state
@@ -237,7 +241,7 @@ jobs:
                   def plus(y,a,k):
                       return tuple(yy+a*kk for yy,kk in zip(y,k))
                   reason="reached the cap cut"
-                  for target in (.0125,.025,.05,.1,.2,.4,.8,1.6,3.2):
+                  for target in (.1,.2,.4,.8,1.6,1.66,1.69,1.72,1.8,2.,2.2,2.5,2.8,3.,3.2):
                       while x<target:
                           speed=self.fields(x,state[0])[4].max()
                           h=min(self.maxstep,.35*self.dq/max(1.,speed),target-x)
@@ -268,10 +272,11 @@ jobs:
                               reason="25000 accepted-step budget"
                               break
                       rows.append(self.audit(x,state))
+                      np.savez_compressed("last-state-"+str(self.modes)+".npz",x=x,q=self.q,t=self.t[:,0],tensor=state[0],position_frame=state[1],modes=self.modes)
                       if reason!="reached the cap cut":
                           break
                   print("END_PHYSICAL_CAUCHY",len(self.q),count,x,reason,flush=True)
-                  return dict(angles=len(self.q),phases=self.t[:,0].tolist(),accepted=count,reason=reason,rows=rows)
+                  return dict(angles=len(self.q),modes=self.modes,phases=self.t[:,0].tolist(),accepted=count,reason=reason,rows=rows)
 
 
           if __name__=="__main__":
@@ -279,8 +284,8 @@ jobs:
               with np.load("previous-"+str(w)+"/coupled-cap-shoulder.npz") as src:
                   d=float(src["balanced"])
               os.environ["BALANCED_D"]=str(d)
-              runs=[Cauchy(d,q,nt).run() for q,nt in ((96,9),(192,17))] if w==0 else [
-                  Cauchy(d,q,nt).run() for q,nt in ((160,13),(320,25))]
+              q,nt=(192,17) if not w else (320,25)
+              runs=[Cauchy(d,q,nt,modes).run() for modes in ((20,36) if not w else (32,52))]
               Path("cauchy-shoulder.json").write_text(json.dumps(dict(d=d,runs=runs),allow_nan=False))
           RATES
           python -m py_compile *.py
@@ -313,8 +318,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: balanced-physical-cauchy-${{ matrix.part }}
+          name: balanced-mixed-cauchy-${{ matrix.part }}
           path: |
             cauchy-shoulder.json
+            last-state-*.npz
           retention-days: 30
 
