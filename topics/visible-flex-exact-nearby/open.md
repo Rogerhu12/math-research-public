@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[同一对真实正肩的全部空间圈与接盘余量同时稠密](results/R634-one-pair-of-real-radial-controls-with-dense-spatial-and-angular-differentials.md)需定量实现真实余量的有限改变量、同一握持运动和全时厚度。
+
 [真实径向度量变化对整条空间圈的稠密性](results/R634-density-of-physical-radial-controls-on-a-whole-spatial-circle.md)需在同一双端实物上兑现几何假设并接两盘反应。
 
 [一个真实正肩的径向变化恢复全部常斜率括号](results/R634-recovering-an-entire-family-of-radial-variations-from-one-physical-profile.md)仍须证明这些方向在全角拓扑中充分。
