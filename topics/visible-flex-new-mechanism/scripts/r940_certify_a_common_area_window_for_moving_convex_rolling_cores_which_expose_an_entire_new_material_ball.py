@@ -96,13 +96,13 @@ def main():
         for j in range(n):M.append([x+z*j/n for x,z in zip(a,e)])
     p=list(map(ar,['-2','3.125']));c=list(map(ar,['-.28','2.47']))
     south=list(map(ar,cfg['southern_ball_center']))
-    for center_m,rad in [(p,ar(cfg['flat_radius'])),(south,ar(cfg['flat_radius'])),(c,ar(cfg['source_radius']))]:
+    for center_m,rad in [(p,ar(cfg['flat_radius'])),(south,ar(cfg['flat_radius'])),(list(map(ar,cfg['free_planar_center'])),ar(cfg['free_planar_radius'])),(c,ar(cfg['source_radius']))]:
         for j in range(256):
             th=2*arb.pi()*j/256
             M.append([center_m[0]+rad*th.cos(),center_m[1]+rad*th.sin()])
         assert 2*arb.pi()*rad/256<jump
     Mmax=max(norm(m).upper() for m in M)+jump/2
-    assert Mmax<ar('5.1')
+    assert Mmax<ar('5.25')
     eps=h*ar('.501')+ar('.00025')+jump/2
     ntime=cfg['phases'];tol=eps+d.ph*Mmax/(2*ntime)
     # The smooth spatial convex barrier retains the full mandatory set and adds at most the stated budget.
@@ -142,6 +142,13 @@ def main():
         v=center(s)
         for y in (yy-ball,yy+ball):
             assert norm([v[0]-O[0],y,v[1]-O[2]])<S-ar('.01')
+    free=list(map(ar,cfg['free_planar_center']));fr=ar(cfg['free_planar_radius'])
+    for j in range(96):
+        ph=d.ph*(arb(j)+ar('.5'))/96;sc=free[0]*ph.cos()-free[1]*ph.sin();err=norm(free)*d.ph/192+fr
+        assert sc+err< -d.l+8*d.w-ar('.00002') and sc-err>ar('-6.6879')
+    for s in [free[0]*d.ph.cos()-free[1]*d.ph.sin()-fr,free[0]*d.ph.cos()-free[1]*d.ph.sin()+fr]:
+        v=center(s);yc=free[0]*d.ph.sin()+free[1]*d.ph.cos()
+        for y in [yc-fr,yc+fr]:assert norm([v[0]-O[0],y,v[1]-O[2]])<S-ar('.01')
     mx=arb(0)
     for j in range(256):
         th=2*arb.pi()*j/256;m=[south[0]+ball*th.cos(),south[1]+ball*th.sin()]
