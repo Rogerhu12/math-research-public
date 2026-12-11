@@ -1,4 +1,4 @@
-name: Couple the local signed Gauss defect to the developed full-shoulder metric on the transferred physical mother
+name: Clamp both physical rim frames with independent meridian radius and steering on the full closed film
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -59,8 +59,8 @@ jobs:
               pathlib.Path(path).write_text(code)
           for key,name in [("acb9874458fdee9d2e79605c3490d8e454288b2d","spherical_cartan_shoulder.py"),("89d2193f2aeae805862ca54424edb1f24d4ead3b","compensated_meridian.py"),("4dc5f92c958b29c1fade317d8fec18e011c6dedb","broad_physical_potential.py")]:
               pathlib.Path(name).write_text(json.loads(fetch(key))[name])
-          held=json.loads(fetch("6f6d619b1cab987347a1e1f829e2b4ef16169201"))
-          pathlib.Path("mixed_defect_coupling.py").write_text(held["mixed_defect_coupling.py"])
+          held=json.loads(fetch("d758779c756649296f0b911248ab7aa54edec3a7"))
+          pathlib.Path("clamped_spin_radius.py").write_text(held["clamped_spin_radius.py"])
           prior=json.loads(fetch("52af37d2364bbb543aa6c62e4d01b04e02e098cd"))
           pathlib.Path("fixed_dirichlet_cap.py").write_text(prior["fixed_dirichlet_cap.py"])
           PY
@@ -112,7 +112,7 @@ jobs:
               src=src.replace(original,revised,1)
           Path('mobile_rim_shoulders.py').write_text(src)
           PY_RESTORE
-          python -m py_compile directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py joint_compensated_shoulder.py mobile_rim_shoulders.py mixed_defect_coupling.py
+          python -m py_compile directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py joint_compensated_shoulder.py mobile_rim_shoulders.py clamped_spin_radius.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3 "jax[cpu]==0.4.38"
       - name: Restore the independently enclosed Cartesian polar disk at its original representative
         run: |
@@ -136,7 +136,7 @@ jobs:
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(["python","mixed_defect_coupling.py"])
+          p=subprocess.Popen(["python","clamped_spin_radius.py"])
           while True:
               try: rc=p.wait(timeout=3000);break
               except subprocess.TimeoutExpired: subprocess.run(["python","read_rules.py"],check=True)
@@ -145,8 +145,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: signed-Gauss-whole-shoulder-${{ matrix.part }}
+          name: clamped-spin-radius-real-rims-${{ matrix.part }}
           path: |
-            mixed-spherical-shoulder.json
-            mixed-spherical-shoulder.npz
+            clamped-spin-and-radius.json
+            clamped-spin-and-radius.npz
           retention-days: 30
