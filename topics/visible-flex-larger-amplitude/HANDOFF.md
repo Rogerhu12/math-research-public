@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: e02786178124240d2d4767224ad5e8dccf3ff210
+Latest README comparison: 915136d3abfb0a754f52b5abe66456815f1c9b25
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/a7fca009da5ad339a2cf096cafe3f98e7048736f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -31,3 +31,5 @@ Latest README comparison: e02786178124240d2d4767224ad5e8dccf3ff210
 [R2113](results/R2113-a-two-sided-seam-fit-on-the-fixed-initial-metric.md) On the unchanged R2118 initial metric, three end-biased angular spline spaces reduce the independent terminal maximum from .31608 to .05503 ppm and the t=.40625 maximum from .31709 to .11666 ppm.
 
 [R2117](results/R2117-the-second-order-total-mean-curvature-test-for-a-common-metric.md) A second-order remainder for corrected total mean curvature gives common-metric constraints linear in the target. On the finite sphere sixteen measured discrepancies reach about 5.18e−8.
+
+[R2125](results/R2125-five-phase-tests-of-continuous-descent-on-the-finite-sphere.md) Three spline spaces reduce all five independent phase peaks, reaching .06600 to .22276 ppm with sampled principal curvatures below 3.004. The geometric step limits are sampled.
