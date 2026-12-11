@@ -20,17 +20,23 @@ def main():
     ctx.prec=192
     def get(name):return np.load(next(root.rglob(name)))
     st=get('continuous-contact-candidates-and-real-parallel-repair-of-the-full-tensor-sphere.npz')
-    if cfg.get('balanced_physical_parent'):
-        last=get('further-actual-shapes-and-material-maps-from-balanced-frame-loads.npz')
+    if cfg.get('balanced_physical_parent') or cfg.get('quartic_physical_parent'):
+        member=('physical-and-registered-sphere-with-independent-odd-and-even-interior-time-modes.npz'
+                if cfg.get('quartic_physical_parent') else 'further-actual-shapes-and-material-maps-from-balanced-frame-loads.npz')
+        last=get(member)
         assert np.array_equal(st['axes'],last['axes']) and np.array_equal(st['field'],last['field']) and float(st['offset'])==float(last['offset'])
         terminal=last['field'][1].copy()
         terminal[:len(last['material'][0])]+=last['material'][0]
         st=dict(physical=last['physical'],extra=last['material'],field=last['field'],offset=last['offset'],axes=last['axes'],angular=terminal,marked=st['marked'],weights=st['weights'])
     old=get('complete-three-integral-contact-corrected-spherical-motion.npz')
     bal=get('actual-balanced-three-integral-sphere-with-new-positive-registration.npz')
-    axes=st['axes'];ca,cb,cc=st['physical'];extra=st['extra']
-    samples=mass.build_samples(axes,np.stack((ca,cb,cc,old['coeff'][0])))
-    Fa,Fb,Fc,Fref=[samples[:,:,j] for j in range(4)]
+    axes=st['axes'];physical=st['physical'];ca,cb,cc=physical[:3];extra=st['extra']
+    assert len(physical) in (3,5) and len(extra)==len(physical)-1
+    samples=mass.build_samples(axes,np.vstack((physical,old['coeff'][[0]])))
+    Fa,Fb,Fc=[samples[:,:,j] for j in range(3)];Fref=samples[:,:,-1]
+    quartic=None
+    if len(physical)==5:
+        quartic=parent.quartic_controls(Fa,Fb,Fc,samples[:,:,3],samples[:,:,4])
     (a0,m0),_,_=initial.price.true_moments(Fref);eref=m0*m0-4*arb.pi()*a0
     off=dy(float(bal['offset']))+dy(float(st['offset']))
     ends=[];diam=[];vol=[]
@@ -45,6 +51,10 @@ def main():
     fields=st['field'].copy()
     fields[1,:len(extra[0])]+=extra[0]
     fields[2,:len(extra[1])]+=4*extra[1]
+    if quartic is not None:
+        fields[2,:len(extra[3])]+=2*extra[3]
+        fields[3,:len(extra[2])]+=4*extra[2]
+        fields[4,:len(extra[3])]-=2*extra[3]
     # These rounded, saved coefficients define one new polynomial on the entire sphere.
     # The endpoint tests below use these same coefficients with interval arithmetic.
     np.savez_compressed(out/'frozen-full-tensor-parallel-physical-and-material-movie.npz',physical=st['physical'],axes=axes,field=fields,offset=st['offset'],marked=st['marked'],weights=st['weights'])
@@ -70,16 +80,23 @@ def main():
     N=cfg['pieces'];K=cfg['boxes'];rules={};done=[];unresolved=[]
     def field(t):return (1-t)*Fa+t*Fb+4*t*(1-t)*Fc
     for j in range(N):
-        lo=j/N;hi=(j+1)/N;v0=field(lo);v1=field(hi);v2=(v0+v1)/2+2*(hi-lo)**2*Fc
-        window,meta=parent.time_moments(v0,v1,v2)
+        lo=j/N;hi=(j+1)/N
+        if quartic is None:
+            v0=field(lo);v1=field(hi);v2=(v0+v1)/2+2*(hi-lo)**2*Fc
+            window,meta=parent.time_moments(v0,v1,v2)
+        else:
+            window,meta=parent.quartic_moments(parent.restrict_bezier(quartic,lo,hi))
         def check(a,b,depth):
             l=(j+a)/N;h=(j+b)/N;M,E=window(a,b);assert E.is_finite() and E>0 and M.is_finite()
             scale=(eref/E).sqrt()
             L=float(((off+m0/(4*arb.pi())-radius)/scale-M/(4*arb.pi())).lower())-2e-8
             H=float(((off+m0/(4*arb.pi())+radius)/scale-M/(4*arb.pi())).upper())+2e-8
             assert np.isfinite([L,H]).all() and L<=H
-            v0=field(l);v1=field(h);vm=(v0+v1)/2+2*(h-l)**2*Fc
-            rates,cells,n=bridge.certify_region([v0,vm,v1],L,H,cfg['spatial'],cfg['cap'],rules)
+            if quartic is None:
+                v0=field(l);v1=field(h);vm=(v0+v1)/2+2*(h-l)**2*Fc
+                region=[v0,vm,v1]
+            else:region=parent.restrict_bezier(quartic,l,h)
+            rates,cells,n=bridge.certify_region(region,L,H,cfg['spatial'],cfg['cap'],rules)
             assert all(np.isfinite(row).all() for row in rates)
             if len(cells) and depth<cfg['depth']:
                 mid=(a+b)/2;check(a,mid,depth+1);check(mid,b,depth+1);return
