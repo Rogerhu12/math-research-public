@@ -1293,9 +1293,17 @@ def main(root,aux,out):
     h=read('one_jointly_attained_initial_vertical_metric_and_all_true_waist_cap_phases.json')
     f=read('initial_convex_fibers_and_true_two_sided_control_of_every_relative_gram.json')
     if 'independent' not in h:raise ValueError('missing independent inherited height')
+    saved=out/'initial_convex_fibers_and_true_two_sided_control_of_every_relative_gram.json'
+    if saved.exists():
+        just=json.loads(saved.read_text())
+        if 'independent' in just:
+            if any(just[key]!=f[key] for key in ('coef','steps','world_coefficients','initial_height_controls','angular_controls','anchor_points')):
+                raise ValueError('the saved audit belongs to a different fiber')
+            f=just
     if 'independent' not in f:
         from r940_move_the_shared_initial_metric_and_true_moving_caps_by_horizontal_contractions_toward_multiple_actual_reflected_vertical_fibers import main as finish_fiber
         f=finish_fiber(root,aux,out,recovered=f,completed_height=h)
+    if __import__('os').environ.get('FIFTH_CAP_PHASE_BLOCK') is not None:return
     if 'independent' not in f:raise ValueError('the accepted fiber world lacks its independent check')
     co=np.array(h['world_coefficients']);ext=make_fields(initial,rim,np.array(h['angular_controls']),h['waist_extension_order'])[0]
     core=DiskWorld(initial,co,ext,h['waist_extension_sigma']);profile=HeightProfile(np.array(h['height_breaks']),h['degree'])
