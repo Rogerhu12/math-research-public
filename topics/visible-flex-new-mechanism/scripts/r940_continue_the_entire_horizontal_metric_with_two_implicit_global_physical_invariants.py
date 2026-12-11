@@ -84,10 +84,10 @@ def main():
                 global_integrals.prepare(h0)
                 f0=global_integrals.value(h0,0.);f1=global_integrals.value(h1,1.)
                 target=(f0+f1)/2
-                x=np.r_[X[:k],target[1],X[k:]]
+                x=np.r_[X[:k],target[1],X[k:]];x[0]=target[0]
                 try:o.evaluate(x)
                 except ValueError:
-                    x[0]=target[0];o.warm=[None]*len(o.times)
+                    x[0]=X[0];o.warm=[None]*len(o.times)
                     o.evaluate(x)
                 w.a.s.log("SHARED_GLOBAL_TARGETS",old_area=float(X[0]),area=float(x[0]),
                     total_mean=float(x[k]),old_endpoints=[f0.tolist(),f1.tolist()])
