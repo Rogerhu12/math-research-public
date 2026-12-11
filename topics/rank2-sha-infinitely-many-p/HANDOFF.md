@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5b1b689a0afc20e4e73c6e73d8d9d135945b8e2b
+最近读过的提交：270de175bf9d876999da16661c4d0e0aa8ea1a78
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1904：Both study-prime types on one bounded integer Brandt table and the absolute factor twenty-four
-
-将双惰辅助素数的固定整数 Brandt 表推广到所有充分大的研究素数，按通常主部指数控制混合坐标。相反角色的交叉比较相乘去掉参考曲线异常条件。同一批素数对的完整 EE、ER 张量若目标失败最终均被 24 杀掉。[完整证明](results/R1904-both-study-prime-types-on-one-bounded-integer-brandt-table-and-the-absolute-factor-twenty-four.md)。
 
 ### R1905：The study-prime tower, prescribed full moments and exact ordinary and signed orders
 
@@ -43,3 +39,7 @@
 ### R1909：An explicit cyclotomic factor of the annular sum forced by infinitely many unit layers of the original determinant
 
 若原有号行列式在无穷多层为单位，则其 Dwork 测度的逐环和在每个指定实驯分支须被一枚显式圆分测度整除。所有充分大研究素数的两三次角均适用；q=67 时 ω^8 分支归约成原反位 Mellin 单位的明确 58 阶有限微分检验。未计算该检验值。[完整证明](results/R1909-an-explicit-cyclotomic-factor-of-the-annular-sum-forced-by-infinitely-many-unit-layers-of-the-original-determinant.md)。
+
+### R1910：Full integral rank after grouping by the actual first logarithm and uniform column deletions
+
+完整按第一圆群的 n 个对数值合并后，r>Cq³n 时列张成 Z/n 的全增广空间，任删少于 c r/q 列仍成立。只取第一矩则 r>Cq³ 即可生成整群。来自固定定表的真实列，第二个指定对数收缩仍待非零。[完整证明](results/R1910-full-integral-rank-after-grouping-by-the-actual-first-logarithm-and-uniform-column-deletions.md)。

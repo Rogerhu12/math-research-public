@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1910（Full integral rank after grouping by the actual first logarithm and uniform column deletions）**。完整按第一圆群的 n 个对数值合并后，r>Cq³n 时列张成 Z/n 的全增广空间，任删少于 c r/q 列仍成立。只取第一矩则 r>Cq³ 即可生成整群。来自固定定表的真实列，第二个指定对数收缩仍待非零。[完整证明](results/R1910-full-integral-rank-after-grouping-by-the-actual-first-logarithm-and-uniform-column-deletions.md)。
+
 - **R1909（An explicit cyclotomic factor of the annular sum forced by infinitely many unit layers of the original determinant）**。若原有号行列式在无穷多层为单位，则其 Dwork 测度的逐环和在每个指定实驯分支须被一枚显式圆分测度整除。所有充分大研究素数的两三次角均适用；q=67 时 ω^8 分支归约成原反位 Mellin 单位的明确 58 阶有限微分检验。未计算该检验值。[完整证明](results/R1909-an-explicit-cyclotomic-factor-of-the-annular-sum-forced-by-infinitely-many-unit-layers-of-the-original-determinant.md)。
 
 - **R1908（Two imaginary quadratic rank-zero columns and genuine one-place reflection rays for the entire horizontal modulus）**。选取两条固定虚二次秩零扭曲的原始 Kato 列。正密度反射素数 q=Wn−1 的每个研究因子 p^a∥n 都有两个只在 q 分歧的真射线角色，交叉杯均回到原 E[n]；同一水平整数上的局部阶数由两枚实际 Frobenius 读数决定。[完整证明](results/R1908-two-imaginary-quadratic-rank-zero-columns-and-genuine-one-place-reflection-rays-for-the-entire-horizontal-modulus.md)。
