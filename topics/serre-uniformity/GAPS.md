@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-an-order-p-forced-zero-and-a-fourth-power-height-or-balance-alternative**](results/R2119-an-order-p-forced-zero-and-a-fourth-power-height-or-balance-alternative.md) 已证明。在全部已获分裂方向上，若某一非零线性标记的有符号质量绝对值超过 δH，则 H≪δ^{−2}p⁴ log p。特别整点有方向时 H≪p⁴ log p。使用 2pj(j−1728)d/dj 保持各处整性，除 H≪δ^{−2}p² log p 外强迫辅助函数在原点至少 p+1 重消失，由范数多项式的重数改进高度上界。
+
+四次高度窗口仍与已知下界相容，平衡分母和没有分裂方向的点仍须排除。
+
 [**R2119-split-lifts-and-simultaneous-pole-balance-on-the-maximal-odd-quotient-at-every-prime**](results/R2119-split-lifts-and-simultaneous-pole-balance-on-the-maximal-odd-quotient-at-every-prime.md) 已证明。对所有充分大 p，用颜色群最大奇阶商的半区函数给出统一分裂检验。条件满足时整点 H≪p⁵ log p，任意分母有 H≪δ^{−2}p⁵ log p 或每个非零标记的有符号质量 ≤δH。J 为二进单位时可只用 p 和分母奇偶条件检验，其他情形用实际实标记。证明把小极阶基先在全水平上插值再取迹，并给出全部尖点阶的确定性总界。
 
 最大奇阶商可平凡，分裂检验也可能失效。整点上界与线性下界仍有间隔，非整点允许质量平衡。
