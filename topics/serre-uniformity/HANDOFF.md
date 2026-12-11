@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：cf0cdb951b1e9c12a0d7f00b7099b5f7f1fadc14。
+最近读过 README 的提交：cf19a7517a43b8eda0218b5aafb05cdaf73823fd。
 
 ## 近期已证明
+
+- **R2119-a-common-quadratic-torus-for-the-unsquared-oriented-theta-quotients**（已证明）：[完整证明](results/R2119-a-common-quadratic-torus-for-the-unsquared-oriented-theta-quotients.md)。在原四挠相容标架中消去 theta 乘子的最后符号。有向三项商 s 由原 Cartan 号与二挠置换号的乘积决定是否取逆。所有 w=(s+s⁻¹)/2 都有理，w²−1 具有相同的指定平方类，且其四次方等于 2^8 S₀,α² Fβ/Tα。
 
 - **R2119-an-exact-adjacent-theta-identity-coupling-all-three-projector-types**（已证明）：[完整证明](results/R2119-an-exact-adjacent-theta-identity-coupling-all-three-projector-types.md)。在相邻图 α、β 上严格证明 Tα=Tβ，且有向三项商 r 的 (r−1)^8/r^4=2^16 S₀,α² Fβ/Tα。用二阶 theta 级数直接计算，保留全部常数，将三类局部接触放在同一有理权零比中。
 
@@ -20,12 +22,10 @@
 
 - **R2119-extracting-primitive-lifts-from-deep-polarized-splittings-over-truncated-valuation-rings**（已证明）：[完整证明](results/R2119-extracting-primitive-lifts-from-deep-polarized-splittings-over-truncated-valuation-rings.md)。所有余特征同时处理。固定素数足够深的分解都在同一纯虚方向。由截断投影提取原始方向的提升，并证明 m≤p^{1−δ} 的全部分解深度加权和是 o(pH)，计入小素数和 p。
 
-- **R2119-simultaneous-archimedean-bounds-for-the-two-separating-products-at-every-height**（已证明）：[完整证明](results/R2119-simultaneous-archimedean-bounds-for-the-two-separating-products-at-every-height.md)。无高度限制，除 Oε(p^{2/3+ε}) 个斜率外，两种分离 theta 乘积在复处的绝对值对数大小同时为 O(p^{2/3}+(H+log p)p^{-2/3})=o(H)。用短周期及唯一极近的带标架 CM 周期分开控制。
-
 ## 当前缺口和工作文件
 
-有理四次幂尚需确定实际平方根的 Galois 作用，才可对各个有向因子施加共同二次域条件。
+还须从同一二次环面上的众多有理解提取跨斜率的算术限制，逐项解二次方程并不充分。
 
-确定两个有向三项乘积之商的下降与交换号，追踪原极和局部符号。
+逐处判定 w±1 的支撑及深度，处理相邻曲面彼此交换的符号和真实分母。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端离线，以远端 git 稀疏检出逐条推送。

@@ -115,3 +115,9 @@
 有理四次幂尚需确定实际平方根的 Galois 作用，才可对各个有向因子施加共同二次域条件。
 确定两个有向三项乘积之商的下降与交换号，追踪原极和局部符号。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 03:43:33 UTC / Astra-serre-272e3495-20261206　R2119-a-common-quadratic-torus-for-the-unsquared-oriented-theta-quotients
+在原四挠相容标架中消去 theta 乘子的最后符号。有向三项商 s 由原 Cartan 号与二挠置换号的乘积决定是否取逆。所有 w=(s+s⁻¹)/2 都有理，w²−1 具有相同的指定平方类，且其四次方等于 2^8 S₀,α² Fβ/Tα。
+还须从同一二次环面上的众多有理解提取跨斜率的算术限制，逐项解二次方程并不充分。
+逐处判定 w±1 的支撑及深度，处理相邻曲面彼此交换的符号和真实分母。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
