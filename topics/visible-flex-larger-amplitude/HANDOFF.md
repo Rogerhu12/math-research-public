@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 04f2dc6d770e014fda81b093cf12ae66634c81a6
+Latest README comparison: cb12e707c1f2011925cbe89973898ee5a21a69ae
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/60d4c879ba8e352ae72a49f79104f267e71b56bc/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -53,3 +53,5 @@ Latest README comparison: 04f2dc6d770e014fda81b093cf12ae66634c81a6
 [R1809](results/R1809-a-full-closed-cap-latitude-chart-with-consistent-physical-radial-derivatives.md) records native #98 on both complete annuli and all hard pieces. Direct median, pose and radial derivatives pass an independent position check, while the converted zero geometry and both fitted words fail the physical Gram, curvature and rolling-ball requirements. It gives a homogeneous perturbation formula that preserves the true registered reference geometry.
 
 [R1846](results/R1846-whole-movie-invariants-normal-balls-and-variation-calibration.md) audits all four R1838 whole movies with independent integral and actual tangent-ball tests. Every word fails a sampled radius-.32 normal ball. A weight-array overwrite in the auxiliary finite difference was isolated and corrected. Normal, cofactor and direct two-jet mean-curvature variations agree, with scaling checks below 6e-12. All original outputs remain retained.
+
+[Active calculations and exact recovery state](notes/active-session-mathematics.md). The whole fixed metric and quantitative tube remain incomplete.
