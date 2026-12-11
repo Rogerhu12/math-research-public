@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 97d82a1e82ecfe00c8c5856abc2a4e586ff2d548
+Latest README comparison: d2093fe7038a403ebe6b1482e15b0acbbed93d2e
 
 ### 当前真实闭族与缺口
 
@@ -42,3 +42,5 @@ Latest README comparison: 97d82a1e82ecfe00c8c5856abc2a4e586ff2d548
 [R1998](results/R1998-a-common-positive-rational-denominator-on-the-complete-movie.md) 一条全曲面有理时间律及三组八次分子的完整求解。较大空间三项最大实测 141.58 ppm，峰值已在极盘内。
 
 [R2018](results/R2018-free-opposite-chords-with-the-true-initial-form-on-a-rational-sphere.md) 只约束相对两点半弦的端点差，保留真实初始度量的全部导数。首组闭族三项实测最大 96.18 ppm，仍在早时肩带。
+
+[R1983](results/R1983-plane-support-coordinates-and-the-actual-height-of-the-elliptical-shoulder.md) retains both full ellipse-shoulder budgets, their three physical metric residuals, and the exact height correction.
