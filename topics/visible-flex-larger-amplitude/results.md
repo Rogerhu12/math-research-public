@@ -103,3 +103,5 @@
 - [R2126](results/R2126-two-more-fixed-metric-refinements-with-the-full-material-rim.md) R2118 fixed initial form now has five decreasing levels at six sections. Finest measured peaks are .0120–.0883 ppm, with growing second-derivative changes near time .40625.
 
 - [R2091](results/R2091-one-piecewise-linear-time-field-selected-by-simultaneous-gram-constraints.md) Joint time coefficients lower the actual registered whole-motion spatial-grid peaks to .7141 and .7580 ppm on the same fixed initial metric. Spatial enclosure and convergence remain open.
+
+- [R1976](results/R1976-a-scalar-conjugate-map-for-the-complete-balanced-shoulders.md) develops both actual endpoints and their neighborhoods from a scalar conjugate map with Gauss and one Codazzi equation exact.
