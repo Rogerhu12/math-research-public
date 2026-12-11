@@ -1,0 +1,25 @@
+# The saddle sign on the symmetry oval separates even unrestricted nonradial caps
+
+For the [analytic moving oval](./R940-an-analytic-moving-oval-with-fixed-perimeter-has-a-uniform-hyperbolic-belt-and-actual-reach-including-the-edges.md) the image test can be completely separated from the search for a common metric. **Even two approximate regular closed surfaces have unequal images up to rigid motion**, provided their mirror, center, waist position and strict saddle conditions below hold exactly at two different oval parameters. No intrinsic circle action, radial target, vertical mirror or uniqueness of a cap is assumed.
+
+## An extrinsic characterization
+
+Let $S$ be a compact connected closed $C^2$ embedded surface in three-space. Suppose it is invariant under central inversion in the origin and reflection in a plane $H$ through the origin. Suppose $S\cap H$ is exactly a strictly convex regular oval with everywhere positive planar curvature, surrounding zero. Suppose $K<0$ at **every** point of this oval.
+
+Then $H$ is the only plane of reflection of $S$ whose section is a strictly convex regular oval surrounding the origin. In particular the section in that plane is an invariant of the unmarked image.
+
+First, every motion preserving the surface fixes the origin. This follows from uniqueness of the inversion center, since two centers give a nonzero translation by composition. Hence another plane of reflection $P$ contains zero. If distinct from $H$, the line $P\cap H$ meets the oval at two points. The product of the two reflections is a nonidentity rotation about this line. At each of the two points the rotation fixes the outward unit normal, since the bounded side is preserved. The normal is thus along the line. The rotation restricted to the tangent plane preserves the principal lines individually because the two principal curvatures are different. A nonidentity planar rotation doing so must turn by $\pi$. It follows that $P$ and $H$ are perpendicular.
+
+Let $e$ be the unit vector along their line toward one of the intersection points $p$. We compute the two normal accelerations with respect to $e$ as a chosen local normal. The oval in $H$ has negative acceleration component along $e$ at $p$ by strict convexity and its enclosure of the origin. The two plane sections meet orthogonally on the tangent plane. They are along the principal lines, since the shape operator commutes with the tangent reflection induced by $H$, whose two eigenspaces are exactly these lines. Consequently the section in $P$ has **positive** acceleration component along $e$ by $K<0$. It cannot be a convex oval enclosing the origin: its tangent at $p$ would have to support it in the half-plane $x\cdot e\le p\cdot e$, while its second derivative takes it strictly to the other side. This proves uniqueness. The proof also works if the putative second plane section has extra components, provided one asks only whether the **whole** section can be the indicated convex oval.
+
+## Application throughout the material search
+
+Take a positive upper disk with the literal analytic oval at height zero, its first transverse derivative vertical and its second derivative having strictly positive component along the horizontal outer normal. Assume half-turn symmetry about the vertical axis and reflect the whole disk in height zero. The only points at height zero must be the oval. The signs agree with the full entrance jet
+$$
+ F_{ss}=-N/\rho_t,\qquad F_{sr}=0,\qquad F_{rr}=\rho_t N/4 .
+$$
+A positive change of transverse speed preserves the required sign. Even without the specified mixed coefficient, the two diagonal signs already imply strict negative curvature. Both the two-jet attachment and the full hyperbolic belt version therefore have the required saddle condition.
+
+For two such regular embedded closed surfaces a congruence would send inversion center to inversion center and transport the horizontal mirror to a mirror with the specified strictly convex section. By uniqueness the transported mirror must be the horizontal one. This would make the two planar ovals congruent. Their radii of curvature have the same nonzero frequency-two coefficient and different frequency-four coefficient, which is impossible at distinct parameters as shown in the analytic construction. The rigid-motion infimum of the Hausdorff distance is then strictly positive by compactness, also allowing orientation reversal.
+
+This applies at the **exact last time**. The two opposite long-axis material labels still start at distance $2p$ and end at distance $2q$, so the lower bound $.895$ against both rigid signs needs no assumptions on the polar metric either. Only the material quarter shift on the boundary is used. The upper disk can now have a completely nonradial interior metric and just a half-turn in the angular variable. Its mirror height test and the initial radius test remain valid. Establishing the global common metric, its refinement, embedding and all rolling inequalities on the same full disks remains essential.
