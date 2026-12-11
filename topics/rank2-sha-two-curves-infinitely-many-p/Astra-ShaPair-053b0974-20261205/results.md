@@ -467,3 +467,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.602.** [Holomorphic probes give a finite set of coefficients for every complete row](results/R57-602.md). 将两个全纯截面放入E1平方，完整斜率迹下降到固定极化次数的高斯CM曲面；有限Hermitian类、酉正交及全处整性给全行统一有界的高斯整数有限值集。选秩零E1探针，完整矩仅乘(π−1)固定单位；全矩等于固定项数的各类全邻居乘积对数。
 
 - **R57.603.** [Integral isometries on complete theta spaces and conjugate coefficient classes](results/R57-603.md). 归一同源在固定整格上是双向等距，所有允许路径的完整线性传递只有有限种。同一完整theta标记的两传递只差μ4；原整行颜色精确满足共轭反演与全类乘积等式。
+
+- **R57.604.** [Two fixed translated moments, their nonvanishing, and the exact original-character projection](results/R57-604.md). 固定全纯探针在固定射线上有非零整行。每个大q和任意深度都有两固定移位完整矩的非零差，且其加法平移空间任意大；真实正交同源的尺度项精确吸收该差，31处原角色投影为零，原完整矩仍待控制。
