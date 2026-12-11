@@ -1,4 +1,4 @@
-name: Bound the fully weighted cap residual by complex interpolation in the true physical boost
+name: Test the physical inward Codazzi derivative at a first polar-rim curvature contact
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 0bce973752734c99a20983718826047fa39ea099
+      NEW_SOURCE: 51cd6b560b9131e98beb7adca0467ba5cd8c6fde
       LAST_READ: 2e81f4953ec6b76470d39dcdf3cbe8f32976ecba
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -55,8 +55,10 @@ jobs:
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "weighted_cap_tensor.py"
+              assert path == "actual_rim_contact.py"
               pathlib.Path(path).write_text(code)
+          rs=json.loads(fetch("3552aede6b7a8aa43013ad5f38a3a0bd003a4d95"))
+          pathlib.Path("directed_radial_amplitudes.py").write_text(rs["directed_radial_amplitudes.py"])
           zz=json.loads(fetch("e0ab9cf49c0bba652fa08df281834fa22d8d61be"))
           pathlib.Path("interval_mixed_cap.py").write_text(zz["interval_mixed_cap.py"])
           tt=json.loads(fetch("4e0f5061bce528df7879493c1eac29980089d5c3"))
@@ -96,7 +98,7 @@ jobs:
           import pathlib,json
           pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
           PY
-          python -m py_compile directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py true_cap_tensor.py interval_mixed_cap.py weighted_cap_tensor.py
+          python -m py_compile directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py true_cap_tensor.py interval_mixed_cap.py actual_rim_contact.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3
       - name: Restore each independently certified radial strip and the unchanged physical height controls
         run: |
@@ -113,11 +115,11 @@ jobs:
                   assert sorted(f.namelist())==[pre+".json",pre+".npz"]
                   for p in f.namelist():(out/p).write_bytes(f.read(p))
           PY
-      - name: Verify the positive tensor weight and polynomial boost remainder on every native strip
+      - name: Test both actual Codazzi signs at the first rim contact without dividing by a mixed zero
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(["python","weighted_cap_tensor.py"])
+          p=subprocess.Popen(["python","actual_rim_contact.py"])
           while True:
               try: rc=p.wait(timeout=3000);break
               except subprocess.TimeoutExpired: subprocess.run(["python","read_rules.py"],check=True)
@@ -126,7 +128,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: weighted-cap-cauchy-${{ matrix.part }}
+          name: real-polar-rim-contact-${{ matrix.part }}
           path: |
-            weighted-cap-tensor.json
+            actual-rim-contact.json
+            actual-rim-contact-failures.npz
           retention-days: 30
