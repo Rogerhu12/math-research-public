@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-[活动Bonnet鞍盘的完整非凸滚球](results/R940-a-noncongruent-equal-metric-associate-disk-fits-the-thick-two-moment-rolling-sphere-while-preserving-both-signed-Gauss-masses.md) 严证同A、总H、两号Gauss质量，\(D_0<9.932\)、全时reach>.997、\(δ_E>.0239\)。一固定负K材盘真同g且端像局部非全等，余补域同g及双号宏幅仍欠。
+[活动Bonnet鞍盘的完整非凸滚球](results/R940-a-noncongruent-equal-metric-associate-disk-fits-the-thick-two-moment-rolling-sphere-while-preserving-both-signed-Gauss-masses.md) 严证同A、总H、两号Gauss质量，\(D_0<9.932\)、全时reach>.997、\(δ_E>.0239\)。一固定负K材盘真同g且端像局部非全等；任意小手术仍趋向直径不同的凸端点，故全补域精化须有限改形，定量1ppm阈值未知。两号宏幅另价。
 
 [同面积同总H滚动闭球全时管与像差](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md)：103个有向时胞给\(R>1.00362481,D_0≤9.93,D_1>9.98190389\)，故\(δ_E>.02595194\)。两号硬标及非凸整g仍欠。
 
