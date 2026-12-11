@@ -1,0 +1,50 @@
+name: Price all terminal rotations and both true rigid signs of the saved Hu disks
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-hu-all-terminal-phases-and-optimized-true-rigid-signs-on-existing-worlds.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical_orbit:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 35
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_two_priceable_physical_angular_fields_to_finite_amplitude_on_the_closed_high_excess_hu_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_optimize_the_terminal_compensated_rotation_and_both_full_rigid_landmark_witnesses_of_the_returned_hu_worlds.py
+            /topics/visible-flex-new-mechanism/scripts/r940_match_both_true_flat_angular_lines_across_the_large_excess_inner_lobe_and_the_retained_compact_core.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore only the attained finite physical disks
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/16501124057/zip > finite-parent.zip
+          echo "11e49174a54ae8b09cc9c3fc2beda20f3bf3e03848843d60cc4b2987440aec4a  finite-parent.zip" | sha256sum -c -
+          python -m zipfile -e finite-parent.zip original
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Evaluate true harmonic phase orbits with both rigid witnesses
+        run: |
+          mkdir -p responses
+          timeout 25m python topics/visible-flex-new-mechanism/scripts/r940_optimize_the_terminal_compensated_rotation_and_both_full_rigid_landmark_witnesses_of_the_returned_hu_worlds.py topics/visible-flex-new-mechanism/scripts/r940_continue_two_priceable_physical_angular_fields_to_finite_amplitude_on_the_closed_high_excess_hu_sphere.py topics/visible-flex-new-mechanism/scripts/r940_match_both_true_flat_angular_lines_across_the_large_excess_inner_lobe_and_the_retained_compact_core.py original responses
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: genuine-hu-worlds-and-their-optimized-terminal-material-marks-${{ github.run_id }}
+          path: responses
+          if-no-files-found: warn
+          retention-days: 30
