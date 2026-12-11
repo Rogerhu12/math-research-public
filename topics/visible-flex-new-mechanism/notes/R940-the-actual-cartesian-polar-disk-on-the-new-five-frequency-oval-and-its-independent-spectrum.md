@@ -148,3 +148,18 @@ The new spaces have 4,342 variables. Small-step directional tests gave relative 
 For the final fields, $K_p=.92624878$, maximum sampled initial radius 1.48721994, minimum cylindrical support .22630283 and minimum scaled vertical derivative .44626866 on the second verification grid. The first test peak is at $v=.14349712$, angle 3.09294615 and the second at $v=.14216831$, angle 3.08799686. Their order is another reason to check the entire domain. All simultaneous statements still concern just the two ends.
 
 Archive 16554000457 SHA-256 ef8d6e1cbb6f8d371f8b03587f112f7229304c1b840d94e747c4de518089376f. pair-0.npz SHA-256 0d25cdf63ab7725b6986ffb369d5188de8b90f0c3f1604c2f9acb17ae1590967, pair-1.npz SHA-256 bb83622c6c4da25f8b43f4084983b01cb5c1fa36fb1ded679b4c5f9674c45dd7.
+
+## Actual middle surface initialized from the two 98-step ends
+
+[The three-surface solve](https://github.com/Rogerhu12/math-research-public/blob/f09ae5ac2361ce0446c42a7535c52c63989e9f63/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/f09ae5ac2361ce0446c42a7535c52c63989e9f63/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48835446691 kept the two ends at initialization, interpolated a third field at half-time in the physical longitude frame, then varied all three maps. The 14 time-dependent waist amplitudes, shared Gaussian pole determinant and three actual time controls enter three paired metric objectives, on edges $(0,1/2),(1/2,1),(0,1)$. The simultaneous best full price is evaluated separately by the four-contact program, including the clocks not in the cost. The objective directional tests gave minimum relative discrepancies below $8.72\cdot10^{-10}$ and $3.27\cdot10^{-11}$.
+
+| new steps | checked times | left price | right price | end price | unrestricted common price on the grid | maximum scaled curvature |
+|---:|---:|---:|---:|---:|---:|---:|
+|0|3|.27400243|.27399781|.00011392|.27400243|.915278|
+|36|3|.00782550|.00775300|.00718591|.00782550|1.011011|
+|100|3|.00594259|.00597824|.00503344|.00597824|.995614|
+|100|25|.00592950|.00597496|.00503641|.33877195|1.138982|
+
+The last row uses a different spatial grid. Its worst pair is $t=1/3,5/8$ at $v=.101736$, $\phi=.30408213$. The full arithmetic-mean price reaches .38519103. Minimum cylinder margin .0372061 and initial radius 1.4887762 do not remove the focal failure. The last gap is .89886994 and $K_p=1.21128739$. A low-order interpolation of the coefficient arrays in the rotating physical chart does not transport their material angular modes. This experiment is a failed continuous extension, despite improvement at exactly the three times used by the solve.
+
+Archive 16552596238 SHA-256 55253ce17df34d5801b4921f9c9c6e67c3726eda816f1280792fbf0918c70ce4. star-0.npz SHA-256 87e8ffc51ab7dac1bc18ac3eea98df195805afec3e60684b175dbf5c7d7cecab, star-1.npz SHA-256 cb4cb4ba32234fdfe5f1d021db31927a38550bf4b0c86c55afc86ee1a07d5a40.

@@ -508,3 +508,5 @@
 - [第276站起的42次真实改形：全时精确保面积和总均曲率、reach≥.80762>D₀/10、双宏>.30011D₀、去标>.1536；原两标仍严排1ppm](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-exact-two-integral-continuation-has-a-complete-normal-tube-at-the-actual-required-radius)
 
 - 2026-12-11 17:55:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真端物再100步](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#refined-parity-and-four-inserted-knots-on-the-paired-equations) 插四结、提高双奇偶频后极喷K=.926249，独网6.781/6.581ppm，焦.963286，端差.90189488。
+
+- 2026-12-11 17:55:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [由98步实端接中面](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#actual-middle-surface-initialized-from-the-two-98-step-ends) 真三盘100步，三时价.00597824；独25钟.338772，峰在1/3与5/8、焦1.138982。须同时处理材料角波和真实时段。
