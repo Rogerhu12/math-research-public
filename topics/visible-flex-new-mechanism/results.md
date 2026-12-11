@@ -504,3 +504,5 @@
 - [217个真实三积分中间截面修正与独立半格价](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-physical-correction-at-all-31-intermediate-sections-restores-part-of-the-two-signed-focal-budgets)。中相第二本征量.26206至.32602，整曲线负焦最弱处15/64，.70635低于.82451。
 
 - R940 已证明 [二次角频率的对数权](results/R940-one-slack-jet-in-one-tangent-graph-suffices-for-a-logarithmically-weighted-harmonic-disk-minimum.md) 改目标后，非零局部极小迫每个极点切图在每个非零梯度可微点触界。一个切图中一个严格点足以迫全盘精确径向。还需排除这种饱和、提升C²并满足整管。
+
+- [Three physical coordinate profiles on the quarter torus](<results/R940-three-monotone-spatial-profiles-lower-two-fixed-tensor-errors-on-the-genuinely-changed-quarter-torus.md>) lower the maximum against the earlier frozen tensor to 0.320744048. The two accepted physical fields have distinct induced initial metrics and directed endpoint bounds.

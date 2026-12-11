@@ -51,10 +51,7 @@ def directed_positive_part(x):
     return (x+abs(x))/2
 
 
-def directed_cdf(x):
-    if x<=-2:return arb(0)
-    if x>=2:return arb(1)
-    return sum(((-1)**k*comb(4,k)*directed_positive_part(x+2-k)**4 for k in range(5)),arb(0))/24
+from directed_monotone_cubic_probability import directed_cubic_cdf as directed_cdf
 
 
 def directed_xyz(x,ticks,den):

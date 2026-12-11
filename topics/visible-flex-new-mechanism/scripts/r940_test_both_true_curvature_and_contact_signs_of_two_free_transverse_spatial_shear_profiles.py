@@ -1,6 +1,7 @@
 """Actual two-component transverse spatial shear, with both focal and chord signs in a finite inner cone."""
 import numpy as np
 from flint import arb
+from directed_monotone_cubic_probability import directed_cubic_cdf
 
 N=21
 WIDTH=1/6
@@ -62,9 +63,7 @@ def directed_xyz(x,ticks,denom,frame):
     ar=[]
     for j in CENTERS:
         z=6*s-int(j)
-        if z>=2:v=arb(1)/6
-        elif z<=-2:v=arb(0)
-        else:v=sum((k*((z+h+abs(z+h))/2)**4 for h,k in zip((2,1,0,-1,-2),(1,-4,6,-4,1))),arb(0))/144
+        v=directed_cubic_cdf(z)/6
         ar.append(v)
     B=[sum((arb(int(v))*u for v,u in zip(row,ar)),arb(0))/denom for row in ticks]
     return np.array([x[j]+B[0]*b[j]+B[1]*c[j] for j in range(3)],object)
