@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 1f9054d5b2606d25d4c131567068aa71f0e52e07
+Latest README comparison: 924e87de9b46c480d90e7005be8d3a9111fbecf7
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/e5df1be5c0fb411f462ace23a41a2cebf1ac5ffa/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -35,3 +35,5 @@ Latest README comparison: 1f9054d5b2606d25d4c131567068aa71f0e52e07
 [R1994](results/R1994-positive-image-change-on-the-larger-certified-resonant-sphere.md) 在 R1365 实际闭球上严格保留全域全时 1 ppm、reach≥.2735 和 .13209929 至 .155239 的材料比例，同时得到正整像变化。此族本身仍达不到 .2。
 
 [R1966](results/R1966-free-intermediate-material-amplitude-in-the-complete-movie.md) 联动真实初始度量、放开中间弦长的四条完整时间族。最小峰测得 292.60 ppm；四条在任意共同参考下仍有大于 145 ppm 的数值对角差障碍。
+
+[R1933](results/R1933-an-exposed-negative-curvature-sector-excludes-all-1-001-bilipschitz-registrations.md) Eight exposed negative-curvature patches in R1925 contribute at least π total negative curvature. A true intrinsic .43 ball and the weakly convex middle exclude every 1.001-bilipschitz registration of sufficiently close R1929 smoothings.
