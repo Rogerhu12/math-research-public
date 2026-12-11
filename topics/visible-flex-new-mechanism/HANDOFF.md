@@ -8,21 +8,7 @@
 
 ## A root　运动鞍腰与水平整盖
 
-[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/f6bf807eddf6f2d6ea5b93876717b7a694a38edc/topics/visible-flex-new-mechanism/HANDOFF.md)。 [解析等周腰](results/R940-an-analytic-moving-oval-with-fixed-perimeter-has-a-uniform-hyperbolic-belt-and-actual-reach-including-the-edges.md) 有两轴半径差 .895，标记四分之一周平移给双签材幅。[鞍号](results/R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md)识别镜面保真异像。[水平凸截面](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 用焦率和法向高度导数保整管。目标初径≤2.96、.296球。仍缺共同g和固定输入加密。
-
-[保轴两喷真变形](results/R940-two-scalar-controls-preserve-the-axis-jets-and-force-distinct-images-of-every-radial-completion.md) 两标量守转角、轴距，可改实腰且共同g全正宽，四轴标两喷全固定。任同径向球闭补保腰，曲率频率迫异像，双签.65仍保。
-
-[变两高喷整极](notes/2026-12-11-two-height-jets-and-variable-gaussian-curvature-in-the-rotary-reflection-lid.md) 真实19个腰形步使整盘峰.39950、焦1.15252，口焦.96538、异侧球比1.03189，最大应变仍在内域。
-
-[真动解析卵圆带](results/R940-an-analytic-moving-oval-with-fixed-perimeter-has-a-uniform-hyperbolic-belt-and-actual-reach-including-the-edges.md) 同一负K度量双侧.42光滑续解，.16双球，.13全时达reach .296含边界。轴距差.895、D₀<2.86且异像。反射单盘只余盘内球和高度≥.296|N高|，仍须闭盘共同g。
-
-[三相共靶解析卵圆](notes/2026-12-11-three-actual-moving-analytic-ovals-with-one-polar-tensor-and-two-independent-times.md) 同44个径向自由系数，终五相峰.052802、焦1.116723、跨镜比.945071；初样本半径1.478399。焦峰在未训.75近极。
-
-[全释圆座双盖](notes/2026-12-11-horizontal-and-vertical-waist-waves-through-the-former-sweep-in-the-physical-disk-pair.md) 北南谱.05234/.04858，主焦1.02155/1.02201；二点样本半径.29934仍漏局部过焦。
-
-[不依赖度量的异像](results/R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md) 中心反演与水平镜下，严格负K的凸腰唯一。任两时闭补即使非径、近似也不全等；双签.895仅用两端腰标。
-
-[非径三相整张量](notes/2026-12-11-an-unrestricted-common-full-material-tensor-on-the-analytic-oval-at-three-times.md) 同物标真均值，三相峰.021739，另六相.25768；极二次混项中相退化，需移角结并补中相。
+[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/4b1025c4c4d0dca365963ab116e1f6a44d2f940c/topics/visible-flex-new-mechanism/HANDOFF.md)。 [解析等周腰](results/R940-an-analytic-moving-oval-with-fixed-perimeter-has-a-uniform-hyperbolic-belt-and-actual-reach-including-the-edges.md) 有两轴半径差 .895，标记四分之一周平移给双签材幅。[鞍号](results/R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md)识别镜面保真异像。[水平凸截面](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 用焦率和法向高度导数保整管。目标初径≤2.96、.296球。仍缺共同g和固定输入加密。
 
 [水平支撑整管](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 凸平截闭面主率与固定水平法角的∂zN_z同受1/R约束即可全局达管。逆图度量须取两谱倒数，极端正则喷已列。
 
@@ -34,9 +20,11 @@
 
 [实闭球全时几何](results/R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md) 19326 盒覆整域；C²、初径<2.96、厚度≥.296、双签材幅≥.895、真异像同物成立。仍缺同g和加密。
 
+[完整肩带后整盖](notes/R940-propagating-the-moving-hyperbolic-shoulder-to-the-actual-exit-before-the-polar-solve.md) 九相传播复核混合二喷差 <2.19e-9，新盘谱误差 .047283、焦率 1.005070。
+
 ## B global　卷盘与完整外壳
 
-[整周随材移动的首个非平前沿](results/R940-a-real-moving-strictly-convex-material-front-replaces-the-incompatible-first-flat-rays-on-a-complete-equal-area-rolling-sphere.md) 保住两处刚性凹片、同相双号宏、点态面积和全时管 $>.8848482082>D_0/10$，初径 $<8.840002421$。同一旧裁口的竖平射线长3.33691、倾斜射线至4.30仍平，故原裁口的支持形变无法按硬钟精确冻结。新前沿仍欠全外域同一三 Gram。 [两个真实支持模与面积注册](results/R940-a-circle-of-physical-normal-supports-gives-a-changing-rolling-sphere-with-exact-common-total-and-registered-area.md)保留相应二维外壳变化。[全闭水平支持条件](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md)与[反标记全壳拟合](results/R940-a-closed-moving-horizontal-support-fit-with-a-common-polar-profile-and-inverse-labels.md)可用于另接外侧。下一步允许二维鞍源沿母线输出真实位置与法向导数据。[旧全局记录](https://github.com/Rogerhu12/math-research-public/blob/98ef8ae14a66e03822bf57f5c813f9b627b98836/topics/visible-flex-new-mechanism/HANDOFF.md)。
+[整周随材移动的首个非平前沿](results/R940-a-real-moving-strictly-convex-material-front-replaces-the-incompatible-first-flat-rays-on-a-complete-equal-area-rolling-sphere.md) 保住两处刚性凹片、同相双号宏、点态面积和全时管 $>.8848482082>D_0/10$，初径 $<8.840002421$。同一旧裁口的竖平射线长3.33691、倾斜射线至4.30仍平，故原裁口的支持形变无法按硬钟精确冻结。新前沿仍欠全外域同一三 Gram。 [两个真实支持模与面积注册](results/R940-a-circle-of-physical-normal-supports-gives-a-changing-rolling-sphere-with-exact-common-total-and-registered-area.md)保留相应二维外壳变化。[全闭水平支持条件](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md)与[反标记全壳拟合](notes/R940-a-closed-moving-horizontal-support-fit-with-a-common-polar-profile-and-inverse-labels.md)可用于另接外侧。下一步允许二维鞍源沿母线输出真实位置与法向导数据。[旧全局记录](https://github.com/Rogerhu12/math-research-public/blob/98ef8ae14a66e03822bf57f5c813f9b627b98836/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
 ## C exact jet extension
 
