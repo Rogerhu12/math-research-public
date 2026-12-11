@@ -1,4 +1,4 @@
-name: Certify the actual finite mean-curvature sign at a prescribed physical tilt by complex-disc quadrature
+name: Certify the five unresolved fixed-tilt integrals with an exact even divided difference
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3, 4, 5, 6, 7]
+        part: [1, 2, 3, 4, 5]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -20,8 +20,8 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 86eadda4af11de76b9dd5fb2485deca72fd5f8fc
-      LAST_READ: 46473097a108f743e29e48d5221fab02fa69bbbe
+      NEW_SOURCE: 34b268107c7d92031ada062e2b979ff5e31f7097
+      LAST_READ: 722a447bb6c99eb9b40b8d76e76ca7da05c1c9cd
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -55,9 +55,11 @@ jobs:
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           oldpkg=json.loads(fetch("a2bc570ad98b1a0eb7b59ab1f36c835a0b9a29f8"))
           pathlib.Path("directed_mean_balance.py").write_text(oldpkg["directed_balance.py"])
+          fpack=json.loads(fetch("86eadda4af11de76b9dd5fb2485deca72fd5f8fc"))
+          pathlib.Path("finite_signed_h.py").write_text(fpack["finite_signed_h.py"])
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "finite_signed_h.py"
+              assert path == "centered_signed_h.py"
               pathlib.Path(path).write_text(code)
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
@@ -92,13 +94,13 @@ jobs:
           import pathlib,json
           pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
           PY
-          python -m py_compile directed_geometry.py actual_endpoints.py directed_mean_balance.py finite_signed_h.py
+          python -m py_compile directed_geometry.py actual_endpoints.py directed_mean_balance.py finite_signed_h.py centered_signed_h.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3
       - name: Enclose the original finite moment with complex meridian neighborhoods and exact rational cubature weights
-        run: python finite_signed_h.py
+        run: python centered_signed_h.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: finite-signed-h-bounded-${{ matrix.part }}
-          path: finite-signed-h.json
+          name: centered-signed-h-${{ matrix.part }}
+          path: centered-signed-h.json
           retention-days: 30
