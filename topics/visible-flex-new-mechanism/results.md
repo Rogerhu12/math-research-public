@@ -512,3 +512,5 @@
 - [实改早晚两窗的全时闭环](results/R940-a-saved-world-and-material-direction-lowers-both-extreme-registered-strains-on-the-ninth-torus.md#full-time-tube-for-the-early-and-late-physical-correction) 最后四段焦与跨足全部通过，1025时固定靶峰.32202584。另一个全结点实物的[正仿射整管族与等面积两窗](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md)给出正锥内任同伦共g误>.03471230，及允许收缩方向的有限仿射足约束。
 
 - [实际自由标记光滑非凸闭球的严证](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#the-newly-registered-marked-motions-on-the-actual-smooth-endpoints)。12新材射线由真内球/外支撑逐足定界，D₀<9.823889821、δE>.0687427397，双号>3.7558596555/4.5054843771；实r=.985高于新D₀/10。
+
+- R940 已证明 [新实闭球两轴全Gram](results/R940-a-global-regular-registration-with-full-gram-control-on-the-actual-mirrors-and-waist.md) 首四根修正体全时闭嵌入与异像，固定g使整腰极点零误、双轴全谱<2.036e−7；其焦量实测2.654超限，改物继续。
