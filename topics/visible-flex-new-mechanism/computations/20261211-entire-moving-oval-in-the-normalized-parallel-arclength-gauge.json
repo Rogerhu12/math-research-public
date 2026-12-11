@@ -1,0 +1,169 @@
+{
+  "R": 0.296,
+  "nodes": 8192,
+  "filter": 0.413,
+  "scale": 2.335,
+  "na": 24,
+  "knots": [
+    0,
+    0.0017,
+    0.0055,
+    0.013,
+    0.021,
+    0.032,
+    0.048,
+    0.069,
+    0.105,
+    0.144,
+    0.193,
+    0.256,
+    0.335,
+    0.41,
+    0.5,
+    0.59,
+    0.67,
+    0.745,
+    0.816,
+    0.868,
+    0.916,
+    0.955,
+    0.985,
+    1
+  ],
+  "pole": [
+    1.518,
+    1.43,
+    1.4
+  ],
+  "ys": [
+    0.00003,
+    0.0021,
+    0.089,
+    0.1804,
+    0.312485,
+    0.42422,
+    0.6968,
+    0.9876,
+    0.99975
+  ],
+  "xs": [],
+  "focus": 0.957,
+  "radius": 1.477,
+  "flow": 0.006,
+  "min_area": 0.6,
+  "literal": 0.0035,
+  "side": 1,
+  "cap_diam": 2.953,
+  "start_K": -0.25,
+  "base": 0.323,
+  "gap": 0.895,
+  "power": 10,
+  "motion": 0.0168,
+  "sources": [
+    {
+      "id": 16484696959,
+      "zip": "d51a61000bb85d0121f1c6cd361c4eab4cea0d5b3bf49d5e00d9facebdae0d3b",
+      "sha": "93cd01aa772133e825a1ddad28f10f584e9fa9cb56096e23aafdd489a7e235e2",
+      "input": "annulus/peak-oval-2.npz"
+    }
+  ],
+  "deps": [
+    "topics/visible-flex-new-mechanism/scripts/r940_build_the_exactly_closed_smooth_alternating_space_helix_and_sample_the_actual_two_sided_flat_strip.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_join_the_alternating_flat_screw_strip_to_two_true_poles_and_solve_the_signed_closed_metric_in_physical_positions.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_construct_a_spatial_tilted_single_waist_with_constant_geodesic_curvature_and_one_pole_passing_three_boundary_degrees.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_lift_the_two_positive_winding_mouth_and_its_reverse_side_to_separate_signed_physical_disks_with_a_common_first_ring.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_jointly_move_both_poles_and_all_physical_caps_of_the_space_waist_using_cross_diameter_supports.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_continuous_time_polar_controls_and_two_spectral_hinges_on_the_moving_analytic_oval.py"
+  ],
+  "min_height": 0.63,
+  "anchors": [],
+  "schedule": [
+    {
+      "angles": 64,
+      "off": [
+        0.235,
+        0.759
+      ],
+      "steps": 26,
+      "mu": 0.000085,
+      "metric": 0.78,
+      "excess": 5,
+      "limit": 0.029,
+      "bend": 11,
+      "outer": 6,
+      "star": 0.2,
+      "area": 1.92,
+      "focus": 0.962,
+      "min_area": 0.796,
+      "span_price": 16,
+      "contact": 66,
+      "phases": [
+        0,
+        1
+      ],
+      "opposite": 27,
+      "center": 11,
+      "focus_soft": 0.0033,
+      "spec_soft": 0.002
+    },
+    {
+      "angles": 64,
+      "off": [
+        0.096,
+        0.482,
+        0.876
+      ],
+      "steps": 34,
+      "mu": 0.000012,
+      "metric": 0.54,
+      "excess": 12,
+      "limit": 0.022,
+      "bend": 18,
+      "outer": 6,
+      "star": 0.14,
+      "area": 1.92,
+      "focus": 0.962,
+      "min_area": 0.796,
+      "span_price": 16,
+      "contact": 66,
+      "phases": [
+        0,
+        0.5,
+        1
+      ],
+      "opposite": 27,
+      "center": 11,
+      "focus_soft": 0.0033,
+      "spec_soft": 0.0014
+    },
+    {
+      "angles": 128,
+      "off": [
+        0.158,
+        0.398,
+        0.812
+      ],
+      "steps": 32,
+      "mu": 0.000007,
+      "metric": 0.42,
+      "excess": 18,
+      "limit": 0.018,
+      "bend": 24,
+      "outer": 6,
+      "star": 0.15,
+      "area": 1.92,
+      "focus": 0.962,
+      "min_area": 0.796,
+      "span_price": 16,
+      "contact": 66,
+      "phases": [
+        0,
+        1
+      ],
+      "opposite": 27,
+      "center": 11,
+      "focus_soft": 0.0033,
+      "spec_soft": 0.001
+    }
+  ]
+}
