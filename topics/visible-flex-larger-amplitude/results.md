@@ -191,3 +191,5 @@
 - [R1938](results/R1938-cartesian-positions-with-a-prescribed-dirichlet-rim-and-inversion.md) prescribes the developed R1878 numerical rim in Cartesian positions and imposes waist inversion through both derivatives. All four returns miss the metric and tube targets. At half phase a small numerical angular period defect is amplified in the second derivative.
 
 - [R1893](results/R1893-adjacent-meridian-labels-force-seventeen-percent-distortion-on-any-thick-filling.md) Two labels 1.40 from the pole force a length ratio above 1.17 on any filling of R1885 with the required middle reach. A common-metric correction retaining the initial labels needs middle radius above 1.148 at that section.
+
+- [R1897](results/R1897-a-belt-mouth-obstruction-survives-arbitrary-changes-of-the-central-flat-schedule.md) A belt label and its neighboring meridian mark require more than one percent length change whenever the departure bend switches sign through a long straight. This includes arbitrary central flat schedules in the R1885 profile class.
