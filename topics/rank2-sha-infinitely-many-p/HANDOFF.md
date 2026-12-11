@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e68f1e455f4d074292e905ba4b3611921554aed1
+最近读过的提交：ad6b4eaab79840cafbc0e6ab3fd9d6ce7a746127
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,14 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1854：All unary residues in fixed level, weight three through p plus two
-
-固定层上保留所有一元剩余类，非零平方类的原级数或同时消失或逐类非零，最后一权有精确的导数修正。[完整证明](results/R1854-all-unary-residues-in-fixed-level-weight-three-through-p-plus-two.md)。
-
-### R1855：Fixed prime tests and the Hecke spectrum of two weight-three square classes
-
-在指定进度可同时使固定谱的辅助 Hecke 作用可逆，并用预先固定的有限组素指标检测完整权三级数。[完整证明](results/R1855-fixed-prime-tests-and-the-hecke-spectrum-of-two-weight-three-square-classes.md)。
 
 ### R1856：Detecting moving Hecke polynomials on one prescribed solvable Frobenius class
 
@@ -51,3 +43,7 @@
 ### R1861：A positive Robert trace and a two-place Weil cup of arbitrarily large order at the study prime
 
 原 Robert 类和同一系统的单素导数给出基域 Weil 二次杯，只有辅助 λ 和唯一研究 p 两处分歧，不变量恰相反，随精度在两处取得任意大阶。辅助层仍可取在研究处全裂；非零性来自原整行在同一复嵌入下的平方和。[完整证明](results/R1861-a-positive-robert-trace-and-a-two-place-weil-cup-of-arbitrarily-large-order-at-the-study-prime.md)。
+
+### R1862：Torsion separation and eventual integral power bases for the original marked division values
+
+原有理函数在特征零的扭点上仅有有限个非旋转碰撞。固定筛选导子后，原规范化第三逆在每个整且 étale 的良位最终于整条本原轨道给出整幂基，并有显式层界。[完整证明](results/R1862-torsion-separation-and-eventual-integral-power-bases-for-the-original-marked-division-values.md)。

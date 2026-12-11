@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1862（Torsion separation and eventual integral power bases for the original marked division values）**。原有理函数在特征零的扭点上仅有有限个非旋转碰撞。固定筛选导子后，原规范化第三逆在每个整且 étale 的良位最终于整条本原轨道给出整幂基，并有显式层界。[完整证明](results/R1862-torsion-separation-and-eventual-integral-power-bases-for-the-original-marked-division-values.md)。
+
 - **R1861（A positive Robert trace and a two-place Weil cup of arbitrarily large order at the study prime）**。原 Robert 类和同一系统的单素导数给出基域 Weil 二次杯，只有辅助 λ 和唯一研究 p 两处分歧，不变量恰相反，随精度在两处取得任意大阶。辅助层仍可取在研究处全裂；非零性来自原整行在同一复嵌入下的平方和。[完整证明](results/R1861-a-positive-robert-trace-and-a-two-place-weil-cup-of-arbitrarily-large-order-at-the-study-prime.md)。
 
 - **R1860（Separating the moving form by odd powers of its own auxiliary prime）**。在任意给定相容选择内让辅助素数的非复乘特征值平方全部分离，奇次幂检测实际移动形式。一个固定格和一条向量上的有限长度无回退路径给出整个正平方类的非复乘坐标。[完整证明](results/R1860-separating-the-moving-form-by-odd-powers-of-its-own-auxiliary-prime.md)。
