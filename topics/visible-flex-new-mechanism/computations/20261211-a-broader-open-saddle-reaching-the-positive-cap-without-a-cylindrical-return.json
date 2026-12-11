@@ -6,5 +6,6 @@
   "radius": 0.0625,
   "amplitude": 0.000035,
   "virtual_radial_halfwidth": 0.24,
-  "smooth_max_coordinate": 0.9
+  "smooth_max_coordinate": 0.9,
+  "area_quadratic_bound": "spherical_integral"
 }

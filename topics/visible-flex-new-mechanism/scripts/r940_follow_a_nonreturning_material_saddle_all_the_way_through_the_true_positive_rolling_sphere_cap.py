@@ -98,7 +98,7 @@ def directed(cfg,ws,pg):
     J=(1+a0)**2;hs=ar('.75')**4;dh=4*ar('.75')**3
     ls=(4*arb.pi()*ar('4.421')**2)*(hs*dt*J+2*shape*dh*dn*J+2*shape*hs*(J-1))
     L=Lcv-ls;assert L>ar('.49')
-    quad=4*arb.pi()*Q**2;lm=da/(L-ar('.003'))
+    quad=2*arb.pi()*(ar('.75')**9/9+8*ar('.75')**7/7);lm=da/(L-ar('.003'))
     assert 2*quad*lm<ar('.003')
     D=ar('8.840002421')+2*f+2*lm*(hs+dh)
     full=(radius-lm*Q).lower();margin=(full-D/10).lower();assert margin>ar('.00015')
