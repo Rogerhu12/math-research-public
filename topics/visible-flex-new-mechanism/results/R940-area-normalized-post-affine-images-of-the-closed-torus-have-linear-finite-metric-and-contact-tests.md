@@ -100,3 +100,24 @@ r\left|2n\cdot d+\sum_i n_i d_i(\bar c_i-c_i(x_i,t))\right|
 \end{aligned}
 $$
 To see the numerator estimate, the exact correction to $2n\cdot d$ is $\sum n_i d_i^2\int_0^1(1-u)p_i'/\sqrt{p_i(x_i)p_i(x_i+ud_i)}\,du$. Replacing the reciprocal factor by one gives exactly the mean difference in the display. For the actual cubic profiles the direction calculation sharpens these bounds. If $E_i(z)$ is the positive quadratic spline whose coefficients bound the adjacent cubic coefficient differences divided by knot spacing, then $|p_i'(z)|\le E_i(z)$. The focal remainder uses $E_i(x_i)$. The chord normal remainder uses $2\int_0^1(1-u)E_i(x_i+ud_i)\,du$ in place of $\eta_i$. The variance bound uses $\int_0^1 E_i(x_i+ud_i)\,du$, since the range of $p_i$ on that segment is at most $|d_i|$ times this mean. These local bounds allow a steep profile at a distant coordinate value. Both bounds have equality with the old geometric expressions at the zero update. For a cubic cardinal basis the segment means are integrals of cubics obtained by splitting at every true spline break. The finite tests enter a direction computation. Continuous coverage, both actual endpoint signs, image motion and the full material spectra are evaluated on the resulting world.
+
+
+### Several nonorthogonal spatial directions
+
+Let $a_j$ be fixed unit vectors and $\Psi(x)=x+\sum_j a_jh_j(a_j\cdot x)$. Write $f_j=h_j'$ and $E_x=\sum_j f_j(a_j\cdot x)a_ja_j^T$. For $\sum_j\|f_j\|_\infty a_ja_j^T\preceq\delta I$ with $\delta<1$, the derivative $I+E_x$ is everywhere positive definite and $\Psi$ is a global diffeomorphism. In fact $\Psi$ is strongly monotone, proper and locally invertible. When $f_j\le0$ initially, its initial diameter cannot increase.
+
+Take an old unit normal $n$, unit tangent $e$ and signed normal curvature $k$. Put $A=e^TE_xe$, $B=n^TE_xn$. The new focal inequality has denominator $|(I+E_x)e|^2 |(I+E_x)^{-1}n|$. The two factors admit the lower bounds $1+2A$ and $1-B$. Consequently an affine sufficient test for the desired radius $r$ is
+$$
+r\left|k+\sum_j f_j'(a_j\cdot x)(n\cdot a_j)(e\cdot a_j)^2\right|
++\frac{r\delta}{1-\delta}\sum_j |f'_j(a_j\cdot x)|(e\cdot a_j)^2
+\le1+2A-B-2\delta|A|.
+$$
+This follows by expanding the exact normal as $(I+E_x)^{-1}n$ before unit normalization. Absolute values of linear coefficient forms can be bounded using auxiliary variables.
+
+For each oriented chord $d=y-x$ with $D=|d|^2>0$, let $\bar f_j=\int_0^1 f_j(a_j\cdot(x+ud))\,du$, $g_j=\bar f_j-f_j(a_j\cdot x)$ and $A_d=\sum\bar f_j(a_j\cdot d)^2$. The exact new chord is $(I+\bar E)d$. Its pairing with the unnormalized inverse normal is $n\cdot d+n^T(I+E_x)^{-1}(\bar E-E_x)d$. Both ball signs therefore follow from
+$$
+2r\left|n\cdot d+\sum_jg_j(n\cdot a_j)(a_j\cdot d)\right|
++\frac{2r\delta}{1-\delta}\sum_j|g_j|\,|a_j\cdot d|
+\le D+2A_d-DB-2\delta|A_d|.
+$$
+In particular even the error term is $O(D)$ near the diagonal. These formulas supply convex finite constraints together with the ordinary Schur upper Gram window and the tangent lower Gram window. At the original map each displayed inequality recovers the original radius test at that point and direction.
