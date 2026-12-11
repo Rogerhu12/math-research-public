@@ -40,7 +40,7 @@ request = json.loads(request_path.read_text())
 session = request["session"]
 revision_line = re.compile(r"^最近读过的提交：([0-9a-f]{40})$", re.M)
 reviewed = revision_line.search((TOPIC / "HANDOFF.md").read_text())[1]
-if git("cat-file", "-e", reviewed + "^{commit}", check=False).returncode:
+if git("--no-lazy-fetch", "cat-file", "-e", reviewed + "^{commit}", check=False).returncode:
     git("fetch", "--filter=blob:none", "--depth=1", "origin", reviewed)
 if not re.fullmatch(r"[0-9a-f]{40}", reviewed):
     raise ValueError("invalid reviewed commit")
@@ -226,6 +226,15 @@ def confirmed_repair(text, source_text, source):
 def publish_with_rebase(label, handoff):
     attempts = 0
     while True:
+        changes = git("diff", "--no-renames", "--name-status",
+                      "origin/main...HEAD").stdout
+        print("CHANGED_PATHS", changes, flush=True)
+        if git("rev-list", "--count", "origin/main..HEAD").stdout.strip() != "1":
+            raise RuntimeError("inspect the unpublished commits before pushing")
+        for row in changes.splitlines():
+            mode, name = row.split("\t", 1)
+            if mode not in {"A", "M"} or not name.startswith(str(TOPIC.relative_to(ROOT)) + "/"):
+                raise RuntimeError("inspect changes outside this registration")
         pushed = git("push", "origin", "HEAD:main", check=False)
         print(pushed.stdout, flush=True)
         if pushed.returncode == 0:
