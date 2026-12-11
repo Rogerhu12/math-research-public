@@ -65,3 +65,34 @@ $$
  \sum_i \min(\lambda_i(M)-\tau,0)^2
 $$
 has directional derivative $2\sum_i \min(\lambda_i-\tau,0)v_i^T(dM)v_i$. For a repeated eigenvalue the sum over its orthonormal basis is the trace compressed to that subspace. To see this directly, a cluster at an isolated value $\lambda$ remains within $O(\|dM\|)$ of it by the variational principle. Projecting the perturbed eigenvector equation onto the complement of the cluster bounds the complement of each perturbed eigenvector by $O(\|dM\|)$ divided by the spectral separation. Summing their Rayleigh quotients therefore gives first variation equal to the compressed trace. Applying the scalar first derivative to each cluster gives the formula including $\lambda=\tau$, where that derivative vanishes. This justifies updating the actual support through minimized trace matrices even when individual eigenvectors are nonunique. The discrete version holds under fixed positive quadrature with full interior rank and is a derivative of that finite problem.
+
+## Directed energy upper bounds on the physical mirror repair
+
+**Proved on the two endpoints of the [repaired piecewise family](./R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md).** These endpoints coincide with those of the 256-slab successor. Take the exact binary64 trial coefficients for the cosine rows at the two endpoints of the [energy experiment](../notes/R940-the-actual-dense-caps-and-the-two-disk-energy-price-of-the-physical-repair.md). Interpret the trace term analytically as $(1-u)\cos S_t(a)$, regardless of the numerical trigonometry in the fitting program. The remaining coefficients multiply the indicated polynomial times the odd cosines. The two tests thus have **exactly** the boundary pairing of magnitude $\pi$.
+
+Set $y=1-u$, $R=\rho/y$, $F=f_a/y$, $Z=f_u$. The energy density simplifies without loss to
+$$
+ y\,\frac{w^2 F^2+(R Z-h_{au}F)^2}{wR}.
+$$
+The explicit factor $y$ in the trial gives the cancellation in $F$. On the last span of the support, each ordinary and exponential polynomial in $\rho$ has zero constant coefficient in $y$ separately. Divide those polynomials before interval evaluation. The other spans are bounded away from $y=0$. This removes the polar singularity in all orders used. The density is invariant under the two coordinate reflections, so the quadrant integral is multiplied by four.
+
+The [directed two-dimensional integration](https://github.com/Rogerhu12/math-research-public/blob/8d08b7ea7d7c378c7a6dc678e28af4c95a974ac3/topics/visible-flex-new-mechanism/scripts/r940_bound_both_full_physical_disk_energies_with_directed_jets_through_the_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/8d08b7ea7d7c378c7a6dc678e28af4c95a974ac3/topics/visible-flex-new-mechanism/computations/20261211-directed-entire-physical-disk-energy-pair.json) in run 48756315122 take exact dyadics for the free arrays, rational decimal knots and physical constants, and evaluate in 128-bit real balls. On each knot span obtain the polynomial coefficients by the exact quintic recursion. At an interval for either independent variable propagate divided derivatives through order four. Products are ordinary coefficient convolutions. For a reciprocal or a square root solve successively for the coefficients in $xv=1$ or $v^2=x$ with the zeroth-order denominator strictly positive. The sine and cosine of $S_t$ use $(\sin S_t)'=S_t'\cos S_t$ and $(\cos S_t)'=-S_t'\sin S_t$, dividing by the new index. Radial and angular interval variables are both retained in each of the two univariate derivative calculations.
+
+On a box of widths $h,k$, let $P,Q$ bound the absolute fourth divided derivatives in the two directions. The tensor Simpson error is at most
+$$
+ hk\,(h^4P+k^4Q)/120 .
+$$
+Indeed the single-variable Simpson bound is width to the fifth times the fourth derivative supremum divided by 2880. Decompose the product error as error in one variable followed by integration in the other, plus the positive Simpson rule in the first applied to the second error. Mixed derivatives are unnecessary. The full product of intervals is split at every radial knot. A cell is counted only with both positive denominators and the per-unit-area bound below .000009. All subdivisions cover their parents and the depth limit aborts on uncertainty.
+
+The initial and terminal disks use 52114 and 57232 accepted leaves respectively, both to depth at most 9. The two rigorous upper bounds are
+$
+ E_0<3.123877340702,\qquad E_1<3.123277963515.
+$
+The stored directed product divided by $\pi^2$ is below .988564167563. Consequently every common tensor and every interior registration identifying this same material disk and the prescribed normalized waist traces must have
+$
+ \boxed{\epsilon>.00575079880}.
+$
+The report `entire-disks.json` has SHA-256 79db7fe3d58706ed8f9a0507b952981a55643a28fb4b8dc6373d07de39cca53f in archive 16507721525 with SHA-256 a81a5971575c0163f7de653d41d56760e677e8c6b124f2a0d6bbb75482971af1.
+
+Thus the same physical endpoints that have a complete tube and can match the two mirror metrics to better than one part per million cannot match over the whole disk in this correspondence. This conclusion applies equally to any other interpolation with these same endpoints and same material disk pairing. It does not exclude changing the endpoint supports, the waist identification, or the material decomposition into disks.
+
