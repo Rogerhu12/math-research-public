@@ -303,3 +303,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1699. excludes transmission through an oscillatory negative annulus under the stated growth bounds, without an initial curvature sign on the meridians. Investigate more irregular rises and larger mixed terms.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1701. removes the second-form growth assumption for oscillatory rises through exponent sqrt(5)/2. Investigate mixed signs and nonradial transport.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1703. develops both sides of a nonplanar parabolic ring through loss of alternating sectors. The measured large four-mark trial misses the planar return. Seek different attachments.

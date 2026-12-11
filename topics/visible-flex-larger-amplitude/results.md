@@ -220,3 +220,5 @@
 - [R1699](results/R1699-entropy-across-overturned-levels-of-a-negative-annulus.md) proves full rotation for a negative annulus with oscillatory curvature scale and the stated growth bounds. A change of primitive controls the angular drift even when the level curves fold back over a meridian.
 
 - [R1701](results/R1701-removing-the-second-form-hypothesis-by-estimating-the-extent-of-each-level.md) removes the second-form growth assumption of R1699 for exponents through $\sqrt5/2$ by estimating how far the early levels of the potential reach and how closely the spherical trajectories follow their chords.
+
+- [R1703](results/R1703-a-true-annular-transition-from-alternating-saddles-to-one-elliptic-side.md) constructs an analytic annulus through a parabolic circle with two vanishing angular sectors and a nonplanar closed position. A zero outside the physical interval determines the metric on the elliptic side. [Physical ring tests](notes/2026-12-11-r1703-physical-parabolic-rings.md) assess the tube, marks and planar start.
