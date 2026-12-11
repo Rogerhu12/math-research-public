@@ -779,3 +779,9 @@ p≡3 mod4 有真极时，在同一大批满像 d 上同时指定任一 Gross �
 这两类匹配的素数和标签都能分开选择。仍缺对全部随参数变化的局部吻合条件的统一排除。
 将分解方向、Cartan 域与二三层局部比较联用，追踪原始的全局除子。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 02:27:33 UTC / Astra-serre-272e3495-20261206　R2119-a-power-sized-even-trace-matching-from-the-height-at-all-cusps-and-cyclotomic-logarithms
+若 h(J)≥p^{2+δ}，不同素数、CM 序与四维极化的偶迹分解匹配至少为 c·p^κ，任意固定 0<κ≤1、κ<2δ。δ>1/2 已达线性。关键是圆分首项对短乘法关系的二范数下界，同时计入所有真极及无穷处。
+仍没有统一限制匹配长度，且 h(J)≤p^{2+o(1)} 时此幂次提升不适用。
+比较大匹配与纯虚端环判别式的容量，另找小高度情形的独立输入。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
