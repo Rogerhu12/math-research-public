@@ -382,6 +382,52 @@ def current_page(path, number, when, staged):
     return fresh
 
 
+
+# Apply reviewed literal corrections to paired source and result volumes.
+# These edits retain the proof and its scope; each group is a separate git commit.
+for repair in request.get("literal_repairs", []):
+    head, when = pull()
+    paths = []
+    planned = []
+    for relative in repair["paths"]:
+        if (not re.fullmatch(r"(?:notes/\d{4}-\d{2}-\d{2}-[a-z0-9-]+|results/R\d+-[a-z0-9-]+)\.md", relative)
+                or ".." in pathlib.PurePosixPath(relative).parts):
+            raise ValueError("invalid literal repair target")
+        path = TOPIC / relative
+        if path.is_symlink() or not path.is_file():
+            raise ValueError("missing regular proof target")
+        text = path.read_text()
+        original = text
+        for change in repair["changes"]:
+            before, after, count = change["before"], change["after"], int(change["count"])
+            if not before or not after or before == after or count < 1:
+                raise ValueError("invalid reviewed replacement")
+            found = text.count(before)
+            if found == 0 and text.count(after) >= count:
+                continue
+            if found != count:
+                raise ValueError("reviewed literal count changed in " + relative)
+            text = text.replace(before, after)
+        if text != original:
+            planned.append((path, text))
+    if not planned:
+        save_latest_revision("literal-repair", head, when)
+        continue
+    for path, content in planned:
+        write_checked(path, content)
+        paths.append(str(path.relative_to(ROOT)))
+    handoff = TOPIC / "HANDOFF.md"
+    log = TOPIC / "log.md"
+    write_checked(log, log.read_text() + "\n" + when + "｜" + session
+                  + "｜文献校正。" + repair["summary"] + "\n")
+    update_handoff(handoff, head)
+    if len(handoff.read_bytes()) >= 10000:
+        raise RuntimeError("HANDOFF exceeds 10 KB")
+    git("add", "--sparse", "--", *paths, str(log.relative_to(ROOT)),
+        str(handoff.relative_to(ROOT)))
+    git("commit", "-m", repair["message"])
+    publish_with_rebase("literal-repair", handoff)
+
 # Update the current research entry without accumulating superseded open items.
 frontier = request.get("frontier")
 if frontier:
