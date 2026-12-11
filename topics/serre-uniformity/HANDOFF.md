@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：07bd5f756989784950861b3e1d9b6cc97a0491c3。
+最近读过 README 的提交：51b39d6d2c4dfee0c4d9caae9c0ba516128ebf77。
 
 ## 近期已证明
+
+- [**R2119-an-error-of-order-one-over-the-exceptional-prime-for-a-single-receiving-factor**](results/R2119-an-error-of-order-one-over-the-exceptional-prime-for-a-single-receiving-factor.md) 已证明。单一接收素数的一致计数结论和任意预定子列的密度一上极限下界均加强到 k/|N|−866/(p+1)。证明将提升配对泛函限制到测试行，再在全部加权次数上计数，损失从 O(p^{−1/3}) 降到 O(1/p)。
 
 - [**R2119-an-odd-sign-coset-of-nonzero-dyadic-traces-and-a-solvable-class-field-base-of-degree-at-most-twenty-four**](results/R2119-an-odd-sign-coset-of-nonzero-dyadic-traces-and-a-solvable-class-field-base-of-degree-at-most-twenty-four.md) 已证明。在旋转符号与二进像的联合群中取一个负号陪集，使每个元素的迹有同一有限二进阶。原三纤维全分裂二次类域的基域次数降到 24，正规闭包可解且对数判别式 o(H)。二挠像有换位时小素数全分裂界提高至 p²，满 S₃ 且旋转域包含在二分点域时次数至多 12。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-all-three-rational-fibers-and-all-small-primes-split-in-a-nontrivial-class-field-of-bounded-base-degree**](results/R2119-all-three-rational-fibers-and-all-small-primes-split-in-a-nontrivial-class-field-of-bounded-base-degree.md) 已证明。全部充分大实际异常对均有次数至多 96、对数判别式 o(H) 的域，其与旋转域的合成是非平凡普通二次类域，所有 q<p²/4、全部真极点和两个椭圆纤维全部素位全分裂。还可处理任意指定有限素集，每个素数新增对数根判别式代价至多常数。
 
-- [**R2119-a-quadratic-class-extension-with-every-small-nonpole-split-for-arbitrary-rotation-field**](results/R2119-a-quadratic-class-extension-with-every-small-nonpole-split-for-arbitrary-rotation-field.md) 已证明。任意旋转域、整与非整原点均可用 19 或 23 挠直线域作有界次扩张，得到次数至多 96 的基域，其与实际旋转域的合成给出非平凡普通二次类域，全部 q<p²/4 的非极点上方素理想全分裂。
-
 ## 当前缺口和工作文件
 
-群环模二的三维理想以及三阶共轭分解无需有限层二进像分类。次数和分裂尚未排除相应类群。
+这里仍需区别先定子列的上极限和单个固定素数的下极限。
 
-继续检查能否在完全固定的低次模型中读出同一旋转字符。
+实际原点及少数指定接收素数的有理提升尚未排除。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
