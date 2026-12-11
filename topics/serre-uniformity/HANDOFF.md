@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：a7644b619509ffb7e61f883249c42967cb6fcec0。
+最近读过 README 的提交：c080e7fc4de806d14942d49a5e36b7cd60402fe8。
 
 ## 近期已证明
+
+- [**R2119-the-large-odd-pell-index-on-the-original-curve-at-every-prime-one-modulo-four**](results/R2119-the-large-odd-pell-index-on-the-original-curve-at-every-prime-one-modulo-four.md) 已证明。对所有 p≡1 mod 4，原曲线上有两个有理坐标 t,v，分别与 j 生成全函数域，满足 t²−pv²=4p。写 J=A/B^p，得到 pX²=Y²+4B^{(p²−1)/12} 和精确分母。整点强制 Q(√p) 的负范数基本单位的奇指数 n≫√p H/log p≫p^{3/2}/log p，给出其精确 p 部。无需指定 Cartan 域。
 
 - [**R2119-a-uniform-height-for-the-oriented-trace-and-the-actual-regulator-at-integral-points**](results/R2119-a-uniform-height-for-the-oriented-trace-and-the-actual-regulator-at-integral-points.md) 已证明。对 p≡3 mod 4，定向迹的高度统一为 (p²−1)H/(24p)+O(p log p)。整点在实际实二次域 T=Q(√(pd)) 中给出正整数 n，满足 nR_T=(p²−1)H/(12p)−log p+O(p exp(−H/p))，确定奇偶及 p 部，并给出 T 的类数下界。证明按直线合并 eta 乘积后同时约化全部参数。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-two-ordinary-disks-determine-the-real-type-for-every-prime-three-modulo-four**](results/R2119-the-two-ordinary-disks-determine-the-real-type-for-every-prime-three-modulo-four.md) 已证明。对所有 p≡3 mod 4、J 为二进单位且分母为平方的原点，J<1728 当且仅当 J≡1 mod 4。特别充分大 p 的奇整点满足 |J|≡3 mod 4。用随 p 选取的跳点计数证明符号自相关绝无周期 7，再用判别式 −28 的有理 CM 点处理另一圆盘。
 
-- [**R2119-an-archimedean-exclusion-from-the-ordinary-dyadic-disk-and-the-signs-of-the-original-half-products**](results/R2119-an-archimedean-exclusion-from-the-ordinary-dyadic-disk-and-the-signs-of-the-original-half-products.md) 已证明。对 p≡19,27,31,47 mod 56，原分母为平方且 J≡1 mod 4 时，无条件排除 J>1728。特别充分大 p 的此类整点必有 J<0。比较 −7 的 CM 点，证明正实尖点分支会强迫圆分单位符号的自相关以 7 为周期，与显式区间计数矛盾。另有乘法阶推广，s 为素数时确定负型的两种可能实标记。
-
 ## 当前缺口和工作文件
 
-类数和单位指数可以共同增长。尚需把实际迹的实处精度与有限处条件结合，并处理非整原点。
+单独的 Pell 方程有任意大指数。要利用同一个 n 在 CM 剩余圆盘中的受限位置和标记曲线上的提升。
 
-控制真实 Pell 指数的整除和原始标记在 p 及其他素数处的变化，检验与实处精度能否相容。
+用两个有理普通 CM 点的二同源关系计算基准指数，并由二进导数提取实际单位指数的限制。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
