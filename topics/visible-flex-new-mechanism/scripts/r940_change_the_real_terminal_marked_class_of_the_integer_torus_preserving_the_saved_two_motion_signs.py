@@ -8,7 +8,7 @@ from flint import arb,ctx
 import localized_confirmed_marked_class_on_original_integer_spline as local
 import endpoint_conformal_proof as ends
 from finite_conformal_gram_and_area_window import NormalizedPhysicalWindow
-from selected_parent_for_terminal_marked_world import ID,ZIP
+from selected_parent_for_terminal_marked_world import ID,ZIP,INDEPENDENT
 
 saved=local.saved
 fit=local.fit
@@ -21,14 +21,16 @@ def restore():
     p=Path('previous')
     incoming=json.loads((p/'bound_complete_physical_parent.json').read_text())
     if incoming['run']!=ID or incoming['sha256']!=ZIP:raise ArithmeticError('different local search return')
-    aft=json.loads((p/local.OUT).read_text())
-    if not aft['finished'] or aft['source']!=saved.WORLD:raise ArithmeticError('unfinished original interior search')
     old=saved.ID,saved.ZIP
     try:
         saved.ID,saved.ZIP=ID,ZIP
         base=saved.restore()
     finally:saved.ID,saved.ZIP=old
     K=base[0]
+    if INDEPENDENT:
+        return base,dict(selected=None,source=saved.WORLD)
+    aft=json.loads((p/local.OUT).read_text())
+    if not aft['finished'] or aft['source']!=saved.WORLD:raise ArithmeticError('unfinished original interior search')
     if aft['selected']>=0:
         first,last=aft['affected_raw_slabs']
         with np.load(p/local.PAR) as a:
@@ -116,6 +118,7 @@ def main():
     matrices={int(i):list(map(arb,H)) for i,H in zip(original['knots'],original['matrices'])}
     old_bounds=local.directed.distance(matrices[0],matrices[332])
     S=dict(parent_world=parent_world,interior_selected=interior['selected'],original=saved.WORLD,
+        initial_net_sha=fit.digest(K[0:1]),unchanged_terminal_input_sha=fit.digest(K[327:]),
         directed_terminal_before=list(map(str,old_bounds)),unchanged_initial=ep['initial_physical_diameter'],
         unchanged_through_knot=int(ids[0]),selected=-1,working=[],finished=False)
     extra={};raw_fields={}
