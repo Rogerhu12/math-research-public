@@ -1,4 +1,4 @@
-name: Check relative links, source hashes and current subject size
+name: Integrate exact-nearby mathematical manuscripts on separate current-main commits
 on:
   workflow_dispatch:
   push:
@@ -7,13 +7,15 @@ on:
       - '.github/workflows/exact-nearby-e68-process-history.yml'
 permissions:
   actions: read
-  contents: read
+  contents: write
 jobs:
   measure:
     runs-on: ubuntu-latest
     timeout-minutes: 50
     steps:
       - name: Sparse pull and both rule comparisons
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           git clone --depth 24 --no-checkout --filter=blob:none --single-branch --branch main "https://github.com/$GITHUB_REPOSITORY.git" work
@@ -32,37 +34,94 @@ jobs:
           check README.md 6ca87415936647a893e6ea85735f96498077e27f
           check topics/visible-flex-exact-nearby/README.md 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
           echo "checked $(git rev-parse origin/main)"
-          git sparse-checkout set --cone --sparse-index topics/visible-flex-exact-nearby .github/workflows
-          git checkout --detach origin/main
-          python3 - <<'PY'
-          import pathlib as p, subprocess as sp, hashlib, json, re, collections
-          root=p.Path('topics/visible-flex-exact-nearby')
-          rows=sp.check_output(['git','ls-tree','-r','-l','HEAD','--',str(root)]).decode().splitlines()
-          a={}
-          for v in rows:
-              x,s=v.split('\t',1)
-              mode,typ,sha,n=x.split()
-              if typ=='blob':a[p.Path(s)]=(mode,sha,int(n))
-          print(sum(v[2] for v in a.values()),'total')
-          links={f for f,v in a.items() if v[0]=='120000'}
-          for f in links:
-              assert f.is_file() and f.resolve().is_relative_to(root.resolve()),f
-          proven=set()
-          for file in (root/'notes').glob('2026-12-10-e68bc6c3-*json'):
-              if file.stat().st_size>30000:continue
-              def visit(d):
-                  if isinstance(d,dict):
-                      if 'path' in d and 'sha256' in d and isinstance(d['path'],str) and root/d['path'] in links:
-                          f=root/d['path']
-                          assert hashlib.sha256(f.read_bytes()).hexdigest()==d['sha256'],f
-                          proven.add(f)
-                      for item in d.values():visit(item)
-                  elif isinstance(d,list):
-                      for item in d:visit(item)
-              visit(json.loads(file.read_bytes()))
-          print('inside topic',len(links),'digest checks',len(proven),'remainder',len(links-proven))
-          for f in sorted(links-proven):print('additional',f,hashlib.sha256(f.read_bytes()).hexdigest())
-          assert len(proven)>=39
-          folder=root/'notes/2026-12-06-e68bc6c3-matching-full-sides'
-          print('vertical runs retained',sum(1 for line in (folder/'vertical-runs.md').read_text().splitlines() if line.startswith('- ')))
+          git sparse-checkout set --cone --sparse-index topics/visible-flex-exact-nearby
+          git config user.name "Astra-exact-e68bc6c3-20261206"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 -u - <<'PY'
+          import pathlib as pl, json, os, re, subprocess as sp, datetime, time, base64
+          items=[["891b6e0941fbd6a19969375e1a19f91b684ff631","results/R634-a-whole-closed-normal-tube-from-the-two-physical-rims.md","","从两端实缘控制整张闭面的正常管","支撑与曲率过门时，径向投影同时排除两帽内部、帽间和帽环间的法管相交。","需在接合的同一闭面上验证支撑和全局曲率。"],["74bee283a46de8e565c479b4045aaddbf523a317","results/R634-a-finite-whole-image-test-on-the-directly-mounted-hu-disk.md","","Hu 真圆盘直接安装的有限振幅充分判据","给出同一参数的五个充分数值条件，若成立则整像位移>.1127、D<2.225、法管半径≥.067，握径≥2。","还未给出同一许可参数满足五项。"],["147f4dbe1ae0303d6889b9aaace73ecdebf88111","results/R634-common-curvature-and-the-whole-circle-rulings-at-the-two-material-ends.md","","两实平肩的整圈直母线及共同曲率作用","三重旋转下母线可全圈横截变化，单成员两个真线矩可由共同平锥内的紧支度量变化有界反演。","须把共同线矩、固定开握和两端实际接合联立。"],["db50ec7aeef146fb8206cb620d1f1c773ae80e69","results/R634-a-radial-moment-test-for-one-common-source-on-the-real-rulings.md","","一份共同静态源的三线矩全频率判据","从实际直母线和斜率写出三组实核，全部角模与解析参数矩共享同一组半径矩。","真余量尚需满足全矩和两端的非线性限制。"],["0f36fa7c8043c4f39242916aaf4575ebf9ef37a7","results/R634-the-southern-round-cut-and-the-spatial-height-of-both-circular-receivers.md","","真南外延圆法向截口及两端整高度判据","南法向高度 .30 的非平行物质截线严格凸。两圆域接收盘各仅需同标记的边缘高度相合。","整圈高度相等和有限肩法管待证。"],["ecf6c91fca58454391cde4486711706815ecd2d5","results/R634-fixed-metric-spatial-trace-variations-before-the-two-spherical-mouths.md","notes/r508_physical_material_integral/r634_fixed_mouth_mirror_controls.mjs","固定整盘度量的两镜轴高度调节","南北两实际纬口各有两个保长度、半径和终端度量的径向控制，给出严格的标记高度行列式下界。","需控制全函数的有限修正和曲率。"],["ecf6c91fca58454391cde4486711706815ecd2d5","results/R634-marked-heights-at-two-actual-nearly-flat-receivers.md","notes/r508_physical_material_integral/r634_nearly_flat_receiver_heights.mjs","两实际近乎平芯接收盘的全圈高度与方向误差","以真根半径为单位，平移后两端高度差南<.0304、北<.0349，这组延拓仍有有号不匹配。","要更换轮廓消去非零失配。"],["2e9c94cf1df046c7505dcffc6836f154f9d726bd","results/R634-strict-positive-spatial-disks-at-both-original-turns-with-small-metric-error.md","notes/2026-12-10-e68bc6c3-R634-convex-spatial-polar-metric-clock.mjs","两原极盘出发的严格正曲率空间发展","保留原真极盘直到真实转折纬，整个物质长度误差<.000024。","空间发展边缘尚未与负带全迹相接。"],["710dbc505e59c943fd3534618f665f39365dce7a","results/R634-exact-marked-curvature-area-and-simple-terminal-degeneracy-on-both-pole-developments.md","","两极到转折圈的精确标记曲率面积与简单退化","保原极片和调整后实边第一迹，抛物边简单，重标记后逐点保持原曲率面积。","全第一形式及负带的同标记接合仍缺。"],["e89e095241572169648dc6d31e070de797f07497","results/R634-two-macroscopic-registered-polar-normal-domains-on-the-same-exact-curvature-sphere.md","","真闭体与两个定量极法向域共存","整张曲率面积精确的球面保留已配准的南北弦半径 .45、.64 法向域及原极点位置。","须补两个极区同真领间的度量。"],["e89e095241572169648dc6d31e070de797f07497","results/R634-one-exact-curvature-sphere-with-two-entire-quantitative-radial-shells.md","","同一曲率面积闭球两翼的全域径向界","保持负带、两真领和两极域不动，在共同方向比较整翼的径向距离。","径向接近不控制完整材料剪切。"],["e89e095241572169648dc6d31e070de797f07497","results/R634-quantitative-angular-and-transverse-metrics-in-the-exact-curvature-area-marking.md","","原曲率面积标记中的角列与横列实价","两端 r≤.10 的所有材料纬圈均有实际的角长及正交横向长度界。","剪切和外肩仍须逐点匹配。"],["e89e095241572169648dc6d31e070de797f07497","results/R634-exactly-orthogonal-curvature-area-coordinates-on-complete-polar-latitude-bands.md","","完整极纬带上的精确正交标记","可在任意有限组指定内部半径周围的整纬带做到两物质列严格正交且保持曲率面积。","仍需合同两列长度及带间度量。"],["0d49b2bbb8fa11add3d8e36d197a3b7b8048cfdf","results/R634-exact-circumference-at-every-polar-latitude-and-complete-metric-interpolation.md","","全部极圈周长及任意有限组整圈第一形式精确","两端 r≤.10 所有纬圈周长等于目标，任意指定有限圈可逐点保持全部第一形式。","选取的圈间及其余整肩未闭。"],["e89e095241572169648dc6d31e070de797f07497","results/R634-actual-nonrotational-isometric-polar-cores-of-prescribed-meridional-radii.md","","同一真实闭球上的非旋转等距极盘","原双根体与两正领不动，南 .20、北 .09 的完整极盘全角等距，曲率面积在整球精确。","独立极盘与外领间仍有自由肩。"],["e5ae1f8331caed8b4387cf53357af232d8b38495","results/R634-two-original-isometric-pole-disks-and-larger-independent-isometric-annuli.md","","原非线性极盘与独立宏观等距环并存","同一闭球保留原两极及南 [.0203,.20]、北 [.0108,.09] 的非旋转整角等距环。","两个短间隙与两外肩还需等距。"],["e5ae1f8331caed8b4387cf53357af232d8b38495","results/R634-quantitative-outward-isometric-continuation-of-the-original-two-pole-disks.md","","两个原极盘的真实定量外延","原 R607 非线性盘各向外精确延拓 .00325 共形时间，南北增加经长分别>.0000594、.0000315。","外延未达独立宏观环。"],["e5ae1f8331caed8b4387cf53357af232d8b38495","results/R634-a-southern-isometric-disk-of-radius-435-and-northern-disks-before-maximum-circumference.md","","南 .435 整盘与北最大周长圈之前的非旋整盘","同一曲率面积闭球保原实身，南可取 .435 整角等距盘，北可达最大圈之前任意固定纬圈。","高抬支撑没有支付经长和实接。"],["e5ae1f8331caed8b4387cf53357af232d8b38495","results/R634-a-noncircular-exact-equatorial-annulus-across-the-northern-maximum-circumference.md","","跨越北最大周长圈的非圆平面赤道真环","真实原度量可在非圆平面截线两侧得到整角等距环并与原真根体共存。","非圆平面赤道与原极点之间尚有间隙。"],["e5ae1f8331caed8b4387cf53357af232d8b38495","results/R634-one-complete-nonrotational-isometric-northern-disk-through-maximum-circumference.md","","单一正规非旋北盘跨过实际最大纬圈","从正规极点出发的完整真实等距盘可跨过最大纬圈一段正宽，保原负带与实领。","支撑所用抬高还须满足原经长窗。"],["e5ae1f8331caed8b4387cf53357af232d8b38495","results/R634-an-exact-complete-equatorial-support-trace-from-a-regular-northern-isometric-disk.md","","正规北盘的全赤道支撑精确调平","对充分大的空间抬高，全赤道切平面对真根的最坏归一支撑间距可逐角严格等值。","须在原经长允许的有限高度达到全空间实接。"],["446ab04ee1ec7ba51a74efaeb5ac8d38d3aafdd1","results/R634-one-prescribed-normal-distance-on-the-compact-thick-r940-bending.md","","紧厚双频闭球的真实法向距离参数","R940 紧参考的经长超额<.023R、曲率乘半径<4，整像法向距离在零点可作正则参数。","需在同一许可分支保持经长和曲率预算并达到法向距离 .122R。"]]
+          root=pl.Path('topics/visible-flex-exact-nearby')
+          assert os.environ['GITHUB_REPOSITORY']=='Rogerhu12/math-research-public' and os.environ['GITHUB_REF']=='refs/heads/main'
+          def git(*args):
+              return sp.check_output(['git',*args],text=True).strip()
+          def pull():
+              sp.run(['git','pull','--quiet','--rebase','origin','main'],check=True)
+              for path,oid in [('README.md','6ca87415936647a893e6ea85735f96498077e27f'),(str(root/'README.md'),'7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+                  if git('rev-parse','origin/main:'+path)!=oid:
+                      print(git('diff',oid,'origin/main:'+path))
+                      raise RuntimeError('new rules')
+              return git('rev-parse','origin/main')
+          def get(path):
+              return json.loads(sp.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/'+path]))
+          trees={}
+          def source(tree,p):
+              if tree not in trees:
+                  trees[tree]={x['path']:x for x in get('trees/'+tree+'?recursive=1')['tree'] if x['type']=='blob'}
+              v=trees[tree].get(str(root/p)) or trees[tree][p]
+              assert v['mode']=='100644' and 0<v['size']<100000
+              data=get('blobs/'+v['sha'])
+              out=base64.b64decode(data['content']).decode('utf-8')
+              if p.endswith('.md'):
+                  out=out.replace(r'\(','$').replace(r'\)','$').replace(r'\[','$$').replace(r'\]','$$')
+              return out.rstrip()+'\n'
+          def read(p):
+              return (root/p).read_text()
+          def write(p,s):
+              assert len(s.encode())<100000 and (p!='HANDOFF.md' or len(s.encode())<10000)
+              assert (root/p).resolve().is_relative_to(root.resolve())
+              (root/p).write_text(s)
+          def latest(h,head):
+              return re.sub('^最近读规：.*$','最近读规：'+head+'。',h,flags=re.M)
+          def measure():
+              return sum(int(row.split('\t')[0].split()[-1]) for row in git('ls-tree','-r','-l','HEAD','--',str(root)).splitlines())
+          def push():
+              val=base64.b64encode(('x-access-token:'+os.environ['GH_TOKEN']).encode()).decode()
+              return sp.run(['git','-c','http.https://github.com/.extraheader=AUTHORIZATION: basic '+val,'push','origin','HEAD:refs/heads/main']).returncode==0
+          for tree,article,program,title,line,gap in items:
+              assert re.fullmatch(r'results/R634-[a-z0-9.-]+\.md',article)
+              assert not program or re.fullmatch(r'notes/[A-Za-z0-9_./-]+\.mjs',program)
+              if (root/article).is_file() and article in read('results.md'):continue
+              sources={p:source(tree,p) for p in [article,program] if p}
+              head=pull()
+              if (root/article).is_file() and article in read('results.md'):continue
+              for p,v in sources.items():
+                  assert not (root/p).exists() or read(p)==v
+                  write(p,v)
+              url='https://github.com/Rogerhu12/math-research-public/blob/'+head+'/'+str(root)+'/'
+              label='- **已证明** [R634 '+title+']('+article+')，'+line+'\n'
+              h=read('HANDOFF.md')
+              if len(h.encode())>8320:
+                  j=h.index('## 原场与闭角体')
+                  i=h.rindex('- **已证明**',j,len(h)-1400)
+                  h=h[:j]+'## 原场与闭角体\n\n[此前完整结论及缺口]('+url+'HANDOFF.md)。已证真负带过双根，两末口整圈自由逆及同一径向控制的光滑微分稠密性。尚须指定余量的非线性实接、同一开握族、位移和全时正常管。另线 Hu 闭球已知正振幅，缺许可参数上整像的 .05D 有限下界。见 GAPS.md。\n\n'+h[i:]
+              write('HANDOFF.md',latest(h+'\n'+label,head))
+              write('results.md',read('results.md')+'\n'+label)
+              g='['+title+']('+article+')'+gap
+              write('GAPS.md',read('GAPS.md')+'\n'+g+'\n')
+              mark='## 当前必须闭合的完整原方程'
+              o=read('open.md')
+              if len(o.encode())>12000:
+                  j=o.index(mark)
+                  i=o.index('\n1. **当前',j)
+                  o=o[:j]+mark+'\n\n[此前逐条缺口和各替代构造]('+url+'open.md)。\n'+o[i:]
+              write('open.md',o.replace(mark,mark+'\n\n'+g))
+              date=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M')
+              write('log.md',read('log.md').rstrip()+'\n\n'+date+' UTC Astra-exact-e68bc6c3-20261206，R634 '+title+'，'+line+'\n'+gap+'\n')
+              git('add','--',str(root))
+              git('commit','-m','R634 '+title)
+              while True:
+                  size=measure()
+                  assert size<200000000
+                  if push():break
+                  prior=head
+                  head=pull()
+                  if git('rev-parse','HEAD')==head:
+                      assert article in read('results.md')
+                      break
+                  if head==prior:time.sleep(18)
+                  write('HANDOFF.md',latest(read('HANDOFF.md'),head))
+                  git('add','--',str(root/'HANDOFF.md'))
+                  git('commit','--amend','--no-edit')
+              print('integrated',article,size)
+          print('topic total',measure())
           PY
