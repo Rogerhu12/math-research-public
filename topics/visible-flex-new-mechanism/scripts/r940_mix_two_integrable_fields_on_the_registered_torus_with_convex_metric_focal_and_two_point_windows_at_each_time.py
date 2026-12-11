@@ -182,7 +182,7 @@ def area_spectrum_cuts(T,E,c,area,eps):
     return rows
 
 
-def register_at_time(T,E,F,W,Th,dTh,grid,H0,r,fun,max_changes,endpoint=None,finite_epsilon=None,polar=False):
+def register_at_time(T,E,F,W,Th,dTh,grid,H0,r,fun,max_changes,endpoint=None,finite_epsilon=None,polar=False,harmonic_weight=.08):
     # All coefficients act on the whole surface. The optional terminal limit
     # bounds the sum of per-field displacement weights times |coefficient|.
     m=len(max_changes);center=np.zeros(m);tested=[]
@@ -198,7 +198,7 @@ def register_at_time(T,E,F,W,Th,dTh,grid,H0,r,fun,max_changes,endpoint=None,fini
         row=np.zeros(2*m+2);row[m:2*m]=norms
         rows.append(row);rhs.append(limit)
     bounds=[(-x,x) for x in max_changes]+[(0.,x) for x in max_changes]+[(0.,2.),(0.,2.)]
-    cost=np.r_[np.zeros(m),np.full(m,1e-5),1.,.08]
+    cost=np.r_[np.zeros(m),np.full(m,1e-5),1.,harmonic_weight]
     if area is not None:
         # The fixed spectral window already specifies both sides, leaving the
         # marked harmonic bounds and the small size tie-breaker as the objective.

@@ -137,3 +137,11 @@ $$
 $$
 Thus physical changes with at most $12\%$ relative length anisotropy must point along this old harmonic flux within $45^\circ$ on more than $89.0255\%$ of its energy mass. The numerical comparison measures the directional mass and the actual complementary energy independently of the largest local dilation.
 
+
+
+### Integer world controls near the separated phase
+
+A second physical family uses the same 180 independent three-dimensional spatial loads directly on the original integer spline control net. Only the knots strictly between $302$ and $327$ move, with the old meshes at both boundary knots. The clock blends adjacent physical meshes. Thus the two endpoint shapes, their material charts, the initial diameter, both signed terminal witnesses and the unmarked image witness are exactly preserved. Every original slab outside $302,\ldots,326$ has the same complete geometry. Inside these 25 slabs the proposed change requires a new tube proof.
+
+The marked energy of each raw spline net equals that of its registered physical image because the subsequent ambient map on each image is conformal, the area normalization is a uniform similarity, and the material chart preserves the marking. The two convex marked-energy bounds therefore apply directly to these affine raw-control variations. For the registered three-Gram and geometric proposals the code differentiates the actual rational ambient transformation, real area scale and complete material two-jet before solving; the rounded nonzero integer candidates are then evaluated through the original nonlinear physical construction. If a candidate is selected, its knot $315$ needs only one new directed period integral. The stored original knot $0$ matrix gives its rigorous comparison with the same unchanged initial metric.
+
