@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2063（The fixed linear symbol at eighty-nine and its full distribution on the central Galois group）**。用 $s=19$ 的三元分裂壳证明 $\kappa$ 是 89 单位，以两导子全混合矩阵固定跨导子符号，得 $J_s=\lambda c_{89}(\alpha_s-1)H_s$ 全深等式。给定任意固定扩张，若其与扭点域的复合不包含完整五维 Heisenberg 除法塔（特别是相对 Lie 维数小于五），条件于任意有限层及两椭圆坐标后，原 $Z_s$ 仍在含固定开中心的陪集上均匀。[完整证明](results/R2063-the-fixed-linear-symbol-at-eighty-nine-and-its-full-distribution-on-the-central-galois-group.md)。
+
 - **R2062（Positive rational traces for every digit of the original wild derivative norm）**。任取 m 个不同奇层，原伴点商以正权有理迹恢复导数范数模 p^m。原 E225 互反定号行清一次固定分母后，每个本原值除 2−ζ−ζ⁻¹ 是实全局代数整数；整 Fejér 权给正普通整数，模 p^m 精确读取判别通常主部的原二次系数平方。[完整证明](results/R2062-positive-rational-traces-for-every-digit-of-the-original-wild-derivative-norm.md)。
 
 - **R2061（Oriented products and primitive CM values below logarithmic depth）**。真三曲线的全部奇层本原中心值非零窗口降为 $n\ge 40\sqrt{\log p}\log\log p/\log\log\log p$。分向取乘积保留完整高度，用随 $p$ 增长的除数函数与短核的独立坐标同时控制均值上下界，得到全窗口两两 Hellinger 重叠 $O((\log\log p)^{-1/2})$。[完整证明](results/R2061-oriented-products-and-primitive-cm-values-below-logarithmic-depth.md)。

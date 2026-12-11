@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：9e80b183b560ed1874f2820a6f629884a1449dd9
+最近读过的提交：0bea293beb15ebaf7cd930ff9a5ec436ef66aa9e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -18,10 +18,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2054：A weight-two theta series and the original tangent on its fixed zero divisor
-
-用显式奇截面及共轭晶格变换，将原惯素数除 p 首位精确化为权 p+1 伴随模形式在固定权二尖点形式零除子上的一阶微分。完整 Fourier 公式含原双数 Hecke 角色、非单位 V_(p²) 项与 Hasse 修正，U_p 的一次、二次返回均为精确等式。[完整证明](results/R2054-a-weight-two-theta-series-and-the-original-tangent-on-its-fixed-zero-divisor.md)。
 
 ### R2055：The rational square at all split auxiliaries and unbounded residue orders at eighty-nine
 
@@ -54,3 +50,7 @@
 ### R2062：Positive rational traces for every digit of the original wild derivative norm
 
 任取 m 个不同奇层，原伴点商以正权有理迹恢复导数范数模 p^m。原 E225 互反定号行清一次固定分母后，每个本原值除 2−ζ−ζ⁻¹ 是实全局代数整数；整 Fejér 权给正普通整数，模 p^m 精确读取判别通常主部的原二次系数平方。[完整证明](results/R2062-positive-rational-traces-for-every-digit-of-the-original-wild-derivative-norm.md)。
+
+### R2063：The fixed linear symbol at eighty-nine and its full distribution on the central Galois group
+
+用 $s=19$ 的三元分裂壳证明 $\kappa$ 是 89 单位，以两导子全混合矩阵固定跨导子符号，得 $J_s=\lambda c_{89}(\alpha_s-1)H_s$ 全深等式。给定任意固定扩张，若其与扭点域的复合不包含完整五维 Heisenberg 除法塔（特别是相对 Lie 维数小于五），条件于任意有限层及两椭圆坐标后，原 $Z_s$ 仍在含固定开中心的陪集上均匀。[完整证明](results/R2063-the-fixed-linear-symbol-at-eighty-nine-and-its-full-distribution-on-the-central-galois-group.md)。
