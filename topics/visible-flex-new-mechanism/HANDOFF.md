@@ -32,9 +32,9 @@
 
 ## C exact jet extension
 
-[第五球](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md)：初径 $D_0<2.065$，腰曲率半径 $>.206423$，末材宏超 $.3D_0$ 至少 $.00252292$，去标见证 $>.30944491$。第22层独立时材网上整谱差 .620464、焦比 1.098929、普通足比 1.047820、柱足超额 .005450。完整系数可由正文恢复，正盘材料图与物理两足分别计价。共同度量与整帽管仍缺。
+[第五球](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md)：初径 $D_0<2.065$，腰曲率半径 $>.206423$，末材宏超 $.3D_0$ 至少 $.00252292$，去标见证 $>.30944491$。第22层独立时材网上整谱差 .620464、焦比 1.098929、普通足比 1.047820、柱足超额 .005450。正盘联合试步零受理；紧支初姿在保护小球与旧初像的凸包内，同时改变全时间共用的真实初度量。完整管和同g仍缺。
 
-[双坡Hu闭球](results/R940-two-strong-excursions-of-the-full-hu-meridian-change-the-fixed-exterior-material-obstruction.md)：小幅物整管≥.29、谱误≤.592ppm、去标距正、材幅不足。宽口整圆纬在匀弧补相位条件下对任共同度量的1ppm窗均有材幅 $<.194D_0$。已改非圆实纬；独立开两帽径向材料相位后的40步，独立时网谱差 .139278、焦比 1.001509；末双签较小者 .111898，要求≥.81。新内平盘姿态条件用同一真实圈的七列剪切和六列径向投影消去全部刚体速度。
+[双坡Hu球](results/R940-two-strong-excursions-of-the-full-hu-meridian-change-the-fixed-exterior-material-obstruction.md)：小幅物整管≥.29、谱误≤.592ppm，材幅不足。匀弧补相位的中心对称整圆纬在本宽口与管条件下材幅 $<.194D_0$。非圆纬形上的54个真实姿态步，独时网谱差 .125923、焦比 .999276、末双签较小者 .115353（要求≥.81）；端南帽 $r=.442$ 插值混剪余≥.01174585，须改变环上径向速度。实际系数与非刚体速度安装式见正文。
 
 ## D cap　Bour 环面的共同度量
 
