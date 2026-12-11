@@ -355,3 +355,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 真南外延圆法向截口及两端整高度判据](results/R634-the-southern-round-cut-and-the-spatial-height-of-both-circular-receivers.md)，南法向高度 .30 的非平行物质截线严格凸。两圆域接收盘各仅需同标记的边缘高度相合。
 
 - **已证明** [R634 固定整盘度量的两镜轴高度调节](results/R634-fixed-metric-spatial-trace-variations-before-the-two-spherical-mouths.md)，南北两实际纬口各有两个保长度、半径和终端度量的径向控制，给出严格的标记高度行列式下界。
+
+- **已证明** [R634 两实际近乎平芯接收盘的全圈高度与方向误差](results/R634-marked-heights-at-two-actual-nearly-flat-receivers.md)，以真根半径为单位，平移后两端高度差南<.0304、北<.0349，这组延拓仍有有号不匹配。

@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[两实际近乎平芯接收盘的全圈高度与方向误差](results/R634-marked-heights-at-two-actual-nearly-flat-receivers.md)要更换轮廓消去非零失配。
+
 [固定整盘度量的两镜轴高度调节](results/R634-fixed-metric-spatial-trace-variations-before-the-two-spherical-mouths.md)需控制全函数的有限修正和曲率。
 
 [真南外延圆法向截口及两端整高度判据](results/R634-the-southern-round-cut-and-the-spatial-height-of-both-circular-receivers.md)整圈高度相等和有限肩法管待证。
