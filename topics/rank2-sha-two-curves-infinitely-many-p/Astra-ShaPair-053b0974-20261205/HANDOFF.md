@@ -66,6 +66,10 @@ R558–559 分裂的单素数二次反圆分矩足以逐个 q 检出原主部为
 
 [全证](results/R57-565.md)。给任意 b，能以正密度选 r≡1 mod 4qᵇ，使原 q 分点上 Frobenius 为负一，且整个剩余 Selmer 群的一阶变形配对可逆。对称的 CM 局部配对经交换子给任意交替矩阵，不需提升剩余类。
 
+## R566 — 有理 theta 一次矩的全部精度与原通常主部半长
+
+[全证](results/R57-566.md)。在 E(F_l)[q]=0 的分裂辅助素数上，一次矩模 qᵃ 的赋值至少为 a 与原主部半长之小者。每个深度都能以正密度取等。其加法阶中只要含有 q 就证原主部有限，不必含满幂。证明以第二个任意深的方向在截断环内消去 Pfaffian。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -74,6 +78,6 @@ R558–559 分裂的单素数二次反圆分矩足以逐个 q 检出原主部为
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：在截断整环中消去这个一阶方向的 Pfaffian，取回原一次矩在全部精度下的整除界。
+下一步：比较同一素数各深度取等的频率，检验若原目标失败则这个固定截面会在多大的一族上满足整除全部模数。
 
-最近读点：e68b68c2287d207d62ccc6dc93c1a0305ec2ae0d
+最近读点：4244bea3b9c0da556bf8d5113f238dd006fe2be8

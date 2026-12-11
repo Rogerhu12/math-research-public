@@ -391,3 +391,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.564.** [The anticyclotomic determinant on split conductors without local invariants is a Pfaffian square](results/R57-564.md). 当新增分裂素数没有 q 局部不变量时，反圆分比值方向的中心值群环元在完整整群环上等于一个单位乘交替矩阵 Pfaffian 的平方。增广余核就是原通常 Selmer 对偶，令一变量为一与删去该素数相容。
 
 - **R57.565.** [A split direction of arbitrarily large depth with an invertible linear term](results/R57-565.md). 给任意 b，能以正密度选 r≡1 mod 4qᵇ，使原 q 分点上 Frobenius 为负一，且整个剩余 Selmer 群的一阶变形配对可逆。对称的 CM 局部配对经交换子给任意交替矩阵，不需提升剩余类。
+
+- **R57.566.** [Full precision of the linear theta moment and recovery of half the usual primary length](results/R57-566.md). 在 E(F_l)[q]=0 的分裂辅助素数上，一次矩模 qᵃ 的赋值至少为 a 与原主部半长之小者。每个深度都能以正密度取等。其加法阶中只要含有 q 就证原主部有限，不必含满幂。证明以第二个任意深的方向在截断环内消去 Pfaffian。
