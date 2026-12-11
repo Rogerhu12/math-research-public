@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1887（A signed rational determinant on each tame order and the exact transfer on the original trivial order）**。保留原90标记和中心功能方程的全部相位，逐个驯角色阶将最高层特征行列式校准为有号有理整数。三阶逆的三个 q 因子完整落在指定平凡驯角，且两研究素位在该角的 Mellin 首次数相等。[完整证明](results/R1887-a-signed-rational-determinant-on-each-tame-order-and-the-exact-transfer-on-the-original-trivial-order.md)。
+
 - **R1886（One actual residual direction after the complete sum over lattice classes）**。取 a=28N·s²，先依 p 固定 s 再取 r。子格带标记的同构和质量逐项核对后每格只剩一个圆。所有格合并仅记录原向量的一条模 r 方向，在 u≪√r 内有 ≫r² 列各含仅一对符号的非零项，秩 ≫r^(1/2−ε)。[完整证明](results/R1886-one-actual-residual-direction-after-the-complete-sum-over-lattice-classes.md)。
 
 - **R1885（Bounded orders on simultaneous prime tuples and exact differences in ring class fields）**。以 Maynard 正权同时取固定斜率的素数 qᵢ=dᵢn−1，n 平方自由且最小素因子趋于无穷。所有分裂型下，整条一重或二重环类导数在另一 w 处乘 d_w 后的阶只含 usual 主部为零的因子。原目标若失败则全局差分有固定乘数，约化点阶一致有界。[完整证明](results/R1885-bounded-orders-on-simultaneous-prime-tuples-and-exact-differences-in-ring-class-fields.md)。

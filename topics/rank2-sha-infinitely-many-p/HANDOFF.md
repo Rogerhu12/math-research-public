@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：998dea4543506d18e63c2938f71a64eb8ed56d52
+最近读过的提交：491ba1d9bf3489af6f5b1ea3e5be5fdb89b87a8c
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1881：All starting classes and all ideal summands with two observed residual directions
-
-各起点格及全部右理想（含非主和一切终点类）都按真实质量合并，只记录固定两条模 r 方向的像。借 Spin 双陪集统一终点和短射影提升，Norm 𝔡≤r^(31/8) 内的列在最终格向量求和后仍有 ≫r^(1/2−ε) 秩。[完整证明](results/R1881-all-starting-classes-and-all-ideal-summands-with-two-observed-residual-directions.md)。
 
 ### R1882：Independent pullbacks of every contraction and two lower bounds for its denominator
 
@@ -43,3 +39,7 @@
 ### R1886：One actual residual direction after the complete sum over lattice classes
 
 取 a=28N·s²，先依 p 固定 s 再取 r。子格带标记的同构和质量逐项核对后每格只剩一个圆。所有格合并仅记录原向量的一条模 r 方向，在 u≪√r 内有 ≫r² 列各含仅一对符号的非零项，秩 ≫r^(1/2−ε)。[完整证明](results/R1886-one-actual-residual-direction-after-the-complete-sum-over-lattice-classes.md)。
+
+### R1887：A signed rational determinant on each tame order and the exact transfer on the original trivial order
+
+保留原90标记和中心功能方程的全部相位，逐个驯角色阶将最高层特征行列式校准为有号有理整数。三阶逆的三个 q 因子完整落在指定平凡驯角，且两研究素位在该角的 Mellin 首次数相等。[完整证明](results/R1887-a-signed-rational-determinant-on-each-tame-order-and-the-exact-transfer-on-the-original-trivial-order.md)。
