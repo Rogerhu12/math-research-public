@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2031（The exact wild linear term of the companion quotient from the original inert rows）**。同一野层伴点商满足有向等式 $\Theta'_Z(0)=2\lambda\bar\xi\,c(p)h_Z(P_1,P_2)$。取真实惰辅助一导兼野塔整类，惯性一阶乘反 CM 的负号，以严格第二槽消去研究处边界。得到 $c(p)/s_{\rm nat}(p)$ 与两条固定角系数的一阶有向比较，未取范数平方根。[完整证明](results/R2031-the-exact-wild-linear-term-of-the-companion-quotient-from-the-original-inert-rows.md)。
+
 - **R2030（The integral wild companion quotient and its exact norm at every odd layer）**。惰性研究素数处把两套真实伴点在奇层逐级整除偶次分圆因子，原点与交换点得唯一整商 $\Theta$。底层 $Q$ 以互反直接生成放宽的整体模，在同一局部 Kummer 线上证交换源的另一投影全零。每个奇层本原角色都有 $|\Theta(\chi)|^2=D_0 L(\psi_{225}\chi,1)/L(\psi_{25}\chi,1)$，常数与裂辅助完全相同。[完整证明](results/R2030-the-integral-wild-companion-quotient-and-its-exact-norm-at-every-odd-layer.md)。
 
 - **R2029（An integral single-theta annihilator and the two rational Mordell–Weil directions in the complementary signed lattice）**。真秩零反射域合包上的 p 单位极化和 Cassels–Tate 配对推出单 theta 原因子 F 杀实际整余挠格 Y。余因子 Δ=F/Z 在整个 Y 上等于由两枚原有理点与有符号高度组成的有向秩二算子；原全局 theta 类的初值就是 Δ 作用于一枚指定本地行。有限情形给真实 usual 主部及 regulator 的整估值恒等式。[完整证明](results/R2029-an-integral-single-theta-annihilator-and-the-two-rational-mordell-weil-directions-in-the-complementary-signed-lattice.md)。
