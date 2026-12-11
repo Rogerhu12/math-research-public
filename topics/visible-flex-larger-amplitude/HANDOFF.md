@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: d96f611b3359a9e47a5a97f225afd89f87bba187
+Latest README comparison: d626a31691db5902feeeb0b4ecc1da41aef87c72
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/e7d9f45901f57c890605cf007ad51404a3d5aef7/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -61,3 +61,5 @@ Latest README comparison: d96f611b3359a9e47a5a97f225afd89f87bba187
 [R2043](results/R2043-a-simultaneous-position-projection-on-the-whole-resonant-sphere-and-a-uniform-curl-estimate.md) recovers a global sphere position from a uniform curl bound and measures two complete joint space-time projections at a fixed metric and marked waist.
 
 [R1924](results/R1924-a-thick-closed-motion-containing-both-complete-polar-disks-and-the-original-metric-waist.md) closes both actual polar disks and the original metric waist with whole reach at least .331, initial diameter below 3.294 and marked displacement at least .664.
+
+[R2073](results/R2073-a-finite-length-ratio-test-from-signed-mean-curvature-on-nearly-spherical-disks.md) Weighted disk area second differences and the first harmonic of the normal give a signed curvature test. It excludes the original high corner at length ratio 1.0000012, allowing .005 errors in terminal arm positions and normals.

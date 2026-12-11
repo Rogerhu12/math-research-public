@@ -439,3 +439,5 @@
 - [R2043](results/R2043-a-simultaneous-position-projection-on-the-whole-resonant-sphere-and-a-uniform-curl-estimate.md) recovers a global sphere position from a uniform curl bound and measures two complete joint space-time projections at a fixed metric and marked waist.
 
 - [R1924](results/R1924-a-thick-closed-motion-containing-both-complete-polar-disks-and-the-original-metric-waist.md) closes both actual polar disks and the original metric waist with whole reach at least .331, initial diameter below 3.294 and marked displacement at least .664.
+
+- [R2073](results/R2073-a-finite-length-ratio-test-from-signed-mean-curvature-on-nearly-spherical-disks.md) Weighted disk area second differences and the first harmonic of the normal give a signed curvature test. It excludes the original high corner at length ratio 1.0000012, allowing .005 errors in terminal arm positions and normals.
