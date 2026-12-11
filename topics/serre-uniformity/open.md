@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-adjoint-weil-chatelet-obstruction-to-descending-the-first-derivatives**](results/R2119-the-adjoint-weil-chatelet-obstruction-to-descending-the-first-derivatives.md) 已证明。第一层 p+1 个实际差分中，在原射影域能由任意有理点提升的方向恰好是原始标记差的 p−2 维空间。剩余三维为无迹伴随表示，给出到二级射影域消失的 Weil–Châtelet 类，并在 p 处全部可检出。
+
+该三维障碍排除了相应的原域提升，但原始标记本身的乘法方向仍存在，须用更多原点专有结构约束它。 比较更深层不变量的实际 Kummer 条件，并从二进系数素位的共同迹损失导出全局算术障碍。
+
 [**R2119-all-elementary-divisors-of-the-simultaneous-actual-marking-lattice**](results/R2119-all-elementary-divisors-of-the-simultaneous-actual-marking-lattice.md) 已证明。含原点的实际同源树整球饱和商 D_i 满足 pD_i=D_{i−2}。给出每一个初等因子的精确重数，指数恰为 p^⌈i/2⌉。在普遍同态格先识别边界函数、常数及加法类三个成分，再证明向实际点特化仍饱和。
 
 整数因子在变化域中已全部算出，仍须让它们约束原始有理标记。任意高 p 除关系本身没有给出异常素数上界。 比较同余群固定向量和固定域的真正局部 Kummer 像，寻找原点强制提升的额外条件。
