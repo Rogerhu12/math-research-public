@@ -1,0 +1,14 @@
+name: Continue the fifth sphere from its completed fiber world
+on:
+  workflow_run:
+    workflows: ['Continue one attained full fifth-sphere waist and cap with positive geometric controls']
+    types: [completed]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  radial:
+    if: ${{ github.event.workflow_run.id == 48656416407 && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.full_name == github.repository }}
+    uses: ./.github/workflows/exact-fifth-sphere-continue-the-recovered-waist-under-signed-angle-or-initial-height-profiles.yml
+    with:
+      recovered_parent_run: '48656416407'
