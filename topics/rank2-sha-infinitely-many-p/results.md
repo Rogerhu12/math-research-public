@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1987（Uniform overconvergence and the unprojected supersingular class of the entire original angular differential）**。用统一多项式逼近将原角微分的超收敛及完整上同调等式扩至全部大惯性素数。一次 U 后原函数整且约化仅有简单极点，证明未投影超奇异配对在全部全纯微分上由第二 Cartier 像给出。通常主部无限则完整 Serre 类为零。仍须无穷多处原量非零。[完整证明](results/R1987-uniform-overconvergence-and-the-unprojected-supersingular-class-of-the-entire-original-angular-differential.md)。
+
 - **R1986（Quaternionic amplification of the complex size of the same integral marked CM projection）**。用保留旧标记的四元数算子，对实际整 CM 投影的固定傅里叶坐标给出全惯素数 p^(−4/3+ε) 的复界及相对密度一的 p^(−3/2+ε) 界。如原判据消失而经典投影非零，固定有限坐标中有一个外分母至少为 p^(5/2−ε) 量级（密度一）。[完整证明](results/R1986-quaternionic-amplification-of-the-complex-size-of-the-same-integral-marked-cm-projection.md)。
 
 - **R1985（The exact period loss of the raw Robert coverings and the Mordell–Weil representative of the marked second column）**。原两条 Robert 覆盖沿反圆分塔每遇一个秩一奇偶层其真实 period 和 index 精确降一次 p，并显式构造原二次权的 Mordell–Weil 代表。所有连续权给整点，固定三次域的一个无限层素位上两曲线的整 Kummer 像合计满射。[完整证明](results/R1985-the-exact-period-loss-of-the-raw-robert-coverings-and-the-mordell-weil-representative-of-the-marked-second-column.md)。
