@@ -237,3 +237,5 @@
 - [R2048](results/R2048-the-physical-clamped-annulus-localizes-strain-and-curvature-next-to-the-inner-collar.md) Cartesian annuli clamped to both physical second jets match the seams closely. Their seven interior Gram peaks of 5.72–6.27% and curvature peaks of 23.1–26.8 localize at x=1.72351.
 
 - [R2175](results/R2175-all-material-first-and-second-derivatives-of-the-fourth-level-convex-corrections.md) Whole-time fourth-level displacements have norm below .00032 and differential norm below $4\cdot10^{-5}$. Every continuous convex selection remains embedded with both macroscopic displacements.
+
+- [R2154](results/R2154-a-radially-banded-physical-fit-on-the-same-initial-sphere.md) At the early peak time a radial spline and angular Fourier correction reduces the held-out errors to .9342, .5377, .4252 and .4045 parts per billion. A second time stalls around .55 on the same scale.
