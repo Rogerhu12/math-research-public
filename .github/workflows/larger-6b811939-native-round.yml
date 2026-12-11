@@ -1,0 +1,220 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-545]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-545
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="d453520866032d09e2fc5b8ef34eb6db1ee01ffb"
+          root="1e181a8a138367316f92707e3a5cd37fff8ce84c"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["main",".github/workflows/larger-6b811939-free-coupled-shoulder.yml","73bf23d7958327babc504023cb7bb22206d53de7","74258a993d95552650f82db2383e1db1799c7218","Refine three full-time physical spline paths at 395 nested section solves"],["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","d4852afe4c5a7467958d582a5c4ea932582c0de6","1d4950970ff6ad45eb13436ff684d326ec93eec5","Transport the signed field from the true waist past the former interface"],["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","1d4950970ff6ad45eb13436ff684d326ec93eec5","96f79b98d0ea875023ab9485291d979ad806e322","Evaluate the curvature thresholds for the two signed fields"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              if len(lg.encode())>55000:
+                  lg="# visible-flex-larger-amplitude research log\n\n[Complete log through the preceding record](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+lp+"). All previous records and their earlier log links are preserved there. See [open problems](open.md) and [global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in lg.splitlines() if s.startswith("2026-")][-6:])+"\n"
+              if len(rs.encode())>41000:
+                  rs="# 结论索引\n\n[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+rp+"). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.\n\n"+"\n\n".join([s for s in rs.splitlines() if s.startswith("- [R")][-8:])+"\n"
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2171 and R2257 certify the whole fourth-level convex family at .869 ppm and reach .3308. R2265 measured .001560152 ppm at 519 times. R2178 shows that four clocks are insufficient for a new initial design. Use the full eight-block R2162 matrix when solving all sections. The immediate goal is whole-interval refinement to around 1e-11 with the reference held fixed. Keep new initial designs separate. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              if n=="R2194":
+                  p=topic+"GAPS-Astra-larger-6b811939-20261207.md"
+                  assert rev(p)=="74b4e7e62f79130b118c69fa6f6567cb5ed1c9ee"
+                  old_text=read(p)
+                  anchor="原 R2118 闭球的连续度量与几何证书\n\nR2118 固定 R2114 第一字生成的一张三段有理时间、分片五次径向"
+                  assert old_text.count(anchor)==1
+                  changes[p]=old_text.replace(anchor,"同一物面上进一步加密\n\n[R2297](results/R2297-full-strength-normal-tubes-for-all-twelve-fifth-level-position-directions.md) 已将原余下的 $3730$ 个曲率根全部封闭，R2265 的两个真实全幅第五层运动均全时保住 $\\operatorname{reach}\\ge .3308$ 和两项位移。[R2301](results/R2301-direct-continuous-time-selection-of-twelve-physical-directions.md) 在同度量的十二个物面方向上按当前时刻连续选择，$1734$ 个独立时刻的格点最大值从 $1.679177$ 降至 $1.474880$ ppb，第二次更新略升至 $1.474896$ ppb。该族已通过全域曲率检验。[R2305](results/R2305-signed-metric-tests-for-the-full-twelve-direction-sphere.md) 的全域 1 ppm 证书覆盖三谱足幅与九样条各取 $1/16$ 幅度的凸包，足幅十二方向第一轮通过 $13604/20736$ 根。足幅的区间包围和实际精化是两件事。\n\n固定同一初面改用三维空间形变，[R2195](results/R2195-a-continuous-nonlinear-ambient-correction-on-the-fixed-fourth-level-sphere.md) 的 $263$ 钟独立读数从 $1.681712395$ 降到 $1.635641229$ ppb。[R2199](results/R2199-three-compact-cubic-position-corrections-on-the-fixed-material-sphere.md) 的三级局部三次场在 $38$ 钟降至 $1.539617288$ ppb，严格的整域上界仍为 $.980$ ppm。[R2203](results/R2203-a-material-tangent-net-permits-larger-whole-sphere-cubic-corrections.md) 把护栏放到 $.998$ ppm，独立 $84$ 钟上第三层 $1.501231329$、第四层 $1.502104998$ ppb。不同审计时刻的数值不能拼成一条严格递减序列。\n\n[R2194](results/R2194-reach-transfer-from-length-distortion-and-a-short-chord-test.md) 在 R2151 上给出不限制切平面转角的短弦检验及全时连续缩放。对采用这种缩放的实际电影，要另验系数或误差，未缩放的读数不能直接移用。\n\n## 另选初面和独立极帽的进度\n\n[R2178](results/R2178-two-frozen-initial-surfaces-on-eight-unseen-time-sections.md) 说明四个正钟的联合优化可能在未见时刻留下 $34$ ppb 以上残差。[R2182](results/R2182-eliminating-all-time-sections-against-a-common-gram-field.md) 的共享 Gram 消元允许所有时刻用相同的径向空间，仍须用真实初始面的度量验收。[R2186](results/R2186-fitting-common-initial-directions-by-their-normal-content.md) 以初面法向成分选方向，六张新初面上各自最坏校准时刻都在 $t=1$。[R2190](results/R2190-redistributed-rim-knots-on-two-frozen-normal-designs.md) 对其中两张冻结初面各测九时刻，全部十八对照随端部结点加密而下降。第二张最坏 $0.314842$ ppb，末端曲率读数 $3.029789$ 又超过此前充分界。必须在同一锁定输入上处理未见时刻、连续极值、厚度及 $0.01$ ppb 目标。\n\n另一条 R1808 平衡面路线已严格核对 [R2080](results/R2080-exact-selection-of-the-repeated-repaired-midpoint-and-the-two-adjacent-cap-slabs.md) 的极帽修复输入，两张整盘精确实现并向外延伸统一正宽 [R2084](results/R2084-a-uniform-exact-cauchy-collar-outside-the-prescribed-repaired-cap.md)。[R2096](results/R2096-whole-disk-darboux-sandwiches-and-two-true-polar-load-intervals.md) 在两处时间包住真余法向高度导数。仍须接上完整肩面并全域保厚度。[R2092](results/R2092-optimizing-signed-annulus-capacity-on-the-two-exact-repaired-cap-rims.md) 的细格有向载荷比超过 1，属于给定入射条件和曲率限额下的数值障碍。\n\n## "+anchor)
+              if n=="R2194":
+                  p=topic+"open.md"
+                  assert rev(p)=="3e623f362a28fb89e944f8e201ae01231f8198b4"
+                  old_text=read(p)
+                  anchor="[R2118](results/R2118-one-ppm-on-a-single-thick-closed-mot"
+                  assert old_text.count(anchor)==1
+                  changes[p]=old_text.replace(anchor,"当前主线采用 R2142 第三层和 R2151 锁定的物面及参考度量。[整域度量](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md)、[全时法管](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md)、[五帧网格](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) 已具备。R2167 第四层及 R2265 第五层都在这张初面上。R2297 已证全幅十二方向的几何，R2301 在 $1734$ 钟测得 $1.474880$ ppb。集中解决同一初面、度量、参数、时段的整身加密至 $0.01$ ppb，并核实最终层的全域约束。R2186 的改初面设计单独验收，不计为旧序列的一层。R2080 的另一张精确极帽仍需整肩匹配。下列旧入口保留各自的适用范围。\n\n"+anchor)
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          
+          for v in json.loads(r'''[{"num":2194,"message":"Transfer the reach using relative length distortion and short chords","entry":"[R2194](results/R2194-reach-transfer-from-length-distortion-and-a-short-chord-test.md) On R2151 a position change up to 4e-6 with the one-ppm metric and curvature at most 3.0229 preserves reach .330796. No separate bound on tangent rotation is needed. A continuous scalar selector enforces the tests. A separate design window permits a changed initial shape within .00008 and curvature up to 3.0234 under the stated length test.","log":"Use short geodesics and the old chord projection to remove the tangent-rotation hypothesis. Compare the new physical fields with this test. Update open.md and the global gaps with the new shape, spline and exact cap checks.","files":[{"path":"results/R2194-reach-transfer-from-length-distortion-and-a-short-chord-test.md","body":"# R2194. Transfer the reach using relative length distortion and short chords\n\n**Reach transfer.** Let $P,F$ be two $C^2$ maps of the same compact connected closed material manifold to Euclidean space. Assume that $P$ is an embedding with reach at least $r>0$, that $F$ is an immersion, and that\n$$\n \\sup |F-P|\\le e<r,\\qquad F^*g_E\\le b^2P^*g_E,\\qquad\n \\|\\mathrm{II}_F(v,v)\\|\\le K\\ \\ (|v|_F=1),\\qquad b\\ge1,\\ K>0 .\n$$\nPut $c=\\min(1,1/(brK))$ and $a_0=r\\sin(\\pi c/2)$. If $e<a_0$ then $F$ is an embedding and\n$$\n \\operatorname{reach}(F)\\ \\ge\\ \\min(a_0-e,1/K).\n$$\nWhen $brK\\le1$ the only loss from $r$ is at most $e$. Even just above one the loss $r-a_0$ in the chord term is quadratic in $1-c$. Only the length distortion enters the differential comparison. The tangent planes of the two maps need not be compared. This lets a correction turn the tangent plane much more than it changes tangent lengths.\n\n## A short geodesic controls both the chord and its angle\n\nFor a unit speed ambient curve of length $s<\\pi R$ and curvature bounded by $1/R$, put $d=\\gamma(s)-\\gamma(0)$ and $T=\\dot\\gamma$. Since tangent angles increase by at most arclength divided by $R$, integrating $T(u)\\cdot T(v)\\ge\\cos((u-v)/R)$ on the square gives\n$$\n |d|\\ge2R\\sin(s/(2R)).\n$$\nThis inequality also holds at $s=\\pi R$. For each unit $n$ perpendicular to $T(0)$ let $\\theta=s/(2R)$ and $w=n\\cos\\theta-T(0)\\sin\\theta$. The angle from $w$ to $T(v)$ is at least $\\pi/2+\\theta-v/R\\ge0$. Thus\n$$\n w\\cdot d\\le\\int_0^s\\sin((v-s/2)/R)\\,dv=0.\n$$\nMaximize over $n$. The angle from $T(0)$ to $d$ is at most $\\theta$, so the component of $d$ orthogonal to $T(0)$ is at most $|d|\\sin\\theta\\le |d|^2/(2R)$. In particular this bounds the normal component at the initial point of a minimizing geodesic on the immersed manifold.\n\n## Transfer proof\n\nWrite $r'=\\min(a_0-e,1/K)$. If a chord of $F$ between distinct labels has length at least $2r'$, its normal component is trivially at most its squared length divided by $2r'$. Otherwise the corresponding $P$ chord has length $a<2a_0\\le2r$. Project its straight segment by nearest point onto $P$ to join the two labels. This projection is continuous since each point has distance at most $a/2<r$ from $P$. Every projected point is within $a$ of the starting point since the point at fraction $u$ has projection error at most $a\\min(u,1-u)$.\n\nThe intrinsic distance on $P$ from the starting label varies continuously along that path. It cannot attain $c\\pi r$, since a minimizing geodesic of that length has ambient curvature at most $1/r$ by reach and therefore chord at least $2a_0$ by the first inequality. The intrinsic distance in $F^*g_E$ is consequently below $bc\\pi r\\le\\pi/K$. Take a minimizing geodesic in this metric. The two estimates with $R=1/K$ show that its chord is nonzero and has normal component at most $K|d|^2/2$. Hence $F$ is injective, and compactness gives embedding. The squared-chord inequality now proves the asserted reach. Indeed if a point at distance $\\rho<r'$ had two distinct nearest points, the vector to it from the first would be normal and would pair with the chord to give half its squared length, impossible by the bound.\n\n## Numerical constants for the current sphere\n\nUse $P=P_t$ from [R2151](R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md), with its actual fixed metric $g_*$ at zero. By R2150 and R2245, $r=.3308$ and $P_t^*g_E\\ge (1-.38\\cdot10^{-6})g_*$. Require of $F_t$ only\n$$\n \\sup|F_t-P_t|\\le4\\cdot10^{-6},\\qquad\n (1-10^{-6})g_*\\le F_t^*g_E\\le(1+10^{-6})g_*,\\qquad\n |\\kappa_i(F_t)|\\le3.0229 .\n$$\nThen $b=1.000001$ suffices and $brK<1$. Hence every such correction has reach at least $.330796>.1D'_0$ when it vanishes at zero. At the original two witness comparisons the material and image distances lose at most $4\\cdot10^{-6}$ each. This leaves both strict thresholds intact. The test applies to asymmetric corrections as well.\n\n## A continuous correction with an unconditional tube\n\nTake any $V_t$ continuous in spatial $C^2$ with $V_0=0$. The following operation retains even large derivatives when the physical tests themselves pass along the segment. For $A=P_t+hV_t$ compute three scores on the compact material domain.\n\n* The first is $\\sup |hV_t|/(4\\cdot10^{-6})$.\n* The second is $10^6\\sup_{|v|_{g_*}=1}\\big||dA(v)|^2-1\\big|$.\n* On the two-dimensional material sphere use an oriented $g_*$-orthonormal frame to form $N=dA(e_1)\\times dA(e_2)$ and take the third score to be\n$$\n \\sup_{|v|_{g_*}=1}\\frac{|N\\cdot(\\nabla^2 A)(v,v)|}\n {3.0229\\max(1/2,|N|)\\max(1/2,|dA(v)|^2)} .\n$$\nThe derivative uses the fixed reference connection. Its tangential Christoffel term vanishes in the pairing with $N$. The two floors make this continuous on all trial maps and both are inactive when the second score is at most one.\n\nWrite $B(t,a)$ for the largest of the scores over $0\\le h\\le a$, plus $10^{-7}a$. This function is continuous by substituting $h=au$ with $u$ in a fixed compact interval. It increases strictly in $a$, with $B(t,0)<1$ by the strict base bounds. Use $\\alpha(t)=1$ when $B(t,1)\\le1$, otherwise the unique root of $B(t,a)=1$. The resulting $\\alpha$ is continuous by strict increase and compactness, including at transitions to one. Consequently $P_t+\\alpha(t)V_t$ is an actual strong $C^2$ movie on the fixed reference that passes all the preceding geometric tests. The same selector works for a finite time interpolant and for a continuously parameterized spatial solve. To attribute the raw high accuracy of an update to this safeguarded movie requires checking the scores or the resulting multiplier. Sparse samples of the unsafeguarded update alone do not establish that step.\n\n## Allowing the initial shape to move once\n\nThe same short-chord test is useful **before** freezing a new input. A sharper diameter estimate can be read off without changing the positions. The initial radius of R2118 is below $1.6527$ since $1.6527^2>2.73130$ (R2118, tube and initial diameter). By the initial position estimate of R2151, all of $P_0$ stays within $.000575$ of that surface. Thus $\\operatorname{diam}P_0<3.30655$.\n\nConsider any other continuous family $Y_t$ satisfying, on the same material labels,\n$$\n \\sup_{p,t}|Y_t-P_t|\\le .00008,\\qquad\n Y_t^*g_E\\le (1.006)^2 P_t^*g_E,\\qquad\n |\\kappa_i(Y_t)|\\le 3.0234 .\n$$\nAssume regularity and immersion as above. Then $\\operatorname{diam}Y_0<3.30671$ and $brK<1.0062$. Since $c>1-.0062$, the elementary bound $\\cos z\\ge1-z^2/2$ gives $a_0>.330784$. Also $1/K>.3307$. It follows that the reach exceeds $.3307>.1\\operatorname{diam}Y_0$. In the displacement comparisons both maps now vary, so both costs can drop by at most $.00016$. Even with that loss, $.6636545-.00016>.2(3.30671)$ and $.0653545-.00016>0$. To apply this to a new reference one must check its one-ppm estimate against its own common metric. If that metric is induced at zero and $Y_0^*g_E\\le(1.005)^2g_*$, the one-ppm estimate already gives the required one-sided length comparison by R2150. This design window is independent of a later refinement sequence on the chosen fixed input.\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
