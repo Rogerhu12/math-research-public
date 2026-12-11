@@ -1,4 +1,4 @@
-name: Enclose the actual polar weak load for two selected material test fields
+name: Test the actual signed capacity on the repaired cap using all 104 material fields
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [30, 32]
+        part: [1]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -62,201 +62,754 @@ jobs:
           pathlib.Path("old-read").write_text(new+"\n")
           PY
           python read_rules.py
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin a1c4f270894a104e87c19379f30bddcac8bb375f
-          git -C source show a1c4f270894a104e87c19379f30bddcac8bb375f:topics/visible-flex-larger-amplitude/scripts/r1600/directed_geometry.py > directed_geometry.py
-          test "$(git hash-object directed_geometry.py)" = "599883ee447ad5cc1875674d2ee712b32bc98396"
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin 535e5befde9951b516aec5aa8d0aaa277bb2fe8c
-          git -C source show 535e5befde9951b516aec5aa8d0aaa277bb2fe8c:topics/visible-flex-larger-amplitude/scripts/r1736/selected-endpoint-certificate.json > selected.json
-          test "$(git hash-object selected.json)" = "955068b2feaae8c500e1cb375d900f0c0fdadb8d"
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 8e54c5990d04dda10d8efb5e13924c14ec6f0fe9
+          git -C source show 8e54c5990d04dda10d8efb5e13924c14ec6f0fe9:.github/workflows/larger-6b811939-osc-frozen-metric.yml > parent.yml
           python - <<'PY'
-          import pathlib,json
-          pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
+          import pathlib,textwrap
+          y=pathlib.Path("parent.yml").read_text()
+          src=textwrap.dedent(y.split("          cat > geodesic_clocks.py <<'GEODESIC'\n",1)[1].split("          GEODESIC\n",1)[0])
+          assert src.count("from dyadic_shoulder import jets\n")==1
+          pathlib.Path("geodesic_clocks.py").write_text(src.replace("from dyadic_shoulder import jets\n",""))
           PY
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin d83609125f4b526bbc8e148a1a96908921fe013d
-          git -C source show d83609125f4b526bbc8e148a1a96908921fe013d:topics/visible-flex-larger-amplitude/scripts/r1836/directed-intermediate-shape-source.json > ring.json
-          test "$(git hash-object ring.json)" = "f878c3826981e0648a2284cc72efe46b6e441d82"
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 72780e4cbafcc47e540d7750cdd86358a3ca9386
+          git -C source show 72780e4cbafcc47e540d7750cdd86358a3ca9386:.github/workflows/larger-6b811939-osc-frozen-metric.yml > ray-parent.yml
           python - <<'PY'
-          import json,pathlib
-          pathlib.Path('directed_interior_ring.py').write_text(json.load(open('ring.json'))['directed_interior_ring.py'])
+          import textwrap,pathlib
+          y=pathlib.Path('ray-parent.yml').read_text()
+          s=textwrap.dedent(y.split("          cat > common_ray.py <<'RAY'\n",1)[1].split("          RAY\n",1)[0])
+          pathlib.Path('common_ray.py').write_text(s)
           PY
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin 7bd0620a2562b616f9df2310295a8157801748c2
-          git -C source show 7bd0620a2562b616f9df2310295a8157801748c2:topics/visible-flex-larger-amplitude/scripts/r1878/polar_barrier.py > polar_barrier.py
-          test "$(git hash-object polar_barrier.py)" = "6517e0d22311fc22322f54f7f4bd02a28281aeb2"
-          cat > barrier-candidate.json <<'CAPDATA'
-          {"degree":3,"modes":10,"rows":[{"index":24,"time":"0x1.3c10eaca8ab4ep-2","controls":["0x0.0p+0","0x1.5cc075775b3f7p-7","0x1.bc89464d88ee0p-8","0x1.9cdca0061f2f4p-10","0x0.0p+0","0x1.8afaf67492cd1p-17","0x1.0dc5ee88557dap-19","0x1.ac5dfdc795488p-22","0x0.0p+0","-0x1.4144e12d7b60ep-59","-0x1.a781a3870ae86p-60","-0x1.7b20e448f16a0p-63","0x0.0p+0","-0x1.5b01099b26e81p-14","0x1.c296a7b5116d5p-13","0x1.2537f34007f44p-13","0x0.0p+0","0x1.0c7f8594a9912p-60","0x1.b4d8a8539dabcp-61","0x1.0416160e48a4ap-61","0x0.0p+0","0x1.65b69079e764ap-25","0x1.59d917eba062cp-26","0x1.1a077f38ef906p-26","0x0.0p+0","0x1.b60672313c82dp-61","0x1.2f0eb5916a51dp-61","0x1.07817730b3f43p-62","0x0.0p+0","0x1.bd4ff1b0971f6p-10","0x1.8a183b2f29cb2p-11","0x1.c13d30f23dcbep-13","0x0.0p+0","-0x1.5794ce6444374p-60","-0x1.335fd117f0a30p-62","-0x1.3e0ce8c0cd3b8p-63","0x0.0p+0","0x1.656245db70526p-21","0x1.3860b736d83f5p-22","0x1.607d8e05c4726p-24","0x0.0p+0","0x1.b6d1653013978p-58","0x1.803e12bf18bb7p-60","0x1.8da0a16e44632p-63","0x0.0p+0","-0x1.34e2923a48b58p-16","0x1.4bd6ef01ba82ep-17","0x1.49d4c68a6e9b9p-17","0x0.0p+0","0x1.91e0538566376p-59","0x1.5ae15bb511247p-60","0x1.a5a7fa4441268p-65","0x0.0p+0","0x1.07350d4bd4d56p-23","0x1.b9e23f377e18dp-25","0x1.fd346ef919c62p-27","0x0.0p+0","-0x1.a86ff30aaeb0dp-58","-0x1.89310f7febcd8p-60","-0x1.fc652ef136ff4p-63","0x0.0p+0","0x1.a2b5b9250f8f9p-17","0x1.477dbe5e32248p-17","0x1.f14b520caf76dp-19","0x0.0p+0","0x1.98b742e8c8f7dp-59","0x1.210ea9b5929cbp-59","0x1.76806560df5b1p-61","0x0.0p+0","0x1.7889d2164ae12p-28","0x1.a8a92b53548efp-28","0x1.43537c23f289cp-29","0x0.0p+0","-0x1.f4e86319e7c73p-59","-0x1.0fba569d1e672p-63","-0x1.485cc3ace2c4dp-65","0x0.0p+0","-0x1.6995d144837ffp-20","-0x1.a620056a00b23p-22","0x1.eebe9ba1d0a9dp-26","0x0.0p+0","-0x1.a1697f94a76bbp-59","-0x1.7a4280e7b1640p-64","-0x1.e5a4d0f6a7ee0p-64"]},{"index":26,"time":"0x1.6b5fce895307ep-2","controls":["0x0.0p+0","0x1.2b8a573bb05cap-7","0x1.a0b4288aaeaf3p-8","0x1.85ed633879cc1p-10","0x1.b0391c87b2b35p-11","-0x1.26b6d2eb23ef2p-16","-0x1.30994bacf6dcap-20","0x1.2eafcb17467a6p-21","0x1.1588aa70029c0p-48","0x1.eed4f91b378aap-53","0x1.0988c5be29ec9p-56","0x1.38b88accdc66ap-60","0x1.e01d75306730ep-9","-0x1.a1b46f5a547f6p-10","-0x1.95515f48787dap-14","0x1.30b6a0d2fabe7p-14","-0x1.29015dc789e57p-44","0x1.d474bc6935ec0p-46","0x1.34c407c525a52p-48","0x1.251379c38a951p-51","-0x1.bfbccbcc8b32cp-13","0x1.9f84075d4a835p-13","0x1.461942ced85a6p-15","0x1.c11e21e45f693p-18","0x1.d171fcf2c3a52p-49","-0x1.c429a5583550cp-49","-0x1.671d5e5fe6609p-51","-0x1.e5ef2e689e958p-54","-0x1.e46c536bf0beap-10","0x1.33289fcd2ffc4p-8","0x1.6f9bff3e1e852p-10","0x1.613f1857547f7p-12","0x1.54769e8e20ae7p-46","-0x1.01a0b8670dcabp-45","-0x1.a6645a68d786cp-48","-0x1.342418371e945p-50","0x1.4d0358181d4e3p-15","-0x1.54d78a2fa0f27p-14","-0x1.0d665ae86ad50p-16","-0x1.70a36d244d028p-19","-0x1.728a1df9ddc8ap-50","0x1.9214d0fa49f0cp-49","0x1.5561c958a3479p-51","0x1.fee33159778dap-54","0x1.a6719b34ec28ap-12","-0x1.252177caebec1p-10","-0x1.cf149c169b410p-13","-0x1.1462bfc0147dfp-15","-0x1.0c5d3b08b2e48p-48","0x1.60ba4e353afd7p-47","0x1.1440ffede3925p-49","0x1.65c3d1a9aea6ep-52","-0x1.b6cdccd9517d9p-18","0x1.3bb9c95e1566cp-16","0x1.aaefc6645ffe2p-19","0x1.a4d57541e4a61p-22","0x1.5415d1b1b3789p-52","-0x1.092d6746c826bp-50","-0x1.9afd186a98587p-53","-0x1.1843f5254c931p-55","-0x1.dc0f2e2c46469p-15","0x1.c0372e0af2308p-13","0x1.8acdeea78ab84p-15","0x1.2e74cea665003p-17","0x1.4bbc3c6d10b70p-51","-0x1.f0914f810a8bfp-50","-0x1.0ad498ff510a2p-52","-0x1.dd3447770c2c7p-57","-0x1.5cf15f50d052dp-19","0x1.1c25b9df8a005p-16","0x1.4860df51ef2d4p-18","0x1.47c5e86e81cf3p-20","0x1.cf72d0bb88208p-54","-0x1.740b9eaf60221p-51","-0x1.a831dd44dc026p-53","-0x1.a9a7f44eb888bp-55","-0x1.df37a14797720p-17","0x1.c7e955c2a8d14p-14","0x1.0d5f8405a605bp-15","0x1.1632b7c5490fep-17","0x1.58c7b60873740p-52","-0x1.405776a658f09p-49","-0x1.72c59592d1edep-51","-0x1.703ab0f74b359p-53"]},{"index":28,"time":"0x1.9c1d1f0e5967dp-2","controls":["0x0.0p+0","0x1.0730e902dfca0p-7","0x1.8f2118bc248a3p-8","0x1.783f1e6e74b75p-10","-0x1.d4b6fd72d8daep-14","0x1.18ef71bb6dd44p-16","0x1.8f10fdaec49fap-19","0x1.22f8a836787b1p-21","0x1.93dcf49882eb4p-48","0x1.2da77e01bd358p-54","0x1.6fcb0356b7fe0p-55","0x1.e767386b992afp-57","0x1.c1c38a56bc6aap-8","-0x1.7b77a00d2d969p-9","-0x1.a9cab22f5594bp-12","-0x1.e678c2e3000f5p-20","0x1.6a2bb20547697p-46","-0x1.15d6cd7037c16p-47","-0x1.857357c364317p-50","-0x1.a5d5b9c816698p-53","0x1.33880c8670ba2p-16","-0x1.06ebe4ca356f4p-16","-0x1.7c063a2834aa5p-19","-0x1.c7dee09790dcep-22","-0x1.70bafaa7c6d90p-54","0x1.485e1b63b85c3p-55","-0x1.982fc3f70adc2p-58","-0x1.ec58cd1129caap-59","-0x1.7ab26630bd3cap-9","0x1.a43dc97ae9a00p-8","0x1.d48c105bfbee3p-10","0x1.ae4ed49577b10p-12","-0x1.c3592c4741d1ap-49","0x1.45339a0d6de4ep-48","0x1.045c5c031612ep-50","0x1.77e87dca16425p-53","0x1.5f70eb71f6d10p-20","-0x1.df2bcf682de77p-19","-0x1.ac90b5b8b3d26p-21","-0x1.475979fc4d116p-23","0x1.33be1a1adadf7p-54","-0x1.22a5b16916df4p-53","-0x1.7bdc817d55f83p-56","-0x1.8973bbf86a119p-59","0x1.741136e4a9f5ap-11","-0x1.0690f42dbfc8dp-9","-0x1.b8d1180f0b6efp-12","-0x1.33f3f610b086bp-14","0x1.5874c6b465f50p-53","-0x1.4c765d779b377p-53","0x1.1d35b8ade0aebp-55","0x1.99a44b96f6449p-56","-0x1.77ad77ecd2d9ep-19","0x1.68e7c308fa6b8p-17","0x1.657b35688d328p-19","0x1.3fc95d6362817p-21","-0x1.30b6998329c77p-54","0x1.09d2478ca2296p-52","0x1.e80b8cd83c272p-55","0x1.8f9ca16ae510bp-57","-0x1.5345c13ce894cp-13","0x1.5123046896e7cp-11","0x1.2f4f890fd8f7fp-13","0x1.e2a2a77f48f1ep-16","0x1.9ec38f3d8e14ep-52","-0x1.ff0ed142c9958p-50","-0x1.12701944db560p-51","-0x1.06b5fe113001cp-53","-0x1.f6386d19d26f0p-21","0x1.6f649b5fc4a02p-18","0x1.8f95c5a37b65ep-20","0x1.83d49473c1f97p-22","-0x1.f851565db8b0cp-56","0x1.637028c22fc78p-53","0x1.7f8f1df5039eep-55","0x1.6d5a519efe769p-57","-0x1.62c8e66d186b6p-14","0x1.2f265bcb01b11p-11","0x1.4f600f3d86835p-13","0x1.47994c166b089p-15","0x1.0f4ee5e0d23aap-53","-0x1.955c760639bd3p-51","-0x1.9903ee32853c4p-53","-0x1.7b6b8e3a0651bp-55"]},{"index":30,"time":"0x1.cdd0b287ac979p-2","controls":["0x0.0p+0","0x1.ed87bf92db567p-6","0x1.cbca586343fd1p-7","0x1.98be832e1af69p-9","-0x1.a3d1f8ac63cd1p-6","0x1.a0da81006187fp-12","0x1.5dc64dea4b7fap-14","0x1.e54b688c64effp-18","-0x1.0b2c5f232e409p-16","-0x1.e367e0803af5bp-26","-0x1.8b1685c2a28cep-24","-0x1.56a1619ba394dp-25","0x1.1a8b210abc650p-9","-0x1.836ea7ab907aep-11","0x1.a312a99e4d4d6p-13","0x1.1166a397a9875p-13","0x1.a62aef7e09282p-21","-0x1.0a5a710b5998fp-22","-0x1.4ed1399e2e21bp-25","-0x1.b4dc8d814bc99p-30","-0x1.8f54b0ad76468p-10","0x1.3c25f6d65fbcfp-10","0x1.92dbdf4db961ap-13","0x1.21fccc32aa590p-16","0x1.fae99558ef4b8p-22","-0x1.438abab3d5d09p-23","0x1.2b0d73a27ebeep-25","0x1.31f6b58a52a3dp-26","-0x1.5bb54ff93126dp-8","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.357990e74b23cp-25","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.ee7123535048ap-11","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.14c8b57de905fp-25","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.bccc8fb62ff1ep-13","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.540ccb5a47bc8p-26","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.55495b65a73a6p-15","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.2ab091097c319p-25","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.428e05a1e5e4cp-14","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.1e55c949bd16bp-27","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.4024ae0489f6ap-15","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.65ce02cd8ccf3p-27","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.114889bc73513p-13","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.c0ee226bb8d6ep-28","0x0.0p+0","0x0.0p+0","0x0.0p+0"]},{"index":32,"time":"0x1.fffffffffffffp-2","controls":["0x0.0p+0","0x1.eb9b15c01bcf2p-6","0x1.ccdcd3ffe098cp-7","0x1.9a85ba114f169p-9","-0x1.92e6fc4cef54cp-7","0x1.a15e52d500af4p-14","-0x1.125e258e69701p-16","-0x1.015513de68f86p-16","0x1.9eb94056fe80ap-41","-0x1.967c809436a10p-48","0x1.c0d59a138ed76p-51","0x1.d6a4a4d623edfp-51","-0x1.9ab1ede4216edp-13","0x1.f6f1db3c9363ep-15","0x1.aabd5bfe6b948p-20","-0x1.1038a8304709ep-19","-0x1.9c40d31121062p-48","0x1.9bdef1a19e54ap-51","-0x1.fdd4e4e3f336ap-54","-0x1.7e3bf59a9fc0ep-54","-0x1.7571b74188c0bp-11","0x1.f91ee41915aa6p-12","0x1.83ce346f503ebp-15","-0x1.12e0e58c076bap-19","-0x1.68867517c5835p-45","0x1.e5ef4325d8c88p-46","0x1.6bebc1ee41ba4p-49","-0x1.68b362d2a01c6p-53","-0x1.5591195efa4bfp-8","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.cf3f8edd321a5p-53","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.675b0bb53b919p-13","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.df9b8a3acb101p-47","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.f52f4295e2a04p-18","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.77f273394dd5cp-52","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.a10c8f6f3840cp-17","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.a5aed13a0fe56p-51","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.ebfd0143523c0p-18","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.52e193fdf26bdp-56","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.39d4e9cb06792p-19","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.8adf48b67b212p-52","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.e81362b70c8f9p-21","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.6baf874eb4ee1p-54","0x0.0p+0","0x0.0p+0","0x0.0p+0"]},{"index":34,"time":"0x1.1917a6bc29b43p-1","controls":["0x0.0p+0","0x1.e15953d51bfe2p-8","0x1.86b50e46df263p-8","0x1.723522254d824p-10","0x1.c343ea985d5f0p-14","0x1.55e937e3d1717p-22","-0x1.0feccee8ba658p-19","-0x1.23bcb9e602ae7p-22","0x1.8d4e48189650ap-53","-0x1.e8aee18d63e06p-57","-0x1.4174e80393d3cp-58","-0x1.0ff3ed8f235cep-60","-0x1.3f157b31b6727p-7","0x1.07763ed0673eap-8","0x1.60d4471bc0b57p-11","0x1.1a545a3337946p-14","-0x1.38f0eb94d5cf2p-49","0x1.ea6df220ddab9p-51","0x1.4501313085e8dp-53","0x1.3faea3bd579d4p-56","0x1.5ba30c69a6f62p-14","-0x1.53c87d62b2455p-14","-0x1.f74537cda7da4p-17","-0x1.2bfe2c2b43783p-19","0x1.87f41590f0a31p-53","-0x1.b5c0865094f86p-53","-0x1.9b5d5f80fc37cp-55","-0x1.2a84b63b5b43bp-57","-0x1.0df5d7a6bd6fcp-8","0x1.13781b4c4d000p-7","0x1.258575e075510p-9","0x1.06080f007f1ecp-11","-0x1.4c24f033cb7a7p-50","0x1.00ebd63521552p-49","0x1.b563c0716b91cp-52","0x1.4aac06c12ffe4p-54","0x1.e868d56d257bfp-15","-0x1.0a49e74ef34f6p-13","-0x1.ca3201bc678c0p-16","-0x1.5cf1637f9a4c9p-18","0x1.0e5763006ce54p-53","-0x1.29910a9a50260p-52","-0x1.eca05ab73f9e1p-55","-0x1.6d711b229da13p-57","-0x1.60dc97c94b129p-11","0x1.e4ddbc8fec29fp-10","0x1.8f33339836c21p-12","0x1.122bf123ed3e7p-14","-0x1.5d756d8b18c17p-53","0x1.bb398c2d3645bp-52","0x1.4ab98e104cd98p-54","0x1.8cd4d8d980140p-57","0x1.0adb1a4bb5f21p-17","-0x1.81dd132e41707p-16","-0x1.0d9cbb1d9e26ap-18","-0x1.2c9bcc825595ap-21","0x1.868cdf174798fp-53","-0x1.6a644601c1bc3p-51","-0x1.5a12103e0247dp-53","-0x1.2eea358852a97p-55","-0x1.8d44f1543cc83p-14","0x1.55f6336627e43p-12","0x1.0ecda16260516p-14","0x1.5b9ea3e142888p-17","0x1.1d5f4b2ff984fp-55","-0x1.c4d7474f43b2dp-53","-0x1.1819eb5720421p-54","-0x1.28c476b94ec9ap-56","-0x1.9c754cfee47a4p-18","0x1.38247defcd52fp-15","0x1.57be2bccef6eap-17","0x1.4cd1249ac6a93p-19","-0x1.a70c560bfab5ap-55","0x1.3abd534433ca9p-52","0x1.5f99a8e79a02cp-54","0x1.52057fc297f3bp-56","0x1.5084e39a4334fp-14","-0x1.2177d3ab893fcp-11","-0x1.4005b14936437p-13","-0x1.364d65be560b7p-15","0x1.db176ab1e8002p-56","-0x1.a2b1fa36469dep-53","-0x1.c21626837924ap-55","-0x1.aa73020790c41p-57"]},{"index":36,"time":"0x1.31f17078d34c1p-1","controls":["0x0.0p+0","0x1.0701a8f7d198fp-7","0x1.8dfe723f36d96p-8","0x1.76ff1146b39abp-10","0x1.78be858d0e15cp-11","0x1.ca702467ee62bp-16","0x1.66bb5e0fc480ep-18","0x1.63b48c5f8a968p-20","0x1.957368e83121ep-47","-0x1.9082931807614p-52","-0x1.44628aba3e72dp-53","-0x1.2d7546e0d28b4p-55","-0x1.da0cbe8b53677p-8","0x1.8ade8f2e69a61p-9","0x1.b8bac722f1a5fp-12","0x1.4d25affc405eap-19","0x1.495313adffcb0p-51","-0x1.65493d707013cp-52","0x1.1ebbe22738fedp-54","0x1.5186e7e088d6bp-55","-0x1.1afa34494d95cp-13","0x1.14dc44807fcd4p-13","0x1.da5b2967a34f9p-16","0x1.61a5b783631f4p-18","-0x1.dd6f7054be2ffp-52","0x1.893625dba8e9cp-52","0x1.b22ce2b833e38p-54","0x1.be12ae18da30fp-56","-0x1.75d40962d17b5p-9","0x1.9f16b63c7c17dp-8","0x1.d0ef33802196fp-10","0x1.ace1479b8463cp-12","0x1.37f1a63724caep-48","-0x1.ed32552e9e6dfp-48","-0x1.b0e3556dee822p-50","-0x1.50a5496852ba8p-52","-0x1.2c0380ef66bfap-16","0x1.41cd4c55463bdp-15","0x1.124081dddd44ep-17","0x1.a069b95d98896p-20","0x1.296b269e33ffcp-50","-0x1.560ea2afb8051p-49","-0x1.39c0be6dd5aabp-51","-0x1.fdc934fbbfe82p-54","-0x1.fb5b3c64df511p-12","0x1.5a4be97b95f54p-10","0x1.12ead333e3d56p-12","0x1.56db55cb30975p-15","0x1.1a25a7ed3e729p-54","0x1.0b42a30a06791p-54","0x1.727ef5a532c25p-54","0x1.23a1456af954ep-55","-0x1.99a00734d076cp-19","0x1.266181e4ea817p-17","0x1.a01391c95d337p-20","0x1.b49706c328748p-23","0x1.da2bee5e988f5p-53","-0x1.84451b4f76d28p-51","-0x1.432d084a9d8ecp-53","-0x1.eaa2046658466p-56","-0x1.7702eeca4e20ap-15","0x1.2884b646609abp-13","0x1.b80f1dbbccae4p-16","0x1.db936bf1e923dp-19","0x1.775e4233bf441p-53","-0x1.6fe0856229750p-51","-0x1.3ebce696d5843p-53","-0x1.e53dc749d2315p-56","0x1.aa5b6b69d3043p-20","-0x1.5448bc73ebf5cp-17","-0x1.8261833afb306p-19","-0x1.7e15f0f313825p-21","-0x1.5f22804079b65p-53","0x1.f689396ab5a39p-51","0x1.0ad3b6cca22b5p-52","0x1.fc8e5dfdebecfp-55","0x1.3a3d90a182231p-16","-0x1.2fc886294c625p-13","-0x1.66601f9b1e863p-15","-0x1.6c79ba3eccff0p-17","-0x1.11083543892dfp-55","0x1.28834da978e0ap-52","0x1.7a6dfe89afc23p-54","0x1.91d1c82dacf99p-56"]},{"index":38,"time":"0x1.4a5018bb567c0p-1","controls":["0x0.0p+0","0x1.2bbcd27e8f912p-7","0x1.a077a0977ab19p-8","0x1.85b30cebdb9e4p-10","-0x1.5ed0bbe81f0a6p-16","0x1.2c55aa8e82dcep-17","0x1.826135ab49c72p-22","0x1.5a0707e1b7a96p-23","-0x1.76848d7ee5576p-51","0x1.f40618a738c94p-56","0x1.141dfdb17c74ap-56","0x1.115ca5e50a6cap-58","-0x1.fe267750d3aefp-9","0x1.b97d4be269619p-10","0x1.efd66d1c1b871p-14","-0x1.1e8f2ec576115p-14","0x1.b143455351e8fp-48","-0x1.561a90fed6422p-49","-0x1.b4638b2abb127p-52","-0x1.83c393caced6ap-55","-0x1.dbd5f628c0662p-18","0x1.71c8d1f3b0b34p-18","0x1.6e98d9e9cd7aep-20","0x1.4c1bd242ba004p-22","0x1.5ccb5f80a13d7p-53","-0x1.3cb5aced46166p-53","-0x1.05ab41626ed51p-55","-0x1.640a8db9f21d6p-58","-0x1.ce0e8b22a8637p-10","0x1.2a867fa41a85ep-8","0x1.67696ab93f4a2p-10","0x1.5a2b51f50b39ap-12","0x1.1aceaed6cc473p-49","-0x1.aeb3fdc33eff7p-49","-0x1.629f4a30dcb04p-51","-0x1.025c4e26dde68p-53","-0x1.887a7f1caf025p-23","0x1.002dc501f25ffp-21","0x1.ac16f2f1860f5p-23","0x1.2291abf6fe27ap-24","-0x1.66daf147836c0p-60","0x1.33678084036e7p-56","0x1.1fe800aa46996p-58","0x1.7b5efbfc5ea68p-61","-0x1.f36123a4650c3p-12","0x1.6261be41dae9bp-10","0x1.21ae9140180fap-12","0x1.74e65f298880fp-15","0x1.0ffc1b071f981p-51","-0x1.705b5253a67c7p-50","-0x1.2b7957e336c1dp-52","-0x1.9f4cb57162ca2p-55","0x1.e5dcea524db2ep-24","-0x1.02e3186320324p-22","0x1.e20edd44e14e7p-27","0x1.241fe675c748ep-26","-0x1.2889cf6890b44p-54","0x1.1494e5f239433p-52","0x1.0923ffe6bd6bdp-54","0x1.ad215d3b9931cp-57","-0x1.00e184824207ep-13","0x1.07a3b1947aef0p-11","0x1.e7185ceacb1e0p-14","0x1.8ffd842408ce6p-16","0x1.155ae64196fadp-53","-0x1.ff04c94424798p-52","-0x1.9098e78b56276p-54","-0x1.1737093354aabp-56","0x1.68fbdbacdd615p-24","-0x1.b7d892f0129c0p-22","-0x1.8d1037bc0577ep-24","-0x1.511ce373836f7p-26","0x1.1ddc82b679334p-56","-0x1.baec62b2bf76dp-54","-0x1.d87d9835263cdp-56","-0x1.cf35ceb502429p-58","0x1.aaa1b27abeda9p-16","-0x1.8df2a6246b9c3p-13","-0x1.d50e39756c869p-15","-0x1.e5e561a4f2348p-17","-0x1.c7df0ab80c218p-55","0x1.a784ccfb7baa2p-52","0x1.f0cb8e2094ebep-54","0x1.fa4a959153b44p-56"]},{"index":40,"time":"0x1.61f78a9abaa58p-1","controls":["0x0.0p+0","0x1.5cc06b8eedc9bp-7","0x1.bc893a9d914b7p-8","0x1.9cdc967ae3c77p-10","0x0.0p+0","0x1.0d27761df8c5bp-17","0x1.090c04cc951b1p-21","0x1.16a59c2826c0cp-22","0x0.0p+0","0x1.7e1b67f41fd82p-59","0x1.cf234f8b1c6a0p-64","0x1.d57768dd85500p-66","0x0.0p+0","0x1.5aed600526672p-14","-0x1.c29d8ac33d2aep-13","-0x1.2539f4d5dad3bp-13","0x0.0p+0","0x1.c5a1ed6aad020p-59","0x1.ea2b7a564dfcap-59","0x1.9774e49f2de79p-60","0x0.0p+0","-0x1.bb273e5f9fe25p-21","0x1.40bb7c8f247b0p-25","0x1.a067285930253p-25","0x0.0p+0","-0x1.c8dadc3f00e60p-60","-0x1.8522febfc732ap-61","0x1.62e6cf79baaeep-63","0x0.0p+0","0x1.bd4fedbb8f072p-10","0x1.8a184c4cbccefp-11","0x1.c13d5d6f18d3ap-13","0x0.0p+0","-0x1.e999bced278fbp-58","-0x1.d7c7b86bad5aep-59","-0x1.0d18b8888374fp-61","0x0.0p+0","0x1.a9dbd12df268bp-23","0x1.884d9132e2c8dp-24","0x1.369f7ae7382cap-25","0x0.0p+0","0x1.39cb8bfc63880p-60","-0x1.2ea6d1db19d9ap-60","-0x1.2dbebfebf339dp-60","0x0.0p+0","0x1.34dcbf428dc66p-16","-0x1.4bdcf974305f8p-17","-0x1.49d6b45f8f03bp-17","0x0.0p+0","-0x1.8453bd76ed4bap-62","-0x1.b913e5d4570e8p-61","-0x1.04fa94332ba16p-62","0x0.0p+0","0x1.bbd220d9c3d50p-24","0x1.fc07054613ab8p-25","0x1.5592638d29225p-26","0x0.0p+0","-0x1.51759ecc80f9cp-63","0x1.df1a27e235299p-60","-0x1.7fa37220da097p-61","0x0.0p+0","0x1.a2b52d887d1f5p-17","0x1.477deb8db8528p-17","0x1.f14c0cd11dc37p-19","0x0.0p+0","-0x1.7b5c1ed1d2267p-62","-0x1.dcd6b70e2d7aap-62","-0x1.60dc2bcac3ffbp-61","0x0.0p+0","-0x1.1a17401e506efp-29","-0x1.c6155a273217cp-29","-0x1.e101da9b7a6f4p-30","0x0.0p+0","-0x1.9374a8ebd7a42p-58","-0x1.a4bb53465f616p-60","-0x1.64543469763c0p-62","0x0.0p+0","0x1.699645466a043p-20","0x1.a61df577de456p-22","-0x1.eed29e30487d0p-26","0x0.0p+0","-0x1.ef69668713380p-64","0x1.e01a5d179ad28p-60","0x1.541ccc1895866p-61"]}]}
-          CAPDATA
-          cat > directed_rim.py <<'RIM'
-          """Directed turning of every physical corrected polar boundary, for the whole balancing bracket."""
-          import os,json
-          from pathlib import Path
-          from fractions import Fraction
-          import directed_interior_ring as b
-          from directed_interior_ring import A,g,one,zero,sq,dot,minus,times
-          def exact(value):
-              z=Fraction.from_float(float.fromhex(value))
-              return A(z.numerator)/A(z.denominator)
-          def blend(u):
-              if u==0:return zero
-              if u==1:return one
-              return one/(one+(one/u-one/(one-u)).exp())
-          def main():
-              cand=json.loads(Path('barrier-candidate.json').read_text())
-              labels=[(m,p,j) for m in range(cand['modes']+1) for p in range(2 if m else 1)
-                      for j in range(-1,cand['degree'])]
-              rows={}
-              for r in cand['rows']:
-                  rows[r['index']]=(exact(r['time']),[exact(v) for tag,v in zip(labels,r['controls']) if tag[-1]==-1])
-              st=(one,zero,zero);dx=one/640
-              for i in range(2048):st,_=g.march(*st,i*dx,dx)
-              data=b.field_at(st,A(16)/5);part=int(os.environ['SECTION']);j=24+2*part
-              t0,C0=rows[j];t1,C1=rows[j+2];delta=[v-u for u,v in zip(C0,C1)]
-              minima=[A(10)]*3;total=0;deep=0
-              def check(qa,qb,ua,ub,dp):
-                  nonlocal total,deep,minima
-                  q=g.hull(qa,qb);u=g.hull(ua,ub);t=t0+u*(t1-t0);s=g.hull(blend(ua),blend(ub))
-                  h=b.harmonics(q);U,M=b.point(data,h,1,0);V,W=b.point(data,h,0,1);VV,WW=b.point(data,h,0,2)
-                  v=b.length(V);T=times(one/v,V);D=b.normal(minus(U,times(dot(U,T),T)));vq=dot(T,VV)
-                  kg=dot(VV,D)/sq(v);den=(one-A(6)/25*t*(one-t)).sqrt()
-                  q1=(V[2]+t*(W[2]-V[2]))/den;q2=(VV[2]+t*(WW[2]-VV[2]))/den
-                  k=1
-                  for m in range(1,cand['modes']+1):
-                      co=(m*q).cos();si=(m*q).sin()
-                      ca=C0[k]+s*delta[k];cb=C0[k+1]+s*delta[k+1]
-                      q1+=m*(-ca*si+cb*co);q2-=m*m*(ca*co+cb*si);k+=2
-                  zs=q1/v;zss=(q2-vq*zs)/sq(v)
-                  gap=one-sq(zs);vals=(kg,gap,kg*gap-abs(zss))
-                  if all(x>0 for x in vals):
-                      minima=[min(a,g.lo(z)) for a,z in zip(minima,vals)];deep=max(deep,dp);total+=1;return
-                  if dp>=14:raise ValueError(('continuous rim box',part,str(qa),str(qb),str(ua),str(ub),list(map(str,vals))))
-                  if dp%3!=2:
-                      pm=(qa+qb)/2;check(qa,pm,ua,ub,dp+1);check(pm,qb,ua,ub,dp+1)
-                  else:
-                      pm=(ua+ub)/2;check(qa,qb,ua,pm,dp+1);check(qa,qb,pm,ub,dp+1)
-              N=256;D=8
-              for k in range(N):
-                  for h in range(D):
-                      check(2*A.pi()*k/N,2*A.pi()*(k+1)/N,A(h)/D,A(h+1)/D,0)
-              report={'interval':[j,j+2],'angular_period':'full','boxes':total,'extra_depth':deep,
-                      'lower_bounds':list(map(str,minima))}
-              print('DIRECTED_MOVING_CAP_RIM',json.dumps(report),flush=True)
-              Path('directed-rim.json').write_text(json.dumps(report))
-          if __name__=='__main__':main()
-          RIM
-          cat > strict_flux.py <<'WEAK'
-          """Directed arclength integral of the selected physical cap traction with an exact conormal interval."""
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin dd0ee58149a683c563f405e83ea7c2bdb30b670f
+          python - <<'PY'
+          import pathlib,json,subprocess
+          cs='dd0ee58149a683c563f405e83ea7c2bdb30b670f:topics/visible-flex-larger-amplitude/scripts/'
+          def get(p):return subprocess.check_output(['git','-C','source','show',cs+p])
+          pathlib.Path('directed_geometry.py').write_bytes(get('r1600/directed_geometry.py'))
+          for path in ('r1736/selected-endpoint-certificate.json','r1856/fixed-dirichlet-cap-source.json','r1872/whole-radial-cap-source.json'):
+              for name,body in json.loads(get(path)).items():
+                  if name=='fixed_dirichlet_cap.py':
+                      old='d=2.9430145053315812e-6;';assert body.count(old)==1
+                      body=body.replace(old,'d=float(os.environ.get("BALANCED_D","2.9430145053315812e-6"));')
+                  pathlib.Path(name).write_text(body)
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 9c8f005407fb0d9dd371d00d6471ac3eac77072d
+          git -C source show 9c8f005407fb0d9dd371d00d6471ac3eac77072d:.github/workflows/larger-6b811939-osc-frozen-metric.yml > balanced-parent.yml
+          python - <<'PY'
+          import pathlib,textwrap
+          src=pathlib.Path("balanced-parent.yml").read_text()
+          for name,tag in (("one_field","HELPERS"),("coupled","COUPLE")):
+              head="          cat > "+name+".py <<'"+tag+"'\n";tail="          "+tag+"\n"
+              assert src.count(head)==1
+              pathlib.Path(name+".py").write_text(textwrap.dedent(src.split(head)[1].split(tail)[0]))
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 85683fde60b60a67196160d1d68ec614ca0fcf3a
+          git -C source show 85683fde60b60a67196160d1d68ec614ca0fcf3a:.github/workflows/larger-6b811939-osc-frozen-metric.yml > conjugate-parent.yml
+          python - <<'PY'
+          import pathlib,textwrap
+          ys=pathlib.Path('conjugate-parent.yml').read_text()
+          h="          cat > gauss_exact.py <<'SURFACE'\n"
+          assert ys.count(h)==1
+          pathlib.Path('char_parent.py').write_text(textwrap.dedent(ys.split(h)[1].split('          SURFACE\n')[0]))
+          PY
+          cat > threshold.py <<'RATES'
+          """Fixed-metric balanced outer annulus with both true material boundary rows."""
           import json,os
           from pathlib import Path
-          from fractions import Fraction
-          from directed_rim import A,g,b,one,zero,sq,dot,minus,times,exact
-          
-          def radial_edge(raw,degree,modes):
-              coefficients=[Fraction.from_float(float.fromhex(v)) for v in raw]
-              sec=[];j=0
-              for m in range(modes+1):
-                  for p in range(2 if m else 1):
-                      ar=coefficients[j:j+degree+1];j+=degree+1
-                      assert len(ar)==degree+1
-                      sec.append((m,p,ar[0],m*ar[0]-2*sum(ar[1:])))
-              assert j==len(coefficients)
-              def conv(v):return A(v.numerator)/A(v.denominator)
-              return [(m,p,conv(h),conv(hr)) for m,p,h,hr in sec]
-          
-          def main():
-              index=int(os.environ['SECTION'])
-              row=next(r for r in json.loads(Path('flux-coefficients.json').read_text()) if r['index']==index)
-              field=next(r for r in json.loads(Path('signed-selected-fields.json').read_text()) if r['index']==index)
-              assert row['time']==field['time']
-              t=exact(row['time']);scale=(one-A(6)/25*t*(one-t)).sqrt();delta=exact(row['delta'])
-              C=radial_edge(row['centre'],row['degree'],row['modes'])
-              R=radial_edge(row['response'],row['degree'],row['modes'])
-              assert all(v[2]==0 for v in R)
-              weight=[exact(s) for s in field['coeff']]
-              # At x=16/5 all four radial Legendre factors have value one.
-              W={};j=0
-              for degree in range(4):
-                  for m in range(7):
-                      for phase in range(2 if m else 1):
-                          for axis in (0,1):
-                              key=m,phase,axis;W[key]=W.get(key,zero)+weight[j];j+=1
-              assert j==len(weight)
-              dx=one/640;state=(one,zero,zero)
-              for i in range(2048):state,_=g.march(*state,i*dx,dx)
-              data=b.field_at(state,A(16)/5);rx_over_R=-state[1]/state[0]
-              def box(q):
-                  h=b.harmonics(q)
-                  U,U1=b.point(data,h,1,0);V,V1=b.point(data,h,0,1)
-                  UV,_=b.point(data,h,1,1);VV,VV1=b.point(data,h,0,2)
-                  speed=b.length(V);T=times(1/speed,V);F=dot(U,V);G=sq(speed)
-                  nraw=minus(U,times(dot(U,T),T));nlen=b.length(nraw);n=times(1/nlen,nraw)
-                  kg=dot(VV,n)/G;dqv=dot(T,VV);dF=dot(UV,V)+dot(U,VV)
-                  zq=(V[2]+t*(V1[2]-V[2]))/scale
-                  zqq=(VV[2]+t*(VV1[2]-VV[2]))/scale
-                  zx=(U[2]+t*(U1[2]-U[2]))/scale;wr=zero
-                  trig=[(one,zero)]+[((k*q).cos(),(k*q).sin()) for k in range(1,11)]
-                  for (m,p,val,rad),(_,_,_,v) in zip(C,R):
-                      ca=trig[m][p];da=m*trig[m][1-p]*(1 if p else -1)
-                      zq+=val*da;zqq-=m*m*val*ca
-                      zx+=rx_over_R*rad*ca;wr+=rx_over_R*v*ca
-                  a=zq/speed;zz=(zqq-dqv*a)/G;Q=one-sq(a)
-                  bc=(zx-(F/G)*zq)/nlen;db=delta*wr/nlen
-                  B=bc+g.hull(-g.absolute(db),g.absolute(db))
-                  gap=Q-sq(B);gap0=Q-sq(bc)
-                  if not gap>0 or not gap0>0:return None
-                  u=v=up=vp=zero
-                  for (m,p,axis),c in W.items():
-                      val=c*trig[m][p];der=c*m*trig[m][1-p]*(1 if p else -1)
-                      if axis==0:u+=val;up+=der
-                      else:v+=val;vp+=der
-                  wn=nlen*u;wt=F/speed*u+speed*v
-                  wts=((dF/speed-F*dqv/G)*u+F/speed*up+dqv*v+speed*vp)/speed
-                  AC=(wn*zz-wt*kg*a)/Q.sqrt();BC=-wn*kg+wt*a*zz/Q
-                  eta=(bc/Q.sqrt()).asin()
-                  centre=(AC*Q.sqrt()/gap0.sqrt()+BC*bc/gap0.sqrt()+wts*eta)*speed
-                  sec=Q.sqrt()/gap.sqrt();tan=g.absolute(B)/gap.sqrt()
-                  detamax=g.absolute(db)/gap.sqrt()
-                  err=(g.absolute(AC)*sec*tan+g.absolute(BC)*sq(sec)+g.absolute(wts))*detamax*speed
-                  return centre,err,g.absolute(db),g.absolute(B),g.lo(gap)
+          import numpy as np
+          from scipy.interpolate import BarycentricInterpolator, CubicSpline
+          from scipy.sparse import diags, eye, kron, vstack, hstack, bmat, csr_matrix
+          from scipy.sparse.linalg import spsolve
+          from scipy.signal import resample
+          from coupled import Actual, Polar, cap
+
+          INNER=1.6875
+          OUTER=3.2
+
+          def dot(a,b):
+              return np.sum(a*b,axis=-1)
+
+          def rows(P,M,x,q,t):
+              p=P(x,q);m=M(x,q)
+              _,U,V,H,W,Q=p
+              E,F,G=dot(U,U),dot(U,V),dot(V,V)
+              D=E*G-F**2
+              norm=np.cross(V,U)/np.sqrt(D)[:,None]
+              neg=np.cross(m[2],m[1])/np.sqrt(D)[:,None]
+              h0,m0,n0=[dot(norm,u) for u in p[3:]]
+              h1,m1,n1=[dot(neg,u) for u in m[3:]]
+              def christ(a):
+                  u,v=dot(U,a),dot(V,a)
+                  return (G*u-F*v)/D,(E*v-F*u)/D
+              xx,qxx=christ(H);xq,qqx=christ(W);xqq,qqq=christ(Q)
+              v=np.sqrt(G);a=F/v;b=np.sqrt(E-a*a)
+              data=((1-t)*h0+t*h1,(1-t)*m0+t*m1,(1-t)*n0+t*n1,
+                    t*(1-t)*((h1-h0)*(n1-n0)-(m1-m0)**2),
+                    xq-qqq,qqx,xqq,xx-qqx,qxx,xq,
+                    b,a,v,-b*xq/v)
+              return np.stack(data)
+
+          def cap_rows(t,q,hi):
+              disk=Polar(np.array([1.]),q,4,6)
+              z=disk.origin(t,hi)
+              _,U,V,_,m,n=z[:,0]
+              E,F,G,D=[u[0] for u in (disk.E,disk.F,disk.G,disk.D)]
+              gap=1-(G*U**2-2*F*U*V+E*V**2)/D
+              if np.min(gap)<=0:raise ValueError(("invalid polar graph",t,np.min(gap)))
+              nz=np.sqrt(gap)
+              radial=cap.R;ux=cap.sol.sol(OUTER)[0];rx=-ux*radial
+              return np.stack((radial**2*n/nz,radial*rx*m/nz)),float(gap.min())
+
+          def dtheta(n):
+              indices=np.arange(n); rr=np.repeat(indices,4)
+              cc=np.stack(((indices-2)%n,(indices-1)%n,(indices+1)%n,(indices+2)%n),axis=1).ravel()
+              vals=np.tile(np.array((1.,-8.,8.,-1.))*n/(24*np.pi),n)
+              return csr_matrix((vals,(rr,cc)),shape=(n,n))
+
+          class Bridge:
+              def __init__(self,P,M,t,hi,source,phase,nr,nq):
+                  self.nr=nr;self.nq=nq
+                  self.q=q=2*np.pi*np.arange(nq)/nq
+                  self.x=x=np.linspace(INNER,OUTER,nr+1)
+                  self.dx=dx=x[1]-x[0]
+                  self.nodes=np.stack([rows(P,M,s,q,t) for s in x],axis=1)
+                  self.mid=np.stack([rows(P,M,s,q,t) for s in (x[1:]+x[:-1])/2],axis=1)
+                  capII,self.gap=cap_rows(t,q,hi)
+                  last=np.stack((self.nodes[2,-1],self.nodes[1,-1]))
+                  left=resample(source["tensor"][:,phase],nq,axis=1)
+                  right=capII-last
+                  if t in (0.,1.):
+                      if max(np.max(abs(left)),np.max(abs(right)))>2.e-6:raise ValueError(("endpoint trace",t,np.max(abs(right))))
+                      right=np.zeros_like(right)
+                  frac=np.linspace(0,1,nr+1)[:,None]
+                  self.lift=np.stack([(1-frac)*a+frac*b for a,b in zip(left,right)])
+                  n0,n1=self.nodes[2,0],self.nodes[2,-1]
+                  ratio0=(n0+left[0])/n0;ratio1=(n1+right[0])/n1
+                  if np.min(ratio0)<=0 or np.min(ratio1)<=0:raise ValueError("boundary angular chart")
+                  self.lift[0]=self.nodes[2]*np.expm1((1-frac)*np.log(ratio0)+frac*np.log(ratio1))
+                  self.frame=resample(source["position_frame"][phase],nq,axis=0)
+                  self.angular=dtheta(nq)
+                  S=eye(nr,nr+1,format="csr");T=eye(nr,nr+1,k=1,format="csr")
+                  Id=eye(nq,format="csr")
+                  self.avg=kron((S+T)/2,Id,format="csr")
+                  self.dxop=kron((T-S)/dx,Id,format="csr")
+                  self.qop=kron(eye(nr,format="csr"),self.angular,format="csr")
+                  self.keep=np.arange(nq,nr*nq)
+                  self.n=(nr-1)*nq
+              def values(self,controls):
+                  vv=self.lift.copy()
+                  vv[:,1:-1]+=controls.reshape(2,self.nr-1,self.nq)
+                  return vv
+              def evaluate(self,controls,jac):
+                  dn,dm=self.values(controls)
+                  dn=dn.ravel();dm=dm.ravel()
+                  an=self.avg@dn;am=self.avg@dm
+                  hb,mb,nb,miss,A,B,C,J,F,G=self.mid[:10].reshape(10,-1)
+                  n=nb+an;m=mb+am
+                  if np.max(n)>=-1.e-5 or np.max(self.nodes[2]+dn.reshape(self.nr+1,self.nq))>=-1.e-5: raise ValueError("angular chart")
+                  dh=(miss+2*mb*am+am**2-hb*an)/n
+                  r1=self.dxop@dn-self.qop@am-A*am-B*an+C*dh
+                  r2=self.dxop@dm-self.qop@dh-J*am-F*an+G*dh
+                  r=np.r_[r1,r2]; mat=None
+                  if jac:
+                      def diag(a):return diags(a,format='csr')
+                      V=self.avg[:,self.keep]
+                      X=self.dxop[:,self.keep]
+                      hn=diag(-(hb+dh)/n)@V
+                      hm=diag(2*m/n)@V
+                      op=diag(G)-self.qop
+                      mat=bmat([[X-diag(B)@V+diag(C)@hn,-self.qop@V-diag(A)@V+diag(C)@hm],
+                                [op@hn-diag(F)@V,X-diag(J)@V+op@hm]],format="csr")
+                  return r,mat
+              def develop(self,controls):
+                  dn,dm=self.values(controls)
+                  xs=self.x
+                  DN=CubicSpline(xs,dn);DM=CubicSpline(xs,dm)
+                  nr,nq=self.nr,self.nq
+                  pose=self.frame.copy()
+                  def rate(fields,N,M,pose):
+                      hb,mb,nb,miss=fields[:4];b,a,v,gamma=fields[10:]
+                      n=nb+N;m=mb+M
+                      h=hb+(miss+2*mb*M+M*M-hb*N)/n
+                      w=m/v;k=(h-a*w)/b
+                      X,T,V,NN=np.moveaxis(pose,1,0)
+                      def scale(w,u):return w[:,None]*u
+                      return np.stack((scale(b,T)+scale(a,V),scale(gamma,V)+scale(k,NN),
+                                      -scale(gamma,T)+scale(w,NN),-scale(k,T)-scale(w,V)),axis=1)
+                  worst=0.;fourth=0.;small=np.inf
+                  for j in range(nr+1):
+                      b,a,v,_=self.nodes[10:,j]
+                      X,T,V,NN=np.moveaxis(pose,1,0)
+                      Xx=b[:,None]*T+a[:,None]*V
+                      mer=Xx/np.hypot(a,b)[:,None]
+                      def peak(Xq):
+                          trans=(np.hypot(a,b)/(b*v))[:,None]*Xq-(a/b)[:,None]*mer
+                          e=dot(mer,mer)-1;g=dot(trans,trans)-1;f=dot(mer,trans)
+                          return float(np.max(abs(e+g)/2+np.hypot((e-g)/2,f)))
+                      freq=np.fft.fftfreq(nq,1./nq)
+                      worst=max(worst,peak(np.fft.ifft(1j*freq[:,None]*np.fft.fft(X,axis=0),axis=0).real))
+                      fourth=max(fourth,peak(self.angular@X))
+                      small=min(small,float(np.min(-(self.nodes[2,j]+dn[j]))))
+                      if j==nr:break
+                      mid=(xs[j]+xs[j+1])/2;N=DN(mid);M=DM(mid);h=self.dx
+                      k=rate(self.nodes[:,j],dn[j],dm[j],pose)
+                      l=rate(self.mid[:,j],N,M,pose+h*k/2)
+                      z=rate(self.mid[:,j],N,M,pose+h*l/2)
+                      w=rate(self.nodes[:,j+1],dn[j+1],dm[j+1],pose+h*z)
+                      pose+=h*(k+2*l+2*z+w)/6
+                  return [worst,fourth,small],pose
+
+          def run():
+              part=int(os.environ['SECTION'])
+              source=np.load('spectral-'+str(part)+'/physical-768-1.6875.npz')
+              old=np.load('previous-1/coupled-cap-shoulder.npz')
+              d=float(old['balanced']);os.environ['BALANCED_D']=str(d)
+              P,M=Actual(d,0),Actual(d,1)
+              bank=np.load('hi/holonomy-cap.npz')
+              ts=bank['time'];weights=(-1.)**np.arange(len(ts));weights[[0,-1]]*=.5
+              interp=BarycentricInterpolator(ts,bank['coeff'].reshape(len(ts),37,23),axis=0,wi=weights)
+              phases=source['t']; reports=[]
+              for nr,nq,its,stride in ((14,96,12,8),(24,192,16,4)):
+                  for phase in range(0,len(phases),stride):
+                      t=float(phases[phase]);hi=interp(t)
+                      if t in (0.,1.):hi=np.zeros_like(hi)
+                      s=Bridge(P,M,t,hi,source,phase,nr,nq)
+                      c=np.zeros(2*s.n);r,J=s.evaluate(c,True);initial=float(abs(r).max());lm=.00003
+                      for k in range(its if t not in (0.,1.) else 0):
+                          r,J=s.evaluate(c,True);G=J.T@J;dg=np.maximum(G.diagonal(),1.e-8)
+                          step=spsolve((G+lm*diags(dg)+1.e-9*eye(len(c))).tocsc(),-J.T@r)
+                          gain=0.
+                          for frac in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125):
+                              try:rr,_=s.evaluate(c+frac*step,False)
+                              except ValueError:continue
+                              if rr@rr<r@r:c+=frac*step;gain=frac;break
+                          lm=max(1.e-9,.55*lm) if gain>=.25 else min(.1,3*lm)
+                      final=float(abs(s.evaluate(c,False)[0]).max())
+                      fine=Bridge(P,M,t,hi,source,phase,2*nr,2*nq)
+                      corr=s.values(c)-s.lift
+                      cc=resample(CubicSpline(s.x,corr,axis=1)(fine.x),2*nq,axis=2)
+                      coeff=cc[:,1:-1].ravel()
+                      error=float(abs(fine.evaluate(coeff,False)[0]).max())
+                      dev,pose=fine.develop(coeff)
+                      print('OUTER_TWO_BOUNDARIES',part,nr,nq,t,initial,final,error,dev,s.gap,flush=True)
+                      reports.append([part,nr,nq,t,initial,final,error,dev,s.gap])
+                      np.savez_compressed('controls-'+str(nr)+'-'+str(phase)+'.npz',c=c,x=s.x,q=s.q,t=t,terminal=pose)
+                      Path('outer-bridge.json').write_text(json.dumps(reports,allow_nan=False))
+          if __name__=='__main__':run()
+          RATES
+          mv threshold.py bridge_cache.py
+          cat > threshold.py <<'FLUX'
+          from numpy.polynomial.legendre import Legendre
+          from scipy.linalg import eigh
+          from bridge_cache import INNER,OUTER,Actual,Polar,cap,BarycentricInterpolator,cap_rows,resample,dot
+          import numpy as np
+          import os,json
+          from pathlib import Path
+
+          class Flux:
+              def __init__(self,P,nx,nq,c=3.014):
+                  x0,wt=np.polynomial.legendre.leggauss(nx)
+                  z=np.r_[-1.,x0,1.];x=(OUTER+INNER+(OUTER-INNER)*z)/2
+                  self.q=q=np.arange(nq)*(2*np.pi/nq)
+                  p=np.moveaxis(np.stack([P(i,q) for i in x]),0,1)
+                  _,U,V,H,M,Q=p;E,F,G=dot(U,U),dot(U,V),dot(V,V)
+                  D=E*G-F*F;N=np.cross(V,U)/np.sqrt(D)[...,None]
+                  K=(dot(N,H)*dot(N,Q)-dot(N,M)**2)/D
+                  if abs(K).max()>c*c:raise ValueError("metric itself exceeds chosen curvature bound")
+                  Ex=2*dot(H,U);Eq=2*dot(M,U)
+                  Fx=dot(H,V)+dot(U,M);Fq=dot(M,V)+dot(U,Q)
+                  Gx=2*dot(M,V);Gq=2*dot(Q,V)
+                  a=F/np.sqrt(G);b=np.sqrt(D/G)
+                  area=(OUTER-INNER)*wt[:,None]/2*(2*np.pi/nq)*np.sqrt(D[1:-1])
+                  k=K[1:-1];p0=-np.sqrt(np.maximum(k,0.))
+                  R=np.sqrt(np.where(k>0,(c+p0)**2+(k/c+p0)**2,c*c+(k/c)**2))
+                  rows=[];edge=[];l0=[]
+                  for j in range(4):
+                      Pj=Legendre.basis(j);r=Pj(z)[:,None];rx=Pj.deriv()(z)[:,None]*2/(OUTER-INNER)
+                      for m in range(7):
+                          for shift in ([0.] if m==0 else [0.,-np.pi/2]):
+                              ang=np.cos(m*q+shift);angq=-m*np.sin(m*q+shift)
+                              for dim in (0,1):
+                                  u,v=(r*ang,0.) if dim==0 else (0.,r*ang)
+                                  ux,vx=(rx*ang,0.) if dim==0 else (0.,rx*ang)
+                                  uq,vq=(r*angq,0.) if dim==0 else (0.,r*angq)
+                                  e=(u*Ex+v*Eq)/2+E*ux+F*vx
+                                  f=(u*Fx+v*Fq+E*uq+F*vq+F*ux+G*vx)/2
+                                  g=(u*Gx+v*Gq)/2+F*uq+G*vq
+                                  qg=F/G
+                                  aa=((e-2*qg*f+qg*qg*g)/(b*b))[1:-1]
+                                  bb=((f-qg*g)/np.sqrt(D))[1:-1]
+                                  cc=(g/G)[1:-1]
+                                  rows.append(np.stack((aa,bb,cc)))
+                                  l0.append(np.sum(area*p0*(aa+cc)))
+                                  wd=b*u;wl=a*u+np.sqrt(G)*v
+                                  edge.append(np.stack([np.stack((wd[i]/G[i]+(F[i]/G[i])*wl[i]/np.sqrt(D[i]),
+                                                                  -wl[i]/np.sqrt(D[i])))*
+                                                               np.sqrt(G[i])*(2*np.pi/nq)*sign
+                                                        for i,sign in ((0,-1),(-1,1))]))
+                  self.edge=np.array(edge);self.l0=np.array(l0)
+                  self.E=np.array(rows);self.area=area;self.k=k;self.p0=p0;self.c=c
+                  self.M=float(np.sum(area*R))
+                  weighed=self.E*np.sqrt(area*R)[None,None]
+                  weighed[:,1]*=np.sqrt(2)
+                  B=weighed.reshape(len(rows),-1);self.gram=B@B.T
+                  eig,vec=eigh(self.gram)
+                  active=eig>max(eig)*1.e-12
+                  self.inv=(vec[:,active]/eig[active])@vec[:,active].T
+
+              def test(self,edges,v=None):
+                  load=np.einsum("jeiq,eiq->j",self.edge,edges)-self.l0
+                  if v is None:
+                      v=self.inv@load
+                      v/=max(np.linalg.norm(v),1.e-30)
+                  A,B,C=np.einsum('j,jkxy->kxy',v,self.E)
+                  top=(A+C)/2+np.hypot((A-C)/2,B);low=(A+C)-top
+                  ell=float(v@load)
+                  def capacity(top,low):
+                      k=self.k;c=self.c;kh=np.maximum(k,0.);root=np.sqrt(kh)
+                      hyp=np.maximum(top*c+low*k/c,top*abs(k)/c-low*c)
+                      pos=np.maximum(-(top+low)*root,-top*k/c-low*c)
+                      ratio=np.divide(top*kh,low,out=np.zeros_like(k),where=low>0)
+                      crit=np.sqrt(np.maximum(ratio,0.))
+                      valid=(low>0)&(crit>=root)&(crit<=c)&(crit>0)
+                      val=-np.divide(top*kh,crit,out=np.zeros_like(k),where=crit>0)-low*crit
+                      pos=np.where(valid,np.maximum(pos,val),pos)
+                      hull=np.where(k>0,pos,hyp)-self.p0*(top+low)
+                      return float(np.sum(self.area*hull))
+                  bound=capacity(top,low) if ell>=0 else capacity(-low,-top)
+                  quadratic=np.sqrt(max(0.,self.M*(v@self.gram@v)))
+                  return [float(abs(ell)/max(1.e-30,bound)),float(abs(ell)/max(1.e-30,quadratic)),ell,bound],v
+
+          def run():
+              section=int(os.environ['SECTION'])
+              old=np.load('previous-1/coupled-cap-shoulder.npz')
+              d=float(old['balanced']);os.environ['BALANCED_D']=str(d)
+              P,M=Actual(d,0),Actual(d,1);source=np.load('spectral-'+str(section)+'/physical-768-1.6875.npz')
+              bank=np.load('hi/holonomy-cap.npz');w=(-1.)**np.arange(len(bank['time']));w[[0,-1]]*=.5
+              interp=BarycentricInterpolator(bank['time'],bank['coeff'].reshape(len(w),37,23),axis=0,wi=w)
+              C=Flux(P,27,144);D=Flux(P,49,288)
+              def edge(f,t,i,hi):
+                  q=f.q
+                  def extract(z):
+                      normal=np.cross(z[2],z[1]);normal/=np.sqrt(dot(normal,normal))[:,None]
+                      return np.stack((dot(normal,z[5]),dot(normal,z[4])))
+                  left=(1-t)*extract(P(INNER,q))+t*extract(M(INNER,q))+resample(source['tensor'][:,i],len(q),axis=1)
+                  right,_=cap_rows(t,q,hi)
+                  return np.stack((left,right))
               records=[]
-              for N in (4096,16384,65536):
-                  base=bound=zero;maxdb=maxb=zero;mingap=one
-                  for j in range(N):
-                      q=g.hull(2*A.pi()*j/N,2*A.pi()*(j+1)/N)
-                      rec=box(q)
-                      if rec is None:raise ValueError(('enclosed vertical slope at rim',index,N,j))
-                      c,e,dv,bv,gp=rec;base+=c;bound+=e
-                      maxdb=max(maxdb,dv);maxb=max(maxb,bv);mingap=min(mingap,gp)
-                  base*=2*A.pi()/N;bound*=2*A.pi()/N
-                  out=dict(index=index,N=N,centre=str(base),max_error=str(g.hi(bound)),
-                           weak_interval=[str(g.lo(base)-g.hi(bound)),str(g.hi(base)+g.hi(bound))],
-                           conormal_half_width=str(maxdb),abs_conormal=str(maxb),rim_gradient_gap=str(mingap))
-                  records.append(out);print('DIRECTED_PHYSICAL_WEAK_LOAD',json.dumps(out),flush=True)
-                  Path('outgoing-integral.json').write_text(json.dumps(records))
-          if __name__=='__main__':main()
-          WEAK
-          python -m py_compile directed_rim.py strict_flux.py
-          pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3
-      - name: Restore both signed comparison and test field arrays
+              for i,t in enumerate(source['t']):
+                  hi=interp(t)
+                  if t in (0.,1.):hi=np.zeros_like(hi)
+                  c,v=C.test(edge(C,t,i,hi))
+                  check=D.test(edge(D,t,i,hi),v)[0]
+                  best,_=D.test(edge(D,t,i,hi))
+                  records.append([float(t),c,check,best])
+                  print("BOUNDARY_SHAPE_CAPACITY",section,float(t),c,check,best,flush=True)
+              Path("boundary-flux.json").write_text(json.dumps(records,allow_nan=False))
+          if __name__=="__main__":run()
+          FLUX
+          mv threshold.py flux_module.py
+          cat > threshold.py <<'REPAIR'
+          """Change the complete physical polar height to repair the measured balanced boundary flux."""
+          from pathlib import Path
+          import os,json
+          import numpy as np
+          from scipy.linalg import cho_factor,cho_solve
+          from scipy.interpolate import BarycentricInterpolator
+          from flux_module import Flux
+          from bridge_cache import INNER,OUTER,Actual,Polar,cap,dot,resample
+
+          class CapFit:
+              def __init__(self,P,M,source,index,hi,flux,radial,degree,modes):
+                  self.flux=flux
+                  self.t=t=float(source['t'][index]);q=flux.q
+                  self.rim=Polar(np.array([1.]),q,degree,modes)
+                  y=(1+np.polynomial.legendre.leggauss(radial)[0])/2
+                  self.disk=Polar(y,q,degree,modes)
+                  self.cap0=self.disk.origin(t,hi);self.rim0=self.rim.origin(t,hi)
+                  def trace(endpoint):
+                      z=endpoint(INNER,q)
+                      normal=np.cross(z[2],z[1]);normal/=np.sqrt(dot(normal,normal))[:,None]
+                      return np.stack((dot(normal,z[5]),dot(normal,z[4])))
+                  self.inner=(1-t)*trace(P)+t*trace(M)+resample(source['tensor'][:,index],len(q),axis=1)
+                  self.cuts=[]
+              def edge(self,controls,jac=False):
+                  z=self.rim.state(self.rim0,controls)[:,0]
+                  E,F,G,D=[s[0] for s in (self.rim.E,self.rim.F,self.rim.G,self.rim.D)]
+                  U,V,m,n=z[1],z[2],z[4],z[5]
+                  hu=(G*U-F*V)/D;hv=(E*V-F*U)/D
+                  gap=1-hu*U-hv*V
+                  if gap.min()<=1.e-7:raise ValueError('cap rim gradient')
+                  r=cap.R;rx=-cap.sol.sol(OUTER)[0]*r
+                  ratio=np.array([r*r,r*rx]);nz=np.sqrt(gap)
+                  edge=np.stack((self.inner,ratio[:,None]*np.stack((n,m))/nz))
+                  if not jac:return edge,None
+                  H=self.rim.H[:,0]
+                  factor=(hu[:,None]*H[1]+hv[:,None]*H[2])/gap[:,None]
+                  A=np.stack((H[5]+n[:,None]*factor,H[4]+m[:,None]*factor))
+                  A*=ratio[:,None,None]/nz[None,:,None]
+                  return edge,A
+              def add(self,controls):
+                  edge,_=self.edge(controls)
+                  score,v=self.flux.test(edge)
+                  if score[0]>.976:
+                      signed=v*(1 if score[2]>=0 else -1)
+                      if not self.cuts or min(np.linalg.norm(z[0]-signed) for z in self.cuts)>1.e-6:
+                          self.cuts.append((signed,score[3]))
+                  return score[0]
+              def evaluate(self,c,jac=False):
+                  z=self.disk.state(self.cap0,c);p,J,phys=self.disk.res(z,jac)
+                  edge,A=self.edge(c,jac)
+                  load=np.einsum('jeiq,eiq->j',self.flux.edge,edge)-self.flux.l0
+                  rim=[];jr=[]
+                  for v,scale in self.cuts:
+                      deficit=float(v@load)/scale-.975
+                      rim.append(max(0.,deficit))
+                      if jac:
+                          if deficit>0:
+                              test=np.einsum('j,jiq->iq',v,self.flux.edge[:,1])
+                              jr.append(np.einsum('iq,iqk->k',test,A)/scale)
+                          else:jr.append(np.zeros_like(c))
+                  norm=np.sqrt(p.size);rr=np.r_[p.ravel()/norm,rim]
+                  JJ=None
+                  if jac:JJ=np.vstack([J.reshape(-1,len(c))/norm]+jr)
+                  return rr,JJ,[float(abs(p).max()),float(np.sqrt(np.mean(p*p))),*phys]
+              def solve(self,nsteps):
+                  c=np.zeros(self.disk.H.shape[-1]);initial=self.add(c)
+                  before=self.evaluate(c)[2];hist=[];lm=1.e-5
+                  if initial>.985:
+                      for k in range(nsteps):
+                          if k%3==0:self.add(c)
+                          r,A,st=self.evaluate(c,True)
+                          B=A.T@A
+                          step=cho_solve(cho_factor(B+lm*np.diag(np.maximum(np.diag(B),1.e-8))+1.e-10*np.eye(len(c))),-A.T@r)
+                          accepted=0.
+                          for frac in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125,.00390625):
+                              try:trial,_,p=self.evaluate(c+frac*step)
+                              except ValueError:continue
+                              if min(p[2:])>1.e-6 and trial@trial<r@r:
+                                  c+=frac*step;accepted=frac;break
+                          lm=max(1.e-9,.6*lm) if accepted>=.25 else min(1.e4,2.5*lm)
+                          hist.append([accepted,self.flux.test(self.edge(c)[0])[0][0],p[:2] if accepted else st[:2]])
+                  score=self.flux.test(self.edge(c)[0])[0][0]
+                  return c,[initial,before,score,self.evaluate(c)[2],hist],self.cuts
+
+          def run():
+              part=int(os.environ['SECTION'])
+              d=float(np.load('previous-1/coupled-cap-shoulder.npz')['balanced']);os.environ['BALANCED_D']=str(d)
+              P,M=Actual(d,0),Actual(d,1)
+              source=np.load('spectral-'+str(part)+'/physical-768-1.6875.npz')
+              bank=np.load('hi/holonomy-cap.npz');ww=(-1.)**np.arange(len(bank['time']));ww[[0,-1]]*=.5
+              ip=BarycentricInterpolator(bank['time'],bank['coeff'].reshape(len(ww),37,23),axis=0,wi=ww)
+              train=Flux(P,27,144);fine=Flux(P,49,288);out=[]
+              for degree,modes,ny,stride,steps in ((5,7,19,4,18),(8,10,29,2,24)):
+                  for i in range(0,len(source['t']),stride):
+                      t=float(source['t'][i]);hi=ip(t)
+                      if t in (0.,1.):hi=np.zeros_like(hi)
+                      prob=CapFit(P,M,source,i,hi,train,ny,degree,modes)
+                      c,rec,cuts=prob.solve(steps)
+                      ver=CapFit(P,M,source,i,hi,fine,2*ny+1,degree,modes)
+                      original=fine.test(ver.edge(np.zeros_like(c))[0])[0]
+                      ed,_=ver.edge(c)
+                      measured,v=fine.test(ed)
+                      # Re-run the complete finite-difference cap-independent capacity for every retained test.
+                      fixed=[fine.test(ed,vv)[0][0] for vv,scale in cuts]
+                      cap_gram=ver.evaluate(c)[2]
+                      print("CAP_REPAIR",degree,modes,t,original[0],measured[0],max(fixed,default=0.),cap_gram,flush=True)
+                      np.savez_compressed('changed-cap-'+str(degree)+'-'+str(i)+'.npz',c=c,t=t,
+                                          tests=np.array([vv for vv,sc in cuts]),objective_directions=v)
+                      out.append([degree,modes,t,rec,original,measured,fixed,cap_gram])
+                      Path('changed-cap-results.json').write_text(json.dumps(out,allow_nan=False))
+          if __name__=='__main__':run()
+          REPAIR
+          mv threshold.py cap_repair.py
+          cat > threshold.py <<'DIRICHLET'
+          """Preserve the recovered changed Dirichlet height exactly, solve its disk, and develop its true planar metric."""
+          import json,os
+          from pathlib import Path
+          import numpy as np
+          from scipy.linalg import cho_factor,cho_solve
+          from scipy.interpolate import BarycentricInterpolator
+          from scipy.integrate import cumulative_simpson
+          from cap_repair import CapFit
+          from flux_module import Flux
+          from bridge_cache import Polar,Actual,cap,dot
+
+          def labels(degree,modes):
+              return [(m,phase,j) for m in range(modes+1) for phase in range(1 if m==0 else 2)
+                      for j in range(-1,degree)]
+
+          def transfer(c,degree,modes,degree2,modes2):
+              lookup=dict(zip(labels(degree,modes),c))
+              return np.array([lookup.get(k,0.) for k in labels(degree2,modes2)])
+
+          def fit(disk,origin,c,degree,modes,iters):
+              active=np.array([i for i,tag in enumerate(labels(degree,modes)) if tag[-1]>=0])
+              lm=1.e-9; hist=[]
+              for it in range(iters):
+                  r,J,stat=disk.res(disk.state(origin,c),True)
+                  rr=r.ravel();A=J.reshape(len(rr),-1)[:,active];B=A.T@A
+                  diag=np.maximum(B.diagonal(),1.e-14)
+                  step=cho_solve(cho_factor(B+lm*np.diag(diag)), -A.T@rr)
+                  old=rr@rr;accepted=0.
+                  for g in (1.,.5,.25,.125,.0625,.03125,.015625):
+                      w=c.copy();w[active]+=g*step
+                      rn,_,sg=disk.res(disk.state(origin,w),False)
+                      if min(sg)>1.e-7 and np.sum(rn*rn)<old:
+                          c=w;accepted=g;break
+                  lm=max(2.e-13,lm*.3) if accepted>=.25 else min(1.,lm*6.)
+                  hist.append([float(abs(r).max()),accepted,lm])
+              return c,hist
+
+          def realize(t,hi,c,degree,modes,nr,nq):
+              q=2*np.pi*np.arange(nq)/nq
+              y=np.linspace(0.,1.,nr+1);r=cap.R*y
+              store=[[] for _ in range(8)]
+              for j in range(0,len(y),5):
+                  ys=y[j:j+5];g=Polar(ys,q,degree,modes)
+                  z=g.state(g.origin(t,hi),c)
+                  _,U,V,hh,_,_=z;E,F,G,D=g.E,g.F,g.G,g.D
+                  gap=1-(G*U*U-2*F*U*V+E*V*V)/D
+                  ep,fp,gp=E-U*U,F-U*V,G-V*V
+                  aa=np.sqrt(ep);bb=fp/aa;cc=np.sqrt(gp-bb*bb)
+                  rate=cc/aa*(g.ch2[0]-(E*V-F*U)/D*hh/gap)
+                  for arr,val in zip(store,(E,F,G,U,V,aa,bb,rate)):arr.append(val)
+              E,F,G,U,V,aa,bb,rate=[np.concatenate(z,axis=0) for z in store]
+              a=aa[0,0];b=bb[0,0];h=np.sqrt(G[0,0]-V[0,0]**2-b*b)
+              angle0=np.arctan2(h*np.sin(q),a*np.cos(q)+b*np.sin(q))
+              angle=angle0[None]+cumulative_simpson(rate,x=r,axis=0,initial=0.)
+              dr=np.stack((aa*np.cos(angle),aa*np.sin(angle)),axis=-1)
+              xy=cumulative_simpson(dr,x=r,axis=0,initial=0.)
+              freq=np.fft.fftfreq(nq,1./nq)
+              radial=np.concatenate((dr,U[...,None]),axis=-1)
+              def audit(xyq):
+                  angular=np.concatenate((xyq[1:]/r[1:,None,None],V[1:,...,None]),axis=-1)
+                  A=radial[1:]/np.sqrt(E[1:])[...,None]
+                  B=(angular-(F[1:]/E[1:])[...,None]*radial[1:])/np.sqrt(G[1:]-F[1:]**2/E[1:])[...,None]
+                  a=dot(A,A)-1;b=dot(A,B);c=dot(B,B)-1
+                  return float(np.max(abs((a+c)/2)+np.hypot((a-c)/2,b)))
+              spec=np.fft.ifft(1j*freq[None,:,None]*np.fft.fft(xy,axis=1),axis=1).real
+              diff=(np.roll(xy,2,axis=1)-8*np.roll(xy,1,axis=1)+8*np.roll(xy,-1,axis=1)-np.roll(xy,-2,axis=1))*(nq/(24*np.pi))
+              return [audit(spec),audit(diff)]
+
+          def run():
+              section=int(os.environ['SECTION'])
+              Pdata=np.load('previous-1/coupled-cap-shoulder.npz');d=float(Pdata['balanced'])
+              os.environ['BALANCED_D']=str(d);P,M=Actual(d,0),Actual(d,1)
+              src=np.load('spectral-'+str(section)+'/physical-768-1.6875.npz')
+              bank=np.load('hi/holonomy-cap.npz');ww=(-1.)**np.arange(len(bank['time']));ww[[0,-1]]*=.5
+              interp=BarycentricInterpolator(bank['time'],bank['coeff'].reshape(len(ww),37,23),axis=0,wi=ww)
+              flux=Flux(P,49,288);record=[]
+              for phase in range(0,len(src['t']),2):
+                  old=np.load('changed-'+str(section)+'/changed-cap-8-'+str(phase)+'.npz')
+                  t=float(src['t'][phase]);assert float(old['t'])==t
+                  c=old['c'];deg,mo=8,10
+                  if not np.any(c):continue
+                  trace={tag:float(cc) for tag,cc in zip(labels(deg,mo),c) if tag[-1]==-1}
+                  hi=interp(t)
+                  for d2,m2,ny,nq,iters in ((10,14,25,144,7),(14,20,35,192,9)):
+                      c=transfer(c,deg,mo,d2,m2);deg,mo=d2,m2
+                      y=(1+np.polynomial.legendre.leggauss(ny)[0])/2;q=2*np.pi*np.arange(nq)/nq
+                      disk=Polar(y,q,deg,mo);z0=disk.origin(t,hi)
+                      c,hist=fit(disk,z0,c,deg,mo,iters);del disk,z0
+                      for tag,cc in zip(labels(deg,mo),c):
+                          if tag[-1]==-1:assert cc==trace.get(tag,0.)
+                      ver=CapFit(P,M,src,phase,hi,flux,2*ny+1,deg,mo)
+                      ed,_=ver.edge(c);score,v=flux.test(ed)
+                      oldcuts=[flux.test(ed,w)[0][0] for w in old['tests']]
+                      stat=ver.evaluate(c)[2];del ver
+                      direct=[realize(t,hi,c,deg,mo,nr,qnum) for nr,qnum in ((48,160),(96,320))]
+                      print("FROZEN_CHANGED_DIRICHLET",phase,t,deg,mo,stat,score[0],max(oldcuts,default=0.),direct,flush=True)
+                      record.append([phase,t,deg,mo,hist,stat,score[0],oldcuts,direct])
+                      np.savez_compressed('solved-cap-'+str(deg)+'-'+str(phase)+'.npz',t=t,c=c,
+                                          tests=old['tests'],objective_direction=v)
+                      Path('dirichlet-repair-results.json').write_text(json.dumps(record,allow_nan=False))
+          if __name__=='__main__':run()
+          DIRICHLET
+          mv threshold.py dirichlet.py
+          cat > threshold.py <<'MOVIE'
+          """Construct two Darboux comparison heights with the exact repaired rim and measure the weak flux uncertainty."""
+          import json,os
+          from pathlib import Path
+          import numpy as np
+          from scipy.linalg import cho_factor,cho_solve
+          from dirichlet import labels,Polar,fit,Flux,Actual,CapFit,transfer
+          from bridge_cache import cap,OUTER,dot
+          def base(d,t):return ((1-t)*d.left+t*d.right)/np.sqrt(1-.24*t*(1-t))
+          def response(d,z,w):
+              E,F,G,D=d.E,d.F,d.G,d.D
+              def inn(u,v,a,b):
+                  return (G*u*a-F*(u*b+v*a)+E*v*b)/D
+              linear=(z[5]*w[3]+z[3]*w[5]-2*z[4]*w[4])/d.KD+2*inn(z[1],z[2],w[1],w[2])
+              quad=(w[3]*w[5]-w[4]**2)/d.KD+inn(w[1],w[2],w[1],w[2])
+              return linear,quad
+          def grid(t,c,v,deg,mode,n,m,delta):
+              y=np.r_[0.,(1+np.polynomial.legendre.leggauss(n)[0])/2,1.];q=2*np.pi*np.arange(m)/m
+              rmax=0.;lmin=np.inf;qmax=0.;pos=np.inf;neg=np.inf;sg=np.full(3,np.inf)
+              for j in range(0,len(y),4):
+                  d=Polar(y[j:j+4],q,deg,mode);z=d.state(base(d,t),c);w=d.state(np.zeros_like(z),v)
+                  r=d.res(z,False)[0];l,k=response(d,z,w)
+                  rmax=max(rmax,abs(r).max());lmin=min(lmin,l.min());qmax=max(qmax,abs(k).max())
+                  if delta:
+                      p,_,s=d.res(z+delta*w,False);n0,_,s0=d.res(z-delta*w,False)
+                      pos=min(pos,p.min());neg=min(neg,-n0.max());sg=np.minimum(sg,np.minimum(s,s0))
+              return [float(rmax),float(lmin),float(qmax)]+([float(pos),float(neg),*sg.tolist()] if delta else [])
+          def dq(v):
+              freq=np.fft.fftfreq(len(v),1./len(v))
+              return np.fft.ifft(1j*freq*np.fft.fft(v)).real
+          def flux_check(P,M,src,phase,t,c,v,delta,d,m,chosen=None,grid=(49,288)):
+              flux=Flux(P,*grid);q=flux.q;step=2*np.pi/len(q);zero=np.zeros((37,23))
+              prob=CapFit(P,M,src,phase,zero,flux,2,d,m);edges,_=prob.edge(c)
+              (ratio,_,signed_load,capacity),test=flux.test(edges,chosen)
+              pol=prob.rim;z=pol.state(base(pol,t),c);w=pol.state(np.zeros_like(z),v)
+              phi,b0=pol.rim(z).T;db=delta*pol.rim(w)[:,1]
+              assert np.max(abs(pol.rim(w)[:,0]))<1e-12
+              _,U,V,_,_,QQ=P(OUTER,q);G=dot(V,V);speed=np.sqrt(G);F=dot(U,V);Dt=dot(U,U)*G-F*F
+              T=V/speed[:,None];n=U-T*dot(U,T)[:,None];n/=np.linalg.norm(n,axis=1)[:,None]
+              k=dot(QQ,n)/G;a=dq(phi)/speed;zz=dq(a)/speed;Q=1-a*a
+              low=b0-abs(db);high=b0+abs(db)
+              if np.any(np.maximum(low*low,high*high)>=Q):return [ratio,float(np.max(abs(db))),None]
+              eta=np.arcsin(b0/np.sqrt(Q));etalo=np.arcsin(low/np.sqrt(Q));etahi=np.arcsin(high/np.sqrt(Q))
+              W=np.einsum('j,jiq->iq',test,flux.edge[:,1])
+              wt=-W[1]*np.sqrt(Dt)/(speed*step);wn=G*W[0]/(speed*step)-F*wt/np.sqrt(Dt);wt_s=dq(wt)/speed
+              A=(wn*zz-wt*k*a)/np.sqrt(Q);B=-wn*k+wt*a*zz/Q
+              E=np.maximum(abs(etalo),abs(etahi));sec=1/np.cos(E);tang=np.tan(E)
+              bound=(abs(A)*sec*tang+abs(B)*sec**2+abs(wt_s))*np.maximum(etahi-eta,eta-etalo)
+              error=float(np.sum(bound*speed*step))
+              read=float(np.sum((A/np.cos(eta)+B*np.tan(eta)+wt_s*eta)*speed*step))
+              direct=float(np.sum(W*edges[1]))
+              return [ratio,float(np.max(abs(db))),float(error/capacity),float(abs(read-direct)),float(capacity),float(signed_load),float(np.min(db))]
+          def optimize(flux,edges,initial):
+              from scipy.linalg import null_space
+              from scipy.optimize import minimize
+              vals,Z=np.linalg.eigh(flux.gram)
+              keep=vals>vals.max()*1.e-12
+              basis=Z[:,keep]/np.sqrt(vals[keep])[None,:]
+              E=flux.E.reshape(len(flux.E),-1)
+              load=np.einsum('jeiq,eiq->j',flux.edge,edges)-flux.l0
+              a=basis.T@load;xp=a/(a@a);Q=null_space(a[None,:]);off=basis@xp;L=basis@Q
+              if initial is None:y0=np.zeros(Q.shape[1])
+              else:
+                  v=initial/max(1.e-20,abs(load@initial))*np.sign(load@initial)
+                  y0=Q.T@(np.linalg.lstsq(basis,v,rcond=None)[0]-xp)
+              k=flux.k;cap=flux.c;root=np.sqrt(np.maximum(k,0.))
+              def f(y):
+                  v=off+L@y
+                  A,B,C=(v@E).reshape((3,)+k.shape);half=(A-C)/2.;eig=np.hypot(half,B)
+                  alpha=(A+C)/2.+eig;beta=(A+C)/2.-eig
+                  # Two endpoint spectra for each curvature sign.
+                  u=np.where(k>0.,-root,cap);w=np.where(k>0.,-root,k/cap)
+                  u2=np.where(k>0.,-k/cap,abs(k)/cap);w2=-cap
+                  pick=alpha*u2+beta*w2>alpha*u+beta*w
+                  u=np.where(pick,u2,u);w=np.where(pick,w2,w)
+                  ystar=np.sqrt(np.maximum(0.,np.divide(alpha*np.maximum(k,0.),beta,out=np.zeros_like(k),where=beta>0)))
+                  ok=(k>0)&(beta>0)&(ystar>=root)&(ystar<=cap)&(ystar>0)
+                  ui=np.divide(-k,ystar,out=np.zeros_like(k),where=ok)
+                  ok&=alpha*ui-beta*ystar>alpha*u+beta*w
+                  u=np.where(ok,ui,u);w=np.where(ok,-ystar,w)
+                  val=float(np.sum(flux.area*((u-flux.p0)*alpha+(w-flux.p0)*beta)))
+                  trace=(u+w)/2.-flux.p0
+                  stretch=np.divide((u-w)/2.,eig,out=np.zeros_like(eig),where=eig>1e-20)
+                  g=np.stack((trace+stretch*half,2*stretch*B,trace-stretch*half))*flux.area
+                  d=L.T@(E@g.ravel())
+                  return val,d
+              rng=np.random.default_rng(810);direction=rng.normal(size=len(y0));direction/=np.linalg.norm(direction)
+              aa=f(y0);step=1.e-6
+              fd=(f(y0+step*direction)[0]-f(y0-step*direction)[0])/(2*step)
+              discrepancy=float(abs(fd-aa[1]@direction))
+              opt=minimize(f,y0,jac=True,method='L-BFGS-B',options={'maxiter':160,'maxls':32,'ftol':1e-12,'gtol':2e-7,'maxcor':15})
+              v=off+L@opt.x
+              direct=flux.test(edges,v)[0]
+              assert abs((load@v)-1.)<1e-7 and abs(1/direct[0]-f(opt.x)[0])<1.e-7
+              return v/np.linalg.norm(v),[int(opt.nit),int(opt.nfev),float(1/aa[0]),float(direct[0]),discrepancy,str(opt.message)]
+          def run():
+              part=int(os.environ['SECTION']);dstar=float(np.load('previous-1/coupled-cap-shoulder.npz')['balanced'])
+              os.environ['BALANCED_D']=str(dstar);P,M=Actual(dstar,0),Actual(dstar,1)
+              src=np.load('spectral-'+str(part)+'/physical-768-1.6875.npz')
+              bank=json.loads(Path('flux-coefficients.json').read_text());records=[];fields=[]
+              for rr in bank:
+                  j=rr['index'];phase=j-16*part;t=float.fromhex(rr['time'])
+                  c=np.array([float.fromhex(x) for x in rr['centre']]);v=np.array([float.fromhex(x) for x in rr['response']])
+                  d=rr['degree'];m=rr['modes'];delta=float.fromhex(rr['delta']);best=None
+                  for nx,nq in ((27,144),(49,288)):
+                      flux=Flux(P,nx,nq);prob=CapFit(P,M,src,phase,np.zeros((37,23)),flux,2,d,m)
+                      edges,_=prob.edge(c);best,info=optimize(flux,edges,best)
+                      fine=flux_check(P,M,src,phase,t,c,v,delta,d,m,chosen=best,grid=(65,512))
+                      rec=[j,nx,nq,info,fine];records.append(rec);print('SIGNED_CAPACITY_DESCENT',rec,flush=True)
+                      fields.append(dict(index=j,training=[nx,nq],time=t.hex(),coeff=[float(x).hex() for x in best],audit=fine))
+                      Path('signed-descent.json').write_text(json.dumps(records,allow_nan=False))
+                      Path('signed-descent-fields.json').write_text(json.dumps(fields,allow_nan=False))
+          if __name__=='__main__':run()
+          MOVIE
+          python -m py_compile *.py
+          pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+      - name: Restore the original high elliptic-cap starting height
         run: |
-          set -euo pipefail
-          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16577930847/zip > comparison.zip
-          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16578113259/zip > tests.zip
-          echo '08d069af1b7b60e080d10849f6e8f485e3c7a71b5b5cc70f19b8971bd4ad7dbc  comparison.zip' | sha256sum -c -
-          echo 'ecb8d4837eea55264b777d2a99e489d6b65beefa8af626c30eb30a8258de5cc5  tests.zip' | sha256sum -c -
-          unzip -p comparison.zip flux-coefficients.json > flux-coefficients.json
-          unzip -p tests.zip signed-selected-fields.json > signed-selected-fields.json
-      - name: Directed full-circle integration on the actual metric
+          python - <<'PY'
+          import os,hashlib,zipfile,pathlib,subprocess,json
+          items=[[16550786233,18054,"7f8e1d2bebecca89d0063c9da94b5c9327449c84e3dab1b9d7809a0454b89ca3","previous-1","coupled-cap-shoulder"],[16568459585,48988,"3ab3d48eaf91fc3c09931956c96b4b9fcddb088085a1280380bcb683faddac1c","changed-1","changed-cap-8-0"],[16566560870,3163808,"9df0adeea09e6c5651372fb23a5453241c83ae5d282a6e0b6c48a01ee18a7cde","spectral-1","physical-768-1.6875"]]
+          for item,size,sha,d,pre in items:
+              url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
+              z=pathlib.Path(str(item)+".zip")
+              import re,time,random,xml.etree.ElementTree as ET
+              for attempt in range(4):
+                  headers=pathlib.Path('artifact-headers-'+str(item)+'.txt')
+                  args=['curl','--silent','--show-error','--location','--retry','2','--max-time','240',
+                        '--dump-header',str(headers),'--header','Authorization: Bearer '+os.environ['GH_TOKEN'],
+                        '--header','Cache-Control: no-cache','--output',str(z),'--write-out','%{http_code}',url]
+                  ans=subprocess.run(args,stdout=subprocess.PIPE,text=True)
+                  head=headers.read_text(errors='replace') if headers.exists() else ''
+                  status=ans.stdout.strip()
+                  if ans.returncode==0 and status=='200':break
+                  error=z.read_text(errors='replace')[:5000] if z.exists() and z.stat().st_size<100000 else ''
+                  try:message=json.loads(error).get('message','')
+                  except (TypeError,ValueError,AttributeError):message=''
+                  try:xmlcode=ET.fromstring(error).findtext('Code','')
+                  except ET.ParseError:xmlcode=''
+                  def numbers(field):
+                      return [int(x) for x in re.findall('(?im)^'+field+r':\s*([0-9]+)\s*$',head)]
+                  remaining=numbers('x-ratelimit-remaining');reset=numbers('x-ratelimit-reset');retry=numbers('retry-after')
+                  quota=('rate limit' in message.lower() or (remaining and remaining[-1]==0))
+                  stale=(xmlcode in ('AuthenticationFailed','ExpiredAuthenticationToken','RequestTimeTooSkewed') and
+                         any(s in error.lower() for s in ('expired','not valid in the specified time frame','time range','skew')))
+                  print('archive status',item,status,'remaining',remaining[-1:],'reset',reset[-1:],'retry',retry[-1:],
+                        'quota',bool(quota),'stale redirect',bool(stale),'response type',xmlcode[:60],flush=True)
+                  if attempt==3:raise RuntimeError(('archive failed',item,status))
+                  if quota or retry:
+                      wait=retry[-1] if retry else (max(0,reset[-1]-time.time()) if reset else 150.)
+                      if wait>3800:raise RuntimeError(('quota window too long for this retrieval',item,wait))
+                      time.sleep(max(2.,wait)+random.uniform(3.,10.))
+                  elif stale or (status in ('429','500','502','503','504','000') or ans.returncode):
+                      time.sleep(15*2**attempt+random.uniform(1.,5.))
+                  else:
+                      reason='integration permission' if 'accessible' in message.lower() else 'unspecified service rejection'
+                      raise RuntimeError(('archive HTTP refusal',item,status,reason))
+              assert z.stat().st_size==size and hashlib.sha256(z.read_bytes()).hexdigest()==sha
+              out=pathlib.Path(d);out.mkdir()
+              with zipfile.ZipFile(z) as f:
+                  assert pre+".npz" in f.namelist() and all("/" not in p for p in f.namelist())
+                  for p in f.namelist():(out/p).write_bytes(f.read(p))
+          PY
+      - name: Restore the physical central Dirichlet comparisons
+        run: |
+          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16577930847/zip > physical-brackets.zip
+          echo '08d069af1b7b60e080d10849f6e8f485e3c7a71b5b5cc70f19b8971bd4ad7dbc  physical-brackets.zip' | sha256sum -c -
+          unzip -p physical-brackets.zip flux-coefficients.json > flux-coefficients.json
+      - name: Optimize the signed pointwise capacity and test an independent grid
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(['python','-u','strict_flux.py'])
+          p=subprocess.Popen(["python","threshold.py"])
           while True:
               try: rc=p.wait(timeout=3000);break
-              except subprocess.TimeoutExpired: subprocess.run(['python','read_rules.py'],check=True)
+              except subprocess.TimeoutExpired: subprocess.run(["python","read_rules.py"],check=True)
           raise SystemExit(rc)
           PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: exact-physical-weak-integral-${{ matrix.part }}
-          path: outgoing-integral.json
+          name: signed-material-strain-witnesses-${{ matrix.part }}
+          path: |
+            signed-descent.json
+            signed-descent-fields.json
           retention-days: 30
+
