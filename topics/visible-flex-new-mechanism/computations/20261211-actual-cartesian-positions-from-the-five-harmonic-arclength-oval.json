@@ -1,0 +1,122 @@
+{
+  "deps": [],
+  "height": 1.424,
+  "pole": 1.08,
+  "start_K": -0.25,
+  "pole_curvature": 1.4904758947841807,
+  "length": 2.285732426255858,
+  "R": 0.2982,
+  "knots": [
+    0,
+    0.008,
+    0.019,
+    0.041,
+    0.078,
+    0.121,
+    0.175,
+    0.242,
+    0.319,
+    0.398,
+    0.479,
+    0.565,
+    0.652,
+    0.743,
+    0.83,
+    0.896,
+    0.948,
+    0.98,
+    1
+  ],
+  "profile_knots": [
+    0,
+    0.032,
+    0.078,
+    0.121,
+    0.175,
+    0.242,
+    0.319,
+    0.398,
+    0.479,
+    0.565,
+    0.652,
+    0.743,
+    0.83,
+    0.896,
+    0.958,
+    1
+  ],
+  "time_controls": [
+    0,
+    0.5,
+    1
+  ],
+  "schedule": [
+    {
+      "steps": 39,
+      "angles": 34,
+      "shift": 0.349,
+      "off": [
+        0.136,
+        0.477,
+        0.843
+      ],
+      "times": [
+        0,
+        0.5,
+        1
+      ],
+      "focus": 0.952,
+      "bend": 0.21,
+      "orient": 0.12,
+      "hinge": 0.017,
+      "spec": 0,
+      "threshold": 0.019,
+      "price": 2.1,
+      "mu": 0.00058,
+      "slabs": 6
+    },
+    {
+      "steps": 56,
+      "angles": 46,
+      "shift": 0.727,
+      "off": [
+        0.067,
+        0.274,
+        0.503,
+        0.719,
+        0.947
+      ],
+      "times": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "focus": 0.975,
+      "bend": 0.74,
+      "orient": 0.27,
+      "hinge": 0.006,
+      "spec": 1.6,
+      "threshold": 0.019,
+      "price": 4.7,
+      "mu": 0.000052,
+      "slabs": 16
+    }
+  ],
+  "continuation": "Use actual spatial coordinates in common material meridian arclength. Prescribe the physical two-jet from the five-mode waist at all clocks. Share J and use an anisotropic, determinant-compatible pole extremum. Spectral error, both curvatures, horizontal section tests, outward normal and vertical orientation are computed on the same positions.",
+  "perimeter_scale": 1.0477,
+  "arclength_modes": [
+    1.2862,
+    0.6673,
+    0.25,
+    0.0567,
+    0.0038
+  ],
+  "first_motion": 0.004,
+  "start_eta": 0,
+  "modes": 9,
+  "xs": [],
+  "ys": [],
+  "outer": 1.485
+}
