@@ -1,0 +1,699 @@
+name: Fit the crossing-constrained moving saddle sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-long-crossing-actual-sphere.yml]
+permissions:
+  contents: read
+jobs:
+  whole:
+    name: Fit the crossing-constrained moving saddle sphere ${{ matrix.word }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        word: ["eased","broad","joint"]
+    env:
+      OPEN_WORD: ${{ matrix.word }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      JAX_ENABLE_X64: "true"
+      XLA_FLAGS: "--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=63a97a7310ba60e341f62e8de23f40fbb0801bf8
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run the complete new parameter word
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cat > four_turn_rim.py <<'TRUE_RIM'
+          import numpy as np
+          from scipy.integrate import quad
+          from functools import lru_cache
+          TAU=2*np.pi
+          @lru_cache(None)
+          def constants(t,j):
+              gamma=-np.arcsin(.7)+(np.pi/2+np.arcsin(.7))*t
+              k=np.sin(gamma)*(-1)**j;h=np.cos(gamma);c=1/np.sqrt(1+k*k);s=k*c
+              B=np.arccos(h/np.sqrt(2));eps=.0002;S=B+eps/2;u0=B-eps/2
+              def chi(v):
+                  if v<=0:return 0.
+                  if v>=1:return 1.
+                  a=-1/v;b=-1/(1-v)
+                  if b-a>700:return 0.
+                  if a-b>700:return 1.
+                  return 1/(1+np.exp(b-a))
+              def phi(v):return u0+eps*(v-quad(chi,0.,v,epsabs=2e-14,epsrel=2e-14)[0])
+              Ic=quad(lambda v:np.cos(phi(v)),0.,1.,epsabs=2e-14,epsrel=2e-14)[0]
+              Is=quad(lambda v:np.sin(phi(v)),0.,1.,epsabs=2e-14,epsrel=2e-14)[0]
+              M=np.sin(u0)+eps*Ic
+              b=6.54/2-S/c
+              A=b+2*s*k*S+np.sqrt(2)*M*c*h
+              Z=-s*h*S+np.sqrt(2)*M*s
+              return k,h,c,s,B,S,u0,b,A,Z,M,Is,phi
+          
+          def rim(t,n):
+              q=np.arange(n)*TAU/n;X=q*(4*6.54)/TAU;Y=1.04;out=[]
+              for xx in X:
+                  j=int(np.floor(xx/6.54));x=xx-j*6.54
+                  k,h,c,s,B,S,u0,b,A,Z,M,Is,ph=constants(float(t),j)
+                  a=j*np.pi/2;e=np.array([np.cos(a),np.sin(a),0.]);f=np.array([-np.sin(a),np.cos(a),0.]);z=np.array([0.,0.,1.])
+                  if x<=b+k*Y:
+                      F=x*e-A*f+Z*z+Y*(k*f+h*z);T=e;E=k*f+h*z;N=h*f-k*z;NN=np.zeros(3);MY=np.zeros(3)
+                  elif x>=6.54-b+k*Y:
+                      x-=6.54;e,f=f,-e;k=-k;Z=-Z
+                      F=x*e-A*f+Z*z+Y*(k*f+h*z);T=e;E=k*f+h*z;N=h*f-k*z;NN=np.zeros(3);MY=np.zeros(3)
+                  else:
+                      p=(e-f)/np.sqrt(2);qq=(e+f)/np.sqrt(2);R=np.sqrt(2)*s*qq+c*h*z;D=c*h*qq-np.sqrt(2)*s*z
+                      u=c*(x-6.54/2)-s*Y;v=s*(x-6.54/2)+c*Y
+                      au=abs(u)
+                      if au<=u0:
+                          angle=u;mm=np.sin(u);aa=np.cos(u)-np.cos(u0)+.0002*Is;curv=1.
+                      else:
+                          w=np.clip((au-u0)/.0002,0.,1.);angle=np.sign(u)*ph(w)
+                          mm=np.sign(u)*(np.sin(u0)+.0002*quad(lambda zz:np.cos(ph(zz)),0.,w,epsabs=3e-14,epsrel=3e-14)[0])
+                          aa=.0002*quad(lambda zz:np.sin(ph(zz)),w,1.,epsabs=3e-14,epsrel=3e-14)[0]
+                          if w<=0:curv=1.
+                          elif w>=1:curv=0.
+                          else:
+                              a0=-1/w;b0=-1/(1-w)
+                              curv=0. if a0-b0>700 else 1. if b0-a0>700 else 1/(1+np.exp(a0-b0))
+                      F=((b+A)/np.sqrt(2)+aa)*p+v*R+mm*D
+                      W=-np.sin(angle)*p+np.cos(angle)*D
+                      T=c*W+s*R;E=-s*W+c*R;N=-np.cos(angle)*p-np.sin(angle)*D
+                      NN=s*s*curv*N;MY=-c*s*curv*N
+                  out.append([F,E,T,NN,MY])
+              return np.asarray(out).transpose(1,0,2)
+          
+          TRUE_RIM
+          test "$(git hash-object four_turn_rim.py)" = a45486b7b97a713bbf9804388d394f834f1d6793
+          cat > star_port_geometry.py <<'TRUE_GEOMETRY'
+          """Registered radial-graph data for the entire four-turn shoulder; Cartesian material coordinates."""
+          from functools import lru_cache
+          import numpy as np
+          from scipy.integrate import quad
+          import four_turn_rim as ref
+          
+          TAU=2*np.pi
+          HC=4*6.54/TAU
+          K=1/36
+          R=1.2
+          EPS=.0002
+          ez=np.array([0.,0.,1.])
+          E=np.array([[1.,0,0],[0,1.,0],[-1.,0,0],[0,-1.,0]])
+          F=np.roll(E,-1,axis=0)
+          dot=lambda x,y:(x*y).sum(axis=-1)
+          norm=lambda a:np.sqrt(dot(a,a))
+          cross=lambda a,b:a[:,0]*b[:,1]-a[:,1]*b[:,0]
+          wrap=lambda x:(x+np.pi)%TAU-np.pi
+          
+          
+          def belt(t,y,q):
+              y,q=np.broadcast_arrays(y,q);Y=y.ravel();X=(q.ravel()%TAU)*HC
+              j=np.minimum(np.floor(X/6.54).astype(int),3);x=X-j*6.54
+              const=[ref.constants(float(t),i) for i in range(4)]
+              par=lambda z:np.array([c[z] for c in const])[j]
+              k,h,c,s,B,S,u0,b,A,Z,M,Is=[par(i) for i in range(12)]
+              first=x<=b+k*Y;last=x>=6.54-b+k*Y;plane=first|last
+              jj=(j+last.astype(int))%4;e=E[jj];f=F[jj]
+              kp=np.where(last,-k,k);zp=np.where(last,-Z,Z)
+              P=(x-6.54*last)[:,None]*e+(-A+kp*Y)[:,None]*f+(zp+h*Y)[:,None]*ez
+              Ty=kp[:,None]*f+h[:,None]*ez;Tx=e.copy()
+              yy=np.zeros_like(P);xy=np.zeros_like(P);xx=np.zeros_like(P)
+              g=~plane
+              if np.any(g):
+                  ee,ff=E[j[g]],F[j[g]]
+                  p=(ee-ff)/np.sqrt(2);qq=(ee+ff)/np.sqrt(2)
+                  rr=np.sqrt(2)*s[g,None]*qq+(c[g]*h[g])[:,None]*ez
+                  dd=(c[g]*h[g])[:,None]*qq-np.sqrt(2)*s[g,None]*ez
+                  u=c[g]*(x[g]-6.54/2)-s[g]*Y[g];v=s[g]*(x[g]-6.54/2)+c[g]*Y[g]
+                  av=abs(u);angle=u.copy();mm=np.sin(u)
+                  aa=np.cos(u)-np.cos(u0[g])+EPS*Is[g];curv=np.ones(len(u))
+                  for z in np.flatnonzero(av>u0[g]):
+                      w=np.clip((av[z]-u0[g][z])/EPS,0.,1.);uf=u0[g][z]
+                      ph=const[j[g][z]][12]
+                      angle[z]=np.sign(u[z])*ph(w)
+                      mm[z]=np.sign(u[z])*(np.sin(uf)+EPS*quad(lambda t:np.cos(ph(t)),0,w)[0])
+                      aa[z]=EPS*quad(lambda t:np.sin(ph(t)),w,1.)[0]
+                      if w<=0:curv[z]=1.
+                      elif w>=1:curv[z]=0.
+                      else:curv[z]=1/(1+np.exp(np.clip(-1/w+1/(1-w),-700,700)))
+                  W=-np.sin(angle)[:,None]*p+np.cos(angle)[:,None]*dd
+                  N=-np.cos(angle)[:,None]*p-np.sin(angle)[:,None]*dd
+                  P[g]=((b[g]+A[g])/np.sqrt(2)+aa)[:,None]*p+v[:,None]*rr+mm[:,None]*dd
+                  Tx[g]=c[g,None]*W+s[g,None]*rr;Ty[g]=-s[g,None]*W+c[g,None]*rr
+                  yy[g]=(s[g]**2*curv)[:,None]*N;xy[g]=(-s[g]*c[g]*curv)[:,None]*N
+                  xx[g]=(c[g]**2*curv)[:,None]*N
+              return np.stack([P,Ty,HC*Tx,yy,HC*xy,HC**2*xx])
+          
+          
+          def height(t,hi):
+              if hi:return 4.35+.77*t
+              _,h,_,_,B,S,_,_,_,_,M,*_=ref.constants(float(t),0)
+              return 1.22+h*(S/np.sqrt(2)+1.044)+M-np.sin(B)
+          
+          
+          def primitive(r):
+              return .5*(r*np.sqrt(1-K*r*r)+np.arcsin(np.sqrt(K)*r)/np.sqrt(K))
+          
+          
+          def disk(t,s,q,hi):
+              s,q=np.broadcast_arrays(s,q);s=s.ravel();q=q.ravel()
+              r=R-s/np.sqrt(1-K*R*R)
+              for _ in range(3):
+                  r-=(primitive(r)-primitive(R)+s)/np.sqrt(1-K*r*r)
+              a=1/8+(2/9-1/8)*t;b=-K/a
+              cx=np.sin(q);cy=-np.cos(q);x=r*cx;y=r*cy
+              def comp(z,k):
+                  d=K+k*k;A=np.sqrt(1-d*z*z)
+                  return (z*A+np.arcsin(np.sqrt(d)*z)/np.sqrt(d))/2,A,-d*z/A
+              u,A,Ax=comp(x,a);v,B,By=comp(y,b)
+              z0=np.zeros_like(r);one=np.ones_like(r);stack=np.column_stack
+              P=stack([u,v,height(t,hi)+(a*x*x+b*y*y)/2])
+              px=stack([A,z0,a*x]);py=stack([z0,B,b*y])
+              pxx=stack([Ax,z0,a*one]);pyy=stack([z0,By,b*one])
+              T=px*cx[:,None]+py*cy[:,None];W=-px*cy[:,None]+py*cx[:,None]
+              rcol=r[:,None];cc=cx[:,None];ss=cy[:,None]
+              rs=-1/np.sqrt(1-K*r*r);rss=K*r/(1-K*r*r)**2
+              return np.stack([P,T*rs[:,None],rcol*W,
+                               (pxx*cc**2+pyy*ss**2)*rs[:,None]**2+T*rss[:,None],
+                               (W+rcol*(pyy-pxx)*cc*ss)*rs[:,None],
+                               rcol**2*(pxx*ss**2+pyy*cc**2)-rcol*T])
+          
+          
+          def lift(P,q):
+              base=q-np.pi/2
+              return base+wrap(np.arctan2(P[:,1],P[:,0])-base)
+          
+          
+          def inverse(hard,theta):
+              x0=np.floor((theta+np.pi/2)/(np.pi/2))*(np.pi/2)
+              lo=x0.copy();up=x0+np.pi/2
+              x=np.clip(theta+np.pi/2,lo,up)
+              for _ in range(22):
+                  z=hard(x);e=lift(z[0],x)-theta
+                  if np.max(abs(e))<2e-13:break
+                  v=cross(z[0],z[2])/np.sum(z[0,:,:2]**2,axis=-1)
+                  cand=x-e/v
+                  lo=np.where(e<0,x,lo);up=np.where(e>0,x,up)
+                  good=(cand>=lo)&(cand<=up)
+                  x=np.where(abs(e)<4e-14,x,np.where(good,cand,(lo+up)/2))
+              z=hard(x)
+              if np.max(abs(lift(z[0],x)-theta))>1.e-7:
+                  raise ValueError('registered angle inverse')
+              return z
+          
+          
+          def slopejet(z):
+              P,S,T,SS,ST,TT=z;U=P[:,:2];r=norm(U)
+              rs=dot(U,S[:,:2])/r;rt=dot(U,T[:,:2])/r
+              ths=cross(U,S)/r**2;tht=cross(U,T)/r**2
+              p=P[:,2]/r;ps=(S[:,2]-p*rs)/r;pt=(T[:,2]-p*rt)/r
+              ds=-ths/tht
+              def second(X,Y,XY,rx,ry,px,py,thx):
+                  rxy=(dot(X[:,:2],Y[:,:2])+dot(U,XY[:,:2])-rx*ry)/r
+                  txy=(cross(Y,X)+cross(U,XY))/r**2-2*ry*thx/r
+                  return (XY[:,2]-p*rxy-px*ry-py*rx)/r,txy
+              pss,tss=second(S,S,SS,rs,rs,ps,ps,ths)
+              pst,tst=second(S,T,ST,rs,rt,ps,pt,ths)
+              ptt,ttt=second(T,T,TT,rt,rt,pt,pt,tht)
+              dds=-(tss+2*ds*tst+ds**2*ttt)/tht
+              return p,ps+pt*ds,pss+2*ds*pst+ds**2*ptt+pt*dds
+          
+          
+          def integrated(z,j):
+              return sum(c*z**(2*i+j+1)/(2*i+j+1) for i,c in enumerate((1,-4,6,-4,1)))
+          
+          
+          def slope(l,L,z0,z1):
+              p0,v0,w0=z0;p1,v1,w1=z1
+              gap=p1-p0
+              if min(v0.min(),v1.min(),gap.min())<=0:raise ValueError('slope orientation')
+              r0=w0/v0;r1=-w1/v1
+              d=1/(3/L+3*(v0+v1)/gap+np.sqrt(1+r0*r0)+np.sqrt(1+r1*r1))
+              def integral(z,v,r):
+                  return v*d*(integrated(z,0)+r*d*integrated(z,1)+(.5*r*d)**2*integrated(z,2))
+              z=np.clip(l/d,0,1);zz=np.clip((L-l)/d,0,1)
+              a=(gap-integral(1.,v0,r0)-integral(1.,v1,r1))/(L-2*d*integrated(1.,0))
+              g0=integral(z,v0,r0)-a*d*integrated(z,0)
+              g1=integral(1.,v1,r1)-integral(zz,v1,r1)-a*d*(integrated(1.,0)-integrated(zz,0))
+              return (a*l+g0+g1)/gap
+          
+          
+          def features(t,l,q,L,hi):
+              l,q=np.broadcast_arrays(l,q);l=l.ravel();q=q.ravel()
+              raw=l.copy();l=np.clip(l,0,L);s=l/L;b=s**3*(10-15*s+6*s*s)
+              O=belt(t,1.04+.002*np.tanh(l/.002),q)[0]
+              I=disk(t,.002*np.tanh((l-L)/.002),q,hi)[0]
+              th=(1-b)*lift(O,q)+b*lift(I,q)
+              p0=slopejet(inverse(lambda ph:belt(t,1.04,ph),th))
+              p1=slopejet(inverse(lambda ph:disk(t,0.,ph,hi),th))
+              u=slope(l,L,p0,p1)
+              lr=(1-b)*np.log(norm(O))+b*np.log(norm(I))
+              gap=p1[0]-p0[0]
+              pb=p0[0].copy()
+              inside=((raw>=0)&(raw<=L)).astype(float)
+              for mask,fn in [(raw<0,lambda m:belt(t,1.04+raw[m],q[m])[0]),
+                              (raw>L,lambda m:disk(t,raw[m]-L,q[m],hi)[0])]:
+                  if mask.any():
+                      P=fn(mask);th[mask]=lift(P,q[mask]);lr[mask]=np.log(norm(P))
+                      pb[mask]=P[:,2]/norm(P[:,:2]);u[mask]=0.;gap[mask]=1.
+              return np.stack([s,th,pb,gap,u,lr,inside],axis=-1)
+          
+          
+          def raw_cloud(t,nq,hi):
+              q=TAU*np.arange(nq)/nq
+              pieces=[belt(t,y,q) for y in np.linspace(-1.04,1.04,7)]
+              D=[]
+              for r in np.linspace(.001,R,9):
+                  D.append(disk(t,primitive(R)-primitive(r),q,hi))
+              def posn(Z):
+                  p=np.concatenate([y[0] for y in Z])
+                  n=np.concatenate([np.cross(y[2],y[1]) for y in Z])
+                  return p,n/norm(n)[:,None]
+              b,n=posn(pieces);p,m=posn(D)
+              J=np.array([[0.,-1,0],[1.,0,0],[0,0,-1.]])
+              return np.concatenate([b,p,p@J.T]),np.concatenate([n,m,m@J.T])
+          
+          
+          def calibration():
+              err=0.
+              for t in (0.,.23,.61,1.):
+                  q=np.arange(193)*TAU/193
+                  a=belt(t,1.04,q)
+                  b=ref.rim(t,len(q))
+                  err=max(err,np.max(abs(a[0]-b[0])),np.max(abs(a[1]-b[1])),
+                          np.max(abs(a[2]/HC-b[2])),np.max(abs(a[3]-b[3])),np.max(abs(a[4]/HC-b[4])))
+              print('HARD_SOURCE_ERROR',err,flush=True)
+              assert err<1e-10
+          TRUE_GEOMETRY
+          test "$(git hash-object star_port_geometry.py)" = ac2782a287bb5d80b99775030240410f7eda7dca
+          cat > crossing.py <<'CROSSING_SOURCE'
+          """Register two actual moving saddle disks and the four-turn belt through a spherical free shoulder."""
+          import json
+          import os
+          from pathlib import Path
+          
+          import numpy as np
+          from functools import lru_cache
+          from scipy.interpolate import BSpline, CubicSpline, make_interp_spline
+          from scipy.optimize import minimize
+          from scipy.spatial import cKDTree
+          import jax
+          jax.config.update('jax_enable_x64', True)
+          import jax.numpy as j
+          
+          import star_port_geometry as g
+          
+          K=.0005
+          HEIGHT=4.795
+          DISK=1.2
+          BRUSH=.001
+          TAU=2*np.pi
+          J=np.array([[0.,-1.,0.],[1.,0.,0.],[0.,0.,-1.]])
+          WORD=os.environ['OPEN_WORD']
+          # fractions of the angular gap assigned to the two hard-port brush functions
+          CONFIG={'eased':(.22,.24,0),'broad':(.40,.30,1),'joint':(.40,.30,2)}
+          WO,WI,STYLE=CONFIG[WORD]
+          
+          
+          def disk(t,s,q):
+              s,q=np.broadcast_arrays(s,q);s=s.ravel();q=q.ravel()
+              def I1(r):
+                  return .5*(r*np.sqrt(1-K*r*r)+np.arcsin(np.sqrt(K)*r)/np.sqrt(K))
+              r=DISK-s/np.sqrt(1-K*DISK**2)
+              for _ in range(5):
+                  r-=(I1(r)-I1(DISK)+s)/np.sqrt(1-K*r*r)
+              a=.025+.075*t;b=-K/a;cx=np.sin(q);cy=-np.cos(q);x=r*cx;y=r*cy
+              def ax(z,k):
+                  d=K+k*k;v=np.sqrt(1-d*z*z)
+                  return .5*(z*v+np.arcsin(np.sqrt(d)*z)/np.sqrt(d)),v,-d*z/v
+              xx,X,Xp=ax(x,a);yy,Y,Yp=ax(y,b)
+              c=np.cos(.09+.26*t);v=np.sin(.09+.26*t)
+              R=np.array([[c,-v,0.],[v,c,0.],[0.,0.,1.]])
+              zero=np.zeros_like(r);one=np.ones_like(r);stack=np.column_stack
+              P=stack((xx,yy,HEIGHT+(a*x*x+b*y*y)/2))
+              px=stack((X,zero,a*x));py=stack((zero,Y,b*y))
+              pxx=stack((Xp,zero,a*one));pyy=stack((zero,Yp,b*one))
+              cs=cx[:,None];sn=cy[:,None];rr=r[:,None];rs=-1/np.sqrt(1-K*rr**2)
+              T=px*cs+py*sn;W=-px*sn+py*cs
+              ans=np.stack((P,T*rs,rr*W,(pxx*cs**2+pyy*sn**2)*rs**2+T*K*rr/(1-K*rr**2)**2,
+                            (W+rr*(pyy-pxx)*cs*sn)*rs,rr**2*(pxx*sn**2+pyy*cs**2)-rr*T))
+              return ans@R.T
+          
+          
+          def const(v):
+              z=np.zeros_like(v)
+              return np.stack((v,z,z,z,z,z))
+          
+          
+          def var(v,i):
+              out=const(v);out[i]=1
+              return out
+          
+          
+          def mul(a,b):
+              x,u,v,uu,uv,vv=a;y,s,t,ss,st,tt=b
+              return np.stack((x*y,u*y+x*s,v*y+x*t,uu*y+2*u*s+x*ss,
+                               uv*y+u*t+v*s+x*st,vv*y+2*v*t+x*tt))
+          
+          
+          def unary(a,f,df,ddf):
+              x,u,v,uu,uv,vv=a;y=f(x);d=df(x);d2=ddf(x)
+              return np.stack((y,d*u,d*v,d*uu+d2*u*u,d*uv+d2*u*v,d*vv+d2*v*v))
+          
+          
+          def sqrt(a):
+              return unary(a,np.sqrt,lambda x:.5/np.sqrt(x),lambda x:-.25/x**1.5)
+          
+          
+          def inverse(a):
+              return unary(a,lambda x:1/x,lambda x:-1/x**2,lambda x:2/x**3)
+          
+          
+          def arctangent(y,x):
+              # Second differential of atan2 via its complex logarithm, valid on the unwrapped local branch.
+              z=x+1j*y;p=z[1]/z[0];q=z[2]/z[0]
+              return np.stack((np.angle(z[0]),p.imag,q.imag,(z[3]/z[0]-p*p).imag,
+                               (z[4]/z[0]-p*q).imag,(z[5]/z[0]-q*q).imag))
+          
+          
+          def norm(P):
+              return sqrt(sum(mul(v,v) for v in P.transpose(2,0,1)))
+          
+          
+          def angle(P):
+              return arctangent(P[:,:,1],P[:,:,0])
+          
+          
+          def smooth(x):
+              z=np.clip(x[0],0.,1.);inside=(x[0]>0)&(x[0]<1)
+              return unary(x,lambda a:z**3*(10-15*z+6*z*z),lambda a:30*z*z*(1-z)**2*inside,
+                           lambda a:60*z*(1-z)*(1-2*z)*inside)
+          
+          
+          def compose(data,y,q):
+              # data[k,n,c] contains physical derivatives in y,q through order two.
+              P,Py,Pq,Pyy,Pyq,Pqq=data;y=y[:,:,None];q=q[:,:,None]
+              def second(i,h,k):
+                  return (Py*y[k]+Pq*q[k]+Pyy*y[i]*y[h]+Pyq*(y[i]*q[h]+q[i]*y[h])+Pqq*q[i]*q[h])
+              return np.stack((P,Py*y[1]+Pq*q[1],Py*y[2]+Pq*q[2],
+                               second(1,1,3),second(1,2,4),second(2,2,5)))
+          
+          
+          def same_azimuth(fn,Y,A):
+              target=A[0];initial=target+np.pi/2
+              lo=initial-np.pi;hi=initial+np.pi;q=initial.copy()
+              for _ in range(32):
+                  Z=fn(Y[0],q);az=angle(Z);err=(az[0]-target+np.pi)%TAU-np.pi
+                  if np.max(abs(err))<3e-13:break
+                  if az[2].min()<=0:raise ValueError('longitude orientation')
+                  lo=np.where(err<0,q,lo);hi=np.where(err>0,q,hi)
+                  new=q-err/az[2];new=np.where((new>=lo)&(new<=hi),new,.5*(lo+hi))
+                  q=np.where(abs(err)<1e-13,q,new)
+              Z=fn(Y[0],q);az=angle(Z)
+              err=(az[0]-target+np.pi)%TAU-np.pi
+              if np.max(abs(err))>1e-9:raise ValueError('longitude inverse')
+              v=az[2];Q=const(q)
+              Q[1]=(A[1]-az[1]*Y[1])/v;Q[2]=(A[2]-az[1]*Y[2])/v
+              for i,h,k in ((1,1,3),(1,2,4),(2,2,5)):
+                  Q[k]=(A[k]-az[1]*Y[k]-az[3]*Y[i]*Y[h]-az[4]*(Y[i]*Q[h]+Q[i]*Y[h])-az[5]*Q[i]*Q[h])/v
+              return compose(Z,Y,Q)
+          
+          
+          @lru_cache(maxsize=96)
+          def port_slopes(t,side):
+              theta=TAU*np.arange(769)/768-np.pi
+              th=const(theta);th[2]=1
+              X=const(np.zeros_like(theta));X[1]=1
+              fun=(lambda v,q:g.belt(t,1.04+v,q)) if side==0 else (lambda v,q:disk(t,v,q))
+              Z=same_azimuth(fun,X,th)
+              rho=norm(Z);lat=arctangent(Z[:,:,2],norm(Z[:,:,:2]))
+              if np.min(lat[1])<=0:raise ValueError('inward latitude reversal at hard rim')
+              y=rho[1]/lat[1];y[-1]=y[0]
+              sp=make_interp_spline(theta,y,k=5,bc_type='periodic');sp.extrapolate='periodic'
+              return sp
+          
+          
+          def extended_radius(t,side,r,angle_difference,theta):
+              S=port_slopes(t,side)
+              slope=unary(theta,S,S.derivative(),S.derivative(2))
+              one=const(np.ones_like(r[0]));clear=(4.98+.4*t)*one-r
+              positive=.5*(clear+sqrt(mul(clear,clear)+.000001*one))
+              # Smoothly bound the tangent extension before it overshoots the initial radius.
+              lim=mul(positive,inverse(one+positive/.45))
+              arg=mul(mul(slope,angle_difference),inverse(lim))
+              T=unary(arg,np.tanh,lambda x:1-np.tanh(x)**2,lambda x:-2*np.tanh(x)*(1-np.tanh(x)**2))
+              return r+mul(lim,T)
+          
+          
+          def pose(t,u,q):
+              u,q=np.broadcast_arrays(u,q);shape=u.shape
+              U=var(u.ravel(),1);Q=var(q.ravel(),2);one=const(np.ones_like(Q[0]))
+              a=smooth(U)
+              def tangent_gate(x,width):
+                  def d(z):return 1-np.tanh(z/width)**2
+                  return unary(x,lambda z:width*np.tanh(z/width),d,lambda z:-2*np.tanh(z/width)*d(z)/width)
+              Y=tangent_gate(U,BRUSH);S=tangent_gate(U-one,.018)
+              ob=lambda y,v:g.belt(t,1.04+y,v)
+              ib=lambda s,v:disk(t,s,v)
+              OO=compose(ob(Y[0],Q[0]),Y,Q);II=compose(ib(S[0],Q[0]),S,Q)
+              env=lambda h,Q:h+TAU*np.round((Q-np.pi/2-h)/TAU)
+              ao=angle(OO);ai=angle(II);ao[0]=env(ao[0],Q[0]);ai[0]=env(ai[0],Q[0])
+              theta=mul(one-a,ao)+mul(a,ai)
+              O=same_azimuth(ob,Y,theta);I=same_azimuth(ib,S,theta)
+              def lat(z):return arctangent(z[:,:,2],norm(z[:,:,:2]))
+              po=lat(O);pi=lat(I)
+              elev=po+mul(a,pi-po)
+              co=one-smooth(a/WO);ci=one-smooth((one-a)/WI)
+              ro=extended_radius(t,0,norm(O),elev-po,theta);ri=extended_radius(t,1,norm(I),elev-pi,theta)
+              rho=4.89*one+mul(co,ro-4.89*one)+mul(ci,ri-4.89*one)
+              cosine=lambda z:unary(z,np.cos,lambda x:-np.sin(x),lambda x:-np.cos(x))
+              sine=lambda z:unary(z,np.sin,np.cos,lambda x:-np.sin(x))
+              rr=mul(rho,cosine(elev))
+              P=np.stack((mul(rr,cosine(theta)),mul(rr,sine(theta)),mul(rho,sine(elev))),axis=-1)
+              return P.reshape((6,)+shape+(3,))
+          
+          
+          def hardness(t,n):
+              q=TAU*np.arange(n)/n
+              belt=[g.belt(t,1.04*y,q) for y in np.linspace(-1,1,7)]
+              disks=[]
+              prim=lambda r:.5*(r*np.sqrt(1-K*r*r)+np.arcsin(np.sqrt(K)*r)/np.sqrt(K))
+              for r in np.linspace(.005,DISK,9):
+                  disks.append(disk(t,prim(DISK)-prim(r),q))
+              def cloud(v):
+                  pp=np.concatenate([a[0] for a in v]);nn=np.concatenate([np.cross(a[2],a[1]) for a in v])
+                  return pp,nn/np.linalg.norm(nn,axis=-1)[:,None]
+              p,n0=cloud(belt);z,nd=cloud(disks)
+              return np.vstack((p,z,z@J.T,[[0.,0.,HEIGHT],[0.,0.,-HEIGHT]])),np.vstack((n0,nd,nd@J.T,[[0.,0.,1.],[0.,0.,-1.]]))
+          
+          
+          def check_ports():
+              q=np.arange(137)*TAU/137
+              largest=0.;h=2e-5
+              for t in (0.,.41,1.):
+                  for u,Z in [(0,g.belt(t,1.04,q)),(1,disk(t,0,q))]:
+                      P=pose(t,np.full_like(q,u),q)
+                      largest=max(largest,float(np.max(abs(P-Z))))
+                  u=.15+.7*(np.arange(19)+.3)/19;q1=q[:19]+.042
+                  P=pose(t,u,q1)
+                  for i,du,dq in [(1,h,0),(2,0,h)]:
+                      dp=(pose(t,u+du,q1+dq)[0]-pose(t,u-du,q1-dq)[0])/(2*h)
+                      if np.max(abs(dp-P[i]))>6e-4:raise ValueError('actual position derivative')
+              print('TRUE_PORT_MAX',largest,flush=True)
+              if largest>4e-8:raise ValueError('hard two-jet registration')
+          
+          
+          def btable(u,n):
+              k=3
+              T=np.r_[[0.]*(k+1),np.arange(1,n-k)/(n-k),[1.]*(k+1)]
+              b=BSpline(T,np.eye(n),k,axis=0)
+              # The physical correction and both spatial jets vanish at each material seam.
+              p=(4*u*(1-u))**3
+              d=192*u*u*(1-u)**2*(1-2*u)
+              dd=384*u*(1-u)*(1-5*u+5*u*u)
+              return np.stack((p[:,None]*b(u),d[:,None]*b(u)+p[:,None]*b(u,1),
+                               dd[:,None]*b(u)+2*d[:,None]*b(u,1)+p[:,None]*b(u,2)))
+          
+          
+          def angular(q,m):
+              f=2*np.arange(1,m+1);z=q[:,None]*f
+              return np.stack((np.c_[np.ones(len(q)),np.cos(z),np.sin(z)],
+                               np.c_[np.zeros(len(q)),-f*np.sin(z),f*np.cos(z)],
+                               np.c_[np.zeros(len(q)),-f*f*np.cos(z),-f*f*np.sin(z)]))
+          
+          
+          def hard_ratio(P,N,r):
+              # Each ordered violation exceeds z exactly when one of the two offset
+              # centers at distance r/z has a nearer point than the source point.
+              picks=[];peaks=[]
+              for p,n in zip(P,N):
+                  tree=cKDTree(p)
+                  near=tree.query(p,k=8)[1]
+                  def score(ix):
+                      d=p[ix]-p[:,None,:];ss=np.sum(d*d,axis=-1)
+                      return np.divide(2*r*abs(np.sum(d*n[:,None,:],axis=-1)),ss,
+                                       out=np.zeros_like(ss),where=ss>1e-15)
+                  ix=near
+                  for k in range(16):
+                      values=score(ix);order=np.argsort(values,axis=1)[:,-3:]
+                      ids=np.take_along_axis(ix,order,axis=1)
+                      z=np.maximum(.03,np.take_along_axis(values,order,axis=1)[:,-1])
+                      A=tree.query(p+r*n/z[:,None],k=5)[1]
+                      B=tree.query(p-r*n/z[:,None],k=5)[1]
+                      ix=np.concatenate([ids,A,B],axis=1);values=score(ix)
+                      if np.max((values.max(1)-z)/(1+z))<5e-8:break
+                  order=np.argsort(values,axis=1)[:,-3:]
+                  picks.append(np.take_along_axis(ix,order,axis=1))
+                  peaks.append(float(values.max()))
+              return np.stack(picks),peaks
+          
+          
+          class Solve:
+              def __init__(self,nt,nu,nq,nc,m):
+                  self.ts=np.linspace(0,1,nt);self.u=np.linspace(0,1,nu);self.q=TAU*np.arange(nq)/nq
+                  U,Q=np.meshgrid(self.u,self.q,indexing='ij')
+                  self.base=j.asarray(np.stack([pose(t,U,Q) for t in self.ts]))
+                  self.hard,self.hn=[j.asarray(np.stack(rows)) for rows in zip(*(hardness(t,nq) for t in self.ts))]
+                  self.du=j.asarray(btable(self.u,nc));self.dq=j.asarray(angular(self.q,m));self.jp=j.asarray(J)
+                  self.tbase=j.asarray(CubicSpline(np.linspace(0,1,4),np.eye(4),axis=0,bc_type='natural')(self.ts))
+                  self.shape=(4,nc,2*m+1,3)
+                  self.grad=jax.jit(jax.value_and_grad(self.loss))
+                  self.comp=jax.jit(self.geom)
+          
+              def geom(self,flat):
+                  cc=j.reshape(flat,self.shape)
+                  # Components are physical, with the forced half-turn represented exactly.
+                  # Horizontal components use a co-rotating e_r,e_q basis; all sine and cosine terms are free.
+                  base=self.base;der=[]
+                  q=j.asarray(self.q);er=j.stack([j.sin(q),-j.cos(q),j.zeros_like(q)],-1)
+                  et=j.stack([j.cos(q),j.sin(q),j.zeros_like(q)],-1);ez=j.tile(j.array([[0.,0.,1.]]),(len(q),1))
+                  frames=[j.stack([er,et,ez],1),j.stack([et,-er,0*ez],1),j.stack([-er,-et,0*ez],1)]
+                  for i,k in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2)):
+                      delta=0
+                      for l in range(k+1):
+                          factor=2 if k==2 and l==1 else 1
+                          coeff=j.einsum('ta,ui,qm,aimc->tuqc',self.tbase,self.du[i],self.dq[l],cc)
+                          delta=delta+factor*j.einsum('tuqc,qcd->tuqd',coeff,frames[k-l])
+                      # The fixed word holds the actual initial reference. The other two words
+                      # jointly fit the actual initial geometry and compare with its induced metric.
+                      clock=j.asarray(self.ts) if STYLE==0 else j.ones(len(self.ts))
+                      der.append(base[:,len(der)]+clock[:,None,None,None]*delta)
+                  p,u,q,uu,uq,qq=der;c=j.cross(q,u);det=j.maximum(j.sum(c*c,-1),1e-24);normal=c/j.sqrt(det)[...,None]
+                  dot=lambda x,y:j.sum(x*y,-1)
+                  E=dot(u,u);M=dot(u,q);G=dot(q,q);L=dot(normal,uu);B=dot(normal,uq);N=dot(normal,qq)
+                  H=(L*G-2*M*B+E*N)/(2*det);K=(L*N-B*B)/det
+                  curve=j.abs(H)+j.sqrt(j.maximum(H*H-K,1e-20))
+                  whole=j.concatenate([p.reshape(len(self.ts),-1,3),(p@self.jp.T).reshape(len(self.ts),-1,3),self.hard],1)
+                  nn=j.concatenate([normal.reshape(len(self.ts),-1,3),(normal@self.jp.T).reshape(len(self.ts),-1,3),self.hn],1)
+                  return p,j.stack([E,M,G],-1),curve,whole,nn
+          
+              def strain(self,F):
+                  E,M,G=F[...,0],F[...,1],F[...,2];E0,M0,G0=E[0],M[0],G[0]
+                  D=j.maximum(E0*G0-M0*M0,1e-18);e=(E-E0)/E0
+                  return j.stack((e,((M-M0)-M0*e)/j.sqrt(D),((G-G0)*E0-2*M0*(M-M0)+M0*M0*e)/D),-1)
+          
+              def loss(self,z,idx,wt):
+                  import jax.nn
+                  p,F,curv,whole,nn=self.geom(z);err=self.strain(F)
+                  # Component-wise robust metric fitting remains sensitive to the near-seam residuals.
+                  rho=lambda x:j.sqrt(1+x*x)-1
+                  ii=j.arange(len(self.ts))[:,None,None]
+                  d=whole[ii,idx]-whole[:,:,None];ds=j.sum(d*d,-1);nr=j.abs(j.sum(d*nn[:,:,None],-1))
+                  ratio=j.where(ds>1e-15,1.994*nr/j.maximum(ds,1e-15),0)
+                  original=whole[0];radius=j.sqrt(j.maximum(j.sum(original*original,-1),1e-18))
+                  zp=-g.ref.constants(0.,0)[9]+g.ref.constants(0.,0)[1]*1.04
+                  cuts=j.exp(-((j.abs(original[:,0])-.60)/.14)**4)
+                  perp=j.sqrt(j.maximum(original[:,1]**2+(original[:,2]-zp)**2,1e-18))
+                  core_guard=j.mean(cuts*jax.nn.relu(3.36-perp)**2)
+                  upper=p[0].reshape(-1,3);cup=j.exp(-((j.abs(upper[:,0])-.60)/.14)**4)
+                  up=j.sqrt(j.maximum(upper[:,1]**2+(upper[:,2]-zp)**2,1e-18))
+                  layout=(2*j.max(jax.nn.relu(radius-4.975))**2+4*core_guard+
+                          4*j.mean(cup*jax.nn.relu(3.78-up)**2))
+                  return (layout+j.mean(rho(4*err))+.04*j.mean(j.max(rho(4*err),axis=(1,2)))+
+                          wt*j.mean(rho(jax.nn.relu(.997*curv-1)))+
+                          wt*j.mean(rho(jax.nn.relu(ratio-1)))+2e-5*j.mean(z*z))
+          
+              def report(self,z):
+                  p,F,k,P,N=map(np.asarray,self.comp(j.asarray(z)))
+                  ix,roll=hard_ratio(P,N,.997)
+                  z0=-g.ref.constants(0.,0)[9]+g.ref.constants(0.,0)[1]*1.04
+                  def crossing(A):
+                      v=A[np.abs(A[:,0])<=.73]
+                      return None if not len(v) else float(np.hypot(v[:,1],v[:,2]-z0).min())
+                  err=np.asarray(self.strain(j.asarray(F)))
+                  return ix,dict(sampled_initial_crossing=[crossing(P[0]),crossing(p[0].reshape(-1,3))],
+                                 gram=np.max(abs(err),axis=(1,2)).tolist(),curvature=k.max(axis=(1,2)).tolist(),
+                                 radius=np.linalg.norm(P,axis=-1).max(axis=1).tolist(),rolling=roll,
+                                 area_upper=np.trapezoid(np.sqrt(np.maximum(F[...,0]*F[...,2]-F[...,1]**2,0)).mean(2)*TAU,self.u,axis=1).tolist())
+          
+              def fit(self,z,idx,wt,nit):
+                  def fg(X):
+                      v,g=self.grad(j.asarray(X),j.asarray(idx),wt);return float(v),np.asarray(g)
+                  obj,gr=fg(z)
+                  res=minimize(fg,z,jac=True,method='L-BFGS-B',options=dict(maxiter=nit,maxls=32,ftol=2e-13,gtol=1e-9,maxcor=12))
+                  return res.x,dict(before=obj,grad=float(np.linalg.norm(gr)),end=float(res.fun),steps=int(res.nit),reason=str(res.message))
+          
+          
+          def main():
+              g.calibration();check_ports();out=[];data={};m=3 if STYLE==0 else 5;nc=6 if STYLE<2 else 8
+              for nt,nu,nq,steps in [(5,23,32,46),(7,33,48,59)]:
+                  solver=Solve(nt,nu,nq,nc,m)
+                  if not out:z=np.zeros(np.prod(solver.shape))
+                  idx,before=solver.report(z);hist=[]
+                  weights=([.005,.05] if STYLE<2 else [.02,.12])
+                  if STYLE==0 and before['curvature'][0]>1.2:
+                      # The two fixed initial belt marks force D0>8.5, so the exact initial
+                      # world curvature above 1.2 rules out this fixed reference already.
+                      # Still run the independent finer full-movie assessment and other words.
+                      weights=[]
+                      hist.append(dict(geometry_guard='fixed initial curvature above 1.2'))
+                  for weight in weights:
+                      z,rec=solver.fit(z,idx,weight,steps);hist.append(rec);idx,after=solver.report(z)
+                  fine=Solve(2*nt-1,2*nu-1,2*nq,nc,m)
+                  _,audit=fine.report(z)
+                  row=dict(grid=[nt,nu,nq],initial=before,fit=hist,fine=audit)
+                  print('CROSSING_RESULT',json.dumps(row,allow_nan=False),flush=True);out.append(row)
+                  data['control'+str(nt)]=z
+                  Path('crossing.json').write_text(json.dumps(out,allow_nan=False)+'\n')
+                  np.savez_compressed('crossing.npz',**data)
+          
+          
+          if __name__=='__main__':
+              main()
+          CROSSING_SOURCE
+          test "$(git hash-object crossing.py)" = decc3390a1abf1dc67e2ddf8e342b30aa34f69c8
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 'jax[cpu]==0.4.38'
+          python -u crossing.py
+          wc -c crossing.json crossing.npz
+          sha256sum crossing.json crossing.npz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: long-crossing-sphere-${{ matrix.word }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/crossing.json
+            ${{ runner.temp }}/crossing.npz
+            ${{ runner.temp }}/crossing.py
+          retention-days: 90
