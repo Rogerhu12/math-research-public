@@ -13,7 +13,9 @@ def fs(q):
 
 def up(x):return np.nextafter(x,np.inf)
 def dn(x):return np.nextafter(x,-np.inf)
-def ia(s):return dn(float(s.lower())),up(float(s.upper()))
+def ia(s):
+    if not s.is_finite():raise ArithmeticError(('nonfinite scalar enclosure',str(s)))
+    return dn(float(s.lower())),up(float(s.upper()))
 def plus(x,y):return dn(x[0]+y[0]),up(x[1]+y[1])
 def minus(x,y):return dn(x[0]-y[1]),up(x[1]-y[0])
 def mult(x,y):
@@ -67,15 +69,17 @@ class Surface:
         for kn,p,rr in self.tables[:5]:
             j,v=weights(kn,p,m)
             center.append([sum(x*y for x,y in zip(v,row[j:])) for row in rr])
-        d=len(self.lab);out=[]
-        for t in range(3):
-            row=[]
+        d=len(self.lab);out=[];distance=abs(h).upper()
+        for order in range(3):
+            nr,degree,coef=self.tables[order+1]
+            low,high=ia(z);inds=[j for j in range(len(coef[0])) if float(nr[j])<=high+1e-14 and float(nr[j+degree+1])>=low-1e-14]
+            if not inds:raise ArithmeticError(('spline outside support',str(z),low,high))
+            out.append([])
             for i in range(d):
-                x=center[4][i]/math.factorial(4-t)
-                for j in range(3,t-1,-1):x=x*h+center[j][i]/math.factorial(j-t)
-                remainder=abs(h)**(5-t)*self.peak5[i]/math.factorial(5-t)
-                row.append((x+A(0,remainder.upper()))/self.w**t)
-            out.append(row)
+                size=max(abs(coef[i][j]).upper() for j in inds);err=distance*size
+                v=(center[order][i]+A(0,err.upper()))/self.w**order
+                if not v.is_finite():raise ArithmeticError(('spline row',i,order,str(z),str(m),str(self.w),str(center[order][i]),str(size),str(distance)))
+                out[-1].append(v)
         return out
     def bands(self,maxwidth):
         p=self.p
@@ -134,6 +138,7 @@ class Surface:
             for b in range(2):
                 for k in range(10):a[2][b][k]=-a[2][b][k]
             if t==0:a[2][0][0]+=fs('.315')
+            if not all(v.is_finite() for rr in a for cc in rr for v in cc):raise ArithmeticError(('Cartesian angular coefficients',str(r),str(h),str(hr),str(hrr),str(self.p.h0),list(map(str,cut)),[[str(v) for v in row] for row in self.rot]))
             out.append(a)
         return out
 
@@ -190,7 +195,7 @@ def main(iv,folder,output):
     nc=len(json.loads(path.read_text())['records'])
     coef=np.load(path.parent/('complete-chiral-hu-cap-and-metric-%02d.npz'%nc))['coefficient']
     S=Surface(lib,coef);output=Path(output);output.mkdir(parents=True,exist_ok=True);rows=[]
-    for h,n in ((.00021,901),(.000075,1501)):
+    for h,n in ((.0012,307),(.00048,661),(.00019,1201)):
         try:row=bound(S,h,n)
         except ArithmeticError as exc:
             rows.append(dict(radial=h,angles=n,failure=str(exc)));print('REFINING A DIRECTED NONREGULAR CELL',h,n,exc,flush=True);continue
