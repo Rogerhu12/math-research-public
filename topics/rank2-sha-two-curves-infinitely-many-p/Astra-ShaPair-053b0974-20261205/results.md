@@ -105,3 +105,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.649.** [Exact polynomial contents, common factors at infinity and a nonzero resultant with a prescribed inert valuation](results/R57-649.md). 分裂处的下降阶乘约化可逐系数成立。两类素数上原多项式内容均精确，首一化后的共同分母对数是3j log j+O(j)。每个大惰性p的j=(p+1)/4处两行局部不可约，整结式的p赋值恰为j。已分离无限远强制公因子和由原首位造成的额外公根。
 
 - **R57.650.** [Independent alternating groups for the two native polynomials at arbitrarily many primes in bounded intervals](results/R57-650.md). 对任意H有无穷多个有界间距的H元惰性素数簇。在每个原首位次数j=(p−3)/4，两行多项式同时不可约，联合群含2H个独立交错群。反设强制各自非零结式被原p整除，标记值在原位正赋值而在全部较早簇内素位恰为−1。
+
+- **R57.651.** [A uniform lower bound for uncancelled roots in the two actual native reductions](results/R57-651.md). 对每个惰性p在原次数同余取两行根重数，允许逐p任取代数闭包上非零系数对。组合后仅在至多Z个非零根上未消去的素数，其对数之和至多O(Z log(2Z))。证明用同一对有理级数的两层极及满秩行列式。
