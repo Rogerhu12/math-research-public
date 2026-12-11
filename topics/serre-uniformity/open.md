@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-unique-fundamental-eisenstein-p-adic-system-at-a-non-wieferich-auxiliary-level**](results/R2119-a-unique-fundamental-eisenstein-p-adic-system-at-a-non-wieferich-auxiliary-level.md) 已证明。任意 r≠±1 modp 且 v_p(r^(p−1)−1)=1 时，精确 rp² 的基本尖点型 Eisenstein p 进系统恰有一个，a_r=1、w_{p²}=1，其已选基本片整 Hecke 像为 Z_p。任意四元数理想类数均可处理，伴随权由 Hasse 不变量与另一尖点常数排除。
+
+唯一 p 进系统尚未限制原点在变化 r 分点域中的自由秩、p 类群或局部深度。不能把这一局部系数结论解释成全局新形式系数域为 Q。 把多项式对数大小的预选辅助素、唯一系统和原点统一检测联用，继续寻找实际点的全局高度约束。
+
 [**R2119-primitive-three-descent-and-three-possible-pairs-for-the-actual-b2-traces**](results/R2119-primitive-three-descent-and-three-possible-pairs-for-the-actual-b2-traces.md) 已证明。B2、3∥p+1、v₃u=0 时，两条实际形式群三分之一点的下降类在 Q₃ 都为立方，乘积精确为 κ₂^mκ_p^(−m/s)。至少一条真实迹为 3 倍点且非 9 倍点。J 整时同一对下降类至多三种，其局部范数测试成为单变量 F₃ 线性系统。
 
 仍须给同时有理点的全局障碍。若全部三次缺陷素数惰性，各满足 p 处支撑条件的候选覆盖可全部处处局部可解，不能由此线性筛普遍排除原曲线。 继续使用真实局部 CM 谱及全局三下降配对研究两条指定覆盖，并保持一般整点的可选辅助水平路线。
