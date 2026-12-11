@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-simultaneous-detection-for-each-small-cartan-discriminant-and-separation-of-the-exceptions",
+  "summary": "p≡3 mod 4、0<η≤1，在与 (·/p) 相扭的较小导子 ≤p^{1−η} 时逐域保证 p^{1−η/4} 以下至少 ⌊p^{η/7}⌋ 个同时分裂的中间指标检测素数。少量一层极点的全部实际域共用密度 ≤p^{−η⌊p^{η/7}⌋/8} 的条件。检测极少的任意固定偶数个域之积，在上述扭转下导子只能为一或 >p^{3/2−η}。",
+  "gap": "处理没有小判别式上界的单一实际域，以及确实处于稀少元组中的原点。",
+  "more": "进一步比较分母各列和同一曲线在这些素数的实际迹，避免只依靠密度。",
+  "msg": "force simultaneous detection field by field and separate even products of exceptions"
+ }
+]
