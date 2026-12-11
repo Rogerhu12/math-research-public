@@ -1,0 +1,214 @@
+name: Enclose the complete fixed-metric Gram tensors on the unresolved fourth-level radial bands
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-finish-the-full-domain-fourth-level-gram-test.yml]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  references:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Wait for the two native certificates
+        run: |
+          set -euo pipefail
+          for id in 48879277540 48881640014; do
+            until [ "$(gh api repos/Rogerhu12/math-research-public/actions/runs/$id --jq .status)" = completed ]; do sleep 50; done
+            test "$(gh api repos/Rogerhu12/math-research-public/actions/runs/$id --jq .conclusion)" = success
+          done
+  cone:
+    needs: references
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        section: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SECTION: ${{ matrix.section }}
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Read the governing changes on the whole material sphere
+        run: |
+          set -eu
+          git clone --quiet --depth=4 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=97126922dbe4be31db601999db9b5932824da4f1
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          git diff "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          git diff --quiet "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          echo "READ_HEAD $(git rev-parse origin/main)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+      - name: Reprice original radial bands, then check direct Gram only where necessary
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          gh api repos/Rogerhu12/math-research-public/git/blobs/cbf2a2cbeeaaece223ee7aceb3c0ab11d97b52d0 --jq .content | base64 -d > baseline-source.json
+          test "$(git hash-object baseline-source.json)" = cbf2a2cbeeaaece223ee7aceb3c0ab11d97b52d0
+          gh api repos/Rogerhu12/math-research-public/git/blobs/62d2c3403aee98d0f5a86554b8717cac873c4325 --jq .content | base64 -d > first-pass.yml
+          test "$(git hash-object first-pass.yml)" = 62d2c3403aee98d0f5a86554b8717cac873c4325
+          python - <<'RESTORE'
+          import pathlib,textwrap
+          raw=pathlib.Path("first-pass.yml").read_text()
+          for key,name in [('BASELINE','bootstrap.py'),('CONVEX','convex_transfer.py')]:
+              text=raw.split("<<'"+key+"'\n")[1].split("\n          "+key)[0]
+              pathlib.Path(name).write_text(textwrap.dedent(text)+"\n")
+          RESTORE
+          python bootstrap.py
+          cat > direct_refinement.py <<'DIRECT'
+          """Intersect cellwise Gram bounds and enclose the residual directly in a locally scaled frame."""
+          import ctypes,hashlib,json,os,subprocess
+          from pathlib import Path
+          import numpy as np
+          from flint import arb
+          import coupled as g
+          import convex_transfer as prev
+          
+          R0RUN=48876591644
+          PRUN=48879277540
+          SCALED_RUN=48881640014
+          R0HEAD="4b2faf120e84a9a4b38e8dd7c1b168b471d142ae"
+          PHEAD="7d023febe167cb16601d3741c42c29a8f4b4925e"
+          SHEAD="0b98ef0bd24aaecffd2b6bf5d1e731945f0252cb"
+          
+          def archived(run,head,name,file):
+              raw=subprocess.check_output(["gh","api",f"repos/Rogerhu12/math-research-public/actions/runs/{run}/artifacts?per_page=100"])
+              rows=[r for r in json.loads(raw)["artifacts"] if r["name"]==name and not r["expired"]]
+              assert len(rows)==1 and rows[0]["workflow_run"]["head_sha"]==head
+              q=rows[0];print("READ",run,q["id"],q["digest"],flush=True)
+              return json.loads(g.get_file(q["id"],q["digest"].split(":")[-1]).read(file))
+          
+          def scaled_lower():
+              cells={}
+              for k in range(4):
+                  z=archived(SCALED_RUN,SHEAD,"fine-sphere-weighted-shoulder-"+str(k),"coupled-report.json")
+                  assert z["summary"]["count"]==1056 and z["summary"]["sums"][2]==0
+                  for _,side,j,l,word in z["results"]:
+                      assert side==0
+                      cells.setdefault(j,[]).append(word[0])
+              assert len(cells)==352 and all(len(v)==12 for v in cells.values())
+              return {j:(g.exact(min(v)).sqrt()-4*arb(2372074)/10**9)**2 for j,v in cells.items()}
+          
+          ck=r"""
+          #include <math.h>
+          void fullgram(const double*A,const double*B,const double*I,long n,long nr,double s,double*out){
+            for(long j=0;j<n;j++){
+              double e=0,f=0,g=0,a=0,b=0,c=0,xx=0,xy=0,yy=0;
+              long ij=j%nr;
+              for(int k=0;k<3;k++){
+                double x=A[k*n+j],y=A[(3+k)*n+j],u=B[k*n+j],v=B[(3+k)*n+j],x0=I[k*nr+ij],y0=I[(k+3)*nr+ij];
+                e+=x*x-x0*x0;f+=x*y-x0*y0;g+=y*y-y0*y0;
+                a+=2*x*u;b+=x*v+y*u;c+=2*y*v;
+                xx+=u*u;xy+=u*v;yy+=v*v;
+              }
+              e+=a;f+=b;g+=c;
+              double l=s*s*e,m=s*f,n0=g,pl=s*s*(e+xx),pm=s*(f+xy),pn=g+yy;
+              double z=fmax(l*l+2*m*m+n0*n0,pl*pl+2*pm*pm+pn*pn);
+              if(!isfinite(z)){out[1]=1;return;}out[0]=fmax(out[0],z);
+            }
+          }
+          """
+          def machine():
+              Path("full.c").write_text(ck)
+              subprocess.run(["gcc","-std=c11","-O3","-march=native","-ffp-contract=off","-shared","-fPIC","full.c","-lm","-o","full.so"],check=True)
+              f=ctypes.CDLL("./full.so").fullgram
+              f.argtypes=[ctypes.c_void_p]*3+[ctypes.c_long,ctypes.c_long,ctypes.c_double,ctypes.c_void_p];f.restype=None
+              return f
+          
+          def sample(P,C,T,Q,tab,cz,tz,scale,op):
+              p0,p1,Y=tab;nr=len(Y);nq=Q.shape[-1]
+              A=np.zeros((6,58,141,nr))
+              A[:3,:26,:27]=P[:3]@p0.T;A[3:,:26,:27]=P[3:]@p1.T
+              A[:,:,27:]=(C@Y[:,:120].T).reshape(6,58,114,nr)
+              A=np.ascontiguousarray(A.transpose(0,3,1,2)).reshape(-1,141)
+              H=(A@T.T).reshape(6,nr,58,len(T))
+              I=np.ascontiguousarray(H[:,:,:,0]@Q[:,:58])
+              high=np.zeros((3,2))
+              for k,(Z,U) in enumerate(zip(cz,tz)):
+                  X=(Z@Y.T).reshape(6,72,129,nr)
+                  B=np.ascontiguousarray(X.transpose(0,3,1,2)).reshape(-1,129)
+                  K=(B@U.T).reshape(6,nr,72,len(U))
+                  for i in range(0,len(U),24):
+                      a=H[:,:,:,i+1:min(i+24,len(U))+1].transpose(0,3,1,2).reshape(6,-1,58)
+                      b=K[:,:,:,i:i+24].transpose(0,3,1,2).reshape(6,-1,72)
+                      na=np.ascontiguousarray(a@Q[:,:58]);nb=np.ascontiguousarray(b@Q)
+                      assert na.shape==nb.shape
+                      op(na.ctypes.data,nb.ctypes.data,I.ctypes.data,na.size//6,nr*nq,scale,high[k].ctypes.data)
+              assert not high[:,1].any()
+              return np.sqrt(high[:,0])
+          
+          def main(part):
+              slab,disk,sub=part//4,part//2%2,part%2
+              knots=g.yk if disk else g.xk
+              old=archived(R0RUN,R0HEAD,"coupled-complete-cap-enclose-"+str(part),"coupled-report.json")
+              prior=archived(PRUN,PHEAD,"fine-sphere-convex-fourth-transfer-"+str(part),"selection-certificate.json")
+              one={(j,u,v):x for j,u,v,x,pm in old["cells"]}
+              two={(j,u,v):x for j,u,v,x,e,mat in prior["records"]}
+              assert one.keys()==two.keys() and len(one)>0
+              lower=prev.old_bounds(disk)
+              saved={};recheck=[]
+              for key in one:
+                  j,u,v=key
+                  left=g.exact(knots[j]);h=g.exact(knots[j+1])-left
+                  ratio=(left+h*(u+1)/v)/(left+h*u/v) if disk and j else arb(1)
+                  b=(arb(429)/100*(g.exact(one[key])+arb(4)/10**10)+arb(2)/10**14)*ratio**2/lower[j]
+                  b0=arb(3 if disk else 38)/10**8
+                  baseline=min(float(b.upper())*1.00000001+1.e-24,float(b0)+1.e-20)
+                  pre=baseline+two[key]+1.e-19
+                  saved[key]=[pre,baseline,None,None]
+                  if pre>8.7e-7:recheck.append(key)
+              print("MERGE",part,len(recheck),len(saved),max(x[0] for x in saved.values()),flush=True)
+              if recheck:
+                  weighted=lower if disk else scaled_lower()
+                  scale=1. if disk else 4.
+                  cz,nodes,mass,anchor=prev.fourth(disk);assert mass<.001
+                  C,cm=g.corrections(disk)
+                  nt,nr,nq=prev.NT,prev.NR,prev.NQ
+                  T=g.times(slab,nt);Q=g.angles(nq)
+                  ta,tb=map(g.exact,[0,.25,.75,1][slab:slab+2])
+                  ts=[ta+(tb-ta)*(1-g.cosrow(i,nt))/2 for i in range(nt+1)]
+                  U=[];cache={}
+                  for v in nodes:
+                      a=v.tobytes()
+                      if a not in cache:
+                          prev.check_den(v);x=list(map(g.exact,v))
+                          cache[a]=np.array([list(map(g.rndv,g.card(t,x))) for t in ts])
+                      U.append(cache[a])
+                  op=machine()
+                  sec=arb(1022)/1000/((arb.pi()*68/(2*nr)).cos()*(arb.pi()*578/(2*nt)).cos()*(arb.pi()*142/(4*nq)).cos())
+                  for j,u,v in recheck:
+                      left=g.exact(knots[j]);h=g.exact(knots[j+1])-left
+                      assert h*(1 if disk else 2)/(2*g.exact(knots[-1])*v)<arb(11)/1000
+                      P,pm=g.physical_coeff(slab,disk,j,h,left)
+                      tab=g.radial_tables(disk,j,knots,h,left,u,v,nr)
+                      val=sample(P,C,T,Q,tab,cz,U,scale,op)
+                      ratio=(left+h*(u+1)/v)/(left+h*u/v) if disk and j else arb(1)
+                      q=sec*ratio**2*(g.exact(val.max())+g.exact(scale**2)*arb(75)/10**11+arb(1)/10**14)/weighted[j]
+                      bound=max(saved[j,u,v][1],float(q.upper())*1.00000001+1.e-24)
+                      saved[j,u,v][2:]=[bound,val.tolist()]
+              result=[[j,u,v,min(vv[0],vv[2]) if vv[2] is not None else vv[0],*vv] for (j,u,v),vv in saved.items()]
+              h=max(result,key=lambda r:r[3]);bad=[r for r in result if r[3]>=1.e-6]
+              summary=dict(part=part,slab=slab,disk=disk,roots=len(result),refits=len(recheck),max_relative=h[3],worst=h[:6],over_one=len(bad))
+              Path("direct-gram.json").write_text(json.dumps(dict(summary=summary,cells=result),separators=(",",":"))+"\n")
+              print("DIRECT_CONVEX_GRAM",json.dumps(summary),hashlib.sha256(Path("direct-gram.json").read_bytes()).hexdigest(),flush=True)
+          
+          if __name__=="__main__":main(int(os.environ["SECTION"]))
+          DIRECT
+          python -u direct_refinement.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fine-sphere-direct-fourth-gram-${{ matrix.section }}
+          path: ${{ runner.temp }}/direct-gram.json
+          if-no-files-found: error
