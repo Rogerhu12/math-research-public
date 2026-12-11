@@ -1,4 +1,4 @@
-name: One mixed angular metric and physical curvatures for the whole macroscopic stroke
+name: One realized mother geometry with jointly profiled even and odd full-frame curvature
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -18,8 +18,8 @@ jobs:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       WORD: ${{ matrix.word }}
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 5e96bb14563ee5f36e6ec5c409d1503772d8fa31
-      LAST_READ: 480ea6eac1efe1a4ccfcbf02c8aa91d3aee85792
+      NEW_SOURCE: 7e3518536224cf51690224e802509ef02025b58e
+      LAST_READ: 58b3aebdd699662cff6e80755ff8c14f109ae102
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -53,7 +53,7 @@ jobs:
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "shared_conformal.py"
+              assert path == "actual_mother.py"
               pathlib.Path(path).write_text(code)
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
@@ -95,16 +95,16 @@ jobs:
           import json,pathlib
           pathlib.Path("trace_global.py").write_text(json.loads(pathlib.Path("closed-source.json").read_text())["trace_global.py"])
           PY
-          python -m py_compile mixed_cap.py two_modes.py trace_global.py shared_conformal.py
+          python -m py_compile mixed_cap.py two_modes.py trace_global.py actual_mother.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3
-      - name: Jointly fit the one material metric and all actual frame curvatures
+      - name: Select an actual opposite-pair reference and develop the three material phases
         shell: bash
-        run: python shared_conformal.py
+        run: python actual_mother.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: one-common-physical-conformal-${{ matrix.word }}
+          name: one-realized-mother-joint-${{ matrix.word }}
           path: |
-            common-conformal-physical.json
-            common-conformal-and-traces.npz
+            actual-profile-results.json
+            actual-profile-physical-fields.npz
           retention-days: 30
