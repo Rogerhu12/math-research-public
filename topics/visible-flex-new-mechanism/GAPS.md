@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[同面积同总H滚动闭球全时管与像差](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md)：103个有向时胞给\(R>1.00362481,D_0≤9.93,D_1>9.98190389\)，故\(δ_E>.02595194\)。两号硬标及非凸整g仍欠。
+
 [正帽上真负鞍与双矩闭合](results/R940-a-saddle-on-the-axial-support-of-the-rolling-core-joins-two-pi-of-positive-curvature-and-admits-a-two-moment-closure.md) 以连续幅值精确固定其负Gauss质量，合法平行/缩放同时保此质量、面积、总H。17相真实回钟有限模型两号3.52419/3.46763，整时真实参数与共同g仍欠。 已知能同时盖回一套凸帽的刚性负岛仍迫刚，推进会改变边二形的等距活动负鞍。
 
 [反向闭球全管与双号](results/R940-a-reverse-rolling-sphere-has-two-flat-material-balls-one-changing-negative-plate-and-a-complete-equal-area-tube.md)仍成立。[真实面积根](results/R940-the-true-reverse-roll-area-parameters-separate-total-mean-curvature-and-a-strict-curvature-maximum-rules-out-frozen-refinement.md)上裸凸端面总平均曲率差 >2.06827530。[平领凹岛的内蕴填回](results/R940-any-isometry-of-two-convex-spheres-with-isolated-zero-total-curvature-islands-descends-to-the-true-convex-fillings.md)严排两端任意配准的精确等距及冻结趋零；没有从该门推出一次1 ppm数值。下一实物须把负曲率直接接入正帽，或改变凸填回假设。 两标半径1.34、整时等面积与等两号曲率总质量保留。对整个补域仅调凸体的双矩不够；任全局新解须直接核验三Gram和固定输入精化。
