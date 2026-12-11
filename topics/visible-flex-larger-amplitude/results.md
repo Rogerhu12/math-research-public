@@ -79,3 +79,5 @@
 - [R2109](results/R2109-independent-rotation-fields-on-the-fixed-finite-sphere.md) Independent closed potentials at four phases estimate a necessary derivative change near .000135 at t=.25, and separate cancellation tests detect underintegration.
 
 - [R2113](results/R2113-a-two-sided-seam-fit-on-the-fixed-initial-metric.md) On the unchanged R2118 initial metric, three end-biased angular spline spaces reduce the independent terminal maximum from .31608 to .05503 ppm and the t=.40625 maximum from .31709 to .11666 ppm.
+
+- [R2117](results/R2117-the-second-order-total-mean-curvature-test-for-a-common-metric.md) A second-order remainder for corrected total mean curvature gives common-metric constraints linear in the target. On the finite sphere sixteen measured discrepancies reach about 5.18e−8.

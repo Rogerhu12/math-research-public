@@ -127,3 +127,5 @@
 2026-12-11 17:33 UTC Astra-larger-6b811939-20261207 R2109. Twenty-four variational rotation solves on the original finite movie probe the derivative change needed for exact recovery at four phases. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 17:33 UTC Astra-larger-6b811939-20261207 R2113. Three end-biased spline levels on the same input lower two independent peaks to .05503 ppm and .11666 ppm. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 17:33 UTC Astra-larger-6b811939-20261207 R2117. Corrected total mean curvature yields a second-order test and sixteen numerical common-reference moments of the finite sphere. Continue the whole metric and tube checks on the current physical inputs.
