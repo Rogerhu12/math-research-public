@@ -143,6 +143,13 @@ def radial_gram_class(z,z0):
                 radial_schur_minimum=float(H.min()),radial_schur_maximum=float(H.max()))
 
 def run(actual,grid,cylinder,r,output,previous,parent,times,contact):
+    import os
+    root=Path(os.environ.get('GITHUB_WORKSPACE','.'))/'auxiliary'
+    archives=list(root.rglob('clamped-nonrigid-fifth-latitude-world-fields.npz'))
+    if archives:
+        if len(archives)!=1:raise ValueError('ambiguous recovered spatial velocity field')
+        old=json.loads((archives[0].parent/'nonrigid-spatial-latitudes-from-the-common-initial-radial-metric-and-both-foot-types.json').read_text())
+        return finite_contact_correction(actual,grid,cylinder,r,output,old,archives[0],times,contact)
     basis=DiskFields();ny=40;nu=66
     y=np.unique(np.r_[.0012,.0071,.0181,.024,.038,.054,.072,.13,.94,.958,.986,(np.arange(ny)+.384)/ny])
     u=(np.arange(nu)+.237)/nu
@@ -210,3 +217,136 @@ def run(actual,grid,cylinder,r,output,previous,parent,times,contact):
     fq=grid(29,61,.673,hot);tt=np.unique(np.r_[tw,.131,.284,.598,.848,.976,(tw[:-1]+tw[1:])/2])
     f=price(fq,tt,[(0,0.),*best],'fresh');pick=min(best,key=lambda p:merit(f[p]));rec['selected']=pick;save()
     print('FRESH NONRIGID FIFTH LATITUDE BOUNDARY VALUE MOVIES',parent,pick,f[0,0.]['peak'],f[pick]['peak'],flush=True)
+
+def finite_contact_correction(actual,grid,cylinder,r,output,old,archive,times,contact):
+    """Solve finite Lorentz constraints on genuine nonrigid clamped physical fields, exchanging real newly exposed feet."""
+    import clarabel
+    from scipy.sparse import csc_matrix
+    from scipy.linalg import eigh
+    basis=DiskFields();archive=np.load(archive);saved=archive['controls']
+    times=np.asarray(times,float);out=Path(output)
+    if not np.array_equal(archive['times'],times) or not np.array_equal(archive['knots'],basis.knots):
+        raise ValueError('the recovered fields use different material or time parameters')
+    if np.any(saved[:,0]!=0):raise ValueError('moving initial material')
+    rad=basis.keep//basis.na;ang=(basis.keep%basis.na+1)//2
+    # The two attained velocity fields are decomposed into Cartesian, frequency and radial controls.
+    centres=np.linspace(0,len(np.unique(rad))-1,5)
+    hats=np.maximum(0.,1.-np.abs(rad[:,None]-centres[None,:])/(centres[1]-centres[0]))
+    if not np.allclose(hats.sum(1),1.):raise ArithmeticError('radial decomposition')
+    bands=np.stack((ang<=1,(ang>=2)&(ang<=4),ang>=5),axis=1)
+    def dictionary(k):
+        cols=[]
+        for mode in range(2):
+            for axis in range(3):
+                for mask in bands.T:
+                    for hat in hats.T:
+                        col=np.zeros_like(saved[mode,k])
+                        col[:,axis]=saved[mode,k,:,axis]*mask*hat;cols.append(col)
+        return np.stack(cols,axis=-1)
+    allhot=[]
+    for candidate in old['fresh']:
+        for row in candidate['contacts']:allhot.extend(row)
+    # Protect both feet of every stored, independently observed peak.
+    q=grid(22,43,.462,allhot);B=basis.matrix(q);z0=actual(0.,q)
+    exposed=[]
+    nco=len(basis.keep);nc=90;coef=np.zeros((len(times),nco,3));history=[];fresh=[]
+    dest=out/'simultaneous-physical-lorentz-windows-on-the-recovered-nonrigid-latitudes.json'
+    def save():
+        tmp=dest.with_suffix('.partial')
+        tmp.write_text(json.dumps(dict(times=times.tolist(),records=history,fresh=fresh),separators=(',',':')));tmp.replace(dest)
+        np.savez_compressed(out/'five-band-physical-latitude-corrections-with-signed-foot-constraints.npz',
+                            times=times,coefficients=coef,knots=basis.knots)
+    def merit(m):
+        return m[0]+1.6*max(0.,m[1]-1.)+1.4*max(0.,m[2]-1.)+3.*max(0.,m[3])
+    def extreme(v,k):
+        return np.argsort(-np.asarray(v))[:k]
+    for k,t in enumerate(times):
+        if not t:continue
+        z=actual(float(t),q);cy=cylinder(float(t),q);C=dictionary(k)
+        W=np.stack([(block@C.reshape(nco,-1)).reshape(len(q),3,nc) for block in B],axis=1)
+        base,info=contact(z,z0,r,cy);m=base;trial=z;weights=np.zeros(nc);best=weights.copy();bestM=base.copy()
+        # Four common nonnegative debts, for singular-value error, focal, chord and cylindrical support.
+        nv=nc+4;blocks=[];rhs=[];cones=[]
+        def linear(row,scal):
+            blocks.append(-np.asarray(row,float).reshape(1,nv));rhs.append(float(scal));cones.append(clarabel.NonnegativeConeT(1))
+        def cone(index,scalar,linear_part,xyz,derivative):
+            h=np.zeros((4,nv));h[0,:nc]=linear_part;h[0,nc+index]=1.;h[1:,:nc]=derivative
+            blocks.append(-h);rhs.extend([float(scalar),*map(float,xyz)]);cones.append(clarabel.SecondOrderConeT(4))
+        lower=np.zeros(nv)
+        for j in range(nv):
+            ee=lower.copy();ee[j]=1
+            linear(ee,.16 if j<nc else 0.)
+            if j<nc:linear(-ee,.16)
+        vis=set();trace=[]
+        for it in range(5):
+            for i in extreme(info['gram_error'],38):
+                A=z[i,1:3];At=trial[i,1:3];T0=z0[i,1:3]
+                _,dirs=eigh(At@At.T,T0@T0.T)
+                for v in dirs.T:
+                    u=v@A;du=np.einsum('i,ijk->jk',v,W[i,1:3])
+                    cone(0,1.,np.zeros(nc),u,du)
+                    # Polar support at the fixed base tangent is a globally valid lower singular window for this v.
+                    b=u/np.linalg.norm(u);rr=lower.copy();rr[:nc]=b@du;rr[nc]=1.;linear(rr,b@u-1.)
+            for i in extreme(info['focal'],35):
+                A=z[i,1:3];At=trial[i,1:3]
+                G=A@A.T;ht=trial[i,3:]@info['N'][i]
+                _,dirs=eigh(ht[[0,1,1,2]].reshape(2,2),At@At.T)
+                for v in dirs.T:
+                    v=v/np.linalg.norm(v@A);s=np.array([v[0]**2,2*v[0]*v[1],v[1]**2])
+                    d=s@z[i,3:];alpha=np.linalg.solve(G,A@d);u=v@A
+                    du=np.einsum('i,ijk->jk',v,W[i,1:3])
+                    dz=np.einsum('i,ijk->jk',s,W[i,3:])-np.einsum('i,ijk->jk',alpha,W[i,1:3])
+                    cone(1,1.,2*u@du,r*(d-alpha@A),r*dz)
+            for i in extreme(info['dscore'],42):
+                jj=int(info['endpoint'][i]);key=(int(i),jj)
+                if key in vis:continue
+                vis.add(key);j=jj%len(z);sg=np.array([1.,1.,-1. if jj>=len(z) else 1.])
+                d=sg*z[j,0]-z[i,0];dsq=d@d
+                if dsq<1e-18:continue
+                dd=sg[:,None]*W[j,0]-W[i,0];A=z[i,1:3]
+                alpha=np.linalg.solve(A@A.T,A@d)
+                dz=dd-np.einsum('i,ijk->jk',alpha,W[i,1:3])
+                cone(2,1.,2*d@dd/dsq,2*r*(d-alpha@A)/dsq,2*r*dz/dsq)
+            loc=np.asarray(info['where']['material'])
+            i=int(np.argmin(np.sum((q-loc)**2,axis=1)));one=trial[i:i+1].copy()
+            own=cylinder(float(t),q[i:i+1]);sg=np.array([1.,1.,-1.])
+            def score(a):return float(own(np.concatenate((a,a*sg)))[0])
+            grad=np.zeros((3,3))
+            for j in range(3):
+                for l in range(3):
+                    step=1.5e-6*(1+np.linalg.norm(one[0,j]));dz=np.zeros_like(one);dz[0,j,l]=step
+                    grad[j,l]=(score(one+dz)-score(one-dz))/(2*step)
+            g=np.einsum('ij,ijk->k',grad,W[i,:3]);rr=lower.copy()
+            rr[:nc]=-g;rr[nc+3]=1.;linear(rr,-score(one)+g@weights)
+            settings=clarabel.DefaultSettings();settings.verbose=False;settings.max_iter=130
+            cost=np.r_[np.zeros(nc),2.,1.6,1.4,3.]
+            result=clarabel.DefaultSolver(diags(np.r_[np.full(nc,.015),np.zeros(4)],format='csc'),cost,
+                       csc_matrix(np.vstack(blocks)),np.array(rhs),cones,settings).solve()
+            if result.x is None or str(result.status) not in ('Solved','AlmostSolved'):
+                trace.append(['solver',str(result.status)]);break
+            proposal=np.array(result.x[:nc]);candidates=[]
+            for gain in (1.,.5,.25):
+                w=weights+gain*(proposal-weights)
+                new=z+np.einsum('nijk,k->nij',W,w)
+                mm,ii=contact(new,z0,r,cy);candidates.append((merit(mm),w,mm,ii,new))
+            _,weights,m,info,trial=min(candidates,key=lambda row:row[0])
+            if merit(m)<merit(bestM):best=weights.copy();bestM=m.copy()
+            ai=int(np.argmax(info['dscore'])); aj=int(info['endpoint'][ai])%len(q)
+            exposed.extend((q[np.argmax(info['gram_error'])],q[np.argmax(info['focal'])],q[ai],q[aj],np.asarray(info['where']['material'])))
+            trace.append([it,m.tolist(),bestM.tolist(),str(result.status)])
+        coef[k]=np.einsum('ijk,k->ij',C,best)
+        history.append(dict(t=float(t),base=base.tolist(),accepted=bestM.tolist(),weights=best.tolist(),iterations=trace))
+        save()
+        print('FINITE PHYSICAL LATITUDE CONES AT TIME',t,base,bestM,flush=True)
+    extras=grid(31,61,.733,[*allhot,*exposed]);freshbasis=basis.matrix(extras);fixed=actual(0.,extras)
+    testtimes=np.unique(np.r_[times,(times[:-1]+times[1:])/2,.284,.598,.848,.92534722222,.976,.99305555556])
+    for t in testtimes:
+        j=min(len(times)-2,max(0,np.searchsorted(times,t,'right')-1));v=(t-times[j])/(times[j+1]-times[j])
+        increment=np.stack([b@((1-v)*coef[j]+v*coef[j+1]) for b in freshbasis],axis=1)
+        zz=actual(float(t),extras);cy=cylinder(float(t),extras);base,_=contact(zz,fixed,r,cy)
+        mm,ii=contact(zz+increment,fixed,r,cy);i=int(np.argmax(ii['dscore']));jj=int(ii['endpoint'][i])%len(extras)
+        fresh.append(dict(t=float(t),base=base.tolist(),candidate=mm.tolist(),material=[extras[np.argmax(ii['gram_error'])].tolist(),
+                      extras[np.argmax(ii['focal'])].tolist(),extras[i].tolist(),extras[jj].tolist(),np.asarray(ii['where']['material']).tolist()]))
+        save()
+    print('INDEPENDENT WHOLE FIFTH SPHERE AFTER FINITE NONRIGID LORENTZ CORRECTIONS',
+          np.max([d['base'] for d in fresh],axis=0),np.max([d['candidate'] for d in fresh],axis=0),flush=True)
