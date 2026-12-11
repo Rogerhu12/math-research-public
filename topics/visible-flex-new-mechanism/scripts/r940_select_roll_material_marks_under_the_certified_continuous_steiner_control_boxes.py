@@ -35,28 +35,38 @@ def phase_data(q,B,cloud,ts,slabs):
 
 
 def filter_time(data,marks,clock,m0,rr):
+    from scipy.spatial import ConvexHull
     v,V,_,table=data;selected=np.arange(len(marks));th,bias=clock
+    jj=np.arange(288);z=1-2*(jj+.5)/288;az=np.pi*(3-np.sqrt(5))*jj
+    normals=np.vstack((np.column_stack((np.sqrt(1-z*z)*np.cos(az),np.sqrt(1-z*z)*np.sin(az),z)),np.eye(3),-np.eye(3)))
     for a,b,t,low,high,P,axes,S,C0,C1 in table:
         m=marks[selected];uv=rotate(m,.86*(1-t)+th*t);dt=(b-a)/2
         tracking=np.linalg.norm(m,axis=1)*abs(th-.86)*dt+.00001
-        u=uv[:,0]-bias*t;ud=tracking+abs(bias)*dt
-        vlo=np.interp(u-ud,high,v)-.0001;vhi=np.interp(u+ud,low,v)+.0001
-        ok=(u-ud>high[0]+.0005)&(u+ud<low[-1]-.0005)
-        sy=np.vstack(((uv[:,1]-tracking)/C0,(uv[:,1]-tracking)/C1,
-                      (uv[:,1]+tracking)/C0,(uv[:,1]+tracking)/C1))
-        yl=sy.min(axis=0);yh=sy.max(axis=0);sv=(vlo+vhi)/2;sr=(vhi-vlo)/2
-        pos=np.column_stack((np.interp(sv,v,V[:,0])-.67,np.interp(sv,v,V[:,1])-.91))
-        ok&=np.hypot(np.linalg.norm(pos,axis=1)+sr+.0001,np.maximum(abs(yl),abs(yh)))<S-.0004
-        h,y=axes;ex=.86*5.25*dt+.00001
-        gl=np.full(len(m),10.);sx,py=P.T
-        for frac in [.045,.085,.135,.21,.31,.43,.57,.7,.8,.89,.95]:
-            ell=frac*h;rad=ell-sr-ex
-            l=np.searchsorted(sx,sv-rad);u=np.searchsorted(sx,sv+rad,side='right')
-            for j in np.flatnonzero((u>l)&ok&(gl>.975)):
-                yy=py[l[j]:u[j]]
-                dy=max(0.,yy.min()+ex-yl[j],yh[j]-yy.max()+ex)
-                gl[j]=min(gl[j],np.hypot(frac,dy/y))
-        selected=selected[ok&(gl<.975)]
+        ix=uv[:,0]-bias*t;du=tracking+abs(bias)*dt
+        vl=np.interp(ix-du,high,v)-.0001;vh=np.interp(ix+du,low,v)+.0001
+        ok=(ix-du>high[0]+.0005)&(ix+du<low[-1]-.0005)
+        sy=np.vstack(((uv[:,1]-tracking)/C0,(uv[:,1]-tracking)/C1,(uv[:,1]+tracking)/C0,(uv[:,1]+tracking)/C1))
+        yl=sy.min(axis=0);yh=sy.max(axis=0);sv=(vl+vh)/2
+        h,y=axes;daxis=np.array([h,y,h]);ex=.86*5.25*dt+.0011
+        point=np.column_stack((np.interp(P[:,0],v,V[:,0]),P[:,1],np.interp(P[:,0],v,V[:,1])))/daxis
+        # Each support point is inside the actual normalized entropy hull, including phase drift.
+        chosen=point[np.argmax(point@normals.T,axis=0)]
+        pts=np.vstack((point,chosen+(1-ex/min(h,y)-.008)*normals))
+        hull=ConvexHull(pts);eq=np.unique(np.round(hull.equations,9),axis=0)
+        # Max of the signed support tests needs only two y endpoints.
+        # Split transverse intervals; directrix tangent swing at most its parameter width.
+        # Hence distance to the chord <= width^2/2, independent of fast curvature transitions.
+        yn=np.where(eq[:,1]>=0,yh[:,None],yl[:,None])/y
+        uy=yn*eq[None,:,1]+eq[None,:,3]
+        delta=(vh-vl)/4
+        penalty=(delta*delta/2+.0011)/h
+        for j in range(5):
+            s=vl+j*delta
+            xx=np.interp(s,v,V[:,0]);zz=np.interp(s,v,V[:,1])
+            inside=np.max((xx[:,None]/h)*eq[None,:,0]+(zz[:,None]/h)*eq[None,:,2]+uy,axis=1)
+            ok&=inside+penalty<-.00003
+            ok&=np.hypot(np.hypot(xx-.67,zz-.91)+delta*delta/2+.0001,np.maximum(abs(yl),abs(yh)))<S-.0004
+        selected=selected[ok]
         if not len(selected):break
     return selected
 
