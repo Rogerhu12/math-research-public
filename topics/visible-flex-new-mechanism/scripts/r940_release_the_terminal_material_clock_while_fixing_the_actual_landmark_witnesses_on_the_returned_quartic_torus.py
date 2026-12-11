@@ -113,12 +113,62 @@ def run():
     args=restore(p);old,report,sel,_,_,last_kn=args;v,_,_,kn,_,ct,_,mk=old;ep=report['proof'][sel]
     T,C,controls,fam,*_=v[0];nodes=np.unique(np.r_[T,kn,ct,last_kn]);q=np.vstack((grid(35,39,.207).reshape(-1,2),
         grid(27,31,.779).reshape(-1,2),mk.q))
-    wc=[[] for _ in range(3)];mc=[[] for _ in wc];ref=None;pen=volume.penalties()
+    dims=(53,59);qv=np.vstack((grid(65,71,.415).reshape(-1,2),grid(33,37,.197).reshape(-1,2),
+           grid(27,31,.783).reshape(-1,2),mk.q,grid(31,37,.517).reshape(-1,2)))
+    theta=2*np.pi*(np.arange(9)+.133)/9;circ=np.stack((np.cos(theta),np.sin(theta)),axis=-1)
+    qv=np.vstack((qv,*((p0+mk.h*w*circ)%1 for p0 in mk.q for w in (.22,.45,.68,.91))))
+    fine=np.unique(np.r_[nodes,(nodes[:-1]+nodes[1:])/2,(np.arange(101)+.411)/101,(np.arange(67)+.319)/67])
+    # First recover the exact preceding finite price on its original time grid.
+    # Remember actual high sites on both fixed tensors before extending the physical time control.
+    seed=next(iter(parent.old.frames(fam,controls,T,C,np.array([0.]),(37,43))))
+    ref=Body(seed[0],seed[1],args,None,(37,43)).base.refx
+    hold=None;hot=np.zeros((len(fine),2,2));hot_ids=np.zeros((len(fine),2,2,6),int)
+    def baseline(st,bt,stamp):
+        nonlocal hold
+        body=Body(st,bt,args,ref,dims)
+        W=body.physical(qv)[:,1:3]
+        if hold is None:
+            if st.t!=0:raise ValueError('initial reference was not initial')
+            hold=[np.linalg.inv(np.linalg.cholesky(ref(qv))),np.linalg.inv(np.linalg.cholesky(W@W.swapaxes(1,2)))]
+        values=np.zeros((2,2))
+        for i,white in enumerate(hold):
+            V=white@W;ev=np.linalg.eigvalsh(V@V.swapaxes(1,2))
+            for j,row in enumerate((1-ev[:,0],ev[:,1]-1)):
+                top=np.argpartition(row,-6)[-6:]
+                values[i,j]=row[top].max()
+                if stamp is not None:hot_ids[stamp,i,j]=top
+        return values
+    for j,(st,bt) in enumerate(parent.old.frames(fam,controls,T,C,fine,dims)):
+        hot[j]=baseline(st,bt,j)
+    inherited=hot.max(axis=0)
+    if np.max(abs(inherited-np.asarray(report['spectrum'][sel])))>3e-7:
+        raise ValueError(('restoring preceding physical and material fields',inherited.tolist()))
+    old_fine=fine.copy();old_nodes=nodes.copy();new=[]
+    for i in range(2):
+        for kside in range(2):
+            scores=hot[:,i,kside]
+            # The intervals with the largest attained peaks supply additional physical time freedom.
+            for j in np.argsort(-scores):
+                tm=fine[j]
+                if np.min(abs(tm-old_nodes))<1e-8 or any(abs(tm-u)<.009 for u in new):continue
+                new.append(float(tm))
+                break
+    nodes=np.unique(np.r_[nodes,new])
+    fine=np.unique(np.r_[fine,nodes,(nodes[:-1]+nodes[1:])/2])
+    added=np.setdiff1d(fine,old_fine);baseprice=inherited.copy()
+    if len(added):
+        for st,bt in parent.old.frames(fam,controls,T,C,np.unique(np.r_[0.,added]),dims):
+            if st.t:baseprice=np.maximum(baseprice,baseline(st,bt,None))
+    # Both the original training sites and the true high material sites are available to every program.
+    ranked=np.argsort(hot,axis=0)[-5:]
+    act=np.unique(np.concatenate([hot_ids[ranked[:,i,j],i,j].ravel() for i in range(2) for j in range(2)]))
+    q=np.vstack((q,qv[act]))
+    wc=[[] for _ in range(3)];mc=[[] for _ in wc];pen=volume.penalties()
     audit=[]
     for node,(s,b) in enumerate(parent.old.frames(fam,controls,T,C,nodes,(37,43))):
         body=Body(s,b,args,ref,(37,43))
-        if ref is None:
-            ref=body.base.refx;Z=body.physical(q)[:,1:3];L=np.linalg.cholesky(Z@Z.swapaxes(1,2))
+        if not node:
+            Z=body.physical(q)[:,1:3];L=np.linalg.cholesky(Z@Z.swapaxes(1,2))
         for k in range(3):
             w,m=simultaneous(body,q,L,s.t,.00024,pen,k,audit if k==2 and node in (1,len(nodes)//2,len(nodes)-2,len(nodes)-1) else None);wc[k].append(w);mc[k].append(m)
     wc=np.asarray(wc);mc=np.asarray(mc)
@@ -135,14 +185,10 @@ def run():
     proof=[volume.bound(c,ep) for c in cp];valid=[i for i,r in enumerate(proof) if r is not None and r['valid']]
     np.savez_compressed(o/PAR,world=wc,materials=mc,knots=nodes,denominator=DEN,source=ID)
     S=dict(finished=False,source=ID,source_zip=ZIP,parent_choice=sel,fixed_initial=True,material_endpoint_marks_fixed=True,terminal_mark_error=mark_error,
+           added_physical_time_knots=new,active_material_sites=act.tolist(),previous_grid_price=inherited.tolist(),
            programs=['physical','material','joint'],directional_checks=audit,choices=choices,proof=proof,selected=None)
     save=lambda:(o/OUT).write_text(json.dumps(S));save()
-    dims=(53,59);qv=np.vstack((grid(65,71,.415).reshape(-1,2),grid(33,37,.197).reshape(-1,2),
-           grid(27,31,.783).reshape(-1,2),mk.q,grid(31,37,.517).reshape(-1,2)))
-    theta=2*np.pi*(np.arange(9)+.133)/9;circ=np.stack((np.cos(theta),np.sin(theta)),axis=-1)
-    qv=np.vstack((qv,*((p0+mk.h*w*circ)%1 for p0 in mk.q for w in (.22,.45,.68,.91))))
-    fine=np.unique(np.r_[nodes,(nodes[:-1]+nodes[1:])/2,(np.arange(101)+.411)/101,(np.arange(67)+.319)/67])
-    peaks=np.zeros((len(cp),2,2));live=set(valid)-{0};hold=None
+    peaks=np.zeros((len(cp),2,2));peaks[0]=baseprice;live=set(valid)-{0}
     def ev(j,t,body,ix):
         wc0=parent.mix(t,nodes,cp[j])/DEN;cc=parent.mix(t,nodes,cm[j])/DEN
         x,J=warp(qv[ix],cc,t,mk.q) if np.any(cc) else (qv[ix],None)
@@ -153,14 +199,6 @@ def run():
             z=hold[k][ix]@W;lam=np.linalg.eigvalsh(z@z.swapaxes(1,2))
             peaks[j,k]=np.maximum(peaks[j,k],[1-lam[:,0].min(),lam[:,1].max()-1])
     ix=np.arange(len(qv))
-    for s,b in parent.old.frames(fam,controls,T,C,fine,dims):
-        body=Body(s,b,args,ref,dims)
-        if hold is None:
-            if s.t!=0:raise ValueError('initial reference was not initial')
-            X=body.physical(qv)[:,1:3];hold=[np.linalg.inv(np.linalg.cholesky(ref(qv))),np.linalg.inv(np.linalg.cholesky(X@X.swapaxes(1,2)))]
-        ev(0,s.t,body,ix)
-    if np.max(np.abs(peaks[0]-np.asarray(report['spectrum'][sel])))>3e-7:
-        raise ValueError(('restoring the actual preceding third field and its material chart',peaks[0].tolist()))
     cut=peaks[0].max(1);S.update(baseline=peaks[0].tolist(),grid=[len(fine),len(qv)]);save()
     for times,ids in ((fine[::8],ix[::4]),(fine,ix)):
         for s,b in parent.old.frames(fam,controls,T,C,times,dims):
