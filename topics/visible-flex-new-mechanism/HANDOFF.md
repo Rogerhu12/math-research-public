@@ -30,6 +30,8 @@
 
 [全释圆座双盖](notes/2026-12-11-horizontal-and-vertical-waist-waves-through-the-former-sweep-in-the-physical-disk-pair.md) 北南谱.05234/.04858，主焦1.02155/1.02201；二点样本半径.29934仍漏局部过焦。
 
+[不依赖度量的异像](results/R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md) 中心反演与水平镜下，严格负K的凸腰唯一。任两时闭补即使非径、近似也不全等；双签.895仅用两端腰标。
+
 ## B global　卷盘与完整外壳
 
 [四步滚壳的面积差及新的全局等面积闭球](results/R940-the-real-expanding-core-forces-an-area-error-under-every-marking-and-a-new-hamiltonian-rolling-sphere-preserves-the-whole-area-form.md)：原四步物两端面积差 $>.00092486036$，任重标的共同度量误差 $>1.87218696$ ppm。新物改为恒定回程、静态横剪与三个刚性平面图，以整个固定基壳的 Hamilton 流携带材料，精确守点态面积；初径 $<8.84000242$，全时 reach $>.88492556$，同末双号 $>2.8409948,2.9173711$，像不全等。仍须全三 Gram 同度量及冻结精化。 当前紧支 Hamilton 钟若做到精确共度量，移除平面植入后将是固定开域的非平凡基壳等距，故需要改变自由壳或其整球坐标。[滚盘上的偏移分类](results/R940-the-normal-height-over-a-rotating-roll-is-developable-and-a-fixed-transported-offset-forces-a-reciprocal-quadratic-directrix.md)给出正常高度与固定共架偏移的精确局部类。[单鞍球与两种材料钟](results/R940-one-connected-material-saddle-and-a-transverse-shear-reach-every-cylindrical-winding-of-a-thick-closed-rolling-world.md)保留两种旧钟的单独严界与四十七个物理更新。[先前全局记录](https://github.com/Rogerhu12/math-research-public/blob/9834411057bef6aa620b41640706a5668e0db798/topics/visible-flex-new-mechanism/HANDOFF.md)。
