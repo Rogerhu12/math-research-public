@@ -1,4 +1,4 @@
-name: Check both complete caps and whole physical shoulders against convex-gradient inward offset certificates
+name: Constrain full mobile polar shoulders by their inward offset level curves during a signed Gram SQP
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3, 4, 5]
+        part: [0, 1]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -341,207 +341,275 @@ jobs:
                     vals[2].max().item(),vals[3].tolist(),vals[4].tolist(),vals[5].tolist(),flush=True)
           if __name__=='__main__':main()
           CARTESIAN_LENGTH
-          cat > short_shape.py <<'SHORT_SHAPE'
-          """Optimize the whole Cartesian shoulder geometry while keeping all meridians short enough for an image-preserving length correction."""
+          cat > mobile_angle.py <<'MOBILE_SIGNED'
+          """Co-design the two Gram diagonals, signed tangent angle and area on the actual smooth whole shoulder with mobile full polar disk."""
+          import json,os
+          from pathlib import Path
+          import numpy as np
+          import jax
+          import jax.numpy as j
+          from scipy.interpolate import BPoly,BarycentricInterpolator
+          from scipy.linalg import solve
+          from scipy.signal import resample
+          from scipy.spatial import cKDTree
+          import spherical_cartan_shoulder as sph
+          from projected_meridian import Shoulder,dot,norm
+          
+          def rotation(w):
+              x,y,z=w.T;o=j.zeros_like(x)
+              A=j.stack((o,-z,y,z,o,-x,-y,x,o),axis=1).reshape((-1,3,3))
+              l=j.sqrt(j.sum(w*w,axis=1)+1e-28)
+              return j.eye(3)+j.sinc(l/j.pi)[:,None,None]*A+(.5*j.sinc(l/(2*j.pi))**2)[:,None,None]*(A@A)
+          
+          class Geometry(Shoulder):
+              def __init__(self,ns,nq,t,word):
+                  super().__init__(ns,nq,t,4,word)
+                  q=self.q
+                  self.T=j.asarray(np.stack((np.ones(len(t)),t,np.sin(np.pi*t),np.sin(2*np.pi*t)),axis=1))
+                  self.angle=j.asarray(np.stack([np.ones_like(q)]+[f(k*q) for k in range(1,5) for f in (np.cos,np.sin)],axis=1))
+                  self.shape=(4,5,9,3);self.nc=np.prod(self.shape);self.size=self.nc+16
+                  x=np.linspace(0,sph.L,ns+1)
+                  B=BPoly.from_derivatives([0,sph.L],[np.zeros((3,3)),np.eye(3)])
+                  self.card=j.asarray(np.stack([B.derivative(d)(x) for d in range(3)]))
+              def pose(self,c):
+                  p=self.T@c[self.nc:].reshape((4,4))
+                  return rotation(p[:,:3]),j.stack((0*p[:,3],0*p[:,3],p[:,3]-.025),axis=-1)
+              def physical(self,c):
+                  field=j.einsum('ti,dxh,qk,ihkv->dtqxv',self.T,self.space,self.angle,c[:self.nc].reshape(self.shape))
+                  A,d=self.pose(c);tar=self.hards[1]
+                  mobile=j.einsum('tij,tmqj->tmqi',A,tar).at[:,0].add(d[:,None,:])
+                  delta=(mobile-tar)[:,j.array([0,1,3])].transpose((1,0,2,3))
+                  move=j.einsum('dxk,ktqv->dtqxv',self.card,delta)
+                  X,U,H=self.initial+field+move;V=sph.qq(X,1);M=sph.qq(U,1);Q=sph.qq(V,1)
+                  area=norm(j.cross(V,U));normal=j.cross(V,U)/area[...,None]
+                  return X,U,V,H,M,Q,normal,area,mobile
+              def stats(self,c,all):
+                  X,U,V,H,M,Q,n,area,mobile=self.physical(c)
+                  e=dot(U,U);g=dot(V,V);f=dot(U,V);theta=f/j.sqrt(e*g)
+                  a=dot(H,n)/e;p=f/j.sqrt(e);b=area/j.sqrt(e)
+                  d=(dot(M,n)/j.sqrt(e)-p*a)/b;k=(dot(Q,n)-p*p*a-2*p*b*d)/b**2
+                  mid=(a+k)/2;diff=j.sqrt(((a-k)/2)**2+d*d+1e-18);C=j.maximum(mid+diff,diff-mid)
+                  L=dot(X,n);R=norm(X)
+                  # Four independently evaluated material observations. The area keeps
+                  # the signed-angle fit away from either degeneracy at |cos|=1.
+                  metric=(.5*j.log(e/e[0]),.5*j.log(g/g[0]),theta-theta[0],j.log(area/area[0]))
+                  if not all:
+                      return j.concatenate([v.ravel() for v in metric]+[
+                          (.26*j.maximum(0.,mid+diff-2.985)).ravel(),(.26*j.maximum(0.,diff-mid-2.985)).ravel(),
+                          (.6*j.maximum(0.,.14-L)).ravel(),(.9*j.maximum(0.,.09-area)).ravel(),
+                          (2*j.maximum(0.,R[0]-1.6445)).ravel(),(.0004*c).ravel()])
+                  six=(X,U,V,H,M,Q)
+                  edge=j.stack([j.max(norm(z[:,:,i]-tar[:,d])) for d,z in enumerate(six) for i,tar in ((0,self.hards[0]),(-1,mobile))])
+                  real=j.stack((e/e[0]-1,(f-f[0])/j.sqrt(e[0]*g[0]),g/g[0]-1),axis=-1)
+                  meanA=j.mean(.5*(area[:,:,:-1]+area[:,:,1:]),axis=(1,2))*2*j.pi*sph.L
+                  return j.max(abs(real),axis=(1,2)),j.min(L,axis=(1,2)),j.max(C,axis=(1,2)),j.min(area,axis=(1,2)),j.max(R,axis=(1,2)),meanA,edge
+          
+          def short(stats):
+              g,p,k,a,r,A,edge=stats
+              return [g.max(0).tolist(),float(p.min()),float(k.max()),float(a.min()),float(r[0]),float(r.max()),float(max(abs(A/A[0]-1))),float(max(edge))]
+          
+          def balls(c,word):
+              t=(1-np.cos(np.pi*np.arange(11)/10))/2;model=Geometry(49,80,t,word)
+              X,_,_,_,_,_,N,_,_=model.physical(j.asarray(c));X,N=np.asarray(X),np.asarray(N)
+              A,d=[np.asarray(i) for i in model.pose(j.asarray(c))]
+              data=np.load('source-data/whole-radial-cartesian-cap.npz');raw=resample(data['position'],80,axis=2)
+              orig=data['time'];w=(-1.)**np.arange(len(orig));w[[0,-1]]*=.5
+              caps=BarycentricInterpolator(orig,raw,axis=0,wi=w)(t)
+              if np.max(abs(caps[:,0]-np.asarray(model.hards[1])[:,0]))<np.max(abs(caps[:,-1]-np.asarray(model.hards[1])[:,0])):
+                  caps=caps[:,::-1].copy()
+              if np.max(abs(caps[:,-1]-np.asarray(model.hards[1])[:,0]))>1e-8:raise ValueError('cap rim placement')
+              s=(1-np.cos(np.pi*np.arange(caps.shape[1])/(caps.shape[1]-1)))/2
+              w=(-1.)**np.arange(len(s));w[[0,-1]]*=.5
+              Pr=BarycentricInterpolator(s,caps,axis=1,wi=w).derivative(s)
+              freq=np.fft.fftfreq(80,1/80);Pq=np.fft.ifft(1j*freq[None,None,:,None]*np.fft.fft(caps,axis=2),axis=2).real
+              Ns=np.cross(Pr,Pq);Ns[:,0]=np.cross(Pr[:,0,0],Pr[:,0,20])[:,None,:]
+              Ns/=np.maximum(1e-18,np.linalg.norm(Ns,axis=-1,keepdims=True))
+              cX=np.einsum('tij,tuvj->tuvi',A,caps)+d[:,None,None,:]
+              cN=np.einsum('tij,tuvj->tuvi',A,Ns);samp=np.unique(np.r_[np.arange(3,len(s)-1,5),len(s)-2])
+              out=[]
+              for i in range(len(t)):
+                  def join(arr,cap,sign):
+                      field=arr[i,:,0 if sign==1 else 1:,:].reshape((-1,3))
+                      return sign*np.concatenate((field,cap[i,0,:1],cap[i,samp].reshape((-1,3))))
+                  pp=np.concatenate([join(X,cX,sign) for sign in (1,-1)])
+                  nn=np.concatenate([join(N,cN,sign) for sign in (1,-1)])
+                  tree=cKDTree(pp);worst=0.;arg=None;coincident=0
+                  for lo in range(0,len(pp),96):
+                      hits=tree.query_ball_point(pp[lo:lo+96],.662)
+                      src=np.repeat(np.arange(lo,lo+len(hits)),[len(h) for h in hits])
+                      dst=np.concatenate(hits).astype(int);sel=src!=dst;src,dst=src[sel],dst[sel]
+                      v=pp[dst]-pp[src];dist2=np.einsum('ij,ij->i',v,v)
+                      coincident+=int(np.sum(dist2<1e-22));keep=dist2>=1e-22
+                      ratios=.662*abs(np.einsum('ij,ij->i',v[keep],nn[src[keep]]))/dist2[keep]
+                      if len(ratios) and max(ratios)>worst:
+                          h=int(ratios.argmax());worst=float(ratios[h]);arg=[int(src[keep][h]),int(dst[keep][h]),float(np.sqrt(dist2[keep][h]))]
+                  out.append([float(t[i]),worst,arg,coincident])
+              return out
+          
+          def main():
+              word=int(os.environ['SECTION']);t=(1-np.cos(np.pi*np.arange(15)/14))/2
+              a=Geometry(34,57,t,word);b=Geometry(51,91,np.sort(np.r_[np.linspace(0,1,19),.016,.13,.835,.972]),word)
+              cost=jax.jit(lambda c:a.stats(c,False));valid=jax.jit(lambda c:b.stats(c,True))
+              jac=jax.jit(jax.vmap(lambda c,v:jax.jvp(lambda z:a.stats(z,False),(c,),(v,))[1],in_axes=(None,0)))
+              n=a.size;eye=np.eye(n);p=np.sin(.27*np.arange(n)+.41);p/=np.linalg.norm(p)
+              check=.000013*np.cos(np.arange(n)*.6+.2)
+              delta=np.asarray((cost(check+8e-7*p)-cost(check-8e-7*p))/1.6e-6)
+              differential=np.asarray(jac(check,np.tile(p,(4,1))))[0]
+              err=float(np.linalg.norm(delta-differential)/max(1e-12,np.linalg.norm(delta)))
+              if not np.isfinite(err) or err>.004:raise ValueError(('geometry differential',err))
+              c=np.zeros(n);audit=lambda x:[np.asarray(s) for s in valid(x)]
+              rec=[];mu=.006;val=audit(c);print('MOBILE_ANGLE_START',word,err,short(val),flush=True)
+              for k in range(32):
+                  y=np.asarray(cost(c));ids=np.flatnonzero(abs(y)>5e-12)
+                  J=np.empty((len(ids),n))
+                  for i in range(0,n,4):
+                      vs=eye[i:i+4];J[:,i:i+len(vs)]=np.asarray(jac(c,vs))[:,ids].T
+                  reference=max(.008,np.quantile(abs(y[ids]),.97));w=1+np.minimum(4.,abs(y[ids])/reference)
+                  J*=w[:,None];yy=y[ids]*w;diag=np.sum(J*J,axis=0);diag=np.maximum(diag,1e-9*max(diag)+1e-10)
+                  step=solve(J.T@J+mu*np.diag(diag),-J.T@yy,assume_a='pos')
+                  step*=min(1.,.21/max(.001,np.quantile(abs(J@step/w),.997)))
+                  weights=np.ones(len(y));weights[ids]=w;base=float(np.mean((weights*y)**2));accepted=0.
+                  for scale in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125):
+                      trial=c+scale*step;new=float(np.mean((weights*np.asarray(cost(trial)))**2))
+                      if not np.isfinite(new) or new>=base*(1-1e-10):continue
+                      z=audit(trial)
+                      if not all(np.isfinite(v).all() for v in z) or z[3].min()<.015:continue
+                      c,val,accepted,base=trial,z,scale,new;break
+                  rec.append([k,accepted,base,short(val)]);print('MOBILE_ANGLE_STEP',word,rec[-1],flush=True)
+                  mu=max(1e-5,mu*.72) if accepted else min(20.,mu*3)
+              tf=np.sort(np.r_[np.linspace(0,1,31),.0031,.008,.021,.046,.163,.713,.949,.981,.992,.998])
+              final=Geometry(91,153,tf,word);z=[np.asarray(s) for s in jax.jit(lambda v:final.stats(v,True))(c)]
+              pairs=balls(c,word)
+              print('MOBILE_SIGNED_ANGLE_FINAL',word,short(z),pairs,flush=True)
+              np.savez_compressed('mobile-angle.npz',controls=c,word=word,time=tf)
+              Path('mobile-angle.json').write_text(json.dumps(dict(word=word,calibration=err,history=rec,summary=short(z),phase=tf.tolist(),certificateSamples=pairs,rows=[v.tolist() for v in z]),allow_nan=False))
+          if __name__=='__main__':main()
+          MOBILE_SIGNED
+          cat > level_tube_sqp.py <<'LEVEL_SQP'
+          """Full material SQP on the actual caps and shoulders with a hard geometric feasibility test independent of the objective."""
           import json,os
           from pathlib import Path
           import jax
           import jax.numpy as j
           import numpy as np
-          from scipy.linalg import solve
+          from scipy import sparse
+          import osqp
+          from mobile_angle import Geometry,balls
+          from projected_meridian import dot,norm
           
-          from projected_meridian import Shoulder, coeff, dot, norm
-          import spherical_cartan_shoulder as sph
-          
-          class ShortShape(Shoulder):
-              def __init__(self,n,m,t,ng,word):
-                  super().__init__(n,m,t,ng,word)
-                  self.T=j.asarray(np.stack((1-t,t,np.sin(np.pi*t),np.sin(2*np.pi*t)),axis=1))
-                  self.shape=(4,5,7,3);self.size=int(np.prod(self.shape))
-              def rows(self,c,details):
-                  cell=self.initial+j.einsum('ti,dxh,qk,ihkv->dtqxv',self.T,self.space,self.angle,c.reshape(self.shape))
-                  X,U,XX=cell;V=sph.qq(X,1);UV=sph.qq(U,1);VV=sph.qq(V,1)
-                  area=norm(j.cross(V,U));n=j.cross(V,U)/area[...,None];support=dot(X,n)
-                  e=dot(U,U);f=dot(U,V);G=dot(V,V);ee=j.sqrt(e);aa=f/ee;bb=area/ee
-                  h=dot(XX,n);m=dot(UV,n);k=dot(VV,n)
-                  l=h/e;d=(m/ee-aa*l)/bb;z=(k-aa*aa*l-2*aa*bb*d)/bb**2
-                  cen=(l+z)/2;rad=j.sqrt(((l-z)/2)**2+d*d+1e-17)
-                  neg=rad-cen;pos=rad+cen;C=j.maximum(neg,pos)
-                  vv=self.velocity(coeff(cell,self.h));length=j.sum(norm(vv)*self.weights,axis=(-1,-2))
-                  room=self.target[:,:,-1]-length;R=norm(X);den=j.sqrt(e[0]*G[0])
-                  g=j.stack((e/e[0]-1,(f-f[0])/den,G/G[0]-1),axis=-1)
-                  if not details:
-                      return j.concatenate((j.maximum(0.,pos-2.990).ravel(),j.maximum(0.,neg-2.990).ravel(),
-                             (3*j.maximum(0.,.345-support)).ravel(),(2*j.maximum(0.,.06-area)).ravel(),
-                             (4*j.sqrt(self.ns)*j.maximum(0.,.003-room)).ravel(),
-                             (5*j.maximum(0.,R[0]-1.645)).ravel(),(.002*g).ravel(),(.000001*c)))
-                  jets=(X,U,V,XX,UV,VV)
-                  end=j.stack([j.max(norm(v[:,:,x]-tar[:,k])) for k,v in enumerate(jets) for x,tar in zip((0,-1),self.hards)])
-                  return j.max(C,axis=(1,2)),j.min(support,axis=(1,2)),j.min(room,axis=1),j.stack((j.min(area),j.max(R[0]),j.max(R))),j.max(abs(g),axis=(1,2)),end
-          
+          def values(model,c):
+              X,U,V,H,M,Q,n,area,mob=model.physical(c)
+              e=dot(U,U);g=dot(V,V);f=dot(U,V);p=f/j.sqrt(e);b=area/j.sqrt(e)
+              a=dot(H,n)/e;d=(dot(M,n)/j.sqrt(e)-p*a)/b
+              k=(dot(Q,n)-p*p*a-2*p*b*d)/b**2
+              mid=(a+k)/2;dif=j.sqrt(((a-k)/2)**2+d*d+1e-18)
+              w=U[...,2]/j.sqrt(e);v=(V[...,2]-p*w)/b
+              horizontal=w*w+v*v
+              kn=-(a*v*v-2*d*w*v+k*w*w)/j.maximum(1e-14,horizontal)
+              K=a*k-d*d
+              pose=model.T@c[model.nc:].reshape((4,4))
+              shape=(len(model.t),len(model.q),model.ns+1)
+              def tcast(value):return j.broadcast_to(value[:,None,None],shape)
+              # Eigenvalue signs refer to dn. Both signs are kept before maxing.
+              constraints=j.stack((3.002-mid-dif,3.002+mid-dif,
+                  1.646-norm(X[:1])+j.zeros(shape),dot(X,n)-.04,area-.05,
+                  kn-.330*K,kn+.330*K,horizontal-.012,
+                  tcast(.025-pose[:,3]),tcast(.075+pose[:,3]),
+                  tcast(.06-pose[:,0]**2-pose[:,1]**2)))
+              metric=j.stack((.5*j.log(e/e[0]),.5*j.log(g/g[0]),f/j.sqrt(e*g)-f[0]/j.sqrt(e[0]*g[0]),j.log(area/area[0])))
+              actual=j.stack((e/e[0]-1,(f-f[0])/j.sqrt(e[0]*g[0]),g/g[0]-1))
+              return metric,constraints,actual
           def main():
-              word=int(os.environ['SECTION'])
-              t=np.sort(np.r_[(1-np.cos(np.pi*np.arange(11)/10))/2,.013,.041,.959,.987])
-              v=np.sort(np.r_[np.linspace(0,1,19),.003,.022,.978,.997])
-              a=ShortShape(37,65,t,6,word);b=ShortShape(61,107,v,8,word)
-              c=np.zeros(a.size);fun=jax.jit(lambda z:a.rows(z,False));audit=jax.jit(lambda z:b.rows(z,True))
-              jac=jax.jit(jax.vmap(lambda z,e:jax.jvp(lambda x:a.rows(x,False),(z,),(e,))[1],in_axes=(None,0)))
-              p=np.cos(.13*np.arange(a.size)+.39);p/=np.linalg.norm(p)
-              # A signed differential at the exact initial control avoids checking hinges tied at zero.
-              p0=.000021*np.sin(.057*np.arange(a.size)+.1)
-              fd=np.asarray((fun(p0+2e-6*p)-fun(p0-2e-6*p))/4e-6)
-              dv=np.asarray(jac(p0,np.tile(p,(4,1))))[0];rel=float(np.linalg.norm(fd-dv)/max(1e-12,np.linalg.norm(fd)))
-              vals=[np.asarray(s) for s in audit(c)]
-              def summary(k,gain,cost,z):
-                  C,s,l,r,g,e=z
-                  return [k,gain,cost,float(C.max()),float(s.min()),float(l.min()),r.tolist(),g.max(0).tolist(),float(e.max())]
-              print('WHOLE_SHORT_SHAPE_INITIAL',word,rel,summary(-1,0,0,vals),flush=True)
-              if not np.isfinite(rel) or rel>.007:raise ValueError(('actual derivative',rel))
-              eye=np.eye(a.size);hist=[];mu=.005
-              for k in range(28):
-                  y=np.asarray(fun(c));active=abs(y)>2e-11
-                  # Include slopes of the current support and speed rows and the full small
-                  # metric objective. Inactive exact hinge rows have zero differential.
-                  ids=np.flatnonzero(active)
-                  J=np.empty((len(ids),a.size))
-                  for i in range(0,a.size,4):J[:,i:i+4]=np.asarray(jac(c,eye[i:i+4]))[:,ids].T
-                  yy=y[ids];w=np.sqrt(1+np.minimum(3.,abs(yy)/max(.015,np.quantile(abs(yy),.98)))**2)
-                  J*=w[:,None];yy=w*yy;diag=np.sum(J*J,axis=0);diag=np.maximum(diag,diag.max()*2e-9+1e-12)
-                  step=solve(J.T@J+mu*np.diag(diag),-J.T@yy,assume_a='pos')
-                  step*=min(1.,.75/max(.01,np.quantile(abs(J@step/w),.999)))
-                  wfull=np.ones(len(y));wfull[ids]=w;cost=np.mean((wfull*y)**2);gain=0.
-                  for gain0 in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125):
-                      trial=c+gain0*step;new=float(np.mean((wfull*np.asarray(fun(trial)))**2))
-                      if not np.isfinite(new) or new>=cost*(1-1e-10):continue
-                      vv=[np.asarray(z) for z in audit(trial)]
-                      if not all(np.isfinite(z).all() for z in vv) or vv[3][0]<.005:continue
-                      vals=vv;c=trial;cost=new;gain=gain0;break
-                  hist.append(summary(k,gain,cost,vals));print('WHOLE_SHORT_SHAPE_STEP',word,hist[-1],flush=True)
-                  mu=max(2e-5,mu*.68) if gain else min(8.,mu*3)
-              tf=np.sort(np.r_[np.linspace(0,1,31),.0021,.0083,.0191,.0483,.1753,.6821,.9513,.9817,.9913,.9981])
-              final=ShortShape(109,181,tf,10,word);z=[np.asarray(v) for v in jax.jit(lambda cc:final.rows(cc,True))(c)]
-              if not all(np.isfinite(v).all() for v in z):raise ValueError('independent actual geometry')
-              rep=dict(word=word,steps=28,calibration=rel,phases=tf.tolist(),curvature=z[0].tolist(),support=z[1].tolist(),
-                       gap=z[2].tolist(),shape=z[3].tolist(),gram=z[4].tolist(),rim=z[5].tolist(),history=hist)
-              Path('short-shape.json').write_text(json.dumps(rep,allow_nan=False))
-              np.savez_compressed('short-shape.npz',controls=c,word=word)
-              print('INDEPENDENT_SHORT_EMBEDDED_CANDIDATE',word,summary(28,0,0,z),flush=True)
-          if __name__=='__main__':main()
-          SHORT_SHAPE
-          cat > convex_offset.py <<'FLOW_TUBE'
-          """Test actual whole shoulders with inward offsets transverse to gradients of even strongly convex potentials."""
-          import json,os
-          from pathlib import Path
-          import numpy as np
-          import jax.numpy as j
-          from scipy.interpolate import BPoly,BarycentricInterpolator
-          from scipy.optimize import linprog
-          from scipy.signal import resample
-          from projected_meridian import Shoulder
-          import spherical_cartan_shoulder as sph
-          from short_shape import ShortShape
-          R=.331
-          def caps(t,nq):
-              data=np.load('source-data/whole-radial-cartesian-cap.npz')
-              raw=resample(data['position'],nq,axis=2);tt=data['time'];w=(-1.)**np.arange(len(tt));w[[0,-1]]*=.5
-              pos=BarycentricInterpolator(tt,raw,axis=0,wi=w)(t)
-              if np.linalg.norm(pos[:,0,0]-pos[:,0,nq//2])>np.linalg.norm(pos[:,-1,0]-pos[:,-1,nq//2]):pos=pos[:,::-1].copy()
-              r=(1-np.cos(np.pi*np.arange(pos.shape[1])/(pos.shape[1]-1)))/2
-              w=(-1.)**np.arange(len(r));w[[0,-1]]*=.5
-              pr=BarycentricInterpolator(r,pos,axis=1,wi=w).derivative(r)
-              freq=np.fft.fftfreq(nq,1/nq);pq=np.fft.ifft(1j*freq[None,None,:,None]*np.fft.fft(pos,axis=2),axis=2).real
-              normals=np.cross(pr,pq);normals[:,0]=np.cross(pr[:,0,0],pr[:,0,nq//4])[:,None,:]
-              if np.min(normals[...,2])<=0:
-                  if np.max(normals[...,2])<0:normals=-normals
-                  else:raise ValueError('expected positive projection of the actual convex disk')
-              return pos,normals/np.linalg.norm(normals,axis=-1,keepdims=True)
-          def body(n,m,t,word,run):
-              base=ShortShape(n,m,t,5,word);c=np.zeros(base.size)
-              if run==2:c=np.load('previous/short-shape.npz')['controls']
-              cell=base.initial+j.einsum('ti,dxh,qk,ihkv->dtqxv',base.T,base.space,base.angle,j.asarray(c).reshape(base.shape))
-              shift=-.025 if run==1 else 0.
-              if shift:
-                  x=np.linspace(0,sph.L,n+1);b=BPoly.from_derivatives([0,sph.L],[[0,0,0],[1,0,0]])
-                  for order in range(3):cell=cell.at[order,...,2].add(shift*b.derivative(order)(x)[None,None,:])
-              X,U,H=cell;V=sph.qq(X,1);M=sph.qq(U,1);Q=sph.qq(V,1)
-              N=j.cross(V,U);area=j.linalg.norm(N,axis=-1);N=N/area[...,None]
-              dot=lambda x,y:j.sum(x*y,axis=-1)
-              e=dot(U,U);f=dot(U,V);g=dot(V,V);a=dot(H,N)/e;p=f/j.sqrt(e);bb=area/j.sqrt(e)
-              d=(dot(M,N)/j.sqrt(e)-p*a)/bb;k=(dot(Q,N)-p*p*a-2*p*bb*d)/bb**2
-              C=abs((a+k)/2)+j.sqrt(((a-k)/2)**2+d**2)
-              cap,cn=caps(t,m)
-              if np.max(abs(cap[:,-1]-np.asarray(base.hards[1][:,0])))>1e-8:raise ValueError('same real polar rim')
-              cap[...,2]+=shift;sample=np.unique(np.r_[0,np.arange(2,cap.shape[1]-1,4),cap.shape[1]-2])
-              pp=np.concatenate((np.asarray(X).reshape(len(t),-1,3),cap[:,sample].reshape(len(t),-1,3)),axis=1)
-              nn=np.concatenate((np.asarray(N).reshape(len(t),-1,3),cn[:,sample].reshape(len(t),-1,3)),axis=1)
-              if np.max(abs(np.linalg.norm(nn,axis=-1)-1))>2e-9:raise ValueError('unit normals')
-              return pp,nn,np.asarray(C.max(axis=(1,2))),np.asarray(area.min(axis=(1,2)))
-          def directions():
-              # Coefficient nonnegativity is exactly the convexity condition for every ridge.
-              v=[(0.,0.,1.),(1.,0.,0.),(0.,1.,0.)]
-              for z in (0.,.38,.72):
-                  for k in range(8 if z else 4):
-                      h=np.sqrt(1-z*z);q=np.pi*k/4;v.append((h*np.cos(q),h*np.sin(q),z))
-              v=np.array(v);levels=np.array([0.,.40,.77,1.10])
-              return np.repeat(v,len(levels),axis=0),np.tile(levels,len(v))
-          V,T=directions()
-          def basis(p,n):
-              y=p-R*n;b=y@V.T;der=np.sign(b)*np.maximum(abs(b)-T[None,:],0.)
-              return (y*n).sum(-1),(n@V.T)*der
-          def fit(p,n):
-              base,J=basis(p,n);score0=min(base)
-              # Solve initially on a subset, add every worst independent active row,
-              # then measure every original row explicitly regardless of LP tolerance.
-              m=len(V);ids=np.unique(np.r_[np.arange(0,len(p),17),np.argsort(base)[:180]])
-              obj=np.r_[np.zeros(m),-1.];w=None
-              for k in range(12):
-                  lhs=np.c_[-J[ids],np.ones(len(ids))]
-                  lp=linprog(obj,A_ub=np.r_[lhs,[np.r_[np.ones(m),0.]]],b_ub=np.r_[base[ids],6.],
-                             bounds=[(0,6.)]*m+[(None,None)],method='highs')
-                  if not lp.success:raise ValueError(lp.message)
-                  w=np.maximum(lp.x[:-1],0.);margin=base+J@w;order=np.argsort(margin)[:130]
-                  if min(margin)>=lp.x[-1]-1e-7:break
-                  ids=np.unique(np.r_[ids,order])
-              return w,[float(score0),float(min(base+J@w)),float(lp.x[-1]),len(ids)]
-          def main():
-              part=int(os.environ['SECTION']);word=part%2;run=part//2
+              part=int(os.environ['SECTION']);word=part%2
               t=(1-np.cos(np.pi*np.arange(13)/12))/2
-              p,n,k,a=body(41,79,t,word,run);weights=[];hist=[]
-              for i in range(len(t)):
-                  w,m=fit(p[i],n[i]);weights.append(w);hist.append(m)
-              weights=np.array(weights)
-              tt=np.sort(np.r_[np.linspace(0,1,25),.003,.019,.073,.143,.833,.957,.984,.996])
-              # Independent geometry and true time interpolation of one convex certificate.
-              # Work in blocks because the polar coefficients have a high-resolution table.
-              rows=[]
-              for start in range(0,len(tt),8):
-                  t2=tt[start:start+8]
-                  # Shoulder uses first/last as literal endpoint nodes internally. Include
-                  # the actual endpoint times so all interior arguments evaluate correctly.
-                  te=np.unique(np.r_[0.,t2,1.]);p,n,k,a=body(73,131,te,word,run)
-                  for v in t2:
-                      idx=int(np.where(te==v)[0][0])
-                      w=np.array([np.interp(v,t,one) for one in weights.T])
-                      b,B=basis(p[idx],n[idx]);s=b+B@w;worst=int(s.argmin())
-                      rows.append([float(v),float(k[idx]),float(a[idx]),float(b.min()),float(s.min()),worst])
-              print('ACTUAL_CONVEX_FLOW_OFFSET',part,'C',max(b[1] for b in rows),'rank',min(b[2] for b in rows),
-                    'euclideanInward',min(b[3] for b in rows),'flowInward',min(b[4] for b in rows),
-                    'worstPhase',min(rows,key=lambda r:r[4]),flush=True)
-              np.savez_compressed('flow.npz',time=t,weights=weights,dirs=V,threshold=T)
-              Path('flow.json').write_text(json.dumps(dict(word=word,case=run,radius=R,training=hist,validation=rows),allow_nan=False))
+              train=Geometry(40,65,t,word)
+              audit=Geometry(64,101,np.unique(np.r_[np.linspace(0,1,21),.009,.031,.173,.659,.948,.987]),word)
+              def summarize(model,z):
+                  met,con,g=values(model,z)
+                  return j.max(abs(g),axis=(1,2,3)),j.min(con,axis=(1,2,3)),j.sqrt(j.mean(met**2))
+              full=jax.jit(lambda z:summarize(audit,z))
+              raw=jax.jit(lambda z:values(train,z)[:2])
+              def pack(z,ids):
+                  m,k,_=values(train,z)
+                  return j.concatenate((m.ravel(),k.ravel()[ids]))
+              deriv=jax.jit(jax.vmap(lambda z,vs,ix:jax.jvp(lambda y:pack(y,ix),(z,),(vs,))[1],in_axes=(None,0,None)))
+              n=train.size;saved=np.load('previous/mobile-angle.npz')['controls']
+              if saved.shape!=(n,):raise ValueError('physical continuation controls')
+              def read(z):return [np.asarray(v) for v in full(z)]
+              zero=read(np.zeros(n));floor=np.zeros(11)
+              # The convex-level criterion is tested without assuming it for the seed.
+              # If either sign already fails, retain its initial value as a lower guard.
+              floor[5:8]=np.minimum(0.,zero[1][5:8]-.008)
+              if min(zero[1]-floor)<-3e-8:raise ValueError(('initial hard inequality',zero[1].tolist()))
+              def feasible(s):return bool(np.min(s[1]-floor)>-2e-8)
+              c=np.zeros(n)
+              for gain in np.linspace(1.,0.,33):
+                  zz=read(gain*saved)
+                  if feasible(zz):c=gain*saved;break
+              init=read(c);print('HARD_TUBE_SQP_START',word,gain,[x.tolist() for x in init],floor.tolist(),flush=True)
+              obj0=np.asarray(raw(c)[0]).size;eye=np.eye(n);mu=.003;record=[]
+              for stepid in range(26):
+                  y,mar=[np.asarray(v) for v in raw(c)]
+                  ids=np.arange(mar.size).reshape(mar.shape);active=[]
+                  for j0 in range(len(mar)):
+                      times=range(1) if j0==2 else range(len(t))
+                      for it in times:
+                          arr=mar[j0,it].ravel();count=1 if j0>=8 else 18
+                          idx=np.argpartition(arr,count-1)[:count]
+                          active.extend(ids[j0,it].ravel()[idx].tolist())
+                  active=np.asarray(active,dtype=np.int64)
+                  J=np.empty((y.size+len(active),n))
+                  for i in range(0,n,4):
+                      v=eye[i:i+4];J[:,i:i+len(v)]=np.asarray(deriv(c,v,active)).T
+                  if stepid==0:
+                      p=np.sin(.31*np.arange(n)+.27);p/=np.linalg.norm(p)
+                      fd=(np.asarray(pack(c+8e-7*p,active))-np.asarray(pack(c-8e-7*p,active)))/1.6e-6
+                      rel=np.linalg.norm(fd-J@p)/max(1e-10,np.linalg.norm(fd))
+                      print('HARD_PHYSICAL_DERIVATIVE',word,float(rel),flush=True)
+                      if not np.isfinite(rel) or rel>.004:raise ValueError('constraint differential')
+                  A=J[:y.size];C=J[y.size:]
+                  v=y.ravel();w=1+np.minimum(4.,abs(v)/max(.003,np.quantile(abs(v),.965)))
+                  A*=w[:,None];rhs=w*v
+                  diag=np.maximum(np.sum(A*A,axis=0),1e-7)
+                  scale=1/np.sqrt(diag);A*=scale[None,:];C=C*scale[None,:]
+                  hess=A.T@A+mu*np.eye(n);grad=A.T@rhs
+                  cf=np.repeat(floor,mar[0].size)[active];slack=mar.ravel()[active]-cf
+                  # Keep the linearized iterate in the admissible set, including the
+                  # previously unobserved actual shape spikes at all spatial knots.
+                  lo=np.minimum(0.,-.85*slack)
+                  trial=osqp.OSQP()
+                  trial.setup(P=sparse.csc_matrix(np.triu(hess)),q=grad,A=sparse.csc_matrix(C),l=lo,u=np.full(len(lo),np.inf),
+                              eps_abs=2e-6,eps_rel=2e-6,max_iter=3500,verbose=False,polishing=False)
+                  sol=trial.solve();gain=0.;z=read(c);old=float(np.mean((w*v)**2))
+                  if sol.x is not None and np.isfinite(sol.x).all() and sol.info.status_val in (1,2,7):
+                      d=scale*sol.x;pr=np.abs(A@sol.x)/w
+                      d*=min(1.,.15/max(.001,np.quantile(pr,.998)))
+                      for factor in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125,.00390625,.001953125):
+                          x=c+factor*d;rz=read(x)
+                          if not feasible(rz):continue
+                          rv=np.asarray(raw(x)[0]).ravel();cost=float(np.mean((w*rv)**2))
+                          if np.isfinite(cost) and cost<old*(1-1e-10):
+                              gain=factor;c=x;z=rz;old=cost;break
+                  row=[stepid,gain,old,sol.info.status,[v.tolist() for v in z]]
+                  record.append(row);print('HARD_TUBE_SQP_STEP',word,row,flush=True)
+                  mu=max(2e-5,mu*.7) if gain>=.01 else min(30.,mu*2.2)
+              tt=np.unique(np.r_[np.linspace(0,1,35),.002,.008,.024,.105,.332,.711,.958,.988,.997])
+              end=Geometry(104,161,tt,word);z=[np.asarray(v) for v in jax.jit(lambda x:summarize(end,x))(c)]
+              pairs=balls(c,word);print('HARD_TUBE_SQP_FINAL',word,[v.tolist() for v in z],max(v[1] for v in pairs),flush=True)
+              Path('tube-sqp.json').write_text(json.dumps(dict(word=word,physicalGates=floor.tolist(),start=[v.tolist() for v in init],
+                    final=[v.tolist() for v in z],history=record,pairs=pairs),allow_nan=False))
+              np.savez_compressed('tube-sqp.npz',controls=c,word=word)
           if __name__=='__main__':main()
-          FLOW_TUBE
-          python -m py_compile convex_offset.py short_shape.py projected_meridian.py directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py joint_compensated_shoulder.py mobile_rim_shoulders.py clamped_spin_radius.py middle_physical_latitude.py
-          pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3 "jax[cpu]==0.4.38"
+          LEVEL_SQP
+          python -m py_compile level_tube_sqp.py mobile_angle.py projected_meridian.py directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py joint_compensated_shoulder.py mobile_rim_shoulders.py clamped_spin_radius.py middle_physical_latitude.py
+          pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3 osqp==1.0.4 "jax[cpu]==0.4.38"
       - name: Restore the independently enclosed Cartesian polar disk at its original representative
         run: |
           python - <<'PY'
           import os,hashlib,zipfile,pathlib,subprocess
           items=[[16517151383,14971763,"edab86d22980b5a903b1f6930933881c67b07801a3db8b3f1e3ac862da5e70ff","source-data","whole-radial-cartesian-cap"]]
-          part=int(os.environ['SECTION'])
-          if part>=4:
-              fixed=[[16533781962,8806,"eb27d8bcfb811bf8573bd7244022ceda9410d902d73c3fda9055c049f52581fc","previous","short-shape"],[16533267277,8830,"493d13bbe4e5661fb7073f27378a75416c01591aaa88ca9d77d8e8f9359dde26","previous","short-shape"]]
-              items.append(fixed[part%2])
+          known=[[16535825390,12116,"aea9bfc90f1ec17aee888d0cbefa534070d74d97902c63a8f4e9b6f04f1189fb","previous","mobile-angle"],[16534904225,12108,"d5ee26ad4792346a7287c257a2301e9981ac568ea45869a7f18afbc3fb5ad66c","previous","mobile-angle"]]
+          items.append(known[int(os.environ['SECTION'])])
           for item,size,sha,d,pre in items:
               url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
               z=pathlib.Path(str(item)+".zip")
@@ -552,11 +620,11 @@ jobs:
                   assert sorted(f.namelist())==[pre+".json",pre+".npz"]
                   for p in f.namelist():(out/p).write_bytes(f.read(p))
           PY
-      - name: Solve and independently evaluate the whole inward offset inequalities
+      - name: Fit all Gram data and inspect full shoulder, cap and opposite-side normal balls
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(["python","convex_offset.py"])
+          p=subprocess.Popen(["python","level_tube_sqp.py"])
           while True:
               try: rc=p.wait(timeout=3000);break
               except subprocess.TimeoutExpired: subprocess.run(["python","read_rules.py"],check=True)
@@ -565,8 +633,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: whole-convex-offset-${{ matrix.part }}
+          name: whole-level-tube-sqp-${{ matrix.part }}
           path: |
-            flow.json
-            flow.npz
+            tube-sqp.json
+            tube-sqp.npz
           retention-days: 30
