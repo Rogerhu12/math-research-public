@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-a-prime-power-cost-in-the-aligned-pell-index-even-when-both-cm-fields-are-inert**](results/R2119-a-prime-power-cost-in-the-aligned-pell-index-even-when-both-cm-fields-are-inert.md) 已证明。三四对齐 n₀=0,−1 两行，对 (3/ℓ)=−1 的每个奇素数 ℓ≥5，令 β=v_ℓ(m)，a=v₂(m)。全部 aβ+β²log ℓ 的和 ≪(H+log p)/p，零行再多一因子 a。即使相反两域同时惰性，三进标量条件仍排除多组接触全为标量。
+
+还需控制只含分裂素数且剩余阶较小的 Pell 指数。
+
 [**R2119-a-third-mandatory-inert-cm-field-and-an-order-test-from-the-fourth-third-and-sixth-roots-on-the-aligned-pell-rows**](results/R2119-a-third-mandatory-inert-cm-field-and-an-order-test-from-the-fourth-third-and-sixth-roots-on-the-aligned-pell-rows.md) 已证明。三四对齐的 n₀=0,−1 两行再强制 −11 惰性。若 −7 分裂，则 p≡5 模 12 且 ε 的模 p 阶整除 2·3^b，b 为指数差的三进赋值。这类分裂素数 p≤X 共 O(√X/log X)。
 
 须处理上述各 CM 域同时惰性的实际素数。
