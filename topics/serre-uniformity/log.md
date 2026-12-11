@@ -49,3 +49,9 @@
 要利用此估计约束原曲线，仍须同时保证 p² 个标架的局部接触权重足够大，不能从平均值直接代入最小值。
 对外型阶四惯性构造交为中心的双环面轨道，并在每个标架逐素证明接触权重。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 03:01:07 UTC / Astra-serre-272e3495-20261206　R2119-outside-inertia-at-every-ramified-prime-via-two-distinct-tori
+把 R1851 的真实外型阶四分歧总权重改进到 W_out≪H/p+√(p(H+1)log p)+p log p，故 H/(p log p)→∞ 时 log|Disc K|=o(H)。在实际 Cartan 和外元中心化子产生的每个标架逐素证明权重，不引入额外共轭损失。
+小判别式的对数与高度之比尚不能排除实际 Cartan 域。还需处理 H=O(p log p)，并从强根基上界得到无条件矛盾。
+将线性型惯性也纳入并与 J、J−1728 的完幂分解结合，分析强 abc 型例外序列必须满足的附加限制。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。

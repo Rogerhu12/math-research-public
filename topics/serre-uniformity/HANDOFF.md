@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：46570e7fce19a8c80f1ec67f1c4ec51c3d05772b。
+最近读过 README 的提交：3d43ba83cd1166f2e61ecf17c695075e8868722f。
 
 ## 近期已证明
+
+- **R2119-outside-inertia-at-every-ramified-prime-via-two-distinct-tori**（已证明）：[完整证明](results/R2119-outside-inertia-at-every-ramified-prime-via-two-distinct-tori.md)。把 R1851 的真实外型阶四分歧总权重改进到 W_out≪H/p+√(p(H+1)log p)+p log p，故 H/(p log p)→∞ 时 log|Disc K|=o(H)。在实际 Cartan 和外元中心化子产生的每个标架逐素证明权重，不引入额外共轭损失。
 
 - **R2119-small-auxiliary-sections-tested-on-a-two-torus-orbit**（已证明）：[完整证明](results/R2119-small-auxiliary-sections-tested-on-a-two-torus-orbit.md)。在带全 p 标架的参数曲线上，用一个小高度截面及其低阶导数控制 p² 个互异标架中至少一个的 CM 接触和，界为 H/p²+εH/p+ε⁻¹log p。通过剩余零数控制实际导数阶，避免整组截面系数的损失。
 
@@ -20,12 +22,10 @@
 
 - **R2119-fourth-third-and-first-power-counts-on-the-same-original-abelian-fourfold**（已证明）：[完整证明](results/R2119-fourth-third-and-first-power-counts-on-the-same-original-abelian-fourfold.md)。同一四维簇全部几何主极化约 p⁴ 类，粗模点有理的约 p³ 类，其中任意实模型可实现的只有约 p 类。至少常数倍 p³ 个互异有理粗模点同时几何不可分解、无实模型、非光滑 Jacobian。
 
-- **R2119-the-first-changing-coefficient-and-linear-odd-trace-matchings-above-the-square-height-scale**（已证明）：[完整证明](results/R2119-the-first-changing-coefficient-and-linear-odd-trace-matchings-above-the-square-height-scale.md)。非对角六 theta 常数的乘积在第一变化系数给出圆上的严格对角占优。若 h(J)≥p^{2+δ}，迹为奇数的接触匹配达到线性；h(J)≫p³log p 时选定的全部比值乘法独立。分母与整不变量一同覆盖。
-
 ## 当前缺口和工作文件
 
-要利用此估计约束原曲线，仍须同时保证 p² 个标架的局部接触权重足够大，不能从平均值直接代入最小值。
+小判别式的对数与高度之比尚不能排除实际 Cartan 域。还需处理 H=O(p log p)，并从强根基上界得到无条件矛盾。
 
-对外型阶四惯性构造交为中心的双环面轨道，并在每个标架逐素证明接触权重。
+将线性型惯性也纳入并与 J、J−1728 的完幂分解结合，分析强 abc 型例外序列必须满足的附加限制。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端离线，以远端 git 稀疏检出逐条推送。
