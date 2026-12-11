@@ -288,3 +288,5 @@
 - [R1727](results/R1727-one-static-saddle-shoulder-with-exact-latitude-metric-and-flat-receiver.md) pays the full eight-mark displacement .36 with one active disk and a flat receiver. Embedded static shoulders pay the entire latitude metric; three finite budgets miss the other two rows.
 
 - [R1750](results/R1750-the-fourth-transverse-jet-of-the-dihedral-longitude.md) A fourth-order waist identity for the fixed R1600 metric excludes a scaled sine heading at intermediate amplitude or a transverse cosine heading, even with arbitrary entire corrections at the zeroth and fourth transverse orders. One intermediate time suffices. It leaves nonentire angular corrections open.
+
+- [R1732](results/R1732-realized-endpoint-metrics-with-either-sign-of-waist-curvature.md) A family of realized thick macroscopic opposite pairs changes the sign of the entire waist curvature. Its true turning collar imposes an explicit phase-dependent mean curvature. Four joint searches evaluate the remaining polar matching.
