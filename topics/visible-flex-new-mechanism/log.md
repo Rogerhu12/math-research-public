@@ -214,3 +214,5 @@
 - A 在 .github/workflows/ 增加 analytic-oval-exact-waist-area-jet-and-free-scalar-clocks.yml，用于从真实水平闭球末数组继续，显式加入 rho_t² 所决定的整角腰部三阶势，并给面积势三个独立时间控制。
 
 - A [全角腰部三阶面积势](results/R940-the-horizontal-cap-forces-a-full-angular-third-area-jet-at-the-moving-waist.md) 真帽强制 f_uuu=CD³(K0²rho_t²−K0)−CDℓ²，含40频与二次时间，已显式保留且从757维实回件续到三标量时间控制。
+
+- [反向卷盘的两张完整标记球与面积窗](results/R940-a-reverse-roll-has-an-all-phase-steiner-area-window-for-two-complete-flat-marked-balls-and-an-independent-planar-control.md)使两半径1.34硬标球全时保持平坦，裸面积可取124。[同一非凸闭球的整管、双号与自由片](results/R940-a-reverse-rolling-sphere-has-two-flat-material-balls-one-changing-negative-plate-and-a-complete-equal-area-tube.md)给初径 ≤8.84168，全时 reach >.89029158242，两号末幅 >2.868114808/2.944491181，负脐间距改变 >.05864396。真实自由片对固定局部g <.801 ppm，全相总面积及两号高斯质量相同；整补盘共同度量与冻结精化仍欠。

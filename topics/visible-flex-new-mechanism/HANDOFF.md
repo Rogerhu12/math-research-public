@@ -24,7 +24,7 @@
 
 ## B global　卷盘与完整外壳
 
-[同一硬标的两端整球度量](results/R940-one-marked-ball-excludes-every-registration-of-the-broad-rolling-sphere-fixing-that-mark-at-2500-parts-per-million.md)严排广口卷盘及只改南法支撑的候选：初半径1.30附近真高斯面积亏 $>.07545584$，任固定该标的登记均须 $\epsilon>.0025$。 两个真实末标仍 $>2.84099,2.91737$，去标差为正，整管 $>.88432049$。下一对象要移动该硬标附近的正帽；小尺度南方改形不够。 [另一固定开口的非线性续接](results/R940-an-open-rolling-port-carries-a-two-dimensional-common-saddle-metric-below-one-ppm-and-must-export-two-ruling-moments.md)独立全相网已达 $4.37\,10^{-13}$。[水平凸截面闭球](results/R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md)在同一物体上已证全时几何及双号位移，仍欠共同 $g$（现有谱误差为百分量级）和冻结输入精化。 [旧全局记录](https://github.com/Rogerhu12/math-research-public/blob/70a07e4b478a0c187aeceae793330152e62970e5/topics/visible-flex-new-mechanism/HANDOFF.md)。
+[反向卷盘的两张完整标记球与面积窗](results/R940-a-reverse-roll-has-an-all-phase-steiner-area-window-for-two-complete-flat-marked-balls-and-an-independent-planar-control.md)使两半径1.34硬标球全时保持平坦，裸面积可取124。[同一非凸闭球的整管、双号与自由片](results/R940-a-reverse-rolling-sphere-has-two-flat-material-balls-one-changing-negative-plate-and-a-complete-equal-area-tube.md)给初径 ≤8.84168，全时 reach >.89029158242，两号末幅 >2.868114808/2.944491181，负脐间距改变 >.05864396。真实自由片对固定局部g <.801 ppm，全相总面积及两号高斯质量相同；整补盘共同度量与冻结精化仍欠。 [原广口的固定标记面积矛盾](results/R940-one-marked-ball-excludes-every-registration-of-the-broad-rolling-sphere-fixing-that-mark-at-2500-parts-per-million.md)仍排它自身的南方改形。 [历史路线](https://github.com/Rogerhu12/math-research-public/blob/178e9e34981d6d911242672438914210e4ba91c2/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
 ## C exact jet extension
 
