@@ -1,0 +1,278 @@
+"""Fit real rigid copies of an initial material patch inside a closed moving cap.
+
+The same proper spatial rotation acts on both hemispheres after the original
+southern jets have been reflected. Every new tangent and every chord is A+R B.
+"""
+import numpy as np
+from scipy.optimize import minimize
+from scipy.spatial.transform import Rotation
+
+
+I4=np.eye(4)
+MIRROR=np.array([1.,1.,-1.])
+
+
+def rotation_form(M):
+    """Quaternion quadratic equal to trace(M.T @ R), scalar quaternion entry first."""
+    trace=np.trace(M,axis1=-2,axis2=-1)
+    K=np.empty((*M.shape[:-2],4,4))
+    K[...,0,0]=trace
+    skew=np.stack((M[...,2,1]-M[...,1,2],M[...,0,2]-M[...,2,0],M[...,1,0]-M[...,0,1]),axis=-1)
+    K[...,1:,0]=skew;K[...,0,1:]=skew
+    K[...,1:,1:]=M+M.swapaxes(-1,-2)-trace[...,None,None]*np.eye(3)
+    return K
+
+
+def outer(x,y):
+    return x[...,None]*y[...,None,:]
+
+
+def squared_length(a,b):
+    return (np.sum(a*a+b*b,axis=-1)[...,None,None]*I4+2*rotation_form(outer(a,b)))
+
+
+def determinant(a,b,c,d,e,f):
+    """Coefficient form of det(a+Rb,c+Rd,e+Rf), using R in SO(3)."""
+    k=np.sum(a*np.cross(c,e)+b*np.cross(d,f),axis=-1)
+    m=(outer(np.cross(c,e),b)+outer(np.cross(e,a),d)+outer(np.cross(a,c),f)
+       +outer(a,np.cross(d,f))+outer(c,np.cross(f,b))+outer(e,np.cross(b,d)))
+    return k[...,None,None]*I4+rotation_form(m)
+
+
+def scalar_product_jet(w,z):
+    out=w[:,0,None,None]*z
+    out[:,1:]+=w[:,1:,None]*z[:,0,None,:]
+    for k,(i,j) in enumerate(((1,1),(1,2),(2,2)),3):
+        out[:,k]+=w[:,i,None]*z[:,j]+w[:,j,None]*z[:,i]
+    return out
+
+
+def material_cutoff(xy,disk):
+    y,u=xy.T;cy,cu,dy,du=disk
+    if cy==1.:
+        s=(1.-y)/dy;ds=np.tile([-1./dy,0.],(len(y),1));d2=np.zeros((len(y),3))
+    else:
+        angle=2*np.pi*(u-cu);scale=1.-np.cos(2*np.pi*du)
+        s=((y-cy)/dy)**2+(1.-np.cos(angle))/scale
+        ds=np.c_[2*(y-cy)/dy**2,2*np.pi*np.sin(angle)/scale]
+        d2=np.c_[np.full(len(y),2./dy**2),np.zeros(len(y)),(2*np.pi)**2*np.cos(angle)/scale]
+    t=np.clip((s-.25)/.75,0.,1.)
+    v=1.-t**3*(10.-15.*t+6.*t*t)
+    first=-30.*t*t*(1.-t)**2/.75
+    second=-60.*t*(1.-t)*(1.-2.*t)/.75**2
+    return np.c_[v,first[:,None]*ds,first[:,None]*d2+second[:,None]*ds[:,[0,0,1]]*ds[:,[0,1,1]]]
+
+
+def choose_disks(sites,initial,sections,r):
+    iv0=np.linalg.inv(np.linalg.cholesky(initial[:,1:3]@initial[:,1:3].swapaxes(1,2)))
+    pools=[[],[]]
+    for t,z in sections:
+        T=z[:,1:3];cross=np.cross(T[:,0],T[:,1]);n=cross/np.linalg.norm(cross,axis=1)[:,None]
+        E=iv0@T;error=abs(np.linalg.eigvalsh(E@E.swapaxes(1,2))-1.).max(axis=1)
+        ii=(z[:,3:]@n[:,:,None])[:,:,0][:,[0,1,1,2]].reshape(-1,2,2)
+        h=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(1,2)))
+        curvature=r*abs(np.linalg.eigvalsh(h@ii@h.swapaxes(1,2))).max(axis=1)
+        for pool,price in zip(pools,(error,curvature)):
+            ids=np.flatnonzero(sites[:,0]>.002)
+            for i in ids[np.argsort(price[ids])[-20:]]:pool.append((float(price[i]),float(t),sites[i].tolist()))
+    disks=[];witness=[]
+    for label,pool in zip(('metric','curvature'),pools):
+        for price,t,p in sorted(pool,key=lambda v:-v[0]):
+            y,u=p
+            if y>.93:d=(1.,0.,min(.18,max(.075,2*(1-y))),.5)
+            else:d=(y,u,min(.16,.46*y,.46*(1-y)),.135)
+            def separate(a):
+                return (abs(d[0]-a[0])>d[2]+a[2] or
+                        (d[0]<1. and a[0]<1. and abs((d[1]-a[1]+.5)%1.-.5)>d[3]+a[3]))
+            if all(separate(a) for a in disks):
+                disks.append(d);witness.append(dict(kind=label,time=t,material=p,value=price));break
+    return disks,witness
+
+
+def patch_sites(disks):
+    points=[]
+    for y,u,dy,du in disks:
+        for s in (.08,.24,.33,.49,.68,.87,1.02):
+            for v in (np.arange(17)+.133)/17:
+                if y==1.:points.append((1.-dy*s,v))
+                else:points.append((y+dy*np.sqrt(s)*np.cos(2*np.pi*v),(u+du*np.sqrt(s)*np.sin(2*np.pi*v))%1.))
+    return np.asarray(points).reshape(-1,2)
+
+
+def affine_jets(z0,zt,centers0,centerst,weights):
+    a=zt.copy();b=np.zeros_like(a)
+    for i,w in enumerate(weights):
+        old=z0.copy();old[:,0]-=centers0[i]
+        current=zt.copy();current[:,0]-=centerst[i]
+        a-=scalar_product_jet(w,current);b+=scalar_product_jet(w,old)
+    return np.concatenate((a,a*MIRROR)),np.concatenate((b,b*MIRROR))
+
+
+def matrix(q):
+    q=np.asarray(q);return Rotation.from_quat(np.r_[q[1:],q[0]]).as_matrix()
+
+
+def fit_quaternion(a,b,z0,zt,r,anchor):
+    T0=z0[:,1:3];T=zt[:,1:3]
+    inv0=np.linalg.inv(np.linalg.cholesky(T0@T0.swapaxes(1,2)))
+    inv=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(1,2)))
+    cross=np.cross(T[:,0],T[:,1]);size=np.linalg.norm(cross,axis=1)
+    normal=cross/size[:,None];lower=.85*size
+    a1,a2=a[:,1],a[:,2];b1,b2=b[:,1],b[:,2]
+    orient=determinant(a1,b1,a2,b2,normal,np.zeros_like(normal))
+    pieces=[1.4*(I4-orient/lower[:,None,None])]
+    for angle in np.pi*(np.arange(12)+.19)/12:
+        e=np.array([np.cos(angle),np.sin(angle)])
+        v=e@inv0;g=squared_length(np.einsum('ni,nia->na',v,a[:,1:3]),np.einsum('ni,nia->na',v,b[:,1:3]))
+        pieces.extend((g-I4,I4-g))
+        v=e@inv;vv=v[:,[0,0,1]]*v[:,[0,1,1]]*np.array([1.,2.,1.])
+        av=np.einsum('ni,nia->na',v,a[:,1:3]);bv=np.einsum('ni,nia->na',v,b[:,1:3])
+        ah=np.einsum('ni,nia->na',vv,a[:,3:]);bh=np.einsum('ni,nia->na',vv,b[:,3:])
+        k=determinant(a1,b1,a2,b2,ah,bh)*(r/lower[:,None,None]);l=squared_length(av,bv)
+        pieces.extend((1.4*(k-l),1.4*(-k-l)))
+    # The upper and lower hemispheres share the same rotation. Select old
+    # signed contact pairs involving a movable endpoint before fitting it.
+    dots=[];n=len(zt);active=np.max(abs(b),axis=(1,2))>0.
+    for i in range(0,n,80):
+        ds=zt[None,:,0]-zt[i:i+80,None,0];sq=np.sum(ds*ds,axis=2)
+        signed=np.divide(2*r*np.einsum('ijk,ik->ij',ds,normal[i:i+80]),sq,out=np.zeros_like(sq),where=sq>1.e-11)
+        mask=(active[None,:]|active[i:i+80,None])&(sq>1.e-11)
+        for side in (-1.,1.):
+            vals=np.where(mask,side*signed,-np.inf).ravel();ids=np.argsort(vals)[-4:]
+            for k in ids[np.isfinite(vals[ids])]:
+                p,q=divmod(int(k),n);dots.append((p+i,q))
+    if dots:
+        p,q=np.asarray(sorted(set(dots))).T
+        da=a[q,0]-a[p,0];db=b[q,0]-b[p,0]
+        oldsq=np.sum((zt[q,0]-zt[p,0])**2,axis=1)
+        f=determinant(a1[p],b1[p],a2[p],b2[p],da,db)*(2*r/lower[p,None,None]);l=squared_length(da,db)
+        pieces.extend((1.5*(f-l)/oldsq[:,None,None],1.5*(-f-l)/oldsq[:,None,None]))
+    K=np.concatenate(pieces)
+    K=K[np.max(abs(K-np.trace(K,axis1=1,axis2=2)[:,None,None]*I4/4),axis=(1,2))>2.e-12]
+    if not len(K):return np.array([1.,0.,0.,0.]),dict(varying_forms=0)
+    def objective(x):
+        n=np.linalg.norm(x)
+        if n<1.e-12:return 1.e10,np.ones(4)
+        q=x/n;d=K@q;v=d@q;k=float(v.max());w=np.exp(26.*(v-k));total=w.sum()
+        g=(2./total)*(w@d)
+        return k+np.log(total)/26.,(g-q*(q@g))/n
+    choices=[]
+    for start in ([1.,0.,0.,0.],anchor):
+        sol=minimize(objective,start,jac=True,method='L-BFGS-B',options={'maxiter':55,'ftol':1.e-12})
+        if np.all(np.isfinite(sol.x)) and np.linalg.norm(sol.x)>.1:
+            q=sol.x/np.linalg.norm(sol.x);choices.append((float(np.max((K@q)@q)),q))
+    if not choices:raise ArithmeticError('no unit rotation recovered')
+    value,q=min(choices,key=lambda x:x[0])
+    return q,dict(varying_forms=len(K),finite_signed_rotation_peak=value,selected_parent_chords=len(dots))
+
+def proper_pose(initial,later,selected):
+    x=initial[selected,1:3].reshape(-1,3);y=later[selected,1:3].reshape(-1,3)
+    covariance=y.T@x
+    left,_,right=np.linalg.svd(covariance)
+    sign=np.linalg.det(left@right);R=(left*np.array([1.,1.,sign]))@right
+    q=Rotation.from_matrix(R).as_quat()
+    return np.r_[q[-1],q[:3]]
+
+
+def quantities(z0,z,r,cylinder):
+    T0=z0[:,1:3];T=z[:,1:3];n=np.cross(T[:,0],T[:,1]);n/=np.linalg.norm(n,axis=1)[:,None]
+    inv=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(1,2)))
+    inv0=np.linalg.inv(np.linalg.cholesky(T0@T0.swapaxes(1,2)))
+    E=inv0@T;g=abs(np.linalg.eigvalsh(E@E.swapaxes(1,2))-1.).max()
+    ii=np.einsum('nki,ni->nk',z[:,3:],n)[:,[0,1,1,2]].reshape(-1,2,2)
+    focal=r*abs(np.linalg.eigvalsh(inv@ii@inv.swapaxes(1,2))).max()
+    far=0.
+    for i in range(0,len(z),96):
+        d=z[None,:,0]-z[i:i+96,None,0];s=np.sum(d*d,axis=2)
+        p=np.divide(2*r*abs(np.einsum('ijk,ik->ij',d,n[i:i+96])),s,out=np.zeros_like(s),where=s>1.e-11)
+        far=max(far,float(p.max()))
+    return np.array([float(g),float(focal),far,cylinder(z)])
+
+
+def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previous=None):
+    times=np.asarray(times);discovery_y=np.r_[.001,.007,.025,.07,.15,.65,.93,.985,.998,(np.arange(10)+.374)/10]
+    Y,U=np.meshgrid(discovery_y,(np.arange(29)+.237)/29,indexing='ij')
+    sites=np.vstack((np.c_[Y.ravel(),U.ravel()],[1.,0.],np.asarray(extra).reshape(-1,2)))
+    sites=np.unique(sites,axis=0)
+    if previous and previous.get('material_disks') is not None:
+        disks=previous['material_disks'];peaks=previous['actual_foot_selection']
+    else:
+        z0=sample(0.,sites)
+        sections=[(float(t),sample(float(t),sites)) for t in times[1:]]
+        disks,peaks=choose_disks(sites,z0,sections,r)
+    report=dict(material_disks=disks,actual_foot_selection=peaks,
+                controls='one proper rotation per retained time, normalized quaternion interpolation; the same rotation is applied in world coordinates on both hemispheres',
+                initial_and_protected_waist_fixed=True,phase_fits=[],trials=[])
+    if previous:report.update(previous)
+    if report.get('completed'):return report
+    write(report)
+    if not disks:
+        report.update(completed=True);write(report);return report
+    center=np.asarray([d[:2] for d in disks]);centers0=sample(0.,center)[:,0]
+    padding=patch_sites(disks)
+    sites=np.unique(np.vstack((sites,padding)),axis=0)
+    w=[material_cutoff(sites,d) for d in disks]
+    z0=sample(0.,sites);init=np.concatenate((z0,z0*MIRROR))
+    quat=[np.array([1.,0.,0.,0.])]
+    phase_fit={float(q['time']):q for q in report['phase_fits']}
+    for t in times[1:]:
+        if float(t) in phase_fit:
+            q=np.asarray(phase_fit[float(t)]['quaternion'])
+            if abs(q@q-1.)>1.e-12 or q@quat[-1]<-1.e-14:raise ArithmeticError('changed saved unit quaternion')
+            quat.append(q);continue
+        zt=sample(float(t),sites);all_t=np.concatenate((zt,zt*MIRROR))
+        a,b=affine_jets(z0,zt,centers0,sample(float(t),center)[:,0],w)
+        core=np.tile(sum(g[:,0] for g in w)>.6,2)
+        q,diag=fit_quaternion(a,b,init,all_t,r,proper_pose(init,all_t,core))
+        if q@quat[-1]<0.:q=-q
+        quat.append(q);report['phase_fits'].append(dict(time=float(t),quaternion=q.tolist(),**diag));write(report)
+    quat=np.asarray(quat)
+    report.update(clock=times.tolist(),quaternions_scalar_first=quat.tolist());write(report)
+    def rotate(t):
+        j=min(len(times)-2,max(0,np.searchsorted(times,t,side='right')-1))
+        s=(t-times[j])/(times[j+1]-times[j]);q=(1-s)*quat[j]+s*quat[j+1]
+        if np.linalg.norm(q)<.68:raise ArithmeticError('the time lift of a patch rotation vanishes')
+        return matrix(q)
+    Y,U=np.meshgrid(np.r_[0.,.0008,.009,.037,.11,.79,.947,.993,.999,(np.arange(13)+.713)/13],
+                    (np.arange(39)+.671)/39,indexing='ij')
+    fine=[]
+    for cy,cu,dy,du in disks:
+        for s in (.04,.255,.31,.41,.53,.66,.78,.91,.975):
+            for h in (np.arange(23)+.623)/23:
+                if cy==1.:fine.append([1-dy*s,h])
+                else:fine.append([cy+dy*np.sqrt(s)*np.cos(2*np.pi*h),(cu+du*np.sqrt(s)*np.sin(2*np.pi*h))%1.])
+    sites=np.unique(np.vstack((np.c_[Y.ravel(),U.ravel()],np.asarray(fine),[1.,0.],np.asarray(extra).reshape(-1,2))),axis=0)
+    z0=sample(0.,sites);init=np.concatenate((z0,z0*MIRROR))
+    weights=[material_cutoff(sites,d) for d in disks]
+    gains=np.asarray([0.,1.,.5,.25,.125,.0625])
+    history=list(report.get('held_phases',[]))
+    observed={float(z['t']) for z in history}
+    peak=np.max([z['prices'] for z in history],axis=0) if history else np.full((len(gains),4),-np.inf)
+    full_core_error=float(report.get('held_full_core_relative_gram_roundoff',0.))
+    for t in np.unique(np.r_[times,(times[:-1]+times[1:])/2]):
+        if float(t) in observed:continue
+        t=float(t);zt=sample(t,sites);base=np.concatenate((zt,zt*MIRROR))
+        a,b=affine_jets(z0,zt,centers0,sample(t,center)[:,0],weights)
+        fully=a+b@rotate(t).T if t else base
+        core=np.tile(sum(g[:,0] for g in weights)==1.,2)
+        if np.any(core):
+            T=fully[core,1:3];S=init[core,1:3]
+            E=np.linalg.solve(np.linalg.cholesky(S@S.swapaxes(1,2)),T)
+            full_core_error=max(full_core_error,float(abs(np.linalg.eigvalsh(E@E.swapaxes(1,2))-1.).max()))
+        cylinder=cylinder_factory(t,sites)
+        values=[]
+        for gain in gains:
+            z=base+gain*(fully-base) if gain else base
+            values.append(quantities(init,z,r,cylinder))
+        peak=np.maximum(peak,values);history.append(dict(t=t,prices=np.asarray(values).tolist()))
+        report.update(held_site_count_per_hemisphere=len(sites),held_full_core_relative_gram_roundoff=full_core_error,
+                      gains=gains.tolist(),held_phases=history,peak=peak.tolist());write(report)
+    before=np.r_[peak[0,0],np.maximum(0.,peak[0,1:3]-1.),max(0.,peak[0,3])]
+    norm=np.array([1.,1.4,1.5,1.5]);accepted=[]
+    for i in range(1,len(gains)):
+        after=np.r_[peak[i,0],np.maximum(0.,peak[i,1:3]-1.),max(0.,peak[i,3])]
+        if np.all(after[before==0.]<2.e-7) and (after-before)@norm < -1.e-6:
+            accepted.append((float(after@norm),float(gains[i])))
+    if accepted:report['attained_gain']=min(accepted)[1]
+    report['completed']=True;write(report)
+    return report
