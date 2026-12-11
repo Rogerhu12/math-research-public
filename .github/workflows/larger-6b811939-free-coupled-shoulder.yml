@@ -1,4 +1,4 @@
-name: Fit local quintic radial and Fourier corrections on the same physical sphere
+name: Fit common initial positions and radial Fourier motions by blocked elimination
 on:
   push:
     branches: [main]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0,1,2,3,4,5,6,7]
+        part: [0,1,2,3,4,5]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: e1ac9194e4d6414c335bc951f964e471703e0ea0
+      NEW_SOURCE: 7600014b7d8a513cb071ff39b5dcffe5be2b593c
       LAST_READ: d453520866032d09e2fc5b8ef34eb6db1ee01ffb
       OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-band-${{ matrix.part }}
+          name: coupled-complete-cap-jointBand-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
