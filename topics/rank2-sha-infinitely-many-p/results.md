@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2056（A complementary diagonal for every nonzero angular residue）**。以加法式确定超奇异有理原函数的全首窗，进而把 $b>0$ 时 $C_{b,1}$ 的首位精确化为反角色在 $a=p-1-b$ 的真实偏对角。每个固定 $a\equiv4\bmod6$，所有充分大惯素都有 $v_p C_{p-1-a,1}=a-1$，从而在 $n=(p+1)p^j-a-2$ 给出不要求低权范数为单位的精确分母公式。[完整证明](results/R2056-a-complementary-diagonal-for-every-nonzero-angular-residue.md)。
+
 - **R2055（The rational square at all split auxiliaries and unbounded residue orders at eighty-nine）**。单分裂位 Yang 矩阵积分给精确因子 $s$，从两个互素辅助的射线域降出统一正有理数 $\kappa$，故 $\ell_s(Z_s)^2=-12d_0^2\kappa\,\#C(\mathbf F_s)[T^2]\mathcal L_s$。用 R1516 原 89 零主部和 Jaswal 一阶配对，可令三表的 89 阶赋值恰为 $h-e$，同时避开任意含扭固定有限代数数表的所有约化。尚未排除仅限有限素支撑。[完整证明](results/R2055-the-rational-square-at-all-split-auxiliaries-and-unbounded-residue-orders-at-eighty-nine.md)。
 
 - **R2054（A weight-two theta series and the original tangent on its fixed zero divisor）**。用显式奇截面及共轭晶格变换，将原惯素数除 p 首位精确化为权 p+1 伴随模形式在固定权二尖点形式零除子上的一阶微分。完整 Fourier 公式含原双数 Hecke 角色、非单位 V_(p²) 项与 Hasse 修正，U_p 的一次、二次返回均为精确等式。[完整证明](results/R2054-a-weight-two-theta-series-and-the-original-tangent-on-its-fixed-zero-divisor.md)。
