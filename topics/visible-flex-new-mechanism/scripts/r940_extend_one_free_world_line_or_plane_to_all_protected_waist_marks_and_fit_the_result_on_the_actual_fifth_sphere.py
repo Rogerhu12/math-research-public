@@ -455,6 +455,61 @@ def choose_line_axes_and_one_free_material_metric(T,choices,initial_axes,free):
                                 inverse_tensors_are_construction_variables=True)
 
 
+def free_projected_height(initial, final):
+    """Minimize a material height difference over two unit axes and a translation."""
+    from scipy.optimize import minimize_scalar
+    sign = np.diag([1., 1., 1., -1., -1., -1.])
+    positions = np.column_stack((initial, -final))
+    centered = positions - positions.mean(axis=0)
+    covariance = centered.T @ centered / len(centered)
+    def lowest(multiplier):
+        return np.linalg.eigvalsh(covariance + multiplier * sign)[0]
+    radius = max(np.linalg.norm(covariance, 2), 1.e-15)
+    optimum = minimize_scalar(lambda value: -lowest(value), bounds=(-radius, radius),
+                              method='bounded', options={'xatol': 1.e-15})
+    multiplier = max((0., -radius, float(optimum.x), radius), key=lowest)
+    roots, basis = np.linalg.eigh(covariance + multiplier * sign)
+    # At a multiple minimum take an isotropic combination in its null cluster.
+    candidate_axes = []
+    for count in range(1, 7):
+        space = basis[:, :count]
+        sv, rotation = np.linalg.eigh(space.T @ sign @ space)
+        if sv[0] < 0. < sv[-1]:
+            vector = space @ (rotation[:, 0] * np.sqrt(sv[-1]) +
+                              rotation[:, -1] * np.sqrt(-sv[0]))
+        else:
+            vector = basis[:, 0]
+        left, right = vector[:3], vector[3:]
+        if min(np.linalg.norm(left), np.linalg.norm(right)) > 1.e-12:
+            unit = np.r_[left / np.linalg.norm(left), right / np.linalg.norm(right)]
+            candidate_axes.append((np.linalg.norm(centered @ unit) / np.sqrt(len(centered)), unit))
+    upper, axes = min(candidate_axes, key=lambda item: item[0])
+    # Exact centered Gram of the retained binary coordinates. A strictly positive
+    # rational LDL proves a lower bound for every real pair of unit directions.
+    exact = [[Fraction.from_float(float(v)) for v in row] for row in positions]
+    n = len(exact)
+    mean = [sum(row[i] for row in exact) / n for i in range(6)]
+    exact = [[x - v for x, v in zip(row, mean)] for row in exact]
+    shift = Fraction.from_float(multiplier)
+    lower = max(0., float(roots[0]) - 3.e-13 * max(1., radius))
+    q = Fraction.from_float(lower)
+    mat = [[sum(row[i] * row[j] for row in exact) / n +
+            ((shift if i < 3 else -shift) - q if i == j else 0)
+            for j in range(6)] for i in range(6)]
+    certified = True
+    for i in range(6):
+        if mat[i][i] <= 0:
+            certified = False
+            break
+        for j in range(i + 1, 6):
+            for k in range(i + 1, 6):
+                mat[j][k] -= mat[j][i] * mat[i][k] / mat[i][i]
+    return dict(minimum_rms_upper=float(upper), feasible_unit_axes=axes.reshape(2,3).tolist(),
+                rational_lower_for_squared_rms=[2*q.numerator,q.denominator] if certified else [0,1],
+                positive_definite_multiplier=[shift.numerator,shift.denominator],
+                initial=initial.tolist(), final=final.tolist())
+
+
 def continue_released_initial_and_moving_axes(root, auxiliary, output):
     """Restore a real whole-cap candidate and release its induced initial metric."""
     import json
@@ -579,6 +634,15 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
             line.append(abs(np.linalg.eigvalsh(g-d[:,:,None]*d[:,None,:])[:,-1]-1).max())
             plane.append(np.sum(d*d,axis=1).max())
         axes[0].append(trial[np.argmin(line)]);axes[1].append(trial[np.argmin(plane)])
+    # One set of registered material sites in both actual worlds, spanning cap and rim.
+    witness_sites=np.unique(np.linspace(0,len(xy)-1,31,dtype=int))
+    height_rows={}
+    for t in times[1:]:
+        points=common(body,float(t),*xy[witness_sites].T)[0][:,0]
+        height_rows[str(float(t))]=free_projected_height(z0[witness_sites,0],points)
+    report['minimum_registered_height_over_both_world_axes']={
+        'material':xy[witness_sites].tolist(),'phases':height_rows}
+    save()
     active=np.max(abs(field.scalar_columns(z0)[:,1:3,:field.m]),axis=(1,2))>1.e-13
     axes[0],report['whole_movie_line_axis_and_material_metric_fit']=choose_line_axes_and_one_free_material_metric(np.asarray(touch),trial,np.vstack((axes[0][0],axes[0])),active)
     save()
