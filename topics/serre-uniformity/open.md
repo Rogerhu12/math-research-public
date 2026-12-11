@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-fixed-small-prime-class-test-in-degree-at-most-forty-eight**](results/R2119-the-fixed-small-prime-class-test-in-degree-at-most-forty-eight.md) 已证明。对有限多个 j 以外，射影五挠满或七、十一挠同时满。由三个小素数的混合模曲线属表和 Faltings，固定辅助素数的非极点分裂类域测试降至次数 ≤48，可从固定挠域与固定二次域中取基域。
+
+与二进次数界不同，这些候选基域仅由三个固定挠层及固定二次域构成，尚无小素理想生成的统一上界。 沿辅助挠层有界的方向继续研究这些类群商的非平凡性和小素数生成问题。
+
 [**R2119-an-error-of-order-one-over-the-exceptional-prime-for-a-single-receiving-factor**](results/R2119-an-error-of-order-one-over-the-exceptional-prime-for-a-single-receiving-factor.md) 已证明。单一接收素数的一致计数结论和任意预定子列的密度一上极限下界均加强到 k/|N|−866/(p+1)。证明将提升配对泛函限制到测试行，再在全部加权次数上计数，损失从 O(p^{−1/3}) 降到 O(1/p)。
 
 这里仍需区别先定子列的上极限和单个固定素数的下极限。 实际原点及少数指定接收素数的有理提升尚未排除。
