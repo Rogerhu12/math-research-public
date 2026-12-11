@@ -73,10 +73,14 @@
     {
       "id": 16555612974,
       "sha256": "231b11b144d867548d940655907b8c0dad9e2d869dfd957658db02f3607103c0"
+    },
+    {
+      "id": 16557912593,
+      "sha256": "c93eded078923eefe1dda2e72dac78abd8726dc21e2aac66b19979be669885ec"
     }
   ],
   "repair_broad_physical_sites": true,
-  "physical_repair_source": "9e5194b8c214ac91a50cf1e76f2cbd85441620e3",
+  "physical_repair_source": "7666875c30d75cd1bb4099f9bc44da335d7acfbe",
   "restore_four_broad_world_layers": true,
   "continue_both_true_feet": true,
   "continue_third_order_waist": true,
@@ -113,8 +117,12 @@
     {
       "id": 16555612974,
       "sha256": "231b11b144d867548d940655907b8c0dad9e2d869dfd957658db02f3607103c0"
+    },
+    {
+      "id": 16557912593,
+      "sha256": "c93eded078923eefe1dda2e72dac78abd8726dc21e2aac66b19979be669885ec"
     }
   ],
   "restored_environment_layers": 28,
-  "full_latitude_model": "Restore the measured pose controls and select the true physical parent. Fit a clamped nonrigid spatial field from both radial velocity equations and the actual focal, signed chord and cylindrical contacts."
+  "full_latitude_model": "Restore the full nonrigid velocity coefficient archive. Resolve its Cartesian, radial, and angular components at each time in genuinely finite focal and material chord cones. Exchange measured eigenvectors and feet and price the actual continuous-time interpolant on an independent spatial and temporal sample."
 }
