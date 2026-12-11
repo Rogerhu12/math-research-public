@@ -474,3 +474,5 @@
 - R940 已证明 [五频弧长新腰](results/R940-a-five-mode-intrinsic-curvature-oval-for-the-two-mirror-reconstruction-has-both-large-material-signs.md) 全时平面管>.32059，保腰钟的任意整补两号>.90403715；若有中央反演、水平镜且腰处严格鞍，另全相异像。
 
 - [三真实积分等值上的物形与材钟联合步](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#changing-the-physical-shapes-and-the-positive-coordinate-maps-on-the-same-three-integral-level)。12+10实步保两签，17时独立谱降至[.131419,7.362244]，中间法管充分半径仅.72660，后继需全段真焦/支撑。
+
+- R940 已证明 [共同径向度量的双坐标凸窗](results/R940-a-convex-two-coordinate-test-for-the-whole-radial-metric-with-both-exact-length-and-area.md) 在固定实材图内，速度与面积密度的联合窗是凸的。空纬圈窗只需三个实物见证。精确面积与镜长可同时用方向支撑检验。
