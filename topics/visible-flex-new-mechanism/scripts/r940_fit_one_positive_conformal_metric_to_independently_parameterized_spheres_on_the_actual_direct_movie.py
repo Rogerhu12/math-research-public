@@ -137,7 +137,10 @@ def main():
         if dens is None:dens=fit_scalar(train,ld)
         test=[prices(x,c,audit,ld) for x,c in zip(ss,coords)]
         er=lambda data:[float(np.max(abs(e+(H@dens)[:,None]))) for e,H,_ in data]
-        xx=core.physical(ss[0],marks)[1];yy=core.physical(ss[-1],mapped)[1]
+        end_rays,err=coords[-1].inverse(target,mapped)
+        if err>2e-7:raise ValueError("orientation trial could not invert every actual marked ray")
+        evaluate.rays=end_rays
+        xx=core.physical(ss[0],marks)[1];yy=core.physical(ss[-1],end_rays)[1]
         weights=[free.weights(xx,yy,k,160) for k in (1,-1)]
         mags=[core.smooth_motion(xx,yy,w,k)[0] for w,k in zip(weights,(1,-1))]
         if exchange:D.exchange(ss[0])
@@ -151,12 +154,13 @@ def main():
     h=3e-6;ns=cfg['shape_columns'];ends=np.cumsum([0,*ns]);M=ends[-1];Dcols=np.eye(49)[1:1+max(ns)]
     for step in range(cfg['steps']+1):
         res=evaluate(ca,cb,cm,density,True);sections,train,peaks,validation,density,xx,yy,weights,mags,diam,rr=res
+        mapped=evaluate.rays
         row=[step,score(res),max(peaks),max(validation),min(mags),max(diam),rr.min()]
         hist.append(row);print('COMMON POSITIVE SCALAR AND PHYSICAL CORRECTION',row,'all clocks',peaks,validation,'both signs',mags,flush=True)
         np.savez_compressed(out/'one-common-conformal-metric-and-changed-true-spheres.npz',history=hist,tries=tries,initial=ca,terminal=cb,middle=cm,density=density,clocks=ts,
-                            initial_rays=marks,terminal_rays=mapped,ref_rotation=Q,axes=axes,work=peaks,independent=validation,signs=mags,focal=rr)
+                            initial_rays=marks,terminal_rays=mapped,ref_rotation=Q,axes=axes,work=peaks,independent=validation,signs=mags,focal=rr,gauges=np.array([c.phase for c in coords]))
         if step==cfg['steps']:break
-        N=M+len(density);rows=[];rhs=[]
+        N=M+len(density)+6;rot_start=M+len(density);rows=[];rhs=[]
         def add(A,v,channel):
             block=np.pad(A,((0,0),(0,4)));block[:,N+channel]=-1;rows.append(block);rhs.extend(v)
         ds=[[(section(sc.c-h*q),section(sc.c+h*q)) for q in Dcols] for sc in sections]
@@ -169,23 +173,44 @@ def main():
             G=np.zeros((*fv.shape,N))
             for j,z in enumerate((1-t,t,4*t*(1-t))):
                 S[:,:,ends[j]:ends[j+1]]=z*J[:,:,:ns[j]];G[:,:,ends[j]:ends[j+1]]=z*gb[:,:,:ns[j]]
-            S[:,:,M:]=H[:,None,:]
+            S[:,:,M:rot_start]=H[:,None,:]
+            y=coords[i].jets(raw)[0];_,hp,hq=smooth.basis(y,ld)
+            gradient=np.einsum("nij,nj->ni",core.frames(y),np.stack((hp@density,hq@density),axis=1))
+            gauge=np.cross(y,gradient)
+            S[:,:,rot_start:rot_start+3]=t*gauge[:,None,:];S[:,:,rot_start+3:]=4*t*(1-t)*gauge[:,None,:]
             val=e+(H@density)[:,None];add(S.reshape(-1,N),-val.ravel(),0);add(-S.reshape(-1,N),val.ravel(),0);add(-G.reshape(-1,N),fv.ravel(),1)
         dX=np.stack([(core.physical(y,marks)[1]-core.physical(x,marks)[1])/(2*h) for x,y in ds[0][:ns[0]]],axis=2)
         dY=np.stack([(core.physical(y,mapped)[1]-core.physical(x,mapped)[1])/(2*h) for x,y in ds[-1][:ns[1]]],axis=2)
+        y,Jend=coords[-1].jets(mapped);normal=core.frames(mapped)
+        dx_dr=[]
+        for axis in np.eye(3):
+            du=np.linalg.solve(Jend.transpose(0,2,1)@Jend,np.einsum("nij,ni->nj",Jend,-np.cross(axis,y))[:,:,None])[:,:,0]
+            dr=np.einsum("nij,nj->ni",normal,du);dt=1e-6
+            xa=core.physical(sections[-1],core.normalize(mapped-dt*dr))[1];xb=core.physical(sections[-1],core.normalize(mapped+dt*dr))[1]
+            dx_dr.append((xb-xa)/(2*dt))
+        dx_dr=np.stack(dx_dr,axis=2)
         for k,w,mag in zip((1,-1),weights,mags):
             dx=core.smooth_motion(yy,xx,w,k)[1];dy=core.smooth_motion(xx,yy,w,k)[1];J=np.zeros(N)
             J[:ends[1]]=np.einsum('ni,nik->k',dx,dX);J[ends[1]:ends[2]]=np.einsum('ni,nik->k',dy,dY)
+            J[rot_start:rot_start+3]=np.einsum("ni,nik->k",dy,dx_dr)
             add(.3*diamrow-J[None],mag-.3*diam-cfg['mark_slack'],2)
-        bounds=[(-cfg['physical_step'],cfg['physical_step'])]*M+[(-.06,.06)]*len(density)+[(0,None)]*4
+        bounds=[(-cfg['physical_step'],cfg['physical_step'])]*M+[(-.06,.06)]*len(density)+[(-cfg['phase_step'],cfg['phase_step'])]*6+[(0,None)]*4
         sol=linprog(np.r_[np.zeros(N),1,cfg['wg'],cfg['wm'],8.],A_ub=csr_matrix(np.vstack(rows)),b_ub=rhs,bounds=bounds,method='highs')
         if not sol.success:break
-        accept=False
+        accept=False;old_gauge=[x.phase.copy() for x in coords]
         for scale in .5**np.arange(10):
             z=sol.x[:N]*scale;args=[ca.copy(),cb.copy(),cm.copy()]
             for j,pa in enumerate(args):pa[1:ns[j]+1]+=z[ends[j]:ends[j+1]]
-            dd=density+z[M:];trial=evaluate(*args,dd);tries.append([step,scale,score(trial),max(trial[3]),min(trial[8])])
+            dd=density+z[M:rot_start]
+            for i,(t,x) in enumerate(zip(ts,coords)):
+                delta=t*z[rot_start:rot_start+3]+4*t*(1-t)*z[rot_start+3:]
+                x.phase=old_gauge[i]@Rotation.from_rotvec(delta).as_matrix().T
+            try:trial=evaluate(*args,dd)
+            except (ValueError,np.linalg.LinAlgError):continue
+            tries.append([step,scale,score(trial),max(trial[3]),min(trial[8])])
             if score(trial)<score(res)-4e-6 and max(trial[3])<max(validation)+.055:
                 ca,cb,cm=args;density=dd;accept=True;break
-        if not accept:break
+        if not accept:
+            for x,gauge in zip(coords,old_gauge):x.phase=gauge
+            break
 if __name__=='__main__':main()
