@@ -65,12 +65,16 @@ def main():
     q=json.loads(Path(sys.argv[1]).read_text());geo=json.loads(Path(sys.argv[2]).read_text());ws=json.loads(Path(sys.argv[3]).read_text())['waists'];pg0=load_single(sys.argv[4])
     out=Path(sys.argv[5]);out.mkdir(parents=True,exist_ok=True);cloud,poly=bank_material(geo);control=np.array(q['knots'])
     tvals=np.linspace(0.,1.,q['phases']);knots=np.linspace(0.,1.,len(control))
-    axes=np.stack([np.exp(np.interp(tvals,knots,np.log(control[:,j]))) for j in range(2)],axis=1)
     N=normal_bank(q['directions']).astype(float);N/=np.linalg.norm(N,axis=1)[:,None]
     x,y=np.meshgrid(np.arange(-4.65,4.52,.11),np.arange(-4.6,4.65,.11),indexing='ij')
     marks=np.unique(np.round(np.vstack((np.column_stack((x.ravel(),y.ravel())),poly,cloud[::4])),12),axis=0)
     raw=np.array(Boundary(ws[pg0['waist']],pg0).waist['k']);best=None;traces=[]
-    for fa,left,right,delta in q['physical_curves']:
+    for curve in q['physical_curves']:
+        fa,left,right,delta=curve[:4]
+        controls=control.copy()
+        if len(curve)>4:
+            controls[-3:]=curve[4:6]
+        axes=np.stack([np.exp(np.interp(tvals,knots,np.log(controls[:,j]))) for j in range(2)],axis=1)
         r=q['base_radius'];R0=r+delta;pg=dict(pg0,r=r)
         pg['zero_based_curvature_changes']={str(i):k*fa for i,k in enumerate(raw)}
         pg['rolling_background']={'left':[left]*2,'right':[right]*2,'corner':[.00008]*2}
@@ -86,7 +90,7 @@ def main():
         for t,(sc,R,_,m,_) in zip(tvals,seq):
             ts.append((max(0,t-ns/2),min(1,t+ns/2)))
             slabs.append({'scale':[sc-.012,sc+.012],'R':[R-.05,R+.05],'M':[m-.05,m+.05]})
-        quick=dict(q,m0=[m0-.05,m0+.05],parallel=delta)
+        quick=dict(q,m0=[m0-.05,m0+.05],parallel=delta,knots=controls.tolist())
         data=phase_data(quick,B,cloud,ts,slabs)
         for clock in q['clocks']:
             valids=filter_time(data,marks,clock,quick['m0'],r)
@@ -94,7 +98,7 @@ def main():
             field=np.stack([positions(mm,sc,R,t,clock,v,V,ang,r) for t,(sc,R,_,_,_) in zip(tvals,seq)])
             th=.86*(1-tvals)+clock[0]*tvals
             row=pick(q,mm,field,seq,th,C)
-            row.update(curve=[fa,left,right,delta],clock=clock,count=len(mm),initial_D=2*(q['initial_sphere']+R0),
+            row.update(curve=list(curve),clock=clock,count=len(mm),initial_D=2*(q['initial_sphere']+R0),
                        R_min=float(seq[:,1].min()),terminal=seq[-1].tolist(),base_period=float(C),t=tvals.tolist(),controls=seq.tolist())
             row['score']-=.3*row['initial_D']
             traces.append(row)

@@ -80,3 +80,16 @@ This obstruction is stable for the [two-moment associate insertions](R940-a-nonc
 The two signed macroscopic material bounds, image separation, equal moments, and tube certificates above remain valid for their stated objects. A new physical route has to pay this finite change or use different marked placements and metric geometry. This two-label result does not bound the distortion of every unrelated registration.
 
 [Actual marks and outward reference scalar bounds](../computations/20261211-the-literal-two-moment-mark-pair-and-its-initial-projected-return.json), [directed result](https://github.com/Rogerhu12/math-research-public/actions/runs/48731079710/artifacts/16493399401), archive SHA-256 dd3ca33163832f0c08ac9a097ee7645101b6ecc4a7895aa7c9f481bde058a760.
+
+
+### Opening the two physical returns and checking their shortcuts
+
+Scale all 36 curvature entries, including their smooth transitions, by \(\lambda\). Retain the exact developed arclength and move the actual two cuts to \(-6.35,5.57\). At \(\lambda=.94\) the total turn changes from \(3.28726\) to \(3.09003\), and the gap between the two eroded endpoint positions increases from about \(.00551\) on the old cuts to \(.882\). The three-dimensional cloud, anisotropic entropy cap, sphere clipping, two moments and induced material clock are recomputed. The weights used to test either sign are selected on the new physical placements.
+
+For the sampled convex core with developed transverse perimeter \(P_t\), a pair with flattened coordinates \((\xi_i,\eta_i)\) has a winding comparison of length \(\sqrt{(P_t-|\xi_1-\xi_2|)^2+(\eta_1-\eta_2)^2}\). For each of four physical choices and three terminal clocks, compare this length to the same pair's spatial chord at every other sampled time. The union of the two signed witness supports is used for each comparison. All twelve sets of marks pass this particular screen on 25 phases. The largest chord minus winding length ranges from \(-1.01706\) to \(-.20008\).
+
+The best joint score uses \(\lambda=.955\), common parallel addition \(.19\), and terminal rotation and translation \((-.30,-.58)\). The winding slack is \(.40407\), the two signed fits are \(2.88856,2.86651\), and the conservative initial size budget is \(9.83\). The smaller fit falls \(.08249\) short of \(0.3(9.83)\). The terminal scale and rolling radius are approximately \(.7779741,1.4923617\). At \(\lambda=.94\) and parallel addition \(.15\), the same clock gives winding slack \(.69747\) and fits \(2.85492,2.80284\) at initial size budget \(9.75\).
+
+These finite computations distinguish the cost of physically opening the return from relabeling a frozen closed body. Shorter paths on the true three-dimensional boundary, unsampled phases, and the full common metric require further control. The preceding directed inequalities apply to the earlier closed object.
+
+[Physical coefficients and temporal/material parameters](../computations/20261211-genuinely-longer-opened-rolling-cores-with-the-two-physical-closure-invariants.json), [all twelve computed configurations](https://github.com/Rogerhu12/math-research-public/actions/runs/48731465106/artifacts/16494837618), archive SHA-256 a0a8e607c507c377148e72025a3d128447483aa6b2911bf621be7e0badcc2e74.

@@ -252,3 +252,5 @@
 - A 在 .github/workflows/ 增加 analytic-oval-horizontal-gauss-and-norm.yml、analytic-oval-physical-panel-integrals.yml，用于在已保存实物上改解两标量完整共同度量并按真实样条区间加密几何积分。
 
 - [同一双矩滚球的真绕回捷径](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#a-shortcut-on-this-very-same-closed-sphere-excludes-one-ppm)：初两硬标真路<7.332616307、末弦>7.479967877，固定两标任g误>.01989348896。1ppm需压末弦/增长初物路共>.14734。原整管双宏、δE、活动等距鞍局部均有效；小手术不能补，当前已改整弯率与两端长。
+
+- [真实拉长两端的卷盘](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#opening-the-two-physical-returns-and-checking-their-shortcuts)改全36弯率与两端长度，12组物体/钟在25相的绕路筛有余.200至1.017。最佳两签2.88856/2.86651，距D预算的双号门仍差.08249，整壳更短路及共同g未证。
