@@ -1,0 +1,77 @@
+name: Sharpen the uniform lower singular values in the actual initial material frames
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-fine-sphere-singular-value.yml]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  cone:
+    strategy:
+      fail-fast: false
+      matrix:
+        section: [0, 1, 2, 3]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SECTION: ${{ matrix.section }}
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Read the governing changes on the whole material sphere
+        run: |
+          set -eu
+          git clone --quiet --depth=4 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=97126922dbe4be31db601999db9b5932824da4f1
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          git diff "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          git diff --quiet "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          echo "READ_HEAD $(git rev-parse origin/main)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+      - name: Enclose each initial tangent Gram eigenvalue on all material charts
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python - <<'CONE_PROOF'
+          import base64,hashlib,json,os,pathlib,urllib.request
+          ref="f88e339c8873fd09bc9336c3a8727eee8d92140a"
+          req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/"+ref,
+                                     headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"]})
+          raw=base64.b64decode(json.load(urllib.request.urlopen(req,timeout=60))["content"])
+          assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==ref
+          s=json.loads(raw)["coupled.py"]
+          def sub(old,new):
+              global s
+              assert s.count(old)==1,old
+              s=s.replace(old,new)
+          a=s.index('extern "C" void apply(double *data,int r,int init,double *out)')
+          b=s.index('\n}\n',a)+2
+          replacement="void min_leaf(const Net&Q,int depth,double*out){\n    if(depth<2){\n        Net left(Q.len[0],Q.len[1],Q.len[2]),right(Q.len[0],Q.len[1],Q.len[2]);\n        Q.halve(1,left,right);\n        min_leaf(left,depth+1,out);\n        min_leaf(right,depth+1,out);\n        return;\n    }\n    Frame frame(Q);\n    T c(frame.c),d(frame.d);\n    B E=sq(c),F=dot(c,d),G=sq(d);\n    for(int i=0;i<Q.count();i++){\n        const double*x=Q[i];\n        T A(pos(x,1),5.e-8),D(pos(x,2),5.e-8);\n        B l=dot(c,A)*2-E,a=dot(c,D)+dot(d,A)-F,z=dot(d,D)*2-G;\n        B diff=l-z;\n        double dg=std::max(std::abs(diff.lo()),std::abs(diff.hi()))+1.e-12;\n        double off=std::max(std::abs(a.lo()),std::abs(a.hi()))+1.e-12;\n        double lower=.5*(l.lo()+z.lo()-std::sqrt(dg*dg+4.*off*off))-1.e-9;\n        if(!(lower>0 && dg<100 && off<100 && std::abs(l.x)<100 && std::abs(z.x)<100)){\n            out[11]=1.;\n            return;\n        }\n        out[0]=std::min(out[0],lower);\n        out[6]=std::max(out[6],(sq(A)+sq(D)).hi()+1.e-10);\n        out[12]++;\n    }\n    out[9]++;out[10]++;\n}\nextern \"C\" void apply(double *data,int r,int init,double *out){\n    Net q(1,51,r);\n    copy_n(data,q.data.size(),q.data.begin());\n    for(int i=0;i<13;i++)out[i]=0.;\n    out[0]=1.e10;\n    min_leaf(q,0,out);\n}"
+          s=s[:a]+replacement+s[b:]
+          sub('for slab in range(3):','for slab in range(1):')
+          pathlib.Path("coupled.py").write_text(s)
+          CONE_PROOF
+          python -u coupled.py
+          python - <<'CHECK_COVERAGE'
+          import json
+          from pathlib import Path
+          d=json.loads(Path("coupled-report.json").read_text())["summary"]
+          data=json.loads(Path("coupled-report.json").read_text())
+          for side in (0,1):
+              rows=[x[4] for x in data["results"] if x[1]==side]
+              print("GRAM_INITIAL",side,min(v[0] for v in rows),max(v[6] for v in rows),len(rows),flush=True)
+          assert d["count"]==1728 and d["sums"][2]==0
+          CHECK_COVERAGE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fine-sphere-singular-value-${{ matrix.section }}
+          path: ${{ runner.temp }}/coupled-report.json
