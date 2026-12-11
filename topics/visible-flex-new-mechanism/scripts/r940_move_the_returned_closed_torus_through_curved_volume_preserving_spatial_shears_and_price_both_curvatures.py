@@ -6,6 +6,7 @@ from signed_directed_quaternion_support import quadratic
 op,win,Distribution=original.op,original.win,original.Distribution
 frames=original.frames
 GAMMA=.75
+_GEOMETRY_CHECKS=0
 
 def profile(x,gamma=GAMMA):
     z=1+x*x
@@ -96,6 +97,24 @@ def geometry(F,scale,rad,axes):
             cols.append(s*(dc@n[i]-np.einsum('i,ika,a->k',coords,dp,n[i]))/den-z*2*(dw@w)/den)
         A=np.concatenate(cols)[None]
         for sign in (-1,1):cut.append((sign*A,np.array([sign*z-1]),None))
+    global _GEOMETRY_CHECKS
+    if _GEOMETRY_CHECKS<2:
+        probe=.0017*np.cos(.549*np.arange(3*op.DIM)+_GEOMETRY_CHECKS).reshape(3,-1);h=2**-15
+        def fixed(Y):
+            n1=np.cross(Y[:,1],Y[:,2]);n1/=np.linalg.norm(n1,axis=1,keepdims=True)
+            out=[]
+            for i,v in eig:
+                w=v@Y[i,1:3];cur=np.array([v[0]**2,2*v[0]*v[1],v[1]**2])@Y[i,3:]
+                out.append(rad/scale*(n1[i]@cur)/(w@w))
+            for i,j in feet:
+                w=Y[j,0]-Y[i,0];out.append(2*rad/scale*(n1[i]@w)/(w@w))
+            return np.asarray(out)
+        fd=(fixed(jets(F,axes,h*probe))-fixed(jets(F,axes,-h*probe)))/(2*h)
+        pred=np.array([float((A@probe.ravel())[0]) for A,y,k in cut[1::2]])
+        err=float(np.max(abs(fd-pred)/(1+abs(fd)))) if len(fd) else 0.
+        if err>5e-5:raise ArithmeticError(('physical curved shear focal and signed chord derivative',err))
+        print('curved spatial shear true focal and ordered-foot direction check',_GEOMETRY_CHECKS,err,flush=True)
+        _GEOMETRY_CHECKS+=1
     return cut
 
 def directed_point(x,c,den,fr):
