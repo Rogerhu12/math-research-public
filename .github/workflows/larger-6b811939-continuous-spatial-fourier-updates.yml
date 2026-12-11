@@ -1,0 +1,206 @@
+name: Continuous nonaffine ambient positions on the fixed fourth-level metric
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - name: Fit a continuous global spatial update and compare on an offset material grid
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > smooth_world_update.py <<'WORLD'
+          """Continuous global nonlinear spatial updates of the certified R2167 movie."""
+          import json,sys,hashlib
+          from itertools import product
+          from pathlib import Path
+          import numpy as np
+          from scipy.linalg import cho_factor,cho_solve
+          import joined as J
+          
+          C,S=J.C,J.S
+          SQ=np.sqrt(2.)
+          WORDS=[]
+          for scale in (1,2,4,8):
+              for axis in range(3):
+                  for k in product(range(5),repeat=3):
+                      mode=tuple(scale*i for i in k)
+                      if k[axis] and sum(k)<=4 and (axis,mode) not in WORDS:
+                          WORDS.append((axis,mode))
+          AX=np.array([j for j,k in WORDS]);K=1.5*np.array([k for j,k in WORDS])
+          FREQ=np.linalg.norm(K,axis=1)
+          LEVELS=[np.where(FREQ<=8)[0],np.arange(len(WORDS))]
+          TS=np.unique(np.r_[np.linspace(0.,1.,257),.015225383132953851,.2730435313490123,
+                             .7566990905482439,.5429907,.5915059,.4692779])
+          
+          def features(x,W):
+              N=len(x);P=len(WORDS)
+              D=np.empty((N,2,P));m=1+max(max(k) for _,k in WORDS)
+              omega=1.5*np.arange(m)
+              trig=[(np.cos(x[:,i,None]*omega),np.sin(x[:,i,None]*omega)) for i in range(3)]
+              for k,(j,mode) in enumerate(WORDS):
+                  a=[trig[i][int(i==j)][:,mode[i]] for i in range(3)]
+                  b=[(1 if i==j else -1)*K[k,i]*trig[i][int(i!=j)][:,mode[i]] for i in range(3)]
+                  g0=b[0]*a[1]*a[2];g1=a[0]*b[1]*a[2];g2=a[0]*a[1]*b[2]
+                  D[:,:,k]=W[:,:,0]*g0[:,None]+W[:,:,1]*g1[:,None]+W[:,:,2]*g2[:,None]
+              return D
+          
+          def packed(W):
+              u,v=W[:,0],W[:,1]
+              return np.stack([np.sum(u*u,1),SQ*np.sum(u*v,1),np.sum(v*v,1)],1)
+          def signed(r,sg=1):
+              a,b,c=r.T
+              return .5*np.max(sg*(a+c)+np.hypot(a-c,SQ*b))
+          def sizes(r):
+              a,b,c=r.T
+              return .5*(abs(a+c)+np.hypot(a-c,SQ*b))
+          def all_size(r):return float(sizes(r).max())
+          def changes(W,D,coeff):
+              out=np.empty_like(W)
+              for j in range(3):
+                  mask=AX==j
+                  out[:,:,j]=D[:,:,mask]@coeff[mask]
+              u,v=W[:,0],W[:,1];h,k=out[:,0],out[:,1]
+              L=np.stack([2*np.sum(u*h,1),SQ*np.sum(u*k+v*h,1),2*np.sum(v*k,1)],axis=1)
+              return L,packed(out)/1.e9
+          def bounds(c):
+              wt=abs(c)
+              return np.array([wt.sum(),wt@FREQ,wt@(FREQ**2)])
+          def raw_fit(r,W,D):
+              u,v=W[:,0,:][:,AX],W[:,1,:][:,AX];a,b=D[:,0,:],D[:,1,:]
+              JG=np.stack([2*u*a,SQ*(u*b+v*a),2*v*b],axis=1)
+              candidates=[]
+              for ix in LEVELS:
+                  V=np.ascontiguousarray(JG[:,:,ix]);residual=r
+                  for resolution in (1.,.25):
+                      sig=sizes(residual);root=sig/(sig.max()+.02)
+                      weights=np.sqrt(.012+root**4)
+                      X=(V*weights[:,None,None]).reshape(-1,len(ix))
+                      y=-(r*weights[:,None]).ravel()
+                      H=X.T@X;h=X.T@y
+                      H.flat[::len(ix)+1]+=resolution*len(r)*2.e-8*(1+FREQ[ix]**2)**2
+                      c=cho_solve(cho_factor(H,lower=True,check_finite=False),h,check_finite=False)
+                      residual=r+(V@c)
+                      full=np.zeros(len(WORDS));full[ix]=c;candidates.append(full)
+              return candidates
+          def select(t,r,W,D,fits,gradient):
+              baseline=all_size(r);scores=[];words=[]
+              # Coefficients are in units 1e-9. The guarded global displacement,
+              # Lipschitz and Hessian constants are valid on all of Euclidean space.
+              budget=np.array([1000.,gradient,20000.])
+              for c in fits:
+                  guard=min(1.,float((budget/(bounds(c)+1.e-30)).min()),1024.*t)
+                  L,Q=changes(W,D,c)
+                  for f in (.25,.5,1.):
+                      s=f*guard
+                      change=max(signed(r+s*L+s*s*Q,1),signed(r+s*L,-1))
+                      scores.append(change);words.append(c*s)
+              gain=(np.maximum(baseline-np.array(scores),0.)/(baseline+.02))**5
+              return (gain@np.array(words))/(1.e-16+gain.sum())
+          def state(t,P,op,delta,coeff,path,four):
+              f=op.baseline(t)+op.real(coeff)
+              for wt,v in zip(four,path):f+=wt*delta.real(v)
+              W=C.tangent(P,f)
+              return f[:,:,0,:].reshape(-1,3),W
+          def residual(W,initial):
+              return np.asarray((packed(W.astype(np.longdouble))-packed(initial.astype(np.longdouble)))*1.e9,float)
+          def main(part):
+              L,curve=C.previous();S.L0=J.repaired(S.L0,S.d,S.k);S.Lo=J.repaired(S.Lo,S.Do,S.Ko)
+              L=J.repaired(L,59,32);L4,paths=J.spectral()
+              P,op0,delta0=J.grid(J.coords(99,67,73,.5),L,L4)
+              F,op1,delta1=J.grid(J.coords(93,69,83,.317),L,L4)
+              H,op2,delta2=J.grid(J.coords(241,171,173,.683),L,L4)
+              fixed1=C.tangent(F,op1.baseline(0.)+op1.real(curve(0.)))
+              fixed2=C.tangent(H,op2.baseline(0.)+op2.real(curve(0.)))
+              results=[];weights=[]
+              for i,t in enumerate(TS):
+                  if i%8!=part:continue
+                  z=curve(t);v=[p(t) for p in paths]
+                  base=op0.baseline(t)+op0.real(z)
+                  four=J.old_weights(P,base,[delta0.real(h) for h in v])
+                  xf,W=state(t,F,op1,delta1,z,v,four)
+                  r=residual(W,fixed1)
+                  D=features(xf,W)
+                  fits=raw_fit(r,W,D)
+                  chosen=[select(t,r,W,D,fits,g) for g in (55.,900.)]
+                  assert all(np.max(bounds(c)/np.array([1000.,g,20000.]))<=1.+3.e-13 for c,g in zip(chosen,[55.,900.]))
+                  del D
+                  x,U=state(t,H,op2,delta2,z,v,four);q=residual(U,fixed2)
+                  scores=[all_size(q),0.,0.]
+                  for l in range(0,len(q),4096):
+                      sl=slice(l,l+4096);V=features(x[sl],U[sl])
+                      for k,c in enumerate(chosen):
+                          Lc,Qc=changes(U[sl],V,c)
+                          scores[k+1]=max(scores[k+1],all_size(q[sl]+Lc+Qc))
+                  row=dict(t=float(t),audited=scores,training_base=all_size(r),
+                           global_bounds=[bounds(c).tolist() for c in chosen])
+                  results.append(row);weights.append(chosen)
+                  print('NONAFFINE_SLICE',i,t,*scores,*row['global_bounds'],flush=True)
+              f=Path('nonaffine-%d.json'%part)
+              f.write_text(json.dumps(dict(rows=results,levels=[len(x) for x in LEVELS],
+                       times=len(TS),units='ppb'),separators=(',',':'))+'\n')
+              g=Path('nonaffine-%d.npz'%part);np.savez_compressed(g,weights=weights,t=[r['t'] for r in results])
+              a=np.array([r['audited'] for r in results])
+              print('NONAFFINE_MAX',part,len(a),a.max(axis=0).tolist(),[results[i]['t'] for i in a.argmax(axis=0)],
+                    hashlib.sha256(f.read_bytes()).hexdigest(),hashlib.sha256(g.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          WORLD
+          python -u smooth_world_update.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2195-nonaffine-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/nonaffine-${{ matrix.part }}.json
+            ${{ runner.temp }}/nonaffine-${{ matrix.part }}.npz
