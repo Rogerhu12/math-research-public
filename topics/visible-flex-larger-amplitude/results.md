@@ -222,3 +222,5 @@
 - [R1701](results/R1701-removing-the-second-form-hypothesis-by-estimating-the-extent-of-each-level.md) removes the second-form growth assumption of R1699 for exponents through $\sqrt5/2$ by estimating how far the early levels of the potential reach and how closely the spherical trajectories follow their chords.
 
 - [R1703](results/R1703-a-true-annular-transition-from-alternating-saddles-to-one-elliptic-side.md) constructs an analytic annulus through a parabolic circle with two vanishing angular sectors and a nonplanar closed position. A zero outside the physical interval determines the metric on the elliptic side. [Physical ring tests](notes/2026-12-11-r1703-physical-parabolic-rings.md) assess the tube, marks and planar start.
+
+- [R1717](results/R1717-three-full-transverse-cuts-on-the-moving-polar-disk-with-room-between-the-arms.md) extends the straight transverse portion of each moving cut past .576 and opens the initial gaps down to .60 in the polar part. A common exact metric, signed tube through .285, initial diameter below 2.75, full registered motion above .575 and final diameter above 2.99 coexist on this new disk.

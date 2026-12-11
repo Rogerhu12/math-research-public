@@ -305,3 +305,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1701. removes the second-form growth assumption for oscillatory rises through exponent sqrt(5)/2. Investigate mixed signs and nonradial transport.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1703. develops both sides of a nonplanar parabolic ring through loss of alternating sectors. The measured large four-mark trial misses the planar return. Seek different attachments.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1717. opens the arm gaps and gives straight incident cuts longer than the signed tube diameter. Close the new arms in a common metric.
