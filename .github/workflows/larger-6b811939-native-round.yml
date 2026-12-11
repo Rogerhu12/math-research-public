@@ -1,0 +1,220 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-484]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-484
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="d453520866032d09e2fc5b8ef34eb6db1ee01ffb"
+          root="1e181a8a138367316f92707e3a5cd37fff8ce84c"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["larger-6b811939-spatial-four-fans-1661",".github/workflows/larger-6b811939-spatial-four-fans-1661.yml","722ae9cada42b2a8096c305eac48cc2485c10cbd","7c30c813ff2fec2e2c5fdb870cd85816e98d8118","Fit the moving corrections on three to twelve rational time intervals with unchanged reference"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          def replace_current(number,filename,old,value,summary,note):
+              head=pull()
+              p=topic+filename
+              data=read(p)
+              assert data.strip()==old.strip()
+              hp,lp,rp=[topic+p for p in ['HANDOFF.md','log.md','results.md']]
+              for path in (hp,rp):
+                  h=read(path)
+                  h=re.sub('Latest README comparison: .*','Latest README comparison: '+head,h)
+                  h=re.sub(r'(\[R'+str(number)+r'\]\([^)]+\)) [^\n]+',lambda m: m.group(1)+' '+summary,h)
+                  stage(path,h)
+              stage(p,value)
+              stage(lp,read(lp).rstrip()+'\n\n'+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+note+'\n')
+              git('commit','-m',note);check_size()
+              while not push(work,'main'):
+                  head=pull();stage(hp,re.sub('Latest README comparison: .*','Latest README comparison: '+head,read(hp)))
+                  git('commit','--amend','--no-edit');check_size()
+              print('PUBLISHED','R'+str(number),git('rev-parse','HEAD'),flush=True)
+          replace_current(2127,'results/R2127-two-mirror-arc-lengths-obstruct-refinement-of-the-unchanged-images.md',"# R2127. Two mirror arc lengths obstruct refinement of the unchanged R2118 images\n\n**Computer-assisted obstruction.** Keep the physical images of R2118 up to time-dependent similarities and permit any registration carrying each of the two selected initial mirror arcs onto its corresponding arc. Against the initial metric, even an arbitrary scale at $t=1$ requires relative spectral error $>3.3906338\\cdot10^{-8}$. A scale fixing waist length instead requires $>8.4006164\\cdot10^{-8}$. Allowing an arbitrary common reference metric for both phases still forces error $>1.6953169\\cdot10^{-8}$ with a free scale. These bounds exceed $10^{-11}$ and are consistent with the original one-ppm R2118 certificate.\n\n## Registered arcs and metric comparison\n\nLet $X_t,Y_t$ be the lengths of the upper-sphere meridians from the north pole to the positive $x$ and $y$ waist marks. Write $L_t$ for the whole waist length. All lengths use the original unscaled images. Reparametrizations along the two arcs are arbitrary. The normalized conformal-disk registration preserves them: fixing the pole, positive $x$ mark and disk orientation makes the two vertical reflections $z\\mapsto\\bar z$ and $z\\mapsto-\\bar z$, respectively. Their fixed radii are the corresponding physical mirror arcs. Registrations that may carry the arcs elsewhere are outside this result.\n\nIf $s>0$ is the scale at $t$ relative to its initial value, a spectral error at most $\\varepsilon$ against the initial metric requires\n$$\n 1-\\varepsilon\\le(sX_t/X_0)^2,\\ (sY_t/Y_0)^2\\le1+\\varepsilon.\n$$\nRestrict the quadratic form inequality to each initial arc, take square roots, integrate and square. Fixing the waist gives $s=L_0/L_t$. For a free scale divide the two inequalities. With\n$$\n Q_t=\\left(\\frac{X_tY_0}{X_0Y_t}\\right)^2,\\qquad b_t=\\frac{|Q_t-1|}{Q_t+1},\n$$\none obtains $\\varepsilon\\ge b_t$. If the initial and later metrics both have error $\\varepsilon<1$ against an arbitrary common $h$, their relative metric lies between $a^{-1}$ and $a$, where $a=(1+\\varepsilon)/(1-\\varepsilon)$. Now $a^{-2}\\le Q_t\\le a^2$, so $b_t\\le2\\varepsilon/(1+\\varepsilon^2)\\le2\\varepsilon$. Hence $\\varepsilon\\ge b_t/2$ even with this choice of reference. Translations and orthogonal transformations preserve the arc lengths.\n\n## Certified results\n\nThe signed defect columns are $(L_0X_t/(L_tX_0))^2-1$ and $(L_0Y_t/(L_tY_0))^2-1$. Values shown are rounded centers; the computed radii for these defects and $b_t$ were below $10^{-27}$. All entries are dimensionless.\n\n| $t$ | Fixed-waist $x$ defect | Fixed-waist $y$ defect | Scale-independent $b_t$ |\n|---:|---:|---:|---:|\n| $1/4$ | $+1.709611070\\cdot10^{-8}$ | $+1.395849882\\cdot10^{-8}$ | $1.568805914\\cdot10^{-9}$ |\n| $3/4$ | $-6.055385822\\cdot10^{-9}$ | $+1.039376755\\cdot10^{-8}$ | $8.224576671\\cdot10^{-9}$ |\n| $1$ | $+1.619348442\\cdot10^{-8}$ | $+8.400616451\\cdot10^{-8}$ | $3.390633834\\cdot10^{-8}$ |\n| $13/32$ | $+1.373100653\\cdot10^{-8}$ | $-6.601463146\\cdot10^{-9}$ | $1.016623480\\cdot10^{-8}$ |\n\nEach tested time suffices separately to exclude the target in this class. A correction changing the physical shape, or a registration changing the image of the selected arcs, still has to be assessed on its own merits. The area drift in [R2115](R2115-global-area-and-mean-curvature-on-the-certified-sphere.md) is a distinct, numerical test.\n\n## Enclosure and reproduction\n\nUse the [workflow at the generating commit](https://github.com/Rogerhu12/math-research-public/blob/242a9287b1e2e0e99073bcd3efd4616253ec71a2/.github/workflows/larger-6b811939-registered-mirror-lengths.yml) with NumPy 2.2.6 and python-flint 0.8.0. It uses the [R2083 checked state reader](../scripts/r2083/mesh.py) and its positive homogeneous time weights. The R2118 state SHA-256 is `99623fed03fa4cb0b78a59c644280d4961e297b03cecf613bbe167d6c8cd65e6`.\n\nUse the original endpoint Cartesian position jets through second order on every radial cell. At the two mirror angles all Fourier factors are exact signs or zeros. Obtain the final shoulder jet from the disk rim with the R2118 chain rule. Differentiate each quintic Hermite curve in its unit cell coordinate and integrate the square root of the sum of squares of the three derivative components. This unit coordinate incorporates the cell width. Sum all disk and shoulder cells. On the waist, differentiate the actual 25-mode Fourier curve at the first shoulder knot and integrate its speed on 32 subarcs of the first quadrant. Multiply by four using the two reflections. FLINT performs complex ball integration at 184-bit precision with the analyticity flag passed through the square root. The real part encloses each real integral. The program checks strict interval separation.\n\n[Run 48859836454](https://github.com/Rogerhu12/math-research-public/actions/runs/48859836454), job 150247431361, artifact 16562057743. ZIP SHA-256 `5e0300b497801bda0d51f6e32d47cbc2d80936de680585bf7de086f277d4eef8`, mirror-lengths.json SHA-256 `6e81e8cdb7e93fe9b046a3ef6017b97987fc49296d0fe7b0c4882e62a8c41390`.\n","# R2127. Two mirror arc lengths obstruct refinement of the unchanged R2118 images\n\n**Computer-assisted obstruction.** Keep the physical images of R2118 up to time-dependent similarities and permit any registration carrying each of the two selected initial mirror arcs onto its corresponding arc. Against the initial metric, even an arbitrary scale at $t=1$ requires relative spectral error $>3.3906338\\cdot10^{-8}$. A scale fixing waist length instead requires $>8.4006164\\cdot10^{-8}$. Allowing an arbitrary common reference metric for both phases still forces error $>1.6953169\\cdot10^{-8}$ with a free scale. These bounds exceed $10^{-11}$ and are consistent with the original one-ppm R2118 certificate. Over the whole time interval even unrestricted markings and similarities have a strictly positive error floor, of presently unquantified size.\n\n## Registered arcs and metric comparison\n\nLet $X_t,Y_t$ be the lengths of the upper-sphere meridians from the north pole to the positive $x$ and $y$ waist marks. Write $L_t$ for the whole waist length. All lengths use the original unscaled images. Reparametrizations along the two arcs are arbitrary. The normalized conformal-disk registration preserves them: fixing the pole, positive $x$ mark and disk orientation makes the two vertical reflections $z\\mapsto\\bar z$ and $z\\mapsto-\\bar z$, respectively. Their fixed radii are the corresponding physical mirror arcs. The explicit four numerical bounds below use this registration assumption.\n\nIf $s>0$ is the scale at $t$ relative to its initial value, a spectral error at most $\\varepsilon$ against the initial metric requires\n$$\n 1-\\varepsilon\\le(sX_t/X_0)^2,\\ (sY_t/Y_0)^2\\le1+\\varepsilon.\n$$\nRestrict the quadratic form inequality to each initial arc, take square roots, integrate and square. Fixing the waist gives $s=L_0/L_t$. For a free scale divide the two inequalities. With\n$$\n Q_t=\\left(\\frac{X_tY_0}{X_0Y_t}\\right)^2,\\qquad b_t=\\frac{|Q_t-1|}{Q_t+1},\n$$\none obtains $\\varepsilon\\ge b_t$. If the initial and later metrics both have error $\\varepsilon<1$ against an arbitrary common $h$, their relative metric lies between $a^{-1}$ and $a$, where $a=(1+\\varepsilon)/(1-\\varepsilon)$. Now $a^{-2}\\le Q_t\\le a^2$, so $b_t\\le2\\varepsilon/(1+\\varepsilon^2)\\le2\\varepsilon$. Hence $\\varepsilon\\ge b_t/2$ even with this choice of reference. Translations and orthogonal transformations preserve the arc lengths.\n\n## Certified results\n\nThe signed defect columns are $(L_0X_t/(L_tX_0))^2-1$ and $(L_0Y_t/(L_tY_0))^2-1$. Values shown are rounded centers; the computed radii for these defects and $b_t$ were below $10^{-27}$. All entries are dimensionless.\n\n| $t$ | Fixed-waist $x$ defect | Fixed-waist $y$ defect | Scale-independent $b_t$ |\n|---:|---:|---:|---:|\n| $1/4$ | $+1.709611070\\cdot10^{-8}$ | $+1.395849882\\cdot10^{-8}$ | $1.568805914\\cdot10^{-9}$ |\n| $3/4$ | $-6.055385822\\cdot10^{-9}$ | $+1.039376755\\cdot10^{-8}$ | $8.224576671\\cdot10^{-9}$ |\n| $1$ | $+1.619348442\\cdot10^{-8}$ | $+8.400616451\\cdot10^{-8}$ | $3.390633834\\cdot10^{-8}$ |\n| $13/32$ | $+1.373100653\\cdot10^{-8}$ | $-6.601463146\\cdot10^{-9}$ | $1.016623480\\cdot10^{-8}$ |\n\nEach tested time suffices separately to exclude the target in this class. Physical shape corrections remain admissible. For unrestricted markings a separate qualitative argument is given below. The area drift in [R2115](R2115-global-area-and-mean-curvature-on-the-certified-sphere.md) is a distinct, numerical test.\n\n## Qualitative obstruction even when the marking is entirely free\n\nIn fact there is a strictly positive lower bound for the *uniform-in-time* relative spectral error of the unchanged R2118 physical images up to arbitrary similarities and arbitrary material diffeomorphisms. The comparison metric can also vary from one proposed approximation to the next. This argument supplies no numerical value for that unrestricted lower bound. The explicit terminal bounds above concern the two registered arcs.\n\nWrite $g_t=P_t^*e$ in the original R2118 material coordinates and $A_t=\\operatorname{area}(g_t)$. Suppose the unrestricted infimum were zero. Then for some $\\varepsilon_n\\downarrow0$, metrics $h_n$, scales $s_{n,t}>0$ and markings $\\phi_{n,t}$, all forms $\\phi_{n,t}^*(s_{n,t}^2g_t)$ would lie between $(1-\\varepsilon_n)h_n$ and $(1+\\varepsilon_n)h_n$. Compare each with the initial form, pull back by $\\phi_{n,0}^{-1}$ and divide by $s_{n,0}^2$. Put $\\psi_{n,t}=\\phi_{n,t}\\circ\\phi_{n,0}^{-1}$, $u_{n,t}=s_{n,t}/s_{n,0}$ and $a_n=(1+\\varepsilon_n)/(1-\\varepsilon_n)$. The result is\n$$\n a_n^{-1}g_0\\ \\le\\ \\psi_{n,t}^*(u_{n,t}^2g_t)\\ \\le\\ a_ng_0.\n$$\nIn dimension two the area comparison gives $a_n^{-1}A_0\\le u_{n,t}^2A_t\\le a_n A_0$. For each fixed $t$ the scales therefore converge to $u_t=\\sqrt{A_0/A_t}$. The length inequalities give uniform Lipschitz bounds on $\\psi_{n,t}$ and its inverses between the two fixed compact metric spaces. By Arzelà–Ascoli a subsequence of both maps converges uniformly to inverse maps, and the distance inequalities converge to equalities. Thus for **each** $t$ there is a distance isometry between $g_0$ and $u_t^2g_t$. The subsequence and isometry can depend on $t$.\n\nLet $\\Gamma=(\\mathbb Z/2)^3$ be the labeled group generated by the two vertical reflections and waist reflection. In the original material atlas its three fixed curves have the same finite arrangement at every phase: the two vertical meridians meet at the poles, and the horizontal waist cuts them at the four axis marks. The two measured arcs are edges of this graph. These actions are isometries of $u_t^2g_t$. Transport them by any one of the preceding distance isometries to a homomorphism $\\rho_t:\\Gamma\\to H$, where $H=\\operatorname{Isom}(M,g_0)$.\n\nThe group $H$ is compact by Arzelà–Ascoli and is a Lie group. The latter follows for this $C^1$ Riemannian metric, in particular locally Hölder, from V. S. Matveev and M. Troyanov, *The Myers–Steenrod theorem for Finsler manifolds of low regularity* (2016 preprint), Theorem 6.3. Since $\\Gamma$ is finite, $\\operatorname{Hom}(\\Gamma,H)$ is a closed subspace of the compact finite product $H^\\Gamma$. Each labeled $H$-conjugacy orbit is open by C. Rezk, *Classifying spaces for 1-truncated compact Lie groups* (2017 revision), Proposition 7.1 and its proof. Compactness gives finitely many such orbits. [Matveev–Troyanov, Theorem 6.3](https://arxiv.org/pdf/1605.03850) · [Rezk, Proposition 7.1](https://arxiv.org/pdf/1608.02999)\n\nFor each realized conjugacy orbit, take one representative. Its three mirror fixed sets and their intersections form a finite length-marked graph on $(M,g_0)$, since it was transported from an actual phase. Conjugation by an element of $H$ transports that graph by an isometry. The ratio of the lengths of any two designated edges belonging to that orbit can therefore take only finitely many values, even if edge identifications are left free. The transported arc lengths at phase $t$ are $u_t X_t,u_t Y_t$. Their ratio $X_t/Y_t$ would thus take values in one finite set for all $t$. It depends continuously on $t$ by the original $C^2$ movie and the fixed material arcs. It must be constant on the interval. The strict terminal certificate $b_1>0$ proves $X_1/Y_1\\ne X_0/Y_0$, a contradiction.\n\nIn particular no choice of registrations and similarities on the given physical images can furnish an exact motion or a uniform sequence with error tending to zero. The proof does not require the proposed registrations to be equivariant, to be continuous in time, or to have common second-derivative bounds. It leaves the possibility of an unrestricted finite-tolerance fit below a particular prescribed positive number undecided.\n\n## Enclosure and reproduction\n\nUse the [workflow at the generating commit](https://github.com/Rogerhu12/math-research-public/blob/242a9287b1e2e0e99073bcd3efd4616253ec71a2/.github/workflows/larger-6b811939-registered-mirror-lengths.yml) with NumPy 2.2.6 and python-flint 0.8.0. It uses the [R2083 checked state reader](../scripts/r2083/mesh.py) and its positive homogeneous time weights. The R2118 state SHA-256 is `99623fed03fa4cb0b78a59c644280d4961e297b03cecf613bbe167d6c8cd65e6`.\n\nUse the original endpoint Cartesian position jets through second order on every radial cell. At the two mirror angles all Fourier factors are exact signs or zeros. Obtain the final shoulder jet from the disk rim with the R2118 chain rule. Differentiate each quintic Hermite curve in its unit cell coordinate and integrate the square root of the sum of squares of the three derivative components. This unit coordinate incorporates the cell width. Sum all disk and shoulder cells. On the waist, differentiate the actual 25-mode Fourier curve at the first shoulder knot and integrate its speed on 32 subarcs of the first quadrant. Multiply by four using the two reflections. FLINT performs complex ball integration at 184-bit precision with the analyticity flag passed through the square root. The real part encloses each real integral. The program checks strict interval separation.\n\n[Run 48859836454](https://github.com/Rogerhu12/math-research-public/actions/runs/48859836454), job 150247431361, artifact 16562057743. ZIP SHA-256 `5e0300b497801bda0d51f6e32d47cbc2d80936de680585bf7de086f277d4eef8`, mirror-lengths.json SHA-256 `6e81e8cdb7e93fe9b046a3ef6017b97987fc49296d0fe7b0c4882e62a8c41390`.\n",'The mirror arcs give a quantitative error floor at fixed marking. On the same images a positive, unquantified uniform error floor persists even with arbitrary registration, scaling and common metrics.','Exclude vanishing uniform error for arbitrary similarities and reparametrizations of the original R2118 image family')
+          
+          local_data={}
+          for v in json.loads(r'''[{"num":1996,"message":"Measure two physical Gram corrections and the full interior affine Codazzi defect","entry":"[R1996](results/R1996-two-physical-metric-rows-on-the-balanced-shoulder-and-the-interior-codazzi-defect.md) Two actual shoulder fits reduce independent Gram peaks to .26788 and .10217. The distinct affine branch has a .23660 half-time Codazzi residual in the interior.","log":"Both warm-start physical Gram budgets and all four affine transport grids returned. Independent scans used 33 and 49 time phases. A half-time interior residual persists on the prescribed affine direction even where the angular chart remains positive.","files":[{"path":"results/R1996-two-physical-metric-rows-on-the-balanced-shoulder-and-the-interior-codazzi-defect.md","body":"# R1996. Two physical metric rows on the balanced shoulder and the interior Codazzi defect\n\nTwo full computations on the fixed balanced shoulder have returned. One fits physical position controls using the two R1984 Gram rows. The other integrates the exact R1988 normalized compatibility equation for the different, specified affine direction excluded by R1992.\n\n### Physical position controls at 17 and 25 phases\n\nBoth sections of [run 48858240865](https://github.com/Rogerhu12/math-research-public/actions/runs/48858240865) restored their own completed R1984 physical states. Material positions and the reference metric have the original definitions. Each fit started with a shape-preserving cubic interpolation of the earlier controls and used 14 or 17 further iterations at every interior node. The residual contains $u=A\\cdot B$ and $w=(|B|^2-1)/2$ for the true angular derivative, together with the inherited shoulder and cap equations. The physical norms below include the nonzero first-column length error incurred by the radial integrator.\n\n| Section | Fitted phases | Independent radial steps × angles × phases | Previous sampled peak | New sampled peak | Phase of new peak | Half-time peak |\n|---|---:|---:|---:|---:|---:|---:|\n| 0 | 17 | 100 × 303 × 33 | .75639642 | .26787584 | .99759236 | .14141905 |\n| 1 | 25 | 132 × 407 × 49 | .50277011 | .10216377 | .59754516 | .09273195 |\n\nThe new audit doubles the number of time intervals of the previous one and retains its independent spatial resolution within each section. Both reported peaks decrease. The two sections have their own numerical values of the balancing parameter. Their peaks cannot be combined into one sequence of refinements of an identical material input. Both miss the $10^{-6}$ target. Section 0 still has a negative sampled value of one of the inherited cap diagnostics at half time. The fits do not establish a closed immersion with a common metric or a sufficient normal tube.\n\nThe source is the workflow at commit b1f616f18da7f7ebb9a9b33d8863be6b93dc1136, path .github/workflows/larger-6b811939-osc-frozen-metric.yml. The two out-of-tree ZIP SHA256 values are 57a2546032744ee8e5d1efe973cd69af3309ffac0956ea21c8616639df9ce912 and c910c48e97ada3d8c2b2ec83afd33f93b81da8c5666c033de67ea50efa23239a.\n\n### The affine-direction defect away from the waist\n\n[Run 48859824850](https://github.com/Rogerhu12/math-research-public/actions/runs/48859824850) evaluates the two linear transport equations of R1988 on the original coefficient functions. It used the actual midpoint material angles and all radial levels. The real material derivative of the transported field was also checked with two separately integrated launch angles offset by $2\\,10^{-6}$. In the finer section, the scaled differences between the angular variations and these independent values were below $5.76\\,10^{-8}$ for the angular Jacobian and $1.22\\,10^{-8}$ for the variation of $z$. These are numerical comparisons.\n\n| Radial steps × angles × phases | Minimum sampled $y$ | Half-time peak of $\\lvert\\tau\\mathcal C\\rvert$ | Radial location |\n|---|---:|---:|---:|\n| 80 × 128 × 17 | .78877060 | .23597345 | 1.28000 |\n| 160 × 256 × 33 | .78877059 | .23658171 | 1.24000 |\n| 120 × 192 × 25 | .78877059 | .23660194 | 1.25333 |\n| 240 × 384 × 49 | .78877059 | .23660194 | 1.25333 |\n\nThus the affine direction passes the sampled positivity test, while its midpoint second Codazzi residual extends well inside the shoulder. The rows concern the uncorrected input. Altering the waist changes subsequent transported coefficients and requires its own full assessment. At the endpoints $\\tau\\mathcal C=0$ identically even though the normalized quantity can be large. The endpoint normalized maxima are highly angular-resolution dependent, especially at $t=1$, so these grids give no uniform bound there.\n\nUse the same workflow path at commit 2dbeb58d1bad768dfffad0a041a442645d13f48e. The two return ZIP SHA256 values are b0f642205539fd4c21d083b359b0025a9025059b1509a57f43bde8e966265f56 and ecaa25b23294af0c8a71249debaa30e4674f462f20fb060cd48cf00183ab0d0f.\n"}]},{"num":2131,"message":"Match both mirror arcs and the waist exactly throughout the R2118 motion","entry":"[R2131](results/R2131-exact-whole-time-matching-of-both-mirror-arcs-and-the-waist.md) A unique diagonal map varying continuously in time preserves the initial sphere and fixes three actual lengths. All-time reach exceeds .33072 and both displacement bounds survive.","log":"Construct a physical three-axis deformation with exactly constant waist and mirror-arc lengths.","files":[{"path":"results/R2131-exact-whole-time-matching-of-both-mirror-arcs-and-the-waist.md","body":"# R2131. Exact whole-time matching of both mirror arcs and the waist on the R2118 sphere\n\n**Proved on the actual R2118 input.** There is a unique positive diagonal map $T_t=\\operatorname{diag}(e^{z_1(t)},e^{z_2(t)},e^{z_3(t)})$ making both marked pole-to-waist arc lengths and the full waist length of $T_tP_t$ equal to their initial values. It is continuous on $[0,1]$, has $T_0=I$, and $\\sup_t\\|z(t)\\|_\\infty<.000073$. The new closed spatial-$C^2$ movie has the original initial metric and diameter, all-time reach $>.33072$, material displacement $>.6648$ and unlabelled image change $>.0664$. It removes the explicit arc-ratio obstruction of [R2127](R2127-two-mirror-arc-lengths-obstruct-refinement-of-the-unchanged-images.md) by changing the physical images. A full metric estimate at one ppm and fixed-input refinement to the solver tolerance are open for this corrected movie.\n\n## Size of the unperturbed arcs\n\nUse $X_t,Y_t,L_t$ as defined in R2127. Write $R=.3308$ and $\\eta=.99999\\cdot10^{-6}$. The R2118 tensor bound gives, for each of these three lengths $\\ell$,\n$$\n \\sqrt{1-\\eta}\\le\\ell_t/\\ell_0\\le\\sqrt{1+\\eta}.\n$$\nIn particular all phases are within the factor $\\sqrt{(1+\\eta)/(1-\\eta)}<1.000002$ of the terminal lengths. At that phase R2127 gives $X_1<2.469$, $Y_1<2.624$, $L_1<7.038$. Hence $X_t,Y_t<2.7$ and $L_t<7.1$ throughout.\n\nEach of the three positive axis marks has radius at least $R$. Indeed the reflections in the two planes containing such a point preserve the bounded interior of the embedded sphere. Its outward normal is fixed by both and is along the axis. The antipodal axis mark is also on the surface. If the common radius were smaller than $R$, the two normal fibers would meet at the origin at distances less than the certified reach. Equivalently the secant characterization of reach, applied to that pair and its normal chord of length $2r$, gives $r\\ge R$.\n\n## Quantitative inverse for the three global lengths\n\nAt a fixed phase send $z=(z_1,z_2,z_3)$ to $\\Phi_t(z)$, the three **logarithms** of $X,Y,L$ after the corresponding positive diagonal transformation. The map is smooth in $z$. For a curve of length $\\ell$, the derivative of $\\log\\ell$ with respect to $z_i$ is the arclength mean of the squared $i$th component of its current unit tangent. The first marked arc is in the $xz$ plane, the second is in the $yz$ plane, and the waist is in the $xy$ plane. Consequently\n$$\n J_t(z)=D\\Phi_t(z)=\n \\begin{pmatrix}a&0&1-a\\\\0&b&1-b\\\\c&1-c&0\\end{pmatrix}.\n$$\nPut $d=.00008$. For $\\|z\\|_\\infty\\le d$, Cauchy–Schwarz and total variation bound both directional means on each meridian arc below by $e^{-4d}(R/2.7)^2>.014$. For example the $x$ coordinate varies by at least $e^{-d}R$ between the pole and the positive $x$ mark, while the total length is at most $2.7e^d$. The $z$ coordinate enjoys the same estimate. On the closed waist each of the two coordinate variations is at least $4e^{-d}R$ by the opposing axis marks, giving both horizontal means at least $e^{-4d}(4R/7.1)^2>.03$. Thus\n$$\n .014\\le a,b\\le .986,\\qquad .03\\le c\\le .97 .\n$$\nThe absolute determinant is $a(1-b)(1-c)+(1-a)bc$. This multi-affine expression attains its minimum on the box at a vertex. Put $m=.014$, $M=.986$. At $a=b=m$ or $a=b=M$ the value is $mM=.013804$, independently of $c$. At $(a,b)=(m,M)$ it is $m^2(1-c)+M^2c$, minimized at $c=.03$. At $(a,b)=(M,m)$ it is $M^2(1-c)+m^2c$, minimized at $c=.97$. Both mixed minima are $.97m^2+.03M^2=.029356$. This exhausts all eight vertices, giving $|\\det J_t|\\ge .013804>.0138$. The sums of the absolute cofactors in the three rows of the adjugate are\n$$\n (1-c)(2-a-b)+b(1-a),\\quad c(2-a-b)+a(1-b),\\quad bc+a(1-c)+ab .\n$$\nEach is at most two, as can also be checked at the vertices of $[0,1]^3$. This gives $\\|J_t^{-1}\\|_{\\infty\\to\\infty}<145$.\n\nLet $\\Delta_t=\\Phi_0(0)-\\Phi_t(0)$. The original length comparison gives $\\|\\Delta_t\\|_\\infty\\le-\\tfrac12\\log(1-\\eta)<5.00001\\cdot10^{-7}$. Lift the straight segment of logarithmic lengths by solving, with parameter $v$,\n$$\n z'(v)=J_t(z(v))^{-1}\\Delta_t,\\qquad z(0)=0,\\quad 0\\le v\\le1.\n$$\nUntil it leaves the box the solution has $\\|z(v)\\|_\\infty\\le145\\|\\Delta_t\\|_\\infty<.000073<d$. It therefore exists to $v=1$ and reaches exactly $\\Phi_0(0)$. The coefficients and targets depend continuously on the physical time, and the inverse and its spatial derivatives are uniformly bounded on compact subsets of this box, so the solutions vary continuously with $t$. At $t=0$ the right side vanishes. Global uniqueness among positive scales follows directly from the three curve planes. If the vertical scale increases, equality of each meridian length forces both horizontal scales to decrease, which strictly decreases waist length. If the vertical scales are equal, each meridian uniquely fixes its horizontal scale. The strict monotonicity follows from positive coordinate variation on the curves.\n\n## Geometry, metric and reproduction\n\nA linear isomorphism with smallest and largest singular values $m,M$ sends a surface of reach $r$ to one of reach at least $m^2r/M$. Indeed the normal distance of a secant to the tangent plane increases by at most $M$, and its squared length is at least $m^2$ times the original value in Federer's reach formula (H. Federer, *Curvature measures*, 1959, Theorem 4.18). Hence the new movie has reach at least $R e^{-3d}>.33072>.1\\operatorname{diam}P_0$. The R2118 initial positive waist radius exceeds $1.3751$ and the terminal radius is below $.7102e^d$ after correction. Their difference exceeds $.6648$, giving the full-Euclidean material witness by the opposite waist marks. The terminal diameter exceeds $3.44e^{-d}$ while the initial diameter is below $3.3068$. Half their difference exceeds $.0664$. Invertible spatial linear maps preserve the embeddings and the time continuity just proved gives continuity into spatial $C^2$.\n\nThe original Gram bounds and $m\\ge e^{-d},M\\le e^d$ give a global bound $e^{2d}(1+\\eta)-1<.000162$ for this corrected movie. This coarse bound does not establish one ppm. With both arcs and waist now exact, the three global length tests alone cannot measure its remaining spatial metric error.\n\nThe construction uses the fixed R2118 coefficients, the [certified three-length reader](https://github.com/Rogerhu12/math-research-public/blob/242a9287b1e2e0e99073bcd3efd4616253ec71a2/.github/workflows/larger-6b811939-registered-mirror-lengths.yml), and the three-dimensional segment lift above. To evaluate $\\Phi_t(z)$, multiply the three components of each differentiated meridian or waist curve by $e^{z_i}$ before forming its speed. To evaluate the row of $J_t$, integrate the corresponding squared component divided by that speed and by the arc length. The proof of existence and the displayed global bounds require only the published R2118 tensor and tube bounds and the R2127 terminal arc enclosures.\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
