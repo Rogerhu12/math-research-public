@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: e1ca9bedec610a960ab6324af3b2e7f25182f2e9
+Latest README comparison: 43506e6bf6fe9dbb43ea832930e745decd81a689
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/ad213e9e57aebe428becf530f48723ed466381ba/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -27,3 +27,5 @@ Latest README comparison: e1ca9bedec610a960ab6324af3b2e7f25182f2e9
 [R2094](results/R2094-gaussian-curvature-in-the-shared-initial-form-solve.md) The third solve has measured operator peaks below .737 ppm at half and final time. Interpolation still exceeds 11 ppm.
 
 [R2077](results/R2077-a-larger-marked-motion-and-staggered-departure-equations.md) Eight true arm labels give material displacement above .257 times the initial diameter on the R1997 movie. The first staggered two-stage endpoint search has no passing rows.
+
+[R2106](results/R2106-the-complete-prescribed-node-kernel-on-four-physical-films.md) Keeping all 16 original surfaces, degree 21 lowers the third full-film operator peak to a sampled 1.059 ppm. The peak at the fixed last position still fails.

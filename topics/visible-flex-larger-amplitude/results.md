@@ -453,3 +453,5 @@
 - [R2094](results/R2094-gaussian-curvature-in-the-shared-initial-form-solve.md) The third solve has measured operator peaks below .737 ppm at half and final time. Interpolation still exceeds 11 ppm.
 
 - [R2077](results/R2077-a-larger-marked-motion-and-staggered-departure-equations.md) Eight true arm labels give material displacement above .257 times the initial diameter on the R1997 movie. The first staggered two-stage endpoint search has no passing rows.
+
+- [R2106](results/R2106-the-complete-prescribed-node-kernel-on-four-physical-films.md) Keeping all 16 original surfaces, degree 21 lowers the third full-film operator peak to a sampled 1.059 ppm. The peak at the fixed last position still fails.
