@@ -364,3 +364,6 @@
 - R940 已证明 [跨段两平面](results/R940-all-mixed-normal-ball-tests-of-the-even-roll-reduce-to-two-flat-graphs.md) 在中线覆盖条件下卷盘全对有单位球；曲腰与回段距>2.38，跨段只余固定图的两平面。
 - R940 已证明 [首弯真球](results/R940-the-first-turn-has-both-tangent-balls-even-against-the-whole-oblique-flat-wing.md) 首连接与首曲段对全部真翼有.92双向球；同带经差≤2.81的回段对亦全过。
 - R940 已证明 [回程角点](results/R940-four-corner-enclosures-for-the-complete-annular-ball-test-including-the-oblique-gaps.md) 平带精确双线性，弯带有位置和法向余项；16个角点对保留经差下限，两端翼面对半平面取支撑。
+
+- R940 已证明 [全时精确环带](results/R940-the-twenty-one-unit-rolling-annulus-closes-exactly-and-stays-embedded-throughout-the-motion.md) 1672区间全过，收缩总价<.899834，曲率<1.059，固定g连续C²嵌入，仍为双边界环带。
+- R940 已证明 [全时.92法球](results/R940-both-orders-of-the-radius-point-nine-two-normal-ball-hold-on-the-actual-whole-time-rolling-annulus.md) 同1672区间双向球全过，半径.92，翼面和回带最小支撑余量分别>.00002249、.00007476（舍入扣量前）。尚缺盖相关的点对。
