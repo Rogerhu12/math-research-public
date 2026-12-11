@@ -109,7 +109,7 @@
       "focus": 0.974
     }
   ],
-  "continuation": "Optimize v and theta motions from a clamped scalar stream on the actual area-corrected interpolation. Fit both pullback components and verify against a direct generalized eigenvalue decomposition.",
+  "continuation": "Optimize v and theta motions from a clamped scalar stream on the actual area-corrected interpolation. Fit both pullback components and verify against a direct generalized eigenvalue decomposition. Separate the spline from the moving normal throughout the outer time loop.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
