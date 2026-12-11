@@ -547,3 +547,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1808. Certified the finite shear and its unique positive balancing parameter and retained the four moving-waist tests.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1812. Bounded the signed total mean curvature change on finite isometric chords and tested two actual tilted pairs.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1809. The complete latitude-cap return verifies its radial derivatives and exposes loss of the reference geometry before the common-metric fit, with both paid states preserved.
