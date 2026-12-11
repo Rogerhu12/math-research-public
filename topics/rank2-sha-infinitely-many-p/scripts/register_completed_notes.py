@@ -604,3 +604,23 @@ if isinstance(reading, list) and 0 < len(reading) <= 6:
             for line in body.splitlines():
                 print("RESULT_TEXT", line)
             print("END_VOLUME", volume.name, flush=True)
+
+
+# Read specifically requested tracked source notes in the same git checkout.
+note_reading = request.get("read_note_paths", [])
+if isinstance(note_reading, list) and 0 < len(note_reading) <= 6:
+    for relative in note_reading:
+        if not isinstance(relative, str) or not re.fullmatch(
+                r"notes/\d{4}-\d{2}-\d{2}-[a-z0-9-]+\.md", relative):
+            raise ValueError("invalid source-note read path")
+        volume = TOPIC / relative
+        if volume.is_symlink() or volume.resolve().parent != (TOPIC / "notes").resolve():
+            raise ValueError("invalid source-note read target")
+        path = str(volume.relative_to(ROOT))
+        if git("cat-file", "-t", "HEAD:" + path, check=False).stdout.strip() != "blob":
+            raise ValueError("source note is not tracked")
+        body = git("show", "HEAD:" + path).stdout
+        print("READ_SOURCE", relative, flush=True)
+        for line in body.splitlines():
+            print("SOURCE_TEXT", line)
+        print("END_SOURCE", relative, flush=True)
