@@ -1,4 +1,4 @@
-name: Match the Gaussian curvature and the full form in the joint phase elimination
+name: Lift the 126th state in the orthonormal frame and tighten the full curvature constraints
 on:
   push:
     branches: [main]
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 2fb19a994419b0a53bbc3f880686b171223cda64
+      NEW_SOURCE: f9a8b1efaf5ad45a8f96a33c65efa3d84d89f67f
       LAST_READ: f2cd63e0a7f8e43268a48aaa05c151c83bbd2889
       OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-gauss-${{ matrix.part }}
+          name: coupled-complete-cap-polish-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
