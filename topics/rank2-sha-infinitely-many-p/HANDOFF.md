@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：bef6ae27d7e7406e97517aaabe6aa22af5d3b1c5
+最近读过的提交：85c3827acbd881a55a7e755a9d57ca49d442e992
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -17,10 +17,6 @@
 
 ## 新增数学结论
 
-### R1987：Uniform overconvergence and the unprojected supersingular class of the entire original angular differential
-
-用统一多项式逼近将原角微分的超收敛及完整上同调等式扩至全部大惯性素数。一次 U 后原函数整且约化仅有简单极点，证明未投影超奇异配对在全部全纯微分上由第二 Cartier 像给出。通常主部无限则完整 Serre 类为零。仍须无穷多处原量非零。[完整证明](results/R1987-uniform-overconvergence-and-the-unprojected-supersingular-class-of-the-entire-original-angular-differential.md)。
-
 ### R1988：The inert-two marked packet and a nonzero operator on each primitive old character line
 
 以2惰的实际CM链1→0→1及任意深度旧2链的Fricke–Artin轨道或末端新性范数，扩充反射真迹到G_{Q(E[p],√5)}整陪集。全部保标记旧矩阵可用，本原字符恰取唯一旧简单型的一条线。每个足够大p均有无穷多辅q使每条符号允许旧线同时保留任意预定多个非零标记直和，未证明全局Galois对角非零。[完整证明](results/R1988-the-inert-two-marked-packet-and-a-nonzero-operator-on-each-primitive-old-character-line.md)。
@@ -28,3 +24,7 @@
 ### R1989：A linear precision window for the full native angular derivative and the contracted harmonic input
 
 任意 a 位原导数由一个短整系数乘积读出，只用 O(ap) 个原乘积，最大下标 O(ap²)。亦可用 O(a) 条调和行、每条只取 O(ap) 内的二元范数。给出低下标整线性系统、全部分母及精确模 p 的 2a 次方检验，无穷素数非零仍待证。[完整证明](results/R1989-a-linear-precision-window-for-the-full-native-angular-derivative-and-the-contracted-harmonic-input.md)。
+
+### R1990：The single auxiliary inertia insertion has identically zero arithmetic trace
+
+无条件证明单辅惯性插入C的全保标记旧群、全Galois、完整非约化中心迹恒零。用norm-one惯性两次Eichler–Shimura分离，把实际超奇异自同源对角按带α的完整CM理想类轨道合并，由广义Gross–Zagier的平凡角色周期为扭点消去。未消掉原一阶变形迹或双辅混合插入。[完整证明](results/R1990-the-single-auxiliary-inertia-insertion-has-identically-zero-arithmetic-trace.md)。

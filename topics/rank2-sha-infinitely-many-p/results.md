@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1990（The single auxiliary inertia insertion has identically zero arithmetic trace）**。无条件证明单辅惯性插入C的全保标记旧群、全Galois、完整非约化中心迹恒零。用norm-one惯性两次Eichler–Shimura分离，把实际超奇异自同源对角按带α的完整CM理想类轨道合并，由广义Gross–Zagier的平凡角色周期为扭点消去。未消掉原一阶变形迹或双辅混合插入。[完整证明](results/R1990-the-single-auxiliary-inertia-insertion-has-identically-zero-arithmetic-trace.md)。
+
 - **R1989（A linear precision window for the full native angular derivative and the contracted harmonic input）**。任意 a 位原导数由一个短整系数乘积读出，只用 O(ap) 个原乘积，最大下标 O(ap²)。亦可用 O(a) 条调和行、每条只取 O(ap) 内的二元范数。给出低下标整线性系统、全部分母及精确模 p 的 2a 次方检验，无穷素数非零仍待证。[完整证明](results/R1989-a-linear-precision-window-for-the-full-native-angular-derivative-and-the-contracted-harmonic-input.md)。
 
 - **R1988（The inert-two marked packet and a nonzero operator on each primitive old character line）**。以2惰的实际CM链1→0→1及任意深度旧2链的Fricke–Artin轨道或末端新性范数，扩充反射真迹到G_{Q(E[p],√5)}整陪集。全部保标记旧矩阵可用，本原字符恰取唯一旧简单型的一条线。每个足够大p均有无穷多辅q使每条符号允许旧线同时保留任意预定多个非零标记直和，未证明全局Galois对角非零。[完整证明](results/R1988-the-inert-two-marked-packet-and-a-nonzero-operator-on-each-primitive-old-character-line.md)。
