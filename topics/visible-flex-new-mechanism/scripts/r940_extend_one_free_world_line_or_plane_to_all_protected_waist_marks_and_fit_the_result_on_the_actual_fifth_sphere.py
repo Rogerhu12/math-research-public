@@ -1351,6 +1351,46 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
     k=np.asarray(TIMES);times=np.unique(np.r_[k,(k[:-1]+k[1:])/2])
     y,v=np.meshgrid(np.unique(np.r_[.001,.008,.029,.102,.26,.55,.75,.97,.997,(np.arange(9)+.419)/9]),(np.arange(21)+.229)/21,indexing='ij')
     xy=np.c_[y.ravel(),v.ravel()]
+    def fit_registered_patches(body,pole):
+        from r940_fit_rigid_copies_of_the_true_initial_material_disks_and_one_common_spatial_rotation_on_both_closed_fifth_sphere_hemispheres import evaluate_on_returned_cap
+        filename='actual_initial_disk_copies_and_their_shared_physical_rotation_over_both_caps.json'
+        target=output/filename
+        selected=report.get('selected_new_world')
+        row=report.get('new_free_initial_worlds',{}).get(selected,{})
+        key=hashlib.sha256(json.dumps([identity,report['parent'],report['selected_radial_coefficients'],
+            row.get('actual_knot_coefficients'),row.get('signed_hemisphere_axis_table'),row.get('accepted_real_factor'),
+            row.get('accepted_substeps',1),report.get('new_free_initial_worlds',{}).get('local_world_balls')],sort_keys=True,separators=(',',':')).encode()).hexdigest()
+        stored=[]
+        for fpath in ([target] if target.exists() else [])+list(auxiliary.rglob(filename)):
+            data=json.loads(fpath.read_text())
+            if data.get('parent_world_fingerprint')==key:stored.append(data)
+        prior=max(stored,key=lambda v:(bool(v.get('completed')),len(v.get('held_phases',[])),len(v.get('phase_fits',[])))) if stored else None
+        def write(data):
+            data['parent_world_fingerprint']=key
+            temp=target.with_suffix('.tmp');temp.write_text(json.dumps(data));temp.replace(target)
+        if prior and prior.get('completed'):write(prior);return
+        def registered(t,sites):
+            sites=np.asarray(sites);out=np.empty((len(sites),6,3));inside=sites[:,0]<1.
+            ids=np.flatnonzero(inside)
+            for numbers in np.array_split(ids,max(1,(len(ids)+259)//260)):
+                if len(numbers):out[numbers]=common(body,t,*sites[numbers].T)[0]
+            if np.any(~inside):out[~inside]=pole.pole_jet(t)
+            return out
+        def cylinder(t,sites):
+            cs=WaistContacts(body,t,[],body.sigma,133,tensor,bank.RNEW)
+            mask=sites[:,0]>0.;n=len(sites)
+            def price(z):
+                upper=z[:n][mask];south_reflection=z[n:][mask]*np.array([1.,1.,-1.])
+                pts=np.concatenate((upper,south_reflection))
+                return float(np.max(cs.price(pts,np.zeros((*pts.shape,0)))[0]))
+            return price
+        hints=[]
+        for a in row.get('trials',[]):
+            if a.get('factor')==row.get('accepted_real_factor'):hints=a.get('true_material_hotspots',[]);break
+        extra=[q[1:] for q in hints[::max(1,(len(hints)+47)//48)]]
+        result=evaluate_on_returned_cap(registered,cylinder,times,bank.RNEW,extra,write,prior)
+        print('ATTAINED COMPLETE HEMISPHERES AND RIGID MATERIAL PATCHES',result.get('attained_gain'),result.get('peak'),flush=True)
+
     def verify_saved_world(body,pole,info,typ,name,factor):
         new,final_pole=view(body,pole,info,info[name],typ,factor)
         data=np.load(next(auxiliary.rglob('genuine-initial-material-paths-common-planar-waist-skeleton-and-integer-vector-flows.npz')))
@@ -1385,6 +1425,7 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
         report.update(independent_new_world=measured,waist_paths=boundary_path_envelope(graph,rim,new),
                       material_hotspots=[[t,*p] for t,rows in keep.items() for p in sorted(rows)]);save()
         print('NEW FREE INITIAL BALL AND ACTUAL SPATIAL AXIS CAP',name,factor,measured['gram'],measured['focus'],measured['contact'],measured['network_peak'],measured['energy_peak'],flush=True)
+        fit_registered_patches(new,final_pole)
 
 
     if axis_section=='fit':
@@ -1405,14 +1446,17 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
         if prior.get('world_input_fingerprint')!=identity or not prior.get('completed_spatial_fit'):
             raise ValueError('the stored spatial fit belongs to a different physical input or is incomplete')
         report.clear();report.update(prior)
-        if 'selected_new_world' not in report or report.get('independent_new_world') is not None:
-            save();return
         found=[q for q in candidates if q[0]==report['parent'] and np.array_equal(q[3],report['selected_radial_coefficients'])]
         if len(found)!=1:raise ValueError('missing attained parent of the spatial cap')
         label,body,pole,raw0=found[0]
+        if 'selected_new_world' not in report:
+            save();fit_registered_patches(body,pole);return
         info=report['new_free_initial_worlds'];name=report['selected_new_world']
         typ=('line','plane','space').index(name);factor=report['accepted_factor']
         if info[name].get('accepted_real_factor')!=factor:raise ValueError('different saved physical step')
+        if report.get('independent_new_world') is not None:
+            new,final=view(body,pole,info,info[name],typ,factor)
+            save();fit_registered_patches(new,final);return
         verify_saved_world(body,pole,info,typ,name,factor)
         return
     def evaluate_parent(body,pole):
