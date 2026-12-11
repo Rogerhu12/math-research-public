@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-all-p-divisible-cm-discriminants-and-their-exact-constant-norm-symbol",
+  "summary": "用任意循环复合度的对角线和二分点定向，一次给出 p≡3 mod4 时全部 p|Δ 的类多项式范数符号。除 Δ=−p^(2a+1) 外 KF 符号全零，该例精确等于 (−1,−pD_K)，清分母时另保留 h(Δ)(B,D_KD_F)。",
+  "gap": "改变真分歧判别式也不能增加未解释的二次符号。复乘测试的剩余作用必须超出这些已恒等的范数。",
+  "more": "转向原实际二次域的四次下降和低次数单位方程中的孤立点。",
+  "msg": "close all p divisible CM norm tests with the exact prime power sign"
+ }
+]
