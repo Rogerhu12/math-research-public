@@ -431,6 +431,101 @@ class ProjectedMaterialPaths:
         return values,g0,gt
 
 
+class SharedPathNetwork:
+    """One planar position per distinct material site, including branch points."""
+    def __init__(self, paths):
+        from scipy.sparse.csgraph import connected_components
+        self.paths=paths
+        edges=sorted({(min(a,b),max(a,b)) for chain in paths.chains for a,b in zip(chain,chain[1:])})
+        edge=np.asarray(edges,int)
+        initial=paths.x[0]
+        ratio=np.linalg.norm(initial[edge[:,1]]-initial[edge[:,0]],axis=1)/(2*paths.r)
+        good=(ratio>1.e-9)&(ratio<1.-1.e-8)
+        self.edges=edge[good];ratio=ratio[good];self.budget=paths.k2*(2*paths.r*np.arcsin(ratio))**2
+        n=len(initial);ne=len(ratio);k=np.arange(ne)
+        self.inc=csr_matrix((np.r_[-np.ones(ne),np.ones(ne)],(np.r_[k,k],np.r_[self.edges[:,0],self.edges[:,1]])),shape=(ne,n))
+        adjacency=self.inc.T@self.inc
+        nc,labels=connected_components(adjacency,directed=False)
+        fixed=set(int(i) for route in paths.chains for i in route[[0,-1]])
+        # With no prescribed vertex in a component its planar translation is free.
+        # Fix one gauge point there. Isolated vertices produce zero energy.
+        for label in set(range(nc))-{int(labels[i]) for i in fixed}:fixed.add(int(np.flatnonzero(labels==label)[0]))
+        marked=sorted({int(i) for route in paths.chains for i in route[[0,-1]]})
+        if any(np.max(abs(b[marked]))>1.e-11 for b in paths.b):
+            raise ArithmeticError('a protected route endpoint moves under the proposed world field')
+        self.free=np.asarray(sorted(set(range(n))-fixed),int)
+        self.anchored=np.asarray(sorted(fixed),int)
+        self.aid=self.inc[:,self.anchored];self.fid=self.inc[:,self.free]
+        self.targets={}
+
+    def weighted(self,j,mass):
+        from scipy.sparse.linalg import splu
+        weight=mass/self.budget
+        weight=np.maximum(weight,max(weight)*1.e-9);weight/=weight@self.budget
+        y=self.paths.x[j];H=y.copy()
+        if len(self.free):
+            forcing=self.aid@y[self.anchored]
+            L=self.fid.T@self.fid.multiply(weight[:,None])
+            H[self.free]=splu(L.tocsc()).solve(-(self.fid.T@(weight[:,None]*forcing)))
+        dh=self.inc@H;dy=self.inc@y
+        e=dh.T@(weight[:,None]*dh)
+        rest=dy-dh
+        matrix=(np.trace(e)-weight@self.budget)*np.eye(3)+rest.T@(weight[:,None]*rest)
+        return H,dh,dy,weight,matrix
+
+    def select(self,j,axes,base_score):
+        """Each harmonic interpolation supplies a whole-axis quadratic form."""
+        if not len(self.budget):return int(np.argmin(base_score)),dict(no_valid_short_edges=True)
+        y=self.paths.x[j];dy=self.inc@y;old=np.sum(dy*dy,axis=1)/self.budget
+        mass0=np.ones_like(old);mass0/=len(mass0)
+        weights=[mass0,(old+.1)**2/np.sum((old+.1)**2)]
+        first=self.weighted(j,mass0)
+        forms=[first[-1]];states=[first];best_index=0
+        def prices(H,dh,dy,e):
+            # Project one shared planar embedding, restoring every old scalar height.
+            high=dy@e;cart=dh-(dh@e)[:,None]*e+high[:,None]*e
+            return np.sum(cart*cart,axis=1)/self.budget,cart
+        for _ in range(16):
+            state=self.weighted(j,weights[-1]);states.append(state)
+            H,dh,dy,weight,M=state;forms.append(M)
+            lower=np.max([np.einsum('ia,ab,ib->i',axes,m,axes) for m in forms],axis=0)
+            best_index=int(np.argmin(np.maximum(base_score,lower)))
+            price,cart=prices(H,dh,dy,axes[best_index])
+            # Mirror ascent stays strictly feasible in the edge-weight simplex.
+            spread=max(.01,float(np.ptp(price)))
+            new_mass=weight*self.budget*np.exp(np.clip(2.*(price-price.mean())/spread,-3.,3.))
+            weights.append(.999*new_mass/new_mass.sum()+.001*mass0)
+        e=axes[best_index];best_upper=np.inf;best_lower=-np.inf;best_cart=None
+        states.append(self.weighted(j,weights[-1]))
+        for H,dh,dy,weight,M in states:
+            price,cart=prices(H,dh,dy,e)
+            best_lower=max(best_lower,float(e@M@e+1.))
+            if price.max()<best_upper:
+                best_upper=float(price.max());best_cart=cart
+        if best_lower>best_upper+2.e-6*(1.+best_upper):
+            raise ArithmeticError('contradictory weighted graph and primal network prices')
+        self.targets[j]=(best_cart,e)
+        return best_index,dict(valid_edges=len(self.edges),material_vertices=len(y),fixed_and_gauge_vertices=len(self.anchored),
+                               selected_axis=e.tolist(),weighted_dirichlet_lower=best_lower,
+                               achieved_shared_vertex_upper=best_upper,physical_parent_upper=float(old.max()),
+                               best_ray_in_finite_axis_table=best_index,numerical_condition_on_initial_reach=True)
+
+    def direction(self,j,projection):
+        """Target only actual overlength edges that the shared graph improves."""
+        if j not in self.targets:return None
+        cart,_=self.targets[j]
+        dy=self.inc@self.paths.x[j];length=np.sqrt(self.budget)
+        diff=dy-cart
+        aligned=diff@projection;distance=np.linalg.norm(aligned,axis=1)
+        old=np.linalg.norm(dy,axis=1);new=np.linalg.norm(cart,axis=1)
+        reduction=np.minimum.reduce((distance,old-new,old-length))
+        good=np.flatnonzero(reduction>1.e-8*length)
+        if not len(good):return None
+        ids=good[np.argsort(reduction[good]/length[good])[-12:]]
+        unit=aligned[ids]/distance[ids,None];span=(self.inc@self.paths.b[j])[ids]
+        loads=(span[:,:,None]*unit[:,None,:]/length[ids,None,None]).reshape(len(ids),-1)
+        return reduction[ids]/length[ids],csr_matrix(loads)
+
 def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,common,r,waist,tensor,polar,checkpoint,move_initial=False,route_source=None):
     """Solve in finite translations on the selected physical spatial subspaces.
 
@@ -453,9 +548,10 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
                                     metric='pullback of the changed initial position')
     def samples(t,xy):
         return np.concatenate([common(parent,float(t),a[:,0],a[:,1])[0] for a in np.array_split(xy,max(1,int(np.ceil(len(xy)/280))))])
-    paths=None
+    paths=None;network=None
     if route_source is not None:
         paths=ProjectedMaterialPaths(route_source,samples,polar,field,times,r)
+        network=SharedPathNetwork(paths)
         for j in range(len(times)):paths.prepare(j)
         report['registered_short_chord_paths_conditional_on_initial_reach']={'target_radius':float(r),'phases':paths.phases}
         checkpoint(report)
@@ -472,10 +568,10 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
             g=np.max(np.sum((E@rays.T)**2,axis=1),axis=0)-1.-1.e-6
             p=paths.plane_cost(j,rays)
             score=np.maximum(g,p)
-            a=int(np.argmin(score));newaxes.append(rays[a])
+            a,net=network.select(j,rays,score);newaxes.append(rays[a])
             axis_info.append(dict(time=float(times[j]),axis=rays[a].tolist(),projection_gram_excess=float(g[a]),
                                   protected_route_excess=float(p[a]) if np.isfinite(p[a]) else None,
-                                  original_cost=float(score[0]),selected_cost=float(score[a])))
+                                  original_cost=float(score[0]),selected_cost=float(score[a]),shared_vertex_network=net))
         selected[1]=newaxes
         report['plane_axis_selected_against_true_chains_and_pointwise_unchanged_height']=axis_info
         checkpoint(report)
@@ -505,7 +601,8 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
             if min(sum(exact(v)**2 for v in row) for row in (a,b))<Fraction(3,4) or sum(exact(v)*exact(w) for v,w in zip(a,b)) < Fraction(-1,4):
                 raise ArithmeticError('an interpolated literal free axis may vanish')
         use_paths=bool(plane==2 and paths is not None and any(paths.witnesses[1:]))
-        groups=4 if use_paths else 3 if plane==2 else 2
+        use_plane_graph=bool(plane==1 and network is not None and network.targets)
+        groups=4 if use_paths else 3 if plane==2 or use_plane_graph else 2
         rows=[[] for _ in range(groups)];vals=[[] for _ in range(groups)]
         scal0=field.scalar_columns(init)
         proj0=spatial_projection(normals[0],plane)
@@ -553,16 +650,25 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
                     local=csr_matrix(late);blocks=[u*local for u in w[first:]]
                     if move_initial:blocks[0]=blocks[0]+csr_matrix(early)
                     rows[3].append(hstack(blocks,format='csr'));vals[3].extend(score)
+            if (use_plane_graph or use_paths) and j>0:
+                direction=network.direction(j,P)
+                if direction is not None:
+                    values,loads=direction
+                    group=3 if plane==2 else 2
+                    rows[group].append(hstack([u*loads for u in w[first:]],format='csr'))
+                    vals[group].extend(values)
         total=(len(knots)-first)*3*m;constraints=[];rhs=[]
         for typ,group in enumerate(rows):
+            if not group:continue
             mat=vstack(group,format='csr');slack=np.zeros((mat.shape[0],groups));slack[:,typ]=-1.
             constraints.append(hstack((mat,csr_matrix(mat.shape),csr_matrix(slack))))
-            rhs.extend((float(typ in (1,2))-np.asarray(vals[typ])).tolist())
+            rhs.extend((float(typ==1 or (typ==2 and plane==2))-np.asarray(vals[typ])).tolist())
         I=speye(total);Z=csr_matrix((total,groups))
         constraints.extend((hstack((I,-I,Z)),hstack((-I,-I,Z))));rhs.extend([0.]*(2*total))
         bounds=[(-.03,.03)]*total
         if move_initial:bounds[3*field.m:3*m]=[(0.,0.)]*(3*(m-field.m))
-        sol=linprog(np.r_[np.zeros(total),np.full(total,.0006),[1.,1.4,1.5,.4][:groups]],A_ub=vstack(constraints).tocsr(),
+        penalties=[1.,1.4,.35] if use_plane_graph else [1.,1.4,1.5,.4][:groups]
+        sol=linprog(np.r_[np.zeros(total),np.full(total,.0006),penalties],A_ub=vstack(constraints).tocsr(),
                     b_ub=rhs,bounds=bounds+[(0.,.03)]*total+[(0.,None)]*groups,method='highs')
         if not sol.success:return normals,None,dict(unresolved=sol.message)
         C=np.zeros((len(knots),m,3));C[first:]=sol.x[:total].reshape(len(knots)-first,m,3)
