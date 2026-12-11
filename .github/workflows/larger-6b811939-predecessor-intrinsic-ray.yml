@@ -1,0 +1,175 @@
+name: Audit the intrinsic geometry of both archived inverse-radius spheres
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-predecessor-intrinsic-ray.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  whole:
+    name: Audit the intrinsic geometry of both archived inverse-radius spheres ${{ matrix.word }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        word: ["coarse","fine"]
+    env:
+      DENSITY_WORD: ${{ matrix.word }}
+      OPEN_WORD: broad
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      JAX_ENABLE_X64: "true"
+      XLA_FLAGS: "--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=fc377a3f3feafafbe79b974fed557bb330f2e546
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: inverse-density-initial-${{ matrix.word }}-48761465120
+          github-token: ${{ github.token }}
+          run-id: 48761465120
+          path: ${{ runner.temp }}/archived
+      - name: Audit the original controls without optimizing them again
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          upstream=76e1e9218b8d9c4b3bdf2a29357028889ae8a3f3
+          git -C "$RUNNER_TEMP/physical-reference" fetch --quiet --depth=1 --filter=blob:none origin "$upstream"
+          git -C "$RUNNER_TEMP/physical-reference" show "$upstream":.github/workflows/larger-6b811939-long-crossing-actual-sphere.yml > old.yml
+          python - <<'RESTORE'
+          from pathlib import Path
+          lines=Path('old.yml').read_text().splitlines()
+          for f,tag in [('four_turn_rim.py','TRUE_RIM'),('star_port_geometry.py','TRUE_GEOMETRY'),('crossing.py','CROSSING_SOURCE')]:
+              a=lines.index("          cat > "+f+" <<'"+tag+"'")+1
+              b=lines.index('          '+tag,a)
+              Path(f).write_text('\n'.join(line[10:] for line in lines[a:b])+'\n')
+          RESTORE
+          test "$(git hash-object crossing.py)" = decc3390a1abf1dc67e2ddf8e342b30aa34f69c8
+          test "$(git hash-object four_turn_rim.py)" = a45486b7b97a713bbf9804388d394f834f1d6793
+          test "$(git hash-object star_port_geometry.py)" = ac2782a287bb5d80b99775030240410f7eda7dca
+          previous=3ce14444df1dcbae660e7c8ee48c4a8b018cf296
+          git -C "$RUNNER_TEMP/physical-reference" fetch --quiet --depth=1 --filter=blob:none origin "$previous"
+          git -C "$RUNNER_TEMP/physical-reference" show "$previous":.github/workflows/larger-6b811939-actual-inverse-radius-initial.yml > source.yml
+          python - <<'ARCHIVEWORD'
+          from pathlib import Path
+          lines=Path('source.yml').read_text().splitlines()
+          a=lines.index("          cat > inverse_density.py <<'INVERSE_WORD'")+1
+          b=lines.index('          INVERSE_WORD',a)
+          Path('inverse_density.py').write_text('\n'.join(x[10:] for x in lines[a:b])+'\n')
+          ARCHIVEWORD
+          test "$(git hash-object inverse_density.py)" = e1395b64d414a4eb1337672ff8239c49b2826efd
+          cat > intrinsic_ray.py <<'RAY_AUDIT'
+          """Apply the intrinsic curvature bound and simple-root inverse-radius reconstruction to archived controls."""
+          import hashlib,json,os
+          from pathlib import Path
+          import numpy as np
+          import crossing as c
+          from inverse_density import Grid
+          
+          TWO=2*np.pi
+          WORD=os.environ['DENSITY_WORD']
+          NQ=72 if WORD=='coarse' else 96
+          EXPECTED={'coarse':(3133,'7cd146959acc2d54d1df583502cf420b31e5c8adbfff88dbeb74ba87b2dd3d1f'),
+                    'fine':(4873,'560423b79e6ce7e086cba7cd591c17954dfef4bc2df28342c2c6469f3d1ae832')}
+          
+          
+          def metric_jets(p):
+              dot=lambda a,b:np.einsum('ni,ni->n',a,b)
+              def sym(a,b,d):return np.stack((a,b,b,d),-1).reshape(-1,2,2)
+              v,a,b,aa,ab,bb=p
+              return (sym(dot(a,a),dot(a,b),dot(b,b)),
+                      sym(2*dot(a,aa),dot(aa,b)+dot(a,ab),2*dot(b,ab)),
+                      sym(2*dot(a,ab),dot(ab,b)+dot(a,bb),2*dot(b,bb)))
+          
+          
+          def direction(t,u,q):
+              p=c.pose(t,u,q).reshape(6,-1,3)
+              inv=c.inverse(c.norm(p))
+              return np.stack([c.mul(inv,p[:,:,k]) for k in range(3)],axis=-1)
+          
+          
+          def main():
+              blob=Path('archived/inverse-density.npz').read_bytes()
+              assert (len(blob),hashlib.sha256(blob).hexdigest())==EXPECTED[WORD]
+              x=np.load('archived/inverse-density.npz')['x']
+              grid=Grid(47,NQ,True)
+              f,wholef,grad,W,P,normal,kap,_=grid.actual(x)
+              marks=[]
+              for i in range(4):
+                  k,h,co,s,B,S,u0,b,*rest=c.g.ref.constants(0.,i)
+                  for X in (i*6.54+b+k*1.04,(i+1)*6.54-b+k*1.04):
+                      marks.extend(X/c.g.HC+np.array([-.00012,-.000035,0,.000035,.00012]))
+              edges=np.array([.0003,.0008,.0015,.003,.006,.012,.025,.055,.09,.14,.20])
+              u,q=np.meshgrid(np.unique(np.r_[np.linspace(0,1,47),edges,1-edges]),
+                              np.unique(np.r_[TWO*np.arange(NQ)/NQ,np.mod(marks,TWO)]),indexing='ij')
+              base=direction(0.,u,q)
+              assert np.max(abs(base[0]-grid.W))<1e-12
+              p=np.stack([c.mul(c.inverse(f.T),base[:,:,k]) for k in range(3)],axis=-1)
+              assert np.max(abs(p[0]-P[:grid.n]))<2e-12
+              m,mu,mq=metric_jets(p);loss=np.linalg.inv(np.linalg.cholesky(m))
+              lt=loss.transpose(0,2,1)
+              gau=kap.prod(axis=1)
+              ix=int(abs(gau).argmax());out=dict(word=WORD,nodes=len(gau),min_intrinsic_K=gau.min(),max_intrinsic_K=gau.max(),
+                                                   curvature_witness=dict(u=u.ravel()[ix],q=q.ravel()[ix],principal=kap[ix].tolist(),
+                                                                            max_possible_reach=1/np.sqrt(abs(gau[ix]))),phases=[])
+              for t in (0.,.25,.5,.75,1.):
+                  om=direction(t,u,q)
+                  S,Su,Sq=metric_jets(om)
+                  vals,vecs=np.linalg.eigh(loss@S@lt)
+                  l=vals[:,1];v=(lt@vecs[:,:,1,None])[:,:,0]
+                  diff=np.stack([np.einsum('ni,nij,nj->n',v,A-l[:,None,None]*B,v)
+                                 for A,B in ((Su,mu),(Sq,mq))],-1)
+                  good=(l>1e-12)&((l-vals[:,0])>1e-7*np.maximum(l,1e-12))
+                  safe=np.where(good,l,1.);project=S/safe[:,None,None]+diff[:,:,None]*diff[:,None,:]/(4*safe[:,None,None]**3)
+                  e=loss@(project-m)@lt
+                  rows=np.stack([e[:,0,0],e[:,0,1],e[:,1,1]],-1)
+                  prod=om[0]/np.sqrt(np.maximum(l,1e-22))[:,None]
+                  z=dict(t=t,unresolved=int((~good).sum()),simple=int(good.sum()),
+                         relative_gram=abs(rows[good]).max(0).tolist(),
+                         recovered_radius=[float(np.linalg.norm(prod[good],axis=1).min()),float(np.linalg.norm(prod[good],axis=1).max())])
+                  if t==0.:
+                      z['initial_algebraic_radius']=float(abs(l-f[:,0]**2).max())
+                      z['initial_actual_gram']=float(abs(loss@m@lt-np.eye(2)).max())
+                  out['phases'].append(z)
+              line=json.dumps(out,allow_nan=False)
+              Path('ray-audit.json').write_text(line+'\n')
+              print('SAME_PREDECESSOR',line,flush=True)
+          
+          
+          if __name__=='__main__':
+              main()
+          RAY_AUDIT
+          test "$(git hash-object intrinsic_ray.py)" = e8ac6aea5e0308d7ae98f9c0dee7dc9dbb241b39
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 'jax[cpu]==0.4.38'
+          python -u intrinsic_ray.py
+          wc -c ray-audit.json
+          sha256sum ray-audit.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-prior-intrinsic-ray-${{ matrix.word }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/ray-audit.json
+            ${{ runner.temp }}/intrinsic_ray.py
+          retention-days: 90
