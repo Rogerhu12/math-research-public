@@ -1,4 +1,4 @@
-name: Use one continuous solution rule on the same fixed metric in space and time
+name: Bound off-node time peaks of the coupled spatial and temporal corrections
 on:
   push:
     branches: [main]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0,1,2,3,4,5,6]
+        part: [0,1,2,3,4,5,6,7,8]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: d39b9d8f47196b0af1fb9899bc2018f10ea51913
+      NEW_SOURCE: 4295499c49dd084f838138fd745bf536ef524549
       LAST_READ: d453520866032d09e2fc5b8ef34eb6db1ee01ffb
       OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-smooth-${{ matrix.part }}
+          name: coupled-complete-cap-polycheck-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
