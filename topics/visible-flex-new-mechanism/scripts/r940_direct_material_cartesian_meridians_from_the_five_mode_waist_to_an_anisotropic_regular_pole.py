@@ -432,33 +432,6 @@ def audit(cfg,A,test):
         Z=np.vstack([np.zeros((1,N)),B.sum(axis=0).cumsum(axis=0)])
         B[0]+=Z[:-1]
         return B,Z,f
-    def inverse_rays(qb,E,Gb):
-        D,Z,f=row_integrals(qb)
-        Q,ZZ,_=row_integrals(E)
-        H=np.einsum("jk,kim->ijm",VV,Q).reshape(-1,N)
-        # Choose a separate radial span on every ray. For Newton keep
-        # both bounds so even exceptionally flat polar bins are bracketed.
-        I=np.array([np.searchsorted(z,h)-1 for z,h in zip(Z.T,H.T)]).T.clip(0,panels-1)
-        def pull(A):return A[:,I,cols]
-        a=Z[I,cols];b=Z[I+1,cols]
-        length=edge[I+1]-edge[I]
-        w=(H-a)*2/(b-a)-1
-        lower=-np.ones_like(w);upper=-lower
-        P=pull(D);W=pull(f)
-        def ev(u):return legval(w,u,tensor=False)
-        for h in range(14):
-            diff=ev(P)-H
-            lower=np.where(diff<0,w,lower);upper=np.where(diff>0,w,upper)
-            d=diff*2/(length*ev(W))
-            proposal=w-d
-            w=np.where((proposal>=lower)&(proposal<=upper),proposal,(upper+lower)*.5)
-            if abs(d).max()<1.e-10:break
-        r=edge[I]+.5*(w+1)*length
-        der=ev(W)
-        rv=(1.-y[:,None])*E/der
-        rp=(tangent(H)-ev(pull(tangent(D))))/der
-        g=[ev(pull(coeff(F))) for F in Gb]
-        return np.stack([r,rv,rp,*g]),float(abs(ev(P)-H).max()),float(abs(Z[-1]-ZZ[-1]).max())
     # Optimal small-displacement transfer under a flat auxiliary
     # angular/radial shear norm. A stream F has zero mean on every row
     # and vanishes with its first two jets on both boundary circles.
@@ -487,9 +460,178 @@ def audit(cfg,A,test):
             h=-A@np.r_[dr*U[:,j],dw*V[:,j],test['diag']*W[:,j]]
             a[:,j]=T1@h;b[:,j]=T2@h
         return E+inv(a),dE+inv(b)
-    J=grid_at(clock(b0,d0),x)
-    peak=[-1.];end=0.;info=[];check=[]
-    for t in times:
+    # Stream coordinates: in order use chi_v, chi_vv, chi_theta,
+    # chi_thetatheta, chi_vtheta. Include the constant angular mode.
+    freq0=2*np.arange(1,test["active"]+1)
+    modes=np.r_[0.,freq0,freq0]
+    phase=np.r_[np.zeros(len(freq0)+1),np.full(len(freq0),-np.pi/2)]
+    basis=[np.cos(np.outer(A.phi,modes)+phase+i*np.pi/2)*(modes**i) for i in range(3)]
+    rows=[T,Tp,Tpp]
+    groups=[(1,0),(2,0),(0,1),(0,2),(1,1)]
+    nfree=T.shape[1]*len(modes)
+    def stream(z):
+        mat=z.reshape(T.shape[1],len(modes))
+        return [(rows[i]@mat)@basis[j].T for i,j in groups]
+    C0data=clock(b0,d0)
+    init_grid=np.concatenate([G0,tangent(G0),b0[None],d0[None],tangent(b0)[None]])
+    def metric(v,r,rv,rp,phiv,phit,Z,Q,E):
+        # In the mixed frame L dv, C(1-v) dtheta.
+        x=1.-v
+        a,b,c=Z
+        u0,b_,c_=Q
+        A=rp*(L/C)/x
+        B=(1.-r)/x
+        D=phiv*(C/L)*x
+        g0=c_*phit**2
+        f0=phit*(b_+c_*D)
+        g=a*A**2+2*b*A*B+c*B**2
+        f=rv*(a*A+b*B)
+        H=g/g0;st=np.sqrt(H)
+        return np.stack([(H-1.)/st,(f-H*f0)/(E*st)])
+    def setup(g,E,dE,qr,Gb):
+        u=1-y[:,None]
+        # The reference density already includes a mean-free transfer.
+        J=clock(E,dE)
+        aa=grid_at(J,np.full((len(y),1),g))
+        center=A.phi[None,:]+J[0]-g-aa[0]
+        slope=J[2]-aa[2]
+        m=b0.mean(axis=-1,keepdims=True);dm=d0.mean(axis=-1,keepdims=True)
+        x=u*m;dx=u*dm-m
+        D,Z,f0=row_integrals(qr)
+        Q,ZZ,_=row_integrals(E)
+        H0=np.einsum("jk,kim->ijm",VV,Q).reshape(-1,N)
+        dH=tangent(H0)
+        Btheta=tangent(D)
+        ftheta=tangent(f0)
+        div=2/np.diff(edge)[None,:,None]
+        from numpy.polynomial.legendre import legder
+        zcoeff=[coeff(F) for F in Gb]
+        zder=[legder(F,axis=0)*div for F in zcoeff]
+        fr=legder(f0,axis=0)*div
+        def inverse_r(H):
+            I=np.array([np.searchsorted(z,h)-1 for z,h in zip(Z.T,H.T)]).T.clip(0,panels-1)
+            def pull(A):return A[:,I,cols]
+            a=Z[I,cols];b=Z[I+1,cols]
+            length=edge[I+1]-edge[I]
+            w=(H-a)*2/(b-a)-1
+            lower=-np.ones_like(w);upper=-lower
+            P=pull(D);W=pull(f0)
+            def ev(q):return legval(w,q,tensor=False)
+            for h in range(15):
+                diff=ev(P)-H
+                lower=np.where(diff<0,w,lower);upper=np.where(diff>0,w,upper)
+                d=diff*2/(length*ev(W))
+                proposal=w-d
+                w=np.where((proposal>=lower)&(proposal<=upper),proposal,(upper+lower)*.5)
+                if abs(d).max()<1.e-10:break
+            if abs(ev(P)-H).max()>1.e-10:raise ValueError("radial inverse")
+            r=edge[I]+.5*(w+1)*length
+            return r,ev(W),lambda A:ev(pull(A))
+        def eval_at(z,jac=False):
+            h,k,l,m0,n0=stream(z)
+            U=E+n0/u
+            if U.min()<.10:raise ValueError("density cone")
+            phi,R=inverse(C0data,center+h/x)
+            phiv=(slope+(k-h*dx/x)/x-R[2])/R[1]
+            phit=U/(b0.mean(axis=-1,keepdims=True)*R[1])
+            Q=grid_at(init_grid,phi)
+            r,B,ev=inverse_r(H0+l)
+            rv=u*U/B
+            rp=(dH+m0-ev(Btheta))/B
+            G=np.stack([ev(F) for F in zcoeff])
+            p=metric(y[:,None],r,rv,rp,phiv,phit,G,Q[:3],U)
+            if not jac:return p,float(U.min()),[phi,r,rv,rp,phiv,phit,G,Q[:3],U]
+            Dr=np.stack([ev(F) for F in zder])
+            Bt=ev(ftheta);Br=ev(fr)
+            a,av,ap=Q[6:]
+            grad=[]
+            for i,j,k,l,m0 in np.eye(5):
+                du=m0/u
+                dp=i/(u*a)
+                dv=(j/u+i/u**2-(av+ap*phiv)*dp)/a
+                dt=(du-ap*phit*dp)/a
+                dr=k/B
+                dvv=(m0-Br*rv*dr)/B
+                dpp=(l-(Bt+Br*rp)*dr)/B
+                eps=1.e-21j
+                q=metric(y[:,None],r+eps*dr,rv+eps*dvv,rp+eps*dpp,phiv+eps*dv,phit+eps*dt,G+eps*Dr*dr,Q[:3]+eps*Q[3:6]*dp,U+eps*du)
+                grad.append(q.imag*1.e21)
+            return p,np.stack(grad)
+        return eval_at
+    def optimize(eval_at,start,t):
+        sel=np.arange(N)[::test["stride"]]
+        J0=[b[sel] for b in basis]
+        def large(p):
+            d=np.linalg.norm(p,axis=0)
+            return d*(np.hypot(2.,d)+d)*.5
+        z=start.copy();mu=.0001
+        tracks=[]
+        for it in range(test["steps"]):
+            p,G=eval_at(z,True)
+            A=large(p);peak=A.max()
+            if it==0:
+                initial=peak
+                direction=np.random.default_rng(35).normal(size=len(z))
+                direction/=max(abs(v).max() for v in stream(direction))
+                est=sum(a*b for a,b in zip(G,stream(direction)))
+                h=2.e-6
+                exact=(eval_at(z+h*direction)[0]-eval_at(z-h*direction)[0])/(2*h)
+                err=float(abs(exact-est).max()/abs(est).max())
+                log("CHECK_PHASE",t=float(t),initial=float(peak),error=err)
+                if err>.003:raise ValueError("stream derivative")
+            power=test["powers"][min(it,len(test["powers"])-1)]
+            G=G[:,:,:,sel]
+            W=weights[:,None]**.3*(1.-y[:,None])**.2
+            W=W*(.05+(A[:,sel]/peak)**2)**(.25*(power-2))
+            cost=np.sum((W*p[:,:,sel])**2)
+            H=np.zeros((nfree,nfree));b=np.zeros(nfree)
+            for i in range(panels):
+                I=slice(i*n,i*n+n)
+                selected=np.flatnonzero(np.any(T[I],axis=0))
+                ix=(selected[:,None]*len(modes)+np.arange(len(modes))).ravel()
+                J=sum(np.einsum("ijk,jl,km->ijklm",G[op,:,I],rows[a][I][:,selected],J0[c]) for op,(a,c) in enumerate(groups))
+                J=(J*W[I][None,:,:,None,None]).reshape(-1,len(ix))
+                target=(p[:,I][:,:,sel]*W[I]).ravel()
+                H[np.ix_(ix,ix)]+=J.T@J
+                b[ix]+=J.T@target
+            d0=np.diag(H)
+            best=cost;step=0.
+            for trial in range(4):
+                D=cho_factor(H+np.diag(mu*np.maximum(d0,1.e-6)),lower=True)
+                dz=cho_solve(D,-b)
+                for k in range(7):
+                    a=.5**k
+                    try:Q=eval_at(z+a*dz)[0]
+                    except (ValueError,AssertionError):continue
+                    val=np.sum((W*Q[:,:,sel])**2)
+                    testpeak=large(Q).max()
+                    if val<best and testpeak<peak*(1.25 if power==2 else 1.022):
+                        best=val;step=a;nextz=z+a*dz
+                        break
+                if step:break
+                mu*=8.
+            if not step:break
+            mu=max(1.e-10,mu*(.35 if step==1 else 1.12))
+            z=nextz
+            tracks.append([it,step,float(testpeak),float(mu),float(best/cost)])
+            if it%4==0:log("TRANSFER_STEP",t=float(t),it=it,value=tracks[-1])
+        p,m,fields=eval_at(z)
+        phi,r,rv,rp,phiv,phit,g,Q,U=fields
+        x=1.-y[:,None]
+        a,b,c=g
+        Y=rp*(L/C)/x;Z=(1-r)/x
+        F=np.stack([rv**2*a,rv*(a*Y+b*Z),a*Y*Y+2*b*Y*Z+c*Z**2])
+        a,b,c=Q
+        B=phiv*(C/L)*x
+        K=np.stack([a+2*b*B+c*B**2,phit*(b+c*B),phit**2*c])
+        lo,hi=price_field(np.moveaxis(K,0,-1),np.moveaxis(F,0,-1))
+        e=np.maximum(hi-1,1-lo)
+        idx=np.unravel_index(e.argmax(),e.shape)
+        return z,dict(t=float(t),initial=float(initial),density=m,peak=float(e.max()),identity=float(abs(e-large(p)).max()),
+            max_area=float(abs(np.sqrt(lo*hi)-1.).max()),site=[float(y[idx[0]]),float(phi[idx]),float(A.phi[idx[1]])],
+            collar=float(e[y<.025].max()),steps=len(tracks),history=tracks)
+    info=[];sol=[]
+    for t in test['times']:
         _,W=A.raw(np.array([0.]),t)[0]
         k=1./np.linalg.norm(W,axis=0).mean()
         U,V=A.raw(y,t)[0]
@@ -511,35 +653,12 @@ def audit(cfg,A,test):
         df=140*v**2*u*(3-5*v)
         E=core+f*diff;dE=dcore+df*diff
         E,dE=smooth(E,dE,qr,g)
-        if E.min()<=0:
-            log("NEGATIVE",t=float(t),E=float(E.min()),transfer=float(abs(diff).max()))
-            raise ValueError("negative carried area")
-        A0=clock(E,dE)
-        offset=grid_at(A0,np.full((len(y),1),g))
-        z,H=inverse(A0,x+J[0]+g+offset[0])
-        dtheta=J[1]/H[1]
-        dv=(J[2]+offset[2]-H[2])/H[1]
-        Y,res,marg=inverse_rays(qr,E,Gb)
-        r,rv,rp,a,b,c=grid_at(Y,z)
-        d=rv+rp*dv
-        B=C/L*(1.-r)*dv
-        S=(L/C)*rp*dtheta/u
-        R=(1.-r)*dtheta/u
-        P=np.stack([a*d*d+2*b*B*d+c*B*B,a*d*S+b*(d*R+B*S)+c*B*R,a*S*S+2*b*S*R+c*R*R])
-        lo,hi=price_field(np.moveaxis(G,0,-1),np.moveaxis(P,0,-1))
-        e=np.maximum(1.-lo,hi-1.)
-        ratio=P[2]/G[2]
-        off=(P[1]-ratio*G[1])/np.sqrt(G[0]*G[2]-G[1]**2)
-        det=float(abs(np.sqrt(lo*hi)-1.).max())
-        j,h=np.unravel_index(e.argmax(),e.shape)
-        if e[j,h]>peak[0]:peak=[float(e[j,h]),float(t),float(y[j]),float(phi[h]),float(lo[j,h]),float(hi[j,h])]
-        if t==0. or t==1.:end=max(end,float(e.max()))
-        cut=y<.025
-        info.append([float(t),float(k),float(lam),float(E.min()),float(abs(diff).max()),float(e.max())])
-        check.append([res,marg,det,float(abs(off).max()),float(np.maximum(ratio,1./ratio).max()-1),
-            float(abs(B).max()),float(abs(S).max()),float(e[cut].max()),float(e[~cut].max())])
-    return dict(grid=test,peak=peak,endpoint=end,min_density=float(np.array(info)[:,3].min()),
-        max_check=np.amax(check,axis=0).tolist(),values=[info,check])
+        z,d=optimize(setup(g,E,dE,qr,Gb),np.zeros(nfree),t)
+        sol.append(z)
+        info.append(d)
+        result=d.copy();del result["history"]
+        log("STEADY",**result)
+    return dict(test=test,values=info,coeff=np.stack(sol),peak=max(q["peak"] for q in info),dimension=nfree)
 
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
@@ -549,7 +668,10 @@ def main():
     for j,test in enumerate(cfg["checks"]):
         body=Body(cfg,raw,test["body"])
         r=audit(cfg,body,test)
+        a=out/f"mass-{j}.npz"
+        np.savez_compressed(a,coeff=r.pop("coeff"))
+        r["solution_hash"]=hashlib.sha256(a.read_bytes()).hexdigest()
         p=out/f"equal-{j}.json";p.write_text(json.dumps(r))
         del r["values"]
-        log("RAY_FILTER",**r,sha=hashlib.sha256(p.read_bytes()).hexdigest())
+        log("MASS_FIT",**r,sha=hashlib.sha256(p.read_bytes()).hexdigest())
 if __name__=="__main__":main()
