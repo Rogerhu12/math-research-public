@@ -1,0 +1,262 @@
+name: Enclose the Gram and tangent changes for every convex fourth-level correction
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-enclose-all-convex-fourth-level-corrections.yml]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  cone:
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        section: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SECTION: ${{ matrix.section }}
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Read the governing changes on the whole material sphere
+        run: |
+          set -eu
+          git clone --quiet --depth=4 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=97126922dbe4be31db601999db9b5932824da4f1
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          git diff "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          git diff --quiet "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          echo "READ_HEAD $(git rev-parse origin/main)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+      - name: Certify the actual selected motion for every positive choice of weights
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          gh api repos/Rogerhu12/math-research-public/git/blobs/cbf2a2cbeeaaece223ee7aceb3c0ab11d97b52d0 --jq .content | base64 -d > baseline-source.json
+          test "$(git hash-object baseline-source.json)" = cbf2a2cbeeaaece223ee7aceb3c0ab11d97b52d0
+          python - <<'BASELINE'
+          import json
+          from pathlib import Path
+          s=json.loads(Path("baseline-source.json").read_text())["coupled.py"]
+          for old,new in [('np.empty((6,58,n+1))','np.empty((6,72,n+1))'),('for j in range(58):','for j in range(72):'),('for l in range(2,120):','for l in range(2,149):')]:
+              assert s.count(old)==1,old
+              s=s.replace(old,new)
+          Path('coupled.py').write_text(s)
+          BASELINE
+          cat > convex_transfer.py <<'CONVEX'
+          """Directed whole-domain bounds for all convex time selections of the three R2146 corrections."""
+          import ctypes,hashlib,io,json,math,os,subprocess,time
+          from pathlib import Path
+          import numpy as np
+          from flint import arb,arb_mat
+          import coupled as g
+          
+          NT,NQ,NR=1000,192,112
+          KTAIL=68
+          FROBENIUS_ALLOW=3.e-10
+          JET_ALLOW=5.e-12
+          OLD_A=[[16568830662,"2b94d8b1b2fdca53cede9787b5e34d7d0750a524691c985ab1ed7438a16cb5b9"],[16568700738,"bf1e419d7fa8ed8ef51b45da33fadfd04806f976213c5352341d880b847c900d"],[16568606026,"a959a285b272700e280625a3ade12c4a51915a4d67ab3cd65b7efe3306f21f2c"],[16567243806,"f95f153287bf0b9741ed2ceb25f1fb1f6d98c56109defd7ce116635709f6bf8b"]]
+          NEW_A=[(16568089257,"9efdf2b1bc85fc829a203cb1e6e23ef35b774dccafa088555629d9603a8db84a"),
+                 (16568123695,"6abf32192a823b1ec028849dc83c3313bd2e1ccb48f231fd86544cc597054979"),
+                 (16568049043,"85663dce89796f1f20f41a91eaa790ac95e95b6d0580c0bc6ec81459774402e3")]
+          
+          
+          def corrected(L,m):
+              D,K=74,40
+              X,R=g.exact(g.X),g.exact(g.geom.R)
+              rx,rxx=map(g.exact,g.seam)
+              def cheb(l,s,d):
+                  if d==0:return arb(s**l)
+                  if d==1:return 2*s**(l+1)*l*l/X
+                  return 4*s**l*l*l*(l*l-1)/(3*X*X)
+              J=arb_mat([[cheb(l,s,d) for l in range(6)] for s in (-1,1) for d in range(3)]).inv()
+              d1=[(m+2*j*(j+m+1))/R for j in range(K)]
+              d2=[(m*(m-1)+(4*m+2)*j*(j+m+1)+2*j*(j-1)*(j+m+1)*(j+m+2))/(R*R) for j in range(K)]
+              rows=[]
+              for s in (-1,1):
+                  for d in range(3):
+                      active=s==1 or (m%2==0 and d in (0,2)) or (m%2==1 and d==1)
+                      target=([arb(1)]*K,[rx*v for v in d1],[rx*rx*e+rxx*v for e,v in zip(d2,d1)])[d] if s==1 else [arb(0)]*K
+                      rows.append([cheb(l,s,d) if active else arb(0) for l in range(D+1)]+[-v for v in target])
+              G=J*(arb_mat(rows)*L)
+              for j in range(6):
+                  for k in range(L.ncols()):L[j,k]-=G[j,k]
+              return L
+          
+          
+          def fourth(disk):
+              mat=g.read_state(16570721446,"3068c08f7e38208002a497cf79bac9869ad1e88ad915b6ed3819877a1cd1bbc6","fourth-basis.npz","afc90f94d284726fb5990a3af16a8af3367f2ad1888c3a6cd1d4aedc08513e7c")
+              arrays=[];nodes=[]
+              for num,sha in NEW_A:
+                  data=g.get_file(num,sha).read("coupled-state.npz")
+                  with np.load(io.BytesIO(data),allow_pickle=False) as f:
+                      assert tuple(f["cfg"][:3])==(74,71,40)
+                      z=f["U"].copy();assert not z[0].any() and len(z)==129
+                      arrays.append(z);nodes.append(f["t"].copy())
+              outs=[np.zeros((6,72,129,149)) for _ in arrays]
+              anchors=[[arb(0) for _ in range(129)] for _ in arrays]
+              for h in range(3):
+                  start=sum(sum(mat[f"m{l}"].shape[1] for l in range(int(ih!=2),72,2)) for ih in range(h))
+                  for m in range(int(h!=2),72,2):
+                      L=g.lin(mat[f"m{m}"])
+                      if not disk:L=corrected(L,m)
+                      n=L.ncols();p0,p1=g.convert(74,m,40,disk)
+                      rows=range(75,115) if disk else range(75)
+                      LL=arb_mat([[L[i,j] for j in range(n)] for i in rows])
+                      for i,z in enumerate(arrays):
+                          block=g.lin(z[:,start:start+n])*LL.transpose()
+                          if h==0 and not disk:
+                              w=block*arb_mat([[arb((-1)**l)] for l in range(75)])
+                              for j in range(129):anchors[i][j]+=w[j,0]
+                          for a,P in enumerate((p0,p1)):
+                              T=block*P.transpose()
+                              outs[i][3*a+h,m,:,:T.ncols()]=[[g.rnd(v) for v in row] for row in T.tolist()]
+                      start+=n
+                  if h==2:assert start==arrays[0].shape[1]
+              mass=max(float(abs(z).sum(axis=(1,3)).max()) for z in outs)*1.0000001+1.e-30
+              anchor=max(float(abs(a).upper()) for row in anchors for a in row)*10.00001+1.e-20
+              print("EXACT_FOURTH",disk,mass,anchor,flush=True)
+              assert mass<3 and anchor<1.e-6
+              return [z.reshape(-1,149) for z in outs],nodes,mass,anchor
+          
+          
+          def check_den(nodes):
+              xs=list(map(g.exact,nodes));n=len(xs)-1;ww=[arb((-1)**j)/(2 if j in (0,n) else 1) for j in range(n+1)]
+              base=ww[0]
+              for x in xs[1:]:base*=xs[0]-x
+              k=4*n
+              for j in range(k+1):
+                  t=(1-g.cosrow(j,k))/2
+                  pre=[arb(1)]
+                  for x in xs:pre.append(pre[-1]*(t-x))
+                  right=arb(1);dd=arb(0);ss=arb(0)
+                  for i in range(n,-1,-1):
+                      y=pre[i]*right*ww[i]/base;dd+=y;ss+=abs(y);right*=t-xs[i]
+                  assert abs(dd-1)<arb(1)/10**8 and ss<8
+              gain=1/(arb.pi()*n/(2*k)).cos()
+              assert gain*arb(1)/10**8<arb(1)/10**7 and gain*8/(1-arb(1)/10**7)<10
+          
+          
+          def old_bounds(disk):
+              mins={}
+              for num,sha in OLD_A:
+                  rows=json.loads(g.get_file(num,sha).read("coupled-report.json"))["results"]
+                  for slab,side,j,ang,data in rows:
+                      if side==disk:mins.setdefault(j,[]).append(data[0])
+              assert all(len(v)==12 for v in mins.values()) and len(mins)==(224 if disk else 352)
+              e=arb(8519444 if disk else 2372074)/10**9
+              return {j:(g.exact(min(v)).sqrt()-e)**2 for j,v in mins.items()}
+          
+          
+          kern=r"""
+          #include <math.h>
+          void increment(const double*A,const double*B,long n,double*out){
+              for(long j=0;j<n;j++){
+                  double x=0,y=0,z=0,xx=0,yy=0,zz=0;
+                  for(int k=0;k<3;k++){
+                      double a=A[k*n+j],b=A[(3+k)*n+j],u=B[k*n+j],v=B[(3+k)*n+j];
+                      x+=2*a*u;y+=a*v+b*u;z+=2*b*v;
+                      xx+=u*u;yy+=u*v;zz+=v*v;
+                  }
+                  double h=x*x+2*y*y+z*z;
+                  x+=xx;y+=yy;z+=zz;
+                  double f=x*x+2*y*y+z*z;
+                  double d=xx+zz;
+                  if(!isfinite(h)||!isfinite(f)||!isfinite(d)){out[3]=1.;return;}
+                  out[0]=fmax(out[0],h);out[1]=fmax(out[1],f);out[2]=fmax(out[2],d);
+              }
+          }
+          """
+          
+          
+          def machine():
+              Path("inc.c").write_text(kern)
+              subprocess.run(["gcc","-std=c11","-O3","-march=native","-ffp-contract=off","-shared","-fPIC","inc.c","-lm","-o","inc.so"],check=True)
+              f=ctypes.CDLL("./inc.so").increment
+              f.argtypes=[ctypes.c_void_p,ctypes.c_void_p,ctypes.c_long,ctypes.c_void_p];f.restype=None
+              return f
+          
+          
+          def bound(P,C,T,Q,tab,cz,tz,op):
+              p0,p1,Y=tab;nr=len(Y);nq=Q.shape[-1]
+              A=np.zeros((6,58,141,nr))
+              A[:3,:26,:27]=P[:3]@p0.T;A[3:,:26,:27]=P[3:]@p1.T
+              A[:,:,27:]=(C@Y[:,:120].T).reshape(6,58,114,nr)
+              A=np.ascontiguousarray(A.transpose(0,3,1,2)).reshape(-1,141)
+              H=(A@T.T).reshape(6,nr,58,len(T))
+              out=np.zeros((3,4))
+              for k,(Z,U) in enumerate(zip(cz,tz)):
+                  X=(Z@Y.T).reshape(6,72,129,nr)
+                  B=np.ascontiguousarray(X.transpose(0,3,1,2)).reshape(-1,129)
+                  K=(B@U.T).reshape(6,nr,72,len(U))
+                  for i in range(0,len(T),24):
+                      a=H[:,:,:,i:i+24].transpose(0,3,1,2).reshape(6,-1,58)
+                      b=K[:,:,:,i:i+24].transpose(0,3,1,2).reshape(6,-1,72)
+                      na=np.ascontiguousarray(a@Q[:,:58]);nb=np.ascontiguousarray(b@Q)
+                      op(na.ctypes.data,nb.ctypes.data,na.size//6,out[k].ctypes.data)
+              assert not out[:,3].any() and out[:,2].max()<.01
+              return np.sqrt(out[:,:3])
+          
+          
+          def main(part):
+              start=time.monotonic();slab,disk,sub=part//4,part//2%2,part%2
+              knots=g.yk if disk else g.xk
+              lower=old_bounds(disk);op=machine()
+              cz,nodes,mass,anchor=fourth(disk)
+              cache={}
+              ta,tb=map(g.exact,[0,.25,.75,1][slab:slab+2])
+              ts=[ta+(tb-ta)*(1-g.cosrow(i,NT))/2 for i in range(NT+1)]
+              tz=[]
+              for v in nodes:
+                  key=v.tobytes()
+                  if key not in cache:
+                      check_den(v);xs=list(map(g.exact,v))
+                      cache[key]=np.array([list(map(g.rndv,g.card(t,xs))) for t in ts])
+                  tz.append(cache[key])
+              cs,cm=g.corrections(disk)
+              T=g.times(slab,NT)[1:];Q=g.angles(NQ)
+              radial=1/(arb.pi()*KTAIL/(2*NR)).cos()
+              temporal=arb(1022)/1000/(arb.pi()*466/(2*NT)).cos()
+              angular=1/(arb.pi()*142/(4*NQ)).cos()
+              sec=radial*temporal*angular
+              report=[];final_rel=arb(0);final_tan=arb(0)
+              for j in range(sub,len(knots)-1,2):
+                  left=g.exact(knots[j]);h=g.exact(knots[j+1])-left
+                  v=1
+                  if disk and j:
+                      while h*8>left*v:v+=1
+                  assert h*(1 if disk else 2)/(2*g.exact(knots[-1])*v)<arb(11)/1000
+                  P,pm=g.physical_coeff(slab,disk,j,h,left)
+                  for u in range(v):
+                      tab=g.radial_tables(disk,j,knots,h,left,u,v,NR)
+                      mat=bound(P,cs,T,Q,tab,cz,tz,op)
+                      ratio=((left+h*(u+1)/v)/(left+h*u/v)) if disk and j else arb(1)
+                      rel=sec*ratio**2*(g.exact(mat[:,:2].max())+g.exact(FROBENIUS_ALLOW)+arb(1)/10**16)/lower[j]
+                      jet=sec*ratio**2*(g.exact(mat[:,2].max())+g.exact(JET_ALLOW)+arb(1)/10**16)
+                      rr=float(rel.upper())*1.00000001+1e-25;ee=float(jet.upper())*1.00000001+1e-25
+                      report.append([j,u,v,rr,ee,mat.tolist()])
+                      final_rel=final_rel.union(rel);final_tan=final_tan.union(jet)
+                  if j%8 in (0,1):print("SELECTION_BAND",part,j,rr,ee,round(time.monotonic()-start,2),flush=True)
+              R=max(v[3] for v in report);E=max(v[4] for v in report)
+              result=dict(part=part,slab=slab,disk=disk,count=len(report),increment_relative=R,tangent=E,anchor=anchor,cm4=mass,norm_factor=str(sec),worst=max(report,key=lambda r:r[3])[:5])
+              Path("selection-certificate.json").write_text(json.dumps(dict(summary=result,records=report),separators=(",",":"))+"\n")
+              print("CONVEX_FILM_BOUND",json.dumps(result),hashlib.sha256(Path("selection-certificate.json").read_bytes()).hexdigest(),flush=True)
+          
+          if __name__=="__main__":
+              main(int(os.environ["SECTION"]))
+          CONVEX
+          python -u convex_transfer.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fine-sphere-convex-fourth-transfer-${{ matrix.section }}
+          path: ${{ runner.temp }}/selection-certificate.json
+          if-no-files-found: error
