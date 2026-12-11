@@ -1,4 +1,4 @@
-name: Fit one whole moving sphere with its non-rotational angular metric built into every latitude
+name: Co-design the closed physical profile and both remaining physical metric entries
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -18,8 +18,8 @@ jobs:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       WORD: ${{ matrix.word }}
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 6095b621f12527625d128117bb80b89c7750e5ee
-      LAST_READ: b0e95aeaaa9bd4213b938feeb92de5d40024ea9d
+      NEW_SOURCE: 60444edf7bc35267d8f03a03afd3da09d65188cb
+      LAST_READ: 13281506cb03ab53b233e716593610b710df7976
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -53,7 +53,7 @@ jobs:
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "latitude_movie.py"
+              assert path in ("physical_latitudes.py","radial_gate.py")
               pathlib.Path(path).write_text(code)
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
@@ -115,7 +115,7 @@ jobs:
           python - <<'PY'
           import hashlib,json,os,pathlib,subprocess,zipfile
           pathlib.Path("open_angular.py").write_text(json.loads(pathlib.Path("open-source.json").read_text())["open_angular.py"])
-          table={"0":[16484615050,"8b6522b164e5ea0d617af381b5ca7f374e430b91b2fc02a0b55c9f9942ee3b05"],"1":[16484078737,"1f4d3ad250371cdccf74e2af2eb1d43ce30376871d32d7d0fa34bcdc55d5a19f"],"2":[16484565192,"2b29a19a7f89ea06d55bfa2925b8f3cc32b2b2d49be9b05a6ba6a3dd3245b7c9"],"3":[16484203297,"37650cc3f220d888eb594d937d9e528da7c6b45024233ea59f6ed5e318d4e9fd"]}
+          table={"0":[16484521684,"52304aedd8b3c0fa4f6a34f327fbd778e1038e13fa4df049edf8b5f1da71e3ba"],"1":[16485245808,"2d01ae87a76d38ecc5981524f361ee71903db1d1602488a8da9750d883bc832b"],"2":[16483827934,"2f7e3a0c5a7269f62ccf961c68339f2d78d7fb420066e2867b343bb75cf4f010"],"3":[16484586807,"b0c58c221a2df72ebbb8736426b60058f444feb7b1c106282daa56b1618e3b95"]}
           artifact,digest=table[os.environ["WORD"]]
           url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(artifact)+"/zip"
           subprocess.run(["curl","--fail","--silent","--show-error","--location","--header","Authorization: Bearer "+os.environ["GH_TOKEN"],url,"--output","original.zip"],check=True)
@@ -123,7 +123,7 @@ jobs:
           folder=pathlib.Path("frozen");folder.mkdir()
           with zipfile.ZipFile(orig) as z:
               files=z.namelist()
-              assert sorted(files)==["closed-movie-controls.npz","closed-movie.json"],files
+              assert sorted(files)==["latitude-movie-controls.npz","latitude-movie.json"],files
               for name in files:(folder/name).write_bytes(z.read(name))
           print("FROZEN_INPUT",artifact,digest,flush=True)
           PY
@@ -141,16 +141,23 @@ jobs:
           import json,pathlib
           pathlib.Path("closed_position.py").write_text(json.loads(pathlib.Path("physical-source.json").read_text())["closed_position.py"])
           PY
-          python -m py_compile latitude_movie.py mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py direct_world.py closed_position.py
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin fe9317425b2e7028ff0891c438fb25284b6b876c
+          git -C source show fe9317425b2e7028ff0891c438fb25284b6b876c:topics/visible-flex-larger-amplitude/scripts/r1764/nonrotational-latitude-source.json > latitude-source.json
+          test "$(git hash-object latitude-source.json)" = "6095b621f12527625d128117bb80b89c7750e5ee"
+          python - <<'PY'
+          import json,pathlib
+          pathlib.Path("latitude_movie.py").write_text(json.loads(pathlib.Path("latitude-source.json").read_text())["latitude_movie.py"])
+          PY
+          python -m py_compile physical_latitudes.py radial_gate.py latitude_movie.py mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py direct_world.py closed_position.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3
-      - name: Optimize both remaining physical Gram entries, curvature and support simultaneously at eleven times
+      - name: Test the exact radial-height jets and solve both physical metric rows with a common adjustable meridian
         shell: bash
-        run: python latitude_movie.py
+        run: python physical_latitudes.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: prescribed-latitude-movie-${{ matrix.word }}
+          name: codesigned-physical-latitudes-${{ matrix.word }}
           path: |
-            latitude-movie.json
-            latitude-movie-controls.npz
+            codesigned-latitudes.json
+            codesigned-latitudes.npz
           retention-days: 30
