@@ -228,3 +228,5 @@
 - [R1693](results/R1693-a-common-asymptotic-direction-on-isometric-spheres-and-its-location-on-the-two-mode-mother.md) proves a common material asymptotic direction on noncongruent isometric spheres and four transversely crossing directions per branch throughout the open hyperbolic band of a physical macroscopic pair.
 
 - [R1695](results/R1695-no-common-distributional-stress-and-the-complete-low-angular-response-of-the-two-mode-sphere.md) eliminates all common distributional stresses on opposite macroscopic realizations and all fixed low angular stresses at a single sufficiently high two-mode sphere.
+
+- [R1712](results/R1712-a-nonlinear-right-inverse-for-the-complete-low-angular-metric-on-a-physical-middle-cylinder.md) solves the nonlinear three-row projected metric on a full middle cylinder and develops the exact fixed-metric waist through two physical macroscopic paths.

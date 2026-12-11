@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: fdbae7ba7b9876762b4961f04f8532316831cd58
+Latest README comparison: 877ea587904295c21f7d2f0ea23c9c63767b4dd2
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/016172dd693ae2685bb00cf6ee519ff50b02d037/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -35,3 +35,5 @@ Latest README comparison: fdbae7ba7b9876762b4961f04f8532316831cd58
 [R1693](results/R1693-a-common-asymptotic-direction-on-isometric-spheres-and-its-location-on-the-two-mode-mother.md) proves a common material asymptotic direction on noncongruent isometric spheres and four transversely crossing directions per branch throughout the open hyperbolic band of a physical macroscopic pair.
 
 [R1695](results/R1695-no-common-distributional-stress-and-the-complete-low-angular-response-of-the-two-mode-sphere.md) eliminates all common distributional stresses on opposite macroscopic realizations and all fixed low angular stresses at a single sufficiently high two-mode sphere.
+
+[R1712](results/R1712-a-nonlinear-right-inverse-for-the-complete-low-angular-metric-on-a-physical-middle-cylinder.md) solves the nonlinear three-row projected metric on a full middle cylinder and develops the exact fixed-metric waist through two physical macroscopic paths.
