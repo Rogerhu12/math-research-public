@@ -200,6 +200,12 @@ jobs:
           run-id: 48867164560
           github-token: ${{ github.token }}
           path: parent/direct
+      - uses: actions/download-artifact@v4
+        with:
+          name: whole-time-geometric-proof-of-the-new-direct-spherical-movie
+          run-id: 48871045551
+          github-token: ${{ github.token }}
+          path: parent/enclosed-ends
       - name: Fit the complete registered metric at the physical contacts
         run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_complete_quadratic_physical_time_path_between_the_two_freely_changed_spherical_endpoints_and_its_signed_material_marks.py topics/visible-flex-new-mechanism/computations/20261211-the-complete-tube-and-two-material-signs-of-the-new-direct-quadratic-spherical-movie.json parent report
       - uses: actions/upload-artifact@v4
