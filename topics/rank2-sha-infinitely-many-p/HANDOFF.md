@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1a9cdaa92ed51c83a5370174da22a5f51af88f0e
+最近读过的提交：fc222019cce558419f9f4f057c40beaea58e1afd
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -18,10 +18,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2056：A complementary diagonal for every nonzero angular residue
-
-以加法式确定超奇异有理原函数的全首窗，进而把 $b>0$ 时 $C_{b,1}$ 的首位精确化为反角色在 $a=p-1-b$ 的真实偏对角。每个固定 $a\equiv4\bmod6$，所有充分大惯素都有 $v_p C_{p-1-a,1}=a-1$，从而在 $n=(p+1)p^j-a-2$ 给出不要求低权范数为单位的精确分母公式。[完整证明](results/R2056-a-complementary-diagonal-for-every-nonzero-angular-residue.md)。
 
 ### R2057：Primitive wild central values at logarithmic depth and separation at every positive power of the study prime
 
@@ -54,3 +50,7 @@
 ### R2064：A fixed harmonic Jacobi series, two fully divisible rows, and simultaneous prime-power returns of the original tangent
 
 在真实固定谐 Jacobi 核取一个同时消去权二原行及其 Serre 导数的双极选点函数，原标记维持不变；行 p 与 2p+1 可不加 Hasse 修正而全部整除 p。全多项式的外分母逐行指数有界，任意权可把所有原生惯素的真实进位、Newton 加深与完整 Fourier–Hecke 列作同时整除。[完整证明](results/R2064-a-fixed-harmonic-jacobi-series-two-fully-divisible-rows-and-simultaneous-prime-power-returns-of-the-original-tangent.md)。
+
+### R2065：Simultaneous Hasse ideals and a nonzero discriminant determinant of the original harmonic rows
+
+原整谐多项式在每个普通与惯性素位都满足 (p,T_p) 的全阶理想整除，并有显式 Smith 坐标。取 R=ℓ+4（ℓ 分裂）可限制全部特征零根的重数，构造同一非零 Sylvester 判别式系数，含外分母的归一对数范数介于 R²logR/12−O(R²) 与 R²logR/6+O(R²)。[完整证明](results/R2065-simultaneous-hasse-ideals-and-a-nonzero-discriminant-determinant-of-the-original-harmonic-rows.md)。
