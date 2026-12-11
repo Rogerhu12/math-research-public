@@ -522,3 +522,5 @@
 - [固定手性初帽、固定外环与中央空层时的全材位移上界](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md)：原初15841点的真实XYZ误差小于4.52e−8；覆盖31520片后，1ppm和所需reach迫两端全材最大位移小于.810。此界对任意末帽形状和内部配准适用，要求上下末帽分别留在两侧半空间。
 
 - [改初径为8.08后，42段真改形球全时reach≥.808、双宏>2.430315、像差>.17039645，余共同g](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-later-initial-sphere-gives-a-complete-normal-tube-and-both-required-displacements-for-all-forty-two-physical-changes)
+
+- [真起时固定为原第4段1/4，具体两初标再验D₀<8.07614、全时管.808、双号>2.42392657、像差>.16410175](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-specific-quarter-point-of-segment-four-and-two-explicit-initial-marked-directions-suffice)
