@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2130（The global pole of the ordinary logarithm and the poles from arbitrarily many fixed algebraic directions）**。每条固定有理方向的实际权精确周期。任多固定方向在同一正密度射线上给独立非零对数极，全部这类极同底层极一致分离。原普通一导可无损至模 p^{k−2} 由互不相交的相邻两个精确高度 p^k、p^{k−1} 上首次出现的本原方向总和读出。 进一步，三代新生方向组成的有限原子测度，在每个至少浅两层的柱上精确给出整张通常测度；因而同时适用于该深度的全部测试函数。[完整证明](results/R2130-the-global-pole-of-the-ordinary-logarithm-and-the-poles-from-arbitrarily-many-fixed-algebraic-directions.md)。
+
 - **R2131（The exact loss from a nearly CM cyclic line and arbitrarily slow separation at ordinary primes）**。普通素数上任许循环同源次数、方向与附加角层；若循环核在目标 CM 轴的交阶为 p^t，非点评值方向的邻居剩余阶与 p^{max(0,m−t)} 仅差固定因子。故只需使既有纯轴主化中的 m−t 任意慢地无界，即蕴含点评值生成。证明分别采用原偶号曲线的有界点格和反扭驯分量的真秩一增长。[完整证明](results/R2131-the-exact-loss-from-a-nearly-cm-cyclic-line-and-arbitrarily-slow-separation-at-ordinary-primes.md)。
 
 - **R2128（Fully equivariant unramified Heisenberg lifts of two original strict CM classes at every finite precision）**。对原严格 CM 格的任意两条方向，在每个精度保留全部交换 Galois 标记并得到在 K 的最大交换扩张上处处局部分裂的 Heisenberg 提升。可指定劈裂辅助素的 Poitou–Tate 逼近保留原坐标及其真正的平方中心角色；跨精度的无新增分歧提升仍有另一障碍。[完整证明](results/R2128-fully-equivariant-unramified-heisenberg-lifts-of-two-original-strict-cm-classes-at-every-finite-precision.md)。

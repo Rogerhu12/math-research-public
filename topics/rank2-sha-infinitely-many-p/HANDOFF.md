@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2363a2c5fb07b5899f530346439599095a962dd7
+最近读过的提交：80bf3725b683f540323813062c6dcf74b6d9f57d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 
 ## 新增数学结论
 
-### R2129：Across every cyclic order the compatible classes principalized over the cubic angular tower are exactly the point evaluations
-
-在惯性素数的整个角塔与固定三次扩域中，任许逐层更换循环同源的次数、方向与定义层，能由单条循环同源逐层主化的相容 Brauer–Weil–Châtelet 映射恰为两个真实有理点评值的张成。反扭已失 Tate 线等于原有界迹泛函的零线；该张成外各向量在所有后续邻居中的阶仍至少为 p 的 m−O(1) 次方。[完整证明](results/R2129-across-every-cyclic-order-the-compatible-classes-principalized-over-the-cubic-angular-tower-are-exactly-the-point-evaluations.md)。
-
 ### R2128：Fully equivariant unramified Heisenberg lifts of two original strict CM classes at every finite precision
 
 对原严格 CM 格的任意两条方向，在每个精度保留全部交换 Galois 标记并得到在 K 的最大交换扩张上处处局部分裂的 Heisenberg 提升。可指定劈裂辅助素的 Poitou–Tate 逼近保留原坐标及其真正的平方中心角色；跨精度的无新增分歧提升仍有另一障碍。[完整证明](results/R2128-fully-equivariant-unramified-heisenberg-lifts-of-two-original-strict-cm-classes-at-every-finite-precision.md)。
@@ -36,3 +32,7 @@
 ### R2131：The exact loss from a nearly CM cyclic line and arbitrarily slow separation at ordinary primes
 
 普通素数上任许循环同源次数、方向与附加角层；若循环核在目标 CM 轴的交阶为 p^t，非点评值方向的邻居剩余阶与 p^{max(0,m−t)} 仅差固定因子。故只需使既有纯轴主化中的 m−t 任意慢地无界，即蕴含点评值生成。证明分别采用原偶号曲线的有界点格和反扭驯分量的真秩一增长。[完整证明](results/R2131-the-exact-loss-from-a-nearly-cm-cyclic-line-and-arbitrarily-slow-separation-at-ordinary-primes.md)。
+
+### R2130：The global pole of the ordinary logarithm and the poles from arbitrarily many fixed algebraic directions
+
+每条固定有理方向的实际权精确周期。任多固定方向在同一正密度射线上给独立非零对数极，全部这类极同底层极一致分离。原普通一导可无损至模 p^{k−2} 由互不相交的相邻两个精确高度 p^k、p^{k−1} 上首次出现的本原方向总和读出。 进一步，三代新生方向组成的有限原子测度，在每个至少浅两层的柱上精确给出整张通常测度；因而同时适用于该深度的全部测试函数。[完整证明](results/R2130-the-global-pole-of-the-ordinary-logarithm-and-the-poles-from-arbitrarily-many-fixed-algebraic-directions.md)。
