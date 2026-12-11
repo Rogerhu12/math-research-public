@@ -516,3 +516,5 @@
 - R940 已证明 [单个边界量与面积](results/R940-two-harmonic-conjugates-give-a-single-sharp-boundary-test-and-a-uniform-reconstruction-bound-for-arbitrary-marked-disk-metrics.md) 对任意带标盘，两个调和共轭之差边界负有向面积I正是全部无迹失真的积分。I=0和带标调和面积测度一致等价同g。给出相对容差锐二次界、试函数版与充分一致上界。
 
 - R940 已证明 [边界量的真形导数](results/R940-a-positive-conjugate-boundary-area-has-a-nonzero-holomorphic-shape-stress-and-can-be-decreased-in-every-free-patch.md) 应力范数平方积分至少2I，保角坐标下给全纯二次微分。若I>0，任一自由开片均能严格降I；仍需同时满足面积。
+
+- [真实球面的正质量端点与双曲率可达路径](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#boundary-integration-at-the-actual-implicit-endpoints-and-a-new-connected-path-test)。192步物272个质量窗各宽<.000070235。另一119边真实连通球在596时两侧焦价>.83301>.82450，两签2.47653/3.31783过宏，43时全谱[.19393,5.07689]。
