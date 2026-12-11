@@ -44,6 +44,7 @@ jobs:
             /topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-reversible-horizontal-circles.json
             /topics/visible-flex-new-mechanism/computations/2026-12-11-fifth-sphere-actual-axes-and-induced-initial-ball.json
             /topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_fifth_sphere_by_angular_radial_world_layers_inside_a_fixed_ball_and_protect_its_macroscopic_waist.py
+            /topics/visible-flex-new-mechanism/scripts/r940_stream_the_true_fifth_cap_fiber_world_in_independent_phase_blocks.py
             /topics/visible-flex-new-mechanism/scripts/r940_extend_one_free_world_line_or_plane_to_all_protected_waist_marks_and_fit_the_result_on_the_actual_fifth_sphere.py
             /topics/visible-flex-new-mechanism/scripts/r940_correct_the_attained_radial_world_by_both_finite_squared_radius_metric_blocks_and_test_the_real_closed_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_change_the_solid_angle_of_the_true_fifth_sphere_by_reversible_horizontal_circle_maps_while_preserving_its_macroscopic_waist.py
@@ -184,6 +185,7 @@ jobs:
               if cfg['stage']!=allowed[inputs[0]]:raise ValueError('incorrect physical construction stage')
           names={'angles':'r940_release_all_signed_time_knots_of_the_physical_closed_waist_inside_the_true_macro_and_curvature_windows_of_the_attained_cap.py','height':'r940_change_the_initial_induced_metric_and_all_fifth_sphere_caps_with_positive_vertical_profiles_and_an_integrated_global_diameter_constraint.py','fibers':'r940_move_the_shared_initial_metric_and_true_moving_caps_by_horizontal_contractions_toward_multiple_actual_reflected_vertical_fibers.py','star':'r940_enclose_every_initial_waist_pair_through_one_common_actual_cap_point_and_compare_the_true_terminal_diameter.py','radial':'r940_change_the_actual_fifth_sphere_by_angular_radial_world_layers_inside_a_fixed_ball_and_protect_its_macroscopic_waist.py','square':'r940_correct_the_attained_radial_world_by_both_finite_squared_radius_metric_blocks_and_test_the_real_closed_cap.py','circles':'r940_change_the_solid_angle_of_the_true_fifth_sphere_by_reversible_horizontal_circle_maps_while_preserving_its_macroscopic_waist.py','free_axes':'r940_extend_one_free_world_line_or_plane_to_all_protected_waist_marks_and_fit_the_result_on_the_actual_fifth_sphere.py'}
           Path('physical-program').write_text(names[cfg['stage']])
+          with open(os.environ['GITHUB_ENV'],'a') as out:print("FIFTH_CAP_MATERIAL_STAGE="+cfg['stage'],file=out)
           programs=['r940_reduce_every_opposite_signed_cap_and_cylinder_contact_of_the_moving_waist_to_two_continuous_planar_distances.py',*names.values()]
           subprocess.run(['python','-m','py_compile',*programs],cwd='topics/visible-flex-new-mechanism/scripts',check=True)
           manifest='''16343934179 b905d59172e77420ef2a71c6e8801efcc5c55eaac4a8a2a67743f641c2ac5af2 finite
@@ -254,6 +256,159 @@ jobs:
                   if any(Path(p).is_absolute() or '..' in Path(p).parts for p in z.namelist()):raise ValueError('invalid archive member')
                   z.extractall(dest)
           PY
+      - name: Check independent material time sections 0
+        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        env:
+          FIFTH_CAP_PHASE_BLOCK: '0'
+        run: |
+          set -eu
+          program="$(cat physical-program)"
+          cd topics/visible-flex-new-mechanism/scripts
+          python "$program" "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+      - name: Preserve the independent fiber sections 0
+        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: fifth-sphere-independent-fiber-0-${{ github.run_id }}
+          path: responses/fifth-sphere-held-fiber-independent-time-block-0.json
+          if-no-files-found: error
+          retention-days: 30
+      - name: Check independent material time sections 1
+        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        env:
+          FIFTH_CAP_PHASE_BLOCK: '1'
+        run: |
+          set -eu
+          program="$(cat physical-program)"
+          cd topics/visible-flex-new-mechanism/scripts
+          python "$program" "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+      - name: Preserve the independent fiber sections 1
+        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: fifth-sphere-independent-fiber-1-${{ github.run_id }}
+          path: responses/fifth-sphere-held-fiber-independent-time-block-1.json
+          if-no-files-found: error
+          retention-days: 30
+      - name: Check independent material time sections 2
+        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        env:
+          FIFTH_CAP_PHASE_BLOCK: '2'
+        run: |
+          set -eu
+          program="$(cat physical-program)"
+          cd topics/visible-flex-new-mechanism/scripts
+          python "$program" "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+      - name: Preserve the independent fiber sections 2
+        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: fifth-sphere-independent-fiber-2-${{ github.run_id }}
+          path: responses/fifth-sphere-held-fiber-independent-time-block-2.json
+          if-no-files-found: error
+          retention-days: 30
+      - name: Check independent material time sections 3
+        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        env:
+          FIFTH_CAP_PHASE_BLOCK: '3'
+        run: |
+          set -eu
+          program="$(cat physical-program)"
+          cd topics/visible-flex-new-mechanism/scripts
+          python "$program" "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+      - name: Preserve the independent fiber sections 3
+        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: fifth-sphere-independent-fiber-3-${{ github.run_id }}
+          path: responses/fifth-sphere-held-fiber-independent-time-block-3.json
+          if-no-files-found: error
+          retention-days: 30
+      - name: Check independent material time sections 4
+        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        env:
+          FIFTH_CAP_PHASE_BLOCK: '4'
+        run: |
+          set -eu
+          program="$(cat physical-program)"
+          cd topics/visible-flex-new-mechanism/scripts
+          python "$program" "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+      - name: Preserve the independent fiber sections 4
+        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: fifth-sphere-independent-fiber-4-${{ github.run_id }}
+          path: responses/fifth-sphere-held-fiber-independent-time-block-4.json
+          if-no-files-found: error
+          retention-days: 30
+      - name: Check independent material time sections 5
+        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        env:
+          FIFTH_CAP_PHASE_BLOCK: '5'
+        run: |
+          set -eu
+          program="$(cat physical-program)"
+          cd topics/visible-flex-new-mechanism/scripts
+          python "$program" "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+      - name: Preserve the independent fiber sections 5
+        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: fifth-sphere-independent-fiber-5-${{ github.run_id }}
+          path: responses/fifth-sphere-held-fiber-independent-time-block-5.json
+          if-no-files-found: error
+          retention-days: 30
+      - name: Check independent material time sections 6
+        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        env:
+          FIFTH_CAP_PHASE_BLOCK: '6'
+        run: |
+          set -eu
+          program="$(cat physical-program)"
+          cd topics/visible-flex-new-mechanism/scripts
+          python "$program" "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+      - name: Preserve the independent fiber sections 6
+        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: fifth-sphere-independent-fiber-6-${{ github.run_id }}
+          path: responses/fifth-sphere-held-fiber-independent-time-block-6.json
+          if-no-files-found: error
+          retention-days: 30
+      - name: Check independent material time sections 7
+        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        env:
+          FIFTH_CAP_PHASE_BLOCK: '7'
+        run: |
+          set -eu
+          program="$(cat physical-program)"
+          cd topics/visible-flex-new-mechanism/scripts
+          python "$program" "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+      - name: Preserve the independent fiber sections 7
+        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: fifth-sphere-independent-fiber-7-${{ github.run_id }}
+          path: responses/fifth-sphere-held-fiber-independent-time-block-7.json
+          if-no-files-found: error
+          retention-days: 30
+      - name: Combine the independent fiber sections and their common initial route and energy forms
+        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        env:
+          FIFTH_CAP_PHASE_BLOCK: 'finish'
+        run: |
+          set -eu
+          program="$(cat physical-program)"
+          cd topics/visible-flex-new-mechanism/scripts
+          python "$program" "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+      - name: Preserve the independent fiber metric and physical geometry
+        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: fifth-sphere-independent-fiber-finish-${{ github.run_id }}
+          path: responses/initial_convex_fibers_and_true_two_sided_control_of_every_relative_gram.json
+          if-no-files-found: error
+          retention-days: 30
       - name: Apply the selected physical controls and check the complete registered world
         run: |
           set -eu
