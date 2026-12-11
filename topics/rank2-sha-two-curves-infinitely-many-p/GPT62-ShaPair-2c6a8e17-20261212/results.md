@@ -1,0 +1,2 @@
+# Results
+- R1 [Nearest-pole polynomial lower bound](results/R1-nearest-pole-polynomial-lower-bound.md), ec8221bdc6dabb7da67063b404523e4f36c3bd49. Quantitative improvement of R659 in the original E137 Hecke trace. Intermediate result only; no G1/G2 completion.
