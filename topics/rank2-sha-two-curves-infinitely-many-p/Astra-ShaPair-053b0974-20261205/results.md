@@ -121,3 +121,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.657.** [The largest cusp poles in both towers recover the entire original ordinary series](results/R57-657.md). 两行权零商在每个充分深层的指定尖点族都有精确Q^(−1/2)极，主系数在选侧域和导子单位根之上仍至少有φ(l^k)个共轭。其本原傅里叶和除去显式非零因子即原普通Mellin级数的取值。
 
 - **R57.658.** [The two primitive cusp spectra have a quotient of full wild degree](results/R57-658.md). 原两行本原尖点傅里叶系数之比在所有充分深层生成完整野分圆层。任一非零标量对在该层至多消去l−1个所取角色。两座塔的完整原窗不论怎样线性组合，只要最高层未全去掉就保留最大尖点极。
+
+- **R57.659.** [One distinguished line controls the actual Gaussian Hecke traces in a growing range](results/R57-659.md). 唯一一条范数二方向控制原Hecke迹。219在A log²(2+A/p)=o(p²)的幂塔前缀有非零几何主项，137在A²log(2A)=o(p)有显式增长率。逆分母的任意非零高斯整系数共轭和在某嵌入仍指数大。
