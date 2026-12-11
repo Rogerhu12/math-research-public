@@ -1,8 +1,8 @@
-name: Certify the shell area change and the new Hamiltonian rolling sphere
+name: Certify the swept disk and area budget of the periodic rolling material clock
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261211-directed-area-drift-and-a-new-globally-equal-area-rolling-material-sphere.json
+      - topics/visible-flex-new-mechanism/computations/20261211-swept-star-and-complete-periodic-area-clock-on-the-stationary-rolling-sphere.json
 permissions:
   contents: read
   actions: read
@@ -14,8 +14,8 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_true_area_drift_of_the_free_shell_and_replace_it_by_an_area_preserving_hamiltonian_rolling_sphere.py
-            /topics/visible-flex-new-mechanism/computations/20261211-directed-area-drift-and-a-new-globally-equal-area-rolling-material-sphere.json
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_full_swept_star_and_area_capacity_for_a_periodic_equal_area_rolling_sphere.py
+            /topics/visible-flex-new-mechanism/computations/20261211-swept-star-and-complete-periodic-area-clock-on-the-stationary-rolling-sphere.json
             /topics/visible-flex-new-mechanism/scripts/r940_move_the_entire_free_material_sphere_by_a_positive_flow_and_carry_the_physical_offsets.py
             /topics/visible-flex-new-mechanism/computations/20261211-global-material-flow-matching-the-entire-rolling-patch-and-changing-the-free-shell.json
             /topics/visible-flex-new-mechanism/scripts/r940_carry_the_true_free_exterior_displacements_in_the_two_rolling_material_frames.py
@@ -43,16 +43,10 @@ jobs:
       - name: Install directed arithmetic
         run: |
           python -m pip install --only-binary=:all: numpy python-flint scipy
-      - uses: actions/download-artifact@v4
-        with:
-          name: gated-material-saddle-and-two-complete-sphere-clocks
-          run-id: 48692376169
-          github-token: ${{ github.token }}
-          path: parent-actual
-      - name: Enclose the area change and reprice the constant-core shell
-        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_certify_the_true_area_drift_of_the_free_shell_and_replace_it_by_an_area_preserving_hamiltonian_rolling_sphere.py topics/visible-flex-new-mechanism/computations/20261211-directed-area-drift-and-a-new-globally-equal-area-rolling-material-sphere.json topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261211-one-material-saddle-and-a-geometrically-gated-cylinder-with-a-longer-return.json parent-actual report
+      - name: Enclose the swept disk and the inscribed parallel prism
+        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_full_swept_star_and_area_capacity_for_a_periodic_equal_area_rolling_sphere.py topics/visible-flex-new-mechanism/computations/20261211-swept-star-and-complete-periodic-area-clock-on-the-stationary-rolling-sphere.json topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261211-one-material-saddle-and-a-geometrically-gated-cylinder-with-a-longer-return.json report
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: directed-shell-area-drift-and-hamiltonian-world
+          name: directed-swept-star-and-global-periodic-area-coordinate
           path: report/

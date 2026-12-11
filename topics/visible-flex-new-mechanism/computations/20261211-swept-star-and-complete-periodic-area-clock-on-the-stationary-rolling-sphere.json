@@ -1,0 +1,7 @@
+{
+  "angular_intervals": 1024,
+  "sector_join_radius": 3.68,
+  "right_disk_join_radius": 3.72,
+  "safe_development_radius": 4.4,
+  "inner_prism_half_height": 3
+}
