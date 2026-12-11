@@ -72,3 +72,30 @@ The integrand as a function of \(d\ge0\) has second derivative \(3\Delta^2d/(d^2
 \]
 
 For the present \(R_c=1.06,H=.315\), reaching heights .270 and 0 demands \(P\ge.00565427\) and \(P\ge.26031406\), respectively. Three quadratures of the actual Cartesian second form on the chiral initial cap gave \(P=.15872478,\ .15858066,\ .15859019\). The last has 309 angular stations and degree-21 Gaussian quadrature on each radial subinterval. The upward projection of every sampled oriented normal exceeded .283. The full oriented quadratic form enters the sign test. Outside the two-lobe interval the cap is a rigidly placed radial graph with a nonpositive oriented angular curvature. These finite quadratures leave the .270 floor undecided and give no directed certificate for the zero floor. The capwise signed-invariance argument requires exact isometry throughout time, beyond the endpoint metric hypotheses of the main displacement bound. [Physical curvature integral](https://github.com/Rogerhu12/math-research-public/actions/runs/48835967606) · [Reproduction source](../scripts/r940_price_the_gauss_area_that_can_support_a_downward_excursion_of_the_actual_chiral_hu_disk.py).
+
+
+## First crossings with the lower as well as the upper bounds on chords
+
+Suppose the metric and reach hypotheses hold at every time and the chosen exterior points are fixed in one continuous rigid compensation. Let \(i\) be a true upper material vertex and \(a\) any such fixed point. If \(\ell\) is a verified lower bound for their initial intrinsic distance, then at all times the true chord obeys
+\[
+ |F_t(i)-a|\ \ge\ 2R\sin\!\left(\min\!\left\{\frac{\pi}{2},\frac{\ell}{2RK}\right\}\right).
+\]
+Indeed a chord shorter than \(2R\) obeys the reach chord–arc inequality, and the new intrinsic distance is at least \(\ell/K\). The initial ambient chord supplies one lower bound for \(\ell\). For any upper point and any lower point there is a stronger bound which uses the actual fixed exterior. Every curve joining the two caps traverses the fixed annulus from its upper to its lower rim. It crosses the equator there at radius \(1.35\), so this part has length at least \(2\sqrt{.29^2+.315^2}>\pi R\). In particular every such opposite-cap chord has length at least \(2R\). This applies to the fixed lower rim even if the lower interior moves, and to the whole lower sheet when that sheet is fixed.
+
+At a vertex put \(x=F_0(i)\). If its displacement reaches \(b\), continuity gives a time at which \(F_t(i)=x+be\) for one unit vector \(e\). A fixed point with proven forbidden chord radius \(d\) imposes
+\[
+ -2b(x-a)\cdot e\le |x-a|^2+b^2-d^2.
+\]
+These halfspaces enter the same direction problem as the upper path balls. This use of an actual first crossing is important since the complement of a ball need not contain the straight segment between two feasible positions. \(b\) can be taken from the already certified triangle thresholds, so a uniform vertex conclusion implies the complete material bound by the same interpolation argument.
+
+
+The direction inequalities use the same integer grid and a \(2.1\,10^{-6}\) position allowance for each snapped physical point. The original stored rim path bounds were increased by .000676 plus position and rounding allowances, using the existing directed graph audit. Surviving trial directions select further genuine fixed feet. A surviving direction only leaves the vertex unresolved.
+
+| Fixed part | Upper-height condition throughout the motion | Excluded upper vertices out of 15,841 | Unresolved upper triangles out of 31,520 |
+| --- | --- | ---: | ---: |
+| Exterior | None | 10,017 | 11,811 |
+| Exterior and lower reflected initial cap | None | 10,467 | 10,924 |
+| Exterior and lower centrally inverted initial cap | None | 10,495 | 10,870 |
+| Each of these three choices | \(z\ge.225\) | 13,233 | 5,379 |
+
+The real upper pole still has a downward direction surviving all six tests. For a fixed lower cap in \(z\le-.315\), any upper cap in \(z\ge.225\) has upper-to-lower separation at least .54. Its local focal bounds, ordinary same-cap contacts, fixed-exterior contacts and full first form still require verification. [Directed two-sided first crossings](https://github.com/Rogerhu12/math-research-public/actions/runs/48843934020) · [Source](../scripts/r940_exclude_first_crossing_of_the_hu_displacement_sphere_with_both_sides_of_every_path_to_the_fixed_exterior.py). The ZIP with all unresolved material labels has SHA256 6726ce5a3b32388b52927a54058f6dcf893d1a5d6ccfb537b07b269b2563a5eb.
