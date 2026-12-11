@@ -440,7 +440,7 @@ def audit(cfg,A,test):
         # Change of variables in the full area integral on the double.
         def area(F):
             return 4*np.pi*L*C*np.dot(weights,(1.-y)*np.sqrt(F[0]*F[2]-F[1]**2).mean(axis=1))
-        ar=area(g)*scale**2
+        ar=area(A.frame(y,t)[0])*scale**2
         info.append([float(t),float(scale),p,e,float(ar),float(area(P)),float(area(Q))])
     I=np.array(info)
     a,b=I[:,4].min(),I[:,4].max()
