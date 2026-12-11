@@ -248,3 +248,5 @@
 - [R1776](results/R1776-a-spatial-geodesic-waist-on-the-thick-endpoint-spheres.md) constructs two nonplanar waist motions for each certified sphere, with exact metric, curvature below 2.40 and positive weighted support on a fixed-width ribbon. Four full annular fits retain the hard waist but miss the meridional metric.
 
 - [R1783](results/R1783-a-free-centrally-joined-waist-with-the-exact-angular-metric.md) frees the waist with reflection-equivariant arclength, directions and poses. Four physical continuations give angular Gram errors below 6.42e-13 on 16 final grids, with substantial mixed and radial errors.
+
+- [R1785](results/R1785-full-common-metric-collars-with-localized-negative-curvature-on-both-rims.md) extends both entire periodic rims of R1777 by fixed positive-width common-metric annuli with four localized negative-curvature regions apiece. A degenerately symmetrized Cauchy estimate and finite propagation give exact registration. The closed R1781 geometry and its two rigid curved polar disks persist. The remaining cap annuli are open.
