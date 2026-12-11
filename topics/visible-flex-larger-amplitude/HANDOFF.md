@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 6daeef6d5c44b56f6416d3db70f2accbc644e854
+Latest README comparison: 06d5b45137dea24f76235e4a95856dba561812bf
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/e7d9f45901f57c890605cf007ad51404a3d5aef7/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -65,3 +65,5 @@ Latest README comparison: 6daeef6d5c44b56f6416d3db70f2accbc644e854
 [R2073](results/R2073-a-finite-length-ratio-test-from-signed-mean-curvature-on-nearly-spherical-disks.md) Weighted disk area second differences and the first harmonic of the normal give a signed curvature test. It excludes the original high corner at length ratio 1.0000012, allowing .005 errors in terminal arm positions and normals.
 
 [R2047](results/R2047-gaussian-curvature-of-the-actual-initial-disk-on-the-higher-order-resonant-sphere.md) Two independent spatial grids find negative initial polar curvature and upward graph normals on the fixed higher-order sphere. Both elliptic height checks end at their initial guard.
+
+[R1928](results/R1928-two-whole-diagonal-metric-entries-on-the-same-thick-closed-physical-motion.md) keeps the whole .331 tube, both actual disks, the true waist and the macroscopic motion while bringing both whole diagonal Gram entries within one ppm.
