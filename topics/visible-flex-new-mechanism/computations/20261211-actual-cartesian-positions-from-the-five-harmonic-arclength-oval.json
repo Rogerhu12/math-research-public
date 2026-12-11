@@ -123,7 +123,7 @@
       ]
     }
   ],
-  "continuation": "One degree-twelve physical curve through the entire closed motion. Enforce quarter-reflection in position space. Before pricing all poses also divide the odd full Gram discrepancy by signed amplitude and the even by its square. Keep separate physical-angle audits with neither division.",
+  "continuation": "Optimize the physical center along with all 18 free disks using its exact 933-dimensional quarter-symmetric subspace. Use the Schur complement of the linked linearized full tensors as a preconditioner. The new center is a metric design calculation, not a refinement at frozen metric.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -295,7 +295,7 @@
         0.816,
         0.941
       ],
-      "clocks": 217
+      "clocks": 181
     }
   ],
   "tolerance": 2e-8,
@@ -308,9 +308,9 @@
   ],
   "frozen": [
     {
-      "half": 6,
-      "multiple": 3,
-      "angles": 26,
+      "half": 18,
+      "multiple": 2,
+      "angles": 45,
       "shift": 0.387,
       "angles0": [
         0.064,
@@ -360,36 +360,32 @@
       "reg": 0.00031,
       "prices": [
         [
-          444,
+          481,
           3,
           0.00091,
-          0.216,
-          0.96
+          0.217,
+          0.962
         ],
         [
-          654,
+          560,
           4,
-          0.00078,
-          0.247,
-          0.97
+          0.001,
+          0.261,
+          0.969
         ]
       ],
-      "regularization": 0.000173,
+      "regularization": 0.00019,
       "metric_grid": 37,
       "center_reg": 0.11,
       "focus_scale": 0.092,
       "start_focus": 0.924,
       "height_scale": 0.023,
-      "gap_scale": 11,
-      "balance": 0.018,
-      "odd_price": 0.45,
-      "even_price": 0.22,
-      "resample": true
+      "gap_scale": 11
     },
     {
-      "half": 6,
-      "multiple": 4,
-      "angles": 32,
+      "half": 18,
+      "multiple": 2,
+      "angles": 54,
       "shift": 0.73,
       "angles0": [
         0.064,
@@ -441,31 +437,27 @@
       "reg": 0.0011,
       "prices": [
         [
-          665,
+          550,
           4,
-          0.00069,
-          0.298,
-          0.969
+          0.00079,
+          0.31,
+          0.971
         ],
         [
-          655,
+          568,
           6,
-          0.00079,
-          0.33,
-          0.973
+          0.0008,
+          0.337,
+          0.974
         ]
       ],
-      "regularization": 0.000072,
+      "regularization": 0.000054,
       "metric_grid": 41,
       "center_reg": 0.17,
       "focus_scale": 0.092,
       "start_focus": 0.924,
       "height_scale": 0.023,
-      "gap_scale": 11,
-      "balance": 0.032,
-      "odd_price": 0.39,
-      "even_price": 0.175,
-      "resample": false
+      "gap_scale": 11
     }
   ],
   "radial_bound": 1.49112,
