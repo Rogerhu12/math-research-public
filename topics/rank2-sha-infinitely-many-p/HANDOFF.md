@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a0cdbe59d18d4a22644792dfb55eea905c456937
+最近读过的提交：2eb55b270a3239a0e7504c2010de08f0dbf233b3
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -16,10 +16,6 @@
 终端中断时由 Actions 部分克隆续推，终端短暂恢复后又断线，登记继续。
 
 ## 新增数学结论
-
-### R2017：The exact usual primary in the first split coefficient of the actual companion quotient
-
-对任一足够大 $p$ 和任意 $h$，选 $\mathrm{Fr}_{\mathfrak s}|A[p^h]=1$、三次标记和点行列式非零的分裂辅助。原商一阶 $a$ 满足 $(a\bar a)=\mathrm{Fitt}_0(\Sha(A/\mathbf Q)[p^h])$。单导测试行的消失消掉了跨 Frobenius 修正和两条纯二次轴。特别地 R2002 的 $c_p\ne0$ 当且仅当 $\Sha(A/\mathbf Q)[p]=0$。[完整证明](results/R2017-the-exact-usual-primary-in-the-first-split-coefficient-of-the-actual-companion-quotient.md)。
 
 ### R2018：Both parities and the complete two-column ideal for physical derivative tests
 
@@ -56,3 +52,7 @@
 ### R2026：Simultaneous Gram comparison at factorial weights and the original inert derivatives
 
 取同一权 n=J!，付清原 Gram 在全部充分大惯素数 p≤J−1 的共同高阶整除及任意中间进位。真投影 (n+1)X_n/n 在每个固定惯位收敛至该处已校准的原有号导数，在复位趋零；若原坏素数余有限，则同一非零系数的惯素数分子对数至少为 (1+o(1))log(J!)。[完整证明](results/R2026-simultaneous-integral-gram-comparison-at-factorial-weights-and-all-original-inert-derivatives.md)。
+
+### R2027：The exact ordinary unit mass of the physical four-variable Gram on every split ray
+
+原四变量 Gram 的所有普通单位矩有两个精确 Euler 因子；每处分裂中心质量非零，且仅 E144 的迹为 −1 时恰一价。阶乘权精确覆盖所有小分裂素位。Lichtman 定理在同一分裂类的带权应用给 J^(32√e/15−o(1)) 量级的同一非零原系数对数分子下界，每个所选素数在几乎处处坏时再增加一层。[完整证明](results/R2027-the-exact-ordinary-unit-mass-of-the-physical-four-variable-gram-on-every-split-ray.md)。

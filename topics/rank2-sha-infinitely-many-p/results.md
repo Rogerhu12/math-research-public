@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2027（The exact ordinary unit mass of the physical four-variable Gram on every split ray）**。原四变量 Gram 的所有普通单位矩有两个精确 Euler 因子；每处分裂中心质量非零，且仅 E144 的迹为 −1 时恰一价。阶乘权精确覆盖所有小分裂素位。Lichtman 定理在同一分裂类的带权应用给 J^(32√e/15−o(1)) 量级的同一非零原系数对数分子下界，每个所选素数在几乎处处坏时再增加一层。[完整证明](results/R2027-the-exact-ordinary-unit-mass-of-the-physical-four-variable-gram-on-every-split-ray.md)。
+
 - **R2026（Simultaneous Gram comparison at factorial weights and the original inert derivatives）**。取同一权 n=J!，付清原 Gram 在全部充分大惯素数 p≤J−1 的共同高阶整除及任意中间进位。真投影 (n+1)X_n/n 在每个固定惯位收敛至该处已校准的原有号导数，在复位趋零；若原坏素数余有限，则同一非零系数的惯素数分子对数至少为 (1+o(1))log(J!)。[完整证明](results/R2026-simultaneous-integral-gram-comparison-at-factorial-weights-and-all-original-inert-derivatives.md)。
 
 - **R2025（The original Selmer group at every finite exponent inside the complete primary group of rank-zero reflection trace kernels）**。在相反的充分高秩零层，联合迹核的整个通常主部对偶严格等于同一个有限自由 Zp 格 Y_− 模 p^r；固定算子 Z 的核就是原曲线真正的 Sel_{p^r}。两端都用原本地有限线，故无局部标尺损失，并可由 Z 的 Smith 型逐次恢复原 Sha 的全部有限初等因子和可除余秩。[完整证明](results/R2025-the-original-selmer-group-at-every-finite-exponent-inside-the-complete-primary-group-of-rank-zero-reflection-trace-kernels.md)。
