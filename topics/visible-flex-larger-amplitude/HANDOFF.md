@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: a9ffe53f99ad8d48e90876992cf1dab930d297da
+Latest README comparison: 044118e5fbc4c4bcc818c451aac0c333e733823c
 
 ### 当前真实闭族与缺口
 
@@ -27,3 +27,5 @@ Latest README comparison: a9ffe53f99ad8d48e90876992cf1dab930d297da
 [R1995](results/R1995-a-single-thick-enneper-disk-and-a-full-nonanalytic-collar-with-genuine-isometric-image-motion.md) constructs a genuinely image-changing common-metric disk movie with all-time reach .48, single-cap material discrepancy 1.152, and a full nonanalytic collar.
 
 [R1981](results/R1981-exact-height-control-and-its-cost-for-counterturns-in-both-arms.md) An extra reverse arc lowers the long-arm height but increases the opposite polar flat. The exact split formula and a fifteen-inclination rectangular-wall screen quantify this trade.
+
+[R1985](results/R1985-a-simultaneous-boundary-flux-bound-using-the-positions-and-normals-at-all-phases.md) A skew matrix built from commonly labelled boundaries at any number of times bounds the area by a nuclear norm. The four numerical tests reach 41 times and compare to the single-offset test.
