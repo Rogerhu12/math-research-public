@@ -101,3 +101,11 @@ outer-polytope triangular approximations. They are not certified upper
 energies on the smooth physical surface.
 
 [All quadruples and four successive mesh levels](https://github.com/Rogerhu12/math-research-public/actions/runs/48742940169/artifacts/16500052749).
+
+## Admissible period fields and a physical response
+
+For the four ordered material indices ((2,4,7,9)), the two endpoint meshes each have a saved pair of integral face primitives and two vertex potentials. Each potential is the dyadic number stored at that vertex. A reader can add each potential difference to the face primitive and integrate the resulting pair directly. The files also include the physical vertices, lifted triangular incidence and branch labels. On these meshes the logarithmic period gap after deducting both determinant allowances is 0.3215895112601849 in ordinary arithmetic. A corresponding strict bound on the original smooth bodies requires an enclosure of the two true energy integrals.
+
+At the terminal physical surface the shape derivative of the normalized lattice gap in the selected compact radial direction was −0.00488243975644. A centered finite difference gave −0.00488243972474. Radial steps 0.015 and 0.03 reduced the tabulated gap from 0.360392800503 to 0.360319186461 and 0.360244855023. The direction vanishes on all ten marked rays, the two width rays and the common saddle site. These finite steps have their own surfaces and do not inherit a certified tube from the preceding bodies.
+
+[Both endpoint period pairs and the finite physical response](https://github.com/Rogerhu12/math-research-public/actions/runs/48743556347/artifacts/16499487718). The downloadable ZIP has SHA-256 `9dd97b486ee796e34250b45a89562a3a23d4ee993b7d4627c52c4c195c38d38f`.

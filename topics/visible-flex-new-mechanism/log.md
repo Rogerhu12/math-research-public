@@ -304,3 +304,5 @@
 - A 在 .github/workflows/ 增加 analytic-oval-full-implicit-derivative.yml，用于独立检验已存真实末场的全族Jac、法矩阵与同一极径材料图，不重跑已受理优化。。
 
 - A [修正极点后的真末场](notes/R940-the-first-physical-pole-family-and-the-corrected-mixed-coefficient.md) 行列式核至2.78e−16，全谱仍.04168、焦量1.0943，已保留完整系数换更大共同张量空间。
+
+- [四标实际整上同调势与空间形导](results/R940-four-marked-values-on-a-closed-sphere-produce-an-unregistered-torus-period-bound-for-every-common-metric.md#admissible-period-fields-and-a-physical-response)。两端离散实物扣两组试能行列式后log余.32158951；一真物形幅.03使末差.360393降到.360245。原光滑面需另包整能；换对应后两号宏重价。

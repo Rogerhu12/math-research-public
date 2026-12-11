@@ -1,0 +1,33 @@
+name: Enclose the periods on the two literal marked polyhedral worlds
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261211-integer-period-and-directed-energy-check-on-two-actual-triangular-spheres.json
+permissions:
+  actions: read
+  contents: read
+jobs:
+  periods:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_two_admissible_period_forms_on_the_literal_marked_polyhedral_spheres.py
+            /topics/visible-flex-new-mechanism/computations/20261211-integer-period-and-directed-energy-check-on-two-actual-triangular-spheres.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --only-binary=:all: numpy scipy python-flint
+      - uses: actions/download-artifact@v4
+        with:
+          name: four-hard-branch-values-and-physical-period-form-directions
+          run-id: 48743556347
+          github-token: ${{ github.token }}
+          path: parent
+      - run: python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_two_admissible_period_forms_on_the_literal_marked_polyhedral_spheres.py topics/visible-flex-new-mechanism/computations/20261211-integer-period-and-directed-energy-check-on-two-actual-triangular-spheres.json parent report
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rigorous-period-and-four-mark-bounds-on-the-two-actual-triangular-spheres
+          path: report/
