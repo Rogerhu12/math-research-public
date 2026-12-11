@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：bf64d2d0d80e8853ed7cbddcddf1550a8b35ba11。
+最近读过 README 的提交：a36e063d95170a1a7d46df752a27f074cfac6d9b。
 
 ## 近期已证明
+
+- [**R2119-independent-covers-of-the-original-curve-and-a-joint-residue-bound-for-all-denominators**](results/R2119-independent-covers-of-the-original-curve-and-a-joint-residue-bound-for-all-denominators.md) 已证明。从尖点展开一次项证明全部 s−1 个特征在原曲线上模 p 次幂几何独立，适用于每个 ℓ≡1 mod p 的约化。任意分母至少 m≥p/16+(log 24)p/(8 log p)−O(1) 个方向给出无分歧覆盖。在任意有限多个此类 ℓ 上，所有原点的联合射影 j 剩余元组数 ≤p(p+2)∏(1+(ℓ+1)/p^m+(p(p−1)/12+2/p^m)√ℓ)，整点 m 可取全部正则指标数。
 
 - [**R2119-a-positive-proportion-of-the-original-power-classes-for-every-denominator**](results/R2119-a-positive-proportion-of-the-original-power-classes-for-every-denominator.md) 已证明。无条件求出任意分母原点至少 p/16+(log 6)p/(8 log p)−O(1) 个特征上的全局 p 次幂类，均为指定圆分单位类。利用低指标的极点消去和高指标配对计数，全部同时向量在共同平移颜色后至多 p(p+2) 种，不依赖极点数、赋值和实圆分域类数。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-splitting-the-oriented-factor-in-two-removes-the-second-order-alternative-at-three-and-four**](results/R2119-splitting-the-oriented-factor-in-two-removes-the-second-order-alternative-at-three-and-four.md) 已证明。三四对齐的五行把定向范数因子再一分为二，完全消掉素幂阶检验的第二备选。第一备选须满足 y^{ℓ^{j−1}(ℓ−χ(ℓ))}=κ(ℓ) 模 p，其中 y²=2+√3。八级在 M 偶时也消掉第二备选。
 
-- [**R2119-simultaneous-tate-shafarevich-relations-modulo-all-pairwise-intersections-or-a-large-integral-point-lattice-defect**](results/R2119-simultaneous-tate-shafarevich-relations-modulo-all-pairwise-intersections-or-a-large-integral-point-lattice-defect.md) 已证明。原非循环塔标记的 Sha 关系模去所有两两交域带来的关系后，所得子群与固定点格和的饱和商的阶之积 ≥p^{aN}，直和含 N 个独立阶 p^{⌈a/2⌉} 因子，a=⌊(r−s+1)/2⌋。非分裂方向出现低阶关系还强迫大秩。
-
 ## 当前缺口和工作文件
 
-须排除原点在这些方向同时取到指定的全局单位类。
+仍须排除在全部覆盖上同时提升的单个孤立原点。
 
-在同一标记曲线上证明各方向几何独立，并利用同一向量限制不同素数的约化。
+检验这些无分歧覆盖在原点实际极点的共同取值，特别是圆分单位剩余完全退化时的限制。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
