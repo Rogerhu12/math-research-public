@@ -1,0 +1,236 @@
+name: Locate true same-point opposite-time strains on the original resonant motion
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-continuous-two-time-direction-conflicts-on-the-original-motion.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  develop:
+    name: Optimize the two-time directional lower bound on grid ${{ matrix.level }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        level: ["0","1"]
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      SECTION: "0"
+      WORD: "0"
+      PART: waist
+      LEVEL: ${{ matrix.level }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=a1eced239788f7c9e39de611999a421e601f4d7a
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 1fff1350e3f34c921da767202ecfc0d36fcd8776
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48807783067
+          github-token: ${{ github.token }}
+          name: clock-resonant-0.25-48807783067
+          path: ${{ runner.temp }}/frozen-centre
+      - name: Restore the exact original section-two producer and evaluate the unchanged motion
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/frozen-centre"
+          gh api /repos/Rogerhu12/math-research-public/git/blobs/959dde563cc05fc49b942b74e94a800c636497ec --jq .content | base64 -d > original-literal.json
+          test "$(git hash-object original-literal.json)" = 959dde563cc05fc49b942b74e94a800c636497ec
+          python - <<'RESTORE_LITERAL'
+          from pathlib import Path
+          import json
+          obj=json.loads(Path("original-literal.json").read_text())
+          assert set(obj)=={"coupled.py","fixed_dirichlet_cap.py","cap_rim.py"}
+          for name, source in obj.items():Path(name).write_text(source)
+          RESTORE_LITERAL
+          python -m pip install --quiet 'python-flint==0.8.0' 'sympy==1.14.0' 'numpy==2.2.6' 'scipy==1.15.3' 'jax[cpu]==0.4.38'
+          cat > sharp_pairs.py <<'PAIRS_SOURCE'
+          """Find and locally sharpen genuine two-time lower bounds on the original R2106 motion."""
+          import functools,io,json,os
+          from pathlib import Path
+          import numpy as np
+          from scipy.fft import dct
+          from scipy.special import eval_jacobi
+          import coupled as c
+          
+          def log(stage,**kw):
+              rows.append(dict(stage=stage,**kw))
+              Path('pairs.json').write_text(json.dumps(rows,allow_nan=False))
+              print('PAIR',json.dumps(rows[-1],allow_nan=False),flush=True)
+          
+          def norm(a):
+              e,f,g=np.moveaxis(a,-1,0)
+              return abs(.5*(e+g))+np.hypot(.5*(e-g),f)
+          def whiten(a,g):
+              E,F,G=np.moveaxis(g,-1,0);e,f,d=np.moveaxis(a,-1,0)
+              p=F/E;h=G-p*F
+              return np.stack((e/E,(f-p*e)/np.sqrt(E*h),(d-2*p*f+p*p*e)/h),axis=-1)
+          def gram(J):
+              U,V=np.moveaxis(J,-2,0)
+              return np.stack((np.sum(U*U,axis=-1),np.sum(U*V,axis=-1),np.sum(V*V,axis=-1)),axis=-1)
+          def dctcoef(X):
+              z=dct(X,type=1,axis=0)/(len(X)-1);z[[0,-1]]*=.5
+              return z
+          
+          class Exact:
+              def __init__(self):
+                  c.npar=10
+                  ar=c.get_file(16539471788,'3b557c5ad81404635f5dda00b078f72cef66bd8ea7a102839497063e0d167053')
+                  data=np.load(io.BytesIO(ar.read('coupled-state.npz')),allow_pickle=False)
+                  self.D,self.M,self.K=map(int,data['config'][:3]);assert (self.D,self.M,self.K)==(28,25,14)
+                  self.L=c.position_space(self.D,self.M,self.K)
+                  ts=data['ts'];z=data['controls'];self.p=z[-10:]
+                  assert len(ts)==22 and int(data['paid'])==11 and int(data['npar'])==10
+                  self.interp=c.interpolation(ts,z)
+                  self.knots=.5*(1.-np.cos(np.arange(43)*np.pi/42));self.de=c.denominator(self.knots,self.p)[0]**2
+                  Z=np.asarray([self.interp(t) for t in self.knots]);self.arr={}
+                  for h,sl in enumerate(c.sep(self.L)):
+                      start=0
+                      for m in c.modes(self.L,h):
+                          P=self.L[m];n=P.shape[1]
+                          self.arr[h,m]=Z[:,sl][:,start:start+n]@P.T
+                          start+=n
+              @functools.lru_cache(320)
+              def radial(self,seg,r):
+                  D,M,K=self.D,self.M,self.K
+                  if seg==0:
+                      rad=c.basis_x(np.array([r]),D)[:,0]
+                      return {m:(rad[1],rad[0],slice(0,D+1)) for m in range(M+1)}
+                  y=r;R=c.geom.R;k=np.arange(K);u=2*y*y-1;out={}
+                  for m in range(M+1):
+                      a=eval_jacobi(k,0,m,u)
+                      b=np.r_[0.,(k[1:]+m+1)*eval_jacobi(k[1:]-1,1,m+1,u)]
+                      w=(y**(m-1) if m else 0.)
+                      out[m]=((m*w*a+2*y**(m+1)*b)/R,w*a/R,slice(D+1,None))
+                  return out
+              def at(self,seg,r,q):
+                  x,y=(np.array([r]),np.array([.52])) if not seg else (np.array([.72]),np.array([r]))
+                  k=seg
+                  A=c.raw_fields(x,y,q,0.)[0][k,:,1:3,:];B=c.raw_fields(x,y,q,1.)[0][k,:,1:3,:]
+                  J=A[None,:,:,:]+self.knots[:,None,None,None]*(B-A)[None,:,:,:]
+                  radial=self.radial(seg,r)
+                  for (h,m),coeff in self.arr.items():
+                      U,V,sl=radial[m];alpha=m*q
+                      f=np.sin(alpha) if h%2 else np.cos(alpha)
+                      df=m*np.cos(alpha) if h%2 else -m*np.sin(alpha)
+                      J[:,:,0,h]+=(coeff[:,sl]@U)[:,None]*f[None,:]
+                      J[:,:,1,h]+=(coeff[:,sl]@V)[:,None]*df[None,:]
+                  T=gram(J);g=T[0]
+                  return dctcoef(1.e6*self.de[:,None,None]*whiten(T-g,g)),g,J
+              @functools.lru_cache(1024)
+              def point(self,seg,r,q):
+                  return self.at(seg,r,np.array([q]))[0][:,0]
+              def val(self,seg,z,more=False):
+                  r,q,ta,tb=z
+                  coef=self.point(seg,float(r),float(q));t=np.array([ta,tb])
+                  a=np.cos(np.arccos(np.clip(1-2*t,-1,1))[:,None]*np.arange(43))
+                  both=(a@coef)/c.denominator(t,self.p)[0][:,None]**2
+                  mid=np.array([1.,0.,1.])+1e-6*both.mean(axis=0)
+                  d=.5*(both[1]-both[0])
+                  w=whiten(d,mid);bound=float(norm(w))
+                  if more:
+                      E,F,G=mid;p=F/E;H=G-p*F
+                      A=np.array([[w[0],w[1]],[w[1],w[2]]]);ev,V=np.linalg.eigh(A)
+                      v=V[:,np.argmax(abs(ev))]
+                      u=np.array([v[0]/np.sqrt(E)-p*v[1]/np.sqrt(H),v[1]/np.sqrt(H)])
+                      ref=self.at(seg,r,np.array([q]))[1][0];a,b,d=ref;p=b/a;h=d-p*b
+                      v=np.array([u[0]/np.sqrt(a)-p*u[1]/np.sqrt(h),u[1]/np.sqrt(h)])
+                      return bound,dict(times=list(map(float,t)),coordinate_tangent=v.tolist(),initial_g=ref.tolist(),whitened_time_tensors_ppm=both.tolist())
+                  return bound
+          
+          def refine(F,seg,z,scales,upper):
+              z=np.array(z,float);best=F.val(seg,z)
+              for _ in range(16):
+                  imp=False
+                  for i in (0,1,2,3):
+                      won=z
+                      for sign in (-1.,1.):
+                          x=z.copy();x[i]=np.clip(x[i]+sign*scales[i],0.,upper[i])
+                          if x[i]==z[i]:continue
+                          val=F.val(seg,x)
+                          if val>best+2e-10:won=x;best=val;imp=True
+                      z=won
+                  if not imp:scales*=.5
+              return z,best
+          
+          def run(level):
+              F=Exact();nr,nq,nt,na=(111,89,253,12) if level==0 else (205,133,421,20)
+              v=np.arange(na)*np.pi/na;angles=np.stack((np.cos(v)**2,2*np.cos(v)*np.sin(v),np.sin(v)**2),axis=-1)
+              tt=.5*(1.-np.cos(np.linspace(0,np.pi,nt)));ra=np.cos(np.linspace(0,np.pi,nt)[:,None]*np.arange(43))
+              dec=c.denominator(tt,F.p)[0]**2;q=np.linspace(0,np.pi/2,nq)
+              # Verify the condensed evaluator against independent full physical Cartesian derivatives.
+              check=0.
+              for seg,r in ((0,0.),(0,1.53),(0,3.2),(1,0.),(1,.839),(1,1.)):
+                  x,y=(np.array([r]),np.array([.52])) if not seg else (np.array([.72]),np.array([r]))
+                  subq=np.array([0.,.214,1.238,np.pi/2]);_,_,J=F.at(seg,r,subq)
+                  for k in (0,7,21,34,42):
+                      t=F.knots[k];ref=c.fulljet(x,y,subq,F.L,F.interp(t),t,F.D,F.K)[0][seg,:,1:3,:]
+                      check=max(check,float(abs(J[k]-ref).max()))
+              log('original-first-jet-crosscheck',absolute=check)
+              if check>4e-12:raise ArithmeticError(check)
+              globalbest=0.
+              for seg in (0,1):
+                  # The outer disk collar has a narrow peak. Add independent graded knots near its rim.
+                  x,yy,_=c.grids(nr,nr,nq,False)
+                  loc=x if not seg else np.unique(np.r_[yy,1.-.026*np.linspace(0,1,35 if not level else 61)**2])
+                  candidates=[]
+                  for r in loc:
+                      coef=F.at(seg,float(r),q)[0]
+                      E=(ra@coef.reshape(43,-1)).reshape(nt,nq,3)/dec[:,None,None]
+                      for j,l in enumerate(range(0,nq,16)):
+                          sl=slice(l,min(l+16,nq));h=E[:,sl]@angles.T
+                          hi,lo=h.max(axis=0),h.min(axis=0)
+                          spread=(hi-lo)/(2.+1e-6*(hi+lo));ii,aa=np.unravel_index(np.argmax(spread),spread.shape)
+                          col=h[:,ii,aa];candidates.append((float(spread[ii,aa]),[float(r),float(q[l+ii]),float(tt[np.argmin(col)]),float(tt[np.argmax(col)])]))
+                  if seg:
+                      candidates.append((.9826,[.9975923633360985,1.287180323345818,1.,.40474847682121745]))
+                  seeds=[]
+                  for b,z in sorted(candidates,key=lambda x:-x[0]):
+                      if all(abs(z[0]-u[0])>(.045 if not seg else .014) or abs(z[1]-u[1])>.10 or abs(z[2]-u[2])+abs(z[3]-u[3])>.16 for u in seeds):
+                          seeds.append(z)
+                      if len(seeds)>=16+8*level:break
+                  most=[0.,None,None];limit=3.2 if not seg else 1.
+                  for ii,z in enumerate(seeds):
+                      zz,score=refine(F,seg,z,np.array([(.032 if not seg else .006),.016,.007,.007]),np.array([limit,np.pi/2,1.,1.]))
+                      b,witness=F.val(seg,zz,True)
+                      if b>most[0]:
+                          most=[b,zz.tolist(),witness];log('sharpened',chart=seg,seed=ii,peak=most)
+                  globalbest=max(globalbest,most[0])
+                  log('chart-complete',chart=seg,sampled=sorted(candidates,key=lambda x:-x[0])[0],sharpened=most,starts=len(seeds))
+              log('final',grid=[nr,nq,nt,na],maximum_proved_by_two_samples_floating_ppm=globalbest)
+          if __name__=='__main__':
+              rows=[]
+              run(int(os.environ['LEVEL']))
+          PAIRS_SOURCE
+          python -u sharp_pairs.py
+          wc -c sharp_pairs.py pairs.json
+          sha256sum sharp_pairs.py pairs.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sharpened-time-pairs-${{ matrix.level }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/frozen-centre/sharp_pairs.py
+            ${{ runner.temp }}/frozen-centre/pairs.json
