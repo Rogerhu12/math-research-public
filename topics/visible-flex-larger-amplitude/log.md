@@ -313,3 +313,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1695. Proved density of the relative linear metric response on the macroscopic pair and exact finite control of mixed low angular observations on one physical sphere.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1712. Constructed a bounded radial right inverse and exact nonlinear projected metric on the middle cylinder, and continued two full-stroke analytic waist paths for one common metric on a fixed collar.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1716. Separated every finite angular stress order on one fixed physical sphere and identified the conditioning cost of the analytic angular separator.

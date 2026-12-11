@@ -230,3 +230,5 @@
 - [R1695](results/R1695-no-common-distributional-stress-and-the-complete-low-angular-response-of-the-two-mode-sphere.md) eliminates all common distributional stresses on opposite macroscopic realizations and all fixed low angular stresses at a single sufficiently high two-mode sphere.
 
 - [R1712](results/R1712-a-nonlinear-right-inverse-for-the-complete-low-angular-metric-on-a-physical-middle-cylinder.md) solves the nonlinear three-row projected metric on a full middle cylinder and develops the exact fixed-metric waist through two physical macroscopic paths.
+
+- [R1716](results/R1716-one-analytic-longitude-clock-separates-every-finite-angular-order-on-the-same-physical-sphere.md) uses one material longitude clock on the same closed physical family to solve each finite angular projection of its entire middle-cylinder metric.
