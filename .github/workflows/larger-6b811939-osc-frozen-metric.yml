@@ -1,4 +1,4 @@
-name: Optimize the true two-sided world Gram, physical curvature and matching pose
+name: Co-design the actual boundary turning density, polar Dirichlet height and complete physical annulus
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -18,8 +18,8 @@ jobs:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       WORD: ${{ matrix.word }}
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 953dcc442a70d5bc36231bb987a039e7d4ff8f58
-      LAST_READ: f93754a3b84796216e5184f2d8b0e47e912c880b
+      NEW_SOURCE: 9def46456720d0239c3845f5b75c89d1a6f7f07d
+      LAST_READ: c3064cb7ada19baa7bff22a5abc3a22ef6e2691e
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -53,7 +53,7 @@ jobs:
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "direct_world.py"
+              assert path == "free_material_edges.py"
               pathlib.Path(path).write_text(code)
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
@@ -115,7 +115,7 @@ jobs:
           python - <<'PY'
           import hashlib,json,os,pathlib,subprocess,zipfile
           pathlib.Path("open_angular.py").write_text(json.loads(pathlib.Path("open-source.json").read_text())["open_angular.py"])
-          table={"0":[16481902207,"b47900a2333a665a12329813a615d6173fd901f34a8f0d510ca813c75f8276ba"],"1":[16482815067,"c426661d0891b3fc804245a523ced21b845522932d69e506163a12a0d4d993e6"],"2":[16481264397,"4787b5a69d43af6063748486d21a373513295e4b2b94f8550e8f478a637e7ff2"],"3":[16482555495,"c01a3b90e25be2cdeadc944d068eb91dee3457cce060113273b232d044080708"]}
+          table={"0":[16480317491,"968cbc136ef36ea38b26ca06502aa875437790620acaa1ed29c7c2c128614d3b"],"1":[16480128118,"2db59e8bc591ee38c7fc51bf75d71563c59842788f176ad6480af37acf3d38b6"],"2":[16480317491,"968cbc136ef36ea38b26ca06502aa875437790620acaa1ed29c7c2c128614d3b"],"3":[16480128118,"2db59e8bc591ee38c7fc51bf75d71563c59842788f176ad6480af37acf3d38b6"]}
           artifact,digest=table[os.environ["WORD"]]
           url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(artifact)+"/zip"
           subprocess.run(["curl","--fail","--silent","--show-error","--location","--header","Authorization: Bearer "+os.environ["GH_TOKEN"],url,"--output","original.zip"],check=True)
@@ -123,20 +123,27 @@ jobs:
           folder=pathlib.Path("frozen");folder.mkdir()
           with zipfile.ZipFile(orig) as z:
               files=z.namelist()
-              assert sorted(files)==["open-angular-physical-fields.npz","open-angular-transfer.json"],files
+              assert sorted(files)==["actual-profile-physical-fields.npz","actual-profile-results.json"],files
               for name in files:(folder/name).write_bytes(z.read(name))
           print("FROZEN_INPUT",artifact,digest,flush=True)
           PY
-          python -m py_compile mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py direct_world.py
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 60d46e2005b093aa596630a194b43ee4f7167a85
+          git -C source show 60d46e2005b093aa596630a194b43ee4f7167a85:topics/visible-flex-larger-amplitude/scripts/r1752/direct-world-physical-source.json > world-source.json
+          test "$(git hash-object world-source.json)" = "953dcc442a70d5bc36231bb987a039e7d4ff8f58"
+          python - <<'PY'
+          import pathlib,json
+          pathlib.Path("direct_world.py").write_text(json.loads(pathlib.Path("world-source.json").read_text())["direct_world.py"])
+          PY
+          python -m py_compile mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py direct_world.py free_material_edges.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3
-      - name: Audit all frozen positions and optimize physical world strain under the exact projected seams
+      - name: Fit real material edge functions together with their interior projection and two-sided physical strain
         shell: bash
-        run: python direct_world.py
+        run: python free_material_edges.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: direct-world-physical-${{ matrix.word }}
+          name: free-material-edges-${{ matrix.word }}
           path: |
-            direct-world-result.json
-            direct-world-fields.npz
+            free-material-edges.json
+            free-material-edge-fields.npz
           retention-days: 30
