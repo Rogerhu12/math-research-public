@@ -60,3 +60,18 @@ This retains its eigenvalue ratio and eigendirections while projecting its deter
 The [script](../scripts/r940_release_the_impossible_common_pole_jet_and_solve_an_exactly_compatible_cubic_physical_family.py) and [parameters](../computations/20261211-adjusted-common-pole-curvature-with-an-exact-physical-determinant.json) for run 48721737757 reads the saved \`pole-cubic-1.npz\`, SHA-256 \`ec4356de7255cebd02248440468f33a022a3ca6e68440693f8aed8bcb8b29628\`. It solves the complete Cartesian fields with four cubic time controls and the common angular tensor, retaining the full three metric components and independent geometric checks.
 
 The existing comparison-tensor anchoring penalty has been removed in this search, so the common tensor coefficients can move freely. The search still checks its positivity. The new pole parametrization fixes its determinant exactly, while the normal-tube, diameter and full metric conditions remain equations and inequalities for the actual surface. The old fixed-tensor error floor does not apply after this change. No successful whole-family metric certificate is asserted by this boundary correction alone.
+
+## Mixed-coefficient normalization and direct physical validation
+
+The low-level Cartesian basis multiplies its saved mixed coefficient $s$ by
+$$
+ -\tfrac12 L^2p_2(r)\sin(2\alpha).
+$$
+Since $p_2(r)=r^2/2+O(r^3)$, the actual Hessian entry is $H_{12}=s/2$. The implemented determinant-preserving map must therefore set $s=2q\sin(2\theta)$, with the corresponding factor two in its Jacobian. Initial projection from a saved physical cap likewise uses $s/2$ as the off-diagonal entry.
+
+The initial running prototype of this continuation omitted that factor. Its output can still supply actual physical fields and metric checks, but its parameter identity does not certify the physical pole determinant. The source has been corrected at this normalization boundary. The continuation input records its coefficient convention so that an old encoded control vector can be decoded and projected once, while already corrected control vectors are reused directly.
+
+An independent check now reads the actual $X_{yy}$ at the pole itself, at geometric directions $0,\pi/4,\pi/2$, through the complete Cartesian surface evaluator. These three values recover both diagonal entries and the true mixed Hessian entry without using the parametrization's determinant formula. The code compares these entries and their determinant with the intended values at seventeen clocks before optimization and after each completed stage. The true pole map is then controlled analytically for all intermediate times by the displayed formula. The [direct-check parameters](../computations/20261211-direct-cartesian-check-of-the-true-mixed-polar-coefficient.json) recover the original saved physical arrays for this independent test.
+
+This normalization issue does not alter the fixed comparison metric, its exact pole curvature certificate, or the complete polar-ball area exclusion. Those proofs read the common tensor coefficients directly.
+
