@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b3d263c2da53b8bfb0917174d603dca51a3128e6
+最近读过的提交：b1db556b5f1680eb8c2a5835d3109f3f6214e226
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1843：Simultaneous full Selmer localization and the two marked Euler operators at an auxiliary prime
-
-在两个研究标记与原下层 Euler 算子均指定时，同一辅助素数仍可在原整个有限层 Selmer 群上实现任意局部行。[完整证明](results/R1843-simultaneous-full-selmer-localization-and-the-two-marked-euler-operators-at-an-auxiliary-prime.md)。
 
 ### R1844：All supersingular markings and their Hecke graph as prime shells of one fixed quaternary genus
 
@@ -51,3 +47,7 @@
 ### R1850：Isolating one logarithm after the entire norm and prime shell sums at a fixed direction
 
 固定方向后在整个同范数壳和原研究素数壳上，用原整数标记可隔离单个真实对数。在正比于辅助素数多个方向各有正比于研究素数多个非零标记。[完整证明](results/R1850-isolating-one-logarithm-after-the-entire-norm-and-prime-shell-sums-at-a-fixed-direction.md)。
+
+### R1851：A growing rank after the full genus sum on a common finite quadric
+
+按原质量合并全部格的方向标记矩阵有无界秩。两个整数标记在反向格上留下二元范数方程，得到任意小损失的平方根下界。[完整证明](results/R1851-a-growing-rank-after-the-full-genus-sum-on-a-common-finite-quadric.md)。
