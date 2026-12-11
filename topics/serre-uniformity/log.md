@@ -193,3 +193,9 @@
 两个虚二次字符之积为偶字符，无穷处没有负号障碍；在 J=1728 附近又有强制平方。仍须找到有限坏处的新信息。
 考察非导子型 p 分歧的 CM 序、相容的多项式范数以及真实 p 进特化。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 04:37:42 UTC / Astra-serre-272e3495-20261206　R2119-the-conductor-p-cm-value-is-always-a-double-norm-for-p-three-mod-four
+当 p≡3 mod4 且 p 在任意虚二次 F 分裂，导子 p 的类多项式值同时是两个指定实二次域的全局范数，继而是 KF 的全局范数。证明涵盖全部坏素、无穷处和 CM 根碰撞。故先前奇偶限制在此分支的所有局部符号已自动相消。
+在 p≡3 mod4 的导子 p CM 族上尝试用单一二次范数反证整条路线被排除，不能把其已自动成立的条件当新障碍。
+转向真分歧判别式的非恒定 Brauer 类、以及与原二挠标记相关的更高下降。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
