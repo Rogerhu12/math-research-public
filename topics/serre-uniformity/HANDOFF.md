@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：a36e063d95170a1a7d46df752a27f074cfac6d9b。
+最近读过 README 的提交：58ac2d74ff4a38c1fb44611617526ffdb87fade3。
 
 ## 近期已证明
+
+- [**R2119-a-cubic-split-pole-cutoff-preserving-the-full-cartan-depth**](results/R2119-a-cubic-split-pole-cutoff-preserving-the-full-cartan-depth.md) 已证明。在原满正规化子、非二次自素数型、深度 ν≥h≥1 且 p 不除原 p 分点域类数的分支，全部实际分裂极点 q≥1+p^h s(s−1)，s=(p−1)/2。在剩余域取 1/(2−z^a−z^{−a})，差的幂剩余自动消掉最后一个二次项，保留完整深度。有限域部分只用显式矩条件。
 
 - [**R2119-independent-covers-of-the-original-curve-and-a-joint-residue-bound-for-all-denominators**](results/R2119-independent-covers-of-the-original-curve-and-a-joint-residue-bound-for-all-denominators.md) 已证明。从尖点展开一次项证明全部 s−1 个特征在原曲线上模 p 次幂几何独立，适用于每个 ℓ≡1 mod p 的约化。任意分母至少 m≥p/16+(log 24)p/(8 log p)−O(1) 个方向给出无分歧覆盖。在任意有限多个此类 ℓ 上，所有原点的联合射影 j 剩余元组数 ≤p(p+2)∏(1+(ℓ+1)/p^m+(p(p−1)/12+2/p^m)√ℓ)，整点 m 可取全部正则指标数。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-exact-support-of-the-bad-oriented-factors-and-a-linear-bound-on-the-short-index-on-all-thirteen-rows**](results/R2119-exact-support-of-the-bad-oriented-factors-and-a-linear-bound-on-the-short-index-on-all-thirteen-rows.md) 已证明。十三行任意 r|t|m 且 t≤c₀log p 都有 t≪H/p。H≤cp log R、m=BL 时，任取 v|B/r、w|L，N_{vw}/N_v 的所有素因子都由导子 p 的阶内元素生成。H≤c′p log log p 时 B≪H/p，并精确确定全部坏因子及重数。
 
-- [**R2119-splitting-the-oriented-factor-in-two-removes-the-second-order-alternative-at-three-and-four**](results/R2119-splitting-the-oriented-factor-in-two-removes-the-second-order-alternative-at-three-and-four.md) 已证明。三四对齐的五行把定向范数因子再一分为二，完全消掉素幂阶检验的第二备选。第一备选须满足 y^{ℓ^{j−1}(ℓ−χ(ℓ))}=κ(ℓ) 模 p，其中 y²=2+√3。八级在 M 偶时也消掉第二备选。
-
 ## 当前缺口和工作文件
 
-仍须排除在全部覆盖上同时提升的单个孤立原点。
+须控制没有类数假设时的真实分裂极点，并排除所有极点均很大的情形。
 
-检验这些无分歧覆盖在原点实际极点的共同取值，特别是圆分单位剩余完全退化时的限制。
+转向不要求分点域类数条件的原符号乘积，从实际尖点值限制全部分裂极点。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
