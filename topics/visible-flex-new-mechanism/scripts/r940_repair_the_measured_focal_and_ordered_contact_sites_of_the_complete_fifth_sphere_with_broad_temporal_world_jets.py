@@ -67,6 +67,8 @@ def make_rows(Z,A,field,r,initial,width):
 def displacement(Z,rows):
     X,T=Z[:,0],Z[:,1:3];ans=np.zeros_like(Z)
     for v in rows:
+        if v['kind']=='shell-turn':
+            ans+=shell_turn_jet(Z,v);continue
         if v['kind']=='height-slab':
             ans+=slab_jet(Z,v);continue
         x,N,L,U,b=[np.asarray(v[k]) for k in ('center','normal','linear','quadratic','shift')]
@@ -91,7 +93,7 @@ def displacement(Z,rows):
 def cap_lip(rows):
     q=lambda x:Fraction.from_float(float(x))
     norm=lambda x:sum(abs(q(v)) for v in np.ravel(x))
-    return sum((q(v['span_z'])*2*q(2)/q(v['span_xy'])+13)*norm(v['vector']) if v['kind']=='height-slab' else
+    return sum(shell_lip(v) if v['kind']=='shell-turn' else (q(v['span_z'])*2*q(2)/q(v['span_xy'])+13)*norm(v['vector']) if v['kind']=='height-slab' else
         2*norm(v['shift'])/q(v['radius'])+3*norm(v['linear'])+2*q(v['radius'])*norm(v['quadratic'])*norm(v['normal']) for v in rows)
 
 def main(registered,cylinder,times,r,field,output,retained=None):
@@ -114,6 +116,9 @@ def main(registered,cylinder,times,r,field,output,retained=None):
                 parents=(retained,match[0],additional[0],terminal[0])
                 mapped=list(root.rglob('coupled-metric-and-both-fundamental-forms-on-the-seventeen-layer-fifth-sphere.json'))
                 if len(mapped)>1:raise ValueError('ambiguous measured physical and metric iterate')
+                closed=list(root.rglob('new-joint-physical-and-positive-shear-movie-of-the-complete-fifth-sphere.json'))
+                if len(closed)>1:raise ValueError('ambiguous material movie')
+                if closed and mapped:return move_reference_ball(registered,cylinder,r,field,output,parents+(mapped[0],),closed[0])
                 if mapped:return coupled_membrane_material(registered,cylinder,r,field,output,parents+(mapped[0],))
                 return continuous_trial_exchange(registered,cylinder,r,field,output,parents)
             return continue_nine(registered,cylinder,r,field,output,retained,match[0],additional[0] if additional else None)
@@ -203,6 +208,8 @@ def active_signature(z,z0,A,idx,end,sgn,cy,ci,r):
 def scale_rows(rows,factor):
     result=[]
     for row in rows:
+        if row['kind']=='shell-turn':
+            result.append(dict(row,mixture=float(row['mixture']*factor)));continue
         keys=('vector',) if row['kind']=='height-slab' else ('linear','quadratic','shift')
         result.append(dict(row,**{k:(np.asarray(row[k])*factor).tolist() for k in keys}))
     return result
@@ -874,3 +881,163 @@ def coupled_membrane_material(registered,cylinder,r,field,output,paths):
         actual.append([float(t),*v.tolist(),*extra[1:].tolist()])
     (Path(output)/'fresh-fifth-sphere-registered-spectrum-and-two-separate-physical-contact-nets.json').write_text(json.dumps(actual))
     print('INDEPENDENT FULL POSITIONS, REGISTERED GRAM AND BOTH GEOMETRY NETS',np.array(actual)[:,1:].max(0).tolist(),flush=True)
+
+def shell_turn_jet(z,row):
+    ans=np.zeros_like(z);center=np.asarray(row['center']);radius=float(row['radius'])
+    d=z[:,0]-center;active=np.einsum('ni,ni->n',d,d)<radius**2
+    if not np.any(active):return ans
+    v=z[active];d=d[active];g=np.asarray(row['angle_gradient'])
+    delta=np.asarray(row['inward_shift']);axis=np.array(row['axis'],float);axis/=np.linalg.norm(axis);a=np.cross(axis,np.eye(3)).T
+    a2=a@a;mix=row['mixture'];s=1-(d*d).sum(1)/radius**2;theta=d@g
+    ds=-8*s[:,None]**3*d/radius**2
+    hs=48*s[:,None,None]**2*d[:,:,None]*d[:,None,:]/radius**4-8*s[:,None,None]**3*np.eye(3)/radius**2
+    dt=np.broadcast_to(g,d.shape)
+    si=np.sin(theta)[:,None,None];co=np.cos(theta)[:,None,None]
+    rot=si*a+2*np.sin(theta/2)[:,None,None]**2*a2
+    rot1=co*a+si*a2;rot2=-si*a+co*a2
+    x=v[:,0]-delta
+    rx=np.einsum('nij,nj->ni',rot1,x);rx2=np.einsum('nij,nj->ni',rot2,x)
+    out=np.einsum('nij,nkj->nki',rot,v);out[:,0]=np.einsum('nij,nj->ni',rot,x)-delta
+    dtheta=np.einsum('nj,nkj->nk',dt,v[:,1:3])
+    out[:,1:3]+=dtheta[:,:,None]*rx[:,None]
+    rt=np.einsum('nij,nkj->nki',rot1,v[:,1:3])
+    for k,(i,j) in enumerate(combinations_with_replacement(range(2),2),3):
+        d2=np.einsum('ni,ni->n',dt,v[:,k])
+        out[:,k]+=rt[:,i]*dtheta[:,j,None]+rt[:,j]*dtheta[:,i,None]+rx2*(dtheta[:,i]*dtheta[:,j])[:,None]+rx*d2[:,None]
+    weighted=s[:,None,None]**4*out
+    cut1=np.einsum('nj,nkj->nk',ds,v[:,1:3]);weighted[:,1:3]+=cut1[:,:,None]*out[:,None,0]
+    for k,(i,j) in enumerate(combinations_with_replacement(range(2),2),3):
+        cut2=np.einsum('ni,ni->n',ds,v[:,k])+np.einsum('ni,nij,nj->n',v[:,1+i],hs,v[:,1+j])
+        weighted[:,k]+=cut2[:,None]*out[:,0]+cut1[:,i,None]*out[:,1+j]+cut1[:,j,None]*out[:,1+i]
+    ans[active]=mix*weighted
+    return ans
+
+def shell_lip(row):
+    q=Fraction.from_float
+    norm=lambda x:sum(abs(q(float(v))) for v in x)
+    rad=q(float(row['radius']));center=[q(float(x))-q(float(y)) for x,y in zip(row['center'],row['inward_shift'])]
+    return q(float(row['mixture']))*(2*norm(row['inward_shift'])/rad+(4*rad+3*sum(map(abs,center)))*norm(row['angle_gradient']))
+
+def shell_directions(z0,Z,Inf,field,r,step):
+    dirs=[];orig=z0[:,1:3]
+    for kind,j in sorted(((Inf[k]['gram_error'].max(),k) for k in range(1,len(Z))),reverse=True)[:6]:
+        z=Z[j];used=[]
+        for i in np.argsort(-Inf[j]['gram_error']):
+            x=z0[i,0];rho=np.linalg.norm(x);wid=min((.85+step*.22)*r,.88*(x[2]-field.H))
+            if wid<.012*r or rho<.01 or any(np.linalg.norm(x-y)<.4*wid for y in used):continue
+            inner=float(field.L[0])-1e-5
+            cp=x*(min(rho,inner-1.01*wid)/rho);delta=x-cp
+            qq=Fraction.from_float
+            cc=[qq(float(v))-qq(float(d)) for v,d in zip(x,delta)]
+            if inner<=wid or sum(k*k for k in cc)>(qq(inner)-qq(float(wid)))**2:raise ValueError('initial comparison ball')
+            T=orig[i];P=np.eye(3)-np.outer(x,x)/rho**2
+            G=T@T.T;K=T@P@T.T;tar=z[i,1:3]@z[i,1:3].T
+            if np.linalg.eigvalsh(K)[0]<1e-8*np.linalg.eigvalsh(K)[-1]:continue
+            L=.5*P@T.T@np.linalg.solve(K,(tar-G)@np.linalg.solve(G,T))
+            a,s,b=np.linalg.svd(L,full_matrices=False);rows=[]
+            for k in range(2):
+                if s[k]<1e-12:continue
+                ax=np.cross(x,a[:,k]);ax/=np.linalg.norm(ax)
+                rows.append(dict(kind='shell-turn',center=x.tolist(),radius=float(wid),axis=ax.tolist(),
+                    angle_gradient=(2*s[k]*b[k]/np.linalg.norm(cp)).tolist(),mixture=.5,site=int(i),inward_shift=delta.tolist()))
+            if rows:
+                dirs.append(scale_rows(rows,float(Fraction(9,20)/max(Fraction(9,20),cap_lip(rows)))))
+                used.append(x)
+            if len(used)>=8:break
+    return dirs
+
+def move_reference_ball(registered,cylinder,r,field,output,paths,rejected):
+    from scipy.optimize import linprog
+    from scipy.sparse import csr_matrix
+    bodies=[json.loads(p.read_text()) for p in paths];prior=json.loads(rejected.read_text())
+    if prior['bank']:raise ValueError('a nonempty attained material map requires its actual coordinate reconstruction')
+    print('RETURNED TWO-SHEAR TRIALS AND FINITE PRICES',prior['history'],flush=True)
+    if [len(b['accepted_world_layers']) for b in bodies]!=[4,5,6,2,5]:raise ValueError('wrong actual initial movie')
+    independent=json.loads((paths[-1].parent/'fresh-time-and-material-peak-of-the-seventeenth-sphere-continuation.json').read_text())
+    iv=np.array(independent['values']);base=np.asarray(independent['sites'])
+    d0=np.asarray(json.loads((rejected.parent/'fresh-fifth-sphere-registered-spectrum-and-two-separate-physical-contact-nets.json').read_text()))
+    t0=np.asarray(prior['times']);t1=iv[np.argsort(iv[:,1:],axis=0)[-2:].ravel(),0];t2=d0[np.argmax(d0[:,1:5],axis=0),0]
+    ts=np.unique(np.r_[t0,t1,t2]);tw=np.unique(np.r_[ts,(ts[1::2]+ts[:-1:2][:len(ts[1::2])])/2])
+    def grid(n,m,a,b):
+        y,u=np.meshgrid(np.unique(np.r_[.0006,.002,.013,.028,.07,.124,.415,.624,.801,.976,.997,(np.arange(n)+a)/n]),(np.arange(m)+b)/m,indexing='ij')
+        return np.vstack((np.c_[y.ravel(),u.ravel()],[1.,0.]))
+    work=np.unique(np.vstack((base,grid(21,57,.759,.323))),axis=0)
+    def restored(t,q):
+        z=registered(float(t),q)
+        for b in bodies:
+            for a in b['accepted_world_layers']:z=interpolate_layer(z,t,b['times'],a)
+        return z
+    layers=[];events=[];path=Path(output)/'a-genuinely-variable-initial-ball-and-the-entire-fifth-sphere-movie.json'
+    def weights(t):
+        j=int(np.clip(np.searchsorted(ts,t,side='right')-1,0,len(ts)-2));a=(t-ts[j])/(ts[j+1]-ts[j])
+        return [(k,float(b)) for k,b in ((j,1-a),(j+1,a)) if b>0]
+    def scan(Z,tt,q):return zip(*[fast_contact(z,Z[0],r,cylinder(float(t),q)) for z,t in zip(Z,tt)])
+    Z=[restored(t,work) for t in tw];SS,Info=scan(Z,tw,work);SS=np.array(SS);peak=SS.max(0);start=peak.copy()
+    def save():
+        tmp=path.with_suffix('.partial');tmp.write_text(json.dumps(dict(times=ts.tolist(),tests=tw.tolist(),previous_joint_history=prior['history'],
+           accepted_world_layers=layers,initial_and_all_times=True,initial_peak=start.tolist(),peak=peak.tolist(),records=events),separators=(',',':')));tmp.replace(path)
+    save()
+    # Check both spatial derivatives of a finite radius-preserving rotation, on a known quadratic physical patch.
+    probe=dict(kind='shell-turn',axis=[.41,-.3,.87],inward_shift=[.04,-.02,.013],angle_gradient=[.31,.14,-.23],center=[.21,-.08,.4],radius=.37,mixture=.5)
+    def quadratic(y,u):
+        x=np.asarray(probe['center'])+np.array([.08+y,.035+u,-.041+.17*y*y+.4*y*u+.21*u*u])
+        return np.array([x,[1.,0.,.34*y+.4*u],[0.,1.,.4*y+.42*u],[0.,0.,.34],[0.,0.,.4],[0.,0.,.42]])[None]
+    J=shell_turn_jet(quadratic(0.,0.),probe)[0];h=1e-5;errors=[]
+    for d in range(2):
+        p=[0.,0.];p[d]=h;plus=shell_turn_jet(quadratic(*p),probe)[0];p[d]=-h;neg=shell_turn_jet(quadratic(*p),probe)[0]
+        for k,target in enumerate(([1,3,4],[2,4,5])[d]):errors.append(np.max(abs((plus[k]-neg[k])/(2*h)-J[target])))
+    if max(errors)>2.e-7:raise ArithmeticError(('initial displacement two-jet',errors))
+    print('COMPLETE FIFTH INITIAL METRIC LABILE, PREVIOUS PHYSICAL PEAKS',len(tw),len(work),peak.tolist(),max(errors),flush=True)
+    hot=[set() for t in tw]
+    for step in range(6):
+        i0=[int(np.searchsorted(tw,t)) for t in ts]
+        dirs=[shell_directions(Z[0],[Z[k] for k in i0],[Info[k] for k in i0],field,r,step)]
+        if not dirs[0]:raise ArithmeticError('no nondegenerate initial spherical tangent columns')
+        for j,k in enumerate(i0[1:],1):
+            ds=[]
+            for width in (.72+step*.12,1.52,2.25):
+                ds.extend([[d] for d in make_rows(Z[k],Info[k],field,r,False,width)])
+            ci=int(np.argmin(abs(work-np.asarray(Info[k]['where']['material'])).sum(1)))
+            ds+=slab_family(Z[k],Info[k],field,r,False,ci)
+            dirs.append([scale_rows(v,float(Fraction(9,20)/max(Fraction(9,20),cap_lip(v)))) for v in ds])
+        starts=np.r_[0,np.cumsum(list(map(len,dirs)))];nv=int(starts[-1]);R=[];C=[];D=[];rhs=[];e=1e-5
+        for k,t in enumerate(tw):
+            a=Info[k];ci=int(np.argmin(abs(work-np.asarray(a['where']['material'])).sum(1)))
+            ix=set(hot[k]);ix.add(ci)
+            for name in ('gram_error','focal','dscore'):ix.update(np.argsort(-a[name])[:28])
+            ix=np.array(sorted(ix));en=a['endpoint'][ix];sub=np.unique(np.r_[ix,en%len(work),ci]);ii=np.searchsorted(sub,ix)
+            sg=np.sign(((a['space'][en]-Z[k][ix,0])*a['N'][ix]).sum(1))
+            args=(a,ii,np.searchsorted(sub,en%len(work))+len(sub)*(en>=len(work)),sg,cylinder(float(t),work[[ci]]),[int(np.searchsorted(sub,ci))],r)
+            z=Z[k][sub];z0=Z[0][sub];base=active_signature(z,z0,*args);tags=np.repeat([0,1,2,3],[2*len(ix),2*len(ix),len(ix),1])
+            rows=len(rhs)+np.arange(len(base));rhs.extend(-base);R.extend(rows);C.extend(nv+tags);D.extend([-1.]*len(rows))
+            for j,b in dict([(0,0.),*weights(t)]).items():
+                for u,d in enumerate(dirs[j]):
+                    dz=b*displacement(z,d) if b else 0.;dz0=displacement(z0,d) if j==0 else 0.
+                    diff=(active_signature(z+e*dz,z0+e*dz0,*args)-active_signature(z-e*dz,z0-e*dz0,*args))/(2*e)
+                    nz=np.flatnonzero(diff);R.extend(rows[nz]);C.extend([int(starts[j])+u]*len(nz));D.extend(diff[nz])
+        for j,ds in enumerate(dirs):
+            R.extend([len(rhs)]*len(ds));C.extend(range(starts[j],starts[j+1]));D.extend([1.]*len(ds));rhs.append(.98)
+        mat=csr_matrix((D,(R,C)),shape=(len(rhs),nv+4))
+        w=np.array([1.,.7,.45,2.3])
+        lp=linprog(np.r_[np.full(nv,.00006),w],A_ub=mat,b_ub=rhs,bounds=[(0,1)]*nv+[(0,float(v+s)) for v,s in zip(peak,(.00055,.0005,.0005,.00003))],method='highs')
+        if not lp.success:events.append(dict(solver=lp.message));save();print('FULL FREE INITIAL CONE',lp.message,flush=True);break
+        groups=[[x for i,d in enumerate(ds) if lp.x[starts[j]+i]>1e-12 for x in scale_rows(d,float(lp.x[starts[j]+i]))] for j,ds in enumerate(dirs)]
+        if sum(Fraction.from_float(float(a['mixture'])) for a in groups[0])>1 or max(map(cap_lip,groups))>=Fraction(3,4):raise ArithmeticError('convex initial ball or physical invertibility')
+        shift=[sum(v*displacement(z,groups[j]) for j,v in weights(t)) for t,z in zip(tw,Z)];take=False
+        for h in (1.,.5,.25,.125,.0625,.03125):
+            trial=[z+h*d for z,d in zip(Z,shift)];S2,I2=scan(trial,tw,work);S2=np.array(S2);p=S2.max(0)
+            events.append(dict(step=step,h=h,peak=p.tolist(),initial_world=float(np.max(np.linalg.norm(h*shift[0][:,0],axis=1)))))
+            for k,a in enumerate(I2):
+                for nm in ('gram_error','focal','dscore'):hot[k].update(np.argsort(-a[nm])[:5].tolist())
+            if w@p>=w@peak-8e-7 or np.any(p>peak+np.array([.0006,.00055,.00055,.000034])):continue
+            layers.append(dict(times=ts.tolist(),knots=groups,gain=h));Z,SS,Info,peak=trial,S2,I2,p;take=True
+            print('ACTUAL CHANGED INITIAL SPHERE AND WHOLE NEW METRIC',len(layers),p.tolist(),events[-1]['initial_world'],flush=True);save();break
+        save()
+        if not take and step>0:break
+    test=grid(31,71,.891,.691);ts2=np.unique(np.r_[tw,(tw[:-1]+tw[1:])/2,.1739,.5971,.916]);zz=[]
+    for t in ts2:
+        z=restored(t,test)
+        for a in layers:z=interpolate_layer(z,t,ts,a)
+        zz.append(z)
+    vv,_=scan(zz,ts2,test);v=np.array(vv);np.savez_compressed(path.parent/'fresh-fixed-initial-pullback-and-two-focal-and-foot-signs.npz',times=ts2,peaks=v)
+    print('FRESH FULL GRAM AGAINST THE ATTAINED INITIAL METRIC',v.max(0).tolist(),flush=True)
