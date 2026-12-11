@@ -95,3 +95,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.644.** [One consecutive-coefficient ratio with an exact dyadic isometry, both native slopes and simultaneous horizontal congruences](results/R57-644.md). 两行相邻Taylor系数比U在2处缩放后为解析等距双射，在大惰性及分裂原位无需进位修正即有原斜率。R643同一簇可任分原位与横位、分别指定任意深度。G1失败迫使两约分分子公共平方素因子根基对数和的正规化下极限至少4。
 
 - **R57.645.** [Algebraic independence of the two full signed tables at polynomial indices, and of their consecutive ratios](results/R57-645.md). 用普通非单位层的精确Euler因子，在每个正整数进程证明原两行所有不同正增长多项式指标的矩、或相邻系数比，均与指标和独立代数指数联合代数无关。对比值的任一有界次代数关系，命中整数权数目一致有界。
+
+- **R57.646.** [Superpolynomial rational heights for almost all indices, including the moving prime tests](results/R57-646.md). 两行原比值的不同多项式指标作任意固定有理组合，只要真依赖比值，至X只有O(X^ε)个权的既约高度可低至X^A。证明用二进插值、均匀交点界和整数行列式。R643的整簇可同时保留。
