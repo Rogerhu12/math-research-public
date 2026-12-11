@@ -61,3 +61,5 @@
 - [R2067](results/R2067-two-times-constrain-every-material-metric-on-the-original-resonant-disk.md) Two independent original-sphere searches locate a same-point, two-time conflict of 1.008128 ppm for arbitrary choices of the material metric.
 
 - [R2071](results/R2071-directed-bounds-for-the-analytic-meridian-underneath-the-original-resonant-sphere.md) Directed residuals on 81 shoulder and 816 disk intervals bound the original analytic meridian, its inverse radius and its infinite polar tail.
+
+- [R2079](results/R2079-one-enclosed-two-time-polar-tangent-rules-out-a-one-ppm-centre-for-the-original-resonant-film.md) On the frozen R2106 section-two cap, an enclosed two-time material length quotient strictly exceeds 1.0010177 ppm for any reference metric.

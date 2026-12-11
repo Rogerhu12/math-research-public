@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 65261712b5313a1bdb3627dded2174b823582042
+Latest README comparison: 7877266a1f28a4005069d4b32450c2b28a8ae7f9
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/ad213e9e57aebe428becf530f48723ed466381ba/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -67,3 +67,5 @@ Latest README comparison: 65261712b5313a1bdb3627dded2174b823582042
 [R2067](results/R2067-two-times-constrain-every-material-metric-on-the-original-resonant-disk.md) Two independent original-sphere searches locate a same-point, two-time conflict of 1.008128 ppm for arbitrary choices of the material metric.
 
 [R2071](results/R2071-directed-bounds-for-the-analytic-meridian-underneath-the-original-resonant-sphere.md) Directed residuals on 81 shoulder and 816 disk intervals bound the original analytic meridian, its inverse radius and its infinite polar tail.
+
+[R2079](results/R2079-one-enclosed-two-time-polar-tangent-rules-out-a-one-ppm-centre-for-the-original-resonant-film.md) On the frozen R2106 section-two cap, an enclosed two-time material length quotient strictly exceeds 1.0010177 ppm for any reference metric.
