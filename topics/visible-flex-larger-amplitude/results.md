@@ -99,3 +99,5 @@
 - [R2122](results/R2122-separated-spatial-refinement-at-the-unchanged-initial-form.md) On six sections of R2118 the relative operator peaks fall on three nested spaces to .0194–.1032 ppm. The peaks move into the disk.
 
 - [R1972](results/R1972-both-balanced-shoulders-have-one-strict-latitude-second-form-chart.md) proves one strict angular second-form sign over both full balanced endpoint shoulders and interpolates Gauss with the actual waist data.
+
+- [R2126](results/R2126-two-more-fixed-metric-refinements-with-the-full-material-rim.md) R2118 fixed initial form now has five decreasing levels at six sections. Finest measured peaks are .0120–.0883 ppm, with growing second-derivative changes near time .40625.
