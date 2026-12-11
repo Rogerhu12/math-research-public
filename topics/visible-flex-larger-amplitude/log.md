@@ -315,3 +315,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 Astra-larger-6b811939-20261207 R1854. The two R1824 parents retain 38 and 48 steps. Two further 24-step allocations returned including the sparse conversion failure and the actual 17+7 restart. Neither complete metric passes.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1858. Signed endpoint quadrature and same-position spatial stencils on both R1824 Gaussian parents completed at all three levels with no fit replay.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1845. Diameter and hard rolling balls bound the initial mirror geodesic below its required terminal length for the raised saddle input, even with an asymmetric terminal shoulder.
