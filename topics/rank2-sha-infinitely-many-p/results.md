@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1958（The whole ramified anticyclotomic series from unramified torus periods of ordinary forms at fixed tame level）**。用全边界整测度和多线性格将389a1的整条分歧反圆周级数逐层接到真实无分歧角中央值。相邻高权角的两个完整中央L值比消去所有Petersson周期，其p进极限精确等于p^{2e−1}，其中e是原特征零零阶。[完整证明](results/R1958-the-whole-ramified-anticyclotomic-series-from-unramified-torus-periods-of-ordinary-forms-at-fixed-tame-level.md)。
+
 - **R1957（Three complete unramified central values with one period scale for the ordinary curve of conductor 389）**。固定389a1在单一普通升权特征形式上的三个完整中央L值，经同一Petersson标尺归一后，二次差的p²位给原二阶反圆周系数的平方；含分歧处球积分、两侧Euler及无穷处精确二项式。[完整证明](results/R1957-three-complete-unramified-central-values-with-one-period-scale-for-the-ordinary-curve-of-conductor-389.md)。
 
 - **R1956（One six-point Prym carries the full Mordell–Weil Kummer extension and the marked tame pairing）**。固定六个原 Mordell–Weil 标记给出循环 Prym 覆盖，其第一次同源 Selmer 群到四维标记商的核精确取回原 usual Sha[p]。在研究素处由长度二 Witt 截面及 Artin–Schreier 导子证明，固定五次未分歧扩域上的真实曲线点给出全部局部范数；同一覆盖的固定归一使辅助 Frobenius 椭圆因子直接读原驯配对。[完整证明](results/R1956-one-six-point-prym-carries-the-full-mordell-weil-kummer-extension-and-the-marked-tame-pairing.md)。

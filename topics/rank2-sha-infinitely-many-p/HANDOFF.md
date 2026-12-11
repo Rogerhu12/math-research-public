@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：95e6e1b5424d39ef32ae0f4f21b9d2b3c6fdb143
+最近读过的提交：1d58ccdddce3d1fa96cc337e6559b8bd13256b6a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 
 ## 新增数学结论
 
-### R1954：The tame Mordell–Weil pairing as the first variation of one elliptic Frobenius determinant
-
-同一固定四次曲线在全部有限扩域上的完整 Mellin 和，给出带分母与边界修正的驯 Mordell–Weil 配对。全部特征多项式的整群环关系与真实自相关给出参考列的明确模秩下界。[完整证明](results/R1954-the-tame-mordell-weil-pairing-as-the-first-variation-of-one-elliptic-frobenius-determinant.md)。
-
 ### R1955：Three unramified torus periods on one ordinary form of weight $p+1$ detecting the ramified quadratic moment
 
 固定秩二曲线389a1的首个分歧反圆周层由同一普通权p+1新形式的整圈无有限分歧Hecke角色周期恢复。整有限差分逐阶还原全部p个原系数模p，特别是三角周期的二阶差给原通常Sha主部有限的充分判据。[完整证明](results/R1955-three-unramified-torus-periods-on-one-ordinary-form-of-weight-p-plus-one-detecting-the-ramified-quadratic-moment.md)。
@@ -34,3 +30,7 @@
 ### R1957：Three complete unramified central values with one period scale for the ordinary curve of conductor 389
 
 固定389a1在单一普通升权特征形式上的三个完整中央L值，经同一Petersson标尺归一后，二次差的p²位给原二阶反圆周系数的平方；含分歧处球积分、两侧Euler及无穷处精确二项式。[完整证明](results/R1957-three-complete-unramified-central-values-with-one-period-scale-for-the-ordinary-curve-of-conductor-389.md)。
+
+### R1958：The whole ramified anticyclotomic series from unramified torus periods of ordinary forms at fixed tame level
+
+用全边界整测度和多线性格将389a1的整条分歧反圆周级数逐层接到真实无分歧角中央值。相邻高权角的两个完整中央L值比消去所有Petersson周期，其p进极限精确等于p^{2e−1}，其中e是原特征零零阶。[完整证明](results/R1958-the-whole-ramified-anticyclotomic-series-from-unramified-torus-periods-of-ordinary-forms-at-fixed-tame-level.md)。
