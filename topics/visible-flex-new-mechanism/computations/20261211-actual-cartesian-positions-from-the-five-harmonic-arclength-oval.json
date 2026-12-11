@@ -10,37 +10,27 @@
     0,
     0.008,
     0.019,
-    0.029,
     0.041,
     0.054727,
     0.063,
     0.078,
-    0.095,
     0.121,
     0.13492,
-    0.149,
     0.175,
     0.206,
     0.242,
     0.254166,
-    0.271,
     0.319,
     0.331482,
-    0.366,
     0.398,
-    0.437,
     0.479,
     0.505,
     0.565,
-    0.594,
     0.652,
-    0.691,
     0.743,
     0.83,
-    0.873,
     0.896,
     0.948,
-    0.962,
     0.98,
     1
   ],
@@ -69,47 +59,46 @@
   ],
   "schedule": [
     {
-      "steps": 32,
-      "angles": 101,
+      "steps": 38,
+      "angles": 70,
       "off": [
-        0.047,
-        0.326,
-        0.613,
-        0.909
+        0.053,
+        0.321,
+        0.648,
+        0.885
       ],
       "shift": 0.257,
-      "spec": 1.95,
-      "threshold": 0.0000018,
+      "spec": 1.91,
+      "threshold": 0.000027,
       "hinge": 0.005,
       "price": 26,
       "orient": 2.8,
-      "mu": 6e-10,
+      "mu": 4e-8,
       "bend": 3.5,
-      "focus": 0.974
+      "focus": 0.964
     },
     {
-      "steps": 61,
-      "angles": 131,
+      "steps": 62,
+      "angles": 94,
       "off": [
         0.012,
-        0.147,
-        0.31,
-        0.59,
-        0.763,
-        0.948
+        0.215,
+        0.492,
+        0.732,
+        0.951
       ],
       "shift": 0.724,
       "spec": 2.7,
-      "threshold": 4.5e-7,
+      "threshold": 0.000008,
       "hinge": 0.003,
       "price": 30,
       "orient": 3,
-      "mu": 3.1e-11,
+      "mu": 3.1e-9,
       "bend": 4.2,
-      "focus": 0.974
+      "focus": 0.969
     }
   ],
-  "continuation": "Transport the second complete paired solve exactly, including the 20+9 angular expansion, and refine both real end fields. Add physically active knots at the remaining high spectral and focal sites and through the broad outer spans. The free common tensor is still eliminated without approximating any of its entries.",
+  "continuation": "Cover every angle and radius of the refined physical endpoint pair using the same polar quotient, exact decimal shape parameters and binary64 controls. Test both material tensors at 7.5 ppm together with both complete tubes.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -123,7 +112,7 @@
   ],
   "first_motion": 0.004,
   "start_eta": 0,
-  "modes": 29,
+  "modes": 20,
   "xs": [
     0.455941323,
     0.35688209,
@@ -144,9 +133,7 @@
     2.85272,
     2.87533,
     0.04631351431,
-    2.19991413,
-    3.0929461514,
-    3.08799686
+    2.19991413
   ],
   "ys": [
     0.069749,
@@ -175,12 +162,9 @@
     0.078731,
     0.093953,
     0.13491953846,
-    0.5077835,
-    0.14349712,
-    0.14216831,
-    0.115546
+    0.5077835
   ],
-  "outer": 1.4875,
+  "outer": 1.4945,
   "speed_knots": [
     0,
     0.032,
@@ -247,7 +231,7 @@
     0.972,
     1
   ],
-  "odd_terms": 12,
+  "odd_terms": 9,
   "chunk": 380,
   "source_space": {
     "knots": [
@@ -256,19 +240,15 @@
       0.019,
       0.041,
       0.054727,
-      0.063,
       0.078,
       0.121,
-      0.13492,
       0.175,
-      0.206,
       0.242,
       0.254166,
       0.319,
       0.331482,
       0.398,
       0.479,
-      0.505,
       0.565,
       0.652,
       0.743,
@@ -278,7 +258,20 @@
       0.98,
       1
     ],
-    "modes": 20,
-    "odd_terms": 9
-  }
+    "modes": 13,
+    "odd_terms": 5
+  },
+  "limit": 0.0000075,
+  "passes": [
+    {
+      "panels": 512,
+      "order": 14,
+      "depth": 7
+    },
+    {
+      "panels": 2048,
+      "order": 12,
+      "depth": 9
+    }
+  ]
 }
