@@ -63,3 +63,5 @@
 - [R2071](results/R2071-directed-bounds-for-the-analytic-meridian-underneath-the-original-resonant-sphere.md) Directed residuals on 81 shoulder and 816 disk intervals bound the original analytic meridian, its inverse radius and its infinite polar tail.
 
 - [R2079](results/R2079-one-enclosed-two-time-polar-tangent-rules-out-a-one-ppm-centre-for-the-original-resonant-film.md) On the frozen R2106 section-two cap, an enclosed two-time material length quotient strictly exceeds 1.0010177 ppm for any reference metric.
+
+- [R2121](results/R2121-continuous-descent-on-one-metric-inside-the-thick-R2118-class.md) A geometric step bound and convex scalar minimizer preserve the R2118 diameter, both displacements, whole reach and one ppm for every real phase of every finite iterate. The chosen sampled objective decreases at nonstationary phases.
