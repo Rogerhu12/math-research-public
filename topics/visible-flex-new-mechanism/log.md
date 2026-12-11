@@ -588,3 +588,5 @@
 - 2026-12-11 23:02:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[新中盘非零奇首变](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#a-moving-center-with-a-nonzero-normalized-odd-bending) 固定奇首谐1.26161，联改中盘后首变训练峰.04192降到独网.00003613，实幅.001仍1.414ppm。已固定新中盘联解奇偶二阶。 为读回真实中心，在 .github/workflows/arclength-oval-direct-physical-positions.yml 换入末个中心与速度文件。
 
 - 2026-12-11 23:03:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十三盘一次整时十二次式](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#one-degree-twelve-polynomial-with-both-parity-equations) 217钟独网固定末中心价.00340090，另24057材点时界估.00337855；整时焦、柱尚未封。
+
+- 2026-12-11 23:09:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[37盘联解中心](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#a-coupled-center-and-the-36-physical-chords) 最后中心181钟谱.0026011，t=2/3焦1.01065。固定此新中心修复真实管。 在 notes 保留本线十三控前的问题索引。

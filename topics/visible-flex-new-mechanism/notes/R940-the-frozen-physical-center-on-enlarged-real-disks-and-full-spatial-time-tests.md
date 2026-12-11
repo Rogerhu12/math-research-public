@@ -211,3 +211,26 @@ On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.1
 On a separate spatial grid of 24057 sites the uniform-time conversion of [the polynomial criterion](../results/R940-sharp-temporal-cost-of-the-actual-marked-waist-and-a-cubic-position-remedy.md) with degree 12 uses 577 times. The finite spatial-site peak 0.0033713121644143307 gives the estimated full-time price 0.0033785458905078083. At each sampled spatial site take the lower and upper extreme eigenvalues of the squared focal matrix relative to the central form over all sampled times. Use the same norm conversion for this degree-$10d$ matrix and for the three scalar tests. Minimum resulting lower estimates are -0.060496580207788336 for the squared focal form, 0.08432120454355596 for divided height velocity, 0.17188412379452683 for the horizontal dot product and -31.222810983728408 for the squared cylinder test. A nonpositive lower estimate cannot certify that test. This uses floating-point evaluation, with no claim about the space between the sampled sites.
 
 The maximum over the local best relative directional differences is 6.64793e-9. The last finite free-comparison window is 0.00285208652 to 0.00285210652, with active pair sampled at 0.8101852 and 1.000000. The trial radius .2984 on the final field does not yet suffice for the observed initial diameter. Use the final controls as a new frozen-center input and retain both shoulder peaks for the spatial refinement.
+
+## A coupled center and the 36 physical chords
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/7619c336a6cb38e50cdd0fed92c1102faea3c927/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/7619c336a6cb38e50cdd0fed92c1102faea3c927/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48891961769. Continue from the released-waist controls at all 37 clocks. Use the near-focal derivatives and block Schur transform described in the two quintics experiment, now with 18 independent disks and 933 independent center variables. Use actual affine position interpolation between those poses, and include the derivative of the moving center in the generalized eigenvalues. The first and second saves therefore have different comparison metrics.
+
+Input annulus/half-1.npz SHA-256 948b227edd4d499f06328608a8f7dfef15378b783dbf426a8cf35b977634a749 from archive 16575715758 SHA-256 00d88a03c861b107dfcc8088794417e22ca0db66ae84c04c8d26d23fdf4742c5. archive 16578909487 SHA-256 3f3ce15210d3bf4f6eecd14d99bd97f3d8c9d0a529017bba8cf712fcbf5ac742. half-0.npz SHA-256 c0d8987c8db1bb846809043c330e4f6cc9a58e02f58da449a0f3fa9752b26a9e, half-1.npz SHA-256 1c39b01667ac4ae155ec97c3b52d9f97e5bd66e3b24b193a10bae34e751e1c71. 
+
+The following are finite samples. Here a block is the work between two penalty changes. The radius column is at the initial time only.
+
+|block|steps|peak|focal ratio|cylindrical margin|initial radius|
+|---:|---:|---:|---:|---:|---:|
+|1|481|0.00422561639|0.973225243|0.185893473|1.49281043|
+|2|560|0.00312225149|0.975341887|0.133511250|1.49206389|
+|3|550|0.00301030179|0.976722246|0.132104050|1.49210735|
+|4|568|0.00250678379|0.978485097|0.131481894|1.49179247|
+
+|saved stage|independent clocks|relative tensor peak|$(t,v,\phi)$|focal ratio|initial radius|end half-chord difference|penultimate difference|
+|---:|---:|---:|---|---:|---:|---:|---:|
+|0|181|0.00339611681|0.00000000, 0.0369520000, 0.219268325|1.03456127|1.49210633|0.898492147|0.893022515|
+|1|181|0.00260110309|0.00555555556, 0.0598550910, 0.206899850|1.01064747|1.49178880|0.898629020|0.893695542|
+
+On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.164472400, 0.689270376, 0.666666667)$. The minimum divided vertical speed is 0.0853160845, the minimum divided area is 0.656654361 and the minimum sampled cylinder margin is 0.129104604. 
+The maximum over the local best relative directional differences is 1.32863e-8. The last finite free-comparison window is 0.00233106889 to 0.00233108889, with active pair sampled at 0.000000 and 0.1944444. The last independent maximum occurs inside the first chord close to $v=.06$. The new focal excess at radius .2984 occurs near $t=2/3$, $v=.1644724$, $\phi=.68927038$. Using one fifth of the sampled initial radius (which gives the required radius from those samples by inversion symmetry) still leaves the sampled ratio above 1.010. This is not a certified improvement on the [earlier full tube](../results/R940-a-single-fixed-full-tensor-on-an-entire-thick-motion-by-physical-chords.md). The actual final center is retained for an independent correction with these extra locations.
