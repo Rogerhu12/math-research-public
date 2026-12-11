@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0bea293beb15ebaf7cd930ff9a5ec436ef66aa9e
+最近读过的提交：1a9cdaa92ed51c83a5370174da22a5f51af88f0e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -18,10 +18,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2055：The rational square at all split auxiliaries and unbounded residue orders at eighty-nine
-
-单分裂位 Yang 矩阵积分给精确因子 $s$，从两个互素辅助的射线域降出统一正有理数 $\kappa$，故 $\ell_s(Z_s)^2=-12d_0^2\kappa\,\#C(\mathbf F_s)[T^2]\mathcal L_s$。用 R1516 原 89 零主部和 Jaswal 一阶配对，可令三表的 89 阶赋值恰为 $h-e$，同时避开任意含扭固定有限代数数表的所有约化。尚未排除仅限有限素支撑。[完整证明](results/R2055-the-rational-square-at-all-split-auxiliaries-and-unbounded-residue-orders-at-eighty-nine.md)。
 
 ### R2056：A complementary diagonal for every nonzero angular residue
 
@@ -54,3 +50,7 @@
 ### R2063：The fixed linear symbol at eighty-nine and its full distribution on the central Galois group
 
 用 $s=19$ 的三元分裂壳证明 $\kappa$ 是 89 单位，以两导子全混合矩阵固定跨导子符号，得 $J_s=\lambda c_{89}(\alpha_s-1)H_s$ 全深等式。给定任意固定扩张，若其与扭点域的复合不包含完整五维 Heisenberg 除法塔（特别是相对 Lie 维数小于五），条件于任意有限层及两椭圆坐标后，原 $Z_s$ 仍在含固定开中心的陪集上均匀。[完整证明](results/R2063-the-fixed-linear-symbol-at-eighty-nine-and-its-full-distribution-on-the-central-galois-group.md)。
+
+### R2064：A fixed harmonic Jacobi series, two fully divisible rows, and simultaneous prime-power returns of the original tangent
+
+在真实固定谐 Jacobi 核取一个同时消去权二原行及其 Serre 导数的双极选点函数，原标记维持不变；行 p 与 2p+1 可不加 Hasse 修正而全部整除 p。全多项式的外分母逐行指数有界，任意权可把所有原生惯素的真实进位、Newton 加深与完整 Fourier–Hecke 列作同时整除。[完整证明](results/R2064-a-fixed-harmonic-jacobi-series-two-fully-divisible-rows-and-simultaneous-prime-power-returns-of-the-original-tangent.md)。
