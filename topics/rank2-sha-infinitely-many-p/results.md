@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1837（Actual inert auxiliary primes realizing the wild difference operators at two marked study places）**。惰性辅助素数同时指定两标记处的相反 Frobenius 和原下层 Artin。真实 Euler 因子在整条野行实现所需差分幂。[完整证明](results/R1837-actual-inert-auxiliary-primes-realizing-the-wild-difference-operators-at-two-marked-study-places.md)。
+
 - **R1836（Integral Frobenius rows of the old-marked orbit to arbitrary precision）**。在真实特征零除点提升上用 Greenberg 与 Witt 特征和，使整个分解群驯迹在任意预定精度取遍剩余域 Witt 向量。[完整证明](results/R1836-integral-frobenius-rows-of-the-old-marked-orbit-to-arbitrary-precision.md)。
 
 - **R1835（Prescribing the entire wild Frobenius row after an actual tame trace on both kinds of study prime）**。在整个分解群的驯部取迹后可指定整条野 Frobenius 剩余行，惯性时还可同时指定共轭理想的多个相邻作用。[完整证明](results/R1835-prescribing-the-entire-wild-frobenius-row-after-tracing-out-its-whole-tame-decomposition-group.md)。
