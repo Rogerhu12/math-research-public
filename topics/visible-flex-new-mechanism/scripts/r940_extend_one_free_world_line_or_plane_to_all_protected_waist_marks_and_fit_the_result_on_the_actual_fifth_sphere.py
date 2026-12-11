@@ -575,20 +575,33 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
         selected[1]=newaxes
         report['plane_axis_selected_against_true_chains_and_pointwise_unchanged_height']=axis_info
         checkpoint(report)
-    def clearance(z,z0):
+    def clearance(z,z0,sites=None):
         T=z[:,1:3];T0=z0[:,1:3];iv=np.linalg.inv(np.linalg.cholesky(T0@T0.swapaxes(1,2)));u=iv@T
-        gram=float(abs(np.linalg.eigvalsh(u@u.swapaxes(1,2))-1.).max())
+        spectrum=np.linalg.eigvalsh(u@u.swapaxes(1,2))-1.
+        gram=float(abs(spectrum).max())
         no=np.cross(T[:,0],T[:,1]);no/=np.linalg.norm(no,axis=1)[:,None]
         ii=np.einsum('nki,ni->nk',z[:,3:],no)[:,[0,1,1,2]].reshape(-1,2,2)
         h=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(1,2)))
-        focal=float(r*abs(np.linalg.eigvalsh(h@ii@h.swapaxes(1,2))).max())
+        curvature=r*np.linalg.eigvalsh(h@ii@h.swapaxes(1,2))
+        focal=float(abs(curvature).max())
+        if sites is not None:
+            for table in (spectrum,curvature):
+                sites.update(np.argsort(table[:,0])[:2].tolist());sites.update(np.argsort(table[:,-1])[-2:].tolist())
         B=z[:,0];allp=np.vstack((B,B*np.array([1.,1.,-1.])))
-        far=0.
+        far=0.;contacts=[]
         for i in range(0,len(B),80):
             d=allp[None]-B[i:i+80,None];sq=np.einsum('nki,nki->nk',d,d)
             dot=np.einsum('nki,ni->nk',d,no[i:i+80])
             price=np.divide(2*r*abs(dot),sq,out=np.zeros_like(sq),where=sq>1.e-12)
             far=max(far,float(price.max()))
+            if sites is not None:
+                signed=np.sign(dot)*price
+                for sign in (-1.,1.):
+                    a,b=np.unravel_index(np.argmax(sign*signed),signed.shape)
+                    contacts.append((float(sign*signed[a,b]),sign,i+int(a),int(b)%len(B)))
+        if sites is not None:
+            for sign in (-1.,1.):
+                for _,_,a,b in sorted([q for q in contacts if q[1]==sign],reverse=True)[:2]:sites.update((a,b))
         return np.array([gram,focal,far])
     def fit(plane,axes):
         normals=np.array(axes if len(axes)==len(times) else np.vstack((axes[0],axes)),float,copy=True)
@@ -721,20 +734,25 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
         if not np.isfinite(error) or error>2.e-5:
             row['unresolved']='actual directional position, velocity, or acceleration disagrees';checkpoint(report);continue
         checkpoint(report)
+        restoration=[]
         for scale in (1.,.5,.25,.125,.0625,.03125,.015625):
-            prices=[];cylinder=-np.inf
+            prices=[];cylinder=-np.inf;hotspots=[]
             z0,b0,_=saved[0];initial_actual=z0+b0@axis_controls(times,scale*C,normals,0.,plane)
             for t,(z,basis,S) in zip(times2,saved):
                 c=axis_controls(times,scale*C,normals,t,plane)
                 updated=z+basis@c
-                prices.append(clearance(updated,initial_actual))
+                sites=set();prices.append(clearance(updated,initial_actual,sites))
                 # The ambient correction vanishes on the entire cylinder, so the old
                 # waist object supplies exactly the cylinder of the updated world.
                 direct=S.price(updated[inside],np.zeros((*updated[inside].shape,0)))[0]
                 cylinder=max(cylinder,float(direct.max()))
+                actual_indices=np.flatnonzero(inside)
+                for signed in direct:sites.update(actual_indices[np.argsort(signed)[-2:]].tolist())
+                hotspots.extend([float(t),*(mesh[i].tolist() if i<len(mesh) else [1.,0.])] for i in sorted(sites))
             peak=np.max(prices,axis=0);old=baseline.max(axis=0)
             row['trials'].append(dict(factor=scale,independent_gram_focus_cap_chords=peak.tolist(),
-                                      new_cylinder= cylinder,parent_cylinder=parent_cylinder))
+                                      new_cylinder=cylinder,parent_cylinder=parent_cylinder,
+                                      true_material_hotspots=hotspots))
             path_ok=True
             if plane==2 and paths is not None:
                 fresh=[];parent_peak=[]
@@ -747,11 +765,24 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
                     path_ok=max(fresh)<=max(0.,max(parent_peak))+1.e-6
                     row['trials'][-1]['selected_actual_path_excess']=[float(max(fresh)),float(max(parent_peak))]
                     row['trials'][-1]['path_improved_or_equal_to_tolerance']=bool(path_ok)
+            before=np.r_[old[0],np.maximum(0.,old[1:]-1.),max(0.,parent_cylinder)]
+            after=np.r_[peak[0],np.maximum(0.,peak[1:]-1.),max(0.,cylinder)]
+            weights=np.array([1.,1.4,1.5,1.5])
+            # A physical restoration can improve an already violated geometric
+            # bound while slightly raising another construction residual.
+            if (np.any(before[1:]>0.) and np.any(after[1:]<before[1:]-1.e-6) and
+                    np.all(after[1:][before[1:]==0.]<=1.e-7) and (after-before)@weights < -1.e-6):
+                restoration.append((float(after@weights),scale))
             if peak[0]<old[0]-1.e-7 and peak[1]<=old[1]+1.e-5 and peak[2]<=old[2]+1.e-5 and cylinder<=parent_cylinder+1.e-5:
                 row['accepted_real_factor']=scale
                 row['new_world_requires_continuous_spatial_and_temporal_geometry']=True
                 print('ACCEPTED PHYSICAL SPATIAL FIELD',key,scale,peak.tolist(),cylinder,flush=True)
                 break
+        if 'accepted_real_factor' not in row and restoration:
+            merit,scale=min(restoration)
+            row.update(accepted_real_factor=scale,independent_geometric_restoration=True,
+                       independent_combined_measure=merit,new_world_requires_continuous_spatial_and_temporal_geometry=True)
+            print('ATTAINED GEOMETRIC RESTORATION IN THE ACTUAL WORLD',key,scale,merit,flush=True)
         checkpoint(report)
     return report
 
@@ -1062,7 +1093,14 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
     keep={}
     for t,a,b in rec['kept']:
         if a<1:keep.setdefault(float(t),set()).add((a,b))
-    times2=np.unique(np.r_[np.linspace(0,1,33),TIMES,tab['time']])
+    attained_trial=next(q for q in info[name]['trials'] if q['factor']==factor)
+    for t,a,b in attained_trial.get('true_material_hotspots',[]):
+        if a<1:
+            # The exchange table uses registered material coordinates. The inherited
+            # audit uses the chart before the time-dependent material map.
+            y0,v0=bank.inverse(np.array([a]),np.array([b]),at(float(t),new.F.mc))
+            keep.setdefault(float(t),set()).add((float(y0[0]),float(v0[0])))
+    times2=np.unique(np.r_[np.linspace(0,1,33),TIMES,tab['time'],list(keep)])
     measured=audit.aggregate(np.zeros_like(np.asarray(h['world_coefficients'])),times2,graph,energy,keep,True,19)
     yv,uv=np.meshgrid(np.unique(np.r_[.00045,.006,.018,.055,.13,.177,.33,.695,.89,.979,.997,(np.arange(55)+.387)/55]),
                       (np.arange(171)+.267)/171,indexing='ij')
