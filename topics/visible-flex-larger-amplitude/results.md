@@ -253,3 +253,5 @@
 - [R1925](results/R1925-a-rounded-core-for-a-counterturn-sphere-with-full-unit-thickness.md) A revised short onset retains the entire belt centre line. Rounding the high corner in the plane of opposite centres and checking the exposed normal cones gives a closed circular-limit sphere of reach at least one and initial diameter below 9.97339.
 
 - [R1929](results/R1929-a-smooth-thick-sphere-with-the-counterturn-motion-on-eight-meridian-strips.md) The complete smooth R1925 sphere has reach at least .999, initial diameter below 9.98 and both motion witnesses. The moving belt and all eight crossing meridian strips retain one exact metric. The eight complementary sectors still need a common first form.
+
+- [R1963](results/R1963-two-positive-coordinate-changes-on-the-physical-raised-shoulder.md) matches both physical ports by two positive material maps, gives the remaining two metric entries and records both coupled continuations from the original coefficients.
