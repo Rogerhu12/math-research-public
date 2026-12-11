@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e17f40761add0b4b674a2cf151f58184c49d6bd1
+最近读过的提交：ca6343a934a9df97ecb87940bd6d6b408b2799fa
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1848：One integral quaternary shell at p times q squared and the exact number at every direction
-
-单个整四元式表示研究素数乘辅助素数平方即参数化所有方向的原项，各方向都有同一线性计数主项且零根至多去掉十二个带符号向量。[完整证明](results/R1848-one-integral-quaternary-shell-at-p-times-q-squared-and-the-exact-number-at-every-direction.md)。
 
 ### R1849：Full four-dimensional span at one arbitrarily prescribed large prime in a fixed progression
 
@@ -55,3 +51,7 @@
 ### R1856：Detecting moving Hecke polynomials on one prescribed solvable Frobenius class
 
 对有界次数的移动 Hecke 多项式，最高匹配的非复乘谱分量在指定可解 Frobenius 类内给正比例素指标命中。[完整证明](results/R1856-detecting-moving-hecke-polynomials-on-one-prescribed-solvable-frobenius-class.md)。
+
+### R1857：Algebraic contact and every Cartier component of the original normalized division inverse
+
+全连通核的归一逆差分在每层每个 Cartier 分量超越，并给代数接触阶和筒内真单位的统一深度估计。[完整证明](results/R1857-algebraic-approximation-on-the-full-connected-division-schemes-and-the-cartier-trace-of-the-marked-inverse.md)。

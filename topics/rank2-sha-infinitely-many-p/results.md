@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1857（Algebraic contact and every Cartier component of the original normalized division inverse）**。全连通核的归一逆差分在每层每个 Cartier 分量超越，并给代数接触阶和筒内真单位的统一深度估计。[完整证明](results/R1857-algebraic-approximation-on-the-full-connected-division-schemes-and-the-cartier-trace-of-the-marked-inverse.md)。
+
 - **R1856（Detecting moving Hecke polynomials on one prescribed solvable Frobenius class）**。对有界次数的移动 Hecke 多项式，最高匹配的非复乘谱分量在指定可解 Frobenius 类内给正比例素指标命中。[完整证明](results/R1856-detecting-moving-hecke-polynomials-on-one-prescribed-solvable-frobenius-class.md)。
 
 - **R1855（Fixed prime tests and the Hecke spectrum of two weight-three square classes）**。在指定进度可同时使固定谱的辅助 Hecke 作用可逆，并用预先固定的有限组素指标检测完整权三级数。[完整证明](results/R1855-fixed-prime-tests-and-the-hecke-spectrum-of-two-weight-three-square-classes.md)。
