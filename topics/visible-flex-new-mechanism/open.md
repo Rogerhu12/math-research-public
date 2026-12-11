@@ -62,6 +62,8 @@
 
 行134首次积分的两界仅属P²辅助物。真母已用Cholesky(P)重积，及[角窗](results/R940-the-complete-five-direction-postaffine-correction-of-the-quarter-torus-returns-to-its-physical-Cholesky-parent.md)给任配准误差>.01128783、同伦误差>.05161976814，见[更正的输入和界](results/R940-the-affinity-of-intrinsic-and-canonical-flat-area-is-an-unmarked-quantitative-obstruction-for-every-torus-movie.md)为准。
 
+[第二环连续三场](<results/R940-a-time-dependent-combination-of-three-physical-fields-restores-the-focal-window-and-lowers-the-held-tensor-peak-on-the-second-torus.md>)实修已知焦峰，668时全张量峰.335562849，需整时空验证并继续降低固定靶误差。[75段两端均改的环面](<results/R940-a-second-physical-conformal-change-of-the-equal-period-torus-has-explicit-harmonic-moment-responses-and-global-motion-budgets.md>)在同周期、同面积下仍有严格端模差，误差>45.9296 ppm；非共形改形同时计价两周期、亲和、两波、完整谱及几何。
+
 ## 共同完成门
 
 任一路都必须在同一对象上取得完整共同g、全时厚度、同一时刻的材料幅与像改变。随后固定g/参数/材料钟/时段，做独立空间和时间精化并控制全部未采点，连续两号法球余量与覆盖误全部付清。最后实际网格与复现文件按README验收。预算、环境故障或某分支失败都不是停点，保留回执并改输入继续。
