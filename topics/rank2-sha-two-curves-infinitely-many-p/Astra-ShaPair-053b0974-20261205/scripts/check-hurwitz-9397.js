@@ -99,6 +99,9 @@ function actualTopHurwitz(p,d,P) {
 }
 const p=9397,r=makeRing(p),a=[[3,-2],[5,-8]].map(z=>traceRows(r,...z,137)),orig=a.flat().map(row=>row.slice()),e=echelon(r,a,137);
 if(a[0].length!==177||a[1].length!==24||e.rank!==137||e.res||e.free.join(',')!=='136'||orig.some(row=>row.reduce((y,c,j)=>r.mod(y+r.mul(c,e.sol[j])),0)!==0))throw Error('trace system');
+for (const [a0,b0,x,y] of [[3,-2,8901001,87752678],[5,-8,35981282,48046985]]) {
+ if(r.mul(y,y)!==r.mod(r.mul(r.mul(x,x),x)-x)||r.gauss(a0,b0,{x,y}).t!==0)throw Error("generator");
+}
 if(r.pts.length+1!==9256)throw Error('point count');
 for(let t=2;t*t<=p;t++)if(p%t===0)throw Error('composite');
 if(r.mul(r.I,r.I)!==r.N-1)throw Error('square root');
