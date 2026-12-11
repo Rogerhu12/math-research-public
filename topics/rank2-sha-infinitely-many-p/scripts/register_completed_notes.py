@@ -451,7 +451,10 @@ for item in request.get("entries", []):
             raise ValueError("unexpected handoff headings")
         before, body = overview.split(start)
         body, after = body.split(end)
-        if focus["previous"].strip() != body.strip():
+        import hashlib
+        raw = body.strip().encode()
+        digest = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
+        if focus["previous_blob"] != digest:
             raise ValueError("handoff overview changed; retain the other researcher's text")
         fresh = before + start + "\n" + focus["overview"].strip() + "\n\n"
         if len(fresh.encode()) > 8250 or revision_line.search(focus["overview"]):
