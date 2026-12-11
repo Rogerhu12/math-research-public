@@ -1,0 +1,8 @@
+{
+  "source_commit": "14068204ee0906c9ea049653a564cbb171e58099",
+  "retained_current_manifest": "results/runs/48629177886/extension-1-H040-return105-644-coordinates-on-six-positive-material-windows/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3632,
+  "tracked_directory_before_bytes": 199611640,
+  "registry_sha256": "635dc3ff3d96ac93af95e5fceb01de07dbcca712bb20eef0dd0f212e97d04632"
+}
