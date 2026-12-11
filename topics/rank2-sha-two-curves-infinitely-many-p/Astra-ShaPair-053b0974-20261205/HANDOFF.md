@@ -62,6 +62,10 @@ R558–559 分裂的单素数二次反圆分矩足以逐个 q 检出原主部为
 
 [全证](results/R57-564.md)。当新增分裂素数没有 q 局部不变量时，反圆分比值方向的中心值群环元在完整整群环上等于一个单位乘交替矩阵 Pfaffian 的平方。增广余核就是原通常 Selmer 对偶，令一变量为一与删去该素数相容。
 
+## R565 — 任意深度下可逆的反圆分剩余一阶矩阵
+
+[全证](results/R57-565.md)。给任意 b，能以正密度选 r≡1 mod 4qᵇ，使原 q 分点上 Frobenius 为负一，且整个剩余 Selmer 群的一阶变形配对可逆。对称的 CM 局部配对经交换子给任意交替矩阵，不需提升剩余类。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -70,6 +74,6 @@ R558–559 分裂的单素数二次反圆分矩足以逐个 q 检出原主部为
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：给任意深度选择一个新的分裂方向，使其剩余交替一阶矩阵可逆。
+下一步：在截断整环中消去这个一阶方向的 Pfaffian，取回原一次矩在全部精度下的整除界。
 
-最近读点：3eff6414935c75c84f0ffc3e7fe52f3d8a6e4328
+最近读点：e68b68c2287d207d62ccc6dc93c1a0305ec2ae0d
