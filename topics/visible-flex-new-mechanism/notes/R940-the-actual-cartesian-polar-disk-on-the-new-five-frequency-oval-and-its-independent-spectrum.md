@@ -133,3 +133,18 @@ After 98 steps the refined maximum is at $v=.13491953846$, $\phi=.04631351431$. 
 This gives two changed real ends, with neither the intervening motion nor fixed-data convergence established. The change of $K_p$ precludes counting this optimization as refinement of a fixed solution. The plateau in the last steps requires changes to the spatial space and the small residual costs of the inequality penalties.
 
 Archive 16550765289 SHA-256 b353fe7d21aed09ab6571e821f97233611a05c7d25b39fa485ea7768b7dc535d. Stage 0 and 1 NPZ SHA-256 3b1fbcd6a3e8057294ad09376a44ee2cd655b9ed70c4b3fcfd1f5cb4d7fe1f08 and c30e907b5c63c16cc2d5fe877a22bb253c3b41c03dcea3772c02194f05e876f4 respectively.
+
+## Refined parity and four inserted knots on the paired equations
+
+[The second physical pair calculation](https://github.com/Rogerhu12/math-research-public/blob/9cbf4a22b3c27c9c20f6d08506747f0920bbac42/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/9cbf4a22b3c27c9c20f6d08506747f0920bbac42/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48835114147 inserted knots .063, .13492, .206, .505 in every old Cartesian radial field. Quintic knot insertion is made with all six vanishing endpoint coefficients in place. Only afterwards are these coefficients removed and both parities zero-padded to 21 and 9 modes per coordinate respectively. This continues the same two 98-step physical maps at input. It does not hold the subsequent common metric fixed.
+
+The new spaces have 4,342 variables. Small-step directional tests gave relative discrepancies below $9.71\cdot10^{-10}$ and $5.05\cdot10^{-9}$. I reduced the smoothing of inactive geometric constraints because the old nonzero residual could dominate the metric objective at this scale.
+
+| additional steps | test peak, ppm | refined peak, ppm | refined RMS, ppm | maximum scaled curvature | end gap |
+|---:|---:|---:|---:|---:|---:|
+|38|9.76733|9.85803|1.76138|.955547|.90204913|
+|100|6.78084|6.58099|1.14509|.963286|.90189488|
+
+For the final fields, $K_p=.92624878$, maximum sampled initial radius 1.48721994, minimum cylindrical support .22630283 and minimum scaled vertical derivative .44626866 on the second verification grid. The first test peak is at $v=.14349712$, angle 3.09294615 and the second at $v=.14216831$, angle 3.08799686. Their order is another reason to check the entire domain. All simultaneous statements still concern just the two ends.
+
+Archive 16554000457 SHA-256 ef8d6e1cbb6f8d371f8b03587f112f7229304c1b840d94e747c4de518089376f. pair-0.npz SHA-256 0d25cdf63ab7725b6986ffb369d5188de8b90f0c3f1604c2f9acb17ae1590967, pair-1.npz SHA-256 bb83622c6c4da25f8b43f4084983b01cb5c1fa36fb1ded679b4c5f9674c45dd7.
