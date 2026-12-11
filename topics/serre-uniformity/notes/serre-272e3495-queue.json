@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-recovering-the-original-local-classes-with-a-small-product-of-auxiliary-primes",
+  "summary": "只用乘积对数 O(p log p) 的辅助素数和相应标记约化，恢复任意分母下全部通过极点检验方向的 p 局部类，含不正则方向。整点及固定一般 j₀ 用一个 ℓ≡1 mod p、ℓ≤(3+2/(p−1))^{(p−1)/2} 就至多余两个提升。另一组乘积同界的素数只留 ≤(p−3)/6 对歧义，任意分母单用后一组至多余 p/3 个提升。",
+  "gap": "这些检验仍依赖原标记约化，须排除同一原点在各辅助处都给出相容值。",
+  "more": "针对残余标记不能由 j 决定的情形，考察同一批小素数上局部数据的联合限制。",
+  "msg": "recover even irregular local classes from bounded auxiliary supports and separate lift digits"
+ }
+]
