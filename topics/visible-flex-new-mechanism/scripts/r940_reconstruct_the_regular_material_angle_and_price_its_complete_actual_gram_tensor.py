@@ -119,8 +119,15 @@ def analytic_audit():
     Xuu=-l*l*X
     class G:
         def jets(self,h):return np.stack([X,Xa,Xu,Xaa,Xau,Xuu]),None,None
+    class Reverse:
+        def __call__(self,r,order=0):return np.zeros((len(r),0))
     class P:
-        cfg={}
+        cfg={"start_K":1.}
+        z=1.
+        K=1.
+        unit_delta=-np.ones(len(u))
+        pole_mask=np.zeros(len(u),dtype=bool)
+        reverse_spline=Reverse()
         g=G()
         base=np.stack([z,0*u,l*rr,0*u,0*u,-l*l*z])
         unit=np.zeros((6,len(u)))
