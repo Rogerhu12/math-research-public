@@ -1,0 +1,178 @@
+name: Develop signed Darboux heights across the curvature transition on the true assembled sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-signed-darboux-on-the-woven-whole-sphere.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  develop:
+    name: Signed full-disk recovery with boundary level ${{ matrix.level }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        level: ["0","1"]
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      SECTION: "0"
+      WORD: "0"
+      PART: waist
+      LEVEL: ${{ matrix.level }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=56dce64b7956931aa325ba94ae87171e2454a050
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48807783067
+          github-token: ${{ github.token }}
+          name: clock-resonant-0.25-48807783067
+          path: ${{ runner.temp }}/weave
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48810991611
+          github-token: ${{ github.token }}
+          name: woven-higher-sections-17-48810991611
+          path: ${{ runner.temp }}/weave
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48814019358
+          github-token: ${{ github.token }}
+          name: joint-resonant-projection-1-48814019358
+          path: ${{ runner.temp }}/weave
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48815371236
+          github-token: ${{ github.token }}
+          name: woven-true-disk-0-48815371236
+          path: ${{ runner.temp }}/weave
+      - name: Solve the signed Darboux equation on the true initial disk
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/weave"
+          echo '2e5a43c627f1bf25e0207525e9a30828af170440c7a80dcb31adee1442d292ea  recover_cap.py' | sha256sum -c -
+          echo '951a7c0d1a62ae20c393c8832292d0f347dab0a4c0a8b8fa8642ee4bae41c26a  integrated.npz' | sha256sum -c -
+          echo 'e0a0a4d10d897367a7166c729fbb65fff3e609f274dc296563fb13d952247273  projection.py' | sha256sum -c -
+          echo '12fd68ce3020335036b757eed8ab35c9df784f43e08f5e3f7392f487ac80ec4d  weave-state.npz' | sha256sum -c -
+          python -m pip install --quiet 'python-flint==0.8.0' 'sympy==1.14.0' 'numpy==2.2.6' 'scipy==1.15.3' 'jax[cpu]==0.4.38'
+          cat > signed_disk.py <<'SIGNED_SOURCE'
+          """Darboux height across the measured sign-changing curvature of the actual fixed high-order reference."""
+          import json,os
+          from pathlib import Path
+          import numpy as np
+          from scipy.linalg import lstsq
+          import recover_cap as d
+          import projection as pr
+          import weave as w
+          import coupled as c
+          from coupled import geom
+          import intrinsic_clock as k
+          
+          class Signed(d.Disk):
+              def __init__(self,y,nq,j,m):
+                  super().__init__(y,nq,j,m)
+                  self.den=np.sqrt(self.KD**2+(.10*self.det)**2).ravel()
+                  # The fine job also admits nonconstant height data on the true outer rim.
+                  if not free or m<2:return
+                  rr=y[:,None];a=self.q[None,:];extras=[[] for _ in self.b]
+                  for mm in range(2,m+1,2):
+                      co=np.cos(mm*a);si=np.sin(mm*a)
+                      u=mm*rr**(mm-1)*co/geom.R;v=-mm*rr**(mm-1)*si/geom.R
+                      h=mm*(mm-1)*rr**(mm-2)/geom.R**2
+                      physical=[rr**mm*co,u,v,h*co,-h*si,-h*co]
+                      cov=physical[:3]+[b-gu*u-gv*v for b,gu,gv in zip(physical[3:],self.Ru,self.Rv)]
+                      for ix,b in enumerate(cov):extras[ix].append(b.ravel())
+                  self.b=[np.column_stack([old,*extra]) for old,extra in zip(self.b,extras)]
+              def res(self,base,z,linear=False):
+                  h,u,v,a,b,j=self.fields(base,z)
+                  U=(self.v.ravel()*u-self.f.ravel()*v)/self.det.ravel()
+                  V=(self.e.ravel()*v-self.f.ravel()*u)/self.det.ravel()
+                  gap=1-u*U-v*V;kd=self.KD.ravel()
+                  r=(a*j-b*b-kd*gap)/self.den
+                  jac=None
+                  if linear:
+                      jac=(j[:,None]*self.b[3]-2*b[:,None]*self.b[4]+a[:,None]*self.b[5]
+                           +2*kd[:,None]*(U[:,None]*self.b[1]+V[:,None]*self.b[2]))/self.den[:,None]
+                  return r,[float(gap.min())],jac
+              def solve(self,t,z):
+                  base,_=self.b0(t);history=[]
+                  for step in range(9):
+                      r,guard,J=self.res(base,z,True);value=float(np.linalg.norm(r))
+                      history.append([float(np.max(abs(r))),value,*guard])
+                      if guard[0]<=0:return z,history,'vertical graph guard'
+                      if value<2.e-13:return z,history,'tolerance'
+                      scale=np.maximum(np.linalg.norm(J,axis=0),1.e-12)
+                      # One Tikhonov term is applied to the proposed correction, not to the supplied heights.
+                      mat=np.vstack([J/scale,1.e-6*np.eye(len(z))])
+                      rhs=np.r_[-r,np.zeros(len(z))]
+                      delta=lstsq(mat,rhs,cond=3.e-12,lapack_driver='gelsy')[0]/scale
+                      for f in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125):
+                          rr,gg,_=self.res(base,z+f*delta)
+                          if gg[0]>1.e-7 and np.linalg.norm(rr)<value*(1-1e-13):
+                              z=z+f*delta;break
+                      else:return z,history,'stationary'
+                  return z,history,'complete'
+          
+          if __name__=='__main__':
+              free=bool(int(os.environ['LEVEL']));d.Disk=Signed
+              # Restore the complete original protocol and change only its ellipticity-specific screen.
+              import inspect
+              src=inspect.getsource(d.run)
+              old="if train.KD.min()<=0 or train.nzmin<=0:"
+              assert src.count(old)==1
+              src=src.replace(old,"if train.nzmin<=0:")
+              key="for t in tnodes[1:]:"
+              assert src.count(key)==1
+              src=src.replace(key,'''K=train.KD/train.det
+              iy,iq=np.unravel_index(np.argmin(K),K.shape)
+              log('signed-initial',worst_y=float(y[iy]),worst_q=float(train.q[iq]),min_K=float(K[iy,iq]),
+                  max_K=float(K.max()),radial_max=K.max(axis=1).tolist(),radial_min=K.min(axis=1).tolist(),
+                  radii=y.tolist(),negative_nodes=int(np.sum(K<0)),total_nodes=int(K.size),free_rim=bool(int(os.environ['LEVEL'])))
+              for t in tnodes[1:]:''')
+              exec(src,d.__dict__)
+              pr.parents=[[16528661007,"5ee1399478ecc0c46de4f8015d30be17c42d5b2e3c0578e37a88478a78430efa"],[16528416648,"eb50233ea36aa09f90ca2f561bf2f144c597ad9cd6902c77555887e6162df25e"],[16527098218,"72bdd9ea656c554620934673138f01f3dea1e117760568c34deb1fef768a9850"],[16528385831,"f4741ab6ae56329f3b7f59c745db587d44edaa69dfa73ee7ccb68c7bd0a9cba2"]]
+              pr.seedclock=pr.setup()
+              save=np.load('integrated.npz',allow_pickle=False)
+              d.knots=save['times'];d.ctrl=save['coeff'];d.radial=int(save['rad']);d.mmax=int(save['m'])
+              d.rows=[]
+              d.run(int(free))
+          SIGNED_SOURCE
+          rm -f polar-heights.npz polar-recovery.json
+          python -u signed_disk.py
+          wc -c signed_disk.py polar-heights.npz polar-recovery.json
+          sha256sum signed_disk.py polar-heights.npz polar-recovery.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: signed-darboux-closed-${{ matrix.level }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/weave/signed_disk.py
+            ${{ runner.temp }}/weave/polar-heights.npz
+            ${{ runner.temp }}/weave/polar-recovery.json
