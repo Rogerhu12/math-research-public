@@ -275,3 +275,5 @@
 - [R2277](results/R2277-a-quantitative-reach-budget-for-arbitrary-spatial-perturbations-of-the-fourth-level-sphere.md) The fourth-level sphere admits explicit uniform displacement and first and second covariant derivative budgets preserving whole-time reach and all three metric inequalities for arbitrary material perturbations.
 
 - [R2166](results/R2166-joint-initial-designs-with-the-full-rim-product.md) Four to fourteen locked sections per design give independent peaks from .43574 to 1.15676 ppb. All three larger time sets peak outside the four original clocks. The references differ between rows.
+
+- [R2068](results/R2068-an-exact-complete-balanced-cap-at-the-central-repaired-heights.md) proves full exact embedded polar disks for every time from t30 to t32 on the prescribed changed heights. A four-region directed proof including the pole certifies a strict Darboux barrier with gradient gap above .02537.

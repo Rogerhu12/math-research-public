@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: f1be6649689ee04572487ac73db43d3c06af1bfc
+Latest README comparison: fb8ac7204eb2d0e8e6adf30a3fc62b7e569d42e1
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/372a05776ffe94e453597af3a6ead6a88f93a844/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. Enclose this selected movie and solve at higher spatial and temporal resolutions to the actual solver tolerance. Use scripts/r2142, scripts/r2146, scripts/r2150 and R2167. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -25,3 +25,5 @@ Latest README comparison: f1be6649689ee04572487ac73db43d3c06af1bfc
 [R2277](results/R2277-a-quantitative-reach-budget-for-arbitrary-spatial-perturbations-of-the-fourth-level-sphere.md) The fourth-level sphere admits explicit uniform displacement and first and second covariant derivative budgets preserving whole-time reach and all three metric inequalities for arbitrary material perturbations.
 
 [R2166](results/R2166-joint-initial-designs-with-the-full-rim-product.md) Four to fourteen locked sections per design give independent peaks from .43574 to 1.15676 ppb. All three larger time sets peak outside the four original clocks. The references differ between rows.
+
+[R2068](results/R2068-an-exact-complete-balanced-cap-at-the-central-repaired-heights.md) proves full exact embedded polar disks for every time from t30 to t32 on the prescribed changed heights. A four-region directed proof including the pole certifies a strict Darboux barrier with gradient gap above .02537.

@@ -335,3 +335,5 @@
 2026-12-11 22:40 UTC Astra-larger-6b811939-20261207 R2277. Derived explicit full-surface reach and metric bounds for perturbation fields in the current physical metric. Apply the flat-chart conversion to the signed spline derivatives. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 22:41 UTC Astra-larger-6b811939-20261207 R2166. Run the free-coupled-shoulder joint fit with the full positive Schur product. Rebuild designs 2 and 4 separately for out-of-sample time tests. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 22:41 UTC Astra-larger-6b811939-20261207 R2068. Proved the exact full polar disk throughout the corrected t30–t32 slab using 254,141 accepted space-time leaves (run 48886682940); the mixed annulus remains open. Continue the whole metric and tube checks on the current physical inputs.
