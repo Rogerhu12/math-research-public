@@ -393,3 +393,5 @@
 - [真42步闭球任配准误差严格大于0.0037](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#every-unmarked-registration-of-the-complete-two-integral-sphere-has-error-greater-than-00037)。不钉任何标，整域面积协方差轨道W₁>.07128279；即使任取共同g及反向/保向登记，.0037也迫W₁<.0652100。原整族双积分、全管和双宏仍真；继续改实体，不单调旧材钟。
 
 - R940 已证明 [对角反射半路径](results/R940-an-oblique-reflection-half-path-retains-anisotropy-and-can-exchange-extreme-waist-radii.md) 镜向可交换任意两腰标，中心可留斜一谐波和非脐极。任一末段腰谐波在变时，两个明定内时至少一个兼得两项位移。
+
+- R940 已证明 [第三对闭球全域3.25ppm](results/R940-a-third-pair-of-thick-marked-spheres-has-a-complete-common-tensor-within-three-and-a-quarter-ppm.md) 356172叶无余，D₀<2.989、两端管≥.299、两号材签>.89992111275、去标异像。已接整时管增厚及实际面积修正。
