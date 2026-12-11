@@ -5,7 +5,7 @@
   "start_K": -0.25,
   "pole_curvature": 1.4904758947841807,
   "length": 2.285732426255858,
-  "R": 0.29865,
+  "R": 0.2984,
   "knots": [
     0,
     0.008,
@@ -123,7 +123,7 @@
       ]
     }
   ],
-  "continuation": "Locate risks between optimization sites on the 37-control live-waist chords without changing their physical time law or the metric. Include the end-adjacent shoulder with two independent phase offsets.",
+  "continuation": "One degree-twelve physical curve through the entire closed motion. Enforce quarter-reflection in position space. Before pricing all poses also divide the odd full Gram discrepancy by signed amplitude and the even by its square. Keep separate physical-angle audits with neither division.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -226,7 +226,7 @@
       "zip": "00d88a03c861b107dfcc8088794417e22ca0db66ae84c04c8d26d23fdf4742c5"
     }
   ],
-  "gap": 0.898845,
+  "gap": 0.8989,
   "turn_weight": 13,
   "gap_weight": 2500,
   "source_knots": [
@@ -284,8 +284,8 @@
       "clocks": 3
     },
     {
-      "angles": 103,
-      "shift": 0.246,
+      "angles": 127,
+      "shift": 0.728,
       "off": [
         0.012,
         0.151,
@@ -295,7 +295,7 @@
         0.816,
         0.941
       ],
-      "clocks": 145
+      "clocks": 217
     }
   ],
   "tolerance": 2e-8,
@@ -308,9 +308,9 @@
   ],
   "frozen": [
     {
-      "half": 18,
-      "multiple": 2,
-      "angles": 45,
+      "half": 6,
+      "multiple": 3,
+      "angles": 26,
       "shift": 0.387,
       "angles0": [
         0.064,
@@ -360,27 +360,36 @@
       "reg": 0.00031,
       "prices": [
         [
-          380,
+          444,
           3,
-          0.00092,
-          0.235,
-          0.961
+          0.00091,
+          0.216,
+          0.96
         ],
         [
-          571,
+          654,
           4,
-          0.00119,
-          0.272,
+          0.00078,
+          0.247,
           0.97
         ]
       ],
-      "regularization": 0.00025,
-      "metric_grid": 37
+      "regularization": 0.000173,
+      "metric_grid": 37,
+      "center_reg": 0.11,
+      "focus_scale": 0.092,
+      "start_focus": 0.924,
+      "height_scale": 0.023,
+      "gap_scale": 11,
+      "balance": 0.018,
+      "odd_price": 0.45,
+      "even_price": 0.22,
+      "resample": true
     },
     {
-      "half": 18,
-      "multiple": 2,
-      "angles": 54,
+      "half": 6,
+      "multiple": 4,
+      "angles": 32,
       "shift": 0.73,
       "angles0": [
         0.064,
@@ -432,25 +441,34 @@
       "reg": 0.0011,
       "prices": [
         [
-          610,
+          665,
           4,
-          0.00108,
-          0.367,
+          0.00069,
+          0.298,
           0.969
         ],
         [
-          591,
+          655,
           6,
-          0.00112,
-          0.375,
-          0.972
+          0.00079,
+          0.33,
+          0.973
         ]
       ],
-      "regularization": 0.00012,
-      "metric_grid": 37
+      "regularization": 0.000072,
+      "metric_grid": 41,
+      "center_reg": 0.17,
+      "focus_scale": 0.092,
+      "start_focus": 0.924,
+      "height_scale": 0.023,
+      "gap_scale": 11,
+      "balance": 0.032,
+      "odd_price": 0.39,
+      "even_price": 0.175,
+      "resample": false
     }
   ],
-  "radial_bound": 1.49105,
+  "radial_bound": 1.49112,
   "source_space": {
     "knots": [
       0,
@@ -482,54 +500,66 @@
   "chord": [
     {
       "divide": 1,
-      "angles": 237,
+      "angles": 161,
       "off": [
-        0.014285714285714287,
-        0.08571428571428572,
-        0.15714285714285717,
-        0.2285714285714286,
-        0.3,
-        0.37142857142857144,
-        0.4428571428571429,
-        0.5142857142857143,
-        0.5857142857142856,
-        0.6571428571428571,
-        0.7285714285714285,
-        0.7999999999999999,
-        0.8714285714285713,
-        0.9428571428571428
+        0.023818181818181818,
+        0.11472727272727273,
+        0.20563636363636364,
+        0.29654545454545456,
+        0.3874545454545455,
+        0.4783636363636364,
+        0.5692727272727273,
+        0.6601818181818182,
+        0.7510909090909091,
+        0.8420000000000001,
+        0.9329090909090909
       ],
-      "shift": 0.81,
+      "shift": 0.843,
       "cover": 5,
-      "samples": 5
+      "samples": 7
     },
     {
-      "divide": 1,
-      "angles": 315,
+      "divide": 2,
+      "angles": 196,
       "off": [
-        0.03736842105263158,
-        0.09,
-        0.14263157894736841,
-        0.19526315789473683,
-        0.24789473684210525,
-        0.3005263157894737,
-        0.3531578947368421,
-        0.40578947368421053,
-        0.4584210526315789,
-        0.5110526315789473,
-        0.5636842105263158,
-        0.6163157894736842,
-        0.6689473684210526,
-        0.721578947368421,
-        0.7742105263157895,
-        0.8268421052631578,
-        0.8794736842105264,
-        0.9321052631578948,
-        0.9847368421052632
+        0.04566666666666667,
+        0.129,
+        0.21233333333333335,
+        0.2956666666666667,
+        0.379,
+        0.4623333333333333,
+        0.5456666666666666,
+        0.629,
+        0.7123333333333334,
+        0.7956666666666666,
+        0.879,
+        0.9623333333333334
       ],
-      "shift": 0.371,
+      "shift": 0.626,
       "cover": 5,
-      "samples": 8
+      "samples": 7
+    },
+    {
+      "divide": 3,
+      "angles": 231,
+      "off": [
+        0.020153846153846154,
+        0.09707692307692307,
+        0.174,
+        0.2509230769230769,
+        0.3278461538461539,
+        0.4047692307692308,
+        0.48169230769230775,
+        0.5586153846153846,
+        0.6355384615384616,
+        0.7124615384615385,
+        0.7893846153846155,
+        0.8663076923076923,
+        0.9432307692307693
+      ],
+      "shift": 0.409,
+      "cover": 5,
+      "samples": 7
     }
   ]
 }
