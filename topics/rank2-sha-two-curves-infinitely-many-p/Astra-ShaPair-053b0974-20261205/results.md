@@ -473,3 +473,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.605.** [A fixed table of 138 amplitudes and a positive proportion of nonzero entries at every split prime](results/R57-605.md). 原E137的秩零探针整行幅度由固定137分点的138项表给出，各幅度在所有大分裂素数上有固定频率与平方根误差。完整证书产生非零表项，故每行至少约1/138的系数非零，并在所有非例外q处为单位；完整一次矩尚未排除抵消。
 
 - **R57.606.** [Every complete color product from one fixed CM theta jet](results/R57-606.md). 原整行模辅助π等于固定两theta级数的l−1阶齐次系数。有限颜色在大π处单射，gcd(U^((l−1)/4)−1,P_l(U)−c)的常数项就是完整颜色类下标乘积；附无l分母递推脚本并独立通过29素数全纤维核对。
+
+- **R57.607.** [The exact primary-quaternion sign and the original 137 row](results/R57-607.md). 秩零参照行的每项精确等于主四元数的(-1)^(Nv/4)。由此原137真实整行的全部权由模4·137固定表给出，原完整一次矩有无遗漏的四平方表达；29个分裂素数上的全部项已独立核验。
