@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：828453eb3cae73f28ac71b447e97e650d3fb1413。
+最近读过 README 的提交：21a3360551028a0e585902662d5acab31d3da3be。
 
 ## 近期已证明
+
+- **R2119-exact-conductor-four-p-squared-and-three-nonzero-centers-on-the-original-sign-marking**（已证明）：[完整证明](results/R2119-exact-conductor-four-p-squared-and-three-nonzero-centers-on-the-original-sign-marking.md)。取两个奇 theta 特征，精确层 4p² 的二标 sign、N 不变商在实际点有非零微分及三个中心非零。角阶二时有四个标准中心；另有换成原 δ 的局部根号检验。
 
 - **R2119-removing-the-dyadic-conductor-of-the-original-reflected-period-on-the-three-isogeny-tree**（已证明）：[完整证明](results/R2119-removing-the-dyadic-conductor-of-the-original-reflected-period-on-the-three-isogeny-tree.md)。沿三同源树可消去全部 2 部。两个正规化子号分别得到精确 3^a p²、a 为正奇数、三个中心非零且原标记微分非零。
 
@@ -20,12 +22,10 @@
 
 - **R2119-the-single-discriminant-gross-factor-and-the-actual-auxiliary-steinberg-representation**（已证明）：[完整证明](results/R2119-the-single-discriminant-gross-factor-and-the-actual-auxiliary-steinberg-representation.md)。p≡3 mod4 单判别式 Gross 因子，任意正交角张量实际 d 邻点的增广表示后根号只乘 (−1/d) 的维数次方。满 d 且有大真极时取得真实新秩及单角 Fourier 限制。
 
-- **R2119-four-actual-fixed-fields-for-either-full-auxiliary-quartic-type**（已证明）：[完整证明](results/R2119-four-actual-fixed-fields-for-either-full-auxiliary-quartic-type.md)。两类满像辅助四次型均为同一标记四个实际固定域的置换表示之有符号和，每项系数绝对值一。得到秩、Selmer 与局部因子的四域比较。
-
 ## 当前缺口和工作文件
 
-三标现在是有界于 p 幂次的可解塔，未必降至原点的三配对域。
+微分在复数上非零还不说明在原点的任一指定约化处是单位。
 
-固定二标代替移动三标，寻找直接可用的零秩商。
+把高斯乘积放进饱和的整微分格，应用形式浸入。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端仍离线，限流解除后使用远端稀疏检出恢复推送。
