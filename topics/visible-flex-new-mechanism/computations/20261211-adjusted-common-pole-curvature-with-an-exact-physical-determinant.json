@@ -75,10 +75,10 @@
   "motion": 0.0168,
   "sources": [
     {
-      "id": 16527104316,
-      "zip": "fb7847eed5ee9952b5dca491a7513d5579fda92a7d2bed3e0adbc022e09ca725",
+      "id": 16529095488,
+      "zip": "b4cb994ee84d2cb7bb3e13380d08599182081b86420fbd426d3f329c14c3ee08",
       "input": "annulus/compatible-pole-1.npz",
-      "sha": "af01f1dca3526d17cfa41bc3266910977f4181431f6f0ff662e49fdd52950a7e"
+      "sha": "d87eaa6c6b8718541cbb0fbcd8ff226079a03bb7b358b09fc2abdfda9486ab6b"
     }
   ],
   "deps": [
@@ -239,8 +239,6 @@
   "full": 22,
   "radial": [
     0,
-    0.0051,
-    0.022,
     0.045,
     0.117,
     0.2,
@@ -250,7 +248,6 @@
     0.653,
     0.77,
     0.886,
-    0.915,
     0.96,
     1
   ],
@@ -267,16 +264,14 @@
   ],
   "height": 16,
   "offset": 0.18,
-  "modes": 11,
-  "pole_curvature": -0.15133487429771347,
+  "modes": 9,
+  "pole_curvature": -0.18593366258072866,
   "polar_fade": 48,
   "stability_area_price": 0,
-  "continuation": "Continue the true final signed polar input on the original material chart. Release nine independent even-frequency support-function coefficients per knot with unchanged waist length, endpoint chords, saddle determinant and protected image separation. Push their exact physical first and second derivatives through the complete collar and both canonical chart adjoints. Compare direct and Gaussian moments, actual support, shape and focal extrema on independent grids after each stage.",
-  "source_modes": 11,
+  "continuation": "Use actual physical coordinates at every selected time. Enforce the conjugate value, first and second boundary and polar jets needed for C2 chart gluing. Fit one scalar comparison metric on the normalized material sphere, preserving the same pole and seam regularity. Freeze that entire metric and compare the full two-sided relative Gram spectrum and two signed Gaussian moment diagnostics under independent changes of space and time resolution. Price arbitrary interior registrations allowing a common rotation on all measured modes.",
+  "source_modes": 9,
   "source_radial": [
     0,
-    0.0051,
-    0.022,
     0.045,
     0.117,
     0.2,
@@ -286,7 +281,6 @@
     0.653,
     0.77,
     0.886,
-    0.915,
     0.96,
     1
   ],
@@ -345,14 +339,14 @@
     "phase": 8
   },
   "second_chart": {
-    "angular": 40,
+    "angular": 48,
     "panels": 256,
     "order": 7,
     "degree": 8,
-    "phase": 3
+    "phase": 5
   },
   "third_chart": {
-    "angular": 64,
+    "angular": 68,
     "panels": 512,
     "order": 9,
     "degree": 8,
@@ -397,5 +391,33 @@
       1
     ]
   ],
-  "collar": 0.303
+  "collar": 0.303,
+  "target": {
+    "number": 11,
+    "radii": [
+      0,
+      0.071,
+      0.156,
+      0.241,
+      0.336,
+      0.429,
+      0.54,
+      0.627,
+      0.711,
+      0.788,
+      0.861,
+      0.913,
+      0.963,
+      0.991,
+      1
+    ]
+  },
+  "ridge": 3e-11,
+  "defining": {
+    "angular": 32,
+    "panels": 128,
+    "order": 6,
+    "degree": 8,
+    "phase": 14
+  }
 }
