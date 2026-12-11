@@ -367,3 +367,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1746. Detected an exact obstruction beyond all ordinary edge derivatives and excluded the six sliding return blends.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1737. excludes the entire single-cylinder class up to the developed span of R1733. Longer strips or changes of ruling family require separate tests.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1727. A single saddle disk and fixed flat receiver provide the whole Euclidean marked witness, and three embedded static shoulder trials retain exact latitude arclength while missing the two remaining metric rows.
