@@ -287,3 +287,5 @@
 - [R1949](results/R1949-exact-terminal-targets-for-the-counterturn-and-first-upright-diagonal-fits.md) A direct clipped-wall integration bounds the full terminal area in (204.930858,204.930984) and the integrated curvature sum in (114.204861,114.204943). Six full-height upright searches locate a nearby diagonal fit.
 
 - [R2026](results/R2026-a-rational-phase-grid-for-the-full-space-time-relative-gram-operator.md) 严证共享有理分母的全时谱误差乘性采样界，且以同一格点的初始度量条件数把它延至整片多项式曲面。
+
+- [R1953](results/R1953-the-upright-and-terminal-counterturn-windows-share-the-entire-area-form-and-integrated-mean-curvature.md) A certified rectangular degree calculation matches the two terminal invariants to a full-height upright cut. Three true time windows now share the whole area form, integrated mean curvature, and exact metrics on sixteen saddle disks and the meridian network, with the full R1929 motion witnesses.
