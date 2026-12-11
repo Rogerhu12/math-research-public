@@ -504,3 +504,5 @@
 - 2026-12-11 17:47:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 [同一闭球末初的整域135ppm](results/R940-two-actual-arclength-end-spheres-have-a-complete-tube-and-a-common-full-tensor-below-135-ppm.md) 两张真实物全域共g误<.000135，64316叶无余，D₀<2.989、两端reach≥.299、材签>.90670570、异像。尚缺内时刻、1ppm与固定解精化。 直接材料盘工作流加入球算术，初次多项式标量除失败已用逆球改正。
 
 - [在新初球对42步末球上，513个正球面图经双向短路联合筛，实四标两号>1.641766/1.643958；再16次物形和材图联动后的量价](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#two-sided-distance-tests-change-the-selected-macroscopic-witness-on-the-complete-physical-spheres)
+
+- [第276站起的42次真实改形：全时精确保面积和总均曲率、reach≥.80762>D₀/10、双宏>.30011D₀、去标>.1536；原两标仍严排1ppm](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-exact-two-integral-continuation-has-a-complete-normal-tube-at-the-actual-required-radius)
