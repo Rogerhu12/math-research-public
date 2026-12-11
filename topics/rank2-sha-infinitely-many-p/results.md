@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1967（The fixed semiabelian lift of the six branch divisors and its symmetric Kummer pairing for the original tame coefficient）**。六个原分支点的固定半阿贝尔提升给出真实十维整商及各层对称 Kummer 矩阵。复乘投影把原 tame 系数精确分成固定乘法数与两原点的一项半阿贝尔配对。[完整证明](results/R1967-the-fixed-semiabelian-lift-of-the-six-branch-divisors-and-its-symmetric-kummer-pairing-for-the-original-tame-coefficient.md)。
+
 - **R1966（The cubic deck action on the actual CM packets and six old character traces on each Weil pairing component）**。由CM Fourier支持证明Y∘S3=[ζ3]Y与Y∘S2=−Y，保留aux-degree带来的ζ3^{jn}。固定Weil组件与旧3端两支的Norm符号同步，使4|t的原包成为固定CM单位乘水平包。显式dual-edge逆映射付单组件principal取消，得到每组件六个旧字符迹，仅在旧字符空间上保留C非零，最终Galois对角仍待证明。[完整证明](results/R1966-the-cubic-deck-action-on-the-actual-cm-packets-and-six-old-character-traces-on-each-weil-pairing-component.md)。
 
 - **R1965（A composite Jacobi angle on one full CM division group and its exact values on Lang maps）**。构造满 CM 除子群上的 p 阶 Jacobi 角，计算所有圆分乘积、Fermat 商、弦与等差和的角值。在惯性研究射线上，保留全部 648 旧标记的 Lang 范数精确乘以一个增广一阶因子；普通研究素数的两个实际 Frobenius 在同一商上的角值之和为 1。[完整证明](results/R1965-a-composite-jacobi-angle-on-one-full-cm-division-group-and-its-exact-values-on-lang-maps.md)。
