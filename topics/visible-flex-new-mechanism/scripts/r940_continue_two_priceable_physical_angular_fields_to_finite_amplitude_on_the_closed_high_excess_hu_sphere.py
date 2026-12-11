@@ -300,7 +300,17 @@ def check_nonlocal(fit,c):
     r,z,*_=turn(1)
     for v in np.linspace(0,1,8)[1:-1]:
         add(r,(1-v)*z+v*(-H-2*rho-z),1.,0.)
-    for r in np.linspace(0,R,15)[:-1]:add(r,-H-2*rho,0,-1)
+    centers=np.array([[.18,.11],[-.32,.21],[.14,-.46]])
+    def bottom(xy):
+        zz=np.zeros(len(xy))-H-2*rho;dg=np.zeros_like(xy)
+        for j,center in enumerate(centers):
+            d=xy-center;rs=.055;w=np.maximum(0,1-np.sum(d*d,axis=1)/rs**2)
+            amp=(j+1)*1e-6;zz+=amp*w**4
+            dg+=(-8*amp*w**3/rs**2)[:,None]*d
+        Y.append(np.c_[xy,zz]);n=np.c_[dg,-np.ones(len(xy))];norms.append(n/np.linalg.norm(n,axis=1)[:,None])
+    for r in np.linspace(0,R,15)[:-1]:bottom(r*np.c_[np.cos(a),np.sin(a)])
+    for center in centers:
+        for r in [.01,.025,.04]:bottom(center+r*np.c_[np.cos(a),np.sin(a)])
     rsmall=np.r_[.004,.016,.032,.04]
     p0=Fields(rad,rsmall,a,fit.nraw,fit.K).world(c,False)
     n0=np.cross(p0[1],p0[2]);n0/=np.linalg.norm(n0,axis=1)[:,None]
@@ -314,7 +324,12 @@ def check_nonlocal(fit,c):
         vs=2*rho*abs(d[keep]@norms[i])/d2[keep];j=int(np.argmax(vs))
         if vs[j]>worst:worst=float(vs[j]);pair=[i,int(select[keep][j])]
     fi=int(np.argmax(foc))
-    return dict(full_principal_focal_max=float(foc[fi]),focal_address=[float(fit.pack.r[fi]),float(fit.pack.u[fi])],
+    # A signed sample of upper graph discrepancy at the same horizontal world sites.
+    # Its integral and its numerical interpolation are diagnostic values.
+    from scipy.interpolate import LinearNDInterpolator
+    vi=np.unique(np.round(X[:,:2],12),axis=0,return_index=True)[1]
+    inter=LinearNDInterpolator(X[vi,:2],X[vi,2]);compare=inter(-X[:,:2])-X[:,2]
+    return dict(sample_common_world_height_mismatch=float(np.nanmax(np.abs(compare))),full_principal_focal_max=float(foc[fi]),focal_address=[float(fit.pack.r[fi]),float(fit.pack.u[fi])],
         ordered_chord_max=worst,focal_and_chord_sites=len(Y),worst_ordered_foot=pair)
 
 
