@@ -361,6 +361,23 @@ for item in request.get("entries", []):
     dst = TOPIC / item["result"]
     if dst.parent != TOPIC / "results" or not dst.name.startswith("R" + str(number) + "-"):
         raise ValueError("invalid result destination")
+    # An optional manuscript travels in the same request as its index entry.
+    # Only new dated Markdown notes can be supplied. A replay must agree exactly.
+    manuscript = item.get("source_text")
+    if manuscript is not None:
+        if (not isinstance(manuscript, str)
+                or not re.fullmatch(r"notes/\d{4}-\d{2}-\d{2}-[a-z0-9-]+\.md", source)
+                or not manuscript.startswith("# " + item["title"] + "\n")
+                or src.is_symlink() or src.resolve().parent != (TOPIC / "notes").resolve()
+                or src.parent.is_symlink()):
+            raise ValueError("invalid inline proof manuscript")
+        if src.exists():
+            if src.read_text() != manuscript:
+                raise RuntimeError("existing source differs; do not overwrite " + source)
+        else:
+            if dst.exists():
+                raise RuntimeError("missing source of existing result " + str(number))
+            write_checked(src, manuscript)
     body = adjust_links(src.read_text(), source)
     content = ("# R" + str(number) + " — " + item["title"] + "\n\n"
                "**状态：已证明（本文明确陈述的中间结论）；主目标尚未完成。**\n\n"
@@ -373,6 +390,8 @@ for item in request.get("entries", []):
         save_latest_revision("R" + str(number), head, when)
         continue
     staged = []
+    if manuscript is not None:
+        staged.append(str(src.relative_to(ROOT)))
     write_checked(dst, content)
     staged.append(str(dst.relative_to(ROOT)))
     index = TOPIC / "results.md"
