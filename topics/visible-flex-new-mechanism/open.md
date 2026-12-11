@@ -83,7 +83,7 @@
 
 [统一纬圈权](notes/R940-the-first-nonplanar-material-rings-and-the-signed-horizontal-curvature-after-resumption.md) 90步后谱.069299、焦.97048、嵌套1.009563、初半径1.489215。自由极高与定行列式同付。九频负极喷续47步实谱.031753、焦1.097574。
 
-[单一严格极点迫全盘](results/R940-one-strict-differentiability-point-at-the-pole-forces-an-exact-harmonic-disk-at-a-bounded-Hessian-minimum.md) 用分离角频与重复多项式同时回收保角能和全部矩。C¹,¹图界内极小，只须梯度在半转极点可微且二喷严格、局部替换可行。对数首项由无迹性先消除。仍缺该极点假设及C²提升。
+[二次角频率的对数权](results/R940-one-slack-jet-in-one-tangent-graph-suffices-for-a-logarithmically-weighted-harmonic-disk-minimum.md) 改目标后，非零局部极小迫每个极点切图在每个非零梯度可微点触界。一个切图中一个严格点足以迫全盘精确径向。还需排除这种饱和、提升C²并满足整管。
 
 [径向细分的盘内矩与实物变化](notes/R940-moving-the-four-integral-physical-disks-by-the-interior-harmonic-area-moments-and-comparing-both-fluxes.md#refining-the-radial-extension-and-moving-the-actual-shape-again) 另61步非径矩.018401→.009007，33时采样焦.975315、嵌套.961613、初半径1.483393，端点带标二次矩差仍.053611，双通量数值估误差下限.00053539。
 
