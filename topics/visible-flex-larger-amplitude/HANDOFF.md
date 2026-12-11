@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 887f71cc5ff0ebc0250745d0c577af19873959db
+Latest README comparison: a83ad9e5509939eca7058fdeb7b289402c38bf5d
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/e5df1be5c0fb411f462ace23a41a2cebf1ac5ffa/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -25,3 +25,5 @@ Latest README comparison: 887f71cc5ff0ebc0250745d0c577af19873959db
 [R1990](results/R1990-the-two-physical-metric-rows-and-the-branch-at-a-simple-normal-zero.md) 两行度量与角误差在子午法加速度单零点的严格分支选择。四个真帽向腰圈发展的径向行实测小于 5e−11，另两行和腰圈仍失败。
 
 [R1925](results/R1925-a-rounded-core-for-a-counterturn-sphere-with-full-unit-thickness.md) A revised short onset retains the entire belt centre line. Rounding the high corner in the plane of opposite centres and checking the exposed normal cones gives a closed circular-limit sphere of reach at least one and initial diameter below 9.97339.
+
+[R1929](results/R1929-a-smooth-thick-sphere-with-the-counterturn-motion-on-eight-meridian-strips.md) The complete smooth R1925 sphere has reach at least .999, initial diameter below 9.98 and both motion witnesses. The moving belt and all eight crossing meridian strips retain one exact metric. The eight complementary sectors still need a common first form.
