@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 1db358b898b182c0eb93e718ed4865f8f9a55dd9
+Latest README comparison: 8aa1ff260edb834c02056c50c5b94be8085f1c5a
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/febca7ef6a44d6f430d9642cbbbe6a7eda8fae51/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -45,3 +45,5 @@ Latest README comparison: 1db358b898b182c0eb93e718ed4865f8f9a55dd9
 [R1760](results/R1760-a-continuous-time-angular-gram-bound-for-the-actual-physical-endpoints.md) proves a continuous-time angular strain floor above five times the final tolerance for any six cubic segments, and measures exact initial strain orders and a single pole-regular position on the selected spheres.
 
 [R1755](results/R1755-mean-curvature-response-of-the-thick-two-mode-endpoints.md) derives the integrated high-mode response, records it on all four thick pairs, and tests changes preserving both Jacobi equations through their nodes.
+
+[R1790](results/R1790-whole-gauss-paths-and-simultaneous-mirror-breaking.md) All four R1751 pairs have global continuous Gauss paths smooth off the poles, with no increase in the pointwise larger endpoint curvature bound. Every such path breaks both material vertical mirrors simultaneously on an open interval. Codazzi and intermediate spatial tubes remain open.

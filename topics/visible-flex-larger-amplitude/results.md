@@ -346,3 +346,5 @@
 - [R1760](results/R1760-a-continuous-time-angular-gram-bound-for-the-actual-physical-endpoints.md) proves a continuous-time angular strain floor above five times the final tolerance for any six cubic segments, and measures exact initial strain orders and a single pole-regular position on the selected spheres.
 
 - [R1755](results/R1755-mean-curvature-response-of-the-thick-two-mode-endpoints.md) derives the integrated high-mode response, records it on all four thick pairs, and tests changes preserving both Jacobi equations through their nodes.
+
+- [R1790](results/R1790-whole-gauss-paths-and-simultaneous-mirror-breaking.md) All four R1751 pairs have global continuous Gauss paths smooth off the poles, with no increase in the pointwise larger endpoint curvature bound. Every such path breaks both material vertical mirrors simultaneously on an open interval. Codazzi and intermediate spatial tubes remain open.
