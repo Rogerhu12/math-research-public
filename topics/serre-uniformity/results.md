@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-full-lower-field-degree-of-integral-classes-at-every-selmer-height-a-bounded-distance-above-it**](results/R2119-a-full-lower-field-degree-of-integral-classes-at-every-selmer-height-a-bounded-distance-above-it.md) 已证明。对每个接收素数及下层 m，有同一组至少 [K_m:Q]−3 个整系数类，限制到 j≥m+2l+1 后生成自由的高度 l Selmer 子模。第二主层非循环只需 j≥m+l+1。非整原点在充分高 m 由真极点惯性轨道消除三维损失。
+
 - [**R2119-a-uniform-relative-height-for-divisibility-of-all-local-norms**](results/R2119-a-uniform-relative-height-for-divisibility-of-all-local-norms.md) 已证明。原射影塔任一局部起点 i 上，对每个接收素数 t，统一再升 2l+1 层就使整个局部范数像可被 p^l 整除。第二主层非循环时只需 l+1 层。包含挠点坐标，无需接收 Frobenius 无限阶。
 
 - [**R2119-two-common-auxiliary-colors-and-at-most-one-exceptional-pole-for-all-the-ray-depths**](results/R2119-two-common-auxiliary-colors-and-at-most-one-exceptional-pole-for-all-the-ray-depths.md) 已证明。保持仅涉及真极点的理想，全部 l≤(1/4−ε)log₂p 的关系共用两个辅助颜色。用模 48 的阶奇偶性及混合 Weil 界保证两阶不同。所有关系至多同一真极点例外，且只有 m_q=1 才可能失去精确首项公式。

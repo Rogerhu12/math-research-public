@@ -1,0 +1,70 @@
+# A full lower-field degree of integral classes at every Selmer height a bounded distance above it
+
+Use a sufficiently large actual non-CM exceptional pair $(E,p)$ and **any** admissible receiver $t$, including a receiver with finite-order projective Frobenius. Use the original projective fields $K_m$, the actual fundamental lattice $T=T_t$, $V_l=T/p^l$, $M=V_1$, and the localized Kummer Selmer groups $S_l(m)$ over $K_m$. Write
+$$
+           \Sigma_0=\{p,t,\infty\},\qquad
+           H_m=H^1(G_{K_m,\Sigma_0},T),\qquad
+           h_m=\operatorname{rank}_{\mathbf Z_p} H_m .
+$$
+The notation for ramification on the rational base includes all places above those indicated. We have $h_m\ge[K_m:\mathbf Q]$.
+
+**Theorem.** For every $m\ge1$ there is a single list of at least
+$$
+                             h_m-3\ \ge\ [K_m:\mathbf Q]-3                 \tag{1}
+$$
+integral classes in $H_m$ with the following property. For every $l\ge1$ and every
+$$
+                                 j\ge m+2l+1                              \tag{2}
+$$
+their reductions and restrictions generate a free $\mathbf Z/p^l$-submodule of $S_l(j)$ of rank the length of the list. In the noncyclic second local case of [the uniform norm theorem](R2119-a-uniform-relative-height-for-divisibility-of-all-local-norms.md) one may replace (2) by $j\ge m+l+1$. In particular the localized Mordell–Weil rank over $K_j$ plus the number of independent cyclic groups of order $p^l$ in the localized Tate–Shafarevich group there is at least (1).
+
+If $j(E)$ is nonintegral then for **all sufficiently high** $m$ one can use $h_m$ itself in (1). There is no class group, density or good-twist hypothesis in this assertion. We give also an improvement for a fixed $t$ of infinite-order projective Frobenius without the nonintegrality assumption.
+
+## 1. Integral cohomology and the local conditions
+
+Use continuous cohomology with compact coefficients for $T$. The groups in degrees one and two over $G_{K_m,\Sigma_0}$ are finitely generated over $\mathbf Z_p$. Indeed they are inverse limits of the finite cohomology groups for $V_l$ by the exactness of inverse limits on these finite systems, or by choosing compatible cohomology representatives with the usual vanishing of the first derived limit of finite groups. Their reductions modulo $p$ inject into cohomology for $M$ by the coefficient sequence, so finite generation follows by compactness. The Euler characteristic for $V_l$ has base-$p$ logarithm $-l[K_m:\mathbf Q]$ since $K_m$ is totally imaginary and the lattice has rank two. Since the kernel and cokernel formula for reduction in degree one gives
+$$
+       0\to H_m/p^l H_m\to H^1(G_{K_m,\Sigma_0},V_l)
+                 \to H^2(G_{K_m,\Sigma_0},T)[p^l]\to0 ,
+$$
+the last term being bounded for fixed $m$ independently of $l$, this gives $h_m\ge[K_m:\mathbf Q]$. We use the finite Euler characteristic as in Milne, [Arithmetic Duality Theorems](https://www.jmilne.org/math/Books/ADTnot.pdf), Chapter I. The torsion in $H_m$ is exactly the image of the rational line $C$ of order $p$ by the connecting homomorphism: the full $p$-power torsion over $K_m$ is $C$ by §2 of [the descent theorem](R2119-the-full-galois-invariants-of-the-selmer-groups-at-high-projective-levels.md), and $H_m$ modulo the boundary embeds in rationalized cohomology. This torsion has nonzero reduction in $H_m/pH_m$.
+
+At a local field of residue characteristic different from $p$, the integral cohomology with coefficients $T$ consists of torsion point classes. Indeed the local $p$-primary torsion is finite by the open pro-residue-characteristic subgroup of the point group. Thus in the Euler formula for $V_l$ both the degree-zero and degree-two orders are bounded independently of $l$, by self-duality and local Tate duality. The first cohomology orders are bounded as well. It follows that $H^1(T)$ locally is finite, and as above its entire torsion is the boundary from $V_\infty=T\otimes\mathbf Q_p/\mathbf Z_p$. Reducing these boundaries gives the usual Kummer classes at every height, including at $t$.
+
+At $p$ restriction makes every height-$l$ class Kummer at the field indices of the theorem by local duality and (1)–(2) of the uniform norm theorem. Consequently the reductions and restrictions of **all** integral classes from $H_m$ belong to $S_l(j)$ in the indicated range.
+
+## 2. Independence at every height
+
+The reduction of $H_m/pH_m$ in $H^1(K_m,M)$ has dimension $h_m+1$. Its restriction kernel in $H^1(K_\infty,M)$, for $K_\infty=\bigcup_i K_i$, has dimension at most three. Indeed by inflation-restriction this kernel comes from additive characters of $\operatorname{Gal}(K_\infty/K_m)$ on the rational line $C=M^{G_{K_\infty}}$. This group has three generators by §1 of [the original projective module](R2119-a-large-free-corestriction-module-over-the-original-projective-fields-alone.md). For clarity if $m<h$ in that theorem, the group is the product of the principal Cartan at level $m$ with $P_h$, generated by one Cartan generator and two plane generators at $h$ by successive powering on the grades. If $m\ge h$ it is $P_m$.
+
+The torsion class from $C$ does not disappear in this restriction since the localized invariants at every finite level are just $C$. Choose lifts in $H_m$ of classes independent even modulo this torsion line after restriction to the infinite field. They number at least $h_m-3$ and retain that independence at each finite field above $K_m$.
+
+At height $l>1$ and level $j$, multiplication of the resulting classes by $p^{l-1}$ gives exactly their residual classes mapped by the coefficient inclusion $M\hookrightarrow V_l$. The latter map on first cohomology has kernel given by the boundary of $V_{l-1}^{G_{K_j}}=C$, precisely the torsion line just removed. Thus the multiples by $p^{l-1}$ are independent. This proves freeness over $\mathbf Z/p^l$, also immediate at $l=1$.
+
+Finally the residual image of $S_l(j)$ has dimension at most
+$$
+  1+\operatorname{rank}_{\mathfrak m_t}J_t(K_j)
+                  +\dim_{\mathbf F_p}p^{l-1}
+                    \big(\mathrm{Ш}(K_j,J_t)[p^l]_{\mathfrak m_t}\big)
+$$
+by the Kummer diagram. It contains the torsion line and the independent classes just constructed. The final dimension counts independent cyclic groups of order $p^l$ as in §4 of [the arbitrary-height theorem](R2119-the-same-residual-classes-lift-to-arbitrarily-high-selmer-levels-after-restriction.md). This proves the rank assertion.
+
+## 3. Eliminating the loss by local tests
+
+For sufficiently large $m$ use $\operatorname{Gal}(K_\infty/K_m)=P_m$. Every additive character of this group factors through the first grade
+$$
+                           P_m/P_{m+1}=\mathfrak{sl}_2(\mathbf F_p),
+$$
+by the principal power rule. We show that the residual image of $H_m$ contains no nonzero such inflation if $q$ is a denominator prime of $j(E)$ and
+$$
+                              m\ge\max(h,v_p(-v_q(j(E)))) .
+$$
+Indeed these integral classes are unramified at $q$, which is distinct from $p,t$. The map on inertia characters induced by $C\subset M$ is injective by unramifiedness of $M$. In projective Tate uniformization at $q$ the inertia of $K_m$ has nonzero nilpotent first digit in the displayed grade by the valuation formula of §3 of the descent theorem. Hence the functional must vanish on that digit and on all its conjugates under the residual normalizer $N$, by using all places above $q$.
+
+A nonzero nilpotent digit has nonzero components both on the nonsplit axis and in its semilinear plane: a nonzero pure axis or pure plane element is invertible in the nonsplit quadratic model. Since the two components are nonisomorphic irreducibles for $N$, the orbit spans the entire grade. This proves the loss-free assertion.
+
+For a further test, suppose $t$ has infinite-order projective Frobenius and let $Z$ be the nonzero first principal digit at level $e$ of the power of Frobenius used in §1 of [the all-receivers theorem](R2119-all-admissible-receivers-in-the-single-factor-estimates.md). Then for $m\ge\max(h,e)$ we may replace the loss of three by
+$$
+                              3-\dim_{\mathbf F_p}\langle N Z\rangle .
+$$
+Indeed at $t$ the local lattice has a quotient $\mathbf Z_p$ with trivial action whose reduction is nonzero on $C$. By the inertia calculation of §3 of the descent theorem, take the quotient by the saturated kernel of the logarithm of the inertia generator. Frobenius acts as one on this quotient and as $t$ on the kernel, so the residual quotient restricts nontrivially to $C$. Every local integral cohomology class maps to zero in $H^1(\mathbf Z_p)$ for this trivial coefficient, since the latter is torsion-free and the source finite by §1. Therefore the additive inflation under consideration must vanish on the decomposition group at each place above $t$. The local Frobenius at level $m$ has first digit $Z$ up to conjugation by the principal power rule; the different places give its whole $N$-orbit. This proves the stated improvement and completes the proof.
