@@ -336,3 +336,5 @@
 - [全真形与正材钟联解的两端标记](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#simultaneous-physical-changes-and-positive-material-maps-after-curvature-repair)。终14实步log三Gram峰2.63748→1.30028、独立1.39163，新同钟两号3.75908/4.51915；半相6步独立.36764。
 
 - A 在 .github/workflows/ 增加 analytic-oval-corrected-focal-scale.yml，用于水平凸性已证，独立实取初径及两主率、子午率，判别是否仍有法管必要界缺口。。
+
+- [实际自由标记光滑非凸闭球的严证](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#the-newly-registered-marked-motions-on-the-actual-smooth-endpoints)。12新材射线由真内球/外支撑逐足定界，D₀<9.823889821、δE>.0687427397，双号>3.7558596555/4.5054843771；实r=.985高于新D₀/10。

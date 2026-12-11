@@ -1,0 +1,24 @@
+{
+  "tube": 0.987,
+  "initial_ball": 4.905,
+  "diameter_center": [
+    0.67,
+    0,
+    0.91
+  ],
+  "negative": 0.012,
+  "positive": 0.045,
+  "positive_floor": 0.135,
+  "mark_tol": 0.00002,
+  "objective_level": 2,
+  "exchange_level": 4,
+  "degrees": [
+    6,
+    9,
+    12
+  ],
+  "coefficient_bound": 6,
+  "passes": 30,
+  "cut_count": 24,
+  "value_weight": 0.3
+}
