@@ -123,3 +123,10 @@ $$
 \le D+2A_d-DB-2\delta|A_d|.
 $$
 In particular even the error term is $O(D)$ near the diagonal. These formulas supply convex finite constraints together with the ordinary Schur upper Gram window and the tangent lower Gram window. At the original map each displayed inequality recovers the original radius test at that point and direction.
+
+
+## A single smooth common metric fitted together with a second world change
+
+Write $Y_t$ for the attained continuously thick affine torus. Let $A_j$ be the spatial matrices $I+ee^T$ and $2I-ee^T$ for unit directions $e$. Use nonnegative, linearly interpolated coefficients with zero coefficients at both ends. For $D_t=\sum_jc_j(t)A_j$ and $d_t=\sum_jc_j(t)$ the next physical field is $(I+D_t)^{1/2}Y_t$. Its smallest squared stretch is at least $1+d_t$, its largest squared stretch at most $1+2d_t$. Therefore the whole normal tube is at least as large as the certified tube of $Y_t$. Both endpoint images, their labeled points and the initial diameter stay exactly the same.
+
+Choose a static periodic cubic tensor $H(q)=\sum_{\nu}B_\nu(q)H_\nu$ in the material coordinates, with positive dyadic symmetric control matrices and a nonnegative partition of unity. This gives one globally $C^2$ positive metric. For fixed $\epsilon$, both Loewner inequalities are linear simultaneously in all $H_\nu$ and in all physical $c_j$. The program separates violated eigenvector inequalities, checks each rounded control by exact integer principal minors and re-evaluates each retained proposal on the full sampled time and material grid. It also prices the unchanged world against the new metric and the changed world against the earlier fixed metric. This distinguishes the contribution of the static tensor from that of the second world change. The chosen spatial coefficients define the metric on the entire material torus independently of the evaluation grid.
