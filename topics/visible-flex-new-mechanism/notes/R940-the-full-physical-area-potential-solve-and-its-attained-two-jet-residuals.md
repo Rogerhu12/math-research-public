@@ -30,3 +30,26 @@ The `potential-j.npz` hashes, in order, are
 
 - 823ffacec7d3ebc22dc6caf7c8551894bd7d2aa8a997a5ecddb1990192e203ad
 - b0480fb4c1d25cc163921e89d4882348d8d76344ff5e329b846d2c33e517cb3f
+
+
+## Cancel an unintended cubic restriction in the scalar basis
+
+Write $r=1-y$. With the potential basis above the coefficient of $r^3$ at the pole is
+$$
+ c_3=-10A+4CL+\tfrac32L^2.
+$$
+The chosen free potential splines vanish through order three there, so they cannot change $c_3$. The physical pole has horizontal expansion $Lr\,n+O(r^3)$ and normal quadratic data. Hence in Cartesian tangent variables $q=Lr\,n$ the actual metric is $I+O(|q|^2)$ with first derivatives $O(|q|)$. The potential is
+$$
+ f=A-|q|^2/2+(c_3/L^3)|q|^3+O(|q|^4).
+$$
+Its covariant Hessian therefore has the linear term
+$$
+ (3c_3/L^3)|q|(I+\widehat q\,\widehat q^T),
+$$
+whereas $\tfrac12W'(f)g=-I+O(|q|^2)$. The exact equations force $c_3=0$. This unintentionally restricts $A$ to 1.7810664605144162 in the numerical normalization, while the returned solve chose about 1.9379149917149145. It is a restriction of the chosen scalar basis.
+
+To remove it **at the source**, add
+$$
+ (10A-4CL-\tfrac32L^2)y^3(1-y)^3
+$$
+to the fixed potential. This cancels $c_3$ for every $A$. Both prescribed waist and pole two-jets are unchanged. The linear dependence on $A$ is included in the Jacobian by adding $10y^3(1-y)^3$ to its basis column. The actual physical position fields remain available without this artificial area relation. The [corrected implementation](../scripts/r940_cancel_the_artificial_cubic_area_potential_jet_while_leaving_the_whole_physical_cap_free.py) is to be applied to the next returned coupled-pole array, retaining its actual accepted steps. The old runs are kept as the stated physical experiments. This correction does not replace their unmet whole-surface metric and geometry checks.
