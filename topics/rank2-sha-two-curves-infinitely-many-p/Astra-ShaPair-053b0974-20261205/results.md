@@ -109,3 +109,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.651.** [A uniform lower bound for uncancelled roots in the two actual native reductions](results/R57-651.md). 对每个惰性p在原次数同余取两行根重数，允许逐p任取代数闭包上非零系数对。组合后仅在至多Z个非零根上未消去的素数，其对数之和至多O(Z log(2Z))。证明用同一对有理级数的两层极及满秩行列式。
 
 - **R57.652.** [Few collisions of ordinary mass ratios at all levels and a uniform rank bound for the actual two-row pencil](results/R57-652.md). 每个大分裂q的每一层上，在任一大小M的加法陪集内，两行质量比的任一纤维至多O(M^(3/4))，任一非零平移的比值纤维至多O(√M)。原矩阵铅笔在全部阶上任意标量组合秩均为n−o(n)。
+
+- **R57.653.** [Exact separation of the two genuine logarithmic moments on every ordinary unit ball](results/R57-653.md). 除至X的O(√X)个分裂素数外，所有深度k、每个单位球上，两行对数矩除以各自质量后的差赋值恰为k−1。首阶差由同一固定非零有理椭圆函数给出。若两行原导数均为零，去掉任一四次单位根球轨道后，两行质量与对数矩组成的矩阵均满秩。
