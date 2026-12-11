@@ -107,3 +107,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.650.** [Independent alternating groups for the two native polynomials at arbitrarily many primes in bounded intervals](results/R57-650.md). 对任意H有无穷多个有界间距的H元惰性素数簇。在每个原首位次数j=(p−3)/4，两行多项式同时不可约，联合群含2H个独立交错群。反设强制各自非零结式被原p整除，标记值在原位正赋值而在全部较早簇内素位恰为−1。
 
 - **R57.651.** [A uniform lower bound for uncancelled roots in the two actual native reductions](results/R57-651.md). 对每个惰性p在原次数同余取两行根重数，允许逐p任取代数闭包上非零系数对。组合后仅在至多Z个非零根上未消去的素数，其对数之和至多O(Z log(2Z))。证明用同一对有理级数的两层极及满秩行列式。
+
+- **R57.652.** [Few collisions of ordinary mass ratios at all levels and a uniform rank bound for the actual two-row pencil](results/R57-652.md). 每个大分裂q的每一层上，在任一大小M的加法陪集内，两行质量比的任一纤维至多O(M^(3/4))，任一非零平移的比值纤维至多O(√M)。原矩阵铅笔在全部阶上任意标量组合秩均为n−o(n)。
