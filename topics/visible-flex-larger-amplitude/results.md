@@ -393,3 +393,5 @@
 - [R2025](results/R2025-two-entire-negatively-curved-collars-across-the-moving-flat-and-turning-intervals.md) A two-sided characteristic problem with different corner values bridges both moving boundaries of each flat panel. Both true rims have complete C² fixed-metric collars on thick closed shapes, or retain the arms by cutting windows strictly in the permanently planar intervals.
 
 - [R2029](results/R2029-reconnecting-all-eight-meridian-strips-through-the-two-complete-moving-collars.md) A symmetric hyperbolic continuation followed by a tangent ruled junction reconnects all eight true arm strips through the full negative-curvature collars while retaining both product caps, thickness and motion tests.
+
+- [R1908](results/R1908-an-exact-meridian-row-and-an-arbitrarily-accurate-angular-row-on-the-balanced-sphere.md) One material movie on the actual balanced sphere has an exact whole meridian row and any prescribed whole angular tolerance, while preserving both complete caps, the waist, every image and both endpoint displacements.
