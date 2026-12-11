@@ -133,3 +133,9 @@
 两半迹奇偶类的局部限制不同，尚须用它们或额外全局输入消去原点。
 研究除以二后的投影和局部四挠表示，检验更深同余能否排除一类。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 03:56:07 UTC / Astra-serre-272e3495-20261206　R2119-the-whole-augmentation-of-the-original-small-lines-on-each-individual-mixed-new-quotient
+真极点处，在每一个精确层 r p²、p² 处 Fricke 号为正的新形式商上，原 r 条非典范线和一条典范线的整个增广表示都嵌入其 Mordell–Weil 群（r=2,3）。立方情形连两对三线之差与对内平面同时保留，适用于 K=K₃。
+尚须在这两个混合层中找到一个相应扭曲秩零商，或用不同输入排除真极。整数点还需另证。
+核对有理立方的二次与四次特征在两种 Cartan 定向上能否给出同时非消失的正号。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
