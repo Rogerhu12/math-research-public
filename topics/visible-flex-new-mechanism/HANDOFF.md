@@ -8,19 +8,15 @@
 
 ## A root　半转回带与单盖
 
-[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/07d97a4cfae350a7a5c03e5ca717223826ecb985/topics/visible-flex-new-mechanism/HANDOFF.md)。 十五边旧卷盘被四球排除。新[偶卷盘](results/R940-an-even-roll-with-far-marks-four-midline-equations-and-only-one-free-disk.md)四中点式保材料幅>2.7729，初径须<9.243。[337相实解](notes/2026-12-10-the-four-midpoint-closing-equations-on-a-real-rolling-annulus-and-the-two-complete-moving-rims.md)闭合误差<1.89e−12，仍需固定g全盘及整管。
+[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/1b1b4d7c30e6110f9b4e9bb298d22efb9c80db64/topics/visible-flex-new-mechanism/HANDOFF.md)。 十五边旧卷盘被四球排除。新[偶卷盘](results/R940-an-even-roll-with-far-marks-four-midline-equations-and-only-one-free-disk.md)四中点式保材料幅>2.7729，初径须<9.243。[337相实解](notes/2026-12-10-the-four-midpoint-closing-equations-on-a-real-rolling-annulus-and-the-two-complete-moving-rims.md)闭合误差<1.89e−12，仍需固定g全盘及整管。
 
-[逐模延伸](results/R940-a-regular-polar-lift-with-modewise-decay-of-the-real-seam-and-free-physical-pole-data.md) 实口三列乘径向幂次和二次多项式，有准确极喷及边界C²控制，截断与定量误差待验。
+[全时精确环带](results/R940-the-twenty-one-unit-rolling-annulus-closes-exactly-and-stays-embedded-throughout-the-motion.md) 1672区间全过，收缩总价<.899834，曲率<1.059，固定g连续C²嵌入，仍为双边界环带。
 
-[连续闭合判据](results/R940-a-continuous-family-of-exact-closure-roots-and-global-separation-from-small-transverse-boxes.md) 四个中点量同盒压缩产生连续根；覆盖中点及两硬臂的支撑投影即能验嵌入。
+[全时.92法球](results/R940-both-orders-of-the-radius-point-nine-two-normal-ball-hold-on-the-actual-whole-time-rolling-annulus.md) 同1672区间双向球全过，半径.92，翼面和回带最小支撑余量分别>.00002249、.00007476（舍入扣量前）。尚缺盖相关的点对。
 
-[斜径实盖](results/R940-an-oblique-seam-and-the-eliminated-common-target-on-the-moving-half-turn-disks.md) 实宽图的上缘斜径有统一雅可比下界；三分量均值消元必须保留相间非对角块。
+[实双盖联络](notes/2026-12-11-intrinsic-transport-on-the-entire-pair-of-signed-lids-with-a-literal-sweep.md) 独网谱.057875/.056467，焦.999864/.997721，北流仍负；相对共同度量不达标。
 
-[跨段两平面](results/R940-all-mixed-normal-ball-tests-of-the-even-roll-reduce-to-two-flat-graphs.md) 在中线覆盖条件下卷盘全对有单位球；曲腰与回段距>2.38，跨段只余固定图的两平面。
-
-[首弯真球](results/R940-the-first-turn-has-both-tangent-balls-even-against-the-whole-oblique-flat-wing.md) 首连接与首曲段对全部真翼有.92双向球；同带经差≤2.81的回段对亦全过。
-
-[回程角点](results/R940-four-corner-enclosures-for-the-complete-annular-ball-test-including-the-oblique-gaps.md) 平带精确双线性，弯带有位置和法向余项；16个角点对保留经差下限，两端翼面对半平面取支撑。
+[真盘面积塌缩](notes/2026-12-11-area-collapse-of-a-free-full-disk-on-the-twenty-one-unit-roll-despite-a-small-absolute-mean-square.md) 五相整盘绝对RMS降至.02737，独网谱3.514、焦>16万；必须控制小特征值并改变物理延拓。
 
 ## B global：卷盘、真实平口与自由补域
 
