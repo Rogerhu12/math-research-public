@@ -169,3 +169,5 @@
 - [R2139](results/R2139-reconstructing-whole-sphere-maps-from-one-nonzero-gauss-residual.md) A uniform bound on one scalar Gauss residual yields a global quantitative position and metric estimate on the fixed R2118 sphere. Second forms are controlled under a uniform Sobolev bound.
 
 - [R2004](results/R2004-full-metric-cauchy-development-reaches-the-first-parabolic-latitude.md) Both full balanced Cauchy evolutions reach the first sampled curvature transition at 1.68984. On the 320-angle, 25-phase section the terminal spectral Gram peak is .0002197.
+
+- [R2143](results/R2143-weak-gauss-moments-for-global-positions-and-curvature.md) Uniform boundedness of the prescribed principal curvatures and uniform weak cancellation of the signed Gauss defect suffice for global maps with vanishing Gram error. Spatial smoothing controls their curvature.

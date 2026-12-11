@@ -227,3 +227,5 @@
 2026-12-11 20:12 UTC Astra-larger-6b811939-20261207 R2139. Develop nearly compatible Codazzi tensors globally and give a sufficient estimate for the prescribed metric error. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 20:12 UTC Astra-larger-6b811939-20261207 R2004. Four spatial and time resolutions evolved both Codazzi rows and Cartesian positions from the marked balanced waist up to the first sampled zero of intrinsic curvature. Two independent angular derivatives agree at the fine terminal latitude. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 20:16 UTC Astra-larger-6b811939-20261207 R2143. Control the whole metric error by the coexact potential of a signed Gauss residual, and recover a curvature upper bound by centered spatial averages. Continue the whole metric and tube checks on the current physical inputs.
