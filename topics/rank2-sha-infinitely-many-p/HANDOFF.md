@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：9c404998edd1754ee21568d0a291b904d6f20708
+最近读过的提交：efaccdab2d4f1a8996797a8f682e73e6aef74e26
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 
 ## 新增数学结论
 
-### R1919：One sign on the whole inert auxiliary product and the full-depth diagonal comparison
-
-两张真实对角表的混合矩在偶层归一后皆有非零剩余级数。全辅助群上的开根符号因此统一。研究素数惯性且参考混合坐标为单位时，原通常主部无限迫对角坐标在实际深度整层消失。[完整证明](results/R1919-one-sign-on-the-whole-inert-auxiliary-product-and-the-full-depth-diagonal-comparison.md)。
-
 ### R1920：Infinitely many primitive auxiliary tame rays inherit the nonzero marked 67 obstruction
 
 利用原67射线的57读数、完整辅助核分布和旋分塔内S单位的迹，把无穷外素传播到正密度变化的真实阶67驯角色。给出两向共同核，并证明独立增加辅助素因子时，至少一向能在每个高层检测到外素的比例指数趋一。[完整证明](results/R1920-infinitely-many-primitive-auxiliary-tame-rays-inherit-the-nonzero-marked-67-obstruction.md)。
@@ -38,3 +34,7 @@
 ### R1923：The relative Kato class at four fixed Mordell–Weil marks and the original secondary cup in a finite norm-one torus
 
 在两固定椭圆扭曲的四个 Mordell–Weil 标记上，将原 Kato 类升入三维广义 Jacobian；反射位两个半阿贝尔点的交叉差在同一范一环面商内，对所有严格有理点方向给原二次杯的准确读数；同一粗数水平集合可标出增长的惯性研究素因子。[完整证明](results/R1923-the-relative-kato-symbol-at-four-fixed-mordell-weil-marks-and-the-secondary-cup-in-a-finite-norm-one-torus.md)。
+
+### R1924：The full-degree ramified trace, its local cocycle and exclusion of every distinct principal series
+
+把判别式 −wB 的全部正号一阶试验纳入权二带标 Hecke 全度数迹，规避 q+1 分母。对所有模 p 局部表示给出 Sylow Jordan 块的上同调判据，并证明每个不同诱导角色的主系列在实际完整迹中贡献严格为零。故可以全部删去这些局部块，剩余项仍需非零。[完整证明](results/R1924-the-full-degree-ramified-trace-its-local-cocycle-and-exclusion-of-every-distinct-principal-series.md)。

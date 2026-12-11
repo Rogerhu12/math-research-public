@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1924（The full-degree ramified trace, its local cocycle and exclusion of every distinct principal series）**。把判别式 −wB 的全部正号一阶试验纳入权二带标 Hecke 全度数迹，规避 q+1 分母。对所有模 p 局部表示给出 Sylow Jordan 块的上同调判据，并证明每个不同诱导角色的主系列在实际完整迹中贡献严格为零。故可以全部删去这些局部块，剩余项仍需非零。[完整证明](results/R1924-the-full-degree-ramified-trace-its-local-cocycle-and-exclusion-of-every-distinct-principal-series.md)。
+
 - **R1923（The relative Kato class at four fixed Mordell–Weil marks and the original secondary cup in a finite norm-one torus）**。在两固定椭圆扭曲的四个 Mordell–Weil 标记上，将原 Kato 类升入三维广义 Jacobian；反射位两个半阿贝尔点的交叉差在同一范一环面商内，对所有严格有理点方向给原二次杯的准确读数；同一粗数水平集合可标出增长的惯性研究素因子。[完整证明](results/R1923-the-relative-kato-symbol-at-four-fixed-mordell-weil-marks-and-the-secondary-cup-in-a-finite-norm-one-torus.md)。
 
 - **R1922（Ordinary sign rigidity and the single missing digit at an anomalous reference prime）**。分裂处两个水平因子的积严格匹配，整辅助群共用一个开根符号。参考坐标是单位时恢复全深度，即使参考异常也至多在满奇深度损失一位。[完整证明](results/R1922-ordinary-sign-rigidity-and-the-single-missing-digit-at-an-anomalous-reference-prime.md)。
