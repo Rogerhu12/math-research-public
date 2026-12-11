@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-linear-system-on-the-opposite-primes-with-one-variable-per-split-prime**](results/R2119-a-linear-system-on-the-opposite-primes-with-one-variable-per-split-prime.md) 已证明。奇纯三次单位线且 3 恰除 p+1 时，另一三分之一点的范数代表要求反向支撑上每个素数满足一行线性剩余方程，只有分裂素数各一个变根变量。同一组根还须满足六次单位互反和 p 处消去中心后的局部立方条件。
+
+正反两个支撑的方程还须追踪来自同一实际标记和有理点的局部根，单独方程可解仍不足以推出存在性。 在分裂反向素数处也固定正向特征的无分歧值，消去两套方程之间独立变根的自由度。
+
 [**R2119-exact-multiplicative-descent-throughout-the-noncyclic-tower**](results/R2119-exact-multiplicative-descent-throughout-the-noncyclic-tower.md) 已证明。非循环第二层的任意 m≥2 上，给出全部局部有限的乘法投影及精确维数。末两行矩支撑由加法表平移两位计算。导数次数模 p−1 为一时需保留对数导数的 p 次幂项。
 
 乘法投影在 p 有限还须检验提升到全剩余表示。相邻层加法与乘法维数之差可用于控制实际秩或相对 Sha。 将上一层的精确乘法上界与本层加法下降的精确维数比较，分离来自上一层真实点的类。

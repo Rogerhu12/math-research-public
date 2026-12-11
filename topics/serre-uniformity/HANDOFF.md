@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：4abbd7df14aa64379ba6595a20adcfd9f9747e96。
+最近读过 README 的提交：d32967dc3d8c086bafe56dfd472f05380ccf7152。
 
 ## 近期已证明
+
+- [**R2119-a-linear-system-on-the-opposite-primes-with-one-variable-per-split-prime**](results/R2119-a-linear-system-on-the-opposite-primes-with-one-variable-per-split-prime.md) 已证明。奇纯三次单位线且 3 恰除 p+1 时，另一三分之一点的范数代表要求反向支撑上每个素数满足一行线性剩余方程，只有分裂素数各一个变根变量。同一组根还须满足六次单位互反和 p 处消去中心后的局部立方条件。
 
 - [**R2119-exact-multiplicative-descent-throughout-the-noncyclic-tower**](results/R2119-exact-multiplicative-descent-throughout-the-noncyclic-tower.md) 已证明。非循环第二层的任意 m≥2 上，给出全部局部有限的乘法投影及精确维数。末两行矩支撑由加法表平移两位计算。导数次数模 p−1 为一时需保留对数导数的 p 次幂项。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-last-coefficient-test-for-the-iterated-additive-descent**](results/R2119-the-last-coefficient-test-for-the-iterated-additive-descent.md) 已证明。三种非循环横跳统一在第二层计算归一不变导数。Weil 特征给出 D^p=D₀^(p−1)D，正阶导数除以配对系数后按 p−1 周期化。商积坐标在三个跳跃都有足够精度，普通下降阶乘消失后的下一项由 Hasse 首项检出。
 
-- [**R2119-full-joint-translations-for-the-actual-line-divisors-over-all-fundamental-coefficient-torsion**](results/R2119-full-joint-translations-for-the-actual-line-divisors-over-all-fundamental-coefficient-torsion.md) 已证明。对任意有限多个满射辅助线层及不同类型的二挠原点和 CM 检测，加入各层全部系数挠点后，实际 Kummer 平移仍同时取满各自的二秩系数格。每层取 d_r 个独立值，模 π_r 的 a_r 次幂之联合相对次数为 p 的 2Σa_r d_r 次幂。
-
 ## 当前缺口和工作文件
 
-乘法投影在 p 有限还须检验提升到全剩余表示。相邻层加法与乘法维数之差可用于控制实际秩或相对 Sha。
+正反两个支撑的方程还须追踪来自同一实际标记和有理点的局部根，单独方程可解仍不足以推出存在性。
 
-将上一层的精确乘法上界与本层加法下降的精确维数比较，分离来自上一层真实点的类。
+在分裂反向素数处也固定正向特征的无分歧值，消去两套方程之间独立变根的自由度。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
