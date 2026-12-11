@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：ea0bb8d3de665588cc32ce3252dde44a6fdb2f98。
+最近读过 README 的提交：059f39cd1b1571c2e774472475766c740111a77a。
 
 ## 近期已证明
+
+- [**R2119-seven-residue-classes-from-the-primes-where-the-three-quadratic-ramification-sets-differ**](results/R2119-seven-residue-classes-from-the-primes-where-the-three-quadratic-ramification-sets-differ.md) 已证明。整立方 J 与模四非分裂正规化子条件下，若 2、3 外三个二次域分歧指标不全相同的素数之积 ≤100000，则该积只可能为 1 或 11，且至少两域相等。273416 组筛余七行 Pell 同余与对应 p 惰性条件。
 
 - [**R2119-the-actual-cubic-unit-class-and-the-exact-two-part-of-the-reduction-order-at-its-detecting-primes**](results/R2119-the-actual-cubic-unit-class-and-the-exact-two-part-of-the-reduction-order-at-its-detecting-primes.md) 已证明。在整 B2 的奇 c 线上，原二挠三次域中 u=c+∛(1−c³) 的平方根给非平凡普通二次类域。全部 cD 与两条 −27 接触素位分裂，小分裂素上由约化自同态环导子的二部给出探测充要条件。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-all-admissible-receivers-in-the-single-factor-estimates**](results/R2119-all-admissible-receivers-in-the-single-factor-estimates.md) 已证明。单接收因子的不可除 Sha 维数两界扩至全部可用接收素数，其在有理素数中自然密度为 (p−3)/p。按残余 Frobenius 阶与首次非零主同余层分层，去掉在 K₁ 分裂以及首位非零的限制。
 
-- [**R2119-the-fixed-small-prime-class-test-in-degree-at-most-forty-eight**](results/R2119-the-fixed-small-prime-class-test-in-degree-at-most-forty-eight.md) 已证明。对有限多个 j 以外，射影五挠满或七、十一挠同时满。由三个小素数的混合模曲线属表和 Faltings，固定辅助素数的非极点分裂类域测试降至次数 ≤48，可从固定挠域与固定二次域中取基域。
-
 ## 当前缺口和工作文件
 
-真正的非分裂素位还可能来自约化自同态环的偶导子或大素数。
+筛的范围只限制不同分歧的素数，不控制共同分歧或 Pell 指数。
 
-继续在同一个三次域比较单位类和实际的 CM 比较。
+继续分析余下 Pell 序列在固定辅助塔上的实际满像。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
