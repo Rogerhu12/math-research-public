@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1937（An explicit triple-curve cycle for the angular deformation and its cuspidal trace）**。在有限扩张上把角变形写成模 p 真三重积曲线的 Chow 对应，不除 q 标架覆盖的 p 部。通过正则模上的坐标导子给出 B_U，及矩阵系数确定的全部图 (z,zg,Y_U(z))。其 h¹⊗h¹⊗h¹ 分量自动同调零，给出实际自扩张的 mod p étale Abel–Jacobi 类；Y 清尖点保证原迹只读中间上同调。尚未证该特定 AJ 类或重数迹非零。[完整证明](results/R1937-an-explicit-triple-curve-cycle-for-the-angular-deformation-and-its-cuspidal-trace.md)。
+
 - **R1936（A single prescribed Kato reflection and the exact local lifting obstruction at every ramification index）**。任一预定可达的原 Kato 反射类内，只需增加一处单对换素位即能同时升起两列。另在指定原反射位使标记按任意 e|b 全温分歧，完整局部提升的像恰为 eR，交叉障碍严格等于原二阶杯模 e，并可达到非零严格类的整阶数。[完整证明](results/R1936-a-single-prescribed-kato-reflection-and-the-exact-local-lifting-obstruction-at-every-ramification-index.md)。
 
 - **R1935（An ordinary-only trace on an open Galois subgroup and the multiplicity trace class）**。旧全级只需提高到 24N 即可在每个 determinant 选普通点扭，去掉反射限制。若原 Selmer 维至少三，在 G_{Q(E[p],μ_{24N})} 上每个群元素的整个 E[p] 值变形迹均为零，单个 Weil 分量也成立。推出每个孤立半单同型块上的重数加权 Galois 类必须为内导子，对其余块无半单假设。[完整证明](results/R1935-an-ordinary-only-trace-on-an-open-galois-subgroup-and-the-multiplicity-trace-class.md)。

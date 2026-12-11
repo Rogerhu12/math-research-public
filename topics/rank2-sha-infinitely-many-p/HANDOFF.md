@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a9e0a58618d4d8f9ad01134a901c62450c5fc75e
+最近读过的提交：1a1a1c494d406449dccaf09273bde2b0ebc9bb11
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 
 ## 新增数学结论
 
-### R1933：An integral convolution unit and the translated Bianchi cocycle for the entire marked central column
-
-用原曲线四挠点构造增广为 (π−1)/6 的整群环单位，使同一 K 有理相关和保留各辅助 q 幂角色的整个真实中心列。完整旧标记的相关和由固定 180 层 Sczech 余循环给出，共有固定外分母，整列欧氏字长为 O(ℓ log ℓ)。[完整证明](results/R1933-an-integral-convolution-unit-and-the-translated-bianchi-cocycle-for-the-entire-marked-central-column.md)。
-
 ### R1934：The full primary profile on one block and the exact point determinant at every pair
 
 原矩在每个参考可逆的惯性对上，截断赋值等于整个通常主部阶的赋值加两倍有理点约化行列式的赋值。一组辅助素数的嵌套子集同时达到各偶数阶的最小赋值，随深度恢复全部有限因子和可除余秩。[完整证明](results/R1934-the-full-primary-profile-on-one-block-and-the-exact-point-determinant-at-every-pair.md)。
@@ -34,3 +30,7 @@
 ### R1936：A single prescribed Kato reflection and the exact local lifting obstruction at every ramification index
 
 任一预定可达的原 Kato 反射类内，只需增加一处单对换素位即能同时升起两列。另在指定原反射位使标记按任意 e|b 全温分歧，完整局部提升的像恰为 eR，交叉障碍严格等于原二阶杯模 e，并可达到非零严格类的整阶数。[完整证明](results/R1936-a-single-prescribed-kato-reflection-and-the-exact-local-lifting-obstruction-at-every-ramification-index.md)。
+
+### R1937：An explicit triple-curve cycle for the angular deformation and its cuspidal trace
+
+在有限扩张上把角变形写成模 p 真三重积曲线的 Chow 对应，不除 q 标架覆盖的 p 部。通过正则模上的坐标导子给出 B_U，及矩阵系数确定的全部图 (z,zg,Y_U(z))。其 h¹⊗h¹⊗h¹ 分量自动同调零，给出实际自扩张的 mod p étale Abel–Jacobi 类；Y 清尖点保证原迹只读中间上同调。尚未证该特定 AJ 类或重数迹非零。[完整证明](results/R1937-an-explicit-triple-curve-cycle-for-the-angular-deformation-and-its-cuspidal-trace.md)。
