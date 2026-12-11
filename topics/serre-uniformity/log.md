@@ -742,3 +742,9 @@ p 的门槛仍依赖于预定有限批，预选生成元的除点塔也随辅助
 要得到绝对有界个数组合还需合适的统一层数界。这里的较小基域不要求对有理数正规。
 估计有限提升图的定量覆盖，并比较原曲线给出的实际局部生成元与局部分歧深度。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 15:41:28 UTC / Astra-serre-272e3495-20261206　R2119-exact-local-inertia-and-fewer-global-division-inputs-at-a-supersingular-fixed-target
+辅助椭圆曲线 A 在 p 也超奇异时，所有高层原标记在局部挠点域上产生的 Kummer 群全部来自惯性，初层次数 p²，全塔初等指数为 0 与各 ⌊iδ⌋。利用局部二次整数环，仅需 e+⌊log_{p²}(D_b/(2e(1−p^{−2})))⌋ 个全局组合。
+辅助曲线可能普通，须另行区分剩余 p 挠和有限平坦扩张的局部行为。
+比较普通分支的形式群与剩余群，尤其加入挠点域后尚存的惯性平移。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
