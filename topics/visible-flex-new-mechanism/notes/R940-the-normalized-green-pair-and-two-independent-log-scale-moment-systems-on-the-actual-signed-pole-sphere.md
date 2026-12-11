@@ -97,3 +97,24 @@ $$
 This is the polar factor of the physical coframe times the inverse of the Cartesian disk differential. The code differentiates it and the area quotient using the physical and chart second derivatives, then integrates the signed correction against both monomial derivatives. The sampled maximum norm of the connection remainder drops from 1.62126 to .93562 and .18097. However on the tight grid the corrected moment disagreement reaches .0000054681 versus .0000001184 before correction. A quadrature or implementation discrepancy remains to be isolated. The direct relative eigenvalues above are computed separately from first derivatives.
 
 Archive 16538853419 SHA-256 45223b41e321b1086ca559a0cd550e6e21bc8811d34d78dfdd84c807dcd8f4b1. `frozen-log-metric.npz` SHA-256 37c7143f9dce7b0e251342946780d3372a37261bd45e3cae5c3ae043ebb4a86b, `fitted.json` SHA-256 a7ebb91a686f2e7308efefdc2ca2cafa831cb1e714f2a42d33825b3e2708dd7c, `new.json` SHA-256 e104d02e7befb408e37deedac0979332a4d6558b9306e2298122000664bced31, `tight.json` SHA-256 007b410d3b925612f6f95b450b860d8c38ca771fd9c86c2599977e945491e855.
+
+## Fixed-coordinate isolation of the zero-mode discrepancy
+
+The [separate physical integrations](https://github.com/Rogerhu12/math-research-public/blob/6b9b89ce7e360c24818e8fe7db9c3a5a5d112608/topics/visible-flex-new-mechanism/scripts/r940_release_the_impossible_common_pole_jet_and_solve_an_exactly_compatible_cubic_physical_family.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/6b9b89ce7e360c24818e8fe7db9c3a5a5d112608/topics/visible-flex-new-mechanism/computations/20261211-adjusted-common-pole-curvature-with-an-exact-physical-determinant.json) in run 48821028620 hold the 54-step normal field, the 439-coefficient target and the actual computed registration of each disk fixed. At $t=0,1/4,1$ the 68-direction chart systems are solved only at the first quadrature. Subsequent quadratures vary the angular shift, radial order and the splits at both the literal correction radius and the collar end without recomputing any chart coefficients.
+
+Separate the physical frame from the scale as follows. Write $E=\omega-Jdu$ in the disk. For a test $f=z^m|z|^{2k}$ the corrected integral is
+$$
+   \int f\,d\mu-\int df\wedge\omega+\int df\wedge Jdu
+        = 2\pi\,{\bf 1}_{m=0}+\int df\wedge Jdu .
+$$
+Here $d\omega=-d\mu$ and the trace of $\omega$ is $-d\arg z$. The numerical right side tests just the differentiated area scale. In the physical frame the derivative of the polar rotation angle before subtracting $\arg z$ can also be omitted from the integrated correction: its trace angle is constant on the boundary. Its angle lift over the annulus exists by zero winding there, and in these regular polar charts it has bounded limit at the center. Integrate $df$ against its exact differential and send the inner radius to zero.
+
+On the last 1024-site, order-twelve check, differences between the two displayed forms in recovered moments are below $2.34\cdot10^{-9}$ at all three times. Omitting the polar rotation derivative changes them by less than $2.68\cdot10^{-10}$. But both forms have absolute constant-mode errors approximately $4.46,4.79,5.37$ times $10^{-6}$ respectively, already present with the initial quadrature.
+
+**Correction to the comparison convention above.** The earlier indirect comparisons set the boundary mean using tangential speed alone. That substitution is valid in the exact conformal chart, and need not hold in a finite trial chart. For $s=0$ on the waist, angular speed $p_x>0$, physical speed $l(x)$, radial parameter speed $L$, and $s_y<0$, the needed value is
+$$
+        u_b=\tfrac12\log\frac{l(x)L}{p_x(-s_y)}.
+$$
+The difference from $\log(l(x)/p_x)$ is $\frac12\log[Lp_x/(l(x)(-s_y))]$. The mean is formed using $p_x\,dx$. This changes only the constant in the indirect recovery. The direct logarithmic scale integrals, all nonconstant coefficients, the physical steps, and the two relative eigenvalues in the frozen comparison were computed without this substitution. The old indirect differences are diagnostics for the old convention only.
+
+Archive 16542781055 SHA-256 57bb01e3da8128e141448063cde34c07cc3d2c830c5ddd91f49d3e7e8a1d91ad. `equations.json` SHA-256 f1ddf8265656add573db93bfb4998e0c6e81338f31f9dee01d298fa999d7c92e, `charts.npz` SHA-256 c8060ad46af127d8bf589c21cbe0c19dbda101a320ff5401421c4df9866fe95c.
