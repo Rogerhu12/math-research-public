@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=b1df88eaf84935541ae8f402fdecee63c1045933
+          baseline=58cdc7a487c42720601d3b5bedf615841751feb1
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -26,13 +26,13 @@ jobs:
           test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
           echo "READ_HEAD $(git rev-parse origin/main)"
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - name: Bound every shoulder arc of the moving three arms
+      - name: Use opposing tangent balls at adjacent level points
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
           cat > four.cpp <<'ASTRA_LITERAL'
-          // Four constraints per normal from two neighbours on the level circle.
+          // Coupled opposite-ball constraints on the level graph of the moving arms.
           #include <bits/stdc++.h>
           using namespace std;
           const double pi=3.14159265358979323846,R=.285,Z=.5,d=Z-R,NEG=-1.e8;
@@ -99,112 +99,152 @@ jobs:
              }
              return chord*(a+t*v/(1-v))+1.e-9;
            }
-           Edge edge(const Cell&v,const Cell&w){
-            double da=cs-v.hi/w.lo-1.e-10,db=cs-v.lo/w.hi+1.e-10;
-            double k=0;
-            for(double r:{v.lo,v.hi})for(double s:{w.lo,w.hi})k=max(k,(r*r/s+s-2*r*cs)/(2*R));
-            k+=1.e-10;
-            double A=max({0.,da,-db})/sn,B=k/sn,T=1.;
-            if(A>B)T=(A*B+sqrt(1+A*A-B*B))/(1+A*A)+1.e-9;
-            return {da,db,k,A,B,T,length(chord(v,w,cs))};
-           }
-           Grid(int n0,double width,double diam):D(diam),dh(pi*2/3/n0),h(width),cs(cosine(dh)),sn(sine(dh)),c2(cosine(2*dh)),n(n0),c(n+1),left(n+1),right(n+1){
+          
+           Grid(int n0,double width,double diam):D(diam),dh(pi*2/3/n0),h(width),cs(cosine(dh)),sn(sine(dh)),c2(cosine(2*dh)),n(n0),c(n+1){
              for(int i=0;i<=n;i++)c[i]=cells(i);
-             for(int i=1;i<n;i++)for(auto &b:c[i]){
-              left[i].push_back({});right[i].push_back({});
-              for(auto &a:c[i-1])left[i].back().push_back(edge(b,a));
-              for(auto &a:c[i+1])right[i].back().push_back(edge(b,a));
-             }
            }
-           double maxx(const Cell&b,const Edge&p,const Edge&q){
-             double x=min(p.xmax,q.xmax),a=max(p.da+q.da,-p.db-q.db);
-             if(a>0)x=min(x,(p.w+q.w)/a+1.e-9);
-             if(x<b.mn)return -1.;
-             for(auto &t:{p,q})for(int j=0;j<2;j++){
-              double H=b.h[j],K=b.k[j],A=t.A,B=t.B;
-              if(H<=K*b.mn)continue;
-              // Require x*x+(A*x-B)_+^2+(H-K*x)_+^2 <= 1 somewhere.
-              double u=clamp(H*K/(1+K*K),b.mn,x);
-              if(A*u>B)u=clamp((H*K+A*B)/(1+K*K+A*A),b.mn,x);
-              if(u*K>H)u=clamp(A*B/(1+A*A),b.mn,x);
-              double F=sq(u)+sq(max(0.,A*u-B))+sq(max(0.,H-K*u));
-              // convex lower tangent test, valid for any trial u
-              double dF=2*(u+A*max(0.,A*u-B)-K*max(0.,H-K*u));
-              if(F+dF*((dF>0?b.mn:x)-u)>1.00000001)return -1.;
+           struct State{
+            double q,g,m,M;
+            array<double,5> val;
+            int pred=-1;
+           };
+           using Row=vector<vector<State>>;
+           vector<vector<State>> states(int i,double step){
+            vector<vector<State>> out(c[i].size());
+            double lim=D-2*R;
+            for(auto &v:c[i]){
+             double l=v.lo,u=v.hi;
+             int k=int(ceil(1/(v.mn*step)))+1;
+             if(i==1||i==n-1){
+              double q=i==1?-sn/cs:sn/cs;
+              out[v.j].push_back({q,.00001,.686*cs,.692*cs});
+              continue;
              }
-             return min(1.,x);
+             struct Lower{double H,K,B;};
+             vector<Lower> planes;
+             for(int j=-6;j<=6;j++){
+              double a=disk(i+n+j),b=disk(i+n*3/2+j);
+              double co=cosine(j*dh),si=sine(j*dh);
+              planes.push_back({(sq(l+b*co)+sq(b*si)+sq(d)+sq(R)-sq(lim)-.00002)/(2*R*d),(u+b*co)/d,b*si/d});
+              planes.push_back({(3*sq(R)-sq(u-a*co)-sq(a*si)-sq(d)-.00002)/(2*R*d),(u-a*co)/d,-a*si/d});
+             }
+             double g=step*.500001;
+             for(int j=-k;j<=k;j++){
+              double q=j*step,A=1+sq(max(0.,abs(q)-g)),m=v.mn-1.e-8,M=1/sqrt(A)+1.e-9;
+              if(m>M)continue;
+              for(auto [H0,K0,B]:planes){
+                double H=H0-1.e-8,K=K0+B*q+abs(B)*g+1.e-8;
+                if(H<=0 || (H<=1&&K>=H*sqrt(A)))continue;
+                double F=A+K*K,E=F-A*H*H+1.e-8;
+                if(E<0){M=-1.;break;}
+                double u=H*K/F,t=sqrt(E)/F;
+                if(H>1)m=max(m,u-t-1.e-8);
+                if(K<H*sqrt(A))M=min(M,u+t+1.e-8);
+                if(m>M)break;
+              }
+              if(m<=M)out[v.j].push_back({q,g,m,M});
+             }
+            }
+            return out;
            }
-           double special(const Cell& a,int large){
-             if(!large)return 0;
+           double special(const Cell& a){
              double delta=0;
              for(double radius:{a.lo,a.hi})for(double x:{1.152,1.155})delta=max(delta,sqrt(sq(radius*c2-x)+sq(radius*sine(2*dh)-.154)+sq(.038)));
-             if(delta>.331)throw runtime_error("endpoint chord");
              return length(delta+1.e-9);
            }
-           void run(double lambda,bool detail,int large=1){
-            using Mat=vector<vector<double>>;
-            Mat dp(c[0].size(),vector<double>(c[1].size(),NEG));
-            double maxedge=0;
-            vector<vector<vector<int>>> paths(n+1);
-            for(auto &a:c[0])for(auto &b:c[1]){
-              double l=large?.15401:length(chord(a,b,cs));
-              dp[a.j][b.j]=l*.5-lambda*dh*(a.lo-R*.70);
-            }
-            for(int i=1;i<n;i++){
-             Mat ndp(c[i].size(),vector<double>(c[i+1].size(),NEG));
-             paths[i].resize(c[i].size(),vector<int>(c[i+1].size(),-1));
-             Mat across(c[i-1].size(),vector<double>(c[i+1].size()));
-             for(auto &a:c[i-1])for(auto &q:c[i+1]){
-              double len=chord(a,q,c2);
-              across[a.j][q.j]=i>1+large&&i<n-1-large&&len<=.331?length(len):1.e5;
-             }
-             for(auto &b:c[i])for(auto &a:c[i-1]){
-              double base=dp[a.j][b.j];if(base<NEG/2)continue;
-              auto &p=left[i][b.j][a.j];
-              if(p.xmax<b.mn)continue;
-              for(auto &q:c[i+1]){
-                auto &e=right[i][b.j][q.j];
-                double x=maxx(b,p,e);if(x<0)continue;
-                double edge=max(e.len,p.len);maxedge=max(maxedge,edge);
-                double prev=p.len,post=e.len;
-                if(large){
-                 if(i==1){prev=.15401;post=special(q,1);}
-                 if(i==2)prev=special(b,1);
-                 if(i==n-2)post=special(b,1);
-                 if(i==n-1){prev=special(a,1);post=.15401;}
+           // Test two touching-ball normals at once. Maximize x at the first one.
+           double pairmax(const State&p,const State&q,double alo,double ahi,double blo,double bhi,double d2,double M,double L){
+              double a=p.m,b=q.m;
+              double A=1+sq(p.q),B=1+sq(q.q),C=cs*(1+p.q*q.q)+sn*(p.q-q.q);
+              double w=.80*sq(R);
+              double slack=d2+4*sq(R*(p.g+q.g))+1.e-8;
+              for(int j=0;j<3;j++){
+               double u=j==0?0:j==1?R*alo:-R*ahi,v=j==0?0:j==1?R*blo:-R*bhi;
+               for(int k=0;k<2;k++){
+                double t=k==0?M:a,s=clamp((w*C*t-v)/(w*B),b,L);
+                double f=w*(A*t*t+B*s*s-2*C*t*s)+2*(u*t+v*s)-slack;
+                if(f<=0)continue;
+                double df=2*(w*(A*t-C*s)+u);
+                if(f+df*((df>=0?a:M)-t)>1.e-9)return -1.;
+                if(k==0&&df>1.e-8)M=min(M,t-(f-1.e-9)/df+1.e-8);
+                if(M<a)return -1.;
+               }
+              }
+              return M;
+           }
+           void run(double step,bool detail){
+            const double la[5]={.4,.85,1.25,1.65,2.05};
+            vector<Row> nodes(n+1);
+            for(int i=1;i<n;i++)nodes[i]=states(i,step);
+            for(auto &v:nodes[1])for(auto&p:v)for(int k=0;k<5;k++)p.val[k]=.15401-la[k]*dh*(1.197-R*.70);
+            for(int i=1;i<n-1;i++){
+             auto &S=nodes[i],&T=nodes[i+1];
+             for(auto&v:T)for(auto&q:v)q.val.fill(NEG);
+             for(auto&r:c[i])if(S[r.j].size())for(auto&s:c[i+1])if(T[s.j].size()){
+              double dmax=chord(r,s,cs),d2=sq(dmax),W=d2/(2*R)+1.e-9;
+              double len=i==1?special(s):i==n-2?special(r):length(dmax);
+              struct Opt{State*v;double lo,hi,M;int j;};
+              vector<Opt>B;
+              for(auto&q:T[s.j]){
+               double u=(q.q-q.g)*sn-cs,v=(q.q+q.g)*sn-cs;
+               double lo=s.lo+min(u*r.lo,u*r.hi)-1.e-9,hi=s.hi+max(v*r.lo,v*r.hi)+1.e-9;
+               double a=max(lo,-hi),M=q.M;
+               if(a>0)M=min(M,W/a+1.e-8);
+               if(M>=q.m)B.push_back({&q,lo,hi,M,0});
+              }
+              if(B.empty())continue;
+              int k0=0;
+              for(auto&p:S[r.j]){
+               int prev=(k0++)*10000+r.j;
+               if(p.val[0]<NEG/2)continue;
+               double u=(p.q-p.g)*sn+cs,v=(p.q+p.g)*sn+cs;
+               double lo=min(u*s.lo,u*s.hi)-r.hi-1.e-9,hi=max(v*s.lo,v*s.hi)-r.lo+1.e-9;
+               double a=max(lo,-hi),M=p.M;
+               if(a>0)M=min(M,W/a+1.e-8);
+               if(M<p.m)continue;
+               for(auto&e:B){
+                auto&q=*e.v;
+                double x=pairmax(p,q,lo,hi,e.lo,e.hi,d2,M,e.M);
+                if(x<0)continue;
+                double weight=dh*(r.lo-R*x);
+                for(int k=0;k<5;k++){
+                 double t=p.val[k]+len-la[k]*weight;
+                 if(t>q.val[k]){q.val[k]=t;if(k==2)q.pred=prev;}
                 }
-                double v=base+.5*min(prev+post,across[a.j][q.j])-lambda*dh*(b.lo-R*x);
-                if(v>ndp[b.j][q.j]){
-                  ndp[b.j][q.j]=v;paths[i][b.j][q.j]=a.j;
-                }
+               }
               }
              }
-             dp.swap(ndp);
             }
-            vector<int> pick(n+1);
-            double upper=NEG;
-            for(auto &b:c[n-1])for(auto&a:c[n]){
-              double v=dp[b.j][a.j]+.5*(large?.15401:length(chord(b,a,cs)))+lambda*(pi*2/3)*(D*.5-R);
-              if(v>upper){upper=v;pick[n-1]=b.j;pick[n]=a.j;}
-            }
-            cout<<setprecision(14)<<"bounds "<<large<<" "<<n<<" "<<h<<" "<<D<<" "<<lambda<<" "<<upper<<" "<<maxedge<<endl;
-            if(detail&&upper>0){
-              for(int j=n-1;j>=1;--j)pick[j-1]=paths[j][pick[j]][pick[j+1]];
-              cout<<"control "<<lambda;
-              for(int i=0;i<=n;i++)cout<<" "<<c[i][pick[i]].lo;
+            for(int k=0;k<5;k++){
+             double z=NEG;int t=-1;
+             for(auto&r:c[n-1]){
+               int j=0;
+               for(auto&p:nodes[n-1][r.j]){
+                 double v=p.val[k]+.15401-la[k]*dh*(r.lo-R*p.M)+la[k]*2*pi/3*(D/2-R);
+                 if(v>z){z=v;t=j*10000+r.j;}
+                 ++j;
+               }
+             }
+             cout<<setprecision(14)<<"bounds "<<n<<" "<<h<<" "<<step<<" "<<D<<" "<<la[k]<<" "<<z<<endl;
+             if(detail&&k==2&&z>0){
+              cout<<"control "<<D;
+              for(int i=n-1;i>=1;--i){
+                int j=t%10000;
+                auto&p=nodes[i][j][t/10000];
+                cout<<" ("<<c[i][j].lo<<","<<p.q<<","<<p.m<<","<<p.M<<")";
+                t=p.pred;
+              }
               cout<<endl;
+             }
             }
            }
           };
           int main(){
-           for(int n:{22,24,26,28,30,32,34,36}){
-             Grid g(n,.003,2.85);
-             for(double l:{.9,1.1,1.3,1.5,1.7})g.run(l,l==1.5);
+           for(int n:{22,26,30,34}){
+             Grid g(n,.003,2.85);g.run(.05,n==26);
            }
-           for(double d:{2.75,2.80,2.85}){
-             Grid g(28,.0018,d);
-             for(double l:{.9,1.15,1.4,1.65})g.run(l,l==1.4);
-             g.run(1.4,false,0);
+           for(double D:{2.80,2.825,2.85}){
+             Grid g(26,.0016,D);g.run(.032,true);
            }
           }
           ASTRA_LITERAL
@@ -213,7 +253,7 @@ jobs:
           sha256sum four.cpp four.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: spatial-three-arm-closing-intervals
+          name: spatial-opposed-shoulder-balls
           path: |
             ${{ runner.temp }}/four.cpp
             ${{ runner.temp }}/four.txt
