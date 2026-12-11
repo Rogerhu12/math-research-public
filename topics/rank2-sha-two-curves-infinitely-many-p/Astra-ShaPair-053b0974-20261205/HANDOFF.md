@@ -72,6 +72,10 @@ R499–503：在 3 有 Frobenius 边界的闭循环，经 X₀(96) 八重无分�
 
 [全证](results/R57-518.md)。导子 q 的二面体域上，范数核的 λ 下降在每处与原通常 q 下降相同。新分量的 q 幂 Selmer 重数为奇正数，两原曲线在该域的余秩均至少 q+2。
 
+## R519 — 反圆分塔每一原始层的剩余局部条件都精确等于原条件
+
+[全证](results/R57-519.md)。用 Heegner 迹关系给出每层局部范数中的原始方向，再用二面体奇偶性排除另一个方向损失。各层范数核的素元下降取正号都等于原曲线通常 q 下降。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -80,6 +84,6 @@ R499–503：在 3 有 Frobenius 边界的闭循环，经 X₀(96) 八重无分�
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：把新分量的 λ 挠元送回有理正号，计算迹零点的一阶导数和非消失条件。
+下一步：对深层用点的非消失和欧拉系统计算原始层的秩及剩余 Ш 长度，判断能否给出统一上界。
 
-最近读点：43911566a2a45dca99ca4b53da5b475d1288d415
+最近读点：3044eb442880b29f1ee72953ba18fff73f97eb9e
