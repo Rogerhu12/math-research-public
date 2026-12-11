@@ -500,3 +500,5 @@
 - R940 已证明 [非保角实图的二喷余项](results/R940-a-two-jet-correction-to-the-signed-gaussian-measure-for-actual-nonconformal-registrations.md) 正交框架联络减Jdu在镜圈切向为零，修正两项高斯矩和双对数势得到实际尺度，势余≤4‖E‖∞；实际剪切由共轭残差精确给出。
 
 - [第二件595实段闭球全管≥.82483>D₀/10且同物双签>2.47652/3.31783、去标差>.14930，面积与总均曲率恒定](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-second-continuously-thick-movie-closes-all-595-explicit-physical-segments-and-both-endpoint-signs)
+
+- [全厚192球的原0/5宏标强制任共同g误>.30740016；同时允许初末标及末整像偏移.10569946仍严排1ppm](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#three-conformal-marks-suffice-for-the-macro-test-but-the-original-pair-forces-a-physical-change)
