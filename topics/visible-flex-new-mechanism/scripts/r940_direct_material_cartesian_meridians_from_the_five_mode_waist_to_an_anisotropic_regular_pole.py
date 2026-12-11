@@ -48,9 +48,11 @@ class Profile:
         self.B=np.stack([F(c),F.deriv()(c)*u,F.deriv(2)(c)*u*u-F.deriv()(c)*q*q*c])
         P=spline(cfg,"profile_knots",4,5)
         self.D=np.stack([P(v,i)/L**i for i in range(3)])
-        self.k=self.D.shape[-1]
+        self.k0=self.D.shape[-1]
+        self.speeds=spline(cfg,"speed_knots",3,3)(v)
+        self.k=self.k0+self.speeds.shape[1]
     def fields(self,x):
-        J,Jp,Jpp=self.B+self.D@x[:self.k]
+        J,Jp,Jpp=self.B+self.D@x[:self.k0]
         if np.min(J)<=0:raise ValueError("radial collapse")
         K=-Jpp/J
         DK=-(self.D[2]+K[:,None]*self.D[0])/J[:,None]
@@ -118,7 +120,7 @@ class Surface:
         z[:,2]+=np.einsum("ikj,k->ij",self.pole,[x[0],h,d])
         if jac:self.tail=np.stack([self.pole[:,0],d*self.pole[:,1]+h*self.pole[:,2]],axis=-1)
         return z
-    def local(self,X,r,info=False):
+    def local(self,X,r,speed,info=False):
         cfg=self.cfg
         dot=lambda a,b:(a*b).sum(axis=0)
         F,V,W,A,B,D=X
@@ -140,7 +142,7 @@ class Surface:
         R=cfg["R"];hi=R*(mean+split);lo=R*(split-mean)
         radius=np.sqrt(dot(F,F))
         if not np.iscomplexobj(X) and (np.min(det)<.005 or not np.all(np.isfinite(hor))):raise ValueError("immersion range")
-        E=a-1.;G=c/r**2-1.;B=b/r
+        E=a/speed**2-1.;G=c/r**2-1.;B=b/(r*speed)
         half=.5*(E+G)
         gap=np.sqrt((.5*(E-G))**2+B*B+1.e-24)
         if info:
@@ -166,7 +168,9 @@ class Surface:
         scale=C0(self.cfg)*(1-self.v)
         r=np.repeat(J/scale,len(self.phi))
         X=self.jets(z[k:],jac)
-        val=self.local(X,r,info)
+        speed=np.repeat(1.+self.q.speeds@z[self.q.k0:k],len(self.phi))
+        if min(speed)<=.25:raise ValueError("speed profile")
+        val=self.local(X,r,speed,info)
         if info:
             val.update(height=float(z[k]),eta=float(z[k+1]),minimum_J_ratio=float(np.min(r)))
             return val
@@ -178,16 +182,18 @@ class Surface:
         for i in range(6):
             for j in range(3):
                 trial[i,j]+=1j*delta
-                d[:,i,j]=self.local(trial,r).imag/delta
+                d[:,i,j]=self.local(trial,r,speed).imag/delta
                 trial[i,j]=X[i,j]
-        dr=self.local(X,r+1j*delta).imag/delta
+        dr=self.local(X,r+1j*delta,speed).imag/delta
+        ds=self.local(X,r,speed+1j*delta).imag/delta
+        S=sp.csr_matrix(np.repeat(self.q.speeds,len(self.phi),axis=0))
         P=sp.csr_matrix(np.repeat(self.q.D[0]/scale[:,None],len(self.phi),axis=0))
         b=self.d
         H=np.zeros((len(z),len(z)));gradient=np.zeros(len(z))
         for j,f in enumerate(val):
             keep=np.flatnonzero(np.abs(f)>1.e-9)
             if not len(keep):continue
-            O=[weight(P,dr[j]),sp.csr_matrix(np.einsum("ij,ijk->jk",d[j,:,2],self.tail))]
+            O=[weight(P,dr[j]),weight(S,ds[j]),sp.csr_matrix(np.einsum("ij,ijk->jk",d[j,:,2],self.tail))]
             for col in range(3):
                 Q=sum(weight(self.operators[i][col],d[j,i,col]) for i in range(6) if np.any(d[j,i,col]))
                 if not sp.issparse(Q):Q=sp.csr_matrix((self.nodes,b))
@@ -280,6 +286,62 @@ def marks(cfg,off):
     v=np.array(cfg["knots"])
     return (v[:-1,None]+np.outer(np.diff(v),off)).ravel()
 
+def expand_direct(cfg,P,p,data):
+    x=data["X"]
+    old=data["time_controls"];m=int(data["modes"])+1
+    n=cfg["modes"]+1
+    assert n>=m
+    k=P.k0
+    profile=np.r_[x[:k],np.zeros(P.k-k)]
+    z=x[k:].reshape(len(old),-1)
+    q=z[:,2:].reshape(len(old),3,-1,m)
+    new=np.zeros((*q.shape[:-1],n));new[:,:,:,:m]=q
+    y=np.hstack([z[:,:2],new.reshape(len(old),-1)])
+    assert y.shape[1]==p
+    table=CubicSpline(old,y,axis=0)(np.asarray(cfg["time_controls"]))
+    return np.r_[profile,table.ravel()]
+
+def latitude_window(cfg,x,times):
+    Y=marks(cfg,[.017,.158,.371,.563,.777,.912,.994])
+    y=np.unique(np.r_[Y,.000031,.99995])
+    phi=np.unique(np.r_[0.,np.pi/2,(np.arange(111)+.219)*np.pi/222])
+    k=Profile(cfg,y).k
+    U=CubicSpline(cfg["time_controls"],x[k:].reshape(len(cfg["time_controls"]),-1),axis=0)
+    fields=[]
+    for t in times:
+        o=Surface(cfg,y,phi,t)
+        X=o.jets(U(t),False)
+        p=X[1];q=X[2]
+        dots=np.stack([(p*p).sum(axis=0),(p*q).sum(axis=0),(q*q).sum(axis=0)])
+        fields.append(dots.reshape(3,len(y),-1))
+        del o
+    a,b,c=np.concatenate(fields,axis=2)
+    det=a*c-b*b
+    if det.min()<=0:raise ValueError("singular radial window")
+    m=.5*np.log(c/a);left=m.min(axis=1);right=m.max(axis=1)
+    idx=np.arange(len(y))
+    for j in range(44):
+        v=.5*(left+right)
+        w=np.exp(v[:,None])
+        A=a*w;C=c/w;gap=np.hypot(A-C,2*b)
+        H=.5*(A+C+gap)
+        P=np.argmax(H,axis=1);Q=np.argmax(H/det,axis=1)
+        slopes=(A-C)/np.maximum(gap,1.e-300)
+        grad=slopes[idx,P]+slopes[idx,Q]
+        if j==43:break
+        left=np.where(grad<=0,v,left);right=np.where(grad>=0,v,right)
+    high=H[idx,P];low=det[idx,Q]/H[idx,Q]
+    err=(high-low)/(high+low)
+    d=(high+low)*.5
+    def mark(i):
+        z,r=divmod(i,len(phi));return [float(times[z]),float(phi[r])]
+    h=int(np.argmax(err));pair=np.unravel_index(int(np.argmax(abs(b)/np.sqrt(a*c))),a.shape)
+    row=dict(tolerance=float(np.max(err)),bracket=float(np.max(right-left)),
+        s=float(y[h]),pair=[mark(P[h]),mark(Q[h])],scales=[float(np.sqrt(d[h]*np.exp(-v[h]))),float(np.sqrt(d[h]*np.exp(v[h])))],
+        off_diagonal=float(np.max(abs(b)/np.sqrt(a*c))),single=[float(y[pair[0]]),*mark(pair[1])])
+    log("RADIAL_LATITUDE_WINDOW",**row)
+    return row
+
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
     x=None;reports=[]
@@ -294,12 +356,14 @@ def main():
         u=np.unique(np.r_[marks(cfg,cfg["off"]),cfg["ys"]])
         o=Family(cfg,u,phi)
         if x is None:
-            x=np.zeros(o.k+len(cfg["time_controls"])*o.p)
-            x[o.k::o.p]=cfg["height"];x[o.k+1::o.p]=cfg["start_eta"]
+            file=Path(cfg["sources"][0]["input"])
+            assert hashlib.sha256(file.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
+            with np.load(file,allow_pickle=False) as data:x=expand_direct(cfg,o.terms[0].q,o.p,data)
+            latitude_window(cfg,x,np.arange(9)/8)
             log("DIRECT_START",sha=save(out/"direct-input.npz",x),sites=o.N,variables=len(x),rows=verify(cfg,x,[0.,1.]))
             v=np.random.default_rng(501).normal(size=len(x));v/=np.linalg.norm(v)
             errors=[];cost,_,g,H=o.evaluate(x,True)
-            for step in [1.e-7,1.e-8,1.e-9]:
+            for step in [1.e-7,1.e-8,1.e-9,3.e-10]:
                 fd=(o.evaluate(x+step*v)[0]-o.evaluate(x-step*v)[0])/(2*step)
                 errors.append(float(abs(fd-2*g@v)/max(1,abs(2*g@v))))
             log("DIRECT_DERIVATIVE",errors=errors,cost=cost)
@@ -313,7 +377,8 @@ def main():
         sha=save(out/f"direct-{j}.npz",x)
         del o
         rows=verify(cfg,x,np.arange(cfg["slabs"]+1)/cfg["slabs"])
-        row=dict(stage=j,sha=sha,checks=rows)
+        window=latitude_window(cfg,x,np.arange(cfg["slabs"]+1)/cfg["slabs"])
+        row=dict(stage=j,sha=sha,checks=rows,window=window)
         log("DIRECT_ACTUAL",**row);reports.append(row)
         (out/"direct.json").write_text(json.dumps(reports))
         for r in rows:
