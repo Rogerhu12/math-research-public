@@ -517,3 +517,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.627.** [Quantitative denominator persistence under moving combinations of conjugates of the original windows](results/R57-627.md). 对每个固定大分裂塔素数l，若共轭指标的范数和小于c(l)·l^(k/r)，r=φ(l−1)/2，则任意π整的单位顶项权和本原共轭权，投影后最多只能改善不足一位的分母赋值。证明直接在椭圆曲线上检验完整卷积。
 
 - **R57.628.** [Nearly minimal simultaneous denominators for complete averages at almost every inert prime, with a common nonzero reduction](results/R57-628.md). 在(X/2,X]删去至多X^(1/2+o(1))个惰性p，同一平方自由B的定向因子同时覆盖每个p及任意两p的完整角度，log NB为最优阶log X·log log X。对指定一或两p的同一非零代数平均给原T/p，绝对高度同阶以内，还可保留任意固定有限组共轭。
+
+- **R57.629.** [One nonzero algebraic sum for a full dyadic interval and a sharp constraint on the weights](results/R57-629.md). 除R628例外，两行各有一个非零代数数同时给整个二倍区间所有惰性p的原T/p，有限处分母对数仅O(log X log log X)。若用整数权使所有角质量同时均匀，权重和为1时对数代价首项恰为区间素数对数和，任意非零权重和也至少需X/log log X的量级。
