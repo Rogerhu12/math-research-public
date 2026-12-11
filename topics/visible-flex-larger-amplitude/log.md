@@ -423,3 +423,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1751. Directed compact and infinite-tail enclosures certify four complete endpoint pairs with both marked displacement and two-sided reach at the target scale.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1757. excludes every common registration of one permanent upper mark per arm on the three-arm branch. Test independent registrations next.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1747. Three mirror-breaking Cartesian searches maintain the physical chord throughout the interpolated clock and retain percent-scale middle-position errors.
