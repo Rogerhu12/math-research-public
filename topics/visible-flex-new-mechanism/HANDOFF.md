@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：2a5f0062c0e0bb8449ed5b7a8000bf7234189a0f。
+最近已读公开根与本题 README 的提交：1ea563f5225ae1f15734d98e551d133c465aaff2。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [单一有号曲率测度](results/R940-one-signed-gaussian-measure-gives-uniform-whole-sphere-control-from-weak-moments-under-a-thickness-bound.md) 镜球等腰长，只钉半转极与一腰标。归一保角盘上K dA用双对数势恢复全g；管、面积和三点分离给统一余项，全时弱矩趋同即整球谱一致趋同，有有限多项式上界。
 
-[累计面积与角联络](results/R940-cumulative-area-and-mean-angular-connection-give-two-scalar-equations-for-a-mirrored-disk.md) 等面积保纬类精确消去重标，守全腰两极度量，消掉联络变动的整纬均值。余下两个标量等式和有限谱容差的相速区间均尖锐。
+[两次单调反解](results/R940-one-positive-mixed-density-and-one-phase-describe-area-registrations-that-bend-latitude-circles.md) 守面积且整纬物角递增类由一个零均原函数和一相位穷尽；任两等面积镜盘有正解保腰极喷。全谱余两项，物理纬半径可依角变。
 
 [同一闭球末初的整域135ppm](results/R940-two-actual-arclength-end-spheres-have-a-complete-tube-and-a-common-full-tensor-below-135-ppm.md) 两张真实物全域共g误<.000135，64316叶无余，D₀<2.989、两端reach≥.299、材签>.90670570、异像。尚缺内时刻、1ppm与固定解精化。
 

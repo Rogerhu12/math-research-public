@@ -540,3 +540,5 @@
 - 2026-12-11 20:27:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [累计面积与角联络](results/R940-cumulative-area-and-mean-angular-connection-give-two-scalar-equations-for-a-mirrored-disk.md) 等面积保纬类精确消去重标，守全腰两极度量，消掉联络变动的整纬均值。余下两个标量等式和有限谱容差的相速区间均尖锐。 已接初面积与角联络实际盘。
 
 - 2026-12-11 20:35:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[第三对全域3.25ppm端物](results/R940-a-third-pair-of-thick-marked-spheres-has-a-complete-common-tensor-within-three-and-a-quarter-ppm.md)的[固定初面积配准](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#fixed-initial-density-on-the-third-pair-and-the-cost-of-keeping-latitude-circles) 49钟面积误<1.67e−12、平均联络误<6e−10，完整谱峰4.19645在v=.002529。转向角依赖的径向配准与中时真改物。
+
+- 2026-12-11 20:42:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 [两次单调反解](results/R940-one-positive-mixed-density-and-one-phase-describe-area-registrations-that-bend-latitude-circles.md) 守面积且整纬物角递增类由一个零均原函数和一相位穷尽；任两等面积镜盘有正解保腰极喷。全谱余两项，物理纬半径可依角变。

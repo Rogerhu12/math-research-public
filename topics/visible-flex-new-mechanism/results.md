@@ -403,3 +403,5 @@
 - R940 已证明 [累计面积与角联络](results/R940-cumulative-area-and-mean-angular-connection-give-two-scalar-equations-for-a-mirrored-disk.md) 等面积保纬类精确消去重标，守全腰两极度量，消掉联络变动的整纬均值。余下两个标量等式和有限谱容差的相速区间均尖锐。
 
 - [共同初帽的凸包保护和13时刻三维回填](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#一个新的初帽和全部物理时刻共用一组空间位移)。新独网把第五球14结点原场的焦比提高到1.09191086。三维回填的最佳非零增益仍有谱差 .68378613、焦比1.24798920。
+
+- R940 已证明 [两次单调反解](results/R940-one-positive-mixed-density-and-one-phase-describe-area-registrations-that-bend-latitude-circles.md) 守面积且整纬物角递增类由一个零均原函数和一相位穷尽；任两等面积镜盘有正解保腰极喷。全谱余两项，物理纬半径可依角变。
