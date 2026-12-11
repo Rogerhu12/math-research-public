@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-large-arithmetic-multiplicities-at-almost-every-auxiliary-prime-and-their-descent-to-small-marking-fields**（已证明）：[完整证明](results/R2119-large-arithmetic-multiplicities-at-almost-every-auxiliary-prime-and-their-descent-to-small-marking-fields.md)。除 p^{o(1)} 个 d，层 (pd)² 的 CM 因子在 L_p 加两个有序 d 方向上秩≥h(−pd)b_p。满像 d 时每个正号二维角与 V_d 的外张量均出现在实际点，且 d≡1 时只加 4(d+1) 次域就有两倍秩。
+
 - **R2119-the-determinant-paired-original-angles-and-the-positive-sign-at-every-full-split-auxiliary-quartic-type**（已证明）：[完整证明](results/R2119-the-determinant-paired-original-angles-and-the-positive-sign-at-every-full-split-auxiliary-quartic-type.md)。满像辅助素 d、pd≡3 mod4。四次型 V_d 与原角、CM 形式的张量在 determinant 与 genus 扭下相同。p≡3 时任一原角均正号且整延拓；p≡1、d∤p+1 时每个二维原角均正号，已含 d 处分歧。
 
 - **R2119-a-two-primary-hasse-principle-on-the-adjacent-isogenous-factor-for-all-the-moving-shift-and-integral-dyadic-families**（已证明）：[完整证明](results/R2119-a-two-primary-hasse-principle-on-the-adjacent-isogenous-factor-for-all-the-moving-shift-and-integral-dyadic-families.md)。带号相邻同源因子的二幂挠点，在 v₂d 偶、含惰性 3 mod4 歧素或无奇支撑时各层 H¹ 与 H² 满足 Hasse 原理。其余层至多一维，涵盖前述所有四降密度族的两侧。
