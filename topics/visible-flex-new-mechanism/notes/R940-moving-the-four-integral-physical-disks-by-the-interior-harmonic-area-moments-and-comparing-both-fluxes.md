@@ -91,3 +91,23 @@ In the 33-clock check after 101 updates the minimum sampled correction singular 
 The repeat flux calculation at $t=0,1$ gives signed marked moments .005711216 and −.005813977. The respective primal residuals are .000135915 and .000131652 and adjoint residuals .000142032 and .000139594, with quadratic allowances below $9.74\cdot10^{-8}$ and $9.27\cdot10^{-8}$. The pair tolerance estimate is .0001214675, compared with .0001212584 under the first quadrature. This is a substantial change of the low moment under genuine motion of the disks. The largest angular error, still $(2,8)$ at $t=0$, grew. The first trace energies alone give an overly favorable picture. The ordered pair estimates are numerical and do not certify a lower bound.
 
 Archive 16519294518 SHA-256 6b635df34fd2623ed8ce256f2479c98036df9047db990fd27992323d0c3cf900. `moment-support-0.npz` and `moment-support-1.npz` SHA-256 c9934e0c3e7f996c3acc85b1538b44ac781d588236a5637b3bc78e3c6cae1353 and 34e63fa5c218924516254554a851a70f42a8ebeeaf5cbbcfb9226030a084eb89.
+
+## Recovering and changing the entire harmonically registered metric
+
+The [physical and density solve](https://github.com/Rogerhu12/math-research-public/blob/f6d4ed8b3fd4860832b56a8ecb6d7d9c2ec89c00/topics/visible-flex-new-mechanism/scripts/r940_change_the_physical_support_with_the_minimized_boundary_energy_matrices_and_all_four_constraints.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/f6d4ed8b3fd4860832b56a8ecb6d7d9c2ec89c00/topics/visible-flex-new-mechanism/computations/20261211-moving-the-physical-support-by-the-optimized-odd-traces.json) in run 48785989488 starts from the last field above, now with an actual common log density $\lambda(q)$, $q=|U|^2$. It initially fits $-\tfrac12\log\det dU$ in orthonormal coordinates and restores the common area and mirror length by varying the log density coefficients. The recovered target vector agrees with the supplied physical one to $8.89\cdot10^{-16}$. During motion the area and length are computed from this density, while the total mean curvature target remains a free common scalar. The support is implicitly corrected at each clock.
+
+For clarity, let $A,D$ be the discrete angular and shifted radial derivative matrices with $D=B-\beta A$, and let $a,d$ be the corresponding derivatives of one complete Ritz extension. Write $M,L$ for the diagonal weights and $K=A^TMA+D^TLD$. The coefficient change uses the entire homogeneous test space:
+$$
+ K\dot z=-A^T(\dot M a-Ld\dot\beta)-D^T(\dot L d-La\dot\beta).
+$$
+The total derivative of the shifted radial field is $D\dot z-\dot\beta a$. In the physical orthonormal frame form $C=e^{2\lambda}dU^TdU$, retaining the dependence of $\lambda$ on $U$. The eigenvalues used for the registered metric are those of $C^{-1}-\mathrm{Id}$. The derivative includes $-C^{-1}\dot C C^{-1}$. The two physical and density directions give relative cost derivative errors below $1.37\cdot10^{-6}$ and $6.61\cdot10^{-7}$ respectively at steps $10^{-7}$. The registered family here uses the newly computed Ritz maps, not the free angle and density fields in other runs.
+
+| physical updates | main times | peak relative spectrum | three-clock repeat | main peak scale-free anisotropy | focal | nesting |
+|---|---:|---:|---:|---:|---:|---:|
+| input | 5 | .09433809 | .09428217 | .01105275 | .964622 | .952182 |
+| 24 | 9 | .08063838 | .08064625 | .02022946 | 1.000267 | .957573 |
+| 56 | 9 | .08111901 | .08111407 | .01744840 | 1.037720 | .972531 |
+
+The main checks use two subdivisions, seven radial nodes per cell and 31 angular panels. The repeat uses three subdivisions, eight nodes and 37 panels. Scale-free anisotropy here is the half-gap divided by half-trace of $C^{-1}$. The last spectral peak occurs at time zero near $(.44517,.0012894)$, while the largest anisotropy is near the waist at $t=.625$. The final 33-time geometry check gives initial radius 1.483886, minimum sampled root singular value .80879 and nonlinear residual below $1.4\cdot10^{-13}$. The focal violation has increased. These sampled results do not certify invertibility to the pole or agreement of the physical metric on the whole disk.
+
+Archive 16522679078 SHA-256 2f3ec35e447ced44c972a14ff434e72f09703e17a9614841f68f93d3ff1fe5f1. `harmonic-registered-0.npz` and `harmonic-registered-1.npz` SHA-256 fabd637810611ceed8289bececc331a4406135ecdb9031b1a11e61d4525a48f5 and 7b7788d83285163b607bc5645787714ad79c82be0470891c7d916ac2d54b6a1c.
