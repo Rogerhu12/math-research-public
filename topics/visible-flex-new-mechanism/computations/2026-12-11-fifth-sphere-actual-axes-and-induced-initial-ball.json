@@ -88,7 +88,7 @@
     }
   ],
   "repair_broad_physical_sites": true,
-  "physical_repair_source": "e72719a13ad58125feec14e12785d6f70f127189",
+  "physical_repair_source": "1b1839e6e6a3d151d89b6fcc741f5ee98a8a2471",
   "restore_four_broad_world_layers": true,
   "continue_both_true_feet": true,
   "continue_third_order_waist": true,
@@ -140,6 +140,7 @@
     }
   ],
   "restored_environment_layers": 28,
-  "full_latitude_model": "Restore the attained Bishop two-jet fit and the actual selected time-edge gains. Reconstruct a pair of joint horizontal and vertical Gram matrices for positions, normals and material coframes at exposed feet, enforce every mirrored chord, recover true XYZ, and reprice the full cap movie.",
-  "physical_path_bridge": "Missing distances in the observed nearest-chord graph are bridged along the actual material path by short surface chords; missing upper bounds are omitted independently."
+  "full_latitude_model": "One initial surface inside the actual initial convex hull and one material displacement shared through all times from the selected physical knot path",
+  "physical_path_bridge": "Missing distances in the observed nearest-chord graph are bridged along the actual material path by short surface chords; missing upper bounds are omitted independently.",
+  "joint_initial_hull_from_actual_bishop_path": true
 }
