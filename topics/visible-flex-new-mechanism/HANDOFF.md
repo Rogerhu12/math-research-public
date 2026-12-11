@@ -12,7 +12,7 @@
 
 [全时实物Fourier右逆](results/R940-a-physical-fourier-right-inverse-for-finite-marked-metric-tests-along-the-entire-moving-waist.md) 腰上一标两法率不同，在相邻不交环以完整实图给任意有限组分离同g的测量一个连续右逆，能全时精确付小改量。尺度损失仍待控制。
 
-[单一有号曲率测度](results/R940-one-signed-gaussian-measure-gives-uniform-whole-sphere-control-from-weak-moments-under-a-thickness-bound.md) 镜球等腰长，只钉半转极与一腰标。归一保角盘上K dA用双对数势恢复全g；管、面积和三点分离给统一余项，全时弱矩趋同即整球谱一致趋同，有有限多项式上界。 正用实际物形的Green函数、共轭和曲率矩校准。
+[单一有号曲率测度](results/R940-one-signed-gaussian-measure-gives-uniform-whole-sphere-control-from-weak-moments-under-a-thickness-bound.md) 镜球等腰长，只钉半转极与一腰标。归一保角盘上K dA用双对数势恢复全g；管、面积和三点分离给统一余项，全时弱矩趋同即整球谱一致趋同，有有限多项式上界。[规范保角盘实算](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md) 54步物的六频尺度矩峰.005018，五钟最细两公式差≤6.44e−8，末初矩差.0042834。已接六时间控、真实法向和两级双势改形。
 
 [柱坐标整管](results/R940-a-cylindrical-radial-test-for-the-full-normal-tube-without-horizontal-convexity-or-a-bound-on-K-over-c.md) 含反曲的截面可用。[放宽水平管的实物](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#physical-return-under-the-cylindrical-tube-criterion) 插三结点再75步，25时谱.047148、焦.998524、柱支撑余.236289、初半径1.48899、轴差.898853；纬圈独立比较仍需.037029。释放横截面对称和g角依赖。
 
