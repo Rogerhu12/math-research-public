@@ -189,6 +189,9 @@ def fit_field(basis,free,z,Y,tangent,reg,r):
 
 def run(actual,grid,cylinder,r,output,archive,times,contact,basis,interpolate):
     import os
+    rank_files=list((Path(os.environ['GITHUB_WORKSPACE'])/'auxiliary').rglob('joint-lifted-position-and-normal-physical-fifth-sphere-fields.npz'))
+    if len(rank_files)>1:raise ValueError('more than one preceding whole rank fit')
+    if rank_files:return advance_hull(actual,grid,cylinder,r,output,rank_files[0],times,contact,basis,interpolate)
     old=np.load(archive);pr=json.loads((archive.parent/'physical-bishop-latitudes-and-simultaneously-fitted-full-covariant-jets.json').read_text())
     root=Path(os.environ['GITHUB_WORKSPACE'])/'auxiliary'
     lifted_parent=np.load(next(root.rglob('five-band-physical-latitude-corrections-with-signed-foot-constraints.npz')))
@@ -248,3 +251,197 @@ def run(actual,grid,cylinder,r,output,archive,times,contact,basis,interpolate):
     f=price(grid(27,57,.691,hot),tt,[(0,0.),*best],fresh)
     p=min(best,key=lambda v:merit(f[v]['peak']))
     print('INDEPENDENT COUPLED 3D POSITION NORMAL AND MATERIAL FRAME FIT',p,f[0,0.]['peak'],f[p]['peak'],flush=True)
+
+def hull_weights(q,centers):
+    """A nonnegative C2 partition on the material cap, clamped near each end."""
+    y,u=q.T;vals=[]
+    for cy,cu,hy,hu in centers:
+        a=(y-cy)/hy;d=2*np.pi*(u-cu);den=2*np.sin(np.pi*hu)**2
+        p=1-a*a-(1-np.cos(d))/den;v=np.maximum(p,0.)
+        dy=-2*a/hy;du=-2*np.pi*np.sin(d)/den
+        vals.append(np.stack([v**4,4*v**3*dy,4*v**3*du,
+                        12*v**2*dy**2-8*v**3/hy**2,12*v**2*dy*du,
+                        12*v**2*du**2-16*np.pi**2*v**3*np.cos(d)/den],axis=1))
+    w=np.stack(vals,axis=2);S=w.sum(axis=2);S[:,0]+=0.08
+    S=S[:,:,None];p=w[:,0]/S[:,0]
+    py=(w[:,1]-p*S[:,1])/S[:,0];pu=(w[:,2]-p*S[:,2])/S[:,0]
+    pyy=(w[:,3]-2*py*S[:,1]-p*S[:,3])/S[:,0]
+    pyu=(w[:,4]-py*S[:,2]-pu*S[:,1]-p*S[:,4])/S[:,0]
+    puu=(w[:,5]-2*pu*S[:,2]-p*S[:,5])/S[:,0]
+    return np.stack((p,py,pu,pyy,pyu,puu),axis=1)
+
+
+def hull_chords(z0,q,centers,anchor):
+    p=hull_weights(q,centers);p=np.repeat(p,anchor.shape[1],axis=2)[:,:,None,:]
+    a=anchor.reshape(-1,3);d=a.T[None,:,:]-z0[:,0,:,None];b=p[:,0];W=np.empty((len(q),6,3,len(a)))
+    W[:,0]=b*d
+    W[:,1]=p[:,1]*d-b*z0[:,1,:,None];W[:,2]=p[:,2]*d-b*z0[:,2,:,None]
+    W[:,3]=p[:,3]*d-2*p[:,1]*z0[:,1,:,None]-b*z0[:,3,:,None]
+    W[:,4]=p[:,4]*d-p[:,1]*z0[:,2,:,None]-p[:,2]*z0[:,1,:,None]-b*z0[:,4,:,None]
+    W[:,5]=p[:,5]*d-2*p[:,2]*z0[:,2,:,None]-b*z0[:,5,:,None]
+    return W
+
+
+def advance_hull(initial_world,grid,cylinder,r,out,archive,times,contact,basis,interpolate):
+    """Change one initial surface and the complete movie with one common finite material field."""
+    from scipy.linalg import eigh
+    from scipy.spatial.transform import Rotation
+    from scipy.sparse import csc_matrix
+    out=Path(out);saved=np.load(archive)
+    if not np.array_equal(saved['times'],times) or not np.array_equal(saved['knots'],basis.knots):raise ValueError('rank field uses a different domain')
+    source=json.loads((archive.parent/'joint-position-normal-and-material-frame-gram-embedding-of-the-fifth-sphere.json').read_text())
+    def merit(v):return v[0]+1.6*max(v[1]-1.,0.)+1.4*max(v[2]-1.,0.)+3*max(v[3],0.)
+    best=min(source['fresh'],key=lambda a:merit(a['peak']));mode,gain=best['model']
+    co=saved['base']+gain*saved['coefficients'][mode]
+    def base(t,q):
+        z=initial_world(float(t),q)
+        if t:z=z+np.stack([f@interpolate(times,co,float(t)) for f in basis.matrix(q)],axis=1)
+        return z
+    hot=[]
+    for item in source['fresh']:
+        for row in item['feet']:hot.extend(row)
+    peaks=[]
+    for j in np.argsort(-np.asarray(best['rows'])[:,1])[:10]:
+        p=np.asarray(best['feet'][j][0])
+        if .018<p[0]<.991 and all(np.linalg.norm(p-k)>.045 for k in peaks):peaks.append(p)
+    centers=[]
+    for cy,hy,cu0,hu in ((.083,.078,.04,.32),(.244,.22,.11,.32),(.49,.31,.05,.32),(.735,.24,.17,.30),(.910,.083,.12,.32),(.982,.015,.13,.32)):
+        for u in cu0+np.arange(4)/4:centers.append((cy,u%1,hy,hu))
+    for cy,cu in peaks:
+        hy=min(.14,.78*cy,.78*(1-cy))
+        centers.append((cy,cu,hy,.23))
+    centers=np.asarray(centers)
+    qanc=[]
+    for cy,cu,hy,hu in centers:
+        qanc.extend([[cy,(cu-.62*hu)%1.],[cy,(cu+.62*hu)%1.],
+                      [cy-.69*hy,cu],[cy+.69*hy,cu]])
+    anchor=base(0.,np.asarray(qanc))[:,0].reshape(len(centers),4,3)
+    nc=len(centers)*4;nv=nc+4;radial_eps=.56
+    q=grid(13,29,.574,hot);z0=base(0.,q);W=hull_chords(z0,q,centers,anchor)
+    main=np.unique(np.r_[times,(times[:-1]+times[1:])/2,.284,.598,.848,.92534722222,.976])
+    worlds=[base(t,q) for t in main];cys=[cylinder(float(t),q) for t in main]
+    # Unit axes measured on F0. The rotations are continuous functions of the actual movie parameter.
+    delta=anchor[:,1]-anchor[:,0];_,_,vt=np.linalg.svd(delta,full_matrices=False)
+    axes=[vt[-1],vt[0],vt[0]]
+    angles=[np.pi,np.pi,-np.pi]
+    def rotation(t,k):
+        if k==0:return np.eye(3)
+        return Rotation.from_rotvec(float(t)*angles[k-1]*axes[k-1]).as_matrix()
+    def push(z,V,R,c):
+        return z+np.einsum('ab,njb->nja',R,np.einsum('njbc,c->njb',V,c))
+    def regular(z,ref):
+        return np.all(np.isfinite(z)) and np.all(np.linalg.norm(np.cross(z[:,1],z[:,2]),axis=1)>1e-10*np.maximum(np.linalg.norm(np.cross(ref[:,1],ref[:,2]),axis=1),1e-20))
+    def evaluate(c,k,carry=False):
+        target=push(z0,W,np.eye(3),c);stats=[];where=[]
+        if not regular(target,z0):return np.full(4,np.inf),[]
+        for j,t in enumerate(main):
+            trial=push(worlds[j],W,rotation(t,k),c)
+            if not regular(trial,worlds[j]):return np.full(4,np.inf),[]
+            try:m,info=contact(trial,target,r,cys[j])
+            except (FloatingPointError,np.linalg.LinAlgError):return np.full(4,np.inf),[]
+            if not np.all(np.isfinite(m)):return np.full(4,np.inf),[]
+            stats.append(m);where.append(info if carry else {})
+        return np.max(stats,axis=0),where
+    lower=np.zeros(nv);trace=[];cand=[];fresh=[]
+    def save():
+        name=out/'one-hull-preserving-initial-fifth-sphere-and-its-rotated-common-material-loads.json'
+        tmp=name.with_suffix('.partial');tmp.write_text(json.dumps(dict(parent=best['model'],centers=centers.tolist(),
+                                      axes=np.asarray(axes).tolist(),angles=angles,records=trace,fresh=fresh),separators=(',',':')));tmp.replace(name)
+        np.savez_compressed(out/'shared-hull-chords-on-the-initial-and-all-moving-fifth-sphere-caps.npz',times=times,old_coefficients=co,
+                            knots=basis.knots,centers=centers,anchors=anchor,axes=np.asarray(axes),angles=np.asarray(angles),
+                            orientation=np.asarray([v[0] for v in cand]),controls=np.stack([v[1] for v in cand]) if cand else np.empty((0,nc)))
+    # Verify the exact cancellation on all working knots and both tangent components before optimizing.
+    test_c=np.random.default_rng(940).random(nc).reshape(-1,4);test_c=(.6*test_c/test_c.sum(1)[:,None]).ravel()
+    d=np.einsum('nibc,c->nib',W[:,1:3],test_c);XX=z0[:,1:3];G0=XX@XX.swapaxes(1,2)
+    maxerr=0.
+    for t,z in zip(main,worlds):
+        R=rotation(t,1);XT=z[:,1:3];Z=XT+d@R.T;X=XX+d;mix=(XT@R-XX)@d.swapaxes(1,2)
+        err=(Z@Z.swapaxes(1,2)-X@X.swapaxes(1,2))-(XT@XT.swapaxes(1,2)-G0+mix+mix.swapaxes(1,2))
+        maxerr=max(maxerr,np.max(abs(err)/(1.+np.maximum(abs(G0),abs(XT@XT.swapaxes(1,2))))))
+    if maxerr>3e-12:raise ArithmeticError(('common rotated material loads',maxerr))
+    print('ACTUAL COMMON QUADRATIC CANCELLATION',maxerr,flush=True)
+    zer=np.zeros(nc);m0,orig=evaluate(zer,0,True)
+    for k in range(4):
+        c=zer.copy();infos=orig;kept=zer.copy();bestval=m0.copy();iters=[]
+        A=[];b=[];cones=[]
+        def lin(x,rhs):
+            A.append(csr_matrix(-np.asarray(x).reshape(1,nv)));b.append(float(rhs));cones.append(clarabel.NonnegativeConeT(1))
+        def soc(which,L,di,xyz,D):
+            row=np.zeros((4,nv));row[0,:nc]=di;row[0,nc+which]=1;row[1:,:nc]=D
+            A.append(csr_matrix(-row));b.extend([float(L),*xyz.tolist()]);cones.append(clarabel.SecondOrderConeT(4))
+        for j in range(nv):
+            g=lower.copy();g[j]=1;lin(g,0.)
+        for j in range(len(centers)):
+            g=lower.copy();g[4*j:4*j+4]=-1;lin(g,1.)
+        for it in range(3):
+            trial0=push(z0,W,np.eye(3),c)
+            for j,t in enumerate(main):
+                R=rotation(t,k);z=worlds[j];info=infos[j];trial=push(z,W,R,c)
+                T=trial[:,1:3];G0=trial0[:,1:3]@trial0[:,1:3].swapaxes(1,2)
+                for i in np.argsort(-info['gram_error'])[:5]:
+                    _,dirs=eigh(T[i]@T[i].T,G0[i])
+                    for v in dirs.T:
+                        v=v/max(np.linalg.norm(v@z0[i,1:3]),1e-12)
+                        a0=v@z0[i,1:3];a=v@z[i,1:3];D=np.einsum('i,ibc->bc',v,W[i,1:3])
+                        dv=2*(a@R-a0)@D;linear0=2*a0@D;amount=a@a-a0@a0
+                        for s in (-1,1):
+                            g=lower.copy();g[:nc]=radial_eps*linear0-s*dv;g[nc]=1;lin(g,radial_eps*(a0@a0)-s*amount)
+                for i in np.argsort(-info['focal'])[:4]:
+                    a=z[i,1:3];real=T[i];H=(trial[i,3:]@info['N'][i])[[0,1,1,2]].reshape(2,2)
+                    _,dirs=eigh(H,real@real.T)
+                    for v in dirs.T:
+                        v=v/np.linalg.norm(v@a);ss=np.array([v[0]**2,2*v[0]*v[1],v[1]**2])
+                        a1=v@a;h=ss@z[i,3:];alpha=np.linalg.solve(a@a.T,a@h)
+                        u=R@np.einsum('i,ibc->bc',v,W[i,1:3])
+                        d=R@(np.einsum('i,ibc->bc',ss,W[i,3:])-np.einsum('i,ibc->bc',alpha,W[i,1:3]))
+                        soc(1,1.,2*a1@u,r*(h-alpha@a),r*d)
+                for i in np.argsort(-info['dscore'])[:5]:
+                    end=int(info['endpoint'][i]);ii=end%len(q);sg=np.array([1.,1.,-1. if end>=len(q) else 1.])
+                    d=sg*z[ii,0]-z[i,0];sq=d@d
+                    if sq<1e-19:continue
+                    a=z[i,1:3];alpha=np.linalg.solve(a@a.T,a@d)
+                    dd=sg[:,None]*(R@W[ii,0])-R@W[i,0];u=R@np.einsum('i,ibc->bc',alpha,W[i,1:3])
+                    soc(2,1.,2*d@dd/sq,2*r*(d-alpha@a)/sq,2*r*(dd-u)/sq)
+                loc=np.asarray(info['where']['material']);i=int(np.argmin(np.sum((q-loc)**2,axis=1)))
+                one=trial[i:i+1].copy();cy=cylinder(float(t),q[i:i+1])
+                sg=np.array([1.,1.,-1.]);val=lambda a:float(cy(np.concatenate((a,a*sg)))[0])
+                grad=np.zeros((3,3))
+                for s in range(3):
+                    h=2e-6*(1+np.linalg.norm(one[0,s]))
+                    for l in range(3):
+                        f=np.zeros_like(one);f[0,s,l]=h;grad[s,l]=(val(one+f)-val(one-f))/(2*h)
+                g=lower.copy();g[:nc]=-np.einsum('ij,jb,ibc->c',grad,R,W[i,:3]);g[nc+3]=1
+                lin(g,-val(one)-g[:nc]@c)
+            problem=vstack(A,format='csc')
+            settings=clarabel.DefaultSettings();settings.verbose=False;settings.max_iter=100
+            sol=clarabel.DefaultSolver(diags(np.r_[np.full(nc,.004),np.zeros(4)],format='csc'),
+                        np.r_[np.zeros(nc),1.,1.6,1.4,3.],problem,np.asarray(b),cones,settings).solve()
+            if sol.x is None or str(sol.status) not in ('Solved','AlmostSolved'):
+                iters.append([str(sol.status)]);break
+            proposal=np.maximum(0.,sol.x[:nc]).reshape(-1,4)
+            proposal/=np.maximum(1.,proposal.sum(1))[:,None];proposal=proposal.ravel()
+            moves=[]
+            for gain2 in (1.,.5,.25,.125):
+                cc=c+gain2*(proposal-c);m,inf=evaluate(cc,k,True)
+                if np.all(np.isfinite(m)):moves.append((merit(m),cc,m,inf))
+            if not moves:
+                iters.append(['singular trials']);break
+            _,c,m,infos=min(moves,key=lambda e:e[0])
+            if merit(m)<merit(bestval):kept=c.copy();bestval=m.copy()
+            iters.append([str(sol.status),m.tolist(),float(np.linalg.norm(c)),bestval.tolist()])
+        trace.append(dict(orientation=k,initial=m0.tolist(),best=bestval.tolist(),iterations=iters));cand.append([k,kept]);save()
+        print('GENUINELY SHARED HULL-PRESERVING INITIAL AND MOVING PHYSICAL COEFFICIENTS',trace[-1],flush=True)
+    fq=grid(27,55,.797,hot);test=np.unique(np.r_[main,(main[1:]+main[:-1])/2,.1921,.5881,.9655])
+    Z0=base(0.,fq);D=hull_chords(Z0,fq,centers,anchor);freshrows=[]
+    for k,c in [(-1,zer),*cand]:freshrows.append(dict(orientation=int(k),rows=[],sites=[]))
+    choices=[(-1,zer),*cand]
+    for t in test:
+        zz=base(float(t),fq);cy=cylinder(float(t),fq)
+        for rr,(k,c) in zip(freshrows,choices):
+            Y0=push(Z0,D,np.eye(3),c);Y=push(zz,D,rotation(t,max(k,0)),c)
+            m,info=contact(Y,Y0,r,cy);i=int(np.argmax(info['dscore']));j=int(info['endpoint'][i])%len(fq)
+            rr['rows'].append([float(t),*m.tolist()]);rr['sites'].append([fq[np.argmax(info['gram_error'])].tolist(),
+                  fq[np.argmax(info['focal'])].tolist(),fq[i].tolist(),fq[j].tolist(),np.asarray(info['where']['material']).tolist()])
+    for rr in freshrows:rr['peak']=np.max(np.asarray(rr['rows'])[:,1:],axis=0).tolist()
+    fresh.extend(freshrows);save()
+    print('INDEPENDENT CHANGED INITIAL G AND COMPLETE MIRRORED CAP',[(v['orientation'],v['peak']) for v in fresh],flush=True)
