@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-exact-analytic-and-arithmetic-ranks-on-both-sides-of-a-binary-genus-character",
+  "summary": "实际属特征 CM 轨道的实投影在基本分裂商上非挠、两扭曲域在 p 不分歧且至少一者在二处惰性时，每个系数嵌入的实扭曲中心有单零，虚扭曲中心值非零。对应算术秩为一和零，两侧完整 Sha 有限。涵盖共同 Eisenstein 商和无类数假设的二进无平方因子积构造。",
+  "gap": "平方特征给出的实扭曲点与原曲线标准分量属于不同的表示。两者各自的秩和有限性仍允许原点。",
+  "more": "推广实际轨道的模单位计算到变化的虚二次域，检查哪些中心非零结论可以同时固定新形式。",
+  "msg": "compute both central orders and prove finiteness of both Tate-Shafarevich groups on actual binary genus orbits"
+ }
+]
