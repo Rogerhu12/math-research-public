@@ -113,3 +113,30 @@ On unscaled physical fields 1, 8 and 15 and on the first circumference-corrected
 A nested position basis retains the full physical inner plate and adds radial quintic knots and angular modes 7 and 8. Its 497 coefficients reproduce the previous six jets to \(4.02\,10^{-15}\) on the independent transfer test. The finite-difference relative errors for the physical principal-curvature and registered mark loads were \(1.85\,10^{-10}\) and \(5.57\,10^{-12}\). Eight saved physical changes reduced the independent complete relative metric peak from .10521054 to .09564079; the final sampled focal ratio at radius .29 was .99930446. The two fixed material witness signs gave .08928316 and 1.00935286. These are values of the new fields on the independent mesh. The preceding diameter and all-phase bounds refer to the four explicitly certified fields.
 
 [Directed whole-cap and circle integrals](../scripts/r940_bound_the_actual_entire_outward_hu_caps_and_their_registered_phase_motion_by_radial_and_angular_cells.py) · [Nested physical shape and mark loads](../scripts/r940_continue_the_attained_arclength_hu_world_in_a_nested_radial_and_angular_space_with_physical_curvature_and_signed_mark_loads.py) · [Actual coefficients and directed enclosures](https://github.com/Rogerhu12/math-research-public/actions/runs/48775402803), ZIP SHA256 baf3b1fb1134665ee759aa11f2cfe7b7f28ce3aaed6ae2db269273e7ff116ebe.
+
+
+### Tilting every circular latitude while keeping the two-lobe reference metric
+
+Fix the actual reference \(g=\lambda(r)^2dr^2+r^2d\theta^2\) of the matched two-lobe disk on \(0\le r\le R_o=1.06\), where \(\lambda\le B=2.974\). Suppose a changed cap is clamped to the same circle and each material latitude is a Euclidean circle parametrized by normalized arclength. Its center, radius, plane, and initial angular direction may depend on \(r\). Write it as
+\[
+ Y=C(r)+R(r)e(r,\theta),\qquad e=E_1\cos\theta+E_2\sin\theta,\quad t=e_\theta,\quad N=E_1\times E_2 .
+\]
+Assume the circle family is \(C^1\) for \(r>0\) and its complete Gram tensor lies between \((1-\epsilon)g\) and \((1+\epsilon)g\), \(0\le\epsilon<1\). The area at the terminal time and all angular phase choices are free. Take the boundary normal to be \(e_z\), using the orientation induced by the clamped angles. Put \(\gamma_\pm=\sqrt{1\pm\epsilon}\). The angular Gram entry gives \(\gamma_-r\le R\le\gamma_+r\). Write \(e_r=\sigma t+\tau N\), with \(\tau=-N'\cdot e\). The first harmonic of \(Y_r\cdot Y_\theta\) is \(R C'_\parallel\cdot t\). Its amplitude is bounded by the mixed Gram error \(\epsilon\lambda r\), as is seen by subtracting opposite angles. Also
+\[
+ \tfrac12\{|Y_r(r,\theta)|^2+|Y_r(r,\theta+\pi)|^2\}
+ =|C'|^2+(R')^2+(R\sigma)^2+R^2\tau(\theta)^2.
+\]
+Its oscillation is \(R^2|N'|^2\), giving \(R|N'|\le\sqrt{2\epsilon}\lambda\). Averaging \(Y_r\) on the circle gives \(|C'|\le\gamma_+\lambda\).
+
+Let \(\alpha(r)\) be the spherical distance from \(N(r)\) to \(e_z\). Integrating from the clamped port yields \(\alpha(r)\le \sqrt{2\epsilon}B\log(R_o/r)/\gamma_-\). Since \(|C'_{xy}|\le |C'_\parallel|+|C'|\alpha\), the center obeys
+\[
+ |C_{xy}|\le R_o(\epsilon B+\gamma_+\sqrt{2\epsilon}\,B^2)/\gamma_- .
+\]
+Here \(\int_0^{R_o}\log(R_o/r)\,dr=R_o\). At a fixed latitude choose a horizontal rotation differing from the frame \([E_1,E_2,N]\) by operator norm at most \(\alpha\). It commutes with every compensating vertical phase rotation. The material displacement at that latitude therefore has norm at most \(2|C_{xy}|+2R\alpha\), including arbitrary twist of the circle frame about its own normal. Since \(r\log(R_o/r)\le R_o/e\), the identity rigid comparison of both clamped caps and their fixed side gives
+\[
+ \delta_{\rm mat}\le {2R_o\over\gamma_-}
+  \left[\epsilon B+\gamma_+\sqrt{2\epsilon}\,(B^2+B/e)\right].
+\]
+At one ppm the right side is below **.029805**, while the fixed side demands at least .81. At \(\epsilon=0\) the circles have one axis and a fixed center projection. This computation concerns the stated reference and material chart.
+
+More generally let an actual cap \(X\) be close to such a clamped circle field \(Y\) in the same material coordinates, with \(\|d(X-Y)\|_{g,\mathrm{op}}\le h\). If \(X\) meets the original \(\epsilon\) metric window, \(Y\) lies in the metric window with error \(e'=\epsilon+2\sqrt{1+\epsilon}h+h^2\), provided \(h<\sqrt{1-\epsilon}\) and \(e'<1\). The common boundary gives \(\|X-Y\|_\infty\le hBR_o\). Add \(2hBR_o\) to the displayed phase bound evaluated at \(e'\). For this disk, \(\epsilon=10^{-6}\) and \(h=.00036\) give an upper bound below .808. Thus a cap attaining .81 at one ppm requires a larger first-derivative departure from every such moving-circle model. The spline worlds above have general noncircular latitudes and also allow a different common radial comparison form.
