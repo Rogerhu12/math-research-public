@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1957（Three complete unramified central values with one period scale for the ordinary curve of conductor 389）**。固定389a1在单一普通升权特征形式上的三个完整中央L值，经同一Petersson标尺归一后，二次差的p²位给原二阶反圆周系数的平方；含分歧处球积分、两侧Euler及无穷处精确二项式。[完整证明](results/R1957-three-complete-unramified-central-values-with-one-period-scale-for-the-ordinary-curve-of-conductor-389.md)。
+
 - **R1956（One six-point Prym carries the full Mordell–Weil Kummer extension and the marked tame pairing）**。固定六个原 Mordell–Weil 标记给出循环 Prym 覆盖，其第一次同源 Selmer 群到四维标记商的核精确取回原 usual Sha[p]。在研究素处由长度二 Witt 截面及 Artin–Schreier 导子证明，固定五次未分歧扩域上的真实曲线点给出全部局部范数；同一覆盖的固定归一使辅助 Frobenius 椭圆因子直接读原驯配对。[完整证明](results/R1956-one-six-point-prym-carries-the-full-mordell-weil-kummer-extension-and-the-marked-tame-pairing.md)。
 
 - **R1955（Three unramified torus periods on one ordinary form of weight $p+1$ detecting the ramified quadratic moment）**。固定秩二曲线389a1的首个分歧反圆周层由同一普通权p+1新形式的整圈无有限分歧Hecke角色周期恢复。整有限差分逐阶还原全部p个原系数模p，特别是三角周期的二阶差给原通常Sha主部有限的充分判据。[完整证明](results/R1955-three-unramified-torus-periods-on-one-ordinary-form-of-weight-p-plus-one-detecting-the-ramified-quadratic-moment.md)。

@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ce7eb4477fc77eea7d926a3bf3b262a497dd3111
+最近读过的提交：95e6e1b5424d39ef32ae0f4f21b9d2b3c6fdb143
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,3 +30,7 @@
 ### R1956：One six-point Prym carries the full Mordell–Weil Kummer extension and the marked tame pairing
 
 固定六个原 Mordell–Weil 标记给出循环 Prym 覆盖，其第一次同源 Selmer 群到四维标记商的核精确取回原 usual Sha[p]。在研究素处由长度二 Witt 截面及 Artin–Schreier 导子证明，固定五次未分歧扩域上的真实曲线点给出全部局部范数；同一覆盖的固定归一使辅助 Frobenius 椭圆因子直接读原驯配对。[完整证明](results/R1956-one-six-point-prym-carries-the-full-mordell-weil-kummer-extension-and-the-marked-tame-pairing.md)。
+
+### R1957：Three complete unramified central values with one period scale for the ordinary curve of conductor 389
+
+固定389a1在单一普通升权特征形式上的三个完整中央L值，经同一Petersson标尺归一后，二次差的p²位给原二阶反圆周系数的平方；含分歧处球积分、两侧Euler及无穷处精确二项式。[完整证明](results/R1957-three-complete-unramified-central-values-with-one-period-scale-for-the-ordinary-curve-of-conductor-389.md)。
