@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-all-elementary-divisors-of-the-simultaneous-actual-marking-lattice**](results/R2119-all-elementary-divisors-of-the-simultaneous-actual-marking-lattice.md) 已证明。含原点的实际同源树整球饱和商 D_i 满足 pD_i=D_{i−2}。给出每一个初等因子的精确重数，指数恰为 p^⌈i/2⌉。在普遍同态格先识别边界函数、常数及加法类三个成分，再证明向实际点特化仍饱和。
+
+整数因子在变化域中已全部算出，仍须让它们约束原始有理标记。任意高 p 除关系本身没有给出异常素数上界。 比较同余群固定向量和固定域的真正局部 Kummer 像，寻找原点强制提升的额外条件。
+
 [**R2119-a-length-three-bound-for-the-integral-lattice-of-all-marking-maps**](results/R2119-a-length-three-bound-for-the-integral-lattice-of-all-marking-maps.md) 已证明。在满射影 p 塔取所有标记同态的有理张成及其整饱和。用 r 处环面特征与全局 Galois 共轭，证明同态格范数与定四元数函数的一致范数在全部层等价。由 Pan 局部全局相容和 Colmez、Dospinescu、Paškūnas 的剩余长度定理，饱和格模 p 的光滑表示长度至多三。
 
 长度上界还需要与未除标记的三个具体成分逐一比较。它本身没有给出所有有限球的高次因子，也没有排除有理原点。 用边界上的局部常值函数识别三个成分并精确限制固定同余群下的除法点。
