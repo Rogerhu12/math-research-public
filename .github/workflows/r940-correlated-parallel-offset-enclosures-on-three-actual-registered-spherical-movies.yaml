@@ -1,0 +1,80 @@
+name: Enclose the spherical normal tubes after correlating their true parallel offsets
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261211-correlated-parallel-offsets-and-real-lower-tube-radii-on-the-three-remaining-spherical-worlds.json
+permissions:
+  contents: read
+  actions: read
+jobs:
+  geometry:
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        world: [seven_step, five_sections, ten_quartic]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/r940-targeted-continuous-contact-cell-refinement-for-the-seven-step-sphere.yaml
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_remaining_spherical_tube_cells_with_correlated_second_order_physical_parallel_offsets.py
+            /topics/visible-flex-new-mechanism/computations/20261211-correlated-parallel-offsets-and-real-lower-tube-radii-on-the-three-remaining-spherical-worlds.json
+      - name: Restore the common scientific source paths
+        run: |
+          python - <<'PY' | git sparse-checkout set --no-cone --stdin
+          from pathlib import Path
+          manifest='.github/workflows/r940-targeted-continuous-contact-cell-refinement-for-the-seven-step-sphere.yaml'
+          paths={line.strip() for line in Path(manifest).read_text().splitlines() if line.strip().startswith('/topics/visible-flex-new-mechanism/')}
+          paths.update(['/'+manifest,'/topics/visible-flex-new-mechanism/scripts/r940_certify_the_remaining_spherical_tube_cells_with_correlated_second_order_physical_parallel_offsets.py','/topics/visible-flex-new-mechanism/computations/20261211-correlated-parallel-offsets-and-real-lower-tube-radii-on-the-three-remaining-spherical-worlds.json'])
+          print('\n'.join(sorted(paths)))
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install numerical and directed arithmetic
+        run: |
+          python -m pip install --only-binary=:all: numpy scipy numba python-flint
+      - name: Restore the same physical coefficients and the still unresolved addresses
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SCENE: ${{ matrix.world }}
+        run: |
+          set -eu
+          restore() {
+            id="$1"
+            expected="$2"
+            path="$3"
+            mkdir -p "$path"
+            temp="$(mktemp)"
+            for delay in 0 75 150 300 600 900 1200 1800; do
+              sleep "$delay"
+              if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/$id/zip" > "$temp"; then
+                echo "$expected  $temp" | sha256sum -c -
+                unzip -q "$temp" -d "$path"
+                rm -f "$temp"
+                return 0
+              fi
+            done
+            rm -f "$temp"
+            return 1
+          }
+          restore 16511705355 d752eed45fc44d6cb89f8c891364c83f0b47aa60eab28a5b7f4947c4172a325a parent/sections
+          restore 16513111265 81ea23dc816e7a93e85fc47385816f5371c1a766f1f2b9e7573cf12b39a94e7d parent/balanced
+          if [ "$SCENE" = seven_step ]; then
+            restore 16571748826 21f23f9e23cd6773e53dd0dd78cfec1098f22aa3cdc79713e2d889450137210f parent/seven
+            restore 16574886712 5bd75eb52389e2fdc75fb73525b18732802f71101965497ce24befc422e4d504 parent/fine
+          elif [ "$SCENE" = ten_quartic ]; then
+            restore 16573139540 c06b74bb72a707f9c844699a61c71b32626490cb417f171c40a7ee44df170244 parent/quartic
+          else
+            restore 16575175780 0d0ecb7064afa3a62504456ff28bda8769e6d465e0cc762ed1dfac09fd071642 parent/five
+          fi
+      - name: Prove the coupled physical interval bounds
+        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_certify_the_remaining_spherical_tube_cells_with_correlated_second_order_physical_parallel_offsets.py topics/visible-flex-new-mechanism/computations/20261211-correlated-parallel-offsets-and-real-lower-tube-radii-on-the-three-remaining-spherical-worlds.json parent report ${{ matrix.world }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: correlated-physical-normal-offsets-and-all-remaining-addresses-${{ matrix.world }}
+          path: report/
