@@ -12,13 +12,13 @@
 
 [保角尺度的自由内标界](results/R940-the-canonical-log-scale-error-in-any-interior-registration-is-controlled-linearly-by-the-relative-gram-tolerance.md) 仅要求上盘边界对应保对径，上盘内部任重标。共同误ε迫两标准log尺度差在同一相位下的均方根≤显式O(ε)；适用于真实Zernike矩与高斯双矩。
 
-[单一有号曲率测度](results/R940-one-signed-gaussian-measure-gives-uniform-whole-sphere-control-from-weak-moments-under-a-thickness-bound.md) 镜球等腰长，只钉半转极与一腰标。归一保角盘上K dA用双对数势恢复全g；管、面积和三点分离给统一余项，全时弱矩趋同即整球谱一致趋同，有有限多项式上界。[规范保角盘实算](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md) 54步物的六频尺度矩峰.005018，五钟最细两公式差≤6.44e−8，末初矩差.0042834。已接六时间控、真实法向和两级双势改形。
+[单一有号曲率测度](results/R940-one-signed-gaussian-measure-gives-uniform-whole-sphere-control-from-weak-moments-under-a-thickness-bound.md) 镜球等腰长，只钉半转极与一腰标。归一保角盘上K dA用双对数势恢复全g；管、面积和三点分离给统一余项，全时弱矩趋同即整球谱一致趋同，有有限多项式上界。[规范保角盘实算](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md) 54步物的六频尺度矩峰.005018，五钟最细两公式差≤6.44e−8。
 
 [九个真实腰自由度](results/R940-nine-physical-waist-directions-with-fixed-macroscopic-chords-and-a-protected-image-invariant.md) 换支撑函数保总腰长、双端弦差.895和鞍腰K，18与20频固定刚体角，12频余弦区分所有时刻。已接规范盘形导。
 
 [放宽水平管的实物](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#physical-return-under-the-cylindrical-tube-criterion) 插三结点再75步，25时谱.047148、焦.998524、柱支撑余.236289、初半径1.48899、轴差.898853；纬圈独立比较仍需.037029。释放横截面对称和g角依赖。
 
-[真共轭边界量](notes/R940-actual-half-turn-physical-disks-changed-by-the-four-marked-harmonic-measures-and-the-full-registered-spectrum.md) 原四测度50步后续54步，细三时面积矩差.003095→.002852、边界估误底.000622→.000498，17时谱.032141、焦1.053564。接整谱与双向法曲率余量。
+[非保角实图的二喷余项](results/R940-a-two-jet-correction-to-the-signed-gaussian-measure-for-actual-nonconformal-registrations.md) 正交框架联络减Jdu在镜圈切向为零，修正两项高斯矩和双对数势得到实际尺度，势余≤4‖E‖∞；实际剪切由共轭残差精确给出。[冻结整盘真实谱](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#one-frozen-scalar-field-with-two-jet-seam-and-pole-conditions) 同一349系数g三网峰.06041/.05990/.05892，17钟位相消去估误底.00001659。实腰、内场和双共轭完整微分后，接两侧对数谱。
 
 [同曲率极喷](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 60步17时谱.028123、焦1.023513。三处插点续84步，K=−.151335，谱.028906、焦1.049072。未舍入相位续56步，32钟谱.031289、焦1.163728，普通内支撑−.28132、竖权.24后+.13326。
 
