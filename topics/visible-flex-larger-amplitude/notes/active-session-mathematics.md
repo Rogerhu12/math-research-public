@@ -99,3 +99,7 @@ R1966 releases the intervening marked chord in one whole-sphere polynomial. Its 
 ## Whole Cartesian films
 
 Joint rational time denominators and a free pair of endpoint chords are active. Use the true initial metric of each complete film, including its mixed row. For the projection to the horizontal half turn project the analytical seed as well as the correction. Neither the normal-tube proof of R1958 nor that of R1994 transports to this new object. In the R2026 spatial test all analytic terms must be enclosed separately or replaced by finite polynomials with common jets.
+
+## A finite whole film and the next input
+
+R2046 and R2050 refer to precisely the same positive-weight rational trajectory. Use the rounded homogeneous controls as defining values and the disk seam as authoritative. All geometric inequalities pass, but the endpoint obstruction at shoulder knot 43 prevents any one-ppm choice of metric. R2042 section 3 uses a different twelve-degree numerator, half-turn projection and 118 accepted steps. Continue from that saved state. Test the full metric operator on this state and its own normal tube before transporting any geometric claim. Separate design changes from refinement at one fixed initial form.

@@ -4,17 +4,15 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: abd25e3c80d62f2be356f2621f1bb3045539e5ea
+Latest README comparison: fc08d2e505db47fb0466c6c50b30daa35dd6f1be
 
-[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/a4d80203203398f46efcb09462c927fcf72924cb/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
+### 当前真实闭族与缺口
 
-[R1965](results/R1965-every-oblique-ruled-cut-in-a-straight-chamber-increases-the-curvature-integral.md) Unequal straight walls and any fixed obliquity give a strictly positive curvature cost for every nonzero ruled trim. A vector-area comparison allows arbitrary replacements. Intermediate-angle tests motivate moving the original walls.
+- R2046 与 R2050 同一有限闭球已证强空间 C²、D0 < 3.314、全时 reach ≥ .33185、全欧氏材料位移 > .6649、像差 > .1457 和全域相对算子误差 ≤ 260 ppm。精确的第 43 肩结点径向首尾比排除任意参考度量的 1 ppm。R1994 则已过全域 1 ppm 且有真像变，但 δmat/D0 < .155239。两物不能拼证。
+- 首先延续 R2042 第 3 组整球的 118 次更新。时间分子 12 阶，三项格点峰值约 12.26 ppm，仍须查完整算子、全时管与整面位移。正在用同一原始末态精确升分母、在初始正交标架内优化三项；也继续 R2018 未投影的整球。调初始形状只算设计，须另做固定同一物理输入、度量和时段的收敛。
+- R1958 的真帽与腰、R1970 延拓及 R1982 带符号接合保留。R1929 反转八带球有几何但缺度量，R1977 已排除固定一端原平片的两臂互换极限。R1979 椭圆柱两条带尚缺余冠。继续真实双口和闭合。旧付费范围及失败见各文及 GAPS。
 
-[R1892](results/R1892-a-closed-motion-with-explicit-polar-disks-and-a-reciprocal-curvature-waist.md) One strong $C^2$ closed geometric motion at the finite boost has $D_0<3.294$, marked displacement $.664$, noncongruent images, and both complete explicit disks and a fixed-width exact waist satisfying the three metric tolerances and joint normal-ball test. The two connecting annuli remain open.
-
-[R2042](results/R2042-a-half-turn-projection-of-the-full-rational-film.md) 对真实全族取半转投影，再用十二次时间分子设计。三项独立格点峰值均低于 12.26 ppm，半弦差约 .665，尚未达标。
-
-[R1969](results/R1969-a-physical-inward-offset-rules-out-replacing-the-last-two-walls.md) The inward offset at the actual diameter-forced scale excludes simultaneous area and integrated curvature matching by arbitrary spatial replacements of eight whole straight chambers at three inclinations.
+[此前详细索引](https://github.com/Rogerhu12/math-research-public/blob/fc08d2e505db47fb0466c6c50b30daa35dd6f1be/topics/visible-flex-larger-amplitude/HANDOFF.md) · [所有结论](results.md)
 
 [R2046](results/R2046-the-normal-tube-and-two-displacements-of-a-single-rational-sphere.md) 同一强 C² 闭球全时嵌入，严证 D0<3.314、材料位移>.6649、像差>.1457、全时 reach≥.33185，补环也已检查。这个对象未过 1 ppm。
 
