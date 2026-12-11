@@ -1,5 +1,5 @@
 {
-  "entry": "recover_the_actual_planar_shear_and_test_its_whole_signed_gain.py",
+  "entry": "test_the_saved_mixed_world_and_material_fields_of_the_actual_quarter_torus.py",
   "programs": {
     "continue_from_the_accepted_three_sixteenths.py": [
       "@/r940_continue_the_third_accepted_physical_and_material_torus_step_using_its_recorded_direction_and_fixed_gram_tensor.py",
@@ -1553,158 +1553,101 @@
       "@/r940_change_the_certified_torus_with_a_free_initial_similarity_and_positive_time_dependent_physical_matrices.py",
       "7a44b36eed89629171c71c7b70524f708f538c9b"
     ],
-    "selected_covered_positive_post_affine_torus_for_integrable_spatial_fields.py": [
-      "topics/visible-flex-new-mechanism/computations/r940-completed-true-affine-torus-for-three-dimensional-potential-ridge-fields-20261211.py",
-      "cd79ae90e3f8d8fe4ff37993b5668e7c1e0dad79"
+    "reopen_the_true_two_world_quarter_and_certify_its_five_periods_and_tube.py": [
+      "@/r940_preserve_and_certify_the_joint_two_world_quarter_step_against_its_actual_initial_diameter_and_the_same_frozen_material_metric.py",
+      "8b6e0ad8f0ff4bf4b4f66b803877612bcce31f02"
+    ],
+    "selected_actual_two_world_quarter_step.py": [
+      "topics/visible-flex-new-mechanism/computations/r940-the-actual-two-directional-world-step-at-one-quarter-20261211.py",
+      "d86d799b1890c2c9c1940031f4392f347c48a042"
+    ],
+    "selected_actual_equal_area_affine_torus_for_continuous_coverage.py": [
+      "topics/visible-flex-new-mechanism/computations/r940-selected-signed-area-normalized-affine-quarter-for-whole-physical-geometry-20261211.py",
+      "6e4521112d161a421b2c7c93e92965380b5af8b9"
     ],
     "directed_equal_area_post_affinities.py": [
       "@/r940_optimize_equal_area_physical_affinities_on_the_covered_torus_against_one_tensor_and_its_actual_curvature_and_chords.py",
       "bca0a3a8b5f80c82258f10beb1adf0bfc07bbff3"
     ],
-    "physical_potential_ridges_with_two_normal_windows.py": [
-      "@/r940_evaluate_physical_torus_jets_and_finite_two_normal_windows_for_nonorthogonal_world_potential_ridges.py",
-      "aa13284021e134de175b9a1a90c5e9781ad8ed97"
+    "covariant_focal_and_normal_chords_after_a_positive_world_affinity.py": [
+      "@/r940_cover_the_two_signed_focal_matrices_and_normal_chords_of_a_post_affine_conformal_torus.py",
+      "94cc6c200e6c53c85befeccf24b56542b0ec027a"
     ],
-    "fit_spatial_potentials_on_the_true_positive_affine_torus.py": [
-      "@/r940_finish_only_the_remaining_metric_and_geometry_checks_on_saved_nonorthogonal_torus_fields.py",
-      "af3e370c0769bed8d5841c168fb3934051107f59"
+    "cover_the_complete_accepted_area_normalized_affine_quarter_torus.py": [
+      "@/r940_certify_the_complete_reach_of_the_actual_equal_area_affine_image_of_the_two_world_quarter_torus.py",
+      "3c087635f9eac4775e54685a5d3707bb16267511"
     ],
-    "directed_monotone_cubic_probability.py": [
-      "@/r940_enclose_a_cubic_spline_primitive_at_both_directed_endpoints_using_exact_rationals.py",
-      "9280e8e06318bfb03fbf5adafd01a38916b69a12"
+    "fixed_terminal_quintic_material_shears.py": [
+      "@/r940_fix_the_actual_terminal_landmarks_with_two_periodic_quintic_material_shears_and_unrestricted_node_derivatives.py",
+      "dcfcc19583b91721e16d2173251ed7389adaaefb"
+    ],
+    "material_and_physical_shear_jet_rows.py": [
+      "@/r940_pull_back_the_retained_equal_area_affine_torus_by_two_anchored_quintic_charts_and_differentiate_both_physical_ends.py",
+      "81f54a0333bd0523572147c8381eb90d9149d1da"
+    ],
+    "fit_anchored_material_and_equal_area_end_worlds.py": [
+      "@/r940_fit_the_actual_equal_area_affine_quarter_torus_with_both_marked_endpoint_worlds_and_full_positive_material_charts.py",
+      "25a6abba3125ea9c9967218a99ff17110ebeb878"
+    ],
+    "selected_positive_fraction_of_the_changed_closed_axis_torus.py": [
+      "topics/visible-flex-new-mechanism/computations/r940-selected-positive-fraction-for-anchored-material-and-physical-shears-20261211.py",
+      "d60dd8a0c321965b464995abd1479b925caa9bdb"
     ],
     "signed_directed_quaternion_support.py": [
       "@/r940_bound_both_signed_material_witness_covariances_by_directed_four_dimensional_quaternion_pivots.py",
       "080ea3487871d3529c9fae3977381b2818aa2cfe"
     ],
-    "selected_actual_potential_ridge_parent_for_the_volume_preserving_shear.py": [
-      "topics/visible-flex-new-mechanism/computations/r940-actual-nonorthogonal-world-field-parent-of-the-volume-preserving-torus-shear-20261211.py",
-      "d76ba7b8f9efb651036de0f66eb97b868ba3a97e"
+    "solve_the_frozen_metric_material_and_affine_quarter_torus.py": [
+      "@/r940_fit_the_actual_equal_area_affine_quarter_torus_with_both_marked_endpoint_worlds_and_full_positive_material_charts.py",
+      "25a6abba3125ea9c9967218a99ff17110ebeb878"
     ],
-    "nonorthogonal_spatial_worlds_after_the_certified_affine_torus.py": [
-      "@/r940_finish_only_the_remaining_metric_and_geometry_checks_on_saved_nonorthogonal_torus_fields.py",
-      "af3e370c0769bed8d5841c168fb3934051107f59"
+    "completed_partial_chart_and_affine_world_bank.py": [
+      "topics/visible-flex-new-mechanism/computations/r940-original-real-affine-torus-and-its-unfinished-mixed-proposal-bank.py",
+      "da32fb400e68c2db7e549025177ad8f2d4be55b9"
     ],
-    "true_two_component_transverse_shear.py": [
-      "@/r940_test_both_true_curvature_and_contact_signs_of_two_free_transverse_spatial_shear_profiles.py",
-      "ee4b2bd3595b3dbc6532ba49e028f6da904af7a9"
-    ],
-    "actual_transverse_world_shear.py": [
-      "@/r940_choose_two_independent_transverse_world_shear_profiles_on_the_actual_returned_nonorthogonal_torus.py",
-      "e06d1d57b2b6b3c979183537780334467377523a"
-    ],
-    "recombine_actual_fractional_transverse_world_fields.py": [
-      "@/r940_recombine_fractional_transverse_fields_in_one_continuous_clock_on_the_actual_thirteen_direction_torus.py",
-      "a2e04cf4389c7a2edfb09b00b4026fd3e10e3295"
-    ],
-    "selected_returned_shear_bank_for_small_physical_steps.py": [
-      "topics/visible-flex-new-mechanism/computations/r940-real-single-shear-bank-after-the-13-direction-torus-update-20261211.py",
-      "85bac208338c07976b3515d0393a264dd6ffd2ef"
-    ],
-    "planar_shear_full_gram.py": [
-      "@/r940_compute_exact_tangent_sheets_and_two_signed_normal_numerators_for_a_planar_potential_world_shear.py",
-      "40e9a1874150656ee8bcee259994c93da01fc0a3"
-    ],
-    "move_the_actual_shear_torus_by_a_two_coordinate_planar_potential.py": [
-      "@/r940_fit_a_genuine_planar_transverse_potential_in_two_input_coordinates_on_the_whole_registered_torus.py",
-      "c90961d35f070c157b61f258e1b062ed7d3216c6"
-    ],
-    "returned_fractional_shear_torus_before_the_planar_potential.py": [
-      "@/r940_selected_actual_fractional_transverse_world_before_the_two_input_planar_potential.py",
-      "c8a5eb3b529cf40eb5520869da07a555fa02d121"
-    ],
-    "signed_planar_gain_windows.py": [
-      "@/r940_enclose_the_directed_planar_cardinal_spline_and_eliminate_both_tensor_windows_in_its_signed_gain.py",
-      "702ae516ffa6965a0d9f3572ecc19240ea640e85"
-    ],
-    "recover_the_actual_planar_shear_and_test_its_whole_signed_gain.py": [
-      "@/r940_recover_the_actually_saved_whole_planar_torus_field_and_price_every_signed_gain_before_rechecking_both_ball_signs.py",
-      "ca0a595fb7baa59a4c05f3c21ad0048150ccdde1"
+    "test_the_saved_mixed_world_and_material_fields_of_the_actual_quarter_torus.py": [
+      "@/r940_finish_the_two_material_shear_and_five_world_affine_fields_from_the_saved_quarter_torus_directions.py",
+      "a71b4aa276276a3a8ef03268c89ee94ea40455ed"
     ]
   },
   "previous": [
-    16499323366,
-    "68f88f28ff191ce978560cfe18a4db8775a6d74a39acc19eb2145ea1296f4bd2"
+    16502885774,
+    "bcc53ab880cd584a65b54abcb1a10d85c355dda8f0f3a1d2e9c38eb123e576ee"
   ],
-  "subject": "Price all signed gains on the saved planar field of the actual registered torus",
+  "subject": "Use the four returned material and physical programs of the quarter torus and price their missing finite gains",
   "additional_previous": [
     [
-      16500361745,
-      "d9550d1086a670ca878a7fb1df9811eaa1c25e66802342b702925e7062f24c53"
+      16510219091,
+      "7ec7a71e0a0067921e60f00e0befd9036839a4ef6eb3cc45d6fc3fde904f6727"
     ],
     [
-      16500323404,
-      "18cee96268b842126d064e19ea559602084b04ea3a60a19da037d9b2e9a02520"
-    ],
-    [
-      16517615790,
-      "6abea9fc542ccc4464bb9ade78e9ed67f98a8d9538ab2407802bbbc8c1cf8098"
-    ],
-    [
-      16508050412,
-      "6b5907bf04ece40faca8febff8551ab6855def298712acfe4a4484d72be97f3c"
-    ],
-    [
-      16524025454,
-      "fcd6756a9f32b44d24d313ff437002955b0d94b59759646da51936f62899ee12"
-    ],
-    [
-      16527430944,
-      "c5fe3910f07851fa5a8312aeea62b9f38e0ee528f5feb75aa488268e4d825425"
-    ],
-    [
-      16527906115,
-      "7e03cc9b94e4146938b818dda6853c068962b1b27fe0b4c82bc4e71f7e077aa3"
-    ],
-    [
-      16542719861,
-      "008b32d2bbe6e3e510aacce305782ec398fc82f4cdeecb67e579ac7e6627a96f"
+      16545427413,
+      "875a51a1144e2f9c654757b9625895db2e7d67fac32a63b03076180f6d6132a0"
     ]
   ],
   "restore_members": [],
   "named_previous_members": {
-    "16499323366": {
-      "the_complete_period_and_tensor_knot_correction_on_the_actual_released_torus.json": "the_complete_period_and_tensor_knot_correction_on_the_actual_released_torus.json"
+    "16502885774": {
+      "combined_early_and_terminal_strain_fields_on_the_two_actual_accepted_closed_physical_tori.json": "combined_early_and_terminal_strain_fields_on_the_two_actual_accepted_closed_physical_tori.json"
     },
-    "16500361745": {
-      "one_recovered_registered_torus_with_its_changed_initial_section_and_all_knot_period_corrections.npz": "one_recovered_registered_torus_with_its_changed_initial_section_and_all_knot_period_corrections.npz"
+    "16510219091": {
+      "directed_coverage_and_independent_full_metric_of_the_attained_two_world_quarter_step.json": "directed_coverage_and_independent_full_metric_of_the_attained_two_world_quarter_step.json",
+      "the_complete_registered_integer_torus_after_the_quarter_step_between_the_two_closed_worlds.npz": "the_complete_registered_integer_torus_after_the_quarter_step_between_the_two_closed_worlds.npz"
     },
-    "16500323404": {
-      "three_remaining_intervals_and_the_two_independent_radius_bounds_for_the_actual_all_knot_torus.json": "three_remaining_intervals_and_the_two_independent_radius_bounds_for_the_actual_all_knot_torus.json"
+    "16519704361": {
+      "new_signed_fractional_equal_area_world_affinities_and_the_best_shared_scale.json": "new_signed_fractional_equal_area_world_affinities_and_the_best_shared_scale.json",
+      "retained_signed_fractional_affinity_on_the_actual_combined_quarter_torus.npz": "retained_signed_fractional_affinity_on_the_actual_combined_quarter_torus.npz"
     },
-    "16508050412": {
-      "positive_post_affine_world_fields_on_the_verified_all_knot_torus.json": "positive_post_affine_world_fields_on_the_verified_all_knot_torus.json",
-      "exact_nonnegative_world_matrix_coefficients_and_the_shared_initial_scale.npz": "exact_nonnegative_world_matrix_coefficients_and_the_shared_initial_scale.npz"
-    },
-    "16517615790": {
-      "nonorthogonal_integrable_world_fields_on_the_accepted_full_tube_affine_torus.json": "previous_ridge_results_before_the_first_singular_endpoint.json",
-      "all_measured_finite_potential_ridge_directions.npz": "previous_ridge_control_fields_before_the_first_singular_endpoint.npz"
-    },
-    "16524025454": {
-      "nonorthogonal_integrable_world_fields_on_the_accepted_full_tube_affine_torus.json": "nonorthogonal_integrable_world_fields_on_the_accepted_full_tube_affine_torus.json",
-      "selected_physical_potential_ridges_on_the_exact_affine_torus_movie.npz": "selected_physical_potential_ridges_on_the_exact_affine_torus_movie.npz"
-    },
-    "16527430944": {
-      "new_positive_static_material_tensors_and_true_affine_worlds_on_the_continuously_covered_torus.json": "new_positive_static_material_tensors_and_true_affine_worlds_on_the_continuously_covered_torus.json"
-    },
-    "16527906115": {
-      "both_transverse_world_shear_components_on_the_returned_registered_torus.json": "both_transverse_world_shear_components_on_the_returned_registered_torus.json",
-      "all_actual_tested_shear_coefficients.npz": "all_actual_tested_shear_coefficients.npz"
-    },
-    "16537888720": {
-      "a_true_time_continuous_mix_of_the_48_returned_transverse_world_fields.json": "a_true_time_continuous_mix_of_the_48_returned_transverse_world_fields.json",
-      "the_accepted_transverse_shear_fields_and_their_actual_parent_coordinates.npz": "the_accepted_transverse_shear_fields_and_their_actual_parent_coordinates.npz"
-    },
-    "16542719861": {
-      "global_planar_shear_potentials_on_the_two_input_coordinates_of_the_actual_volume_preserving_torus.json": "global_planar_shear_potentials_on_the_two_input_coordinates_of_the_actual_volume_preserving_torus.json",
-      "every_full_planar_potential_proposal_at_the_actual_torus_time_nodes.npz": "every_full_planar_potential_proposal_at_the_actual_torus_time_nodes.npz"
+    "16545427413": {
+      "fixed_tensor_after_two_anchored_material_shears_and_an_independent_equal_area_world_affinity.json": "fixed_tensor_after_two_anchored_material_shears_and_an_independent_equal_area_world_affinity.json",
+      "all_actual_mixed_material_area_normalized_physical_proposals.npz": "all_actual_mixed_material_area_normalized_physical_proposals.npz"
     }
   },
   "actual_finished_parent": {
     "workflow_id": 445098604,
-    "run_id": 48805839803,
-    "head_sha": "a60abea7735e78edbeee652b2239227f41b57a07",
-    "artifact_name": "integrated-physical-torus-48805839803"
+    "run_id": 48766127955,
+    "head_sha": "9a15ac62a987fe16e8b63bccfcc99f8a9a919955",
+    "artifact_name": "integrated-physical-torus-48766127955"
   },
   "common_source_directory": "topics/visible-flex-new-mechanism/scripts"
 }

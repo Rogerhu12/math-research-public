@@ -1,0 +1,4 @@
+ID=48766127955
+ZIP='2626f2460e7dabce51aa00502d09a664d4301c9f4dde2439fca055f3f25a8ea4'
+ARCHIVE='fixed_tensor_after_two_anchored_material_shears_and_an_independent_equal_area_world_affinity.json'
+COEFFICIENTS='all_actual_mixed_material_area_normalized_physical_proposals.npz'
