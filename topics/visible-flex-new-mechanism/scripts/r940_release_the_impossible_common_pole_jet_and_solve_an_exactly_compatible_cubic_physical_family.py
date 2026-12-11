@@ -11,18 +11,21 @@ K=None
 KBASE=None
 ORIENT=1.
 def transform(x,jac=False):
-    u=x.copy();a,b=x[1],x[2]
-    if abs(a)>80:raise ValueError("numerical polar range")
-    p=np.sqrt(abs(K))*(np.cosh(a) if K>0 else np.sinh(a));q=np.sqrt(abs(K))*(np.sinh(a) if K>0 else np.cosh(a));c=np.cos(2*b);s=np.sin(2*b)
-    if K==0:p=q=.5*np.exp(a)
-    p*=ORIENT;q*=ORIENT
-    u[1]=p+q*c;u[2]=p-q*c;u[-1]=2*q*s
+    # Coordinates log(lambda_1), theta and the shared free determinant K.
+    # At negative input K this is a constant shift of the old cubic coordinate.
+    u=x.copy();eta,b=x[1:3]
+    if abs(eta)>7 or abs(x[-1])>14:raise ValueError("polar chart")
+    l=np.exp(eta);r=x[-1]/l
+    if max(l,abs(r))>14:raise ValueError("polar spectrum")
+    c=np.cos(b);s=np.sin(b)
+    u[1]=l*c*c+r*s*s;u[2]=l*s*s+r*c*c;u[-1]=2*(l-r)*s*c
     if not jac:return u
-    M=sp.eye(len(x),format="lil")
-    for i in [1,2,len(x)-1]:M[i,:]=0.
-    M[1,1]=q+p*c;M[2,1]=q-p*c;M[-1,1]=2*p*s
-    M[1,2]=-2*q*s;M[2,2]=2*q*s;M[-1,2]=4*q*c
-    return u,M.tocsr()
+    T=sp.eye(len(x),format="lil")
+    for i in [1,2,len(x)-1]:T[i,:]=0.
+    T[1,1]=l*c*c-r*s*s;T[2,1]=l*s*s-r*c*c;T[-1,1]=2*(l+r)*s*c
+    T[1,2]=-2*(l-r)*s*c;T[2,2]=2*(l-r)*s*c;T[-1,2]=2*(l-r)*(c*c-s*s)
+    T[1,-1]=s*s/l;T[2,-1]=c*c/l;T[-1,-1]=-2*c*s/l
+    return u,T.tocsr()
 class Polar:
     def __init__(self,*args,**kw):self.inner=Base(*args,**kw)
     def __getattr__(self,k):return getattr(self.inner,k)
@@ -123,7 +126,27 @@ def install_target():
     class Lifted(old):
         def __init__(self,cfg,y,idx):
             super().__init__(cfg,y,idx)
-            self.offset=offset(cfg,y,idx)
+            # offset is linear in K-KBASE, including at K=0
+            r=1-y
+            aa=-cfg["scale"]**2/3*r*r*y**3*np.exp(-cfg["polar_fade"]*r)
+            aa=np.repeat(aa,len(idx));col=np.r_[aa,0*aa,0*aa]
+            self.T=sp.hstack([sp.csr_matrix(col[:,None]),self.T],format="csr")
+            self.k+=1
+            self.offset=-KBASE*col
+            self.indices=np.r_[0,self.k+np.arange(1,5)*self.d-1]
+        def evaluate(self,x,jac=False):
+            v=x.copy();ind=self.indices
+            v[ind]=x[0]
+            if not jac:return super().evaluate(v,False)
+            c,w,g,H=super().evaluate(v,True)
+            # The interior time-control block is stored only in the lower triangle.
+            H=np.tril(H)+np.tril(H,-1).T
+            cross=H[ind].sum(axis=0)
+            diagonal=cross[ind].sum()
+            H[ind]=0.;H[:,ind]=0.;cross[ind]=0.
+            H[0,:]=cross;H[:,0]=cross;H[0,0]=diagonal
+            g0=g[ind].sum();g[ind]=0.;g[0]=g0
+            return c,w,g,H
     cap.Block=Lifted
     s=inspect.getsource(cap.inspect)
     old='H=(target(cfg,ys,idx)@coeff.reshape(3,-1).T)*np.array([1.,1/np.sqrt(2.),1.])+np.array([1.,0.,1.])'
@@ -165,32 +188,15 @@ def main():
     assert hashlib.sha256(p.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
     v=np.load(p,allow_pickle=False);cap.sh.seeds=v["seed"];K=float(cfg["pole_curvature"]);KBASE=reference_curvature(cfg,cap.sh.seeds[0]);install_target()
     Z=v["X"].copy();before=[]
-    encoded="K" in v
-    factor=int(v["mixed_factor"]) if "mixed_factor" in v else 1
-    unchanged=encoded and factor==2 and float(v["K"])==K
-    if encoded and not unchanged:
-        k=float(v["K"]);ori=float(v["orientation"]) if "orientation" in v else 1.
-        for row in Z:
-            eta,theta=row[1:3]
-            pp=np.sqrt(abs(k))*(np.cosh(eta) if k>0 else np.sinh(eta))
-            qq=np.sqrt(abs(k))*(np.sinh(eta) if k>0 else np.cosh(eta))
-            if k==0:pp=qq=.5*np.exp(eta)
-            row[1]=ori*(pp+qq*np.cos(2*theta));row[2]=ori*(pp-qq*np.cos(2*theta))
-            row[-1]=ori*factor*qq*np.sin(2*theta)
-    if not unchanged:
-        if K>0 and Z[0,1]+Z[0,2]<0:ORIENT=-1.
-        if ORIENT<0:Z[:,[1,2,-1]]*=-1.
-        for row in Z:
-            H=np.array([[row[1],row[-1]/2],[row[-1]/2,row[2]]])
-            val,U=np.linalg.eigh(H);before.append(val.tolist());u=U[:,-1]
-            row[1]=.5*np.log(max(abs(val[-1]),1e-8)/max(abs(val[0]),1e-8)) if K!=0 else np.log(max(abs(val[-1]),1e-8))
-            row[2]=np.arctan2(u[1],u[0]);row[-1]=0.
-        Z[:,2]=np.unwrap(2*Z[:,2])/2
-    elif "orientation" in v:ORIENT=float(v["orientation"])
+    assert "K" in v and int(v["mixed_factor"])==2
+    K=float(v["K"])
+    if "free_pole" not in v:
+        assert K<0 and float(v["orientation"])==1.
+        Z[:,1]+=.5*np.log(-K)
+    Z[:,-1]=K
     polar_audit(cfg,Z,np.linspace(0,1,4))
-    if cfg.get("audit_only",False):return
-    x=np.r_[expand_tensor(v["M"],cfg),Z.ravel()];rows=[]
-    log("EXACT_GAUSS_START",K=float(K),old_eigenvalues=before,controls=Z[:,:3].tolist())
+    x=np.r_[K,expand_tensor(v["M"],cfg),Z.ravel()];rows=[]
+    log("FREE_GAUSS_START",K=float(K),controls=Z[:,:3].tolist())
     for j,stage in enumerate(cfg["schedule"]):
         cfg.update(stage)
         y=hits(np.array(cfg["knots"]),cfg["off"]);y=np.unique(np.r_[y,cfg["ys"]])
@@ -201,20 +207,30 @@ def main():
         def checkpoint(z,iteration,cost,mu):
             path=out/"compatible-pole-live.npz";temp=out/"compatible-pole-live.tmp"
             with temp.open("wb") as handle:
-                np.savez_compressed(handle,X=z[o.k:].reshape(4,-1),M=z[:o.k],seed=cap.sh.seeds,
-                    times=o.times,K=K,KBASE=KBASE,mixed_factor=2,orientation=ORIENT,
+                np.savez_compressed(handle,X=np.column_stack([z[o.k:].reshape(4,-1)[:,:-1],np.full(4,z[0])]),M=z[1:o.k],seed=cap.sh.seeds,
+                    times=o.times,K=z[0],free_pole=True,KBASE=KBASE,mixed_factor=2,orientation=ORIENT,
                     stage=j,iteration=iteration,cost=cost,mu=mu,modes=cfg["modes"])
             temp.replace(path)
             log("PHYSICAL_CHECKPOINT",stage=j,iteration=iteration,cost=cost,mu=mu,
                 sha=hashlib.sha256(path.read_bytes()).hexdigest())
+        if j==0:
+            c0,_,g,H=o.evaluate(x,True)
+            tests=[]
+            for eps in [1.e-5,1.e-6,1.e-7]:
+                z=x.copy();z[0]+=eps
+                f=o.evaluate(z)[0];z[0]-=2*eps
+                fd=(f-o.evaluate(z)[0])/(2*eps)
+                tests.append([eps,float(fd),float(abs(fd-2*g[0])/max(abs(2*g[0]),1.))])
+            log("DETERMINANT_COLUMN",derivative=float(2*g[0]),tests=tests)
+            assert min(r[2] for r in tests)<.0002
         o.checkpoint=checkpoint
         checkpoint(x,0,float(o.evaluate(x)[0]),cfg["mu"])
         x=cap.solve(o,x)
-        X=x[o.k:].reshape(4,-1);M=x[:o.k];times=o.times
+        K=float(x[0]);X=x[o.k:].reshape(4,-1).copy();X[:,-1]=K;M=x[1:o.k];times=o.times
         del o
         polar_audit(cfg,X,times)
         p=out/f"compatible-pole-{j}.npz"
-        np.savez_compressed(p,X=X,M=M,seed=cap.sh.seeds,times=times,K=K,KBASE=KBASE,mixed_factor=2,orientation=ORIENT,modes=cfg["modes"])
+        np.savez_compressed(p,X=X,M=M,seed=cap.sh.seeds,times=times,K=K,free_pole=True,KBASE=KBASE,mixed_factor=2,orientation=ORIENT,modes=cfg["modes"])
         clocks=np.arange(9)/8;F=CubicSpline(times,X,axis=0)(clocks)
         V,det=cap.inspect(cfg,clocks,F,16,M)
         for r,a in zip(V,CubicSpline(times,X,axis=0)(np.arange(17)/16)):
