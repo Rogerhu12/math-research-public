@@ -17,7 +17,10 @@ PAR = 'actual_knot_states_continuous_world_material_coefficients_and_frozen_toru
 def recover():
     # The host checks the immediate archive and each additional historical ZIP before extraction.
     source = inspect.getsource(incoming.main).split("    old.seven.CACHE['audit']")[0]
-    source += """    stage=inspect.getsource(fit.main).split('    seed_details=None')[0]
+    source += """    stage=inspect.getsource(fit.main)
+    anchor='    A=Basis(points((97,109),.437)'
+    if stage.count(anchor)!=1:raise ArithmeticError('cannot uniquely locate the first post-restore station assembly')
+    stage=stage[:stage.index(anchor)]
     stage+="    return K,ts,g,layers,ref,proof,proj,f['actual_hotspots']\\n"
     env={**fit.__dict__,'restore_selected_steps':restore}
     exec(compile(stage,'restore-the-two-retained-physical-steps','exec'),env)

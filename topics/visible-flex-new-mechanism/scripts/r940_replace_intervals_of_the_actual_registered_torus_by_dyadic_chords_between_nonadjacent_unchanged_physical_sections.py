@@ -15,7 +15,10 @@ PAR='selected_nonadjacent_world_knot_chords_and_actual_material_clock_certificat
 
 def recover():
     s=inspect.getsource(parent.main).split("    old.seven.CACHE['audit']")[0]
-    s+="""    stage=inspect.getsource(fit.main).split('    seed_details=None')[0]
+    s+="""    stage=inspect.getsource(fit.main)
+    anchor='    A=Basis(points((97,109),.437)'
+    if stage.count(anchor)!=1:raise ArithmeticError('cannot uniquely locate the first post-restore station assembly')
+    stage=stage[:stage.index(anchor)]
     stage+="    return K,ts,g,layers,ref,proof,f['actual_hotspots']\\n"
     env={**fit.__dict__,'restore_selected_steps':restore}
     exec(compile(stage,'strict-physical-world-and-frozen-target-recovery','exec'),env)
