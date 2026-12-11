@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-an-exact-adjacent-theta-identity-coupling-all-three-projector-types",
+  "summary": "在相邻图 α、β 上严格证明 Tα=Tβ，且有向三项商 r 的 (r−1)^8/r^4=2^16 S₀,α² Fβ/Tα。用二阶 theta 级数直接计算，保留全部常数，将三类局部接触放在同一有理权零比中。",
+  "gap": "有理四次幂尚需确定实际平方根的 Galois 作用，才可对各个有向因子施加共同二次域条件。",
+  "more": "确定两个有向三项乘积之商的下降与交换号，追踪原极和局部符号。",
+  "msg": "couple the adjacent separating divisors by an exact duplication identity with all constants"
+ }
+]
