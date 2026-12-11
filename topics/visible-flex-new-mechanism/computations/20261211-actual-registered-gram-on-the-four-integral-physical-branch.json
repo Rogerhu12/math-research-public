@@ -56,7 +56,7 @@
     1
   ],
   "modes": 11,
-  "outer": 1.4895,
+  "outer": 1.484,
   "ys": [
     0.0002,
     0.997,
@@ -117,21 +117,21 @@
   ],
   "schedule": [
     {
-      "angles": 49,
-      "shift": 0.179,
+      "angles": 57,
+      "shift": 0.377,
       "off": [
         0.051,
         0.322,
         0.614,
         0.931
       ],
-      "steps": 17,
-      "mu": 0.004,
+      "steps": 23,
+      "mu": 0.00008,
       "metric": 0,
       "excess": 0,
-      "bend": 340,
-      "focus": 0.986,
-      "price": 440,
+      "bend": 690,
+      "focus": 0.977,
+      "price": 1400,
       "pde": 1,
       "norm": 2,
       "curl": 0.3,
@@ -140,15 +140,15 @@
         0.5,
         1
       ],
-      "registered": 17,
+      "registered": 18,
       "registration_subdivisions": 4,
-      "strain_weight": 31,
+      "strain_weight": 0,
       "strain_goal": 0.055,
       "strain_sharp": 0.002
     },
     {
-      "angles": 63,
-      "shift": 0.476,
+      "angles": 66,
+      "shift": 0.318,
       "off": [
         0.047,
         0.209,
@@ -156,13 +156,13 @@
         0.719,
         0.927
       ],
-      "steps": 31,
-      "mu": 0.0007,
+      "steps": 40,
+      "mu": 0.00005,
       "metric": 0,
       "excess": 0,
-      "bend": 330,
-      "focus": 0.987,
-      "price": 490,
+      "bend": 960,
+      "focus": 0.978,
+      "price": 1800,
       "pde": 1,
       "norm": 3,
       "curl": 0.5,
@@ -173,19 +173,20 @@
         0.75,
         1
       ],
-      "registered": 14,
+      "registered": 13,
       "registration_subdivisions": 4,
-      "strain_weight": 71,
-      "strain_goal": 0.021,
-      "strain_sharp": 0.001
+      "strain_weight": 35,
+      "strain_goal": 0.029,
+      "strain_sharp": 0.011,
+      "shoulder": 10
     }
   ],
   "sources": [
     {
-      "id": 16502170053,
-      "zip": "eb3275ecf6b3bd0355ec8ad9ffe61755bbab67bb36c4d687224d2b4bd7afd4dd",
-      "sha": "9f1e2c5844eaa87e01a8698030dc6cf008087c8a535fc8d4f5a7abe7b8bbc045",
-      "input": "annulus/actual-mirror-profile.npz"
+      "id": 16502594251,
+      "zip": "4218c62d952e58cfef8028bb629d4bb1552ffe83e92d8328259cc89fa4b3ea3d",
+      "sha": "3a45db1753a2ac4718478dcae81dc806270679b8cdbf717bba647d20b67c9e9e",
+      "input": "annulus/dense-actual.npz"
     }
   ],
   "scale": 2.2368139693559326,
@@ -231,7 +232,7 @@
   "linearization": "explicit support two-jets and total-area differentiation, independent of source indentation",
   "source_potential_modes": 11,
   "equations": "One W, its own pole-to-waist length, physical area, total mean curvature, two actual axis lengths, the full three registered components and both relative eigenvalue hinges. All physical caps and scalar fields vary.",
-  "continuation": "Use the newly corrected four-integral physical caps at times zero, one half and one. The new angular fields are fitted after the physical correction. Retain both global invariants and both actual mirror lengths through the full analytic four-dimensional implicit derivative, recomputed at every trial.",
+  "continuation": "Recover the actual 256-slab endpoint and half-time material frames on fixed supports first. Then jointly adjust all physical supports, comparison fields and charts within the four-root constraint. Use a smooth positive tail for both signed shape bounds and initial radius so that approaching the limit is priced before a violation.",
   "registration_pole_cutoff": 0.09,
   "inspect_times": [
     0,
@@ -276,6 +277,8 @@
     0.981,
     1
   ],
-  "radial_order": 16,
-  "angular_order": 64
+  "radial_order": 20,
+  "angular_order": 72,
+  "shoulder": 16,
+  "chart_steps": 9
 }
