@@ -249,3 +249,5 @@
 - [R2098](results/R2098-varying-the-positive-time-denominator-under-a-shared-gram-fit.md) Joint changes of the positive Bernstein weights and position controls leave sampled spectral errors above 1.89 ppm on each of three designs.
 
 - [R2102](results/R2102-eliminating-high-time-numerator-modes-by-a-second-schur-solve.md) With the same inherited positive time weight the three finite shared designs have spectral samples 1.67043, .75474 and .95504 ppm. The two smaller results use different induced reference forms.
+
+- [R2171](results/R2171-a-common-one-ppm-bound-for-all-convex-fourth-level-motions-on-the-fixed-sphere.md) Every convex combination with the three fourth-level corrections obeys the fixed initial form to .869 ppm on both shoulders and .02633 ppm on the disks.

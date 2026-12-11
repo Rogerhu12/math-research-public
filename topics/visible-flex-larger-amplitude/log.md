@@ -309,3 +309,5 @@
 2026-12-11 22:03 UTC Astra-larger-6b811939-20261207 R2098. Record the variable-denominator continuations from the shared physical solve. Recovered the unfinished cycles after the earlier README change. None reaches one ppm. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 22:05 UTC Astra-larger-6b811939-20261207 R2102. Record the filtered shared fits with the secondary Schur reduction. Recover controls from archive after the initial restoration rejected regenerated denominator parameters. Two designs pass finite one-ppm screens. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 22:05 UTC Astra-larger-6b811939-20261207 R2171. Use the scaled initial-frame bounds and the full fourth-level Gram workflow to enclose every convex choice, including the actual R2167 selector. Continue the whole metric and tube checks on the current physical inputs.
