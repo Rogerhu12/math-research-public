@@ -1,0 +1,192 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-341]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-341
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="f2cd63e0a7f8e43268a48aaa05c151c83bbd2889"
+          root="a789bb81b2df14a80818ecee4a5ff814b0a42d0e"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["main",".github/workflows/larger-6b811939-folded-disk-double-retiming.yml","","b3e3994adad5136a651b72648d385fa07e3c8fe4","Retain both physical clocks on the raised disk under joint meridian and latitude changes"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          local_data={}
+          for v in json.loads(r'''[{"num":1986,"message":"Release all mirror sectors of the full Cartesian sphere and measure a rigid-invariant imbalance","entry":"[R1986](results/R1986-a-full-nonmirror-cartesian-polar-and-shoulder-solve.md) Released all complementary mirror harmonics with four genuine asymmetric whole-sphere inputs. The two oblique diameters nearly re-equalize in the solves, leaving over .00148 in the shoulder Gram.","log":"The unrestricted angular position workflow used all four budgets on the complete two-chart positions, including the newly released Fourier blocks.","files":[{"path":"results/R1986-a-full-nonmirror-cartesian-polar-and-shoulder-solve.md","body":"# R1986. Removing the whole mirror restriction from the Cartesian two-chart problem\n\n**Numerical failure for four finite inputs.** Use the full [R1942](R1942-cartesian-displacements-through-the-whole-disk-and-the-actual-shoulder.md) sphere chart with its original numerical reference metric. Previously the $x,z$ coordinates used cosines and the $y$ coordinate used sines. Give each coordinate both kinds of harmonics now. Keep the true central inversion condition, spatial two-jet joins and regularity at the polar centers. In the added part the $x,z$ coordinates use sines and $y$ uses cosines, including its own axisymmetric term. All three coordinates have the same independent radial space at each nonzero harmonic.\n\nThe gluing proof is unchanged for this enlarged space because both sine and cosine acquire the factor $(-1)^m$ under $q\\mapsto q+\\pi$. At the disk center the radial factor of frequency $m$ is still $y^m$ times a polynomial in $y^2$, now multiplying both real and imaginary parts of the angular mode. The coefficient projections still impose every required derivative match independently in each mode. Thus the enlarged fields remain globally $C^2$ at the level of the exact ansatz.\n\n## Input that excites the missing modes\n\nLet $J$ reflect in the world $xz$ plane, $\\theta=\\pi/4$, and $R_\\theta$ be rotation around the vertical axis. Form\n$$\n Y(x,q)=R_\\theta P_0(x,q-\\theta),\\qquad\n W(x,q)=A\\sqrt{t(1-t)}(Y(x,q)-JY(x,-q)).\n$$\nUse the corresponding polar chart on the disk. The second term uses an angular sign for each angular derivative, including the mixed derivative. Project these six jets of $W$ into the complementary space with weights $1,1,1,.001,.001,.001$, using 47 shoulder radii, 26 disk radii and 72 angles. Add that projected field to the actual already fitted R1942 field. This gives a nonzero input to the released directions even when an exactly mirror-invariant objective would have zero first variation in all of them. A material rotation of the initial field on its own need not preserve the reference metric.\n\nA rigid-motion invariant test of the resulting mirror asymmetry is\n$$\n d=\\tfrac12|P(0,\\pi/4)-P(0,5\\pi/4)|\n   -\\tfrac12|P(0,3\\pi/4)-P(0,7\\pi/4)|.\n$$\nThe two terms equal the two position norms in the centered gauge by the exact inversion. The original material mirror, in any ambient pose, implies $d=0$. A nonzero value therefore detects genuine loss of that mirror alignment.\n\n## All sections\n\nRun 48775643643, WORD=0, PART=waist, SECTION 0–3. Generate `python scripts/r1986/source.py > coupled.py` from [the edit](../scripts/r1986/source.py) to the R1942 source, using its dependencies. Use the final R1942 sections 0, 1, 2, 0 respectively, at 48 accepted updates. All use $D=22,M=18,k=7$, a 45 plus 22 radial fit grid with 84 full-circle angles, scale .00075 and the original physical half-distance penalty. Every new update was accepted. At $10^{-8}$ the scaled directional checks were below $1.36\\cdot10^{-7}$. Validate the initial states on 93 plus 52 radii and 232 angles and final states on 155 plus 85 radii and 384 angles.\n\n| Section | Time | $A$ | Updates | $d$ before | $d$ after | Shoulder Gram peak | Disk Gram peak | Absolute curvature peak |\n|---|---|---|---|---|---|---|---|---|\n| 0 | 1/2 | 1 | 70 | .663970 | .00017367 | .00148939 | .00053188 | 3.19894 |\n| 1 | 1/8 | .7 | 65 | .304901 | .00050822 | .00415905 | .00164825 | 3.18403 |\n| 2 | 1/24 | .4 | 60 | .104920 | −.00000054 | .00193024 | .00080555 | 3.15058 |\n| 3 | 1/2 | .12 | 70 | .079677 | .00026811 | .00148266 | .00053050 | 3.12941 |\n\nBoth widely different half-time starts approach similar measured shoulder errors. In all four cases the large directional difference of the two oblique diameters has mostly disappeared, even though the complementary coefficients were free throughout. The test says nothing about all other choices of symmetry breaking. These are separated phase solves, with neither a demonstrated path nor a proof that a path has to respect the old mirror.\n\nUncommitted archives by section with SHA256\n\n- 16518032073  9c4083c1937bc0739646a1e40edd40c4c1fb277dad7fdc03a2ff1fdb9ec6ad98\n- 16518581729  2c14d7c2a0f6009a895467dbcc9bb20456a45aa42ba347a3458cf44e0daaae6a\n- 16519420908  1b0fa7002a95471294a3e0557beb2bacb62f9dd10502b1b3e3e4eaab66e3c200\n- 16519226464  b46cf94dd5e419bcde4369efb39728cde7fac927ea520a8e1f24ae280b1edafd\n"},{"path":"scripts/r1986/source.py","body":"\"\"\"Write the complete continuation to stdout. Run from the checked-out tree.\"\"\"\nfrom pathlib import Path\nimport sys, runpy, io, contextlib\nbase=Path(__file__).resolve().parent.parent/\"r1942/source.py\"\nif base.name==\"material.py\":\n    src=base.read_text()\nelse:\n    out=io.StringIO()\n    with contextlib.redirect_stdout(out):runpy.run_path(str(base))\n    src=out.getvalue()\na=src.split(\"\\n\")\nedit=[\n    [0,295],\n    \"            X[:,:,k%3]+=(self.I[k%2]@z[B]).T\\n        a=.5*(X[0,0]-X[len(self.q)//2,0]);t=np.linalg.norm(a)\",\n    [297,308],\n    \"                A[:,:,B]=h[ids,:,:,k%3]@self.I[k%2][1:,ids,:].transpose(1,0,2)\",\n    [309,312],\n    \"        chord=np.concatenate([.375*(a[k%3]/t)*(self.I[k%2][0,0]-self.I[k%2][0,len(self.q)//2]) for k in range(6)])\",\n    [313,387],\n    \"def all_cols(L):\\n    total=sum(B.shape[-1] for B in L); odd=total-L[0].shape[-1];a=0;out=[]\\n    for h in range(6):\\n        b=a+(odd if h%2 else total)\\n        out.append(slice(a,b));a=b\\n    return out\\ndef seed_both(part,L,t,D,K,amplitude):\\n    i=part if part<3 else 0\\n    arc,sha,paid=[[16512658943,\\\"ce7984a2b3c99f7e80507f3d4353e43fafe32d5ba2b680818f497836461358ed\\\",48],[16514915185,\\\"efde8228b4e16ef25d0a6e4b0ba93e0661fb7f55d67398a62d9e35a24b41dadc\\\",48],[16512793973,\\\"cff96db660ad4c9cd02e1d09710fe0782e4dd785ba25c19ab161b86c7a447ba5\\\",48],[16514741827,\\\"db22df7de12652d15244b1f8be5c3a8bcec700897de0b7d3d1206e6ab71b9df6\\\",55]][i]\\n    obj=get_file(arc,sha)\\n    with np.load(io.BytesIO(obj.read('coupled-state.npz')),allow_pickle=False) as a:\\n        assert a['paid']==paid and a['phase']==t and tuple(a['config'][:3])==(D,len(L)-1,K)\\n        base=a['controls'].copy()\\n    col=all_cols(L)\\n    assert col[2].stop==len(base)\\n    z=np.zeros(col[-1].stop);z[:len(base)]=base\\n    x,y,q=grids(47,26,72,True)\\n    angle=np.pi/4\\n    co,si=np.cos(angle),np.sin(angle)\\n    R=np.array([[co,si,0],[-si,co,0],[0,0,1.]])\\n    H=raw_fields(x,y,q-angle,0.)[0]@R\\n    J=H[:,(-np.arange(len(q)))%len(q),:,:]*np.array([1.,-1.,1.])*np.array([1,1,-1,1,-1,1])[None,None,:,None]\\n    C=amplitude*np.sqrt(t*(1-t))*(H-J)\\n    weight=np.array([1.,1.,1.,.001,.001,.001])[:,None,None]\\n    for sine,indices in [(True,[3,5]),(False,[4])]:\\n        mat=matrices(x,y,q,L,sine,D,K)\\n        w=mat.shape[-1]\\n        rhs=C.reshape(-1,6,3)[:,:,[h%3 for h in indices]].transpose(1,0,2)\\n        c=np.linalg.lstsq((weight*mat).reshape(-1,w),(rhs*weight).reshape(-1,len(indices)),rcond=1e-12)[0]\\n        for j0,h in enumerate(indices):z[col[h]]=c[:,j0]\\n        del mat\\n    return z\\ndef fulljet(x,y,q,L,z,t,D,K):\\n    A,g=raw_fields(x,y,q,t)\\n    for h,B in enumerate(all_cols(L)):\",\n    [390,395],\n    \"            A[:,:,:,h%3]+=(P[:,:,None]*Q[:,None,:]).transpose(1,2,0)\",\n    [396,419],\n    \"        self.x,y,self.q=grids(nx,ny,nq,True)\",\n    [420,423],\n    \"        self.col=all_cols(L)\",\n    [424,449],\n    \"    Jref=J[:,(-np.arange(nq))%nq,:,:]*np.array([1.,-1.,1.])*np.array([1,1,-1,1,-1,1])[None,None,:,None]\\n    res['broken']=float(np.max(abs(J[:,:,0]-Jref[:,:,0])))\\n    res['markRadii']=[float(np.linalg.norm(P[0,i])) for i in range(0,nq//2,nq//8)]\\n    res['radiusDifference']=res['markRadii'][1]-res['markRadii'][3]\",\n    [449,456],\n    \"    D,M,K,nx,ny,nq,limit,amplitude=[\\n        (22,18,7,45,22,84,70,1.),(22,18,7,45,22,84,65,.7),\\n        (22,18,7,45,22,84,60,.4),(22,18,7,45,22,84,70,.12)][part]\\n    scale=.00075\",\n    [459,462],\n    \"    z=seed_both(part,L,phase,D,K,amplitude)\\n    initial=audit(z,L,phase,D,K,93,52,232)\",\n    [464,473],\n    \"    init=dict(phase=phase,amplitude=amplitude,mark=mark,D=D,M=M,K=K,ny=ny,nx=nx,nq=nq,limit=limit,scale=scale)\",\n    [474,504]\n]\nsys.stdout.write(\"\\n\".join(x if isinstance(x,str) else \"\\n\".join(a[x[0]:x[1]]) for x in edit))\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          NATIVE_WORK
