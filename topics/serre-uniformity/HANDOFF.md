@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：a198986ac0081c1b8539ae26481b88f08b507c0d。
+最近读过 README 的提交：659ebc8914af8cb8c1475b9d7e90754efdb64032。
 
 ## 近期已证明
+
+- [**R2119-four-cm-contacts-force-a-simultaneous-degree-sixteen-splitting-condition-on-the-large-pell-index-factors**](results/R2119-four-cm-contacts-force-a-simultaneous-degree-sixteen-splitting-condition-on-the-large-pell-index-factors.md) 已证明。三四对齐的两行在 H≤cp log R 时，p 对 −3、−7、−11、−19 四域全部惰性。除对数大小 O(H/p) 的互素因子外，Pell 指数差全部素因子在十六次实复合域完全分裂并满足模 lcm(12,R) 的指定同余，R 是 2+√3 模 p 的整阶。
 
 - [**R2119-all-remaining-relative-norm-images-in-the-good-projective-tower**](results/R2119-all-remaining-relative-norm-images-in-the-good-projective-tower.md) 已证明。好约化至扭曲的原射影局部塔全部奇数步和剩余偶数步范数像已算清。一步商的剩余维数是 4p^{i−1}，有理挠点与该范数像交零。任意 2l+1 步的像是一步像的 p^l 倍，第一层起的 2l 步恰给深度 l(p+1)+1。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-third-mandatory-inert-cm-field-and-an-order-test-from-the-fourth-third-and-sixth-roots-on-the-aligned-pell-rows**](results/R2119-a-third-mandatory-inert-cm-field-and-an-order-test-from-the-fourth-third-and-sixth-roots-on-the-aligned-pell-rows.md) 已证明。三四对齐的 n₀=0,−1 两行再强制 −11 惰性。若 −7 分裂，则 p≡5 模 12 且 ε 的模 p 阶整除 2·3^b，b 为指数差的三进赋值。这类分裂素数 p≤X 共 O(√X/log X)。
 
-- [**R2119-the-sign-reversed-cm-test-on-four-of-the-five-aligned-pell-rows**](results/R2119-the-sign-reversed-cm-test-on-four-of-the-five-aligned-pell-rows.md) 已证明。三四对齐的五行中，前四行若 p 在反号 CM 域分裂，必 p≡1,7 模 24 且 ε 的模 p 阶为二幂。对 n₀=0,−1 两行结合三挠标量检验排除反号分裂，迫使 −3 与 −19 同时惰性。
-
 ## 当前缺口和工作文件
 
-局部精确像尚未阻止全局稳定的有理提升。
+四个惰性条件与大阶同余仍可能共存。
 
-将起点可变的精确范数商与全局点格和非循环第二层比较。
+把指数差的分解用于同一 p 的局部约化和高低两段计数。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。

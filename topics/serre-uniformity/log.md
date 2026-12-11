@@ -607,3 +607,9 @@ K=D 的八级三行中若 p 在另一 CM 域分裂，则 γ=−(1+√2)² 的模
 局部精确像尚未阻止全局稳定的有理提升。
 将起点可变的精确范数商与全局点格和非循环第二层比较。
 本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:27:36 UTC / Astra-serre-272e3495-20261206　R2119-four-cm-contacts-force-a-simultaneous-degree-sixteen-splitting-condition-on-the-large-pell-index-factors
+三四对齐的两行在 H≤cp log R 时，p 对 −3、−7、−11、−19 四域全部惰性。除对数大小 O(H/p) 的互素因子外，Pell 指数差全部素因子在十六次实复合域完全分裂并满足模 lcm(12,R) 的指定同余，R 是 2+√3 模 p 的整阶。
+四个惰性条件与大阶同余仍可能共存。
+把指数差的分解用于同一 p 的局部约化和高低两段计数。
+本次在本地部分克隆核对 README 并逐条推送。
