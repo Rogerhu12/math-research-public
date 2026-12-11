@@ -295,3 +295,5 @@
 - [R2178](results/R2178-two-frozen-initial-surfaces-on-eight-unseen-time-sections.md) Solving afresh on the two locked designs gives held twelve-time peaks of 34.00541 and .950285 ppb on the fine space. The worst times for both were absent from design.
 
 - [R2076](results/R2076-a-weak-boundary-flux-for-two-physical-darboux-comparison-heights.md) rewrites exact shoulder traction using only the cap's scalar conormal, with no derivative of that unknown. Two same-rim physical comparisons give midpoint sampled conormal half-width .0006162 and a sampled selected-load envelope below .98459.
+
+- [R2080](results/R2080-exact-selection-of-the-repeated-repaired-midpoint-and-the-two-adjacent-cap-slabs.md) identifies the independent midpoint discrepancy in twenty Fourier coefficients and verifies the actual first-copy R2052 height across both affected slabs. The full-time exact cap theorem now applies to the explicit R2052 trajectory.
