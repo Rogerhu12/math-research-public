@@ -108,6 +108,10 @@ def main(registered,cylinder,times,r,field,output,retained=None):
             root=Path(os.environ.get('GITHUB_WORKSPACE','.'))/'auxiliary'
             additional=list(root.rglob('joint-two-foot-and-focal-world-changes-on-the-nine-restored-fifth-sphere-layers.json'))
             if len(additional)>1:raise ValueError('ambiguous fifteen-layer physical world')
+            terminal=list(root.rglob('third-order-waist-and-independent-horizontal-widths-on-the-fifteen-layer-fifth-sphere.json'))
+            if terminal:
+                if len(terminal)!=1 or len(additional)!=1:raise ValueError('ambiguous final whole field')
+                return continuous_trial_exchange(registered,cylinder,r,field,output,(retained,match[0],additional[0],terminal[0]))
             return continue_nine(registered,cylinder,r,field,output,retained,match[0],additional[0] if additional else None)
         return exchange(registered,cylinder,times,r,field,output,retained)
     times=np.asarray(times);audit=np.unique(np.r_[times,(times[:-1]+times[1:])/2])
@@ -511,3 +515,147 @@ def slab_family(z,A,field,r,initial,cylinder_site):
                         span_z=float(L),span_xy=float(R),vector=(sign*.05*vec).tolist(),site=i)
                     out.append([row])
     return out
+
+def fast_contact(z,z0,r,cy):
+    # Every omitted chord has ratio at most .86 by |n.d| <= |d|.
+    from scipy.spatial import cKDTree
+    X=z[:,0];T=z[:,1:3];N=np.cross(T[:,0],T[:,1]);N/=np.linalg.norm(N,axis=1)[:,None]
+    G=T@T.swapaxes(1,2);T0=z0[:,1:3];G0=T0@T0.swapaxes(1,2)
+    b=np.einsum('nki,ni->nk',z[:,3:],N)[:,[0,1,1,2]].reshape(-1,2,2)
+    h=np.linalg.inv(np.linalg.cholesky(G));h0=np.linalg.inv(np.linalg.cholesky(G0))
+    f,U=np.linalg.eigh(h@b@h.swapaxes(1,2));g,V=np.linalg.eigh(h0@G@h0.swapaxes(1,2))
+    space=np.vstack((X,X*SIG));tree=cKDTree(space);end=np.zeros(len(X),int);ch=np.zeros(len(X))
+    for j in range(0,len(X),128):
+        ids=np.arange(j,min(j+128,len(X)));lst=tree.query_ball_point(X[ids],2*r/.86*(1+1e-12),return_sorted=True)
+        cnt=np.fromiter(map(len,lst),int);i=np.repeat(ids,cnt);k=np.concatenate(lst);d=space[k]-X[i]
+        norm2=np.einsum('ni,ni->n',d,d)
+        if np.any((norm2==0)&(k!=i)):raise ArithmeticError('coincident distinct material points')
+        norm2[i==k]=np.inf;v=2*r*abs(np.einsum('ni,ni->n',N[i],d))/norm2
+        start=np.r_[0,np.cumsum(cnt)[:-1]];vx=np.maximum.reduceat(v,start)
+        ids0=np.minimum.reduceat(np.where(v==np.repeat(vx,cnt),np.arange(len(v)),len(v)),start)
+        end[ids]=k[ids0];ch[ids]=vx
+        invalid=end[ids]==ids
+        if np.any(invalid):end[ids[invalid]]=tree.query(X[ids[invalid]],k=2)[1][:,1]
+    cyl,where=cy(np.vstack((z,z*SIG)));er=abs(g-1).max(1);fc=r*abs(f).max(1)
+    return np.array([er.max(),fc.max(),max(.86,ch.max()),cyl]),dict(
+        N=N,curvature=f,gram=g,curve_frame=T.swapaxes(1,2)@(h.swapaxes(1,2)@U),
+        gram_frame=T.swapaxes(1,2)@(h0.swapaxes(1,2)@V)/np.sqrt(g)[:,None,:],
+        endpoint=end,dscore=ch,gram_error=er,focal=fc,space=space,where=where)
+
+def continuous_trial_exchange(registered,cylinder,r,field,output,paths):
+    from scipy.optimize import linprog
+    from scipy.sparse import csr_matrix
+    bodies=[json.loads(p.read_text()) for p in paths]
+    if [len(b['accepted_world_layers']) for b in bodies]!=[4,5,6,2]:raise ValueError('complete seventeen-layer chain required')
+    def restore(t,q):
+        z=registered(float(t),q)
+        for b in bodies:
+            for a in b['accepted_world_layers']:z=interpolate_layer(z,t,b['times'],a)
+        return z
+    joins=['independent-spacetime-sites-after-broad-fifth-sphere-world-repairs.json',
+      'independent-new-spacetime-fifth-cap-geometric-exchange.json','distinct-material-and-time-pairs-on-the-attained-paired-foot-world.json',
+      'independent-whole-cap-check-with-third-order-waist-slabs.json']
+    sets=[json.loads((p.parent/q).read_text()) for p,q in zip(paths,joins)]
+    previous=np.vstack([bodies[0]['material'],*[a['sites'] for a in sets]])
+    ts=np.asarray(bodies[-1]['times']);price=np.asarray(sets[-1]['price'])
+    times=np.unique(np.r_[ts,price[np.argsort(price[:,1:],axis=0)[-3:].ravel(),0]])
+    y,u=np.meshgrid(np.r_[.0013,.007,.016,.030,.107,.419,.571,.91,.984,.9971,
+                                      (np.arange(27)+.426)/27],(np.arange(59)+.754)/59,indexing='ij')
+    independent=np.vstack((np.c_[y.ravel(),u.ravel()],[1.,0.]))
+    sites=np.unique(np.vstack((previous,independent)),axis=0)
+    # Independent time locations also enter every trial; columns are interpolated from
+    # the two bracketing physical knots, including at real rejected off-knot extrema.
+    tm=np.unique(np.r_[times,.033,.153,.311,.493,.719,.862,.957,
+                                 (times[:-1:3]+times[1::3])/2])
+    def weights(t):
+        j=np.searchsorted(times,t,side='right')-1;j=np.clip(j,0,len(times)-2)
+        a=(t-times[j])/(times[j+1]-times[j])
+        return [(k,v) for k,v in ((int(j),1-a),(int(j+1),a)) if v>0]
+    def parent(t):return restore(t,sites)
+    Z=[parent(t) for t in tm];cy=[cylinder(float(t),sites) for t in tm]
+    def scan(zz):
+        val=[fast_contact(z,zz[0],r,a) for z,a in zip(zz,cy)]
+        return np.array([p for p,_ in val]),[s for _,s in val]
+    check=np.arange(0,min(241,len(sites)));t0=tm[len(tm)//2]
+    zc=Z[len(tm)//2][check];cy0=cylinder(float(t0),sites[check])
+    fast=fast_contact(zc,Z[0][check],r,cy0)[0];full=measures(zc,Z[0][check],r,cy0)
+    full[2]=max(.86,full[2])
+    if np.max(abs(fast-full))>7e-13:raise ArithmeticError(('all ordered feet audit',fast.tolist(),full.tolist()))
+    S,I=scan(Z);old=S.max(0);first=old.copy();layers=[];trials=[];found=[set() for t in tm]
+    print('COMPLETE SEVENTEENTH ACTUAL PARENT, ALL TRIAL GRIDS',len(times),len(tm),len(sites),old.tolist(),flush=True)
+    path=Path(output)/'coupled-metric-and-both-fundamental-forms-on-the-seventeen-layer-fifth-sphere.json'
+    def save():
+        tmp=path.with_suffix('.tmp');tmp.write_text(json.dumps(dict(parent_layers=17,times=times.tolist(),
+          audit_times=tm.tolist(),accepted_world_layers=layers,phase_peaks=S.tolist(),first=first.tolist(),
+          peak=old.tolist(),trials=trials),separators=(',',':')));tmp.replace(path)
+    def merit(z):return .8*z[0]+.5*z[1]+.38*z[2]+2.4*z[3]
+    save()
+    for step in range(7):
+        cols=[];starts=[0]
+        for j,t in enumerate(times):
+            k=np.searchsorted(tm,t);z,a=Z[k],I[k];ds=[]
+            if j:
+                # Add separate full affine metric loads at old high-spectrum points.
+                for width in (.82,1.6,2.55):
+                    raw=make_rows(z,a,field,r,False,width)
+                    gs=[x for x in raw if x['kind']=='gram']
+                    fs=[x for x in raw if x['kind']=='focal']
+                    ds.extend([[x] for x in gs+fs])
+                i=int(np.argmin(abs(sites-np.asarray(a['where']['material'])).sum(1)))
+                ds+=slab_family(z,a,field,r,False,i)
+                # Off-knot focal and Gram maxima can seed either neighboring time's smooth controls.
+                for k2 in (max(k-1,0),min(k+1,len(tm)-1)):
+                    if k2==k:continue
+                    raw=make_rows(Z[k2],I[k2],field,r,False,1.9)
+                    ds.extend([[x] for x in raw if x['kind'] in ('gram','focal')])
+            ds=[scale_rows(v,float(Fraction(49,100)/max(Fraction(49,100),cap_lip(v)))) for v in ds]
+            cols.append(ds);starts.append(starts[-1]+len(ds))
+        nv=starts[-1];R=[];C=[];D=[];rhs=[];h=2e-5
+        for k,t in enumerate(tm):
+            z=Z[k];a=I[k];ci=int(np.argmin(abs(sites-np.asarray(a['where']['material'])).sum(1)))
+            ids=set(found[k]);ids.add(ci)
+            for name in ('focal','dscore','gram_error'):ids.update(np.argsort(-a[name])[:20].tolist())
+            ix=np.array(sorted(ids));en=a['endpoint'][ix];sub=np.unique(np.r_[ix,en%len(z),ci])
+            at=np.searchsorted(sub,ix);target=np.searchsorted(sub,en%len(z))+len(sub)*(en>=len(z))
+            z0=Z[0][sub];q=z[sub];sg=np.sign(((a['space'][en]-z[ix,0])*a['N'][ix]).sum(1))
+            arg=(a,at,target,sg,cylinder(float(t),sites[[ci]]),[int(np.searchsorted(sub,ci))],r)
+            base=active_signature(q,z0,*arg);tags=np.repeat([0,1,2,3],[2*len(ix),2*len(ix),len(ix),1])
+            start=len(rhs);ii=np.arange(start,start+len(base));R.extend(ii);C.extend(nv+tags);D.extend([-1.]*len(base));rhs.extend(-base)
+            for j,w in weights(t):
+                for m,row in enumerate(cols[j]):
+                    dz=displacement(q,row)
+                    if not np.any(dz):continue
+                    col=w*(active_signature(q+h*dz,z0,*arg)-active_signature(q-h*dz,z0,*arg))/(2*h)
+                    nz=np.flatnonzero(col);R.extend(start+nz);C.extend([starts[j]+m]*len(nz));D.extend(col[nz])
+        for j,ds in enumerate(cols):
+            R.extend([len(rhs)]*len(ds));C.extend(range(starts[j],starts[j+1]));D.extend([1.]*len(ds));rhs.append(1.)
+        mat=csr_matrix((D,(R,C)),shape=(len(rhs),nv+4))
+        lp=linprog(np.r_[np.full(nv,2e-9),.8,.5,.38,2.4],A_ub=mat,b_ub=rhs,
+          bounds=[(0,1)]*nv+[(0,old[0]+.0003),(0,old[1]+.0003),(0,old[2]+.0003),(0,old[3]+.000005)],method='highs')
+        if not lp.success:trials.append(dict(step=step,solver=lp.message));save();break
+        bank=[[rr for i,rows in enumerate(ds) if lp.x[starts[j]+i]>1e-12 for rr in scale_rows(rows,min(1.,lp.x[starts[j]+i]))] for j,ds in enumerate(cols)]
+        if max(map(cap_lip,bank))>=Fraction(3,4):raise ArithmeticError('global ambient Lipschitz budget')
+        move=[sum(w*displacement(z,bank[j]) for j,w in weights(t)) for t,z in zip(tm,Z)]
+        take=False
+        for g in (1.,.5,.25,.125,.0625):
+            proposed=[z+g*v for z,v in zip(Z,move)]
+            SS,II=scan(proposed);peak=SS.max(0)
+            trials.append(dict(step=step,gain=g,peak=peak.tolist(),worst_times=tm[np.argmax(SS,axis=0)].tolist()))
+            for k,a in enumerate(II):
+                for name in ('focal','dscore','gram_error'):
+                    found[k].update(np.argsort(-a[name])[:3].tolist())
+            if merit(peak)<merit(old)-2e-7 and np.all(peak<=old+np.array([.00032,.00032,.00032,.000006])):
+                layers.append(dict(times=times.tolist(),gain=g,knots=bank));Z,S,I,old=proposed,SS,II,peak;take=True
+                print('ATTAINED ALL-TRIAL-NET PARENT',len(layers),peak.tolist(),tm[np.argmax(SS,axis=0)].tolist(),flush=True);break
+        save()
+        if not take and step>=1:break
+    # Displaced knots, fresh angular and time offsets are an additional final check.
+    ny,nu=31,73;y,u=np.meshgrid(np.unique(np.r_[.0008,.003,.014,.055,.107,.43,.63,.966,.9981,
+       (np.arange(ny)+.576)/ny]),(np.arange(nu)+.497)/nu,indexing='ij')
+    q=np.vstack((np.c_[y.ravel(),u.ravel()],[1.,0.]));z0=restore(0.,q);VV=[]
+    for t in np.unique(np.r_[np.linspace(0,1,21),(times[:-1]+times[1:])/2]):
+        z=restore(t,q)
+        for a in layers:z=interpolate_layer(z,t,times,a)
+        val=fast_contact(z,z0,r,cylinder(float(t),q))[0];VV.append([float(t),*val.tolist()])
+    (path.parent/'fresh-time-and-material-peak-of-the-seventeenth-sphere-continuation.json').write_text(json.dumps(dict(sites=q.tolist(),values=VV)))
+    print('INDEPENDENT LITERAL FULL WORLD',np.asarray(VV)[:,1:].max(0).tolist(),flush=True)
