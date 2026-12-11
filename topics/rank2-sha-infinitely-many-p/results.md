@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1873（The one-sided vanishing density of the two cubic Robert cups and the usual primary corank）**。在不预设通常 Selmer 局部化的单侧标记素数中，计算两枚原三次 Robert 杯积之差消失的精确相对密度及全深极限；指数为通常主部余秩，有限时首常数还读出局部 Mordell–Weil 指数与通常主部阶。[完整证明](results/R1873-the-one-sided-vanishing-density-of-the-two-fixed-cubic-robert-cups-and-the-usual-primary-corank.md)。
+
 - **R1872（The Smith factors of actual three-prime Heegner matrices and the entire usual primary）**。导子389固定两枚辅助素数后，全部三素数原导数在新素数处的读值矩阵有非零三阶子式与整个通常主部有限等价。有限时实现全部 Smith 因子，无限时每一精度同时经秩二自由模分解。[完整证明](results/R1872-the-smith-factors-of-actual-three-prime-heegner-matrices-and-the-entire-usual-primary.md)。
 
 - **R1871（The moving discriminant of the single marked coordinate and its cost for the actual inverse）**。用原非扭零点的 CM 原始分母理想给出每个固定方向差值范数的准确极限，证明单一标记坐标的外判别式对轨长超线性，并量化以它插值真实第三逆所需的外分母。[完整证明](results/R1871-the-moving-discriminant-of-the-single-marked-coordinate-and-its-cost-for-the-actual-inverse.md)。
