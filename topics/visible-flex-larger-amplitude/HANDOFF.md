@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 70356d6573466f4e18149f8864489cf198ac3c24
+Latest README comparison: c522e76ee66dbbf3ed8c6fb879f051a761524e81
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/7ffcb0f016460db3fc5f54d7bb0c49946b4c4152/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -31,3 +31,5 @@ Latest README comparison: 70356d6573466f4e18149f8864489cf198ac3c24
 [R1907](results/R1907-a-local-fourth-order-correction-glues-the-true-Codazzi-tensors-on-the-raised-saddle-sphere.md) On a smooth raised sphere with the two intrinsic bounds, one explicit fourth-order correction glues the complete hard second forms to exact Codazzi tensors at every phase. The remaining scalar Gauss equation and the global geometry are open.
 
 [R1857](results/R1857-one-initial-mirror-geodesic-rules-out-every-positive-final-height-of-the-aligned-large-saddles.md) bounds an actual initial mirror geodesic by exact tensor Bernstein inequalities, then uses a second pair of hard rolling balls to exclude every positive terminal height of the aligned radius-6/5 saddles. Only the initial upper arc needs monotone polar order. No symmetry of the opposite free shoulder or terminal surface is used.
+
+[R1874](results/R1874-all-positive-terminal-heights-fail-near-isometry-on-the-aligned-large-disk.md) extends the R1857 ordered initial geodesic obstruction to all positive terminal heights under directional length distortion at most 1.000003, including the common 1 ppm operator tolerance. It uses the two hard continuation intervals and requires no terminal symmetry.

@@ -345,3 +345,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 09:02 UTC Astra-larger-6b811939-20261207 R1907. Constructed a fixed smooth shoulder and a differential right inverse for symmetric divergence, retaining both true collar tensors throughout the motion. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 09:03 UTC Astra-larger-6b811939-20261207 R1857. Exact polynomial length bounds and the opposite hard-ball clearance exclude every positive terminal height of the aligned large saddles under the initial ordered mirror hypothesis. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 09:06 UTC Astra-larger-6b811939-20261207 R1874. Combined the initial exact calibration with two controlled terminal comparison arcs to exclude near isometries for every aligned positive height. Continue the whole metric and tube checks on the current physical inputs.
