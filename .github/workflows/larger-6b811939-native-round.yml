@@ -1,0 +1,201 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-497]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-497
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="d453520866032d09e2fc5b8ef34eb6db1ee01ffb"
+          root="1e181a8a138367316f92707e3a5cd37fff8ce84c"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["main",".github/workflows/larger-6b811939-fine-sphere-immersion.yml","","806a64fb6b3131e82ea658acecbd7d3147a84add","Compare the new physical differential to the thick reference on the complete interval"],["larger-6b811939-spatial-four-fans-1661",".github/workflows/larger-6b811939-spatial-four-fans-1661.yml","c2c6361e530337e28d17072de5746aea057994be","a27eea07c53fe983352a18bf9b6848bb5597978d","Fix the dyadic geometry basis for all three time intervals and both poles"],["larger-6b811939-spatial-four-fans-1661",".github/workflows/larger-6b811939-spatial-four-fans-1661.yml","a27eea07c53fe983352a18bf9b6848bb5597978d","0f8d35b78d520407990de4279495a918b9bbc088","Control both principal curvatures continuously around the marked waist"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          for v in json.loads(r'''[{"num":2151,"message":"Transfer the reference geometry by position and normal cones","entry":"[R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) The exact R2142 fine movie has initial diameter below 3.30795 and both macro witnesses. All original normal cones retain positive support. Its tube follows if the actual regularity and principal-curvature test pass.","log":"Lock the three dyadic projection spaces and enclose the complete position change, both displacements and the support of the full admissible normal cone.","files":[{"path":"results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md","body":"# R2151. Geometry transfer to the fixed fine sphere using its position and actual principal curvatures\n\n**Proved continuous position and global tube reduction on the exact fine R2138 redesign.** Its true initial diameter is below $3.30795$, and the two terminal displacements are above $.6636545$ and $.0653545$. Every point of the entire movie remains within $.000670495$ of the original R2118 reference at the same material label. A separate directed computation on 20,736 original space-time boxes covers the whole normal cone implied by this distance and a proposed $k<1/.3308$ bound. All boxes pass with support surplus greater than $.11476$. Thus an all-time proof of regularity and this principal-curvature bound on the new physical sphere would complete its entire tube condition. The frozen basis arrays, time coefficients and precise seam repair are specified below.\n\n## Geometry transfer from the original thick sphere\n\nFor each time let $\\Sigma=P_t(S^2)$ be the R2118 reference. It has reach at least $R=.3308$, the uniform weighted support surplus $c=.1323$ with $W=\\operatorname{diag}(1,1,.12)$, and an outward normal $n_\\Sigma$ satisfying\n$$\n n_\\Sigma\\cdot WP-\\!R\\,n_\\Sigma\\cdot Wn_\\Sigma>c .\n$$\nWrite $C_W=\\sup_{t,P\\in\\Sigma}|WP|$. Let $F_t$ be a continuous movie of closed regular $C^2$ immersions whose distance to $\\Sigma$ is at most $d<R$ throughout. The comparison can use the stronger same-material uniform bound $|F_t(p)-P_t(p)|\\le d$. Suppose both absolute principal curvatures of the **actual** immersions $F_t$ are at most $k$. No comparison of second derivatives of different movies is needed.\n\nThe signed distance $\\sigma$ of $\\Sigma$ is $C^2$ on its open $R$-tube. Its Hessian there on the $d$-tube has operator norm $\\le1/(R-d)$: on the tangent directions of a parallel level its eigenvalues are the old signed principal curvatures divided by $1$ plus or minus distance times curvature, and the normal eigenvalue is zero. Use any unit material direction and a complete unit-speed geodesic for $F_t^*e$ with this initial velocity. Compactness, regularity and positive definiteness permit continuation in both directions. For $f(s)=\\sigma(F_t(\\gamma(s)))$ the first bound gives $|f|\\le d$, and the acceleration of $F_t(\\gamma)$ is normal with norm at most $k$. Hence $|f''|\\le L=k+(R-d)^{-1}$. Integrating twice between $-a,0,a$ gives $|f'(0)|\\le d/a+La/2$. Choose $a=\\sqrt{2d/L}$ to obtain\n$$\n |\\nabla_{F_t}\\sigma|\\le \\sqrt{2Ld}.\n$$\nFor $d=0$ the tangential gradient vanishes immediately. If $2Ld<1$, the reference normal at the nearest reference point has a nonzero component along the new normal line. Choose the normal $n_F$ that has positive dot product with this reference normal at every point. With $Q=\\pi_\\Sigma(F_t(p))$,\n$$\n |n_F-n_\\Sigma(Q)|\\le v=\\sqrt{2-2\\sqrt{1-2Ld}}.\n$$\nThis selects a continuous normal on the whole immersed sphere before embedding is proved.\n\nFor any $\\rho>0$, the difference of the two weighted supports costs at most $\\|W\\|d+C_Wv+2\\rho\\|W\\|v$; raising the test radius above $R$ costs at most $(\\rho-R)_+\\|W\\|$. Therefore if\n$$\n \\rho k<1,\\qquad \\|W\\|d+(C_W+2\\rho\\|W\\|)v+(\\rho-R)_+\\|W\\|<c,\n$$\nthe new sphere satisfies $n_F\\cdot WF>\\rho\\,n_F\\cdot W n_F$. Each offset $F+s n_F$, $|s|\\le\\rho$, is immersed and has positive support for the flow $\\exp(uW)$. Projection of each offset along that flow to the unit sphere is a one-sheeted cover. On each flow orbit, level increases with $s$ (differentiate the offset in its normal direction), giving disjoint levels and global reach at least $\\rho$. This simultaneously proves embedding of $F$. A radius greater than $R$ is allowed if the *new* curvature bound and the transfer inequality admit it. [R2034](R2034-a-convex-full-jet-test-for-the-moving-normal-tube.md) · [R2118](R2118-one-ppm-on-a-single-thick-closed-motion.md)\n\nWith same-material position errors $d_0,d_1$ at the endpoints, the true new initial diameter satisfies $D'_0<3.3068+2d_0$. Both displacement distances decrease by at most $d_0+d_1$ under the perturbation, by the triangle inequality before taking the infimum over the full Euclidean group. Thus the new terminal witnesses exceed $.6649-d_0-d_1$ and $.0666-d_0-d_1$. To meet the new reach target one must choose $\\rho\\ge .1(3.3068+2d_0)$ or use a sharper certified new initial diameter. The small old radius surplus is never assumed to carry to a changed initial sphere.\n\n## The checked finite correction on the fine R2138 movie\n\nThe finer physical input is the section-two complete time interpolation from [run 48866342656](https://github.com/Rogerhu12/math-research-public/actions/runs/48866342656). Its ZIP artifact 16564689306 has SHA-256 a47856ee74ce7b3d821fb64fd51acd26f9f6844bb4baee0ed6b137afd264fd9a and its finite state SHA-256 is 49345ebbbfde43787fb829a5b826d60bd598e0c3d6b17297b9d8c816c88a93a4. It includes the physical redesign of the initial R2118 sphere and the later fixed-input corrections. The original independent spectral peak for this input was $2.6078104688\\cdot10^{-9}$ on the independent material grid. The whole-time spectral audit there still ranged over finitely many spatial points.\n\nRepresent $F_t-P_t$ by the complete three terms actually used in the generator: its single original redesign initial word multiplied by the first old cardinal function, the 16 other old cardinal functions times the original redesign shapes, and the full final time interpolation of the new finer spatial words. All three coefficient families are compared in their continuous time representation. In each component the shoulder uses ordinary Chebyshev polynomials of the normalized shoulder radius, and the disk uses $y^m P_j^{(0,m)}(2y^2-1)$ of degree $m+2j$ in the normalized polar radius. The longitude uses the supplied real harmonics.\n\nEvery frozen matrix returned by the maker's null-space/QR generator is treated as a matrix of exact binary64 values and its digest is recorded. The temporal nodes are the actual stored dyadics, including nodes rounded from cosines. With the supplied alternating Lobatto weights $w_i$, the cardinal interpolation has the common denominator\n$$\n D(t)=\\frac{\\sum_j w_j\\prod_{i\\ne j}(t-t_i)}\n                 {w_0\\prod_{i\\ne0}(t_0-t_i)} .\n$$\nIt equals one at $t_0$ and is a polynomial of degree at most the nodal degree. Evaluation of the two denominators on an oversampled exact cosine grid, followed by the scalar trigonometric norming inequality, gives a uniform bound $|D-1|<10^{-8}$ for each. The sampled time cardinal row has absolute sum $<10$. The enclosed time cardinals are used as tabulated, allowing the actual rational interpretation as well as the interpolation-time endpoints.\n\nAfter multiplication by both time denominators, the positional error has time degree at most the sum of the two nodal degrees. For each of time and normalized radius use a uniformly spaced Chebyshev angle grid; use a uniform first-quadrant longitude grid and reflections for the full circumference. For a real trigonometric polynomial of degree $m$, an equispaced full-circle grid of $N$ points bounds its uniform norm by the grid norm times $\\sec(m\\pi/N)$ when $N>2m$. Apply one variable at a time and maximize over constant unit Euclidean test directions to get the vector bound. The first-quadrant reductions preserve the Euclidean norm under all reflections. Account for the cleared denominators by the ratio $(1+10^{-8})^2/(1-10^{-8})^2$; at the initial time only the two spatial factors occur. Trigonometric and Jacobi basis tables and cardinal weights are enclosed with 320-bit Arb and rounded only after an absolute $2\\cdot10^{-15}$ comparison. Each floating contraction has fewer than 256 terms, the degree checks are explicit, and the program enlarges the complete pointwise Euclidean norm by $10^{-10}(1+\\sum B_j)$ using the nodal sums $B_j$ of absolute input products. For example each raw coefficient error is bounded by $\\gamma_{256}$ times its corresponding sum of absolute products, the time-cardinal tabulation costs at most $256(2\\cdot10^{-15})B_j$, the remaining two tabulations cost at most $10(2\\cdot10^{-15})B_j$ apiece, and the remaining dot products each cost at most $10\\gamma_{256}B_j$ up to roundoff of these allowances. With $\\gamma_{256}=256\\cdot2^{-53}/(1-256\\cdot2^{-53})$, the final allowance also covers the three Cartesian components and the norm.\n\nThe weighted radius bound for the old sphere uses the positive R2118 time weights and the radial Bernstein controls of each quintic Hermite piece. On either endpoint the componentwise absolute control is bounded by the longitude coefficient sum of $|p|+(2h/5)|p'|+(h^2/20)|p''|$, where $h$ is that radial cell width. Take the norm after applying $W$, maximize over all controls and add the recorded allowance for the old shoulder join. This supplies $C_W$ over the whole original movie.\n\n## Exact regularity of the candidate\n\nThe numerical null-space basis need only annihilate seam constraints to floating precision. For an exact $C^2$ representative prescribe the entire second-order jet at the outer shoulder (value and first and second radial derivatives) from the exact disk jet by the original collar chain rule. At the waist set the horizontal first derivative to zero and the vertical value and second derivative to zero. Preserve the other waist jet entries. The unique degree-five Hermite amendment on the shoulder has these two endpoint jets and respects all mirror symmetries. The disk polar polynomials are regular at their origin. This interpretation is fixed at every time, preserves the reported temporal and spatial coefficient inputs and supplies genuine $C^2$ joins.\n\nFor each source group, each time node and longitude harmonic, the program encloses the six endpoint discrepancies with Arb by contracting the exact dyadic maker matrices and stored coefficients against the explicit Chebyshev endpoint derivatives and the Jacobi endpoint values. For a unit endpoint correction jet $(p,v,a)$ the absolute shoulder Bernstein control is bounded by $|p|+(2X/5)|v|+(X^2/20)|a|$, where $X$ is the whole shoulder width. Taking the two endpoint bounds together, summing across harmonics and using the cardinal bound encloses the amendment on the full motion. First and second derivatives have the Bernstein difference bounds (up to $10/X$ and $80/X^2$ respectively); longitude differentiation costs up to $m^2$ and the mixed derivative up to $10m/X$. These give a separate coordinate-jet allowance for transferring a future curvature certificate. The Gram/curvature of this exact representative must include this amendment or be computed directly on it.\n\n## Whole-time and initial position return\n\nThe continuous check uses time degree 112, radial degree at most 119 and angular degree 57. The counts of intervals in the three norming coordinates are 336, 357 and 86 (the last in one quadrant). The two cleared denominator deviations were below $3.23\\cdot10^{-15}$ and $1.88\\cdot10^{-13}$. The two full-time absolute cardinal sums were below 2.73 and 4.22. The computed absolute grid allowance was $1.017\\cdot10^{-10}$ after rounding upward. With the exact seam amendment included, the true Euclidean distances satisfy\n$$\n d_0<.000574924,\\qquad d<.000670495,\\qquad C_W<1.987276 .\n$$\nThe all-time component upper bounds are $(.000588894,.000505456,.000662131)$; at the initial time they are $(.000269391,.000371593,.000573385)$. These aggregate and component certificates use their respective vector or scalar norming procedure; the Euclidean result need not equal the norm of the three separate upper bounds.\n\nThe exact fine state has spatial/time settings $(59,57,32,133,94,98,96)$. The recorded matrices, rather than an independently repeated floating null-space calculation, define the three exact dyadic bases. All products of these matrices with their saved coefficients are interpreted as real products. The artifact contains the arrays under names of the form $g0\\_m0,g0\\_m1,\\ldots$, then $g1$ and $g2$. The combined identity is SHA-256 of the ASCII, comma-separated list of array SHA-256 hex strings in this group order and ascending harmonic order. Each array hash uses the C-contiguous little-endian binary64 bytes, without a header. The combined digest is 3d4125773d6d8ce92c58809c041351878c0237f6e37af302093acb9c85d4a616. The matrix file geometry-spaces.npz has SHA-256 244d228fa488a0916809c4bc3fa90e51de36609ea71279b5443eb98f0492b668. The new fixed metric is the pullback by the exactly repaired initial map. The reported old finite-grid Gram readings are diagnostics on the numerical precursor; a final metric verification can use these locked matrices and the exact endpoint amendment directly.\n\nThe following numbers are outward-rounded upper bounds on the six shoulder coordinate-jet changes due solely to the exact Hermite amendment. The disk is never changed.\n\n| Scope and world coordinate | Position | $x$ | $q$ | $xx$ | $xq$ | $qq$ |\n|---|---:|---:|---:|---:|---:|---:|\n| All times, Cartesian $x$ | $2.659\\,10^{-13}$ | $4.152\\,10^{-13}$ | $2.149\\,10^{-12}$ | $1.033\\,10^{-12}$ | $3.368\\,10^{-12}$ | $3.197\\,10^{-11}$ |\n| All times, Cartesian $y$ | $3.941\\,10^{-13}$ | $6.202\\,10^{-13}$ | $2.435\\,10^{-12}$ | $1.544\\,10^{-12}$ | $3.818\\,10^{-12}$ | $2.930\\,10^{-11}$ |\n| All times, Cartesian $z$ | $2.519\\,10^{-13}$ | $4.149\\,10^{-13}$ | $1.296\\,10^{-12}$ | $8.922\\,10^{-13}$ | $2.177\\,10^{-12}$ | $1.518\\,10^{-11}$ |\n| Initial Cartesian $x$ | $6.555\\,10^{-16}$ | $1.039\\,10^{-15}$ | $8.823\\,10^{-15}$ | $2.554\\,10^{-15}$ | $1.394\\,10^{-14}$ | $1.504\\,10^{-13}$ |\n| Initial Cartesian $y$ | $1.576\\,10^{-15}$ | $2.490\\,10^{-15}$ | $8.940\\,10^{-15}$ | $6.178\\,10^{-15}$ | $1.414\\,10^{-14}$ | $1.062\\,10^{-13}$ |\n| Initial Cartesian $z$ | $1.385\\,10^{-15}$ | $2.249\\,10^{-15}$ | $8.190\\,10^{-15}$ | $4.763\\,10^{-15}$ | $1.397\\,10^{-14}$ | $9.190\\,10^{-14}$ |\n\nThus $D'_0<3.30795$, and the two terminal displacement witnesses satisfy $\\delta_{\\rm mat}>.6636545>.2D'_0$ and $\\delta_E>.0653545$. The old radius $.3308$ exceeds $.1D'_0$ even after the allowed increase in the initial diameter. At $\\rho=.3308$, any prospective new actual principal-curvature bound below $1/.3308$ implies $2Ld<.0082$ and $v<.091$ by the signed-distance estimate; for the latter numerical comparison one can substitute $d=.000670495$ explicitly, which gives $2Ld<.00812$. The global extrema $c,C_W$ alone are too coarse to establish the resulting weighted support throughout the whole normal cone.\n\n[Complete position and seam certificate](https://github.com/Rogerhu12/math-research-public/blob/6439b98e15421b3d4b2667cb0d7cc3e0ac0bc1b7/.github/workflows/larger-6b811939-fine-physical-sphere-tube-transfer.yml) · [Run 48870649110](https://github.com/Rogerhu12/math-research-public/actions/runs/48870649110), job 150285889211, artifact 16567381659. ZIP SHA-256 7f31054ada06236aa203c5cd5dbae3db5b5651669caa11344d3593d2e7e98865. Data report SHA-256 91146a6f54f82ef71ef85937eeecec4387e2b55f2e43e5dab8a958783ebdfd7b.\n\n## The reference support on each complete normal cone\n\nThe additional calculation uses the original R2118 joint positive time-angle-radius nets. For each reference leaf take its original central unit normal $n_*$, its central tangents and its enclosed squared tilt $t_*$ from R2034. There is a choice of unit reference normal at each material point with distance to $n_*$ at most $\\sqrt{2-2\\sqrt{1-t_*}}$. To cover the extra distance $.091$ from the true reference normal and the position displacement $.000671$, put\n$$\n b=\\sqrt{\\,2-2\\sqrt{1-t_*}+10^{-12}}+.09100001 .\n$$\nFor a hull position $P$ and the central real scalar $\\gamma$ of the original support test, use the normal expansion\n$$\n (n_*+e)\\cdot W\\big(P-\\rho(n_*+e)\\big)\n = n_*\\cdot W(P-\\rho n_*)+\n   e\\cdot[W(P-2\\rho n_*)-\\gamma n_*]\n   -\\gamma|e|^2/2-\\rho e^T W e .\n$$\nIt uses $e\\cdot n_*=-|e|^2/2$ for the actual unit normal in the enlarged cone. Lower-bound the first term at all hull vertices, upper-bound the norm of the square bracket there, and subtract $b$ times that bound, $b^2\\max(0,\\rho\\|W\\|+\\gamma/2)$, and $.00067101$ for the position change. The code uses outward allowances for the squared tilt, squared radius and the last scalar tests inherited from R2118. It explicitly sets the two old tangent-subtraction coefficients to zero: a new normal need not annihilate the reference tangent plane. Positivity for $e$ corresponding to the unperturbed material point itself also confirms that the chosen reference normal has the positive outward sign. The geometry of the new movie enters through its preceding two uniform tolerances; the controlled reference point can be the *nearest* point without any assumption that the two nearest material coordinates coincide.\n\nAll 20,736 joint space-time roots passed already at depth zero, covering both spatial charts, all three time slabs, the symmetry sectors and their axes. Minimum certified support remaining after allowing the entire cone and position error follows.\n\n| Section | Roots | Unresolved | Lower support |\n|---:|---:|---:|---:|\n| 0 | 5184 | 0 | .11485134 |\n| 1 | 5184 | 0 | .11478561 |\n| 2 | 5184 | 0 | .11476145 |\n| 3 | 5184 | 0 | .11478467 |\n\nConsequently, a uniform **actual** principal-curvature bound $k<1/.3308$ on the regular exact repaired sphere suffices for embedding and reach at least $.3308>.1D'_0$ throughout its physical movie. The farther-point interaction and global tube ordering are paid by this cone certificate. This result does not assert that curvature on the fine redesigned sphere has already passed between every space-time sample. The old bound $3.022$ was on the unrefitted R2118 sphere, and the curvature rows measured on the redesigned movie remain discrete until a separate continuous proof is given. The exact endpoint displacements and upper diameter bound above do not depend on this remaining condition.\n\n[Complete normal-cone workflow](https://github.com/Rogerhu12/math-research-public/blob/379a63951bc1603fcf829e065cf5c87dc8f9205b/.github/workflows/larger-6b811939-fine-sphere-reference-normal-cones.yml) · [Run 48870653616](https://github.com/Rogerhu12/math-research-public/actions/runs/48870653616). The source incorporates the original R2118 joint-net generator, Git blob f88e339c8873fd09bc9336c3a8727eee8d92140a. In section order the output archives are 16567207257, 16566563693, 16567092827 and 16568101243. Their SHA-256 digests, likewise in section order, are 087f76d27de56bc8ff61b57c484d46c6f7048e92af6d088edabb0a24cb5f1dde, c6548f47c3262289c5c83f788850e24d5d809c8931ea125935d4ba9792fcccac, 71c60cc1a2873bead5377e7a9bb3b32a412ea17d1ba0c81b22c4ae828953e291 and 721ff3bba0692c76c52870c3f9757fe20d7ca13f898ceb96715746b5802fd564.\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
