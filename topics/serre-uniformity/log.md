@@ -329,3 +329,9 @@ h 本身仍可能很深，也需要在同一商上约束实际三次域的对照
 检测到的基本型可能随 L 变化，且仍须证明与原曲线二挠类在同一特征零因子上相遇。
 用 CM 轨道的环类特征和检验实际非零投影的解析秩和 Sha，并比较全局类的共同支撑。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 13:54:58 UTC / Astra-serre-272e3495-20261206　R2119-a-shared-fundamental-eisenstein-factor-for-the-original-binary-detection-and-every-real-quadratic-unit
+对任意仅一个二进位、p 不分歧的实二次域 F，用固定 Q(√−3) 的范数拉回构造实际 CM 除子，模单位值为基本单位的 ±8ew_ch_F 次方（相差符号，p 不除 ew_c）。若 p 不除类数，它和任一非零原二挠标准检测有共同基本 Eisenstein 商，在 F 上秩恰一。若 2 在 p 非 Wieferich，该商对所有 F 与原曲线相同。
+一般仍只有两两共同支撑。实二次反不变点与原三次域的标准点由不同表示承载，秩一不直接给出两点比例。
+考查相应的实二次扭曲解析秩，并寻找在同一分量上约束实际原点的局部比较。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。

@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-shared-fundamental-eisenstein-factor-for-the-original-binary-detection-and-every-real-quadratic-unit**](results/R2119-a-shared-fundamental-eisenstein-factor-for-the-original-binary-detection-and-every-real-quadratic-unit.md) 已证明。对任意仅一个二进位、p 不分歧的实二次域 F，用固定 Q(√−3) 的范数拉回构造实际 CM 除子，模单位值为基本单位的 ±8ew_ch_F 次方（相差符号，p 不除 ew_c）。若 p 不除类数，它和任一非零原二挠标准检测有共同基本 Eisenstein 商，在 F 上秩恰一。若 2 在 p 非 Wieferich，该商对所有 F 与原曲线相同。
+
+一般仍只有两两共同支撑。实二次反不变点与原三次域的标准点由不同表示承载，秩一不直接给出两点比例。 考查相应的实二次扭曲解析秩，并寻找在同一分量上约束实际原点的局部比较。
+
 [**R2119-unconditional-rank-on-the-split-binary-quotient-for-real-twists-by-squarefree-products**](results/R2119-unconditional-rank-on-the-split-binary-quotient-for-real-twists-by-squarefree-products.md) 已证明。当 p≡2 mod3 且在 Q(√−2) 惰性时，整个二进分裂新商在正密度的 +2ℓ 扭曲及相应任意多素因子 +2L 扭曲上有显式点，有理秩至少 φ(p+1)/2。直接用分歧轨道证明整余切对偶格中模 2 不消失，无单一形式的斜率或 Eisenstein 同余假设。
 
 检测到的基本型可能随 L 变化，且仍须证明与原曲线二挠类在同一特征零因子上相遇。 用 CM 轨道的环类特征和检验实际非零投影的解析秩和 Sha，并比较全局类的共同支撑。
