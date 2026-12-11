@@ -1,0 +1,264 @@
+name: Shape the actual initial sphere by ordered inverse radii
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-actual-inverse-radius-initial.yml]
+permissions:
+  contents: read
+jobs:
+  whole:
+    name: Shape the actual initial sphere by ordered inverse radii ${{ matrix.word }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        word: ["coarse","fine"]
+    env:
+      DENSITY_WORD: ${{ matrix.word }}
+      OPEN_WORD: broad
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      JAX_ENABLE_X64: "true"
+      XLA_FLAGS: "--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=fc377a3f3feafafbe79b974fed557bb330f2e546
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run the complete new parameter word
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          upstream=76e1e9218b8d9c4b3bdf2a29357028889ae8a3f3
+          git -C "$RUNNER_TEMP/physical-reference" fetch --quiet --depth=1 --filter=blob:none origin "$upstream"
+          git -C "$RUNNER_TEMP/physical-reference" show "$upstream":.github/workflows/larger-6b811939-long-crossing-actual-sphere.yml > old.yml
+          python - <<'RESTORE'
+          from pathlib import Path
+          lines=Path('old.yml').read_text().splitlines()
+          for f,tag in [('four_turn_rim.py','TRUE_RIM'),('star_port_geometry.py','TRUE_GEOMETRY'),('crossing.py','CROSSING_SOURCE')]:
+              a=lines.index("          cat > "+f+" <<'"+tag+"'")+1
+              b=lines.index('          '+tag,a)
+              Path(f).write_text('\n'.join(line[10:] for line in lines[a:b])+'\n')
+          RESTORE
+          test "$(git hash-object crossing.py)" = decc3390a1abf1dc67e2ddf8e342b30aa34f69c8
+          test "$(git hash-object four_turn_rim.py)" = a45486b7b97a713bbf9804388d394f834f1d6793
+          test "$(git hash-object star_port_geometry.py)" = ac2782a287bb5d80b99775030240410f7eda7dca
+          cat > inverse_density.py <<'INVERSE_WORD'
+          """Rebuild and reshape the actual initial closed long-crossing sphere by ordered inverse-radius constraints."""
+          import os
+          from pathlib import Path
+          import json
+          import numpy as np
+          import scipy.sparse as sp
+          from scipy.interpolate import BSpline
+          from scipy.optimize import linprog
+          from scipy.spatial import cKDTree
+          import crossing as c
+          
+          WORD=os.environ['DENSITY_WORD']
+          rball=.997
+          J=c.J
+          TWO=2*np.pi
+          
+          
+          def row(v,A):
+              return A.multiply(np.asarray(v)[:,None]).tocsr()
+          
+          
+          def vecdot(a,b):
+              return (a*b).sum(-1)
+          
+          
+          def basis(u,q):
+              cuts=np.array([.002,.008,.018,.035,.065,.10,.15,.22,.31,.40])
+              breaks=np.r_[0,cuts,.5,1-cuts[::-1],1]
+              tt=np.r_[np.repeat(0.,3),breaks,np.repeat(1.,3)]
+              eye=np.eye(len(tt)-4)[:,3:-3]
+              br=BSpline(tt,eye,3,axis=0)
+              m=20 if WORD=='coarse' else 32
+              angle=(q%np.pi)*m/np.pi
+              v=angle[:,None]-np.arange(m)[None,:]
+              x=(v+m/2)%m-m/2;a=abs(x)
+              b0=np.where(a<1,(4-6*a*a+3*a**3)/6,np.where(a<2,(2-a)**3/6,0.))
+              b1=np.where(a<1,(-12*a+9*a*a)/6,np.where(a<2,-(2-a)**2/2,0.))*np.sign(x)*m/np.pi
+              b2=np.where(a<1,-2+3*a,np.where(a<2,2-a,0.))*(m/np.pi)**2
+              b=[sp.csr_matrix(y) for y in [b0,b1,b2]];R=[sp.csr_matrix(br(u,j)) for j in range(3)]
+              return [sp.kron(R[i],b[k],format='csr') for i,k in [(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)]]
+          
+          
+          class Grid:
+              def __init__(self,nu,nq,dense=False):
+                  edges=[.0003,.0008,.0015,.003,.006,.012,.025,.055,.09,.14,.20]
+                  u=np.unique(np.r_[np.linspace(0,1,nu),edges,1-np.array(edges)])
+                  q=TWO*np.arange(nq)/nq
+                  if dense:
+                      # Include the true tiny changes in the turn curvatures from the outset.
+                      marks=[]
+                      for i in range(4):
+                          k,h,co,s,B,S,u0,b,*rest=c.g.ref.constants(0.,i)
+                          for X in (i*6.54+b+k*1.04,(i+1)*6.54-b+k*1.04):
+                              marks.extend(X/c.g.HC+np.array([-.00012,-.000035,0,.000035,.00012]))
+                      q=np.unique(np.r_[q,np.mod(marks,TWO)])
+                  U,Q=np.meshgrid(u,q,indexing='ij')
+                  Z=c.pose(0.,U,Q).reshape(6,-1,3)
+                  f=c.inverse(c.norm(Z));om=np.stack([c.mul(f,Z[:,:,k]) for k in range(3)],axis=-1)
+                  self.W=om[0];self.der=om[[1,2]].transpose(1,0,2)
+                  self.sigma=np.einsum('nic,njc->nij',self.der,self.der)
+                  self.si=np.linalg.inv(self.sigma)
+                  self.dual=np.einsum('nij,njc->nic',self.si,self.der)
+                  self.Gamma=np.einsum('nkc,jnc->njk',self.dual,om[[3,4,5]])
+                  self.basis=basis(u,q);self.f0=f.T;self.n=len(self.W);self.k=self.basis[0].shape[1]
+                  P,N=c.hardness(0.,nq)
+                  self.hp=P;self.hn=N;self.hf=1/np.linalg.norm(P,axis=1)
+                  self.hw=P*self.hf[:,None];self.hg=self.hf[:,None]*N/vecdot(self.hw,N)[:,None]-self.hf[:,None]*self.hw
+                  self.O=np.vstack([self.W,self.W@J.T,self.hw])
+                  self.hard0=np.maximum(abs(vecdot(N,N)-1).max(),0)
+                  self.zstar=-c.g.ref.constants(0.,0)[9]+c.g.ref.constants(0.,0)[1]*1.04
+                  zz=sp.csr_matrix((len(P),self.k));self.V=sp.vstack((self.basis[0],self.basis[0],zz),format='csr')
+                  self.Vd=[sp.vstack((self.basis[i],self.basis[i],zz),format='csr') for i in (1,2)]
+                  self.D=np.concatenate([self.dual,self.dual@J.T,np.zeros((len(P),2,3))])
+          
+              def actual(self,x):
+                  F=self.f0+np.stack([b@x for b in self.basis],1)
+                  f=F[:,0];g=np.einsum('nk,nkc->nc',F[:,1:3],self.dual)
+                  wholef=np.r_[f,f,self.hf];grad=np.vstack([g,g@J.T,self.hg])
+                  ff=wholef[:,None];W=np.hypot(wholef,np.linalg.norm(grad,axis=1))
+                  normal=(ff*self.O+grad)/W[:,None];P=self.O/ff
+                  G=self.sigma+F[:,1:3,None]*F[:,None,1:3]/f[:,None,None]**2
+                  B=F[:,3:]-np.einsum('njk,nk->nj',self.Gamma,F[:,1:3])
+                  B=B.reshape(-1,3)[:,[0,1,1,2]].reshape(-1,2,2)+f[:,None,None]*self.sigma
+                  # Signed normal curvatures are the eigenvalues of this symmetric normalized matrix.
+                  inv=np.linalg.inv(np.linalg.cholesky(G));Bnorm=inv@B@inv.transpose(0,2,1)
+                  vals,V=np.linalg.eigh(Bnorm);dirs=inv.transpose(0,2,1)@V
+                  kappa=vals*f[:,None]/W[:self.n,None]
+                  return F,wholef,grad,W,P,normal,kappa,dirs
+          
+              def witnesses(self,P,N):
+                  tree=cKDTree(P);n=len(P);I=np.arange(n)[:,None]
+                  near=tree.query(P,k=6)[1];mx=np.full(n,.8)
+                  for _ in range(15):
+                      lo=tree.query(P-rball*N/mx[:,None],k=3)[1];hi=tree.query(P+rball*N/mx[:,None],k=3)[1]
+                      ix=np.c_[near,lo,hi];d=P[ix]-P[I];dd=vecdot(d,d)
+                      v=np.divide(2*rball*abs(vecdot(d,N[:,None])),dd,out=np.zeros_like(dd),where=dd>1e-16)
+                      so=np.argsort(v,axis=1)[:,-4:];near=np.take_along_axis(ix,so,axis=1)
+                      z=np.take_along_axis(v,so,axis=1)[:,-1]
+                      if np.max((z-mx)/(1+mx))<1e-8:break
+                      mx=np.maximum(z,.05)
+                  return near,z
+          
+              def report(self,x):
+                  F,f,g,W,P,N,kap,D=self.actual(x)
+                  near,z=self.witnesses(P,N)
+                  rad=np.linalg.norm(P,axis=1);q=(abs(P[:,0])<.71)
+                  dd=np.hypot(P[:,1],P[:,2]-self.zstar)
+                  idx=np.unravel_index(np.abs(kap).argmax(),kap.shape)
+                  return dict(radius=float(rad.max()),curvature=float(abs(kap[idx])),curvature_point=P[idx[0]].tolist(),
+                              ratio=float(z.max()),mean_excess=float(np.maximum(z-1,0).mean()+np.maximum(rball*abs(kap)-1,0).mean()),cut=float(dd[q].min()),upper_cut=float(dd[:self.n][q[:self.n]].min()),
+                              positive_support=float(vecdot(P,N).min()))
+          
+              def solve(self,x,trust):
+                  F,f,g,W,P,N,kap,D=self.actual(x)
+                  n=self.n;ii=[];AA=[];bb=[]
+                  # One excess per source. Positive slack is permitted and retained in diagnostics.
+                  # Fixed hard-only pairs need no variables; genuine hard to free directions remain.
+                  def add(M,b0,indices):
+                      AA.append(M);bb.append(b0);ii.append(indices)
+                  isrc=np.arange(n);V=self.basis
+                  for phi in (0,np.pi/4,np.pi/2,3*np.pi/4):
+                      d=D[:,:,0]*np.cos(phi)+D[:,:,1]*np.sin(phi);s,t=d.T;v=np.stack([s*s,2*s*t,t*t],axis=1)
+                      sig=np.einsum('ni,nij,nj->n',d,self.sigma,d)
+                      cc=np.einsum('nj,njk->nk',v,self.Gamma)
+                      M=row(sig,V[0])-row(cc[:,0],V[1])-row(cc[:,1],V[2])+sum(row(y,V[i]) for i,y in zip((3,4,5),v.T))
+                      b0=sig*F[:,0]-vecdot(cc,F[:,1:3])+vecdot(v,F[:,3:])
+                      rhs=(W[:n]/(rball*F[:,0]))*(sig+(vecdot(d,F[:,1:3])/F[:,0])**2)
+                      for sign in (-1,1):
+                          add(row(sign/rhs,M),1-sign*b0/rhs,isrc)
+                  near,_=self.witnesses(P,N);i=np.repeat(np.arange(len(P)),near.shape[1]);j=near.ravel()
+                  chord=P[j]-P[i];ds=vecdot(chord,chord)
+                  possible=(ds>1e-6)&((i<2*n)|(j<2*n));i=i[possible];j=j[possible]
+                  wi,wj=self.O[i],self.O[j];cos=vecdot(wi,wj)
+                  d=np.einsum('nkd,nd->nk',self.D[i],wj)
+                  M=row(cos,self.V[i])-self.V[j]+row(d[:,0],self.Vd[0][i])+row(d[:,1],self.Vd[1][i])
+                  rhs=W[i]*(f[i]*f[j])**2*ds[possible]/(2*rball*f[i]**2*f[j])
+                  b0=f[i]*cos+vecdot(g[i],wj)-f[j]
+                  src=np.where(i<2*n,i%n,j%n)
+                  for sign in (-1,1):
+                      add(row(sign/rhs,M),1-sign*b0/rhs,src)
+                  A=sp.vstack(AA,format='csr');ind=np.concatenate(ii);m=A.shape[0]
+                  slack=sp.csr_matrix((-np.ones(m),(np.arange(m),ind)),shape=(m,n))
+                  mat=sp.hstack((A,slack,sp.csr_matrix((m,1))),format='csr');y=np.concatenate(bb)
+                  zs=sp.hstack((sp.csr_matrix((n,self.k)),sp.eye(n),-np.ones((n,1))),format='csr')
+                  # All radii must stay in the prescribed initial ball. Impose exact linear cut
+                  # bounds on each fixed direction capable of meeting the indicated x-slab.
+                  fmin=1/4.98;fmax=np.full(n,1/2.68)
+                  for O,rt in [(self.W,3.75),(self.W@J.T,3.25)]:
+                      idx=abs(O[:,0])<.61/2.68
+                      B=self.zstar;co=rt**2-B*B;zz=B*O[:,2]
+                      fmax[idx]=np.minimum(fmax[idx],((np.sqrt(zz*zz+co*(1-O[:,0]**2))-zz)/co)[idx])
+                  A0=sp.vstack((-V[0],V[0]))
+                  A0=sp.hstack((A0,sp.csr_matrix((2*n,n+1))),format='csr')
+                  A=sp.vstack((mat,zs,A0),format='csr');y=np.r_[y,np.zeros(n),F[:,0]-fmin,fmax-F[:,0]]
+                  obj=np.r_[np.zeros(self.k),np.full(n,1/n),.13]
+                  result=linprog(obj,A_ub=A,b_ub=y,bounds=[(-trust,trust)]*self.k+[(0,None)]*(n+1),
+                                 method='highs',options=dict(time_limit=100,dual_feasibility_tolerance=1e-7))
+                  return result
+          
+          
+          def main():
+              nq=36 if WORD=='coarse' else 48;grid=Grid(23,nq);x=np.zeros(grid.k);rows=[];trust=.012
+              def merit(r):
+                  return .15*max(r['ratio'],rball*r['curvature'])+r['mean_excess']+max(r['radius']-4.98,0)*200
+              for step in range(7):
+                  before=grid.report(x);res=grid.solve(x,trust)
+                  rec=dict(step=step,initial=before,lp=str(res.message))
+                  if res.x is not None:
+                      dx=res.x[:grid.k]
+                      pts=[(a,grid.report(x+a*dx)) for a in (1,.55,.25,.10)]
+                      wt,report=min(pts,key=lambda p:merit(p[1]))
+                      if merit(report)<merit(before):
+                          x+=wt*dx;trust=min(.027,trust*1.22)
+                      else:wt=0.;trust*=.5
+                      rec.update(weight=wt,predicted_max_excess=float(res.x[-1]),trial=report)
+                  else:trust=min(.045,trust*1.7)
+                  rows.append(rec);print('DENSITY_STEP',json.dumps(rec,allow_nan=False),flush=True)
+                  Path('inverse-density.json').write_text(json.dumps(rows,allow_nan=False)+'\n')
+                  np.savez_compressed('inverse-density.npz',x=x)
+              fine=Grid(47,2*nq,True);audit=fine.report(x);print('DENSITY_FINE',json.dumps(audit,allow_nan=False),flush=True)
+              rows.append(dict(independent=audit));Path('inverse-density.json').write_text(json.dumps(rows,allow_nan=False)+'\n')
+          
+          
+          if __name__=='__main__':
+              main()
+          INVERSE_WORD
+          test "$(git hash-object inverse_density.py)" = e1395b64d414a4eb1337672ff8239c49b2826efd
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 'jax[cpu]==0.4.38'
+          python -u inverse_density.py
+          wc -c inverse-density.json inverse-density.npz
+          sha256sum inverse-density.json inverse-density.npz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: inverse-density-initial-${{ matrix.word }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/inverse-density.json
+            ${{ runner.temp }}/inverse-density.npz
+            ${{ runner.temp }}/inverse_density.py
+          retention-days: 90
