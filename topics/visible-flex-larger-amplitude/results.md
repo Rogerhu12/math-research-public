@@ -353,3 +353,5 @@
 - [R1999](results/R1999-opposite-tangent-balls-on-the-entire-moving-enneper-disk.md) proves both signed hard-ball orders on the full radius-6/5 moving disk at radius .48 by exact rational subdivision.
 
 - [R1989](results/R1989-slice-flux-for-an-arbitrary-filled-opening.md) Divergence-free slice flux on the true inward offset puts the whole area above the terminal target for every filling at four inclinations with the same integrated curvature and required reach.
+
+- [R2074](results/R2074-a-uniform-operator-bound-on-the-thick-degree-twelve-closed-motion.md) On one embedded movie D0 < 3.3055, reach ≥ .33055, material > .6649, image > .10725 and operator error ≤ 22.75 ppm everywhere. A rational witness excludes 1 ppm.
