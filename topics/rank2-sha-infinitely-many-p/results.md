@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1916（An explicit nonzero annular derivative and infinitely many exterior primes on the marked 67-ray）**。在研究素数67，原648标记与二层737个本原轨点给首指标2，三种精确运算得到第58对数导数57 mod 67。故所有充分高的原平凡驯角有号整数均含外素因子，单条研究射线产生无穷个不同外素数。[完整证明](results/R1916-an-explicit-nonzero-annular-derivative-and-infinitely-many-exterior-primes-on-the-marked-67-ray.md)。
+
 - **R1915（Isolated actual terminal vertices for many complete ramified logarithm sums）**。在 w 远大于辅助素数的范围，取判别式 −w 上范数 t≡3 mod 4 的素理想源。借 j=1728 处的整四元格，证明当 qrt<√w 时每个 q 邻点在全部源与全部所选辅助素数中只有这一条边。几乎所有给定进度 w 同时有大量这样的 t 和 q。故保留实际终点时，各 q 的完整正号对数和在模掉所有原点误差后仍线性无关，尚需与指定 Y 配对。[完整证明](results/R1915-isolated-actual-terminal-vertices-for-many-complete-ramified-logarithm-sums.md)。
 
 - **R1914（All prescribed second logarithms and disjoint complete residue systems inside the actual columns）**。在每个预定的第二对数纤维里，有互不相交的等长原列组使第一矩跑遍整个环，组间之差给全部增广方向。两对数的完整收缩还可精确删去比例趋一的整组，只剩有显式界的余列。[完整证明](results/R1914-all-prescribed-second-logarithms-and-disjoint-complete-residue-systems-inside-the-actual-columns.md)。
