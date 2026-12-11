@@ -135,3 +135,5 @@
 - A 在 .github/workflows/ 增加 active-control-of-the-polar-oval-continuum.yml，用于联解真动卵圆两端自由场、整时共用度量并插入新空间极值。
 
 - A [三相共靶解析卵圆](notes/2026-12-11-three-actual-moving-analytic-ovals-with-one-polar-tensor-and-two-independent-times.md) 同44个径向自由系数，终五相峰.052802、焦1.116723、跨镜比.945071；初样本半径1.478399。焦峰在未训.75近极。
+
+- A 在 .github/workflows/ 增加 actual-continued-waist-on-the-analytic-oval.yml，用于续负K真带与全部活动极控并查带盘法球。
