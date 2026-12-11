@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1960（Exact old-conductor norms for upper triangular Frobenius and twenty-four old character traces）**。精确求出 u(t)D 旧标记各中间顶点的2、3导子深度。由新形式的degeneracy纤维和为零，完整旧环类范数逐点降为0或带确定负号的水平包，保留原辅助对数生成元与原点，由此在全部Weil配对组件上取得真实的24个旧幺幂特征迹，明确单组件与最终Galois对角非零仍待证明。[完整证明](results/R1960-exact-old-conductor-norms-for-upper-triangular-frobenius-and-twenty-four-old-character-traces.md)。
+
 - **R1959（One fixed integral 1-motive through every layer of the marked Prym tower）**。在每个 p^a 次标记循环覆盖上，以基域上真实商同源将原 usual Sha[p^a] 识别为相应 Prym Selmer 的精确核。全部核的过渡同构于一个固定整 1-motive 的除点系统；由 Jossen 的整局部–整体定理，任何非零相容通常类在良辅助位模真正四标记点格的局部阶必无界。[完整证明](results/R1959-one-fixed-integral-one-motive-through-every-layer-of-the-marked-prym-tower.md)。
 
 - **R1958（The whole ramified anticyclotomic series from unramified torus periods of ordinary forms at fixed tame level）**。用全边界整测度和多线性格将389a1的整条分歧反圆周级数逐层接到真实无分歧角中央值。相邻高权角的两个完整中央L值比消去所有Petersson周期，其p进极限精确等于p^{2e−1}，其中e是原特征零零阶。[完整证明](results/R1958-the-whole-ramified-anticyclotomic-series-from-unramified-torus-periods-of-ordinary-forms-at-fixed-tame-level.md)。

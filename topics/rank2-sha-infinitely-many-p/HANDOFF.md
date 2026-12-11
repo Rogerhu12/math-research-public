@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：80bf9e8f9eeca57fe692a0e3d6f39f37d349fe02
+最近读过的提交：e328ea9798ee4104effbc61121b4e15c986dfe14
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -36,3 +36,7 @@
 ### R1959：One fixed integral 1-motive through every layer of the marked Prym tower
 
 在每个 p^a 次标记循环覆盖上，以基域上真实商同源将原 usual Sha[p^a] 识别为相应 Prym Selmer 的精确核。全部核的过渡同构于一个固定整 1-motive 的除点系统；由 Jossen 的整局部–整体定理，任何非零相容通常类在良辅助位模真正四标记点格的局部阶必无界。[完整证明](results/R1959-one-fixed-integral-one-motive-through-every-layer-of-the-marked-prym-tower.md)。
+
+### R1960：Exact old-conductor norms for upper triangular Frobenius and twenty-four old character traces
+
+精确求出 u(t)D 旧标记各中间顶点的2、3导子深度。由新形式的degeneracy纤维和为零，完整旧环类范数逐点降为0或带确定负号的水平包，保留原辅助对数生成元与原点，由此在全部Weil配对组件上取得真实的24个旧幺幂特征迹，明确单组件与最终Galois对角非零仍待证明。[完整证明](results/R1960-exact-old-conductor-norms-for-upper-triangular-frobenius-and-twenty-four-old-character-traces.md)。
