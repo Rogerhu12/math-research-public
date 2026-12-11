@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：cecc429a63feb9013a7c00f2a0e63efff29d54a7
+最近读过的提交：d54fc8ed30f49fb418fbce3b1c92aa676c52cb41
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -39,3 +39,7 @@
 ### R1831：A weight-five contraction with an index bound independent of the inert conductor
 
 将惰性辅助方向与奇一元 theta 配对。权五的原配对是否非零可用与辅助导子无关的线性指标界检验。[完整证明](results/R1831-a-weight-five-contraction-with-an-index-bound-independent-of-the-inert-conductor.md)。
+
+### R1832：A linear index bound for the entire inert theta test by a generic square
+
+对所有惰性辅助素数，由一般线性组合的平方得到检测整张原 theta 的线性指标界。[完整证明](results/R1832-a-linear-index-bound-for-the-entire-inert-theta-test-by-a-generic-square.md)。

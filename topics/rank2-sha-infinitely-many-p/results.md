@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1832（A linear index bound for the entire inert theta test by a generic square）**。对所有惰性辅助素数，由一般线性组合的平方得到检测整张原 theta 的线性指标界。[完整证明](results/R1832-a-linear-index-bound-for-the-entire-inert-theta-test-by-a-generic-square.md)。
+
 - **R1831（A weight-five contraction with an index bound independent of the inert conductor）**。将惰性辅助方向与奇一元 theta 配对。权五的原配对是否非零可用与辅助导子无关的线性指标界检验。[完整证明](results/R1831-a-weight-five-contraction-with-an-index-bound-independent-of-the-inert-conductor.md)。
 
 - **R1830（The companion inert lattice and the integral of the whole weighted theta series）**。两张互补格的 U_p 互换各带一个 p，原正号剩余维数至少三时每个系数的赋值至少为指标的赋值加一。[完整证明](results/R1830-the-companion-inert-lattice-and-the-integral-of-the-whole-weighted-theta-series.md)。
