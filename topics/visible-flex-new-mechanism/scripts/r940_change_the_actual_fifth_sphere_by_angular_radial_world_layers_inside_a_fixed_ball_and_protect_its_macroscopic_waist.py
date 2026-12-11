@@ -434,6 +434,27 @@ def full_direction_meridian_cover(Z,y,v):
     return dict(selected=selected,literal_binary_world=True,all_projective_directions_checked_for_selected_rows=True,
                 completely_eliminated_metric=eliminate_independent_azimuths(M,ids,Z,y,v,matrices))
 
+def enclose_height_test_initial_positions(root,source,height,fibers,radial,material,initial_world):
+    """Enclose the induced initial positions at the same material points."""
+    from flint import ctx
+    from r940_enclose_every_initial_waist_pair_through_one_common_actual_cap_point_and_compare_the_true_terminal_diameter import CurrentInitial,ar,exact_height_primitive,certified_transformed_paths,integer_upper
+    ctx.prec=max(ctx.prec,256)
+    arc=np.load(next(root.rglob('true-015-material-waist-angular-brackets.npz')))
+    initial=CurrentInitial(root,source,arc)
+    primitive=exact_height_primitive(height['height_breaks'],height['coef'][0],height['degree'])
+    transformed=certified_transformed_paths(height,fibers,radial,primitive,ar(1)).point_boxes
+    scale=1<<52;rows=[]
+    for (y,v),literal in zip(material,initial_world):
+        original=initial.point(float(y),Fraction.from_float(float(v))%1)
+        center=tuple(round(float(w.mid())*scale) for w in original)
+        error=max(integer_upper(scale*abs(w-ar(Fraction(a,scale)))) for w,a in zip(original,center))
+        updated=transformed(center,error,scale)[2]
+        c=tuple(round(float(w.mid())*scale) for w in updated)
+        e=max(integer_upper(scale*abs(w-ar(Fraction(a,scale)))) for w,a in zip(updated,c))
+        literal_error=max(integer_upper(scale*abs(w-ar(float(a)))) for w,a in zip(updated,literal))
+        rows.append(dict(material=[y,v],integer_center=list(c),radius=e,literal_error=literal_error))
+    return dict(scale=scale,rows=rows)
+
 def three_height_feet(parent,current,field,coef,aux):
     """Three world positions on the actual initial surface and three later scalar heights."""
     from flint import arb,ctx
@@ -1076,6 +1097,23 @@ def main(root,aux,out):
         record['full_horizontal_world_elimination_from_thirteen_heights']=result;save()
     try:
         candidate,heights=separate_registered_heights(parent,V,field,c,(lo,hi),aux,save_height_result);record['full_horizontal_world_elimination_from_thirteen_heights']=heights;save()
+        windows=heights.get('three_position_height_windows',{})
+        tests=windows.get('selected',[])+windows.get('exact_planar_triangle_windows',[])+windows.get('four_point_parallel_plane',[])
+        picked=[row for row in tests if row.get('literal_C0_common_metric_lower_dyadic') is not None or row.get('epsilon_lower') is not None or row.get('one_ppm_excluded_for_literal_input')]
+        selected=picked or tests[:1]
+        if selected:
+            unique={tuple(q):x for row in selected for q,x in zip(row['material'],row['initial_world'])}
+            actual_radial=dict(record,coef=c.tolist(),protected_height_top=field.H1)
+            actual_fibers=dict(f,anchor_points=anchors.points.tolist(),spatial_normalization_radius=anchors.R)
+            try:
+                cert=enclose_height_test_initial_positions(root,initial,h,actual_fibers,actual_radial,list(unique),list(unique.values()))
+                windows['attained_initial_position_enclosures']=cert
+                tested={tuple(r['material']):r['literal_error'] for r in cert['rows']}
+                for row in selected:
+                    ex=next((row[key] for key in ('all_true_position_components_tolerance_exponent','true_position_radius_exponent','absolute_coordinate_tolerance_exponent') if row.get(key) is not None),None)
+                    if ex is not None:row['actual_initial_positions_fit_the_conditional_box']=bool(max(tested[tuple(q)] for q in row['material'])*(1<<ex)<=cert['scale'])
+                save()
+            except (ValueError,ArithmeticError) as exc:windows['initial_position_enclosure_unresolved']=str(exc);save()
         if candidate is not None:search(candidate,'all horizontal coordinates eliminated from the actual registered heights')
     except (ValueError,ArithmeticError,np.linalg.LinAlgError) as exc:
         record['full_horizontal_world_elimination_from_thirteen_heights']={'unresolved':str(exc)};save()
