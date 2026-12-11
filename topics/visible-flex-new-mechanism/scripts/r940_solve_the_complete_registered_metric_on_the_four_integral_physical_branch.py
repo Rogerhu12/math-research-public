@@ -10,8 +10,98 @@ driver=free.driver
 w=free.w
 log=free.log
 
+weighted=free.weighted
+class InwardGeometry:
+    """Use only the true physical graph. No obsolete auxiliary meridian chart or its guards."""
+    def __init__(self,grid,cfg,t):
+        self.grid=grid;self.cfg=cfg;self.time=t;self.body=self
+        self.y=grid.y;self.ix=grid.ix
+        self.n=grid.n;self.p=grid.ops[0].shape[1];self.k=0
+    def evaluate(self,h,jac=False,info=False):
+        o=self.grid;cfg=self.cfg
+        H,U,A,B,C,AA=np.stack([O@h for O in o.ops[:6]])+o.base[:6]
+        Z=o.vertical[0];V=o.vertical[2];T=o.vertical[5]
+        rho=H+AA
+        if np.min(rho)<=0:raise ValueError("horizontal convex section")
+        speed=np.hypot(V,U)
+        c=V/(rho*speed);b=C/speed;tau=(U*T-B*V)/speed**3
+        s12=-c*b;s22=tau+c*b*b
+        middle=.5*(c+s22);gap=np.hypot(.5*(c-s22),s12)
+        radius=np.sqrt(H*H+A*A+Z*Z);R=cfg["R"]
+        if info:
+            def peak(x):
+                j=int(np.argmax(x));iy,ia=divmod(j,len(self.ix))
+                return [float(x[j]),float(self.y[iy]),float(self.ix[ia])]
+            return dict(focal=peak(R*(abs(middle)+gap)),nest=peak(R*abs(tau)),radius=peak(radius),
+                horizontal=float(np.min(rho/np.repeat(np.cos(np.pi*self.y/2),len(self.ix)))),
+                pole=[cfg["height"],cfg["height"]/cfg["pole"]**2])
+        vals=[];rows=[]
+        def push(excess,weight,sharp,coeff):
+            width=sharp*cfg["shoulder"]
+            r=np.hypot(excess,width)
+            value=np.where(excess>=0,.5*(r+excess),.5*width*width/np.maximum(r-excess,1.e-35))
+            vals.append(weight*value)
+            if jac:
+                gain=weight*value/r
+                rows.append(sum(weighted(o.ops[i],gain*x) for i,x in coeff.items()))
+        def form(dc,db,dt):
+            dr=-dc*c/rho
+            return {0:dr,5:dr,1:-(dc*c+db*b+3*dt*tau)*U/speed**2+dt*T/speed**3,
+                3:-dt*V/speed**3,4:db/speed}
+        angle=.5*np.arctan2(2*s12,c-s22)
+        zero=np.zeros(self.n)
+        for sign in [1,-1]:
+            m,n=np.cos(angle),np.sin(angle)
+            if sign<0:m,n=-n,m
+            e=m-b*n
+            push(sign*R*(middle+sign*gap)-cfg["focus"],cfg["bend"],cfg["hinge"],
+                form(sign*R*e*e,-2*sign*R*c*e*n,sign*R*n*n))
+            push(sign*R*tau-cfg["focus"],cfg["bend"],cfg["hinge"],
+                form(zero,zero,sign*R+zero))
+        if self.time==0:
+            push(radius-cfg["outer"],cfg["price"],cfg["radial_soft"],{0:H/radius,2:A/radius})
+        if not jac:return np.concatenate(vals)
+        M=sp.vstack(rows,format="csr");M.eliminate_zeros()
+        return np.concatenate(vals),M
+
+def restore_charts(o,x):
+    """Reduce only in the actual local material fields, with physical and common data frozen."""
+    from scipy.linalg import cho_factor,cho_solve
+    cfg=o.cfg
+    assert np.all(np.asarray(o.times)==np.asarray(cfg["scalar_times"]))
+    x=x.copy()
+    q=o.f.obj[0].q
+    for i,patch in enumerate(o.f.obj):
+        v=o.physical(x,i)[0]
+        before=patch.evaluate(v,info=True)
+        mu=.00002;history=[]
+        for j in range(cfg["chart_steps"]):
+            f,A=patch.evaluate(v,True)
+            U=A[:,-q:]
+            H=(U.T@U).toarray();g=U.T@f
+            s=np.sqrt(np.maximum(np.diag(H),1.e-13))
+            H=(H/s[:,None])/s[None,:]
+            c=f@f
+            accepted=False
+            for trial in range(8):
+                d=cho_solve(cho_factor(H+mu*np.eye(q),lower=True),-g/s)/s
+                u=v.copy();u[-q:]+=d
+                try:b=patch.evaluate(u)
+                except ValueError:mu*=7;continue
+                if b@b<c:
+                    accepted=True;v=u;history.append(float(b@b));mu=max(.25*mu,1.e-10);break
+                mu*=7
+            if not accepted:break
+        offset=len(x)-(len(o.times)-i)*q
+        x[offset:offset+q]=v[-q:]
+        assert np.max(abs(o.physical(x,i)[0]-v))<1.e-8
+        log("ACTUAL_CHART_ONLY",time=float(o.times[i]),before=before,after=patch.evaluate(v,info=True),cost=history)
+    return x
+
 def normal(A,f,B,J,M,D,k,p):
     # Local layout for E is A, b, S, h, potential, angle.
+    active=np.diff(A.indptr)>0
+    A=A[active].tocsr();f=f[active]
     d=A.shape[1]+1;front=k+1+p
     assert B.shape==(p,4) and D.shape==(4,k+1)
     response=np.linalg.solve(M,np.hstack([D,-J]))
@@ -134,6 +224,7 @@ def main():
     file=Path(cfg["sources"][0]["input"])
     assert hashlib.sha256(file.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
     data=np.load(file,allow_pickle=False);seed=data["seed"]
+    if cfg.get("shoulder"):free.PhysicalGeometry=InwardGeometry
     integral=axes.Four(cfg,cfg["radial_order"],cfg["angular_order"])
     integral.B=data["B4"]
     x=None;rows=[]
@@ -151,6 +242,9 @@ def main():
         if x is None:
             x=initialize(data,o,integral,cfg)
             assert len(x)==o.total
+            if cfg.get("chart_steps"):
+                x=restore_charts(o,x)
+                log("ACTUAL_CHART_RESTORED",sha=save(out/"chart-restored.npz",x))
             log("FOUR_INPUT",sha=save(out/"four-input.npz",x),unknowns=len(x),sites=o.n)
             initial=o.evaluate(x,info=True)
             log("FOUR_ACTUAL_BASELINE",checks=initial)
