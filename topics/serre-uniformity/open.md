@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-independent-rooted-derivatives-over-every-projective-level-without-a-good-twist-assumption**](results/R2119-independent-rooted-derivatives-over-every-projective-level-without-a-good-twist-assumption.md) 已证明。去掉 p 处二次扭后良好的条件。在所有实际异常对及 r^(l−1)≥p^10 的末边层上，p+1 个根的循环下降类在任意更高射影 p 分点域上仍同时局部独立。通过超奇异形式群的坐标差微分检验全部矩，并限制扩域时可丢失的惯性权。
+
+这给出全部根的联合局部检测，尚未排除任意大的单个异常素数。不同层的导数相同，不能直接相加以断言整格饱和。 将根的局部独立性转为任意实际曲线的全顶点秩与固定层饱和，随后计算相邻层的实际交。
+
 [**R2119-one-and-the-same-pointed-modular-unit-for-every-cyclic-derivative**](results/R2119-one-and-the-same-pointed-modular-unit-for-every-cyclic-derivative.md) 已证明。对每条初始 p 线和每个深度，所有延长顶点的末次平移差分求和给出完全相同的下降类。它是指定坐标差模单位的菱形投影乘一个与层数无关的标量，存在实际异常对时该标量非零。
 
 跨层恒等式控制模 p 约化，不能把特征零的实际点直接等同。仍需分析其局部独立性与层间整格的亏损。 用同一模单位在形式群的展开，检验全部 p+1 条初始线在潜在良约化时的独立性。
