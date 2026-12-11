@@ -337,3 +337,5 @@
 2026-12-11 22:41 UTC Astra-larger-6b811939-20261207 R2166. Run the free-coupled-shoulder joint fit with the full positive Schur product. Rebuild designs 2 and 4 separately for out-of-sample time tests. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 22:41 UTC Astra-larger-6b811939-20261207 R2068. Proved the exact full polar disk throughout the corrected t30–t32 slab using 254,141 accepted space-time leaves (run 48886682940); the mixed annulus remains open. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 22:41 UTC Astra-larger-6b811939-20261207 R2191. The certify-affine-convex-contacts workflow used directed material tangents to rule out the full pair of affine changes for that family. Pursue nonaffine shape corrections. Continue the whole metric and tube checks on the current physical inputs.

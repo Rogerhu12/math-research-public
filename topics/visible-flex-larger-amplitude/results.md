@@ -277,3 +277,5 @@
 - [R2166](results/R2166-joint-initial-designs-with-the-full-rim-product.md) Four to fourteen locked sections per design give independent peaks from .43574 to 1.15676 ppb. All three larger time sets peak outside the four original clocks. The references differ between rows.
 
 - [R2068](results/R2068-an-exact-complete-balanced-cap-at-the-central-repaired-heights.md) proves full exact embedded polar disks for every time from t30 to t32 on the prescribed changed heights. A four-region directed proof including the pole certifies a strict Darboux barrier with gradient gap above .02537.
+
+- [R2191](results/R2191-affine-changes-of-both-images-cannot-repair-the-fourth-level-convex-hull.md) At 5/256 every fixed-label fourth-level convex choice has error greater than .446658 ppb after arbitrary independent affine changes of both images. A free common metric still leaves more than .223328 ppb.
