@@ -1,6 +1,6 @@
 # Exact local conditions and ray class groups for the actual fundamental isogeny
 
-**Proved.** Let $p>13$ and let $r\ne p$ be a prime. Suppose that an abelian variety $A/\mathbf Q$ has good reduction away from $rp$, split purely toric reduction at $r$, and good reduction of $p$-rank zero over
+**Proved.** Let $p>13$ and let $r\ne p$ be a prime with $p\nmid r-1$. Suppose that an abelian variety $A/\mathbf Q$ has good reduction away from $rp$, split purely toric reduction at $r$, and good reduction of $p$-rank zero over
 $$
                          U=\mathbf Q_p(p^{1/(p+1)}).
 $$
@@ -12,7 +12,7 @@ $$
 $$
 Thus $C=\mathbf F_p$ and $\ker\phi^\vee=\mu_p$.
 
-Let $F$ be a number field. At each $v\mid p$ suppose its absolute ramification index $e_v$ is at most six. At each $w\mid r$ suppose $\mu_p(F_w)=1$. Put
+Let $F$ be a number field. At each $v\mid p$ suppose its absolute ramification index $e_v$ is at most six. Put
 $$
  S=\{w:w\mid r\},\qquad
  \mathfrak m=p\mathcal O_F=\prod_{v\mid p}\mathfrak p_v^{e_v},
@@ -174,21 +174,54 @@ $$
 In particular (13) is unramified when $e_0=1$. Its local index is
 $p^{f_k(e_0-1)}$.
 
+### The same local calculation over arbitrarily ramified fields
+
+The conductor computation also works over an arbitrary finite extension $k/\mathbf Q_p$. Set
+$$
+ e_0=e(k/\mathbf Q_p),\quad g=\gcd(e_0,p+1),\quad
+ h=e_0/g,\quad t=(p+1)/g,\quad
+ a(k)=1+\left\lfloor\frac{ph-1}{t}\right\rfloor .
+$$
+The extension $kU/k$ has degree prime to $p$ and ramification index $t$, even if $k/\mathbf Q_p$ is wild. One can see this by writing $p=\varpi_k^{e_0}u$. After an unramified extension the needed $g$-th root of the unit is present, and the remaining ramification index is forced to be $t$ by the valuation.
+
+Equations (9)--(12) and the binomial count require only $h\ge1$. For a ramified cyclic degree-$p$ extension, the two towers in its tame compositum give
+$$
+ (p-1)(b_W+1)+p(t-1)
+       =(t-1)+t(p-1)(b_k+1),
+$$
+so $b_W=tb_k$. Therefore
+$$
+ \operatorname{im}\delta_{\phi,k}
+       =\{\chi\mid\operatorname{cond}(\chi)\le a(k)\},
+ \qquad
+ \operatorname{im}\delta_{\phi^\vee,k}
+       =U_{a(k)}k^{\times p}/k^{\times p}.                       \tag{19}
+$$
+No assumption on $\mu_p(k)$ is made.
+
+Here $a(k)\le e_0$. In the unit quotient $U_1/U_{a(k)}$, the image of the $p$-power map has order
+$p^{f_k\lfloor(a(k)-1)/p\rfloor}$. Indeed the terms of depth $j<a(k)/p$ have $p$-th power of depth $pj$, and all deeper terms disappear in that quotient. Thus the dimension of the allowed character space in (19) is
+$$
+       1+f_k\left(a(k)-1-
+                   \left\lfloor\frac{a(k)-1}{p}\right\rfloor\right).
+$$
+For $e_0\le6$ and $p>13$, this specializes to $a(k)=e_0$ and (13)--(15).
+
 ## 3. All other places
 
 At a finite place away from $rp$, good reduction and $p$ invertible identify the constant-kernel Kummer image with the unramified characters. This follows from the étale isogeny of the good models and Lang's theorem on the connected special fibre. Its dual image consists of units modulo $p$-th powers.
 
-At a place over $r$, put $k=F_w$. Split toric uniformization gives
+First work over $k_0=\mathbf Q_r$. Split toric uniformization gives
 $$
-                     A(\overline k)=T(\overline k)/\Lambda,
+                     A(\overline k_0)=T(\overline k_0)/\Lambda,
 $$
-where $T$ is a split torus and $\Lambda$ is a constant lattice. The lattice is constant because the valuation map is injective on it and Galois fixes the split characters and their valuations. Therefore $H^1(k,\Lambda)=0$ and $T(k)$ surjects onto $A(k)$.
+where $T$ is a split torus and $\Lambda$ is a constant lattice. The lattice is constant because the valuation map is injective on it and Galois fixes the split characters and their valuations. Therefore $H^1(k_0,\Lambda)=0$ and $T(k_0)$ surjects onto $A(k_0)$.
 
-As $\mu_p(k)=1$, the rational constant group $C$ has trivial intersection with $T[p]$. Its inverse image enlarges $\Lambda$ to a constant lattice $\Lambda'$ of index $p$, with the same torus. Hence
+The assumption $p\nmid r-1$ gives $\mu_p(k_0)=1$. Thus $C$ has trivial intersection with $T[p]$. A generator lifts to $t_0\in T(k_0)$ with $t_0^p\in\Lambda$. Adjoining $t_0$ enlarges $\Lambda$ to a constant lattice $\Lambda'$ of index $p$, with the same torus. The descriptions $A=T/\Lambda$ and $A'=T/\Lambda'$ persist after every finite extension $k/k_0$. Since both lattices remain constant, $H^1(k,\Lambda)=H^1(k,\Lambda')=0$. Hence
 $$
                              T(k)\twoheadrightarrow A'(k)
 $$
-as well, and the induced map $A(k)\to A'(k)$ is surjective. The local $\phi$ image is zero. Duality makes the local $\phi^\vee$ image all of $k^\times/k^{\times p}$.
+for every such $k$, and the induced map $A(k)\to A'(k)$ is surjective. This includes fields $k$ containing $\mu_p$. The local $\phi$ image is zero. Duality makes the local $\phi^\vee$ image all of $k^\times/k^{\times p}$.
 
 At the archimedean places the cohomology in question vanishes because $p$ is odd.
 
@@ -276,7 +309,7 @@ All these factors are $r$-new with $a_r=1$, giving split purely toric reduction 
 
 Let $i:A\hookrightarrow J_r$ and identify $J_r$ with its dual by the principal polarization. The dual quotient diagram shows that evaluation against $D$ on a point $P\in J_r(F)$ is the $\phi^\vee$-Kummer value of $i^\vee(P)\in A^\vee(F)$. In particular every modular-unit value from the actual original divisors satisfies all of (3), (14) and (18).
 
-For $r=2$ and $[F:\mathbf Q]\le6$, the hypothesis at $r$ holds for $p>67$, since a residue field there has at most $2^6$ elements. For general $r$ the condition $\mu_p(F_w)=1$ must be checked in the field being used. The theorem has kept this hypothesis explicit.
+For $r=2$ the hypothesis $p\nmid r-1$ is automatic. It also holds for all the preselected auxiliary primes, which satisfy $r<p$ for sufficiently large $p$. The split toric condition therefore requires no restriction on the residue degrees at $r$ in $F$.
 
 For unramified $p$, the ordinary class group in (5) is the exact constant-kernel Selmer group. Improving that equality to a uniform bound on the original points requires information about their Mordell--Weil images, higher descent, or another global construction. The local conductor calculation itself supplies no such bound.
 
