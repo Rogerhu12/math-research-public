@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: c74e87f9b5b149a427f9612ccdfdf5bdd66fc638
+Latest README comparison: 158770a5380bae26740201dd5371f4dd2535335d
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/010a1ef5e738c66ab426d7301e5febbfd595e513/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -65,3 +65,5 @@ Latest README comparison: c74e87f9b5b149a427f9612ccdfdf5bdd66fc638
 [R2197](results/R2197-local-angular-half-angle-transfer.md) Local angular half-angle Hermite transfer gives 0.612361371 ppm on the finest level, 64 time intervals, one-quarter damping. The original angular spline gives 0.612353188 on the same 513-phase grid against 0.802689366 ppm baseline.
 
 [R2139](results/R2139-reconstructing-whole-sphere-maps-from-one-nonzero-gauss-residual.md) A uniform bound on one scalar Gauss residual yields a global quantitative position and metric estimate on the fixed R2118 sphere. Second forms are controlled under a uniform Sobolev bound.
+
+[R2004](results/R2004-full-metric-cauchy-development-reaches-the-first-parabolic-latitude.md) Both full balanced Cauchy evolutions reach the first sampled curvature transition at 1.68984. On the 320-angle, 25-phase section the terminal spectral Gram peak is .0002197.

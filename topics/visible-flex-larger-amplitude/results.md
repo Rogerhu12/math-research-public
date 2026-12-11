@@ -167,3 +167,5 @@
 - [R2197](results/R2197-local-angular-half-angle-transfer.md) Local angular half-angle Hermite transfer gives 0.612361371 ppm on the finest level, 64 time intervals, one-quarter damping. The original angular spline gives 0.612353188 on the same 513-phase grid against 0.802689366 ppm baseline.
 
 - [R2139](results/R2139-reconstructing-whole-sphere-maps-from-one-nonzero-gauss-residual.md) A uniform bound on one scalar Gauss residual yields a global quantitative position and metric estimate on the fixed R2118 sphere. Second forms are controlled under a uniform Sobolev bound.
+
+- [R2004](results/R2004-full-metric-cauchy-development-reaches-the-first-parabolic-latitude.md) Both full balanced Cauchy evolutions reach the first sampled curvature transition at 1.68984. On the 320-angle, 25-phase section the terminal spectral Gram peak is .0002197.
