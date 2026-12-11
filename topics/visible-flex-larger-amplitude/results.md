@@ -337,3 +337,5 @@
 - [R1985](results/R1985-a-simultaneous-boundary-flux-bound-using-the-positions-and-normals-at-all-phases.md) A skew matrix built from commonly labelled boundaries at any number of times bounds the area by a nuclear norm. The four numerical tests reach 41 times and compare to the single-offset test.
 
 - [R2003](results/R2003-a-positive-curvature-window-on-the-moving-enneper-crown-and-four-noncharacteristic-edges.md) passes the actual whole-phase disk into positive Gaussian curvature with the same metric and gives a four-edge noncharacteristic alternative.
+
+- [R2066](results/R2066-bounded-separation-rank-freezes-the-marked-planar-waist.md) A finite-rank family of planar curves with one speed function has only finitely many marked shapes. Under the thickness and chord bounds both angular order and time rank must diverge as strain vanishes.
