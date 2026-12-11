@@ -518,3 +518,5 @@
 - 2026-12-11 18:05:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 [第二对闭球全域7.5ppm](results/R940-two-higher-frequency-material-spheres-have-a-common-complete-gram-tensor-within-seven-and-a-half-ppm.md) 同材两真实端物，268710叶无余，D₀<2.989、两端reach≥.299、材签>.901894879、异像，同g误<7.5e−6。仍欠全程、1ppm及固定数据精化。
 
 - [连续移动两张双积分真球的六对材标并直接缩短真实路：新双签严界>2.30322562/2.41277578，独立路仍发现冲突](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#moving-the-twelve-endpoint-sites-and-shortening-the-physical-paths-changes-the-six-mark-witness)
+
+- 2026-12-11 18:33:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 [中心四分之一转与内时刻双位移](results/R940-an-involutive-half-path-with-one-center-metric-has-a-strict-interior-witness-for-both-required-motions.md) 同一固定材料角内，只解半条路径并对照不变中心g；终像可全等，严格端弦余量与腰谐波给同一内时刻的双签大位移和非全等。 双仓部分拉取继续。

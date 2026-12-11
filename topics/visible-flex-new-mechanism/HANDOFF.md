@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：6de1038e9d544a17f1b459db221dd636533355bf。
+最近已读公开根与本题 README 的提交：55e6ceb0a52405f03e7131eb559266e0bfb0bbec。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -20,7 +20,7 @@
 
 [第二对闭球全域7.5ppm](results/R940-two-higher-frequency-material-spheres-have-a-common-complete-gram-tensor-within-seven-and-a-half-ppm.md) 同材两真实端物，268710叶无余，D₀<2.989、两端reach≥.299、材签>.901894879、异像，同g误<7.5e−6。仍欠全程、1ppm及固定数据精化。
 
-[镜缝、极和实焦峰](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#real-boundary-values-four-further-supports-and-independent-focal-sites) 38步后放四个腰型再52步，腰移.094196仍保材签，细网谱.048441、焦1.089594，未过；转同材实盘。
+[中心四分之一转与内时刻双位移](results/R940-an-involutive-half-path-with-one-center-metric-has-a-strict-interior-witness-for-both-required-motions.md) 同一固定材料角内，只解半条路径并对照不变中心g；终像可全等，严格端弦余量与腰谐波给同一内时刻的双签大位移和非全等。
 
 [直接五控同材族](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#five-physical-time-controls-and-comparisons-against-the-actual-initial-form) 39步后53钟端价.01499、全价.034165、焦1.158，11/52与1为最坏对。
 
