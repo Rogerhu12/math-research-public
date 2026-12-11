@@ -28,7 +28,7 @@
 
 ## B global　完整闭球的材料与补面
 
-[改初径后的42段真闭球](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-later-initial-sphere-gives-a-complete-normal-tube-and-both-required-displacements-for-all-forty-two-physical-changes)：同一连续嵌入族D₀=8.08，全时reach≥.808，双号材幅>2.43031500、去标像差>.17039645。第20物上全域标势严证同一对射线的真内距>6.49059230，较原末面增>.59515586；新初径两足与旧初标分开。共同g与冻结参数精化仍欠。另七个自由多标/实体步的独网谱[.07047,16.56934]，未迁前物管。
+[第276站起的42段双积分真闭球](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-exact-two-integral-continuation-has-a-complete-normal-tube-at-the-actual-required-radius)：同一闭族D₀<8.07614，全时精确保面积、总均曲率，reach≥.80762、双号材幅>2.42380>.30011D₀、去标>.1536。保原两标误>.0820180；仿射s,d旧物另>.08290313。新513个正球面图经双向有限短路筛仅得四标有向幅>1.64176/1.64395；共同g及固定参数精化仍欠。
 
 [原六次球和595段另一实物](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md)：192步三积分球全时reach≥.815286、双宏>2.46644，保原两标的共同误>.30740016；两端标与末像同时改≤.10569946仍排1ppm。595段双积分球独立全管≥.82483、D₀<8.245363、双签>2.47652/3.31783、像差>.14930。
 
