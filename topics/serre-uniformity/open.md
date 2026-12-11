@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-local-norms-and-the-surviving-endpoint-obstruction-for-full-lifts**](results/R2119-local-norms-and-the-surviving-endpoint-obstruction-for-full-lifts.md) 已证明。在 p 外可同时提升的各层，完整 Selmer 提升障碍只检测 p 处乘法类，按位置消去全部真子域有限像。第三层起剩余商的末层群环作用经九维商，二次关系为迹零幂零锥方程。
+
+需确定局部单位过滤经真子域像及该群环理想后的剩余部分，尤其实际全局像的大小。 继续对比最后分歧群和完整提升的局部范数，检验能否直接消掉这一障碍。
+
 [**R2119-a-large-common-division-of-the-ternary-augmentation-forces-complete-splitting-on-the-pole-mass**](results/R2119-a-large-common-division-of-the-ternary-augmentation-forces-complete-splitting-on-the-pole-mass.md) 已证明。对任一 3p² 混合真新商，三条独立标记的交替配对同时检测惯性和 Frobenius。公共饱和范数充分大时除去任意小高度比例的极质量，原射影三分点域完全分裂，且商上近乎全部饱和理想的挠点也分裂。
 
 饱和门槛依赖固定商，且实际曲线的这项饱和可能很小。 改用固定辅助模曲线以取得与原异常素数无关的几何常数，考察原标记的可除与不可除两支。
