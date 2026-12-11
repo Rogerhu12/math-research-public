@@ -544,3 +544,5 @@
 - [全域正则的两个真实球图及有向面积协方差](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#whole-sphere-positive-angular-charts-and-a-separated-physical-covariance)。真实42段末物与起点球图全域Jac>.4309/.2840，归一面积协方差最大特征值分别>.52173及<.454；这两个球图的面积旋转轨道W₁>.06773。任意注册的共同度量另需两图完整失真预算。
 
 - 2026-12-11 19:55:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[第三对八千五百九十元实端](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#the-boundary-peak-after-exact-insertion-into-the-second-certified-pair) 两网同峰3.07134ppm，位于v=.001712；焦.972951、材签.899921。已续插结及全域检验。 直接盘工作流接上第三对真端场并恢复整域区间验证。
+
+- 2026-12-11 19:59:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[逐段加时和非对称支](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#material-time-subdivision-and-an-independent-asymmetric-crossing) 19实控独验73钟价.01842014、焦1.14324。破中心四转九盘独49钟价.03199059。正把所有真中时和新焦点并入相邻消元。 直接盘工作流接十九盘及完整邻块。
