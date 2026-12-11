@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[同一真实闭球上的非旋转等距极盘](results/R634-actual-nonrotational-isometric-polar-cores-of-prescribed-meridional-radii.md)独立极盘与外领间仍有自由肩。
+
 [全部极圈周长及任意有限组整圈第一形式精确](results/R634-exact-circumference-at-every-polar-latitude-and-complete-metric-interpolation.md)选取的圈间及其余整肩未闭。
 
 [完整极纬带上的精确正交标记](results/R634-exactly-orthogonal-curvature-area-coordinates-on-complete-polar-latitude-bands.md)仍需合同两列长度及带间度量。

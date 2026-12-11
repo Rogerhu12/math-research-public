@@ -371,3 +371,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 完整极纬带上的精确正交标记](results/R634-exactly-orthogonal-curvature-area-coordinates-on-complete-polar-latitude-bands.md)，可在任意有限组指定内部半径周围的整纬带做到两物质列严格正交且保持曲率面积。
 
 - **已证明** [R634 全部极圈周长及任意有限组整圈第一形式精确](results/R634-exact-circumference-at-every-polar-latitude-and-complete-metric-interpolation.md)，两端 r≤.10 所有纬圈周长等于目标，任意指定有限圈可逐点保持全部第一形式。
+
+- **已证明** [R634 同一真实闭球上的非旋转等距极盘](results/R634-actual-nonrotational-isometric-polar-cores-of-prescribed-meridional-radii.md)，原双根体与两正领不动，南 .20、北 .09 的完整极盘全角等距，曲率面积在整球精确。
