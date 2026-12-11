@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[运动鞍条的长回程](results/R940-two-moving-transverse-saddles-on-a-long-return-have-a-complete-thick-closed-world-and-a-strict-material-distance-obstruction.md)在同一非对称闭球达到整时管和双号宏动，其水平平移鞍标受到跨相距离严格排除。保持主盘时须改变外片的实际运动或释放其材料标签，并共同求解补片度量。
+
 ### 半转卷盘的单盘闭合命题
 
 [偶曲率卷盘与半转四式](results/R940-an-even-roll-with-far-marks-four-midline-equations-and-only-one-free-disk.md)将两张自由补盘减为一张。具体待证命题如下。先在同一抽象环带 $B$ 上取得覆盖整个时段的正则回程，四个中点位置/法向条件处处成立，回程与原卷盘接缝在公共材料坐标下有相同空间二喷，且空间二喷随时间连续。材料对合 $J$ 和一个固定空间半转 $A$ 交换两个边圈并满足 $F_B\circ J=A F_B$。有限相位的闭合根只给这一命题的起点。
