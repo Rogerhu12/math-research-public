@@ -74,6 +74,12 @@
 
 [调和坐标的面积矩](results/R940-harmonic-coordinate-area-moments-test-the-complete-disk-including-its-conformal-scale.md) 两坐标总能量与全体实盘矩等价刻画同一径向保角盘（需正则坐标），同材腰钟下任意共同g给跨时矩差界。[双通量误差](results/R940-a-quadratic-harmonic-moment-error-bound-from-two-explicit-flux-residuals-on-the-physical-sphere.md) 真物上用显式载荷原函数，误差只付伴随与原解的残差乘积及二次项。
 
+[四根扩频实钟](notes/R940-registered-angle-refinement-on-the-nested-branch-and-the-full-physical-root-continuation.md) 三训练时过.043，间时升.17724，后续根冷起失效，接实物根同伦。
+
+[五频腰直接坐标](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md) 十七时实谱.051665、焦1.01791、截面嵌套2.589。增径速并逐纬消元。
+
+[局部样条整盘形变](notes/R940-the-common-log-density-on-actual-corrected-disks-and-the-first-minimized-boundary-matrix-motion.md) 三轮八迹最低重估.993664，再改形至.995870，跨时Stokes估.00304236。接面积矩及伴随。
+
 ## B global：有向大幅变腰与两帽的全局延拓
 
 [固定连续热正帽](results/R940-one-explicit-continuum-thermal-cap-matches-the-entire-chiral-parabolic-rim-and-has-a-directed-complete-rolling-radius.md)：真T=2⁻²⁸、边温I(y/.8;8,8)、抛物δ=2⁻¹¹⁰，同一全盘真半径>.2960258709、中心半径<1.409550281、r=.286时P余>.00004752760。原物细网全谱[.20170,3.58379]，共同g未付；独立升台+28物控的.97267有限焦不迁管。
