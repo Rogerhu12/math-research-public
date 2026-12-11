@@ -1,0 +1,338 @@
+name: Uniformize Cartesian directions on the complete high-order sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-uniformize-directions-on-the-complete-resonant-sphere.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  develop:
+    name: Uniformize the complete sphere with radial level ${{ matrix.level }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        level: ["0","1"]
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      SECTION: "0"
+      WORD: "0"
+      PART: waist
+      LEVEL: ${{ matrix.level }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=56dce64b7956931aa325ba94ae87171e2454a050
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48807783067
+          github-token: ${{ github.token }}
+          name: clock-resonant-0.25-48807783067
+          path: ${{ runner.temp }}/weave
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48810991611
+          github-token: ${{ github.token }}
+          name: woven-higher-sections-17-48810991611
+          path: ${{ runner.temp }}/weave
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48814019358
+          github-token: ${{ github.token }}
+          name: joint-resonant-projection-1-48814019358
+          path: ${{ runner.temp }}/weave
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48815371236
+          github-token: ${{ github.token }}
+          name: woven-true-disk-0-48815371236
+          path: ${{ runner.temp }}/weave
+      - name: Fit the full angular chart and recover Cartesian positions
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/weave"
+          echo '2e5a43c627f1bf25e0207525e9a30828af170440c7a80dcb31adee1442d292ea  recover_cap.py' | sha256sum -c -
+          echo '951a7c0d1a62ae20c393c8832292d0f347dab0a4c0a8b8fa8642ee4bae41c26a  integrated.npz' | sha256sum -c -
+          echo 'e0a0a4d10d897367a7166c729fbb65fff3e609f274dc296563fb13d952247273  projection.py' | sha256sum -c -
+          echo '12fd68ce3020335036b757eed8ab35c9df784f43e08f5e3f7392f487ac80ec4d  weave-state.npz' | sha256sum -c -
+          python -m pip install --quiet 'python-flint==0.8.0' 'sympy==1.14.0' 'numpy==2.2.6' 'scipy==1.15.3' 'jax[cpu]==0.4.38'
+          cat > global_chart.py <<'CHART_SOURCE'
+          """Uniformize the direction of the full resonant sphere and vary its actual radius."""
+          from pathlib import Path
+          import json, os
+          import numpy as np
+          from scipy.interpolate import BSpline, CubicSpline
+          from scipy.linalg import cho_factor, cho_solve
+          import projection as pr
+          import weave as w
+          import intrinsic_clock as k
+          from recover_cap import Full
+          
+          def record(stage, **values):
+              ledger.append(dict(stage=stage, **values))
+              Path("spherical-chart.json").write_text(json.dumps(ledger, allow_nan=False))
+              print("CHART", json.dumps(ledger[-1], allow_nan=False), flush=True)
+          
+          def dot(x,y):
+              return np.sum(x*y,axis=-1)
+          
+          def change(t,a,b):
+              return t[...,None]*a+b
+          
+          class Chart:
+              def __init__(self, theta, nq, radial, modes):
+                  self.theta=np.asarray(theta)
+                  self.q=2*np.pi*np.arange(nq)/nq
+                  theta=self.theta[:,None]
+                  s=np.sin(theta);v=np.cos(theta)
+                  self.s=s;self.base=Full(self.theta,nq)
+                  raw=self.base.get(0.)
+                  _,P,Q=np.moveaxis(raw[:,:,:3],-2,0)
+                  self.ref_theta=k.metric(P,Q)
+                  self.g=np.stack((dot(P,P),-dot(P,Q)/s,dot(Q,Q)/s**2),-1)
+                  # Locally conformal cylinder coordinate x=-log(tan(theta/2)).
+                  # All scalar derivatives below are exact partial derivatives in x,q.
+                  xj=np.cos(w.axis.join)**2
+                  ends=np.r_[np.linspace(0,xj,radial+1),np.linspace(xj,1,radial+1)[1:]]
+                  knots=np.r_[[0.]*3,ends,[1.]*3]
+                  spline=BSpline(knots,np.eye(len(knots)-4),3)
+                  B=spline(v[:,0]**2);Bx=spline(v[:,0]**2,1)*(2*v*s*s)
+                  self.banks=[]
+                  # W is equator-odd, angle and radius equator-even. The mark's radius
+                  # stays fixed. Angular increments vanish like theta^2 at the pole,
+                  # yielding O(theta^3) horizontal changes and regular Cartesian two-jets.
+                  for field in range(3):
+                      result=[[],[],[]]
+                      for m in range(2 if field==1 else 0,(min(8,modes) if field==2 else modes)+1,2):
+                          phase=m*self.q
+                          f=np.sin(phase) if field==1 else np.cos(phase)
+                          fq=m*np.cos(phase) if field==1 else -m*np.sin(phase)
+                          u=s*s;ux=-2*s*s*v
+                          cap=u/(u+.0016)
+                          capx=.0016*ux/(u+.0016)**2
+                          if field==2:
+                              capx=2*cap*capx;cap=cap*cap
+                          if field==0:
+                              capx=capx*v+cap*s*s;cap=cap*v
+                          if field==2:
+                              capx=capx*v*v+2*v*s*s*cap;cap=cap*v*v
+                          b=B*cap;bx=Bx*cap+B*capx
+                          for out,R,F in zip(result,(b,bx,b),(f,f,fq)):
+                              out.append((R[:,None,:]*F[None,:,None]).reshape(-1,R.shape[-1]))
+                      self.banks.append([np.concatenate(row,axis=1) for row in result])
+          
+              def phase(self,t):
+                  J=self.base.get(t)
+                  P,pt,pq=np.moveaxis(J[:,:,:3],-2,0)
+                  px=-self.s[...,None]*pt
+                  rh=np.sqrt(dot(P,P));hr=np.hypot(P[...,0],P[...,1])
+                  Z=P[...,2]
+                  W=np.arcsinh(Z/hr);U=np.arctan2(P[...,1],P[...,0])
+                  a=[np.log(rh),W,U]
+                  for f in (px,pq):
+                      dr=dot(P,f)/rh;dh=dot(P[...,:2],f[...,:2])/hr
+                      a.extend((dr/rh,(hr*f[...,2]-Z*dh)/(hr*rh),(P[...,0]*f[...,1]-P[...,1]*f[...,0])/hr**2))
+                  self.orig=[x.ravel() for x in a]
+                  self.P=P
+                  self.old=1e6*k.spectrum(w.whiten_jac(k.metric(pt,pq)-self.ref_theta,self.ref_theta)).max()
+          
+              def compute(self, ang,h):
+                  l,W,U,lx,Wx,Ux,lq,Wq,Uq=self.orig
+                  nw=self.banks[0][0].shape[1]
+                  rw,ru,rh=self.banks
+                  W,Wx,Wq=[a+v@ang[:nw] for a,v in zip((W,Wx,Wq),rw)]
+                  U,Ux,Uq=[a+v@ang[nw:] for a,v in zip((U,Ux,Uq),ru)]
+                  l,lx,lq=[a+v@h for a,v in zip((l,lx,lq),rh)]
+                  radius=np.exp(l);cs=1/np.cosh(W);sn=np.tanh(W)
+                  sf=np.broadcast_to(self.s,self.P.shape[:2]).ravel()
+                  e,f,g=self.g.reshape(-1,3).T
+                  rx=radius*lx/sf;rq=radius*lq/sf
+                  a=e-rx*rx;b=f-rx*rq;c=g-rq*rq
+                  det=a*c-b*b
+                  if min(a.min(),det.min())<=0:
+                      raise ArithmeticError(("radial graph factor",float(a.min()),float(det.min())))
+                  fac=radius*cs/sf
+                  pred=np.column_stack((rx*rx+fac**2*(Wx*Wx+Ux*Ux),
+                      rx*rq+fac**2*(Wx*Wq+Ux*Uq),rq*rq+fac**2*(Wq*Wq+Uq*Uq)))
+                  defect=w.whiten_jac(pred-self.g.reshape(-1,3),self.g.reshape(-1,3))
+                  cr=np.stack((Wx-(a*Uq-b*Ux)/np.sqrt(det),Wq-(b*Uq-c*Ux)/np.sqrt(det)),axis=1)
+                  unit=np.stack((cs*np.cos(U),cs*np.sin(U),sn),axis=1)
+                  xyz=(radius[:,None]*unit).reshape(self.P.shape)
+                  area=(Wx*Uq-Wq*Ux)*fac**2/np.sqrt(det)
+                  return dict(cr=cr,defect=defect,area=area,xyz=xyz,det=det,abc=(a,b,c))
+          
+              def project(self,h,make_factor=False):
+                  nw=self.banks[0][0].shape[1];nu=self.banks[1][0].shape[1]
+                  zero=np.zeros(nw+nu)
+                  state=self.compute(zero,h)
+                  a,b,c=state['abc'];sd=np.sqrt(state['det'])[:,None]
+                  _,wx,wq=self.banks[0];_,ux,uq=self.banks[1]
+                  X=np.column_stack((wx,(b[:,None]*ux-a[:,None]*uq)/sd))
+                  Y=np.column_stack((wq,(c[:,None]*ux-b[:,None]*uq)/sd))
+                  z=state['cr']
+                  # Normalize columns before a tiny diagonal regularization. This
+                  # is a least-squares solution of both real equations on the full cylinder.
+                  scale=np.sqrt(np.sum(X*X+Y*Y,axis=0)).clip(1e-18)
+                  X/=scale;Y/=scale
+                  H=X.T@X+Y.T@Y+1.e-12*np.eye(len(scale))
+                  factor=cho_factor(H,check_finite=False)
+                  ang=-cho_solve(factor,X.T@z[:,0]+Y.T@z[:,1],check_finite=False)/scale
+                  return ang
+          
+              def fit(self,t,free):
+                  self.phase(t)
+                  h=np.zeros(self.banks[2][0].shape[1]);ang=self.project(h)
+                  fixed=self.compute(ang,h)
+                  hist=[]
+                  if t and free:
+                      # Use a small physical radial trial space, eliminating both angular
+                      # fields anew for each perturbed radius. The difference below
+                      # includes the variation of the angular least-squares operator.
+                      nb=len(h)//(1+min(8,modes)//2)
+                      index=[m*nb+j for m in range(min(3,len(h)//nb)) for j in (2,nb//2,nb-3)]
+                      for it in range(2):
+                          state=self.compute(ang,h);rr=state['defect'].ravel()
+                          col=[]
+                          for ix in index:
+                              zz=h.copy();zz[ix]+=4.e-8
+                              az=self.project(zz)
+                              col.append((self.compute(az,zz)['defect'].ravel()-rr)/4.e-8)
+                          A=np.stack(col,axis=1)
+                          scale=np.linalg.norm(A,axis=0).clip(1e-15)
+                          delta=np.linalg.lstsq(A/scale,-rr,rcond=1e-7)[0]/scale
+                          for step in (1.,.5,.125,.03125):
+                              zz=h.copy();zz[index]+=step*delta
+                              try:
+                                  az=self.project(zz);test=self.compute(az,zz)
+                              except ArithmeticError:
+                                  continue
+                              if np.linalg.norm(test['defect'])<np.linalg.norm(rr):
+                                  h,ang=zz,az;break
+                          else:break
+                          hist.append([it,step,float(np.linalg.norm(test['defect'])),float(np.max(abs(zz)))])
+                  return ang,h,fixed,hist
+          
+          def report(chart,t,ang,h):
+              chart.phase(t);g=chart.compute(ang,h)
+              d=g['defect'];peak=1e6*k.spectrum(d);i=int(np.argmax(peak))
+              th,q=np.unravel_index(i,chart.P.shape[:2])
+              return dict(t=float(t),ppm=float(peak[i]),original=float(chart.old),
+                  peak_theta=float(chart.theta[th]),peak_q=float(chart.q[q]),area_ppm=float(1.e6*abs(g['area']-1).max()),
+                  cr=float(np.max(abs(g['cr']))),signed_direction_area=float(g['area'].min()),
+                  min_relative_radial_det=float((g['det']/(chart.g[...,0]*chart.g[...,2]-chart.g[...,1]**2).ravel()).min()),
+                  xyz_departure=float(np.linalg.norm(g['xyz']-chart.P,axis=-1).max()),
+                  mark_error=float(np.linalg.norm(g['xyz'][-1,0]-chart.P[-1,0])))
+          
+          def run(level):
+              global modes
+              radial,modes,nt=(4,10,9) if level==0 else (6,16,13)
+              phases=np.linspace(0,1,nt)
+              def nodes(n):
+                  a=np.linspace(.001,w.axis.join,n)
+                  b=np.linspace(w.axis.join,np.pi/2,n+1)[1:]
+                  return np.r_[a,b]
+              fit=Chart(nodes(25 if not level else 32),52 if not level else 72,radial,modes)
+              zz=[];hh=[]
+              for t in phases:
+                  try:ang,h,fs,hist=fit.fit(t,bool(level))
+                  except ArithmeticError as e:
+                      record('geometric-guard',t=t,reason=str(e));break
+                  if t==0.:
+                      ang.fill(0.);h.fill(0.)
+                  zz.append(ang);hh.append(h)
+                  record('fit',fixed_ppm=float(1e6*k.spectrum(fs['defect']).max()),history=hist,**report(fit,t,ang,h))
+              np.savez_compressed('spherical-chart.npz',times=phases[:len(zz)],angles=zz,radius=hh,m=modes,nrad=radial)
+              if len(zz)!=nt:return
+              sa=CubicSpline(phases,zz,bc_type='natural',axis=0);sr=CubicSpline(phases,hh,bc_type='natural',axis=0)
+              for nr,nq,ncheck in ((42,112,2*nt-1),(61,148,3*nt-2)):
+                  grid=Chart(nodes(nr),nq,radial,modes)
+                  for t in np.linspace(0,1,ncheck):
+                      try:r=report(grid,t,sa(t),sr(t))
+                      except ArithmeticError as e:
+                          record('check-guard',grid=[nr,nq],t=t,reason=str(e));continue
+                      record('check',grid=[nr,nq],**r)
+          
+              # Independent Cartesian differences include both old and new fields.
+              # The rim/waist and poles keep the declared geometric symmetry, so take
+              # interior points in each patch and approach the two boundaries separately.
+              step=8.e-5
+              theta=np.r_[np.linspace(.001,w.axis.join-.0003,28),np.linspace(w.axis.join+.0003,np.pi/2-.0003,43)]
+              nq=104
+              for t in (0.,.25,.5,.75,1.):
+                  allJ=[];origJ=[]
+                  for dir in (-2,-1,0,1,2):
+                      G=Chart(theta+dir*step,nq,radial,modes);G.phase(t)
+                      try:Z=G.compute(sa(t),sr(t))
+                      except ArithmeticError as e:
+                          record('derivative-guard',t=t,reason=str(e));break
+                      allJ.append(Z['xyz']);origJ.append(G.P)
+                      if dir==0:
+                          raw=G.ref_theta;pointwise=Z['defect'].copy()
+                  if len(allJ)!=5:continue
+                  for target,arr in [('reconstructed',allJ),('starting',origJ)]:
+                      p=arr[2];du=(arr[0]-8*arr[1]+8*arr[3]-arr[4])/(12*step)
+                      duu=(-arr[0]+16*arr[1]-30*arr[2]+16*arr[3]-arr[4])/(12*step**2)
+                      freq=np.fft.fftfreq(nq,1/nq)[None,:,None]
+                      deriv=lambda a,p:np.fft.ifft(np.fft.fft(a,axis=1)*(1j*freq)**p,axis=1).real
+                      dq=deriv(p,1);mix=deriv(du,1);qq=deriv(p,2)
+                      J=np.stack((p,du,dq,duu,mix,qq),-2)
+                      rr,cc,n,_=w.phys(J,raw)
+                      signed=k.dot(p,n)
+                      if np.median(signed)<0:n=-n
+                      op=1e6*k.spectrum(rr)
+                      # Cylindrical x has reversed orientation relative to material theta.
+                      # Orthogonal conjugation keeps the two eigenvalues and operator norm unchanged.
+                      re=1e6*k.spectrum(pointwise).reshape(op.shape)
+                      record('cartesian-read',t=t,field=target,
+                          actual_gram_ppm=float(op.max()),operator_comparison_ppm=float(abs(op-re).max()) if target=='reconstructed' else 0.,
+                          sampled_abs_curvature=float(cc.max()),min_support=float(k.dot(p,n).min()),
+                          min_inward_weighted_support=float(k.dot((p-.33055*n)*np.array([1.,1.,.12]),n).min()),
+                          max_radius=float(k.norm(p).max()))
+          
+          if __name__=="__main__":
+              import recover_cap as disk
+              pr.parents=[[16528661007,"5ee1399478ecc0c46de4f8015d30be17c42d5b2e3c0578e37a88478a78430efa"],[16528416648,"eb50233ea36aa09f90ca2f561bf2f144c597ad9cd6902c77555887e6162df25e"],[16527098218,"72bdd9ea656c554620934673138f01f3dea1e117760568c34deb1fef768a9850"],[16528385831,"f4741ab6ae56329f3b7f59c745db587d44edaa69dfa73ee7ccb68c7bd0a9cba2"]]
+              pr.seedclock=pr.setup()
+              src=np.load('integrated.npz',allow_pickle=False)
+              disk.knots=src['times'];disk.ctrl=src['coeff'];disk.radial=int(src['rad']);disk.mmax=int(src['m'])
+              ledger=[]
+              run(int(os.environ['LEVEL']))
+          CHART_SOURCE
+          rm -f spherical-chart.npz spherical-chart.json
+          python -u global_chart.py
+          wc -c global_chart.py spherical-chart.npz spherical-chart.json
+          sha256sum global_chart.py spherical-chart.npz spherical-chart.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: closed-conformal-radii-${{ matrix.level }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/weave/global_chart.py
+            ${{ runner.temp }}/weave/spherical-chart.npz
+            ${{ runner.temp }}/weave/spherical-chart.json
