@@ -54,3 +54,18 @@ On the same input where the earlier minimum was .99998324, five clocks in the ne
 A further 27 accepted steps failed independent reconstruction in the global support positivity test during the fresh four-target solve. This check cannot distinguish a poor uncorrected representative from an infeasible actual root. The independent next physical computation uses the returned **first** stage and the [interior area moments](../results/R940-harmonic-coordinate-area-moments-test-the-complete-disk-including-its-conformal-scale.md). The four root coordinates can be recentered before an independent check by subtracting their temporal spline projection from the correction and adding that same physical combination to the raw coefficients.
 
 Archive 16511561271 SHA-256 84aba2922232d9d1659dc6234b5c056426c917853c936d9e8540c3fd7f60190b, `energy-support-0.npz` and `shape-live.npz` SHA-256 cb181fdbc256684d95324a20c2e9984d65e8ba83592267f595ae0db048af2dd8 and 70cdb2ebdc1601cd33ad7adf9e734df6b54dcdaa0b8976b0b31c9cfac7b76b1f.
+
+## Complete chart reconstruction from the third harmonic shape
+
+The [larger conformal solve](https://github.com/Rogerhu12/math-research-public/blob/a1ff065a9de3fbe144ea3a8637620227595fea1c/topics/visible-flex-new-mechanism/scripts/r940_solve_a_regular_logarithmic_disk_chart_and_a_shared_scalar_density_on_the_four_root_physical_cap.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/a1ff065a9de3fbe144ea3a8637620227595fea1c/topics/visible-flex-new-mechanism/computations/20261211-common-scalar-density-and-logarithmic-disk-on-the-four-constraint-physical-sphere.json) in run 48761729053 uses the actual third harmonic physical result, extending the two spatial coordinate fields to twenty nonconstant angular modes. The initial chart comes from the linear weighted Cauchy–Riemann problem on those physical disks followed by the common area and length fit. Both charts, all physical shape controls and the common scalar density then change in the joint solve. The four physical corrections follow its changing targets. After the independent spline extension changed the estimate of the original minimum to .993664, a recovery of the complete interior metric from the same input cannot be inferred from the earlier near-one estimate.
+
+After 34 and 59 accepted steps the nine-clock diagnostics are
+
+| stage | full relative error | max principal ratio | max nesting ratio | initial radius | least relative Jacobian | same-radius floor |
+|---|---:|---:|---:|---:|---:|---:|
+| 0 | .16664145 | 1.59176410 | 1.07657205 | 1.48413256 | .92646088 | .12199704 |
+| 1 | .04994521 | 1.04172417 | .98355470 | 1.48504238 | .96580368 | .04380939 |
+
+At the final stage the limiting sampled pair has common material radius .62088633483, upper witness $(t,a,u)=(0,.42290670,.22782992)$ and lower $(.125,1.38955060,.17965263)$. The independent inversion discrepancy was below $3.34\,10^{-16}$. The single-site conformality floor is .03214105. The sampled scale window at the paired threshold accepts meridian length 2.29116084 and normalized area 1.89811916, the latter within $[1.88586319,1.91023800]$. The inferred .04380939 floor is for the current shape and chart and cannot be removed by changing their scalar common density alone. Neither the principal bound nor the fixed global metric has been recovered.
+
+Archive 16513494034 SHA-256 01e7c09fab72a3b307890a50acaaa9c244b4f4de228ee5ccdb4b5d4a0bd515bf, `conformal-0.npz` and `conformal-1.npz` SHA-256 bf3c2387fad28db1abe1569a0cb324a7d6c04b7d7cdd518383ea748a29839513 and ec39e20c360526fffbba6390a8f931a4f31943a809f9f2393d98c500b9c2f0c6.
