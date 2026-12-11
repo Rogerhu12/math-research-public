@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-two-simultaneous-characters-without-any-restriction-on-the-actual-cartan-field**](results/R2119-two-simultaneous-characters-without-any-restriction-on-the-actual-cartan-field.md) 已证明。对 p≡7 mod 12 或 p≡9 mod 16 且表列 Bernoulli 数模 p 非零的原点，同时取两个有极点修正的特征。允许实际二次域任意变化和所有迹零标记。若 N=⌊p^{1/11}⌋ 且 1≤t≤N/100，全部 t 个未达二层的极点元组必须满足相对密度 ≤p^{−N/32} 的同一条件，q≡±1 任意混合。
+
+消除指定 Bernoulli 数限制，并排除确实通过这些条件的一条原曲线。
+
 [**R2119-simultaneous-detection-for-each-small-cartan-discriminant-and-separation-of-the-exceptions**](results/R2119-simultaneous-detection-for-each-small-cartan-discriminant-and-separation-of-the-exceptions.md) 已证明。p≡3 mod 4、0<η≤1，在与 (·/p) 相扭的较小导子 ≤p^{1−η} 时逐域保证 p^{1−η/4} 以下至少 ⌊p^{η/7}⌋ 个同时分裂的中间指标检测素数。少量一层极点的全部实际域共用密度 ≤p^{−η⌊p^{η/7}⌋/8} 的条件。检测极少的任意固定偶数个域之积，在上述扭转下导子只能为一或 >p^{3/2−η}。
 
 处理没有小判别式上界的单一实际域，以及确实处于稀少元组中的原点。
