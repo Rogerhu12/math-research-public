@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: c1c357b3182d9935bb75030cea36d6a01b257cb3
+Latest README comparison: 75b7f6e7ffbce7c70f2595a952944675a82b3ef7
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/d5b6034d852ae482a183f6ecc5c6241b00c1925c/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -31,3 +31,5 @@ Latest README comparison: c1c357b3182d9935bb75030cea36d6a01b257cb3
 [R1719](results/R1719-inward-balls-of-two-aligned-saddle-caps-force-a-larger-diameter.md) proves that two aligned saddle caps of radius 0.60 require total diameter above 1.80 if reach is at least one tenth of the diameter. Their eight-point witness is 0.36. The quarter-staggered placement has a separate positive cross-disk estimate.
 
 [R1720](notes/R1720-full-waist-and-mixed-polar-boundary.md) supplements R1712 with the actual macroscopic waist and cap solves, the material turning-angle curvature interpolation and frozen-state differential audits.
+
+[R1721](results/R1721-a-proportional-tube-test-for-the-three-arms-with-the-full-lower-disk.md) excludes closed continuations of the original moving disk of R1709 with the actual reach requirement of one tenth of the initial diameter, for every diameter and genus. Uses six whole-body support directions and propagation of possible adjacent normal intervals.

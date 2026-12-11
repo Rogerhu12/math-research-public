@@ -260,3 +260,5 @@
 - [R1719](results/R1719-inward-balls-of-two-aligned-saddle-caps-force-a-larger-diameter.md) proves that two aligned saddle caps of radius 0.60 require total diameter above 1.80 if reach is at least one tenth of the diameter. Their eight-point witness is 0.36. The quarter-staggered placement has a separate positive cross-disk estimate.
 
 - [R1720](notes/R1720-full-waist-and-mixed-polar-boundary.md) supplements R1712 with the actual macroscopic waist and cap solves, the material turning-angle curvature interpolation and frozen-state differential audits.
+
+- [R1721](results/R1721-a-proportional-tube-test-for-the-three-arms-with-the-full-lower-disk.md) excludes closed continuations of the original moving disk of R1709 with the actual reach requirement of one tenth of the initial diameter, for every diameter and genus. Uses six whole-body support directions and propagation of possible adjacent normal intervals.
