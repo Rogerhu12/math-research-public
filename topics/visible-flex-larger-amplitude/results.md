@@ -401,3 +401,5 @@
 - [R1916](results/R1916-whole-reach-excludes-the-second-nearly-circular-physical-receiver.md) The original marked near-circle at the second cut requires more than twelve percent longitudinal stretch if the full prescribed reach is maintained.
 
 - [R2031](results/R2031-developing-the-whole-resonant-hemisphere-from-its-actual-pole-with-a-material-scalar.md) develops all four saved resonant phases in their true cap and shoulder charts and records the transverse errors against one fixed initial metric.
+
+- [R2033](results/R2033-prescribing-a-full-interior-isometric-patch-with-absolute-pose-inside-each-moving-panel.md) Two centre controls extend through the singular characteristic seams. They can prescribe a whole nearby isometric patch including its absolute pose on each panel while restoring the outgoing arms and retaining the same network metric.

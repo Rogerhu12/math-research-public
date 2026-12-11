@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 55a2c46ac45c6ba8a1c6fa792ca831d5f246397d
+Latest README comparison: 5a22cef3d3c724d5bfc7c4cb8e3f274288f44f0f
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/e7d9f45901f57c890605cf007ad51404a3d5aef7/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -23,3 +23,5 @@ Latest README comparison: 55a2c46ac45c6ba8a1c6fa792ca831d5f246397d
 [R1916](results/R1916-whole-reach-excludes-the-second-nearly-circular-physical-receiver.md) The original marked near-circle at the second cut requires more than twelve percent longitudinal stretch if the full prescribed reach is maintained.
 
 [R2031](results/R2031-developing-the-whole-resonant-hemisphere-from-its-actual-pole-with-a-material-scalar.md) develops all four saved resonant phases in their true cap and shoulder charts and records the transverse errors against one fixed initial metric.
+
+[R2033](results/R2033-prescribing-a-full-interior-isometric-patch-with-absolute-pose-inside-each-moving-panel.md) Two centre controls extend through the singular characteristic seams. They can prescribe a whole nearby isometric patch including its absolute pose on each panel while restoring the outgoing arms and retaining the same network metric.
