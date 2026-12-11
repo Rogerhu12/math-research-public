@@ -78,6 +78,11 @@ def directions(K,t,B,L,first,frame,blend):
         else:
             value,price=blend.step(raw,first,metric);stats.append(price)
             modes.append(np.rint(DEN*spline.filter_sites(value.reshape(*SH,3))).astype(np.int64))
+    if t==0.:
+        modes.append(np.zeros_like(K,dtype=np.int64));stats.append(None)
+    else:
+        value,price=blend.two_fields(raw,first,frame);stats.append(price)
+        modes.append(np.rint(DEN*spline.filter_sites(value.reshape(*SH,3))).astype(np.int64))
     return modes,stats
 
 
@@ -113,7 +118,7 @@ def main():
     tk=np.unique(np.r_[W.raw[1],clock,cfg[:,0],np.clip(cfg[:,0]-cfg[:,4],0,1),np.clip(cfg[:,0]+cfg[:,4],0,1)])
     q=points(SH);base=sampled(q);B=geom.Basis(q,*SH,2);L=np.linalg.cholesky(ref.at(q))
     shape=(len(tk),*SH,3);basefile=Path('work_quintic_coefficients.i4');K=np.memmap(basefile,mode='w+',dtype='<i4',shape=shape)
-    V=np.memmap('work_quintic_primitive_fields.i4',mode='w+',dtype='<i4',shape=(5,*shape))
+    V=np.memmap('work_quintic_primitive_fields.i4',mode='w+',dtype='<i4',shape=(6,*shape))
     blend=SheetBlend(SH);sheet_stats=[]
     for j,t in enumerate(tk):
         X=base(float(t))[:,0].reshape(*SH,3)
@@ -127,7 +132,7 @@ def main():
             if abs(u).max()>=2**31:raise ArithmeticError('world increment range')
             V[a,j]=u
     K.flush();V.flush();cert.DEN=16*DEN
-    choices=[(-1,0)]+[(a,h) for a in range(3) for h in (16,8,4,2,1)]+[(a,h) for a in (3,4) for h in (12,4,1)]
+    choices=[(-1,0)]+[(a,h) for a in range(3) for h in (16,8,4,2,1)]+[(a,h) for a in (3,4,5) for h in (12,4,1)]
     def coef(stage,j):
         a,h=choices[stage];v=16*K[j].astype(np.int64)
         return v if a<0 else v+h*V[a,j].astype(np.int64)

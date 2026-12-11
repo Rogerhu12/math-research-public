@@ -67,3 +67,50 @@ class SheetBlend:
         w=self.integrate(weight,a,norm,desired)
         return w[:,None]*d,dict(rank_one_identity_error=paid,gradient_inactive=int((~regular).sum()),
              maximum_pointwise_floor=float(np.max(np.where(regular,abs(e[:,1]-1.),np.max(abs(e-1.),axis=1)))),blend_range=[float(w.min()),float(w.max())])
+
+
+    def two_fields(self,raw,first,L):
+        """Complete the Gram in a moving world plane, then integrate both scalar gradients."""
+        F=raw[:,0];F0=first[:,0]
+        u,_,vh=np.linalg.svd((F0-F0.mean(0)).T@(F-F.mean(0)))
+        rot=(u*np.array([1.,1.,1. if np.linalg.det(u@vh)>0 else -1.]))@vh
+        d=(F0-F0.mean(0))@rot+F.mean(0)-F
+        T=np.linalg.solve(L,raw[:,1:3])
+        U=np.linalg.solve(L,first[:,1:3]@rot-raw[:,1:3])
+        ev,vec=np.linalg.eigh(T@T.swapaxes(1,2));deficit=np.max(abs(ev-1.),axis=1)
+        ix=np.argmax(abs(ev-1.),axis=1)
+        force=np.einsum('nij,ni->nj',T,vec[np.arange(len(T)),:,ix])
+        weight=.2+(deficit/max(float(max(deficit)),1.e-8))**4
+        axes=np.linalg.eigh(force.T@((deficit**4)[:,None]*force))[1]
+        e=axes[:,-1];de=d@e;dperp=d-de[:,None]*e
+        dist=np.linalg.norm(dperp,axis=1);good=dist>1e-9
+        v=dperp/np.maximum(1e-30,dist)[:,None];cross=np.cross(e,v)
+        amplitude=np.zeros(len(T));best=np.full(len(T),np.inf)
+        for a in (-.2,0.,.2,.4,.65):
+            X=T+a*U;q=(X@cross[:,:,None])[:,:,0];m=np.sum(q*q,axis=1)
+            # Two adjustable directional gradients complete any positive semidefinite residual of rank at most two.
+            floor=np.maximum(0.,m-1.)
+            b=X-(X@e)[:,:,None]*e
+            if not good.all():
+                e1=np.linalg.eigvalsh(b[~good]@b[~good].swapaxes(1,2));floor[~good]=abs(e1[:,1]-1.)
+            cost=floor+.02*abs(a);use=cost<best;amplitude[use]=a;best[use]=cost[use]
+        X=T+amplitude[:,None,None]*U;q=(X@cross[:,:,None])[:,:,0]
+        m=np.sum(q*q,axis=1);c=np.maximum(1.,m)
+        S=c[:,None,None]*np.eye(2)-q[:,:,None]*q[:,None,:]
+        val,vec=np.linalg.eigh(S);C=(vec*np.sqrt(np.maximum(0.,val))[:,None,:])@vec.swapaxes(1,2)
+        B=np.stack((X@e,(X@v[:,:,None])[:,:,0]),axis=-1)
+        left,_,right=np.linalg.svd(C@B);goal=C@(left@right)
+        error=float(np.max(abs(goal@goal.swapaxes(1,2)-S)))
+        if error>3.e-9:raise ArithmeticError(('two independent physical load directions',error))
+        desired=(L@(goal[:,:,1]-B[:,:,1])[:,:,None]).squeeze(-1);desired[~good]=0.
+        a=self.integrate(weight,amplitude,dist,desired)
+        da=self.grad(a.reshape(self.shape)).reshape(-1,2)
+        X=T+a[:,None,None]*U+np.linalg.solve(L,da[:,:,None])*d[:,None,:]
+        along=X@e;P=X-along[:,:,None]*e
+        ev,V=np.linalg.eigh(P@P.swapaxes(1,2))
+        z=np.sqrt(np.maximum(0.,ev[:,1]-ev[:,0]))[:,None]*V[:,:,0]
+        z*=np.where(np.sum(z*along,axis=1)<0.,-1.,1.)[:,None]
+        desired=(L@(z-along)[:,:,None]).squeeze(-1)
+        b=self.integrate(weight,np.zeros(len(F)),np.ones(len(F)),desired)
+        return a[:,None]*d+b[:,None]*e,dict(grads=2,axis=e.tolist(),two_line_rank_loss=int((~good).sum()),
+            pointwise_factor_error=error,actual_peak_before_second_periodic_solve=float(np.max(abs(ev[:,1]-1.))))
