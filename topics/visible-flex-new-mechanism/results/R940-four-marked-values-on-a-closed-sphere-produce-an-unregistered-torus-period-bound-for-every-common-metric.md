@@ -123,3 +123,24 @@ Rational recovery of the input coordinates and 192-bit directed evaluation gave 
 For (c=1379/1000), the column estimate and (\lambda_{\min}(U_1)\ge \det(U_1)/\operatorname{tr}(U_1)) discard any integer matrix with an entry of absolute value at least 21. Each of the remaining 8,168 unimodular matrices has a negative principal diagonal or a negative determinant in (c\det(U_1)U_0-M^\top U_1M). Thus (c) is excluded, giving the error threshold stated above.
 
 [Directed integrals, exact intersection checks and exhaustive lattice comparison](https://github.com/Rogerhu12/math-research-public/actions/runs/48745115001/artifacts/16499309548). [Source](../scripts/r940_enclose_the_two_admissible_period_forms_on_the_literal_marked_polyhedral_spheres.py).
+
+
+## The four-label obstruction on the actual smooth, equal-moment spheres
+
+For the certified equal-area, equal-total-mean-curvature movie, retaining only labels 0, 3, 4 and 9 between the initial and middle smooth surfaces forces a full common-metric error **greater than .2182999117**. All other material points may be freely registered, and either orientation is allowed.
+
+Here is the transfer used to evaluate the continuum energies. Suppose an oriented triangle has three true vertices \(V_i\) on a coherent outward-oriented sphere of reach \(r\), and maximum edge \(h<r\). An affine point \(x=\sum b_iV_i\) has a unique foot \(y\) and \(x=y+sN_y\). The two tangent balls at \(y\) give
+\[
+ 2r|s|\le\sum b_i |V_i-y|^2=s^2+\sum_{i<j}b_ib_j|V_i-V_j|^2\le s^2+h^2/3 .
+\]
+Since \(|s|<r\), its upper bound is \(d_T=r-\sqrt{r^2-h^2/3}\). Some vertex lies within \(h/\sqrt3\) of \(x\). Opposite-side normal balls at any two surface points have disjoint interiors. Squaring their two center-separation inequalities and adding gives \(|N_y-N_v|\le |y-v|/r\). Thus the face-normal angle to \(N_y\) is at most the maximum of its three vertex angles plus \(2\arcsin((h/\sqrt3+d_T)/(2r))\). Write this bound as \(\theta\). When \(\theta<\pi/2\), normal projection has singular values between \(\cos\theta/(1+d_T/r)\) and \(1/(1-d_T/r)\). The ratio of these bounds controls each Dirichlet energy in dimension two.
+
+The implementation separately encloses the difference of the two true triangle edge columns from their saved dyadic counterparts. Let its operator norm divided by the least dyadic column-matrix singular value be at most \(\zeta<1\). The affine triangle change costs an additional energy factor \((1+\zeta)/(1-\zeta)\) and the face-normal angle changes by at most \(\arcsin(\zeta/(1-\zeta))\). In the edge difference the same enclosed scale and signed offset multiply the raw physical edge and the raw normal difference, respectively. This preserves the correlation of the two endpoints.
+
+Global degree is checked on the parameter-direction mesh using one generic ray with strictly decided face inequalities. Every actual physical face is radially homotopic to its parameter face: each of its three vertices has positive dot product exceeding \(d_T\) with each of the three parameter vertices. Normal projection has the same radial degree. It preserves orientation in the open faces. Along an edge adjacent sectors lie on opposite sides, and at any vertex the nondegenerate, positively oriented tangent wedges have positive integral winding number. The map is locally of positive degree and the total degree is one, so it is a homeomorphism with the designated vertices fixed. This comparison lifts to both double covers.
+
+The 20,490 initial faces and 20,492 middle faces give complete energy factors below **1.039363384** and **1.036862983**. The checked degree was one for each. The covered meshes had 40,980 and 40,984 triangles; their integer primitives each had intersection one. For the two directed trial matrices \(P_i\) and transfer factors \(C_i\), the true smooth minimizers satisfy \(P_i/(C_i\det P_i)\preceq H_i\preceq C_iP_i\). Bounding the columns first by their quadratic norms and then examining every remaining unimodular pair excludes \(c=1.558526\). The stated error follows from \((c-1)/(c+1)\). The radius used for projection was .758, within the independent certified all-time .773 tube of this particular movie.
+
+The two-label distance test for labels 1 and 2 is stronger for that different correspondence. The four-label result above rules out retaining a separate set of marked values even after freeing those two trajectories. In the successor shape construction the old ten trajectories are released, and the reciprocal-radius coefficients themselves are allowed to change the positive Gauss mass.
+
+[Directed smooth transfer and lattice proof](https://github.com/Rogerhu12/math-research-public/actions/runs/48757628713/artifacts/16507537426). Archive SHA-256 d0dc0e8fe9c777e0de28e7a7426bd769cf67b57d11cd09e9d0e5af6aa300de34.

@@ -466,3 +466,5 @@
 - [改变终形并释放纵向材图的四中心环面](results/R940-real-chords-of-each-torus-section-give-several-hull-preserving-world-directions-and-a-genuinely-variable-induced-initial-metric.md#the-transverse-transition-regions-determine-the-measured-upper-strain) 在563时、15327材点的两件独立复价中，上谱误为.94015和.93353，均高于原.89451，保留原物。
 
 - [全时双积分＋法管＋双宏、两标与无标内禀障碍](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-smooth-closed-saddle-movie-with-two-exact-integrals-a-uniform-tube-and-a-strict-intrinsic-obstruction)。新闭球全时reach≥.773、D₀<7.621662、δE>.06290998、同末两号>2.67118426/2.52817923；两标跨时距严格迫误>.66362860，任重标初半正K总量亦严格分离。更改物理U及真实标径。
+
+- [真光滑平行球上四标的全整数基能量门](results/R940-four-marked-values-on-a-closed-sphere-produce-an-unregistered-torus-period-bound-for-every-common-metric.md#the-four-label-obstruction-on-the-actual-smooth-equal-moment-spheres)。仅保0/3/4/9四个初半标就严格迫共同度量误>.2182999117；两整盘真法投影因子≤1.039364/1.036863。新物改U使正曲率质量可调并释放十标轨迹。
