@@ -271,3 +271,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.504.** [The actual marked elliptic curves at level six and the CM poles of the normalization](results/R57-504.md). 有理标记在六级对应两条定义在 Q(√73) 的共轭非复乘曲线，二次同源与其共轭的复合为 −2。归一化函数的极点则在原覆盖上给判别式 −384 的复乘点。
 
 - **R57.505.** [Simultaneous supersingularity at the actual mark with unbounded inert study primes](results/R57-505.md). 细化 Elkies 的符号论证，取实循环商并保留奇剩余次数。得到无穷多个 q≡23 mod 24，原两曲线、标记的全部提升和极点均超奇异。q−1 必有奇数次出现的惰性素因子，所有惰性素因子可同时超过任意给定界。
+
+- **R57.506.** [The marked projective three-division field and two independent points on its cubic branch](results/R57-506.md). 三分点其余三条线按二次同源下降，得到三次域和导子二的环类三次特征。最直接的自张量恰含一份 E219，但另一分量含两个独立点。E219 在三次域秩至少四，两曲线通常 Ш 的迹零部分在所有 p>3 各深度同构。
