@@ -273,3 +273,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.505.** [Simultaneous supersingularity at the actual mark with unbounded inert study primes](results/R57-505.md). 细化 Elkies 的符号论证，取实循环商并保留奇剩余次数。得到无穷多个 q≡23 mod 24，原两曲线、标记的全部提升和极点均超奇异。q−1 必有奇数次出现的惰性素因子，所有惰性素因子可同时超过任意给定界。
 
 - **R57.506.** [The marked projective three-division field and two independent points on its cubic branch](results/R57-506.md). 三分点其余三条线按二次同源下降，得到三次域和导子二的环类三次特征。最直接的自张量恰含一份 E219，但另一分量含两个独立点。E219 在三次域秩至少四，两曲线通常 Ш 的迹零部分在所有 p>3 各深度同构。
+
+- **R57.507.** [A marked order-twelve replacement with a rigorously nonzero complementary Rankin factor](results/R57-507.md). 对标记三次特征乘亏格特征后取平方根，自张量中仍有唯一 E219。用 Hecke 函数方程、两条积分和整数包围证明额外中心值在 1.84 与 1.88 之间，符号也由积分确定。
