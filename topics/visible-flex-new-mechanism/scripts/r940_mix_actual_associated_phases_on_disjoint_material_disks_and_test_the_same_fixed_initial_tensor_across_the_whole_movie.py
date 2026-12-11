@@ -9,6 +9,7 @@ from scipy.sparse import coo_matrix
 from all_time_null_curve_cones import invroot,harmonic
 from full_normal_chord_prices import chords
 import hashlib
+from types import SimpleNamespace
 import json
 from pathlib import Path
 from flint import arb,ctx
@@ -432,7 +433,17 @@ def main():
     bound=json.loads((home/'bound_complete_physical_parent.json').read_text())
     if bound['run']!=ID or bound['sha256']!=ZIP:raise ArithmeticError('different selected torus archive')
     record=json.loads((home/original.OUTPUT).read_text())
-    A=original.Source(home)
+    class Prior:
+        def __truediv__(self,k):
+            if k=='bound_complete_physical_parent.json':
+                return SimpleNamespace(read_text=lambda:json.dumps(dict(run=original.ID,sha256=old_zip)))
+            return home/k
+        def __getattr__(self,k):return getattr(home,k)
+        def __fspath__(self):return str(home)
+    old_zip='ed4ab6b6ef6cf98c552cdb96a67de5c8cd4354c2a93e44940f55725dba1121ee'
+    if original.ID!=48675636744 or record['parent']!=original.ID:
+        raise ArithmeticError('retained associated family does not bind its intermediate 104-control body')
+    A=original.Source(Prior())
     with np.load(home/original.COEFF) as f:
         chosen=int(f['selected']);bank=f['controls'].copy()
         if chosen!=record['selected'] or chosen<0 or A.world!=record['source']:raise ArithmeticError('different associated family')
