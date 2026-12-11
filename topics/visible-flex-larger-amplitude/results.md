@@ -185,3 +185,5 @@
 - [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) One redesigned initial metric, material sphere and time interval give independent peaks .737379353, .005937812, .002607810 ppm. The three space-time refinements do not yet reach solver tolerance.
 
 - [R2020](results/R2020-a-two-sided-trace-problem-for-the-balanced-outer-shoulder.md) The actual inner Cauchy and outer polar cap tensors give two material boundary rows for the mixed annulus. Their discrepancies bound physical seam frame and position mismatch without an exponential factor.
+
+- [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) The exact R2142 fine movie has initial diameter below 3.30795 and both macro witnesses. All original normal cones retain positive support. Its tube follows if the actual regularity and principal-curvature test pass.
