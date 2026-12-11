@@ -482,3 +482,5 @@
 - [三积分球各时按真实有号焦与支撑改形](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#every-section-changes-at-its-own-signed-focal-and-support-contacts)。192步后33时两签过、谱[.17378,5.62483]，凸焦预算.77948仍少.01947。
 
 - [Two-world quarter torus, five marked energies and the continuous normal tests](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md#full-period-and-continuous-geometry-checks-on-the-combined-quarter-step).
+
+- R940 已证明 [单点二喷极小应力](results/R940-a-strict-pointwise-second-jet-suffices-for-the-stress-test-even-with-dense-active-curvature-constraints.md) 图Hessian受界的C¹,¹极小，即使周围稠密触界，在梯度可微且二喷严格的单点仍有S半正定。圆环上这些点稠密即得零缺陷，正缺陷迫某开集几乎处处触界。另缺排触界、正则提升及真管。
