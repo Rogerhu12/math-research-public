@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-a-total-slope-bound-for-all-embeddings-over-a-fixed-fundamental-type**](results/R2119-a-total-slope-bound-for-all-embeddings-over-a-fixed-fundamental-type.md) 已证明。固定基本型的一个二进嵌入，对全部分裂 Eisenstein 新形式及其上方嵌入同时求和。各嵌入取所有 Frobenius 固定标记的最小斜率赋值 b 截至一，则 Σ(1−b)≤1。故每个轨道的平均 b 至少为 1−1/[F:E]。任一单位斜率迫使恰一个分裂提升且没有反号提升。
+
+若系数域就是型域，平均不等式本身允许单位斜率。即使大量斜率整除，也需把正则系数和全局方向结合起来排除有理点。
+
 [**R2119-multiplicity-one-at-the-dyadic-ramified-cm-system-with-binary-level**](results/R2119-multiplicity-one-at-the-dyadic-ramified-cm-system-with-binary-level.md) 已证明。在 Q(√−2) 诱导的基本型二进系统上，非分裂正规化子加二级的雅可比簇 Tate 格在好 Hecke 代数上自由秩二。排除旧部后用满射影层的图留数及两种有限环面的不变量比较，约化到一个尖点的首个系数。负号商的每条 p 惯性线因而在对应整代数上自由秩一。
 
 乘一性只给出整格的结构，还需要控制实际曲线映射在各个系数位上留下多少分歧点差。
