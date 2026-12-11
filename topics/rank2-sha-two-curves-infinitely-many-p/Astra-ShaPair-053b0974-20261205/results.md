@@ -415,3 +415,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.576.** [The original line survives all equal-degree CM pullback differences](results/R57-576.md). 两重固定同源差能在每个好导子给出整迹零原像。对原始截面则在任何范数 n 的升层，等次同源差张成空间与本征旧空间仅交于系数和零的超平面。单个升层向量与该空间距离至少为常数乘 n^(−ε)。
 
 - **R57.577.** [Exact inversion of the Gaussian array and a real cyclotomic unit](results/R57-577.md). 两个加性 Fourier 恒等式给 w(a)=符号乘 w((x−y)/(2da)) 的共轭。整模数族上取 137 行虚部、219 行实部作普通整数指数，所得实分圆单位在 l 处的约化阶恰等于原一次剩余类的加法阶，绝对对数高度为 O(l^(1/2+ε))。
+
+- **R57.578.** [An integral function of a Gaussian fraction and its exact distribution](results/R57-578.md). 循环数组延拓为只依赖约分后高斯分数的整值函数 W。在每个相容的分裂素元 π 上，π 倍映射的原像和为 π 的共轭乘 W(x) 加符号乘 πW(x/π̄)−符号乘 W(πx/π̄)，含重复素因子。用有限平坦核的迹整除清全部变动分母。
