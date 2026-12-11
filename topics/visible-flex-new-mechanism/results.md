@@ -400,3 +400,5 @@
 - R940 已证明 [十六块真补域](results/R940-sixteen-independently-signed-nonflat-additions-to-the-fixed-junction-roll-have-whole-time-normal-balls.md) 每块独立选正或负K，全时同g，最大新增深.66，12070时胞整域双球.907；仍余两条整边。
 
 - R940 已证明 [等轴高差测地腰](results/R940-a-sinusoidal-closed-geodesic-with-a-thick-analytic-belt-carries-the-full-amplitude-by-height-alone.md) 横轴等长，四阶转反射互换两盖，正K解析开带reach≥.215。极距≥.80时双号材幅≥.65，可容D₀≤2.15，尚需整单盖与异像。
+
+- R940 [四个真实关联盘的闭环改形](results/R940-real-spatial-mixtures-of-associated-phases-and-rotations-give-one-physical-torus-with-affine-finite-tensor-and-all-direction-curvature-cones.md)在584时把自身初g上峰从 .88371663 降至 .88371473，保原两材料标和正像差，独网三项几何比值均小于1。[整数全截面路径](results/R940-an-exact-bottleneck-recursion-selects-a-single-continuous-world-and-material-torus-from-the-actual-integer-time-knots.md)与[实际物理截面对齐后的全时间谱窗](results/R940-two-registered-physical-sections-give-an-exact-time-free-lower-tensor-window-for-their-rigidly-aligned-straight-motion.md)分别给出可直接重建的连续物形。
