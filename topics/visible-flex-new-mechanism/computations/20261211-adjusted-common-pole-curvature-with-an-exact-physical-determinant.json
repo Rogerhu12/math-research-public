@@ -76,7 +76,15 @@
     0.922357,
     0.082716,
     0.0039306,
-    0.917521
+    0.917521,
+    0.07040400000000001,
+    0.07040400000000001,
+    0.082716,
+    0.32109600000000005,
+    0.9797199999999999,
+    0.9797199999999999,
+    0.9797199999999999,
+    0.9797199999999999
   ],
   "xs": [
     0.0771484375,
@@ -124,7 +132,15 @@
     3.3759765625,
     3.1298828125,
     0.4609375,
-    1.837890625
+    1.837890625,
+    0.0126953125,
+    0.1298828125,
+    3.9384765625,
+    2.3740234375,
+    2.3798828125,
+    2.4970703125,
+    2.2509765625,
+    2.6259765625
   ],
   "focus": 0.957,
   "radius": 1.49,
@@ -140,9 +156,9 @@
   "motion": 0.0168,
   "sources": [
     {
-      "id": 16517860398,
-      "zip": "ce95c0e4e95afe74067dd4bbe7986c310ed9dbabb0ebda576fff73836b24ed31",
-      "sha": "f1d270eefd4bc349afac1a033cc16673cbd1be66cbd4461619ad90496e36967d",
+      "id": 16522244911,
+      "zip": "e6b9f1181f34be3316336797e66a579e33a86e9d253c0bac68178d3156e0c0e8",
+      "sha": "db0b49aae3f77f683d902ad74559e5e9ac50713c276c8c2be1ec11002ac52e52",
       "input": "annulus/compatible-pole-1.npz"
     }
   ],
@@ -162,15 +178,16 @@
   "anchors": [],
   "schedule": [
     {
-      "angles": 45,
+      "angles": 51,
       "off": [
-        0.118,
-        0.427,
-        0.816
+        0.071,
+        0.327,
+        0.558,
+        0.861
       ],
-      "offset": 0.147,
-      "steps": 19,
-      "mu": 0.0075,
+      "offset": 0.741,
+      "steps": 22,
+      "mu": 0.0017,
       "metric": 1,
       "excess": 0,
       "price": 2,
@@ -201,7 +218,7 @@
         "panels": 64,
         "angular": 16,
         "degree": 4,
-        "phase": 13
+        "phase": 7
       },
       "measure_clocks": [
         0,
@@ -211,29 +228,31 @@
         1
       ],
       "measure_price": [
-        430,
-        570,
-        806,
-        570
+        690,
+        160,
+        227,
+        160
       ],
-      "move_first": false
+      "move_first": false,
+      "boundary_price": 780
     },
     {
-      "angles": 61,
+      "angles": 67,
       "off": [
-        0.061,
-        0.326,
-        0.547,
-        0.913
+        0.033,
+        0.204,
+        0.521,
+        0.757,
+        0.968
       ],
-      "offset": 0.622,
-      "steps": 31,
-      "mu": 0.0049,
+      "offset": 0.267,
+      "steps": 32,
+      "mu": 0.003,
       "metric": 1,
       "excess": 0,
       "price": 2.7,
       "high": 41,
-      "goal": 0.015,
+      "goal": 0.0147,
       "sharp": 0.008,
       "anchor": 0,
       "bend": 410,
@@ -259,9 +278,9 @@
       "measure": {
         "order": 6,
         "panels": 128,
-        "angular": 20,
+        "angular": 24,
         "degree": 6,
-        "phase": 11
+        "phase": 4
       },
       "measure_clocks": [
         0,
@@ -271,12 +290,13 @@
         1
       ],
       "measure_price": [
-        760,
-        925,
-        1308,
-        925
+        1050,
+        320,
+        453,
+        320
       ],
-      "move_first": true
+      "move_first": true,
+      "boundary_price": 1460
     }
   ],
   "full": 22,
@@ -308,10 +328,10 @@
   "height": 16,
   "offset": 0.18,
   "modes": 9,
-  "pole_curvature": -0.11407730541168112,
+  "pole_curvature": -0.13935395474094026,
   "polar_fade": 48,
   "stability_area_price": 0,
-  "continuation": "Use the signed-curvature physical return with no new knot inserted in this branch. Compare its marked harmonic area and three conductivity measures over the whole disk with the actual initial surface. Include all four adjoint derivatives in the full physical fit, allowing the initial surface to move as well. Two grids independently solve for the harmonics at the input and both physical returns.",
+  "continuation": "Retain the actual last signed-curvature field. Solve two free Neumann conjugate equations with the outer loads integrated against the exact material circle trace. Evaluate signed boundary work, primal-dual residual, tolerance test at every pair of sampled times and the full harmonic measures. Continue all physical positions using implicit boundary trace responses, actual area moments, the relative material spectrum, shared signed pole jet and tube penalties.",
   "source_modes": 9,
   "source_radial": [
     0,
@@ -330,16 +350,16 @@
   "first_measure": {
     "order": 7,
     "panels": 128,
-    "angular": 24,
+    "angular": 28,
     "degree": 6,
-    "phase": 9
+    "phase": 10
   },
   "repeat_measure": {
     "order": 8,
     "panels": 256,
-    "angular": 32,
+    "angular": 40,
     "degree": 6,
-    "phase": 3,
+    "phase": 5,
     "split": 1
   }
 }
