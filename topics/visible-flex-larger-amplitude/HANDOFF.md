@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 484c3eff40fcdc313a83423142bedda930b7105c
+Latest README comparison: 1974ca11a708608f05069571253b124b900de6ae
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/d66360e2cc63d172e928a3edd94202f1be088caf/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -29,3 +29,5 @@ Latest README comparison: 484c3eff40fcdc313a83423142bedda930b7105c
 [R1873](results/R1873-the-common-area-tower-has-an-intrinsic-length-distortion-above-fifteen-percent.md) bounds an actual marked path in the R1865 common-area sphere by 7.67 against the terminal chord 8.885, forcing a length ratio above 1.15 under every free registration. A separate short-interval estimate excludes ratios through 1.001 on a larger class of initial geodesics.
 
 [R1898](results/R1898-a-variable-interior-curvature-bound-for-the-whole-balanced-disk.md) proves on the whole balanced polar metric that a true rim curvature bound 2.914 gives a whole-disk bound 3.014 and graph reach above .33134. The variable ceiling was certified in two charts through the pole. The rim hypothesis remains open.
+
+[R1902](results/R1902-integrated-closure-and-time-resolution-for-the-coupled-physical-disks.md) lifts the 22-step joint state with integrated closure control. The five-term time law reaches sampled shoulder errors .00317 and .00561 at one eighth, .00224 and .00243 halfway. One independent high-space run stalls at 21 steps. Both miss the metric.

@@ -149,3 +149,5 @@
 - [R1873](results/R1873-the-common-area-tower-has-an-intrinsic-length-distortion-above-fifteen-percent.md) bounds an actual marked path in the R1865 common-area sphere by 7.67 against the terminal chord 8.885, forcing a length ratio above 1.15 under every free registration. A separate short-interval estimate excludes ratios through 1.001 on a larger class of initial geodesics.
 
 - [R1898](results/R1898-a-variable-interior-curvature-bound-for-the-whole-balanced-disk.md) proves on the whole balanced polar metric that a true rim curvature bound 2.914 gives a whole-disk bound 3.014 and graph reach above .33134. The variable ceiling was certified in two charts through the pole. The rim hypothesis remains open.
+
+- [R1902](results/R1902-integrated-closure-and-time-resolution-for-the-coupled-physical-disks.md) lifts the 22-step joint state with integrated closure control. The five-term time law reaches sampled shoulder errors .00317 and .00561 at one eighth, .00224 and .00243 halfway. One independent high-space run stalls at 21 steps. Both miss the metric.
