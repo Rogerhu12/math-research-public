@@ -50,83 +50,60 @@
   ],
   "time_controls": [
     0,
-    0.25,
     0.5,
-    0.75,
     1
   ],
   "schedule": [
     {
-      "steps": 21,
-      "angles": 43,
+      "steps": 29,
+      "angles": 55,
       "off": [
-        0.023,
-        0.465,
-        0.832
+        0.071,
+        0.423,
+        0.823
       ],
       "shift": 0.257,
       "spec": 2.5,
-      "threshold": 0.012,
+      "threshold": 0.0035,
       "hinge": 0.005,
-      "price": 14.2,
+      "price": 20,
       "orient": 2.8,
-      "mu": 0.00024,
-      "bend": 2.35,
+      "mu": 0.0001,
+      "bend": 3.5,
       "focus": 0.964,
       "times": [
         0,
-        0.085,
-        0.158,
-        0.21153846153846154,
-        0.25,
-        0.343,
-        0.432,
         0.5,
-        0.612,
-        0.75,
-        0.8653846153846154,
-        0.924,
         1
       ]
     },
     {
-      "steps": 29,
-      "angles": 54,
+      "steps": 51,
+      "angles": 71,
       "off": [
-        0.044,
-        0.297,
-        0.613,
-        0.912
+        0.026,
+        0.246,
+        0.409,
+        0.669,
+        0.879
       ],
       "shift": 0.724,
       "spec": 2.5,
-      "threshold": 0.008,
+      "threshold": 0.0015,
       "hinge": 0.003,
-      "price": 14.2,
+      "price": 20,
       "orient": 3,
-      "mu": 0.000031,
-      "bend": 2.35,
+      "mu": 0.000004,
+      "bend": 4.2,
       "focus": 0.974,
       "times": [
         0,
-        0.058,
-        0.151,
-        0.21153846153846154,
-        0.25,
-        0.315,
-        0.413,
         0.5,
-        0.591,
-        0.677,
-        0.75,
-        0.811,
-        0.8653846153846154,
-        0.955,
         1
       ]
     }
   ],
-  "continuation": "Start with exactly the five-control physical fields, then lift the angular modes of a registered Cartesian vector field into the physical coefficient frame. Include both constant and linear time envelopes and remove the interpolating spline through their five time controls. The old fields and new time corrections are simultaneous unknowns. Train on interstitial clocks, both signs and both ends of the previously active clocks and actual focal leads. Retest the entire family independently.",
+  "continuation": "Continue the actual 100-step three-surface equation. Remove physical horizontal-axis reflections at the intermediate waist by all eight sine harmonics plus one free first cosine amplitude. Keep endpoint chord and image marking. Replace the common constant Gaussian waist determinant by a negative trigonometric exponential through ten angular waves in material coordinates. Include all its physical derivatives before comparing the entire disk.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -163,9 +140,9 @@
     0.0103,
     0.0361,
     3.118,
-    2.585828534889032,
-    3.017611,
-    2.69005
+    2.954765,
+    3.063096,
+    0.30408
   ],
   "ys": [
     0.069749,
@@ -196,12 +173,9 @@
     0.082601,
     0.0853,
     0.0887,
-    0.0026,
-    0.004,
-    0.0045,
-    0.126778,
-    0.200661,
-    0.960256
+    0.130018,
+    0.186189,
+    0.101736
   ],
   "outer": 1.4875,
   "speed_knots": [
@@ -224,10 +198,10 @@
   ],
   "sources": [
     {
+      "id": 16552596238,
+      "zip": "55253ce17df34d5801b4921f9c9c6e67c3726eda816f1280792fbf0918c70ce4",
       "input": "annulus/star-1.npz",
-      "id": 16554391663,
-      "zip": "bd0c25c31b8a14a1d7aeb90a28033a3478ce25b18057c1b2cb53b09d0fd6b21e",
-      "sha": "ecad0d4dcdabd024a54e1860ee3631d25b9e46885a55975cd25b2e5405edf976"
+      "sha": "cb4cb4ba32234fdfe5f1d021db31927a38550bf4b0c86c55afc86ee1a07d5a40"
     }
   ],
   "gap": 0.8988,
@@ -274,34 +248,34 @@
   "chunk": 380,
   "checks": [
     {
-      "angles": 139,
-      "shift": 0.219,
+      "angles": 145,
+      "shift": 0.377,
       "off": [
-        0.017,
-        0.158,
-        0.371,
-        0.563,
-        0.777,
-        0.912,
-        0.994
+        0.023,
+        0.167,
+        0.314,
+        0.476,
+        0.547,
+        0.708,
+        0.811,
+        0.962
       ],
-      "clocks": 37
+      "clocks": 3
     },
     {
-      "angles": 211,
-      "shift": 0.673,
+      "angles": 183,
+      "shift": 0.713,
       "off": [
-        0.011,
-        0.107,
-        0.295,
-        0.383,
-        0.5,
-        0.686,
-        0.789,
-        0.899,
-        0.979
+        0.04,
+        0.217,
+        0.328,
+        0.417,
+        0.552,
+        0.674,
+        0.811,
+        0.977
       ],
-      "clocks": 53
+      "clocks": 25
     }
   ],
   "tolerance": 2e-8,
@@ -310,17 +284,7 @@
     [
       0,
       1
-    ],
-    [
-      0.21153846153846154,
-      1
     ]
   ],
-  "lifted": [
-    1,
-    2,
-    3,
-    4,
-    5
-  ]
+  "waist_degree": 5
 }
