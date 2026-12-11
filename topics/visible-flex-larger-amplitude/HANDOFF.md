@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 0d6a2d28a6956c5c02ec39d92bf5b54561b4db53
+Latest README comparison: cf4c007258d690b0a8f8f550587c08c2a5a855ac
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/d66360e2cc63d172e928a3edd94202f1be088caf/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
