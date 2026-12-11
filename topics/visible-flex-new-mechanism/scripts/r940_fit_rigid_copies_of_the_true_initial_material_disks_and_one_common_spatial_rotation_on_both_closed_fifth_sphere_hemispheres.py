@@ -266,8 +266,20 @@ def improve_pose(K,seeds,r):
         if np.all(np.isfinite(result.x)) and np.linalg.norm(result.x[:4])>.1:
             opts.append((value(result.x),result.x))
     peak,x=min(opts,key=lambda a:a[0])
+    y,_=physical_parameters(x,scale);scores=(K@y)@y;w=np.exp(34.*(scores-peak));w/=w.sum()
+    H=np.einsum('n,nij->ij',w,K);A=H[:4,:4];B=H[:4,4:];C=H[4:,4:]
+    m=3.*scale*scale/4.;bound=-np.inf
+    units=max(1.e-12,float(np.linalg.norm(H,ord=2)));edge=max(0.,-float(np.linalg.eigvalsh(C)[0]))
+    for multiplier in (.004,.03,.2,1.,8.):
+        tau=edge+multiplier*units
+        for eta in (0.,-float(np.trace(B))/4.):
+            cross=B+eta*EYE
+            S=A-cross@np.linalg.solve(C+tau*EYE,cross.T)
+            bound=max(bound,float(np.linalg.eigvalsh((S+S.T)/2.)[0])-tau*m)
+    if bound>peak+2.e-8*(1.+abs(peak)):
+        raise ArithmeticError(('bounded rigid pose dual exceeds its real pose',bound,peak))
     q=x[:4]/np.linalg.norm(x[:4])
-    return q,scale*x[4:],float(peak)
+    return q,scale*x[4:],float(peak),bound
 
 
 def fit_quaternion(a,b,z0,zt,r,anchor,weights,previous=None,previous_shift=None):
@@ -347,15 +359,15 @@ def fit_quaternion(a,b,z0,zt,r,anchor,weights,previous=None,previous_shift=None)
     values=(K@q)@q;w=np.exp(26.*(values-values.max()));w/=sum(w)
     lower=float(np.linalg.eigvalsh(np.einsum('n,nij->ij',w,K))[0])
     all_pose_dynamic=np.max(abs(K8-traces[:,None,None]*UNIT),axis=(1,2))>2.e-12
-    pure_q=q.copy();d=np.zeros(3);rigid=value;pure=value
+    pure_q=q.copy();d=np.zeros(3);rigid=value;pure=value;pose_lower=None
     if np.any(all_pose_dynamic):
         forms=K8[all_pose_dynamic];seeds=[(q,d)]
         if previous is not None:seeds.append((previous,np.zeros(3) if previous_shift is None else previous_shift))
-        pure=float(np.max((forms[:,:4,:4]@q)@q));q,d,rigid=improve_pose(forms,seeds,r)
+        pure=float(np.max((forms[:,:4,:4]@q)@q));q,d,rigid,pose_lower=improve_pose(forms,seeds,r)
     return q,dict(zero_translation_quaternion=pure_q.tolist(),physical_pose_contraction_relative_error=err,world_translation=d.tolist(),pure_rotation_on_pose_forms=pure,actual_pose_construction_peak=rigid,
                   varying_forms=len(K),finite_signed_rotation_peak=value,largest_fixed_form=constant,
                   commuting_vertical_peak=z_score,commuting_horizontal_halfturn_peak=h_score,
-                  numeric_weighted_quaternion_lower_estimate=lower,selected_parent_chords=len(dots))
+                  numeric_zero_translation_lower_estimate=lower,numeric_bounded_pose_lower_estimate=pose_lower,selected_parent_chords=len(dots))
 
 def proper_pose(initial,later,selected):
     x=initial[selected,1:3].reshape(-1,3);y=later[selected,1:3].reshape(-1,3)
