@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-a-class-number-formula-for-the-exact-line-product-across-every-ideal-class-of-the-actual-field",
+  "summary": "对任意 p 惰性的虚二次基本判别式 D，定向直线乘积在全部理想类的带符号对数和精确等于 −w(D)h(Δ₊)h(Δ₋)R(Δ₊)/4，其中 Δ₊,Δ₋ 来自 p* 与 p*D。类数一时确定单点指数。对实际 Cartan 域，整点指数与 CM 总和之比 ≥cH/(√|D| log²(p|D|))。",
+  "gap": "多理想类的 CM 总和不能代替一个约化值，实际指数也没有相应上界。须用实际约化的指数差及有理点条件继续限制。",
+  "more": "在多个素数同时使用已确定的 CM 指数，限制全部超出首层深度的接触，并研究变动判别式。",
+  "msg": "evaluate the exact CM line product over the ideal classes of the actual field"
+ }
+]
