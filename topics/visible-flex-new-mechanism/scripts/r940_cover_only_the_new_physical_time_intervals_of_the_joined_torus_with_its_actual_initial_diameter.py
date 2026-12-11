@@ -51,8 +51,20 @@ def main():
     ep=read('a_physical_change_at_the_separated_marked_class_of_the_original_second_torus_spline.json')['unchanged_endpoint_proof']
     cap=arb(read('prior_true_initial_cage_for_the_second_torus.json')['raw_cap'])
     if not cap<=arb(ep['raw_diameter']):raise ArithmeticError('different certified initial diameter')
-    S=dict(physical_world=trial['world_sha'],certified_parent=trial['source'],initial_diameter=ep['initial_physical_diameter'],
+    S=dict(physical_world=trial['world_sha'],certified_parent=trial['source'],initial_diameter=trial['initial_diameter'],
            changed_slabs=ids.tolist(),unchanged_certified=332-len(ids),groups=[],signed=marks,image=image,complete=False)
+    # Price the complete held movie, including the original middle between the changed time bands.
+    from cubic_pole_registered_torus import load as open_movie
+    model,view=open_movie(p/NEW)
+    q=view['price_material'];tt=np.unique(np.r_[view['price_times'],ts,(ts[:-1]+ts[1:])/2])
+    W=np.linalg.inv(np.linalg.cholesky(view['held_reference_tensor']))
+    q0=model.jets(0.,q,model.state(0.),1);W0=np.linalg.inv(np.linalg.cholesky(q0@q0.swapaxes(1,2)))
+    measured=np.zeros((2,2))
+    for t in tt:
+        T=model.jets(float(t),q,model.state(float(t)),1)
+        for j,L in enumerate((W,W0)):
+            measured[j]=np.maximum(measured[j],saved.spectral(T,L)[0])
+    S['whole_held_tensor_sides']=measured.tolist();S['whole_held_size']=[len(tt),len(q)]
     original_cpp=conformal.area.CPP;original_report=tube.report
     def save():original_report(o,OUT,S)
     save()
