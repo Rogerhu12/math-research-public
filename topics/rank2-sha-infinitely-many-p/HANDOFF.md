@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e0bafd0906a0eeb52f64df6c51f364a0dafee2c3
+最近读过的提交：5ea85bf54badeb435cbcbc3e25530bb320db76ec
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1890：Balanced sources and isolated actual directions with the common modulus and positive Frobenius projection
-
-共同平方自由模 n 下，借 F_w 有理标记点和 q 图混合，≍w 个均衡源有某 p∣n 的正 Frobenius 投影非恒定。选大固定 d_q 后单圆 Weil 界压过所有短同余碰撞，逆取 a=wqu−D 得真实线性权 m=±1 的单方向非零项。完整同构类先合并，其他类同时撞入该方向的比例趋零。[完整证明](results/R1890-balanced-sources-and-isolated-actual-directions-with-the-common-modulus-and-positive-frobenius-projection.md)。
 
 ### R1891：The integral Dwork annulus readings of the original signed determinant and its old vertical parameters
 
@@ -43,3 +39,7 @@
 ### R1895：The integral tensor of Frobenius pairs, its full prime-power bound and an absolute twelve
 
 用判别式 −w 的全部有理源及 q 线上 Frobenius 对构造无生成元的整张量。在所有大 p 上其阶给整个通常主部的指数上界。任意固定长度相近素数组可令每对张量群阶恰 12n，n 平方自由且粗，目标若失败则所有完整张量最终被 12 杀掉。[完整证明](results/R1895-the-integral-tensor-of-frobenius-pairs-its-full-prime-power-bound-and-an-absolute-twelve.md)。
+
+### R1896：A linear lower bound on the Teichmüller congruence of every exterior prime of the actual marked determinant
+
+对原有号行列式的每个移动外素数 ℓ 证明 n≤(r+1)v_q(ℓ^{q−1}−1)+O_q(1)，其中 r=φ(q−1)/2。通过真正 Teichmüller 轴理想的平衡复乘同源，在各外部剩余特征中用整加法陪集的点重数控制零除子。平凡驯角的每个外素幂因子均至少为 q^{n−1}−1。[完整证明](results/R1896-a-linear-lower-bound-on-the-teichmuller-congruence-of-every-exterior-prime-of-the-actual-marked-determinant.md)。
