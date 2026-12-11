@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：aee8f6438e0edaee6ef83c16d8ef9f8decb51e9f
+最近读过的提交：88c9b09341dec41f626a6b4e552666c6d81772dd
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2075：The entire ordinary quotient on the Serre–Tate disk of two fixed weight-two forms and its primitive horizontal CM sums
-
-两个固定权二形式的实际 Serre–Tate 展开分别给有界整测度，5625 参考增广为单位。它们的范数单位推前之商在完整 Iwasawa 盘严格等于原物理商，所有本原有限角色由同一 p^{b+1} 导子准规范 CM 点的整标记加权值给出，公共 Gauss 和及分母精确消去。[完整证明](results/R2075-the-entire-ordinary-quotient-on-the-serre-tate-disk-of-two-fixed-weight-two-forms-and-its-primitive-horizontal-cm-sums.md)。
 
 ### R2076：The shifted ordinary quotient as Abel logarithms of one actual family of CM divisors on a fixed Jacobian
 
@@ -43,3 +39,7 @@
 ### R2080：Two multiplicative differences of one global sequence at every index and the complete ordinary symbol
 
 给同一全局范数一序列 $Q_n$ 作两重乘法差分，对每个 $p^r\Vert n$ 的旧射线分裂素得到模 $\pi^r$ 的真值 $Z_{p^r}^{12a^*(n/p^r)}$（差分前取平方），含全部未标记 Hecke 系数及两列非本原项。有限支撑将迫固定乘法 Möbius 变换 $G_n$ 在一组正密度素数处对全部指标同时满足 $G_n^{60}\equiv1\bmod p^r$。[完整证明](results/R2080-two-multiplicative-differences-of-one-global-sequence-at-every-index-and-the-complete-ordinary-symbol.md)。
+
+### R2081：Simultaneous nonvanishing of the original Teichmüller component at every finite wild character on a sifted set of ordinary primes
+
+在每个充分大区间 [x,2x] 内至少常数倍 x/(log x)² 个原强分裂普通素数上，指定 Teichmüller 权一的原分子在全部有限野特征（含平凡）同时非零。证明保留所有固定 CM 系数，利用不分歧性把重标限于互素因子，有限支撑差分、六支真实同源的七阶首项及模曲线与固定椭圆曲线乘积的 André–Oort 定理排除实际扭点关系。[完整证明](results/R2081-simultaneous-nonvanishing-of-the-original-teichmuller-component-at-every-finite-wild-character-on-a-sifted-set-of-ordinary-primes.md)。

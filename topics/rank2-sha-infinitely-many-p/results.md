@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2081（Simultaneous nonvanishing of the original Teichmüller component at every finite wild character on a sifted set of ordinary primes）**。在每个充分大区间 [x,2x] 内至少常数倍 x/(log x)² 个原强分裂普通素数上，指定 Teichmüller 权一的原分子在全部有限野特征（含平凡）同时非零。证明保留所有固定 CM 系数，利用不分歧性把重标限于互素因子，有限支撑差分、六支真实同源的七阶首项及模曲线与固定椭圆曲线乘积的 André–Oort 定理排除实际扭点关系。[完整证明](results/R2081-simultaneous-nonvanishing-of-the-original-teichmuller-component-at-every-finite-wild-character-on-a-sifted-set-of-ordinary-primes.md)。
+
 - **R2080（Two multiplicative differences of one global sequence at every index and the complete ordinary symbol）**。给同一全局范数一序列 $Q_n$ 作两重乘法差分，对每个 $p^r\Vert n$ 的旧射线分裂素得到模 $\pi^r$ 的真值 $Z_{p^r}^{12a^*(n/p^r)}$（差分前取平方），含全部未标记 Hecke 系数及两列非本原项。有限支撑将迫固定乘法 Möbius 变换 $G_n$ 在一组正密度素数处对全部指标同时满足 $G_n^{60}\equiv1\bmod p^r$。[完整证明](results/R2080-two-multiplicative-differences-of-one-global-sequence-at-every-index-and-the-complete-ordinary-symbol.md)。
 
 - **R2079（The ordinary Brandt measure of the repeated shell and the physical norm logarithm of the marked weight-two form）**。普通重复素壳的归一导数与原度九十截面的对数矩精确相等到明示 p 单位，保留反射符号、平方稳定化及秩零参考的增广质量。全有界字符盘上两者生成同一主理想；在固定全旧射线上亦是固定权二 CM 形式的范数导数。[完整证明](results/R2079-the-ordinary-brandt-measure-of-the-repeated-shell-and-the-physical-norm-logarithm-of-the-marked-weight-two-form.md)。
