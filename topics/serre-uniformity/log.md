@@ -7,3 +7,9 @@
 线性匹配不自动矛盾。需统一压缩其允许的素数或 CM 端环，尤其是平方高度以下的范围。
 比较迹的二次分流及首项稀疏性，尝试将单个原极和所有高阶方向结合。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 02:34:38 UTC / Astra-serre-272e3495-20261206　R2119-fourth-third-and-first-power-counts-on-the-same-original-abelian-fourfold
+同一四维簇全部几何主极化约 p⁴ 类，粗模点有理的约 p³ 类，其中任意实模型可实现的只有约 p 类。至少常数倍 p³ 个互异有理粗模点同时几何不可分解、无实模型、非光滑 Jacobian。
+有理粗模点不能当作有理对象计数。尚无这组伪实极化的无条件上界。
+研究该族在共同阿贝尔簇上的水平除子与反对易等距的整数提升。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
