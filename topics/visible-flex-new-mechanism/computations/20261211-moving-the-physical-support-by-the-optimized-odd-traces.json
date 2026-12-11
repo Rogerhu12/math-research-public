@@ -130,8 +130,8 @@
   ],
   "schedule": [
     {
-      "steps": 18,
-      "angles": 79,
+      "steps": 15,
+      "angles": 65,
       "shift": 0.451,
       "times": [
         0,
@@ -146,19 +146,20 @@
         0.743,
         0.928
       ],
-      "bend": 51,
+      "bend": 52,
       "price": 98,
       "focus": 0.97,
-      "stay": 0.106,
+      "stay": 0.153,
       "slabs": 16,
-      "mu": 0.00041,
-      "energy_price": 230,
-      "energy_goal": 1.000001,
-      "traces": 6
+      "mu": 0.00048,
+      "energy_price": 490,
+      "energy_goal": 1.0000003,
+      "traces": 6,
+      "angular_quadrature": 23
     },
     {
-      "steps": 44,
-      "angles": 107,
+      "steps": 27,
+      "angles": 89,
       "shift": 0.216,
       "times": [
         0,
@@ -177,22 +178,23 @@
         0.869,
         0.979
       ],
-      "bend": 83,
+      "bend": 82,
       "price": 180,
       "focus": 0.976,
-      "stay": 0.049,
+      "stay": 0.086,
       "slabs": 32,
-      "mu": 0.00086,
-      "energy_price": 470,
-      "energy_goal": 1.000001,
-      "traces": 8
+      "mu": 0.00072,
+      "energy_price": 880,
+      "energy_goal": 1.0000003,
+      "traces": 8,
+      "angular_quadrature": 30
     }
   ],
   "sources": [
     {
-      "id": 16510140044,
-      "zip": "2c7cd6269c86b560836b489737aec36f32fa52d3fe3d72af4025c9da5407c010",
-      "sha": "42bc80403300ef626f082ce4199d43e52b72171e4824e954a0e3722e343cc240",
+      "id": 16510287724,
+      "zip": "ad7f9ad4d095c735e5a1b6f19c6b643e7be759f1cf0917787d6ade889b47db35",
+      "sha": "a8466d34f2bd0f51465d4f2cfa63c87f6ccd16bd63e36932894dd8dfbc6b7c3a",
       "input": "annulus/energy-support-1.npz"
     }
   ],
@@ -239,7 +241,7 @@
   "linearization": "explicit support two-jets and total-area differentiation, independent of source indentation",
   "source_potential_modes": 11,
   "equations": "One W, its own pole-to-waist length, physical area, total mean curvature, two actual axis lengths, the full three registered components and both relative eigenvalue hinges. All physical caps and scalar fields vary.",
-  "continuation": "Start from the accepted changed disks of the second boundary-matrix computation. Use odd harmonic radial lifts in a smooth interior angle interpolating between marked arclength and the normal angle. Differentiate with the optimized radial and angular extensions eliminated, correct all four geometric constraints after each trial.",
+  "continuation": "Start from energy-support-1 after the smooth-angle harmonic solves. Compute the entire normalized Ritz matrix in a new conforming tensor-product spline extension space in normal angle, with regular radial lifts. Test all pairs of actual disks and marked rotations by the largest singular value of the symplectic boundary form. Move the real supports under all four integral constraints and reprice on a larger space.",
   "registration_pole_cutoff": 0.09,
   "inspect_times": [
     0,
@@ -286,12 +288,10 @@
   ],
   "radial_order": 16,
   "angular_order": 64,
-  "radial_degree": 17,
-  "odd_modes": 14,
-  "angular_quadrature": 102,
-  "radial_quadrature": 11,
+  "angular_quadrature": 23,
+  "radial_quadrature": 7,
   "test_traces": 8,
   "shoulder": 8,
-  "transition": 3.4,
-  "radial_decay": 1.64
+  "fine_order": 10,
+  "fine_panels": 44
 }
