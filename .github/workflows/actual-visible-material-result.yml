@@ -1,0 +1,103 @@
+name: Publish explicit material disk results by partial git
+on:
+  push:
+    branches: ['astra-4fe8b2c7-disks']
+    paths: ['topics/visible-flex-new-mechanism/computations/marked-disk-A.json']
+permissions:
+  contents: write
+jobs:
+  partial:
+    timeout-minutes: 17
+    runs-on: ubuntu-latest
+    steps:
+      - name: Rebase only this topic's research text on main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json,re,subprocess,os,tempfile,time
+          from pathlib import Path
+          prefix="topics/visible-flex-new-mechanism/"
+          payload=prefix+"computations/marked-disk-A.json"
+          headers={"README.md":"1e181a8a138367316f92707e3a5cd37fff8ce84c",prefix+"README.md":"aeb3e498c9d8ae4bd7da8367ee214a3831c67de8"}
+          env=dict(os.environ,GIT_CONFIG_COUNT="3",GIT_CONFIG_KEY_0="credential.helper",GIT_CONFIG_VALUE_0="",
+              GIT_CONFIG_KEY_1="credential.helper",GIT_CONFIG_VALUE_1='!f() { echo username=x-access-token; echo "password=$GH_TOKEN"; }; f',
+              GIT_CONFIG_KEY_2="gc.auto",GIT_CONFIG_VALUE_2="0",GIT_TERMINAL_PROMPT="0")
+          def cmd(*args,check=True):
+              p=subprocess.run(["git",*args],text=True,capture_output=True,env=env,timeout=140)
+              if check and p.returncode:raise RuntimeError((args[0],p.stderr[-800:]))
+              return p
+          def git(*a):return cmd(*a).stdout.strip()
+          git("clone","--filter=blob:none","--sparse","--depth=128","-b","main","https://github.com/Rogerhu12/math-research-public.git","disk")
+          os.chdir("disk")
+          sha=os.environ["GITHUB_SHA"]
+          git("fetch","--depth=1","--filter=blob:none","origin",sha)
+          task=json.loads(git("show",sha+":"+payload))
+          updates=task["edits"]
+          hand=prefix+"HANDOFF.md"
+          allowed={hand,*headers}
+          for ed in updates:
+              path=ed["path"]
+              if not re.fullmatch(r"(?:(?:results|notes)/(?:[a-zA-Z0-9_.-]+/)*[a-zA-Z0-9_.-]+|results|open|HANDOFF|log)\.md",path) or ".." in path:
+                  raise ValueError("topic path")
+              allowed.add(prefix+path)
+          git("sparse-checkout","set","--no-cone",*["/"+f for f in sorted(allowed)])
+          git("config","user.name","Astra-new-mechanism-4fe8b2c7-20261202")
+          git("config","user.email","math-research-astra@users.noreply.github.com")
+          def pull():
+              r=cmd("pull","--rebase","origin","main",check=False)
+              if any(git("rev-parse","FETCH_HEAD:"+f)!=v for f,v in headers.items()):
+                  raise ValueError("inspect README change")
+              if r.returncode:
+                  cmd("rebase","--abort",check=False)
+                  raise RuntimeError(r.stderr[-500:])
+              return git("rev-parse","FETCH_HEAD")
+          def edit(ed):
+              path=Path(prefix+ed["path"])
+              if not path.resolve().is_relative_to(Path(prefix).resolve()) or path.is_symlink():raise ValueError("link")
+              old=path.read_text() if path.exists() else ""
+              v=ed["text"]
+              if not v.strip():raise ValueError("empty")
+              if ed["op"]=="append":
+                  if v.strip() in old:return
+                  new=old.rstrip()+"\n\n"+v.strip()+"\n"
+              elif ed["op"]=="create":
+                  if old and old!=v:raise ValueError("exists")
+                  new=v
+              elif ed["op"]=="replace":
+                  at=ed["old"]
+                  if old.count(at)!=1:
+                      if v in old:return
+                      raise ValueError(("base",ed["path"]))
+                  new=old.replace(at,v,1)
+              else:raise ValueError("operation")
+              if len(new.encode())>={"HANDOFF.md":10000,"open.md":30000}.get(path.name,100000):raise ValueError(("size",ed["path"],len(new.encode())))
+              path.parent.mkdir(parents=True,exist_ok=True)
+              path.write_text(new)
+          head=pull()
+          for ed in updates:edit(ed)
+          for trial in range(60):
+              p=Path(hand)
+              x,n=re.subn(r"^最近已读公开根与本题 README 的提交：.*$","最近已读公开根与本题 README 的提交："+head+"。",p.read_text(),count=1,flags=re.M)
+              if n!=1:raise ValueError("marker")
+              p.write_text(x)
+              paths=sorted(allowed-set(headers))
+              git("add","--",*paths)
+              if cmd("diff","--cached","--quiet",check=False).returncode:
+                  if git("rev-list","FETCH_HEAD..HEAD"):git("commit","--amend","--no-edit")
+                  else:git("commit","-m",task["title"])
+              seen=set(git("diff","--name-only","FETCH_HEAD...HEAD").splitlines())
+              if not seen<=set(paths) or git("diff","--name-only","--diff-filter=D","FETCH_HEAD...HEAD"):raise ValueError("changed paths")
+              print(git("diff","--stat","FETCH_HEAD...HEAD"),flush=True)
+              if not cmd("push","origin","HEAD:main",check=False).returncode:
+                  print("APPLIED",git("rev-parse","HEAD"),flush=True)
+                  break
+              try:head=pull()
+              except RuntimeError:
+                  # Reconstruct only this pending edit in a fresh detached
+                  # checkout. The remote shared branch is never reset.
+                  git("switch","--detach","FETCH_HEAD")
+                  head=pull()
+                  for ed in updates:edit(ed)
+          else:raise RuntimeError("pending rebase")
+          PY
