@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1881（All starting classes and all ideal summands with two observed residual directions）**。各起点格及全部右理想（含非主和一切终点类）都按真实质量合并，只记录固定两条模 r 方向的像。借 Spin 双陪集统一终点和短射影提升，Norm 𝔡≤r^(31/8) 内的列在最终格向量求和后仍有 ≫r^(1/2−ε) 秩。[完整证明](results/R1881-all-starting-classes-and-all-ideal-summands-with-two-observed-residual-directions.md)。
+
 - **R1880（The four original differences over algebraic germs and an adelic radius bound）**。原四映射的共同留数障碍延伸到一切分歧代数芽。任一同一复参数上的二阶亚纯解族至少一项的加权分母以对数增长，上极限常数至少四分之一。[完整证明](results/R1880-the-four-original-differences-over-algebraic-germs-and-an-adelic-radius-bound.md)。
 
 - **R1879（One-digit transport at the second prime for all ideal Hecke returns）**。以全好理想为后续 Hecke 指标，先取真实全 q 入边，固定旧余类的返格只保留模 r 一层射影运输，连 p 标签也去掉，实际重数列张成全部 Λ_M 像。借 K=Q(√21) 的单位归一、有限个非奇异平面碰撞限制和矩阵系数的支集秩界，无损保留全部小素数行。[完整证明](results/R1879-one-digit-transport-at-the-second-prime-for-all-ideal-hecke-returns.md)。

@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2a687269ba8f4390cf0138b68abf082269b8b2a1
+最近读过的提交：e30036cd1c03104c79fe30cd7c72146b03b92b7d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,14 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1874：The exact law of the reciprocal Heegner matrix and four primes suffice
-
-同一张导子与读值素数表已够检验导子389的原通常主部。有限时得到真实矩阵的精确逐次分布、最小行列式赋值和达到比例。四枚变动素数在充分高精度的成功率至少为一减常数除以研究素数。[完整证明](results/R1874-the-exact-law-of-the-reciprocal-heegner-matrix-and-four-primes-suffice.md)。
-
-### R1875：Large final rank with all first edges and actual path multiplicities in one-line transport packets
-
-同一起点的全部首边与 Spin 返回路径以实际整数重数合并。终点仅记录模 r 运输和在一条全局固定线上的模 r² 作用，不再记录 p 运输；无限个共同长度上，完整 Λ 求和后仍保留至少 r 的 1/2−ε 次幂的常数倍秩，且每个非零包的原路径数无界。[完整证明](results/R1875-large-final-rank-with-all-first-edges-and-actual-path-multiplicities-in-one-line-transport-packets.md)。
 
 ### R1876：A single moving conductor and the exact jump in divisibility of actual Heegner points
 
@@ -47,3 +39,7 @@
 ### R1880：The four original differences over algebraic germs and an adelic radius bound
 
 原四映射的共同留数障碍延伸到一切分歧代数芽。任一同一复参数上的二阶亚纯解族至少一项的加权分母以对数增长，上极限常数至少四分之一。[完整证明](results/R1880-the-four-original-differences-over-algebraic-germs-and-an-adelic-radius-bound.md)。
+
+### R1881：All starting classes and all ideal summands with two observed residual directions
+
+各起点格及全部右理想（含非主和一切终点类）都按真实质量合并，只记录固定两条模 r 方向的像。借 Spin 双陪集统一终点和短射影提升，Norm 𝔡≤r^(31/8) 内的列在最终格向量求和后仍有 ≫r^(1/2−ε) 秩。[完整证明](results/R1881-all-starting-classes-and-all-ideal-summands-with-two-observed-residual-directions.md)。
