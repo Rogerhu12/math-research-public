@@ -413,6 +413,7 @@ def main():
                  geometry_peak=scale*max(edges[k]['geometry'] for k in path),pose_edges=rows,
                  endpoint=proofs[first,last],selected_endpoint_modes=[vertices[first][1],vertices[last][1]])
         S['scale_denominator_ticks']=[edges[k]['beta_ticks'] for k in path]
+        S['selected_edge_indices']=list(path)
         raw_save['scale_denominator_ticks']=np.array(S['scale_denominator_ticks'],dtype=np.int64)
         S['pose_vertex_modes']=[[vertices[edges[k]['i']][1],vertices[edges[k]['j']][1]] for k in path]
         raw_save.update(pose_edges=np.array(rows,dtype=np.int64),endpoint_modes=np.array(S['selected_endpoint_modes']),
@@ -435,6 +436,29 @@ def main():
         if any(S['scale_denominator_ticks']):
             limits.pop('common_epsilon_lower');limits.pop('necessary_edges_for_one_ppm')
         S['polygonal_metric_floor']=limits
+        save()
+    if S['selected']:
+        from positive_area_edge_scale import prices as area_prices
+        path=S['selected_edge_indices']
+        area_rows=[];a0,b0=S['selected_endpoint_modes'];cp=S['endpoint']
+        scale=float(arb(cp['initial_physical_diameter']).upper())/(10*radius)
+        for k in path:
+            e=edges[k];i,j=e['i'],e['j'];R=Rotation.from_quat(e['q']).as_matrix()
+            args=(white[i],white[j]@R,jets[i][hi,1:3],jets[j][hi,1:3]@R,e['beta_ticks']/2**20)
+            try:
+                out=area_prices(*args)
+                if out['all_time_site_upper']-max(out['sampled_sides'])>1.5e-3:
+                    out=area_prices(*args,160)
+            except ArithmeticError as err:
+                S['area_interpolation_unresolved_at_edge']=[k,str(err)]
+                break
+            out['finite_geometric_upper']=scale*e['geometry']*out['radius_factor']
+            area_rows.append(out)
+        if len(area_rows)==len(path):
+            S['separate_quadrature_area_movie']=dict(endpoint_modes=[a0,b0],area_grid=hshape,edges=area_rows,
+                all_time_site_upper=max(v['all_time_site_upper'] for v in area_rows),
+                sampled_sides=np.max([v['sampled_sides'] for v in area_rows],axis=0).tolist(),
+                finite_geometric_upper=max(v['finite_geometric_upper'] for v in area_rows))
         save()
     if S['selected'] and any(S['selected_endpoint_modes']):
         from directed_energy_pairs import integrate,distance
