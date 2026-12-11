@@ -38,9 +38,9 @@
 
 [五十步真实自由角](notes/R940-fifty-accepted-physical-steps-with-a-free-regular-angle-and-the-four-integral-successor.md) 完整相对谱九时峰.050355，焦.997751、初包球1.480286，尚无整域证。实末场嵌套扩充，另一物保同长四根。
 
-[四根修正全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 同一256段D₀<2.974、reach≥.2975、δmat≥.895、δE>0且双轴全谱<2.709e−7。
+[四根修正全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 32段同一闭球489757叶证D₀<2.974、管≥.2975、两号标移≥.895、像变正，33钟镜长差<2.072e−12。
 
-[两盘能量实物导数](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md) 整上盘任意内标下，腰弧同余弦两端能量积必≥π²(1−ε)/(1+ε)。有限真试函数即能判，梯度直接改物。
+[两盘能量实物导数](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md) 严证同一四根修管球规定腰钟及上盘下，任意内标和共同g必误>.00575079880。须真改端点。
 
 [整盖正则保角坐标](results/R940-a-regular-logarithmic-disk-a-linear-conformal-system-and-an-exact-finite-Gram-test.md) 固定实物使保角二式线性，完整相对谱由面积对数与奇异值比精确给出，极腰正则。
 
@@ -51,6 +51,10 @@
 [极点输运与实腰修正](results/R940-polar-orthogonal-frame-transport-with-exact-waist-jet-repair-and-a-global-metric-bound.md) 两个形场与一共同J即可精确拼腰极，Gauss与Codazzi残差两次积分给整球谱上界，不损导数。
 
 [整盘能量实物定价](notes/R940-the-actual-dense-caps-and-the-two-disk-energy-price-of-the-physical-repair.md) 旧标末谱.88534。余弦能量乘积.98855π²指向约.0057581的全内标下界，须真改物。
+
+[四根实端改物](notes/R940-restoring-the-real-angle-and-changing-the-physical-four-target-disk-with-an-interior-shape-price.md) 恢复后在新端点九时整谱.044061、焦.967022、初半径1.482532，正四列同升维。
+
+[实际九频极张量](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 整17时谱.028064、焦1.068，另度量势Cartesian自由角末谱1.00735。
 
 [材料角curl的有符号原函数与完整相对谱](results/R940-an-integrated-angular-curl-and-the-potential-norm-control-the-complete-registered-metric-without-differentiating-the-norm-error.md) 给无需微分范数残差的有限误差公式，含腰通量与极点修正全部导数。现有支撑与Cartesian的真实自由角全谱路线。四根物理修正已经把管和宏观运动装回同一物理闭球。固定旧材料位在新物理上九时刻全谱峰.88534，必须联解实际物理与注册。Cartesian两整体积分使用样条分区12径阶、每角段16子区，另以24径阶32子区复价。
 
