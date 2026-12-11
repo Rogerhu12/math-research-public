@@ -735,33 +735,7 @@ jobs:
                   try:xmlcode=ET.fromstring(error).findtext('Code','')
                   except ET.ParseError:xmlcode=''
                   def numbers(field):
-                      return [int(x) for x in re.findall('(?im)^'+field+r':\s*([0-9]+)\s*
-              assert z.stat().st_size==size and hashlib.sha256(z.read_bytes()).hexdigest()==sha
-              out=pathlib.Path(d);out.mkdir()
-              with zipfile.ZipFile(z) as f:
-                  assert pre+".npz" in f.namelist() and all("/" not in p for p in f.namelist())
-                  for p in f.namelist():(out/p).write_bytes(f.read(p))
-          PY
-      - name: Read the time-continuous physical cap and recheck the independent incoming front
-        run: |
-          python - <<'PY'
-          import subprocess
-          p=subprocess.Popen(["python","threshold.py"])
-          while True:
-              try: rc=p.wait(timeout=3000);break
-              except subprocess.TimeoutExpired: subprocess.run(["python","read_rules.py"],check=True)
-          raise SystemExit(rc)
-          PY
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: balanced-smooth-physical-cap-${{ matrix.part }}
-          path: |
-            smooth-cap-report.json
-            smooth-cap-knots.npz
-          retention-days: 30
-
-,head)]
+                      return [int(x) for x in re.findall('(?im)^'+field+r':\s*([0-9]+)\s*$',head)]
                   remaining=numbers('x-ratelimit-remaining');reset=numbers('x-ratelimit-reset');retry=numbers('retry-after')
                   quota=('rate limit' in message.lower() or (remaining and remaining[-1]==0))
                   stale=(xmlcode in ('AuthenticationFailed','ExpiredAuthenticationToken','RequestTimeTooSkewed') and
