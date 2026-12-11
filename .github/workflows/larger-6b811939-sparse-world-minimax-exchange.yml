@@ -1,0 +1,221 @@
+name: Robust spatial minimax fit by material tangent cuts on the fixed sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-sparse-world-minimax-exchange.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          fourier_commit=e16a1c0f873d3a21cd4b42745a579ce096ab440d
+          cubic_commit=b2426d60c870d65419c8aa3a48b858fc502202d8
+          net_commit=76d78e14b1ba2f3b7e634f3fc36f0eda2cf719e8
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$fourier_commit" "$cubic_commit" "$net_commit"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$fourier_commit:.github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml" > r2195.yml
+          git -C rules-main show "$cubic_commit:.github/workflows/larger-6b811939-continuous-cubic-world-fields.yml" > r2199.yml
+          git -C rules-main show "$net_commit:.github/workflows/larger-6b811939-tangent-net-and-guarded-cubic-fields.yml" > r2203.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          s=Path('r2195.yml').read_text().split("<<'WORLD'\n",1)[1].split("\n          WORLD",1)[0]
+          Path('smooth_world_update.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2199.yml').read_text().split("<<'CUBIC'\n",1)[1].split("\n          CUBIC",1)[0]
+          Path('spatial_cubic.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2203.yml').read_text().split("<<'NET'\n",1)[1].split("\n          NET",1)[0]
+          Path('tangent_net.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2195-nonaffine-*
+          run-id: 48892142824
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fourier
+      - name: Fit a continuous global spatial update and compare on an offset material grid
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > exchange.py <<'EXCHANGE'
+          """Robust joint fit of actual tensor cubic fields by sparse material eigenvector cuts."""
+          from pathlib import Path
+          import glob,hashlib,json,sys
+          import numpy as np
+          from scipy import sparse
+          from scipy.optimize import linprog
+          import tangent_net as N
+          B,F,J,C,S=N.B,N.F,N.J,N.C,N.S
+          HW=((.26,9.),(.14,4.),(.085,2.))
+          def select_points(err,nq):
+              a=err.reshape(-1,nq);rr,qq=a.shape
+              p=np.pad(a,((0,(-rr)%8),(0,(-qq)%8)),constant_values=-1.)
+              nr,na=p.shape[0]//8,p.shape[1]//8
+              b=p.reshape(nr,8,na,8).transpose(0,2,1,3).reshape(nr,na,64)
+              ii,jj=np.indices((nr,na))
+              m=np.argmax(b,axis=2);ids=((8*ii+m//8)*qq+8*jj+m%8).ravel()
+              return ids[np.argsort(err[ids])[-120:]]
+          def cuts(W0,Wc,x,r,best,grids):
+              m=F.sizes(best);ids=[];start=0
+              for n,nq in grids:
+                  ids.extend(start+select_points(m[start:start+n],nq));start+=n
+              ids=np.asarray(ids);a,b,c=best[ids].T
+              upper=(a+c)>=0;sig=np.where(upper,1.,-1.)
+              phi=.5*np.arctan2(F.SQ*b,a-c)+np.where(upper,0.,.5*np.pi)
+              u=np.cos(phi);v=np.sin(phi)
+              a,b,c=r[ids].T;rhs=-sig*(a*u*u+F.SQ*b*u*v+c*v*v)
+              blocks=[]
+              for h,scale in HW:
+                  n,A=B.operators(x[ids],W0[ids],h)
+                  for j,(dx,dy) in enumerate(A):
+                      vec=2.*scale*sig*(u*Wc[ids,0,j]+v*Wc[ids,1,j])
+                      blocks.append(dx.multiply((u*vec)[:,None])+dy.multiply((v*vec)[:,None]))
+              return sparse.hstack(blocks,format='csr'),rhs
+          def solve_rows(D,y):
+              active=np.unique(D.indices);M=D[:,active].tocsr();k=len(active)
+              A=sparse.hstack([M,-M,sparse.csr_matrix(-np.ones((len(y),1)))],format='csr')
+              ans=linprog(np.r_[np.full(2*k,.0008),1.],A_ub=A,b_ub=y,
+                          bounds=[(0.,1.)]*(2*k)+[(0.,None)],method='highs',
+                          options={'time_limit':45.,'dual_feasibility_tolerance':3.e-8,
+                                   'primal_feasibility_tolerance':3.e-8})
+              if not ans.success:return None
+              out=np.zeros(D.shape[1]);out[active]=ans.x[:k]-ans.x[k:2*k]
+              return out
+          def blocks_vec(word,tabs):
+              p=0;out=[]
+              for (h,s),(n,A) in zip(HW,tabs):
+                  k=3*n**3;out.append(s*word[p:p+k].reshape(3,-1));p+=k
+              assert p==len(word)
+              return out
+          def combined(tabs,cs):
+              return sum(B.spline_change(A,c) for (_,A),c in zip(tabs,cs))
+          def main(part):
+              table={}
+              for name in sorted(glob.glob('fourier/nonaffine-*.npz')):
+                  with np.load(name,allow_pickle=False) as f:
+                      table.update({float(t):c[0] for t,c in zip(f['t'],f['weights'])})
+              L,curve=C.previous();S.L0=J.repaired(S.L0,S.d,S.k);S.Lo=J.repaired(S.Lo,S.Do,S.Ko)
+              L=J.repaired(L,59,32);Q,paths=J.spectral()
+              P,op0,dp0=J.grid(J.coords(99,67,73,.5),L,Q)
+              dims=[(127,97,111,.317),(173,131,151,.419),(241,171,173,.683)]
+              grids=[N.sample_grid(d,L,Q,curve) for d in dims]
+              knots=np.unique(np.r_[np.linspace(0.,1.,17),np.arange(1,13)/256,.2730435313490123,
+                                    15/32,13/32,.51953125,.7566990905482439])
+              rows=[];weights=[]
+              for it,t in enumerate(knots):
+                  if it%8!=part:continue
+                  z=curve(t);v=[p(t) for p in paths]
+                  four=J.old_weights(P,op0.baseline(t)+op0.real(z),[dp0.real(p) for p in v])
+                  c=table[float(t)];start=F.bounds(c)
+                  xx=[];ww=[];ref=[];fv=[];r=[]
+                  for G,op,dp,ini,ell in grids:
+                      x,w=F.state(t,G,op,dp,z,v,four);f=B.ftangent(x,w,c)
+                      xx.append(x);ww.append(w);fv.append(f);ref.append(F.residual(w,ini))
+                      r.append(ref[-1]+B.lin(w,f)+F.packed(f)/1.e9)
+                  x=np.concatenate(xx[:2]);w=np.concatenate(ww[:2]);fc=np.concatenate(fv[:2])
+                  wc=w+fc/1.e9
+                  initial=np.concatenate(r[:2]);linear=initial.copy()
+                  sizes=[(len(a),d[2]) for a,d in zip(r[:2],dims[:2])]
+                  tabs=[B.operators(x,w,h) for h,s in HW]
+                  total=sum(3*q[0]**3 for q in tabs)
+                  word=np.zeros(total);chosen=word.copy();best=F.all_size(initial)
+                  matrices=[];ys=[];hist=[best]
+                  if t>0:
+                      for step in range(10):
+                          A,y=cuts(w,wc,x,initial,linear,sizes);matrices.append(A);ys.append(y)
+                          M=sparse.vstack(matrices,format='csr')
+                          new=solve_rows(M,np.concatenate(ys))
+                          if new is None:break
+                          cc=blocks_vec(new,tabs);d=combined(tabs,cc)
+                          linear=initial+B.lin(wc,d)
+                          val=F.all_size(linear);hist.append(val)
+                          if val<best:
+                              best=val;chosen=new.copy()
+                  cc=blocks_vec(chosen,tabs)
+                  cost=sum(B.budget(a,n,h) for a,(n,A),(h,s) in zip(cc,tabs,HW))
+                  clip=min(1.,1024.*t,float(np.min(np.maximum(0.,N.BUDGET-start)/(cost+1.e-30))))
+                  cc=[a*clip for a in cc];cost*=clip
+                  D=combined(tabs,cc);mark=len(r[0])
+                  g0=2*start[1]+start[1]**2/1.e9
+                  dp,hp=(start+cost)[1:]
+                  lip=2*3.023*(2*dp+dp**2/1.e9)+2*(1.+dp/1.e9)*hp
+                  limit=N.relative_net(ww[1],fv[1]+D[mark:])+grids[1][4]*lip
+                  alpha=(128.-g0)/max(128.-g0,limit+cost[1]**2/1.e9-g0)
+                  # Positive improvement on the entire two staggered design grids is a
+                  # continuous gate also available between stored temporal knots.
+                  gains=[];cand=[]
+                  for l in (.25,.5,.75,1.):
+                      s=alpha*l
+                      pos=F.signed(initial+B.lin(wc,D)*s+F.packed(D)*(s*s/1.e9))
+                      neg=F.signed(initial+B.lin(wc,D)*s,-1)
+                      gains.append(max(0.,(hist[0]-max(pos,neg))/(hist[0]+.02))**4);cand.append(s)
+                  amp=float(np.dot(gains,cand)/(sum(gains)+1.e-16))
+                  W=ww[2];Dtest=np.empty_like(W)
+                  for m in range(0,len(W),3072):
+                      sl=slice(m,m+3072)
+                      local=[B.operators(xx[2][sl],W[sl],h) for h,s in HW]
+                      Dtest[sl]=combined(local,cc)
+                  raw=F.all_size(r[2]+B.lin(W+fv[2]/1.e9,Dtest)+F.packed(Dtest)/1.e9)
+                  safe=F.all_size(r[2]+amp*B.lin(W+fv[2]/1.e9,Dtest)+amp**2*F.packed(Dtest)/1.e9)
+                  rows.append(dict(t=float(t),base=F.all_size(r[2]),raw=raw,safe=safe,cut=hist,
+                                   clip=float(clip),alpha=float(alpha),amp=amp,cost=cost.tolist()))
+                  weights.append(chosen)
+                  print('EXCHANGE_SLICE',float(t),rows[-1]['base'],raw,safe,amp,alpha,hist,flush=True)
+              out=Path('world-exchange-%d.json'%part)
+              out.write_text(json.dumps(dict(rows=rows,meshes=HW),separators=(',',':'))+'\n')
+              blob=Path('world-exchange-%d.npz'%part)
+              np.savez_compressed(blob,word=np.array(weights),t=[a['t'] for a in rows])
+              print('EXCHANGE_OUT',part,len(rows),hashlib.sha256(out.read_bytes()).hexdigest(),
+                    hashlib.sha256(blob.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          EXCHANGE
+          python -u exchange.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2207-exchange-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/world-exchange-${{ matrix.part }}.json
+            ${{ runner.temp }}/world-exchange-${{ matrix.part }}.npz
