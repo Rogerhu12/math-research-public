@@ -229,3 +229,5 @@
 - [R1872](results/R1872-periodic-cartesian-coordinates-and-a-uniform-frame-bound-for-the-moving-polar-cap.md) develops the full moving positive cap from its fixed physical height controls. The true balanced rim has a uniform position error below 0.000214 and a unit-frame error below 0.000108 against the centered comparison. Two finite Cartesian disk realizations retain all six boundary jets for attachment.
 
 - [R1917](results/R1917-horizontal-contraction-retains-all-prescribed-rolling-balls-on-the-closed-sphere.md) A horizontal compression estimate and a transverse orbit flow close the R1905 sphere with every prescribed tangent ball of radius .999 clear of the full surface, preserving the R1909 area, diameter and displacement conclusions. Free-point normals and the two remaining metric equations are open.
+
+- [R1951](results/R1951-raised-folded-euclidean-disks-and-an-exact-closed-latitude-clock.md) raises two intrinsically Euclidean disks of radius two above the stationary belt, derives both remaining equations in closed-curve arclength, and records both complete physical readbacks.
