@@ -69,7 +69,12 @@
     0.907552,
     0.006722499999999999,
     0.97261,
-    0.217003
+    0.217003,
+    0.96643,
+    0.803504,
+    0.203269,
+    0.922357,
+    0.082716
   ],
   "xs": [
     0.0771484375,
@@ -105,7 +110,17 @@
     2.5703125,
     3.197265625,
     3.84765625,
-    3.080078125
+    3.080078125,
+    1.169921875,
+    0.8359375,
+    0.5078125,
+    2.294921875,
+    2.423828125,
+    3.5986328125,
+    3.5048828125,
+    3.2470703125,
+    3.3759765625,
+    3.1298828125
   ],
   "focus": 0.957,
   "radius": 1.49,
@@ -121,9 +136,9 @@
   "motion": 0.0168,
   "sources": [
     {
-      "id": 16503394367,
-      "zip": "a7817b5c7cae935fb5c6b30f1d130eddecd365d4d5940701f06dcc50ac2c35b5",
-      "sha": "0de7255683ae7019766e5246948f0bb60503388777f672ef4d627864ff91111d",
+      "id": 16513740436,
+      "zip": "d6362c365d83a5fc0e1ac7c0063267165cf2da8cc1447ddbdd39ab30263dc7be",
+      "sha": "3f74b1bf19dc608433ecd853065c637d4c447a86cff88e751c7b32b8aafd1221",
       "input": "annulus/compatible-pole-1.npz"
     }
   ],
@@ -143,7 +158,7 @@
   "anchors": [],
   "schedule": [
     {
-      "angles": 67,
+      "angles": 63,
       "off": [
         0.031,
         0.237,
@@ -151,17 +166,17 @@
         0.853
       ],
       "offset": 0.218,
-      "steps": 20,
-      "mu": 0.00024,
+      "steps": 26,
+      "mu": 0.00138,
       "metric": 1,
       "excess": 0,
-      "price": 2.3,
-      "high": 38,
-      "goal": 0.02,
-      "sharp": 0.006,
+      "price": 3.2,
+      "high": 24,
+      "goal": 0.023,
+      "sharp": 0.008,
       "anchor": 0,
-      "bend": 300,
-      "focus": 0.962,
+      "bend": 290,
+      "focus": 0.955,
       "focus_soft": 0.004,
       "outer": 24,
       "star": 0,
@@ -180,7 +195,7 @@
       ]
     },
     {
-      "angles": 86,
+      "angles": 83,
       "off": [
         0.071,
         0.331,
@@ -188,17 +203,17 @@
         0.891
       ],
       "offset": 0.587,
-      "steps": 27,
-      "mu": 0.00013,
+      "steps": 34,
+      "mu": 0.00138,
       "metric": 1,
       "excess": 0,
-      "price": 2.3,
-      "high": 61,
-      "goal": 0.014,
-      "sharp": 0.005,
+      "price": 3.2,
+      "high": 41,
+      "goal": 0.018,
+      "sharp": 0.008,
       "anchor": 0,
-      "bend": 432,
-      "focus": 0.968,
+      "bend": 355,
+      "focus": 0.955,
       "focus_soft": 0.0029,
       "outer": 28,
       "star": 0,
@@ -253,6 +268,6 @@
   "pole_curvature": -0.2,
   "polar_fade": 48,
   "stability_area_price": 0,
-  "continuation": "Continue the actual nine-mode full tensor and the nonzero polar mixed coefficient, holding the signed determinant. Add the missed independent extrema to the working sites and the smooth two-sided curvature and initial-radius prices before crossing a bound. Fit both actual generalized eigenvalues.",
+  "continuation": "Keep the accepted space-time embedding exactly at the start by a constant shift of the log-eigenvalue controls. Share a signed free Gaussian pole curvature through every physical Hessian and through the common tensor at every site. Price full generalized eigenvalues plus the actual focal and positional overrun. Test the combined K column and reconstruct both Cartesian jets independently.",
   "source_modes": 9
 }
