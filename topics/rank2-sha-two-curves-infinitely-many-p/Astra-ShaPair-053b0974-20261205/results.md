@@ -395,3 +395,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.566.** [Full precision of the linear theta moment and recovery of half the usual primary length](results/R57-566.md). 在 E(F_l)[q]=0 的分裂辅助素数上，一次矩模 qᵃ 的赋值至少为 a 与原主部半长之小者。每个深度都能以正密度取等。其加法阶中只要含有 q 就证原主部有限，不必含满幂。证明以第二个任意深的方向在截断环内消去 Pfaffian。
 
 - **R57.567.** [Removing the local invariants restriction at every split auxiliary prime](results/R57-567.md). 辅助素数 l 处即使原 q 分点全有理，一次矩的全部精度界仍成立。保留两个局部奇异项，使新方向检出 l 的高斯生成元，再消去其共同因子。现在任意合格分裂 l 的剩余类阶中出现大 q 都证原主部有限，最小亏量为半长。
+
+- **R57.568.** [An equivalent integral second-difference question over the single-branch ray fields](results/R57-568.md). 固定旧截面在一条挠子线上的单个值 c 属于单支射线域，迹为零。(σ−1)y=c 的唯一迹零解在固定例外集外的有理分母恰等于一次矩的加法阶。G1 等价于两行这些分母的素支撑并集无限。
