@@ -774,6 +774,17 @@ def arrow_run(o,x,checkpoint):
     return x
 
 
+def interpolation(size,t):
+    # Physical interpolation, with both reflected and unreflected disk
+    # derivatives at all Chebyshev-Lobatto controls.
+    x=1.-2.*np.atleast_1d(t)
+    V=np.polynomial.chebyshev.chebvander(x,size-1)
+    k=np.arange(size)
+    A=np.cos(np.pi*np.outer(k,k)/(size-1))*2./(size-1)
+    A[[0,-1]]*=.5;A[:,[0,-1]]*=.5
+    return V@A
+
+
 def audit_ladder(cfg,K,rows,test,collocation):
     y=np.unique(np.r_[marks(cfg,test["off"]),.000031,.99995])
     phi=np.unique(np.r_[0.,np.pi/2,(np.arange(test["angles"])+test["shift"])*np.pi/2/test["angles"]])
@@ -781,28 +792,27 @@ def audit_ladder(cfg,K,rows,test,collocation):
     else:times=np.linspace(0.,1.,test["clocks"])
     h=len(cfg["arclength_modes"])
     f=material_series(rows)
+    tmap=interpolation(len(rows),times)
     H=[];geo=[];marks_x=[];turns=[]
-    for t in times:
-        a=t*(len(rows)-1)
-        j=min(int(a),len(rows)-2);s=a-j
-        v0,v1=rows[j:j+2]
-        blocks=[]
-        v=f(1-2*t)
-        w=v[:h]-np.array(cfg["arclength_modes"])
-        c=dict(cfg,arclength_modes=v[:h])
-        marks_x.append((1.-s)*oval_points(dict(cfg,arclength_modes=v0[:h]),0.,np.array([0.]))[0,0]+s*oval_points(dict(cfg,arclength_modes=v1[:h]),0.,np.array([0.]))[0,0])
+    chord=np.array([oval_points(dict(cfg,arclength_modes=r[:h]),0.,np.array([0.]))[0,0] for r in rows])
+    marks_x=tmap@chord
+    for row in rows:
+        c=dict(cfg,arclength_modes=row[:h])
         turns.append(np.min(C0(c)/waist(c,0.,np.arange(321)*np.pi/640)[1]))
-        for radial in np.array_split(y,3):
-            o=Surface(cfg,radial,phi,0.)
-            def pose(q):return o.direct(np.r_[K,q[h:]],q[:h]-np.array(cfg["arclength_modes"]),False)
-            X=(1-s)*pose(v0)+s*pose(v1)
-            blocks.append(gram(X).T)
+    for radial in np.array_split(y,3):
+        o=Surface(cfg,radial,phi,0.)
+        def pose(q):return o.direct(np.r_[K,q[h:]],q[:h]-np.array(cfg["arclength_modes"]),False)
+        all_poses=np.stack([pose(row) for row in rows])
+        tables=[]
+        for r,t in enumerate(times):
+            X=np.einsum("i,iakn->akn",tmap[r],all_poses)
+            tables.append(gram(X).T)
             unit=np.ones(o.nodes)
             z=o.local(X,unit,unit,np.zeros((3,o.nodes)),True)
             z["time"]=float(t);geo.append(z)
-            del X,o
-        H.append(np.vstack(blocks))
-    H=np.stack(H)
+        H.append(np.stack(tables))
+        del o,all_poses
+    H=np.concatenate(H,axis=1)
     lo,hi=price_field(H[len(times)//2],H)
     err=np.maximum(hi-1,1-lo)
     ti,jj=np.unravel_index(err.argmax(),err.shape)
@@ -811,7 +821,7 @@ def audit_ladder(cfg,K,rows,test,collocation):
     log("HALF_TEST",collocation=collocation,times=len(times),peak=float(err[ti,jj]),
         pos=[float(times[ti]),float(y[jj//len(phi)]),float(phi[jj%len(phi)])],
         gap=float(marks_x[0]-marks_x[-1]),near_gap=float(marks_x[0]-marks_x[-2]),
-        first=float(rows[0,0]),near_first=float(f(1-2*times[-2])[0]),turn=float(min(turns)),
+        first=float(rows[0,0]),near_first=float(tmap[-2]@rows[:,0]),turn=float(min(turns)),
         focal=worst("focus"),cylinder=worst("cylindrical"),radius=worst("radius"),
         min_z=min(z["min_z"] for z in geo),min_area=min(z["area"] for z in geo))
     log("HALF_PRICE",**time_price(H,times,y,phi,cfg))
@@ -881,31 +891,137 @@ class LiveJets:
         V=[jet(rho,rho1,N,N1),jet(r,r1,N,N1)+c*T1,jet(s,s1,N,N1)-c*G1+c*jet(u,u1,T,T1)]
         return np.array([O,L]),np.array([U,V])
 
+def hermite(samples,n,d):
+    # Trigonometric interpolation in theta with s=cos(theta).
+    # Each column is scalar. Derivatives at the interior grid come
+    # from the same Lobatto samples by the sine transform.
+    from scipy.fft import dct,dst
+    waves=dct(samples,type=1,axis=0)/n
+    waves[0]*=.5;waves[n]*=.5
+    waves[d+1:]=0.
+    k=np.arange(1,n,dtype=float)[:,None]
+    deriv=-.5*dst(k*waves[1:n],type=1,axis=0)
+    step=np.pi/n
+    price=(step/3.)*deriv
+    radius=(step**4/384.)*np.sum((k**4)*np.abs(waves[1:n]),axis=0)
+    return price,radius
+def HermiteAudit(cfg,K,rows):
+    d=len(rows)-1
+    n=cfg["dense"]*d
+    t=(1.-np.cos(np.pi*np.arange(n+1)/n))/2
+    T=interpolation(d+1,t)
+    h=len(cfg["arclength_modes"])
+    v=np.unique(np.r_[marks(cfg,[.026,.124,.197,.286,.462,.568,.647,.737,.885,.984]),cfg["frozen"][-1]["extra"],.99986])
+    phi=np.unique(np.r_[0.,np.pi/2,(np.arange(149)+.428)*np.pi/298,cfg["frozen"][-1]["angles0"]])
+    def eig(a,b,c):
+        return .5*(a+c-np.hypot(a-c,2*b))
+    S=dict();mins=np.full(4,np.inf);hmin=np.full(4,np.inf)
+    def report(name,F):
+        m=np.max(F)
+        if name not in S or m>S[name][0]:
+            i,j=np.unravel_index(np.argmax(F),F.shape)
+            S[name]=[float(m),float(t[i]),float(o.V[j]),float(phi[j%len(phi)])]
+    for radial in np.array_split(v,24):
+        o=Surface(cfg,radial,phi,0.)
+        def pose(x):return o.direct(np.r_[K,x[h:]],x[:h]-np.array(cfg["arclength_modes"]),False)
+        P=np.stack([pose(x) for x in rows])
+        G=tuple(gram(P[d//2]))
+        H=np.empty((8,n+1,o.nodes))
+        for i,row in enumerate(T):
+            F,U,V,A,B,D=np.einsum("i,iakn->akn",row,P)
+            a,b,c=dot(U,U),dot(U,V),dot(V,V)
+            gh,gl,_=pencil(G,(a,b,c))
+            H[0,i]=np.maximum(gh-1.,1.-gl)
+            q=a*c-b*b
+            M=outer(V,U)
+            R=cfg["R"]
+            x,y,z=[R*dot(M,J) for J in [A,B,D]]
+            hi,lo,_=pencil((a,b,c),(x/np.sqrt(q),y/np.sqrt(q),z/np.sqrt(q)))
+            H[1,i]=np.maximum(hi,-lo)
+            H[2,i]=q*q*a-(x*x*c-2*x*y*b+y*y*a)
+            H[3,i]=q*q*b-(x*y*c-(x*z+y*y)*b+y*z*a)
+            H[4,i]=q*q*c-(y*y*c-2*y*z*b+z*z*a)
+            H[5,i]=U[2]/(1.-o.V)
+            p=M[:2]/(1-o.V);z0=F[:2]/(1-o.V)
+            H[6,i]=dot(p,z0)
+            H[7,i]=q*H[6,i]**2-(R*dot(p,p))**2
+        report("metric",H[0]);report("focal",H[1])
+        L=H[2:5];ref=eig(*L)
+        mins[0]=min(mins[0],ref.min())
+        data=[hermite(V,n,d*10) for V in L]
+        step=np.stack([v[0] for v in data])
+        a,b,c=[v[1] for v in data]
+        rem=b+np.maximum(a,c)
+        qmin=ref.min(axis=0)
+        for sign in [-1,1]:
+            qmin=np.minimum(qmin,eig(*(L[:,1:-1]+sign*step)).min(axis=0))
+        hmin[0]=min(hmin[0],np.min(qmin-rem))
+        for j,k in enumerate((1,3,10),1):
+            Z=H[j+4]
+            step,rem=hermite(Z,n,d*k)
+            mins[j]=min(mins[j],Z.min())
+            low=np.minimum(Z.min(axis=0),(Z[1:-1]-abs(step)).min(axis=0))
+            hmin[j]=min(hmin[j],np.min(low-rem))
+        del o,P,H
+    log("HERMITE_BOUND",degree=d,n=n,size=len(v)*len(phi),peaks=S,values=mins.tolist(),lower=hmin.tolist(),
+        price=S["metric"][0]/np.cos(np.pi*d/n))
+
 class Frozen:
     def __init__(self,cfg,rows,K,stage):
         self.cfg=cfg;self.K=K
         f=material_series(rows)
         self.M=stage["half"]
         m=self.M
-        self.fields=np.stack([f(1-i/m) for i in range(m+1)])
+        self.parameters=(1.-np.cos(np.arange(m+1)*np.pi/(2*m)))*.5
+        self.parameters[-1]=.5
+        self.fields=interpolation(len(rows),self.parameters)@rows
+        half=len(rows)//2
+        old=.5*(1.-np.cos(np.arange(half+1)*np.pi/(2*half)))
+        modes=len(cfg["arclength_modes"])
+        law=np.cos(np.outer(np.arange(1025)*np.pi/2048,2*np.arange(1,modes+1)))
+        replaced=[]
+        for j,t in enumerate(self.parameters[1:-1],1):
+            i=min(half-1,max(0,np.searchsorted(old,t)-1))
+            r=(t-old[i])/(old[i+1]-old[i])
+            chord=(1.-r)*rows[i]+r*rows[i+1]
+            # At inserted sites, reduce the extrapolation of the
+            # arclength law only when its derivative is too small.
+            u=self.fields[j]
+            slopes=1.+law@u[:modes]
+            if np.min(slopes)<.081:
+                anchor=1.+law@chord[:modes]
+                mask=slopes<.081
+                alpha=0. if np.min(anchor)<.081 else float(np.clip(np.min((anchor[mask]-.081)/(anchor[mask]-slopes[mask]+1.e-22)),0,1))
+                if np.min(anchor)<.081:alpha=0.
+                u[:modes]=chord[:modes]+alpha*(u[:modes]-chord[:modes])
+                replaced.append([j,alpha,float(np.min(1.+law@u[:modes]))])
+        log("ANGLE_TRANSFER",sites=replaced)
+        self.fields[-1]=rows[len(rows)//2]
+        self.fields[0]=rows[0]
+        if len(rows)==2*m+1:self.fields=rows[:m+1].copy()
         self.N=stage["multiple"]
         P=m*self.N
         t=np.arange(P)/self.N
         j=np.floor(t).astype(int);s=t-j
         J=np.eye(m+1)
-        self.time=((1-s[:,None])*J[j]+s[:,None]*J[j+1])[:,:m]
+        self.time=np.eye(m+1)[:,:m]
+        self.amplitude=np.cos(np.arange(P)*np.pi/(2*P))
+        self.cardinal=interpolation(2*m+1,(1-self.amplitude)*.5)
         h=self.head=len(cfg["arclength_modes"])
         phi=np.unique(np.r_[0.,np.pi/2,(np.arange(stage["angles"])+stage["shift"])*np.pi/2/stage["angles"],stage["angles0"]])
+        one=np.unique(np.minimum(phi,np.pi/2-phi))
+        one=one[one<np.pi/4-1.e-10]
+        phi=np.r_[one,np.pi/4,np.pi/2-one[::-1]]
         v=marks(cfg,stage["off"])
         v=np.unique(np.r_[v,stage["extra"]])
         self.v=v;self.phi=phi;self.gap=(1.-v[None,:,None])
         o=Surface(cfg,v,phi,0.)
         def geometry(r):
             return o.direct(np.r_[K,r[h:]],r[:h]-np.array(cfg["arclength_modes"]),False).reshape(6,3,len(v),len(phi))
-        Y=geometry(f(0.))
+        Y=geometry(self.fields[-1])
         self.G=tuple(v[None] for v in [dot(Y[1],Y[1]),dot(Y[1],Y[2]),dot(Y[2],Y[2])])
         controls=np.stack([geometry(u) for u in self.fields])
-        positions=(1-s[:,None,None,None,None])*controls[j]+s[:,None,None,None,None]*controls[j+1]
+        positions=controls.copy()
         self.live=LiveJets(cfg,phi)
         self.active=np.stack(o.active)
         self.cap=o.pole.reshape(6,3,len(v),len(phi))
@@ -1106,9 +1222,23 @@ class Frozen:
         v=self.time.T@np.einsum("hjrp,htrp->tj",self.cap,G[:,2])
         H=np.column_stack([extra,v[:,0],v[:,1]*self.new_pole[:,2]+v[:,2]*self.new_pole[:,1],Y])
         return self.scale*np.concatenate([solve_triangular(B,x,lower=True,check_finite=False) for x,B in zip(H,self.pre)])
+    def flip(self,Y):
+        Z=Y[:,[1,0,2],:,:,::-1].copy()
+        Z[[2,4]]*=-1
+        return Z
+    def curve(self,Y):
+        # Y is [jet, coordinate, time, radius, angle].
+        Q=np.concatenate([Y,self.flip(Y[:,:,self.M-1::-1])],axis=2)
+        n=len(self.cardinal)
+        return (self.cardinal@Q.reshape(6,3,2*self.M+1,-1)).reshape(6,3,n,len(self.v),len(self.phi))
+    def adjoint_curve(self,G):
+        T=(self.cardinal.T@G.reshape(6,3,len(self.cardinal),-1)).reshape(6,3,2*self.M+1,len(self.v),len(self.phi))
+        left=T[:,:,:self.M+1].copy()
+        left[:,:,:self.M]+=self.flip(T[:,:,:self.M:-1])
+        return left
     def price(self,z,power,threshold,bend,margin,info=False):
         cfg=self.cfg
-        F,V,W,A,B,D=self.forward(z)
+        F,V,W,A,B,D=self.curve(self.forward(z))
         a,b,c=dot(V,V),dot(V,W),dot(W,W)
         gh,gl,proj=pencil(self.G,(a,b,c))
         ar=np.sqrt(a*c-b*b);N=outer(W,V)/ar
@@ -1122,7 +1252,7 @@ class Frozen:
         if info:
             E=np.maximum(gh-1.,1.-gl)
             i,j,k=np.unravel_index(E.argmax(),E.shape)
-            return dict(peak=float(E.max()),site=[i/(2*self.N*self.M),float(self.v[j]),float(self.phi[k])],
+            return dict(peak=float(E.max()),site=[float((1-self.amplitude[i])/2),float(self.v[j]),float(self.phi[k])],
                 gap=float(self.dist),turn=float(np.min(1+self.coeff@self.live.turn.T)),focus=float(np.maximum(kh,-kl).max()),cyl=float(cyl.min()),vert=float(vert.min()),rad=float(rad.max()))
         cost=0.
         unit=.004
@@ -1154,7 +1284,7 @@ class Frozen:
         turn=1+self.coeff@self.live.turn.T
         extra=(term(turn-.971*C0(cfg)/R,.18)-term(.105-turn,.25))@self.live.turn
         extra[0]-=term(cfg["gap"]-self.dist,11.)*self.d_dist
-        J=self.backward(np.stack([GF,GV,GW,-R*u*N,-R*v*N,-R*w*N]),extra)
+        J=self.backward(self.adjoint_curve(np.stack([GF,GV,GW,-R*u*N,-R*v*N,-R*w*N])),extra)
         value=(power*cost)**(1./power)
         return value,J*(value/(power*cost))
 def elevate(cfg,y):
@@ -1192,7 +1322,7 @@ def main():
             path=out/(name+".npz")
             rows=obj.compose(z)
             assert np.max(abs(rows[obj.M]-fixed))<2.e-13
-            np.savez_compressed(path,K=K,rows=rows,short=True,chain=True,ladder=True,frozen=True,stage=j)
+            np.savez_compressed(path,K=K,rows=rows,short=True,chain=True,ladder=True,frozen=True,chebyshev_xyz=True,stage=j)
             return hashlib.sha256(path.read_bytes()).hexdigest()
         for count,*args in stage["prices"]:
             def fun(u):return obj.price(u,*args)
@@ -1219,4 +1349,5 @@ def main():
         del obj
         for k in (0,1):
             audit_ladder(cfg,K,y,cfg["checks"][k],not k)
+    HermiteAudit(cfg,K,y)
 if __name__=="__main__":main()
