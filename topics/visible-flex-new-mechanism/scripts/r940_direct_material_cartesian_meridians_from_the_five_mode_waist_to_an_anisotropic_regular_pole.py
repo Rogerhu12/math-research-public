@@ -457,6 +457,7 @@ class Refit:
         self.x=x.copy()
         n=stage["angles"]
         phi=np.pi*(np.arange(n)+stage["shift"])/n
+        phi=np.unique(np.r_[phi,np.arange(2)*np.pi/2,(np.arange(2)[:,None]*np.pi/2+np.linspace(-.145,.145,52)).ravel()%np.pi])
         self.phi=phi
         k=2*len(cfg["arclength_modes"])
         self.k=k;self.x0=x[k:].reshape(2,-1)
