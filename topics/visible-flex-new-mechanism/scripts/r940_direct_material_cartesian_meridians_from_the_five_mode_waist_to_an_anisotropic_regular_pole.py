@@ -120,21 +120,21 @@ def bernstein(cfg,vec,K):
         for H in coeff:result.extend((D*H).tolist())
     return Matrix(result)
 
-def grad(v,h):return [(b-a)*(len(v)-1)/h for a,b in zip(v,v[1:])]
+def grad(v,h):return [(b-a)*((len(v)-1)/h) for a,b in zip(v,v[1:])]
 def down(v,dv):
     # v as Bernstein of degree d with value zero at the right end.
     # Divide by 1-y on a final span of length dv.
     n=len(v)-1
-    return [u*n/((n-j)*dv) for j,u in enumerate(v[:-1])]
+    return [u*(n/((n-j)*dv)) for j,u in enumerate(v[:-1])]
 def elevate(v):
     n=len(v)
-    return [v[0]]+[(v[i]*(n-i)+v[i-1]*i)/n for i in range(1,n)]+[v[-1]]
+    return [v[0]]+[(v[i]*(n-i)+v[i-1]*i)*(one/n) for i in range(1,n)]+[v[-1]]
 def mulh(v,a,b):
     n=len(v)
-    return [a*v[0]]+[(a*(n-i)*v[i]+b*i*v[i-1])/n for i in range(1,n)]+[b*v[-1]]
+    return [v[0]*a]+[(v[i]*(a*(n-i))+v[i-1]*(b*i))*(one/n) for i in range(1,n)]+[v[-1]*b]
 def times(p,q):
     a=len(p)-1;b=len(q)-1
-    return [sum((p[i]*q[j-i])*(comb(a,i)*comb(b,j-i)) for i in range(max(0,j-b),min(j,a)+1))/comb(a+b,j) for j in range(a+b+1)]
+    return [sum((p[i]*q[j-i])*(comb(a,i)*comb(b,j-i)) for i in range(max(0,j-b),min(j,a)+1))*(one/comb(a+b,j)) for j in range(a+b+1)]
 def zipadd(a,b):return [u+v for u,v in zip(a,b)]
 def zipsub(a,b):return [u-v for u,v in zip(a,b)]
 def dots(X,Y):
@@ -144,7 +144,7 @@ def make_field(M,k,cfg,last):
     a=1-cfg["mesh"][k];b=1-cfg["mesh"][k+1]
     dv=a-b;h=cfg["h"];L=cfg["L"];C=cfg["C"]
     F=[[Poly(r) for r in M[18*k+6*j:18*k+6*(j+1)]] for j in range(3)]
-    dphi=lambda X:[p.derivative()/h for p in X]
+    dphi=lambda X:[p.derivative()*(one/h) for p in X]
     out=[]
     for x in F:
         u=grad(x,dv)
@@ -157,8 +157,8 @@ def make_field(M,k,cfg,last):
             v=down(v,dv)
             q=down(down(q,dv),dv)
             z=down(down(z,dv),dv)
-        out.append([x,[w/L for w in u],[w/C for w in v],[w/L**2 for w in p],
-                    [w/(L*C) for w in q],[w/C**2 for w in z]])
+        out.append([x,[w*(one/L) for w in u],[w*(one/C) for w in v],[w*(one/L**2) for w in p],
+                    [w*(one/(L*C)) for w in q],[w*(one/C**2) for w in z]])
     X,U,V,P,Q,D=[list(z) for z in zip(*out)]
     g=[dots(U,U),dots(U,V),dots(V,V)]
     all_fields=X+U+V+P+Q+D
