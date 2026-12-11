@@ -52,3 +52,24 @@ The fit uses the complete physical sections produced after the high-curvature re
 These are new physical surfaces. The earlier exact endpoint widths, the earlier free registration and its full metric residuals do not refer to these polynomials. Directed verification below uses the polynomial coefficients themselves, including a smooth material clock through the chosen finite markings.
 
 [All nine reciprocal-radius polynomials and sampled constraints](https://github.com/Rogerhu12/math-research-public/actions/runs/48748885364/artifacts/16502384738). ZIP SHA-256 9182c5d23c4d2d91c54c783613b4610c762608c29df1877f9fd0c0c71db6632c.
+
+
+## An explicit analytic sphere movie with a material saddle and strict global geometry
+
+Fix the three degree-six coefficient arrays. On each half of the time interval interpolate \(U\) and its center affinely in a smooth increasing time parameter, taken flat at both ends. This gives a smooth movie on the whole closed sphere. The certificate evaluates 6,144 normalized cube-face centers, using 160-bit arithmetic on the actual binary coefficients and axes. The angular Bernstein denominator is \(1-36/32^2=.96484375\).
+
+| Quantity certified on the complete sphere | Initial | Middle | Terminal |
+|---|---:|---:|---:|
+| Lower bound for \(U\) | .23020369 | .25171434 | .18597581 |
+| Upper bound for \(.987\|A\|\) | .847318 | .913166 | .936490 |
+| Upper bound for \(.987w\) | .728423 | .727762 | .741387 |
+
+The convex interpolation therefore gives **reach at least .987 for every time**. The full initial diameter is less than **8.687957971**, and the separation of the two designated terminal axial points is greater than **9.961350709**. The unmarked endpoint Hausdorff separation under all Euclidean isometries consequently exceeds **.6366963694**.
+
+The ten designated material directions at each endpoint and the middle time are normalized from their stored vectors. Transport each along the normalized linear interpolation between the consecutive directions. Keep an eleventh direction, the saddle, fixed. A directed subdivision into eleven time intervals gives pairwise unit chord distance greater than .0130012 along the complete eleven-point paths and rules out a vanishing interpolating vector. To construct a smooth material flow, use disjoint spherical cutoffs around these eleven paths, with radii less than one quarter of the separation. At time \(t\), the ambient tangent field for center \(m_i(t)\) is the cutoff times \((I-nn^\top)m_i'(t)\). The sum gives the exact prescribed motion at each center. It has a smooth flow on the compact sphere; the common time parameter can be flat at the middle and outer endpoints. Alternatively the strictly positive-definite Gaussian Gram interpolant of the velocities gives a global smooth field with the same eleven tracks.
+
+At the fixed saddle, the same tangent frame gives one value of \(A(v,v)\) below \(-.01199999\) and the orthogonal value above .45489495 on all three sections. Convexity of these two signed inequalities preserves strict negative Gauss curvature at the same material site throughout the movie. The actual width, both endpoint arrays of material positions, translations and the two determinant signs were enclosed again. For the two signs, the largest labeled motions after alignment are greater than **3.1426915711** and **3.0224700196**, whereas \(.3D_0<2.606387392\).
+
+This is one whole smooth physical movie with a smooth material registration, a persistent nonconvex point, a uniform tube, both signed material margins and a strict unmarked endpoint gap. No common metric or fixed-input machine-precision refinement follows from these inequalities.
+
+[Full angular enclosures and the continuous material paths](https://github.com/Rogerhu12/math-research-public/actions/runs/48749943774/artifacts/16501994445). Archive SHA-256 c202e1438751e461c080846e045368770cfc2a2a6b6d1af1374f8e0fb857f017.

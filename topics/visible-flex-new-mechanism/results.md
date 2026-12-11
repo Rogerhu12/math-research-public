@@ -516,3 +516,5 @@
 - R940 已证明 [新实闭球两轴全Gram](results/R940-a-global-regular-registration-with-full-gram-control-on-the-actual-mirrors-and-waist.md) 首四根修正体全时闭嵌入与异像，固定g使整腰极点零误、双轴全谱<2.036e−7；其焦量实测2.654超限，改物继续。
 
 - [倒径函数的全时凸法管门](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md)。正U给(X−C)·N=1/w，r‖Hess U+Uσ‖与r√(U²+|∇U|²)同时≤1足保整双侧reach；两门在U的凸插值下保真。球多项式可用二阶Bernstein由有限角网严证全域，固定鞍点两号亦可保。
+
+- [六次解析闭球的全时严格法管与双宏](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#an-explicit-analytic-sphere-movie-with-a-material-saddle-and-strict-global-geometry)。D₀<8.687957971、全时reach≥.987、δE>.6366963694、同末两号>3.1426915711/3.0224700196；10活动标+静鞍的全时球角距>.0130012。固定g与精化待付。

@@ -350,3 +350,5 @@
 - [倒径函数的全时凸法管门](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md)。正U给(X−C)·N=1/w，r‖Hess U+Uσ‖与r√(U²+|∇U|²)同时≤1足保整双侧reach；两门在U的凸插值下保真。球多项式可用二阶Bernstein由有限角网严证全域，固定鞍点两号亦可保。
 
 - A 在 .github/workflows/ 增加 analytic-oval-thirty-two-slab-tube.yml，用于四量叶上37步修正后的新物全时物理法管、初径和水平嵌入另作完整有向覆盖。。
+
+- [六次解析闭球的全时严格法管与双宏](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#an-explicit-analytic-sphere-movie-with-a-material-saddle-and-strict-global-geometry)。D₀<8.687957971、全时reach≥.987、δE>.6366963694、同末两号>3.1426915711/3.0224700196；10活动标+静鞍的全时球角距>.0130012。固定g与精化待付。
