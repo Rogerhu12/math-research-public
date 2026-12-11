@@ -8,15 +8,7 @@
 
 ## A root　半转回带与单盖
 
-[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/25b66128f71784d6c5be17b15e3b330d8cedb5d0/topics/visible-flex-new-mechanism/HANDOFF.md)。 十五边旧卷盘被四球排除。新偶卷环材幅>2.7729；[全时精确环带](results/R940-the-twenty-one-unit-rolling-annulus-closes-exactly-and-stays-embedded-throughout-the-motion.md)与[全时.92球](results/R940-both-orders-of-the-radius-point-nine-two-normal-ball-hold-on-the-actual-whole-time-rolling-annulus.md)已经证明，仍缺真盖、整管和同一g。初径先取<9.20。
-
-[平领相交](results/R940-a-flat-physical-continuation-stops-before-two-prescribed-ruling-families-can-intersect.md) C²已足以使非零平行母线和二形沿平域直线延伸，平柱半宽≤g/|Δq|。
-
-[中相闭球](results/R940-a-complete-thick-midpoint-sphere-on-the-exact-annulus-by-lifting-a-planar-profile.md) 中相有完整C²闭球，reach≥.91，度量显式，宽平领仍需在别相满足相交门。
-
-[三相迫负曲率](results/R940-two-bending-signs-and-a-third-phase-intersection-force-intrinsic-negative-curvature-at-controlled-distance.md) 两相相反弯曲在假设非负K的邻域内强迫平坦，沿收缩三角形延伸至另一相母线相交，不要求先给补域坐标。
-
-[非平真补片](results/R940-the-exact-moving-annulus-has-two-signed-nonflat-wings-with-a-common-warped-metric-and-controlled-normal-balls.md) 两口各接深.36的变螺距实片，精确共用J=1+.008r³及负K，连原环带全时保.92有序球；仍余两条整边。
+[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/e30036cd1c03104c79fe30cd7c72146b03b92b7d/topics/visible-flex-new-mechanism/HANDOFF.md)。 十五边旧卷盘被四球排除。新偶卷环材幅>2.7729；[全时精确环带](results/R940-the-twenty-one-unit-rolling-annulus-closes-exactly-and-stays-embedded-throughout-the-motion.md)与[全时.92球](results/R940-both-orders-of-the-radius-point-nine-two-normal-ball-hold-on-the-actual-whole-time-rolling-annulus.md)已经证明，仍缺真盖、整管和同一g。初径先取<9.20。
 
 [扫端曲率级数](results/R940-an-end-of-a-turn-sweeping-a-seam-kills-the-curvature-series-in-a-class-of-radial-extensions.md) 在单侧光滑展开及母线向导数C²匹配类，扫动弯端使公共K沿该段横向全阶消失；不推及一般C²。
 
@@ -37,6 +29,14 @@
 [坡波真双盘](notes/2026-12-11-new-spatial-waist-harmonics-and-the-shape-of-both-physical-disks-at-fixed-horizontal-projection.md) 双盖独谱.057160/.055648，主焦1.025723/1.008826，北焦峰已到极区；仍保扫迹和腰标。
 
 [全纬材料幅](results/R940-a-single-envelope-over-both-actual-lids-can-determine-the-exact-quarter-period-material-displacement.md) 互补纬八标的双刚姿平方误共用一个倾角变量。可在实盖内选保护标替代固定.8845轴差，给出整载体幅精确判据。
+
+[固定接点闭带](results/R940-a-continuous-return-with-every-ruling-direction-and-material-junction-fixed-on-the-whole-time-interval.md) 新21.5周期固定斜率与两口全部接点，2048盒闭合，曲率<1.070。5–8段全时严格正，材料幅>2.7729。
+
+[固定口全时法球](results/R940-the-annulus-with-all-junctions-fixed-has-global-balls-on-the-entire-time-interval.md) 全时嵌入与双向.914球已证，保带的达标闭补须D₀>8.9058；先保D₀<9.14。
+
+[变水平腰真双盖](notes/2026-12-11-the-actual-horizontal-curvature-of-the-swept-oval-and-the-signed-caps.md) 独谱.049339/.050417，主焦1.05280/1.06014，球样.28596。
+
+[实盖内八标](notes/2026-12-11-an-eight-mark-orbit-inside-the-actual-lid-with-both-projected-radii-free.md) 内纬材料下界.88514，轴差反升至.89203；独谱.05240/.04813，主焦1.02368/1.01508。
 
 ## B global　卷盘与完整外壳
 
