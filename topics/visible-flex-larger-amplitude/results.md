@@ -23,3 +23,5 @@
 - [R2190](results/R2190-redistributed-rim-knots-on-two-frozen-normal-designs.md) All eighteen fixed-time tests improve with more end knots. The two nine-time peaks decline to 1.92800 and .314842 ppb. The latter design still exceeds the former sufficient curvature ceiling.
 
 - [R2096](results/R2096-whole-disk-darboux-sandwiches-and-two-true-polar-load-intervals.md) proves upper and lower Darboux barriers on both complete material disks, including the poles, at R2052 clocks 30 and 32. The true inward height derivatives lie within 0.000672069 and 0.000616226 of the prescribed centers, and the R2076 test fields have directed physical load intervals.
+
+- [R2100](results/R2100-outer-rim-zero-tests-isolate-the-physical-waist-load.md) isolates two waist-only signed tests whose independent ratios are 1.099918 and 1.099658. Their fields vanish identically on the polar rim, so their exact weak condition is independent of every possible polar trace.
