@@ -75,3 +75,5 @@ An independent check now reads the actual $X_{yy}$ at the pole itself, at geomet
 
 This normalization issue does not alter the fixed comparison metric, its exact pole curvature certificate, or the complete polar-ball area exclusion. Those proofs read the common tensor coefficients directly.
 
+The direct Cartesian audit completed successfully in run 48722842270. Across all seventeen clocks, the largest discrepancy between the recovered physical Hessian entries and the intended entries was $2.775557561563\,10^{-16}$. The largest actual determinant discrepancy from $\kappa=-0.2$ was $3.053113317720\,10^{-16}$. The calculation used the original saved physical fields, the corrected mixed factor, and the full pole evaluator. It verifies the implemented pole normalization and projection. It supplies no complete-cap metric or reach certificate.
+
