@@ -179,3 +179,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.686.** [Integral rotation modules and an exact simultaneous index for the original polynomials](results/R57-686.md). 惰性处证明完整形式截面的驯不变部分为秩一自由岩泽模，整旋转差分模p恰推移p+1次。原多项式在二次差分商上的N阶截断给通常主部半长加高度的精确读数。两种素数在相邻幂格之间合给指数对数4N log N+O(N)。
 
 - **R57.687.** [Logarithmically many rational rotations generate the simultaneous lattices, with bounded integral solutions](results/R57-687.md). N阶截断只需O(log N)个范数O(N⁴)的高斯有理旋转。列表与曲线和差分幂次无关。对固定多项式用交换关系给出原整格内系数对数O(N log N)的解，只另付固定坏素数的线性代价。
+
+- **R57.688.** [A polynomial lower bound on the product of the distinct primes needed by rotation differences](results/R57-688.md). 若原多项式的N阶截断由任意正阶旋转差分表示，且输入只在固定坏素数及旋转所用素数处容许分母，则旋转中不同分裂素数的乘积R至少是N的固定正幂。当R≤N^η时额外共同分母对数至少为常数乘Q^(−ω(R)) N log N。
