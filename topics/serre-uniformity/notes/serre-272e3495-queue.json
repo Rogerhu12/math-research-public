@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-a-uniform-square-root-saving-in-the-primitive-cm-direction-by-comparing-two-neighbor-primes",
+  "summary": "对任意原始虚二次方向范数 m，两种迹合计的接触标签数一致为 Oε(p m^{-1/2+ε})。因此 q≥p^δ 若覆盖固定正比例，来自一个绝对有界判别式的阶。证明比较同余的两个邻格算子，消去全部旋量特征。",
+  "gap": "仍须压低有界判别式方向和小 q 的总赋值，或从原曲线的多个几何约束排除这些支撑。",
+  "more": "把正比例迫出的有限 CM 方向接入原曲线的局部逼近，含坏水平 p。",
+  "msg": "save a uniform square root of the primitive CM norm by comparing two ternary neighbor operators"
+ }
+]
