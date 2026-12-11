@@ -61,10 +61,14 @@
     {
       "id": 16547522446,
       "sha256": "4e247d3736963c8d1e68275e2952b1e688c96be0c8e586e29c4a2323070bb330"
+    },
+    {
+      "id": 16550358460,
+      "sha256": "aed944a6c60096122b043355eb837d251585c30ad7f9983c6b1ef92263f8b119"
     }
   ],
   "repair_broad_physical_sites": true,
-  "physical_repair_source": "e88e0fb58a02c6985da3c527a2cfc9160983ca17",
+  "physical_repair_source": "c7550428aa6c793649c9fe2785df985fb05ae0c8",
   "restore_four_broad_world_layers": true,
   "continue_both_true_feet": true,
   "continue_third_order_waist": true,
@@ -89,8 +93,12 @@
     {
       "id": 16547522446,
       "sha256": "4e247d3736963c8d1e68275e2952b1e688c96be0c8e586e29c4a2323070bb330"
+    },
+    {
+      "id": 16550358460,
+      "sha256": "aed944a6c60096122b043355eb837d251585c30ad7f9983c6b1ef92263f8b119"
     }
   ],
   "restored_environment_layers": 28,
-  "full_latitude_model": "the measured twenty-eighth body and all true contacts of the rejected axial sleeve"
+  "full_latitude_model": "Restore the measured twenty-eighth world and all true contacts of the rejected six-pose latitude motion. Fit entire actual-circle length ratios and increasing whole-period angle lifts against the same initial body."
 }
