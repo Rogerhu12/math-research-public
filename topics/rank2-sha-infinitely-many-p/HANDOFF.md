@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d614b2cfd560b879462e3ba3811b3c9071f9652a
+最近读过的提交：56d0356db21d114ec6b27a1a9535dddfb5f2fa89
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1888：The fixed unit obstruction at one short reflection prime and simultaneous ray characters at several such primes
-
-单个短反射素位覆盖模数 m 的必要条件是固定非挠单位的剩余阶整除 (q+1)/m，并有显式固定范数界。多个不同反射素位则精确由四条反实 S 单位行控制，两个 Robert 杯积经交叉相乘可保持各处实际相同的局部值。[完整证明](results/R1888-the-fixed-unit-obstruction-at-one-short-reflection-prime-and-simultaneous-ray-characters-at-several-such-primes.md)。
 
 ### R1889：The common squarefree modulus on a fixed genus and the rational Frobenius projection
 
@@ -43,3 +39,7 @@
 ### R1893：The two ordinary Euler factors, rational reflection primes, and the single norm ideal on the conjugate division axis
 
 普通分裂研究素数的两枚中央 Euler 因子乘积恰为相应固定曲线有限群阶除 p，两共轭 CM 轴均有原始整坐标。反射素数的有理杯积由单个次数 2(p−1) 的单侧除点域中一枚理想检测，并保留通常主部的全深密度尺度。[完整证明](results/R1893-the-two-ordinary-euler-factors-and-the-single-reflection-norm-ideal-on-the-conjugate-division-axis.md)。
+
+### R1894：One closed CM isogeny path for all rational sources and their actual positive logarithm sums
+
+在判别式 −w 的 h 个实际有理源上固定同次数且素于 2Nwq 的一条闭合同源路径，仅选一条起始 q 线。相邻起点只改变一源。固定日志原点和随路径传入原点两法下，均有正比例起点使全 h 源按共同 q 线合并的正投影加权和非恒定，Frobenius 共轭线仍可成对合并。[完整证明](results/R1894-one-closed-cm-isogeny-path-for-all-rational-sources-and-their-actual-positive-logarithm-sums.md)。
