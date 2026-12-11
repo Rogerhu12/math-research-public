@@ -38,7 +38,15 @@
 
 [零可行罚](notes/R940-an-exactly-inactive-geometric-penalty-on-the-real-pole-and-waist-family.md) 全物仍 .042169，局部焦1.002534/嵌套1.001622。未把改变目标当完成。
 
-固定同一材料钟 t∈[0,1]，腰标角移 πt/2。现有同物已满足两种振幅和管。须求新的真实水平支撑、极点二次型、正向反坐标和共同 B 或更一般同一张量，使三分量误差同时达标，随即冻结 g 与解支做全域加密。允许同改腰形和角向加速，保持 K<0 的镜腰、腰标轴差和正向 chart。旧三相非径均张量解不作全时解用。
+[整盘面积势](notes/R940-the-full-physical-area-potential-solve-and-its-attained-two-jet-residuals.md) 真实Hess峰4.09降到.346686，norm差.032497，仍焦1.177093；现从实末场精确共用极点Gauss喷。
+
+[旧固定极点不可达整管](results/R940-the-fixed-polar-jet-of-the-cubic-tensor-family-exceeds-the-reach-curvature-bound.md) 旧张量极点 K∈[-17.644231,-17.644230]，腰直径强制 |K|≤12.585086，故不得冻结此 profile 求精确或趋零精化，已换可调共同极点数据。
+
+[旧完整极盘误差下界](results/R940-the-complete-fixed-polar-tensor-has-a-rigorous-three-ppm-metric-error-floor.md) 完整保存张量与 mandatory reach 的整盘面积矛盾给 ε>3.0338182492e−6，已严排此固定输入的一次1ppm；需改共同极点数据。
+
+[全角腰部三阶面积势](results/R940-the-horizontal-cap-forces-a-full-angular-third-area-jet-at-the-moving-waist.md) 真帽强制 f_uuu=CD³(K0²rho_t²−K0)−CDℓ²，含40频与二次时间，已显式保留且从757维实回件续到三标量时间控制。
+
+固定同一材料钟 t∈[0,1]，腰标角移 πt/2。现有同物已满足两种振幅和管。须求新的真实水平支撑、极点二次型、正向反坐标和共同 B 或更一般同一张量，使三分量误差同时达标，随即冻结 g 与解支做全域加密。允许同改腰形和角向加速，保持 K<0 的镜腰、腰标轴差和正向 chart。旧三相非径均张量解不作全时解用。完整旧 cubic 张量已被整极盘面积证排除1ppm，须改变极点二阶数据。新分支显式改共同极点 K 到−.2且物理 Hessian 行列式全时相同，同时继续修正极点三阶势和整角腰部三阶势的真实帽。每一项均从已保存末数组接续，新的几何与 g 需重新全域验证。
 
 [此前真卷十六补片、等轴空间腰、解析鞍腰等证据](https://github.com/Rogerhu12/math-research-public/blob/4b1025c4c4d0dca365963ab116e1f6a44d2f940c/topics/visible-flex-new-mechanism/open.md)。
 
