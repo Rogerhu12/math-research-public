@@ -193,3 +193,5 @@
 - [R2217](results/R2217-both-principal-curvatures-on-the-entire-waist-throughout-the-redesigned-motion.md) On the fixed R2142 sphere with its exact Hermite ties, both principal curvatures on the complete waist circle are strictly below 3.022 in absolute value at every time. The interval certificate covers all three time slabs with zero unresolved boxes.
 
 - [R2028](results/R2028-a-reach-constrained-boundary-flux-test-for-the-balanced-outer-annulus.md) The two balanced boundary traces obey a whole-annulus flux inequality for every material field if a fixed-metric filling satisfies the stated reach.
+
+- [R2155](results/R2155-the-full-time-tangent-rank-and-focal-test-on-the-fine-physical-sphere.md) The entire fine movie is embedded. Its reach truncated at .3308 equals its truncated focal radius, with no separate critical pair to test.
