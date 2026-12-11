@@ -29,3 +29,5 @@
 - [R2194](results/R2194-reach-transfer-from-length-distortion-and-a-short-chord-test.md) On R2151 a position change up to 4e-6 with the one-ppm metric and curvature at most 3.0229 preserves reach .330796. No separate bound on tangent rotation is needed. A continuous scalar selector enforces the tests. A separate design window permits a changed initial shape within .00008 and curvature up to 3.0234 under the stated length test.
 
 - [R2309](results/R2309-joint-time-and-material-derivatives-close-most-full-strength-metric-roots.md) Common time controls and material Hessian bounds close 20,403 of 20,736 full-strength Gram roots and certify the entire quarter-strength spline simplex.
+
+- [R2313](results/R2313-geometric-budgets-for-four-materially-localized-coefficient-groups.md) Four independent groups of spatially localized physical coefficients preserve full-time embedding and amplitude, with a common positive modulation retaining the full normal tube.
