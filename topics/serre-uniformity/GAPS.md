@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-all-elementary-divisors-of-the-actual-undivided-translation-image**](results/R2119-all-elementary-divisors-of-the-actual-undivided-translation-image.md) 已证明。对原始未饱和整球标记，完整计算联合平移像的全部初等因子与任意 p^a 深度的精确次数。关键是可除 p^i 后仍缺失的乘法投影恰等于半径 M−2i 与前一球饱和商之差。
+
+满平移像能排除额外的全局除点关系，仍须把这些约束转化为实际极点深度或各层相对 Sha 的矛盾。
+
 [**R2119-the-exact-joint-translation-lattice-of-the-whole-ball-over-all-original-torsion**](results/R2119-the-exact-joint-translation-lattice-of-the-whole-ball-over-all-original-torsion.md) 已证明。在原曲线全部挠点与所有基本混合线性塔的合成域上，整球饱和标记的除点平移格精确为 T 的 B 份和另一稳定格 T′ 的 D−B 份。所有加法导数仍独立。任意有限批好辅助层可同时取，无须好扭或最大异常素数。
 
 原始未饱和标记的各阶次数还需把乘法投影的核与全部初等因子放在同一个基下。
