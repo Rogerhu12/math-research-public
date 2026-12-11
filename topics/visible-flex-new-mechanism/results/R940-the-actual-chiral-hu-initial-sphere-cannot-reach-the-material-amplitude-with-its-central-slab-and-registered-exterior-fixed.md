@@ -225,3 +225,35 @@ Thus a single set of coefficients can exclude a full direction box. If the direc
  \sum_j|\alpha_j|\left[b_j+\frac{(|\bar d_j|+b_j)^2}{2r}\right].
 \]
 One must enclose the initial normal and initial position at the actual maximum. An isolated stored vertex attaining its own displacement threshold need not have a stationary material derivative. For a projected triangular face one may take the nearest of its three vertices as in the covering proof. Its Euclidean distance from \(X(p)\) is at most \(\mu+t_{\max}\). The corresponding intrinsic arc and initial normal change are bounded using the old reach. These errors enter the lower normal bound and \(b_j\) before testing a direction box. The existing vertex-only first-crossing computations use the original position inequalities.
+
+### The required change in normal at a nontranslated elliptic peak
+
+Fix two exact isometries \(X,Y\) of the same metric, in an oriented positive-curvature material cell where their second forms have the same definite sign. This holds for the exact connected family above. Suppose \(b=\max_M|Y-X-a|>0\) is attained at an interior point \(p\) of the cell; put \(e=(Y(p)-X(p)-a)/b\). If \(e\cdot N_X\) and \(e\cdot N_Y\) have the same nonzero sign, \(Y=X+a+be\) on a neighborhood of \(p\). In fact \(f=e\cdot Y\) and \(h=e\cdot X\) satisfy the same height equation
+\[
+ \det\nabla_g^2 h=K_g\det g\, (1-|dh|_g^2).
+\]
+The Hessians \((e\cdot N)II\) are on the same definite branch. Subtracting the equations gives a homogeneous linear elliptic equation for \(f-h\), with the averaged cofactor as principal matrix and no zeroth-order term. The strong interior maximum principle makes \(f-h\) constant on a neighborhood. There the bound on the full vector norm forces equality of the three coordinates after the one translation.
+
+If the frames are real analytic on the cell, the conclusion also holds when \(e\) is tangent. In that case \(e\) is tangent for both maps by the first-derivative identity above. Along any material geodesic through \(p\) the second derivative of the squared displacement there equals \(2|dY(v)-dX(v)|^2\). It must be nonpositive, so the two tangent frames agree. Their oriented normals also agree. Differentiating once more along this geodesic and using the vanishing of the third derivative at a maximum with zero second derivative yields
+\[
+ B_Y(v,v)B_Y(v,w)=B_X(v,v)B_X(v,w),\qquad dX_p(w)=e .
+\]
+Each definite binary quadratic is irreducible over the reals; neither linear factor is zero identically. The quadratics must be proportional, the squared factor must be one, and their common definite sign selects equality. Thus the displacement after subtraction of its constant value vanishes through order two.
+
+For clarity, write this last displacement in the initial moving tangent plane plus the initial normal, with covariant tangential coefficients \(Z_i\) and normal coefficient \(\varphi\). Use linear material coordinates centered at \(p\) in which \(B_X(p)=sI\), \(s=\pm1\). If there is a first nonzero homogeneous jet of degree \(m\ge3\), its tangential part solves the homogeneous Euclidean Killing equation, so it vanishes. Its normal part \(\varphi_m\) is nonzero. The order \(m\) term of the exact metric identity is
+\[
+ \operatorname{sym}D Z_{m+1}=s\varphi_m I .
+\]
+Products of two displacement derivatives have order at least \(2m-2>m\). These plane equations give the Cauchy–Riemann equations for \(Z_{m+1}\) and the compatibility equation \(\Delta\varphi_m=0\). In the fixed world direction \(e\), the order \(m+1\) term equals \(w\cdot Z_{m+1}-s(w\cdot x)\varphi_m\). Both terms have zero circular mean because \(m\ge3\). Their difference is nonzero: if it vanished identically, differentiation in direction \(w\) and the strain identity would give \((w\cdot x)\partial_w\varphi_m=0\). A nonzero homogeneous harmonic polynomial of degree at least two cannot be constant along this direction. The nonzero zero-mean term takes both signs, contradicting the maximum. Analyticity now gives the translation throughout the component. The tangent-case assertion here is restricted to the analytic frames.
+
+Consequently a genuinely nontranslated maximum on such an analytic elliptic cell requires
+\[
+ e\cdot N_Y=-e\cdot N_X\ne0,\qquad (e\cdot N_X)B_X\succ0,\quad(e\cdot N_Y)B_Y\prec0 .
+\]
+The equal absolute projections follow from stationarity and the common metric. The reverse definite signs would give a strict minimum of the height difference. In particular the angle between the two oriented normals is at least \(2\arcsin |e\cdot N_X|\).
+
+There is also a direct thickness restriction on the needed terminal normal. For the properly extended upper disk above, suppose \(z(p)\le H\), \(n_z(p)<0\). A downward vertical ray starting at \(p\) enters the positive side of this oriented plane. Far below the entire disk it lies in the negative side. It therefore meets the actual upper disk again at a strictly lower height; the added plane of height \(H\) cannot furnish this second point. The reach inequality at \(p\) gives
+\[
+ z(p)-\min_{\rm upper}z\ \ge\ 2r\,(-n_z(p)).
+\]
+The downward-normal requirement and the .02932 height floor act on the same terminal point. For instance, if the initial normal is vertical upward and \(e_z<0\), the required projection \(e\cdot N_Y=-e_z\) implies \(n_z\le1-2e_z^2\) by a scalar projection on \(e^\perp\). Thus \(z(p)-.02932\ge .54(2e_z^2-1)_+\) at a nontranslated analytic elliptic maximum of this type. For an actual tilted initial normal use \(m=-e\cdot N_X\); the greatest possible terminal vertical component is \(m e_z+\sqrt{(1-m^2)(1-e_z^2)}\). A material mark need not be a maximum. These conditions identify the normal and positional loads for a proposed cap and do not supply an isometric completion by themselves.
