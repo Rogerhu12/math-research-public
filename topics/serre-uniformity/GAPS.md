@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-nearly-linear-disjoint-matchings-without-any-height-or-denominator-restriction**（已证明）：[完整证明](results/R2119-nearly-linear-disjoint-matchings-without-any-height-or-denominator-restriction.md)。再用每个范数和每个素数能承担的总高度上界，将两种迹的匹配同时提升到 p^{1−ε}。可令所有 q 和 |Δ| 都大于 p^{1−ε}，跨两组的素数、斜率、原始范数和判别式均无重复，任意正比例子族皆可，无高度或分母假设。
+
+这些约束仍有可能由大量各承担有限份额的大判别式及大素数满足。需要对它们在同一实际曲线上的分布作进一步控制。
+
 **R2119-two-disjoint-nearly-square-root-matchings-for-every-original-exceptional-point**（已证明）：[完整证明](results/R2119-two-disjoint-nearly-square-root-matchings-for-every-original-exceptional-point.md)。完全去掉高度及分母限制。任意 ε>0，两种迹分别同时强迫至少 p^{1/2−ε} 个接触，跨两组的素数、原图标签、原始范数和 CM 判别式各自无重复，且 |Δ|>p^{1−ε}。对每个正比例子族亦成立。
 
 许多大判别式的接触仍可能彼此兼容。必须利用这些阶在相同原曲线上的额外算术关系，或把总量进一步限制到与两种高度恒等式冲突。
