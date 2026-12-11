@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：089f21b4357d067afa9f1abfdd8239359f993b6b。
+最近读过 README 的提交：9fc9826a2c23aad1707c9f29c10510fba6771b47。
 
 ## 近期已证明
+
+- [**R2119-uniform-complete-splitting-from-one-coefficient-prime-at-any-fixed-auxiliary-level**](results/R2119-uniform-complete-splitting-from-one-coefficient-prime-at-any-fixed-auxiliary-level.md) 已证明。对任意固定有限批素数层 r≥17 及其全部新形式商，只要原增强标记在 p 上某一个系数素位可除，就在 o(H) 以外真极同时强迫原射影域及该系数素位全部挠点完全分裂。几何常数与 p 无关。
 
 - [**R2119-a-small-marked-lifting-space-and-the-required-unmarked-global-classes**](results/R2119-a-small-marked-lifting-space-and-the-required-unmarked-global-classes.md) 已证明。在非循环第三层以上，即使允许标记内任意加性修正，每重数至多 2p^{i−2}+1 维新的乘法行能在标记内完整提升，故未标记的乘法或加性全局空间须合计至少 (j+O(1))p^{i−2} 维。并精确确定新乘法深度条件的联合核。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-sharp-local-multiplicative-cutoff-for-high-full-differences**](results/R2119-a-sharp-local-multiplicative-cutoff-for-high-full-differences.md) 已证明。非循环第三层起末轴八次差分使任意完整类在 pD 以上无分歧。对满足此界且乘法有限的类，完整 Kummer 条件等价于乘法单位深度严格超过 (p+2)D。未达新门槛时精确算出加性误差的最后跳。
 
-- [**R2119-a-global-power-equation-and-a-small-polynomial-test-at-the-split-exceptional-prime-for-every-rational-division-step**](results/R2119-a-global-power-equation-and-a-small-polynomial-test-at-the-split-exceptional-prime-for-every-rational-division-step.md) 已证明。分裂异常素数的每个原 Mordell 除点满足显式 Eisenstein 域 p 次幂方程，整链只需同一组二三进修正指数。由真实极点符号另得模 p² 的范数限制。对固定修正数据，每个除点的立方横坐标模 p 都落在同一 (p−1)/6 次非零多项式的根中。
-
 ## 当前缺口和工作文件
 
-需把外部类的下界和各真子域及相对 Sha 的限制合并，不能直接将外部类等同于额外秩。
+仍需控制那些在任何选定的系数素位都不可除的标记。
 
-比较末层各平面和直线上的提升与限制，逐一计算仍未标记的维数代价。
+用各素位的积分饱和格联合构造类群商，并比较可除与不可除的条件何时能相互补足。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
