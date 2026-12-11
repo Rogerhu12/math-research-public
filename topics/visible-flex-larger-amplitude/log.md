@@ -373,3 +373,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1750. Derived the forced fourth-order angular heading and excluded finite corrections at a single physical intermediate waist.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1732. Varied the physical meridian and axis speed while retaining exact opposite endpoint metrics and marked displacement, proved the forced mean-curvature trace of each turning waist, and developed four fresh joint searches from both ends.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1754. Fit six full paths with both actual ends fixed, separated the incorrect speed runs, and proved the independent pole constraint.

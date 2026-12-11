@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 9e53063ae9a3e75a9ccd7df9d626f3c41533d52c
+Latest README comparison: 8ff26497fe35894c79af504ce33a640407c9777a
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/1068e427ed5d66d1b2013d3a3aaea6f9534e6f08/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -25,3 +25,5 @@ Latest README comparison: 9e53063ae9a3e75a9ccd7df9d626f3c41533d52c
 [R1750](results/R1750-the-fourth-transverse-jet-of-the-dihedral-longitude.md) A fourth-order waist identity for the fixed R1600 metric excludes a scaled sine heading at intermediate amplitude or a transverse cosine heading, even with arbitrary entire corrections at the zeroth and fourth transverse orders. One intermediate time suffices. It leaves nonentire angular corrections open.
 
 [R1732](results/R1732-realized-endpoint-metrics-with-either-sign-of-waist-curvature.md) A family of realized thick macroscopic opposite pairs changes the sign of the entire waist curvature. Its true turning collar imposes an explicit phase-dependent mean curvature. Four joint searches evaluate the remaining polar matching.
+
+[R1754](results/R1754-the-frozen-dihedral-endpoints-and-a-pole-constraint.md) Frozen physical endpoints on R1600, one time expansion and exact angular metric on the full sphere. Pole Gauss forces the full sinusoidal coefficient and zero leading free harmonic. Six corrected whole solves have end errors <1.5e-15 and interior errors ≥.009649. Earlier wrong speed excluded.
