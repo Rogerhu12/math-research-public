@@ -12,6 +12,8 @@
 
 [真实curl帽及完整重配谱](notes/R940-the-first-accepted-curl-cap-and-its-complete-material-registration.md) 的首物材料图实采Jac为正，全谱仍4.906。稳定续解已真实返回两阶段，curl降.328却范数升.095，后段焦率1.053、初包球1.494越界，未续相同curl目标。完整三Gram主求解48739809508在运行。[隐式全导与稳定法矩阵](results/R940-corrected-implicit-physical-derivatives-and-normal-matrices-on-the-actual-registered-cap.md) 先合真实修正导再平方，负谱−.00068回至−3.23e−15内，独立三相材料谱仍.474。时间样条可严格包含原场。[稳定极点式](results/R940-stable-evaluation-and-complete-common-area-derivatives-near-the-actual-cap-pole.md) 已核真实Jac至1e−9，每个接受步原子保存；后继已备严格包含的时间样条扩展，保存原始物理场后再解。
 
+[腰角二喷与自由材料角](results/R940-the-exact-waist-angle-second-derivative-and-a-free-regular-material-angle-on-the-actual-cap.md) 实腰必有Θuu=−K₀D²ρa/C，原直接钟遗漏。以自由角及势的三个一阶分量直接求相对双谱，保极点与双整体。 [联合实解](computations/20261211-free-regular-waist-angle-and-implicit-physical-cap.json) 从真实末形16498534617恢复。
+
 [全部当前证明、输出与计算入口](open.md)。新物须独自证全时管、双幅和同一固定g，再冻结全部输入精化。旧几何证不迁移给新数组。
 
 ## B global　卷盘与完整外壳
