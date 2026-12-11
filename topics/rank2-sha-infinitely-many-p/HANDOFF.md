@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：cbb806541e6f30c41873a868c3f6a441394bbe95
+最近读过的提交：6bef6f4e660d2fe64db31a9b4a14d3b67372b5fa
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -17,10 +17,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2048：A harmonic lift of the original unary to one weight-seven CM form and its norm twists
-
-对真实 C 的磁范数作六次微分，得到单一显式权七 CM 新形式经固定模 32400 的加法滤子所得的完整和。各谐权的正 Fourier 支撑相同，所有正六倍权中心混合系数非零；惯 p 首位无损等价原 u_(p+1)/p，且全 Fourier 成对范数同余具有 p^(2j) 精度。[完整证明](results/R2048-a-harmonic-lift-of-the-original-unary-to-one-weight-seven-cm-form-and-its-norm-twists.md)。
 
 ### R2049：A primitive central value generating the two-dimensional CM division subfield
 
@@ -57,3 +53,7 @@
 ### R2057：Primitive wild central values at logarithmic depth and separation at every positive power of the study prime
 
 在所有充分大惯 p，奇层 n≥80 log p/loglog p 即三曲线每个真 primitive 中央值皆正且三对 Hellinger 重叠均≪1/√loglogp；n≥p^ε 时原 Heegner 商无需重标也两极分离。真角异常核的秩、支撑及单、双 Fourier 测试均统一控制。[完整证明](results/R2057-primitive-wild-central-values-at-logarithmic-depth-and-separation-at-every-positive-power-of-the-study-prime.md)。
+
+### R2058：A single cusp coefficient on a fixed elliptic modular curve returning the original supersingular tangent
+
+把原指定超奇异切向量准确化为固定椭圆模曲线 Y²=X³−1728 的唯一 cusp 在指数 p 的有标记 Fourier 系数。固定双极选择函数及 η⁻⁴ 消掉其余留数；另证未加权 T_p 返回为固定权四 Serre 导数，并指出承载指定切向的 exact 项需要加权。[完整证明](results/R2058-a-single-cusp-coefficient-on-a-fixed-elliptic-modular-curve-returning-the-original-supersingular-tangent.md)。
