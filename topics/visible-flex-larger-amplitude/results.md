@@ -313,3 +313,5 @@
 - [R2199](results/R2199-three-compact-cubic-position-corrections-on-the-fixed-material-sphere.md) The same full-time .980 ppm and reach bounds survive the three physical cubic levels. On 38 independent time sections the peak drops from 1.63564 through 1.59231 and 1.56708 to 1.53962 ppb.
 
 - [R2088](results/R2088-prescribing-mean-zero-boundary-flux-on-the-entire-repaired-cap.md) shows that any sufficiently small prescribed mean-zero perturbation of the natural cap conormal flux is realized on the whole repaired disk, up to a uniquely determined scalar of quadratic order. The linear response is a symmetric positive boundary operator.
+
+- [R2301](results/R2301-direct-continuous-time-selection-of-twelve-physical-directions.md) On 1,734 common audit phases, continuous direct time selection of twelve physical directions reaches 1.474880 ppb while retaining the R2297 full-time tube.
