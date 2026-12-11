@@ -281,6 +281,7 @@ def main():
     S=dict(source=fit.digest(K),target=ref.sha,baseline=base,endpoint=ep,
            material_sites=len(q),geometric_sites=len(qg),times=tt.tolist(),selected=False,rounds=[],
            endpoint_modes=modes,endpoint_pairs=endpoints,vertices=vertices,affine_period_trials=affine_info,interior_marked_response=interior_response,
+           endpoint_proofs={str(v):pr for v,pr in proofs.items()},
            released_interior_knots=released.tolist())
     incoming=[[] for _ in tt];edges=[];raw_save=dict(knot_index=cand,material=q,geometry=qg)
     def save():
