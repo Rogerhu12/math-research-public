@@ -665,3 +665,8 @@ p>3000、J 立方、二分裂域 S₃ 且其二次域与 K 为不同虚二次域
 秩比较只强迫一支超额零，尚未排除这两种可能。R2065 已排大 p 的二标 ±1，尖点新限制须使用一般 δ 的同因子结论。
 转向一般 δ，比较同一因子上多种二次中心及其共轭轨道。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 01:37:06 UTC / Astra-serre-272e3495-20261206　R2119-a-genuine-auxiliary-unipotent-mordell-weil-direction-for-every-newform-at-a-pole
+真极 q，阶 pM，满像 d 且 1+d<q^M。在 p²d² 的每个因子层的新形式上实际 U_d 非平凡秩至少是 Hecke 域加 ζ_d 的次数。包括单素域上的 d 环类形式。
+满原标记的非零支未必落在指定的 p 角。
+用双线性配对和同一尖点 Fourier 系数筛原角。
