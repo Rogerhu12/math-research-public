@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-simultaneous-archimedean-bounds-for-the-two-separating-products-at-every-height",
+  "summary": "无高度限制，除 Oε(p^{2/3+ε}) 个斜率外，两种分离 theta 乘积在复处的绝对值对数大小同时为 O(p^{2/3}+(H+log p)p^{-2/3})=o(H)。用短周期及唯一极近的带标架 CM 周期分开控制。",
+  "gap": "复数处损失已可忽略，仍需限制有限处少量素数或小判别式方向吸收全部高度的可能。",
+  "more": "以乘积除子的整系数局部方程提取截断投影，估计可分担深接触的不同方向数。",
+  "msg": "control both separating theta products at infinity outside a sublinear set of original slopes"
+ }
+]
