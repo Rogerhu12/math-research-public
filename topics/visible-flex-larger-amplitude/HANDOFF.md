@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: e976d47eec48fbdec01dfb59a59e5ab3c78a71f1
+Latest README comparison: ede47d9ea8de288a3fb4b24a638f5066951fae5c
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/3d235d3c36bf1f3c9a82f9bc65f2c47334ba2f12/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -49,3 +49,5 @@ Continue R1808 with the real R1878 cap and R1886 frame conditions. The two full 
 [R1868](results/R1868-the-physical-polar-rim-excludes-first-contact-with-the-3-000-curvature-wall.md) excludes boundary first contact at curvature $3.000$ for the wall slope $.56$ and encloses both Codazzi signs at seven levels.
 
 [R1943](results/R1943-harmonic-measure-and-a-registered-single-scalar-on-the-static-shoulder.md) characterizes the required circle action by a single harmonic-measure density, with both true material clocks automatic in the exact case. Both full numerical registrations lost orientation and failed the three metric and tube checks.
+
+[R1905](results/R1905-counterturns-on-both-polar-crosses-with-full-ordered-normal-comparisons.md) The new period 5.09, inclination range ±.67 and genuine counterturn give exact full metric on all eight strips with the moving belt, full ordered normals and initial partial diameter below 9.98. The sampled adjacent and belt pairs pass the short-distance screen. Eight faces remain open.

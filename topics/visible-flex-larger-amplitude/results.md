@@ -207,3 +207,5 @@
 - [R1868](results/R1868-the-physical-polar-rim-excludes-first-contact-with-the-3-000-curvature-wall.md) excludes boundary first contact at curvature $3.000$ for the wall slope $.56$ and encloses both Codazzi signs at seven levels.
 
 - [R1943](results/R1943-harmonic-measure-and-a-registered-single-scalar-on-the-static-shoulder.md) characterizes the required circle action by a single harmonic-measure density, with both true material clocks automatic in the exact case. Both full numerical registrations lost orientation and failed the three metric and tube checks.
+
+- [R1905](results/R1905-counterturns-on-both-polar-crosses-with-full-ordered-normal-comparisons.md) The new period 5.09, inclination range ±.67 and genuine counterturn give exact full metric on all eight strips with the moving belt, full ordered normals and initial partial diameter below 9.98. The sampled adjacent and belt pairs pass the short-distance screen. Eight faces remain open.
