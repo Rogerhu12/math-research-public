@@ -409,3 +409,5 @@
 - [双端和内时同时改形的十二步闭球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md)。独立17钟对数谱峰1.90453→.75417，D₀<7.52214062、全时管≥.75221437、两号>2.26795014/2.72105271、像差≥.06145；256时窗0余，整材图Jac分子>.28917293；同一登记四个真实时刻已严排任固定g的相对误≤.52311。
 
 - [第二环面积谐图及三维时变改形](<results/R940-a-time-dependent-combination-of-three-physical-fields-restores-the-focal-window-and-lowers-the-held-tensor-peak-on-the-second-torus.md>)同靶峰降至.335562849，已知焦峰过有限独立网；[75段两端非零极移](<results/R940-a-second-physical-conformal-change-of-the-equal-period-torus-has-explicit-harmonic-moment-responses-and-global-motion-budgets.md>)经严积分仍有45.9296 ppm注册误差下界。
+
+- [双活动中央反演Hu帽的实际跨层](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#moving-the-centrally-opposite-caps-through-the-midplane)。直移与奇环境旋转在同一刚体两签下分别达.83834675和.95722763，超.3D₀；两物的真跨帽弦分别短至.00164734和.03252647，焦和三Gram均失败。另给低于腰面可翻出的曲面盘正定Gauss质量必要窗。
