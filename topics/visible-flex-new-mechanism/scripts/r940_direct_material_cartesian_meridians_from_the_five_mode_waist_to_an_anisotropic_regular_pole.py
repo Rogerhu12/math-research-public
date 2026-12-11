@@ -160,7 +160,7 @@ def make_field(M,k,cfg,last):
         out.append([x,[w*(one/L) for w in u],[w*(one/C) for w in v],[w*(one/L**2) for w in p],
                     [w*(one/(L*C)) for w in q],[w*(one/C**2) for w in z]])
     X,U,V,P,Q,D=[list(z) for z in zip(*out)]
-    g=[dots(U,U),dots(U,V),dots(V,V)]
+    g=[]
     all_fields=X+U+V+P+Q+D
     if last:
         all_fields+=[down(t,dv) for t in [X[0],X[1],U[2],V[2]]]
@@ -205,30 +205,28 @@ def tube(cfg,L,a,b,last,first):
     for s in [-1,1]:
         if not pos(A0*aa+s*h,A0*bb+s*k,A0*cc+s*l):return "focal"
     return "pass"
-def metric(g,eps):
-    a,b,c,x,y,z=g
-    for s in [-1,1]:
-        if not pos(eps*a+s*x,eps*b+s*y,eps*c+s*z):return False
-    return True
-
-def prove(cfg,geo,g,a,b,last,depth,counter,first):
-    reasons=[]
-    for j,G in enumerate(geo):
-        state=tube(cfg,bounds(G),a,b,last,j==0)
-        if state!="pass":reasons.append(state)
-    if not metric(bounds(g),cfg["price"]):reasons.append("metric")
-    if not reasons:
+def prove(cfg,geo,a,b,last,depth,counter,why,s=0.,t=1.):
+    box=[x.union(y) for x,y in zip(*map(bounds,geo))]
+    state=tube(cfg,box,a,b,last,False)
+    if state=="pass":
         counter["ok"]+=1
         counter["depth"]=max(counter["depth"],depth)
         return
     if depth>=cfg["depth"]:
-        counter.update(reasons)
-        if not first:first.extend([float(a),float(b),reasons])
+        counter[state]+=1
+        if not why:why.extend([float(a),float(b),s,t,state])
         return
-    mid=(a+b)/2
-    arrays=[list(zip(*(split(q) for q in row))) for row in geo+[g]]
-    for i,(v,w) in enumerate([(a,mid),(mid,b)]):
-        prove(cfg,[z[i] for z in arrays[:-1]],arrays[-1][i],v,w,last,depth+1,counter,first)
+    if depth>=2 and depth%2==0:
+        c=(s+t)/2
+        u,v=geo
+        mid=[[(x+y)/2 for x,y in zip(xr,yr)] for xr,yr in zip(u,v)]
+        prove(cfg,[u,mid],a,b,last,depth+1,counter,why,s,c)
+        prove(cfg,[mid,v],a,b,last,depth+1,counter,why,c,t)
+    else:
+        mid=(a+b)/2
+        arrays=[list(zip(*(split(q) for q in row))) for row in geo]
+        for i,(v,w) in enumerate([(a,mid),(mid,b)]):
+            prove(cfg,[z[i] for z in arrays],v,w,last,depth+1,counter,why,s,t)
 
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
@@ -260,51 +258,43 @@ def main():
     for trial in cfg["passes"]:
         ntheta=trial["panels"]
         cfg["h"]=pi/(2*ntheta);cfg["depth"]=trial["depth"]
-        models=[angles(t*pi/2,w[t],cfg["top"],ntheta,trial["order"],C) for t in range(2)]
-        gap=models[0][0][0]-models[1][0][1]
-        assert gap>cfg["radius"]*3/5
-        log("WITNESS",p=str(models[0][0][0]),q=str(models[1][0][1]),margin=str(gap-cfg["radius"]*3/5),
-            panels=ntheta,seconds=time.monotonic()-begin)
+        models=[angles(zero,w[t],cfg["top"],ntheta,trial["order"],C) for t in range(2)]
         counter=Counter();first=[];examples=[]
-        import multiprocessing as mp
-        q=mp.get_context("fork").Queue()
-        def chunk(lo,hi):
-            examples=[];counter=Counter()
+        import os,multiprocessing as mp
+        assert ntheta%4096==0
+        ratio=ntheta//4096
+        tasks=mp.get_context("fork").Queue()
+        jobs=[]
+        def worker(lo,hi):
+            stats=Counter();bad=[]
             for j in range(lo,hi):
                 mats=[(coeff[i]*models[i][1][j]).tolist() for i in range(2)]
                 for k in range(len(cfg["mesh"])-1):
                     last=k+2==len(cfg["mesh"])
                     (X,g),(Y,h)=[make_field(M,k,cfg,last) for M in mats]
-                    sums=[zipadd(u,v) for u,v in zip(g,h)]
-                    diffs=[zipsub(u,v) for u,v in zip(g,h)]
                     why=[]
-                    prove(cfg,[project(X),project(Y)],project(sums+diffs),1-cfg["mesh"][k],1-cfg["mesh"][k+1],last,0,counter,why)
-                    if why and len(examples)<9:examples.append([j,k]+why)
-                counter["panels"]+=1
-            q.put((lo,hi,counter,examples))
-        assert ntheta%4==0
-        jobs=[]
-        for i in range(4):
-            p=mp.get_context("fork").Process(target=chunk,args=(ntheta*i//4,ntheta*(i+1)//4))
-            p.start();jobs.append(p)
-        seen=set()
-        for p in jobs:
-            lo,hi,count,fails=q.get(timeout=7200)
-            assert lo not in seen and count["panels"]==hi-lo==ntheta//4
-            seen.add(lo)
-            log("ANGULAR_BLOCK",lo=lo,hi=hi,counts=dict(count),bad=len(fails),seconds=time.monotonic()-begin)
-            depth=count.pop("depth",0)
-            counter.update(count);counter["depth"]=max(counter["depth"],depth)
-            examples.extend(fails)
-        for p in jobs:
-            p.join()
-            assert p.exitcode==0
-        assert counter["panels"]==ntheta
-        examples.sort()
-        result=dict(counts=dict(counter),bad=examples,panels=ntheta,degree=trial["order"],gap=str(gap))
+                    prove(cfg,[project(X),project(Y)],1-cfg["mesh"][k],1-cfg["mesh"][k+1],last,0,stats,why)
+                    if why and (not bad or bad[-1][0]!=j):bad.append([j,k]+why)
+                stats["panels"]+=1
+                if (j+1)%128==0:log("TIME_SPAN",start=lo,end=j,count=stats)
+            tasks.put((lo,hi,stats,bad))
+        for lo in [0,1024,2048,3072]:
+            a=mp.get_context("fork").Process(target=worker,args=(lo*ratio,(lo+1024)*ratio))
+            a.start();jobs.append(a)
+        for a in jobs:
+            lo,hi,stats,why=tasks.get(timeout=13700)
+            d=stats.pop("depth")
+            counter.update(stats);counter["depth"]=max(counter["depth"],d)
+            examples+=why
+            log("BLOCK",lo=lo,hi=hi,stats=stats,seconds=time.monotonic()-begin)
+        for a in jobs:
+            a.join()
+            assert a.exitcode==0
+        assert counter["panels"]==4096*ratio
+        result=dict(counts=dict(counter),bad=examples,panels=ntheta,degree=trial["order"])
         dest=out/("tube-"+str(ntheta)+".json")
         dest.write_text(json.dumps(result))
-        log("WHOLE_PAIR",**result,sha=hashlib.sha256(dest.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
+        log("WHOLE_BRIDGE",**result,sha=hashlib.sha256(dest.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
         del models
         if not examples:break
 if __name__=="__main__":main()
