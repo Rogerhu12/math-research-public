@@ -344,3 +344,5 @@
 - A [五十步真实自由角](notes/R940-fifty-accepted-physical-steps-with-a-free-regular-angle-and-the-four-integral-successor.md) 完整相对谱九时峰.050355，焦.997751、初包球1.480286，尚无整域证。实末场嵌套扩充，另一物保同长四根。 四根支另48步到谱.0723、焦1.00234，旧全轴实证物有焦超，未移用。
 
 - A 在 .github/workflows/ 增加 analytic-oval-four-integrals-focal-repair.yml，用于保已受理末场及其同一目标，只释放物理控制修焦，对17和33个钟的实际四积分修正形独验。。
+
+- A 在 .github/workflows/ 增加 analytic-oval-cartesian-material-angle.yml，用于从实际笛卡尔末场接三Gram，腰弧角导数π/4及二喷与水平法角不同，保正则极及实际全局修正。。
