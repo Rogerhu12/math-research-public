@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-a-rectangular-torsion-determinant-for-every-marked-small-quadratic-direction",
+  "summary": "以乘法映射拉回的平移 theta 截面作矩形行列式。任一指定范数 m≤p²/2¹⁶ 的 Cartan 纯虚方向在所有潜在好素数的可提升深度加权和为 O(√m(h(J)+log p)/p)，包括满足截断挠截面条件的 p 处。独立证明，无 abc 假设。",
+  "gap": "需把分解截面的实际重数归入该深度，特别是坏水平 p。这一界本身不约束全部未对齐方向。",
+  "more": "转到实际 p 处的有限平坦图和小判别式接触，比较截断同余与 Hodge 格。",
+  "msg": "bound all marked CM lift depths by a rectangular determinant on translated torsion sections"
+ }
+]
