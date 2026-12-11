@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-dyadically-selected-endpoint-and-an-unconditional-opposite-support-bound-on-the-odd-pure-cubic-line**](results/R2119-the-dyadically-selected-endpoint-and-an-unconditional-opposite-support-bound-on-the-odd-pure-cubic-line.md) 已证明。同一实际 Eisenstein 比较无需二挠同构，已由二进三同源及良好模型确定 σ=−εχ₋₄(N)。整 j 在所选端点六外赋值均为三倍时，结合已知共同接触，反向支撑至少为常数倍 p^(4+δ)。适用于全部奇参数 J=6912c³(1−c³)，故此前 L=1 对充分大 p 已排除。
+
 - [**R2119-exact-additive-descent-in-the-noncyclic-bad-second-field**](results/R2119-exact-additive-descent-in-the-noncyclic-bad-second-field.md) 已证明。坏约化且局部野惯性第二层为三维时，给出加法导数所有方向的充要矩条件。若二维平面的上跳为 j，则局部有限重数为 p(p−1)−1+max(0,2j−p)。超过好约化基准的维数由这个实际跳跃唯一确定。
 
 - [**R2119-the-multiplicative-first-differences-in-the-noncyclic-bad-second-field**](results/R2119-the-multiplicative-first-differences-in-the-noncyclic-bad-second-field.md) 已证明。坏约化且第二步局部野惯性非循环时，取其不变轴的生成元 τ。第二球面 (τ−1)^(p−2) 的各初始线组合满足乘法局部条件恰当一个二次剩余域矩为零。加上第一球面已有重数 2p，严格超过好约化同层全部乘法有限空间的 2p−1。
