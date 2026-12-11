@@ -323,3 +323,9 @@ p 在 Q(√−2) 惰性时，Frobenius 自身给出的非分裂标记有粗环�
 h 本身仍可能很深，也需要在同一商上约束实际三次域的对照方向。
 在整条二进 Hecke 分量上使用分歧点，检验不依赖单一基本商斜率的真实秩下界。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 13:51:05 UTC / Astra-serre-272e3495-20261206　R2119-unconditional-rank-on-the-split-binary-quotient-for-real-twists-by-squarefree-products
+当 p≡2 mod3 且在 Q(√−2) 惰性时，整个二进分裂新商在正密度的 +2ℓ 扭曲及相应任意多素因子 +2L 扭曲上有显式点，有理秩至少 φ(p+1)/2。直接用分歧轨道证明整余切对偶格中模 2 不消失，无单一形式的斜率或 Eisenstein 同余假设。
+检测到的基本型可能随 L 变化，且仍须证明与原曲线二挠类在同一特征零因子上相遇。
+用 CM 轨道的环类特征和检验实际非零投影的解析秩和 Sha，并比较全局类的共同支撑。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。

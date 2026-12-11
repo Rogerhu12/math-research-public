@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-unconditional-rank-on-the-split-binary-quotient-for-real-twists-by-squarefree-products**](results/R2119-unconditional-rank-on-the-split-binary-quotient-for-real-twists-by-squarefree-products.md) 已证明。当 p≡2 mod3 且在 Q(√−2) 惰性时，整个二进分裂新商在正密度的 +2ℓ 扭曲及相应任意多素因子 +2L 扭曲上有显式点，有理秩至少 φ(p+1)/2。直接用分歧轨道证明整余切对偶格中模 2 不消失，无单一形式的斜率或 Eisenstein 同余假设。
+
+检测到的基本型可能随 L 变化，且仍须证明与原曲线二挠类在同一特征零因子上相遇。 用 CM 轨道的环类特征和检验实际非零投影的解析秩和 Sha，并比较全局类的共同支撑。
+
 [**R2119-the-fifth-binary-coefficient-when-the-trace-at-three-may-be-a-nonunit**](results/R2119-the-fifth-binary-coefficient-when-the-trace-at-three-may-be-a-nonunit.md) 已证明。共同斜率 h 为二进单位时，无需三处特征值是单位即得 c₅²=mA+h² mod2。若三处射线特征和不是单位，则原斜率 m 不是单位，而首项 A 和第五项 c₅ 均为单位、剩余相同。证明改用实二次素数扭曲族和全局互反。
 
 h 本身仍可能很深，也需要在同一商上约束实际三次域的对照方向。 在整条二进 Hecke 分量上使用分歧点，检验不依赖单一基本商斜率的真实秩下界。
