@@ -324,3 +324,5 @@
 - [R1778](results/R1778-two-finite-tangent-angles-force-circular-parallels.md) Finite angular series in both angles of the unit tangent force circular registration for a nonconstant rotational radius. Six exact-speed inverse designs all have sampled contrasts above .20D but curvature products above ten and spectral errors above .01379.
 
 - [R1752](results/R1752-physical-gram-variation-and-a-corrected-two-ended-world-audit.md) A meridional rotation integral gives the actual position, Gram, curvature and two-end pose derivatives. Correct physical axial speed restores the frozen nonrigid calibration. Four direct world searches quantify the remaining metric error.
+
+- [R1753](results/R1753-two-exits-from-one-interior-point-exclude-any-closure-of-the-three-shortened-returns.md) excludes every closed extension of R1745 using two boundary crossings from a common interior point and a convex length test over the full radius interval. A [tangent search](notes/2026-12-11-r1753-tangent-directions.md) records the earlier fixed and moving probes.

@@ -1,0 +1,22 @@
+# Testing horizontal tangents of a hypothetical passage
+
+This records two searches from the [R1749 static-point survey](2026-12-11-r1749-static-passage.md) to the direct proof of [R1753](../results/R1753-two-exits-from-one-interior-point-exclude-any-closure-of-the-three-shortened-returns.md). The direct proof supersedes these pointwise tests. The finite runs below serve to document the budgets and the change in the search. In particular a surviving square or direction was never a constructive closure.
+
+Use the R1745 input with the lower core stationary. Try a mark in the plane at the upper platform height in the first placement. Its horizontal tangent line in that placement is free. Compare the distances to the same 75 tracks at 17 times as in the earlier survey. For each track use the projected lower costs of that survey, and upper costs from the short chord and from stepping on the surface in the tangent direction nearest to the chord at the known mark. Skip placements in the short curvature ramps. The mark at the trial position is also tested against all initial inner centres.
+
+Write $[R,H]$ for a range of possible physical reach radii $\rho=.1D_0$. Local bounds use radius $R$. If the trial mark has position $x$ and inward normal $n$, write $D=x-p-Hn_p$ where $p$ is another known mark. Then $|D+Hn|\le 8H$ since the inequality with $\rho$ in place of $H$ holds by the body diameter, and moving the two centres costs at most $2(H-\rho)$. In particular the projection of $D$ onto any trial unit tangent is bounded in magnitude by
+$$
+ \sqrt{|D|^2-b^2},\qquad b=\max(0,(|D|^2+H^2-(8H)^2)/(2H)).
+$$
+For a square of possible positions use its centre and add the location allowance to $8H$ in this formula. At the remaining horizontal directions advance the trial geodesic in either orientation of that line, towards the known mark. In $R$ units a step $s$ has displacement along the initial direction between $\sin s$ and $s$ and orthogonal displacement at most $1-\cos s$. Use those bounds separately to upper bound the two remaining distances to the tangent centres at the known mark. Add the position allowance and $s$ times the angular half-width. Apply the R1741 function $G$ and add the step. A cost below the track's largest tested intrinsic lower bound excludes the direction.
+
+The initial horizontal square has centre $(1.04,.48)$ and half-width $1.60$. It contains the one-third sector with angles from $-\pi/6$ through $\pi/2$ for initial radii up to $2.01$. The opposite lower mark of radius $.60$ gives this radial restriction since the other mark is within $9\rho$ of its inner centre. The recursion refines survivors to half-width $.000390625$. It uses threefold repetition only for the known tracks.
+
+## Two different tests
+
+Both native jobs used Ubuntu with the linked source as `four.cpp`, compiled by `g++ -std=c++17 -O3 -o four four.cpp` and run by `./four | tee four.txt`.
+
+1. The [rigid-mark scan](../scripts/r1753-fixed-tangent.cpp) kept the same position and tangent line across the clock. It used eight intervals from $.266$ to $.290$ of width $.003$ and $48$ or $128$ angular bins. It tested the tangent step at nine placements. The [native run 48703110786, job 149707387422](https://github.com/Rogerhu12/math-research-public/actions/runs/48703110786/job/149707387422) left zero terminal squares in all intervals. The output SHA-256 was `c08dac4795c3d9c9199e5eb95223ad16eb767af5510387e534d4a0772fd07163`.
+2. The [mobile-mark scan](../scripts/r1753-moving-mark.cpp) used the unknown tangent only in the first placement, with an extra allowance of $.003$ for mark displacement over the tracks. It used $12$ slightly overlapping intervals centred at $.267,.269,\ldots,.289$ with half-width $.00100001$, $64$ or $180$ angular bins, a discrete grid of steps at the known marks and extended precision with Taylor checks. The [native run 48704090860, job 149710718621](https://github.com/Rogerhu12/math-research-public/actions/runs/48704090860/job/149710718621) left zero terminal squares in the first eleven intervals and $541$ in the last, including one centred at about $(1.06305,1.12961)$. Its output SHA-256 was `f059e81f211ba5681e9a1930446435403d30566e6191fe0756b68862e5d6742e`.
+
+The codes give all subdivisions, positional padding and cutoff choices. These were finite diagnostics without a formal floating-point enclosure. The proof in R1753 uses no such scan. It makes the two crossings at one placement and works even when every additional boundary label and its tangent plane can move.

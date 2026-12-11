@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: b6d25e17010a92520b7a4d830861a9304b9b54aa
+Latest README comparison: 9037b6c75c9f544168e0bf52ae0c6894808ce0cf
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/febca7ef6a44d6f430d9642cbbbe6a7eda8fae51/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -23,3 +23,5 @@ Latest README comparison: b6d25e17010a92520b7a4d830861a9304b9b54aa
 [R1778](results/R1778-two-finite-tangent-angles-force-circular-parallels.md) Finite angular series in both angles of the unit tangent force circular registration for a nonconstant rotational radius. Six exact-speed inverse designs all have sampled contrasts above .20D but curvature products above ten and spectral errors above .01379.
 
 [R1752](results/R1752-physical-gram-variation-and-a-corrected-two-ended-world-audit.md) A meridional rotation integral gives the actual position, Gram, curvature and two-end pose derivatives. Correct physical axial speed restores the frozen nonrigid calibration. Four direct world searches quantify the remaining metric error.
+
+[R1753](results/R1753-two-exits-from-one-interior-point-exclude-any-closure-of-the-three-shortened-returns.md) excludes every closed extension of R1745 using two boundary crossings from a common interior point and a convex length test over the full radius interval. A [tangent search](notes/2026-12-11-r1753-tangent-directions.md) records the earlier fixed and moving probes.
