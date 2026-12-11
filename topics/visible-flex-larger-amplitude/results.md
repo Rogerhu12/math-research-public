@@ -301,3 +301,5 @@
 - [R2269](results/R2269-the-three-spectral-fields-improve-the-contact-phase-but-lose-the-inter-node-maximum.md) Refitting three spectral coefficients reduces the held $5/256$ error to 1.496764 ppb but raises the 1,734-time maximum from 1.679155 to 1.785153 ppb between fitting knots.
 
 - [R2289](results/R2289-signed-derivative-enclosures-for-nine-continuous-material-splines.md) All nine new physical spline fields have signed whole-time first and second derivative enclosures and displacement below .000061920.
+
+- [R2293](results/R2293-full-time-geometry-of-damped-fifth-level-splines-on-every-fourth-level-sphere.md) Nine added spline directions at 1/128 strength preserve every global geometric and metric gate of the fourth-level sphere. The full twelve-field simplex has 17,006 certified curvature roots.
