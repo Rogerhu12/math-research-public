@@ -493,3 +493,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1788. Constructed a boundary-relative two-component metric inverse and tested the full angular tangent parametrization on four global positions.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1789. supplies two deformable true polar disks whose entire signed unit tubes are mutually disjoint and separated from the full moving four-turn belt, with explicit physical port jets.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1826. Completed both physical-step whole-movie continuations and retained every actual initial-metric reading.
