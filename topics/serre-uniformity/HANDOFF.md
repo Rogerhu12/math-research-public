@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：764273cfdc800b3ab2102784181705bdf4f1f3f6。
+最近读过 README 的提交：f059004a8aa9c4a44721efe201b1b540abffe92e。
 
 ## 近期已证明
+
+- [**R2119-an-explicit-polynomial-of-degree-one-more-than-each-shallow-inert-auxiliary-prime-forcing-many-large-odd-valuations**](results/R2119-an-explicit-polynomial-of-degree-one-more-than-each-shallow-inert-auxiliary-prime-forcing-many-large-odd-valuations.md) 已证明。整 B2 的浅惰性辅助素数 ℓ 上，用每条直线的横坐标乘积构造 ℓ+1 次整系数多项式。无需假设满像，每段长度取整 p²/16 的参数区间强制 Ω(p²/ℓ) 个大素因子取奇数阶，且原 J 在各处阶数为三倍。
 
 - [**R2119-exact-inertia-in-the-real-cyclotomic-class-extension-at-every-inert-auxiliary-prime**](results/R2119-exact-inertia-in-the-real-cyclotomic-class-extension-at-every-inert-auxiliary-prime.md) 已证明。整 B2 中所有满像的惰性辅助素数可同时取正负点对域，实圆分合成的最大普通非分歧部分逐项次数 (ℓ−1)/d；浅层 d=gcd(4,ℓ−1)，其他 d=1。一次指定惰性的扩张即可同时删除所有小素位和全部三次缺陷。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-sharp-weighted-split-kernel-gain-with-a-total-degree-budget**](results/R2119-the-sharp-weighted-split-kernel-gain-with-a-total-degree-budget.md) 已证明。在同源次数总和至多 p 的加权平方自由算子中，增益对数的精确主项常数为 √(2 log 2)。因此全高度外惯性质量及归一化对数导子节省因子 exp(−c√(log p/log log p)) 可取任一 c<√(2 log 2)。条件集中素数经第二次选取全部覆盖。
 
-- [**R2119-nondivisible-classes-over-the-original-projective-fields-for-all-sufficiently-large-exceptional-pairs**](results/R2119-nondivisible-classes-over-the-original-projective-fields-for-all-sufficiently-large-exceptional-pairs.md) 已证明。全部充分大异常对的原射影分点域上，无需辅助分点域，任一指定接收素数与同条件下密度一的另一素数组成固定对，其不可除 Sha[p] 维数之和至少是域次数乘 1/2−4/(p+1)，误差二次。每个固定对的无限制提升差具有整数主项。
-
 ## 当前缺口和工作文件
 
-未证明变化的每个惰性辅助素数都满像，但 ℓ>37 的两种浅层自动满像。
+这些素因子来自辅助取值，仍须排除原点的同时实现。
 
-需要强制原点在这些类群商上给出不相容的限制。
+要把不同 ℓ 的结果与同一有理参数及原高度联系。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。

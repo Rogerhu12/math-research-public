@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-an-explicit-polynomial-of-degree-one-more-than-each-shallow-inert-auxiliary-prime-forcing-many-large-odd-valuations**](results/R2119-an-explicit-polynomial-of-degree-one-more-than-each-shallow-inert-auxiliary-prime-forcing-many-large-odd-valuations.md) 已证明。整 B2 的浅惰性辅助素数 ℓ 上，用每条直线的横坐标乘积构造 ℓ+1 次整系数多项式。无需假设满像，每段长度取整 p²/16 的参数区间强制 Ω(p²/ℓ) 个大素因子取奇数阶，且原 J 在各处阶数为三倍。
+
 - [**R2119-exact-inertia-in-the-real-cyclotomic-class-extension-at-every-inert-auxiliary-prime**](results/R2119-exact-inertia-in-the-real-cyclotomic-class-extension-at-every-inert-auxiliary-prime.md) 已证明。整 B2 中所有满像的惰性辅助素数可同时取正负点对域，实圆分合成的最大普通非分歧部分逐项次数 (ℓ−1)/d；浅层 d=gcd(4,ℓ−1)，其他 d=1。一次指定惰性的扩张即可同时删除所有小素位和全部三次缺陷。
 
 - [**R2119-all-three-rational-fibers-and-all-small-primes-split-in-a-nontrivial-class-field-of-bounded-base-degree**](results/R2119-all-three-rational-fibers-and-all-small-primes-split-in-a-nontrivial-class-field-of-bounded-base-degree.md) 已证明。全部充分大实际异常对均有次数至多 96、对数判别式 o(H) 的域，其与旋转域的合成是非平凡普通二次类域，所有 q<p²/4、全部真极点和两个椭圆纤维全部素位全分裂。还可处理任意指定有限素集，每个素数新增对数根判别式代价至多常数。
