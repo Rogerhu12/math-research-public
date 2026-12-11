@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-the-complete-wild-and-dyadic-corrections-for-every-ternary-rotation-in-the-independent-case**（已证明）：[完整证明](results/R2119-the-complete-wild-and-dyadic-corrections-for-every-ternary-rotation-in-the-independent-case.md)。K≠M、J 非立方，三标主系列去掉旋转洁净性限制。根号精确等于两项校正之积。3 处两野三次投影同核，2 处三惯且二标未歧。仅 ν 在 T[3] 非平凡时需要校正。
+
+仅 3 野校正而无 2 校正时，高三部分旋转在两个层上都负号。正号亦未排除超额零。 对每个预先指定的 Hecke 系统分别计算在多少旋转上的正号中心零。
+
 **R2119-formal-immersion-and-uniqueness-in-each-matched-eisenstein-sign-disk**（已证明）：[完整证明](results/R2119-formal-immersion-and-uniqueness-in-each-matched-eisenstein-sign-disk.md)。Eisenstein Cartan 匹配的 j=0 sign 盘，q≥5 且 q∤p(p−(−1/p)) 时高斯平方商形式浸入；每个几何盘至多一个 Q(i) 点。用判别式三四元数序的邻点计数处理三阶稳定子。
 
 两枚 CM 标记在 Q(√−3) 而非 Q(i)。R2065 已排充分大 p 的 ±1 二标，仍需一般二标的点。 将尖点微分的整分离用于一般二标的多中心限制，比较同一新形式因子的实际秩。
