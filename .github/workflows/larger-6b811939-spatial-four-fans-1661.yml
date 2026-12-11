@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=b74ffdd638b13ca0ec08c1228460c8a6406d4358
+          baseline=e1ca9bedec610a960ab6324af3b2e7f25182f2e9
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -29,268 +29,77 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Reconstruct the two lost initial rows with actual belt placement and finish all unused stages
+      - name: Test full continuous stagger through the true two sided belt exchange
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
-          cat > switch.py <<'SWITCH_SOURCE'
-          """Two independently timed bends of one common material length.
-          Endpoint diagnostic only. Distances and contacts are sampled, not certified.
-          """
-          import numpy as np,json
-          from numpy import sin,cos,arccos,tan,pi,sqrt
-          from scipy.stats import qmc
-          from scipy.spatial import ConvexHull,distance,cKDTree
-          def choose(X):
-              q,d,r,beta,ang,lag=X.T
-              q=.325+.515*q;d=4.45+2.23*d;w=(.31+.87*r)/q
-              h=sqrt(1-q*q);P=arccos(q);psi=pi-P;c=1/sqrt(1+q*q);S=.5*arccos(-q*q)
-              U=d/2-c*S;C=h*(w+q*c*S);Cs=h*(w-q*c*S)
-              A=U+q*C/h;B=U-q*C/h;Y=U-q*Cs/h
-              beta=.20+1.334*beta
-              p=psi-beta;a=p+.65*lag**3
-              j=P+.01+(pi-P-.03)*ang
-              M=Y-q*a+2*(h-sin(j));V=Cs+h*a+2*(q-cos(j))
-              b=(psi+A-a-2*j+P-M-(C-V)*tan(j/2))/(sin(beta)*tan(j/2)+cos(beta)-1)
-              e=(C-V+b*sin(beta))/sin(j)
-              m=A-b*cos(beta);n=M-e*cos(j)
-              L=psi+m+b;H=C+1+b*sin(beta)
-              s=np.minimum(a,pi-2*P)
-              u=psi-np.minimum(s,p);z=np.maximum(s-p,0.)
-              x=A+sin(u)-z*cos(beta);y=Y+h-q*s
-              zx=C+cos(u)+z*sin(beta);zy=Cs+q+h*s
-              witness=np.hypot(x-y,abs(zx)-abs(zy))
-              throat=Y-a*q+2*h-2*np.where(j>pi/2,1.,sin(j))
-              mids=np.maximum(m,n)
-              d0=np.maximum.reduce([2*np.hypot(A,C),sqrt(2*(m+n)**2+4*(H-1)**2),
-                  np.hypot(A+n,H-1+C),np.hypot(A+m,H-1-C),np.hypot(M+m,V+H-1),
-                  np.hypot(U+U,0*C),np.hypot(A+Y,C+Cs)])
-              gate=np.minimum.reduce([B-.003,Cs-.001,m-.001,n-.001,M-.01,throat-.01,
-                   b-.005,e-.005,p+b-(a+j-P)-.003,8.-d0,witness-2.,8.4-L,V-C])
-              return np.stack([gate,q,d,w,beta,j,a,m,n,b,e,p,M,V,C,Cs,A,Y,L,H,s,witness,throat,d0],1)
-          def xyz(u,v,w):return np.stack(np.broadcast_arrays(u,v,w),-1)
-          def belt(X,Y,q,d):
-              h=sqrt(1-q*q);c=1/sqrt(1+q*q);s=q*c;J=arccos(-q*q)/2
-              a=d/2-c*J;b=a*sqrt(2)+sin(J)*c*h
-              E=np.array([1.,1.,0.])/sqrt(2);T=np.array([c*h,-c*h,-2*s])/sqrt(2)
-              U=c*(X-d/2)-s*Y;v=s*(X-d/2)+c*Y
-              phi=np.clip(U,-J,J)
-              it=sin(phi)+(U-phi)*cos(phi)
-              ie=cos(J)-cos(phi)+(U-phi)*sin(phi)
-              F=(b-ie[...,None])*E+v[...,None]*[s,-s,c*h]+it[...,None]*T
-              N=cos(phi[...,None])*E+sin(phi[...,None])*T
-              return F,N
-          def active(S,H,seq):
-              x=np.zeros_like(S);z=x+H;t=x.copy();s=0.
-              for l,k in seq:
-                  u=np.clip(S-s,0,l);v=t+k*u
-                  if k:x+=(sin(v)-sin(t))/k;z+=(cos(v)-cos(t))/k
-                  else:x+=u*cos(t);z-=u*sin(t)
-                  t=v;s+=l
-              return xyz(x,0,z),xyz(sin(t),0,cos(t))
-          def swap(X):return X[..., [1,0,2]]
-          def hard(row,k):
-              _,q,d,w,beta,j,a,m,n,b,e,p,M,V,C,Cs,A,Y,L,H,s,score,throat,d0=row
-              P=arccos(q)
-              J=[[m,0],[beta,1],[b,0],[p,1]]
-              K=[[n,0],[j,1],[e,0],[j-P,-1],[a,0]]
-              l=np.unique(np.r_[np.linspace(0,L,k+1),np.cumsum(np.array(J)[:,0]),np.cumsum(np.array(K)[:,0])])
-              F,N=active(l,H,J);G,R=active(l,H,K)
-              assert abs(l[-1]-L)<1e-9 and np.max(np.abs(G[-1]-[Y+sqrt(1-q*q),0,Cs+q]))<1e-9
-              X,T=np.meshgrid(np.linspace(0,d,k+1),np.linspace(-w,w,7))
-              U,Z=belt(X.ravel(),T.ravel(),q,d)
-              W,Z1=belt(d-X.ravel(),T.ravel(),q,d)
-              assert np.linalg.norm(F[-1]-U[-1])<1e-8 and np.linalg.norm(swap(G[-1])-W[-1])<1e-8
-              def rowset(O,L,R):
-                  E=np.vstack([O,L,swap(R),swap(L)*[1,1,-1],R*[1,1,-1]])
-                  return (E[None]*np.array([[1,1,1],[1,-1,1],[-1,1,1],[-1,-1,1]])[:,None,:]).reshape(-1,3)
-              return rowset(U,F,G),rowset(Z,N,R),rowset(swap(W),G,F)
-          def check(row,k):
-              P,N,Q=hard(row,k)
-              C=P-N
-              H=C[ConvexHull(C).vertices]
-              D=2+distance.pdist(H).max()
-              t=cKDTree(P)
-              contact=min(t.query(P+N)[0].min(),t.query(C)[0].min())
-              ratio=min(1.,D/10)
-              pair=t.query_pairs(2*ratio,output_type='ndarray')
-              pair=pair[pair[:,0]<len(P)//4]
-              def norms(X):return np.linalg.norm(X[pair[:,0]]-X[pair[:,1]],axis=1)
-              x=norms(P);y=norms(Q)
-              g=y-2*ratio*np.arcsin(np.minimum(1.,x/(2*ratio)))
-              i=g.argmax()
-              return dict(D=D,contact=contact,excess=g[i],pair=pair[i].tolist(),d=[x[i],y[i]],size=len(P))
-          def worker():
-              X=qmc.Sobol(6,scramble=True,seed=2077).random_base2(20)
-              U=np.vstack([choose(Z) for Z in np.array_split(X,32)])
-              U=U[np.isfinite(U).all(1)];U=U[np.argsort(-U[:,0])]
-              print('GEOMETRY',len(U),sum(U[:,0]>0),U[0].tolist(),flush=True)
-              poses=[];points=U[U[:,0]>0]
-              if len(points):
-                  rng=np.random.default_rng(2077)
-                  take=np.unique(np.r_[np.arange(min(96,len(points))),rng.choice(len(points),min(160,len(points)),replace=False)])
-                  for i in take:
-                      p=points[i]
-                      d=check(p,32);s=min(p[0],1.-.1*d['D'],d['contact']-.997,.001-d['excess'])
-                      poses.append(dict(k=32,i=int(i),row=p.tolist(),first=d,score=s))
-                  poses.sort(key=lambda x:-x['score'])
-                  for P in poses[:8]:
-                      P['fine']=check(P['row'],80)
-                      print('CHECK',P,flush=True)
-              result=dict(positive=len(points),best=U[:20].tolist(),tested=len(poses),audit=poses)
-              with open('switch.json','w') as f:json.dump(result,f,indent=1,allow_nan=False)
-          if __name__=='__main__':worker()
-          SWITCH_SOURCE
-          cat > braid.py <<'BRAID_SOURCE'
-          """Continuous search over two regular stages per arm before the joint finish."""
-          import numpy as np,json
-          from numpy import pi,sin,cos,arccos,sqrt
-          from scipy.optimize import differential_evolution as de
-          import switch as first
-          def sample(X,metric=False):
-              q,d,W,beta,j,u,v=np.atleast_2d(X).T
-              h=sqrt(1-q*q);c=1/sqrt(1+q*q);s0=.5*arccos(-q*q)*c
-              w=q*s0+W
-              P=arccos(q);psi=pi-P;j=P+j*(pi-P)
-              U=d/2-s0;C=h*(w+q*s0);Cs=h*(w-q*s0)
-              A=U+q*C/h;B=U-q*C/h;Y=U-q*Cs/h
-              p=psi-beta;n=j-P
-              al,be=psi,P
-              x,y=A+h,Y+h;z,t=C-q,Cs+q
-              al0,be0=al,be
-              mh=np.maximum(0,q*0)
-              limits=[B,Cs,8-n-p,j-beta,.5*(pi-j)]
-              def gate(u,v,a):
-                  limits.extend([u-.008,4-u,np.sqrt(32)-np.hypot(u,1.41421356237*v)])
-              pos=[]
-              for k,ds in [(0,u*p),(1,v*n),(0,(1-u)*p),(1,(1-v)*n)]:
-                  if k:
-                      at=np.clip(pi/2-be,0.,ds)
-                      gate(y+sin(be)-2*sin(be+at),t+cos(be)-2*cos(be+at),be+at)
-                  for c0 in [.25,.5,.75,1.]:
-                      f=ds*c0
-                      if k:
-                          X=x-f*cos(al);Z=z+f*sin(al);A1=al
-                          Y1=y+sin(be)-sin(be+f);T=t+cos(be)-cos(be+f);B1=be+f
-                      else:
-                          X=x+sin(al-f)-sin(al);Z=z+cos(al-f)-cos(al);A1=al-f
-                          Y1=y-f*cos(be);T=t+f*sin(be);B1=be
-                      mh=np.maximum(mh,np.hypot(X-Y1,abs(Z)-abs(T)))
-                  x,z,al=X,Z,A1;y,t,be=Y1,T,B1
-                  R=x-sin(al);V=z-cos(al);M=y-sin(be);Z0=t-cos(be)
-                  gate(R,V,al);gate(M,Z0,be)
-                  pos.append((R,V,M,Z0))
-              a=np.tan(j/2)
-              b=(beta-j+R-M-(V-Z0)*a)/(sin(beta)*a+cos(beta)-1)
-              e=(V-Z0+b*sin(beta))/sin(j)
-              m=R-b*cos(beta);g=M-e*cos(j)
-              L=p+n+beta+b+m;H=V+1+b*sin(beta)
-              limits.extend([b-.005,e-.005,m-.006,g-.006,8.1-L,mh-2.005,H-1,
-                             8-np.sqrt(2*(m+g)**2+4*(H-1)**2)])
-              for R,V,M,Z0 in pos:
-                  limits.extend([8-np.hypot(R+g,V+H-1),8-np.hypot(M+m,Z0+H-1),
-                                 8-np.hypot(R+M,V+Z0)])
-              g0=np.minimum.reduce(limits)
-              if not metric:return -g0
-              return np.stack([g0,q,d,w,beta,j,u,v,b,e,m,g,L,H,mh,p,n],1)
-          def hard(row,k):
-              _,q,d,w,beta,j,u,v,b,e,m,g,L,H,mh,p,n=row
-              P=arccos(q)
-              seq1=[[m,0],[beta,1],[b,0],[(1-v)*n,0],[(1-u)*p,1],[v*n,0],[u*p,1]]
-              seq2=[[g,0],[j,1],[e,0],[(1-v)*n,-1],[(1-u)*p,0],[v*n,-1],[u*p,0]]
-              l=np.unique(np.r_[np.linspace(0,L,k+1),np.cumsum(np.array(seq1)[:,0]),np.cumsum(np.array(seq2)[:,0])])
-              F,N=first.active(l,H,seq1);G,O=first.active(l,H,seq2)
-              X,T=np.meshgrid(np.linspace(0,d,k+1),np.linspace(-w,w,7))
-              U,Z=first.belt(X.ravel(),T.ravel(),q,d)
-              W,Z1=first.belt(d-X.ravel(),T.ravel(),q,d)
-              swap=first.swap
-              assert np.linalg.norm(F[-1]-U[-1])<1e-8 and np.linalg.norm(swap(G[-1])-W[-1])<1e-8
-              def rowset(O,L,R):
-                  E=np.vstack([O,L,swap(R),swap(L)*[1,1,-1],R*[1,1,-1]])
-                  return (E[None]*np.array([[1,1,1],[1,-1,1],[-1,1,1],[-1,-1,1]])[:,None,:]).reshape(-1,3)
-              return rowset(U,F,G),rowset(Z,N,O),rowset(swap(W),G,F)
-          if __name__=='__main__':
-              first.hard=hard
-              bounds=[(.34,.85),(4.15,6.90),(.005,1.70),(.12,1.48),(.03,.94),(.003,.997),(.003,.997)]
-              def loss(X):return sample(X.T)
-              out=[]
-              for i in range(6):
-                  r=de(loss,bounds,seed=2081+i,popsize=40,maxiter=200,tol=0.,atol=0.,polish=False,vectorized=True,updating='deferred')
-                  row=sample(r.x,True)[0]
-                  rec=dict(steps=r.nit,calls=r.nfev,row=row.tolist())
-                  if row[0] > -.002:
-                      rec['checks']=[first.check(row,k) for k in [32,82]]
-                  print('BRAID',i,rec,flush=True)
-                  out.append(rec)
-                  with open('braid.json','w') as f:json.dump(out,f,allow_nan=False)
-          BRAID_SOURCE
-          cat > slab.py <<'SLAB_SOURCE'
-          """One true flat centre slab, allowing the short seam centre below zero."""
+          cat > stagger.py <<'STAGGER_SOURCE'
+          """Transport the entire terminal stagger through the exchange clock."""
           import numpy as np, json
-          from numpy import cos,sin,sqrt,tan,arccos,pi
-          from scipy.optimize import differential_evolution as de
-          import switch
-          def cost(X,raw=False):
-              q,t,be,j,delay,cush=np.atleast_2d(X).T
-              h=sqrt(1-q*q);P=arccos(q);psi=pi-P;w=t/q
-              u=.5*arccos(-q*q)/sqrt(1+q*q)
-              p=psi-be;a=p+delay
-              C=h*(w+q*u);Cs=h*(w-q*u);W=Cs+h*a
-              V=W+2*(q-cos(j))
-              b=(pi+2*t-a*(1-q)-2*j-2*(h-sin(j))-(C-V)*tan(j/2))/(sin(be)*tan(j/2)+cos(be)-1)
-              e=(C-V+b*sin(be))/sin(j)
-              f=q*q*u
-              U=np.maximum.reduce([t+f,b*cos(be)-t-f,t-f+q*a+2*(1-h),t-f+q*a+2*(sin(j)-h)+e*cos(j)])+cush
-              d=2*(U+u);A=U+t+f;B=U-t-f
-              Y=U-t+f;Z=Y-q*a
-              m=A-b*cos(be);M=Z+2*(h-sin(j));n=M-e*cos(j)
-              H=C+b*sin(be);L=m+psi+b
-              ell=1/tan(be)
-              Xw=A-ell*(W-C);Xv=A-ell*(V-C)
-              sets=[(A,B,C),(Xw,Z,W),(Xv,M,V),(m,n,H)]
-              sq=[]
-              for x,y,z in sets:
-                  for l,r,g in sets:
-                      sq.extend([(x+l)**2+(y+r)**2+(z-g)**2,(x+r)**2+(y+l)**2+(z+g)**2])
-              D=sqrt(np.maximum.reduce(sq))
-              s=np.minimum(a,pi-2*P)
-              k=psi-np.minimum(s,p);z=np.maximum(s-p,0.)
-              x=A+sin(k)-z*cos(be);y=Y+h-q*s
-              zx=C+cos(k)+z*sin(be);zy=Cs+q+h*s
-              witness=np.hypot(x-y,abs(zx)-abs(zy))
-              throat=Z+2*h-2
-              tests=np.stack([w-.02,b,e,m,n,throat,B,W-C,
-                  (1+(ell*sin(j))**2)**3-1-ell**2,
-                  p+b-(a+j-P),8-D,witness-2.001,7.65-L],1)
-              g=tests.min(1)
-              if not raw:return -g
-              return np.stack([g,q,d,w,be,j,a,m,n,b,e,p,M,V,C,Cs,A,Y,L,H+1,s,witness,throat,D],1),tests
+          from numpy import pi,cos,sin,arccos,tan,arctan,sqrt,hypot,where
+          Q=.882;d=6.73;w=.114;be=.824;jT=2.418;aa=1.835
+          def states(q):
+              h=sqrt(1-q*q);u=.5*arccos(-q*q)/sqrt(1+q*q);U=d/2-u
+              C=h*(w+q*u);Cs=h*(w-q*u);A=U+q*C/h;B=U-q*C/h;Y=U-q*Cs/h
+              P=arccos(q);psi=pi-P
+              return h,u,U,C,Cs,A,B,Y,P,psi
+          h,u,U,C,Cs,A,B,Y,P,psi=states(Q)
+          V=Cs+h*aa+2*(Q-cos(jT));M=Y-Q*aa+2*(h-sin(jT))
+          bb=(pi+2*w*Q-aa*(1-Q)-2*jT-2*(h-sin(jT))-(C-V)*tan(jT/2))/(sin(be)*tan(jT/2)+cos(be)-1)
+          mm=A-bb*cos(be);LL=psi+mm+bb;end=aa+jT-P
+          def check(q,m0,pow0,pow1):
+              h,u,U,C,Cs,A,B,Y,P,psi=states(q)
+              m=m0+(mm-m0)*(q/Q)**pow0
+              b=LL-psi-m
+              beta=arccos((A-m)/b)
+              H=C+b*sin(beta)
+              D=Cs+(LL-P-Y)/tan(P/2)-H
+              H0=w+sqrt((LL-pi/2-m0)**2-(d/2-pi/4-m0)**2)
+              D0=w+(LL-pi/2-d/2+pi/4)-H0
+              a=aa*np.clip(1-(np.maximum(-D,0)/-D0)**pow1,0,1)
+              Z=Y-q*a;W=Cs+h*a
+              def detail(r):
+                  M=Z+2*(h-sin(r));V=W+2*(q-cos(r));T=LL-a+P-2*r
+                  return M,V,T,V+(T-M)/tan(r/2)-H
+              l=P.copy();z=np.zeros_like(P)+2.73
+              for i in range(57):
+                  mid=.5*(l+z);v=detail(mid)[-1]
+                  l=where(v>0,mid,l);z=where(v>0,z,mid)
+              r=where(D<=0,P,(l+z)*.5)
+              M,V,T,F=detail(r)
+              j=2*arctan((T-M)/(H-V));e=(H-V)/sin(j);n=T-e
+              ell=1/tan(beta);p=psi-beta
+              short_end=a+np.maximum(0,P-j)
+              slack=where(D<0,aa-short_end,100.)
+              late=LL-n-j
+              tests=dict(m=m,b=b,beta=beta,room=A-m,Z=Z,M=M,V=V,C=C,B=B,wedge=where(q>0,(W-C)/np.maximum(q,1e-15),100.),
+                  tall=H-V,throat=Z+2*(h-where(r>pi/2,1.,sin(r))),T_M=T-M,e=e,n=n,
+                  narrow=(1+ell**2*sin(r)**2)**3-1-ell**2,delay=aa-p,
+                  bend1=LL-beta-m-end,bend2=late-end,match=2.7-r,
+                  slack=slack,sratio=where(D<-1e-9,slack/np.maximum(-D,1e-12),100.))
+              detail0=dict(q=q,a=a,D=D,p=p,r=r,j=j,P=P,H=H,h=h,Cs=Cs,W=W,Y=Y,ell=ell,**tests)
+              metrics={k:[float(x.min()),float(q[x.argmin()])] for k,x in tests.items()}
+              vals=[{k:float(x[i]) for k,x in detail0.items()} for i in np.unique([0,np.argmax(D>0),len(q)//2,len(q)-1])]
+              return dict(parameters=[m0,pow0,pow1],metrics=metrics,vals=vals)
           if __name__=='__main__':
-              bounds=[(.46,.93),(.028,1.15),(.33,1.522),(1.58,2.8),(0.,.80),(.000001,.48)]
-              out=[]
-              for i in range(5):
-                  s=de(lambda x:cost(x.T),bounds,seed=2078+i,popsize=42,maxiter=190,tol=0.,atol=0.,polish=False,vectorized=True,updating='deferred')
-                  A,T=cost(s.x,True)
-                  r=dict(steps=s.nit,evals=s.nfev,v=s.x.tolist(),row=A[0].tolist(),tests=T[0].tolist())
-                  if r['row'][0]>-.0001:r['pairs']=[switch.check(r['row'],k) for k in (42,96)]
-                  print('SLAB',i,r,flush=True);out.append(r)
-                  with open('slab.json','w') as f:json.dump(out,f,allow_nan=False)
-          SLAB_SOURCE
-          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+              out=dict(terminal=[Q,d,w,be,jT,aa,mm,LL,end],scans=[])
+              print('CLOCK',out['terminal'],flush=True)
+              for m0,pp,rr in [(.4,2.,1.),(.2,2.,1.),(.6,2.,1.),(.4,1.,1.),(.4,1.,.7),(.4,1.,1.5),(.13,3.,.6),(.8,2.,.8)]:
+                  rec=check(np.linspace(0,Q,20001),m0,pp,rr)
+                  print('SCAN',rec['parameters'],rec['metrics'],flush=True)
+                  if not out['scans']:print('PROFILE',rec['vals'],flush=True)
+                  out['scans'].append(rec)
+              with open('stagger.json','w') as fp:json.dump(out,fp,allow_nan=False)
+          STAGGER_SOURCE
+          python -m pip install --disable-pip-version-check numpy==2.2.6
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-          python -u braid.py &
-          proc=$!
-          python -u slab.py
-          wait $proc
-          sha256sum switch.py braid.py slab.py braid.json slab.json
+          python -u stagger.py
+          sha256sum stagger.py stagger.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-147
+          name: spatial-meridians-148
           path: |
-            ${{ runner.temp }}/switch.py
-            ${{ runner.temp }}/braid.py
-            ${{ runner.temp }}/slab.py
-            ${{ runner.temp }}/braid.json
-            ${{ runner.temp }}/slab.json
+            ${{ runner.temp }}/stagger.py
+            ${{ runner.temp }}/stagger.json
