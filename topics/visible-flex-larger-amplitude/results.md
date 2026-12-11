@@ -45,3 +45,5 @@
 - [R1948](results/R1948-all-boundary-distance-and-landing-functions-on-a-thick-shoulder.md) Physical arm controls span the full linearized boundary distance, landing functions and total area.
 
 - [R1952](results/R1952-local-nonlinear-realization-of-all-shoulder-boundary-functions.md) Locally realize both full distance and landing maps and total area by thick physical movies.
+
+- [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) The same closed sphere has all-time relative Gram error below one ppm, reach at least .3308, initial diameter below 3.3068 and material and image changes above .6649 and .0666. Fixed-metric convergence remains open.

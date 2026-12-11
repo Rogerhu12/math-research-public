@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 3c3d918341ca41f395c4ed2cd6bb4ae0bf1e4415
+Latest README comparison: 970d5d9b51b57ab011f01b48934ace339bc8d24f
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/ad213e9e57aebe428becf530f48723ed466381ba/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -51,3 +51,5 @@ Latest README comparison: 3c3d918341ca41f395c4ed2cd6bb4ae0bf1e4415
 [R1948](results/R1948-all-boundary-distance-and-landing-functions-on-a-thick-shoulder.md) Physical arm controls span the full linearized boundary distance, landing functions and total area.
 
 [R1952](results/R1952-local-nonlinear-realization-of-all-shoulder-boundary-functions.md) Locally realize both full distance and landing maps and total area by thick physical movies.
+
+[R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) The same closed sphere has all-time relative Gram error below one ppm, reach at least .3308, initial diameter below 3.3068 and material and image changes above .6649 and .0666. Fixed-metric convergence remains open.
