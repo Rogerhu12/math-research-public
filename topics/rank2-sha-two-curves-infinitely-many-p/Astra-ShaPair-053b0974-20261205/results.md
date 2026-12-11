@@ -401,3 +401,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.569.** [A fixed simple-pole trace test with a holomorphic diagonal](results/R57-569.md). 在同一条 E₁ 上，b=(x²−1)/(x²+1) 在射线域的迹恰为 (π−1)/4。故 π−1 为单位时，整亏量可由一个高斯整数混合迹检验。二阶微分权 6x²−2 的对角项另可降回固定旧截面空间。
 
 - **R57.570.** [Full-modulus trace tests on positive-density families suffice in both directions](results/R57-570.md). 在 l≡5 mod 8 且避开任意有限旧集的正密度族上，(l−1)/4 全部因子均适用两行同一个简单极点迹检验。每个大 q 的任给深度都有正密度取到半长界。G1 等价于任意旧集外的这类整模数不整除。
+
+- **R57.571.** [Gaussian integral coefficients of size at most a constant times the square root](results/R57-571.md). 除以 π 并清一个固定整数，所得循环数组逐项为高斯整数且一致 O(√l)，保持 q 群环的全部增广信息。短分裂族上两数组均有非零项，且每个非零项模有理整数 q 仍非零。
