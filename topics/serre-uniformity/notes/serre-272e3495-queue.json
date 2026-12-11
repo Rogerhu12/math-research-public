@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-parity-and-a-second-independent-copy-in-the-common-actual-selmer-space",
+  "summary": "固定两素数混合域，p 外只取不分歧局部条件。标准张量 W 的重数 D 与 (rs+1)/2 同奇偶。可对所有最大异常原点预选 r,s 使 D 为正偶数，因而在原来的实际 Kummer 类外至少有第二份独立的 W。",
+  "gap": "第二份是 Selmer 类，尚未断定来自有理点。须比较接收层 t 的模 p² 提升障碍并判定实际类是否来自挠性余核。",
+  "more": "继续建立变层的模 p² 局部同构判据及交替配对的变化律。",
+  "msg": "计算固定域共同 Selmer 群的张量重数奇偶并强制第二份独立类"
+ }
+]
