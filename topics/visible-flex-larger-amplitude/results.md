@@ -362,3 +362,5 @@
 - [R1764](results/R1764-a-global-latitude-construction-with-the-exact-angular-metric-on-the-nonrotational-sphere.md) gives a global closed material path with the true angular Gram and strictly convex projected latitudes, a signed reconstruction for the remaining system at a projection fold, and four direct joint space-time fits.
 
 - [R1763](results/R1763-developing-the-balanced-nonplanar-waist-toward-the-outer-collar.md) locates numerical balancing angles and develops all nine physical waist poses with independent Cartesian Gram and endpoint checks.
+
+- [R1802](results/R1802-two-radial-integrals-from-the-pole-to-the-material-rim.md) A double radial integral turns a height determinant residual into a full metric error bound on a graph cap. At y=2 the two numerical balance angles give sampled half-time maxima 13.1–23.4 ppm after reconstructing positions. The true end Gram checks are below 1.7e-12.

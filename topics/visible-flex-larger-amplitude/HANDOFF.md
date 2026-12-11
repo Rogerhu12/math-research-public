@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: a125d40ea4f20cdc8f165a1617430701763be8e5
+Latest README comparison: e5d744b8fe002eee938d205ee66c4b6b8f1f2989
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/c9f249d7af4b5cdd2e26f0c5fb1b0ff10b18ce3f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -21,3 +21,5 @@ Latest README comparison: a125d40ea4f20cdc8f165a1617430701763be8e5
 [R1764](results/R1764-a-global-latitude-construction-with-the-exact-angular-metric-on-the-nonrotational-sphere.md) gives a global closed material path with the true angular Gram and strictly convex projected latitudes, a signed reconstruction for the remaining system at a projection fold, and four direct joint space-time fits.
 
 [R1763](results/R1763-developing-the-balanced-nonplanar-waist-toward-the-outer-collar.md) locates numerical balancing angles and develops all nine physical waist poses with independent Cartesian Gram and endpoint checks.
+
+[R1802](results/R1802-two-radial-integrals-from-the-pole-to-the-material-rim.md) A double radial integral turns a height determinant residual into a full metric error bound on a graph cap. At y=2 the two numerical balance angles give sampled half-time maxima 13.1–23.4 ppm after reconstructing positions. The true end Gram checks are below 1.7e-12.
