@@ -54,7 +54,6 @@
 
 [四根实端改物](notes/R940-restoring-the-real-angle-and-changing-the-physical-four-target-disk-with-an-interior-shape-price.md) 恢复后在新端点九时整谱.044061、焦.967022、初半径1.482532，正四列同升维。
 
-[实际九频极张量](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 整17时谱.028064、焦1.068，另度量势Cartesian自由角末谱1.00735。
 
 [材料角curl的有符号原函数与完整相对谱](results/R940-an-integrated-angular-curl-and-the-potential-norm-control-the-complete-registered-metric-without-differentiating-the-norm-error.md) 给无需微分范数残差的有限误差公式，含腰通量与极点修正全部导数。现有支撑与Cartesian的真实自由角全谱路线。四根物理修正已经把管和宏观运动装回同一物理闭球。固定旧材料位在新物理上九时刻全谱峰.88534，必须联解实际物理与注册。Cartesian两整体积分使用样条分区12径阶、每角段16子区，另以24径阶32子区复价。
 
@@ -66,7 +65,6 @@
 
 [同半径密度与整盘能量](notes/R940-the-common-log-density-on-actual-corrected-disks-and-the-first-minimized-boundary-matrix-motion.md) 新共同密度九时谱.045528，消去该密度同半径仍≥.04166。二次改实盘八迹最小能量升至.99894，独网焦.96463。
 
-[整盘实输运](notes/R940-reconstructing-the-whole-physical-sphere-from-the-fitted-shape-fields-with-both-mirror-closures.md) 首84步后实腰修正1.274、全谱5.605；新物同时付两轴角及位移闭合。
 
 [共同径向度量的双坐标凸窗](results/R940-a-convex-two-coordinate-test-for-the-whole-radial-metric-with-both-exact-length-and-area.md) 在固定实材图内，速度与面积密度的联合窗是凸的。空纬圈窗只需三个实物见证。精确面积与镜长可同时用方向支撑检验。
 
@@ -77,7 +75,6 @@
 [四根实钟同伦](notes/R940-registered-angle-refinement-on-the-nested-branch-and-the-full-physical-root-continuation.md) 回到已存物场后改实物47步，九时谱.042280、焦.971494、嵌套.967378、初半径1.483523。[共享有符号极曲率](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 60步到K=−.114077，17时谱.028123、焦1.023513。实腰附近与末端焦峰插结点，保留全部旧物理二喷。
 
 
-[局部样条整盘形变](notes/R940-the-common-log-density-on-actual-corrected-disks-and-the-first-minimized-boundary-matrix-motion.md) 三轮八迹最低重估.993664，再改形至.995870，跨时Stokes估.00304236。接面积矩及伴随。
 
 [全时任意共同g的腰部判据](results/R940-a-waist-variation-detects-one-common-unrestricted-metric-on-the-entire-moving-closed-sphere.md) 固定真实初盘，用带标调和坐标的面积与三能量测度，零值等价全时同度量。允许腰旁内侧半转局部时空变分时，任何C²局部极小都是零值；双盘重标沿镜腰C²匹配。仍须取得这种极小或构造零值及全管。
 
@@ -87,9 +84,9 @@
 
 [单个边界量与面积](results/R940-two-harmonic-conjugates-give-a-single-sharp-boundary-test-and-a-uniform-reconstruction-bound-for-arbitrary-marked-disk-metrics.md) 对任意带标盘，两个调和共轭之差边界负有向面积I正是全部无迹失真的积分。I=0和带标调和面积测度一致等价同g。给出相对容差锐二次界、试函数版与充分一致上界。[边界量的真形导数](results/R940-a-positive-conjugate-boundary-area-has-a-nonzero-holomorphic-shape-stress-and-can-be-decreased-in-every-free-patch.md) 应力范数平方积分至少2I，保角坐标下给全纯二次微分。若I>0，任一自由开片均能严格降I；仍需同时满足面积。
 
-[改三项共同积分的实物](notes/R940-moving-the-four-integral-physical-disks-by-the-interior-harmonic-area-moments-and-comparing-both-fluxes.md#free-common-integrals-and-a-targeted-change-of-the-second-moment) 又101步实物，33时焦.964622、嵌套.952182，二次矩差.05361→.01153，双通量估误底.00012147，但(2,8)矩峰.009006→.013652。接调和注册全谱。
+[改三项共同积分的实物](notes/R940-moving-the-four-integral-physical-disks-by-the-interior-harmonic-area-moments-and-comparing-both-fluxes.md#free-common-integrals-and-a-targeted-change-of-the-second-moment) 又101步实物，33时焦.964622、嵌套.952182，二次矩差.05361→.01153，双通量估误底.00012147，但(2,8)矩峰.009006→.013652。接56步物形与调和密度联改，九时谱.08112、焦1.03772。[四测度真实改形](notes/R940-actual-half-turn-physical-disks-changed-by-the-four-marked-harmonic-measures-and-the-full-registered-spectrum.md) 50步面积矩差.00564→.003095，九时三能量矩峰.002178，17时整谱.034141、焦1.07104，接共轭边界载荷。
 
-[五频腰真坐标](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md) 自由径速87步，17时谱.044271，逐纬消元仍.040848，焦1.02631、嵌套1.78241、初半径1.51608。接弧长曲率改形。[积分实钟](notes/R940-the-accepted-complete-integrated-longitude-chart-and-the-independent-physical-spectral-checks.md) 谱.084711、焦1.02189。
+[柱坐标整管](results/R940-a-cylindrical-radial-test-for-the-full-normal-tube-without-horizontal-convexity-or-a-bound-on-K-over-c.md) 仅两轴极点、极高差≥2R、主率绝对值≤1/R且水平X·N≥R|N|²，给完整闭面嵌入和管；不要求水平截面凸或K/c受控。[八个自由腰系数](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#eight-active-arclength-curvature-coefficients) 85步17时谱.045757、焦.989265、嵌套1.1951、初半径1.48917、轴差.898853，旧水平充分条件未过。
 
 [同一开扇区的全切图触界](results/R940-all-tangent-graphs-at-the-pole-must-saturate-the-same-open-sector-if-the-physical-disk-defect-is-positive.md) 无需极点二阶可微。在半转极小和许可局部替换下，正缺陷迫所有二次放大极限在同一开扇区几乎处处Hessian满界。排除这种集中及C²提升尚欠。 保角三轮改形物93步九时谱.049946，焦1.041725，同半径下限.043810。
 
