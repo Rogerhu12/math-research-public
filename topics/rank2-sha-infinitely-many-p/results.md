@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1964（An integral equivariant cofactor at inert study primes with every tame auxiliary allowed）**。在惯性研究素数，用两变量严格 Selmer 的 μ=0、全部辅助处的局部 Frobenius 和 JLK 的奇异高度一整单位下降，得到原完整椭圆单位的等变余子式。异常辅助、多轴及辅助幂均保原增广 I^r 和首可能项的有限主部整除。[完整证明](results/R1964-an-integral-equivariant-cofactor-at-inert-study-primes-with-every-tame-auxiliary-allowed.md)。
+
 - **R1963（Keeping both tame Euler factors omitted at anomalous auxiliaries for ordinary study primes）**。对每个充分大的普通研究素数，完整旧标记在任意分裂辅助射线商上的两省略 Euler 行列式均落入 I^r，首可能项另被 p^t 整除。异常辅助素数、辅助幂和混合轴同样保留原完整精度。[完整证明](results/R1963-keeping-both-tame-euler-factors-omitted-at-anomalous-auxiliaries-for-ordinary-study-primes.md)。
 
 - **R1962（One integral Alexander module for every marked Prym and the fixed logarithm extension behind the six Frobenius coefficients）**。六标记 Prym 各层的整同调来自同一 Alexander 模的显式商；固定有限对数层给全部一阶 Frobenius，任意非平分量的完整行列式是同一代数数的 Kummer 字符乘三次 Tate 因子。[完整证明](results/R1962-one-integral-alexander-module-for-every-marked-prym-and-the-fixed-logarithm-extension.md)。
