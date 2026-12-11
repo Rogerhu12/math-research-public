@@ -54,7 +54,7 @@
 
 [同面积同总平均曲率的平行球实物与连续积分证法](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-balanced-signed-parallel-has-positive-finite-tube-and-marked-margins)。97时采样新r/D₀=.104988、初末径差.142058、双号2.67296/2.52980；原材图全谱.02270..45.66214。全时有向证与共同g分别推进。 [独立闭T²最近全管与登记下界](results/R940-a-saved-world-and-material-direction-lowers-both-extreme-registered-strains-on-the-ninth-torus.md#complete-normal-tube-for-the-changed-all-knot-world)属另一物。
 
-另，行134的世界线性变换为Cholesky(P)。[真变换的有向两端面积积分](results/R940-the-affinity-of-intrinsic-and-canonical-flat-area-is-an-unmarked-quantitative-obstruction-for-every-torus-movie.md)迫任配准误差>.00313799610、同伦误差>.05161976814。把P直接施于世界所得数值另属辅助度量。
+另，行134的世界线性变换为Cholesky(P)。[真变换的有向两端面积积分](results/R940-the-affinity-of-intrinsic-and-canonical-flat-area-is-an-unmarked-quantitative-obstruction-for-every-torus-movie.md)迫任配准误差>.00313799610、同伦误差>.05161976814。把P直接施于世界所得数值另属辅助度量。[75段另一个两端均改的Möbius环面](results/R940-a-second-physical-conformal-change-of-the-equal-period-torus-has-explicit-harmonic-moment-responses-and-global-motion-budgets.md)同伦任登记误差大于45.9296ppm，所付法管仍为保守界。[三层保体积环境横剪的A13](results/R940-three-successive-volume-preserving-ambient-shears-lower-both-sides-of-the-same-fixed-metric-error-on-the-returned-torus.md)对同一靶的两个谱端.315524/.315888，同末双签>.30643877/.57551414D₀、像差>.18986703；812时几何采样通过，尚待自己完整时域法管。
 
 [全时双积分＋法管＋双宏、两标与无标内禀障碍](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-smooth-closed-saddle-movie-with-two-exact-integrals-a-uniform-tube-and-a-strict-intrinsic-obstruction)。新闭球全时reach≥.773、D₀<7.621662、δE>.06290998、同末两号>2.67118426/2.52817923；两标跨时距严格迫误>.66362860，任重标初半正K总量亦严格分离。更改物理U及真实标径。
 
