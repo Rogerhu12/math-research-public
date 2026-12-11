@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-the-entire-upper-ramification-filtration-above-every-noncyclic-second-projective-level",
+  "summary": "设第二射影层非循环且横向上跳为 j。每个 i≥2 的横平面和轴在驯基域上的上跳分别是 (i−2)n+j、(i−1)n。第三级在轴子域与横向子域各用一次单位过滤，排除中跳和小跳的另一个候选，以上各层由对数递推。三种坏约化深度全部适用。",
+  "gap": "整塔分歧已定，还须把这些跳跃代入各层实际末导数，求出全部局部有限核及其向全局点的提升。",
+  "more": "计算单链嵌入全域后的权重和整塔末层行和，研究是否强迫新的外来表示。",
+  "msg": "compute every upper jump above the noncyclic projective second layer"
+ }
+]
