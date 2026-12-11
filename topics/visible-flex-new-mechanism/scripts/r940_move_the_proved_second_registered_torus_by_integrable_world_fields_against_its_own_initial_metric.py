@@ -37,7 +37,7 @@ def restore():
         if g['maps']['denominator']!=int(a['pole_denominator']):raise ArithmeticError('different pole ticks')
     if fit.digest(Y)!=WORLD or rec['world_sha']!=WORLD or rec['target']!=ref.sha or choice['gain']!=1/32:
         raise ArithmeticError('wrong selected closed movie')
-    return Y,ts,g,layers+[M],ref,rec['endpoint'],q,held,gt,np.vstack((spots,np.asarray(choice['held_sites'])))
+    return Y,ts,g,layers+[M],ref,rec['endpoint'],q,held,gt,np.vstack((np.asarray(spots)[:,:3],np.asarray(choice['held_sites'])[:,:3]))
 
 
 def full_material_jet():
