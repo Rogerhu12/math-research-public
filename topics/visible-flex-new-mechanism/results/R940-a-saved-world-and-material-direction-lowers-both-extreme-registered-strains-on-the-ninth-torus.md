@@ -117,3 +117,9 @@ The first inequality is Cauchy–Schwarz after integration by parts. The second 
 $$\int(K-1)\,d\omega >
 1.10753725027710\sqrt{\frac{999999}{1000001}}-1>0.10753614274040.$$
 For example, if $K=1$ off the support of a correction and $K\le2$ on that support, it must carry more than $10.75361\%$ of this original harmonic energy. A cap $K\le1.2$ raises the threshold to $53.76807\%$. The percentages measure the original harmonic energy in the support of the correction. The finite field comparison selects an explicit dyadic-rational class from the stored directed two-matrix enclosures and separately computes its own lower bound and its flux budget on the proposed new physical shapes.
+
+
+There is a rank-two version of the concave area bound for an arbitrary number of global controls. Project the two coframe columns onto any fixed oriented world plane, identify the resulting real plane map with $z\mapsto a(c)z+b(c)\bar z$, and fix one complex scalar $\xi$. Its signed Jacobian is $|a(c)|^2-|b(c)|^2$, so
+$$j_\xi(c)=2\operatorname{Re}(\overline{\xi}\,a(c))-|\xi|^2-|b(c)|^2$$
+is below the true surface area density. Its concave quadratic part has rank at most two, independent of the coefficient dimension. At any chosen coframe, taking its own oriented tangent plane and $\xi=a(c)$ gives equality. Thus taking all fixed plane and scalar choices recovers the exact pointwise area; each fixed choice leaves a convex constraint for the energy and smaller singular value above. In the implementation the original tangent frame is whitened before projection, its area restored after projection, and the two real anti-complex-linear loads are stored explicitly. This gives the same first area derivative at the actual baseline without forming a dense matrix in the number of physical controls.
+

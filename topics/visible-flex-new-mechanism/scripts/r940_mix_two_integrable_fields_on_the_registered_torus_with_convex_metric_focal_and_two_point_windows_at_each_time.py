@@ -65,7 +65,7 @@ def geometric_cuts(F,E,x,r,fun):
         T=F[p,1:3];a=np.linalg.solve(T@T.T,T@d)
         y=d-T.T@a;D=delta-np.einsum('i,aid->ad',a,E[:,p,1:3])
         value=y+x@D;norm=np.linalg.norm(value)
-        grad=(factor*r*(D@value)/norm if norm>1e-14 else np.zeros(2))-linear
+        grad=(factor*r*(D@value)/norm if norm>1e-14 else np.zeros(D.shape[0]))-linear
         score=factor*r*norm-scale-x@linear
         result.append((grad/scale,score/scale,None))
     for p,v in t:
@@ -80,16 +80,22 @@ def geometric_cuts(F,E,x,r,fun):
 
 
 class ConcaveArea:
+    """A concave lower area with two squared loads for any number of fields."""
     def __init__(self,T,E):
-        n=np.cross(T[:,0],T[:,1]);self.j=np.linalg.norm(n,axis=1);n/=self.j[:,None]
-        self.linear=np.einsum('ni,ani->na',n,np.cross(E[:,:,0],T[None,:,1])+np.cross(T[None,:,0],E[:,:,1]))
-        B=np.einsum('ni,abni->nab',n,np.cross(E[:,None,:,0],E[None,:,:,1]))
-        v,U=np.linalg.eigh(.5*(B+B.swapaxes(-1,-2)))
-        self.negative=(U*np.minimum(v,0.)[:,None,:])@U.swapaxes(-1,-2)
+        raw=np.cross(T[:,0],T[:,1]);self.j=np.linalg.norm(raw,axis=1)
+        if np.any(self.j<=0):raise ArithmeticError('singular baseline tangent plane')
+        N=raw/self.j[:,None]
+        self.linear=np.einsum('ni,ani->na',N,np.cross(E[:,:,0],T[None,:,1])+np.cross(T[None,:,0],E[:,:,1]))
+        L=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(-1,-2)))
+        B=np.einsum('anik,njk->anji',L[None]@E,L@T)
+        # The image of the old whitened tangent frame is the identity. The
+        # anti-complex-linear part of a load has two real entries at each site.
+        self.anti=np.stack((B[:,:,0,0]-B[:,:,1,1],B[:,:,1,0]+B[:,:,0,1]),axis=2).transpose(1,2,0)
+        self.anti=self.anti*(.5*np.sqrt(self.j))[:,None,None]
 
     def value_grad(self,c):
-        A=self.negative@c
-        return self.j+self.linear@c+A@c,self.linear+2*A
+        y=self.anti@c
+        return self.j+self.linear@c-(y*y).sum(1),self.linear-2*np.einsum('ni,nia->na',y,self.anti)
 
 
 class MarkedEnergyBound:
