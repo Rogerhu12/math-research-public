@@ -1,4 +1,4 @@
-name: Certify the complete latitude second forms by their exact polynomial in cosine
+name: Solve both true Codazzi equations in the exactly Gaussian chart at the balanced endpoints
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3]
+        part: [0, 1]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -66,206 +66,259 @@ jobs:
           pathlib.Path("old-read").write_text(new+"\n")
           PY
           python read_rules.py
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 8e54c5990d04dda10d8efb5e13924c14ec6f0fe9
+          git -C source show 8e54c5990d04dda10d8efb5e13924c14ec6f0fe9:.github/workflows/larger-6b811939-osc-frozen-metric.yml > parent.yml
+          python - <<'PY'
+          import pathlib,textwrap
+          y=pathlib.Path("parent.yml").read_text()
+          src=textwrap.dedent(y.split("          cat > geodesic_clocks.py <<'GEODESIC'\n",1)[1].split("          GEODESIC\n",1)[0])
+          assert src.count("from dyadic_shoulder import jets\n")==1
+          pathlib.Path("geodesic_clocks.py").write_text(src.replace("from dyadic_shoulder import jets\n",""))
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 72780e4cbafcc47e540d7750cdd86358a3ca9386
+          git -C source show 72780e4cbafcc47e540d7750cdd86358a3ca9386:.github/workflows/larger-6b811939-osc-frozen-metric.yml > ray-parent.yml
+          python - <<'PY'
+          import textwrap,pathlib
+          y=pathlib.Path('ray-parent.yml').read_text()
+          s=textwrap.dedent(y.split("          cat > common_ray.py <<'RAY'\n",1)[1].split("          RAY\n",1)[0])
+          pathlib.Path('common_ray.py').write_text(s)
+          PY
           git -C source fetch --quiet --depth=1 --filter=blob:none origin dd0ee58149a683c563f405e83ea7c2bdb30b670f
           python - <<'PY'
-          import json,subprocess,pathlib
-          def get(p):return subprocess.check_output(['git','-C','source','show','dd0ee58149a683c563f405e83ea7c2bdb30b670f:topics/visible-flex-larger-amplitude/scripts/'+p])
+          import pathlib,json,subprocess
+          cs='dd0ee58149a683c563f405e83ea7c2bdb30b670f:topics/visible-flex-larger-amplitude/scripts/'
+          def get(p):return subprocess.check_output(['git','-C','source','show',cs+p])
           pathlib.Path('directed_geometry.py').write_bytes(get('r1600/directed_geometry.py'))
-          pathlib.Path('actual_endpoints.py').write_text(json.loads(get('r1736/selected-endpoint-certificate.json'))['actual_endpoints.py'])
+          for path in ('r1736/selected-endpoint-certificate.json','r1856/fixed-dirichlet-cap-source.json','r1872/whole-radial-cap-source.json'):
+              for name,body in json.loads(get(path)).items():
+                  if name=='fixed_dirichlet_cap.py':
+                      old='d=2.9430145053315812e-6;';assert body.count(old)==1
+                      body=body.replace(old,'d=float(os.environ.get("BALANCED_D","2.9430145053315812e-6"));')
+                  pathlib.Path(name).write_text(body)
           PY
-          cat > directed_fermi.py <<'REFERENCE'
-          import numpy as np
-          dot=lambda a,b:np.sum(a*b,axis=-1)
-          norm=lambda a:np.linalg.norm(a,axis=-1)
-          def I(v,e):return np.stack([v-e-2e-9,v+e+2e-9])
-          def ratio(a,b):
-              ll=np.minimum(a[0]/b[0],a[0]/b[1]);hh=np.maximum(a[1]/b[0],a[1]/b[1])
-              return np.stack([ll-2e-9,hh+2e-9])
-          def product(a,b):
-              v=np.stack([a[i]*b[j] for i in range(2) for j in range(2)])
-              return np.stack([v.min(0)-2e-9,v.max(0)+2e-9])
-          def reverse(a):return -a[::-1]
-          def dotbox(a,da,b,db):return I(dot(a,b),norm(a)*db+norm(b)*da+da*db)
-          def table(M,E):
-              X,U,V,H,B,Q=M;xx,eu,ev,eh,eb,eq=E;u,v=norm(U),norm(V)
-              C=np.cross(V,U);c=norm(C);ce=v*eu+u*ev+eu*ev+2e-9
-              if np.min(c-ce)<.035 or np.min(v-ev)<.090:raise ValueError('regularity')
-              d=np.stack([(c-ce)**2-2e-9,(c+ce)**2+2e-9])
-              A=np.cross(C,V);ae=c*ev+v*ce+ce*ev+2e-9
-              Z=np.cross(U,C);ze=u*ce+c*eu+eu*ce+2e-9
-              ux=[ratio(dotbox(A,ae,w,ew),d) for w,ew in ((H,eh),(B,eb),(Q,eq))]
-              vq=[ratio(dotbox(Z,ze,w,ew),d) for w,ew in ((H,eh),(B,eb),(Q,eq))]
-              c0=reverse(vq[0]);c1=ux[0]+2*reverse(vq[1]);c2=2*ux[1]+reverse(vq[2]);c3=ux[2]
-              h,m,n=[dotbox(C,ce,w,ew) for w,ew in ((H,eh),(B,eb),(Q,eq))]
-              square=np.maximum(0.,np.maximum(m[0],-m[1]))**2
-              kh=(product(h,n)[1]-square+3e-9)
-              kh=np.maximum(kh/d[0]**2,kh/d[1]**2)+3e-9
-              s0=reverse(ratio(dotbox(U,eu,V,ev),np.stack([(v-ev)**2-2e-9,(v+ev)**2+2e-9])))
-              z0=reverse(ratio(dotbox(A,ae,Q,eq),np.stack([(c-ce)*(v-ev)**3-2e-9,(c+ce)*(v+ev)**3+2e-9])))
-              vs=(c-ce)/(v+ev)-2e-9
-              vupper=u+eu+2e-9;gupper=v+ev+2e-9;mins=v-ev-2e-9
-              rows=np.stack([*c0,*c1,*c2,*c3,kh,vs,vupper,gupper,*s0,z0[0],mins])
-              if not np.isfinite(rows).all() or np.max(abs(rows))>2000:raise ValueError('interval field')
-              # Outward endpoints, then reduced across each cosine-phase and angular packet.
-              lower={0,2,4,6,9,12,14,15};out=[]
-              for i,vv in enumerate(rows):
-                  t=vv.reshape(256,4)
-                  v=t.min(axis=1)-3e-8 if i in lower else t.max(axis=1)+3e-8
-                  out.append(np.stack((v,v)))
-              return np.array(out)
-          def multiply(l,h,a,b):
-              x=np.stack((l*a,l*b,h*a,h*b));return x.min(0)-3e-10,x.max(0)+3e-10
-          def force(C,l,h):
-              A,B=C[6:8]
-              for i in (4,2,0):
-                  A,B=multiply(A,B,l,h);A+=C[i]-3e-9;B+=C[i+1]+3e-9
-              return A,B
-          class Sweep:
-              def __init__(self,t):
-                  self.h=1/640;self.w=2*np.pi/256
-                  shape=(2,256);q=np.tile(np.arange(256)*self.w,(2,1));self.lq=q-2e-10;self.hq=q+self.w+2e-10
-                  self.lp=t[12].copy();self.hp=t[13].copy();self.z=t[14].copy();self.log=np.log(t[15])-2e-9
-                  self.ok=np.ones(shape,dtype=bool);self.first=None;self.floor=1.;self.slope=0.;self.xdone=0
-              def advance(self,a,ix):
-                  h=self.h;w=self.w;idx=np.arange(2)[:,None]
-                  qlo=np.floor((self.lq-2*h-2e-9)/w).astype(int);qhi=np.floor((self.hq+2*h+2e-9)/w).astype(int)
-                  width=min(256,int(np.max(qhi-qlo))+1);low={0,2,4,6,9,12,14,15}
-                  C=np.stack([np.full(self.ok.shape,np.inf if m in low else -np.inf) for m in range(16)])
-                  for j in range(width):
-                      valid=qlo+j<=qhi;g=(qlo+j)%256
-                      for m in range(16):
-                          v=a[m,idx,g];best=np.minimum(C[m],v) if m in low else np.maximum(C[m],v)
-                          C[m]=np.where(valid,best,C[m])
-                  pl=self.lp;ph=self.hp
-                  # Polynomial force barriers. Their lines only require evaluation along
-                  # their own narrow ranges; q is safely enlarged for the bootstrap |p|<2.
-                  sl=force(C,pl,pl)[0]-1e-8;sh=force(C,ph,ph)[1]+1e-8
-                  for unused in range(8):
-                      l=np.minimum(pl,pl+h*sl)-1e-9;u=np.maximum(pl,pl+h*sl)+1e-9
-                      a0=force(C,l,u)[0]
-                      l=np.minimum(ph,ph+h*sh)-1e-9;u=np.maximum(ph,ph+h*sh)+1e-9
-                      a1=force(C,l,u)[1]
-                      sl=np.minimum(sl,a0-2e-8);sh=np.maximum(sh,a1+2e-8)
-                  pp=pl+h*sl-2e-10;pq=ph+h*sh+2e-10
-                  bound=np.maximum.reduce([abs(pl),abs(ph),abs(pp),abs(pq)])+1e-9
-                  b0=force(C,np.minimum(pl,pp)-1e-9,np.maximum(pl,pp)+1e-9)[0]>=sl+1e-9
-                  b1=force(C,np.minimum(ph,pq)-1e-9,np.maximum(ph,pq)+1e-9)[1]<=sh-1e-9
-                  vu=C[10]+bound*C[11]+3e-9;vl=C[9];z=self.z
-                  def zspeed(zz):
-                      m=C[8]+np.maximum(z*z,zz*zz)+2e-9
-                      return np.where(m>=0,-vu*m,-vl*m)-3e-9
-                  sz=zspeed(z)-2e-8
-                  for unused in range(8):sz=np.minimum(sz,zspeed(z+h*sz)-2e-8)
-                  za=z+h*sz-2e-10
-                  okz=(zspeed(za)>=sz+1e-9)
-                  valid=b0&b1&okz&(bound<1.999)&(za>-120.)&(vl>.01)&np.isfinite(za)&np.isfinite(bound)
-                  fail=np.argwhere(self.ok&~valid)
-                  if len(fail) and self.first is None:
-                      a0,b=map(int,fail[0]);u=(a0,b)
-                      self.first=[int(ix),a0,b,[(float(v[u]) if np.isfinite(v[u]) else None) for v in (pl,ph,pp,pq,z,za,vu,vl,C[8])],[bool(v[u]) for v in (b0,b1,okz)]]
-                  self.ok&=valid
-                  self.lq=np.where(self.ok,self.lq+h*np.minimum(pl,pp)-3e-10,0.)
-                  self.hq=np.where(self.ok,self.hq+h*np.maximum(ph,pq)+3e-10,w)
-                  zmin=np.minimum(z,za);inc=h*np.where(zmin>=0,vl*zmin,vu*zmin)-3e-10
-                  self.floor=min(self.floor,float(np.min(np.where(self.ok,self.log+np.minimum(0,inc),1.))))
-                  self.slope=max(self.slope,float(np.max(np.where(self.ok,bound,0.))))
-                  self.log=np.where(self.ok,self.log+inc,0.);self.z=np.where(self.ok,za,0.)
-                  self.lp=np.where(self.ok,pp,0.);self.hp=np.where(self.ok,pq,0.);self.xdone=ix+1
-              def result(self):
-                  return [int(self.ok.sum()),self.first,float(self.floor),float(self.slope),self.xdone]
-          REFERENCE
-          cat > balanced_geodesics.py <<'BALANCED'
-          """Whole analytic balanced endpoints. Sign of the actual latitude second forms by a single polynomial in cos(q)."""
-          import os,json,math
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 9c8f005407fb0d9dd371d00d6471ac3eac77072d
+          git -C source show 9c8f005407fb0d9dd371d00d6471ac3eac77072d:.github/workflows/larger-6b811939-osc-frozen-metric.yml > balanced-parent.yml
+          python - <<'PY'
+          import pathlib,textwrap
+          src=pathlib.Path("balanced-parent.yml").read_text()
+          for name,tag in (("one_field","HELPERS"),("coupled","COUPLE")):
+              head="          cat > "+name+".py <<'"+tag+"'\n";tail="          "+tag+"\n"
+              assert src.count(head)==1
+              pathlib.Path(name+".py").write_text(textwrap.dedent(src.split(head)[1].split(tail)[0]))
+          PY
+          cat > gauss_exact.py <<'SURFACE'
+          """Exact determinant chart in true (x,q) coordinates for the balanced analytic endpoint pair."""
+          import os,json
           from pathlib import Path
-          import actual_endpoints
-          import directed_geometry as g
-          from flint import arb,ctx
-          ctx.prec=170
+          import numpy as np
+          from numpy.polynomial.legendre import legvander,legder,legval
+          from scipy.interpolate import BarycentricInterpolator,PchipInterpolator
+          from scipy.linalg import cho_factor,cho_solve
+          from common_ray import dot,diff
+          from coupled import Actual,Polar,waist
+          CUT=3.2
           
-          # Interval polynomials in the local unit coordinate. rebuild on every leaf.
-          class P:
-              def __init__(self,a):
-                  self.a=a if isinstance(a,list) else [a if isinstance(a,arb) else arb(a)]
-              def __add__(self,b):
-                  B=b if isinstance(b,P) else P(b)
-                  return P([(self.a[j] if j<len(self.a) else 0)+(B.a[j] if j<len(B.a) else 0) for j in range(max(len(self.a),len(B.a)))])
-              __radd__=__add__
-              def __neg__(self):return P([-a for a in self.a])
-              def __sub__(self,b):return self+(-(b if isinstance(b,P) else P(b)))
-              def __rsub__(self,b):return (-self)+b
-              def __mul__(self,b):
-                  if not isinstance(b,P):return P([a*b for a in self.a])
-                  vv=[arb(0) for j in range(len(self.a)+len(b.a)-1)]
-                  for j,a in enumerate(self.a):
-                      for k,c in enumerate(b.a):vv[j+k]+=a*c
-                  return P(vv)
-              __rmul__=__mul__
+          def geometry(A):
+              _,U,V,H,M,Q=A
+              E,F,G=dot(U,U),dot(U,V),dot(V,V);D=E*G-F*F
+              normal=np.cross(V,U)/np.sqrt(D)[:,:,None]
+              h,m,n=[dot(normal,W) for W in (H,M,Q)]
+              gx=[(G*dot(w,U)-F*dot(w,V))/D for w in (H,M,Q)]
+              gq=[(E*dot(w,V)-F*dot(w,U))/D for w in (H,M,Q)]
+              v=np.sqrt(G);alpha=F/v;beta=np.sqrt(D/G)
+              vx=dot(V,M)/v;ax=(dot(H,V)+dot(U,M)-alpha*vx)/v;bx=(dot(U,H)-alpha*ax)/beta
+              return h,m,n,np.array(gx),np.array(gq),v,alpha,beta,ax,bx,vx,D
           
-          def enclosure(data,d,sign,lo,hi):
-              r,rx,_,a,ax,_,v,vx,_,z,zx,_=data
-              b=g.ar('.004');c=(1+b*b+d*d).sqrt()
-              a*=g.e;ax*=g.e;v*=g.e;vx*=g.e
-              u=P([lo,hi-lo]);u2=u*u;u3=u2*u;w=(1-u)*(1+u);p2=2*u2-1
-              cp=(c+d)*r;cm=(c-d)*a;cx=(c+d)*rx;mx=(c-d)*ax
-              # The same unit-determinant ambient map (X,Y,Z) -> (sigma X,Y,(Z-bX)/sigma).
-              x2=-2*b*v if sign==1 else arb(0);x2x=-2*b*vx if sign==1 else arb(0)
-              z3=arb(0) if sign==1 else 2*b*cm/(1+b*b);z3x=arb(0) if sign==1 else 2*b*mx/(1+b*b)
-              x_u=P(cp)+u2*(3*sign*cm)+u*(4*x2);z_u=u2*(3*z3)+u*(4*sign*v)
-              Ex=-u*x_u+w*(u*(6*sign*cm)+4*x2)
-              Ez=-u*z_u+w*(u*(6*z3)+4*sign*v)
-              Xx=u*cx+u3*(sign*mx)+p2*x2x
-              Zx=u3*z3x+p2*(sign*vx)+zx
-              Bx=P(rx)-w*(sign*ax)
-              D=u*(P(r)-w*(3*sign*a));Du=P(r)-(1-3*u2)*(3*sign*a)
-              f=Xx*(w*Du*z_u-Ez*D)+w*Bx*(Ex*z_u-Ez*x_u)+Zx*(Ex*D-w*Du*x_u)
-              K=len(f.a)-1;aa=[]
-              for j in range(K+1):aa.append(sum((f.a[k]*math.comb(j,k))/math.comb(K,k) for k in range(j+1)))
-              if not all(v.is_finite() for v in aa):raise ArithmeticError('nonfinite Bernstein shape')
-              return min(float(x.lower()) for x in aa)-1e-12,max(float(x.upper()) for x in aa)+1e-12
+          def basis(x,q,nr,modes):
+              u=x/CUT;l=legvander(2*u-1,nr-1);c=np.eye(nr)
+              dl=np.stack([legval(2*u-1,legder(row)) for row in c],axis=1)
+              trig=np.stack([f(k*q) for k in modes for f in ([np.cos] if k==0 else [np.cos,np.sin])],axis=1)
+              rad=u[:,None]*l;rd=(l+2*u[:,None]*dl)/CUT
+              return [np.einsum('ik,jl->ijkl',r,trig).reshape(len(x),len(q),-1) for r in (rad,rd)]
+          
+          class Surface:
+              def __init__(self,P,M,nx,nq,nr,modes):
+                  self.P=P;self.M=M;self.q=q=2*np.pi*np.arange(nq)/nq;self.x=x=np.linspace(0,CUT,2*nx+1);self.sx=CUT/nx
+                  A=np.moveaxis(np.array([P(X,q) for X in x]),0,1);B=np.moveaxis(np.array([M(X,q) for X in x]),0,1)
+                  f=geometry(A);g=geometry(B);self.hmn=np.array([f[:3],g[:3]]);self.gx,self.gq,self.v,self.a,self.b,self.ax,self.bx,self.vx,self.det=f[3:]
+                  self.A=A;self.B=B;self.rad,self.rx=basis(x,q,nr,modes);self.nr=self.rad.shape[-1];self.det0=f[0]*f[2]-f[1]**2
+                  self.detDelta=(f[0]-g[0])*(f[2]-g[2])-(f[1]-g[1])**2
+                  mismatch=max(float(np.max(abs(a-b))) for a,b in zip(f[3:],g[3:]))
+                  check=float(np.max(abs(self.det0-g[0]*g[2]+g[1]**2)))
+                  print('CHART_ENDPOINT_CALIBRATION',nx,nq,mismatch,check,float(np.max(self.hmn[:,2])),flush=True)
+                  if check>1e-8 or mismatch>1e-8 or np.max(self.hmn[:,2])>=-1e-6:raise ValueError('common noncharacteristic qq chart')
+                  self.gamma=-self.gx[1]*self.b/self.v
+              def start(self,t):
+                  self.t=t;self.h,self.m,self.n=((1-t)*self.hmn[0]+t*self.hmn[1]);self.st=waist(self.P,self.M,self.q,t)[0]
+                  # Subtract the exact two endpoint Codazzi equations before collocation.
+                  # Analytic x derivatives of the background n,m only enter through the log scale or a chosen m scale.
+                  self.nx=diff(self.m,axis=1)+(self.gx[1]-self.gq[2])*self.m+self.gq[1]*self.n-self.gx[2]*self.h
+                  self.ds=self.v*self.b;self.dsx=self.vx*self.b+self.v*self.bx
+              def tensor(self,v,der):
+                  nr=self.nr;Z,Zm=v[:nr],v[nr:2*nr]
+                  a=self.rad@Z;ax=self.rx@Z;z=self.rad@Zm;zx=self.rx@Zm
+                  if np.max(abs(a))>4:raise ValueError('log-normal trust region')
+                  scale=np.exp(a);dn=self.n*np.expm1(a);n=self.n+dn
+                  dm=self.ds*z;m=self.m+dm
+                  dh=(self.t*(1-self.t)*self.detDelta+dm*(2*self.m+dm)-self.h*dn)/n;h=self.h+dh
+                  dnx=self.nx*np.expm1(a)+n*ax;dmx=self.dsx*z+self.ds*zx
+                  def cod(wh,wm,wn,wxm,wxn,expand):
+                      def g(a):return a[...,None] if expand else a
+                      cx=wxm-diff(wh,axis=1)-g(self.gx[0]-self.gq[1])*wm-g(self.gq[0])*wn+g(self.gx[1])*wh
+                      cq=wxn-diff(wm,axis=1)-g(self.gx[1]-self.gq[2])*wm-g(self.gq[1])*wn+g(self.gx[2])*wh
+                      return np.stack((cx/g(self.ds*self.b),cq/g(self.ds*self.v)),axis=2)
+                  C=cod(dh,dm,dn,dmx,dnx,False)
+                  if not der:return (h,m,n),C,None,None
+                  S=self.rad;X=self.rx;v0=np.zeros_like(S)
+                  Dn=np.concatenate((n[:,:,None]*S,v0),axis=-1);Dm=np.concatenate((v0,self.ds[:,:,None]*S),axis=-1)
+                  Dh=(2*m[:,:,None]*Dm-h[:,:,None]*Dn)/n[:,:,None]
+                  dN=np.concatenate(((self.nx*scale+n*ax)[:,:,None]*S+n[:,:,None]*X,v0),axis=-1)
+                  dM=np.concatenate((v0,self.dsx[:,:,None]*S+self.ds[:,:,None]*X),axis=-1)
+                  J=cod(Dh,Dm,Dn,dM,dN,True)
+                  return (h,m,n),C,(Dh,Dm,Dn),J
+              def develop(self,tens,jets,history):
+                  h,m,n=tens;v,a,b=self.v,self.a,self.b;g=self.gamma
+                  w=m/v;k=(h-a*w)/b;ng=2*self.nr
+                  if jets is not None:
+                      H,M,_=jets;W=M/v[:,:,None];K=(H-a[:,:,None]*W)/b[:,:,None]
+                  p=self.st.copy();B=None if jets is None else np.zeros((*p.shape,ng))
+                  trail=[p.copy()] if history else []
+                  def matrix(i):
+                      mat=np.zeros((len(self.q),4,4));mat[:,0,1]=b[i];mat[:,0,2]=a[i];mat[:,1,2]=g[i];mat[:,2,1]=-g[i]
+                      mat[:,1,3]=k[i];mat[:,3,1]=-k[i];mat[:,2,3]=w[i];mat[:,3,2]=-w[i]
+                      return mat
+                  def f(mat,p,B,i):
+                      rhs=mat@p
+                      if B is None:return rhs,None
+                      jac=np.einsum('qij,qjvg->qivg',mat,B,optimize=True)
+                      jac[:,1]+=p[:,3,:,None]*K[i,:,None,:];jac[:,2]+=p[:,3,:,None]*W[i,:,None,:]
+                      jac[:,3]-=p[:,1,:,None]*K[i,:,None,:]+p[:,2,:,None]*W[i,:,None,:]
+                      return rhs,jac
+                  def inc(b,h,d):return None if b is None else b+h*d
+                  step=self.sx
+                  for i in range(0,len(self.x)-1,2):
+                      u=f(matrix(i),p,B,i);mat=matrix(i+1)
+                      y=f(mat,p+step*u[0]/2,inc(B,step/2,u[1]),i+1)
+                      z=f(mat,p+step*y[0]/2,inc(B,step/2,y[1]),i+1)
+                      w4=f(matrix(i+2),p+step*z[0],inc(B,step,z[1]),i+2)
+                      p+=step*(u[0]+2*y[0]+2*z[0]+w4[0])/6
+                      if B is not None:B+=step*(u[1]+2*y[1]+2*z[1]+w4[1])/6
+                      if history:trail.append(p.copy())
+                  return p,B,np.asarray(trail)
+          class Problem:
+              def __init__(self,G,disk,rim,hi,t0):
+                  self.g=G;G.start(t0);self.di=disk;self.ri=rim;self.c=disk.origin(t0,hi);self.e=rim.origin(t0,hi)
+              def evaluate(self,v,jac=False,true=False):
+                  g=self.g;ng=2*g.nr;ten,c,dten,j=g.tensor(v[:ng],jac);h,m,n=ten
+                  P,B,trail=g.develop(ten,dten,true)
+                  cap,Jcap,pg=self.di.res(self.di.state(self.c,v[ng:]),jac)
+                  rim=self.ri.rim(self.ri.state(self.e,v[ng:]))
+                  edge=P[:,:2,2]-rim;we=np.sqrt(c.size/edge.size)*1.5;wc=np.sqrt(c.size/cap.size)
+                  residual=np.r_[c.ravel(),we*edge.ravel(),wc*cap.ravel()]
+                  mat=None
+                  if jac:
+                      mat=np.zeros((len(residual),len(v)))
+                      mat[:c.size,:ng]=j.reshape(-1,ng);sl=slice(c.size,c.size+edge.size)
+                      mat[sl,:ng]=we*B[:,:2,2].reshape(-1,ng);mat[sl,ng:]=-we*self.ri.rim_j().reshape(edge.size,-1)
+                      mat[c.size+edge.size:,ng:]=wc*Jcap.reshape(cap.size,-1)
+                  stat=[float(np.max(abs(c[:,:,i]))) for i in (0,1)]+[float(np.max(abs(edge[:,i]))) for i in (0,1)]+[float(np.max(abs(cap))),pg,float(np.max(abs(h*n-m*m-g.det0)))]
+                  if true:
+                      F,T,V,N=np.moveaxis(trail,2,0);qF=diff(F,axis=1);q2F=diff(qF,axis=1)
+                      xF=(g.b[::2,:,None]*T+g.a[::2,:,None]*V);xqF=diff(xF,axis=1)
+                      n0=np.cross(qF,xF);area=np.linalg.norm(n0,axis=-1);n0/=area[:,:,None]
+                      xxF=(g.bx-g.a*g.gamma)[::2,:,None]*T+(g.ax+g.b*g.gamma)[::2,:,None]*V+h[::2,:,None]*N
+                      A=dot(xF,xF);B=dot(xF,qF);C=dot(qF,qF)
+                      hh,mm,nn=[dot(n0,W) for W in (xxF,xqF,q2F)]
+                      H=(C*hh-2*B*mm+A*nn)/(2*area**2);K=(hh*nn-mm*mm)/area**2
+                      # Fixed initial normalized tensor uses the actual orthonormal frame.
+                      Vv=qF/g.v[::2,:,None];Tt=(xF-g.a[::2,:,None]*Vv)/g.b[::2,:,None]
+                      aa=dot(Tt,Tt)-1;bb=dot(Tt,Vv);cc=dot(Vv,Vv)-1
+                      op=abs(aa+cc)/2+np.hypot((aa-cc)/2,bb)
+                      sup=dot((F-.331*n0)*[1.5,1.5,1.],n0)
+                      stat.append([float(np.max(abs(d))) for d in (aa,bb,cc,op,abs(H)+np.sqrt(np.maximum(0,H**2-K)))]+[float(np.min(sup))])
+                      if g.t in (0,1):
+                          known=(g.A if g.t==0 else g.B)
+                          stat.append([float(np.max(np.linalg.norm(d,axis=-1))) for d in (F-known[0,::2],xF-known[1,::2],qF-known[2,::2])])
+                  return residual,mat,stat
+          
+          def make(P,M,n,nq,ny,nj,mc,nr,modes):
+              S=Surface(P,M,n,nq,nr,modes);q=S.q
+              samp=(np.polynomial.legendre.leggauss(ny)[0]+1)/2;disk=Polar(samp,q,nj,mc);rim=Polar(np.array([1.]),q,nj,mc)
+              z=np.load('hi/holonomy-cap.npz');tt=z['time'];w=(-1.)**np.arange(len(tt));w[[0,-1]]*=.5
+              work=BarycentricInterpolator(tt,z['coeff'].reshape(len(tt),37,23),axis=0,wi=w)
+              def build(t):
+                  hi=work(t)
+                  if t in (0,1):hi*=0
+                  return Problem(S,disk,rim,hi,float(t))
+              return build,2*S.nr,disk.H.shape[-1]
           
           def run():
-              part=int(os.environ['SECTION']);div=4;N=2048;h=arb(16)/(5*N);t0=part*N//div;t1=(part+1)*N//div
-              D=g.hull(g.ar('.00000176'),g.ar('.00000668'));stats=dict(verified=0,uncertain=0,positive=0,largest=-1e4,max_xdepth=0,max_udepth=0,worst=None,first=None,first_positive=None)
-              state=(arb(1),arb(0),arb(0))
-              def check(A,X,H,depth,sign,lo,hi,j0=0):
-                  B,ci=g.march(*A,X,H);data,_=g.cap_fields(ci)
-                  def angle(a,b,j):
-                      stats["max_udepth"]=max(stats["max_udepth"],j)
-                      l,u=enclosure(data,D,sign,a,b)
-                      if u< -1e-9:
-                          stats['verified']+=1
-                          if u>stats['largest']:stats['largest']=u;stats['worst']=[float(X),float(H),sign,float(a),float(b)]
-                          return
-                      if l>1e-9:
-                          stats['positive']+=1
-                          if stats['first_positive'] is None:stats['first_positive']=[float(X),float(H),sign,float(a),float(b),l,u]
-                          return
-                      if j<min(7,4+depth):
-                          c=(a+b)/2;angle(a,c,j+1);angle(c,b,j+1);return
-                      if depth<5:
-                          mid,_=g.march(*A,X,H/2);check(A,X,H/2,depth+1,sign,a,b,j);check(mid,X+H/2,H/2,depth+1,sign,a,b,j);return
-                      stats['uncertain']+=1
-                      if stats['first'] is None:stats['first']=[float(X),float(H),sign,float(a),float(b),l,u]
-                  stats['max_xdepth']=max(stats['max_xdepth'],depth)
-                  angle(lo,hi,j0)
-                  return B
-              for i in range(t1):
-                  A=state;X=i*h;state,ci=g.march(*state,X,h)
-                  if i<t0:continue
-                  for sg in (1,-1):check(A,X,h,0,sg,arb(-1),arb(1))
-                  if (i+1-t0)%64==0:print('DIRECT_QQ_PROGRESS',part,i+1,stats,flush=True)
-              print('DIRECT_LATITUDE_SECOND_FORMS',part,stats,flush=True)
-              Path('latitude-second-forms.json').write_text(json.dumps(dict(part=part,statistics=stats),allow_nan=False))
+              word=int(os.environ['SECTION']);p0=np.load('previous-'+str(word)+'/coupled-cap-shoulder.npz')
+              d=float(p0['balanced']);os.environ['BALANCED_D']=str(d)
+              nr,mo,nj,mc,n,nq,ny,nt,its=(4,[0,1,2,4,6],4,6,48,97,25,9,14) if not word else (6,[0,1,2,3,4,6,8],6,8,64,129,33,13,17)
+              p=Actual(d,0);m=Actual(d,1);build,ng,nb=make(p,m,n,nq,ny,nj,mc,nr,mo)
+              prior=PchipInterpolator(p0['t'],p0['coeff'][:,-nb:],axis=0)
+              ts=(1-np.cos(np.pi*np.arange(nt)/(nt-1)))/2;coeff=[];record=[]
+              for ti,t in enumerate(ts):
+                  task=build(t);v=np.r_[np.zeros(ng),prior(t)]
+                  for _ in range(10):
+                      if min(task.di.res(task.di.state(task.c,v[ng:]),False)[2])>.001:break
+                      v[ng:]*=.5
+                  if t in (0,1):v*=0
+                  res,A,s0=task.evaluate(v,True)
+                  gen=np.random.default_rng(193776+word*100+ti);z=gen.normal(size=len(v));z/=np.linalg.norm(z)
+                  fd=[]
+                  for h in (1e-6,2e-7):
+                      a=task.evaluate(v+h*z)[0];b=task.evaluate(v-h*z)[0];pr=A@z
+                      fd.append(float(np.max(abs((a-b)/(2*h)-pr))/(1+np.max(abs(pr)))))
+                  print('EXACT_DET_VARIATION',ti,fd,s0,flush=True)
+                  if min(fd)>8e-5 or not np.isfinite(fd).all():raise ArithmeticError(('full determinant/cap variation',fd))
+                  lm=.0002;hist=[]
+                  def obj(r):return np.mean(r*r)+.01*np.sqrt(np.mean(r**4))
+                  for it in range(its if 0<ti<len(ts)-1 else 0):
+                      if it:res,A,_=task.evaluate(v,True)
+                      W=1+.01*res**2/np.sqrt(np.mean(res**4)+1e-38);D=(A.T*W[None,:])@A
+                      dv=cho_solve(cho_factor(D+lm*np.diag(np.maximum(np.diag(D),1e-7))),-A.T@(W*res))
+                      score=obj(res);gain=0.
+                      for a in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125,.00390625,.001953125):
+                          try:rn,_,s=task.evaluate(v+a*dv)
+                          except (ValueError,FloatingPointError):continue
+                          if np.isfinite(rn).all() and min(s[5])>5e-6 and obj(rn)<score:
+                              gain=a;score=obj(rn);v+=a*dv;break
+                      lm=max(1e-8,.7*lm) if gain>=.25 else min(1e4,2.1*lm)
+                      hist.append([float(gain),float(score),float(lm)])
+                  s=task.evaluate(v,False,True)[2];coeff.append(v);record.append([float(t),fd,s0,hist,s])
+                  print('GAUSS_EXACT_CAP_PHASE',word,ti,s,flush=True)
+                  np.savez_compressed('two-codazzi-states.npz',p=coeff,t=ts[:len(coeff)],d=d)
+              fg,_,_=make(p,m,2*n,2*nq+1,2*ny+1,nj,mc,nr,mo)
+              I=PchipInterpolator(ts,coeff,axis=0);vals=[]
+              for t in (1-np.cos(np.pi*np.arange(2*nt-1)/(2*nt-2)))/2:
+                  s=fg(t).evaluate(I(t),False,True)[2];vals.append([float(t),s]);print('GAUSS_EXACT_WHOLE_SHOULDER',word,float(t),s,flush=True)
+              Path('two-codazzi.json').write_text(json.dumps(dict(d=d,training=record,independent=vals),allow_nan=False))
           if __name__=='__main__':run()
-          BALANCED
-          python -m py_compile directed_fermi.py balanced_geodesics.py
-          pip --disable-pip-version-check --quiet install numpy==2.2.6 python-flint==0.8.0
-      - name: Restrict the two true latitude determinants to closed adaptive cosine intervals
+          SURFACE
+          python -m py_compile *.py
+          pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+      - name: Restore the original high elliptic-cap starting height
+        run: |
+          python - <<'PY'
+          import os,hashlib,zipfile,pathlib,subprocess
+          items=[[16506048369,1594399,"5063c269ad48b4c10b6e00a8fc867953856c8ae363521baab88d4671a7e96815","hi","holonomy-cap"],[16550786233,18054,"7f8e1d2bebecca89d0063c9da94b5c9327449c84e3dab1b9d7809a0454b89ca3","previous-1","coupled-cap-shoulder"],[16550452262,9372,"ebae8a747a148fed4c4ca4e527d8a942e84af65e6f81a0a88c96962ec20afe21","previous-0","coupled-cap-shoulder"]]
+          for item,size,sha,d,pre in items:
+              url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
+              z=pathlib.Path(str(item)+".zip")
+              subprocess.run(["curl","-fsSL","--retry","3","-H","Authorization: Bearer "+os.environ["GH_TOKEN"],url,"--output",str(z)],check=True)
+              assert z.stat().st_size==size and hashlib.sha256(z.read_bytes()).hexdigest()==sha
+              out=pathlib.Path(d);out.mkdir()
+              with zipfile.ZipFile(z) as f:
+                  assert pre+".npz" in f.namelist() and all("/" not in p for p in f.namelist())
+                  for p in f.namelist():(out/p).write_bytes(f.read(p))
+          PY
+      - name: Couple the actual initial metric to the nonlinear free cap and develop its common-length shoulder
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(["python","balanced_geodesics.py"])
+          p=subprocess.Popen(["python","gauss_exact.py"])
           while True:
               try: rc=p.wait(timeout=3000);break
               except subprocess.TimeoutExpired: subprocess.run(["python","read_rules.py"],check=True)
@@ -274,7 +327,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: balanced-true-latitude-second-forms-${{ matrix.part }}
+          name: gaussian-balanced-codazzi-${{ matrix.part }}
           path: |
-            latitude-second-forms.json
+            two-codazzi-states.npz
+            two-codazzi.json
           retention-days: 30
