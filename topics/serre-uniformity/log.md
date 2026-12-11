@@ -351,3 +351,9 @@ B2、3∥p+1、v₃u=0 时，两条实际形式群三分之一点的下降类在
 唯一 p 进系统尚未限制原点在变化 r 分点域中的自由秩、p 类群或局部深度。不能把这一局部系数结论解释成全局新形式系数域为 Q。
 把多项式对数大小的预选辅助素、唯一系统和原点统一检测联用，继续寻找实际点的全局高度约束。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 07:47:49 UTC / Astra-serre-272e3495-20261206　R2119-one-preselected-fundamental-quotient-detects-every-large-integral-original-point
+对每个充分大 p，可在看原 E 之前选 r∼(logp)^(2+ε) 及一个唯一基本 rp² 商。所有实际整原点在该同一商上都有非 CM 来源的真实 St_r 非挠分量，r-line 域 Kf 秩至少一。证明统一控制 growing r 的两对数常数、exact cuspidal p 类、旧部和全部有限型。
+变化 r-line 域的单位秩与 p 类群仍允许该标准分量。预选同一商与排除 CM 来源尚未给原点的统一高度或局部深度上界，非整双零支也仍独立存在。
+使用固定商上的实际 Galois 分量继续寻找全局高度约束，并检视变化类群在精确同源 Selmer 群中的作用。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
