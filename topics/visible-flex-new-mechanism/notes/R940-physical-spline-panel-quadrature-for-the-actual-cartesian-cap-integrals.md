@@ -28,3 +28,23 @@ It contains the actual corrected physical fields, the shared targets and the sam
 The defining reference is $D=\operatorname{diam}F_0(M)$. The geometric penalties previously also encouraged every later cap to remain within the initial enclosing-radius target. That extra restriction has been removed from the Cartesian and horizontal-support implementations. The initial enclosing-radius condition, the initial support-width tests, all-time curvature bounds, and the required contact or normal-height tests are retained.
 
 This change affects the objective used for subsequent accepted continuations. It does not alter any previously saved physical field or certify a later shape. In particular, the all-time reach bound continues to use the same initial diameter.
+
+## Separate radial and angular refinement
+
+Run 48731695460 continues the saved physical panel fields. Its four quadratures are
+$$
+ (12,8),\quad(24,8),\quad(24,16),\quad(32,32).
+$$
+The largest change over the nine actual times from radial order 12 to 24, with eight angular subdivisions fixed, is below $1.8\cdot10^{-15}$ in both integrals. Increasing the angular subdivisions from 8 to 16 changes the area by at most $9.949\cdot10^{-10}$ and the total mean curvature by at most $1.64884\cdot10^{-7}$. Increasing from 16 to 32 changes them by at most $1.225\cdot10^{-11}$ and $1.98395\cdot10^{-9}$.
+
+The minimum sampled root-derivative singular value is 0.8662834127180529. All of these comparisons use the same 12288-node physical representation and the same fixed spline coefficients within each comparison. The root correction is applied to the stored physical fields before comparison. These results support using radial order 12 with 16 subdivisions of every angular spline interval in the next physical solves. The 24-by-32 calculation supplies an independent check.
+
+Run 48731695460 produced artifact 16494736879 with archive SHA-256
+
+`2de9a1d9bb5dd60841be49afde498adbd422550da3cc658e15e57c4be16f6a93`.
+
+The file `cartesian-panel-fields.npz` has SHA-256
+
+`46b2184d6a69f0da0cb03e729b0b6df35378840c015661a729a0425e413b7d38`.
+
+The measured convergence has no interval remainder bound yet. It does not certify the common metric, intermediate-time root solvability, or reach.
