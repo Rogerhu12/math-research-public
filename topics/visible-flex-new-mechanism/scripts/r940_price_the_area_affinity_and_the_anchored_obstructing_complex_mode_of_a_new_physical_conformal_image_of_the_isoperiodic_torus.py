@@ -61,6 +61,7 @@ class Phase:
         harm = o.U.reshape(-1, 2)
         angle = 2 * np.pi * ((harm-harm[0]) @ np.array([1., -1.]))
         self.wave = np.column_stack((np.cos(angle), np.sin(angle)))
+        self.second_angle = 4*np.pi*(harm[:,0]-harm[0,0])
         self.d = np.linalg.det(o.D).ravel()
         if self.d.min() <= 0 or abs(self.d.mean()-1) > 1e-6:
             raise ArithmeticError('sampled harmonic chart measure')
