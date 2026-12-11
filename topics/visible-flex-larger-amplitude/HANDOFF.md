@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 7e05e236431268aefa82b42e5664f7826351e396
+Latest README comparison: 0f061e100cad45b7148e209905f3111d62cfa8b2
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/e7d9f45901f57c890605cf007ad51404a3d5aef7/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -41,3 +41,5 @@ Latest README comparison: 7e05e236431268aefa82b42e5664f7826351e396
 [R2057](results/R2057-transverse-characteristic-profiles-through-eight-real-turn-and-plate-joins.md) One join per opening admits independent changes of the crossing characteristic profile on both sides, including summably small changes arbitrarily close to the seam. The actual two-sided patch widths stay positive.
 
 [R2054](results/R2054-full-relative-form-after-bernstein-elevation.md) The 126-step section has a sampled full operator peak of 4.944 ppm or less over both grids. Curvature still needs control near the endpoint.
+
+[R2058](results/R2058-the-relative-operator-on-the-unprojected-closed-family.md) Two unprojected motions have sampled full operator peaks of 65.34 and 46.86 ppm. Both still fail on the shoulder.
