@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2eb55b270a3239a0e7504c2010de08f0dbf233b3
+最近读过的提交：519b3aa4ddea7046103f9e7db36dbd2102327904
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -16,14 +16,6 @@
 终端中断时由 Actions 部分克隆续推，终端短暂恢复后又断线，登记继续。
 
 ## 新增数学结论
-
-### R2018：Both parities and the complete two-column ideal for physical derivative tests
-
-任意精度 $t$、极点预算 $k\ge36(t+3)$，置 $M=\min(t,\lfloor\log_p k\rfloor)$。杀全导数的整行在原 $f^0,V f^0$ 两列的同时取值理想恰为 $p^{\lceil M/2\rceil}R_t\times p^{\lfloor M/2\rfloor}R_t$。两轴独立可达，原 $Y$ 生成的循环子模长度也由此确定。[完整证明](results/R2018-both-parities-and-the-complete-two-column-ideal-for-physical-derivative-tests.md)。
-
-### R2019：The exact double carry in the original Gram and a reduced denominator at weight index $p^2-1$
-
-对充分大惯素数，首个进位 d=p−1 的原四变量 Gram 整归一恰有二阶 p 因子。故原单 π 在 p²−1 权指数的简约分母含 p 恰等价于 p+1 权的原第一除 p 系数非零，此时 usual 主部有限；证明保留全部旧张量和每一非零 Taylor 余类。[完整证明](results/R2019-the-exact-double-carry-of-the-original-gram-and-the-denominator-at-weight-index-p-squared-minus-one.md)。
 
 ### R2020：The eventual order of the whole usual primary group of the primitive trace kernels over the reflection fields
 
@@ -56,3 +48,7 @@
 ### R2027：The exact ordinary unit mass of the physical four-variable Gram on every split ray
 
 原四变量 Gram 的所有普通单位矩有两个精确 Euler 因子；每处分裂中心质量非零，且仅 E144 的迹为 −1 时恰一价。阶乘权精确覆盖所有小分裂素位。Lichtman 定理在同一分裂类的带权应用给 J^(32√e/15−o(1)) 量级的同一非零原系数对数分子下界，每个所选素数在几乎处处坏时再增加一层。[完整证明](results/R2027-the-exact-ordinary-unit-mass-of-the-physical-four-variable-gram-on-every-split-ray.md)。
+
+### R2028：One signed adelic coefficient without precision loss and the denominators of canonical ring class points
+
+按 R2002 的有向 Tate 行，在所有深度无精度损失地得到同一 $c(p)\in\mathbf Z_p$。更深辅助实现全部旧行，迫交错映射落在通常 Selmer 可除部。所有合格惰、活跃裂点导数及一阶商均有带符号等式，$2v_p(c(p))$ 恰为通常主部长度。系数为零还控制一切裂辅助，故两条固定有理除点序列各自的分母素支撑恰为有限通常主部的素数集（去固定例外）。[完整证明](results/R2028-one-signed-adelic-coefficient-without-precision-loss-and-the-denominators-of-canonical-ring-class-points.md)。
