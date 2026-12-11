@@ -21,3 +21,5 @@
 - [R2203](results/R2203-a-material-tangent-net-permits-larger-whole-sphere-cubic-corrections.md) All four cubic corrections preserve the uniform .998 ppm and geometry bounds. The best of the four on 84 times is the third, at 1.501231329 ppb.
 
 - [R2190](results/R2190-redistributed-rim-knots-on-two-frozen-normal-designs.md) All eighteen fixed-time tests improve with more end knots. The two nine-time peaks decline to 1.92800 and .314842 ppb. The latter design still exceeds the former sufficient curvature ceiling.
+
+- [R2096](results/R2096-whole-disk-darboux-sandwiches-and-two-true-polar-load-intervals.md) proves upper and lower Darboux barriers on both complete material disks, including the poles, at R2052 clocks 30 and 32. The true inward height derivatives lie within 0.000672069 and 0.000616226 of the prescribed centers, and the R2076 test fields have directed physical load intervals.
