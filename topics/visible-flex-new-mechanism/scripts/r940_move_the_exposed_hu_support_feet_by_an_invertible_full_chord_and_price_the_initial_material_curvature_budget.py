@@ -208,5 +208,25 @@ def run(c,parent,make,geometry,radii):
                   {k:max(z[k] for z in rows) for k in ('gram','focal','ordinary','opposite','mass')},rows[-1]['signed'],flush=True)
 
 
+
+def restore_saved(parent,make):
+    files=('actual-continuous-metric-and-principal-curvature-hu-world-patches.json','whole-directional-gauss-budget-with-real-crown-foot-shears.json','physical-full-chord-changes-of-the-hu-supporting-feet-and-the-curvature-budget.json')
+    patches,shear,data=[json.loads(next(parent.rglob(f)).read_text()) for f in files]
+    picked=min((q for q in data['independent'] if q['label']!='physically-restored'),key=lambda q:max(s['mass'] for s in q['sections']))
+    sel=next(q for q in data['steps'] if picked['label']=='axis-%d-stage-%d'%(q['axis'],q['stage']))
+    i=sel['axis'];v=np.array(sel['coeff']);e=np.array(data['axes'][i]);sites=np.array(data['fields'][i])
+    C=np.array(shear['centers']);tag=data['parent'];w=np.zeros(2*len(C)) if tag=='parent' else np.array(shear['steps'][int(tag.split('-')[1])]['controls'])
+    old=np.array(patches['coefficients']);knots=np.array(patches['knots']);groups=patches['fields'][shear['patch_field']]['groups']
+    def bank(n,nu,rr,tt,rad):
+        original=patch.install(shift.make_cap(make(n,nu,rr,tt)),old,knots,groups);result={}
+        for t,block in original.items():
+            h=t*t*(3-2*t);fields=[]
+            for p in block[:2]:
+                p.gain=shear['patch_gain'];a=prev.Vertical(p,C,rad);a.co=h*w[:len(C)]+h*(1-h)*w[len(C):]
+                b=Chords(a,e,sites);b.co=h*v[:len(sites)]+h*(1-h)*v[len(sites):];fields.append(b)
+            result[t]=(*fields,*block[2:])
+        return result
+    return bank,old,knots,picked
+
 if __name__=='__main__':
     p=Path(sys.argv[-1]);actual.world.main(sys.argv[1:-1],experiment=lambda c:actual.run(c,p,continuation=run))
