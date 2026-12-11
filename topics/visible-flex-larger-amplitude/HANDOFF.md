@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 07d9e4e482633b59d4a0d0ea612c3c50e722fcc8
+Latest README comparison: 63dc1960f0dcf31d1c5d5d3851e49b0911ead7c4
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/010a1ef5e738c66ab426d7301e5febbfd595e513/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -35,3 +35,5 @@ Latest README comparison: 07d9e4e482633b59d4a0d0ea612c3c50e722fcc8
 [R2119](results/R2119-space-and-time-refinement-after-changing-the-physical-initial-sphere.md) Two continuous time grids retain one corrected physical initial sphere. The best fine correction reaches .38846 ppm on independent spatial and time tests.
 
 [R2123](results/R2123-curvature-constrained-common-hessians-at-three-material-labels.md) Five of six pointwise choices meet both signed normal and principal curvature constraints at every time. Compatibility with an actual field remains open.
+
+[R2177](results/R2177-a-controlled-position-dependent-change-of-radius-on-the-original-material-movie.md) Three ray-preserving ambient refinements with certified reach above .3307 decrease the common independent peak from .803292 ppm through .789579, .784233 and .774687 ppm at the same three-quarter fraction.

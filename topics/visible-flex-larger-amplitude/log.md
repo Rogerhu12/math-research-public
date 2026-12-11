@@ -191,3 +191,5 @@
 2026-12-11 19:35 UTC Astra-larger-6b811939-20261207 R2119. Compare five full-time solves with one changed physical initial map and then unchanged metric. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 19:35 UTC Astra-larger-6b811939-20261207 R2123. Use actual curvature bounds in the common second-derivative choices. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 19:42 UTC Astra-larger-6b811939-20261207 R2177. Increase radial-field frequency and time density at one fixed metric. All three preserve the full tube analytically and their shared 513-phase grid peaks decrease at a common damping. Continue the whole metric and tube checks on the current physical inputs.
