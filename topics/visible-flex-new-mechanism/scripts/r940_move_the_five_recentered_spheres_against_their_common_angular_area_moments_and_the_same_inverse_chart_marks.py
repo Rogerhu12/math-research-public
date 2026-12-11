@@ -148,9 +148,11 @@ def main():
         return price,gap,ws,qs,mm,where,weights,amp,diam,min(f),err
     ns=cfg['columns'];cuts=np.cumsum([0,*ns]);nphys=cuts[-1];N=nphys+12;dh=2e-6
     dirs=np.eye(49)[1:1+max(ns)];rec=[];tries=[]
+    # The angular basis is evaluated in a longitude frame away from its two coordinate poles.
+    fitting_rays=joint.sphere(3)[0]@Rotation.from_rotvec([.026,.055,.079]).as_matrix()
     for step in range(cfg['steps']+1):
         cost,gap,ws,qq,mm,where,weights,amp,diam,rr,err=full(P,charts,True)
-        train=[base.prices(x,y,joint.sphere(3)[0],cfg['density']) for x,y in zip(ws,charts)]
+        train=[base.prices(x,y,fitting_rays,cfg['density']) for x,y in zip(ws,charts)]
         scalar=base.fit_scalar(train,cfg['density']);audit=joint.sphere(4)[0]@Rotation.from_rotvec([.03,-.057,.061]).as_matrix()
         evals=[base.prices(x,y,audit,cfg['density'])[:2] for x,y in zip(ws,charts)]
         metric=[np.abs(eig+(H@scalar)[:,None]).max() for eig,H in evals]
