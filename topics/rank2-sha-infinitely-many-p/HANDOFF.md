@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5bb356653c4403bf55d61933d8def197ace37014
+最近读过的提交：2a687269ba8f4390cf0138b68abf082269b8b2a1
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -43,3 +43,7 @@
 ### R1879：One-digit transport at the second prime for all ideal Hecke returns
 
 以全好理想为后续 Hecke 指标，先取真实全 q 入边，固定旧余类的返格只保留模 r 一层射影运输，连 p 标签也去掉，实际重数列张成全部 Λ_M 像。借 K=Q(√21) 的单位归一、有限个非奇异平面碰撞限制和矩阵系数的支集秩界，无损保留全部小素数行。[完整证明](results/R1879-one-digit-transport-at-the-second-prime-for-all-ideal-hecke-returns.md)。
+
+### R1880：The four original differences over algebraic germs and an adelic radius bound
+
+原四映射的共同留数障碍延伸到一切分歧代数芽。任一同一复参数上的二阶亚纯解族至少一项的加权分母以对数增长，上极限常数至少四分之一。[完整证明](results/R1880-the-four-original-differences-over-algebraic-germs-and-an-adelic-radius-bound.md)。
