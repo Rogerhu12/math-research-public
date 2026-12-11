@@ -328,3 +328,5 @@
 - [更大半径下三相实改](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#a-larger-physical-test-radius-after-changing-the-initial-sphere)。从前次系数续1/2/1步，r=.988重价1270/1271/1272真足全0超，采样峰.9961383/.9960001/.9960474；完整角域与全时仍欠。
 
 - A 在 .github/workflows/ 增加 analytic-oval-directed-mirror-lengths.yml，用于实际端点交换两轴的同材路直接约束任意共同g，另对17个已改物的两轴长度逐次有向封闭。。
+
+- A [全周实镜与同材轴互换](results/R940-swept-material-reflections-and-the-endpoint-meridian-swap-test-every-common-comparison-tensor.md) 扫镜迫近径g；旧端同材轴交换严迫任意g误>.01633631905。17个新实物34条整轴距初长均<6.064e−12，双轴外仍须全谱。
