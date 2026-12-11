@@ -175,5 +175,6 @@
   "linearization": "explicit support two-jets and total-area differentiation, independent of source indentation",
   "source_potential_modes": 11,
   "equations": "Continue the saved actual support and potential coefficients with Q/W-1 and the signed physical angular curl. The complete material metric is priced through the signed radial primitive, including all polar correction derivatives.",
-  "derivative_only": true
+  "derivative_only": true,
+  "startup_repair": "Keep the synthetic round-cap height array distinct from its constant waist scale. The prior start stopped before evaluating a saved physical cap."
 }
