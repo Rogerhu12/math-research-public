@@ -1,4 +1,4 @@
-name: Match the saved inner physical shoulder and the elliptic cap through a two-boundary Codazzi solve
+name: Jointly solve the free physical polar height and its complete outer balanced shoulder
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -193,7 +193,7 @@ jobs:
                   self.avg=kron((S+T)/2,Id,format="csr")
                   self.dxop=kron((T-S)/dx,Id,format="csr")
                   self.qop=kron(eye(nr,format="csr"),self.angular,format="csr")
-                  self.keep=np.arange(nq,nr*nq)
+                  self.keep=np.arange(nq,(nr+1)*nq)
                   self.n=(nr-1)*nq
               def values(self,controls):
                   vv=self.lift.copy()
@@ -258,43 +258,93 @@ jobs:
                       pose+=h*(k+2*l+2*z+w)/6
                   return [worst,fourth,small],pose
 
-          def run():
+          class FreeDisk:
+              def __init__(self,bridge,t,hi,radial,degree,modes):
+                  self.bridge=bridge
+                  self.rim=Polar(np.array([1.]),bridge.q,degree,modes)
+                  self.disk=Polar((1+np.polynomial.legendre.leggauss(radial)[0])/2,bridge.q,degree,modes)
+                  self.origin=self.disk.origin(t,hi)
+                  self.rim_origin=self.rim.origin(t,hi)
+                  self.count=self.disk.H.shape[-1]
+                  self.old=bridge.lift[:,-1].copy()
+                  self.outer_base=np.stack((bridge.nodes[2,-1],bridge.nodes[1,-1]))
+                  self.weight=np.sqrt(bridge.nr*bridge.nq/self.disk.E.size)
+              def evaluate(self,state,calc):
+                  s=self.bridge;control=state[:2*s.n];cap_control=state[2*s.n:]
+                  z=self.rim.state(self.rim_origin,cap_control)[:,0]
+                  E,F,G,D=[a[0] for a in (self.rim.E,self.rim.F,self.rim.G,self.rim.D)]
+                  _,U,V,_,m,n=z
+                  hu=(G*U-F*V)/D;hv=(E*V-F*U)/D
+                  gap=1-U*hu-V*hv
+                  if gap.min()<=1.e-7:raise ValueError("rim left physical height chart")
+                  nz=np.sqrt(gap);R=cap.R;rx=-cap.sol.sol(OUTER)[0]*R
+                  tgt=np.stack((R*R*n/nz,rx*R*m/nz))
+                  s.lift[:,-1]=tgt-self.outer_base
+                  cr,cj,stat=self.disk.res(self.disk.state(self.origin,cap_control),calc)
+                  rr,J=s.evaluate(control,calc)
+                  r=np.r_[rr,self.weight*cr.ravel()];result=None
+                  if calc:
+                      H=self.rim.H[:,0]
+                      hp=(hu[:,None]*H[1]+hv[:,None]*H[2])/gap[:,None]
+                      row_n=R*R*(H[5]+n[:,None]*hp)/nz[:,None]
+                      row_m=rx*R*(H[4]+m[:,None]*hp)/nz[:,None]
+                      count=s.n;length=s.n+s.nq
+                      interior=hstack((J[:,:count],J[:,length:length+count]),format='csr')
+                      capcols=J[:,count:length]@row_n+J[:,length+count:]@row_m
+                      result=bmat([[interior,csr_matrix(capcols)],[None,self.weight*csr_matrix(cj.reshape(-1,self.count))]],format="csr")
+                  return r,result,[float(abs(rr).max()),float(abs(cr).max()),float(gap.min()),stat]
+
+          def run_free():
               part=int(os.environ['SECTION'])
-              source=np.load('spectral-'+str(part)+'/physical-768-1.6875.npz')
-              old=np.load('previous-1/coupled-cap-shoulder.npz')
-              d=float(old['balanced']);os.environ['BALANCED_D']=str(d)
-              P,M=Actual(d,0),Actual(d,1)
               bank=np.load('hi/holonomy-cap.npz')
-              ts=bank['time'];weights=(-1.)**np.arange(len(ts));weights[[0,-1]]*=.5
-              interp=BarycentricInterpolator(ts,bank['coeff'].reshape(len(ts),37,23),axis=0,wi=weights)
-              phases=source['t']; reports=[]
-              for nr,nq,its,stride in ((14,96,12,8),(24,192,16,4)):
-                  for phase in range(0,len(phases),stride):
-                      t=float(phases[phase]);hi=interp(t)
+              weights=(-1.)**np.arange(len(bank['time']));weights[[0,-1]]*=.5
+              interp=BarycentricInterpolator(bank['time'],bank['coeff'].reshape(len(weights),37,23),axis=0,wi=weights)
+              src=np.load("spectral-"+str(part)+"/physical-768-1.6875.npz")
+              d=float(np.load("previous-1/coupled-cap-shoulder.npz")["balanced"]);os.environ["BALANCED_D"]=str(d)
+              P,M=Actual(d,0),Actual(d,1);out=[]
+              for nr,nq,radial,degree,mode,steps,stride in ((14,96,13,3,5,10,8),(24,192,21,4,7,14,4)):
+                  for phase in range(0,len(src['t']),stride):
+                      t=float(src['t'][phase]);hi=interp(t)
                       if t in (0.,1.):hi=np.zeros_like(hi)
-                      s=Bridge(P,M,t,hi,source,phase,nr,nq)
-                      c=np.zeros(2*s.n);r,J=s.evaluate(c,True);initial=float(abs(r).max());lm=.00003
-                      for k in range(its if t not in (0.,1.) else 0):
-                          r,J=s.evaluate(c,True);G=J.T@J;dg=np.maximum(G.diagonal(),1.e-8)
-                          step=spsolve((G+lm*diags(dg)+1.e-9*eye(len(c))).tocsc(),-J.T@r)
-                          gain=0.
-                          for frac in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125):
-                              try:rr,_=s.evaluate(c+frac*step,False)
+                      b=Bridge(P,M,t,hi,src,phase,nr,nq);f=FreeDisk(b,t,hi,radial,degree,mode)
+                      prior=np.load('clamped-'+str(part)+'/controls-'+str(nr)+'-'+str(phase)+'.npz')
+                      assert abs(float(prior['t'])-t)<1.e-12
+                      state=np.r_[prior['c'],np.zeros(f.count)]
+                      r,A,before=f.evaluate(state,True)
+                      # Check the complete cap-to-outer variation on every phase, including the two true endpoints.
+                      dr=np.random.default_rng(202800+17*phase+nr).normal(size=len(state));dr/=np.linalg.norm(dr)
+                      eps=1.e-6
+                      predicted=A@dr
+                      measured=(f.evaluate(state+eps*dr,False)[0]-f.evaluate(state-eps*dr,False)[0])/(2*eps)
+                      err=float(np.max(abs(measured-predicted))/(1+np.max(abs(predicted))))
+                      if err>1.e-5:raise ValueError(("cap/bridge variation",err))
+                      lm=.0002
+                      for it in range(steps if t not in (0.,1.) else 0):
+                          r,A,diaginfo=f.evaluate(state,True)
+                          sq=A.T@A;dg=np.maximum(sq.diagonal(),1.e-7)
+                          step=spsolve((sq+lm*diags(dg)+1.e-8*eye(len(state))).tocsc(),-A.T@r)
+                          accepted=0.
+                          for gain in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125,.00390625,.001953125):
+                              try:trial,_,stat=f.evaluate(state+gain*step,False)
                               except ValueError:continue
-                              if rr@rr<r@r:c+=frac*step;gain=frac;break
-                          lm=max(1.e-9,.55*lm) if gain>=.25 else min(.1,3*lm)
-                      final=float(abs(s.evaluate(c,False)[0]).max())
-                      fine=Bridge(P,M,t,hi,source,phase,2*nr,2*nq)
-                      corr=s.values(c)-s.lift
-                      cc=resample(CubicSpline(s.x,corr,axis=1)(fine.x),2*nq,axis=2)
-                      coeff=cc[:,1:-1].ravel()
-                      error=float(abs(fine.evaluate(coeff,False)[0]).max())
-                      dev,pose=fine.develop(coeff)
-                      print('OUTER_TWO_BOUNDARIES',part,nr,nq,t,initial,final,error,dev,s.gap,flush=True)
-                      reports.append([part,nr,nq,t,initial,final,error,dev,s.gap])
-                      np.savez_compressed('controls-'+str(nr)+'-'+str(phase)+'.npz',c=c,x=s.x,q=s.q,t=t,terminal=pose)
-                      Path('outer-bridge.json').write_text(json.dumps(reports,allow_nan=False))
-          if __name__=='__main__':run()
+                              if trial@trial<r@r and stat[-1][0]>1.e-7:
+                                  state+=gain*step;accepted=gain;break
+                          lm=max(1.e-8,.6*lm) if accepted>=.25 else min(1.,2.4*lm)
+                      _,_,after=f.evaluate(state,False)
+                      fine=Bridge(P,M,t,hi,src,phase,2*nr,2*nq);ff=FreeDisk(fine,t,hi,2*radial+1,degree,mode)
+                      # Keep the whole fitted field when lifting it to the independent material nodes.
+                      coarse_field=b.values(state[:2*b.n])
+                      coarse_delta=coarse_field-b.lift
+                      delta=resample(CubicSpline(b.x,coarse_delta,axis=1)(fine.x),2*nq,axis=2)
+                      track=np.r_[delta[:,1:-1].ravel(),state[2*b.n:]]
+                      _,_,verify=ff.evaluate(track,False)
+                      dev,pose=fine.develop(track[:2*fine.n])
+                      out.append([nr,nq,phase,t,err,before,after,verify,dev])
+                      print("FREE_CAP_TWO_BOUNDARIES",nr,nq,phase,t,err,before,after,verify,dev,flush=True)
+                      np.savez_compressed('free-'+str(nr)+'-'+str(phase)+'.npz',state=state,t=t,terminal=pose)
+                      Path('free-cap-bridge.json').write_text(json.dumps(out,allow_nan=False))
+
+          if __name__=="__main__":run_free()
           RATES
           python -m py_compile *.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
@@ -306,6 +356,8 @@ jobs:
           part=int(os.environ['SECTION'])
           spectrum=[[16567475179,3129093,"d58f0a57e3b47e5c2252ccf4496aebce5129995cdda01586713d7688c97f7299"],[16566560870,3163808,"9df0adeea09e6c5651372fb23a5453241c83ae5d282a6e0b6c48a01ee18a7cde"],[16565757010,3168120,"7d971b3d080cfabc9f1082f7076ef1cdecef46fb938b7a6bb6e5f0f6ecad80c1"],[16567220211,3138068,"51cfe6edaa9b81f3fa0ab6aba6b2577abd7f3836489f776d2c38a4df7b6c0b2d"]][part]
           items.append([*spectrum,'spectral-'+str(part),'physical-768-1.6875'])
+          clamped=[[16565888593,421922,"18a64d2cbcb9ded2444fc9b0dc0f8255bf0f984eb7f6b52e21359d42bcde7311"],[16567856336,482001,"29c1ab9865ea9e0ae7ac12afdcfeb3a25055a24bb7cdb204d9fc3c37a2833ef8"],[16566783490,482627,"f5a1b3670d05df917414d53a52a5d87705f96dcb8a4a6843da39aa00628a7cda"],[16568161436,423166,"962c884af0eb9fc22072ed2d429e688417dd9647a20a5f14f4c68f4be7683e2b"]][part]
+          items.append([*clamped,'clamped-'+str(part),'controls-14-0'])
           for item,size,sha,d,pre in items:
               url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
               z=pathlib.Path(str(item)+".zip")
@@ -329,9 +381,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: balanced-two-boundaries-${{ matrix.part }}
+          name: balanced-free-exterior-${{ matrix.part }}
           path: |
-            outer-bridge.json
-            controls-*.npz
+            free-cap-bridge.json
+            free-*.npz
           retention-days: 30
 
