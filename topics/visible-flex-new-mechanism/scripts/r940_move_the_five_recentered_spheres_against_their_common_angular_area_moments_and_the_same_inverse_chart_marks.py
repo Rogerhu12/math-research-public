@@ -74,9 +74,9 @@ def main():
     old=get('complete-three-integral-contact-corrected-spherical-motion.npz');bal=get('actual-balanced-three-integral-sphere-with-new-positive-registration.npz')
     marks=get('literal-physical-movie-and-its-registered-ends.npz')
     m=joint.Model(6);m.centers=list(np.split(axes,np.cumsum([2*k+1 for k in range(6)])))
-    quad,w=joint.quad(100);tab=m.tab(quad);B=free.first.last.RawGeometry(axes,quad).B;don=old['donor'];v=B@old['coeff'][0]
-    _,_,A,M,_=free.geo.moments(v,np.zeros_like(v),B@don,w,0.,0.,True)
-    def section(c):return free.prev.Section(m,c,float(bal['offset']),tab,w,don,[M,M*M-4*np.pi*A])
+    quad,quadrature_weights=joint.quad(100);tab=m.tab(quad);B=free.first.last.RawGeometry(axes,quad).B;don=old['donor'];v=B@old['coeff'][0]
+    _,_,reference_area,reference_mean,_=free.geo.moments(v,np.zeros_like(v),B@don,quadrature_weights,0.,0.,True)
+    def section(c):return free.prev.Section(m,c,float(bal['offset']),tab,quadrature_weights,don,[reference_mean,reference_mean**2-4*np.pi*reference_area])
     times=np.arange(5)/4;mix=np.stack((1-times,times,4*times*(1-times)),axis=1)
     worlds=[section(c) for c in mix@P];charts=[];L=cfg['degree']
     for j,sc in enumerate(worlds):
@@ -97,25 +97,29 @@ def main():
         return np.array([np.linalg.norm(a[sl]-b[sl])/w for sl,w in zip(blocks,norms)])
     rotations=[np.eye(3),*Rotation.random(cfg['rotations'],random_state=4972).as_matrix()]
     for s0,st0 in [(states[0],states[-1])]:
-        _,A=np.linalg.eigh(s0.C);_,B=np.linalg.eigh(st0.C)
-        rotations.extend(B@np.diag([a,b,a*b*np.linalg.det(B@A.T)])@A.T for a in (-1,1) for b in (-1,1))
-    coarse=[]
-    for i,R in enumerate(rotations):
-        Y=sample[tree.query(target@R.T)[1]]
-        amps=[core.smooth_motion(X,Y,w,s)[0] for w,s in zip(marks['weights'],(1,-1))]
-        val=gaps(m0,sectors.apply(b0,R)).max()
-        coarse.append((val+cfg['mark_weight']*max(0.,.3*diam-min(amps)),val,i,min(amps)))
-    chosen=list(dict.fromkeys([q[2] for q in sorted(coarse)[:cfg['true_trials']]]+[q[2] for q in sorted(coarse,key=lambda z:z[1])[:4]]))
-    real=[]
-    for ix in chosen:
-        R=rotations[ix];wanted=target@R.T
-        u,er=charts[-1].inverse(wanted,search[tree.query(wanted)[1]])
-        if er>3e-8:continue
-        Y=core.physical(worlds[-1],u)[1]
-        ws=[free.weights(X,Y,s,420) for s in (1,-1)]
-        amps=[core.smooth_motion(X,Y,w,s)[0] for w,s in zip(ws,(1,-1))]
-        gap=gaps(m0,sectors.apply(b0,R)).max();price=gap+cfg['mark_weight']*max(0.,.3*diam+cfg['mark_slack']-min(amps))
-        real.append((price,ix,amps,er,gap))
+        _,initial_axes=np.linalg.eigh(s0.C);_,terminal_axes=np.linalg.eigh(st0.C)
+        rotations.extend(terminal_axes@np.diag([a,b,a*b*np.linalg.det(terminal_axes@initial_axes.T)])@initial_axes.T for a in (-1,1) for b in (-1,1))
+    recovered=root/'saved-terminal-angle-search'/'terminal-rotation-search-with-the-same-physical-material-endpoints.json'
+    if recovered.exists():
+        real=json.loads(recovered.read_text())
+    else:
+        coarse=[]
+        for i,R in enumerate(rotations):
+            Y=sample[tree.query(target@R.T)[1]]
+            amps=[core.smooth_motion(X,Y,w,s)[0] for w,s in zip(marks['weights'],(1,-1))]
+            val=gaps(m0,sectors.apply(b0,R)).max()
+            coarse.append((val+cfg['mark_weight']*max(0.,.3*diam-min(amps)),val,i,min(amps)))
+        chosen=list(dict.fromkeys([q[2] for q in sorted(coarse)[:cfg['true_trials']]]+[q[2] for q in sorted(coarse,key=lambda z:z[1])[:4]]))
+        real=[]
+        for ix in chosen:
+            R=rotations[ix];wanted=target@R.T
+            u,er=charts[-1].inverse(wanted,search[tree.query(wanted)[1]])
+            if er>3e-8:continue
+            Y=core.physical(worlds[-1],u)[1]
+            ws=[free.weights(X,Y,s,420) for s in (1,-1)]
+            amps=[core.smooth_motion(X,Y,w,s)[0] for w,s in zip(ws,(1,-1))]
+            gap=gaps(m0,sectors.apply(b0,R)).max();price=gap+cfg['mark_weight']*max(0.,.3*diam+cfg['mark_slack']-min(amps))
+            real.append((price,ix,amps,er,gap))
     assert real
     price,ix,amps,er,gap=min(real)
     endrot=rotations[ix];common=(m0+sectors.apply(b0,endrot))/2
