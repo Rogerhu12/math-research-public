@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：bd47936f06323b23ea77b0841962dfc0bc68df80
+最近读过的提交：dc3a4f172f8b1497fe2d3860eaaa6be8d1ed4dbb
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -20,10 +20,6 @@
 
 ## 新增数学结论
 
-### R2006：The moving split sphere and a quotient of fixed theta jets for the original marked CM projection
-
-从保留移动自变量的完整分裂素数同源恒等式构造原权的真实 CM 本征向量。完整旧环面的一维性把原单一 π144Ω_r 首系数精确化成两个固定 unary theta 导数除以同一有限 Hurwitz 范数，给出全部外分母的显式候选整数与阿基米德上界。[完整证明](results/R2006-the-moving-split-sphere-theta-eigenvector-and-the-actual-hurwitz-quotient-for-the-marked-cm-projection.md)。
-
 ### R2007：The ordinary and supersingular curvatures of the two marked sections and their complete angular norm
 
 普通及惰性曲率给原两截面与真实四变量范数在每个指数的递推。固定普通素数19的完整单位球测度钉出所有正六倍权的一枚原Hurwitz导数非零，所以每个充分大惰性研究素数在所有指定同权上其真实经典投影非零，且研究位赋值精确等于该导数；另有外分母排除和独立16阶有限证书。[完整证明](results/R2007-the-two-actual-unary-curvatures-and-nonzero-individual-first-coefficients-on-simultaneous-inert-weights.md)。
@@ -31,3 +27,7 @@
 ### R2008：The exact Frobenius unit of the full angular trace and the elimination of the varying reference
 
 在 R1993 的 144 曲线上，真实第二列等于 $(p+1)c_\pi\kappa_p x\omega$ 加超收敛全微分。Frobenius 单位由仅含单位的两个阶乘块之比直接算到 $2h+1$ 位，消去所有精度的参考列输入，原分子仍待非零。[完整证明](results/R2008-the-exact-frobenius-unit-of-the-full-angular-trace-and-the-elimination-of-the-varying-reference.md)。
+
+### R2009：Integral interpolation of the original angular class on the division fibres of one two-torsion orbit
+
+用一个二挠轨道的全部 CM 除点平均插值原分子，变量为乘子的六次方。一次 $[p^h]$ 平均给 $6h+1$ 位。整权网格只需 $O(t)$ 个范数 $O(t)$ 的乘子读足 $t$ 位，输入微分的精度损失至多对数级。[完整证明](results/R2009-integral-interpolation-of-the-original-angular-class-on-the-division-fibres-of-one-two-torsion-orbit.md)。
