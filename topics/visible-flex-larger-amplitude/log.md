@@ -431,3 +431,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1755. Direct variation quadrature resolves the four mean-curvature differences and neither complete higher-mode control word found a sign bracket.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1790. Directed common cuts give Gauss paths on all four thick spheres. A lift on small polar circles forces simultaneous loss of both vertical mirrors.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1761. excludes three independently registered permanent upper marks by a one-mark lower bound and a directed phase inequality. Vary the arm shape and clock next.
