@@ -35,7 +35,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16570477655/zip" > parent.zip
+          for delay in 0 75 150 300 600 900 1200 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16570477655/zip" > parent.zip; then break; fi
+          done
           echo '30c802b230e2f35b22a1328e342eac992954bdee40fec40e31ad974c2d330274  parent.zip' | sha256sum -c -
           mkdir -p annulus
           unzip -p parent.zip 'half-1.npz' > 'annulus/half-1.npz'
