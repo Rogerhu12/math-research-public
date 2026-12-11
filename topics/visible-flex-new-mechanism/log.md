@@ -452,3 +452,5 @@
 - [同标同三积分等面积球的整法管提高到>.09050初径，两真焦足及共同平行量窗](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#two-independently-attained-principal-curvatures-bracket-the-normal-interval-of-the-marked-equiareal-movie)
 
 - 2026-12-11 15:08:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 [规范保角盘实算](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md) 54步物的六频尺度矩峰.005018，五钟最细两公式差≤6.44e−8，末初矩差.0042834。已接六时间控、真实法向和两级双势改形。 兼容极喷工作流接近极限归一盘尺度与实法向投影。
+
+- 2026-12-11 15:12:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 [共用极喷](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 未舍入相位续56步，32钟谱.031289、焦1.163728，普通内支撑−.28132、竖权.24后+.13326。 继续改实腰和规范保角盘的真实谱。
