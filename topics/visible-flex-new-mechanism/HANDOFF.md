@@ -16,11 +16,9 @@
 
 [四根扩频实钟](notes/R940-registered-angle-refinement-on-the-nested-branch-and-the-full-physical-root-continuation.md) 三训练时过.043，间时升.17724，后续根冷起失效，接实物根同伦。
 
-[共同径向度量的双坐标凸窗](results/R940-a-convex-two-coordinate-test-for-the-whole-radial-metric-with-both-exact-length-and-area.md) 在固定实材图内，速度与面积密度的联合窗是凸的。空纬圈窗只需三个实物见证。精确面积与镜长可同时用方向支撑检验。
+[单点二喷极小应力](results/R940-a-strict-pointwise-second-jet-suffices-for-the-stress-test-even-with-dense-active-curvature-constraints.md) 图Hessian受界的C¹,¹极小，即使周围稠密触界，在梯度可微且二喷严格的单点仍有S半正定。圆环上这些点稠密即得零缺陷，正缺陷迫某开集几乎处处触界。另缺排触界、正则提升及真管。
 
-[起伏真纬圈](notes/R940-the-first-nonplanar-material-rings-and-the-signed-horizontal-curvature-after-resumption.md) 经33+39步后前段实谱.076217、焦.97458，末段嵌套比1.005602；从前段释放极高及定行列式极喷。
-
-[调和坐标的面积矩](results/R940-harmonic-coordinate-area-moments-test-the-complete-disk-including-its-conformal-scale.md) 两坐标总能量与全体实盘矩等价刻画同一径向保角盘（需正则坐标），同材腰钟下任意共同g给跨时矩差界。[双通量误差](results/R940-a-quadratic-harmonic-moment-error-bound-from-two-explicit-flux-residuals-on-the-physical-sphere.md) 真物上用显式载荷原函数，误差只付伴随与原解的残差乘积及二次项。
+[整盘调和矩双通量](results/R940-a-quadratic-harmonic-moment-error-bound-from-two-explicit-flux-residuals-on-the-physical-sphere.md) 正在刚性四根真物上解实谱和面积矩。起伏纬圈同权消元90步谱.069299、嵌套1.009563，定极负K续47步.031753、焦1.097574。
 
 [全部当前证明与计算入口](open.md)。全域同一g的1ppm及冻结加密仍欠。再次限流与执行重置后已恢复，调和矩和双通量已补。
 
