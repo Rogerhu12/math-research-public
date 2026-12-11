@@ -299,3 +299,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1689. computes the local degree at each flat circular end and the necessary positive curvature on a transmission annulus. Investigate one-sided ends and skew axes with curvature changes.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1691. obtains quadratic directional and centre estimates for a free skew transmission. Test rings outside the .036 frame neighbourhood.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1699. excludes transmission through an oscillatory negative annulus under the stated growth bounds, without an initial curvature sign on the meridians. Investigate more irregular rises and larger mixed terms.

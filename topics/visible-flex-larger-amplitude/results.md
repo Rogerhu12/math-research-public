@@ -216,3 +216,5 @@
 - [R1689](results/R1689-local-degree-at-a-flat-circular-end-and-the-curvature-cost-of-skew-axes.md) counts the sheets of the Gauss map at a planar circular end without a leading Taylor coefficient. A strictly negative transmission annulus must be one-sided at each end. With varying curvature, overlapping caps of skew axes add a quantitative positive-curvature cost.
 
 - [R1691](results/R1691-quadratic-bounds-for-the-rotation-axes-and-centres-of-a-skew-transmission.md) bounds axis tilt and lateral shift quadratically in the frame and curvature errors, without imposing the relative pose of the two ends. The stated .036 neighbourhood gives full material displacement below .191 of the initial diameter.
+
+- [R1699](results/R1699-entropy-across-overturned-levels-of-a-negative-annulus.md) proves full rotation for a negative annulus with oscillatory curvature scale and the stated growth bounds. A change of primitive controls the angular drift even when the level curves fold back over a meridian.
