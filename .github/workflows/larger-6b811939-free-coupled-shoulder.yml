@@ -1,4 +1,4 @@
-name: Enclose the one ppm relative Gram inequalities on the entire piecewise rational movie
+name: Refine the frozen initial form by separated angular and radial normal equations
 on:
   push:
     branches: [main]
@@ -20,8 +20,8 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      SOURCE_COMMIT_BRANCH: larger-6b811939-native-456
-      LAST_READ: a1eced239788f7c9e39de611999a421e601f4d7a
+      NEW_SOURCE: 77a38f293defa667bb636247d546173b55126c1f
+      LAST_READ: d453520866032d09e2fc5b8ef34eb6db1ee01ffb
       OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -41,12 +41,19 @@ jobs:
           import hashlib,json,os,pathlib,subprocess
           from base64 import b64decode
           from urllib.request import Request,urlopen
+          def fetch(oid):
+              req=Request("https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,
+                          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              with urlopen(req,timeout=60) as f: obj=json.load(f)
+              assert 0<obj["size"]<100000,(oid,obj["size"])
+              raw=b64decode(obj["content"])
+              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
+              return raw
           rules={"README.md":"6ca87415936647a893e6ea85735f96498077e27f","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
-          rules["README.md"]="1fff1350e3f34c921da767202ecfc0d36fcd8776"
+          rules["README.md"]="1e181a8a138367316f92707e3a5cd37fff8ce84c"
           pathlib.Path("rules.json").write_text(json.dumps(rules))
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
-          subprocess.run(["git","-C","source","fetch","--depth=1","--quiet","--filter=blob:none","origin","refs/heads/larger-6b811939-native-456"],check=True)
-          package=json.loads(subprocess.check_output(["git","-C","source","show","FETCH_HEAD:topics/visible-flex-larger-amplitude/scripts/current-matrix-launch.json"]))
+          package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
               assert path in ("coupled.py","cap_rim.py","fixed_dirichlet_cap.py")
               pathlib.Path(path).write_text(code)
@@ -101,7 +108,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-matrix-${{ matrix.part }}
+          name: coupled-complete-cap-nested-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
