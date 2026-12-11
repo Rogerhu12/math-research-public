@@ -335,3 +335,5 @@
 - [R1981](results/R1981-exact-height-control-and-its-cost-for-counterturns-in-both-arms.md) An extra reverse arc lowers the long-arm height but increases the opposite polar flat. The exact split formula and a fifteen-inclination rectangular-wall screen quantify this trade.
 
 - [R1985](results/R1985-a-simultaneous-boundary-flux-bound-using-the-positions-and-normals-at-all-phases.md) A skew matrix built from commonly labelled boundaries at any number of times bounds the area by a nuclear norm. The four numerical tests reach 41 times and compare to the single-offset test.
+
+- [R2003](results/R2003-a-positive-curvature-window-on-the-moving-enneper-crown-and-four-noncharacteristic-edges.md) passes the actual whole-phase disk into positive Gaussian curvature with the same metric and gives a four-edge noncharacteristic alternative.
