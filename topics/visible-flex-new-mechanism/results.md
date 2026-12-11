@@ -508,3 +508,5 @@
 - [All intrinsic area-density thresholds of a torus](results/R940-the-entire-canonical-area-density-distribution-of-a-torus-has-a-quantitative-unmarked-common-metric-bound.md) give an unmarked quantitative constraint and one combined physical adjoint.
 
 - [保初六次球的十步终面实改，独立2568点链长6.44536，初弦>8.11833仍未满足近等距的必要距离](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#changing-the-terminal-surface-against-two-mark-intrinsic-shortcuts)
+
+- [再十步真标弦回投，独立10248点末链7.27321，末焦采样.815386；完整测地较初弦和新整管仍待](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#nonlinear-chord-projection-and-an-independent-10248-address-terminal-path)
