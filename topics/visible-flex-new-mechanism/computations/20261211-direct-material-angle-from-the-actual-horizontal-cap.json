@@ -156,10 +156,10 @@
   ],
   "sources": [
     {
-      "id": 16493794879,
-      "zip": "1139d38a3159bc5fa94a232fc15b5da8824ef971da8aefe565d113f37c48e9cd",
-      "sha": "88e38c22e3a47654337a2f7520b2646bb7c0822113668be762f25b423d53770b",
-      "input": "annulus/support-gauss-1.npz"
+      "id": 16497025079,
+      "zip": "03cbce6b394e82abe66c0f33352258303cf16547f77713cfd8f6b4e8b822a085",
+      "sha": "2cde563e9a2e42fd044e4b53c162227964161607d358712b1fb18ca84f059c88",
+      "input": "annulus/support-curl-0.npz"
     }
   ],
   "scale": 2.2368139693559326,
@@ -216,5 +216,5 @@
     32
   ],
   "polar_cutoff": 0.16,
-  "inspection": "No physical optimization. Reconstruct the true angular primitive on the actual retained cap with its exact nonconstant waist arclength clock. Include both derivatives of the polar correction. Compare the complete generalized spectrum and two radial integration levels."
+  "inspection": "Read the first accepted actual curl cap, evaluate the same exact physical functions with stable polar polynomials, and integrate the complete material chart. No physical optimization step is repeated."
 }
