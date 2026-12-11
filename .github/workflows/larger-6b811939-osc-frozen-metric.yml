@@ -1,4 +1,4 @@
-name: Enclose the repaired Darboux subsolution on the whole physical polar disk
+name: Complete the repaired Darboux disk certificate on the other seven time slabs
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -10,8 +10,9 @@ jobs:
   spherical:
     strategy:
       fail-fast: false
+      max-parallel: 5
       matrix:
-        part: [3]
+        part: [0, 1, 2, 4, 5, 6, 7]
         region: [0, 1, 2, 3]
     runs-on: ubuntu-latest
     timeout-minutes: 240
@@ -22,7 +23,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       REGION: ${{ matrix.region }}
       PART: waist
-      LAST_READ: d453520866032d09e2fc5b8ef34eb6db1ee01ffb
+      LAST_READ: 25312e49c69b02c046c18b6d880963ce55140d6f
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
