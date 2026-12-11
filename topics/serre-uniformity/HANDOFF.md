@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：f3dc3c310dbc83d64a979e9a7f666b77d7fce114。
+最近读过 README 的提交：4b7aa11bfd371303253a1c8b78e65213eed4a73c。
 
 ## 近期已证明
+
+- **R2119-one-small-quadratic-direction-controls-all-dense-simultaneous-contacts**（已证明）：[完整证明](results/R2119-one-small-quadratic-direction-controls-all-dense-simultaneous-contacts.md)。在 q≥5 的任意潜在好素数，除至多 Oε(p^{1+ε}/√q) 个标签外，两种迹的分解全由同一虚二次方向解释。该方向范数 m 再给 Oε(p^{1+ε}/√m) 个标签的上界。
 
 - **R2119-fourth-third-and-first-power-counts-on-the-same-original-abelian-fourfold**（已证明）：[完整证明](results/R2119-fourth-third-and-first-power-counts-on-the-same-original-abelian-fourfold.md)。同一四维簇全部几何主极化约 p⁴ 类，粗模点有理的约 p³ 类，其中任意实模型可实现的只有约 p 类。至少常数倍 p³ 个互异有理粗模点同时几何不可分解、无实模型、非光滑 Jacobian。
 
@@ -20,12 +22,10 @@
 
 - **R2119-absolute-exclusion-of-smooth-jacobians-and-the-precise-binary-lift-for-a-paired-decomposition**（已证明）：[完整证明](results/R2119-absolute-exclusion-of-smooth-jacobians-and-the-precise-binary-lift-for-a-paired-decomposition.md)。四维簇的交替 Weil 配对排除一切奇特征光滑 Jacobian，不要求 Frobenius 条件。所有几何分解必为同一极化曲面的平方。显式还原为二维图曲面的二挠粘合，并给出指定对合提升的充要判据。
 
-- **R2119-the-exact-rational-principal-spectrum-on-a-fourfold-with-no-geometric-jacobians**（已证明）：[完整证明](results/R2119-the-exact-rational-principal-spectrum-on-a-fourfold-with-no-geometric-jacobians.md)。同一有理四维簇的全部有理主极化精确计数为 (p−χ(−1)+2(1−χ(2)))/8。每一个均几何不可分解且大 p 时无一是几何 Jacobian；在二挠点 Frobenius 为三轮换的好素数约化后仍不能是光滑曲线的 Jacobian。
-
 ## 当前缺口和工作文件
 
-有理粗模点不能当作有理对象计数。尚无这组伪实极化的无条件上界。
+素数很小或同一小范数方向能支撑很多标签时，标签数尚不能控制赋值及其总和。
 
-研究该族在共同阿贝尔簇上的水平除子与反对易等距的整数提升。
+将一条方向上的全覆盖改写为正定三元格的邻格问题，再研究深接触。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端离线，以远端 git 稀疏检出逐条推送。

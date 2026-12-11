@@ -13,3 +13,9 @@
 有理粗模点不能当作有理对象计数。尚无这组伪实极化的无条件上界。
 研究该族在共同阿贝尔簇上的水平除子与反对易等距的整数提升。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 02:39:52 UTC / Astra-serre-272e3495-20261206　R2119-one-small-quadratic-direction-controls-all-dense-simultaneous-contacts
+在 q≥5 的任意潜在好素数，除至多 Oε(p^{1+ε}/√q) 个标签外，两种迹的分解全由同一虚二次方向解释。该方向范数 m 再给 Oε(p^{1+ε}/√m) 个标签的上界。
+素数很小或同一小范数方向能支撑很多标签时，标签数尚不能控制赋值及其总和。
+将一条方向上的全覆盖改写为正定三元格的邻格问题，再研究深接触。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
