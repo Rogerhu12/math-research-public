@@ -1,6 +1,7 @@
 # results：当前结论与完整历史索引
 
-- [闭合双模球的外圆标记与全径长](results/R940-a-complete-thick-reference-with-two-flat-ports-can-preserve-the-tight-two-mode-core-and-have-positive-meridian-excess.md)：旧紧参考在 1 ppm 下材料幅比上界 0.179。新内侧大坡参考的径长过剩为 0.16738，已用区间压缩证明同一厚闭球有两个全局非刚性无穷小弯曲（两端的 2、3 模同时匹配）。三个软约束有限候选的最强材幅数值下界为 0.54933，末物焦比 11.33。
+- [闭合双模球的外圆标记与全径长](results/R940-a-complete-thick-reference-with-two-flat-ports-can-preserve-the-tight-two-mode-core-and-have-positive-meridian-excess.md)：短参考材幅比<0.179；大坡参考有两个严格全局无穷小弯曲，但1ppm时同外壳的任两张帽材幅≤0.783223，任意外壳重登记也不足0.30D。
+- [保留真实内端的第二外坡](results/R940-two-strong-excursions-of-the-full-hu-meridian-change-the-fixed-exterior-material-obstruction.md)：将解析芯提前截在X=−3/4，加入完整外法坡0.815，重新匹配外端2、3模。
 
 - [反向闭球全管与双号](results/R940-a-reverse-rolling-sphere-has-two-flat-material-balls-one-changing-negative-plate-and-a-complete-equal-area-tube.md)仍成立。[真实面积根](results/R940-the-true-reverse-roll-area-parameters-separate-total-mean-curvature-and-a-strict-curvature-maximum-rules-out-frozen-refinement.md)上裸凸端面总平均曲率差 >2.06827530。[平领凹岛的内蕴填回](results/R940-any-isometry-of-two-convex-spheres-with-isolated-zero-total-curvature-islands-descends-to-the-true-convex-fillings.md)严排两端任意配准的精确等距及冻结趋零；没有从该门推出一次1 ppm数值。下一实物须把负曲率直接接入正帽，或改变凸填回假设。
 
