@@ -421,3 +421,5 @@
 - [R2054](results/R2054-full-relative-form-after-bernstein-elevation.md) The 126-step section has a sampled full operator peak of 4.944 ppm or less over both grids. Curvature still needs control near the endpoint.
 
 - [R2058](results/R2058-the-relative-operator-on-the-unprojected-closed-family.md) Two unprojected motions have sampled full operator peaks of 65.34 and 46.86 ppm. Both still fail on the shoulder.
+
+- [R2039](results/R2039-weaving-four-higher-order-resonant-sections-into-continuous-closed-motions.md) reconstructs two continuous movies on the unchanged resonant initial metric and measures the remaining strain between the saved higher-order sections.
