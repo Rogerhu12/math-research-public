@@ -1361,21 +1361,29 @@ def register_actual_whole_latitudes(restore,compose,grid,cylinder,r,output,saved
     uu=np.arange(nu)/nu;yy,aa=np.meshgrid(ys,uu,indexing='ij');qfit=np.c_[yy.ravel(),aa.ravel()]
     old=saved['fresh_original']['peak'];rejected=saved['fresh_selected']['peak']
     if old[0]>rejected[0] or old[1]>rejected[1]:raise ArithmeticError('verify selected physical parent')
-    controls=[];lower=1.
-    for t in ts:
-        z=restore(t,qfit).reshape(ny+1,nu,6,3)
-        speed=np.linalg.norm(z[:,:,2],axis=2)
-        lengths=np.c_[np.zeros(ny+1),np.cumsum((speed+np.roll(speed,-1,axis=1))/(2*nu),axis=1)]
-        lens=lengths[:,-1];cdf=lengths/lens[:,None]
-        if np.min(np.diff(cdf,axis=1))<=0:raise ArithmeticError('nonregular material circle in prior field')
-        if t==0:reference=cdf.copy();rlen=lens.copy()
-        mapped=np.stack([np.interp(v[:-1],w,np.arange(nu+1)/nu) for v,w in zip(reference,cdf)])
-        disp=mapped-uu;loglen=np.log(rlen/lens)
-        if t==0:disp*=0;loglen*=0
-        lower=min(lower,float(np.min(nu*np.diff(np.c_[mapped,mapped[:,0]+1.],axis=1))))
-        controls.append(np.c_[loglen,z[:,:,0].mean(axis=1),disp])
-    controls=np.asarray(controls);output=Path(output)
-    np.savez_compressed(output/'actual-full-latitude-length-and-increasing-angle-controls.npz',times=ts,control=controls)
+    import os
+    previous=list((Path(os.environ['GITHUB_WORKSPACE'])/'auxiliary').rglob('physical-circumference-and-positive-registered-angle-on-the-whole-fifth-sphere.json'))
+    if len(previous)>1:raise ValueError('ambiguous registered circumference body')
+    if previous:
+        prev=json.loads(previous[0].read_text());arr=np.load(previous[0].parent/'actual-full-latitude-length-and-increasing-angle-controls.npz')
+        if not np.array_equal(ts,arr['times']):raise ValueError('wrong complete angular clock')
+        controls=arr['control'];lower=prev['minimum_fitted_circle_slope'];output=Path(output)
+    else:
+        controls=[];lower=1.
+        for t in ts:
+            z=restore(t,qfit).reshape(ny+1,nu,6,3)
+            speed=np.linalg.norm(z[:,:,2],axis=2)
+            lengths=np.c_[np.zeros(ny+1),np.cumsum((speed+np.roll(speed,-1,axis=1))/(2*nu),axis=1)]
+            lens=lengths[:,-1];cdf=lengths/lens[:,None]
+            if np.min(np.diff(cdf,axis=1))<=0:raise ArithmeticError('nonregular material circle in prior field')
+            if t==0:reference=cdf.copy();rlen=lens.copy()
+            mapped=np.stack([np.interp(v[:-1],w,np.arange(nu+1)/nu) for v,w in zip(reference,cdf)])
+            disp=mapped-uu;loglen=np.log(rlen/lens)
+            if t==0:disp*=0;loglen*=0
+            lower=min(lower,float(np.min(nu*np.diff(np.c_[mapped,mapped[:,0]+1.],axis=1))))
+            controls.append(np.c_[loglen,z[:,:,0].mean(axis=1),disp])
+        controls=np.asarray(controls);output=Path(output)
+        np.savez_compressed(output/'actual-full-latitude-length-and-increasing-angle-controls.npz',times=ts,control=controls)
     def cutoff(y):
         def smooth(z):
             x=np.clip(z,0.,1.);return np.array([x**3*(10-15*x+6*x*x),30*x*x*(1-x)**2,60*x*(1-x)*(1-2*x)])
@@ -1418,6 +1426,15 @@ def register_actual_whole_latitudes(restore,compose,grid,cylinder,r,output,saved
     def exact(t,q,alpha,scale):
         phase,log,c=data(t,q);shift=q.copy();shift[:,1]=(shift[:,1]+alpha*phase[:,0])%1.
         return moved(t,q,restore(t,shift),phase,log,c,alpha,scale)
+    if previous:
+        from r940_integrate_the_six_rigid_velocities_and_the_arclength_phase_on_every_spatial_latitude_of_the_actual_fifth_sphere import run
+        def merit(item):
+            g,f,b,c=item['peak'];return g+1.5*max(0.,f-1.)+1.2*max(0.,b-1.)+2*max(0.,c)
+        parent=min(prev['fresh'],key=merit)['parameters']
+        def actual(t,q):
+            if max(parent)==0:return restore(t,q)
+            return exact(t,q,*parent)
+        return run(actual,grid,cylinder,r,output,prev,parent,ts,cubic,cutoff,pullback,map_identity,fast_contact)
     p=np.array([[.2912,.2387],[.7973,.6803],[.8881,.1981]])
     test_t=.737;direction=np.array([.413,-.287]);base=exact(test_t,p,.75,.55);e=3e-5
     zp=exact(test_t,p+e*direction,.75,.55);zm=exact(test_t,p-e*direction,.75,.55)
