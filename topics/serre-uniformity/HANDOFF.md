@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：8a20a6b9938b7ef6b519940abc8cc4df695b0e15。
+最近读过 README 的提交：91841a0b4722437f91582c746202119408c5d828。
 
 ## 近期已证明
+
+- [**R2119-arbitrary-selmer-heights-for-every-exceptional-pair-via-the-different-of-a-single-cyclic-path**](results/R2119-arbitrary-selmer-heights-for-every-exceptional-pair-via-the-different-of-a-single-cyclic-path.md) 已证明。对所有充分大的实际异常对，沿一条循环路径计算不同理想，使同一剩余 Selmer 子空间在 j≥8m+2l+6 时提升至任意 p^{l+1}。若原射影域均无 p 位分裂的无限不分歧 pro-p 塔，则秩与高阶 Sha 重数之和至少为 (p−3)[K_m:K₁]−O_t(p^{2m−2})。
 
 - [**R2119-the-same-residual-classes-lift-to-arbitrarily-high-selmer-levels-after-restriction**](results/R2119-the-same-residual-classes-lift-to-arbitrarily-high-selmer-levels-after-restriction.md) 已证明。在好约化至二次扭曲情形，原塔同一个剩余 Selmer 子空间限制到 j≥2m+2l+6 后能对任意 l 提升到 p^{l+1}。其加性部分维数 ≥(p−3)[K_m:K₁]−h₀(m)−O_t(p^{2m−2})，h₀ 为 p 位分裂类秩。证明以局部范数和有限模 Cassels–Tate 配对投影合并各高度。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-positive-lower-limit-for-a-single-receiver-in-the-good-supersingular-case**](results/R2119-a-positive-lower-limit-for-a-single-receiver-in-the-good-supersingular-case.md) 已证明。在 p 处二次扭曲可得好约化时，对全部可用接收素数中相对自然密度一的固定 t，原塔不可除 Sha 维数除以域次数的下极限至少 (1−4/p)/(2(p+1))。以固定整体配对和两个局部 Laurent 级数项分开绝对障碍。
 
-- [**R2119-seven-residue-classes-from-the-primes-where-the-three-quadratic-ramification-sets-differ**](results/R2119-seven-residue-classes-from-the-primes-where-the-three-quadratic-ramification-sets-differ.md) 已证明。整立方 J 与模四非分裂正规化子条件下，若 2、3 外三个二次域分歧指标不全相同的素数之积 ≤100000，则该积只可能为 1 或 11，且至少两域相等。273416 组筛余七行 Pell 同余与对应 p 惰性条件。
-
 ## 当前缺口和工作文件
 
-还需控制分裂类秩、这些限制后的实际提升和其他约化。
+还需排除分裂类域塔或给出独立于类秩的上界，并比较同层秩和 Sha。
 
-研究经一条高阶直线中间域的局部范数及原点限制。
+继续研究局部范数的极限和实际全局下降，同时控制实际标记中能出现的异常素数。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
