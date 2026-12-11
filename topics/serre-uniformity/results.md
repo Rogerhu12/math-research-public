@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-an-exact-adjacent-theta-identity-coupling-all-three-projector-types**（已证明）：[完整证明](results/R2119-an-exact-adjacent-theta-identity-coupling-all-three-projector-types.md)。在相邻图 α、β 上严格证明 Tα=Tβ，且有向三项商 r 的 (r−1)^8/r^4=2^16 S₀,α² Fβ/Tα。用二阶 theta 级数直接计算，保留全部常数，将三类局部接触放在同一有理权零比中。
+
 - **R2119-three-separate-projector-types-their-individual-masses-and-the-forced-binary-line**（已证明）：[完整证明](results/R2119-three-separate-projector-types-their-individual-masses-and-the-forced-binary-line.md)。把偶迹分成模二为零和非零幂零。三类分别承担 H/12、H/4、H/2 的渐近深度，并同时给 p^{1−ε} 个互不重合的素数与 CM 判别式。幂零类迫使整个局部分解群固定非零二挠点且最优序判别式偶。
 
 - **R2119-unconditional-multiplicative-rank-on-the-original-rational-theta-values**（已证明）：[完整证明](results/R2119-unconditional-multiplicative-rank-on-the-original-rational-theta-values.md)。无高度限制，两种迹对应的原有理 theta 比值在每个正比例子族都可同时选出 p^{1/2−ε} 个跨组乘法独立值。即使忽略任意 O(p^{1−ε}) 个素数的赋值仍成立。用筛选后的稀疏支撑配对完整赋值矩阵，保留真实乘法关系。
