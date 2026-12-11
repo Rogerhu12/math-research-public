@@ -310,3 +310,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [原非线性极盘与独立宏观等距环并存](results/R634-two-original-isometric-pole-disks-and-larger-independent-isometric-annuli.md)两个短间隙与两外肩还需等距。
 
 [两个原极盘的真实定量外延](results/R634-quantitative-outward-isometric-continuation-of-the-original-two-pole-disks.md)外延未达独立宏观环。
+
+[南 .435 整盘与北最大周长圈之前的非旋整盘](results/R634-a-southern-isometric-disk-of-radius-435-and-northern-disks-before-maximum-circumference.md)高抬支撑没有支付经长和实接。

@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：c9a4598abe70623492bc4422483cfbc316d97877。
+最近读规：cf21d82aac53bd495678f27f28a15081db34b06c。
 
 本地终端间断与共享限流期间保留推导稿，恢复后分条补交。
 
@@ -38,3 +38,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 原非线性极盘与独立宏观等距环并存](results/R634-two-original-isometric-pole-disks-and-larger-independent-isometric-annuli.md)，同一闭球保留原两极及南 [.0203,.20]、北 [.0108,.09] 的非旋转整角等距环。
 
 - **已证明** [R634 两个原极盘的真实定量外延](results/R634-quantitative-outward-isometric-continuation-of-the-original-two-pole-disks.md)，原 R607 非线性盘各向外精确延拓 .00325 共形时间，南北增加经长分别>.0000594、.0000315。
+
+- **已证明** [R634 南 .435 整盘与北最大周长圈之前的非旋整盘](results/R634-a-southern-isometric-disk-of-radius-435-and-northern-disks-before-maximum-circumference.md)，同一曲率面积闭球保原实身，南可取 .435 整角等距盘，北可达最大圈之前任意固定纬圈。

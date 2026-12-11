@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[南 .435 整盘与北最大周长圈之前的非旋整盘](results/R634-a-southern-isometric-disk-of-radius-435-and-northern-disks-before-maximum-circumference.md)高抬支撑没有支付经长和实接。
+
 [两个原极盘的真实定量外延](results/R634-quantitative-outward-isometric-continuation-of-the-original-two-pole-disks.md)外延未达独立宏观环。
 
 [原非线性极盘与独立宏观等距环并存](results/R634-two-original-isometric-pole-disks-and-larger-independent-isometric-annuli.md)两个短间隙与两外肩还需等距。
