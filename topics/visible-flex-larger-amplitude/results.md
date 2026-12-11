@@ -4,288 +4,144 @@
 
 [截至 R1599 的完整逐项索引及全部更早历史链](https://github.com/Rogerhu12/math-research-public/blob/fdc8602bfab45b65db1c3c7e385329b7a5c76783/topics/visible-flex-larger-amplitude/results.md)保留所有旧结论的原编号、正文及备注链接。当前各条仍按同一材料、同一度量和全程几何核对。
 
-## R1600 — a thick finite-dihedral initial sphere and its reflection criterion
-
-[R1600](results/R1600-a-thick-dihedral-sphere-with-a-macroscopic-material-relabelling.md) fixes a closed embedded sphere with its exact induced dihedral metric, finite intrinsic isometry group, $D_0<3.28$ and reach at least $.329$. Its quarter relabelling has full Euclidean material distance at least $.664>.20243D_0$. The definiteness labels agree under the adjacent material mirror on the whole sphere. An exact continuous isometric segment from the initial world to a realization of this mirror would give a noncongruent image and the full marked motion. [The tested finite cells](notes/2026-12-10-r1600-frozen-dihedral-metric-and-reflection-cell-budgets.md) miss the complete Gram tolerance.
-
-[R1600 supplement](results/R1600-supplement-a-whole-thick-motion-with-an-exact-finite-dihedral-waist-belt.md) gives the same initial sphere a closed, strong-spatial-$C^2$ movie whose whole reach stays at least $.329>.1D_0$, with a noncongruent image and full $E(3)$ material distance at least $.664>.20243D_0$. One positive-width waist belt and open disks about both poles preserve the exact full initial metric throughout. The remaining common-metric problem is confined to the two compact intervening annuli. All 32 outward numerical Cauchy transports stopped before the pole audit.
-
-- [R1601](results/R1601-the-full-connection-residual-controls-a-closed-fourfold-movie-and-its-tube.md) turns the full Gauss and both Codazzi errors on the very same R1600 metric into a closed Cartesian motion with a free waist and exact terminal mirror. Residual norms $1.7\cdot10^{-8}$ and $1.7\cdot10^{-13}$ suffice respectively for 1 ppm and $10^{-11}$. Additional angular derivative, curvature and north development support bounds guarantee reach at least $.328$. The [three global finite-amplitude trace solves](notes/2026-12-10-r1601-whole-dihedral-metric-and-trace.md) miss the residual threshold. The joining rings still need the same fixed metric.
-
-## R1602 — one exact metric entry on both complete S4 connecting annuli
-
-[R1602](results/R1602-the-complete-circumferential-metric-on-the-macroscopic-s4-saddle-sphere.md) preserves the entire angular metric on both complete connecting annuli of the R1595 macroscopic sphere, every metric entry on the three prescribed pieces, the initial $D_0<1.835$, the full material change $>.2148D_0$, and the image separation. The changed closed surfaces have uniform positive reach. The target whole tube and the two remaining pointwise entries, transverse speed and shear, still require one common solution. [Physical five-state trials](notes/2026-12-10-r1602-physical-rim-clocks-and-both-remaining-metric-entries.md).
-
-## R1603 — the full pole stroke on the fixed thick root
-
-[R1603](results/R1603-curvature-and-the-macroscopic-two-cap-pole-stroke.md) bounds the pole distance on every exact target-reach completion of the R1599 terminal caps by $10.82612$. From the fixed rotational reference, their coherent mode-two differentiable launch must first shrink the distance: its quadratic coefficient lies in $(-.042744,-.035397)$. The target terminal chord near $10.2022$ lies within the bound. [Complete finite annulus and cap developments](notes/2026-12-10-r1603-finite-polar-stroke-and-whole-annulus.md) preserve the circumferential metric but miss radial speed; a finite whole isometric movie remains open.
-
-[R1604](results/R1604-four-finite-isometric-polar-caps-and-a-scalar-normal-interface.md) constructs four complete embedded isometric polar-disk families on the frozen R1600 sphere, from the original to a realization of the adjacent reflection. At the cuts $X=3,3.25,3.5,4$ the rigorously enclosed whole-boundary conormal widths are $.051593,.037874,.027497,.013715$. Once an isometric equatorial development shares the boundary height on the same positive projection branch, equality of this scalar normal trace yields a full two-jet join. The joining annuli and a quantitative tube after large-cap replacement remain open. [Proof inputs and physical normal data](notes/2026-12-10-r1604-convex-cap-solutions-and-boundary-normal-data.md).
-
-- [R1605](results/R1605-the-temporal-span-and-real-poles-of-a-closed-bending.md) rules out exact bending on R1600 with affine mean-curvature span at most two or any finite polynomial in a common real time variable. Real rational poles are removable. The proof holds for continuous weak Codazzi tensors, uses complete geodesics and verifies ordinary star-shapedness on this same input. [Whole-time fits](notes/2026-12-10-r1605-physical-clock-and-support.md) locate large Gauss errors inside the joining ring. Refinement with increasing degree and unrestricted motion remain open.
-
-[R1606](results/R1606-cartesian-boundary-positions-and-frames-of-four-moving-isometric-disks.md) encloses the actual full spatial rim of all four R1604 isometric cap families directly from the scalar normal. On $X=4$ the all-time 1,025 quadrant-node coordinate widths are below $.006833,.006955$ and tangent-angle width below $.008987$; the terminal rim is strictly noncircular. At $\alpha=0,.16,.28$ signed full-disk barriers shrink the complete normal widths to $.002790,.002142,.000806$. [Physical words, source and interface checks](notes/2026-12-10-r1606-spatial-polar-rims-and-interface-targets.md); the waist-side isometric match and global tube are open.
-
-- [R1607](results/R1607-two-macroscopic-quarter-screw-torus-families.md) closes the original marked band into a smooth embedded torus with two exact whole metric entries and material displacement $>.25D_0$. A different broad closed-meridian input has an all-time simple closure root, $D_0<3.035275$ and directed displacement $>.2041D_0$. Its exact meridian speed and [full-time physical calculations](notes/2026-12-10-r1607-closed-meridians-and-directed-diameter.md) leave the other two entries and a whole broad-body normal tube open.
-
-- [R1608](results/R1608-the-waist-conormal-must-turn-on-the-thick-pole-stroke.md) forces the meridian conormals of the entire waist to leave every spherical cap of cosine $7/8$ at the R1599 macroscopic pole stroke. Its signed mixed curvature has zero integral and absolute integral greater than $2.02$; a reflected equator cannot suffice. [Mixed polar disks and two-sided annulus fits](notes/2026-12-10-r1608-mixed-caps-and-framed-annuli.md) leave the full fixed-metric join open.
-
-- [R1609](results/R1609-exact-angular-metric-and-transverse-energy-on-every-ring-of-a-thick-closed-motion.md) keeps the R1600 full tube, actual initial diameter, material distance and image change together with the full metric on a waist belt and two polar disks, the exact angular entry everywhere and the arclength mean transverse squared speed on every ring. Both remaining errors have zero ring mean; the pointwise ppm and same-input refinement on the annuli remain open. [Actual cap-to-waist and whole-ring trials](notes/2026-12-10-r1609-dihedral-rings-and-the-finite-cap-annulus.md).
-
-[R1610](results/R1610-a-disk-of-finite-polar-cap-isometries-and-uniform-spatial-interface-bounds.md) gives the original R1600 caps at $X=3.5,4$ a complete disk $a^2+b^2\le .332^2$ of fixed-metric embedded realizations. A full-amplitude phase rotation reaches the required diagonal mirror with a nonplanar rim. The original cosine family's $X=4$ true normal has pointwise width $<.002790$ over all amplitudes. A fixed ratio bound converts any admissible whole-cap scalar residual $\eta\le .002$ to a true conormal error $<3.32\eta$. Three material marks exclude the old quarter-antisymmetric-height seam on all four original terminal caps. [Sources and inward developments](notes/2026-12-10-r1610-finite-polar-height-disks-and-free-waist-data.md). Full annular matching and the joined sphere's tube remain open.
-
-- [R1611](results/R1611-an-initial-material-shortcut-for-the-opposite-ruled-strip.md) excludes a rear straight strip parallel to the true front rulings on the frozen broad R1607 metric, even with three entries within 1 ppm and arbitrary connecting annuli. Two rear centers require a terminal chord $>2.83005$, while their transported material path has length $<2.77496$. [Independent and freely moving rear walls](notes/2026-12-10-r1611-transported-rulings-and-an-initial-material-path.md) retain a full-metric construction problem.
-
-- [R1612](results/R1612-the-finite-upper-cap-exceeds-the-whole-surface-curvature-budget.md) proves that the R1599 upper terminal disk forces $|II(E,E)|>1.09946$ on the first material collar of the R1594 metric. The endpoint violates the reach required by the initial whole diameter. [Directed finite fields and spatial waist trials](notes/2026-12-10-r1612-polar-type-change-and-space-waists.md).
-
-- [R1613](results/R1613-turning-the-waist-while-preserving-the-tube-and-the-angular-metric.md) allows the real waist and both exact polar principal frames of R1600 to turn all the way to a diagonal mirror. The full tube, displacement, image change, three open isometric pieces, pointwise angular speed, transverse ring energy and zero shear circulation coexist, even with a noncircular waist of constant shape. [Positions and physical marks](notes/2026-12-10-r1613-moving-four-physical-waist-chords.md) reveal large Gram error in the two remaining pointwise equations when the waist is forced to move.
-
-## R1614 — the true horizontal polar disk and its reach
-
-[R1614](results/R1614-the-true-horizontal-dihedral-polar-disk-has-reach-greater-than-05509.md) bounds both principal curvatures of the true horizontal R1600 polar disk at $X=4$ by $1.815053$ and proves its reach greater than $.5509$, including its boundary. All true strictly convex realizations of the same full cap metric attain their maximum curvature sum on the rim. [Certified boxes and moving-cap developments](notes/2026-12-10-r1614-polar-trace-and-physical-cap-reach.md) leave the nonzero boundary data and the two full-metric annuli open.
-
-- [R1615](results/R1615-two-angular-kernels-with-a-macroscopic-quarter-shift-and-a-tube-test.md) tunes the second and any one higher quarter-antisymmetric mode on a smooth closed meridian. For modes 2 and 6 the actual embedded movie has the macro chord, fixed angular entry and an isometric central belt, but narrow layers lose the tube. [Full smooth designs and five fixed-state refinements](notes/2026-12-10-r1615-one-shared-meridian-and-two-angular-seeds.md) still miss the full Gram and thickness requirements.
-
-- [R1616](results/R1616-free-polar-disks-with-a-certified-curvature-budget.md) constructs independently movable exact polar disks of freely prescribed analytic shape with uniform finite curvature and disjoint signed tubes on the R1594 metric. The material and image witnesses hold for any terminal completion. [Computed finite rings and remaining meridian lengths](notes/2026-12-10-r1616-free-polar-disks-through-the-second-drop.md) locate the unresolved joining error.
-
-## R1618 — complete polar-cap reach and exterior supports
-
-[R1618](results/R1618-the-complete-cosine-polar-cap-movie-has-reach-greater-than-04081.md) proves individual whole-disk reach $>.4081$ throughout the true $X=4$ cosine cap movie, $>.3488$ on the entire two-parameter disk and $>.3908$ on its full-amplitude rotation to a nonplanar diagonal rim. [Physical bounds on both offset supports](notes/2026-12-10-r1618-true-polar-affine-supports-and-offsets.md) give all-time one-sided tests for exterior annulus points. Matching a connected exterior at the fixed full metric and checking its own curvature and remaining global contacts are open.
-
-- [R1619](results/R1619-exact-area-between-every-two-latitudes-on-a-thick-closed-movie.md) preserves the exact area between every two latitudes, pointwise angular speed, zero shear circulation, three open isometric pieces, full tube and material chord on R1600. The previous energy prescription gives a strict total area excess. [Physical positions with measured two-jets](notes/2026-12-10-r1619-true-rim-and-physical-position-fields.md) fit the cap rim closely but still miss the interior Gram test.
-
-- [R1617](results/R1617-the-broad-quarter-screw-torus-has-a-uniform-focal-radius.md) proves that both principal curvatures of the complete broad R1607 torus stay below $3.345000000001$ in magnitude at every time. Its true initial diameter is below $2.974994684$, so its uniform focal radius exceeds $.100488D_0$ and the same four material marks move more than $.20827D_0$. [The two actual normal endpoints and full-metric ring trials](notes/2026-12-10-r1617-focal-radius-and-material-ring-development.md) leave global normal injectivity and two fixed Gram entries open.
-
-- [R1623](results/R1623-a-spectral-balance-and-a-minimum-travel-length-for-the-short-waist.md) excludes a monotone transition to a round intrinsic polar cap by s=.023 on R1383's short belt via a full angular balance, without assuming spatial symmetry of the cap. [Free whole-disk positions](notes/2026-12-10-r1623-global-polar-position-fields.md) on R1600 improve the terminal wall error to about .00112, not ppm.
-
-- [R1622](results/R1622-finite-work-transmitted-by-the-true-polar-disks-and-their-adjoining-thick-collar.md) bounds the finite boundary work of any two true R1600 caps at $X=4$ by $.0047|\Delta(a,b)|^2<W<1.51|\Delta(a,b)|^2$. The target reach forces positive projection of any attached true annulus to $x=3.375$, so the same finite work increases on moving towards the waist. [The complete inner-latitude tests](notes/2026-12-10-r1622-finite-polar-work-and-inner-latitude-tests.md) isolate the R1619 equation error just inside $x=4$. Changing to $x=3.5$ and resolving the full nonlinear disk still leaves a nonzero normal mismatch with each changed Cartesian annulus.
-
-- [R1620](results/R1620-a-cone-entry-obstruction-to-the-pole-stroke-on-the-matched-sphere.md) requires a pole-relative entrance vector larger than $1.02577746$ on average at the two inner circles of the first flat cone of R1594, if both angular normal curvatures are everywhere nonzero and the terminal pole stroke is $4.71$. All six measured R1616 terminal registrations miss this full-width condition by more than $.06696$ even after continuous angular quadrature. [Coupled shape and generator calculations](notes/2026-12-10-r1620-physical-cone-entrances-and-waist-normals.md) retain the separate diagnostic bounds. Changed entry data and a genuinely glancing first cone remain open.
-
-## R1621 — an unlabelled separation of the two whole broad-torus images
-
-[The actual terminal pair](results/R1621-a-positive-unlabelled-hausdorff-separation-on-the-full-broad-quarter-screw-stroke.md) gives $D_1>3.460967786610$. Against $D_0<2.974994683792$ this forces an unlabelled Hausdorff discrepancy above $.08167D_0$ over the full Euclidean group. [Original endpoint and material-ring calculations](notes/2026-12-10-r1621-broad-image-separation-and-closed-ring-clocks.md) retain the outstanding global normal and fixed-metric tests.
-
-- [R1624](results/R1624-a-finite-isometric-fold-on-the-matched-spheres-full-first-conical-annulus.md) starts at the actual R1594 rotational first cone and bends its entire annulus isometrically through two planar windows. It has an embedded signed normal tube through $1.174$ at every time, full-Euclidean material displacement $>.55$ relative to the initial cone, and a noncongruent image. [The finite cylindrical folds and directed length root](notes/2026-12-10-r1624-two-physical-glancing-windows.md) leave a true attachment on each side and the whole-sphere material threshold open.
-
-- [R1626](results/R1626-a-full-fourier-neighborhood-of-isometric-polar-caps-at-the-inner-latitude.md) gives genuine isometric disks on the entire R1600 cap $x\ge3.5$ for an explicit neighborhood of smooth Fourier boundary heights. All nine original higher-mode traces and their convex interpolations belong to it. [Whole-disk feedback and independent spatial development](notes/2026-12-10-r1626-whole-polar-cap-dirichlet-response.md) give a best sampled Cartesian band Gram error of $.00092112$, with a directly recomputed numerical normal gap of $4.06\times10^{-7}$. Six independent radial-band trials miss the spatial metric after development, with terminal Gram error at least $.030816$.
-
-- [R1627](results/R1627-the-entire-strong-waist-needs-delayed-curvature-recovery-even-with-a-free-pole.md) requires delayed curvature recovery on the complete R1383 long waist, even for a free regular pole. A circular realization of the excluded metric has a full .44 tube. [Entire polar fields and two-axis developments](notes/2026-12-10-r1627-static-stresses-and-whole-position-fields.md) miss the same-metric test and high-amplitude closure.
-
-## R1625 — the full broad torus has a uniform two-sided normal tube
-
-[The complete quarter-screw torus](results/R1625-the-full-broad-quarter-screw-torus-has-a-uniform-two-sided-reach.md) is embedded at every time and has reach at least $.2985>.100336D_0$. The two oriented terminal windings and all opposite-normal contact rectangles certify global injectivity. The same material movie has four-label discrepancy $>.20827D_0$, unlabelled image discrepancy $>.08167D_0$ and a fixed meridian speed. [Physical developments of the full metric](notes/2026-12-10-r1625-complete-normal-layers-and-whole-harmonic-coordinates.md) retain the remaining two Gram conditions.
-
-- [R1628](results/R1628-exact-material-area-form-on-the-thick-broad-quarter-screw.md) proves that **every** registration of the original broad endpoints has common-metric spectral error $>.0035$. A corrected closed torus movie has the exact pointwise area form, all-time reach $>.1D_0$, marked motion $>.20827D_0$ and image separation $>.08167D_0$. [Center curve changes and signed variation](notes/2026-12-10-r1628-physical-areas-and-directed-variation.md) leave the two remaining strain components uncontrolled.
-
-[R1629](results/R1629-two-curvature-constraints-at-an-open-glancing-sector-of-the-matched-sphere.md) shows that a one-sided $C^{3,\alpha}$ extension, $\alpha>1/2$, of the broad R1624 inner plane arc must exceed curvature $1.3$ by $r=1.241$. The unbent outer arc cannot enter the second negative-curvature drop in this class. [Whole physical polar disks and oblique ruling lines](notes/2026-12-10-r1629-whole-polar-disks-and-moving-rulings.md) give narrower inner sectors and moving outer folds, with the common-metric attachments still open.
-
-- [R1632](results/R1632-a-conformal-gap-on-the-thick-torus-with-any-material-registration.md) excludes every registration and pointwise conformal change of the two broad endpoint metrics, including the R1628 correction. Three [closed-form energy estimates](notes/2026-12-10-r1632-whole-surface-energy-bounds-from-closed-forms.md) force a common spectral error $>.025709$. A new realization must change at least one conformal class.
-
-- [R1630](results/R1630-a-full-adjacent-reflection-bending-of-the-true-polar-caps-across-their-silhouette.md) gives a finite exact isometric deformation of the true R1600 cap $x\ge2$, including its rim, from the initial cap to its quarter-shifted endpoint. The half-stroke has a noncongruent image with a spatial diagonal mirror. The marked endpoint displacement exceeds $.36770560$ on the original rim. [The two convex completions and seven-phase Cartesian cap data](notes/2026-12-10-r1630-full-physical-cap-cones-and-radial-traces.md) include a sampled terminal cap Gram defect below $4.65\times10^{-9}$ at this cut. The equatorial belt, its two attachments, the whole tube and same-sphere refinement remain open.
-
-- [R1637](results/R1637-a-returning-characteristic-forbids-any-C2-extension-of-the-moving-front.md) rules out **any** local $C^2$ isometric continuation of the prescribed broad R1607 front through the original lower edge at some $3/4<h<7/8$. The [strict sign check](notes/2026-12-10-r1637-directed-tangency-and-changed-front-developments.md) produces a returning characteristic at $q=31/25$. The opposite side is free. A changed strip motion or changed transition metric is needed.
-
-- [R1631](results/R1631-strict-meridian-bending-and-the-two-quarter-screw-periods.md) preserves the full reach and both macroscopic discrepancies on a true strictly turning perturbation. Its fixed-metric Gauss equation eliminates one shape entry everywhere, and two scalar holonomy conditions close an exact periodic quarter-screw development. [The actual two-mirror boundary and compliant eight-mark inputs](notes/2026-12-10-r1631-strict-meridians-and-two-actual-mirror-clocks.md) attain sampled marked ratios above .225 after closing both seams but miss the full Gram and tube tests.
-
-- [R1633](results/R1633-the-full-pole-chord-on-every-thick-isometric-realization-of-the-matched-sphere.md) bounds the two-pole chord of every exact R1594 embedding with reach $\ge .1D_0$ by $2.276\le d<9.998$, giving $|d-d_0|<4.51<.4D_0$. The full Gauss map and an angular flux apply to arbitrary polar disks and all glancing windows. The prescribed $4.71$ stroke is excluded. A different material witness or physical input is needed.
-
-- [R1634](results/R1634-two-principal-meridian-tests-on-the-whole-entrance-to-the-deep-cap.md) requires $|b|<.25$ somewhere on an axial ray and $|b|>1.084$ somewhere on a diagonal for symmetric completions through the tested tangent ranges at $x=2$. [Fixed and jointly designed spatial bands](notes/2026-12-10-r1634-signed-turns-and-physical-two-jet-joins.md) miss the common-metric tolerance, including a two-state redesign with sampled Gram error $.0003801$.
-
-- [R1635](results/R1635-a-whole-sphere-weak-radial-equation-and-a-shared-finite-clock.md) gives a first-derivative weak equation on the complete fixed R1600 sphere, solves its constant exactly and retains both real endpoints through a shared temporal clock. Dense tests with uniform spatial and temporal compactness suffice for an exact global embedding. The [two whole-sphere budgets](notes/2026-12-10-r1635-whole-sphere-radial-tests-and-joint-clock.md) retain all 28 strong and 14 joint-clock stages. The fine reflected terminal Gram is $.03449$ in the strong test. Neither computation gives a fixed-metric connection.
-
-- [R1636](results/R1636-the-full-two-mirror-metric-from-signed-gaussian-area.md) recovers the entire marked metric from one rectangular modulus, the total area and the signed Gaussian curvature measure. Its Fourier tail gives a global Gram bound. A real mirror point allows physical variation of the modulus throughout the selected branch. [The whole-shape tests](notes/2026-12-10-r1636-gaussian-area-on-the-entire-marked-torus.md) change the measured modulus and area, with terminal Gram errors still above $.60$.
-
-- [R1638](results/R1638-a-thick-bent-plate-with-two-developable-faces-and-six-material-marks.md) gives a bent plate with two entire isometric faces and isometric ends. Two explicit side choices fail a path-length or curvature-sign condition. A modified wide saddle side has $D_0<9.95$, reach $\ge.999$, six-label motion $>2$ and image discrepancy $>.42$. A common metric on the two side strips is still open.
-
-- [R1639](results/R1639-a-closed-conformal-radius-path-and-the-true-free-waist-of-the-dihedral-sphere.md) gives a conformal-radius movie retaining both real dihedral endpoints, the marked stroke and a changed image; the full Gram difference and the free waist's fourth meridional derivative are explicit. [Calculations](notes/2026-12-10-r1639-global-green-maps-and-the-physical-waist.md).
-
-- [R1640](results/R1640-one-marked-conformal-class-for-the-whole-broad-torus-motion.md) changes the spatial centerline and gives a closed embedded motion in **one marked conformal class** with total area fixed, material motion $>.411D_0$ and unmarked separation $>.0186D_0$. [All-time integral and chart checks](notes/2026-12-10-r1640-continuous-energy-level-and-material-harmonic-charts.md) leave the quantitative reach and pointwise scalar open. The unchanged ramp law with only this center correction cannot preserve the full metric.
-
-- [R1641](results/R1641-six-mirror-orbits-for-a-full-orthogonal-material-witness.md) reduces the strongest two-mirror weighted full-orthogonal material lower witness to six orbits, and to two under coordinate-product ordering. [The three original material comparisons and four new analytic full-movie co-designs](notes/2026-12-10-r1641-original-and-analytic-mirror-material-orbits.md) separate sampled macroscopic motion from the remaining metric and tube constraints.
-
-- [R1642](results/R1642-two-intrinsic-edge-signatures-recover-the-broad-torus.md) recovers the actual broad center curvature, ramp lengths, radii and turning multiplier from the intrinsic metric at the two front edges, allowing continuous changes of registration. [Full physical and eight-control tests](notes/2026-12-10-r1642-full-space-and-curvature-continuations.md) miss common $g$. Changing the ramp law or releasing the straight face remains possible.
-
-- [R1646](results/R1646-a-narrow-speed-and-area-enclosure-for-the-common-conformal-motion.md) encloses R1640's actual common-conformal center correction in $.1h+[-.006,.0045]$ with area scale above $.9979$. [Full time and spatial integrals](notes/2026-12-10-r1646-integrated-spatial-affine-enclosures.md) lift the marked and unmarked bounds to $.4718D_0$ and $.0789D_0$ and reduce the tube test to unscaled radius $.29814$.
-
-- [R1645](results/R1645-a-true-isometric-saddle-collar-across-a-moving-zero-of-the-bent-plate.md) constructs a true isometric saddle collar through a moving longitudinal curvature zero. The [whole-edge extension](results/R1645-four-whole-longitudinal-saddle-strips-on-the-thick-plate.md) covers all four $8.8$-long edges on fixed widths $0<w\le1$, with $D_0<9.96$, all-time reach $>.998$, six-mark motion $>2$ and image change $>.41$. The intervening returns still need the full metric. The [scalar side equations and full offset criterion](results/R1645-a-scalar-return-and-normal-offset-test-for-the-complete-plate.md) allow a variable transverse profile.
-
-- [R1650](results/R1650-two-opposite-isometric-folds-from-one-flat-circular-collar.md) attaches two opposite isometric folds inside a whole flat circle. A free smooth function moves their shared characteristic while both rotational sectors stay fixed. The compact disk with asymmetric backing has $D_0<4.15$, reach $\ge.52$ and positive image change. The second disk and large motion remain open.
-
-- [R1643](results/R1643-the-deep-polar-caps-constrain-the-diameter-of-every-redesigned-waist.md) rules out any redesigned waist keeping the original reflected R1600 polar disks with initial outward shift $d\ge .20$. The [eight joint solves](notes/2026-12-10-r1643-complete-riser-designs-and-frozen-initial-checks.md) fix eight new initial shapes. True cap radii paired with certified band curvature exclude five. Word 6 still misses the metric.
-
-- [R1659](results/R1659-the-two-facing-geodesics-and-the-depth-of-a-double-backing.md) forces a short intrinsic path between facing tangents with equal normals below four reaches of separation. Together with the far internal balls it excludes every backing height for the aligned double-fold two-chord witness, including the diameter equality case.
-
-- [R1647](results/R1647-the-global-polar-dual-bending-operator-and-a-thick-sphere-with-compatible-modes.md) gives the global polar-dual bending operator on the actual R1600 sphere and a separate thick analytic reference sphere with a nonrigid mode and compatible formal corrections. [Complete calculations](notes/2026-12-10-r1647-polar-dual-fields-on-the-actual-dihedral-sphere.md).
-
-- [R1664](results/R1664-two-short-straight-rays-exclude-a-single-moving-throat.md) transfers two incoming geodesic directions across a length factor $1.000003$. The straight rays of the single sliding throat at $V\in(.477,.479)$ exclude every closure of reach $.266$ at the stated quarter-turn, even with a handle.
-
-- [R1653](results/R1653-the-explicit-saddle-disk-and-the-first-possible-closing-latitude.md) proves reach at least $.52$ for the whole R1650 disk at width $.09$. A thick completion with $D_0<4.15$ needs two opposite elliptic components. In a radial filling the first positive curvature lies beyond $.502$ and the marked witness must lie beyond $.716$.
-
-- [R1649](results/R1649-finiteness-in-every-affine-plane-of-second-forms-on-any-closed-surface.md) proves finiteness of the realized smooth second forms of any given closed metric in an arbitrary affine plane, at most four on the sphere. At spatial $C^2$ it proves boundedness in any finite dimensional linear space. Higher dimensional paths remain open.
-
-- [R1656](results/R1656-opposite-fans-through-a-simultaneous-geodesic-neck-and-first-contact.md) continues opposite isometric fans through simultaneous contact at a geodesic waist. Two such annuli with one fixed exterior give a connected two-boundary movie with $D_0\le2.92$, marked motion $>.604$ and positive image change. The aligned closed completion fails the diameter and reach test. Retain the individual post-contact annulus.
-
-- [R1663](results/R1663-three-isometric-frames-on-one-Cayley-line-force-a-rigid-motion.md) proves that three exact closed isometric frames with relative rotations $Q(Z)$ and $Q(cZ)$, for a spatially constant $c\ne0,1$, differ by rigid motions. The proof also gives rigidity for one constant-angle pair below $\pi$ and five equal-metric samples of a single temporal position harmonic.
-
-- [R1657](results/R1657-an-exact-two-fan-interaction-and-a-wide-opening-after-contact.md) continues the R1650 interactions to arbitrary prescribed finite angular depth by choosing a fixed decreasing-radius metric. The asymmetric compact disk has $D_0<4.15$, reach $\ge .52$, genuine image change and projected aperture radius $.846$ to $.852$. The cap and full stroke remain open.
-
-- [R1665](results/R1665-a-pointwise-area-preserving-movie-and-a-forced-image-excursion.md) preserves the entire material area form, enclosed volume and integrated mean curvature during a thick macroscopic R1600 movie with arbitrarily small positive image excursion. The fixed-metric problem on the two intervening annuli has a strictly positive image-excursion or upper-stretch threshold. [Full-shell trials](notes/2026-12-10-r1665-full-shell-arclength-and-dual-designs.md).
-
-- [R1658](results/R1658-a-large-moving-nearly-circular-rim-still-cannot-hide-the-stroke.md) bounds every label on a disk inside a moving nearly horizontal circular rim of radius from one up to strictly below $\sqrt3$ reaches. This excludes arbitrary caps on the smaller R1657 inputs under whole length comparison, without assuming a graph.
-
-- [R1644](results/R1644-the-entire-marked-conformal-broad-torus-has-the-required-normal-tube.md) proves the full two-sided reach $\ge.29814\lambda(h)>.29751>.1D_0$ on the complete R1640 movie. Both normal layers and both focal inequalities are certified over the entire R1646 speed strip. The same closed movie has equal total area, one marked conformal class, material motion $>.411D_0$ and image separation $>.0186D_0$.
-
-- [R1652](results/R1652-a-metric-gap-with-equal-area-and-identical-marked-conformal-class.md) proves a common spectral error $>.067035$ at the actual equal-area endpoints of R1640 for arbitrary registrations, even though all marked conformal data agree. [Whole power integrals](notes/2026-12-10-r1652-independent-speed-and-complementary-energy-pairs.md). Change an endpoint image or the scaling prescription.
-
-- [R1654](results/R1654-all-eight-frozen-spline-waists-fail-the-initial-reach.md) excludes all three outstanding R1643 fixed waists by actual initial curvature and diameter. Words 0 and 1 fail even with both caps removed if the opposed band points remain. [Physical tests](notes/2026-12-10-r1654-fixed-point-tests-on-the-three-remaining-spline-bands.md).
-
-- [R1655](results/R1655-the-two-moving-folds-must-interact-before-the-material-target.md) bounds separate fronts with the R1650 backing. A surviving rotational sector forces turn $<1.34$, and one-sided factor $1.01$ on $r^2 k$ gives depth $<.646$ and insufficient stroke up to the fronts, including nonradial fronts under the stated speed hypothesis.
-
-- [R1661](results/R1661-four-moving-marks-on-a-single-circular-disk-and-a-deep-backing.md) reduces four alternating marks on one radial disk to a static filling and two chord tests. The independent lower bend gives depth above $1.465$ at whole diameter below $2.58$. [Four-sector experiments](notes/2026-12-10-r1661-four-saddle-sectors.md) reach the mark heights on samples. The cap and all-pair tests remain open.
-
-- [R1666](results/R1666-a-shallow-floor-forces-positive-curvature-inside-each-sliding-low-sector.md) forces a true elliptic point within $.06$ of each low entrance arc over a shallow floor. Angular sign propagation excludes every radial extension of the stated four-sector traces. A nonradial common cap would require both signs in the specified sense even without retaining spatial symmetry.
-
-- [R1670](results/R1670-four-short-rays-and-the-cost-of-four-simultaneous-tangent-planes.md) excludes every closure of a four-ray aperture at $2.20\le a/\rho\le2.255$ with the specified alternating far directions and positions, independently of floor depth or metric symmetry. The key is simultaneous separation of four entire geodesic disks.
-
-- [R1672](results/R1672-the-two-far-normal-balls-and-an-oblique-geodesic-projection.md) forces intrinsic distance above $4.53\rho$ after two arbitrary meridian continuations of length $.75\rho$ to $1.04\rho$ under the far-mark assumptions. It uses the two original empty balls and the actual transverse geodesic displacement.
-
-- [R1669](results/R1669-an-angular-integral-forces-a-wide-collar-before-a-radial-cap-can-turn-elliptic.md) uses the second angular moments to delay positive curvature by $1.06\rho$ under explicit rim bounds. On the next $1.22\rho$ of a radial filling, angular separation $\pi/2.9$ forces a chord of at least $2\rho$. [Shorter entrance](notes/2026-12-10-r1669-rim-moments-and-the-short-entrance.md).
-
-- [R1673](results/R1673-four-continued-rays-separated-by-their-whole-tangent-disks.md) excludes four continued rays at radial distance up to $2.375$ reaches if length $1.03$ gives adjacent intrinsic distances at least $4.422$. This covers the $.421<V<.422$ four-sector trace ranges even at reach $.2505$ by a weaker distance threshold, for arbitrary closures.
-
-- [R1668](results/R1668-spherical-patches-and-harmonic-area-moments-on-the-full-marked-torus.md) changes the R1640 mother by four spherical patches while retaining the marked conformal class, fixed area, reach $>.1D$, material motion $>.45D$ and image separation $>.07D$. The patches give explicit controls for every finite compatible set of area moments and for the complete folded density on one frequency sublattice. Each fixed finite sufficiently high longitudinal block can be matched exactly to its initial values throughout the stroke.
-
-- [R1667](results/R1667-a-local-minimum-of-marked-area-preserving-stretch-is-an-isometry.md) proves that every smooth local minimum of marked stretch at fixed material area is fully isometric. Under the matching and normal-contact hypotheses, a nonisometric stationary state has a negative stress direction, and a regular positive peak over the R1665 movie can be lowered while retaining the three hard pieces, tube, volume and integrated mean curvature. Attainment and uniform decay remain open. [Physical tests](notes/2026-12-10-r1667-dirichlet-energy-in-physical-area-coordinates.md).
-
-- [R1674](results/R1674-the-radial-derivative-must-exceed-one.md) forces $r_v>1$ by distance $.15r_0$ from either measured rim under explicit moment bounds. A positive independent scale keeps the characteristic equations regular there. [Steering and continuation trials](notes/2026-12-10-r1674-steered-fans-and-unit-speed.md) still fail the full cap test.
-
-- [R1671](results/R1671-a-scalar-material-area-test-for-a-conformally-developed-radial-sphere.md) reduces the complete Gram tensor of the radial conformal development to one material area equation under the finite-critical-set or analytic hypotheses. A Morse estimate bounds the full strain from the scalar error when the candidate has uniform derivative and critical-point controls. Two seven-phase developments still have moving strain, and 105 independent two-ended mode pairs lack sufficient focal and material scales. [Inputs and checks](notes/2026-12-10-r1671-physical-area-and-two-ended-carriers.md).
-
-- [R1648](results/R1648-the-two-end-arcs-already-exclude-the-wide-initial-plate.md) excludes any intermediate side with the two broad end arcs at separation $\ge8.7998$ under length factor $1.0001$ from the wide initial plate. This includes the slightly curved clock and thin saddle changes. [Full side fits](notes/2026-12-10-r1648-actual-plate-sides-on-two-through-seven-poses.md) vary the initial strip as well.
-
-- [R1675](results/R1675-four-steered-normal-sections-exclude-the-short-straight-entrance.md) excludes every closure of the shorter four-axis entrance for $2.375\le a\le2.430$ at transverse angles $.810$ to $.815$ and the stated far frames. Steering the four geodesics into their normal sections and using four opposite-side balls together resolves the alternating case. [Tests](notes/2026-12-10-r1675-steered-sections-and-oriented-normal-tests.md).
-
-- [R1676](results/R1676-single-circle-rigidity-from-finite-angular-height.md) proves rotational rigidity from one registered circular first jet if just the vertical height has locally finite angular bandwidth. It propagates across arbitrarily degenerate stationary radii. On a two-pole rotational metric any finite height or half squared distance of top order $j\ge2$ requires $\sup(r_s^2+r r_{ss})\ge j^2$, including complex phases.
-
-- [R1677](results/R1677-unequal-sectors-at-one-aperture-and-the-cost-of-radial-drift.md) allows unequal heights and radii in a common single-disk swap, with a smaller exterior and a directional upper bound on every compensated displacement. [Physical tests](notes/2026-12-10-r1677-unequal-apertures.md) steer the two sides separately and continue through unit radial derivative.
-
-- [R1679](results/R1679-a-horizontal-crossing-that-no-deep-inward-collar-can-make.md) excludes radial disks and nonseparating continuations under two tests on arbitrary asymmetric entrances, independent of the pole or backing. A separated filling needs an early focal point or a short geodesic perpendicular to the entrance at both ends.
-
-- [R1678](results/R1678-a-thick-high-mode-sphere-and-a-macroscopic-four-frequency-motion.md) constructs one thick closed rotational mother with infinitely many actual angular bending fields of prescribed sparse growth and meridional parities. An unequal pair gives one finite movie with material displacement $.664$, $D_0<3.28$, full reach $.329$, noncongruent images and fixed volume. All three full-metric errors in that movie have only angular orders $4,m-2,m+2,2m$. Eliminating these remaining orders on one physical input is open. [Two finite low-mode designs and their complete budgets](notes/2026-12-10-r1678-two-inverse-modal-shoulders.md).
-
-- [R1680](results/R1680-two-shared-meridian-controls-for-independent-phases.md) realizes an arbitrarily prescribed finite order of the full closed metric equations for independent, unequal modal phases. Two common meridian controls cancel the two real resonances for every phase before angular locking. The radial action identifies the first relative-phase coupling. [Full two-kernel nonlinear checks](notes/2026-12-10-r1680-two-global-kernels-and-the-finite-coupled-gram.md) used two independently matched thick meridians: at main amplitude $.05$ the quadratic correction lowered the largest tested Gram error to $.000740$–$.000752$, while at $.332$ it remained above $.28$.
-
-- [R1684](results/R1684-two-period-tests-for-angular-heights-and-radial-potentials-on-a-torus.md) proves that on a twisted rotational torus with $r_s^2+r r_{ss}<j^2$ any finite nonradial height or half squared distance of top order $j$ needs two or more positive harmonics and a winding helical leading term. A single travelling mode fails even with unrestricted horizontal coordinates.
-
-- [R1681](results/R1681-the-full-ambient-conformal-orbit-of-the-marked-broad-torus.md) represents the full inverse area half-density of every ambient conformal representative of the marked broad torus by one of five physical columns with a null coefficient. It gives an arbitrary-registration distortion test, exact signed normal-chord transport, and whole-stroke realization of three non-small harmonic area moments. [Four physical tests](notes/2026-12-10-r1681-ambient-conformal-orbit-trials.md) retain macroscopic material displacement; full Gram error remains at least $.56$ across those examples.
-- [R1682](results/R1682-the-broad-endpoint-images-remain-distinct-throughout-their-conformal-orbits.md) separates the two broad endpoint images under independent ambient conformal maps. The directed Willmore gap exceeds $1.22212$. Equal area and the reach bound give a uniform positive normalized image gap. The [three physical trials](notes/2026-12-10-r1682-endpoint-curvature-and-hard-material-walls.md) retain macroscopic material motion and miss the full Gram target.
-
-- [R1683](results/R1683-four-far-marks-without-any-assumptions-on-the-intervening-rays.md) uses only four far marks, the two metric radii and meridian length to exclude a radial continuation for apertures up to 3.80 reaches. A bounded-control calculation covers every intervening geodesic and both transverse frame directions.
-
-- [R1685](results/R1685-a-closest-point-obstruction-to-closing-a-moving-annulus-in-any-genus.md) rules out **all** closures of a quarter-turn annulus under explicit entrance bounds, including a one-part-per-million metric error and nonseparating placement in any genus. The closest material labels give a forbidden boundary degree. [Angular measurements](notes/2026-12-10-r1685-contact-intervals.md).
-
-- [R1687](results/R1687-a-real-periodic-equation-for-mixed-travelling-modes-on-rotational-tori.md) removes the helical exception for $U=\max(r_s^2+r r_{ss})\le3$. Every finite angular height or half squared distance then has degree at most one on a twisted torus. This applies to all realizations of the metric of any torus of revolution with convex meridian and the required reach.
-
-- [R1688](results/R1688-a-support-plane-and-a-sharp-height-defect-on-both-parts-of-a-closed-torus.md) proves material rigidity for spatial $C^2$ embeddings of the metric of a torus of revolution with positive-curvature convex meridian, allowing arbitrarily degenerate transitions at the two horizontal tangencies. The supporting seams fix the outer annulus. An averaged height defect fixes the whole inner annulus, including twist, without any spectral assumption.
-
-- [R1694](results/R1694-two-registered-rings-prevent-a-twenty-percent-stroke-at-finite-accuracy.md) rules out a $.2D_0$ stroke in any registered annulus of revolution with nondecreasing radial derivative, monotone height and radius at least $.1D_0$. Keeping the two material rings fixed and just the two squared speeds below $1+2.1\cdot10^{-6}$ times their initial values forces displacement below $.198D_0$ everywhere.
-
-- [R1696](results/R1696-one-sign-meridional-curvature-fixes-a-negative-annulus-from-a-planar-circle.md) fixes an entire radial negative annulus from one inward planar circle if $r^3r_{ss}$ increases near the rim and the meridional normal curvature has one weak sign there. A continuous inverse to a Codazzi coordinate and an angular $H^{-1}$ energy allow zeros of that curvature and infinitely flat starts. No condition is imposed at the other circle.
-
-- [R1697](results/R1697-a-second-planar-circle-forces-full-rotation-through-a-radial-saddle.md) removes the sign assumption of R1696 when a second planar circle is present, or merely one parallel with identically zero mixed form. A truncated two-point maximum fixes the initial sign. With the stated onset this forces equal heights and zero twist for all embedded two-band rotational tori at spatial $C^2$.
-
-- [R1698](results/R1698-angular-rational-functions-on-a-closed-rotational-metric-cannot-carry-a-moving-complex-pole.md) reduces angular rationality on a real analytic two-pole rotational metric to finite angular bandwidth for a height, half squared distance or the whole second form. A moving pole obeys the same complex geodesic equation in both problems. The second form case forces rotation.
-
-- [R1700](results/R1700-one-first-harmonic-height-determines-a-closed-rotational-sphere.md) closes the first-harmonic case on embedded spheres with $|r_s|<1$ between poles. Normalizing adjacent parallels recovers a circle even at a degenerate stationary radius. If also $\sup(r_s^2+r r_{ss})<4$, any one finite height forces actual rotation, as does a rational height under R1698.
-
-- [R1702](results/R1702-two-reflected-enneper-caps-need-a-flat-mirror-point-or-smaller-material-motion.md) shows that the two reflected Enneper caps require a flat mirror point before any positive shoulder curvature, or every compensated two-cap mark stays below $.194D_0$ in the stated radial registration. Integrated Codazzi forces a later two-ray support comparison. This also closes the former $.54$ ordinary-turn proposal of R1496.
-
-- [R1690](results/R1690-a-single-thick-sphere-with-a-global-complementary-strain-inverse.md) proves a global linear inverse on the four-condition complementary range of one thick rotational sphere with two exact angular kernels. An odd-denominator optical action gives high-mode separation of order $j/\log j$. A separate Diophantine input admits exact return conjugacy after an optical control. Nonlinear fixed-metric continuation remains open. The eightfold-cell Cartesian fits and all their source identities are recorded with the result.
-
-- [R1692](results/R1692-the-complete-meridian-chain-for-the-first-phase-coupling.md) gives the explicit full Cartesian Green chain and scalar projection for the first possible relative-phase resonance. The matched 2/38 numerical returns do not resolve its sign. Both finite counterphase loops miss the full metric and focal margin.
-
-- [R1705](results/R1705-finite-angular-curvature-on-every-twisted-torus-and-between-two-registered-circles.md) forces rotation from finite angular mixed and circumferential curvature on any twisted rotational torus and between two registered end circles. At the lower surviving frequency a geodesic change of variables contradicts the twisted period.
-
-- [R1707](results/R1707-a-nonrotational-polar-disk-entering-a-full-cone-with-independently-bendable-windows.md) constructs a regular nonrotational polar disk, a full flat cone and arbitrarily prescribed cylindrical bends in all its tangent windows. For three windows the cone width can approach .8 of the developed inner radius.
-
-- [R1709](results/R1709-three-moving-arms-of-a-polar-disk-with-a-common-metric-and-a-full-signed-tube.md) gives three moving arms on the true polar disk with initial diameter below 2.75, full registered motion above .645, image change above .16, signed tube through .285 and one exact metric for the whole clock. The slant cuts carry explicit two-jets.
-
-- [R1686](results/R1686-shorter-phase-intervals-and-two-label-support.md) treats clocks shorter than a quarter turn with a four-mark displacement witness and an obstruction from two marked geodesics and a full interval of available phases. See [measurements](notes/2026-12-11-r1686-short-clocks-and-pair-coverage.md).
-
-- [R1689](results/R1689-local-degree-at-a-flat-circular-end-and-the-curvature-cost-of-skew-axes.md) counts the sheets of the Gauss map at a planar circular end without a leading Taylor coefficient. A strictly negative transmission annulus must be one-sided at each end. With varying curvature, overlapping caps of skew axes add a quantitative positive-curvature cost.
-
-- [R1691](results/R1691-quadratic-bounds-for-the-rotation-axes-and-centres-of-a-skew-transmission.md) bounds axis tilt and lateral shift quadratically in the frame and curvature errors, without imposing the relative pose of the two ends. The stated .036 neighbourhood gives full material displacement below .191 of the initial diameter.
-
-- [R1699](results/R1699-entropy-across-overturned-levels-of-a-negative-annulus.md) proves full rotation for a negative annulus with oscillatory curvature scale and the stated growth bounds. A change of primitive controls the angular drift even when the level curves fold back over a meridian.
-
-- [R1701](results/R1701-removing-the-second-form-hypothesis-by-estimating-the-extent-of-each-level.md) removes the second-form growth assumption of R1699 for exponents through $\sqrt5/2$ by estimating how far the early levels of the potential reach and how closely the spherical trajectories follow their chords.
-
-- [R1703](results/R1703-a-true-annular-transition-from-alternating-saddles-to-one-elliptic-side.md) constructs an analytic annulus through a parabolic circle with two vanishing angular sectors and a nonplanar closed position. A zero outside the physical interval determines the metric on the elliptic side. [Physical ring tests](notes/2026-12-11-r1703-physical-parabolic-rings.md) assess the tube, marks and planar start.
-
-- [R1717](results/R1717-three-full-transverse-cuts-on-the-moving-polar-disk-with-room-between-the-arms.md) extends the straight transverse portion of each moving cut past .576 and opens the initial gaps down to .60 in the polar part. A common exact metric, signed tube through .285, initial diameter below 2.75, full registered motion above .575 and final diameter above 2.99 coexist on this new disk.
-
-- [R1693](results/R1693-a-common-asymptotic-direction-on-isometric-spheres-and-its-location-on-the-two-mode-mother.md) proves a common material asymptotic direction on noncongruent isometric spheres and four transversely crossing directions per branch throughout the open hyperbolic band of a physical macroscopic pair.
-
-- [R1695](results/R1695-no-common-distributional-stress-and-the-complete-low-angular-response-of-the-two-mode-sphere.md) eliminates all common distributional stresses on opposite macroscopic realizations and all fixed low angular stresses at a single sufficiently high two-mode sphere.
-
-- [R1712](results/R1712-a-nonlinear-right-inverse-for-the-complete-low-angular-metric-on-a-physical-middle-cylinder.md) solves the nonlinear three-row projected metric on a full middle cylinder and develops the exact fixed-metric waist through two physical macroscopic paths.
-
-- [R1716](results/R1716-one-analytic-longitude-clock-separates-every-finite-angular-order-on-the-same-physical-sphere.md) uses one material longitude clock on the same closed physical family to solve each finite angular projection of its entire middle-cylinder metric.
-
-- [R1706](results/R1706-a-moving-enneper-disk-crosses-every-closed-analytic-panel-boundary-in-any-genus.md) propagates even a short Enneper phase interval through arbitrary closed smooth seams of analytically extendible image pieces, in any genus with unrestricted common metric. For analytic seams infinitely many phases suffice. With extra jet continuity a quarter turn also permits vertices.
-
-- [R1704](results/R1704-two-axially-moving-saddle-caps-and-a-free-cartesian-return.md) lets two saddle centers separate and removes the radial and mirror conditions from the full bridge. The four films miss the metric and focal targets. Opposite center velocities and the R1706 result give two different fixed-space obstructions.
-
-- [R1708](results/R1708-two-controllable-exit-functions-on-the-moving-polar-windows.md) continues the R1709 arms isometrically through mixed curvature and back to cylindrical windows. The true axial and angular shifts have jointly dense linear response to one common profile per strip and exact local control of any finite independent observations. Strict concavity prevents zero slide at three phases. The disk keeps $D_0<2.78$, material $>.645$ and signed tube $.28$.
-
-- [R1710](results/R1710-oblique-welds-cannot-change-the-screw-axis-of-a-moving-window.md) proves that a turning circular window cannot reach another axis or a rigid backing through any finite network of registered screw surfaces, even with arbitrary $C^2$ oblique welds. Independent orbit directions force a flat weld. The product of radius and ruling speed is conserved between cylinders.
-
-- [R1714](results/R1714-three-nonhelical-transitions-and-the-full-exit-ruling-field.md) takes the three moving arms through mixed curvature with no local Killing field, returning to flat regions with strictly separating rulings at all times. Their slopes admit exact local control of arbitrary finite observations in phase and position together. The common-metric disk keeps $D_0<2.78$, material $>.645$ and signed tube $.28$.
-
-- [R1718](results/R1718-all-height-directions-on-one-opening-strip-and-a-global-two-function-obstruction.md) proves that on a single R1714 passage the three coordinates at any number of distinct phases are linearly independent together with constants, under arbitrary poses. Even without that passage no closed continuation of the rotating cylinder can use just two fixed material height functions modulo constants.
-
-- [R1722](results/R1722-a-threefold-belt-with-moving-inflections-and-six-whole-polar-returns.md) gives a whole threefold belt through moving inflections and three pairs of mixed-curvature regions, with a common metric, $D_0<2.39$, material $>.49$, signed tube $.25$ and noncongruent images. The six whole polar tests miss the metric and focal targets. Clamping the analytic waist with a finite angular remainder forces a singular circle at exact agreement.
-
-- [R1711](results/R1711-explicit-jacobi-spheres-with-two-angular-kernels-and-distinct-isometric-images.md) gives explicit closed C² spheres with two exact angular kernels, noncongruent isometric images and a polynomially separated complementary scalar spectrum on one algebraic shape parameter. Four complete physical screens missed the joint marked-motion and tube targets.
-
-- [R1715](results/R1715-a-finite-reversal-of-the-leading-metric-at-a-fractional-saddle-pole.md) solves the full angular leading pole problem through a finite sign reversal in strong spatial C². An explicit horizontal correction leaves the exact higher-order Gram defect. A separate analytic negative-curvature disk has a true finite fixed-metric clock and robust ordered-pair bounds.
-
-- [R1713](results/R1713-an-upper-shoulder-forced-by-the-three-moving-arms.md) excludes arbitrary closed continuations of the original R1709 disk under its sufficient bounds D0 ≤ 2.85 and reach ≥ .285 by a forced level graph and the separation of opposite tangent balls. The actual proportional tube and the deep gaps of R1717 require further tests.
-
-- [R1730](results/R1730-straight-generators-trapped-by-simple-moving-zeros.md) A swept interval of simple normal curvature zeros on a common curvature line forces entire straight generators at spatial C⁴,¹, by six one-sided evaluations and Codazzi. This excludes every such completion of the R1722 waist, including nonanalytic interiors in arbitrary topology. General C² and different Cauchy data remain open.
-
-- [R1726](results/R1726-integrating-the-angular-tangent-on-complete-threefold-films.md) An exact angular primitive removes the finite Cartesian obstruction. Five closed polar tests have roundoff G, maximum E errors ≥.12512 and focal ratios <.075. R1730 applies to all five smooth returns.
-
-- [R1719](results/R1719-inward-balls-of-two-aligned-saddle-caps-force-a-larger-diameter.md) proves that two aligned saddle caps of radius 0.60 require total diameter above 1.80 if reach is at least one tenth of the diameter. Their eight-point witness is 0.36. The quarter-staggered placement has a separate positive cross-disk estimate.
-
-- [R1720](notes/R1720-full-waist-and-mixed-polar-boundary.md) supplements R1712 with the actual macroscopic waist and cap solves, the material turning-angle curvature interpolation and frozen-state differential audits.
-
-- [R1721](results/R1721-a-proportional-tube-test-for-the-three-arms-with-the-full-lower-disk.md) excludes closed continuations of the original moving disk of R1709 with the actual reach requirement of one tenth of the initial diameter, for every diameter and genus. Uses six whole-body support directions and propagation of possible adjacent normal intervals.
-
-- [R1734](results/R1734-a-space-geodesic-changing-torsion-and-six-proper-half-turn-closures.md) A nonplanar geodesic with positive normal curvature and changing torsion has an exact flat strip and, for small tilt, a mixed full annulus of half-width .28, diameter <2.64, signed tube .30 and material >.56. Six proper half-turn closures match the jets but still miss E by ≥.0436 and fail focal thickness.
-
-- [R1723](results/R1723-quarter-staggered-saddle-caps-on-closed-embedded-trial-spheres.md) embeds both translating saddle caps in a strong spatial C² movie with exact eight-mark displacement .36. The three full shoulder fits miss the common metric and rolling targets.
-
-- [R1725](results/R1725-three-moving-upper-disks-on-the-true-polar-arms.md) turns back the three real moving arms to rigid upper disks of radius .294. One exact metric, a signed tube through .285, initial diameter below 2.85, material displacement above .73 and optional curved decorations hold on the extended open surface.
-
-- [R1724](results/R1724-one-mean-curvature-and-a-directed-focal-exclusion.md) eliminates the full closed-sphere Codazzi system, measures its nonrigid response on the physical metric and excludes the frozen order-38 input by an actual directed focal witness.
-
-- [R1738](results/R1738-independence-of-every-spatial-waist-longitude-jet.md) For each R1734 spatial waist all positive transverse orders of the angular tangent longitude, at arbitrarily many nearby labels, are independent modulo entire functions of time. The flat development gives the exact leading complex singularities for any common metric. A finite clamp followed by finite separated yaw cannot be exact.
-
-- [R1729](results/R1729-width-of-the-three-upper-platforms-and-a-smaller-return-for-joining-them.md) excludes equal upper platforms of radius at least .118 on the planar return branch of R1725 by a two-phase intrinsic distance test. It also realizes smaller platforms with tangential approaches beyond the range of that obstruction.
-
-- [R1733](results/R1733-an-exact-isometric-bridge-between-two-moving-platforms-and-its-two-possible-sides.md) joins two moving platforms on open patches by one exact flat strip over the full clock, with a true curved polar interior. The upward choice violates the inner-ball diameter test and the downward choice meets a forbidden core ball.
-
-- [R1742](results/R1742-a-sliding-space-geodesic-and-the-reversed-time-returns.md) Six explicit spatial annuli invert the full ruling map, with signed product .30, initial diameter <2.62, displacement >.546 and changing images. Reversing auxiliary time joins two free pole returns. Strip errors <9e-14, whole longitudinal ≥.1067. The first three curvature peaks lie inside the transition.
-
-- [R1728](results/R1728-one-material-conformal-metric-for-the-quarter-turn-sphere.md) parametrizes the shared symmetric metric up to one material relabeling, separates the exact even and odd Gauss equations, and tests the coupled physical mean-curvature response.
-
-- [R1746](results/R1746-the-forced-leading-direction-beyond-all-transverse-jets.md) Two-variable analytic comparison across a flat cutoff forces the leading departure to be a common tangential field where angular normal curvature magnitudes change. Opposite-time phases and two labels exclude all six R1742 blends at every fixed cutoff, even with arbitrary analytic free layers behind the same edge data.
-
-- [R1737](results/R1737-any-single-generalized-cylinder-of-the-natural-span-fails-to-join-these-moving-platforms.md) excludes a single cylindrical bridge of any profile, time-dependent ruling direction and developed length up to the span of R1733. The proof uses angular occupation, a secant winding and an inward-centre crossing above the retained core.
-
-- [R1727](results/R1727-one-static-saddle-shoulder-with-exact-latitude-metric-and-flat-receiver.md) pays the full eight-mark displacement .36 with one active disk and a flat receiver. Embedded static shoulders pay the entire latitude metric; three finite budgets miss the other two rows.
+[本段以前的全部逐条说明与原始链接](https://github.com/Rogerhu12/math-research-public/blob/26e0a0fc0b17d078e500af5f073db7f32205472e/topics/visible-flex-larger-amplitude/results.md)保留从 R1600 开始的每项结论、附录与原始输入。所有正文仍在 [results](results/) 内。
+
+## 历史正文速查
+
+- [R1600](results/R1600-a-thick-dihedral-sphere-with-a-macroscopic-material-relabelling.md)
+- [R1600 supplement](results/R1600-supplement-a-whole-thick-motion-with-an-exact-finite-dihedral-waist-belt.md)
+- [R1601](results/R1601-the-full-connection-residual-controls-a-closed-fourfold-movie-and-its-tube.md)
+- [R1602](results/R1602-the-complete-circumferential-metric-on-the-macroscopic-s4-saddle-sphere.md)
+- [R1603](results/R1603-curvature-and-the-macroscopic-two-cap-pole-stroke.md)
+- [R1604](results/R1604-four-finite-isometric-polar-caps-and-a-scalar-normal-interface.md)
+- [R1605](results/R1605-the-temporal-span-and-real-poles-of-a-closed-bending.md)
+- [R1606](results/R1606-cartesian-boundary-positions-and-frames-of-four-moving-isometric-disks.md)
+- [R1607](results/R1607-two-macroscopic-quarter-screw-torus-families.md)
+- [R1608](results/R1608-the-waist-conormal-must-turn-on-the-thick-pole-stroke.md)
+- [R1609](results/R1609-exact-angular-metric-and-transverse-energy-on-every-ring-of-a-thick-closed-motion.md)
+- [R1610](results/R1610-a-disk-of-finite-polar-cap-isometries-and-uniform-spatial-interface-bounds.md)
+- [R1611](results/R1611-an-initial-material-shortcut-for-the-opposite-ruled-strip.md)
+- [R1612](results/R1612-the-finite-upper-cap-exceeds-the-whole-surface-curvature-budget.md)
+- [R1613](results/R1613-turning-the-waist-while-preserving-the-tube-and-the-angular-metric.md)
+- [R1614](results/R1614-the-true-horizontal-dihedral-polar-disk-has-reach-greater-than-05509.md)
+- [R1615](results/R1615-two-angular-kernels-with-a-macroscopic-quarter-shift-and-a-tube-test.md)
+- [R1616](results/R1616-free-polar-disks-with-a-certified-curvature-budget.md)
+- [R1618](results/R1618-the-complete-cosine-polar-cap-movie-has-reach-greater-than-04081.md)
+- [R1619](results/R1619-exact-area-between-every-two-latitudes-on-a-thick-closed-movie.md)
+- [R1617](results/R1617-the-broad-quarter-screw-torus-has-a-uniform-focal-radius.md)
+- [R1623](results/R1623-a-spectral-balance-and-a-minimum-travel-length-for-the-short-waist.md)
+- [R1622](results/R1622-finite-work-transmitted-by-the-true-polar-disks-and-their-adjoining-thick-collar.md)
+- [R1620](results/R1620-a-cone-entry-obstruction-to-the-pole-stroke-on-the-matched-sphere.md)
+- [R1624](results/R1624-a-finite-isometric-fold-on-the-matched-spheres-full-first-conical-annulus.md)
+- [R1626](results/R1626-a-full-fourier-neighborhood-of-isometric-polar-caps-at-the-inner-latitude.md)
+- [R1627](results/R1627-the-entire-strong-waist-needs-delayed-curvature-recovery-even-with-a-free-pole.md)
+- [R1628](results/R1628-exact-material-area-form-on-the-thick-broad-quarter-screw.md)
+- [R1629](results/R1629-two-curvature-constraints-at-an-open-glancing-sector-of-the-matched-sphere.md)
+- [R1632](results/R1632-a-conformal-gap-on-the-thick-torus-with-any-material-registration.md)
+- [R1630](results/R1630-a-full-adjacent-reflection-bending-of-the-true-polar-caps-across-their-silhouette.md)
+- [R1637](results/R1637-a-returning-characteristic-forbids-any-C2-extension-of-the-moving-front.md)
+- [R1631](results/R1631-strict-meridian-bending-and-the-two-quarter-screw-periods.md)
+- [R1633](results/R1633-the-full-pole-chord-on-every-thick-isometric-realization-of-the-matched-sphere.md)
+- [R1634](results/R1634-two-principal-meridian-tests-on-the-whole-entrance-to-the-deep-cap.md)
+- [R1635](results/R1635-a-whole-sphere-weak-radial-equation-and-a-shared-finite-clock.md)
+- [R1636](results/R1636-the-full-two-mirror-metric-from-signed-gaussian-area.md)
+- [R1638](results/R1638-a-thick-bent-plate-with-two-developable-faces-and-six-material-marks.md)
+- [R1639](results/R1639-a-closed-conformal-radius-path-and-the-true-free-waist-of-the-dihedral-sphere.md)
+- [R1640](results/R1640-one-marked-conformal-class-for-the-whole-broad-torus-motion.md)
+- [R1641](results/R1641-six-mirror-orbits-for-a-full-orthogonal-material-witness.md)
+- [R1642](results/R1642-two-intrinsic-edge-signatures-recover-the-broad-torus.md)
+- [R1646](results/R1646-a-narrow-speed-and-area-enclosure-for-the-common-conformal-motion.md)
+- [R1645](results/R1645-a-true-isometric-saddle-collar-across-a-moving-zero-of-the-bent-plate.md)
+- [R1650](results/R1650-two-opposite-isometric-folds-from-one-flat-circular-collar.md)
+- [R1643](results/R1643-the-deep-polar-caps-constrain-the-diameter-of-every-redesigned-waist.md)
+- [R1659](results/R1659-the-two-facing-geodesics-and-the-depth-of-a-double-backing.md)
+- [R1647](results/R1647-the-global-polar-dual-bending-operator-and-a-thick-sphere-with-compatible-modes.md)
+- [R1664](results/R1664-two-short-straight-rays-exclude-a-single-moving-throat.md)
+- [R1653](results/R1653-the-explicit-saddle-disk-and-the-first-possible-closing-latitude.md)
+- [R1649](results/R1649-finiteness-in-every-affine-plane-of-second-forms-on-any-closed-surface.md)
+- [R1656](results/R1656-opposite-fans-through-a-simultaneous-geodesic-neck-and-first-contact.md)
+- [R1663](results/R1663-three-isometric-frames-on-one-Cayley-line-force-a-rigid-motion.md)
+- [R1657](results/R1657-an-exact-two-fan-interaction-and-a-wide-opening-after-contact.md)
+- [R1665](results/R1665-a-pointwise-area-preserving-movie-and-a-forced-image-excursion.md)
+- [R1658](results/R1658-a-large-moving-nearly-circular-rim-still-cannot-hide-the-stroke.md)
+- [R1644](results/R1644-the-entire-marked-conformal-broad-torus-has-the-required-normal-tube.md)
+- [R1652](results/R1652-a-metric-gap-with-equal-area-and-identical-marked-conformal-class.md)
+- [R1654](results/R1654-all-eight-frozen-spline-waists-fail-the-initial-reach.md)
+- [R1655](results/R1655-the-two-moving-folds-must-interact-before-the-material-target.md)
+- [R1661](results/R1661-four-moving-marks-on-a-single-circular-disk-and-a-deep-backing.md)
+- [R1666](results/R1666-a-shallow-floor-forces-positive-curvature-inside-each-sliding-low-sector.md)
+- [R1670](results/R1670-four-short-rays-and-the-cost-of-four-simultaneous-tangent-planes.md)
+- [R1672](results/R1672-the-two-far-normal-balls-and-an-oblique-geodesic-projection.md)
+- [R1669](results/R1669-an-angular-integral-forces-a-wide-collar-before-a-radial-cap-can-turn-elliptic.md)
+- [R1673](results/R1673-four-continued-rays-separated-by-their-whole-tangent-disks.md)
+- [R1668](results/R1668-spherical-patches-and-harmonic-area-moments-on-the-full-marked-torus.md)
+- [R1667](results/R1667-a-local-minimum-of-marked-area-preserving-stretch-is-an-isometry.md)
+- [R1674](results/R1674-the-radial-derivative-must-exceed-one.md)
+- [R1671](results/R1671-a-scalar-material-area-test-for-a-conformally-developed-radial-sphere.md)
+- [R1648](results/R1648-the-two-end-arcs-already-exclude-the-wide-initial-plate.md)
+- [R1675](results/R1675-four-steered-normal-sections-exclude-the-short-straight-entrance.md)
+- [R1676](results/R1676-single-circle-rigidity-from-finite-angular-height.md)
+- [R1677](results/R1677-unequal-sectors-at-one-aperture-and-the-cost-of-radial-drift.md)
+- [R1679](results/R1679-a-horizontal-crossing-that-no-deep-inward-collar-can-make.md)
+- [R1678](results/R1678-a-thick-high-mode-sphere-and-a-macroscopic-four-frequency-motion.md)
+- [R1680](results/R1680-two-shared-meridian-controls-for-independent-phases.md)
+- [R1684](results/R1684-two-period-tests-for-angular-heights-and-radial-potentials-on-a-torus.md)
+- [R1681](results/R1681-the-full-ambient-conformal-orbit-of-the-marked-broad-torus.md)
+- [R1682](results/R1682-the-broad-endpoint-images-remain-distinct-throughout-their-conformal-orbits.md)
+- [R1683](results/R1683-four-far-marks-without-any-assumptions-on-the-intervening-rays.md)
+- [R1685](results/R1685-a-closest-point-obstruction-to-closing-a-moving-annulus-in-any-genus.md)
+- [R1687](results/R1687-a-real-periodic-equation-for-mixed-travelling-modes-on-rotational-tori.md)
+- [R1688](results/R1688-a-support-plane-and-a-sharp-height-defect-on-both-parts-of-a-closed-torus.md)
+- [R1694](results/R1694-two-registered-rings-prevent-a-twenty-percent-stroke-at-finite-accuracy.md)
+- [R1696](results/R1696-one-sign-meridional-curvature-fixes-a-negative-annulus-from-a-planar-circle.md)
+- [R1697](results/R1697-a-second-planar-circle-forces-full-rotation-through-a-radial-saddle.md)
+- [R1698](results/R1698-angular-rational-functions-on-a-closed-rotational-metric-cannot-carry-a-moving-complex-pole.md)
+- [R1700](results/R1700-one-first-harmonic-height-determines-a-closed-rotational-sphere.md)
+- [R1702](results/R1702-two-reflected-enneper-caps-need-a-flat-mirror-point-or-smaller-material-motion.md)
+- [R1690](results/R1690-a-single-thick-sphere-with-a-global-complementary-strain-inverse.md)
+- [R1692](results/R1692-the-complete-meridian-chain-for-the-first-phase-coupling.md)
+- [R1705](results/R1705-finite-angular-curvature-on-every-twisted-torus-and-between-two-registered-circles.md)
+- [R1707](results/R1707-a-nonrotational-polar-disk-entering-a-full-cone-with-independently-bendable-windows.md)
+- [R1709](results/R1709-three-moving-arms-of-a-polar-disk-with-a-common-metric-and-a-full-signed-tube.md)
+- [R1686](results/R1686-shorter-phase-intervals-and-two-label-support.md)
+- [R1689](results/R1689-local-degree-at-a-flat-circular-end-and-the-curvature-cost-of-skew-axes.md)
+- [R1691](results/R1691-quadratic-bounds-for-the-rotation-axes-and-centres-of-a-skew-transmission.md)
+- [R1699](results/R1699-entropy-across-overturned-levels-of-a-negative-annulus.md)
+- [R1701](results/R1701-removing-the-second-form-hypothesis-by-estimating-the-extent-of-each-level.md)
+- [R1703](results/R1703-a-true-annular-transition-from-alternating-saddles-to-one-elliptic-side.md)
+- [R1717](results/R1717-three-full-transverse-cuts-on-the-moving-polar-disk-with-room-between-the-arms.md)
+- [R1693](results/R1693-a-common-asymptotic-direction-on-isometric-spheres-and-its-location-on-the-two-mode-mother.md)
+- [R1695](results/R1695-no-common-distributional-stress-and-the-complete-low-angular-response-of-the-two-mode-sphere.md)
+- [R1712](results/R1712-a-nonlinear-right-inverse-for-the-complete-low-angular-metric-on-a-physical-middle-cylinder.md)
+- [R1716](results/R1716-one-analytic-longitude-clock-separates-every-finite-angular-order-on-the-same-physical-sphere.md)
+- [R1706](results/R1706-a-moving-enneper-disk-crosses-every-closed-analytic-panel-boundary-in-any-genus.md)
+- [R1704](results/R1704-two-axially-moving-saddle-caps-and-a-free-cartesian-return.md)
+- [R1708](results/R1708-two-controllable-exit-functions-on-the-moving-polar-windows.md)
+- [R1710](results/R1710-oblique-welds-cannot-change-the-screw-axis-of-a-moving-window.md)
+- [R1714](results/R1714-three-nonhelical-transitions-and-the-full-exit-ruling-field.md)
+- [R1718](results/R1718-all-height-directions-on-one-opening-strip-and-a-global-two-function-obstruction.md)
+- [R1722](results/R1722-a-threefold-belt-with-moving-inflections-and-six-whole-polar-returns.md)
+- [R1711](results/R1711-explicit-jacobi-spheres-with-two-angular-kernels-and-distinct-isometric-images.md)
+- [R1715](results/R1715-a-finite-reversal-of-the-leading-metric-at-a-fractional-saddle-pole.md)
+- [R1713](results/R1713-an-upper-shoulder-forced-by-the-three-moving-arms.md)
+- [R1730](results/R1730-straight-generators-trapped-by-simple-moving-zeros.md)
+- [R1726](results/R1726-integrating-the-angular-tangent-on-complete-threefold-films.md)
+- [R1719](results/R1719-inward-balls-of-two-aligned-saddle-caps-force-a-larger-diameter.md)
+- [R1721](results/R1721-a-proportional-tube-test-for-the-three-arms-with-the-full-lower-disk.md)
+- [R1734](results/R1734-a-space-geodesic-changing-torsion-and-six-proper-half-turn-closures.md)
+- [R1723](results/R1723-quarter-staggered-saddle-caps-on-closed-embedded-trial-spheres.md)
+- [R1725](results/R1725-three-moving-upper-disks-on-the-true-polar-arms.md)
+- [R1724](results/R1724-one-mean-curvature-and-a-directed-focal-exclusion.md)
+- [R1738](results/R1738-independence-of-every-spatial-waist-longitude-jet.md)
+- [R1729](results/R1729-width-of-the-three-upper-platforms-and-a-smaller-return-for-joining-them.md)
+- [R1733](results/R1733-an-exact-isometric-bridge-between-two-moving-platforms-and-its-two-possible-sides.md)
+- [R1742](results/R1742-a-sliding-space-geodesic-and-the-reversed-time-returns.md)
+- [R1728](results/R1728-one-material-conformal-metric-for-the-quarter-turn-sphere.md)
+- [R1746](results/R1746-the-forced-leading-direction-beyond-all-transverse-jets.md)
+- [R1737](results/R1737-any-single-generalized-cylinder-of-the-natural-span-fails-to-join-these-moving-platforms.md)
+- [R1727](results/R1727-one-static-saddle-shoulder-with-exact-latitude-metric-and-flat-receiver.md)
+
+## 近期结论
 
 - [R1750](results/R1750-the-fourth-transverse-jet-of-the-dihedral-longitude.md) A fourth-order waist identity for the fixed R1600 metric excludes a scaled sine heading at intermediate amplitude or a transverse cosine heading, even with arbitrary entire corrections at the zeroth and fourth transverse orders. One intermediate time suffices. It leaves nonentire angular corrections open.
 
