@@ -1,0 +1,31 @@
+{
+  "locked_radii": [
+    4.32,
+    4.65,
+    4.95,
+    5.24,
+    5.43
+  ],
+  "physical_amplitudes": [
+    0,
+    0.125,
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    1,
+    1.125
+  ],
+  "parent_run": 48692376169,
+  "parent_artifact": "gated-material-saddle-and-two-complete-sphere-clocks",
+  "parent_zip_sha256": "899815231289d64b76c7419fc09908dd3a3c4454ec9d7b034c05974e696636c3",
+  "independent": 120,
+  "difference_width": 0.00025,
+  "check_phases": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ]
+}
