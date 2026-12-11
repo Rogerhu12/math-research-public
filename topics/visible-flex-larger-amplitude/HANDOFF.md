@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 9d44663dd149b61acf3b764842dacc28d4901cce
+Latest README comparison: 071a6b922513a7052a6e6bc4d663b84154441113
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/3d235d3c36bf1f3c9a82f9bc65f2c47334ba2f12/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -53,3 +53,5 @@ Continue R1808 with the real R1878 cap and R1886 frame conditions. The two full 
 [R1905](results/R1905-counterturns-on-both-polar-crosses-with-full-ordered-normal-comparisons.md) The new period 5.09, inclination range ±.67 and genuine counterturn give exact full metric on all eight strips with the moving belt, full ordered normals and initial partial diameter below 9.98. The sampled adjacent and belt pairs pass the short-distance screen. Eight faces remain open.
 
 [R1958](results/R1958-the-complete-thick-caps-and-the-waist-in-one-closed-motion.md) R1954 and R1868 give a uniform strict shape bound 3.014 and closed-set reach above 1/3.014 on both actual R1878 caps. Both caps and a fixed waist pass joint surface-normal balls at .33143 in the same R1882 closed movie. This persists near the height traces. Pairs involving the shoulders remain open.
+
+[R1947](results/R1947-a-folded-euclidean-disk-of-radius-two-point-three-in-the-thick-stationary-shell.md) constructs both genuinely nonaxisymmetric folded Euclidean disks through radius 2.30 inside the actual thick stationary shell. At the low height a marked short chord blocks completing the metric once radius 1.25 is protected.
