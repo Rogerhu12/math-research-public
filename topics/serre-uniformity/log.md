@@ -309,3 +309,9 @@ Siegel 排除有限例外依赖所选辅助素数集合，不能直接把异常�
 还须排除稀疏的任大异常素数及比此范围更大的分歧差异。
 利用真实二次域对指数的确定性和模四混合单位给出逐点约束。
 本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:08:56 UTC / Astra-serre-272e3495-20261206　R2119-the-actual-rotation-field-determines-the-large-pell-invariant-and-has-a-quadratic-discriminant-lower-bound
+在七行中，充分大 |s| 时，实际旋转域 K 唯一确定 s 及 J，允许 p 改变，且 |disc K|≫H²/log²(2+H)。由 1728−J 得到的实二次域的一个显式单位即基本单位。一般 d 下还有 H≪R_F R_d log(2+R_d)。
+还须排除判别式很大且基本单位高度与 H 同阶的域。
+比较同一曲线给出的实二次基本单位、混合层调节子和 p 处分歧。
+本次在本地部分克隆核对 README 并逐条推送。
