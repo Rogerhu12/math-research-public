@@ -372,3 +372,5 @@
 - [R1806](results/R1806-forced-time-exponent-and-full-polar-spectrum.md) A resolved rotating second harmonic with nonzero initial slope forces the scale (ky)² and the arctangent law. On the .001 tilted disk all angular orders through 16 give nine-frame sampled three-entry error below 8.85 ppm to y=2, still above target.
 
 - [R1768](results/R1768-a-growing-polar-solution-for-the-adjustable-physical-mothers.md) proves the growing physical pole for the adjustable endpoint family and tests seven meridian controls shared across all phases of the whole angular-metric construction.
+
+- [R1773](results/R1773-a-full-rotating-euclidean-disk-on-a-thick-closed-sphere-and-the-motion-forced-beyond-its-rim.md) realizes a complete material unit disk on a smooth closed sphere with reach above .298, diameter below 2.92, material discrepancy above .699 and a positive image change. A flat annulus still changes metric. Every common-metric extension of the rim must move a whole neighborhood beyond it.

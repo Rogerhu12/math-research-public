@@ -455,3 +455,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1806. The transition exponent is forced for a regular rotating leading term. The .001 disk reaches 4.73 ppm at half time and stays below 8.85 ppm over nine sampled frames.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1768. Positive polar growth closes the changed meridians while the jointly optimized common physical metric still has two unresolved strain components.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1773. confines a metric discrepancy to one flat annulus in a thick rolling sphere and proves that a common metric requires motion beyond that annulus.
