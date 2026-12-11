@@ -1,0 +1,192 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-286]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-286
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="f2cd63e0a7f8e43268a48aaa05c151c83bbd2889"
+          root="a789bb81b2df14a80818ecee4a5ff814b0a42d0e"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          local_data={}
+          for v in json.loads(r'''[{"num":1918,"message":"Combine support and curvature at a common offset center to control the complete moving tube","entry":"[R1918](results/R1918-a-first-contact-test-combining-support-and-offset-curvature.md) gives a first-contact tube test for varying physical metrics. Comparison at one common ball center lets a weighted support deficit be compensated by the adjusted mean curvature H−RK. Exterior ordinary support need only exceed −R.","log":"Proved the first-contact matrix inequality and scalar offset-curvature test for full physical paths. Continue testing true normal curvature and the actual Gram on the R1910 shoulders.","files":[{"path":"results/R1918-a-first-contact-test-combining-support-and-offset-curvature.md","body":"# R1918. Combining support and curvature at the first loss of a whole normal tube\n\n**Proved.** The two-point restriction of [R1914](R1914-the-whole-tube-localizes-to-the-nonpositive-curvature-set.md) admits a one-point test that also works for **variable induced metrics**, with no inversion, fixed material chart, or star-shapedness assumption. The inward test permits a support deficit paid for by a curvature term. In the simplest outward test ordinary support may be negative by almost the whole radius. An application to the balanced joining problem is given below.\n\n## Tests on individual points\n\nLet $F_t$ be a continuous path of $C^2$ immersions of a connected closed orientable surface in the spatial $C^2$ topology. Use a continuous normal starting with the outward orientation of the initial embedding, $S=dn$ in the ambient tangent plane, $2H=\\operatorname{tr}S$, $K=\\det S$. Assume initial reach at least $R>0$ and $\\|S\\|\\le1/R$ throughout. No time derivative is needed.\n\nFor $\\varepsilon=1$ (inward) and $\\varepsilon=-1$ (outward) set\n$$\n C_\\varepsilon=F-\\varepsilon Rn,\\qquad\n J_\\varepsilon=1-2\\varepsilon RH+R^2K.\n$$\nAt each time choose two continuous scalar functions $p_\\varepsilon(C,n)$ odd in $n$ and two continuous nonnegative symmetric operators $A_\\varepsilon(C,n)$ on $n^\\perp$, even in $n$. They need only be defined on a neighborhood of the relevant values, invariant under normal reversal. The pointwise sufficient tests are\n$$\n J_\\varepsilon p_\\varepsilon(C_\\varepsilon,n)+\n \\varepsilon\\,\\operatorname{tr}\\big(A_\\varepsilon(C_\\varepsilon,n)\n                    (S-\\varepsilon RK I)\\big)>0.                 \\tag{1}\n$$\nFor $A_\\varepsilon=0$ one can simply test $p_\\varepsilon>0$, including at focal equality. The functions may be different at different times.\n\nFor the inward test, if there are no negative definite shape operators, it is enough to impose (1) where $K\\le0$. For the outward test $A_-=0$, $p_-=C\\cdot n$ it suffices that\n$$\n                         F\\cdot n>-R.                            \\tag{2}\n$$\nWhenever the indicated tests hold at every time, the whole path consists of embeddings with reach at least $R$.\n\n## First-contact proof\n\nUse a trial $0<r<R$ sufficiently close to $R$. All strictly positive conditions persist with $r$ replacing $R$. For each fixed time, compactness of the surface supplies a neighborhood in both radius and time on which its chosen tests hold. For the restricted tests use closedness of the set $K\\le0$ in the compact material space times the time interval. A finite subcover supplies one uniform radius interval. We can use different tests from this cover at different contacts. For $r<R$, $I-\\varepsilon r S$ is positive definite and (1) is exactly\n$$\n p_\\varepsilon(F-\\varepsilon r n,n)+\n \\varepsilon\\operatorname{tr}\\big(A_\\varepsilon S(I-\\varepsilon rS)^{-1}\\big)>0\n                                                                    \\tag{3}\n$$\nby the two-dimensional adjugate formula. At a focal equality for $R$ the undivided version is the one used for persistence.\n\nUse the actual induced distance $d_t$. Its continuity follows by uniform metric comparison near every time. An intrinsic minimizing segment of length at most $\\pi r$ has chord strictly greater than $2r\\sin(d_t/(2r))$ for distinct endpoints, since its tangent turns with speed at most $1/R<1/r$. The midpoint proof in R1914 works for each induced metric. For a $C^2$ immersion the metric is $C^1$ and a unit-speed minimizer is $C^2$ by the first variation in coordinates, first giving an absolutely continuous metric momentum and then the continuous geodesic equation.\n\nAt the initial time no pair with $d_0\\ge\\pi r$ has chord at most $2r$. Otherwise the reach-distance inequality cited in [R1890](R1890-the-actual-graph-cap-reach-is-its-minimum-principal-radius.md) gives $d_0\\le 2R\\arcsin(r/R)<\\pi r$. If such pairs later exist, choose their first time by compactness. Every offending chord then has $d_t>\\pi r$ by strict short-segment comparison, and length exactly $2r$ by continuity from earlier times. The surface at this first time is still embedded, since a coincidence is impossible at both short and long distances. The chord is an unconstrained local minimum. Its open segment contains no third surface point, by adding the two strict short-segment comparisons as in R1914. In particular the normals are opposite.\n\nWrite $P-Q=2\\varepsilon r n_P$. The two centers $P-\\varepsilon r n_P$ and $Q-\\varepsilon r n_Q$ are **identical**. The sign is inward for a chord lying inside and outward otherwise. The second variation for arbitrary tangent vectors in their common plane gives\n$$\n 2\\big(\\langle B_Pu,u\\rangle+\\langle B_Qv,v\\rangle\\big)-|u+v|^2\\ge0,\n \\qquad B_i=I-\\varepsilon r S_i .\n$$\nTake $u=B_P^{-1}w$, $v=B_Q^{-1}w$. For $D=B_P^{-1}+B_Q^{-1}>0$ this reads $2D-D^2\\ge0$, hence $D\\le2I$. Equivalently\n$$\n \\varepsilon\\big(S_P B_P^{-1}+S_Q B_Q^{-1}\\big)\\le0 .              \\tag{4}\n$$\nWhen $\\varepsilon=1$, taking $u=v$ in the original variation also gives $S_P+S_Q\\le0$. With no negative definite points this excludes positive definiteness of either end, leaving only $K\\le0$ at both.\n\nAdd (3) at the two ends. At the identical center the odd terms cancel and the nonnegative matrix multiplying (4) is the same. This contradicts the positive sum. Consequently there is no first contact. For each such $r$ the chord criterion gives embeddedness and reach at least $r$ throughout, and taking the supremum proves the assertion.\n\n## A scalar inequality for the actual joining problem\n\nFor the exact R1808 continuation starting at its aligned first endpoint the directed sign of R1914 and the fixed intrinsic $K$ exclude any negative definite point. Put $R=.33134$. On $K\\le0$ choose a constant symmetric matrix $W$ and a fixed $\\gamma\\ge0$. Taking $p_+=(W C_+)\\cdot n$ and $A_+=\\gamma I/2$ gives the single condition\n$$\n (1-2RH+R^2K)\\big(F\\cdot Wn-Rn\\cdot Wn\\big)\n                      +\\gamma(H-RK)>0 .                           \\tag{5}\n$$\nThus positive $H-RK$ can compensate for a negative weighted support margin. Conversely the support can compensate where even this adjusted mean curvature is negative. The choice $W=0,\\gamma>0$ yields a curvature-only inward test. If a pure support test is preferred, use the strict support inequality without the focal factor. Nonconstant weights depending on the candidate center and on the *unoriented* normal line are also allowed. Choosing weights independently for the two ends of a potential chord would invalidate the proof.\n\nFor two R1878 graph caps it is enough for (2) on the north cap that its horizontal projection contain zero and the minimum rim height be positive. Indeed the concave upper graph over its convex domain has positive height on the axis and the supporting tangent plane lies above this point. The reflected statement applies at the other end. This reduces the cap check for (2) to projected rim winding and height, even if the pole itself is not on the axis. Together with the R1898 true rim curvature test, full shoulder principal bounds, (2) on the shoulders and (5) on $K\\le0$, these conditions would certify the complete closed tube. For a variable-metric numerical continuation one must check the absence of negative definite points directly or use the unrestricted inward test. This lemma supplies neither the isometry nor those physical inequalities for an unsolved shoulder.\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          NATIVE_WORK
