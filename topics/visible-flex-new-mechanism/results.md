@@ -466,3 +466,5 @@
 - R940 已证明 [加权内法偏移](results/R940-positive-weighted-support-of-the-inner-offset-gives-a-full-tube-even-with-saddle-poles.md) 主率受1/R控制且存在共同对称正定A使内偏移的NᵀA(X−b−RN)非负，则整管成立，允许极鞍。竖权可用一维精确窗。
 
 - [全管三轴实物的标记周期](results/R940-three-monotone-spatial-profiles-lower-two-fixed-tensor-errors-on-the-genuinely-changed-quarter-torus.md) 新世界的切奇值比与原0/315真能量给同伦配准误差>.00500514；[真实法向二阶矩](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md) 收紧等面积仿射物的焦半径。
+
+- [变号高斯曲率区域的二阶时间估计与Hersch面积形导](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-quadratic-bound-for-a-moving-curvature-sign-region-enforces-a-tighter-continuous-physical-root-corridor)。真实隐函数时窗最大宽.032→.015922。另一球88实步使原材谱峰5.07689→4.84473，但两焦低于.82451；同物九时新球图直接重注册的第一号未过宏。
