@@ -38,6 +38,8 @@
 
 [同面积同总平均曲率的平行球实物与连续积分证法](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-balanced-signed-parallel-has-positive-finite-tube-and-marked-margins)。97时采样新r/D₀=.104988、初末径差.142058、双号2.67296/2.52980；原材图全谱.02270..45.66214。全时有向证与共同g分别推进。 [独立闭T²最近全管与登记下界](results/R940-a-saved-world-and-material-direction-lowers-both-extreme-registered-strains-on-the-ninth-torus.md#complete-normal-tube-for-the-changed-all-knot-world)属另一物。
 
+另，行134的正矩阵记为P，实际世界线性变换是Cholesky(P)。此前把P直接施于世界位置所得两个积分下界属于另一张度量；行134的无标记与同伦登记下界须用实际变换重算。
+
 [全时双积分＋法管＋双宏、两标与无标内禀障碍](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-smooth-closed-saddle-movie-with-two-exact-integrals-a-uniform-tube-and-a-strict-intrinsic-obstruction)。新闭球全时reach≥.773、D₀<7.621662、δE>.06290998、同末两号>2.67118426/2.52817923；两标跨时距严格迫误>.66362860，任重标初半正K总量亦严格分离。更改物理U及真实标径。
 
 [真光滑平行球上四标的全整数基能量门](results/R940-four-marked-values-on-a-closed-sphere-produce-an-unregistered-torus-period-bound-for-every-common-metric.md#the-four-label-obstruction-on-the-actual-smooth-equal-moment-spheres)。仅保0/3/4/9四个初半标就严格迫共同度量误>.2182999117；两整盘真法投影因子≤1.039364/1.036863。新物改U使正曲率质量可调并释放十标轨迹。
