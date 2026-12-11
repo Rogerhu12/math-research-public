@@ -121,3 +121,5 @@
 - [R2165](results/R2165-ordinary-radial-support-throughout-the-fixed-thick-movie.md) Throughout the exact finite R2118 movie, ordinary radial projection is a diffeomorphism and the absolute ordinary support exceeds .02.
 
 - [R2169](results/R2169-four-unchanged-angular-coefficients-control-every-finite-additive-spline-correction.md) Four protected angular coefficients exclude any positive-area generalized-eigenvalue level at every positive time of the R2118 movie after finite piecewise angular-polynomial corrections.
+
+- [R2173](results/R2173-strict-descent-after-arbitrary-finite-material-spline-corrections.md) After any finite additive material spline correction with auxiliary angular harmonics through order 18, the active eigenvalue labels still form a finite graph. A same-class additive direction strictly lowers the complete fixed-metric maximum.
