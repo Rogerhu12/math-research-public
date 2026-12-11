@@ -226,4 +226,20 @@ def main():
             common_offset=old_offset
             for x,gauge in zip(coords,old_gauge):x.phase=gauge
             break
+    # At a common gauged direction the best unrestricted positive scalar is the midpoint of the two extreme log requirements.
+    # This comparison samples exactly the same spherical directions through all independently inverted charts.
+    marks2=joint.sphere(2)[0]@Rotation.from_rotvec([.127,-.089,.067]).as_matrix()
+    targets=coords[0].jets(marks2)[0];values=[];inverse_rays=[];errors=[]
+    for i,(t,world,chart) in enumerate(zip(ts,build(ca,cb,cm),coords)):
+        where,err=chart.inverse(targets,chartseed(t,marks2))
+        assert err<2e-7;inverse_rays.append(where);errors.append(err)
+        values.append(prices(world,chart,where,0)[0])
+    values=np.array(values)
+    low=values.min(axis=(0,2));high=values.max(axis=(0,2));best=(high-low)/2
+    common_basis=smooth.basis(targets,ld)[0];fed=np.max(np.abs(values+(common_basis@density)[None,:,None]),axis=(0,2))
+    kk=np.argmax(best)
+    print('FREE COMMON SCALAR AT THE SAME INVERTED SPHERICAL RAYS',best[kk],np.tanh(best[kk]),fed.max(),targets[kk],max(errors),flush=True)
+    np.savez_compressed(out/'shared-spherical-rays-and-optimal-scalar-at-every-real-section.npz',target=targets,rays=inverse_rays,logs=values,
+                        midpoint=-(high+low)/2,best=best,held=fed,inverse_errors=errors)
 if __name__=='__main__':main()
+
