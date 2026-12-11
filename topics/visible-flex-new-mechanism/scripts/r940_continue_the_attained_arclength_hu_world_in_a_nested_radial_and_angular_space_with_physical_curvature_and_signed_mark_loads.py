@@ -127,7 +127,7 @@ def main(paths):
     fine=np.unique(np.r_[.002,.018,.04,.044,rad.breaks,np.linspace(rad.a,rad.b,93),rad.g[0][0]+.00029,rad.g[1][0]-.00061,1.055])
     def scan(z,rr,n):
         rows=[K.one_ring(Space,rad,float(r),n,z,False) for r in rr]
-        return {k:f([v[k] for v in rows]) for k,f in [('error',max),('focal',max),('projection',min),('bottom_height',min),('max_planar_radius',max)]}|{'at_error':float(rr[np.argmax([v['error'] for v in rows])]),'at_focal':float(rr[np.argmax([v['focal'] for v in rows])])}
+        return {k:f([v[k] for v in rows]) for k,f in [('error',max),('focal',max),('projection',min),('bottom_height',min),('maximum_projected_radius',max)]}|{'at_error':float(rr[np.argmax([v['error'] for v in rows])]),'at_focal':float(rr[np.argmax([v['focal'] for v in rows])])}
     par=scan(c,fine,119);vv,markgrad,fixed_weights=signed(F,K,M,rad,c,p,q,True);base=min(vv.values());records=[]
     vec=np.cos(.719*np.arange(len(c)));vec[-3:]=0;vec/=np.linalg.norm(vec)
     hh=2e-6;rr=.746
@@ -169,7 +169,7 @@ def main(paths):
                 if rough['error']>=par['error'] or rough['focal']>par['focal']+.0001 or rough['projection']<.03:continue
                 check=scan(trial,fine,119)
                 if (check['error']>=par['error']-1e-7 or check['focal']>max(.9998,par['focal']) or
-                        check['projection']<.03 or check['bottom_height']<.29 or check['max_planar_radius']>1.06000000001):
+                        check['projection']<.03 or check['bottom_height']<.29 or check['maximum_projected_radius']>1.06000000001):
                     radii=np.unique(np.r_[radii,check['at_focal'],check['at_error']]);continue
                 marks=signed(F,K,M,rad,trial,p,q,False)
                 if min(marks.values())<.998*base:continue
