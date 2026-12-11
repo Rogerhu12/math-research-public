@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-nested-preselection-at-bounded-degree-overhead-and-root-discriminant-polynomial-in-the-torsion-level",
+  "summary": "显式选取有界次可解域上的局部基，预置域嵌套，正规闭包的对数根判别式 O(n log p)，次数仅损失绝对常数；普通目标两列投影对每个共轭形式直线同时可逆。单行和全向量均保留对应原标记商。",
+  "gap": "相较逐个深度的精确最小次数，这里另取有界次可解域。两项控制仍未排除原域类群。",
+  "more": "需要只对实际异常对有效的额外关系。",
+  "msg": "control normal closure discriminants in nested preselection with bounded degree overhead"
+ }
+]
