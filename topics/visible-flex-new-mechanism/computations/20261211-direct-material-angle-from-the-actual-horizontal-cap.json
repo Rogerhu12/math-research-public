@@ -216,5 +216,6 @@
     32
   ],
   "polar_cutoff": 0.16,
-  "inspection": "Read the first accepted actual curl cap, evaluate the same exact physical functions with stable polar polynomials, and integrate the complete material chart. No physical optimization step is repeated."
+  "inspection": "Read the first accepted actual curl cap, evaluate the same exact physical functions with stable polar polynomials, and integrate the complete material chart. No physical optimization step is repeated.",
+  "startup_repair": "Keep the synthetic round-cap height array distinct from its constant waist scale. The prior start stopped before evaluating a saved physical cap."
 }
