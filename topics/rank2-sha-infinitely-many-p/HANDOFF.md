@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d21273d64804469d0cb724d990554fe689e5f65c
+最近读过的提交：7b30756df7593ea7f1b34f3904854a52231fda17
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1879：One-digit transport at the second prime for all ideal Hecke returns
-
-以全好理想为后续 Hecke 指标，先取真实全 q 入边，固定旧余类的返格只保留模 r 一层射影运输，连 p 标签也去掉，实际重数列张成全部 Λ_M 像。借 K=Q(√21) 的单位归一、有限个非奇异平面碰撞限制和矩阵系数的支集秩界，无损保留全部小素数行。[完整证明](results/R1879-one-digit-transport-at-the-second-prime-for-all-ideal-hecke-returns.md)。
 
 ### R1880：The four original differences over algebraic germs and an adelic radius bound
 
@@ -43,3 +39,7 @@
 ### R1884：Reflection primes, a rational descent of the two Robert cups, and a single ideal in a division point field
 
 同时取惯性的辅助素数后，两枚原三次 Robert 杯积之差经三同源下降至有理数域。两个层次的 Frobenius 各只需一个有理标量，得到全深消失密度及首层 p 的负二次幂阈值，并以一个与辅助素数无关的除点域里单个范数理想给出精确检验。[完整证明](results/R1884-reflection-primes-a-rational-descent-of-the-two-robert-cups-and-a-single-ideal-in-a-division-point-field.md)。
+
+### R1885：Bounded orders on simultaneous prime tuples and exact differences in ring class fields
+
+以 Maynard 正权同时取固定斜率的素数 qᵢ=dᵢn−1，n 平方自由且最小素因子趋于无穷。所有分裂型下，整条一重或二重环类导数在另一 w 处乘 d_w 后的阶只含 usual 主部为零的因子。原目标若失败则全局差分有固定乘数，约化点阶一致有界。[完整证明](results/R1885-bounded-orders-on-simultaneous-prime-tuples-and-exact-differences-in-ring-class-fields.md)。

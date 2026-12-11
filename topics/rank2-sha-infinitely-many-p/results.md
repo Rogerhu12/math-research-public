@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1885（Bounded orders on simultaneous prime tuples and exact differences in ring class fields）**。以 Maynard 正权同时取固定斜率的素数 qᵢ=dᵢn−1，n 平方自由且最小素因子趋于无穷。所有分裂型下，整条一重或二重环类导数在另一 w 处乘 d_w 后的阶只含 usual 主部为零的因子。原目标若失败则全局差分有固定乘数，约化点阶一致有界。[完整证明](results/R1885-bounded-orders-on-simultaneous-prime-tuples-and-exact-differences-in-ring-class-fields.md)。
+
 - **R1884（Reflection primes, a rational descent of the two Robert cups, and a single ideal in a division point field）**。同时取惯性的辅助素数后，两枚原三次 Robert 杯积之差经三同源下降至有理数域。两个层次的 Frobenius 各只需一个有理标量，得到全深消失密度及首层 p 的负二次幂阈值，并以一个与辅助素数无关的除点域里单个范数理想给出精确检验。[完整证明](results/R1884-reflection-primes-a-rational-descent-of-the-two-robert-cups-and-a-single-ideal-in-a-division-point-field.md)。
 
 - **R1883（The primitive character determinant of the marked inverse at both study places and every fixed external place）**。原标记函数及三阶逆的最高层特征行列式满足固定比值 q³。两个研究素位的赋值由连通高斯和与各驯角色的两项 Mellin 首次数精确给出，每个固定外素位在充分高层对每一个本原特征均只保留已知的垂直因子。[完整证明](results/R1883-the-primitive-character-determinant-of-the-marked-inverse-at-both-study-places-and-every-fixed-external-place.md)。
