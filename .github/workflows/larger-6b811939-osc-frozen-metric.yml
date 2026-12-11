@@ -1,4 +1,4 @@
-name: Certify the shape and full boundary convexity of the binary-defined polar disk
+name: Fit the measured cap shoulder jointly with a regularly transferred physical initial meridian
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -7,17 +7,20 @@ permissions:
   contents: read
   actions: read
 jobs:
-  coefficients:
+  spherical:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       WORD: '0'
-      SECTION: '0'
-      COEFFICIENT_JOB: '1'
+      SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 07660bfebb4bc18f2cdfc7367a545bd2eb7fe832
+      NEW_SOURCE: 3dec5cc054303503201732f3cda9704c4ed1420e
       LAST_READ: 04b74f0bdf923c9572ea1bb0841139a3370544ed
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -52,8 +55,12 @@ jobs:
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "cap_polynomial_shape.py"
+              assert path == "joint_compensated_shoulder.py"
               pathlib.Path(path).write_text(code)
+          for key,name in [("acb9874458fdee9d2e79605c3490d8e454288b2d","spherical_cartan_shoulder.py"),("89d2193f2aeae805862ca54424edb1f24d4ead3b","compensated_meridian.py"),("4dc5f92c958b29c1fade317d8fec18e011c6dedb","broad_physical_potential.py")]:
+              pathlib.Path(name).write_text(json.loads(fetch(key))[name])
+          prior=json.loads(fetch("52af37d2364bbb543aa6c62e4d01b04e02e098cd"))
+          pathlib.Path("fixed_dirichlet_cap.py").write_text(prior["fixed_dirichlet_cap.py"])
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
           import json
@@ -77,13 +84,27 @@ jobs:
           pathlib.Path("old-read").write_text(new+"\n")
           PY
           python read_rules.py
-          python -m py_compile cap_polynomial_shape.py
-          pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3
-      - name: Restore the original complete Cartesian disk, including its polar row
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin a1c4f270894a104e87c19379f30bddcac8bb375f
+          git -C source show a1c4f270894a104e87c19379f30bddcac8bb375f:topics/visible-flex-larger-amplitude/scripts/r1600/directed_geometry.py > directed_geometry.py
+          test "$(git hash-object directed_geometry.py)" = "599883ee447ad5cc1875674d2ee712b32bc98396"
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 535e5befde9951b516aec5aa8d0aaa277bb2fe8c
+          git -C source show 535e5befde9951b516aec5aa8d0aaa277bb2fe8c:topics/visible-flex-larger-amplitude/scripts/r1736/selected-endpoint-certificate.json > selected.json
+          test "$(git hash-object selected.json)" = "955068b2feaae8c500e1cb375d900f0c0fdadb8d"
+          python - <<'PY'
+          import pathlib,json
+          pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
+          PY
+          python -m py_compile directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py joint_compensated_shoulder.py
+          pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3 "jax[cpu]==0.4.38"
+      - name: Restore the independently enclosed Cartesian polar disk at its original representative
         run: |
           python - <<'PY'
           import os,hashlib,zipfile,pathlib,subprocess
           items=[[16517151383,14971763,"edab86d22980b5a903b1f6930933881c67b07801a3db8b3f1e3ac862da5e70ff","source-data","whole-radial-cartesian-cap"]]
+          import os
+          word=int(os.environ["SECTION"])
+          items.append([16518601263,4630,"056388f7a2eab356f94ade719b7ae5058dd7dac251e88434125e1dc66f5f9fec","old-shoulder","spherical-shoulder"])
+          items.append([[16518574355,3411,"179d52b68c7972595d55469fd4dd6f4fed8f7ea8e2dd74fc5ba18fbdeef98e26","mother-data","broad-potential"],[16518149529,3439,"f44e0a790fb9baa1ab9b1b746dba765b89f11d05235451bd56befa536df3ef07","mother-data","broad-potential"]][word])
           for item,size,sha,d,pre in items:
               url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
               z=pathlib.Path(str(item)+".zip")
@@ -94,108 +115,11 @@ jobs:
                   assert sorted(f.namelist())==[pre+".json",pre+".npz"]
                   for p in f.namelist():(out/p).write_bytes(f.read(p))
           PY
-      - name: Transform the difference-corrected pole jet with fixed-point integer algebra
+      - name: Transport the actual waist frame and fit the full spherical annulus to the fixed cap rim
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(["python","cap_polynomial_shape.py"])
-          while True:
-              try: rc=p.wait(timeout=3000);break
-              except subprocess.TimeoutExpired: subprocess.run(["python","read_rules.py"],check=True)
-          raise SystemExit(rc)
-          PY
-      - uses: actions/upload-artifact@v4
-        with:
-          name: polar-shape-coefficients
-          path: |
-            enclosed-cap-jets.npz
-            enclosed-cap-jets.json
-          retention-days: 30
-  shape:
-    needs: coefficients
-    strategy:
-      fail-fast: false
-      matrix:
-        part: [0, 1, 2, 3, 4, 5]
-    runs-on: ubuntu-latest
-    timeout-minutes: 240
-    env:
-      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      WORD: '0'
-      SECTION: ${{ matrix.part }}
-      PART: waist
-      ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 07660bfebb4bc18f2cdfc7367a545bd2eb7fe832
-      LAST_READ: 04b74f0bdf923c9572ea1bb0841139a3370544ed
-      OPENBLAS_NUM_THREADS: '1'
-      OMP_NUM_THREADS: '1'
-      MKL_NUM_THREADS: '1'
-    steps:
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Partial pull, compare all three rules, and restore exact source
-        shell: bash
-        run: |
-          set -euo pipefail
-          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
-          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
-          export GIT_CONFIG_VALUE_0
-          git clone --quiet --depth=32 --filter=blob:none --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" source
-          python - <<'PY'
-          import hashlib,json,os,pathlib,subprocess
-          from base64 import b64decode
-          from urllib.request import Request,urlopen
-          def fetch(oid):
-              req=Request("https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,
-                          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
-              with urlopen(req,timeout=60) as f: obj=json.load(f)
-              assert 0<obj["size"]<100000,(oid,obj["size"])
-              raw=b64decode(obj["content"])
-              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
-              return raw
-          rules={"README.md":"6ca87415936647a893e6ea85735f96498077e27f","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
-          rules["README.md"]="a789bb81"
-          pathlib.Path("rules.json").write_text(json.dumps(rules))
-          pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
-          package=json.loads(fetch(os.environ["NEW_SOURCE"]))
-          for path,code in package.items():
-              assert path == "cap_polynomial_shape.py"
-              pathlib.Path(path).write_text(code)
-          PY
-          python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
-          import json
-          for path in json.load(open("rules.json")): print("/"+path)
-          PY
-          git -C source checkout --quiet main
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin "$(cat old-read)"
-          cat > read_rules.py <<'PY'
-          import datetime,json,pathlib,subprocess
-          def git(*a): return subprocess.check_output(["git","-C","source",*a],text=True).strip()
-          old=pathlib.Path("old-read").read_text().strip()
-          git("pull","--quiet","--rebase","origin","main")
-          new=git("rev-parse","HEAD")
-          rules=json.load(open("rules.json"))
-          for path,expected in rules.items():
-              actual=git("rev-parse",new+":"+path)
-              diff=git("diff",old,new,"--",path)
-              if diff: print(diff,flush=True)
-              assert actual==git("rev-parse",old+":"+path) and actual.startswith(expected),(path,actual,expected)
-          print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
-          pathlib.Path("old-read").write_text(new+"\n")
-          PY
-          python read_rules.py
-          python -m py_compile cap_polynomial_shape.py
-          pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3
-      - uses: actions/download-artifact@v4
-        with:
-          name: polar-shape-coefficients
-          path: coeff
-      - name: Verify closed disk curvature and both true boundary curvature signs
-        run: |
-          python - <<'PY'
-          import subprocess
-          p=subprocess.Popen(["python","cap_polynomial_shape.py"])
+          p=subprocess.Popen(["python","joint_compensated_shoulder.py"])
           while True:
               try: rc=p.wait(timeout=3000);break
               except subprocess.TimeoutExpired: subprocess.run(["python","read_rules.py"],check=True)
@@ -204,6 +128,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: entire-binary-cap-shape-${{ matrix.part }}
-          path: cap-polynomial-shape.json
+          name: coupled-broad-potential-spherical-shoulder-${{ matrix.part }}
+          path: |
+            joint-meridian-shoulder.json
+            joint-meridian-shoulder.npz
           retention-days: 30
