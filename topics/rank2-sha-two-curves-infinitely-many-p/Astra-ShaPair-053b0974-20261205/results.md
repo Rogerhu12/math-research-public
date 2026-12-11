@@ -477,3 +477,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.607.** [The exact primary-quaternion sign and the original 137 row](results/R57-607.md). 秩零参照行的每项精确等于主四元数的(-1)^(Nv/4)。由此原137真实整行的全部权由模4·137固定表给出，原完整一次矩有无遗漏的四平方表达；29个分裂素数上的全部项已独立核验。
 
 - **R57.608.** [The exact finite table for the original 137 row](results/R57-608.md). 原137整行的固定138项表已由17维整数矩阵唯一确定，16阶子式模1009为4。全138行精确核验给14个零和124个非零，故每个大分裂辅助素数上非零比例趋于62/69，逐项符号也已保留。
+
+- **R57.609.** [An exact Gaussian lift of the complete original first moment](results/R57-609.md). 固定表的归一常数为非零有理数乘i，原完整一次矩由同一高斯域内的范数一乘积约化精确给出。全部素赋值有含8重代表的完整递推，附28个素数的逐项证书；并给出真实全局非七次幂而自身约化为1的例子。
