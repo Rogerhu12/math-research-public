@@ -1,0 +1,103 @@
+{
+  "deps": [],
+  "height": 1.424,
+  "pole": 1.08,
+  "base": 0.323,
+  "gap": 0.895,
+  "motion": 0.0168,
+  "start_K": -0.25,
+  "pole_curvature": 1.4904758947841807,
+  "length": 2.285732426255858,
+  "R": 0.2982,
+  "knots": [
+    0,
+    0.008,
+    0.019,
+    0.041,
+    0.078,
+    0.121,
+    0.175,
+    0.242,
+    0.319,
+    0.398,
+    0.479,
+    0.565,
+    0.652,
+    0.743,
+    0.83,
+    0.896,
+    0.948,
+    0.98,
+    1
+  ],
+  "profile_knots": [
+    0,
+    0.032,
+    0.078,
+    0.121,
+    0.175,
+    0.242,
+    0.319,
+    0.398,
+    0.479,
+    0.565,
+    0.652,
+    0.743,
+    0.83,
+    0.896,
+    0.958,
+    1
+  ],
+  "shape_modes": 13,
+  "time_controls": [
+    0,
+    0.5,
+    1
+  ],
+  "seam_width": 1.3,
+  "schedule": [
+    {
+      "steps": 45,
+      "angles": 54,
+      "off": [
+        0.078,
+        0.307,
+        0.536,
+        0.872
+      ],
+      "times": [
+        0,
+        0.5,
+        1
+      ],
+      "focus": 0.972,
+      "hinge": 0.006,
+      "bend": 1.7,
+      "mu": 0.00005
+    },
+    {
+      "steps": 53,
+      "angles": 77,
+      "off": [
+        0.015,
+        0.165,
+        0.421,
+        0.594,
+        0.769,
+        0.941
+      ],
+      "times": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "focus": 0.972,
+      "hinge": 0.005,
+      "bend": 4.1,
+      "mu": 0.00014
+    }
+  ],
+  "continuation": "Eliminate Gauss pointwise and fit the actual two Codazzi entries, with a common arclength profile and time-dependent shapes. Integrate actual position and frame from the pole at nine clocks, align to the true moving oval, impose the three seam jets and measure the entire resulting differential. Repeat physical reconstruction with doubled sampling at the three control clocks."
+}
