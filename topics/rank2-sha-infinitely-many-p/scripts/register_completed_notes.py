@@ -547,6 +547,36 @@ if request.get("locate_half_integral_theta") is True:
     print("HALF_THETA_END", count, flush=True)
     save_latest_revision("half-theta-reading", head, when)
 
+if request.get("locate_inert_weight_one") is True:
+    head, when = pull()
+    print("INERT_WT1_START", flush=True)
+    pattern = re.compile(
+        r"weight[- ]one.{0,45}(inert|tangent|derivative|deform|stabili|Hida|slope)"
+        r"|(?:inert|derivative|Hida|deform).{0,45}weight[- ]one|overconvergent generalized"
+        r"|Bella[iï]che.{0,20}Dimitrov|Darmon.{0,12}Lauder|Darmon.{0,14}Rotger"
+        r"|anti.{0,14}(?:theta|weight.one).{0,32}derivative|anti.{0,14}logarithm.{0,30}theta"
+        r"|权一.{0,30}(?:变形|导数|非普通|切向|超收敛)|(?:变形|导数|超收敛).{0,30}权一", re.I
+    )
+    count = 0
+    for filename in sorted((TOPIC / "notes").glob("*.md")):
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}-[a-z0-9-]+\.md", filename.name):
+            continue
+        if filename.is_symlink() or not filename.is_file():
+            continue
+        matches = []
+        for number, line in enumerate(filename.read_text().splitlines(), 1):
+            found = pattern.search(line)
+            if found:
+                matches.append((number, line[max(0,found.start()-95):found.end()+150]))
+        if not matches:
+            continue
+        print("INERT_WT1_NOTE", filename.name, len(matches))
+        for number, content in matches[:2]:
+            print("INERT_WT1_LINE", number, content)
+        count += len(matches)
+    print("INERT_WT1_END", count, flush=True)
+    save_latest_revision("inert-weight-one-reading", head, when)
+
 for item in request.get("entries", []):
     number = int(item["number"])
     head, when = pull()
