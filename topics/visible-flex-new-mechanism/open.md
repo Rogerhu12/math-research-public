@@ -34,7 +34,7 @@
 
 [全周实镜与同材轴互换](results/R940-swept-material-reflections-and-the-endpoint-meridian-swap-test-every-common-comparison-tensor.md) 扫镜迫近径g；旧端同材轴交换严迫任意g误>.01633631905。17个新实物34条整轴距初长均<6.064e−12，双轴外仍须全谱。
 
-[新实闭球两轴全Gram](results/R940-a-global-regular-registration-with-full-gram-control-on-the-actual-mirrors-and-waist.md) 首四根修正体全时闭嵌入与异像，固定g使整腰极点零误、双轴全谱<2.036e−7；其焦量实测2.654超限，改物继续。
+[九个真实腰自由度](results/R940-nine-physical-waist-directions-with-fixed-macroscopic-chords-and-a-protected-image-invariant.md) 换支撑函数保总腰长、双端弦差.895和鞍腰K，18与20频固定刚体角，12频余弦区分所有时刻。定宽二喷延拓已给，须和内盘覆盖全管。
 
 [五十步真实自由角](notes/R940-fifty-accepted-physical-steps-with-a-free-regular-angle-and-the-four-integral-successor.md) 完整相对谱九时峰.050355，焦.997751、初包球1.480286，尚无整域证。实末场嵌套扩充，另一物保同长四根。
 
