@@ -1,0 +1,105 @@
+{
+  "run": 48728014630,
+  "parameters": {
+    "python": "3.12",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "jax": "0.4.38 x64 CPU",
+    "inputs": [
+      "scripts/r1789/four_turn_rim.py",
+      "scripts/r1815/star_port_geometry.py",
+      "scripts/r1835/capsule_word.py"
+    ],
+    "run": "CAPSULE_STAR=<word> python -u capsule_word.py",
+    "fit": [
+      [
+        17,
+        28,
+        5,
+        65
+      ],
+      [
+        27,
+        44,
+        7,
+        95
+      ]
+    ],
+    "independent_checks": [
+      [
+        33,
+        56,
+        9
+      ],
+      [
+        53,
+        88,
+        13
+      ]
+    ],
+    "extra_radial_fractions": [
+      0.006,
+      0.028,
+      0.972,
+      0.994
+    ]
+  },
+  "words": [
+    {
+      "word": "geometry7",
+      "job": 149790213909,
+      "files": {
+        "capsule_word.json": {
+          "bytes": 8408,
+          "sha256": "df6d27c490179f525d5e53e2f5849e7d65f903df38e003cffcde83c2b65c3758"
+        },
+        "capsule_word.npz": {
+          "bytes": 9206,
+          "sha256": "fc00aec1b4577f6194df2e83f0facbcc22583a43ba1b0f863ec0c9542d0f353d"
+        }
+      }
+    },
+    {
+      "word": "geometry11",
+      "job": 149790214053,
+      "files": {
+        "capsule_word.json": {
+          "bytes": 8166,
+          "sha256": "6dd5d67e514eb6a0dee4a701bdc8f86f9b1bb2fe7aab83857b8f439e02413df2"
+        },
+        "capsule_word.npz": {
+          "bytes": 13417,
+          "sha256": "160d1625da94603b2e86f54c5aca0b4918566118613060fd96e83a7587626205"
+        }
+      }
+    },
+    {
+      "word": "coupled7",
+      "job": 149790214080,
+      "files": {
+        "capsule_word.json": {
+          "bytes": 8256,
+          "sha256": "a082d7ac62b46d44da0f9983595cb37409d08f7529260172eb8e43bcf11f3f76"
+        },
+        "capsule_word.npz": {
+          "bytes": 9206,
+          "sha256": "5a5c19b91a53c02bd71a1b8746475f33478f5c19747af8cc7f0604c5861522af"
+        }
+      }
+    },
+    {
+      "word": "coupled11",
+      "job": 149790214108,
+      "files": {
+        "capsule_word.json": {
+          "bytes": 8405,
+          "sha256": "5709916663ea8e14445120e2cffc5a6526072646c6a8676813158baf79eb347f"
+        },
+        "capsule_word.npz": {
+          "bytes": 13373,
+          "sha256": "417ce6dde92217db4bfc798796199442546743b7e2ffd93d2168b4c90f1b9a92"
+        }
+      }
+    }
+  ]
+}

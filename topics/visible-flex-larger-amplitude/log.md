@@ -553,3 +553,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1846. Completed four whole-movie integral/normal-ball audits and four independent variation calibrations. All .32 ball tests find violations. The auxiliary weight-broadcasting error is documented and corrected without changing any position solve.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1816. Selected volume-distinct endpoints inside the actual balanced motion neighborhood and tested two physical waist charts and four fitted complete bodies.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1835. Four capsule-seeded spherical fits gave large independent metric, support, curvature and radius defects despite retaining the true hard two-jets.
