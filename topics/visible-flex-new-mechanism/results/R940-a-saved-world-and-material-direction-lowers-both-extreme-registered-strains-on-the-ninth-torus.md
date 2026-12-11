@@ -23,6 +23,8 @@ The continuous geometric cover of this same integer world leaves 18,718 focal ce
 
 The exact pending address table and its original interval inputs are in run `48692904724`, artifact `16481938608`, SHA-256 `5d269bb515c1e3265bdb49f4222a5c1fe310475054531f143891bd8a2c102192`.
 
+The directed marked energy calculation on the preceding $.32328406870$ world gives a generalized energy ratio of at least $1.10748564403$ between knots 0 and 315. The common relative tensor error is therefore greater than $.05100183924$ for every marking-preserving reparametrization, since a common metric with relative tolerance $e$ bounds this ratio by $(1+e)/(1-e)$. The new $.32240836049$ world requires its own directed inequalities.
+
 ## A second accepted one-thirty-second world step
 
 On the same 698 times, material sites and frozen tensor, two new full world and material directions were evaluated. The first direction, at gain $1/32$, reduces the two relative strain extrema from $.32248730405,.32328406870$ to $.32158748746,.32240836049$. Their respective time coordinates are $.00425773196$ and $.00158618151$. For this new world $D_0\le 2.588826416$, the two signed material displacements exceed $.30746890 D_0$ and $.57582506 D_0$, and the unmarked image displacement exceeds $.1888656911$ in absolute length. The material determinant margin exceeds $.99532309$. All 450 finite geometry times pass at a peak ratio $.995933861$. The marked character range falls to $.16996866$, while the measured marked harmonic discrepancy increases to $.09058786$. The continuous cover of the preceding world applies to its own coefficients.
