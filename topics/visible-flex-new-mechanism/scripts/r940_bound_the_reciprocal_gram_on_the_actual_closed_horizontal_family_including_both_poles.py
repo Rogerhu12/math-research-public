@@ -69,6 +69,38 @@ def extend():
  if(depth>=10 && x.b-x.a>1.e-7 && depth%3!=1 &&
    (x.a<-.99999||x.b>.99999) && (x.b-x.a)>(u.b-u.a)*(u.b-u.a)*8)dir=true;
  auto l=make_unique<Box>(),r=make_unique<Box>();split(b,""")
+    cpp=cpp.replace(' if(depth>=7&&(depth-7)%6==0){',"""
+ double scores[3]={0,0,0};
+ if(depth>=7){
+  for(int k:{1,4,5,7,10,11,12,13,14,15,16}){
+   double weights=1.;
+   if(k>=6 && k<12)weights=exp(-18*.5*(u.a+u.b));
+   double va=0,da=0,db=0,dt=0;
+   for(int i=0;i<M;i++)for(int j=0;j<N;j++){
+    double p=b.a[k][0][i][j]*(1-.5*(t.a+t.b))+b.a[k][1][i][j]*.5*(t.a+t.b);
+    va=max(va,abs(p));
+    dt=max(dt,abs(b.a[k][1][i][j]-b.a[k][0][i][j])*(t.b-t.a));
+    if(i<M-1){
+     double q=b.a[k][0][i+1][j]*(1-.5*(t.a+t.b))+b.a[k][1][i+1][j]*.5*(t.a+t.b);
+     da=max(da,5*abs(q-p));
+    }
+    if(j<N-1){
+     double q=b.a[k][0][i][j+1]*(1-.5*(t.a+t.b))+b.a[k][1][i][j+1]*.5*(t.a+t.b);
+     db=max(db,11*abs(q-p));
+    }
+   }
+   double fac=weights/max(.06,va*weights);
+   scores[0]+=fac*da;scores[1]+=fac*db;scores[2]+=fac*dt;
+   if(k>=6&&k<12)scores[0]+=fac*va*18*(u.b-u.a);
+  }
+  scores[0]+=6*(u.b-u.a);
+  scores[1]+=abs(sqrt(max(0.,1-x.a*x.a))-sqrt(max(0.,1-x.b*x.b)));
+ }
+ if(depth>=7 && scores[2]>max(scores[0],scores[1])){
+""")
+    cpp=cpp.replace(' auto l=make_unique<Box>(),r=make_unique<Box>();split(b,',"""
+ if(depth>=7)dir=scores[1]>scores[0];
+ auto l=make_unique<Box>(),r=make_unique<Box>();split(b,""")
     box.CPP=cpp
 
 if __name__=="__main__":
