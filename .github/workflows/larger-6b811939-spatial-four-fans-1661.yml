@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=64b89ef409f1a947c64981b0e45b71b6ac314344
+          baseline=78f14ae59d0e4ff32b75d3a09f61760cb6ce0a93
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -29,464 +29,511 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Enclose the scalar match on the full circular ridge
+      - name: Probe the missing middle intervals by oblique cuts in straight and relaxed chambers
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
-          cat > pole_radius.py <<'POLE_RADIUS'
+          cat > double_turn.py <<'DOUBLE_BENDS'
           #!/usr/bin/env python3
-          # Outward enclosures in units of 10^(-16), using only integer arithmetic.
-          from math import isqrt, atan2,cos,sin,pi
-          import json
-          D=10**16
-          def ce(n,d):return -((-n)//d)
-          class E:
-              def __init__(self,a,b=None):
-                  if isinstance(a,E):self.a=a.a;self.b=a.b
-                  else:
-                      assert type(a)==int
-                      self.a=a if b is not None else D*a
-                      self.b=b if b is not None else D*a
-                  assert self.a<=self.b
-              def __neg__(x):return E(-x.b,-x.a)
-              def __add__(x,y):
-                  y=E(y);return E(x.a+y.a,x.b+y.b)
-              __radd__=__add__
-              def __sub__(x,y):return x+(-E(y))
-              def __rsub__(x,y):return E(y)+(-x)
-              def __mul__(x,y):
-                  y=E(y);u=(x.a*y.a,x.a*y.b,x.b*y.a,x.b*y.b)
-                  return E(min(u)//D,ce(max(u),D))
-              __rmul__=__mul__
-              def __truediv__(x,y):
-                  y=E(y);assert y.a>0
-                  return E((x.a*D)//(y.a if x.a<0 else y.b), ce(x.b*D,y.b if x.b<0 else y.a))
-              def __rtruediv__(x,y):return E(y)/x
-              def mid(x):return (x.a+x.b)/(2*D)
-              def __repr__(x):return repr((x.a,x.b))
-          def hull(x,y):return E(min(x.a,y.a),max(x.b,y.b))
-          def sqrt(x):
-              x=E(x);return E(isqrt(x.a*D),isqrt(x.b*D)+1)
-          def cs(x,n):
-              assert x.a>=0 and x.b<=32*D//10
-              t=E(1) if n==0 else x;f=t
-              for k in range(n+2,n+34,2):
-                  t=-(t*x*x)/(k*(k-1));f=f+t
-              return f+E(-1,1)
-          def acpoint(n):
-              from math import acos as guess
-              assert abs(n)*100<99*D
-              k=round(guess(n/D)*D)
-              e=1000
-              assert 0<k-e<k+e<31415926535897932
-              assert cs(E(k-e,k-e),0).a>n and cs(E(k+e,k+e),0).b<n
-              return E(k-e,k+e)
-          def acos(x):
-              return E(acpoint(x.b).a,acpoint(x.a).b)
-          def qtr(n,m):return E(n)/m
-          PI=E(31415926535897932,31415926535897933)
-          def enc(x):return [x.a,x.b]
-          
-          Q=qtr(67,100);d=qtr(509,100);w=qtr(1004,1000)/Q;L=qtr(614,100);m=qtr(6,1000)
-          def sq(x):return E(0 if x.a<=0<=x.b else min(x.a*x.a,x.b*x.b)//D,ce(max(x.a*x.a,x.b*x.b),D))
-          def mixed(x,y):return E(min(x.a,y.a),min(x.b,y.b))
-          def sinbox(x):
-              if x.a<0:
-                  if x.b<=0:return -sinbox(-x)
-                  assert x.b<D and x.a>-D
-                  return E(-cs(E(-x.a,-x.a),1).b,cs(E(x.b,x.b),1).b)
-              z=hull(cs(E(x.a,x.a),1),cs(E(x.b,x.b),1))
-              if 2*x.a<=PI.b and 2*x.b>=PI.a:z=hull(z,E(1))
-              return z
-          def cosbox(x):
-              if x.b<0:return cosbox(-x)
-              if x.a<0:return hull(E(1),cs(E(max(-x.a,x.b),max(-x.a,x.b)),0))
-              return hull(cs(E(x.a,x.a),0),cs(E(x.b,x.b),0))
-          
-          
-          def upper(x):return E(max(0,x.a),max(0,x.b))
-          def big(a,b):return E(max(a.a,b.a),max(a.b,b.b))
-          def negpart(x):return E(min(0,x.a),min(0,x.b))
-          
-          class J:
-              def __init__(x,a,b=0):
-                  if isinstance(a,J): x.v,x.d=a.v,a.d
-                  else:x.v,x.d=E(a),E(b)
-              def __neg__(x):return J(-x.v,-x.d)
-              def __add__(x,y):
-                  y=J(y);return J(x.v+y.v,x.d+y.d)
-              __radd__=__add__
-              def __sub__(x,y):return x+(-J(y))
-              def __rsub__(x,y):return J(y)-x
-              def __mul__(x,y):
-                  y=J(y);return J(x.v*y.v,x.v*y.d+x.d*y.v)
-              __rmul__=__mul__
-              def __truediv__(x,y):
-                  y=J(y);v=x.v/y.v;return J(v,(x.d-v*y.d)/y.v)
-              def __rtruediv__(x,y):return J(y)/x
-              def __repr__(x):return str(x.v)
-              def mid(x):return x.v.mid()
-          def js(x):
-              x=J(x);return J(sinbox(x.v),x.d*cosbox(x.v))
-          def jc(x):
-              x=J(x);return J(cosbox(x.v),-x.d*sinbox(x.v))
-          def ja(x):
-              x=J(x);return J(acos(x.v),-x.d/sqrt(1-sq(x.v)))
-          def jr(x):
-              x=J(x);v=sqrt(x.v);return J(v,x.d/(2*v))
-          def j2(x):
-              x=J(x);return J(sq(x.v),2*x.v*x.d)
-          def mpt(fun,l,h,n,check=None):
-              # Uniform variable on each panel. Remainder bounded using the
-              # oscillation of the derivative over the panel.
-              l,h=J(l),J(h)
-              assert (h-l).v.a>0
-              a=(h-l)/n
-              total=None
-              for k in range(n):
-                  t=l+(2*k+1)*a/2
-                  x=J(t.v+E(-ce(a.v.b,2),ce(a.v.b,2)),1)
-                  vals=fun(t)
-                  jets=fun(x)
-                  if check:check(x)
-                  if total is None:total=[E(0) for _ in vals]
-                  for i,(v,u) in enumerate(zip(vals,jets)):
-                      err=ce(a.v.b*(u.d.b-u.d.a),8*D)
-                      total[i]+=v.v+E(-err,err)
-              return [J(v*a.v) for v in total]
-          def rg(v):return [v.v.a,v.v.b]
-          def hit(n):
-              q=J(Q);P=J(PI);u=J(w);b0=J(d)/2;l=J(L);flat=J(m)
-              h=jr(1-q*q);c=1/jr(1+q*q);e=ja(-q*q)/2
-              a0=b0-c*e; Cs=h*(u-q*c*e);C=h*(u+q*c*e)
-              A=a0+q*C/h;B=a0-q*C/h;p=a0+q*Cs/h;Y=a0-q*Cs/h
-              O=Y+2*h;Z=Cs+2*q;a=ja(-q);bl=l-a-flat
-              H=C+jr(bl*bl-j2(A-flat));ell=(A-flat)/(H-C)
-              R=J(qtr(201,100));xs=p-(1/c-q)*R
-              base=ja(q*c);ct=q*c;st=c
-              def shot(T):
-                  sn,co=js(T),jc(T)
-                  X=O-2*sn;V=Z+2*co
-                  b=(l-P-a+2*T-X)/(1+co)
-                  return b,V+sn*b-H,X+b*co,V,X
-              lo=.50;hi=.55
-              for i in range(43):
-                  t=.5*(lo+hi)
-                  if shot(J(E(round(t*D),round(t*D))))[1].mid()>0:hi=t
-                  else:lo=t
-              k=round(t*D);T=J(E(k-2*10**7,k+2*10**7))
-              b0,f0,*_=shot(J(E(T.v.a,T.v.a)))
-              b1,f1,*_=shot(J(E(T.v.b,T.v.b)))
-              assert b0.v.a>0 and f0.v.b<0 and f1.v.a>0
-              b,ff,M,V,X=shot(T)
-              def clip(beta):
-                  sb,cb=js(beta),jc(beta)
-                  F=sb-ell*h*cb;Fp=cb+ell*h*sb;L=ell*q
-                  B=(xs+ell*(Cs-C+h*R+2*q)+R*F-A)/2
-                  g=j2(F)+j2(L)
-                  W=jr(g-j2(B))
-                  sn=(F*B+L*W)/g;co=(L*B-F*W)/g
-                  dd=R-2*sn;dot=-dd*Fp/(2*W)
-                  return sn,co,dot,sb,cb
-              ss,cc,*_=clip(J(0))
-              s1,c1,*_=clip(base)
-              t0=ja(cc);tt=ja(c1)
-              mx=jr(1+ell*ell)
-              def xmax(z):return A-ell*(z-C)
-              def edge(zp,yp,sn,co,sb,cb):
-                  dot=(sn*sb+ell*(q*co-h*sn*cb))/mx
-                  return jr(j2(mx*zp)+j2(yp))*ja(dot)
-              def linear(theta):
-                  sn=js(theta);co=jc(theta)
-                  U=(A-p+ell*(C-Cs-2*q*(1-co))+2*sn/c)/(q+ell*h)
-                  delta=U-(R-(R-2*sn)*ct)
-                  du=(2*co/c-2*q*ell*sn)/(q+ell*h)
-                  zp=h*du+2*q*sn
-                  yp=-q*du+2*h*sn
-                  y=Y-q*U+2*h*(1-co)
-                  if theta.d.a>0:
-                      assert zp.v.a>0 and y.v.a>0
-                  return [2*delta/c,-delta/c,mx*y*zp,edge(zp,yp,sn,co,st,ct)]
-              def angle(beta):
-                  sn,co,dot,sb,cb=clip(beta)
-                  theta=ja(co)
-                  U=R-(R-2*sn)*cb
-                  du=2*co*dot*cb+(R-2*sn)*sb
-                  zp=h*du+2*q*sn*dot
-                  yp=-q*du+2*h*sn*dot
-                  y=Y-q*U+2*h*(1-co)
-                  if beta.d.a>0:
-                      assert zp.v.b<0 and y.v.a>0 and co.v.a>0
-                  return [2*R*theta-4*(1-co),-R*theta+4*(1-co),-mx*y*zp,edge(zp,yp,sn,co,sb,cb)]
-              def axial(theta):
-                  sn,co=js(theta),jc(theta)
-                  z=Cs+2*h*sn+2*q*(1-co);y=Y-2*q*sn+2*h*(1-co)
-                  zp=2*h*co+2*q*sn;yp=-2*q*co+2*h*sn
-                  if theta.d.a>0:
-                      assert zp.v.a>0 and y.v.a>0
-                  return [2*xmax(z),-xmax(z),mx*y*zp,edge(zp,yp,sn,co,J(0),J(1))]
-              assert tt.v.a>0 and (t0-tt).v.a>0 and (P/2-t0).v.a>0
-              assert (a-T-t0).v.a>0
-              assert ((C-Cs)/h-R*(1-ct)).v.a>0
-              assert (V-C-(A-xs)/ell).v.a>0
-              # Three clipped intervals on the upper x wall.
-              ts=[mpt(linear,0,tt,n),mpt(angle,0,base,n),mpt(axial,t0,a-T,n)]
-              Sx=sum(t[2] for t in ts)+mx*(V-C)*0
-              Sy=sum(t[0] for t in ts)+2*xs*t0
-              Kf=sum(t[1] for t in ts)-xs*t0
-              Kh=sum(t[3] for t in ts)
-              print("CELLS",n,"theta",tt,t0,"raw",Sx,Sy,Kf,Kh,flush=True)
-              # Top straight.
-              Sx+=mx*(H-V)*(X+M)/2
-              Sy+=b*(xmax(V)+flat)/2
-              Kh+=b*jr(1+j2(ell*js(T)))*ja(-ell*jc(T)/mx)
-              # Remaining plane areas and edges.
-              S0=2*a0*Cs/h+(C-Cs)*(B+Y)/(2*h)
-              ul=R*(1-ct)
-              Sh=(p-xs)*ul+q*ul*ul/2-j2(R)*(base-st*ct)/2
-              KA=8*(S0+Sx+Sy+Sh+flat*M)
-              Kh+=C/(h*c)*ja(-q*q)
-              Kh+=B*(ja(h)+ja(1/mx))
-              Kh+=M*ja(ell/mx)+flat*(P-T)
-              KH=8*(Kf+Kh)
-              area=KA+KH+4*P;mean=KH+8*P
-              out={k:rg(v) for k,v in dict(T=T,X=X,V=V,M=M,H=H,theta0=t0,thetat=tt,Karea=KA,KH=KH,area=area,mean=mean,high=Sh).items()}
-              print('ENC',n,json.dumps(out),flush=True)
-              return out
-          if __name__=='__main__':
-              data={}
-              for n in [192,768,3072]:
-                  try:data[str(n)]=hit(n)
-                  except Exception as err:
-                      import traceback
-                      traceback.print_exc()
-                      data[str(n)]=dict(error=str(err))
-                  json.dump(data,open('pole_radius.json','w'))
-              assert any('area' in x for x in data.values())
-          POLE_RADIUS
-          cat > ridge.py <<'RIDGE_WORD'
-          """The exposed diagonal circle is now the central ridge of a pair of faces."""
+          """Counterturns, variable central flats, and multi-label necessary conditions."""
           import math,json
           import numpy as np
-          from numpy import sin,cos,tan,arctan,arccos,arcsin,sqrt,pi
-          from scipy.optimize import least_squares
-          from scipy.special import roots_legendre
-          from functools import lru_cache
-          A=5.09/2-pi/4;L=6.14;w=1.004/.67
-          goals=np.array([204.93092,114.20490])
-          def inputs(m):
-              b=L-pi/2-m;t=(A-m)/b;P=sqrt(1-t*t)
-              th=arcsin(t);E=arccos(t*t);D=b*sqrt(1+t*t)
-              V=8*(A*A*w+b*P*(A*A+A*m+m*m)/3)
-              SK=16*A*w+8*b*(A+m)+8*m*m
-              H=4*pi*w+16*A*th+8*D*E+16*m*(pi/2-th)
-              return b,t,P,E,V,SK,H
-          @lru_cache(None)
-          def quad(n):
-              ga,gw=roots_legendre(n)
-              return (1+ga)/2,gw/2
-          def patch(x,R,n=22,full=False):
-              m,a,f,j=x
-              b,t,P,E,V,SK,H=inputs(m)
-              B=b*P;t0=sqrt(2)*t/P
-              arc=R*(sin(a)-sin(f))
-              left=((t0-tan(f))*B-R*(cos(f)-cos(a))+arc*tan(f))/(tan(a)-tan(f))
-              right=B-left-arc
-              ga,gw=quad(n)
-              alpha=np.r_[0*ga+a,a-(a-f)*ga,0*ga+f]
-              zz=np.r_[left*ga,left+R*(sin(a)-sin(alpha[n:2*n])),B-right*(1-ga)]
-              p=tan(alpha)
-              G=sqrt(2)/(1-j)
-              v=t+P*G*(p-t0)
-              du=np.r_[left*(tan(a)-t0)*ga,left*(tan(a)-t0)+R*(cos(alpha[n:2*n])-cos(a)-t0*(sin(a)-sin(alpha[n:2*n]))),(t0-tan(f))*right*(1-ga)]
-              W=du*G
-              weight=np.r_[left*gw,gw*R*(a-f)*cos(alpha[n:2*n]),right*gw]
-              k=np.r_[0*ga,(1+tan(alpha[n:2*n])**2)**1.5/R,0*ga]
-              d=sqrt(1+j*j+p*p)
-              beta=arctan(j*cos(alpha));cs=(P*(1+j)/sqrt(2)+t*p)/d
-              psi=arccos(np.clip(cs,-1.,1.))
-              dS=weight@(W*(sqrt(2)*d-2/P))
-              dH=weight@((2*psi*sqrt(1+v*v)-E*sqrt(1+t*t))/P+2*beta/cos(alpha)-sqrt(2)*W*(1+j*j)*k/d**2)
-              dV=-.5*(1-j)*weight@(W*W)
-              S1=SK+8*dS
-              H1=H+8*dH
-              V1=V+8*dV
-              y0=arctan(t0-t/(P*G))
-              hi=max(f,min(a,y0))
-              z=left+R*(sin(a)-sin(hi))
-              minY=min(m,A-z*t/P-G*(left*(tan(a)-t0)+R*(cos(hi)-cos(a)-t0*(sin(a)-sin(hi)))))
-              span=a-f
-              maxc=(2/R)*(1+j*j)/(1+j*j*min(cos(a),cos(f))**2)**1.5
-              cue=min(arctan(j*cos(a)),arctan(j*cos(f)))
-              ball=min(span*(R-1)/2,cue)
-              err=np.array([S1+H1+4*pi,H1+8*pi])-goals
-              slack=np.array([left-.002,right-.002,minY-.012,1-maxc-.001,a-arctan(t0),arctan(t0)-f,P*(1+j)/sqrt(2)+t*tan(f),ball-.1602])
-              if not full:return err,slack
-              NG=8*weight@(2*k*cos(alpha)**2*sin(beta)+2*(P*G)*k/(1+v*v)*(1-cos(psi)))
-              return dict(x=list(map(float,x)),R=R,slack=list(map(float,slack)),vol=V1+S1+H1/2+4*pi/3,
-                        area=err[0]+goals[0],mean=err[1]+goals[1],dA=dS,dH=dH,ball=ball,total_neg=NG,ok=bool(min(slack)>=0))
+          from math import sin,cos,atan2,sqrt,pi,asin,acos,hypot
+          from scipy.spatial import cKDTree
+          D=4.68;Q=.70;w=1.004/Q;L=6.10;r=.994
+          def arms(k,m,e):
+              q=abs(k);h=sqrt(1-q*q);c=1/sqrt(1+q*q);S=.5*acos(-q*q)
+              A=D/2-h*h*c*S+q*w
+              C=h*(w+q*c*S)
+              O=A+2*h-2*q*w
+              Z=h*(w-q*c*S)+2*q
+              a=acos(-q);bl=L-a-m
+              if bl<=A-m:return
+              H=C+sqrt(bl*bl-(A-m)**2)
+              al=acos((m-A)/bl)
+              def calc(T):
+                  if T<a:X=O-2*sin(T);V=Z+2*cos(T);G=L-a-pi+2*T
+                  else:X=O-2*h;V=Z-2*q;G=L-pi+a
+                  v=min(T,a)
+                  G-=2*e
+                  X+=2*(sin(v)-sin(v-e))
+                  V+=2*(cos(v-e)-cos(v))
+                  b=(G-X)/(1+cos(T))
+                  return V+b*sin(T),b,X+b*cos(T)
+              lo=.02;hi=pi-.01
+              for _ in range(45):
+                  T=(lo+hi)/2;HH,b,M=calc(T)
+                  if b<0 or HH<H:lo=T
+                  else:hi=T
+              HH,b,M=calc(hi)
+              if min(hi,a)<e+.02 or M<.001 or b<.003 or HH-H>1e-8:return
+              long=(H,m,al,bl,pi-a,0)
+              short=(H,M,hi,b,a,e)
+              return (long,short) if k>=0 else (short,long)
+          def xyz(X,Y,Z):return np.stack(np.broadcast_arrays(X,Y,Z),axis=-1)
+          def meridian(data,S,xaxis):
+              H,M,T,b,a,e=data
+              alpha=pi-T
+              v=np.clip(S-M,0,alpha)
+              u=np.clip(S-M-alpha,0,b)
+              beta=S-M-alpha-b
+              z0=T-min(T,a)+e
+              pa=alpha+np.clip(beta,0,z0)
+              psi=pa-np.maximum(0,beta-z0)
+              R=np.minimum(S,M)+np.sin(v)+u*cos(alpha)+2*np.sin(pa)-sin(alpha)-np.sin(psi)
+              Z=H+np.cos(v)-u*sin(alpha)+2*np.cos(pa)-cos(alpha)-np.cos(psi)
+              th=np.where(beta>0,psi,v)
+              nr=np.sin(th);nz=np.cos(th)
+              if xaxis:return xyz(R,0,Z),xyz(nr,0,nz)
+              return xyz(0,-R,Z),xyz(0,-nr,nz)
+          def belt(k,X,Y):
+              h=sqrt(1-k*k);c=1/sqrt(1+k*k);S=.5*acos(-k*k);s=k*c
+              b=D/2-S/c
+              R0=D/2-h*h*c*S+h
+              z0=k-h*s*S
+              u=c*(X-D/2)-s*Y;v=s*(X-D/2)+c*Y
+              diag=np.array([1.,-1.,0.])/sqrt(2)
+              trans=np.array([c*h/sqrt(2),c*h/sqrt(2),-sqrt(2)*s])
+              axis=np.array([s,s,c*h])
+              pos=np.empty((len(X),3));nor=pos.copy()
+              a=u<-S;t=u>S;j=~(a|t)
+              pos[a]=xyz(X[a],-R0+k*Y[a],z0+h*Y[a]);nor[a]=[0,-h,k]
+              pos[t]=xyz(R0+k*Y[t],X[t]-D,-z0+h*Y[t]);nor[t]=[h,0,-k]
+              nor[j]=np.cos(u[j,None])*diag+np.sin(u[j,None])*trans
+              pos[j]=sqrt(2)*(D/2-c*S)*diag+v[j,None]*axis+nor[j]
+              return pos,nor
+          def audit(A,B,phs):
+              pairs=set()
+              for (P,N),(Q0,M) in zip(A,B):
+                  sp=cKDTree(P).sparse_distance_matrix(cKDTree(Q0),2*r,output_type='coo_matrix')
+                  pairs.update(zip(sp.row.tolist(),sp.col.tolist()))
+              if not pairs:return None
+              i,j=np.asarray(sorted(pairs)).T
+              d=[];w1=[];w2=[]
+              for (P,N),(Q0,M) in zip(A,B):
+                  V=P[i]-Q0[j];dd=np.linalg.norm(V,axis=1)
+                  d.append(dd)
+                  w1.append(abs(np.einsum('ij,ij->i',V,N[i]))/np.maximum(dd,1e-10))
+                  w2.append(abs(np.einsum('ij,ij->i',V,M[j]))/np.maximum(dd,1e-10))
+              d=np.array(d);a=np.arcsin(np.minimum(w1,1));b=np.arcsin(np.minimum(w2,1))
+              keep=d.min(0)>.12
+              if not keep.any():return None
+              i=i[keep];j=j[keep]
+              d=d[:,keep];a=a[:,keep];b=b[:,keep]
+              phi=lambda v:v-np.sin(v)
+              U=2*r*np.arcsin(np.minimum(d.min(0)/(2*r),1))
+              req=d+r*(phi(a)+phi(b)-2*phi(np.maximum((a+b-U/r)/2,0)))
+              res=dict(count=len(i))
+              for n,sc in [('raw',U-d.max(0)),('angle',U-req.max(0))]:
+                  norm=sc/np.minimum(1,d.max(0))**3
+                  h=np.argmin(norm);t=np.argmax(req[:,h] if n=='angle' else d[:,h])
+                  res[n]=[sc[h],norm[h],int(i[h]),int(j[h]),float(phs[d[:,h].argmin()]),float(phs[t]),d[:,h].min(),d[:,h].max(),U[h],req[:,h].max(),int((sc<-1.e-8).sum())]
+              return res
+          
+          def configure(row):
+              global D,Q,L,m_end,mc,e0,p,w,r
+              D,Q,L,m_end,mc,e0,p=row
+              w=1.004/Q
+              r=.999
+          def getseq(phs):
+              seq=[]
+              for k in phs:
+                  u=abs(k)/Q
+                  m=m_end+(mc-m_end)*(1-u*u)
+                  e=e0*max(0,sin(pi*u))**p
+                  a=arms(k,m,e)
+                  if a is None:return
+                  seq.append(a)
+              return seq
+          def throat():
+              global D,Q,L,m_end,mc,e0,p,w,r
+              rows=[]
+              for ii in range(63,78,2):
+                  Q=ii/100;w=1.004/Q
+                  for jj in range(469,585,4):
+                      D=jj/100
+                      h=sqrt(1-Q*Q);c=1/sqrt(1+Q*Q);S=.5*acos(-Q*Q)
+                      A=D/2-h*h*c*S+Q*w;B=D/2-S/c-Q*w;C=h*(w+Q*c*S)
+                      if B<.05:continue
+                      for m_end in [.006,.03]:
+                          for kk in range(897,1056):
+                              L=kk/150
+                              z=arms(Q,m_end,0)
+                              if z is None:continue
+                              (H,m,al,bl,alp,_),(_,M,T,bb,a,_)=z
+                              if M<.12 or T>=pi/2 or bb<.055:continue
+                              prev=max(2*hypot(A+.006,B+.006),sqrt(2*(A+B+.012)**2+4*(C+.006)**2))
+                              sz=2+max(prev,sqrt(2*(M+m)**2+4*H*H),sqrt((A+M+.006)**2+(B+m+.006)**2+(C+H+.006)**2))
+                              if sz>9.994:continue
+                              rows.append([D,Q,L,m_end,M,bb,sz,B])
+              return rows
+          def looptest():
+              # Necessary test at a time when both tangents of a planar ray segment coincide.
+              r=.991
+              u=np.arange(.3,2.201,.005)
+              y=np.arange(.2,1.541,.005)
+              a=arms(Q,m_end,0)[0]
+              P,N=meridian(a,L-u,True)
+              W,Z=belt(Q,D-y,np.full_like(y,w))
+              chord=np.linalg.norm(P[:,None]-W[None],axis=2)
+              reach=2*r*np.arcsin(np.minimum(chord/(2*r),1))
+              lower=np.sqrt((4*r*np.sin(u[:,None]/(4*r)))**2+y[None,:]**2)
+              diff=np.where(chord<2*r,lower-reach,-9)
+              i,j=np.unravel_index(diff.argmax(),diff.shape)
+              print("SWITCH",u[i],y[j],chord[i,j],reach[i,j],lower[i,j],diff[i,j])
+          def main():
+              global D,Q,L,m_end,mc,e0,p,w,r
+              D=4.68;Q=.7;L=6.1;m_end=.02;w=1.004/Q
+              looptest()
+              raw=throat()
+              print("SIZE_PASS",len(raw),flush=True)
+              trials=[]
+              # One formula, two return widths, three turn amplitudes.
+              for d,q,l,m,M,b,size,B in raw:
+                  for mc0 in [.42,.59]:
+                      for e in [.15,.40,.72]:
+                          for k in [2,4]:
+                              par=[d,q,l,m,mc0,e,k]
+                              configure(par)
+                              phs=np.linspace(-q,q,15)
+                              seq=getseq(phs)
+                              if not seq:continue
+                              # Screening pairs on the same label mesh for all phases.
+                              t=np.arange(.2,2.401,.10)
+                              ur=np.arange(.35,2.451,.10)
+                              v=np.arange(.2,1.901,.10)
+                              belt_pairs=[];cross=[]
+                              for t0,(ax,ay) in zip(phs,seq):
+                                  a=meridian(ax,t,True)[0];b0=meridian(ay,t,False)[0]
+                                  c=meridian(ax,l-ur,True)[0];d0=belt(t0,D-v,np.full_like(v,w))[0]
+                                  belt_pairs.append(np.linalg.norm(c[:,None]-d0[None],axis=2))
+                                  cross.append(np.linalg.norm(a[:,None]-b0[None],axis=2))
+                              fail=[]
+                              for d0 in (belt_pairs,cross):
+                                  a=np.minimum.reduce(d0);b=np.maximum.reduce(d0)
+                                  g=2*r*np.arcsin(np.minimum(1,a/(2*r)))-b
+                                  fail.append(float(np.min(np.where(a<2*r,g/np.minimum(1,b)**3,9))))
+                              trials.append(dict(row=par,s=size,B=B,slack=fail))
+              print("TESTED",len(trials),flush=True)
+              top=sorted(trials,key=lambda z:-min(z["slack"]))
+              seen=set()
+              for t in top:
+                  row=t['row']
+                  if tuple(row[:4]) in seen:continue
+                  seen.add(tuple(row[:4]))
+                  t['join']=0
+                  configure(row)
+                  phs=np.linspace(-Q,Q,35)
+                  a=getseq(phs)
+                  if not a:continue
+                  S=np.linspace(0,L,243)
+                  A=[meridian(x,S,True) for x,y in a];B0=[meridian(y,S,False) for x,y in a]
+                  for ax,ay,k0 in zip(A,B0,phs):
+                      z=belt(k0,np.array([D,0]),np.full(2,w))
+                      for n in [0,1]:
+                          t['join']=max(t['join'],float(np.max(np.abs(np.array([ax[n][-1],ay[n][-1]])-z[n]))))
+                  X,Y=np.meshgrid(np.linspace(0,D,135),np.linspace(-w,w,40))
+                  hard=[belt(h,X.ravel(),Y.ravel()) for h in phs]
+                  for key,v in [('cross',B0),('belt',hard)]:
+                      z=audit(A,v,phs)
+                      t[key]=z
+                      u=z['angle']
+                      t[key+'labels']=[S[u[2]],S[u[3]]] if key=='cross' else [S[u[2]],X.ravel()[u[3]],Y.ravel()[u[3]]]
+                  print('CANDIDATE',json.dumps(t),flush=True)
+                  if len(seen)>=8:break
+              json.dump(dict(raw=raw,trials=trials),open('double_turn.json','w'),separators=(',',':'))
+          if __name__=="__main__":main()
+          DOUBLE_BENDS
+          cat > shape_locus.py <<'SHAPE_LOCUS'
+          """Parallel body volume, area and mean curvature of a clipped counterturn whole sphere."""
+          import double_turn as src
+          import numpy as np, json
+          from numpy import sqrt,sin,cos,tan,arccos,arctan,minimum,maximum,where,abs,pi
+          src.configure([5.09,.67,6.14,.006,.42,.72,2])
+          def unit(a,b):return sqrt(a*a+b*b)
+          def acos(x):return arccos(np.clip(x,-1.,1.))
+          def root(a):return sqrt(maximum(0.,a))
+          def measure(q,re,order,m,delta):
+              D,w,L=src.D,src.w,src.L
+              frame=src.arms(q,m,delta)
+              if frame is None:return
+              hh,ss=frame
+              H,m,tl,bl,al,_=hh
+              H,M,T,b,a,e=ss
+              v=min(a,T)-delta
+              h=sqrt(1-q*q);c=1/sqrt(1+q*q)
+              S=.5*acos(-q*q)
+              Cs=h*(w-q*c*S)
+              C=h*(w+q*c*S)
+              a0=D/2-c*S
+              p=a0+q*Cs/h;Y=a0-q*Cs/h
+              B=a0-q*C/h;A=a0+q*C/h
+              Z=Cs+2*q;O=Y+2*h
+              V=Z+2*cos(v);X=O-2*sin(v)
+              ell=(A-m)/(H-C)
+              R=min(re,(p-.02)/(1/c-q));xs=p-(1/c-q)*R
+              # Check necessary shoulder and axis ranges for the exploratory input.
+              if M<.005 or min(V-C,1.)<-1e-8 and T>a+1e-8:return
+              if T-v>=.5*pi or a-v>pi or v<=.1:return
+              widthY=max(X,Y,M)
+              if min(O-widthY,p-.02,m)<=0:return
+              def xmax(z):return minimum(a0+q*z/h,A-ell*(z-C))
+              def axis(z):
+                  return where(z<V,O-root(4-(z-Z)**2),X+(z-V)/tan(T))
+              def width(u,d):
+                  return where(R-u>q*c*(R-d),xs+root((R-d)**2-(R-u)**2),p+q*u-d/c)
+              def sheet(x,z):
+                  y=axis(z)
+                  u=h*(z-Cs)-q*(y-Y)
+                  r=q*(z-Cs)+h*(y-Y)
+                  d=root(r*(4-r))
+                  xt=where((r<=1e-14)|(r>=2)|(u<0)|(d>R),1e6,width(u,d))
+                  xm=xmax(z)
+                  xp=width((z-Cs)/h,0.)
+                  # First branch or final linear wall.
+                  sa=where(z<V,root(1-.25*(z-Z)**2),sin(T))
+                  ca=where(z<V,.5*(z-Z),cos(T))
+                  out=[y,0.*y,sa,-ca,where(z<V,-.5,0.)]
+                  # Contact with the old high exterior plane, or a point inside the positive rounding.
+                  active=x>xt+1e-11
+                  line=active&(x>=xp-1e-10)
+                  for i,f in enumerate((Y-q*(z-Cs)/h,0.,h,q,0.)):out[i]=where(line,f,out[i])
+                  mask=active&~line
+                  if np.any(mask):
+                      l=y[mask]*0
+                      j=minimum(2.,r[mask]);zf=z[mask];xf=x[mask]
+                      for _ in range(44):
+                          av=.5*(l+j)
+                          u=(zf-Cs-q*av)/h
+                          good=xf<=width(u,root(av*(4-av)))
+                          l=where(good,av,l);j=where(good,j,av)
+                      r=.5*(l+j)
+                      yy=Y+(r-q*(zf-Cs))/h
+                      u=(zf-Cs-q*r)/h
+                      d=root(r*(4-r))
+                      bc=maximum(q*c,minimum(1.,(R-u)/maximum(1e-12,R-d)))
+                      bs=root(1-bc*bc)
+                      ki=where(bc>q*c+1e-10,d/(2*maximum(1e-12,R-d)),0.)
+                      for i,f in enumerate([yy,.5*d*bs,.5*(h*(2-r)+q*d*bc),.5*(q*(2-r)-h*d*bc),-.5+ki]):
+                          out[i][mask]=f
+                  return out
+              # Edges and faces of K above z=0 in one horizontal quadrant.
+              ga,gw=np.polynomial.legendre.leggauss(order)
+              ga=.5+.5*ga;gw=.5*gw
+              # Height partition; square-map both ends for integrable square-root singularities.
+              rV=h*(X-Y)+q*(V-Cs)
+              zc=V+rV*sin(T)/sin(T-a) if T>a+1e-9 else H+1.
+              cuts=sorted(set([Cs,H,C,V,max(Cs,min(H,zc)),max(Cs,min(H,C+(A-xs)/ell)),max(Cs,min(H,Cs+h*R*(1-q*c)))]))
+              ranges=[]
+              for lo,hi in zip(cuts,cuts[1:]):
+                  if hi-lo<1e-10:continue
+                  n=max(1,int((hi-lo)*2+.5))
+                  for j in range(n):ranges.append((lo+(hi-lo)*j/n,(hi-lo)/n))
+              l,r=np.asarray(ranges).T
+              z=(l[:,None]+r[:,None]*sin(.5*pi*ga)**2).ravel()
+              wz=(r[:,None]*.5*pi*sin(pi*ga)*gw).ravel()
+              xm=xmax(z)
+              xprime=where(z<C,q/h,-ell)
+              y=axis(z);u=h*(z-Cs)-q*(y-Y);r=q*(z-Cs)+h*(y-Y);d=root(r*(4-r))
+              xt=where((r<=1e-14)|(r>=2)|(u<0)|(d>R),1e6,width(u,d))
+              xp=width((z-Cs)/h,0.)
+              # Width where interior circular arc reaches the terminal supporting line.
+              lo=r*0;hi=r*0+2
+              for _ in range(44):
+                  mid=.5*(lo+hi)
+                  ub=(z-Cs-q*mid)/h
+                  left=R-ub<q*c*(R-root(mid*(4-mid)))
+                  lo=where(left,mid,lo);hi=where(left,hi,mid)
+              xb=width((z-Cs-q*lo)/h,root(lo*(4-lo)))
+              cuts=np.sort(np.minimum(xm,np.maximum(0,np.vstack([0*z,xm,xt,xp,xb,0*z+xs]))),axis=0)
+              xgrid=cuts[:-1,:,None]+np.diff(cuts,axis=0)[:,:,None]*ga
+              wx=np.diff(cuts,axis=0)[:,:,None]*gw
+              ysh,nx,ny,nz,kk=sheet(xgrid,np.broadcast_to(z[None,:,None],xgrid.shape))
+              yclip,cx,cy,cz,_=sheet(xm,z)
+              def integ(f):return float(wz@f)
+              def areal(f):return integ(np.sum(wx*f,axis=(0,2)))
+              Kvol=a0*a0*Cs-(q/h)**2*Cs**3/3+areal(ysh)
+              Karea=2*a0*Cs/h+integ(yclip*np.sqrt(1+xprime**2))+areal(1/ny)+m*M
+              Kfaces=areal(kk/ny)
+              edges={}
+              edges["slab"]=Cs/(h*c)*acos(-q*q)
+              edges["clipKink"]=B*(arctan(q/h)+arctan(ell))
+              edges["top"]=M*arctan(1/ell)+m*(pi-T)
+              slope=-(cx*xprime+cz)/cy
+              along=unit(unit(xprime,1.),slope)
+              edges["corner"]=integ(along*acos((cx-xprime*cz)/unit(xprime,1.)))
+              edges["joint"]=max(0,min(xmax(V),xs))*(T-v)
+              # Moving boundary between y=axis(z) on the straight and the rounded branch.
+              use=(z>V)&(xt<xm)&(xt>0)&(r>1e-9)&(r<2)
+              bc=maximum(q*c,minimum(1.,(R-u)/maximum(1e-12,R-d)))
+              bs=root(1-bc*bc)
+              px=.5*d*bs;py=.5*(h*(2-r)+q*d*bc);pz=.5*(q*(2-r)-h*d*bc)
+              beta=acos(py*sin(T)-pz*cos(T))
+              speed=unit(1/sin(T),(py/tan(T)+pz)/maximum(1e-15,px))
+              edges['junction']=integ(where(use,beta*speed,0.))
+              if T>a+1e-9 and Cs-1e-9<=zc<H:edges["flat"]=max(0.,xmax(zc)-width((zc-Cs)/h,0.))*(T-a)
+              KH=Kfaces+sum(edges.values())
+              return dict(q=q,R=R,order=order,m=m,delta=delta,T=T,V=V,C=C,H=H,M=M,Kvol=8*Kvol,Karea=8*Karea,Kfaces=8*Kfaces,KH=8*KH,edges=edges,
+                     volume=8*(Kvol+Karea+.5*KH)+4*pi/3,area=8*(Karea+KH)+4*pi,mean=8*KH+8*pi,
+                     xcheck=float(np.max(np.abs(cy**2+cx**2+cz**2-1))),min_y=float(ny.min()))
+          
           def run():
-              rows=[];records={}
-              for R in [2.01,2.08,2.16,2.25,2.36]:
-                  keep=[];cnt=0
-                  for m in [.215,.258,.285,.302,.318,.335,.355,.38,.42,.52]:
-                      for j in [.22,.31,.39,.47,.55,.64,.75]:
-                          for a in np.arange(.495,1.06,.050):
-                              for f in np.arange(-.46,.395,.056):
-                                  cnt+=1
-                                  err,g=patch((m,a,f,j),R,12)
-                                  if min(g)<0:continue
-                                  r=patch((m,a,f,j),R,12,True)
-                                  keep.append(r)
-                                  rows.append([R,*r['x'],r['area'],r['mean'],r['total_neg'],r['ball'],r['vol']])
-                  score=lambda r:np.hypot(r['area']-goals[0],3*(r['mean']-goals[1]))
-                  if not keep:print('NONE',R,cnt);continue
-                  sl=sorted(keep,key=score)
-                  print('FAMILY',R,len(sl),cnt,'range',*[tuple(round(float(fun(r[key] for r in sl)),7) for fun in [min,max]) for key in ['area','mean','total_neg','ball']],flush=True)
-                  print('TOP',R,json.dumps(sl[0]),flush=True)
-                  cand=[];seeds=[]
-                  for j in [.22,.31,.39,.47,.55,.64,.75]:
-                      seeds+= [r for r in sl if r['x'][-1]==j][:2]
-                  for x in seeds:
-                      y=x['x']
-                      def f(z):
-                          e,g=patch(z,R,18)
-                          return np.r_[e[0],3*e[1],300*np.minimum(0,g-.003)]
-                      opt=least_squares(f,y,bounds=([.120,.43,-.7,.18],[.9,1.20,.41,.87]),max_nfev=120)
-                      v=patch(opt.x,R,55,True)
-                      cand.append(v)
-                  records[str(R)]=dict(top=sl[0],fits=cand)
-                  good=sorted([r for r in cand if r['ok']],key=score)
-                  if good:
-                      print('FIT',R,json.dumps(good[0]),flush=True)
-                      free=[r for r in good if score(r)<.001]
-                      if free:print('WIDE',R,json.dumps(max(free,key=lambda x:min(x['slack']))),flush=True)
-                  else:print('NOFIT',R,json.dumps(min(cand,key=score)),flush=True)
-              np.savez_compressed('ridge.npz',data=np.array(rows))
-              json.dump(records,open('ridge.json','w'),separators=(',',':'))
+              rows=[]
+              for i,q in enumerate(np.linspace(0,.67,18)):
+                  choices=[]
+                  vals=[0,.8*q,.88*q,1.04*q,.24,.40,.57,.73,.92,1.13,1.28]
+                  for m in [.004,.04,.09,.15,.22,.30,.39,.49,.60,.73,.89,1.08,1.24,1.40,1.55,1.70]:
+                      for delta in vals if i else [0]:
+                          if i and delta==0. and q<.1:continue
+                          r=measure(q,2.01,9,m,delta)
+                          if r is None:continue
+                          if not np.isfinite(r['area']) or r['xcheck']>.01 or r['min_y']<=.02:continue
+                          rows.append(r);choices.append(r)
+                  if choices:
+                      lo=min(choices,key=lambda v:v['area'])
+                      hi=max(choices,key=lambda v:v['area'])
+                      best=min(choices,key=lambda v:(v['area']-205)**2+3*(v['mean']-114.2)**2)
+                      key=lambda v:[round(float(v[j]),5) for j in ('m','delta','area','mean','volume','H','M')]
+                      print('SCAN',i,round(float(q),6),len(choices),key(lo),key(hi),key(best),flush=True)
+                  else:print('EMPTY',i,flush=True)
+              print('COUNT',len(rows))
+              json.dump(rows,open('shape_locus.json','w'),separators=(',',':'))
           if __name__=='__main__':run()
-          RIDGE_WORD
-          cat > ridge_cert.py <<'RIDGE_CERT'
-          """Miranda test for upright twin sheets with one common circular ridge."""
-          from pole_radius import *
-          import numpy as np
-          from scipy.optimize import root
-          from ridge import patch,goals
-          def upright(flat,f,a,n,jet=False):
-              P=J(PI);u=J(w);l=J(L);R=J(qtr(216,100));A=J(d)/2-P/4
-              j=J(qtr(309,1000));D2=jr(2)
-              b=l-P/2-flat;t=(A-flat)/b
-              C=jr(1-t*t);E0=ja(t*t);th=P/2-ja(t)
-              G0=jr(1+t*t)
-              SK=16*A*u+8*b*(A+flat)+8*flat*flat
-              HK=4*P*u+16*A*th+8*b*G0*E0+16*flat*(P/2-th)
-              G=D2/(1-j);B=C*b;t0=D2*t/C
-              sa,ca,sf,cf=js(a),jc(a),js(f),jc(f)
-              U=sa/ca;F=sf/cf
-              arc=R*(sa-sf)
-              left=((t0-F)*B-R*(cf-ca)+arc*F)/(U-F)
-              right=B-left-arc
-              def basic(x):
-                  sn,co=js(x),jc(x)
-                  p=sn/co;v=t+C*G*(p-t0)
-                  dn=jr(1+j*j+p*p)
-                  cospsi=(C*(1+j)/D2+t*p)/dn
-                  psi=ja(cospsi)
-                  beta=ja(1/jr(1+j*j*co*co))
-                  S=D2*dn-2/C
-                  H=(2*psi*jr(1+v*v)-E0*G0)/C+2*beta/co
-                  return sn,co,dn,S,H
-              def linear(x,span,rate):
-                  sn,co,dn,S,H=basic(x)
-                  return G*rate*span*span*S/2,span*H
-              def angle(x):
-                  sn,co,dn,S,H=basic(x)
-                  W=G*((U-t0)*left+R*(co-ca-t0*(sa-sn)))
-                  return [W*R*co*S,R*co*H-D2*W*(1+j*j)/(co*co*dn*dn)]
-              if jet:
-                  d1=J(0);d2=J(0);dx=(a-f)/n
-                  for i in range(n):
-                      x=f+dx*J(E(i*D,(i+1)*D))
-                      aa,bb=angle(x)
-                      d1+=aa*dx;d2+=bb*dx
-              else:d1,d2=mpt(angle,f,a,n)
-              a1,h1=linear(a,left,U-t0)
-              a2,h2=linear(f,right,t0-F)
-              SK+=8*(a1+a2+d1)
-              HK+=8*(h1+h2+d2)
-              v0=t0-t/(C*G)
-              y0=ja(1/jr(1+v0*v0))
-              z=left+R*(sa-js(y0))
-              minY=A-z*t/C-G*((U-t0)*left+R*(jc(y0)-ca-t0*(sa-js(y0))))
-              Q=1+j*j*ca*ca
-              safe=[flat-J(qtr(298,1000)),J(qtr(305,1000))-flat,a-J(qtr(92,100)),J(qtr(94,100))-a,
-                    f-J(qtr(27,100)),J(qtr(28,100))-f,left,right,U-t0,t0-F,minY-J(qtr(8,1000)),
-                    Q*jr(Q)*R-2*(1+j*j),j*ca-J(qtr(18,100)),y0-f,a-y0,J(qtr(35,100))-t]
-              assert min(x.v.a for x in safe)>0,([rg(x) for x in safe])
-              return [SK+HK+4*P,HK+8*P],safe
-          def rat(v):
-              z=int(round(v*10**10))
-              return J(qtr(z,10**10))
-          def test(target,N,epsa,epsh,a0):
-              # Floating point proposes a centre. Every reported inequality is recomputed.
-              f=lambda x:patch((x[0],a0,x[1],.309),2.16,50)[0]+goals-np.array([j.mid() for j in target])
-              r=root(f,[.301168,.273972])
-              assert np.linalg.norm(f(r.x))<1e-7
-              u=rat(r.x[0]);v=rat(r.x[1]);a=rat(a0)
-              matrix=[]
-              for i in range(2):
-                  e=np.eye(2)[i]*1e-6
-                  matrix.append((f(r.x+e)-f(r.x-e))/(2.e-6))
-              J0=np.array(matrix).T
-              A=np.linalg.inv(J0)@np.diag([epsa,epsh])
-              M=[[rat(q) for q in row] for row in A]
-              det=M[0][0]*M[1][1]-M[0][1]*M[1][0]
-              assert det.v.a>0 or det.v.b<0
-              center,sc=upright(u,v,a,N)
-              rem=[(x-y).v for x,y in zip(center,target)]
-              loc=[u,v]
-              box=[]
-              for i in range(2):
-                  box.append(loc[i]+M[i][0]*J(E(-D,D))+M[i][1]*J(E(-D,D)))
-              vals=[];marg=[]
-              for j in range(2):
-                  z=[J(box[i].v,M[i][j].v) for i in range(2)]
-                  jets,marg=upright(*z,a,N,True)
-                  vals.append([y.d for y in jets])
-              def bound(x):return max(abs(x.a),abs(x.b))
-              gap=[vals[j][j].a-bound(vals[1-j][j])-bound(rem[j]) for j in range(2)]
-              rec=dict(N=N,eps=[epsa,epsh],a=rg(a),center=[rg(u),rg(v)],out=[rg(x) for x in center],
-                 M=[[rg(x) for x in row] for row in M],box=[rg(x) for x in box],
-                 derivatives=[[enc(x) for x in y] for y in vals],margin=[x.v.a for x in marg],target=[rg(x) for x in target],gap=gap)
-              print("CERT",json.dumps(rec),flush=True)
-              return rec
-          if __name__=='__main__':
-              target=[J(E(*x)) for x in [[2049308580102356088,2049309830635027516],[1142048612265503072,1142049429212627008]]]
-              out=[]
-              for n in [384,1536,4608]:
-                  try:
-                      rec=test(target,n,.003,.002,.931)
-                      out.append(rec)
-                      if min(rec['gap'])>0:break
-                  except Exception:
-                      import traceback
-                      traceback.print_exc()
-                      break
-              json.dump(out,open('ridge_cert.json','w'))
-              assert out and min(out[-1]['gap'])>0
-          RIDGE_CERT
+          SHAPE_LOCUS
+          cat > bridge_cut.py <<'BRIDGE_CUT'
+          """Mid-transition screening on the real clipped core, two choices of starting height."""
+          import numpy as np, json,math
+          from scipy.stats import qmc
+          from scipy.special import roots_legendre
+          from scipy.optimize import least_squares
+          import double_turn as src
+          import shape_locus as old
+          from numpy import sqrt,sin,cos,tan,arctan,arccos,pi,minimum,maximum
+          src.configure([5.09,.67,6.14,.006,.42,.72,2])
+          D,Q,L,w=src.D,src.Q,src.L,src.w
+          target=np.array([204.93092,114.20490])
+          def port(q,m,e):
+              raw=src.arms(q,m,e)
+              if raw is None:return
+              H,M,T,b,a,delta=raw[1]
+              v=min(a,T)-e
+              h=sqrt(1-q*q);c=1/sqrt(1+q*q);S=.5*arccos(-q*q)
+              Cs=h*(w-q*c*S);C=h*(w+q*c*S)
+              A=D/2-c*S+q*C/h;Y=D/2-c*S-q*Cs/h;p=D/2-c*S+q*Cs/h
+              O=Y+2*h;Z=Cs+2*q;V=Z+2*cos(v)
+              if T>a and V<C-1e-9:return
+              if T-v>pi/2 or V>H or q<=0 or m<.004 or M<.004:return
+              R=min(2.01,(p-.02)/(1/c-q));xs=p-(1/c-q)*R
+              x=(A-m)/(H-C);y=-1/tan(T)
+              def clear(z):
+                  X=m+x*(H-z);u=h*(z-Cs)-q*(M+y*(H-z)-Y);r=q*(z-Cs)+h*(M+y*(H-z)-Y)
+                  beta=np.clip(np.arctan2(X-xs,R-u),0,arccos(q*c))
+                  d=R+(xs-X)*sin(beta)+(u-R)*cos(beta)
+                  d=minimum(d,minimum(u,c*(p+q*u-X)))
+                  allow=(r<=0)|((X<=xs)&(R>2))|((r<2)&(d>=0)&(d*d+(2-r)**2>=4-1e-12))
+                  return allow
+              Z0=max(C,V)
+              grid=np.linspace(Z0,H,1201)
+              bad=np.where(~clear(grid))[0]
+              if len(bad) and bad[-1]>=len(grid)-1:return
+              Z1=grid[bad[-1]+1] if len(bad) else Z0
+              word=old.measure(q,2.01,14,m,e)
+              if word is None or word['xcheck']>.001 or word['min_y']<.02:return
+              return dict(q=q,m=m,e=e,M=M,T=T,x=x,y=y,H=H,Z0=Z0,Z1=Z1,area=word['area'],mean=word['mean'])
+          gn,gw=roots_legendre(8);gn=.5+.5*gn;gw=.5*gw
+          def test(r,z0,k):
+              q,m,e,M,T,x,y,H,_,_,S,K=r.values()
+              k=np.atleast_2d(k)
+              mu,a,f,R=k.T
+              G=sqrt(1+mu*mu);B=H-z0
+              p=(mu*x+y)/G
+              ax=arctan(p)
+              a=ax+a;f=ax-f
+              U=tan(a);F=tan(f)
+              bc=R*(sin(a)-sin(f))
+              left=((p-F)*B-R*(cos(f)-cos(a))+bc*F)/(U-F)
+              right=B-left-bc
+              qx=sqrt(1+x*x);qy=sqrt(1+y*y)
+              def station(theta):
+                  d=left+R*(sin(a)-sin(theta))
+                  W=G*((U-p)*left+R*(cos(theta)-cos(a)-p*(sin(a)-sin(theta))))
+                  return d,W
+              u1,w1=station(np.clip(arctan(mu*x/G),f,a))
+              u2,w2=station(np.clip(arctan(y/G),f,a))
+              minY=minimum(M,M+y*(B-u1)-w1)
+              minX=minimum(m,m+x*(B-u2)-w2/mu)
+              A=arccos(x*y/(qx*qy))*sqrt(1+x*x+y*y)
+              def term(alpha,dw,weight,rad,extra):
+                  z=G/cos(alpha)
+                  cut=G*tan(alpha)-mu*x-y
+                  ex=arccos(np.clip((mu+x*G*tan(alpha))/(qx*z),-1,1))
+                  ey=arccos(np.clip((1+y*G*tan(alpha))/(qy*z),-1,1))
+                  ne=ex*sqrt(qx*qx+(y+cut)**2)+ey*sqrt(qy*qy+(x+cut/mu)**2)-A
+                  dS=weight*dw*(z-mu*qx-qy)/mu
+                  dK=weight*ne-extra*dw*G/mu
+                  return dS,dK
+              S0,H0=term(a,G*(U-p)*left*.5,left,0,0)
+              S2,H2=term(f,G*(p-F)*right*.5,right,0,0)
+              ssum=0.;ksum=0.
+              for z,wg in zip(gn,gw):
+                  theta=a-z*(a-f)
+                  d,W=station(theta)
+                  u,v=term(theta,W,R*cos(theta)*(a-f)*wg,R,(a-f)*wg)
+                  ssum+=u;ksum+=v
+              dS=8*(S0+S2+ssum);dH=8*(H0+H2+ksum)
+              gate=np.stack((left,right,minX-.004,minY-.004,mu+x*G*F,1+y*G*F,1+y*G*U,1.42-a,f+1.3),axis=1)
+              return np.stack((S+dS+dH,K+dH),axis=-1),gate
+          def run():
+              rng=qmc.Sobol(4,scramble=True,seed=1945)
+              s=rng.random_base2(12)
+              ways=np.stack((.14+1.35*s[:,0],.04+.95*s[:,1],.015+.9*s[:,2],2.005+1.7*s[:,3]),axis=-1)
+              data=[]
+              for q in [.05,.09,.13,.17,.22,.27,.32,.37,.42,.47,.52,.57,.61,.64,.66]:
+                  choices=[]
+                  for m in [.0065,.029,.064,.105,.146,.191,.238,.275,.303,.333]:
+                      for e in sorted(set([q if q<.3 else 0.,.0,.208,.375,.525,.66])):
+                          r=port(q,m,e)
+                          if not r:continue
+                          for mode in ['Z1','Z0']:
+                              if r[mode]+.25>r['H']:continue
+                              a,b=test(r,r[mode],ways)
+                              mask=(b.min(1)>0)
+                              if not mask.any():continue
+                              val=np.hypot(a[:,0]-target[0],3*(a[:,1]-target[1]))
+                              j=int(np.argmin(np.where(mask,val,1e10)))
+                              choices.append(dict(port=r,mode=mode,sample=ways[j].tolist(),pair=a[j].tolist(),score=float(val[j]),minarea=float(a[mask,0].min()),count=int(mask.sum())))
+                  for mode in ['Z1','Z0']:
+                      good=sorted([z for z in choices if z["mode"]==mode],key=lambda x:x["score"])
+                      if not good:
+                          print("EMPTY",q,mode,flush=True);continue
+                      score=[]
+                      for c0 in good[:4]:
+                          r=c0['port']
+                          def residual(u):
+                              a,g=test(r,r[mode],u)
+                              return np.r_[a[0,0]-target[0],3*(a[0,1]-target[1]),500*minimum(g[0]-.002,0.)]
+                          trial=least_squares(residual,c0['sample'],bounds=([.09,.01,.005,2.001],[2.05,1.3,1.20,5]),max_nfev=64)
+                          a,g=test(r,r[mode],trial.x)
+                          score.append((float(np.linalg.norm(trial.fun)),dict(k=trial.x.tolist(),r=r,A=a[0].tolist(),slack=g[0].tolist())))
+                      best=min(score,key=lambda z:z[0])
+                      print('MID',q,mode,len(good),min(v['minarea'] for v in good),json.dumps(best),flush=True)
+                      data.append(dict(q=q,mode=mode,tries=score))
+                  data.append(dict(q=q,choices=choices))
+                  json.dump(data,open("bridge_cut.json","w"),separators=(',',':'))
+          if __name__=='__main__':run()
+          BRIDGE_CUT
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-          python -u ridge_cert.py | tee ridge_certificate.txt
-          sha256sum pole_radius.py ridge.py ridge_cert.py ridge_certificate.txt ridge_cert.json
+          python -u bridge_cut.py | tee bridge_trace.txt
+          sha256sum double_turn.py shape_locus.py bridge_cut.py bridge_trace.txt bridge_cut.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-129
+          name: spatial-meridians-130
           path: |
-            ${{ runner.temp }}/pole_radius.py
-            ${{ runner.temp }}/ridge.py
-            ${{ runner.temp }}/ridge_cert.py
-            ${{ runner.temp }}/ridge_certificate.txt
-            ${{ runner.temp }}/ridge_cert.json
+            ${{ runner.temp }}/double_turn.py
+            ${{ runner.temp }}/shape_locus.py
+            ${{ runner.temp }}/bridge_cut.py
+            ${{ runner.temp }}/bridge_trace.txt
+            ${{ runner.temp }}/bridge_cut.json
