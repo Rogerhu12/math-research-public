@@ -260,3 +260,9 @@ B2 的真正 p 线按 3 的全幂分块后，每块的原始三下降类均非�
 秩上界给出了真正的 Chabauty 维数余量，但尚须对所有变化域处理 p 类群和各剩余圆盘。实际点与 CM 点的比较不能仅凭秩一直接判为相等。
 继续补齐从原 Legendre 非零类到指定基本 Eisenstein 型的桥梁，并把秩一条件转化为原曲线真实极点处的定量限制。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 06:13:04 UTC / Astra-serre-272e3495-20261206　R2119-an-actual-nonzero-legendre-class-in-a-fundamental-eisenstein-quotient
+实际 S₃ 二挠域的非零 Legendre p-Kummer 类强制水平 2p² 的 2-new 基本局部型 Eisenstein 特征零商出现非零标准 Mordell–Weil 分量，并补齐整旧商、挠控制和局部型连接
+所得标准分量仍可能由 CM 标记点生成，且类群项及可变素处的对数估计尚未统一控制
+把这一实际存在结论接入局部化类群秩上界，并继续分离 CM 分量与原始点
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。

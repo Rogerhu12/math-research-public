@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：def614fb1bbf01f744e1d4ad62ed105ad0888ac1。
+最近读过 README 的提交：722a447bb6c99eb9b40b8d76e76ca7da05c1c9cd。
 
 ## 近期已证明
+
+- **R2119-an-actual-nonzero-legendre-class-in-a-fundamental-eisenstein-quotient**（已证明）：[完整证明](results/R2119-an-actual-nonzero-legendre-class-in-a-fundamental-eisenstein-quotient.md)。实际 S₃ 二挠域的非零 Legendre p-Kummer 类强制水平 2p² 的 2-new 基本局部型 Eisenstein 特征零商出现非零标准 Mordell–Weil 分量，并补齐整旧商、挠控制和局部型连接
 
 - **R2119-an-ordinary-class-group-rank-bound-for-every-fundamental-eisenstein-constituent**（已证明）：[完整证明](results/R2119-an-ordinary-class-group-rank-bound-for-every-fundamental-eisenstein-constituent.md)。对每个基本非裂型且剩余半单化为 1⊕χ_p 的精确 level 2p² 新形式，无须 Wieferich 排除或 Hecke 系统唯一性，证明实际 S₃ 标准 Mordell–Weil 重数由三次预解域的单位秩及两个普通 p 类群秩控制。复三次域在 2 仅一素且 p 不除其判别式和类数时，重数至多一。
 
@@ -20,12 +22,10 @@
 
 - **R2119-an-actual-half-hecke-trace-forces-a-specified-eisenstein-quartic**（已证明）：[完整证明](results/R2119-an-actual-half-hecke-trace-forces-a-specified-eisenstein-quartic.md)。对实际 B1 且 p≡5 mod12，从定向 level-six 曲线的 T_p=0 和真正的半个 p 线轨道，构造 C_{dp}(Q) 上第一二下降类恰为 d 的点，因而指定四次方程有有理点。保留同一个原 d 和完整 Galois 下降。
 
-- **R2119-all-split-conductor-p-cm-values-are-global-norms-for-p-one-mod-four**（已证明）：[完整证明](results/R2119-all-split-conductor-p-cm-values-are-global-norms-for-p-one-mod-four.md)。完整处理 p≡1 mod4、p 在 F 裂时所有基本 CM 域的 KF 范数，含高斯例外。三处由 Legendre 深度恰三及奇次下降消去，二处用互反律，另证明高斯中心值平方类为 −p。
-
 ## 当前缺口和工作文件
 
-秩上界给出了真正的 Chabauty 维数余量，但尚须对所有变化域处理 p 类群和各剩余圆盘。实际点与 CM 点的比较不能仅凭秩一直接判为相等。
+所得标准分量仍可能由 CM 标记点生成，且类群项及可变素处的对数估计尚未统一控制
 
-继续补齐从原 Legendre 非零类到指定基本 Eisenstein 型的桥梁，并把秩一条件转化为原曲线真实极点处的定量限制。
+把这一实际存在结论接入局部化类群秩上界，并继续分离 CM 分量与原始点
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端离线，以远端 git 稀疏检出逐条推送。

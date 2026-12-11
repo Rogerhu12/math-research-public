@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-an-actual-nonzero-legendre-class-in-a-fundamental-eisenstein-quotient**（已证明）：[完整证明](results/R2119-an-actual-nonzero-legendre-class-in-a-fundamental-eisenstein-quotient.md)。实际 S₃ 二挠域的非零 Legendre p-Kummer 类强制水平 2p² 的 2-new 基本局部型 Eisenstein 特征零商出现非零标准 Mordell–Weil 分量，并补齐整旧商、挠控制和局部型连接
+
+所得标准分量仍可能由 CM 标记点生成，且类群项及可变素处的对数估计尚未统一控制 把这一实际存在结论接入局部化类群秩上界，并继续分离 CM 分量与原始点
+
 **R2119-an-ordinary-class-group-rank-bound-for-every-fundamental-eisenstein-constituent**（已证明）：[完整证明](results/R2119-an-ordinary-class-group-rank-bound-for-every-fundamental-eisenstein-constituent.md)。对每个基本非裂型且剩余半单化为 1⊕χ_p 的精确 level 2p² 新形式，无须 Wieferich 排除或 Hecke 系统唯一性，证明实际 S₃ 标准 Mordell–Weil 重数由三次预解域的单位秩及两个普通 p 类群秩控制。复三次域在 2 仅一素且 p 不除其判别式和类数时，重数至多一。
 
 秩上界给出了真正的 Chabauty 维数余量，但尚须对所有变化域处理 p 类群和各剩余圆盘。实际点与 CM 点的比较不能仅凭秩一直接判为相等。 继续补齐从原 Legendre 非零类到指定基本 Eisenstein 型的桥梁，并把秩一条件转化为原曲线真实极点处的定量限制。
