@@ -465,3 +465,34 @@ At one time let \(K_z\) be the closed planar convex hull of all exterior centers
  2\pi\left(R-\frac{r-(z-H)v_*}{\sqrt{1-v_*^2}}\right).
 \]
 A negative right side forces the eligible set to be empty. Half a nonnegative right side bounds the horizontal diameter, since both boundary arcs join its extreme points. At \(z=.309,.315,.33,.35\) the respective diameter bounds are \(.000504,.070445,.245298,.478435\). These upward roundings follow from \(3.14159265<\pi<3.14159266,\ .96554890<v_*<.96554893,\ \sqrt{1-v_*^2}<.26022170\). Each bound concerns one surface at one time. The physical correction evaluates the stronger directional union before averaging.
+
+### The fixed distribution of positive Gaussian curvature gives a support-flux test
+
+For unit \(n\) put \(s(n)=\min n\cdot Y\) over the closed upper cap including its genuine rim. Concavity of its homogeneous extension gives a positive-semidefinite tensor measure \(-(\nabla^2_{S^2}s+sI)\). Denote the trace measure by \(\mu\). At almost every direction strictly forcing an interior supporting foot, the supporting position is unique and the Gauss value is regular. Its tensor density is the inverse positive shape operator at the exposed point. A possible negative singular Hessian of the concave support function adds nonnegative mass to \(\mu\). If \(E\) consists of such directions and has spherical area \(m\), a measurable selection of their material feet uses each point at most once, because its outward Gauss normal is unique. The area formula on \(\Sigma\) and \(\mathrm{tr}(S^{-1})\ge2/\sqrt K\) give, for every \(\lambda>0\),
+\[
+ \mu(E)\ \ge\ L(m):=\max\left(2rm,\ \sup_{\lambda>0}[\lambda m-Q_\lambda]\right),
+ \qquad
+ Q_\lambda=\int_{\Sigma} K(\lambda-2/\sqrt K)_+\,dA_0 .
+\]
+The integrand is zero at \(K=0\). Only the fixed initial positive material and its curvature distribution occur on the right. Replacing the supremum by finitely many \(\lambda\)'s and \(Q_\lambda\) by upper enclosures preserves the lower bound.
+
+For a unit center \(n_0\), let \(D_\alpha=\{n\cdot n_0>\cos\alpha\}\), \(0<\alpha<\pi/2\), and let \(m(\alpha)\) be any lower bound on the area of the interior directions already forced by point or rolling-ball data in \(D_\alpha\). Green's identity with \(n\cdot n_0\), followed by layer-cake integration, yields
+\[
+ -\sin\alpha\int_0^{2\pi} w(\theta)\cdot y(\cos\alpha\,n_0+
+                           \sin\alpha\,w(\theta))\,d\theta
+ =\int_{D_\alpha}(n\cdot n_0)\,d\mu
+ \ \ge\ \cos\alpha\,L(m(\alpha))+
+           \int_0^\alpha\sin u\,L(m(u))\,du .
+\]
+Here \(w(\theta)\) runs around the unit circle in \(n_0^\perp\), and \(y(n)\) is a genuine supporting point. The identity holds for almost every radius, and at regular circles avoiding singular boundary mass. It follows from \(\partial_\alpha s=\partial_\alpha n\cdot y\), so that \(\cos\alpha\,\partial_\alpha s+\sin\alpha\,s=w\cdot y\). The flux depends only on exposed positions. As an example, if the complete disk is interior and its material curvature satisfies \(K\le k_*\), integrating \(-(\Delta+2)s\ge2/\sqrt{k_*}\) radially gives
+\[
+ \frac1{2\pi}\int_0^{2\pi}s(\cos\alpha\,n_0+\sin\alpha\,w)\,d\theta
+ \le (s(n_0)+1/\sqrt{k_*})\cos\alpha-1/\sqrt{k_*}.
+\]
+No initial orientation of the physical sphere is needed for this identity beyond the distinguished oriented upper cap and its actual port data.
+
+At a unique interior supporting foot with invertible \(B_{ij}=n\cdot Y_{ij}\), a varied position \(Y+\tau V\) gives the first-order exposed point
+\[
+ \dot y=V-\sum_{i,j}Y_i(B^{-1})_{ij}(n\cdot V_j).
+\]
+This differentiates the same selected physical foot in the support-flux functional. At a tie or a parabolic foot one must retain the competing support values or use a finite difference of the support function. The signed material distribution is computed in [the curvature-quantile source](../scripts/r940_enclose_the_distribution_of_the_material_gauss_curvature_supplying_the_lower_support_of_the_chiral_hu_cap.py) from the original finite Cartesian field, with directed bounds on the radial and angular second jets.
