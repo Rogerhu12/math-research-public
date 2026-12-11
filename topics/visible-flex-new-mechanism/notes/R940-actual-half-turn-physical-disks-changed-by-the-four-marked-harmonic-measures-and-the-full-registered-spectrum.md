@@ -61,3 +61,18 @@ The final worst pair has $\sqrt{2|\widehat I|}=.008494962$ versus a predicted up
 The last spectrum peak is at $(.1875,.302373,3.6279296875)$ and the focal peak at $(0,.40565,.759765625)$. The shared signed determinant remains active but the geometric inequalities fail. In particular it does not suffice to decrease the boundary coefficient discrepancies at fixed quadrature resolution.
 
 Archive 16529095488 SHA-256 b4cb994ee84d2cb7bb3e13380d08599182081b86420fbd426d3f329c14c3ee08. `compatible-pole-0.npz` SHA-256 fa87e96a56a503e2a10667c66703a9613afcfa1347719e27b68c6e610a81b5e6, `compatible-pole-1.npz` SHA-256 d87eaa6c6b8718541cbb0fbcd8ff226079a03bb7b358b09fc2abdfda9486ab6b.
+
+## Curvature margin and rotation of the principal directions on the actual conjugate input
+
+In [the two-sided wall model](https://github.com/Rogerhu12/math-research-public/blob/404108840e94cb2f779f3d56204497e6415014f2/topics/visible-flex-new-mechanism/scripts/r940_release_the_impossible_common_pole_jet_and_solve_an_exactly_compatible_cubic_physical_family.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/404108840e94cb2f779f3d56204497e6415014f2/topics/visible-flex-new-mechanism/computations/20261211-adjusted-common-pole-curvature-with-an-exact-physical-determinant.json) in run 48805463890 the physical fields, the full nonradial tensor and its shared polar curvature are updated together. The harmonic terms now retain the area and conjugate boundary traces. All three energy measures remain in the checks. The first-order response includes the actual rotation of both generalized eigenframes in the local quadratic model. For a scalar potential $\psi$ on an eigenvalue pair $x,y$ of a symmetric matrix, the mixed entry of its symmetric increment enters the second variation of the trace potential with coefficient $2(\psi'(x)-\psi'(y))/(x-y)$. This is used with symmetric whitening for the pencil, and a positive move cost. The gradient of the exact cost is preserved. The resulting trial model does not include every second derivative of the physical fields.
+
+The focal prices use reciprocals of both signed slacks, with the residual extended linearly below the last allowed slack. The centered area and boundary responses have relative errors below $2.81\cdot10^{-8}$ and $3.49\cdot10^{-6}$ at step $10^{-5}$. The complete cost tests have errors below $3.44\cdot10^{-6}$ and $1.25\cdot10^{-8}$ respectively.
+
+| additional steps | peak spectrum at 17 clocks | peak focal | shared pole determinant | initial sampled radius | minimum weighted support |
+|---|---:|---:|---:|---:|---:|
+| 20 | .02871326 | 1.074367 | −.22616609 | 1.484883 | .135842 |
+| 49 | .03312410 | 1.074079 | −.10132614 | 1.485483 | .133836 |
+
+The first stage improves the measured spectrum of the 54-step input but the final stage loses that gain. Both new focal peaks occur at time zero and $y=.990715$. The last spectrum peak is at $(0,.286099,.0185546875)$. The final refined nine-clock boundary test gives an estimated necessary tolerance .000683114 at the pair $(0,1/4)$, and .000301040 at $(0,1)$. The coarse test gives zero for both. The final refined area discrepancy is .003146805. These samples do not prove a continuum bound.
+
+Archive 16539272169 SHA-256 301434d0f1cce3f2527281ce912102e4fe2f73a63efcca8aeef9de43a7fd75c0. `compatible-pole-0.npz` SHA-256 ef912a85854e6f296aae9f2efc3d4e24c04bbbb01d4e9f843d3932d827224e06, `compatible-pole-1.npz` SHA-256 d5a2210bcf2af727c9503871b04f10c478ece91343ef32c8db033577c1025081.
