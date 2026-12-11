@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2152（The entire Artin matrix of a single division slot and its higher Jordan layers）**。对分裂素数单个 CM 槽的每个野层，放开对侧局部条件后，虚单位理想满射全部指定本征类，核长恰为 m。逐项算出 Artin 矩阵的单向对数高度与顶位 Bockstein 修正。原严格秩恰为矩形高度的秩加全部角色看不见的本征类的增长率，并给任意高次本征层长度的精确公式。[完整证明](results/R2152-the-entire-artin-matrix-of-a-single-division-slot-and-its-higher-jordan-layers.md)。
+
 - **R2148（The rational norm classes after all Kummer data and growing nilpotent and linear observations）**。在原 Sha[p] 非零时，有理范数缺陷在同时给定所有纯阿贝尔、研究素数外非交换数据及其上全部阿贝尔数据的任意有限 Frobenius 条件下仍精确等分。即使再给增长至 p/log p 量级的幂零层和指数维数以下的线性表示，仍保留指数秩的未测缺陷。给出同一原除点域上明确的深度与维数门槛。[完整证明](results/R2148-the-rational-norm-classes-after-all-kummer-data-and-growing-nilpotent-and-linear-observations.md)。
 
 - **R2147（The characteristic-p curvature and the exact étale spectral cover of the ordinary theta differential equation）**。计算普遍向量扩张上原一导方程的完整模 p 曲率，分别核实水平场的 D^{p−1}g=Ag 与联络 h^p−Ah+D^{p−2}g 修正。所得不可约谱覆盖恰是 étale CM 同源 V，全部简单留数等于 e·a，各纤维分支皆真实出现；由同一式恢复归一化的 Cartier 投影，并在谱因子外给任意精度的有理延拓。在特征零水平仿射微分 Galois 群为完整仿射群，所有纤维导数在基函数域上仍线性无关。[完整证明](results/R2147-the-characteristic-p-curvature-and-the-exact-etale-spectral-cover-of-the-ordinary-theta-differential-equation.md)。
