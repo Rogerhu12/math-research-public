@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 3ed324f4e473bb401f1635ad2073f7c84b02db07
+Latest README comparison: 3c6cd6579f91be5ecad8829c1d1e83bd055ecd96
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/d5b6034d852ae482a183f6ecc5c6241b00c1925c/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -35,3 +35,5 @@ Latest README comparison: 3ed324f4e473bb401f1635ad2073f7c84b02db07
 [R1721](results/R1721-a-proportional-tube-test-for-the-three-arms-with-the-full-lower-disk.md) excludes closed continuations of the original moving disk of R1709 with the actual reach requirement of one tenth of the initial diameter, for every diameter and genus. Uses six whole-body support directions and propagation of possible adjacent normal intervals.
 
 [R1734](results/R1734-a-space-geodesic-changing-torsion-and-six-proper-half-turn-closures.md) A nonplanar geodesic with positive normal curvature and changing torsion has an exact flat strip and, for small tilt, a mixed full annulus of half-width .28, diameter <2.64, signed tube .30 and material >.56. Six proper half-turn closures match the jets but still miss E by ≥.0436 and fail focal thickness.
+
+[R1723](results/R1723-quarter-staggered-saddle-caps-on-closed-embedded-trial-spheres.md) embeds both translating saddle caps in a strong spatial C² movie with exact eight-mark displacement .36. The three full shoulder fits miss the common metric and rolling targets.
