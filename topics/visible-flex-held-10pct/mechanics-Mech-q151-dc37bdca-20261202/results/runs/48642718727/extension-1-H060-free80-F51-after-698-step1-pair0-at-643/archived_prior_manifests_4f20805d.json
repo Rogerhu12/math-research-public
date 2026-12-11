@@ -1,0 +1,8 @@
+{
+  "source_commit": "3cb768615c2a136ef6d125ec4749bc7c4725bdb5",
+  "retained_current_manifest": "results/runs/48642718727/extension-1-H060-free80-F51-after-698-step1-pair0-at-643/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 23756,
+  "tracked_directory_before_bytes": 199876886,
+  "registry_sha256": "a76906c88f04fcdbf2a04b1c722d200aa1309a5640838a17f06f98cbaf762789"
+}
