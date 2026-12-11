@@ -318,3 +318,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [单一正规非旋北盘跨过实际最大纬圈](results/R634-one-complete-nonrotational-isometric-northern-disk-through-maximum-circumference.md)支撑所用抬高还须满足原经长窗。
 
 [正规北盘的全赤道支撑精确调平](results/R634-an-exact-complete-equatorial-support-trace-from-a-regular-northern-isometric-disk.md)须在原经长允许的有限高度达到全空间实接。
+
+[紧厚双频闭球的真实法向距离参数](results/R634-one-prescribed-normal-distance-on-the-compact-thick-r940-bending.md)需在同一许可分支保持经长和曲率预算并达到法向距离 .122R。

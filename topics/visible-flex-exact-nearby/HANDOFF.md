@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：85580dce49e930dc419d6453b95f0181ab3aa157。
+最近读规：a362ab2413c157bd28f9088df1efb856da51938a。
 
 本地终端间断与共享限流期间保留推导稿，恢复后分条补交。
 
@@ -46,3 +46,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 单一正规非旋北盘跨过实际最大纬圈](results/R634-one-complete-nonrotational-isometric-northern-disk-through-maximum-circumference.md)，从正规极点出发的完整真实等距盘可跨过最大纬圈一段正宽，保原负带与实领。
 
 - **已证明** [R634 正规北盘的全赤道支撑精确调平](results/R634-an-exact-complete-equatorial-support-trace-from-a-regular-northern-isometric-disk.md)，对充分大的空间抬高，全赤道切平面对真根的最坏归一支撑间距可逐角严格等值。
+
+- **已证明** [R634 紧厚双频闭球的真实法向距离参数](results/R634-one-prescribed-normal-distance-on-the-compact-thick-r940-bending.md)，R940 紧参考的经长超额<.023R、曲率乘半径<4，整像法向距离在零点可作正则参数。
