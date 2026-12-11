@@ -364,3 +364,5 @@
 - [R1763](results/R1763-developing-the-balanced-nonplanar-waist-toward-the-outer-collar.md) locates numerical balancing angles and develops all nine physical waist poses with independent Cartesian Gram and endpoint checks.
 
 - [R1802](results/R1802-two-radial-integrals-from-the-pole-to-the-material-rim.md) A double radial integral turns a height determinant residual into a full metric error bound on a graph cap. At y=2 the two numerical balance angles give sampled half-time maxima 13.1–23.4 ppm after reconstructing positions. The true end Gram checks are below 1.7e-12.
+
+- [R1767](results/R1767-two-ended-collocation-through-the-balanced-elliptic-annulus.md) collocates Gauss-constrained tensors through the elliptic annulus to the physical cut at $y=2$ and records the complete independent Cartesian errors and outer frames.

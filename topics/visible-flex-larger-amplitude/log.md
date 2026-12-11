@@ -447,3 +447,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1763. Both completed balanced-waist developments reach an elliptic latitude and stop before the outer collar, including controls whose true endpoint surfaces are known.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1802. Radial phase and position development bound all three polar Gram errors. The four full height solves to y=2 miss the target.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1767. Four two-ended annulus solves reach the chosen outer cut, with nonzero Codazzi residuals and large angular Gram discrepancies in the reconstructed positions.
