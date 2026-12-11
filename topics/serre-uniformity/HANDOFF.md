@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：a99fa318e0b52b459d35006685802d2159f8bd47。
+最近读过 README 的提交：2252911e4458501fe3ba5ea03f83bb19ed02896f。
 
 ## 近期已证明
+
+- [**R2119-a-positive-density-family-of-real-quadratic-twists-from-one-binary-slope**](results/R2119-a-positive-density-family-of-real-quadratic-twists-from-one-binary-slope.md) 已证明。若共同斜率 h 不在 2R 中，每个 ℓ≡3 mod8 且 aℓ 是二进单位的好素数都给出 +2ℓ 扭曲上的显式无限阶点。素数密度为 (1−1/N)/4，N 为 p+1 的奇部。h 是单位时点在系数位本原，p 不除对应实二次域类数时该扭曲秩恰一。
 
 - [**R2119-the-entire-upper-ramification-filtration-above-every-noncyclic-second-projective-level**](results/R2119-the-entire-upper-ramification-filtration-above-every-noncyclic-second-projective-level.md) 已证明。设第二射影层非循环且横向上跳为 j。每个 i≥2 的横平面和轴在驯基域上的上跳分别是 (i−2)n+j、(i−1)n。第三级在轴子域与横向子域各用一次单位过滤，排除中跳和小跳的另一个候选，以上各层由对数递推。三种坏约化深度全部适用。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-all-auxiliary-primes-and-depths-for-additive-differences-over-an-initial-line**](results/R2119-all-auxiliary-primes-and-depths-for-additive-differences-over-an-initial-line.md) 已证明。对任意实际异常对、每个许可辅助素数、每层 m≥2，同一初始线上的加法末导数之差均在 p 外满足 Kummer 条件。普通辅助约化用连通与 étale 两支的分量，超奇异约化由尖点单位直接计算。第二层 Selmer 和横平面二择一的额外 Frobenius 假设全部消去。
 
-- [**R2119-a-transverse-rank-alternative-from-the-second-field-selmer-classes**](results/R2119-a-transverse-rank-alternative-from-the-second-field-selmer-classes.md) 已证明。对 v_p(j)=4 的第二层全局加法类，向非分裂轴的互补平面限制后，外来有理点解释的核每种末边类型重数至多一。因此每种类型或者有至少 n/3−2 份相对 Sha[p]，或者有至少 n(p−1)/2 份平面非平凡的额外秩。
-
 ## 当前缺口和工作文件
 
-整塔分歧已定，还须把这些跳跃代入各层实际末导数，求出全部局部有限核及其向全局点的提升。
+构造用指定基本商的共同斜率。还须处理该斜率很深的情形，并比较实际原点与变化三次域上的点。
 
-计算单链嵌入全域后的权重和整塔末层行和，研究是否强迫新的外来表示。
+以这些实二次扭曲的局部周期投影作对偶检验，去除第五项计算对三处特征值的限制。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
