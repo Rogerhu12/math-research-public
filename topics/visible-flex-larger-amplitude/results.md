@@ -179,3 +179,5 @@
 - [R2012](results/R2012-the-first-parabolic-latitude-lies-strictly-between-1p6875-and-1p7.md) The full balanced metric has strictly negative Gaussian curvature through x=1.6875 and strictly positive curvature at marked points by x=1.7 throughout the balancing bracket.
 
 - [R2016](results/R2016-three-physical-spectral-developments-on-one-strictly-hyperbolic-shoulder.md) Three nested same-metric grids give 328.37, 27.75 and 3.59 ppm Fourier peaks at the final hyperbolic latitude, with all material traces saved.
+
+- [R2205](results/R2205-three-curvature-guarded-spline-updates-on-the-fixed-redesigned-sphere.md) On the fixed R2138 initial form, local minimax spline corrections reduce the four-phase common-grid maximum from 2.602071 to 2.450430, 2.126454 and 1.777855 parts per billion. Both principal curvatures are checked at every accepted step.

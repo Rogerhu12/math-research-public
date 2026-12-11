@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 3bbf12d6976a22f1191f1b0100cb517b207e5687
+Latest README comparison: 3979dd7f4e198e0c4e864719223233b125c04cc8
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/07bb7ad8e4d3a3cdeb4caef40f37cad7f2a45813/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -29,3 +29,5 @@ Latest README comparison: 3bbf12d6976a22f1191f1b0100cb517b207e5687
 [R2012](results/R2012-the-first-parabolic-latitude-lies-strictly-between-1p6875-and-1p7.md) The full balanced metric has strictly negative Gaussian curvature through x=1.6875 and strictly positive curvature at marked points by x=1.7 throughout the balancing bracket.
 
 [R2016](results/R2016-three-physical-spectral-developments-on-one-strictly-hyperbolic-shoulder.md) Three nested same-metric grids give 328.37, 27.75 and 3.59 ppm Fourier peaks at the final hyperbolic latitude, with all material traces saved.
+
+[R2205](results/R2205-three-curvature-guarded-spline-updates-on-the-fixed-redesigned-sphere.md) On the fixed R2138 initial form, local minimax spline corrections reduce the four-phase common-grid maximum from 2.602071 to 2.450430, 2.126454 and 1.777855 parts per billion. Both principal curvatures are checked at every accepted step.
