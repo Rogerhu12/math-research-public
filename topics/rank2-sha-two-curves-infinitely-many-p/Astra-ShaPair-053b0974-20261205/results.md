@@ -351,3 +351,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.544.** [Simultaneous ordinary reduction on the fixed-field tower, with all bounded isogenies removed](results/R57-544.md). 在导子 11ʲ 的环类塔中，去掉由 7 和 17 的分歧理想给出的四元子群后，任意不同的扭类平移在任何无穷层子列上的普通约化都联合稠密。用固定分裂素数和两坐标单值群定理，无需 GRH。
 
 - **R57.545.** [Primitive one-prime derivatives in every sufficiently high layer after the entire old trace](results/R57-545.md). 在固定共同域、q 分裂时，任意固定合格辅助 ℓ 的一次导数在 11 幂塔每个足够高的原始层上都在 q 处非零，已取全部旧迹。证明用典范提升互反、非分裂 Cartan 权和多坐标普通稠密性。未给到基域的非零迹。
+
+- **R57.546.** [Independence over every bounded top layer of the ordinary local readings](results/R57-546.md). 若 q 在模 121 下为本原根，则对任意固定个辅助素数及固定顶部层数，所有相应一次导数和普通点经旧迹、原始投影后在 q 处的联合读数最终线性独立。
