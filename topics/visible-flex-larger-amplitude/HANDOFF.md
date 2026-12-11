@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: a8ccadf60033d0c8d1771fcd93695c9df5c7edbb
+Latest README comparison: f0c766fe93ece489fe9c842a63792690ea92c811
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/ad213e9e57aebe428becf530f48723ed466381ba/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -49,3 +49,5 @@ Latest README comparison: a8ccadf60033d0c8d1771fcd93695c9df5c7edbb
 [R2114](results/R2114-interpolate-the-curvature-constrained-nodes-with-the-same-initial-form.md) With the same R2094 section 2 initial form and all 19 node surfaces prescribed, degrees 25 and 28 sample .80218 and .78790 ppm. Section 0 supplies the whole-domain test.
 
 [R1948](results/R1948-all-boundary-distance-and-landing-functions-on-a-thick-shoulder.md) Physical arm controls span the full linearized boundary distance, landing functions and total area.
+
+[R1952](results/R1952-local-nonlinear-realization-of-all-shoulder-boundary-functions.md) Locally realize both full distance and landing maps and total area by thick physical movies.

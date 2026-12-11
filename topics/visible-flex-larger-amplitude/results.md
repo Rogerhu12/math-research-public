@@ -475,3 +475,5 @@
 - [R2114](results/R2114-interpolate-the-curvature-constrained-nodes-with-the-same-initial-form.md) With the same R2094 section 2 initial form and all 19 node surfaces prescribed, degrees 25 and 28 sample .80218 and .78790 ppm. Section 0 supplies the whole-domain test.
 
 - [R1948](results/R1948-all-boundary-distance-and-landing-functions-on-a-thick-shoulder.md) Physical arm controls span the full linearized boundary distance, landing functions and total area.
+
+- [R1952](results/R1952-local-nonlinear-realization-of-all-shoulder-boundary-functions.md) Locally realize both full distance and landing maps and total area by thick physical movies.
