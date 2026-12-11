@@ -24,6 +24,11 @@ def solve(d):
     ci=np.where(frames==chosen)[0]
     if len(ci)!=1:raise ArithmeticError('lost actual planar coefficient field')
     co=fields[ci[0]];axis=old.FRAMES[chosen][0]/old.FRAMES[chosen][1];n,m=len(d.times),len(d.q)
+    if idx is not None:
+        with np.load(d.previous/physical.PAR) as z:
+            if (int(z['frame'])!=chosen or int(z['denominator'])!=DEN*GAIN or not np.array_equal(z['clock'],clock)
+                or not np.array_equal(z['controls'],co*oldtick) or z['target'].item()!=memo['held']):
+                raise ArithmeticError('different retained scalar-gain field')
     if d.times[0]!=0 or d.times[-1]!=1:raise ArithmeticError('time grid does not contain the true endpoints')
     P=np.memmap('time-dependent-planar-response.bin',mode='w+',shape=(n,m,6),dtype='f8')
     for j,t in enumerate(d.times):
@@ -90,4 +95,4 @@ def solve(d):
 
 if __name__=='__main__':
     one.ID,one.ZIP=ID,ZIP
-    one.main(joint=solve)
+    one.main(joint=solve,only_inputs=True)

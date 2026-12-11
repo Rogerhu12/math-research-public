@@ -17,7 +17,8 @@ OUT='both_transverse_world_shear_components_on_the_returned_registered_torus.jso
 PAR='the_accepted_transverse_shear_fields_and_their_actual_parent_coordinates.npz'
 
 
-def main(joint=None):
+def main(joint=None,only_inputs=False):
+    if only_inputs and joint is None:raise ValueError("an input consumer is required")
     ctx.prec=184;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
     read=lambda n:json.loads((p/n).read_text())
     bd=read('bound_complete_physical_parent.json');prev=read(prior.OUT);aff=read(parent.OUT);original=read(parent.parent.OUT)
@@ -87,7 +88,6 @@ def main(joint=None):
                 if v>peak[k]:peak[k]=v;feet[k]=[float(t),*q[site]]
                 if (seg,k) not in cuts or v>cuts[seg,k][0]:cuts[seg,k]=(v,j,site,k,Q[i,:,k])
         return peak,feet,list(cuts.values())
-    base,feet,cuts=scan(zero,0,alld,allq);best=float(max(base))
     geoT=np.unique(np.r_[ts,view['geometry_times'],(np.arange(101)+.371)/101])
     geoQ=fit.unique_rows(np.vstack((fit.points((63,71),.297),view['actual_hotspots'][:,1:3])));gb=reg.Basis(geoQ,*reg.SH,2)
     hg=(25,29);hb=reg.Basis(fit.points(hg),*reg.SH,2);sample=reg.Basis(fit.points((37,41),.23),*reg.SH,2)
@@ -97,6 +97,13 @@ def main(joint=None):
         F,_=field(t,hb);T=F[:,1:3].reshape(*hg,2,3);x=F[:,0].reshape(*hg,3)
         H=parent.aff.Periods(T);h0.append(parent.parent.coordinates(H.H));hdata.append((T,x,H))
         G,s=field(t,sample);ge.append((G,s))
+    def inputs():
+        from types import SimpleNamespace
+        return SimpleNamespace(model=model, view=view, times=times, q=q, pos=pos, tang=tang, knots=knots, ht=ht,
+            hdata=hdata, ge=ge, geoT=geoT, gb=gb, field=field, marks=marks, ends=ends, Draw=Draw, s0=s0, sl=sl, su=su,
+            labels=labels, ep=ep, hg=hg, fit=fit, parent=parent, area=area, read=read, output=o, previous=p)
+    if only_inputs:return joint(inputs())
+    base,feet,cuts=scan(zero,0,alld,allq);best=float(max(base))
     h0=np.asarray(h0);Dold=float(arb(motion(zeros,0)['initial_upper']).upper())
     S=dict(source=prev['world'],prior_nonlinear_selection=prev['selected'],held=view['reference_sha'],baseline=base.tolist(),baseline_sites=feet,
         baseline_marks=motion(zeros,0),time_count=len(times),material_count=len(q),baseline_period_ranges=np.ptp(h0,axis=0).tolist(),trials=[],selected=None,finished=False)
@@ -110,11 +117,7 @@ def main(joint=None):
         cap_to_chord=str(c),marked_ratio_lower=str(rho),joint_error_lower=str(lower))
     print('existing all-knot initial chord and any number of reach-transferred affine layers',
           S['all_positive_transfer_layers_with_free_initial_affinity'],flush=True)
-    if joint is not None:
-        from types import SimpleNamespace
-        return joint(SimpleNamespace(model=model, view=view, times=times, q=q, pos=pos, tang=tang, knots=knots, ht=ht,
-            hdata=hdata, ge=ge, geoT=geoT, gb=gb, field=field, marks=marks, ends=ends, Draw=Draw, s0=s0, sl=sl, su=su,
-            labels=labels, ep=ep, hg=hg, fit=fit, parent=parent, area=area, read=read, output=o, previous=p))
+    if joint is not None:return joint(inputs())
     proposals=[]
     def save():
         fit.report(o,OUT,S)
