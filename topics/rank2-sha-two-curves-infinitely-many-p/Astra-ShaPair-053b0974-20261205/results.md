@@ -145,3 +145,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.669.** [The square of the integral inert root is the original Rubin quotient](results/R57-669.md). 全深度圆平移向量是精确导子上的本原Shintani特征向量。整表商乘可逆平移后平方，恰等于原始Rubin商乘跨p固定代数常数。一次系数的赋值为饱和高度赋值加通常主部半长。首个在模p^(2n−1)下非零的表矩深度减一就是此赋值，容许非零有限主部。
 
 - **R57.670.** [One norm-one product at each composite modulus, with exact order and local residues](results/R57-670.md). 两行在任意大惰性素数幂乘积m上都有一个完整范数一乘积，模m²恰为1+imu。其阶由各原通常主部半长、高度赋值和其余素因子的Ψ值精确决定。原137只需固定模548的三值表和整数四平方。给出一列合数上归一化对数阶的精确极限。
+
+- **R57.671.** [One rational linear test of arbitrary depth simultaneously for both splitting types](results/R57-671.md). 用同一批指标M(r+1)至2Mr上的有理根，构造两行共用的有理权。两类素数在(p−χ₋₄(p))/4整除M时，按明确符号同时读取真实斜率，精度为(r+1)(1+v_p M)+v_p((2r)!/r!)，不限r。线性式的二进赋值恒定，权的实处总量至多常数乘8^r。
