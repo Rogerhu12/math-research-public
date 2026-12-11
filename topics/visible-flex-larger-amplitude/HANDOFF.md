@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: aea7fac64bf14a91e96dfc50451c2afbb315f186
+Latest README comparison: cade3fdbff4e71c587da8c477f37674dedc62349
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/e7d9f45901f57c890605cf007ad51404a3d5aef7/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -57,3 +57,5 @@ Latest README comparison: aea7fac64bf14a91e96dfc50451c2afbb315f186
 [R2069](results/R2069-a-spherical-edge-prevents-reversal-of-the-neighboring-cylinder-even-in-the-limit.md) The long end's cylinder and its adjoining spherical edge prevent the opposite marked arm even at distortion tending to one. A normal-area estimate on one small square handles arbitrary intermediate times and every other terminal filling.
 
 [R1920](results/R1920-a-complete-position-shoulder-with-certified-curvature-and-inward-normal-support.md) bounds curvature by 2.720 over the entire explicit shoulder and proves positive weighted support on its .331 inward offset and both complete polar disks.
+
+[R2043](results/R2043-a-simultaneous-position-projection-on-the-whole-resonant-sphere-and-a-uniform-curl-estimate.md) recovers a global sphere position from a uniform curl bound and measures two complete joint space-time projections at a fixed metric and marked waist.
