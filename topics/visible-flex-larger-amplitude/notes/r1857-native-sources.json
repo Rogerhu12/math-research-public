@@ -1,0 +1,16 @@
+{
+  "source": {
+    "format": "cpp-raw-workflow-v1",
+    "revision": "424d07330568a5258e7342bb85b50c76c602dc66",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "workflow_blob": "88db71ee3a9a54cbbf421eb9078defe5feb7955e",
+    "files": [
+      {
+        "name": "mirror_calibration.py",
+        "terminator": "ASTRA_PY",
+        "bytes": 5886,
+        "git_sha": "7ca8607afd3e148899a8c805767785c78f5977b7"
+      }
+    ]
+  }
+}

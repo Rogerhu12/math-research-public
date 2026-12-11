@@ -111,3 +111,5 @@
 - [R1844](results/R1844-oriented-intrinsic-stress-potentials-on-sixteen-physical-mirror-sectors.md) Oriented curvature invariants give coordinates on sixteen actual mirror sectors. Their potential jets correct Gauss there for all time while preserving Codazzi on the full sphere.
 
 - [R1907](results/R1907-a-local-fourth-order-correction-glues-the-true-Codazzi-tensors-on-the-raised-saddle-sphere.md) On a smooth raised sphere with the two intrinsic bounds, one explicit fourth-order correction glues the complete hard second forms to exact Codazzi tensors at every phase. The remaining scalar Gauss equation and the global geometry are open.
+
+- [R1857](results/R1857-one-initial-mirror-geodesic-rules-out-every-positive-final-height-of-the-aligned-large-saddles.md) bounds an actual initial mirror geodesic by exact tensor Bernstein inequalities, then uses a second pair of hard rolling balls to exclude every positive terminal height of the aligned radius-6/5 saddles. Only the initial upper arc needs monotone polar order. No symmetry of the opposite free shoulder or terminal surface is used.
