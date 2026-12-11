@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: bc96c7655914951b13f748f93906bebed7fb0c6b
+Latest README comparison: 5efa2aba32bb180aeea9ede53e400a34ae376ef8
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/acc6f47187a18ca5c425db2e6b6f1819f37a91a9/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -21,3 +21,5 @@ Latest README comparison: bc96c7655914951b13f748f93906bebed7fb0c6b
 [R1818](results/R1818-image-separation-under-interior-metric-design-and-moving-poles.md) preserves endpoint image separation under arbitrary piecewise smooth interior changes and independent pole translations. The opposite nonzero logarithmic mean-curvature limits characterize the poles even across C² seams. Two endpoint half-chord tolerances of .001 and a whole initial radius of 1.595 retain the strict .2D0 material margin, permitting a joint design of the common metric.
 
 [R1780](results/R1780-a-closed-embedded-motion-with-two-moving-metric-poles-and-a-spatial-waist.md) joins the actual thick endpoints by a closed embedded sphere motion with exact angular metric everywhere, all three entries on the spatial waist and both polar disks, positive full-Euclidean image separation and uniformly positive qualitative reach. The free annuli retain two metric errors.
+
+[R1784](results/R1784-mean-mixed-strain-on-the-embedded-motion-and-exact-latitude-centers.md) realizes the exact mean mixed metric on each latitude of the embedded three-patch motion. The two remaining normalized strains give an explicit globally minimized quartic in the center speed. Four continuous material fits still miss one ppm.

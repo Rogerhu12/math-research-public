@@ -483,3 +483,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1818. Proved endpoint noncongruence and a robust material margin while freeing the finite-radius metric and pole positions.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1780. Joined two moving polar disks and a nonplanar waist through closed exact-speed latitudes, and tested meridional transport across four long shoulders.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1784. Matched the exact mixed latitude means on the embedded motion and tested four whole-sphere fits with eliminated center velocities.
