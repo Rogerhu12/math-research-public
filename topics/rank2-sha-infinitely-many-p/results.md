@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2038（Canonical integral differences in the full odd ring class point lattice and their first unbounded denominator）**。在固定伙伴曲线 E2025 上，实际奇层参考点生成整个饱和 Mordell–Weil 分量。原标点的唯一迹零反差分在真实首阶以前全局整且逐层范数相容，首阶处的整分母精确按半层增长；两枚固定好素将实际扭点统一消去。[完整证明](results/R2038-canonical-integral-differences-in-the-full-odd-ring-class-point-lattice-and-their-first-unbounded-denominator.md)。
+
 - **R2037（The Kronecker diagonal and all negative integer terms of the original Gram）**。原范数恰是一个固定代数 Kronecker 核的偏对角。每个剩余类的全部进位由一个整解析函数及指数衰减的 $C_h/(d+h)$ 给出，$v_p C_h\ge(p-3)h-b$，首项再多一位。首项剩余由一条除点有理函数读出，零移位时再经 Cartier 降为 $p-2$ 阶。[完整证明](results/R2037-the-kronecker-diagonal-and-all-negative-integer-terms-of-the-original-gram.md)。
 
 - **R2036（One orientation for all inert primes by interpolating in two different wild towers）**。将原始 $225$ 与 $25$ 的同一 degree-360 角读数，在已保留另一野素角色后用有理 Weyl 平移重新插值。两座野塔按相反次序取同一非零混合角色，去掉逐素符号。由此 $\Theta_p=2\lambda\bar\xi\,k\,G_p^\iota$，且全部保留惯素数有同一 $k\in\mathbf Q^\times$ 使 $c(p)=k\,s_{\rm nat}(p)$，不假定底层已非零。[完整证明](results/R2036-one-orientation-for-all-inert-primes-by-interpolating-in-two-different-wild-towers.md)。

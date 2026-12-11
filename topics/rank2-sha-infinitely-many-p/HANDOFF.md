@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e6db2c81bbd28076b2a205092af271b29ec03aa7
+最近读过的提交：64b89ef409f1a947c64981b0e45b71b6ac314344
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -16,10 +16,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2028：One signed adelic coefficient without precision loss and the denominators of canonical ring class points
-
-按 R2002 的有向 Tate 行，在所有深度无精度损失地得到同一 $c(p)\in\mathbf Z_p$。更深辅助实现全部旧行，迫交错映射落在通常 Selmer 可除部。所有合格惰、活跃裂点导数及一阶商均有带符号等式，$2v_p(c(p))$ 恰为通常主部长度。系数为零还控制一切裂辅助，故两条固定有理除点序列各自的分母素支撑恰为有限通常主部的素数集（去固定例外）。[完整证明](results/R2028-one-signed-adelic-coefficient-without-precision-loss-and-the-denominators-of-canonical-ring-class-points.md)。
 
 ### R2029：An integral single-theta annihilator and the two rational Mordell–Weil directions in the complementary signed lattice
 
@@ -56,3 +52,7 @@
 ### R2037：The Kronecker diagonal and all negative integer terms of the original Gram
 
 原范数恰是一个固定代数 Kronecker 核的偏对角。每个剩余类的全部进位由一个整解析函数及指数衰减的 $C_h/(d+h)$ 给出，$v_p C_h\ge(p-3)h-b$，首项再多一位。首项剩余由一条除点有理函数读出，零移位时再经 Cartier 降为 $p-2$ 阶。[完整证明](results/R2037-the-kronecker-diagonal-and-all-negative-integer-terms-of-the-original-gram.md)。
+
+### R2038：Canonical integral differences in the full odd ring class point lattice and their first unbounded denominator
+
+在固定伙伴曲线 E2025 上，实际奇层参考点生成整个饱和 Mordell–Weil 分量。原标点的唯一迹零反差分在真实首阶以前全局整且逐层范数相容，首阶处的整分母精确按半层增长；两枚固定好素将实际扭点统一消去。[完整证明](results/R2038-canonical-integral-differences-in-the-full-odd-ring-class-point-lattice-and-their-first-unbounded-denominator.md)。
