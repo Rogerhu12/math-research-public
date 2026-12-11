@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2139（An infinite Hilbert class field tower over either single ordinary division field）**。对每个充分大的普通素数与任一 CM 槽，若原通常主部无限，则首层次数 p−1 的单槽裸除点域已有无限通常 Hilbert p-类域塔，包括残余单位根为一的普通处。等变虚单位关系界在平凡角色节省一项，加权 Golod–Shafarevich 在三条严格方向时正好达到有限群所禁止的零值。[完整证明](results/R2139-an-infinite-hilbert-class-field-tower-over-either-single-ordinary-division-field.md)。
+
 - **R2138（One integral Frobenius difference on the projective line and all principal parts of the original ordinary logarithm）**。用 E1 的普通单位根把固定级数 Euler 差作一次 Frobenius 差，所得单值整刚性函数在无穷点的值等于原通常对数矩乘固定归一化单位。求出模 p 的全部主部，指出每个次高项由真圆柱质量决定、全部最高项之和才给出原标量。任意精度下以固定级数 O(p²h) 个系数和一式统一恢复整个普通仿射开。另由 Frobenius 作用给出原物理二次对数矩的超越性等价式。[完整证明](results/R2138-one-integral-frobenius-difference-on-the-projective-line-and-all-principal-parts-of-the-original-ordinary-logarithm.md)。
 
 - **R2137（An infinite completely split class tower already over the first division field at every large exceptional primary）**。对每个充分大的分裂或惯性 p，原通常 Sha[p] 只要非零，首个除点域 K(E[p]) 的处处非分歧且旧坏处和 p 全裂的最大 pro-p 塔就必无限。共轭两角色同步加权，所有较高特征的未知生成元数与关系上界抵消。普通剩余单位根异常也能全部保留。[完整证明](results/R2137-an-infinite-completely-split-class-tower-already-over-the-first-division-field-at-every-large-exceptional-primary.md)。
