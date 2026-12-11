@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：114e71d2200c3ea4e162cbecc17b00debc8800f5
+最近读过的提交：e2b1e1d2fd0a8aa15b5f1d0b06df366bd3515b74
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,3 +28,7 @@
 ### R2018：Both parities and the complete two-column ideal for physical derivative tests
 
 任意精度 $t$、极点预算 $k\ge36(t+3)$，置 $M=\min(t,\lfloor\log_p k\rfloor)$。杀全导数的整行在原 $f^0,V f^0$ 两列的同时取值理想恰为 $p^{\lceil M/2\rceil}R_t\times p^{\lfloor M/2\rfloor}R_t$。两轴独立可达，原 $Y$ 生成的循环子模长度也由此确定。[完整证明](results/R2018-both-parities-and-the-complete-two-column-ideal-for-physical-derivative-tests.md)。
+
+### R2019：The exact double carry in the original Gram and a reduced denominator at weight index $p^2-1$
+
+对充分大惯素数，首个进位 d=p−1 的原四变量 Gram 整归一恰有二阶 p 因子。故原单 π 在 p²−1 权指数的简约分母含 p 恰等价于 p+1 权的原第一除 p 系数非零，此时 usual 主部有限；证明保留全部旧张量和每一非零 Taylor 余类。[完整证明](results/R2019-the-exact-double-carry-of-the-original-gram-and-the-denominator-at-weight-index-p-squared-minus-one.md)。

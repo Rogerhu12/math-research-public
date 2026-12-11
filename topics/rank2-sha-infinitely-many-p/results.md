@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2019（The exact double carry in the original Gram and a reduced denominator at weight index $p^2-1$）**。对充分大惯素数，首个进位 d=p−1 的原四变量 Gram 整归一恰有二阶 p 因子。故原单 π 在 p²−1 权指数的简约分母含 p 恰等价于 p+1 权的原第一除 p 系数非零，此时 usual 主部有限；证明保留全部旧张量和每一非零 Taylor 余类。[完整证明](results/R2019-the-exact-double-carry-of-the-original-gram-and-the-denominator-at-weight-index-p-squared-minus-one.md)。
+
 - **R2018（Both parities and the complete two-column ideal for physical derivative tests）**。任意精度 $t$、极点预算 $k\ge36(t+3)$，置 $M=\min(t,\lfloor\log_p k\rfloor)$。杀全导数的整行在原 $f^0,V f^0$ 两列的同时取值理想恰为 $p^{\lceil M/2\rceil}R_t\times p^{\lfloor M/2\rfloor}R_t$。两轴独立可达，原 $Y$ 生成的循环子模长度也由此确定。[完整证明](results/R2018-both-parities-and-the-complete-two-column-ideal-for-physical-derivative-tests.md)。
 
 - **R2017（The exact usual primary in the first split coefficient of the actual companion quotient）**。对任一足够大 $p$ 和任意 $h$，选 $\mathrm{Fr}_{\mathfrak s}|A[p^h]=1$、三次标记和点行列式非零的分裂辅助。原商一阶 $a$ 满足 $(a\bar a)=\mathrm{Fitt}_0(\Sha(A/\mathbf Q)[p^h])$。单导测试行的消失消掉了跨 Frobenius 修正和两条纯二次轴。特别地 R2002 的 $c_p\ne0$ 当且仅当 $\Sha(A/\mathbf Q)[p]=0$。[完整证明](results/R2017-the-exact-usual-primary-in-the-first-split-coefficient-of-the-actual-companion-quotient.md)。
