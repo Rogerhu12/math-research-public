@@ -31,3 +31,5 @@
 - [R2309](results/R2309-joint-time-and-material-derivatives-close-most-full-strength-metric-roots.md) Common time controls and material Hessian bounds close 20,403 of 20,736 full-strength Gram roots and certify the entire quarter-strength spline simplex.
 
 - [R2313](results/R2313-geometric-budgets-for-four-materially-localized-coefficient-groups.md) Four independent groups of spatially localized physical coefficients preserve full-time embedding and amplitude, with a common positive modulation retaining the full normal tube.
+
+- [R2317](results/R2317-a-contact-lower-bound-for-every-full-twelve-direction-sphere.md) Every member of the full twelve-direction physical simplex has true Gram error above 1.34485111945 ppb at $5/256$, excluding solver tolerance inside this family.
