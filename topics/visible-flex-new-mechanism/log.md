@@ -218,3 +218,5 @@
 - [反向卷盘的两张完整标记球与面积窗](results/R940-a-reverse-roll-has-an-all-phase-steiner-area-window-for-two-complete-flat-marked-balls-and-an-independent-planar-control.md)使两半径1.34硬标球全时保持平坦，裸面积可取124。[同一非凸闭球的整管、双号与自由片](results/R940-a-reverse-rolling-sphere-has-two-flat-material-balls-one-changing-negative-plate-and-a-complete-equal-area-tube.md)给初径 ≤8.84168，全时 reach >.89029158242，两号末幅 >2.868114808/2.944491181，负脐间距改变 >.05864396。真实自由片对固定局部g <.801 ppm，全相总面积及两号高斯质量相同；整补盘共同度量与冻结精化仍欠。
 
 - A [共同与物理极点相容修正](results/R940-a-regular-common-tensor-correction-and-an-exact-polar-determinant-remove-the-fixed-pole-obstruction.md) 新共同 aa 添−(κ−κold)L²r²y³e^(−48r)/3取κ=−.2，物理极 H 由sinh/cosh全时detκ，完整M与三次XYZ仍自由，实续48721737757。
+
+- A [水平支撑总H的严格凸式](results/R940-total-mean-curvature-is-a-strictly-convex-functional-of-horizontal-support-with-fixed-height.md) 固定z、z_u>0的真镜球 ∫Hmean=2πH+∫h_u atan(h_u/z_u)；非恒affine h与光滑等距总H不变相冲突，改解面积/总H双标量隐式物理修正。
