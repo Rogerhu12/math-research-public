@@ -109,7 +109,7 @@
       "focus": 0.974
     }
   ],
-  "continuation": "Physical area with the correct radial weight per span. Only the polar span used the divided angular frame, all other spans keep their true angular speed. Split time before integrating the two signed margins.",
+  "continuation": "Move material circles in physical radius by matching the column areas before ray inversion. Leave the two collars at their prescribed first jets. Use the previous physical correction and the entire initial form.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -284,16 +284,25 @@
   "limit": 0.00000325,
   "passes": [
     {
-      "panels": 1024,
-      "order": 13,
-      "depth": 4,
-      "slabs": 4
+      "panels": 2560,
+      "order": 12,
+      "depth": 10
+    }
+  ],
+  "checks": [
+    {
+      "body": 352,
+      "gauss": 8,
+      "angles": 137,
+      "shift": 0.243,
+      "clocks": 17
     },
     {
-      "panels": 2048,
-      "order": 12,
-      "depth": 5,
-      "slabs": 6
+      "body": 640,
+      "gauss": 12,
+      "angles": 257,
+      "shift": 0.671,
+      "clocks": 33
     }
   ]
 }
