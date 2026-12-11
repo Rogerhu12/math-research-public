@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：93800211949d6ad985582a1418d689c467a34960
+最近读过的提交：9d56d0a1508aedc13ea4b2ea2fc87f05ea10f855
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -26,10 +26,10 @@
 
 ## 新增数学结论
 
-### R2140：A fixed meromorphic section measure and the full two-variable Fourier kernel of the original ordinary logarithm
-
-将原常规测度提升为固定曲线上取值于秩 92 的亚纯截面测度，总质量对所有素数恰为 xC。原单位对数矩成为唯一可能的二阶极系数，其截面是否全纯等价于整个通常 Sha[p∞] 是否无限。求出任意加性挠字符的精确几何傅里叶分解，含平移的原 90 次零除子和一个二阶 Kronecker 导数，并证明整条截面 Amice 变换来自同一个与 p 无关的二元 sigma–zeta 核。[完整证明](results/R2140-a-fixed-meromorphic-section-measure-and-the-full-two-variable-fourier-kernel-of-the-original-ordinary-logarithm.md)。
-
 ### R2141：Fixed inertia at 2 and 5 measures all finite layers over the marked division fields
 
 在固定 E225 的同一三次良约化扭曲上，同时选定 2、5 处旧惯性及三个共轭标记，对所有保留素数和全部整层给出点 Kummer 子模的相容整系数回缩。匹配的两处惯性之差恰好遍历 Sha[p^m] 的每一子群 B 所对应的联合平移像，群型为 B 的两份。通过校正单个已知点的有界层原像，这一群成为有限 CM 挠域上次数至多 p^{2c_p} 的标记扩张的通常类群商，在 2、3、5、p 全分裂；c_p=0 时直接在纯挠域实现。两处旧惯性在平移像内已经共轭，一次交换子遍历整个像，单数惯性轨道不产生上界。[完整证明](results/R2141-fixed-old-inertia-marks-and-finite-class-field-realization.md)。
+
+### R2142：A doubly exponential finite unramified quotient with a fixed-point-free scalar
+
+对每个充分大的两型素数，原通常 Sha[p] 非零迫使首个裸除点域上有真正有限的处处非分歧、旧处与 p 全裂的指数 p 商，其对数次数至少 c·4^{p−1}/p²。生成有理标量在核中无不动点，故所有分解群含全体标量的残余 Frobenius 素也全裂。证明用截断加权群代数、有限群 H²≤(d+1)log_p|H| 及等变紧支撑界。[完整证明](results/R2142-a-doubly-exponential-finite-unramified-quotient-with-a-fixed-point-free-scalar.md)。
