@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：67caa3ea867276e76f33115176863321fdae6338
+最近读过的提交：7945d1c314e69dea412ba3aa4053d99054d71907
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1845：Circle sums separate the true logarithms after summing every prime vector of a fixed lattice
-
-非分裂有限二次曲面上的截面求和能分离各圆。固定格的所有素数向量、取向及邻点合计后，仍有至少常数倍辅助素数个非零方向。[完整证明](results/R1845-circle-sums-separate-the-true-logarithms-after-summing-every-prime-vector-of-a-fixed-lattice.md)。
 
 ### R1846：One fixed lattice map for the full neighbor trace and its exact overlap at every index
 
@@ -55,3 +51,7 @@
 ### R1853：The fixed weight-three form under Hecke trace and square changes of the unary parameter
 
 改变一元参数的平方因子后得到原权三形式的精确 Hecke 迹、三项关系和全部平方层递推。[完整证明](results/R1853-the-fixed-weight-three-form-under-hecke-trace-and-square-changes-of-the-unary-parameter.md)。
+
+### R1854：All unary residues in fixed level, weight three through p plus two
+
+固定层上保留所有一元剩余类，非零平方类的原级数或同时消失或逐类非零，最后一权有精确的导数修正。[完整证明](results/R1854-all-unary-residues-in-fixed-level-weight-three-through-p-plus-two.md)。

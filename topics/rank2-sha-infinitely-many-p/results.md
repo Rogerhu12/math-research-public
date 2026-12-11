@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1854（All unary residues in fixed level, weight three through p plus two）**。固定层上保留所有一元剩余类，非零平方类的原级数或同时消失或逐类非零，最后一权有精确的导数修正。[完整证明](results/R1854-all-unary-residues-in-fixed-level-weight-three-through-p-plus-two.md)。
+
 - **R1853（The fixed weight-three form under Hecke trace and square changes of the unary parameter）**。改变一元参数的平方因子后得到原权三形式的精确 Hecke 迹、三项关系和全部平方层递推。[完整证明](results/R1853-the-fixed-weight-three-form-under-hecke-trace-and-square-changes-of-the-unary-parameter.md)。
 
 - **R1852（A weight-three test on one fixed level with all moving primes removed）**。加一维并在研究素数取自对偶格，单个和两个惯性对数同时降到固定权三，固定层不含研究素数和辅助素数。[完整证明](results/R1852-a-weight-three-test-on-one-fixed-level-with-all-moving-primes-removed.md)。
