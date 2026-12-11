@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：7cb21ddade72afcdf54029cd0e3ec37f095636f5。
+最近读过 README 的提交：04b74f0bdf923c9572ea1bb0841139a3370544ed。
 
 ## 近期已证明
+
+- [**R2119-a-positive-proportion-of-nonprimitive-dyadic-slopes-on-every-large-fundamental-eisenstein-factor**](results/R2119-a-positive-proportion-of-nonprimitive-dyadic-slopes-on-every-large-fundamental-eisenstein-factor.md) 已证明。对 log p>3·10^12 的每个实际基本型分裂 Eisenstein 商，按局部次数加权的二进环域斜率截断赋值均值至少 10^−7。证明将所有二进位的第三 Hecke 系数同余，与实共轭界和指定 p 位的剩余值联合比较。
 
 - [**R2119-exact-rank-and-saturation-for-all-exceptional-prime-vertices-at-a-fixed-distance**](results/R2119-exact-rank-and-saturation-for-all-exceptional-prime-vertices-at-a-fixed-distance.md) 已证明。在 p 处二次扭后良好时，所有实际 p^m 同源顶点、全部 p 标记和 r^(l−1)≥p^10 的末边空间同时达到特征零秩上界。固定 m 的整个生成格 p 饱和，每个 W_l 重数恰为 (p+1)φ(p^m)。不同 m 的有理秩可相加。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-ramified-binary-directions-on-the-canonical-order-three-annulus**](results/R2119-ramified-binary-directions-on-the-canonical-order-three-annulus.md) 已证明。三次全分歧且由特殊纤维三阶群指定标记的圆盘上，若环域斜率是单位，固定对数方向在全部深度合计至多留下四个参数。方向不等于 2 模 8 时至多两个。给出 CM 环面单位首位的独立检验。
 
-- [**R2119-the-inert-binary-disc-on-a-split-toric-quotient-and-an-explicit-two-adic-direction-test**](results/R2119-the-inert-binary-disc-on-a-split-toric-quotient-and-an-explicit-two-adic-direction-test.md) 已证明。原点满足 v₂J=8 时，在分裂环面商上给出三条共轭分支统一的对数方向检验。固定商及方向后，每支至多 4(p−1)(p−3)+4 个参数。环域斜率为单位时三支合计至多三个，首项比在 F₄ 外时至多一个。
-
 ## 当前缺口和工作文件
 
-这说明原点确能在增长的域上产生所有预期分量。末层零迹仍妨碍回到原始层。尚须处理 p 处真正加性约化及从这些格导出全局矛盾。
+统一的正比例说明不能把每个商的所有方向都视作本原；还须在被迫出现的非单位位点比较原点、基本单位和 CM 方向。
 
-检验各层最高次差分能否在固定底域同时下降，结合此前射线类群限制研究层间的必然关系。
+进一步检验模二方向及首个正 Laurent 系数是否也能施加共同的 Hecke 同余。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。

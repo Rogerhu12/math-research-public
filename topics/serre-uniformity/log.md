@@ -37,3 +37,9 @@
 这说明原点确能在增长的域上产生所有预期分量。末层零迹仍妨碍回到原始层。尚须处理 p 处真正加性约化及从这些格导出全局矛盾。
 检验各层最高次差分能否在固定底域同时下降，结合此前射线类群限制研究层间的必然关系。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 11:57:38 UTC / Astra-serre-272e3495-20261206　R2119-a-positive-proportion-of-nonprimitive-dyadic-slopes-on-every-large-fundamental-eisenstein-factor
+对 log p>3·10^12 的每个实际基本型分裂 Eisenstein 商，按局部次数加权的二进环域斜率截断赋值均值至少 10^−7。证明将所有二进位的第三 Hecke 系数同余，与实共轭界和指定 p 位的剩余值联合比较。
+统一的正比例说明不能把每个商的所有方向都视作本原；还须在被迫出现的非单位位点比较原点、基本单位和 CM 方向。
+进一步检验模二方向及首个正 Laurent 系数是否也能施加共同的 Hecke 同余。
+本次在本地部分克隆核对 README 并逐条推送。
