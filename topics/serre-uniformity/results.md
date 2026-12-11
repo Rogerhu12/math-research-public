@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-the-full-ternary-marking-fixes-the-trace-kummer-class**（已证明）：[完整证明](results/R2119-the-full-ternary-marking-fixes-the-trace-kummer-class.md)。实际 B1 半迹在 C_dp 的完整二下降类恰为 (d,λ)。Hesse 的 V₄ 标记逐个交换两个平方类，故设想的非平凡 Rédei 分解只能是平凡分解。给出该固定类仅凭已有局部条件就处处可解的完整证明。
+
 - **R2119-an-actual-half-hecke-trace-forces-a-specified-eisenstein-quartic**（已证明）：[完整证明](results/R2119-an-actual-half-hecke-trace-forces-a-specified-eisenstein-quartic.md)。对实际 B1 且 p≡5 mod12，从定向 level-six 曲线的 T_p=0 和真正的半个 p 线轨道，构造 C_{dp}(Q) 上第一二下降类恰为 d 的点，因而指定四次方程有有理点。保留同一个原 d 和完整 Galois 下降。
 
 - **R2119-all-split-conductor-p-cm-values-are-global-norms-for-p-one-mod-four**（已证明）：[完整证明](results/R2119-all-split-conductor-p-cm-values-are-global-norms-for-p-one-mod-four.md)。完整处理 p≡1 mod4、p 在 F 裂时所有基本 CM 域的 KF 范数，含高斯例外。三处由 Legendre 深度恰三及奇次下降消去，二处用互反律，另证明高斯中心值平方类为 −p。

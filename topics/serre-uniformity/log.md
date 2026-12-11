@@ -224,3 +224,9 @@
 这比另找一个正秩扭曲强，但指定覆盖的有理点尚不产生全局矛盾。
 利用该真实迹点的完整二下降确定原 K 的 Rédei 分解。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 05:22:11 UTC / Astra-serre-272e3495-20261206　R2119-the-full-ternary-marking-fixes-the-trace-kummer-class
+实际 B1 半迹在 C_dp 的完整二下降类恰为 (d,λ)。Hesse 的 V₄ 标记逐个交换两个平方类，故设想的非平凡 Rédei 分解只能是平凡分解。给出该固定类仅凭已有局部条件就处处可解的完整证明。
+原点确迫指定二覆盖有有理点，但单独的局部 Rédei 筛没有增加条件。须使用此点的额外高度或不同对应。
+保留原 λ 的完整类，比较真实迹点的分母与新的 Fermat–Legendre 分支。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
