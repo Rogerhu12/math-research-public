@@ -25,3 +25,11 @@ The [script](https://github.com/Rogerhu12/math-research-public/blob/ad20dcb4c95d
 
 
 The physical input is the [returned Cartesian curl branch](./R940-two-actual-cartesian-implicit-integral-continuations-and-the-material-angle-successor.md). The angle lives on its own period-eight material coordinate and its sine correction has clamped waist jets. The second stage's largest error at time zero occurs at $(.0025322,.15690104166666666)$ in the saved chart. Although the error decreased relative to the first stage, the independent relative spectrum and the physical shape both fail. Neither run is a whole-time certificate.
+
+## Real second-stage continuation with the same signed polar determinant
+
+The [next pole solve](https://github.com/Rogerhu12/math-research-public/blob/8166a7dc2f78ea7fa4e6b18a8c245d69175ff6e6/topics/visible-flex-new-mechanism/scripts/r940_release_the_impossible_common_pole_jet_and_solve_an_exactly_compatible_cubic_physical_family.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/8166a7dc2f78ea7fa4e6b18a8c245d69175ff6e6/topics/visible-flex-new-mechanism/computations/20261211-adjusted-common-pole-curvature-with-an-exact-physical-determinant.json) in run 48757948309 retained the nonzero mixed coefficient with factor two, added missed physical extrema and priced the two generalized eigenvalues. Both 17-clock Cartesian checks of the Hessian at the new accepted fields gave determinant discrepancy below $4.17\,10^{-16}$ from $-.2$. This does not imply a small metric error elsewhere.
+
+The two stages accepted 20 and 27 steps. Over the 17 independent test clocks, maximum relative errors were .03612816 and .03175216, the corresponding maximum focal ratios were 1.104972 and 1.097574 and initial enclosing radii 1.48362779 and 1.48557441. The final metric peak is at $t=0$ and meridian parameter .082716. Neither returned field beats the earlier best complete relative error. In particular the extra inspected shoulder sites alone did not preserve the tube inequality or provide monotone spectral improvement.
+
+Archive 16513740436 SHA-256 d6362c365d83a5fc0e1ac7c0063267165cf2da8cc1447ddbdd39ab30263dc7be, `compatible-pole-0.npz` and `compatible-pole-1.npz` SHA-256 2d7b7201ed6b459cc0575c47fc92af25aae3a4c12a993c87ffef431289705519 and 3f74b1bf19dc608433ecd853065c637d4c447a86cff88e751c7b32b8aafd1221.
