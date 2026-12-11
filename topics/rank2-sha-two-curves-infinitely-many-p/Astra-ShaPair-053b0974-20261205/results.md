@@ -449,3 +449,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.593.** [Unbounded nonzero components and global minima of the full change-of-denominator graph](results/R57-593.md). 这些精确等式保持系数绝对值。实际系数无界，故连通分支及其最小分母范数均无界。在 R592 同批模数上，两行各有某分支的全部代表范数至少为常数乘 log X，任意长路径和任意高过渡均不改变此界。
 
 - **R57.594.** [Removing the fixed pole part, a transfer in the old theta space, and the complete first moment](results/R57-594.md). 同范数且固定旧余类一致的两个拉回之差能消掉固定极部。跨分母只需 N 整除行列式，代价是在原固定 K 维空间内酉变换旧截面。整条一次矩可写为 O(l) 个有理全纯截面的真取值，每个水平为 O(l²)，无指数大水平。
+
+- **R57.595.** [A scalar transfer on the original row and linear-size levels for every depth of the first moment](results/R57-595.md). 旧向量变换在原本征行化为固定二次符号，得到只需 N 整除行列式的精确标量差分互反。固定一对高斯同源，对每个大 q 及任意深度 a 的正密度辅助素数，完整一次矩等于二次对数权重下的这些差分，各水平仅 O(l)。
