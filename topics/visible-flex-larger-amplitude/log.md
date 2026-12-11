@@ -515,3 +515,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1838. Completed all four whole-movie continuations after removing additional intermediate size and chord restrictions.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1792. The complete physical angular sign and a relative annular inverse provide full mixed matching on positive time intervals at both ends of the same closed motion.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1797. records six failed full-cap fits and a saved-state derivative audit, preserving the paid outputs and distinguishing algebraic rows from the actual reconstructed first forms.
