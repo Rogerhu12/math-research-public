@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：25d9b802cb4e3f2692fced4f3218d095ee8bc2ae。
+最近读过 README 的提交：5dbe284e06d35947c86ee016d24d3bde2498cd77。
 
 ## 近期已证明
+
+- [**R2119-all-finite-lists-of-second-hecke-digits-jointly-with-the-actual-alternating-obstructions**](results/R2119-all-finite-lists-of-second-hecke-digits-jointly-with-the-actual-alternating-obstructions.md) 已证明。固定接收条件时，任意有限批非标量剩余 Frobenius 处的第二个 Hecke 数字相互独立均匀，也与所有实际交替提升矩阵独立，标量处该数字恒零。放开 p 处仿射坐标还给出一个独立的局部迹参数。
 
 - [**R2119-superlinear-dispersion-at-both-elliptic-fibers-including-the-phase-classes**](results/R2119-superlinear-dispersion-at-both-elliptic-fibers-including-the-phase-classes.md) 已证明。双零分支对 A、T 在 6p 外按整条射影剩余向量求和也有 Oδ(H/p^(1+δ))，一般可分别取 δ<1/6、1/8，p≡2 模 3 时可取 δ<1/3、1/4。A 主质量进一步全在 q≡1 模 3p 且二三挠全分裂处。分母的改进估计也适用于整条向量。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-parity-and-a-second-independent-copy-in-the-common-actual-selmer-space**](results/R2119-parity-and-a-second-independent-copy-in-the-common-actual-selmer-space.md) 已证明。固定两素数混合域，p 外只取不分歧局部条件。标准张量 W 的重数 D 与 (rs+1)/2 同奇偶。可对所有最大异常原点预选 r,s 使 D 为正偶数，因而在原来的实际 Kummer 类外至少有第二份独立的 W。
 
-- [**R2119-unshifted-thirds-and-a-nonprincipal-dyadic-prime-at-every-positive-b2-depth**](results/R2119-unshifted-thirds-and-a-nonprincipal-dyadic-prime-at-every-positive-b2-depth.md) 已证明。整 B2、3 恰整除 p+1 且 v₃u=1 的全部正深度 t 中，两条实际指定三分之一点都无需挠点平移，原来的三分域已在相应基域上处处不分歧。至少一个是真正的 Heisenberg 扩张，且至少一个指定纯三次域的唯一二进素理想有精确三阶，甚至不在理想类群的三倍中。
-
 ## 当前缺口和工作文件
 
-这些限制要求三个整数在同一原点同时出现大量不同的素因子和向量，尚未界住全部向量的总质量。
+有限批迹的所有兼容指定都容许同样比例的可见障碍。要排除原点仍需利用原点产生的约束，不能仅靠这些指定。
 
-在 1728 处使用三个对数都是奇级数的性质来缩短所需的平移。接着检查向量交叠和在检测非零分支上实际点的下降障碍。
+特别处理了 ℓ≡1 模 p 的非平凡幺幂和标量两种情况。继续检验实际带标记点能否迫使每个接收层有同一类的有理提升。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
