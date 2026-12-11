@@ -369,3 +369,5 @@
 - 2026-12-11 23:38:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[固定五次插值的中盘](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#the-two-physical-quintics-at-their-first-saved-metric) 221时谱.00336736，焦1.006958，内时腰口超限。 移至十八次实插值，增加时间接触点。
 
 - 2026-12-11 23:38:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[联解五个姿态与极点行列式](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#five-independent-positions-with-a-moving-pole-product) 五时独网谱.0071648，四段直弦41时.128567，未通过。 转用包含内时残量的联解。
+
+- 2026-12-11 23:39:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[自由腰十八次整时实插值](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#a-degree-eighteen-physical-path-with-no-prescribed-angle-law) 289时独谱.00234578，649时焦1.00827。固定末中心，把真极值附近的九个内时纳入优化。 工作流已改用真末中心，加价九个独立时间与离轴肩部。

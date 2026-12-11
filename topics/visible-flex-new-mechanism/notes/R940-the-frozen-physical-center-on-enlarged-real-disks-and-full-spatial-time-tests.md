@@ -436,3 +436,38 @@ The 41-clock test also visits interiors of the actual straight physical chords.
 
 On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.0774513000, 1.13228489, 1.00000000)$. The minimum divided vertical speed is 0.204818655, the minimum divided area is 0.871364326 and the minimum sampled cylinder margin is 0.225637118. 
 The best relative centered differences of the objective derivative were .00000113 and below $8\cdot10^{-10}$ respectively. The damping reached 2.85 and then 20.07 at the ends of the two blocks. In particular the penalty descent did not produce an accurate five-map interpolation. The independent 41-clock check misses one focal peak seen on the 81-angle collocation grid. The chordal error is largest at an interstitial time near the waist. Neither the angular check nor the off-time check can be discarded for this design.
+
+## A degree-eighteen physical path with no prescribed angle law
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/0202d96ee57ee8860f191ae544334119ec0c29f4/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/0202d96ee57ee8860f191ae544334119ec0c29f4/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48896524495. Use the preceding linked 37-position control family. Interpolate its coefficients linearly only for initialization at the nineteen new cosine times. The actual time polynomial then interpolates full physical positions. No cost is assigned to departures from an affine normal-angle law. The odd and even tensor residuals are divided by the amplitude and its square respectively for an auxiliary penalty in addition to the full unscaled spectrum. Update the symmetric center along with the other controls. This step designs a metric. The independent tables always compare with the center of the particular saved stage.
+
+Input annulus/half-1.npz SHA-256 1c39b01667ac4ae155ec97c3b52d9f97e5bd66e3b24b193a10bae34e751e1c71 from archive 16578909487 SHA-256 3f3ce15210d3bf4f6eecd14d99bd97f3d8c9d0a529017bba8cf712fcbf5ac742. archive 16581607448 SHA-256 1a2efe54f220b65601d49be38cf92ee745a04ad85f8239076d11271f0f9f15d5. half-0.npz SHA-256 c49fa853ca161738efd93b539612cfc54b35f82344de78ba728fe3ab48897c97, half-1.npz SHA-256 a86880ecc855d9a032487f72357a33100614f5ef10fef9b11861ad9ca0062d2d. 
+
+The following are finite samples. Here a block is the work between two penalty changes. The radius column is at the initial time only.
+
+|block|steps|peak|focal ratio|cylindrical margin|initial radius|
+|---:|---:|---:|---:|---:|---:|
+|1|381|0.00377183284|0.971054847|0.214231050|1.49371482|
+|2|475|0.00285069698|0.974476762|0.195165506|1.49317677|
+|3|464|0.00277458438|0.971255431|0.171374260|1.49337041|
+|4|514|0.00234043758|0.973339868|0.150127691|1.49308690|
+
+|saved stage|independent clocks|relative tensor peak|$(t,v,\phi)$|focal ratio|initial radius|end half-chord difference|penultimate difference|
+|---:|---:|---:|---|---:|---:|---:|---:|
+|0|289|0.00275726801|0.00000000, 0.263955934, 0.194531375|1.09694461|1.49360159|0.897986120|0.886004891|
+|1|289|0.00234578104|0.00000000, 0.0347740000, 0.219268325|1.00269606|1.49314935|0.898133961|0.885611252|
+
+On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.187859680, 0.887165976, 0.291666667)$. The minimum divided vertical speed is 0.0826856525, the minimum divided area is 0.475526324 and the minimum sampled cylinder margin is 0.141412362. 
+The maximum over the local best relative directional differences is 3.80443e-9. The last finite free-comparison window is 0.00203511502 to 0.00203513502, with active pair sampled at 0.000000 and 1.000000. 
+
+On 56430 independent spatial sites we also take 649 equally spaced angles in the time variable $t=(1-\cos\theta)/2$. At each spatial site the full tensor error relative to the final central tensor is a symmetric matrix trigonometric polynomial of degree at most $2d$. By the degree bound stated [here](../results/R940-sharp-temporal-cost-of-the-actual-marked-waist-and-a-cubic-position-remedy.md) the sampled peak 0.0023554841 gives the uniform-time estimate 0.0023644817. The maximum sampled focal ratio 1.0082738 occurs at $(t,v,\phi)=$0.70690536, 0.19118848, 0.67921655.
+
+On those same sites use $q=\det G$ and $W$ the matrix of the unnormalized cross product contracted with the spatial second derivatives and multiplied by the proposed radius. The squared focal test is
+$$
+ q^2G-W\operatorname{adj}(G)W\succ0 .
+$$
+The other three tests in order are the divided vertical derivative, the divided dot of the horizontal cross and position, and the squared cylinder margin. The trigonometric degrees are at most $10d,d,3d,10d$. Recover the cosine coefficients $a_k$ by a type-I cosine transform, then first derivatives by the corresponding sine transform. On an angle interval of width $h$ take cubic Hermite controls of the entries and subtract an entrywise remainder $h^4\sum k^4 |a_k|/384$. For the two by two matrix subtract the maximum absolute row sum of this remainder from the least control eigenvalue. There is no positive conclusion if this lower estimate is negative. All transforms and these bounds are evaluated in floating point. No enclosures between spatial sites are assumed.
+
+Sampled minima -0.0045133352, 0.079143667, 0.13178275, 0.0038589955. Lower estimates including time interiors -0.0045222029, 0.079096950, 0.13178275, 0.0038589953.
+
+At trial radius .29882 the dense focal ratio is above one, though the corresponding work peak is only .97334. The next solve keeps this particular physical center and includes both the near-third-time shoulder and the waist contacts.
