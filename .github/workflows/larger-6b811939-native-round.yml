@@ -1,0 +1,205 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-331]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-331
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="f2cd63e0a7f8e43268a48aaa05c151c83bbd2889"
+          root="a789bb81b2df14a80818ecee4a5ff814b0a42d0e"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          head=pull()
+          hp,lp,gp=(topic+p for p in ['HANDOFF.md','log.md','GAPS-Astra-larger-6b811939-20261207.md'])
+          if rev(gp)!='f517c2a432ef462bfb054f74860a12d3801ed28a':
+              assert rev(gp)=='ddd79b52f85d5451a539cada24017c58230f23da'
+              stage(gp,blob('f517c2a432ef462bfb054f74860a12d3801ed28a'))
+              stage(hp,re.sub(r'Latest README comparison: .*','Latest README comparison: '+head,read(hp)))
+              stage(lp,read(lp).rstrip()+'\n\n'+datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC')+' Astra-larger-6b811939-20261207. Updated the global gaps after the raised disk and the three thick pieces. The larger native, coupled sphere, folded disk, Cartesian cap join, polar and spatial workflows in .github/workflows implement the new complete disk, two-sided seam, support and shoulder tests. Continue simultaneous full-metric joining.\n')
+              git('commit','-m','Track the two remaining balanced shoulders and the raised disk metric separately')
+              check_size()
+              while not push(work,'main'):
+                  head=pull()
+                  stage(hp,re.sub(r'Latest README comparison: .*','Latest README comparison: '+head,read(hp)))
+                  git('commit','--amend','--no-edit');check_size()
+              print('PUBLISHED GAPS',git('rev-parse','HEAD'))
+          
+          local_data={}
+          for v in json.loads(r'''[{"num":1982,"message":"Close small pose errors in the entire position and frame using the true positive collar","entry":"[R1982](results/R1982-signed-frame-and-position-return-through-the-positive-collar.md) A single development from the actual waist has a signed six-component test for the full disk pose and exact first- and second-jet error formulas. The R1970 collar gives a uniform right inverse for small pose corrections, even on planar mirror meridians. The two remaining rows need quantitative control.","log":"Derived the signed angular-position and frame law on the actual metric and proved uniform six-component steering on the thick collar.","files":[{"path":"results/R1982-signed-frame-and-position-return-through-the-positive-collar.md","body":"# R1982. Signed six-component return from the true waist to both complete caps\n\n**Proved on the actual R1808 metric.** One may impose the full position and orthonormal frame of the R1878 disk up to a single rigid motion at the terminal meridian cut by six **signed** integral conditions per angle. For a Codazzi input these involve only its scalar Gauss defect and the developed world point and normal. The controls for all six end conditions have a uniformly bounded right inverse on a fixed positive collar supplied by [R1970](R1970-uniform-analytic-continuation-of-the-actual-thick-disks.md). The latter inverse uses unrestricted normal rotation rates on that collar. It need not preserve Codazzi. It preserves the radial metric exactly, fixes the full end germs, and is regular also on the two mirror meridians.\n\nIn comparison with the two-ended reconstruction of R1313, the metric need not be rotational and no position interpolation is used. All the estimates below are for the actual spatial field made by a single development. The size of the permitted terminal mismatch is local. No smallness is asserted for an arbitrary R1824 glued tensor.\n\n## Radial evolution and the signed residual\n\nLet $x$ increase from the waist towards the northern cap, $q$ the original material label. Work between fixed cuts $x_0,x_1$ inside actual end germs. Write $v=\\sqrt{g_{qq}}$, $a=g_{xq}/v$, $h=\\sqrt{g_{xx}-a^2}$ and use the oriented orthonormal frame $(T,D)$ corresponding to $u_q=(v,0,0)^T$ and $u_x=(a,h,0)^T$. The intrinsic angle form is $\\nabla_iT=\\omega_i D$. For any symmetric trial shape $S$ (outward $dn$ convention) let $s_{ij}$ denote the $j$-th orthonormal component of $S(\\partial_i)$ for $i=x,q$, $j=1,2$. Put\n$$\n U_i=\\begin{pmatrix}0&-\\omega_i&s_{i1}\\\\\n \\omega_i&0&s_{i2}\\\\-s_{i1}&-s_{i2}&0\\end{pmatrix}.\n$$\nThe torsion identity $(u_x)_q+U_q u_x=(u_q)_x+U_xu_q$ holds by symmetry and the intrinsic connection. Start with the true oriented frame and position at $x_0$, using the true shape germ there, and solve, separately at each $q$,\n$$\n             A_x=A U_x,\\qquad P_x=A u_x .\n$$\nHere and below $A$ has world vectors as columns. These fields are periodic by uniqueness and $|P_x|^2=g_{xx}$ even for inaccurate trial shapes. Take smooth inputs on the shoulder with continuous parameter dependence in the spatial norms used. Write $[w]_\\times z=w\\times z$ and set\n$$\n [w]_\\times=(A_q-AU_q)A^T,\\quad \\Delta=P_q-Au_q,\\quad\n [f]_\\times=A(\\partial_q U_x-\\partial_x U_q+[U_q,U_x])A^T.\n$$\nDifferentiation and the torsion identity give\n$$\n w_x=f,\\qquad \\Delta_x=w\\times P_x,\\qquad w(x_0)=\\Delta(x_0)=0.\n$$\nConsequently the two signed primitive fields\n$$\n w(x)=\\int_{x_0}^x f(s)\\,ds,\\qquad\n z(x)=\\int_{x_0}^x P(s)\\times f(s)\\,ds\n$$\ngive the **exact** angular error\n$$\n \\Delta=w\\times P+z\n       =\\int_{x_0}^x f(s)\\times(P(x)-P(s))\\,ds .                  \\tag{1}\n$$\nFor Codazzi $S$, the only nonzero skew entry pair in the curvature matrix is the tangent rotation. The $(2,1)$ entry before conjugation is $hv(\\det S-K)$, since $d\\omega(\\partial_x,\\partial_q)=hvK$ and the shape commutator contributes $hv\\det S$. Thus $f=hv(\\det S-K)A e_3$. R1824 gives such inputs with the current exact end germs by using R1970 in the same cutoff construction. It can be arranged to give the actual physical shapes at the two end times. Nothing here requires dividing by a coordinate normal curvature on the mixed region.\n\n## Exact matching and metric errors\n\nAssume the trial shape agrees with the cap shape on a terminal strip. Let $A_c,P_c$ be its true frame and position there. Define at $x_1$\n$$\n        Q=A A_c^T,\\qquad b=P-QP_c .\n$$\nDirectly,\n$$\n                   Q_q=[w]_\\times Q,\\qquad b_q=w\\times b+z.       \\tag{2}\n$$\nIndeed the $U_q$ terms cancel and the second equality uses (1). These relative data are constant in $x$ on the terminal strip by the radial equations. Therefore one common rigid placement of the whole cap agrees with the entire developed end germ if and only if\n$$\n                     w(x_1,q)=z(x_1,q)=0\\quad\\text{for all }q.    \\tag{3}\n$$\nThe rigid placement can be read off at one angle. These six conditions require no prescribed pole height. Changing world origin translates the moment by a cross product with $w$ and leaves the simultaneous zero set unchanged. Without exact zeros, integration along the shorter angle arc in (2) bounds $\\|Q-Q(0)\\|\\le\\pi\\|w\\|_\\infty$ and $|b-b(0)|\\le\\pi(\\|z\\|_\\infty+\\|w\\|_\\infty |b(0)|)$ at the terminal cut, using the skew homogeneous propagator for $b-b(0)$.\n\nThe actual nonradial metric errors are\n$$\n               g^{P}_{xq}-g_{xq}=P_x\\cdot\\Delta,\\qquad\n               g^{P}_{qq}-g_{qq}=2A u_q\\cdot\\Delta+|\\Delta|^2.     \\tag{4}\n$$\nOnly tangential components enter at first order. Even a largely normal signed integral should therefore be tested as a vector before taking absolute bounds. For computing the actual second jet, relative to the formal vectors $A((u_j)_i+U_i u_j)$ the errors in $xx,xq,qq$ respectively are\n$$\n              0,\\qquad w\\times P_x,\\qquad w\\times Au_q+\\Delta_q.\n$$\nTogether these determine the actual first and second forms wherever the calculated position is immersed. A curvature bound on the trial shape is not a substitute for this check.\n\n## Six controls supported strictly inside the positive collar\n\nUse two cuts strictly within the additional thickness interval of R1970 and a smooth nonnegative bump $\\chi$ supported between them and positive on an interval. Before and after this interval use the cap rates. The radial equation through the interval is an ordinary equation on proper Euclidean motions. Consider first the exact cap trajectory there in any fixed reference pose. Vary only the two components $s_{x1},s_{x2}$, which can be varied independently since $h>0$ and a symmetric form can have arbitrary values on a nonzero vector. Equivalently vary the axial vector of $U_x$ by $(\\xi_1,\\xi_2,0)$.\n\nWrite the spatial infinitesimal motion as $\\delta A=[y]_\\times A$, $\\delta P=y\\times P+c$. With fixed entrance, differentiation gives\n$$\n    y_x=A(\\xi_1,\\xi_2,0)^T,\\qquad c_x=P\\times y_x .\n$$\nThe endpoint derivative has columns integrated against the controls,\n$$\n        L(x)=\\begin{pmatrix}T&D\\\\P\\times T&P\\times D\\end{pmatrix},\n        \\qquad T=Ae_1,\\quad D=Ae_2 .\n$$\nThe matrix $M=\\int\\chi LL^T dx$ is positive definite. Indeed an annihilator $(u,v_0)$ would make $u+v_0\\times P$ normal to the tangent plane everywhere on the positive bump. Write this vector as $\\alpha N$. Differentiate in $x$ and dot with $P_x$. The left side vanishes and the right is $\\alpha\\,S(\\partial_x,\\partial_x)$ in form notation. This coefficient is strictly positive on the actual extended cap. Thus $u+v_0\\times P=0$ on an interval. A nonzero Euclidean infinitesimal motion can vanish only on a line or the empty set, whereas the curve cannot be straight by the same nonzero normal curvature. Hence $u=v_0=0$. In particular planar mirror meridians have full rank too.\n\nFor $\\lambda\\in\\mathbb R^6$ take the two rates $\\xi=\\chi L^T M^{-1}\\lambda$ using the unperturbed trajectory. The spatial endpoint differential is exactly the identity. The inverse function theorem in an ordinary rigid-motion chart gives exact terminal steering for all sufficiently small pose errors. All these formulas are smooth and periodic in the angle. The original compact time and angle set gives a uniform lower eigenvalue, a uniform inverse radius and a unique small branch, hence continuous dependence in time. Uniform $C^j$ bounds of the relevant reference trajectories and targets give $C^j$ dependence by differentiation of the pointwise inverse. The same argument applies on a sufficiently small analytic trace neighborhood by R1970. Using a normalized reference pose avoids any conditioning issue from arbitrary world translations.\n\nMore explicitly, for a trial field agreeing in rates with the cap on this collar, use at each angle its own incoming rigid pose as reference coordinates. The outgoing target is the cap in the one fixed pose from angle zero. The bounds after (3) imply that sufficiently small signed terminal moments give targets in the inverse neighborhood, for bounded reference placements. The controls can be extended to a symmetric shape correction, keeping for example the component on the unit line perpendicular to $\\partial_x$ unchanged. They vanish in neighborhoods of both cuts. The exact return preserves the end strip and the radius row, with no position blending. At exact data the correction vanishes. In particular exact endpoint spheres are unchanged. Developing the south by the material half-turn and central inversion gives the full closed map when using the true R1820 waist germ.\n\nFor perturbed controls one must use the full expression for $f$ in (1), including the two Codazzi errors. If a sequence of smooth trial fields with the same fixed metric and end germs tends to zero in the curvature residual with sufficiently many angular derivatives, under uniform bounds for the fields and their needed derivatives, the return correction tends to zero as well. For example uniform $C^3$ bounds for $U_i$, and convergence of the matrix curvature defect to zero with two angular derivatives, give $C^2$ convergence to zero of the terminal moment errors in $q$ and of the control correction. The angular defect after correction tends to zero in $C^1$ by the displayed equations. Equations (4) then give uniform first-form convergence, and the second jet errors tend to zero. This conditional transfer does not produce such a sequence or verify the whole-surface tube.\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          NATIVE_WORK
