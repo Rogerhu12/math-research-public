@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 47c298de1bacf137d9348222910f05ff8b9cc371
+Latest README comparison: e03d4966af30dd8b706c2e280ae8087f39bdb9a4
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/3d235d3c36bf1f3c9a82f9bc65f2c47334ba2f12/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -31,3 +31,5 @@ Latest README comparison: 47c298de1bacf137d9348222910f05ff8b9cc371
 Continue R1808 with the real R1878 cap and R1886 frame conditions. The two full shoulders, all-time metric, and global quantitative reach on one family are open. Treat the fixed four-turn static surface R1931 and the moving R1885 hard cross as independent routes. Use [open](open.md), [the gap list](GAPS-Astra-larger-6b811939-20261207.md), and [the current input and continuation notes](notes/active-session-mathematics.md).
 
 [R1938](results/R1938-cartesian-positions-with-a-prescribed-dirichlet-rim-and-inversion.md) prescribes the developed R1878 numerical rim in Cartesian positions and imposes waist inversion through both derivatives. All four returns miss the metric and tube targets. At half phase a small numerical angular period defect is amplified in the second derivative.
+
+[R1893](results/R1893-adjacent-meridian-labels-force-seventeen-percent-distortion-on-any-thick-filling.md) Two labels 1.40 from the pole force a length ratio above 1.17 on any filling of R1885 with the required middle reach. A common-metric correction retaining the initial labels needs middle radius above 1.148 at that section.

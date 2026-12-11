@@ -189,3 +189,5 @@
 - [R1889](results/R1889-two-sided-rolling-inequalities-for-the-entire-reversing-belt-and-both-polar-crosses.md) On the entire R1885 assembly, the exterior and interior tangent balls on opposite sides are separated at every ordered pair through any chosen radius below one, including across the two polar crosses. The eight missing faces still need their own bounds.
 
 - [R1938](results/R1938-cartesian-positions-with-a-prescribed-dirichlet-rim-and-inversion.md) prescribes the developed R1878 numerical rim in Cartesian positions and imposes waist inversion through both derivatives. All four returns miss the metric and tube targets. At half phase a small numerical angular period defect is amplified in the second derivative.
+
+- [R1893](results/R1893-adjacent-meridian-labels-force-seventeen-percent-distortion-on-any-thick-filling.md) Two labels 1.40 from the pole force a length ratio above 1.17 on any filling of R1885 with the required middle reach. A common-metric correction retaining the initial labels needs middle radius above 1.148 at that section.
