@@ -442,3 +442,5 @@
 - R940 已证明 [水平支撑总H的严格凸式](results/R940-total-mean-curvature-is-a-strictly-convex-functional-of-horizontal-support-with-fixed-height.md) 固定z、z_u>0的真镜球 ∫Hmean=2πH+∫h_u atan(h_u/z_u)；非恒affine h与光滑等距总H不变相冲突，改解面积/总H双标量隐式物理修正。
 
 - [正帽上真负鞍与双矩闭合](results/R940-a-saddle-on-the-axial-support-of-the-rolling-core-joins-two-pi-of-positive-curvature-and-admits-a-two-moment-closure.md) 以连续幅值精确固定其负Gauss质量，合法平行/缩放同时保此质量、面积、总H。17相真实回钟有限模型两号3.52419/3.46763，整时真实参数与共同g仍欠。
+
+- R940 已证明 [整盖两全局积分](results/R940-exact-cartesian-two-jet-derivatives-of-area-and-total-mean-curvature.md) 真两喷给面积与总平均曲率离散精确Jac；两内部XYZ场隐式配齐A,S，保腰极二喷，用于已保存整盖的完整共同度量继续。
