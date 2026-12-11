@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=12e6dcf4752fd746f46a8ad8fc32c49abbc6634b
+          baseline=ad44e300a9a301e373a12fa472dbcbb7573374c7
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -29,7 +29,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Check disjoint turning intervals using the actual opposite arms
+      - name: Check two interleaved bend stages per arm before a common positive finish
         shell: bash
         run: |
           set -euo pipefail
@@ -142,14 +142,98 @@ jobs:
               with open('switch.json','w') as f:json.dump(result,f,indent=1,allow_nan=False)
           if __name__=='__main__':worker()
           SWITCH_SOURCE
+          cat > braid.py <<'BRAID_SOURCE'
+          """Continuous search over two regular stages per arm before the joint finish."""
+          import numpy as np,json
+          from numpy import pi,sin,cos,arccos,sqrt
+          from scipy.optimize import differential_evolution as de
+          import switch as first
+          def sample(X,metric=False):
+              q,d,W,beta,j,u,v=np.atleast_2d(X).T
+              h=sqrt(1-q*q);c=1/sqrt(1+q*q);s0=.5*arccos(-q*q)*c
+              w=q*s0+W
+              P=arccos(q);psi=pi-P;j=P+j*(pi-P)
+              U=d/2-s0;C=h*(w+q*s0);Cs=h*(w-q*s0)
+              A=U+q*C/h;B=U-q*C/h;Y=U-q*Cs/h
+              p=psi-beta;n=j-P
+              al,be=psi,P
+              x,y=A+h,Y+h;z,t=C-q,Cs+q
+              al0,be0=al,be
+              mh=np.maximum(0,q*0)
+              limits=[B,Cs,8-n-p,j-beta,.5*(pi-j)]
+              def gate(u,v,a):
+                  limits.extend([u-.008,4-u,np.sqrt(32)-np.hypot(u,1.41421356237*v)])
+              pos=[]
+              for k,ds in [(0,u*p),(1,v*n),(0,(1-u)*p),(1,(1-v)*n)]:
+                  if k:
+                      at=np.clip(pi/2-be,0.,ds)
+                      gate(y+sin(be)-2*sin(be+at),t+cos(be)-2*cos(be+at),be+at)
+                  for c0 in [.25,.5,.75,1.]:
+                      f=ds*c0
+                      if k:
+                          X=x-f*cos(al);Z=z+f*sin(al);A1=al
+                          Y1=y+sin(be)-sin(be+f);T=t+cos(be)-cos(be+f);B1=be+f
+                      else:
+                          X=x+sin(al-f)-sin(al);Z=z+cos(al-f)-cos(al);A1=al-f
+                          Y1=y-f*cos(be);T=t+f*sin(be);B1=be
+                      mh=np.maximum(mh,np.hypot(X-Y1,abs(Z)-abs(T)))
+                  x,z,al=X,Z,A1;y,t,be=Y1,T,B1
+                  R=x-sin(al);V=z-cos(al);M=y-sin(be);Z0=t-cos(be)
+                  gate(R,V,al);gate(M,Z0,be)
+                  pos.append((R,V,M,Z0))
+              a=np.tan(j/2)
+              b=(beta-j+R-M-(V-Z0)*a)/(sin(beta)*a+cos(beta)-1)
+              e=(V-Z0+b*sin(beta))/sin(j)
+              m=R-b*cos(beta);g=M-e*cos(j)
+              L=p+n+beta+b+m;H=V+1+b*sin(beta)
+              limits.extend([b-.005,e-.005,m-.006,g-.006,8.1-L,mh-2.005,H-1,
+                             8-np.sqrt(2*(m+g)**2+4*(H-1)**2)])
+              for R,V,M,Z0 in pos:
+                  limits.extend([8-np.hypot(R+g,V+H-1),8-np.hypot(M+m,Z0+H-1),
+                                 8-np.hypot(R+M,V+Z0)])
+              g0=np.minimum.reduce(limits)
+              if not metric:return -g0
+              return np.stack([g0,q,d,w,beta,j,u,v,b,e,m,g,L,H,mh,p,n],1)
+          def hard(row,k):
+              _,q,d,w,beta,j,u,v,b,e,m,g,L,H,mh,p,n=row
+              P=arccos(q)
+              seq1=[[m,0],[beta,1],[b,0],[(1-v)*n,0],[(1-u)*p,1],[v*n,0],[u*p,1]]
+              seq2=[[g,0],[j,1],[e,0],[(1-v)*n,-1],[(1-u)*p,0],[v*n,-1],[u*p,0]]
+              l=np.unique(np.r_[np.linspace(0,L,k+1),np.cumsum(np.array(seq1)[:,0]),np.cumsum(np.array(seq2)[:,0])])
+              F,N=first.active(l,H,seq1);G,O=first.active(l,H,seq2)
+              X,T=np.meshgrid(np.linspace(0,d,k+1),np.linspace(-w,w,7))
+              U,Z=first.belt(X.ravel(),T.ravel(),q,d)
+              W,Z1=first.belt(d-X.ravel(),T.ravel(),q,d)
+              swap=first.swap
+              assert np.linalg.norm(F[-1]-U[-1])<1e-8 and np.linalg.norm(swap(G[-1])-W[-1])<1e-8
+              def rowset(O,L,R):
+                  E=np.vstack([O,L,swap(R),swap(L)*[1,1,-1],R*[1,1,-1]])
+                  return (E[None]*np.array([[1,1,1],[1,-1,1],[-1,1,1],[-1,-1,1]])[:,None,:]).reshape(-1,3)
+              return rowset(U,F,G),rowset(Z,N,O),rowset(swap(W),G,F)
+          if __name__=='__main__':
+              first.hard=hard
+              bounds=[(.34,.85),(4.15,6.90),(.005,1.70),(.12,1.48),(.03,.94),(.003,.997),(.003,.997)]
+              def loss(X):return sample(X.T)
+              out=[]
+              for i in range(6):
+                  r=de(loss,bounds,seed=2081+i,popsize=40,maxiter=200,tol=0.,atol=0.,polish=False,vectorized=True,updating='deferred')
+                  row=sample(r.x,True)[0]
+                  rec=dict(steps=r.nit,calls=r.nfev,row=row.tolist())
+                  if row[0] > -.002:
+                      rec['checks']=[first.check(row,k) for k in [32,82]]
+                  print('BRAID',i,rec,flush=True)
+                  out.append(rec)
+                  with open('braid.json','w') as f:json.dump(out,f,allow_nan=False)
+          BRAID_SOURCE
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-          python -u switch.py
-          sha256sum switch.py switch.json
+          python -u braid.py
+          sha256sum switch.py braid.py braid.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-144
+          name: spatial-meridians-145
           path: |
             ${{ runner.temp }}/switch.py
-            ${{ runner.temp }}/switch.json
+            ${{ runner.temp }}/braid.py
+            ${{ runner.temp }}/braid.json
