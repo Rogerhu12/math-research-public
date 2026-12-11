@@ -133,3 +133,5 @@
 - [R2181](results/R2181-whole-time-bounds-for-material-spline-positions-and-tangent-rows.md) The full middle and fine R2161 motions are embedded and ordinarily star-shaped throughout all time. Both displacement thresholds persist. The coarse motion is also certified at half step.
 
 - [R2115](results/R2115-global-area-and-mean-curvature-on-the-certified-sphere.md) Normal offset and dilation match the two scalar integrals under a discriminant condition. Numerical registration raises the tested relative error from .63035 to .96713 ppm.
+
+- [R2119](results/R2119-space-and-time-refinement-after-changing-the-physical-initial-sphere.md) Two continuous time grids retain one corrected physical initial sphere. The best fine correction reaches .38846 ppm on independent spatial and time tests.
