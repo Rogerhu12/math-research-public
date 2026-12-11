@@ -1,0 +1,38 @@
+{
+  "source": {
+    "revision": "833e5041e46045550b6d80d509f7497f715d3054",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "files": [
+      {
+        "name": "angular_panels.py",
+        "terminator": "ANGULAR_SOURCE",
+        "bytes": 9038,
+        "sha256": "88a43c2b79051228c2b036b2bbe1fbb409ad3998f21664c58a2ab0b5027cf177"
+      },
+      {
+        "name": "seam_sweep.py",
+        "terminator": "SEAM_SWEEP",
+        "bytes": 2794,
+        "sha256": "1909a535399340f6aa73b91c84364d83791c07220a5b1f1722205a5d51a1937e"
+      },
+      {
+        "name": "physical_jets.py",
+        "terminator": "TRUE_JETS",
+        "bytes": 3870,
+        "sha256": "161f152bb353d01b73279e616d97472d639f0eed9a5c88b23af9a38f18edeeab"
+      },
+      {
+        "name": "implicit.py",
+        "terminator": "IMPLICIT_WORD",
+        "bytes": 6069,
+        "sha256": "baf6dce57c2da02e29e82336e39cb2ec59e14fdf0d5c8192c39d4db12c5daa67"
+      },
+      {
+        "name": "normal.py",
+        "terminator": "NORMAL_WORD",
+        "bytes": 4269,
+        "sha256": "4b343d92ee3195bb746dab10965a7f1104790146f40b527d3938201b63208bae"
+      }
+    ]
+  }
+}

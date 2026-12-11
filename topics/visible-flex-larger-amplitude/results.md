@@ -111,3 +111,5 @@
 - [R2149](results/R2149-moving-frame-transfer-of-fifteen-fitted-angular-fields.md) Projecting gradients transported in the physical frame across fifteen R2087 phases lowers the independent temporal peak from 18.55 to 1.79 ppm, still above tolerance.
 
 - [R2145](results/R2145-strict-improvement-of-the-all-time-relative-gram-maximum.md) A dyadic piecewise linear change of squared scale lowers the continuous peak from strictly above .802 to at most .8019 ppm at the same initial metric. Both geometry margins persist.
+
+- [R2153](results/R2153-projected-normal-displacement-of-the-fixed-material-movie.md) A normal displacement projected onto the tied splines lowers the 257-phase sampled Gram peak of the saved moving field from .770657 to .750900 ppm.
