@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 315
     env:
-      OPENBLAS_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
       PYTHONUNBUFFERED: '1'
     steps:
@@ -30,20 +30,17 @@ jobs:
         with:
           python-version: '3.12.14'
       - run: |
-          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
       - name: Restore the actual physical control field
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          for delay in 0 75 150 300 600 900 1200 1800; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16573706414/zip" > parent.zip; then break; fi
-          done
-          echo 'fbc39fba492499f8bc633e49913ee0488f942fdebbf482255698902af13a2aa1  parent.zip' | sha256sum -c -
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16572431370/zip" > parent.zip
+          echo '9cb1f9900be88b2ba33ca8c9f3538c9902fe57ed43cf66b33e0a9ca9f4723ae0  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'half-1.npz' > 'annulus/half-1.npz'
-          echo 'df785c2ca8347dd805369d9bdc535fc63919d32936eb0d10131c2c38964468c0  annulus/half-1.npz' | sha256sum -c -
-      - name: Solve the physical map and common metric on both caps
+          unzip -p parent.zip 'pair-1.npz' > 'annulus/pair-1.npz'
+          echo 'c31d4cbb9e51caf374215abe98deb959ba3e5ec664656f1b8b78e95fce5d7fbe  annulus/pair-1.npz' | sha256sum -c -
+      - name: Enclose the entire physical interpolation with extra tube margin
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
