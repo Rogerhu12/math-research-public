@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：062f3f47b0f1f18bbaa4b5e6486070486f73147a
+最近读过的提交：beebf6dfad2fd9ac3d372b19f83dc02b6bb2de17
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,14 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1860：Separating the moving form by odd powers of its own auxiliary prime
-
-在任意给定相容选择内让辅助素数的非复乘特征值平方全部分离，奇次幂检测实际移动形式。一个固定格和一条向量上的有限长度无回退路径给出整个正平方类的非复乘坐标。[完整证明](results/R1860-separating-the-moving-form-by-odd-powers-of-its-own-auxiliary-prime.md)。
-
-### R1861：A positive Robert trace and a two-place Weil cup of arbitrarily large order at the study prime
-
-原 Robert 类和同一系统的单素导数给出基域 Weil 二次杯，只有辅助 λ 和唯一研究 p 两处分歧，不变量恰相反，随精度在两处取得任意大阶。辅助层仍可取在研究处全裂；非零性来自原整行在同一复嵌入下的平方和。[完整证明](results/R1861-a-positive-robert-trace-and-a-two-place-weil-cup-of-arbitrarily-large-order-at-the-study-prime.md)。
 
 ### R1862：Torsion separation and eventual integral power bases for the original marked division values
 
@@ -47,3 +39,7 @@
 ### R1866：Unbounded Hecke degree on the second direction even at one receiving vector
 
 固定 p,q 后，单个接收格与任意非零模 p 向量上的各阶 q 来向场对剩余 r 方向的函数，在线性阶数不超过 (log log r)/(2 log q) 减固定常数时线性无关。最后的 Λ 映射恢复固定层权三递推，前 L 个独立场至少损失 L 减固定层维数维。[完整证明](results/R1866-unbounded-hecke-degree-on-the-second-direction-even-at-one-receiving-vector.md)。
+
+### R1867：The fixed strict Selmer dual detected by differences of the two cubic Robert cups
+
+在固定三次域把两个相反角色的 Robert 类与单素射线角色配对，得到原 Tate 系数的两枚杯；局部主项相消后的差由真正的 Heisenberg 交换子调节。变动辅助素数可给出同一固定受限严格 Selmer 对偶中的任意泛函。[完整证明](results/R1867-the-fixed-strict-selmer-dual-detected-by-differences-of-the-two-cubic-robert-cups.md)。
