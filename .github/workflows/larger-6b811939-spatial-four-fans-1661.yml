@@ -9,7 +9,7 @@ permissions:
 jobs:
   science:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 100
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -44,7 +44,7 @@ jobs:
           run-id: 48839765030
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}
-      - name: Balance the two signed strains by a material normal and project to spatially smooth fields
+      - name: Differentiate a coercive phase solve twice over the corrected angular movie
         shell: bash
         run: |
           set -euo pipefail
@@ -437,125 +437,177 @@ jobs:
               return dict(kappa=sample(p,int(p.argmax())),support=sample(s,int(s.argmin())),
                           radius=sample(p0,int(p0.argmax())),waist=float(np.linalg.norm(G[0,0,0])))
           TRUE_JETS
-          cat > normal.py <<'NORMAL_WORD'
-          """Pointwise normal spectral correction and projection on the same spatial basis."""
+          cat > implicit.py <<'IMPLICIT_WORD'
+          """One coercive spatial solve as a function of phase, with exact analytic time jets."""
           import numpy as np
           from pathlib import Path
-          from scipy.sparse.linalg import splu
+          from math import comb
+          import json, hashlib
           import scipy.sparse as sp
-          import json,hashlib
+          from scipy.sparse.linalg import splu
           import angular_panels as ap
           import seam_sweep
           from physical_jets import fjet,facts,tr
-          
-          def shift(r,b):
-              # Minimize |p-sP|+|a-sD| for |s|<=2 in ppm units.
-              p=(r[:,0,0]+r[:,1,1])*.5
-              x=(r[:,0,0]-r[:,1,1])*.5
-              y=r[:,0,1]
-              P=b[:,0,0]+b[:,1,1]
-              X=b[:,0,0]-b[:,1,1]
-              Y=2*b[:,0,1]
-              a=X*X+Y*Y
-              d=a-P*P
-              s=np.divide(p,P,out=np.zeros_like(p),where=P!=0.)
-              i=d>0.
-              m=(x[i]*X[i]+y[i]*Y[i])/a[i]
-              h=abs(P[i]*(x[i]*Y[i]-y[i]*X[i]))/(a[i]*np.sqrt(d[i]))
-              s[i]=m+np.clip(s[i]-m,-h,h)
-              return np.clip(s,-2.,2.)
-          def op(h):
-              x=h[:,0,0];y=h[:,0,1];z=h[:,1,1]
-              return abs(.5*(x+z))+np.hypot(.5*(x-z),y)
-          def inverse(A,k):
-              ops=[]
-              for a,u,v in zip(A.P,A.dr,A.dq):
-                  M=a.T@a+k*(u.T@u+v.T@v)
-                  D=sp.diags(1./np.sqrt(M.diagonal()))
-                  L=splu((D@M@D).tocsc(),permc_spec="MMD_AT_PLUS_A",diag_pivot_thresh=.0001)
-                  ops.append((D,L))
-              def solve(p):
-                  return np.concatenate([D@L.solve(D@(a.T@p[:,h])) for h,(a,(D,L)) in enumerate(zip(A.P,ops))])
-              return solve
-          def geometry(A,t,z):
-              D=A.original(t)+A.transform(z)
-              g=fjet(shape,A.coords,t,z).reshape(-1,6,3)
-              x,y,q=A.coords
-              scale=np.repeat(np.r_[np.ones(len(x)),np.where(y==0,1.,y)],len(q))
-              W,p,H=A.W
-              T=np.zeros((len(g),2,2))
-              T[:,0,0]=W;T[:,1,0]=-p*H;T[:,1,1]=H/scale
-              assert np.max(abs(T@g[:,1:3]-D))<1.e-11
-              N=np.cross(D[:,0],D[:,1]);N/=np.linalg.norm(N,axis=1)[:,None]
-              B=T@np.einsum("nki,ni->nk",g[:,[3,4,4,5]],N).reshape(-1,2,2)@tr(T)
-              E=1.e6*(D@tr(D)-np.eye(2))
-              return E,B,N
+          def diff_weight(s,t):
+              times=[0.,.25,.75,1.]
+              dt=times[s+1]-times[s];u=(t-times[s])/dt
+              coeff=np.array([comb(25,j)*u**j*(1-u)**(25-j) for j in range(26)])
+              weights=[coeff*ap.wt[s]]
+              for p in (1,2):
+                  b=np.array([comb(25-p,j)*u**j*(1-u)**(25-p-j) for j in range(26-p)])
+                  weights.append(np.diff(np.pad(b,p),n=p)*(-1)**p*comb(25,p)/dt**p*ap.wt[s])
+              den=[w.sum() for w in weights]
+              W=[]
+              for k,w in enumerate(weights):
+                  W.append((w-sum(den[k-i]*W[i] for i in range(k)))/den[0])
+              return W
+          def differentiated(A,s,t):
+              old=ap.state
+              def convert(w):
+                  a,b=[(w@d[s].reshape(26,-1)).reshape(d.shape[2:]) for d in (ap.U,ap.V)]
+                  a[-1,0]=b[-1,0]
+                  a[-1,1]=ap.rx*b[-1,1]
+                  a[-1,2]=ap.rx**2*b[-1,2]+ap.rxx*b[-1,1]
+                  return a,b
+              try:
+                  derivatives=[]
+                  for w in diff_weight(s,t):
+                      ap.state=lambda t:convert(w)
+                      derivatives.append(A.original(t))
+              finally:ap.state=old
+              assert abs(derivatives[0]-A.original(t)).max()<1.e-12
+              return derivatives
+          def gram(S):
+              return [sum(S[j]@tr(S[k-j]) for j in range(k+1)) for k in range(len(S))]
+          def lin(F,D):
+              a=F@tr(D)
+              return a+tr(a)
+          def adj(A,F,y):
+              d=2*y@F
+              return np.concatenate([u.T@d[:,0,h]+v.T@d[:,1,h] for h,(u,v) in enumerate(zip(A.dr,A.dq))])
+          def inverse(m):
+              d=np.maximum(m.diagonal(),1.e-30)**-.5
+              diag=sp.diags(d)
+              fac=splu((diag@m@diag).tocsc(),permc_spec='MMD_AT_PLUS_A',diag_pivot_thresh=.0005)
+              return lambda rhs:d*fac.solve(d*rhs)
+          def jacobi(A,T,F,solve,order=3):
+              R=gram(F[:order]);R[0]-=np.eye(2)
+              if T==0.:R[0]*=0
+              def power(b):
+                  z=[];d=[];a=[]
+                  for k in range(len(b)):
+                      r=b[k]+sum(lin(F[k-i],d[i]) for i in range(k))
+                      f=adj(A,F[0],r)+sum(adj(A,F[k-i],a[i]) for i in range(k))
+                      z.append(-solve(f))
+                      d.append(A.transform(z[-1]))
+                      a.append(r+lin(F[0],d[-1]))
+                  return np.stack(z),d
+              x,d=power(R)
+              y,v=power([r+q for r,q in zip(R,gram(d))])
+              return np.stack([x,y])
+          def poly(a,b,d,v,p):
+              if p==1:return (1-v)*a[:,0]+v*b[:,0]
+              l0,l1,l2=a[:,0],a[:,1]*d,a[:,2]*d*d
+              r0,r1,r2=b[:,0],b[:,1]*d,b[:,2]*d*d
+              if p==3:
+                  return ((1+2*v)*l0+v*l1)*(1-v)**2+((3-2*v)*r0-(1-v)*r1)*v*v
+              x=r0-l0-l1-l2;y=r1-l1-2*l2;z=r2-l2
+              return l0+v*(l1+v*(l2+v*(10*x-4*y+z+v*(-15*x+7*y-2*z+v*(6*x-3*y+z)))))
           src=Path("phase-span.npz")
-          assert hashlib.sha256(src.read_bytes()).hexdigest()=="65ab160af23204dce93ef93a44ed52a1086a1d1d8655448bf585180f6076ac27"
+          inp=src.read_bytes()
+          d=Path("loewner.json").read_bytes()
+          print("ACTUAL_ARCHIVE",len(inp),hashlib.sha256(inp).hexdigest(),len(d),hashlib.sha256(d).hexdigest(),inp[:24],flush=True)
+          meta=json.loads(d)
+          print("ACTUAL_SOURCE",meta.get("controls_sha256"),meta.get("choice"),flush=True)
+          with np.load(src,allow_pickle=False) as inputs:
+              for key in inputs.files:
+                  field=inputs[key]
+                  print("FIELD",key,field.shape,field.dtype,hashlib.sha256(field.tobytes()).hexdigest(),flush=True)
+              shp=tuple(map(int,inputs["shape"]))
+              assert shp==(60,38,27)
+              base=ap.Atlas(shp,4,.217)
+              endpoint=base.report(1.,inputs["coefficients"][-1]@inputs["basis"])
+              print("ACTUAL_ENDPOINT",endpoint,flush=True)
+              assert abs(endpoint['last']['peak']-.7140631382254473)<1.e-7
+              del base
           with np.load(src,allow_pickle=False) as a:
-              times=a["knots"];shape=tuple(map(int,a["shape"]))
+              knots=a["knots"]
+              shape=tuple(map(int,a["shape"]))
               seed=a["coefficients"]@a["basis"]
           assert shape==(60,38,27) and not np.any(seed[0])
-          def path(t):
-              j=min(len(times)-2,np.searchsorted(times,t,side="right")-1)
-              u=(t-times[j])/(times[j+1]-times[j])
-              return seed[j]*(1-u)+seed[j+1]*u
-          assert np.max(abs(times*128-np.rint(times*128)))==0.
-          fit=ap.Atlas(shape,3,.5)
-          test=ap.Atlas(shape,5,.294)
-          reg=[.00001,.000225]
-          solvers=[inverse(fit,k) for k in reg]
-          records=[];raw=[];z=[]
-          for j,t in enumerate(np.arange(129)/128):
-              E,B,N=geometry(fit,t,path(t))
-              s=shift(E,B) if t>0 else np.zeros(len(E))
-              new=op(E-2*s[:,None,None]*B)
-              old=op(E)
-              assert (new-old).max()<1.e-9
-              z.append([solve(1.e-6*s[:,None]*N) for solve in solvers])
-              raw.append([float(t),float(old.max()),float(new.max()),float(abs(s).max())])
-              if j%16==0:print("POINTWISE",raw[-1],flush=True)
-          z=np.array(z)
-          alphas=np.array([0.,1/64,1/32,1/16,1/8,1/4,1/2,3/4,1.])
-          def summary(F,d):
-              E=1.e6*(F@tr(F)-np.eye(2));P=1.e6*(d@tr(F));L=P+tr(P);Q=1.e6*d@tr(d)
-              return [[float(e.max()),float(np.linalg.norm(e)/np.sqrt(len(e)))] for a in alphas for e in [op(E+a*L+a*a*Q)]]
-          for i,t in enumerate(np.arange(257)/256):
-              F=test.original(t)+test.transform(path(t))
-              probe=(z[i//2]+z[(i+1)//2])*.5
-              row=[summary(F,test.transform(d)) for d in probe]
-              records.append(row)
-              if i%32==0:print("CORRECT",t,[row[0][0][0],row[0][-1][0],row[1][-1][0]],flush=True)
-              Path("normal.json").write_text(json.dumps(dict(raw=raw,records=records),allow_nan=False))
-          a=np.array(records)
-          worst=a[:,:,:,0].max(axis=0)
-          best=[];checks=[]
-          for j in range(len(reg)):
-              k=int(worst[j].argmin());s=float(alphas[k])
-              best.append([j,k,s,float(worst[j,k])])
-              curve=np.stack([path(t) for t in np.arange(129)/128])+s*z[:,j]
-              candidates=set([0,256,int(np.argmax(a[:,j,k,0])),int(np.argmax(a[:,j,-1,0]))])
-              for i in sorted(candidates):
-                  t=i/256;c=.5*(curve[i//2]+curve[(i+1)//2])
-                  audit=test.report(t,c)
-                  geo=facts(test.coords,fjet(shape,test.coords,t,c))
-                  checks.append([j,i,audit,geo])
-              print("OPTIMAL",best[-1],worst[j].tolist(),flush=True)
-          Path("normal.json").write_text(json.dumps(dict(raw=raw,records=records,best=best,checks=checks),allow_nan=False))
-          np.savez_compressed("normal.npz",shift=z,alpha=alphas,reg=reg,shape=shape)
-          NORMAL_WORD
+          A=ap.Atlas(shape,3,.5)
+          V=ap.Atlas(shape,4,.397)
+          R=sp.block_diag([P.T@P*.1+u.T@u+v.T@v for P,u,v in zip(A.P,A.dr,A.dq)],format="csc")
+          lambdas=(1.e-5,3.e-7)
+          trace=[];xs=[]
+          for j,t in enumerate(knots):
+              F=A.original(t)+A.transform(seed[j])
+              H,g=A.normal(F,np.ones(len(F)))
+              knotsides=[]
+              for i in [j-1,j]:
+                  if i<0 or i>=len(knots)-1:
+                      knotsides.append(None)
+                      continue
+                  l,r=knots[i:i+2]
+                  slab=int(l>=.25)+int(l>=.75)
+                  a,b,c=differentiated(A,slab,t)
+                  knotsides.append([F,b+A.transform((seed[i+1]-seed[i])/(r-l)),c])
+              sides=[]
+              for k,reg in enumerate(lambdas):
+                  solve=inverse(H+reg*R)
+                  Y=[None if a is None else jacobi(A,t,a,solve) for a in knotsides]
+                  if j==0:Y[0]=Y[1]
+                  if j==len(knots)-1:Y[1]=Y[0]
+                  assert np.max(abs(Y[0][:,0]-Y[1][:,0]))<1.e-13
+                  z=Y[0][:,0]
+                  peaks=[V.report(t,seed[j]+v)['last']['peak'] for v in z]
+                  print("KNOT_JET",j,t,reg,peaks,flush=True)
+                  sides.append(Y)
+                  del solve
+              xs.append(sides)
+              np.savez_compressed("jet-path.npz",knots=knots,base=seed,path=np.array(xs),shape=shape,regularizer=lambdas)
+          path=np.array(xs)
+          def controls(t):
+              j=min(len(knots)-2,np.searchsorted(knots,t,side="right")-1)
+              l,r=knots[j:j+2]
+              h=(t-l)/(r-l)
+              raw=(1-h)*seed[j]+h*seed[j+1]
+              out=[raw]
+              for k in range(len(lambdas)):
+                  for p in [1,3,5]:
+                      out.extend(raw+poly(path[j,k,1],path[j+1,k,0],r-l,h,p))
+              return out
+          def metric(D):
+              a,b=ap.result(D)
+              return [float(b.max()*1e6),float(np.linalg.norm(b)*1e6/np.sqrt(len(b)))]
+          times=np.unique(np.r_[knots,np.arange(257)/256,.07736,.833])
+          for t in times:
+              D=V.original(t)
+              row=[metric(D+V.transform(z)) for z in controls(t)]
+              trace.append([float(t),row])
+              if len(trace)%24==1:print("PROBE",t,[round(x[0],6) for x in row],flush=True)
+              Path("jet-report.json").write_text(json.dumps(dict(trace=trace),allow_nan=False))
+          worst=[]
+          for j in range(len(trace[0][1])):
+              t,e=max(trace,key=lambda row:row[1][j][0])
+              z=controls(t)[j]
+              geom=facts(V.coords,fjet(shape,V.coords,t,z))
+              worst.append([j,t,e[j],geom,V.report(t,z)])
+              print("WORST",j,t,e[j],geom["kappa"],flush=True)
+          Path("jet-report.json").write_text(json.dumps(dict(trace=trace,worst=worst),allow_nan=False))
+          IMPLICIT_WORD
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-          python -u normal.py
-          sha256sum angular_panels.py seam_sweep.py physical_jets.py normal.py normal.json normal.npz
+          python -u implicit.py
+          sha256sum angular_panels.py seam_sweep.py physical_jets.py implicit.py jet-report.json jet-path.npz
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-165
+          name: spatial-meridians-166
           path: |
             ${{ runner.temp }}/angular_panels.py
             ${{ runner.temp }}/seam_sweep.py
             ${{ runner.temp }}/physical_jets.py
-            ${{ runner.temp }}/normal.py
-            ${{ runner.temp }}/normal.json
-            ${{ runner.temp }}/normal.npz
+            ${{ runner.temp }}/implicit.py
+            ${{ runner.temp }}/jet-report.json
+            ${{ runner.temp }}/jet-path.npz
