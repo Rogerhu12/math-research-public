@@ -490,3 +490,5 @@
 - [三积分实球平衡正负真焦并恢复两材签](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#balanced-focal-radii-and-an-independent-low-spectrum-on-the-same-closed-spheres)。65时10242几何足r>.84611>.1D₀，两签过，独立谱[.17915,4.77452]；3/4相第二无标Laplace值从.35499至.25078，接真物形导。
 
 - R940 已证明 [单一严格极点迫全盘](results/R940-one-strict-differentiability-point-at-the-pole-forces-an-exact-harmonic-disk-at-a-bounded-Hessian-minimum.md) 用分离角频与重复多项式同时回收保角能和全部矩。C¹,¹图界内极小，只须梯度在半转极点可微且二喷严格、局部替换可行。对数首项由无迹性先消除。仍缺该极点假设及C²提升。
+
+- [Complete 332-interval reach of the two-world quarter torus and its independent fixed-tensor comparison](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md#the-complete-normal-tube-of-the-two-world-quarter-step).
