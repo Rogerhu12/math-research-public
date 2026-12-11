@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[原曲率面积标记中的角列与横列实价](results/R634-quantitative-angular-and-transverse-metrics-in-the-exact-curvature-area-marking.md)剪切和外肩仍须逐点匹配。
+
 [同一曲率面积闭球两翼的全域径向界](results/R634-one-exact-curvature-sphere-with-two-entire-quantitative-radial-shells.md)径向接近不控制完整材料剪切。
 
 [真闭体与两个定量极法向域共存](results/R634-two-macroscopic-registered-polar-normal-domains-on-the-same-exact-curvature-sphere.md)须补两个极区同真领间的度量。

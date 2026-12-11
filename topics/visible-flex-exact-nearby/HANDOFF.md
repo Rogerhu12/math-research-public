@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：c3e3c122118385163c5161a0e5447bbf904fd704。
+最近读规：90fca49dfaab0e78c17e6c9ebae7aff92f7ecfa2。
 
 本地终端间断与共享限流期间保留推导稿，恢复后分条补交。
 
@@ -54,3 +54,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 真闭体与两个定量极法向域共存](results/R634-two-macroscopic-registered-polar-normal-domains-on-the-same-exact-curvature-sphere.md)，整张曲率面积精确的球面保留已配准的南北弦半径 .45、.64 法向域及原极点位置。
 
 - **已证明** [R634 同一曲率面积闭球两翼的全域径向界](results/R634-one-exact-curvature-sphere-with-two-entire-quantitative-radial-shells.md)，保持负带、两真领和两极域不动，在共同方向比较整翼的径向距离。
+
+- **已证明** [R634 原曲率面积标记中的角列与横列实价](results/R634-quantitative-angular-and-transverse-metrics-in-the-exact-curvature-area-marking.md)，两端 r≤.10 的所有材料纬圈均有实际的角长及正交横向长度界。
