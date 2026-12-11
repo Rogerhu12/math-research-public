@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b26c3ecbb2ade66ceb29f64033d1ab7b27c40d5e
+最近读过的提交：5c8fb5afe14689e4d1926006528f587bb644b3b3
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -17,10 +17,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2040：The split point derivative and the elliptic theta logarithm in the fixed Mordell–Weil pairing
-
-在任意 $p^h\mid s-1,\ p\nmid\#A(\mathbf F_s)$ 用真实 $D_r$ 混合类与处处紧的 Poincaré 纤维同提，计算全部局部障碍，得 $D_sW_{B,s}=2(a_s(C)-\delta-\bar\delta)\bar\xi\,c(p)H_sQ$。若 $B,C$ 也非异常，去掉前稿的额外标记及活跃条件，原单射线一阶和精确为 $-(\psi_A(\mathfrak s)-1)c(p)H_s/(\lambda k)$。$2H_s$ 是旧固定标记的实际驯配对，未改变其 Euler 因子或擅取平方根。[完整证明](results/R2040-the-split-point-derivative-and-the-elliptic-theta-logarithm-in-the-fixed-mordell-weil-pairing.md)。
 
 ### R2041：The original divided inert coefficient in a mixed weight-one theta series with a fixed algebraic numerator
 
@@ -57,3 +53,7 @@
 ### R2049：A primitive central value generating the two-dimensional CM division subfield
 
 在每个充分大惯素数的所有充分深真奇层，一个原CM中央值的标定六次幂就在K上生成全部旋分与反圆双塔复合域。奇层 n≥(2+ε)p 时，三条原曲线均一致达到完整 p 部分次数 p^(2n−1)；它们的比值确切消去共同反圆特征。[完整证明](results/R2049-a-primitive-central-value-generating-the-two-dimensional-cm-division-subfield.md)。
+
+### R2050：One fixed integer Brandt table and a product of residue directions detecting every usual primary
+
+将 225 与 25 同射线相乘，用主元归一的酉 Brandt 作用及两轴 Fourier 得单张模 $720$ 整数反对称表 $w$，$Z_s=\prod j^{w_s(j)}\in\mathbf F_s^\times$。点、角一阶式给 $\ell_s(Z_s)$ 在活跃及非异常两型的精确值。令 $Z_s^\ast=Z_s^{a_s(A)-\delta_s-\bar\delta_s}$，则每个充分大 $p$ 的通常主部无限时 $p$ 从不整除这些阶，有限时有无界 $p$ 部分。全程任意分裂辅助，权从固定旧格读出。[完整证明](results/R2050-one-fixed-integer-brandt-table-and-a-product-of-residue-directions-detecting-every-usual-primary.md)。

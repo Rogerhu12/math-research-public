@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2050（One fixed integer Brandt table and a product of residue directions detecting every usual primary）**。将 225 与 25 同射线相乘，用主元归一的酉 Brandt 作用及两轴 Fourier 得单张模 $720$ 整数反对称表 $w$，$Z_s=\prod j^{w_s(j)}\in\mathbf F_s^\times$。点、角一阶式给 $\ell_s(Z_s)$ 在活跃及非异常两型的精确值。令 $Z_s^\ast=Z_s^{a_s(A)-\delta_s-\bar\delta_s}$，则每个充分大 $p$ 的通常主部无限时 $p$ 从不整除这些阶，有限时有无界 $p$ 部分。全程任意分裂辅助，权从固定旧格读出。[完整证明](results/R2050-one-fixed-integer-brandt-table-and-a-product-of-residue-directions-detecting-every-usual-primary.md)。
+
 - **R2049（A primitive central value generating the two-dimensional CM division subfield）**。在每个充分大惯素数的所有充分深真奇层，一个原CM中央值的标定六次幂就在K上生成全部旋分与反圆双塔复合域。奇层 n≥(2+ε)p 时，三条原曲线均一致达到完整 p 部分次数 p^(2n−1)；它们的比值确切消去共同反圆特征。[完整证明](results/R2049-a-primitive-central-value-generating-the-two-dimensional-cm-division-subfield.md)。
 
 - **R2048（A harmonic lift of the original unary to one weight-seven CM form and its norm twists）**。对真实 C 的磁范数作六次微分，得到单一显式权七 CM 新形式经固定模 32400 的加法滤子所得的完整和。各谐权的正 Fourier 支撑相同，所有正六倍权中心混合系数非零；惯 p 首位无损等价原 u_(p+1)/p，且全 Fourier 成对范数同余具有 p^(2j) 精度。[完整证明](results/R2048-a-harmonic-lift-of-the-original-unary-to-one-weight-seven-cm-form-and-its-norm-twists.md)。
