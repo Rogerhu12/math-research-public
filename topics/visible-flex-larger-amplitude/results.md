@@ -309,3 +309,5 @@
 - [R2034](results/R2034-a-convex-full-jet-test-for-the-moving-normal-tube.md) 用同一时空块的完整二阶导数凸包检查法管。推出两个矩阵与支撑条件，中心处曲率检查精确，局部损失二阶。
 
 - [R1987](results/R1987-a-prescribed-killing-field-on-the-physical-elliptical-shoulder.md) proves the all-phase Killing-strain bound and records the two complete field-eliminated physical fits.
+
+- [R1961](results/R1961-a-circular-ridge-gives-a-large-negative-ball-at-the-matched-upright-phase.md) Splitting each diagonal into two ruled faces preserves the R1953 balances, common saddle patches and full thickness. A genuine upright radius-.16 ball now exceeds 1.00179 times Euclidean area, escaping the uniform upper bound of R1957.
