@@ -387,3 +387,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.562.** [A rational residue simultaneous at all good factors of a split conductor minus one](results/R57-562.md). 两条共轭分裂线的 theta 平移数组互为有限 Fourier 变换，相差范数 ℓ 的高斯整数 β。一次矩满足 D=β共轭(D)，故可同时下降为模 (ℓ−1)/4 去掉固定坏因子后的一个有理剩余类。任一满阶素因子都给原主部为零。
 
 - **R57.563.** [An integral square identity on the primitive quotient for two split variables](results/R57-563.md). 将固定 theta 平移和与高斯椭圆单位的中心值比较。在各变量去掉平凡特征的整商环内，两者相差平方与一个整单位，单位同时适用于全部方向。第二变量阶充分高时，可在第一变量保留模 qᵃ 的全部一阶信息。
+
+- **R57.564.** [The anticyclotomic determinant on split conductors without local invariants is a Pfaffian square](results/R57-564.md). 当新增分裂素数没有 q 局部不变量时，反圆分比值方向的中心值群环元在完整整群环上等于一个单位乘交替矩阵 Pfaffian 的平方。增广余核就是原通常 Selmer 对偶，令一变量为一与删去该素数相容。
