@@ -751,3 +751,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 [四步滚壳的面积差及新的全局等面积闭球](results/R940-the-real-expanding-core-forces-an-area-error-under-every-marking-and-a-new-hamiltonian-rolling-sphere-preserves-the-whole-area-form.md)：原四步物两端面积差 $>.00092486036$，任重标的共同度量误差 $>1.87218696$ ppm。新物改为恒定回程、静态横剪与三个刚性平面图，以整个固定基壳的 Hamilton 流携带材料，精确守点态面积；初径 $<8.84000242$，全时 reach $>.88492556$，同末双号 $>2.8409948,2.9173711$，像不全等。仍须全三 Gram 同度量及冻结精化。
 
 - A [等轴反射整极](notes/2026-12-11-both-opposing-feet-on-the-entire-rotary-reflection-geodesic-cap.md) 全盘峰.42201、焦1.15436、跨盘弦2.16237。固定每物点与每号的接触残差行再变腰。
+
+- A [保轴两喷真变形](results/R940-two-scalar-controls-preserve-the-axis-jets-and-force-distinct-images-of-every-radial-completion.md) 两标量守转角、轴距，可改实腰且共同g全正宽，四轴标两喷全固定。任同径向球闭补保腰，曲率频率迫异像，双签.65仍保。
