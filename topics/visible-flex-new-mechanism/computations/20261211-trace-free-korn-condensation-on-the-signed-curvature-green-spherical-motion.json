@@ -1,1 +1,1 @@
-{"quad":112,"degree":8,"work":3,"test":4,"guard":5,"steps":5,"reserve":0.008,"mark_pad":0.0008,"amplitudes":8,"times":65}
+{"quad":112,"degree":8,"work":3,"test":4,"guard":5,"steps":5,"reserve":0.008,"mark_pad":0.0008,"amplitudes":8,"times":65,"angular_curl":"axis-cross-position"}
