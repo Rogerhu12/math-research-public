@@ -484,3 +484,5 @@
 - [整角焦点加入真实约束后又22物形步，末42物独立链7.42316，继承钟全谱仍宽](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#reinserting-the-angular-focal-contacts-permits-twenty-two-more-physical-steps)
 
 - [释放162组材标与完整Möbius规范后七个真物形步，末独网双签2.58573/2.84176，全谱.07047至16.56934仍宽](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-free-multipoint-correspondence-and-seven-coupled-physical-and-conformal-steps-on-the-changed-endpoint)
+
+- 2026-12-11 16:58:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 [四时刻与两组平衡切架](results/R940-four-times-and-two-balanced-frames-eliminate-the-full-static-material-tensor-on-a-moving-surface.md) 固定任意实际材料图，全时最优静态二阶张量的相对谱误等于两对时刻在一迹一半正定矩阵上的显式极值；四时刻确有必要。给出实际物形导数和严格余量下光滑恢复。 [十一频腰实物](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#nine-active-supports-and-the-eleven-frequency-signed-input) 46步将独网八次尺度矩峰降至.00061919，但初时焦1.140899(y=.21892)。 调整双仓拉取 workflow 应用新增的直接推送与逐个路径核对规定。以分支上的 .github/workflows/actual-visible-material-result.yml 从最新 main 部分拉取，仅把本题指定文本用 git 直推。
