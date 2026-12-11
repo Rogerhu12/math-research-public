@@ -83,3 +83,9 @@ For R1885 the opposed hard surfaces use the new synchronized horizontal axis len
 ## Additional compressed archives
 
 An additional 22 older provenance tables use the same gzip convention. The command line of scripts/restore_inline_review_identity_columns.mjs accepts the former path or its .gz path without an extra extraction step. Other indirect consumers expecting uncompressed files can use the same restoration script. Run `python scripts/restore_provenance_notes.py /tmp/larger-originals` from the topic to expose those JSON files under their original relative names, or supply the topic as the destination for a historical reader using in-place paths. This is a lossless packaging change only.
+
+## The complete disks and ambient positions
+
+R1958 pays the joint protected balls. The original R1882 cap shifts were outward. Keep the quantitative separation in the actual vertical gauge when varying the traces. R1970 proves a common exterior continuation width but does not evaluate it. R1974 reduces the central matching test to the two parity residuals after the indicated finite projection. The high radial Cartesian development in run 48771468498 uses the same height archive and returns position and the six material jets. Its polar polynomial requires the actual regular Cartesian two-jet at zero for an exact spatial regularity claim.
+
+R1938 and R1942 remain failures at a fixed numerical reference. R1950 returned 58, 52, 72, 50 accepted steps from the R1942 half-time field. R1962 then took 36, 40, 36 fresh steps from that five-time result. Preserve the lifted final section 2 when changing the temporal constraints. The new objective keeps both signed endpoint half-distances, with a free or weakly penalized intermediate rate. Those freely fitted initial positions are distinct from the balanced reference and need their own geometry and frozen-metric checks.

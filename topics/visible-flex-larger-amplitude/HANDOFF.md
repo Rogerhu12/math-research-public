@@ -4,9 +4,16 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 4d2a2ef1c677ecc61ca35cf3e3b75c7ec505c02e
+Latest README comparison: 3904870f237f3daf59dc4a2f1046d3845b404c0f
 
-[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/6d605a1ffc06614eeef3a24e7291a1854b3b776d/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
+### 已付厚度的区域和实际剩余条件
+
+- R1954 的盘内首触判据与 R1868 的边界强制斜率合成 R1958。在 R1882 的同一实际闭合族上，R1878 两片完整帽的形算子范数严格小于 3.014、各自闭集 reach 大于 1/3.014，连同一个正宽腰带通过半径 .33143 的全部有序曲面法球。R1970 使真帽等距且保厚延出固定正宽。不能把 R1882 抬高过的中间高度当成已可由定长子午线连接的位置。
+- 同一 R1808 的真实度量从北帽过两类高斯曲率到腰圈仍待解。R1886 允许真高度迹变动，R1974 约化已发展半面的腰圈匹配。须完整解留下的形算子函数，接合后用 R1914 的形算子界、抛物点正支撑及非正曲率集合上的加权支撑，或用其他全体法管证法。独立的笛卡尔径向发展已有连续高度输入和数值真位置，接入须共用标签、6 个边界二阶分量和极点正则坐标。
+- R1938、R1942 是固定参考度量上各时刻的真实三行试算，未达标。R1950、R1962 则允许整个初始度量随求解改变。后者用单条位置时间多项式及两倍次数的度量时间项，最好的第三组仍有明确超过 465 ppm 的径向误差。该组保留真实回传供放开内时刻振幅的整面新求解。不能把这些变度量字当成对同一输入的加密。
+- R1905 的反转交叉两极和八实带保有联合有序法球，还缺八块完整填面。R1931 的真四转带是另一路。R1943 的两组调和注册失去定向，R1947 的低位折盘已被同一材料对的端弦限制。高位盘须独立核全厚度和同一角平移所需的静态度量。
+
+[此前详细索引](https://github.com/Rogerhu12/math-research-public/blob/3904870f237f3daf59dc4a2f1046d3845b404c0f/topics/visible-flex-larger-amplitude/HANDOFF.md) · [所有结论](results.md)
 
 [R1943](results/R1943-harmonic-measure-and-a-registered-single-scalar-on-the-static-shoulder.md) characterizes the required circle action by a single harmonic-measure density, with both true material clocks automatic in the exact case. Both full numerical registrations lost orientation and failed the three metric and tube checks.
 
