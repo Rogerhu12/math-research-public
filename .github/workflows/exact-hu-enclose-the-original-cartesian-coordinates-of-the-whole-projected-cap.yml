@@ -1,0 +1,55 @@
+name: Enclose every original Cartesian Hu cap vertex in directed arithmetic
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-hu-enclose-the-original-cartesian-coordinates-of-the-whole-projected-cap.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical_phases:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 200
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: e21fe074b1ab62f9c744c71ef85452060e330422
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_true_hu_initial_cap_coordinates_at_every_vertex_of_the_whole_material_displacement_test.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore the saved material stations and their paths to the exact fixed rim
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          mkdir -p data states radial results
+          gh api repos/${{ github.repository }}/actions/artifacts/16539257359/zip > initial.zip
+          echo 'ba19cf4b0777a4ddc741632971bf0319fe29931f86041bff26dabe6b13f3b5b0  initial.zip' | sha256sum -c -
+          python -m zipfile -e initial.zip data
+          gh api repos/${{ github.repository }}/actions/artifacts/16524078017/zip > chiral.zip
+          echo '8b80f1138ef737d91a3ac915fe6d0dee2468ea5b307e041d6fae04fc4de1f60f  chiral.zip' | sha256sum -c -
+          python -m zipfile -e chiral.zip states
+          gh api repos/${{ github.repository }}/actions/artifacts/16505992803/zip > radial.zip
+          echo '05532c5bcd5525a120a2d8a2706f442ea36fc6d664f0569af299a9716af9f924  radial.zip' | sha256sum -c -
+          python -m zipfile -e radial.zip radial
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+      - name: Test the complete displacement sphere with integer dyadic boxes
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r940_enclose_the_true_hu_initial_cap_coordinates_at_every_vertex_of_the_whole_material_displacement_test.py states radial data results
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: true-cartesian-vertices-of-the-initial-hu-cap-${{ github.run_id }}
+          path: results
+          if-no-files-found: error
+          retention-days: 30
