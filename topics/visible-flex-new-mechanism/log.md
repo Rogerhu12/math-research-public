@@ -264,3 +264,5 @@
 - [开口卷盘恢复双号材料幅度](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#one-opened-return-recovers-both-material-bounds-on-the-finite-cover)。改36弯率、两端、末云轴和偏移后，25相最佳两签3.14270/3.02236，门2.892，十标绕路余.07429。整三维补面路径、全时暴露与固定g各须在此物上核。
 
 - A 在 .github/workflows/ 增加 analytic-oval-horizontal-curl-and-relative-norm.yml、analytic-oval-cartesian-curl-and-panel-integrals.yml，用于从各自保存的实际末形改解势范数与角可积性，并保留全几何检查。
+
+- A [真实极点原型](notes/R940-the-first-physical-pole-family-and-the-corrected-mixed-coefficient.md) 原型真谱.03537、焦1.039未达标，实际混合系数差因子2已更正；保留全部内场并投影真实Hessian后续算。
