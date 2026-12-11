@@ -482,3 +482,5 @@
 - [标势全域对偶范数严证：二十物步将同一0/5材方向的真内距从<5.895437提高到>6.49059230，增加>.59515586](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-smooth-potential-proves-a-strict-increase-in-the-actual-intrinsic-distance-after-the-twenty-physical-changes)
 
 - [整角焦点加入真实约束后又22物形步，末42物独立链7.42316，继承钟全谱仍宽](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#reinserting-the-angular-focal-contacts-permits-twenty-two-more-physical-steps)
+
+- [释放162组材标与完整Möbius规范后七个真物形步，末独网双签2.58573/2.84176，全谱.07047至16.56934仍宽](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-free-multipoint-correspondence-and-seven-coupled-physical-and-conformal-steps-on-the-changed-endpoint)
