@@ -107,7 +107,7 @@ def main():
             w.a.s.log("PHYSICAL_CHECKPOINT",stage=j,iteration=iteration,cost=cost,mu=mu,
                 sha=hashlib.sha256(target.read_bytes()).hexdigest())
         o.checkpoint=checkpoint
-        checkpoint(x,0,0.,cfg["mu"])
+        checkpoint(x,0,float(o.evaluate(x)[0]),cfg["mu"])
         x=clock.solve(o,x)
         file=out/f"support-curl-{j}.npz"
         np.savez_compressed(file,X=x,seed=seed,B=global_integrals.B,axes=np.array(global_integrals.axes),
