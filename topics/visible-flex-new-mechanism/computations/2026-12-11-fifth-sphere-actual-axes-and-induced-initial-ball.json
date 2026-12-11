@@ -101,10 +101,14 @@
     {
       "id": 16572110923,
       "sha256": "c188c7dc612ba37dc4fcaf1c91a1f50a142dea776ee3934ae5fbf4919bb29173"
+    },
+    {
+      "id": 16573701994,
+      "sha256": "f73520c65186552018985c5fdef2dc34192554f550ed6b15fabc466bad8785cd"
     }
   ],
   "repair_broad_physical_sites": true,
-  "physical_repair_source": "05dd5183810e070c24abb402909721bf2f3300e0",
+  "physical_repair_source": "a78e685a67c9f578fb9df563a571d31e941b94bb",
   "restore_four_broad_world_layers": true,
   "continue_both_true_feet": true,
   "continue_third_order_waist": true,
@@ -169,9 +173,14 @@
     {
       "id": 16572110923,
       "sha256": "c188c7dc612ba37dc4fcaf1c91a1f50a142dea776ee3934ae5fbf4919bb29173"
+    },
+    {
+      "id": 16573701994,
+      "sha256": "f73520c65186552018985c5fdef2dc34192554f550ed6b15fabc466bad8785cd"
     }
   ],
   "restored_environment_layers": 28,
-  "full_latitude_model": "Audit both attained early hull releases and the true signed cap-to-cylinder distances",
-  "physical_path_bridge": "Missing distances in the observed nearest-chord graph are bridged along the actual material path by short surface chords; missing upper bounds are omitted independently."
+  "full_latitude_model": "Local associated minimal-disk loads and two complete protected waist strips on the attained cap",
+  "physical_path_bridge": "Missing distances in the observed nearest-chord graph are bridged along the actual material path by short surface chords; missing upper bounds are omitted independently.",
+  "associated_disk_loads_on_the_attained_fifth_sphere": true
 }
