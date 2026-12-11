@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1963（Keeping both tame Euler factors omitted at anomalous auxiliaries for ordinary study primes）**。对每个充分大的普通研究素数，完整旧标记在任意分裂辅助射线商上的两省略 Euler 行列式均落入 I^r，首可能项另被 p^t 整除。异常辅助素数、辅助幂和混合轴同样保留原完整精度。[完整证明](results/R1963-keeping-both-tame-euler-factors-omitted-at-anomalous-auxiliaries-for-ordinary-study-primes.md)。
+
 - **R1962（One integral Alexander module for every marked Prym and the fixed logarithm extension behind the six Frobenius coefficients）**。六标记 Prym 各层的整同调来自同一 Alexander 模的显式商；固定有限对数层给全部一阶 Frobenius，任意非平分量的完整行列式是同一代数数的 Kummer 字符乘三次 Tate 因子。[完整证明](results/R1962-one-integral-alexander-module-for-every-marked-prym-and-the-fixed-logarithm-extension.md)。
 
 - **R1961（Simultaneous rational quotients of angular central values for the original ordinary Selmer groups）**。原物理角中心值的同一个有理商在任意有限组普通分裂研究素数上同时给 Katz 零阶；一段内的研究素数可用一次有理分子读出精确半阶，它控制通常 Selmer 的余秩。[完整证明](results/R1961-simultaneous-rational-quotients-of-angular-central-values-for-the-original-ordinary-selmer-groups.md)。

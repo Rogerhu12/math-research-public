@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3bb9a8c183c90471c56b2ac1c663aadd81956eee
+最近读过的提交：d4260eeff7fdf13c36cbaeeab04e6e532ec61f15
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -16,10 +16,6 @@
 - [同阶素数簇的有界阶检验](notes/2026-12-11-bounded-orders-on-simultaneous-prime-tuples-and-exact-differences-in-ring-class-fields.md)仍给另一入口，完整 Heegner 导数点在 $q_i=d_i n-1$ 的约化若有无界阶即可。四元整格的原方向全和、[分歧野层的六维商](notes/2026-12-10-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)、[固定 Hankel 阵的原换列](notes/2026-12-10-the-marked-column-from-one-fixed-two-variable-array-at-the-actual-prime-index.md)均保留在 open 及来源笔记。各自还需原指定全和或指定行列式的首个非零值。
 
 ## 新增数学结论
-
-### R1956：One six-point Prym carries the full Mordell–Weil Kummer extension and the marked tame pairing
-
-固定六个原 Mordell–Weil 标记给出循环 Prym 覆盖，其第一次同源 Selmer 群到四维标记商的核精确取回原 usual Sha[p]。在研究素处由长度二 Witt 截面及 Artin–Schreier 导子证明，固定五次未分歧扩域上的真实曲线点给出全部局部范数；同一覆盖的固定归一使辅助 Frobenius 椭圆因子直接读原驯配对。[完整证明](results/R1956-one-six-point-prym-carries-the-full-mordell-weil-kummer-extension-and-the-marked-tame-pairing.md)。
 
 ### R1957：Three complete unramified central values with one period scale for the ordinary curve of conductor 389
 
@@ -44,3 +40,7 @@
 ### R1962：One integral Alexander module for every marked Prym and the fixed logarithm extension behind the six Frobenius coefficients
 
 六标记 Prym 各层的整同调来自同一 Alexander 模的显式商；固定有限对数层给全部一阶 Frobenius，任意非平分量的完整行列式是同一代数数的 Kummer 字符乘三次 Tate 因子。[完整证明](results/R1962-one-integral-alexander-module-for-every-marked-prym-and-the-fixed-logarithm-extension.md)。
+
+### R1963：Keeping both tame Euler factors omitted at anomalous auxiliaries for ordinary study primes
+
+对每个充分大的普通研究素数，完整旧标记在任意分裂辅助射线商上的两省略 Euler 行列式均落入 I^r，首可能项另被 p^t 整除。异常辅助素数、辅助幂和混合轴同样保留原完整精度。[完整证明](results/R1963-keeping-both-tame-euler-factors-omitted-at-anomalous-auxiliaries-for-ordinary-study-primes.md)。
