@@ -17,7 +17,7 @@ jobs:
       OMP_NUM_THREADS: "1"
       MKL_NUM_THREADS: "1"
     steps:
-      - name: Read the governing changes before the length proof
+      - name: Read the governing changes on the whole material sphere
         run: |
           set -eu
           git clone --quiet --depth=4 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
@@ -111,8 +111,10 @@ jobs:
                   lam=lam.union(sum(abs(a) for a in ww))
                   out.append([rounded(a) for a in ww])
               sec=1/(n*arb.pi()/(2*count)).cos()
-              assert maxerr*sec<arb(1)/10**8 and lam<10
-              return np.array(out),str(maxerr*sec),str(lam)
+              denerr=maxerr*sec
+              full_lam=sec*(1+denerr)/(1-denerr)*lam
+              assert denerr<arb(1)/10**8 and full_lam<10
+              return np.array(out),str(denerr),str(full_lam)
 
 
           def tables(M,K,D,Nr,Nq):
@@ -164,8 +166,7 @@ jobs:
               rx,rxx=map(exact,src.seam)
               answer=[]
               for basis,z,tw,D,K in parts:
-                  total=np.zeros((3,len(z)))
-                  second=np.zeros((3,len(z)))
+                  total=np.zeros((3,6,len(z)))
                   for h,sl in enumerate(src.sep(basis)):
                       modes=list(src.modes(basis,h))
                       blocks=z[:,sl].reshape(len(z),len(modes),-1)
@@ -188,13 +189,16 @@ jobs:
                           G=arb_mat(rows)*arb_mat([[exact(v) for v in row] for row in basis[m]])
                           E=G*arb_mat([[exact(v) for v in row] for row in blocks[:,pos].T])
                           for j in range(len(z)):
-                              v=[abs(E[i,j])+2*X*abs(E[i+1,j])/5+X*X*abs(E[i+2,j])/20 for i in (0,3)]
-                              # L1 sum of the two positive bounds is a simple upper bound on their maximum.
-                              q=float((v[0]+v[1]).upper())*1.0000000001+1e-70
-                              total[h,j]+=q
-                              second[h,j]+=q*max(1.,10/float(X),m,80/float(X)**2,10*m/float(X),m*m)
-                  # Conversion, summation and Euclidean norm of these nonnegative bounds.
-                  answer.append([1.000000001*float(np.linalg.norm(v,axis=0).max())+1e-60 for v in (total,second)])
+                              p0,v0,h0,p1,v1,h1=[E[k,j] for k in range(6)]
+                              controls=[p0,p0+X*v0/5,p0+2*X*v0/5+X*X*h0/20,
+                                        p1-2*X*v1/5+X*X*h1/20,p1-X*v1/5,p1]
+                              first=[5*(v-u)/X for u,v in zip(controls,controls[1:])]
+                              twice=[4*(v-u)/X for u,v in zip(first,first[1:])]
+                              def upper(vs):
+                                  return max(float(abs(v).upper()) for v in vs)*1.0000000001+1e-70
+                              c0,cx,cxx=map(upper,(controls,first,twice))
+                              total[h,:,j]+=np.array([c0,cx,m*c0,cxx,m*cx,m*m*c0])
+                  answer.append(total.max(axis=-1)*1.000000001+1e-60)
               return answer
 
           def original_radius():
@@ -244,7 +248,8 @@ jobs:
                   raw.append((R,tw,dg,kg,mass))
               masses=[p[4] for p in raw]
               rep=repair_bounds(parts)
-              print('EXACT_SEAM_REPAIR',rep,flush=True)
+              all_seam=10*sum(rep);initial_seam=rep[0]
+              print("EXACT_SEAM_COORDINATE_JETS",all_seam.tolist(),initial_seam.tolist(),flush=True)
               assert max(D,K,m,dr,len(tt),max(len(a[0]) for a in L))<256
               sh,dk,ang=tables(m,max(K,src.Ko,src.k),max(D,src.Do,src.d),nr,na)
               # Unit Chebyshev/Fourier bounds and unit disk Zernike amplitudes, also checked on the grid.
@@ -253,6 +258,7 @@ jobs:
               bounds=[]
               for isdisk in (False,True):
                   maxima=np.zeros(nt+1)
+                  components=np.zeros((nt+1,3))
                   for start in range(0,nt+1,12):
                       end=min(start+12,nt+1)
                       squared=0.
@@ -266,8 +272,9 @@ jobs:
                                   val[:,:,order]+=csel@b.T
                           xyz=val@ang[int(h==1)]
                           squared+=xyz*xyz
+                          components[start:end,h]=np.max(abs(xyz),axis=(1,2))
                       maxima[start:end]=np.sqrt(squared.max(axis=(1,2)))
-                  bounds.append([float(maxima.max()),float(maxima[0])])
+                  bounds.append([float(maxima.max()),float(maxima[0]),components.max(axis=0).tolist(),components[0].tolist()])
                   print("GRID",isdisk,bounds[-1],flush=True)
               # Per-component absolute forward error, in units of the signed-source absolute sum.
               # Each factor table was enclosed to 2e-15. At most 256 terms per contraction.
@@ -281,11 +288,17 @@ jobs:
               ratio=(1+arb(1)/10**8)**2/(1-arb(1)/10**8)**2
               c0=(max(x[1] for x in bounds)+err)*sr*ar
               allc=(max(x[0] for x in bounds)+err)*tr*sr*ar*ratio
+              digits=[[sha(a) for a in v] for v in (src.L0,src.Lo,L)]
+              matrix_aggregate=hashlib.sha256(",".join(item for group in digits for item in group).encode("ascii")).hexdigest()
+              np.savez_compressed("geometry-spaces.npz",**{f"g{ig}_m{im}":v for ig,grp in enumerate((src.L0,src.Lo,L)) for im,v in enumerate(grp)})
+              raw_basis_sha=hashlib.sha256(Path("geometry-spaces.npz").read_bytes()).hexdigest()
+              raw_b=[str((max(x[2][h] for x in bounds)+err)*tr*sr*ar*ratio) for h in range(3)]
+              raw_b0=[str((max(x[3][h] for x in bounds)+err)*sr*ar) for h in range(3)]
               out=dict(state=hashlib.sha256(d).hexdigest(),baseline="99623fed03fa4cb0b78a59c644280d4961e297b03cecf613bbe167d6c8cd65e6",
-                       config=[D,M,K,nx,ny,nq,nn],seam_initial_C0=rep[0][0],seam_all_C0=10*sum(row[0] for row in rep),seam_all_jet=10*sum(row[1] for row in rep),radius_weighted=original_radius(),grid=bounds,
+                       config=[D,M,K,nx,ny,nq,nn],seam_initial_C0=float(np.linalg.norm(initial_seam[:,0]))*1.000000001,seam_all_C0=float(np.linalg.norm(all_seam[:,0]))*1.000000001,seam_all_jet=float(np.linalg.norm(all_seam,axis=0).max())*1.000000001,seam_initial_coord_jets=initial_seam.tolist(),seam_all_coord_jets=all_seam.tolist(),raw_all_coord=raw_b,raw_initial_coord=raw_b0,radius_weighted=original_radius(),grid=bounds,
                        initial=str(c0),all_time=str(allc),nodal_absolute_bound=masses,
                        whole_grid_allowance=err,time_den_deviations=[werr,verr],time_weight_l1=[wlam,vlam],
-                       basis_digests=[[sha(a) for a in v] for v in (src.L0,src.Lo,L)])
+                       basis_digests=digits,basis_sha256_comma_ascii=matrix_aggregate,basis_npz_sha256=raw_basis_sha)
               Path("geometry-transfer.json").write_text(json.dumps(out,separators=(",",":"))+"\n")
               print("TRANSFER",json.dumps({k:v for k,v in out.items() if k!="basis_digests"}),flush=True)
               print("JSON_SHA256",hashlib.sha256(Path("geometry-transfer.json").read_bytes()).hexdigest(),flush=True)
@@ -298,4 +311,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: fine-physical-sphere-tube-transfer
-          path: ${{ runner.temp }}/geometry-transfer.json
+          path: |
+            ${{ runner.temp }}/geometry-transfer.json
+            ${{ runner.temp }}/geometry-spaces.npz
