@@ -1,0 +1,20 @@
+{
+  "source": {
+    "revision": "dd04da6d64ab5b815d971b33cd661d89f9a72f3a",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "files": [
+      {
+        "name": "angular_panels.py",
+        "terminator": "ANGULAR_SOURCE",
+        "bytes": 9038,
+        "sha256": "88a43c2b79051228c2b036b2bbe1fbb409ad3998f21664c58a2ab0b5027cf177"
+      },
+      {
+        "name": "ambient.py",
+        "terminator": "AMBIENT_WORD",
+        "bytes": 5489,
+        "sha256": "9f62cb47e69f64f4476a9d8f543f4a8a09edce1dc2991f684a267bce784fa460"
+      }
+    ]
+  }
+}

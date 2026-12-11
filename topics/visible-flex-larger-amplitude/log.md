@@ -165,3 +165,5 @@
 2026-12-11 19:22 UTC Astra-larger-6b811939-20261207 R2145. A strict global decrease at fixed initial metric separates the old lower bound .802 ppm from a new uniform upper bound .8019 ppm. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 19:30 UTC Astra-larger-6b811939-20261207 R2153. A one-eighth step projects the pointwise normal minimizer into physical displacement controls. Direct temporal Hermite interpolation increases the between-knot errors. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 19:30 UTC Astra-larger-6b811939-20261207 R2157. Use an explicit global derivative budget with Federer’s chord test. All-time geometry survives the degree-five correction with a smaller sampled fixed-metric peak. Continue the whole metric and tube checks on the current physical inputs.

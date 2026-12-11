@@ -113,3 +113,5 @@
 - [R2145](results/R2145-strict-improvement-of-the-all-time-relative-gram-maximum.md) A dyadic piecewise linear change of squared scale lowers the continuous peak from strictly above .802 to at most .8019 ppm at the same initial metric. Both geometry margins persist.
 
 - [R2153](results/R2153-projected-normal-displacement-of-the-fixed-material-movie.md) A normal displacement projected onto the tied splines lowers the 257-phase sampled Gram peak of the saved moving field from .770657 to .750900 ppm.
+
+- [R2157](results/R2157-a-globally-controlled-ambient-displacement-of-the-thick-sphere.md) A degree-five ambient field retains all-time reach above .3307 and both displacement thresholds. Its independent fixed-metric audit drops from .803683 to .760792 ppm.
