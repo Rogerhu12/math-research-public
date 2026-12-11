@@ -85,7 +85,9 @@
 
 [二次角频率的对数权](results/R940-one-slack-jet-in-one-tangent-graph-suffices-for-a-logarithmically-weighted-harmonic-disk-minimum.md) 改目标后，非零局部极小迫每个极点切图在每个非零梯度可微点触界。一个切图中一个严格点足以迫全盘精确径向。还需排除这种饱和、提升C²并满足整管。
 
-[径向细分的盘内矩与实物变化](notes/R940-moving-the-four-integral-physical-disks-by-the-interior-harmonic-area-moments-and-comparing-both-fluxes.md#refining-the-radial-extension-and-moving-the-actual-shape-again) 另61步非径矩.018401→.009007，33时采样焦.975315、嵌套.961613、初半径1.483393，端点带标二次矩差仍.053611，双通量数值估误差下限.00053539。
+[单个边界量与面积](results/R940-two-harmonic-conjugates-give-a-single-sharp-boundary-test-and-a-uniform-reconstruction-bound-for-arbitrary-marked-disk-metrics.md) 对任意带标盘，两个调和共轭之差边界负有向面积I正是全部无迹失真的积分。I=0和带标调和面积测度一致等价同g。给出相对容差锐二次界、试函数版与充分一致上界。
+
+[改三项共同积分的实物](notes/R940-moving-the-four-integral-physical-disks-by-the-interior-harmonic-area-moments-and-comparing-both-fluxes.md#free-common-integrals-and-a-targeted-change-of-the-second-moment) 又101步实物，33时焦.964622、嵌套.952182，二次矩差.05361→.01153，双通量估误底.00012147，但(2,8)矩峰.009006→.013652。接调和注册全谱。
 
 [五频腰真坐标](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md) 自由径速87步，17时谱.044271，逐纬消元仍.040848，焦1.02631、嵌套1.78241、初半径1.51608。接弧长曲率改形。[积分实钟](notes/R940-the-accepted-complete-integrated-longitude-chart-and-the-independent-physical-spectral-checks.md) 谱.084711、焦1.02189。
 
