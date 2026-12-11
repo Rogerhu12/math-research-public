@@ -1,0 +1,201 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-489]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-489
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="d453520866032d09e2fc5b8ef34eb6db1ee01ffb"
+          root="1e181a8a138367316f92707e3a5cd37fff8ce84c"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","193a1cd3284778ae7b281703f4d924a8350c1fa6","772daa63eb529c94e45ec5c3421bf15567dd3d16","Continue the physical Cauchy evolution into the first change of type"],["larger-6b811939-spatial-four-fans-1661",".github/workflows/larger-6b811939-spatial-four-fans-1661.yml","300dee2fee6a340038f643931b15fff07c13a252","902d511a0282b7c5e260fec1e5a95a0b437cf2dd","Check both full physical endpoint restrictions over the complete damping interval"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          for v in json.loads(r'''[{"num":2135,"message":"Bound all three exact physical length corrections throughout the motion","entry":"[R2135](results/R2135-all-time-bounds-for-the-three-exact-length-corrections.md) The complete three-length correction has log scales bounded by 9.15e-8, and differs from an explicit rational proxy by at most 6.45e-13 in log scale. The uniform Gram estimate is 1.184 ppm.","log":"Enclose all three true physical corrections and a rational approximation on the full time interval.","files":[{"path":"results/R2135-all-time-bounds-for-the-three-exact-length-corrections.md","body":"# R2135. All-time bounds for the three exact length corrections of the physical sphere\n\n**Computer-assisted proof on the R2118 input.** Throughout the entire motion the positive diagonal map of R2131 that exactly fixes both pole-to-waist arc lengths and the full waist length has coordinate logarithms bounded by\n$$\n |z_x|\\le8.32\\,10^{-8},\\qquad |z_y|\\le4.85\\,10^{-8},\\qquad |z_z|\\le9.15\\,10^{-8}.\n$$\nAn explicit rational-in-time proxy for the three squared scales has log-scale distance at most $6.45\\,10^{-13}$ from the exact map. The two represented motions therefore have nearly identical Gram matrices at every material point and every time. This gives a direct route to checking the exact motion using rational time data. The current global tolerance obtained from these numbers and R2118 is $1.184$ ppm.\n\n## Computing the quadratic proxy from the physical curves\n\nThe domain, initial metric $g_0=P_0^* e$, time interval and exact dyadic R2118 coefficients are fixed. Denote the actual mirror curves by $X,Y,L$ as in R2127, with initial lengths $\\ell_{c,0}$. The active coordinate pairs are $xz,yz,xy$. For a fixed material parametrization $u$ of each piece set\n$$\n T_{ci}(t)=\\ell_{c,0}^{-1}\\int_c\n       \\frac{(\\partial_u P_{t,i})^2}{|\\partial_u P_0|}\\,du .\n$$\nIts row sum is the mean squared tangential stretch with respect to initial arclength. Solve $Tq=\\mathbf1$ for the three positive squared scales. To retain the small strain, evaluate $d=q-\\mathbf1$ by $Td=-(T\\mathbf1-\\mathbf1)$ using separately accumulated signed numerators for the right hand side. The proxy log scale is $p_i=\\tfrac12\\log(1+d_i)$.\n\nIf $\\eta=.99999\\,10^{-6}$ is the R2118 uniform spectral bound, the squared stretch of the proxy on each curve lies in $[1-r,1+r]$, where $r=\\eta+(1+\\eta)\\max_i|d_i|$. Its mean on each curve is exactly one. Taylor's formula for the square root thus puts each proxy relative length in $[1-B,1]$, where $B=r^2/[8(1-r)^{3/2}]$. In particular the log length needs a correction of magnitude at most $B/(1-B)$.\n\nFor $|z|_\\infty\\le b=.00008$, the log-length Jacobian $J(z)$ from R2131 has the same positive entries as $T$ in the same six slots. The ratio of the corresponding entries lies between $l=e^{-4b}/(1+\\eta)$ and $h=e^{4b}/(1-\\eta)$. Indeed one Jacobian entry integrates $e^{2z_i}(\\partial_uP_{t,i})^2/|\\partial_u(e^zP_t)|$ divided by the current total length. Current speed and length each differ from initial ones by factors in $[e^{-b}\\sqrt{1-\\eta},e^b\\sqrt{1+\\eta}]$. The two terms of the absolute determinant are positive. Thus $\\|J^{-1}\\|_\\infty$ is bounded by $h^2/l^3$ times the maximum absolute adjugate row sum of $T$ divided by $|\\det T|$. If the bound on a time cell is $K$, lift the straight line of log lengths from the proxy to the target as in R2131. Its total distance in log-scale space is at most $KB/(1-B)$. Each cell test verifies this distance plus the starting proxy lies strictly inside the proven box, completing the lift. R2131 gives uniqueness.\n\n## Whole-time interval certificate\n\nEach meridian piece has a degree-four derivative in its local normalized radial variable. The code encloses nine moments $\\int_0^1u^j/|\\partial_uP_0|\\,du$, $0\\le j\\le8$, on every one of the original 352 shoulder and 224 disk cells, with the exact R2118 seam convention. On the waist the horizontal derivative uses only odd harmonics through 25. Products reduce to cosine moments of orders $0,2,\\ldots,50$ against the reciprocal initial speed. Four quadrants agree, and every integrated quadrant is divided in 32. The initial densities are strictly positive on the relevant curves; the angular waist and the regular one-sided meridian parameters at the pole are used separately. Complex Arb integration encloses the reciprocal square root with branch checking.\n\nThese moments give all homogeneous Bernstein product coefficients of the six entries. Each has time degree 50 in the numerator and the same positive squared degree-25 time denominator on each of the three R2118 slabs. Form the three row-sum residual numerators before taking any time interval hulls, and subdivide the complete homogeneous array seven times per slab. Positivity of the denominator weights encloses each rational control combination by the hull of the ratios of its controls. Cramer's rule on each resulting box encloses $d$, the log scales and the inverse. The original actual length ratios are also enclosed by applying the same square-root bound with $r=\\eta$, retaining the signed linear row-sum term.\n\n| All-time quantity | Upper bound |\n|---|---:|\n| Original $|X_t/X_0-1|$ | $3.96\\,10^{-8}$ |\n| Original $|Y_t/Y_0-1|$ | $6.14\\,10^{-8}$ |\n| Original $|L_t/L_0-1|$ | $6.11\\,10^{-9}$ |\n| $\\|J^{-1}\\|_\\infty$ in the R2131 box | $3.70$ |\n| Exact versus proxy $\\max_i|z_i-p_i|$ | $6.45\\,10^{-13}$ |\n\nAll $3\\cdot128=384$ intervals passed. At $t=0$ the proxy and exact map are both the identity. With $a=9.15\\,10^{-8}$, the true corrected Gram matrix satisfies\n$$\n (1-\\eta)e^{-2a}g_0\\le (e^zP_t)^*e\\le(1+\\eta)e^{2a}g_0 .\n$$\nThus the true all-time relative error is $<1.184$ ppm. Its reach is at least $.3308e^{-3a}>.3307999$ and R2131's displacement bounds still apply. More precisely the exact and proxy Gram matrices bound each other by the factors $e^{\\pm 1.29\\,10^{-12}}$, in every direction and over the full surface. A tighter whole-surface bound on the rational proxy would transfer to the actual exactly normalized movie with that multiplicative allowance. Convergence for physical refinements at fixed $g_0$ and the solver tolerance remains open.\n\n## Reproduction\n\nThe complete [public workflow at the generating commit](https://github.com/Rogerhu12/math-research-public/blob/4b39ea122d561a184447d94c21691e189b2ce2b7/.github/workflows/larger-6b811939-whole-time-three-length-calibration.yml) uses the R2083 checksum reader, NumPy 2.2.6 and python-flint 0.8.0 at 184 bits. [Actions run 48863366442](https://github.com/Rogerhu12/math-research-public/actions/runs/48863366442), job 150259996889, artifact 16564063070. Archive SHA-256 63d6cb206d235c25e35746839ed954893ef4f8f341407cbec94d3803728cc990. The JSON with all 384 cells has SHA-256 66ee97e6e7b4742c3d70552d15a7d05b642a0ed55da0e1937986d46229d73ccc.\n"}]},{"num":2193,"message":"Record R2193 fixed-endpoint native time fits at angular order 25","entry":"[R2193](results/R2193-native-time-numerator-fits.md) Native degree-5/9/13 time numerators on 3/6/12 slabs at fixed angular order 25. All 45 trials exceed 1 ppm; best 8.084969732 ppm at one eighth. The shared terminal field registers 25.1012437875 ppm at full damping.","log":"The 257 R2161 material fields produce nine endpoint-preserving degree-5/9/13 temporal fits on three partitions. Independent-grid full-metric peaks exceed 1 ppm at all five nonzero damping fractions. Actions run 48862460837.","files":[{"path":"results/R2193-native-time-numerator-fits.md","body":"# R2193. Native time numerator fits at fixed spatial order 25\n\nThe three time fits on each of three time partitions all exceed 1 ppm at each of the five tested damping fractions. The smallest measured peak is **8.0849697316 ppm**, at time 0.032961328125, using degree five, the three original time slabs and one eighth of the fitted correction. The unchanged R2118 base peaks at 0.80268936598 ppm on this common grid.\n\n## Construction\n\nUse the finest R2161 atlas (shape tuple (66, 44, 31)). At every one of its 257 recorded material phases, evaluate the two Taylor jets from each adjacent time center and blend them with the saved nonnegative R2161 weights including its zero option. Transfer each component to the native radial knots and angular modes up to 25 by the R2189 projection. The same projection is used for every candidate below.\n\nSplit each of the three physical R2118 time slabs into one, two or four equal parts. Write $v=(t-a)/(b-a)$ on one such part. Its positive degree-25 denominator $W(t)$ is inherited from the original containing slab. For each degree $d$ in $\\{5,9,13\\}$ the trial numerator for the material correction is\n\n$$\nN(v)=(1-v)W(a)Z_a+vW(b)Z_b+\nv(1-v)\\sum_{j=0}^{d-2}C_j T_j(2v-1).\n$$\n\nThe endpoint fields $Z_a,Z_b$ are the source fields at the recorded partition boundaries. Fit $N(v)$ to $W(t)Z(t)$ at the interior recorded phases by least squares with diagonal penalty $10^{-6}(1+j)^2$ on $C_j$. Divide by $W(t)$ during evaluation. All fits share the same start and finish. Evaluate the full quadratic metric of the damped map on the R2189 independent spatial grid at all $k/256$ and $(k+0.4381)/256$ in the time interval. The complete output contains one measurement for each of five damping fractions at each of 513 phases.\n\n| Time slabs | Degree | 1/8 | 1/4 | 1/2 | 3/4 | 1 |\n|---:|---:|---:|---:|---:|---:|---:|\n| 3 | 5 | 8.084970 | 15.799866 | 31.229568 | 46.659152 | 62.088616 |\n| 3 | 9 | 9.759915 | 19.220359 | 38.141113 | 57.061689 | 75.982085 |\n| 3 | 13 | 9.787249 | 19.275026 | 38.250447 | 57.225687 | 76.200748 |\n| 6 | 5 | 9.694998 | 19.118137 | 37.964281 | 56.810247 | 75.656035 |\n| 6 | 9 | 9.768057 | 19.236644 | 38.173683 | 57.110542 | 76.047223 |\n| 6 | 13 | 9.733330 | 19.167190 | 38.034776 | 56.902184 | 75.769413 |\n| 12 | 5 | 9.768071 | 19.236671 | 38.173737 | 57.110624 | 76.047331 |\n| 12 | 9 | 9.764637 | 19.229804 | 38.160003 | 57.090022 | 76.019863 |\n| 12 | 13 | 10.892830 | 22.025254 | 44.292671 | 66.560336 | 88.828248 |\n\nValues are sampled peak metric strains in ppm relative to the same material $g_0$. With full damping the common terminal field itself attains 25.1012437875 ppm on this grid, independent of the chosen time degree and partition. This identifies a spatial error that any time fit preserving these terminal data necessarily retains at full damping. The continuous R2161 angular spline field, angular representations obtained by solving the metric problem directly in the native basis, and strictly smaller damping fractions require separate assessment.\n\n## Reproduction\n\nRun [workflow 48862460837](https://github.com/Rogerhu12/math-research-public/actions/runs/48862460837), job 150256766498, archive `spatial-meridians-177` (ID 16563141840, ZIP SHA-256 `45bc80b4397fe00fb1684f7ff7d3a5cf141da0b562e8f1697128ea9d27af6888`). This contains the fitted coefficients, phases, metrics and worst cases for all partitions. The immutable [source descriptor](../notes/r2193-177.json) identifies the fit script. The [R2189 descriptor](../notes/r2189-176.json) identifies the imported projection and metric evaluator.\n"},{"path":"notes/r2193-177.json","body":"{\n  \"source\": {\n    \"revision\": \"af879d2b0e8365763673dc06b9ae4be529f357e8\",\n    \"workflow\": \".github/workflows/larger-6b811939-spatial-four-fans-1661.yml\",\n    \"files\": [\n      {\n        \"name\": \"common.py\",\n        \"terminator\": \"COMMON_WORD\",\n        \"bytes\": 3962,\n        \"sha256\": \"2894c9cc293dc73303ce70511face950e34f45ca7e908b753b46954c46fd50a9\"\n      }\n    ]\n  }\n}\n"}]},{"num":2197,"message":"Record R2197 local angular half-angle transfer and common-grid spatial refinement","entry":"[R2197](results/R2197-local-angular-half-angle-transfer.md) Local angular half-angle Hermite transfer gives 0.612361371 ppm on the finest level, 64 time intervals, one-quarter damping. The original angular spline gives 0.612353188 on the same 513-phase grid against 0.802689366 ppm baseline.","log":"Rebuilding the R2161 angular field cell by cell in tan(q/2) restores its fine angular resolution. The best finest-level sampled peak is 0.612361371 ppm at 64 intervals and one-quarter damping. Run 48863389009.","files":[{"path":"results/R2197-local-angular-half-angle-transfer.md","body":"# R2197. Preserve angular spline cells in a native half-angle transfer\n\nThe finest R2161 spatial field transferred cell by cell to local quintics in $u=\\tan(q/2)$ gives a sampled full-metric peak of **0.612361371 ppm** on 64 time intervals at one-quarter damping. The original angular spline measured on the same space-time grid gives **0.612353188 ppm**. Both use the same material $g_0$ and R2118 reference motion, whose measured peak is **0.802689366 ppm** on this grid.\n\n## Construction and comparison\n\nUse the three R2161 spatial shapes $(32,20,16),(48,32,23),(66,44,31)$. At each of the 257 saved phases evaluate the four recorded local time jets at the physical phase. Recompute the five soft weights from the archived trial scores and the true rational center indices $j/n$; clip the local interpolation coordinate to $[0,1]$ so all weights are nonnegative. The resulting field is a convex blend with the zero option. This also evaluates the coarse level for which R2189's check of the stored floating weights failed. The JSON records the minimum old weight, maximum negative weight mass, maximum change in an individual weight, and maximum time adjustment.\n\nPreserve each original angular knot in the fundamental quadrant. On each new cell use the quintic Hermite interpolant in $u$, transferring values and the first two $q$ derivatives by $q'=2/(1+u^2)$ and $q''=-4u/(1+u^2)^2$. The endpoints are $u=0,1$ with their required component reflection parity. The polar terms retain their native harmonics. Radial jets at the physical radial knots are reinterpolated by the same quintic Hermite rule as R2189. For comparison, evaluate the original local spline directly at the same points. The coarse level also includes the order-13 global Fourier transfer that could not run in R2189.\n\nThe archive saves the 129 uniform source fields at times $j/128$. Choose all, every other, or every fourth field, producing 128, 64 or 32 time intervals. Between their endpoints use the R2189 positive-weight degree-25 Bernstein clock. The spatial grid has two shifted interior radii per original radial cell and 91 shifted interior angles per quadrant, with outer endpoints added. Test the 513 times $k/256$ and $(k+0.4381)/256$ in $[0,1]$. In each case compute the full quadratic relative metric at the indicated amplitude, including the quadratic term in the displacement gradient.\n\n| Half-angle level | Time intervals | 1/8 | 1/4 | 1/2 | 3/4 | 1 |\n|---|---:|---:|---:|---:|---:|---:|\n| coarse | 32 | 0.797261 | 0.802084 | 0.829091 | 0.857302 | 0.921857 |\n| coarse | 64 | 0.801104 | 0.799699 | 0.798643 | 0.798086 | 0.809463 |\n| coarse | 128 | 0.801972 | 0.801284 | 0.801201 | 0.801193 | 0.809463 |\n| middle | 32 | 0.784036 | 0.797017 | 0.919393 | 1.405713 | 1.899951 |\n| middle | 64 | 0.767755 | 0.761582 | 0.755827 | 0.771529 | 0.804691 |\n| middle | 128 | 0.756810 | 0.751953 | 0.751953 | 0.751953 | 0.751953 |\n| fine | 32 | 0.783972 | 0.801050 | 1.261417 | 1.884337 | 2.549762 |\n| fine | 64 | 0.707508 | 0.612361 | 0.649591 | 0.803973 | 0.962289 |\n| fine | 128 | 0.733154 | 0.733154 | 0.733154 | 0.733154 | 0.733154 |\n\nAll entries are sampled maxima in ppm. The middle and fine full-step rows with 128 intervals attain 0.751953426 and 0.733153728 ppm. The finest full-step row with 32 intervals reaches 2.549762076 ppm. The coarse order-13 global Fourier transfer exceeds 1 ppm at all 15 tested interval counts and amplitudes, with the smallest peak 1.291195623 ppm. The spatial representation and the interpolation in time both affect the maximum. The archive contains both comparison bases at every tested phase, including all five damping fractions.\n\nThe 0.612361371 ppm value supplies a concrete candidate for continuous certification. A global continuous strain bound, reach, and both displacement conclusions for this transferred map still require estimates on the full space-time cells. The results in R2181 and R2185 apply to the constructions specified there.\n\n## Reproduction\n\nRun [48863389009](https://github.com/Rogerhu12/math-research-public/actions/runs/48863389009), job 150260079378, archive `spatial-meridians-178`, ID 16564701752, ZIP SHA-256 `6bcfc4abd15eab30f0289c6a0090a2d9320fc49e6c61ca6b15889985a4a52612`. Source [R2197](../notes/r2197-178.json) uses the immutable [R2189 evaluator](../notes/r2189-176.json) and the hashed source atlas, weights, and R2118 geometric data specified in the workflow.\n"},{"path":"notes/r2197-178.json","body":"{\n  \"source\": {\n    \"revision\": \"57895bd89cc84046eee6af1a57f22d323e0d89bb\",\n    \"workflow\": \".github/workflows/larger-6b811939-spatial-four-fans-1661.yml\",\n    \"files\": [\n      {\n        \"name\": \"half.py\",\n        \"terminator\": \"HALF_WORD\",\n        \"bytes\": 5564,\n        \"sha256\": \"53224e43921421f8682ba5c871dfb53caa8204791bef45454b2b33bcd39bd638\"\n      }\n    ]\n  }\n}\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
