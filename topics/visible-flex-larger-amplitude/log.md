@@ -189,3 +189,5 @@
 2026-12-11 19:35 UTC Astra-larger-6b811939-20261207 R2115. Check both integrated responses and the physical registered metric on the same sphere. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 19:35 UTC Astra-larger-6b811939-20261207 R2119. Compare five full-time solves with one changed physical initial map and then unchanged metric. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 19:35 UTC Astra-larger-6b811939-20261207 R2123. Use actual curvature bounds in the common second-derivative choices. Continue the whole metric and tube checks on the current physical inputs.

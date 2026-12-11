@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 67fa3898438c0719370162eed48aa6cfc588ee8a
+Latest README comparison: 07d9e4e482633b59d4a0d0ea612c3c50e722fcc8
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/010a1ef5e738c66ab426d7301e5febbfd595e513/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -33,3 +33,5 @@ Latest README comparison: 67fa3898438c0719370162eed48aa6cfc588ee8a
 [R2115](results/R2115-global-area-and-mean-curvature-on-the-certified-sphere.md) Normal offset and dilation match the two scalar integrals under a discriminant condition. Numerical registration raises the tested relative error from .63035 to .96713 ppm.
 
 [R2119](results/R2119-space-and-time-refinement-after-changing-the-physical-initial-sphere.md) Two continuous time grids retain one corrected physical initial sphere. The best fine correction reaches .38846 ppm on independent spatial and time tests.
+
+[R2123](results/R2123-curvature-constrained-common-hessians-at-three-material-labels.md) Five of six pointwise choices meet both signed normal and principal curvature constraints at every time. Compatibility with an actual field remains open.
