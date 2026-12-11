@@ -472,3 +472,5 @@
 - A further world step on the second torus lowers the fixed initial metric error to $0.8690236427$ and the marked energy distance to $0.1039886261$. [Comparison and positive material generators](results/R940-a-continuous-mixture-of-two-spatial-world-fields-improves-the-maximum-metric-error-of-the-second-closed-torus.md)
 
 - [同一192步球族的光滑逐材等面积重标保两符号原证，1040站真根窗小于.000067675](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#one-smooth-equiareal-material-correspondence-preserves-both-proved-endpoint-witnesses)
+
+- Four physically different postchanges retain directed marked-energy obstructions; the completely thick coordinate world requires common-tensor error above $0.04590682648$. [Certified pair bounds](results/R940-three-monotone-spatial-profiles-lower-two-fixed-tensor-errors-on-the-genuinely-changed-quarter-torus.md)

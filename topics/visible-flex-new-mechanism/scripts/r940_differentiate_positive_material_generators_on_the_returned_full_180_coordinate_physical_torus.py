@@ -86,9 +86,10 @@ def endpoint(c0,c1,r,ep):
 class World:
     def __init__(self,data):
         self.old,self.field,self.raw,self.rec=data
-        K,ts,g,layers,*_=self.raw;self.movie=saved.Movie(K,ts,g,layers)
+        K,ts,g,layers,*_=self.raw;self.movie=saved.Movie(K,ts,g,layers);self.cache=(None,None)
     def jets(self,t,q,order=1,delta=None):
-        st=self.movie.state(float(t));Y=self.movie.jets(float(t),q,st,order)
+        if self.cache[0]!=float(t):self.cache=(float(t),self.movie.state(float(t)))
+        Y=self.movie.jets(float(t),q,self.cache[1],order)
         A=mix.fields.basis(q);B=prior.basis(q);extra=self.field(t)
         if delta is not None:extra=extra+delta
         if order==1:return Y+A[:,1:3]@self.old(t)+B[:,1:3]@extra
