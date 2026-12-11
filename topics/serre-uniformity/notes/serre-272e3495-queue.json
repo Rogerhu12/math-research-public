@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-a-surjective-interval-with-non-wieferich-auxiliary-primes-for-every-integral-original-point",
+  "summary": "每个充分大整原点在 37<r≡1 mod6 且 r≤p^(1/23−δ) 的全部辅助素数处都有满像。尤其 r 在 (log p)^(2+ε) 的半长区间内，除比例 O((log p)^(−ε/2)) 外又都非 Wieferich。这消去同时选择小满像辅助位与非零 Fermat 商的障碍。",
+  "gap": "辅助层的变化类群、单位秩和实际点的局部深度仍需统一控制。此选择定理仅适用于整原点，未给出异常 p 的绝对上界。",
+  "more": "联用选得辅助位的基本 Eisenstein 系统与实际点检测，继续寻找超出 Hecke 轨道比例关系的全局高度约束。",
+  "msg": "find a uniform interval of surjective non-Wieferich auxiliary primes for integral original points"
+ }
+]
