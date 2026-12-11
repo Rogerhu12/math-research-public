@@ -76,6 +76,10 @@ def main():
     print('TWO MARKED ENDPOINT SIGNS AGAINST TEN PERCENT DIAMETER',[str(z) for z in signed],str(3*diam[0].upper()/10),flush=True)
     ep=dict(diameter=[str(z) for z in diam],volumes=[str(z) for z in vol],signed=[str(z) for z in signed],radius=str(radius),chart=chartchecks)
     (out/'directed-two-ends-and-the-positive-polynomial-material-map.json').write_text(json.dumps(ep))
+    physical_cells(Fa,Fb,Fc,quartic,eref,off,m0,radius,cfg,out,[bool(v>3*diam[0].upper()/10) for v in signed])
+
+
+def physical_cells(Fa,Fb,Fc,quartic,eref,off,m0,radius,cfg,out,signed_pass):
     (out/'continuous-physical-leaves.jsonl').touch()
     N=cfg['pieces'];K=cfg['boxes'];rules={};done=[];unresolved=[]
     def field(t):return (1-t)*Fa+t*Fb+4*t*(1-t)*Fc
@@ -109,6 +113,7 @@ def main():
         np.savez_compressed(out/'physical-complete-angle-and-time-subdivision.npz',history=done,remaining=unresolved)
         print('DIRECTED ADAPTIVE PHYSICAL FRACTION',j+1,N,len(done),len(unresolved),meta,flush=True)
     assert done[0][0]==0 and done[-1][1]==1 and all(a[1]==b[0] for a,b in zip(done,done[1:]))
-    print('SUM OF ALL TRUE ENDPOINT CHART AND TUBE TESTS',len(done),sum(x[5] for x in done),[bool(v>3*diam[0].upper()/10) for v in signed],flush=True)
+    print('SUM OF ALL TRUE ENDPOINT CHART AND TUBE TESTS',len(done),sum(x[5] for x in done),signed_pass,flush=True)
+
 
 if __name__=='__main__':main()
