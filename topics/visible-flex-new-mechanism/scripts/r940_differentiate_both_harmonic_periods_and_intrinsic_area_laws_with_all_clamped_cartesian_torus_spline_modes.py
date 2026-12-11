@@ -2,6 +2,7 @@
 import numpy as np
 from complete_unmarked_flat_density_thresholds import Distribution,loads,peak
 from balanced_area_transport_on_the_torus import Transport
+from half_density_harmonic_torus_waves import Spectrum
 
 SH=(6,7)
 IJ=((0,0),(0,1),(1,1))
@@ -94,7 +95,9 @@ def laws(T,B,other,method,rows=True):
     h=np.array([np.log(H[0,0]/np.sqrt(det)),H[0,1]/np.sqrt(det)])
     Ho=other.p.H;det0=np.linalg.det(Ho)
     h-=np.array([np.log(Ho[0,0]/np.sqrt(det0)),Ho[0,1]/np.sqrt(det0)])
-    if method=='transport':test=Transport(d,other);val=test.value
+    if method=='wave':
+        spec=Spectrum(d,other.short_axes);val,j,sgn=spec.discrepancy(other.harmonic_waves)
+    elif method=='transport':test=Transport(d,other);val=test.value
     else:val,t,sgn=peak(d,other)
     if not rows:return [],h,val
     Ginv=p.inverse;E=p.D
@@ -106,7 +109,8 @@ def laws(T,B,other,method,rows=True):
         S=.5*a[...,None,None]*Ginv-p.density[...,None,None]*(Ginv@A@Ginv)
         line=gather(2*(S@T),B)
         for sign in (1.,-1.):out.append((sign*line[None],np.array([sign*h[k]]),1))
-    if method=='transport':gradient=test.gradient(d);value=test.dual
+    if method=='wave':gradient=spec.gradient(j,sgn);value=val
+    elif method=='transport':gradient=test.gradient(d);value=test.dual
     else:gradient=loads(d,t,sgn);value=val
     out.append((gather(gradient,B)[None],np.array([value]),2))
     return out,h,val

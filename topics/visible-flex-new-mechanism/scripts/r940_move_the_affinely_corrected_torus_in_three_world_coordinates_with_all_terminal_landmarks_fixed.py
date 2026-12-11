@@ -8,6 +8,7 @@ import true_full_affine_law_movie as aff
 import directed_motions_after_the_returned_material_fourier_fields as ep
 import anchored_full_torus_world_rows as op
 from fit_one_common_balanced_law import center as law_center
+from half_density_harmonic_torus_waves import Spectrum,axes
 from selected_affine_density_torus_before_local_world_fields import ID,ZIP
 
 DEN=2**26
@@ -49,7 +50,8 @@ def main():
     q=fit.unique_rows(np.vstack((qheld[::9],spots[:,1:3],fit.points((35,39),.311))))
     qg=fit.unique_rows(np.vstack((g['BG'].x[::3],spots[:,1:3],fit.points((29,33),.531))))
     sh=(31,35);qh=fit.points(sh);l=np.linalg.inv(np.linalg.cholesky(ref.at(q)))
-    refd=op.Distribution(aff.mob.af.fake(ref,qh,sh));nr=int(np.prod(op.SH));fields=np.zeros((2,len(clocks),nr,3),np.int64)
+    refd=op.Distribution(aff.mob.af.fake(ref,qh,sh));nr=int(np.prod(op.SH));fields=np.zeros((3,len(clocks),nr,3),np.int64)
+    refd.short_axes=axes(refd.p.H);refd.harmonic_waves=Spectrum(refd,refd.short_axes)
     # Only at the terminal time must the spatial basis vanish at every macro mark.
     def raw_b(q):return op.basis(q,labels),op.basis(q,[])
     def timed(pair,t):return pair[1]+t**6*(pair[0]-pair[1]) if t!=1 else pair[0]
@@ -71,7 +73,22 @@ def main():
             v=H+(I[:,1:3]@c).reshape(*sh,2,3)
             _,hv,dv=op.laws(v,I,shared if method=='transport' else refd,method,False)
             return np.r_[sv,gs,max(abs(hv)),dv]
-        for m,(method,hweight,dweight) in enumerate((('tail',.35,8.),('transport',.5,15.))):
+        if j in (1,len(clocks)//2,len(clocks)-1):
+            sp=Spectrum(op.Distribution(H),refd.short_axes)
+            _,jj,ss=sp.discrepancy(refd.harmonic_waves)
+            direction=np.sin(np.arange(nr*3)*.273+.4).reshape(nr,3)/8
+            v=(I[:,1:3]@direction).reshape(*sh,2,3)
+            pred=float(np.sum(sp.gradient(jj,ss)*v)/np.prod(sh));fd=[]
+            for h in (2.**-15,2.**-17,2.**-19,2.**-21):
+                a=[]
+                for step in (-h,h):
+                    w=Spectrum(op.Distribution(H+step*v),refd.short_axes)
+                    val,scale=w.values[jj];a.append(ss*abs(val)/scale)
+                fd.append((a[1]-a[0])/(2*h))
+                if len(fd)>1 and max(abs(pred-u) for u in fd[-2:])<1e-7:break
+            if max(abs(pred-u) for u in fd[-2:])>=1e-7:raise ArithmeticError(('material half-density wave derivative',t,jj,pred,fd))
+            S.setdefault('true_wave_derivative_checks',[]).append([float(t),jj,pred,fd])
+        for m,(method,hweight,dweight) in enumerate((('tail',.35,8.),('transport',.5,15.),('wave',.5,45.))):
             c=np.zeros((nr,3));x=evaluate(c,method);hist=[];row[1].append([method,x.tolist(),hist])
             if t==0:continue
             score=lambda x:max(x[:2])+hweight*x[5]+dweight*x[6]
@@ -98,18 +115,19 @@ def main():
     qf=fit.unique_rows(np.vstack((q,qheld[::2],fit.points((45,49),.273))))
     gf=fit.unique_rows(np.vstack((qg,g['BG'].x,fit.points((43,47),.887))))
     sph=(39,43);hq=fit.points(sph);refd=op.Distribution(aff.mob.af.fake(ref,hq,sph))
+    refd.short_axes=axes(refd.p.H);refd.harmonic_waves=Spectrum(refd,refd.short_axes)
     l=np.linalg.inv(np.linalg.cholesky(ref.at(qf)));bq,bg,bh=map(raw_b,(qf,gf,hq))
     tt=np.unique(np.r_[clocks,ts,held[::3],(clocks[:-1]+clocks[1:])/2])
     gg=np.unique(np.r_[clocks,geo[::2],(ts[:-1]+ts[1:])[::3]/2]);hh=np.unique(np.r_[clocks,ts[::7],np.linspace(0,1,45)])
     tset,gset,hset=set(tt),set(gg),set(hh)
-    choices=[(0,0.)]+[(m,a) for m in range(2) for a in (1.,.5,.25,.125,.0625)]
+    choices=[(0,0.)]+[(m,a) for m in range(3) for a in (1.,.5,.25,.125,.0625)]
     proofs=[]
     for m,a in choices:
         # A nonnegative partition of unity times a mask in [0,1] gives the true sup norm bound.
         d2=max(sum(int(i)**2 for i in row) for row in fields[m,-1]);amp=arb(d2).sqrt()*arb(float(a))/DEN
         hh0=(arb(end['image'])-amp).lower()
         proofs.append(dict(valid=bool(hh0>0),image=str(hh0),signed=end['signed'],D=end['D'],terminal_displacement_upper=str(amp.upper())))
-    score=np.zeros((len(choices),9))
+    score=np.zeros((len(choices),10))
     for jj,t in enumerate(np.unique(np.r_[tt,gg,hh])):
         if t in tset:T=movie(t,qf)[:,1:3];B=timed(bq,t)[:,1:3]
         if t in gset:F=movie(t,gf);G=timed(bg,t)
@@ -123,7 +141,8 @@ def main():
             if t in hset:
                 z=op.Distribution(H+(I[:,1:3]@cf).reshape(*sph,2,3));p=op.peak(z,refd)[0];w=op.Transport(z,refd).value
                 gap=max(abs(aff.op.coords(z.p.H)-aff.op.coords(refd.p.H)))
-                score[i,5:]=np.maximum(score[i,5:],[gap,p,w,op.Transport(z,shared).value])
+                waves=Spectrum(z,refd.short_axes);wv=waves.discrepancy(refd.harmonic_waves)[0]
+                score[i,5:]=np.maximum(score[i,5:],[gap,p,w,op.Transport(z,shared).value,wv])
         if (jj+1)%35==0:S.update(priced=jj+1,scores=score.tolist());save()
     valid=[i for i in range(1,len(choices)) if proofs[i]['valid'] and max(score[i,2:5])<1 and max(score[i,:2])<max(score[0,:2])-1e-8]
     joint=[i for i in valid if np.all(score[i,5:]<score[0,5:]-1e-8)]
