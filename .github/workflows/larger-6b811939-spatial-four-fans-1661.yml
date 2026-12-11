@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=04b74f0bdf923c9572ea1bb0841139a3370544ed
+          baseline=03a72455309870dca8262f5bc631d8e054b1b82f
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -29,7 +29,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Measure full counterturn area and mean curvature before simultaneous metric registration
+      - name: Trace the total area and total mean curvature locus with two physical controls
         shell: bash
         run: |
           set -euo pipefail
@@ -245,7 +245,7 @@ jobs:
               json.dump(dict(raw=raw,trials=trials),open('double_turn.json','w'),separators=(',',':'))
           if __name__=="__main__":main()
           DOUBLE_BENDS
-          cat > core_area.py <<'CORE_AREA'
+          cat > shape_locus.py <<'SHAPE_LOCUS'
           """Parallel body volume, area and mean curvature of a clipped counterturn whole sphere."""
           import double_turn as src
           import numpy as np, json
@@ -254,12 +254,11 @@ jobs:
           def unit(a,b):return sqrt(a*a+b*b)
           def acos(x):return arccos(np.clip(x,-1.,1.))
           def root(a):return sqrt(maximum(0.,a))
-          def sample(q,re,order):
+          def measure(q,re,order,m,delta):
               D,w,L=src.D,src.w,src.L
-              delta=.72*sin(pi*q/.67)**2
-              if q<=.12:delta=max(delta,q)
-              m=.006+.414*(1-(q/.67)**2)
-              hh,ss=src.arms(q,m,delta)
+              frame=src.arms(q,m,delta)
+              if frame is None:return
+              hh,ss=frame
               H,m,tl,bl,al,_=hh
               H,M,T,b,a,e=ss
               v=min(a,T)-delta
@@ -274,6 +273,11 @@ jobs:
               V=Z+2*cos(v);X=O-2*sin(v)
               ell=(A-m)/(H-C)
               R=min(re,(p-.02)/(1/c-q));xs=p-(1/c-q)*R
+              # Check necessary shoulder and axis ranges for the exploratory input.
+              if M<.005 or min(V-C,1.)<-1e-8 and T>a+1e-8:return
+              if T-v>=.5*pi or a-v>pi or v<=.1:return
+              widthY=max(X,Y,M)
+              if min(O-widthY,p-.02,m)<=0:return
               def xmax(z):return minimum(a0+q*z/h,A-ell*(z-C))
               def axis(z):
                   return where(z<V,O-root(4-(z-Z)**2),X+(z-V)/tan(T))
@@ -368,32 +372,45 @@ jobs:
               beta=acos(py*sin(T)-pz*cos(T))
               speed=unit(1/sin(T),(py/tan(T)+pz)/maximum(1e-15,px))
               edges['junction']=integ(where(use,beta*speed,0.))
-              if Cs-1e-9<=zc<H:edges["flat"]=max(0.,xmax(zc)-width((zc-Cs)/h,0.))*(T-a)
+              if T>a+1e-9 and Cs-1e-9<=zc<H:edges["flat"]=max(0.,xmax(zc)-width((zc-Cs)/h,0.))*(T-a)
               KH=Kfaces+sum(edges.values())
-              return dict(q=q,R=R,order=order,Kvol=8*Kvol,Karea=8*Karea,Kfaces=8*Kfaces,KH=8*KH,edges=edges,
+              return dict(q=q,R=R,order=order,m=m,delta=delta,T=T,V=V,C=C,H=H,M=M,Kvol=8*Kvol,Karea=8*Karea,Kfaces=8*Kfaces,KH=8*KH,edges=edges,
                      volume=8*(Kvol+Karea+.5*KH)+4*pi/3,area=8*(Karea+KH)+4*pi,mean=8*KH+8*pi,
                      xcheck=float(np.max(np.abs(cy**2+cx**2+cz**2-1))),min_y=float(ny.min()))
-          if __name__=='__main__':
-              out={}
-              for j,(v,t) in enumerate([(2.01,12),(2.01,25),(2.34,16),(2.97,16),(9.,16)]):
-                  arr=[sample(q,v,t) for q in np.linspace(0,.67,35)]
-                  out[str(j)]=arr
-                  print("RESULT",v,t)
-                  print("GEOMETRY",[round(a['area'],6) for a in arr])
-                  print('RANGE',{k:[min(a[k] for a in arr),max(a[k] for a in arr)] for k in ['volume','mean','xcheck','min_y']})
-                  print('ENDPOINTS',arr[0],arr[-1],flush=True)
-                  json.dump(out,open('core_area.json','w'),separators=(',',':'))
-          CORE_AREA
+          
+          def run():
+              rows=[]
+              for i,q in enumerate(np.linspace(0,.67,18)):
+                  choices=[]
+                  vals=[0,.8*q,.88*q,1.04*q,.24,.40,.57,.73,.92,1.13,1.28]
+                  for m in [.004,.04,.09,.15,.22,.30,.39,.49,.60,.73,.89,1.08,1.24,1.40,1.55,1.70]:
+                      for delta in vals if i else [0]:
+                          if i and delta==0. and q<.1:continue
+                          r=measure(q,2.01,9,m,delta)
+                          if r is None:continue
+                          if not np.isfinite(r['area']) or r['xcheck']>.01 or r['min_y']<=.02:continue
+                          rows.append(r);choices.append(r)
+                  if choices:
+                      lo=min(choices,key=lambda v:v['area'])
+                      hi=max(choices,key=lambda v:v['area'])
+                      best=min(choices,key=lambda v:(v['area']-205)**2+3*(v['mean']-114.2)**2)
+                      key=lambda v:[round(float(v[j]),5) for j in ('m','delta','area','mean','volume','H','M')]
+                      print('SCAN',i,round(float(q),6),len(choices),key(lo),key(hi),key(best),flush=True)
+                  else:print('EMPTY',i,flush=True)
+              print('COUNT',len(rows))
+              json.dump(rows,open('shape_locus.json','w'),separators=(',',':'))
+          if __name__=='__main__':run()
+          SHAPE_LOCUS
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-          python -u core_area.py | tee core_trace.txt
-          sha256sum double_turn.py core_area.py core_trace.txt core_area.json
+          python -u shape_locus.py | tee locus_trace.txt
+          sha256sum double_turn.py shape_locus.py locus_trace.txt shape_locus.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-122
+          name: spatial-meridians-123
           path: |
             ${{ runner.temp }}/double_turn.py
-            ${{ runner.temp }}/core_area.py
-            ${{ runner.temp }}/core_trace.txt
-            ${{ runner.temp }}/core_area.json
+            ${{ runner.temp }}/shape_locus.py
+            ${{ runner.temp }}/locus_trace.txt
+            ${{ runner.temp }}/shape_locus.json
