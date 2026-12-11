@@ -131,3 +131,5 @@
 
 - A [变两高喷整极](notes/2026-12-11-two-height-jets-and-variable-gaussian-curvature-in-the-rotary-reflection-lid.md) 真实19个腰形步使整盘峰.39950、焦1.15252，口焦.96538、异侧球比1.03189，最大应变仍在内域。
 - A [真动解析卵圆带](results/R940-an-analytic-moving-oval-with-fixed-perimeter-has-a-uniform-hyperbolic-belt-and-actual-reach-including-the-edges.md) 同一负K度量双侧.42光滑续解，.16双球，.13全时达reach .296含边界。轴距差.895、D₀<2.86且异像。反射单盘只余盘内球和高度≥.296|N高|，仍须闭盘共同g。
+
+- A 在 .github/workflows/ 增加 active-control-of-the-polar-oval-continuum.yml，用于联解真动卵圆两端自由场、整时共用度量并插入新空间极值。
