@@ -332,10 +332,14 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
     y,v=np.meshgrid(np.unique(np.r_[0.,.0007,.005,.021,.07,.14,.69,.91,.98,.998,(np.arange(ny)+.348)/ny]),
                     (np.arange(nu)+.337)/nu,indexing='ij')
     mesh=np.c_[y.ravel(),v.ravel()];times2=np.unique(np.r_[knots,np.linspace(0,1,17)])
-    baseline=[];saved=[]
+    baseline=[];saved=[];parent_cylinder=-np.inf
+    inside=np.r_[mesh[:,0]>0,True]
     for t in times2:
         z=np.concatenate((samples(t,mesh),polar.pole_jet(t)[None]))
-        saved.append((z,field.scalar_columns(z)))
+        S=waist(parent,float(t),[],parent.sigma,2*nu+1,tensor,r)
+        original=S.price(z[inside],np.zeros((*z[inside].shape,0)))[0]
+        parent_cylinder=max(parent_cylinder,float(original.max()))
+        saved.append((z,field.scalar_columns(z),S))
         baseline.append(clearance(z,saved[0][0]))
     baseline=np.array(baseline);report['independent_parent_gram_focus_cap_chords']=baseline.max(axis=0).tolist()
     for plane,axes in enumerate(selected):
@@ -362,18 +366,15 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
             row['unresolved']='actual directional position, velocity, or acceleration disagrees';checkpoint(report);continue
         checkpoint(report)
         for scale in (1.,.5,.25,.125):
-            prices=[];cylinder=-np.inf;parent_cylinder=-np.inf
-            for t,(z,basis) in zip(times2,saved):
+            prices=[];cylinder=-np.inf
+            for t,(z,basis,S) in zip(times2,saved):
                 c=axis_controls(times,scale*C,normals,t,plane)
                 updated=z+basis@c
                 prices.append(clearance(updated,saved[0][0]))
                 # The ambient correction vanishes on the entire cylinder, so the old
                 # waist object supplies exactly the cylinder of the updated world.
-                S=waist(parent,float(t),[],parent.sigma,2*nu+1,tensor,r)
-                inside=np.r_[mesh[:,0]>0,True]
                 direct=S.price(updated[inside],np.zeros((*updated[inside].shape,0)))[0]
-                original=S.price(z[inside],np.zeros((*z[inside].shape,0)))[0]
-                cylinder=max(cylinder,float(direct.max()));parent_cylinder=max(parent_cylinder,float(original.max()))
+                cylinder=max(cylinder,float(direct.max()))
             peak=np.max(prices,axis=0);old=baseline.max(axis=0)
             row['trials'].append(dict(factor=scale,independent_gram_focus_cap_chords=peak.tolist(),
                                       new_cylinder= cylinder,parent_cylinder=parent_cylinder))
