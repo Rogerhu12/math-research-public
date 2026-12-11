@@ -72,7 +72,10 @@
     0.184121,
     0.745492,
     0.007325999999999999,
-    0.912959
+    0.912959,
+    0.8969375,
+    0.4555,
+    0.464125
   ],
   "xs": [
     0,
@@ -96,46 +99,23 @@
     0.5713527588439674,
     1.4676828662241064,
     0.14537409395043616,
-    0.46485809262058464
+    0.46485809262058464,
+    0.099209007610145,
+    0.06810412985183022
   ],
   "schedule": [
     {
-      "angles": 97,
-      "shift": 0.417,
+      "angles": 107,
+      "shift": 0.291,
       "off": [
-        0.067,
-        0.283,
-        0.599,
-        0.921
+        0.053,
+        0.281,
+        0.547,
+        0.819,
+        0.953
       ],
-      "steps": 29,
-      "mu": 0.003,
-      "metric": 0,
-      "excess": 0,
-      "bend": 160,
-      "focus": 0.988,
-      "price": 260,
-      "pde": 1,
-      "norm": 12,
-      "curl": 3,
-      "times": [
-        0,
-        0.5,
-        1
-      ]
-    },
-    {
-      "angles": 119,
-      "shift": 0.731,
-      "off": [
-        0.037,
-        0.227,
-        0.493,
-        0.753,
-        0.941
-      ],
-      "steps": 41,
-      "mu": 0.0005,
+      "steps": 27,
+      "mu": 0.0025,
       "metric": 0,
       "excess": 0,
       "bend": 200,
@@ -151,14 +131,46 @@
         0.75,
         1
       ]
+    },
+    {
+      "angles": 127,
+      "shift": 0.683,
+      "off": [
+        0.047,
+        0.253,
+        0.509,
+        0.747,
+        0.927
+      ],
+      "steps": 37,
+      "mu": 0.00035,
+      "metric": 0,
+      "excess": 0,
+      "bend": 240,
+      "focus": 0.99,
+      "price": 350,
+      "pde": 1,
+      "norm": 32,
+      "curl": 10,
+      "times": [
+        0,
+        0.125,
+        0.25,
+        0.375,
+        0.5,
+        0.625,
+        0.75,
+        0.875,
+        1
+      ]
     }
   ],
   "sources": [
     {
-      "id": 16493794879,
-      "zip": "1139d38a3159bc5fa94a232fc15b5da8824ef971da8aefe565d113f37c48e9cd",
-      "sha": "88e38c22e3a47654337a2f7520b2646bb7c0822113668be762f25b423d53770b",
-      "input": "annulus/support-gauss-1.npz"
+      "id": 16497025079,
+      "zip": "03cbce6b394e82abe66c0f33352258303cf16547f77713cfd8f6b4e8b822a085",
+      "sha": "2cde563e9a2e42fd044e4b53c162227964161607d358712b1fb18ca84f059c88",
+      "input": "annulus/support-curl-0.npz"
     }
   ],
   "scale": 2.2368139693559326,
@@ -203,5 +215,6 @@
   "radial_soft": 0.00015,
   "linearization": "explicit support two-jets and total-area differentiation, independent of source indentation",
   "source_potential_modes": 11,
-  "equations": "Continue the saved actual support and potential coefficients with Q/W-1 and the signed physical angular curl. The complete material metric is priced through the signed radial primitive, including all polar correction derivatives."
+  "equations": "Continue the saved actual support and potential coefficients with Q/W-1 and the signed physical angular curl. The complete material metric is priced through the signed radial primitive, including all polar correction derivatives.",
+  "continuation": "Read the last saved accepted curl cap. Stable evaluation uses the identical endpoint polynomials and exact common-area derivatives. The failed later matrix factorization had no saved later coefficient array, so its unsaved iterates are not claimed as recovered. A normalized damped solve now saves each actual accepted field. Both stages use the newly reconstructed full-metric extrema."
 }
