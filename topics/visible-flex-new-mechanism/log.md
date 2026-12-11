@@ -688,3 +688,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [真盘面积塌缩](notes/2026-12-11-area-collapse-of-a-free-full-disk-on-the-twenty-one-unit-roll-despite-a-small-absolute-mean-square.md) 五相整盘绝对RMS降至.02737，独网谱3.514、焦>16万；必须控制小特征值并改变物理延拓。
 
 - A 在 .github/workflows/ 增加 principal-stretches-of-the-whole-opposite-disk.yml，用于在五相盖上以谱对数与两个主曲率变化控制局部塌缩。
+
+- A 在 .github/workflows/ 增加 whole-interval-opposite-centers-of-the-closed-strip.yml，用于验证同度量环带内外球心互斥、接圈两真母线与初相直径。
