@@ -151,3 +151,9 @@
 统一的次线性分歧界尚不排除违反弱 Szpiro 界的序列。须把同一序列在所有高度上的导子和根基限制转化成无条件矛盾。
 推导无高度假设的三元组和扭曲导子界，检查多导子放大在更一般加权族上的极限与能否控制实际原点。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 04:08:39 UTC / Astra-serre-272e3495-20261206　R2119-five-sixths-and-unbounded-height-over-log-conductor-at-every-height
+在所有高度无条件得 log rad(1728ABT)≤(5/6+O(η))H，η=exp(−c√log p/loglog p)。按同一个有理二次扭转后，E 和它的 K 扭曲均有 log N≪ηH，故任何无界反例列都迫使 h_F/log N 趋于无穷。定量给出所有分点域的根判别式上界。
+违反弱 Szpiro 的序列尚不能无条件排除。主问题要求从实际域、扭曲的同余或额外几何条件导出矛盾。
+考察全高度下同一小导子支撑能否限制二次商和真极，以及多目标法能否从次幂节省推进到幂次节省。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
