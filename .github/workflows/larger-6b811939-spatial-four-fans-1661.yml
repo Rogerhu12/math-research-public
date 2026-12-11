@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=9c74c64fb2f746ef3ffad8fbd40f944a303456f0
+          baseline=8cc07563edb77375c1e9d6ce11c6ff1ac3bd89a3
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -29,12 +29,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Enclose the rounded centre core and the normal-cone curvature on every inclination
+      - name: Enclose the actual plateau corner and unresolved secondary wall constraints
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
-          cat > round_clip.py <<'ROUND_CLIP'
+          cat > cap_cut.py <<'PLATEAU_CUT'
           #!/usr/bin/env python3
           # Outward enclosures in units of 10^(-13), using only integer arithmetic.
           from math import isqrt, atan2,cos,sin,pi
@@ -171,25 +171,15 @@ jobs:
                       zmax=mixed(star,H)
                       rmax=h*(ymax-Y)+q*(zmax-Cs)
                       rall=h*(ymax-Y)+q*(H-Cs)
-                      z1=upper(rmax)
-                      uend=2*sinbox(a-v)+hull(blw,bup)*cosbox(a-T)
-                      cl=1-z1/2
-                      sl=sqrt(upper(1-sq(cl)))
-                      # Active fillet seam when beta >= 0 and 2 cos lambda = 2-r.
-                      data=dict(positive_x=xs,positive_y=mixed(mixed(X,Y),M),
-                          pole_width=m,mouth=B,ell=ell,r_gap=2-rmax,
-                          slope_gap=2-3*sq(upper(h*sl-q*cl)),uend=uend,
-                          clip=(1+sq(ell*sinbox(v)))*(1+sq(ell*sinbox(v)))*(1+sq(ell*sinbox(v)))-1-sq(ell),
-                          top=-rall if (star-H).b>=0 else H-star,
-                          straight_if_acute=V-star if (a-T-PI/2).b>=0 else PI/2-(a-T),
+                      cl=1-upper(rmax)/2
+                      data=dict(straight_if_acute=V-star if (a-T-PI/2).b>=0 else PI/2-(a-T),
                           turn_angle=PI/2-(T-v),
                           straight_if_obtuse=cl-sinbox(upper(T-a)) if (T-a).b>=0 else a-T,
                           small_R=E(2) if R.a>2*D else mixed(2-rall,sq(R)-upper(rall)*(4-upper(rall))),
                           above_x=H-C,
                           width=H-V,
                           straight=hull(blw,bup),
-                          bottom=Cs,
-                          centre_corner=C-Cs+qtr(1,1000000000))
+                          bottom=Cs)
                       # At x<=xs the leading high section is exact. Else check y=.005.
                       ytest=qtr(5,1000)
                       data.update(lowedge=-(h*(ytest-Y)+q*(C-Cs)))
@@ -215,8 +205,15 @@ jobs:
                           data['straight_if_acute']=big(V-star,PI/2-(a-T))
                       if (T-a).a<0 and (T-a).b>=0:
                           data['straight_if_obtuse']=big(cl-sinbox(upper(T-a)),a-T)
-                      data.pop('centre_corner')
-                      data['top']=big(-rall,H-star)
+                      x=m; u=2*sinbox(a-v)+hull(blw,bup)*cosbox(a-T)
+                      rt=q*(H-Cs)+h*(M-Y)
+                      dist=R-sqrt(sq(upper(x-xs))+sq(upper(R-u)))
+                      if (q*(x-xs)+u-R).a>=0 and (x-xs).a>=0:dist=c*(p+q*u-x)
+                      data['top']=big(H-star,big(-rt,mixed(dist,sq(dist)-rt*(4-rt))))
+                      data['xlower']=O-ymax
+                      data['ang1']=v
+                      data['ang2']=PI-T
+                      data['mincos']=1+cosbox(T)
                       return data,dict(X=X,V=V,A=A,B=B,H=H,C=C,Cs=Cs,Y=Y,M=M,R=R,p=p,q=q,m=m,v=v,T=T,b=hull(blw,bup),star=star,ell=ell,rmax=rmax,rall=rall,ymax=ymax)
                   g=ce(13*g,10)
           def evalbox(i,j,n):
@@ -243,24 +240,24 @@ jobs:
               return enc(Lmax)
           summary=[];missing=[]
           if __name__=='__main__':
-              for i in range(320):evalbox(i,320,4)
+              for i in range(361):evalbox(i,361,6)
               print('VALID',len(summary),'MISSING',len(missing))
+              endpoint=end()
+              json.dump(dict(bounds=summary,missing=missing,diam=endpoint),open('rounded_geometry.json','w'),separators=(',',':'))
               for k in summary[0][2]:
                   bad=[i for i,j,rec in summary if rec[k][0]<=0]
                   least=min(summary,key=lambda a:a[2][k][0])
-                  i,j,d=least
-                  print('CHECK',k,d[k][0],i,j,'BAD',len(bad))
+                  i,j,info=least
+                  print('CHECK',k,info[k][0],i,j,'BAD',len(bad))
                   if bad:print('WORST',candidate(E((Q.a*i)//j,ce(Q.b*(i+1),j)))[1])
-              endpoint=end()
-              json.dump(dict(bounds=summary,missing=missing,diam=endpoint),open('rounded_geometry.json','w'),separators=(',',':'))
-          ROUND_CLIP
-          python -u round_clip.py | tee clip_trace.txt
-          sha256sum round_clip.py clip_trace.txt rounded_geometry.json
+          PLATEAU_CUT
+          python -u cap_cut.py | tee cap_cut_trace.txt
+          sha256sum cap_cut.py cap_cut_trace.txt rounded_geometry.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-119
+          name: spatial-meridians-120
           path: |
-            ${{ runner.temp }}/round_clip.py
-            ${{ runner.temp }}/clip_trace.txt
+            ${{ runner.temp }}/cap_cut.py
+            ${{ runner.temp }}/cap_cut_trace.txt
             ${{ runner.temp }}/rounded_geometry.json
