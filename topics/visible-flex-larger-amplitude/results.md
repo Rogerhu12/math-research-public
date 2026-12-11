@@ -210,3 +210,5 @@
 - [R1707](results/R1707-a-nonrotational-polar-disk-entering-a-full-cone-with-independently-bendable-windows.md) constructs a regular nonrotational polar disk, a full flat cone and arbitrarily prescribed cylindrical bends in all its tangent windows. For three windows the cone width can approach .8 of the developed inner radius.
 
 - [R1709](results/R1709-three-moving-arms-of-a-polar-disk-with-a-common-metric-and-a-full-signed-tube.md) gives three moving arms on the true polar disk with initial diameter below 2.75, full registered motion above .645, image change above .16, signed tube through .285 and one exact metric for the whole clock. The slant cuts carry explicit two-jets.
+
+- [R1686](results/R1686-shorter-phase-intervals-and-two-label-support.md) treats clocks shorter than a quarter turn with a four-mark displacement witness and an obstruction from two marked geodesics and a full interval of available phases. See [measurements](notes/2026-12-11-r1686-short-clocks-and-pair-coverage.md).
