@@ -1,4 +1,4 @@
-name: Turn the two moving Hu caps at an actual elliptic displacement peak
+name: Fit the independently chosen macro mark and low latitude of the two Hu caps
 on:
   push:
     paths:
@@ -17,13 +17,14 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          ref: e1681384da7798eb717bee3cf275d764edf39692
+          ref: 91b0ad6bd303fdd17621b81782cf92cddf435026
           fetch-depth: 1
           filter: blob:none
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_turn_the_actual_elliptic_hu_displacement_peak_toward_the_normal_allowed_by_the_common_metric_and_both_rims.py
+            /topics/visible-flex-new-mechanism/scripts/r940_separate_the_macro_material_witness_from_the_low_collar_and_enforce_the_central_inball_on_the_two_hu_caps.py
             /topics/visible-flex-new-mechanism/scripts/r940_move_both_opposite_hu_caps_across_the_slab_and_test_a_common_rigid_motion_on_the_actual_material_marks.py
             /topics/visible-flex-new-mechanism/scripts/r940_install_the_actual_nonrigid_radial_velocity_of_complete_hu_latitudes_inside_the_two_moving_plate_sphere.py
             /topics/visible-flex-new-mechanism/scripts/r940_move_both_real_hu_inner_plates_across_three_complete_annuli_and_price_the_frozen_metric_area_and_total_mean_curvature.py
@@ -79,11 +80,11 @@ jobs:
       - name: Turn both actual plates while evaluating the full metric, focal ratios and normal feet
         run: |
           cd topics/visible-flex-new-mechanism/scripts
-          python r940_turn_the_actual_elliptic_hu_displacement_peak_toward_the_normal_allowed_by_the_common_metric_and_both_rims.py r940_install_the_actual_nonrigid_radial_velocity_of_complete_hu_latitudes_inside_the_two_moving_plate_sphere.py r940_continue_two_priceable_physical_angular_fields_to_finite_amplitude_on_the_closed_high_excess_hu_sphere.py r940_match_both_true_flat_angular_lines_across_the_large_excess_inner_lobe_and_the_retained_compact_core.py r940_integrate_one_radial_position_through_both_true_flat_ports_and_the_entire_closed_hu_cap.py r940_retain_the_inner_two_natural_lines_and_match_a_new_outer_high_curvature_lobe_of_the_closed_hu_sphere.py r940_continue_the_saved_finite_hu_world_on_a_new_outer_lobe_with_both_true_common_metric_windows.py r940_bind_both_independent_phases_of_an_attained_hu_cap_to_one_strictly_thick_closed_physical_motion.py r940_open_the_complete_chiral_circle_fields_of_the_attained_hu_world_and_its_full_registered_mean_tensor.py r940_reconstruct_nonplanar_hu_latitudes_by_their_exact_closed_normalized_tangent_field_and_arclength_density.py r940_couple_genuine_spatial_hu_latitude_fields_and_one_complete_radial_material_phase_on_each_disk.py r940_move_both_real_hu_inner_plates_across_three_complete_annuli_and_price_the_frozen_metric_area_and_total_mean_curvature.py "$GITHUB_WORKSPACE/data/parent" "$GITHUB_WORKSPACE/data/physical" "$GITHUB_WORKSPACE/data/radial" "$GITHUB_WORKSPACE/results"
+          python r940_separate_the_macro_material_witness_from_the_low_collar_and_enforce_the_central_inball_on_the_two_hu_caps.py r940_install_the_actual_nonrigid_radial_velocity_of_complete_hu_latitudes_inside_the_two_moving_plate_sphere.py r940_continue_two_priceable_physical_angular_fields_to_finite_amplitude_on_the_closed_high_excess_hu_sphere.py r940_match_both_true_flat_angular_lines_across_the_large_excess_inner_lobe_and_the_retained_compact_core.py r940_integrate_one_radial_position_through_both_true_flat_ports_and_the_entire_closed_hu_cap.py r940_retain_the_inner_two_natural_lines_and_match_a_new_outer_high_curvature_lobe_of_the_closed_hu_sphere.py r940_continue_the_saved_finite_hu_world_on_a_new_outer_lobe_with_both_true_common_metric_windows.py r940_bind_both_independent_phases_of_an_attained_hu_cap_to_one_strictly_thick_closed_physical_motion.py r940_open_the_complete_chiral_circle_fields_of_the_attained_hu_world_and_its_full_registered_mean_tensor.py r940_reconstruct_nonplanar_hu_latitudes_by_their_exact_closed_normalized_tangent_field_and_arclength_density.py r940_couple_genuine_spatial_hu_latitude_fields_and_one_complete_radial_material_phase_on_each_disk.py r940_move_both_real_hu_inner_plates_across_three_complete_annuli_and_price_the_frozen_metric_area_and_total_mean_curvature.py "$GITHUB_WORKSPACE/data/parent" "$GITHUB_WORKSPACE/data/physical" "$GITHUB_WORKSPACE/data/radial" "$GITHUB_WORKSPACE/results"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: normal-directed-hu-physical-caps-and-material-peaks-${{ github.run_id }}
+          name: separate-low-collar-and-macro-witness-of-the-two-hu-caps-${{ github.run_id }}
           path: results
           if-no-files-found: error
           retention-days: 30
