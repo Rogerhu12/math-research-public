@@ -473,3 +473,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1781. attains the full geometric targets on the closed four-turn family while keeping the belt and two curved polar disks isometric. The two connecting annuli still need a common metric.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1776. Developed a torsion-bearing physical waist on both sides and measured the failure of its four short outer connections.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1783. Four forward and reverse physical continuations preserved the angular metric and centrally joined waist jets on their sampled grids. The reconstructed radial and mixed rows still exceed tolerance.

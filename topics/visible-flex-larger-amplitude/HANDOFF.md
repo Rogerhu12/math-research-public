@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 5d6aee34f6d08942235b6cc098af59f1c0d89840
+Latest README comparison: 416e3c7b01029c11d5d4da3340af82303b185e59
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/c9f249d7af4b5cdd2e26f0c5fb1b0ff10b18ce3f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -49,3 +49,5 @@ Latest README comparison: 5d6aee34f6d08942235b6cc098af59f1c0d89840
 [R1781](results/R1781-smooth-geometric-caps-and-two-rigid-curved-polar-disks-on-the-four-turn-belt.md) closes R1777 to smooth embedded spheres with diameter below 9.97 initially, all-time reach above .998, material discrepancy above 2.04 and image discrepancy above .24. Both curved polar disks and the four-turn belt have exact first forms. Metrics on two intervening annuli remain open.
 
 [R1776](results/R1776-a-spatial-geodesic-waist-on-the-thick-endpoint-spheres.md) constructs two nonplanar waist motions for each certified sphere, with exact metric, curvature below 2.40 and positive weighted support on a fixed-width ribbon. Four full annular fits retain the hard waist but miss the meridional metric.
+
+[R1783](results/R1783-a-free-centrally-joined-waist-with-the-exact-angular-metric.md) frees the waist with reflection-equivariant arclength, directions and poses. Four physical continuations give angular Gram errors below 6.42e-13 on 16 final grids, with substantial mixed and radial errors.
