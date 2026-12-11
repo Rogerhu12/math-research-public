@@ -153,3 +153,24 @@ As an independent physical change, 25 reciprocal-radius coefficients and 84 posi
 [Complete tube, signed alignments, diameter tree and finite marked chains](https://github.com/Rogerhu12/math-research-public/actions/runs/48756754535/artifacts/16507202358). Archive SHA-256 f8ad767fe8779a4572ebc6fb0c4613f86fc81a4bce8f21d4727f83434b3dea90.
 
 [Changed physical arrays and the independently registered new path](https://github.com/Rogerhu12/math-research-public/actions/runs/48756754535/artifacts/16507871465). Archive SHA-256 01b7a432b1ae84636724163d286bfff596bede9b0b54a1b578be8da0c346ff30.
+
+## Nine positive Gauss mass continuations with freely chosen mark trajectories
+
+The two length obstructions and the four-label branched-cover obstruction concern specified labels on the previous balanced spheres. Starting from the actual 32+32 physical updates, this experiment changed both the surfaces and the trajectories. With the reciprocal radial function $U$, the donor is $V=1+\eta P_2(n_y)$ for \(\eta=0,-0.4,0.4\). Write \(w^2=U^2+|\nabla U|^2\) and \(A=\nabla^2U+U I\). We solved
+\[
+ P(U+\beta V)=P_*,\qquad
+ P(U)=\int_{S^2} U(\det A)_+ w^{-3}\,d\Omega .
+\]
+For each new shape we again used the scale and parallel displacement from the preceding area and integrated mean-curvature identities. The mass $P$ is unchanged by a regular oriented parallel surface with positive differential and positive scaling. All nine donor/target choices had roots at all 17 times. At the common target 13.984344539928305 the largest mass residual on the 112-node latitude rule was below \(8\times 10^{-10}\). The uncorrected range on the search rule had been 13.69170468 to 15.38965878. The root derivatives had strictly negative sampled ranges separately in each candidate.
+
+New material trajectories consist of a time-dependent spherical rotation and a spherical Möbius transformation. The actual candidates used terminal boost 0.45. Independent evaluation on 642 directions, with the two witness measures freely selected, gave the following numbers. Columns for the radius and diameter describe numerical checks.
+
+| \(\eta\) | initial diameter | terminal minus initial diameter | radius / initial diameter | two terminal marked RMS bounds | generalized metric eigenvalue range over 17 times |
+|---|---:|---:|---:|---|---|
+| −0.4 | 7.92939035 | .13222052 | .11951779 | 2.45990420, 3.25483001 | .07200688 to 12.21641194 |
+| 0 | 8.15789880 | .11757861 | .12176296 | 2.51096036, 3.43046810 | .06702726 to 14.75653833 |
+| +0.4 | 8.24106276 | .10872793 | .12409413 | 2.51730476, 3.47802772 | .06850634 to 15.69800420 |
+
+Each pair exceeds 0.3 times its own initial diameter. Every time and angular integration reported in this continuation is finite. A uniform root bracket, continuous geometric bounds and a common metric certificate remain open for these particular new shapes. The theorem above with radius .773 remains attached to its own earlier two-integral trajectory.
+
+Source `scripts/r940_change_the_gauss_mass_of_the_actual_equal_moment_spheres_and_release_the_mark_trajectories.py` and its three-integral configuration reproduce the run from the retained physical arrays. The external source member for subsequent continuation is `actual-three-integral-released-mark-sphere-0.npz` in run 48758895729, artifact 16510105209, ZIP SHA-256 `4db02ae3e5c47e5c04dd6e50e9a7f7818c966f713ab24332bd30212fc513864e`.

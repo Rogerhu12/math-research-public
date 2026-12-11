@@ -382,3 +382,5 @@
 - A 在 .github/workflows/ 增加 analytic-oval-orthogonal-transport.yml，用于检验共同形场和极点输运后的实际腰喷及完整谱。
 
 - [真光滑平行球上四标的全整数基能量门](results/R940-four-marked-values-on-a-closed-sphere-produce-an-unregistered-torus-period-bound-for-every-common-metric.md#the-four-label-obstruction-on-the-actual-smooth-equal-moment-spheres)。仅保0/3/4/9四个初半标就严格迫共同度量误>.2182999117；两整盘真法投影因子≤1.039364/1.036863。新物改U使正曲率质量可调并释放十标轨迹。
+
+- [新三积分九条闭球真延拓](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#nine-positive-gauss-mass-continuations-with-freely-chosen-mark-trajectories)。同改真实曲面与标径，17时同正曲率质量、面积、总均曲率的三个整球采样法管与两材签皆过；第一物全三Gram谱.0720至12.2165，需续改物。
