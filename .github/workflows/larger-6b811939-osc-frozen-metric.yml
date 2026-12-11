@@ -1,4 +1,4 @@
-name: Sharpen the limiting polar slope for the two true conormal comparisons
+name: Enclose the actual polar weak load for two selected material test fields
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -10,10 +10,8 @@ jobs:
   spherical:
     strategy:
       fail-fast: false
-      max-parallel: 4
       matrix:
         part: [30, 32]
-        region: [3]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -21,7 +19,6 @@ jobs:
       PHYSICAL_SHA: 7c1a6e89ea71e968785f77f6037b421e261f02ac978c691e7471488c80d1e390
       WORD: '0'
       SECTION: ${{ matrix.part }}
-      REGION: ${{ matrix.region }}
       PART: waist
       LAST_READ: 25312e49c69b02c046c18b6d880963ce55140d6f
       OPENBLAS_NUM_THREADS: '1'
@@ -145,296 +142,113 @@ jobs:
               Path('directed-rim.json').write_text(json.dumps(report))
           if __name__=='__main__':main()
           RIM
-          cat > strict_proof.py <<'PROOF'
-          """Directed subsolution checks in normalized polar material coordinates, including the pole sector."""
-          import os,json
+          cat > strict_flux.py <<'WEAK'
+          """Directed arclength integral of the selected physical cap traction with an exact conormal interval."""
+          import json,os
           from pathlib import Path
-          from fractions import Fraction as Q
-          from math import comb
-          import polar_barrier as geom
-          from directed_interior_ring import A,g,one,zero,sq,dot,cross,norm2
-          from directed_rim import exact,blend
+          from fractions import Fraction
+          from directed_rim import A,g,b,one,zero,sq,dot,minus,times,exact
           
-          def aq(q):return A(q.numerator)/A(q.denominator)
-          def coeffs(raw,degree,modes):
-              result={}
-              k=0
+          def radial_edge(raw,degree,modes):
+              coefficients=[Fraction.from_float(float.fromhex(v)) for v in raw]
+              sec=[];j=0
               for m in range(modes+1):
-                  for phase in range(2 if m else 1):
-                      for j in range(-1,degree):
-                          ck=Q.from_float(float.fromhex(raw[k]));k+=1
-                          if not ck:continue
-                          poly=[Q(1)]
-                          if j>=0:
-                              jac=[Q(0)]*(j+1)
-                              for h in range(j+1):
-                                  scale=comb(j,h)*comb(j+m,j-h)
-                                  for l in range(j-h+1):jac[h+l]+=scale*comb(j-h,l)*(-1)**(j-h-l)
-                              poly=[v-w for v,w in zip(jac+[0],[0]+jac)]
-                          for i,b in enumerate(poly):
-                              n=m+2*i
-                              # Raw normalized polar gradient and Euclidean Hessian in the moving radial frame.
-                              for row,fac,pwr in ((0,n,n-1),(1,m,n-1),(2,n*(n-1),n-2),(3,m*(n-1),n-2),(4,n-m*m,n-2)):
-                                  if not fac or not b:continue
-                                  ph=phase
-                                  if row in (1,3):
-                                      fac*=1 if phase else -1
-                                      ph=1-phase
-                                  tag=row,m,ph,pwr
-                                  result[tag]=result.get(tag,0)+ck*b*fac
-              return result
-          
-          def grouped(raw):
-              ans={}
-              for (i,m,p,k),v in raw.items():
-                  if v:ans.setdefault((i,m,p),{})[k]=aq(v)
-              return [(i,m,p,[item.get(k,zero) for k in range(max(item)+1)]) for (i,m,p),item in sorted(ans.items())]
-          def radial(groups,y,R):
-              out=[]
-              for i,m,p,coeff in groups:
-                  val=coeff[-1]
-                  for c in coeff[-2::-1]:val=val*y+c
-                  out.append((i,m,p,val/(R if i<2 else sq(R))))
-              return out
-          def fourier(weights,trigs):
-              z=[zero]*5
-              for i,m,p,w in weights:z[i]+=w*trigs[m][p]
-              return z
+                  for p in range(2 if m else 1):
+                      ar=coefficients[j:j+degree+1];j+=degree+1
+                      assert len(ar)==degree+1
+                      sec.append((m,p,ar[0],m*ar[0]-2*sum(ar[1:])))
+              assert j==len(coefficients)
+              def conv(v):return A(v.numerator)/A(v.denominator)
+              return [(m,p,conv(h),conv(hr)) for m,p,h,hr in sec]
           
           def main():
-              c=json.loads(Path('barrier-candidate.json').read_text());rows={i['index']:i for i in c['rows']}
-              part=int(os.environ['SECTION']);j=24+2*part
-              ra,rb=rows[j],rows[j+2];t0,t1=exact(ra['time']),exact(rb['time'])
-              a=coeffs(ra['controls'],c['degree'],c['modes']);b=coeffs(rb['controls'],c['degree'],c['modes'])
-              aa=grouped(a);diff=grouped({k:b.get(k,0)-a.get(k,0) for k in a.keys()|b.keys()})
-              dx=one/640;st=(one,zero,zero);states=[st]
-              for i in range(10240):
-                  st,_=g.march(*st,i*dx,dx);states.append(st)
-              R=one/states[2048][0]
-              minima=[A(20)]*5;leaves=0;bad=[];maxdepth=0
-              from functools import lru_cache
-              @lru_cache(None)
-              def trig(k,N):
-                  q=g.hull(2*A.pi()*k/N,2*A.pi()*(k+1)/N)
-                  return q,[(1,0)]+[((n*q).cos(),(n*q).sin()) for n in range(1,c['modes']+1)]
-              @lru_cache(None)
-              def tc(k,N):
-                  l=A(k)/N;r=A(k+1)/N;tp=t0+g.hull(l,r)*(t1-t0)
-                  return tp,(one-A(6)/25*tp*(one-tp)).sqrt(),g.hull(blend(l),blend(r))
-              def cover(pol):
-                  nonlocal minima,leaves,maxdepth
-                  y=pol[0]/R;L=radial(aa,y,R);dr=radial(diff,y,R)
-                  @lru_cache(None)
-                  def geometry(k,N):
-                      q,tr=trig(k,N);U,V,XX,XQ,QQ=geom.jets(pol,q);J=(XX,XQ,QQ)
-                      nn=[cross(u,v) for u,v in zip(U,V)];D=norm2(nn[0])
-                      E,F,G=norm2(U[0]),dot(U[0],V[0]),norm2(V[0])
-                      c0,c1=fourier(L,tr),fourier(dr,tr)
-                      return U,V,J,nn,D,E,F,G,c0,c1
-                  def around(k,N,h,nt,dep):
-                      nonlocal minima,leaves,maxdepth
-                      t,sd,step=tc(h,nt)
-                      U,V,J,nn,D,E,F,G,c0,c1=geometry(k,N);ok=False
-                      if D>0:
-                          pu,pv,*second=[l+step*r for l,r in zip(c0,c1)]
-                          UZ=(U[0][2]+t*(U[1][2]-U[0][2]))/sd+pu
-                          VZ=(V[0][2]+t*(V[1][2]-V[0][2]))/sd+pv
-                          form=[[dot(nn[i],s[i]) for s in J] for i in (0,1)]
-                          KD=(form[0][0]*form[0][2]-sq(form[0][1]))/D
-                          H=[]
-                          for f,s in enumerate(J):
-                              x,y=dot(s[0],U[0]),dot(s[0],V[0])
-                              r1=(G*x-F*y)/D;r2=(E*y-F*x)/D
-                              h0=nn[0][2]*form[0][f]/D;h1=nn[1][2]*form[1][f]/D
-                              H.append((h0+t*(h1-h0))/sd+second[f]-r1*pu-r2*pv)
-                          gap=one-(G*sq(UZ)-2*F*UZ*VZ+E*sq(VZ))/D
-                          hd=H[0]*H[2]-sq(H[1])
-                          if KD>0:
-                              vals=(hd/KD-gap,gap,-H[0],hd,KD/D)
-                              ok=all(v>0 for v in vals)
-                      if ok:
-                          leaves+=1;maxdepth=max(maxdepth,dep)
-                          minima=[min(k,g.lo(u)) for k,u in zip(minima,vals)];return True
-                      if dep>=12:return False
-                      if dep%3==2:
-                          return around(k,N,2*h,2*nt,dep+1) and around(k,N,2*h+1,2*nt,dep+1)
-                      return around(2*k,2*N,h,nt,dep+1) and around(2*k+1,2*N,h,nt,dep+1)
-                  return all(around(k,24,h,2,0) for k in range(24) for h in range(2))
-              # Group consecutive certified ODE steps. Recompute a finer radial enclosure when dependency spill is large.
-              def band(i,n):
-                  _,pol=geom.slab(states[i],i*dx,n*dx)
-                  if cover(pol):return
-                  if n>1:
-                      m=n//2;band(i,m);band(i+m,n-m)
-                  else:bad.append(i)
-              limits=(2048,2496,3200,4480,10240)
-              region=int(os.environ['REGION']);left,right=limits[region:region+2]
-              stride=(4,8,16,32)[region]
-              for i in range(left,right,stride):
-                  band(i,min(stride,right-i))
-                  if bad:break
-              if region==3 and not bad and not cover(geom.end_ray(states[-1])):bad.append('tail')
-              record=dict(phase_interval=[j,j+2],region=region,range=[left,right],leaves=leaves,depth=maxdepth,
-                          minima=list(map(str,minima)),unresolved=bad,passed=not bad)
-              print('DIRECTED_TRUE_CAP_SUBSOLUTION',json.dumps(record),flush=True)
-              Path('strict-proof.json').write_text(json.dumps(record))
+              index=int(os.environ['SECTION'])
+              row=next(r for r in json.loads(Path('flux-coefficients.json').read_text()) if r['index']==index)
+              field=next(r for r in json.loads(Path('signed-selected-fields.json').read_text()) if r['index']==index)
+              assert row['time']==field['time']
+              t=exact(row['time']);scale=(one-A(6)/25*t*(one-t)).sqrt();delta=exact(row['delta'])
+              C=radial_edge(row['centre'],row['degree'],row['modes'])
+              R=radial_edge(row['response'],row['degree'],row['modes'])
+              assert all(v[2]==0 for v in R)
+              weight=[exact(s) for s in field['coeff']]
+              # At x=16/5 all four radial Legendre factors have value one.
+              W={};j=0
+              for degree in range(4):
+                  for m in range(7):
+                      for phase in range(2 if m else 1):
+                          for axis in (0,1):
+                              key=m,phase,axis;W[key]=W.get(key,zero)+weight[j];j+=1
+              assert j==len(weight)
+              dx=one/640;state=(one,zero,zero)
+              for i in range(2048):state,_=g.march(*state,i*dx,dx)
+              data=b.field_at(state,A(16)/5);rx_over_R=-state[1]/state[0]
+              def box(q):
+                  h=b.harmonics(q)
+                  U,U1=b.point(data,h,1,0);V,V1=b.point(data,h,0,1)
+                  UV,_=b.point(data,h,1,1);VV,VV1=b.point(data,h,0,2)
+                  speed=b.length(V);T=times(1/speed,V);F=dot(U,V);G=sq(speed)
+                  nraw=minus(U,times(dot(U,T),T));nlen=b.length(nraw);n=times(1/nlen,nraw)
+                  kg=dot(VV,n)/G;dqv=dot(T,VV);dF=dot(UV,V)+dot(U,VV)
+                  zq=(V[2]+t*(V1[2]-V[2]))/scale
+                  zqq=(VV[2]+t*(VV1[2]-VV[2]))/scale
+                  zx=(U[2]+t*(U1[2]-U[2]))/scale;wr=zero
+                  trig=[(one,zero)]+[((k*q).cos(),(k*q).sin()) for k in range(1,11)]
+                  for (m,p,val,rad),(_,_,_,v) in zip(C,R):
+                      ca=trig[m][p];da=m*trig[m][1-p]*(1 if p else -1)
+                      zq+=val*da;zqq-=m*m*val*ca
+                      zx+=rx_over_R*rad*ca;wr+=rx_over_R*v*ca
+                  a=zq/speed;zz=(zqq-dqv*a)/G;Q=one-sq(a)
+                  bc=(zx-(F/G)*zq)/nlen;db=delta*wr/nlen
+                  B=bc+g.hull(-g.absolute(db),g.absolute(db))
+                  gap=Q-sq(B);gap0=Q-sq(bc)
+                  if not gap>0 or not gap0>0:return None
+                  u=v=up=vp=zero
+                  for (m,p,axis),c in W.items():
+                      val=c*trig[m][p];der=c*m*trig[m][1-p]*(1 if p else -1)
+                      if axis==0:u+=val;up+=der
+                      else:v+=val;vp+=der
+                  wn=nlen*u;wt=F/speed*u+speed*v
+                  wts=((dF/speed-F*dqv/G)*u+F/speed*up+dqv*v+speed*vp)/speed
+                  AC=(wn*zz-wt*kg*a)/Q.sqrt();BC=-wn*kg+wt*a*zz/Q
+                  eta=(bc/Q.sqrt()).asin()
+                  centre=(AC*Q.sqrt()/gap0.sqrt()+BC*bc/gap0.sqrt()+wts*eta)*speed
+                  sec=Q.sqrt()/gap.sqrt();tan=g.absolute(B)/gap.sqrt()
+                  detamax=g.absolute(db)/gap.sqrt()
+                  err=(g.absolute(AC)*sec*tan+g.absolute(BC)*sq(sec)+g.absolute(wts))*detamax*speed
+                  return centre,err,g.absolute(db),g.absolute(B),g.lo(gap)
+              records=[]
+              for N in (4096,16384,65536):
+                  base=bound=zero;maxdb=maxb=zero;mingap=one
+                  for j in range(N):
+                      q=g.hull(2*A.pi()*j/N,2*A.pi()*(j+1)/N)
+                      rec=box(q)
+                      if rec is None:raise ValueError(('enclosed vertical slope at rim',index,N,j))
+                      c,e,dv,bv,gp=rec;base+=c;bound+=e
+                      maxdb=max(maxdb,dv);maxb=max(maxb,bv);mingap=min(mingap,gp)
+                  base*=2*A.pi()/N;bound*=2*A.pi()/N
+                  out=dict(index=index,N=N,centre=str(base),max_error=str(g.hi(bound)),
+                           weak_interval=[str(g.lo(base)-g.hi(bound)),str(g.hi(base)+g.hi(bound))],
+                           conormal_half_width=str(maxdb),abs_conormal=str(maxb),rim_gradient_gap=str(mingap))
+                  records.append(out);print('DIRECTED_PHYSICAL_WEAK_LOAD',json.dumps(out),flush=True)
+                  Path('outgoing-integral.json').write_text(json.dumps(records))
           if __name__=='__main__':main()
-          PROOF
-          cat > verify_neumann.py <<'VERIFY'
-          """At fixed physical times, prove signs between material angles using the finite Fourier degree."""
-          import os,json,math
-          from pathlib import Path
-          from fractions import Fraction as Q
-          from functools import lru_cache
-          import strict_proof as h
-          from strict_proof import A,g,geom,one,zero,aq,coeffs,fourier,dot,cross,norm2,sq
-          
-          def grouped_exact(raw):
-              groups={}
-              for (i,m,p,k),v in raw.items():
-                  if v:groups.setdefault((i,m,p),{})[k]=v
-              return [(i,m,p,[vs.get(k,Q(0)) for k in range(max(vs)+1)]) for (i,m,p),vs in sorted(groups.items())]
-          
-          @lru_cache(None)
-          def mesh(N):
-              out=[]
-              for j in range(N):
-                  q=2*A.pi()*j/N
-                  co,si=q.cos(),q.sin()
-                  tr=[(one,zero),(co,si)]
-                  for m in range(2,11):
-                      a,b=tr[-1];tr.append((a*co-b*si,a*si+b*co))
-                  out.append((q,tr))
-              return out
-          
-          def main():
-              section=int(os.environ['SECTION']);region=int(os.environ['REGION'])
-              row=next(v for v in json.loads(Path('flux-coefficients.json').read_text()) if v['index']==section)
-              def exact(x):return Q.from_float(float.fromhex(x))
-              t=aq(exact(row['time']));den=(one-A(6)/25*t*(one-t)).sqrt()
-              d=exact(row['delta']);orig=coeffs(row['centre'],row['degree'],row['modes'])
-              resp=coeffs(row['response'],row['degree'],row['modes'])
-              complete=[]
-              for sign in (1,-1):
-                  raw={k:orig.get(k,0)+sign*d*resp.get(k,0) for k in orig.keys()|resp.keys()}
-                  complete.append(grouped_exact(raw))
-              @lru_cache(None)
-              def recentered(side,slot):
-                  shift=Q(2*slot+1,32);ans=[]
-                  for i,m,p,ps in complete[side]:
-                      cf=[sum((v*math.comb(k,j)*shift**(k-j) for k,v in enumerate(ps) if k>=j),Q(0)) for j in range(len(ps))]
-                      ans.append((i,m,p,list(map(aq,cf))))
-                  return aq(shift),ans
-              def radial(side,y,R):
-                  slot=min(15,max(0,int(float(y.mid())*16)));c,groups=recentered(side,slot);z=y-c
-                  out=[]
-                  for i,m,p,cf in groups:
-                      w=cf[-1]
-                      for v in cf[-2::-1]:w=w*z+v
-                      out.append((i,m,p,w/(R if i<2 else sq(R))))
-                  return out
-              dx=one/640;states=[(one,zero,zero)]
-              for i in range(10240):
-                  st,_=g.march(*states[-1],i*dx,dx);states.append(st)
-              R=one/states[2048][0];count=0;bad=[];mins=None
-              def signed_data(pol,N):
-                  coeff=[radial(i,pol[0]/R,R) for i in (0,1)]
-                  low=None;high=None
-                  for q,tr in mesh(N):
-                      U,V,XX,XQ,QQ=geom.jets(pol,q);J=(XX,XQ,QQ)
-                      nn=[cross(u,v) for u,v in zip(U,V)];D=norm2(nn[0])
-                      if not D>0:return None
-                      E,F,G=norm2(U[0]),dot(U[0],V[0]),norm2(V[0])
-                      form=[[dot(nn[i],s[i]) for s in J] for i in (0,1)]
-                      numK=form[0][0]*form[0][2]-sq(form[0][1])
-                      hu=[(nn[0][2]*aa+t*(nn[1][2]*bb-nn[0][2]*aa))/den for aa,bb in zip(*form)]
-                      gamma=[(G*dot(s[0],U[0])-F*dot(s[0],V[0]),E*dot(s[0],V[0])-F*dot(s[0],U[0])) for s in J]
-                      bu=(U[0][2]+t*(U[1][2]-U[0][2]))/den;bv=(V[0][2]+t*(V[1][2]-V[0][2]))/den
-                      fields=[]
-                      for side,cfs in enumerate(coeff):
-                          pu,pv,*second=fourier(cfs,tr);zu=bu+pu;zv=bv+pv
-                          gapnum=D-(G*sq(zu)-2*F*zu*zv+E*sq(zv))
-                          H=[x+D*y-gu*pu-gv*pv for x,y,(gu,gv) in zip(hu,second,gamma)]
-                          hd=H[0]*H[2]-sq(H[1]);raw=hd-numK*gapnum
-                          fields.extend((raw if side==0 else -raw,gapnum,-H[0],hd))
-                      if low is None:low=[g.lo(x) for x in fields];high=[g.hi(x) for x in fields]
-                      else:
-                          low=[min(a,g.lo(v)) for a,v in zip(low,fields)]
-                          high=[max(a,g.hi(v)) for a,v in zip(high,fields)]
-                  # For a trigonometric polynomial F of degree m, |F''|_inf <= m^2 |F-c|_inf.
-                  # Piecewise linear interpolation at N samples costs h^2/8 times this second derivative.
-                  degrees=(60,32,30,60)*2
-                  out=[]
-                  for a,b,m in zip(low,high,degrees):
-                      c=(a+b)/2;rad=(b-a)/2;loss=sq(A.pi()*m/N)/2
-                      out.append(c-rad/(one-loss))
-                  return out
-              def test(pol):
-                  nonlocal mins,count
-                  for nq in (256,):
-                      v=signed_data(pol,nq)
-                      if v is not None and all(x>0 for x in v):
-                          count+=1;mins=v if mins is None else [min(a,b) for a,b in zip(mins,v)]
-                          return True
-                  return False
-              def cover(st,x,width,depth):
-                  _,pol=geom.slab(st,x,width)
-                  if test(pol):return True
-                  if depth>=10:return False
-                  half=width/2;mid,_=g.march(*st,x,half)
-                  return cover(st,x,half,depth+1) and cover(mid,x+half,half,depth+1)
-              # Reuse the physical ODE state already obtained at x=16; cover only the remaining ray.
-              def end_ray_at(st,X):
-                  f,fp,I=st;t=X.tanh();whole=g.hull(t,one);ratio=fp/f
-                  pot=g.val(g.tabV,whole)
-                  # The Riccati equation u'=V-u^2 points inward at both dynamic limits.
-                  eps=one/(2**80);loV=pot.sqrt()
-                  ll=min(g.lo(ratio),g.lo(loV))-eps;uu=max(g.hi(ratio),g.hi(loV))+eps
-                  assert ratio>ll and ratio<uu and pot>ll**2 and pot<uu**2
-                  mp=g.absolute(g.B*g.val(g.table(g.deriv(g.phi)),whole))
-                  mv=g.absolute(g.val(g.table(g.deriv(geom.Vpoly)),whole))
-                  tau=(-2*X).exp()
-                  err=2*((g.absolute(ratio-g.B)+mv*tau)/(ll+g.B)+mp*tau)
-                  coeff=g.h_at(X,t)*sq(f)*g.hull(-err,err).exp()
-                  return g.polar_data(g.hull(zero,g.hi(1/f)),coeff,
-                                      g.hull(g.lo(g.L*I),g.hi(g.L*(I+1/(2*ll*sq(f))))),
-                                      whole,g.hull(ll,uu))
-              a=20480;b=a;st=states[-1]
-              for j in range(10240,a):st,_=g.march(*st,j*dx,dx)
-              diagnostics=[]
-              while b<30720:
-                  if b%640==0:
-                      ray=end_ray_at(st,b*dx)
-                      if test(ray):break
-                      lower=signed_data(ray,512)
-                      diagnostics.append([b,None if lower is None else list(map(str,lower))])
-                      if lower is not None and all(v>0 for v in lower):
-                          count+=1;mins=lower if mins is None else [min(a,k) for a,k in zip(mins,lower)];break
-                  if not cover(st,b*dx,16*dx,0):
-                      bad.append(b);break
-                  for j in range(16):
-                      st,_=g.march(*st,(b+j)*dx,dx)
-                  b+=16
-              else:
-                  if not test(end_ray_at(st,b*dx)):bad.append('ray beyond x=48')
-              out=dict(index=section,region=region,covered=[a,b],diagnostics=diagnostics,confirmed_radial_cells=count,
-                       lower_bounds=None if mins is None else list(map(str,mins)),unresolved=bad,passed=not bad)
-              print('DIRECTED_CONORMAL_SANDWICH',json.dumps(out),flush=True)
-              Path('neumann-check.json').write_text(json.dumps(out))
-          if __name__=='__main__':main()
-          VERIFY
-          python -m py_compile directed_rim.py strict_proof.py polar_barrier.py
+          WEAK
+          python -m py_compile directed_rim.py strict_flux.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3
-      - name: Restore the checked physical trial coefficients
+      - name: Restore both signed comparison and test field arrays
         run: |
-          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16577930847/zip > source-physical.zip
-          echo '08d069af1b7b60e080d10849f6e8f485e3c7a71b5b5cc70f19b8971bd4ad7dbc  source-physical.zip' | sha256sum -c -
-          unzip -p source-physical.zip flux-coefficients.json > flux-coefficients.json
-      - name: Certify both signs throughout the material disk
+          set -euo pipefail
+          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16577930847/zip > comparison.zip
+          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16578113259/zip > tests.zip
+          echo '08d069af1b7b60e080d10849f6e8f485e3c7a71b5b5cc70f19b8971bd4ad7dbc  comparison.zip' | sha256sum -c -
+          echo 'ecb8d4837eea55264b777d2a99e489d6b65beefa8af626c30eb30a8258de5cc5  tests.zip' | sha256sum -c -
+          unzip -p comparison.zip flux-coefficients.json > flux-coefficients.json
+          unzip -p tests.zip signed-selected-fields.json > signed-selected-fields.json
+      - name: Directed full-circle integration on the actual metric
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(['python','-u','verify_neumann.py'])
+          p=subprocess.Popen(['python','-u','strict_flux.py'])
           while True:
               try: rc=p.wait(timeout=3000);break
               except subprocess.TimeoutExpired: subprocess.run(['python','read_rules.py'],check=True)
@@ -443,6 +257,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sharp-two-sided-polar-ray-${{ matrix.part }}-${{ matrix.region }}
-          path: neumann-check.json
+          name: exact-physical-weak-integral-${{ matrix.part }}
+          path: outgoing-integral.json
           retention-days: 30
