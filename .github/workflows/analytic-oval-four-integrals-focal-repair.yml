@@ -60,11 +60,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16502447249/zip" > parent.zip
-          echo 'dae3b03ff53e9a6f985be84b916b44c7e89fc1edcf84bf98588cd8bc265f0260  parent.zip' | sha256sum -c -
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16503360048/zip" > parent.zip
+          echo 'd7c241166f0884d09bcf64ef2593d8007a17589ca9c371b99811d14970bae23b  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'four-angle-1.npz' > 'annulus/four-angle-1.npz'
-          echo 'a3296887fc5b65d5e247171a7d069aea0df1fedcc0dca52538ebf3947c70ca8d  annulus/four-angle-1.npz' | sha256sum -c -
+          unzip -p parent.zip 'four-geometry-1.npz' > 'annulus/four-geometry-1.npz'
+          echo '0f78229c1fdc0d1eca613a95a952d71a42bf3892b3cb64a92c5a925cf4b06173  annulus/four-geometry-1.npz' | sha256sum -c -
       - name: Refine the physical focal guards on the same four integral branch
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_correct_the_focal_extrema_of_the_returned_four_integral_caps_and_preserve_both_true_mirror_lengths.py' 'topics/visible-flex-new-mechanism/computations/20261211-physical-focal-correction-with-four-frozen-integrals.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
