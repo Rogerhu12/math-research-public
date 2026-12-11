@@ -127,3 +127,5 @@
 - [R1980](results/R1980-a-curvature-interval-along-each-conjugate-ray-of-the-balanced-shoulder.md) Exactly transports a prescribed principal-curvature interval to the waist; the affine angular-row direction passes its sampled test with the actual waist at 49 phases.
 
 - [R1984](results/R1984-the-physical-angular-differential-and-two-exact-shoulder-metric-residuals.md) Two physical scalar residuals have exactly the shoulder isometry zero set. Independent 17/25-phase evaluations of the previous full-vector fits reach .75640/.50278 relative Gram error.
+
+- [R1988](results/R1988-an-endpoint-regular-codazzi-test-for-the-affine-balanced-shoulder-direction.md) A linear scalar ray equation and its angular derivative give the whole remaining Codazzi defect on the curvature-compatible affine direction, regular through both phase endpoints.
