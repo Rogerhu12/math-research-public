@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1930（A fixed Galois trace test from all ordinary and supersingular points）**。固定 q，把真实邻点正号 Kummer 类送入奇中心角矩阵，得到固定曲线上的一阶表示。若原 Selmer 维至少三，则其紧支撑一次上同调在每个指定反射元的迹的一阶项在完整中心环上为零。普通项按 π 所在阶合并，给出 q 射影阶含 p 时也成立的 Kummer 抵消。任一非零元足以证通常 p 主部为零。 对每个充分大 p 及随后所有充分大辅助 q，证明几何 Kummer 满像。[完整证明](results/R1930-a-fixed-galois-trace-test-from-all-ordinary-and-supersingular-points.md)。
+
 - **R1929（A degree-$b$ marked-torsor isogeny and the finite norm-one evaluation of every strict Selmer row）**。对每个原严格 Selmer 类（包括有非零 Sha 像者），在其真正的 b-覆盖上用次数 b 的标记除子和模 b 乘积角色构造精确的半阿贝尔同源核。反射位全部 b 个范一坐标之积给原二阶杯，研究素幂无损；标记可取单个全实对称群域。[完整证明](results/R1929-a-degree-b-marked-torsor-isogeny-and-the-finite-norm-one-evaluation-of-every-strict-selmer-row.md)。
 
 - **R1928（Primitive auxiliary characters at several distinct ordinary study primes without a prior native jet evaluation）**。在满足实类数条件的普通不规则素数，直接用原有极函数证明未扭反向测度的μ为零；真实辅助Euler位移给同一辅助理想上的多研究素正密度结论。37和103无条件适用，保留其原未扭导数的未知值。[完整证明](results/R1928-primitive-auxiliary-characters-at-several-distinct-ordinary-study-primes-without-a-prior-native-jet-evaluation.md)。

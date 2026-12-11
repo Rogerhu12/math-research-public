@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b06ce1a95283ec69c2adcfe329b357da4f3b6081
+最近读过的提交：12d36a89cbbe90a264056a920440fa0645408f38
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,14 +19,6 @@
 
 ## 新增数学结论
 
-### R1925：Simultaneous transcendence under finite translations of all even inert logarithm sets
-
-对每个充分大的两型研究素数，任意有限偶数个惯性对数的两条对角剩余级数，连同任意野平移，所有非平凡有限线性组合都超越。包括有理生成元及空集。证明用分裂树的分支和实际系数块的指数增长。[完整证明](results/R1925-simultaneous-transcendence-under-finite-translations-of-all-even-inert-logarithm-sets.md)。
-
-### R1926：The center-valued ramified trace and simultaneous nonvanishing on every local residue field
-
-在 m 固定时，只变同范数的非劈根 ξ。全部奇中心实际标量试验等价于一个保留幂零元的 A 值迹，A 为非劈 torus 群环中 Frobenius 不变、−1 奇部。借共轭导子与 Brauer 投影求出精确角变化。乘在 Hecke 矩阵前的读数矩阵在 A 每个残余点都至少有活跃旧标架数那么大的秩，最终矩阵迹仍需证非零。[完整证明](results/R1926-the-center-valued-ramified-trace-and-simultaneous-nonvanishing-on-every-local-residue-field.md)。
-
 ### R1927：One infinite sequence with every even reference moment primitive and arbitrary Selmer rows
 
 固定任一充分大惯性研究素数，存在无穷辅助素数序列，任意非空有限偶子集的真实参考混合矩同时都是单位。深度下界及原曲线整个剩余 Selmer 群上的局部行均可逐步指定。[完整证明](results/R1927-one-infinite-sequence-with-every-even-reference-moment-primitive-and-arbitrary-selmer-rows.md)。
@@ -38,3 +30,7 @@
 ### R1929：A degree-$b$ marked-torsor isogeny and the finite norm-one evaluation of every strict Selmer row
 
 对每个原严格 Selmer 类（包括有非零 Sha 像者），在其真正的 b-覆盖上用次数 b 的标记除子和模 b 乘积角色构造精确的半阿贝尔同源核。反射位全部 b 个范一坐标之积给原二阶杯，研究素幂无损；标记可取单个全实对称群域。[完整证明](results/R1929-a-degree-b-marked-torsor-isogeny-and-the-finite-norm-one-evaluation-of-every-strict-selmer-row.md)。
+
+### R1930：A fixed Galois trace test from all ordinary and supersingular points
+
+固定 q，把真实邻点正号 Kummer 类送入奇中心角矩阵，得到固定曲线上的一阶表示。若原 Selmer 维至少三，则其紧支撑一次上同调在每个指定反射元的迹的一阶项在完整中心环上为零。普通项按 π 所在阶合并，给出 q 射影阶含 p 时也成立的 Kummer 抵消。任一非零元足以证通常 p 主部为零。 对每个充分大 p 及随后所有充分大辅助 q，证明几何 Kummer 满像。[完整证明](results/R1930-a-fixed-galois-trace-test-from-all-ordinary-and-supersingular-points.md)。
