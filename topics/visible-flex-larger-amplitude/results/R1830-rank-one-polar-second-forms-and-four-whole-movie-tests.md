@@ -185,7 +185,7 @@ The stronger polar coefficients are also unsuccessful. In particular, the half-t
 
 The native run is [48715948750](https://github.com/Rogerhu12/math-research-public/actions/runs/48715948750). The exact source SHA256 is 16247c71a99ed36c87290b6a7778132aa6b8e49069945bb21a56ba70722ffc4a. The source is [r1830-rank-one-polar-film.py](../scripts/r1830-rank-one-polar-film.py).
 
-The four native artifacts are named larger-rank-one-polar-film-WORD-48715948750. Each contains source.py and the untracked complete state rank-one-polar-film.npz.
+The four native artifacts are named larger-rank-one-moving-poles-WORD-48715948750. Each contains source.py and the untracked complete state rank-one-polar-film.npz.
 
 | Word | State bytes | State SHA256 |
 |---|---|---|
