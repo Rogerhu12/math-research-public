@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：78c95361a104824a862f6067b380b600e5698519
+最近读过的提交：9d2727c2ad6477a802670add69e2ad68ec13a0cc
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -20,10 +20,6 @@
 
 ## 新增数学结论
 
-### R2012：A split auxiliary determinant and the integral quotient in one free companion module
-
-取 $K$ 裂 $s$ 满足 $\mathrm{Fr}_{\mathfrak s}|A[p]=1$ 且旧三次特征非平凡。两处互反给原 $B$ 纯导数 $u_s=6d_s\overline{\xi c_p}\Delta_s$。交换源在同一 $B$、同一完整 $p$ 次幂环类子域 $L_s$ 上产生整自由 $\mathcal R[G]$ 生成元 $U′$，且 $\Sha(B/L_s)[p]=0$。原点 $U=\Theta_s U′$ 的增强一次系数为 $-2d_s\overline{\xi c_p}\Delta_s$。非零行列式可无限实现，仍需商系数非零。[完整证明](results/R2012-a-split-auxiliary-determinant-and-the-integral-quotient-in-one-free-companion-module.md)。
-
 ### R2013：The complete native Gram at every multiple and the digital unit locus of the original CM projection
 
 在每个充分大惯素数 p，对所有 d 精确算出原四变量 Gram 在 n=d(p+1) 的整归一模 p；其单位条件是 d+(pd+1) 在 p 进制无进位。无进位族上扣净实际分母得到原单一 CM 投影的原点导数读数与全深斜率，不能单凭异素位同余排除研究素数的二次整除。[完整证明](results/R2013-the-complete-native-gram-at-every-weight-and-the-digital-unit-locus-of-the-original-projection.md)。
@@ -31,3 +27,7 @@
 ### R2014：The absolute lattice indices of the single theta class and the original elliptic units in the high anticyclotomic Mordell–Weil lines
 
 在原惯性反分圆塔的高秩一层，原椭圆单位与整除所得单 theta 点在饱和 Mordell–Weil 格内的绝对指数分别为 λ_B+t 与 λ_H+t，且严格对偶的有限 p 挠恰为 κ[[T]]/(T^t)。[完整证明](results/R2014-the-absolute-lattice-indices-of-the-single-theta-class-and-the-original-elliptic-units-in-the-high-anticyclotomic-mordell-weil-lines.md)。
+
+### R2015：The actual theta coordinate over a rational deformation and the integral trace kernels over the reflection fields
+
+原物理商 F=D_C/D_B 在真有理参数 Z 上整降，局部化为 F 的全局类可在 Q 上取整。高阶专化落入反射固定域迹核阿贝尔簇的整有理点格，这些簇在 K 上单且维数随层增大。[完整证明](results/R2015-the-actual-theta-coordinate-over-a-rational-deformation-and-the-integral-trace-kernels-over-the-reflection-fields.md)。
