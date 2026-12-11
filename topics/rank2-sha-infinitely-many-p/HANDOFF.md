@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：77feb29664d54563833855bc5a84c1d169973905
+最近读过的提交：b5a6602bb5f73320e34fe205d1dcfdaea1231033
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -24,10 +24,6 @@
 
 ## 新增数学结论
 
-### R1826：Linear independence of all fixed ring class fibers at every sufficiently deep primitive character
-
-固定低层的各整纤维在任一充分深本原角色上的加权和，对任意预先固定有限域线性无关。仍需控制平凡频率。[完整证明](results/R1826-linear-independence-of-all-fixed-ring-class-fibers-at-every-sufficiently-deep-primitive-character.md)。
-
 ### R1827：Two vanishing moments for every ring class character of order p without tame acyclicity
 
 对任意类数和所有与原水平互素的导子，正号剩余维数至少三迫使全部 p 阶环类角色的两枚原矩消失，去掉驯局部无同调限制。[完整证明](results/R1827-two-vanishing-moments-for-every-ring-class-character-of-order-p-without-tame-acyclicity.md)。
@@ -39,3 +35,7 @@
 ### R1829：The nonsplit quotient of the finite Weil weights and the identically zero split summand
 
 分裂壳的全和抵消，非分裂简单商为奇一元 Weil 表示。每个非分裂壳能保留非零的单点权。[完整证明](results/R1829-the-nonsplit-quotient-of-the-finite-weil-weights-and-the-identically-zero-split-summand.md)。
+
+### R1830：The companion inert lattice and the integral of the whole weighted theta series
+
+两张互补格的 U_p 互换各带一个 p，原正号剩余维数至少三时每个系数的赋值至少为指标的赋值加一。[完整证明](results/R1830-the-companion-inert-lattice-and-the-integral-of-the-whole-weighted-theta-series.md)。
