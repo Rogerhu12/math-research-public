@@ -88,6 +88,8 @@
 
 [实物盘内矩及双通量](notes/R940-moving-the-four-integral-physical-disks-by-the-interior-harmonic-area-moments-and-comparing-both-fluxes.md) 58步非径矩峰.03052→.01787，但焦1.07218，能量恶化。改径向细分及九钟。
 
+[同一开扇区的全切图触界](results/R940-all-tangent-graphs-at-the-pole-must-saturate-the-same-open-sector-if-the-physical-disk-defect-is-positive.md) 无需极点二阶可微。在半转极小和许可局部替换下，正缺陷迫所有二次放大极限在同一开扇区几乎处处Hessian满界。排除这种集中及C²提升尚欠。 保角三轮改形物93步九时谱.049946，焦1.041725，同半径下限.043810。
+
 ## B global：有向大幅变腰与两帽的全局延拓
 
 [固定连续热正帽](results/R940-one-explicit-continuum-thermal-cap-matches-the-entire-chiral-parabolic-rim-and-has-a-directed-complete-rolling-radius.md)：真T=2⁻²⁸、边温I(y/.8;8,8)、抛物δ=2⁻¹¹⁰，同一全盘真半径>.2960258709、中心半径<1.409550281、r=.286时P余>.00004752760。原物细网全谱[.20170,3.58379]，共同g未付；独立升台+28物控的.97267有限焦不迁管。
