@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a486c73af74d8c436b09232f2b9c37e0f4848d7f
+最近读过的提交：6194d7947273dc240cbf799e54555cfc2c3af099
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -24,10 +24,6 @@
 
 ## 新增数学结论
 
-### R2107：Linear shell length at every precision for the original ordinary derivative and one global product
-
-将原普通一导模 $p^h$ 压到固定整数表前 $O(ph)$ 个壳的全局范数一积。两端插值使极深只随 $h$ 线性增长，$X_0$ 的有理迹和单尖点微分基给出真实对数系数，乘法 $[\#B(\mathbf F_{p^2})]$ 把全部额外残数移到与原极互斥的扭点纤维。未取模的有理权重和共同分母对数一致为 $O(p^5h)$。[完整证明](results/R2107-linear-shell-length-at-every-precision-for-the-original-ordinary-derivative-and-one-global-product.md)。
-
 ### R2110：The exact original primary length in the moving eigencharacter on one fixed curve
 
 在固定 C=E_{1/225} 的全部角射线域上，真正 ω、γ=a 特征子群长度精确等于 2m+length Sha(E225)[p^m]−2(b_m−d_m)_+，普通 b_m=m、惯性 b_m=⌊m/2⌋。惯性两条局部线的整交在全群环上给 P、Q 两理想，特化保留两处 p 幂；任一步实际增长减去强制增长即上界原通常可除余秩，深层达到等号。[完整证明](results/R2110-the-exact-original-primary-length-in-the-moving-eigencharacter-on-one-fixed-curve.md)。
@@ -35,3 +31,7 @@
 ### R2111：An exact local reciprocity law at every depth for the first auxiliary derivative of the physical ratio of the two rank-two sections
 
 以原两秩二截面之比的六次特征单位构成真环类首导数；其研究 p 处与补偿权的 Beilinson 行之和严格等于 −3 倍的旧单位幂剩余乘原扩张非对角 Frobenius，适用全部 p^h。全局域交检验表明即便预设全部有限层椭圆 Selmer 值，此配对仍可为单位。[完整证明](results/R2111-an-exact-local-reciprocity-law-for-the-first-auxiliary-derivative-of-the-physical-ratio-of-two-rank-two-sections.md)。
+
+### R2112：A single residue class of the ordinary table at every precision and a common row on bounded weights
+
+同一整行在任意单个 $b\bmod\pi$ 非零余类上读出同一真实一导 $\Lambda_p^*\bmod p^h$，可分别任选每类代表。Hasse 根盖分开所有驯角，另以极阶 $r(p+1)$ 的 Artin–Schreier 方程分开原始权导数中的 $\log A$ 校正。前 $O(p^3h)$ 个系数即足，实际输入层 $Np$、权最多 $2h+2$，首位只读一个余类的加法进位。[完整证明](results/R2112-a-single-residue-class-of-the-ordinary-table-at-every-precision-and-a-common-row-on-bounded-weights.md)。
