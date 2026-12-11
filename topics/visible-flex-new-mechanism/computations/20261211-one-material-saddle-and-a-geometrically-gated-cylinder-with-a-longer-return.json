@@ -1,0 +1,51 @@
+{
+  "base_file": "20261210-two-moving-planar-rim-arcs-and-a-second-signed-exterior-disk.json",
+  "base_git_object": "62ef8ffc8c1e4da184cae0edb77d2e736c614d9b",
+  "base_polygon": "two_rigid_arcs",
+  "overrides": {
+    "r": 0.9,
+    "core_ball_center_left_frame": [
+      0.67,
+      0,
+      0.91
+    ],
+    "core_ball_radius": 3.52,
+    "mixed_lambda": 0.0001,
+    "right_extension": 2.065,
+    "kernel_left_extension": -2.808,
+    "min_core_cross": 0.0008,
+    "rolling_background": {
+      "left": [
+        -6.688,
+        -6.693
+      ],
+      "right": [
+        5.945,
+        5.95
+      ],
+      "corner": [
+        0.00008,
+        0.00008
+      ],
+      "min_exterior_period": 15.325
+    },
+    "winding_floor": 15.325,
+    "target_reach": 0.885,
+    "lateral_planes": {
+      "slope": 4,
+      "gate_X": -2.795,
+      "width": 0.24
+    },
+    "rotating_saddle": {
+      "radius": 4.285,
+      "radial_halfwidth": 0.025,
+      "angle_low": -0.924,
+      "angle_high": 0.064,
+      "inner_material_radius": 3.66,
+      "plateau_low": -0.92,
+      "plateau_high": 0.06,
+      "height": 3.725290298461914e-9
+    }
+  }
+}
+

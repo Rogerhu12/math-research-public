@@ -378,3 +378,5 @@
 - R940 已证明 [扫端曲率级数](results/R940-an-end-of-a-turn-sweeping-a-seam-kills-the-curvature-series-in-a-class-of-radial-extensions.md) 在单侧光滑展开及母线向导数C²匹配类，扫动弯端使公共K沿该段横向全阶消失；不推及一般C²。
 - R940 已证明 [局部共同负K](results/R940-one-analytic-negative-metric-continues-both-signed-cylindrical-data-and-a-straight-gap-over-a-finite-rectangle.md) g=dx²+(1+x²y₊⁴)dy² 可接平口和两号恒斜真弯；给出收敛半径及局部.92球，尚未拼移动弯端。
 - R940 已证明 [有限相真负领](results/R940-a-single-analytic-negative-metric-continues-every-open-turn-and-flat-gap-with-matching-third-normal-traces.md) 沿平口切向解解析高斯相容式，在任意有限相的开弯和开隙同一负K延展，切点高度为零；不能外推到扫过区的全时正高度。
+
+- [双鞍长返回闭球的法管、两签与固定材标距离障碍](results/R940-two-moving-transverse-saddles-on-a-long-return-have-a-complete-thick-closed-world-and-a-strict-material-distance-obstruction.md)。全时法管半径至少 .881，固定水平回带对应的共同度量误差超过 .7511。

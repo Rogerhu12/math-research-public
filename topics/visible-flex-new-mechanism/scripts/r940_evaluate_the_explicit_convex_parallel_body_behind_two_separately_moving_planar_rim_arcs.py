@@ -22,7 +22,7 @@ class ClosedCarrier:
     def __init__(self,waist,pg,phase_fraction=0.):
         self.boundary=Boundary(waist,pg);self.g=self.boundary.curve
         self.r=pg['r'];self.O=np.asarray(pg['core_ball_center_left_frame']);self.S=pg['core_ball_radius']
-        self.lo=-pg['l']-.81;self.hi=pg['l']+pg['right_extension'];self.L=self.hi-self.lo
+        self.clip=pg.get('lateral_planes');self.lo=-pg['l']-.81;self.hi=pg['l']+pg['right_extension'];self.L=self.hi-self.lo
         self.dr=.025;self.dl=.08;self.nu=.00006
         if 'rolling_background' in pg:
             spec=pg['rolling_background']
@@ -67,7 +67,7 @@ class ClosedCarrier:
             k=np.where(keep,bend,k)
         return Y,T,k
 
-    def section(self,v):
+    def section(self,v,parameter=False):
         a=np.arctan2(v[...,1],v[...,0]);a=self.phi[0]+np.remainder(a-self.phi[0],2*np.pi)
         j=np.clip(np.searchsorted(self.phi,a,side='right')-1,0,len(self.nodes)-2)
         lo=self.nodes[j];hi=self.nodes[j+1]
@@ -76,12 +76,14 @@ class ClosedCarrier:
             mid=(lo+hi)/2
             f=cp(self.contour(mid)[0]-self.C,E)
             lo=np.where(f>=0,mid,lo);hi=np.where(f>=0,hi,mid)
+        if parameter:return (lo+hi)/2
         Y,T,k=self.contour((lo+hi)/2);N=np.stack([T[...,1],-T[...,0]],axis=-1)
         length=dot(Y-self.C,N)
         assert np.all(length>0)
         return Y,k,N/length[...,None],length
 
-    def ray(self,v):
+    def ray(self,v,differential=False,parallel=None):
+        amount=self.r if parallel is None else float(parallel)
         v=np.asarray(v,dtype=float);v=v/np.linalg.norm(v,axis=-1)[...,None]
         vx=v[...,[0,2]]
         Y,k,J,b=self.section(vx)
@@ -94,14 +96,22 @@ class ClosedCarrier:
             Q=c+times(t,v);B=(dot(Q,Q)-self.S**2)/(2*self.S)
             z=(A-B+self.nu)/(2*self.nu)
             return A,B,z,Q,u
+        def clips(Q):
+            if self.clip is None:return
+            k=self.clip['slope'];gate=self.clip['gate_X'];width=self.clip['width'];fac=np.hypot(1.,k)
+            for sign in (-1.,1.):
+                n=np.array([-k,sign,0.])/fac
+                yield dot(self.O+Q,n)+(k*gate-width)/fac,n
         for _ in range(48):
             t=(lo+hi)/2;A,B,z,Q,u=values(t)
-            positive=B+2*self.nu*primitive(z)>0
+            level=B+2*self.nu*primitive(z)
+            for cut,n in clips(Q):level=cut+2*self.nu*primitive((level-cut+self.nu)/(2*self.nu))
+            positive=level>0
             hi=np.where(positive,t,hi);lo=np.where(positive,lo,t)
         t=(lo+hi)/2;A,B,z,Q,u=values(t)
         wc=step(z);ws=1-wc;gA=times(step(u),v3);gB=Q/self.S
         grad=times(wc,gA)+times(ws,gB);glen=np.linalg.norm(grad,axis=-1);N=grad/glen[...,None]
-        X=self.O+Q+self.r*N
+        X=self.O+Q+amount*N
         # Plane Hessian of the radial gauge at gamma*(Y-C), lifted to R^3.
         Id=np.eye(2);K=Id-(Y-self.C)[...,None]*J[...,None,:]
         cover=rate*t
@@ -114,9 +124,20 @@ class ClosedCarrier:
         HA=step(u)[...,None,None]*HA+4*smooth(u)[...,None,None]*(v3[...,None]*v3[...,None,:])
         dif=gA-gB
         H=wc[...,None,None]*HA+ws[...,None,None]*np.eye(3)/self.S+smooth(z)[...,None,None]*(dif[...,None]*dif[...,None,:])/(2*self.nu)
+        level=B+2*self.nu*primitive(z)
+        for cut,cn in clips(Q):
+            zz=(level-cut+self.nu)/(2*self.nu);ww=step(zz);dif=grad-cn
+            H=ww[...,None,None]*H+smooth(zz)[...,None,None]*(dif[...,None]*dif[...,None,:])/(2*self.nu)
+            grad=times(ww,grad)+times(1-ww,cn);level=cut+2*self.nu*primitive(zz)
+        glen=np.linalg.norm(grad,axis=-1);N=grad/glen[...,None];X=self.O+Q+amount*N
         proj=np.eye(3)-N[...,None]*N[...,None,:]
         eig=np.linalg.eigvalsh(proj@H@proj/glen[...,None,None])[...,-2:]
-        eig=eig/(1+self.r*eig)
+        eig=eig/(1+amount*eig)
+        if differential:
+            shape=(proj@H@proj)/glen[...,None,None]
+            kernel=t[...,None,None]*(np.eye(3)-v[...,None]*N[...,None,:]/dot(v,N)[...,None,None])
+            DX=(np.eye(3)+amount*shape)@kernel@(np.eye(3)-v[...,None]*v[...,None,:])
+            return X,N,eig,DX
         return X,N,eig
 
 if __name__=='__main__':

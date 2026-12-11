@@ -78,7 +78,7 @@ def moving_return(d,pg):
     return dict(period_lower=str(floor),corner_radii=str(mx))
 
 def windings(d,pg):
-    ph=d.ph;slabs=24;P0=ar('15.13');gap=ar('.52')
+    ph=d.ph;slabs=24;P0=ar(pg.get('winding_floor','15.13'));gap=ar('.52')
     angles=[((ph*(2*i+1)/(2*slabs)).sin(),(ph*(2*i+1)/(2*slabs)).cos()) for i in range(slabs)]
     dh=ph/(2*slabs)
     def ranges(pt):
@@ -109,8 +109,15 @@ def windings(d,pg):
             for f,s in [('.672','-.01'),('.684','-.01'),('.684','.16'),('.672','.16')]]
     for C in (square,finger):
         cells.extend(cell([C[0],C[i],C[i+1]]) for i in range(1,len(C)-1))
-    assert max(norm(x) for z in cells for x in z['v'])<ar('4.25')
-    E=ar('8.5');delta=ar('.0120011');slope=ar('.00046')
+    if 'rotating_saddle' in pg:
+        a=pg['rotating_saddle'];ri=ar(a['inner_material_radius']);ro=ar(a['radius'])+ar(a['radial_halfwidth']);sl=ar(a['angle_low']);sh=ar(a['angle_high'])
+        for j in range(64):
+            lo=sl+(sh-sl)*j/64;hi=sl+(sh-sl)*(j+1)/64;outer=ro/((hi-lo)/2).cos()
+            v=[[-q*t.cos(),-q*t.sin()] for q,t in ((ri,lo),(outer,lo),(outer,hi),(ri,hi))]
+            cells.extend([cell(v[:3]),cell([v[0],v[2],v[3]])])
+    E=ar('8.66') if 'rotating_saddle' in pg else ar('8.5')
+    assert max(norm(x) for z in cells for x in z['v'])<E/2
+    delta=ar('.0120011');slope=ar('.00046')
     assert ((E+2*delta)/(1-slope))**2-E**2<gap
     stack=[(a,b,0) for i,a in enumerate(cells) for b in cells[i:]];count=0;dep=0
     while stack:
@@ -170,12 +177,14 @@ def add_back(X,N,t):
     flat=(np.abs(N[:,2])>.98)&(np.abs(N[:,1])<1e-9)
     return X-np.where(flat,h,0.)[:,None]*N
 
-def cross_phase_paths(w,pg,out):
+def cross_phase_paths(w,pg,out,physical=add_back,extra_marks=None):
     from scipy.sparse import coo_matrix
     from scipy.sparse.csgraph import dijkstra
     c=Boundary(w,pg);tt=np.array([0.,.25,.5,.75,1.]);r=.881
     verts=np.asarray(pg['material_vertices_ccw'])
     marks=np.vstack([.997*((1-f)*verts+f*np.roll(verts,-1,axis=0)) for f in np.arange(12)/12]+[np.array([[-4.,0.],[3.7,0.]])])
+    primary_count=len(marks)
+    if extra_marks is not None:marks=np.vstack([marks,extra_marks])
     m0=len(marks);n=4096;j=np.arange(n);z=1-(2*j+1)/n;h=np.sqrt(1-z*z);a=j*np.pi*(3-np.sqrt(5))
     V=np.stack([h*np.cos(a),z,h*np.sin(a)],axis=-1)
     f=c.curve
@@ -197,10 +206,14 @@ def cross_phase_paths(w,pg,out):
         portion=Y2+core.r*N2
         extra=np.concatenate([np.column_stack([portion[:,0],z*y,portion[:,1]]) for z in [-1.,-.7,-.35,0.,.35,.7,1.]])
         en=np.tile(np.column_stack([N2[:,0],np.zeros(len(nodes)),N2[:,1]]),(7,1))
-        X=add_back(np.vstack([X,extra]),np.vstack([N,en]),t)
+        B=extra-core.r*en;keep=np.linalg.norm(B-core.O,axis=1)<core.S-.0001
+        if core.clip is not None:
+            clip=core.clip;keep &= np.abs(B[:,1])<clip['width']+clip['slope']*(B[:,0]-clip['gate_X'])-.001
+        X=physical(np.vstack([X,extra[keep]]),np.vstack([N,en[keep]]),t)
         Y,N=world(marks,t*.86)
         co,si=np.cos(t*.86),np.sin(t*.86);xs=marks[:,0]*co-marks[:,1]*si
-        sound=(xs< -2.20)|(xs>2.05)
+        sound=((xs< -2.20)|(xs>2.05))&(np.arange(m0)<primary_count)
+        if extra_marks is not None:Y=physical(Y,N,t)
         charge=np.full(len(X),.0000011)
         for spec,angle in plans:
             cm=spec['center_radius']*np.array([np.cos(angle),np.sin(angle)])
