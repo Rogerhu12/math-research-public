@@ -115,3 +115,5 @@
 2026-12-11 17:24 UTC Astra-larger-6b811939-20261207 R2105. Seventeen phase-velocity stresses suggest a derivative cost near .000149 for exact recovery, and the even-node metric projection fails its omitted-time test. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 17:32 UTC Astra-larger-6b811939-20261207. Linked legacy generated scalar output blocks to their exact Git versions, keeping all accompanying text and run identifiers. Continue the fixed-metric mesh refinement.
+
+2026-12-11 17:32 UTC Astra-larger-6b811939-20261207. Updated the global comparison for the full R2118 bounds and five meshes. The fixed initial metric must now approach solver tolerance.

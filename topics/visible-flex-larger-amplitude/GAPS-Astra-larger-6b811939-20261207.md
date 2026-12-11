@@ -2,7 +2,13 @@
 
 任务未完成。须在同一张连通闭材料曲面上给出对时间在空间 $C^2$ 范数下连续的嵌入 $F_t$ 和一个固定度量 $g$。全时、全材料的三个 Gram 项要满足 $10^{-6}$，全时 reach 至少为真实初始整径 $D_0/10$，全欧氏群配准后材料位移须达到 $.2D_0$，并且确有像变。数值构造须固定原物理数据、度量与时段，加密至约 $10^{-11}$，提供可复算的不足 5 MB 网格，并说明与严格存在证明的差距。
 
-## 离全题条件最近的两个整球结果
+## 同一闭球已经通过全部连续一阶误差及几何门
+
+R2118 固定 R2114 第一字生成的一张三段有理时间、分片五次径向的闭球电影，以这张电影自身的初始拉回度量为 $g_0$。整段、整个材料球上的相对谱误差至多 $0.99999$ ppm。对同一实体，$D_0<3.3068$、$\inf_t\operatorname{reach}(F_t)\ge .3308>.1D_0$、$\delta_{\rm mat}>.6649>.2D_0$ 且 $\delta_E>.0666$。三个 Gram 项、全程法管和两种位移在这里已经同时成立。R2083 已从这个有限状态导出五帧同材料三角网，每帧 18306 个顶点、36608 个三角形、915466 字节；五个分发文件的闭合、面朝向和无自交均已直接检验。R2114 第一字原解析场的 $.80218$ ppm 是稠格读数；R2118 的 $0.99999$ ppm 是新有限实物的连续上界。[五帧网格、下载及复算](results/R2083-five-downloadable-material-meshes-of-the-fixed-quintic-sphere.md) · [同一闭面上的全连续证书](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) · [原节点的角径及时间数据](results/R2114-interpolate-the-curvature-constrained-nodes-with-the-same-initial-form.md)
+
+尚待在这一初面和 $g_0$、同一材料域与固定完整时段上，通过真正校正的嵌入 $F^{(n)}_t$ 将三分量全域误差随精化降至约 $10^{-11}$，并控制所有校正在空间 $C^2$ 中的连续性、整管、宏标及像变，或直接构造达到诸门的精确等距族。固定一张有非零固有应变的有限电影，只加密其采样所得的是该应变的更精确数值。对这张实物可把余下条件写得更短。令 $r_*=.33074$，有 $.1D_0<.33068<r_*<.3308$。原法管映射 $(p,s)\mapsto F_t(p)+sN_t(p)$ 在 $|s|\le r_*$ 上是紧域的 $C^1$ 嵌入。嵌入在 $C^1$ 拓扑中开放，且原电影的时段紧；因而存在统一的空间 $C^2$ 邻域，其中每个新时刻的整管仍至少为 $r_*$。若初面固定并使全时位置变化小于 $.0035$，同一已证时刻的材料下界仍 $>.6614>.2D_0$，像距离仍 $>.0631$。所以只需把同一 $g_0$ 的几何校正留在这个固定邻域内，无须向原有非零残差的轨迹本身收敛。若能给一列如此校正的电影，Gram 误差一致趋零，且有限材料图册内二阶空间导数连同低阶导数具有统一的时空连续模，则 Arzelà–Ascoli 给出在 $C([0,1];C^2)$ 中收敛的子列。若所有近似落在上述开邻域的一个更小的闭邻域，极限保留几何门并严格等距。当前尚无这项有界校正或稳定收敛证据。
+
+## 先前整球与固定初值的精化
 
 - R2074 在同一张强空间 $C^2$ 连续闭球上严格证得 $D_0<3.3055$、$\inf_t\operatorname{reach}(F_t)\ge .33055$、$\delta_{\rm mat}>.6649$、$\delta_E>.10725$，全时全点相对初始度量的谱误差至多 $22.75$ ppm。同一冻结控制在肩结点 116、材料角 $\pi/2$ 的首末平方径长相对比约为 $3.75627$ ppm。该有理见证排除了任何新公共度量达到 1 ppm 的可能。此支下一步要改变同一条空间运动的控制，再在新运动上重证误差、厚度和位移。[同物全域证书](results/R2074-a-uniform-operator-bound-on-the-thick-degree-twelve-closed-motion.md)
 - R2082 固定 R2042 第三组的原解析初态、整个 $g_0$、时段与四相腰标，在四个独立空间阶数逐次细化。最高阶在 $t=.25,.50,.75,1$ 的独立稠格最大谱误差分别为 $2.893,2.273,.540,1.035$ ppm，峰值均在极盘。末相三个分量各低于 1 ppm 而谱误差仍为 $1.035$ ppm。还需要把这些相接成一条固定物理输入的连续解，作全域及中间时间验证，传递整管与位移证书，并在同一初态和度量上给出约 $10^{-11}$ 的加密证据。R2074 的有限五次径向元是另一条运动。[四次同初值加阶](results/R2082-four-successive-orders-at-one-initial-metric-and-fixed-marked-coordinates.md)
@@ -13,10 +19,13 @@
 - R2039 已在同一 $g_0$ 上把四个高阶截面编织成一张强空间 $C^2$ 连续闭球。两个原预算独立加密时空网格的整段峰值为 $95.65$ 和 $45.6739$ ppm。R2043 同时校正可积的全球位置；十七结点在独立 69 时格上从同格种子 $45.7740$ 降至 $27.4383$ ppm，峰在 $t=15/68$。集中在少数时相的拟合与整段误差在这里已有分别读数。[四相编织](results/R2039-weaving-four-higher-order-resonant-sections-into-continuous-closed-motions.md) · [全球位置投影](results/R2043-a-simultaneous-position-projection-on-the-whole-resonant-sphere-and-a-uniform-curl-estimate.md)
 - 对这张原解析初面，R2047 的两个独立极盘网格测得最小高斯曲率分别为 $-.03548265,-.03528298$，向上单位法向的最小竖分量均 $>.43$。旧物体的全帽正曲率 Dirichlet 论证在这项换初度量后须重新核实；此次两个原任务都在曲率门停止，尚无新高度解。Han–Khuri 在有限阶变号、零集满足其几何假设时给出局部嵌入。眼下的整帽边姿与全闭拼合仍须另解。[初盘曲率回执](results/R2047-gaussian-curvature-of-the-actual-initial-disk-on-the-higher-order-resonant-sphere.md) · [Han–Khuri 原文](https://arxiv.org/abs/1009.6214)
 - 放开初面是另一条实算。R2086 三字各自更新初度量，最佳整时间余弦格峰值 $6.90292$ ppm。R2090 在一组可变初态上消去各时的独立块，最佳整段两时间格为 $7.42278/7.35542$ ppm。第三字末相 $1.0644$ ppm、整段却达 $10.0736$ ppm。两项的初面均有变化，不能作为 R2082 固定 $g_0$ 的空间或时间加密。[多时伴随](results/R2086-a-reused-adjoint-for-true-closed-sphere-corrections.md) · [共享初面及节点间余项](results/R2090-joint-initial-form-elimination-and-the-signed-time-defect.md)
+- R2106 第三字保持新选取的同一组物面，在 $129+65$ 个径结点、每圈 $288$ 角、$673$ 时间格的独立整段检查中，相对该字初始度量的峰值为 $1.05892$ ppm，最坏点是末相极盘 $y=.997592,q=1.287180$；原文的几何诊断为初径 $3.3050361$、两端半弦 $1.37513239/.71013241$、最高绝对主曲率约 $3.015227$。R2063 的另一全格在 $y=.99696533866,q=1.29210665591$ 找到真实同材料切向，$t=1$ 与 $.40589607953$ 的两平方长给任何公共度量的浮点下界 $1.00501537$ ppm；更换公共度量在该冻结运动上已经遇到两时冲突。R2067 两种独立搜索在邻点将这个浮点下界提高至 $1.008128$ ppm。R2079 已用有向区间在上述原点、同一切向上包住两时平方长之比，严格得到所需相对谱半径 $>1.0010177$ ppm。故这条冻结 R2106 第三字轨迹在当前材料注册下对所有公共度量均已排除。此结论不涉及另换的 R2118 有限实物。[极盘同点的严格排除](results/R2079-one-enclosed-two-time-polar-tangent-rules-out-a-one-ppm-centre-for-the-original-resonant-film.md) · [不动原结点的整段校正](results/R2106-the-complete-prescribed-node-kernel-on-four-physical-films.md)
+- R2051 在冻结的 R2082 初度量上允许真实极盘混合曲率，完整回算两种极缘高度并接回原肩。稠格最高谱误差分别为 $783.62$ 和 $257690.85$ ppm；自由边字极缘位置最大变化 $.049875$，无法由逐圈闭合直接代替径向拼接。R2055 用完整球面两角作全球重构，两字独立细读分别达 $23.3122/28.3653$ ppm；R2059 对同物校准总立体角并运输完整方向面积密度，细字全时采样峰值 $41.238$ ppm，其初时离散导数自身有 $39.083$ ppm 误差。后两证各自保的密度或角条件不足以确定原三行。[真实极缘](results/R2051-signed-height-recovery-and-physical-rim-drift-on-the-actual-resonant-disk.md) · [全球方向](results/R2055-global-angular-uniformization-and-physical-radius-on-the-higher-order-resonant-sphere.md) · [立体角](results/R2059-the-total-solid-angle-and-a-marked-direction-transport-on-the-resonant-sphere.md)
 
 ## 具完整厚度、两极盘与正宽腰的另一张闭球
 
 - R1924 在固定 $b=.004,d_0=.0000029430145053315812$ 构形严格得到 $D_0<3.294$、全时整身 reach $\ge .331$、$\delta_{\rm mat}\ge .664$ 及首末像非全等。两张整极盘和正宽腰上的同材料三分量满足 $.487$ ppm。余下两条完整自由肩仍欠全部三分量；几何构造的末端体积微调只付非全等，任何后续等距求解均须在最后实物上重核像变。[同一闭球及整身法管](results/R1924-a-thick-closed-motion-containing-both-complete-polar-disks-and-the-original-metric-waist.md)
+- R1928 对同一组几何像重新选取材料坐标，两个对角 Gram 项各在 1 ppm 内，混项的全域界仍未付。R1932 在同一族保住整球两对角、厚度与宏标，同时精确固定整球总面积。R1936 再用不同的材料重标固定逐点面积密度并保真腰标；该坐标的密度界不能与 R1932 的对角界拼成三分量。同一固定 $g$ 的近 $10^{-11}$ 精化仍欠。[两对角的材料注册](results/R1928-two-whole-diagonal-metric-entries-on-the-same-thick-closed-physical-motion.md) · [整球总面积](results/R1932-exact-total-area-on-the-thick-two-diagonal-motion.md) · [保腰标的面积密度](results/R1936-global-area-density-with-the-actual-marked-waist.md)
 
 ## 四转带闭球
 
