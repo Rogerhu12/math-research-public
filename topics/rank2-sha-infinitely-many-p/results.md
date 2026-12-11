@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2123（The exact elliptic Weil–Châtelet kernel of each twisted theta cover）**。对任一深度及扭曲，普通定向覆盖或惯性全覆盖的函数域在椭圆 Weil–Châtelet 群的 p 主部上杀掉的恰为原定向类的 CM 倍数。推广到任意亏格二底曲线与同一算术 deck 模的一切无分歧盖，每条至多主化一个方向；消去高层危险子群所需的最少条数恰为原通常主部的可除余秩。[完整证明](results/R2123-the-exact-elliptic-weil-chatelet-kernel-of-each-twisted-theta-cover.md)。
+
 - **R2119（All equivariant maps from the geometric Brauer group to a single Weil–Châtelet group）**。在彼此只有有限驯整除的素数集上，共用同一反圆域、同一几何 Brauer 群和固定逆扭的整个 Weil–Châtelet 群。每个 p 的 CM 与 Galois 等变同态模自由秩精确是 1 加原通常主部可除余秩。无需任何局部条件。一个固定有理点评价总非零；有理生成、两点评价及双拷贝嵌入给出新的全局检验。[完整证明](results/R2119-all-equivariant-maps-from-the-geometric-brauer-group-to-a-single-weil-chatelet-group.md)。
 
 - **R2121（General closed points, periods and gonality of the curves that split the original angular class）**。计算实际图覆盖所有一般零循环的周期约束及完整环境除子次数。全覆盖的几何 gonality 恰为 2p^m，普通定向循环商仅有两个可能值，由此给出各扭曲上低次数点的有限性。[完整证明](results/R2121-general-closed-points-periods-and-gonality-of-the-curves-that-split-the-original-angular-class.md)。
