@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-exact-local-isogeny-selmer-conditions-and-the-moving-ray-class-group",
+  "summary": "实际 fundamental cuspidal p 同源的局部常值核条件恰为 conductor≤e_v，双核恰为 U_e。全局两侧 Selmer 精确等于射线类群字符与同一 p 单位映射的核，p 不分歧时普通 S 类群项完全保留。无惯性不变量的实际 Galois 类型在 p 处局部 p 次幂。",
+  "gap": "局部精确化本身不能消去普通 p 类群。需控制实际 Mordell–Weil 像在高阶下降中的位置，或给实际域族的统一全局约束。",
+  "more": "继续由同点下降强制的非歧类域与高阶 Selmer 条件寻求整体排除，并保持真实极点总质量缺口。",
+  "msg": "compute exact local isogeny conditions and the moving ray class Selmer groups"
+ }
+]
