@@ -7,6 +7,8 @@ from flint import arb,ctx
 
 import portable_registered_integer_world as portable
 import cubic_pole_registered_torus as curved
+import four_true_torus_periods as periods
+import directed_energy_pairs as directed
 from selected_proved_spliced_world import ID,ZIP
 
 saved=portable.saved
@@ -57,6 +59,17 @@ def main():
         marked_0_315=prefix['marked_0_315'],common_target=grid['reference_sha'],
         material_sites=len(q),actual_ending_times=len(times),trials={},selected=None)
     worlds={}
+    baseH=read('directed_marked_energies_of_the_second_accepted_one_thirty_second_world.json')
+    initialH=list(map(arb,baseH['matrices'][list(map(int,baseH['knots'])).index(0)]))
+    lateH=list(map(arb,read('a_physical_change_at_the_separated_marked_class_of_the_original_second_torus_spline.json')['new_certified_315']))
+    if 327 in list(map(int,baseH['knots'])):
+        seamH=list(map(arb,baseH['matrices'][list(map(int,baseH['knots'])).index(327)]));seam_counts=[]
+    else:
+        rr,seam_counts=directed.integrate([K[327]],o);seamH=rr[0]
+    endingsH={'1':periods.from_hex(p/'full_terminal_marked_trial_hex.txt'),
+        '3':list(map(arb,endings['smaller_directed_matrix'])),'7':periods.from_hex(p/'joint_pole_marked_trial_hex.txt')}
+    results['four_marked_knots']=[0,315,327,332];results['seam_integration_work']=seam_counts
+    results['common_three_measures']=[list(map(str,h)) for h in (initialH,lateH,seamH)]
     for name,tail in tails.items():
         if name=='7':
             proof=dict(raw_world=newest['physical_world'],ending=newest['endpoint'],marked_0_terminal=newest['marked_0_terminal'])
@@ -84,6 +97,8 @@ def main():
             true_initial_terminal_sides=sides[2:].tolist(),whole_held_upper=whole.tolist(),
             terminal_sites=hot.tolist(),marked_0_terminal=proof['marked_0_terminal'],
             marked_motion=sign,image_motion=image,all_tube_slabs=332)
+        vals['simultaneous_marked_test']=periods.simultaneous([initialH,lateH,seamH,endingsH[name]])
+        vals['terminal_measure']=list(map(str,endingsH[name]))
         results['trials'][name]=vals;worlds[name]=Y;fit.report(o,OUT,results)
     pref=min(results['trials'],key=lambda k:(max(results['trials'][k]['whole_held_upper']),
         float(arb(results['trials'][k]['marked_0_terminal'][1]).upper())))
