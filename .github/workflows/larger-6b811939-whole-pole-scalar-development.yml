@@ -1,0 +1,399 @@
+name: Develop the saved resonant hemisphere from its true pole with a material scalar
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-whole-pole-scalar-development.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  develop:
+    name: Scalar meridian and latitude closure at ${{ matrix.phase }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        phase: ["0.25","0.50","0.75","1.00"]
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      SECTION: "0"
+      WORD: "0"
+      PART: waist
+      PHASE: ${{ matrix.phase }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=fc377a3f3feafafbe79b974fed557bb330f2e546
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the actual R2042 reference and propagate every radial frame
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/physical-reference"
+          git fetch --quiet --depth=1 --filter=blob:none origin a1c4f270894a104e87c19379f30bddcac8bb375f
+          git fetch --quiet --depth=1 --filter=blob:none origin 535e5befde9951b516aec5aa8d0aaa277bb2fe8c
+          mkdir -p "$RUNNER_TEMP/resonant-scalar"
+          git show a1c4f270894a104e87c19379f30bddcac8bb375f:topics/visible-flex-larger-amplitude/scripts/r1600/directed_geometry.py > "$RUNNER_TEMP/resonant-scalar/directed_geometry.py"
+          git show 535e5befde9951b516aec5aa8d0aaa277bb2fe8c:topics/visible-flex-larger-amplitude/scripts/r1736/selected-endpoint-certificate.json > "$RUNNER_TEMP/resonant-scalar/selected.json"
+          cd "$RUNNER_TEMP/resonant-scalar"
+          python - <<'INPUTS'
+          import os, base64, hashlib, json, urllib.request
+          from pathlib import Path
+          u='https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/276a448199ee4e1795de1a1479f50b31f5fa1a24'
+          req=urllib.request.Request(u,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN']})
+          with urllib.request.urlopen(req,timeout=90) as response:
+              data=base64.b64decode(json.load(response)['content'])
+          assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()=='276a448199ee4e1795de1a1479f50b31f5fa1a24'
+          for k,v in json.loads(data).items():
+              assert k in ('coupled.py','fixed_dirichlet_cap.py','cap_rim.py')
+              Path(k).write_text(v)
+          Path('actual_endpoints.py').write_text(json.loads(Path('selected.json').read_text())['actual_endpoints.py'])
+          INPUTS
+          python -m pip install --quiet 'python-flint==0.8.0' 'sympy==1.14.0' 'numpy==2.2.6' 'scipy==1.15.3' 'jax[cpu]==0.4.38'
+          cat > scalar.py <<'SCALAR_SOURCE'
+          """Develop one saved R2042 hemisphere from its actual pole, measure its true three metric entries and its waist seam."""
+          from pathlib import Path
+          import io
+          import os
+          import json
+          import numpy as np
+          from numpy.polynomial import Polynomial
+          import coupled as c
+          
+          def dot(a,b):
+              return np.sum(a*b,axis=-1)
+          
+          def unit(a):
+              return a/np.linalg.norm(a,axis=-1)[...,None]
+          
+          def emit(stage,**record):
+              item=dict(stage=stage,**record)
+              report.append(item)
+              Path('scalar-record.json').write_text(json.dumps(report,allow_nan=False,indent=2))
+              print('SCALAR',json.dumps(item,allow_nan=False),flush=True)
+          
+          def frame(J):
+              P,U,V,R,S,T=np.moveaxis(J,-2,0)
+              e=np.linalg.norm(U,axis=-1)
+              u=U/e[...,None]
+              n=unit(np.cross(U,V))
+              b=np.cross(n,u)
+              v=dot(V,u)
+              w=dot(V,b)
+              return np.stack((P,u,b,n),axis=-2),e,v,w
+          
+          def mode_data(grid,q,cap,m,poly,local):
+              """Six scalar jets in coordinate axes, or in fixed rotated Cartesian axes on a polar ray."""
+              if cap:
+                  r=grid
+                  if local:
+                      h=np.zeros((6,len(grid),len(q)))
+                      return np.moveaxis(h,0,-1)
+                  f=poly(r)
+                  f1=poly.deriv()(r)
+                  f2=poly.deriv(2)(r)
+                  coeff=poly.coef
+                  # Every selected polar power is at least two.
+                  ratio=Polynomial(coeff[2:])(r)
+                  slope=Polynomial(poly.deriv().coef[1:])(r)
+                  rad=[f,f1,r*ratio,f2,slope-ratio,slope-m*m*ratio]
+              else:
+                  x=grid
+                  if local:
+                      f=poly(x/c.X)
+                      f1=-poly.deriv()(x/c.X)/c.X
+                      f2=poly.deriv(2)(x/c.X)/c.X**2
+                  else:
+                      J=c.jet(x)
+                      r,rx,rxx=(v[0][:,0] for v in J)
+                      f=poly(r)
+                      f1=-poly.deriv()(r)*rx
+                      f2=poly.deriv(2)(r)*rx**2+poly.deriv()(r)*rxx
+                  rad=[f,f1,f,f2,f1,-m*m*f]
+              z=np.cos(m*q)
+              dz=-m*np.sin(m*q)
+              return np.stack([a[:,None]*b[None,:] for a,b in zip(rad,(z,z,dz,z,dz,z))],-1)
+          
+          def polynomials():
+              pol=[]
+              R=Polynomial([0.,1.])
+              for m in (0,2,4,6):
+                  base=R**max(m,2)
+                  for k in range(3):
+                      pol.append((m,base*(1-R*R)**k,False))
+                  for k in range(2):
+                      pol.append((m,(1-R*R)**3*(R**(2*k)),True))
+              return pol
+          
+          def geometry(A,J,phi,basis):
+              target,e,v,w=frame(A)
+              ref,e1,v1,w1=frame(J)
+              P,T,B,N=np.moveaxis(ref,-2,0)
+              U,V,R,S,Q=np.moveaxis(J[...,1:,:],-2,0)
+              R0,S0,Q0=np.moveaxis(A[...,3:,:],-2,0)
+              u0,b0,n0=np.moveaxis(target[...,1:,:],-2,0)
+              E0=e*e
+              f0=e*v
+              G0=v*v+w*w
+              det=E0*w*w
+              gamma=[]
+              cov=[]
+              for a,b in zip((R0,S0,Q0),(R,S,Q)):
+                  g2=dot(a,b0)/w
+                  g1=(dot(a,u0)-v*g2)/e
+                  gamma.append(np.stack((g1,g2),-1))
+                  cov.append(b-g1[...,None]*U-g2[...,None]*V)
+              Gauss=(dot(R0,n0)*dot(Q0,n0)-dot(S0,n0)**2)/det
+              spin=dot(R0,b0)/e
+              own_spin=dot(R,B)/e1
+              a=dot(R,N)/e1**2
+              m=(dot(S,N)/e1-v1*a)/w1
+              refprime=np.stack((U,own_spin[...,None]*B+(e1*a)[...,None]*N,
+                                 -own_spin[...,None]*T+(e1*m)[...,None]*N,
+                                 -(e1*a)[...,None]*T-(e1*m)[...,None]*B),axis=-2)
+              Pscale=phi
+              W=P*Pscale
+              dW1=U*Pscale
+              dW2=V*Pscale
+              cov=np.stack(cov,-2)
+              gam=np.stack(gamma,-2)
+              covh=basis[...,3:6,:]-np.einsum('...ij,...jk->...ik',gam,basis[...,1:3,:])
+              docs=dict(ref=ref,rp=refprime,e=e,v=v,w=w,spin=spin,K=Gauss,U=U,V=V,
+                        W=W,wu=dW1,wv=dW2,cw=cov*Pscale,base=np.sum(cov*W[...,None,:],-1),H=covh,
+                        g=np.stack((E0,f0,G0),-1),target=target)
+              return docs
+          
+          def row(d,i):
+              return {k:v[i] for k,v in d.items()}
+          
+          def rhs(d,D,h):
+              # First index is an independent parameter trial. Coordinates in d share all trials.
+              P,T,B,N=np.moveaxis(d['ref']+D,-2,0)
+              e,v,w,s=d['e'],d['v'],d['w'],d['spin']
+              W=d['W']
+              p=dot(W,N)
+              if np.min(abs(p))<1.e-6 or np.max(abs(D))>10:
+                  raise ArithmeticError('lost transverse chart in scalar trial')
+              U=e[...,None]*T
+              V=v[...,None]*T+w[...,None]*B
+              du=U-d['U']
+              dv=V-d['V']
+              wu,wv=d['wu'],d['wv']
+              mixed=np.stack((2*dot(wu,du),dot(wu,dv)+dot(wv,du),2*dot(wv,dv)),axis=-1)
+              hh=np.einsum('qjk,bk->bqj',d['H'],h)
+              b=(hh+d['base']-np.einsum('qja,bqa->bqj',d['cw'],D[...,0,:])-mixed)/p[...,None]
+              xx,xq,qq=np.moveaxis(b,-1,0)
+              a=xx/e**2
+              m=(xq/e-v*a)/w
+              c2=(qq-v*v*a-2*v*w*m)/w**2
+              prime=np.stack((U,s[...,None]*B+(e*a)[...,None]*N,
+                              -s[...,None]*T+(e*m)[...,None]*N,
+                              -(e*a)[...,None]*T-(e*m)[...,None]*B),axis=-2)
+              return prime-d['rp'],a*c2-m*m-d['K'],p
+          
+          def theta_derivative(a):
+              n=a.shape[-2]
+              k=np.fft.fftfreq(n)*n
+              return np.fft.ifft((1j*k[:,None])*np.fft.fft(a,axis=-2),axis=-2).real
+          
+          def ortho_error(state):
+              v=state[...,1:,:]
+              return np.max(abs(v@np.swapaxes(v,-1,-2)-np.eye(3)),axis=(-1,-2))
+          
+          class Develop:
+              def __init__(self,t,n1,n2,nq,own=False):
+                  self.nq=nq
+                  q=2*np.pi*np.arange(nq)/nq
+                  self.r=np.linspace(0.,c.geom.R,2*n1+1)
+                  y=self.r/c.geom.R
+                  x=np.linspace(c.X,0.,2*n2+1)
+                  J0=c.fulljet(x,y,q,space,clock(0.),0.,21,10)[0]
+                  Jt=c.fulljet(x,y,q,space,clock(t),t,21,10)[0]
+                  def charts(J):
+                      sh=J[:len(x)].copy()
+                      sh[...,1,:]*=-1
+                      sh[...,4,:]*=-1
+                      return J[len(x):],sh
+                  xx=charts(Jt)
+                  zz=xx if own else charts(J0)
+                  def minimum(weight):
+                      return min(np.min(dot(unit(d[...,0,:]*weight),frame(d)[0][...,-1,:])) for d in xx)
+                  options=[np.array([1.,1.,b]) for b in (.08,.12,.25,.5,1.)]
+                  if all(minimum(a)<.01 for a in options):
+                      options.extend([-a for a in list(options)])
+                  weight=max(options,key=minimum)
+                  self.cosmin=float(minimum(weight))
+                  self.weight=weight.tolist()
+                  if self.cosmin<=.001:
+                      raise ArithmeticError('all axial transverse seeds lost their actual signed cone')
+                  fields=[]
+                  for grid,cap,Ji,Ai in zip((self.r,x),(True,False),xx,zz):
+                      basis=np.stack([mode_data(grid,q,cap,*z) for z in modes],axis=-1)
+                      fields.append(geometry(Ai,Ji,weight,basis))
+                  self.data=fields
+                  self.step=[self.r[-1]/n1,c.X/n2]
+                  F=fields[0]
+                  # Single proper pose at the smooth pole for all ray frames.
+                  R=F['ref'][0,0,1:].T@F['target'][0,0,1:]
+                  y0=F['ref'][0].copy()
+                  y0[:,1:]=F['target'][0,:,1:]@R.T
+                  self.init=y0-F['ref'][0]
+                  self.port=float(np.max(abs(fields[0]['ref'][-1]-fields[1]['ref'][0])))
+                  if self.port>1.e-7:raise ValueError('inconsistent incoming frame at genuine cap join')
+                  self.base_error=[]
+                  for f in fields:
+                      u,v=f['U'],f['V']
+                      self.base_error.append(np.max(abs(np.stack((dot(u,u),dot(u,v),dot(v,v)),-1)-f['g'])/
+                                                np.stack((f['g'][...,0],np.sqrt(f['g'][...,0]*f['g'][...,2]),f['g'][...,2]),-1),axis=(0,1)).tolist())
+          
+              def compute(self,co,detail=False):
+                  h=np.atleast_2d(co)
+                  D=np.broadcast_to(self.init,(len(h),)+self.init.shape).copy()
+                  residual=[]
+                  diag=[]
+                  ctrlpoints=[]
+                  for chart,(d,step) in enumerate(zip(self.data,self.step)):
+                      delta=[D.copy()]
+                      crit=[]
+                      pp=[]
+                      rows=len(d['ref'])
+                      for i in range(0,rows-1,2):
+                          left=row(d,i);mid=row(d,i+1);right=row(d,i+2)
+                          k1,ga,p=rhs(left,D,h);crit.append(ga);pp.append(p)
+                          k2=rhs(mid,D+.5*step*k1,h)[0]
+                          k3=rhs(mid,D+.5*step*k2,h)[0]
+                          k4=rhs(right,D+step*k3,h)[0]
+                          D=D+step*(k1+2*k2+2*k3+k4)/6
+                          delta.append(D.copy())
+                      _,ga,p=rhs(row(d,rows-1),D,h);crit.append(ga);pp.append(p)
+                      correction=np.stack(delta,axis=1)
+                      pose=d['ref'][::2]+correction
+                      dudq=theta_derivative(correction[...,0,:])
+                      refq=d['V'][::2]
+                      if chart==0:
+                          dudq[:,1:]/=self.r[None,2::2,None,None]
+                          V=refq+dudq
+                          V[:,0]=(d['v'][0,:,None]*pose[:,0,:,1,:]+d['w'][0,:,None]*pose[:,0,:,2,:])
+                      else:
+                          V=refq+dudq
+                      U=d['e'][None,::2,:,None]*pose[...,1,:]
+                      e,f,g=np.moveaxis(d['g'][::2],-1,0)
+                      # Whiten the symmetric tensor by the target Cholesky factor.
+                      E=dot(U,U)-e;F=dot(U,V)-f;G=dot(V,V)-g
+                      wf=f/e
+                      delta_g=g-f*wf
+                      gram=np.stack((E/e,(F-wf*E)/np.sqrt(e*delta_g),(G-2*wf*F+wf**2*E)/delta_g),-1)
+                      targetV=d['v'][None,::2,:,None]*pose[...,1,:]+d['w'][None,::2,:,None]*pose[...,2,:]
+                      qdef=(V-targetV)/np.sqrt(g)[None,:,:,None]
+                      Gc=np.stack(crit,axis=1)
+                      trans=np.stack(pp,axis=1)
+                      # The normal component of qdef can be invisible to the first Gram linearization.
+                      residual.extend([gram.reshape(len(h),-1),.10*qdef.reshape(len(h),-1),.004*Gc.reshape(len(h),-1)])
+                      ctrlpoints.append(pose[...,0,:])
+                      if detail:
+                          diag.append(dict(max_gram=np.max(abs(gram),axis=(0,1,2)).tolist(),
+                                           max_spectral=float(np.max(.5*abs(gram[...,0]+gram[...,2])+np.hypot(.5*(gram[...,0]-gram[...,2]),gram[...,1]))),
+                                           q_frame_defect=float(np.max(np.linalg.norm(qdef,axis=-1))),
+                                           max_Gauss=float(np.max(abs(Gc))),min_abs_p=float(np.min(abs(trans))),
+                                           frame_orthogonality=float(np.max(ortho_error(pose)))))
+                  waist=pose[:,-1]
+                  # Permit a free horizontal mirror height. Lower half is its reflected copy.
+                  height=waist[...,0,2]
+                  plane=height-height.mean(axis=1)[:,None]
+                  normal_tilt=waist[...,1,:2]
+                  mult=2*np.sqrt(sum(len(g['ref'])//2 for g in self.data))
+                  residual.extend([mult*plane,mult*normal_tilt.reshape(len(h),-1)])
+                  if detail:
+                      return dict(charts=diag,waist_z_variation=float(np.max(abs(plane))),
+                                  waist_transverse_tilt=float(np.max(abs(normal_tilt))),reference_join=self.port,
+                                  actual_reference_gram=self.base_error,minimum_reference_direction_cosine=self.cosmin,
+                                  weight=self.weight),ctrlpoints
+                  return np.concatenate(residual,axis=-1)
+          
+          def fit(run,v,stage):
+              for iteration in range(2):
+                  base=run.compute(v)[0]
+                  delta=1.0e-6
+                  jac=[]
+                  for cols in np.array_split(np.eye(len(v)),5):
+                      trials=np.r_[v+delta*cols,v-delta*cols]
+                      out=run.compute(trials)
+                      jac.extend((out[:len(cols)]-out[len(cols):])/(2*delta))
+                  J=np.asarray(jac).T
+                  S=np.linalg.svd(J,compute_uv=False)
+                  damping=2.e-5*S[0]
+                  V=np.linalg.lstsq(np.vstack((J,damping*np.eye(len(v)))),np.r_[-base,np.zeros(len(v))],rcond=1e-10)[0]
+                  best=float(np.mean(base*base));pick=v.copy();frac=0.
+                  for alpha in (1.,.35,.1,.025):
+                      try:
+                          val=run.compute(v+alpha*V)[0]
+                          loss=float(np.mean(val*val))
+                          if np.isfinite(loss) and loss<best:
+                              best=loss;pick=v+alpha*V;frac=alpha
+                      except ArithmeticError:
+                          pass
+                  v=pick
+                  emit('fit',grid=stage,iteration=iteration,fraction=frac,rms=best**.5,
+                       singular_extremes=[float(S[-1]),float(S[0])],max_scalar_coefficient=float(np.max(abs(v))))
+              return v
+          
+          if __name__=='__main__':
+              c.npar=6
+              t=float(os.environ['PHASE'])
+              archive=c.get_file(16522564566,'e572ac868fe406e6b76b36a62458e3f48b496d7c6a77046eefe04f2f3783e916')
+              data=np.load(io.BytesIO(archive.read('coupled-state.npz')),allow_pickle=False)
+              assert int(data['paid'])==118 and int(data['npar'])==6
+              assert tuple(data['config'][:3])==(21,19,10)
+              space=c.position_space(21,19,10)
+              clock=c.interpolation(data['ts'],data['controls'])
+              modes=polynomials()
+              report=[]
+              v=np.zeros(len(modes))
+              selfcheck=Develop(t,14,24,72,own=True)
+              check,_=selfcheck.compute(v,True)
+              emit('same-reference',audit=check)
+              if any(z['max_spectral']>2.e-9 or z['max_Gauss']>1.e-7 for z in check['charts']):
+                  raise ValueError('self-development verification failed')
+              for stage,(nr,nx,nq) in enumerate(((18,36,72),(32,60,108))):
+                  run=Develop(t,nr,nx,nq)
+                  base,_=run.compute(v,True)
+                  emit('fixed-metric-input',grid=stage,audit=base)
+                  v=fit(run,v,stage)
+                  summary,_=run.compute(v,True)
+                  emit('fixed-metric-fit',grid=stage,audit=summary)
+                  np.savez_compressed('scalar-pose.npz',controls=v,phase=t)
+              fine=Develop(t,61,113,165)
+              out,positions=fine.compute(v,True)
+              emit('independent',phase=t,audit=out)
+              np.savez_compressed('scalar-pose.npz',controls=v,phase=t,cap=positions[0][0],shoulder=positions[1][0])
+          SCALAR_SOURCE
+          python -u scalar.py
+          wc -c scalar-record.json scalar-pose.npz
+          sha256sum scalar.py scalar-record.json scalar-pose.npz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: whole-material-scalar-${{ matrix.phase }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/resonant-scalar/scalar.py
+            ${{ runner.temp }}/resonant-scalar/scalar-record.json
+            ${{ runner.temp }}/resonant-scalar/scalar-pose.npz
