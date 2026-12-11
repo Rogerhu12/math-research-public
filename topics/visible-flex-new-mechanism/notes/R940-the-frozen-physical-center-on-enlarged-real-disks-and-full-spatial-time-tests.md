@@ -523,3 +523,37 @@ The following are finite samples. Here a block is the work between two penalty c
 On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.00264072727, 0.727685129, 0.861111111)$. The minimum divided vertical speed is 0.0847272116, the minimum divided area is 0.657425839 and the minimum sampled cylinder margin is 0.146648618. 
 The maximum over the local best relative directional differences is 7.27080e-9. The last finite free-comparison window is 0.00262811156 to 0.00262813156, with active pair sampled at 0.000000 and 1.000000. 
 A 145-clock check now gives a smaller focal ratio than one. The tube check still has to exclude the entire continuous-time and spatial complement of this calculation. A separate interval calculation uses the saved second stage alone with a larger test radius and the full Cartesian maps.
+
+## A nonplanar geodesic on the complete northern disk
+
+**Numerical evidence.** Use the [antipodal seam formulas](../results/R940-an-antipodal-spatial-geodesic-and-its-exact-common-hyperbolic-collar.md) through the transverse second derivative. In this test the horizontal normal angle is the actual eight-term one of each fitted disk. Use $b$ in the cosine modes 3,5,...,15. Keep a plane of symmetry in the $y$ coordinate. Release the remaining parity in the upper disk by using every frequency through 41 in $X,Z$ and every positive frequency through 41 in $Y$. The lower cap is determined by inversion at the opposite material longitude. The polar tangent plane is horizontal in the fitted frame, the pole has a free horizontal shift, and a free rotation of the seam relative to that frame is allowed. Thus neither a horizontal reflection nor a stationary upper pole is imposed. The product of the polar eigenvalues remains fixed.
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/7cf4bd0dc84c24511890d56a888761d50e4576a4/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/7cf4bd0dc84c24511890d56a888761d50e4576a4/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48899136094. Input annulus/half-1.npz SHA-256 1c39b01667ac4ae155ec97c3b52d9f97e5bd66e3b24b193a10bae34e751e1c71 in archive 16578909487 SHA-256 3f3ce15210d3bf4f6eecd14d99bd97f3d8c9d0a529017bba8cf712fcbf5ac742. Output archive 16583145689 SHA-256 0736a8b1b25b73c7bad743871b365e18dbf15f89f61851774023926bd7deea03. Every comparison uses the same 19th map of the input as reference metric. The arclength frame uses the exact primitive of the odd-frequency product $p b$, and Fourier quadrature for the waist position and the angular derivatives of the seam fields. The original analytic planar evaluator and the new zero-bend one differ by less than $1.44\cdot10^{-10}$ on the transfer points through the sampled second derivatives. The largest of the six best directional derivative discrepancies is below $1.8\cdot10^{-8}$ relative. Local Gauss–Newton assembly uses the actual radial support blocks of the quintic basis.
+
+The three starting controls are respectively the center (A), ninth interval (B) and initial end (C). The coefficient of $\cos3\phi$ is prescribed. For A and B the first planar harmonic remains fixed. For C all eight planar coefficients remain fixed. Later stages at a letter inherit the actual preceding state at that letter. Zero amplitude B0 is a restricted planar solve. The independent grid uses 15 radial samples in each of 30 spans and 363 angles of a half circle. Focal ratios use radius .29879. The cylinder observation uses the displaced pole and does not certify a global tube centered on a common fixed axis.
+
+|case|third coefficient|work spectrum|independent spectrum|focal|outer radius|waist vertical maximum|maximum absolute twist|
+|---|---:|---:|---:|---:|---:|---:|---:|
+|A0|0.00100000000|0.000338451845|0.000338530975|0.995389312|1.57063293|0.000608467251|0.00273072235|
+|A1|0.00600000000|0.000369236568|0.000389844597|0.980502181|1.57065089|0.000437287550|0.201776160|
+|A2|0.0200000000|0.000895082154|0.000895122320|0.984459757|1.57069247|0.000677470583|0.509595358|
+|B0|0.00000000|0.00442242619|0.00452433718|1.02526365|1.53054056|0.00000000|0.00000000|
+|B1|0.0200000000|0.00477361075|0.00484318360|1.11012759|1.53094455|0.00166225733|0.223306998|
+|B2|0.0200000000|0.00437707816|0.00444371932|1.03716424|1.53096774|0.00220024482|0.232167642|
+|C0|0.0160000000|0.00553382243|0.00553810807|1.06596496|1.49278412|0.00861932003|0.175826580|
+|C1|0.0160000000|0.00501669010|0.00501485941|1.02473535|1.49287801|0.00934024496|0.190170917|
+
+The component called vertical maximum is in the polar frame. It is not by itself evidence of nonplanarity. For nonzero $b$ with no first cosine harmonic here, nonplanarity follows independently. A planar relation would give $b\cosh h=A\cos\alpha-D\sin\alpha$ as in the linked proof. Evenness forces $D=0$. As the angle is strictly increasing from zero to $\pi/2$ on the first quadrant, $\cos\alpha$ and $\cos\phi$ have matching signs over the whole circle. For $A\ne0$ this contradicts the vanishing first cosine coefficient of $b$. The other case gives $b=0$. This argument requires positive turning throughout. In these finite experiments positive turning is a sampled guard.
+
+The full independent peak at the unperturbed B control was 0.0020372591964157305. On the same test B2 did not recover this value. For C the independent zero-bend price was 0.0025886977864496563 and C1 still has a focal violation near $(0.009129333333333333, 2.643202658821404)$. Freeing a nonzero third coefficient has therefore not produced a better endpoint on this fixed central form. Some higher harmonics exceed the small explicit collar bounds. This experiment uses only the boundary equations and does not import the collar thickness proof. There is no interpolation claim between cases.
+
+Saved cap files and SHA-256 values
+
+- cap-0-0.npz c757ddabb41ed860c7a6210a1a2a03a783500eccff3de21f44597a53518e9e87
+- cap-0-1.npz 86faa633e8a90bb62746a4477002d36c0b1025a5af1f026c61c80e8a48c01080
+- cap-0-2.npz 46ef303260d97d0dc5f13f63ed5294a6e0191e55a1c075ad52c3cc839dd274c6
+- cap-1-0.npz 5bb40eba432ab0ffb0ed188d80c4b4a3c8ee029fa3d9ea99bd6a19c96bb1b628
+- cap-1-1.npz a88a977583c85866c05a2579558fca8ad05d3b9fbc8067c53a4b9f0713fd567d
+- cap-1-2.npz 7c180ca76a85a79fc52e2ee429924b6a00053e4a495017c439c171c70268af66
+- cap-2-0.npz 77d0b0b7cb26c0534e3f9ccaeaaa2dd840e77b7190d3e01d4184e657d9e44770
+- cap-2-1.npz caf3e521edd0849e53d97c4dc1b3f35116d8a31d202f5b6c1154e116f3fbd67b
