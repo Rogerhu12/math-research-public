@@ -22,7 +22,7 @@
 
 [两实端的全时管及腰极保度量](results/R940-the-seven-and-a-half-ppm-end-spheres-are-connected-by-a-full-tube-with-the-waist-and-both-polar-metrics-fixed.md) 同一7.5ppm端物全程嵌入，3073265叶无余，D₀<2.989、全时管≥.299、终材签>.901894879、异像。全腰两极与共同g全时一致，内盘误仍须改。
 
-[对角反射半路径](results/R940-an-oblique-reflection-half-path-retains-anisotropy-and-can-exchange-extreme-waist-radii.md) 镜向可交换任意两腰标，中心可留斜一谐波和非脐极。任一末段腰谐波在变时，两个明定内时至少一个兼得两项位移。
+[对角反射半路径](results/R940-an-oblique-reflection-half-path-retains-anisotropy-and-can-exchange-extreme-waist-radii.md) 镜向可交换任意两腰标，中心可留斜一谐波和非脐极。任一末段腰谐波在变时，两个明定内时至少一个兼得两项位移。 [斜镜无迹极喷](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#oblique-return-with-off-node-prices-and-the-two-traceless-polar-entries) 5227元85步，65钟共中心.011059、逐点最优.008778、焦1.00384。中心一谐波回近零，未过。
 
 [第四对端物](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#fourth-pair-after-resolving-the-old-waist-collar) 9850元75步，独立两网1.02429/1.08025ppm、焦.981906、腰差.89981294。两号均仍逾线，已从真末形改内纬与双侧尾谱。 [第四对尾谱改形](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#the-axis-collar-and-the-two-signed-spectral-tails-of-the-fourth-pair) 保腰极7450步，独立253/391网双端.95401/.94558ppm，焦.981654；全域1ppm另验，仍须中时同g。
 
