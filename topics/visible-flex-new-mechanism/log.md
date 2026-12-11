@@ -346,3 +346,5 @@
 - A 在 .github/workflows/ 增加 analytic-oval-four-integrals-focal-repair.yml，用于保已受理末场及其同一目标，只释放物理控制修焦，对17和33个钟的实际四积分修正形独验。。
 
 - A 在 .github/workflows/ 增加 analytic-oval-cartesian-material-angle.yml，用于从实际笛卡尔末场接三Gram，腰弧角导数π/4及二喷与水平法角不同，保正则极及实际全局修正。。
+
+- [倒径函数的全时凸法管门](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md)。正U给(X−C)·N=1/w，r‖Hess U+Uσ‖与r√(U²+|∇U|²)同时≤1足保整双侧reach；两门在U的凸插值下保真。球多项式可用二阶Bernstein由有限角网严证全域，固定鞍点两号亦可保。

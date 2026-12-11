@@ -514,3 +514,5 @@
 - [实际自由标记光滑非凸闭球的严证](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#the-newly-registered-marked-motions-on-the-actual-smooth-endpoints)。12新材射线由真内球/外支撑逐足定界，D₀<9.823889821、δE>.0687427397，双号>3.7558596555/4.5054843771；实r=.985高于新D₀/10。
 
 - R940 已证明 [新实闭球两轴全Gram](results/R940-a-global-regular-registration-with-full-gram-control-on-the-actual-mirrors-and-waist.md) 首四根修正体全时闭嵌入与异像，固定g使整腰极点零误、双轴全谱<2.036e−7；其焦量实测2.654超限，改物继续。
+
+- [倒径函数的全时凸法管门](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md)。正U给(X−C)·N=1/w，r‖Hess U+Uσ‖与r√(U²+|∇U|²)同时≤1足保整双侧reach；两门在U的凸插值下保真。球多项式可用二阶Bernstein由有限角网严证全域，固定鞍点两号亦可保。

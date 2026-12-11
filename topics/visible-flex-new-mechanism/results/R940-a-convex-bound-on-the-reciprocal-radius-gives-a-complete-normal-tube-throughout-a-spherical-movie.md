@@ -1,0 +1,54 @@
+# A convex reciprocal-radius bound gives the whole tube throughout a sphere deformation
+
+Let \(U>0\) be a smooth function on the unit sphere with its round metric \(\sigma\). Write \(q=\nabla U,\ w=\sqrt{U^2+|q|^2},\ A=\nabla^2U+U\sigma\). For the physical surface
+\[
+ X(n)=C+n/U(n)
+\]
+the outward unit normal is \(N=(Un+q)/w\). In particular \((X-C)\cdot N=1/w\). The first and outward second fundamental forms, with the latter defined by \(dN\cdot dX\), are
+\[
+ G=(U^2 I+q q^\top)/U^4,\qquad II=A/(Uw).
+\]
+One can verify the second identity by substituting \(\rho=1/U\) in the radial expression
+\((\rho^2 I+2\,d\rho\,d\rho^\top-\rho\nabla^2\rho)/
+\sqrt{\rho^2+|d\rho|^2}\).
+
+Suppose \(r\|A\|_{\rm op}\le 1\) and \(r w\le1\) everywhere. For each nonzero tangent vector \(v\),
+\[
+ \frac{|II(v,v)|}{G(v,v)}
+ =\frac{U^3}{w}\frac{|A(v,v)|}{U^2|v|^2+(q\cdot v)^2}
+ \le \frac{U}{w}\|A\|_{\rm op}\le 1/r .
+\]
+Both signed principal curvatures are therefore bounded. The support relative to \(C\) is at least \(r\). For a signed offset \(|s|<r\), the tangent map \(I+s\,dN\) in physical coordinates is nonsingular, and \((X+sN-C)\cdot N>0\). Radial projection of that closed offset to the sphere is an orientation-preserving local diffeomorphism and a covering. Since the sphere is simply connected and the domain is connected it has one sheet. At a fixed ray direction \(e\), its intersection radius has derivative \(1/(e\cdot N)>0\) with respect to the signed offset, so distinct offsets never share a point. Every point at distance below \(r\) has a nearest point on the compact surface, hence is on one of these normal offsets and has a unique nearest point. This gives reach at least \(r\).
+
+Both hypotheses are convex in \(U\). The tensor \(A\) and the vector \((U,\nabla U)\) are linear in \(U\). Thus **any convex interpolation of a finite set of such positive radial reciprocals**, with arbitrary time-dependent spatial translations, retains the complete tube. A smooth choice of interpolation weights gives smooth physical time evolution. The criterion allows a permanent saddle: at one fixed direction and one fixed orthogonal tangent pair, require one directional value of \(A\) to be strictly positive and the other strictly negative on every section. Those two linear inequalities persist through the interpolation and imply negative Gauss curvature there. Material registration and equality of metrics are separate conditions.
+
+If \(U\) is the restriction of a polynomial in \(n\) of degree at most \(d\), a finite spherical net can certify both bounds. For a unit tangent \(v\) at \(n\), the tensor value is
+\[
+ A(v,v)=D^2P(n)[v,v]-DP(n)\cdot n+P(n).
+\]
+Simultaneous rotation of \(n,v\) by a one-parameter rotation of unit angular speed makes this scalar a trigonometric polynomial of degree at most \(d\). The same holds for \(\alpha U(n)+\beta\,dU(v)\) when \(\alpha^2+\beta^2=1\). The maximum absolute value of the first family over \(n,v\) is \(\max\|A\|\); the maximum of the second family is \(\max w\). At a global maximum of either family, the first derivative along any such rotation vanishes after choosing the sign. Bernstein's trigonometric inequality applied twice bounds the second derivative by \(d^2\) times that global maximum. Rotate a maximizer to a net point by at most the angular covering radius \(\delta\), carrying its tangent vector along. If \(d^2\delta^2<2\), then
+\[
+ \max\|A\|\le\frac{\max_{\rm net}\|A\|}{1-d^2\delta^2/2},
+ \qquad
+ \max w\le\frac{\max_{\rm net}w}{1-d^2\delta^2/2}.
+\]
+At each net point the two tangent eigenvalues and the full gradient suffice. No net of tangent directions or times is required. For a cubed sphere with each coordinate in \([-1,1]\) divided into \(m\) equal intervals, use the normalized face-cell centers. A segment in the unnormalized cube face has length at most \(\sqrt2/m\) from its cell center; normalization shortens its speed because the face is distance one from the origin. Thus \(\delta\le\sqrt2/m\).
+
+One can require positivity of \(U\) by applying the same maximum bound to a centered polynomial \(U-a\), for example with \(a\) midway between the recorded upper and lower values. For an initial containing ball with center \(O\), radius \(B\), and \(C\) strictly inside it, the exact initial-diameter condition is implied by the additional pointwise inequality
+\[
+ U(n)\ge
+ \bigl[-(C-O)\cdot n+\sqrt{((C-O)\cdot n)^2+B^2-|C-O|^2}\,\bigr]^{-1}.
+\]
+This lower bound need only be enforced at the initial time.
+
+The numerical implementation fits polynomials expressed as Legendre functions of linear forms in the three Cartesian coordinates. It uses the actual three physically repaired rolling sections, true marked and width directions, and both signs at a prescribed saddle. Its finite optimization constraints are independent of an eventual directed whole-sphere net calculation.
+
+[Physical fit and exchange of the signed directional constraints](../scripts/r940_fit_a_common_radius_budget_on_three_whole_reciprocal_spheres_by_actual_mark_and_signed_curvature_constraints.py).
+
+## Three realized finite spherical polynomials
+
+The fit uses the complete physical sections produced after the high-curvature repairs. At each of degrees 6, 9 and 12, it returns three polynomials. At degree six, the three maxima of \(r\|A\|\) on the 2,562-point exchange mesh are .816220, .879214 and .901642 at \(r=.987\). The three maxima of \(r w\) are .703257, .702229 and .715446. The minimum sampled values of \(U\) are .238226, .259379 and .194617. The largest displacement at an old marked direction from fitting the new radial polynomial is below .000312. The other degrees do not inherit any certificate for degree six.
+
+These are new physical surfaces. The earlier exact endpoint widths, the earlier free registration and its full metric residuals do not refer to these polynomials. Directed verification below uses the polynomial coefficients themselves, including a smooth material clock through the chosen finite markings.
+
+[All nine reciprocal-radius polynomials and sampled constraints](https://github.com/Rogerhu12/math-research-public/actions/runs/48748885364/artifacts/16502384738). ZIP SHA-256 9182c5d23c4d2d91c54c783613b4610c762608c29df1877f9fd0c0c71db6632c.
