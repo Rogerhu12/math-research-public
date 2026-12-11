@@ -28,12 +28,12 @@ def recover():
     return env['main']()
 
 
-def best_path(cost, states, base):
+def best_path(cost, states, base, first, last):
     n, m, _ = cost.shape
     dist = np.full(m, np.inf)
-    dist[base] = 0.
+    dist[first] = 0.
     changes = np.full(m, 10**8, dtype=int)
-    changes[base] = 0
+    changes[first] = 0
     prev = np.full((n,m),-1,dtype=int)
     for j in range(n):
         new = np.full(m,np.inf)
@@ -46,10 +46,10 @@ def best_path(cost, states, base):
             prev[j,b] = a
         dist, changes = new,count
     path = np.zeros(n+1,dtype=int)
-    path[-1] = base
+    path[-1] = last
     for j in range(n-1,-1,-1):
         path[j] = prev[j,path[j+1]]
-    return float(dist[base]),path
+    return float(dist[last]),path
 
 
 def main():
@@ -95,10 +95,10 @@ def main():
         raise ArithmeticError('the uniform admitted state is a different movie')
     d=float(arb(endpoint['initial_physical_diameter']).upper())
     marks=[str(v['lower']) for v in endpoint['signed']]
-    if any(not arb(v)>.3 for v in marks) or not arb(endpoint['image_motion'])>0:
+    if any(not arb(v)>arb(3)/10 for v in marks) or not arb(endpoint['image_motion'])>0:
         raise ArithmeticError('endpoint and signed material inputs do not pass')
     Y,M=ws[base].copy(),ms[base].copy()
-    fixed=(Y[[0,-1]].copy(),M[[0,-1]].copy())
+    # Every new shear fixes the same material labels used by the endpoint witnesses.
     g['proof']=endpoint;g['D']=d
     A=g['BA']=fit.Basis(fit.points((97,109),.437),*fit.SH,1)
     L=np.linalg.inv(np.linalg.cholesky(ref.at(q)))
@@ -120,8 +120,10 @@ def main():
         raise ArithmeticError(('unchanged frozen tensor calibration did not reproduce',real,peak))
     candidates=np.flatnonzero(np.max(e0,axis=1)>=real-.012)
     pick=sorted(candidates,key=lambda j:-e0[j].max())[:18]
-    active={t for j in pick for t in range(max(1,j-1),min(n,j+3))}
+    active={t for j in pick for t in range(max(1,j-1),min(n,j+3))}|{1,n-1}
+    endpoint_states=sorted({base,0,2,4})
     states=[list(range(m)) if j in active else [base] for j in range(n+1)]
+    states[0]=endpoint_states;states[-1]=endpoint_states
     nearby=set(j for j in range(n) if j in active or j+1 in active)
     quick=np.unique(np.r_[np.arange(0,len(q),max(1,len(q)//105)),
         [np.argmin(np.linalg.norm((q-xy+.5)%1.-.5,axis=1)) for xy in feet[pick,:,1:].reshape(-1,2)]])
@@ -146,6 +148,22 @@ def main():
            marks=marks,diameter=endpoint['initial_physical_diameter'],image=endpoint['image_motion'],
            menus=menus,uniform=base,knots=len(ts),registered_grid=[len(held),len(q)],geometry_grid=[len(gt),len(xyz)],
            free_knots=sorted(active),active_slabs=sorted(nearby),rounds=[],selected=False)
+    weights=np.load(p/'feasible_jet_entire_world_step_with_coefficient_supports_outside_the_actual_tight_focal_and_two_foot_neighborhoods.npz')['weights']
+    pairs={}
+    endpoints={}
+    for a in endpoint_states:
+        for b in endpoint_states:
+            Y[0]=ws[a][0];Y[-1]=ws[b][-1]
+            ep=endpoint if (a,b)==(base,base) else fit.preserved(
+                Y,g['source'],g['f'],g['c'],g['ix'],g['chart'],g['maps']['centers'][[0,-1]],weights,old_end)
+            good=all(arb(x['lower'])>arb(3)/10 for x in ep['signed']) and arb(ep['image_motion'])>0
+            info=dict(accepted=bool(good),diameter=ep['initial_physical_diameter'],
+                marks=[x['lower'] for x in ep['signed']],image=ep['image_motion'])
+            endpoints[str((a,b))]=info
+            if good:
+                pairs[(a,b)]=(ep,float(arb(ep['initial_physical_diameter']).upper())/d)
+    S['endpoint_pairs']=endpoints
+    if (base,base) not in pairs:raise ArithmeticError('missing uniform retained endpoints')
     saved=dict(nodes=ts,initial_slab_peaks=e0,initial_slab_witnesses=feet,held_time=held,held_material=q,geometry_time=gt)
     def save():
         fit.report(o,OUT,S)
@@ -158,21 +176,32 @@ def main():
             for b in states[j+1]:
                 if a==base and b==base:continue
                 put(j,a,b)
-                if np.min(fit.det_margin(M[j:j+2],g['locks'].radius))<=0:continue
+                try:
+                    fit.det_margin(M[j:j+2],g['locks'].radius)
+                except ArithmeticError as err:
+                    if 'nonpositive continuous material chart margin' not in str(err):raise
+                    continue
                 score,_=tensor(j,quick);cost[j,a,b]=max(score)
                 if not len(ht[j]):full[j,a,b]=True
         if j%32==0:
             save()
     allq=np.arange(len(q))
     for attempt in range(48):
-        lower,path=best_path(cost,states,base)
-        r=dict(attempt=attempt,lower=lower,changes=int(np.count_nonzero(path!=base)))
+        lowpaths=[]
+        for (a,b),(ep,scale) in pairs.items():
+            admissible=np.where(safe & (geom_peak*scale>=1.),np.inf,cost)
+            bound,path=best_path(admissible,states,base,a,b)
+            lowpaths.append((bound,a!=base or b!=base,np.count_nonzero(path!=base),a,b,path))
+        lower,_,_,first,last,path=min(lowpaths,key=lambda row:row[:5])
+        ep,scale=pairs[first,last]
+        r=dict(attempt=attempt,lower=lower,first=first,last=last,changes=int(np.count_nonzero(path!=base)))
         S['rounds'].append(r);save()
         if lower>=real-1e-7:
             S['finite_graph_lower']=lower;break
         C=install(path)
-        if not np.array_equal(Y[[0,-1]],fixed[0]) or not np.array_equal(M[[0,-1]],fixed[1]):
-            raise ArithmeticError('fixed endpoint material or physical data changed')
+        if any(not np.array_equal(Y[j],ws[k][j]) or not np.array_equal(M[j],ms[k][j])
+               for j,k in ((0,first),(-1,last))):
+            raise ArithmeticError('endpoint material or physical data changed in reconstruction')
         margin=min(float(np.min(fit.det_margin(M[j:j+2],g['locks'].radius))) for j in range(n))
         if margin<=0:raise ArithmeticError('unexpected failure of the edgewise positive material bound')
         edges=[(j,int(a),int(b)) for j,(a,b) in enumerate(zip(path[:-1],path[1:]))]
@@ -186,21 +215,24 @@ def main():
         if achieved>=real-1e-7:save();continue
         failed=[];gp=0.
         for j,a,b in edges:
-            if safe[j,a,b]:continue
+            if safe[j,a,b]:
+                if geom_peak[j,a,b]*scale>=1.:raise ArithmeticError('excluded geometry edge on selected path')
+                continue
             if len(geo[j]):
                 v=fit.price(Y,ts,geo[j],geom,())[0]
                 z=float(np.max(v[:,2:4]));geom_peak[j,a,b]=z;gp=max(gp,z)
-                if z>=1.:
-                    cost[j,a,b]=np.inf;failed.append([j,a,b,z]);continue
+                if z*scale>=1.:
+                    failed.append([j,a,b,z*scale])
             safe[j,a,b]=True
-        r.update(new_geometry_peak=gp,failed_edges=failed)
+        r.update(new_geometry_peak=gp*scale,failed_edges=failed)
         if failed:save();continue
         if achieved< S.get('peak',real)-1e-7:
             S.update(selected=True,peak=float(achieved),world_sha=fit.digest(Y),
                 material_sides=np.max([sides[e] for e in edges],axis=0).tolist(),
                 actual_world_changed=fit.digest(Y)!=S['source'],
-                full_geometry_peak=max(float(geom_peak[e]) for e in edges),
-                endpoint=endpoint,material_det_floor=margin,selected_round=attempt)
+                full_geometry_peak=scale*max(float(geom_peak[e]) for e in edges),
+                diameter=ep['initial_physical_diameter'],marks=[v['lower'] for v in ep['signed']],
+                image=ep['image_motion'],endpoint=ep,material_det_floor=margin,selected_round=attempt)
             saved.update(path=path.copy(),selected_ticks=C.copy(),material_ticks=M.copy())
             save()
             times=np.unique(np.r_[gt[::5],ts[list(active)],0.,1.])
@@ -212,6 +244,21 @@ def main():
         # A fully priced minimizing path whose realized score equals the graph lower bound is optimal.
         if achieved<=lower+1e-13:
             S['finite_graph_lower']=lower;break
+    if S['selected']:
+        from directed_energy_pairs import integrate,distance
+        prior=record['current_world_certified_marked_matrices']
+        cache={fit.digest(K[i]):[arb(v) for v in mat] for i,mat in zip(prior['ids'],prior['matrices'])}
+        chosen=saved['path']
+        ends=[ws[int(chosen[k])][k] for k in (0,-1)]
+        new={fit.digest(x):x for x in ends if fit.digest(x) not in cache}
+        if new:
+            matrices,_=integrate(list(new.values()),o)
+            cache.update(zip(new,matrices))
+        low,high=distance(cache[fit.digest(ends[0])],cache[fit.digest(ends[1])])
+        S['directed_final_endpoint_pair']=dict(range=[str(low),str(high)],
+            relative_common_lower=str(((low-1)/(low+1)).lower()),
+            raw_physical_worlds=[fit.digest(x) for x in ends],
+            matrices=[list(map(str,cache[fit.digest(x)])) for x in ends])
     S['finished']=True;save()
     print('actual knot graph full material tensor and endpoint-preserving world',
           {k:S.get(k) for k in ('baseline','selected','peak','finite_graph_lower','world_sha',
