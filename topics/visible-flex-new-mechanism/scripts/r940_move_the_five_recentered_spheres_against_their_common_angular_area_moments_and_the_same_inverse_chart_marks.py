@@ -78,16 +78,31 @@ def main():
     _,_,reference_area,reference_mean,_=free.geo.moments(v,np.zeros_like(v),B@don,quadrature_weights,0.,0.,True)
     def section(c):return free.prev.Section(m,c,float(bal['offset']),tab,quadrature_weights,don,[reference_mean,reference_mean**2-4*np.pi*reference_area])
     times=np.arange(5)/4;mix=np.stack((1-times,times,4*times*(1-times)),axis=1)
+    restart=root/'accepted-physical-state'
+    saved_state=restart/'different-real-spheres-from-common-area-moments-and-the-same-material-correspondence.npz'
+    if saved_state.exists():
+        with np.load(saved_state) as saved:
+            P=saved['physical'].copy()
+            rec=saved['history'].tolist()
+            tries=saved['tries'].tolist()
+    else:
+        rec=[];tries=[]
     worlds=[section(c) for c in mix@P];charts=[];L=cfg['degree']
     for j,sc in enumerate(worlds):
-        s=get('continued-centered-true-section-'+str(j)+'.npz')
-        ch,_,_=prev.fit(sc,(s['harmonic'],s['boost'],s['gauge']),cfg,cfg['first_steps'])
+        if saved_state.exists():
+            with np.load(restart/f'jointly-centered-and-rotated-physical-section-{j}.npz') as s:
+                ch=base.Coordinates.__new__(base.Coordinates)
+                ch.c=s['harmonic'].copy();ch.a=s['boost'].copy();ch.phase=s['gauge'].copy()
+            ch.L=int(np.sqrt(len(ch.c)))-1;ch.anchor=smooth.gauss(48,103)[0]
+        else:
+            s=get('continued-centered-true-section-'+str(j)+'.npz')
+            ch,_,_=prev.fit(sc,(s['harmonic'],s['boost'],s['gauge']),cfg,cfg['first_steps'])
         charts.append(ch)
     D=prev.movie.Diameter(m,joint.sphere(3)[0]);D.exchange(worlds[0]);diam=max(D.values(worlds[0]))
     guard=[core.ContactBank(axes) for _ in times]
     n0=core.normalize(marks['directions'])
     X=core.physical(worlds[0],n0)[1];target=charts[0].jets(n0)[0]
-    search=joint.sphere(5)[0];tri=charts[-1].jets(search)[0];tree=cKDTree(tri)
+    search=joint.sphere(5)[0]@Rotation.from_rotvec([.063,-.017,.049]).as_matrix();tri=charts[-1].jets(search)[0];tree=cKDTree(tri)
     sample=core.physical(worlds[-1],search)[1]
     sectors=HarmonicRotations(ll);states=[AreaSection(sc,ch,ll) for sc,ch in zip(worlds,charts)]
     m0=states[0].moments();b0=states[-1].moments()
@@ -128,13 +143,16 @@ def main():
         mx=states[i].moments()
         rotations5.append(min(rotations,key=lambda R:gaps(common,sectors.apply(mx,R)).max()))
     rotations5.append(endrot)
-    for ch,R in zip(charts,rotations5):ch.phase=ch.phase@R
+    if not saved_state.exists():
+        for ch,R in zip(charts,rotations5):ch.phase=ch.phase@R
     (out/'terminal-rotation-search-with-the-same-physical-material-endpoints.json').write_text(json.dumps(real))
     print('SAME ROTATION FOR MOMENT SPECTRA AND ACTUAL SIGNED MARKS',min(real),'best moment only',min(real,key=lambda z:z[-1]),flush=True)
     def full(P,cs,exchange):
         ws=[section(c) for c in mix@P];qs=[AreaSection(x,y,ll) for x,y in zip(ws,cs)]
         mm=np.stack([q.moments() for q in qs]);tg=cs[0].jets(n0)[0]
-        seeds=cs[-1].jets(search)[0];where,err=cs[-1].inverse(tg,search[cKDTree(seeds).query(tg)[1]]);assert err<3e-8
+        seeds=cs[-1].jets(search)[0]
+        where,err=cs[-1].inverse(tg,search[cKDTree(seeds).query(tg)[1]])
+        if not np.isfinite(err) or err>=3e-8:raise ArithmeticError(f'terminal inverse residual {err}')
         X,Y=core.physical(ws[0],n0)[1],core.physical(ws[-1],where)[1]
         weights=[free.weights(X,Y,s,500) for s in (1,-1)]
         amp=np.array([core.smooth_motion(X,Y,w,s)[0] for w,s in zip(weights,(1,-1))])
@@ -147,10 +165,12 @@ def main():
         price=gap+cfg['mark_weight']*max(0.,.3*diam+cfg['mark_slack']-min(amp))+cfg['geom_weight']*max(0.,.1*diam+cfg['radius_slack']-min(f))
         return price,gap,ws,qs,mm,where,weights,amp,diam,min(f),err
     ns=cfg['columns'];cuts=np.cumsum([0,*ns]);nphys=cuts[-1];N=nphys+12;dh=2e-6
-    dirs=np.eye(49)[1:1+max(ns)];rec=[];tries=[]
+    dirs=np.eye(49)[1:1+max(ns)]
+    first=int(rec[-1][0]) if rec else 0
+    if rec:rec.pop()  # The inherited end state is rechecked at the identical physical coefficients.
     # The angular basis is evaluated in a longitude frame away from its two coordinate poles.
     fitting_rays=joint.sphere(3)[0]@Rotation.from_rotvec([.026,.055,.079]).as_matrix()
-    for step in range(cfg['steps']+1):
+    for step in range(first,cfg['steps']+1):
         cost,gap,ws,qq,mm,where,weights,amp,diam,rr,err=full(P,charts,True)
         train=[base.prices(x,y,fitting_rays,cfg['density']) for x,y in zip(ws,charts)]
         scalar=base.fit_scalar(train,cfg['density']);audit=joint.sphere(4)[0]@Rotation.from_rotvec([.03,-.057,.061]).as_matrix()
@@ -158,7 +178,7 @@ def main():
         metric=[np.abs(eig+(H@scalar)[:,None]).max() for eig,H in evals]
         rec.append([step,cost,gap,*amp,diam,rr,err,*metric])
         print('FULL MOMENTS TRUE ROTATIONS AND THE SAME REGISTERED SCALAR SPHERE',rec[-1],flush=True)
-        np.savez_compressed(out/'different-real-spheres-from-common-area-moments-and-the-same-material-correspondence.npz',physical=P,axes=axes,profiles=mm,scalar=scalar,initial=n0,terminal=where,weights=weights,history=rec,tries=tries,times=times)
+        np.savez_compressed(out/'different-real-spheres-from-common-area-moments-and-the-same-material-correspondence.npz',physical=P,axes=axes,profiles=mm,scalar=scalar,initial=n0,terminal=where,weights=weights,history=rec,tries=np.asarray(tries,dtype=float),times=times)
         for i,c in enumerate(charts):
             np.savez_compressed(out/(f'jointly-centered-and-rotated-physical-section-{i}.npz'),harmonic=c.c,boost=c.a,gauge=c.phase)
         if step==cfg['steps']:break
@@ -216,7 +236,12 @@ def main():
                 yy=y.jets(q.n)[0];y.phase=y.phase@rigid_match(yy,q.y,q.round)
                 if i:y.phase=y.phase@Rotation.from_rotvec(scale*sol.x[nphys+3*(i-1):nphys+3*i]).as_matrix().T
                 centered.append(y)
-            trial=full(Pnew,centered,False)
+            try:
+                trial=full(Pnew,centered,False)
+            except (np.linalg.LinAlgError,ArithmeticError) as error:
+                print('UNRESOLVED TRIAL ANGULAR INVERSE',step,float(scale),str(error),flush=True)
+                tries.append([step,scale,None,None,None,None,None,None])
+                continue
             tries.append([step,scale,trial[0],trial[1],*trial[7],trial[8],trial[9]])
             if trial[0]<cost-2e-6:
                 P=Pnew;charts=centered;accepted=True;break
