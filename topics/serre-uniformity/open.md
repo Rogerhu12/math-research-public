@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-formal-immersion-and-uniqueness-in-each-matched-eisenstein-sign-disk**（已证明）：[完整证明](results/R2119-formal-immersion-and-uniqueness-in-each-matched-eisenstein-sign-disk.md)。Eisenstein Cartan 匹配的 j=0 sign 盘，q≥5 且 q∤p(p−(−1/p)) 时高斯平方商形式浸入；每个几何盘至多一个 Q(i) 点。用判别式三四元数序的邻点计数处理三阶稳定子。
+
+两枚 CM 标记在 Q(√−3) 而非 Q(i)。R2065 已排充分大 p 的 ±1 二标，仍需一般二标的点。 将尖点微分的整分离用于一般二标的多中心限制，比较同一新形式因子的实际秩。
+
 **R2119-a-genuine-auxiliary-unipotent-mordell-weil-direction-for-every-newform-at-a-pole**（已证明）：[完整证明](results/R2119-a-genuine-auxiliary-unipotent-mordell-weil-direction-for-every-newform-at-a-pole.md)。真极 q，阶 pM，满像 d 且 1+d<q^M。在 p²d² 的每个因子层的新形式上实际 U_d 非平凡秩至少是 Hecke 域加 ζ_d 的次数。包括单素域上的 d 环类形式。
 
 满原标记的非零支未必落在指定的 p 角。 用双线性配对和同一尖点 Fourier 系数筛原角。
