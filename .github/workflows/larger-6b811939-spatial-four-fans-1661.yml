@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=d60d8ede5e4a7d4155ca524be2d1ac8fb15716d9
+          baseline=18eeb8ee91eb9e41e4c5353f909e48511d44c27a
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -29,7 +29,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Certify the closed positive product cap through all physical inclinations
+      - name: Certify residual inclinations allowing direct contact with the convex upper lid
         shell: bash
         run: |
           set -euo pipefail
@@ -273,7 +273,7 @@ jobs:
                   json.dump(data,open('straight_face.json','w'))
               assert any('area' in x for x in data.values())
           STRAIGHT_FACE
-          cat > core_cert.py <<'CORE_CERT'
+          cat > core_tail.py <<'CORE_TAIL'
           """Uniform positive cap and both complete shoulder contacts. Integer endpoints at 1e-16."""
           import math,json
           from straight_face import E,D,Q,d,w,L,PI as pi,ce,enc,qtr as f,hull,acos,mixed as mn,big as mx,sqrt,sq,upper as pos,sinbox as S,cosbox as C
@@ -351,7 +351,16 @@ jobs:
               rmax=h*(W-Y)+q*(zmax-Cs);rall=h*(W-Y)+q*(H-Cs)
               cl=1-pos(rmax)/2;sl=sqrt(pos(1-sq(cl)))
               ux=2*S(r-P)+e*C(j-P)
-              data=dict(
+              # Allow cap-clip contact. Test the retained cap centres directly.
+              xc=X+ext*ca0-sa0*cc
+              yc=Y1+ext*cc-ss*ca0
+              zl=H-Z-Z1-ext*(sa0+ss)+1-ca0+sq(ca0)*ca0*(1-cc)
+              rhi=q*(H-Cs)-h*(Y-yc)
+              ulo=h*(zl-Cs)+q*(Y-yc)
+              di=R-sqrt(sq(pos(xc-xs))+sq(pos(R-ulo)))
+              if (q*(xc-xs)+ulo-R).a>=0 and (xc-xs).a>=0:di=c*(p+q*ulo-xc)
+              clear=mx(xs-xc,mx(-rhi,mn(di,sq(di)+sq(pos(2-rhi))-4)))
+              data=dict(clear=clear,
                   belt=B-f(2,100),low=Cs,b=b,cb=cb,bmargin=ca0-cb,alpha=sa0,
                   Tcheck=pi-r,chi=pi/2-r+j,
                   first=t-ext,second=e,angle=cc-cj,
@@ -361,10 +370,10 @@ jobs:
                   smallR=E(1) if R.a>2*D else mn(2-rall,sq(R)-pos(rall)*(4-pos(rall))),
                   acute=mx(V-star,pi/2-j+P),obtuse=mx(j-P,cl-S(pos(P-j))),
                   xcone=(1+sq(cx*sr))*sq(1+sq(cx*sr))-1-sq(cx),
-                  top=H-stop-cost(A-cx*(stop-Cl),rc/la-1,sa0,ca0)-cost(W,rc/mu-1,ss,cc),
+                  top=H-Cl-cost(A,rc/la-1,sa0,ca0)-cost(W,rc/mu-1,ss,cc),
                   sx=(F-ext)*(ca0-sa0*cx)-pos(sa0-cx*(rc/mu-1))*(1-cc),
                   sy=(t-ext)*(cc-ss*cy)-pos(ss-pos(cy)*(rc/la-1))*(1-ca0)-pos(-cy)*(Z+ext*sa0-sq(cc)*cc*(1-ca0)),
-                  sz=H-stop-Z-Z1-ext*(sa0+ss)+1-ca0+sq(ca0)*ca0*(1-cc),
+                  sz=zl-V,
                   narrow=f(1,100)-m)
               ytest=f(1,1000)
               data.update(lowwall=h*(Y-ytest)-q*(Cl-Cs))
@@ -404,34 +413,22 @@ jobs:
               return d,z
           if __name__=='__main__':
               print('CAP',a,m,F,g,U,rc)
-              for k in range(11):
-                  try:one(k,10)
-                  except Exception:
-                      import traceback;traceback.print_exc()
-              _,z=one(1,1)
-              A,W,H,M,Hx,I,Cl=[z[k] for k in ['A','W','H','M','Hx','topx','C']]
-              V=[(A,W,Cl),(M,W,Hx),(I,W,H)]
-              V+=[(y,x,-z) for x,y,z in V]
-              rad=E(0)
-              for x,y,z in V:
-                  for xx,yy,zz in V:rad=mx(rad,sq(x+xx)+sq(y+yy)+sq(z-zz))
-              print('DIAMETER',sqrt(rad)+2,flush=True)
-              for i in range(64):
+              for i in range(18,64):
                   cells(i,64)
                   print('TRACK',i,len(out),miss[:1],flush=True)
                   if len(miss)>8:break
               print('MINIMA',{k:min(row[2][k][0] for row in out) for k in out[0][2]} if out else {},flush=True)
               print('MISSED',miss,flush=True)
-              json.dump(dict(cells=out,miss=miss,diameter=enc(sqrt(rad)+2)),open('core_cert.json','w'),separators=(',',':'))
-          CORE_CERT
-          python -u core_cert.py | tee core_cert_trace.txt
-          sha256sum straight_face.py core_cert.py core_cert_trace.txt core_cert.json
+              json.dump(dict(cells=out,miss=miss),open('core_tail.json','w'),separators=(',',':'))
+          CORE_TAIL
+          python -u core_tail.py | tee core_tail_trace.txt
+          sha256sum straight_face.py core_tail.py core_tail_trace.txt core_tail.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-140
+          name: spatial-meridians-141
           path: |
             ${{ runner.temp }}/straight_face.py
-            ${{ runner.temp }}/core_cert.py
-            ${{ runner.temp }}/core_cert_trace.txt
-            ${{ runner.temp }}/core_cert.json
+            ${{ runner.temp }}/core_tail.py
+            ${{ runner.temp }}/core_tail_trace.txt
+            ${{ runner.temp }}/core_tail.json
