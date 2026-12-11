@@ -1,0 +1,255 @@
+name: Enclose all second derivative corrections of the fourth-level convex selection
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-enclose-fourth-corrections-for-the-full-normal-tube.yml]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  cone:
+    strategy:
+      fail-fast: false
+      matrix:
+        section: [0, 1, 2, 3, 4, 5]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SECTION: ${{ matrix.section }}
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Read the governing changes on the whole material sphere
+        run: |
+          set -eu
+          git clone --quiet --depth=4 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=97126922dbe4be31db601999db9b5932824da4f1
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          git diff "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          git diff --quiet "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          echo "READ_HEAD $(git rev-parse origin/main)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+      - name: Enclose the five material jet rows of each candidate over all native roots
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          gh api repos/Rogerhu12/math-research-public/git/blobs/cbf2a2cbeeaaece223ee7aceb3c0ab11d97b52d0 --jq .content | base64 -d > base.json
+          test "$(git hash-object base.json)" = cbf2a2cbeeaaece223ee7aceb3c0ab11d97b52d0
+          python -c "import json,pathlib; pathlib.Path('coupled.py').write_text(json.loads(pathlib.Path('base.json').read_text())['coupled.py'])"
+          cat > fourth_variations.py <<'SIGNED_ROWS'
+          """Bound all 15 Cartesian corrections on every native R2118 space-time root, including the pole."""
+          from math import comb
+          from pathlib import Path
+          import sys,hashlib,json
+          import numpy as np
+          from flint import arb,arb_mat,ctx
+          import io
+          import os
+          import coupled as S
+          g=S
+          ctx.prec=320
+          NT=840;NR=900;NQ=426;M=72
+          def ax(v):
+              a,b=float(v).as_integer_ratio()
+              return arb(a)/b
+          def cast(v):
+              a=float(v.mid())
+              assert abs(v-ax(a))<arb('1.e-14')*(1+abs(v))
+              return a
+          def jac(n,a,b,x):
+              if n<=0:return []
+              ret=[arb(1)]
+              if n>1:ret.append((a-b+(a+b+2)*x)/2)
+              for k in range(2,n):
+                  s=a+b;v=(2*k+s-1)*((2*k+s)*(2*k+s-2)*x+a*a-b*b)
+                  ret.append((v*ret[-1]-2*(k+a-1)*(k+b-1)*(2*k+s)*ret[-2])/(2*k*(k+s)*(2*k+s-2)))
+              return ret
+          def radial_tables(side):
+              X,R=ax(S.X),ax(S.geom.R);M0=71
+              yg=[];A={}
+              for j in range(NR+1):
+                  th=arb.pi()*j/NR;x=arb(1) if j==NR else arb(0) if not j else (1-th.cos())/2
+                  yg.append(cast(x))
+              if not side:
+                  q=np.zeros((3,NR+1,75))
+                  for j in range(NR+1):
+                      th=arb.pi()*(NR-j)/NR;v=th.cos()
+                      for l in range(75):
+                          t=(l*th).cos()
+                          if j in (0,NR):
+                              p=arb(l*l)*((-1)**(l-1) if j==0 and l else 1)
+                              h=arb(l*l*(l*l-1))/3*((-1)**l if j==0 else 1)
+                          else:
+                              p=l*(l*th).sin()/th.sin()
+                              h=(v*p-l*l*t)/(1-v*v)
+                          q[:,j,l]=[cast(t),cast(2*p/X),cast(4*h/X**2)]
+                  for m in range(M):
+                      # Signs of angular first derivatives are supplied by the angular table.
+                      A[m]=np.stack((q[1],m*q[0],q[2],m*q[1],-m*m*q[0]))
+              else:
+                for m in range(M):
+                  v=np.zeros((5,NR+1,40))
+                  for j in range(NR+1):
+                      th=arb.pi()*j/NR;y=arb(1) if j==NR else arb(0) if not j else (1-th.cos())/2
+                      t=2*y*y-1
+                      a=jac(40,0,m,t);b=jac(39,1,m+1,t);c=jac(38,2,m+2,t)
+                      for k in range(40):
+                          b1=2*(k+m+1)*b[k-1] if k else arb(0)
+                          b2=4*(k+m+1)*(k+m+2)*c[k-2] if k>1 else arb(0)
+                          g=m*y**(m-1)*a[k] if m else arb(0)
+                          l=m*(m-1)*y**(m-2)*a[k] if m>=2 else arb(0)
+                          term=b1*y**m
+                          d=(g+b1*y**(m+1))/R
+                          v[:,j,k]=[cast(d),cast(g/R),cast((l+(2*m+1)*term+b2*y**(m+2))/R**2),
+                                    cast((l+m*term)/R**2),cast((-l+term)/R**2)]
+                  A[m]=v
+              return np.array(yg),A
+          def bins(array,idx,axis,op):
+              a=np.moveaxis(array,axis,0);which=np.minimum if op=='min' else np.maximum
+              # Enclose all nodes from floor(lower) through ceil(upper), with outward neighboring cells for rounded endpoints.
+              lo=np.clip(idx[:-1]-1,0,len(a)-1);hi=np.clip(idx[1:]+2,0,len(a)-1)
+              b=which.reduceat(a,lo,axis=0)
+              for shift in (0,1,2,3):b=which(b,a[np.clip(idx[1:]+shift-1,0,len(a)-1)])
+              return np.moveaxis(b,0,axis)
+          def ndiff(v,axis,left_odd=False,right_odd=False):
+              v=np.moveaxis(v,axis,0);z=float(abs(v[:-2]+v[2:]-2*v[1:-1]).max())
+              if not left_odd:z=max(z,float(abs(2*(v[1]-v[0])).max()))
+              if not right_odd:z=max(z,float(abs(2*(v[-2]-v[-1])).max()))
+              return z
+          def corrected(L,m):
+              D,K=74,40
+              X,R=g.exact(g.X),g.exact(g.geom.R)
+              rx,rxx=map(g.exact,g.seam)
+              def cheb(l,s,d):
+                  if d==0:return arb(s**l)
+                  if d==1:return 2*s**(l+1)*l*l/X
+                  return 4*s**l*l*l*(l*l-1)/(3*X*X)
+              J=arb_mat([[cheb(l,s,d) for l in range(6)] for s in (-1,1) for d in range(3)]).inv()
+              d1=[(m+2*j*(j+m+1))/R for j in range(K)]
+              d2=[(m*(m-1)+(4*m+2)*j*(j+m+1)+2*j*(j-1)*(j+m+1)*(j+m+2))/(R*R) for j in range(K)]
+              rows=[]
+              for s in (-1,1):
+                  for d in range(3):
+                      active=s==1 or (m%2==0 and d in (0,2)) or (m%2==1 and d==1)
+                      target=([arb(1)]*K,[rx*v for v in d1],[rx*rx*e+rxx*v for e,v in zip(d2,d1)])[d] if s==1 else [arb(0)]*K
+                      rows.append([cheb(l,s,d) if active else arb(0) for l in range(D+1)]+[-v for v in target])
+              G=J*(arb_mat(rows)*L)
+              for j in range(6):
+                  for k in range(L.ncols()):L[j,k]-=G[j,k]
+              return L
+          
+          
+          NEW_A=[(16568089257,"9efdf2b1bc85fc829a203cb1e6e23ef35b774dccafa088555629d9603a8db84a"),
+                 (16568123695,"6abf32192a823b1ec028849dc83c3313bd2e1ccb48f231fd86544cc597054979"),
+                 (16568049043,"85663dce89796f1f20f41a91eaa790ac95e95b6d0580c0bc6ec81459774402e3")]
+          
+          def rows129(nodes):
+              xs=list(map(ax,nodes))
+              ww=[arb((-1)**k)/(2 if k in (0,128) else 1) for k in range(129)]
+              base=ww[0]
+              for x in xs[1:]:base*=xs[0]-x
+              rows=[];clock=[]
+              for j in range(NT+1):
+                  t=arb(0) if j==0 else (arb(1) if j==NT else (1-(arb.pi()*j/NT).cos())/2)
+                  pref=[arb(1)]
+                  for x in xs:pref.append(pref[-1]*(t-x))
+                  after=arb(1);r=[None]*129
+                  for k in range(128,-1,-1):
+                      r[k]=pref[k]*after*ww[k]/base;after*=t-xs[k]
+                  assert abs(sum(r)-1)<arb(1)/10**8 and sum(map(abs,r))<8
+                  clock.append(cast(t));rows.append(list(map(cast,r)))
+              assert 1/(128*arb.pi()/(2*NT)).cos()<arb(11)/10
+              return np.array(clock),np.array(rows)
+          
+          def actual_group(side,idx):
+              a,h=NEW_A[idx]
+              payload=S.get_file(a,h).read("coupled-state.npz")
+              mats=S.read_state(16570721446,"3068c08f7e38208002a497cf79bac9869ad1e88ad915b6ed3819877a1cd1bbc6","fourth-basis.npz","afc90f94d284726fb5990a3af16a8af3367f2ad1888c3a6cd1d4aedc08513e7c")
+              with np.load(io.BytesIO(payload),allow_pickle=False) as z:
+                  U=z["U"].copy();tt=z["t"].copy()
+                  assert z["cfg"][:3].tolist()==[74,71,40] and not U[0].any()
+              time,W=rows129(tt)
+              ret=[];mass=0.;offset=0
+              for h in range(3):
+                  raw={};absolute=np.zeros(129)
+                  for m in range(int(h!=2),72,2):
+                      L=S.lin(mats[f"m{m}"])
+                      if not side:L=corrected(L,m)
+                      end=offset+L.ncols()
+                      LL=S.lin(U[:,offset:end])*L.transpose()
+                      c=np.array([[S.rnd(v) for v in row] for row in LL.tolist()])
+                      raw[m]=W@c
+                      absolute+=np.sum(abs(c),axis=1)
+                      offset=end
+                  mass=max(mass,float(absolute.max()))
+                  ret.append(raw)
+              assert offset==U.shape[1] and mass<3
+              return time,[(ret,74,40,mass*(1+1.e-10)+1.e-28)]
+          
+          def run(side,idx):
+              rr,tables=radial_tables(side)
+              time,groups=actual_group(side,idx)
+              ang=[]
+              for h in (0,1):
+                  ang.append(np.array([[cast((arb.pi()*j*m/(2*NQ)).sin() if h else (arb.pi()*j*m/(2*NQ)).cos()) for j in range(NQ+1)] for m in range(M)]))
+              r=(S.yk/S.geom.R if side else S.xk/S.X)
+              rid=np.clip(np.searchsorted(rr,r,side='right')-1,0,NR)
+              qid=np.floor((2*np.arctan(np.arange(13)/12))*(2*NQ/np.pi)).astype(int)
+              breaks=np.r_[np.linspace(0.,.25,5),np.linspace(.25,.75,5)[1:],np.linspace(.75,1.,5)[1:]]
+              tid=np.clip(np.searchsorted(time,breaks,side='right')-1,0,NT)
+              bounds=np.zeros((2,12,len(r)-1,12,5,3));meta=[]
+              span=np.array([np.pi*128/NT,np.pi*(149 if side else 74)/NR,np.pi*71/(2*NQ)])
+              sec=float(np.prod(1./np.cos(span/2)))*(1.+1.e-10)
+              for ax0 in range(3):
+                for jet in range(5):
+                  mn=np.full((NT+1,len(r)-1,12),np.inf);mx=-mn
+                  ds=np.zeros(3);old=None;top=0.
+                  at=(ax0==1)^(jet in (1,3));sgn=-1. if jet in (1,3) and ax0!=1 else 1.
+                  for start in range(0,NT+1,12):
+                      end=min(NT+1,start+12)
+                      co=np.zeros((end-start,NR+1,M))
+                      for raw,d,k,mass in groups:
+                          for m,v in raw[ax0].items():
+                              vec=v[start:end,d+1:] if side else v[start:end,:d+1]
+                              b=tables[m][jet,:,:k if side else d+1]
+                              co[:,:,m]+=vec@b.T
+                      value=sgn*(co@ang[int(at)]);top=max(top,float(np.max(abs(value))))
+                      ds[1]=max(ds[1],ndiff(value,1));ds[2]=max(ds[2],ndiff(value,2,at,(ax0==0)^(jet in (1,3))))
+                      extended=value if old is None else np.concatenate((old,value))
+                      if len(extended)>=3:ds[0]=max(ds[0],float(abs(extended[2:]+extended[:-2]-2*extended[1:-1]).max()))
+                      if start==0:ds[0]=max(ds[0],float(abs(2*(value[1]-value[0])).max()))
+                      if end==NT+1:ds[0]=max(ds[0],float(abs(2*(extended[-1]-extended[-2])).max()))
+                      old=extended[-2:].copy()
+                      for vec,op in ((mn,'min'),(mx,'max')):
+                          vec[start:end]=bins(bins(value,rid,1,op),qid,2,op)
+                  # Delta is sampled after clearing the two almost-unit R2151 denominators.
+                  B=max(float(abs(v[jet]).max()) for v in tables.values())
+                  mass=sum(g[-1] for g in groups)
+                  eps=5.e-12*(1+B)*(mass+1.e-15)+2.e-13
+                  margin=sum(sec*(u+4.1*eps+1.e-14*(1+top))/(1.-sec*d*d/12.) for u,d in zip(ds,span))/8.
+                  margin+=eps+3.e-8*sec*(top+eps)
+                  margin=margin*(1.+1.e-9)+1.e-14
+                  bounds[0,:,:,:,jet,ax0]=bins(mn,tid,0,'min')-margin
+                  bounds[1,:,:,:,jet,ax0]=bins(mx,tid,0,'max')+margin
+                  meta.append([ax0,jet,top,eps,margin,*ds.tolist()])
+                  print('CORRECTION_BOUND',side,*meta[-1][:5],flush=True)
+              path='fourth-candidate-%d-chart-%d.npz'%(idx,side)
+              np.savez_compressed(path,bounds=bounds,meta=meta,breaks=breaks,side=side,candidate=idx)
+              print('FOURTH_GLOBAL',idx,side,np.max(abs(bounds),axis=(0,1,2,3)).tolist(),flush=True)
+              print('CORRECTION_SHA256',idx,side,hashlib.sha256(Path(path).read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':
+              part=int(os.environ['SECTION']);run(part%2,part//2)
+          SIGNED_ROWS
+          python -u fourth_variations.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fine-sphere-fourth-signed-jets-${{ matrix.section }}
+          path: ${{ runner.temp }}/fourth-candidate-*-chart-*.npz
+          if-no-files-found: error
