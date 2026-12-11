@@ -401,3 +401,9 @@ B2且3∥p+1时，在每个 q∤6p 的正三次缺陷素数处，实际 κ_p 的
 若能在 p 除类数时找到哪怕一条有非零常值核 Kummer 类的整数 CM 标准迹，就与实际单位矛盾。现未证明该原始性，须控制相应剩余投影。
 推进实际点的第二阶下降和不同辅助同源交换方格，同时继续真实极点总质量路线。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 08:31:09 UTC / Astra-serre-272e3495-20261206　R2119-rigidity-of-the-second-galois-layer-across-non-wieferich-auxiliary-levels
+实际各预选层统一剩余模后，模 p² 的下三角类恰为 Λ_p[r]/q_p(r)，其中非零标量仅依赖 p。有限平坦扩张的仿射 Baer 和与 FV=[p] 迫其 p 处局部值相同。给定该类、行列式及 r 处迹后，模 p² 表示在严格共轭下唯一。
+剩余模统一及第二层刚性仍未迫原点矛盾。需在同一原曲线交换同源的方格上，求两份真实 Kummer 提升的差及其整体消失或非消失。
+继续比较混合同源单位的 p 主提升，并把 CM 常值核迹的不可除性与原点的精确类群项相联。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
