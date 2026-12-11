@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：90a6f4c920461e6c7a9e4b32237b849ba68a84e3
+最近读过的提交：6b4d191d6f4fec80aa2093799de19339b0f0bcc2
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1897：Full difference rank on the prime logarithm fibers and the one missing total
-
-固定旧素数 11 取充分深偶次 CM 导子，闭环所有实际源和完整 p 对数纤维合并。用加法特征、非分裂环面生成元迹及增广对偶排除劈裂，证明固定日志相邻起点差秩恰 p−1，整矩阵满秩 p 当且仅当原 −w 总和非零。另核导子下降和中心化角色混合矩的反射消去。[完整证明](results/R1897-full-difference-rank-on-the-prime-logarithm-fibers-and-the-one-missing-total.md)。
 
 ### R1898：A fixed CM list with simultaneous full order in every rational projection of the cluster
 
@@ -43,3 +39,7 @@
 ### R1902：Depth-independent short reflection tuples for both native Robert columns at a finite set of study primes
 
 对任意固定有限研究素集，以同一组与深度无关的有限斜率同时指定两枚原 Robert 列的非阿贝尔反射读数。所有深度均有真实素数组及两枚在全部研究素处都分裂的射线角色，其两杯在同一标记辅助素数的共同局部值阶数恰为研究模数。[完整证明](results/R1902-depth-independent-short-reflection-tuples-for-both-native-robert-columns-at-a-finite-set-of-study-primes.md)。
+
+### R1903：Prescribed full torsion traces at fixed Artin origins in every vertical prefix
+
+一次固定 q-Artin 原点。取 l 惰、l≡1 mod n 且足够大，用 Cornut–Vatsal 的同时约化和唯一的 w-Frobenius 二元关系，证明每个 Γ 前缀中深层正比例的单个竖直坐标可同时实现任意预设的全部旧类扭群纤维迹。全 D 和所有 q 线的一阶矩可同取 1 mod n，只余 Γ 方向的总和。[完整证明](results/R1903-prescribed-full-torsion-traces-at-fixed-artin-origins-in-every-vertical-prefix.md)。
