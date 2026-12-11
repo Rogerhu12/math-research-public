@@ -492,3 +492,5 @@
 - R940 已证明 [单一严格极点迫全盘](results/R940-one-strict-differentiability-point-at-the-pole-forces-an-exact-harmonic-disk-at-a-bounded-Hessian-minimum.md) 用分离角频与重复多项式同时回收保角能和全部矩。C¹,¹图界内极小，只须梯度在半转极点可微且二喷严格、局部替换可行。对数首项由无迹性先消除。仍缺该极点假设及C²提升。
 
 - [Complete 332-interval reach of the two-world quarter torus and its independent fixed-tensor comparison](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md#the-complete-normal-tube-of-the-two-world-quarter-step).
+
+- R940 已证明 [同一开扇区的全切图触界](results/R940-all-tangent-graphs-at-the-pole-must-saturate-the-same-open-sector-if-the-physical-disk-defect-is-positive.md) 无需极点二阶可微。在半转极小和许可局部替换下，正缺陷迫所有二次放大极限在同一开扇区几乎处处Hessian满界。排除这种集中及C²提升尚欠。
