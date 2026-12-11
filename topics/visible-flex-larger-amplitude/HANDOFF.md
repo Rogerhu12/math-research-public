@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: e9775cf8ccb974d7121a99dcfe4cf9e7cb89d612
+Latest README comparison: a9762330e3658fb1646dc144665559317bab1e85
 
 ### 已付厚度的区域和实际剩余条件
 
@@ -36,3 +36,5 @@ Latest README comparison: e9775cf8ccb974d7121a99dcfe4cf9e7cb89d612
 [R1913](results/R1913-one-counterturn-sector-with-exact-collars-and-a-five-phase-metric-and-thickness-test.md) An explicit counterturn face chart matches actual smooth collars and permits dense interior perturbations. Both five-phase circular-limit fits finished with shifted metric errors above .57 and positive rolling deficits.
 
 [R1872](results/R1872-periodic-cartesian-coordinates-and-a-uniform-frame-bound-for-the-moving-polar-cap.md) develops the full moving positive cap from its fixed physical height controls. The true balanced rim has a uniform position error below 0.000214 and a unit-frame error below 0.000108 against the centered comparison. Two finite Cartesian disk realizations retain all six boundary jets for attachment.
+
+[R1917](results/R1917-horizontal-contraction-retains-all-prescribed-rolling-balls-on-the-closed-sphere.md) A horizontal compression estimate and a transverse orbit flow close the R1905 sphere with every prescribed tangent ball of radius .999 clear of the full surface, preserving the R1909 area, diameter and displacement conclusions. Free-point normals and the two remaining metric equations are open.
