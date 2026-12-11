@@ -34,7 +34,13 @@ def disk_jets(F,center,axes,frame,radius,sig):
         h2=2*((V[:,i]*V[:,j]).sum(1)+(w*V[:,k]).sum(1))
         cc=12*p**2*h1[:,i-1]*h1[:,j-1]-4*p**3*h2
         z[:,k]=cc*(1+sig*zeta[:,0])+sig*(dc[:,i-1]*zeta[:,j]+dc[:,j-1]*zeta[:,i]+chi*zeta[:,k])
+    data[active]=primitive(z,frame,sig)
+    return data
+
+
+def primitive(z,frame,sig):
     x=z[:,0];g=sig*x
+    data=np.empty((len(z),6,3,3),complex)
     null=np.stack((1-g*g,1j*(1+g*g),2*g),axis=1)
     null1=sig*np.stack((-2*g,2j*g,2*np.ones_like(g)),axis=1)
     for k,eta in enumerate((0.,sig,1j*sig)):
@@ -48,12 +54,42 @@ def disk_jets(F,center,axes,frame,radius,sig):
         row[:,0]=prim;row[:,1:3]=z[:,1:3,None]*D[:,None,:]
         for m,(i,j) in enumerate(((1,1),(1,2),(2,2)),3):
             row[:,m]=D*z[:,m,None]+D2*(z[:,i]*z[:,j])[:,None]
-        data[active,:,:,k]=row@frame.T
+        data[:,:,:,k]=row@frame.T
     return data
 
 
-def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report):
-    out=Path(out);rad=np.linalg.eigvalsh(C)[0]
+def product(a,b):
+    z=np.empty_like(a*b);z[:,0]=a[:,0]*b[:,0]
+    z[:,1:3]=a[:,:1]*b[:,1:3]+b[:,:1]*a[:,1:3]
+    for k,(i,j) in enumerate(((1,1),(1,2),(2,2)),3):
+        z[:,k]=a[:,0]*b[:,k]+b[:,0]*a[:,k]+a[:,i]*b[:,j]+a[:,j]*b[:,i]
+    return z
+
+
+def step(a):
+    t=np.clip(a[:,0],0,1);first=30*t**2*(1-t)**2;second=60*t*(1-t)*(1-2*t)
+    z=a*first[:,None];z[:,0]=t**3*(10-15*t+6*t*t)
+    for k,(i,j) in enumerate(((1,1),(1,2),(2,2)),3):
+        z[:,k]+=second*a[:,i]*a[:,j]
+    return z
+
+
+def broad_strip(F,angle,rho,height):
+    # The full initial protected cylinder contains disk(rho) times [-height,height].
+    uv=np.array([np.cos(angle),np.sin(angle),0.]);vertical=np.array([0.,0.,1.]);perp=np.cross(vertical,uv)
+    frame=np.column_stack((vertical,uv,perp));S=2.065
+    lateral=F@perp;ts=-product(lateral,lateral)/(.55*rho*rho)
+    ts[:,0]+=.81/.55
+    high=(F@vertical).copy();high[:,0]-=height+.001;high/=max(.05,2*height)
+    ch=product(step(ts),step(high))
+    z=product(ch,(-F@vertical+1j*(F@uv))/S)
+    if np.any(np.abs(z[:,0])>1+1e-10):raise ArithmeticError('the protected old diameter bound was exceeded')
+    sig=min(1/32,height/(12*S),rho/(120*S))
+    return primitive(z,S*frame,sig)
+
+
+def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=None):
+    out=Path(out);out.mkdir(parents=True,exist_ok=True);rad=np.linalg.eigvalsh(C)[0]
     if not rad>0:raise ArithmeticError('the initial certified ellipsoid must have positive axes')
     basetimes=np.asarray(win['times']);peaks=np.asarray(win['rows']);food=np.asarray(win['feet'])
     hot=[];priority=[]
@@ -76,9 +112,20 @@ def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report):
         sigs.append(min(1/32,(rad-R)/(24*d)));marked.append(candidates[i])
         if len(centers)>=12:break
     centers=np.asarray(centers);axes=np.asarray(axes);frames=np.asarray(frames);sigs=np.asarray(sigs)
+    if wide is not None:
+        rim=world(0.,np.c_[np.zeros(128),np.arange(128)/128])[:,0]
+        pp=rim[:,:2];edge=np.roll(pp,-1,axis=0)-pp
+        sides=(pp[:,0]*edge[:,1]-pp[:,1]*edge[:,0])/np.linalg.norm(edge,axis=1)
+        if not (min(sides)>0 and np.max(abs(rim[:,2]-hh))<1e-9 and hh>.001):
+            raise ArithmeticError('the signed protected waist polygon or its true slab thickness was lost')
+        rho=float(np.min(sides))*.96
+        if np.min(edge[:,0]*np.roll(edge[:,1],-1)-edge[:,1]*np.roll(edge[:,0],-1))<=0:
+            raise ArithmeticError('strict convexity of the inscribed waist polygon')
+        centers=np.zeros((1,3));axes=np.zeros((1,3,2));frames=np.zeros((1,3,3));sigs=np.array([min(1/32,hh/(12*2.065),rho/(120*2.065))])
     n=len(centers);nv=3*n
     if n==0:raise ArithmeticError('no exposed foot lies inside the protected part of the soft cap')
     def complex_basis(z):
+        if wide is not None:return broad_strip(z0,wide,rho,hh)
         return np.concatenate([disk_jets(z,c,a,b,R,s) for c,a,b,s in zip(centers,axes,frames,sigs)],axis=-1)
     def training_angles():
         ntheta=17;ph=np.linspace(-np.pi,np.pi,ntheta,endpoint=False);ph=np.r_[0.,ph]
@@ -145,12 +192,12 @@ def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report):
     zero=np.zeros(nv);c=zero.copy();record=[];tested=[];independent=[]
     def save():
         path=out/'actual-associated-minimal-disks-in-the-fifth-sphere-initial-hull.npz';temp=path.with_suffix('.partial.npz')
-        np.savez_compressed(temp,controls=c,centers=centers,axes=axes,frames=frames,sigma=sigs,radius=R,
+        np.savez_compressed(temp,wide_azimuth=np.array([wide] if wide is not None else []),waist_inradius=rho if wide is not None else -1.,waist_top=hh,controls=c,centers=centers,axes=axes,frames=frames,sigma=sigs,radius=R,
             material_sites=np.asarray(marked),initial_hull_origin=O,initial_hull_matrix=C,knots=times,phases=angles,
             tests=np.asarray(tested).reshape(-1,nv))
         temp.replace(path)
         path=out/'the-common-quadratic-fields-and-their-actual-three-Grams-on-the-fifth-sphere.json';temp=path.with_suffix('.partial')
-        temp.write_text(json.dumps(dict(sites=len(centers),radius=R,steps=record,independent=independent),separators=(',',':')));temp.replace(path)
+        temp.write_text(json.dumps(dict(wide_azimuth=wide,sites=len(centers),radius=R,steps=record,independent=independent),separators=(',',':')));temp.replace(path)
     mw,fw=test(work,c);ma,fa=test(audit,c)
     if not fw or not fa:raise ArithmeticError('singular restored world on disk controls')
     peak=np.maximum(mw,ma);save()
@@ -230,3 +277,5 @@ def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report):
         if where:independent.append(dict(model=label,norm=float(np.linalg.norm(co)),peak=pk.tolist(),feet=where))
         save()
     print('ACTUAL ASSOCIATED MINIMAL DISKS ON THE FIFTH SPHERE',record,[(v['model'],v['norm'],v['peak']) for v in independent],flush=True)
+
+    return dict(accepted=any(v['accepted'] for v in record),independent=independent)
