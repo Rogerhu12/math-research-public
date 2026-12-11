@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-transcendence-of-the-two-cubic-logarithm-directions-at-every-coefficient-embedding**](results/R2119-transcendence-of-the-two-cubic-logarithm-directions-at-every-coefficient-embedding.md) 已证明。分裂 Steinberg 新形式商任意一组在系数域上线性无关的代数点，在每个有限位同一系数嵌入上的对数值均在代数数上线性无关。任一非挠三次标准点仅有一个二进位时，两坐标之比在每个嵌入超越。允许 p 在三次域分歧和内扭。
+
+方向超越不能排除两条超越方向相等，也不排除整格约化后两坐标全零。 将分歧和惰性三次情形的实际 CM 对数首项分别写成有限计算，把每个嵌入的方向同原点比较。
+
 [**R2119-one-linear-system-on-the-direct-support-with-sextic-residues-for-all-inert-opposite-primes**](results/R2119-one-linear-system-on-the-direct-support-with-sextic-residues-for-all-inert-opposite-primes.md) 已证明。整 B2 奇纯三次单位线在 3 恰除 p+1 时，固定 Q(∛2) 内取范数 p 的生成元，求出所有惰性反向素数及 p 为立方的分裂反向素数上另一条实际三分之一点的特征值。它们和全部正向素数的局部条件、二三及 p 的值必须由同一有限域线性系统实现。
 
 p 非立方的分裂反向素数仍有根选择，需同先前固定单位的符号乘积配合。 用同一个有序三分点确定剩余的根，并研究这些方程的共同解。
