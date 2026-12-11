@@ -88,13 +88,13 @@ class Grid(BaseGrid):
                    2:(R*proj(H,dy))[:,None]*N-2*(ell*t2)[:,None]*T,
                    3:-R*(t1*t1)[:,None]*N,4:-2*R*(t1*t2)[:,None]*N,5:-R*(t2*t2)[:,None]*N}
             push(val,coeff,fac=sign*fac)
-        val,fac=soft(rad-cfg['radius'],cfg['outer'],.005)
+        val,fac=soft(rad-cfg['radius'],cfg['outer'] if cfg.get('initial',True) else 0.,.005)
         push(val,{0:head/np.maximum(rad[:,None],1.e-12)},fac=fac)
         # The upper limit of distance to any entrance label or opposite pole stays below D0.
         for Q in cfg['anchors']:
             G=X-np.asarray(Q)[None,:]
             length=norm(G)
-            val,fac=soft(length-cfg['cap_diam'],cfg['outer'],.006)
+            val,fac=soft(length-cfg['cap_diam'],cfg['outer'] if cfg.get('initial',True) else 0.,.006)
             push(val,{0:G/np.maximum(length[:,None],1.e-12)},fac=fac)
         val,fac=soft(cfg['flow']-flow,cfg['star'],.014)
         push(val,{0:N,1:-proj(X,dx)[:,None]*N,2:-proj(X,dy)[:,None]*N},fac=-fac)
