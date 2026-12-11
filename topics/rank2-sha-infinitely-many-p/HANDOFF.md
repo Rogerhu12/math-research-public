@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：be8e8081905f8528911d9ecae30c9bcb5fc827fb
+最近读过的提交：cbb806541e6f30c41873a868c3f6a441394bbe95
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -17,10 +17,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2047：The forced first negative term and the transition in the physical Gram
-
-原偏对角在 $d=-1$ 的第一项 $C_{0,1}$ 对每个充分大惯素都满足 $C_{0,1}/p^{p-2}\equiv h_0\bmod p$。由真正平移函数的主部给精确单位，因而 $d=p^j-1$ 的全二项式归一范数估值恰为 $\min(0,p-2-j)$。在临界环带另有一枚简单根控制长度至少 $(p-3)p^{p-2}/3-1$ 的额外整除。[完整证明](results/R2047-the-forced-first-negative-term-and-the-transition-in-the-physical-gram.md)。
 
 ### R2048：A harmonic lift of the original unary to one weight-seven CM form and its norm twists
 
@@ -57,3 +53,7 @@
 ### R2056：A complementary diagonal for every nonzero angular residue
 
 以加法式确定超奇异有理原函数的全首窗，进而把 $b>0$ 时 $C_{b,1}$ 的首位精确化为反角色在 $a=p-1-b$ 的真实偏对角。每个固定 $a\equiv4\bmod6$，所有充分大惯素都有 $v_p C_{p-1-a,1}=a-1$，从而在 $n=(p+1)p^j-a-2$ 给出不要求低权范数为单位的精确分母公式。[完整证明](results/R2056-a-complementary-diagonal-for-every-nonzero-angular-residue.md)。
+
+### R2057：Primitive wild central values at logarithmic depth and separation at every positive power of the study prime
+
+在所有充分大惯 p，奇层 n≥80 log p/loglog p 即三曲线每个真 primitive 中央值皆正且三对 Hellinger 重叠均≪1/√loglogp；n≥p^ε 时原 Heegner 商无需重标也两极分离。真角异常核的秩、支撑及单、双 Fourier 测试均统一控制。[完整证明](results/R2057-primitive-wild-central-values-at-logarithmic-depth-and-separation-at-every-positive-power-of-the-study-prime.md)。
