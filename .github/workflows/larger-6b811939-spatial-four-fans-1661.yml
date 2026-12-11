@@ -7,128 +7,13 @@ permissions:
   contents: read
   actions: read
 jobs:
-  prepare:
-    runs-on: ubuntu-latest
-    timeout-minutes: 45
-    steps:
-      - name: Pull main and read the governing README differences
-        shell: bash
-        run: |
-          set -euo pipefail
-          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
-          cd "$RUNNER_TEMP/readout-repo"
-          until git pull --rebase origin main; do sleep 10; done
-          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
-          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
-          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
-          git diff "$baseline" origin/main -- "${rules[@]}"
-          echo "READ_HEAD $(git rev-parse origin/main)"
-          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - uses: actions/download-artifact@v4
-        with:
-          name: simplex-common
-          run-id: 48886670953
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data
-      - uses: actions/download-artifact@v4
-        with:
-          name: spline-signed-common
-          run-id: 48887082895
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/added
-      - name: Set up direct all-phase selection of the twelve physical fields
-        run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP/data"
-          cp -r "$RUNNER_TEMP/added/snap" .
-          cat > direct.py <<'DIRECT'
-          """Direct time-dependent strictly convex selection in the enlarged simplex of physical fields."""
-          import json,hashlib,sys
-          from pathlib import Path
-          import numpy as np
-          from scipy.optimize import linprog
-          import three as T
-          import joined as J
-          import curved as C
-          
-          RHO=.02 # ppb per squared Euclidean coefficient
-          def choose(F,B,a):
-              # Upper signed metric model agrees at the anchor. The quadratic regularizer gives a unique minimizer.
-              N=B.shape[0];assert N==len(a)
-              dx=lambda w:(w@B.reshape(N,-1)).reshape(F.shape)
-              Fa=F+dx(a);r=T.pack(C.residual(Fa)*1000.)
-              def forms(x):
-                  v=dx(x-a)
-                  cross=Fa@C.transpose(v)
-                  lin=r+1.e9*T.pack(cross+C.transpose(cross))
-                  return lin+1.e9*T.pack(v@C.transpose(v)),-lin,v
-              x=a.copy();best=x.copy();upper=float('inf');lower=0.;rows=[];rhs=[]
-              for it in range(80):
-                  pos,neg,da=forms(x);reg=RHO*np.dot(x-a,x-a)
-                  ev=[T.envelope(z) for z in (pos,neg)]
-                  now=max(float(v.max()) for v in ev)+reg
-                  if now<upper:upper=now;best=x.copy()
-                  if upper-lower<1.e-5:break
-                  for sig,m,base,f in [(1.,pos,Fa+da,ev[0]),(-1.,neg,Fa,ev[1])]:
-                      inds=np.argpartition(f,-7)[-7:]
-                      for k in inds:
-                          ph=.5*np.arctan2(2*m[2,k],m[0,k]-m[1,k])
-                          p=np.array([np.cos(ph),np.sin(ph)])
-                          j=2.e9*sig*(np.einsum('h,iha->ia',p,B[:,k])@(p@base[k]))
-                          j+=2*RHO*(x-a)
-                          value=float(np.array([p[0]**2,p[1]**2,2*p[0]*p[1]])@m[:,k])+reg
-                          rhs.append(float(j@x-value));rows.append([*j,-1.])
-                  lp=linprog([0.]*N+[1.],A_ub=[[1.]*N+[0.],*rows],b_ub=[1.,*rhs],bounds=[(0.,1.)]*N+[(0.,None)],method='highs',options={'primal_feasibility_tolerance':1.e-9,'dual_feasibility_tolerance':1.e-9})
-                  if not lp.success:break
-                  lower=max(lower,float(lp.fun));x=T.vertex(lp.x[:N])
-              return best,max(0.,upper-lower),it+1
-          
-          def main(sec):
-              L,curve,L4,path=T.geometry()
-              P,OP,DP=J.grid(J.coords(99,67,73,.5),L,L4)
-              G,OG,DG=J.grid(J.coords(207,145,157,.341),L,L4)
-              B,OB,DB=J.grid(J.coords(265,181,191,.707),L,L4)
-              H,Z,mapper=J.splines(G,B)
-              # Include all independently shifted phases; choices at each of them use fitting materials only.
-              ts=np.unique(np.r_[T.frozen_times(),(np.arange(1024)+.419)/1024.,.5*(1.-np.cos(np.pi*np.arange(129)/128))])
-              rec=[]
-              for i,t in enumerate(ts):
-                  if i%32!=sec:continue
-                  co=[p(t) for p in path];z=curve(t);w=mapper(t)
-                  old=J.old_weights(P,OP.baseline(t)+OP.real(z),[DP.real(v) for v in co])
-                  a=np.r_[old,np.zeros(9)]
-                  f=OG.baseline(t)+OG.real(z);g=OB.baseline(t)+OB.real(z)
-                  raw=np.array([DG.real(v) for v in co]+[v for h in H for v in (w@h).reshape((3,)+f.shape)])
-                  test=np.array([DB.real(v) for v in co]+[v for h in Z for v in (w@h).reshape((3,)+g.shape)])
-                  ff=C.tangent(G,f);D=np.array([C.tangent(G,q) for q in raw])
-                  def held(v):
-                      gg=g+np.einsum('i,i...->...',v,test,optimize=True)
-                      return [float(1000*C.size(C.residual(C.tangent(B,gg)))),float(C.curvature(gg))]
-                  previous=held(a)
-                  x,gap1,it1=choose(ff,D,a) if t else (a,0.,0)
-                  first=held(x)
-                  y,gap2,it2=choose(ff,D,x) if t else (x,0.,0)
-                  second=held(y)
-                  rec.append([int(i),float(t),previous[0],first[0],second[0],second[1],gap1,gap2,it1,it2,y.tolist()])
-                  print('DIRECT_TIME',i,t,*rec[-1][2:10],flush=True)
-              p=Path('direct-%02d.json'%sec);p.write_text(json.dumps(rec,allow_nan=False))
-              print('DIRECT_DONE',sec,len(rec),hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
-          if __name__=='__main__':main(int(sys.argv[1]))
-          DIRECT
-          python -m py_compile direct.py
-          sha256sum direct.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: full-time-selection
-          path: ${{ runner.temp }}/data/
   science:
-    needs: prepare
     runs-on: ubuntu-latest
-    timeout-minutes: 200
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix:
-        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]
+        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -143,24 +28,107 @@ jobs:
           git diff "$baseline" origin/main -- "${rules[@]}"
           echo "READ_HEAD $(git rev-parse origin/main)"
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/download-artifact@v4
+        with:
+          name: twelve-joint-source
+          run-id: 48892791780
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - uses: actions/download-artifact@v4
-        with:
-          name: full-time-selection
-          path: ${{ runner.temp }}/data
-      - name: Solve at the actual phase and immediately test separate materials
+      - name: Enclose nine signed metric vertices for the full position simplex
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
-          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python -m pip install --disable-pip-version-check numpy==2.2.6 python-flint==0.8.0
+          cat > gram12.py <<'GRAM'
+          """Bound the two signed Gram tests for nine new fields using hulls in the native material roots."""
+          import hashlib,json,sys
+          from pathlib import Path
+          import numpy as np
+          import whole as H
+          def bound(Alo,Ahi,Z,g,scale):
+              sw=np.array([scale,1.])[:,None]
+              # A in [Alo,Ahi] for the fine base. Z contains the spline differential with both signs.
+              Ac=sw*.5*(Ahi+Alo);Ar=sw*.5*(Ahi-Alo)+1.e-13
+              Bc=sw*.5*(Z[:,1]+Z[:,0]);Br=sw*.5*(Z[:,1]-Z[:,0])+1.e-15
+              AB=Ac@Bc.transpose(0,2,1)
+              center=AB+AB.transpose(0,2,1)
+              gap=(abs(Ac)@Br.transpose(0,2,1))+Ar@(abs(Bc)+Br).transpose(0,2,1)
+              m=abs(center)+gap+gap.transpose(0,2,1)+3.e-13
+              spec=.5*(m[:,0,0]+m[:,1,1])+np.hypot(.5*(m[:,0,0]-m[:,1,1]),m[:,0,1])
+              quad=np.sum((abs(Bc)+Br)**2,axis=(1,2))
+              return (spec*(1.+1e-10)+1.e-14)/g,(quad*(1.+1e-10)+1.e-20)/g
+          def split_time(x,w):
+              # Positive rational Bernstein controls. Use two midpoint bisections for the four time quarters.
+              assert len(w)==26 and np.min(w)>.1
+              a=x.copy();u=np.broadcast_to(w[:,None,None,None,None],a.shape[:1]+(1,1,1,1)).copy()
+              left=[];right=[]
+              for i in range(len(w)):
+                  left.append(a[0].copy());right.append(a[-1].copy())
+                  if len(a)>1:
+                      s=u[:-1]+u[1:]
+                      a=(a[:-1]*u[:-1]+a[1:]*u[1:])/s;u=.5*s
+              return np.array(left),np.array(right[::-1])
+          def scalar_w(w):
+              a=w.copy();l=[];r=[]
+              while len(a):
+                  l.append(a[0]);r.append(a[-1]);a=.5*(a[1:]+a[:-1])
+              return np.array(l),np.array(r[::-1])
+          def run(section):
+              x,y,U,V,wt,seam=H.loadbody();aa=H.angles(12);f,g=[np.vstack([a[1][i] for a in aa]) for i in range(2)]
+              rows=[]
+              for side,(r,body) in enumerate(((x,U),(y,V))):
+                  sources=sorted(Path('.').glob('spline-level-*-word-*-chart-%d.npz'%side));assert len(sources)==9
+                  fields=[]
+                  for p in sources:
+                      with np.load(p,allow_pickle=False) as v:fields.append(v['bounds'][:,:,:,:,:2,:].copy())
+                  Z=np.stack(fields)
+                  with np.load('correction%d.npz'%side,allow_pickle=False) as v:raw=v['bounds'][:,:,:,:2,:].copy()
+                  for j in range(section,len(r)-1,24):
+                      for t in range(3):
+                          a,wr=H.finite_radial(r,body[t],j,side,V[t],seam);nr=len(wr)
+                          O=np.zeros((12,26,51,nr,2,3))
+                          for h in range(3):
+                              for k in range(2):
+                                  tab=g if (h==1)^(k==1) else f
+                                  O[:,:,:,:,k,h]=(a[:,:,k+1,h]@tab.T).reshape(26,nr,12,51).transpose(2,0,3,1)
+                          assert np.max(abs(O))<100
+                          ww=scalar_w(wt[t]);source=.38 if not side else .03
+                          for q in range(12):
+                              box=np.stack((O[q].min(axis=(1,2)),O[q].max(axis=(1,2))),axis=1)[:,:,None,:,:]
+                              first=split_time(box,wt[t]);zones=[v for v,w in zip(first,ww) for v in split_time(v,w)]
+                              bs=[]
+                              for u,o in enumerate(zones):
+                                  # R2159 uses 5e-8 per old Cartesian control. De Casteljau adds only positive averages.
+                                  # Widen for the two bisections and all conversion / small-dot errors.
+                                  l=o.min(axis=(0,1,2))+raw[0,4*t+u,j,q]-6.e-8
+                                  h=o.max(axis=(0,1,2))+raw[1,4*t+u,j,q]+6.e-8
+                                  v=Z[:,:,4*t+u,j,q]
+                                  g0=(.74390 if side else .05187)
+                                  lin,qua=bound(l,h,v,g0,1.)
+                                  if not side:
+                                      ln,qu=bound(l,h,v,.575,4.)
+                                      idx=ln+qu<lin+qua;lin=np.where(idx,ln,lin);qua=np.where(idx,qu,qua)
+                                  bs.append(np.array([lin,qua]))
+                              N=np.array(bs);val=source+1.e6*(N[:,0,:]+N[:,1,:]).max()
+                              val=val*(1+2.e-11)+.000001
+                              # For a damped added vertex lambda<=1 implies lambda^2<=lambda.
+                              allowed=min(1.,(1.-source-.000005)/(val-source))
+                              rows.append([side,j,t,q,float(val),float(allowed)])
+                  print('GRAM_TWELVE_CHART',section,side,len(rows),flush=True)
+              out=Path('gram12-%02d.json'%section);out.write_text(json.dumps(rows,allow_nan=False,separators=(',',':')))
+              print('GRAM_TWELVE_DONE',section,len(rows),sum(r[4]<1 for r in rows),min(r[5] for r in rows),max(r[4] for r in rows),flush=True)
+          if __name__=='__main__':run(int(sys.argv[1]))
+          GRAM
           export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
-          python -u direct.py ${{ matrix.part }}
+          python -u gram12.py ${{ matrix.part }}
+          sha256sum gram12.py gram12-*.json
       - uses: actions/upload-artifact@v4
         with:
-          name: direct-check-${{ matrix.part }}
-          path: ${{ runner.temp }}/data/direct-*.json
+          name: gram12-check-${{ matrix.part }}
+          path: ${{ runner.temp }}/data/gram12-*.json
   summary:
     needs: science
     runs-on: ubuntu-latest
@@ -180,21 +148,23 @@ jobs:
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
       - uses: actions/download-artifact@v4
         with:
-          pattern: direct-check-*
+          pattern: gram12-check-*
           merge-multiple: true
           path: ${{ runner.temp }}/data
-      - name: Compare all three continuous selectors on the common audit
+      - name: Reconcile the full-strength cells and common spline weight
         run: |
           cd "$RUNNER_TEMP/data"
           python - <<'PY'
           import json,hashlib
+          from fractions import Fraction as Q
           from pathlib import Path
-          paths=sorted(Path('.').glob('direct-*.json'));assert len(paths)==32
-          rows=sorted(r for p in paths for r in json.loads(p.read_text()))
-          assert len(rows)==1734 and all(r[0]==i for i,r in enumerate(rows))
-          for j in (2,3,4,5,6,7):
-              row=max(rows,key=lambda r:r[j])
-              print('DIRECT_PEAK',j,row)
-          print('CONTACT_PHASE',next(r for r in rows if r[1]==5/256))
-          print('AUDIT_WORD',hashlib.sha256(b''.join(p.read_bytes() for p in paths)).hexdigest())
+          paths=sorted(Path('.').glob('gram12-*.json'));assert len(paths)==24
+          rows=[r for p in paths for r in json.loads(p.read_text())]
+          assert len(rows)==20736 and len({tuple(r[:4]) for r in rows})==20736
+          frac=min(Q.from_float(r[5]) for r in rows);b=Q(1)
+          while b>frac:b/=2
+          for s in range(2):
+              v=[r for r in rows if r[0]==s]
+              print('FULL_CHART',s,len(v),sum(r[4]<1. for r in v),max(v,key=lambda r:r[4]))
+          print('GRAM_DAMPING',str(b),float(frac),sum(r[4]<1. for r in rows),hashlib.sha256(b''.join(p.read_bytes() for p in paths)).hexdigest())
           PY
