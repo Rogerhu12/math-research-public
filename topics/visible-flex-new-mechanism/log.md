@@ -436,3 +436,5 @@
 - 2026-12-11 13:13:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 [共同内区的光滑整族目标](results/R940-a-regular-common-metric-functional-with-strict-physical-descent-in-a-shared-interior-region-of-the-moving-disks.md) 允许初形也变。调和面积测度的指数核方差加各相邻列举时钟的共轭边界面积，正值可在任一共用自由内区严格降低。极小若取得则任意共同g方程全解。 继续真闭盘的共同面积与共轭联算。
 
 - [同一整球全时严格三积分、两号材料大位移与初末异像](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#one-embedded-sphere-motion-preserves-all-three-curvature-and-area-integrals-throughout-its-entire-time-interval)。90372箱全正则、法管>.0000187775；十材标两签>2.46642398/3.40181814>.3D₀，去标差>.13399986。任务厚度与共同度量仍待完成。
+
+- [变号高斯曲率区域的二阶时间估计与Hersch面积形导](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-quadratic-bound-for-a-moving-curvature-sign-region-enforces-a-tighter-continuous-physical-root-corridor)。真实隐函数时窗最大宽.032→.015922。另一球88实步使原材谱峰5.07689→4.84473，但两焦低于.82451；同物九时新球图直接重注册的第一号未过宏。
