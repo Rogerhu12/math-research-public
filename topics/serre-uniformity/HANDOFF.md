@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：bd618bf3e85dc794abb89ebf58c75f9920b5eedb。
+最近读过 README 的提交：26e6c149763f5a4c3407e5c105c9b059bfa13f70。
 
 ## 近期已证明
+
+- [**R2119-a-uniform-sieve-for-varying-pell-fields-and-varying-ramification**](results/R2119-a-uniform-sieve-for-varying-pell-fields-and-varying-ramification.md) 已证明。整立方且模四非分裂正规化子时，允许三域分歧差异素数积 V≤p^{3/200} 随 p 无界增长。在 P≤p<2P 内实际 (J,p) 对数 ≪ P^{99/100}。对 q−χ_d(q) 的大素因子作统一估计，并在分裂与惰性两种范数环面上同时筛指数。
 
 - [**R2119-a-square-of-the-binary-unit-is-impossible-at-fixed-negative-binary-sign**](results/R2119-a-square-of-the-binary-unit-is-impossible-at-fixed-negative-binary-sign.md) 已证明。在 J=−64(a−3)(a+1)³、a 整且二挠符号域为虚二次域的分支，以单层 Siegel 单位和 CM 周期比较得 d |disc K|^{1+e} ≫ p/log^{12}p，d 为 1728−J 的无平方因子部分，e 在 p≡1、3 模四时分别为 0、1。故固定负符号平方类时排除二次幂。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-polynomial-upper-bound-for-all-seven-original-pell-neighbourhoods-by-mixed-siegel-units**](results/R2119-a-polynomial-upper-bound-for-all-seven-original-pell-neighbourhoods-by-mixed-siegel-units.md) 已证明。在七行 Pell 邻域用实际三、四挠标记和 p 层的混合 Siegel 单位，取得实二次调节子与 Pell 单位的非零二对数式。全部七行均得 1+|n|≍1+H≪p R_{cp} log p≪p^{3/2} log²p，有效且 c 有界。
 
-- [**R2119-the-fourth-power-of-the-fundamental-binary-unit-is-excluded-on-both-aligned-integral-families**](results/R2119-the-fourth-power-of-the-fundamental-binary-unit-is-excluded-on-both-aligned-integral-families.md) 已证明。在复三次二挠域仅有一个二进位的整点支，固定 J−1728 平方类或固定 J 立方类各自已使基本单位四次幂情况有限。两个对齐族均排除该指数。
-
 ## 当前缺口和工作文件
 
-须处理无界符号域及基本单位和三次幂。
+还须排除稀疏的任大异常素数及比此范围更大的分歧差异。
 
-检验能否在其余低指数也构造第二个短对数关系。
+利用真实二次域对指数的确定性和模四混合单位给出逐点约束。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。

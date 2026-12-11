@@ -7,13 +7,13 @@ $$
 No condition at four or three is imposed in addition to (1). In particular this includes the index-two row of [the integral binary unit theorem](R2119-at-most-four-as-the-exponent-of-an-integral-binary-unit-at-large-height.md).
 
 **Theorem.** Uniformly in the binary sign, for sufficiently large $p$ one must have
-$
+$$
              d\gg
              \begin{cases}
              p^{1/2}/(\log p)^6 & p\equiv1\bmod4,\\
              p^{1/3}/(\log p)^4 & p\equiv3\bmod4 .
              \end{cases}                                            \tag{A}
-$
+$$
 For each fixed $d$, (1) is impossible for all sufficiently large $p$. In particular on the second aligned integral family, with the binary field hypotheses of that unit theorem, the binary unit is either fundamental or the cube of a fundamental unit at sufficiently large $p$, by [the index-four exclusion](R2119-the-fourth-power-of-the-fundamental-binary-unit-is-excluded-on-both-aligned-integral-families.md).
 
 More precisely write $H=\log|J|$ and let $R(L)$ denote the ordinary regulator of a real quadratic field $L$. Define $L_p$ by
