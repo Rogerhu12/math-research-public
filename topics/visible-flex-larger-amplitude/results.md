@@ -306,3 +306,5 @@
 - [R1740](results/R1740-complete-codazzi-interpolation-relative-to-the-moving-waists-and-poles.md) Each certified realized pair admits a global Codazzi interpolation with exact Gauss and genuine changing immersions on fixed waist and polar neighborhoods. Its remaining scalar Gauss equation is confined to the intervening annuli.
 
 - [R1745](results/R1745-an-earlier-closest-phase-and-shorter-approach-to-each-upper-disk.md) realizes a revised upper registration on the exact open disk, with full Euclidean material discrepancy above .70, image discrepancy above .12, signed tube through .285 and planar platforms of radius .03. See the [whole-body support scan](notes/2026-12-11-r1745-moving-platforms-and-diameter-support.md).
+
+- [R1744](results/R1744-two-curvature-coordinates-and-relative-control-without-mirrors.md) Two intrinsic curvature coordinates remove all local Killing obstructions on the four real metrics. A local differential stress projector and nonsymmetric turning waists and polar caps supply relative Codazzi controls. Four two-ended physical tests isolate the remaining middle Gauss error.
