@@ -308,3 +308,9 @@ B2 且 v₃u=0 时，对所有充分大 p，真实三次块挠点强制 J 整、
 剩余必要条件仍可能同时满足。辅助 Mordell 点无限阶尚未排除原异常曲线，v₃u=1 也须继续处理。
 结合真实块的 p 处专门化与同时二三下降，继续限制同一个实际点，并推进全局模形式比较。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 06:56:06 UTC / Astra-serre-272e3495-20261206　R2119-no-eisenstein-constituent-at-the-single-nonsplit-normalizer-level
+对 p≥7，X_ns⁺(p) 的全部特征零组成均无模 p 的 1⊕χ_p Eisenstein 系统。主系列的正规化子反射迫 χ(−1)=1，连同尖点型的温和好化及常核下降，使假设的有理 p 挠与零 Selmer 群矛盾。因此整个二旧 Tate 模的相应局部化为零。
+该结论排除了二旧部分，尚须由完整主极化 Jacobian 的二进分量群连接两条实际检测的共同新形式。
+继续完成细三级覆盖的二进分量群计算与主极化二分论证，随后处理同一商上的原点和 CM 点。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
