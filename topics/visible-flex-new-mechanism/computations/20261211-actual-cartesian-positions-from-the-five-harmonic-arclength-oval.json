@@ -113,7 +113,7 @@
       "focus": 0.979
     }
   ],
-  "continuation": "Complement the knot enlargement with a different solve on the unchanged fourth physical parameter space. Keep the waist, polar curvature and height, changing all Cartesian coefficients. Whiten by the separable radial and angular Dirichlet form. Use direct two-sided eigenprojectors on a moving positive tail.",
+  "continuation": "Keep the physical fourth-pair waist and pole conditions. Repair the real 391-point overrun by simultaneously covering both axes and the off-axis maxima. Carry over the 1790 accepted Cartesian iterations including the last angular peak.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -220,9 +220,9 @@
   "sources": [
     {
       "input": "annulus/pair-1.npz",
-      "sha": "7ef957e78c7fa8ba4a6d0e82ce2e4092bfcd412f1fed567cc0f5812c23d504e1",
-      "id": 16569168526,
-      "zip": "a42033a603c3d8b33ccba3e5c3e3835b9d9390b7ba6ea4b3fec555040d276da0"
+      "sha": "6dfb5ccb6abd3fec41168736d19d48029e7142a33ce63e241202d89bba1f079b",
+      "id": 16569424132,
+      "zip": "3d4f0138ab170cf18e125262ef4629a249b8521fb1c86fb368fb098ae24de5f5"
     }
   ],
   "gap": 0.8988,
@@ -316,59 +316,73 @@
   },
   "polish": [
     {
-      "angles": 165,
+      "angles": 295,
       "off": [
-        0.033,
-        0.153,
-        0.34,
-        0.51,
-        0.69,
-        0.83,
-        0.958
+        0.007,
+        0.102,
+        0.212,
+        0.322,
+        0.414,
+        0.507,
+        0.593,
+        0.691,
+        0.816,
+        0.908,
+        0.985
       ],
-      "shift": 0.395,
+      "shift": 0.633,
       "penalties": [
         [
-          280,
+          1100,
           3,
-          0.62
+          0.55
         ],
         [
-          380,
+          1300,
           4,
-          0.7
+          0.57
         ],
         [
-          300,
-          7,
-          0.66
+          750,
+          6,
+          0.61
         ]
       ]
     },
     {
-      "angles": 233,
+      "angles": 382,
       "off": [
-        0.014,
-        0.122,
-        0.242,
-        0.391,
-        0.514,
-        0.676,
-        0.786,
-        0.903,
-        0.978
+        0.016214285714285716,
+        0.08764285714285715,
+        0.15907142857142856,
+        0.23049999999999998,
+        0.30192857142857144,
+        0.3733571428571429,
+        0.4447857142857143,
+        0.5162142857142857,
+        0.5876428571428571,
+        0.6590714285714286,
+        0.7305,
+        0.8019285714285714,
+        0.8733571428571428,
+        0.9447857142857143
       ],
-      "shift": 0.115,
+      "shift": 0.263,
       "penalties": [
         [
-          400,
+          1050,
           4,
-          0.74
+          0.59
         ],
         [
-          430,
-          8,
-          0.7
+          840,
+          6,
+          0.62
+        ],
+        [
+          620,
+          9,
+          0.61
         ]
       ]
     }
