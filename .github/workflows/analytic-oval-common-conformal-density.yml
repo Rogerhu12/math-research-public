@@ -61,11 +61,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16502594251/zip" > parent.zip
-          echo '4218c62d952e58cfef8028bb629d4bb1552ffe83e92d8328259cc89fa4b3ea3d  parent.zip' | sha256sum -c -
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16510287724/zip" > parent.zip
+          echo 'ad7f9ad4d095c735e5a1b6f19c6b643e7be759f1cf0917787d6ade889b47db35  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'dense-actual.npz' > 'annulus/dense-actual.npz'
-          echo '3a45db1753a2ac4718478dcae81dc806270679b8cdbf717bba647d20b67c9e9e  annulus/dense-actual.npz' | sha256sum -c -
+          unzip -p parent.zip 'energy-support-1.npz' > 'annulus/energy-support-1.npz'
+          echo 'a8466d34f2bd0f51465d4f2cfa63c87f6ccd16bd63e36932894dd8dfbc6b7c3a  annulus/energy-support-1.npz' | sha256sum -c -
       - name: Solve for a common radial scalar and two conformal coordinates
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_solve_a_regular_logarithmic_disk_chart_and_a_shared_scalar_density_on_the_four_root_physical_cap.py' 'topics/visible-flex-new-mechanism/computations/20261211-common-scalar-density-and-logarithmic-disk-on-the-four-constraint-physical-sphere.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
