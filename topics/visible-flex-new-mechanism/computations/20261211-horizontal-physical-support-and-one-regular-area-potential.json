@@ -1,0 +1,146 @@
+{
+  "deps": [
+    "topics/visible-flex-new-mechanism/scripts/r940_build_the_exactly_closed_smooth_alternating_space_helix_and_sample_the_actual_two_sided_flat_strip.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_join_the_alternating_flat_screw_strip_to_two_true_poles_and_solve_the_signed_closed_metric_in_physical_positions.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_construct_a_spatial_tilted_single_waist_with_constant_geodesic_curvature_and_one_pole_passing_three_boundary_degrees.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_lift_the_two_positive_winding_mouth_and_its_reverse_side_to_separate_signed_physical_disks_with_a_common_first_ring.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_jointly_move_both_poles_and_all_physical_caps_of_the_space_waist_using_cross_diameter_supports.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_continuous_time_polar_controls_and_two_spectral_hinges_on_the_moving_analytic_oval.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_an_area_potential_and_one_common_profile_solve_the_full_closed_physical_oval_without_longitude_unknowns.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_horizontally_convex_sections_with_the_exact_same_moving_oval_waist_and_one_intrinsic_chart.py"
+  ],
+  "height": 1.424,
+  "pole": 1.08,
+  "length": 2.257,
+  "start_K": -0.25,
+  "base": 0.323,
+  "gap": 0.895,
+  "power": 10,
+  "motion": 0.0168,
+  "R": 0.296,
+  "fade": 18,
+  "knots": [
+    0,
+    0.009,
+    0.021,
+    0.047,
+    0.084,
+    0.14,
+    0.217,
+    0.302,
+    0.398,
+    0.49,
+    0.592,
+    0.682,
+    0.76,
+    0.833,
+    0.899,
+    0.946,
+    0.981,
+    1
+  ],
+  "modes": 11,
+  "outer": 1.4796,
+  "ys": [
+    0.0002,
+    0.997,
+    0.9997
+  ],
+  "xs": [],
+  "schedule": [
+    {
+      "angles": 43,
+      "shift": 0.274,
+      "off": [
+        0.126,
+        0.577,
+        0.887
+      ],
+      "steps": 39,
+      "mu": 0.00018,
+      "metric": 0,
+      "excess": 0,
+      "bend": 30,
+      "focus": 0.987,
+      "price": 34,
+      "pde": 1.6,
+      "norm": 1.2,
+      "times": [
+        0,
+        1
+      ]
+    },
+    {
+      "angles": 61,
+      "shift": 0.621,
+      "off": [
+        0.048,
+        0.338,
+        0.619,
+        0.913
+      ],
+      "steps": 48,
+      "mu": 0.000035,
+      "metric": 0,
+      "excess": 0,
+      "bend": 45,
+      "focus": 0.988,
+      "price": 40,
+      "pde": 3.8,
+      "norm": 3.4,
+      "times": [
+        0,
+        0.5,
+        1
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 16484542708,
+      "zip": "b87ac291c48bb10dbd8ebcf9ada852b5edbb18176fcd4b5a20822e8d4ceffdd9",
+      "sha": "39fa3db64e6923a699c7c89189abdddec3c77e899de8decce456f501a196bc0f",
+      "input": "annulus/sections-2.npz"
+    }
+  ],
+  "scale": 2.2368139693559326,
+  "potential_knots": [
+    0,
+    0.009,
+    0.021,
+    0.047,
+    0.084,
+    0.14,
+    0.217,
+    0.302,
+    0.398,
+    0.49,
+    0.592,
+    0.682,
+    0.76,
+    0.833,
+    0.899,
+    0.946,
+    0.981,
+    1
+  ],
+  "profile_knots": [
+    0,
+    0.008,
+    0.025,
+    0.063,
+    0.128,
+    0.232,
+    0.372,
+    0.54,
+    0.694,
+    0.822,
+    0.91,
+    0.962,
+    0.989,
+    1
+  ],
+  "potential_modes": 11,
+  "hinge": 0.0005,
+  "radial_soft": 0.00015
+}
