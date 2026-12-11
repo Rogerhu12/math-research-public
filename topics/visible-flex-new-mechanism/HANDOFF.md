@@ -32,6 +32,8 @@
 
 当前整帽竖向半步的独立三Gram谱、焦比、法球超额为 $.62749023,1.19108034,.04193008$。随后两次 $1/16$ 水平纤维实步，工作格三值 $.62759063,1.17342494,.03362596$，真实系数工件 16483526245。其独立八段与合并整表 16489307504 已完成。原 48711676934 正改同一完整径场；[后继从保存的末系数接续](../../.github/workflows/exact-fifth-sphere-radial-continuation-from-the-completed-fiber-world.yml)。新自由轴与初片刚姿同时价腰、两帽和跨帽足，缺全时共靶1ppm及整管。[实际全帽与姿态公式](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md)。
 
+[闭合双模球](results/R940-a-complete-thick-reference-with-two-flat-ports-can-preserve-the-tight-two-mode-core-and-have-positive-meridian-excess.md)：旧径规1ppm下材幅比<.179；新径长过剩.16738，两端2/3模已射击。31次有限物步末谱1.195、焦11.33，尚缺合格全幅。
+
 ## D cap　Bour闭环的全局共同度量
 
 [同材图三种末形及其后继](<results/R940-a-saved-world-and-material-direction-lowers-both-extreme-registered-strains-on-the-ninth-torus.md>)的原三物全332段嵌入、reach≥D₀/10，D₀≤2.588826416。小末步双签>.30729142/.57564304D₀、像差>.18809108；698时同靶峰 .32217194，另172时见 .32238436。四截面任同伦重标误差>.04827687；两端即使任换整数标记仍>.04827679。三正材层将1244时下侧降到 .31626498，上侧未降。
