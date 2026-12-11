@@ -40,7 +40,7 @@ jobs:
           mkdir -p annulus
           unzip -p parent.zip 'pair-1.npz' > 'annulus/pair-1.npz'
           echo '03de00cd2c5aed06e6543e6dc45bd4336b0507ef395e44fa61c2e9965a3ad4b0  annulus/pair-1.npz' | sha256sum -c -
-      - name: Enclose the entire physical interpolation with extra tube margin
+      - name: Enclose the whole area deficit and vertical response
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
