@@ -1,4 +1,4 @@
-name: Evaluate the endpoint-regular Codazzi equation along the complete fixed balanced shoulders
+name: March the physical hyperbolic Cauchy equations on the actual balanced shoulder
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -112,147 +112,176 @@ jobs:
           pathlib.Path('char_parent.py').write_text(textwrap.dedent(ys.split(h)[1].split('          SURFACE\n')[0]))
           PY
           cat > threshold.py <<'RATES'
-          """Evaluate the R1988 normalized Codazzi equation on the actual balanced shoulder."""
+          """March both balanced Codazzi equations from the true common-metric framed waist."""
           import json
           import os
           from pathlib import Path
-
           import numpy as np
-          from coupled import Actual
+          from coupled import Actual, waist
 
 
-          def material_table(plus, minus, x, q):
-              def dot(a, b):
-                  return np.sum(a * b, axis=-1)
-
-              _, u, v, uu, uv, vv = plus(x, q)
-              _, um, vm, uum, uvm, vvm = minus(x, q)
-              positive = np.cross(v, u)
-              negative = np.cross(vm, um)
-              return np.stack((dot(u,u), dot(u,v), dot(v,v),
-                               dot(u,uv), dot(v,uv), dot(u,vv), dot(v,vv),
-                               dot(positive,uu), dot(positive,uv), dot(positive,vv),
-                               dot(negative,uum), dot(negative,uvm), dot(negative,vvm)), axis=-1)
+          def dot(a,b):
+              return np.sum(a*b,axis=-1)
 
 
-          def basis(q, degree):
-              cosine, sine = np.cos(q), np.sin(q)
-              u, v = cosine, sine
-              terms = [np.ones_like(q)]
-              for _ in range(degree):
-                  terms.extend((u,v))
-                  u, v = u*cosine-v*sine, v*cosine+u*sine
-              return np.stack(terms, axis=-1)
+          class DomainExit(Exception):
+              pass
 
 
-          def prepare(plus, minus, x):
-              q = np.arange(48) * (2*np.pi/48)
-              data = material_table(plus, minus, x, q)
-              ft = np.fft.rfft(data, axis=0) / len(q)
-              values = [ft[0].real]
-              for row in ft[1:13]:
-                  values.extend((2*row.real, -2*row.imag))
-              values = np.asarray(values)
-              test = q + np.pi/48
-              original = material_table(plus, minus, x, test)
-              err = np.max(abs(original-basis(test,12)@values) / (1+abs(original)))
-              if err > 5.e-12:
-                  raise ValueError(("angular reconstruction",x,err))
-              return values
+          class Cauchy:
+              def __init__(self,d,angles,phases):
+                  self.q=np.arange(angles)*(2*np.pi/angles)
+                  self.dq=2*np.pi/angles
+                  self.t=((1-np.cos(np.linspace(0,np.pi,phases)))/2)[:,None]
+                  self.P,self.M=Actual(d,0),Actual(d,1)
+                  self.maxstep=1.6/angles
+                  self.cache={}
+
+              def geometry(self,x):
+                  if x in self.cache:
+                      return self.cache[x]
+                  p=self.P(x,self.q)
+                  m=self.M(x,self.q)
+                  _,U,V,H,M,Q=p
+                  E,F,G=dot(U,U),dot(U,V),dot(V,V)
+                  D=E*G-F**2
+                  n0=np.cross(V,U)/np.sqrt(D)[:,None]
+                  n1=np.cross(m[2],m[1])/np.sqrt(D)[:,None]
+                  h0,m0,k0=[dot(z,n0) for z in p[3:]]
+                  h1,m1,k1=[dot(z,n1) for z in m[3:]]
+                  delta=h0*k0-m0**2
+                  if np.max(delta)>=0:
+                      raise DomainExit("Gaussian curvature reached zero on the sampled material circle")
+                  def christoffel(D2):
+                      u,v=dot(U,D2),dot(V,D2)
+                      return (G*u-F*v)/D,(E*v-F*u)/D
+                  xx,qxx=christoffel(H)
+                  xq,qqx=christoffel(M)
+                  xqq,qqq=christoffel(Q)
+                  v=np.sqrt(G)
+                  a=F/v
+                  b=np.sqrt(E-a*a)
+                  t=self.t
+                  base=((1-t)*h0+t*h1,(1-t)*m0+t*m1,(1-t)*k0+t*k1)
+                  discrepancy=t*(1-t)*((h1-h0)*(k1-k0)-(m1-m0)**2)
+                  coeff=(xq-qqq,qqx,xqq,xx-qqx,qxx,xq)
+                  ans=base,discrepancy,coeff,(b,a,v,-b*xq/v),delta
+                  self.cache[x]=ans
+                  return ans
+
+              def diff(self,y):
+                  return (np.roll(y,2,axis=1)-8*np.roll(y,1,axis=1)+8*np.roll(y,-1,axis=1)-np.roll(y,-2,axis=1))/(12*self.dq)
+
+              def damping(self,y):
+                  return (np.roll(y,2,axis=1)-4*np.roll(y,1,axis=1)+6*y-4*np.roll(y,-1,axis=1)+np.roll(y,-2,axis=1))/(16*self.dq)
+
+              def fields(self,x,tensor):
+                  (hb,mb,nb),miss,ch,frame,delta=self.geometry(x)
+                  dn,dm=tensor
+                  n=nb+dn
+                  if np.max(n)>=-1.e-8:
+                      raise DomainExit("negative angular second-form chart approached zero")
+                  m=mb+dm
+                  dh=(miss+2*mb*dm+dm**2-hb*dn)/n
+                  speed=(abs(m)+np.sqrt(-delta))/(-n)
+                  return n,m,hb+dh,dh,speed,ch,frame
+
+              def rhs(self,x,state):
+                  tensor,position=state
+                  n,m,h,dh,speed,ch,frame=self.fields(x,tensor)
+                  A,B,C,D,E,G=ch
+                  b,a,v,gamma=frame
+                  dn,dm=tensor
+                  diss=speed.max(axis=1,keepdims=True)
+                  r1=self.diff(dm)+A*dm+B*dn-C*dh-diss*self.damping(dn)
+                  r2=self.diff(dh)+D*dm+E*dn-G*dh-diss*self.damping(dm)
+                  X,T,V,N=np.moveaxis(position,2,0)
+                  normal_v=m/v
+                  normal_t=(h-a*normal_v)/b
+                  def times(k,w):
+                      return k[...,None]*w
+                  velocity=np.stack((times(b,T)+times(a,V),times(gamma,V)+times(normal_t,N),
+                                     -times(gamma,T)+times(normal_v,N),-times(normal_t,T)-times(normal_v,V)),axis=2)
+                  if not np.isfinite(velocity).all() or not np.isfinite(r2).all():
+                      raise FloatingPointError("nonfinite physical evolution")
+                  return np.stack((r1,r2)),velocity
+
+              def audit(self,x,state):
+                  tensor,position=state
+                  n,m,h,_,speeds,_,(b,a,v,_)=self.fields(x,tensor)
+                  X,T,V,N=np.moveaxis(position,2,0)
+                  meridian=(b[:,None]*T+a[:,None]*V)/np.hypot(a,b)[:,None]
+                  def measure(xq):
+                      transverse=(np.hypot(a,b)/(b*v))[:,None]*xq-(a/b)[:,None]*meridian
+                      first=dot(meridian,meridian)-1
+                      mixed=dot(meridian,transverse)
+                      second=dot(transverse,transverse)-1
+                      peak=abs((first+second)/2)+np.hypot((first-second)/2,mixed)
+                      return peak.max(axis=1).tolist()
+                  frequencies=np.fft.fftfreq(len(self.q),1./len(self.q))
+                  fourier=np.fft.ifft(1j*frequencies[None,:,None]*np.fft.fft(X,axis=1),axis=1).real
+                  values=measure(fourier)
+                  check=measure(self.diff(X))
+                  row=dict(x=x,spectral=values,fourth=check,min_abs_n=float(np.min(-n)),
+                           speed=float(speeds.max()),delta_max=float(self.geometry(x)[-1].max()))
+                  print("PHYSICAL_CAUCHY",len(self.q),x,max(values),max(check),row["min_abs_n"],flush=True)
+                  return row
+
+              def run(self):
+                  X=np.stack([waist(self.P,self.M,self.q,t)[0] for t in self.t[:,0]])
+                  tensor=np.zeros((2,len(self.t),len(self.q)))
+                  state=tensor,X
+                  x=0.
+                  rows=[self.audit(0.,state)]
+                  count=0
+                  def plus(y,a,k):
+                      return tuple(yy+a*kk for yy,kk in zip(y,k))
+                  reason="reached the cap cut"
+                  for target in (.0125,.025,.05,.1,.2,.4,.8,1.6,3.2):
+                      while x<target:
+                          speed=self.fields(x,state[0])[4].max()
+                          h=min(self.maxstep,.35*self.dq/max(1.,speed),target-x)
+                          if h<1.e-11 and target-x>1.e-10:
+                              reason="CFL step below 1e-11"
+                              break
+                          while True:
+                              try:
+                                  k=self.rhs(x,state)
+                                  l=self.rhs(x+h/2,plus(state,h/2,k))
+                                  p=self.rhs(x+h/2,plus(state,h/2,l))
+                                  r=self.rhs(x+h,plus(state,h,p))
+                                  trial=tuple(y+h*(i+2*j+2*k0+m0)/6 for y,i,j,k0,m0 in zip(state,k,l,p,r))
+                                  self.fields(x+h,trial[0])
+                                  break
+                              except DomainExit as err:
+                                  if h<1.e-7:
+                                      reason=str(err)
+                                      break
+                                  h/=2
+                          if reason!="reached the cap cut":
+                              break
+                          x=min(target,x+h)
+                          state=trial
+                          self.cache={x:self.geometry(x)}
+                          count+=1
+                          if count>=25000:
+                              reason="25000 accepted-step budget"
+                              break
+                      rows.append(self.audit(x,state))
+                      if reason!="reached the cap cut":
+                          break
+                  print("END_PHYSICAL_CAUCHY",len(self.q),count,x,reason,flush=True)
+                  return dict(angles=len(self.q),phases=self.t[:,0].tolist(),accepted=count,reason=reason,rows=rows)
 
 
-          def field(q, t, table):
-              e, m, g, um, vm, uq, vq, h0, m0, n0, h1, m1, n1 = np.moveaxis(basis(q,12)@table,-1,0)
-              determinant = e*g-m*m
-              root = np.sqrt(determinant)
-              h = ((1-t)*h0+t*h1)/root
-              mixed = ((1-t)*m0+t*m1)/root
-              n = ((1-t)*n0+t*n1)/root
-              H = h*n-mixed*mixed
-              L = ((h1-h0)*(n1-n0)-(m1-m0)**2)/determinant
-              c = (g*uq-m*vq)/determinant
-              gamma = (g*um-m*vm)/determinant
-              f = -mixed/n
-              return np.stack((f,2*c*H/(n*n),-2*c*L/(n*n),H,L,n,gamma+c*f))
-
-
-          def screen(d, steps, angles, phases):
-              plus, minus = Actual(d,0), Actual(d,1)
-              t = ((1-np.cos(np.linspace(0,np.pi,phases)))/2)[:,None]
-              tau = t*(1-t)
-              rays = 2*np.pi*np.arange(angles)/angles
-              start = np.broadcast_to(rays,(phases,angles)).copy()
-              state = np.stack((start,0*start,0*start,0*start))
-              peak = np.full(phases,-1.)
-              rows = [None]*phases
-              minimum_y = np.full(phases,np.inf)
-              audit = np.zeros(2)
-              radial_step = 3.2/steps
-              tables = [prepare(plus,minus,x) for x in np.linspace(0,3.2,2*steps+1)]
-              # Integrate two offset launch rays at marked labels independently for a derivative check.
-              sel = np.arange(0,angles,max(angles//16,1))
-              offset = 2.e-6
-              neighbors = np.stack([np.stack((start[:,sel]+k*offset,0*start[:,sel])) for k in (-1,1)])
-
-              def rhs(i,state,inspect=False):
-                  q,z,zq,j = state
-                  complex_values = field(q+1.e-22j,t,tables[i])
-                  f,a,b,H,L,n,gamma = complex_values.real
-                  fq,aq,bq,Hq,Lq,nq,_ = complex_values.imag/1.e-22
-                  if inspect:
-                      y = 1+tau*z
-                      if np.min(y)<=0:
-                          raise ValueError(("loss of negative angular chart",i,float(y.min())))
-                      s = np.sqrt(y)
-                      coeff = (L-H*z)/(s*n)
-                      coeff_q = (Lq-Hq*z-H*zq)/(s*n)-coeff*(tau*zq/(2*y)+nq/n)
-                      defect = -H*zq/(2*s*n)-coeff_q+gamma*coeff
-                      minimum_y[:] = np.minimum(minimum_y,np.min(y,axis=1))
-                      for k,jj in enumerate(np.argmax(abs(defect),axis=1)):
-                          if abs(defect[k,jj])>peak[k]:
-                              peak[k] = abs(defect[k,jj])
-                              rows[k] = [float(a) for a in (t[k,0],i*radial_step/2,rays[jj],q[k,jj],
-                                                             y[k,jj],defect[k,jj],tau[k,0]*defect[k,jj])]
-                  return np.stack((f,a*z+b,(a-fq)*zq+aq*z+bq,fq))
-
-              def separate(i,states):
-                  q,z = np.moveaxis(states,1,0)
-                  fields = field(q,t,tables[i])
-                  return np.stack((fields[0],fields[1]*z+fields[2]),axis=1)
-
-              def advance(fun,i,value):
-                  left=fun(i,value)
-                  mid=fun(i+1,value+radial_step*left/2)
-                  mid2=fun(i+1,value+radial_step*mid/2)
-                  right=fun(i+2,value+radial_step*mid2)
-                  return value+radial_step*(left+2*mid+2*mid2+right)/6
-
-              for i in range(0,2*steps+1,2):
-                  rhs(i,state,True)
-                  launch_difference = (neighbors[1]-neighbors[0])/(2*offset)
-                  J = np.exp(state[3][:,sel])
-                  for k, expected in enumerate((J,J*state[2][:,sel])):
-                      audit[k] = max(audit[k],np.max(abs(launch_difference[k]-expected)/(1+abs(expected))))
-                  if i<2*steps:
-                      state=advance(rhs,i,state)
-                      neighbors=advance(separate,i,neighbors)
-              if not (np.isfinite(peak).all() and np.isfinite(audit).all()):
-                  raise ValueError("nonfinite Codazzi audit")
-              print("AFFINE_NORMALIZED_CODAZZI",steps,angles,phases,
-                    "minimum_y",minimum_y.min(),"endpoint_and_half",
-                    [rows[0],rows[phases//2],rows[-1]],"neighbor_errors",audit.tolist(),flush=True)
-              return dict(resolution=[steps,angles,phases],worst_by_phase=rows,
-                          minimum_y=minimum_y.tolist(),neighbor_errors=audit.tolist())
-
-
-          if __name__ == "__main__":
-              word = int(os.environ["SECTION"])
-              with np.load("previous-"+str(word)+"/coupled-cap-shoulder.npz") as state:
-                  d = float(state["balanced"])
-              os.environ["BALANCED_D"] = str(d)
-              orders = ((80,128,17),(160,256,33)) if word==0 else ((120,192,25),(240,384,49))
-              results = [screen(d,*order) for order in orders]
-              Path("affine-codazzi.json").write_text(json.dumps(dict(d=d,orders=results),allow_nan=False))
+          if __name__=="__main__":
+              w=int(os.environ["SECTION"])
+              with np.load("previous-"+str(w)+"/coupled-cap-shoulder.npz") as src:
+                  d=float(src["balanced"])
+              os.environ["BALANCED_D"]=str(d)
+              runs=[Cauchy(d,q,nt).run() for q,nt in ((96,9),(192,17))] if w==0 else [
+                  Cauchy(d,q,nt).run() for q,nt in ((160,13),(320,25))]
+              Path("cauchy-shoulder.json").write_text(json.dumps(dict(d=d,runs=runs),allow_nan=False))
           RATES
           python -m py_compile *.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
@@ -271,7 +300,7 @@ jobs:
                   assert pre+".npz" in f.namelist() and all("/" not in p for p in f.namelist())
                   for p in f.namelist():(out/p).write_bytes(f.read(p))
           PY
-      - name: Integrate both transport equations and check the angular differential with independent neighboring rays
+      - name: March both Codazzi equations and the physical position from the exact framed waist
         run: |
           python - <<'PY'
           import subprocess
@@ -284,8 +313,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: balanced-affine-codazzi-${{ matrix.part }}
+          name: balanced-physical-cauchy-${{ matrix.part }}
           path: |
-            affine-codazzi.json
+            cauchy-shoulder.json
           retention-days: 30
 
