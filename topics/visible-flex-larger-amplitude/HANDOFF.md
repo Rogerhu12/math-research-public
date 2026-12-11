@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: a8668451aec8c653b76518c8c89a27b572b4d74b
+Latest README comparison: 42be843bdac463a5195f58e9c1af39c4344fc49a
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/acc6f47187a18ca5c425db2e6b6f1819f37a91a9/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -45,3 +45,5 @@ Latest README comparison: a8668451aec8c653b76518c8c89a27b572b4d74b
 [R1795](results/R1795-saddle-port-annuli-on-the-four-turn-belt-and-a-wider-exact-disk-collar.md) extends the small saddle disks to radius 1/3 with disjoint unit normal products and records four complete fitted shoulders whose interior metric and curvature fail.
 
 [R1796](results/R1796-thick-isometric-endpoints-with-distinct-enclosed-volumes.md) gives a quantitative nine-parameter neighborhood of thick marked isometric endpoint pairs and distinguishes their embedded images by an explicit volume integral.
+
+[R1834](results/R1834-actual-common-metric-normalization-for-the-complete-movie.md) differentiates the actual mean metric through all times and uses its coordinate-invariant Frobenius norm. Two completed 64-step continuations reduce true half-time Gram discrepancies to about 2–3 percent. Their full independent checks still have metric and curvature gaps, and the common metric remains in the design stage.

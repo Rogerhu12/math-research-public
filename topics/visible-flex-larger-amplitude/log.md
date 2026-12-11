@@ -509,3 +509,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1796. A rank-one change of the physical mother separates the volumes of two thick isometric endpoint spheres, and all four joint position fits returned.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1795 correction. The old Hermite seed crosses the proven belt width and has an actual first-derivative sector seam. Preserve the completed diagnostic outputs, withdraw any global smooth-seed interpretation, and replace the seed before a new physical solve.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1834. Completed both fully differentiated actual-common-metric continuations and retained their true Gram and curvature errors.

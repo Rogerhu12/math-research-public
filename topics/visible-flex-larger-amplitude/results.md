@@ -282,3 +282,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1795](results/R1795-saddle-port-annuli-on-the-four-turn-belt-and-a-wider-exact-disk-collar.md) extends the small saddle disks to radius 1/3 with disjoint unit normal products and records four complete fitted shoulders whose interior metric and curvature fail.
 
 - [R1796](results/R1796-thick-isometric-endpoints-with-distinct-enclosed-volumes.md) gives a quantitative nine-parameter neighborhood of thick marked isometric endpoint pairs and distinguishes their embedded images by an explicit volume integral.
+
+- [R1834](results/R1834-actual-common-metric-normalization-for-the-complete-movie.md) differentiates the actual mean metric through all times and uses its coordinate-invariant Frobenius norm. Two completed 64-step continuations reduce true half-time Gram discrepancies to about 2–3 percent. Their full independent checks still have metric and curvature gaps, and the common metric remains in the design stage.
