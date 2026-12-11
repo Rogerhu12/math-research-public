@@ -14,7 +14,13 @@
 
 [四根实端改物](notes/R940-restoring-the-real-angle-and-changing-the-physical-four-target-disk-with-an-interior-shape-price.md) 恢复后在新端点九时整谱.044061、焦.967022、初半径1.482532，正四列同升维。 [实际九频极张量](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 整17时谱.028064、焦1.068，另度量势Cartesian自由角末谱1.00735。
 
-[全部当前证明与计算入口](open.md)。全域同一g的1ppm及冻结加密仍欠。共享限流期间完成共形消元和标架修正，恢复后补交。
+[五频弧长新腰](results/R940-a-five-mode-intrinsic-curvature-oval-for-the-two-mirror-reconstruction-has-both-large-material-signs.md) 全时平面管>.32059，保腰钟的任意整补两号>.90403715；若有中央反演、水平镜且腰处严格鞍，另全相异像。
+
+[同半径密度与整盘能量](notes/R940-the-common-log-density-on-actual-corrected-disks-and-the-first-minimized-boundary-matrix-motion.md) 新共同密度九时谱.045528，消去该密度同半径仍≥.04166。二次改实盘八迹最小能量升至.99894，独网焦.96463。
+
+[整盘实输运](notes/R940-reconstructing-the-whole-physical-sphere-from-the-fitted-shape-fields-with-both-mirror-closures.md) 首84步后实腰修正1.274、全谱5.605；新物同时付两轴角及位移闭合。
+
+[全部当前证明与计算入口](open.md)。全域同一g的1ppm及冻结加密仍欠。限流与执行重置后已恢复，期间共形消元及实输运已补。
 
 ## B global　卷盘与完整外壳
 
