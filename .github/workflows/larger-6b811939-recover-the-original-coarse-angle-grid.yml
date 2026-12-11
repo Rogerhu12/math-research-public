@@ -1,0 +1,123 @@
+name: Recover the original coarse spherical grid with exact Fourier samples
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-recover-the-original-coarse-angle-grid.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  develop:
+    name: Uniformize the complete sphere with radial level ${{ matrix.level }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        level: ["0"]
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      SECTION: "0"
+      WORD: "0"
+      PART: waist
+      LEVEL: ${{ matrix.level }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=56dce64b7956931aa325ba94ae87171e2454a050
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48807783067
+          github-token: ${{ github.token }}
+          name: clock-resonant-0.25-48807783067
+          path: ${{ runner.temp }}/weave
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48810991611
+          github-token: ${{ github.token }}
+          name: woven-higher-sections-17-48810991611
+          path: ${{ runner.temp }}/weave
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48814019358
+          github-token: ${{ github.token }}
+          name: joint-resonant-projection-1-48814019358
+          path: ${{ runner.temp }}/weave
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48815371236
+          github-token: ${{ github.token }}
+          name: woven-true-disk-0-48815371236
+          path: ${{ runner.temp }}/weave
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48819587699
+          github-token: ${{ github.token }}
+          name: closed-conformal-radii-0-48819587699
+          path: ${{ runner.temp }}/recovery-source
+      - name: Fit the full angular chart and recover Cartesian positions
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/weave"
+          echo '2e5a43c627f1bf25e0207525e9a30828af170440c7a80dcb31adee1442d292ea  recover_cap.py' | sha256sum -c -
+          echo '951a7c0d1a62ae20c393c8832292d0f347dab0a4c0a8b8fa8642ee4bae41c26a  integrated.npz' | sha256sum -c -
+          echo 'e0a0a4d10d897367a7166c729fbb65fff3e609f274dc296563fb13d952247273  projection.py' | sha256sum -c -
+          echo '12fd68ce3020335036b757eed8ab35c9df784f43e08f5e3f7392f487ac80ec4d  weave-state.npz' | sha256sum -c -
+          python -m pip install --quiet 'python-flint==0.8.0' 'sympy==1.14.0' 'numpy==2.2.6' 'scipy==1.15.3' 'jax[cpu]==0.4.38'
+          cp "$RUNNER_TEMP/recovery-source/global_chart.py" global_chart.py
+          echo 'aa96a59c44bbd25c732bd50ab3c92d18b20ce8bc7d95a8106f2919389c892bd2  global_chart.py' | sha256sum -c -
+          python - <<'SAMPLE_PATCH'
+          from pathlib import Path
+          p=Path("global_chart.py")
+          s=p.read_text()
+          key="from recover_cap import Full"
+          assert s.count(key)==1
+          new="""from recover_cap import Full as ParentFull
+
+          class Full(ParentFull):
+              def __init__(self,theta,nq):
+                  self.stride=2 if nq==52 else 1
+                  super().__init__(theta,nq*self.stride)
+
+              def get(self,t):
+                  return super().get(t)[:,::self.stride]
+          """
+          p.write_text(s.replace(key,new))
+          SAMPLE_PATCH
+          rm -f spherical-chart.npz spherical-chart.json
+          python -u global_chart.py
+          wc -c global_chart.py spherical-chart.npz spherical-chart.json
+          sha256sum global_chart.py spherical-chart.npz spherical-chart.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovered-coarse-chart-${{ matrix.level }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/weave/global_chart.py
+            ${{ runner.temp }}/weave/spherical-chart.npz
+            ${{ runner.temp }}/weave/spherical-chart.json
