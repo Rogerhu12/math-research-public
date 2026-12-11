@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-a-second-eisenstein-factor-and-a-split-test-at-three-on-the-aligned-rows-of-odd-half-index",
+  "summary": "三四对齐 n₀=1,−3 若 p≡1 模三，则 H≫p log R，且 v=(n+1)/2 的每个素因子 ≥R/2−1。低高度时在惰性类由短指标的 Eisenstein 整数精确恢复长指标坏部分。",
+  "gap": "需要利用惰性分支上实际坏部分在其它接触处的局部行为。",
+  "more": "继续检查短指数各部分与真实原曲线的标记是否相容。",
+  "msg": "restrict every divisor of the odd Pell half-index at the Eisenstein contacts"
+ }
+]
