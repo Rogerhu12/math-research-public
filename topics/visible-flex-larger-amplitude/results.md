@@ -215,3 +215,5 @@
 - [R2225](results/R2225-three-adaptive-spline-fits-at-twenty-times-of-the-fixed-fine-sphere.md) fits three adaptive spatial refinements at twenty times of the byte-pinned fixed fine sphere; the three held-out peak errors are 2.8810, 1.9700 and 1.8027 parts per billion.
 
 - [R2229](results/R2229-full-time-curvature-on-three-complete-annuli-of-the-fine-sphere.md) certifies both principal curvatures below 3.0229 throughout three whole native annuli, at every material angle and time of the exact fine sphere.
+
+- [R2233](results/R2233-continuous-curvature-guarded-spline-motions-on-the-fixed-fine-sphere.md) constructs continuous physical spline refinements from the fixed fine sphere. The best of three independent 516-time Gram peaks is 1.96940 parts per billion.
