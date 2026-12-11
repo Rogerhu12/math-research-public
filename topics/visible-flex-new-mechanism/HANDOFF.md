@@ -24,11 +24,9 @@
 
 ## B global　完整闭球的材料与补面
 
-[十二步及后续独立更新的闭球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md)：十二步物D₀<7.52214062、全时管≥.75221437、双签>2.26795/2.72105、去标>.06145；任重标仍需误>.004。七步后继自身D₀<7.234645、全时reach≥D₀/10、双签>2.17452774/2.64008967、去标>.16830，全程等面积及总均曲率；固定登记四时严迫共同误>.27593，33钟对数谱.336625。十步独谱.304080，另证全时管≥.0975D₀。[再八实步](results/R940-a-smooth-positive-comparison-tensor-approximates-the-optimal-log-strain-on-every-material-fiber-with-a-relative-bound.md)65钟谱.273456，两签及全时管≥.0975D₀已证。再六个真物步65钟谱.258640，自身管待核。另支五步实体的中心面积差严降>.04879；另一五步的同标逆图双签>2.02985/2.90281、去标>.26725，65钟谱1.55033。六次新形独谱1.49003，真两号>1.99752/2.89412、去标>.47166。再五步独谱1.14335、两签与去标过；t=3/16真焦<.598174，小于D₀/10>.6633，须改物。
+[双积分解析闭球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md)。十二步物全时管≥.75221437、双签>2.26795/2.72105、去标>.06145，任重标仍需共同误>.004。七步后继D₀<7.234645、全时reach≥D₀/10、双签>2.17452774/2.64008967、去标>.16830；固定登记迫共同误>.27593。另十步及八步两物均严证全时管≥.0975D₀和双签，独立对数谱.304080/.273456。[再六步开放五、六次材料谐波](results/R940-a-smooth-positive-comparison-tensor-approximates-the-optimal-log-strain-on-every-material-fiber-with-a-relative-bound.md)，65钟谱.258640，新物整管待核。另支六个Hersch物步双号>1.99752/2.89412、去标>.47166、65钟谱1.49003；再五步谱1.14335且双标过，t=3/16真焦<.598174而D₀/10>.6633，须改物。
 
-[第276站的双积分闭族](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md)全时reach≥.80762、D₀<8.07614、双号>2.42380、去标>.1536；真两端任意注册共同误>.0037。另192步三积分球全管≥.815286、双宏>2.46644；595段另一双积分球全管≥.82483、双签>2.47652/3.31783。[另行32步实体](results/R940-the-material-isotopy-and-the-two-signed-displacements-persist-after-a-true-change-of-the-two-integral-sphere.md)严双签>2.42862135/3.08660930、像差>.27071，真焦<.802517已失原管。
-
-[双矩卷盘](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md)、[四标分歧盖](results/R940-four-marked-values-on-a-closed-sphere-produce-an-unregistered-torus-period-bound-for-every-common-metric.md)、[整盘旋度注册](results/R940-an-integrated-angular-curl-and-the-potential-norm-control-the-complete-registered-metric-without-differentiating-the-norm-error.md)、[完整前段记录](https://github.com/Rogerhu12/math-research-public/blob/1ea563f5225ae1f15734d98e551d133c465aaff2/topics/visible-flex-new-mechanism/HANDOFF.md)。
+[全局缺口与历史入口](GAPS.md)。第276站双积分闭族全管≥.80762、双签>2.42380、去标>.1536，两端任重标误>.0037。另192步三积分球全管≥.815286、双签>2.46644；595段双积分球全管≥.82483、双签>2.47652/3.31783。卷盘、分歧双盖和整盘旋度注册的来源见[前版记录](https://github.com/Rogerhu12/math-research-public/blob/29a6ac900339f47d70e16f41c1ce91f28f361fb0/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
 ## C exact jet extension
 
