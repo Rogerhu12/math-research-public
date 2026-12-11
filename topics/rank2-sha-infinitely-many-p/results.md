@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2162（The directed CM rotation potential, its ordinary weight constant and transcendence over the universal vector tower）**。四个独立旋转给单一差分势函数，同一 Abel 族在复紧集和复均值 Hilbert 空间收敛，后者精确阈值为四。原普通一导由平凡权常数给出。该整函数除以 sigma^90 后超越于所有共格普遍向量扩张函数域。[完整证明](results/R2162-the-directed-cm-rotation-potential-its-ordinary-weight-constant-and-transcendence-over-the-universal-vector-tower.md)。
+
 - **R2160（Bounded exponent and nilpotence class for the rational norm obstruction at the critical three-generator boundary）**。对 E225 每个原余秩正的充分大普通 p，在有理数上得到正规闭包于 CM 除点域上处处非分歧、指数 p、幂零类至多 p−2 的扩张，普通 Hasse 范数缺陷的 p 秩达到 2^p/(p−1) 主阶。E65 和 E8125 同时正余秩时正负两部都得到更大的指数下界。[完整证明](results/R2160-bounded-exponent-and-nilpotence-class-for-the-rational-norm-obstruction-at-the-critical-three-generator-boundary.md)。
 
 - **R2159（The degree-ninety CM dilation obstruction and the regularized ordinary logarithm at the reference prime）**。以共同周期和分裂处的 Schrödinger 固定线排除裸次数无分裂因子的有限 CM 缩放边界。构造任意偶次数及在 19 处非单位尺度均适用的正则化全壳对数，排除零质量来源。有非零质量的假设恒等式可推全射线非零，R2161 另证该有限恒等式不存在。[完整证明](results/R2159-the-degree-ninety-cm-dilation-obstruction-and-the-regularized-ordinary-logarithm-at-the-reference-prime.md)。
