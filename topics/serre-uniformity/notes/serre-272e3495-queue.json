@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-uniform-alternating-lift-matrices-and-visible-nondivisible-sha-in-a-fixed-field",
+  "summary": "对预选 r,s 的最大异常原点，在同一固定域 H 上改变接收素数 t，共同实际 Selmer 空间的二阶提升交替矩阵严格均匀分布。在明确正密度的 t 上，该标准张量的 Mordell–Weil 重数为零，但整个非零 Selmer 空间给出在混合层可见的 Tate–Shafarevich 分量，且其中任何非零类都不能被 p 除。",
+  "gap": "这排除了同一实际剩余类在全部接收层有有理点提升。要给原点矛盾，需证明某个强制几何来源会在足够多的这些层同时提升，或直接控制这些指定的可见类。",
+  "more": "继续追踪同一几何类跨层持续的条件及多个固定域上的联合分布。",
+  "msg": "证明二阶提升矩阵均匀分布并在固定域的正密度接收层迫出非 p 倍的可见类"
+ }
+]
