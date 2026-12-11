@@ -154,6 +154,12 @@ def main():
         ends=proj.world(K[[0,-1]],C[[0,-1]])
         fit.det_margin(M[[0,-1]],g['locks'].radius)
         endpoint_nets.append((ends,M))
+    from released_affine_harmonic_endpoints import candidates as affine_candidates
+    physical,affine_info=affine_candidates(K[[0,-1]],fit,ref)
+    for j,ends in enumerate(physical):
+        if any(np.array_equal(ends,m[0]) for m in endpoint_nets):continue
+        endpoint_nets.append((ends,np.zeros_like(endpoint_nets[0][1])))
+        modes.append(('affine_harmonic',j))
     vertices=[];jets=[];groups=[]
     length=len(cand)
     for z,k in enumerate(cand):
@@ -168,18 +174,35 @@ def main():
         groups.append(ids)
     cand=np.asarray([k for k,mode in vertices]);tt=ts[cand];n=len(cand)
     weights=np.load(p/'feasible_jet_entire_world_step_with_coefficient_supports_outside_the_actual_tight_focal_and_two_foot_neighborhoods.npz')['weights']
-    endpoints={};proofs={}
-    for first in groups[0]:
-        for last in groups[-1]:
-            a,b=vertices[first][1],vertices[last][1]
-            if a or b:
-                Y=K.copy();Y[0]=endpoint_nets[a][0][0];Y[-1]=endpoint_nets[b][0][-1]
-                cp=fit.preserved(Y,g['source'],g['f'],g['c'],g['ix'],g['chart'],g['maps']['centers'][[0,-1]],weights,ep)
-            else:cp=ep
-            valid=all(arb(x['lower'])>arb(3)/10 for x in cp['signed']) and arb(cp['image_motion'])>0
-            endpoints[str((a,b))]=dict(valid=bool(valid),diameter=cp['initial_physical_diameter'],
-                 signed=[v['lower'] for v in cp['signed']],image=cp['image_motion'])
-            if valid:proofs[first,last]=cp
+    endpoints={};proofs={};cache={}
+    # Exact argument-wise memoization leaves the native area enclosures and diameter tree unchanged.
+    globals_end=fit.preserved.__globals__['end_proof'].__globals__
+    def memo(fn):
+        found={}
+        def apply(P,b,*args):
+            key=(fit.digest(P),np.asarray(b.l).tobytes(),np.asarray(b.h).tobytes(),args)
+            if key not in found:found[key]=fn(P,b,*args)
+            return found[key]
+        return apply
+    original={k:globals_end[k] for k in ('initial_cap','endpoint_area')}
+    globals_end.update({k:memo(fn) for k,fn in original.items()})
+    try:
+        for first in groups[0]:
+            for last in groups[-1]:
+                a,b=vertices[first][1],vertices[last][1]
+                pair=(fit.digest(endpoint_nets[a][0][0]),fit.digest(endpoint_nets[b][0][-1]))
+                if pair in cache:cp=cache[pair]
+                elif a or b:
+                    Y=K.copy();Y[0]=endpoint_nets[a][0][0];Y[-1]=endpoint_nets[b][0][-1]
+                    cp=fit.preserved(Y,g['source'],g['f'],g['c'],g['ix'],g['chart'],g['maps']['centers'][[0,-1]],weights,ep)
+                else:cp=ep
+                cache[pair]=cp
+                valid=all(arb(x['lower'])>arb(3)/10 for x in cp['signed']) and arb(cp['image_motion'])>0
+                endpoints[str((a,b))]=dict(valid=bool(valid),diameter=cp['initial_physical_diameter'],
+                     signed=[v['lower'] for v in cp['signed']],image=cp['image_motion'])
+                if valid:proofs[first,last]=cp
+    finally:
+        globals_end.update(original)
     white=[L@x[qi,1:3] for x in jets]
     sample=np.unique(np.r_[np.arange(0,len(q),max(1,len(q)//245)),
        [np.argmax(np.linalg.eigvalsh(h@h.swapaxes(-1,-2))[:,1]) for h in white],
@@ -191,7 +214,7 @@ def main():
     base=old.get('peak',old['baseline'])
     S=dict(source=fit.digest(K),target=ref.sha,baseline=base,endpoint=ep,
            material_sites=len(q),geometric_sites=len(qg),times=tt.tolist(),selected=False,rounds=[],
-           endpoint_modes=modes,endpoint_pairs=endpoints,vertices=vertices)
+           endpoint_modes=modes,endpoint_pairs=endpoints,vertices=vertices,affine_period_trials=affine_info)
     incoming=[[] for _ in tt];edges=[];raw_save=dict(knot_index=cand,material=q,geometry=qg)
     def save():
         fit.report(o,OUT,S);np.savez_compressed(o/PAR,**raw_save)
