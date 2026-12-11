@@ -24,7 +24,7 @@
 
 [十一频腰实物](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#nine-active-supports-and-the-eleven-frequency-signed-input) 46步将独网八次尺度矩峰降至.00061919，但初时焦1.140899(y=.21892)。
 
-[四时刻与两组平衡切架](results/R940-four-times-and-two-balanced-frames-eliminate-the-full-static-material-tensor-on-a-moving-surface.md) 固定任意实际材料图，全时最优静态二阶张量的相对谱误等于两对时刻在一迹一半正定矩阵上的显式极值；四时刻确有必要。给出实际物形导数和严格余量下光滑恢复。 [两端共解98步](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#joint-physical-solution-for-the-two-ends-without-any-comparison-truncation) 实端最优共谱.02175443→.000117036，初半径1.485751、焦(.299) .915283、柱余.22352、材签.9067057。加空间频率并接内时刻，未得同g路径。 [实际整张量消元](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#free-material-tensor-on-the-actual-seven-harmonic-motion) 同一42步实腰，53钟40683点端价.02183、全时采样价.03306865，上下夹价同，峰在0与5/26。改五时间控和初形。
+[四时刻与两组平衡切架](results/R940-four-times-and-two-balanced-frames-eliminate-the-full-static-material-tensor-on-a-moving-surface.md) 固定任意实际材料图，全时最优静态二阶张量的相对谱误等于两对时刻在一迹一半正定矩阵上的显式极值；四时刻确有必要。给出实际物形导数和严格余量下光滑恢复。 [同一闭球末初的整域135ppm](results/R940-two-actual-arclength-end-spheres-have-a-complete-tube-and-a-common-full-tensor-below-135-ppm.md) 两张真实物全域共g误<.000135，64316叶无余，D₀<2.989、两端reach≥.299、材签>.90670570、异像。尚缺内时刻、1ppm与固定解精化。 [实际整张量消元](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#free-material-tensor-on-the-actual-seven-harmonic-motion) 同一42步实腰，53钟40683点端价.02183、全时采样价.03306865，上下夹价同，峰在0与5/26。改五时间控和初形。
 
 [规范图反算](notes/R940-earlier-physical-disk-and-harmonic-moment-questions-before-the-end-pair.md#规范图) 集中于低阶矩会牺牲完整谱。
 

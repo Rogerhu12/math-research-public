@@ -504,3 +504,5 @@
 - [真起时固定为原第4段1/4，具体两初标再验D₀<8.07614、全时管.808、双号>2.42392657、像差>.16410175](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-specific-quarter-point-of-segment-four-and-two-explicit-initial-marked-directions-suffice)
 
 - [第276站至42改形终面：保两真标的共同误差>.08290313；逐段真实保面积/总均曲率的另一条闭族全时reach>.79675](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-concrete-starting-marks-force-an-eight-percent-error-and-a-second-physical-continuation-preserves-both-steiner-integrals)
+
+- R940 已证明 [同一闭球末初的整域135ppm](results/R940-two-actual-arclength-end-spheres-have-a-complete-tube-and-a-common-full-tensor-below-135-ppm.md) 两张真实物全域共g误<.000135，64316叶无余，D₀<2.989、两端reach≥.299、材签>.90670570、异像。尚缺内时刻、1ppm与固定解精化。
