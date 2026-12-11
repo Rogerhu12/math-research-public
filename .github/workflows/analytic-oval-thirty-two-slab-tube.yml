@@ -1,0 +1,50 @@
+name: Entire normal tube of the 32-slab repaired mirror sphere
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261211-whole-tube-of-the-thirty-two-slab-repaired-physical-family.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  rolling_disk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 195
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_tube_of_the_repaired_thirty_two_slab_physical_mirror_family.py
+            /topics/visible-flex-new-mechanism/computations/20261211-whole-tube-of-the-thirty-two-slab-repaired-physical-family.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5
+      - name: Recover the two physical oval controls
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16503360048/zip" > parent.zip
+          echo 'd7c241166f0884d09bcf64ef2593d8007a17589ca9c371b99811d14970bae23b  parent.zip' | sha256sum -c -
+          mkdir -p annulus
+          unzip -p parent.zip 'four-geometry-1.npz' > 'annulus/four-geometry-1.npz'
+          echo '0f78229c1fdc0d1eca613a95a952d71a42bf3892b3cb64a92c5a925cf4b06173  annulus/four-geometry-1.npz' | sha256sum -c -
+      - name: Prove the complete two-sided tube on all 32 physical slabs
+        run: python 'topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_tube_of_the_repaired_thirty_two_slab_physical_mirror_family.py' 'topics/visible-flex-new-mechanism/computations/20261211-whole-tube-of-the-thirty-two-slab-repaired-physical-family.json' reports
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: thirty-two-physical-slabs-${{ github.run_id }}
+          path: reports/
+          retention-days: 30
