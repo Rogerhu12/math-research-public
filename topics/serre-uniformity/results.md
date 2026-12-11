@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-common-field-at-the-split-poles-and-a-two-prime-restriction-without-a-class-number-hypothesis**](results/R2119-a-common-field-at-the-split-poles-and-a-two-prime-restriction-without-a-class-number-hypothesis.md) 已证明。无条件地，对每条原曲线有同一初等交换扩张 M/Q(ζ_p)，次数 p^b，b≥(log 24)p/(4 log p)−O(1)，使每个 q≡1 mod p 的真极点都有一个上位在 M 中全分裂。域取自只依赖 p 的有限表。所有原曲线的这类极点对共同通过一个相对密度 ≤exp(−(log 24)p/4+O(log p)) 的显式条件。
+
 - [**R2119-a-cubic-split-pole-cutoff-preserving-the-full-cartan-depth**](results/R2119-a-cubic-split-pole-cutoff-preserving-the-full-cartan-depth.md) 已证明。在原满正规化子、非二次自素数型、深度 ν≥h≥1 且 p 不除原 p 分点域类数的分支，全部实际分裂极点 q≥1+p^h s(s−1)，s=(p−1)/2。在剩余域取 1/(2−z^a−z^{−a})，差的幂剩余自动消掉最后一个二次项，保留完整深度。有限域部分只用显式矩条件。
 
 - [**R2119-independent-covers-of-the-original-curve-and-a-joint-residue-bound-for-all-denominators**](results/R2119-independent-covers-of-the-original-curve-and-a-joint-residue-bound-for-all-denominators.md) 已证明。从尖点展开一次项证明全部 s−1 个特征在原曲线上模 p 次幂几何独立，适用于每个 ℓ≡1 mod p 的约化。任意分母至少 m≥p/16+(log 24)p/(8 log p)−O(1) 个方向给出无分歧覆盖。在任意有限多个此类 ℓ 上，所有原点的联合射影 j 剩余元组数 ≤p(p+2)∏(1+(ℓ+1)/p^m+(p(p−1)/12+2/p^m)√ℓ)，整点 m 可取全部正则指标数。
