@@ -1,0 +1,1 @@
+{"quadrature":64,"fine":112,"geometry":5,"final_geometry":6,"work":3,"validation":4,"map_level":2,"eigen_level":3,"steps":20,"stations":65,"adaptive":2,"validation_times":129,"reserve":0.015,"mark_slack":0.003,"physical_step":0.0025,"map_step":0.011,"trust":0.28,"eig_weight":2,"mark_weight":45}
