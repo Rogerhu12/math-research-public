@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：bd6f0b8312e061249c085bece11a33e878583c0b
+最近读过的提交：93800211949d6ad985582a1418d689c467a34960
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -26,10 +26,10 @@
 
 ## 新增数学结论
 
-### R2139：An infinite Hilbert class field tower over either single ordinary division field
-
-对每个充分大的普通素数与任一 CM 槽，若原通常主部无限，则首层次数 p−1 的单槽裸除点域已有无限通常 Hilbert p-类域塔，包括残余单位根为一的普通处。等变虚单位关系界在平凡角色节省一项，加权 Golod–Shafarevich 在三条严格方向时正好达到有限群所禁止的零值。[完整证明](results/R2139-an-infinite-hilbert-class-field-tower-over-either-single-ordinary-division-field.md)。
-
 ### R2140：A fixed meromorphic section measure and the full two-variable Fourier kernel of the original ordinary logarithm
 
 将原常规测度提升为固定曲线上取值于秩 92 的亚纯截面测度，总质量对所有素数恰为 xC。原单位对数矩成为唯一可能的二阶极系数，其截面是否全纯等价于整个通常 Sha[p∞] 是否无限。求出任意加性挠字符的精确几何傅里叶分解，含平移的原 90 次零除子和一个二阶 Kronecker 导数，并证明整条截面 Amice 变换来自同一个与 p 无关的二元 sigma–zeta 核。[完整证明](results/R2140-a-fixed-meromorphic-section-measure-and-the-full-two-variable-fourier-kernel-of-the-original-ordinary-logarithm.md)。
+
+### R2141：Fixed inertia at 2 and 5 measures all finite layers over the marked division fields
+
+在固定 E225 的同一三次良约化扭曲上，同时选定 2、5 处旧惯性及三个共轭标记，对所有保留素数和全部整层给出点 Kummer 子模的相容整系数回缩。匹配的两处惯性之差恰好遍历 Sha[p^m] 的每一子群 B 所对应的联合平移像，群型为 B 的两份。通过校正单个已知点的有界层原像，这一群成为有限 CM 挠域上次数至多 p^{2c_p} 的标记扩张的通常类群商，在 2、3、5、p 全分裂；c_p=0 时直接在纯挠域实现。两处旧惯性在平移像内已经共轭，一次交换子遍历整个像，单数惯性轨道不产生上界。[完整证明](results/R2141-fixed-old-inertia-marks-and-finite-class-field-realization.md)。
