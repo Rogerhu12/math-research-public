@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: a80a70f7bd14c87ebd68ca435fa4ae473fd9b8ef
+Latest README comparison: d9c96d784b8ce52736f1126e3d0986349e8e2355
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/7ffcb0f016460db3fc5f54d7bb0c49946b4c4152/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -37,3 +37,5 @@ Latest README comparison: a80a70f7bd14c87ebd68ca435fa4ae473fd9b8ef
 [R1870](results/R1870-a-nonlinear-height-barrier-forces-the-pole-to-move-at-half-time.md) proves that the true R1836 half-time latitude forces the northern pole down by more than .0007209 for every exact isometric cap, even with free horizontal boundary coordinates. The fixed-pole joining cannot be exact.
 
 [R1861](results/R1861-two-long-deforming-saddle-disks-on-a-thick-closed-four-turn-body.md) closes a widened four-turn belt with two moving elliptic saddles of semiaxes 2.30 and .08. The full tube exceeds .995 and the initial diameter is below 9.903. Rational parallel-volume enclosures give an endpoint area loss above 27.42 and a free-metric error floor above .10354 for every registration in these thin shells.
+
+[R1848](results/R1848-five-moving-metric-pieces-with-joint-normal-balls-and-freely-shifted-poles.md) All five true common-metric pieces have joint .33134 two-sided normal balls. The center curves have reach above .99727, and both polar caps can move vertically by .03 while the full longitudinal metric stays fixed.
