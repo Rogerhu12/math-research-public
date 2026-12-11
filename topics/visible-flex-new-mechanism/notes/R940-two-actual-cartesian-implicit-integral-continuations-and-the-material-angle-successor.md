@@ -45,3 +45,28 @@ The Hessian output supplies the current Cartesian successor because its attained
 The correction now uses radial Gauss order 12 and 16 angular subdivisions per physical spline span, with an independent 24-by-32 evaluation. The common physical Fourier representation has 12288 nodes. The initial-diameter penalty is applied only at time zero. Full focal and contact constraints continue to be evaluated on the actual fields.
 
 The [continuation source](../scripts/r940_continue_the_actual_cartesian_cap_with_panel_integrals_and_material_angle_curl.py) and [parameters](../computations/20261211-actual-cartesian-cap-curl-with-refined-physical-integrals.json) retain every accepted physical coefficient. This changes the equation system and integration rule after the saved optimization. It does not replay either preceding search.
+
+## Physical angular-curl return with panel integrals
+
+Run 48734733991 completed both actual Cartesian stages. It uses one separate radial quadrature on every physical spline interval and 16 angular subintervals in every angular spline span. The independent check uses 24 radial nodes and 32 angular subintervals per span.
+
+| Nine-clock checks | Stage 0 | Stage 1 |
+| --- | --- | --- |
+| Maximum angular curl | 3.9676760709882695 | 4.112975901713763 |
+| Maximum relative norm defect | 0.0728998016753235 | 0.06443967927523708 |
+| Maximum Hessian defect | 0.3545248987249017 | 0.36985624650781146 |
+| Maximum focal quantity | 1.3843673590684518 | 1.0664861003469726 |
+| Initial enclosing radius | 1.4949931601119424 | 1.4951517276954567 |
+| Minimum correction singular value | 0.8773208551602941 | 0.8846881409896993 |
+| Maximum independent integral difference | 6.412e−9 | 4.289e−9 |
+
+The final targets are $A=1.9240756218876414$ and $S=2.8940756288091034$. The last curl maximum occurs at time one at $u=0.97219$ and label zero. The returned fields exceed the focal and radius search margins. The pointwise full material metric cannot be inferred from the local curl price alone.
+
+This immutable run predates the stable evaluation in the polar deficit. Its initial local derivative test gives relative curl discrepancy $8.714\cdot10^{-6}$ at step $10^{-5}$ and a substantially larger $0.00861$ at step $10^{-8}$. Its successor must use the stable combined endpoint derivative and the corrected physical row accumulation, without replaying the earlier accepted physical steps. The Cartesian variable has angular period eight with leading polar angle derivative $\pi/4$. The horizontal normal-angle derivative one does not transfer to this basis.
+
+The [executed code](https://github.com/Rogerhu12/math-research-public/blob/ac6f45134cf97995d532f66758f0fa7a325a9d2f/topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_cartesian_cap_with_panel_integrals_and_material_angle_curl.py) and [configuration](https://github.com/Rogerhu12/math-research-public/blob/ac6f45134cf97995d532f66758f0fa7a325a9d2f/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-cap-curl-with-refined-physical-integrals.json) produced artifact 16502516093, archive SHA-256 495da565df30a272ea2f7d4d3c60cf84466fece41af603d32631bcfa76353314.
+
+| File | SHA-256 |
+| --- | --- |
+| `cartesian-curl-0.npz` | 6cb948c870f8a034dd593811fcefe6da64a6879183dd6cf5a5e92258b6a43f60 |
+| `cartesian-curl-1.npz` | cd8a3fc746c7ce7143b310bf3211ce8707f4f314ad42025e05a524a5a34191d8 |
