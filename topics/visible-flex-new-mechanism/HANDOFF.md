@@ -16,9 +16,9 @@
 
 [四根扩频实钟](notes/R940-registered-angle-refinement-on-the-nested-branch-and-the-full-physical-root-continuation.md) 三训练时过.043，间时升.17724，后续根冷起失效，接实物根同伦。
 
-[单点二喷极小应力](results/R940-a-strict-pointwise-second-jet-suffices-for-the-stress-test-even-with-dense-active-curvature-constraints.md) 图Hessian受界的C¹,¹极小，即使周围稠密触界，在梯度可微且二喷严格的单点仍有S半正定。圆环上这些点稠密即得零缺陷，正缺陷迫某开集几乎处处触界。另缺排触界、正则提升及真管。
+[单一严格极点迫全盘](results/R940-one-strict-differentiability-point-at-the-pole-forces-an-exact-harmonic-disk-at-a-bounded-Hessian-minimum.md) 用分离角频与重复多项式同时回收保角能和全部矩。C¹,¹图界内极小，只须梯度在半转极点可微且二喷严格、局部替换可行。对数首项由无迹性先消除。仍缺该极点假设及C²提升。
 
-[整盘调和矩双通量](results/R940-a-quadratic-harmonic-moment-error-bound-from-two-explicit-flux-residuals-on-the-physical-sphere.md) 正在刚性四根真物上解实谱和面积矩。起伏纬圈同权消元90步谱.069299、嵌套1.009563，定极负K续47步.031753、焦1.097574。
+[实物盘内矩及双通量](notes/R940-moving-the-four-integral-physical-disks-by-the-interior-harmonic-area-moments-and-comparing-both-fluxes.md) 58步非径矩峰.03052→.01787，但焦1.07218，能量恶化。改径向细分及九钟。
 
 [全部当前证明与计算入口](open.md)。全域同一g的1ppm及冻结加密仍欠。再次限流与执行重置后已恢复，调和矩和双通量已补。
 
