@@ -64,3 +64,21 @@ The first-stage directional derivative check had relative discrepancy $1.45\,10^
 
 The sixth-degree scalar correction described above has been applied to a continuation that reads this exact last array. Its [script](../scripts/r940_cancel_the_artificial_cubic_area_potential_jet_while_leaving_the_whole_physical_cap_free.py) and [parameters](../computations/20261211-regular-polar-area-potential-with-a-free-total-area.json) for run 48720641905 leaves the accumulated physical coefficients available and removes the unintended radial cubic. It changes the scalar trial space while preserving both specified endpoint two-jets. No completion claim follows from launching it.
 
+## The attained cap after removing the cubic restriction
+
+**Numerical evidence.** The [script](../scripts/r940_cancel_the_artificial_cubic_area_potential_jet_while_leaving_the_whole_physical_cap_free.py) and [parameters](../computations/20261211-regular-polar-area-potential-with-a-free-total-area.json) for run 48720641905 starts from the saved coupled-pole stage-1 array and makes the explicit scalar-basis correction above. The two stages give independent nine-time Hessian-equation residuals 0.2862566827764236 and 0.2181620819398268. Their norm-equation residuals are 0.03204492349259198 and 0.03343517312725204. The second field has common potential endpoint $A=1.938038764498488$ and common physical pole entries
+$$
+ (k_1,k_2)=(-0.7232861145255155,0.11592631198033623).
+$$
+Its endpoint heights are 1.4150656966660387 and 1.3983051774753574. The independent focal maximum is 1.040613635121638 at time 0.25, meridian coordinate 0.0077275 and material coordinate 1.3642578125. The largest Hessian residual occurs at time 1, meridian coordinate 0.193 and material coordinate 0.5205078125.
+
+The first stage direction test has relative discrepancy $3.97629\cdot10^{-10}$. The second stage reports $1.37933\cdot10^{-3}$ at its single finite step. That discrepancy requires a blockwise and multiple-step audit before a derivative-accuracy claim can be made. The focal and common-equation failures already prevent a completion claim.
+
+Run 48720641905 produced artifact 16492616084 with archive SHA-256
+`f8e178cbb7c49f9027d1183e6f98e2172cf09d6bd82a862742ea285fe952e5c8`.
+The two `joined-potential-j.npz` arrays have hashes
+
+- `9905026e5c4e7167d1630b32cad6e978f16033909c9d06ab5f610a0a288fbea0`
+- `c7a1147cdc3f5b86ba717dd6a1ae536da42978edeac0804aca954cdea0bd5ff6`
+
+The next actual input is the second array. Its interior Cartesian coefficients can change area and total mean curvature while preserving both prescribed endpoint jets. Two implicitly solved physical coefficients will impose those global invariants, provided their measured Jacobian stays nonsingular. The [integral and derivative implementation](../scripts/r940_exact_cartesian_area_and_total_mean_curvature_with_two_physical_corrections.py) includes the local residual audit and computes the exact derivative of the discrete integrals before this new continuation is used.
