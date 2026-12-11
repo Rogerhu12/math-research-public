@@ -19,8 +19,8 @@ jobs:
           import datetime,json,os,re,signal,subprocess,time
           from pathlib import Path
           TOPIC='topics/visible-flex-new-mechanism'
-          EXPECTED={'README.md':'6ca87415936647a893e6ea85735f96498077e27f',TOPIC+'/README.md':'aeb3e498c9d8ae4bd7da8367ee214a3831c67de8'}
-          PRIVATE='580ce1cce63c5e0d3f6b2b50576fe314806ae0c0'
+          EXPECTED={'README.md':'a789bb81b2df14a80818ecee4a5ff814b0a42d0e',TOPIC+'/README.md':'aeb3e498c9d8ae4bd7da8367ee214a3831c67de8'}
+          PRIVATE='651c03c984ed8aa5f348cd45ed67fb191c68928c'
           def utc():return datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')
           base=Path(os.environ['RUNNER_TEMP'])/('visible-publish-'+os.environ['GITHUB_RUN_ID']);base.mkdir()
           stage=os.environ['STAGED_BRANCH']
