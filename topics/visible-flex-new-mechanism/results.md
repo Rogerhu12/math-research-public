@@ -424,3 +424,5 @@
 
 - R940 已证明 [增频双端整域0.81ppm](results/R940-enlarged-cartesian-fields-give-a-whole-sphere-0-81-ppm-tensor-window-on-the-two-marked-ends.md) 671083叶无余，D₀<2.98、两端reach≥.299，双号材差>.89981294492且异像。尚缺同一g贯穿中时和冻结加密。
 - [36个逐时空间方向的真非共形步](<results/R940-bounded-rational-world-directions-lower-the-frozen-tensor-and-the-intrinsic-affinity-errors-on-the-physical-quarter-torus.md>) 将同一固定张量的两个谱误差、两标记模数跨度、无标记端亲和差同时降低，且两种材料运动下界均超过0.3个初径。
+
+- [双峰 Hu 帽的位移极大点与真实末法](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#the-required-change-in-normal-at-a-nontranslated-elliptic-peak)。解析正曲率片若在全局位移极大点没有整体平移，初、末法线在位移方向上的投影须异号等大。低处向下的末法还须留出同一上帽的第二个竖直足，间距至少是两倍管半径乘向下法分量。[固定初度量的精化极限](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#the-oriented-area-also-constrains-frozen-refinements-with-a-crossing-at-a-varying-time)保留正曲率片的法向定号。
