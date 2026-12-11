@@ -449,3 +449,5 @@
 - [双坡 Hu 全部支撑平面的材料来源与外滚心严格界](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#a-common-lower-support-surface-for-the-initial-positive-definite-material)将精确共度量正帽最低高度提至 .073845，并逐横径限制每个投影位于真腰内的外法心。独立改形后实际谱差 2.48736，焦比 4.21751。
 
 - R940 已证明 [0.81ppm与整时开腰带](results/R940-the-thick-area-motion-has-an-open-strip-with-exact-full-metric-for-the-entire-time-interval.md) 同一闭球D₀<2.98、全程管≥.298，两末材签>.89981294492且异像，双端全谱和全时面积误<.81ppm，腰带开集整时全谱精确。也可在中途用非平面腰，两帽剪切待解。
+
+- [Hu 初帽有向曲率分布给出支撑位置的纬圈通量](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#the-fixed-distribution-of-positive-gaussian-curvature-gives-a-support-flux-test)。5,386,395 个实胞上，曲率至少 4 的正定 Gauss 量小于 .003607446；强迫内部法向面积 .14 时，逆形算子迹的积分至少 .17763601371342。整帽竖剪将独网正签推至 .763192，仍有严格高度和厚度欠量。
