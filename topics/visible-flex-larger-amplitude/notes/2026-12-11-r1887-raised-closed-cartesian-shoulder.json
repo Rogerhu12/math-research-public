@@ -1,0 +1,182 @@
+{
+  "source": {
+    "revision": "848bc9bec1d5be3cdc9501406a3f5a63adc709a8",
+    "workflow": ".github/workflows/larger-6b811939-raise605-two-ended-chamber.yml",
+    "files": [
+      {
+        "name": "four_turn_rim.py",
+        "terminator": "TRUE_RIM",
+        "bytes": 2520,
+        "sha256": "1406a439fe03a88d046dd79c4d59cd60734abf3f68ff3dc04a95cb10b7b1cd25"
+      },
+      {
+        "name": "star_port_geometry.py",
+        "terminator": "TRUE_GEOMETRY",
+        "bytes": 7551,
+        "sha256": "7f1926a1b662f3c2bbf05526a77fd260b4298fcc9589894d8206c789d47951f2"
+      },
+      {
+        "name": "raised_chamber.py",
+        "terminator": "RAISED_CHAMBER_WORD",
+        "bytes": 14193,
+        "sha256": "094c37c8693a473e4c48d538c354faf17166269ace2826b9e95bd2de5f41ba21"
+      }
+    ]
+  },
+  "run": 48740765595,
+  "inputs": {
+    "physical_height": "4.35+1.70*S(2t), S(x)=exp(-1/x)/(exp(-1/x)+exp(-1/(1-x))), extended 0/1",
+    "training": "two passes of 30 then two of 38. (5,24,19,83) then (7,32,25,121) times/whole-angle/arclength/raw-grid; both independently doubled.",
+    "audit": "five times; 24 fixed material angles from genuine microturn boundaries at t=0,.5,1; four arclengths, 321 raw nodes plus true seam nodes; cubic spatial spline and independent five-point Gaussian interval lengths; angular step .0000007, longitudinal .00002."
+  },
+  "words": [
+    {
+      "word": "long",
+      "job": 149832195157,
+      "artifact": "raised-open-chamber-long-48740765595",
+      "files": [
+        " 6551 raised_chamber.json",
+        " 8257 raised_chamber.npz",
+        "  669 micro_ports.json",
+        "b03efc2689d80f3e8800cda5cf5fdde852ceda4d875af319ad471b9ebb5e8e90  raised_chamber.json",
+        "903b57ebc9424a5b01d6a3ae3bd1aaacc50d2790e0013943adf99d29f9471f7d  raised_chamber.npz",
+        "92d600a3537f23d7e831a3cf0e142f59f7ac04043f478c09aedccc26dfbd8c5a  micro_ports.json",
+        "SHA256 digest of uploaded artifact zip is 94bb26a2936651646604fb17e67fded106a21467af3e9097f2dc9e89af476c2c",
+        "Artifact raised-open-chamber-long-48740765595 has been successfully uploaded! Final size is 11484 bytes. Artifact ID is 16498557527"
+      ],
+      "iterations": [
+        [
+          [
+            30,
+            39
+          ],
+          [
+            30,
+            44
+          ]
+        ],
+        [
+          [
+            38,
+            120
+          ],
+          [
+            38,
+            131
+          ]
+        ]
+      ]
+    },
+    {
+      "word": "arc",
+      "job": 149832195506,
+      "artifact": "raised-open-chamber-arc-48740765595",
+      "files": [
+        " 6536 raised_chamber.json",
+        " 4879 raised_chamber.npz",
+        "  668 micro_ports.json",
+        "b93372dc28547eefcae7ecb9f3b7094c152cf4619fb6eba29b9ec46f6743b0c6  raised_chamber.json",
+        "7bf3e37e9ed448a29fc94f5604232fc1f50af001d0334a67d8557c46209c041c  raised_chamber.npz",
+        "c1ac62891b9d4ae32ba17dc6c3dddc3b979b70ef76cddea9e6330e87cb754c63  micro_ports.json",
+        "SHA256 digest of uploaded artifact zip is 7dc2056c95acbdccc537209af64e175d2c4cd7c3aa7f37071d9b27bd567a85a5",
+        "Artifact raised-open-chamber-arc-48740765595 has been successfully uploaded! Final size is 8111 bytes. Artifact ID is 16498773631"
+      ],
+      "iterations": [
+        [
+          [
+            30,
+            38
+          ],
+          [
+            30,
+            40
+          ]
+        ],
+        [
+          [
+            38,
+            58
+          ],
+          [
+            38,
+            95
+          ]
+        ]
+      ]
+    },
+    {
+      "word": "fair",
+      "job": 149832195625,
+      "artifact": "raised-open-chamber-fair-48740765595",
+      "files": [
+        " 6540 raised_chamber.json",
+        " 4882 raised_chamber.npz",
+        "  668 micro_ports.json",
+        "d1458deb33ba69dbae9c2242cb7a466a892a08d0c1573ba319ae75528dbbd47e  raised_chamber.json",
+        "287ce89a02854d431147a047640d9d7f71a6567b171e044255d0bac8f9cd73fa  raised_chamber.npz",
+        "dd4987465f25ee4e1c84ad44fc72720e64eb541ae56ca0e816217b18febedd60  micro_ports.json",
+        "SHA256 digest of uploaded artifact zip is ad23c5d349c63db831a63ecb87d0b195945344e9f394a6ace1d7baf6e64a6412",
+        "Artifact raised-open-chamber-fair-48740765595 has been successfully uploaded! Final size is 8092 bytes. Artifact ID is 16499276272"
+      ],
+      "iterations": [
+        [
+          [
+            30,
+            43
+          ],
+          [
+            30,
+            45
+          ]
+        ],
+        [
+          [
+            38,
+            60
+          ],
+          [
+            38,
+            102
+          ]
+        ]
+      ]
+    },
+    {
+      "word": "dense",
+      "job": 149832195675,
+      "artifact": "raised-open-chamber-dense-48740765595",
+      "files": [
+        " 6532 raised_chamber.json",
+        " 8257 raised_chamber.npz",
+        "  668 micro_ports.json",
+        "daa6e8254573287399bb4b89a46110b1b93a9d0a180448c4aa4a5df5b62fc2a7  raised_chamber.json",
+        "011c7a73ca01485decaab95be2059143bcc1f43983c439beb4c487a9c287d1cf  raised_chamber.npz",
+        "ed41d2eb83a3abad83cf3f8a3956365b77145ef72be1f188eb42ca94060fa7a5  micro_ports.json",
+        "SHA256 digest of uploaded artifact zip is 3de9b6354f985a9ae6b410d41684d7735f32e9eebfae4c05a58a34e55c7a5b36",
+        "Artifact raised-open-chamber-dense-48740765595 has been successfully uploaded! Final size is 11488 bytes. Artifact ID is 16499066236"
+      ],
+      "iterations": [
+        [
+          [
+            30,
+            99
+          ],
+          [
+            30,
+            46
+          ]
+        ],
+        [
+          [
+            38,
+            79
+          ],
+          [
+            38,
+            52
+          ]
+        ]
+      ]
+    }
+  ]
+}
