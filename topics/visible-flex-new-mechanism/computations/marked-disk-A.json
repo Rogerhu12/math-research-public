@@ -1,0 +1,23 @@
+{
+ "title": "四时刻整张量精确消元和十一频腰实物的剩余焦缺口",
+ "edits": [
+  {
+   "path": "HANDOFF.md",
+   "op": "replace",
+   "old": "[实法向54步的整盘复价](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#the-high-frequency-cost-of-the-54-normal-steps) 六时间控让八次尺度矩峰.005018→.001170，但冻结439系数g的全谱.396951、焦1.149679。须直接付完整谱。",
+   "text": "[十一频腰实物](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#nine-active-supports-and-the-eleven-frequency-signed-input) 46步将独网八次尺度矩峰降至.00061919，但初时焦1.140899(y=.21892)。\n\n[四时刻与两组平衡切架](results/R940-four-times-and-two-balanced-frames-eliminate-the-full-static-material-tensor-on-a-moving-surface.md) 固定任意实际材料图，全时最优静态二阶张量的相对谱误等于两对时刻在一迹一半正定矩阵上的显式极值；四时刻确有必要。给出实际物形导数和严格余量下光滑恢复。"
+  },
+  {
+   "path": "open.md",
+   "op": "replace",
+   "old": "[规范保角盘实算](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md) 54步物的六频尺度矩峰.005018，五钟最细两公式差≤6.44e−8，末初矩差.0042834。已接六时间控、真实法向和两级双势改形。",
+   "text": "[十一频腰实物](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#nine-active-supports-and-the-eleven-frequency-signed-input) 46步将独网八次尺度矩峰降至.00061919，但初时焦1.140899(y=.21892)。\n\n[四时刻与两组平衡切架](results/R940-four-times-and-two-balanced-frames-eliminate-the-full-static-material-tensor-on-a-moving-surface.md) 固定任意实际材料图，全时最优静态二阶张量的相对谱误等于两对时刻在一迹一半正定矩阵上的显式极值；四时刻确有必要。给出实际物形导数和严格余量下光滑恢复。 现用同材端点先直接消去共同g，随后接中间时刻。"
+  },
+  {
+   "path": "log.md",
+   "op": "append",
+   "old": null,
+   "text": "- 2026-12-11 16:58:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 [四时刻与两组平衡切架](results/R940-four-times-and-two-balanced-frames-eliminate-the-full-static-material-tensor-on-a-moving-surface.md) 固定任意实际材料图，全时最优静态二阶张量的相对谱误等于两对时刻在一迹一半正定矩阵上的显式极值；四时刻确有必要。给出实际物形导数和严格余量下光滑恢复。 [十一频腰实物](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#nine-active-supports-and-the-eleven-frequency-signed-input) 46步将独网八次尺度矩峰降至.00061919，但初时焦1.140899(y=.21892)。 调整双仓拉取 workflow 应用新增的直接推送与逐个路径核对规定。以分支上的 .github/workflows/actual-visible-material-result.yml 从最新 main 部分拉取，仅把本题指定文本用 git 直推。"
+  }
+ ]
+}
