@@ -354,3 +354,5 @@
 - [R1759](results/R1759-an-affine-balanced-thick-pair-and-its-exact-moving-equatorial-belt.md) balances total signed mean curvature on a certified noncongruent macro endpoint pair and develops a true common-metric moving belt between its nonplanar waists.
 
 - [R1794](results/R1794-eight-polar-limits-under-a-one-term-logarithmic-estimate.md) For R1751 and every tilted R1759 input, a single uniform inverse-logarithm second-form term with remainder little-o of log(ky)/(ky)^2 permits at most eight polar limits. None can connect the actual ends continuously. No second coefficient, differentiated remainder or angular cutoff is needed.
+
+- [R1765](results/R1765-three-rolling-passages-between-two-rotating-annuli-on-one-smooth-closed-torus.md) builds a smooth closed torus with three isometric rolling passages joining two rigid annuli, actual reach above .270 and material discrepancy above .578 at initial diameter below 2.66. The full Gaussian curvature function is fixed. The remaining flat pieces still change metric, with a length obstruction on the outer connector.
