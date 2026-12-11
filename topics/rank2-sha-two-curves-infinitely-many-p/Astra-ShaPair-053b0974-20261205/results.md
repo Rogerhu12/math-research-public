@@ -115,3 +115,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.654.** [Uniform nonconcentration of the actual ordinary logarithmic moments](results/R57-654.md). 对所有大分裂q，分别对每行，除O(q^(4/5))个标签外，原导数的各模q单位球贡献均为单位。两行贡献各除以球质量后，任意非零标量组合和任意D次有理函数只在O(q^(4/5)(D+1)^(1/5))个标签相合。
 
 - **R57.655.** [One transcendental translation for all ordinary unit-ball jets and the first new residue extension](results/R57-655.md). 任意单位球及代数组合的对数矩，在首个非零项之后每项都在Q_q上超越，全部由同一个超越平移生成。达到单位根的首个幂同余深度后，各球归一对数矩的新数位在原Frobenius域上恰有q次。完整单位群的总质量为零，一阶平移完全消去，留下Q_q值。
+
+- **R57.656.** [A Gaussian lift by a multiplicative Hecke norm of two holomorphic weight-one forms](results/R57-656.md). 原双极帧的每个角读数可由两个全纯权一形式的乘法Hecke范数一阶项提升到Q(i)。分母范数恰为−pH(R)^(p+1)，每条循环子群单独给同一约化。每个固定标记有统一有限分母。原137整座塔的权零商在反配对分支必有尖点极。
