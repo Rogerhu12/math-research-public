@@ -705,3 +705,23 @@ s=(F_{0,z}-H-.002)\bigl(.67+.24\sin(2.7\,e\cdot F_{0,h})\bigr).
 常值平台的实际位置增量可以叠加。由于 \(0\le\sum_j\phi_j(s)\le s_+\)，每个被移动的上帽初点沿其与下帽镜像点之间的真实竖弦移动，并停在 \(z\ge H\)。由凸包性，变形后的初径仍用原上界；硬腰开邻域的位置和两喷逐时保持。各时须对新初面重新验证完整谱与真实焦、普通足、柱足。
 
 固定所有系数，只释放一条带的单位方向 \(a\)。在每个材点写 \(Y=P+\phi a\)，其余平台保留在 \(P\) 中。于是两切的 Gram、面积向量 \(C=Y_1\times Y_2\) 以及三项未归一二形 \(C\cdot Y_{ij}\) 都对 \(a\) 仿射。前者用 \(|a|=1\)，后两者用 \((b\times a)\cdot a=0\)。同样，任有序两足的 \(|\Delta Y|^2\) 和 \(C(p)\cdot\Delta Y\) 均对 \(a\) 仿射。因而在一个固定真实球面大圆上，可按上节半角单变量方法同时价整条方向弧；多个方向独立作此消元后仍需对同一个全部方向组合定价。实际场、球面方向的时间插值及空间二喷见[镜像弦控制源](../scripts/r940_move_the_entire_fifth_cap_along_shared_material_height_bands_using_its_actual_initial_mirror_chords.py)。
+
+### 从镜像弦保留的切向量到有两个材料坐标的卷曲带
+
+对任材料标量 \(s\) 及每时任曲线 \(V_t=A_t(s)\)，取 \(\xi\in\ker ds\) 则 \(d(F_t+V_t)\xi=dF_t\xi\)。这给出一项完全独立于幅度与方向控制的下界。用原初形白化各时 \(G_t\) 得 \(H_t\)，则即使允许另选未定 \(s\)，对以新初面自身为靶的所有这种辅助场，其该点误差仍至少为
+\[
+ \min_{|v|=1}\max_t |v^\top(H_t-I)v|.
+\]
+若 \(ds=0\)，原三项都保持。用 \(\mathbb{RP}^1\) 中等距 \(n\) 个角度和每相特征谱宽 \(L=\max_t(\lambda_{\max}H_t-\lambda_{\min}H_t)\)，格上最小值减 \(L\pi/(2n)\) 即真角最小值的下界。每个方向中对时间取有限子集仍给必要门。若把任意共同张量放开，还可对每个方向把价改为 \((\max_t v^\top H_t v-\min_t v^\top H_t v)/(\max_t v^\top H_t v+\min_t v^\top H_t v)\)，后一商的角余须另行包围。
+
+两材料坐标可以在同一初凸包中构造。取真实硬腰截面内接中心盘半径 \(\rho\)，硬柱半高 \(H\)，以及 \(D=2.065\)。取水平正交轴 \(e,e^\perp\)。令 \(\chi\in[0,1]\) 在腰开邻域恒零，并使其正支撑满足 \(|F_{0,h}\cdot e^\perp|<.9\rho\)。设 \(s=\chi F_{0,z},\ h=-\chi F_{0,h}\cdot e\)。给定单变量 \(U_k(s)=s+\delta_k(s)\)、\(B_k(h)=h+\eta_k(h)\)，要求
+\[
+ |\delta_k(s)|\le H|s|/(3D),\qquad |\eta_k(h)|\le \rho|h|/(3D).
+\]
+因为原点属于初凸包，\(|F_0|\le D\)。初位移 \(V_{0,k}=-U_k(s)e_z+B_k(h)e\) 使每个点变为原点位与某个硬柱内点的凸组合，权重为 \(1-\chi,\chi\)。在 \(\chi>0\) 时，该柱内点的横截两坐标是 \((\eta_k/\chi,F_{0,h}\cdot e^\perp)\)，竖坐标为 \(-\delta_k/\chi\)，并有 \(1/9+.9^2<1\)。于是所有 \(c_k\ge0,\ \sum c_k\le1\) 的组合都守初径。
+
+每时取常单位矢量 \(E_t\) 及其垂面中的任连续单位曲线 \(a_t(s)\)，初时 \(E_0=e,\ a_0=-e_z\)。新真场
+\[
+ V_t=\sum_k c_k\left(\int_0^s U'_k(v)a_t(v)\,dv+B_k(h)E_t\right)
+\]
+的二次第一形逐材精确为 \((\sum c_k U'_k)^2\,ds^2+(\sum c_k B'_k)^2\,dh^2\)，整族相同。当两种材料微分独立，它能改变前述单标量曲线留下的切长。在硬腰开邻域所有位移均恒零。[实际空间场与所有一二阶导数](../scripts/r940_bend_two_complete_material_coordinates_of_the_actual_cap_in_a_protected_cylindrical_strip.py)将该方向施于已经独立比较过的真实前一件；每个新位置仍须与自己的整个初面完成三Gram、焦与全足的比较。
