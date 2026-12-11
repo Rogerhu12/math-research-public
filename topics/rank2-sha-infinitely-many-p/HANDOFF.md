@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d0cac55e5418d01ade8207de2d5825bad3657faa
+最近读过的提交：74d9182dfef4d2f2c63e87e8abfea416b1e8131d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -18,10 +18,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2063：The fixed linear symbol at eighty-nine and its full distribution on the central Galois group
-
-用 $s=19$ 的三元分裂壳证明 $\kappa$ 是 89 单位，以两导子全混合矩阵固定跨导子符号，得 $J_s=\lambda c_{89}(\alpha_s-1)H_s$ 全深等式。给定任意固定扩张，若其与扭点域的复合不包含完整五维 Heisenberg 除法塔（特别是相对 Lie 维数小于五），条件于任意有限层及两椭圆坐标后，原 $Z_s$ 仍在含固定开中心的陪集上均匀。[完整证明](results/R2063-the-fixed-linear-symbol-at-eighty-nine-and-its-full-distribution-on-the-central-galois-group.md)。
 
 ### R2064：A fixed harmonic Jacobi series, two fully divisible rows, and simultaneous prime-power returns of the original tangent
 
@@ -50,3 +46,7 @@
 ### R2070：The ordinary logarithmic derivative on the full marked Hasse polynomial family and its transverse double zero
 
 普通处同一原谐多项式在 Hasse 可逆开集上作整权插值，权导除以 log(1+p) 在原点恰为固定单位乘原受限测度对数。另取保原标记的固定选择函数使零权特化在 Y₀ 准确二重，其局部 Weierstrass 判别式一阶导准确信号为原切线；全局真行列式的额外整除也逐位计入。[完整证明](results/R2070-the-ordinary-logarithmic-derivative-on-the-full-marked-hasse-polynomial-family-and-its-transverse-double-zero.md)。
+
+### R2071：Individual positive values at every odd wild index from three onward
+
+对所有充分大惯研究素 p，三条原 CM 曲线在每个 n≥3 的奇指标、精确导子 p^(n+1) 的所有本原中央值逐项皆正，未加权均值≥exp(−C log p/loglog p)。双向正 Möbius 测试消去 c(log p)² 以下全部方向，粗方向乘积计数保留跨界线，精确卷积补尾达到固定第二个可用层。[完整证明](results/R2071-individual-positive-values-at-every-odd-wild-index-from-three-onward.md)。

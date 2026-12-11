@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2071（Individual positive values at every odd wild index from three onward）**。对所有充分大惯研究素 p，三条原 CM 曲线在每个 n≥3 的奇指标、精确导子 p^(n+1) 的所有本原中央值逐项皆正，未加权均值≥exp(−C log p/loglog p)。双向正 Möbius 测试消去 c(log p)² 以下全部方向，粗方向乘积计数保留跨界线，精确卷积补尾达到固定第二个可用层。[完整证明](results/R2071-individual-positive-values-at-every-odd-wild-index-from-three-onward.md)。
+
 - **R2070（The ordinary logarithmic derivative on the full marked Hasse polynomial family and its transverse double zero）**。普通处同一原谐多项式在 Hasse 可逆开集上作整权插值，权导除以 log(1+p) 在原点恰为固定单位乘原受限测度对数。另取保原标记的固定选择函数使零权特化在 Y₀ 准确二重，其局部 Weierstrass 判别式一阶导准确信号为原切线；全局真行列式的额外整除也逐位计入。[完整证明](results/R2070-the-ordinary-logarithmic-derivative-on-the-full-marked-hasse-polynomial-family-and-its-transverse-double-zero.md)。
 
 - **R2069（The exact projection of the integer table at every squarefree shell and eighty-nine in every progression）**。把同一模720整数表延至所有平方自由分裂壳，严格保留零坐标的 $s-1$ 项，得 $Z_{st}\bmod t=Z_t^{a_s(B)-\delta_s-\bar\delta_s}$ 及六种权的整有理函数转移。任一可逆分裂等差类内存在固定素因子 $s$ 及正密度的另一因子 $t$，使 $Z_{st}^*$ 在 $t$ 分量模任意固定有限生成群仍有任意深的89阶。该分量不自动传到素壳 $s$。[完整证明](results/R2069-the-exact-projection-of-the-integer-table-at-every-squarefree-shell-and-eighty-nine-in-every-progression.md)。
