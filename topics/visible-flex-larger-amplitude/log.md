@@ -689,3 +689,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 15:28 UTC Astra-larger-6b811939-20261207 R2086. Compared the dense gradient and the true reverse derivative, then reused the adjoint for three full nonlinear paths. Increase spatial order on the more accurate R2054 section 1. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 15:32 UTC Astra-larger-6b811939-20261207 R2061. Each open sector gains an attached chain of independently bending cells and full negative exit collars, with exact common metric through every plate connection. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 15:35 UTC Astra-larger-6b811939-20261207 R2090. Eliminated all noninitial normal blocks jointly and derived the exact signed variance term of the interpolated differential. Control the numerator tail at fixed denominator before retesting. Continue the whole metric and tube checks on the current physical inputs.

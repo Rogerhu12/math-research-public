@@ -427,3 +427,5 @@
 - [R2086](results/R2086-a-reused-adjoint-for-true-closed-sphere-corrections.md) Three full paths take 346, 305 and 221 accepted steps. All three peak on the final disk near radius .994, with the best sampled operator error 6.903 ppm.
 
 - [R2061](results/R2061-chains-of-independently-bending-cells-attached-to-all-eight-openings.md) Independent rectangular cells of both curvature signs connect in series to the true network via full negative collars and common positive-width plate strips. Quadratic turn onset keeps both derivatives continuous.
+
+- [R2090](results/R2090-joint-initial-form-elimination-and-the-signed-time-defect.md) Joint fits at 15, 22 and 16 time nodes attain sampled end errors of 4.334, 3.054 and 1.065 ppm or less. Between nodes the first film peaks at 69.08 ppm.
