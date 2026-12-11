@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-every-fixed-cm-class-polynomial-forces-many-primes-and-distinct-torsion-positions",
+  "summary": "对任一固定虚二次序 Δ，B^h H_Δ(J) 的对数大小为 hH+O_Δ(ηH)。每个素数及每个指定的实际 G 共轭类至多贡献 O_Δ(ηH)，即使没有惯性限制。可同时选出 ≫_Δ1/η 个素数和互异的模 p 复乘标架位置。含 2、p 及无穷处。",
+  "gap": "单个复乘轨道的质量必须分散到许多素数；各个素数的 Frobenius 与标架能否同时出现仍须控制。",
+  "more": "把非齐次位置分成普通和超奇两类，提取模 p 标量、二次域与主理想的限制。",
+  "msg": "force many distinct arithmetic torsion positions and primes for every fixed CM class polynomial"
+ }
+]
