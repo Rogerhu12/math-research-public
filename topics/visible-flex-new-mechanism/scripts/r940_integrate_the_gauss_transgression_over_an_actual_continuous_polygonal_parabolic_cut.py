@@ -15,7 +15,7 @@ def triangle_fraction(a,b,c,level):
     return 1-(big-level)**2/((big-small)*(big-middle))
 
 @njit
-def integral(X,M,h,st,ct):
+def integral(X,M,h,st,ct,bits):
     n=len(st)-1;area=0.;curve_error=0.;miss=0.;crossed=0;sumabs=0.;count=0;rawmin=100.
     for i in range(n):
         for j in range(2*n):
@@ -31,8 +31,8 @@ def integral(X,M,h,st,ct):
                 vals[1,k]=st[ii]*(g+(-b*v+c*g)/w)/dd-ct[ii]
                 di[k]=a*c-b*b
                 # An explicitly chosen nonzero dyadic nodal value, coherent on every shared edge.
-                td[k]=(np.rint(2.**32*di[k])+.25)/2.**32
-            xx=np.maximum(abs(x[:,0]),abs(x[:,1]));u,g,v,a,b,c=xx
+                td[k]=(np.rint(2.**bits*di[k])+.25)/2.**bits
+            xx=np.maximum(np.abs(x[:,0]),np.abs(x[:,1]));u,g,v,a,b,c=xx
             sep=np.maximum(0.,np.maximum(x[:3,0],-x[:3,1]));wl=np.sqrt(sum(sep**2))
             d2=D2[3]*c+a*D2[5]+2*b*D2[4]+2*D1[3]*D1[5]+2*D1[4]**2
             de=h*h*d2/4+abs(di[0]+di[3]-di[1]-di[2])/4+2e-8
@@ -70,7 +70,7 @@ def main():
     boxes=[(r[0],r[1],r[2],0.,0.,old['halfwidth'],-r[5],max(-r[6],r[7])) for r in old['proved']]
     boxes += [(r[0],r[1],r[2],r[3],r[4],new['new_halfwidth'],-r[5],r[6]) for r in new['proved']]
     assert len(boxes)==130 and all(row[6]>0 for row in boxes)
-    n=q['angular'];I=cert.WorldGrid.axes(None,2*n,False,False);h=np.pi/n
+    assert 32<=q['bits']<=38;n=q['angular'];I=cert.WorldGrid.axes(None,2*n,False,False);h=np.pi/n
     V=cert.grid(tmp[:,:,-1],I);ss=[arb.pi()*j/n for j in range(n+1)];st=np.array([cert.sm(z.sin()) for z in ss]);ct=np.array([cert.sm(z.cos()) for z in ss])
     st[0]=st[-1]=0;ct[0]=1;ct[-1]=-1;knots=np.arange(65)/4;predict=new['predict'];stations=[];covers=[]
     for j in range(16):
@@ -81,7 +81,7 @@ def main():
             applicable=[z for z in segments if z[1]<=t<=z[2]]
             def vals(z):return z[3]+z[4]*(t-(z[1]+z[2])/2)
             lo=max(vals(z)-z[5] for z in applicable);hi=min(vals(z)+z[5] for z in applicable)
-            assert hi-lo>1e-7;b=np.clip(np.interp(j+t,knots,predict),lo+1e-9,hi-1e-9);Y=X+t*T+b*V;yy=integral(Y,cert.bounds(Y,n),h,st,ct)
+            assert hi-lo>1e-7;b=np.clip(np.interp(j+t,knots,predict),lo+1e-9,hi-1e-9);Y=X+t*T+b*V;yy=integral(Y,cert.bounds(Y,n),h,st,ct,q['bits'])
             rate=max(z[6] for z in applicable)
             L=max(lo-1e-9,b+min(0,yy[0]-target)/rate-1e-8);H=min(hi+1e-9,b+max(0,yy[1]-target)/rate+1e-8)
             assert L<=H,(j,t,L,H,yy)
