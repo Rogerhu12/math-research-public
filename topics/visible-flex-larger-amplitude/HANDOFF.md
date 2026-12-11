@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: b578043dea6b9a15ed2714040d081d6e8c4b2a95
+Latest README comparison: 981db461b1608c5d35f4e0fb5cc0ffd791ac589f
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/d66360e2cc63d172e928a3edd94202f1be088caf/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -47,3 +47,5 @@ Latest README comparison: b578043dea6b9a15ed2714040d081d6e8c4b2a95
 [R1881](results/R1881-all-flat-belt-registrations-fail-without-final-cap-hypotheses.md) For the initial R1865 shape, a pair of shifted paths through the true product region and a tilted crossing of the tower exclude every final belt isometry under a common metric and terminal reach. All final free shapes and pole positions are unrestricted.
 
 [R1860](results/R1860-uniform-radial-jet-polynomials-for-the-positive-cap.md) encloses fourteen physical polar jet amplitudes uniformly within $6.581\times10^{-10}$ for the fixed boosted cap, including its pole.
+
+[R1927](results/R1927-ordered-rolling-balls-in-the-inverse-radius-of-the-long-crossing-sphere.md) gives the exact ordered and differential rolling inequalities for the inverse radial function and both original seven-step checks on the thick-core candidate. Independent grids exceed the curvature and chord budgets.
