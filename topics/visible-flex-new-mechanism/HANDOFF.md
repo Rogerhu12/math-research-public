@@ -10,17 +10,17 @@
 
 [实物四根全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 同一闭面全时D₀<2.974、reach≥.2975、δmat≥.895、δE>0且双轴全谱<2.709e−7。[整盘能量](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md)严排它保上盘与腰钟的任意共同g误≤.00575079880，已真改物。
 
-[共同内区的光滑整族目标](results/R940-a-regular-common-metric-functional-with-strict-physical-descent-in-a-shared-interior-region-of-the-moving-disks.md) 允许初形也变。调和面积测度的指数核方差加各相邻列举时钟的共轭边界面积，正值可在任一共用自由内区严格降低。极小若取得则任意共同g方程全解。 尚缺保管和可变性的极小或直接构造。
+[共同内区的光滑整族目标](results/R940-a-regular-common-metric-functional-with-strict-physical-descent-in-a-shared-interior-region-of-the-moving-disks.md) 调和面积测度的指数核方差加各相邻列举时钟的共轭边界面积，正值可在任一共用自由内区严格降低。极小若取得则任意共同g方程全解。 尚缺保管和可变性的极小或直接构造。
 
-[单个边界量与面积](results/R940-two-harmonic-conjugates-give-a-single-sharp-boundary-test-and-a-uniform-reconstruction-bound-for-arbitrary-marked-disk-metrics.md) 对任意带标盘，两个调和共轭之差边界负有向面积I正是全部无迹失真的积分。I=0和带标调和面积测度一致等价同g。[边界量的真形导数](results/R940-a-positive-conjugate-boundary-area-has-a-nonzero-holomorphic-shape-stress-and-can-be-decreased-in-every-free-patch.md) 应力范数平方积分至少2I，保角坐标下给全纯二次微分。若I>0，任一自由开片均能严格降I；仍需同时满足面积。
+[加权内法偏移](results/R940-positive-weighted-support-of-the-inner-offset-gives-a-full-tube-even-with-saddle-poles.md) 主率受1/R控制且存在共同对称正定A使内偏移的NᵀA(X−b−RN)非负，则整管成立，允许极鞍。竖权可用一维精确窗。
 
-[柱坐标整管](results/R940-a-cylindrical-radial-test-for-the-full-normal-tube-without-horizontal-convexity-or-a-bound-on-K-over-c.md) 仅两轴极点、极高差≥2R、主率绝对值≤1/R且水平X·N≥R|N|²，给完整闭面嵌入和管；不要求水平截面凸或K/c受控。[八个自由腰系数](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#eight-active-arclength-curvature-coefficients) 85步17时谱.045757、焦.989265、嵌套1.1951、初半径1.48917、轴差.898853，旧水平充分条件未过。
+[柱坐标整管](results/R940-a-cylindrical-radial-test-for-the-full-normal-tube-without-horizontal-convexity-or-a-bound-on-K-over-c.md) 仅两轴极点、极高差≥2R、主率绝对值≤1/R且水平X·N≥R|N|²，给完整闭面嵌入和管；不要求水平截面凸或K/c受控。[放宽水平管的实物](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#physical-return-under-the-cylindrical-tube-criterion) 插三结点再75步，25时谱.047148、焦.998524、柱支撑余.236289、初半径1.48899、轴差.898853；纬圈独立比较仍需.037029。释放横截面对称和g角依赖。
 
 [四测度真实改形](notes/R940-actual-half-turn-physical-disks-changed-by-the-four-marked-harmonic-measures-and-the-full-registered-spectrum.md) 50步面积矩差.00564→.003095，九时三能量矩峰.002178，17时整谱.034141、焦1.07104，接共轭边界载荷。
 
 [共享有符号极曲率](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 60步到K=−.114077，17时谱.028123、焦1.023513。实腰附近与末端焦峰插结点，保留全部旧物理二喷。
 
-其余实物见[问题清单](open.md)。全域同g、全时管同物及冻结加密未齐。限流恢复。
+其余实物见[问题清单](open.md)。全域同g、全时管同物及冻结加密未齐。限流已恢复。
 
 ## B global　卷盘与完整外壳
 
