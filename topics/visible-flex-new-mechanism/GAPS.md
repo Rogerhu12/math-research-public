@@ -50,6 +50,8 @@
 
 [非量化正高斯质量总有真实物形横向](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-nonquantized-positive-gauss-mass-has-a-physical-transverse-variation)。非4π整倍强迫一条换号抛物弧的Gauss像非恒，局部法速严格降低正质量；配缩放与平行即三积分局部满秩。前一固定供体粗格仍64胞未封。
 
+[三积分实球平衡正负真焦并恢复两材签](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#balanced-focal-radii-and-an-independent-low-spectrum-on-the-same-closed-spheres)。65时10242几何足r>.84611>.1D₀，两签过，独立谱[.17915,4.77452]；3/4相第二无标Laplace值从.35499至.25078，接真物形导。
+
 [旧球物理改量与新球的三维截路](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#finite-changes-required-of-the-earlier-obstructed-sphere)。旧球在两硬标不动时初像须改>.0084，容两端重放时至少一端同材需改>.0068。新.985卷球45对×25相×20截面未见正超差，初次真射线中心钟末Gram上偏22.818，余12/58足。
 
 [新卷球全部物理射线与硬标两方向](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#the-actual-radial-geometry-and-both-developed-tangents)。三相58/58足均取回，十标实际Gram误<1.2e−11；此全域Hermite角钟在末相有负Jac −1.7861，故退该材料图。当前用两个球面流保正向，并物理修有限鞍。
