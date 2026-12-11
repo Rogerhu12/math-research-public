@@ -1,4 +1,4 @@
-name: Certify the two-sided conormal enclosure for the exact repaired cap
+name: Close the two physical conormal barriers through the entire polar tail
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -13,7 +13,7 @@ jobs:
       max-parallel: 4
       matrix:
         part: [30, 32]
-        region: [0, 1, 2, 3]
+        region: [3]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -383,11 +383,29 @@ jobs:
                   if depth>=10:return False
                   half=width/2;mid,_=g.march(*st,x,half)
                   return cover(st,x,half,depth+1) and cover(mid,x+half,half,depth+1)
-              starts=(2048,2496,3200,4480,10240);a,b=starts[region:region+2];stride=(4,8,16,32)[region]
-              for i in range(a,b,stride):
-                  if not cover(states[i],i*dx,dx*min(stride,b-i),0):
-                      bad.append(i);break
-              if region==3 and not bad and not test(geom.end_ray(states[-1])):bad.append('pole sector')
+              # Reuse the physical ODE state already obtained at x=16; cover only the remaining ray.
+              def end_ray_at(st,X):
+                  f,fp,I=st;t=X.tanh();whole=g.hull(t,one);ratio=fp/f
+                  ll=g.ar('.5703');uu=g.ar('.5705');pot=g.val(g.tabV,whole)
+                  assert ratio>ll and ratio<uu and pot>ll**2 and pot<uu**2
+                  mp=g.absolute(g.B*g.val(g.table(g.deriv(g.phi)),whole))
+                  mv=g.absolute(g.val(g.table(g.deriv(geom.Vpoly)),whole))
+                  tau=(-2*X).exp()
+                  err=2*((g.absolute(ratio-g.B)+mv*tau)/(ll+g.B)+mp*tau)
+                  coeff=g.h_at(X,t)*sq(f)*g.hull(-err,err).exp()
+                  return g.polar_data(g.hull(zero,g.hi(1/f)),coeff,
+                                      g.hull(g.lo(g.L*I),g.hi(g.L*(I+1/(2*ll*sq(f))))),
+                                      whole,g.hull(ll,uu))
+              a=10240;b=a;st=states[-1]
+              while b<20480:
+                  if b%640==0 and test(end_ray_at(st,b*dx)):break
+                  if not cover(st,b*dx,16*dx,0):
+                      bad.append(b);break
+                  for j in range(16):
+                      st,_=g.march(*st,(b+j)*dx,dx)
+                  b+=16
+              else:
+                  if not test(end_ray_at(st,b*dx)):bad.append('ray beyond x=32')
               out=dict(index=section,region=region,covered=[a,b],confirmed_radial_cells=count,
                        lower_bounds=None if mins is None else list(map(str,mins)),unresolved=bad,passed=not bad)
               print('DIRECTED_CONORMAL_SANDWICH',json.dumps(out),flush=True)
@@ -414,6 +432,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: directed-two-sided-neumann-${{ matrix.part }}-${{ matrix.region }}
+          name: directed-two-sided-polar-tail-${{ matrix.part }}-${{ matrix.region }}
           path: neumann-check.json
           retention-days: 30
