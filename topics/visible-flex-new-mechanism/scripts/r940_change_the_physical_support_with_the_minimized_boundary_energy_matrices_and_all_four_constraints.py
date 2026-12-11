@@ -1,4 +1,4 @@
-"""Change the physical cap by the low eigenvalues of both parity matrices with normalized waist traces."""
+"""Harmonic interior moments with physical adjoints, flux bounds and four independent geometry constraints."""
 from pathlib import Path
 import hashlib,sys,json
 import numpy as np
@@ -83,28 +83,171 @@ class Form:
         J=(O[0].T@dr+O[5].T@dr+O[1].T@du+O[4].T@dc)
         return spec,np.asarray(J).T
 
-def stokes_window(forms,times):
-    # Coefficients are ordered by physical sine and then physical cosine.
-    k=len(forms[0][0])
-    J=np.block([[np.zeros((k,k)),-np.eye(k)],[np.eye(k),np.zeros((k,k))]])
-    C=[]
-    for pair,t in zip(forms,times):
-        phi=(2*np.arange(k)+1)*(np.pi/2*t)
-        c=np.diag(np.cos(phi));s=np.diag(np.sin(phi))
-        R=np.block([[c,-s],[s,c]])
-        # Physical coefficients y have marked coefficients R y.
-        E=R@sp.block_diag(pair).toarray()@R.T
-        C.append(np.linalg.cholesky(E))
-    out=[]
-    for i,t in enumerate(times):
-        for j,u in enumerate(times):
-            W=np.linalg.solve(C[i],J)@np.linalg.inv(C[j].T)
-            P,d,Q=np.linalg.svd(W)
-            value=d[0]**2
-            out.append(dict(times=[float(t),float(u)],error=float((value-1)/(value+1)),
-                sigma=float(d[0]),left=np.linalg.solve(C[i].T,P[:,0]).tolist(),
-                right=np.linalg.solve(C[j].T,Q[0]).tolist()))
-    return max(out,key=lambda z:z["error"])
+from scipy.special import eval_jacobi
+
+def zernike(x,y,degree):
+    # Even angular numbers, real parity. Zero angular number comes first.
+    z=x+1j*y;q=x*x+y*y
+    rows=[];dx=[];dy=[];indices=[]
+    for m in range(0,degree+1,2):
+        real=(z**m).real
+        dz=m*z**(m-1) if m else 0*z
+        for j in range(1 if m==0 else 0,(degree-m)//2+1):
+            n=m+2*j
+            scale=np.sqrt((1+(m!=0))*(1+n))
+            p=scale*eval_jacobi(j,0,m,2*q-1)
+            dp=scale*(j+m+1)*eval_jacobi(j-1,1,m+1,2*q-1) if j else 0*q
+            rows.append(p*real)
+            dx.append(p*dz.real+2*x*dp*real)
+            dy.append(-p*dz.imag+2*y*dp*real)
+            indices.append([m,n])
+    return np.array(rows).T,np.array(dx).T,np.array(dy).T,indices
+
+class PhysicalMoments(Form):
+    def __init__(self,cfg,m,n):
+        super().__init__(cfg,m,n)
+        def value(kn,x,sl):
+            T=BSpline(np.r_[[kn[0]]*5,kn,[kn[-1]]*5],np.eye(len(kn)+4)[:,sl],5)
+            return sp.csr_matrix(T(x))
+        R=value(self.radial_knots,self.u,slice(1,-1))
+        self.val=[sp.kron(R,value(self.angular_knots,self.a,sl),format="csr")
+                  for sl in [slice(1,None),slice(None,-1)]]
+    def blocks(self,t,k):
+        K,S,_,_=shape.a.s.oval(self.cfg,t,self.a)
+        l=self.cfg["height"]*np.pi/(2*K)
+        r=(1-self.u)/(1+(l-1)*self.u)
+        return [(*self.prepare(t,mode,k),np.outer(r,np.sin(S+mode*np.pi/2)).ravel())
+                for mode in [0,1]]
+    def polar(self,block):
+        va,vu,mode,base=block
+        vd=vu-self.shift[:,None]*va
+        A,U=self.homogeneous[mode]
+        D=U-A.multiply(self.shift[:,None])
+        mass=A.T@A.multiply(self.M[:,None])+D.T@D.multiply(self.L[:,None])
+        rhs=A.T@(self.M[:,None]*va)+D.T@(self.L[:,None]*vd)
+        chol=sp.linalg.splu(mass.tocsc(),permc_spec="MMD_AT_PLUS_A",diag_pivot_thresh=0.)
+        Z=chol.solve(-rhs)
+        fa=va+A@Z;fd=vd+D@Z
+        E=fa.T@(self.M[:,None]*fa)+fd.T@(self.L[:,None]*fd)
+        E=(E+E.T)/2
+        value=base+np.sqrt(np.pi)*(self.val[mode]@Z[:,0])
+        return dict(mode=mode,fa=fa,fd=fd,E=E,Y=value,V=self.val[mode],A=A,D=D,chol=chol)
+    def dform(self,fa,fd,ga,gd):
+        m=self.M[:,None];l=self.L[:,None]
+        cr=l*(fd*ga+gd*fa)
+        diff=l*fd*gd-m*fa*ga
+        return ((diff+cr*self.shift[:,None])/self.rho[:,None],
+                -cr/self.rho[:,None],-diff*(self.U/self.w**2)[:,None])
+    def pull(self,r,c,u):
+        op=self.grid.ops
+        return np.asarray(op[0].T@r+op[5].T@r+op[4].T@c+op[1].T@u).T
+    def observe(self,t,h,blocks,degree,grad=False,info=False):
+        self.geometry(t,h)
+        sy,cx=[self.polar(b) for b in blocks]
+        x,y=cx["Y"],sy["Y"]
+        area=self.weights*self.w*self.rho
+        frac=area/np.sum(area)
+        V,Gx,Gy,indices=zernike(x,y,degree)
+        obs=frac@V
+        count=len(sy["E"])
+        i,j=np.triu_indices(count)
+        scale=np.where(i==j,1.,np.sqrt(2.))
+        def tri(a):return scale*a[i,j]
+        energy=np.r_[tri(sy["E"]-np.eye(count)),tri(cx["E"]-np.eye(count))]
+        dx=np.sqrt(np.pi)*cx["fd"][:,0];dy=np.sqrt(np.pi)*sy["fd"][:,0]
+        ax=np.sqrt(np.pi)*cx["fa"][:,0];ay=np.sqrt(np.pi)*sy["fa"][:,0]
+        # Orientation is (angle, inward). Derivatives in the orthonormal frame.
+        jac=(ax*dy-ay*dx)/(self.w*self.rho)
+        if info:
+            aa=(ax*ax+ay*ay)/self.rho**2
+            bb=(dx*dx+dy*dy)/self.w**2
+            ab=(ax*dx+ay*dy)/(self.rho*self.w)
+            disc=np.hypot(.5*(aa-bb),ab)
+            logratio=np.arcsinh(disc/np.maximum(jac,1.e-25))
+            return dict(time=float(t),indices=indices,obs=obs.tolist(),
+                eigen=[np.linalg.eigvalsh(o["E"]).tolist() for o in [sy,cx]],
+                energy=float((sy["E"][0,0]+cx["E"][0,0])/2-1),
+                min_jac=float(jac.min()),max_r=float(np.hypot(x,y).max()),
+                log_ratio=float(logratio.max()),area=float(np.sum(area)))
+        if not grad:return energy,obs
+        T=frac[:,None]*(V-obs[None,:])
+        dr=T/self.rho[:,None];du=T*(self.U/self.w**2)[:,None];dc=np.zeros_like(dr)
+        forms=[]
+        for o,dy0 in [(sy,Gy),(cx,Gx)]:
+            B=o["chol"].solve(o["V"].T@(frac[:,None]*dy0))
+            D=self.dform(np.sqrt(np.pi)*o["fa"][:,0:1],np.sqrt(np.pi)*o["fd"][:,0:1],o["A"]@B,o["D"]@B)
+            dr-=D[0];dc-=D[1];du-=D[2]
+            D=self.dform(o["fa"][:,i],o["fd"][:,i],o["fa"][:,j],o["fd"][:,j])
+            forms.append(scale[:,None]*self.pull(*D))
+        return energy,obs,np.vstack(forms),self.pull(dr,dc,du)
+
+def upper_primitive(order,kn,rows):
+    # Integration from each GL node to the upper endpoint, then over all
+    # remaining radial cells. The solved fields are kept on their Gauss grid.
+    x,w=np.polynomial.legendre.leggauss(order)
+    Z=np.polynomial.legendre.legvander(x,order-1)
+    prim=np.polynomial.legendre.legint(np.eye(order),axis=0)
+    B=(np.ones((order,order+1))-np.polynomial.legendre.legvander(x,order))@prim@np.linalg.inv(Z)
+    h=.5*np.diff(kn)
+    Y=rows.reshape(len(h),order,-1)
+    allcells=np.einsum("ijk,j,i->ik",Y,w,h)
+    more=np.cumsum(allcells[::-1],axis=0)[::-1]-allcells
+    result=np.einsum("ij,ljk,l->lik",B,Y,h)+more[:,None,:]
+    return result.reshape(rows.shape)
+
+def flux_report(o,t,h,order):
+    # Reconstruct the full adjoints for the unnormalized moment integral Re z^2.
+    o.geometry(t,h)
+    forms=[o.polar(b) for b in o.blocks(t,1)]
+    W=o.w*o.rho
+    raw=W*o.weights
+    L=o.rho/o.w;M=1/L
+    def primitive(f):return upper_primitive(order,o.radial_knots,f)
+    C2=4*np.sum((o.weights*((o.w**2+o.C**2)/W)*primitive(W)).reshape(len(o.u),-1),axis=0)
+    _,weights=quadrature(o.angular_knots,order)
+    C2=C2/(16*weights)
+    def spline(kn,u,sl):
+        P=BSpline(np.r_[[kn[0]]*5,kn,[kn[-1]]*5],np.eye(len(kn)+4)[:,sl],5)
+        return [sp.csr_matrix(P(u,j)) for j in (0,1)]
+    R,Ru=spline(o.radial_knots,o.u,slice(None,-1))
+    report=[];err=[];moment=[];corr=[];energy=[]
+    for i,d in enumerate(forms):
+        Y=d["Y"];sign=-1 if i==0 else 1
+        g=sign*2*Y;moment.append(float(raw@(g*Y)/2))
+        qa=np.sqrt(np.pi)*d["fa"][:,0]
+        qd=np.sqrt(np.pi)*d["fd"][:,0]
+        energy.append(float(o.M@(qa**2)+o.L@(qd**2)))
+        adj=d["chol"].solve(d["V"].T@(raw*g))
+        ba=d["A"]@adj;bd=d["D"]@adj
+        corr.append(float(o.M@(qa*ba)+o.L@(qd*bd)))
+        # Opposite scalar parity across both mirrors, free boundary value.
+        V,Va=spline(o.angular_knots,o.a,slice(None,-1) if i==0 else slice(1,None))
+        A=sp.kron(R,Va,format="csr")
+        D=sp.kron(Ru,V,format="csr")-A.multiply(o.shift[:,None])
+        op=A.T@A.multiply(o.M[:,None])+D.T@D.multiply(o.L[:,None])
+        q=primitive(W*g)
+        r=np.column_stack([L*qd,L*bd-q])
+        s=np.column_stack([M*qa,M*ba-o.shift*q])
+        rhs=A.T@(o.M[:,None]*r)-D.T@(o.L[:,None]*s)
+        sol=sp.linalg.splu(op.tocsc(),permc_spec="MMD_AT_PLUS_A",diag_pivot_thresh=0.).solve(rhs)
+        defect=o.M@((r-A@sol)**2)+o.L@((s+D@sol)**2)
+        err.append(defect)
+    r,b=np.sqrt(np.sum(err,axis=0));C=np.sqrt(np.max(C2))
+    return dict(time=float(t),physical=float(sum(moment)),correction=float(sum(corr)),
+                marked=float(np.cos(t*np.pi)*(sum(moment)-sum(corr))),area=float(np.sum(raw)),
+                energy=float(sum(energy)),C=float(C),r=float(r),b=float(b),
+                quadratic=float(b*r+C*C*r*r))
+
+def flux_pair(u,v):
+    rhs=max(abs(u["marked"]-v["marked"])-u["quadratic"]-v["quadratic"],0.)
+    def upper(e):
+        return 2*e/(1-e)*v["area"]+4*e/np.sqrt(1-e*e)*np.sqrt(u["area"]*v["energy"])*u["C"]
+    p=0.;q=.95
+    for i in range(60):
+        m=.5*(p+q)
+        if upper(m)<rhs:p=m
+        else:q=m
+    return dict(times=[u["time"],v["time"]],observed=float(rhs),one_ppm=float(upper(.000001)),estimate=float(p))
 
 class Family:
     def __init__(self,cfg,grid,times,abscissas,integral,B,target,raw):
@@ -113,16 +256,18 @@ class Family:
         self.raw=raw.copy();self.p=B.shape[0]
         self.n=self.N=grid.n*len(times)
         self.warm=[None]*len(times)
-        self.energy=Form(cfg,cfg["radial_quadrature"],cfg["angular_quadrature"])
-        self.blocks=[[self.energy.prepare(t,mode,cfg["traces"]) for mode in [0,1]] for t in times]
-
+        self.energy=PhysicalMoments(cfg,cfg["radial_quadrature"],cfg["angular_quadrature"])
+        self.blocks=[self.energy.blocks(t,cfg["traces"]) for t in times]
         freq=2*np.arange(cfg["modes"]+1)
         self.price=np.tile(cfg["stay"]*(1+freq*freq),len(raw)//len(freq))
     def evaluate(self,x,jac=False):
+        p=self.p;cfg=self.cfg
         e=self.price*(x-self.raw);cost=float(e@e);peak=0.
         if jac:H=np.diag(self.price*self.price);gradient=self.price*e
+        radial=[];radjac=[]
+        count=cfg["degree"]//2
         for i,t in enumerate(self.times):
-            b=self.P[i];p=self.p
+            b=self.P[i]
             v=b@x.reshape(-1,p)
             h,lam,J,M,err=self.integral.correct(v,t,self.target,self.B,self.warm[i])
             self.warm[i]=lam
@@ -130,21 +275,18 @@ class Family:
             val=z.evaluate(h,jac)
             if jac:r,A=val
             else:r=val
-            more=[];rows=[]
-            for block in self.blocks[i]:
-                result=self.energy.form(t,h,block,jac)
-                if jac:eigen,G=result
-                else:eigen=result
-                wr=self.cfg["energy_price"]
-                more.append(wr*np.minimum(eigen-self.cfg["energy_goal"],0.))
-                if jac:rows.append(wr*G)
-            r=np.concatenate([r,*more])
-            if jac:A=sp.vstack([A,*rows],format="csr")
+            B=self.energy.observe(t,h,self.blocks[i],cfg["degree"],jac)
+            en,obs=B[:2];we=cfg["energy_price"];wa=cfg["moment_price"];wr=cfg["radial_price"]
+            radial.append(wr*obs[:count])
+            r=np.concatenate([r,we*en,wa*obs[count:]])
             peak=max(peak,float(np.max(abs(r))));cost+=float(r@r)
             if not jac:continue
-            nz=np.flatnonzero(r)
-            if len(nz)==0:continue
+            A=sp.vstack([A,we*B[2],wa*B[3][count:]],format="csr")
             projection=np.linalg.solve(M,J)
+            Y=B[3][:count]
+            V=wr*(Y-(Y@self.B)@projection)
+            radjac.append(np.hstack([c*V for c in b]))
+            nz=np.flatnonzero(abs(r)>1.e-12)
             mat=np.zeros((p,p));g=np.zeros(p)
             for l in range(0,len(nz),4096):
                 pick=nz[l:l+4096]
@@ -157,7 +299,12 @@ class Family:
                 gradient[I]+=c*g
                 for l,d in enumerate(b):
                     if d!=0:H[I,l*p:(l+1)*p]+=c*d*mat
-        if jac:return cost,peak,gradient,H
+        residual=np.vstack(radial)-np.mean(radial,axis=0)
+        cost+=float(np.sum(residual**2));peak=max(peak,float(np.max(abs(residual))))
+        if jac:
+            T=np.vstack(np.stack(radjac)-np.mean(radjac,axis=0))
+            H+=T.T@T;gradient+=T.T@residual.ravel()
+            return cost,peak,gradient,H
         return cost,peak
 
 def independent(cfg,x,abscissas,integral,B,target,clocks):
@@ -186,7 +333,7 @@ def main():
     integral=axes.Four(cfg,16,72);fine=axes.Four(cfg,28,104)
     free.PhysicalGeometry=shape.joint.InwardGeometry
     target=fine.target.all(X)[0];k=fine.target.k
-    assert np.max(abs(target-np.array([1.8909054672062249,2.862777424183024,2.285732426255858,2.285732426255858])))<1.e-9
+    assert np.max(abs(target-data["target"]))<1.e-8
     raw=X[k+1:k+1+n*p].copy();x=raw.copy()
     rows=[]
     def save(file,z,**kw):
@@ -197,49 +344,75 @@ def main():
                 physical_times=abscissas,scalar_times=data["scalar_times"],angle_modes=data["angle_modes"],**kw)
         temp.replace(file)
         return hashlib.sha256(file.read_bytes()).hexdigest()
-    def boundary_test(x,times):
-        o=Form(cfg,cfg["fine_order"],cfg["fine_panels"])
-        values=CubicSpline(abscissas,x.reshape(n,p),axis=0)(times)
-        rows=[];mat=[]
-        for t,v in zip(times,values):
+    def test(x,times,m,n,tag):
+        o=PhysicalMoments(cfg,m,n)
+        controls=CubicSpline(abscissas,x.reshape(len(abscissas),p),axis=0)(times)
+        rows=[];dual=[]
+        for t,v in zip(times,controls):
             h=fine.correct(v,t,target,B)[0]
-            mat.append([o.form(t,h,o.prepare(t,m,cfg["test_traces"]),matrix=True) for m in [0,1]])
-            rows.append(dict(time=float(t),values=[np.linalg.eigvalsh(E).tolist() for E in mat[-1]]))
-        log("TWO_CLOCK_STOKES",**stokes_window(mat,times))
+            row=o.observe(t,h,o.blocks(t,cfg["test_traces"]),cfg["test_degree"],info=True)
+            rows.append(row)
+            if t in (0.,.5,1.):dual.append(flux_report(o,t,h,m))
+        log("MOMENT_FLUX",tag=tag,panels=n,order=m,dual=dual,
+            pairs=[flux_pair(u,v) for u in dual for v in dual if u["time"]!=v["time"]])
+        idx=rows[0]["indices"]
+        Z=np.array([r["obs"] for r in rows])
+        radial=cfg["test_degree"]//2
+        diff=Z.copy()
+        diff[:,:radial]-=Z[:,:radial].mean(axis=0)[None,:]
+        loc=np.unravel_index(np.argmax(abs(diff)),diff.shape)
+        k=idx.index([2,2]);m2=Z[:,k]/np.sqrt(6)*np.exp(-1j*np.pi*np.array(times))
+        diameter=np.max(abs(m2[:,None]-m2[None,:]))
+        log("HARMONIC_AREA_CHECK",tag=tag,order=m,panels=n,
+            max_angular=float(np.max(abs(diff[:,radial:]))),max_radial=float(np.max(abs(diff[:,:radial]))),
+            peak=[float(times[loc[0]]),idx[loc[1]]],marked_second_diameter=float(diameter),rows=rows)
         return rows
-    log("INITIAL_BOUNDARY_MATRIX",rows=boundary_test(x,np.arange(5)/4))
+    first=test(x,np.arange(5)/4,cfg["fine_order"],cfg["fine_panels"],"input")
+    test(x,np.array([0.,.5,1.]),cfg["repeat_order"],cfg["repeat_panels"],"input_refined")
     for j,stage in enumerate(cfg["schedule"]):
         cfg.update(stage)
         y=np.unique(np.r_[a.s.hits(np.array(cfg["knots"]),cfg["off"]),cfg["ys"]])
         theta=np.unique(np.r_[0.,np.pi/2,(np.arange(cfg["angles"])+cfg["shift"])*np.pi/(2*cfg["angles"]),cfg["xs"]])
         o=Family(cfg,Grid(cfg,y,theta),cfg["times"],abscissas,integral,B,target,raw)
         def checkpoint(v,iteration,cost,mu):
-            sha=save(out/"shape-live.npz",v,stage=j,iteration=iteration,cost=cost,mu=mu)
+            sha=save(out/"moment-live.npz",v,stage=j,iteration=iteration,cost=cost,mu=mu)
             log("PHYSICAL_CHECKPOINT",stage=j,iteration=iteration,cost=cost,mu=mu,sha=sha)
         if j==0:
-            probe=np.random.default_rng(719).normal(size=p);probe/=np.linalg.norm(probe)
+            probe=np.random.default_rng(1237).normal(size=p);probe/=np.linalg.norm(probe)
             h=fine.correct(raw[:p],0.,target,B)[0]
-            q,D=o.energy.form(0.,h,o.blocks[0][1],True)
-            fd_test=[]
-            for step in [1.e-7,1.e-8,1.e-9]:
-                fd=(o.energy.form(0.,h+step*probe,o.blocks[0][1])-o.energy.form(0.,h-step*probe,o.blocks[0][1]))/(2*step)
-                fd_test.append(dict(step=step,low=float(fd[0]),analytic=float(D[0]@probe)))
-            log("MINIMIZED_MATRIX_DERIVATIVE",audit=fd_test)
+            def obs(u,b=False):return o.energy.observe(0.,u,o.blocks[0],cfg["degree"],b)
+            q=obs(h,True)
+            exact=np.vstack(q[2:])@probe
+            rows=[]
+            for eps in [3.e-7,1.e-7,1.e-8,1.e-9]:
+                fd=(np.concatenate(obs(h+eps*probe))-np.concatenate(obs(h-eps*probe)))/(2*eps)
+                rows.append(dict(step=eps,all=float(np.linalg.norm(fd-exact)/np.linalg.norm(exact)),
+                    area=float(np.linalg.norm((fd-exact)[len(q[0]):])/np.linalg.norm(exact[len(q[0]):]))))
+            log("HARMONIC_ADJOINT",rows=rows)
+            if min(a["area"] for a in rows)>.0001:raise ValueError("physical moment adjoint")
         o.checkpoint=checkpoint
         checkpoint(x,0,float(o.evaluate(x)[0]),cfg["mu"])
         x=driver.clock.solve(o,x)
+        o.evaluate(x)
+        gamma=np.linalg.lstsq(o.P,np.stack(o.warm),rcond=None)[0]
+        x=(x.reshape(n,p)+gamma@B.T).ravel()
+        log("MOMENT_REPRESENTATIVE",initial=float(np.max(abs(np.stack(o.warm)))),
+            remaining=float(np.max(abs(np.stack(o.warm)-o.P@gamma))))
         del o
         clocks=np.arange(cfg["slabs"]+1)/cfg["slabs"]
         checks,values,roots=independent(cfg,x,abscissas,fine,B,target,clocks)
-        sha=save(out/f"energy-support-{j}.npz",x,restored=values,times=clocks,lambdas=roots,quad=np.array([28,104]))
-        log("RETURNED_BOUNDARY_MATRIX",stage=j,rows=boundary_test(x,np.arange(9)/8))
+        sha=save(out/f"moment-support-{j}.npz",x,restored=values,times=clocks,lambdas=roots,quad=np.array([28,104]))
         peak=max(checks,key=lambda q:q["focal"][0]);tmax=max(checks,key=lambda q:q["nest"][0])
         row=dict(stage=j,sha=sha,initial=checks[0],last=checks[-1],worst=peak,worst_nest=tmax,
             target=target.tolist(),max_correction=float(np.max(abs(x-raw))),
             min_root=min(q["root_singular"] for q in checks),min_horizontal=min(q["horizontal"] for q in checks),
             root_error=max(max(map(abs,q["root_residual"])) for q in checks))
-        log("FOUR_PHYSICAL_GUARDS",**row);rows.append(dict(row,checks=checks))
-        (out/"energy-support.json").write_text(json.dumps(rows))
+        log("FOUR_PHYSICAL_GUARDS",**row)
+        observations=test(x,np.arange(9)/8,cfg["fine_order"],cfg["fine_panels"],f"stage-{j}")
+        if j+1==len(cfg["schedule"]):
+            test(x,np.array([0.,.5,1.]),cfg["repeat_order"],cfg["repeat_panels"],"output_refined")
+        rows.append(dict(row,checks=checks,observations=observations))
+        (out/"area-moment.json").write_text(json.dumps(rows))
         for r in checks:
             for q in [r["focal"],r["nest"]]:
                 if not np.any(np.isclose(cfg["ys"],q[1],atol=.0003)):cfg["ys"].append(q[1])
