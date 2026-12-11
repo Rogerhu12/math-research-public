@@ -41,10 +41,10 @@ def program(data,nodes,trust,weights):
 
 
 class State:
-    def __init__(self,p):
+    def __init__(self,p,parent_identity=(ID,ZIP)):
         read=lambda name:json.loads((p/name).read_text())
         bind=read('bound_complete_physical_parent.json');prior=read(previous.OUT);old=read(parent.OLD)
-        if bind['run']!=ID or bind['sha256']!=ZIP or not prior['finished'] or not old['finished']:raise ArithmeticError('changed physical input')
+        if (bind['run'],bind['sha256'])!=parent_identity or not prior['finished'] or not old['finished']:raise ArithmeticError('changed physical input')
         self.prior=prior;self.M,self.view=parent.pos.portable.load(p/parent.ref.PAR);self.ep=read(parent.ref.REPORT)['endpoint']
         self.hash=fit.digest(self.M.K)
         if self.hash!=prior['source'] or self.view['reference_sha']!=prior['reference']:raise ArithmeticError('world/target identity')

@@ -274,3 +274,21 @@ Eigenvalue interlacing gives an axis test independent of the planar potential. T
 The pointwise sign is measured in a chosen principal frame. A continuous global potential must satisfy the selected signs at every foot of a connected component. Selecting the signs from the current physical tangent is one search choice when the base itself fails the trial tolerance. The numerical test always recomputes both eigenvalues of the actual integrable field. The finite-radius tests extend the scalar-height construction in [the complete-cap calculation](R940-a-monotone-vertical-change-of-a-complete-cap-has-exact-affine-Gram-and-convex-finite-focal-constraints.md) to potentials defined on the shared projection plane.
 
 The same planar field admits convex finite controls on the complete period matrix. At any reference field $f_*$ use its true unit normal $\eta$ as the supporting plane to the new area. The original unnormalized normal $n_0=X_1\times X_2$ gives the affine lower area $j_f=\eta\cdot[n_0-(a\cdot n_0)E^\top\nabla f]$. Wherever $j_f>0$, the integral of $(T_f^\top Q)^\top(T_f^\top Q)/j_f$ is matrix convex in the planar spline coefficients for each fixed test matrix field $Q$. The primal harmonic coframe and the complementary divergence-free flux of $f_*$ give upper bounds for the period matrix and its inverse, respectively. The area support has equality and matching derivative at $f_*$. The true period matrices in the numerical test are calculated independently of these bounds. Finite quadrature gives finite rows; a continuum certificate needs directed integration.
+
+
+### The Gauss map gives a uniform component of area for post-affine estimates
+
+Let a closed connected orientable embedded surface of genus $g$ have two-sided reach at least $r>0$ and outward Gauss map $N$. With $d\sigma$ the usual area measure on the unit sphere, every Borel set satisfies
+$$
+ N_*dA\ \ge\ (g+1)r^2\,d\sigma .
+$$
+Indeed, for every regular value $v$ of the Gauss map there is a global maximum of $v\cdot X$ with outward normal $v$. The second fundamental form there is semidefinite and the regular-value hypothesis makes its determinant strictly positive. The signed preimage count is $\deg N=1-g$. There are consequently at least $g+1$ distinct preimages at each regular value. The critical values have spherical measure zero. The area formula and $|K|\le r^{-2}$ give the displayed measure inequality, including surfaces with parabolic patches.
+
+For a physical row transformation $X\mapsto XL$ let $P=LL^\top$ and $C=\operatorname{cof} P$. The area multiplier is $\Theta=\int\sqrt{n^\top Cn}\,d(N_*dA/A)$. Put $\eta=4\pi(g+1)r^2/A$, and take verified eigenvalue bounds $0<l\le\lambda_{\min}(C)$ and $u\ge\lambda_{\max}(C)$. The isotropic spherical mean of $n^\top Cn$ is $\operatorname{tr}C/3$. Applying the secant and Jensen bounds for the square root to the uniform part yields
+$$
+ (1-\eta)\sqrt l+\eta\frac{\operatorname{tr}C/3+\sqrt{lu}}{\sqrt l+\sqrt u}
+ \ \le\ \Theta\ \le\
+ (1-\eta)\sqrt u+\eta\sqrt{\operatorname{tr}C/3}.
+$$
+Any proved smaller $\eta$ is valid. On an exactly area-normalized torus with $r\ge D_0/10$, if its unscaled initial diameter is at least $D_{\rm raw}$ and its unscaled initial area at most $A_{\rm raw}$, one may use $\eta=8\pi D_{\rm raw}^2/(100 A_{\rm raw})$ for every phase. This uses the one original proved world carrying that reach and area. The final post-affine body uses its own Cholesky field, initial diameter, and normal contacts.
+
