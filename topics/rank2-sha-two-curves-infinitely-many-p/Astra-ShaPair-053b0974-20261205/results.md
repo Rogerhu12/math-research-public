@@ -443,3 +443,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.590.** [Exact translation support and the vanishing of the unit inversion parameter](results/R57-590.md). 令 D=8dN(A)，m=D/gcd(D,2Im n)。旧算子在平移基上恰支撑于 E[m] 或其显式半格平移，系数模均为 1/m。故 W(A/n)=O(m)，且 8dA 整除 2Im n 时值为零。倒数参数 j 为单位的四边形全部是零值。
 
 - **R57.591.** [A power saving for the mixed off-diagonal using one deep split factor](results/R57-591.md). 对 β 乘 ᾱ 同余于 γα 的高斯双和，短方向由行列式间距和变化素因子的整除计数控制。长方向对 β 作 Poisson 求和，再对 α 的一坐标作深素数幂差分和驻相，平均非对角有幂次节省。
+
+- **R57.592.** [The two Gaussian integer arrays simultaneously have logarithmically growing mean square](results/R57-592.md). 固定深分裂幂乘范数约 P^(1/20) 的素元，除 o 比例外，两行系数均方均至少为常数乘 log X，因此各有大小至少常数乘 √log X 的值。混合矩的正对角由收敛正 Euler 乘积给出，加权短多项式平方以方向间距控制。
