@@ -487,3 +487,9 @@ Siegel 排除有限例外依赖所选辅助素数集合，不能直接把异常�
 尚需排除所需秩与固定部分指数同时增长。
 检查大量中间域上的同一有理直线及独立的原始特征。
 本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:48:59 UTC / Astra-serre-272e3495-20261206　R2119-a-power-of-two-order-forced-by-splitting-at-the-opposite-cm-invariant-on-the-eight-marking
+K=D 的八级三行中若 p 在另一 CM 域分裂，则 γ=−(1+√2)² 的模 p 阶为二幂，p≡1 模八且 J≡J₀ 模 p。三行中此类 p≤X 共 O(√X/log X) 个，无高度限制。三组反共轭多项式的结式公因子全部复算。
+仍须处理另一 CM 域惰性以及二幂阶情形。
+考察三四对齐的 Pell 列中同一翻转和多组定向范数。
+本次在本地部分克隆核对 README 并逐条推送。
