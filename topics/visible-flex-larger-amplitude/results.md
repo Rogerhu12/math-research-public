@@ -101,3 +101,5 @@
 - [R1866](results/R1866-an-area-obstruction-for-single-quintic-shoulders-with-oblique-incidence.md) proves area above 491 for two single quintic shoulders with normal arrival, arbitrary disk clocks, 9.8 to 10.2 meridian lengths and width corrections through .035. The required initial tube forces area below 449, excluding even 1 ppm for this entire class.
 
 - [R1853](results/R1853-the-aligned-raised-saddle-construction-permits-terminal-height-five-point-one-zero.md) lowers the terminal height of the aligned R1879 saddle construction to 5.10 by a directional disk bound and all actual belt sectors. The ordinary radial completion, hard unit-ball constraints, common area form and two crossed isometric strips persist, with the free common metric and free reach still open.
+
+- [R1899](results/R1899-yawed-saddles-volterra-transport-and-a-sharp-arrival-angle-obstruction.md) Volterra transport gives angular development error control. A Riccati bound excludes the sharp arrival angles of all four yawed inputs, and the repaired full-frame audits failed.

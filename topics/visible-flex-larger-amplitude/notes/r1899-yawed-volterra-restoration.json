@@ -1,0 +1,284 @@
+{
+  "original_source": {
+    "revision": "17d4031eaf9deb98fde4e229abf562dd3ac812ad",
+    "workflow": ".github/workflows/larger-6b811939-raise605-yawed-common-volterra.yml",
+    "files": [
+      {
+        "name": "volterra.py",
+        "terminator": "VOLTER_WORD",
+        "bytes": 13937,
+        "sha256": "cbb02fd57810592d9d24b932b03324b7bf198146ccf6324ddc08f151959c886a"
+      }
+    ]
+  },
+  "source": {
+    "revision": "e084e639b63a46c365b8c460fcd60645afe3fb1e",
+    "workflow": ".github/workflows/larger-6b811939-raise605-bounded-arrival-jets.yml",
+    "files": [
+      {
+        "name": "volterra.py",
+        "terminator": "VOLTER_WORD",
+        "bytes": 16617,
+        "sha256": "e1bc5d0c072c373d1b6d2fd75f73fcaf456deee3fc14bb6cb533dd964d70adb7"
+      }
+    ]
+  },
+  "restoration": "For either source record, pass it as the source field to scripts/r1839/restore_workflow_sources.py. Use the R1887 and R1895 restore manifests for the four imported helpers. Both workflows verify the two downloaded inputs before fitting.",
+  "inputs": [
+    {
+      "word": "fair",
+      "cartesian": "287ce89a02854d431147a047640d9d7f71a6567b171e044255d0bac8f9cd73fa",
+      "front": "85d8062e13f73d691411413bd6b2d9293cd4fd38df3f6e475417da275562761b  two_fronts.npz"
+    },
+    {
+      "word": "arc",
+      "cartesian": "7bf3e37e9ed448a29fc94f5604232fc1f50af001d0334a67d8557c46209c041c",
+      "front": "ff372f1cedfd80eb9f68b22d53e94d23d33c5b9b2af87dcfdfcf875f7daff45d  two_fronts.npz"
+    },
+    {
+      "word": "long",
+      "cartesian": "903b57ebc9424a5b01d6a3ae3bd1aaacc50d2790e0013943adf99d29f9471f7d",
+      "front": "c92b7bb88393ee22ce4599673164d810d6eefd20fd813eaa198b1b739bed8072  two_fronts.npz"
+    },
+    {
+      "word": "dense",
+      "cartesian": "011c7a73ca01485decaab95be2059143bcc1f43983c439beb4c487a9c287d1cf",
+      "front": "3b4c19b4d1317653198deb674cd5a8e57c97f0d9086b86837ad1906abe71e733  two_fronts.npz"
+    }
+  ],
+  "original_run": 48746200792,
+  "original_jobs": [
+    149850296216,
+    149850296603,
+    149850296639,
+    149850296760
+  ],
+  "original_disposition": "All four first-level reports raised ValueError: Out of range float values are not JSON compliant: nan before the initial artifact writes. No numeric return was reported. Job order is dense, fair, long, arc.",
+  "run": 48747451671,
+  "words": [
+    {
+      "word": "dense",
+      "job": 149854566882,
+      "files": [
+        " 8492 volterra.json",
+        "11196 volterra.npz",
+        "fb7bb6e6edc347600b423f7c20582c1ce4deeafacb2fe5a08fe8bc5b7e8fa356  volterra.json",
+        "1d798202b546c2b3cdc8c32888f20dc6406e19422d3d6f1042327e9edc61186a  volterra.npz",
+        "SHA256 digest of uploaded artifact zip is 4db1c8f56014768b101328039cd75c3bb5a2d58938f3737d54760d0ad08f3207",
+        "Artifact raised-yawed-volterra-dense-48747451671 has been successfully uploaded! Final size is 9958 bytes. Artifact ID is 16502262446"
+      ],
+      "settings": "From the two original control arrays. Levels (5,24,24,28), (7,32,32,36) in nt,nq,n,maxiter. Two independent ridge/count passes per level. Audit (2nt-1,2nq,2n).",
+      "fit": [
+        [
+          [
+            1,
+            3,
+            94.78143061867384,
+            "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+          ],
+          [
+            1,
+            3,
+            94.82135234627766,
+            "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+          ]
+        ],
+        [
+          [
+            36,
+            174,
+            5009.6479938024295,
+            "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+          ],
+          [
+            36,
+            184,
+            545.8313304153871,
+            "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+          ]
+        ]
+      ],
+      "final_initial": {
+        "yaw": 0.11,
+        "gram": [
+          19.471581180080666,
+          28.784968692542723,
+          231.2956920442676
+        ],
+        "radius": 5.186920925409691,
+        "curvature": 18751.864196032548,
+        "min_support": -4.958138444273251,
+        "normal_chord_ratio": 384.1020729844027,
+        "gauss": 25874.449758617146
+      }
+    },
+    {
+      "word": "fair",
+      "job": 149854567290,
+      "files": [
+        " 8570 volterra.json",
+        "19662 volterra.npz",
+        "2e2c606324cea5ebc2c84e9338c0e4e347b383d50d84f48d3d0ab6bd98d16ad9  volterra.json",
+        "341046bf31e315a81533732ef949f8b140f534ee1e934e1ac916bb09b9468a3c  volterra.npz",
+        "SHA256 digest of uploaded artifact zip is 653328d5bb15f5b38eaed7a4767491578e4dce4abf3ce82a980407b9e4c49d35",
+        "Artifact raised-yawed-volterra-fair-48747451671 has been successfully uploaded! Final size is 12822 bytes. Artifact ID is 16501566791"
+      ],
+      "settings": "From the two original control arrays. Levels (5,24,24,28), (7,32,32,36) in nt,nq,n,maxiter. Two independent ridge/count passes per level. Audit (2nt-1,2nq,2n).",
+      "fit": [
+        [
+          [
+            28,
+            135,
+            196.2094413368346,
+            "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+          ],
+          [
+            1,
+            3,
+            196.30644034510397,
+            "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+          ]
+        ],
+        [
+          [
+            30,
+            152,
+            1952.434446029853,
+            "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+          ],
+          [
+            28,
+            111,
+            1764.430537923188,
+            "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+          ]
+        ]
+      ],
+      "final_initial": {
+        "yaw": -0.1,
+        "gram": [
+          33.697847105577274,
+          12.173389210972623,
+          95.7418009837589
+        ],
+        "radius": 6.354205245438162,
+        "curvature": 57388.52589108606,
+        "min_support": -6.140214342405303,
+        "normal_chord_ratio": 484.2836141888101,
+        "gauss": 41353.34225778749
+      }
+    },
+    {
+      "word": "arc",
+      "job": 149854567316,
+      "files": [
+        " 8542 volterra.json",
+        "19403 volterra.npz",
+        "c7e300e792d5574287f8e6239b4eaf2bc0d0226c0310f6f985141877de5f9d3f  volterra.json",
+        "3b0159d7ac6dbc15931ca234aebfe17e9eb21a91c34818056f17202c381556d7  volterra.npz",
+        "SHA256 digest of uploaded artifact zip is b1b0e519e4874a9d736613bd7fcab13d65226fa9a3bfa6de6f453f759fa5eb54",
+        "Artifact raised-yawed-volterra-arc-48747451671 has been successfully uploaded! Final size is 15247 bytes. Artifact ID is 16501843227"
+      ],
+      "settings": "From the two original control arrays. Levels (5,24,24,28), (7,32,32,36) in nt,nq,n,maxiter. Two independent ridge/count passes per level. Audit (2nt-1,2nq,2n).",
+      "fit": [
+        [
+          [
+            28,
+            137,
+            1341.993649530067,
+            "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+          ],
+          [
+            28,
+            70,
+            95.13003909726393,
+            "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+          ]
+        ],
+        [
+          [
+            17,
+            122,
+            5682.804598007966,
+            "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+          ],
+          [
+            36,
+            210,
+            421.18787843335576,
+            "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+          ]
+        ]
+      ],
+      "final_initial": {
+        "yaw": 0.08,
+        "gram": [
+          24.377736841584344,
+          14.680591770639305,
+          244.58160237157577
+        ],
+        "radius": 6.461658277779,
+        "curvature": 4794.6363981521245,
+        "min_support": -5.572815061356275,
+        "normal_chord_ratio": 270.3901651722001,
+        "gauss": 11793.454386878111
+      }
+    },
+    {
+      "word": "long",
+      "job": 149854567371,
+      "files": [
+        " 8465 volterra.json",
+        "19731 volterra.npz",
+        "bb47b04fc2a7437449bebf4633fc1184f80a2e95717ff5d45fc2d3c3c3e63423  volterra.json",
+        "1c768313aeca91d2e6e84be75e86bc90d92bf1da24edd5fb010712f956b36b2a  volterra.npz",
+        "SHA256 digest of uploaded artifact zip is 0b7e4721b88fbdcd9a621e0799c938e8b71b66d25fb42738df569b3387f03960",
+        "Artifact raised-yawed-volterra-long-48747451671 has been successfully uploaded! Final size is 12770 bytes. Artifact ID is 16501731897"
+      ],
+      "settings": "From the two original control arrays. Levels (5,24,24,28), (7,32,32,36) in nt,nq,n,maxiter. Two independent ridge/count passes per level. Audit (2nt-1,2nq,2n).",
+      "fit": [
+        [
+          [
+            28,
+            127,
+            28.220464226693963,
+            "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+          ],
+          [
+            28,
+            133,
+            26.530211267318485,
+            "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+          ]
+        ],
+        [
+          [
+            25,
+            243,
+            1285.8777816208806,
+            "ABNORMAL: "
+          ],
+          [
+            0,
+            25,
+            1285.9149141608473,
+            "ABNORMAL: "
+          ]
+        ]
+      ],
+      "final_initial": {
+        "yaw": -0.13,
+        "gram": [
+          33.72889803716658,
+          31.81036775769836,
+          238.9381813061349
+        ],
+        "radius": 6.395802240945173,
+        "curvature": 79497.80646533208,
+        "min_support": -6.013073789294528,
+        "normal_chord_ratio": 280.5084269466018,
+        "gauss": 71918.31873860824
+      }
+    }
+  ]
+}
