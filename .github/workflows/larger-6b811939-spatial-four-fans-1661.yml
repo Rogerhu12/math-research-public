@@ -7,6 +7,75 @@ permissions:
   contents: read
   actions: read
 jobs:
+  read200:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: simplex-audit-*
+          run-id: 48886670953
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/readout
+      - name: Read the completed calculation of audit section eleven
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/readout"
+          gh api repos/Rogerhu12/math-research-public/actions/jobs/150343010696/logs > eleven.log
+          python - <<'PY'
+          import json,re,hashlib
+          from pathlib import Path
+          rows=[]
+          for line in Path('eleven.log').read_text().splitlines():
+              m=re.search(r'\bTHREE_AUDIT ([0-9].*)$',line)
+              if m:
+                  a=m.group(1).split()
+                  rows.append([int(a[0]),*map(float,a[1:])])
+          assert len(rows)==108
+          p=Path('audit-11.json')
+          p.write_text(json.dumps(rows,allow_nan=False))
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='0d095ca126826f84c3149881d41c92fc4a51fafa4d5bc82c7fa92622a3354d12'
+          PY
+      - name: Measure all spectra and identify the remaining physical contact phases
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/readout"
+          python - <<'PY'
+          from pathlib import Path
+          import json,hashlib
+          paths=sorted(Path('.').glob('audit-*.json'))
+          assert len(paths)==16
+          allrows=sorted([r for p in paths for r in json.loads(p.read_text())])
+          assert all(r[0]==i for i,r in enumerate(allrows))
+          assert all(a[1]<b[1] for a,b in zip(allrows,allrows[1:]))
+          peaks=[]
+          for j in (2,3,4,5):
+              i=max(range(len(allrows)),key=lambda i:allrows[i][j])
+              peaks.append(dict(i=i,time=allrows[i][1],value=allrows[i][j]))
+          exact=[r for r in allrows if r[1]==5/256]
+          digest=hashlib.sha256(b''.join(p.read_bytes() for p in paths)).hexdigest()
+          print('ALL_TIME_AUDIT',json.dumps(dict(n=len(allrows),peaks=peaks,three_contact=exact,sha256=digest),separators=(',',':')))
+          for j in (3,4):
+              for lo,hi in [(0,.125),(.125,.25),(.25,.5),(.5,.75),(.75,1.)]:
+                  a=max((r for r in allrows if lo<=r[1]<=hi),key=lambda r:r[j])
+                  print('MAX_ON_WINDOW',j,lo,hi,a[1],a[j])
+          PY
   prepare:
     runs-on: ubuntu-latest
     timeout-minutes: 45
@@ -18,7 +87,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=5ce73dc421164969411c7d2392fa3d1cd22f344f
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -26,297 +95,125 @@ jobs:
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: 16573371695
-          run-id: 48884905410
+          name: simplex-common
+          run-id: 48886670953
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: simplex-fit-*
+          run-id: 48886670953
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/science
-      - name: Extract the pinned physical-coordinate operators and the new simplex solver
+          path: ${{ runner.temp }}/data/nodes
+      - name: Define the physical affine extensions and their solver
         run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP/science"
-          archived=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
-          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$archived"
-          git -C "$RUNNER_TEMP/readout-repo" show "$archived":.github/workflows/larger-6b811939-spatial-four-fans-1661.yml > original.yml
-          python - <<'PY'
-          import re
-          from pathlib import Path
-          s=Path('original.yml').read_text()
-          for name,tag in re.findall(r"^          cat > ([A-Za-z0-9_]+\.py) <<'([A-Z_0-9]+)'$",s,re.M):
-              a=s.split("          cat > "+name+" <<'"+tag+"'\n",1)[1].split("          "+tag+"\n",1)[0]
-              Path(name).write_text(''.join(l[10:] if l.startswith(' '*10) else l for l in a.splitlines(keepends=True)))
-          assert all(Path(v).is_file() for v in ['joined.py','fixed_local.py','continuous.py','adaptive.py','curved.py','timecurv.py'])
-          PY
-          cat > rational201.py <<'RATIONAL_SPLINE_WORDS'
-          """Exact rational time controls and seam/waist maps for the registered nonuniform spline fields."""
-          from fractions import Fraction as Q
-          from functools import lru_cache
-          from math import comb
-          import numpy as np
-          from flint import arb,ctx
-          from pathlib import Path
-          import hashlib
-          def q(x):return Q.from_float(float(x))
-          def qa(x):return arb(x.numerator)/x.denominator
-          def axis(x,R):
-              e=[q(v)*q(R) for v in x];return [e[0]]*5+e+[e[-1]]*5
-          def aaxis(qs):
-              e=[q(v) for v in qs];return [-v for v in e[5:0:-1]]+e+[2-v for v in e[-2:-7:-1]]
-          def ends(a,rev):
-              v=[a[-1]-x for x in reversed(a)] if rev else a
-              d,e,s=5/v[6],5/v[7],4/v[6]
-              sign=-1 if rev else 1
-              return np.array([[Q(1),Q(0),Q(0)],[-sign*d,sign*d,Q(0)],[s*d,-s*(d+e),s*e]],dtype=object)
-          def inv(a):
-              m=[[v for v in r]+[Q(i==j) for j in range(3)] for i,r in enumerate(a)]
-              for j in range(3):
-                  z=next(k for k in range(j,3) if m[k][j]);m[j],m[z]=m[z],m[j]
-                  den=m[j][j];m[j]=[v/den for v in m[j]]
-                  for k in range(3):
-                      if k!=j:
-                          v=m[k][j];m[k]=[a-v*b for a,b in zip(m[k],m[j])]
-              return np.array([r[3:] for r in m],dtype=object)
-          def bs0(t):
-              v=[Q(l<=0<u) for l,u in zip(t,t[1:])]
-              for p in range(1,6):
-                  v=[(-t[i]*v[i]/(t[i+p]-t[i]) if t[i+p]!=t[i] else Q(0))+ (t[i+p+1]*v[i+1]/(t[i+p+1]-t[i+1]) if t[i+p+1]!=t[i+1] else Q(0)) for i in range(len(v)-1)]
-              return v
-          def plan(kn,X,R,seam,h):
-              nx,ny,nq=[len(v)-1 for v in kn];tx,ty=axis(kn[0],X),axis(kn[1],R);tq=aaxis(kn[2]);nb,nd=nx+5,ny+5
-              Z=np.eye(nb+nd,dtype=int).astype(object);J=ends(tx,False)
-              if h==2:Z[0]=0;Z[2]=-J[2,1]/J[2,2]*Z[1]
-              else:Z[1]=Z[0]
-              u,v=map(q,seam);M=np.array([[1,0,0],[0,u,0],[0,v,u*u]],dtype=object)
-              Z[nb-3:nb]=(inv(ends(tx,True))@M@ends(ty,True)@Z[-3:][::-1])[::-1];Z[nb:nb+3]=0
-              ids=[i for i in range(nb+nd) if any(v!=0 for v in Z[:,i])];Z=Z[:,ids]
-              powers=[(1,1)] if h<2 else [(0,0),(2,0),(2,2)];modes=[m for a,m in powers]
-              E=np.full((nb+nd,len(powers)),Q(0),dtype=object);F=inv(ends(ty,False))
-              for j,(a,m) in enumerate(powers):E[nb:nb+3,j]=F[:,a]/q(R)**a
-              P=np.eye(nq+1,dtype=int)
-              a=-1 if h==1 else 1;b=-1 if h==0 else 1
-              P=np.vstack((a*P[[2,1]],P,b*P[[nq-1,nq-2]]))[:,int(a<0):nq+1-int(b<0)]
-              mark=(np.array(bs0(tq),dtype=object)@P) if h==0 else None
-              assert max(sum(map(abs,row)) for row in Z)<100 and max(sum(map(abs,row)) for row in E)<100
-              return np.array(Z,float),np.array(E,float),P,modes,nb,(tx,ty,tq),mark
-          def tpiece(nodes,j,l,r,scheme):
-              n=len(nodes);I=[[Q(i==k) for k in range(n)] for i in range(n)]
-              def line(x):
-                  u=(x-nodes[j])/(nodes[j+1]-nodes[j]);return [(1-u)*a+u*b for a,b in zip(I[j],I[j+1])]
-              if scheme==0:return [line(l),line(r)]
-              if scheme==1:
-                  a,b=nodes[j],nodes[j+1];h=b-a
-                  def d(i):
-                      v=max(0,i-1);w=min(n-1,i+1);return [(y-x)/(nodes[w]-nodes[v]) for x,y in zip(I[v],I[w])]
-                  d0,d1=d(j),d(j+1)
-                  def hd(x):
-                      u=(x-a)/h
-                      g=[1-3*u*u+2*u**3,h*u*(1-u)**2,3*u*u-2*u**3,h*(u**3-u*u)]
-                      z=[(6*u*u-6*u)/h,1-4*u+3*u*u,(6*u-6*u*u)/h,3*u*u-2*u]
-                      return [[sum(k*v for k,v in zip(co,col)) for col in zip(I[j],d0,I[j+1],d1)] for co in (g,z)]
-                  x,s=hd(l);y,t=hd(r);return [x,[a+(r-l)*b/3 for a,b in zip(x,s)],[a-(r-l)*b/3 for a,b in zip(y,t)],y]
-              k=np.array([int(np.argmin(abs(np.array(nodes,float)-v))) for v in .5*(1-np.cos(np.pi*np.arange(17)/16))]);assert len(set(k))==17
-              allc=[]
-              for i in range(17):
-                  p=[Q((-1)**i,2 if i in (0,16) else 1)]
-                  for o in k:
-                      if o==k[i]:continue
-                      n0=len(p);a,b=l-nodes[o],r-nodes[o]
-                      p=[((n0-j)*a*p[j] if j<n0 else 0)+(j*b*p[j-1] if j else 0) for j in range(n0+1)]
-                      p=[v/n0 for v in p]
-                  allc.append(p)
-              out=[];sign=0
-              for row in zip(*allc):
-                  den=sum(row);assert den and (not sign or (den>0)==(sign>0));sign=den
-                  cc=[Q(0)]*n
-                  for o,v in zip(k,row):cc[o]=v/den
-                  out.append(cc)
-              return out
-          def timewords(t,scheme):
-              nodes=list(map(q,t));kb=list(map(Q,[0]))+[Q(1,16),Q(2,16),Q(3,16),Q(4,16),Q(6,16),Q(8,16),Q(10,16),Q(12,16),Q(13,16),Q(14,16),Q(15,16),Q(1)]
-              result=[]
-              for b,(lo,hi) in enumerate(zip(kb,kb[1:])):
-                  cut=sorted(set([lo,hi]+[u for u in nodes if lo<u<hi]+[lo+(hi-lo)*Q(i,4) for i in (1,2,3)]))
-                  R=[]
-                  for x,y in zip(cut,cut[1:]):
-                      j=min(len(t)-2,max(0,np.searchsorted(nodes,x,side='right')-1))
-                      R.extend(tpiece(nodes,j,x,y,scheme))
-                  assert all(sum(r)==1 for r in R)
-                  v=np.array(R,float);assert np.max(np.sum(abs(v),axis=1))<20
-                  result.append(v)
-              return result
-          RATIONAL_SPLINE_WORDS
-          cat > spline201.py <<'SIGNED_SPLINE_JETS'
-          """Enclose every signed flat material derivative of the nine additional spline movies."""
-          from pathlib import Path
+          cd "$RUNNER_TEMP/data"
+          cat > affine.py <<'AFFINE'
+          """Train three squared ambient stretches using the exact affine dependence of the Gram matrix."""
           import hashlib,json,sys
+          from pathlib import Path
           import numpy as np
-          from flint import arb,ctx
-          from fractions import Fraction as Q
-          from numpy.lib.stride_tricks import sliding_window_view as win
-          import rational201 as R
-          import fixed_local as S
-          import continuous as T
+          from scipy.optimize import linprog
+          import three as T
+          import curved as C
+          import joined as J
           
-          def outward(x,side):
-              return np.nextafter(float(x.lower() if side<0 else x.upper()),-np.inf if side<0 else np.inf)
+          BUDGET=96.0
+          def words(pattern,prefix,key):
+              paths=sorted(Path(prefix).glob(pattern))
+              assert len(paths)==16,(len(paths),pattern)
+              rows=[]
+              for p in paths:
+                  with np.load(p,allow_pickle=False) as f:
+                      rows.extend(zip(f['t'],f[key]))
+              rows.sort(key=lambda r:r[0])
+              ts=np.array([r[0] for r in rows]);b=np.array([r[1] for r in rows])
+              assert np.array_equal(ts,T.frozen_times())
+              return ts,b
           
-          def trigtable(kn,modes,h):
-              e=list(map(R.q,kn));out={}
-              for order in range(3):
-                  y=np.empty((2,len(e)-1,len(modes)))
-                  for j,(a,b) in enumerate(zip(e,e[1:])):
-                      for k,m in enumerate(modes):
-                          angle=(R.qa((a+b)*m/4)+arb(order)/2)*arb.pi()
-                          ctr=angle.sin() if h==1 else angle.cos()
-                          radius=R.qa((b-a)*m/4)*arb.pi()
-                          y[0,j,k]=max(-1.,outward(ctr-radius,-1))*m**order
-                          y[1,j,k]=min(1.,outward(ctr+radius,1))*m**order
-                  out[order]=y
-              return out
+          def form(F):
+              # Each tangent row is measured in the same fixed initial orthonormal frame.
+              assert F.shape[1:]==(2,3)
+              r=T.pack(C.residual(F)*1000.)
+              x=F[:,0,:]; y=F[:,1,:]
+              m=np.stack((x*x,y*y,x*y),axis=0)
+              return r,m
           
-          def dif(V,e,t,degree,axis,isangle):
-              n=V.shape[axis]-1
-              means=[float(Q(degree)/(t[i+degree+1]-t[i+1])) for i in range(n)]
-              k=np.array(means)*(float(2/arb.pi()) if isangle else 1.)
-              f=np.max(k);d=np.diff(V,axis=axis)*(k[None,:] if axis else k[:,None])
-              return d,1.00000001*f*(2*e+1.e-14*np.max(abs(V)))+1.e-260,t[1:-1]
+          def spec(r):
+              return max(float(T.envelope(r).max()),float(T.envelope(-r).max()))
           
-          def extremal(A,d,ax,lo):
-              v=win(A,d,axis=ax)
-              return (np.min if lo else np.max)(v,axis=-1)
+          def solve(r,m):
+              x=np.zeros(3);best=x.copy();upper=spec(r);lower=0.
+              flat=m.reshape(-1,3);rows=[];rhs=[]
+              for iteration in range(48):
+                  v=r+(flat@x).reshape(r.shape)
+                  u=spec(v)
+                  if u<upper:upper=u;best=x.copy()
+                  if upper-lower<=2.e-6:break
+                  for sign in (1.,-1.):
+                      e=sign*v;val=T.envelope(e);ids=np.argpartition(val,-8)[-8:]
+                      for k in ids:
+                          ph=.5*np.arctan2(2*e[2,k],e[0,k]-e[1,k])
+                          a,b=np.cos(ph),np.sin(ph)
+                          d=sign*np.array([a*a,b*b,2*a*b])
+                          rows.append([*(d@m[:,k,:]),-1.])
+                          rhs.append(float(-(d@r[:,k])))
+                  lp=linprog([0.,0.,0.,1.],A_ub=rows,b_ub=rhs,bounds=[(-BUDGET,BUDGET)]*3+[(0.,None)],method='highs',options=dict(primal_feasibility_tolerance=1.e-9,dual_feasibility_tolerance=1.e-9))
+                  if not lp.success:break
+                  lower=max(lower,float(lp.fun));x=lp.x[:3]
+              x=np.rint(best*2**24)/2**24
+              value=spec(r+(flat@x).reshape(r.shape))
+              if value>spec(r):x*=0.;value=spec(r)
+              return x,value,lower
           
-          def native(A,B,er,eb,t,p,m,h,qgrid):
-              axes={};u=A;v=B;e=er;f=eb;tr=t[0]
-              for i in range(3):
-                  if i:
-                      u,e,_=dif(u,e,tr,6-i,0,False)
-                      v,f,tr=dif(v,f,tr,6-i,0,False)
-                  a=u;b=e;tq=t[1]
-                  for j in range(3):
-                      if j:a,b,tq=dif(a,b,tq,6-j,1,True)
-                      key=(i,j);V=[]
-                      av=[];bv=[]
-                      for lo in (True,False):
-                          av.append(extremal(extremal(a,6-j,1,lo),6-i,0,lo))
-                          bv.append(extremal(v,6-i,0,lo))
-                      co=qgrid[j]
-                      for k in range(2):
-                          s=av[k].copy()
-                          for l in range(len(m)):
-                              products=[bv[z][:,l,None]*co[o,None,:,l] for z in range(2) for o in range(2)]
-                              s+=(np.min if k==0 else np.max)(products,axis=0)
-                          # At most three trigonometric additions, one product each, with bounded Fourier frequencies 0,1,2.
-                          pad=b+f*sum(x**j for x in m)+2.e-14*(np.max(abs(av[k]))+12*np.max(abs(v)))+1.e-240
-                          s+=(-1 if k==0 else 1)*pad;V.append(s)
-                      axes[key]=np.array(V)
-              return axes
-          
-          def overlap(a,b):
-              u=np.maximum(a[0],b[0]);v=np.minimum(a[1],b[1])
-              assert np.all(u<=v+1.e-15)
-              return np.array([np.minimum(u,v),np.maximum(u,v)])
-          
-          def scale(a,l,h):
-              vals=[a[i]*v[:,None] for i in range(2) for v in (l,h)]
-              s=np.array([np.min(vals,axis=0),np.max(vals,axis=0)])
-              e=5.e-13*np.max(abs(s),axis=0)+1.e-255
-              return s+np.array([-e,e])
-          
-          def jets(data,side,t):
-              s=lambda a,b:data[a,b]
-              if not side:return np.array([s(1,0),s(0,1),s(2,0),s(1,1),s(0,2)])
-              def pref(row):return np.array([np.minimum.accumulate(row[0],axis=0),np.maximum.accumulate(row[1],axis=0)])
-              def add(a,b):
-                  e=5.e-15*(np.maximum(abs(a[0]),abs(a[1]))+np.maximum(abs(b[0]),abs(b[1])))+1.e-250
-                  return a+b+np.stack((-e,e))
-              qv=pref(s(1,1));xy=.5*pref(s(2,1));yy=add(pref(s(2,0)),.5*pref(s(2,2)))
-              hi=np.array([float(1/x) for x in t[6:-6]])
-              lo=np.array([float(1/x) for x in t[7:-5]])
-              # Zero radius is covered by integrating smooth Cartesian polar jets from the pole.
-              # Use the direct formulas only on the positive-radius knot cells.
-              def D(z,p):return scale(z[:,1:],lo**p,hi**p)
-              qv[:,1:]=overlap(qv[:,1:],D(s(0,1),1))
-              a=D(s(1,1),1);b=D(s(0,1),2)
-              xy[:,1:]=overlap(xy[:,1:],add(a,-b[::-1]))
-              a=D(s(0,2),2);b=D(s(1,0),1)
-              yy[:,1:]=overlap(yy[:,1:],add(a,b))
-              return np.array([s(1,0),qv,s(2,0),xy,yy])
-          
-          def old_ranges(native,old):
-              out=[]
-              for a,b in zip(old,old[1:]):
-                  ix=[j for j,(l,r) in enumerate(zip(native,native[1:])) if not (r<a or b<l)]
-                  assert ix;out.append((ix[0],ix[-1]+1))
-              return out
-          
-          def remap(B,rr,qq):
-              # B has [jet,side,radial,angle] on the nonuniform spline breaks.
-              a=np.stack([np.stack([B[:,0,l:r].min(axis=1),B[:,1,l:r].max(axis=1)],axis=1) for l,r in rr],axis=2)
-              return np.stack([np.stack([a[:,0,:,l:r].min(axis=-1),a[:,1,:,l:r].max(axis=-1)],axis=1) for l,r in qq],axis=3)
-          
-          def run(section):
-              ctx.prec=200
-              lev=section//6;method=section//2%3;side=section%2
-              shape,kn,ts,Z,sha=T.states(lev);plans=[R.plan(kn,S.X,S.geom.R,S.seam,h) for h in range(3)]
-              mark=plans[0][-1];pivot=int(np.argmax(np.abs(np.array(mark,float))))
-              markid=[(j,v) for j,v in enumerate(mark) if v]
-              for z in Z:
-                  p=R.q(z[pivot])-sum(v*R.q(z[j]) for j,v in markid)/mark[pivot]
-                  z[pivot]=float(p)
-              # Sole rounding in the constrained control data is the exact rational replacement of the pivot.
-              peak=max(float(np.max(abs(Z))),1.e-240);base_error=2.e-16*peak
-              rr=old_ranges([R.q(v)*R.q(S.geom.R if side else S.X) for v in kn[side]],list(map(R.q,S.yk if side else S.xk)))
-              qq=old_ranges([R.qa(R.q(v))*arb.pi()/2 for v in kn[2]],[(arb(j)/12).atan()*2 for j in range(13)])
-              table=R.timewords(ts,method);N=len(rr)
-              results=np.empty((2,12,N,12,5,3));offset=0
-              for h,(Zp,E,P,m,nb,axes,mark) in enumerate(plans):
-                  n=Zp.shape[1]*P.shape[1]+len(m);core=Z[:,offset:offset+n];offset+=n
-                  cut=slice(nb,None) if side else slice(0,nb)
-                  v=Zp[cut];em=E[cut];rx=axes[side];tq=axes[2];trig=trigtable(kn[2],m,h)
-                  for j,W in enumerate(table):
-                      co=W@core;mass=max(float(np.sum(abs(W),axis=1).max()),1.)
-                      err=mass*(base_error+1.e-14*peak)+1.e-250
-                      cov=None
-                      for c in co:
-                          A=(v@c[:-len(m)].reshape(v.shape[1],P.shape[1]))@P.T;B=em*c[-len(m):]
-                          e=110*err+3.e-12*max(np.max(abs(c)),1.e-240)
-                          cs=native(A,B,e,e,(rx,tq),None,m,h,trig);g=jets(cs,side,rx)
-                          if cov is None:cov=g
-                          else:
-                              cov[:,0]=np.minimum(cov[:,0],g[:,0]);cov[:,1]=np.maximum(cov[:,1],g[:,1])
-                      u=remap(cov,rr,qq).transpose(1,2,3,0)
-                      reserves=5.e-13*np.max(abs(u),axis=0)+1.e-235
-                      results[:,j,:,:,:,h]=u+np.stack((-reserves,reserves))
-                      print('SPLINE_QUARTER',section,h,j,float(np.max(abs(u))),flush=True)
-              assert offset==Z.shape[1] and np.all(np.isfinite(results)) and np.all(results[0]<=results[1])
-              stem='spline-level-%d-word-%d-chart-%d'%(lev,method,side)
-              np.savez_compressed(stem+'.npz',bounds=results)
-              peak=np.max(abs(results),axis=(0,1,2,3))
-              print('SPLINE_WORD',section,lev,method,side,peak.tolist(),float(np.linalg.norm(peak[:2])),float(np.max(peak[2:])),flush=True)
-              Path(stem+'.json').write_text(json.dumps(dict(input_sha=sha,maximum=peak.tolist(),word=method,radial_cells=N,pivot=pivot,output_sha=hashlib.sha256(Path(stem+'.npz').read_bytes()).hexdigest()),allow_nan=False))
-          if __name__=='__main__':run(int(sys.argv[1]))
-          SIGNED_SPLINE_JETS
-          python -m py_compile rational201.py spline201.py
-          sha256sum rational201.py spline201.py
+          def run(stage,section):
+              t0,W=words('simplex-*.npz','nodes','x')
+              fit=stage=='fit'
+              if not fit:
+                  tt,S=words('aff-*.npz','stretch','b')
+              ts=T.frozen_times() if fit else np.unique(np.r_[T.frozen_times(),(np.arange(1024)+.419)/1024.,.5*(1.-np.cos(np.pi*np.arange(129)/128))])
+              L,curve,L4,path=T.geometry()
+              coords=J.coords(207,145,157,.341) if fit else J.coords(265,181,191,.707)
+              A,OA,DA=J.grid(coords,L,L4);rec=[];saved=[];times=[]
+              for i,t in enumerate(ts):
+                  if i%16!=section:continue
+                  w=np.array([np.interp(t,t0,k) for k in W.T])
+                  co=[p(t) for p in path]
+                  d=np.array([DA.real(v) for v in co])
+                  f=OA.baseline(t)+OA.real(curve(t))+np.einsum('i,i...->...',w,d,optimize=True)
+                  F=C.tangent(A,f);r,m=form(F)
+                  if fit:
+                      b,val,lo=solve(r,m) if t else (np.zeros(3),spec(r),0.)
+                      saved.append(b);times.append(t)
+                  else:
+                      b=np.array([np.interp(t,tt,k) for k in S.T])
+                      val=spec(r+np.einsum('ixa,a->ix',m,b,optimize=True));lo=0.
+                  assert np.max(abs(b))<=BUDGET and (t or not np.any(b))
+                  val_direct=1000.*C.size(C.residual(F*np.sqrt(1.+1.e-9*b)))
+                  assert abs(val-val_direct)<4.e-6
+                  rec.append([int(i),float(t),spec(r),float(val),float(val_direct),float(lo),*b.tolist()])
+              p=Path('aff-%s-%02d.json'%(stage,section))
+              p.write_text(json.dumps(rec,allow_nan=False))
+              if fit:np.savez_compressed('aff-%02d.npz'%section,t=times,b=saved)
+              a=np.array(rec)
+              print('STRETCH_SECTION',stage,section,len(rec),*[float(a[:,k].max()) for k in [2,3,4]],hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(sys.argv[1],int(sys.argv[2]))
+          AFFINE
+          python -m py_compile affine.py
+          sha256sum affine.py
       - uses: actions/upload-artifact@v4
         with:
-          name: spline-signed-common
-          path: |
-            ${{ runner.temp }}/science/coupled-state.npz
-            ${{ runner.temp }}/science/*.py
-            ${{ runner.temp }}/science/mother/coupled-state.npz
-            ${{ runner.temp }}/science/fine/coupled-state.npz
-            ${{ runner.temp }}/science/spaces/geometry-spaces.npz
-            ${{ runner.temp }}/science/fourspace/fourth-basis.npz
-            ${{ runner.temp }}/science/snap/adaptive*.npz
-  science:
+          name: stretch-source
+          path: ${{ runner.temp }}/data/
+  fit:
     needs: prepare
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 100
     strategy:
       fail-fast: false
       matrix:
-        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]
+        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -325,7 +222,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=5ce73dc421164969411c7d2392fa3d1cd22f344f
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -336,19 +233,103 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: spline-signed-common
+          name: stretch-source
           path: ${{ runner.temp }}/data
-      - name: Certify one chart and time word of the nonuniform spline space
+      - name: Evaluate the same physically stretched orbit
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
           export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
-          python -u spline201.py ${{ matrix.part }}
-          sha256sum rational201.py spline201.py spline-level-*.npz spline-level-*.json
+          python -u affine.py fit ${{ matrix.part }}
       - uses: actions/upload-artifact@v4
         with:
-          name: registered-spline-jets-${{ matrix.part }}
+          name: stretch-fit-${{ matrix.part }}
           path: |
-            ${{ runner.temp }}/data/spline-level-*.npz
-            ${{ runner.temp }}/data/spline-level-*.json
+            ${{ runner.temp }}/data/aff-fit-*.json
+            ${{ runner.temp }}/data/aff-*.npz
+  audit:
+    needs: fit
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: stretch-source
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: stretch-fit-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/data/stretch
+      - name: Evaluate the same physically stretched orbit
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
+          python -u affine.py audit ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stretch-audit-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/data/aff-audit-*.json
+  summary:
+    needs: audit
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: stretch-audit-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/data
+      - name: Compare both maps on the common independent materials and phases
+        run: |
+          cd "$RUNNER_TEMP/data"
+          python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          paths=sorted(Path('.').glob('aff-audit-*.json'))
+          assert len(paths)==16
+          rows=sorted(r for p in paths for r in json.loads(p.read_text()))
+          assert all(i==r[0] for i,r in enumerate(rows))
+          assert rows[0][1]==0 and rows[-1][1]==1 and all(a[1]<b[1] for a,b in zip(rows,rows[1:]))
+          for j in (2,3,4):
+              v=max(rows,key=lambda r:r[j])
+              print('GLOBAL_PEAK',j,v)
+          print('AT_CERTIFIED_CONTACT_PHASE',[r for r in rows if r[1]==5/256])
+          print('OUTPUT_DIGEST',len(rows),hashlib.sha256(b''.join(p.read_bytes() for p in paths)).hexdigest())
+          PY
