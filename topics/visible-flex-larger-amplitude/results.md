@@ -233,3 +233,5 @@
 - [R2044](results/R2044-developing-the-fixed-repaired-Dirichlet-disks-in-physical-space.md) With the seven repaired Dirichlet traces held fixed, the refined cap equations peak at 1.21e−5 to 3.53e−5 and direct 96-panel physical Gram readbacks at 14.7 to 30.6 ppm. The measured capacity ratios remain below .976.
 
 - [R2249](results/R2249-a-uniform-spatial-C2-neighborhood-with-the-full-fine-sphere-tube.md) gives explicit uniform spatial derivative budgets preserving the fine sphere's .3308 normal tube throughout any such perturbation.
+
+- [R2048](results/R2048-the-physical-clamped-annulus-localizes-strain-and-curvature-next-to-the-inner-collar.md) Cartesian annuli clamped to both physical second jets match the seams closely. Their seven interior Gram peaks of 5.72–6.27% and curvature peaks of 23.1–26.8 localize at x=1.72351.
