@@ -60,6 +60,8 @@
 
 [三轴真实坐标改形](<results/R940-three-monotone-spatial-profiles-lower-two-fixed-tensor-errors-on-the-genuinely-changed-quarter-torus.md>)的1/4、1/16均过有限焦和两号接触，需各自证明整管并继续同一静靶。较小者的标记周期比仍约1.10979。
 
+行134旧有向积分使用了P作世界映射，>.00313670和>.05078434对应P²辅助物；真母的有向积分需用Cholesky(P)，后续以[更正的输入和界](results/R940-the-affinity-of-intrinsic-and-canonical-flat-area-is-an-unmarked-quantitative-obstruction-for-every-torus-movie.md)为准。
+
 ## 共同完成门
 
 任一路都必须在同一对象上取得完整共同g、全时厚度、同一时刻的材料幅与像改变。随后固定g/参数/材料钟/时段，做独立空间和时间精化并控制全部未采点，连续两号法球余量与覆盖误全部付清。最后实际网格与复现文件按README验收。预算、环境故障或某分支失败都不是停点，保留回执并改输入继续。

@@ -46,8 +46,21 @@ def fit_potential(basis,T):
 
 def coeffs(m,z,t):
     b=transfer.interpolate(t,m['knots'],m['centers'],int(m['denominator']))
-    a=transfer.interpolate(t,z['knots'],transfer.matrix(z),16*int(z['denominator']))
-    return b,a
+    p=transfer.interpolate(t,z['knots'],transfer.matrix(z),16*int(z['denominator']))
+    P=np.array([[transfer.arbq(x) for x in row] for row in p],object)
+    L=first.affine.directed_cholesky(P)
+    if not all(L[i,i]>0 for i in range(3)) or not all((L@L.T-P)[i,j].contains(0) for i,j in np.ndindex(3,3)):
+        raise ArithmeticError('directed Cholesky factor must reproduce the actual world Gram')
+    # World points and tangent rows are right-multiplied by L. The C++ map acts on columns.
+    column=L.T
+    enclosure=[]
+    for x in column.flat:
+        low=np.nextafter(float(x.lower()),-np.inf);hi=np.nextafter(float(x.upper()),np.inf)
+        if not (arb(low)<=x.lower() and arb(hi)>=x.upper()):raise ArithmeticError('rounded Cholesky enclosure')
+        enclosure.append([low,hi])
+    approx=np.linalg.cholesky(p.astype(float))
+    if np.max(abs(np.array(column,float).T-approx))>3.e-14:raise ArithmeticError('inconsistent true right factor')
+    return b,approx,enclosure
 
 
 def theorem_window(e):
@@ -88,18 +101,18 @@ def main():
     with np.load(p/CTRL) as z:
         if str(z['source'])!=DIGEST or str(z['target'])!=view['reference_sha']:raise ArithmeticError('different affine or target')
         for i in [0,164,315,327,332]:
-            b,a=coeffs(model.g['maps'],z,ts[i]);raw=basis.jets(K[i]/DEN)
-            t=(rational_jets(raw[:,:3],b.astype(float))[:,1:3]@a.astype(float).T).reshape(*SH,2,3)
+            b,L,ai=coeffs(model.g['maps'],z,ts[i]);raw=basis.jets(K[i]/DEN)
+            t=(rational_jets(raw[:,:3],b.astype(float))[:,1:3]@L).reshape(*SH,2,3)
             u,rough[i]=fit_potential(basis,t)
-            all_states[i]=(K[i],u,[interval(x) for x in [*b,*a.flat]])
-    ks=list(dict.fromkeys([min(rough,key=rough.get),max(rough,key=rough.get),0,315,164,332]))[:3]
+            all_states[i]=(K[i],u,[interval(x) for x in b]+ai)
+    ks=[0,315,332]
     print('changed-world unmarked invariant at five genuine stations',rough,'selected',ks,flush=True)
     # Each scalar area normalization cancels from the normalized invariant 
     # and from the conformally invariant Dirichlet matrix.
     (o/'world-time-spline-sites.bin').write_bytes(np.stack([all_states[k][0]/DEN for k in ks]).astype('<f8').tobytes())
     (o/'registered-chart-spline-sites.bin').write_bytes(np.stack([all_states[k][1] for k in ks]).astype('<f8').tobytes())
     Path('affinity-world-parameters.bin').write_bytes(np.array([all_states[k][2] for k in ks],dtype='<f8').tobytes())
-    S=dict(finished=False,source=DIGEST,selected_affine=134,rough=rough,stations=ks,measurements={},
+    S=dict(finished=False,source=DIGEST,selected_affine=134,physical_map='right Cholesky(P)',rough=rough,stations=ks,measurements={},
            transferred_bound=old['area_normalized_affine']['best'],comparisons=[])
     save=lambda:(o/OUT).write_text(json.dumps(S,default=float))
     save();cells.build(SH);done={}
