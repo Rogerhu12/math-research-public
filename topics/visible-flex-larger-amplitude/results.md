@@ -179,3 +179,5 @@
 - [R1926](results/R1926-rigidity-of-planar-orbits-even-in-moving-planes.md) removes the circular boundary hypothesis of R1057 and classifies planar clock bands. For a single noncircular geodesic oval with nonzero Gaussian curvature it gives the strictly positive cubic coefficient of the best-plane error of nearby orbits at C² regularity.
 
 - [R1885](results/R1885-four-wide-meridian-strips-meet-at-each-pole-and-reach-the-reversing-four-turn-belt.md) A shorter belt reversing through equal inclinations carries four exact positive-width isometric bridges at each end. Their common half-length is 6.10 and the initial assembled diameter is below 9.93. Eight intervening faces need filling and the whole normal tube remains to be checked.
+
+- [R1935](results/R1935-frozen-shoulder-direction-and-radius-on-two-physical-grids.md) Derives the two-dimensional eigenvalue reconstruction and reports both complete frozen-belt whole-shoulder fits. True boundary two-jets agree and both final metric and reach checks fail.
