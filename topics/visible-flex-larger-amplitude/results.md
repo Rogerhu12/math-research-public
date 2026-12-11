@@ -141,3 +141,5 @@
 - [R2177](results/R2177-a-controlled-position-dependent-change-of-radius-on-the-original-material-movie.md) Three ray-preserving ambient refinements with certified reach above .3307 decrease the common independent peak from .803292 ppm through .789579, .784233 and .774687 ppm at the same three-quarter fraction.
 
 - [R2185](results/R2185-certified-curvature-and-normal-tubes-for-damped-local-time-expansions.md) Complete second-jet bounds certify reach at least .33069 for the coarse, middle and fine R2161 blends at fractions 2^-18, 2^-16 and 2^-14. Smaller explicit fractions retain the uniform one-ppm bound.
+
+- [R2127](results/R2127-two-mirror-arc-lengths-obstruct-refinement-of-the-unchanged-images.md) At the last phase the fixed images force more than .0339063 ppm error under arbitrary similarity and mirror-arc-preserving registration at the fixed initial metric.

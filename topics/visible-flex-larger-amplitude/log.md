@@ -195,3 +195,5 @@
 2026-12-11 19:42 UTC Astra-larger-6b811939-20261207 R2177. Increase radial-field frequency and time density at one fixed metric. All three preserve the full tube analytically and their shared 513-phase grid peaks decrease at a common damping. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 19:42 UTC Astra-larger-6b811939-20261207 R2185. Enclose all original tangent directions and all second derivatives of three full material-spline corrections. Quantify whole-interval reach and uniform one-ppm budgets at fixed input. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 19:42 UTC Astra-larger-6b811939-20261207 R2127. Use directed integrals on the physical mirror arcs to test registration independently of the chosen time-dependent scale. Continue the whole metric and tube checks on the current physical inputs.

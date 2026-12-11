@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 3cd4f93d3a614865af52b0c176b0a588ea9fd96d
+Latest README comparison: 2abc7d7bd673df37135e20844eef6fa18c64fd24
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/010a1ef5e738c66ab426d7301e5febbfd595e513/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -39,3 +39,5 @@ Latest README comparison: 3cd4f93d3a614865af52b0c176b0a588ea9fd96d
 [R2177](results/R2177-a-controlled-position-dependent-change-of-radius-on-the-original-material-movie.md) Three ray-preserving ambient refinements with certified reach above .3307 decrease the common independent peak from .803292 ppm through .789579, .784233 and .774687 ppm at the same three-quarter fraction.
 
 [R2185](results/R2185-certified-curvature-and-normal-tubes-for-damped-local-time-expansions.md) Complete second-jet bounds certify reach at least .33069 for the coarse, middle and fine R2161 blends at fractions 2^-18, 2^-16 and 2^-14. Smaller explicit fractions retain the uniform one-ppm bound.
+
+[R2127](results/R2127-two-mirror-arc-lengths-obstruct-refinement-of-the-unchanged-images.md) At the last phase the fixed images force more than .0339063 ppm error under arbitrary similarity and mirror-arc-preserving registration at the fixed initial metric.
