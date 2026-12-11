@@ -114,7 +114,7 @@
       ]
     }
   ],
-  "continuation": "Use the frozen central metric of the 68-step material family. Interpolate actual XYZ positions at fine control times instead of spline coefficients, then examine the exact quadratic time lower controls, both focal signs and the complete cylinder test before ball verification.",
+  "continuation": "Use the frozen central metric of the 68-step material family. Interpolate actual XYZ positions at fine control times instead of spline coefficients, then examine the exact quadratic time lower controls, both focal signs and the complete cylinder test before ball verification. If the repository installation is throttled, restore the saved physical coefficients with increasing delays.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
