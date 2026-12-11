@@ -8,7 +8,7 @@ from harmonic_world import grid
 from density_mob import data
 import fit_active_tensor_directions_of_the_returned_trivariate_quartic as prev
 import fit_true_interior_volume_preserving_material_and_physical_world_cubic_together as third
-from periodic_material_end_masks import traces,warp
+from periodic_material_end_masks import traces,CurvedCircles
 from bound_preceding_joint_quartic import ID,ZIP
 
 parent=prev.parent;volume=parent.volume
@@ -37,7 +37,7 @@ def restore(p):
 
 class Body:
     def __init__(self,s,b,args,ref,sh):
-        old,report,choice,w,m,knots=args
+        old,report,choice,w,m,knots,self.curves=args
         self.previous=third.Body(s,b,old,ref,sh)
         self.base=self.previous.base;self.t=s.t;self.mk=old[-1]
         self.w=parent.mix(s.t,knots,w)/DEN
@@ -61,27 +61,34 @@ def simultaneous(A,q,L,t,smooth,pen,which,audit=None):
     X=A.physical(q);T=np.linalg.solve(L,X[:,1:3]);eig,vec=np.linalg.eigh(T@T.swapaxes(1,2))
     e=np.max(abs(eig-1),axis=1);ww=np.sqrt((.015+(e/max(.001,e.max()))**7)/len(q))
     F=X.copy();F[:,1:3]=T;B=volume.Trace(F).rows[1:3]
-    copies=[];dt=2**-17
+    copies=[];slopes=[];dt=2**-17
     for a in range(2):
         off=dt*np.eye(2)[a];slope=(A.physical((q+off)%1)[:,1:3]-A.physical((q-off)%1)[:,1:3])/(2*dt)
+        slopes.append(slope)
         V,dV=traces(q[:,1-a],A.mk.q[:,1-a],t);Q=slope[:,:,:,None]*V[:,None,None,:]
         Q[:,1-a]+=X[:,1+a,:,None]*dV[:,None,:]
         copies.append(np.einsum('pij,pjak->piak',np.linalg.inv(L),Q))
+    f,fp,fpp=A.curves.curve(q[:,0]);V,dV=traces(q[:,1]+f,A.curves.fixed,t)
+    Q=(slopes[0]-fp[:,None,None]*slopes[1])[:,:,:,None]*V[:,None,None,:]
+    E=X[:,1]-fp[:,None]*X[:,2]
+    Q[:,0]+=E[:,:,None]*(fp[:,None]*dV)[:,None,:]-(X[:,2]*fpp[:,None])[:,:,None]*V[:,None,:]
+    Q[:,1]+=E[:,:,None]*dV[:,None,:]
+    copies.append(np.einsum('pij,pjak->piak',np.linalg.inv(L),Q))
     Q=np.concatenate(copies,axis=-1)
     ops=[];rhs=[];qmode=which!=0 and t!=0.;xmode=which!=1 and t!=0.
     if audit is not None and qmode:
-        z=.003*np.cos(.613*np.arange(2*n)).reshape(2,n)
+        z=.003*np.cos(.613*np.arange(3*n)).reshape(3,n)
         ii=np.arange(0,len(q),max(1,len(q)//41));h=2**-15
         pred=np.einsum('piak,k->pia',Q[ii],z.ravel())
         trial=[]
         for sign in (-1,1):
-            xy,J=warp(q[ii],sign*h*z,t,A.mk.q)
+            xy,J=A.curves.warp(q[ii],sign*h*z,t,A.mk.q)
             trial.append(np.linalg.solve(L[ii],J@A.physical(xy)[:,1:3]))
         fd=(trial[1]-trial[0])/(2*h)
         err=float(np.max(np.abs(fd-pred)/(1+np.abs(fd))))
         audit.append([float(t),err])
         if err>2e-4:raise ArithmeticError(('registered material derivative of the second cubic world',err))
-    if not (qmode or xmode):return np.zeros((N,N,N,3),np.int64),np.zeros((2,n),np.int64)
+    if not (qmode or xmode):return np.zeros((N,N,N,3),np.int64),np.zeros((3,n),np.int64)
     for v in (vec[:,:,0],vec[:,:,1],vec.sum(axis=-1)/np.sqrt(2)):
         u=np.einsum('pi,pia->pa',v,T);chunks=[]
         if xmode:
@@ -93,24 +100,25 @@ def simultaneous(A,q,L,t,smooth,pen,which,audit=None):
     A0=vstack(ops).tocsr();reg=[]
     if xmode:
         K=kron(eye(3),pen,format='csr')*np.sqrt(smooth)
-        reg.append(hstack((K,csr_matrix((K.shape[0],2*n)))).tocsr() if qmode else K)
+        reg.append(hstack((K,csr_matrix((K.shape[0],3*n)))).tocsr() if qmode else K)
     if qmode:
         freq=np.r_[1.,np.arange(1,order+1)**2,np.arange(1,order+1)**2]
-        K=diags(.018*np.tile(freq,2))
-        reg.append(hstack((csr_matrix((2*n,3*N**3)),K)).tocsr() if xmode else K)
+        K=diags(.018*np.tile(freq,3))
+        reg.append(hstack((csr_matrix((3*n,3*N**3)),K)).tocsr() if xmode else K)
     allA=vstack([A0,*reg]).tocsr();y=np.r_[np.concatenate(rhs),np.zeros(allA.shape[0]-A0.shape[0])]
     sol=lsmr(allA,y,damp=.0028,atol=2e-7,btol=2e-7,maxiter=190)[0]
     wc=volume.cap(sol[:3*N**3].reshape(3,-1).T,t) if xmode else np.zeros((N,N,N,3),np.int64)
-    mc=np.zeros((2,n),np.int64)
+    mc=np.zeros((3,n),np.int64)
     if qmode:
-        val=sol[-2*n:].reshape(2,n)
+        val=sol[-3*n:].reshape(3,n)
         limit=.055*min(1.,12*t)
         mc=np.rint(DEN*val*min(1.,limit/max(1e-15,abs(val).sum(axis=1).max()))).astype(np.int64)
     return wc,mc
 
 def run():
     p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
-    args=restore(p);old,report,sel,_,_,last_kn=args;v,_,_,kn,_,ct,_,mk=old;ep=report['proof'][sel]
+    raw_args=restore(p);old,report,sel,_,_,last_kn=raw_args;v,_,_,kn,_,ct,_,mk=old
+    curves=CurvedCircles(mk.q);args=(*raw_args,curves);ep=report['proof'][sel]
     T,C,controls,fam,*_=v[0];nodes=np.unique(np.r_[T,kn,ct,last_kn]);q=np.vstack((grid(35,39,.207).reshape(-1,2),
         grid(27,31,.779).reshape(-1,2),mk.q))
     dims=(53,59);qv=np.vstack((grid(65,71,.415).reshape(-1,2),grid(33,37,.197).reshape(-1,2),
@@ -175,7 +183,7 @@ def run():
     if np.any(wc[:,0]) or np.any(mc[:,0]):raise ArithmeticError('initial reference must remain fixed')
     mark_error=0.
     for m in mc[:,-1]:
-        anchored,J=warp(mk.q,m/DEN,1.,mk.q)
+        anchored,J=curves.warp(mk.q,m/DEN,1.,mk.q)
         err=np.max(abs((anchored-mk.q+.5)%1-.5))
         mark_error=max(mark_error,float(err),float(np.max(abs(J-np.eye(2)))))
     if mark_error>2e-11:raise ArithmeticError(('terminal signed points and their differential',mark_error))
@@ -184,14 +192,14 @@ def run():
     cm=[np.zeros_like(mc[0]) if k<0 else np.rint(mc[k]*n/16).astype(np.int64) for k,n in choices]
     proof=[volume.bound(c,ep) for c in cp];valid=[i for i,r in enumerate(proof) if r is not None and r['valid']]
     np.savez_compressed(o/PAR,world=wc,materials=mc,knots=nodes,denominator=DEN,source=ID)
-    S=dict(finished=False,source=ID,source_zip=ZIP,parent_choice=sel,fixed_initial=True,material_endpoint_marks_fixed=True,terminal_mark_error=mark_error,
+    S=dict(finished=False,source=ID,source_zip=ZIP,parent_choice=sel,fixed_initial=True,material_endpoint_marks_fixed=True,terminal_mark_error=mark_error,curved_anchor_width=curves.h,curved_anchor_separation=curves.step,
            added_physical_time_knots=new,active_material_sites=act.tolist(),previous_grid_price=inherited.tolist(),
            programs=['physical','material','joint'],directional_checks=audit,choices=choices,proof=proof,selected=None)
     save=lambda:(o/OUT).write_text(json.dumps(S));save()
     peaks=np.zeros((len(cp),2,2));peaks[0]=baseprice;live=set(valid)-{0}
     def ev(j,t,body,ix):
         wc0=parent.mix(t,nodes,cp[j])/DEN;cc=parent.mix(t,nodes,cm[j])/DEN
-        x,J=warp(qv[ix],cc,t,mk.q) if np.any(cc) else (qv[ix],None)
+        x,J=curves.warp(qv[ix],cc,t,mk.q) if np.any(cc) else (qv[ix],None)
         Z=body.physical(x)
         if np.any(wc0):Z=volume.Trace(Z).add(Z,wc0)
         W=Z[:,1:3] if J is None else J@Z[:,1:3]
