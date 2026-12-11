@@ -283,3 +283,5 @@
 - [R2170](results/R2170-an-unconstrained-waist-marker-on-the-same-four-physical-sections.md) Releasing the waist coordinate changes the held spectral maxima by less than 4.2e-14 in all eight fits at four clocks and two resolutions.
 
 - [R2183](results/R2183-affine-initial-forms-on-seven-fifth-level-material-sections.md) The held seven-section fifth-level peak changes from 1.570326 to 1.568879 ppb with a fitted common affine initial form. Exact rational lower bounds here apply to the binary tangent readings.
+
+- [R2072](results/R2072-the-complete-prescribed-repaired-cap-movie-on-the-balanced-initial-metric.md) proves an exact embedded cap on the full balanced disk throughout the complete physical time interval, including all seven repaired Dirichlet heights and the times between them. Both original endpoints and the original fixed metric are retained.
