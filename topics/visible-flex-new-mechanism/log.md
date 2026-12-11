@@ -126,3 +126,5 @@
 - A [保轴两喷真变形](results/R940-two-scalar-controls-preserve-the-axis-jets-and-force-distinct-images-of-every-radial-completion.md) 两标量守转角、轴距，可改实腰且共同g全正宽，四轴标两喷全固定。任同径向球闭补保腰，曲率频率迫异像，双签.65仍保。
 
 - A 在 .github/workflows/ 增加 actual-unreserved-oval-and-whole-bodies.yml，用于在全角域释放旧圆座两组空间模并同时解两盖。
+
+- A 在 .github/workflows/ 增加 actual-oval-with-one-clock-and-two-unfitted-times.yml，用于同一钟与周长上联解三个真实动卵圆面并查两插值相位。
