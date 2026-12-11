@@ -184,3 +184,11 @@ The middle section accepted 12 steps and the last section accepted 10. Their fin
 The radius supplied by the sampled signed focal and positive-star criteria over this movie was .72660131. The initial diameter requires .79293904. Both optimized working sections separately exceeded .82308. This difference requires checking the intermediate shapes and the independently located geometric contacts. The new physical shape change was .03316 and .08587 in coefficient norm at the two sections. Its finite geometry requires its own validation.
 
 The reproducible next input is `changed-complete-registered-three-integral-movie.npz` in run 48761037802, artifact 16510483514, ZIP SHA-256 `1d0461918c0786385423cd9868bc78a33a8be60bae0dfc24d8bc619f5bbc1792`.
+
+## Every section changes at its own signed focal and support contacts
+
+A common parallel displacement of .03 and 192 accepted physical shape and material-map steps changed the preceding three-integral movie. Each of its 16 moving sections used the derivatives of both signed focal inequalities and of the center support on the actual spherical normals, retaining the independently located physical contacts.
+
+At 33 times including interstitial times, on 2,562 directions, the three measured budgets were .77947547 for positive focal curvature, .92322115 for negative focal curvature and .99519199 for the center support. The new initial diameter 7.98939035 requires .79893904. The smallest positive focal radius occurred at time 23/32. The two signed marked values 2.40650155 and 3.31669398 exceeded 2.39681711. The terminal diameter was 7.71011343. The generalized metric eigenvalues spanned [.17378255,5.62482289], and the integrated positive Gauss mass residual was below 1.71e−11 on the stated rule. These are finite measurements of the changed family.
+
+The newly measured imbalance allows another common parallel displacement, adding to the first and third budgets and subtracting from the second. Such a change also alters the marked motion and adds twice the displacement to the initial diameter. The source member `complete-three-integral-contact-corrected-spherical-motion.npz` and the 17 independent material-map corrections are in run 48761898094, artifact 16511705355, ZIP SHA-256 `d752eed45fc44d6cb89f8c891364c83f0b47aa60eab28a5b7f4947c4172a325a`.
