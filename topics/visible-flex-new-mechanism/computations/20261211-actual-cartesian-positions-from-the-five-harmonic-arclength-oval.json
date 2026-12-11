@@ -237,5 +237,6 @@
       "order": 12,
       "depth": 8
     }
-  ]
+  ],
+  "arithmetic": "Use multiplication by the enclosed scalar inverse when rescaling a polynomial."
 }
