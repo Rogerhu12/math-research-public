@@ -1,4 +1,4 @@
-name: Enclose the complete-finite-Fourier physical incoming data for two selected fields
+name: Refine the signed shoulder supports and certify the two cap-independent incoming loads
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,6 +12,11 @@ jobs:
       fail-fast: false
       matrix:
         part: [30, 32]
+        region: [-1, 0, 1, 2, 3]
+        family: [mixed, independent]
+        exclude:
+          - family: mixed
+            region: -1
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -19,6 +24,8 @@ jobs:
       PHYSICAL_SHA: 7c1a6e89ea71e968785f77f6037b421e261f02ac978c691e7471488c80d1e390
       WORD: '0'
       SECTION: ${{ matrix.part }}
+      REGION: ${{ matrix.region }}
+      FAMILY: ${{ matrix.family }}
       PART: waist
       LAST_READ: 25312e49c69b02c046c18b6d880963ce55140d6f
       OPENBLAS_NUM_THREADS: '1'
@@ -142,7 +149,115 @@ jobs:
               Path('directed-rim.json').write_text(json.dumps(report))
           if __name__=='__main__':main()
           RIM
-          cat > strict_flux.py <<'WAIST'
+          cat > strict_flux.py <<'WEAK'
+          """Directed arclength integral of the selected physical cap traction with an exact conormal interval."""
+          import json,os
+          from pathlib import Path
+          from fractions import Fraction
+          from directed_rim import A,g,b,one,zero,sq,dot,minus,times,exact
+          
+          def radial_edge(raw,degree,modes):
+              coefficients=[Fraction.from_float(float.fromhex(v)) for v in raw]
+              sec=[];j=0
+              for m in range(modes+1):
+                  for p in range(2 if m else 1):
+                      ar=coefficients[j:j+degree+1];j+=degree+1
+                      assert len(ar)==degree+1
+                      sec.append((m,p,ar[0],m*ar[0]-2*sum(ar[1:])))
+              assert j==len(coefficients)
+              def conv(v):return A(v.numerator)/A(v.denominator)
+              return [(m,p,conv(h),conv(hr)) for m,p,h,hr in sec]
+          
+          def main():
+              index=int(os.environ['SECTION'])
+              row=next(r for r in json.loads(Path('flux-coefficients.json').read_text()) if r['index']==index)
+              field=next(r for r in json.loads(Path('signed-descent-fields.json').read_text()) if r['index']==index and r['training']==[49,288])
+              assert row['time']==field['time']
+              t=exact(row['time']);scale=(one-A(6)/25*t*(one-t)).sqrt();delta=exact(row['delta'])
+              C=radial_edge(row['centre'],row['degree'],row['modes'])
+              R=radial_edge(row['response'],row['degree'],row['modes'])
+              assert all(v[2]==0 for v in R)
+              weight=[exact(s) for s in field['coeff']]
+              # At x=16/5 all four radial Legendre factors have value one.
+              W={};j=0
+              for degree in range(4):
+                  for m in range(7):
+                      for phase in range(2 if m else 1):
+                          for axis in (0,1):
+                              key=m,phase,axis;W[key]=W.get(key,zero)+weight[j];j+=1
+              assert j==len(weight)
+              dx=one/640;state=(one,zero,zero)
+              for i in range(2048):state,_=g.march(*state,i*dx,dx)
+              data=b.field_at(state,A(16)/5);rx_over_R=-state[1]/state[0]
+              def box(q,lam=None):
+                  h=b.harmonics(q)
+                  U,U1=b.point(data,h,1,0);V,V1=b.point(data,h,0,1)
+                  UV,_=b.point(data,h,1,1);VV,VV1=b.point(data,h,0,2)
+                  speed=b.length(V);T=times(1/speed,V);F=dot(U,V);G=sq(speed)
+                  nraw=minus(U,times(dot(U,T),T));nlen=b.length(nraw);n=times(1/nlen,nraw)
+                  kg=dot(VV,n)/G;dqv=dot(T,VV);dF=dot(UV,V)+dot(U,VV)
+                  zq=(V[2]+t*(V1[2]-V[2]))/scale
+                  zqq=(VV[2]+t*(VV1[2]-VV[2]))/scale
+                  zx=(U[2]+t*(U1[2]-U[2]))/scale;wr=zero
+                  trig=[(one,zero)]+[((k*q).cos(),(k*q).sin()) for k in range(1,11)]
+                  for (m,p,val,rad),(_,_,_,v) in zip(C,R):
+                      ca=trig[m][p];da=m*trig[m][1-p]*(1 if p else -1)
+                      zq+=val*da;zqq-=m*m*val*ca
+                      zx+=rx_over_R*rad*ca;wr+=rx_over_R*v*ca
+                  a=zq/speed;zz=(zqq-dqv*a)/G;Q=one-sq(a)
+                  bc=(zx-(F/G)*zq)/nlen;db=delta*wr/nlen
+                  B=bc+g.hull(-g.absolute(db),g.absolute(db))
+                  gap=Q-sq(B);gap0=Q-sq(bc)
+                  if not gap>0 or not gap0>0:return None
+                  u=v=up=vp=zero
+                  for (m,p,axis),c in W.items():
+                      val=c*trig[m][p];der=c*m*trig[m][1-p]*(1 if p else -1)
+                      if axis==0:u+=val;up+=der
+                      else:v+=val;vp+=der
+                  wn=nlen*u;wt=F/speed*u+speed*v
+                  wts=((dF/speed-F*dqv/G)*u+F/speed*up+dqv*v+speed*vp)/speed
+                  AC=(wn*zz-wt*kg*a)/Q.sqrt();BC=-wn*kg+wt*a*zz/Q
+                  eta=(bc/Q.sqrt()).asin()
+                  numerator=AC*Q.sqrt()*B+BC*Q+wts*gap
+                  turn_numerator=kg*B-zz
+                  if lam is None:
+                      if not turn_numerator>0:raise ValueError('turning derivative')
+                      return float((numerator/turn_numerator).mid()),float((turn_numerator*g.absolute(db)*speed/(gap*gap.sqrt())).mid())
+                  turning=(kg*Q-bc*zz)/(Q*gap0.sqrt())
+                  value=(AC*Q.sqrt()/gap0.sqrt()+BC*bc/gap0.sqrt()+wts*eta-lam*turning)*speed
+                  err=g.absolute(numerator-lam*turn_numerator)*g.absolute(db)*speed/(gap*gap.sqrt())
+                  kn=(zz-kg*B)/gap.sqrt()
+                  return value,err,g.absolute(db),g.absolute(B),g.lo(gap),kn
+              # A weighted median merely selects a binary-rational multiplier. Its accuracy has no effect on validity.
+              sample=sorted(box(2*A.pi()*i/1024) for i in range(1024));total=sum(y for x,y in sample);acc=0.
+              for x,y in sample:
+                  acc+=y
+                  if 2*acc>=total:break
+              candidate=exact(float(x).hex())
+              records=[]
+              for N in (16384,65536):
+                  sums=[[zero,zero] for _ in range(2)];maxdb=maxb=zero;mingap=one;knlo=one;knhi=-A(100)
+                  for j in range(N):
+                      q=g.hull(2*A.pi()*j/N,2*A.pi()*(j+1)/N)
+                      for i,lam in enumerate((zero,candidate)):
+                          rec=box(q,lam)
+                          if rec is None:raise ValueError(('vertical slope',index,N,j))
+                          c,e,dv,bv,gp,kn=rec;sums[i][0]+=c;sums[i][1]+=e
+                          maxdb=max(maxdb,dv);maxb=max(maxb,bv);mingap=min(mingap,gp)
+                          knlo=min(knlo,g.lo(kn));knhi=max(knhi,g.hi(kn))
+                  outer=[]
+                  for i,lam in enumerate((zero,candidate)):
+                      base=g.hull(g.lo(sums[i][0]),g.hi(sums[i][0]))*2*A.pi()/N+2*A.pi()*lam
+                      bound=g.hi(sums[i][1]*2*A.pi()/N)
+                      outer.append((g.lo(base-bound),g.hi(base+bound)))
+                  out=dict(index=index,N=N,multiplier=str(candidate),weak_interval=[str(max(x[0] for x in outer)),str(min(x[1] for x in outer))],
+                           both_enclosures=[[str(v) for v in a] for a in outer],conormal_half_width=str(maxdb),
+                           abs_conormal=str(maxb),rim_gradient_gap=str(mingap),normal_curvature=[str(knlo),str(knhi)])
+                  records.append(out);print('DIRECTED_OPTIMIZED_WEAK_LOAD',json.dumps(out),flush=True)
+                  Path('outgoing-integral.json').write_text(json.dumps(records))
+          if __name__=='__main__':main()
+          WEAK
+          cat > strict_waist.py <<'WAIST'
           """Directed weak waist load of the specified trigonometric interpolant of the R2016 numerical trace."""
           import json,os
           from pathlib import Path
@@ -151,11 +266,17 @@ jobs:
           
           def main():
               index=int(os.environ['SECTION'])
-              field=next(r for r in json.loads(Path('signed-descent-fields.json').read_text()) if r['index']==index and r['training']==[49,288])
+              def weights(k):
+                  if os.environ['FAMILY']=='mixed':
+                      return [exact(a) for a in next(r for r in json.loads(Path('signed-descent-fields.json').read_text()) if r['index']==k and r['training']==[49,288])['coeff']]
+                  row=next(r for r in json.loads(Path('one-rim-fields.json').read_text()) if r['index']==k and r['cut']==1 and r['training']==[49,288])
+                  v=list(map(exact,row['free']));assert len(v)==78
+                  return [-sum(v[26*j+i] for j in range(3)) for i in range(26)]+v
+              field=next(r for r in json.loads(Path('one-rim-fields.json').read_text()) if r['index']==index and r['cut']==1)
               bank=np.load('physical-768-1.6875.npz')
               assert bank['tensor'].shape[0]==2 and bank['tensor'].shape[2]==768
               assert float(bank['t'][index-16]).hex()==field['time']
-              t=exact(field['time']);c=list(map(exact,field['coeff']))
+              t=exact(field['time']);c=weights(index)
               W=[[sum(((-1)**j)*c[26*j+2*i+d] for j in range(4)) for i in range(13)] for d in range(2)]
               n=768
               trig=[((2*A.pi()*j/n).cos(),(2*A.pi()*j/n).sin()) for j in range(n)]
@@ -208,22 +329,109 @@ jobs:
                   Path('frozen-waist-integral.json').write_text(json.dumps(output))
           if __name__=='__main__':main()
           WAIST
-          python -m py_compile directed_rim.py strict_flux.py
+
+          cat > directed_support.py <<'SUP'
+          """Directed upper bound of the support integral for a frozen physical material test field."""
+          import json,os
+          from pathlib import Path
+          from directed_rim import A,g,b,one,zero,sq,dot,exact
+          
+          def support_upper(k,alpha,beta,c):
+              # alpha>=beta pointwise. At a sign interface include both limiting curvature branches.
+              bounds=[]
+              if g.lo(k)<=0:
+                  kh=g.hull(min(zero,g.lo(k)),min(zero,g.hi(k)))
+                  bounds.extend((g.hi(alpha*c+beta*kh/c),g.hi(-alpha*kh/c-beta*c)))
+              if g.hi(k)>=0:
+                  kp=g.hull(max(zero,g.lo(k)),max(zero,g.hi(k)))
+                  root=g.hull(max(zero,g.lo(kp)).sqrt(),max(zero,g.hi(kp)).sqrt())
+                  bounds.extend((g.hi(-(alpha+beta)*root),g.hi(-alpha*kp/c-beta*c)))
+                  if g.hi(beta)>0 and g.hi(alpha)>0 and g.lo(kp*alpha-beta*c*c)<=0:
+                      # Interior maximizer has value -2 sqrt(k alpha beta). Its lower radicand
+                      # bound uses the nonnegative parts because this alternative requires alpha,beta>0.
+                      floor=max(zero,g.lo(kp))*max(zero,g.lo(alpha))*max(zero,g.lo(beta))
+                      bounds.append(g.hi(-2*floor.sqrt()))
+              return max(bounds)
+          
+          def trigs(a):
+              H=b.harmonics(a)
+              ret=[(one,zero)]
+              for m in range(1,7):
+                  co,si=(m*a).cos(),(m*a).sin()
+                  ret.extend(((co,-m*si),(si,m*co)))
+              return H,ret
+          def leg(z):
+              return (one,z,(3*sq(z)-1)/2,z*(5*sq(z)-3)/2),(zero,one,3*z,(15*sq(z)-3)/2)
+          def main():
+              time=int(os.environ['SECTION']);part=int(os.environ['REGION'])
+              def weights(k):
+                  if os.environ['FAMILY']=='mixed':
+                      return [exact(a) for a in next(r for r in json.loads(Path('signed-descent-fields.json').read_text()) if r['index']==k and r['training']==[49,288])['coeff']]
+                  row=next(r for r in json.loads(Path('one-rim-fields.json').read_text()) if r['index']==k and r['cut']==1 and r['training']==[49,288])
+                  v=list(map(exact,row['free']));assert len(v)==78
+                  return [-sum(v[26*j+i] for j in range(3)) for i in range(26)]+v
+              v=weights(time);assert len(v)==104
+              start=1080;stop=2048;chunks=4
+              i0=start+(stop-start)*part//chunks;i1=start+(stop-start)*(part+1)//chunks
+              dx=one/640;left=A(27)/16;right=A(16)/5;width=right-left;c=A(1507)/500
+              r0=(one,zero,zero)
+              for i in range(i0):r0,_=g.march(*r0,i*dx,dx)
+              records=[]
+              for scale,N in ((4,2048),(8,4096)):
+                  h=dx/scale;dtheta=2*A.pi()/N;state=r0;bnd=zero;negative=0;mixed=0
+                  angles=[trigs(g.hull(j*dtheta,(j+1)*dtheta)) for j in range(N)]
+                  for i in range(i0*scale,i1*scale):
+                      state,cell=g.march(*state,i*h,h);data,_=g.cap_fields(cell)
+                      x=cell[-1];P,Pz=leg((2*x-right-left)/width)
+                      w=[[sum(coeff*v[26*j+2*m+dim] for j,coeff in enumerate(poly)) for m in range(13)]
+                         for dim,poly in ((0,P),(1,P),(0,Pz),(1,Pz))]
+                      for H,tr in angles:
+                          U=b.point(data,H,1,0)[0];V=b.point(data,H,0,1)[0]
+                          XX=b.point(data,H,2,0)[0];XQ=b.point(data,H,1,1)[0];QQ=b.point(data,H,0,2)[0]
+                          nn=g.cross(U,V);D=b.norm2(nn);assert D>0
+                          sd=D.sqrt();E,F,G=b.norm2(U),dot(U,V),b.norm2(V)
+                          K=(dot(nn,XX)*dot(nn,QQ)-sq(dot(nn,XQ)))/sq(D)
+                          if g.lo(K)<0:negative+=1
+                          if g.lo(K)<=0<=g.hi(K):mixed+=1
+                          Ex=2*dot(U,XX);Eq=2*dot(U,XQ)
+                          Fx=dot(XX,V)+dot(U,XQ);Fq=dot(XQ,V)+dot(U,QQ)
+                          Gx=2*dot(V,XQ);Gq=2*dot(V,QQ)
+                          u,v0,uz,vz=[sum(aa*y[0] for aa,y in zip(row,tr)) for row in w]
+                          uq,vq=[sum(aa*y[1] for aa,y in zip(row,tr)) for row in w[:2]]
+                          ux=uz*2/width;vx=vz*2/width
+                          e=(u*Ex+v0*Eq)/2+E*ux+F*vx
+                          f=(u*Fx+v0*Fq+E*uq+F*vq+F*ux+G*vx)/2
+                          gg=(u*Gx+v0*Gq)/2+F*uq+G*vq
+                          q=F/G;aa=(e-2*q*f+sq(q)*gg)*G/D;bb=(f-q*gg)/sd;cc=gg/G
+                          mid=(aa+cc)/2;rr=sq((aa-cc)/2)+sq(bb);rad=g.hull(max(zero,g.lo(rr)).sqrt(),max(zero,g.hi(rr)).sqrt())
+                          cap=support_upper(K,mid+rad,mid-rad,c)
+                          bnd+=g.hi(cap*sd)
+                  out=dict(index=time,region=part,denominator=640*scale,angular=N,first=i0,last=i1,
+                           maximum_integrated_support=str(g.hi(bnd*h*dtheta)),negative_lower_cells=negative,sign_interface_cells=mixed)
+                  records.append(out);Path('integrated-support.json').write_text(json.dumps(records))
+                  print('DIRECTED_SIGNED_UNCENTERED_SUPPORT',json.dumps(out),flush=True)
+          if __name__=='__main__':main()
+          SUP
+          python -m py_compile directed_rim.py strict_waist.py directed_support.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3
       - name: Restore both signed comparison and test field arrays
         run: |
           set -euo pipefail
           gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16566560870/zip > waist.zip
           gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16578589303/zip > tests.zip
+          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16581375347/zip > isolated.zip
           echo '9df0adeea09e6c5651372fb23a5453241c83ae5d282a6e0b6c48a01ee18a7cde  waist.zip' | sha256sum -c -
           echo '6f085b434e59a2717ae0b96e3d9208b1a3ad11ccce60444ca836ab2e3f7944e7  tests.zip' | sha256sum -c -
+          echo '76dee3f0d7d131b97c4b9cc3629974fbc85351b3cfb47e509b17fdf0f7d5d957  isolated.zip' | sha256sum -c -
           unzip -p waist.zip physical-768-1.6875.npz > physical-768-1.6875.npz
           unzip -p tests.zip signed-descent-fields.json > signed-descent-fields.json
+          unzip -p isolated.zip one-rim-fields.json > one-rim-fields.json
       - name: Directed full-circle integration on the actual metric
         run: |
           python - <<'PY'
-          import subprocess
-          p=subprocess.Popen(['python','-u','strict_flux.py'])
+          import os,subprocess
+          script='strict_waist.py' if int(os.environ['REGION'])<0 else 'directed_support.py'
+          p=subprocess.Popen(['python','-u',script])
           while True:
               try: rc=p.wait(timeout=3000);break
               except subprocess.TimeoutExpired: subprocess.run(['python','read_rules.py'],check=True)
@@ -232,6 +440,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: frozen-physical-waist-integral-${{ matrix.part }}
-          path: frozen-waist-integral.json
+          name: exact-refined-shoulder-${{ matrix.family }}-${{ matrix.part }}-${{ matrix.region }}
+          path: |
+            frozen-waist-integral.json
+            integrated-support.json
           retention-days: 30
