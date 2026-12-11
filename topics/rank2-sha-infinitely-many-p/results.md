@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1918（Prescribed complete positive moments along an isolated horizontal path）**。对所有充分大 p，在无穷多 w 上可同时任意指定判别式 −w 真实水平路径两侧及任意有限多维理想类盒中除中心外各源的完整正号一阶对数矩阵，已与指定 Y 配对。证明用两种互补旧标记、带标同源图、Q(i) 惯性及 Kummer。每个读数的每条边均在全体源中孤立，未控制其余源总和。[完整证明](results/R1918-prescribed-complete-positive-moments-along-an-isolated-horizontal-path.md)。
+
 - **R1917（One motivic symbol at composite level and its two finite-field points for the full horizontal modulus）**。在同一全复合层的一枚 Siegel 单位 K₂ 符号上同时恢复两条原 Kato 列的全部研究素幂分量。粗数筛使一切交叉 Euler 因子为单位，有限域的两个真点经 −W 倍直接给原 Frobenius 读数。[完整证明](results/R1917-one-motivic-symbol-at-composite-level-and-its-two-finite-field-points-for-the-full-horizontal-modulus.md)。
 
 - **R1916（An explicit nonzero annular derivative and infinitely many exterior primes on the marked 67-ray）**。在研究素数67，原648标记与二层737个本原轨点给首指标2，三种精确运算得到第58对数导数57 mod 67。故所有充分高的原平凡驯角有号整数均含外素因子，单条研究射线产生无穷个不同外素数。[完整证明](results/R1916-an-explicit-nonzero-annular-derivative-and-infinitely-many-exterior-primes-on-the-marked-67-ray.md)。

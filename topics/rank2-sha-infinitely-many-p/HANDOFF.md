@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d266e91ccd51f784c8ae087b703b325a93a44246
+最近读过的提交：73277878655020b1b82ff4acf3c16c90a0057038
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1912：The unconditioned distribution of the two quadratic Kato cups on the original strict Selmer dual
-
-计算全部反射素数上的原二次 Kato 交叉杯零概率，无须另筛单位根或 Frobenius 读数。有限通常主部给全深正下极限；无限时第一层小于 2/p²，各层至多 (1+a(1−p⁻²))p⁻²ᵃ。[完整证明](results/R1912-the-unconditioned-distribution-of-the-two-quadratic-kato-cups-on-the-original-strict-selmer-dual.md)。
 
 ### R1913：The entire two-prime Brandt table in a product of binary series at all indices
 
@@ -43,3 +39,7 @@
 ### R1917：One motivic symbol at composite level and its two finite-field points for the full horizontal modulus
 
 在同一全复合层的一枚 Siegel 单位 K₂ 符号上同时恢复两条原 Kato 列的全部研究素幂分量。粗数筛使一切交叉 Euler 因子为单位，有限域的两个真点经 −W 倍直接给原 Frobenius 读数。[完整证明](results/R1917-one-motivic-symbol-at-composite-level-and-its-two-finite-field-points-for-the-full-horizontal-modulus.md)。
+
+### R1918：Prescribed complete positive moments along an isolated horizontal path
+
+对所有充分大 p，在无穷多 w 上可同时任意指定判别式 −w 真实水平路径两侧及任意有限多维理想类盒中除中心外各源的完整正号一阶对数矩阵，已与指定 Y 配对。证明用两种互补旧标记、带标同源图、Q(i) 惯性及 Kummer。每个读数的每条边均在全体源中孤立，未控制其余源总和。[完整证明](results/R1918-prescribed-complete-positive-moments-along-an-isolated-horizontal-path.md)。
