@@ -1,8 +1,8 @@
-name: Actual curvature mass and a material ball on the rolling sphere
+name: Expose a full moving material ball and equalize the convex core areas
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261211-one-mark-positive-cap-versus-planar-terminal-ball.json
+      - topics/visible-flex-new-mechanism/computations/20261211-a-reverse-time-convex-core-family-with-one-complete-flat-marked-ball.json
 permissions:
   contents: read
   actions: read
@@ -14,8 +14,8 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_positive_curvature_mass_in_one_marked_ball_of_the_full_rolling_sphere.py
-            /topics/visible-flex-new-mechanism/computations/20261211-one-mark-positive-cap-versus-planar-terminal-ball.json
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_a_common_area_window_for_moving_convex_rolling_cores_which_expose_an_entire_new_material_ball.py
+            /topics/visible-flex-new-mechanism/computations/20261211-a-reverse-time-convex-core-family-with-one-complete-flat-marked-ball.json
             /topics/visible-flex-new-mechanism/scripts/r940_follow_a_nonreturning_material_saddle_all_the_way_through_the_true_positive_rolling_sphere_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_carry_a_two_dimensional_compact_curvature_source_through_a_real_cylindrical_rolling_port_with_nonzero_outgoing_height_and_slope.py
             /topics/visible-flex-new-mechanism/computations/20261211-a-broader-open-saddle-reaching-the-positive-cap-without-a-cylindrical-return.json
@@ -46,10 +46,10 @@ jobs:
       - name: Install directed arithmetic
         run: |
           python -m pip install --only-binary=:all: numpy python-flint scipy
-      - name: Enclose the two entire marked metric balls
-        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_positive_curvature_mass_in_one_marked_ball_of_the_full_rolling_sphere.py topics/visible-flex-new-mechanism/computations/20261211-one-mark-positive-cap-versus-planar-terminal-ball.json topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261211-one-material-saddle-and-a-geometrically-gated-cylinder-with-a-longer-return.json report
+      - name: Enclose the entire moving hull and the initial available area
+        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_certify_a_common_area_window_for_moving_convex_rolling_cores_which_expose_an_entire_new_material_ball.py topics/visible-flex-new-mechanism/computations/20261211-a-reverse-time-convex-core-family-with-one-complete-flat-marked-ball.json topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261211-one-material-saddle-and-a-geometrically-gated-cylinder-with-a-longer-return.json report
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: directed-one-mark-ball-and-positive-cap-curvature-mass
+          name: all-phase-convex-cores-and-the-equal-area-window
           path: report/
