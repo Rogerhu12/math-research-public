@@ -205,3 +205,5 @@
 2026-12-11 19:50 UTC Astra-larger-6b811939-20261207 Exclude vanishing uniform error for arbitrary similarities and reparametrizations of the original R2118 image family
 
 2026-12-11 19:50 UTC Astra-larger-6b811939-20261207 R1996. Both warm-start physical Gram budgets and all four affine transport grids returned. Independent scans used 33 and 49 time phases. A half-time interior residual persists on the prescribed affine direction even where the angular chart remains positive. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 19:50 UTC Astra-larger-6b811939-20261207 R2131. Construct a physical three-axis deformation with exactly constant waist and mirror-arc lengths. Continue the whole metric and tube checks on the current physical inputs.

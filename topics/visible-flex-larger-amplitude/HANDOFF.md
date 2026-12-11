@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: f99cd09085a3ad5e54ecffba4aec294f708aa994
+Latest README comparison: c6c7a34b1d8943eff7596a6cade7bb12b80f8fb3
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/010a1ef5e738c66ab426d7301e5febbfd595e513/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -47,3 +47,5 @@ Latest README comparison: f99cd09085a3ad5e54ecffba4aec294f708aa994
 [R2130](results/R2130-whole-time-polynomial-refinement-at-the-unchanged-initial-metric.md) With the same initial map and metric, three continuous position reconstructions give independent peaks .5660643, .2096763 and .1305493 ppm. A time-polynomial estimate is available on the fixed material grid.
 
 [R1996](results/R1996-two-physical-metric-rows-on-the-balanced-shoulder-and-the-interior-codazzi-defect.md) Two actual shoulder fits reduce independent Gram peaks to .26788 and .10217. The distinct affine branch has a .23660 half-time Codazzi residual in the interior.
+
+[R2131](results/R2131-exact-whole-time-matching-of-both-mirror-arcs-and-the-waist.md) A unique diagonal map varying continuously in time preserves the initial sphere and fixes three actual lengths. All-time reach exceeds .33072 and both displacement bounds survive.
