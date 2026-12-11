@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：99a2793fae26dee88254ea634dc7152e9d34a899。
+最近已读公开根与本题 README 的提交：f8b979bc4fe9a5764254b643c0c98425b1466c90。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [37姿态真实直弦](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#physical-chords-of-the-larger-37-control-family) 原g加空间后d=1,2,3峰约.00586，均在初盘轴向v≈.033，整时下控亏<.00532。已接全域验证。
 
-[固定中心增频37控](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#the-same-fixed-center-with-nine-inserted-radial-knots-and-32886-cartesian-variables) 原g不动32886元，181钟价.005831、焦.994996；179/180材差.89508765。继续压同物全谱与查整时。
+[整时固定全张量直弦球](results/R940-a-single-fixed-full-tensor-on-an-entire-thick-motion-by-physical-chords.md) 2135269叶无余，D₀<2.9838、全程reach≥.2984，临末同刻双号材差>.3D₀且异像；单g全M×t谱<.00627。尚需1ppm与冻结后加密。
 
 其他盘及早期障碍见[问题清单](open.md)。限流后已恢复双仓工作。
 

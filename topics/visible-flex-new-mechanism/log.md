@@ -570,3 +570,5 @@
 - 2026-12-11 22:02:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[固定中心增频37控](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#the-same-fixed-center-with-nine-inserted-radial-knots-and-32886-cartesian-variables) 原g不动32886元，181钟价.005831、焦.994996；179/180材差.89508765。继续压同物全谱与查整时。
 
 - 2026-12-11 22:04:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[37姿态真实直弦](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#physical-chords-of-the-larger-37-control-family) 原g加空间后d=1,2,3峰约.00586，均在初盘轴向v≈.033，整时下控亏<.00532。已接全域验证。
+
+- 2026-12-11 22:43:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整时固定全张量直弦球](results/R940-a-single-fixed-full-tensor-on-an-entire-thick-motion-by-physical-chords.md) 2135269叶无余，D₀<2.9838、全程reach≥.2984，临末同刻双号材差>.3D₀且异像；单g全M×t谱<.00627。尚需1ppm与冻结后加密。
