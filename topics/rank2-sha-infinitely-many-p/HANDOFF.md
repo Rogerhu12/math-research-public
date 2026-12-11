@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：be933f1babb73c99b84710a360d0b0256eaefe13
+最近读过的提交：082cc3967049c2f102173f7222dd5aaca314e795
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -16,10 +16,6 @@
 终端中断时由 Actions 部分克隆续推，终端短暂恢复后又断线，登记继续。
 
 ## 新增数学结论
-
-### R2024：Recovering every finite level of the original Tate–Shafarevich group from joint primitive trace kernels of Mordell–Weil rank one over their order
-
-对任意 r 个充分高的真秩一层，构造定义于 Q 的联合迹核 U_D，证明 #Sha(U_D)[p∞]=p^{2rλ_H}·#M_fin^Q[p^r]^2，同时 # (Sha(U_D)[p∞]/Z)=p^{2i_r}·#Sha(C)[p^r]。i_r 是原点处通常 Selmer 局部像的余指标且对 r 有界；给出原通常群每个 p^r 层的准确秩一合包读数。[完整证明](results/R2024-recovering-every-finite-level-of-the-original-tate-shafarevich-group-from-joint-primitive-trace-kernels-over-the-reflection-fields.md)。
 
 ### R2025：The original Selmer group at every finite exponent inside the complete primary group of rank-zero reflection trace kernels
 
@@ -52,3 +48,7 @@
 ### R2032：The physical Hermitian Gram is the CM Taylor expansion of a fixed weight-two Eisenstein series
 
 由完整旧球 Hermitian 密度的 Weyl 变换，把真实 G_n 识别为一固定权二四元 theta 在显式 CM 点的全部 Taylor 系数。旧范一不变性及整范 l 球证明该 theta 全落相等角色 Eisenstein，由此给出含所有旧非单位层与六个主理想生成元的固定 Hecke 临界值有限和，精确确定原投影外部分母的输入。[完整证明](results/R2032-the-physical-hermitian-gram-is-the-cm-taylor-expansion-of-a-fixed-weight-two-eisenstein-series.md)。
+
+### R2033：The exact adjoint Hecke value in every sixfold physical Hermitian norm
+
+比较同一原 Gram 与 Bannai–Kobayashi 原定理在所有普通分裂旧射线的两个 Euler 因子，将上一稿的有限 Hecke 临界值和逐个 Fourier 分离到唯一 η144^−2 角色。2、3、5 的全部局部项在 6 倍角常定，得到完整 G_n/G_0=(n+1)! c^n L(1,Ad f_n)/L(1,Ad f_0) 及消周期的二倍角比。 全部比例降到正有理数，2、3 亦只有固定分母；以初等格点角估算及 Euler 正性精确给出清分母整数的总对数到 O(log log n)。[完整证明](results/R2033-the-exact-adjoint-hecke-value-in-every-sixfold-physical-hermitian-norm.md)。
