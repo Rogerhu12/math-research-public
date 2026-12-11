@@ -296,3 +296,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1811](results/R1811-a-positive-radial-graph-on-the-entire-registered-low-saddle-shoulder.md) gives an explicit embedded radial graph with both complete hard boundary jets and initial diameter at most 9.96. A finite disk-center test gives genuine image change without a high terminal placement.
 
 - [R1819](results/R1819-a-closed-low-saddle-sphere-avoiding-every-hard-unit-normal-ball.md) completes the low moving hard pieces to a closed registered sphere avoiding every hard open unit normal ball. A full reach test then needs only pairs with both points free.
+
+- [R1800](results/R1800-at-most-two-isometric-images-in-the-complete-nine-field-position-space.md) proves that every metric in the full nine-coordinate position space of each R1736 mother has at most two congruence classes, with two attained by thick macroscopic marked spheres.

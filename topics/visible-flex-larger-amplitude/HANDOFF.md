@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 1eab0cb5d509862fc9e8901f272e0cd659f78c53
+Latest README comparison: 3d6517582ee6cf3d059b815bc1adbc00954cf802
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/60d4c879ba8e352ae72a49f79104f267e71b56bc/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -25,3 +25,5 @@ Latest README comparison: 1eab0cb5d509862fc9e8901f272e0cd659f78c53
 [R1811](results/R1811-a-positive-radial-graph-on-the-entire-registered-low-saddle-shoulder.md) gives an explicit embedded radial graph with both complete hard boundary jets and initial diameter at most 9.96. A finite disk-center test gives genuine image change without a high terminal placement.
 
 [R1819](results/R1819-a-closed-low-saddle-sphere-avoiding-every-hard-unit-normal-ball.md) completes the low moving hard pieces to a closed registered sphere avoiding every hard open unit normal ball. A full reach test then needs only pairs with both points free.
+
+[R1800](results/R1800-at-most-two-isometric-images-in-the-complete-nine-field-position-space.md) proves that every metric in the full nine-coordinate position space of each R1736 mother has at most two congruence classes, with two attained by thick macroscopic marked spheres.
