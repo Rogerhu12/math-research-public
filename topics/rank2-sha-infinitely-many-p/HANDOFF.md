@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5cb1184795811bd23238c11676e610a895f8f3b9
+最近读过的提交：0923c7c8b08f01ff6fec48a69dfabc5cf82c9ea2
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 
 ## 新增数学结论
 
-### R1938：A nonzero boundary period and explicit gcd minors of the entire original marked column
-
-原90标记与一个固定11挠参考的平凡辅助对角、下幺幂余循环周期都等于显式非零 Hecke 边界值的倍数。CM 商标记给出完整相关列的 gcd 主矩阵，任一定阶子式在所有充分大分裂辅助素数非零，普通研究位在每一旧射线上平均亏秩至多 k/(q−1)；投影到 q 主部仍须控制陪集和。[完整证明](results/R1938-a-nonzero-boundary-period-and-explicit-gcd-minors-of-the-entire-original-marked-column.md)。
-
 ### R1939：The unique finite dual ray lift and the two study-prime points of every original secondary reading
 
 固定两秩零扭曲的通常 Selmer 消失给每个原严格类唯一的全局 finite 对偶射线升，原二阶杯由研究素处两个真实有限点的椭圆对数准确读取。该升无歧义降至次数 b 的反射固定域，且保留原类整阶；研究素惯时唯一一次位无指标损失。[完整证明](results/R1939-the-unique-finite-dual-ray-lift-and-the-two-study-prime-points-of-every-original-secondary-reading.md)。
@@ -34,3 +30,7 @@
 ### R1941：Degree-p dihedral hyperplanes on the original torsor and the Mordell–Weil test for the finite dual lift
 
 原周期 p 覆盖在指定次数 p 的二面体反射域有准确线系的单轨超平面，当且仅当有限对偶射线升的固定仿射直线交该域的 Mordell–Weil 像。圆分格的两个相反共轭特征分别控制原严格类与局部换标方向的点贡献，给该域通常 Sha[p] 的维数下界。[完整证明](results/R1941-degree-p-dihedral-hyperplanes-on-the-native-torsor-and-the-mordell-weil-test-for-the-finite-dual-lift.md)。
+
+### R1942：A power saving for complete small subgroup traces and large minors after the primary projection
+
+对几乎全部分裂辅助素数，在原完整相关列上同时对每个大小不超过 X^(1/3−ε) 的子群真正求和，仍得到均匀谱隙与幂次增长的满秩子式。若 q>X^(2/3+ε) 整除 ℓ−1，该计算已在整个 q 主部商中给出幂次秩下界和原 Fourier 值的赋值上界；全二阶增广是否非零仍未解决。[完整证明](results/R1942-a-power-saving-for-complete-small-subgroup-traces-and-large-minors-after-the-primary-projection.md)。
