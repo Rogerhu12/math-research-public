@@ -9,7 +9,7 @@ permissions:
 jobs:
   science:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 30
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -37,156 +37,133 @@ jobs:
           run-id: 48822680241
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}
-      - name: Certify ordinary central transversality throughout the frozen R2118 sphere
+      - name: Use immutable angular frequencies to test every spline correction at once
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
-          cat > ordinary.cpp <<'STAR_KERNEL'
-          #include <vector>
-          #include <cmath>
-          #include <algorithm>
-          using namespace std;
-          struct Vertex {double a[9],w;};
-          struct Report {long leaves=0,missing=0,nodes=0,depth=0; double minor=100.,radius=0.,largest=0.;};
-          double dot(const double*a,const double*b){return a[0]*b[0]+a[1]*b[1]+a[2]*b[2];}
-          bool verify(const vector<Vertex>& V,Report& x){
-              double c[9]={};
-              for(auto& v:V)for(int i=0;i<9;i++) c[i]+=v.a[i];
-              for(double &p:c){p/=V.size();if(!(abs(p)<10))return false;}
-              double limit=100,rad=0,largest=0;
-              for(const auto& v:V){
-                  const double *a=v.a;
-                  const double t=dot(a,a);
-                  if(!(t<6.24))return false;
-                  rad=max(rad,t);
-                  double w=0;for(int k=0;k<9;k++)w=max(w,abs(a[k]));
-                  if(!(w<10))return false;
-                  largest=max(w,largest);
-                  auto q=[&](int i,int j){int u=3*i,y=3*j;return dot(a+u,c+y)+dot(a+y,c+u)-dot(c+u,c+y);};
-                  double e=q(0,0)-.0004-.00005,f=q(0,1),g=q(0,2),h=q(1,1)-.00005,j=q(1,2),k=q(2,2)-.00005;
-                  if(!(max({abs(e),abs(f),abs(g),abs(h),abs(j),abs(k)})<100))return false;
-                  double d=e*h-f*f;
-                  double b=d*k+2*f*g*j-e*j*j-h*g*g;
-                  if(!(e>1.e-6 && d>1.e-6 && b>1.e-6))return false;
-                  limit=min({limit,d,e,b});
-              }
-              x.minor=min(x.minor,limit);x.radius=max(x.radius,rad);x.largest=max(x.largest,largest);
-              return true;
-          }
-          void scan(const vector<Vertex>&V,int nr,int depth,Report&x){
-              x.nodes++;
-              x.depth=max<long>(x.depth,depth);
-              if(verify(V,x)){x.leaves++;return;}
-              if(depth==12){x.missing++;return;}
-              int l=0,stride=0;double high=-1;
-              for(auto p:{pair<int,int>{26,51*nr},{51,nr},{nr,1}}){
-                  int n=p.first,d=p.second;
-                  double maxv=0.;
-                  for(int i=0;i<(int)V.size();i+=n*d)for(int j=0;j<d;j++){
-                      const auto &a=V[i+j],&b=V[i+j+(n-1)*d];
-                      double w=0;for(int k=0;k<9;k++){double z=a.a[k]-b.a[k];w+=z*z;}
-                      maxv=max(maxv,w);
-                  }
-                  if(maxv>high){l=n;stride=d;high=maxv;}
-              }
-              vector<Vertex>A(V.size()),B(V.size());Vertex c[51];
-              for(int i=0;i<(int)V.size();i+=stride*l)for(int j=0;j<stride;j++){
-                  int p=i+j;
-                  for(int h=0;h<l;h++)c[h]=V[p+stride*h];
-                  for(int r=0;r<l;r++){
-                      A[p+r*stride]=c[0];B[p+(l-1-r)*stride]=c[l-1-r];
-                      for(int h=0;h<l-1-r;h++){
-                          double x=c[h].w,y=c[h+1].w;
-                          for(int k=0;k<9;k++)c[h].a[k]=(x*c[h].a[k]+y*c[h+1].a[k])/(x+y);
-                          c[h].w=.5*(x+y);
-                      }
-                  }
-              }
-              scan(A,nr,depth+1,x);scan(B,nr,depth+1,x);
-          }
-          extern "C" void run(double* in,double*wt,double*wq,double*wr,int nr,double*out){
-              vector<Vertex> V(26*51*nr);int k=0;
-              for(int i=0;i<26;i++)for(int j=0;j<51;j++)for(int r=0;r<nr;r++){
-                  V[k].w=wt[i]*wq[j]*wr[r];copy_n(in+9*k,9,V[k].a);k++;
-              }
-              Report x;scan(V,nr,0,x);
-              out[0]=x.nodes;out[1]=x.leaves;out[2]=x.depth;out[3]=x.missing;
-              out[4]=x.minor;out[5]=x.radius;out[6]=x.largest;
-          }
-          STAR_KERNEL
-          cat > ordinary.py <<'STAR_PRODUCER'
-          """Ordinary radial support of the complete unchanged R2118 motion."""
-          import numpy as np, json,os,ctypes,subprocess
+          cat > high.py <<'HIGH_WORD'
+          """Exclude all constant eigenvalues after arbitrary angular polynomial corrections."""
+          import io,hashlib,json
+          from math import comb,isqrt
           from pathlib import Path
-          s=json.loads(Path("../prior.json").read_text())["coupled.py"]
-          s=s[:s.index("import urllib.request")]+s[s.index("def exact("):s.index("def trigs(")]
-          s=s[:s.index("    z=get_file(")]+'    z=Path("../coupled-state.npz").read_bytes()\n'+s[s.index("    assert hashlib.sha256(z)"):]
-          exec(s)
-          def test():
-              part=int(os.environ["SECTION"])
-              x,y,U,V,wt,seam=loadbody()
-              G=angles(12)
-              wa=np.array([a[0] for a in G])
-              f,g=[np.vstack([a[1][j] for a in G]) for j in range(2)]
-              lib=ctypes.CDLL("../ordinary.so")
-              ck=lib.run
-              p=np.ctypeslib.ndpointer(dtype='float64',flags='C_CONTIGUOUS')
-              ck.argtypes=[p,p,p,p,ctypes.c_int,p];ck.restype=None
-              stats=[]
-              for side,(r,C) in enumerate([(x,U),(y,V)]):
-                  for j in range(part,len(r)-1,4):
-                      for k in range(3):
-                          a,wr=finite_radial(r,C[k],j,side,V[k],seam)
-                          weights=wt[k,:,None,None,None]*wa[None,:,:,None]*wr[None,None,None,:]
-                          assert np.min(weights)>1.e-12 and np.max(weights)<1.e10
-                          m=len(wr)
-                          A=np.empty((12,26,51,m,3,3))
-                          for i in range(3):
-                              for h in range(3):
-                                  tr=g if (h==1)!=(i==2) else f
-                                  B=a[:,:,i,h]@tr.T
-                                  A[:,:,:,:,i,h]=B.reshape(26,m,12,51).transpose(2,0,3,1)
-                          assert np.max(abs(A))<100
-                          for d in range(12):
-                              z=np.empty(7)
-                              ck(A[d],wt[k],wa[d],wr,m,z)
-                              stats.append([side,j,k,d,z.tolist()])
-                              if z[3]>0:print("OPEN",stats[-1],flush=True)
-                  Path("roots.json").write_text(json.dumps(stats,allow_nan=False))
-              a=np.array([s[4] for s in stats])
-              print("ORDINARY",len(a),a[:,:2].sum(axis=0),int(a[:,3].sum()),a.min(axis=0),a.max(axis=0),flush=True)
-          if __name__=="__main__":test()
-          STAR_PRODUCER
-          python -m pip install --disable-pip-version-check numpy==2.2.6 python-flint==0.8.0
+          from itertools import product
+          import numpy as np
+          P=10000019
+          assert all(P%i for i in range(2,isqrt(P)+1))
+          def dyadic(a):
+              # a equals m times 2**e with m integral. Each multiplication is in signed int64.
+              assert a.dtype==np.dtype('float64') and np.isfinite(a).all()
+              f,e=np.frexp(a)
+              m=np.ldexp(f,53).astype(np.int64);e=e.astype(np.int64)-53
+              assert np.all(np.ldexp(m.astype(float),e)==a)
+              v=np.array([pow(2,j,P) for j in range(-1200,1101)],dtype=np.int64)
+              assert e.min()>=-1200 and e.max()<=1100
+              return (m%P)*v[e+1200]%P
+          def trim(a):
+              while a and not a[-1]:a.pop()
+              return a
+          def gcd(a,b):
+              while b:
+                  inv=pow(b[-1],-1,P)
+                  while len(a)>=len(b):
+                      h=len(a)-len(b);d=a[-1]*inv%P
+                      for i,g in enumerate(b):a[h+i]=(a[h+i]-d*g)%P
+                      trim(a)
+                  a,b=b,a
+              return a
+          
+          def mid(A,X,w,seam,disk):
+              # Last slot now enumerates the seven highest complex harmonics in descending order.
+              a,b,d=[dyadic(np.flip(A[:,:,:-1,k,-7:,:],axis=3)) for k in range(3)]
+              h=(dyadic(X[1:])-dyadic(X[:-1]))[None,None,:,None,None]%P
+              q=h*h%P
+              e,f,g=[dyadic(np.flip(A[:,:,1:,k,-7:,:],axis=3)) for k in range(3)]
+              if not disk:
+                  rx,rxx=dyadic(seam)
+                  c,v,n=[dyadic(np.flip(V[:,:,-1,k,-7:,:],axis=2)) for k in range(3)]
+                  e[:,:,-1]=c
+                  f[:,:,-1]=v*rx%P
+                  g[:,:,-1]=(n*(rx*rx%P)+v*rxx)%P
+              value=(32*(a+e)+10*h*(b-f)+q*(d+g))%P
+              deriv=(120*(e-a)-28*h*(b+f)+2*q*(g-d))%P
+              angular=value*np.arange(25,18,-1,dtype=np.int64)[None,None,None,:,None]%P
+              T=np.array([[(-1)**(j-i)*comb(25,i)*comb(25-i,j-i)%P if j>=i else 0
+                           for j in range(26)] for i in range(26)],dtype=np.int64)
+              both=np.stack([deriv,angular],axis=3)*w[:,:,None,None,None,None]%P
+              return np.ascontiguousarray(np.moveaxis(both,1,-1)@T%P)
+          def gram(f):
+              k=np.zeros((3,7,51),np.int64)
+              for d in range(7):
+                  for i in range(d+1):
+                      j=d-i
+                      for s in ([0,1] if i%2==0 else [2]):
+                          if (j-i)%2:continue
+                          a,b=f[:,i,s];p,q=f[:,j,s]
+                          sign=-1 if s==1 else 1
+                          k[0,d]+=sign*np.convolve(a,p)
+                          k[1,d]+=sign*np.convolve(a,q)
+                          k[2,d]+=sign*np.convolve(b,q)
+              return k%P
+          def rows(g,h):
+              r=[]
+              for d in [0,2,4,6]:
+                  f=np.zeros(101,np.int64);b=np.zeros(51,np.int64);c=0
+                  for i in range(0,d+1,2):
+                      j=d-i
+                      p,q,z=g[:,i];u,v,w=g[:,j]
+                      f+=np.convolve(p,w)-np.convolve(q,v)
+                      b+=p*h[2,j]+z*h[0,j]-2*q*h[1,j]
+                      c+=int(h[0,i])*int(h[2,j])-int(h[1,i])*int(h[1,j])
+                  r.append((f%P,b%P,c%P))
+              return r
+          def triple(r,ids):
+              z=np.zeros(151,np.int64)
+              for i,j,k in [ids,(ids[1],ids[2],ids[0]),(ids[2],ids[0],ids[1])]:
+                  v=(r[j][1]*r[k][2]-r[k][1]*r[j][2])%P
+                  z+=np.convolve(r[i][0],v)
+              return z%P
+          def verify(f):
+              excepts=[];done=0;first=0
+              for cell in range(f.shape[1]):
+                  h=gram(f[0,cell])[:,:,0].copy()
+                  for seg in range(3):
+                      g=gram(f[seg,cell])
+                      r=rows(g,h);v=[];n=3 if seg==0 else 0
+                      degree=-1
+                      for ids in [(0,1,2),(0,1,3),(0,2,3),(1,2,3)]:
+                          z=triple(r,ids)
+                          assert not np.any(z[:n])
+                          coeff=trim(z[n:].tolist())
+                          degree=max(len(coeff)-1,degree)
+                          if len(v)!=1:v=gcd(v,coeff)
+                      if degree!=150-n or len(v)!=1:
+                          excepts.append([cell,seg,degree,len(v)-1])
+                      else:done+=1
+                  if cell%64==0:print("CHECK",cell,done,len(excepts),flush=True)
+              return dict(complete=done,failed=excepts)
+          data=Path("coupled-state.npz").read_bytes()
+          assert hashlib.sha256(data).hexdigest()=="99623fed03fa4cb0b78a59c644280d4961e297b03cecf613bbe167d6c8cd65e6"
+          with np.load(io.BytesIO(data),allow_pickle=False) as z:
+              U=z['U'];V=z['V'];w=dyadic(z['wt'])
+              assert U.shape==(3,26,353,3,26,3) and V.shape==(3,26,225,3,26,3) and w.shape==(3,26)
+              assert np.all(z['wt']>0) and z['seam'][0]!=0
+              out={}
+              for name,A,R,k in [('band',U,z['x'],False),('cap',V,z['y'],True)]:
+                  assert not np.any(A[:,:,:,:,::2,:2]) and not np.any(A[:,:,:,:,1::2,2])
+                  c=verify(mid(A,R,w,z['seam'],k))
+                  out[name]=c
+                  print("HIGH_PROOF",name,c["complete"],len(c["failed"]),c["failed"][:12],flush=True)
+                  Path("upper.json").write_text(json.dumps(out))
+          HIGH_WORD
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin cb7ae7ead55d0bc6534eafa8f603c4a928daa832
-          git -C "$RUNNER_TEMP/readout-repo" show cb7ae7ead55d0bc6534eafa8f603c4a928daa832:topics/visible-flex-larger-amplitude/scripts/current-matrix-launch.json > prior.json
-          test "$(git hash-object prior.json)" = b4f0b872a8e986343831d23d7a1704c525d1041e
-          g++ -std=c++17 -O3 -ffp-contract=off -fno-fast-math -march=native -shared -fPIC ordinary.cpp -o ordinary.so
-          jobs=()
-          for s in 0 1 2 3; do
-            mkdir "piece$s"
-            ( cd "piece$s"; SECTION=$s python -u ../ordinary.py ) >"piece$s/check.log" 2>&1 &
-            jobs+=($!)
-          done
-          failed=0
-          for j in "${jobs[@]}"; do wait "$j" || failed=1; done
-          for s in 0 1 2 3; do tail -n 9 "piece$s/check.log"; done
-          test "$failed" = 0
-          python - <<'JOIN'
-          import json
-          a=sum([json.load(open("piece%d/roots.json"%i)) for i in range(4)],[])
-          assert len(a)==len(set(tuple(g[:4]) for g in a))==20736
-          print("OPEN_ROOTS",sum(bool(g[-1][3]) for g in a),flush=True)
-          json.dump(a,open("all-ordinary.json","w"))
-          JOIN
-          sha256sum ordinary.cpp ordinary.py all-ordinary.json
+          python -u high.py
+          sha256sum high.py upper.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-171
+          name: spatial-meridians-172
           path: |
-            ${{ runner.temp }}/ordinary.cpp
-            ${{ runner.temp }}/ordinary.py
-            ${{ runner.temp }}/all-ordinary.json
+            ${{ runner.temp }}/high.py
+            ${{ runner.temp }}/upper.json
