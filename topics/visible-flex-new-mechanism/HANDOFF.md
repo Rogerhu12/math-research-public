@@ -34,9 +34,9 @@
 
 ## C exact jet extension
 
-[第五球](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md)：初径 $D_0<2.065$，腰曲率半径 $>.206423$，末材宏超 $.3D_0$ 至少 $.00252292$，去标见证 $>.30944491$。六次真实改形得到第28层，初面和全部时相共用的新初度量随之重价。独立时材网上整谱差 .618047、焦比 1.055264、普通足比 1.039766、柱足超额 .005318。可恢复的六层实际系数见所引正文；全管与同度量仍缺。
+[第五球](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md)：初径 <2.065，末材宏超所需至少 .00252292，去标见证 >.30944491。六次真实改初面后第28层独网谱差 .618047、焦比 1.055264、普通足比 1.039766、柱足超额 .005318。首个有限柱袖工作网普通足比 1.358345，匹配真实出发轴速的肩部重接从同一28层读取。
 
-[双坡Hu球](results/R940-two-strong-excursions-of-the-full-hu-meridian-change-the-fixed-exterior-material-obstruction.md)：小幅物整管≥.29、谱误≤.592ppm，材幅不足。匀弧补相位的中心对称整圆纬在本宽口与管条件下材幅 $<.194D_0$。非圆纬形上的54个真实姿态步，独时网谱差 .125923、焦比 .999276、末双签较小者 .115353（要求≥.81）；端南帽 $r=.442$ 插值混剪余≥.01174585，须改变环上径向速度。实际系数与非刚体速度安装式见正文。
+[双坡Hu整帽位移定理](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md)：固定原手性初形、逐标不动的外段、两末帽保持 |z|≥.270；题管与1ppm迫全材位移 <.810≤.30D₀。原初15841点误差 <4.52e−8，31520整片全覆盖。该受限分支须改初形、外段或终帽半空间。25个非刚纬速实步在独网焦比1.086958，实际数组见[完整帽场](results/R940-two-strong-excursions-of-the-full-hu-meridian-change-the-fixed-exterior-material-obstruction.md)。
 
 ## D cap　Bour 环面的共同度量
 
