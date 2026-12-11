@@ -1,0 +1,22 @@
+{
+  "quad": 100,
+  "work": 3,
+  "audit": 4,
+  "times": 17,
+  "audit_times": 65,
+  "steps": 6,
+  "shape_columns": [
+    17,
+    19,
+    16,
+    13,
+    11
+  ],
+  "active": 34,
+  "motion_slack": 0.0006,
+  "radius_slack": 0.0008,
+  "motion_weight": 36,
+  "geometry_weight": 24,
+  "shape_step": 0.011,
+  "chart_step": 0.026
+}
