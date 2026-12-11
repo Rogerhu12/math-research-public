@@ -268,3 +268,5 @@
 - A [真实极点原型](notes/R940-the-first-physical-pole-family-and-the-corrected-mixed-coefficient.md) 原型真谱.03537、焦1.039未达标，实际混合系数差因子2已更正；保留全部内场并投影真实Hessian后续算。
 
 - A [两组Cartesian真解](notes/R940-two-actual-cartesian-implicit-integral-continuations-and-the-material-angle-successor.md) Hess支.2778及范数.0374、Gauss支Hess103，焦均未达；从Hess真实末场改解curl及相对范数，积分改分区精算。
+
+- A 在 .github/workflows/ 增加 analytic-oval-direct-material-angle-and-gram.yml，用于按真实腰弧钟积分角一形式，包含正规极截断的两偏导，独立比较完整相对谱。
