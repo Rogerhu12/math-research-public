@@ -85,12 +85,30 @@ class Fields:
             A.extend([embed(sp.kron(R,sp.csr_matrix(cos),format="csr"),cols*n,True),
                 embed(sp.kron(R,sp.csr_matrix(sin),format="csr"),cols*(n+1),False)])
             B.extend([u.ravel(),b.ravel()])
-        self.ops=A;self.base=np.stack(B)
-    def raw(self,x):
-        return self.base+np.stack([Q@x for Q in self.ops])
+        self.proto=A;self.base=np.stack(B)
+        self.p+=1
+        self.E=np.column_stack((1.-e(v),-e.deriv(1)(v)/L))
+        self.cp=np.cos(2*phi)
+        self.sp=np.sin(2*phi)
+        self.sigma=np.sqrt(cfg["pole_curvature"])
+    def raw(self,x,jac=False):
+        eta=x[-1]
+        if abs(eta)>4:raise ValueError("pole shear range")
+        d=np.sinh(eta);h=np.cosh(eta)
+        z=h-d*self.cp;zp=d-h*self.cp
+        p=self.sigma
+        W=np.stack([np.log(z),p*d*self.sp,2*d*self.sp/z,2*p*d*self.cp])
+        Wp=np.stack([zp/z,p*h*self.sp,2*self.sp/z**2,2*p*h*self.cp])
+        rows=[(0,0),(1,0),(0,1),(1,1),(2,0),(3,0)]
+        val=self.base+np.stack([Q@x[:-1] for Q in self.proto])
+        val+=np.stack([np.outer(self.E[:,j],W[i]).ravel() for i,j in rows])
+        if jac:
+            self.ops=[sp.hstack([Q,sp.csr_matrix(np.outer(self.E[:,j],Wp[i]).reshape(-1,1))],format="csr")
+                      for Q,(i,j) in zip(self.proto,rows)]
+        return val
 
     def rows(self,x,profile,common,jac=False,info=False):
-        u,b,us,bs,up,bp=self.raw(x)
+        u,b,us,bs,up,bp=self.raw(x,jac)
         cfg=self.cfg;m=len(self.phi);k=profile.k
         J,Jp,K,DK=profile.fields(common)
         J,Jp,K=[np.repeat(z,m) for z in (J,Jp,K)]
@@ -149,7 +167,7 @@ class Meridian:
     def evaluate(self,z,jac=False):
         P=self.profile;k=P.k;w=self.step
         J,Jp,K,DK=P.fields(z[:k])
-        u=self.q.base[0]+self.q.ops[0]@z[k:]
+        u=self.q.raw(z[k:],jac)[0]
         c=np.exp(u.reshape(-1,2));a=K[:,None]/c
         theta=w*(np.cumsum(a,axis=0)-.5*a)
         turn=w*a.sum(axis=0)
@@ -331,6 +349,7 @@ def main():
         o=Batch(cfg,marks(cfg,cfg["off"]),phi)
         if x is None:
             x=np.zeros(o.k+len(cfg["time_controls"])*o.p)
+            x[o.k+o.p-1::o.p]=cfg["start_eta"]
             log("FRAME_START",sha=save(out/"frame-input.npz",x),sites=o.N,variables=len(x))
             v=np.random.default_rng(501).normal(size=len(x));v/=np.linalg.norm(v)
             errors=[];cost,_,g,H=o.evaluate(x,True)
@@ -354,7 +373,7 @@ def main():
         checks=[]
         for t in ts:
             o=Fields(cfg,Y,np.linspace(0.,np.pi/2,168),t)
-            checks.append(o.rows(U(t),Q,x[:Q.k],info=True))
+            checks.append(dict(o.rows(U(t),Q,x[:Q.k],info=True),eta=float(U(t)[-1])))
         residual=[Meridian(cfg,t).evaluate(np.r_[x[:Q.k],U(t)])/cfg["axial_price"] for t in ts]
         log("FRAME_COLUMN_CHECK",sha=sha,checks=checks,actual_mirrors=np.stack(residual).tolist())
         measured=[physical(cfg,x,t,240,84) for t in ts]
