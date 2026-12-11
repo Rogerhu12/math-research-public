@@ -456,3 +456,16 @@ The spatial continuation inserts nine knots strictly beyond the support of the w
 |85|.0110912|.0110582|.00877732 to .00877735|1.003833|
 
 The finer time audit uses 149 shifted half-turn angles with the two axes and seven radial samples per span plus two collar points. The 9-node audit uses 127 shifted angles and independent radial offsets, so it can return a larger maximum. The last strongest sampled pair is $(3/4,1)$ with free common form. The original central first sine coefficient .115728 has fallen to .0071802 and then to $-.00015966$. The preference for a positive obliqueness was soft. The last sampled initial radius is 1.488024 with limiting half-chord discrepancy .89881265. The focal maximum occurs near the last pole at $v=.98302$. This branch is less accurate on that audit than the fixed-center 37-control family and retains a geometric violation at the test radius.
+
+## Enlarging both angular parities after the first tail solve
+
+Use the 1,790-step fourth pair, before the 5,660 extra axis-resolved steps. Insert 15 distinct interior knots and pad the two parity families from 30 and 12 to 41 and 19 coefficients each. At entry this is an inclusion of both endpoint functions, with all scalar geometry variables and all boundary jets unchanged. The new space has $6\cdot54\cdot60=19440$ independent Cartesian coefficients. [script](https://github.com/Rogerhu12/math-research-public/blob/5360d19186231a989716080e8e503696e4295be9/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/5360d19186231a989716080e8e503696e4295be9/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48877975464. Archive 16572431370 SHA-256 9cb1f9900be88b2ba33ca8c9f3538c9902fe57ed43cf66b33e0a9ca9f4723ae0. pair-0.npz SHA-256 c5f688897588f6671af84b0252eb95318e011d0a206b814802acae4d486ca09f, pair-1.npz SHA-256 c31d4cbb9e51caf374215abe98deb959ba3e5ec664656f1b8b78e95fce5d7fbe.
+
+Use the same signed stress and radial preconditioning as in the [first tail calculation](#the-axis-collar-and-the-two-signed-spectral-tails-of-the-fourth-pair). The maximum of the six best directional derivative errors is below $2.48\cdot10^{-6}$. At entry, 23 training sites exceed one ppm and the maximum is 1.015821 ppm near the first axis. Both later tests use the original evaluator, with different radial and angular offsets from training.
+
+|steps in the larger space|training ppm|253 ppm|391 ppm|391 peak $(v,\phi)$|
+|---|---:|---:|---:|---|
+|2580|.68515|.75763|.75564|.0931311, 0|
+|5840|.70211|.72440|.73293|.0806645, 3.1269051|
+
+The 391-angle signed peaks are .732925 and .706382 ppm in magnitude at the last step. Its initial radius is below 1.487492 and sampled focal ratio below .981839 at .299. The same physical waist gives the same .89981294 half-chord change. These are finite checks of the common mean of two actual end forms on one material sphere. The mean changed during optimization, so reduction in this table does not satisfy fixed-metric refinement.

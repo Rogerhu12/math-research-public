@@ -558,3 +558,5 @@
 - 2026-12-11 21:40:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[斜镜无迹极喷](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#oblique-return-with-off-node-prices-and-the-two-traceless-polar-entries) 5227元85步，65钟共中心.011059、逐点最优.008778、焦1.00384。中心一谐波回近零，未过。
 
 - 2026-12-11 21:43:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全时固定初面积闭球](results/R940-one-initial-area-form-through-a-complete-thick-motion-of-the-third-pair-of-mirrored-spheres.md) D₀<2.989，整程reach≥.29897，同末两号材差>.89992111275、像差正；逐点同初面积、整腰两极同张量且整纬平均联络同。另一版本保两3.25ppm端物。仍欠内盘两向。
+
+- 2026-12-11 21:42:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[增频实端](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#enlarging-both-angular-parities-after-the-first-tail-solve) 保腰极19440位置元5840步，独网双端.72440/.73293ppm。另验整盘.81ppm、整时法管和全时内盘。
