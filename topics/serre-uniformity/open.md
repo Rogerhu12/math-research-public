@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-quadratic-gain-in-the-cm-parameter-for-the-deeper-b2-blocks**](results/R2119-a-quadratic-gain-in-the-cm-parameter-for-the-deeper-b2-blocks.md) 已证明。整 B2 且 9 整除 p+1 时，若 t=v₃d≥1，三大块与两条有理点的形式参数深度都至少为 1+2t/3，两点在三处可被 3 的上取整 2t/3 次幂整除。三次亏损素数 q 不整除 6p 时，两点的归一化纵坐标分母都含 q 的 2v_qd 次幂。
+
+同一对实际点的分母下界尚未超过它们的可用高度上界。t 为负时还需要另一种三处计算。 将 CM 点附近的参数改为两个二挠根的距离比。三元组中的一阶变化相消，并在特征三的非约化系数环上保留整系数的额外因子三。
+
 [**R2119-opposite-central-characters-and-simultaneous-local-triples-in-deep-b2**](results/R2119-opposite-central-characters-and-simultaneous-local-triples-in-deep-b2.md) 已证明。整 B2 且 9 整除 p+1，若 k 为零，则两条真实大块有理点的三分点中心特征精确互为相反数。在 p 与二处两点都局部三整除。两特征在三以外只能分歧于 p 为局部立方的分裂三次亏损素数。
 
 仍需排除这对相反特征的实现。即便两条特征均为零，也只给两点同时全局三整除，未排除更深或非零细块。 用在复共轭下唯一归一的 1−ω 除点，使两点之和等于有序大块。利用二处的消失同时消去可能的导子九特征。

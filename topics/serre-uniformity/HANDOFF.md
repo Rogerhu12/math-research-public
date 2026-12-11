@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：6e2e67412a8415800b184fb5e3669a329de16637。
+最近读过 README 的提交：3086f25bcfc7eb230fe64191aa6090493875c176。
 
 ## 近期已证明
+
+- [**R2119-a-quadratic-gain-in-the-cm-parameter-for-the-deeper-b2-blocks**](results/R2119-a-quadratic-gain-in-the-cm-parameter-for-the-deeper-b2-blocks.md) 已证明。整 B2 且 9 整除 p+1 时，若 t=v₃d≥1，三大块与两条有理点的形式参数深度都至少为 1+2t/3，两点在三处可被 3 的上取整 2t/3 次幂整除。三次亏损素数 q 不整除 6p 时，两点的归一化纵坐标分母都含 q 的 2v_qd 次幂。
 
 - [**R2119-opposite-central-characters-and-simultaneous-local-triples-in-deep-b2**](results/R2119-opposite-central-characters-and-simultaneous-local-triples-in-deep-b2.md) 已证明。整 B2 且 9 整除 p+1，若 k 为零，则两条真实大块有理点的三分点中心特征精确互为相反数。在 p 与二处两点都局部三整除。两特征在三以外只能分歧于 p 为局部立方的分裂三次亏损素数。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-both-individual-descent-classes-from-the-ordered-binary-cover-of-the-actual-b2-blocks**](results/R2119-both-individual-descent-classes-from-the-ordered-binary-cover-of-the-actual-b2-blocks.md) 已证明。整 B2 且 3 恰整除 p+1 时，给每个真实同源邻点加上二挠全序，显式提升到 1−ω 覆盖。实际两条有理三分之一点的下降类分别由 p 处的原点约化及各亏损素数的符号唯一确定，三进两种情形全含。此前至多三组的歧义消除。
 
-- [**R2119-a-multiscale-taylor-argument-for-all-three-fibers-on-the-double-zero-branch**](results/R2119-a-multiscale-taylor-argument-for-all-three-fibers-on-the-double-zero-branch.md) 已证明。双零分支按射影剩余向量的总质量估计 Oδ(H/p^(1+δ)) 对所有大 p 统一提高到分母及 T 的 δ<1/3 和 A 的 δ<3/7。特别 H 至少为 p^(7/3−ε)log p 的常数倍，不再区分 p 模 3。
-
 ## 当前缺口和工作文件
 
-仍需排除这对相反特征的实现。即便两条特征均为零，也只给两点同时全局三整除，未排除更深或非零细块。
+同一对实际点的分母下界尚未超过它们的可用高度上界。t 为负时还需要另一种三处计算。
 
-用在复共轭下唯一归一的 1−ω 除点，使两点之和等于有序大块。利用二处的消失同时消去可能的导子九特征。
+将 CM 点附近的参数改为两个二挠根的距离比。三元组中的一阶变化相消，并在特征三的非约化系数环上保留整系数的额外因子三。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
