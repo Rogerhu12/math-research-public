@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-the-even-trace-test-on-two-adjacent-graphs-for-every-fourfold-decomposition",
+  "summary": "将每一次四维分解精确化成两张相邻 p 图之一的偶迹 Kani 判据。给定 X 后至多 2(p−1) 个候选范数，纯虚自同态在模 p 上的方向也完全指定。",
+  "gap": "这仍允许小判别式 CM 处的高度重合。要从有限域条件转到同步高度或全局矛盾。",
+  "more": "继续分析指定纯虚自同态与实际 Frobenius 的整交换关系。",
+  "msg": "reduce every fourfold decomposition to an even-trace test on two adjacent surface graphs"
+ }
+]
