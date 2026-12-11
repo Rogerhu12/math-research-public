@@ -319,3 +319,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.528.** [A single higher-precision derivative can certify finiteness even with zero reduction](results/R57-528.md). 选一个或两个 ℓ≡−1 mod 4q^(2a−1) 的辅助素数。只要其经典导数点在环类域内不可被 qᵃ 整除，原曲线的通常 Ш[q∞] 即有限，若该类阶为 qˢ>1，原 Ш[qᵃ] 长度至多 2(a−s)。
 
 - **R57.529.** [The exact loss in the tower bound and a minimum number of classical derivatives](results/R57-529.md). 若任一经典剩余导数非零，所有非零层的长度均恰为 2(kⱼ+1)，最少辅助素数个数等于两符号维数较大者减一。若全零，则长度上界改进为 2kⱼ，任一层 kⱼ≤2 即可消去原 Ш[q]。
+
+- **R57.530.** [A cubic coefficient in characteristic q and a tangent test at fundamental discriminant](results/R57-530.md). 第一层旧平凡迹的局部参数赋值为三，等价于基本判别式处一项导数赋值为二，也等价于剩余域上对应微分的二阶系数非零。任一条件推出原曲线的通常 Ш[q∞]=0。
