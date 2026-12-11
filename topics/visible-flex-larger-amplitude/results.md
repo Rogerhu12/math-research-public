@@ -306,3 +306,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1807](results/R1807-smooth-wide-disk-shoulders-on-the-genuine-four-turn-collar.md) fits the actual smooth shoulder with high and low disk placements, verifies its six material jets, and records the interior rank, metric and rolling failures of all four words.
 
 - [R1815](results/R1815-finite-metric-tests-on-explicitly-embedded-high-and-low-saddle-shoulders.md) tests three constrained physical fields on four embedded radial-graph motions, with a closed-form positive slope density and complete independent metric and rolling failures.
+
+- [R1804](results/R1804-closed-motions-joining-mean-curvature-balanced-noncongruent-isometric-spheres.md) gives arbitrarily small physical changes producing thick noncongruent isometric endpoints of equal total mean curvature and joins them with three genuine common-metric patches and exact global angular metric.

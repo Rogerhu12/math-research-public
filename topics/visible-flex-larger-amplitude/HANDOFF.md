@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 3a24413b824b84deb3566b392a4e31ad0848794c
+Latest README comparison: d125330dba26bb8f9c7b1ca19d3abea101a11eae
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/60d4c879ba8e352ae72a49f79104f267e71b56bc/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -35,3 +35,5 @@ Latest README comparison: 3a24413b824b84deb3566b392a4e31ad0848794c
 [R1807](results/R1807-smooth-wide-disk-shoulders-on-the-genuine-four-turn-collar.md) fits the actual smooth shoulder with high and low disk placements, verifies its six material jets, and records the interior rank, metric and rolling failures of all four words.
 
 [R1815](results/R1815-finite-metric-tests-on-explicitly-embedded-high-and-low-saddle-shoulders.md) tests three constrained physical fields on four embedded radial-graph motions, with a closed-form positive slope density and complete independent metric and rolling failures.
+
+[R1804](results/R1804-closed-motions-joining-mean-curvature-balanced-noncongruent-isometric-spheres.md) gives arbitrarily small physical changes producing thick noncongruent isometric endpoints of equal total mean curvature and joins them with three genuine common-metric patches and exact global angular metric.
