@@ -68,7 +68,7 @@ def install_target():
     assert "b=self.T@x[:k];" in s
     s=s.replace("b=self.T@x[:k];","b=self.T@x[:k]+self.offset;")
     s=s.replace("vals.append(cfg['high']*cfg['sharp']*np.logaddexp(w,0.))",
-        "u=np.maximum(e-cfg['goal'],0.)\n                vals.append(cfg['high']*np.where(u<cfg['sharp'],u*u/(2*cfg['sharp']),u-cfg['sharp']/2))")
+        "u=np.maximum(e-cfg['goal'],0.)\n            vals.append(cfg['high']*np.where(u<cfg['sharp'],u*u/(2*cfg['sharp']),u-cfg['sharp']/2))")
     s=s.replace("c=sign*cfg['high']*np.exp(-np.logaddexp(-w,0.))",
         "c=sign*cfg['high']*np.minimum(u/cfg['sharp'],1.)")
     g=cap.__dict__.copy();exec(s,g);old.evaluate=g["evaluate"]
