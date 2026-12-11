@@ -49,3 +49,21 @@ $$\delta_{\rm mat}\le m\sqrt{3\varepsilon/(1-\varepsilon)}\;\operatorname{diam}_
 The estimate also bounds the witness minimized over proper rigid motions when all the edge poses are proper. Thus a certified endpoint marked motion $L$ and any upper intrinsic diameter $U$ enforce $\varepsilon\ge L^2/(L^2+3m^2U^2)$. A sequence approaching exact common metric at fixed positive macro motion must refine its number of straight physical edges or introduce new nonlinear sections. This conclusion applies to the polygonal interpolants.
 
 The implementation bounds the initial intrinsic diameter independently of the material shear by using the raw initial torus parameters. Each shortest coordinate lift has both increments in $[-1/2,1/2]$. It suffices to bound one half of $\max\{|F_u+F_v|,|F_u-F_v|\}$ on the periodic sheet. Each raw Cartesian derivative is a positive spline average of first differences. Any two contributing first differences at the same station differ in their two lattice indices by at most eight, since the spline degree is five. Maximizing the norms of their sums and differences in this enlarged neighborhood bounds both directional derivatives. The ambient conformal factor is bounded above by $(1-|b|\sup|X|)^{-2}$. The positive initial area scale cancels in $L/U$. This produces an independent edge-count requirement with directed inputs on the actually selected initial surface.
+
+## All interpolation times at a fixed material site
+
+With each time measured by the interpolation fraction $v\in[0,1]$, the two tangent rows $a(v),b(v)$ and all three spatial second derivatives are affine in $v$. Even after a smooth change of the time clock, their ranges are the same. For tangent rows whitened by the fixed metric, put $T=|a|^2+|b|^2$ and $D=|a\times b|^2$. The lower threshold $\ell=1-\epsilon$ holds exactly when $T-2\ell\ge0$ and $D-\ell T+\ell^2\ge0$ on the whole interval. These have degrees at most two and four. The upper threshold $1+\epsilon$ needs the two endpoints because the Gram matrix is matrix-convex in $v$. All directions in the material tangent plane are included.
+
+For the physical rows before whitening write $G=(a,b)(a,b)^T$, $N=a\times b$, $D=|N|^2$, $B_{ij}=N\cdot F_{ij}$, and $P=\operatorname{tr}(\operatorname{adj}(G)B)$. At an immersion $D>0$. The two focal windows $|r\kappa_i|\le1$ are equivalent to the following three polynomial inequalities:
+$$
+4D^3-r^2P^2\ge0,\qquad
+J=D^2+r^2\det B\ge0,\qquad
+J^2-r^2D P^2\ge0 .
+$$
+Indeed, both eigenvalues of each real symmetric metric-normalized matrix $I\pm rS$ are nonnegative precisely when its trace and determinant are nonnegative. The mean-curvature trace is $P/D^{3/2}$ and the Gaussian curvature is $\det B/D^2$. These three tests have degrees at most 12, 8 and 16. For an ordered pair of distinct material sites, $d(v)=F(v,q)-F(v,p)$ is affine. The two signed normal-ball tests reduce to the single degree-eight condition
+$$
+D(v)|d(v)|^4-4r^2[N(v)\cdot d(v)]^2\ge0 .
+$$
+A separate strict lower bound on $|d|^2$ detects the potential coincidence of distinct sample points.
+
+The implementation bounds the polynomials in the Bernstein basis with outward binary64 intervals, including the rotation reconstructed from the integer quaternion. A negative value at a dyadic parameter gives a specific failing time, and budget-limited branches remain unresolved. These checks treat each supplied binary jet as exact. The numerical quadrature, spatial continuum, and ordered pairs outside the selected pressure set require separate enclosures. The endpoint selector also admits independently changed raw spline sections at indices 164 and 315, where a previous directed harmonic calculation found a discrepancy. The retained vertex labels specify which full interior shape entered each edge.

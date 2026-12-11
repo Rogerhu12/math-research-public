@@ -170,7 +170,7 @@ def main():
     qi=np.arange(len(q));gi=len(q)+np.arange(len(qg));hi=len(q)+len(qg)+np.arange(len(qh))
     L=np.linalg.inv(np.linalg.cholesky(ref.at(q)))
     cand=np.unique(np.r_[np.linspace(0,len(ts)-1,49).astype(int),[np.argmin(abs(ts-t)) for t in np.linspace(0,1,33)],
-                         0,1,2,3,4,7,12,23,32,64,140,164,168,192,193,194,292,len(ts)-1])
+                         0,1,2,3,4,7,12,23,32,64,140,164,168,192,193,194,292,315,len(ts)-1])
     modes=[(0,0.),(0,.125),(1,.125),(0,-.125)]
     proj=fit.Projector()
     endpoint_nets=[]
@@ -186,15 +186,27 @@ def main():
         if any(np.array_equal(ends,m[0]) for m in endpoint_nets):continue
         endpoint_nets.append((ends,np.zeros_like(endpoint_nets[0][1])))
         modes.append(('affine_harmonic',j))
+    released=np.array([164,315],dtype=int)
+    interior,interior_response=affine_candidates(K[released],fit,ref)
+    new_sections={}
+    for slot,k in enumerate(released):
+        new_sections[int(k)]={}
+        for idx,world in enumerate(interior[:,slot]):
+            if np.array_equal(world,K[k]):continue
+            if any(np.array_equal(world,v) for v in new_sections[int(k)].values()):continue
+            new_sections[int(k)][-idx-1]=world
     vertices=[];jets=[];groups=[]
     length=len(cand)
     for z,k in enumerate(cand):
         ids=[]
-        for mode in (range(len(modes)) if z in (0,length-1) else (0,)):
+        options_here=range(len(modes)) if z in (0,length-1) else (0,*new_sections.get(k,{}))
+        for mode in options_here:
             Y=K;ls=layers
-            if mode:
+            if mode>0:
                 Y=K.copy();ends,M=endpoint_nets[mode];Y[k]=ends[0 if z==0 else -1]
                 ls=layers+[M]
+            elif mode<0:
+                Y=K.copy();Y[k]=new_sections[k][mode]
             ids.append(len(vertices));vertices.append((int(k),mode))
             jets.append(section(Y,int(k),ts,g,ls,A,pool))
         groups.append(ids)
@@ -240,7 +252,8 @@ def main():
     base=old.get('peak',old['baseline'])
     S=dict(source=fit.digest(K),target=ref.sha,baseline=base,endpoint=ep,
            material_sites=len(q),geometric_sites=len(qg),times=tt.tolist(),selected=False,rounds=[],
-           endpoint_modes=modes,endpoint_pairs=endpoints,vertices=vertices,affine_period_trials=affine_info)
+           endpoint_modes=modes,endpoint_pairs=endpoints,vertices=vertices,affine_period_trials=affine_info,interior_marked_response=interior_response,
+           released_interior_knots=released.tolist())
     incoming=[[] for _ in tt];edges=[];raw_save=dict(knot_index=cand,material=q,geometry=qg)
     def save():
         fit.report(o,OUT,S);np.savez_compressed(o/PAR,**raw_save)
@@ -334,13 +347,37 @@ def main():
             r['geometric_exclusions']=[k for k in path if edges[k]['geometry']*scale>=1]
             for k in r['geometric_exclusions'][:2]:enrich(k,best_seen,scale)
             save();continue
+        from section_edge_polynomials import verify
+        wrong=[];tensor_wrong=[];unresolved=0
+        for k in path:
+            e=edges[k];i,j=e['i'],e['j']
+            key=str((first,last))
+            box=e.setdefault('all_time_binary_jets',{})
+            if key not in box or box[key]['epsilon']>best_seen-1e-7:
+                box[key]=verify(jets[i][gi],jets[j][gi],white[i],white[j],
+                                np.asarray(e['q']),radius*scale,best_seen-1e-7,g['fun'])
+                box[key]['epsilon']=best_seen-1e-7
+            proof=box[key]
+            if any(w['negative'] for w in proof['metric']):
+                e['lower']=max(e['lower'],proof['epsilon']);e['cost']=max(e['cost'],e['lower'])
+                tensor_wrong.append([k,proof['metric']])
+            if any(w['negative'] for w in proof['focal']+proof['pair']):
+                e['geometry']=max(e['geometry'],float(np.nextafter(1./scale,np.inf)))
+                wrong.append([k,proof['focal'],proof['pair']])
+            unresolved+=sum(w['undecided'] for w in proof['focal']+proof['pair']+proof['metric'])
+        if wrong or tensor_wrong:
+            r['all_time_signed_foot_exclusions']=wrong;r['all_time_tensor_exclusions']=tensor_wrong;save();continue
+        r['all_time_polynomial_remainders']=unresolved
+        r['all_time_binary_site_rows']=[dict(edge=k,**edges[k]['all_time_binary_jets'][str((first,last))]) for k in path]
         r['physical_upper']=bound
         best_seen=bound
         rows=[[int(cand[edges[k]['i']]),int(cand[edges[k]['j']]),*edges[k]['q']] for k in path]
         S.update(selected=True,peak_interval=[max(edges[k]['lower'] for k in path),bound],
                  geometry_peak=scale*max(edges[k]['geometry'] for k in path),pose_edges=rows,
                  endpoint=proofs[first,last],selected_endpoint_modes=[vertices[first][1],vertices[last][1]])
-        raw_save.update(pose_edges=np.array(rows,dtype=np.int64),endpoint_modes=np.array(S['selected_endpoint_modes']));save()
+        S['pose_vertex_modes']=[[vertices[edges[k]['i']][1],vertices[edges[k]['j']][1]] for k in path]
+        raw_save.update(pose_edges=np.array(rows,dtype=np.int64),endpoint_modes=np.array(S['selected_endpoint_modes']),
+                        pose_vertex_modes=np.array(S['pose_vertex_modes'],dtype=int));save()
         hmax=0.;area=[];Hstar=ref.period(hshape)
         for k in path:
             e=edges[k];i,j=e['i'],e['j'];R=Rotation.from_quat(e['q']).as_matrix()
