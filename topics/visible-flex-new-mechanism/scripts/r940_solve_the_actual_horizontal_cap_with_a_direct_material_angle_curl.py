@@ -93,8 +93,21 @@ def main():
                     o.evaluate(x)
                 w.a.s.log("SHARED_GLOBAL_TARGETS",old_area=float(X[0]),area=float(x[0]),
                     total_mean=float(x[k]),old_endpoints=[f0.tolist(),f1.tolist()])
-        if j==0:gn.derivative_audit(o.f.obj[0],o.physical(x,0)[0])
+        if j==0:
+            gn.derivative_audit(o.f.obj[0],o.physical(x,0)[0])
+            if cfg.get("derivative_only",False):return
         w.a.s.log("SUPPORT_CURL_START",stage=j,actual=o.evaluate(x,info=True),sites=o.n,unknowns=len(x))
+        def checkpoint(z,iteration,cost,mu):
+            target=out/"support-curl-live.npz";temp=out/"support-curl-live.tmp"
+            with temp.open("wb") as handle:
+                np.savez_compressed(handle,X=z,seed=seed,B=global_integrals.B,
+                    axes=np.array(global_integrals.axes),implicit=True,quad=np.array([16,64]),
+                    scalar_times=np.array([0.,.5,1.]),stage=j,iteration=iteration,cost=cost,mu=mu)
+            temp.replace(target)
+            w.a.s.log("PHYSICAL_CHECKPOINT",stage=j,iteration=iteration,cost=cost,mu=mu,
+                sha=hashlib.sha256(target.read_bytes()).hexdigest())
+        o.checkpoint=checkpoint
+        checkpoint(x,0,0.,cfg["mu"])
         x=clock.solve(o,x)
         file=out/f"support-curl-{j}.npz"
         np.savez_compressed(file,X=x,seed=seed,B=global_integrals.B,axes=np.array(global_integrals.axes),
