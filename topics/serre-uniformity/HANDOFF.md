@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：a953b07aa7c6fa2b3035ccd9c30707ed6897a28c。
+最近读过 README 的提交：d9617c5c2688b7dbb59f2a5918af69d74cc1fc0a。
 
 ## 近期已证明
+
+- [**R2119-recovering-the-original-local-classes-with-a-small-product-of-auxiliary-primes**](results/R2119-recovering-the-original-local-classes-with-a-small-product-of-auxiliary-primes.md) 已证明。只用乘积对数 O(p log p) 的辅助素数和相应标记约化，恢复任意分母下全部通过极点检验方向的 p 局部类，含不正则方向。整点及固定一般 j₀ 用一个 ℓ≡1 mod p、ℓ≤(3+2/(p−1))^{(p−1)/2} 就至多余两个提升。另一组乘积同界的素数只留 ≤(p−3)/6 对歧义，任意分母单用后一组至多余 p/3 个提升。
 
 - [**R2119-a-common-field-at-the-split-poles-and-a-two-prime-restriction-without-a-class-number-hypothesis**](results/R2119-a-common-field-at-the-split-poles-and-a-two-prime-restriction-without-a-class-number-hypothesis.md) 已证明。无条件地，对每条原曲线有同一初等交换扩张 M/Q(ζ_p)，次数 p^b，b≥(log 24)p/(4 log p)−O(1)，使每个 q≡1 mod p 的真极点都有一个上位在 M 中全分裂。域取自只依赖 p 的有限表。所有原曲线的这类极点对共同通过一个相对密度 ≤exp(−(log 24)p/4+O(log p)) 的显式条件。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-joint-defects-for-two-free-parameters-of-receiving-fields-in-the-good-supersingular-case**](results/R2119-joint-defects-for-two-free-parameters-of-receiving-fields-in-the-good-supersingular-case.md) 已证明。好约化至扭曲时，取 p^{2s} 个不同接收域，固定点格的饱和商与标记的 Sha 关系群同时满足 |Q||R₀|≥p^{aN}，a=⌊m/2⌋−⌊(b+s−1)/2⌋，N 为域数减一。原第 2b 层在秩增长有指数节省时，模去交域的关系群中有数量级 p^b 的独立大阶元素。
 
-- [**R2119-a-second-heisenberg-extension-from-the-simplest-cubic-unit-and-the-untwisted-source**](results/R2119-a-second-heisenberg-extension-from-the-simplest-cubic-unit-and-the-untwisted-source.md) 已证明。整 B2 奇参数线上，取最简三次域 F 及 K=F(ω)。由最简三次单位及 (c²+c+1)/3 构造第二个 Heisenberg 扩张，给出 K 上反型三次平面，在 2,p 全分裂。三处导子指数依次为 8,6,2，逐一确定源支撑上分解。
-
 ## 当前缺口和工作文件
 
-需从联合条件限制单条曲线大极点的总赋值，仍容许无此类极点的原点。
+这些检验仍依赖原标记约化，须排除同一原点在各辅助处都给出相容值。
 
-把同一组在 p 处局部平凡的全局类用在任意多个辅助素数及所有极点上，求出单个原点的更强限制。
+针对残余标记不能由 j 决定的情形，考察同一批小素数上局部数据的联合限制。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
