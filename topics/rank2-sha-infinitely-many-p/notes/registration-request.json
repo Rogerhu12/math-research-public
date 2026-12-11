@@ -1,25 +1,20 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "entries": [],
   "supplements": [],
-  "literal_repairs": [
+  "entries": [
     {
-      "paths": [
-        "notes/2026-12-11-the-two-divided-unary-returns-and-the-fixed-lame-primitive-next-to-the-original-inert-harmonic.md",
-        "results/R1979-the-two-divided-unary-returns-and-the-fixed-lame-primitive-next-to-the-original-inert-harmonic.md"
-      ],
-      "changes": [
-        {
-          "before": "Differentiating the remaining factors gives the two Pascal contributions with multipliers \\(n-1-j-(r-j)=n-1-r\\) and \\(1\\).",
-          "after": "For the other terms with \\(0\\le j\\le r\\), remove the common falling factorial \\((n-1-j)_{\\underline{r-j}}\\). The two contributions add by\n\\[\n \\binom rj(n-1-r-j)+\\binom r{j-1}(n-j)\n   =\\binom{r+1}j(n-1-r),\n\\]\nusing \\(j\\binom rj=(r+1-j)\\binom r{j-1}\\). The new top derivative has coefficient one.",
-          "count": 1
-        }
-      ],
-      "message": "Display both exact Pascal contributions in the Lamé jet recursion",
-      "summary": "R1979 式 (5) 展开两个乘数，保留微分幂次的 −j 及相邻项的抵消，递推和所有取值公式不变。"
+      "number": 1980,
+      "source": "notes/2026-12-11-the-degree-three-hecke-correspondence-and-a-simple-pole-return-for-the-original-supersingular-hankel-functional.md",
+      "result": "results/R1980-the-degree-three-hecke-correspondence-and-a-simple-pole-return-for-the-original-supersingular-hankel-functional.md",
+      "title": "A degree-three Hecke correspondence and a simple-pole return for the original supersingular Hankel functional",
+      "summary": "在三同源边上极化真实标记分母，得到只用原调和分子数值的完整普通简单极公式。原测试于所有 Cartier 核上消失时，对应 Serre 类落入 Frobenius 像。"
     }
   ],
   "read_results": [
-    1979
-  ]
+    1980
+  ],
+  "read_note_paths": [
+    "notes/2026-12-11-complementary-jacobi-quadrature-and-a-linear-window-of-complete-marked-residue-moments.md"
+  ],
+  "locate_inert_weight_one": true
 }
