@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3a24052b31e1052a9820f2534e29a4098e940508
+最近读过的提交：0bf402c22a4e0b1ce87f170259628dc30170c37d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 
 ## 新增数学结论
 
-### R1927：One infinite sequence with every even reference moment primitive and arbitrary Selmer rows
-
-固定任一充分大惯性研究素数，存在无穷辅助素数序列，任意非空有限偶子集的真实参考混合矩同时都是单位。深度下界及原曲线整个剩余 Selmer 群上的局部行均可逐步指定。[完整证明](results/R1927-one-infinite-sequence-with-every-even-reference-moment-primitive-and-arbitrary-selmer-rows.md)。
-
 ### R1928：Primitive auxiliary characters at several distinct ordinary study primes without a prior native jet evaluation
 
 在满足实类数条件的普通不规则素数，直接用原有极函数证明未扭反向测度的μ为零；真实辅助Euler位移给同一辅助理想上的多研究素正密度结论。37和103无条件适用，保留其原未扭导数的未知值。[完整证明](results/R1928-primitive-auxiliary-characters-at-several-distinct-ordinary-study-primes-without-a-prior-native-jet-evaluation.md)。
@@ -38,3 +34,7 @@
 ### R1931：The exact usual Fitting ideal of each full inert mixed coordinate
 
 惯性研究素数上，对任意偶数个惯性辅素，参考矩为单位时原有界整表混合矩生成通常 Selmer 群只在这些辅位换横截条件后的第零 Fitting 理想。用高权降回原系统的生成性和同一局部化方阵，精度不折半。[完整证明](results/R1931-the-exact-usual-fitting-ideal-of-each-full-inert-mixed-coordinate.md)。
+
+### R1932：Full relative Kato lifts for every strict torsor with auxiliary ramification only at transposition reflection primes
+
+每个真实严格类的已归一 Kato 双列均可升入整条带标记曲线的相对 étale 二阶上同调。Lefschetz 铅笔确保惯性固定标，额外允许分歧均可限制到旧射线上的单对换反射素位，各处实际惯性行只在两标间取相反值。[完整证明](results/R1932-full-relative-kato-lifts-for-every-strict-torsor-with-auxiliary-ramification-only-at-a-single-transposition.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1932（Full relative Kato lifts for every strict torsor with auxiliary ramification only at transposition reflection primes）**。每个真实严格类的已归一 Kato 双列均可升入整条带标记曲线的相对 étale 二阶上同调。Lefschetz 铅笔确保惯性固定标，额外允许分歧均可限制到旧射线上的单对换反射素位，各处实际惯性行只在两标间取相反值。[完整证明](results/R1932-full-relative-kato-lifts-for-every-strict-torsor-with-auxiliary-ramification-only-at-a-single-transposition.md)。
+
 - **R1931（The exact usual Fitting ideal of each full inert mixed coordinate）**。惯性研究素数上，对任意偶数个惯性辅素，参考矩为单位时原有界整表混合矩生成通常 Selmer 群只在这些辅位换横截条件后的第零 Fitting 理想。用高权降回原系统的生成性和同一局部化方阵，精度不折半。[完整证明](results/R1931-the-exact-usual-fitting-ideal-of-each-full-inert-mixed-coordinate.md)。
 
 - **R1930（A fixed Galois trace test from all ordinary and supersingular points）**。固定 q，把真实邻点正号 Kummer 类送入奇中心角矩阵，得到固定曲线上的一阶表示。若原 Selmer 维至少三，则其紧支撑一次上同调在每个指定反射元的迹的一阶项在完整中心环上为零。普通项按 π 所在阶合并，给出 q 射影阶含 p 时也成立的 Kummer 抵消。任一非零元足以证通常 p 主部为零。 对每个充分大 p 及随后所有充分大辅助 q，证明几何 Kummer 满像。[完整证明](results/R1930-a-fixed-galois-trace-test-from-all-ordinary-and-supersingular-points.md)。
