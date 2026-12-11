@@ -201,3 +201,5 @@
 - [R1946](results/R1946-two-tangent-test-for-the-time-degree-of-a-material-motion.md) excludes an actual quadratic Cartesian interpolation of the R1808 pair even at .0012 angular error and a quartic at 2e−10, for arbitrary endpoint poses. It also gives the two-tangent test for changed initial shapes.
 
 - [R1942](results/R1942-cartesian-displacements-through-the-whole-disk-and-the-actual-shoulder.md) joins both full disks and the shoulder by common position controls. Six-jet seam and waist errors are below 1.5e−12 on final checks. The best of four full Gram maxima is .00134818. The updated metric problem starts from these continuous spatial fields.
+
+- [R1954](results/R1954-first-contact-on-the-balanced-disk-with-a-shallow-rim-slope.md) uses the full off-diagonal Codazzi term at first contact. A barrier from 3.000 at the rim to 3.014 on the whole disk has inward derivative ratio .56. Only a rim first contact remains possible.
