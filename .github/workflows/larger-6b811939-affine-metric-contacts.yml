@@ -1,0 +1,301 @@
+name: Common affine initial forms on the R2265 material sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-affine-metric-contacts.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  affine:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: spatial-joined-199-*
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/weights
+      - name: Fit the full tensor and independently read all transformed tangent directions
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > affine_contacts.py <<'AFFINE'
+          """Signed tangent contacts for global affine changes of the R2265 material positions."""
+          import glob
+          import hashlib
+          import json
+          from pathlib import Path
+          
+          import numpy as np
+          from scipy.optimize import linprog
+          import joined as J
+          
+          S, C, T, A = J.S, J.C, J.T, J.A
+          TIMES = [5/256, .015225383132953851, .2730435313490123, .5, .51953125,
+                   .7566990905482439, 1.]
+          SCALE = 1.e9
+          
+          def load_geometry():
+              basis, curve = C.previous()
+              S.L0 = J.repaired(S.L0, S.d, S.k)
+              S.Lo = J.repaired(S.Lo, S.Do, S.Ko)
+              basis = J.repaired(basis, 59, 32)
+              fourth, paths = J.spectral()
+              weights = {}
+              for path in sorted(glob.glob("weights/joined*.npz")):
+                  with np.load(path, allow_pickle=False) as f:
+                      weights.update({float(t): w[-1].copy() for t,w in zip(f["t"],f["weights"])})
+              assert len(weights) == 519 and all(t in weights for t in TIMES)
+              return basis,curve,fourth,paths,weights
+          
+          def sections(geometry, dims):
+              basis,curve,fourth,paths,weights = geometry
+              coord = J.coords(*dims)
+              grid,op,d4 = J.grid(coord,basis,fourth)
+              init = C.tangent(grid,op.baseline(0.) + op.real(curve(0.)))
+              fields = []
+              for t in TIMES:
+                  f = op.baseline(t) + op.real(curve(t))
+                  for a,p in zip(weights[t][:3],paths):
+                      f += a*d4.real(p(t))
+                  fields.append(f)
+              for lev in range(3):
+                  shape,nodes,ts,Z,_ = T.states(lev)
+                  A.install(shape,nodes)
+                  mark = C.fixed_mark(C.ap.Atlas(shape,1,.37))
+                  pivot = int(np.argmax(abs(mark)))
+                  for z in Z:
+                      z[pivot] -= (mark@z)/mark[pivot]
+                  dictionary = T.precompute(shape,grid,Z)
+                  coefficients = T.interpolants(ts)
+                  for i,t in enumerate(TIMES):
+                      three = (coefficients(t)@dictionary).reshape((3,)+fields[i].shape)
+                      fields[i] += np.einsum('i,i...->...',weights[t][3+3*lev:6+3*lev],three,optimize=True)
+                  del dictionary
+              return init,[C.tangent(grid,f) for f in fields],coord
+          
+          def bilinear(v):
+              a,b = v[:,0,:],v[:,1,:]
+              return np.stack((a*a,a*b,b*b),axis=1)
+          
+          def data(init,films):
+              base = bilinear(init)
+              a = bilinear(init.astype(np.longdouble)).sum(axis=2)
+              errors = []
+              for v in films:
+                  b = bilinear(v.astype(np.longdouble)).sum(axis=2)
+                  errors.append(((b-a)*SCALE).astype(float))
+              return base,[bilinear(v) for v in films],errors
+          
+          def spectral(q):
+              center = .5*(q[:,0]+q[:,2])
+              radius = np.hypot(.5*(q[:,0]-q[:,2]),q[:,1])
+              return abs(center)+radius
+          
+          def extend_z(x, free):
+              if free:
+                  return np.r_[x[:2],-x[:2].sum()]
+              return np.zeros(3)
+          
+          def solve(dataset,active,free):
+              base,films,errors = dataset
+              n0 = 2 if free else 0
+              dim = n0+3*len(active)
+              rows,rhs,points = [],[],[]
+              keys = set()
+              x = np.zeros(dim)
+              best_bound = 0.
+              for it in range(130):
+                  maxval=0.
+                  z0=extend_z(x,free)
+                  for j,k in enumerate(active):
+                      offset=n0+3*j
+                      q=errors[k]+films[k]@x[offset:offset+3]-base@z0
+                      for sign in (1,-1):
+                          tr=.5*(q[:,0]+q[:,2]);d=.5*(q[:,0]-q[:,2])
+                          values=sign*tr+np.hypot(d,q[:,1])
+                          ix=int(np.argmax(values));maxval=max(maxval,float(values[ix]))
+                          # One maximizing direction of each signed actual symmetric residual.
+                          theta=.5*np.arctan2(sign*q[ix,1],sign*d[ix])
+                          u,v=float(np.cos(theta)),float(np.sin(theta))
+                          key=(k,sign,ix,round(theta,12))
+                          if key in keys:
+                              continue
+                          keys.add(key)
+                          tangent=np.array([u*u,2*u*v,v*v])
+                          coef=np.zeros(dim+1)
+                          if free:
+                              d0=tangent@base[ix]
+                              coef[:2]=-sign*(d0[:2]-d0[2])
+                          coef[offset:offset+3]=sign*(tangent@films[k][ix]);coef[-1]=-1.
+                          rows.append(coef);rhs.append(-sign*float(tangent@errors[k][ix]))
+                          points.append([k,ix,sign,u,v])
+                  if it and maxval-best_bound<3.e-5:
+                      break
+                  obj=np.zeros(dim+1);obj[-1]=1.
+                  bounds=[(-3000.,3000.)]*dim+[(0.,None)]
+                  trial=linprog(obj,A_ub=rows,b_ub=rhs,bounds=bounds,method='highs',
+                                options={'primal_feasibility_tolerance':1.e-9,'dual_feasibility_tolerance':1.e-9})
+                  assert trial.success,trial.message
+                  best_bound=float(trial.fun);x=trial.x[:-1]
+              A0=np.array(rows);b0=np.array(rhs)
+              # Lift every coefficient box, including positivity. A lower optimum on this
+              # larger space still bounds the positive definite affine search.
+              obj=np.zeros(dim+1);obj[-1]=1.
+              unrestricted=linprog(obj,A_ub=A0,b_ub=b0,bounds=[(None,None)]*dim+[(0.,None)],
+                                  method='highs',options={'primal_feasibility_tolerance':1.e-9,'dual_feasibility_tolerance':1.e-9})
+              assert unrestricted.success,unrestricted.message
+              dual=-unrestricted.ineqlin.marginals
+              hot=np.flatnonzero(dual>1.e-12)
+              return dict(active=active,free=free,iterations=it+1,cuts=len(rows),restricted_fit=best_bound,
+                          unrestricted_contact_fit=float(unrestricted.fun),upper_fit=float(maxval),x=x.tolist(),
+                          contacts=[dict(t=TIMES[points[i][0]],slot=points[i][0],ix=points[i][1],sign=points[i][2],
+                                         v=points[i][3:],weight=float(dual[i]),a=A0[i,:-1].tolist(),b=float(b0[i]))
+                                    for i in hot])
+          
+          def finite_certificate(init,frames,answer):
+              from fractions import Fraction as Q
+              def qr(x):
+                  return Q.from_float(float(x))
+              def tangent_squares(frame, ix, u, v):
+                  return [(u*qr(a)+v*qr(b))**2 for a,b in zip(frame[ix,0],frame[ix,1])]
+              active=answer['active'];free=answer['free']
+              # Normalize the positive initial matrix to trace 3. If the candidate
+              # relative error <= 1, an observed tangent with a large component along
+              # each axis gives an upper bound on every transformed diagonal entry.
+              limit=Q(1)
+              for k in active:
+                  for axis in range(3):
+                      where=np.unravel_index(np.argmax(abs(frames[k][:,:,axis])),frames[k][:,:,axis].shape)
+                      idx,j=where
+                      h=sum(qr(v)**2 for v in init[idx,j])
+                      covered=qr(frames[k][idx,j,axis])**2
+                      limit=max(limit,6*h/covered)
+              bound=10**9*max(Q(2),limit)
+              # Evaluate the stored readback directions as exact binary rationals, with
+              # the actual initial squared length in the denominator. No LP residual
+              # tolerance is used for validity of this finite-readback lower bound.
+              hot=answer['contacts'];total=sum(qr(p['weight']) for p in hot)
+              if not total:
+                  return dict(lower_ppb=0.)
+              d=len(answer['x']);balance=[Q(0)]*d;constant=Q(0)
+              for p in hot:
+                  k=p['slot'];j=active.index(k);idx=p['ix'];u,v=map(qr,p['v'])
+                  d0=tangent_squares(init,idx,u,v)
+                  dt=tangent_squares(frames[k],idx,u,v)
+                  h=sum(d0);mu=p['sign']*qr(p['weight'])/(total*h)
+                  constant+=mu*10**9*(sum(dt)-h)
+                  start=0
+                  if free:
+                      balance[0]-=mu*(d0[0]-d0[2]);balance[1]-=mu*(d0[1]-d0[2])
+                      start=2
+                  for m in range(3):
+                      balance[start+3*j+m]+=mu*dt[m]
+              penalty=bound*sum(abs(b) for b in balance)
+              divisor=3 if free else 1
+              lower=max(Q(0),min(Q(10**9),(constant-penalty)/divisor))
+              # Round down to a reproducible rational in ppb.
+              units=lower.numerator*10**7//lower.denominator
+              return dict(lower_units_1e_minus7_ppb=units,lower_ppb=units/10**7,
+                          positive_form_upper=float(limit),loose_parameter_bound_ppb=float(bound),
+                          weighted_nominal_ppb=float(constant),penalty_ppb=float(penalty),
+                          initial_trace_divisor=divisor,scope='exact binary64 tangent readback')
+              
+          def evaluate(dataset,answer):
+              base,films,errors=dataset
+              x=np.array(answer['x']);free=answer['free'];z0=extend_z(x,free)
+              start=2 if free else 0
+              # G and the residual are in the original common material frame.
+              # These eigenvalues use the changed actual initial Gram as denominator.
+              G=base.sum(axis=2)+(base@z0)/SCALE
+              det=G[:,0]*G[:,2]-G[:,1]**2
+              out=[]
+              for j,k in enumerate(answer['active']):
+                  pos=start+3*j
+                  R=errors[k]+films[k]@x[pos:pos+3]-base@z0
+                  tr=(G[:,2]*R[:,0]+G[:,0]*R[:,2]-2*G[:,1]*R[:,1])/(2*det)
+                  disc=np.maximum(0.,tr*tr-(R[:,0]*R[:,2]-R[:,1]**2)/det)
+                  out.append(float((abs(tr)+np.sqrt(disc)).max()))
+              return out
+          
+          def main():
+              geometry=load_geometry()
+              init,frames,coord=sections(geometry,(143,97,107,.313))
+              fit=data(init,frames)
+              reported=[]
+              for active in ([[k] for k in range(len(TIMES))]+[list(range(len(TIMES)))]):
+                  for free in (False,True):
+                      answer=solve(fit,active,free)
+                      answer['finite_certificate']=finite_certificate(init,frames,answer)
+                      for p in answer['contacts']:
+                          i,j=divmod(p['ix'],len(coord[2]))
+                          p['disk']=i>=len(coord[0])
+                          p['radial']=float(np.r_[coord[0],coord[1]][i])
+                          p['angle']=float(coord[2][j])
+                      reported.append(answer)
+                      print('AFFINE_CONTACT',active,free,answer['unrestricted_contact_fit'],answer['upper_fit'],answer['finite_certificate']['lower_ppb'],flush=True)
+              del init,frames,fit
+              init,frames,coord=sections(geometry,(251,171,181,.697))
+              audit=data(init,frames)
+              originals=[float(spectral(r).max()) for r in audit[-1]]
+              for row in reported:
+                  row['independent']=evaluate(audit,row)
+              content=dict(source='R2265 double update',times=TIMES,originals=originals,
+                           units='parts per billion',training=[143,97,107,.313],independent=[251,171,181,.697],fits=reported)
+              p=Path('affine-contacts.json')
+              p.write_text(json.dumps(content,allow_nan=False,separators=(',',':'))+'\n')
+              print('AFFINE_RESULT',originals,[(r['free'],r['unrestricted_contact_fit'],r['independent']) for r in reported[-2:]],flush=True)
+              print('OUTPUT_SHA256',hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          
+          if __name__=='__main__':
+              main()
+          AFFINE
+          python -u affine_contacts.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2183-affine-contacts
+          path: ${{ runner.temp }}/affine-contacts.json
