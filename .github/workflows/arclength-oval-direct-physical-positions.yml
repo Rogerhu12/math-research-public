@@ -35,11 +35,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16547128572/zip" > parent.zip
-          echo '072be05f63a39ed38aa21d45a8c15f1f1152feded748fbf0f28efe446a172512  parent.zip' | sha256sum -c -
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16550765289/zip" > parent.zip
+          echo 'b353fe7d21aed09ab6571e821f97233611a05c7d25b39fa485ea7768b7dc535d  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'direct-1.npz' > 'annulus/direct-1.npz'
-          echo '9640b8c9d92bb83bc543c88bccf3576820aeb4ecd0a00b6f430ec1a1bc029b69  annulus/direct-1.npz' | sha256sum -c -
+          unzip -p parent.zip 'pair-1.npz' > 'annulus/pair-1.npz'
+          echo 'c30e907b5c63c16cc2d5fe877a22bb253c3b41c03dcea3772c02194f05e876f4  annulus/pair-1.npz' | sha256sum -c -
       - name: Solve the physical map and common metric on both caps
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
