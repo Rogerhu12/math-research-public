@@ -70,8 +70,9 @@ def main():
     assert all(d.k[i].contains(k) for i in range(8,17))
     ds=(s1-s0)/ns;dj=(j1-j0)/nj;disc=arb(0);mass=arb(0);count=0;chmax=arb(0)
     for i in range(ns):
-        s=s0+ds*(2*i+1)/2+arb(0,ds/2)
-        G,t,n,T=direct(s);h=sub(G,mul(rr,n));rel=sub(h,C)
+        s=s0+ds*(2*i+1)/2
+        G,t,_,_=direct(s);G=[v+arb(0,ds/2) for v in G];t+=arb(0,k*ds/2)
+        n,T=[t.sin(),-t.cos()],[t.cos(),t.sin()];h=sub(G,mul(rr,n));rel=sub(h,C)
         n1=mul(k,T);vs=mul(1-rr*k,T);den=dot(rel,n)
         assert den>0
         u=insert(mul(1/den,n),arb(0))
@@ -84,7 +85,7 @@ def main():
             a1=2*nu*(1-q);b1=-2*nu*q
             ih=add(C,mul(1+a,rel));dx=sub(ih,Oh)
             iy=(S*S+2*S*sp-dot(dx,dx)).sqrt()
-            assert iy>0 and ar('.24')+4*(ih[0]+ar('2.795'))-iy>nu*ar(10)
+            assert iy>0 and ar('.24')+4*(ih[0]+ar('2.795'))-iy>nu*ar(10),(i,j,str(iy),list(map(str,dx)),list(map(str,C)),list(map(str,ih)))
             I=insert(ih,iy);vv=mul(1/S,sub(I,O))
             ix=mul(1+a,vs);iz=mul(a1,rel)
             Is=insert(ix,-dot(dx,ix)/iy);Iz=insert(iz,(S*b1-dot(dx,iz))/iy)

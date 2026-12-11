@@ -14,5 +14,6 @@
     160,
     192
   ],
-  "test_epsilon": ".0025"
+  "test_epsilon": ".0025",
+  "position_enclosure": "midpoint and unit speed"
 }
