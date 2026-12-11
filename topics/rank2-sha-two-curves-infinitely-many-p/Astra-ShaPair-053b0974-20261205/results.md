@@ -127,3 +127,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.660.** [A bounded-denominator Gaussian lift of polynomial size for the full inert averages](results/R57-660.md). 由Weil配对差及四个简单极得到权一线性迹。辅助连通纤维的迹消去一侧分母，每个方向以两个互素代表精确配重消去另一侧。两行完整原表均得固定分母、Oε(p^(5+ε))的高斯提升，共用模p可逆的校准。
 
 - **R57.661.** [An entire Gaussian table of the original readings with a joint fourth-power size bound](results/R57-661.md). 以两行共用的整权使所有方向精确等权。Weil配对指数及线方向同时变化所得高斯整表均方根为Oε(p^(4+ε))，校准为Oε(p^(2+ε))。完整傅里叶变换分解为三个因子，核的两个因子在整个匹配本原轨道上非零。
+
+- **R57.662.** [Fixed meromorphic Hecke kernels with strictly descending inert denominators and arbitrarily small common exponential rate](results/R57-662.md). 同一权负一形式读两行完整惰性角表。除固定素数外，分母仅有更小惰性q，指数超过(s−1)e必有q^s M²≤4p。选取多个惰性标记素数使整个p≤X共同分母的对数上率任意小，固定坏处仅付O(log X)。
