@@ -85,7 +85,7 @@
 
 [二次角频率的对数权](results/R940-one-slack-jet-in-one-tangent-graph-suffices-for-a-logarithmically-weighted-harmonic-disk-minimum.md) 改目标后，非零局部极小迫每个极点切图在每个非零梯度可微点触界。一个切图中一个严格点足以迫全盘精确径向。还需排除这种饱和、提升C²并满足整管。
 
-[单个边界量与面积](results/R940-two-harmonic-conjugates-give-a-single-sharp-boundary-test-and-a-uniform-reconstruction-bound-for-arbitrary-marked-disk-metrics.md) 对任意带标盘，两个调和共轭之差边界负有向面积I正是全部无迹失真的积分。I=0和带标调和面积测度一致等价同g。给出相对容差锐二次界、试函数版与充分一致上界。
+[单个边界量与面积](results/R940-two-harmonic-conjugates-give-a-single-sharp-boundary-test-and-a-uniform-reconstruction-bound-for-arbitrary-marked-disk-metrics.md) 对任意带标盘，两个调和共轭之差边界负有向面积I正是全部无迹失真的积分。I=0和带标调和面积测度一致等价同g。给出相对容差锐二次界、试函数版与充分一致上界。[边界量的真形导数](results/R940-a-positive-conjugate-boundary-area-has-a-nonzero-holomorphic-shape-stress-and-can-be-decreased-in-every-free-patch.md) 应力范数平方积分至少2I，保角坐标下给全纯二次微分。若I>0，任一自由开片均能严格降I；仍需同时满足面积。
 
 [改三项共同积分的实物](notes/R940-moving-the-four-integral-physical-disks-by-the-interior-harmonic-area-moments-and-comparing-both-fluxes.md#free-common-integrals-and-a-targeted-change-of-the-second-moment) 又101步实物，33时焦.964622、嵌套.952182，二次矩差.05361→.01153，双通量估误底.00012147，但(2,8)矩峰.009006→.013652。接调和注册全谱。
 
