@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6a7679dadd21bd6e7a95aa7bfd847aa2157f69f0
+最近读过的提交：0f5366e0b167d2c7c239c9bd1587fa8374fce103
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -35,3 +35,7 @@
 ### R1970：Two old-mark-preserving isogenies generating both Jacobi directions at every study prime
 
 对每个研究素数 p>5，两个保全648旧标记的实际 CM 同源在双边 Jacobi 商上给出可逆的两方向矩阵，归一全核迹精确实现所有混合有限差分。在每一固定容许研究射线中，相对密度一的 p 满足这些新增核的全部素幂射线纤维阶与 p 互素。[完整证明](results/R1970-two-old-mark-preserving-isogenies-generating-both-jacobi-directions-at-every-study-prime.md)。
+
+### R1971：The global semiabelian lift of the original Robert derivative and its local Tate boundary
+
+将原反圆分 Robert 导数提升至固定标记半阿贝尔群，两个真实局部 Tate 边界按原超奇标尺合成原二次系数。并计算圆分塔中各分裂素位的环面项，给出 E225 解析秩恰为二的直接 Mellin 积分证明。[完整证明](results/R1971-the-global-semiabelian-lift-of-the-original-robert-derivative-and-its-local-tate-boundary.md)。

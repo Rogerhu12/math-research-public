@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1971（The global semiabelian lift of the original Robert derivative and its local Tate boundary）**。将原反圆分 Robert 导数提升至固定标记半阿贝尔群，两个真实局部 Tate 边界按原超奇标尺合成原二次系数。并计算圆分塔中各分裂素位的环面项，给出 E225 解析秩恰为二的直接 Mellin 积分证明。[完整证明](results/R1971-the-global-semiabelian-lift-of-the-original-robert-derivative-and-its-local-tate-boundary.md)。
+
 - **R1970（Two old-mark-preserving isogenies generating both Jacobi directions at every study prime）**。对每个研究素数 p>5，两个保全648旧标记的实际 CM 同源在双边 Jacobi 商上给出可逆的两方向矩阵，归一全核迹精确实现所有混合有限差分。在每一固定容许研究射线中，相对密度一的 p 满足这些新增核的全部素幂射线纤维阶与 p 互素。[完整证明](results/R1970-two-old-mark-preserving-isogenies-generating-both-jacobi-directions-at-every-study-prime.md)。
 
 - **R1969（The everywhere integral marked 1-motive that reads the original tame pairing and its whole flat Selmer group）**。对原六个分支点取唯一处处紧的半阿贝尔提升，逐好素处计算碰合交数并用共轭消去余项，得到原 tame 系数的无误差公式。一个固定整模型在所有充分大研究素数的每个有限平坦层上恰给通常 Tate–Shafarevich 群的对应主部。[完整证明](results/R1969-the-everywhere-integral-marked-one-motive-that-reads-the-original-tame-pairing-and-its-whole-flat-selmer-group.md)。
