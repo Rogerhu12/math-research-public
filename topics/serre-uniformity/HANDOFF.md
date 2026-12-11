@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：1d0af5e8481334346a462cc9cd27d462597fe6e7。
+最近读过 README 的提交：5cb2c9c07e1a6b0ba77b064667f1a182ab8103d2。
 
 ## 近期已证明
+
+- [**R2119-opposite-steinberg-signs-and-the-ramification-module-at-two**](results/R2119-opposite-steinberg-signs-and-the-ramification-module-at-two.md) 已证明。在固定基本型和二进剩余系统内，二处分裂新形式数减非分裂数恰为零或一。仅 Q(√−2) 诱导系统多一个，且任意多个好 Hecke 算子的联合特征多项式模 2 只差指定的 CM 一次因子。由此得到全部反号同余深度之和的下界。
 
 - [**R2119-the-two-primary-lower-bound-passes-to-the-original-isogeny-class**](results/R2119-the-two-primary-lower-bound-passes-to-the-original-isogeny-class.md) 已证明。在同一基本型 Eisenstein 有理同源类内，二主 Sha 的大小下界适用于每个原始商。整化同源的局部比为 2^(3a+c−4m) 且指数非负。因而 log p>10^7 时原商的二主 Sha 大小至少 2^(0.00075φ(p+1))，允许群本身无穷。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-multiplicative-projection-after-dividing-a-rooted-derivative-relation-by-p**](results/R2119-the-multiplicative-projection-after-dividing-a-rooted-derivative-relation-by-p.md) 已证明。将边反向所得的一阶关系在模曲线同态格中真正除以 p。用相容的 Teichmüller 提升，商点的乘法投影恰为两步向外单位的带权和。证明处理了改变分点提升时的进位项与算术下降。
 
-- [**R2119-the-exact-reduction-rank-of-the-whole-ball-in-the-exceptional-isogeny-tree**](results/R2119-the-exact-reduction-rank-of-the-whole-ball-in-the-exceptional-isogeny-tree.md) 已证明。同时取所有距离 0 到 M 的实际点。M≥2 时每份末边空间在特征零上重数为 (p+1)p^M−2，模 p 后恰为 (p+1)(φ(p^M)+p^(M−2))。删去原点不改该模 p 像。原始标记差格恰是前两层联合饱和格对首个野循环群的范数像模 p。
-
 ## 当前缺口和工作文件
 
-在任意同源模型上所得下界只针对二主部总大小。尚未得到与之相斥的上界，原始有理点也未被排除。
+反号同余深度的和不能直接当成单个同余的深度。尚未由这个整格比较排除原始有理点。
 
-比较二进相反符号和 CM 分歧点在整格上的作用，继续限制可能实现这些类的原商。
+把反号同余的一阶差构造成二进局部可解类，处理二次型在模 2 上完全不变的分支。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
