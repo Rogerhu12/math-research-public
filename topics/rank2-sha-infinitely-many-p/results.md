@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2087（One fixed marker at eighty-nine and a primitive integer numerator at every depth on a positive-density semigroup）**。固定真实 89 活标，使指定射线全部光滑指标的原整数非零。用共同 μ₆ 轨及严格范数半壳逐项去重，得原 G_j 的真正十二次根 V_j，准确读 Z_{pʳ}^{b(m)} 无符号或幂损。有限支撑将迫正密度半群所有 n 整除 V_{s₀n} 的小整数，原 G 的实际外分母范数至少 n²⁴/4¹²。 固定 q 的任意相容有理等差类后，真值在标 s₀ 处的 89 部分仍取 89^(e−1) 个值，各有正密度。[完整证明](results/R2087-one-fixed-marker-at-eighty-nine-and-a-primitive-integer-numerator-at-every-depth-on-a-positive-density-semigroup.md)。
+
 - **R2086（A fixed rational power series with decaying complex coefficients and the first denominator at each ordinary study prime）**。构造一条固定有理指数级数及其逆，复系数为 O_b(n^{-1+1/(b√3)})；每个充分大的原强分裂研究素 p 进入其分母支撑当且仅当通常 p 主部有限。首失整精确在 p^{2+v_pΛ_p*}、估值为 −1，并标定首位与射线外真实分母成本。[完整证明](results/R2086-a-fixed-rational-power-series-with-decaying-complex-coefficients-and-the-first-denominator-at-each-ordinary-study-prime.md)。
 
 - **R2085（A uniform weight-two projection of the entire old logarithmic table and its classical first tests）**。在 $\pi\equiv1\bmod720$ 的分裂素处，固定表的全对数级数满足 $U_p^k(U_p^2-1)H_p\equiv 6u_B^{k+2}\Lambda_p^* F_p\bmod p^{k+1}$，同时在所有系数成立。以固定层权 $(p-1)p^k+2$ 的双二元调和 theta 给出模 $p^{2k+2}$ 的经典检验，区分投影前非零与原检验非零。[完整证明](results/R2085-a-uniform-weight-two-projection-of-the-entire-old-logarithmic-table-and-its-classical-first-tests.md)。

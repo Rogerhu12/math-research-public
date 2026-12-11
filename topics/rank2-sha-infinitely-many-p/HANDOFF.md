@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1b2f3b855927dd09058e5b0340a0676c93376d2b
+最近读过的提交：12a2d283e97dcd280e2a7d15b81f2712c90f7656
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -21,10 +21,6 @@
 
 ## 新增数学结论
 
-### R2082：The ordinary physical first derivative detects finiteness in both directions and its mixed point height fixes the scale
-
-每一充分大的普通分裂素数，原重复素壳、度九十物理截面和点商首导非零均等价于通常整个 p 主部有限。用两条原始 Katz 分支的圆分特化核实充要，并由严格 Mordell–Weil 方向和惯性辅助有限奇异配对给出带两枚 ordinary Euler 因子的定向 Bockstein 系数。[完整证明](results/R2082-the-ordinary-physical-first-derivative-detects-finiteness-in-both-directions-and-its-mixed-point-height-fixes-the-scale.md)。
-
 ### R2083：Small CM derivatives and near-uniform nonvanishing of the original shifted Abel quotient
 
 每个区间 $[x,2x]$ 中除至多 $O(\log\log x)$ 个分裂素数外，原固定微分的指定 Teichmüller 角在所有有限野角色同时非零。用低阶 CM 导数的算术高度找整盘单位角，再以椭圆对数独立性共轭回指定角。除相对密度零外，实际导子 $p$ 轨道在整个 $F^{\rm ab}$ 上给 $\gg p/(\log p(\log\log p)^3)$ 个不同驯方向的模 $\pi$ 独立类。[完整证明](results/R2083-small-cm-derivatives-and-near-uniform-nonvanishing-of-the-original-shifted-abel-quotient.md)。
@@ -40,3 +36,7 @@
 ### R2086：A fixed rational power series with decaying complex coefficients and the first denominator at each ordinary study prime
 
 构造一条固定有理指数级数及其逆，复系数为 O_b(n^{-1+1/(b√3)})；每个充分大的原强分裂研究素 p 进入其分母支撑当且仅当通常 p 主部有限。首失整精确在 p^{2+v_pΛ_p*}、估值为 −1，并标定首位与射线外真实分母成本。[完整证明](results/R2086-a-fixed-rational-power-series-with-decaying-complex-coefficients-and-the-first-denominator-at-each-ordinary-study-prime.md)。
+
+### R2087：One fixed marker at eighty-nine and a primitive integer numerator at every depth on a positive-density semigroup
+
+固定真实 89 活标，使指定射线全部光滑指标的原整数非零。用共同 μ₆ 轨及严格范数半壳逐项去重，得原 G_j 的真正十二次根 V_j，准确读 Z_{pʳ}^{b(m)} 无符号或幂损。有限支撑将迫正密度半群所有 n 整除 V_{s₀n} 的小整数，原 G 的实际外分母范数至少 n²⁴/4¹²。 固定 q 的任意相容有理等差类后，真值在标 s₀ 处的 89 部分仍取 89^(e−1) 个值，各有正密度。[完整证明](results/R2087-one-fixed-marker-at-eighty-nine-and-a-primitive-integer-numerator-at-every-depth-on-a-positive-density-semigroup.md)。
