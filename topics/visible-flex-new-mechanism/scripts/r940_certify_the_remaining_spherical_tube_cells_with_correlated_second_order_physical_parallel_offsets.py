@@ -49,7 +49,10 @@ def main():
     get=lambda name:np.load(next(root.rglob(name)))
     st=get('frozen-full-tensor-parallel-physical-and-material-movie.npz')
     saved=get('physical-complete-angle-and-time-subdivision.npz')
-    if cfg.get('previous_angular_refinement'):
+    previous_correlated=bool(cfg.get('previous_correlated'))
+    if previous_correlated:
+        recent=get('correlated-time-focal-subdivision.npz')['remaining']
+    elif cfg.get('previous_angular_refinement'):
         recent=get('exact-unresolved-spacetime-ranges-after-the-new-refinement.npz')['remaining']
     else:
         recent=saved['remaining']
@@ -67,6 +70,15 @@ def main():
     original={tuple(z[:2]):z for z in history if z[5]>0}
     runs=defaultdict(list)
     for a,b,n,start,length in recent:runs[a,b,int(n)].append((int(start),int(length)))
+    if previous_correlated:
+        extended={}
+        for a,b,n in runs:
+            ix=int(np.searchsorted(history[:,1],a,side='right'))
+            assert ix<len(history)
+            row=history[ix]
+            assert row[0]<=a<b<=row[1] and row[5]>0
+            extended[a,b]=row
+        original=extended
     assert all((a,b) in original for a,b,n in runs)
     unresolved_by_time={}
     for (a,b,nf),v in runs.items():
@@ -96,11 +108,20 @@ def main():
     probe=mass.WorldGrid.axes(None,192,False,False);blocks={};pieces=cfg['pieces']
     for l,h in unresolved_by_time:
         j=int(pieces*((l+h)/2))
+        assert j/pieces<=l<h<=(j+1)/pieces
         if j in blocks:continue
         L=j/pieces;H=(j+1)/pieces
-        source=np.einsum('ki,iabc->kabc',controls(L,H),F)
-        fn,meta=(parent.time_moments(source[0],source[-1],source[1]) if len(P)==3 else parent.quartic_moments(list(source)))
-        blocks[j]=[v*pieces**2 for v in fn.second_bounds]
+        if cfg.get('real_moment_grid'):
+            import r940_enclose_the_real_first_variation_integrals_and_second_time_derivatives_of_the_quartic_spherical_steiner_offsets as real
+            blocks[j],meta=real.real_bounds(F,L,H,cfg['real_moment_grid'])
+            va,vc,vb=ends(L),ends((L+H)/2),ends(H)
+            for k,slot in enumerate((2,4)):
+                sec=(va[k]+vb[k]-2*vc[k])/dy((H-L)**2/4)
+                assert sec.overlaps(arb(meta[slot])),('real integral and time secant',k,str(sec),meta)
+        else:
+            source=np.einsum('ki,iabc->kabc',controls(L,H),F)
+            fn,meta=(parent.time_moments(source[0],source[-1],source[1]) if len(P)==3 else parent.quartic_moments(list(source)))
+            blocks[j]=[v*pieces**2 for v in fn.second_bounds]
         print('ACTUAL TIME DERIVATIVE BOUNDS ON THE SURVIVING BLOCK',j,[str(v) for v in blocks[j]],meta,flush=True)
     offset_cache={}
     def window(l,h,old):
