@@ -479,3 +479,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.608.** [The exact finite table for the original 137 row](results/R57-608.md). 原137整行的固定138项表已由17维整数矩阵唯一确定，16阶子式模1009为4。全138行精确核验给14个零和124个非零，故每个大分裂辅助素数上非零比例趋于62/69，逐项符号也已保留。
 
 - **R57.609.** [An exact Gaussian lift of the complete original first moment](results/R57-609.md). 固定表的归一常数为非零有理数乘i，原完整一次矩由同一高斯域内的范数一乘积约化精确给出。全部素赋值有含8重代表的完整递推，附28个素数的逐项证书；并给出真实全局非七次幂而自身约化为1的例子。
+
+- **R57.610.** [Independent complete Gaussian products with large prime support](results/R57-610.md). 由Frei–Tinková已发表的无条件Artin素数星座定理及真实固定表，正比例辅助素数的完整乘积各有许多大高斯素赋值恰为−16。任一固定奇q>3且q≠137可加原合格射线并得到无限独立Kummer类，先前乘积在新素数处的符号可指定。
