@@ -497,3 +497,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.617.** [Complete prime-field readings on arbitrarily disjoint sets of simple poles](results/R57-617.md). 137行取三个高斯整数，范数差等于p。每个指定斜率都可按整矩阵同余构造，完整两核留数和只依赖斜率四次方。平均恰等于原T/p，所有可能贡献的挠点可同时避开任意指定有限组奇素因子，可反复选取两两不交的支撑。
 
 - **R57.618.** [One algebraic family before reduction and simultaneous Frobenius places for the inert averages](results/R57-618.md). 给每个分裂辅助素数预选方向。137行的固定代数数Z(a)在每个大惰性p有一个共同素位，约化只依赖(a/bar a)^4并遍历原斜率读数。任一合适生成元的完整周期平均为原T/p。所有复共轭均为O(√Na)，固定族不含研究素数。
+
+- **R57.619.** [Simultaneous oriented families for both curves and exact trace relations along every good split tower](results/R57-619.md). 为219选取只有三个二阶零的六次参照，两条固定代数数列在同一素位、同一生成元上分别给原T/p。精确剔除旧点后，共轭侧迹从第二层起乘eπ，首层有四项。
