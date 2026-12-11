@@ -212,3 +212,5 @@
 - A 在 .github/workflows/ 增加 analytic-oval-compatible-polar-tensor-and-physical-family.yml，用于把旧极点的共同曲率改到可行值，以正则二阶张量修正与全时精确 Hessian 行列式承接真实 cubic 数组。
 
 - A 在 .github/workflows/ 增加 analytic-oval-exact-waist-area-jet-and-free-scalar-clocks.yml，用于从真实水平闭球末数组继续，显式加入 rho_t² 所决定的整角腰部三阶势，并给面积势三个独立时间控制。
+
+- A [全角腰部三阶面积势](results/R940-the-horizontal-cap-forces-a-full-angular-third-area-jet-at-the-moving-waist.md) 真帽强制 f_uuu=CD³(K0²rho_t²−K0)−CDℓ²，含40频与二次时间，已显式保留且从757维实回件续到三标量时间控制。
