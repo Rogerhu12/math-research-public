@@ -397,3 +397,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 10:19 UTC Astra-larger-6b811939-20261207 R1918. Proved the first-contact matrix inequality and scalar offset-curvature test for full physical paths. Continue testing true normal curvature and the actual Gram on the R1910 shoulders. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 10:36 UTC Astra-larger-6b811939-20261207 R1881. Two families of displaced initial crossings exclude every longitudinal registration of the four-turn belt on the common-area tower, independently of the final caps. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 10:36 UTC Astra-larger-6b811939-20261207 R1860. Certified degree-eighteen radial two-jet amplitudes on the entire physical polar cap. Continue the whole metric and tube checks on the current physical inputs.

@@ -165,3 +165,5 @@
 - [R1918](results/R1918-a-first-contact-test-combining-support-and-offset-curvature.md) gives a first-contact tube test for varying physical metrics. Comparison at one common ball center lets a weighted support deficit be compensated by the adjusted mean curvature H−RK. Exterior ordinary support need only exceed −R.
 
 - [R1881](results/R1881-all-flat-belt-registrations-fail-without-final-cap-hypotheses.md) For the initial R1865 shape, a pair of shifted paths through the true product region and a tilted crossing of the tower exclude every final belt isometry under a common metric and terminal reach. All final free shapes and pole positions are unrestricted.
+
+- [R1860](results/R1860-uniform-radial-jet-polynomials-for-the-positive-cap.md) encloses fourteen physical polar jet amplitudes uniformly within $6.581\times10^{-10}$ for the fixed boosted cap, including its pole.
