@@ -199,3 +199,5 @@
 - [R1901](results/R1901-planar-counterturns-at-the-original-belt-mouth-fail-an-endpoint-normal-test.md) A sharp lower chord estimate for zero net turning and a one-normal bound for short geodesics exclude the original mouth data even with arbitrarily many planar bends up to a signed tangent crossing.
 
 - [R1946](results/R1946-two-tangent-test-for-the-time-degree-of-a-material-motion.md) excludes an actual quadratic Cartesian interpolation of the R1808 pair even at .0012 angular error and a quartic at 2e−10, for arbitrary endpoint poses. It also gives the two-tangent test for changed initial shapes.
+
+- [R1942](results/R1942-cartesian-displacements-through-the-whole-disk-and-the-actual-shoulder.md) joins both full disks and the shoulder by common position controls. Six-jet seam and waist errors are below 1.5e−12 on final checks. The best of four full Gram maxima is .00134818. The updated metric problem starts from these continuous spatial fields.
