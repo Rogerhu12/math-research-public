@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-a-rational-trace-square-and-the-numerator-modulo-twenty-four-for-every-prime-five-modulo-eight",
+  "summary": "对所有 p≡5 mod 8，写 J=A/B^p，ε=sgn(J−1728)。若 2 不整除 A，则 A≡−ε mod 8，若 3 不整除 A，则 A≡−ε mod 3。特别 (A,6)=1 时 A≡−ε mod 24。用 p 处剩余确定平方根的范数符号，得到有理迹平方等式，可用于惰性辅助素数。两个有理 CM 点确定二进对数导数的首位。",
+  "gap": "尚未排除分子同余相容的原点。须约束这些有理迹平方与同一原点的其他下降类。",
+  "more": "构造定向 Cartan 标记随实际二次域扭曲的带符号乘积，处理颜色群为奇数阶时的二次范数。",
+  "msg": "fix the rational trace square at the coefficient prime and force the numerator modulo twenty-four"
+ }
+]
