@@ -105,7 +105,9 @@
     0.982,
     0.464125,
     0.069903,
-    0.411524
+    0.411524,
+    0.037094,
+    0.721078
   ],
   "xs": [
     0,
@@ -141,12 +143,13 @@
     1.49833,
     0.011533,
     0.69193158196,
-    0.2719325641
+    0.2719325641,
+    1.28833018
   ],
   "schedule": [
     {
-      "steps": 46,
-      "angles": 65,
+      "steps": 24,
+      "angles": 56,
       "shift": 0.451,
       "times": [
         0,
@@ -163,48 +166,32 @@
         0.743,
         0.928
       ],
-      "bend": 176,
+      "bend": 90,
       "price": 235,
-      "focus": 0.953,
+      "focus": 0.955,
       "stay": 0.042,
       "slabs": 16,
-      "mu": 0.0003,
-      "energy_price": 349,
+      "mu": 0.00057,
       "energy_goal": 1.0000003,
       "traces": 5,
-      "angular_quadrature": 22,
-      "degree": 10,
-      "radial_price": 235,
-      "moment_price": 257,
-      "radial_quadrature": 6,
-      "time_price": 2.7,
-      "refine": 2,
-      "low_price": {
-        "2,2": 4.6,
-        "2,4": 2.7,
-        "4,4": 2.4,
-        "2,6": 1.4
-      },
-      "principal_price": 3.2,
-      "coupled_price": 1.5,
-      "scalar_price": [
-        3.3,
-        4.3,
-        4.8
-      ]
+      "angular_quadrature": 19,
+      "radial_quadrature": 5,
+      "refine": 1,
+      "gram_price": 1.7,
+      "gram_peak": 3.35,
+      "gram_goal": 0.025,
+      "gram_width": 0.003
     },
     {
-      "steps": 55,
-      "angles": 85,
+      "steps": 32,
+      "angles": 69,
       "shift": 0.216,
       "times": [
         0,
         0.125,
-        0.25,
         0.375,
         0.5,
         0.625,
-        0.75,
         0.875,
         1
       ],
@@ -218,45 +205,29 @@
         0.869,
         0.979
       ],
-      "bend": 215,
+      "bend": 128,
       "price": 235,
-      "focus": 0.956,
+      "focus": 0.959,
       "stay": 0.035,
       "slabs": 32,
-      "mu": 0.00021,
-      "energy_price": 412,
+      "mu": 0.00048,
       "energy_goal": 1.0000003,
       "traces": 7,
-      "angular_quadrature": 25,
-      "degree": 12,
-      "radial_price": 420,
-      "moment_price": 243,
-      "radial_quadrature": 6,
-      "time_price": 3.2,
+      "angular_quadrature": 22,
+      "radial_quadrature": 5,
       "refine": 2,
-      "low_price": {
-        "2,2": 10,
-        "2,4": 4,
-        "4,4": 3.8,
-        "2,6": 2.1,
-        "4,6": 1.9,
-        "6,6": 1.8
-      },
-      "principal_price": 7.7,
-      "coupled_price": 2.3,
-      "scalar_price": [
-        2.3,
-        3.3,
-        3.1
-      ]
+      "gram_price": 1.5,
+      "gram_peak": 4.7,
+      "gram_goal": 0.018,
+      "gram_width": 0.0025
     }
   ],
   "sources": [
     {
-      "id": 16513058468,
-      "zip": "85d3c4b67d1e3c735908abcccdfc9aa797d8fc7468b917bb8f8f852b7c9dbf00",
-      "input": "annulus/moment-support-1.npz",
-      "sha": "6fb76b1c5be252b5429fcd14152e288735b58ff9ed1405100161636f94b96fe4"
+      "id": 16519294518,
+      "zip": "6b635df34fd2623ed8ce256f2479c98036df9047db990fd27992323d0c3cf900",
+      "sha": "34e63fa5c218924516254554a851a70f42a8ebeeaf5cbbcfb9226030a084eb89",
+      "input": "annulus/moment-support-1.npz"
     }
   ],
   "scale": 2.2368139693559326,
@@ -302,7 +273,7 @@
   "linearization": "explicit support two-jets and total-area differentiation, independent of source indentation",
   "source_potential_modes": 11,
   "equations": "One W, its own pole-to-waist length, physical area, total mean curvature, two actual axis lengths, the full three registered components and both relative eigenvalue hinges. All physical caps and scalar fields vary.",
-  "continuation": "Move the actual physical shape together with three new common variables for area, total mean curvature and the shared length of the two mirrors. Differentiate their effect through the four implicit corrections and through harmonic extension. Prioritize the marked second moment and the first sine and cosine traces. Use the actual stored target field in the output archive, with first_target and three specifying the changes to the input common scalars.",
+  "continuation": "After 101 physical steps with free common area, mean and length, use the actual changed disks. Recover a single radial log density, tying its area and its mirror length to the actual corrected physical shapes. At every step differentiate both harmonic Ritz solutions, each implicit physical correction and the complete inverse relative Gram. Test on independent spaces and compare all clocks.",
   "registration_pole_cutoff": 0.09,
   "inspect_times": [
     0,
@@ -359,5 +330,36 @@
   "repeat_panels": 39,
   "test_degree": 12,
   "reporting": "The input and output checks use the sample key to distinguish the integration rules from the log event name.",
-  "repeat_refine": 3
+  "repeat_refine": 3,
+  "density_knots": [
+    0,
+    0.00025,
+    0.0011,
+    0.005,
+    0.014,
+    0.033,
+    0.066,
+    0.108,
+    0.163,
+    0.236,
+    0.321,
+    0.406,
+    0.499,
+    0.59,
+    0.694,
+    0.813,
+    0.903,
+    0.965,
+    1
+  ],
+  "coarse": [
+    7,
+    31,
+    2
+  ],
+  "fine": [
+    8,
+    37,
+    3
+  ]
 }
