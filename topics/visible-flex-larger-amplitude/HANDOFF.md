@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 6d98b4120af4aaacc1f043dbee518155287e419e
+Latest README comparison: 2c8f13c620795de47a1365dd86f2090c2897dda8
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/a7fca009da5ad339a2cf096cafe3f98e7048736f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
