@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1865（All squarefree products of inert logarithms and one common strict Selmer space）**。任意多个惰性相对对数的全轨道矩受同一有理严格 Selmer 空间控制。原主部若无限，一切非零三重矩必须在同一个有限射影平面给出不共线三点，二次域可逐组三元选取。[完整证明](results/R1865-all-squarefree-products-of-inert-logarithms-and-one-common-strict-selmer-space.md)。
+
 - **R1864（The fixed cubic Robert class and primitive two-place cups at all sufficiently large inert study primes）**。固定 S₃ 域 K(∛10) 上，原 E225 的两非平三次分量由 E22500 和 E144 的非零中央值校准。原 Robert 类与同一系统导数的两地 Weil 杯在所有充分大惯性研究素数、所有精度均本原，新增辅助层仍可在研究处完全分裂。[完整证明](results/R1864-the-fixed-cubic-robert-class-and-primitive-two-place-cups-at-all-sufficiently-large-inert-study-primes.md)。
 
 - **R1863（One incoming trace of the two-logarithm sum recovers every active line weight）**。取 a=28N，先固定 p 和充分大的 q，再取充分大的 r。双对数求完整 q 入边和后，保留 r 出边可同步恢复每个有效 q 线权模常数，协向量映射秩至少为 p q³ 的固定正常数倍。任意非零 b 的实际读数在正比例于 r 的方向上非零，仍须控制下一次范数与格求和。[完整证明](results/R1863-one-incoming-trace-of-the-two-logarithm-sum-recovers-every-active-line-weight.md)。

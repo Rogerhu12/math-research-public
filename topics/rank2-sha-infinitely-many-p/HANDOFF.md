@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ac11f9715dae19ff6bdfcc5111d8789914af9d56
+最近读过的提交：2f498fd3135b9d204bc3868053f34096ffaaa900
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1859：The logarithmic potential on the quaternary cone and its tangent correction
-
-固定格的全部圆截面在每个充分大的 q 上有精确核维数，等于退化交点图的边数两倍减顶点数再加连通分支数。固定 p 后，即使附加任意相容的有限阿贝尔 Frobenius 条件，至少 exp(−1) 的相对密度使各格直和映射同时单射，实际换格后的完整配对仍须证非零。[完整证明](results/R1859-the-logarithmic-potential-on-the-quaternary-cone-and-its-tangent-correction.md)。
 
 ### R1860：Separating the moving form by odd powers of its own auxiliary prime
 
@@ -43,3 +39,7 @@
 ### R1864：The fixed cubic Robert class and primitive two-place cups at all sufficiently large inert study primes
 
 固定 S₃ 域 K(∛10) 上，原 E225 的两非平三次分量由 E22500 和 E144 的非零中央值校准。原 Robert 类与同一系统导数的两地 Weil 杯在所有充分大惯性研究素数、所有精度均本原，新增辅助层仍可在研究处完全分裂。[完整证明](results/R1864-the-fixed-cubic-robert-class-and-primitive-two-place-cups-at-all-sufficiently-large-inert-study-primes.md)。
+
+### R1865：All squarefree products of inert logarithms and one common strict Selmer space
+
+任意多个惰性相对对数的全轨道矩受同一有理严格 Selmer 空间控制。原主部若无限，一切非零三重矩必须在同一个有限射影平面给出不共线三点，二次域可逐组三元选取。[完整证明](results/R1865-all-squarefree-products-of-inert-logarithms-and-one-common-strict-selmer-space.md)。
