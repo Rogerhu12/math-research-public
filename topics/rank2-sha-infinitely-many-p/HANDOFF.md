@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d3c817e048f455cac715158ab87dd0c75be97cfd
+最近读过的提交：06634f29516d83812947b8e677d24fb29ac3b306
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2079：The ordinary Brandt measure of the repeated shell and the physical norm logarithm of the marked weight-two form
-
-普通重复素壳的归一导数与原度九十截面的对数矩精确相等到明示 p 单位，保留反射符号、平方稳定化及秩零参考的增广质量。全有界字符盘上两者生成同一主理想；在固定全旧射线上亦是固定权二 CM 形式的范数导数。[完整证明](results/R2079-the-ordinary-brandt-measure-of-the-repeated-shell-and-the-physical-norm-logarithm-of-the-marked-weight-two-form.md)。
 
 ### R2080：Two multiplicative differences of one global sequence at every index and the complete ordinary symbol
 
@@ -43,3 +39,7 @@
 ### R2084：A growing independent set in the local Kummer group of the original ordinary CM orbit
 
 在全部充分大强分裂普通 p，原 C 微分的 conductor-p CM 真轨在指定有限局部域内模连接 CM 同源具有至少 exp((log 2−o(1))log p/loglog p) 维的显式独立集。同一旧模曲线的 cyclic L 退化映射给出实际正指数单位矩的满列秩矩阵；有限傅里叶反演逐项支付 p 分母。[完整证明](results/R2084-a-growing-independent-set-in-the-local-kummer-group-of-the-original-ordinary-cm-orbit.md)。
+
+### R2085：A uniform weight-two projection of the entire old logarithmic table and its classical first tests
+
+在 $\pi\equiv1\bmod720$ 的分裂素处，固定表的全对数级数满足 $U_p^k(U_p^2-1)H_p\equiv 6u_B^{k+2}\Lambda_p^* F_p\bmod p^{k+1}$，同时在所有系数成立。以固定层权 $(p-1)p^k+2$ 的双二元调和 theta 给出模 $p^{2k+2}$ 的经典检验，区分投影前非零与原检验非零。[完整证明](results/R2085-a-uniform-weight-two-projection-of-the-entire-old-logarithmic-table-and-its-classical-first-tests.md)。
