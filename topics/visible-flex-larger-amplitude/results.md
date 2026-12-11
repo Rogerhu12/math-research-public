@@ -73,3 +73,5 @@
 - [R1828](results/R1828-an-exact-clamped-meridian-filling-of-the-balanced-endpoint-pair.md) certifies a uniform .3523467 reserve between each true half-meridian length and its moving pole chord, and constructs a clamped full longitudinal metric movie relative to the three true hard patches.
 
 - [R1887](results/R1887-both-genuine-ports-and-all-three-gram-rows-on-the-full-raised-saddle-shoulder.md) fits all three Gram rows, both real ports and the complete ordered normal-chord cloud on the raised $6.05$ movie. All four original two-level words returned with substantial metric and geometry defects.
+
+- [R1891](results/R1891-the-complete-four-turn-belt-including-its-rim-normal-cones-has-reach-at-least-one.md) proves closed-set reach at least one for the full moving flat belt, including rim conormals, and for the complete raised hard union. All material hard-pair short-chord tests hold through time.

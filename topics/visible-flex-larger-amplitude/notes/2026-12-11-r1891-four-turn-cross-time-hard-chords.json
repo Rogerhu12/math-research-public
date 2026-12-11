@@ -1,0 +1,177 @@
+{
+  "source": {
+    "revision": "f621becf20a992609742bcbae63e7dd13f4b28ed",
+    "workflow": ".github/workflows/larger-6b811939-four-turn-global-hard-chords.yml",
+    "files": [
+      {
+        "name": "four_turn_rim.py",
+        "terminator": "TRUE_RIM",
+        "bytes": 2520,
+        "sha256": "1406a439fe03a88d046dd79c4d59cd60734abf3f68ff3dc04a95cb10b7b1cd25"
+      },
+      {
+        "name": "star_port_geometry.py",
+        "terminator": "TRUE_GEOMETRY",
+        "bytes": 7551,
+        "sha256": "7f1926a1b662f3c2bbf05526a77fd260b4298fcc9589894d8206c789d47951f2"
+      },
+      {
+        "name": "belt_cross.py",
+        "terminator": "BELT_CROSS_WORD",
+        "bytes": 4757,
+        "sha256": "f7b2d84da758c4edd2d0006a6c9e8b5b272cb4e7c52e1c3ad32f1f8baf9e96b2"
+      }
+    ]
+  },
+  "run": 48742530358,
+  "words": [
+    {
+      "word": "late",
+      "job": 149838017870,
+      "artifact": "same-belt-chord-late-48742530358",
+      "output": [
+        "5607 belt_cross.json",
+        "fe532719c096f2564ed693a7a954315ae9b989d192b5e0149dc5e1a66e072622  belt_cross.json",
+        "SHA256 digest of uploaded artifact zip is 31f8de0e877a555b29417065214547108db1923bb912ec659708906144740192",
+        "Artifact same-belt-chord-late-48742530358 has been successfully uploaded! Final size is 1738 bytes. Artifact ID is 16500510269"
+      ],
+      "powell_nfev": {
+        "0.9": [
+          650,
+          650,
+          650,
+          595
+        ],
+        "0.94": [
+          650,
+          650,
+          650,
+          650
+        ],
+        "0.97": [
+          650,
+          650,
+          650,
+          650
+        ],
+        "0.997": [
+          129,
+          136,
+          134,
+          129
+        ]
+      }
+    },
+    {
+      "word": "whole",
+      "job": 149838018274,
+      "artifact": "same-belt-chord-whole-48742530358",
+      "output": [
+        "5484 belt_cross.json",
+        "fc07eb95584e0b8bbc6089d53bbd8842362d04ce41913a87d803e92c35daf27a  belt_cross.json",
+        "SHA256 digest of uploaded artifact zip is c2521ff8be901afc8ac1fd3c25ec9c16446f893895237d96f6cb63a5eef9aa9d",
+        "Artifact same-belt-chord-whole-48742530358 has been successfully uploaded! Final size is 1651 bytes. Artifact ID is 16500450519"
+      ],
+      "powell_nfev": {
+        "0.9": [
+          650,
+          650,
+          650,
+          650
+        ],
+        "0.94": [
+          650,
+          650,
+          650,
+          650
+        ],
+        "0.97": [
+          650,
+          650,
+          203,
+          650
+        ],
+        "0.997": [
+          133,
+          136,
+          128,
+          178
+        ]
+      }
+    },
+    {
+      "word": "edges",
+      "job": 149838018374,
+      "artifact": "same-belt-chord-edges-48742530358",
+      "output": [
+        "5515 belt_cross.json",
+        "e1f2411c894342b5456d1ba807e05aea0d411079dfb681a2a967aa02765a57cf  belt_cross.json",
+        "SHA256 digest of uploaded artifact zip is 505160d7fe56d9a36c20def3ca9708d879daf9b8e1aff8942f092b4a4eff06bc",
+        "Artifact same-belt-chord-edges-48742530358 has been successfully uploaded! Final size is 1738 bytes. Artifact ID is 16500845078"
+      ],
+      "powell_nfev": {
+        "0.9": [
+          650,
+          650,
+          650,
+          650
+        ],
+        "0.94": [
+          650,
+          650,
+          650,
+          650
+        ],
+        "0.97": [
+          650,
+          650,
+          401,
+          650
+        ],
+        "0.997": [
+          131,
+          184,
+          139,
+          130
+        ]
+      }
+    },
+    {
+      "word": "early",
+      "job": 149838018513,
+      "artifact": "same-belt-chord-early-48742530358",
+      "output": [
+        "5802 belt_cross.json",
+        "ba0ecfb1f38d5cebfad020cfaab9ce0f2048e576e3f777e3a5b6710515943cde  belt_cross.json",
+        "SHA256 digest of uploaded artifact zip is 075a01850c9b304f0910f108defc76c0a31918f170c953f9bc1de0452c86fc74",
+        "Artifact same-belt-chord-early-48742530358 has been successfully uploaded! Final size is 1726 bytes. Artifact ID is 16499731887"
+      ],
+      "powell_nfev": {
+        "0.9": [
+          650,
+          650,
+          650,
+          650
+        ],
+        "0.94": [
+          650,
+          650,
+          650,
+          650
+        ],
+        "0.97": [
+          650,
+          650,
+          650,
+          650
+        ],
+        "0.997": [
+          135,
+          179,
+          134,
+          138
+        ]
+      }
+    }
+  ]
+}
