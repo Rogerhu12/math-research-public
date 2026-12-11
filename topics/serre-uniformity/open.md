@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-transverse-rank-alternative-from-the-second-field-selmer-classes**](results/R2119-a-transverse-rank-alternative-from-the-second-field-selmer-classes.md) 已证明。对 v_p(j)=4 的第二层全局加法类，向非分裂轴的互补平面限制后，外来有理点解释的核每种末边类型重数至多一。因此每种类型或者有至少 n/3−2 份相对 Sha[p]，或者有至少 n(p−1)/2 份平面非平凡的额外秩。
+
+维数代价仍允许第二种情况。需控制实际变化域上该类秩，或另用非秩条件排除原点。 在辅助素数的连通和 étale 两支上直接计算分量，消去 Frobenius 数位假设。
+
 [**R2119-global-selmer-classes-and-a-weighted-rank-bound-at-the-bad-second-level**](results/R2119-global-selmer-classes-and-a-weighted-rank-bound-at-the-bad-second-level.md) 已证明。坏约化指数三或六且 v_p(j)=4 时，对相对密度至少 1−1/p 的许可辅助素数，第二层额外的 n/3−1 个加法方向全为全局 Selmer 类。按末边总维数加权，它们给出第一层实际标记之外的非平凡秩除以 p−1 加第三层消失的 Sha[p] 维数下界。
 
 额外 Mordell–Weil 点能解释部分方向，饱和本身没有排除该可能。 用横平面限制来提高外来秩的代价，再检查遗漏的辅助 Frobenius。
