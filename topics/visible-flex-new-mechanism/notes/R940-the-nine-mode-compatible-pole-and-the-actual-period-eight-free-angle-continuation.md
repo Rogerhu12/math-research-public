@@ -33,3 +33,23 @@ The [next pole solve](https://github.com/Rogerhu12/math-research-public/blob/816
 The two stages accepted 20 and 27 steps. Over the 17 independent test clocks, maximum relative errors were .03612816 and .03175216, the corresponding maximum focal ratios were 1.104972 and 1.097574 and initial enclosing radii 1.48362779 and 1.48557441. The final metric peak is at $t=0$ and meridian parameter .082716. Neither returned field beats the earlier best complete relative error. In particular the extra inspected shoulder sites alone did not preserve the tube inequality or provide monotone spectral improvement.
 
 Archive 16513740436 SHA-256 d6362c365d83a5fc0e1ac7c0063267165cf2da8cc1447ddbdd39ab30263dc7be, `compatible-pole-0.npz` and `compatible-pole-1.npz` SHA-256 2d7b7201ed6b459cc0575c47fc92af25aae3a4c12a993c87ffef431289705519 and 3f74b1bf19dc608433ecd853065c637d4c447a86cff88e751c7b32b8aafd1221.
+
+## One free signed Gaussian curvature for the physical and common polar jets
+
+The [signed continuation](https://github.com/Rogerhu12/math-research-public/blob/0aa21394c1b672ae9874bfc34b9890105891f0c5/topics/visible-flex-new-mechanism/scripts/r940_release_the_impossible_common_pole_jet_and_solve_an_exactly_compatible_cubic_physical_family.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/0aa21394c1b672ae9874bfc34b9890105891f0c5/topics/visible-flex-new-mechanism/computations/20261211-adjusted-common-pole-curvature-with-an-exact-physical-determinant.json) in run 48768207651 resumes the actual negative-determinant field at $K=-.2$. The positive eigenvalue is $\lambda=\exp(\eta)$ and the other is $K/\lambda$. Rotate this diagonal matrix by the actual cubic angle. The stored mixed quadratic coefficient is twice the matrix entry. This chart allows $K$ to pass through zero without changing the sign convention or dropping the polar compatibility constraint.
+
+For $r=1-y$ the correction to the first reference component is
+$$
+ -(K-K_{\rm base})L^2 r^2 y^3\exp(-48r)/3,
+ \qquad K_{\rm base}=-17.644230670712933
+$$
+in the code's normalized frame. A single common column enters this term and all four physical polar control blocks. The full cost derivative in this column at input was 1795.231628 with relative centered difference error below $3.8\cdot10^{-9}$ at step $10^{-5}$. The physical jet checks on 17 clocks at input and after each stage have maximum determinant discrepancy below $4.8\cdot10^{-16}$.
+
+| cumulative accepted steps | shared $K$ | peak relative spectrum | focal | initial radius | minimum target determinant |
+|---|---:|---:|---:|---:|---:|
+| 26 | −.16845423 | .04423512 | 1.069039 | 1.483599 | .78866 |
+| 60 | −.11407731 | .02812276 | 1.023513 | 1.483784 | .79790 |
+
+The independent 17-clock recheck gives the last spectral maximum at $(t,y,x)=(0,.0039306,.4609375)$ close to the waist. The largest focal ratio is instead at $(1,.917521,1.837890625)$. The maximum mirror ratio is .916823 and the minimum sampled area factor .88534. The fit has not crossed $K=0$. The focal overshoot and the large registered metric error remain. These calculations provide no all-time tube certificate.
+
+Archive 16517860398 SHA-256 ce95c0e4e95afe74067dd4bbe7986c310ed9dbabb0ebda576fff73836b24ed31. `compatible-pole-0.npz` and `compatible-pole-1.npz` SHA-256 52085ec8833f53ab91d28fe596662b091ab28e14b7f79152566c6aa18c4a2ed2 and f1d270eefd4bc349afac1a033cc16673cbd1be66cbd4461619ad90496e36967d.
