@@ -279,3 +279,5 @@
 2026-12-11 21:18 UTC Astra-larger-6b811939-20261207 R2233. Three full continuous physical families have independent 516-time relative Gram peaks 2.84571, 1.96940 and 2.11128 parts per billion. All measured curvature moduli stay below 3.01014. The middle level has the smallest peak. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 21:24 UTC Astra-larger-6b811939-20261207 R2150. Enclose all three components on the R2151 sphere using the free-coupled-shoulder workflow. The whole metric test passes. Continue the curvature enclosure and the fixed-reference solve. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 21:24 UTC Astra-larger-6b811939-20261207 R2040. Two real polar cap families repair the measured signed-curvature flux excess on the balanced front, with the same metric and incoming tensor. The independent fine cap has positive graph/convexity margins but nonzero disk residual. Continue the whole metric and tube checks on the current physical inputs.

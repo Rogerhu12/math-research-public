@@ -219,3 +219,5 @@
 - [R2233](results/R2233-continuous-curvature-guarded-spline-motions-on-the-fixed-fine-sphere.md) constructs continuous physical spline refinements from the fixed fine sphere. The best of three independent 516-time Gram peaks is 1.96940 parts per billion.
 
 - [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) For the R2151 physical sphere at all times, all material points and all tangent directions the relative Gram error is below .38 ppm on the shoulder and .03 ppm on the disk.
+
+- [R2040](results/R2040-changing-the-physical-polar-cap-removes-the-measured-balanced-flux-excess.md) With the same incoming Cauchy data, actual free polar height changes reduce the midpoint signed capacity ratio from 1.03910 to .97484. The disk equation still needs correction.
