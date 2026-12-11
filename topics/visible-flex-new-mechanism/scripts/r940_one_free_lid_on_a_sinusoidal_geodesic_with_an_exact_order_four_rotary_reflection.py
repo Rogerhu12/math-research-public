@@ -3,6 +3,7 @@ import numpy as np
 from scipy import sparse as sp
 from scipy.integrate import cumulative_simpson
 from scipy.spatial.distance import cdist
+from scipy.spatial import cKDTree
 from pathlib import Path
 import sys,json,hashlib
 from r940_lift_the_two_positive_winding_mouth_and_its_reverse_side_to_separate_signed_physical_disks_with_a_common_first_ring import Grid,solve,hits,check,log,norm,parent
@@ -37,8 +38,8 @@ class Rim(parent.Rim):
         V=np.cross(N,T)
         k=2*b/q;m=4*c*s/q;K=cfg["start_K"]
         l=(K+m*m)/k
-        g=4*W*c*c*s*t/q**2
-        gx=(8*W*W*c*c*(t*t-s*s)/q**2-2*g*g)
+        g=2*W*c*c*s*t/q**2
+        gx=(4*W*W*c*c*(t*t-s*s)/q**2-2*g*g)
         kx=-k*g;mx=8*W*c*t/q-m*g
         mxx=-4*W*W*m-16*W*c*t*g/q+m*(g*g-gx)
         lx=2*m*mx/k+l*g
@@ -53,22 +54,77 @@ class Rim(parent.Rim):
         self.f=f=np.fft.rfft(self.Z[0,:,:-1],axis=1)
         self.s=(cfg['filter']*self.k)**2
         self.f[2]+=self.s*f[0]
+        assert np.max(abs(self.tail(np.arange(0,n//4+1,4))))<1.e-4
         log("GEODESIC",c=c,turn=float(p[-1]),endpoint=norm(X[-1:]-X[:1]).tolist(),start=X[0].tolist(),
             seam=np.max(abs(self.tail(np.arange(0,n//4+1,4))),axis=(2,3)).tolist(),
             focal=float(.5*cfg['R']*np.max(abs(k+l)+np.hypot(k-l,2*m))))
     def physical(self,ix):return self.Z[:,:,ix].copy()
+
+class Contact:
+    def __init__(self,rim,cfg,y,ix):
+        self.rim=rim
+        self.grid=Grid(rim,cfg,y,ix,True)
+        self.cfg=cfg
+    def value(self,x,jac,sites):
+        o=self.grid
+        cfg=self.cfg
+        X,E,F=o.jets(x)[0][:3]
+        V=np.cross(E,F);n2=(V*V).sum(axis=1)
+        N=V/np.sqrt(n2[:,None])
+        if jac:
+            dx=np.cross(F,V)/n2[:,None];dy=np.cross(V,E)/n2[:,None]
+        R=cfg["R"]
+        weight=cfg["contact"]*np.sqrt(sites/len(X))
+        f=[];J=[]
+        for h in (R,-R):
+            P=X+h*N;Q=X-h*N
+            tree=cKDTree(Q)
+            choices=[]
+            for s in [[1,1,1],[-1,1,1],[1,-1,1],[-1,-1,1]]:
+                for rotor in [False,True]:
+                    Z=flip(P*s) if rotor else P*s
+                    d,i=tree.query(Z)
+                    choices.append((d,i,s,rotor))
+            which=np.argmin([a[0] for a in choices],axis=0)
+            index=np.arange(len(P))
+            for p,(d,i,s,rotor) in enumerate(choices):
+                mask=(which==p)&(d<2*R-1.e-10)
+                if not mask.any():continue
+                I=index[mask];B=i[mask]
+                L=P[I]-(flip(Q[B]) if rotor else Q[B])*s
+                f.append((R-(L*L).sum(axis=1)/(4*R))*weight)
+                if not jac:continue
+                def at(I,g,r):
+                    # Allow repeated indices at the other foot.
+                    a=-r*(g*dx[I]).sum(axis=1);b=-r*(g*dy[I]).sum(axis=1)
+                    coeff=(g,mul(a,N[I]),mul(b,N[I]))
+                    C=sum(np.einsum('ni,nip->np',u,o.P[j,I]) for j,u in enumerate(coeff))
+                    rows=[sp.csr_matrix(C),sp.csr_matrix((len(I),o.nu-3))]
+                    for ell in range(3):
+                        rows.append(sum(o.ops[ell][j][I].multiply(u[:,ell,None]) for j,u in enumerate(coeff)))
+                    return sp.hstack(rows,format="csr")
+                A=at(I,L,h)-at(B,flip(L*s) if rotor else L*s,-h)
+                J.append(A*(-weight/(2*R)))
+        if not f:return None
+        if jac:return np.concatenate(f),sp.vstack(J,format="csr")
+        return np.concatenate(f)
 
 class Domain:
     def __init__(self,rim,cfg,y,ix):
         self.obj=Grid(rim,cfg,y,ix,True)
         self.support=Supports(rim,cfg,np.unique(np.r_[.0025,y[::2],.996]),np.unique(np.r_[ix[::2],rim.n//4]))
         self.n=self.obj.n
+        self.touch=Contact(rim,cfg,np.unique(np.r_[.00011,y[::2],.998]),np.unique(np.r_[ix[::2],rim.n//4]))
         D=directions()
         d=np.vstack([D,D*[1,1,-1]])
         self.u=np.vstack([d,flip(d)]);self.cfg=cfg
     def evaluate(self,x,jac=False,info=False):
         raw=self.obj.evaluate(x,jac,info)
         if info:return raw
+        contact=self.touch.value(x,jac,self.n)
+        if contact is not None:
+            if jac:raw=(np.r_[raw[0],contact[0]],sp.vstack([raw[1],contact[1]],format="csr"))
+            else:raw=np.r_[raw,contact]
         h,G=self.support.trace(x,self.u,jac)
         a,b=np.split(h,2);m=len(a)//2
         w=np.maximum(a,b)
