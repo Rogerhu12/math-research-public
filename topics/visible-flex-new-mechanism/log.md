@@ -670,3 +670,10 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A 在 .github/workflows/ 增加 transverse-interval-return-on-the-even-roll.yml，用于对真实回带逐时间片围住四闭合式的连续解。
 
 - A 在 .github/workflows/ 增加 one-regular-physical-disk-on-the-even-rolling-band.yml，用于用实际的21长卷带补单盖并将未参算的中间相同一个度量作独立比较。
+
+- A [逐模延伸](results/R940-a-regular-polar-lift-with-modewise-decay-of-the-real-seam-and-free-physical-pole-data.md) 实口三列乘径向幂次和二次多项式，有准确极喷及边界C²控制，截断与定量误差待验。
+- A [连续闭合判据](results/R940-a-continuous-family-of-exact-closure-roots-and-global-separation-from-small-transverse-boxes.md) 四个中点量同盒压缩产生连续根；覆盖中点及两硬臂的支撑投影即能验嵌入。
+- A [斜径实盖](results/R940-an-oblique-seam-and-the-eliminated-common-target-on-the-moving-half-turn-disks.md) 实宽图的上缘斜径有统一雅可比下界；三分量均值消元必须保留相间非对角块。
+- A [跨段两平面](results/R940-all-mixed-normal-ball-tests-of-the-even-roll-reduce-to-two-flat-graphs.md) 在中线覆盖条件下卷盘全对有单位球；曲腰与回段距>2.38，跨段只余固定图的两平面。
+- A [首弯真球](results/R940-the-first-turn-has-both-tangent-balls-even-against-the-whole-oblique-flat-wing.md) 首连接与首曲段对全部真翼有.92双向球；同带经差≤2.81的回段对亦全过。
+- A [回程角点](results/R940-four-corner-enclosures-for-the-complete-annular-ball-test-including-the-oblique-gaps.md) 平带精确双线性，弯带有位置和法向余项；16个角点对保留经差下限，两端翼面对半平面取支撑。
