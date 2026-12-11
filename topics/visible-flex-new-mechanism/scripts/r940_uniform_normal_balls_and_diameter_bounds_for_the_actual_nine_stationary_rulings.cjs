@@ -260,8 +260,8 @@ function initial(nodes){
 }
 
 function run(){
-    const {info,S}=JSON.parse(fs.readFileSync(opt.sources[0].input,"utf8")),rad=opt.rad;
-    if(info.stats.fail||S.length!==2049||rad!==.0000031)throw Error("closure");
+    const {stats,S}=JSON.parse(fs.readFileSync(opt.sources[0].input,"utf8")),rad=opt.rad;
+    if(stats.fail||S.length!==stats.count+1||rad!==.0000031)throw Error("closure");
     if(S.some(a=>a.x.some(v=>abs(v)>=20)))throw Error("controls");
     const R=opt.R;
     let w={slabs:0,deep:0,fail:0,tr:0,plate:100,height:100,pair:100};
@@ -281,7 +281,7 @@ function run(){
     w.init=initial(steep(S[0],S[0],rad));
     console.log("DIA_RANGE "+JSON.stringify(w.init));
     for(let j=1;j<S.length;j++){
-        let A=box(null,S[j-1],S[j],rad).nodes;
+        let check=box(null,S[j-1],S[j],rad);if(!(check.cost<.9&&check.bound<1.071))throw Error('predictor cost');let A=check.nodes;
         drop(j,0,1,0,A);
         if(w.fail)break;
     }
