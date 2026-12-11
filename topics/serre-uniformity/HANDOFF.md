@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：a82bcb0c847a805f3fb2edb0288fe239148eaa90。
+最近读过 README 的提交：18e49b678181db562e301fec0e6c9e5ea68145de。
 
 ## 近期已证明
+
+- [**R2119-exact-additive-descent-in-the-noncyclic-bad-second-field**](results/R2119-exact-additive-descent-in-the-noncyclic-bad-second-field.md) 已证明。坏约化且局部野惯性第二层为三维时，给出加法导数所有方向的充要矩条件。若二维平面的上跳为 j，则局部有限重数为 p(p−1)−1+max(0,2j−p)。超过好约化基准的维数由这个实际跳跃唯一确定。
 
 - [**R2119-the-multiplicative-first-differences-in-the-noncyclic-bad-second-field**](results/R2119-the-multiplicative-first-differences-in-the-noncyclic-bad-second-field.md) 已证明。坏约化且第二步局部野惯性非循环时，取其不变轴的生成元 τ。第二球面 (τ−1)^(p−2) 的各初始线组合满足乘法局部条件恰当一个二次剩余域矩为零。加上第一球面已有重数 2p，严格超过好约化同层全部乘法有限空间的 2p−1。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-exact-local-multiplicative-descent-at-every-good-exceptional-level**](results/R2119-exact-local-multiplicative-descent-at-every-good-exceptional-level.md) 已证明。对 p 处二次扭后良好的实际异常对，所有距离的乘法投影下降到第 m 射影域后，恰好是前 m−1 层饱和格的投影满足 p 处全部局部条件。每份末边空间的重数精确等于 2p^(m−1)−1，且每对驯惯性权都有精确长度。
 
-- [**R2119-separate-lower-bounds-for-the-two-oriented-cubic-supports-of-one-actual-eisenstein-comparison**](results/R2119-separate-lower-bounds-for-the-two-oriented-cubic-supports-of-one-actual-eisenstein-comparison.md) 已证明。把同一实际 Eisenstein 比较的正三次支撑分成 R₊、R₋，令 T 为分母参数的无平方因子部分。T=1 时指定一边若根式非立方则单边 R≫P^(4+c)。T>1 时每个非立方分支均有 RᵢT≫P^(4−ε)，两条二挠模不同时合得 R₊R₋T²≫P^(8−ε)。包含相互抵消的接触素数和任意极点深度。
-
 ## 当前缺口和工作文件
 
-这多出的一维只在乘法商通过检验，还不知道其完整提升的局部和全局性质。加法核也可能因平面的跳跃位置而改变。
+逐个局部核通过尚不保证原商的全局提升。还需确定实际曲线能实现哪些跳跃，并检查多出的方向是否通过其他素数。
 
-计算同层每个加法方向的局部判别，另用已登记的共同反向接触定理处理奇参数单位线 L=1 的分支。
+核查原曲线在奇参数单位线的反向支撑是否能为空，同时比较第二层野惯性的跳跃与良好模型的 Hasse 赋值。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
