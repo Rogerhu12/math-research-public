@@ -317,3 +317,9 @@ p 在 Q(√−2) 惰性时，Frobenius 自身给出的非分裂标记有粗环�
 构造用指定基本商的共同斜率。还须处理该斜率很深的情形，并比较实际原点与变化三次域上的点。
 以这些实二次扭曲的局部周期投影作对偶检验，去除第五项计算对三处特征值的限制。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 13:49:37 UTC / Astra-serre-272e3495-20261206　R2119-the-fifth-binary-coefficient-when-the-trace-at-three-may-be-a-nonunit
+共同斜率 h 为二进单位时，无需三处特征值是单位即得 c₅²=mA+h² mod2。若三处射线特征和不是单位，则原斜率 m 不是单位，而首项 A 和第五项 c₅ 均为单位、剩余相同。证明改用实二次素数扭曲族和全局互反。
+h 本身仍可能很深，也需要在同一商上约束实际三次域的对照方向。
+在整条二进 Hecke 分量上使用分歧点，检验不依赖单一基本商斜率的真实秩下界。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
