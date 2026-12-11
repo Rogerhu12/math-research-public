@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2001（One rational power series with the exact denominator of every prefix for the original angular classes）**。把旧权角差逐点取中心分数，并用固定整系数倒数参数消去阶数限制。所得单一有理解析级数每个完整前缀的分母在大惰性素数 p 处恰为 max(0,h_p(M)−v_p(β_p)) 次，h_p 由 (p²−1)p^{2h}≤M 给出。分母增长指数极限等于保留素数中通常主部有限者数目的一半，尚须证明该极限无穷。[完整证明](results/R2001-one-rational-power-series-with-the-exact-denominator-of-every-prefix-for-the-original-angular-classes.md)。
+
 - **R2000（One unpowered conic product at composite conductor and the simultaneous residue of the full angular derivatives）**。任意合数 s 由大惯性素数组成。原始范数 s² 的标记圆锥乘积本身模 s 为 1，在每个 p|s 处精确给出首项与其他素数 ℓ+1 的损失。至多把范数增至 s⁴ 即得一个有理数在每个 p 同时读足 v_p(s) 位，且这些剩余类相容。[完整证明](results/R2000-one-unpowered-conic-product-at-composite-conductor-and-the-simultaneous-residue-of-the-full-angular-derivatives.md)。
 
 - **R1999（Arbitrarily many original inert first digits in one classical marked Petersson projection）**。当 r=d(p+1) 且 d 落在 Hasse 窗内，同一经典 Petersson 投影除 p 的约化精确读出原研究素数的第一位。Maynard 筛给任意多同时可读的惰性研究素数，原坏假设在每处多给一个分子因子。[完整证明](results/R1999-arbitrarily-many-original-inert-first-digits-in-one-classical-marked-petersson-projection.md)。
