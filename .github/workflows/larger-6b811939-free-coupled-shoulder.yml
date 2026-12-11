@@ -1,4 +1,4 @@
-name: Build the closed three-interval rational movie from the degree twenty-five curvature fit
+name: Enclose the normal tube across every joint control hull of the twenty-five degree sphere
 on:
   push:
     branches: [main]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0]
+        part: [0,1,2,3]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -20,9 +20,9 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 002c42f60fd6be1f930a825e5c7ff22848f6c40b
+      SOURCE_COMMIT_BRANCH: larger-6b811939-native-454
       LAST_READ: f2cd63e0a7f8e43268a48aaa05c151c83bbd2889
-      OPENBLAS_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
     steps:
@@ -41,19 +41,12 @@ jobs:
           import hashlib,json,os,pathlib,subprocess
           from base64 import b64decode
           from urllib.request import Request,urlopen
-          def fetch(oid):
-              req=Request("https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,
-                          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
-              with urlopen(req,timeout=60) as f: obj=json.load(f)
-              assert 0<obj["size"]<100000,(oid,obj["size"])
-              raw=b64decode(obj["content"])
-              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
-              return raw
           rules={"README.md":"6ca87415936647a893e6ea85735f96498077e27f","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
           rules["README.md"]="a789bb81b2df14a80818ecee4a5ff814b0a42d0e"
           pathlib.Path("rules.json").write_text(json.dumps(rules))
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
-          package=json.loads(fetch(os.environ["NEW_SOURCE"]))
+          subprocess.run(["git","-C","source","fetch","--depth=1","--quiet","--filter=blob:none","origin","refs/heads/larger-6b811939-native-454"],check=True)
+          package=json.loads(subprocess.check_output(["git","-C","source","show","FETCH_HEAD:topics/visible-flex-larger-amplitude/scripts/current-hull-launch.json"]))
           for path,code in package.items():
               assert path in ("coupled.py","cap_rim.py","fixed_dirichlet_cap.py")
               pathlib.Path(path).write_text(code)
@@ -108,7 +101,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-quint-${{ matrix.part }}
+          name: coupled-complete-cap-hull-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
