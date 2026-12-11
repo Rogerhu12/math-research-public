@@ -1,4 +1,4 @@
-name: Integrate the returned Dirichlet two jets into Cartesian shoulder positions on the fixed material metric
+name: Release the polar traces with a common Cartesian basis across the entire closed sphere
 on:
   push:
     branches: [main]
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: b583ca4d3beab5750ea2f6050653798ab6bbeece
+      NEW_SOURCE: 708ac99691dfe13b0e674f3df97a1dbb02ffda25
       LAST_READ: f2cd63e0a7f8e43268a48aaa05c151c83bbd2889
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-hard-${{ matrix.part }}
+          name: coupled-complete-cap-whole-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
