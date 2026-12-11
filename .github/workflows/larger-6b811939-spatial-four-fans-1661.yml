@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=9dced71ef017c67aea6fc3fff9ce3d2c63fa8998
+          baseline=aee52cb08b92a8ae1a0587f13ee2072668ffb638
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -29,7 +29,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Solve the free eighth of the counterturn sphere with all metric entries and both ball directions
+      - name: Probe the upper inner core and the rounded corner of the outer centre sheet
         shell: bash
         run: |
           set -euo pipefail
@@ -245,310 +245,133 @@ jobs:
               json.dump(dict(raw=raw,trials=trials),open('double_turn.json','w'),separators=(',',':'))
           if __name__=="__main__":main()
           DOUBLE_BENDS
-          cat > whole_face.py <<'FULL_FACE'
-          """Eight congruent-by-reflection face charts of a counterturn belt.
-          The numerical experiment uses the circular, piecewise C1 limit.
+          cat > round_corner.py <<'ROUND_CORNER'
+          """Continuous rounded corner in the high outer-centre plane.
+          Probe the induced inner core and both exposed seam normals.
           """
-          import double_turn as src
+          import math, json
           import numpy as np
-          from scipy.interpolate import BSpline
-          from scipy import sparse as sp
           from scipy.spatial import cKDTree
-          import time,json
-          from math import pi
-          SET=[5.09,.67,6.14,.006,.42,.72,2]
-          src.configure(SET)
-          D,Q,L,m,mc,angle,p=SET
-          W=src.w
-          MIRR=np.array([np.diag([i,j,1.])@a for i in (-1,1) for j in (-1,1)
-                     for a in (np.eye(3),np.array([[0.,-1,0],[1,0,0],[0,0,-1]]))])
-          def xyz(x,y,z):return np.stack(np.broadcast_arrays(x,y,z),axis=-1)
-          def step(x):
-              y=np.clip(x,0.,1.)
-              return y**3*(10+y*(-15+6*y))
-          def mix(a,b,w):
-              return a+(b-a)*w[:,None]
-          def coords(k,s,u):
-              """s from pole. u=0 at the axial mouth X=0, u=1 at X=d."""
-              (xarm,yarm),=src.getseq([k])
-              # Exact polar coordinates near the pole and rectangular extension near the rim.
-              z=step((s-.28)/(L-1.38))
-              wa=step((u-.012)/.976)
-              def ext(t,v,xx):
-                  theta=.5*pi*v
-                  a=s*((1-z)*np.cos(theta)+z)
-                  b=(1-z)*s*np.sin(theta)+z*D*v
-                  pos=src.meridian(t,a,xx)[0]
-                  if xx:pos[:,1]-=b
-                  else:pos[:,0]+=b
-                  return pos
-              # The belt correction vanishes on the two actual planar continuations.
-              t=L-s
-              h=.31*np.tanh(t/.31)
-              y=W+h
-              P,N=src.belt(k,D*u,y)
-              r0=D/2-(1-k*k)*(.5*np.arccos(-k*k))/np.sqrt(1+k*k)+np.sqrt(1-k*k)
-              z0=k-k*np.sqrt((1-k*k)/(1+k*k))*(.5*np.arccos(-k*k))
-              A=xyz(D*u,-r0+k*y,z0+np.sqrt(1-k*k)*y)
-              B=xyz(r0+k*y,D*(u-1),-z0+np.sqrt(1-k*k)*y)
-              return mix(ext(yarm,u,False),ext(xarm,1-u,True),wa)+step(1-t/3.8)[:,None]*(P-mix(A,B,wa))
-          def raw(k,s,u,f,eps):
-              h=eps
-              j=eps/3.
-              F=lambda a,b:coords(k,s+a,u+b)
-              P=F(0,0);S=F(h,0);T=F(-h,0);U=F(0,j);V=F(0,-j)
-              B=(F(h,j)-F(-h,j)-F(h,-j)+F(-h,-j))/(4*h*j)
-              return np.stack([P,(S-T)/(2*h),(U-V)/(2*j)/f[:,None],(S-2*P+T)/h**2,
-                               B/f[:,None],(U-2*P+V)/j**2/f[:,None]**2])
-          def basis(x,a,b,n):
-              # Fixed positive border through order two.
-              t=np.r_[np.zeros(3),np.linspace(0,1,n+4),np.ones(3)]
-              u=np.clip((x-a)/(b-a),0,1)
-              e=BSpline(t,np.eye(n+6)[:,3:-3],3)
-              return [e(u,k)/(b-a)**k for k in (0,1,2)]
-          def product(a,b):
-              return sp.csr_matrix(np.einsum('ij,ik->ijk',a,b).reshape(len(a),-1))
-          def Srow(A,v):return sp.diags(v,format='csr')@A if len(v) else sp.csr_matrix((0,A.shape[1]))
-          def dot(a,b):return np.einsum('ij,ij->i',a,b)
-          def mat(g):
-              a,b,c=g
-              return np.stack([a,b,b,c],axis=1).reshape(-1,2,2)
-          def inv(G):
-              a,b,c=G
-              d=np.maximum(1e-12,a*c-b*b)
-              return np.stack([c/d,-b/d,a/d])
-          def quad(g,a,b):return g[0]*a*a+2*g[1]*a*b+g[2]*b*b
-          def tri(A,B,C):return np.array([A,B,C])
-          def hard(k):
-              # All hard plate and turn coordinates, together with both true meridians.
-              X,Y=np.meshgrid(np.linspace(0,D,46),np.linspace(-W,W,17))
-              p,n=src.belt(k,X.ravel(),Y.ravel())
-              (x,y),=src.getseq([k]);s=np.linspace(0,L,101)
-              a=src.meridian(x,s,True);b=src.meridian(y,s,False)
-              return np.vstack([p,a[0],b[0]]),np.vstack([n,a[1],b[1]])
-          def copies(P):return np.concatenate([P@a.T for a in MIRR])
-          def surface(R):
-              P,A,B,U,V,W=R
-              g=tri(dot(A,A),dot(A,B),dot(B,B))
-              normal=np.cross(A,B);jac=np.sqrt(dot(normal,normal));N=normal/np.maximum(1e-13,jac[:,None])
-              h=tri(dot(U,N),dot(V,N),dot(W,N))
-              return P,A,B,N,g,h,jac
-          def maxpair(P,N,r=.999):
-              # Signed-centre separation including all reflected sectors.
-              balls=P-r*N
-              d=cKDTree(copies(P+r*N)).query(balls)[0]
-              return float(2*r-d.min())
-          def diameter(P):
-              from scipy.spatial import ConvexHull
-              from scipy.spatial.distance import pdist
-              A=copies(P)
-              return float(pdist(A[ConvexHull(A).vertices]).max())
-          class Grid:
-              def __init__(self,T,ns,nu,a,b,shift=.5,eps=1e-4):
-                  self.ts=np.linspace(-Q,Q,T)
-                  S,U=np.meshgrid((np.arange(ns)+shift)*(L/ns),(np.arange(nu)+shift)/nu)
-                  self.s=s=S.ravel()
-                  self.u=u=U.ravel()
-                  z=step((s-.28)/(L-1.38))
-                  self.f=f=s*(pi/2)*(1-z)+z*D
-                  self.area=f*L/(ns*nu)
-                  self.K=a*b;self.nvar=3*self.K*T
-                  self.weight=np.sqrt(f/f.mean())
-                  self.hard=[hard(k) for k in self.ts]
-                  x=basis(s,.002,L-.002,a)
-                  y=basis(u,.002,.998,b)
-                  self.B=[product(x[i],y[j]/f[:,None]**j) for i,j in [(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)]]
-                  self.base=np.array([raw(k,s,u,f,eps) for k in self.ts])
-              def positions(self,t,m):
-                  a=m.reshape(len(self.ts),3,self.K)[t].T
-                  return self.base[t]+np.array([x@a for x in self.B])
-              def report(self,m,detail=True):
-                  allg=[];logs=[]
-                  for i,t in enumerate(self.ts):
-                      R=self.positions(i,m)
-                      P,A,B,N,g,h,jac=surface(R);gi=inv(g)
-                      K=(h[0]*h[2]-h[1]**2)/np.maximum(jac**2,1e-12)
-                      H=.5*(gi[0]*h[0]+2*gi[1]*h[1]+gi[2]*h[2])
-                      curv=np.abs(H)+np.sqrt(np.maximum(0,H**2-K))
-                      lo,hi=np.linalg.eigvalsh(mat(g)).T
-                      logs.append(dict(k=float(t),least=float(lo.min()),largest=float(hi.max()),curvature=float(curv.max()),
-                                 c95=float(np.quantile(curv,.95)),integralK=float(self.area@(K*jac)),area=float(self.area@jac),
-                                 minSupport=float(dot(P,N).min())))
-                      allg.append(g)
-                      if detail:
-                          p,n=self.hard[i]
-                          P=np.vstack([P,p]);N=np.vstack([N,n])
-                          logs[-1]['penetration']=maxpair(P,N)
-                          if i==0:logs[-1]['diameter']=diameter(P)
-                  mean=np.mean(allg,0);sq=[]
-                  for g in allg:
-                      gm=mat(mean);dg=mat(g-mean)
-                      root=np.linalg.inv(np.linalg.cholesky(gm))
-                      ev=np.linalg.eigvalsh(root@dg@root.transpose(0,2,1))
-                      sq.append(abs(ev))
-                  return dict(error=float(np.max(sq)),avg=float(np.sqrt(np.mean(np.square(sq)))),frames=logs)
-          
-          def blocksc(d,B):
-              return sp.hstack([Srow(B,w) for w in d.T],format='csr')
-          def lin(g,t,m,build=True):
-              R=g.positions(t,m)
-              P,A,B,N,I,II,j=surface(R)
-              J=None
-              if build:
-                  O,C,D,E,F,G=g.B
-                  ig=inv(I)
-                  L=ig[0,:,None]*A+ig[1,:,None]*B
-                  M=ig[1,:,None]*A+ig[2,:,None]*B
-                  Y=blocksc(N,C);Z=blocksc(N,D)
-                  dI=[blocksc(2*A,C),blocksc(B,C)+blocksc(A,D),blocksc(2*B,D)]
-                  dII=[blocksc(N,Jac)-Srow(Y,dot(T,L))-Srow(Z,dot(T,M)) for T,Jac in zip(R[3:],(E,F,G))]
-                  J=(dI,dII,L,M,Y,Z)
-              return P,N,I,II,J
-          def fit(g,x,weight_curv,weight_ball,build):
-              r=.998
-              terms=[];matrices=[];tcount=len(g.ts)
-              jets=[lin(g,t,x,build) for t in range(tcount)]
-              geom=[e[2] for e in jets]
-              avg=np.mean(geom,axis=0)
-              # Difference to simultaneous time mean; weights are fixed throughout each solve.
-              for i in range(3):
-                  z=np.concatenate([I[i]-avg[i] for I in geom])
-                  c=np.tile(g.weight,tcount)
-                  if i==1:c*=np.sqrt(2)
-                  terms.append(z*c)
-                  if build:
-                      j=sp.block_diag([e[-1][0][i] for e in jets],format='csr')
-                      rep=sp.kron(np.eye(tcount)-1/tcount,sp.eye(len(avg[i])),format='csr')
-                      matrices.append(Srow(rep@j,c))
-              local=[];RES=[]
-              for t,(P,N,I,II,J) in enumerate(jets):
-                  z=[];Z=[]
-                  if build:dI,dII,L,M,Y,Y1=J
-                  def emit(y,w,j,both=False):
-                      active=np.ones(len(y),bool) if both else y<0
-                      mask=np.where(active)[0]
-                      z.append(y[mask]*w[mask])
-                      if build:Z.append(Srow(j[mask],w[mask]))
-                  # Noncollapse and curvature cones.
-                  for sign in [0,1,-1]:
-                      arr=mat(I if sign==0 else I+r*sign*II)
-                      vals,vecs=np.linalg.eigh(arr)
-                      for i in range(2):
-                          shift=.46 if sign==0 else 0.
-                          u,v=vecs[:,:,i].T
-                          j=None
-                          if build:
-                              js=dI if sign==0 else [a+r*sign*b for a,b in zip(dI,dII)]
-                              j=Srow(js[0],u*u)+Srow(js[1],2*u*v)+Srow(js[2],v*v)
-                          emit(vals[:,i]-shift,g.weight*(1.5 if sign==0 else weight_curv),j)
-                          if sign==0:emit(2.1-vals[:,i],g.weight*.25,None if not build else -j)
-                  for j in range(3):
-                      emit(I[j]-(0. if j==1 else 1.),g.weight*.025,(dI[j] if build else None),True)
-                  # Closest opposing radius-r ball on every reflected face, both directions.
-                  h,n=g.hard[t]
-                  R=np.vstack([P,h]); normals=np.vstack([N,n])
-                  if weight_ball>0:
-                      for sign in [-1,1]:
-                          centers=P+sign*r*N
-                          opp=copies(R-sign*r*normals)
-                          dist,idx=cKDTree(opp).query(centers)
-                          keep=dist<2*r-1e-8
-                          dist=dist[keep]
-                          if len(dist):
-                              j=idx[keep]
-                              diff=(centers[keep]-opp[j])/np.maximum(1e-9,dist[:,None])
-                              z.append((dist-2*r)*weight_ball*g.weight[keep])
-                              if build:
-                                  id1=np.where(keep)[0]
-                                  ix=j%len(R);cover=ix<len(P);ia=ix[cover]
-                                  vectors=np.einsum('ij,ijk->ik',-diff[cover],MIRR[j[cover]//len(R)])
-                                  def dm(chosen,v,side):
-                                      return blocksc(v,g.B[0][chosen])-side*r*(Srow(Y[chosen],dot(L[chosen],v))+Srow(Y1[chosen],dot(M[chosen],v)))
-                                  j1=dm(id1,diff,sign)
-                                  if len(ia):
-                                      scatter=sp.csr_matrix((np.ones(len(ia)),(np.flatnonzero(cover),np.arange(len(ia)))),shape=(len(dist),len(ia)))
-                                      j1+=scatter@dm(ia,vectors,-sign)
-                                  Z.append(Srow(j1,weight_ball*g.weight[keep]))
-                  if t==0:
-                      # Upper bound via all sampled projections in fixed directions.
-                      zz=np.linspace(-.999,.999,179);az=np.arange(len(zz))*2.39996323
-                      dirs=xyz(np.sqrt(1-zz*zz)*np.cos(az),np.sqrt(1-zz*zz)*np.sin(az),zz)
-                      span=copies(R)@dirs.T
-                      i=span.argmax(0);j=span.argmin(0)
-                      v=span[i,np.arange(len(i))]-span[j,np.arange(len(j))]
-                      mask=v>9.988
-                      z.append(2*(v[mask]-9.988))
-                      if build:
-                          arr=[]
-                          for sign,ix in ((1,i[mask]),(-1,j[mask])):
-                              active=(ix%len(R))<len(P);rows=ix[active]%len(R)
-                              dv=np.einsum('ij,ijk->ik',2*sign*dirs[mask][active],MIRR[ix[active]//len(R)])
-                              A=sp.csr_matrix((np.ones(len(rows)),(np.flatnonzero(active),np.arange(len(rows)))),shape=(len(ix),len(rows)))
-                              if len(rows):arr.append(A@blocksc(dv,g.B[0][rows]))
-                          Z.append(sum(arr) if arr else sp.csr_matrix((mask.sum(),3*g.K)))
-                  RES.append(np.concatenate(z))
-                  if build:local.append(sp.vstack(Z,format='csr'))
-              terms.extend(RES)
-              if build:
-                  matrices.append(sp.block_diag(local,format='csr'))
-              return np.concatenate(terms),sp.vstack(matrices,format='csr') if build else None
-          def run(label,g,x,stages):
-              import scipy.sparse.linalg as la
-              ledger=[];timer=time.monotonic()
-              mu=.04
-              for cw,bw,count in stages:
-                  for it in range(count):
-                      b,A=fit(g,x,cw,bw,True)
-                      assert A.shape==(len(b),g.nvar) and np.isfinite(b).all()
-                      score=dot1=float(b@b)
-                      gram=(A.T@A).tocsc();grad=A.T@b
-                      diag=sp.diags(np.maximum(.02,gram.diagonal()),format='csc')
-                      ok=False
-                      for _ in range(8):
-                          dx=la.spsolve(gram+mu*diag,-grad)
-                          trial=fit(g,x+dx,cw,bw,False)[0]
-                          ss=float(trial@trial)
-                          if ss<score:
-                              x=x+dx;score=ss;mu=max(1e-5,mu*.5);ok=True;break
-                          mu=min(mu*6,1e6)
-                      ledger.append([cw,bw,it,dot1,score,mu,int(ok)])
-                      if it%10==0 or it==count-1:
-                          print("STEP",label,len(ledger),ledger[-1],time.monotonic()-timer,flush=True)
-                          np.savez_compressed('face_latest_'+label+'.npz',x=x,log=ledger)
-              return x,ledger
-          def main():
-              out={};states={}
-              for label,n,m,ns,nu,stages in [
-                  ('coarse',6,5,19,17,[(.12,0,12),(.28,.20,20),(.65,.7,18)]),
-                  ('wide',9,7,25,21,[(.15,.03,20),(.35,.45,25),(.80,.9,25)])]:
-                  g=Grid(5,ns,nu,n,m)
-                  x=np.zeros(g.nvar)
-                  test=Grid(5,2*ns+1,2*nu+1,n,m,.419,6e-5)
-                  start=g.report(x)
-                  print("START",label,json.dumps(start),flush=True)
-                  x,ledger=run(label,g,x,stages)
-                  end=g.report(x);other=test.report(x)
-                  states[label]=x
-                  print("END",label,json.dumps(end),flush=True)
-                  print("SHIFT",label,json.dumps(other),flush=True)
-                  out[label]=dict(start=start,end=end,shift=other,ledger=ledger)
-                  np.savez_compressed('face_coeff.npz',**states)
-                  json.dump(out,open('face_report.json','w'),separators=(',',':'))
-          if __name__=='__main__':main()
-          FULL_FACE
+          import double_turn as src
+          src.configure([5.09,.67,6.14,.006,.42,.72,2])
+          def norm(w):
+              return np.sqrt(np.sum(w*w,axis=-1))
+          def unit(w):
+              return w/np.maximum(norm(w)[...,None],1e-12)
+          def dot(a,b):
+              return np.sum(a*b,axis=-1)
+          def xyz(a,b,c):
+              return np.stack(np.broadcast_arrays(a,b,c),axis=-1)
+          def corners(q,R1):
+              d,Q,w=src.D,.67,src.w
+              (long,short),=src.getseq([q])
+              H,m,Tl,bl,_,_=long
+              _,M,T,b,a,delta=short
+              v=min(T,a)-delta
+              h=np.sqrt(1-q*q);c=1/np.sqrt(1+q*q)
+              S=.5*np.arccos(-q*q)
+              A=.5*d-h*h*c*S+q*w
+              C=h*(w+q*c*S)
+              Cs=h*(w-q*c*S)
+              O=A+2*h-2*q*w;Z=Cs+2*q;Y=O-2*h
+              p=A-q*(C-Cs)/h;V=Z+2*np.cos(v);X=O-2*np.sin(v)
+              ell=(A-m)/(H-C)
+              R=min(R1,(p-.02)/(1/c-q))
+              xs=p-(1/c-q)*R
+              def dxyr(x,y,z):
+                  u=-q*(y-Y)+h*(z-Cs)
+                  r=h*(y-Y)+q*(z-Cs)
+                  end=c*(p-x+q*u)
+                  b=np.where(u<=end,0,np.arccos(q*c))
+                  arc=(x>xs)&(u<R)&((x-xs)*q+(u-R)<0)
+                  b=np.where(arc,np.arctan2(x-xs,R-u),b)
+                  d=R+(xs-x)*np.sin(b)+(u-R)*np.cos(b)
+                  return d,r,b,u
+              def gap(x,y,z):
+                  d,r=dxyr(x,y,z)[:2]
+                  return np.where(r<=1e-12,0,np.minimum(d,d*d+r*(r-4)))
+              def y0(z):
+                  return np.where(z<V,O-np.sqrt(np.maximum(0.,4-(z-Z)**2)),X+(z-V)/np.tan(T))
+              def x0(z):
+                  return np.where(z<C,p+q*(z-Cs)/h,A-ell*(z-C))
+              def solve(x,z):
+                  lo=np.zeros_like(x)
+                  hi=y0(z)
+                  for _ in range(45):
+                      mid=(lo+hi)/2
+                      ok=gap(x,mid,z)>=-1e-12
+                      lo=np.where(ok,mid,lo);hi=np.where(ok,hi,mid)
+                  y=lo
+                  d,r,e,u=dxyr(x,y,z)
+                  n=unit(xyz(d*np.sin(e),h*(2-r)+q*d*np.cos(e),q*(2-r)-h*d*np.cos(e)))
+                  n=np.where((r<1e-7)[...,None],xyz(np.zeros_like(x),h,q),n)
+                  nf=n.copy()
+                  n=np.where(((abs(y-y0(z))<1e-8)&(z>=V))[...,None],xyz(np.zeros_like(x),np.sin(T),-np.cos(T)),n)
+                  return xyz(x,y,z),n,d,r,e,nf
+              z=np.unique(np.r_[np.linspace(Cs,C,30),np.linspace(C,H,161),V])
+              # include all straight and flat corners
+              z=z[(z>=Cs)&(z<=H)]
+              t=np.linspace(0,1,41)
+              P,N,dist,r0,ang,Nf=solve(x0(z)[:,None]*t[None,:],np.broadcast_to(z[:,None],(len(z),len(t))))
+              base=xyz(x0(z)[:,None]+0*t,P[:,-1:,1]*t,z[:,None]+0*t)
+              top=xyz(P[-1,:,None,0]+0*t,P[-1,:,None,1]*t,H)
+              pts=np.vstack([P.reshape(-1,3),base.reshape(-1,3),top.reshape(-1,3)])
+              x=np.minimum(x0(z),xs)
+              neg=x0(z)>xs
+              lift=x0(z)-xs
+              cm=P[:,-1]
+              cy=N[:,-1]
+              cx=unit(xyz(np.ones_like(z),0,np.where(z<C,-q/h,ell)))
+              cz=np.tile([0.,0.,1.],(len(z),1))
+              def err(a,b,c,tag):
+                  t=np.array([1.]) if tag=="ordinary" else np.linspace(0.,1.,21)
+                  n=unit(b[:,None,:]*t[None,:,None]+c[:,None,:]*(1-t)[None,:,None])
+                  mid=a[:,None,:]+2*n
+                  dis,jj=tree.query(mid.reshape(-1,3))
+                  i=dis.argmin();u,v=divmod(int(i),len(t))
+                  return [float(2-dis[i]),tag,*a[u].tolist(),t[v],*pts[jj[i]].tolist(),*n[u,v].tolist()]
+              tree=cKDTree(pts)
+              defect=max(err(cm,cy,cx,'clip'),err(cm[-1:],cy[-1:],cz[-1:],'top'),err(P.reshape(-1,3),N.reshape(-1,3),N.reshape(-1,3),'ordinary'))
+              # Local curvature at the clip edge. Anchor tangent from the true pair of normals.
+              tangent=unit(np.cross(cy,cx))
+              n_out=unit(cy+np.maximum(0.,-dot(cx,cy))[:,None]*cx)
+              e=ang[:,-1];d=dist[:,-1];r=r0[:,-1]
+              tdir=xyz(np.cos(e),-q*np.sin(e),h*np.sin(e))
+              qr=dot(tangent,tdir)**2
+              excess=np.where(((e>1e-9)&(e<np.arccos(q*c)-1e-9)),d/np.maximum(R-d,1e-10),0.)
+              loss=np.where((r>1e-6)&(norm(cy-Nf[:,-1])<1e-5),1-qr*(1+excess)-dot(n_out,cy),-1.)
+              j=np.argmax(loss)
+              # Check that clipping does not pass through a second sheet.
+              vv=np.linspace(.02,.98,17)
+              test=gap(P[:,:,0,None],P[:,:,1,None]*vv,P[:,:,2,None]).min()
+              return dict(q=float(q),R=float(R),v=float(v),T=float(T),H=float(H),ell=float(ell),xs=float(xs),
+                  axis=float(np.max(np.abs(P[:,0,1]-y0(z)))),gap=float(test),corner=float(gap(x0(z),z*0,z).min()),
+                  defect=defect,local=[float(loss[j]),*cm[j].tolist(),float(e[j]),float(r[j])],
+                  fillet=float(np.max(np.where((ang>1e-8)&(ang<np.arccos(q*c)-1e-8),dist-R,-3))),
+                  join=float((1+ell**2*np.sin(v)**2)**3-(1+ell**2)))
+          if __name__=='__main__':
+              out={}
+              for j,R in enumerate([2.01,2.36,2.85,9.0]):
+                  arr=[corners(q,R) for q in np.linspace(0,.67,68)]
+                  out[str(j)]=arr
+                  print('RADIUS',R)
+                  for k in ('axis','gap','corner','defect','local','fillet','join'):
+                      choose=min if k in ('gap','corner','join') else max
+                      a=choose(arr,key=lambda r:r[k][0] if k in ('defect','local') else r[k])
+                      print(k,a['q'],a[k])
+                  print('END',arr[-1],flush=True)
+                  json.dump(out,open('corners.json','w'),separators=(',',':'))
+          ROUND_CORNER
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-          python -u whole_face.py | tee face_trace.txt
-          sha256sum double_turn.py whole_face.py face_trace.txt face_report.json face_coeff.npz face_latest_coarse.npz face_latest_wide.npz
+          python -u round_corner.py | tee corner_trace.txt
+          sha256sum double_turn.py round_corner.py corner_trace.txt corners.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-117
+          name: spatial-meridians-118
           path: |
             ${{ runner.temp }}/double_turn.py
-            ${{ runner.temp }}/whole_face.py
-            ${{ runner.temp }}/face_trace.txt
-            ${{ runner.temp }}/face_report.json
-            ${{ runner.temp }}/face_coeff.npz
-            ${{ runner.temp }}/face_latest_coarse.npz
-            ${{ runner.temp }}/face_latest_wide.npz
+            ${{ runner.temp }}/round_corner.py
+            ${{ runner.temp }}/corner_trace.txt
+            ${{ runner.temp }}/corners.json
