@@ -422,3 +422,5 @@
 - 2026-12-11 11:49:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 [四根实钟同伦](notes/R940-registered-angle-refinement-on-the-nested-branch-and-the-full-physical-root-continuation.md) 回到已存物场后改实物47步，九时谱.042280、焦.971494、嵌套.967378、初半径1.483523。[共享有符号极曲率](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 60步到K=−.114077，17时谱.028123、焦1.023513。实腰附近与末端焦峰插结点，保留全部旧物理二喷。 原极喷计算流程载入实物末件，八系数腰线去掉错误的单次反号并加物参差分。
 
 - [真正质量根全时两个Steiner矩的可逆性](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#both-steiner-moments-admit-a-single-real-inverse-on-the-entire-proved-gauss-mass-curve)。90372箱全有E>77.15391983与U>.10493120；平行面粗正则判据余1540箱。实际Gauss切边插值误差.06110大于错分面积误差3.513e−6。
+
+- 2026-12-11 11:59:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全时任意共同g的腰部判据](results/R940-a-waist-variation-detects-one-common-unrestricted-metric-on-the-entire-moving-closed-sphere.md) 固定真实初盘，用带标调和坐标的面积与三能量测度，零值等价全时同度量。允许腰旁内侧半转局部时空变分时，任何C²局部极小都是零值；双盘重标沿镜腰C²匹配。仍须取得这种极小或构造零值及全管。 接实际四测度与可达性。
