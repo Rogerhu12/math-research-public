@@ -166,3 +166,5 @@
 - A 在 .github/workflows/ 增加 analytic-oval-enclose-the-material-strain.yml，用于整域度量谱双侧检验及严格超限子盒。
 
 - A 在 .github/workflows/ 增加 analytic-oval-vary-the-pole-quadratic-and-shared-curve.yml，用于保持两轴半径差放开腰形与整个极点二次型。
+
+- A [完整肩带后整盖](notes/R940-propagating-the-moving-hyperbolic-shoulder-to-the-actual-exit-before-the-polar-solve.md) 九相传播复核混合二喷差 <2.19e-9，新盘谱误差 .047283、焦率 1.005070。
