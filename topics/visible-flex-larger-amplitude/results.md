@@ -341,3 +341,5 @@
 - [R2066](results/R2066-bounded-separation-rank-freezes-the-marked-planar-waist.md) A finite-rank family of planar curves with one speed function has only finitely many marked shapes. Under the thickness and chord bounds both angular order and time rank must diverge as strain vanishes.
 
 - [R2070](results/R2070-exact-angular-projection-on-the-whole-domain-with-a-thick-isometric-waist.md) Conditional angular projection with the extra spatial half-turn. The original application to the unprojected R2046 is withdrawn. Verify the geometry on a symmetric input independently.
+
+- [R2022](results/R2022-two-independent-hemispheres-in-the-quarter-turn-metric-problem.md) Four asymmetric closed-body solves have large measured quarter-turn witnesses. The two independent Gram fields and the actual principal curvatures fail.
