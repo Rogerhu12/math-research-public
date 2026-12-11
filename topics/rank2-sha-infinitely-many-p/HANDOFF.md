@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：12d36a89cbbe90a264056a920440fa0645408f38
+最近读过的提交：3a24052b31e1052a9820f2534e29a4098e940508
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -34,3 +34,7 @@
 ### R1930：A fixed Galois trace test from all ordinary and supersingular points
 
 固定 q，把真实邻点正号 Kummer 类送入奇中心角矩阵，得到固定曲线上的一阶表示。若原 Selmer 维至少三，则其紧支撑一次上同调在每个指定反射元的迹的一阶项在完整中心环上为零。普通项按 π 所在阶合并，给出 q 射影阶含 p 时也成立的 Kummer 抵消。任一非零元足以证通常 p 主部为零。 对每个充分大 p 及随后所有充分大辅助 q，证明几何 Kummer 满像。[完整证明](results/R1930-a-fixed-galois-trace-test-from-all-ordinary-and-supersingular-points.md)。
+
+### R1931：The exact usual Fitting ideal of each full inert mixed coordinate
+
+惯性研究素数上，对任意偶数个惯性辅素，参考矩为单位时原有界整表混合矩生成通常 Selmer 群只在这些辅位换横截条件后的第零 Fitting 理想。用高权降回原系统的生成性和同一局部化方阵，精度不折半。[完整证明](results/R1931-the-exact-usual-fitting-ideal-of-each-full-inert-mixed-coordinate.md)。
