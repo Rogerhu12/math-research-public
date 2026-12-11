@@ -1,4 +1,4 @@
-name: Continue the balanced physical Cauchy fields through the sampled change of curvature
+name: Enclose the true Gaussian sign on the full balanced Cauchy strip
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1]
+        part: [0, 1, 2, 3]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -62,254 +62,229 @@ jobs:
           pathlib.Path("old-read").write_text(new+"\n")
           PY
           python read_rules.py
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin 8e54c5990d04dda10d8efb5e13924c14ec6f0fe9
-          git -C source show 8e54c5990d04dda10d8efb5e13924c14ec6f0fe9:.github/workflows/larger-6b811939-osc-frozen-metric.yml > parent.yml
-          python - <<'PY'
-          import pathlib,textwrap
-          y=pathlib.Path("parent.yml").read_text()
-          src=textwrap.dedent(y.split("          cat > geodesic_clocks.py <<'GEODESIC'\n",1)[1].split("          GEODESIC\n",1)[0])
-          assert src.count("from dyadic_shoulder import jets\n")==1
-          pathlib.Path("geodesic_clocks.py").write_text(src.replace("from dyadic_shoulder import jets\n",""))
-          PY
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin 72780e4cbafcc47e540d7750cdd86358a3ca9386
-          git -C source show 72780e4cbafcc47e540d7750cdd86358a3ca9386:.github/workflows/larger-6b811939-osc-frozen-metric.yml > ray-parent.yml
-          python - <<'PY'
-          import textwrap,pathlib
-          y=pathlib.Path('ray-parent.yml').read_text()
-          s=textwrap.dedent(y.split("          cat > common_ray.py <<'RAY'\n",1)[1].split("          RAY\n",1)[0])
-          pathlib.Path('common_ray.py').write_text(s)
-          PY
           git -C source fetch --quiet --depth=1 --filter=blob:none origin dd0ee58149a683c563f405e83ea7c2bdb30b670f
           python - <<'PY'
-          import pathlib,json,subprocess
-          cs='dd0ee58149a683c563f405e83ea7c2bdb30b670f:topics/visible-flex-larger-amplitude/scripts/'
-          def get(p):return subprocess.check_output(['git','-C','source','show',cs+p])
+          import json,subprocess,pathlib
+          def get(p):return subprocess.check_output(['git','-C','source','show','dd0ee58149a683c563f405e83ea7c2bdb30b670f:topics/visible-flex-larger-amplitude/scripts/'+p])
           pathlib.Path('directed_geometry.py').write_bytes(get('r1600/directed_geometry.py'))
-          for path in ('r1736/selected-endpoint-certificate.json','r1856/fixed-dirichlet-cap-source.json','r1872/whole-radial-cap-source.json'):
-              for name,body in json.loads(get(path)).items():
-                  if name=='fixed_dirichlet_cap.py':
-                      old='d=2.9430145053315812e-6;';assert body.count(old)==1
-                      body=body.replace(old,'d=float(os.environ.get("BALANCED_D","2.9430145053315812e-6"));')
-                  pathlib.Path(name).write_text(body)
+          pathlib.Path('actual_endpoints.py').write_text(json.loads(get('r1736/selected-endpoint-certificate.json'))['actual_endpoints.py'])
           PY
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin 9c8f005407fb0d9dd371d00d6471ac3eac77072d
-          git -C source show 9c8f005407fb0d9dd371d00d6471ac3eac77072d:.github/workflows/larger-6b811939-osc-frozen-metric.yml > balanced-parent.yml
-          python - <<'PY'
-          import pathlib,textwrap
-          src=pathlib.Path("balanced-parent.yml").read_text()
-          for name,tag in (("one_field","HELPERS"),("coupled","COUPLE")):
-              head="          cat > "+name+".py <<'"+tag+"'\n";tail="          "+tag+"\n"
-              assert src.count(head)==1
-              pathlib.Path(name+".py").write_text(textwrap.dedent(src.split(head)[1].split(tail)[0]))
-          PY
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin 85683fde60b60a67196160d1d68ec614ca0fcf3a
-          git -C source show 85683fde60b60a67196160d1d68ec614ca0fcf3a:.github/workflows/larger-6b811939-osc-frozen-metric.yml > conjugate-parent.yml
-          python - <<'PY'
-          import pathlib,textwrap
-          ys=pathlib.Path('conjugate-parent.yml').read_text()
-          h="          cat > gauss_exact.py <<'SURFACE'\n"
-          assert ys.count(h)==1
-          pathlib.Path('char_parent.py').write_text(textwrap.dedent(ys.split(h)[1].split('          SURFACE\n')[0]))
-          PY
-          cat > threshold.py <<'RATES'
-          """March both balanced Codazzi equations from the true common-metric framed waist."""
-          import json
-          import os
-          from pathlib import Path
+          cat > directed_fermi.py <<'REFERENCE'
           import numpy as np
-          from coupled import Actual, waist
-
-
-          def dot(a,b):
-              return np.sum(a*b,axis=-1)
-
-
-          class DomainExit(Exception):
-              pass
-
-
-          class Cauchy:
-              def __init__(self,d,angles,phases,modes):
-                  self.q=np.arange(angles)*(2*np.pi/angles)
-                  self.dq=2*np.pi/angles
-                  self.t=((1-np.cos(np.linspace(0,np.pi,phases)))/2)[:,None]
-                  self.P,self.M=Actual(d,0),Actual(d,1)
-                  self.modes=modes
-                  self.maxstep=1.6/angles
-                  self.cache={}
-
-              def geometry(self,x):
-                  if x in self.cache:
-                      return self.cache[x]
-                  p=self.P(x,self.q)
-                  m=self.M(x,self.q)
-                  _,U,V,H,M,Q=p
-                  E,F,G=dot(U,U),dot(U,V),dot(V,V)
-                  D=E*G-F**2
-                  n0=np.cross(V,U)/np.sqrt(D)[:,None]
-                  n1=np.cross(m[2],m[1])/np.sqrt(D)[:,None]
-                  h0,m0,k0=[dot(z,n0) for z in p[3:]]
-                  h1,m1,k1=[dot(z,n1) for z in m[3:]]
-                  delta=h0*k0-m0**2
-                  def christoffel(D2):
-                      u,v=dot(U,D2),dot(V,D2)
-                      return (G*u-F*v)/D,(E*v-F*u)/D
-                  xx,qxx=christoffel(H)
-                  xq,qqx=christoffel(M)
-                  xqq,qqq=christoffel(Q)
-                  v=np.sqrt(G)
-                  a=F/v
-                  b=np.sqrt(E-a*a)
-                  t=self.t
-                  base=((1-t)*h0+t*h1,(1-t)*m0+t*m1,(1-t)*k0+t*k1)
-                  discrepancy=t*(1-t)*((h1-h0)*(k1-k0)-(m1-m0)**2)
-                  coeff=(xq-qqq,qqx,xqq,xx-qqx,qxx,xq)
-                  ans=base,discrepancy,coeff,(b,a,v,-b*xq/v),delta
-                  self.cache[x]=ans
-                  return ans
-
-              def diff(self,y):
-                  return (np.roll(y,2,axis=1)-8*np.roll(y,1,axis=1)+8*np.roll(y,-1,axis=1)-np.roll(y,-2,axis=1))/(12*self.dq)
-
-              def damping(self,y):
-                  return (np.roll(y,2,axis=1)-4*np.roll(y,1,axis=1)+6*y-4*np.roll(y,-1,axis=1)+np.roll(y,-2,axis=1))/(16*self.dq)
-
-              def fields(self,x,tensor):
-                  (hb,mb,nb),miss,ch,frame,delta=self.geometry(x)
-                  dn,dm=tensor
-                  n=nb+dn
-                  if np.max(n)>=-1.e-8:
-                      raise DomainExit("negative angular second-form chart approached zero")
-                  m=mb+dm
-                  dh=(miss+2*mb*dm+dm**2-hb*dn)/n
-                  speed=(abs(m)+np.sqrt(abs(delta)))/(-n)
-                  return n,m,hb+dh,dh,speed,ch,frame
-
-              def rhs(self,x,state):
-                  tensor,position=state
-                  n,m,h,dh,speed,ch,frame=self.fields(x,tensor)
-                  A,B,C,D,E,G=ch
-                  b,a,v,gamma=frame
-                  dn,dm=tensor
-                  diss=speed.max(axis=1,keepdims=True)
-                  r1=self.diff(dm)+A*dm+B*dn-C*dh-diss*self.damping(dn)
-                  r2=self.diff(dh)+D*dm+E*dn-G*dh-diss*self.damping(dm)
-                  X,T,V,N=np.moveaxis(position,2,0)
-                  normal_v=m/v
-                  normal_t=(h-a*normal_v)/b
-                  def times(k,w):
-                      return k[...,None]*w
-                  velocity=np.stack((times(b,T)+times(a,V),times(gamma,V)+times(normal_t,N),
-                                     -times(gamma,T)+times(normal_v,N),-times(normal_t,T)-times(normal_v,V)),axis=2)
-                  if not np.isfinite(velocity).all() or not np.isfinite(r2).all():
-                      raise FloatingPointError("nonfinite physical evolution")
-                  rate=np.stack((r1,r2))
-                  if x>=1.6:
-                      spectrum=np.fft.rfft(rate,axis=-1)
-                      spectrum[...,self.modes+1:]=0
-                      rate=np.fft.irfft(spectrum,n=len(self.q),axis=-1)
-                  return rate,velocity
-
-              def audit(self,x,state):
-                  tensor,position=state
-                  n,m,h,_,speeds,_,(b,a,v,_)=self.fields(x,tensor)
-                  X,T,V,N=np.moveaxis(position,2,0)
-                  meridian=(b[:,None]*T+a[:,None]*V)/np.hypot(a,b)[:,None]
-                  def measure(xq):
-                      transverse=(np.hypot(a,b)/(b*v))[:,None]*xq-(a/b)[:,None]*meridian
-                      first=dot(meridian,meridian)-1
-                      mixed=dot(meridian,transverse)
-                      second=dot(transverse,transverse)-1
-                      peak=abs((first+second)/2)+np.hypot((first-second)/2,mixed)
-                      return peak.max(axis=1).tolist()
-                  frequencies=np.fft.fftfreq(len(self.q),1./len(self.q))
-                  fourier=np.fft.ifft(1j*frequencies[None,:,None]*np.fft.fft(X,axis=1),axis=1).real
-                  values=measure(fourier)
-                  check=measure(self.diff(X))
-                  row=dict(x=x,spectral=values,fourth=check,min_abs_n=float(np.min(-n)),
-                           speed=float(speeds.max()),delta_max=float(self.geometry(x)[-1].max()))
-                  print("PHYSICAL_CAUCHY",len(self.q),x,max(values),max(check),row["min_abs_n"],flush=True)
-                  return row
-
-              def run(self):
-                  X=np.stack([waist(self.P,self.M,self.q,t)[0] for t in self.t[:,0]])
-                  tensor=np.zeros((2,len(self.t),len(self.q)))
-                  state=tensor,X
-                  x=0.
-                  rows=[self.audit(0.,state)]
-                  count=0
-                  def plus(y,a,k):
-                      return tuple(yy+a*kk for yy,kk in zip(y,k))
-                  reason="reached the cap cut"
-                  for target in (.1,.2,.4,.8,1.6,1.66,1.69,1.72,1.8,2.,2.2,2.5,2.8,3.,3.2):
-                      while x<target:
-                          speed=self.fields(x,state[0])[4].max()
-                          h=min(self.maxstep,.35*self.dq/max(1.,speed),target-x)
-                          if h<1.e-11 and target-x>1.e-10:
-                              reason="CFL step below 1e-11"
-                              break
-                          while True:
-                              try:
-                                  k=self.rhs(x,state)
-                                  l=self.rhs(x+h/2,plus(state,h/2,k))
-                                  p=self.rhs(x+h/2,plus(state,h/2,l))
-                                  r=self.rhs(x+h,plus(state,h,p))
-                                  trial=tuple(y+h*(i+2*j+2*k0+m0)/6 for y,i,j,k0,m0 in zip(state,k,l,p,r))
-                                  self.fields(x+h,trial[0])
-                                  break
-                              except DomainExit as err:
-                                  if h<1.e-7:
-                                      reason=str(err)
-                                      break
-                                  h/=2
-                          if reason!="reached the cap cut":
-                              break
-                          x=min(target,x+h)
-                          state=trial
-                          self.cache={x:self.geometry(x)}
-                          count+=1
-                          if count>=25000:
-                              reason="25000 accepted-step budget"
-                              break
-                      rows.append(self.audit(x,state))
-                      np.savez_compressed("last-state-"+str(self.modes)+".npz",x=x,q=self.q,t=self.t[:,0],tensor=state[0],position_frame=state[1],modes=self.modes)
-                      if reason!="reached the cap cut":
-                          break
-                  print("END_PHYSICAL_CAUCHY",len(self.q),count,x,reason,flush=True)
-                  return dict(angles=len(self.q),modes=self.modes,phases=self.t[:,0].tolist(),accepted=count,reason=reason,rows=rows)
-
-
-          if __name__=="__main__":
-              w=int(os.environ["SECTION"])
-              with np.load("previous-"+str(w)+"/coupled-cap-shoulder.npz") as src:
-                  d=float(src["balanced"])
-              os.environ["BALANCED_D"]=str(d)
-              q,nt=(192,17) if not w else (320,25)
-              runs=[Cauchy(d,q,nt,modes).run() for modes in ((20,36) if not w else (32,52))]
-              Path("cauchy-shoulder.json").write_text(json.dumps(dict(d=d,runs=runs),allow_nan=False))
-          RATES
-          python -m py_compile *.py
-          pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-      - name: Restore the original high elliptic-cap starting height
-        run: |
-          python - <<'PY'
-          import os,hashlib,zipfile,pathlib,subprocess
-          items=[[16506048369,1594399,"5063c269ad48b4c10b6e00a8fc867953856c8ae363521baab88d4671a7e96815","hi","holonomy-cap"],[16550786233,18054,"7f8e1d2bebecca89d0063c9da94b5c9327449c84e3dab1b9d7809a0454b89ca3","previous-1","coupled-cap-shoulder"],[16550452262,9372,"ebae8a747a148fed4c4ca4e527d8a942e84af65e6f81a0a88c96962ec20afe21","previous-0","coupled-cap-shoulder"]]
-          for item,size,sha,d,pre in items:
-              url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
-              z=pathlib.Path(str(item)+".zip")
-              subprocess.run(["curl","-fsSL","--retry","3","-H","Authorization: Bearer "+os.environ["GH_TOKEN"],url,"--output",str(z)],check=True)
-              assert z.stat().st_size==size and hashlib.sha256(z.read_bytes()).hexdigest()==sha
-              out=pathlib.Path(d);out.mkdir()
-              with zipfile.ZipFile(z) as f:
-                  assert pre+".npz" in f.namelist() and all("/" not in p for p in f.namelist())
-                  for p in f.namelist():(out/p).write_bytes(f.read(p))
-          PY
-      - name: March both Codazzi equations and the physical position from the exact framed waist
+          dot=lambda a,b:np.sum(a*b,axis=-1)
+          norm=lambda a:np.linalg.norm(a,axis=-1)
+          def I(v,e):return np.stack([v-e-2e-9,v+e+2e-9])
+          def ratio(a,b):
+              ll=np.minimum(a[0]/b[0],a[0]/b[1]);hh=np.maximum(a[1]/b[0],a[1]/b[1])
+              return np.stack([ll-2e-9,hh+2e-9])
+          def product(a,b):
+              v=np.stack([a[i]*b[j] for i in range(2) for j in range(2)])
+              return np.stack([v.min(0)-2e-9,v.max(0)+2e-9])
+          def reverse(a):return -a[::-1]
+          def dotbox(a,da,b,db):return I(dot(a,b),norm(a)*db+norm(b)*da+da*db)
+          def table(M,E):
+              X,U,V,H,B,Q=M;xx,eu,ev,eh,eb,eq=E;u,v=norm(U),norm(V)
+              C=np.cross(V,U);c=norm(C);ce=v*eu+u*ev+eu*ev+2e-9
+              if np.min(c-ce)<.035 or np.min(v-ev)<.090:raise ValueError('regularity')
+              d=np.stack([(c-ce)**2-2e-9,(c+ce)**2+2e-9])
+              A=np.cross(C,V);ae=c*ev+v*ce+ce*ev+2e-9
+              Z=np.cross(U,C);ze=u*ce+c*eu+eu*ce+2e-9
+              ux=[ratio(dotbox(A,ae,w,ew),d) for w,ew in ((H,eh),(B,eb),(Q,eq))]
+              vq=[ratio(dotbox(Z,ze,w,ew),d) for w,ew in ((H,eh),(B,eb),(Q,eq))]
+              c0=reverse(vq[0]);c1=ux[0]+2*reverse(vq[1]);c2=2*ux[1]+reverse(vq[2]);c3=ux[2]
+              h,m,n=[dotbox(C,ce,w,ew) for w,ew in ((H,eh),(B,eb),(Q,eq))]
+              square=np.maximum(0.,np.maximum(m[0],-m[1]))**2
+              kh=(product(h,n)[1]-square+3e-9)
+              kh=np.maximum(kh/d[0]**2,kh/d[1]**2)+3e-9
+              s0=reverse(ratio(dotbox(U,eu,V,ev),np.stack([(v-ev)**2-2e-9,(v+ev)**2+2e-9])))
+              z0=reverse(ratio(dotbox(A,ae,Q,eq),np.stack([(c-ce)*(v-ev)**3-2e-9,(c+ce)*(v+ev)**3+2e-9])))
+              vs=(c-ce)/(v+ev)-2e-9
+              vupper=u+eu+2e-9;gupper=v+ev+2e-9;mins=v-ev-2e-9
+              rows=np.stack([*c0,*c1,*c2,*c3,kh,vs,vupper,gupper,*s0,z0[0],mins])
+              if not np.isfinite(rows).all() or np.max(abs(rows))>2000:raise ValueError('interval field')
+              # Outward endpoints, then reduced across each cosine-phase and angular packet.
+              lower={0,2,4,6,9,12,14,15};out=[]
+              for i,vv in enumerate(rows):
+                  t=vv.reshape(256,4)
+                  v=t.min(axis=1)-3e-8 if i in lower else t.max(axis=1)+3e-8
+                  out.append(np.stack((v,v)))
+              return np.array(out)
+          def multiply(l,h,a,b):
+              x=np.stack((l*a,l*b,h*a,h*b));return x.min(0)-3e-10,x.max(0)+3e-10
+          def force(C,l,h):
+              A,B=C[6:8]
+              for i in (4,2,0):
+                  A,B=multiply(A,B,l,h);A+=C[i]-3e-9;B+=C[i+1]+3e-9
+              return A,B
+          class Sweep:
+              def __init__(self,t):
+                  self.h=1/640;self.w=2*np.pi/256
+                  shape=(2,256);q=np.tile(np.arange(256)*self.w,(2,1));self.lq=q-2e-10;self.hq=q+self.w+2e-10
+                  self.lp=t[12].copy();self.hp=t[13].copy();self.z=t[14].copy();self.log=np.log(t[15])-2e-9
+                  self.ok=np.ones(shape,dtype=bool);self.first=None;self.floor=1.;self.slope=0.;self.xdone=0
+              def advance(self,a,ix):
+                  h=self.h;w=self.w;idx=np.arange(2)[:,None]
+                  qlo=np.floor((self.lq-2*h-2e-9)/w).astype(int);qhi=np.floor((self.hq+2*h+2e-9)/w).astype(int)
+                  width=min(256,int(np.max(qhi-qlo))+1);low={0,2,4,6,9,12,14,15}
+                  C=np.stack([np.full(self.ok.shape,np.inf if m in low else -np.inf) for m in range(16)])
+                  for j in range(width):
+                      valid=qlo+j<=qhi;g=(qlo+j)%256
+                      for m in range(16):
+                          v=a[m,idx,g];best=np.minimum(C[m],v) if m in low else np.maximum(C[m],v)
+                          C[m]=np.where(valid,best,C[m])
+                  pl=self.lp;ph=self.hp
+                  # Polynomial force barriers. Their lines only require evaluation along
+                  # their own narrow ranges; q is safely enlarged for the bootstrap |p|<2.
+                  sl=force(C,pl,pl)[0]-1e-8;sh=force(C,ph,ph)[1]+1e-8
+                  for unused in range(8):
+                      l=np.minimum(pl,pl+h*sl)-1e-9;u=np.maximum(pl,pl+h*sl)+1e-9
+                      a0=force(C,l,u)[0]
+                      l=np.minimum(ph,ph+h*sh)-1e-9;u=np.maximum(ph,ph+h*sh)+1e-9
+                      a1=force(C,l,u)[1]
+                      sl=np.minimum(sl,a0-2e-8);sh=np.maximum(sh,a1+2e-8)
+                  pp=pl+h*sl-2e-10;pq=ph+h*sh+2e-10
+                  bound=np.maximum.reduce([abs(pl),abs(ph),abs(pp),abs(pq)])+1e-9
+                  b0=force(C,np.minimum(pl,pp)-1e-9,np.maximum(pl,pp)+1e-9)[0]>=sl+1e-9
+                  b1=force(C,np.minimum(ph,pq)-1e-9,np.maximum(ph,pq)+1e-9)[1]<=sh-1e-9
+                  vu=C[10]+bound*C[11]+3e-9;vl=C[9];z=self.z
+                  def zspeed(zz):
+                      m=C[8]+np.maximum(z*z,zz*zz)+2e-9
+                      return np.where(m>=0,-vu*m,-vl*m)-3e-9
+                  sz=zspeed(z)-2e-8
+                  for unused in range(8):sz=np.minimum(sz,zspeed(z+h*sz)-2e-8)
+                  za=z+h*sz-2e-10
+                  okz=(zspeed(za)>=sz+1e-9)
+                  valid=b0&b1&okz&(bound<1.999)&(za>-120.)&(vl>.01)&np.isfinite(za)&np.isfinite(bound)
+                  fail=np.argwhere(self.ok&~valid)
+                  if len(fail) and self.first is None:
+                      a0,b=map(int,fail[0]);u=(a0,b)
+                      self.first=[int(ix),a0,b,[(float(v[u]) if np.isfinite(v[u]) else None) for v in (pl,ph,pp,pq,z,za,vu,vl,C[8])],[bool(v[u]) for v in (b0,b1,okz)]]
+                  self.ok&=valid
+                  self.lq=np.where(self.ok,self.lq+h*np.minimum(pl,pp)-3e-10,0.)
+                  self.hq=np.where(self.ok,self.hq+h*np.maximum(ph,pq)+3e-10,w)
+                  zmin=np.minimum(z,za);inc=h*np.where(zmin>=0,vl*zmin,vu*zmin)-3e-10
+                  self.floor=min(self.floor,float(np.min(np.where(self.ok,self.log+np.minimum(0,inc),1.))))
+                  self.slope=max(self.slope,float(np.max(np.where(self.ok,bound,0.))))
+                  self.log=np.where(self.ok,self.log+inc,0.);self.z=np.where(self.ok,za,0.)
+                  self.lp=np.where(self.ok,pp,0.);self.hp=np.where(self.ok,pq,0.);self.xdone=ix+1
+              def result(self):
+                  return [int(self.ok.sum()),self.first,float(self.floor),float(self.slope),self.xdone]
+          REFERENCE
+          cat > balanced_geodesics.py <<'BALANCED'
+          """Whole analytic balanced endpoints. Sign of the actual latitude second forms by a single polynomial in cos(q)."""
+          import os,json,math
+          from pathlib import Path
+          import actual_endpoints
+          import directed_geometry as g
+          from flint import arb,ctx
+          ctx.prec=170
+          
+          # Interval polynomials in the local unit coordinate. rebuild on every leaf.
+          class P:
+              def __init__(self,a):
+                  self.a=a if isinstance(a,list) else [a if isinstance(a,arb) else arb(a)]
+              def __add__(self,b):
+                  B=b if isinstance(b,P) else P(b)
+                  return P([(self.a[j] if j<len(self.a) else 0)+(B.a[j] if j<len(B.a) else 0) for j in range(max(len(self.a),len(B.a)))])
+              __radd__=__add__
+              def __neg__(self):return P([-a for a in self.a])
+              def __sub__(self,b):return self+(-(b if isinstance(b,P) else P(b)))
+              def __rsub__(self,b):return (-self)+b
+              def __mul__(self,b):
+                  if not isinstance(b,P):return P([a*b for a in self.a])
+                  vv=[arb(0) for j in range(len(self.a)+len(b.a)-1)]
+                  for j,a in enumerate(self.a):
+                      for k,c in enumerate(b.a):vv[j+k]+=a*c
+                  return P(vv)
+              __rmul__=__mul__
+          
+          def enclosure(data,d,sign,lo,hi):
+              r,rx,rxx,a,ax,axx,v,vx,vxx,z,zx,zxx=data
+              b=g.ar('.004');c=(1+b*b+d*d).sqrt()
+              a,ax,axx,v,vx,vxx=[v0*g.e for v0 in (a,ax,axx,v,vx,vxx)]
+              u=P([lo,hi-lo]);u2=u*u;u3=u2*u;w=(1-u)*(1+u);p2=2*u2-1
+              cp=(c+d)*r;cm=(c-d)*a;cx=(c+d)*rx;mx=(c-d)*ax
+              # The same unit-determinant ambient map (X,Y,Z) -> (sigma X,Y,(Z-bX)/sigma).
+              x2=-2*b*v if sign==1 else arb(0);x2x=-2*b*vx if sign==1 else arb(0)
+              z3=arb(0) if sign==1 else 2*b*cm/(1+b*b);z3x=arb(0) if sign==1 else 2*b*mx/(1+b*b)
+              x_u=P(cp)+u2*(3*sign*cm)+u*(4*x2);z_u=u2*(3*z3)+u*(4*sign*v)
+              Ex=-u*x_u+w*(u*(6*sign*cm)+4*x2)
+              Ez=-u*z_u+w*(u*(6*z3)+4*sign*v)
+              Xx=u*cx+u3*(sign*mx)+p2*x2x
+              Zx=u3*z3x+p2*(sign*vx)+zx
+              Bx=P(rx)-w*(sign*ax)
+              D=u*(P(r)-w*(3*sign*a));Du=P(r)-(1-3*u2)*(3*sign*a)
+              f=Xx*(w*Du*z_u-Ez*D)+w*Bx*(Ex*z_u-Ez*x_u)+Zx*(Ex*D-w*Du*x_u)
+              Xxx=u*((c+d)*rxx)+u3*(sign*(c-d)*axx)+p2*(-2*b*vxx if sign==1 else arb(0))
+              Zxx=u3*(0 if sign==1 else 2*b*(c-d)*axx/(1+b*b))+p2*(sign*vxx)+zxx
+              Bxx=P(rxx)-w*(sign*axx)
+              normal_x=D*Zx+w*z_u*Bx
+              normal_y_factor=x_u*Zx-z_u*Xx
+              normal_z=-w*x_u*Bx-D*Xx
+              radial=normal_x*Xxx+w*normal_y_factor*Bxx+normal_z*Zxx
+              Xxu=P(cx)+u2*(3*sign*mx)+u*(4*x2x)
+              Zxu=u2*(3*z3x)+u*(4*sign*vx)
+              Dx=u*(P(rx)-w*(3*sign*ax))
+              mix=-normal_x*Xxu+normal_y_factor*Dx-normal_z*Zxu
+              f=radial*f-w*mix*mix
+              K=len(f.a)-1;aa=[]
+              for j in range(K+1):aa.append(sum((f.a[k]*math.comb(j,k))/math.comb(K,k) for k in range(j+1)))
+              if not all(v.is_finite() for v in aa):raise ArithmeticError('nonfinite Bernstein shape')
+              return min(float(x.lower()) for x in aa)-1e-12,max(float(x.upper()) for x in aa)+1e-12
+          
+          def run():
+              part=int(os.environ['SECTION']);div=4;N=2048;h=arb(16)/(5*N);t0=part*1080//div;t1=(part+1)*1080//div
+              D=g.hull(g.ar('.00000176'),g.ar('.00000668'));stats=dict(verified=0,uncertain=0,positive=0,largest=-1e4,max_xdepth=0,max_udepth=0,worst=None,first=None,first_positive=None)
+              state=(arb(1),arb(0),arb(0))
+              def check(A,X,H,depth,sign,lo,hi,j0=0):
+                  B,ci=g.march(*A,X,H);data,_=g.cap_fields(ci)
+                  def angle(a,b,j):
+                      stats["max_udepth"]=max(stats["max_udepth"],j)
+                      l,u=enclosure(data,D,sign,a,b)
+                      if u< -1e-9:
+                          stats['verified']+=1
+                          if u>stats['largest']:stats['largest']=u;stats['worst']=[float(X),float(H),sign,float(a),float(b)]
+                          return
+                      if l>1e-9:
+                          stats['positive']+=1
+                          if stats['first_positive'] is None:stats['first_positive']=[float(X),float(H),sign,float(a),float(b),l,u]
+                          return
+                      if j<min(7,4+depth):
+                          c=(a+b)/2;angle(a,c,j+1);angle(c,b,j+1);return
+                      if depth<5:
+                          mid,_=g.march(*A,X,H/2);check(A,X,H/2,depth+1,sign,a,b,j);check(mid,X+H/2,H/2,depth+1,sign,a,b,j);return
+                      stats['uncertain']+=1
+                      if stats['first'] is None:stats['first']=[float(X),float(H),sign,float(a),float(b),l,u]
+                  stats['max_xdepth']=max(stats['max_xdepth'],depth)
+                  angle(lo,hi,j0)
+                  return B
+              for i in range(t1):
+                  A=state;X=i*h;state,ci=g.march(*state,X,h)
+                  if i<t0:continue
+                  check(A,X,h,0,1,arb(-1),arb(1))
+                  if (i+1-t0)%64==0:print('DIRECT_QQ_PROGRESS',part,i+1,stats,flush=True)
+              if part==3:
+                  for i in range(t1,1088):
+                      state,_=g.march(*state,i*h,h)
+                  _,ci=g.march(*state,1088*h,h/32)
+                  data,_=g.cap_fields(ci)
+                  witnesses=[]
+                  for j in range(129):
+                      u=arb(j-64)/64
+                      lo,hi=enclosure(data,D,1,u,u)
+                      if lo>0:witnesses.append([j-64,lo,hi])
+                  stats['positive_witnesses_at_1p7']=witnesses
+              print('INTERVAL_BALANCED_GAUSSIAN',part,stats,flush=True)
+              Path('actual-gaussian-sign.json').write_text(json.dumps(dict(part=part,statistics=stats),allow_nan=False))
+          if __name__=='__main__':run()
+          BALANCED
+          python -m py_compile directed_fermi.py balanced_geodesics.py
+          pip --disable-pip-version-check --quiet install numpy==2.2.6 python-flint==0.8.0
+      - name: Enclose all Gaussian signs through x=1.6875 and test x=1.7 for strict positivity
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(["python","threshold.py"])
+          p=subprocess.Popen(["python","balanced_geodesics.py"])
           while True:
               try: rc=p.wait(timeout=3000);break
               except subprocess.TimeoutExpired: subprocess.run(["python","read_rules.py"],check=True)
@@ -318,9 +293,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: balanced-mixed-cauchy-${{ matrix.part }}
+          name: balanced-actual-gaussian-${{ matrix.part }}
           path: |
-            cauchy-shoulder.json
-            last-state-*.npz
+            actual-gaussian-sign.json
           retention-days: 30
-
