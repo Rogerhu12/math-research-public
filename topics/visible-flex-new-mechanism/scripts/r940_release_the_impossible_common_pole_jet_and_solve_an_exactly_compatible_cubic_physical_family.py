@@ -152,8 +152,14 @@ def main():
     global K,KBASE,ORIENT
     source=textwrap.dedent(inspect.getsource(cap.sh.cap.Grid.evaluate))
     source=source.replace("return weight*s*np.logaddexp(t/s,0.),weight*np.exp(-np.logaddexp(-t/s,0.))",
-        "u=np.maximum(t,0.)\n        return weight*np.where(u<s,u*u/(2*s),u-s/2),weight*np.minimum(u/s,1.)")
+        "r=np.hypot(t,s)\n        f=np.where(t>=0,.5*(t+r),.5*s*s/np.maximum(r-t,1.e-36))\n        return weight*f,weight*f/r")
     namespace=cap.sh.cap.__dict__.copy();exec(source,namespace);cap.sh.cap.Grid.evaluate=namespace["evaluate"]
+    raw=textwrap.dedent(inspect.getsource(Base.physical))
+    assert "m=norm(X)-self.cfg['cap_diam']/2" in raw
+    raw=raw.replace("u=super().evaluate(x,jac)","u=Grid.evaluate(self,x,jac)")
+    raw=raw.replace("np.maximum(0.,m)",".5*(m+np.hypot(m,.0012))")
+    raw=raw.replace("(m>0)","(.5+.5*m/np.hypot(m,.0012))")
+    scope=cap.sh.__dict__.copy();exec(raw,scope);Base.physical=scope["physical"]
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
     p=Path(cfg["sources"][0]["input"])
     assert hashlib.sha256(p.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
