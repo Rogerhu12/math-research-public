@@ -279,5 +279,6 @@
       ],
       "clocks": 53
     }
-  ]
+  ],
+  "aggregate": "Reuse the radial panel marks explicitly and compute the two independent full windows."
 }
