@@ -209,3 +209,5 @@
 - [R1943](results/R1943-harmonic-measure-and-a-registered-single-scalar-on-the-static-shoulder.md) characterizes the required circle action by a single harmonic-measure density, with both true material clocks automatic in the exact case. Both full numerical registrations lost orientation and failed the three metric and tube checks.
 
 - [R1905](results/R1905-counterturns-on-both-polar-crosses-with-full-ordered-normal-comparisons.md) The new period 5.09, inclination range ±.67 and genuine counterturn give exact full metric on all eight strips with the moving belt, full ordered normals and initial partial diameter below 9.98. The sampled adjacent and belt pairs pass the short-distance screen. Eight faces remain open.
+
+- [R1958](results/R1958-the-complete-thick-caps-and-the-waist-in-one-closed-motion.md) R1954 and R1868 give a uniform strict shape bound 3.014 and closed-set reach above 1/3.014 on both actual R1878 caps. Both caps and a fixed waist pass joint surface-normal balls at .33143 in the same R1882 closed movie. This persists near the height traces. Pairs involving the shoulders remain open.
