@@ -151,3 +151,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.672.** [Removing every moving donor denominator at the full interpolation precision](results/R57-672.md). 两类素数及不同符号同时进入一个奇整数。逐个修正三角形插值系数，保留整段最优精度，系数模数随权递减。整数的对数至多4Mr log(2Mr)+O(Mr)，只付单个最大原导数的高度量级，免去r个参照分母之积。
 
 - **R57.673.** [Both original squares from one degree-four sign distribution by fixed rational transformations](results/R57-673.md). 原137和219的完整张量平方分别由136和288个固定高斯矩阵投影同一个次数四截面乘积得到。两行在所有惰性素数、所有深度共用同一张正负号表。线性矩无条件消失，二次矩精确给原通常主部全长加两倍高度赋值，允许无穷。
+
+- **R57.674.** [A nonvanishing companion at 137 and fixed rational functions for the full first derivative](results/R57-674.md). 四分之一周期平移的二次投影在原点的平方恰为16π。由此原一次导数精确保留，全部惰性合数上的乘积只需两个次数56、80的固定有理函数和仅依2处的四次单位标记。所有零极点都是单的高斯有理点且互不相交。
