@@ -73,3 +73,5 @@
 - [R2083](results/R2083-five-downloadable-material-meshes-of-the-fixed-quintic-sphere.md) Five downloadable fixed-label triangulations of the certified R2118 sphere, each 915466 bytes, pass outward orientation, closedness and exact-predicate self-intersection checks.
 
 - [R2063](results/R2063-the-best-common-metric-at-a-material-point-of-an-unchanged-resonant-film.md) Exact convex formulation and smooth-center criterion; complete coarse and fine original grids resolve opposite-time polar strains that a coarser spatial grid misses.
+
+- [R1964](results/R1964-the-balanced-endpoint-metric-has-a-global-shoulder-fermi-chart.md) proves a global Fermi chart on both analytic R1808 shoulders throughout the balanced boost bracket, with $\log J>-.231760$ and $|dq/dx|<.054139$.

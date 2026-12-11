@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: edd42f5e93ecb41eca51dd41c070372e3ff53b58
+Latest README comparison: 95f10c55555c0841e36d660955b876c7fd40ca01
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/a7fca009da5ad339a2cf096cafe3f98e7048736f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -23,3 +23,5 @@ Latest README comparison: edd42f5e93ecb41eca51dd41c070372e3ff53b58
 [R2083](results/R2083-five-downloadable-material-meshes-of-the-fixed-quintic-sphere.md) Five downloadable fixed-label triangulations of the certified R2118 sphere, each 915466 bytes, pass outward orientation, closedness and exact-predicate self-intersection checks.
 
 [R2063](results/R2063-the-best-common-metric-at-a-material-point-of-an-unchanged-resonant-film.md) Exact convex formulation and smooth-center criterion; complete coarse and fine original grids resolve opposite-time polar strains that a coarser spatial grid misses.
+
+[R1964](results/R1964-the-balanced-endpoint-metric-has-a-global-shoulder-fermi-chart.md) proves a global Fermi chart on both analytic R1808 shoulders throughout the balanced boost bracket, with $\log J>-.231760$ and $|dq/dx|<.054139$.
