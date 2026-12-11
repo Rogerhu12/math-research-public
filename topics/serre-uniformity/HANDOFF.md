@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：8caa813d1719e09df78a45d9020ea3e387ce9e2f。
+最近读过 README 的提交：e0eaebfac7fd03e86c262f0b54b7823c08fc9d9b。
 
 ## 近期已证明
+
+- [**R2119-exact-third-sphere-additive-descent-at-the-small-transverse-jump**](results/R2119-exact-third-sphere-additive-descent-at-the-small-transverse-jump.md) 已证明。第三球小横跳 j=n/3−1 时再有一层有限方向。取兼容的二层 Teichmüller 标记，模全有限的 ΔT^(d−2) 空间，只余 d−4 与 d−3 两行，维数分别 n/3−3 与 n/3。用不变导数的一次 Hasse 修正排除更低各行。
 
 - [**R2119-the-last-two-critical-powers-for-the-third-additive-sphere**](results/R2119-the-last-two-critical-powers-for-the-third-additive-sphere.md) 已证明。非循环第二层上第三球的最后临界层完全确定。写 d=n−j，Δ=T^p，则 ΔT^(d−2) 全有限，前一商的充要条件是第 1 至 j+1 号矩为零。中、大横跳时全部有限维数恰为 n(p²−p−d+2)+1。小跳更早的项只允许窄的傅里叶频带。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-paired-twists-for-arbitrary-real-and-imaginary-quadratic-fields-with-one-dyadic-place**](results/R2119-paired-twists-for-arbitrary-real-and-imaginary-quadratic-fields-with-one-dyadic-place.md) 已证明。任意实、虚二次域各有唯一二进位且 p 不分歧、不除两类数时，两扭曲分别有一阶和零阶中心值、相同算术秩及有限 Sha，可同任一原二挠非零检测共用一个基本商。两域在二处都分歧时改用向上的二同源，目标格的特征和恰消失。非 Wieferich 时同一商同时适用于全部这些域。
 
-- [**R2119-a-lower-level-meromorphic-differential-for-the-last-additive-difference**](results/R2119-a-lower-level-meromorphic-differential-for-the-last-additive-difference.md) 已证明。非循环第二层以上，对每个 m≥3，把最后差分模平方的局部有限性充要地化为前一层各父顶点 Hasse 形变参数上一条至多单极点的亚纯函数之和的微分权检验。用 Weil 配对导数归一与相对不同精确计算阈值，某个辅助输入确实有单极点。
-
 ## 当前缺口和工作文件
 
-小跳必须追踪临界商以下的项，单靠首个微分和主项矩不能决定所有低次幂。
+全部第三球局部维数已定，仍须辨认进入相对 Sha 的方向，并在任意高度控制同样的有限方向。
 
-用商积坐标与 CM 提升比较，计算小跳中不变导数的下一项及全部实际有限方向。
+按 p 进位追踪末轴逐层下压时的精确不变导数，检查可否统一计算高层全部阈值。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
