@@ -157,3 +157,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.675.** [One quaternion algebra and one fourth-root distribution for both original first derivatives](results/R57-675.md). 在次数12和4的配对中，用411及73的非零投影分别配原137及219。相反坐标的单圆消去读出两条原导数，全部惰性合数只用同一张依模4、模3的四次单位表和四个固定有理函数。四组单零极互不相交，给两行精确乘积阶。
 
 - **R57.676.** [Two fixed rational targets on a single split ray, with simultaneous conditions on the other primes](results/R57-676.md). 由R675四个函数在去掉零极点后的普通乘积得到两个固定且乘法独立的有理修正因子。G1失败迫使整条避开有限集的射线上两乘积逐素数等于固定值。反向证明任意多研究素数、两行可在同一正密度辅助素数集同时达到原通常半长度规定的上界。
+
+- **R57.677.** [The common fourth-root tests through the full ordinary tower](results/R57-677.md). 同一组固定变换在分裂素幂同时读取研究素数本身和p−1全部奇素因子的阶。非本原壳逐一求和后，主单位方向的系数是单位。若G1失败，一组避开有限集的分裂素数上两乘积在所有深度必须严格等于一。
