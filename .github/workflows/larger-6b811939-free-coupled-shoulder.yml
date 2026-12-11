@@ -1,4 +1,4 @@
-name: Bound the initial face and resolve three polar angular blocks at the actual radius
+name: Refine the four fixed initial form tests through angular order forty nine
 on:
   push:
     branches: [main]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0]
+        part: [0,1,2,3]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: fbb0bf3aba468242dedecff458a88407de560b28
+      NEW_SOURCE: 4166e831fa19a2c722978dbc7f0a601cfdfdc6a7
       LAST_READ: f2cd63e0a7f8e43268a48aaa05c151c83bbd2889
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-rimcheck-${{ matrix.part }}
+          name: coupled-complete-cap-oned-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
