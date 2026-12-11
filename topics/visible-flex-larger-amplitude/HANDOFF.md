@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 5e5d4d5b14519760612dc0ce90dbc73f98c466f7
+Latest README comparison: 6d98b4120af4aaacc1f043dbee518155287e419e
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/a7fca009da5ad339a2cf096cafe3f98e7048736f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -51,3 +51,5 @@ Latest README comparison: 5e5d4d5b14519760612dc0ce90dbc73f98c466f7
 [R1972](results/R1972-both-balanced-shoulders-have-one-strict-latitude-second-form-chart.md) proves one strict angular second-form sign over both full balanced endpoint shoulders and interpolates Gauss with the actual waist data.
 
 [R2126](results/R2126-two-more-fixed-metric-refinements-with-the-full-material-rim.md) R2118 fixed initial form now has five decreasing levels at six sections. Finest measured peaks are .0120–.0883 ppm, with growing second-derivative changes near time .40625.
+
+[R2091](results/R2091-one-piecewise-linear-time-field-selected-by-simultaneous-gram-constraints.md) Joint time coefficients lower the actual registered whole-motion spatial-grid peaks to .7141 and .7580 ppm on the same fixed initial metric. Spatial enclosure and convergence remain open.
