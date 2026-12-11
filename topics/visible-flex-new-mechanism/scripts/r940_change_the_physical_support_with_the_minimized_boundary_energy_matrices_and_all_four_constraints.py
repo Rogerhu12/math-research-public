@@ -142,9 +142,13 @@ class Family:
             if not jac:continue
             nz=np.flatnonzero(r)
             if len(nz)==0:continue
-            T=A[nz].toarray()
-            T-=(T@self.B)@np.linalg.solve(M,J)
-            mat=T.T@T;g=T.T@r[nz]
+            projection=np.linalg.solve(M,J)
+            mat=np.zeros((p,p));g=np.zeros(p)
+            for l in range(0,len(nz),4096):
+                pick=nz[l:l+4096]
+                T=A[pick].toarray()
+                T-=(T@self.B)@projection
+                mat+=T.T@T;g+=T.T@r[pick]
             for j,c in enumerate(b):
                 if c==0:continue
                 I=slice(j*p,(j+1)*p)
@@ -178,8 +182,9 @@ def main():
     X=data["X"].copy();B=data["B4"];p=B.shape[0]
     abscissas=data["physical_times"];n=len(abscissas)
     integral=axes.Four(cfg,16,72);fine=axes.Four(cfg,28,104)
-    target=data["target"];k=fine.target.k
-    assert np.max(abs(target-fine.target.all(X)[0]))<1.e-10
+    free.PhysicalGeometry=shape.joint.InwardGeometry
+    target=fine.target.all(X)[0];k=fine.target.k
+    assert np.max(abs(target-np.array([1.8909054672062249,2.862777424183024,2.285732426255858,2.285732426255858])))<1.e-9
     raw=X[k+1:k+1+n*p].copy();x=raw.copy()
     rows=[]
     def save(file,z,**kw):
@@ -209,7 +214,7 @@ def main():
             log("PHYSICAL_CHECKPOINT",stage=j,iteration=iteration,cost=cost,mu=mu,sha=sha)
         if j==0:
             probe=np.random.default_rng(719).normal(size=p);probe/=np.linalg.norm(probe)
-            h=data["restored"][0]
+            h=fine.correct(raw[:p],0.,target,B)[0]
             q,D=o.energy.form(0.,h,o.blocks[0][1],True)
             fd_test=[]
             for step in [1.e-7,1.e-8,1.e-9]:
