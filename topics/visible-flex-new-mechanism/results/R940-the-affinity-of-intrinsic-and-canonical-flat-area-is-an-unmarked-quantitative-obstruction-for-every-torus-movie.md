@@ -237,3 +237,30 @@ For a material center $p$, a fixed covector $v$, a radius $0<h<1/2$ on the unit 
 $$ \psi(q)=\tfrac12(v\cdot u)^2(1-|u|^2/h^2)_+^4,\qquad Y_t=F_t+a\,\eta(t)\psi(q)n . $$
 
 At the center both position and first derivatives stay fixed; the second derivative changes by $a\eta(t) v\otimes v\,n$. The spatial field is $C^3$ across its support boundary and is identically zero near the coordinate cut. The exact bound $\sup|\psi|\le (128/3125)h^2|v|^2$ follows by maximizing $x(1-x)^4/2$ on $[0,1]$. A continuous time hat $\eta$ permits different actual focal neighborhoods to be corrected throughout their time windows. The measured width of a support enters the endpoint witnesses quadratically. For a finite family let $b_i$ be the sum of these certified displacement bounds at endpoint $i$. An initial diameter bound $D$ becomes $D+2b_0$. Each absolute weighted, signed Procrustes lower bound and the unmarked Hausdorff-motion lower bound lose at most $b_0+b_1$. The local jet does not control the rest of the transition annulus. The physical evaluator places independent curvature and secant sites throughout the three support rings and compares the complete registered Gram to the same fixed tensor.
+
+### A second-order posterior interval for the intrinsic and flat area affinity
+
+All norms and pairings below use the true metric and its area form. Let $\alpha$ be the harmonic representative of a fixed nonzero real cohomology class on a smooth closed torus. Its normalized energy measure is canonical flat area, so
+$$B=\frac{\int|\alpha|\,dA}{\sqrt{A\int|\alpha|^2\,dA}}.$$
+Take a closed test form $u$ in this same class, a real periodic test potential $b$, and any co-closed test form $j$. Put $E=\int|u|^2\,dA$, $V=\int|u|\,dA$, and choose verified bounds
+$$
+ \|\alpha-u\|_2\le\delta,\qquad
+ \big\|u/|u|-db-j\big\|_2\le\rho,\qquad
+ 0<m\le\inf |u|.
+$$
+Then the numerator lies in the interval
+$$
+ V-\langle db,u\rangle-\rho\delta
+ \ \le\ \int|\alpha|\,dA\ \le\
+ V-\langle db,u\rangle+\rho\delta+\frac{\delta^2}{2m}.
+$$
+Indeed $e=u-\alpha$ is exact; both $\alpha$ and $j$ are orthogonal to $e$ and $\alpha$ is orthogonal to $db$. The convex tangent lower bound and the square-root tangent upper bound give
+$$0\le |u-e|-|u|+\langle u/|u|,e\rangle \le |e|^2/(2|u|).$$
+This proves the interval. Orthogonal energy gives $\int|\alpha|^2=E-\|e\|_2^2$. Use $\sqrt{AE}$ for the lower affinity bound after clipping the numerator at zero, and $\sqrt{A(E-\delta^2)}$ for the upper one when $E>\delta^2$. If a test form approaches zero, set its unit form to zero at zeros and use any threshold $m>0$; adding $2\delta\sqrt{\operatorname{area}\{|u|<m\}}$ to the upper numerator bound restores the conclusion without paying a global pointwise minimum. This follows from the $2|e|$ remainder bound on that set.
+
+In periodic parameters a co-closed test is $j=*\gamma$ for any explicitly closed $\gamma$, including affine periods and a periodic exact part. Write $T_1,T_2$ for the true tangents, $J=|T_1\times T_2|$, $N=(T_1\times T_2)/J$, and $L(f)=f_1T_2-f_2T_1$. Then $L(*\gamma)=N\times L(\gamma)$. The two additional integrands for the correction and its residual square are
+$$
+ \frac{L(db)\cdot L(u)}{J},\qquad
+ \frac{|J L(u)/|L(u)|-L(db)-N\times L(\gamma)|^2}{J}.
+$$
+For a verified two-class energy matrix upper bound $M$ with the first class represented by $u$, one can take $\delta^2=M_{11}(1-1/\det M)$ when $M$ is the true trial matrix; outward evaluation uses its positive upper bound. The determinant-one identity gives $M/\det M\preceq H\preceq M$. An independently certified upper bound on the squared distance to a co-closed trial also suffices. Together these estimates provide a second-order interval when the primal and adjoint residuals are of the same small order, using only finite test potentials and true spatial integrals.
