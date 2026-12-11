@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-an-alternating-opposite-matrix-and-a-stronger-lower-bound-at-the-isolated-nonreal-cubic-contact**](results/R2119-an-alternating-opposite-matrix-and-a-stronger-lower-bound-at-the-isolated-nonreal-cubic-contact.md) 已证明。固定六次域上的三次互反把反向剩余矩阵修正为交错型，实际支撑指数向量在核内。反向支撑中整除 c²+c+1 且 p 非局部立方的素数不能恰有一个。每个分裂反向素数在 p 为局部立方时必须表示为 x²+27p²y²。
+
+交错核只排除孤立的非零项，两个以上的反向接触仍能互相抵消。 独立估计 c²+c+1 上非三倍赋值的支撑，并检验分裂正向为空及单个反向项的情形。
+
 [**R2119-small-division-points-and-the-total-pole-mass-with-trivial-poincare-pairing**](results/R2119-small-division-points-and-the-total-pole-mass-with-trivial-poincare-pairing.md) 已证明。用 Poincaré 线丛比较两个小除点，在排除高重根后合计同一理想上所有亏秩方向的极质量，去掉分裂二挠极点的熵项。对固定几何数据及大饱和范数，承载固定高度比例的分裂真极几乎全在近乎整个饱和理想上有恒等 Frobenius。
 
 高度常数仍随 p 和商改变，几何对象固定时的大参数结论本身并不排除单个任大 p。 寻找独立于 p 的低层曲线及其同点小除点，或对相应辅助截面与极大理想给出显式的常数。
