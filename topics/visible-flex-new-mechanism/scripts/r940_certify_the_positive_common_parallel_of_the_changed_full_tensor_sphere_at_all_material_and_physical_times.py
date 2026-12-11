@@ -20,6 +20,12 @@ def main():
     ctx.prec=192
     def get(name):return np.load(next(root.rglob(name)))
     st=get('continuous-contact-candidates-and-real-parallel-repair-of-the-full-tensor-sphere.npz')
+    if cfg.get('balanced_physical_parent'):
+        last=get('further-actual-shapes-and-material-maps-from-balanced-frame-loads.npz')
+        assert np.array_equal(st['axes'],last['axes']) and np.array_equal(st['field'],last['field']) and float(st['offset'])==float(last['offset'])
+        terminal=last['field'][1].copy()
+        terminal[:len(last['material'][0])]+=last['material'][0]
+        st=dict(physical=last['physical'],extra=last['material'],field=last['field'],offset=last['offset'],axes=last['axes'],angular=terminal,marked=st['marked'],weights=st['weights'])
     old=get('complete-three-integral-contact-corrected-spherical-motion.npz')
     bal=get('actual-balanced-three-integral-sphere-with-new-positive-registration.npz')
     axes=st['axes'];ca,cb,cc=st['physical'];extra=st['extra']
