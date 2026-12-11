@@ -456,3 +456,5 @@
 - 2026-12-11 15:12:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 [共用极喷](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 未舍入相位续56步，32钟谱.031289、焦1.163728，普通内支撑−.28132、竖权.24后+.13326。 继续改实腰和规范保角盘的真实谱。
 
 - 2026-12-11 15:19:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 [九个真实腰自由度](results/R940-nine-physical-waist-directions-with-fixed-macroscopic-chords-and-a-protected-image-invariant.md) 换支撑函数保总腰长、双端弦差.895和鞍腰K，18与20频固定刚体角，12频余弦区分所有时刻。定宽二喷延拓已给，须和内盘覆盖全管。 接Greville点真法向、归一保角尺度与全时腰形联动。
+
+- [同一闭嵌三积分球全时 reach≥.815286>D₀/10，真双号宏幅、去标差与逐材等面积同时成立；共同g剪切待证](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-complete-marked-equiareal-three-integral-sphere-attains-the-required-normal-radius)
