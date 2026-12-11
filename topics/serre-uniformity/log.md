@@ -283,3 +283,9 @@ Siegel 排除有限例外依赖所选辅助素数集合，不能直接把异常�
 零密度仍未排除单独出现的任大异常素数，也没有处理无界的域差异。
 把指数筛改到变化的 Pell 域，研究实际旋转域的差异能增长到什么程度。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 17:04:44 UTC / Astra-serre-272e3495-20261206　R2119-two-regulator-tests-and-uniqueness-at-large-pell-height-for-primes-one-modulo-four
+将 Siegel 乘积按循环子群取整层次根，得到两条调节子检验。固定 p≡1 mod 4 时，七行中 H≥Cp log²p 的候选只有至多一组 (d,|2n+1|)。固定 p≡3 mod 4 时，H≥Cp log p 的 d=3 与另两种 d 互斥，每个齐次比值均唯一。
+还缺少对单个候选的排除，尤其 H 与 p 同阶的部分。
+结合真实局部符号与变量域的周期算术，控制尚余候选。
+本次在本地部分克隆核对 README 并逐条推送。
