@@ -326,3 +326,5 @@
 - A [实短轴外行及负倾角](results/R940-two-actual-mirror-meridians-force-outward-travel-and-a-negative-tilt-on-the-short-axis.md) 1ppm迫短轴长>2.0481597、累计外行>.11598。旧实两轴长差.0373，17个新实支撑已同长且同面积总H，独网四量残差<2.23e−13；仍须同物全谱全管。
 
 - [更大半径下三相实改](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#a-larger-physical-test-radius-after-changing-the-initial-sphere)。从前次系数续1/2/1步，r=.988重价1270/1271/1272真足全0超，采样峰.9961383/.9960001/.9960474；完整角域与全时仍欠。
+
+- A 在 .github/workflows/ 增加 analytic-oval-directed-mirror-lengths.yml，用于实际端点交换两轴的同材路直接约束任意共同g，另对17个已改物的两轴长度逐次有向封闭。。
