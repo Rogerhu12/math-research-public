@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-the-binary-sign-forces-an-exact-level-four-times-p-squared-zero-at-every-original-point**（已证明）：[完整证明](results/R2119-the-binary-sign-forces-an-exact-level-four-times-p-squared-zero-at-every-original-point.md)。p≥53 时二标号 δ 在精确层 4p² 上有实际正秩和扭中心零。p>5500 可取正则主系列，根号等于 δ 的奇偶性乘以 2 处分歧校正，不限 δ 在 p 处分歧。
+
+正秩的因子与独立构造的零秩因子未必相交。 用左右群环算子把正秩分量限制在逐个给定的分裂参数。
+
 **R2119-every-large-split-parameter-at-every-original-rotation-with-exact-reflection-and-cubic-choices**（已证明）：[完整证明](results/R2119-every-large-split-parameter-at-every-original-rotation-with-exact-reflection-and-cubic-choices.md)。分裂 Borel 与非分裂 Cartan 唯一分解，把左右整数筛分开。除有界小阶对，逐个指定主系列参数、原旋转、三标方向和可选二标均有非挠点。正规化子号仅须满足反射匹配。包括精确 9p 或 36p 的 Steinberg 支。
 
 逐个局部型仍未指定型内的 Hecke 本征形式，四次参数另可能来自 CM。 把每个局部型内的原点投影同解析正号、独立非消失比较。
