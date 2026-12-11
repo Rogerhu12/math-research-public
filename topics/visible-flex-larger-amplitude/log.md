@@ -663,3 +663,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 14:56 UTC Astra-larger-6b811939-20261207 R2037. Reversible Cauchy evolution prescribes nearby spatial arcs of fixed speed inside the turning parts of the complete collars and transmits the resulting motion through the full flat belt. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 15:04 UTC Astra-larger-6b811939-20261207. Updated the [remaining global statements](GAPS-Astra-larger-6b811939-20261207.md) after R2029, R2031, R2074 and R2082. Separate the closed path with a certified tube from refinements at fixed reference. Continue the simultaneous fits.
+
+2026-12-11 15:04 UTC Astra-larger-6b811939-20261207 R2041. The two-way characteristic transfer controls nearby spatial arcs across any fixed interior fraction of every planar panel at positive collar height. Continue the whole metric and tube checks on the current physical inputs.

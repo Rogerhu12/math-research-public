@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: abc51a16ccca52b87b9d5385b4d1e4f09ec0da81
+Latest README comparison: 026cfddea39b46f55da5577cdff4224aae63be3a
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/e7d9f45901f57c890605cf007ad51404a3d5aef7/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -27,3 +27,5 @@ Latest README comparison: abc51a16ccca52b87b9d5385b4d1e4f09ec0da81
 [R2033](results/R2033-prescribing-a-full-interior-isometric-patch-with-absolute-pose-inside-each-moving-panel.md) Two centre controls extend through the singular characteristic seams. They can prescribe a whole nearby isometric patch including its absolute pose on each panel while restoring the outgoing arms and retaining the same network metric.
 
 [R2037](results/R2037-prescribing-spatial-arcs-inside-the-turning-parts-of-the-whole-collars.md) The negative-curvature Cauchy evolution is reversible through the active rim. A nearby space curve of the prescribed speed controls a true interior germ, with the other rim responding through the entire developable belt.
+
+[R2041](results/R2041-spatial-control-over-prescribed-fractions-of-all-the-planar-panels.md) A two-way hyperbolic transfer extends local pose control to any preassigned interior fraction of all panels at a positive fixed height. Active turn interiors on one side are simultaneously available.

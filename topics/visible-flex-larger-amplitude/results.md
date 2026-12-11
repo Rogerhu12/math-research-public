@@ -405,3 +405,5 @@
 - [R2033](results/R2033-prescribing-a-full-interior-isometric-patch-with-absolute-pose-inside-each-moving-panel.md) Two centre controls extend through the singular characteristic seams. They can prescribe a whole nearby isometric patch including its absolute pose on each panel while restoring the outgoing arms and retaining the same network metric.
 
 - [R2037](results/R2037-prescribing-spatial-arcs-inside-the-turning-parts-of-the-whole-collars.md) The negative-curvature Cauchy evolution is reversible through the active rim. A nearby space curve of the prescribed speed controls a true interior germ, with the other rim responding through the entire developable belt.
+
+- [R2041](results/R2041-spatial-control-over-prescribed-fractions-of-all-the-planar-panels.md) A two-way hyperbolic transfer extends local pose control to any preassigned interior fraction of all panels at a positive fixed height. Active turn interiors on one side are simultaneously available.
