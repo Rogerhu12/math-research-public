@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 85ee04bea6ced5fd5b7941c577fd1e604adf4bf6
+Latest README comparison: cba2a9eca13438d992b40985c4c59f7a45d15a8d
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/acc6f47187a18ca5c425db2e6b6f1819f37a91a9/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -35,3 +35,5 @@ Latest README comparison: 85ee04bea6ced5fd5b7941c577fd1e604adf4bf6
 [R1826](results/R1826-physical-step-continuation-of-the-joint-whole-movie.md) completes both new 64-step continuations of the joint whole movie. A physical displacement and differential limiter permits large safe coordinate changes and lowers the objective from 76/94 to about 1.01. All 49-time actual-initial-metric checks are retained, with substantial metric and curvature gaps.
 
 [R1799](results/R1799-two-wide-isometric-saddle-disks-on-a-closed-four-turn-sphere.md) retains two radius-6/5 isometric saddle disks and the full four-turn belt on a closed sphere with initial diameter at most 9.962 and terminal whole-image gap at least .139.
+
+[R1793](results/R1793-a-local-curvature-test-makes-large-closed-material-motion-change-the-whole-image.md) proves that the exact R1785 metric has a finite isometry group on every connected closed C1 completion. A low-regularity argument then forces some high-material-displacement time to have a genuinely changed whole image. It applies at strong spatial C2 regularity and requires no terminal width bound.

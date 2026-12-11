@@ -270,3 +270,5 @@
 - [R1826](results/R1826-physical-step-continuation-of-the-joint-whole-movie.md) completes both new 64-step continuations of the joint whole movie. A physical displacement and differential limiter permits large safe coordinate changes and lowers the objective from 76/94 to about 1.01. All 49-time actual-initial-metric checks are retained, with substantial metric and curvature gaps.
 
 - [R1799](results/R1799-two-wide-isometric-saddle-disks-on-a-closed-four-turn-sphere.md) retains two radius-6/5 isometric saddle disks and the full four-turn belt on a closed sphere with initial diameter at most 9.962 and terminal whole-image gap at least .139.
+
+- [R1793](results/R1793-a-local-curvature-test-makes-large-closed-material-motion-change-the-whole-image.md) proves that the exact R1785 metric has a finite isometry group on every connected closed C1 completion. A low-regularity argument then forces some high-material-displacement time to have a genuinely changed whole image. It applies at strong spatial C2 regularity and requires no terminal width bound.
