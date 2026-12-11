@@ -489,6 +489,8 @@ def continue_full_spacetime(initial_world,grid,cylinder,r,output,hfile,times,con
     for v in rank['fresh']:
         for row in v['feet']:allhot.extend(row)
         preserve_true_extrema(v,'feet')
+        rows=np.asarray(v['rows']);inds=np.argmax(rows[:,1:],axis=0)
+        print('PERSISTED INDEPENDENT RANK-FIT CONTACTS',v['model'],[(rows[j,0],v['feet'][j]) for j in inds],flush=True)
     def tm(t):
         row=np.zeros(len(times));j=np.clip(np.searchsorted(times,t,'right')-1,0,len(times)-2)
         b=(t-times[j])/(times[j+1]-times[j]);row[j]=1-b;row[j+1]=b
@@ -541,7 +543,9 @@ def continue_full_spacetime(initial_world,grid,cylinder,r,output,hfile,times,con
     probe=np.random.default_rng(3139).standard_normal((nt,nb,3))*.002;audits={}
     savedir=out/'whole-time-all-spatial-coefficients-moving-fifth-sphere-fields.npz'
     def save(tag):
-        np.savez_compressed(savedir,coefficients=coeff,times=times,selected_initial_field=mode,knots=basis.knots)
+        pending=savedir.with_suffix('.partial.npz')
+        np.savez_compressed(pending,coefficients=coeff,times=times,selected_initial_field=mode,knots=basis.knots)
+        pending.replace(savedir)
         js=out/'whole-time-all-spatial-coefficients-and-both-signed-feet-of-the-fifth-sphere.json'
         tmp=js.with_suffix('.partial');tmp.write_text(json.dumps(dict(initial_orientation=mode,save_reason=tag,work=records,independent=ind,derivative_audits=audits),separators=(',',':')));tmp.replace(js)
     checktimes=np.unique(np.r_[times,.25*times[1:]+.75*times[:-1],.75*times[1:]+.25*times[:-1],essential_times]);checkq=grid(21,41,.709,essential)
