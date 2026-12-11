@@ -221,3 +221,5 @@
 - [R1970](results/R1970-uniform-analytic-continuation-of-the-actual-thick-disks.md) Continue the very same R1878 disks isometrically by a uniform positive width past 3.2, retaining the R1958 tube and a free ball of analytic height traces. An angular shift supported away from the pole supplies analytic conormals. No effective width is claimed.
 
 - [R1974](results/R1974-three-missing-moments-of-the-waist-shape-return.md) On a developed northern hemisphere the two half-turn shape residuals suffice for central closure in the initial component. Exact nonlinear period identities remove three scalar directions, one with the physical mirror, with a local conditioning estimate.
+
+- [R1909](results/R1909-closing-the-moving-counterturn-sectors-with-pointwise-fixed-material-area.md) All eight R1905 faces close by a labelled ambient isotopy, initial hull compression and sector area registration. The complete sphere has initial diameter below 9.99, fixed area form, full metric on the prescribed strips and both motion witnesses. The other two metric equations and quantitative reach remain open.
