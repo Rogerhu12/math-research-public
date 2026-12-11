@@ -37,7 +37,7 @@ def main():
     original=fit.restore_selected_steps
     def restore(p,manifest,K,layers,proof,proj,target,radius):
         K,proof,radii=original(p,manifest,K,layers,proof,proj,target,radius)
-        if fit.digest(K)!=rec['source'] or target!=rec['target'] or min(fit.det_margin(M0,radius))<=0:
+        if fit.digest(K)!=rec['source'] or target!=rec['target'] or np.min(fit.det_margin(M0,radius))<=0:
             raise ArithmeticError('physical or material ancestry mismatch')
         K=proj.world(K,C0)
         if fit.digest(K)!=rec['world_sha']:raise ArithmeticError('wrong selected integer update')
@@ -59,6 +59,8 @@ def main():
     K,ts,g,layers,ref,proof,proj,A,q,L,work,gt,wide,st,rows,motion,nodes,vref,spots=env['main'](
         [old.seven.TAG+str(j).zfill(4) for j in range(1,n+1)],continue_frozen=True)
     if not np.array_equal(qheld,q):raise ArithmeticError('independent material net changed')
+    with np.load(p/'returned_full_box_directions.npz') as oldnet:
+        gt=np.unique(np.r_[gt,oldnet['geometry_time']])
     before=max(trial['held_sides'])
     S=dict(source=fit.digest(K),target=ref.sha,baseline=trial['held_sides'],fields=[],trials=[],selected=None)
     raw=dict(nodes=nodes,held_material=q,held_time=held,geometry_time=gt)
