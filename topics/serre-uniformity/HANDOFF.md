@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：c75c9d304f729a057b396d6ca0cf0382db855b78。
+最近读过 README 的提交：8de6ff68471df4e6190a6e40ce540bed3600795c。
 
 ## 近期已证明
+
+- [**R2119-a-gaussian-factor-at-two-aligned-rows-and-the-full-order-in-the-pell-index**](results/R2119-a-gaussian-factor-at-two-aligned-rows-and-the-full-order-in-the-pell-index.md) 已证明。三四对齐 n₀=1,−2 的两行，若 p≡1 模四则 R|2m/3，H≫p log R。H≤cp log log p 时还把高斯坏因子逐项恢复为短指数的高斯数，并强制短指数与原指数差的 Pell 系数被 p 及短范数的乘积整除。
 
 - [**R2119-an-exact-quarter-power-for-every-proper-eisenstein-cube-divisor**](results/R2119-an-exact-quarter-power-for-every-proper-eisenstein-cube-divisor.md) 已证明。整 B2 奇参数线 c−ω=ηξ³ 上，从 c−ω 除去任意非单位立方后，余因子 u+vω 的 min(|v|,|2u−v|)≫|u+vω|^{1/4}。同时允许一族小乘子，以公因子控制范围。指数达到四分之一且无对数损失。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-counting-independently-varying-pole-orders-on-an-arbitrary-prescribed-support**](results/R2119-counting-independently-varying-pole-orders-on-an-arbitrary-prescribed-support.md) 已证明。固定任意 n 个分母素数，指数向量可独立变化。在 D/2≤d_q≤D 及每个极点充分深时，若 3n≤(log₂p)/8，则实际 J 总数 ≤s^{n−1}(3n−1)^n，s=(p−1)/2，与 D 无关。任意 n 还有关于 log D 的多项式界。单个深坐标的投影无需其余坐标同时深。
 
-- [**R2119-four-cm-contacts-force-a-simultaneous-degree-sixteen-splitting-condition-on-the-large-pell-index-factors**](results/R2119-four-cm-contacts-force-a-simultaneous-degree-sixteen-splitting-condition-on-the-large-pell-index-factors.md) 已证明。三四对齐的两行在 H≤cp log R 时，p 对 −3、−7、−11、−19 四域全部惰性。除对数大小 O(H/p) 的互素因子外，Pell 指数差全部素因子在十六次实复合域完全分裂并满足模 lcm(12,R) 的指定同余，R 是 2+√3 模 p 的整阶。
-
 ## 当前缺口和工作文件
 
-还要找到迫使某个真立方余因子违反双坐标估计的条件。
+其余同余类仍需排除短指数回到相同模 p 值的可能。
 
-把全部中间因子上的双坐标限制与模 p 的阶条件一起使用。
+继续检验短指数在多个不同 CM 范数上的整除。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
