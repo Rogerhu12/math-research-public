@@ -529,3 +529,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1801. proves all-point all-time inside/outside unit-ball compatibility for the large polar disks and four-turn belt, including the lower terminal height 4.80.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1803. Four original wide-disk fits differentiated both the moving Cholesky metric and active two-sided rolling gaps; all missed the interior gates and their outer extrapolation has a physical sector seam.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1807. The corrected belt carrier stays inside the true collar through every material sector; four refined fits passed jet checks and failed the free shoulder geometry.

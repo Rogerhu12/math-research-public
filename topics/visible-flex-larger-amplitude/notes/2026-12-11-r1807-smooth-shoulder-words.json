@@ -1,0 +1,64 @@
+{
+  "run": 48720159967,
+  "python": "3.12",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "words": [
+    {
+      "word": "low_middle",
+      "job": 149764329045,
+      "outputs": {
+        "smooth_port.json": {
+          "bytes": 5592,
+          "sha256": "fcb8c4ed86dda8d8623b6048579979deaad0080d60fc9775b5ad0c313318c3ed"
+        },
+        "smooth_port.npz": {
+          "bytes": 39270,
+          "sha256": "61bc596e862574a18b8075551f2076158639f2184a13121ec1877a194dc17d6c"
+        }
+      }
+    },
+    {
+      "word": "low_long",
+      "job": 149764329303,
+      "outputs": {
+        "smooth_port.json": {
+          "bytes": 5573,
+          "sha256": "c967e85238a3004a5c54040eea18a7bc3ccecc8af955c6f0351d29db3a3b8b2e"
+        },
+        "smooth_port.npz": {
+          "bytes": 39326,
+          "sha256": "88e430cf04c1787980926c7ae54b2a15bb63b13052939504265bf90c3a3196b6"
+        }
+      }
+    },
+    {
+      "word": "low_short",
+      "job": 149764329509,
+      "outputs": {
+        "smooth_port.json": {
+          "bytes": 5579,
+          "sha256": "a0bee2910f98b4ac8c9c89e0bffb9c562bd01a0939fad486e600548146f92285"
+        },
+        "smooth_port.npz": {
+          "bytes": 39273,
+          "sha256": "467d8db86726ec5f398385b1195310637cda049104e7393b7f32675016b1848b"
+        }
+      }
+    },
+    {
+      "word": "high",
+      "job": 149764329549,
+      "outputs": {
+        "smooth_port.json": {
+          "bytes": 5539,
+          "sha256": "c5e68effdbc640a4e1ae0ed6d9a906674f946184969ad259d3971151d8cb95f7"
+        },
+        "smooth_port.npz": {
+          "bytes": 39325,
+          "sha256": "9d9d50189367f3680b1f419b45961e1b86694e5a36f38fd14b2822ece5b76bbd"
+        }
+      }
+    }
+  ]
+}

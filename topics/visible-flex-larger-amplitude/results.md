@@ -302,3 +302,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1801](results/R1801-all-prescribed-inside-and-outside-unit-balls-of-the-large-saddles-and-four-turn-belt-are-compatible.md) proves every opposite-side unit tangent-ball pair is disjoint on the complete R1799 disks and R1777 belt over the whole motion. A correlated disk height-radius estimate allows H(t)=4.35+.45t with terminal height 4.80. The missing annuli still need their own metric and normal-ball checks.
 
 - [R1803](results/R1803-moving-metric-fits-and-two-sided-rolling-tests-on-the-wide-saddle-ports.md) records four full moving-metric fits and their rolling tests on the wide saddle ports, including the outer sector discontinuity and the independent interior failures.
+
+- [R1807](results/R1807-smooth-wide-disk-shoulders-on-the-genuine-four-turn-collar.md) fits the actual smooth shoulder with high and low disk placements, verifies its six material jets, and records the interior rank, metric and rolling failures of all four words.

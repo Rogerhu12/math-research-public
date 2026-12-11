@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: dd92cfae87751ae7949aa0cf783cee90d94670b8
+Latest README comparison: a5aa3dccd66b4a9e133338464992b32d6f29149d
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/60d4c879ba8e352ae72a49f79104f267e71b56bc/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -31,3 +31,5 @@ Latest README comparison: dd92cfae87751ae7949aa0cf783cee90d94670b8
 [R1801](results/R1801-all-prescribed-inside-and-outside-unit-balls-of-the-large-saddles-and-four-turn-belt-are-compatible.md) proves every opposite-side unit tangent-ball pair is disjoint on the complete R1799 disks and R1777 belt over the whole motion. A correlated disk height-radius estimate allows H(t)=4.35+.45t with terminal height 4.80. The missing annuli still need their own metric and normal-ball checks.
 
 [R1803](results/R1803-moving-metric-fits-and-two-sided-rolling-tests-on-the-wide-saddle-ports.md) records four full moving-metric fits and their rolling tests on the wide saddle ports, including the outer sector discontinuity and the independent interior failures.
+
+[R1807](results/R1807-smooth-wide-disk-shoulders-on-the-genuine-four-turn-collar.md) fits the actual smooth shoulder with high and low disk placements, verifies its six material jets, and records the interior rank, metric and rolling failures of all four words.
