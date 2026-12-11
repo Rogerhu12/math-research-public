@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-the-full-ternary-marking-fixes-the-trace-kummer-class",
+  "summary": "实际 B1 半迹在 C_dp 的完整二下降类恰为 (d,λ)。Hesse 的 V₄ 标记逐个交换两个平方类，故设想的非平凡 Rédei 分解只能是平凡分解。给出该固定类仅凭已有局部条件就处处可解的完整证明。",
+  "gap": "原点确迫指定二覆盖有有理点，但单独的局部 Rédei 筛没有增加条件。须使用此点的额外高度或不同对应。",
+  "more": "保留原 λ 的完整类，比较真实迹点的分母与新的 Fermat–Legendre 分支。",
+  "msg": "identify the full ternary Kummer class and its automatic local solubility"
+ }
+]
