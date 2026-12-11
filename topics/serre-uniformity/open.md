@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-simultaneous-full-cm-order-at-all-three-fibers-with-an-absolute-loss-for-arbitrary-original-twists**](results/R2119-simultaneous-full-cm-order-at-all-three-fibers-with-an-absolute-loss-for-arbitrary-original-twists.md) 已证明。若原 Mordell 点在有理群可被 p^t 整除，则在 A、A−1728B、B 三纤维同时除去总质量 O(H/p^f+log p) 后，同一除点的六倍在约化上生成完整 CM p^t 挠群，q≡χ_{−3}(q) 模 p^t，且在 A 与 B 上实际 Cartan 符号也相同。f 为一或二，常数绝对。
+
+结论不依赖同源商，仍需排除这些同号素数上的大深度并处理未整除的原点。 把此统一估计与三个纤维的共同剩余相位、实际 Cartan 特征及原始除点的低高度联用。
+
 [**R2119-a-dihedral-vanishing-theorem-for-the-full-selmer-lifting-obstruction**](results/R2119-a-dihedral-vanishing-theorem-for-the-full-selmer-lifting-obstruction.md) 已证明。非循环第二层起，完整 Selmer 提升障碍的交替配对在整块有限乘法标记空间上恒零，含野分歧全部高度。每个未提升类须由标记外的乘法 Selmer 商对偶承载；又给出标记内提升障碍和相隔两层的秩与相对 Sha 下界。
 
 标记内配对为零尚未消去标记外的对偶项。需要限制其表示型或判定满 Selmer 提升能否仍在标记中。 用实际全层野惯性表示及相邻层的限制与核心限制，检验额外对偶项和相对 Sha 的可能来源。
