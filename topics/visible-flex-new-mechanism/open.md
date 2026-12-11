@@ -42,7 +42,9 @@
 
 [极点精确稳定式](results/R940-stable-evaluation-and-complete-common-area-derivatives-near-the-actual-cap-pole.md) 用δ=A−Φ直接求同一W及完整A导，逐步保留实际场并阻尼恢复分解；不更换物理模型或目标张量。
 
-[首个curl真帽与全谱](notes/R940-the-first-accepted-curl-cap-and-its-complete-material-registration.md) 真实Jac已正、相对范数.084，完整谱仍4.906；极点稳定导数核至1e−9，从保存实场继续并接三Gram目标。
+[首个curl真帽与全谱](notes/R940-the-first-accepted-curl-cap-and-its-complete-material-registration.md) 稳定curl已降.328但相对范数.095、焦率1.053，保存真实两阶段并直接优化三Gram及核隐式全导。
+
+[隐式全导与稳定法矩阵](results/R940-corrected-implicit-physical-derivatives-and-normal-matrices-on-the-actual-registered-cap.md) 先合真实修正导再平方，负谱−.00068回至−3.23e−15内，独立三相材料谱仍.474。时间样条可严格包含原场。
 
 [材料角curl的有符号原函数与完整相对谱](results/R940-an-integrated-angular-curl-and-the-potential-norm-control-the-complete-registered-metric-without-differentiating-the-norm-error.md) 给无需微分范数残差的有限误差公式，含腰通量与极点修正全部导数。当前已从各自真实末数组切换为 Q/W−1 和角curl，并在水平盖上独立积分真实腰弧钟至极点，价重配后的完整三Gram。Cartesian两整体积分使用样条分区12径阶、每角段16子区，另以24径阶32子区复价。
 
