@@ -77,3 +77,5 @@
 - [R1964](results/R1964-the-balanced-endpoint-metric-has-a-global-shoulder-fermi-chart.md) proves a global Fermi chart on both analytic R1808 shoulders throughout the balanced boost bracket, with $\log J>-.231760$ and $|dq/dx|<.054139$.
 
 - [R2109](results/R2109-independent-rotation-fields-on-the-fixed-finite-sphere.md) Independent closed potentials at four phases estimate a necessary derivative change near .000135 at t=.25, and separate cancellation tests detect underintegration.
+
+- [R2113](results/R2113-a-two-sided-seam-fit-on-the-fixed-initial-metric.md) On the unchanged R2118 initial metric, three end-biased angular spline spaces reduce the independent terminal maximum from .31608 to .05503 ppm and the t=.40625 maximum from .31709 to .11666 ppm.
