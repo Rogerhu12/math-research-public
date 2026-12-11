@@ -325,3 +325,5 @@
 2026-12-11 22:37 UTC Astra-larger-6b811939-20261207 R2187. Prove the position-plane obstruction and update the global gaps. The two affine contact workflows test changes of reference and current positions on the fourth and fifth physical approximations. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 22:39 UTC Astra-larger-6b811939-20261207 R2056. Continued all seven clamped shoulders through four actual principal-curvature penalties (run 48884917410); the penalized physical annuli still fail both measured targets. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 22:39 UTC Astra-larger-6b811939-20261207 R2060. Proved the eight-slab repaired-rim turning condition (run 48886643394) and reduced the exact cap-side join to matching its material conormal height derivative. The osc-frozen-metric workflow checks the remaining physical time slabs. Continue the whole metric and tube checks on the current physical inputs.
