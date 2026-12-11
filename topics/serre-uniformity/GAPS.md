@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-the-exact-three-rank-of-the-binary-cubic-and-a-test-for-lifting-its-source-character-to-order-nine**](results/R2119-the-exact-three-rank-of-the-binary-cubic-and-a-test-for-lifting-its-source-character-to-order-nine.md) 已证明。整 B2 奇参数分支上，用分歧素数的三次剩余矩阵算出纯三次域类群的精确三秩及分裂域类数关系。导子一时，源特征能否提升为九阶普通特征等价于同一矩阵的像条件。
+
+三秩和提升准则仍允许出现变化的类群。
+
 [**R2119-the-cubic-source-character-and-the-sixth-roots-of-the-binary-units-on-the-odd-line**](results/R2119-the-cubic-source-character-and-the-sixth-roots-of-the-binary-units-on-the-odd-line.md) 已证明。在 3∥p+1 的整 B2 奇参数直线上，实根纯三次域类数被六整除。二分分裂域有两个独立的六次方向，在二及 p 完全分裂，逐类算出三进导子，含导子一情形。
 
 还要限制这些类群方向随 p 和 c 一起变化的可能性。

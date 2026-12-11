@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-exact-three-rank-of-the-binary-cubic-and-a-test-for-lifting-its-source-character-to-order-nine**](results/R2119-the-exact-three-rank-of-the-binary-cubic-and-a-test-for-lifting-its-source-character-to-order-nine.md) 已证明。整 B2 奇参数分支上，用分歧素数的三次剩余矩阵算出纯三次域类群的精确三秩及分裂域类数关系。导子一时，源特征能否提升为九阶普通特征等价于同一矩阵的像条件。
+
 - [**R2119-the-cubic-source-character-and-the-sixth-roots-of-the-binary-units-on-the-odd-line**](results/R2119-the-cubic-source-character-and-the-sixth-roots-of-the-binary-units-on-the-odd-line.md) 已证明。在 3∥p+1 的整 B2 奇参数直线上，实根纯三次域类数被六整除。二分分裂域有两个独立的六次方向，在二及 p 完全分裂，逐类算出三进导子，含导子一情形。
 
 - [**R2119-an-oriented-cyclotomic-factor-of-positive-height-forced-into-a-cm-order-at-the-eight-marking**](results/R2119-an-oriented-cyclotomic-factor-of-positive-height-forced-into-a-cm-order-at-the-eight-marking.md) 已证明。在八级整点且 K=D 时，补齐 67、163 两个剩余同余条件。由每行实际 Pell 指数构造只含分裂素数的定向 CM 整数，其范数对数为 (d−1)H/(32d)+O(1)，除 O((H+log p)/p) 外的全部质量落在导子 p 的 CM 阶的主素理想。
