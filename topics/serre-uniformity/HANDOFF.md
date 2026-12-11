@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：8fcb4ff00c59536cae34a54d3904fe1b2ba37ab7。
+最近读过 README 的提交：e3a3032cc6cfee040a77e0b65b5ad9d9843ef04d。
 
 ## 近期已证明
+
+- [**R2119-the-exact-norm-image-across-every-even-number-of-steps-in-the-good-projective-tower**](results/R2119-the-exact-norm-image-across-every-even-number-of-steps-in-the-good-projective-tower.md) 已证明。好约化至扭曲时，从任意 i≥2 再升 2l 层的局部范数像恰为 p^l H_i，其中 H_i 在自由部分指数 p，缺失商是非分歧二次特征，与 l 无关。临界深度的剩余映射为 −α−α^p，局部对偶使迭代中的指数不再增大。2l−1 层不够。
 
 - [**R2119-a-full-lower-field-degree-of-integral-classes-at-every-selmer-height-a-bounded-distance-above-it**](results/R2119-a-full-lower-field-degree-of-integral-classes-at-every-selmer-height-a-bounded-distance-above-it.md) 已证明。对每个接收素数及下层 m，有同一组至少 [K_m:Q]−3 个整系数类，限制到 j≥m+2l+1 后生成自由的高度 l Selmer 子模。第二主层非循环只需 j≥m+l+1。非整原点在充分高 m 由真极点惯性轨道消除三维损失。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-four-translated-order-relations-and-simultaneous-elimination-of-both-finite-labels**](results/R2119-four-translated-order-relations-and-simultaneous-elimination-of-both-finite-labels.md) 已证明。任意大素数 p，定向分母唯一性的统一充分条件降到 log N≥C log^A p·(p^{5/2}(log⁺|J|+log²p)+p³)。只需四个平移的消尖关系。大单位高度时通过平方迭代和共轭等高消去两个末标记，小高度时仅对少数退化标记二次枚举。
 
-- [**R2119-one-invariant-per-oriented-denominator-at-every-sufficiently-large-coefficient-prime**](results/R2119-one-invariant-per-oriented-denominator-at-every-sufficiently-large-coefficient-prime.md) 已证明。全体大异常素数 p，固定分母 N 和极点第一标记组时至多一个实际 J。记 B=log⁺|J|+log²p，充分条件在 p≡1 模四时为 log N≥C(p^{5/2}B+p³log p)，在 p≡3 模四时为 log N≥Cp^{9/2}B。用两种不同的伽罗瓦作用和微分系数的有理秩区分末标记。
-
 ## 当前缺口和工作文件
 
-仍须把这些类约束到原点的特定有理提升上。
+还须判别全局原点在这一缺失商中的像。
 
-由精确局部范数比较相邻两层及所有偶数步的不可除商。
+对奇数步和第一层起点计算范数格并比较其局部可除性。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
