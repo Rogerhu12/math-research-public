@@ -169,3 +169,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.681.** [The joint order law at any finite list of study primes, at all depths](results/R57-681.md). 新素数处平移归零，在相同旧处限制间比较整层交替配对，得两行、任意多研究素数的独立标量分布。对(L−1)/4整体无损的正密度射线，检出率是显式因子乘p的负通常半长度次幂，平方与惰性二次乘积检出率成固定比例。
 
 - **R57.682.** [An all-prime comparison of two order gcds, with a uniform large-divisor bound](results/R57-682.md). 同一原曲线的两次分裂试验与一次惰性试验配上分裂模数，最大公因数的极限分布由不含主部长度的独立删素幂规则联系。对不同辅助素数对，任意增长的Y都有O(1/Y)尾界。极限尾主项为正当且仅当通常Ш[p]非零素数的倒数和收敛。
+
+- **R57.683.** [The four divisors survive independently under all the rational transfers](results/R57-683.md). 在高斯有理轴的轨道上用各处分枝函数构造全部传递的特征函数，配对给两行对角元及四个独立除子。任意复支撑也不能给出固定传递恒等式，并控制了有限轨道段上的分母。
