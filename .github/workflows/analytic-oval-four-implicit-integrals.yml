@@ -59,11 +59,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16504591846/zip" > parent.zip
-          echo 'ece1ed73e64da19c3d3a1ee6bf89c3606d7234f80c424f3a9fa6c7914146b2f7  parent.zip' | sha256sum -c -
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16511430629/zip" > parent.zip
+          echo '61a234b545a1b24d20881278586ffa0182767d2ed39eb4a7b79c168032fc2ca2  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'four-angle-1.npz' > 'annulus/four-angle-1.npz'
-          echo '2f7d2375e167756b76c989587ce159794f1b8d4b3d05871ace7d535ac8c92ea5  annulus/four-angle-1.npz' | sha256sum -c -
+          unzip -p parent.zip "four-angle-0.npz" > "annulus/four-angle-0.npz"
+          echo "ac60079bea212d006b102f19ac7fb362842d5b49ab9ade3ceff449fa7c0bc77a  annulus/four-angle-0.npz" | sha256sum -c -
+          unzip -p parent.zip 'four-live.npz' > 'annulus/four-live.npz'
+          echo '6cccf4f3d48cc522671b49a5711b168a0964fd1469c1b93c171f349d0d04a7b3  annulus/four-live.npz' | sha256sum -c -
       - name: Solve all four integral constraints and all three physical metric rows on the same cap
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_solve_the_complete_registered_metric_on_the_four_integral_physical_branch.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-registered-gram-on-the-four-integral-physical-branch.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
