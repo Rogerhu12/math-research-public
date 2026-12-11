@@ -6,6 +6,7 @@ import numpy as np
 from flint import arb,ctx
 
 import portable_registered_integer_world as portable
+import cubic_pole_registered_torus as curved
 from selected_proved_spliced_world import ID,ZIP
 
 saved=portable.saved
@@ -35,6 +36,18 @@ def main():
         if (fit.digest(old)!=endings['parent'] or not np.array_equal(K[327:],old[327:]) or
             not np.array_equal(K[0],old[0])):raise ArithmeticError('initial face or entire terminal input differs')
     with np.load(p/ET) as z: tails={str(i):z['ending_'+str(i)].copy() for i in (1,3)}
+    newest=read('continuous_geometry_at_the_new_physical_terminal_spline_and_its_simultaneously_changed_conformal_pole.json')
+    if not newest['all_time_thickness_proved']:raise ArithmeticError('third terminal variant')
+    with np.load(p/'the_complete_integer_torus_and_its_two_combined_pole_clocks.npz') as z:
+        donor=z['integer_world']
+        if (not np.array_equal(donor[:328],old[:328]) or fit.digest(donor)!=newest['physical_world'] or
+            not np.array_equal(z['pole_knots'],orig.g['maps']['knots']) or
+            not np.array_equal(z['pole_centers'],orig.g['maps']['centers'])):
+            raise ArithmeticError('different cubic-pole world or left seam')
+        tails['7']=donor[327:].copy()
+        extra=(z['additive_knots'].copy(),z['additive_centers'].copy(),int(z['additive_denominator']))
+        if not np.array_equal(extra[1][0],np.zeros(3)) or not np.array_equal(extra[0],ts[[327,330,332]]):
+            raise ArithmeticError('different extra pole seam')
     q=grid['price_material'];W=np.linalg.inv(np.linalg.cholesky(grid['held_reference_tensor']))
     T0=orig.jets(0.,q,orig.state(0.),1);W0=np.linalg.inv(np.linalg.cholesky(T0@T0.swapaxes(1,2)))
     times=np.unique(np.r_[grid['price_times'],grid['geometry_times'],ts,(ts[:-1]+ts[1:])/2,
@@ -45,13 +58,17 @@ def main():
         material_sites=len(q),actual_ending_times=len(times),trials={},selected=None)
     worlds={}
     for name,tail in tails.items():
-        proof=endings['trials'][name]
-        closed=proof['five_slabs_proved'] if name=='1' else last['all_time_thickness_proved']
+        if name=='7':
+            proof=dict(raw_world=newest['physical_world'],ending=newest['endpoint'],marked_0_terminal=newest['marked_0_terminal'])
+            closed=newest['all_time_thickness_proved']
+        else:
+            proof=endings['trials'][name]
+            closed=proof['five_slabs_proved'] if name=='1' else last['all_time_thickness_proved']
         if not closed or name=='3' and last['physical_world']!=proof['raw_world']:raise ArithmeticError('terminal proof')
         donor=old.copy();donor[327:]=tail
         if fit.digest(donor)!=proof['raw_world'] or not np.array_equal(tail[0],K[327]):raise ArithmeticError('terminal array or seam')
         Y=K.copy();Y[327:]=tail
-        model=saved.Movie(Y,ts,orig.g,orig.layers)
+        model=curved.Movie(Y,ts,orig.g,orig.layers,extra if name=='7' else None)
         sides=np.zeros(4);hot=np.zeros((4,3))
         for t in times:
             T=model.jets(t,q,model.state(t),1)
@@ -73,10 +90,16 @@ def main():
     Y=worlds[pref];results['selected']=pref
     with np.load(p/REG,allow_pickle=False) as z:
         table={k:z[k].copy() for k in z.files if k not in ('integer_world','world_sha')}
+    if pref=='7':
+        table.update(additive_knots=extra[0],additive_centers=extra[1],additive_denominator=extra[2])
     np.savez_compressed(o/PAR,integer_world=Y,world_sha=fit.digest(Y),**table)
-    model,vg=portable.load(o/PAR)
-    results['selected_material_two_jet_error']=portable.compare(model,saved.Movie(Y,ts,orig.g,orig.layers))
-    fit.report(o,OUT,results);print('both completely proved three-piece registered worlds',results,flush=True)
+    model,vg=curved.load(o/PAR)
+    check=curved.Movie(Y,ts,orig.g,orig.layers,extra if pref=='7' else None)
+    results['selected_material_two_jet_error']=portable.compare(model,check)
+    t=(float(ts[330])+1.)/2;pts=grid['price_material'][:17]
+    if not np.array_equal(model.jets(t,pts,model.state(t),2),check.jets(t,pts,check.state(t),2)):
+        raise ArithmeticError('terminal curved-pole jet mismatch')
+    fit.report(o,OUT,results);print('three completely proved endings on the same registered bridge',results,flush=True)
 
 
 if __name__=='__main__':main()
