@@ -1,10 +1,10 @@
 # 原问题仍开放
 
-## 全局缺口（R523，global_review 与本会话）
+## 全局缺口（R524，global_review 与本会话）
 
 令 $S_d(p)=\mathrm{Sha}(E_d/\mathbf Q)[p^\infty]$，$c_d(p)$ 为其余秩，$s_d(p)$ 为通常 $\operatorname{Sel}_p$ 维数。
 
-当前检验：R523 用 Kummer 选取一个辅助惰性素数，再用 Cornut–Vatsal 同时约化，把整条类群迹检出在同一个有限群中。两奇偶的 kⱼ 均最终成为有限常数，尚无跨 q 的小上界。检查相隔两层共同核上完整的局部 Kummer 条件。
+当前检验：R524 相隔两层的范数核在交核 J=Aⱼ[q] 上各处 Kummer 像相等，比较精度为 φ(qʲ) 次素元。分歧处用未平均的 Heegner 点给出共同原始向量，再由反射对称型排除另一条零线。在原始圆分格上直接做 Kolyvagin 下降，争取与层数无关的长度上界。
 
 1. G1 等价于：对每个有限素数集 $\Sigma$，存在 $p\notin\Sigma$、$d\in\{137,219\}$，使 $\dim_{\mathbf Q_p}\operatorname{Sel}(\mathbf Q,V_p E_d)=2$，即 $c_d(p)=0$。再用抽屉原理固定一条。
 2. G2 要求同一个 $d$ 和有限 $\Sigma_d$，使集外一律 $s_d(p)=2$，并对集内每个 $p$ 证明 $c_d(p)=0$。秩二 Kummer 列给 $s_d(p)=2+\dim\mathrm{Sha}[p]$；原主部有限准许非零。
@@ -160,3 +160,6 @@ R439–480 的详细分项和问题推进请对照 [索引](results.md) 及各�
 
 ### R523 — 两个奇偶序列的旧平凡 Heegner 迹最终都不可被 q 整除
 检查相隔两层共同核上完整的局部 Kummer 条件。 [R523](results/R57-523.md).
+
+### R524 — 整个旧层 q 扭上的局部像相同
+在原始圆分格上直接做 Kolyvagin 下降，争取与层数无关的长度上界。 [R524](results/R57-524.md).

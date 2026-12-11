@@ -307,3 +307,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.522.** [Exact two-step propagation of the first nonzero derived descent line](results/R57-522.md). 旧平凡迹经同奇偶圆分因子作用给出范数核点 Zⱼ。其素元可除指数 kⱼ 满足 min(kⱼ₊₂,eⱼ)=min(kⱼ,eⱼ)。一旦低于阈值，原通常下降中的直线也永久固定，符号为 (−1)^k。
 
 - **R57.523.** [Eventual indivisibility of the old-trivial Heegner traces at the ramified prime](results/R57-523.md). 用 Kummer 选取一个辅助惰性素数，再用 Cornut–Vatsal 同时约化，把整条类群迹检出在同一个有限群中。两奇偶的 kⱼ 均最终成为有限常数，尚无跨 q 的小上界。
+
+- **R57.524.** [Exact equality of the two Kummer structures on the entire common kernel](results/R57-524.md). 相隔两层的范数核在交核 J=Aⱼ[q] 上各处 Kummer 像相等，比较精度为 φ(qʲ) 次素元。分歧处用未平均的 Heegner 点给出共同原始向量，再由反射对称型排除另一条零线。
