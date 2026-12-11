@@ -52,7 +52,7 @@ def run(c,parent,make,geometry,rr):
     goal=.3*2.70259
     def quality(cand):
         rows=cand['sections'];w=min(q['lower'] for q in rows[-1]['witnesses'])
-        return max(r['gram'] for r in rows)+max(r['focal'] for r in rows)+max(r['ordinary'] for r in rows)+max(r['opposite'] for r in rows)+25*max(0.,goal-w)
+        return max(r['gram'] for r in rows)+max(r['focal'] for r in rows)+max(r['ordinary'] for r in rows)+max(r['opposite'] for r in rows)+70*max(0.,goal-w)
     selected=min(prior['independent'],key=quality);label=selected['label']
     if label=='retained':seed=np.r_[prior['parent'],np.zeros(3)]
     else:
