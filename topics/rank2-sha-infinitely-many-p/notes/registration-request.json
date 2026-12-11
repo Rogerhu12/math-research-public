@@ -1,13 +1,34 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "entries": [
+  "entries": [],
+  "literal_repairs": [
     {
-      "number": 2169,
-      "source": "notes/2026-12-11-the-true-inert-weight-reflection-and-the-carry-free-transport-of-the-complete-mixed-angular-table.md",
-      "result": "results/R2169-the-true-inert-weight-reflection-and-the-carry-free-transport-of-the-complete-mixed-angular-table.md",
-      "title": "The true inert weight reflection and the carry-free transport of the complete mixed angular table",
-      "summary": "对原 E225 混合表取有理迹得到完整反射矩 $M_{-i}=M_i=M_i^p$，零矩读原惯性首位。用纠正 sigma 的 Newton 族将互补楔积搬到固定权、所有块与任意进位，共振差商在 $p^k\\mid d,a$ 时以 $p^{k+1}$ 精度恢复完整原导。删对角的同一有理 Gram 矩阵在所选 $p+1\\mid r$ 的坏首位秩至多 $\\lceil(p+1)/12\\rceil$。"
+      "paths": [
+        "notes/2026-12-11-the-sharp-global-test-lattice-and-the-linear-threshold-for-successive-denominator-jumps.md"
+      ],
+      "changes": [
+        {
+          "before": "One of the lattices allows the best polynomial approximation to the logarithm at every ordinary prime simultaneously.",
+          "after": "The [earlier second-difference lattice](2026-12-10-the-exact-second-difference-lattice-and-its-factorial-index-for-the-original-ordinary-jets.md) already computes the local cyclic lengths and their sum. Here the Mahler proof of the local result serves to descend the optimal tests to one nested rational basis, determine its actual simultaneous evaluation denominators, and obtain the adjacent-jump threshold.",
+          "count": 1
+        }
+      ],
+      "summary": "R2167 补明先前局部二阶差分格与本次有理下降及相邻跳跃定理的分界。",
+      "message": "Credit the prior local lattice in the simultaneous denominator proof"
+    },
+    {
+      "paths": [
+        "results/R2167-the-sharp-global-test-lattice-and-the-linear-threshold-for-successive-denominator-jumps.md"
+      ],
+      "changes": [
+        {
+          "before": "One of the lattices allows the best polynomial approximation to the logarithm at every ordinary prime simultaneously.",
+          "after": "The [earlier second-difference lattice](../notes/2026-12-10-the-exact-second-difference-lattice-and-its-factorial-index-for-the-original-ordinary-jets.md) already computes the local cyclic lengths and their sum. Here the Mahler proof of the local result serves to descend the optimal tests to one nested rational basis, determine its actual simultaneous evaluation denominators, and obtain the adjacent-jump threshold.",
+          "count": 1
+        }
+      ],
+      "summary": "R2167 补明先前局部二阶差分格与本次有理下降及相邻跳跃定理的分界。",
+      "message": "Credit the prior local lattice in the simultaneous denominator proof"
     }
-  ],
-  "read_results": []
+  ]
 }
