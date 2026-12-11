@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=91f661b982130a3fced7c0b5893fe9df53fb4bb7
+          baseline=d70822c1189928ce35d9ea0448a84e63685c1249
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -29,173 +29,139 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Certify polynomial upper bounds for an actual initial mirror geodesic
+      - name: Bound the actual closed cap area and volume and isolate the free metric deficit
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
           cat > four.cpp <<'ASTRA_LITERAL'
-          // Seek a polynomial upper length bound and certify it in exact Bernstein form.
+          // Exact rational whole-time hull and parallel volume enclosures.
           #include <fstream>
           #include <cstdlib>
           int main(){
-          std::ofstream("mirror_calibration.py") << R"ASTRA_PY("""Optimize and certify a polynomial length calibration on the full mirror rectangle."""
-          import json
+          std::ofstream("hull_certificate.py") << R"ASTRA_PY("""Rational enclosures for the widened belt and its two moving physical saddle caps."""
           from fractions import Fraction as F
+          from math import factorial,isqrt
           from functools import lru_cache
-          from math import comb
           from pathlib import Path
-          import numpy as np
-          from scipy.optimize import linprog
+          import json
           
-          M=F("5.72")
-          ANGLE=F(".965")
-          BETA=F("1.51")
-          CUTOFF=F("6.999")
-          ROUND=10**9
-          RANGES=[F(".903"),F(".925"),F(".95"),F(".975"),F(".99"),F(1)]
-          WORDS=[(4,6,4,4),(6,10,4,6)]
-          def number(x,exact):return F(x) if exact else float(x)
-          def values(a,exact):return np.asarray(a,dtype=object if exact else float)
-          def zeros(shape,exact):return np.full(shape,F(0),dtype=object) if exact else np.zeros(shape)
-          def ones(shape,exact):return np.full(shape,F(1),dtype=object) if exact else np.ones(shape)
-          def product(x,y,exact):
-              n,m,k=x.shape;p,q=y.shape
-              n-=1;m-=1;p-=1;q-=1
-              out=zeros((n+p+1,m+q+1,k),exact)
-              for i in range(n+1):
-                  for j in range(m+1):
-                      for a in range(p+1):
-                          for b in range(q+1):
-                              if not y[a,b]:continue
-                              f=F(comb(n,i)*comb(p,a)*comb(m,j)*comb(q,b),comb(n+p,i+a)*comb(m+q,j+b))
-                              out[i+a,j+b]+=x[i,j]*number(f,exact)*y[a,b]
-              return out
+          P=10**13
+          def floorq(a):return F((a*P).__floor__(),P)
+          def ceilq(a):return -floorq(-a)
+          class I:
+              def __init__(self,l,u=None):
+                  self.l=F(l);self.u=F(l if u is None else u)
+                  assert self.l<=self.u
+              def __add__(x,y):
+                  y=interval(y);return I(x.l+y.l,x.u+y.u)
+              __radd__=__add__
+              def __neg__(x):return I(-x.u,-x.l)
+              def __sub__(x,y):return x+(-interval(y))
+              def __rsub__(x,y):return interval(y)+(-x)
+              def __mul__(x,y):
+                  y=interval(y);a=[u*v for u in (x.l,x.u) for v in (y.l,y.u)]
+                  return I(floorq(min(a)),ceilq(max(a)))
+              __rmul__=__mul__
+              def __truediv__(x,y):
+                  y=interval(y);assert y.l>0
+                  return x*I(floorq(1/y.u),ceilq(1/y.l))
+              def __rtruediv__(x,y):return interval(y)/x
+              def __pow__(x,n):
+                  z=I(1)
+                  for _ in range(n):z=z*x
+                  return z
+              def root(x):
+                  assert x.l>=0
+                  return I(F(isqrt(int(x.l*P*P)),P),F(isqrt(int(x.u*P*P))+1,P))
+              def pair(x):
+                  return [F((x.l*10**6).__floor__(),10**6),F((x.u*10**6).__ceil__(),10**6)]
+              def report(x):return [float(a) for a in x.pair()]
+          def interval(x):return x if isinstance(x,I) else I(x)
+          def combine(boxes):return I(min(z.l for z in boxes),max(z.u for z in boxes))
           
-          def elevate(a,n,m,exact):
-              return product(a,ones((n-a.shape[0]+2,m-a.shape[1]+2),exact),exact)
-          
-          def polynomial(B,A,k,one,exact):
-              # Polynomial in y=z/M and t, for either extreme signed curvature k.
-              n,m,p=B.shape;n-=1;m-=1
-              y=values([[0],[1]],exact)
-              D=values([[1,0,1]],exact)
-              two=values([[0,1,0]],exact)
-              term1=product(np.diff(B,axis=0)*n,values([[0,0],[2,-2]],exact),exact)
-              rhs=number(k*M,exact)*y*D-two
-              rhs=product(rhs[...,None],D,exact)[...,0]
-              term2=product(np.diff(B,axis=1)*m,rhs,exact)
-              return (elevate(term1,n+1,m+3,exact)+term2+
-                      elevate((2*two)[...,None]*A,n+1,m+3,exact)
-                      -elevate((number(2*M,exact)*y*D)[...,None]*one,n+1,m+3,exact))
-          
-          @lru_cache(maxsize=None)
-          def restrict(n,lo,hi,exact):
-              # Blossom of the Bernstein basis at n-i copies of lo and i copies of hi.
-              arr=zeros((n+1,n+1),exact)
-              for i in range(n+1):
-                  for j in range(n-i+1):
-                      for k in range(i+1):
-                          val=comb(n-i,j)*lo**j*(1-lo)**(n-i-j)*comb(i,k)*hi**k*(1-hi)**(i-k)
-                          arr[i,j+k]+=number(val,exact)
-              return arr
-          
-          def box(a,l,r,u,v,exact):
-              n,m,p=a.shape
-              R=restrict(n-1,l,r,exact)
-              T=restrict(m-1,u,v,exact)
-              b=(R@a.reshape(n,-1)).reshape(n,m,p)
-              c=(T@b.transpose(1,0,2).reshape(m,-1)).reshape(m,n,p)
-              return c.transpose(1,0,2)
-          
-          def pieces(a,nx,nt,exact):
-              for i in range(nx):
-                  for j in range(nt):
-                      yield box(a,F(i,nx),F(i+1,nx),F(j,nt),F(j+1,nt),exact)
-          
-          def endpoint(B,r0,r1,disk,exact):
-              lo,hi=(F("4.595"),F("4.61")) if disk else (F("2.99"),F("3.001"))
-              return box(B,lo/(r1*M),hi/(r0*M),F(".60"),F(".62"),exact)
-          
-          def solve(word):
-              n,m,nx,nt=word
-              size=(n+1)*(m+1);N=size+2*len(RANGES)
-              # Variables are B, A, total, and one lower/upper endpoint value for each radius bin.
-              I=np.eye(N+1);B=I[:size].reshape(n+1,m+1,-1)
-              A=I[size];T=I[size+1];one=I[-1]
-              rows=[]
-              for k in (-1,1):
-                  P=polynomial(B,A,k,one,False)
-                  margin=np.linspace(0.,1.,n+2)[:,None,None]*one*2.e-5
-                  for a in pieces(P-margin,nx,nt,False):
-                      rows.append(a.reshape(-1,N+1))
-              for ir,(r0,r1) in enumerate(zip(RANGES[:-1],RANGES[1:])):
-                  low=I[size+2+2*ir];up=I[size+3+2*ir]
-                  rows.append((endpoint(B,r0,r1,False,False)-low).reshape(-1,N+1))
-                  rows.append((up-endpoint(B,r0,r1,True,False)).reshape(-1,N+1))
-                  for r in (r0,r1):
-                      rows.append((T-float(r)*(float(ANGLE)*A+up-low-float(BETA)*one))[None])
-              H=np.vstack(rows)
-              bounds=[(-100,100)]*N
-              bounds[0]=(0.,0.);bounds[size]=(0.,30.)
-              ret=linprog(T[:-1],A_ub=-H[:,:-1],b_ub=H[:,-1],bounds=bounds,method="highs",
-                          options={"primal_feasibility_tolerance":1.e-9,"dual_feasibility_tolerance":1.e-9})
-              print("MIRROR_LP",json.dumps(dict(word=word,success=ret.success,message=ret.message,
-                          constraints=len(H),variables=N,value=ret.fun)),flush=True)
-              if not ret.success:raise ValueError("calibration LP")
-              return [int(round(float(v)*ROUND)) for v in ret.x[:size+1]]
-          
-          def certify(word,ints):
-              n,m,nx,nt=word
-              A=F(ints[-1],ROUND)
-              B=values([F(i,ROUND) for i in ints[:-1]],True).reshape(n+1,m+1,1)
-              one=values([F(1)],True)
-              if A<=0:raise ValueError("positive angular calibration")
-              mins=[]
-              for k in (-1,1):
-                  P=polynomial(B,values([A],True),k,one,True)
-                  cells=[a.min() for a in pieces(P,nx,nt,True)]
-                  lower=min(cells);mins.append(str(lower))
-                  if lower<0:raise ValueError("negative exact polynomial coefficient "+str(lower))
-              estimates=[]
-              for r0,r1 in zip(RANGES[:-1],RANGES[1:]):
-                  low=endpoint(B,r0,r1,False,True).min()
-                  up=endpoint(B,r0,r1,True,True).max()
-                  cost=ANGLE*A+up-low-BETA
-                  upper=max(r0*cost,r1*cost)
-                  estimates.append(dict(interval=[str(r0),str(r1)],initial_length_over_radius=str(cost+BETA),
-                                      adjusted_bound=str(upper),decimal=float(upper)))
-              final=max(F(z["adjusted_bound"]) for z in estimates)
-              summary=dict(word=word,A=str(A),coefficient_minima=mins,estimates=estimates,
-                           length_minus_beta_r=str(final),upper=float(final),strict_gap=str(CUTOFF-final),
-                           gap=float(CUTOFF-final),rules_out_terminal_height_5_10=bool(final<CUTOFF))
-              print("MIRROR_CERTIFIED",json.dumps(summary),flush=True)
-              return dict(word=word,rounded_integers=ints,denominator=ROUND,summary=summary)
+          pi=I("3.14159265358979","3.14159265358980")
+          @lru_cache(None)
+          def arc(u):
+              assert 0<=u<=1
+              if not u:return pi/2
+              if u==1:return I(0)
+              left=F(0);right=F(8,5)
+              for _ in range(33):
+                  x=(left+right)/2
+                  up=sum((-1)**i*x**(2*i)/factorial(2*i) for i in range(11))
+                  low=up-x**22/factorial(22)
+                  if low>u:left=x
+                  elif up<u:right=x
+                  else:break
+              return I(floorq(left),ceilq(right))
+          def acos(box):return I(arc(box.u).l,arc(box.l).u)
+          def hull(q):
+              h=(1-q*q).root()
+              c=1/(1+q*q).root()
+              ang=(pi-acos(q*q))/2
+              S=ang+F(".0001")
+              a=I("3.4")-c*S
+              E=q*c*S+F("1.043")
+              A=a+q*E;B=a-q*E;C=h*E
+              V=E/c
+              surface=8*A*B+16*a*E
+              volume=8*C*(a*a-q*q*E*E/3)
+              mean=4*(A*acos(q)+B*(pi-acos(q))+2*ang*V)
+              def W(p):return volume+surface*p+mean*p*p+(4*pi/3)*p**3
+              e=I(".0005");tau=I(".90")
+              vol=I(W(1-e).l,W(1+e).u)
+              def area(d):return (W(1+tau+d)-W(1-tau-d))/(2*tau)-4*pi*tau*tau/3
+              ar=I(area(-e).l,area(e).u)
+              def curv(d):return (W(1+tau+d)+W(1-tau+d)-2*W(1-d))/(2*tau*tau)
+              mc=I(curv(-e).l,curv(e).u)
+              D1=2*(A*A+B*B).root()
+              D2=(2*(A+B)**2+4*C*C).root()
+              D=I(max(D1.l,D2.l),max(D1.u,D2.u))+I("1.999","2.001")
+              return dict(A=A,B=B,C=C,E=E,poly_area=surface,poly_volume=volume,
+                          poly_mean=mean,area=ar,volume=vol,mean=mc,diameter=D)
+          def reports(d):return {k:v.report() for k,v in d.items()}
           
           def main():
-              out=[]
-              for word in WORDS:
-                  ints=solve(word)
-                  out.append(certify(word,ints))
-                  Path("mirror_calibrations.json").write_text(json.dumps(out)+"\n")
-              print("MIRROR_COMPLETE",len(out),flush=True)
+              n=256
+              states=[hull(I(F(i,n),F(i+1,n))) for i in range(n)]
+              alltime={k:combine([z[k] for z in states]) for k in states[0]}
+              print("CAPBOX_ALL",json.dumps(reports(alltime)),flush=True)
+              times={}
+              for q in (".7","0","1"):
+                  z=hull(I(q));times[q]=z
+                  print("CAPBOX_FIXED",q,json.dumps(reports(z)),flush=True)
+              start=times[".7"];end=times["1"]
+              # Actual fixed material of the belt and the two Cartesian ellipses.
+              kappa=I("0.00000004")
+              b=I("27.2")*I("2.08")
+              disks=2*pi*I("2.30")*I(".08")*I((1-kappa*I("2.30")**2).root().l,1)
+              hard=b+disks
+              gap=(start["area"]-end["area"])/(start["area"]+end["area"]-2*hard)
+              r=start["diameter"]/10
+              cap=428*pi*r*r/3
+              print("CAPBOX_FREE",json.dumps(reports(dict(hard=hard,area_gate=cap,
+                     area_deficit=start["area"]-end["area"],metric_floor=gap))),flush=True)
+              assert start["diameter"].l>F("9.85") and start["diameter"].u<F("9.94")
+              assert alltime["area"].u<cap.l
+              assert gap.l>F(".07")
+              Path("hull_intervals.json").write_text(json.dumps(dict(divisions=n,
+                  intervals=[reports(z) for z in states],fixed={k:reports(z) for k,z in times.items()},
+                  whole=reports(alltime),free=reports(dict(hard=hard,area_gate=cap,metric_floor=gap))))+"\n")
           if __name__=="__main__":main()
           )ASTRA_PY";
-          return std::system("python3 -u mirror_calibration.py")?1:0;
+          return std::system("python3 -u hull_certificate.py")?1:0;
           }
           ASTRA_LITERAL
-          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-          export XLA_FLAGS='--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1'
-          python3 -m pip install --disable-pip-version-check --quiet numpy==1.26.4 scipy==1.14.1
           g++ -std=c++17 -O3 -o four four.cpp
           ./four | tee four.txt
           sha256sum four.cpp four.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-mirror-calibration-108
+          name: spatial-hull-certificate-109
           path: |
             ${{ runner.temp }}/four.cpp
             ${{ runner.temp }}/four.txt
             ${{ runner.temp }}/*.py
-            ${{ runner.temp }}/mirror_calibrations.json
+            ${{ runner.temp }}/hull_intervals.json
