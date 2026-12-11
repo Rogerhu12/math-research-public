@@ -1,0 +1,317 @@
+name: Match both remaining metric entries above a raised folded polar disk
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-raised-folded-disk-and-latitude-clock.yml]
+permissions:
+  contents: read
+jobs:
+  whole:
+    name: Match both remaining metric entries above a raised folded polar disk ${{ matrix.word }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        word: ["broad","resolved"]
+    env:
+      LAT_WORD: ${{ matrix.word }}
+      STATIC_WORD: metric
+      OPEN_WORD: broad
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      JAX_ENABLE_X64: "true"
+      XLA_FLAGS: "--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=fc377a3f3feafafbe79b974fed557bb330f2e546
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run the complete new parameter word
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          upstream=76e1e9218b8d9c4b3bdf2a29357028889ae8a3f3
+          git -C "$RUNNER_TEMP/physical-reference" fetch --quiet --depth=1 --filter=blob:none origin "$upstream"
+          git -C "$RUNNER_TEMP/physical-reference" show "$upstream":.github/workflows/larger-6b811939-long-crossing-actual-sphere.yml > old.yml
+          python - <<'RESTORE'
+          from pathlib import Path
+          lines=Path('old.yml').read_text().splitlines()
+          for f,tag in [('four_turn_rim.py','TRUE_RIM'),('star_port_geometry.py','TRUE_GEOMETRY'),('crossing.py','CROSSING_SOURCE')]:
+              a=lines.index("          cat > "+f+" <<'"+tag+"'")+1
+              b=lines.index('          '+tag,a)
+              Path(f).write_text('\n'.join(line[10:] for line in lines[a:b])+'\n')
+          RESTORE
+          test "$(git hash-object crossing.py)" = decc3390a1abf1dc67e2ddf8e342b30aa34f69c8
+          test "$(git hash-object four_turn_rim.py)" = a45486b7b97a713bbf9804388d394f834f1d6793
+          test "$(git hash-object star_port_geometry.py)" = ac2782a287bb5d80b99775030240410f7eda7dca
+          python - <<'FROZEN_PARAMS'
+          from pathlib import Path
+          for name in ('four_turn_rim.py','star_port_geometry.py'):
+              p=Path(name);s=p.read_text();assert s.count('6.54')>0;s=s.replace('6.54','6.12')
+              if name=='four_turn_rim.py':
+                  old='gamma=-np.arcsin(.7)+(np.pi/2+np.arcsin(.7))*t';assert s.count(old)==1
+                  s=s.replace(old,'gamma=np.arcsin(15/17)')
+              p.write_text(s)
+          FROZEN_PARAMS
+          prior=581d17a13c2d9b4baa5503adf1ce493e7ede8ae0
+          git -C "$RUNNER_TEMP/physical-reference" fetch --quiet --depth=1 --filter=blob:none origin "$prior"
+          git -C "$RUNNER_TEMP/physical-reference" show "$prior":.github/workflows/larger-6b811939-frozen-four-turn-static-shoulder.yml > frozen.yml
+          python - <<'CACHE_STATIC'
+          from pathlib import Path
+          lines=Path('frozen.yml').read_text().splitlines();tag='STATIC_WORD_LITERAL'
+          a=lines.index("          cat > static_shoulder.py <<'"+tag+"'")+1
+          b=lines.index('          '+tag,a)
+          Path('static_shoulder.py').write_text('\n'.join(l[10:] for l in lines[a:b])+'\n')
+          CACHE_STATIC
+          test "$(git hash-object static_shoulder.py)" = 664415b623817ef427597036569f61595dce1c04
+          cat > raised_clock.py <<'FOLDED_CLOCK'
+          """A raised stationary folded disk and an exact-latitude-clock shoulder fit."""
+          import os,json
+          from pathlib import Path
+          import numpy as np
+          from scipy.optimize import minimize
+          from numpy.polynomial.legendre import leggauss
+          import jax
+          jax.config.update('jax_enable_x64',True)
+          import jax.numpy as j
+          import static_shoulder as old
+          c=old.c;g=c.g;TAU=2*np.pi;H=4.30;R=2.
+          word=os.environ['LAT_WORD']
+          A=.28;D=.01;speed=.98;alpha=np.pi/3
+          nodes,weights=leggauss(12)
+          
+          
+          def plus(x):
+              t=np.clip(x/D,-1.,1.)
+              C=(35/32)*(t-t**3+3*t**5/5-t**7/7+16/35)
+              return np.where(x<=-D,0,np.where(x>=D,x,x*C+D*35/256*(1-t*t)**4)),C
+          
+          
+          def angle(t):
+              a,b=plus(t-A);v,w=plus(t-A-alpha/speed)
+              return speed*(a-v),speed*(b-w)
+          
+          
+          def folded(s):
+              t=abs(s);b=A+alpha/speed
+              th,dth=angle(t);Y=0*t;Z=0*t
+              for lo,hi in [(0,A-D),(A-D,A+D),(A+D,b-D),(b-D,b+D),(b+D,8.)]:
+                  h=np.clip(t-lo,0,hi-lo)/2
+                  z,_=angle(lo+h[:,None]*(nodes+1))
+                  Y+=h*(np.cos(z)@weights);Z+=h*(np.sin(z)@weights)
+              return np.sign(s)*Y,Z,np.sign(s)*th,dth
+          
+          
+          def disk(t,s,q):
+              s,q=np.broadcast_arrays(s,q);s=s.ravel();q=q.ravel()
+              r=R-s;sn=np.sin(q);cs=np.cos(q);x=r*sn;v=-r*cs
+              y,z,a,d=folded(v);b=np.sin(a);h=np.cos(a);o=0*q
+              p=np.stack((x,y,H-z),1);X=np.stack((o+1,o,o),1);V=np.stack((o,h,-b),1)
+              VV=-d[:,None]*np.stack((o,b,h),1)
+              xs=-sn;vs=cs;xq=r*cs;vq=r*sn
+              field=lambda x,y:X*x[:,None]+V*y[:,None]
+              return np.stack((p,field(xs,vs),field(xq,vq),VV*vs[:,None]**2,
+                               field(-cs,-sn)+VV*(vs*vq)[:,None],
+                               field(-x,-v)+VV*vq[:,None]**2))
+          
+          
+          c.disk=old.disk=disk;old.R=R;old.H=H;old.pole=np.array([0.,0.,H])
+          
+          
+          def gate(X,lo,width):
+              x=X[0];z=np.clip((x-lo)/width,0,1);v=z**3*(10-15*z+6*z*z)
+              y=np.where(x<=lo,x,np.where(x>=lo+width,lo+width/2,lo+width*(z-2.5*z**4+3*z**5-z**6)))
+              return c.unary(X,lambda _:y,lambda _:1-v,lambda _:-30*z*z*(1-z)**2/width)
+          
+          
+          def jets(u,q):
+              shape=u.shape;U=c.var(u.ravel(),1);Q=c.var(q.ravel(),2);one=c.const(np.ones_like(Q[0]))
+              az=Q-np.pi/2*one
+              Yo=gate(U,.00025,.0025);Di=-gate(one-U,.00025,.065)
+              b=(U-Yo-Di-(.00025+.065/2)*one)/(1-.0005-.065/2-.0025/2)
+              out=c.same_azimuth(lambda s,q:g.belt(0,1.04+s,q),Yo,az)
+              inn=c.same_azimuth(lambda s,q:disk(0,s,q),Di,az)
+              lat=lambda p:c.arctangent(p[:,:,2],c.norm(p[:,:,:2]))
+              log=lambda r:c.unary(r,np.log,lambda y:1/y,lambda y:-1/y**2)
+              po=lat(out);pi=lat(inn);DP=pi-po;phi=po+c.mul(b,DP)
+              ro=c.norm(out);ri=c.norm(inn);ell=log(ro);DL=log(ri)-ell
+              lin=ell+c.mul(b,DL)
+              tang=[]
+              for side,r in [(0,ro),(1,ri)]:
+                  S=c.port_slopes(0,side)
+                  tang.append(c.mul(c.unary(az,S,S.derivative(),S.derivative(2)),c.inverse(r)))
+              W=c.mul(c.mul(b,one-b),c.mul(one-b,c.mul(tang[0],DP)-DL)-c.mul(b,c.mul(tang[1],DP)-DL))
+              lim=np.log(4.90)*one-lin
+              if lim[0].min()<=0 or DP[0].min()<=0:raise ValueError('true aperture or hard radius')
+              L=lin+c.mul(lim,c.unary(c.mul(W,c.inverse(lim)),np.tanh,lambda y:1-np.tanh(y)**2,
+                                        lambda y:-2*np.tanh(y)*(1-np.tanh(y)**2)))
+              return np.stack((L,az,phi),-1).reshape((6,)+shape+(3,))
+          
+          
+          def angular_nodes(nq,dense):
+              q=np.arange(nq)*TAU/nq
+              if dense:
+                  extra=[]
+                  for j0 in range(4):
+                      k,h,cc,s,B,S,_,b,*_=g.ref.constants(0,j0)
+                      for X in (j0*6.12+b+k*1.04,(j0+1)*6.12-b+k*1.04):
+                          zz=g.belt(0,1.04,np.array([X/g.HC]))[0,0];a=(np.arctan2(zz[1],zz[0])+np.pi/2)%TAU
+                          extra.extend(a+np.array([-.00012,-.000035,0,.000035,.00012]))
+                  q=np.sort(np.r_[q,np.mod(extra,TAU)]);q=q[np.r_[True,np.diff(q)>1e-10]]
+              return q
+          
+          
+          class Fit:
+              def __init__(self,nu,nq,n,m,dense):
+                  u=np.unique(np.r_[np.linspace(0,1,nu),.00014,.00029,.00065,.0015,.003,.006,.01,.017,.03,.95,.98,.997,.99985])
+                  self.q=angular_nodes(nq,dense);U,Q=np.meshgrid(u,self.q,indexing='ij')
+                  self.base=j.asarray(jets(U,Q));self.ru=j.asarray(old.bs(u,n));self.aq=j.asarray(old.spectral(self.q,m))
+                  self.sh=(self.ru.shape[-1],self.aq.shape[-1],2)
+                  dq=np.diff(np.r_[self.q,self.q[0]+TAU])
+                  self.h=j.asarray(dq);self.w=j.asarray((dq+np.roll(dq,1))/(2*TAU))
+                  self.hp,self.hn=map(j.asarray,old.hard(nq))
+                  self.f=jax.jit(jax.value_and_grad(self.loss));self.geo=jax.jit(self.geom)
+              def geom(self,x):
+                  p=x.reshape(self.sh);ds=[]
+                  for i,k in [(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)]:
+                      a=j.einsum('ui,qj,ijc->uqc',self.ru[i],self.aq[k],p)
+                      ds.append(j.stack((a[...,0],a[...,0]*0,a[...,1]),-1))
+                  z=self.base+j.stack(ds)
+                  # The third true jet supplies the radial derivative of the angular speed.
+                  zz,dg,do=old.geom(z,audit=True);P,N,G,k,_=old.geom(z)
+                  v=j.sqrt(j.maximum(G[...,2],1e-20));vu=dg[0,...,2]/(2*v)
+                  L=j.sum(self.w*v,axis=1,keepdims=True);Lu=j.sum(self.w*vu,axis=1,keepdims=True)
+                  density=vu/L-v*Lu/L**2
+                  dQ=.5*(density+j.roll(density,-1,axis=1))*self.h[None,:]
+                  Qu=j.concatenate((0*dQ[:,:1],j.cumsum(dQ[:,:-1],axis=1)),axis=1)
+                  t=G[...,1]/v;mu=t-L*Qu
+                  v2=j.maximum(G[...,0]-t*t,1e-18);W=self.w*v/L
+                  me=j.sum(W*mu,axis=1,keepdims=True)
+                  B=j.sum(W*(v2+(mu-me)**2),axis=1,keepdims=True)
+                  err=j.stack(((v2+(mu-me)**2)/B-1,(mu-me)/j.sqrt(B)),axis=-1)
+                  T=zz[2]/v[...,None];W3=zz[1]-t[...,None]*T
+                  cur=(zz[5]-j.sum(zz[5]*T,axis=-1)[...,None]*T)/v[...,None]**2
+                  stretch=j.sum(cur*W3,axis=-1)+Lu/L
+                  return z,P,N,k,v/L,err,stretch,dQ.sum(1),zz
+              def xyz(self,p,n):
+                  P=p.reshape(-1,3);N=n.reshape(-1,3);J=j.asarray(old.J)
+                  return j.concatenate((P,P@J.T,self.hp)),j.concatenate((N,N@J.T,self.hn))
+              def report(self,x):
+                  z,p,n,k,clock,e,h,period,zz=self.geo(j.asarray(x));P,N=self.xyz(p,n)
+                  ix,ratio=c.hard_ratio(np.asarray(P)[None],np.asarray(N)[None],.992)
+                  # q denotes world azimuth here: check physical jets by an independent true-mouth composition.
+                  Q=c.var(self.q,2)-np.pi/2*c.const(np.ones_like(self.q));Y=c.var(np.zeros_like(self.q),1)
+                  a=c.same_azimuth(lambda y,q:g.belt(0,1.04+y,q),Y,Q)
+                  b=c.same_azimuth(lambda y,q:disk(0,y,q),Y,Q)
+                  seam=float(max(abs(np.array(zz[:,0])-a).max(),abs(np.array(zz[:,-1])-b).max()))
+                  if not np.isfinite(seam) or seam>2e-7:raise ValueError('true port two-jet error '+str(seam))
+                  return ix[0],dict(seam=seam,whitened=[*np.array(abs(e).max(axis=(0,1))).tolist(),0.0],
+                                    clock_min=float(clock.min()),clock_period_error=float(j.abs(period).max()),
+                                    speed_stretch_error=float(j.abs(h).max()),radius=float(j.linalg.norm(P,axis=1).max()),
+                                    curv=float(k.max()),ordered=ratio[0],support=float(j.sum(P*N,-1).min()))
+              def loss(self,x,ix,w):
+                  z,p,n,k,clock,e,s,period,zz=self.geom(x);P,N=self.xyz(p,n)
+                  d=P[ix]-P[:,None];d2=j.sum(d*d,-1)
+                  v=j.where(d2>1e-14,1.984*j.abs(j.sum(d*N[:,None],-1))/j.maximum(d2,1e-14),0)
+                  soft=lambda x:j.sqrt(1+x*x)-1
+                  return (j.mean(soft(3*e))+.04*j.max(soft(3*e))+.003*j.mean(soft(s))
+                          +w*(j.mean(soft(j.maximum(.992*k-1,0)))+j.mean(soft(j.maximum(v-1,0))))
+                          +1.2*j.max(j.maximum(j.linalg.norm(P,axis=1)-4.94,0))**2
+                          +.02*j.mean(soft(j.maximum(.10-clock,0)*10))+1e-5*j.mean(x*x))
+          
+          
+          def readback(x,n,m):
+              # A second, strictly positive clock is built from an angular cubic log-speed interpolant.
+              # Re-evaluate the true physical positions at its inverse and differentiate at fixed new labels.
+              from scipy.interpolate import CubicSpline
+              p=x.reshape(-1,2*m+1,2);ng=256;dg=TAU/ng
+              tt=np.array([.09,.25,.49,.74,.94]);target=np.array([.11,.49,1.22,2.18,4.70])
+              du=2e-6;dv=3e-5;gg,ww=leggauss(8)
+              def evalat(u,q):
+                  U=np.broadcast_to(np.array(u)[:,None],q.shape)
+                  base=jets(U,q);ru=old.bs(np.array(u),n)
+                  aq=old.spectral(q.ravel(),m).reshape(3,*q.shape,-1);D=[]
+                  for i,k in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2)):
+                      v=np.einsum('ui,uqj,ijc->uqc',ru[i],aq[k],p);D.append(np.stack((v[...,0],0*v[...,0],v[...,1]),-1))
+                  return np.array(old.geom(j.asarray(base+np.stack(D)),audit=True)[0])
+              def inverse_at(uu,Q):
+                  grid=dg*np.arange(ng);qm=np.tile(grid,(len(uu),1));zz=evalat(uu,qm)
+                  vv=np.linalg.norm(zz[2],axis=-1);vu=np.sum(zz[2]*zz[4],axis=-1)/vv
+                  qs=[];params=[]
+                  for i,v in enumerate(vv):
+                      e=np.r_[grid,TAU];spl=CubicSpline(e,np.log(np.r_[v,v[0]]),bc_type='periodic')
+                      sample=grid[:,None]+(gg+1)*dg/2;cell=dg/2*(np.exp(spl(sample))@ww)
+                      B=np.r_[0,np.cumsum(cell)];L=B[-1]/TAU;targ=(Q[i]%TAU)*L
+                      jj=np.clip(np.searchsorted(B,targ,side='right')-1,0,ng-1)
+                      lo=grid[jj].copy();hi=lo+dg
+                      for _ in range(25):
+                          mid=.5*(lo+hi);h=(mid-grid[jj])/2
+                          y=B[jj]+h*(np.exp(spl(grid[jj,None]+h[:,None]*(gg+1)))@ww)
+                          lo=np.where(y<targ,mid,lo);hi=np.where(y<targ,hi,mid)
+                      qs.append(.5*(lo+hi));T=zz[2,i]/v[:,None];t=np.sum(zz[1,i]*T,axis=-1)
+                      av=v.mean();delta=vu[i]/av-v*vu[i].mean()/av**2
+                      qu=np.r_[0,np.cumsum((delta+np.roll(delta,-1))[:-1]*dg/2)]
+                      b2=np.sum((zz[1,i]-t[:,None]*T)**2,axis=-1);mu=t-av*qu
+                      M=np.mean(v*mu)/av;scale=np.sqrt(np.mean(v*(b2+(mu-M)**2))/av)
+                      params.append([av,M,scale])
+                  return evalat(uu,np.array(qs))[0],np.array(params)
+              Q=np.tile(target,(len(tt),1));_,par=inverse_at(tt,Q)
+              a=(inverse_at(tt+du,Q)[0]-inverse_at(tt-du,Q)[0])/(2*du)
+              b=(inverse_at(tt,Q+dv)[0]-inverse_at(tt,Q-dv)[0])/(2*dv)
+              L,M,B=par.T;aa=(a-b*(M/L)[:,None,None])/B[:,None,None];bb=b/L[:,None,None]
+              return [float(np.max(abs(np.sum(aa*aa,-1)-1))),float(np.max(abs(np.sum(aa*bb,-1)))),
+                      float(np.max(abs(np.sum(bb*bb,-1)-1)))]
+          
+          
+          def main():
+              n,m,nu,nq,it=(15,5,33,56,70) if word=='broad' else (19,8,45,80,85)
+              F=Fit(nu,nq,n,m,False);fine=Fit(2*nu-1,2*nq,n,m,True);x=np.zeros(np.prod(F.sh));log=[]
+              _,initial=fine.report(x);ix,_=F.report(x)
+              for weight in (.004,.045):
+                  def fun(y):
+                      v,d=F.f(j.asarray(y),j.asarray(ix),weight);return float(v),np.asarray(d)
+                  z=minimize(fun,x,jac=True,method='L-BFGS-B',bounds=[(-.45,.45)]*len(x),
+                             options=dict(maxiter=it,maxls=25,maxcor=14,ftol=1e-13))
+                  x=z.x;ix,_=F.report(x);_,audit=fine.report(x)
+                  audit['inverse_clock_physical_gram']=readback(x,n,m)
+                  log.append(dict(iterations=int(z.nit),loss=float(z.fun),status=str(z.message),audit=audit))
+                  rec=dict(word=word,initial=initial,steps=log)
+                  print('RAISED_CLOCK',json.dumps(rec,allow_nan=False),flush=True)
+                  Path('raised-clock.json').write_text(json.dumps(rec,allow_nan=False)+'\n')
+                  np.savez_compressed('raised-clock.npz',coeff=x)
+          
+          
+          if __name__=='__main__':main()
+          FOLDED_CLOCK
+          test "$(git hash-object raised_clock.py)" = 065328768d6b939b4d6ab1503662c798f2d124ac
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 'jax[cpu]==0.4.38'
+          python -u raised_clock.py
+          wc -c raised-clock.json raised-clock.npz
+          sha256sum raised-clock.json raised-clock.npz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: raised-folded-clock-${{ matrix.word }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/raised-clock.json
+            ${{ runner.temp }}/raised-clock.npz
+            ${{ runner.temp }}/raised_clock.py
+          retention-days: 90
