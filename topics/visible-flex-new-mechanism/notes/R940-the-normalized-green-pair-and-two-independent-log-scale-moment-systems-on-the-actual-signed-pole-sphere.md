@@ -54,3 +54,26 @@ In all rows the peak is on the initial disk near radius .51 and angle zero. The 
 The [arbitrary-interior test](../results/R940-the-canonical-log-scale-error-in-any-interior-registration-is-controlled-linearly-by-the-relative-gram-tolerance.md) uses a common rotation for the entire degree-eight coefficient vector. We minimize its squared discrepancy over 32768 equally spaced phases by FFT and subtract the half-cell size times an upper bound on the norm of its derivative, also retaining the separate mode length differences. At $t=7/8$ the finest row gives .00854684 for the fixed phase and a lower estimate .00851394 allowing phases. The curvature calculation gives .00854686 and .00851395. The sampled estimate of the one-ppm allowance for the latter is .00051850, corresponding to necessary relative tolerance about .00001642. Here the density maximum in the bound for $|\nabla u|$ is sampled and the charts are approximate. Thus this discrepancy motivates changing the physical fields, without certifying a no-go result.
 
 Archive 16538900846 SHA-256 d5d5fc3b8d2a2450b55821f9d74cc62d07f5176d7da97b5eb5af6fc0be731619. `frozen-log-metric.npz` SHA-256 fb1f84412d268e195fbb7889ef9cfa751b602123860b6f422f86a2b17d3c72f3. `fitted.json` SHA-256 c26c732a9ec1ec6e22f4337d5e7c39bd39e4a57ddb74155bfde1dc303d77f83b, `new.json` SHA-256 03cd3fe969caea6ab73b9c59cbd04bfa6d01491199f105d90aa02b3d6375ff6f, `tight.json` SHA-256 2f22373fade113acac8a7eec5c4c8b223366b396c7ec2125da138cb1de73c7be.
+
+## Actual normal displacements driven by the canonical scale
+
+The [six-control normal solve](https://github.com/Rogerhu12/math-research-public/blob/067ab5f3280d887b388843b031fe631d3971b5bf/topics/visible-flex-new-mechanism/scripts/r940_release_the_impossible_common_pole_jet_and_solve_an_exactly_compatible_cubic_physical_family.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/067ab5f3280d887b388843b031fe631d3971b5bf/topics/visible-flex-new-mechanism/computations/20261211-adjusted-common-pole-curvature-with-an-exact-physical-determinant.json) in run 48808616052 continue the 54-step conjugate shape. The Cartesian coefficients are displaced along physical normals evaluated at their Greville points on the input of each stage. Account for the horizontal sign of the half-turn when the shifted spline longitude wraps. The three polar coordinates at each time control and the single signed determinant are also free. This gives 1339 real parameters. No common tensor coefficients are in this solve. The gauge term is a quadratic model of the first-form change with zero linear force. The objective compares the moments of $\ell$ after the two actual chart solves against their instantaneous-list mean. It also prices the two principal curvatures, weighted inner support, mirror separation and initial diameter. The two objective derivative tests have relative errors below $1.65\cdot10^{-10}$ and $3.46\cdot10^{-8}$.
+
+Independent 13-clock tests through degree eight give the following changes, using the same normalization and 40 angular controls throughout.
+
+| additional steps | active degree | peak through degree 4 | peak through degree 8 | max coefficient vector length | terminal peak |
+|---|---:|---:|---:|---:|---:|
+| input | — | .00322442 | .00501766 | .00890185 | .00428336 |
+| 20 | 6 | .00076874 | .00848519 | .01022798 | .00718043 |
+| 54 | 8 | .00056172 | .00117010 | .00215389 | .00093276 |
+
+The first update moved the largest discrepancy into the real frequency-eight test at $1/4$. Activating the next degree and continuing the physical shape brings the peak down, now in the real frequency-six test at the same clock. The corresponding curvature value is .00116898. The tighter seven-clock grid does not include $1/4$. There the largest difference between direct and curvature evaluations on any single disk is $1.11\cdot10^{-7}$ and the terminal peak is .00093264. The largest tested log singular-value ratio on that grid is .00399874.
+
+| updates | determinant | peak focal | weighted margin | initial sampled radius |
+|---|---:|---:|---:|---:|
+| 20 | −.22230419 | 1.120470 | .129340 | 1.482238 |
+| 54 | −.43962030 | 1.149679 | .080019 | 1.482707 |
+
+The change in the measured moments is physical, with a deterioration of the focal ratio. The scale components through degree eight do not control the unmeasured components at this accuracy. The output needs both a complete spectral price and physical correction.
+
+Archive 16540068682 SHA-256 a8568297d0c771eb86662211e190018725f8dc01cff9ec5cf510a786c7df20b6. `normal-0.npz` SHA-256 483cd7a745449b799561379eb3938c63f298f23e0bc9c33c74206559b0b4f684, `normal-1.npz` SHA-256 bf80162ab84cad342a9c6a037bdf24c49f57031c1d6dfba48d9aff1d4080916c, `normal-0-ref.json` SHA-256 bb7f277c5fb351411acbbaf084a983cd06ca8a55772bdfecae21028bdf87454c, `normal-0-tight.json` SHA-256 867ab919f4947c371bc49a876a8945a4a686cc0dfa51b3b441703693df794b35, `normal-1-ref.json` SHA-256 b30350f7080b239bf687e98803659d061eb994bf50eb9be92eb9d40dd080ccee, `normal-1-tight.json` SHA-256 e2ebe2e23a9cce7b2d21bce0fb1691b52024cabdc2c84eb73e4fd3b2593ce4c8.
