@@ -397,3 +397,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.567.** [Removing the local invariants restriction at every split auxiliary prime](results/R57-567.md). 辅助素数 l 处即使原 q 分点全有理，一次矩的全部精度界仍成立。保留两个局部奇异项，使新方向检出 l 的高斯生成元，再消去其共同因子。现在任意合格分裂 l 的剩余类阶中出现大 q 都证原主部有限，最小亏量为半长。
 
 - **R57.568.** [An equivalent integral second-difference question over the single-branch ray fields](results/R57-568.md). 固定旧截面在一条挠子线上的单个值 c 属于单支射线域，迹为零。(σ−1)y=c 的唯一迹零解在固定例外集外的有理分母恰等于一次矩的加法阶。G1 等价于两行这些分母的素支撑并集无限。
+
+- **R57.569.** [A fixed simple-pole trace test with a holomorphic diagonal](results/R57-569.md). 在同一条 E₁ 上，b=(x²−1)/(x²+1) 在射线域的迹恰为 (π−1)/4。故 π−1 为单位时，整亏量可由一个高斯整数混合迹检验。二阶微分权 6x²−2 的对角项另可降回固定旧截面空间。
