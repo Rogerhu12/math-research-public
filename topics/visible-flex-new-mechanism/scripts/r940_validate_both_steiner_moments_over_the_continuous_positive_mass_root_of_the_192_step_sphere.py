@@ -76,7 +76,7 @@ def fit_params(l,W,A,D,H,B):
     angular=4*np.pi*8*mm*np.exp(-n*rr)/(1-np.exp(-rr))+4*np.pi*(3e-12*L+(5e-15*n+1e-12)*f0)+1e-8
     return nt,nb,n,et+2*nt*eb+4*nt*nb*angular,l,W,A
 
-def fit(data,nt,nb):
+def fit(data,nt,nb,roundoff):
     mats=[]
     for n in (nt,nb):
         vals=[(arb.pi()*k/(2*n)).cos() for k in range(4*n)]
@@ -88,8 +88,8 @@ def fit(data,nt,nb):
     co=np.empty((nt,nb));er=arb(0)
     for i in range(nt):
         for j in range(nb):
-            v=sum(N[j][k]*mid[i][k] for k in range(nb));co[i,j]=sm(v);er+=abs(v-dy(co[i,j]))
-    assert er<arb('1e-8') and abs(co).sum()<2000
+            v=sum(N[j][k]*mid[i][k] for k in range(nb));co[i,j]=float(v.mid());er+=abs(v-dy(co[i,j]))
+    assert er<dy(roundoff) and 0<roundoff<=1e-8 and abs(co).sum()<2000
     return co
 
 def bound(p,err,t,z,th,bh,B):
@@ -123,7 +123,7 @@ def main():
         tx=np.array([sm((1+(arb.pi()*(2*k+1)/(2*nt)).cos())/2) for k in range(nt)])
         by=np.array([sm(dy(B)*(arb.pi()*(2*k+1)/(2*nb)).cos()) for k in range(nb)])
         val=integrate(G,D,H,tx,by,wt);del G,D,H
-        co=[fit(val[:,:,k],nt,nb) for k in (0,1)];model[j]=(co,er,W,A,center,B);state['scalar_axis'+str(j)]=[center,B];state['A'+str(j)],state['M'+str(j)]=co;state['err'+str(j)]=er
+        co=[fit(val[:,:,k],nt,nb,q['coefficient_roundoff_limit']) for k in (0,1)];model[j]=(co,er,W,A,center,B);state['scalar_axis'+str(j)]=[center,B];state['A'+str(j)],state['M'+str(j)]=co;state['err'+str(j)]=er
         glob=[min(glob[0],l),max(glob[1],W),max(glob[2],A)]
         print('TRUE TWO-PARAMETER MOMENT EXTENSION',j,n,nt,nb,er,l,W,A,flush=True)
         np.savez_compressed(out/'area-and-total-mean-polynomials-on-the-whole-positive-mass-corridor.npz',scalar_box=B,**state)
