@@ -6,21 +6,15 @@
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root　闭球面的实际共同度量
+## A root　任意共同靶与真实两轴
 
-[既有同物整球](results/R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md) 已证初径<2.958991、.296整管、双签材幅与异像；[共同g仅6%](results/R940-a-six-percent-uniform-common-metric-bound-and-a-strict-strain-witness-on-the-actual-closed-horizontal-sphere.md)。[旧极张量](results/R940-the-complete-fixed-polar-tensor-has-a-rigorous-three-ppm-metric-error-floor.md) 有3ppm误差底，已改共同极K并修正物理混合项因子2。[新极点实返](notes/R940-the-first-physical-pole-family-and-the-corrected-mixed-coefficient.md) 全族行列式代数为−.2，实核2.78e−16；末谱.04168、焦1.0943与初包球1.498仍越，保留工件16499442952继续扩张量。
+[已证几何闭球](results/R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md) 有初径<2.958991、.296整管、双签材幅.895与异像，[整球谱严界](results/R940-a-six-percent-uniform-common-metric-bound-and-a-strict-strain-witness-on-the-actual-closed-horizontal-sphere.md) 仅6%。旧极张量有3ppm底，[真实极点原型](notes/R940-the-first-physical-pole-family-and-the-corrected-mixed-coefficient.md) 已修混合因子2，真末谱.04168焦1.0943，续九频实际双谱48744797836。
 
-[真实curl帽及完整重配谱](notes/R940-the-first-accepted-curl-cap-and-its-complete-material-registration.md) 的首物材料图实采Jac为正，全谱仍4.906。稳定续解已真实返回两阶段，curl降.328却范数升.095，后段焦率1.053、初包球1.494越界，未续相同curl目标。完整三Gram主求解48739809508在运行。[隐式全导与稳定法矩阵](results/R940-corrected-implicit-physical-derivatives-and-normal-matrices-on-the-actual-registered-cap.md) 先合真实修正导再平方，负谱−.00068回至−3.23e−15内，独立三相材料谱仍.474。时间样条可严格包含原场。[稳定极点式](results/R940-stable-evaluation-and-complete-common-area-derivatives-near-the-actual-cap-pole.md) 已核真实Jac至1e−9，每个接受步原子保存；后继已备严格包含的时间样条扩展，保存原始物理场后再解。
+[全周实镜与同材轴互换](results/R940-swept-material-reflections-and-the-endpoint-meridian-swap-test-every-common-comparison-tensor.md) 严迫旧端任意共同g误>.01633631905。四整体量新实支撑在整16段已证全角闭嵌入、异像和双轴同长近似。[新实闭球两轴全Gram](results/R940-a-global-regular-registration-with-full-gram-control-on-the-actual-mirrors-and-waist.md) 首四根修正体全时闭嵌入与异像，固定g使整腰极点零误、双轴全谱<2.036e−7；其焦量实测2.654超限，改物继续。
 
-[腰角二喷与自由材料角](results/R940-the-exact-waist-angle-second-derivative-and-a-free-regular-material-angle-on-the-actual-cap.md) 实腰必有Θuu=−K₀D²ρa/C，原直接钟遗漏。以自由角及势的三个一阶分量直接求相对双谱，保极点与双整体。 [联合实解](computations/20261211-free-regular-waist-angle-and-implicit-physical-cap.json) 从真实末形16498534617恢复。
+[五十步真实自由角](notes/R940-fifty-accepted-physical-steps-with-a-free-regular-angle-and-the-four-integral-successor.md) 由完整腰二喷价全三Gram，二根支谱.050355焦.997751，末场继续空间扩充48748039367。四根全导支接受48步后谱.0723焦1.00234、初包球1.484853，保留16502447249继续改真实支撑和整域度量。[隐式全导与稳定法矩阵](results/R940-corrected-implicit-physical-derivatives-and-normal-matrices-on-the-actual-registered-cap.md) 的校正行再平方已过核。[两组Cartesian真解](notes/R940-two-actual-cartesian-implicit-integral-continuations-and-the-material-angle-successor.md) 末物角curl实返，完整角积分支48739809508仍在跑。
 
-[实短轴外行及负倾角](results/R940-two-actual-mirror-meridians-force-outward-travel-and-a-negative-tilt-on-the-short-axis.md) 1ppm迫短轴长>2.0481597、累计外行>.11598。旧实两轴长差.0373，17个新实支撑已同长且同面积总H，独网四量残差<2.23e−13；仍须同物全谱全管。 [四根全导实算](computations/20261211-actual-registered-gram-on-the-four-integral-physical-branch.json)。
-
-[全周实镜与同材轴互换](results/R940-swept-material-reflections-and-the-endpoint-meridian-swap-test-every-common-comparison-tensor.md) 扫镜迫近径g；旧端同材轴交换严迫任意g误>.01633631905。17个新实物34条整轴距初长均<6.064e−12，双轴外仍须全谱。
-
-[新实闭球两轴全Gram](results/R940-a-global-regular-registration-with-full-gram-control-on-the-actual-mirrors-and-waist.md) 首四根修正体全时闭嵌入与异像，固定g使整腰极点零误、双轴全谱<2.036e−7；其焦量实测2.654超限，改物继续。
-
-[全部当前证明、输出与计算入口](open.md)。新物须独自证全时管、双幅和同一固定g，再冻结全部输入精化。旧几何证不迁移给新数组。
+[全部当前证明与实算入口](open.md)。每个改物须独自证全时管、同相双幅、同一固定g与冻结后加密，几何证不迁移。[前输入与接口](https://github.com/Rogerhu12/math-research-public/blob/2d8b4806a911b7c8c8e9276df6927caa107c278b/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
 ## B global　卷盘与完整外壳
 
