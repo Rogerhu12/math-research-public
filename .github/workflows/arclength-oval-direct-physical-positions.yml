@@ -30,17 +30,17 @@ jobs:
         with:
           python-version: '3.12.14'
       - run: |
-          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
       - name: Restore the actual physical control field
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16572431370/zip" > parent.zip
-          echo '9cb1f9900be88b2ba33ca8c9f3538c9902fe57ed43cf66b33e0a9ca9f4723ae0  parent.zip' | sha256sum -c -
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16570477655/zip" > parent.zip
+          echo '30c802b230e2f35b22a1328e342eac992954bdee40fec40e31ad974c2d330274  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'pair-1.npz' > 'annulus/pair-1.npz'
-          echo 'c31d4cbb9e51caf374215abe98deb959ba3e5ec664656f1b8b78e95fce5d7fbe  annulus/pair-1.npz' | sha256sum -c -
-      - name: Enclose the entire physical interpolation with extra tube margin
+          unzip -p parent.zip 'half-1.npz' > 'annulus/half-1.npz'
+          echo 'f36999b781e5ebef0e73e016888451ce5ede9a988164f2b33157c9bc303fad6f  annulus/half-1.npz' | sha256sum -c -
+      - name: Solve the physical map and common metric on both caps
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
