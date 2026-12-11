@@ -101,3 +101,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.647.** [Many large inert divisors at every prescribed shift on the same set of indices](results/R57-647.md). 任意固定进程和有限多移位，在每个大X有模数至多X^η的子进程。每个移位的原两行差在整段同时被至少exp(c log X/loglog X)枚不同大惰性素数整除。移位0和1给两行同权约分后的公共分子、公共分母两张名单，反设迫使零位全重。
 
 - **R57.648.** [A fixed polynomial table for both splitting types and exact negative interpolation of the native inert derivative](results/R57-648.md). 同一固定有理多项式表在惰性与分裂素数分别满足相反方向的移位约化。惰性二维闭盘插值在(−1,0)精确读取原导数，沿指定直线的零阶是原阶减一。反设迫使每个j对所有(p+1)/4整除j+1的大惰性p出现两行共同剩余根。
+
+- **R57.649.** [Exact polynomial contents, common factors at infinity and a nonzero resultant with a prescribed inert valuation](results/R57-649.md). 分裂处的下降阶乘约化可逐系数成立。两类素数上原多项式内容均精确，首一化后的共同分母对数是3j log j+O(j)。每个大惰性p的j=(p+1)/4处两行局部不可约，整结式的p赋值恰为j。已分离无限远强制公因子和由原首位造成的额外公根。
