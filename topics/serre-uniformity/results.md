@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-prime-power-order-restriction-on-all-thirteen-aligned-pell-rows-by-counting-singular-branches**](results/R2119-a-prime-power-order-restriction-on-all-thirteen-aligned-pell-rows-by-counting-singular-branches.md) 已证明。用有理函数双有理性和奇点分支计数，在十三行同时限制每个 Pell 指数素幂。除 O((H+log p)/p) 的对数质量，剩余阶足够大时有两种含精确二部的整除条件，去掉辅助模数乘因子。非 1 模 r 的素幂还有 jlog ℓ 权。
+
 - [**R2119-a-common-pell-modulus-for-every-aligned-three-and-four-row-and-every-aligned-eight-row**](results/R2119-a-common-pell-modulus-for-every-aligned-three-and-four-row-and-every-aligned-eight-row.md) 已证明。三四对齐五行及八级对齐八行共同满足 U=163∏_{3≤q≤89}q 整除 n−n₀，乘积取奇素数。两组还分别有 4U 与 8U 整除。用至 30319 的实际惰性迹逐行筛选，复算通过。
 
 - [**R2119-a-prime-power-cost-in-the-aligned-pell-index-even-when-both-cm-fields-are-inert**](results/R2119-a-prime-power-cost-in-the-aligned-pell-index-even-when-both-cm-fields-are-inert.md) 已证明。三四对齐 n₀=0,−1 两行，对 (3/ℓ)=−1 的每个奇素数 ℓ≥5，令 β=v_ℓ(m)，a=v₂(m)。全部 aβ+β²log ℓ 的和 ≪(H+log p)/p，零行再多一因子 a。即使相反两域同时惰性，三进标量条件仍排除多组接触全为标量。
