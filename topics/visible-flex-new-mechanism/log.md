@@ -314,3 +314,5 @@
 - A [腰角二喷与自由材料角](results/R940-the-exact-waist-angle-second-derivative-and-a-free-regular-material-angle-on-the-actual-cap.md) 实腰必有Θuu=−K₀D²ρa/C，原直接钟遗漏。以自由角及势的三个一阶分量直接求相对双谱，保极点与双整体。
 
 - [真密二喷与自由中心球图](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#additional-true-smooth-normal-addresses)。三非凸相1038–1040处真焦峰1.443/1.454/1.156，旧小网漏峰。自由三相球图零翻面，末合法宏转角采样log谱仍2.625。另[两张字面三角整球](results/R940-four-marked-values-on-a-closed-sphere-produce-an-unregistered-torus-period-bound-for-every-common-metric.md#a-strict-error-floor-on-the-two-literal-triangular-spheres)任保四标注册的共同误差严大于379/2379，原光滑世界尚需自己的整能。
+
+- A 在 .github/workflows/ 增加 analytic-oval-actual-mirror-lengths.yml，用于共同径g在两实轴都须同长，四量实导及真实修正从存下的同一物体恢复。。
