@@ -33,7 +33,7 @@ def evaluate(self,x,jac=False,info=False):
     if info:
         i=int(np.argmax(abs(curvature)));iy,ix=divmod(i,len(self.g.ix))
         raw.update(gauss=float(np.max(abs(curvature))),gauss_scaled=float(cfg["R"]**2*np.max(abs(curvature))),
-            gauss_at=[float(self.g.y[iy]),float(8*self.g.ix[ix]/self.rim.n)],
+            gauss_at=[float(self.g.y[iy]),float(8*self.g.ix[ix]/self.rim.n) if hasattr(self,"rim") else float(self.g.ix[ix])],
             gaussian_range=[float(K.min()),float(K.max())],
             target_curvature_range=[float((-.5*W2).min()),float((-.5*W2).max())])
         return raw
@@ -42,8 +42,12 @@ def evaluate(self,x,jac=False,info=False):
         Q=raw[1][:,self.ids]
         matrices.append(sp.hstack([sp.csr_matrix((len(raw[0]),k+1)),Q,sp.csr_matrix((len(raw[0]),self.q))],format="csr"))
         W3=self.profile(A,B[1:],v,3)/A**3
-        dW2=(-4*cfg["start_K"]*A*p.cap.parent.piece(v,2,2)+2*p.cap.parent.piece(1-v,1,2))/(A*A)-2*W2/A-v*W3
-        dW0=-4*cfg["start_K"]*A*p.cap.parent.piece(v,2)+2*p.cap.parent.piece(1-v,1)-W1*v
+        if hasattr(self,"profile_A"):
+            dW2=self.profile_A(A,v,2)/(A*A)-2*W2/A-v*W3
+            dW0=self.profile_A(A,v,0)-W1*v
+        else:
+            dW2=(-4*cfg["start_K"]*A*p.cap.parent.piece(v,2,2)+2*p.cap.parent.piece(1-v,1,2))/(A*A)-2*W2/A-v*W3
+            dW0=-4*cfg["start_K"]*A*p.cap.parent.piece(v,2)+2*p.cap.parent.piece(1-v,1)-W1*v
     rate=cfg["gauss"]*cfg["R"]**2
     values.append(rate*curvature)
     if jac:
