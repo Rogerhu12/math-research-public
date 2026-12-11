@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ba0fbb016a73b32919bd731d1f19385209c61db4
+最近读过的提交：aee8f6438e0edaee6ef83c16d8ef9f8decb51e9f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2074：The ordinary tangent as the norm logarithm of one fixed weight-two form at its marked CM point
-
-在固定旧射线的普通分裂素数上，原导数等于同一固定权二 theta 形式全部范数单位 Fourier 指数的谱对数在指定 CM 标记的值，比例为明确单位。两变量正整数全表由两个原 Hermite 系数和分别归属的两个 Euler 因子严格分离；实际 5625 参考在完整权盘上是单位，故两个固定权二形式的范数微分比保留原受限测度商的全部权导。[完整证明](results/R2074-the-ordinary-tangent-as-the-norm-logarithm-of-one-fixed-weight-two-form-at-its-marked-cm-point.md)。
 
 ### R2075：The entire ordinary quotient on the Serre–Tate disk of two fixed weight-two forms and its primitive horizontal CM sums
 
@@ -43,3 +39,7 @@
 ### R2079：The ordinary Brandt measure of the repeated shell and the physical norm logarithm of the marked weight-two form
 
 普通重复素壳的归一导数与原度九十截面的对数矩精确相等到明示 p 单位，保留反射符号、平方稳定化及秩零参考的增广质量。全有界字符盘上两者生成同一主理想；在固定全旧射线上亦是固定权二 CM 形式的范数导数。[完整证明](results/R2079-the-ordinary-brandt-measure-of-the-repeated-shell-and-the-physical-norm-logarithm-of-the-marked-weight-two-form.md)。
+
+### R2080：Two multiplicative differences of one global sequence at every index and the complete ordinary symbol
+
+给同一全局范数一序列 $Q_n$ 作两重乘法差分，对每个 $p^r\Vert n$ 的旧射线分裂素得到模 $\pi^r$ 的真值 $Z_{p^r}^{12a^*(n/p^r)}$（差分前取平方），含全部未标记 Hecke 系数及两列非本原项。有限支撑将迫固定乘法 Möbius 变换 $G_n$ 在一组正密度素数处对全部指标同时满足 $G_n^{60}\equiv1\bmod p^r$。[完整证明](results/R2080-two-multiplicative-differences-of-one-global-sequence-at-every-index-and-the-complete-ordinary-symbol.md)。
