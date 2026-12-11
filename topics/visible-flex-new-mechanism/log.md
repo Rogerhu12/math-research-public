@@ -492,3 +492,5 @@
 - [改初径为8.08后，42段真改形球全时reach≥.808、双宏>2.430315、像差>.17039645，余共同g](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-later-initial-sphere-gives-a-complete-normal-tube-and-both-required-displacements-for-all-forty-two-physical-changes)
 
 - 2026-12-11 17:13:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 [实际整张量消元](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#free-material-tensor-on-the-actual-seven-harmonic-motion) 同一42步实腰，53钟40683点端价.02183、全时采样价.03306865，上下夹价同，峰在0与5/26。改五时间控和初形。
+
+- [真起时固定为原第4段1/4，具体两初标再验D₀<8.07614、全时管.808、双号>2.42392657、像差>.16410175](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-specific-quarter-point-of-segment-four-and-two-explicit-initial-marked-directions-suffice)
