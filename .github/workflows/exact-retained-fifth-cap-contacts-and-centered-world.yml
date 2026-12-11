@@ -1,0 +1,57 @@
+name: Actual fifth cap contacts and centered physical witnesses
+on:
+  push:
+    paths:
+      - .github/workflows/exact-retained-fifth-cap-contacts-and-centered-world.yml
+permissions:
+  actions: read
+  contents: read
+jobs:
+  retained:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Price both rigid signs on each saved physical pair and locate failed held feet
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -eu
+          gh api "/repos/$REPO/actions/artifacts/16507402490/zip" > actual.zip
+          python - <<'PY'
+          import json,zipfile,hashlib,math
+          from fractions import Fraction as F
+          from pathlib import Path
+          zpath=Path('actual.zip')
+          if hashlib.sha256(zpath.read_bytes()).hexdigest()!='4860b6028be219e074b4d20b851f36a5bebf6ed11845dd435a428cea5e4729b0':
+              raise ValueError('different input cap')
+          # An irrational nuclear norm is unnecessary. Variance of the pairwise
+          # distance discrepancies gives a lower bound for both rigid signs.
+          def pair_bound(a,b):
+              n=len(a);v=F(0);diam=(0,None)
+              lo=lambda q: F(math.isqrt(q.numerator*10**30//q.denominator),10**15)
+              for i in range(n):
+                  for j in range(i):
+                      x=sum((F(p)-F(q))**2 for p,q in zip(a[i],a[j]))
+                      y=sum((F(p)-F(q))**2 for p,q in zip(b[i],b[j]))
+                      d=max(F(0),abs(lo(x)-lo(y))-F(1,10**15))
+                      v+=d*d
+                      if d>diam[0]:diam=(d,[i,j])
+              return [float(lo(v/n**2)),float(diam[0]/2),diam[1]]
+          with zipfile.ZipFile(zpath) as zipf:
+              for path in zipf.namelist():
+                  if not path.endswith('.json'):continue
+                  data=json.loads(zipf.read(path))
+                  if 'minimum_registered_height_over_both_world_axes' in data:
+                      spatial=data.get('new_free_initial_worlds',{})
+                      print('SAVED PHYSICAL CHOICE',data.get('parent'),data.get('parent_radial_coefficients_nonzero'),data.get('selected_new_world'),data.get('conclusion'),data.get('candidates'))
+                      for key in ['line','plane','space']:
+                          row=spatial.get(key,{})
+                          print('WORLD RESTRICTION',key,{k:row[k] for k in ['new_nonzero_world','unresolved','single_step_scale','actual_world_directional_two_jet_error','accepted_real_factor','linear_peak_focal_and_contact_excess'] if k in row})
+                          for tr in row.get('trials',[])[:3]:
+                              print('RETURNED TRIAL',key,{k:v for k,v in tr.items() if k in ['factor','substeps','independent_gram_focus_cap_chords','new_cylinder','parent_cylinder','unresolved_spatial_two_jet','actual_path_excess']})
+                      for t,row in data['minimum_registered_height_over_both_world_axes']['phases'].items():
+                          print('WORLD PAIR',t,pair_bound(row['initial'],row['final']),row['minimum_rms_upper'],float(F(*row['rational_lower_for_squared_rms']))**.5)
+                  if 'material_disks' in data:
+                      print('HELD PHYSICAL PATCHES',path,data['material_disks'],data.get('unresolved'),data.get('unresolved_rotation'),data.get('unresolved_gains'),data.get('held_full_core_relative_gram_roundoff'),len(data.get('phase_fits',[])),data.get('gains'),data.get('peak'))
+          PY
