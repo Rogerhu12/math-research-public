@@ -1,4 +1,4 @@
-name: Couple latitude frames to a free whole-disk height and check the actual integrated shoulder
+name: Release the waist with inversion-compatible jets and solve independent physical phases
 on:
   push:
     branches: [main]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1]
+        part: [0,1,2,3]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: e22aed7e8aac04452187dc7b47b31efb7aaf42c4
+      NEW_SOURCE: bbf93063a06e5dbcf667c33fbf8b5b999b3e6e03
       LAST_READ: f2cd63e0a7f8e43268a48aaa05c151c83bbd2889
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-lifted-${{ matrix.part }}
+          name: coupled-complete-cap-phase-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
