@@ -48,6 +48,10 @@ R499–503：在 3 有 Frobenius 边界的闭循环，经 X₀(96) 八重无分�
 
 [全证](results/R57-512.md)。在同一有理标记，四个相邻点分成有理点 N₀ 和三次域点 N₁ 的三个共轭。精确证明 3N₁+N₀=4T，T 是第一条共轭直线的差扭转。超奇异处两个水平方向正是 N₀、N₁ 的约化。
 
+## R513 — 两个全局点差在分歧二次局部域生成全部通常 Kummer 像
+
+[全证](results/R57-513.md)。消掉一阶项后精确得到二阶单位，故两个点差在每个 qⁿ 深度给出局部基。它们向有理数域的迹又给原秩二点阵的 q 进基。但迹在所有素位求和，不能只用标记处。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -56,6 +60,6 @@ R499–503：在 3 有 Frobenius 边界的闭循环，经 X₀(96) 八重无分�
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：检验两个方向的分歧切向量与固定点差能否给通常一次 Kummer 信息，区分剩余群等式与全局对数。
+下一步：把各素位一起纳入局部化矩阵，检验固定有理分量与新增的类群分量能否同时控制。
 
-最近读点：bfd4eb1d1541b6da29bda7e82b6537c1435185d6
+最近读点：e4c58a62d3d508cab5e4c049f2318c8c11db5f93

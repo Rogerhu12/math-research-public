@@ -285,3 +285,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.511.** [A faithful Fourier support of primitive Heegner logarithms at the ramified prime](results/R57-511.md). 证明每个一阶对数非零，相邻两列之比是覆盖上的 r。指定比值只出现一次，故非零 Fourier 支撑忠实，并给出模 q 原始点。它们在 3 上的特征值的阶无界，但无权迹只有一列。
 
 - **R57.512.** [The cubic trace-zero point is an exact marked Hecke specialization](results/R57-512.md). 在同一有理标记，四个相邻点分成有理点 N₀ 和三次域点 N₁ 的三个共轭。精确证明 3N₁+N₀=4T，T 是第一条共轭直线的差扭转。超奇异处两个水平方向正是 N₀、N₁ 的约化。
+
+- **R57.513.** [Two global differences generate the full local Kummer condition at every depth](results/R57-513.md). 消掉一阶项后精确得到二阶单位，故两个点差在每个 qⁿ 深度给出局部基。它们向有理数域的迹又给原秩二点阵的 q 进基。但迹在所有素位求和，不能只用标记处。
