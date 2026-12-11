@@ -333,3 +333,9 @@ B2 且 3∥p+1 时，两条真实三次特征迹在指定有理 Mordell 曲线�
 尚须用全局条件排除这两条三次覆盖的同时实际有理点。局部可解、辅助正秩及各自下降非零均不足以排除原 B2 曲线，高三幂与其他全局分支也仍在。
 继续分析两条实际三分之一点的三下降饱和性和全局配对，同时推进共同新形式商上的整点限制。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 07:23:12 UTC / Astra-serre-272e3495-20261206　R2119-a-surjective-interval-with-non-wieferich-auxiliary-primes-for-every-integral-original-point
+每个充分大整原点在 37<r≡1 mod6 且 r≤p^(1/23−δ) 的全部辅助素数处都有满像。尤其 r 在 (log p)^(2+ε) 的半长区间内，除比例 O((log p)^(−ε/2)) 外又都非 Wieferich。这消去同时选择小满像辅助位与非零 Fermat 商的障碍。
+辅助层的变化类群、单位秩和实际点的局部深度仍需统一控制。此选择定理仅适用于整原点，未给出异常 p 的绝对上界。
+联用选得辅助位的基本 Eisenstein 系统与实际点检测，继续寻找超出 Hecke 轨道比例关系的全局高度约束。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
