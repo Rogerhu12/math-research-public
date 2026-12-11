@@ -474,3 +474,5 @@
 - [保初六次球的十步终面实改，独立2568点链长6.44536，初弦>8.11833仍未满足近等距的必要距离](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#changing-the-terminal-surface-against-two-mark-intrinsic-shortcuts)
 
 - 2026-12-11 16:19:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [实际联络复算](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#exact-trial-boundary-area-reinstated-on-the-same-fields) 试算图腰均值须按两速算，固定3钟八次双路差<2.34e−9；旧间接常数撤，直接谱无误。[全谱实形38步](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#the-entire-relative-spectrum-in-the-physical-newton-equations) 两侧谱及图响应同解，独网.04891647、焦1.167627；下一版包含缝、极和实际焦峰。
+
+- [再十步真标弦回投，独立10248点末链7.27321，末焦采样.815386；完整测地较初弦和新整管仍待](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#nonlinear-chord-projection-and-an-independent-10248-address-terminal-path)
