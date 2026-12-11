@@ -2,7 +2,23 @@
 
 任务未完成。须在同一张连通闭材料曲面上给出对时间在空间 $C^2$ 范数下连续的嵌入 $F_t$ 和一个固定度量 $g$。全时、全材料的三个 Gram 项要满足 $10^{-6}$，全时 reach 至少为真实初始整径 $D_0/10$，全欧氏群配准后材料位移须达到 $.2D_0$，并且确有像变。数值构造须固定原物理数据、度量与时段，加密至约 $10^{-11}$，提供可复算的不足 5 MB 网格，并说明与严格存在证明的差距。
 
-## 同一闭球已经通过全部连续一阶误差及几何门
+## 固定 R2138 新初面的细层实物
+
+R2138 第一组取了新的初始物面；R2142 的三次整段精化都用该初面的拉回度量 $g_*$、同一材料球和同一时段。独立时空格上的谱误差依次为 $7.37379353\cdot 10^{-7}$、$5.937812\cdot10^{-9}$、$2.607810\cdot10^{-9}$。第三层的精确定义由 R2151 锁定：从公开包读取三组二进制基矩阵及系数，按实数取乘积，以储存节点和实际权重求两个有理时间插值，肩腰及接缝用六个端点条件的五次修正。今后的细层证书均以这个代表自己的 $F_0^*e$ 为准。R2205 在四个时刻另加局部物面修正，同一独立网格的最坏值由 $2.602071\cdot10^{-9}$ 经三层降到 $1.777855\cdot10^{-9}$。R2146 在同一初面试了第四个空间字典和 129 个时间结点，训练结点峰降到 $1.11425\cdot10^{-9}$，但对保存的系数作时间插值后，在独立格反升至 $1.1039860\cdot10^{-8}$。这给出了截止当前三层趋势的实测边界。连续时空上界及约 $10^{-11}$ 的精化仍待付。[整段三层](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) · [第四层结点间反升](results/R2146-a-time-interpolation-loss-after-a-fourth-spatial-refinement.md) · [三组锁定矩阵与实物](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) · [四相三层](results/R2205-three-curvature-guarded-spline-updates-on-the-fixed-redesigned-sphere.md)
+
+对这张细层实物已经证明每时为 $C^2$ 嵌入，时间在空间 $C^2$ 中连续。$D'_0<3.30795,\ \delta_{\rm mat}>.6636545>.2D'_0,\ \delta_E>.0653545$。每时真实法向的加权支撑余量 $>.11476$；因而
+$$
+\min\{\operatorname{reach}(F_t),.3308\}=\min\{1/\max_{p,i}|\kappa_i(F_t,p)|,.3308\}.
+$$
+全材料两条切向的最小奇异值在肩 $>.22777$、在盘 $>.86250$，相应新初始度量的最小本征值分别 $>.05187$、$>.74390$。R2213 已在两极及四个腰轴标点将两主曲率的绝对值全时包在 3 以下，R2217 已把整个腰周、整段时间包在 3.022 以下。R2209 在 25,956 个固定材料标的全时数值包络，三段分别约为 3.0086700、2.9001095、3.0101458。仍须覆盖腰外二维材料域才能得到整管。全时全点 $|\kappa_i|\le1/.3308$ 即可，因 $D'_0/10<.330795<.3308$。[全时嵌入和法管恒等式](results/R2155-the-full-time-tangent-rank-and-focal-test-on-the-fine-physical-sphere.md) · [两个图册的奇异值](results/R2159-chartwise-coercivity-and-an-embedding-budget-for-refinements-of-the-fixed-fine-sphere.md) · [材料格上的全时曲率读数](results/R2209-numerical-whole-time-principal-curvature-envelopes-on-the-pinned-redesign.md) · [六标曲率](results/R2213-exact-whole-time-principal-curvatures-at-the-poles-and-four-waist-marks.md) · [整个腰周曲率](results/R2217-both-principal-curvatures-on-the-entire-waist-throughout-the-redesigned-motion.md)
+
+固定这一初面继续求解时，对新增的真实空间位置场 $V$ 若整段 $|V|\le .001$、两正则材料帧下 $\|DV\|_{\rm op}\le .008$ 且 $V_0=0$，则后续电影自动保留全时嵌入、两项宏观位移，以及上述将整管归约为双主曲率的恒等式。每次精化仍须在同一物面上同时核其真实曲率与三项度量误差。若要进一步断言存在一张恰好等距的 $C^2$ 时间族，还须统一的空间二阶及时间紧性，或另一严格存在证明。[固定初面时的校正余量](results/R2159-chartwise-coercivity-and-an-embedding-budget-for-refinements-of-the-fixed-fine-sphere.md)
+
+关联的新机制题 R940 已在另一条实物上同时证明 $D_0<7.52214062$、全时 $\mathrm{reach}\ge .75221437$、端点 $\delta_{\rm mat}>2.26795014>.3D_0$、$\delta_E\ge .06145$，并保持面积和总平均曲率。它在独立 17 钟的完整张量对数谱峰为 .75417；共同度量及其固定输入精化仍开。其较大的振幅为后续更强目标提供已知几何对照。[十二步物面的整管、位移及张量读数](../visible-flex-new-mechanism/results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md)
+
+R2163 已从这张锁定的细层球面导出 $t=0,1/4,1/2,3/4,1$ 的五份真实同标 PLY。每份 915479 字节、18306 个顶点和 36608 个三角形；每个顶点对相应光滑材料点的位置误差小于 $10^{-13}$。五个分发文件均逐一通过闭合、外向和无自交检查。下载包含材料标签及验证，另有完整离线重建输入。第 7 条的网格已交付；从有限网格的误差下降走到严格存在仍需上述极限论证。[五帧网格及复算](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md)
+
+## 原 R2118 闭球的连续度量与几何证书
 
 R2118 固定 R2114 第一字生成的一张三段有理时间、分片五次径向的闭球电影，以这张电影自身的初始拉回度量为 $g_0$。整段、整个材料球上的相对谱误差至多 $0.99999$ ppm。对同一实体，$D_0<3.3068$、$\inf_t\operatorname{reach}(F_t)\ge .3308>.1D_0$、$\delta_{\rm mat}>.6649>.2D_0$ 且 $\delta_E>.0666$。三个 Gram 项、全程法管和两种位移在这里已经同时成立。R2083 已从这个有限状态导出五帧同材料三角网，每帧 18306 个顶点、36608 个三角形、915466 字节；五个分发文件的闭合、面朝向和无自交均已直接检验。R2114 第一字原解析场的 $.80218$ ppm 是稠格读数；R2118 的 $0.99999$ ppm 是新有限实物的连续上界。[五帧网格、下载及复算](results/R2083-five-downloadable-material-meshes-of-the-fixed-quintic-sphere.md) · [同一闭面上的全连续证书](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) · [原节点的角径及时间数据](results/R2114-interpolate-the-curvature-constrained-nodes-with-the-same-initial-form.md)
 
