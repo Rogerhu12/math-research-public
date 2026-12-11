@@ -133,3 +133,17 @@ On a retained physical edge the [localized verifier](../scripts/r940_cover_actua
 
 
 For the spatial foot audit one common similarity removes the unknown common area exactly. If the raw transformed initial area is $A_0$, express every raw section of area $A_k$ in units multiplied by $\sqrt{A_0/A_k}$ and use $D_{\mathrm{raw},0}/10$ as the radius. Both are obtained by multiplying the original entire movie and its radius by the same $\sqrt{A_0/A_*}$. The initial factor is exactly one. The terminal factor uses the area bounds from the very same pair of endpoint modes. This change of units is used only for the geometric test and leaves every marked displacement ratio unchanged.
+
+## Curved world arcs and shared interior scales
+
+Let $X_i,X_m,X_j$ be genuine registered sections. Choose two proper poses, put $A=X_i$, $B=R_mX_m$, $C=R_jX_j$, and let
+$$Z(v)=(1-v)A+vC+4a v(1-v)\bigl(B-(A+C)/2\bigr),\qquad 0\le v\le1.$$
+This is a single spatial map for every $v$. For $a=1$ it attains the middle shape at $v=1/2$. On a time cell let $U,V,W$ denote its three quadratic Bernstein tangent controls whitened by the same frozen material tensor. With $S(P,Q)=(PQ^T+QP^T)/2$, its squared metric has five degree-four Bernstein coefficients
+$$S(U,U),\quad S(U,V),\quad [S(U,W)+2S(V,V)]/3,\quad S(V,W),\quad S(W,W).$$
+For positive node denominators $x,y$, divide the spatial map by the square root of their linear interpolant. Elevating that denominator to degree four gives $d_k=(1-k/4)x+(k/4)y$. All inequalities $(1-\epsilon)d_k I\preceq G_k\preceq(1+\epsilon)d_k I$ imply the spectral window throughout the cell. Node contact tests may be included as upper bounds on $x,y$ or their midpoint. They certify only the actually tested feet and times unless an enclosure of the full contact field is supplied.
+
+Adjacent cells share exactly the same denominator at their common port. Its feasible values form an interval along a fixed path. Indeed each mixed constraint is a lower or upper affine bound on $x$ in terms of $y$. Compare every lower line to every upper line, including the interval attained from the preceding cell. The resulting one-dimensional inequalities describe exactly the feasible interval of $y$ for these Bernstein conditions. Back substitution gives a single continuous positive denominator. Prescribing the first denominator to be one preserves the initial diameter. The other node scales remain physical variables. Proper poses concatenate by multiplying the preceding pose into the next local segment. A flat-ended monotone time reparametrization on each cell gives a differentiable temporal joining when desired.
+
+At the last port the terminal scale $u$ can also vary while both signed material witnesses and image displacement stay strictly above their thresholds. If $D$ is the certified raw initial diameter upper bound, $[l,h]$ encloses the old final-to-initial area scale, and $(A_s,B_s,T_s)$ are the exact centered Procrustes moments for sign $s$, the new signed lower bound is
+$$D^{-1}\sqrt{\min_{w\in[ul,uh]}(A_s+B_sw^2-2T_sw)}.$$
+The actual terminal diameter chord $L$ gives the absolute image-motion lower bound $s_{0,\min}(ulL-D)/2$. These same quadratic tests applied to the entire interval from $1$ to $u$ select a connected scale window containing the original end. The final selected dyadic denominator must pass the signed tests at its own terminal similarity. The initial comparison metric, initial diameter and material labels are shared throughout.
