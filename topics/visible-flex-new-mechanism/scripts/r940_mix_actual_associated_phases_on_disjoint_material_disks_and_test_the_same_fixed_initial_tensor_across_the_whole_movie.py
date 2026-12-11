@@ -340,7 +340,7 @@ class Geometry:
 def fit(W,time,q,feet,harmonic_q,max_iterations=24):
     base=W.local(0.,q).raw[1]
     I=invroot(base@base.swapaxes(1,2))
-    nodes=W.nodes;m=W.dim;n=len(nodes)*m
+    nodes=W.nodes;m=W.dim;num_weights=len(nodes)*m
     T=[];G=[];P=[];z=None
     for t in time:
         T.append(Tensor(W.local(t,q),I))
@@ -349,7 +349,6 @@ def fit(W,time,q,feet,harmonic_q,max_iterations=24):
         P.append((val,grad))
     baseline=np.asarray([i for i,_ in P]);span=np.max(abs(baseline-baseline[0]),axis=0)
     base_peak=max(row[2] for t in T for row in t.cuts(np.zeros(m)))
-    out=[]
     for with_period in (False,True):
         ii=[];jj=[];vv=[];rhs=[]
         def add(columns,values,b):
@@ -358,7 +357,7 @@ def fit(W,time,q,feet,harmonic_q,max_iterations=24):
         def at(t,row,soft):
             c,g,value=row
             j,h=weights_at(nodes,t);ind=np.arange(m)
-            add(np.r_[j*m+ind,(j+1)*m+ind,n],np.r_[(1-h)*g,h*g,-float(soft)],-c)
+            add(np.r_[j*m+ind,(j+1)*m+ind,num_weights],np.r_[(1-h)*g,h*g,-float(soft)],-c)
         for i in range(1,len(nodes)):
             for d in range(len(W.W.labels)):
                 ids=i*m+d*len(W.library)+np.arange(len(W.library))
@@ -387,13 +386,12 @@ def fit(W,time,q,feet,harmonic_q,max_iterations=24):
                     geo=max(geo,row[2]);at(t,row,False)
             log.append([k,float(peak),float(geo),float(target)])
             if k and peak<=target+2e-7 and geo<=2e-7:break
-            mat=coo_matrix((vv,(ii,jj)),shape=(len(rhs),n+1)).tocsr()
-            lp=linprog(np.r_[np.zeros(n),1.],A_ub=mat,b_ub=rhs,
-                       bounds=[(0.,0.)]*m+[(-1.,1.)]*(n-m)+[(0.,4.)],method='highs')
+            mat=coo_matrix((vv,(ii,jj)),shape=(len(rhs),num_weights+1)).tocsr()
+            lp=linprog(np.r_[np.zeros(num_weights),1.],A_ub=mat,b_ub=rhs,
+                       bounds=[(0.,0.)]*m+[(-1.,1.)]*(num_weights-m)+[(0.,4.)],method='highs')
             if not lp.success:break
             weights=lp.x[:-1].reshape(-1,m);target=lp.fun
-        out.append((weights.copy(),log))
-    return out
+        yield weights.copy(),log
 
 
 OUT='the_physical_spatial_mixture_of_associated_phases_on_the_closed_torus_and_its_fixed_initial_tensor.json'
@@ -484,14 +482,21 @@ def main():
         np.savez_compressed(dest/PAR,nodes=nodes,amplitude_ticks=amp_tick,weights=np.stack(tick),selected=selected,center_labels=centered.centers,center_radii=centered.radii,center_scale=centered.scale,
                         prior_mode=oldmode,prior_controls=oldtick,world=identity,denominator=original.DEN)
         report(dest,OUT,dict(stage=stage,parent=ID,world_before=identity,models=hist,selected=selected,**more))
-    save('bound actual retained physical torus')
-    direct,compensated,evidence=exact_center_path(model)
-    hist.append(dict(exact_affordable=int(sum(a[2]<=1. for a in evidence)),contacts=len(evidence),max_cost=max([0.]+[a[2] for a in evidence])))
-    for predicted in (direct,compensated):
-        for gain in (1.,.5,.25,.125,.0625):
-            d=dyadic_weights(gain*predicted,model)
-            if np.any(d) and not any(np.array_equal(d,x) for x in tick):tick.append(d)
-    save('saved the true center contraction before the full geometry fit')
+    checkpoint=json.loads((home/'completed_center_contractions_before_the_full_geometry_fit.json').read_text())
+    if (checkpoint['world_before']!=identity or checkpoint['parent']!=ID or
+            checkpoint['stage']!='saved the true center contraction before the full geometry fit'):
+        raise ArithmeticError('incompatible center-contraction checkpoint')
+    with np.load(home/'actual_center_contractions_on_the_selected_associated_torus.npz') as saved:
+        expected=dict(nodes=nodes,amplitude_ticks=amp_tick,center_labels=centered.centers,
+            center_radii=centered.radii,center_scale=centered.scale,prior_mode=oldmode,
+            prior_controls=oldtick,world=identity,denominator=original.DEN)
+        if any(not np.array_equal(saved[k],v) for k,v in expected.items()):
+            raise ArithmeticError('different starting world, area or compact material supports')
+        tick=list(saved['weights'].copy())
+        if not len(tick) or not np.array_equal(tick[0],zero) or any(z.shape!=zero.shape for z in tick):
+            raise ArithmeticError('incompatible retained center weights')
+    hist=checkpoint['models']
+    save('recovered actual center contractions before the full geometry fit')
     for direction,meta in fit(model,time,q,feet,points((17,19))):
         hist.append(meta)
         for gain in (1.,.75,.5,.25,.125,.0625):
