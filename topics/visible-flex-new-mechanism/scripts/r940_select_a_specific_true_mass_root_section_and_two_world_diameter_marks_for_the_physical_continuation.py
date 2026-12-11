@@ -23,6 +23,30 @@ def refine(model,c,n):
 def point(v,C,axes,s,d):
     z=e.unit([dy(x) for x in v]);u,g=e.sphere_field(z,axes,C);w=(u*u+sum(y*y for y in g)).sqrt()
     return [s*x/u+d*(u*x+y)/w for x,y in zip(z,g)]
+def moment_window(X,V,low,high):
+    """Interpolate seven independently enclosed real integrals in the small actual beta window."""
+    mid=(low+high)/2;half=(high-low)/2
+    assert half>0
+    center=X+mid*V;um,W,Ma=price.m.limits(center,96);_,Wv,Av=price.m.limits(V,96)
+    eta=arb(64);e0=dy(half)*33*dy(Wv);am=dy(Ma)+dy(half)*33*dy(Av)
+    low_u=dy(um)-e0;den=dy(um)**2-2*dy(W)*e0-e0**2
+    assert low_u>0 and den>0
+    w=dy(W)+e0;maj=[4*arb.pi()*w/low_u**3,2*arb.pi()*am*(2+w*w/den)/low_u**2]
+    values=[];T=[]
+    for k in range(7):
+        th=arb.pi()*(2*k+1)/14;bt=dy(mid)+dy(half)*th.cos();b=float(bt.mid())
+        vals,_,_=price.true_moments(X+b*V)
+        # The physical beta sample is rounded once. Cauchy's estimate on a disk of radius half around each real node covers this.
+        vals=[z+arb(0,1)*(maj[j]*abs(bt-dy(b))/dy(half)+arb('2e-7')) for j,z in enumerate(vals)]
+        values.append(vals);T.append([(th*l).cos() for l in range(7)])
+    cf=[[sum(values[k][j]*T[k][l] for k in range(7))*(1 if l==0 else 2)/7 for l in range(7)] for j in range(2)]
+    er=[4*m*eta**(-7)/(1-1/eta)+arb('1e-7') for m in maj]
+    def result(B):
+        t=(B-dy(mid))/dy(half)
+        # Our evaluation interval can exceed the node mapping by rounding at its endpoint. The interpolation tail is bounded on a slightly larger ellipse as well.
+        return [e.ceval(c,t)+arb(0,1)*2*z for c,z in zip(cf,er)]
+    return result
+
 def main():
     q=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(parents=True,exist_ok=True);ctx.prec=160
     get=lambda name:np.load(next(root.rglob(name)))
@@ -49,7 +73,7 @@ def main():
         # All source polynomial coefficients at the raster are affine in t at the two saved knots.
         C=[(1-dy(t))*dy(x)+dy(t)*dy(y)+B*dy(k) for x,y,k in zip(cc[j],cc[min(j+1,len(cc)-1)],v)]
         X=(1-t)*inp[:,:,j]+t*inp[:,:,min(j+1,len(cc)-1)];Vs=inp[:,:,-1]
-        fun,_,_,_,_,_,_=e.endpoint(np.stack((X,Vs),axis=2),0,row[3:5],1536,32)
+        fun=moment_window(X,Vs,float(row[3])-3e-12,float(row[4])+3e-12)
         di,H=price.raw_diam(X+mid*Vs,q['diameter_n'])
         ul=price.m.limits(X+mid*Vs,96)[0];dv=price.m.limits(Vs,96)[1];db=max(abs(B.lower()-dy(mid)),abs(B.upper()-dy(mid)))
         dep=2*db*dy(dv)/(dy(ul)*(dy(ul)-db*dy(dv)))+arb('2e-8')
