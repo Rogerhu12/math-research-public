@@ -300,3 +300,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1800](results/R1800-at-most-two-isometric-images-in-the-complete-nine-field-position-space.md) proves that every metric in the full nine-coordinate position space of each R1736 mother has at most two congruence classes, with two attained by thick macroscopic marked spheres.
 
 - [R1801](results/R1801-all-prescribed-inside-and-outside-unit-balls-of-the-large-saddles-and-four-turn-belt-are-compatible.md) proves every opposite-side unit tangent-ball pair is disjoint on the complete R1799 disks and R1777 belt over the whole motion. A correlated disk height-radius estimate allows H(t)=4.35+.45t with terminal height 4.80. The missing annuli still need their own metric and normal-ball checks.
+
+- [R1803](results/R1803-moving-metric-fits-and-two-sided-rolling-tests-on-the-wide-saddle-ports.md) records four full moving-metric fits and their rolling tests on the wide saddle ports, including the outer sector discontinuity and the independent interior failures.

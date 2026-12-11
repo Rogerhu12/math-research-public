@@ -1,0 +1,64 @@
+{
+  "run": 48719077476,
+  "python": "3.12",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "words": [
+    {
+      "word": "short",
+      "job": 149760746269,
+      "outputs": {
+        "wide_saddles.json": {
+          "bytes": 4160,
+          "sha256": "9cbf35eef9d7c24df34c29f369dba9c9919ba3480b3e1d93756297c38e5f7b2c"
+        },
+        "wide_saddles.npz": {
+          "bytes": 19733,
+          "sha256": "372d8cfc8cd9988c3a404240df0ded0c2cab0c240bdd46e8ac613676345a108c"
+        }
+      }
+    },
+    {
+      "word": "long_metric",
+      "job": 149760746479,
+      "outputs": {
+        "wide_saddles.json": {
+          "bytes": 4158,
+          "sha256": "2f7dd776053e230226f720293cfeb5f63bc86fd82bbf0a980a040c6f9faad71c"
+        },
+        "wide_saddles.npz": {
+          "bytes": 19751,
+          "sha256": "50afbe9f2f80136fb3788b3757448dc56d15a5aca23c8d9e07511632e68dd747"
+        }
+      }
+    },
+    {
+      "word": "short_metric",
+      "job": 149760746652,
+      "outputs": {
+        "wide_saddles.json": {
+          "bytes": 4143,
+          "sha256": "79d89091cb02f51327d90209374b88bb6530093713e287adffed1b976d975fae"
+        },
+        "wide_saddles.npz": {
+          "bytes": 19719,
+          "sha256": "0e0542371eeef4b401e61b17838e262570dff2bc3f645baf2966942c545234e3"
+        }
+      }
+    },
+    {
+      "word": "long",
+      "job": 149760746704,
+      "outputs": {
+        "wide_saddles.json": {
+          "bytes": 4154,
+          "sha256": "3c1b0e5ca30e5aad43672f85dc47b8a21fcad9a934b674c716c15c04c78ceb78"
+        },
+        "wide_saddles.npz": {
+          "bytes": 19727,
+          "sha256": "06ecea2090a9fc9e7fc08b2258b59570e002fabd6fab21d643cb1e0aaa7c8d82"
+        }
+      }
+    }
+  ]
+}

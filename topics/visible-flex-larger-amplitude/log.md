@@ -527,3 +527,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1800. The full physical nine-coordinate Gram kernel gives a sharp two-image bound, and the four constrained whole-position budgets completed.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1801. proves all-point all-time inside/outside unit-ball compatibility for the large polar disks and four-turn belt, including the lower terminal height 4.80.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1803. Four original wide-disk fits differentiated both the moving Cholesky metric and active two-sided rolling gaps; all missed the interior gates and their outer extrapolation has a physical sector seam.
