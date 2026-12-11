@@ -126,6 +126,45 @@ class Block:
             return cost,worst,g,H
         return cost,worst
 
+def implicit_normal(A,f,J,M,B,k,chunk=4096):
+    """Square the actual corrected rows before accumulation, including both global targets."""
+    p=B.shape[0];d=A.shape[1]+1
+    L=np.asarray(A[:,k:k+p]@B)
+    response=np.linalg.solve(M,J)
+    targets=np.linalg.solve(M,np.eye(2))
+    changed=np.r_[0,k,np.arange(k+1,k+1+p)]
+    original=np.r_[np.arange(1,k),np.arange(k+p,A.shape[1])]
+    retained=original+(original>=k)
+    U=A[:,original].tocsr()
+    H=np.zeros((d,d));gradient=np.zeros(d)
+    H[np.ix_(retained,retained)]=(U.T@U).toarray()
+    gradient[retained]=np.asarray(U.T@f).ravel()
+    CGram=np.zeros((p+2,p+2));cross=np.zeros((p+2,len(retained)))
+    cg=np.zeros(p+2)
+    for start in range(0,len(f),chunk):
+        stop=min(start+chunk,len(f));Li=L[start:stop]
+        C=np.empty((stop-start,p+2))
+        C[:,0]=A[start:stop,0].toarray().ravel()+Li@targets[:,0]
+        C[:,1]=Li@targets[:,1]
+        C[:,2:]=A[start:stop,k:k+p].toarray()-Li@response
+        CGram+=C.T@C
+        cross+=np.asarray(U[start:stop].T@C).T
+        cg+=C.T@f[start:stop]
+    H[np.ix_(changed,changed)]=CGram
+    H[np.ix_(changed,retained)]=cross
+    H[np.ix_(retained,changed)]=cross.T
+    gradient[changed]=cg
+    return H,gradient
+
+def augmented_map(T,k,target_index):
+    """Insert the mean-curvature target beside the common profile coordinates."""
+    row=sp.csr_matrix(([1.],([0],[target_index])),shape=(1,T.shape[1]))
+    return sp.vstack([T[:k],row,T[k:]],format="csr")
+
+def transport_normal(H,gradient,E):
+    left=np.asarray(E.T@H)
+    return np.asarray(E.T@left.T),np.asarray(E.T@gradient).ravel()
+
 def solve(o,x):
     cfg=o.cfg;mu=cfg["mu"];start=time.monotonic()
     for j in range(cfg["steps"]):
@@ -133,7 +172,7 @@ def solve(o,x):
         diag=np.maximum(np.diag(H),o.N*1.e-6)
         scaling=np.sqrt(diag)
         matrix=(H/scaling[:,None])/scaling[None,:]
-        matrix=.5*(matrix+matrix.T)
+        matrix=np.tril(matrix)+np.tril(matrix,-1).T
         rhs=-g/scaling
         ix=np.diag_indices_from(matrix)
         if j==0:
@@ -169,7 +208,6 @@ def solve(o,x):
         if j%5==0 or j==cfg["steps"]-1:
             log("CUBIC_STEP",j=j,cost=cost,peak=peak,mu=float(mu),seconds=time.monotonic()-start)
     return x
-
 
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());dest=Path(sys.argv[2]);dest.mkdir(exist_ok=True)
