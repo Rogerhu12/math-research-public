@@ -175,3 +175,22 @@ Seven actual updates used those loads together with the same represented full po
 | Smaller working focal or support budget | .73009739 | .72760485 |
 
 The new smallest working geometric budget exceeds \(D_0/10\simeq .72343062\) and the smaller signed witness exceeds \(.3D_0\simeq2.17029187\). These are numerical checks on the new seven-step movie. The [seven-step physical continuation](https://github.com/Rogerhu12/math-research-public/actions/runs/48878205788) saves all the changed shapes, positive tensor coefficients and active physical frame pairs in artifact 16572335676, ZIP SHA-256 `8edb3ee1833646721a4ea8e7d7721bdc9c713e32e5bcedf00ceec3cb1d88140e`.
+
+### A single rotation for the area harmonics and the material displacement
+
+The two registered endpoints of the five-step centered-area family were changed again. For each of five physical sections at quarters of the clock, let $\phi_j$ be its recentered spherical chart and $\mu_j$ its normalized physical area in this chart. At angular degree $l=2,3,4,5$ take the entire real harmonic vector of moments, with the same orthogonal action in every degree. The cost is the largest Euclidean difference of any two sections' vectors divided by $\sqrt{2l+1}$. At the two endpoints the same rotation fixes which terminal material points must enter both signed displacement tests, as required by the [simultaneous registration theorem](R940-one-orthogonal-map-simultaneously-tests-the-centered-area-and-every-material-mark-of-two-approximately-isometric-spheres.md).
+
+Among the true inverses examined, the smallest endpoint moment gap was .09670174. At that relative rotation the finite weighted displacement witnesses were 1.08587003 and 2.64258788. The rotation chosen as the physical starting point gave gap .34895939 and witnesses 2.23726236 and 2.74781836. These witnesses use the same original material sites. They do not give upper bounds on the supremum over all material sites.
+
+Five accepted corrections changed both ends and the interior of the reciprocal-radius polynomial, refitted the five full fields and their centering boosts, and changed four proper rotations. For the material differential let $J_1=d\phi_1$ and $v_i$ denote the variation of the moving chart at its current angular output. The terminal inverse contributes $dX_1 (J_1^T J_1)^{-1}J_1^T(v_0-v_1)$ to the true world variation, in addition to the two direct world changes. All area degrees and both Procrustes loads act on these same variables. A singular Newton starting coordinate in a trial led to saving the first physical step. The remaining four started with its actual endpoint and all five saved gauges.
+
+| Quantity measured on the same registered spheres | Starting state | Fifth physical correction |
+| --- | ---: | ---: |
+| Largest angular moment difference at five sections | .34895939 | .17431299 |
+| Initial physical diameter estimate | 7.55780796 | 6.71678262 |
+| Lower signed displacement witnesses on the original finite sites, proper / improper | 2.23768035 / 2.74781651 | 2.00303792 / 2.74490289 |
+| Minimum radius at the physical contact sites checked | .75463083 | .67342885 |
+
+The fifth state's positive-sign witness falls .011997 below three tenths of its estimated diameter. Inverting its actual angular chart at the witness sites gave a maximum residual below $1.61\,10^{-12}$. The five independent spatial log-spectrum peaks against its single fitted positive scalar tensor were 1.01720, 1.02777, 1.01379, 1.05388 and 1.07939. This is a real reduction in the selected angular-area discrepancy. The intrinsic metric, continuous tube and full material movie require separate verification. The preceding .001 arbitrary-registration lower bound concerns the earlier physical spheres.
+
+The source is `scripts/r940_move_the_five_recentered_spheres_against_their_common_angular_area_moments_and_the_same_inverse_chart_marks.py`, with the `20261211-common-rotated-spherical-area-moments-and-the-same-inverse-mark-correspondence.json` input. The physical coefficients, five charts and coordinates, signed weights and comparison scalar are in `different-real-spheres-from-common-area-moments-and-the-same-material-correspondence.npz` and the five `jointly-centered-and-rotated-physical-section` members. The complete returned archive has SHA-256 `635bb953e0d9ca664609c901d3f579ba7073d5d437b7792e0a01b3d0a9767c23` (run 48881402580, artifact 16571922878).
