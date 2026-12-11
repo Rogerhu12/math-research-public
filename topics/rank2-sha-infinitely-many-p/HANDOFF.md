@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4af90299e37d19f61940b4813e82d86906250c08
+最近读过的提交：2faa3765c8250331b136ff450849bde5d85d05ae
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -18,10 +18,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2059：An integral square at eighty-nine and unbounded orders modulo every fixed finitely generated group
-
-在固定 $89$ 用两个任意深分裂导子的同一行列式和紧 Poincaré 提升，得到 $[T_s^2]\mathcal L_s=u_{89}\#A(\mathbf F_s)H_s^2/s$，其中 $u_{89}\in\mathbf Z_{89}^\times$ 同时适用所有深度。深的中心换位固定每个常数的根式，使三表除去任意固定有限生成乘法群（可取全部共轭、全部幂）后仍有无界 $89$ 阶。未由此排除固定有限素支撑。[完整证明](results/R2059-an-integral-square-at-eighty-nine-and-unbounded-orders-modulo-every-fixed-finitely-generated-group.md)。
 
 ### R2060：The complete Cartier return and Hecke–Faber moments of the original supersingular tangent
 
@@ -54,3 +50,7 @@
 ### R2067：A positive Euler polynomial for the unweighted wild mean and aggregate angular separation
 
 全本原未加权均值在每一奇层 $n\ge10000\log\log p$ 介于 $\exp(\pm 10\sqrt{\log p})$，三组真实归一分布的两两重叠 $O(1/\sqrt{\log\log p})$。用单向截断 Euler 多项式及其 Möbius 倒数证正下界，在大素数的一、二阶检验上合并全部误差，免去短核秩界。[完整证明](results/R2067-a-positive-euler-polynomial-for-the-unweighted-wild-mean-and-aggregate-angular-separation.md)。
+
+### R2068：Positive primitive CM central values at a fixed absolute depth in every sufficiently large inert tower
+
+所有充分大惯研究素 p，在固定的奇指标 n=10001和每个更深奇层，三曲线原本原中央值逐角色皆正。正的双向 Möbius 多项式整批消去小于 c(log p)² 的分裂素方向，对剩余粗方向作乘积计数及截断 Euler 倒数，给未加权均值至少 exp(−C log p/loglog p)。[完整证明](results/R2068-positive-primitive-cm-central-values-at-a-fixed-absolute-depth-in-every-sufficiently-large-inert-tower.md)。

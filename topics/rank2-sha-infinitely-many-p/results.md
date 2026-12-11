@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2068（Positive primitive CM central values at a fixed absolute depth in every sufficiently large inert tower）**。所有充分大惯研究素 p，在固定的奇指标 n=10001和每个更深奇层，三曲线原本原中央值逐角色皆正。正的双向 Möbius 多项式整批消去小于 c(log p)² 的分裂素方向，对剩余粗方向作乘积计数及截断 Euler 倒数，给未加权均值至少 exp(−C log p/loglog p)。[完整证明](results/R2068-positive-primitive-cm-central-values-at-a-fixed-absolute-depth-in-every-sufficiently-large-inert-tower.md)。
+
 - **R2067（A positive Euler polynomial for the unweighted wild mean and aggregate angular separation）**。全本原未加权均值在每一奇层 $n\ge10000\log\log p$ 介于 $\exp(\pm 10\sqrt{\log p})$，三组真实归一分布的两两重叠 $O(1/\sqrt{\log\log p})$。用单向截断 Euler 多项式及其 Möbius 倒数证正下界，在大素数的一、二阶检验上合并全部误差，免去短核秩界。[完整证明](results/R2067-a-positive-euler-polynomial-for-the-unweighted-wild-mean-and-aggregate-angular-separation.md)。
 
 - **R2066（The complete order distribution of the starred residue and a single progression criterion）**。在固定三次 Frobenius 及任意预设非空有限 Galois 条件下，对所有其外大素数 $p$ 得星号剩余阶被 $p^j$ 整除的精确独立密度 $p^{-e_p-j} A_{p,\delta}$，正有理因子显式并含所有部分异常处。只有有限多个有限通常主部等价于某一个可逆分裂等差类上星号剩余恒一，亦等价于某一开类上落入一个固定有限生成乘法群的约化。[完整证明](results/R2066-the-complete-order-distribution-of-the-starred-residue-and-a-single-progression-criterion.md)。
