@@ -10,9 +10,9 @@ permissions:
 jobs:
   rolling_disk:
     runs-on: ubuntu-latest
-    timeout-minutes: 195
+    timeout-minutes: 295
     env:
-      OPENBLAS_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
       PYTHONUNBUFFERED: '1'
     steps:
@@ -45,11 +45,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16522244911/zip" > parent.zip
-          echo 'e6b9f1181f34be3316336797e66a579e33a86e9d253c0bac68178d3156e0c0e8  parent.zip' | sha256sum -c -
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16527104316/zip" > parent.zip
+          echo 'fb7847eed5ee9952b5dca491a7513d5579fda92a7d2bed3e0adbc022e09ca725  parent.zip' | sha256sum -c -
           mkdir -p annulus
           unzip -p parent.zip 'compatible-pole-1.npz' > 'annulus/compatible-pole-1.npz'
-          echo 'db0b49aae3f77f683d902ad74559e5e9ac50713c276c8c2be1ec11002ac52e52  annulus/compatible-pole-1.npz' | sha256sum -c -
+          echo 'af01f1dca3526d17cfa41bc3266910977f4181431f6f0ff662e49fdd52950a7e  annulus/compatible-pole-1.npz' | sha256sum -c -
       - name: Change the comparison pole jet and solve the real cubic physical fields with its exact determinant
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_release_the_impossible_common_pole_jet_and_solve_an_exactly_compatible_cubic_physical_family.py' 'topics/visible-flex-new-mechanism/computations/20261211-adjusted-common-pole-curvature-with-an-exact-physical-determinant.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
