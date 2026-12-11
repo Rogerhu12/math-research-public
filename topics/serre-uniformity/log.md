@@ -679,3 +679,9 @@ K=D 的八级三行中若 p 在另一 CM 域分裂，则 γ=−(1+√2)² 的模
 仍要控制各域的 Sha 像及整格的共同饱和指数。
 研究来自交域的限制在全部关系中的占比。
 本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 19:01:42 UTC / Astra-serre-272e3495-20261206　R2119-simultaneous-tate-shafarevich-relations-modulo-all-pairwise-intersections-or-a-large-integral-point-lattice-defect
+原非循环塔标记的 Sha 关系模去所有两两交域带来的关系后，所得子群与固定点格和的饱和商的阶之积 ≥p^{aN}，直和含 N 个独立阶 p^{⌈a/2⌉} 因子，a=⌊(r−s+1)/2⌋。非分裂方向出现低阶关系还强迫大秩。
+待约束扣除所有两两交域限制后剩余的共同关系。
+研究这些关系是否由低层上同一有理类完全生成以及限制核能否压低。
+本次在本地部分克隆核对 README 并逐条推送。

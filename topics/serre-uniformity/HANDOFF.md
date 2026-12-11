@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：f541c820de6305f9bb17fd37e7293326a0d65a6d。
+最近读过 README 的提交：4b59a0c9c63a7658118bfb93d196d78eddf2a5a4。
 
 ## 近期已证明
+
+- [**R2119-simultaneous-tate-shafarevich-relations-modulo-all-pairwise-intersections-or-a-large-integral-point-lattice-defect**](results/R2119-simultaneous-tate-shafarevich-relations-modulo-all-pairwise-intersections-or-a-large-integral-point-lattice-defect.md) 已证明。原非循环塔标记的 Sha 关系模去所有两两交域带来的关系后，所得子群与固定点格和的饱和商的阶之积 ≥p^{aN}，直和含 N 个独立阶 p^{⌈a/2⌉} 因子，a=⌊(r−s+1)/2⌋。非分裂方向出现低阶关系还强迫大秩。
 
 - [**R2119-the-exact-common-field-of-two-omitted-directions-and-a-joint-mordell-weil-lattice-obstruction**](results/R2119-the-exact-common-field-of-two-omitted-directions-and-a-joint-mordell-weil-lattice-obstruction.md) 已证明。非循环原塔 m=b+r，删去横面两方向后的交域，有理范数像恰为无挠补的 p^{b−2+⌈r/2⌉} 倍。横面内一族模 p^s 互异的 N+1 条线若指定 Sha 像阶均 ≤p^D，固定点格之和的饱和商至少含 N 个阶 p^{⌊(r−s+1)/2⌋−D} 的独立因子，取指数为正时。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-full-pell-order-and-a-small-signed-index-at-the-coefficient-prime-on-all-thirteen-rows**](results/R2119-the-full-pell-order-and-a-small-signed-index-at-the-coefficient-prime-on-all-thirteen-rows.md) 已证明。全部十三行都有 log gcd(R,m)≪H/p，R 为相应 Pell 元模 p 的阶，m 为指数差。若 H≤cp log R，则 m=BL，B≤R^{1/4} 为含固定模数的偶数，L>1 的每个素因子 ≡±1 模 R/gcd(R,2)。因此在 p 处原 J 等于指数 n₀±B 的序列值模 p。
 
-- [**R2119-full-rational-selmer-height-after-removing-a-transverse-direction-throughout-the-noncyclic-upper-half**](results/R2119-full-rational-selmer-height-after-removing-a-transverse-direction-throughout-the-noncyclic-upper-half.md) 已证明。非循环第二局部层，在第 m=b+r 层，1≤r≤b，删去上 r 步中任一模 p 非轴的原始方向，剩下中间域的有理范数仍恰为无挠补的 p^{m−2} 倍。若所删方向非分裂，指定 Selmer 线在该域的 Sha 像阶为 p^d 且 d<r，则总秩 ≥(1−1/p)p^{b+3(r−d)−3}。
-
 ## 当前缺口和工作文件
 
-仍要控制各域的 Sha 像及整格的共同饱和指数。
+待约束扣除所有两两交域限制后剩余的共同关系。
 
-研究来自交域的限制在全部关系中的占比。
+研究这些关系是否由低层上同一有理类完全生成以及限制核能否压低。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
