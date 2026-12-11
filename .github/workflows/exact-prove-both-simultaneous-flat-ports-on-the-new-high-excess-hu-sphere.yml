@@ -1,0 +1,48 @@
+name: Prove both simultaneous physical flat-mode matches of the large-excess Hu sphere
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-prove-both-simultaneous-flat-ports-on-the-new-high-excess-hu-sphere.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical_roots:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 42
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_prove_the_two_true_flat_mode_matches_at_each_end_of_the_new_large_excess_hu_reference.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore the one physical fit to be enclosed and install the interval runtime
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/16500147919/zip > originals.zip
+          echo "7b787aab10d929f51d8270db7714573526b31166ebc1fbaebed42f9adde4ccec  originals.zip" | sha256sum -c -
+          python -m zipfile -e originals.zip original
+          python -m pip install --disable-pip-version-check --only-binary=:all: python-flint==0.8.0
+      - name: Enclose strong transfers and the true two-column nonlinear maps
+        run: |
+          mkdir -p responses
+          python topics/visible-flex-new-mechanism/scripts/r940_prove_the_two_true_flat_mode_matches_at_each_end_of_the_new_large_excess_hu_reference.py original responses
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: strict-large-excess-hu-two-mode-physical-ports-${{ github.run_id }}
+          path: responses
+          if-no-files-found: warn
+          retention-days: 30
