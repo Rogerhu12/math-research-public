@@ -60,6 +60,10 @@ R510–515：定向 Heegner 轨道恰一次取 4/9，分歧对数的特征支撑
 
 [全证](results/R57-526.md)。每个奇偶在首次 kⱼ<eⱼ 时起，所有后层范数核的整个通常 Ш[q∞] 带循环和反射作用同构，且被 π^(kⱼ+1) 消去。较低各层的 q 下降也由该有限模的截断加一条自由链准确给出。
 
+## R527 — 各层全套剩余导数都等于原曲线的经典导数
+
+[全证](results/R57-527.md)。原始塔的下降系统在每个辅助导子上模素元后都等于同一套经典 Heegner 导数，仅差全局符号。一次或二次经典导数中任一非零就足以消去原 Ш[q]。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -68,6 +72,6 @@ R510–515：定向 Heegner 轨道恰一次取 4/9，分歧对数的特征支撑
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：比较全套导数模素元与原曲线的经典 Heegner 导数，抽掉两奇偶共有的损失。
+下一步：把经典导数是否全零与 R525 长度界是否严格联系起来，并区分只求有限性所需的更弱信号。
 
-最近读点：58cdc7a487c42720601d3b5bedf615841751feb1
+最近读点：1f14b8bbec7b04e954b3e6ccabf6810c50831915

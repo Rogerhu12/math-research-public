@@ -313,3 +313,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.525.** [Uniform vertical Sha bound with a loss of just one uniformizer](results/R57-525.md). 对每个 Zⱼ 非零的层，范数核通常 Ш 的 q 部长度至多 2(kⱼ+1)。两奇偶的上界最终均与层数无关。任一层 kⱼ≤1 即推出该原曲线的通常 Ш[q∞]=0。
 
 - **R57.526.** [Stabilization of the entire signed primary module at the first crossing](results/R57-526.md). 每个奇偶在首次 kⱼ<eⱼ 时起，所有后层范数核的整个通常 Ш[q∞] 带循环和反射作用同构，且被 π^(kⱼ+1) 消去。较低各层的 q 下降也由该有限模的截断加一条自由链准确给出。
+
+- **R57.527.** [All primitive levels reduce to the same classical Heegner derivatives](results/R57-527.md). 原始塔的下降系统在每个辅助导子上模素元后都等于同一套经典 Heegner 导数，仅差全局符号。一次或二次经典导数中任一非零就足以消去原 Ш[q]。
