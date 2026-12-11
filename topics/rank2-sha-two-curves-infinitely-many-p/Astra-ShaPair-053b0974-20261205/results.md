@@ -149,3 +149,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.671.** [One rational linear test of arbitrary depth simultaneously for both splitting types](results/R57-671.md). 用同一批指标M(r+1)至2Mr上的有理根，构造两行共用的有理权。两类素数在(p−χ₋₄(p))/4整除M时，按明确符号同时读取真实斜率，精度为(r+1)(1+v_p M)+v_p((2r)!/r!)，不限r。线性式的二进赋值恒定，权的实处总量至多常数乘8^r。
 
 - **R57.672.** [Removing every moving donor denominator at the full interpolation precision](results/R57-672.md). 两类素数及不同符号同时进入一个奇整数。逐个修正三角形插值系数，保留整段最优精度，系数模数随权递减。整数的对数至多4Mr log(2Mr)+O(Mr)，只付单个最大原导数的高度量级，免去r个参照分母之积。
+
+- **R57.673.** [Both original squares from one degree-four sign distribution by fixed rational transformations](results/R57-673.md). 原137和219的完整张量平方分别由136和288个固定高斯矩阵投影同一个次数四截面乘积得到。两行在所有惰性素数、所有深度共用同一张正负号表。线性矩无条件消失，二次矩精确给原通常主部全长加两倍高度赋值，允许无穷。
