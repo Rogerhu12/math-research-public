@@ -262,3 +262,5 @@
 - [R1787](results/R1787-a-common-metric-in-normalized-arclength-with-fixed-endpoint-chords.md) reduces a time-dependent band with common angular speed to two shared dimensionless fields and one scalar circumference. Four joint fits kept the endpoint half-chord gap .6456773 and the angular metric through 17 checked times, with large radial and mixed discrepancies.
 
 - [R1791](results/R1791-physical-step-lengths-for-the-saved-common-metric-movies.md) takes 46 new physical trust-region steps from each saved common-metric movie. The 25-time independent tests reached .07054 maximum error in the best word, while all four developed excessive curvature.
+
+- [R1788](results/R1788-the-complete-angular-position-kernel-and-a-relative-two-metric-inverse.md) parametrizes every zero-angular-strain position variation without an inflection divisor and gives a relative nonlinear local right inverse for both angular and mixed metric entries on a noncharacteristic physical annulus. Four complete-position fits remain above tolerance.

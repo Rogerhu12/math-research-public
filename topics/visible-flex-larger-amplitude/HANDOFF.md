@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 34fdd416f31e5126aedd6c545717d72094f142d4
+Latest README comparison: 462cad8553b8580553648aede32563bd18bb9a62
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/acc6f47187a18ca5c425db2e6b6f1819f37a91a9/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -27,3 +27,5 @@ Latest README comparison: 34fdd416f31e5126aedd6c545717d72094f142d4
 [R1787](results/R1787-a-common-metric-in-normalized-arclength-with-fixed-endpoint-chords.md) reduces a time-dependent band with common angular speed to two shared dimensionless fields and one scalar circumference. Four joint fits kept the endpoint half-chord gap .6456773 and the angular metric through 17 checked times, with large radial and mixed discrepancies.
 
 [R1791](results/R1791-physical-step-lengths-for-the-saved-common-metric-movies.md) takes 46 new physical trust-region steps from each saved common-metric movie. The 25-time independent tests reached .07054 maximum error in the best word, while all four developed excessive curvature.
+
+[R1788](results/R1788-the-complete-angular-position-kernel-and-a-relative-two-metric-inverse.md) parametrizes every zero-angular-strain position variation without an inflection divisor and gives a relative nonlinear local right inverse for both angular and mixed metric entries on a noncharacteristic physical annulus. Four complete-position fits remain above tolerance.

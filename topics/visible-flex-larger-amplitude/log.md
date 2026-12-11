@@ -489,3 +489,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1787. Four joint continuous-clock trials eliminated the common trace fields, retained both original endpoint waist chords, and measured all three Cartesian Gram entries at additional times against the initial metric. The two remaining rows failed.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1791. The four saved joint common-metric fits resumed from their final coefficients using proper-pose-aligned Cartesian position and tangent step lengths. All steps were accepted, the marked gap persisted, and sampled curvature rose above the tube budget.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1788. Constructed a boundary-relative two-component metric inverse and tested the full angular tangent parametrization on four global positions.
