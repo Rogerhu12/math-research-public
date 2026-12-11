@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8199db7d7b2d6e6eadba4b7b821682612197e625
+最近读过的提交：9f778c849df55d616c5e6ce9da6d8f01503693ae
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1886：One actual residual direction after the complete sum over lattice classes
-
-取 a=28N·s²，先依 p 固定 s 再取 r。子格带标记的同构和质量逐项核对后每格只剩一个圆。所有格合并仅记录原向量的一条模 r 方向，在 u≪√r 内有 ≫r² 列各含仅一对符号的非零项，秩 ≫r^(1/2−ε)。[完整证明](results/R1886-one-actual-residual-direction-after-the-complete-sum-over-lattice-classes.md)。
 
 ### R1887：A signed rational determinant on each tame order and the exact transfer on the original trivial order
 
@@ -43,3 +39,7 @@
 ### R1891：The integral Dwork annulus readings of the original signed determinant and its old vertical parameters
 
 平凡驯角的相邻有号整数之比由原 Mellin 单位所定义的一枚整 Dwork 测度的环带质量和有限个多项式根精确读取。逐个校正规范后的旧竖赋值可确定单层符号，并得 A_n≡±1 mod q^{n−1}，每次激活的真实外理想范数至少为 (q^{n−1}−1)²。[完整证明](results/R1891-the-integral-dwork-annulus-readings-of-the-original-signed-determinant-and-its-old-vertical-parameters.md)。
+
+### R1892：Simultaneous large class numbers in an ordered cluster with a common rough divisor
+
+用多对数模进度、短欧拉乘积和 Maynard 正权构造任意固定长度的相近素数 qᵢ=dᵢn−1，n 平方自由且粗。每个小素数在每个较大负判别式域惰性，全部 h(−qᵢ)/√qᵢ 同时趋于无穷。指定 −w 原轨道内几乎每个源见到任意固定多种真实值。[完整证明](results/R1892-simultaneous-large-class-numbers-in-an-ordered-cluster-with-a-common-rough-divisor.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1892（Simultaneous large class numbers in an ordered cluster with a common rough divisor）**。用多对数模进度、短欧拉乘积和 Maynard 正权构造任意固定长度的相近素数 qᵢ=dᵢn−1，n 平方自由且粗。每个小素数在每个较大负判别式域惰性，全部 h(−qᵢ)/√qᵢ 同时趋于无穷。指定 −w 原轨道内几乎每个源见到任意固定多种真实值。[完整证明](results/R1892-simultaneous-large-class-numbers-in-an-ordered-cluster-with-a-common-rough-divisor.md)。
+
 - **R1891（The integral Dwork annulus readings of the original signed determinant and its old vertical parameters）**。平凡驯角的相邻有号整数之比由原 Mellin 单位所定义的一枚整 Dwork 测度的环带质量和有限个多项式根精确读取。逐个校正规范后的旧竖赋值可确定单层符号，并得 A_n≡±1 mod q^{n−1}，每次激活的真实外理想范数至少为 (q^{n−1}−1)²。[完整证明](results/R1891-the-integral-dwork-annulus-readings-of-the-original-signed-determinant-and-its-old-vertical-parameters.md)。
 
 - **R1890（Balanced sources and isolated actual directions with the common modulus and positive Frobenius projection）**。共同平方自由模 n 下，借 F_w 有理标记点和 q 图混合，≍w 个均衡源有某 p∣n 的正 Frobenius 投影非恒定。选大固定 d_q 后单圆 Weil 界压过所有短同余碰撞，逆取 a=wqu−D 得真实线性权 m=±1 的单方向非零项。完整同构类先合并，其他类同时撞入该方向的比例趋零。[完整证明](results/R1890-balanced-sources-and-isolated-actual-directions-with-the-common-modulus-and-positive-frobenius-projection.md)。
