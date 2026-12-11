@@ -478,3 +478,5 @@
 - R940 已证明 [全时实物Fourier右逆](results/R940-a-physical-fourier-right-inverse-for-finite-marked-metric-tests-along-the-entire-moving-waist.md) 腰上一标两法率不同，在相邻不交环以完整实图给任意有限组分离同g的测量一个连续右逆，能全时精确付小改量。尺度损失仍待控制。
 
 - R940 已证明 [单一有号曲率测度](results/R940-one-signed-gaussian-measure-gives-uniform-whole-sphere-control-from-weak-moments-under-a-thickness-bound.md) 镜球等腰长，只钉半转极与一腰标。归一保角盘上K dA用双对数势恢复全g；管、面积和三点分离给统一余项，全时弱矩趋同即整球谱一致趋同，有有限多项式上界。
+
+- [保全部十材标轨迹的等面积流、真实强剪切及192步球的全域换平行量判据](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-original-material-area-can-be-transported-while-all-ten-protected-directions-remain-stationary)
