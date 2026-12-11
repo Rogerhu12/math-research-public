@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：cea768f9c9952912960951c64b0a0c651053a4c8
+最近读过的提交：5c86f348c4377312eb4832c2bf974a2b37d6a2f8
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,10 @@
 
 ## 新增数学结论
 
-### R2173：A factorial-free interpolation of the true inert Gram matrix and its exact separation cost
-
-在总权 $3(p+1)$ 或 $5(p+1)$ 消去 Lucas 系数并处理共振。整个惯性素数窗的原 Gram 可插成一个非零整行列式，不需共同总权。对 $3m<p<5m$，上界指数主项 $m^2$，坏首位所迫下界主项 $2m^2/3$，隔离各节点的选择器在反射条件下不能普适降低首常数。[完整证明](results/R2173-a-factorial-free-interpolation-of-the-true-inert-gram-matrix-and-its-exact-separation-cost.md)。
-
 ### R2174：Rational norm obstructions after fixing all pro-$p$ paths at marked points of the punctured CM curve
 
 密度一普通 p 下，E225 坏余秩迫使维数至少 $(1-o(1))2^p/(p-1)$ 的有理范数障碍，仍可指定切基点及任意固定有限组非扭点之间的所有 pro-p 路径。两槽独立时交商仅阿贝尔，相关点用平衡换位子。另两曲线还允许固定 p 任意秩和有界导出辅助塔。[完整证明](results/R2174-rational-norm-obstructions-after-fixing-all-pro-p-paths-at-marked-points-of-the-punctured-cm-curve.md)。
+
+### R2175：The unit-radius threshold for short physical jets and one fixed connected trace on algebraic branches
+
+对任意给定半径 R>1，固定有限个分裂迹条件已把该圆盘范数至多指数增长（指数足够小）的所有有限阶整数射流压到原截面一线。以整系数辅助方程、单个连通迹和分支点迭代证明，不需预设代数性。若允许删去有限多个素数，任意半径 r<1 都有不可数多个满足两型全部二阶条件的整解。[完整证明](results/R2175-the-unit-radius-threshold-for-short-physical-jets-and-one-fixed-connected-trace-on-algebraic-branches.md)。
