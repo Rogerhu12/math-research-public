@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-fourth-third-and-first-power-counts-on-the-same-original-abelian-fourfold",
+  "summary": "同一四维簇全部几何主极化约 p⁴ 类，粗模点有理的约 p³ 类，其中任意实模型可实现的只有约 p 类。至少常数倍 p³ 个互异有理粗模点同时几何不可分解、无实模型、非光滑 Jacobian。",
+  "gap": "有理粗模点不能当作有理对象计数。尚无这组伪实极化的无条件上界。",
+  "more": "研究该族在共同阿贝尔簇上的水平除子与反对易等距的整数提升。",
+  "msg": "separate quartic geometric, cubic coarse rational and linear real counts on one fourfold"
+ }
+]
