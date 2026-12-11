@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：74d9182dfef4d2f2c63e87e8abfea416b1e8131d
+最近读过的提交：52125026400c5a9ecb78c3d0c739a9bf2f515a71
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -18,10 +18,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2064：A fixed harmonic Jacobi series, two fully divisible rows, and simultaneous prime-power returns of the original tangent
-
-在真实固定谐 Jacobi 核取一个同时消去权二原行及其 Serre 导数的双极选点函数，原标记维持不变；行 p 与 2p+1 可不加 Hasse 修正而全部整除 p。全多项式的外分母逐行指数有界，任意权可把所有原生惯素的真实进位、Newton 加深与完整 Fourier–Hecke 列作同时整除。[完整证明](results/R2064-a-fixed-harmonic-jacobi-series-two-fully-divisible-rows-and-simultaneous-prime-power-returns-of-the-original-tangent.md)。
 
 ### R2065：Simultaneous Hasse ideals and a nonzero discriminant determinant of the original harmonic rows
 
@@ -50,3 +46,7 @@
 ### R2071：Individual positive values at every odd wild index from three onward
 
 对所有充分大惯研究素 p，三条原 CM 曲线在每个 n≥3 的奇指标、精确导子 p^(n+1) 的所有本原中央值逐项皆正，未加权均值≥exp(−C log p/loglog p)。双向正 Möbius 测试消去 c(log p)² 以下全部方向，粗方向乘积计数保留跨界线，精确卷积补尾达到固定第二个可用层。[完整证明](results/R2071-individual-positive-values-at-every-odd-wild-index-from-three-onward.md)。
+
+### R2072：Aggregate moments and power saving overlap at every odd wild index from three
+
+任意充分大惯素的奇层 $n\ge3$，原三曲线的两两 Hellinger 重叠至多 $(\log\log p)^{-1/4+o(1)}$。直接对增长次数的全部外素检验合并误差，利用两互逆偶截断指数的乘积下界。对 $n\ge10000\log\log p$ 同法给 $(\log p)^{-1/8+o(1)}$。[完整证明](results/R2072-aggregate-moments-and-power-saving-overlap-at-every-odd-wild-index-from-three.md)。

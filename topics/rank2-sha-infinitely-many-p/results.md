@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2072（Aggregate moments and power saving overlap at every odd wild index from three）**。任意充分大惯素的奇层 $n\ge3$，原三曲线的两两 Hellinger 重叠至多 $(\log\log p)^{-1/4+o(1)}$。直接对增长次数的全部外素检验合并误差，利用两互逆偶截断指数的乘积下界。对 $n\ge10000\log\log p$ 同法给 $(\log p)^{-1/8+o(1)}$。[完整证明](results/R2072-aggregate-moments-and-power-saving-overlap-at-every-odd-wild-index-from-three.md)。
+
 - **R2071（Individual positive values at every odd wild index from three onward）**。对所有充分大惯研究素 p，三条原 CM 曲线在每个 n≥3 的奇指标、精确导子 p^(n+1) 的所有本原中央值逐项皆正，未加权均值≥exp(−C log p/loglog p)。双向正 Möbius 测试消去 c(log p)² 以下全部方向，粗方向乘积计数保留跨界线，精确卷积补尾达到固定第二个可用层。[完整证明](results/R2071-individual-positive-values-at-every-odd-wild-index-from-three-onward.md)。
 
 - **R2070（The ordinary logarithmic derivative on the full marked Hasse polynomial family and its transverse double zero）**。普通处同一原谐多项式在 Hasse 可逆开集上作整权插值，权导除以 log(1+p) 在原点恰为固定单位乘原受限测度对数。另取保原标记的固定选择函数使零权特化在 Y₀ 准确二重，其局部 Weierstrass 判别式一阶导准确信号为原切线；全局真行列式的额外整除也逐位计入。[完整证明](results/R2070-the-ordinary-logarithmic-derivative-on-the-full-marked-hasse-polynomial-family-and-its-transverse-double-zero.md)。
