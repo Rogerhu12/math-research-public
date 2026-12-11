@@ -1,4 +1,4 @@
-name: Compare physical cross-angle chords of the two complete rings with actual material path lengths
+name: Release the true periodic waist curvature density and the physical intermediate circle in the full shoulder
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -19,7 +19,7 @@ jobs:
       WORD: '0'
       CASE: ${{ matrix.case }}
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 613020bd9fe2b46e494b63d33cfdbde92ac2d38e
+      NEW_SOURCE: d0b99f3b49a227b1a76a49722a0b0ffc3a6334e5
       LAST_READ: c61a5e79178e2932aa8200e040590e09f5a8be2c
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -66,9 +66,12 @@ jobs:
           pathlib.Path("physical_ring_network.py").write_text(ring["physical_ring_network.py"])
           orig=json.loads(fetch("0dfd277a167e5d9a0e28de10e701a38ec75140e4"))
           pathlib.Path("exact_two_rim_annulus.py").write_text(orig["exact_two_rim_annulus.py"])
+          fl=json.loads(fetch("2fe8e24982b22764f11465e99833168154d3aed2"))["floating_true_rim.py"]
+          assert fl.count("np.ones(12)*np.sqrt")==1
+          pathlib.Path("floating_true_rim.py").write_text(fl.replace("np.ones(12)*np.sqrt","np.ones(y.size-X.nA)*np.sqrt"))
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "cross_angle_material.py"
+              assert path == "positive_waist_clock.py"
               pathlib.Path(path).write_text(code)
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
@@ -144,8 +147,8 @@ jobs:
           table2={"0":[16488685806,"b6e9131cff925bb249d05300bff7617f7a0d352b374baeae5c2b31ff310901ee"],"1":[16488635855,"64e9566556382c6a31fc2f4fff26a194c675d2c8bfa0f29021bed9909062f399"],"2":[16488660998,"50a5fe6095b4fc9deed93228dfadb7087afb7ef262ca03bedc9f1616e301ffc9"],"3":[16488556437,"faadb3d13736fd2d8768a61b5b2914b7b6d0422dc7f59d57dc76d18bfddb1399"]}
           item,digest2=table2[os.environ["WORD"]]
           url2="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
-          subprocess.run(["curl","--fail","--silent","--show-error","--location","--header","Authorization: Bearer "+os.environ["GH_TOKEN"],url2,"--output","previous.zip"],check=True)
-          prev=pathlib.Path("previous.zip");assert hashlib.sha256(prev.read_bytes()).hexdigest()==digest2
+          subprocess.run(["curl","--fail","--silent","--show-error","--location","--header","Authorization: Bearer "+os.environ["GH_TOKEN"],url2,"--output","upper-pose-original.zip"],check=True)
+          prev=pathlib.Path("upper-pose-original.zip");assert hashlib.sha256(prev.read_bytes()).hexdigest()==digest2
           dst=pathlib.Path("previous");dst.mkdir()
           with zipfile.ZipFile(prev) as archive:
               names=archive.namelist()
@@ -211,16 +214,30 @@ jobs:
           import json,pathlib
           pathlib.Path("median_motion.py").write_text(json.loads(pathlib.Path("median-source.json").read_text())["median_motion.py"])
           PY
-          python -m py_compile cross_angle_material.py exact_two_rim_annulus.py physical_ring_network.py tuned_balanced_film.py balanced_belt_film.py complete_cartesian.py boost_and_global_shape.py full_angular_nullspace.py median_motion.py physical_latitudes.py radial_gate.py latitude_movie.py mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py direct_world.py closed_position.py
+          python -m py_compile positive_waist_clock.py floating_true_rim.py exact_two_rim_annulus.py physical_ring_network.py tuned_balanced_film.py balanced_belt_film.py complete_cartesian.py boost_and_global_shape.py full_angular_nullspace.py median_motion.py physical_latitudes.py radial_gate.py latitude_movie.py mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py direct_world.py closed_position.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3
-      - name: Optimize actual material paths then resample their lengths and compare the original rim placements and floating poses
+      - name: Restore the completed moving central pose and its physical interior controls
+        run: |
+          python - <<'PY'
+          import os,sys,subprocess,hashlib,zipfile,pathlib
+          case=int(os.environ["CASE"]);items=[(16502794239,"f69e563905c495a8f791935a2b091be123f7cc33d16487b407e914253a6396bf"),(16504460574,"63633e9eaf2057ad854ea719784f77bf07c83bbb4b1d3dc0bd5041dac7e2ad13")]
+          item,sha=items[case];url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
+          subprocess.run(["curl","-fsSL","--retry","3","-H","Authorization: Bearer "+os.environ["GH_TOKEN"],url,"--output","upper-pose-original.zip"],check=True)
+          assert hashlib.sha256(pathlib.Path("upper-pose-original.zip").read_bytes()).hexdigest()==sha
+          d=pathlib.Path("waist-original");d.mkdir()
+          assert not (d/"floating-rim.npz").exists() and not (d/"floating-rim.json").exists()
+          with zipfile.ZipFile("upper-pose-original.zip") as f:
+              assert sorted(f.namelist())==["floating-rim.json","floating-rim.npz"]
+              for n in f.namelist():(d/n).write_bytes(f.read(n))
+          PY
+      - name: Fit the exact waist bending density, intermediate moving frame, shape operators and physical metric rows together
         shell: bash
-        run: python cross_angle_material.py
+        run: python positive_waist_clock.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: cross-angle-material-physical-${{ matrix.case }}
+          name: exact-positive-waist-density-${{ matrix.case }}
           path: |
-            cross-true-rims.json
-            cross-true-rims.npz
+            positive-waist.json
+            positive-waist.npz
           retention-days: 30
