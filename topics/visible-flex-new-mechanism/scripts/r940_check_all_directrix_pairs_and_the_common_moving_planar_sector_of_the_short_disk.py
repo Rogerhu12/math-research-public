@@ -74,11 +74,11 @@ def planar(p,projection=None):
     assert all(v==0 for v in d.k[:4])
     flat_end=8*ell/len(d.k)-ar(p['half_smoothing'])
     G,t0=d.at(0);C=[G[0]-r*t0.sin(),G[1]+r*t0.cos()]
-    L=ar('-.81');right,t=d.at(ell+ar(p.get('right_extension','.016')))
+    L=ar(p.get('kernel_left_extension','-.81'));right,t=d.at(ell+ar(p.get('right_extension','.016')))
     P=[right[0]-r*t.sin(),right[1]+r*t.cos()]
     e=[L-P[0],r-P[1]]
     turns=[t.cos()*e[1]-t.sin()*e[0],-e[1]]
-    assert min(turns)>ar('.039') and arb.pi()<t and t<2*arb.pi()
+    assert min(turns)>ar(p.get('min_core_cross','.039')) and arb.pi()<t and t<2*arb.pi()
     # Over the entire moving graph, include both the outer-ball shadow and all inner centers.
     env=ar(dent.get('shadow','.358'));chunks=1024
     for j in range(chunks):
