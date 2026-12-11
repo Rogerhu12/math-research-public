@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：38c581fcba483ee11824be55aeb5b0c94f3815e7
+最近读过的提交：9e80b183b560ed1874f2820a6f629884a1449dd9
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -18,10 +18,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2053：A positive circular unit giving the exact anticyclotomic descent of the three primitive CM central values
-
-对每个惯 p 以正圆单位逐层给出原反圆分域的精确 Kummer 生成元，付清惯性变号、首层本原性及全层互反定向。三条原 CM 中央值除以同一单位根后进入实圆分域，有限除子整降并成为主理想。[完整证明](results/R2053-a-positive-circular-unit-giving-the-exact-anticyclotomic-descent-of-the-three-primitive-cm-central-values.md)。
 
 ### R2054：A weight-two theta series and the original tangent on its fixed zero divisor
 
@@ -54,3 +50,7 @@
 ### R2061：Oriented products and primitive CM values below logarithmic depth
 
 真三曲线的全部奇层本原中心值非零窗口降为 $n\ge 40\sqrt{\log p}\log\log p/\log\log\log p$。分向取乘积保留完整高度，用随 $p$ 增长的除数函数与短核的独立坐标同时控制均值上下界，得到全窗口两两 Hellinger 重叠 $O((\log\log p)^{-1/2})$。[完整证明](results/R2061-oriented-products-and-primitive-cm-values-below-logarithmic-depth.md)。
+
+### R2062：Positive rational traces for every digit of the original wild derivative norm
+
+任取 m 个不同奇层，原伴点商以正权有理迹恢复导数范数模 p^m。原 E225 互反定号行清一次固定分母后，每个本原值除 2−ζ−ζ⁻¹ 是实全局代数整数；整 Fejér 权给正普通整数，模 p^m 精确读取判别通常主部的原二次系数平方。[完整证明](results/R2062-positive-rational-traces-for-every-digit-of-the-original-wild-derivative-norm.md)。
