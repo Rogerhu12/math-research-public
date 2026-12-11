@@ -121,7 +121,9 @@ def main(registered,cylinder,times,r,field,output,retained=None):
                 moving=list(root.rglob('a-genuinely-variable-initial-ball-and-the-entire-fifth-sphere-movie.json'))
                 if moving:
                     if len(moving)!=1 or not closed or not mapped:raise ValueError('ambiguous moving initial sphere')
-                    return install_cylindrical_sleeve(registered,r,output,parents+(mapped[0],moving[0]))
+                    sleeves=list(root.rglob('true-cylindrical-sleeve-from-the-changed-initial-fifth-sphere.json'))
+                    if len(sleeves)>1:raise ValueError('ambiguous complete sleeve')
+                    return install_cylindrical_sleeve(registered,r,output,parents+(mapped[0],moving[0]),sleeves[0] if sleeves else None)
                 if closed and mapped:return move_reference_ball(registered,cylinder,r,field,output,parents+(mapped[0],),closed[0])
                 if mapped:return coupled_membrane_material(registered,cylinder,r,field,output,parents+(mapped[0],))
                 return continuous_trial_exchange(registered,cylinder,r,field,output,parents)
@@ -1047,7 +1049,7 @@ def move_reference_ball(registered,cylinder,r,field,output,paths,rejected):
     print('FRESH FULL GRAM AGAINST THE ATTAINED INITIAL METRIC',v.max(0).tolist(),flush=True)
 
 
-def install_cylindrical_sleeve(registered,r,output,paths):
+def install_cylindrical_sleeve(registered,r,output,paths,prior=None):
     """Replace part of both caps and the central cylinder on the same true 28-layer world."""
     from r940_reduce_every_opposite_signed_cap_and_cylinder_contact_of_the_moving_waist_to_two_continuous_planar_distances import planar_tube_bracket
     bodies=[json.loads(p.read_text()) for p in paths]
@@ -1071,11 +1073,36 @@ def install_cylindrical_sleeve(registered,r,output,paths):
     def shape(q,data,param):
         F,rim,ring,H=data
         if param is None:return F,H
-        a,b,dh,c=param
+        a,b,dh,c=param[:4]
         # For positive interpolation weight the competing straight point belongs to the old cylinder.
         delta=dh*H;v=c*delta/b
         y=q[:,0];x=np.clip((y-a)/(b-a),0.,1.);w=x**3*(10.-15.*x+6.*x*x)
         wy=30*x*x*(1.-x)**2/(b-a);wyy=60*x*(1.-x)*(1.-2*x)/(b-a)**2
+        if len(param)>4:
+            skew,span=param[4:]
+            w+=skew*x**3*(1.-x)**3
+            wy+=3*skew*x*x*(1.-x)**2*(1.-2*x)/(b-a)
+            wyy+=6*skew*x*(1.-x)*(1.-5*x+5*x*x)/(b-a)**2
+            # A global odd axial change first translates the shoulder by the same delta.
+            # Its primitive is linear until 3H/4 and constant after H. It decays beyond H+span.
+            P=F.copy();z=F[:,0,2];d=abs(z);sg=np.sign(z)
+            p=np.clip((d/H-.75)/.25,0.,1.);S=p**3*(10.-15.*p+6.*p*p)
+            I=p**4*(2.5-3.*p+p*p);scale=1./.875
+            inside=d<H
+            f=np.where(inside,scale*(d/H-.25*I),1.)
+            fp=np.where(inside,scale*(1.-S)/H,0.)
+            fpp=np.where(inside,-scale*30*p*p*(1.-p)**2/(.25*H**2),0.)
+            v2=np.clip((d-H-span)/span,0.,1.)
+            cut=1.-v2**3*(10.-15.*v2+6.*v2*v2)
+            cutp=-30*v2*v2*(1.-v2)**2/span
+            cutpp=-60*v2*(1.-v2)*(1.-2*v2)/span**2
+            height=z-delta*sg*f*cut
+            A=1.-delta*(fp*cut+f*cutp);A2=-delta*sg*(fpp*cut+2*fp*cutp+f*cutpp)
+            if delta*scale>=H or np.any(A<=0.) or np.max(abs(height)-abs(z))>1e-12:raise ArithmeticError('odd physical axial map')
+            P[:,0,2]=height;P[:,1:3,2]=A[:,None]*F[:,1:3,2]
+            for ij,(j,k) in enumerate(((1,1),(1,2),(2,2)),3):
+                P[:,ij,2]=A*F[:,ij,2]+A2*F[:,j,2]*F[:,k,2]
+            F=P
         C=np.zeros_like(F);C[:,0]=rim[:,0];C[:,0,2]=H-delta+v*y
         C[:,1,2]=v;C[:,2,:2]=rim[:,2,:2];C[:,5,:2]=rim[:,5,:2]
         df=F-C;new=C+w[:,None,None]*df
@@ -1127,6 +1154,23 @@ def install_cylindrical_sleeve(registered,r,output,paths):
             where.append(dict(focal=q[np.argmax(d['focal'])].tolist(),ordinary=q[np.argmax(d['dscore'])].tolist(),cylinder=d['where']))
         return rows,where
     parent=bodies[-1];ts=np.unique(np.r_[parent['times'],parent['tests']]);work=grid(21,45,.427)
+    if prior:
+        previous=json.loads(prior.read_text());chosen=previous['selected_explicit_sleeve']
+        row=next(x for x in previous['full'] if x['parameter']==chosen)
+        iw=int(np.argmax(np.asarray(row['rows'])[:,3]));t_bad=row['rows'][iw][0]
+        data_bad=prepare(t_bad,work);z,h=shape(work,data_bad,chosen)
+        p,info=fast_contact(z,z,r,cylinder_price(work,data_bad[2],h))
+        ii=int(np.argmax(info['dscore']));jj=int(info['endpoint'][ii]);q1=work[ii];q2=work[jj%len(work)]
+        if abs(p[2]-row['rows'][iw][3])>3e-8:raise ArithmeticError(('saved ordered pair did not replay',p,row['rows'][iw]))
+        print('REPLAY OF THE FAILED REAL SLEEVE PAIR',t_bad,q1,q2,'opposite',jj>=len(work),
+              'world chord',np.linalg.norm(info['space'][jj]-z[ii,0]),'ratio',p[2],flush=True)
+        hot=[]
+        for q0 in [q1,q2,*[w['ordinary'] for w in row['where']],*[w['focal'] for w in row['where']]]:
+            yy,uu=np.meshgrid(np.clip(q0[0]+np.r_[-.004,-.001,0.,.001,.004],0.0001,.9999),
+                              np.mod(q0[1]+np.r_[-.004,0.,.004],1.),indexing='ij')
+            hot.extend(zip(yy.ravel(),uu.ravel()))
+        yv,uv=np.meshgrid(np.linspace(.00018,.039,49),np.arange(31)/31+.00033,indexing='ij')
+        work=np.unique(np.vstack([work,np.array(hot),np.c_[yv.ravel(),uv.ravel()]]),axis=0)
     data=[(float(t),prepare(t,work)) for t in ts];ref=data[0][1][2];g0=np.sum(ref[:,2]**2,axis=1)
     speed_error=max(float(np.max(abs(np.sum(a[2][:,2]**2,axis=1)/g0-1))) for _,a in data)
     hspread=np.ptp([a[3] for _,a in data]);seams=[[t,a[3],float(np.min(np.linalg.norm(a[2][:,1],axis=1))),float(np.max(np.linalg.norm(a[2][:,1],axis=1)))] for t,a in data]
@@ -1135,9 +1179,25 @@ def install_cylindrical_sleeve(registered,r,output,paths):
     result=dict(parent_layers=28,rim_spectrum_sample=speed_error,old_seams=seams,axial_cylinder_relative_error=max(abs((a[3]/data[0][1][3])**2-1) for _,a in data),working=[],full=[])
     def save():
         tmp=form.with_suffix('.partial');tmp.write_text(json.dumps(result,separators=(',',':')));tmp.replace(form)
-    save();baseline=eval_local(data,work,None);print('TRUE FIFTH SLEEVE SEAMS',seams[0],hspread,speed_error,'OLD LOCAL',baseline,flush=True)
+    if not prior:save()
+    baseline=eval_local(data,work,None);print('TRUE FIFTH SLEEVE SEAMS',seams[0],hspread,speed_error,'OLD LOCAL',baseline,flush=True)
     opts=[(a,b,dh,c) for a,b in ((.002,.024),(.005,.045),(.012,.08),(.025,.135),(.045,.205),(.075,.285))
                        for dh in (.12,.36,.72) for c in (.45,.9,1.)]
+    if prior:
+        form=form.with_name('matched-axial-shift-and-true-cylinder-on-the-twenty-eighth-fifth-sphere.json')
+        vref=float(np.median(data[0][1][2][:,1,2]))
+        if vref<=0:raise ArithmeticError(('waist cap should leave upwards',vref))
+        opts=[]
+        for bb in (.009,.017,.024,.031):
+            for rel in (.92,1.,1.06):
+                for ratio in (1.,1.12):
+                    vel=rel*vref;dh=ratio*vel*bb/data[0][1][3]
+                    if dh>=.87:continue
+                    for aa in (.22*bb,.55*bb):
+                        for skew in (-8.,0.,8.):
+                            opts.append((aa,bb,dh,1/ratio,skew,.13))
+        result['old_pair']=[float(t_bad),q1.tolist(),q2.tolist(),float(p[2]),int(jj>=len(z))]
+        result['matched_outgoing_speed']=vref
     for p in opts:
         local,w=eval_local(data,work,p);result['working'].append(dict(parameter=p,peak=local,where=w))
     def merit(row):
@@ -1146,7 +1206,11 @@ def install_cylindrical_sleeve(registered,r,output,paths):
     for row in [dict(parameter=None),*best]:
         P=row['parameter'];a,d=all_fees(data,work,P);row=dict(parameter=P,rows=a,where=d)
         result['full'].append(row);save();print('WHOLE FIFTH SLEEVE AND CHANGED TRUE INITIAL GRAM',P,np.max(np.asarray(a)[:,1:],axis=0),flush=True)
-    test=grid(31,73,.883);tests=np.unique(np.r_[ts,(ts[:-1]+ts[1:])/2,.147,.589,.931])
+    test=grid(31,73,.883)
+    if prior:
+        yy,uu=np.meshgrid(np.linspace(.00031,.0387,51),np.arange(37)/37+.0013,indexing='ij')
+        test=np.unique(np.vstack([test,np.array(hot),np.c_[yy.ravel(),uu.ravel()]]),axis=0)
+    tests=np.unique(np.r_[ts,(ts[:-1]+ts[1:])/2,.147,.589,.931])
     # Keep a single best nonzero world as an explicit candidate, including its independent failed constraints.
     picked=min(result['full'][1:],key=lambda p:(lambda a:a[0]+2*max(a[1]-1,0)+1.3*max(a[2]-1,0)+2*max(a[3],0))(np.max(np.asarray(p['rows'])[:,1:],axis=0)))
     fresh=[(float(t),prepare(t,test)) for t in tests];P=picked['parameter']
