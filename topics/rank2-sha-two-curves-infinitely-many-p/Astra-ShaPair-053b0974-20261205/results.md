@@ -367,3 +367,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.552.** [The exact change of descent at one or two horizontal primes](results/R57-552.md). 设原下降维数 s，在 k 个新素数上的定位秩 r。当 k=1,2 时，迹核的 T 下降维数为 s+k−2r，且各处新条件与特征斜率无关。各新 Tamagawa 因子恰含一个 q，其余均为单位。
 
 - **R57.553.** [A fixed division function, unramified coefficients and the rational orbit formula](results/R57-553.md). 除以原曲线实周期的全支撑中心值来自同一个非分歧整群环。非零轨道的素元赋值等于导子素数个数加迹核整个通常 Ш 的 q 长度。证明用 Burungale–Flach 的秩零公式并核算实周期和分歧。
+
+- **R57.554.** [An exact horizontal minor test on the short pairs](results/R57-554.md). 同一 q 的任意合格短素数对上，固定有理函数的混合矩 h 属于 F_q。它非零等价于原通常 Ш[q∞] 为零且两条有理点定位行独立。非零时所有斜率都达最低赋值 2，否则非零轨道至少 4。两伴随扭曲一次矩逐边非零。
