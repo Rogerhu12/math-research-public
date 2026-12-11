@@ -127,6 +127,32 @@ def best(incoming,n,first,last,scale):
     return float(costs[last]),path[::-1]
 
 
+def finite_edge_floor(initial,g,endpoint,edges):
+    from flint import arb
+    from forward_bounds import I,Spline,radius
+    from affine_conformal_rows import DEN
+    shape=Spline(I(initial/DEN))
+    b=I(g['maps']['centers'][0].astype(float)/int(g['maps']['denominator']))
+    pole=I(1.)-I(radius(b))*shape.radius
+    if pole.l<=0:raise ArithmeticError('global bound on the initial conformal map lost')
+    x,y=shape.first
+    largest=0.
+    for i in range(-8,9):
+        for j in range(-8,9):
+            z=I(np.roll(y.l,(i,j),axis=(0,1)),np.roll(y.h,(i,j),axis=(0,1)))
+            largest=max(largest,radius(x+z),radius(x-z))
+    # A straight shortest parameter lift has each material coordinate increment at most 1/2.
+    length=arb(float((I(largest)/(2*pole.sq())).h))
+    sig=arb(endpoint['signed'][0]['lower']).lower()
+    diameter=arb(endpoint['raw_diameter']).lower()
+    motion=(sig*diameter).lower()
+    floor=(motion**2/(motion**2+3*edges**2*length**2)).lower()
+    n=1
+    while arb(3*n*n)*length**2/999999 < motion**2:n+=1
+    return dict(raw_intrinsic_diameter_upper=str(length),raw_centered_motion_lower=str(motion),
+                straight_edges=edges,common_epsilon_lower=str(floor),necessary_edges_for_one_ppm=n)
+
+
 def main():
     from scipy.spatial.transform import Rotation
     from flint import arb
@@ -327,6 +353,10 @@ def main():
         S['geometric_sides']=(scale*np.max([edges[k]['geometric_sides'] for k in path],axis=0)).tolist()
         S['marked_H_peak']=hmax;S['area_ratio_window']=[min(area)/area[0],max(area)/area[0]];save()
         if bound-lower<1e-6:break
+    if S['selected']:
+        m=S['selected_endpoint_modes'][0]
+        S['polygonal_metric_floor']=finite_edge_floor(endpoint_nets[m][0][0],g,S['endpoint'],len(S['pose_edges']))
+        save()
     if S['selected'] and any(S['selected_endpoint_modes']):
         from directed_energy_pairs import integrate,distance
         a,b=S['selected_endpoint_modes']
