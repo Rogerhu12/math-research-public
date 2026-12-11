@@ -1,0 +1,26 @@
+{
+  "source": {
+    "revision": "661874fb4658bf7f6bb37cfb6bdeae01be01f24a",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "files": [
+      {
+        "name": "hessian.py",
+        "terminator": "HESSIAN_WORD",
+        "bytes": 3568,
+        "sha256": "229fdd292b8087603c7b0875468fe22a3483e736799742998a6e8a0cfcdce5eb"
+      },
+      {
+        "name": "tangent.inc",
+        "terminator": "TANGENT_WORD",
+        "bytes": 711,
+        "sha256": "2962e7c4e0e53269f720f7552af7766e6c70736c405baacdd305f9f17164178c"
+      },
+      {
+        "name": "clearance.py",
+        "terminator": "CLEARANCE_WORD",
+        "bytes": 1412,
+        "sha256": "08d3b322472876e592b413bbe6f52fbd20c3e3b29cecb5d08e2910c1e59f35a5"
+      }
+    ]
+  }
+}
