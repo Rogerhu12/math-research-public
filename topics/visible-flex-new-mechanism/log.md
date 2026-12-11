@@ -548,3 +548,5 @@
 - 2026-12-11 21:10:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[两向实谱与双角时插值](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#direct-metric-solve-in-the-mixed-coordinates-and-a-pair-of-traveling-cubics) 固定初面积六张真盘独价≤.16524，单样条33钟.43001、双角49钟.32115，必须改物。
 
 - 2026-12-11 21:14:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[第四对端物](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#fourth-pair-after-resolving-the-old-waist-collar) 9850元75步，独立两网1.02429/1.08025ppm、焦.981906、腰差.89981294。两号均仍逾线，已从真末形改内纬与双侧尾谱。
+
+- 2026-12-11 21:21:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[19控含真中时](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#nineteen-material-controls-with-independently-priced-interiors) 8076元68步，109钟共中心.009970、逐点最优.0091321、焦.99531、腰差.898814。改为冻结此中心，放开中物三维位置。
