@@ -81,7 +81,7 @@ def main():
     edge=get('high-order-gauss-boundary-integrals-and-enclosed-physical-roots.npz');stations=edge['stations']
     stations[:,3:5]=audit_brackets(root,stations,float(src['target']));records=[];amps=[]
     n=q['angular'];I=mass.WorldGrid.axes(None,2*n,False,False);wt=np.array([float((((arb.pi()*i/n).cos()-(arb.pi()*(i+1)/n).cos())*arb.pi()/n).upper())+1e-15 for i in range(n)])
-    V=mass.grid(samples[:,:,-1],I);reference=get('global-two-moment-inverse-and-regular-parallel-boxes.npz');mb=get('area-and-total-mean-polynomials-on-the-whole-positive-mass-corridor.npz')
+    V=mass.grid(samples[:,:,-1],I);reference=get('global-two-moment-inverse-and-regular-parallel-boxes.npz');mb=get(q['moment_model_member'])
     Mref,Eref=reference['reference'][1:3];delta=float(reference['delta'])
     for j in range(16):
         X=mass.grid(samples[:,:,j],I);T=mass.grid(samples[:,:,j+1]-samples[:,:,j],I);bank=grids(X,T,V,n)
