@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ee6a839097506763941c62d955e647645ea02559
+最近读过的提交：ffafb9b70046342b7d52488726c91a04d271e872
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -47,3 +47,7 @@
 ### R1846：One fixed lattice map for the full neighbor trace and its exact overlap at every index
 
 权三原系数的完整邻格迹由固定格上每格一个余向量给出，重叠项在非奇异指标全消，在辅助素数倍指标留下精确低层项。[完整证明](results/R1846-one-fixed-lattice-map-for-the-full-neighbor-trace-and-its-exact-overlap-at-every-index.md)。
+
+### R1847：The complete prime coefficient at one explicit quaternary lattice and one vector
+
+取辅助数为层的二十八倍，唯一格上的唯一向量给完整素数指标，三元正交补缩放后判别式十四。垂直方向全和消去。[完整证明](results/R1847-the-complete-prime-coefficient-at-one-explicit-quaternary-lattice-and-one-vector.md)。
