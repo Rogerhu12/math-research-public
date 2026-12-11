@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4c5be5c2ed09a8edfebbd27def0da5ce28c07240
+最近读过的提交：2d88665b527f7e83da322382b608dcbc912ff61c
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -21,10 +21,6 @@
 
 ## 新增数学结论
 
-### R2095：The nonzero ordinary first derivative of the oriented elliptic unit of two rank-two curves
-
-两条实际秩二曲线的原质量比经物理对数后按旧标记得到普通有界测度。以固定除法函数的精确范数标定，求得其平凡驯部的底层首导严格为 $-\ell_V(-32\sqrt{-3}/27)\log_{\mathfrak p} V\ne0$，逐层保持原 sigma 单位的定向。[完整证明](results/R2095-the-nonzero-ordinary-first-derivative-of-the-oriented-elliptic-unit-of-two-rank-two-curves.md)。
-
 ### R2096：Descent of the full marked ordinary towers to the coefficient-225 and coefficient-5625 Tate lines over a fixed cyclotomic field
 
 在固定旧圆分域，把原准规范点的整条普通塔分别下降至 E225 与真参考 E5625 的伴随 Tate 线。两臂 Weyl 位移、辅助双曲格精确交叠 1/q 与有向几何迹决定标尺；十五个奇角均保留完整局部商，参考中心有零时相消后仍提取原一导。[完整证明](results/R2096-descent-of-the-full-marked-ordinary-towers-to-the-coefficient-225-and-coefficient-5625-tate-lines-over-a-fixed-cyclotomic-field.md)。
@@ -44,3 +40,7 @@
 ### R2100：The exact local denominator exponent and the zero convergence radius at each visible exterior prime
 
 在每个使某 $v_\beta Q_n\ne0$ 的固定外部分裂素数 $l$ 上，二元 cusp 乘积的层一致估计与整带面积给出 $\max_{n\le x}|v_\beta Q_n|=x^{1/2+o(1)}$。反演两个乘积后严格转到两指数级数，各自的前 $x$ 项总分母在 $l$ 的阶为 $x^{3/2+o(1)}$，收敛半径零。[完整证明](results/R2100-the-exact-local-denominator-exponent-and-the-zero-convergence-radius-at-each-visible-exterior-prime.md)。
+
+### R2101：Two calibrated wild characters and the global circular unit of the ratio of two rank-two sections
+
+两条真秩二曲线的原质量单位在一侧两种固定校准同时消失，等价于三个明确的 Wieferich 同余。在全分点的范数方向，给出每层正实圆分单位的无分母等式和固定的整群环因子；惯性首除法与分裂二次除法都得到非零的全局 Kum(p)，分裂标尺精确对上原定向单位的一导。[完整证明](results/R2101-two-calibrated-wild-characters-and-the-global-circular-unit-of-the-ratio-of-two-rank-two-sections.md)。
