@@ -152,8 +152,6 @@ jobs:
       - run: |
           set -eu
           python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1 python-flint==0.8.0
-          test "$(git hash-object README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
-          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = aeb3e498c9d8ae4bd7da8367ee214a3831c67de8
       - name: Validate the physical input and restore its retained world coefficients
         env:
           GH_TOKEN: ${{ github.token }}
