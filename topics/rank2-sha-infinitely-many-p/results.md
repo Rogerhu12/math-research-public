@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1820（The connected and étale ordinary axes of the fixed rational function at every large split prime）**。取实际复乘 Frobenius 生成元，旧标记可置换而保留原权。每个充分大分裂素数的连通及平展两轴都满足原通常 Selmer 阶数下界。[完整证明](results/R1820-the-connected-and-etale-ordinary-axes-of-the-fixed-rational-function-at-every-large-split-prime.md)。
+
 - **R1819（A joint residue obstruction for all four maps and linear degree on every division orbit）**。四个映射有同一保留原标记的留数泛函，排除任意有理函数的共同差分表示。即使自动可解的二次差分在有限轨道也需要至少线性次数。[完整证明](results/R1819-a-joint-residue-obstruction-for-all-four-maps-and-linear-degree-on-every-division-orbit.md)。
 
 - **R1818（One fixed rational function and four fixed differences on the entire division algebra）**。一个固定有理函数在完整除点代数上的四个固定四次差分，整系数障碍的阶精确读取原二、三阶矩的共同整除。[完整证明](results/R1818-one-fixed-rational-function-and-four-fixed-differences-on-the-entire-division-algebra.md)。

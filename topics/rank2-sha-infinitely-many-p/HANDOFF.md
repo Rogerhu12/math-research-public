@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e1a062e9e1ab843e9f3a5d8f777b14765e9a7e1c
+最近读过的提交：c1c697e3e43541d20f18cf50e57e00e71570bf1d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 
 ## 新增数学结论
 
-### R1815：One compatible quadratic on all tame directions in the ramified test and two coordinates sufficient after any prescribed tail
-
-全部驯斜率的两枚野局部检验可归一为同一个二次式和一个仿射式。若有失败，固定至多两个素数即可在任意指定其他斜率后仍使大部分取值失败。[完整证明](results/R1815-one-compatible-quadratic-on-all-tame-directions-in-the-ramified-test-and-two-coordinates-sufficient-after-any-prescribed-tail.md)。
-
 ### R1816：One rational Euler primitive on all inert critical disks without a tame projector
 
 按素数依次施加两步 Frobenius，得到一条不筛角的固定有理级数。在各惯性临界圆盘上，显式统一整化后的极点无界恰检测原通常有限。[完整证明](results/R1816-one-rational-euler-primitive-on-all-inert-critical-disks-without-a-tame-projector.md)。
@@ -44,3 +40,7 @@
 ### R1819：A joint residue obstruction for all four maps and linear degree on every division orbit
 
 四个映射有同一保留原标记的留数泛函，排除任意有理函数的共同差分表示。即使自动可解的二次差分在有限轨道也需要至少线性次数。[完整证明](results/R1819-a-joint-residue-obstruction-for-all-four-maps-and-linear-degree-on-every-division-orbit.md)。
+
+### R1820：The connected and étale ordinary axes of the fixed rational function at every large split prime
+
+取实际复乘 Frobenius 生成元，旧标记可置换而保留原权。每个充分大分裂素数的连通及平展两轴都满足原通常 Selmer 阶数下界。[完整证明](results/R1820-the-connected-and-etale-ordinary-axes-of-the-fixed-rational-function-at-every-large-split-prime.md)。
