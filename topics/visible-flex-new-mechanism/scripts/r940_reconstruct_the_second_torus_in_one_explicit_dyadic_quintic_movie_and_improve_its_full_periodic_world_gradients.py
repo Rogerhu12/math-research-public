@@ -162,7 +162,7 @@ def main():
                 rows[l]=[basis.jets(A[l].astype(float)/DEN) for A in (K,*V)]
         mixed=[(1-w)*x+w*y for x,y in zip(rows[j],rows[j+1])]
         return mixed[0],mixed[1:]
-    scores=np.zeros((len(choices),2));gs=np.zeros((len(choices),3))
+    scores=np.zeros((len(choices),2));gs=np.zeros((len(choices),3));geom_peaks=np.zeros_like(gs)
     induced=np.zeros_like(scores);initial_frames={}
     for i in usable:
         unscaled=bw.jets(coef(i,0).astype(float)/(16*DEN))[:,1:3]
@@ -203,7 +203,7 @@ def main():
         for i in list(live):
             a,h=choices[i];X=Z if a<0 else Z+h/16*D[a]
             cur=old.op.geometry_rows(X,None,rads[i],g['fun'],0)[1]
-            gs[i]=np.maximum(gs[i],cur)
+            geom_peaks[i]=np.where(np.asarray(cur)>gs[i],float(t),geom_peaks[i]);gs[i]=np.maximum(gs[i],cur)
             if max(cur)>=1. and str(i) not in overloads:
                 from fractions import Fraction as R
                 node=int(np.clip(np.searchsorted(tk,t,side='right')-1,0,len(tk)-2))
@@ -258,7 +258,7 @@ def main():
     S['candidate_own_initial_tensor_sides']=induced.tolist()
     S['own_initial_sampled_spectrum']=induced_sample.tolist();S['same_initial_candidates']=initial_better
     S['independently_accepted_against_the_same_physical_initial_metric']=sel_initial
-    S['rational_overloads']=overloads
+    S['rational_overloads']=overloads;S['peak_geometry_times']=geom_peaks.tolist()
     S['harmonic_grid']=[len(law_times),*sf]
     S['fixed_reference_harmonic_affinity_and_registered_jackson']={k:v.tolist() for k,v in laws.items()}
     S.update(finished=True,selected=sel,best_changed=best_changed,spectrum=scores.tolist(),geometry=gs.tolist(),complete_geometry=sorted(live));write()
