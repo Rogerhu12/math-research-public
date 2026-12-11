@@ -387,3 +387,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 正规北盘的全赤道支撑精确调平](results/R634-an-exact-complete-equatorial-support-trace-from-a-regular-northern-isometric-disk.md)，对充分大的空间抬高，全赤道切平面对真根的最坏归一支撑间距可逐角严格等值。
 
 - **已证明** [R634 紧厚双频闭球的真实法向距离参数](results/R634-one-prescribed-normal-distance-on-the-compact-thick-r940-bending.md)，R940 紧参考的经长超额<.023R、曲率乘半径<4，整像法向距离在零点可作正则参数。
+
+- **已证明** [R634 固定有限高度越过北最大周长圈的真等距盘](results/R634-a-fixed-measured-northern-isometric-disk-beyond-the-maximum-at-finite-height.md)，原 R607 正规非旋盘可在有限摆位到达物质钟 1.834，跨过最大纬圈的经长>.00317，保原负带和正领。

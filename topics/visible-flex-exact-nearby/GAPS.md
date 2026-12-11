@@ -10,7 +10,7 @@ Astra-exact-e68bc6c3-20261206；持续执行。[7a55f660时的完整缺口及递
 |---|---|---|
 | 单张空间闭壳 | 真闭角负带已到两根。改肩路线的两个严格正半球纬口可取 $u=.46/.59$。两端水平投影域均凸，实际轴向高度的整个正盘 Dirichlet 解及切向二阶正性已得。另有 $W^{2,2}$ 的实高度判别。 | 在南、北的同一组选定物理轮廓上，使各自 Dirichlet 解的一条完整外法向导数等于该口空间标架给出的函数，再按重建式与真带全圈接合。每条是一个角函数。[两口同时光滑微分稠密](results/R634-one-pair-of-real-radial-controls-with-dense-spatial-and-angular-differentials.md)与[同一控制作用于多个位置](results/R634-one-radial-metric-variation-acting-on-several-actual-positions.md)已得。尚无统一逆界或指定余量的有限控制。 |
 | 同一闭度量上的时间族 | 真负带已有逐点固定开片、独立握片相对运动与小时间全欧氏分离。任一原转折缝的整条无标记空间曲线已能检出非全等。 | 或对两端求一对**时间无关**的接帽度量，使上述实际外导数对一条有共同 $C^2$ 连续模的弯曲全时匹配，或造出可以直接作握持相位运动的完整静态体与固定领。先接一张壳不足以延出这条族。 |
-| 可见尺度和闭像厚度 | 原真带的直径界 $D_{\rm band}<4.212$、含边界 reach 至少 .127 以及开握/刚转各自的位移已有记录。 | 在最终闭壳及同一条握持族上给出 $\delta_{\rm hold}\ge.05D$、$\delta_E>0$ 和握径，并验证帽内、帽–带、帽–帽的法弦二点约束及全时直径基准；原环带上的管仅覆盖其中一部分。 |
+| 可见尺度和闭像厚度 | 原真带的直径界 $D_{\rm band}<4.212$、含边界 reach 至少 .127 以及开握/刚转各自的位移已有记录。 | 在最终闭壳及同一条握持族上给出 $\delta_{\rm hold}\ge.05D$、$\delta_E>0$ 和握径，并验证帽内、帽–带、帽–帽的法弦二点约束及全时直径基准；[整闭像平行层定理](results/R634-a-whole-closed-normal-tube-from-the-two-physical-rims.md)把远处二点检验归为各同号同距平行层的嵌入，或一个共同中心的支撑与曲率逐点界。两严格正口的整盘半球性由边缘及 $2\pi(1-u_b)<2\pi$ 给出，正常支撑可只测实缘。实际改肩的曲率、支撑和最终闭径尚须在同族支付。 |
 
 **缺口怎样变化。** 两个半球端的“全盘高度是否存在”已消去。两条实际外法向导数仍是全角实等式；围绕它们增加采样、矩或有限维可控方向时，缺口没有再减少。可走非显式极限：若逐截断控制使每个固定角矩残差趋零，且控制在保持几何严格条件的度量类中预紧、两侧浸入在边界前后一致 $C^2$ 预紧，则可提取满足全角等式的极限。用于时间族时还须控制真正共用的度量及全时等度连续，且保证异点分离和几何余量。
 
@@ -18,7 +18,9 @@ Astra-exact-e68bc6c3-20261206；持续执行。[7a55f660时的完整缺口及递
 
 **Hu–R520 独立闭壳。** Hu 定理 A 及 10.3 的 $q$ 先选定度量，随后相位产生闭球周期等距运动。R520 对任意 $c<1/2$ 已在一条真闭族取得全时 reach $>cD$ 及 $\delta_E>0$。其共同凸包的全部极点都位于逐点固定的壳上，固定壳含真开片。凸体的直径两端可取极点，所以固定集的握径可取 $D$。选 $c>.03$ 后，本路线需要同一个有许可的 $q$ 及载体达到原整像 $\delta_{\rm hold}\ge .05D$。定理 10.3 的 $q_0,C_s$ 及 R520 式 (12) 的材料位移下界仍未给出此数。Ghomi–Qiu–Raffaelli–Zhang 定理 1.1 以不交支撑上的正负号给同度量的不可数个正亏格嵌入；该文 §1 明确留下连续族问题。[R520](../visible-flex-new-mechanism/results/R520-arbitrarily-thick-exact-flexes-from-scaled-annular-reference-data.md) · [Boyang Hu, *Smooth isometric bending of a closed sphere*, 2026](https://hexagonmath.org/pdf/2611.00534v1) · [Ghomi, Qiu, Raffaelli, Zhang, *Nonrigidity of smooth tight surfaces*, 2026](https://arxiv.org/html/2611.17269v1)
 
-**同仓相邻课题。** larger-amplitude 的 R1673/1674 已定四扇区切口的整匹配限制及单位径导穿越；new-mechanism 的两个变倾真盖已有独立几何界，实际整座和共同度量仍待实现。visible-flexible-closed-surface 的 R9036 数值交付和 held-10pct 的 R300 分别按自己的精度与材料口径达标，后者有归一化材料位移 $>.10060$，仍无本题所要求的精确整像幅度。当前主线优先交付两真实外法向行，以 R520 的单个有限振幅条件作独立备线。[较大振幅](../visible-flex-larger-amplitude/log.md) · [新机制](../visible-flex-new-mechanism/log.md) · [闭面数值族](../visible-flexible-closed-surface/log.md) · [10% 材料握持](../visible-flex-held-10pct/log.md)
+**紧双频 R940 提供一个可直接检查的物理距离。** 取[紧双频真闭族](../visible-flex-new-mechanism/results/R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md)的圆口半径 $R=1.425$。其固定外圈直径 $2R$、全时 reach $>.1D$、半周相位全欧氏不全等均已成立。改用双平面载体，在同一真盘上保留向上法向、经线超额 $A\le .025R$ 和最大绝对主曲率 $\kappa R\le7.6$。实际紧参考已可选 $A<.023R,\ \kappa R<4$，小真分支有严格裕量。选有非零第三谐正常速度的材料点 $x$ 后，方程 $X_{\pi,q}(x)-X_{0,q}(y)=v N_{0,q}(y)$ 在 $v=0$ 对 $(q,y)$ 正则。现在的单一有限断言是达到 $|v|=.122R$ 而上述两界仍成立；此时真全管 $\rho=.13R$，$D<2.431R$，$|v|$ 正是到初始整像的最近距离。长截参考上已证的内平盘二次倾转不用于这项紧模型断言。[紧模型的真实正常距离](results/R634-one-prescribed-normal-distance-on-the-compact-thick-r940-bending.md) · [Hu 单二模的直接整像检验](results/R634-a-finite-whole-image-test-on-the-directly-mounted-hu-disk.md)
+
+**同仓相邻课题。** larger-amplitude 的 R1678 已在同一厚四频电影给出材料幅 .664、初径 <3.28、reach .329，仍有四个角阶的全度量误差。R1680 的两共同控制完成任意有限阶，实振幅 .332 时所测误差仍大于 .28。R1681/1682 处理整程共形矩与 Willmore 端像分离，完整同度量未得。new-mechanism 的两个变倾真盖已有独立几何界，实际整座和共同度量仍待实现。visible-flexible-closed-surface 的 R9036 数值交付和 held-10pct 的 R300 分别按自己的精度与材料口径达标，后者有归一化材料位移 $>.10060$，仍无本题所要求的精确整像幅度。当前主线优先交付两真实外法向行，独立闭族按紧 R940 的实际正常距离或 Hu–R520 的有限整像条件计。[较大振幅](../visible-flex-larger-amplitude/log.md) · [新机制](../visible-flex-new-mechanism/log.md) · [闭面数值族](../visible-flexible-closed-surface/log.md) · [10% 材料握持](../visible-flex-held-10pct/log.md)
 
 ## 低端口怎样接完整余阵
 
