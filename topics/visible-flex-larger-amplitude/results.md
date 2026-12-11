@@ -317,3 +317,5 @@
 - [R2301](results/R2301-direct-continuous-time-selection-of-twelve-physical-directions.md) On 1,734 common audit phases, continuous direct time selection of twelve physical directions reaches 1.474880 ppb while retaining the R2297 full-time tube.
 
 - [R2182](results/R2182-eliminating-all-time-sections-against-a-common-gram-field.md) The initial position can use the same complete radial space as each moving position by a shared positive Gram solve. Six designs measured against their actual initial forms range from .670315 to 1.216965 ppb.
+
+- [R2092](results/R2092-optimizing-signed-annulus-capacity-on-the-two-exact-repaired-cap-rims.md) finds two material fields whose independent signed load/capacity ratios are 1.87790 and 1.78228 for the R2052 caps and R2016 incoming data. Both stay above 1.74 after the sampled conormal allowance. This is numerical evidence against this particular bounded-curvature connector.

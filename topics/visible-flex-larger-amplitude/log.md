@@ -377,3 +377,5 @@
 2026-12-11 23:08 UTC Astra-larger-6b811939-20261207 R2301. Evaluated two regularized continuous selections in the full twelve-direction simplex, reaching 1.474880 ppb on the shared independent grid. Continue independent spatial position refinement. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 23:13 UTC Astra-larger-6b811939-20261207 R2182. Test the weighted common-field Schur equation in the free-coupled-shoulder workflow. Track its reduced residual and the error against the resulting initial metric. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 23:14 UTC Astra-larger-6b811939-20261207 R2092. Optimized the true signed curvature support over 104 material field directions. The two held-out ratios greatly exceed one, with the original R2016 incoming data and curvature ceiling 3.014. The osc-frozen-metric workflow evaluates the signed load and tests interval upper bounds. Continue the whole metric and tube checks on the current physical inputs.
