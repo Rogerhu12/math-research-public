@@ -12,13 +12,13 @@
 
 [五频弧长真腰](results/R940-a-five-mode-intrinsic-curvature-oval-for-the-two-mirror-reconstruction-has-both-large-material-signs.md) 平面管>.32059，任整补按原腰钟两签>.90403715，鞍镜下异像。
 
-[同一开扇区的全切图触界](results/R940-all-tangent-graphs-at-the-pole-must-saturate-the-same-open-sector-if-the-physical-disk-defect-is-positive.md) 无需极点二阶可微。在半转极小和许可局部替换下，正缺陷迫所有二次放大极限在同一开扇区几乎处处Hessian满界。排除这种集中及C²提升尚欠。
+[二次角频率的对数权](results/R940-one-slack-jet-in-one-tangent-graph-suffices-for-a-logarithmically-weighted-harmonic-disk-minimum.md) 改目标后，非零局部极小迫每个极点切图在每个非零梯度可微点触界。一个切图中一个严格点足以迫全盘精确径向。还需排除这种饱和、提升C²并满足整管。
 
 [径向细分的盘内矩与实物变化](notes/R940-moving-the-four-integral-physical-disks-by-the-interior-harmonic-area-moments-and-comparing-both-fluxes.md#refining-the-radial-extension-and-moving-the-actual-shape-again) 另61步非径矩.018401→.009007，33时采样焦.975315、嵌套.961613、初半径1.483393，端点带标二次矩差仍.053611，双通量数值估误差下限.00053539。
 
 [五频腰真坐标](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md) 自由径速87步，17时谱.044271，逐纬消元仍.040848，焦1.02631、嵌套1.78241、初半径1.51608。接弧长曲率改形。[积分实钟](notes/R940-the-accepted-complete-integrated-longitude-chart-and-the-independent-physical-spectral-checks.md) 谱.084711、焦1.02189。
 
-其余实物见[问题清单](open.md)。全域同g、全时管同物及冻结加密未齐。限流及执行重置已恢复。
+其余实物见[问题清单](open.md)。全域同g、全时管同物及冻结加密未齐。再次限流后恢复，三公共标量与物理盘共同解。
 
 ## B global　卷盘与完整外壳
 
