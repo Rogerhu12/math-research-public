@@ -17,11 +17,11 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=e90351e333bd46bf00255cbb50d912ce299a7ac1
+          baseline=a1eced239788f7c9e39de611999a421e601f4d7a
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
-          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:README.md)" = 1fff1350e3f34c921da767202ecfc0d36fcd8776
           test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
           test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
           echo "READ_HEAD $(git rev-parse origin/main)"
@@ -29,11 +29,98 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Enclose all centre slabs and the full extension on both arms at width 1.47
+      - name: Complete the unverified inclination tail and test both moving polar caps
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
+          cat > signed_cap.py <<'CAP_SOURCE'
+          """Integrate the signed primary clock and a moving product cap on both transverse arms."""
+          from numpy import sin,cos,sqrt,arcsin,arccos,maximum,minimum,where
+          import numpy as np, json
+          Q=.882;d=6.73;w=.114;aa=1.835;L=7.4076;U0=.08
+          node,weight=np.polynomial.legendre.leggauss(40)
+          def cap(lam,a,R):
+              alpha=arcsin(lam*sin(a))
+              X=U0+R*a*.5*(weight@sqrt(1-(sin((node[:,None]+1)*a*.5)*lam)**2))
+              Z=lam*R*(1-cos(a))
+              return X,Z,alpha
+          def shot(q,params):
+              lc,R,a,m,f0,f1,L=params
+              global U0
+              U0=m
+              h=sqrt(1-q*q);u=.5*arccos(-q*q)/sqrt(1+q*q);U=d/2-u
+              C=h*(w+q*u);Cs=h*(w-q*u);A=U+q*C/h;B=U-q*C/h;Y=U-q*Cs/h
+              P=arccos(q);psi=np.pi-P
+              I=U0+a*R;lam=lc+(1-lc)*(q/Q)**2;mu=lc**2/lam
+              f=f0+(f1-f0)*(q/Q)**2
+              X,D,al=cap(lam,a,R);Y1,D1,et=cap(mu,a,R)
+              b=L-I-f-psi+al;m1=X+f*cos(al)-sin(al)
+              beta=arccos((A-m1)/b);ell=1/np.tan(beta)
+              Hx=C+b*sin(beta);H=Hx+D+cos(al)-1+f*sin(al)
+              def detail(delay,r):
+                  Z=Y-q*delay;W=Cs+h*delay
+                  M=Z+2*(h-sin(r));V=W+2*(q-cos(r));T=L-delay-I+P+et-2*r
+                  E=T*cos(et)+Y1-sin(et)-M;J=H-(D1+cos(et)-1+V+T*sin(et))
+                  return Z,W,M,V,T,E,J,E/np.tan((r+et)/2)-J
+              Delta=detail(0,P)[-1]
+              y=aa*np.clip(1+Delta/(-Delta[0]),0,1)
+              lo=P.copy();hi=0*P+2.68
+              for i in range(52):
+                  r=(lo+hi)/2
+                  *_,res=detail(y,r)
+                  lo=where(res>0,r,lo);hi=where(res>0,hi,r)
+              r=where(Delta<=0,P,(lo+hi)/2)
+              Z,W,M,V,T,E,J,res=detail(y,r)
+              j=2*np.arctan2(E,J)-et
+              e=E/(cos(et)-cos(j));t=T-e
+              n=Y1+t*cos(et)-sin(et);Hy=V+e*sin(j)
+              xV=A-ell*(V-C);xW=A-ell*(W-C)
+              first=psi-beta
+              early=aa-first
+              late=L-I-j+et-t-3.795
+              score=np.hypot(A+sin(beta)-Y-h+q*first,abs(C+cos(beta))-abs(Cs+q+h*first))
+              dy=aa-y-maximum(P-j,0)
+              div=2*(1+q)
+              reach=(1+(ell*sin(r))**2)**3-1-ell**2
+              def pen(x,g,c):
+                  v=R/g-1
+                  z=maximum(x-m,0.);s=np.tan(c)
+                  k=minimum(z/maximum(1e-12,sqrt(maximum(v*v-z*z,0))),s)
+                  return z*k-v*(np.hypot(1,k)-1)
+              cut=H-V-pen(xV,lam,al)-pen(maximum(M,Z),mu,et)
+              cut2=H-W-pen(xW,lam,al)-pen(Z,mu,et)
+              cut3=H-C-pen(A,lam,al)-pen(B,mu,et)
+              spread=B-maximum(q/h,1/np.tan(j))*maximum(aa-first,0)*sin(beta)
+              wide=minimum(B+2*q*w,A-ell*maximum(0,Cs+h*aa-C))
+              tests=dict(cap=R*(1-lc*lc*sin(a)**2)+q*0-1,cone=reach,order=beta-al,ey=j-et,
+                  tall=H-V,contact=cut,contact2=cut2,contact3=cut3,G=E,J=J,e=e,t=t,
+                  early=early,late1=L-I-f-beta+al-3.795,late2=late,rev=3.795-aa-r+P,
+                  drift=where(Delta< -1e-7,dy/maximum(-Delta,1e-7),100.),
+                  first=spread-1.47,second=wide-1.47,
+                  wedge=where(q>0,(W-C)/maximum(q,1e-6),100.),throat=Z+2*(h-1),pole=n,guard=aa-J*0-(P-j))
+              rows=[(A,B,C),(xW,Z,W),(xV,M,V),(m1+maximum(Hx-Hy,0)*ell,n,Hy),(m1,n,H)]
+              Dmax=0.
+              for x,y1,z in rows:
+                  for x2,y2,z2 in rows:
+                      Dmax=max(Dmax,np.sqrt((x[-1]+x2[-1])**2+(y1[-1]+y2[-1])**2+(z[-1]-z2[-1])**2),
+                          np.sqrt((x[-1]+y2[-1])**2+(y1[-1]+x2[-1])**2+(z[-1]+z2[-1])**2))
+              stats={k:[float(v.min()),float(q[v.argmin()])] for k,v in tests.items()}
+              info=dict(al=al,et=et,beta=beta,Hx=Hx,Hy=Hy,First=first,z=y,M=M,V=V,W=W,pole1=m1,hh=H,E=E,t=t,n=n,e=e,r=r,xV=xV,j=j,Delta=Delta)
+              return dict(params=params,diam=Dmax+2,score=float(score[-1]),tests=stats,
+                 info=[{k:float(v[i]) for k,v in info.items()} for i in [0,len(q)//2,-1]])
+          if __name__=='__main__':
+              out=[]
+              for i,p in enumerate([(.09,1.01,.55,.08,.03,.005,7.4076),(.06,1.004,.58,.08,.03,.006,7.4076),
+                   (.11,1.01,.53,.08,.03,.005,7.4076),(.10,1.01,.75,.07,.01,.006,7.4076),
+                   (.06,1.006,.73,.082,.015,.003,7.4076),(.04,1.004,.80,.083,.011,.003,7.4076),
+                   (.04,1.002,.71,.085,.01,.003,7.4076),(.03,1.001,.79,.087,.012,.002,7.4076)]):
+                  r=shot(np.linspace(0,Q,18001),p)
+                  print('CAP',i,r['diam'],r['score'],r['tests'],flush=True)
+                  if not i: print('DETAIL',r['info'],flush=True)
+                  out.append(r)
+              with open('signed_cap.json','w') as f:json.dump(out,f,allow_nan=False)
+          CAP_SOURCE
           cat > verify.py <<'VERIFY_SOURCE'
           #!/usr/bin/env python3
           # Outward enclosures in units of 10^(-13), using only integer arithmetic.
@@ -201,12 +288,33 @@ jobs:
           assert not bad
           with open('stagger_verified.json','w') as fp:json.dump(dict(boxes=out,end={k:enc(v) for k,v in end.items()},lower=small),fp)
           VERIFY_SOURCE
-          python -u verify.py
-          sha256sum verify.py stagger_verified.json
+          cat > tail.py <<'TAIL_SOURCE'
+          """Complete the unverified closed interval beginning with the first failed box."""
+          from pathlib import Path
+          code=Path('verify.py').read_text()
+          i=code.index('            if W.mid()')
+          j=code.index('        z=round(v*D)',i)
+          code=code[:i]+'''            Gv=L.mid()-a.mid()+P.mid()-2*v-Z.mid()-2*(h.mid()-sin(v))
+                      if Gv>0 and W.mid()+2*(q.mid()-cos(v))+Gv*sin(v)/(1-cos(v))>H.mid():l=v
+                      else:z=v
+          '''+code[j:]
+          code=code.replace('for i in range(882):sub(i*(D//1000),(i+1)*(D//1000))','sub(8819453125000,8820000000000)')
+          code=code.replace('if j-i<=1000000:', 'if j-i<=1000:')
+          assert 'range(882)' not in code
+          exec(compile(code,'tail of verify.py','exec'))
+          TAIL_SOURCE
+          python -m pip install --disable-pip-version-check numpy==2.2.6
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python -u signed_cap.py
+          python -u tail.py
+          sha256sum signed_cap.py verify.py tail.py signed_cap.json stagger_verified.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-149
+          name: spatial-meridians-150
           path: |
+            ${{ runner.temp }}/signed_cap.py
             ${{ runner.temp }}/verify.py
+            ${{ runner.temp }}/tail.py
+            ${{ runner.temp }}/signed_cap.json
             ${{ runner.temp }}/stagger_verified.json
