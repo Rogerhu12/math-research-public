@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-the-last-coefficient-test-for-the-iterated-additive-descent",
+  "summary": "三种非循环横跳统一在第二层计算归一不变导数。Weil 特征给出 D^p=D₀^(p−1)D，正阶导数除以配对系数后按 p−1 周期化。商积坐标在三个跳跃都有足够精度，普通下降阶乘消失后的下一项由 Hasse 首项检出。",
+  "gap": "单枝系数的阶数和矩已确定，向任意高度递推仍须保留相邻两行间的消去和统一精度。",
+  "more": "按最高 p 进位逐级移除轴差分，计算剩余的低层核和全部同时局部条件。",
+  "msg": "compute the terminal invariant derivatives for the iterated additive descent at all three jumps"
+ }
+]
