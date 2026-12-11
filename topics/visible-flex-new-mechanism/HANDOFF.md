@@ -30,7 +30,7 @@
 
 ## B global　完整闭球的材料与补面
 
-[第276站起的42段双积分真闭球](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-exact-two-integral-continuation-has-a-complete-normal-tube-at-the-actual-required-radius)：同一闭族D₀<8.07614，全时精确保面积、总均曲率，reach≥.80762、双号材幅>2.42380>.30011D₀、去标>.1536。[任意重标误>.0037](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#every-unmarked-registration-of-the-complete-two-integral-sphere-has-error-greater-than-00037)，保原两标误>.0820180；仿射s,d旧物另>.08290313。新513个正球面图经双向有限短路筛仅得四标有向幅>1.64176/1.64395；共同g及固定参数精化仍欠。
+[第276站起的42段双积分真闭球](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-exact-two-integral-continuation-has-a-complete-normal-tube-at-the-actual-required-radius)：同一闭族D₀<8.07614，全时精确保面积、总均曲率，reach≥.80762、双号材幅>2.42380>.30011D₀、去标>.1536。[任意重标误>.0037](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#every-unmarked-registration-of-the-complete-two-integral-sphere-has-error-greater-than-00037)，保原两标误>.0820180；仿射s,d旧物另>.08290313。[32步改形球](results/R940-the-material-isotopy-and-the-two-signed-displacements-persist-after-a-true-change-of-the-two-integral-sphere.md)全材同伦Jac分子>.16637、严双号>2.42862135/3.08660930、像差>.27071。末管余4265角胞，独网对数谱.86840；需绕开旧42步两端造新全时共同g。
 
 [原六次球和595段另一实物](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md)：192步三积分球全时reach≥.815286、双宏>2.46644，保原两标的共同误>.30740016；两端标与末像同时改≤.10569946仍排1ppm。595段双积分球独立全管≥.82483、D₀<8.245363、双签>2.47652/3.31783、像差>.14930。
 
