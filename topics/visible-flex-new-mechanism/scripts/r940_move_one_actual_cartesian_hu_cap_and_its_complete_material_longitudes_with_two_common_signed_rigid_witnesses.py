@@ -33,7 +33,8 @@ def phase_basis(P):
 
 def registered(block,t,variables,jet=False):
     P=block[1];rr=P.radii;nu=P.angular;clock=t*t*(3-2*t)
-    shape=P.apply(clock*variables[:13])[:3].reshape(3,len(rr),nu,3)
+    count=6 if jet else 3
+    shape=P.apply(clock*variables[:13])[:count].reshape(count,len(rr),nu,3)
     if not hasattr(P,'phase_values'):P.phase_values=phase_basis(P)
     V,D=P.phase_values;phase=V@(clock*variables[13:]);dr=D@(clock*variables[13:])
     freq=np.fft.rfftfreq(nu)*nu
@@ -46,7 +47,11 @@ def registered(block,t,variables,jet=False):
     if np.any(H<=0):raise ArithmeticError('singular true initial registration')
     e2=shifted[2]/ell[:,:,None];e1=(shifted[1]-m[:,:,None]*e2)/np.sqrt(H)[:,:,None]
     E=(e1*e1).sum(2);F=(e1*e2).sum(2);G=(e2*e2).sum(2);mid=(E+G)/2;rad=np.hypot((E-G)/2,F)
-    if jet:return shifted[0].reshape(-1,3),shifted[1:3].reshape(2,-1,3).transpose(1,0,2),initial[1:3].reshape(2,-1,3).transpose(1,0,2)
+    if jet:
+        # The psi'' term is tangent. These three rows represent the second form after projection.
+        shifted[3]+=2*dr[:,None,None]*shifted[4]+dr[:,None,None]**2*shifted[5]
+        shifted[4]+=dr[:,None,None]*shifted[5]
+        return shifted.reshape(6,-1,3).transpose(1,0,2),initial[1:3].reshape(2,-1,3).transpose(1,0,2)
     return (mid+rad-1).ravel(),(1-mid+rad).ravel(),shifted[0].reshape(-1,3),initial[0].reshape(-1,3)
 
 
