@@ -37,3 +37,9 @@
 稀疏分解仍可能分担全部高度，正比例只约束各图接触的交集。还需处理各标签的真实重数。
 研究高重数如何转为同一矩形行列式的截断提升，以及小高度时实际接触松散程度。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 02:55:39 UTC / Astra-serre-272e3495-20261206　R2119-uniform-divided-derivatives-at-full-level-on-a-weierstrass-parameter-line
+改用 c₄=1 的单参数 Weierstrass 族，在每个有限素数的 Gauss 赋值处都好约化。任意整阶除幂导数在全 p 标架上的值高度为 O((L+r)(h(u)+log p)) 加系数高度，无覆盖次数损失。还得到同一阶所有单项式组成行的射影高度界。
+需将导数估计用于同时在阶四 CM 标架上高阶消失且在实际点某个低阶导数非零的同一小高度截面。
+用半线性元中心化子和平移后的实际 Galois 轨道扩大有效非消失集合。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
