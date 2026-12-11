@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：c165b7f02b1c6d36bb2d3a0236e8ee6312726ecd。
+最近读过 README 的提交：08df400f5905ba27b3ec3472f2f3a2b6a7bf8c34。
 
 ## 近期已证明
+
+- [**R2119-a-single-invariant-row-saves-two-powers-per-depth-and-is-optimal-among-mixed-intermediate-fields**](results/R2119-a-single-invariant-row-saves-two-powers-per-depth-and-is-optimal-among-mixed-intermediate-fields.md) 已证明。目标扭点改取一条原始不变行，深度 n 仅需 (p²−1)p^{2n−2} 次，保留每个原标记方向的一条循环因子。任意混合中间域中，经范数拉回仍满且来自该标记商时，最大因子数具有匹配的三次根上界。
 
 - [**R2119-many-distinct-large-primes-from-the-degree-six-five-isogeny-polynomial-at-the-two-shallow-depths**](results/R2119-many-distinct-large-primes-from-the-degree-six-five-isogeny-polynomial-at-the-two-shallow-depths.md) 已证明。整 B2 的五处深度一、二时，五同源六次多项式在每段长度取整 p²/16 的指定参数区间强制出现 Ω(p²) 个不同大素因子，均大于 p²/16，惰性时大于 p²/4。根的素数下界对所有深度成立。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-realizing-full-traces-of-alternating-differences-in-the-wild-projective-tower**](results/R2119-realizing-full-traces-of-alternating-differences-in-the-wild-projective-tower.md) 已证明。在主同余塔上把两个接收层的实际二次提升配对之差延拓到不加 p 处条件的加性空间，证明与限制及核转移相容。在任一指定层，通过交换子同时实现任意交替型的全群迹。
 
-- [**R2119-inertia-residue-degree-and-the-change-of-elementary-divisors-at-an-anomalous-ordinary-target**](results/R2119-inertia-residue-degree-and-the-change-of-elementary-divisors-at-an-anomalous-ordinary-target.md) 已证明。普通异常剩余 a_p(A)=±1 时，全部原始标记除点扩张的分歧次数与其他情形相同，剩余次数恰为 p。用上三角核深度 c 决定循环因子，在 0<c<n 时一条 n 阶指数分成 n−1 与 1。
-
 ## 当前缺口和工作文件
 
-这些大素数可仅整除辅助多项式值，不能直接计入原导子。
+最优性只在指定来源及拉回仍满条件下成立。仍须控制其他来源或直接处理原点。
 
-须把同一原参数的多项式值与原始支撑联立。
+首层全部约化型共用 p²(p²−1) 次预选域，可进一步比较判别式。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
