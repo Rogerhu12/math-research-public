@@ -46,3 +46,28 @@ For arbitrary smooth zero-mean support basis functions \(f_i\), replace the diag
  C_{ij}=\int_{S^2}\left(\tfrac12\nabla f_i\cdot\nabla f_j-f_i f_j\right)d\sigma .
 \]
 It is positive definite on any such finite span containing no nonzero restriction of a linear ambient function. This follows from the round spherical spectrum: only degree one has zero cost on the mean-zero subspace. Changing basis to whiten \(C\) gives exactly the area sphere above. For a physical seam whose normals lie on the equator, a zero-mean span of \(f_i(n)=n_z^4 g_i(n)\) has its support vectors \(f_iN+\nabla f_i\) and their first two spherical derivatives zero there. Every material position and both spatial derivatives along that seam therefore agree with the original ones. Mirror symmetries can be imposed on the basis. For a centrally symmetric original world the odd coefficients \(b_j\) vanish, so the mean-zero odd area level contains only zero. A mirror-invariant even subspace can have nonzero \(b\); the full width identity above requires oddness.
+
+## Two endpoint displacement witnesses survive a finite-dimensional physical change
+
+Fix the material registration and finitely many marks. Write \(x_i,y_i\in\mathbb R^3\) for their initial and final positions. For the time being fix the initial endpoint. Choose a nonnegative weight vector \(w\) of sum one. Subtract the respective \(w\)-means to obtain \(a_i=x_i-\bar x,\ b_i=y_i-\bar y\). If the change of the final marked positions is linear in coefficients \(h\), write \(d_i=D_i h-\sum_j w_jD_jh\) for the centered change. Impose the ten linear scalar constraints
+\[
+ \sum_i w_i a_i d_i^T=0,\qquad
+ \sum_i w_i b_i\cdot d_i=0 .
+\]
+For every \(R\in O(3)\), including all optimal rotations in the case of ties, exact minimization over the translation gives
+\[
+\begin{split}
+ \min_p\sum_iw_i|y_i+D_i h-Rx_i-p|^2
+ &=\sum_i w_i|b_i-Ra_i+d_i|^2\\
+ &=\min_p\sum_iw_i|y_i-Rx_i-p|^2+\sum_iw_i|d_i|^2 .
+\end{split}
+\]
+The first constraint kills the cross term for every \(R\), and the second kills the remaining cross term. The same identity holds after minimizing over either connected component of \(O(3)\). Since a maximum dominates a weighted root mean square, an existing weighted displacement lower bound survives. Different positive weights may be used for the two determinant signs. Together they give at most twenty homogeneous rows. The proof allows weights of zero, repeated marks and rank-deficient cross covariance.
+
+For the support deformation above, \(D_i h=h(N_i)N_i+\nabla h(N_i)\) is linear at each fixed final point. In the whitened area coordinates \(z\), let \(P\) be the orthogonal projection onto the joint nullspace of these rows. The restricted area level has equation \(2(Pc)\cdot z=|z|^2\). If \(Pc\ne0\), one may rotate \(Pc\) within this nullspace and use \(z=Pc-O(Pc)\). If \(Pc=0\), only \(z=0\) survives the area condition. Orders \(3,5,7\) supply \(7+11+15=33\) independent odd harmonics, hence leave at least thirteen linear dimensions before the area condition. Nonzero motion on the restricted area sphere also needs \(Pc\ne0\). One can use the same projector throughout the time interval, with the rotation equal to the identity at the initial time. Strict embedding, outward orientation, tube bounds and the complete metric error for the changed time interval require their own verification. Oddness preserves each diameter under the embedding hypothesis above, including a strict difference of diameters used as an unmarked witness.
+
+### A physical test before imposing the endpoint rows
+
+Starting from the six accepted degree-five and degree-six material updates, twenty reciprocal-profile coefficients and ninety odd normal-support controls were varied about the recomputed physical section. Seven accepted steps reduced the working maximum absolute log strain from \(0.25390169\) to \(0.25023018\). On the independent 65-clock mesh the same fixed comparison tensor gave \(0.25864015\) at the parent and \(0.26852352\) at the new endpoint of the search. The independent price increased. The final sampled initial diameter was \(7.10963439\), and the two weighted displacements were \(2.13405525,\ 2.61280785\). An independent centered difference through a nonzero support field checked both angular world derivatives to \(7.86\,10^{-9}\). At five physical clocks the high-order quadrature of the actual changed surface and its own underlying section differed in area by at most \(4.42\,10^{-8}\) and in total mean curvature by at most \(4.62\,10^{-13}\). These last numbers measure quadrature of the exact smooth formulas. The run used five time profiles and unprotected endpoints. Independent clock and angular extrema must participate in the next physical descent.
+
+The returned coefficients and trial history are in `actual-reciprocal-sphere-with-an-area-level-gauss-support.npz`, artifact 16584102650 of run 48900968139, ZIP SHA-256 `9915a8178883208c9534c931a269491c5fea291b85a559636c62ce58e72b3979`. The source is [the reciprocal and odd-support physical solver](../scripts/r940_move_the_physical_sixth_degree_sphere_on_an_exact_gauss_support_area_level_and_reprice_the_entire_material_metric.py).
