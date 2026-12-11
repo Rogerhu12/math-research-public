@@ -1,4 +1,4 @@
-"""Half-turn Cartesian disks with a common material tensor, free interior reflection parity and turning pole eigendirections."""
+"""Four-contact check and free three-entry comparison over a physical closed surface."""
 import numpy as np
 from scipy.interpolate import BSpline,CubicSpline
 from scipy import sparse as sp
@@ -211,6 +211,10 @@ class Surface:
         if jac:self.tail=np.stack([self.pole[:,0],d*self.pole[:,1]+h*rotated,
             2*d*(self.mixed*p-self.pole[:,2]*q)],axis=-1)
         return z
+def marks(cfg,off):
+    v=np.array(cfg["knots"])
+    return (v[:-1,None]+np.outer(np.diff(v),off)).ravel()
+
 def pairbound(A,B):
     u,v,w=np.moveaxis(A+B,-1,0)
     l,m,n=np.moveaxis(A-B,-1,0)
