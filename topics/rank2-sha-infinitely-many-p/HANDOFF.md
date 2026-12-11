@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：7e0d86b647be8ade14ebf6f6579758ad80b0b0cd
+最近读过的提交：dc1bfad80d626e9b815b4733f83b7a4d781a295c
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -21,10 +21,6 @@
 
 ## 新增数学结论
 
-### R2090：The entire ordinary denominator sequence and its analytic factorial blocks
-
-同一复系数趋零的有理级数及倒数在强射线每个有限通常主部处，首分母位置 $N=p^{2+t_p}$ 后，每个长 $N$ 的块经 $m!/\lambda^m$ 归一都在 $m$ 上超收敛，整块模 $p$ 重复原块。前缀公分母的该处指数恰为 $m+v_p(m!)$。强射线新增分母素数个数的生成函数有单位圆自然边界当且仅当此射线上有无穷多处有限。[完整证明](results/R2090-the-entire-ordinary-denominator-sequence-and-its-analytic-factorial-blocks.md)。
-
 ### R2091：The first ordinary logarithmic coefficient and nonvanishing after every finite difference
 
 首壳 $721$ 的 $(a,b)=(12,23+4\sqrt{-3})$ 或 $(4\sqrt{-3},25+4\sqrt{-3})$ 必有非零权，故所有大射线素的 $H_p$ 在 721 首次非零。对任意 $p,k$，每个 $U_p^k(U_p^2-1)H_p$ 都有无穷多个有理线性无关系数，可全选在极限形式的零系数上。经典调和幂的同一有限运算也最终在 721 非零。[完整证明](results/R2091-the-first-ordinary-logarithmic-coefficient-and-nonvanishing-after-every-finite-difference.md)。
@@ -44,3 +40,7 @@
 ### R2095：The nonzero ordinary first derivative of the oriented elliptic unit of two rank-two curves
 
 两条实际秩二曲线的原质量比经物理对数后按旧标记得到普通有界测度。以固定除法函数的精确范数标定，求得其平凡驯部的底层首导严格为 $-\ell_V(-32\sqrt{-3}/27)\log_{\mathfrak p} V\ne0$，逐层保持原 sigma 单位的定向。[完整证明](results/R2095-the-nonzero-ordinary-first-derivative-of-the-oriented-elliptic-unit-of-two-rank-two-curves.md)。
+
+### R2096：Descent of the full marked ordinary towers to the coefficient-225 and coefficient-5625 Tate lines over a fixed cyclotomic field
+
+在固定旧圆分域，把原准规范点的整条普通塔分别下降至 E225 与真参考 E5625 的伴随 Tate 线。两臂 Weyl 位移、辅助双曲格精确交叠 1/q 与有向几何迹决定标尺；十五个奇角均保留完整局部商，参考中心有零时相消后仍提取原一导。[完整证明](results/R2096-descent-of-the-full-marked-ordinary-towers-to-the-coefficient-225-and-coefficient-5625-tate-lines-over-a-fixed-cyclotomic-field.md)。
