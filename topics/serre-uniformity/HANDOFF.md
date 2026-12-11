@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：ce2ad4a9fe0032657734f7591815001a6b6f64da。
+最近读过 README 的提交：285e32510ff0c2b2027229dcb57a550c4fb9b00a。
 
 ## 近期已证明
+
+- [**R2119-a-uniform-external-rank-cost-on-every-terminal-plane-containing-the-axis**](results/R2119-a-uniform-external-rank-cost-on-every-terminal-plane-containing-the-axis.md) 已证明。对 m≥4 以及末层每一个包含非分裂轴的二维子群 P，给出共同的相对 Sha 商。在每一 P 上，除去旧标记后 P 非固定的新秩除以 p−1 加该商的维数至少为每个兄弟型复制 (j+O(1))p^(m−3)。
 
 - [**R2119-coupling-both-supports-by-the-same-choices-of-cubic-roots**](results/R2119-coupling-both-supports-by-the-same-choices-of-cubic-roots.md) 已证明。奇纯三次单位线的正反两套方程须用同一批立方根。反向分裂素数处 p 非立方时相应变量由正向特征唯一决定，正向惰性缺陷则强迫反向元素为局部立方。证明在中心辨别两种变参数带来的不同平移。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-exact-multiplicative-descent-throughout-the-noncyclic-tower**](results/R2119-exact-multiplicative-descent-throughout-the-noncyclic-tower.md) 已证明。非循环第二层的任意 m≥2 上，给出全部局部有限的乘法投影及精确维数。末两行矩支撑由加法表平移两位计算。导数次数模 p−1 为一时需保留对数导数的 p 次幂项。
 
-- [**R2119-a-product-bound-for-the-depth-of-all-true-poles-on-a-common-standard-line**](results/R2119-a-product-bound-for-the-depth-of-all-true-poles-on-a-common-standard-line.md) 已证明。标准重数一时，全体真极阶数的对数总和满足关于参考点的典范高度、支撑及分裂型的乘积上界。用 q+1−T_q 把乘法标签的参考点送入形式群，避免对超越对数比直接使用乘积公式。
-
 ## 当前缺口和工作文件
 
-联合方程仍可能有解，尚须分析此线性系统在变化支撑上必须达到的秩与互反对称性。
+各平面上分别的秩不能直接相加，同一不可约分量可在许多平面上非平凡。
 
-以局部三次 Hilbert 配对确定反向矩阵的对称部分，研究核与实际支撑向量的关系。
+用末层字符与更高层正规子群的共轭轨道控制这些下界的同时实现。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
