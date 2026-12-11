@@ -53,5 +53,6 @@
   "center_power": 32,
   "center_count": 62,
   "center_delta": 5e-15,
-  "center_weight": 1.6
+  "center_weight": 1.6,
+  "input_restoration": "fixed-four-archives"
 }
