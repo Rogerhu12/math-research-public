@@ -5,28 +5,42 @@
   "start_K": -0.25,
   "pole_curvature": 1.4904758947841807,
   "length": 2.285732426255858,
-  "R": 0.299,
+  "R": 0.3045,
   "knots": [
     0,
     0.008,
     0.019,
+    0.029,
     0.041,
     0.054727,
+    0.063,
     0.078,
+    0.095,
     0.121,
+    0.13492,
+    0.149,
     0.175,
+    0.206,
     0.242,
     0.254166,
+    0.271,
     0.319,
     0.331482,
+    0.366,
     0.398,
+    0.437,
     0.479,
+    0.505,
     0.565,
+    0.594,
     0.652,
+    0.691,
     0.743,
     0.83,
+    0.873,
     0.896,
     0.948,
+    0.962,
     0.98,
     1
   ],
@@ -55,62 +69,47 @@
   ],
   "schedule": [
     {
-      "steps": 36,
-      "angles": 49,
+      "steps": 32,
+      "angles": 101,
       "off": [
-        0.09,
-        0.438,
-        0.822
+        0.047,
+        0.326,
+        0.613,
+        0.909
       ],
       "shift": 0.257,
-      "spec": 2.2,
-      "threshold": 0.0017,
+      "spec": 1.95,
+      "threshold": 0.0000018,
       "hinge": 0.005,
-      "price": 23,
-      "orient": 2.1,
-      "mu": 0.0017,
+      "price": 26,
+      "orient": 2.8,
+      "mu": 6e-10,
       "bend": 3.5,
-      "focus": 0.952,
-      "times": [
-        0,
-        0.5,
-        1
-      ],
-      "half": 2,
-      "slice_weight": 8,
-      "lean": 0.21,
-      "lean_weight": 0.8
+      "focus": 0.974
     },
     {
-      "steps": 32,
-      "angles": 56,
+      "steps": 61,
+      "angles": 131,
       "off": [
-        0.03,
+        0.012,
+        0.147,
         0.31,
-        0.61,
-        0.893
+        0.59,
+        0.763,
+        0.948
       ],
-      "shift": 0.257,
-      "spec": 2.2,
-      "threshold": 0.0017,
-      "hinge": 0.005,
-      "price": 23,
-      "orient": 2.1,
-      "mu": 0.00045,
-      "bend": 3.5,
-      "focus": 0.952,
-      "times": [
-        0,
-        0.5,
-        1
-      ],
-      "half": 4,
-      "slice_weight": 8,
-      "lean": 0.19,
-      "lean_weight": 0.63
+      "shift": 0.724,
+      "spec": 2.7,
+      "threshold": 4.5e-7,
+      "hinge": 0.003,
+      "price": 30,
+      "orient": 3,
+      "mu": 3.1e-11,
+      "bend": 4.2,
+      "focus": 0.974
     }
   ],
-  "continuation": "Replace the fixed central quarter-turn by simultaneous diagonal reflection of the material disk and ambient axes. On the inherited positive half activate both sine and cosine turning coefficients and a non-umbilic central pole. Test true poses before and after insertion.",
+  "continuation": "A direct affine connection of both actual bodies in the high-frequency third pair. Require additional reach .3045 to pay for the forthcoming physical area correction. Prove time intervals together with every polar panel.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -122,22 +121,32 @@
     0,
     0
   ],
-  "first_motion": 0,
+  "first_motion": 0.004,
   "start_eta": 0,
-  "modes": 13,
+  "modes": 29,
   "xs": [
-    0.09,
-    0.062,
-    0.135,
-    0.232,
-    0.294,
-    0.442,
-    1.15,
-    1.5,
-    1.584,
-    2.21,
-    2.77,
-    3.041
+    0.455941323,
+    0.35688209,
+    1.05029669,
+    0.32858,
+    0.3144281404,
+    0.0455530935,
+    0.187066276,
+    0.6682111,
+    1.4040796464,
+    0.11630968,
+    0.413487368,
+    0.24367155,
+    3.010934041140854,
+    2.8979271113514886,
+    2.7397174,
+    0.00495,
+    2.85272,
+    2.87533,
+    0.04631351431,
+    2.19991413,
+    3.0929461514,
+    3.08799686
   ],
   "ys": [
     0.069749,
@@ -165,11 +174,13 @@
     0.012081,
     0.078731,
     0.093953,
-    0.082601,
-    0.0853,
-    0.0887
+    0.13491953846,
+    0.5077835,
+    0.14349712,
+    0.14216831,
+    0.115546
   ],
-  "outer": 1.4875,
+  "outer": 1.4945,
   "speed_knots": [
     0,
     0.032,
@@ -190,10 +201,10 @@
   ],
   "sources": [
     {
-      "input": "annulus/half-1.npz",
-      "sha": "42b86701690d7684ebbd2f81fad4f8ed6dc3b87ba6f41ba4ab1915562356af5d",
-      "id": 16562886722,
-      "zip": "d0d60531ad76dbad95437ddc960c9a5f28ac40262f50c5d7488decca1cf3ad5b"
+      "input": "annulus/pair-1.npz",
+      "sha": "03de00cd2c5aed06e6543e6dc45bd4336b0507ef395e44fa61c2e9965a3ad4b0",
+      "id": 16563660775,
+      "zip": "e500413c29082c71a2c2090689841f2eccbd3e8b779f1e346e0e241e3224aa92"
     }
   ],
   "gap": 0.8988,
@@ -236,44 +247,46 @@
     0.972,
     1
   ],
-  "odd_terms": 5,
+  "odd_terms": 12,
   "chunk": 380,
-  "checks": [
-    {
-      "angles": 127,
-      "shift": 0.811,
-      "off": [
-        0.017,
-        0.183,
-        0.386,
-        0.521,
-        0.668,
-        0.787,
-        0.949
-      ],
-      "clocks": 3
-    },
-    {
-      "angles": 149,
-      "shift": 0.246,
-      "off": [
-        0.012,
-        0.151,
-        0.367,
-        0.545,
-        0.717,
-        0.816,
-        0.941
-      ],
-      "clocks": 33
-    }
-  ],
-  "tolerance": 2e-8,
-  "center": 0.5,
-  "links": [
-    [
+  "source_space": {
+    "knots": [
       0,
+      0.008,
+      0.019,
+      0.041,
+      0.054727,
+      0.063,
+      0.078,
+      0.121,
+      0.13492,
+      0.175,
+      0.206,
+      0.242,
+      0.254166,
+      0.319,
+      0.331482,
+      0.398,
+      0.479,
+      0.505,
+      0.565,
+      0.652,
+      0.743,
+      0.83,
+      0.896,
+      0.948,
+      0.98,
       1
-    ]
+    ],
+    "modes": 20,
+    "odd_terms": 9
+  },
+  "limit": 0.00000325,
+  "passes": [
+    {
+      "panels": 4096,
+      "order": 12,
+      "depth": 17
+    }
   ]
 }
