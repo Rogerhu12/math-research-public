@@ -56,6 +56,12 @@ class Chart(base.Chart):
                 D[ids,3*h:3*h+3]=derivative[:,None]*mu
         return B,D
 
+    def terms(self,q,j):
+        # Each transverse shape uses the same C2 gap profiles as the longitudinal
+        # shapes. Multiplying by the gap width bounds the derivative uniformly,
+        # including the narrow transition intervals adjacent to protected marks.
+        return self.longitudinal(q,j)
+
     def directions(self,q):
         yield from super().directions(q)
         for j,k in enumerate(base.KEYS):
@@ -66,7 +72,7 @@ class Chart(base.Chart):
         z=q.copy();J=np.broadcast_to(np.eye(2),(len(q),2,2)).copy()
         for j,k in enumerate(base.KEYS):
             e=np.array([-k[1],k[0]]);parallel=k/(k@k)
-            C,G=self.terms(z,j);B,D=self.longitudinal(z,j)
+            B,D=self.longitudinal(z,j);C,G=B,D
             wt=coef[j*base.MODES:(j+1)*base.MODES]
             i=len(base.KEYS)*base.MODES+j*LONG;wl=coef[i:i+LONG]
             df=(G@wt)[:,None]*e+(D@wl)[:,None]*parallel
@@ -77,7 +83,7 @@ class Chart(base.Chart):
 
 class Movie(base.Movie):
     free_terminal=True
-    chart_description='four ordered transverse and longitudinal shears with positive longitudinal circle derivatives'
+    chart_description='four ordered anchored gap-polynomial transverse and longitudinal shears with globally bounded derivatives'
 
     def __init__(self,path):
         b=json.loads((path/'bound_complete_physical_parent.json').read_text())
@@ -107,6 +113,9 @@ class Movie(base.Movie):
         if saved>=0:
             best=next(w for w in result['independent'] if w['index']==saved)
             self.hits=np.asarray(best['feet'])
+        if result.get('independent'):
+            missed=np.vstack([np.asarray(item['feet'])[:2] for item in result['independent']])
+            self.hits=np.unique(np.vstack((self.hits,missed)),axis=0)
         self.clock=np.unique(np.r_[self.clock,self.hits[:,0]])
         if np.any(self.priorC):
             self.sha=hashlib.sha256(self.sha.encode()+self.prior.clock.astype('<f8').tobytes()+
@@ -124,7 +133,7 @@ class Movie(base.Movie):
 
     def limits(self,t):
         if t==0.:return [(0.,0.)]*NS
-        return [(-.004,.004)]*(len(base.KEYS)*base.MODES)+[(-.28,.28)]*(len(base.KEYS)*LONG)+[(0.,1.)]*3
+        return [(-.09,.09)]*(len(base.KEYS)*base.MODES)+[(-.16,.16)]*(len(base.KEYS)*LONG)+[(0.,1.)]*3
 
     def states(self,t,q,registered,extra=None):
         before=self.prior.coefficient(self.priorC,t)
