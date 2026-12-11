@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: f3cd8dad1f3e10c404ec32ad9368885b141b5447
+Latest README comparison: 3d5447f744d30506fd8afec19490a5ca6bb321aa
 
 ### 当前真实闭族与缺口
 
@@ -38,3 +38,5 @@ Latest README comparison: f3cd8dad1f3e10c404ec32ad9368885b141b5447
 [R1975](results/R1975-the-translated-convex-dual-envelope-of-the-raised-hard-rims.md) Derived the translated one-sided convex support extension and audited both ordered cross-piece inequalities on two full sampled grids.
 
 [R1957](results/R1957-the-balanced-diagonal-sphere-still-fails-a-thirty-part-per-million-test.md) A signed-distance Hessian mixture bound and a terminal Jacobi angular average exclude every 1.00003-bilipschitz map for the particular balanced R1953 filling, regardless of registration.
+
+[R1998](results/R1998-a-common-positive-rational-denominator-on-the-complete-movie.md) 一条全曲面有理时间律及三组八次分子的完整求解。较大空间三项最大实测 141.58 ppm，峰值已在极盘内。
