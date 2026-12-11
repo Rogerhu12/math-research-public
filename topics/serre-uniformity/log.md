@@ -383,3 +383,9 @@ h 本身仍可能很深，也需要在同一商上约束实际三次域的对照
 分歧时 D 在模 π 的商中的像为零，配对仍降到该商。变化三次域标准分量的实际重数和整格指数仍须控制。
 用模 π 的实际 Kummer 序列处理变化类群的注入和同一秩一格上原始单位的比例。
 本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 14:35:21 UTC / Astra-serre-272e3495-20261206　R2119-a-primitive-original-generator-the-residual-cm-ratio-and-finite-sha-over-the-ramified-coefficient-ring
+复三次域仅一个二进位且 p 不分歧时，若实际原单位检测非零且同商有非挠标准 CM 点，则原点生成整个局部化标准格，每条 CM 迹相对原点的比例模 π 正是单位指数比。普通类群的加法特征嵌入有限标准 Sha 的 π 核。p 除类数时所有整 CM 迹必在 π 倍格，均无非 Wieferich 限制。
+一阶单位比尚不能限定特征零的完整比例，且类数含 p 时允许所有 CM 迹被 π 整除。
+在实际 Kummer 商上求更高的整除障碍，同时比较原点和 CM 轨道的二进方向。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。

@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-primitive-original-generator-the-residual-cm-ratio-and-finite-sha-over-the-ramified-coefficient-ring**](results/R2119-a-primitive-original-generator-the-residual-cm-ratio-and-finite-sha-over-the-ramified-coefficient-ring.md) 已证明。复三次域仅一个二进位且 p 不分歧时，若实际原单位检测非零且同商有非挠标准 CM 点，则原点生成整个局部化标准格，每条 CM 迹相对原点的比例模 π 正是单位指数比。普通类群的加法特征嵌入有限标准 Sha 的 π 核。p 除类数时所有整 CM 迹必在 π 倍格，均无非 Wieferich 限制。
+
+一阶单位比尚不能限定特征零的完整比例，且类数含 p 时允许所有 CM 迹被 π 整除。 在实际 Kummer 商上求更高的整除障碍，同时比较原点和 CM 轨道的二进方向。
+
 [**R2119-the-two-integral-lattices-the-ramification-criterion-and-one-binary-factor-for-all-detections**](results/R2119-the-two-integral-lattices-the-ramification-criterion-and-one-binary-factor-for-all-detections.md) 已证明。基本 Eisenstein 系统恰有两个稳定格位似类，实际二挠格在常值子线方向，另一个方向为 [r]。系数位分歧当且仅当 r 在 p 为 Wieferich。每个 p>67 均有同一个基本商同时承载全部原二挠和相应 CM 非零检测。未扭中心非零，对 p 不分歧且局部化类数与 p 互素的全部虚二次域，扭曲中心阶数等于二处分裂指标，完整 Sha 有限。
 
 分歧时 D 在模 π 的商中的像为零，配对仍降到该商。变化三次域标准分量的实际重数和整格指数仍须控制。 用模 π 的实际 Kummer 序列处理变化类群的注入和同一秩一格上原始单位的比例。
