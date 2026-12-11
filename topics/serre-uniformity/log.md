@@ -529,3 +529,9 @@ K=D 的八级三行中若 p 在另一 CM 域分裂，则 γ=−(1+√2)² 的模
 仍须利用不同方向的同一参数限制单个原点的总高度。
 将不同整数平移给出的同余与分母之外的赋值联系起来。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 18:20:12 UTC / Astra-serre-272e3495-20261206　R2119-two-common-auxiliary-colors-and-at-most-one-exceptional-pole-for-all-the-ray-depths
+保持仅涉及真极点的理想，全部 l≤(1/4−ε)log₂p 的关系共用两个辅助颜色。用模 48 的阶奇偶性及混合 Weil 界保证两阶不同。所有关系至多同一真极点例外，且只有 m_q=1 才可能失去精确首项公式。
+尚需用完整关系系及未分裂层给出单点矛盾。
+把共同辅助颜色用于不同实际分母之间的精确比较。
+本次在本地部分克隆核对 README 并逐条推送。
