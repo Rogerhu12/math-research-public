@@ -162,3 +162,5 @@
 [整周随材移动的首个非平前沿](results/R940-a-real-moving-strictly-convex-material-front-replaces-the-incompatible-first-flat-rays-on-a-complete-equal-area-rolling-sphere.md) 保住两处刚性凹片、同相双号宏、点态面积和全时管 $>.8848482082>D_0/10$，初径 $<8.840002421$。同一旧裁口的竖平射线长3.33691、倾斜射线至4.30仍平，故原裁口的支持形变无法按硬钟精确冻结。新前沿仍欠全外域同一三 Gram。
 
 - A [实闭球全时几何](results/R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md) 19326 盒覆整域；C²、初径<2.96、厚度≥.296、双签材幅≥.895、真异像同物成立。仍缺同g和加密。
+
+- A 在 .github/workflows/ 增加 analytic-oval-enclose-the-material-strain.yml，用于整域度量谱双侧检验及严格超限子盒。
