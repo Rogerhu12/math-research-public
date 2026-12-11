@@ -332,3 +332,5 @@
 - [R1743](results/R1743-integrated-three-component-rotation-fields-on-the-deformed-spheres.md) reconstructs complete Cartesian spheres from genuinely three-component moving rotations and measures all three metric rows for the four selected physical inputs.
 
 - [R1782](results/R1782-first-varying-radius-jet-at-a-normalized-waist.md) The first varying transverse radius jet excludes noncircular waists from normalized tangent designs with only two finite slope traces. A moving simple complex normalization zero is also impossible. Six full inverse designs have final sampled spectral errors above .01845 and curvature products above ten.
+
+- [R1756](results/R1756-the-full-admissible-waist-and-image-separation-for-a-completed-sphere.md) parameterizes all positively curved half-turn planar waist data, proves image separation for any full common-metric path on the four physical metrics, and tests both moving boundary functions against the true annular Gram.
