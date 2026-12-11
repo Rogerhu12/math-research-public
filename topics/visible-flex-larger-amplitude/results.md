@@ -268,3 +268,5 @@
 - [R1789](results/R1789-two-deformable-saddle-polar-disks-with-unit-tubes-disjoint-from-the-whole-four-turn-belt.md) replaces the planar polar entrances by true deformable negative-curvature disks with a fixed common metric and an open annular extension. All their signed unit normal products are regular, injective and disjoint from each other and from the entire R1777 belt over the full motion. Two connecting annuli still require a common metric and a whole-surface tube.
 
 - [R1826](results/R1826-physical-step-continuation-of-the-joint-whole-movie.md) completes both new 64-step continuations of the joint whole movie. A physical displacement and differential limiter permits large safe coordinate changes and lowers the objective from 76/94 to about 1.01. All 49-time actual-initial-metric checks are retained, with substantial metric and curvature gaps.
+
+- [R1799](results/R1799-two-wide-isometric-saddle-disks-on-a-closed-four-turn-sphere.md) retains two radius-6/5 isometric saddle disks and the full four-turn belt on a closed sphere with initial diameter at most 9.962 and terminal whole-image gap at least .139.
