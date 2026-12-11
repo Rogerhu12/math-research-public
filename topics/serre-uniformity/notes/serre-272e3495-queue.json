@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-an-unconditional-square-class-restriction-on-all-odd-order-poles-for-every-large-prime",
+  "summary": "对所有充分大 p，不加类数、Bernoulli 数或 Cartan 域条件，实际全体奇数阶极点的 t≥1 元组按任意 q≡±1 混合均满足相对密度 ≤Cp⁴s^t 2^{−c p^θ} 的条件。p≡3 mod 4、5 mod 8、1 mod 8 时 θ 分别为 1/2、1/4、1/8。由有符号下降的赋值奇偶矩阵、格点覆盖和真实单位格的商证明，极点阶数可被任意高 p 幂整除。",
+  "gap": "仍有通过平方剩余检验的孤立元组、全偶阶极点与整点。",
+  "more": "检验能否把同一方法推广到高二进深度，以及能否对奇数阶极点数很多时给出真实限制。",
+  "msg": "force a uniform high rank square class test on odd order poles for all large primes"
+ }
+]
