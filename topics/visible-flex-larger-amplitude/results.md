@@ -289,3 +289,5 @@
 - [R2174](results/R2174-one-scalar-initial-field-for-every-thick-surface-in-the-fine-sphere-window.md) Every thick initial image within Hausdorff distance .008 of R2151 has a unique C² transverse graph over the same sphere. One simultaneous re-registration suffices for all times.
 
 - [R2281](results/R2281-nine-coordinate-corrections-lower-the-sampled-contact-phase-and-raise-the-time-peak.md) Nine physical coordinate weights lower the $5/256$ held discrepancy to 1.464746 ppb but increase the 1,734-time peak to 1.886227 ppb.
+
+- [R2285](results/R2285-three-physical-axis-stretches-lower-the-held-inter-node-peak.md) Three physical squared stretches reduce the 1,734-time held peak from 1.785153 to 1.772674 ppb with all-time reach, displacement and sub-ppm metric bounds.
