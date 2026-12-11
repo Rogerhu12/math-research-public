@@ -411,3 +411,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.574.** [Size of the unique inverse differences at infinity](results/R57-574.md). 以全部复嵌入取均方，再对生成元平均，得到 l^(1+o(1))。用固定至多四重的 Heisenberg 商和 Green–Tao 单参数定理，对任意 ε>0，除 O(l^ε) 个生成元，两行原像的无穷处对数高度均与 log l 同阶。
 
 - **R57.575.** [No bounded-degree algebraic description, including for exceptional generators](results/R57-575.md). 任意生成元的迹零差分解，即使允许随 l 改变系数，也不能在有界次数数域上同相应扭点满足次数一致有界的代数关系。用两平移的消元和度量范数的复化排除，含所有例外生成元。
+
+- **R57.576.** [The original line survives all equal-degree CM pullback differences](results/R57-576.md). 两重固定同源差能在每个好导子给出整迹零原像。对原始截面则在任何范数 n 的升层，等次同源差张成空间与本征旧空间仅交于系数和零的超平面。单个升层向量与该空间距离至少为常数乘 n^(−ε)。
