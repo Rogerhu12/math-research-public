@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：b7c3fcd0094f78f93cfc048c7cb6358dd3a85736。
+最近读过 README 的提交：7aeba93cfee47ef8f827a77da78aadb646c91807。
 
 ## 近期已证明
+
+- **R2119-a-conic-unit-equation-for-many-odd-trace-contacts-and-local-agreement-of-the-two-sign-fields**（已证明）：[完整证明](results/R2119-a-conic-unit-equation-for-many-odd-trace-contacts-and-local-agreement-of-the-two-sign-fields.md)。三个归一化分枝二次式给出六个新函数。用圆锥的三个判别式相等及非退化单位方程，强迫 ≫log p 个迹为奇数的不同接触素数及不同 CM 序和标签。每个素数上二挠分解群阶至多二，且符号限制等于实际 Cartan 商号。
 
 - **R2119-forcing-logarithmically-many-distinct-even-trace-decompositions-of-the-original-fourfolds**（已证明）：[完整证明](results/R2119-forcing-logarithmically-many-distinct-even-trace-decompositions-of-the-original-fourfolds.md)。不用分母、类数、局部限制，强迫 ≫log p 个不同有理素数、不同 CM 序判别式及不同四维极化的匹配。每一次均发生指定偶迹分解。用三个交比与配对判别式组成的单位方程，处理所有退化子和并消去奇迹分解贡献。
 
@@ -20,12 +22,10 @@
 
 - **R2119-simultaneous-scalar-reduction-at-every-ordinary-ramified-prime-of-the-aligned-cube**（已证明）：[完整证明](results/R2119-simultaneous-scalar-reduction-at-every-ordinary-ramified-prime-of-the-aligned-cube.md)。重合立方族中，K 的每一个分歧素数 r 都满足 r≡1 mod 3 和 (−p/r)=1。若 r≡1 mod 4，三层同时标量迫使 r=a²+(6pb)²≥36p²+1。分母为 p 次幂且素因子模 3p 只能为 ±1。
 
-- **R2119-dyadic-depth-and-an-explicit-wild-test-for-the-common-eisenstein-field**（已证明）：[完整证明](results/R2119-dyadic-depth-and-an-explicit-wild-test-for-the-common-eisenstein-field.md)。重合 K=D=M 的非立方剩余族在 2 处必须 v₂(u)=3、v₂(J)≥12，且射影惯性平凡；三处 p 野核由 (u−24)/(u+24) 的立方类精确给出，写成有理局部筛。
-
 ## 当前缺口和工作文件
 
-判别式、素数与四维标签可同时不同，但匹配数仍低于所有可能接触数。未得一致性上界。
+这两类匹配的素数和标签都能分开选择。仍缺对全部随参数变化的局部吻合条件的统一排除。
 
-继续限制偶迹接触的真 Frobenius、同时深度及各个候选二次序的出现数量。
+将分解方向、Cartan 域与二三层局部比较联用，追踪原始的全局除子。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端离线，以远端 git 稀疏检出逐条推送。

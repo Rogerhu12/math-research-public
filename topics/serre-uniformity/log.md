@@ -773,3 +773,9 @@ p≡3 mod4 有真极时，在同一大批满像 d 上同时指定任一 Gross �
 判别式、素数与四维标签可同时不同，但匹配数仍低于所有可能接触数。未得一致性上界。
 继续限制偶迹接触的真 Frobenius、同时深度及各个候选二次序的出现数量。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 02:20:40 UTC / Astra-serre-272e3495-20261206　R2119-a-conic-unit-equation-for-many-odd-trace-contacts-and-local-agreement-of-the-two-sign-fields
+三个归一化分枝二次式给出六个新函数。用圆锥的三个判别式相等及非退化单位方程，强迫 ≫log p 个迹为奇数的不同接触素数及不同 CM 序和标签。每个素数上二挠分解群阶至多二，且符号限制等于实际 Cartan 商号。
+这两类匹配的素数和标签都能分开选择。仍缺对全部随参数变化的局部吻合条件的统一排除。
+将分解方向、Cartan 域与二三层局部比较联用，追踪原始的全局除子。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
