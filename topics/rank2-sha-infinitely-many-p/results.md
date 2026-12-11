@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1834（Removing the conjugate auxiliary primes from the ordinary Frobenius conductor with its full Euler transfer）**。普通正密度旧射线能保留非异常因子。删去共轭支撑的较小侧并计入全部真实 Euler 后仍有单侧标记估计。[完整证明](results/R1834-removing-the-conjugate-auxiliary-primes-from-the-ordinary-frobenius-conductor-with-its-full-euler-transfer.md)。
+
 - **R1833（Equidistribution of the original old-marked Frobenius moments on a one-sided conductor at every depth）**。惯性处取特定圆分导子，所有因子单侧并有非异常因子。完整旧标记的 Frobenius 余类可以指定前段的任意原矩。[完整证明](results/R1833-equidistribution-of-the-original-marked-frobenius-moments-on-a-one-sided-conductor-at-every-depth.md)。
 
 - **R1832（A linear index bound for the entire inert theta test by a generic square）**。对所有惰性辅助素数，由一般线性组合的平方得到检测整张原 theta 的线性指标界。[完整证明](results/R1832-a-linear-index-bound-for-the-entire-inert-theta-test-by-a-generic-square.md)。

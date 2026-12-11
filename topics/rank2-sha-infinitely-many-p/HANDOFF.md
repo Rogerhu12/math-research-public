@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f974d6ee263e1ad5fd52b24dea59e042bad57326
+最近读过的提交：b3ebc5760112b2f77bd97c87cbfef87774c6f33e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -24,14 +24,6 @@
 
 ## 新增数学结论
 
-### R1829：The nonsplit quotient of the finite Weil weights and the identically zero split summand
-
-分裂壳的全和抵消，非分裂简单商为奇一元 Weil 表示。每个非分裂壳能保留非零的单点权。[完整证明](results/R1829-the-nonsplit-quotient-of-the-finite-weil-weights-and-the-identically-zero-split-summand.md)。
-
-### R1830：The companion inert lattice and the integral of the whole weighted theta series
-
-两张互补格的 U_p 互换各带一个 p，原正号剩余维数至少三时每个系数的赋值至少为指标的赋值加一。[完整证明](results/R1830-the-companion-inert-lattice-and-the-integral-of-the-whole-weighted-theta-series.md)。
-
 ### R1831：A weight-five contraction with an index bound independent of the inert conductor
 
 将惰性辅助方向与奇一元 theta 配对。权五的原配对是否非零可用与辅助导子无关的线性指标界检验。[完整证明](results/R1831-a-weight-five-contraction-with-an-index-bound-independent-of-the-inert-conductor.md)。
@@ -43,3 +35,7 @@
 ### R1833：Equidistribution of the original old-marked Frobenius moments on a one-sided conductor at every depth
 
 惯性处取特定圆分导子，所有因子单侧并有非异常因子。完整旧标记的 Frobenius 余类可以指定前段的任意原矩。[完整证明](results/R1833-equidistribution-of-the-original-marked-frobenius-moments-on-a-one-sided-conductor-at-every-depth.md)。
+
+### R1834：Removing the conjugate auxiliary primes from the ordinary Frobenius conductor with its full Euler transfer
+
+普通正密度旧射线能保留非异常因子。删去共轭支撑的较小侧并计入全部真实 Euler 后仍有单侧标记估计。[完整证明](results/R1834-removing-the-conjugate-auxiliary-primes-from-the-ordinary-frobenius-conductor-with-its-full-euler-transfer.md)。
