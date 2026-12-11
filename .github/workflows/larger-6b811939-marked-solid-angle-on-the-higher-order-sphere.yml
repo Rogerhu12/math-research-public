@@ -1,0 +1,322 @@
+name: Calibrate the total solid angle and transport its full density on the marked sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-marked-solid-angle-on-the-higher-order-sphere.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  develop:
+    name: Transport the spherical direction density with shear level ${{ matrix.level }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        level: ["0","1"]
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      SECTION: "0"
+      WORD: "0"
+      PART: waist
+      LEVEL: ${{ matrix.level }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=56dce64b7956931aa325ba94ae87171e2454a050
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48807783067
+          github-token: ${{ github.token }}
+          name: clock-resonant-0.25-48807783067
+          path: ${{ runner.temp }}/weave
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48810991611
+          github-token: ${{ github.token }}
+          name: woven-higher-sections-17-48810991611
+          path: ${{ runner.temp }}/weave
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48814019358
+          github-token: ${{ github.token }}
+          name: joint-resonant-projection-1-48814019358
+          path: ${{ runner.temp }}/weave
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48815371236
+          github-token: ${{ github.token }}
+          name: woven-true-disk-0-48815371236
+          path: ${{ runner.temp }}/weave
+      - name: Normalize the marked radius, transport the angular density and read all three entries
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/weave"
+          echo '2e5a43c627f1bf25e0207525e9a30828af170440c7a80dcb31adee1442d292ea  recover_cap.py' | sha256sum -c -
+          echo '951a7c0d1a62ae20c393c8832292d0f347dab0a4c0a8b8fa8642ee4bae41c26a  integrated.npz' | sha256sum -c -
+          echo 'e0a0a4d10d897367a7166c729fbb65fff3e609f274dc296563fb13d952247273  projection.py' | sha256sum -c -
+          echo '12fd68ce3020335036b757eed8ab35c9df784f43e08f5e3f7392f487ac80ec4d  weave-state.npz' | sha256sum -c -
+          python -m pip install --quiet 'python-flint==0.8.0' 'sympy==1.14.0' 'numpy==2.2.6' 'scipy==1.15.3' 'jax[cpu]==0.4.38'
+          cat > solid_angle.py <<'AREA_SOURCE'
+          """A regular radial-area calibration, two cumulative transports and true area-preserving direction changes."""
+          from pathlib import Path
+          import json,os
+          import numpy as np
+          from numpy.polynomial import Polynomial as Poly
+          from scipy.interpolate import CubicSpline,RectBivariateSpline
+          from scipy.optimize import brentq
+          import recover_cap as disk
+          import projection as pr
+          import weave as w
+          import intrinsic_clock as k
+          
+          def record(stage,**data):
+              ledger.append(dict(stage=stage,**data))
+              Path('angular-area.json').write_text(json.dumps(ledger,allow_nan=False))
+              print('ANGULARAREA',json.dumps(ledger[-1],allow_nan=False),flush=True)
+          
+          def dot(x,y):return np.sum(x*y,axis=-1)
+          def vector(a,v):return a[...,None]*v
+          def norm(x):return np.sqrt(dot(x,x))
+          
+          class Periodic:
+              def __init__(self,x,q,y):
+                  count=len(q);ext=np.arange(-5,count+5)
+                  self.interp=RectBivariateSpline(x,2*np.pi*ext/count,y[:,ext%count],kx=5,ky=5,s=0)
+              def at(self,x,q,dx=0,dq=0):
+                  return self.interp.ev(x.ravel(),(q%(2*np.pi)).ravel(),dx=dx,dy=dq).reshape(x.shape)
+          
+          class Body:
+              def __init__(self,theta,nq):
+                  self.th=theta;self.s=np.sin(theta)[:,None];self.q=2*np.pi*np.arange(nq)/nq
+                  self.src=disk.Full(theta,nq)
+                  J=self.src.get(0.);self.g=k.metric(J[:,:,1],J[:,:,2]/self.s[...,None])
+                  self.e,self.f,self.gq=np.moveaxis(self.g,-1,0);self.det=self.e*self.gq-self.f**2
+              def state(self,t):
+                  J=self.src.get(t);P,pt,pq=np.moveaxis(J[:,:,:3],-2,0)
+                  r=norm(P);self.r=r;self.n=P/r[...,None]
+                  self.rt=dot(pt,self.n);self.rq=dot(pq,self.n)
+                  self.nt=vector(1/r,pt-vector(self.rt,self.n))
+                  self.nq=vector(1/r,pq-vector(self.rq,self.n))
+                  self.J0=dot(self.n,np.cross(self.nt,self.nq))/self.s
+                  self.W=self.s*np.cos(self.q)
+                  self.chi=1-self.W**16
+                  self.ct=-16*self.W**15*np.cos(self.th)[:,None]*np.cos(self.q)
+                  self.cq=16*self.W**15*self.s*np.sin(self.q)
+                  self.P=P;self.oldmetric=k.metric(pt,pq/self.s[...,None])
+              def density(self,a,eps=0.):
+                  sc=np.exp(a*self.chi);r=self.r*sc
+                  dt=sc*(self.rt+a*self.r*self.ct);dq=sc*(self.rq+a*self.r*self.cq)
+                  Z=dq/self.s;v=(self.gq*dt*dt-2*self.f*dt*Z+self.e*Z*Z)/self.det
+                  rad=1+eps-v
+                  if rad.min()<=0:raise ArithmeticError(('positive direction-form guard',float(rad.min())))
+                  return np.sqrt(self.det*(1+eps)*rad)/r**2,r,dt,dq
+          
+          def nodes(n):
+              j=w.axis.join
+              # Clusters on both sides of the actual cap/shoulder cut.
+              v=.5-.5*np.cos(np.linspace(0,np.pi,n+1))
+              return np.r_[j*v, j+(np.pi/2-j)*v[1:]]
+          
+          class Flow:
+              def __init__(self,n,nq):
+                  self.theta=nodes(n);self.q=2*np.pi*np.arange(nq)/nq
+                  self.x=2*np.sin(self.theta/2)**2
+                  self.body=Body(np.r_[1.e-6,self.theta[1:]],nq)
+                  self.xb=1-np.cos(w.axis.join+.25*(np.pi/2-w.axis.join))
+                  self.xe=1-np.cos(w.axis.join+.75*(np.pi/2-w.axis.join))
+              def beta(self,x,d=0):
+                  t=(x-self.xb)/(self.xe-self.xb)
+                  val=(t*(1-t))**4
+                  if d:val=4*(t*(1-t))**3*(1-2*t)/(self.xe-self.xb)
+                  return np.where((t>0)&(t<1),val*630/(self.xe-self.xb),0.)
+              def solid(self,field):
+                  # The exact limiting Jacobian per unit sphere area at the pole is a scalar.
+                  f=field.copy();f[0]=f[0].mean()
+                  return f
+              def mass(self,f):
+                  return float(2*np.pi*CubicSpline(self.x,self.solid(f).mean(axis=1)).integrate(0.,1.))
+              def setup(self,t):
+                  B=self.body;B.state(t);j0=self.solid(B.J0);j=self.solid(B.density(0.)[0])
+                  if j0.min()<=0:raise ArithmeticError(('seed directions fold',float(j0.min())))
+                  original=self.mass(j0);a0=self.mass(j)
+                  def f(a):return self.mass(B.density(a)[0])-original
+                  if t==0.:a=0.
+                  else:
+                      step=1.e-7
+                      while step<.003 and f(-step)*f(step)>0:step*=3
+                      if f(-step)*f(step)>0:raise ArithmeticError(('marked radius normalization',step,f(-step),f(step)))
+                      a=brentq(f,-step,step,xtol=2.e-15)
+                  jj=self.solid(B.density(a)[0]);self.a=a
+                  self.j0=Periodic(self.x,self.q,j0)
+                  self.I=[]
+                  for v in (j0,jj):
+                      self.I.append(Periodic(self.x,self.q,CubicSpline(self.x,v,axis=0).antiderivative()(self.x)))
+                  m=CubicSpline(self.x,jj-j0,axis=0).integrate(0.,1.)
+                  self.m=CubicSpline(np.r_[self.q,2*np.pi],np.r_[m,m[0]],bc_type='periodic')
+                  self.mi=self.m.antiderivative()
+                  I0=np.fft.fft(j0,axis=1);freq=np.fft.fftfreq(len(self.q),1/len(self.q));freq[0]=1;I0[:,0]=0.
+                  I0=np.fft.ifft(I0/(1j*freq[None,:]),axis=1).real
+                  self.Q=Periodic(self.x,self.q,I0-I0[:,:1])
+                  self.mean=CubicSpline(self.x,j0.mean(axis=1))
+                  self.n=[]
+                  for h in range(3):
+                      z=B.n[...,h].copy();z[0]=float(h==2)
+                      self.n.append(Periodic(self.theta,self.q,z))
+                  # Exact antiderivative of the chosen compact beta in its smooth interior.
+                  self.bp=(Poly([0,1])*Poly([1,-1]))**4
+                  self.bp=630*self.bp.integ()
+                  minmid=float(np.min(j0+self.beta(self.x[:,None])*m[None,:]))
+                  if minmid<=0:raise ArithmeticError(('intermediate density',minmid))
+                  return dict(radius_change=a,original_angular_mass=2*original,unadjusted_mass=2*a0,
+                      mass_after=2*self.mass(jj),solid_window_at_one_ppm=[2*self.mass(B.density(0.,s*1e-6)[0]) for s in (-1,1)],
+                      min_intermediate_density=minmid,initial_chart_continuity=float(np.ptp(B.J0[0])))
+              def warp(self,B):
+                  shape=B.r.shape
+                  q=np.broadcast_to(B.q,shape);th=np.broadcast_to(B.th[:,None],shape)
+                  x=2*np.sin(th/2)**2;ip,ij=self.I
+                  m=self.m(q);mi=self.mi(q)-self.mi(0.)
+                  delta=ij.at(x,q);t=x.copy()
+                  def cum(y):
+                      return self.bp(np.clip((y-self.xb)/(self.xe-self.xb),0,1))
+                  for _ in range(5):
+                      a=self.j0.at(t,q)+self.beta(t)*m
+                      t=np.clip(t-(ip.at(t,q)+cum(t)*m-delta)/a,0.,1.)
+                  jm=self.j0.at(t,q)+self.beta(t)*m
+                  tx=ij.at(x,q,1)/jm
+                  tq=(ij.at(x,q,0,1)-ip.at(t,q,0,1)-cum(t)*self.m(q,1))/jm
+                  h=q.copy();mean=self.mean(t);df=mean*q+self.Q.at(t,q)+self.beta(t)*mi
+                  for _ in range(4):
+                      h-=(mean*h+self.Q.at(t,h)-df)/self.j0.at(t,h)
+                  jc=self.j0.at(t,h);hq=jm/jc
+                  ht=(self.mean(t,1)*(q-h)+self.Q.at(t,q,1)-self.Q.at(t,h,1)+self.beta(t,1)*mi)/jc
+                  theta=2*np.arcsin(np.sqrt(t/2));st=np.sin(theta).clip(1e-13)
+                  tt=tx*B.s/st;qt=tq/st
+                  hp=ht*tx*B.s;hv=hq+ht*tq
+                  def vec(x,y,dx=0,dq=0):return np.stack([A.at(x,y,dx,dq) for A in self.n],-1)
+                  n=B.n+vec(theta,h)-vec(th,q)
+                  dth=vec(theta,h,1);dq=vec(theta,h,0,1)
+                  # Anchoring increments preserves the original analytic immersion and g0 at t=0.
+                  nt=B.nt+vector(tt,dth)+vector(hp,dq)-vec(th,q,1)
+                  nq=B.nq+vector(qt,dth)+vector(hv,dq)-vec(th,q,0,1)
+                  r=norm(n);n=vector(1/r,n)
+                  nt=vector(1/r,nt-vector(dot(nt,n),n));nq=vector(1/r,nq-vector(dot(nq,n),n))
+                  J,rad,rt,rq=B.density(self.a)
+                  return [n,nt,nq,rad,rt,rq,J]
+          
+          POLYS=[(m,Poly([0,1])*(Poly([1,0,-1])**(m//2+2))*Poly([0,1])**(2*j))
+                 for m in (2,4,6,8,10) for j in (0,1,2)]
+          def symplectic(values,c):
+              n,nt,nq,rad,rt,rq,D=values
+              z=n[...,2];q=np.arctan2(n[...,1],n[...,0]);Q=q.copy()
+              def terms(x):
+                  hz=np.zeros_like(z);hq=hz.copy();hzq=hz.copy();hzz=hz.copy();hqq=hz.copy()
+                  for a,(m,P) in zip(c,POLYS):
+                      v=P(z);d=P.deriv()(z);dd=P.deriv(2)(z);si=np.sin(m*x);co=np.cos(m*x)
+                      hz+=a*d*si;hq+=a*m*v*co;hzq+=a*m*d*co;hzz+=a*dd*si;hqq-=a*m*m*v*si
+                  return hz,hq,hzq,hzz,hqq
+              for _ in range(4):
+                  hz,hq,hzq,hzz,hqq=terms(Q)
+                  Q-=(Q+hz-q)/(1+hzq)
+              hz,hq,hzq,hzz,hqq=terms(Q);Z=z+hq;C=np.sqrt(1-Z*Z)
+              N=np.stack((C*np.cos(Q),C*np.sin(Q),Z),-1)
+              NQ=np.stack((-C*np.sin(Q),C*np.cos(Q),np.zeros_like(Q)),-1)
+              NZ=np.stack((-Z*np.cos(Q)/C,-Z*np.sin(Q)/C,np.ones_like(Q)),-1)
+              def df(v):
+                  dq=(n[...,0]*v[...,1]-n[...,1]*v[...,0])/(1-z*z);dz=v[...,2]
+                  dQ=(dq-hzz*dz)/(1+hzq);dZ=(1+hzq)*dz+hqq*dQ
+                  return vector(dQ,NQ)+vector(dZ,NZ)
+              return [N,df(nt),df(nq),rad,rt,rq,D]
+          
+          def form(B,V):
+              n,nt,nq,rad,rt,rq,J=V
+              u=vector(rt,n)+vector(rad,nt);v=(vector(rq,n)+vector(rad,nq))/B.s[...,None]
+              err=w.whiten_jac(k.metric(u,v)-B.g,B.g)
+              return err,dot(n,np.cross(nt,nq))/(B.s*J)
+          
+          def run(level):
+              n,nq,nt=(53,96,9) if not level else (83,152,17)
+              flow=Flow(n,nq)
+              fit=Body(np.r_[np.linspace(.002,w.axis.join,33),np.linspace(w.axis.join,np.pi/2,40)[1:]],80)
+              check=Body(np.r_[np.linspace(.001,w.axis.join,61),np.linspace(w.axis.join,np.pi/2,79)[1:]],184)
+              times=np.linspace(0.,1.,nt);states=[]
+              for t in times:
+                  try:
+                      cost=flow.setup(t);fit.state(t);V=flow.warp(fit)
+                      h=np.zeros(len(POLYS));history=[]
+                      if level and t:
+                          for it in range(3):
+                              e,_=form(fit,symplectic(V,h))
+                              cols=[]
+                              for i in range(len(h)):
+                                  d=h.copy();d[i]+=1.e-8
+                                  cols.append((form(fit,symplectic(V,d))[0]-e).ravel()/1.e-8)
+                              A=np.stack(cols,axis=1);sc=np.linalg.norm(A,axis=0).clip(1.e-15)
+                              step=np.linalg.lstsq(A/sc,-e.ravel(),rcond=1e-7)[0]/sc
+                              found=False
+                              for factor in (1.,.5,.125,.02):
+                                  candidate=h+factor*step;err,_=form(fit,symplectic(V,candidate))
+                                  if np.linalg.norm(err)<np.linalg.norm(e):
+                                      h=candidate;found=True;history.append(float(np.linalg.norm(err)));break
+                              if not found:break
+                      states.append(h);record('knot',t=t,history=history,**cost)
+                  except ArithmeticError as e:
+                      record('geometric-guard',t=t,detail=str(e));break
+              np.savez_compressed('marked-area-states.npz',times=times[:len(states)],states=states)
+              if len(states)!=nt:return
+              clock=CubicSpline(times,states,axis=0,bc_type='natural')
+              for t in np.linspace(0.,1.,2*nt-1):
+                  cost=flow.setup(t);check.state(t);V=flow.warp(check)
+                  I,ratio=form(check,symplectic(V,clock(t)))
+                  orig=w.whiten_jac(check.oldmetric-check.g,check.g)
+                  record('check',t=t,whole_ppm=float(1e6*k.spectrum(I).max()),
+                      initial_input_ppm=float(1e6*k.spectrum(orig).max()),angular_area_ppm=float(1e6*np.max(abs(ratio-1))),
+                      uncorrected_ppm=float(1e6*k.spectrum(form(check,V)[0]).max()),
+                      xyz_move=float(np.max(norm(vector(V[3],symplectic(V,clock(t))[0])-check.P))),
+                      marked_difference=float(norm(vector(V[3],symplectic(V,clock(t))[0])[-1,0]-check.P[-1,0])),**cost)
+          
+          if __name__=='__main__':
+              pr.parents=[[16528661007,"5ee1399478ecc0c46de4f8015d30be17c42d5b2e3c0578e37a88478a78430efa"],[16528416648,"eb50233ea36aa09f90ca2f561bf2f144c597ad9cd6902c77555887e6162df25e"],[16527098218,"72bdd9ea656c554620934673138f01f3dea1e117760568c34deb1fef768a9850"],[16528385831,"f4741ab6ae56329f3b7f59c745db587d44edaa69dfa73ee7ccb68c7bd0a9cba2"]]
+              pr.seedclock=pr.setup()
+              save=np.load('integrated.npz',allow_pickle=False)
+              disk.knots=save['times'];disk.ctrl=save['coeff'];disk.radial=int(save['rad']);disk.mmax=int(save['m'])
+              ledger=[]
+              run(int(os.environ['LEVEL']))
+          AREA_SOURCE
+          rm -f marked-area-states.npz angular-area.json
+          python -u solid_angle.py
+          wc -c solid_angle.py marked-area-states.npz angular-area.json
+          sha256sum solid_angle.py marked-area-states.npz angular-area.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: marked-direction-density-${{ matrix.level }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/weave/solid_angle.py
+            ${{ runner.temp }}/weave/marked-area-states.npz
+            ${{ runner.temp }}/weave/angular-area.json
