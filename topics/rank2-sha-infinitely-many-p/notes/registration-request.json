@@ -2,60 +2,25 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2149,
-      "source": "notes/2026-12-11-canonical-affine-principalization-and-the-geometric-mean-of-the-faithful-residues.md",
-      "result": "results/R2149-canonical-affine-principalization-and-the-geometric-mean-of-the-faithful-residues.md",
-      "title": "Canonical affine principalization and the geometric mean of the faithful residues",
-      "summary": "反射仿射域 B 与整个指数 p 的未分歧部分 H 满足 [B:H]=p。各线由 p 次非正规域主化，未分歧统一主化商最多一维且有最后全局单位判据。另证忠实 L(1) 几何均值趋一及类数调节子乘积的精确二阶渐近。"
+      "number": 2160,
+      "source": "notes/2026-12-11-bounded-exponent-and-nilpotence-class-for-the-rational-norm-obstruction-at-the-critical-three-generator-boundary.md",
+      "result": "results/R2160-bounded-exponent-and-nilpotence-class-for-the-rational-norm-obstruction-at-the-critical-three-generator-boundary.md",
+      "title": "Bounded exponent and nilpotence class for the rational norm obstruction at the critical three-generator boundary",
+      "summary": "对 E225 每个原余秩正的充分大普通 p，在有理数上得到正规闭包于 CM 除点域上处处非分歧、指数 p、幂零类至多 p−2 的扩张，普通 Hasse 范数缺陷的 p 秩达到 2^p/(p−1) 主阶。E65 和 E8125 同时正余秩时正负两部都得到更大的指数下界。"
     },
     {
-      "number": 2150,
-      "source": "notes/2026-12-11-the-horizontal-lift-of-the-ordinary-etale-tower-and-algebraic-independence-of-the-shifted-physical-logarithms.md",
-      "result": "results/R2150-the-horizontal-lift-of-the-ordinary-etale-tower-and-algebraic-independence-of-the-shifted-physical-logarithms.md",
-      "title": "The horizontal lift of the ordinary étale tower and algebraic independence of the shifted physical logarithms",
-      "summary": "求出普遍向量扩张上整条普通同源逆塔的水平提升及周期 −j/(90Ω)，建立真实 Cauchy 与对数测度，证明一切非零局部代数离支撑标记除 μ₆ 对称外均代数独立，推广至固定有理点族及正密度二次域标记，并从单一小移位 Frobenius 轨道重构原量。"
+      "number": 2162,
+      "source": "notes/2026-12-11-the-directed-cm-rotation-potential-its-ordinary-weight-constant-and-transcendence-over-the-universal-vector-tower.md",
+      "result": "results/R2162-the-directed-cm-rotation-potential-its-ordinary-weight-constant-and-transcendence-over-the-universal-vector-tower.md",
+      "title": "The directed CM rotation potential, its ordinary weight constant and transcendence over the universal vector tower",
+      "summary": "四个独立旋转给单一差分势函数，同一 Abel 族在复紧集和复均值 Hilbert 空间收敛，后者精确阈值为四。原普通一导由平凡权常数给出。该整函数除以 sigma^90 后超越于所有共格普遍向量扩张函数域。"
     },
     {
-      "number": 2151,
-      "source": "notes/2026-12-11-two-rank-two-quadratic-twists-and-a-rational-norm-obstruction-independent-of-the-full-cyclotomic-pro-p-tower.md",
-      "result": "results/R2151-two-rank-two-quadratic-twists-and-a-rational-norm-obstruction-independent-of-the-full-cyclotomic-pro-p-tower.md",
-      "title": "Two rank-two quadratic twists and a rational norm obstruction independent of the full cyclotomic pro-p tower",
-      "summary": "秩二二次扭 E65 与 E8125 同时正余秩使单 CM 分槽的 dψ 至少为六，在有理数上给出指数大的 Hasse 范数缺陷，与整个圆分 pro-p 塔（含 Ihara 作用）条件独立。只有一条正时有较弱指数。"
-    },
-    {
-      "number": 2153,
-      "source": "notes/2026-12-11-finite-recovery-of-the-original-ordinary-derivative-from-one-fixed-quadratic-logarithmic-reading.md",
-      "result": "results/R2153-finite-recovery-of-the-original-ordinary-derivative-from-one-fixed-quadratic-logarithmic-reading.md",
-      "title": "Finite recovery of the original ordinary derivative from one fixed quadratic logarithmic reading",
-      "summary": "固定惯性二次标记 √m，以同一真实读数的 O(p²h) 个 Frobenius 共轭有限重构普通一导模 p^h，给出有理分母、截断、差商与输入精度损失。"
-    },
-    {
-      "number": 2154,
-      "source": "notes/2026-12-11-frozen-tame-character-and-the-finite-unramified-part-of-its-cyclotomic-reflection.md",
-      "result": "results/R2154-frozen-tame-character-and-the-finite-unramified-part-of-its-cyclotomic-reflection.md",
-      "title": "Frozen tame character and the finite unramified part of its cyclotomic reflection",
-      "summary": "冻结 Teichmüller 角色的圆分反射只用一个固定域。未分歧部分每层为有限 W[p^m] 的对偶，W 到原类群有循环核和循环余核，核阶由两处单位对数的指标决定。最后分歧度逐层乘 p。"
-    },
-    {
-      "number": 2156,
-      "source": "notes/2026-12-11-pruning-single-division-characters-and-disjointness-at-every-proper-residual-index.md",
-      "result": "results/R2156-pruning-single-division-characters-and-disjointness-at-every-proper-residual-index.md",
-      "title": "Pruning single-division characters and disjointness at every proper residual index",
-      "summary": "从群的生成元中按整特征去掉高权，使辅助 p′ 剩余域所需指数降至 O(log p)。用 Robert 单位两旧符号的固定导数、有限 Gras 定理和高度界，证明密度一普通素数上只须指数至少二，且任意多个各自合格的 pro-p 辅助塔可同时条件化。"
-    },
-    {
-      "number": 2157,
-      "source": "notes/2026-12-11-any-prescribed-residual-class-line-is-the-exact-kernel-in-a-cyclic-prime-degree-constant-extension.md",
-      "result": "results/R2157-any-prescribed-residual-class-line-is-the-exact-kernel-in-a-cyclic-prime-degree-constant-extension.md",
-      "title": "Any prescribed residual class line is the exact kernel in a cyclic prime-degree constant extension",
-      "summary": "任意指定线在循环 p 次域中是精确的主化核，可指定局部全裂。两个循环 p 次层统一主化原一层。单侧 F_m 的整个驯分量由一层循环 p^{m+O_p(1)} 扩张同时主化，原严格根保持独立且有全局单位代表。给出非零辅助素见证的底层范数下界。"
-    },
-    {
-      "number": 2159,
-      "source": "notes/2026-12-11-the-degree-ninety-cm-dilation-obstruction-and-the-regularized-ordinary-logarithm-at-the-reference-prime.md",
-      "result": "results/R2159-the-degree-ninety-cm-dilation-obstruction-and-the-regularized-ordinary-logarithm-at-the-reference-prime.md",
-      "title": "The degree-ninety CM dilation obstruction and the regularized ordinary logarithm at the reference prime",
-      "summary": "以共同周期和分裂处的 Schrödinger 固定线排除裸次数无分裂因子的有限 CM 缩放边界。构造任意偶次数及在 19 处非单位尺度均适用的正则化全壳对数，排除零质量来源。有非零质量的假设恒等式可推全射线非零，R2161 另证该有限恒等式不存在。"
+      "number": 2163,
+      "source": "notes/2026-12-11-heights-of-principalizing-units-and-the-strict-mordell-weil-shift.md",
+      "result": "results/R2163-heights-of-principalizing-units-and-the-strict-mordell-weil-shift.md",
+      "title": "Heights of principalizing units and the strict Mordell–Weil shift",
+      "summary": "对任意趋大的指定驯主化辅助位，非主根的全部单位代表有线性高度下界。减去严格 Mordell–Weil 平移，低高度子群精确为原点格加虚单位映射的核。其商长度有界或共尾次线性均等价于原通常群有限。"
     }
   ],
   "read_results": []
