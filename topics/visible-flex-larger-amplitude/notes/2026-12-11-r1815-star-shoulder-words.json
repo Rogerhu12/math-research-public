@@ -1,0 +1,65 @@
+{
+  "run": 48722375795,
+  "python": "3.12",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "jax": "0.4.38 CPU, 64-bit arithmetic",
+  "words": [
+    {
+      "word": "low_metric",
+      "job": 149771675793,
+      "outputs": {
+        "star_port.json": {
+          "bytes": 12024,
+          "sha256": "d1b525fbee9907f7b9554f3934b1d9d10e4a810a14676a83f8e5c7ae712a4d32"
+        },
+        "star_port.npz": {
+          "bytes": 3507,
+          "sha256": "cc2e7263475164e765dd974cadaab991c805b488061599c8964e73262bde7972"
+        }
+      }
+    },
+    {
+      "word": "high",
+      "job": 149771676120,
+      "outputs": {
+        "star_port.json": {
+          "bytes": 12093,
+          "sha256": "26c5d75dd387b1581d585b78c48ed77f0595eb478d1d19f6e89076cfc3f8b479"
+        },
+        "star_port.npz": {
+          "bytes": 3527,
+          "sha256": "aff3447239d9874005073992265ad905096fdb3bd384a6f01da2a7a82e116f72"
+        }
+      }
+    },
+    {
+      "word": "low_short",
+      "job": 149771676314,
+      "outputs": {
+        "star_port.json": {
+          "bytes": 11972,
+          "sha256": "db89a16cabdba88c03d5d40eb81d787f4489ace2bd9c2f23531b4b4b70a7e584"
+        },
+        "star_port.npz": {
+          "bytes": 3512,
+          "sha256": "bda9d9cb0413725392c915e845fa6c7eef1e6b21021f2da4ea26b21c2edaa329"
+        }
+      }
+    },
+    {
+      "word": "low_middle",
+      "job": 149771676345,
+      "outputs": {
+        "star_port.json": {
+          "bytes": 11868,
+          "sha256": "4a19d92b79cf586cc4b78661f3eaf16f9e05536468784292e5f4b5885062537a"
+        },
+        "star_port.npz": {
+          "bytes": 3503,
+          "sha256": "df2bad8b4af0cad8c4a83248fc59ba233052209693d8cecb4672632358602d60"
+        }
+      }
+    }
+  ]
+}

@@ -304,3 +304,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1803](results/R1803-moving-metric-fits-and-two-sided-rolling-tests-on-the-wide-saddle-ports.md) records four full moving-metric fits and their rolling tests on the wide saddle ports, including the outer sector discontinuity and the independent interior failures.
 
 - [R1807](results/R1807-smooth-wide-disk-shoulders-on-the-genuine-four-turn-collar.md) fits the actual smooth shoulder with high and low disk placements, verifies its six material jets, and records the interior rank, metric and rolling failures of all four words.
+
+- [R1815](results/R1815-finite-metric-tests-on-explicitly-embedded-high-and-low-saddle-shoulders.md) tests three constrained physical fields on four embedded radial-graph motions, with a closed-form positive slope density and complete independent metric and rolling failures.

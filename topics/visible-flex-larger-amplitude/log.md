@@ -531,3 +531,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1803. Four original wide-disk fits differentiated both the moving Cholesky metric and active two-sided rolling gaps; all missed the interior gates and their outer extrapolation has a physical sector seam.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1807. The corrected belt carrier stays inside the true collar through every material sector; four refined fits passed jet checks and failed the free shoulder geometry.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1815. Four radial-graph fits retained global embeddedness and the initial diameter ceiling while their interior metric and rolling errors remained large.
