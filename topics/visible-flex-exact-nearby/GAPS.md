@@ -290,3 +290,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [固定整盘度量的两镜轴高度调节](results/R634-fixed-metric-spatial-trace-variations-before-the-two-spherical-mouths.md)需控制全函数的有限修正和曲率。
 
 [两实际近乎平芯接收盘的全圈高度与方向误差](results/R634-marked-heights-at-two-actual-nearly-flat-receivers.md)要更换轮廓消去非零失配。
+
+[两原极盘出发的严格正曲率空间发展](results/R634-strict-positive-spatial-disks-at-both-original-turns-with-small-metric-error.md)空间发展边缘尚未与负带全迹相接。

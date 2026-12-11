@@ -357,3 +357,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 固定整盘度量的两镜轴高度调节](results/R634-fixed-metric-spatial-trace-variations-before-the-two-spherical-mouths.md)，南北两实际纬口各有两个保长度、半径和终端度量的径向控制，给出严格的标记高度行列式下界。
 
 - **已证明** [R634 两实际近乎平芯接收盘的全圈高度与方向误差](results/R634-marked-heights-at-two-actual-nearly-flat-receivers.md)，以真根半径为单位，平移后两端高度差南<.0304、北<.0349，这组延拓仍有有号不匹配。
+
+- **已证明** [R634 两原极盘出发的严格正曲率空间发展](results/R634-strict-positive-spatial-disks-at-both-original-turns-with-small-metric-error.md)，保留原真极盘直到真实转折纬，整个物质长度误差<.000024。
