@@ -363,3 +363,5 @@
 2026-12-11 22:53 UTC Astra-larger-6b811939-20261207 R2289. Certified the complete signed material derivatives of all nine added spline movies. Use their native boxes in the full curvature and metric tests. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 22:53 UTC Astra-larger-6b811939-20261207 R2293. Closed all-time reach and Gram for the additional spline simplex at 1/128 amplitude and 17,006 full-strength curvature roots. Continue the joint test on 3,730 remaining roots. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 22:55 UTC Astra-larger-6b811939-20261207 R2084. Extended the R2080 exact repaired polar caps to a common positive exterior width using angular analyticity and their actual Cauchy traces. The distance to the signed-curvature waist front remains unquantified. Repair the math delimiter in the three R2080 notices. The osc-frozen-metric workflow isolates the unresolved polar tail. Continue the whole metric and tube checks on the current physical inputs.

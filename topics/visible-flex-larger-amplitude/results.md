@@ -303,3 +303,5 @@
 - [R2289](results/R2289-signed-derivative-enclosures-for-nine-continuous-material-splines.md) All nine new physical spline fields have signed whole-time first and second derivative enclosures and displacement below .000061920.
 
 - [R2293](results/R2293-full-time-geometry-of-damped-fifth-level-splines-on-every-fourth-level-sphere.md) Nine added spline directions at 1/128 strength preserve every global geometric and metric gate of the fourth-level sphere. The full twelve-field simplex has 17,006 certified curvature roots.
+
+- [R2084](results/R2084-a-uniform-exact-cauchy-collar-outside-the-prescribed-repaired-cap.md) extends both complete repaired caps past their physical cuts by a single positive width for the entire movie, realizing the original metric exactly there. The extension retains the marked endpoints and uses the cap's true Cauchy data.

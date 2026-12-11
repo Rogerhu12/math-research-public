@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: f6c94971afa81a6b59c054263ae9328d6ce408b5
+Latest README comparison: 052b86f6dfcdecfcea1403ac1bc1234370e8e8af
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/372a05776ffe94e453597af3a6ead6a88f93a844/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. Enclose this selected movie and solve at higher spatial and temporal resolutions to the actual solver tolerance. Use scripts/r2142, scripts/r2146, scripts/r2150 and R2167. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -53,3 +53,5 @@ Latest README comparison: f6c94971afa81a6b59c054263ae9328d6ce408b5
 [R2289](results/R2289-signed-derivative-enclosures-for-nine-continuous-material-splines.md) All nine new physical spline fields have signed whole-time first and second derivative enclosures and displacement below .000061920.
 
 [R2293](results/R2293-full-time-geometry-of-damped-fifth-level-splines-on-every-fourth-level-sphere.md) Nine added spline directions at 1/128 strength preserve every global geometric and metric gate of the fourth-level sphere. The full twelve-field simplex has 17,006 certified curvature roots.
+
+[R2084](results/R2084-a-uniform-exact-cauchy-collar-outside-the-prescribed-repaired-cap.md) extends both complete repaired caps past their physical cuts by a single positive width for the entire movie, realizing the original metric exactly there. The extension retains the marked endpoints and uses the cap's true Cauchy data.
