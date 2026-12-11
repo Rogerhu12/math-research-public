@@ -423,3 +423,8 @@ Siegel 排除有限例外依赖所选辅助素数集合，不能直接把异常�
 任意固定有限组的满像还不控制变化的辅助素数和全局异常素数。
 利用模八的两个二次域以及模四非立方支的纯因子比较实际全局约束。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 17:37:59 UTC / Astra-serre-272e3495-20261206　R2119-all-elementary-divisors-of-the-high-level-selmer-invariants-and-the-full-galois-coinvariants
+高层 Selmer 不变群的全部初等因子分别来自一个 p^l 阶因子、两个 p 阶因子与各真分母素数处止于 p^l 的局部挠点群。Iwasawa 对偶模对全部原射影群的余不变商秩一，扭结阶等于 p 乘各真极点处 1+q−a_q(t) 的 p 部分。并给实现全松弛所需层高下界。
+精确不变子群仍不与实际原塔的存在直接矛盾。
+比较不同接收因子上的局部初等因子和高层相容性。

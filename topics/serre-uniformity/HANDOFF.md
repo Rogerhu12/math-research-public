@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：49c915f121e418afe53ce84d8f3b03efe7f157c7。
+最近读过 README 的提交：a18a00983059ab933ddbac339fb8a6226e107ec7。
 
 ## 近期已证明
+
+- [**R2119-all-elementary-divisors-of-the-high-level-selmer-invariants-and-the-full-galois-coinvariants**](results/R2119-all-elementary-divisors-of-the-high-level-selmer-invariants-and-the-full-galois-coinvariants.md) 已证明。高层 Selmer 不变群的全部初等因子分别来自一个 p^l 阶因子、两个 p 阶因子与各真分母素数处止于 p^l 的局部挠点群。Iwasawa 对偶模对全部原射影群的余不变商秩一，扭结阶等于 p 乘各真极点处 1+q−a_q(t) 的 p 部分。并给实现全松弛所需层高下界。
 
 - [**R2119-the-full-fixed-auxiliary-towers-for-an-integral-four-marking-outside-the-cube-case**](results/R2119-the-full-fixed-auxiliary-towers-for-an-integral-four-marking-outside-the-cube-case.md) 已证明。整 J 非立方并有模四标记时，在每个固定有限辅助素数组上，充分大实际 p 只容许两种完整线性塔联合像，分别仅受模四或模八非分裂正规化子约束。对所有扭曲同时成立。并且充分大 p 时整立方和模八标记不能共存。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-two-pell-sequences-and-eight-residue-classes-for-integral-invariants-with-a-nonsplit-marking-at-eight**](results/R2119-two-pell-sequences-and-eight-residue-classes-for-integral-invariants-with-a-nonsplit-marking-at-eight.md) 已证明。模八保持非分裂正规化子的整 J 无须立方条件即在两条固定 Pell 列中。算出八到四的有理映射 a=3+32(z−1)/(z²−2)²。若 K=D，通过 6000 以下辅助素数检验后模 156993135980040360 只余八行，各有 p 惰性条件。
 
-- [**R2119-at-most-three-high-rational-invariants-per-oriented-denominator-and-an-exponential-separation-otherwise**](results/R2119-at-most-three-high-rational-invariants-per-oriented-denominator-and-an-exponential-separation-otherwise.md) 已证明。固定 p≡1 模三及分母底数 B，在 |J|≥分母、H≥Cp(1+R)log p 且 H/d≥Cp² log p 时，全部分母 B^{pd} 的不同 J 至多 3^{ω(B)+1} 个。每组定向与同一实尖点三次类至多一个，去掉实高度主导假设仍有指数间隔。
-
 ## 当前缺口和工作文件
 
-任意固定有限组的满像还不控制变化的辅助素数和全局异常素数。
+精确不变子群仍不与实际原塔的存在直接矛盾。
 
-利用模八的两个二次域以及模四非立方支的纯因子比较实际全局约束。
+比较不同接收因子上的局部初等因子和高层相容性。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。

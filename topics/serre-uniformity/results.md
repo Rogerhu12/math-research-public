@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-all-elementary-divisors-of-the-high-level-selmer-invariants-and-the-full-galois-coinvariants**](results/R2119-all-elementary-divisors-of-the-high-level-selmer-invariants-and-the-full-galois-coinvariants.md) 已证明。高层 Selmer 不变群的全部初等因子分别来自一个 p^l 阶因子、两个 p 阶因子与各真分母素数处止于 p^l 的局部挠点群。Iwasawa 对偶模对全部原射影群的余不变商秩一，扭结阶等于 p 乘各真极点处 1+q−a_q(t) 的 p 部分。并给实现全松弛所需层高下界。
+
 - [**R2119-the-full-fixed-auxiliary-towers-for-an-integral-four-marking-outside-the-cube-case**](results/R2119-the-full-fixed-auxiliary-towers-for-an-integral-four-marking-outside-the-cube-case.md) 已证明。整 J 非立方并有模四标记时，在每个固定有限辅助素数组上，充分大实际 p 只容许两种完整线性塔联合像，分别仅受模四或模八非分裂正规化子约束。对所有扭曲同时成立。并且充分大 p 时整立方和模八标记不能共存。
 
 - [**R2119-equivariant-cubic-products-at-exponent-twelve-and-a-ray-class-test-for-a-single-original-point**](results/R2119-equivariant-cubic-products-at-exponent-twelve-and-a-ray-class-test-for-a-single-original-point.md) 已证明。在指数 12 用相容提升得到实际三次域中的无额外相位乘积。对每个非整点构造包含全部极点的一份理想，得到三个射线类群中同一理想类阶皆整除 c_p≍p⁴ 的约束，且局部同余在一个对数大小 O(p log p) 的固定整数外阶数恰等于极点阶除以 p。有限位计数的充分门槛下降一因子 p。
