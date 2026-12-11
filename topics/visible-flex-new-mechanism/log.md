@@ -524,3 +524,5 @@
 - [闭球任配准的Hersch中心面积W₁旋转稳定量：可用任两张已定价QC球图与真面积协方差，无需猜全部材钟](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-quantitative-rotation-test-for-the-centered-area-measures-of-two-approximately-isometric-closed-spheres)
 
 - 2026-12-11 18:41:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[同角与转角三盘实算](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#three-real-disks-with-a-free-waist-and-with-signed-material-curvature) 放腰及鞍K后三时.00246914、25时.601629；固定材料角穿零三时.00074688、25时.404868，焦2.14475。须联改内时刻。 直接笛卡尔盘工作流已逐物更换继承输入并接时间区间管检查。
+
+- 2026-12-11 18:59:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[四转中心实物](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#a-single-fourfold-center-and-the-actual-quarter-reflected-end) 1276元160步，三钟对同一中心误.007698、25钟.905509，焦1.249846。已分5/9/17钟接连续加密与两端二阶数据局部化。 临时工作状态已从所提交的源和真盘恢复，直接盘工作流接入实际四转中心场并检查独立时钟。
