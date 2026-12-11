@@ -1,0 +1,283 @@
+name: A second-order material net and continuous mixing of cubic fields
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-projected-hessian-material-net.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9,10,11]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          fourier_commit=e16a1c0f873d3a21cd4b42745a579ce096ab440d
+          cubic_commit=b2426d60c870d65419c8aa3a48b858fc502202d8
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$fourier_commit" "$cubic_commit"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$fourier_commit:.github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml" > r2195.yml
+          git -C rules-main show "$cubic_commit:.github/workflows/larger-6b811939-continuous-cubic-world-fields.yml" > r2199.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          s=Path('r2195.yml').read_text().split("<<'WORLD'\n",1)[1].split("\n          WORLD",1)[0]
+          Path('smooth_world_update.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2199.yml').read_text().split("<<'CUBIC'\n",1)[1].split("\n          CUBIC",1)[0]
+          Path('spatial_cubic.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2195-nonaffine-*
+          run-id: 48892142824
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fourier
+      - name: Fit a continuous global spatial update and compare on an offset material grid
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > projected_hessian.py <<'HESS'
+          """Select cubic ambient fields against two material grids and certify using a tangent net."""
+          from pathlib import Path
+          import glob,hashlib,json,sys
+          import numpy as np
+          import spatial_cubic as B
+          F,J,C,S=B.F,B.J,B.C,B.S
+          LEVELS=((.32,.32),(.19,.40),(.12,.55),(.075,1.))
+          BUDGET=np.array([1000.,900.,20000.])
+          def sample_grid(dims,L,words,curve):
+              coords=J.coords(*dims)
+              meta,op,delta=J.grid(coords,L,words)
+              initial=C.tangent(meta,op.baseline(0.)+op.real(curve(0.)))
+              x,y,q=coords
+              span=np.max(np.diff(q))
+              radius=.5*max(1.56*np.hypot(np.max(np.diff(x)),span),
+                            3.09*S.geom.R*np.hypot(np.max(np.diff(y)),span))
+              return meta,op,delta,initial,radius
+          def relative_net(W,change):
+              # Both matrices use identical material frames, with packed sqrt(2) mixed entry.
+              a,b,c=F.packed(W).T
+              lower=.5*(a+c-np.hypot(a-c,F.SQ*b))
+              assert np.min(lower)>.85
+              return float(np.max(F.sizes(B.lin(W,change)+F.packed(change)/1.e9)/lower))
+          def candidates(t,h,fraction,used,fit,guard):
+              A,W,r=fit;V,T,q=guard
+              fits=B.fitting(A,W,r)
+              words=[];scores=[]
+              base=np.array([F.all_size(r),F.all_size(q)])
+              rem=fraction*np.maximum(0.,BUDGET-used)
+              n=round(fits[0].shape[1]**(1./3.))
+              for c in fits:
+                  cost=B.budget(c,n,h)
+                  length=min(1.,1024.*t,float(np.min(rem/(cost+1.e-30))))
+                  U=B.spline_change(A,c);D=B.spline_change(V,c)
+                  L=B.lin(W,U);Q=F.packed(U)/1.e9
+                  Lg=B.lin(T,D);Qg=F.packed(D)/1.e9
+                  for f in (.25,.50,.75,1.):
+                      s=length*f
+                      score=np.array([max(F.signed(r+s*L+s*s*Q),F.signed(r+s*L,-1)),
+                                      max(F.signed(q+s*Lg+s*s*Qg),F.signed(q+s*Lg,-1))])
+                      # Require a positive gain on both independent design grids.
+                      scores.append(float(np.maximum(0.,np.min((base-score)/(base+.02)))**4))
+                      words.append(s*c)
+              w=np.array(scores)
+              return np.einsum('i,ijk->jk',w,np.array(words))/(w.sum()+1.e-16)
+          def frame(W):
+              a=W[:,0,:];e=a/np.linalg.norm(a,axis=1)[:,None]
+              b=W[:,1,:]-(W[:,1,:]*e).sum(1)[:,None]*e
+              return np.stack([e,b/np.linalg.norm(b,axis=1)[:,None]],axis=1)
+          
+          def projected(H,E):
+              return np.einsum('mis,msjk,maj,mbk->miab',E,H,E,E,optimize=True)
+          
+          def fthird(c):
+              return float(abs(c)@(F.FREQ**3))
+          
+          def fproject(x,E,c):
+              ans=[]
+              for l in range(0,len(x),1024):
+                  sl=slice(l,l+1024);xx=x[sl]
+                  H=np.zeros((len(xx),3,3,3))
+                  for z,((j,mode),w) in enumerate(zip(F.WORDS,c)):
+                      if not w:continue
+                      freq=F.K[z];v=xx*freq
+                      a=np.cos(v);a[:,j]=np.sin(v[:,j])
+                      b=-np.sin(v)*freq;b[:,j]=freq[j]*np.cos(v[:,j])
+                      phi=w*np.prod(a,axis=1)
+                      for k in range(3):
+                          H[:,j,k,k]-=freq[k]**2*phi
+                          for m in range(k):
+                              cross=w*b[:,k]*b[:,m]*a[:,3-k-m]
+                              H[:,j,k,m]+=cross;H[:,j,m,k]+=cross
+                  ans.append(projected(H,E[sl]))
+              return np.concatenate(ans)
+          
+          def cubthird(c,n,h):
+              c=c.reshape(3,n,n,n);i=np.arange(-(n+2),n+3)
+              ix=np.clip(abs(i),0,n-1)
+              w=c[:,ix[:,None,None],ix[None,:,None],ix[None,None,:]].copy()
+              for j in range(3):
+                  shape=[1,1,1];shape[j]=len(i)
+                  w[j]*=np.sign(i).reshape(shape)
+              w[:,abs(i)>=n,:,:]=0;w[:,:,abs(i)>=n,:]=0;w[:,:,:,abs(i)>=n]=0
+              total=0.
+              for j in (1,2,3):
+                  a=np.diff(w,axis=j)
+                  for k in range(j,4):
+                      b=np.diff(a,axis=k)
+                      for z in range(k,4):
+                          d=np.diff(b,axis=z)
+                          multiplicity=(1 if j==z else 3 if j==k or k==z else 6)
+                          total+=multiplicity*np.max(np.sum(d*d,axis=0))
+              return np.sqrt(total)/h**3
+          
+          def cubproject(x,E,c,n,h):
+              c=c.reshape(3,n,n,n);ans=[]
+              for l in range(0,len(x),2048):
+                  sl=slice(l,l+2048);xx=x[sl];nn=len(xx)
+                  basis=[B.card(xx[:,j],h) for j in range(3)]
+                  second=[]
+                  for j in range(3):
+                      y=xx[:,j]/h;u=y-np.floor(y)
+                      second.append(np.stack([1-u,3*u-2,1.-3*u,u],axis=1)/h**2)
+                  H=np.zeros((nn,3,3,3))
+                  for z in range(64):
+                      ix=(z//16,(z//4)%4,z%4)
+                      ids=[basis[j][0][:,ix[j]] for j in range(3)]
+                      coeff=c[:,abs(ids[0]),abs(ids[1]),abs(ids[2])].T*np.stack([np.sign(i) for i in ids],axis=1)
+                      a=[basis[j][1][:,ix[j]] for j in range(3)];b=[basis[j][2][:,ix[j]] for j in range(3)]
+                      for j in range(3):
+                          y=second[j][:,ix[j]]*a[(j+1)%3]*a[(j+2)%3]
+                          H[:,:,j,j]+=coeff*y[:,None]
+                          for k in range(j):
+                              w=coeff*(b[j]*b[k]*a[3-j-k])[:,None]
+                              H[:,:,j,k]+=w;H[:,:,k,j]+=w
+                  ans.append(projected(H,E[sl]))
+              return np.concatenate(ans)
+          
+          def tangential_norm(tensor):
+              sym=.5*(tensor+tensor.transpose(0,3,2,1))
+              return float(np.max(np.sqrt(np.sum(sym**2,axis=(1,2,3)))))
+          
+          def main(part):
+              tables={}
+              for name in sorted(glob.glob('fourier/nonaffine-*.npz')):
+                  with np.load(name,allow_pickle=False) as f:
+                      tables.update({float(t):c[0] for t,c in zip(f['t'],f['weights'])})
+              assert len(tables)==len(F.TS)
+              L,curve=C.previous();S.L0=J.repaired(S.L0,S.d,S.k);S.Lo=J.repaired(S.Lo,S.Do,S.Ko)
+              L=J.repaired(L,59,32);Q,paths=J.spectral()
+              P,op0,dp0=J.grid(J.coords(99,67,73,.5),L,Q)
+              grids=[sample_grid(d,L,Q,curve) for d in [(151,109,127,.353),(189,139,157,.197),(241,171,173,.683)]]
+              ts=F.TS
+              rows=[]
+              for it,t in enumerate(ts):
+                  if it%12!=part:continue
+                  z=curve(t);v=[p(t) for p in paths]
+                  four=J.old_weights(P,op0.baseline(t)+op0.real(z),[dp0.real(p) for p in v])
+                  c=tables[float(t)];start=F.bounds(c);spent=start.copy()
+                  x=[];W=[];base=[];fourier=[];delta=[];r=[]
+                  for G,op,dp,ref,ell in grids:
+                      xx,ww=F.state(t,G,op,dp,z,v,four);uu=B.ftangent(xx,ww,c)
+                      x.append(xx);W.append(ww);base.append(F.residual(ww,ref));fourier.append(uu)
+                      delta.append(np.zeros_like(uu))
+                      r.append(base[-1]+B.lin(ww,uu)+F.packed(uu)/1.e9)
+                  audited=[F.all_size(r[2])];alpha_list=[];limits=[];coarse_list=[];angle_list=[]
+                  check=[max(F.all_size(r[0]),F.all_size(r[1]))];shapes=[np.zeros_like(W[2])]
+                  E=frame(W[1]);Tproj=fproject(x[1],E,c);third=fthird(c)
+                  for h,fraction in LEVELS:
+                      n,A=B.operators(x[0],W[0],h)
+                      m,V=B.operators(x[1],W[1],h);assert m==n
+                      wt=[W[k]+(fourier[k]+delta[k])/1.e9 for k in (0,1)]
+                      coef=candidates(t,h,fraction,spent,(A,wt[0],r[0]),(V,wt[1],r[1]))
+                      spent+=B.budget(coef,n,h)
+                      assert np.max(spent/BUDGET)<1.+1.e-11
+                      for k,grid in enumerate((A,V)):
+                          add=B.spline_change(grid,coef)
+                          delta[k]+=add;r[k]=base[k]+B.lin(W[k],fourier[k]+delta[k])+F.packed(fourier[k]+delta[k])/1.e9
+                      del A,V,grid
+                      for l in range(0,len(x[2]),3072):
+                          sl=slice(l,l+3072)
+                          n2,E=B.operators(x[2][sl],W[2][sl],h);assert n2==n
+                          delta[2][sl]+=B.spline_change(E,coef)
+                      dp,hp=spent[1:];ell=grids[1][4]
+                      g0=2*start[1]+start[1]**2/1.e9
+                      deriv=2*3.023*(2*dp+dp*dp/1.e9)+2*(1.+dp/1.e9)*hp
+                      local=relative_net(W[1],fourier[1]+delta[1])
+                      coarse=local+ell*deriv
+                      Tproj+=cubproject(x[1],E,coef,n,h);third+=cubthird(coef,n,h)
+                      theta=tangential_norm(Tproj)
+                      angle=local+ell*(2*3.023*(2*dp+dp*dp/1.e9)+2*(theta+dp*hp/1.e9))
+                      angle+=ell**2*(third+3*3.023*hp)
+                      g1=min(coarse,angle)
+                      coarse_list.append(coarse);angle_list.append(angle)
+                      mix=(spent[1]-start[1])**2/1.e9
+                      alpha=(128.-g0)/max(128.-g0,g1+mix-g0)
+                      assert 0.<alpha<=1.+1.e-12
+                      true=fourier[2]+alpha*delta[2]
+                      score=F.all_size(base[2]+B.lin(W[2],true)+F.packed(true)/1.e9)
+                      audited.append(score);alpha_list.append(alpha);limits.append(g1)
+                      shapes.append((alpha*delta[2]).copy())
+                      design=0.
+                      for k in (0,1):
+                          compensated=fourier[k]+alpha*delta[k]
+                          design=max(design,F.all_size(base[k]+B.lin(W[k],compensated)+F.packed(compensated)/1.e9))
+                      check.append(design)
+                  quality=np.array(check);weight=np.exp(-np.minimum(700.,(quality-quality.min())/.006))
+                  weight=weight/weight.sum()
+                  mix=fourier[2]+np.einsum('i,ijkl->jkl',weight,np.array(shapes))
+                  ensemble=F.all_size(base[2]+B.lin(W[2],mix)+F.packed(mix)/1.e9)
+                  rows.append(dict(t=float(t),independent=audited,ensemble=ensemble,weights=weight.tolist(),
+                                   alpha=alpha_list,guard_ppb=limits,first_order=coarse_list,second_order=angle_list))
+                  print('CURVED_NET',float(t),audited,ensemble,alpha_list,coarse_list,angle_list,flush=True)
+              out=Path('second-order-net-%d.json'%part)
+              out.write_text(json.dumps(dict(rows=rows,levels=LEVELS),separators=(',',':'))+'\n')
+              print('CURVED_OUT',part,len(rows),hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          HESS
+          python -u projected_hessian.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2211-projected-hessian-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/second-order-net-${{ matrix.part }}.json
