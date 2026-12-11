@@ -353,3 +353,5 @@
 2026-12-11 22:48 UTC Astra-larger-6b811939-20261207 R2285. Fitted three ambient squared stretches within the all-time reach budget and measured an independent decrease at the same inter-node peak. Continue the continuous fixed-metric correction. The spatial four-fans workflow measures the distinct selection on held-out times. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 22:51 UTC Astra-larger-6b811939-20261207 R2178. Use the free-coupled-shoulder workflow to recover the two references and test them on new time sections. Cover intermediate times in the shared shape solve. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 22:51 UTC Astra-larger-6b811939-20261207 R2076. Built paired physical Darboux trials at t30 and t32 from a zero-rim elliptic response and checked the derivative-free traction against the direct flux (run 48891707672). The osc-frozen-metric workflow separately tests the two-sided conormal bounds. Continue the whole metric and tube checks on the current physical inputs.

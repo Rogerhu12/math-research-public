@@ -293,3 +293,5 @@
 - [R2285](results/R2285-three-physical-axis-stretches-lower-the-held-inter-node-peak.md) Three physical squared stretches reduce the 1,734-time held peak from 1.785153 to 1.772674 ppb with all-time reach, displacement and sub-ppm metric bounds.
 
 - [R2178](results/R2178-two-frozen-initial-surfaces-on-eight-unseen-time-sections.md) Solving afresh on the two locked designs gives held twelve-time peaks of 34.00541 and .950285 ppb on the fine space. The worst times for both were absent from design.
+
+- [R2076](results/R2076-a-weak-boundary-flux-for-two-physical-darboux-comparison-heights.md) rewrites exact shoulder traction using only the cap's scalar conormal, with no derivative of that unknown. Two same-rim physical comparisons give midpoint sampled conormal half-width .0006162 and a sampled selected-load envelope below .98459.
