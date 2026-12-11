@@ -1,0 +1,36 @@
+{
+  "quartic_physical_parent": 48892594697,
+  "diameter_grid": 768,
+  "pieces": 8,
+  "boxes": 16,
+  "depth": 2,
+  "spatial": [
+    96,
+    192,
+    384,
+    768,
+    1536,
+    3072
+  ],
+  "cap": 5000,
+  "chart_grids": [
+    [
+      16,
+      128
+    ],
+    [
+      32,
+      256
+    ],
+    [
+      64,
+      384
+    ],
+    [
+      96,
+      512
+    ]
+  ],
+  "input_restoration": "fixed-four-archives",
+  "physical_member": "actual-higher-angular-and-physical-sphere-from-the-saved-eight-power-updates.npz"
+}
