@@ -181,3 +181,5 @@
 - [R2016](results/R2016-three-physical-spectral-developments-on-one-strictly-hyperbolic-shoulder.md) Three nested same-metric grids give 328.37, 27.75 and 3.59 ppm Fourier peaks at the final hyperbolic latitude, with all material traces saved.
 
 - [R2205](results/R2205-three-curvature-guarded-spline-updates-on-the-fixed-redesigned-sphere.md) On the fixed R2138 initial form, local minimax spline corrections reduce the four-phase common-grid maximum from 2.602071 to 2.450430, 2.126454 and 1.777855 parts per billion. Both principal curvatures are checked at every accepted step.
+
+- [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) One redesigned initial metric, material sphere and time interval give independent peaks .737379353, .005937812, .002607810 ppm. The three space-time refinements do not yet reach solver tolerance.
