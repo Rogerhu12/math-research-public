@@ -379,3 +379,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.558.** [A single split anticyclotomic conductor detects every vanishing primary](results/R57-558.md). 取 ℓ≡1 mod 4q，用两个高斯分量之比定义 q 阶角色。每个中心值的素元赋值至少是原下降维数。在 q 分点全分解、两点约化张满时，赋值等于二恰对应原通常主部为零。对每个大 q 都能取到这样的 ℓ。
 
 - **R57.559.** [A single short split prime, nonzero central values and a long Frobenius orbit](results/R57-559.md). 对正下对数密度的 q，各有很多 ℓ≡1 mod 476q 且 ℓ<q^1.493。两原曲线相应整轨道的中心值均非零，有限新 Ш 的 T 核等于原下降。还可同时保证 q 自身在离散对数商上生成。
+
+- **R57.560.** [A linear moment of one fixed algebraic theta section](results/R57-560.md). 由 Finis 的平方公式和分裂处本征截面公式，原通常主部为零等价于某一 ℓ≡1 mod 4q 上的一次矩非零。系数由一个固定旧截面在一条循环挠子群上的平移取值得到，均在 q 非分歧整环中。
