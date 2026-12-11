@@ -774,6 +774,19 @@ def arrow_run(o,x,checkpoint):
     return x
 
 
+def interpolation(size,t):
+    x=np.atleast_1d(t)
+    m=size//2
+    assert m%5==0 and size==2*m+1
+    v=np.clip(2*m*np.minimum(x,1.-x),0,m)
+    left=5*np.minimum(m//5-1,np.floor(v/5).astype(int))
+    f=v-left
+    out=np.zeros((len(x),size))
+    for j in range(6):
+        out[np.arange(len(x)),left+j]=np.prod([(f-k)/(j-k) for k in range(6) if k!=j],axis=0)
+    out[x>.5]=out[x>.5,::-1]
+    return out
+
 def audit_ladder(cfg,K,rows,test,collocation):
     y=np.unique(np.r_[marks(cfg,test["off"]),.000031,.99995])
     phi=np.unique(np.r_[0.,np.pi/2,(np.arange(test["angles"])+test["shift"])*np.pi/2/test["angles"]])
@@ -781,28 +794,27 @@ def audit_ladder(cfg,K,rows,test,collocation):
     else:times=np.linspace(0.,1.,test["clocks"])
     h=len(cfg["arclength_modes"])
     f=material_series(rows)
+    tmap=interpolation(len(rows),times)
     H=[];geo=[];marks_x=[];turns=[]
-    for t in times:
-        a=t*(len(rows)-1)
-        j=min(int(a),len(rows)-2);s=a-j
-        v0,v1=rows[j:j+2]
-        blocks=[]
-        v=f(1-2*t)
-        w=v[:h]-np.array(cfg["arclength_modes"])
-        c=dict(cfg,arclength_modes=v[:h])
-        marks_x.append((1.-s)*oval_points(dict(cfg,arclength_modes=v0[:h]),0.,np.array([0.]))[0,0]+s*oval_points(dict(cfg,arclength_modes=v1[:h]),0.,np.array([0.]))[0,0])
+    chord=np.array([oval_points(dict(cfg,arclength_modes=r[:h]),0.,np.array([0.]))[0,0] for r in rows])
+    marks_x=tmap@chord
+    for row in rows:
+        c=dict(cfg,arclength_modes=row[:h])
         turns.append(np.min(C0(c)/waist(c,0.,np.arange(321)*np.pi/640)[1]))
-        for radial in np.array_split(y,3):
-            o=Surface(cfg,radial,phi,0.)
-            def pose(q):return o.direct(np.r_[K,q[h:]],q[:h]-np.array(cfg["arclength_modes"]),False)
-            X=(1-s)*pose(v0)+s*pose(v1)
-            blocks.append(gram(X).T)
+    for radial in np.array_split(y,3):
+        o=Surface(cfg,radial,phi,0.)
+        def pose(q):return o.direct(np.r_[K,q[h:]],q[:h]-np.array(cfg["arclength_modes"]),False)
+        all_poses=np.stack([pose(row) for row in rows])
+        tables=[]
+        for r,t in enumerate(times):
+            X=np.einsum("i,iakn->akn",tmap[r],all_poses)
+            tables.append(gram(X).T)
             unit=np.ones(o.nodes)
             z=o.local(X,unit,unit,np.zeros((3,o.nodes)),True)
             z["time"]=float(t);geo.append(z)
-            del X,o
-        H.append(np.vstack(blocks))
-    H=np.stack(H)
+        H.append(np.stack(tables))
+        del o,all_poses
+    H=np.concatenate(H,axis=1)
     lo,hi=price_field(H[len(times)//2],H)
     err=np.maximum(hi-1,1-lo)
     ti,jj=np.unravel_index(err.argmax(),err.shape)
@@ -811,7 +823,7 @@ def audit_ladder(cfg,K,rows,test,collocation):
     log("HALF_TEST",collocation=collocation,times=len(times),peak=float(err[ti,jj]),
         pos=[float(times[ti]),float(y[jj//len(phi)]),float(phi[jj%len(phi)])],
         gap=float(marks_x[0]-marks_x[-1]),near_gap=float(marks_x[0]-marks_x[-2]),
-        first=float(rows[0,0]),near_first=float(f(1-2*times[-2])[0]),turn=float(min(turns)),
+        first=float(rows[0,0]),near_first=float(tmap[-2]@rows[:,0]),turn=float(min(turns)),
         focal=worst("focus"),cylinder=worst("cylindrical"),radius=worst("radius"),
         min_z=min(z["min_z"] for z in geo),min_area=min(z["area"] for z in geo))
     log("HALF_PRICE",**time_price(H,times,y,phi,cfg))
@@ -884,6 +896,7 @@ class LiveJets:
 class Frozen:
     def __init__(self,cfg,rows,K,stage):
         self.cfg=cfg;self.K=K
+        self.balance=stage['balance']
         f=material_series(rows)
         self.M=stage["half"]
         m=self.M
@@ -893,7 +906,7 @@ class Frozen:
         t=np.arange(P+1)/self.N
         j=np.minimum(m-1,np.floor(t).astype(int));s=t-j
         J=np.eye(m+1)
-        self.time=((1-s[:,None])*J[j]+s[:,None]*J[j+1])
+        self.time=interpolation(2*m+1,t/(2*m))[:,:m+1]
         h=self.head=len(cfg["arclength_modes"])
         phi=np.unique(np.r_[0.,np.pi/2,(np.arange(stage["angles"])+stage["shift"])*np.pi/2/stage["angles"],stage["angles0"]])
         v=marks(cfg,stage["off"])
@@ -905,7 +918,7 @@ class Frozen:
         Y=geometry(f(0.))
         self.G=tuple(v[None] for v in [dot(Y[1],Y[1]),dot(Y[1],Y[2]),dot(Y[2],Y[2])])
         controls=np.stack([geometry(u) for u in self.fields])
-        positions=(1-s[:,None,None,None,None])*controls[j]+s[:,None,None,None,None]*controls[j+1]
+        positions=(self.time@controls.reshape(m+1,-1)).reshape(len(self.time),*controls.shape[1:])
         self.live=LiveJets(cfg,phi)
         self.active=np.stack(o.active)
         self.cap=o.pole.reshape(6,3,len(v),len(phi))
@@ -1204,6 +1217,16 @@ class Frozen:
         GV+=outer(GC,W);GW+=outer(V,GC)
         turn=1+self.coeff@self.live.turn.T
         extra=(term(turn-.971*C0(cfg)/R,.18)-term(.105-turn,.25))@self.live.turn
+        # Encourage an affine normal-angle law at the clamped waist.
+        # The actual full-field checks use every saved coefficient.
+        decay=1.-np.arange(self.M+1)/self.M
+        H=np.ones_like(self.coeff)
+        H[:,::2]=decay[:,None]
+        Z=self.coeff-H*self.coeff[0]
+        wscale=self.balance/(2*np.arange(1,self.head+1))
+        ratio=np.sign(Z)*term(abs(Z),wscale)
+        extra+=ratio
+        extra[0]-=np.sum(ratio*H,axis=0)
         extra[0]-=term(cfg["gap"]-self.dist,8.)*self.d_dist
         J=self.backward(np.stack([GF,GV,GW,-R*u*N,-R*v*N,-R*w*N]),extra)
         value=(power*cost)**(1./power)
@@ -1237,13 +1260,13 @@ def main():
     for j,stage in enumerate(cfg["frozen"]):
         obj=Frozen(cfg,y,K,stage)
         z=np.zeros(obj.size)
-        assert np.max(abs(obj.compose(z)-y))<2.e-12
+        assert np.max(abs(obj.compose(z)[obj.M]-y[len(y)//2]))<2.e-13
         start=time.monotonic()
         def save(z,name):
             path=out/(name+".npz")
             rows=obj.compose(z)
             assert np.all(rows[obj.M,:obj.head:2]==0.)
-            np.savez_compressed(path,K=K,rows=rows,short=True,chain=True,ladder=True,frozen=False,linked=True,stage=j)
+            np.savez_compressed(path,K=K,rows=rows,short=True,chain=True,ladder=True,frozen=False,linked=True,quintic_xyz=True,stage=j)
             return hashlib.sha256(path.read_bytes()).hexdigest()
         for count,*args in stage["prices"]:
             def fun(u):return obj.price(u,*args)
