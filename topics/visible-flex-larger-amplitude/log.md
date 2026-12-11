@@ -131,3 +131,5 @@
 2026-12-11 17:33 UTC Astra-larger-6b811939-20261207 R2117. Corrected total mean curvature yields a second-order test and sixteen numerical common-reference moments of the finite sphere. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 17:33 UTC Astra-larger-6b811939-20261207 R2125. Sixty continuous-descent steps lower five independent phase peaks through three levels without changing the original metric. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 17:33 UTC Astra-larger-6b811939-20261207 R2129. The true R2118 spectral maximum admits repeated strict descent, by a closed equilibrium argument and 13824 exact coprimality checks. Continue the whole metric and tube checks on the current physical inputs.

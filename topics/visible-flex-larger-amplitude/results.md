@@ -83,3 +83,5 @@
 - [R2117](results/R2117-the-second-order-total-mean-curvature-test-for-a-common-metric.md) A second-order remainder for corrected total mean curvature gives common-metric constraints linear in the target. On the finite sphere sixteen measured discrepancies reach about 5.18e−8.
 
 - [R2125](results/R2125-five-phase-tests-of-continuous-descent-on-the-finite-sphere.md) Three spline spaces reduce all five independent phase peaks, reaching .06600 to .22276 ppm with sampled principal curvatures below 3.004. The geometric step limits are sampled.
+
+- [R2129](results/R2129-strict-descent-of-the-full-spectral-maximum-on-the-fixed-sphere.md) A finite graph of active labels admits strict descent of the true spectral maximum. Exact coprimality in 13824 tests applies it at all R2118 phases, allowing repeated strict decreases on the unchanged metric and interval.

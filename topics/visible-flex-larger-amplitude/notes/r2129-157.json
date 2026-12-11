@@ -1,0 +1,14 @@
+{
+  "source": {
+    "revision": "604286243dd161e7c2a085cc91cbd5f4f6af0560",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "files": [
+      {
+        "name": "exclude_cell.py",
+        "terminator": "EXCLUDE_WORD",
+        "bytes": 3701,
+        "sha256": "9a8a7b50cffb45572338a6d54ce92e1ef813f39aa7162b7baed1b3107e4ab3d2"
+      }
+    ]
+  }
+}
