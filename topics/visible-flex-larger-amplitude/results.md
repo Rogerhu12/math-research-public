@@ -369,3 +369,5 @@
 - [R2015](results/R2015-one-area-form-and-three-integral-constraints-on-the-closed-enneper-movie.md) matches the full material area form, volume and total mean curvature on the same closed moving body while exhibiting its remaining meridian shear.
 
 - [R2082](results/R2082-four-successive-orders-at-one-initial-metric-and-fixed-marked-coordinates.md) At one fixed initial metric and fixed waist marks, four spatial orders give final sampled operator peaks of 2.893, 2.273, .540 and 1.035 ppm on four individual time sections.
+
+- [R2001](results/R2001-a-common-material-grid-from-the-two-product-caps-to-the-moving-belt.md) One graded polar chart joins the true moving caps, arms and belt with all three Gram entries fitted across eight openings. The independent nine-phase spectrum and rolling-ball distances still fail.
