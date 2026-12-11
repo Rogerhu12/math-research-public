@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 41754330bbcab917ae326e27b2abac78b12580fb
+Latest README comparison: 791856e074fab27abf2f6e81c47f06757dcfdcae
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/a7fca009da5ad339a2cf096cafe3f98e7048736f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -69,3 +69,5 @@ Latest README comparison: 41754330bbcab917ae326e27b2abac78b12580fb
 [R2161](results/R2161-a-continuous-blend-of-local-time-expansions-on-the-original-thick-sphere.md) Blending locally expanded position fields yields three continuous coefficient paths on the R2118 target with spatial-grid peaks .806753, .750854 and .736171 ppm.
 
 [R2165](results/R2165-ordinary-radial-support-throughout-the-fixed-thick-movie.md) Throughout the exact finite R2118 movie, ordinary radial projection is a diffeomorphism and the absolute ordinary support exceeds .02.
+
+[R2169](results/R2169-four-unchanged-angular-coefficients-control-every-finite-additive-spline-correction.md) Four protected angular coefficients exclude any positive-area generalized-eigenvalue level at every positive time of the R2118 movie after finite piecewise angular-polynomial corrections.

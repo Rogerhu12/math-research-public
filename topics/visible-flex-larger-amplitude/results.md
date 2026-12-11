@@ -119,3 +119,5 @@
 - [R2161](results/R2161-a-continuous-blend-of-local-time-expansions-on-the-original-thick-sphere.md) Blending locally expanded position fields yields three continuous coefficient paths on the R2118 target with spatial-grid peaks .806753, .750854 and .736171 ppm.
 
 - [R2165](results/R2165-ordinary-radial-support-throughout-the-fixed-thick-movie.md) Throughout the exact finite R2118 movie, ordinary radial projection is a diffeomorphism and the absolute ordinary support exceeds .02.
+
+- [R2169](results/R2169-four-unchanged-angular-coefficients-control-every-finite-additive-spline-correction.md) Four protected angular coefficients exclude any positive-area generalized-eigenvalue level at every positive time of the R2118 movie after finite piecewise angular-polynomial corrections.
