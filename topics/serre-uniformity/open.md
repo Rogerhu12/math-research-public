@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-joint-defects-for-two-free-parameters-of-receiving-fields-in-the-good-supersingular-case**](results/R2119-joint-defects-for-two-free-parameters-of-receiving-fields-in-the-good-supersingular-case.md) 已证明。好约化至扭曲时，取 p^{2s} 个不同接收域，固定点格的饱和商与标记的 Sha 关系群同时满足 |Q||R₀|≥p^{aN}，a=⌊m/2⌋−⌊(b+s−1)/2⌋，N 为域数减一。原第 2b 层在秩增长有指数节省时，模去交域的关系群中有数量级 p^b 的独立大阶元素。
+
+需限制交域之外这些关系的共同增长。 研究更小的局部试验是否能检测这些关系。
+
 [**R2119-a-second-heisenberg-extension-from-the-simplest-cubic-unit-and-the-untwisted-source**](results/R2119-a-second-heisenberg-extension-from-the-simplest-cubic-unit-and-the-untwisted-source.md) 已证明。整 B2 奇参数线上，取最简三次域 F 及 K=F(ω)。由最简三次单位及 (c²+c+1)/3 构造第二个 Heisenberg 扩张，给出 K 上反型三次平面，在 2,p 全分裂。三处导子指数依次为 8,6,2，逐一确定源支撑上分解。
 
 仍需把新反型平面与实际普通类群和标量素数限制相接。 计算单位的反型类在额外不变类上的取值。
