@@ -1,4 +1,4 @@
-name: Develop a whole-sphere Codazzi field from both physical endpoint shapes on their fixed metric
+name: Fit the two free metric rows by exact material arclength normalization on the balanced closed pair
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,17 +11,14 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        case: [0, 1]
-        level: [0, 1]
+        word: [0, 2]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      WORD: '0'
-      CASE: ${{ matrix.case }}
-      LEVEL: ${{ matrix.level }}
+      WORD: ${{ matrix.word }}
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 931b844722a5339047445f6aee59462339882cfd
+      NEW_SOURCE: 990c04a8f0e1c78d6623f3705c473b673b996e32
       LAST_READ: 04f2dc6d770e014fda81b093cf12ae66634c81a6
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -66,7 +63,7 @@ jobs:
           pathlib.Path("tuned_balanced_film.py").write_text(mp["tuned_balanced_film.py"])
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "true_endpoint_hodge.py"
+              assert path == "material_arc_metric.py"
               pathlib.Path(path).write_text(code)
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
@@ -159,7 +156,7 @@ jobs:
           with zipfile.ZipFile(bb) as arc:
               assert sorted(arc.namelist())==["marked-schur.json","marked-schur.npz"]
               for name in arc.namelist():(latest/name).write_bytes(arc.read(name))
-          specs=[({"0":[16492294514,"2aec7263e6d1b9da93a99682c2f4ba6af7f1308041c76a44e14d70efb0989baf"],"1":[16493926322,"c2d27accb319b86d76622c1a08cabab2646605339dacb7b47b41bc525863236e"],"2":[16494045735,"14c54e762cdefb63aa80bd8bb33ca2677116e4c6e7c337b43c33bdb02c29b9db"],"3":[16493837343,"f29caffcf7361061f74841c45e0333c9a153eb8c14e8340c3bc8988f7c0df138"]},"tuned",["tuned-balanced-film.json","tuned-balanced-film.npz"])]
+          specs=[({"0":[16494419252,"8b3b76d32d6a7ec61493e7ca2bc67f9d3d26d8fa774652c1f4eef6f82aedd383"],"2":[16495375662,"2640bb5725a61de6ec74fa2383a28debf58873c262ec5457257f1ed75a1f9488"]},"refined",["true-metric-objective.json","true-metric-objective.npz"])]
           for ids,folder,files in specs:
               item,sha=ids[os.environ["WORD"]]
               url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
@@ -209,16 +206,16 @@ jobs:
           import json,pathlib
           pathlib.Path("median_motion.py").write_text(json.loads(pathlib.Path("median-source.json").read_text())["median_motion.py"])
           PY
-          python -m py_compile true_endpoint_hodge.py tuned_balanced_film.py balanced_belt_film.py complete_cartesian.py boost_and_global_shape.py full_angular_nullspace.py median_motion.py physical_latitudes.py radial_gate.py latitude_movie.py mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py direct_world.py closed_position.py
-          pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3
-      - name: Solve the coupled determinant and sphere-wide Codazzi defects in time
+          python -m py_compile material_arc_metric.py tuned_balanced_film.py balanced_belt_film.py complete_cartesian.py boost_and_global_shape.py full_angular_nullspace.py median_motion.py physical_latitudes.py radial_gate.py latitude_movie.py mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py direct_world.py closed_position.py
+          pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 'jax[cpu]==0.4.38'
+      - name: Differentiate the physical angular inverse integral and fit the two remaining Gram rows
         shell: bash
-        run: python true_endpoint_hodge.py
+        run: python material_arc_metric.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: physical-endpoint-hodge-${{ matrix.case }}-${{ matrix.level }}
+          name: normalized-material-angular-metric-${{ matrix.word }}
           path: |
-            true-endpoint-hodge.json
-            true-endpoint-hodge.npz
+            material-arc-metric.json
+            material-arc-metric.npz
           retention-days: 30
