@@ -413,3 +413,6 @@
 - [第二环面积谐图及三维时变改形](<results/R940-a-time-dependent-combination-of-three-physical-fields-restores-the-focal-window-and-lowers-the-held-tensor-peak-on-the-second-torus.md>)同靶峰降至.335562849，已知焦峰过有限独立网；[75段两端非零极移](<results/R940-a-second-physical-conformal-change-of-the-equal-period-torus-has-explicit-harmonic-moment-responses-and-global-motion-budgets.md>)经严积分仍有45.9296 ppm注册误差下界。
 
 - [双活动中央反演Hu帽的实际跨层](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#moving-the-centrally-opposite-caps-through-the-midplane)。直移与奇环境旋转在同一刚体两签下分别达.83834675和.95722763，超.3D₀；两物的真跨帽弦分别短至.00164734和.03252647，焦和三Gram均失败。另给低于腰面可翻出的曲面盘正定Gauss质量必要窗。
+
+- [双峰 Hu 帽的正定高斯面积](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#certified-positive-definite-gaussian-area-on-the-chiral-initial-disk)。1,385,456 个连续材料胞给出向上正定部分总质量小于 .216462564；在已给腰平面投影条件下，这阻止任精确等距连续上帽越过 z=.02932。
+- [第五球的初形与早期帽](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#初形和早期帽同时变化)。同一半倍率物形分别用 .42、.78 终止的初形修正各受理一件，两套完整系数均已保存，焦与普通弦仍超限。
