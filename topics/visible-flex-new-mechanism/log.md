@@ -542,3 +542,5 @@
 - 2026-12-11 19:44:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 [转角盘整时三接触](results/R940-three-directional-contacts-and-a-sharp-time-enclosure-for-rotating-material-disks.md) 径向共同g逐纬精确消去时间，至多三接触，固定方向内时只需投影。二次混合Gram检验有至多三倍的尖锐保守量，任意升阶有显式余量。 临时环境再次重置，已从已提交参数接回。直接盘工作流接混合张量与自由径向比较。
 
 - [全域正则的两个真实球图及有向面积协方差](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#whole-sphere-positive-angular-charts-and-a-separated-physical-covariance)。真实42段末物与起点球图全域Jac>.4309/.2840，归一面积协方差最大特征值分别>.52173及<.454；这两个球图的面积旋转轨道W₁>.06773。任意注册的共同度量另需两图完整失真预算。
+
+- 2026-12-11 19:55:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[第三对八千五百九十元实端](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#the-boundary-peak-after-exact-insertion-into-the-second-certified-pair) 两网同峰3.07134ppm，位于v=.001712；焦.972951、材签.899921。已续插结及全域检验。 直接盘工作流接上第三对真端场并恢复整域区间验证。
