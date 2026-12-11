@@ -18,6 +18,10 @@ def up(x):
 
 class I:
     def __init__(self,lo,hi=None):
+        if isinstance(lo,I):
+            if hi is not None:raise ValueError('interval and separate upper endpoint')
+            self.lo,self.hi=lo.lo,lo.hi
+            return
         self.lo=np.asarray(lo,dtype=float)
         self.hi=self.lo if hi is None else np.asarray(hi,dtype=float)
 
@@ -44,6 +48,12 @@ class I:
     def ratio(self,p,q):
         if not (p>0 and q>0):raise ValueError('positive integer rational multiplier required')
         return I(down(down(self.lo*p)/q),up(up(self.hi*p)/q))
+
+    def __getitem__(self,key):
+        return I(self.lo[key],self.hi[key])
+
+    def __len__(self):
+        return len(self.lo)
 
     def col(self,j):
         return I(self.lo[...,j],self.hi[...,j])
@@ -147,17 +157,24 @@ def tangent(left,right,R):
     return a,b
 
 
+def scale_polynomial(beta):
+    if isinstance(beta,tuple):
+        if len(beta)!=2 or min(beta)<=0:raise ValueError('positive endpoint denominators required')
+        return [I(a) for a in beta]
+    return [I(1.),I(1.)+I(beta).ratio(1,2),I(1.)]
+
+
 def metric(left,right,R,epsilon,depth=16,beta=0.):
     a,b=tangent(left,right,R)
     N=cross(a,b);D=norm2(N);T=add(norm2(a),norm2(b))
-    bounds=[];q=[I(1.),I(1.)+I(beta).ratio(1,2),I(1.)]
+    bounds=[];q=scale_polynomial(beta)
     for side in (-1,1):
         e=I(1.)+side*I(epsilon)
         tr=add(T,factor(q,2*e),-1)
         det=add(add(D,factor(times(T,q),e),-1),factor(times(q,q),e*e))
         if side==-1:
             bounds.extend((signed_interval(tr,depth),signed_interval(det,depth)))
-        elif beta!=0.:
+        elif isinstance(beta,tuple) or beta!=0.:
             bounds.extend((signed_interval([-x for x in tr],depth),signed_interval(det,depth)))
         else:
             for k in (0,-1):
@@ -173,7 +190,7 @@ def focal(left,right,R,r,depth=16,beta=0.):
     det_h=add(times(h[0],h[2]),times(h[1],h[1]),-1)
     r2=I(r)*I(r)
     tr=add(add(times(g11,h[0]),times(g00,h[2])),factor(times(g01,h[1]),2),-1)
-    q=[I(1.),I(1.)+I(beta).ratio(1,2),I(1.)]
+    q=scale_polynomial(beta)
     t=add(times(D,D),factor(times(q,det_h),r2))
     # Both traces >=0 and both determinants >=0 for I +/- r S.
     tm=add(factor(times(times(D,D),D),4),factor(times(q,times(tr,tr)),r2),-1)
@@ -188,7 +205,7 @@ def two_feet(left,right,R,r,base,other,depth=16,beta=0.):
     v=I(right[other,0])-I(right[base,0])
     d=factors(u,rotate(v,R))
     D=norm2(N);l=norm2(d);c=dot(N,d)
-    q=[I(1.),I(1.)+I(beta).ratio(1,2),I(1.)]
+    q=scale_polynomial(beta)
     return [signed_interval(l,depth,strict=True),signed_interval(add(times(D,times(l,l)),factor(times(q,times(c,c)),4*I(r)*I(r)),-1),depth)]
 
 
@@ -223,3 +240,23 @@ def verify(F,G,white_a,white_b,ticks,r,eps,fun,beta=0.):
         if row['witness'] is not None:
             i,a,b=row['witness'];row['pair']=pairs[i].tolist()
     return dict(metric=m,focal=k,pair=p,ordered_pairs=len(pairs))
+
+def rotate_jet(whole,R):
+    x=I(whole)
+    return rotate(x,R)
+
+
+def verify_spatial_piece(F,G,ticks,r,base,other,node,mesh,denominators,depth=15):
+    """Cover the whole mesh piece and supplied full endpoint material boxes.
+
+    Each entry of F,G encloses the value, both tangent vectors and three
+    spatial Hessian vectors throughout its entire material rectangle.
+    """
+    if mesh<1 or mesh&(mesh-1) or not 0<=node<mesh:
+        raise ValueError('exact dyadic restriction required')
+    R=pose(ticks);F=I(F);G=rotate_jet(G,R)
+    v=I(node/mesh);w=I((node+1)/mesh)
+    left=(I(1.)-v)*F+v*G;right=(I(1.)-w)*F+w*G
+    ident=[[I(float(i==j)) for j in range(3)] for i in range(3)]
+    return dict(focal=focal(left,right,ident,r,depth,beta=denominators),
+                ordered=two_feet(left,right,ident,r,base,other,depth,beta=denominators))

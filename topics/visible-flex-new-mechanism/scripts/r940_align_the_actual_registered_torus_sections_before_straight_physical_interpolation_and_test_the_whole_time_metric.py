@@ -509,6 +509,27 @@ def main():
         free['finite_marked_H_peak']=hmax
         free['area_relative_to_initial']=[min(area)/area[0],max(area)/area[0]]
         save_free(free)
+    # Audit the strongest retained edge on small true material rectangles with
+    # exact endpoint area intervals and the full ordered registered two-jets.
+    chosen=None
+    if free['selected']:
+        edge=max(free['relative_poses_and_clock_denominators'],key=lambda v:max(v['finite_geometry']))
+        chosen=(edge['source_vertex'],edge['target_vertex'],edge['relative_quaternion'],
+                dict(q_ticks=edge['q_ticks'],denominator=free['denominator']),
+                proofs[tuple(free['endpoint_vertices'])])
+    elif S['selected']:
+        k=max(S['selected_edge_indices'],key=lambda idx:edges[idx]['geometry'])
+        edge=edges[k]
+        chosen=(edge['i'],edge['j'],edge['q'],dict(beta_ticks=edge['beta_ticks']),S['endpoint'])
+    if chosen is not None:
+        from true_registered_section_edge_boxes import run as verify_boxes
+        i,j,ticks,profile,cp=chosen
+        try:
+            S['true_spatial_feet_on_one_edge']=verify_boxes(qg,jets,gi,vertices,K,ts,g,layers,
+                new_sections,endpoint_nets,cp,i,j,ticks,profile)
+        except ArithmeticError as exc:
+            S['true_spatial_box_remainder']=str(exc)
+        save()
     S['finished']=True;save()
     print('whole straight physical sections in proper relative poses', {k:S.get(k) for k in
         ('source','baseline','selected','peak_interval','geometry_peak','pose_edges')},flush=True)
