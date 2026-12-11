@@ -151,3 +151,37 @@ On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.5
 The center variables include four even arclength harmonics, the height, 609 horizontal coefficients with their exchanged partners and 319 vertical coefficients. For each of five free disks use a first-variation matrix $J_i$ of the three independent metric entries with the mixed entry scaled by $\sqrt{2}$ in the symmetric matrix norm. Write $J_c$ for the center variation restricted to its 933-dimensional invariant space. The regularized least-squares form for differences $J_i u_i-J_c v$ has an arrowhead matrix. Use the separate Cholesky factors of the free blocks $T_i$ to form a Schur complement in $v$, subtracting $(J_i^T J_c)^T T_i^{-1}(J_i^T J_c)$ per disk. The penalty gradients are pulled through the transpose substitution. Include in this conditioning the first variation of near-active signed principal curvatures through both the derivatives of position and the moving normal. In the actual nonlinear objective the derivative through the varying denominator of the metric comparison is also included. The directional checks have a relative discrepancy below $6.1\cdot10^{-9}$ at one of the three scales in each block.
 
 The first saved field has a smaller sampled full-tensor peak, but has a focal ratio of 1.0524435 near $v=.036952$, $\phi=.2811107$, $t=0$. Its penultimate half-chord difference exceeds .6 times its sampled initial radius. The second field has a larger tensor peak. At the trial radius .2984 its sampled focal ratio is below one, but .2 times its sampled initial radius is about .298514. The sampled minimum divided vertical speed at the finer temporal check is also substantially below the optimization minimum. The two centers differ. The gain in focal ratio is not a fixed-metric refinement. Retain the first saved center separately and include the measured shoulder contacts in a new fixed-center fit.
+
+## A moving center with a nonzero normalized odd bending
+
+Use [script](https://github.com/Rogerhu12/math-research-public/blob/28b3878ca9029467b64397d25a23e3579444424b/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/28b3878ca9029467b64397d25a23e3579444424b/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48892692581, continuing the input of [the two center equations](#the-two-center-equations-in-actual-disk-coordinates). The saved fields are in archive 16579004821 SHA-256 7eb0d60cf3a2ac61c126e41ca1d80e817b392e0ff59fff81e8b159ccc89a2750. fold-0.npz SHA-256 2fbe2659da669794751b06f400b4a330cce1bcaacf2f14dd97e41a15af720d39, fold-1.npz SHA-256 b8003c6134024c32d07503fb5511675d033a087cfe5f9c8505499029c811d029.
+
+Move the central disk $c$ in all 933 even coordinates and solve simultaneously for the 903 free odd coordinates of $x$, fixing its first waist harmonic at $1.2616107488277093$. For the physical frame $D(c)$ put $T=D'(c)x$ and minimize a price on the three entries of $I=\operatorname{sym}(D^T T)$. Its full differential is
+$$
+ \delta I=\operatorname{sym}\{(D'\delta c)^T T+D^T[D'\delta x+D''(\delta c,x)]\}.
+$$
+The arclength primitive is differentiated as well as its acceleration. Central polar log curvature stays fixed. The price per site is $\|I\|_F^2+\gamma\|I\|_F^4/2$, with $\gamma=900,17000$ in succession, plus geometric penalties on the actual disks at $s=0,.012$ on $c+sx$. Use damped normal equations. The directional tests at their best step give relative differences below $2.7\cdot10^{-9}$ and $1.96\cdot10^{-6}$. For reports conjugate **twice** $I$ by the inverse square root of the current central Gram.
+
+|grid and stage|sample peak of first derivative|root mean square of its pointwise spectral norm|
+|---|---:|---:|
+|initial|.04191555|.003697925|
+|after 43 steps|.000103501|.000016891|
+|same field, new grid|.000104705|.000017288|
+|after 56 more steps|.000036085|.000006625|
+|independent 23,100 sites|.000036131|.000006450|
+
+The last independent maximum occurs at $v=.542898$, $\phi=1.41796708$. The largest changed center coefficient differs from its original value by .244045. This is a design of a new central disk. It is not convergence at the old fixed metric. Freeze this last center for the following direct tests of the **nonlinear** positions, with trial tube radius .2984.
+
+|signed amplitude $s$|actual relative Gram peak|focal ratio|
+|---:|---:|---:|
+|0.00000000|1.04360964e-14|0.965284771|
+|0.000100000000|1.42487246e-8|0.965275381|
+|0.00100000000|0.00000141396596|0.965190945|
+|0.00300000000|0.0000127220061|0.965226900|
+|0.00600000000|0.0000508838648|0.965489905|
+|0.0120000000|0.000203518477|0.966020848|
+|0.0200000000|0.000565257293|0.984884395|
+|0.0300000000|0.00127154310|1.02685803|
+|0.0555555556|0.00435644334|1.13428427|
+
+In particular even at .001 the sampled peak exceeds one ppm. At .03 the focal ratio is already above one. The first derivative is much smaller than at the original center, yet a term on the scale of $1.41s^2$ dominates the observed price near zero. The resulting field supplies the actual input for the joint odd-rate and even-acceleration solve, which varies $x$ and the new even $y$ on the **same** central disk and tests finite amplitudes. This differential computation by itself does not give a finite marked flex.

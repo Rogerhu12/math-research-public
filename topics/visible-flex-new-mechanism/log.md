@@ -584,3 +584,5 @@
 - 2026-12-11 22:52:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 已在[整时验证的先行试算](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#limited-covers-preceding-the-36-chord-certificate)补记两个仅径分裂时未封的覆盖。为复原实际控盘、整域有向检验、中心奇偶试验及真实谱联解，更新 .github/workflows/arclength-oval-direct-physical-positions.yml 的输入选择和相应数值依赖。
 
 - 2026-12-11 22:56:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[两段五次实盘](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#two-physical-quintics-with-eleven-controls) 201时谱.00347855时焦1.05244；末谱.00434571焦.99539但初径需更大管。固定前一中心重修。
+
+- 2026-12-11 23:02:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[新中盘非零奇首变](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#a-moving-center-with-a-nonzero-normalized-odd-bending) 固定奇首谐1.26161，联改中盘后首变训练峰.04192降到独网.00003613，实幅.001仍1.414ppm。已固定新中盘联解奇偶二阶。 为读回真实中心，在 .github/workflows/arclength-oval-direct-physical-positions.yml 换入末个中心与速度文件。
