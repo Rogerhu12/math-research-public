@@ -111,7 +111,11 @@ def main(registered,cylinder,times,r,field,output,retained=None):
             terminal=list(root.rglob('third-order-waist-and-independent-horizontal-widths-on-the-fifteen-layer-fifth-sphere.json'))
             if terminal:
                 if len(terminal)!=1 or len(additional)!=1:raise ValueError('ambiguous final whole field')
-                return continuous_trial_exchange(registered,cylinder,r,field,output,(retained,match[0],additional[0],terminal[0]))
+                parents=(retained,match[0],additional[0],terminal[0])
+                mapped=list(root.rglob('coupled-metric-and-both-fundamental-forms-on-the-seventeen-layer-fifth-sphere.json'))
+                if len(mapped)>1:raise ValueError('ambiguous measured physical and metric iterate')
+                if mapped:return coupled_membrane_material(registered,cylinder,r,field,output,parents+(mapped[0],))
+                return continuous_trial_exchange(registered,cylinder,r,field,output,parents)
             return continue_nine(registered,cylinder,r,field,output,retained,match[0],additional[0] if additional else None)
         return exchange(registered,cylinder,times,r,field,output,retained)
     times=np.asarray(times);audit=np.unique(np.r_[times,(times[:-1]+times[1:])/2])
@@ -659,3 +663,214 @@ def continuous_trial_exchange(registered,cylinder,r,field,output,paths):
         val=fast_contact(z,z0,r,cylinder(float(t),q))[0];VV.append([float(t),*val.tolist()])
     (path.parent/'fresh-time-and-material-peak-of-the-seventeenth-sphere-continuation.json').write_text(json.dumps(dict(sites=q.tolist(),values=VV)))
     print('INDEPENDENT LITERAL FULL WORLD',np.asarray(VV)[:,1:].max(0).tolist(),flush=True)
+
+PHASE_CENTERS=np.array([.032,.094,.19,.345,.51,.675,.82,.927,.973])
+PHASE_WIDTHS=np.array([.028,.079,.148,.213,.24,.23,.169,.067,.024])
+
+def disk_modes(q):
+    y,u=q.T;c=PHASE_CENTERS;w=PHASE_WIDTHS
+    d=(y[:,None]-c)/w;s=np.maximum(0,1-d*d)
+    R=s**3;R1=-6*d*s**2/w;R2=(-6*s**2+24*d*d*s)/w**2
+    a=[np.ones(len(q))];au=[np.zeros(len(q))];auu=[np.zeros(len(q))]
+    for j in range(1,5):
+        k=2*np.pi*j;si=np.sin(k*u);co=np.cos(k*u);a.extend((co,si));au.extend((-k*si,k*co));auu.extend((-k*k*co,-k*k*si))
+    a,au,auu=[np.stack(v,axis=1) for v in (a,au,auu)]
+    tensor=lambda rr,ss:(rr[:,:,None]*ss[:,None,:]).reshape(len(q),-1)
+    return np.array([tensor(rr,ss) for rr,ss in ((R,a),(R1,a),(R,au),(R2,a),(R1,au),(R,auu))])
+
+def map_identity(q):
+    z=np.zeros((len(q),6,2));z[:,0]=q;z[:,1:3]=np.eye(2);return z
+
+def pullback(w,d):
+    z=w.copy();J=d[:,1:3];z[:,1:3]=J@w[:,1:3]
+    for out,(i,j) in enumerate(combinations_with_replacement(range(2),2),3):
+        a,b=J[:,i],J[:,j]
+        coef=np.c_[a[:,0]*b[:,0],a[:,0]*b[:,1]+a[:,1]*b[:,0],a[:,1]*b[:,1]]
+        z[:,out]=np.einsum('ni,nic->nc',coef,w[:,3:])+np.einsum('ni,nic->nc',d[:,out],w[:,1:3])
+    return z
+
+def positive_disk_map(q,coef):
+    z=map_identity(q)
+    for at in range(2):
+        h=map_identity(z[:,0]);h[:,:,at]+=(disk_modes(z[:,0])@coef[at]).T
+        z=pullback(h,z)
+    z[:,0,1]%=1.
+    if np.any(z[:,0,0]<0) or np.any(z[:,0,0]>1):raise ValueError('map left raw material disk')
+    return z
+
+def chart_lower_bounds(c):
+    # All stored coefficients are binary64. Rational upward bounds 2 / width and 7 k
+    # exceed both analytic derivative suprema. Only a shear's own derivative matters.
+    norms=[]
+    rad=[Fraction.from_float(float(w)) for w in PHASE_WIDTHS];freq=[0,1,1,2,2,3,3,4,4]
+    for j in range(2):
+        x=np.array(c[j]).reshape(9,9)
+        norms.append(sum(abs(Fraction.from_float(float(x[a,b])))*(2/rad[a] if not j else 7*freq[b]) for a in range(9) for b in range(9)))
+    return [1-v for v in norms]
+
+def material_gram_rows(z,z0,ix,q,make_grad=True):
+    T=z[ix,1:3];t0=z0[ix,1:3];G=T@T.swapaxes(1,2);G0=t0@t0.swapaxes(1,2)
+    h=np.linalg.inv(np.linalg.cholesky(G0));ev,V=np.linalg.eigh(h@G@h.swapaxes(1,2));V=h.swapaxes(1,2)@V
+    if make_grad:
+        b=disk_modes(q[ix]);n=len(ix);bb=np.empty((n,2,3,2,81))
+        for j in range(2):
+            for k in range(2):
+                index=3 if k+j==0 else 5 if k+j==2 else 4
+                bb[:,k,:,j,:]=z[ix,index,:,None]*b[0,:,None,:]+T[:,j,:,None]*b[k+1,:,None,:]
+        bb=bb.reshape(n,2,3,162)
+    rows=[];real=[]
+    for k,sg in ((0,-1),(1,1)):
+        v=V[:,:,k];tv=np.einsum('ni,nic->nc',v,T)
+        if make_grad:
+            d=2*sg*np.einsum('nc,ni,nicp->np',tv,v,bb)
+        else:d=None
+        rows.append(d);real.append(sg*(ev[:,k]-1))
+    return np.concatenate(real),np.concatenate(rows) if make_grad else None
+
+def coupled_membrane_material(registered,cylinder,r,field,output,paths):
+    from scipy.optimize import linprog
+    from scipy.sparse import csr_matrix,eye,hstack,vstack
+    body=[json.loads(p.read_text()) for p in paths]
+    if [len(q['accepted_world_layers']) for q in body[:4]] != [4,5,6,2]:raise ValueError('seventeen physical layers missing')
+    frozen={}
+    def restore(t,q):
+        key=(float(t),id(q))
+        if key in frozen and frozen[key][0] is q:return frozen[key][1]
+        z=registered(float(t),q)
+        for b in body:
+            for a in b['accepted_world_layers']:z=interpolate_layer(z,t,b['times'],a)
+        if any(q is p for p in saved_lattices):frozen[key]=(q,z)
+        return z
+    saved_lattices=[]
+    previous=body[-1];ps=np.asarray(previous['phase_peaks']);told=np.asarray(previous['audit_times'])
+    times=np.unique(np.r_[np.linspace(0,1,9),told[np.argsort(ps,axis=0)[-2:].ravel()]])
+    def lattice(n,m,a,b):
+        y,u=np.meshgrid(np.unique(np.r_[.001,.009,.023,.036,.11,.423,.56,.785,.967,.998,(np.arange(n)+a)/n]),(np.arange(m)+b)/m,indexing='ij')
+        return np.vstack((np.c_[y.ravel(),u.ravel()],[1.,0.]))
+    work=np.unique(np.vstack((lattice(13,31,.371,.617),lattice(19,37,.557,.279))),axis=0)
+    saved_lattices.append(work)
+    bank=[];history=[]
+    def clock(t):
+        j=np.clip(np.searchsorted(times,t,side='right')-1,0,len(times)-2);x=(t-times[j])/(times[j+1]-times[j]);return int(j),x
+    def field_value(t,q,stack,chart=True):
+        j,x=clock(t)
+        if t==0 or not stack:return restore(t,q)
+        if not chart:
+            z=restore(t,q)
+            for a in stack:z=interpolate_layer(z,t,times,a['world'])
+            return z
+        d=map_identity(q)
+        if chart:
+            for a in reversed(stack):
+                c=(1-x)*np.asarray(a['chart'][j])+x*np.asarray(a['chart'][j+1])
+                e=positive_disk_map(d[:,0],c);d=pullback(e,d)
+        z=restore(t,d[:,0]);z=pullback(z,d) if chart else z
+        for a in stack:
+            z=interpolate_layer(z,t,times,a['world'])
+        return z
+    def state(t,q,stack):
+        raw=field_value(t,q,stack,False)
+        z=raw if not stack else field_value(t,q,stack)
+        return z,raw
+    def price(z,raw,z0,t,q):
+        v,info=fast_contact(raw,raw0,r,cylinder(float(t),q))
+        sig=material_gram_rows(z,z0,np.arange(len(q)),q,False)[0].reshape(2,-1).max(0)
+        return np.r_[sig.max(),v[1:]],info,sig
+    # The physical addresses used for focals and both feet stay fixed under material relabeling.
+    audit_q=np.array([[.41313,.21777],[.61871,.73663],[.23173,.50819]])
+    audit_t=.371;ac=np.cos(np.arange(162)*.737).reshape(2,81);ac/=np.linalg.norm(ac)
+    az=restore(audit_t,audit_q);az0=restore(0.,audit_q);ids=np.arange(len(audit_q))
+    value,J=material_gram_rows(az,az0,ids,audit_q)
+    def exact_shift(h):
+        d=positive_disk_map(audit_q,h*ac);w=pullback(restore(audit_t,d[:,0]),d)
+        return material_gram_rows(w,az0,ids,audit_q,False)[0]
+    h=3.e-6;d=(exact_shift(h)-exact_shift(-h))/(2*h);analytic=J@ac.ravel()
+    err=np.max(abs(d-analytic)/(1+abs(analytic)))
+    if err>3e-5:raise ArithmeticError(('physical first and second jets under both shears',err))
+    print('ACTUAL FIFTH-SURFACE TWO-SHEAR LOAD',err,flush=True)
+    raw0=restore(0.,work);z0=raw0
+    pairs=[state(t,work,bank) for t in times];score=[price(*zz,z0,t,work) for zz,t in zip(pairs,times)]
+    before=np.stack([p[0] for p in score]).max(0)
+    def save():
+        path=Path(output)/'new-joint-physical-and-positive-shear-movie-of-the-complete-fifth-sphere.json'
+        tmp=path.with_suffix('.tmp');tmp.write_text(json.dumps(dict(times=times.tolist(),physical_parent=len(previous['accepted_world_layers']),
+          bank=bank,peak=before.tolist(),history=history),separators=(',',':')));tmp.replace(path)
+    save();print('TRUE PARENT OF JOINT TWO-SHEAR AND SPATIAL CHANGE',len(previous['accepted_world_layers']),times.tolist(),before.tolist(),flush=True)
+    for step in range(6):
+        starts=[0];packs=[];groups=[];rhs=[]
+        for j,(t,(z,raw),(v,a,sig)) in enumerate(zip(times,pairs,score)):
+            ix=np.argsort(-sig)[:32];ids=np.unique(np.r_[ix,np.argsort(-sig)[32:90:3]])
+            vv,J=material_gram_rows(z,z0,ids,work)
+            dirs=[]
+            if j:
+                for wid in (.9,1.55):
+                    if step:
+                        # Registered positions and tangents can differ from the raw ones after a shear.
+                        for i in ids[:10]:
+                            x=z[i,0];rad=min(wid*r,.86*(x[2]-field.H))
+                            if rad<.06*r:continue
+                            T=z[i,1:3];G=T@T.T;H=z0[i,1:3]@z0[i,1:3].T
+                            A=np.linalg.solve(G,T);L=.5*A.T@(H-G)@A
+                            dirs.append([dict(kind='gram',center=x.tolist(),normal=[0.,0.,1.],radius=float(rad),
+                                shift=[0.]*3,quadratic=np.zeros((3,3)).tolist(),linear=L.tolist(),site=int(i))])
+                    rows=make_rows(raw,a,field,r,False,wid);dirs.extend([[row] for row in rows if row['kind'] in ('gram','focal')])
+            dirs=[scale_rows(v,float(Fraction(1,3)/max(Fraction(1,3),cap_lip(v)))) for v in dirs]
+            p=len(dirs);nc=162 if j else 0;cols=nc+p;g=[];f=[];ee=2e-5
+            for d in dirs:
+                dz=displacement(z[ids],d);zi=z[ids];zi0=z0[ids];subset=np.arange(len(ids))
+                up=material_gram_rows(zi+ee*dz,zi0,subset,work[ids],False)[0];dn=material_gram_rows(zi-ee*dz,zi0,subset,work[ids],False)[0]
+                g.append((up-dn)/(2*ee))
+            M=np.hstack((J if j else np.empty((len(vv),0)),np.array(g).T if g else np.empty((len(vv),0))))
+            groups.append((j,M,np.zeros(len(vv),int)));rhs.extend(-vv)
+            ci=int(np.argmin(abs(work-np.asarray(a['where']['material'])).sum(1)))
+            ic=np.unique(np.r_[ci,np.argsort(-a['focal'])[:15],np.argsort(-a['dscore'])[:15]])
+            en=a['endpoint'][ic];sub=np.unique(np.r_[ic,en%len(raw)]);idx=np.searchsorted(sub,ic)
+            sg=np.sign(((a['space'][en]-raw[ic,0])*a['N'][ic]).sum(1))
+            args=(a,idx,np.searchsorted(sub,en%len(raw))+len(sub)*(en>=len(raw)),sg,
+                cylinder(float(t),work[[ci]]),[int(np.searchsorted(sub,ci))],r)
+            short=raw[sub];short0=raw0[sub]
+            geom=lambda zz:active_signature(zz,short0,*args)[2*len(ic):]
+            ff=geom(short)
+            for d in dirs:
+                dz=displacement(short,d);f.append((geom(short+ee*dz)-geom(short-ee*dz))/(2*ee))
+            MF=np.hstack((np.zeros((len(ff),nc)),np.array(f).T if f else np.empty((len(ff),0))))
+            groups.append((j,MF,np.repeat([1,2,3],[2*len(ic),len(ic),1])));rhs.extend(-ff)
+            packs.append((nc,dirs));starts.append(starts[-1]+cols)
+        nv=starts[-1];row=[];col=[];dat=[];i=0
+        for j,M,tags in groups:
+            ii,jj=np.nonzero(M);row.extend(i+ii);col.extend(starts[j]+jj);dat.extend(M[ii,jj])
+            row.extend(np.arange(i,i+len(tags)));col.extend(nv+tags);dat.extend([-1.]*len(tags));i+=len(tags)
+        bounds=[]
+        for j,(nc,dirs) in enumerate(packs):
+            bounds.extend([(-.012,.012)]*nc+[(0,1)]*len(dirs))
+            row.extend([i]*len(dirs));col.extend(range(starts[j]+nc,starts[j+1]));dat.extend([1.]*len(dirs));rhs.append(1.);i+=1
+        X=csr_matrix((dat,(row,col)),shape=(i,nv+4));I=eye(nv);Z=csr_matrix((nv,4))
+        MM=vstack((hstack((X,csr_matrix((i,nv)))),hstack((I,Z,-I)),hstack((-I,Z,-I)))).tocsr()
+        ep=[(0,before[0]+.001),(0,before[1]+.0005),(0,before[2]+.0005),(0,before[3]+.00005)]
+        lp=linprog(np.r_[np.zeros(nv),1.,.8,.5,2.5,np.full(nv,.0015)],A_ub=MM,b_ub=np.r_[rhs,np.zeros(2*nv)],
+                   bounds=bounds+ep+[(0,None)]*nv,method='highs')
+        if not lp.success:history.append(dict(solver=lp.message));save();break
+        dc=[np.zeros((2,81)) if not nc else lp.x[starts[j]:starts[j]+nc].reshape(2,81) for j,(nc,dirs) in enumerate(packs)]
+        wr=[[v for i,d in enumerate(ds) if lp.x[starts[j]+nc+i]>1e-11 for v in scale_rows(d,lp.x[starts[j]+nc+i])] for j,(nc,ds) in enumerate(packs)]
+        if max(map(cap_lip,wr))>=Fraction(3,4):raise ArithmeticError('ambient physical correction loses the old diffeomorphism bound')
+        yes=False;w=np.array([1.,.8,.5,2.5])
+        for k in range(9):
+            gain=2.**-k;c=[gain*z for z in dc]
+            if min(min(chart_lower_bounds(zz)) for zz in c)<=Fraction(1,10):continue
+            a=dict(chart=[z.tolist() for z in c],world=dict(times=times.tolist(),gain=gain,knots=wr))
+            trial=bank+[a];new=[state(t,work,trial) for t in times]
+            scores=[price(*z,z0,t,work) for z,t in zip(new,times)]
+            val=np.stack([v[0] for v in scores]).max(0);history.append(dict(step=step,gain=gain,peak=val.tolist()))
+            if w@val>=w@before-1.e-6 or np.any(val>before+np.array([.001,.00051,.00051,.00006])):continue
+            pairs,score,before,bank=new,scores,val,trial;save();yes=True
+            print('ATTAINED WHOLE-SURFACE SHEAR AND PHYSICAL LAYER',len(bank),val.tolist(),float(min(min(chart_lower_bounds(zz)) for zz in c)),flush=True);break
+        save()
+        if not yes:break
+    test=lattice(27,61,.851,.329);saved_lattices.append(test);raw0=restore(0.,test);z0=raw0
+    actual=[]
+    for t in np.unique(np.r_[times,(times[:-1]+times[1:])/2,np.linspace(0,1,23)]):
+        z,raw=state(t,test,bank);v,info,sig=price(z,raw,z0,t,test)
+        extra=fast_contact(z,z0,r,cylinder(float(t),test))[0]
+        actual.append([float(t),*v.tolist(),*extra[1:].tolist()])
+    (Path(output)/'fresh-fifth-sphere-registered-spectrum-and-two-separate-physical-contact-nets.json').write_text(json.dumps(actual))
+    print('INDEPENDENT FULL POSITIONS, REGISTERED GRAM AND BOTH GEOMETRY NETS',np.array(actual)[:,1:].max(0).tolist(),flush=True)
