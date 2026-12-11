@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2083f3cbdd16e046620b6b0b3f34603db3a656a4
+最近读过的提交：0d054ff0102f94b9ee697163fd659e1d50cc6cab
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -40,3 +40,7 @@
 ### R2092：The sextic descent of the marked point tower and its derivative on the strict Mordell–Weil line
 
 对原准规范点塔作真六次下降，任一有非挠点的固定扭在中心的两处限制均严格为零。投影首导由固定有理点的 Nekovář–Rubin 局部配对读取；对 E225，其 Mordell–Weil 部分恰落原两点的严格对数线，且在此线非零当且仅当投影首导非零。所有正秩扭同时给一个固定迹配对的真子空间约束。[完整证明](results/R2092-the-sextic-descent-of-the-marked-point-tower-and-its-derivative-on-the-strict-mordell-weil-line.md)。
+
+### R2093：Many independent finite logarithmic coefficients on the unit support of the ordinary limit form
+
+固定充分大射线素 $p$ 与任意 $k$，每个充分大区间 $[X/2,X]$ 有 $\gg X/\log^2X$ 个平方自由全分裂指标，使 $F_p[m]$ 是单位且 $U_p^k(U_p^2-1)H_p$ 的相应系数有理线性无关。对 $p^{k+2}\le(\log X)^C$ 一致；用半维筛剔惰因子，再在平面格双素上筛抽出坏分裂素的 $1/p$。[完整证明](results/R2093-many-independent-finite-logarithmic-coefficients-on-the-unit-support-of-the-ordinary-limit-form.md)。
