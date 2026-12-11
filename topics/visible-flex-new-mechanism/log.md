@@ -357,3 +357,5 @@
 - 2026-12-11 23:19:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[匀角分段界](results/R940-sharp-temporal-cost-of-the-actual-marked-waist-and-a-cubic-position-remedy.md) 腰线本身十三控可<7e−15；[强制匀角十二次](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#enforcing-the-affine-normal-angle-prescription) 十三盘硬限腰谐，独网.01298、焦1.14298，弱于自由腰谐。 [固定十三盘中心](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#holding-the-actual-symmetric-center-of-the-thirteen-poses) 145钟谱.00374493，细格焦1.10677。增至十九盘时已定位两处腰谐越界。 后续在两处有界腰谐转移后解真实十九盘。
 
 - 2026-12-11 23:20:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[固定中盘的非线性延拓](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#real-nonlinear-correction-away-from-the-odd-tangent) 真幅.012独网谱.9304ppm，.02为5.422ppm，.18为.001535。按自身初径曲率超标，.247外推腰转角越界，改用保首谐的正转角引导。 继续固定首谐并按初径校正曲率。
+
+- 2026-12-11 23:26:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 [无平面镜的空间腰](results/R940-an-antipodal-spatial-geodesic-and-its-exact-common-hyperbolic-collar.md) 固定负曲率带上真等距，双向法管.300；任D₀≤3闭延拓临末除至多可数时刻同得两签。仍须同g全帽和整管。 下步按反足接缝把第三谐空间腰嵌入真实闭盘，检查两帽实施代价。

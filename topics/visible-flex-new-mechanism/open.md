@@ -12,7 +12,7 @@
 
 [此前的实盘与整时问题](notes/R940-time-and-space-questions-through-the-thirteen-control-polynomial.md)。整程全张量证书和 0.81 ppm 两端接续使用不同的球。
 
-[整时固定全张量直弦球](results/R940-a-single-fixed-full-tensor-on-an-entire-thick-motion-by-physical-chords.md) 2135269叶无余，D₀<2.9838、全程reach≥.2984，临末同刻双号材差>.3D₀且异像；单g全M×t谱<.00627。尚需1ppm与冻结后加密。
+[整时固定全张量直弦球](results/R940-a-single-fixed-full-tensor-on-an-entire-thick-motion-by-physical-chords.md) 2135269叶无余，D₀<2.9838、全程reach≥.2984，临末同刻双号材差>.3D₀且异像；单g全M×t谱<.00627。尚需1ppm与冻结后加密。 [无平面镜的空间腰](results/R940-an-antipodal-spatial-geodesic-and-its-exact-common-hyperbolic-collar.md) 固定负曲率带上真等距，双向法管.300；任D₀≤3闭延拓临末除至多可数时刻同得两签。仍须同g全帽和整管。
 
 [0.81ppm双端接全时面积](results/R940-a-thick-motion-retains-the-0-81-ppm-end-tensors-and-the-same-area-tolerance-at-every-material-point.md) 原标端物不改，D₀<2.98、全时管≥.298、双号材差>.89981294492且异像。同g逐点面积误与两端全谱均严小于.81ppm；内时剪切待解。
 

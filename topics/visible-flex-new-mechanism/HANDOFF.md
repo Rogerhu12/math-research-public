@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：d4f40683875e36d9bc40e9496e86f952a1aefb11。
+最近已读公开根与本题 README 的提交：fd553823e8f10e7deaffdc97d60b8c054cbcde04。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -17,6 +17,8 @@
 [匀角分段界](results/R940-sharp-temporal-cost-of-the-actual-marked-waist-and-a-cubic-position-remedy.md) 腰线本身十三控可<7e−15；[强制匀角十二次](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#enforcing-the-affine-normal-angle-prescription) 十三盘硬限腰谐，独网.01298、焦1.14298，弱于自由腰谐。 [固定十三盘中心](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#holding-the-actual-symmetric-center-of-the-thirteen-poses) 145钟谱.00374493，细格焦1.10677。增至十九盘时已定位两处腰谐越界。
 
 [整时固定全张量直弦球](results/R940-a-single-fixed-full-tensor-on-an-entire-thick-motion-by-physical-chords.md) 2135269叶无余，D₀<2.9838、全程reach≥.2984，临末同刻双号材差>.3D₀且异像；单g全M×t谱<.00627。尚需1ppm与冻结后加密。
+
+[无平面镜的空间腰](results/R940-an-antipodal-spatial-geodesic-and-its-exact-common-hyperbolic-collar.md) 固定负曲率带上真等距，双向法管.300；任D₀≤3闭延拓临末除至多可数时刻同得两签。仍须同g全帽和整管。
 
 其他盘及早期障碍见[问题清单](open.md)。限流后已恢复双仓工作。
 

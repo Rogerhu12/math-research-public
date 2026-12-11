@@ -443,3 +443,5 @@
 - [双坡Hu的完整三维双帽物步](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#full-cartesian-changes-of-both-attained-caps)在新独网将整谱差2.50930降至1.78916、反号足比35.35322降至1.13365，材幅仍低于.810。[第五球整帽镜像弦与分带](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#镜像初帽沿完整高度分带的共同二次第一形)给出保初径及硬腰、全时二次第一形相等的有限物理方向，一带释放时两形与全部普通弦的有向分子对单位方向仿射。
 
 - [双坡 Hu 的两个刚体符号与完整材料经度](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#independent-complete-longitude-registration-and-the-two-signed-rigid-poses)使用同一组真实曲面位置，对每个符号在全部标上拟合一次刚体。独网上正签.762098、负签1.060481，所测最大位移.767196；另一物形将焦比降至3.58273。[第五球的第二材料微分](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#从镜像弦保留的切向量到有两个材料坐标的卷曲带)解除一条完整高度叶的固定切长，并保持初凸包及硬腰。
+
+- R940 已证明 [无平面镜的空间腰](results/R940-an-antipodal-spatial-geodesic-and-its-exact-common-hyperbolic-collar.md) 固定负曲率带上真等距，双向法管.300；任D₀≤3闭延拓临末除至多可数时刻同得两签。仍须同g全帽和整管。
