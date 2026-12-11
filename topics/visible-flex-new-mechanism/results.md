@@ -444,3 +444,5 @@
 - [正帽上真负鞍与双矩闭合](results/R940-a-saddle-on-the-axial-support-of-the-rolling-core-joins-two-pi-of-positive-curvature-and-admits-a-two-moment-closure.md) 以连续幅值精确固定其负Gauss质量，合法平行/缩放同时保此质量、面积、总H。17相真实回钟有限模型两号3.52419/3.46763，整时真实参数与共同g仍欠。
 
 - R940 已证明 [整盖两全局积分](results/R940-exact-cartesian-two-jet-derivatives-of-area-and-total-mean-curvature.md) 真两喷给面积与总平均曲率离散精确Jac；两内部XYZ场隐式配齐A,S，保腰极二喷，用于已保存整盖的完整共同度量继续。
+
+- R940 已证明 [归面积实物凸窗](results/R940-finite-world-changes-of-the-torus-admit-convex-Gram-and-area-constraints-through-its-actual-conformal-map-and-final-normalization.md)。原闭环面整数控制的有限幅改形经 Möbius 变换及全局面积归一后，全部切向度量可由同一组世界系数的凸窗约束；分别给出正权求积与连续积分的结论。
