@@ -55,7 +55,7 @@
   ],
   "schedule": [
     {
-      "steps": 50,
+      "steps": 73,
       "angles": 34,
       "off": [
         0.087,
@@ -68,7 +68,7 @@
       "hinge": 0.005,
       "price": 23,
       "orient": 2.1,
-      "mu": 0.000051,
+      "mu": 0.00075,
       "bend": 3.5,
       "focus": 0.952,
       "times": [
@@ -129,7 +129,7 @@
       "half": 8
     }
   ],
-  "continuation": "Independent physical disks on a nested Chebyshev time grid, sharing the one quarter-invariant center. Form the actual normal equations after symmetry reduction, eliminate the off-center blocks, check a dense 49-clock grid after every stage.",
+  "continuation": "Transfer interior clamped spline coefficients from the long boundary jets via the quintic blossom. The reciprocal saddle accelerations and exponential pole curvatures now act on three spans only. Entirely new physical branch through independent cosine clocks and one quarter-invariant center.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
