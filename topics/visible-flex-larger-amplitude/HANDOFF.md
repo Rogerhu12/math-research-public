@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 40d432945f57f053b84f9c1a0d753683602a3742
+Latest README comparison: fd4a267fdb4cc37ec5f214d8c6413ca255cc3581
 
 ### 当前真实闭族与缺口
 
@@ -38,3 +38,5 @@ Latest README comparison: 40d432945f57f053b84f9c1a0d753683602a3742
 [R1937](results/R1937-whole-surface-area-and-curvature-variations-at-the-upright-counterturn.md) The R1925 upright area derivative exceeds 30. For every interior upright flat, any continuous arm retuning cancelling the leading area change must strictly decrease integrated mean curvature. Includes whole-core quadratures.
 
 [R2006](results/R2006-rotational-images-exclude-large-polar-phases-even-at-ppm-accuracy.md) 厚的旋转整像上任意 2 ppm 极坐标相位的全标记误差 <.05D。无镜面对称也可给有严格余量的大相位解加上整像变化，固定输入精化仍须另证。
+
+[R2010](results/R2010-three-quarter-orbits-without-an-equatorial-mirror.md) 无赤道镜面的四分相位全欧氏下界。两个二维凸问题各由至多三轨见证，端情形精确，另有任意纬圈与两极的显式筛。
