@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5ea85bf54badeb435cbcbc3e25530bb320db76ec
+最近读过的提交：9373ca22995cefe02a3e7d03838858057641ebba
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1891：The integral Dwork annulus readings of the original signed determinant and its old vertical parameters
-
-平凡驯角的相邻有号整数之比由原 Mellin 单位所定义的一枚整 Dwork 测度的环带质量和有限个多项式根精确读取。逐个校正规范后的旧竖赋值可确定单层符号，并得 A_n≡±1 mod q^{n−1}，每次激活的真实外理想范数至少为 (q^{n−1}−1)²。[完整证明](results/R1891-the-integral-dwork-annulus-readings-of-the-original-signed-determinant-and-its-old-vertical-parameters.md)。
 
 ### R1892：Simultaneous large class numbers in an ordered cluster with a common rough divisor
 
@@ -43,3 +39,7 @@
 ### R1896：A linear lower bound on the Teichmüller congruence of every exterior prime of the actual marked determinant
 
 对原有号行列式的每个移动外素数 ℓ 证明 n≤(r+1)v_q(ℓ^{q−1}−1)+O_q(1)，其中 r=φ(q−1)/2。通过真正 Teichmüller 轴理想的平衡复乘同源，在各外部剩余特征中用整加法陪集的点重数控制零除子。平凡驯角的每个外素幂因子均至少为 q^{n−1}−1。[完整证明](results/R1896-a-linear-lower-bound-on-the-teichmuller-congruence-of-every-exterior-prime-of-the-actual-marked-determinant.md)。
+
+### R1897：Full difference rank on the prime logarithm fibers and the one missing total
+
+固定旧素数 11 取充分深偶次 CM 导子，闭环所有实际源和完整 p 对数纤维合并。用加法特征、非分裂环面生成元迹及增广对偶排除劈裂，证明固定日志相邻起点差秩恰 p−1，整矩阵满秩 p 当且仅当原 −w 总和非零。另核导子下降和中心化角色混合矩的反射消去。[完整证明](results/R1897-full-difference-rank-on-the-prime-logarithm-fibers-and-the-one-missing-total.md)。

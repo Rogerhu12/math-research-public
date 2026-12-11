@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1897（Full difference rank on the prime logarithm fibers and the one missing total）**。固定旧素数 11 取充分深偶次 CM 导子，闭环所有实际源和完整 p 对数纤维合并。用加法特征、非分裂环面生成元迹及增广对偶排除劈裂，证明固定日志相邻起点差秩恰 p−1，整矩阵满秩 p 当且仅当原 −w 总和非零。另核导子下降和中心化角色混合矩的反射消去。[完整证明](results/R1897-full-difference-rank-on-the-prime-logarithm-fibers-and-the-one-missing-total.md)。
+
 - **R1896（A linear lower bound on the Teichmüller congruence of every exterior prime of the actual marked determinant）**。对原有号行列式的每个移动外素数 ℓ 证明 n≤(r+1)v_q(ℓ^{q−1}−1)+O_q(1)，其中 r=φ(q−1)/2。通过真正 Teichmüller 轴理想的平衡复乘同源，在各外部剩余特征中用整加法陪集的点重数控制零除子。平凡驯角的每个外素幂因子均至少为 q^{n−1}−1。[完整证明](results/R1896-a-linear-lower-bound-on-the-teichmuller-congruence-of-every-exterior-prime-of-the-actual-marked-determinant.md)。
 
 - **R1895（The integral tensor of Frobenius pairs, its full prime-power bound and an absolute twelve）**。用判别式 −w 的全部有理源及 q 线上 Frobenius 对构造无生成元的整张量。在所有大 p 上其阶给整个通常主部的指数上界。任意固定长度相近素数组可令每对张量群阶恰 12n，n 平方自由且粗，目标若失败则所有完整张量最终被 12 杀掉。[完整证明](results/R1895-the-integral-tensor-of-frobenius-pairs-its-full-prime-power-bound-and-an-absolute-twelve.md)。
