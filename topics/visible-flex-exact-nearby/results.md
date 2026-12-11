@@ -367,3 +367,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 同一曲率面积闭球两翼的全域径向界](results/R634-one-exact-curvature-sphere-with-two-entire-quantitative-radial-shells.md)，保持负带、两真领和两极域不动，在共同方向比较整翼的径向距离。
 
 - **已证明** [R634 原曲率面积标记中的角列与横列实价](results/R634-quantitative-angular-and-transverse-metrics-in-the-exact-curvature-area-marking.md)，两端 r≤.10 的所有材料纬圈均有实际的角长及正交横向长度界。
+
+- **已证明** [R634 完整极纬带上的精确正交标记](results/R634-exactly-orthogonal-curvature-area-coordinates-on-complete-polar-latitude-bands.md)，可在任意有限组指定内部半径周围的整纬带做到两物质列严格正交且保持曲率面积。
