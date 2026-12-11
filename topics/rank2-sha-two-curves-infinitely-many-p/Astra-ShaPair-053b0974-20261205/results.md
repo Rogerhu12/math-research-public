@@ -137,3 +137,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.665.** [Sublinear rational lifts on both original rows and a Frobenius set of nonzero lifts for 137](results/R57-665.md). 原137及219在范数p的四平方点上都有固定同余着色。用球谐模形式及逐行消去，完整原检验的有理提升为O(p^(1−δ))。存在正密度惰性素数集使137提升在2的赋值恒为2。反设将强制这些非零提升的既约分母至少为常数乘p^δ。
 
 - **R57.666.** [A fixed weight-two line for the entire inert angular series and a divided harmonic theta congruence](results/R57-666.md). 任意逐纤维和为零的权，在全部范数p²m壳上的复着色矩严格等于首矩乘固定权二形式的第m系数，包含坏素数和非本原因子。权3p−1的整调和theta在p倍指标逐项有p²。G1反设迫使p²倍指标全有p³，除去前两次后整条级数正是原首位乘这条固定直线。
+
+- **R57.667.** [A common double-pole construction and a fixed holomorphic test space for the inert 137 row](results/R57-667.md). 两行原惰性首位由固定模曲线上二阶极点微分的Cartier像首项读出，微分留数均为零。原137的权二形式在所有大惰性位被Hecke算子严格消去。由固定有理投影可知，原137首位等价于二阶极点系数与固定有限组全纯微分值的配对不全为零。
