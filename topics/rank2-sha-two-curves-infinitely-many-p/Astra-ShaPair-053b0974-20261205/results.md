@@ -267,3 +267,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.502.** [The branch product is a first variation of Frobenius trace at the fixed prime 3](results/R57-502.md). 全深度计算分支乘积。以辅助素数处的剩余规范化共同伴随类，分支乘积的离散对数的两倍恰为 3 处迹导数的负值。证明使用全局互反和实际高阶循环，不依赖满像假设。
 
 - **R57.503.** [Independent variation of the fixed trace derivative and both marked readings](results/R57-503.md). 用 3 处惯性及其复乘共轭独立移动迹导数，再用交换子固定迹而移动标记乘积。两者在给定两张原矩阵时仍独立。正上密度的原二次比较不能含这两个新变量。
+
+- **R57.504.** [The actual marked elliptic curves at level six and the CM poles of the normalization](results/R57-504.md). 有理标记在六级对应两条定义在 Q(√73) 的共轭非复乘曲线，二次同源与其共轭的复合为 −2。归一化函数的极点则在原覆盖上给判别式 −384 的复乘点。
