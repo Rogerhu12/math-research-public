@@ -353,7 +353,7 @@
 
 - [六次解析闭球的全时严格法管与双宏](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#an-explicit-analytic-sphere-movie-with-a-material-saddle-and-strict-global-geometry)。D₀<8.687957971、全时reach≥.987、δE>.6366963694、同末两号>3.1426915711/3.0224700196；10活动标+静鞍的全时球角距>.0130012。固定g与精化待付。
 
-- A [四根修正全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 32段同一闭球489757叶证D₀<2.974、管≥.2975、两号标移≥.895、像变正，33钟镜长差<2.072e−12。
+- A [四根修正全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 同一256段D₀<2.974、reach≥.2975、δmat≥.895、δE>0且双轴全谱<2.709e−7。
 
 - [六次解析球真实全钟与两积分改形](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-actual-full-material-flow-and-a-common-area-and-mean-curvature-correction)。原初末面积85.42471/125.98297，17真时的末谱.04399..66.88024。缩放＋有符号平行可精确配面积/总平均曲率，先价新实体全程两号曲率及真实直径。
 
@@ -362,3 +362,13 @@
 - A [两盘能量实物导数](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md) 整上盘任意内标下，腰弧同余弦两端能量积必≥π²(1−ε)/(1+ε)。有限真试函数即能判，梯度直接改物。
 
 - A 在 .github/workflows/ 增加 analytic-oval-common-conformal-density.yml、analytic-oval-nonplanar-latitudes.yml、analytic-oval-moving-boundary-form.yml、analytic-oval-physical-dirichlet-proof.yml，用于两盘共形能量、实际谱与整物理联解。
+
+- A [整盖正则保角坐标](results/R940-a-regular-logarithmic-disk-a-linear-conformal-system-and-an-exact-finite-Gram-test.md) 固定实物使保角二式线性，完整相对谱由面积对数与奇异值比精确给出，极腰正则。
+
+- A [共同密度完整消元](results/R940-eliminating-the-whole-common-density-with-sharp-area-and-length-windows.md) 同材半径两谱包络给尖锐最小误；加精确面积和长度只需截断倒径与阈值两窗，严格可行时保极腰喷。
+
+- A [起伏实纬圈整管与双消元](results/R940-the-actual-horizontal-normal-curvature-on-nonplanar-material-latitudes-and-two-eliminated-scales.md) 同一纬圈高度可变，改以真水平切向c及K/c验整管；纬圈弧钟及两尺度消元后仍直接查全谱。
+
+- A [极点输运与实腰修正](results/R940-polar-orthogonal-frame-transport-with-exact-waist-jet-repair-and-a-global-metric-bound.md) 两个形场与一共同J即可精确拼腰极，Gauss与Codazzi残差两次积分给整球谱上界，不损导数。
+
+- A [整盘能量实物定价](notes/R940-the-actual-dense-caps-and-the-two-disk-energy-price-of-the-physical-repair.md) 旧标末谱.88534。余弦能量乘积.98855π²指向约.0057581的全内标下界，须真改物。
