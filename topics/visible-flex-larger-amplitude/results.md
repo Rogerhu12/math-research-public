@@ -264,3 +264,5 @@
 - [R1791](results/R1791-physical-step-lengths-for-the-saved-common-metric-movies.md) takes 46 new physical trust-region steps from each saved common-metric movie. The 25-time independent tests reached .07054 maximum error in the best word, while all four developed excessive curvature.
 
 - [R1788](results/R1788-the-complete-angular-position-kernel-and-a-relative-two-metric-inverse.md) parametrizes every zero-angular-strain position variation without an inflection divisor and gives a relative nonlinear local right inverse for both angular and mixed metric entries on a noncharacteristic physical annulus. Four complete-position fits remain above tolerance.
+
+- [R1789](results/R1789-two-deformable-saddle-polar-disks-with-unit-tubes-disjoint-from-the-whole-four-turn-belt.md) replaces the planar polar entrances by true deformable negative-curvature disks with a fixed common metric and an open annular extension. All their signed unit normal products are regular, injective and disjoint from each other and from the entire R1777 belt over the full motion. Two connecting annuli still require a common metric and a whole-surface tube.

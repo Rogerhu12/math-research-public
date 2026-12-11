@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 462cad8553b8580553648aede32563bd18bb9a62
+Latest README comparison: 1e1563c271a26540e4f697504cbb2b50fbe5a20b
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/acc6f47187a18ca5c425db2e6b6f1819f37a91a9/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -29,3 +29,5 @@ Latest README comparison: 462cad8553b8580553648aede32563bd18bb9a62
 [R1791](results/R1791-physical-step-lengths-for-the-saved-common-metric-movies.md) takes 46 new physical trust-region steps from each saved common-metric movie. The 25-time independent tests reached .07054 maximum error in the best word, while all four developed excessive curvature.
 
 [R1788](results/R1788-the-complete-angular-position-kernel-and-a-relative-two-metric-inverse.md) parametrizes every zero-angular-strain position variation without an inflection divisor and gives a relative nonlinear local right inverse for both angular and mixed metric entries on a noncharacteristic physical annulus. Four complete-position fits remain above tolerance.
+
+[R1789](results/R1789-two-deformable-saddle-polar-disks-with-unit-tubes-disjoint-from-the-whole-four-turn-belt.md) replaces the planar polar entrances by true deformable negative-curvature disks with a fixed common metric and an open annular extension. All their signed unit normal products are regular, injective and disjoint from each other and from the entire R1777 belt over the full motion. Two connecting annuli still require a common metric and a whole-surface tube.
