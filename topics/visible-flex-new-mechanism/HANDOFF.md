@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：7799b031c0a81a620402889aefe2f917288e12bd。
+最近已读公开根与本题 README 的提交：105ce9b57f93c8abd04fc9b809114bf85a6edada。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,7 @@
 
 [同一闭球末初的整域135ppm](results/R940-two-actual-arclength-end-spheres-have-a-complete-tube-and-a-common-full-tensor-below-135-ppm.md) 两张真实物全域共g误<.000135，64316叶无余，D₀<2.989、两端reach≥.299、材签>.90670570、异像。尚缺内时刻、1ppm与固定解精化。
 
-[两实端的全时管及腰极保度量](results/R940-the-seven-and-a-half-ppm-end-spheres-are-connected-by-a-full-tube-with-the-waist-and-both-polar-metrics-fixed.md) 同一7.5ppm端物全程嵌入，3073265叶无余，D₀<2.989、全时管≥.299、终材签>.901894879、异像。全腰两极与共同g全时一致，内盘误仍须改。
+[全时固定初面积闭球](results/R940-one-initial-area-form-through-a-complete-thick-motion-of-the-third-pair-of-mirrored-spheres.md) D₀<2.989，整程reach≥.29897，同末两号材差>.89992111275、像差正；逐点同初面积、整腰两极同张量且整纬平均联络同。另一版本保两3.25ppm端物。仍欠内盘两向。
 
 [斜镜无迹极喷](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#oblique-return-with-off-node-prices-and-the-two-traceless-polar-entries) 5227元85步，65钟共中心.011059、逐点最优.008778、焦1.00384。中心一谐波回近零，未过。
 

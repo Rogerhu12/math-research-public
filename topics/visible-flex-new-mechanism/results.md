@@ -417,3 +417,5 @@
 
 - [双峰 Hu 帽的正定高斯面积](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#certified-positive-definite-gaussian-area-on-the-chiral-initial-disk)。1,385,456 个连续材料胞给出向上正定部分总质量小于 .216462564；在已给腰平面投影条件下，这阻止任精确等距连续上帽越过 z=.02932。
 - [第五球的初形与早期帽](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#初形和早期帽同时变化)。同一半倍率物形分别用 .42、.78 终止的初形修正各受理一件，两套完整系数均已保存，焦与普通弦仍超限。
+
+- R940 已证明 [全时固定初面积闭球](results/R940-one-initial-area-form-through-a-complete-thick-motion-of-the-third-pair-of-mirrored-spheres.md) D₀<2.989，整程reach≥.29897，同末两号材差>.89992111275、像差正；逐点同初面积、整腰两极同张量且整纬平均联络同。另一版本保两3.25ppm端物。仍欠内盘两向。
