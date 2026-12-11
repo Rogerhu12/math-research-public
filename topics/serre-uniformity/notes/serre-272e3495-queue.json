@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-an-exact-two-isogeny-calibration-and-logarithmic-dyadic-contact-with-both-ordinary-cm-points",
+  "summary": "对 p≡1 mod 4 的普通二进分支，两个有理 CM 标记在 Q(√p) 中的有符号单位指数满足 ν₃=(3(2/p)−2)ν₁。对 p≡5 mod 8 的奇整点，用实际指数差精确确定两个 v₂(J−Jᵢ)，特别 2^{v₂(J−Jᵢ)}≪pH/log p。关键是二同源分布关系、p 处定号与二进单位导数。",
+  "gap": "仍需在同一点控制其余有限素数，尤其高阶接触分散在许多不同素数时。二进单处只给出指数的一个同余类。",
+  "more": "将同一实际指数差投影到全部普通辅助素数，用共同整除而非逐处独立估计来限制接触总量。",
+  "msg": "calibrate the two ordinary CM exponents by a two-isogeny and bound the full dyadic contact"
+ }
+]
