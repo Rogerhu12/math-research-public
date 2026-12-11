@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2177（A logarithmic family of rotation denominators with the exact common inert defect and large individual growth）**。原截面的单个 CM 旋转逆差分在代数坐标下，任删有限多处，普通前缀公分母对数除以 $N\log N$ 的上极限至少四分之一。所有旋转的公因子恰是惯性原导的精确分母，选 $O(\log N\log\log N)$ 个显式范围内的方向即可实现，全部分裂位同时消失。[完整证明](results/R2177-a-logarithmic-family-of-rotation-denominators-with-the-exact-common-inert-defect-and-large-individual-growth.md)。
+
 - **R2175（The unit-radius threshold for short physical jets and one fixed connected trace on algebraic branches）**。对任意给定半径 R>1，固定有限个分裂迹条件已把该圆盘范数至多指数增长（指数足够小）的所有有限阶整数射流压到原截面一线。以整系数辅助方程、单个连通迹和分支点迭代证明，不需预设代数性。若允许删去有限多个素数，任意半径 r<1 都有不可数多个满足两型全部二阶条件的整解。[完整证明](results/R2175-the-unit-radius-threshold-for-short-physical-jets-and-one-fixed-connected-trace-on-algebraic-branches.md)。
 
 - **R2174（Rational norm obstructions after fixing all pro-$p$ paths at marked points of the punctured CM curve）**。密度一普通 p 下，E225 坏余秩迫使维数至少 $(1-o(1))2^p/(p-1)$ 的有理范数障碍，仍可指定切基点及任意固定有限组非扭点之间的所有 pro-p 路径。两槽独立时交商仅阿贝尔，相关点用平衡换位子。另两曲线还允许固定 p 任意秩和有界导出辅助塔。[完整证明](results/R2174-rational-norm-obstructions-after-fixing-all-pro-p-paths-at-marked-points-of-the-punctured-cm-curve.md)。
