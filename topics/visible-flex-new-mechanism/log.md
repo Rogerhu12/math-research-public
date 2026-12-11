@@ -361,3 +361,5 @@
 - 2026-12-11 23:26:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 [无平面镜的空间腰](results/R940-an-antipodal-spatial-geodesic-and-its-exact-common-hyperbolic-collar.md) 固定负曲率带上真等距，双向法管.300；任D₀≤3闭延拓临末除至多可数时刻同得两签。仍须同g全帽和整管。 下步按反足接缝把第三谐空间腰嵌入真实闭盘，检查两帽实施代价。
 
 - 2026-12-11 23:35:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 [0.81ppm与整时开腰带](results/R940-the-thick-area-motion-has-an-open-strip-with-exact-full-metric-for-the-entire-time-interval.md) 同一闭球D₀<2.98、全程管≥.298，两末材签>.89981294492且异像，双端全谱和全时面积误<.81ppm，腰带开集整时全谱精确。也可在中途用非平面腰，两帽剪切待解。 已接反足腰真实北盘的求解工作流，在同一中盘度量下求三次谐波弯曲。
+
+- 2026-12-11 23:37:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十九盘保中心](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#nineteen-physical-positions-after-the-bounded-transfer) 升阶后145钟谱.00298616，649钟查焦1.02688，不能据训练网判管。 把实峰带回后继焦比计算。

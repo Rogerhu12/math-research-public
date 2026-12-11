@@ -335,3 +335,33 @@ Input annulus/twice-1.npz SHA-256 cc5fdef915da95d5eacd8c9653c64449884c4b462c1271
 At .012 the independent price falls from the earlier two-term value $1.0576\cdot10^{-5}$ to $9.3040\cdot10^{-7}$ after a genuine physical correction. At .020 it already exceeds five ppm. At .18 the largest price is near $(v,\phi)=(.038624,1.36253)$ and the largest focal sample is near $(.011696,1.10381)$. At .247 the extrapolated starting coefficients violate the lower turning guard before optimization. This excludes that predictor only. A valid extension can use a positive turning-rate guide with exactly the prescribed first harmonic.
 
 These tests do not prove that the intermediate times match the metric. Also the initial radius at .012 is about 1.55624. The centrally symmetric slice would require a tube radius of at least .31124, which already raises its sampled focal ratio above one. The small-amplitude fit does not certify the requested thickness or displacement. The separate whole-motion fit uses a different center.
+
+## Nineteen physical positions after the bounded transfer
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/6af1c0a420c8368238ae2c7376ed7f03b1e4d968/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/6af1c0a420c8368238ae2c7376ed7f03b1e4d968/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48895924296. Keep the same central tensor as in the preceding thirteen-pose fit. Start from its actual archived stage and apply the two controlled replacements, followed by a degree-eighteen interpolation of the physical disks. The curvature price uses radius .29897.
+
+Input annulus/half-0.npz SHA-256 7d4ea07e16222ff729123d19d3378439b9f122cb45b5fa378e01b627f62eabd7 from archive 16580276217 SHA-256 22e119976041be42f00d057c2ff218adc01eaa67ec5cc1bb8138253ad120043b. archive 16581786913 SHA-256 4fcb8c809150289e6d7c9290b0961007357c07971640fc6e9ba67d851fce8616. half-0.npz SHA-256 1ad4534abbac83c8061505032eb76bedba113e1cbe511a21764aa52686399498. 
+
+The following are finite samples. Here a block is the work between two penalty changes. The radius column is at the initial time only.
+
+|block|steps|peak|focal ratio|cylindrical margin|initial radius|
+|---:|---:|---:|---:|---:|---:|
+|1|510|0.00334660872|0.972712168|0.193691119|1.49375094|
+|2|613|0.00296921915|0.978744564|0.190957240|1.49356451|
+
+|saved stage|independent clocks|relative tensor peak|$(t,v,\phi)$|focal ratio|initial radius|end half-chord difference|penultimate difference|
+|---:|---:|---:|---|---:|---:|---:|---:|
+|0|145|0.00298616154|0.0902777778, 0.143315745, 0.0716556307|1.02692437|1.49363323|0.898103251|0.866391731|
+
+On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.00191345455, 0.863883343, 0.284722222)$. The minimum divided vertical speed is 0.103250256, the minimum divided area is 0.612839206 and the minimum sampled cylinder margin is 0.185603746. 
+The maximum over the local best relative directional differences is 2.14416e-9. The last finite free-comparison window is 0.00277505006 to 0.00277507006, with active pair sampled at 0.000000 and 0.09722222. 
+
+On 61039 independent spatial sites we also take 649 equally spaced angles in the time variable $t=(1-\cos\theta)/2$. At each spatial site the full tensor error relative to the final central tensor is a symmetric matrix trigonometric polynomial of degree at most $2d$. By the degree bound stated [here](../results/R940-sharp-temporal-cost-of-the-actual-marked-waist-and-a-cubic-position-remedy.md) the sampled peak 0.0029934285 gives the uniform-time estimate 0.0030048629. The maximum sampled focal ratio 1.0268821 occurs at $(t,v,\phi)=$0.83957834, 0.0022880000, 0.61596301.
+
+On those same sites use $q=\det G$ and $W$ the matrix of the unnormalized cross product contracted with the spatial second derivatives and multiplied by the proposed radius. The squared focal test is
+$$
+ q^2G-W\operatorname{adj}(G)W\succ0 .
+$$
+The other three tests in order are the divided vertical derivative, the divided dot of the horizontal cross and position, and the squared cylinder margin. The trigonometric degrees are at most $10d,d,3d,10d$. Recover the cosine coefficients $a_k$ by a type-I cosine transform, then first derivatives by the corresponding sine transform. On an angle interval of width $h$ take cubic Hermite controls of the entries and subtract an entrywise remainder $h^4\sum k^4 |a_k|/384$. For the two by two matrix subtract the maximum absolute row sum of this remainder from the least control eigenvalue. There is no positive conclusion if this lower estimate is negative. All transforms and these bounds are evaluated in floating point. No enclosures between spatial sites are assumed.
+
+Sampled minima -1.6814183, 0.10079976, 0.17731181, 0.011787455. Lower estimates including time interiors -1.6829713, 0.10079205, 0.17731181, 0.011787454.
