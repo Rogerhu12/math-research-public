@@ -106,7 +106,7 @@ def continuous_lengths(cfg,a,kn,Ns,out,endpoint_error=None,reference_lower=None)
     result=dict(loss_upper=str(ball(max(limits))),all_time_absolute=str(ball(bound)),
         relative_length_squared=str(ball(relative)),slabs=values)
     path=out/"continuous-actual-meridians.json";path.write_text(json.dumps(result,indent=2))
-    print("CONTINUOUS_ACTUAL_MERIDIANS",json.dumps(dict(result,sha=hashlib.sha256(path.read_bytes()).hexdigest())),flush=True)
+    print("CONTINUOUS_ACTUAL_MERIDIANS",json.dumps(dict({k:v for k,v in result.items() if k!="slabs"},number_of_slabs=len(values),sha=hashlib.sha256(path.read_bytes()).hexdigest())),flush=True)
 
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
