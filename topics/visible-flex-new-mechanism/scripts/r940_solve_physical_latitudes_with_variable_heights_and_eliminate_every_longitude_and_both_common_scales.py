@@ -91,19 +91,22 @@ class Latitude:
         split=np.sqrt(.25*(az-mer)**2+sh*sh+1.e-22)
         k=(l*n-m*m)/det
         horizontal=(Q*Q*l-2*W*Q*m+W*W*n)/(p*p+q*q)
-        if not np.iscomplexobj(x) and min(rho.min(),W.min(),p.min(),horizontal.min())<=0:
-            raise ValueError("height or horizontal tangent")
-        R=cfg["R"];tau=R*k/horizontal;hi=R*(mean+split);lo=R*(split-mean)
+        if not np.iscomplexobj(x) and min(np.min(lam/self.y),np.min(area/self.y))<.02:
+            raise ValueError("degenerate latitude")
+        R=cfg["R"];hi=R*(mean+split);lo=R*(split-mean)
         radius=np.sqrt(H*H+A*A+Z*Z)
         if info:
             def peak(z):
                 h=int(np.argmax(z));i,j=divmod(h,self.na)
                 return [float(z[h]),float(self.u[i]),float(self.a[j])]
-            return dict(radius=peak(radius),focus=peak(np.maximum(hi,lo)),nest=peak(abs(tau)),
+            return dict(radius=peak(radius),focus=peak(np.maximum(hi,lo)),nest=peak(abs(R*k)/np.maximum(abs(horizontal),1.e-15)),
                 min_rho=float(np.min(rho/self.y)),min_z=float(np.min(W/self.y)),
                 min_radial=float(np.min(p/self.y**2)),min_horizontal=float(np.min(horizontal)))
         def cost(x,rate,sharp):return .5*rate*(x+np.sqrt(x*x+sharp**2))
-        guards=[cost(z-cfg["focus"],cfg["bend"],cfg["hinge"]) for z in [hi,lo,tau,-tau]]
+        guards=[cost(z-cfg["focus"],cfg["bend"],cfg["hinge"]) for z in [hi,lo]]
+        guards.extend(cost(z-cfg["focus"]*horizontal,cfg["bend"]*.67,cfg["hinge"]) for z in [R*k,-R*k])
+        guards.extend(cost(z,cfg["orient"],.005) for z in [.20-rho/self.y,.53-W/self.y,
+            .18-p/self.y**2,.089-horizontal])
         if initial:guards.append(cost(radius-cfg["outer"],cfg["price"],cfg["radial_soft"]))
         return np.stack([np.log(speed),lam,lv,along,*guards])
     def integrate(self,V):
