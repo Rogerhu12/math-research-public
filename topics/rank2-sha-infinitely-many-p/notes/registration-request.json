@@ -3,39 +3,32 @@
   "supplements": [],
   "entries": [
     {
-      "number": 1817,
-      "source": "notes/2026-12-11-four-small-cm-multipliers-and-one-bounded-generator-with-all-study-factors-admissible.md",
-      "result": "results/R1817-four-small-cm-multipliers-and-one-bounded-generator-with-all-study-factors-admissible.md",
-      "title": "Four small CM multipliers and one bounded generator with all study factors admissible",
-      "summary": "每个大倍增区间有下界为 X/log²X 量级的分裂导子，所有研究因子均大且合用，四个固定小次数复乘同时生成完整单侧轨道。"
+      "number": 1822,
+      "source": "notes/2026-12-11-a-self-dual-integral-fourier-law-and-equal-denominators-at-both-primes-in-the-entire-cm-tower.md",
+      "result": "results/R1822-a-self-dual-integral-fourier-law-and-equal-denominators-at-both-primes-in-the-entire-cm-tower.md",
+      "title": "A self-dual integral Fourier law and equal denominators at both primes in the entire CM tower",
+      "summary": "任意阶归一逆差分在全核上的有限 Fourier 变换交换共轭方向，连通与平展两处的最小系数赋值逐层完全相同。"
     },
     {
-      "number": 1818,
-      "source": "notes/2026-12-11-one-fixed-rational-function-and-four-fixed-differences-on-the-entire-division-algebra.md",
-      "result": "results/R1818-one-fixed-rational-function-and-four-fixed-differences-on-the-entire-division-algebra.md",
-      "title": "One fixed rational function and four fixed differences on the entire division algebra",
-      "summary": "一个固定有理函数在完整除点代数上的四个固定四次差分，整系数障碍的阶精确读取原二、三阶矩的共同整除。"
+      "number": 1823,
+      "source": "notes/2026-12-11-exact-layer-growth-and-the-first-denominator-of-every-normalized-inverse-from-one-etale-series.md",
+      "result": "results/R1823-exact-layer-growth-and-the-first-denominator-of-every-normalized-inverse-from-one-etale-series.md",
+      "title": "Exact layer growth and the first denominator of every normalized inverse from one étale series",
+      "summary": "每个归一逆差分的首个分母层及此后增长由同一平展级数给出。三次只用原二、三次系数，更高阶有截断对数修正。"
     },
     {
-      "number": 1819,
-      "source": "notes/2026-12-11-a-joint-residue-obstruction-for-all-four-maps-and-linear-degree-on-every-division-orbit.md",
-      "result": "results/R1819-a-joint-residue-obstruction-for-all-four-maps-and-linear-degree-on-every-division-orbit.md",
-      "title": "A joint residue obstruction for all four maps and linear degree on every division orbit",
-      "summary": "四个映射有同一保留原标记的留数泛函，排除任意有理函数的共同差分表示。即使自动可解的二次差分在有限轨道也需要至少线性次数。"
+      "number": 1824,
+      "source": "notes/2026-12-11-the-entire-finite-flat-division-algebra-and-the-exact-two-variable-order-without-a-character-projection.md",
+      "result": "results/R1824-the-entire-finite-flat-division-algebra-and-the-exact-two-variable-order-without-a-character-projection.md",
+      "title": "The entire finite flat division algebra and the exact two-variable order without a character projection",
+      "summary": "普通素数幂的完整有限平坦除点代数无须预选角色，增广理想幂的余类阶恰由原二变量级数的有限窗口给出，含所有非本原层。"
     },
     {
-      "number": 1820,
-      "source": "notes/2026-12-11-the-connected-and-etale-ordinary-axes-of-the-fixed-rational-function-at-every-large-split-prime.md",
-      "result": "results/R1820-the-connected-and-etale-ordinary-axes-of-the-fixed-rational-function-at-every-large-split-prime.md",
-      "title": "The connected and étale ordinary axes of the fixed rational function at every large split prime",
-      "summary": "取实际复乘 Frobenius 生成元，旧标记可置换而保留原权。每个充分大分裂素数的连通及平展两轴都满足原通常 Selmer 阶数下界。"
-    },
-    {
-      "number": 1821,
-      "source": "notes/2026-12-11-one-trace-normalized-third-inverse-in-the-full-integral-tower-of-every-sifted-conductor.md",
-      "result": "results/R1821-one-trace-normalized-third-inverse-in-the-full-integral-tower-of-every-sifted-conductor.md",
-      "title": "One trace-normalized third inverse in the full integral tower of every sifted conductor",
-      "summary": "每条筛过的除点塔有唯一逐层迹零的三次逆差分，满足精确分布。塔外分母恒定，原主部均无限时连同原点的整插值在各层同时成立。"
+      "number": 1825,
+      "source": "notes/2026-12-11-an-equivalence-on-the-entire-first-division-scheme-and-sifting-every-other-study-factor.md",
+      "result": "results/R1825-an-equivalence-on-the-entire-first-division-scheme-and-sifting-every-other-study-factor.md",
+      "title": "An equivalence on the entire first division scheme and sifting every other study factor",
+      "summary": "在完整第一层除点群概形上，筛去所有其他小因子及异常因子后的三次或四次差分失败与原曲线无穷多通常有限等价。两条单侧也可同时保留。"
     }
   ]
 }
