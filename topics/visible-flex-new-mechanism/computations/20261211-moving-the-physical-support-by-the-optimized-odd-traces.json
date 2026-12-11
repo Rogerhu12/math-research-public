@@ -130,14 +130,12 @@
   ],
   "schedule": [
     {
-      "steps": 16,
-      "angles": 81,
+      "steps": 22,
+      "angles": 79,
       "shift": 0.451,
       "times": [
         0,
-        0.25,
         0.5,
-        0.75,
         1
       ],
       "off": [
@@ -148,29 +146,25 @@
         0.743,
         0.928
       ],
-      "bend": 10,
-      "price": 38,
-      "focus": 0.96,
-      "stay": 0.5,
+      "bend": 28,
+      "price": 98,
+      "focus": 0.97,
+      "stay": 0.18,
       "slabs": 16,
-      "mu": 0.00002,
-      "energy_price": 13,
-      "energy_goal": 1.0000001,
-      "traces": 3
+      "mu": 0.00024,
+      "energy_price": 140,
+      "energy_goal": 1.000001,
+      "traces": 5
     },
     {
-      "steps": 26,
-      "angles": 115,
+      "steps": 36,
+      "angles": 107,
       "shift": 0.216,
       "times": [
         0,
-        0.125,
         0.25,
-        0.375,
         0.5,
-        0.625,
         0.75,
-        0.875,
         1
       ],
       "off": [
@@ -183,23 +177,23 @@
         0.869,
         0.979
       ],
-      "bend": 27,
-      "price": 88,
-      "focus": 0.964,
-      "stay": 0.31,
+      "bend": 62,
+      "price": 180,
+      "focus": 0.976,
+      "stay": 0.094,
       "slabs": 32,
-      "mu": 0.000003,
-      "energy_price": 39,
-      "energy_goal": 1.0000001,
-      "traces": 5
+      "mu": 0.00016,
+      "energy_price": 350,
+      "energy_goal": 1.000001,
+      "traces": 7
     }
   ],
   "sources": [
     {
-      "id": 16502594251,
-      "zip": "4218c62d952e58cfef8028bb629d4bb1552ffe83e92d8328259cc89fa4b3ea3d",
-      "sha": "3a45db1753a2ac4718478dcae81dc806270679b8cdbf717bba647d20b67c9e9e",
-      "input": "annulus/dense-actual.npz"
+      "id": 16504591846,
+      "zip": "ece1ed73e64da19c3d3a1ee6bf89c3606d7234f80c424f3a9fa6c7914146b2f7",
+      "sha": "2f7d2375e167756b76c989587ce159794f1b8d4b3d05871ace7d535ac8c92ea5",
+      "input": "annulus/four-angle-1.npz"
     }
   ],
   "scale": 2.2368139693559326,
@@ -240,12 +234,12 @@
     1
   ],
   "potential_modes": 20,
-  "hinge": 0.00025,
-  "radial_soft": 0.00011,
+  "hinge": 0.0004,
+  "radial_soft": 0.000125,
   "linearization": "explicit support two-jets and total-area differentiation, independent of source indentation",
   "source_potential_modes": 11,
   "equations": "One W, its own pole-to-waist length, physical area, total mean curvature, two actual axis lengths, the full three registered components and both relative eigenvalue hinges. All physical caps and scalar fields vary.",
-  "continuation": "Change the actual physical supports in the tangent spaces of area, total mean curvature and both lengths. Reduce the negative parts of the eigenvalues of the minimized boundary forms minus the identity while retaining both signed curvature guards. Compare with independent larger boundary subspaces and more clocks.",
+  "continuation": "Use the changed endpoints and all accepted controls after restoring the physical chart. Preserve their four new integral targets. Increase the odd subspaces and use a smooth two-sided focal and radius price. Re-optimize the trace extension at every trial and report both independent eight-trace spectra before and after actual physical motion.",
   "registration_pole_cutoff": 0.09,
   "inspect_times": [
     0,
@@ -296,5 +290,6 @@
   "odd_modes": 15,
   "angular_quadrature": 73,
   "radial_quadrature": 10,
-  "test_traces": 6
+  "test_traces": 8,
+  "shoulder": 8
 }
