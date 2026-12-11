@@ -162,6 +162,7 @@ jobs:
                   tabs=[B.operators(x,w,h) for h,s in HW]
                   total=sum(3*q[0]**3 for q in tabs)
                   word=np.zeros(total);chosen=word.copy();best=F.all_size(initial)
+                  selected=initial.copy()
                   matrices=[];ys=[];hist=[best]
                   if t>0:
                       for step in range(10):
@@ -172,8 +173,23 @@ jobs:
                           cc=blocks_vec(new,tabs);d=combined(tabs,cc)
                           linear=initial+B.lin(wc,d)
                           val=F.all_size(linear);hist.append(val)
-                          if val<best:
-                              best=val;chosen=new.copy()
+                          # Each cut solution may extrapolate far outside the active
+                          # rows. Minimize the actual full design spectral norm along
+                          # the segment from the strongest previously accepted word.
+                          direction=linear-selected
+                          lo=0.;hi=1.
+                          for _ in range(14):
+                              a=(2*lo+hi)/3.;b=(lo+2*hi)/3.
+                              if F.all_size(selected+a*direction)<=F.all_size(selected+b*direction):hi=b
+                              else:lo=a
+                          for fraction in (.5*(lo+hi),1.):
+                              value=F.all_size(selected+fraction*direction)
+                              if value<best:
+                                  candidate=chosen+fraction*(new-chosen)
+                                  improved=selected+fraction*direction
+                                  break
+                          else:continue
+                          chosen=candidate;selected=improved;best=value
                   cc=blocks_vec(chosen,tabs)
                   cost=sum(B.budget(a,n,h) for a,(n,A),(h,s) in zip(cc,tabs,HW))
                   clip=min(1.,1024.*t,float(np.min(np.maximum(0.,N.BUDGET-start)/(cost+1.e-30))))
