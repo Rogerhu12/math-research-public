@@ -162,6 +162,20 @@ def main():
         mag=marked(*end,weights);peak=max(np.max(abs(z[0])) for z in rows);margin=min(z[1].min() for z in rows)
         merit=peak+cfg['geometry_weight']*max(-margin,0)+cfg['motion_weight']*max(.3*d+cfg['mark_slack']-min(mag),0)
         return np.r_[merit,peak,margin,d,mag],rows
+    # Independently differentiate one nonzero equal-area deformation in the two angular directions.
+    tprobe=.375;sc=section(clock(tprobe)@P);b=mixed(sc)
+    v=.04*np.sin(np.arange(m)+.3);h=sup.action(b,v)
+    sample=joint.sphere(1)[0]@Rotation.from_rotvec([.09,-.13,.05]).as_matrix()
+    st=Sites(axes,sample).field(sc,sup);X,N,dir0,J,JN,Q=st
+    derivatives=core.frames(N)@(J+np.einsum('nkij,k->nij',Q,h)@JN)
+    e=normal_frame(sample);eps=1.2e-5
+    errors=[]
+    for k in range(2):
+        aa=core.normalize(sample-eps*e[:,:,k]);bb=core.normalize(sample+eps*e[:,:,k])
+        ya=positions(Sites(axes,aa).field(sc,sup),h);yb=positions(Sites(axes,bb).field(sc,sup),h)
+        errors.append(np.max(abs((yb-ya)/(2*eps)-derivatives[:,:,k])))
+    assert max(errors)<2e-6 and np.linalg.norm(h)>1e-9,(errors,b,h)
+    print('NONZERO EXACT-LEVEL SUPPORT TWO-DIRECTION PHYSICAL JACOBIAN',np.linalg.norm(b),np.linalg.norm(h),errors,flush=True)
     history=[];trials=[];e0=6e-7
     for it in range(cfg['steps']+1):
         st,rows=evaluate(P,scoef,False,True)
