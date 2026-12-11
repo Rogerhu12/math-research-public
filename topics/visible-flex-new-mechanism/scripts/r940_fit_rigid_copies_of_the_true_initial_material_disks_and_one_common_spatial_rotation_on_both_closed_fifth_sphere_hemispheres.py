@@ -178,27 +178,122 @@ def commuting_rotation(K,index):
     q=np.zeros(4);q[i]=np.cos(best/2);q[j]=np.sin(best/2)
     return q,upper
 
-def fit_quaternion(a,b,z0,zt,r,anchor,previous=None):
+
+
+def multiply(a,b):
+    return np.r_[a[0]*b[0]-a[1:]@b[1:],a[0]*b[1:]+b[0]*a[1:]+np.cross(a[1:],b[1:])]
+
+
+def conjugate(a):
+    return a*np.array([1.,-1.,-1.,-1.])
+
+
+def moment_tables():
+    unit=np.eye(4);d=np.empty((3,4,4));back=d.copy();moment=np.empty((3,3,4,4))
+    for i,q in enumerate(unit):
+        for j,p in enumerate(unit):
+            d[:,i,j]=2.*multiply(p,conjugate(q))[1:]
+            back[:,i,j]=2.*multiply(conjugate(q),p)[1:]
+            for k,e in enumerate(unit[1:]):
+                x=multiply(multiply(p,e),conjugate(q))
+                y=multiply(multiply(q,e),conjugate(p))
+                moment[:,k,i,j]=(x+y)[1:]
+    return d,back,moment
+
+
+D,BACK,MOMENT=moment_tables()
+UNIT=np.diag([1.,1.,1.,1.,0.,0.,0.,0.])
+EYE=np.eye(4)
+
+
+def blocks(top,cross,bottom=None):
+    K=np.zeros((*top.shape[:-2],8,8))
+    K[...,:4,:4]=top;K[...,:4,4:]=cross;K[...,4:,:4]=cross.swapaxes(-1,-2)
+    if bottom is not None:K[...,4:,4:]=bottom
+    return K
+
+
+def pose_squared(form,a,b,w):
+    cross=np.einsum('...i,ijk->...jk',a,D)+np.einsum('...i,ijk->...jk',b,BACK)
+    return blocks(form(a,b),w[...,None,None]*cross,(4*w*w)[...,None,None]*EYE)
+
+
+def pose_triple(form,a,b,w):
+    """Three rows a[i]+Rb[i]+w[i]d. Each cross-hemisphere weight may be different."""
+    k=np.zeros((*a[0].shape[:-1],4,4))
+    for i in range(3):
+        j=(i+1)%3;l=(i+2)%3
+        dz=np.einsum('...i,ijk->...jk',np.cross(a[j],a[l]),D)
+        dz+=np.einsum('...i,ijk->...jk',np.cross(b[j],b[l]),BACK)
+        mix=a[l][...,None]*b[j][...,None,:]-a[j][...,None]*b[l][...,None,:]
+        dz+=np.einsum('...ij,ijmn->...mn',mix,MOMENT)
+        k+=w[i][...,None,None]*dz
+    return blocks(form(a[0],b[0],a[1],b[1],a[2],b[2]),k/2.)
+
+
+def physical_parameters(raw,scale):
+    length=np.linalg.norm(raw[:4])
+    if length<1.e-10:raise ValueError('zero physical rotation')
+    q=raw[:4]/length;shift=scale*raw[4:];dq=(EYE-np.outer(q,q))/length
+    v=np.r_[0.,shift]
+    p=.5*multiply(v,q)
+    tangent=np.zeros((8,7));tangent[:4,:4]=dq
+    tangent[4:,:4]=.5*np.column_stack([multiply(v,e) for e in EYE])@dq
+    tangent[4:,4:]=.5*scale*np.column_stack([multiply(e,q) for e in EYE[1:]])
+    return np.r_[q,p],tangent
+
+
+def improve_pose(K,seeds,r):
+    """Finite construction minimax. All prices of a proposed shift use its actual rigid pose."""
+    if r<=0. or not len(seeds):raise ValueError('invalid physical pose search')
+    scale=float(r)
+    def value(a):
+        x,_=physical_parameters(a,scale)
+        return float(np.max((K@x)@x))
+    def objective(a):
+        try:x,jac=physical_parameters(a,scale)
+        except ValueError:return 1.e15,np.zeros(7)
+        d=K@x;v=d@x;peak=max(v);w=np.exp(34.*(v-peak));s=sum(w)
+        return float(peak+np.log(s)/34.),2.*(w@d)@jac/s
+    opts=[]
+    for q,shift in seeds:
+        a=np.r_[q,np.clip(np.asarray(shift)/scale,-1.,1.)]
+        opts.append((value(a),a))
+    for _,start in sorted(opts,key=lambda v:v[0])[:2]:
+        result=minimize(objective,start,jac=True,method='L-BFGS-B',
+                        bounds=[(None,None)]*4+[(-1.,1.)]*3,
+                        options={'maxiter':40,'ftol':2.e-12,'maxls':25})
+        if np.all(np.isfinite(result.x)) and np.linalg.norm(result.x[:4])>.1:
+            opts.append((value(result.x),result.x))
+    peak,x=min(opts,key=lambda a:a[0])
+    q=x[:4]/np.linalg.norm(x[:4])
+    return q,scale*x[4:],float(peak)
+
+
+def fit_quaternion(a,b,z0,zt,r,anchor,weights,previous=None,previous_shift=None):
     T0=z0[:,1:3];T=zt[:,1:3]
     inv0=np.linalg.inv(np.linalg.cholesky(T0@T0.swapaxes(1,2)))
     inv=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(1,2)))
     cross=np.cross(T[:,0],T[:,1]);size=np.linalg.norm(cross,axis=1)
     normal=cross/size[:,None];lower=.85*size
     a1,a2=a[:,1],a[:,2];b1,b2=b[:,1],b[:,2]
-    orient=determinant(a1,b1,a2,b2,normal,np.zeros_like(normal))
-    pieces=[1.4*(I4-orient/lower[:,None,None])]
+    w1,w2=weights[:,1],weights[:,2];zero=np.zeros(len(a1))
+    orient=pose_triple(determinant,(a1,a2,normal),(b1,b2,np.zeros_like(normal)),(w1,w2,zero))
+    pieces=[1.4*(UNIT-orient/lower[:,None,None])]
     for angle in np.pi*(np.arange(12)+.19)/12:
         e=np.array([np.cos(angle),np.sin(angle)])
-        v=e@inv0;g=squared_length(np.einsum('ni,nia->na',v,a[:,1:3]),np.einsum('ni,nia->na',v,b[:,1:3]))
-        pieces.extend((g-I4,I4-g))
+        v=e@inv0;gv=np.einsum('ni,ni->n',v,weights[:,1:3])
+        g=pose_squared(squared_length,np.einsum('ni,nia->na',v,a[:,1:3]),np.einsum('ni,nia->na',v,b[:,1:3]),gv)
+        pieces.extend((g-UNIT,UNIT-g))
         v=e@inv;vv=v[:,[0,0,1]]*v[:,[0,1,1]]*np.array([1.,2.,1.])
         av=np.einsum('ni,nia->na',v,a[:,1:3]);bv=np.einsum('ni,nia->na',v,b[:,1:3])
         ah=np.einsum('ni,nia->na',vv,a[:,3:]);bh=np.einsum('ni,nia->na',vv,b[:,3:])
-        k=determinant(a1,b1,a2,b2,ah,bh)*(r/lower[:,None,None]);l=squared_length(av,bv)
+        wv=np.einsum('ni,ni->n',v,weights[:,1:3]);wh=np.einsum('ni,ni->n',vv,weights[:,3:])
+        k=pose_triple(determinant,(a1,a2,ah),(b1,b2,bh),(w1,w2,wh))*(r/lower[:,None,None]);l=pose_squared(squared_length,av,bv,wv)
         pieces.extend((1.4*(k-l),1.4*(-k-l)))
     # The upper and lower hemispheres share the same rotation. Select old
     # signed contact pairs involving a movable endpoint before fitting it.
-    dots=[];n=len(zt);active=np.max(abs(b),axis=(1,2))>0.
+    dots=[];n=len(zt);active=(np.max(abs(b),axis=(1,2))>0.)|(np.max(abs(weights),axis=1)>0.)
     for i in range(0,n,80):
         ds=zt[None,:,0]-zt[i:i+80,None,0];sq=np.sum(ds*ds,axis=2)
         signed=np.divide(2*r*np.einsum('ijk,ik->ij',ds,normal[i:i+80]),sq,out=np.zeros_like(sq),where=sq>1.e-11)
@@ -211,14 +306,27 @@ def fit_quaternion(a,b,z0,zt,r,anchor,previous=None):
         p,q=np.asarray(sorted(set(dots))).T
         da=a[q,0]-a[p,0];db=b[q,0]-b[p,0]
         oldsq=np.sum((zt[q,0]-zt[p,0])**2,axis=1)
-        f=determinant(a1[p],b1[p],a2[p],b2[p],da,db)*(2*r/lower[p,None,None]);l=squared_length(da,db)
+        dw=weights[q,0]-weights[p,0]
+        f=pose_triple(determinant,(a1[p],a2[p],da),(b1[p],b2[p],db),(w1[p],w2[p],dw))*(2*r/lower[p,None,None]);l=pose_squared(squared_length,da,db,dw)
         pieces.extend((1.5*(f-l)/oldsq[:,None,None],1.5*(-f-l)/oldsq[:,None,None]))
-    K=np.concatenate(pieces)
+    K8=np.concatenate(pieces);del pieces
+    K=K8[:,:4,:4]
     traces=np.trace(K,axis1=1,axis2=2)/4
     active=np.max(abs(K-traces[:,None,None]*I4),axis=(1,2))>2.e-12
     constant=float(traces[~active].max()) if np.any(~active) else None
     K=K[active]
-    if not len(K):return np.array([1.,0.,0.,0.]),dict(varying_forms=0)
+    if not len(K):K=np.zeros((1,4,4))
+    # Contract the quadratic forms with a nonzero real shift on this physical section.
+    testq=np.array([.67,-.23,.52,.26]);testq/=np.linalg.norm(testq)
+    shift0=r*np.array([.23,-.19,.31]);testx=np.r_[testq,.5*multiply(np.r_[0.,shift0],testq)];R=matrix(testq)
+    ids=np.unique(np.r_[0,len(a)//3,len(a)-1,np.flatnonzero(np.max(abs(weights),axis=1)>0.)[::17]])
+    A=[a[ids,k] for k in (1,2,4)];B=[b[ids,k] for k in (1,2,4)];w=[weights[ids,k] for k in (1,2,4)]
+    raw=[av+bv@R.T+wv[:,None]*shift0 for av,bv,wv in zip(A,B,w)]
+    expect=np.sum(raw[0]*np.cross(raw[1],raw[2]),axis=1)
+    actual=(pose_triple(determinant,A,B,w)@testx)@testx
+    s2=np.sum(raw[1]*raw[1],axis=1);sq=(pose_squared(squared_length,A[1],B[1],w[1])@testx)@testx
+    err=float(max(np.max(abs(expect-actual)/(1.+abs(expect))),np.max(abs(sq-s2)/(1.+s2))))
+    if not np.isfinite(err) or err>3.e-7:raise ArithmeticError(('rigid pose contraction on the true physical cap',err))
     def objective(x):
         n=np.linalg.norm(x)
         if n<1.e-12:return 1.e10,np.ones(4)
@@ -238,7 +346,14 @@ def fit_quaternion(a,b,z0,zt,r,anchor,previous=None):
     value,q=min(choices,key=lambda x:x[0])
     values=(K@q)@q;w=np.exp(26.*(values-values.max()));w/=sum(w)
     lower=float(np.linalg.eigvalsh(np.einsum('n,nij->ij',w,K))[0])
-    return q,dict(varying_forms=len(K),finite_signed_rotation_peak=value,largest_fixed_form=constant,
+    all_pose_dynamic=np.max(abs(K8-traces[:,None,None]*UNIT),axis=(1,2))>2.e-12
+    pure_q=q.copy();d=np.zeros(3);rigid=value;pure=value
+    if np.any(all_pose_dynamic):
+        forms=K8[all_pose_dynamic];seeds=[(q,d)]
+        if previous is not None:seeds.append((previous,np.zeros(3) if previous_shift is None else previous_shift))
+        pure=float(np.max((forms[:,:4,:4]@q)@q));q,d,rigid=improve_pose(forms,seeds,r)
+    return q,dict(zero_translation_quaternion=pure_q.tolist(),physical_pose_contraction_relative_error=err,world_translation=d.tolist(),pure_rotation_on_pose_forms=pure,actual_pose_construction_peak=rigid,
+                  varying_forms=len(K),finite_signed_rotation_peak=value,largest_fixed_form=constant,
                   commuting_vertical_peak=z_score,commuting_horizontal_halfturn_peak=h_score,
                   numeric_weighted_quaternion_lower_estimate=lower,selected_parent_chords=len(dots))
 
@@ -327,7 +442,7 @@ def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previou
         sections=[(float(t),sample(float(t),sites)) for t in times[1:]]
         disks,peaks=choose_disks(sites,z0,sections,r)
     report=dict(material_disks=disks,actual_foot_selection=peaks,
-                controls='one proper rotation per retained time, normalized quaternion interpolation; the same rotation is applied in world coordinates on both hemispheres',
+                controls='one proper spatial rotation and translation per retained time, normalized quaternion and affine translation interpolation on both hemispheres',
                 initial_and_protected_waist_fixed=not bool(sigma),protected_waist_fixed=True,
                 initial_template_compression=sigma,phase_fits=[],trials=[])
     if previous:report.update(previous)
@@ -345,7 +460,9 @@ def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previou
             write(report);return report
     old_gain=float(held_parent.get('attained_gain',0.)) if held_parent else 0.
     old_quat=np.asarray(held_parent['quaternions_scalar_first']) if old_gain else None
+    old_d=np.asarray(held_parent.get('world_translations',np.zeros((len(times),3)))) if old_gain else None
     if held_parent:
+        report['retained_baseline_world_translations']=old_d.tolist() if old_gain else []
         report['retained_baseline_gain']=old_gain
         report['retained_baseline_quaternions_scalar_first']=old_quat.tolist() if old_gain else []
     padding=patch_sites(disks)
@@ -354,37 +471,43 @@ def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previou
     z0=sample(0.,sites);init=np.concatenate((z0,z0*MIRROR))
     if sigma:
         ia,ib=affine_jets(z0,z0,centers0,centers0,w,templates);init=ia+ib
-    quat=[np.array([1.,0.,0.,0.])]
+    quat=[np.array([1.,0.,0.,0.])];fixed_rot=[quat[0]];translations=[np.zeros(3)]
+    fit_weights=np.tile(sum(w),(2,1))
     phase_fit={float(q['time']):q for q in report['phase_fits']}
     for t in times[1:]:
         if float(t) in phase_fit:
             q=np.asarray(phase_fit[float(t)]['quaternion'])
             if abs(q@q-1.)>1.e-12 or q@quat[-1]<-1.e-14:raise ArithmeticError('changed saved unit quaternion')
-            quat.append(q);continue
+            qq=np.asarray(phase_fit[float(t)].get('zero_translation_quaternion',q));fixed_rot.append(qq if qq@fixed_rot[-1]>=0. else -qq)
+            quat.append(q);translations.append(np.asarray(phase_fit[float(t)].get('world_translation',[0.,0.,0.])));continue
         zt=sample(float(t),sites);all_t=np.concatenate((zt,zt*MIRROR))
         a,b=affine_jets(z0,zt,centers0,sample(float(t),center)[:,0],w,templates)
         core=np.tile(sum(g[:,0] for g in w)>.6,2)
         try:
-            q,diag=fit_quaternion(a,b,init,all_t,r,proper_pose(init,all_t,core),old_quat[len(quat)] if old_gain else None)
+            q,diag=fit_quaternion(a,b,init,all_t,r,proper_pose(init,all_t,core),fit_weights,
+                                  old_quat[len(quat)] if old_gain else None,old_d[len(quat)] if old_gain else None)
         except (ArithmeticError,np.linalg.LinAlgError,ValueError) as exc:
             report.update(completed=True,unresolved_rotation=dict(time=float(t),reason=str(exc)))
             write(report);return report
         if q@quat[-1]<0.:q=-q
-        quat.append(q);report['phase_fits'].append(dict(time=float(t),quaternion=q.tolist(),**diag));write(report)
+        qq=np.asarray(diag['zero_translation_quaternion']);fixed_rot.append(qq if qq@fixed_rot[-1]>=0. else -qq)
+        quat.append(q);translations.append(np.asarray(diag['world_translation']));report['phase_fits'].append(dict(time=float(t),quaternion=q.tolist(),**diag));write(report)
     from fractions import Fraction
-    quat=np.asarray(quat)
+    quat=np.asarray(quat);fixed_rot=np.asarray(fixed_rot)
     literal=[[Fraction.from_float(float(x)) for x in row] for row in quat]
     low=Fraction(49,50)
-    if any(sum(x*x for x in row)<low for row in literal):raise ArithmeticError('a stored quaternion is too small')
-    if any(sum(x*y for x,y in zip(a,b))<Fraction(-1,32) for a,b in zip(literal,literal[1:])):
+    fixed_lit=[[Fraction.from_float(float(x)) for x in row] for row in fixed_rot]
+    if any(sum(x*x for x in row)<low for row in literal+fixed_lit):raise ArithmeticError('a stored quaternion is too small')
+    if any(sum(x*y for x,y in zip(a,b))<Fraction(-1,32) for table in (literal,fixed_lit) for a,b in zip(table,table[1:])):
         raise ArithmeticError('two adjacent stored quaternion lifts have no certified interpolation')
-    report.update(clock=times.tolist(),quaternions_scalar_first=quat.tolist(),
+    translations=np.asarray(translations)
+    report.update(clock=times.tolist(),quaternions_scalar_first=quat.tolist(),world_translations=translations.tolist(),
                   squared_interpolant_norm_lower=str((low-Fraction(1,32))/2));write(report)
-    def rotate(t,table):
+    def pose(t,table,shifts):
         j=min(len(times)-2,max(0,np.searchsorted(times,t,side='right')-1))
         s=(t-times[j])/(times[j+1]-times[j]);q=(1-s)*table[j]+s*table[j+1]
         if np.linalg.norm(q)<.68:raise ArithmeticError('the time lift of a patch rotation vanishes')
-        return matrix(q)
+        return matrix(q),(1-s)*shifts[j]+s*shifts[j+1]
     Y,U=np.meshgrid(np.r_[0.,.0008,.009,.037,.11,.79,.947,.993,.999,(np.arange(13)+.713)/13],
                     (np.arange(39)+.671)/39,indexing='ij')
     fine=[]
@@ -396,9 +519,13 @@ def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previou
     sites=np.unique(np.vstack((np.c_[Y.ravel(),U.ravel()],np.asarray(fine),[1.,0.],np.asarray(extra).reshape(-1,2))),axis=0)
     z0=sample(0.,sites);init=np.concatenate((z0,z0*MIRROR))
     weights=[material_cutoff(sites,d) for d in disks]
+    all_weights=np.tile(sum(weights),(2,1))[:,:,None]
     quadrature=quadrature_addresses(sites,Y,U)
     report['quadrature_quantities']=['closed area','outward total mean curvature','total Gaussian curvature','total positive Gaussian curvature']
-    gains=np.asarray([0.,1.,.5,.25,.125,.0625])
+    distinct=(np.max(abs(translations))>1.e-14 or np.max(1.-abs(np.sum(fixed_rot*quat,axis=1)))>1.e-14)
+    gains=np.asarray([0.,1.,.5,.25,.125,.0625]+([1.,.5,.25,.125,.0625] if distinct else []))
+    modes=['retained']+['rotation with translation']*5+(['zero translation']*5 if distinct else [])
+    report['candidate_pose_modes']=modes
     ia,ib=affine_jets(z0,z0,centers0,centers0,weights,templates)
     full_initial=ia+ib if sigma else init
     initial_at_gain=[init if g==0. else init+g*(full_initial-init) for g in gains]
@@ -424,11 +551,14 @@ def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previou
         t=float(t);zt=sample(t,sites);base=np.concatenate((zt,zt*MIRROR))
         centerst=sample(t,center)[:,0]
         a,b=affine_jets(z0,zt,centers0,centerst,weights,templates)
-        fully=a+b@rotate(t,quat).T if t or sigma else base
+        rot,delta=pose(t,quat,translations)
+        fully=a+b@rot.T+all_weights*delta if t or sigma else base
+        r0,_=pose(t,fixed_rot,np.zeros_like(translations));pure_world=a+b@r0.T if t or sigma else base
         previous_body=base
         if old_gain and t:
             old_a,old_b=affine_jets(z0,zt,centers0,centerst,weights)
-            previous_body=base+old_gain*(old_a+old_b@rotate(t,old_quat).T-base)
+            old_R,old_shift=pose(t,old_quat,old_d)
+            previous_body=base+old_gain*(old_a+old_b@old_R.T+all_weights*old_shift-base)
         core=np.tile(sum(g[:,0] for g in weights)==1.,2)
         if np.any(core):
             T=fully[core,1:3];S=full_initial[core,1:3]
@@ -440,7 +570,8 @@ def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previou
         cylinder=cylinder_factory(t,sites)
         values=[];totals=[]
         for gidx,gain in enumerate(gains):
-            z=base+gain*(fully-base) if gain else previous_body
+            proposal=pure_world if modes[gidx]=='zero translation' else fully
+            z=base+gain*(proposal-base) if gain else previous_body
             price=None
             if gidx not in invalid:
                 try:
@@ -463,7 +594,11 @@ def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previou
         if i in invalid:continue
         after=np.r_[peak[i,0],np.maximum(0.,peak[i,1:3]-1.),max(0.,peak[i,3])]
         if before is None or (np.all(after[before==0.]<2.e-7) and (after-before)@norm < -1.e-6):
-            accepted.append((float(after@norm),float(gains[i])))
-    if accepted:report['attained_gain']=min(accepted)[1]
+            accepted.append((float(after@norm),i))
+    if accepted:
+        _,index=min(accepted);report['attained_gain']=float(gains[index]);report['attained_trial_index']=index
+        report['attained_pose_mode']=modes[index]
+        if modes[index]=='zero translation':
+            report['quaternions_scalar_first']=fixed_rot.tolist();report['world_translations']=np.zeros_like(translations).tolist()
     report['completed']=True;write(report)
     return report
