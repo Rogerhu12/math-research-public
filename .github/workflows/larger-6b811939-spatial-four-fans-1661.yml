@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=1f6abc717a7a66790edfda801349ec73f9b8df46
+          baseline=568d49963db93879842621bae89d1a54e7a850ed
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -26,419 +26,145 @@ jobs:
           test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
           echo "READ_HEAD $(git rev-parse origin/main)"
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - name: Test shorter clocks and all angular separations of two closest labels
+      - name: Find physical closed parabolic rings with four marks at the change of curvature
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
           cat > four.cpp <<'ASTRA_LITERAL'
-          // Four alternating sectors of one physical annulus. A floating point experiment.
+          // Four marks on an actual ring crossing parabolic curvature.
           #include <bits/stdc++.h>
           using namespace std;
-          constexpr double pi=3.141592653589793, W=pi/4; double Amax=2.2079862430145489;
-          double par[]={3.9549875590567098,3.9537132754103332,3.9502265202761042,3.9291505808777227,4.50079043981198,5.7072105063568035,6.646860469338927,6.8138099860367403,7.3016682003783844,8.7359678549598012,9.4060926890619321,10.999235636492275,11.952519380123945,10.6,10.6};
+          constexpr double pi=3.141592653589793;
           struct V{
-           double x=0,y=0,z=0;
+           double x,y,z;
            V operator+(V b)const{return{x+b.x,y+b.y,z+b.z};}
            V operator-(V b)const{return{x-b.x,y-b.y,z-b.z};}
            V operator*(double b)const{return{x*b,y*b,z*b};}
            double dot(V b)const{return x*b.x+y*b.y+z*b.z;}
-           double norm()const{return sqrt(dot(*this));}
+           double h() const{return hypot(x,y);}
           };
-          struct Frame{
-           V P,E,T,N;
-           V proj(V w)const{return E*w.x+T*w.y+N*w.z;}
-           void step(V rotation,V move){
-            double theta=rotation.norm();
-            if(theta<1e-15){P=P+proj(move);return;}
-            V w=rotation*(1/theta);
-            auto act=[&](V v,double t){
-              V c={w.y*v.z-w.z*v.y,w.z*v.x-w.x*v.z,w.x*v.y-w.y*v.x};
-              return proj(v*cos(t)+w*(w.dot(v)*(1-cos(t)))+c*sin(t));
-            };
-            P=P+act(move,theta/2);
-            V e=act({1,0,0},theta),f=act({0,1,0},theta),g=act({0,0,1},theta);
-            E=e;T=f;N=g;
-           }
-          };
-          struct Law{double X=0,v=0,r=1,p=-1,nu=0,k=0,a=0,g=0,b=0,sigma=0,a2=0;};
-          double extra=.54,post[10]={0.,3.24,3.01,2.87,2.72,2.57,2.48,2.38,2.3,2.23};
-          struct Field{double u,L,M,N;};
-          double tilt[9]{};
-          double steer(double x){
-           if(x<=.06||x>=1.58)return 0.;
-           x=(x-.06)/.19;int j=int(x);double u=x-j;
-           return tilt[j]+(tilt[j+1]-tilt[j])*u*u*(3-2*u);
+          using A=array<double,13>;
+          double sq(double x){return x*x;}
+          template<size_t N> double poly(array<double,N> a,double z){
+           for(int j=N-1;j>0;--j)for(int k=0;k<j;k++)a[k]+=(a[k+1]-a[k])*z;
+           return a[0];
           }
-          
-          struct State{double X=0,u=0,x=0,w=0;};
-          struct Curv{double l=0,m=0,n=0;};
-          struct Run{
-           int N,M,U,D;
-           double delta=1e-8;
-           vector<Law> ring,tab;
-           vector<vector<Field>> rows;
-           vector<State> rim;
-           int side=1,mark=0; double minaxis=5,mini=0,minzero=3,hermite=0,wall=5,axgap=5;
-           vector<Frame> pts;
-           vector<double> cc;
-           bool quiet=false; double lp=0; int lost=0;double maxprincipal=0,where[6]={},minjac=1,seam=0,terr=0;
-           Run(int n):N(n),M(n/2),U(n/2),D(12*n),ring(M+1),tab(D+1),rows(M+1),pts((M+1)*(U+1)),cc(2*M+1){}
-           pair<double,double> rate(double a){
-            double q=5*a; int j=int(q); double t=q-j,L=par[j],R=par[j+1];
-            double b=(R-par[max(0,j-1)])/2,g=(par[j+2]-L)/2;
-            double h=3*(R-L)-2*b-g,d=2*(L-R)+b+g;
-            double P=L+t*(b+t*(h+t*d)),Q=5*(b+t*(2*h+3*d*t));
-            return {P*cbrt(a/(a+delta)),Q/P+delta/(3*a*(a+delta))};
-           }
-           void metric(){
-            int K=24*N,I=18*N;
-            vector<Law> raw(K+1);
-            for(int i=1;i<=I;i++){
-              double t=(i-.5)/I,a=Amax*t*t*t,da=3*Amax*t*t/I;
-              auto [b,l]=rate(a);
-              double dv=da/b,c=cos(a),s=sin(a),rm=raw[i-1].r-.5*c*dv,k=sqrt(b*s/rm);
-              raw[i]=raw[i-1];raw[i].v+=dv;raw[i].r-=c*dv;raw[i].X+=da/sqrt(b*rm*s);raw[i].sigma+=k*dv;
-              double f=double(i)/I,z=Amax*f*f*f;auto [B,Q]=rate(z);
-              auto &w=raw[i];w.p=-cos(z);w.nu=sin(z);w.b=B;w.k=sqrt(w.nu*w.b/w.r);
-              w.a=w.a2=-w.p*sqrt(B*w.r/w.nu);
-              w.g=sqrt(B*w.r*w.nu)*(Q-w.p/w.nu+3*w.p/(B*w.r))/4;
-              if(i%(K/M)==0)ring[i/(K/M)]=w;
-            }
-            auto e=raw[I];post[0]=e.k;
-            double slope=2*e.k*(e.g-e.p*e.nu/e.r/e.k);
-            auto val=[&](double u){
-              double f=u*12;int j=min(7,int(f));double t=f-j;
-              double P=post[j],Q=post[j+1],L=j?.5*(Q-post[j-1]):slope/12,R=.5*(post[j+2]-P);
-              double H=3*(Q-P)-2*L-R,D=2*(P-Q)+L+R;
-              double k=P+t*(L+t*(H+t*D)),dk=12*(L+t*(2*H+3*D*t));
-              double a=.06,exp0=exp(-u/a),h=e.nu*(1+e.a*a*(1-exp0)),dh=e.nu*e.a*exp0;
-              if(!(k>0&&h>0))throw runtime_error("nonpositive profile");
-              return array<double,4>{k,dk,h,dh};
-            };
-            for(int i=I+1;i<=K;i++){
-             double ds=extra/(K-I),u=ds*(i-I);
-             auto [k,dk,h,dh]=val(u-.5*ds);
-             auto q=raw[i-1];double dv=h*ds/k;
-             auto &w=raw[i];
-             w.v=q.v+dv;w.X=e.X+u;w.sigma=q.sigma+h*ds;
-             w.p=q.p+k*k*(q.r+.5*q.p*dv)*dv;
-             w.r=q.r+(q.p+.5*q.r*k*k*dv)*dv;
-             auto [kn,dkn,hn,dhn]=val(u);
-             w.nu=hn;w.k=kn;
-             w.a=-w.p*w.r*w.k/hn;w.a2=dhn/hn;
-             w.b=w.r*kn*kn/hn;w.g=w.p*hn/w.r/kn+.5*dkn/kn;
-             if(i%(K/M)==0)ring[i/(K/M)]=w;
-            }
-            double X=ring.back().X;
-            for(int j=1,i=1;j<=D;j++){
-              double x=X*j/D;while(i<K&&raw[i].X<x)i++;
-              double t=(x-raw[i-1].X)/(raw[i].X-raw[i-1].X);
-              tab[j].g=raw[i-1].g*(1-t)+raw[i].g*t;tab[j].a=raw[i-1].a*(1-t)+raw[i].a*t;tab[j].a2=raw[i-1].a2*(1-t)+raw[i].a2*t;
-            }
-            tab[0]=tab[1];
-           }
-           array<double,3> coef(double X){
-             double t=min(double(D-1),X*D/ring.back().X);int i=int(t);t-=i;
-             return {tab[i].a*(1-t)+tab[i+1].a*t,tab[i].g*(1-t)+tab[i+1].g*t,tab[i].a2*(1-t)+tab[i+1].a2*t};
-           }
-           void insert(const State &a,const State &b,int &i,bool inv){
-             if(!(b.X>a.X)){lost++;return;}
-             while(i<=M && ring[i].X<=b.X){
-               double t=(ring[i].X-a.X)/(b.X-a.X);
-               if(t>=-1e-7){
-                 double u=a.u+t*(b.u-a.u),x=a.x+t*(b.x-a.x),w=a.w+t*(b.w-a.w);
-                 double l,m,n;
-                 if(inv){
-                   if(!(x+w>1e-5))throw runtime_error("goursat sign");
-                   l=2*x*w/(x+w);m=(x-w)/(x+w);n=2/(x+w);
-                 }else{
-                   if(!(1+x*w>1e-5))throw runtime_error("fan sign");
-                   l=2*x/(1+x*w);m=(x*w-1)/(1+x*w);n=2*w/(1+x*w);
-                 }
-                 if(u>W){u=2*W-u;m=-m;}
-                 if(side<0){u=-u;l=-l;n=-n;}
-                 u+=W;if(u<-.0001||u>2*W+.0001)throw runtime_error("sector spilling");
-                 if(isfinite(l+m+n))rows[i].push_back({u,l,m,n});else throw runtime_error("nan");
-               }i++;
-             }
-           }
-           void fan(){
-            double end=ring[M].X,eps=12*W/N/N,X0=W+eps;
-            vector<State> left,right;
-            if(X0>end)throw runtime_error("absent contact");
-            for(int loop=0;loop<4;loop++){
-              bool pass=loop>=2;side=(loop&1)?-1:1;
-              int I=pass?N:2*N;
-              vector<double>B(N+1,1),Q(N+1,1),CP(N+1),PP(N+1);
-              vector<State> prev(N+1);vector<int> row(N+1,1);
-              double h=(end-X0)/N;
-              auto edge=[&](const vector<State>&rim,double X){
-                auto it=lower_bound(rim.begin(),rim.end(),X,[](auto v,double z){return v.X<z;});
-                if(it==rim.begin())return 1.;
-                if(it==rim.end())return rim.back().x;
-                auto a=it[-1];return a.x+(it->x-a.x)*(X-a.X)/(it->X-a.X);
-              };
-              if(pass)for(int j=0;j<=N;j++) Q[j]=edge(side==1?left:right,X0+(j+.5)*h);
-              double base=pass?W:0,glide=0;
-              for(int i=0;i<=I;i++){
-                double s=pass?h*i:(end-eps)*i*i/I/I, ds=pass?h:(end-eps)*(2*i+1)/I/I;
-                double X=(pass?X0:eps)+s,u=base,C=1,P=pass?edge(side==1?left:right,X+.5*ds):side*steer(X+.5*ds);
-                base-=ds*P;
-                double lastQ=0,lastB=0;
-                for(int j=0;j<=N;j++){
-                  double bx=(P+PP[j])/(C+CP[j]),bw=(Q[j]+lastQ)/(B[j]+lastB);
-                  if(!pass&&!j){bw=glide;bx=side*steer(X);}
-                  if(!pass&&!i&&j)bx=1;
-                  if(pass&&!j)bx=edge(side==1?left:right,X);
-                  if(pass&&!i)bw=edge(side==1?left:right,X);
-                  State here{X,u,bx,bw};
-                  if(i)insert(prev[j],here,row[j],pass);
-                  prev[j]=here;CP[j]=C;PP[j]=P;
-                  
-                  if(!pass&&j==N)(side==1?left:right).push_back(here);
-                  if(j==N||X>=end+1e-10&&pass)break;
-                  minjac=min(minjac,pass?bx+bw:1+bx*bw);
-                  lastQ=Q[j];lastB=B[j];double dt=pass?h:W*(2*j+1)/N/N;
-                  double S=0,T=0;
-                  for(int l=0;l<3;l++){
-                    double c=C+dt*S/2,p=P+dt*T/2;
-                    double b=B[j]+ds*(pass?S:-T)/2,q=Q[j]+ds*(pass?-T:S)/2;
-                    auto [a,g,a2]=coef(X+ds*C/2+dt*(pass?B[j]:Q[j])/2+ds*dt*S/4);
-                    S=pass?a*p*q-a2*c*b:a*p*b-a2*c*q;
-                    T=pass?g*(q*c-p*b):g*(c*b-p*q);
-                  }
-                  X+=dt*(pass?B[j]:Q[j]);u+=dt*(pass?Q[j]:B[j]);
-                  P+=dt*T;C+=dt*S;B[j]+=ds*(pass?S:-T);Q[j]+=ds*(pass?-T:S);
-                  if(!(C>0&&B[j]>0&&X>0&&isfinite(u+X+C+P+B[j]+Q[j])))throw runtime_error("singular characteristic chart");
-                }
-                if(!pass){
-                 double c0=eps+s;
-                 auto rate=[&](double x,double b){auto [a,g,a2]=coef(x);double p=side*steer(x);return a*p-a2*b+g*b*(1-p*b);};
-                 double k=rate(c0,glide);glide+=ds*rate(c0+ds/2,glide+ds*k/2);
-                }
-              }
-            }
-            for(int i=1;i<=M;i++){
-             double X=ring[i].X;auto &v=rows[i];
-             if(X<X0){
-              v.push_back({W+X,1,0,1});v.push_back({W-X,-1,0,-1});
-              v.push_back({0,-1,0,-1});v.push_back({2*W,1,0,1});
-             }
-             if(v.size()<2)throw runtime_error("missing ring");
-            }
-           }
-           Frame& point(int i,int j){return pts[(U+1)*i+j];}
-           void develop(){
-            vector<Curv> old(U+1);double dx=0,de=0,div=0,mt=0,nz=1,dotmin=1,lowest=0,maxpolar=0;
-            for(int j=0;j<=U;j++){
-              double u=2*W*j/U-W;V y{cos(u),sin(u),0};point(0,j)=Frame{y,y*(-1),{-sin(u),cos(u),0},{0,0,1}};
-            }
-            for(int i=1;i<=M;i++){
-              auto &r=ring[i];auto &v=rows[i];sort(v.begin(),v.end(),[](const Field&a,const Field&b){return a.u<b.u;});
-              if(v.size()<2)throw runtime_error("missing ring");
-              Frame Y{{1-r.v,0,0},{-1,0,0},{0,cos(r.sigma),-sin(r.sigma)},{0,sin(r.sigma),cos(r.sigma)}};
-              Curv last{};int h=1;
-              for(int j=0;j<=U;j++){
-               double u=2*W*j/U;while(h+1<(int)v.size()&&v[h].u<u)h++;
-               Field L=v[h-1],R=v[h];double t=clamp((u-L.u)/max(1e-14,R.u-L.u),0.,1.);
-               Curv b{-r.b*(L.L+t*(R.L-L.L)),r.k*(L.M+t*(R.M-L.M)),r.nu/r.r*(L.N+t*(R.N-L.N))};
-               if(!j||j==U){b.m=0;if(r.X>=W){b.n=copysign(sqrt(abs(b.n*r.k*r.k/b.l)),b.n);b.l=-r.k*r.k/b.n;}}
-               hermite=max(hermite,abs(b.l*b.n-b.m*b.m+r.k*r.k));
-               double k=(abs(b.l+b.n)+hypot(b.l+b.n,2*r.k))/2;
-               if(k>3.90)lp+=pow(k-3.90,4); if(!isfinite(k))throw runtime_error("invalid row");
-               if(k>maxprincipal){maxprincipal=k;where[0]=u;where[1]=r.v;where[2]=b.l;where[3]=b.m;where[4]=b.n;where[5]=r.p;}
-               Frame&F=point(i,j);F=point(i-1,j);double ds=r.v-ring[i-1].v;
-               F.step(V{.5*(old[j].m+b.m),-.5*(old[j].l+b.l),0}*ds,{ds,0,0});
-               old[j]=b;
-               if(!j)Y=F;
-               if(j)Y.step(V{r.r*(last.n+b.n)/2,-r.r*(last.m+b.m)/2,r.p}*(2*W/U),{0,2*W*r.r/U,0});
-               last=b;
-               dx=max(dx,(Y.P-F.P).norm());de=max(de,max({(Y.E-F.E).norm(),(Y.T-F.T).norm(),(Y.N-F.N).norm()}));
-               nz=min(nz,F.N.z);lowest=min(lowest,F.P.z);
-               dotmin=min(dotmin,F.P.x*F.T.y-F.P.y*F.T.x);
-               maxpolar=max(maxpolar,abs(atan2(F.P.y,F.P.x)-u+W));
-               if(j==U||j==0){int k=j==U?1:3;mt=max(mt,max({(F.P-act(F.P,k)).norm(),(F.E-act(F.E,k)).norm(),(F.N-act(F.N,k)).norm()}));}
-               if(i>=M*3/4){
-                 V o=F.P-F.N*.2505;double rad=hypot(o.x,o.y);
-                 double d=1.00015-rad;if(o.z<-.30)d=.7495-hypot(rad-.25065,o.z+.30);
-                 wall=min(wall,d);
-                 if(j==U/2)axgap=min(axgap,sqrt(2.)*(F.P.x-abs(F.P.y))-.501);
-                 if(!quiet&&i%max(1,M/40)==0&&j==U/2)
-                   cout<<setprecision(10)<<"tail "<<N<<" "<<r.v<<" "<<r.r<<" "<<r.p<<" "<<r.k<<" "<<b.l<<" "<<b.n<<" "<<F.N.z<<" "<<d<<" "<<maxprincipal<<endl;
-               }
-               if(i==M){
-                  if(F.P.z<point(M,mark).P.z)mark=j;
-                  for(double s:{.205,.2505}){
-                   V b=F.P+F.E*s;
-                   double q=s+sqrt(b.dot(b)+b.z*b.z);
-                   if(q<minaxis){minaxis=q;mini=u;}
-                  }
-                  minzero=min(minzero,F.N.z);
-               }
-               if(j>0&&j<U)div=max(div,abs((F.P-point(i,j-1).P).norm()/(2*W*r.r/U)-1));
-              }
-            }
-            if(quiet)return;auto &p=point(M,mark);auto&r=ring[M];
-            cout<<setprecision(13)<<"clear "<<N<<" "<<extra<<" "<<wall<<" "<<axgap<<endl;
-            cout<<setprecision(14)<<"control "<<N<<" mark "<<2*W*mark/U<<" axis "<<minaxis/.2505<<" angle "<<mini<<" Nz "<<minzero<<" frame "<<mt<<" gauss "<<hermite<<endl;
-            for(int j=0;j<=U;j+=max(1,U/24)){
-              auto &F=point(M,j);
-              cout<<"lip "<<N<<" "<<2*W*j/U-W;
-              for(V a:{F.P,F.E,F.T,F.N})cout<<" "<<a.x<<" "<<a.y<<" "<<a.z;
-              cout<<" "<<old[j].l<<" "<<old[j].m<<" "<<old[j].n<<endl;
-            }
-            cout<<setprecision(12)<<"physical "<<N<<" V "<<r.v<<" X "<<r.X<<" p "<<r.p<<" r "<<r.r<<" tau "<<r.sigma<<" Z "<<-p.P.z<<" A "<<hypot(p.P.x,p.P.y)<<" Et "<<p.E.z<<" Nz "<<p.N.z<<endl;
-            cout<<"fields "<<N<<" rjac "<<minjac<<" maxk "<<maxprincipal<<" at";for(double y:where)cout<<" "<<y;cout<<" minNz "<<nz<<" orient "<<dotmin<<" low "<<lowest<<" polar "<<maxpolar<<endl;
-            cout<<"errors "<<N<<" dX "<<dx<<" dframe "<<de<<" diag "<<seam<<" du "<<terr<<" align "<<mt<<" edge "<<div<<" missed "<<lost<<endl;
-           }
-          
-           struct Sample{V P,N,E;int i,j,k;};
-           V act(V a,int k){
-             if(k&1)swap(a.x,a.y);
-             if(k>=2){a.x=-a.x;a.y=-a.y;}
-             return a;
-           }
-           void pairs(){
-            vector<Sample> front,rest,shell;
-            int stride=max(1,M/48);
-            for(int i=0;i<=M;i+=stride)for(int j=0;j<=U;j+=stride){
-             Frame F=point(i,j);
-             front.push_back({F.P,F.N,i==M?F.E:V{},i,j,0});
-             for(int k=0;k<4;k++)rest.push_back({act(F.P,k),act(F.N,k),i==M?act(F.E,k):V{},i,j,k});
-            }
-            // The comparison shell uses the deeper independent lower elbow, no capping of the moving hole.
-            for(int l=0;l<192;l++){
-             double u=2*pi*l/192;V e{cos(u),sin(u),0},z{0,0,1};
-             for(int j=0;j<=32;j++){
-              double t=pi/2*j/32;
-              for(int s:{-1,1}){
-               V n=e*sin(t)+z*(s*cos(t));
-               V p=e*(s==1?1.0001:.25065)+z*(s==1?-.25055:-.30)+n*(s==1?.25055:1.0);
-               shell.push_back({p,n,{},j,s,l});
-              }
-             }
-             for(int j=1;j<12;j++)shell.push_back({e*1.25065+z*(-.25055-(.30-.25055)*j/12),e,{},j,0,l});
-             for(int j=0;j<24;j++)shell.push_back({e*(.25065*j/24)+z*(-1.30),z*(-1),{},j,-2,l});
-            }
-            auto check=[&](string label,vector<Sample>&second,bool flip){
-             double best[4]={5,5,5,5};Sample a[4],b[4];double dd[4]={.02,.08,.16,.32};
-             for(auto&P:front)for(auto&Q:second){
-              V c=Q.P-P.P;double d=c.dot(c);if(d<.0004||d>4)continue;
-              double h=c.dot(P.N),s=max(0.,c.dot(P.E)),t=h*h+s*s;
-              if(flip)t=max(t,pow(c.dot(Q.N),2));
-              for(int j=0;j<4;j++)if(d>=dd[j]*dd[j]&&d*d<4*best[j]*best[j]*t){
-                 best[j]=d/(2*sqrt(t));a[j]=P;b[j]=Q;
-              }
-             }
-             for(int j=0;j<4;j++)cout<<"chord "<<N<<" "<<label<<" "<<dd[j]<<" "<<best[j]<<" "<<a[j].i<<" "<<a[j].j<<" "<<b[j].i<<" "<<b[j].j<<" "<<b[j].k<<endl;
-            };
-            check("self",rest,false);check("rigid",shell,true);
-           }
-           void run(){metric();fan();develop();pairs();}
+          struct Point{
+           double u,z,b,db,cb,sb,q,y,h,t,f,ct,st,Q,M,L;
+           V C,T,E,N;
           };
-          using H=array<double,30>;
-          void setup(H p){
-           for(int j=0;j<13;j++)par[j]=p[j];Amax=p[13];
-           for(int j=0;j<9;j++)post[1+j]=p[j+14];
-           for(int j=1;j<=7;j++)tilt[j]=p[j+22];
+          double solve(A x,int n,int trial,bool show=false){
+           const double h=pi/2/n,r=x[0],d=3.99;
+           vector<Point> v(n+1);
+           array<double,6>b;array<double,5>db,c;
+           for(int i=0;i<6;i++)b[i]=x[i+1];
+           for(int i=0;i<5;i++){db[i]=5*(b[i+1]-b[i]);c[i]=exp(x[i+7]);}
+           double num=0,den=0,fmax=0;
+           for(int i=0;i<=n;i++){
+             auto&t=v[i];t.u=i*h;t.z=sq(sin(t.u));t.b=poly(b,t.z);t.db=poly(db,t.z);t.cb=cos(t.b);t.sb=sin(t.b);t.q=t.z*poly(c,t.z);
+             double w=i==0||i==n?.5:1;
+             num+=w*t.sb;den+=w*t.q*t.cb;
+           }
+           if(min(num,den)<=.0001)return 2e4+1e3*max(0.,.0001-min(num,den));
+           double a=num/den,sum=0;
+           for(int i=0;i<=n;i++){
+             auto&t=v[i];t.q*=a;t.y=t.q*t.cb-t.sb;t.f=t.cb+t.q*t.sb;
+             if(i)sum+=h*(t.y+v[i-1].y)*.5;
+             t.t=sum;fmax=max(fmax,abs(sum));
+           }
+           double p=min(1.,1.2/max(1.e-15,fmax));
+           for(int it=0;it<9;it++){
+             double F=-n,dF=0;
+             for(int i=0;i<=n;i++){
+              auto&t=v[i];double w=i==0||i==n?.5:1,z=p*t.t,cs=cos(z),f=w*t.f/cs;
+              F+=p*f;dF+=f*(1+z*sin(z)/cs);
+             }
+             if(!(dF>1.e-10))return 1.e4;
+             p=clamp(p-F/dF,.0001,1.56/max(1.e-10,fmax));
+             if(abs(F)<1.e-11)break;
+           }
+           double m0=2*db[0]+p*p*cos(b[0])*sin(b[0]);
+           double mx=0,dm=0,wr=10,jr=10,sph=10,hr=0,tube=0,angular=0;
+           for(int i=0;i<=n;i++){
+            auto&t=v[i];t.t*=p;t.st=sin(t.t);t.ct=cos(t.t);t.f*=p/t.ct;
+            t.Q=t.q*p;t.M=t.db*sin(2*t.u)-t.f*t.st;t.L=i?sq(t.M)/t.Q:sq(m0)/(a*c[0]*p);
+            mx=max(mx,(t.L+t.Q)/r);
+            tube+=sq(max(0.,(t.L+t.Q)/r-.96));
+            angular+=sq(min(0.,t.f-.15));
+            t.h=i?v[i-1].h+h*(t.f+v[i-1].f)/2:0;
+            V e{cos(t.h),sin(t.h),0},l{-e.y,e.x,0},z{0,0,1},g=z*t.ct-l*t.st;
+            t.T=l*t.ct+z*t.st;t.E=e*t.cb+g*t.sb;t.N=g*t.cb-e*t.sb;
+            t.C=i?v[i-1].C+(t.T+v[i-1].T)*(r*h/2):V{};
+           }
+           auto&a0=v.front(),&a1=v.back();double H=a1.C.z,A0=-a1.C.x,A1=a1.C.y,W=hypot(A0-A1,H),z0=H*.5+x[12];
+           if(abs(a1.h-pi/2)>1.e-6)return 2000+abs(a1.h-pi/2);
+           double local=0,wide=0,balls=0,top=0,tail=0,gap=1.e6;
+           for(int i=0;i<=n;i++){
+             auto&t=v[i];t.C=t.C+V{A0,0,-z0};hr=max(hr,t.C.h());dm=max(dm,sqrt(t.C.dot(t.C)));
+             wide+=sq(max(0.,sqrt(t.C.dot(t.C))-4.5));
+             for(double g:{-1.,0.,1.}){
+              V y=t.C+t.N*g,w=t.T*(r-g*t.Q)-t.E*(g*t.M),f=t.E*(r-g*t.Q)+t.T*(g*t.M);
+              double q=(y.x*w.y-y.y*w.x)/max(.00001,r*y.h()),j=(y.x*f.x+y.y*f.y)/max(.00001,r*y.h());
+              wr=min(wr,q);jr=min(jr,j);
+              local+=sq(min(0.,q-.11))+sq(min(0.,j-.11))+sq(min(0.,y.h()-.5));
+              if(g){
+               double D=hypot(y.h()-d,y.z-g);
+               sph=min(sph,D);balls+=sq(min(0.,D-2.02));
+              }
+             }
+             double U=hypot(t.C.h()+d,t.C.z);gap=min(gap,9.94-U);
+             top+=sq(max(0.,U-9.8));
+             if(show&&i%(max(1,n/8))==0)cout<<"ray "<<t.u<<" "<<t.C.x<<" "<<t.C.y<<" "<<t.C.z<<" "<<t.E.z<<" "<<t.N.z<<" "<<t.Q<<" "<<t.M<<" "<<t.L<<'\n';
+           }
+           double shadow=H-2-a0.cb-a1.cb;
+           double mainCost=30*sq(max(0.,mx-.965))+60*sq(min(0.,wr-.08))+60*sq(min(0.,jr-.08))+10*sq(min(0.,m0-.23))+5*sq(min(0.,m0+.05))+
+           6*sq(min(0.,W-2.06))+5*sq(min(0.,A0*A1-H*H*.5-.25))+5*sq(max(0.,dm-4.56))+40*(tube+local+angular+wide+top)/n;
+           double exterior=4*(sq(min(0.,z0-1.-a0.cb-.01))+sq(min(0.,H-z0-1.-a1.cb-.01)))+12*sq(min(0.,sph-2.02))+36*balls/n+
+           4*sq(max(0.,a0.sb+.1))+4*sq(min(0.,a1.sb-.1));
+           double loss=mainCost+.0001*(r*r+sq(m0)+sq(x[12]))+.00008*(sq(db[0])+sq(db[4]));
+           if(trial==0)loss+=.03*(mx+max(0.,.3-jr)+max(0.,.3-wr))-.002*W;
+           if(trial==1)loss+=exterior;
+           if(trial==2)loss+=exterior*.12+sq(min(0.,shadow-.06))+sq(min(0.,H-2.6));
+           if(show){cout<<"candidate "<<trial<<" "<<n<<" "<<loss<<" "<<p<<" "<<r<<" "<<mx<<" "<<W<<" "<<A0<<" "<<A1<<" "<<H<<" "<<z0<<" "<<shadow<<" "<<m0<<" "<<a0.L<<" "<<-a0.L*(m0+p*a0.L)<<" "<<wr<<" "<<jr<<" "<<dm<<" "<<sph<<" "<<gap<<" "<<mainCost<<" "<<exterior<<endl;}
+           return isfinite(loss)?loss:10000.;
           }
           int main(){
-           H p{3.9088227963915587,3.5656158395077839,3.5302857083173556,3.969981445258226,4.7219879112755407,5.5692807063378122,6.3341249197927656,7.1025561554199328,8.0021746876852351,9.0172943625627457,10.117348173788299,11.788064053694912,13.160836063598802,2.2572804125321104,3.4866474737738415,3.5623649857447583,3.479700647977229,3.5976412828910029,3.0696517385955353,2.2863260974351247,2.1554300216075379,2.1142425884500224,2.23,-0.0079945853259833569,-0.067248842879046894,-0.0093002341306577547,0.0060273898733967206,0.007201875895311266,0.00877711203529195,0.0043764672225235666}; setup(p);extra=.26;
-           for(int n:{1152,2304,4608}){
-            Run r(n);r.quiet=true;r.metric();r.fan();r.develop();
-            const int k=r.U;
-            const double du=2*W/k,rho=.2505;
-            vector<Frame> p(4*k);
-            for(int i=0;i<4*k;i++){
-             int j=(i+k/2)%(4*k),sec=j/k,loc=j%k;
-             Frame f=r.point(r.M,(sec&1)?k-loc:loc);
-             f.P=r.act(f.P,sec)*(1/rho);f.E=r.act(f.E,sec);f.T=r.act(f.T,sec);
-             p[i]=f;
+           mt19937_64 rng(397089);
+           uniform_real_distribution<double>U(0.,1.);
+           A lo={2.,-1.44,-1.6,-1.8,-1.,-.4,.2,-2.,-2.,-2.,-2.,-2.,-.9}, hi={5.2,-.02,1.2,1.8,2.1,2.,1.44,2.,2.,2.,2.,2.,.9};
+           A best={3.6,-.6,-.36,.1,.9,1.,1.,0.,0.,0.,0.,0.,0.};
+           cout<<setprecision(17);
+           for(int t:{0,1,2}){
+            const int K=76;vector<A>pop(K);vector<double> f(K);
+            for(int j=0;j<K;j++){
+              for(int k=0;k<13;k++)pop[j][k]=j?lo[k]+U(rng)*(hi[k]-lo[k]):best[k];
+              f[j]=solve(pop[j],48,t);
             }
-            auto ray=[&](int j)->const Frame&{return p[(j+4*k)%(4*k)];};
-            cout<<setprecision(13);
-            double bar=10,late=10;
-            for(int j=0;j<=k/2;j++){
-              auto A=ray(-k/2+j),B=ray(k/2-j);
-              double a=hypot(A.P.x,A.P.y),b=hypot(B.P.x,B.P.y);
-              double m=hypot(a-b,A.P.z-B.P.z);
-              if(m>=2.0) bar=2*W-2*j*du;
-              if(m>=2.01) late=2*W-2*j*du;
-              if(j%max(1,k/48)==0&&2*j*du>=.42&&2*j*du<=.86)
-                cout<<"clock "<<n<<" "<<2*W-2*j*du<<" "<<m<<" "<<a<<" "<<b<<" "<<A.P.z<<" "<<B.P.z<<endl;
+            int b=min_element(f.begin(),f.end())-f.begin();
+            for(int i=0;i<1000;i++){
+             for(int j=0;j<K;j++){
+              int a=U(rng)<.65?b:rng()%K,d=rng()%K,e=rng()%K,start=rng()%13;
+              A y=pop[j];double r=.28+U(rng)*.55;
+              for(int k=0;k<13;k++)if(k==start||U(rng)<.68)
+               y[k]=clamp(pop[a][k]+r*(pop[d][k]-pop[e][k]),lo[k],hi[k]);
+              double g=solve(y,48,t);
+              if(g<f[j]){pop[j]=y;f[j]=g;if(g<f[b])b=j;}
+             }
             }
-            cout<<"last "<<n<<" "<<du<<" "<<bar<<" "<<late<<endl;
-            for(double length:{2.56,2.60}){
-              double chi=0,zslack=5.;
-              for(int j=0;j<=k/2;j++){
-                auto a=ray(-k/2+j),b=ray(k/2-j);
-                auto f=[&](double x){
-                   return x<=cos(length)?x*sin(length)+sqrt(1-x*x)*(1-cos(length)):length-acos(x)+sqrt(1-x*x);
-                };
-                zslack=min({zslack,a.P.z-f(-a.E.z),-b.P.z-f(b.E.z)});
-                if(zslack>.04)chi=j*du;
+            best=pop[b];double val=solve(best,160,t);
+            for(double step=.01;step>1.e-7;step*=.52){
+             for(int repeat=0;repeat<25;repeat++){
+              bool ch=false;
+              for(int i=0;i<13;i++)for(int j:{-1,1}){
+                A w=best;w[i]=clamp(w[i]+j*step,lo[i],hi[i]);double z=solve(w,160,t);
+                if(z<val){val=z;best=w;ch=true;}
               }
-              cout<<"signed "<<n<<" "<<length<<" "<<chi<<endl;
-              vector<pair<double,double>> opts;
-              auto support=[&](V y,const Frame& f){
-                double th=acos(clamp(-f.E.dot(y),-1.,1.));
-                double q=f.T.dot(y),k=q*q*.5,s=0,t=0,u=th;
-                for(auto [x,z]:array<pair<double,double>,4>{{{.5,.462},{1,.761},{1.7,.935},{length,.988}}}){
-                  double v=th-x+k*z;
-                  if(u<=0)s+=x-t;
-                  else s+=(x-t)*((sin(u)-sin(max(0.,v))+max(0.,-v))/(u-v));
-                  t=x;u=v;
-                }
-                return s;
-              };
-              auto passes=[&](V vec,V P,const Frame&a,const Frame&b){
-                double v=vec.norm();if(v<1.e-5)return false;
-                V y=vec*(1/v);double d=P.dot(y);
-                if(d<.04)return false;
-                return d>.021+17.3*du/2+.5*(support(y,a)+support(y*(-1),b));
-              };
-              for(int i=4;i<=60;i++){
-                double l=.05*i;
-                opts.push_back({l,length+l-2*atan(l)+.016+(3.32+3.55*l)*du/2});
-              }
-              double gap=0,worst=0,pos=0;
-              for(int j=0;j<=k/2;j++){
-                int start=-1,last=-1,big=0,at=0;
-                for(int i=0;i<2*k;i++){
-                  auto &a=ray(i+j),&b=ray(i+2*k-j);
-                  V P=(a.P-b.P)*.5,E=(a.E-b.E)*.5;
-                  if(P.norm()<1.06)continue;
-                  bool ok=false;
-                  for(auto [l,d]:opts){
-                    V Y=P+E*l;
-                    if(Y.dot(Y)>d*d&&P.dot(Y)>.08*Y.norm()){
-                      ok=true;break;
-                    }
-                  }
-                  if(!ok){
-                    for(double x:{.5,.85,1.3,2.,3.4}){
-                      V d=P+E*x;
-                      if(passes(d,P,a,b)){ok=true;break;}
-                      if(d.norm()<1.e-5)continue;
-                      V y=d*(1/d.norm());
-                      auto slope=[](double q){q=clamp(q,-.98,1.);return sqrt((1-q)/(1+q));};
-                      if(passes(P+(a.E*slope(-y.dot(a.E))-b.E*slope(y.dot(b.E)))*.5,P,a,b)){ok=true;break;}
-                    }
-                  }
-                  if(ok){
-                    if(start<0)start=i;
-                    else if(i-last>big){at=last;big=i-last;}
-                    last=i;
-                  }
-                }
-                if(start<0)big=2*k;
-                else if(start+2*k-last>big){at=last;big=start+2*k-last;}
-                if(big*du>gap){gap=big*du;worst=j*du;pos=at*du;}
-                if(j%(k/24)==0||j==k/2)
-                 cout<<"gap "<<n<<" "<<length<<" "<<j*du<<" "<<gap<<" "<<worst<<" "<<pos<<" "<<big*du<<endl;
-              }
+              if(!ch)break;
+             }
             }
+            cout<<"control "<<t;for(auto a:best)cout<<" "<<a;cout<<endl;
+            for(int n:{256,1024,4096})solve(best,n,t,true);
            }
           }
           ASTRA_LITERAL
@@ -447,7 +173,7 @@ jobs:
           sha256sum four.cpp four.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: spatial-shortened-witness
+          name: spatial-real-parabolic-rings
           path: |
             ${{ runner.temp }}/four.cpp
             ${{ runner.temp }}/four.txt
