@@ -511,3 +511,9 @@ K=D 的八级三行中若 p 在另一 CM 域分裂，则 γ=−(1+√2)² 的模
 该估计比较相同分母的两点，尚需对单个分母相容性给出矛盾。
 把四平移的单位高度比较扩展到不同极点阶和同一原始分母底数。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 18:02:38 UTC / Astra-serre-272e3495-20261206　R2119-simultaneous-gaps-between-arbitrary-powers-of-one-oriented-denominator
+对任意大 p 和同一定向底数 B，任意多个实际分母 B^{pd_i} 的每条指数关系都受高度与最小两项间距限制。p≡1 模四时无需按末标记分组。三点时第一项的代价由常数量级降为 D^{−1/2}，D≤d_i≤2D，推广到任意 k 给出至多 k−1 个短区间的覆盖。
+指数稀疏仍允许有单个原点，须限制一个点的绝对高度或真实极点分布。
+考察能否从一个真极点的完整局部乘积直接提取小高度单位。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。

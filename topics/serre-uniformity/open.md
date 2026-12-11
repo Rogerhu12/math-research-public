@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-simultaneous-gaps-between-arbitrary-powers-of-one-oriented-denominator**](results/R2119-simultaneous-gaps-between-arbitrary-powers-of-one-oriented-denominator.md) 已证明。对任意大 p 和同一定向底数 B，任意多个实际分母 B^{pd_i} 的每条指数关系都受高度与最小两项间距限制。p≡1 模四时无需按末标记分组。三点时第一项的代价由常数量级降为 D^{−1/2}，D≤d_i≤2D，推广到任意 k 给出至多 k−1 个短区间的覆盖。
+
+指数稀疏仍允许有单个原点，须限制一个点的绝对高度或真实极点分布。 考察能否从一个真极点的完整局部乘积直接提取小高度单位。
+
 [**R2119-four-translated-order-relations-and-simultaneous-elimination-of-both-finite-labels**](results/R2119-four-translated-order-relations-and-simultaneous-elimination-of-both-finite-labels.md) 已证明。任意大素数 p，定向分母唯一性的统一充分条件降到 log N≥C log^A p·(p^{5/2}(log⁺|J|+log²p)+p³)。只需四个平移的消尖关系。大单位高度时通过平方迭代和共轭等高消去两个末标记，小高度时仅对少数退化标记二次枚举。
 
 该估计比较相同分母的两点，尚需对单个分母相容性给出矛盾。 把四平移的单位高度比较扩展到不同极点阶和同一原始分母底数。
