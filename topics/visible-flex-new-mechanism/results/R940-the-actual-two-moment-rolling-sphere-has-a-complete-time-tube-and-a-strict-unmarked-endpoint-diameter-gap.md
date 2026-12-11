@@ -240,3 +240,24 @@ A first-order linear program at each step uses the full physical derivatives of 
 The largest radial changes on the independent mesh were .35041 and .35170. The working limit therefore must not serve as a uniform displacement bound. The old saddle sections and their certified marked and unmarked inequalities, these numerical world changes, and any subsequent tube proof refer to their respective physical fields. Small errors in these eight intrinsic and extrinsic integrals do not give a pointwise common metric.
 
 [Full physical controls for both sections, accepted steps, and independent mesh recomputation](https://github.com/Rogerhu12/math-research-public/actions/runs/48740043053/artifacts/16497873566), archive SHA-256 539ebc0a4d0cbc469c1cab4ba5b2391de45bc264d3eed786f1abf41e2ec8f19c.
+
+
+### Two actual solid rays certify the complete terminal width after the spectral steps
+
+Fix the previous two raw axial sites and add signed radial ball shifts \(\pm R e_y\) after scaling. For such a point \(P_\pm\) inside the convex parent define its actual radial direction \(v_\pm=(P_\pm-C)/|P_\pm-C|\), with \(C\) the stored physical ray center. The extreme points on these two rays are at least as far apart axially as \(P_+,P_-\), because \(v_{+,y}>0>v_{-,y}\). If \(b\) is the entire saved nonconvex radial perturbation, their new axial separation is at least
+\[
+ 9.441 s+2R+b(v_+)v_{+,y}-b(v_-)v_{-,y}.
+\]
+The exact evaluation includes the first saddle, all of its donors, the small spectral update and the subsequent six real terminal steps. The final term lies in \([.00002469,.00002474]\). All extra caps have positive dot-product clearance greater than .0194448 from all ten true marked directions.
+
+For the positive-radius condition, interval halfspaces and the containing sphere check that the actual chart center lies inside the raw kernel at both endpoints. The center of the physical chart and the center of the constraining sphere are distinct. The parent radial function is at least \(R\). On each normalized face of the cube, bound the square of every parameter in its signed rational interval before taking any square root. Every taper input must have finite bounds before taking its positive part. Across 618 boxes of maximum depth six, the total additional spectral perturbation is greater than \(-1.126101\) everywhere. Subtracting also the earlier .107678 cost still gives a true terminal radius greater than .1004. This full-sphere positivity establishes an embedded terminal radial graph. An earlier chart-box calculation that could discard a nonfinite taper input does not supply this bound.
+
+Combining the directed two-ray inequality with the new initial radius bound and the true endpoint marks gives
+\[
+ D_0<9.698602599,\quad D_1>9.9613753,\quad
+ \delta_E>.13138640,\quad
+ d_+>3.14266184648,\quad d_->3.02231964484 ,
+\]
+where \(d_\pm\) are the worst marked motions after alignment of each determinant sign. This time the inequalities apply to the spectrally updated endpoints themselves. The full upper and lower focal bounds of the altered shell and the common metric over time remain independent conditions.
+
+[Full-sphere positivity, evaluated true width rays and both hard signed bounds](https://github.com/Rogerhu12/math-research-public/actions/runs/48740991649/artifacts/16498079278), archive SHA-256 40c5827d96bfd84e8b436d65a4b9ee4941aa95938cf2ddccda319e4f2f013dc7.

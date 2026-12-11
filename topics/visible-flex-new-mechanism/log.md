@@ -294,3 +294,5 @@
 - A 在 .github/workflows/ 增加 analytic-oval-full-registered-gram.yml，用于保留实帽并直接求完整三Gram，所有角积分与极点截断均进入真实Jacobian。
 
 - [保护两道真实轴宽射线后改整球实形](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#finite-physical-changes-with-two-width-directions-protected)。新增122/119个径向物理方向，半相13步独网六谱log峰.04752→.000660103，末相6步.09391→.0434574；工作网八量小误与连续共同g分开。
+
+- [整壳实改后的两真轴宽射线与完整球径](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#two-actual-solid-rays-certify-the-complete-terminal-width-after-the-spectral-steps)。618有向盒全部终径>.1004；D₁>9.9613753、δE>.13138640，两个签和自己的初径仍严格。新全球焦与连续共同g另欠。
