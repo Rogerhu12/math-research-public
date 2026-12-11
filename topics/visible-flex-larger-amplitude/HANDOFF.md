@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 0d3a9107bda75242b931ce185fe733e2f7a6a165
+Latest README comparison: fb4d4eae3f7dfeb887b6401805d804724626708d
 
 [Previous history](https://github.com/Rogerhu12/math-research-public/blob/2e7b9c954d64c773e7b0526c3e1a42f2c27e9efb/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all recent results](results.md). R1600 gives a thick initial sphere, R1640 a common conformal class and area on a torus. R1650 is a moving disk with a full fixed metric needing closure and a large stroke.
 
@@ -29,3 +29,5 @@ Latest README comparison: 0d3a9107bda75242b931ce185fe733e2f7a6a165
 [R1696](results/R1696-one-sign-meridional-curvature-fixes-a-negative-annulus-from-a-planar-circle.md) fixes an entire radial negative annulus from one inward planar circle if $r^3r_{ss}$ increases near the rim and the meridional normal curvature has one weak sign there. A continuous inverse to a Codazzi coordinate and an angular $H^{-1}$ energy allow zeros of that curvature and infinitely flat starts. No condition is imposed at the other circle.
 
 [R1697](results/R1697-a-second-planar-circle-forces-full-rotation-through-a-radial-saddle.md) removes the sign assumption of R1696 when a second planar circle is present, or merely one parallel with identically zero mixed form. A truncated two-point maximum fixes the initial sign. With the stated onset this forces equal heights and zero twist for all embedded two-band rotational tori at spatial $C^2$.
+
+[R1698](results/R1698-angular-rational-functions-on-a-closed-rotational-metric-cannot-carry-a-moving-complex-pole.md) reduces angular rationality on a real analytic two-pole rotational metric to finite angular bandwidth for a height, half squared distance or the whole second form. A moving pole obeys the same complex geodesic equation in both problems. The second form case forces rotation.
