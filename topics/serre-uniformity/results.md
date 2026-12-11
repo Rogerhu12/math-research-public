@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-sign-reversed-cm-test-on-four-of-the-five-aligned-pell-rows**](results/R2119-the-sign-reversed-cm-test-on-four-of-the-five-aligned-pell-rows.md) 已证明。三四对齐的五行中，前四行若 p 在反号 CM 域分裂，必 p≡1,7 模 24 且 ε 的模 p 阶为二幂。对 n₀=0,−1 两行结合三挠标量检验排除反号分裂，迫使 −3 与 −19 同时惰性。
+
 - [**R2119-removing-the-spacing-loss-for-powers-of-one-denominator-by-comparing-several-local-depths**](results/R2119-removing-the-spacing-loss-for-powers-of-one-denominator-by-comparing-several-local-depths.md) 已证明。不同指数 d_i 的对数赋值在多行中有不同斜率，k 条直线至多 k−1 次并列最低。用同一批辅助颜色，在 d_i≥2、2≤k≤(log₂ p)/8 时消去此前的间距损失。即使 log B 很小，足够大的 [D,2D] 内也至多 k−1 个指数。log B>Ckp 时容许小扰动再省 p^{3/2}。
 
 - [**R2119-the-exact-norm-image-across-every-even-number-of-steps-in-the-good-projective-tower**](results/R2119-the-exact-norm-image-across-every-even-number-of-steps-in-the-good-projective-tower.md) 已证明。好约化至扭曲时，从任意 i≥2 再升 2l 层的局部范数像恰为 p^l H_i，其中 H_i 在自由部分指数 p，缺失商是非分歧二次特征，与 l 无关。临界深度的剩余映射为 −α−α^p，局部对偶使迭代中的指数不再增大。2l−1 层不够。

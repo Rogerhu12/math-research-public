@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：3a1795c19f95330747bb15984a27f5dcbcda25da。
+最近读过 README 的提交：6efb39595fddd9b5f010e32a8acb06fd1e279fd4。
 
 ## 近期已证明
+
+- [**R2119-the-sign-reversed-cm-test-on-four-of-the-five-aligned-pell-rows**](results/R2119-the-sign-reversed-cm-test-on-four-of-the-five-aligned-pell-rows.md) 已证明。三四对齐的五行中，前四行若 p 在反号 CM 域分裂，必 p≡1,7 模 24 且 ε 的模 p 阶为二幂。对 n₀=0,−1 两行结合三挠标量检验排除反号分裂，迫使 −3 与 −19 同时惰性。
 
 - [**R2119-removing-the-spacing-loss-for-powers-of-one-denominator-by-comparing-several-local-depths**](results/R2119-removing-the-spacing-loss-for-powers-of-one-denominator-by-comparing-several-local-depths.md) 已证明。不同指数 d_i 的对数赋值在多行中有不同斜率，k 条直线至多 k−1 次并列最低。用同一批辅助颜色，在 d_i≥2、2≤k≤(log₂ p)/8 时消去此前的间距损失。即使 log B 很小，足够大的 [D,2D] 内也至多 k−1 个指数。log B>Ckp 时容许小扰动再省 p^{3/2}。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-logarithmic-range-of-simultaneous-ray-congruences-for-one-nonintegral-invariant**](results/R2119-a-logarithmic-range-of-simultaneous-ray-congruences-for-one-nonintegral-invariant.md) 已证明。单个非整原点在每个 l≤(1/4−ε)log₂p 上给出 ≫p/4^{l−1} 个相互独立的极点理想关系。归一化后在全部极点深度至少 lm_q，单个权重的例外质量仅 O(p)。p≡1 模四时全部同余共用完整定向分母理想的 l 次幂，消去全部首项标记。
 
-- [**R2119-simultaneous-gaps-between-arbitrary-powers-of-one-oriented-denominator**](results/R2119-simultaneous-gaps-between-arbitrary-powers-of-one-oriented-denominator.md) 已证明。对任意大 p 和同一定向底数 B，任意多个实际分母 B^{pd_i} 的每条指数关系都受高度与最小两项间距限制。p≡1 模四时无需按末标记分组。三点时第一项的代价由常数量级降为 D^{−1/2}，D≤d_i≤2D，推广到任意 k 给出至多 k−1 个短区间的覆盖。
-
 ## 当前缺口和工作文件
 
-仍须从多个分母的稀疏性推进到单个原点的统一排除。
+需继续处理两个 CM 域同时惰性和第五行。
 
-借助不同深度的对数赋值区分共用部分而非全部极点的候选。
+考察四阶、三阶和六阶转角给出的其他 CM 接触。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
