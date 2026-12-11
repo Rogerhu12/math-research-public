@@ -1,0 +1,192 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-353]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-353
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="f2cd63e0a7f8e43268a48aaa05c151c83bbd2889"
+          root="a789bb81b2df14a80818ecee4a5ff814b0a42d0e"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=["52c6d2911658aae498cf78ddb57689ba84f57e2c"]
+          research=[]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          local_data={}
+          for v in json.loads(r'''[{"num":1966,"message":"Release intermediate material amplitudes on four complete polynomial paths","entry":"[R1966](results/R1966-free-intermediate-material-amplitude-in-the-complete-movie.md) 联动真实初始度量、放开中间弦长的四条完整时间族。最小峰测得 292.60 ppm；四条在任意共同参考下仍有大于 145 ppm 的数值对角差障碍。","log":"Released intermediate material displacements and lifted the actual final R1962 field on three larger spatial spaces. Run 48774191636 accepted 96,78,70,64 updates. Applied the full degree twelve time check and the two-time diagonal comparison, locating all four peaks at early times on the shoulder.","files":[{"path":"results/R1966-free-intermediate-material-amplitude-in-the-complete-movie.md","body":"# R1966. Actual material release between two marked times on one complete polynomial movie\n\n**Numerical result.** All four enlarged solves keep a large endpoint chord change while testing the entire polynomial path. The largest sampled discrepancy in the best section still exceeds 292 ppm. The peak moves well inside the first time interval of the position interpolation nodes. On the largest angular space the cap alone is now under 100 ppm in the numerical time check on the spatial grid, while the shoulder still fails there by nearly three times this amount.\n\n## Change of variables and objective\n\nStart with the final section 2 of [R1962](R1962-double-degree-gram-coupling-of-a-single-closed-film.md) after 36 accepted updates, artifact 16516982302, SHA256 4e70904f057d9b12af4001efb6e7353a60c2277fa7197984f1b381d7bc2cae5e. Its coefficients represent actual positions, including the full disk and both seams. Keep its degree six in time, seven position nodes and thirteen residual nodes. Use the spatial inclusion of R1962 separately on the shoulder and regular disk, recovering the coefficients of the two radial polynomials before including them into the higher spaces. This step enlarges the primary Cartesian space, including the initial shape. The reference in each final audit is that field's own first form at zero.\n\nThe residual of the half-distance $m(t)$ between the marked opposite waist labels is now $w(t)(m(t)-1.3335+.667t)$ with $w=.64$ at both ends and $w=\\gamma$ elsewhere. In the first two cases even the preferred interior amplitudes have been removed from the objective. Keep the R1962 guards for curvature, weighted support, initial radius and large departure from the seed, using its fixed seed normalization in the solver. For a signed Gram difference $v$ from the variable initial field use $v\\sqrt{1+(v/\\eta)^2}$ before spatial normalization.\n\nRun 48774191636 at a0fc0104175aeb45d1b239f95cdc7add4fc501eb. Use [the source expansion](../scripts/r1966/source.py) with the same R1962 dependencies and SECTION 0 through 3. The table gives the shoulder degree, last angular harmonic and disk radial count, then shoulder, disk and half-angle grid sizes. All four budgets were accepted in full. The two scaled differential errors at centered step $10^{-8}$ were below $7.0\\,10^{-9}$.\n\n| Section | $D,M,K$ | Spatial sizes | $\\eta$ | $\\gamma$ | Accepted |\n|---|---|---|---|---|---|\n| 0 | 17,14,6 | 37,19,45 | .00019 | 0 | 96 |\n| 1 | 21,18,7 | 43,22,49 | .00022 | 0 | 78 |\n| 2 | 23,16,7 | 47,21,45 | .00026 | .003 | 70 |\n| 3 | 19,21,8 | 41,23,59 | .00022 | .00005 | 64 |\n\n## Independent time and spatial readback\n\nEvaluate the actual position formula on 119 shoulder and 62 disk radii and 288 angles over the full circle. Use 49 equally spaced times for the direct geometry check. Independently recover the three normalized signed Gram polynomials by a degree-12 cosine transform, with the mixed denominator $\\sqrt{E_0G_0}$ and diagonal denominators $E_0,G_0$. For each spatial sample apply the R1962 time extension inequality on the 193 angles $j\\pi/192$. In the table the three Gram columns are the sample peaks in ppm. The last two columns include the extension term, with the last restricted to the disk. All numbers are rounded floating-point diagnostics, without directed enclosures of roundoff or extension in space.\n\n| Section | Radial | Mixed | Angular | Time estimate | Disk estimate |\n|---|---|---|---|---|---|\n| 0 | 300.63 | 254.68 | 297.16 | 301.01 | 297.67 |\n| 1 | 244.56 | 229.34 | 300.94 | 301.46 | 199.23 |\n| 2 | 246.97 | 240.44 | 292.60 | 293.03 | 184.97 |\n| 3 | 258.44 | 233.55 | 293.66 | 294.13 | 97.98 |\n\n| Section | Peak $t$ | Shoulder $x$ | $q$ | $m(0)$ | $m(1)$ | Sampled $2\\max \\Vert P_0\\Vert$ |\n|---|---|---|---|---|---|---|\n| 0 | .044568 | .611961 | .545415 | 1.3334965 | .6665037 | 3.30727 |\n| 1 | .034991 | 1.303538 | 6.130469 | 1.3334983 | .6665017 | 3.30733 |\n| 2 | .038060 | 1.261788 | 6.108652 | 1.3334981 | .6665016 | 3.30809 |\n| 3 | .034991 | 1.220277 | 3.010693 | 1.3334987 | .6665012 | 3.30695 |\n\nFor any two positive diagonal values $A,B$ at one material point, the smallest possible maximum relative error over all common positive target entries is $|A-B|/(A+B)$, attained at $(A+B)/2$ by equalizing the two errors. Consequently, even optimizing the reference a posteriori cannot repair the observed diagonal mismatch if the two measured values are retained. Each section has a diagonal pair with measured ratio difference exceeding .000292 relative to its initial value. This gives over 145 ppm by the two-value test. These finite returns do not exclude a change of the physical path. In particular their motion, diameter and curvature samples alone would not provide a reach or image certificate. This is design of different initial metrics and no fixed-input refinement is claimed.\n\nUncommitted output archives by section with SHA256\n\n- 16516824886  59351378ea80ba87e859a5a1716bcf3e3df5af3baec748d8a851cfb6c09e0d1a\n- 16519977988  6c479e03b43000ad3f525b9788ecd073efb4ffd968f84c205a08b3b70ea2dbf6\n- 16518726831  152e70e4c42341c85308d9d125eb06709f58cd872f0bea9296860640bd51b6fe\n- 16520466699  31d6cc160e150eefb0b139d1fe311f04000fa5675c00990618a1c360e615e2f3\n"},{"path":"scripts/r1966/source.py","body":"\"\"\"Write the complete continuation to stdout. Run from the checked-out tree.\"\"\"\nfrom pathlib import Path\nimport sys, runpy, io, contextlib\nbase=Path(__file__).resolve().parent.parent/\"r1962/source.py\"\nif base.name==\"material.py\":\n    src=base.read_text()\nelse:\n    out=io.StringIO()\n    with contextlib.redirect_stdout(out):runpy.run_path(str(base))\n    src=out.getvalue()\na=src.split(\"\\n\")\nedit=[\n    [0,501],\n    \"            wt=.64 if a in (0,len(tfit)-1) else timepen\\n            R.append(np.array([wt*(m-target)]))\",\n    [502,513],\n    \"            dc=np.concatenate([.5*wt*(match[k]/m)*(self.I[k%2][0,0]-self.I[k%2][0,self.nq-1]) for k in range(3)])\\n            gr=wt*(m-target)*dc;Acur=np.outer(dc,dc)\",\n    [515,551],\n    \"    a,s,paid=[16516982302,\\\"4e70904f057d9b12af4001efb6e7353a60c2277fa7197984f1b381d7bc2cae5e\\\",36]\\n    archive=get_file(a,s)\\n    with np.load(io.BytesIO(archive.read('coupled-state.npz')),allow_pickle=False) as data:\\n        assert data['paid']==paid and len(data['ts'])==7\",\n    [555,596],\n    \"def check_time(z,L,D,K,ts,nx,ny,nq):\\n    from scipy.interpolate import BarycentricInterpolator\\n    from scipy.fft import dct\\n    x,y,q=grids(nx,ny,nq,True)\\n    B=BarycentricInterpolator(ts,z.reshape(len(ts),-1),axis=0)\\n    d=2*(len(ts)-1)\\n    rows=[]\\n    for t in .5*(1-np.cos(np.linspace(0,np.pi,d+1))):\\n        J,g=fulljet(x,y,q,L,B(t),t,D,K)\\n        gram=togram(J)\\n        if t==0:\\n            ref=gram;scale=gram.copy()\\n            scale[...,1]=np.sqrt(ref[...,0]*ref[...,2])\\n        rows.append((gram-ref)/scale)\\n    coef=dct(np.array(rows),type=1,axis=0)/d\\n    coef[[0,-1]]*=.5\\n    M=16*d\\n    a=np.arange(d+1)\\n    bound=np.sum(abs(coef)*a[:,None,None,None]**2,axis=0)*(.5*(.5*np.pi/M)**2)\\n    tt=np.linspace(0,np.pi,M+1)\\n    peak=np.zeros_like(bound)\\n    peakinfo=(-1,None)\\n    for theta in tt:\\n        p=np.abs(np.tensordot(np.cos(theta*a),coef,axes=1))\\n        peak=np.maximum(peak,p)\\n        if p.max()>peakinfo[0]:\\n            i,j,h=np.unravel_index(np.argmax(p),p.shape)\\n            peakinfo=(float(p.max()),[float((1.-np.cos(theta))*.5),'shoulder' if i<nx else 'cap',float(x[i] if i<nx else y[i-nx]),float(q[j]),int(h)])\\n    info=dict(peak=peakinfo,rows=peak.max(axis=(0,1)).tolist(),time_upper=(peak+bound).max(axis=(0,1)).tolist(),near_seam=(peak+bound)[nx-1:nx+1].max(axis=(0,1)).tolist(),pole=(peak+bound)[nx:].max(axis=(0,1)).tolist())\\n    print('TIME_BOUND',json.dumps(info),flush=True)\\n    return info\\ndef main():\\n    global epsGram,timepen\\n    part=int(os.environ['SECTION'])\\n    D,M,K,nx,ny,nq,nt,limit,epsGram,timepen=[\\n        (17,14,6,37,19,45,7,96,.00019,0.),\\n        (21,18,7,43,22,49,7,78,.00022,0.),\\n        (23,16,7,47,21,45,7,70,.00026,.003),\\n        (19,21,8,41,23,59,7,64,.00022,.00005)][part]\",\n    [603,606],\n    \"    init=dict(D=D,M=M,K=K,nx=nx,ny=ny,nq=nq,nt=nt,limit=limit,scale=epsGram,timepen=timepen)\",\n    [607,619],\n    \"    history=[];damping=1e-6;st=time.monotonic()\",\n    [620,625],\n    \"        if it:\\n            del HH,H\\n            y,H,g=go(z,True)\",\n    [626,642],\n    \"    del model,H,HH\\n    final=validation(z,L,D,K,ts,119,62,288,8*nt-7)\\n    bound=check_time(z,L,D,K,ts,119,62,288)\\n    report=dict(initial=initial,final=final,timebound=bound,differential=checks,init=init,history=history)\",\n    [645,649]\n]\nsys.stdout.write(\"\\n\".join(x if isinstance(x,str) else \"\\n\".join(a[x[0]:x[1]]) for x in edit))\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          NATIVE_WORK
