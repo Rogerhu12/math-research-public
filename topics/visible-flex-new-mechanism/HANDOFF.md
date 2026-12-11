@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：0852ac5a629ed1ecacf43829a8b36a96b9b1f1bb。
+最近已读公开根与本题 README 的提交：9dba1841566016988762649147842efeeeef8829。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -24,7 +24,7 @@
 
 [第四对尾谱改形](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#the-axis-collar-and-the-two-signed-spectral-tails-of-the-fourth-pair) 保腰极7450步，独立253/391网双端.95401/.94558ppm，焦.981654；全域1ppm另验，仍须中时同g。
 
-[19控含真中时](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#nineteen-material-controls-with-independently-priced-interiors) 8076元68步，109钟共中心.009970、逐点最优.0091321、焦.99531、腰差.898814。改为冻结此中心，放开中物三维位置。
+[固定中心37控](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#thirty-seven-actual-controls-at-a-single-frozen-central-metric) 同一g两层145钟从.006421降至.006172；焦1.02663未过。已保全领与极喷插入九个内结点联解。
 
 其余实物见[问题清单](open.md)。全域同g、全时管同物及冻结加密未齐。限流后恢复。
 
