@@ -53,8 +53,8 @@ def exact_rectangle(w, pg):
     return length, widest
 
 
-def transfer(length, rho, old_radius='.97', goal='.873'):
-    K=ar('.9995'); L=ar('.002'); A=ar('.9'); B=(1-A*A).sqrt()
+def transfer(length, rho, old_radius='.97', goal='.873',coupling='.002'):
+    K=ar('.9995'); L=ar(coupling); A=ar('.9'); B=(1-A*A).sqrt()
     R=1/K; om=K*A
     # Maxima by endpoints and roots of derivatives of s^3(1-20s/3) on [0,.13].
     f=ar('.00036'); fp=ar('.008'); fpp=ar('.573')
