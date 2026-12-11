@@ -481,3 +481,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.609.** [An exact Gaussian lift of the complete original first moment](results/R57-609.md). 固定表的归一常数为非零有理数乘i，原完整一次矩由同一高斯域内的范数一乘积约化精确给出。全部素赋值有含8重代表的完整递推，附28个素数的逐项证书；并给出真实全局非七次幂而自身约化为1的例子。
 
 - **R57.610.** [Independent complete Gaussian products with large prime support](results/R57-610.md). 由Frei–Tinková已发表的无条件Artin素数星座定理及真实固定表，正比例辅助素数的完整乘积各有许多大高斯素赋值恰为−16。任一固定奇q>3且q≠137可加原合格射线并得到无限独立Kummer类，先前乘积在新素数处的符号可指定。
+
+- **R57.611.** [A complete composite-norm reduction law at every relative size](results/R57-611.md). 对旧137标记满足π/barπ∈μ4的任一分裂素数p及互素平方自由m，完整乘积严格满足Θ_pm≡Θ_p^M(m)Θ_m² modπ。证明计入全部有理p公因子取向及每个边界，适用于p与m任意大小；两侧剩余不能单独消去原对角缺口。
