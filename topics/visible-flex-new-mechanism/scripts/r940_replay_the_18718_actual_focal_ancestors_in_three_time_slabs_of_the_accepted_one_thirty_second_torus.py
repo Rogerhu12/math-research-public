@@ -1,5 +1,6 @@
 """Reprice the actual pending focal witnesses of the one-thirty-second world and replay their saved bins."""
 import inspect
+import hashlib
 import io
 import json
 import zipfile
@@ -29,8 +30,18 @@ def actual():
     return data
 
 
+def complete_archive():
+    directory=Path('..')
+    numbered=[(int(p.stem.split('-')[-1]),p) for p in directory.glob('saved-*.zip')]
+    last=max(numbered,default=(0,directory/'saved.zip'))[1]
+    with last.open('rb') as stream:
+        if hashlib.file_digest(stream,'sha256').hexdigest()!=ZIP:raise ArithmeticError('wrong addressed cover archive')
+    return last
+
+
 def main():
-    with zipfile.ZipFile(Path('..')/'saved.zip') as z:
+    archive=complete_archive()
+    with zipfile.ZipFile(archive) as z:
         paths={Path(n).name:n for n in z.namelist()}
         rec=json.loads(z.read(paths['continuous_geometry_of_the_saved_one_thirty_second_joint_physical_torus.json']))
         old=np.loadtxt(io.BytesIO(z.read(paths['remaining-full-step-focal.txt'])),dtype=np.int64,ndmin=2)
@@ -42,9 +53,12 @@ def main():
         not np.array_equal(np.bincount(old[:,0],minlength=332),counts[:,5])):
         raise ArithmeticError('parent residual incidence counts mismatch')
     code=inspect.getsource(pending.main)
+    reference="Path('..')/'saved.zip'"
+    if code.count(reference)!=1:raise ArithmeticError('pending reader no longer has one parent archive')
+    code=code.replace(reference,'VERIFIED_ARCHIVE')
     a=code.index("    check=json.loads(");b=code.index("    tr=proof['diameter_tree']",a)
     code=code[:a]+"    if CHECK(K)!=EXPECTED:raise ArithmeticError('different actual physical world')\n"+code[b:]
-    env={**pending.__dict__,'actual_selected':actual,'CHECK':geom.incoming.fit.digest,'EXPECTED':EXPECTED}
+    env={**pending.__dict__,'actual_selected':actual,'CHECK':geom.incoming.fit.digest,'EXPECTED':EXPECTED,'VERIFIED_ARCHIVE':archive}
     exec(compile(code,'price-directed-focal-points-and-replay-only-three-residual-slabs','exec'),env)
     env['main']()
 
