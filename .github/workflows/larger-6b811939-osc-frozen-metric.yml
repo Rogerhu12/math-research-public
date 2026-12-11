@@ -1,4 +1,4 @@
-name: Enclose the area and complete curvature walls of vertically mobile physical polar disks
+name: Develop true waist-normal geodesic and Jacobi clocks to the two physical cap cuts
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3, 4, 5, 6, 7]
+        part: [0, 1, 2]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -657,83 +657,113 @@ jobs:
               print('TRUE_CAP_ALL_SEAM_DIFFERENCES',json.dumps(rep),flush=True)
           if __name__=='__main__':main()
           POLAR_SEAM
-          cat > actual_area_wall.py <<'AREA_WALL'
-          """Directed area walls and thickness of mobile vertical cap placements on the already frozen whole polynomial shoulder."""
+          cat > geodesic_clocks.py <<'GEODESIC'
+          """Develop marked waist-normal geodesics, the Jacobi field and both actual cap-hit clocks of the fixed physical shoulder."""
           import hashlib,json,os
           from pathlib import Path
           from math import comb
           import numpy as np
-          from dyadic_shoulder import jets,basis,audit,norm,dot
-          def ramp(x):
-              u=x/3.2
-              return np.array([u**3*(10-15*u+6*u*u),30*u*u*(1-u)**2/3.2,60*u*(1-u)*(1-2*u)/3.2**2])
-          def hull8(old,new):
-              lo=np.minimum(old,new);hi=np.maximum(old,new)
-              lo=np.minimum(lo[:,:-1],lo[:,1:]);hi=np.maximum(hi[:,:-1],hi[:,1:])
-              return np.minimum(lo,np.roll(lo,-1,axis=2)),np.maximum(hi,np.roll(hi,-1,axis=2))
-          def areawall(old,new,err,hx,lam,xl,xr):
-              # Positional errors away from an exact vertex use the certificate remainder
-              # for the vertex's true Xx,Xq, plus the scalar slope interpolation error.
-              u0=old[1].copy();u1=new[1].copy();v0=old[2];v1=new[2]
-              u0[...,2]+=lam*ramp(xl)[1];u1[...,2]+=lam*ramp(xr)[1]
-              a=np.stack((u0,v0));b=np.stack((u1,v1));lo,hi=hull8(a,b)
-              ru,rv=norm(hi-lo);bu,bv=norm(np.maximum(abs(hi),abs(lo)))
-              eu=float(norm(err[1]))+abs(lam)*1.84*hx**2/8+3e-12;ev=float(norm(err[2]))+3e-12
-              w0=np.cross(v0,u0);w1=np.cross(v1,u1)
-              ll,hh=hull8(w0[None],w1[None]);ll=ll[0];hh=hh[0];delta=norm(hh-ll)
-              lower=norm(np.maximum(0.,np.maximum(ll,-hh)))-1e-9
-              if lower.min()<.12:raise ArithmeticError('cross-product convex hull norm')
-              # Product covariance <= quarter the product of Euclidean component widths.
-              ce=bu*ev+bv*eu+eu*ev+ru*rv/4+2e-9
-              # Jensen gap of the Euclidean norm around the convex mean, using the
-              # Hessian bound 1/lower and component variances <= width^2/4.
-              cost=ce+delta**2/(8*lower)+2e-9
-              zv=.5*(norm(w0).sum(axis=1)+norm(w1).sum(axis=1))
-              return zv,cost.sum(axis=1)
+          from dyadic_shoulder import jets
+          L=3.2
+          def rowdot(x,y):return np.sum(x*y,axis=-1)
+          def angular_angles(q):
+              k=np.arange(1,49)
+              a=np.empty((len(q),97));a[:,0]=1
+              a[:,1::2]=np.cos(q[:,None]*k);a[:,2::2]=np.sin(q[:,None]*k)
+              return a
+          def flatten(jets_,q):
+              v=angular_angles(q)
+              return np.einsum('qc,hvc->hqv',v,jets_,optimize=True)
+          class Real:
+              def __init__(self,C,t,lam):
+                  T=np.cos(np.arange(25)*np.arccos(1-2*t))
+                  cc=np.einsum('xihtq,t->xihq',C.astype(float)/2**48,T,optimize=True)
+                  self.cells=[]
+                  for A,B in zip(cc[:-1],cc[1:]):
+                      p=np.stack((A[0],A[0]+A[1]/75,A[0]+2*A[1]/75+A[2]/4500,
+                                  B[0]-2*B[1]/75+B[2]/4500,B[0]-B[1]/75,B[0]))
+                      ret=[]
+                      for dx,dq in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2)):
+                          w=p.copy()
+                          for i in range(dx):w=(5-i)*15*np.diff(w,axis=0)
+                          for _ in range(dq):
+                              y=np.zeros_like(w);k=np.arange(1,49)
+                              y[...,1::2]=w[...,2::2]*k;y[...,2::2]=-w[...,1::2]*k;w=y
+                          ret.append(w)
+                      self.cells.append(ret)
+                  self.cache={};self.lam=lam
+              def __call__(self,x,q):
+                  key=min(48*2**30,round(x*15*2**30))
+                  if key not in self.cache:
+                      xx=min(max(x*15,0),48);i=min(int(xx),47);u=xx-i
+                      v=np.stack([np.einsum('i,ivq->vq',[comb(len(w)-1,k)*u**k*(1-u)**(len(w)-1-k) for k in range(len(w))],w)
+                                  for w in self.cells[i]])
+                      s=x/L
+                      for h,val in zip((0,1,3),(s**3*(10-15*s+6*s*s),30*s*s*(1-s)**2/L,60*s*(1-s)*(1-2*s)/L**2)):
+                          v[h,2,0]+=self.lam*val
+                      self.cache[key]=v
+                  return flatten(self.cache[key],q)
+          def sphere(x,q):
+              si=np.sin(x);co=np.cos(x);e=np.stack((np.cos(q),np.sin(q),0*q),axis=1);v=np.stack((-np.sin(q),np.cos(q),0*q),axis=1)
+              z=np.array([0,0,1.])
+              return np.stack((co*e+si*z,-si*e+co*z,co*v,-co*e-si*z,-si*v,-co*e))
+          def metric(jets_,slope):
+              X,U,V,H,M,Q=jets_;e=rowdot(U,U);f=rowdot(U,V);g=rowdot(V,V)
+              area=np.linalg.norm(np.cross(V,U),axis=-1);det=area**2
+              n=np.cross(V,U)/area[:,None];B=H+2*slope[:,None]*M+slope[:,None]**2*Q
+              c1=rowdot(U,B);c2=rowdot(V,B);gx=(g*c1-f*c2)/det;gq=(e*c2-f*c1)/det
+              speed=np.sqrt(e+2*slope*f+slope*slope*g)
+              K=(rowdot(n,H)*rowdot(n,Q)-rowdot(n,M)**2)/det
+              return slope*gx-gq,speed,K,area
+          def integrate(func,extent,sub,n):
+              q0=np.arange(n)*2*np.pi/n;X,U,V,H,M,Q=func(0.,q0)
+              e=rowdot(U,U);f=rowdot(U,V);g=rowdot(V,V);v=np.sqrt(g);slope=-f/g
+              D=U+slope[:,None]*V;D/=np.linalg.norm(D,axis=-1)[:,None]
+              kg=rowdot(Q,D)/g
+              y=np.stack((q0,slope,0*q0,v,-kg*v));cache=[y.copy()]
+              def rhs(x,u):
+                  if not np.isfinite(u).all() or max(abs(u[1]))>50:raise ArithmeticError(('vertical material tangent',x,float(np.nanmax(abs(u[1])))))
+                  jets_=func(x,u[0]);v,ss,K,unused=metric(jets_,u[1])
+                  return np.stack((u[1],v,ss,u[4]*ss,-K*u[3]*ss))
+              step=extent/sub
+              for k in range(sub):
+                  x=k*step;z=rhs(x,y);a=rhs(x+step/2,y+step*z/2);b=rhs(x+step/2,y+step*a/2);c=rhs(x+step,y+step*b)
+                  y=y+step*(z+2*a+2*b+c)/6;cache.append(y.copy())
+              cache=np.array(cache);angle,sl,length,J,Jp=y
+              sig=np.linspace(0,1,41);profile=np.stack([np.interp(sig*length[i],cache[:,2,i],cache[:,3,i]) for i in range(n)])
+              freq=np.fft.fftfreq(n,1/n)
+              dphi=1+np.fft.ifft(np.fft.fft(angle-q0)*1j*freq).real
+              dL=np.fft.ifft(np.fft.fft(length)*1j*freq).real
+              _,speed,_,area=metric(func(extent,angle),sl)
+              jac=J*speed/area
+              return dict(angle=angle-q0,length=length,dLength=dL,profile=profile,J=J,angleJac=jac,
+                          jacError=float(np.max(abs(dphi-jac))),minJ=float(cache[:,3].min()),maxSlope=float(np.max(abs(cache[:,1]))))
           def main():
-              part=int(os.environ['SECTION']);nt=128;nq=768;sub=16;hx=1/(15*sub)
-              C=np.load('frozen/dyadic-shoulder.npz')['jets'];sha=hashlib.sha256(C.astype('<i8').tobytes()).hexdigest()
-              if sha!=os.environ['PHYSICAL_SHA']:raise ValueError('frozen body identity')
-              t=basis(25,range(nt+1),nt,False);q=basis(97,range(nq),nq,True)
-              wq=(np.arange(97)+1)//2;wt=np.arange(25);ts=[-.024,-.018,-.012,0.,.012,.018,.024]
-              curves=np.zeros((len(ts),nt+1));errorsA=np.zeros((len(ts),nt))
-              centers=(np.linspace(-.024,.024,9)[:-1]+np.linspace(-.024,.024,9)[1:])/2;dr=.003000000000001
-              gates=np.tile([0.,100.,100.],(len(centers),1))
-              for ix in range(6*part,6*part+6):
-                  B=[];err=[]
-                  for v in jets(C,ix):
-                      deg=len(v)-1;sums=np.max(np.sum(abs(v),axis=(2,3)),axis=0)
-                      dt=np.max(np.sum(abs(v)*wt[None,None,:,None]**2,axis=(2,3)),axis=0)
-                      dq=np.max(np.sum(abs(v)*wq[None,None,None,:]**2,axis=(2,3)),axis=0)
-                      dd=deg*(deg-1)*np.max(np.sum(abs(np.diff(v,n=2,axis=0)),axis=(2,3)),axis=0)
-                      err.append((1+2e-10)*(dt*(np.pi/nt)**2+dq*(2*np.pi/nq)**2+dd/sub**2)/8+2e-10*(1+sums))
-                      B.append(np.moveaxis(np.einsum('it,bctq,jq->bcij',t,v,q,optimize=True),1,-1))
-                  old=None
-                  for k in range(sub+1):
-                      s=k/sub
-                      new=np.stack([np.einsum('k,ktqv->tqv',[comb(len(v)-1,j)*s**j*(1-s)**(len(v)-1-j) for j in range(len(v))],v) for v in B])
-                      if old is not None:
-                          xl=(ix+(k-1)/sub)/15;xr=(ix+k/sub)/15
-                          for z,lam in enumerate(ts):
-                              areas,er=areawall(old,new,err,hx,lam,xl,xr);curves[z]+=areas;errorsA[z]+=er
-                          lo,hi=hull8(old,new);M=(lo+hi)/2;E=norm((hi-lo)/2+np.array(err)[:,None,None,:])
-                          T=ramp((xl+xr)/2);eT=np.array([.587,.57,1.84])*hx/2+1e-13
-                          for i,v in enumerate(centers):
-                              shift=M.copy();eps=E.copy()
-                              for jj,row in enumerate((0,1,3)):
-                                  shift[row,...,2]+=v*T[jj]
-                                  eps[row]+=(abs(v)+dr)*eT[jj]+dr*abs(T[jj])+2e-12
-                              cc,fl,rk=audit(shift,eps)
-                              if not all(np.isfinite(a).all() for a in (cc,fl,rk)):raise ArithmeticError('finite cap-pose spectrum')
-                              gates[i]=[max(gates[i,0],cc.max()),min(gates[i,1],fl[2].min()),min(gates[i,2],rk.min())]
-                      old=new
-              co=2*np.pi*hx/nq;curves*=co;errorsA=errorsA*co+2e-8
-              out=dict(part=part,hash=sha,walls=ts,area=curves.tolist(),radius=errorsA.tolist(),gates=gates.tolist())
-              Path('wall-'+str(part)+'.json').write_text(json.dumps(out,allow_nan=False))
-              print('VERTICAL_CAP_WALL_PORTION',part,gates.tolist(),errorsA.max(axis=1).tolist(),flush=True)
+              part=int(os.environ['SECTION']);lam=[0.,-.018,.018][part]
+              C=np.load('frozen/dyadic-shoulder.npz')['jets']
+              if hashlib.sha256(C.astype('<i8').tobytes()).hexdigest()!=os.environ['PHYSICAL_SHA']:raise ValueError('same physical chart')
+              test=integrate(sphere,1.2,96,65)
+              if np.max(abs(test['J']-np.cos(1.2)))>5e-9 or test['jacError']>3e-8:raise ValueError('round sphere Jacobi calibration')
+              ts=(1-np.cos(np.pi*np.arange(17)/16))/2
+              records=[];out={}
+              for i,t in enumerate(ts):
+                  F=Real(C,t,lam);g=integrate(F,L,384,161)
+                  coarse=integrate(F,L,192,81)
+                  if i==0:initial=g
+                  short=lambda v:float(np.max(abs(v)))
+                  angleDiff=short(g['angle']-initial['angle'])
+                  lengthRel=short(g['length']/initial['length']-1)
+                  Jdiff=short(g['profile']/initial['profile']-1)
+                  row=[i,float(t),g['minJ'],g['maxSlope'],float(g['angleJac'].min()),g['jacError'],angleDiff,lengthRel,Jdiff,float(g['length'].min()),float(g['length'].max()),coarse['jacError']]
+                  records.append(row)
+                  for key in ('angle','length','dLength','profile','angleJac'):out[str(i)+key]=g[key]
+                  print('PHYSICAL_GEODESIC_CAP_HIT',part,row,flush=True)
+              np.savez_compressed('geodesic-clocks.npz',time=ts,**out)
+              Path('geodesic-clocks.json').write_text(json.dumps(dict(part=part,vertical=lam,records=records),allow_nan=False))
+              print('GEODESIC_FULL_SHOULDER',part,min(r[2] for r in records),min(r[4] for r in records),max(r[5] for r in records),[max(r[k] for r in records) for k in (6,7,8)],flush=True)
           if __name__=='__main__':main()
-          AREA_WALL
-          python -m py_compile actual_area_wall.py true_boundary.py dyadic_shoulder.py short_shape.py projected_meridian.py directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py joint_compensated_shoulder.py mobile_rim_shoulders.py clamped_spin_radius.py middle_physical_latitude.py
+          GEODESIC
+          python -m py_compile geodesic_clocks.py true_boundary.py dyadic_shoulder.py short_shape.py projected_meridian.py directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py joint_compensated_shoulder.py mobile_rim_shoulders.py clamped_spin_radius.py middle_physical_latitude.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3 "jax[cpu]==0.4.38"
       - name: Restore the independently enclosed Cartesian polar disk at its original representative
         run: |
@@ -755,7 +785,7 @@ jobs:
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(["python","actual_area_wall.py"])
+          p=subprocess.Popen(["python","geodesic_clocks.py"])
           while True:
               try: rc=p.wait(timeout=3000);break
               except subprocess.TimeoutExpired: subprocess.run(["python","read_rules.py"],check=True)
@@ -764,45 +794,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: complete-cap-pose-wall-${{ matrix.part }}
+          name: physical-full-geodesic-clock-${{ matrix.part }}
           path: |
-            wall-*.json
-          retention-days: 30
-
-  total:
-    needs: spherical
-    runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      actions: read
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: complete-cap-pose-wall-*
-          merge-multiple: true
-          path: returns
-      - name: Sum all eight original disjoint longitude integrals and compare with the same initial area
-        run: |
-          python - <<'PY'
-          import json,math,pathlib
-          files=sorted(pathlib.Path('returns').glob('wall-*.json'));assert len(files)==8
-          data=[json.loads(i.read_text()) for i in files];assert sorted(a['part'] for a in data)==list(range(8))
-          assert len(set(a['hash'] for a in data))==1
-          n=len(data[0]['radius'][0]);z=data[0]['walls'].index(0.)
-          def A(i,j):return math.fsum(a['area'][i][j] for a in data)
-          def E(i,j):return math.fsum(a['radius'][i][j] for a in data)+1e-8
-          initial=[A(z,0)-E(z,0),A(z,0)+E(z,0)]
-          lines=[]
-          for i,v in enumerate(data[0]['walls']):
-              lower=min(min(A(i,j),A(i,j+1))-E(i,j) for j in range(n))
-              upper=max(max(A(i,j),A(i,j+1))+E(i,j) for j in range(n))
-              lines.append([v,lower,upper,initial[0]-upper,lower-initial[1]])
-          gs=[[max(a['gates'][i][0] for a in data),min(a['gates'][i][1] for a in data),min(a['gates'][i][2] for a in data)] for i in range(8)]
-          out=dict(initial=initial,walls=lines,structural=gs);print('TOTAL_TRUE_CAP_POSE_AREA_WALLS',json.dumps(out))
-          pathlib.Path('total.json').write_text(json.dumps(out))
-          PY
-      - uses: actions/upload-artifact@v4
-        with:
-          name: whole-area-wall-summary
-          path: total.json
+            geodesic-clocks.json
+            geodesic-clocks.npz
           retention-days: 30
