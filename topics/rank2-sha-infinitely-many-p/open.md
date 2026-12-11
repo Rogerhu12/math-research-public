@@ -8,6 +8,24 @@
 
 截至本次重排的旧问题页完整保存在 [原页归档](notes/2026-12-10-open-before-original-finite-layer-and-cubic-field.md)。另读 [GAPS](GAPS.md)、[HANDOFF](HANDOFF.md) 和 [结果索引](results.md)。
 
+## 全部第一层除点上的整系数差分
+
+取 $E=E_{225}$，$K=\mathbf Q(\omega)$，$f=90$，在其周期格上令
+$$
+ G(Z)=\frac1f\sum_{b\in(\mathcal O_K/f)^\times}
+           \bar\epsilon(b)E_1^*(Z+b\Omega/f),\qquad
+                    \psi((c))=\epsilon(c)c .
+$$
+这是 $1/x^3$ 的固定 $648$ 次有理函数。取[第一层判据](notes/2026-12-11-an-equivalence-on-the-entire-first-division-scheme-and-sifting-every-other-study-factor.md)中的固定有限坏集 $S$。$A(q)$ 是 $\mathcal O_K[S^{-1}]$ 上完整有限平坦群概形 $E[q]$ 的函数环，含原点。$I(q)$ 是 $(\mathcal O_K/q)^\times$ 按复乘拉回作用的增广理想。
+
+**等价待证命题。** 任意大的 $Y$ 下存在分裂素数 $q>Y$，使 $q-1$ 在 $S$ 外的每个素因子 $l$ 都大于 $Y$ 且 $l\nmid\#E(\mathbf F_q)$，而
+$$
+                        G|_{E[q]}\notin I(q)^3 A(q).
+$$
+换成四次或换成一个单侧核仍然等价。正向筛法能保留一个已知有限主部的任意高精度，待证出现新的素因子。另有[固定小映射的导子族](notes/2026-12-11-four-small-cm-multipliers-and-one-bounded-generator-with-all-study-factors-admissible.md)给充分判据。[原留数泛函](notes/2026-12-11-a-joint-residue-obstruction-for-all-four-maps-and-linear-degree-on-every-division-orbit.md)排除了全曲线上的统一有理解，但在每个有限集次数可增长。
+
+另取任意充分大分裂 $q$，在 $q$ 的位置改用[完整 $E[q^n]$](notes/2026-12-11-the-entire-finite-flat-division-algebra-and-the-exact-two-variable-order-without-a-character-projection.md)。原两变量 Katz 二次项的共同赋值为 $c$ 时，三次差分障碍阶精确为 $q^{\max(0,n-1-c)}$。在无穷多个不同 $q$ 各出现一次即可。[单侧归一逆差分](notes/2026-12-11-exact-layer-growth-and-the-first-denominator-of-every-normalized-inverse-from-one-etale-series.md)则给同轴上的完整低阶检验，任意深度都保留原点及各低层。
+
 ## 一条固定有理热核和单侧射线的低阶检验
 
 [单侧原轨的首阶界](notes/2026-12-10-a-large-prime-order-one-sided-orbit-with-simultaneous-central-nonvanishing-and-a-bound-for-its-integral-order.md)在正下对数密度的研究素数给 $s<3(p-1)/8$。[两个幂迹](notes/2026-12-10-the-study-prime-frobenius-and-two-trace-tests-in-the-marked-ray-residue-field.md)检测 $s\le3$，仍欠这一低阶界。[固定有理热核](notes/2026-12-10-one-rational-euler-primitive-on-all-inert-critical-disks-without-a-tame-projector.md)在全部惯性临界盘的统一整化分母给同一原曲线的另一检验。
