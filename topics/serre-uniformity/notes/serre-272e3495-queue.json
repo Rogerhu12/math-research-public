@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-the-fifth-binary-coefficient-when-the-trace-at-three-may-be-a-nonunit",
+  "summary": "共同斜率 h 为二进单位时，无需三处特征值是单位即得 c₅²=mA+h² mod2。若三处射线特征和不是单位，则原斜率 m 不是单位，而首项 A 和第五项 c₅ 均为单位、剩余相同。证明改用实二次素数扭曲族和全局互反。",
+  "gap": "h 本身仍可能很深，也需要在同一商上约束实际三次域的对照方向。",
+  "more": "在整条二进 Hecke 分量上使用分歧点，检验不依赖单一基本商斜率的真实秩下界。",
+  "msg": "determine the fifth coefficient at a unit common slope without a trace condition at three"
+ }
+]
