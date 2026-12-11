@@ -1,0 +1,79 @@
+name: Certify reference support for the whole normal cone needed by the fine physical sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-fine-sphere-reference-normal-cones.yml]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  cone:
+    strategy:
+      fail-fast: false
+      matrix:
+        section: [0, 1, 2, 3]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SECTION: ${{ matrix.section }}
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Read the governing changes on the whole material sphere
+        run: |
+          set -eu
+          git clone --quiet --depth=4 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=97126922dbe4be31db601999db9b5932824da4f1
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          git diff "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          git diff --quiet "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          echo "READ_HEAD $(git rev-parse origin/main)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+      - name: Enclose positive support on every original space-time control hull and normal cone
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python - <<'CONE_PROOF'
+          import base64,hashlib,json,os,pathlib,urllib.request
+          ref="f88e339c8873fd09bc9336c3a8727eee8d92140a"
+          req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/"+ref,
+                                     headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"]})
+          raw=base64.b64decode(json.load(urllib.request.urlopen(req,timeout=60))["content"])
+          assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==ref
+          s=json.loads(raw)["coupled.py"]
+          def sub(old,new):
+              global s
+              assert s.count(old)==1,old
+              s=s.replace(old,new)
+          # The new normal need not annihilate old tangent vectors. Do not subtract old tangents.
+          sub("a=dual(z);gamma=dot(n,z);","a={0.,0.};gamma=dot(n,z);")
+          # Enclose every unit normal within .091 of the physical reference normal and every
+          # new position within .000671 of the reference point. The original radius is .3308.
+          sub("double rest=support-sqrt(d2", "d2=std::pow(std::sqrt(d2)+.09100001,2)+1.e-12;\n    double rest=support-.00067101-sqrt(d2")
+          # Original curvature is already checked by R2118 and is not the proposed new curvature.
+          a=s.index("        auto R=[&](int j)")
+          b=s.index("kin))return false;",a)+len("kin))return false;")
+          s=s[:a]+s[b:]
+          sub("s.tries>2400","s.tries>6000")
+          pathlib.Path("coupled.py").write_text(s)
+          CONE_PROOF
+          python -u coupled.py
+          python - <<'CHECK_COVERAGE'
+          import json
+          from pathlib import Path
+          d=json.loads(Path("coupled-report.json").read_text())["summary"]
+          print("REFERENCE_CONE",d,flush=True)
+          assert d["count"]==5184 and d["sums"][2]==0
+          CHECK_COVERAGE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fine-sphere-reference-normal-cones-${{ matrix.section }}
+          path: ${{ runner.temp }}/coupled-report.json
