@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-an-exact-quarter-power-for-every-proper-eisenstein-cube-divisor**](results/R2119-an-exact-quarter-power-for-every-proper-eisenstein-cube-divisor.md) 已证明。整 B2 奇参数线 c−ω=ηξ³ 上，从 c−ω 除去任意非单位立方后，余因子 u+vω 的 min(|v|,|2u−v|)≫|u+vω|^{1/4}。同时允许一族小乘子，以公因子控制范围。指数达到四分之一且无对数损失。
+
 - [**R2119-effective-individual-pole-depths-and-total-height-from-a-lattice-of-pole-exponents**](results/R2119-effective-individual-pole-depths-and-total-height-from-a-lattice-of-pole-exponents.md) 已证明。任意非整单点、任意 d≥3 整除 (p−1)/2，用包含全部极点指数向量的任意有理子空间，同时上界每个极点深度及完整高度，只付一次类群指数。p≡1 模三，分母 B^{pD}，最小极点 q 时有 D≪p q log B·log(2p q log B)，与极点个数无关。n 个独立极点、最大 Q 时 H≤(Cn)^{Cn}p²Q(log Q)^{n+2}。
 
 - [**R2119-the-full-pell-order-and-a-small-signed-index-at-the-coefficient-prime-on-all-thirteen-rows**](results/R2119-the-full-pell-order-and-a-small-signed-index-at-the-coefficient-prime-on-all-thirteen-rows.md) 已证明。全部十三行都有 log gcd(R,m)≪H/p，R 为相应 Pell 元模 p 的阶，m 为指数差。若 H≤cp log R，则 m=BL，B≤R^{1/4} 为含固定模数的偶数，L>1 的每个素因子 ≡±1 模 R/gcd(R,2)。因此在 p 处原 J 等于指数 n₀±B 的序列值模 p。

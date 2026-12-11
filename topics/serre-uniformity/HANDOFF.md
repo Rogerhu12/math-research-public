@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：1e99fd51aa64e49231cfd8d79f43939f293db945。
+最近读过 README 的提交：c75c9d304f729a057b396d6ca0cf0382db855b78。
 
 ## 近期已证明
+
+- [**R2119-an-exact-quarter-power-for-every-proper-eisenstein-cube-divisor**](results/R2119-an-exact-quarter-power-for-every-proper-eisenstein-cube-divisor.md) 已证明。整 B2 奇参数线 c−ω=ηξ³ 上，从 c−ω 除去任意非单位立方后，余因子 u+vω 的 min(|v|,|2u−v|)≫|u+vω|^{1/4}。同时允许一族小乘子，以公因子控制范围。指数达到四分之一且无对数损失。
 
 - [**R2119-effective-individual-pole-depths-and-total-height-from-a-lattice-of-pole-exponents**](results/R2119-effective-individual-pole-depths-and-total-height-from-a-lattice-of-pole-exponents.md) 已证明。任意非整单点、任意 d≥3 整除 (p−1)/2，用包含全部极点指数向量的任意有理子空间，同时上界每个极点深度及完整高度，只付一次类群指数。p≡1 模三，分母 B^{pD}，最小极点 q 时有 D≪p q log B·log(2p q log B)，与极点个数无关。n 个独立极点、最大 Q 时 H≤(Cn)^{Cn}p²Q(log Q)^{n+2}。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-four-cm-contacts-force-a-simultaneous-degree-sixteen-splitting-condition-on-the-large-pell-index-factors**](results/R2119-four-cm-contacts-force-a-simultaneous-degree-sixteen-splitting-condition-on-the-large-pell-index-factors.md) 已证明。三四对齐的两行在 H≤cp log R 时，p 对 −3、−7、−11、−19 四域全部惰性。除对数大小 O(H/p) 的互素因子外，Pell 指数差全部素因子在十六次实复合域完全分裂并满足模 lcm(12,R) 的指定同余，R 是 2+√3 模 p 的整阶。
 
-- [**R2119-all-remaining-relative-norm-images-in-the-good-projective-tower**](results/R2119-all-remaining-relative-norm-images-in-the-good-projective-tower.md) 已证明。好约化至扭曲的原射影局部塔全部奇数步和剩余偶数步范数像已算清。一步商的剩余维数是 4p^{i−1}，有理挠点与该范数像交零。任意 2l+1 步的像是一步像的 p^l 倍，第一层起的 2l 步恰给深度 l(p+1)+1。
-
 ## 当前缺口和工作文件
 
-上界仍含极点的大小及指数子空间的代价，尚不能处理任意高的素数而指数很浅的原点。
+还要找到迫使某个真立方余因子违反双坐标估计的条件。
 
-寻找能在许多浅极点同时使用的界，并检查是否可省去局部估计中素数大小的因子。
+把全部中间因子上的双坐标限制与模 p 的阶条件一起使用。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
