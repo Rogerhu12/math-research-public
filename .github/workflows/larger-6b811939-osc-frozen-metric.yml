@@ -1,4 +1,4 @@
-name: Certify the true full-time polar Darboux residual on every normalized radial strip
+name: Complete the corrected full-time polar Darboux residual on every normalized radial strip
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 86e5847ca1f20470a405b9aeb4f154a91d2d4e27
+      NEW_SOURCE: 4e0f5061bce528df7879493c1eac29980089d5c3
       LAST_READ: 2e81f4953ec6b76470d39dcdf3cbe8f32976ecba
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
