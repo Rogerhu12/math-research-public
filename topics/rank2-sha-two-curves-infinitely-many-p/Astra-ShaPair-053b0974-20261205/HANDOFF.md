@@ -64,6 +64,10 @@ R499–503：在 3 有 Frobenius 边界的闭循环，经 X₀(96) 八重无分�
 
 [全证](results/R57-516.md)。直接在两条原曲线各自的新层上取定向 Heegner 轨道。对同一无穷素数列，每条曲线都有生成对偶类群有界指数子群的特征集，其通常 Ш[q∞] 全为零，逆特征对有显式秩二整基。未控制平凡分量。
 
+## R517 — 在分歧次数恰为 q 的环类层上通常条件精确控制
+
+[全证](results/R57-517.md)。导子 q 的局部不同指数为 2(q−1)，高度二形式对数仍等距，故点范数满射。包括平凡特征在内的各层通常 Selmer 都精确下降。已检出的非平凡分量在上层为秩一自由群环模，整个 q 主部也消失。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -72,6 +76,6 @@ R499–503：在 3 有 Frobenius 边界的闭循环，经 X₀(96) 八重无分�
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：向有 q 因子的环类层移动，分析能否对平凡特征做高阶下降，区分非平凡幂等元和真正原曲线。
+下一步：计算平凡特征上迹零 Heegner 点的首次导数在哪一符号，以及其能否提供额外独立消去关系。
 
-最近读点：62cce12892e0f13b7a7c5594022aabecb4ff3f2e
+最近读点：127bc239adf0a9655cdf47be917b83eeb674e15a

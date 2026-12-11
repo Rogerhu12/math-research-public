@@ -293,3 +293,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.515.** [The entire usual primary group vanishes on the detected class characters](results/R57-515.md). 核对 Nekovář 欧拉系统显式上界的七个常数，研究素数本身分歧时也均无损失。所有检出的分量在每层通常 Selmer 秩一，Ш[q∞] 为零。移到 E219 后它们属于常数扭扩张的负号部分。
 
 - **R57.516.** [Simultaneous primary vanishing for the original curves on large sets of Hilbert class characters](results/R57-516.md). 直接在两条原曲线各自的新层上取定向 Heegner 轨道。对同一无穷素数列，每条曲线都有生成对偶类群有界指数子群的特征集，其通常 Ш[q∞] 全为零，逆特征对有显式秩二整基。未控制平凡分量。
+
+- **R57.517.** [Exact usual control through the wild conductor layer and free Selmer blocks](results/R57-517.md). 导子 q 的局部不同指数为 2(q−1)，高度二形式对数仍等距，故点范数满射。包括平凡特征在内的各层通常 Selmer 都精确下降。已检出的非平凡分量在上层为秩一自由群环模，整个 q 主部也消失。
