@@ -245,3 +245,5 @@
 - [R1959](results/R1959-a-two-port-transverse-material-clock-on-the-raised-folded-shoulder.md) transports the material angle on the raised shoulder, matches the complete disk clock, bounds the three Gram defects by its signed transverse accumulation, and records two complete physical failures.
 
 - [R1986](results/R1986-a-full-nonmirror-cartesian-polar-and-shoulder-solve.md) Released all complementary mirror harmonics with four genuine asymmetric whole-sphere inputs. The two oblique diameters nearly re-equalize in the solves, leaving over .00148 in the shoulder Gram.
+
+- [R1880](results/R1880-local-physical-shoulder-changes-preserving-the-complete-waist-and-cap-germs.md) changes the physical meridian inside the shoulder while preserving its marked waist and cap on entire neighborhoods. Four potential controls, or two controls after a meridian coordinate deformation, restore the exact transfer. The full isometric end pair and a rebalanced total mean curvature persist for small changes.
