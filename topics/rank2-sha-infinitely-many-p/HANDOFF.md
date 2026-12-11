@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：985bd5a7071546d3ca8431bc9d56a330126e7ffd
+最近读过的提交：ea7d80269477a697e8183e1b09d481d707c885ef
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -52,3 +52,7 @@
 ### R2024：Recovering every finite level of the original Tate–Shafarevich group from joint primitive trace kernels of Mordell–Weil rank one over their order
 
 对任意 r 个充分高的真秩一层，构造定义于 Q 的联合迹核 U_D，证明 #Sha(U_D)[p∞]=p^{2rλ_H}·#M_fin^Q[p^r]^2，同时 # (Sha(U_D)[p∞]/Z)=p^{2i_r}·#Sha(C)[p^r]。i_r 是原点处通常 Selmer 局部像的余指标且对 r 有界；给出原通常群每个 p^r 层的准确秩一合包读数。[完整证明](results/R2024-recovering-every-finite-level-of-the-original-tate-shafarevich-group-from-joint-primitive-trace-kernels-over-the-reflection-fields.md)。
+
+### R2025：The original Selmer group at every finite exponent inside the complete primary group of rank-zero reflection trace kernels
+
+在相反的充分高秩零层，联合迹核的整个通常主部对偶严格等于同一个有限自由 Zp 格 Y_− 模 p^r；固定算子 Z 的核就是原曲线真正的 Sel_{p^r}。两端都用原本地有限线，故无局部标尺损失，并可由 Z 的 Smith 型逐次恢复原 Sha 的全部有限初等因子和可除余秩。[完整证明](results/R2025-the-original-selmer-group-at-every-finite-exponent-inside-the-complete-primary-group-of-rank-zero-reflection-trace-kernels.md)。
