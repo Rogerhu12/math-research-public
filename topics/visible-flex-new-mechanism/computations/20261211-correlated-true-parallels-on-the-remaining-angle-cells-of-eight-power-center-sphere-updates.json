@@ -1,0 +1,10 @@
+{
+  "eight_step": {
+    "previous_angular_refinement": false,
+    "old_remaining": 494448,
+    "pieces": 8,
+    "time_depth": 1,
+    "levels": 3,
+    "batch": 16000
+  }
+}
