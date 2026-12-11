@@ -292,3 +292,5 @@
 - [R1732](results/R1732-realized-endpoint-metrics-with-either-sign-of-waist-curvature.md) A family of realized thick macroscopic opposite pairs changes the sign of the entire waist curvature. Its true turning collar imposes an explicit phase-dependent mean curvature. Four joint searches evaluate the remaining polar matching.
 
 - [R1754](results/R1754-the-frozen-dihedral-endpoints-and-a-pole-constraint.md) Frozen physical endpoints on R1600, one time expansion and exact angular metric on the full sphere. Pole Gauss forces the full sinusoidal coefficient and zero leading free harmonic. Six corrected whole solves have end errors <1.5e-15 and interior errors ≥.009649. Earlier wrong speed excluded.
+
+- [R1758](results/R1758-turning-interpolation-with-two-physical-end-conditions.md) Explicit rational correction realizes the forced physical fourth waist derivative for a positive turning path. The pole Hessian has the true determinant. Six full R1600 trials with both exact endpoint maps miss shear by ≥.04567 near x=2.1.
