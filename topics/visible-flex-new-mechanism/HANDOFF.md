@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：1522725e99741feb48c6ddfd067fc9c47e637f09。
+最近已读公开根与本题 README 的提交：1cc3b31acd9f3cec67ae1b9a33cf998b37b183af。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -10,7 +10,7 @@
 
 [实物四根全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 同一闭面全时D₀<2.974、reach≥.2975、δmat≥.895、δE>0且双轴全谱<2.709e−7。[整盘能量](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md)严排它保上盘与腰钟的任意共同g误≤.00575079880，已真改物。
 
-[保角尺度的自由内标界](results/R940-the-canonical-log-scale-error-in-any-interior-registration-is-controlled-linearly-by-the-relative-gram-tolerance.md) 仅要求上盘边界对应保对径，上盘内部任重标。共同误ε迫两标准log尺度差在同一相位下的均方根≤显式O(ε)；适用于真实Zernike矩与高斯双矩。
+[转角盘整时三接触](results/R940-three-directional-contacts-and-a-sharp-time-enclosure-for-rotating-material-disks.md) 径向共同g逐纬精确消去时间，至多三接触，固定方向内时只需投影。二次混合Gram检验有至多三倍的尖锐保守量，任意升阶有显式余量。
 
 [单一有号曲率测度](results/R940-one-signed-gaussian-measure-gives-uniform-whole-sphere-control-from-weak-moments-under-a-thickness-bound.md) 镜球等腰长，只钉半转极与一腰标。归一保角盘上K dA用双对数势恢复全g；管、面积和三点分离给统一余项，全时弱矩趋同即整球谱一致趋同，有有限多项式上界。
 

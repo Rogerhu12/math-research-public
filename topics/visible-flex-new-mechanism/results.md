@@ -383,3 +383,5 @@
 - [共腰初度量的三项径向速度条件、非刚性空间纬、有限焦足与弦锥](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#共腰第一形的三项径向速度条件)。单个真实五次处方把第五球独网谱差降到 .61366649，但焦比升到 1.38237635。完整两喷和真实法足约束可在分解的同一套空间系数上联解。
 
 - [闭球中心面积的可积误差界与四个真实联合物步](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-computable-orbital-bound-from-the-two-integrated-chart-defects-and-four-actual-joint-steps)。从18步真末件同时改实体32向、全局光滑材图147列，独格全谱对数峰3.00859431→2.08755356，两个有保证光滑支撑的有限材幅2.44210/2.95835。整根误差与该新物连续厚度待付。
+
+- R940 已证明 [转角盘整时三接触](results/R940-three-directional-contacts-and-a-sharp-time-enclosure-for-rotating-material-disks.md) 径向共同g逐纬精确消去时间，至多三接触，固定方向内时只需投影。二次混合Gram检验有至多三倍的尖锐保守量，任意升阶有显式余量。
