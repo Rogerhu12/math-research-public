@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：87777582bca4d8297755cab5d5d4999e769ea193。
+最近已读公开根与本题 README 的提交：26f58f2820f1b41989c91500c70ed141d235954b。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [九个真实腰自由度](results/R940-nine-physical-waist-directions-with-fixed-macroscopic-chords-and-a-protected-image-invariant.md) 换支撑函数保总腰长、双端弦差.895和鞍腰K，18与20频固定刚体角，12频余弦区分所有时刻。已接规范盘形导。
 
-[实形全奇偶和静态整张量](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#a-common-tensor-and-all-cartesian-parities-on-the-physical-oval) 柱支撑解再53步，25时谱.0326863、焦1.021266(t=.375首段)、柱余.236986、初半径1.489406、轴差.89887367。接第一弧频标像的14个实际时变腰自由度。
+[全时真七谐波](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#seven-released-arclength-harmonics-and-interstitial-time-samples) 再42步，37钟谱.03622752，焦(.2982)降至.989503，柱余.02864；初半径1.492165需管≥.298433，材签.898658。接实际两端任意g与全部时间。
 
 [实际联络复算](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#exact-trial-boundary-area-reinstated-on-the-same-fields) 试算图腰均值须按两速算，固定3钟八次双路差<2.34e−9；旧间接常数撤，直接谱无误。[全谱实形38步](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#the-entire-relative-spectrum-in-the-physical-newton-equations) 两侧谱及图响应同解，独网.04891647、焦1.167627；下一版包含缝、极和实际焦峰。
 
