@@ -214,3 +214,5 @@
 - [R1686](results/R1686-shorter-phase-intervals-and-two-label-support.md) treats clocks shorter than a quarter turn with a four-mark displacement witness and an obstruction from two marked geodesics and a full interval of available phases. See [measurements](notes/2026-12-11-r1686-short-clocks-and-pair-coverage.md).
 
 - [R1689](results/R1689-local-degree-at-a-flat-circular-end-and-the-curvature-cost-of-skew-axes.md) counts the sheets of the Gauss map at a planar circular end without a leading Taylor coefficient. A strictly negative transmission annulus must be one-sided at each end. With varying curvature, overlapping caps of skew axes add a quantitative positive-curvature cost.
+
+- [R1691](results/R1691-quadratic-bounds-for-the-rotation-axes-and-centres-of-a-skew-transmission.md) bounds axis tilt and lateral shift quadratically in the frame and curvature errors, without imposing the relative pose of the two ends. The stated .036 neighbourhood gives full material displacement below .191 of the initial diameter.

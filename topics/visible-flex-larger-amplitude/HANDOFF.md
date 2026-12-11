@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 71d361eb2ecf57aa65524727a745d894659caa73
+Latest README comparison: b0731d4d4795fe7e4188c85d39df38cb7886ae92
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/016172dd693ae2685bb00cf6ee519ff50b02d037/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -21,3 +21,5 @@ Latest README comparison: 71d361eb2ecf57aa65524727a745d894659caa73
 [R1686](results/R1686-shorter-phase-intervals-and-two-label-support.md) treats clocks shorter than a quarter turn with a four-mark displacement witness and an obstruction from two marked geodesics and a full interval of available phases. See [measurements](notes/2026-12-11-r1686-short-clocks-and-pair-coverage.md).
 
 [R1689](results/R1689-local-degree-at-a-flat-circular-end-and-the-curvature-cost-of-skew-axes.md) counts the sheets of the Gauss map at a planar circular end without a leading Taylor coefficient. A strictly negative transmission annulus must be one-sided at each end. With varying curvature, overlapping caps of skew axes add a quantitative positive-curvature cost.
+
+[R1691](results/R1691-quadratic-bounds-for-the-rotation-axes-and-centres-of-a-skew-transmission.md) bounds axis tilt and lateral shift quadratically in the frame and curvature errors, without imposing the relative pose of the two ends. The stated .036 neighbourhood gives full material displacement below .191 of the initial diameter.

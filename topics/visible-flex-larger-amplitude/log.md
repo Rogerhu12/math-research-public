@@ -297,3 +297,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1686. gives a shorter-clock material witness and a varying-phase obstruction for every pair of closest labels. The aperture would need to evade the latter before closure.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1689. computes the local degree at each flat circular end and the necessary positive curvature on a transmission annulus. Investigate one-sided ends and skew axes with curvature changes.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1691. obtains quadratic directional and centre estimates for a free skew transmission. Test rings outside the .036 frame neighbourhood.
