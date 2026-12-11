@@ -40,3 +40,9 @@ For a reciprocal sphere \(X_0=n/u(n)\) followed by the existing exact scale \(a>
  \qquad N=(un+\nabla u)/\sqrt{s}.
 \]
 The parallel contributes \(2d_0\int e_j(N)K\,dA=0\). This expression fixes the mathematical \(c(t)\) by exact integration whenever the underlying physical world is specified. Numerical quadrature and sampled focal tests have their own errors. The companion computation varies the underlying reciprocal profiles together with these exact-level degrees of freedom on the [six-step spherical family](R940-a-smooth-positive-comparison-tensor-approximates-the-optimal-log-strain-on-every-material-fiber-with-a-relative-bound.md#further-physical-changes-with-all-fifth--and-sixth-degree-material-harmonics).
+
+For arbitrary smooth zero-mean support basis functions \(f_i\), replace the diagonal \(q_j\) by the quadratic form
+\[
+ C_{ij}=\int_{S^2}\left(\tfrac12\nabla f_i\cdot\nabla f_j-f_i f_j\right)d\sigma .
+\]
+It is positive definite on any such finite span containing no nonzero restriction of a linear ambient function. This follows from the round spherical spectrum: only degree one has zero cost on the mean-zero subspace. Changing basis to whiten \(C\) gives exactly the area sphere above. For a physical seam whose normals lie on the equator, a zero-mean span of \(f_i(n)=n_z^4 g_i(n)\) has its support vectors \(f_iN+\nabla f_i\) and their first two spherical derivatives zero there. Every material position and both spatial derivatives along that seam therefore agree with the original ones. Mirror symmetries can be imposed on the basis. For a centrally symmetric original world the odd coefficients \(b_j\) vanish, so the mean-zero odd area level contains only zero. A mirror-invariant even subspace can have nonzero \(b\); the full width identity above requires oddness.
