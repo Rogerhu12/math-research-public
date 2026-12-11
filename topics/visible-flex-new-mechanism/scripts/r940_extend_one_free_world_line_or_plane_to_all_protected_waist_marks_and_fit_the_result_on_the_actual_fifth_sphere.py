@@ -456,7 +456,9 @@ class SharedPathNetwork:
         self.free=np.asarray(sorted(set(range(n))-fixed),int)
         self.anchored=np.asarray(sorted(fixed),int)
         self.aid=self.inc[:,self.anchored];self.fid=self.inc[:,self.free]
-        self.targets={}
+        self.targets={};self.neighbours=[[] for _ in range(n)]
+        for k,(i,j) in enumerate(self.edges):
+            self.neighbours[i].append((int(j),k));self.neighbours[j].append((int(i),k))
 
     def weighted(self,j,mass):
         from scipy.sparse.linalg import splu
@@ -504,16 +506,78 @@ class SharedPathNetwork:
                 best_upper=float(price.max());best_cart=cart
         if best_lower>best_upper+2.e-6*(1.+best_upper):
             raise ArithmeticError('contradictory weighted graph and primal network prices')
-        self.targets[j]=(best_cart,e)
+        self.targets[j,1]=(best_cart,e)
         return best_index,dict(valid_edges=len(self.edges),material_vertices=len(y),fixed_and_gauge_vertices=len(self.anchored),
                                selected_axis=e.tolist(),weighted_dirichlet_lower=best_lower,
                                achieved_shared_vertex_upper=best_upper,physical_parent_upper=float(old.max()),
                                best_ray_in_finite_axis_table=best_index,numerical_condition_on_initial_reach=True)
 
-    def direction(self,j,projection):
+    def scalar_envelope(self,seed,initial,edge_cost):
+        """Compute min_j(initial_j + graph_distance(j,i)) for every vertex."""
+        import heapq
+        dist=np.full(len(self.paths.xy),np.inf);heap=[]
+        for i,x in zip(seed,initial):
+            dist[i]=x;heap.append((float(x),int(i)))
+        heapq.heapify(heap)
+        while heap:
+            u,i=heapq.heappop(heap)
+            if u>dist[i]:continue
+            for j,k in self.neighbours[i]:
+                score=u+edge_cost[k]
+                if score<dist[j]:
+                    dist[j]=score;heapq.heappush(heap,(score,j))
+        return dist
+
+    def scalar_fit(self,j,e):
+        y=self.paths.x[j];old=y@e;d=self.inc@y;vertical=d@e
+        transverse=np.sum((d-vertical[:,None]*e)**2,axis=1)
+        upper=float(np.max((transverse+vertical**2)/self.budget))*(1.+3.e-12)+1.e-13
+        lower=float(np.max(transverse/self.budget));a=self.anchored
+        def radii(p):return np.sqrt(np.maximum(0.,p*self.budget-transverse))
+        for _ in range(25):
+            mid=(lower+upper)/2;bound=self.scalar_envelope(a,old[a],radii(mid))
+            if np.max(old[a]-bound[a])<=1.e-13:upper=mid
+            else:lower=mid
+        cost=radii(max(1.,upper)*(1.+1.e-10))
+        hi=self.scalar_envelope(a,old[a],cost);lo=-self.scalar_envelope(a,-old[a],cost)
+        # Find the closest registered heights to the old world in sup norm.
+        radius=max(0.,float(np.max(old-hi)),float(np.max(lo-old)))
+        free=self.free
+        if len(free):
+            own=self.scalar_envelope(free,old[free],cost)
+            radius=max(radius,.5*float(np.max(old[free]-own[free])))
+        window=np.full(len(old),radius+1.e-13);window[a]=0.
+        all_ids=np.arange(len(old))
+        hi=self.scalar_envelope(all_ids,old+window,cost)
+        lo=-self.scalar_envelope(all_ids,-old+window,cost)
+        new=(hi+lo)/2
+        if np.max(abs(new[a]-old[a]))>1.e-8 or np.max(lo-hi)>2.e-8:
+            raise ArithmeticError('the completed graph heights disagree on a shared vertex')
+        new[a]=old[a]
+        cart=d+((self.inc@new)-vertical)[:,None]*e
+        applied=float(np.max(np.sum(cart*cart,axis=1)/self.budget))
+        return lower,upper,applied,float(np.max(abs(new-old))),cart
+
+    def select_line(self,j,axes,metric):
+        if not len(self.budget):return int(np.argmin(metric)),dict(no_valid_short_edges=True)
+        dy=self.inc@self.paths.x[j]
+        transverse=np.maximum(0.,np.sum(dy*dy,axis=1)[:,None]-(dy@axes.T)**2)
+        bound=np.maximum(metric,np.max(transverse/self.budget[:,None],axis=0)-1.)
+        candidates=np.unique(np.r_[0,np.argsort(bound)[:5]])
+        result=[]
+        for i in candidates:
+            low,high,actual,dist,cart=self.scalar_fit(j,axes[i])
+            result.append((max(float(metric[i]),high-1.),int(i),low,high,actual,dist,cart))
+        _,best,low,high,actual,dist,cart=min(result,key=lambda x:x[0])
+        self.targets[j,0]=(cart,axes[best])
+        return best,dict(axis=axes[best].tolist(),numerical_fixed_axis_minimum_squared_edge_ratio=[low,high],
+                         actual_shared_heights_upper=actual,largest_absolute_world_displacement=dist,
+                         screened_axes=len(axes),completed_axes=len(candidates))
+
+    def direction(self,j,projection,mode):
         """Target only actual overlength edges that the shared graph improves."""
-        if j not in self.targets:return None
-        cart,_=self.targets[j]
+        if (j,mode) not in self.targets:return None
+        cart,_=self.targets[j,mode]
         dy=self.inc@self.paths.x[j];length=np.sqrt(self.budget)
         diff=dy-cart
         aligned=diff@projection;distance=np.linalg.norm(aligned,axis=1)
@@ -562,6 +626,8 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
         h=(np.arange(94)+.5)/94;az=2.399963229728653*np.arange(94)
         grid=np.vstack((np.eye(3),np.c_[np.sqrt(1-h*h)*np.cos(az),np.sqrt(1-h*h)*np.sin(az),h]))
         selected=list(selected);newaxes=[oldaxes[0]];axis_info=[]
+        oldline=np.asarray(selected[0]);oldline=oldline if len(oldline)==len(times) else np.vstack((oldline[0],oldline))
+        newlines=[oldline[0]];lines_info=[]
         for j in range(1,len(times)):
             rays=np.vstack((oldaxes[j],grid))
             E=iv0@data[j][:,1:3]
@@ -569,10 +635,22 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
             p=paths.plane_cost(j,rays)
             score=np.maximum(g,p)
             a,net=network.select(j,rays,score);newaxes.append(rays[a])
+            line_rays=np.vstack((oldline[j],grid))
+            # A rank-one free height can repair the smaller planar eigenvalue.
+            # Its pointwise optimal Gram error is |largest_planar_eigenvalue-1|.
+            line_price=[]
+            full=E@E.swapaxes(1,2)
+            for ray in line_rays:
+                height=E@ray
+                fixed=full-height[:,:,None]*height[:,None,:]
+                line_price.append(float(np.max(abs(np.linalg.eigvalsh(fixed)[:,-1]-1.))))
+            hit,rec=network.select_line(j,line_rays,np.asarray(line_price))
+            newlines.append(line_rays[hit]);lines_info.append(dict(time=float(times[j]),**rec))
             axis_info.append(dict(time=float(times[j]),axis=rays[a].tolist(),projection_gram_excess=float(g[a]),
                                   protected_route_excess=float(p[a]) if np.isfinite(p[a]) else None,
                                   original_cost=float(score[0]),selected_cost=float(score[a]),shared_vertex_network=net))
-        selected[1]=newaxes
+        selected[1]=newaxes;selected[0]=newlines
+        report['line_axis_and_one_nearest_scalar_height_at_every_shared_vertex']=lines_info
         report['plane_axis_selected_against_true_chains_and_pointwise_unchanged_height']=axis_info
         checkpoint(report)
     def clearance(z,z0,sites=None):
@@ -614,7 +692,7 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
             if min(sum(exact(v)**2 for v in row) for row in (a,b))<Fraction(3,4) or sum(exact(v)*exact(w) for v,w in zip(a,b)) < Fraction(-1,4):
                 raise ArithmeticError('an interpolated literal free axis may vanish')
         use_paths=bool(plane==2 and paths is not None and any(paths.witnesses[1:]))
-        use_plane_graph=bool(plane==1 and network is not None and network.targets)
+        use_plane_graph=bool(plane in (0,1) and network is not None and network.targets)
         groups=4 if use_paths else 3 if plane==2 or use_plane_graph else 2
         rows=[[] for _ in range(groups)];vals=[[] for _ in range(groups)]
         scal0=field.scalar_columns(init)
@@ -664,12 +742,13 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
                     if move_initial:blocks[0]=blocks[0]+csr_matrix(early)
                     rows[3].append(hstack(blocks,format='csr'));vals[3].extend(score)
             if (use_plane_graph or use_paths) and j>0:
-                direction=network.direction(j,P)
-                if direction is not None:
-                    values,loads=direction
-                    group=3 if plane==2 else 2
-                    rows[group].append(hstack([u*loads for u in w[first:]],format='csr'))
-                    vals[group].extend(values)
+                for graph_mode in ((0,1) if plane==2 else (plane,)):
+                    direction=network.direction(j,P,graph_mode)
+                    if direction is not None:
+                        values,loads=direction
+                        group=3 if plane==2 else 2
+                        rows[group].append(hstack([u*loads for u in w[first:]],format='csr'))
+                        vals[group].extend(values)
         total=(len(knots)-first)*3*m;constraints=[];rhs=[]
         for typ,group in enumerate(rows):
             if not group:continue
