@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-binary-orientations-remove-the-gaussian-exception-and-every-higher-p-conductor**（已证明）：[完整证明](results/R2119-binary-orientations-remove-the-gaussian-exception-and-every-higher-p-conductor.md)。以 γ₃ 的奇度同源运输证明高斯例外也为实际 p 线二次域的范数。于是 p≡3 mod4 时每一虚二次序的全部 p 次导子层都不产生独立 KF 二次障碍，p 裂和惰皆包含。又分别证明 −H_{−p}(J)、H_{−4p}(J) 的精确范数。
+
+改变 p 次导子的高低已不能强化这些二次下降。真正新增条件须来自别的层或非恒定共同对象。
+
 **R2119-the-conductor-p-cm-value-is-always-a-double-norm-for-p-three-mod-four**（已证明）：[完整证明](results/R2119-the-conductor-p-cm-value-is-always-a-double-norm-for-p-three-mod-four.md)。当 p≡3 mod4 且 p 在任意虚二次 F 分裂，导子 p 的类多项式值同时是两个指定实二次域的全局范数，继而是 KF 的全局范数。证明涵盖全部坏素、无穷处和 CM 根碰撞。故先前奇偶限制在此分支的所有局部符号已自动相消。
 
 在 p≡3 mod4 的导子 p CM 族上尝试用单一二次范数反证整条路线被排除，不能把其已自动成立的条件当新障碍。

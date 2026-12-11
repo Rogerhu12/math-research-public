@@ -199,3 +199,9 @@
 在 p≡3 mod4 的导子 p CM 族上尝试用单一二次范数反证整条路线被排除，不能把其已自动成立的条件当新障碍。
 转向真分歧判别式的非恒定 Brauer 类、以及与原二挠标记相关的更高下降。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 04:46:08 UTC / Astra-serre-272e3495-20261206　R2119-binary-orientations-remove-the-gaussian-exception-and-every-higher-p-conductor
+以 γ₃ 的奇度同源运输证明高斯例外也为实际 p 线二次域的范数。于是 p≡3 mod4 时每一虚二次序的全部 p 次导子层都不产生独立 KF 二次障碍，p 裂和惰皆包含。又分别证明 −H_{−p}(J)、H_{−4p}(J) 的精确范数。
+改变 p 次导子的高低已不能强化这些二次下降。真正新增条件须来自别的层或非恒定共同对象。
+核查一般真分歧判别式的循环同源对角线，及 p≡1 mod4 时两个小素数的剩余符号。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
