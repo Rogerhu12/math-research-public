@@ -130,3 +130,15 @@ For the actual 15,841 registered initial vertices the stored minimum height of .
  \;<\; .809999+9.001\,\eta\qquad (0<\eta<.54).
 \]
 The fixed exterior contributes zero displacement. The same bound below follows by reflection (and a horizontal half-turn when the initial copy is centrally inverted). Hence \(\eta\le10^{-7}\) excludes the required material amplitude. The comparison points are used only inside convex path balls; no auxiliary surface or tightened terminal reach is assumed.
+
+## Moving the centrally opposite caps through the midplane
+
+Keep the hard side and take the lower cap to be the negative of the moving upper cap in centered coordinates. The upper cap starts from the recovered chiral initial sphere. Its radius is below 1.106977. This bound uses the 15,841 previously enclosed vertices, integer upper square roots of their squared radii, the original vertex allowance, and the .00116 closest-projection allowance for the material triangles. The hard side retains its separate diameter estimate. The computation uses the existing whole initial diameter ceiling 2.774474.
+
+For an antipodal pair the larger of the two registration errors is at least its value at zero translation. Suppose the common rigid error were at most (b). Reflection in the equatorial plane fixes the hard equator pointwise. After composing an improper registration with this reflection, the resulting rotation has angle at most (2\arcsin(b/2.70)). Indeed a horizontal unit vector perpendicular to its rotation axis attains the full displacement on the radius-1.35 hard equator. For a true initial mark (x) and terminal mark (y), let (x_s=(x_1,x_2,sx_3)) and (\beta_s=\angle(x_s,y)). Each sign therefore gives the necessary inequality
+\[
+ |x|^2+|y|^2-2|x||y|\cos[(\beta_s-2\arcsin(b/2.70))_+]\le b^2
+\]
+for its corresponding registration. This test uses one rotation and translation for the entire closed surface.
+
+The new field displaces each recovered upper latitude by (t^2(3-2t)\chi(r)d) and takes its central inverse below. The cutoff is constant near the pole and has zero position and first two derivatives at the hard rim. Twelve of 48 actual terminal changes exceeded the two-sign target on the sampled marker. One gave (x=(.01646636,-.00001786,1.00440023)), (y=(.00041215,.37999978,0)) and a material lower estimate .83834675, above .8323422. The independent eleven-time, 149-angle evaluation found relative Gram error 3.747403, focal ratio 76.425, antipodal foot ratio 305.3564 and an actual sampled inter-cap chord of .00164734. These failures preclude using this terminal installation for continuation with the required metric and tube. The wider-spaced sample had missed the strongest contacts. [Physical installation and evaluation](../scripts/r940_move_both_opposite_hu_caps_across_the_slab_and_test_a_common_rigid_motion_on_the_actual_material_marks.py) · [Candidate arrays](https://github.com/Rogerhu12/math-research-public/actions/runs/48875537390), ZIP SHA256 7b1922f97af9da179085a959d74eaed368a6c8b715857b92c185dda642b9dd8d.
