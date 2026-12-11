@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-full-rational-selmer-height-after-removing-a-transverse-direction-throughout-the-noncyclic-upper-half**](results/R2119-full-rational-selmer-height-after-removing-a-transverse-direction-throughout-the-noncyclic-upper-half.md) 已证明。非循环第二局部层，在第 m=b+r 层，1≤r≤b，删去上 r 步中任一模 p 非轴的原始方向，剩下中间域的有理范数仍恰为无挠补的 p^{m−2} 倍。若所删方向非分裂，指定 Selmer 线在该域的 Sha 像阶为 p^d 且 d<r，则总秩 ≥(1−1/p)p^{b+3(r−d)−3}。
+
 - [**R2119-uniqueness-for-the-oriented-cubic-source-character-at-small-rational-denominators**](results/R2119-uniqueness-for-the-oriented-cubic-source-character-at-small-rational-denominators.md) 已证明。令 x=a/b 既约，R 为 a²+ab+b² 在三以外赋值不被三整除的素数积。当 b≤κR^{1/8} 时，定向三次源特征唯一确定 x。对整参数及较高的有理竞争者又有分母 ≫|x−ω|^{1/3}，无需固定支撑方向。整 B2 奇参数从实际特征可在这一范围唯一恢复。
 
 - [**R2119-sharp-relative-norms-and-every-invariant-selmer-height-in-the-noncyclic-projective-tower**](results/R2119-sharp-relative-norms-and-every-invariant-selmer-height-in-the-noncyclic-projective-tower.md) 已证明。非循环第二局部层情形，在所有起点相对 l+1 步的范数可除界均最优，全部距离的各级像可明算。原第 m 层到有理域范数恰为无挠补的 p^{m−2} 倍，故 Selmer 不变群的增长循环项为 p^{m−2} 阶。临界算术矩阵已复算。

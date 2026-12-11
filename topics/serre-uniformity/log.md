@@ -631,3 +631,9 @@ K=D 的八级三行中若 p 在另一 CM 域分裂，则 γ=−(1+√2)² 的模
 有理竞争者的唯一性尚不能排除实际孤立参数。
 考虑由同一个源特征的局部根和对应二挠数据构造第二个小分母参数。
 本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:33:12 UTC / Astra-serre-272e3495-20261206　R2119-full-rational-selmer-height-after-removing-a-transverse-direction-throughout-the-noncyclic-upper-half
+非循环第二局部层，在第 m=b+r 层，1≤r≤b，删去上 r 步中任一模 p 非轴的原始方向，剩下中间域的有理范数仍恰为无挠补的 p^{m−2} 倍。若所删方向非分裂，指定 Selmer 线在该域的 Sha 像阶为 p^d 且 d<r，则总秩 ≥(1−1/p)p^{b+3(r−d)−3}。
+需排除所有这些域的指定像同时变深或总秩相应增长。
+研究指定线在一族中间域的共同限制及交。
+本次在本地部分克隆核对 README 并逐条推送。
