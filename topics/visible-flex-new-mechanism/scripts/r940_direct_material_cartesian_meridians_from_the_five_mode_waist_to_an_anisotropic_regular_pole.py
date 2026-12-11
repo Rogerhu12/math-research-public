@@ -777,7 +777,7 @@ def arrow_run(o,x,checkpoint):
 def audit_ladder(cfg,K,rows,test,collocation):
     y=np.unique(np.r_[marks(cfg,test["off"]),.000031,.99995])
     phi=np.unique(np.r_[0.,np.pi/2,(np.arange(test["angles"])+test["shift"])*np.pi/2/test["angles"]])
-    if collocation:times=(1-cosine_nodes(len(rows)//2))/2
+    if collocation:times=np.linspace(0.,1.,len(rows))
     else:times=np.linspace(0.,1.,test["clocks"])
     h=len(cfg["arclength_modes"])
     f=material_series(rows)
@@ -1001,167 +1001,216 @@ class CenterStudy:
         dp=self.first(z)
         M=np.sqrt(dot(dp[0],dp[0])+dot(dp[1],dp[1]))
         return dict(first=test(parity1),second=test(parity2),yaw=float(x[0]),rate=float(M.max()),accel=float(np.max(abs(y))))
-class Fold(CenterStudy):
-    def prepare(self,data=None):
-        if data is None:
-            P=self.minus.T@self.minus+2.e-7*self.norm[0]
-            u=cho_solve(cho_factor(P),np.eye(1,len(P))[0])
-            self.x0=u*(self.amp/u[0])
-            self.c0=self.center.copy()
-        else:
-            self.c0=data[0].copy();self.x0=data[1].copy()
-        self.nc=self.even.shape[1]
-        self.nx=self.odd.shape[1]-1
-        H=self.h
-        self.cols=np.r_[0:H,H+1,H+2,np.concatenate([H+4+k*self.o.d+np.arange(self.u) for k in range(3)])]
-        self.qx=self.odd[:,1:]
-        assert len(self.cols)==self.size
-        self.R=sp.block_diag([self.norm[1],self.norm[0][1:,1:]],format="csr").toarray()
-        self.rad=self.o.nodes
-    def read(self,z):
-        return self.c0+self.even@z[:self.nc],self.x0+np.r_[0.,z[self.nc:]]
-    def central(self,c,X,jac):
-        # Price the first-order strain directly. The unknown center
-        # participates through both the frame and the angular primitive.
+class Spokes(CenterStudy):
+    def prepare(self,raw):
+        h=self.h;N=self.size
+        self.north=sp.hstack([self.even,sp.eye(N,format="csc")[:,h+1]],format='csc')
+        self.nc=self.north.shape[1]
+        self.cols=np.r_[0:h,h+1,h+2,np.concatenate([h+4+k*self.o.d+np.arange(self.u) for k in range(3)])]
+        self.home=self.K
+        def pack(z):
+            b=z[h+3:].reshape(3,-1)
+            return np.r_[z[:h+2],b[:,:self.u].ravel()]
+        self.outer=np.stack([pack(raw['rows'][j]) for j in self.cfg["picks"]])
+        self.center0=self.center.copy()
+        self.n=len(self.outer)
+        self.total=self.nc+N*self.n
+        self.angles=np.outer(np.arange(341)*np.pi/680,2*np.arange(1,h+1))
+        self.turn=np.cos(self.angles)
+        # A fixed positive-definite damping with the scale of the
+        # first derivatives, plus a mild bending control.
+        p=sp.vstack(self.D[0]+self.D[1],format="csr")
+        T=(p.T@p).toarray()
+        T+=self.o.nodes*1.e-6*np.eye(self.size)
+        for axis in range(3):
+            sl=self.H+axis*self.u
+            for j,d in [(3,1.),(4,2.),(5,1.)]:
+                a=self.o.operators[j][axis][:,:self.u]
+                T[sl:sl+self.u,sl:sl+self.u]+=self.cfg["smooth"]*d*(a.T@a).toarray()
+        self.Tr=T
+        self.Tc=self.north.T@T@self.north
+        self.start=time.monotonic()
+    def maps(self,z):
+        c=self.center0+self.north@z[:self.nc]
+        self.K=self.home*np.exp(2.*z[self.nc-1])
+        r=self.outer+z[self.nc:].reshape(self.n,-1)
+        return c,r
+    def draw(self,z):
+        c,r=self.maps(z)
+        Q=np.stack([self.unpack(v) for v in list(r)+[c]])
+        S=Q[:-1][::-1].copy();h=self.h
+        S[:,:h]*=(-1.)**np.arange(1,h+1)
+        S[:,h+1]=np.log(self.K)-S[:,h+1]
+        A=S[:,h+3:].reshape(self.n,3,-1)
+        A[:]=A[:,[1,0,2]]
+        A[:,:,:self.u].reshape(self.n,3,self.p,self.q)[:]*=(-1.)**np.arange(self.q)
+        return np.vstack([Q,S])
+    def grad(self,D):
+        C=self.o.columns(D)
+        return C[:,self.cols],C[:,self.h].multiply(2*self.K).tocsr()
+    def bars(self,x,k):
         h=self.h
-        Z=self.geom(c,True)
-        U,W=Z[1:3];o=self.o
-        # The full six-jet directional derivative in actual coordinates.
-        T=np.zeros_like(Z)
-        T[:,:2]=np.einsum("icnk,k->icn",o.angle_der,X[:h])
-        T[:,2]=o.tail[:,:,2]*X[h+1]
-        d=X[h+2:].reshape(3,-1)
-        for j in range(6):
-            for a in range(3):T[j,a]+=o.operators[j][a][:,:self.u]@d[a]
-        self.dZ=T
-        M,N=T[1:3]
-        I=np.array([dot(U,M),dot(W,N),np.sqrt(.5)*(dot(U,N)+dot(W,M))])
-        if not jac:return I,None,Z
-        def action(P,Q):
-            D=np.zeros_like(Z)
-            if P is not None:D[1]=P
-            if Q is not None:D[2]=Q
-            return o.columns(D)[:,self.cols]
-        def rotate(L,R):
-            return [action(L,None),action(None,R),action(R*np.sqrt(.5),L*np.sqrt(.5))]
-        # Hessian of the prescribed angular data applied to the odd rate.
-        # The center log polar value does not vary.
-        w=c[:h].astype(complex)+1.e-18j*X[:h]
-        D=self.live(w[None])[1].imag*1.e18
-        S=np.zeros((2,3,o.nodes,h))
-        for i,j in enumerate([1,2]):
-            S[i,:2]=np.einsum("ir,icpk->crpk",o.active[j],D[:,o.inputs[j][1],0]).reshape(2,-1,h)
-        con=lambda A,B:np.einsum("cn,cnk->nk",A,B)
-        R=[con(U,S[0]),con(W,S[1]),(con(U,S[1])+con(W,S[0]))*np.sqrt(.5)]
-        pairs=[]
-        for Dx,Dc,A in zip(rotate(U,W),rotate(M,N),R):
-            Dc=Dc+sp.hstack([sp.csr_matrix(A),sp.csr_matrix((o.nodes,self.size-h))])
-            pairs.append(sp.hstack([Dc@self.even,Dx@self.qx],format="csr"))
-        return I,pairs,Z
-    def evaluate(self,z,jac=False,info=False):
-        c,x=self.read(z)
-        X=self.odd@x
-        I,blocks,Z=self.central(c,X,jac)
-        n=self.o.nodes
-        E=I[0]**2+I[1]**2+I[2]**2
-        cfg=self.cfg;factor=cfg["jet_weight"]
-        A,B=Z[1:3]
-        G=dot(A,A),dot(A,B),dot(B,B)
-        gh,gl,_=pencil(G,(2*I[0],np.sqrt(2.)*I[2],2*I[1]))
-        mag=np.maximum(abs(gh),abs(gl))
-        peak=float(mag.max())
-        value=np.sum(E+.5*factor*E*E)
-        if jac:
-            grad=np.zeros(len(z));Hess=np.zeros((len(z),len(z)))
-            def add(J,f):
-                mask=np.flatnonzero(np.abs(f)>2.e-12)
-                if not len(mask):return
-                T=J.tocsr()[mask];T.eliminate_zeros()
-                grad[:]+=T.T@f[mask]
-                for a in range(0,len(mask),420):
-                    L=T[a:a+420];ids=np.unique(L.indices)
-                    D=L[:,ids].toarray()
-                    Hess[np.ix_(ids,ids)]+=D.T@D
-            # First term and the scalar quadratic strain penalty.
-            for J,f in zip(blocks,I):add(J,f)
-            if factor:
-                q=np.sqrt(.5*factor)
-                add(sum(B.multiply((2*q*f)[:,None]) for B,f in zip(blocks,I)),q*E)
-        unit=np.ones(n);zero=np.zeros((3,n));metrics=[]
-        for t in cfg["guard"]:
-            r=c+t*X
-            Y=self.geom(r,jac)
-            o=self.o
-            if info:
-                geo=o.local(Y,unit,unit,zero,True)
-                hi,lo,_=pencil(G,tuple(gram(Y)))
-                metrics.append([t,float(np.maximum(hi-1.,1.-lo).max()),geo["focus"][0],-geo["cylindrical"][0],geo["min_z"]])
-                continue
-            # At this stage only guards for curvature, cylinder, vertical
-            # velocity and a loose diameter are used on the trial maps.
-            F=o.local(Y,unit,unit,zero)[5:]
-            value+=np.sum(F*F)
-            if jac:
-                trial=Y.astype(complex)
-                ds=np.empty((len(F),*Y.shape))
-                for j in range(6):
-                    for i in range(3):
-                        trial[j,i]+=1.e-22j
-                        ds[:,j,i]=o.local(trial,unit,unit,zero)[5:].imag*1.e22
-                        trial[j,i]=Y[j,i]
-                proj=sp.hstack([self.even,t*self.qx],format="csr")
-                for D,f in zip(ds,F):
-                    add(o.columns(D)[:,self.cols]@proj,f)
-        if info:
-            j=mag.argmax()
-            return dict(peak=peak,rms=float(np.sqrt(np.mean(mag**2))),site=[float(self.o.V[j]),float(self.phi[j%len(self.phi)])],
-                guard=metrics,max_rate=float(abs(X).max()),displacement=float(abs(c-self.center).max()))
-        if jac:return value,peak,grad,Hess
-        return value,peak
+        w=x[:h]
+        cfg=self.cfg
+        val=self.live(w[None])[0]
+        diff=val[0,0,0,0,0]-val[0,0,0,1,-1]
+        turn=1.+self.turn@w
+        f=np.maximum(.113-turn,0.)
+        rows=[];y=[]
+        ids=np.flatnonzero(f)
+        if len(ids):
+            rows.extend(-.7*self.turn[ids]);y.extend(.7*f[ids])
+        if k==0 and diff<cfg["gap"]:
+            D=self.live(w[None])[1]
+            rows.append(-cfg["gap_weight"]*(D[0,0,0,0,0]-D[0,0,0,1,-1]))
+            y.append(cfg["gap_weight"]*(cfg["gap"]-diff))
+        if k>0:
+            keep=cfg["anchor_price"]
+            rows.append(np.eye(1,h)[0]*keep)
+            y.append(keep*(w[0]-self.outer[k,0]))
+        return np.asarray(y),np.asarray(rows).reshape(-1,h)
+    def evaluate(self,z,want=False,damp=0.):
+        cfg=self.cfg
+        o=self.o
+        c,r=self.maps(z)
+        cost=0.;peak=0.;n0=self.nc;n=self.size
+        unit=np.ones(o.nodes);base=np.zeros((3,o.nodes))
+        def accumulate(J,f,T,v):
+            J=J.tocsr();J.eliminate_zeros()
+            v[:]+=J.T@f
+            for t in range(0,len(f),420):
+                W=J[t:t+420]
+                ids=np.unique(W.indices)
+                if not len(ids):continue
+                a=W[:,ids].toarray()
+                T[np.ix_(ids,ids)]+=a.T@a
+        def convert(D,center):
+            a,b=self.grad(D)
+            if center:
+                q=a@self.north
+                return sp.hstack([q[:,:-1],q[:,-1]+b],format='csr')
+            return sp.hstack([sp.csr_matrix((o.nodes,n0-1)),b,a],format='csr')
+        def guard(Y,i,T,g):
+            nonlocal cost
+            cov=o.local(Y,unit,unit,base)[5:]
+            if i!=0:cov=cov[:-1]
+            cost+=np.sum(cov**2)
+            if not want:return
+            trial=Y.astype(complex);d=1.e-22
+            grad=np.zeros((len(cov),*trial.shape))
+            for j in range(6):
+                for b in range(3):
+                    trial[j,b]+=1j*d
+                    grad[:,j,b]=o.local(trial,unit,unit,base)[5:5+len(cov)].imag/d
+                    trial[j,b]=Y[j,b]
+            for D,f in zip(grad,cov):
+                live=np.flatnonzero(abs(f)>1.e-10)
+                if len(live):accumulate(convert(D,i<0)[live],f[live],T,g)
+        def frames(Y,center):
+            _,U,V=Y[:3]
+            D=np.zeros_like(Y);D[1]=2*U
+            P=convert(D,center)
+            D[1]=V;D[2]=U
+            Q=convert(D,center)
+            D[1]=0;D[2]=2*V
+            return [P,Q,convert(D,center)]
+        if want:
+            S=self.n*damp*self.Tc
+            b0=np.zeros(n0)
+            pre=[];gt=[];rhs=[];chain=[]
+        else:S=b0=None
+        Y=self.geom(c,want)
+        G=gram(Y)
+        guard(Y,-1,S,b0)
+        if want:reference=frames(Y,True)
+        for i,x in enumerate(r):
+            Z=self.geom(x,want)
+            F=gram(Z)
+            hi,lo,_=pencil(tuple(G),tuple(F))
+            peak=max(peak,float(np.maximum(hi-1.,1.-lo).max()))
+            A=metric_rows(G,F,cfg)
+            f,B=self.bars(x,i)
+            cost+=np.sum(A**2)+f@f
+            T=g=None
+            if want:
+                T=np.zeros((n0+n,n0+n));g=np.zeros(n0+n)
+                live=slice(n0,n0+self.h)
+                T[live,live]+=B.T@B;g[live]+=B.T@f
+            guard(Z,i,T,g)
+            if not want:continue
+            Q=frames(Z,False)
+            R=[]
+            for choice in range(2):
+                C=[G.astype(complex),F.astype(complex)]
+                for j in range(3):
+                    C[choice][j]+=1.e-22j
+                    R.append(metric_rows(*C,cfg).imag*1.e22)
+                    C[choice][j]=[G,F][choice][j]
+            W=np.stack(R)
+            for j,row in enumerate(A):
+                H=sum(weight(a,u) for a,u in zip(reference,W[:3,j]))
+                H=sp.hstack([H,sp.csr_matrix((o.nodes,n))],format='csr')+sum(weight(a,u) for a,u in zip(Q,W[3:,j]))
+                accumulate(H,row,T,g)
+            factor=cho_factor(T[n0:,n0:]+damp*self.Tr,check_finite=False)
+            R=cho_solve(factor,T[n0:,:n0],check_finite=False)
+            u=cho_solve(factor,g[n0:],check_finite=False)
+            S+=T[:n0,:n0]-T[:n0,n0:]@R
+            b0+=g[:n0]-T[:n0,n0:]@u
+            pre.append(R);rhs.append(u)
+            gt.append(g[n0:]);chain.append(g[:n0])
+        if not want:return cost,peak
+        dc=-cho_solve(cho_factor(S,check_finite=False),b0,check_finite=False)
+        dx=np.stack([-u-H@dc for u,H in zip(rhs,pre)])
+        dz=np.r_[dc,dx.ravel()]
+        # grad_center must include the unevaluated standalone central guard.
+        gmir=b0+sum(H.T@g for H,g in zip(pre,gt))
+        gradient=np.r_[gmir,np.concatenate(gt)]
+        dp=dc@self.Tc@dc*self.n+sum(v@self.Tr@v for v in dx)
+        return cost,peak,dz,gradient,float(dp)
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
     p=Path(cfg["sources"][0]["input"]);assert hashlib.sha256(p.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
     raw=np.load(p,allow_pickle=False)
-    cfg.update(cfg["schedule"][-1]);cfg.update(cfg["fold"])
-    data=None;begin=time.monotonic()
-    for j,st in enumerate(cfg["branch"]):
-        cfg.update(st["pricing"])
-        obj=Fold(cfg,raw,st)
-        obj.prepare(data)
-        z=np.zeros(obj.nc+obj.nx)
-        log("FOLD_ENTRY",j=j,**obj.evaluate(z,info=True))
-        if not st["steps"]:break
-        mu=st["mu"]
-        for it in range(st["steps"]):
-            cost,peak,g,H=obj.evaluate(z,True)
+    cfg.update(cfg["schedule"][-1]);cfg.update(cfg["spoke"])
+    begin=time.monotonic();z=None
+    for j,stage in enumerate(cfg["branch"]):
+        cfg.update(stage["pricing"])
+        obj=Spokes(cfg,raw,stage);obj.prepare(raw)
+        if z is None:z=np.zeros(obj.total)
+        mu=stage["mu"]
+        for it in range(stage["steps"]):
+            f,peak,d,g,q=obj.evaluate(z,True,mu)
             if it==0:
-                d=g/np.linalg.norm(g)
-                err=[]
-                for h in [1.e-6,1.e-7,1.e-8]:
-                    diff=(obj.evaluate(z+h*d)[0]-obj.evaluate(z-h*d)[0])/(4*h)
-                    err.append(float(abs(diff-g@d)/max(abs(g@d),1.e-10)))
-                log("FOLD_DER",errors=err)
-                if min(err)>.00015:raise ValueError("first differential")
-            accepted=False
-            for trial in range(16):
-                delta=-cho_solve(cho_factor(H+mu*obj.R,check_finite=False),g,check_finite=False)
-                pred=-delta@(g-mu*(obj.R@delta))
-                try:value,maximum=obj.evaluate(z+delta)
-                except ValueError:value=1.e100
-                if pred>0 and cost>value:
-                    z+=delta
-                    ratio=(cost-value)/pred
-                    mu=max(1.e-10,mu*(.38 if ratio>.85 else 1.8 if ratio<.3 else 1.))
-                    accepted=True
-                    if it%4==0 or it+1==st["steps"]:
-                        log("FOLD_STEP",j=j,it=it,cost=cost,value=value,ratio=ratio,mu=mu,peak=maximum,trial=trial,seconds=time.monotonic()-begin)
-                    break
-                mu*=6.
-            if not accepted:break
-        data=obj.read(z)
-        c,x=data
-        path=out/("fold-"+str(j)+".npz")
-        np.savez_compressed(path,center=c,odd=obj.odd@x,parameters=x,K=obj.K,anchor=obj.amp)
-        log("FOLD_END",j=j,steps=it+1,sha=hashlib.sha256(path.read_bytes()).hexdigest(),**obj.evaluate(z,info=True))
+                vec=g/np.linalg.norm(g)
+                errors=[]
+                for a in [1.e-6,1.e-7,1.e-8]:
+                    diff=(obj.evaluate(z+a*vec)[0]-obj.evaluate(z-a*vec)[0])/(4*a)
+                    errors.append(abs(diff-g@vec)/max(1.e-12,abs(g@vec)))
+                log("SPOKES_DER",errors=errors)
+                if min(errors)>.002:raise ValueError("spoke gradient")
+            alpha=1.
+            for step in range(13):
+                try:
+                    val,peak1=obj.evaluate(z+alpha*d)
+                    if val<f:break
+                except ValueError:pass
+                alpha*=.5
+            else:
+                mu*=10.
+                if mu>.3:break
+                continue
+            pred=-2.*alpha*(g@d)-alpha**2*(-g@d-mu*q)
+            ratio=(f-val)/pred
+            z=z+alpha*d
+            if it%3==0 or it==stage["steps"]-1:
+                log("SPOKES_STEP",stage=j,step=it,peak=peak,peak1=peak1,alpha=alpha,cost=val,mu=mu,K=obj.K,seconds=time.monotonic()-begin)
+            if alpha<1:mu*=3.
+            elif ratio>.8:mu=max(1.e-10,mu*.46)
+            elif ratio<.28:mu*=2.
+        y=obj.draw(z)
+        path=out/f"half-{j}.npz"
+        np.savez_compressed(path,rows=y,K=obj.K,variables=z,chain=True,spokes=True)
+        log("HALF_PHYSICAL",M=obj.n,K=obj.K,sha=hashlib.sha256(path.read_bytes()).hexdigest())
+        for k in range(2):audit_ladder(cfg,obj.K,y,cfg["checks"][k],not k)
         del obj
 if __name__=="__main__":main()
