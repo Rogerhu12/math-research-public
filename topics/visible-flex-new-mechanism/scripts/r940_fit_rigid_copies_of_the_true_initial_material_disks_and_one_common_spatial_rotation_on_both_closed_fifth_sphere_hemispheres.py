@@ -279,6 +279,41 @@ def quantities(z0,z,r,cylinder,address):
     return out
 
 
+def quadrature_addresses(sites,Y,U):
+    """Use the existing complete angular grid and its unequal material rings."""
+    lookup={tuple(row):i for i,row in enumerate(sites)}
+    y=Y[:,0];order=np.argsort(y);ys=y[order]
+    ends=np.r_[0.,.5*(ys[1:]+ys[:-1]),1.]
+    weights=np.empty(len(y));weights[order]=np.diff(ends)
+    ids=np.array([lookup[(a,b)] for a,b in zip(Y.ravel(),U.ravel())])
+    return ids,np.repeat(weights/Y.shape[1],Y.shape[1]),ids.reshape(Y.shape)[np.argmin(abs(y))]
+
+
+def complete_integrals(z,quadrature):
+    """Area, outward total mean curvature and Gaussian curvature on both caps and the waist."""
+    ids,weight,rim=quadrature
+    n=len(z)//2;upper=z[rim];lower=z[n+rim]
+    edge=upper[:,0,:2];area=np.sum(edge[:,0]*np.roll(edge[:,1],-1)-edge[:,1]*np.roll(edge[:,0],-1))
+    if not area:raise ArithmeticError('the sampled waist has zero oriented planar area')
+    outward=np.sign(area)*upper[:,2,1::-1]*np.array([1.,-1.])
+    height=float(np.mean(upper[:,0,2]-lower[:,0,2]))
+    if height<0.:raise ArithmeticError('the closed waist has reversed height')
+    perimeter=float(np.mean(np.linalg.norm(upper[:,2,:2],axis=1)))
+    total=np.array([height*perimeter,np.pi*height,0.,0.])
+    for offset,border in ((0,upper),(n,lower)):
+        side=np.sum(np.cross(border[:,1],border[:,2])[:,:2]*outward,axis=1)
+        if np.min(side)*np.max(side)<=0.:raise ArithmeticError('the global cap normal has no fixed orientation on the rim')
+        points=z[offset+ids];T=points[:,1:3]
+        raw=np.cross(T[:,0],T[:,1]);jac=np.linalg.norm(raw,axis=1)
+        if min(jac)<=0.:raise ArithmeticError('singular cap area in the integral')
+        second=np.einsum('nki,ni->nk',points[:,3:],raw)[:,[0,1,1,2]].reshape(-1,2,2)
+        mean_density=-.5*np.sign(side[0])*np.trace(np.linalg.solve(T@T.swapaxes(1,2),second),axis1=1,axis2=2)
+        gauss_density=np.linalg.det(second)/jac**3
+        total+=np.array([weight@jac,weight@mean_density,weight@gauss_density,weight@np.maximum(gauss_density,0.)])
+    if not np.all(np.isfinite(total)):raise ArithmeticError('nonfinite closed-surface quadrature')
+    return total.tolist()
+
+
 def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previous=None,held_parent=None,initial_radius=None,sigma=0.):
     times=np.asarray(times);discovery_y=np.r_[.001,.007,.025,.07,.15,.65,.93,.985,.998,(np.arange(10)+.374)/10]
     Y,U=np.meshgrid(discovery_y,(np.arange(29)+.237)/29,indexing='ij')
@@ -361,10 +396,18 @@ def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previou
     sites=np.unique(np.vstack((np.c_[Y.ravel(),U.ravel()],np.asarray(fine),[1.,0.],np.asarray(extra).reshape(-1,2))),axis=0)
     z0=sample(0.,sites);init=np.concatenate((z0,z0*MIRROR))
     weights=[material_cutoff(sites,d) for d in disks]
+    quadrature=quadrature_addresses(sites,Y,U)
+    report['quadrature_quantities']=['closed area','outward total mean curvature','total Gaussian curvature','total positive Gaussian curvature']
     gains=np.asarray([0.,1.,.5,.25,.125,.0625])
     ia,ib=affine_jets(z0,z0,centers0,centers0,weights,templates)
     full_initial=ia+ib if sigma else init
     initial_at_gain=[init if g==0. else init+g*(full_initial-init) for g in gains]
+    if 'initial_quadrature_at_each_gain' not in report:
+        integrals=[]
+        for initial in initial_at_gain:
+            try:integrals.append(complete_integrals(initial,quadrature))
+            except (ArithmeticError,np.linalg.LinAlgError):integrals.append(None)
+        report['initial_quadrature_at_each_gain']=integrals
     history=list(report.get('held_phases',[]))
     observed={float(z['t']) for z in history}
     peak=np.full((len(gains),4),-np.inf)
@@ -395,7 +438,7 @@ def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previou
             except np.linalg.LinAlgError:
                 invalid[1]=dict(t=t,reason='singular initial first form in the full-gain core check')
         cylinder=cylinder_factory(t,sites)
-        values=[]
+        values=[];totals=[]
         for gidx,gain in enumerate(gains):
             z=base+gain*(fully-base) if gain else previous_body
             price=None
@@ -406,7 +449,11 @@ def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previou
                 except (np.linalg.LinAlgError,ArithmeticError) as exc:
                     invalid[gidx]=dict(t=t,reason=str(exc))
             values.append(price)
-        history.append(dict(t=t,prices=values))
+            if price is None:totals.append(None)
+            else:
+                try:totals.append(complete_integrals(z,quadrature))
+                except (ArithmeticError,np.linalg.LinAlgError):totals.append(None)
+        history.append(dict(t=t,prices=values,sampled_closed_integrals=totals))
         report.update(held_site_count_per_hemisphere=len(sites),held_full_core_relative_gram_roundoff=full_core_error,
                       gains=gains.tolist(),held_phases=history,unresolved_gains=invalid,
                       peak=[None if i in invalid else a.tolist() for i,a in enumerate(peak)]);write(report)
