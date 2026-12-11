@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：796711f3ebd9ba2e7f52de820b41c774c1d07e27。
+最近读过 README 的提交：ea0bb8d3de665588cc32ce3252dde44a6fdb2f98。
 
 ## 近期已证明
+
+- [**R2119-the-actual-cubic-unit-class-and-the-exact-two-part-of-the-reduction-order-at-its-detecting-primes**](results/R2119-the-actual-cubic-unit-class-and-the-exact-two-part-of-the-reduction-order-at-its-detecting-primes.md) 已证明。在整 B2 的奇 c 线上，原二挠三次域中 u=c+∛(1−c³) 的平方根给非平凡普通二次类域。全部 cD 与两条 −27 接触素位分裂，小分裂素上由约化自同态环导子的二部给出探测充要条件。
 
 - [**R2119-large-taylor-orders-at-the-two-elliptic-fibers**](results/R2119-large-taylor-orders-at-the-two-elliptic-fibers.md) 已证明。双零分支在 1728 与零纤维的每一射影向量总权重分别 ≪H/min(p²,(pH/log p)^{2/5}) 与 ≪H/min(p²,(pH/log p)^{3/7})。同色指数格的极小值控制和多尺度变换的系数精度给出端点计数 ≫p^{4/3} 与 ≫p^{10/7}。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-fixed-small-prime-class-test-in-degree-at-most-forty-eight**](results/R2119-the-fixed-small-prime-class-test-in-degree-at-most-forty-eight.md) 已证明。对有限多个 j 以外，射影五挠满或七、十一挠同时满。由三个小素数的混合模曲线属表和 Faltings，固定辅助素数的非极点分裂类域测试降至次数 ≤48，可从固定挠域与固定二次域中取基域。
 
-- [**R2119-an-error-of-order-one-over-the-exceptional-prime-for-a-single-receiving-factor**](results/R2119-an-error-of-order-one-over-the-exceptional-prime-for-a-single-receiving-factor.md) 已证明。单一接收素数的一致计数结论和任意预定子列的密度一上极限下界均加强到 k/|N|−866/(p+1)。证明将提升配对泛函限制到测试行，再在全部加权次数上计数，损失从 O(p^{−1/3}) 降到 O(1/p)。
-
 ## 当前缺口和工作文件
 
-仍须限制原点同时落在大量不同向量上的可能性。
+真正的非分裂素位还可能来自约化自同态环的偶导子或大素数。
 
-继续比较同一直线上的相位条件以及真极点所给分裂约束。
+继续在同一个三次域比较单位类和实际的 CM 比较。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
