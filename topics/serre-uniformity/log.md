@@ -592,3 +592,8 @@ p≥53 时二标号 δ 在精确层 4p² 上有实际正秩和扭中心零。p>5
 局部型的强制命中尚未覆盖该型中的每个 Hecke 因子。
 把逐型正号零和相同层、相同标记的三中心非零放在同一商上比较。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。
+
+2026-12-11 00:38:38 UTC / Astra-serre-272e3495-20261206　R2119-the-scalar-original-angle-detects-projective-wild-inertia-at-the-full-nonsplit-auxiliary-prime
+p≡1、满像 d≡3 mod4 时，CM 形式与原一维权、辅助四次型的根号为正当且仅当 d 处射影野惯性平凡。逐个约化型化为原 J 判据。
+野惯性判据尚须转成对同一原曲线可同时满足的限制。
+比较标量与二维权同型的实际秩及四个固定域。

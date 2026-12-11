@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-the-scalar-original-angle-detects-projective-wild-inertia-at-the-full-nonsplit-auxiliary-prime**（已证明）：[完整证明](results/R2119-the-scalar-original-angle-detects-projective-wild-inertia-at-the-full-nonsplit-auxiliary-prime.md)。p≡1、满像 d≡3 mod4 时，CM 形式与原一维权、辅助四次型的根号为正当且仅当 d 处射影野惯性平凡。逐个约化型化为原 J 判据。
+
+野惯性判据尚须转成对同一原曲线可同时满足的限制。
+
 **R2119-even-central-zeros-selected-by-the-two-actual-quadratic-characters-on-the-binary-marking**（已证明）：[完整证明](results/R2119-even-central-zeros-selected-by-the-two-actual-quadratic-characters-on-the-binary-marking.md)。二标 δ 及其乘 Cartan 号 χ 的两个扭，每个匹配的高阶正则主系列都有中心零。根号只看 δ 的实号和所取扭的二部分歧。若两者恰一个在 2 歧，必有一整类逐型正号零。
 
 局部型的强制命中尚未覆盖该型中的每个 Hecke 因子。

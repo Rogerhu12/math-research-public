@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-the-scalar-original-angle-detects-projective-wild-inertia-at-the-full-nonsplit-auxiliary-prime**（已证明）：[完整证明](results/R2119-the-scalar-original-angle-detects-projective-wild-inertia-at-the-full-nonsplit-auxiliary-prime.md)。p≡1、满像 d≡3 mod4 时，CM 形式与原一维权、辅助四次型的根号为正当且仅当 d 处射影野惯性平凡。逐个约化型化为原 J 判据。
+
 - **R2119-even-central-zeros-selected-by-the-two-actual-quadratic-characters-on-the-binary-marking**（已证明）：[完整证明](results/R2119-even-central-zeros-selected-by-the-two-actual-quadratic-characters-on-the-binary-marking.md)。二标 δ 及其乘 Cartan 号 χ 的两个扭，每个匹配的高阶正则主系列都有中心零。根号只看 δ 的实号和所取扭的二部分歧。若两者恰一个在 2 歧，必有一整类逐型正号零。
 
 - **R2119-positive-central-zeros-at-every-large-principal-series-and-every-clean-independent-rotation**（已证明）：[完整证明](results/R2119-positive-central-zeros-at-every-large-principal-series-and-every-clean-independent-rotation.md)。实际 K 不等于 Q(√−3) 且 J 非立方，层 9p² 及 36p² 各有 ≫p² 对指定主系列和实际旋转，逐对出现四维不可约 Artin 扭的正号中心零。含 2、3 处坏约化且 J 可在 3 处非立方。
