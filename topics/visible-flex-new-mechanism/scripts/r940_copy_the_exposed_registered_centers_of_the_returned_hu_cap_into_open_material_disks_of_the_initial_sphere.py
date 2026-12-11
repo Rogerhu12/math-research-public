@@ -162,7 +162,7 @@ def run(c,parent,make,geometry,rs):
     z,rr=world(97,64,np.unique(np.r_[rs,np.linspace(.003,1.056,48)]),times)
     for h,cap in ((.035,.09),(.062,.14),(.091,.19)):
         tags=tag_patches(z,rr,64,224,flag,h,16)
-        y,templates=install(z,rr,64,tags,cap);core=np.any(np.asarray([w[0]>.999999999999 for i,w,X,F in templates]),axis=0)
+        y,templates=install(z,rr,64,tags,cap);core=np.any(np.asarray([(w[0]==1.)&np.all(w[1:]==0.,axis=0) for i,w,X,F in templates]),axis=0)
         T=y[0.][1:3,core].transpose(1,0,2)
         g=T@T.swapaxes(1,2);err=[]
         for t,a in y.items():
