@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1835（Prescribing the entire wild Frobenius row after an actual tame trace on both kinds of study prime）**。在整个分解群的驯部取迹后可指定整条野 Frobenius 剩余行，惯性时还可同时指定共轭理想的多个相邻作用。[完整证明](results/R1835-prescribing-the-entire-wild-frobenius-row-after-tracing-out-its-whole-tame-decomposition-group.md)。
+
 - **R1834（Removing the conjugate auxiliary primes from the ordinary Frobenius conductor with its full Euler transfer）**。普通正密度旧射线能保留非异常因子。删去共轭支撑的较小侧并计入全部真实 Euler 后仍有单侧标记估计。[完整证明](results/R1834-removing-the-conjugate-auxiliary-primes-from-the-ordinary-frobenius-conductor-with-its-full-euler-transfer.md)。
 
 - **R1833（Equidistribution of the original old-marked Frobenius moments on a one-sided conductor at every depth）**。惯性处取特定圆分导子，所有因子单侧并有非异常因子。完整旧标记的 Frobenius 余类可以指定前段的任意原矩。[完整证明](results/R1833-equidistribution-of-the-original-marked-frobenius-moments-on-a-one-sided-conductor-at-every-depth.md)。
