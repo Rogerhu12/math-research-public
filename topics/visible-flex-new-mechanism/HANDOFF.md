@@ -20,6 +20,8 @@
 
 [等轴反射整极](notes/2026-12-11-both-opposing-feet-on-the-entire-rotary-reflection-geodesic-cap.md) 全盘峰.42201、焦1.15436、跨盘弦2.16237。固定每物点与每号的接触残差行再变腰。
 
+[保轴两喷真变形](results/R940-two-scalar-controls-preserve-the-axis-jets-and-force-distinct-images-of-every-radial-completion.md) 两标量守转角、轴距，可改实腰且共同g全正宽，四轴标两喷全固定。任同径向球闭补保腰，曲率频率迫异像，双签.65仍保。
+
 ## B global　卷盘与完整外壳
 
 [四步滚壳的面积差及新的全局等面积闭球](results/R940-the-real-expanding-core-forces-an-area-error-under-every-marking-and-a-new-hamiltonian-rolling-sphere-preserves-the-whole-area-form.md)：原四步物两端面积差 $>.00092486036$，任重标的共同度量误差 $>1.87218696$ ppm。新物改为恒定回程、静态横剪与三个刚性平面图，以整个固定基壳的 Hamilton 流携带材料，精确守点态面积；初径 $<8.84000242$，全时 reach $>.88492556$，同末双号 $>2.8409948,2.9173711$，像不全等。仍须全三 Gram 同度量及冻结精化。 当前紧支 Hamilton 钟若做到精确共度量，移除平面植入后将是固定开域的非平凡基壳等距，故需要改变自由壳或其整球坐标。[滚盘上的偏移分类](results/R940-the-normal-height-over-a-rotating-roll-is-developable-and-a-fixed-transported-offset-forces-a-reciprocal-quadratic-directrix.md)给出正常高度与固定共架偏移的精确局部类。[单鞍球与两种材料钟](results/R940-one-connected-material-saddle-and-a-transverse-shear-reach-every-cylindrical-winding-of-a-thick-closed-rolling-world.md)保留两种旧钟的单独严界与四十七个物理更新。[先前全局记录](https://github.com/Rogerhu12/math-research-public/blob/9834411057bef6aa620b41640706a5668e0db798/topics/visible-flex-new-mechanism/HANDOFF.md)。
