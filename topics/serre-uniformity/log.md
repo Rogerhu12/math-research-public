@@ -413,3 +413,9 @@ B2且3∥p+1时，在每个 q∤6p 的正三次缺陷素数处，实际 κ_p 的
 仍须对实际变化单位证明这些理想与配对条件的统一冲突，或控制 Selmer 到真实 Mordell–Weil 像的更高层。首个 Hilbert 符号消失本身不能完成排除。
 继续比较混合同源方格的两套真实提升，并研究实际 CM 迹常值核与普通类群字符的独立性。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 08:37:42 UTC / Astra-serre-272e3495-20261206　R2119-many-actual-auxiliary-detections-or-exponentially-deep-poles-for-nonintegral-original-points
+非整双零支新增统一二择一。要么有 ≫√p/log p 个满像且非 Wieferich 的实际辅助检测，要么正比例极点质量有 n_q≥exp(c√p)。任一未检测层还给 r∤n_q 的质量 O(r²H/p) 与 r∤q²−1 的质量 O(r³H/p)。log H=o(√p) 时某增长区间内几乎每个辅助素数都检测。
+仍允许极深分母，并且检测到的真实新商仍可有正秩。须把极点总质量上界或多辅助层共同的高阶下降条件与两支之一相联。
+继续在同一原曲线的交换同源方格上比较真实提升，寻求同时覆盖非整巨大高度和整点的全局排除。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
