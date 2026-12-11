@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：5d0e3ee06ec58c7bd66862e5b59d4ae35c06742c。
+最近读过 README 的提交：404e68b216f8e65c451958c0d4eb7540fcc35785。
 
 ## 近期已证明
+
+- [**R2119-a-uniform-count-at-a-fixed-denominator-when-the-finite-poles-dominate**](results/R2119-a-uniform-count-at-a-fixed-denominator-when-the-finite-poles-dominate.md) 已证明。对 p≡1 模三和任意固定分母 N>1，若 log N≥Cp⁵(log⁺|J|+p log p)，则所有实际 J 至多 3^{ω(N)} 个。无需实高度下界。按极点阶数的循环移位取单位比，用两次有限位比较和首系数差的共轭范数排除同组第四点。
 
 - [**R2119-two-pell-sequences-and-eight-residue-classes-for-integral-invariants-with-a-nonsplit-marking-at-eight**](results/R2119-two-pell-sequences-and-eight-residue-classes-for-integral-invariants-with-a-nonsplit-marking-at-eight.md) 已证明。模八保持非分裂正规化子的整 J 无须立方条件即在两条固定 Pell 列中。算出八到四的有理映射 a=3+32(z−1)/(z²−2)²。若 K=D，通过 6000 以下辅助素数检验后模 156993135980040360 只余八行，各有 p 惰性条件。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-matrix-over-the-projective-tower-for-the-second-lift-differences-on-the-full-fine-selmer-group**](results/R2119-a-matrix-over-the-projective-tower-for-the-second-lift-differences-on-the-full-fine-selmer-group.md) 已证明。在全剩余精细 Selmer 正则源上构造单一分式矩阵。在两接收素位同时分裂的行上，它逐层准确给出二次提升配对之差，极限分布有全秩反对称矩阵给出的平移不变性。证明通过有理域上的诱导系数和 Poitou–Tate 对偶修正局部原函数。
 
-- [**R2119-odd-valuations-at-every-translated-quadratic-throughout-an-interval-at-a-fixed-rotation-field**](results/R2119-odd-valuations-at-every-translated-quadratic-throughout-an-interval-at-a-fixed-rotation-field.md) 已证明。若整 J=P(z) 且旋转域固定，则对固定非零 r 和所有 |t|≤|z|exp(−H/p) 的整中心同时有 (z−t)²−r 的奇赋值素数积 ≫p/log⁸p。允许变化旋转域和有理中心的定量界不损失中心分子高度，固定二挠符号时又给全部小高度 J−a 的奇赋值下界。
-
 ## 当前缺口和工作文件
 
-尚需限制这两条 Pell 列的指数，处理 K 与 D 的分歧差异。
+仍须排除单个真极点支及允许分母底数变化的全部点。
 
-结合混合层单位的实高度展开和实际旋转域的局部检验。
+把局部相同标记的比较改到单点的多个特征上，检验是否能限制实际极点素数。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
