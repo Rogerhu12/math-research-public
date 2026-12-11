@@ -407,3 +407,5 @@
 - [R2037](results/R2037-prescribing-spatial-arcs-inside-the-turning-parts-of-the-whole-collars.md) The negative-curvature Cauchy evolution is reversible through the active rim. A nearby space curve of the prescribed speed controls a true interior germ, with the other rim responding through the entire developable belt.
 
 - [R2041](results/R2041-spatial-control-over-prescribed-fractions-of-all-the-planar-panels.md) A two-way hyperbolic transfer extends local pose control to any preassigned interior fraction of all panels at a positive fixed height. Active turn interiors on one side are simultaneously available.
+
+- [R2035](results/R2035-a-global-material-clock-on-every-unchanged-resonant-image.md) constructs one global spherical clock on the unchanged physical motion, checks both intermediate-time refinements, and records the remaining full metric error.
