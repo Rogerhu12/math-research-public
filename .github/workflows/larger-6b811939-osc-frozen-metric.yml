@@ -1,4 +1,4 @@
-name: Transport the measured waist two-jets across long physical shoulders
+name: Eliminate the true latitude center speed and fit a whole continuous sphere
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -18,8 +18,8 @@ jobs:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       WORD: ${{ matrix.word }}
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: fa8eee7aecf8aa9dac5b615c9d22a9bbf03fe90d
-      LAST_READ: 845244c3ccd41891a2797ad68d0c88ecafca2bf8
+      NEW_SOURCE: 31d7ce986c71a896e224d4a69f68629174b2a8b7
+      LAST_READ: 5911ad1198f203b6abab0fc1151a7b58e8e5aefb
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -53,7 +53,7 @@ jobs:
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "transport_shoulder.py"
+              assert path == "eliminate_center.py"
               pathlib.Path(path).write_text(code)
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
@@ -164,23 +164,16 @@ jobs:
           import json,pathlib
           pathlib.Path("median_motion.py").write_text(json.loads(pathlib.Path("median-source.json").read_text())["median_motion.py"])
           PY
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin 12e8d674738b91fa02e71fa336819cb4ad39f6cf
-          git -C source show 12e8d674738b91fa02e71fa336819cb4ad39f6cf:topics/visible-flex-larger-amplitude/scripts/r1776/spatial-waist-and-two-connections.json > belt-source.json
-          test "$(git hash-object belt-source.json)" = "3517fb22e8170ddd1663b7f72799acfaf40a4ee7"
-          python - <<'PY'
-          import json,pathlib
-          pathlib.Path("nonplanar_belt.py").write_text(json.loads(pathlib.Path("belt-source.json").read_text())["nonplanar_belt.py"])
-          PY
-          python -m py_compile transport_shoulder.py nonplanar_belt.py median_motion.py physical_latitudes.py radial_gate.py latitude_movie.py mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py direct_world.py closed_position.py
+          python -m py_compile eliminate_center.py median_motion.py physical_latitudes.py radial_gate.py latitude_movie.py mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py direct_world.py closed_position.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3
-      - name: Hold the spatial waist and match its complete outgoing position jets across long material shoulders
+      - name: Eliminate the actual isotropic quartic then freeze and audit one continuous global center field
         shell: bash
-        run: python transport_shoulder.py
+        run: python eliminate_center.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: transport-shoulder-${{ matrix.word }}
+          name: eliminated-center-${{ matrix.word }}
           path: |
-            transport-shoulder.json
-            transport-shoulder.npz
+            eliminated-center.json
+            eliminated-center.npz
           retention-days: 30
