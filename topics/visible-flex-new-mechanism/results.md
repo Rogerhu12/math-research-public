@@ -514,3 +514,5 @@
 - [标势全域对偶范数严证：二十物步将同一0/5材方向的真内距从<5.895437提高到>6.49059230，增加>.59515586](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-smooth-potential-proves-a-strict-increase-in-the-actual-intrinsic-distance-after-the-twenty-physical-changes)
 
 - R940 已证明 [四时刻与两组平衡切架](results/R940-four-times-and-two-balanced-frames-eliminate-the-full-static-material-tensor-on-a-moving-surface.md) 固定任意实际材料图，全时最优静态二阶张量的相对谱误等于两对时刻在一迹一半正定矩阵上的显式极值；四时刻确有必要。给出实际物形导数和严格余量下光滑恢复。
+
+- [整角焦点加入真实约束后又22物形步，末42物独立链7.42316，继承钟全谱仍宽](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#reinserting-the-angular-focal-contacts-permits-twenty-two-more-physical-steps)
