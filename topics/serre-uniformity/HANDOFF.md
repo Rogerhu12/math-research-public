@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：97d226a5b9670e747741d96810a09b7c932675ef。
+最近读过 README 的提交：1b9277adcb909082daec42bf502b79e1840d68e0。
 
 ## 近期已证明
+
+- [**R2119-exact-simultaneous-signs-in-the-pole-ray-groups-after-signed-descent**](results/R2119-exact-simultaneous-signs-in-the-pole-ray-groups-after-signed-descent.md) 已证明。在每个真极点的完整射线模数上，用半纤维求出二十四次根的相对符号，只有水平线上的向量贡献。分母共轭理想比生成子群的阶整除 2^r D_p/24^{s−1}，r 为显式二元矩阵的秩。二次符号相同的比还可再除 (p²−1)/24 并缩小矩阵。
 
 - [**R2119-joint-defects-for-two-free-parameters-of-receiving-fields-in-the-good-supersingular-case**](results/R2119-joint-defects-for-two-free-parameters-of-receiving-fields-in-the-good-supersingular-case.md) 已证明。好约化至扭曲时，取 p^{2s} 个不同接收域，固定点格的饱和商与标记的 Sha 关系群同时满足 |Q||R₀|≥p^{aN}，a=⌊m/2⌋−⌊(b+s−1)/2⌋，N 为域数减一。原第 2b 层在秩增长有指数节省时，模去交域的关系群中有数量级 p^b 的独立大阶元素。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-signed-descent-and-an-exact-twenty-fourth-power-for-every-individual-norm-product**](results/R2119-signed-descent-and-an-exact-twenty-fourth-power-for-every-individual-norm-product.md) 已证明。任意原点及所有符号颜色，若 B 为分母的 p 次方根，π=(1−ζ)(1−ζ⁻¹)，则有同一 X∈Q(ζ)⁺ 使 V_i=B^{2p(p+1)}(σ_iπ)^{12}(σ_iX)^{24}，X 在 p 为单位。取半纤维后比值范数为负一，由 p±1 两个乘法函数确定其在 p 的精确剩余。全部定向分母理想本身生成的普通类群子群阶整除 D_p/24^{s−1}。
 
-- [**R2119-a-second-eisenstein-factor-and-a-split-test-at-three-on-the-aligned-rows-of-odd-half-index**](results/R2119-a-second-eisenstein-factor-and-a-split-test-at-three-on-the-aligned-rows-of-odd-half-index.md) 已证明。三四对齐 n₀=1,−3 若 p≡1 模三，则 H≫p log R，且 v=(n+1)/2 的每个素因子 ≥R/2−1。低高度时在惰性类由短指标的 Eisenstein 整数精确恢复长指标坏部分。
-
 ## 当前缺口和工作文件
 
-需限制交域之外这些关系的共同增长。
+仍要排除所有符号恰与这些局部首项相符的原分母。
 
-研究更小的局部试验是否能检测这些关系。
+考察二元矩阵在全部模数上的共同限制和 p 处同一根的局部信息。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
