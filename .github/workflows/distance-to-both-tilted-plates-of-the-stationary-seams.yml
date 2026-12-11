@@ -1,0 +1,48 @@
+name: The two tangent balls against oblique plates of the stationary rolling annulus
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261211-true-balls-against-both-moving-plates-with-stationary-junctions.json'
+
+permissions:
+  contents: read
+  actions: read
+jobs:
+  rolling_disk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 195
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_uniform_normal_balls_and_diameter_bounds_for_the_actual_nine_stationary_rulings.cjs
+            /topics/visible-flex-new-mechanism/computations/20261211-true-balls-against-both-moving-plates-with-stationary-junctions.json
+            /topics/visible-flex-new-mechanism/scripts/r940_four_midpoint_conditions_and_the_whole_moving_jet_of_the_one_free_lid.cjs
+            /topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_flat_material_strip_around_the_scaled_moving_roll_by_changing_rulings.cjs
+            /topics/visible-flex-new-mechanism/scripts/r940_nine_frozen_ruling_directions_and_stationary_endpoints_of_the_actual_rolling_return.cjs
+      - name: Recover the half-turn parent
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16478628178/zip" > parent.zip
+          echo '3751c09a43455ecb824c5e63e636f733c7f0d35996dd4b2b004ce62bde32c6b7  parent.zip' | sha256sum -c -
+          mkdir -p annulus
+          unzip -p parent.zip 'stationary.json' > 'annulus/stationary.json'
+          echo '30e0869c78767917f2265d6d7ee0a96fdbc9d787511a1b6af8c6a39037603393  annulus/stationary.json' | sha256sum -c -
+      - name: Certify the full time interval and the initial diameter bounds
+        run: node 'topics/visible-flex-new-mechanism/scripts/r940_uniform_normal_balls_and_diameter_bounds_for_the_actual_nine_stationary_rulings.cjs' 'topics/visible-flex-new-mechanism/computations/20261211-true-balls-against-both-moving-plates-with-stationary-junctions.json' reports
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: diameter-and-both-normal-balls-with-fixed-seams-${{ github.run_id }}
+          path: reports/
+          retention-days: 30
