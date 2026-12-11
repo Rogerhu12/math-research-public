@@ -286,3 +286,5 @@
 - [R1737](results/R1737-any-single-generalized-cylinder-of-the-natural-span-fails-to-join-these-moving-platforms.md) excludes a single cylindrical bridge of any profile, time-dependent ruling direction and developed length up to the span of R1733. The proof uses angular occupation, a secant winding and an inward-centre crossing above the retained core.
 
 - [R1727](results/R1727-one-static-saddle-shoulder-with-exact-latitude-metric-and-flat-receiver.md) pays the full eight-mark displacement .36 with one active disk and a flat receiver. Embedded static shoulders pay the entire latitude metric; three finite budgets miss the other two rows.
+
+- [R1750](results/R1750-the-fourth-transverse-jet-of-the-dihedral-longitude.md) A fourth-order waist identity for the fixed R1600 metric excludes a scaled sine heading at intermediate amplitude or a transverse cosine heading, even with arbitrary entire corrections at the zeroth and fourth transverse orders. One intermediate time suffices. It leaves nonentire angular corrections open.
