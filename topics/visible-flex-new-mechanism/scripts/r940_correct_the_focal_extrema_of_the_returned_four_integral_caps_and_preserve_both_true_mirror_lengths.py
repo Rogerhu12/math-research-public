@@ -88,6 +88,31 @@ def main():
     integral=axes.Four(cfg,16,72);fine=axes.Four(cfg,28,104)
     target=fine.target.all(X)[0];k=fine.target.k
     raw=X[k+1:k+1+n*p].copy();x=raw.copy()
+    if cfg.get("dense"):
+        fine.B=B
+        clocks=np.arange(257)/256
+        vals=CubicSpline(abscissas,x.reshape(n,p),axis=0)(clocks)
+        rows=[];roots=[];rhs=[];singular=[]
+        for i,(t,v) in enumerate(zip(clocks,vals)):
+            h,lam,J,M,err=fine.correct(v,t,target,B)
+            if i%8==0:
+                assert np.max(abs(h-data["restored"][i//8]))<1.e-11
+                h=data["restored"][i//8].copy()
+                lam=data["lambdas"][i//8].copy()
+            rows.append(h);roots.append(lam);rhs.append(err)
+            singular.append(np.linalg.svd(M,compute_uv=False)[-1])
+        file=out/"dense-actual.npz"
+        np.savez_compressed(file,X=X,seed=data["seed"],B4=B,physical_times=abscissas,
+            scalar_times=data["scalar_times"],angle_modes=data["angle_modes"],quad=np.array([28,104]),
+            target=target,times=clocks,restored=np.stack(rows),lambdas=np.stack(roots))
+        log("DENSE_ACTUAL",sha=hashlib.sha256(file.read_bytes()).hexdigest(),slabs=256,
+            max_error=float(np.max(np.abs(rhs))),min_singular=float(min(singular)),target=target.tolist())
+        free.install_geometry();joint.w.Patch=free.Patch;joint.w.Family=free.Family
+        cfg.update(cfg["evaluation"])
+        checks=joint.checks(cfg,X,data["seed"],fine)
+        log("REPAIRED_SPECTRUM",checks=checks)
+        (out/"actual-spectrum.json").write_text(json.dumps(checks))
+        return
     rows=[]
     def save(file,z,**kw):
         full=X.copy();full[k+1:k+1+n*p]=z
