@@ -12,15 +12,19 @@
     0.019,
     0.041,
     0.054727,
+    0.063,
     0.078,
     0.121,
+    0.13492,
     0.175,
+    0.206,
     0.242,
     0.254166,
     0.319,
     0.331482,
     0.398,
     0.479,
+    0.505,
     0.565,
     0.652,
     0.743,
@@ -55,81 +59,46 @@
   ],
   "schedule": [
     {
-      "steps": 73,
-      "angles": 34,
+      "steps": 38,
+      "angles": 70,
       "off": [
-        0.087,
-        0.489,
-        0.861
+        0.053,
+        0.321,
+        0.648,
+        0.885
       ],
       "shift": 0.257,
-      "spec": 2.2,
-      "threshold": 0.0013,
+      "spec": 1.91,
+      "threshold": 0.000027,
       "hinge": 0.005,
-      "price": 23,
-      "orient": 2.1,
-      "mu": 0.00075,
+      "price": 26,
+      "orient": 2.8,
+      "mu": 4e-8,
       "bend": 3.5,
-      "focus": 0.952,
-      "times": [
-        0,
-        0.5,
-        1
-      ],
-      "half": 2
+      "focus": 0.964
     },
     {
-      "steps": 41,
-      "angles": 38,
+      "steps": 62,
+      "angles": 94,
       "off": [
-        0.03,
-        0.31,
-        0.61,
-        0.893
+        0.012,
+        0.215,
+        0.492,
+        0.732,
+        0.951
       ],
-      "shift": 0.257,
-      "spec": 2.2,
-      "threshold": 0.0017,
-      "hinge": 0.005,
-      "price": 23,
-      "orient": 2.1,
-      "mu": 0.000036,
-      "bend": 3.5,
-      "focus": 0.952,
-      "times": [
-        0,
-        0.5,
-        1
-      ],
-      "half": 4
-    },
-    {
-      "steps": 26,
-      "angles": 43,
-      "off": [
-        0.03,
-        0.31,
-        0.61,
-        0.893
-      ],
-      "shift": 0.257,
-      "spec": 2.2,
-      "threshold": 0.002,
-      "hinge": 0.005,
-      "price": 23,
-      "orient": 2.1,
-      "mu": 0.000014,
-      "bend": 3.5,
-      "focus": 0.952,
-      "times": [
-        0,
-        0.5,
-        1
-      ],
-      "half": 8
+      "shift": 0.724,
+      "spec": 2.7,
+      "threshold": 0.000008,
+      "hinge": 0.003,
+      "price": 30,
+      "orient": 3,
+      "mu": 3.1e-9,
+      "bend": 4.2,
+      "focus": 0.969
     }
   ],
-  "continuation": "Transfer interior clamped spline coefficients from the long boundary jets via the quintic blossom. The reciprocal saddle accelerations and exponential pole curvatures now act on three spans only. Entirely new physical branch through independent cosine clocks and one quarter-invariant center.",
+  "continuation": "Measure both actual arclength repairs against the one endpoint average, including full radial-to-angular shear. Integrate the physical surface area and both pullback densities separately.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -141,9 +110,9 @@
     0,
     0
   ],
-  "first_motion": 0,
+  "first_motion": 0.004,
   "start_eta": 0,
-  "modes": 13,
+  "modes": 20,
   "xs": [
     0.455941323,
     0.35688209,
@@ -157,15 +126,14 @@
     0.11630968,
     0.413487368,
     0.24367155,
-    0.13065861244893906,
-    0.2436655422383045,
-    0.40187525358979315,
+    3.010934041140854,
+    2.8979271113514886,
+    2.7397174,
     0.00495,
-    0.28887265358979297,
-    0.2662626535897932,
-    0.0103,
-    0.0361,
-    0.023592653589793233
+    2.85272,
+    2.87533,
+    0.04631351431,
+    2.19991413
   ],
   "ys": [
     0.069749,
@@ -193,11 +161,10 @@
     0.012081,
     0.078731,
     0.093953,
-    0.082601,
-    0.0853,
-    0.0887
+    0.13491953846,
+    0.5077835
   ],
-  "outer": 1.4875,
+  "outer": 1.4945,
   "speed_knots": [
     0,
     0.032,
@@ -218,10 +185,10 @@
   ],
   "sources": [
     {
-      "input": "annulus/quarter-1.npz",
-      "sha": "6d72e49a84e88d01ba8098f3e9d001d06e2e456cda8f092d5913036893f274c8",
-      "id": 16559221996,
-      "zip": "b47aaf13aa4fc564428bcfc8822b64c4af278150783856723990e87e668e957e"
+      "input": "annulus/pair-1.npz",
+      "sha": "bb83622c6c4da25f8b43f4084983b01cb5c1fa36fb1ded679b4c5f9674c45dd7",
+      "id": 16554000457,
+      "zip": "ef8d6e1cbb6f8d371f8b03587f112f7229304c1b840d94e747c4de518089376f"
     }
   ],
   "gap": 0.8988,
@@ -264,44 +231,58 @@
     0.972,
     1
   ],
-  "odd_terms": 5,
+  "odd_terms": 9,
   "chunk": 380,
-  "checks": [
+  "source_space": {
+    "knots": [
+      0,
+      0.008,
+      0.019,
+      0.041,
+      0.054727,
+      0.078,
+      0.121,
+      0.175,
+      0.242,
+      0.254166,
+      0.319,
+      0.331482,
+      0.398,
+      0.479,
+      0.565,
+      0.652,
+      0.743,
+      0.83,
+      0.896,
+      0.948,
+      0.98,
+      1
+    ],
+    "modes": 13,
+    "odd_terms": 5
+  },
+  "limit": 0.0000075,
+  "passes": [
     {
-      "angles": 81,
-      "shift": 0.811,
-      "off": [
-        0.017,
-        0.183,
-        0.386,
-        0.521,
-        0.668,
-        0.787,
-        0.949
-      ],
-      "clocks": 3
-    },
-    {
-      "angles": 93,
-      "shift": 0.246,
-      "off": [
-        0.012,
-        0.151,
-        0.367,
-        0.545,
-        0.717,
-        0.816,
-        0.941
-      ],
-      "clocks": 49
+      "panels": 2048,
+      "order": 12,
+      "depth": 14
     }
   ],
-  "tolerance": 2e-8,
-  "center": 0.5,
-  "links": [
-    [
-      0,
-      1
-    ]
+  "checks": [
+    {
+      "body": 256,
+      "gauss": 6,
+      "angles": 141,
+      "shift": 0.197,
+      "clocks": 25
+    },
+    {
+      "body": 512,
+      "gauss": 10,
+      "angles": 271,
+      "shift": 0.537,
+      "clocks": 49
+    }
   ]
 }
