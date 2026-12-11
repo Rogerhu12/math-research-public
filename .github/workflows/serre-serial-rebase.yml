@@ -1,0 +1,124 @@
+name: Serre serial fast-forward rebase
+on:
+  push:
+    branches: ['serre-272e3495-rebase-20261211-129']
+permissions:
+  contents: write
+concurrency:
+  group: serre-272e3495-only
+  cancel-in-progress: false
+jobs:
+  rebase:
+    if: github.repository == 'Rogerhu12/math-research-public' && github.ref == 'refs/heads/serre-272e3495-rebase-20261211-129'
+    runs-on: ubuntu-latest
+    timeout-minutes: 32
+    steps:
+      - name: Sparse pulls, rule diffs and individual fast-forwards
+        shell: bash
+        env:
+          RESEARCH_TOKEN: ${{ github.token }}
+          SOURCE_HEAD: ${{ github.sha }}
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          set -euo pipefail
+          export GIT_CONFIG_COUNT=1
+          export GIT_CONFIG_KEY_0='http.https://github.com/.extraheader'
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$RESEARCH_TOKEN" | base64 -w0)"
+          git clone -q --no-checkout --branch main --filter=blob:none --depth 1 https://github.com/Rogerhu12/math-research-public.git serre
+          cd serre
+          git config user.name 'Astra-serre-272e3495-20261206'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git fetch -q --no-tags --filter=blob:none --depth 4 origin "refs/heads/serre-272e3495-rebase-20261211-129:refs/remotes/origin/source"
+          test "$(git rev-parse origin/source)" = "$SOURCE_HEAD"
+
+          git sparse-checkout set --no-cone --stdin <<'PATTERNS'
+          /README.md
+          /topics/serre-uniformity/README.md
+          /topics/serre-uniformity/HANDOFF.md
+          /topics/serre-uniformity/open.md
+          /topics/serre-uniformity/GAPS.md
+          /topics/serre-uniformity/results.md
+          /topics/serre-uniformity/log.md
+          PATTERNS
+          git checkout -q main
+          latest_known="$(git rev-parse HEAD)"
+          files='topics/serre-uniformity'
+          prove_rules() {
+            if [ "$(git rev-parse HEAD:README.md)" != "a789bb81b2df14a80818ecee4a5ff814b0a42d0e" ] || [ "$(git rev-parse HEAD:$files/README.md)" != "df59a6bfadb0ae5dd37f24ad9c26f7cb6f9bdbc3" ]; then
+              git diff "$latest_known" HEAD -- README.md "$files/README.md"
+              exit 53
+            fi
+            git diff --quiet "$latest_known" HEAD -- README.md "$files/README.md"
+            latest_known="$(git rev-parse HEAD)"
+          }
+          pull_checked() {
+            git pull -q --rebase origin main
+            prove_rules
+          }
+          git show "origin/source:topics/serre-uniformity/notes/serre-272e3495-queue.json" > "$RUNNER_TEMP/queue.json"
+          git show "origin/source:topics/serre-uniformity/notes/serre-272e3495-release.py" > "$RUNNER_TEMP/release.py"
+          for idx in ; do
+            pull_checked
+            echo "SERRE_CHECKED=$latest_known"
+            slug=$(python3 "$RUNNER_TEMP/release.py" "$idx" slug)
+            [[ "$slug" =~ ^R2119-[a-z0-9-]+$ ]]
+            result_path="$files/results/$slug.md"
+            if git cat-file -e "HEAD:$result_path" 2>/dev/null; then
+              test "$(git rev-parse "HEAD:$result_path")" = "$(git rev-parse "origin/source:$result_path")"
+              continue
+            fi
+            git restore --source=origin/source --staged --worktree --ignore-skip-worktree-bits -- "$result_path"
+            python3 "$RUNNER_TEMP/release.py" "$idx" edit "$latest_known"
+            if git diff --cached --name-only | grep -qvE "^topics/serre-uniformity/"; then exit 62; fi
+            git commit -q -m "serre: $(python3 "$RUNNER_TEMP/release.py" "$idx" msg)"
+            until git push -q origin HEAD:refs/heads/main; do
+              git pull -q --rebase origin main
+              prove_rules
+              latest_known="$(git rev-parse origin/main)"
+              python3 "$RUNNER_TEMP/release.py" "$idx" head "$latest_known"
+              git commit --amend -q --no-edit
+            done
+            echo "SERRE_RESULT=$(git rev-parse HEAD) $result_path"
+          done
+          pull_checked
+          export CHECKED_HEAD="$latest_known"
+          target="$files/results/R2119-exact-local-isogeny-selmer-conditions-and-the-moving-ray-class-group.md"
+          git restore --source=HEAD --worktree --ignore-skip-worktree-bits -- "$target"
+          python3 - <<'PY'
+          import pathlib,json,os,re,subprocess,datetime
+          base=pathlib.Path("topics/serre-uniformity")
+          p=base/"results/R2119-exact-local-isogeny-selmer-conditions-and-the-moving-ray-class-group.md"
+          data=p.read_text()
+          changes=json.loads("[[\"Let $p>13$ and let $r\\\\ne p$ be a prime.\",\"Let $p>13$ and let $r\\\\ne p$ be a prime with $p\\\\nmid r-1$.\"],[\"At each $w\\\\mid r$ suppose $\\\\mu_p(F_w)=1$. Put\",\"Put\"],[\"At a place over $r$, put $k=F_w$. Split toric uniformization gives\",\"First work over $k_0=\\\\mathbf Q_r$. Split toric uniformization gives\"],[\"                     A(\\\\overline k)=T(\\\\overline k)/\\\\Lambda,\",\"                     A(\\\\overline k_0)=T(\\\\overline k_0)/\\\\Lambda,\"],[\"Therefore $H^1(k,\\\\Lambda)=0$ and $T(k)$ surjects onto $A(k)$.\",\"Therefore $H^1(k_0,\\\\Lambda)=0$ and $T(k_0)$ surjects onto $A(k_0)$.\"],[\"As $\\\\mu_p(k)=1$, the rational constant group $C$ has trivial intersection with $T[p]$. Its inverse image enlarges $\\\\Lambda$ to a constant lattice $\\\\Lambda'$ of index $p$, with the same torus. Hence\",\"The assumption $p\\\\nmid r-1$ gives $\\\\mu_p(k_0)=1$. Thus $C$ has trivial intersection with $T[p]$. A generator lifts to $t_0\\\\in T(k_0)$ with $t_0^p\\\\in\\\\Lambda$. Adjoining $t_0$ enlarges $\\\\Lambda$ to a constant lattice $\\\\Lambda'$ of index $p$, with the same torus. The descriptions $A=T/\\\\Lambda$ and $A'=T/\\\\Lambda'$ persist after every finite extension $k/k_0$. Since both lattices remain constant, $H^1(k,\\\\Lambda)=H^1(k,\\\\Lambda')=0$. Hence\"],[\"as well, and the induced map $A(k)\\\\to A'(k)$ is surjective.\",\"for every such $k$, and the induced map $A(k)\\\\to A'(k)$ is surjective. This includes fields $k$ containing $\\\\mu_p$.\"],[\"For $r=2$ and $[F:\\\\mathbf Q]\\\\le6$, the hypothesis at $r$ holds for $p>67$, since a residue field there has at most $2^6$ elements. For general $r$ the condition $\\\\mu_p(F_w)=1$ must be checked in the field being used. The theorem has kept this hypothesis explicit.\",\"For $r=2$ the hypothesis $p\\\\nmid r-1$ is automatic. It also holds for all the preselected auxiliary primes, which satisfy $r<p$ for sufficiently large $p$. The split toric condition therefore requires no restriction on the residue degrees at $r$ in $F$.\"],[\"## 3. All other places\",\"### The same local calculation over arbitrarily ramified fields\\n\\nThe conductor computation also works over an arbitrary finite extension $k/\\\\mathbf Q_p$. Set\\n$$\\n e_0=e(k/\\\\mathbf Q_p),\\\\quad g=\\\\gcd(e_0,p+1),\\\\quad\\n h=e_0/g,\\\\quad t=(p+1)/g,\\\\quad\\n a(k)=1+\\\\left\\\\lfloor\\\\frac{ph-1}{t}\\\\right\\\\rfloor .\\n$$\\nThe extension $kU/k$ has degree prime to $p$ and ramification index $t$, even if $k/\\\\mathbf Q_p$ is wild. One can see this by writing $p=\\\\varpi_k^{e_0}u$. After an unramified extension the needed $g$-th root of the unit is present, and the remaining ramification index is forced to be $t$ by the valuation.\\n\\nEquations (9)--(12) and the binomial count require only $h\\\\ge1$. For a ramified cyclic degree-$p$ extension, the two towers in its tame compositum give\\n$$\\n (p-1)(b_W+1)+p(t-1)\\n       =(t-1)+t(p-1)(b_k+1),\\n$$\\nso $b_W=tb_k$. Therefore\\n$$\\n \\\\operatorname{im}\\\\delta_{\\\\phi,k}\\n       =\\\\{\\\\chi\\\\mid\\\\operatorname{cond}(\\\\chi)\\\\le a(k)\\\\},\\n \\\\qquad\\n \\\\operatorname{im}\\\\delta_{\\\\phi^\\\\vee,k}\\n       =U_{a(k)}k^{\\\\times p}/k^{\\\\times p}.                       \\\\tag{19}\\n$$\\nNo assumption on $\\\\mu_p(k)$ is made.\\n\\nHere $a(k)\\\\le e_0$. In the unit quotient $U_1/U_{a(k)}$, the image of the $p$-power map has order\\n$p^{f_k\\\\lfloor(a(k)-1)/p\\\\rfloor}$. Indeed the terms of depth $j<a(k)/p$ have $p$-th power of depth $pj$, and all deeper terms disappear in that quotient. Thus the dimension of the allowed character space in (19) is\\n$$\\n       1+f_k\\\\left(a(k)-1-\\n                   \\\\left\\\\lfloor\\\\frac{a(k)-1}{p}\\\\right\\\\rfloor\\\\right).\\n$$\\nFor $e_0\\\\le6$ and $p>13$, this specializes to $a(k)=e_0$ and (13)--(15).\\n\\n## 3. All other places\"]]")
+          for old,new in changes:
+              assert data.count(old)==1,(old[:70],data.count(old))
+              data=data.replace(old,new)
+          p.write_text(data)
+          h=base/"HANDOFF.md"
+          s=h.read_text()
+          s,n=re.subn(r"最近读过 README 的提交：[^\n]*", "最近读过 README 的提交："+os.environ["CHECKED_HEAD"]+"。",s)
+          assert n==1
+          h.write_text(s)
+          log=base/"log.md"
+          msg="精确同源 Selmer 证明补充任意分歧局部域的 conductor 公式，并用基域上分裂 toric 周期格去掉 r 处分域含根单位的冗余假设。"
+          log.write_text(log.read_text().rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")+" / Astra-serre-272e3495-20261206　"+msg+"\n")
+          subprocess.run(["git","add","--sparse","--",str(p),str(h),str(log)],check=True)
+          PY
+          git commit -q -m "serre: extend exact local Selmer conditions to wild fields and all toric base changes"
+          until git push -q origin HEAD:refs/heads/main; do
+            git pull -q --rebase origin main
+            prove_rules
+            latest_known="$(git rev-parse origin/main)"
+            export CHECKED_HEAD="$latest_known"
+            python3 - <<'PY'
+          import pathlib,os,re,subprocess
+          p=pathlib.Path("topics/serre-uniformity/HANDOFF.md")
+          s,n=re.subn(r"最近读过 README 的提交：[^\n]*","最近读过 README 的提交："+os.environ["CHECKED_HEAD"]+"。",p.read_text())
+          assert n==1
+          p.write_text(s)
+          subprocess.run(["git","add","--sparse","--",str(p)],check=True)
+          PY
+            git commit --amend -q --no-edit
+          done
+          echo "SERRE_RESULT=$(git rev-parse HEAD) $target"
+          echo "SERRE_LAST_PUSH=$(git rev-parse HEAD)"
