@@ -198,3 +198,5 @@
 - A 在 .github/workflows/ 增加 analytic-oval-area-potential-with-an-exact-polar-jet.yml，用于共享真实极点二次型，并按同一函数末端曲率反求唯一轮廓系数。
 
 - A [整盘面积势](notes/R940-the-full-physical-area-potential-solve-and-its-attained-two-jet-residuals.md) 真实Hess峰4.09降到.346686，norm差.032497，仍焦1.177093；现从实末场精确共用极点Gauss喷。
+
+- B [同一硬标的两端整球度量](results/R940-one-marked-ball-excludes-every-registration-of-the-broad-rolling-sphere-fixing-that-mark-at-2500-parts-per-million.md)严排广口卷盘及只改南法支撑的候选：初半径1.30附近真高斯面积亏 $>.07545584$，任固定该标的登记均须 $\epsilon>.0025$。

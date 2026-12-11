@@ -24,7 +24,7 @@
 
 ## B global　卷盘与完整外壳
 
-[非紧回流的二维材鞍已接入真正帽](results/R940-a-broader-common-saddle-on-a-closed-rolling-sphere-exports-a-nonzero-normal-displacement-into-the-actual-positive-cap-in-every-phase.md)在各相的原正帽内点产生 $>9.90919\,10^{-7}$ 的实法移。此新闭球同一面积、全时 reach $>.88432049167>D_0/10$、初径 $<8.84029628713$，同末双号 $>2.8409948,2.9173711$ 且去标幅正。固定半径 .70 的整材盘及硬区相对同一 $g$ 误 $<2.680\,10^{-9}$，更长的裸柱通道误 $<2.868\,10^{-8}$；真实弯曲补域的共同 $g$ 与冻结精化仍欠。 [另一固定开口的非线性续接](results/R940-an-open-rolling-port-carries-a-two-dimensional-common-saddle-metric-below-one-ppm-and-must-export-two-ruling-moments.md)独立全相网已达 $4.37\,10^{-13}$。[水平凸截面闭球](results/R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md)在同一物体上已证全时几何及双号位移，仍欠共同 $g$（现有谱误差为百分量级）和冻结输入精化。 [旧全局记录](https://github.com/Rogerhu12/math-research-public/blob/70a07e4b478a0c187aeceae793330152e62970e5/topics/visible-flex-new-mechanism/HANDOFF.md)。
+[同一硬标的两端整球度量](results/R940-one-marked-ball-excludes-every-registration-of-the-broad-rolling-sphere-fixing-that-mark-at-2500-parts-per-million.md)严排广口卷盘及只改南法支撑的候选：初半径1.30附近真高斯面积亏 $>.07545584$，任固定该标的登记均须 $\epsilon>.0025$。 两个真实末标仍 $>2.84099,2.91737$，去标差为正，整管 $>.88432049$。下一对象要移动该硬标附近的正帽；小尺度南方改形不够。 [另一固定开口的非线性续接](results/R940-an-open-rolling-port-carries-a-two-dimensional-common-saddle-metric-below-one-ppm-and-must-export-two-ruling-moments.md)独立全相网已达 $4.37\,10^{-13}$。[水平凸截面闭球](results/R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md)在同一物体上已证全时几何及双号位移，仍欠共同 $g$（现有谱误差为百分量级）和冻结输入精化。 [旧全局记录](https://github.com/Rogerhu12/math-research-public/blob/70a07e4b478a0c187aeceae793330152e62970e5/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
 ## C exact jet extension
 
