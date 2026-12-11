@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2151（Two rank-two quadratic twists and a rational norm obstruction independent of the full cyclotomic pro-p tower）**。秩二二次扭 E65 与 E8125 同时正余秩使单 CM 分槽的 dψ 至少为六，在有理数上给出指数大的 Hasse 范数缺陷，与整个圆分 pro-p 塔（含 Ihara 作用）条件独立。只有一条正时有较弱指数。[完整证明](results/R2151-two-rank-two-quadratic-twists-and-a-rational-norm-obstruction-independent-of-the-full-cyclotomic-pro-p-tower.md)。
+
 - **R2150（The horizontal lift of the ordinary étale tower and algebraic independence of the shifted physical logarithms）**。求出普遍向量扩张上整条普通同源逆塔的水平提升及周期 −j/(90Ω)，建立真实 Cauchy 与对数测度，证明一切非零局部代数离支撑标记除 μ₆ 对称外均代数独立，推广至固定有理点族及正密度二次域标记，并从单一小移位 Frobenius 轨道重构原量。[完整证明](results/R2150-the-horizontal-lift-of-the-ordinary-etale-tower-and-algebraic-independence-of-the-shifted-physical-logarithms.md)。
 
 - **R2149（Canonical affine principalization and the geometric mean of the faithful residues）**。反射仿射域 B 与整个指数 p 的未分歧部分 H 满足 [B:H]=p。各线由 p 次非正规域主化，未分歧统一主化商最多一维且有最后全局单位判据。另证忠实 L(1) 几何均值趋一及类数调节子乘积的精确二阶渐近。[完整证明](results/R2149-canonical-affine-principalization-and-the-geometric-mean-of-the-faithful-residues.md)。
