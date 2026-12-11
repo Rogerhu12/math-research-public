@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 39451059b4a3ea51ec919870ece5947acab2373c
+Latest README comparison: 511f09b3eb36aa4aa2f08091fd418fdd677c2353
 
 ### 已付厚度的区域和实际剩余条件
 
@@ -46,3 +46,5 @@ Latest README comparison: 39451059b4a3ea51ec919870ece5947acab2373c
 [R1982](results/R1982-signed-frame-and-position-return-through-the-positive-collar.md) A single development from the actual waist has a signed six-component test for the full disk pose and exact first- and second-jet error formulas. The R1970 collar gives a uniform right inverse for small pose corrections, even on planar mirror meridians. The two remaining rows need quantitative control.
 
 [R1876](results/R1876-a-fixed-embedded-moving-disk-with-three-uniform-sub-ppm-metric-errors.md) verifies a single explicit strongly spatially twice-differentiable cap over its complete material and time domain. The three uniform Gram errors stay below 0.02904, 0.4862 and 0.2274 ppm, and a horizontal monotonicity constant above 0.370 gives an embedding at each time.
+
+[R1921](results/R1921-two-coordinate-signs-force-embedding-and-make-reach-equal-to-the-focal-radius.md) Every compact connected closed oriented immersion with x n_x and y n_y nonnegative is an embedded sphere. Its normal components satisfy |n_i| ≤ K |x_i| in those axes, so reach equals the reciprocal maximum absolute principal curvature. No mirrors or radial support assumptions are needed.
