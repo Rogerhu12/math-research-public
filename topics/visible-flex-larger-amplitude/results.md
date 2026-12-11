@@ -294,3 +294,5 @@
 - [R1754](results/R1754-the-frozen-dihedral-endpoints-and-a-pole-constraint.md) Frozen physical endpoints on R1600, one time expansion and exact angular metric on the full sphere. Pole Gauss forces the full sinusoidal coefficient and zero leading free harmonic. Six corrected whole solves have end errors <1.5e-15 and interior errors ≥.009649. Earlier wrong speed excluded.
 
 - [R1758](results/R1758-turning-interpolation-with-two-physical-end-conditions.md) Explicit rational correction realizes the forced physical fourth waist derivative for a positive turning path. The pole Hessian has the true determinant. Six full R1600 trials with both exact endpoint maps miss shear by ≥.04567 near x=2.1.
+
+- [R1731](results/R1731-eccentric-saddle-shoulders-and-the-one-sided-analytic-cuff-obstruction.md) uses a true two-mark horizontal stroke of .405–.456 and a scalar annular harmonic criterion. Three completed fits miss the whole metric. An analytic flat-cuff germ in an exact rotational shoulder must be axial.
