@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1985（The exact period loss of the raw Robert coverings and the Mordell–Weil representative of the marked second column）**。原两条 Robert 覆盖沿反圆分塔每遇一个秩一奇偶层其真实 period 和 index 精确降一次 p，并显式构造原二次权的 Mordell–Weil 代表。所有连续权给整点，固定三次域的一个无限层素位上两曲线的整 Kummer 像合计满射。[完整证明](results/R1985-the-exact-period-loss-of-the-raw-robert-coverings-and-the-mordell-weil-representative-of-the-marked-second-column.md)。
+
 - **R1984（The full angular primitive from the three exact backtracking multiplicities at every inert prime）**。对所有大惯性素数，利用左乘范数 p² 后三类精确重数 1、p−1、p²，构造原角微分减固定 CM 主项的普通区域解析原函数。原微分超收敛时导出完整上同调等式，消去原先的互补单位根项。原标量无穷多处非零仍待证明。[完整证明](results/R1984-the-full-angular-primitive-from-the-three-exact-backtracking-multiplicities-at-every-inert-prime.md)。
 
 - **R1983（The theta derivative on the full native Hecke component of the marked harmonic form, and its first \(U_p\) on the original norm shell）**。以两条超奇异正合列及惯性权排除核，完整原调和式的 CM 局部化等于固定权二旧空间的 theta 导数，经典升权 CM 投影在 p 整。真实第一 U_p 在每个范数负一斜率上成为无动 Fermat 商的迹零调和二次型。[完整证明](results/R1983-the-theta-derivative-on-the-full-native-hecke-component-and-the-first-ordinary-operator-on-the-original-marked-norm-shell.md)。
