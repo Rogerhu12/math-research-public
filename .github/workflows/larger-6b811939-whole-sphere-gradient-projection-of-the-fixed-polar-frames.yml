@@ -1,0 +1,228 @@
+name: Project the moving polar frames onto global material displacement gradients
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-whole-sphere-gradient-projection-of-the-fixed-polar-frames.yml]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  sphere:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 210
+    strategy:
+      fail-fast: false
+      matrix:
+        level: [0, 1]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LEVEL: ${{ matrix.level }}
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "2"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=d453520866032d09e2fc5b8ef34eb6db1ee01ffb
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 1e181a8a138367316f92707e3a5cd37fff8ce84c
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48822680241
+          name: coupled-complete-cap-quint-0
+          path: ${{ runner.temp }}/r2087/state
+      - name: Restore the two material atlases and the true polar jets
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="$RUNNER_TEMP/r2087"
+          cd "$RUNNER_TEMP/physical-reference"
+          src=9489d851212e9073c3d6ef7fdc22506bc136aad5
+          git fetch --quiet --depth=1 --filter=blob:none origin "$src"
+          git show "$src":.github/workflows/larger-6b811939-spatial-four-fans-1661.yml > "$base/supplier.yml"
+          test "$(git hash-object "$base/supplier.yml")" = 853efbd1e0551faf21f959b539e204d34a2bc25d
+          cd "$base"
+          cp "$(find state -name coupled-state.npz -print -quit)" coupled-state.npz
+          python - <<'PY'
+          from pathlib import Path
+          src=Path("supplier.yml").read_text().splitlines()
+          for name,tag in [("angular_panels.py","ANGULAR_SOURCE"),("seam_sweep.py","SEAM_SWEEP"),("physical_jets.py","TRUE_JETS")]:
+              start=src.index("          cat > "+name+" <<'"+tag+"'")+1
+              stop=src.index("          "+tag,start)
+              Path(name).write_text("\n".join(line[10:] for line in src[start:stop])+"\n")
+          PY
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3
+      - name: Apply the common-area projection and audit its full time degree
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/r2087"
+          cat > project.py <<'GLOBAL_PROJECTION'
+          """Global gradient projection of the moving polar-frame correction in a fixed atlas."""
+          from pathlib import Path
+          from math import comb
+          from hashlib import sha256
+          import gc
+          import json
+          import os
+          import numpy as np
+          import scipy.sparse as sp
+          from scipy.fft import dct
+          from scipy.sparse.linalg import splu
+          import angular_panels as ap
+          import seam_sweep
+          import physical_jets as phys
+          
+          level=int(os.environ["LEVEL"])
+          shape=[(36,23,18),(84,54,37)][level]
+          jumps=np.array([0.,.25,.75,1.])
+          degree=75
+          angles=np.pi*np.arange(degree+1)/degree
+          nodal=np.stack([(a+b)*.5-.5*(b-a)*np.cos(angles) for a,b in zip(jumps[:-1],jumps[1:])])
+          nodal[:,0],nodal[:,-1]=jumps[:-1],jumps[1:]
+          def weight(t,k):
+              u=(t-jumps[k])/(jumps[k+1]-jumps[k])
+              return float(sum(ap.wt[k,i]*comb(25,i)*u**i*(1-u)**(25-i) for i in range(26)))
+          def trapezoid(x):
+              d=np.diff(x)
+              return np.r_[d[0],d[1:]+d[:-1],d[-1]]/2
+          def transpose(A):return A.transpose(0,2,1)
+          def spectral(E):
+              return abs(.5*(E[...,0]+E[...,2]))+np.hypot(.5*(E[...,0]-E[...,2]),E[...,1])
+          def triple(F):
+              G=F@transpose(F)-np.eye(2)
+              return np.stack([G[:,0,0],G[:,0,1],G[:,1,1]],axis=-1)
+          def chebyshev_coeff(values):
+              out=dct(values,type=1,axis=0)/(len(values)-1)
+              out[[0,-1]]*=.5
+              return out
+          report={"shape":shape,"projection":[],"checks":[],"cells":[]}
+          def save():Path("gradient.json").write_text(json.dumps(report,allow_nan=False))
+          
+          atlas=ap.Atlas(shape,3,.5)
+          x,y,q=atlas.coords
+          ref=ap.frame(0.,x,y,q)
+          area=np.linalg.norm(np.cross(ref[:,0],ref[:,1]),axis=-1)
+          radial=np.r_[trapezoid(x),y*trapezoid(y)]
+          area*=np.outer(radial,trapezoid(q)).ravel()
+          area/=area.sum()
+          # The polar row has zero quadrature weight; its true Cartesian jet is checked.
+          operators=[]
+          for D,T in zip(atlas.dr,atlas.dq):
+              H=D.T@D.multiply(area[:,None])+T.T@T.multiply(area[:,None])
+              scale=1./np.sqrt(np.maximum(H.diagonal(),H.diagonal().mean()*1e-10))
+              S=sp.diags(scale)
+              fac=splu((S@H@S+1e-11*sp.eye(len(scale))).tocsc(),permc_spec="MMD_AT_PLUS_A")
+              operators.append((D,T,scale,fac))
+          def projected(t):
+              if t==0.:return np.zeros(atlas.n)
+              A=atlas.original(t)
+              E=A@transpose(A)-np.eye(2)
+              target=-.5*(E@A)
+              values=[]
+              for h,(D,T,s,fac) in enumerate(operators):
+                  g=D.T@(area*target[:,0,h])+T.T@(area*target[:,1,h])
+                  values.append(s*fac.solve(s*g))
+              z=np.concatenate(values)
+              Y=atlas.transform(z)
+              norm2=float(area@np.sum(Y*Y,axis=(1,2)))
+              alignment=float(area@np.sum(Y*target,axis=(1,2)))
+              report["projection"].append([float(t),norm2,alignment])
+              return z
+          rows=[];ends={}
+          for k in range(3):
+              values=[]
+              for j,t in enumerate(nodal[k]):
+                  z=ends[t] if t in ends else projected(float(t))
+                  if j in (0,degree):ends[t]=z
+                  values.append(z)
+              rows.append(np.stack(values));save()
+          rows=np.stack(rows)
+          np.savez_compressed("polar-gradient.npz",dehomogenized=rows,shape=shape,knots=jumps,degree=degree)
+          weights=np.array([[weight(t,k)**3 for t in nodal[k]] for k in range(3)])
+          weighted=rows*weights[:,:,None]
+          coeff=np.stack([chebyshev_coeff(a) for a in weighted])
+          def path(t):
+              if t in ends:return ends[t]
+              k=min(2,int(np.searchsorted(jumps,t,side="right")-1))
+              a=(t-jumps[k])/(jumps[k+1]-jumps[k])
+              theta=np.arccos(np.clip(1-2*a,-1,1))
+              return np.cos(np.arange(degree+1)*theta)@coeff[k]/weight(t,k)**3
+          del operators,atlas,rows,weighted
+          gc.collect()
+          audit=ap.Atlas(shape,3,.217)
+          for t in np.linspace(0.,1.,65):
+              z=path(float(t));A=audit.original(t);Y=audit.transform(z)
+              rec={"t":float(t),"fields":[]}
+              for factor in (0.,.5,1.,1.5,2.):
+                  F=A+factor*Y
+                  E=triple(F);eps=spectral(E)
+                  rec["fields"].append([factor,float(eps.max()*1e6),float(np.sqrt(np.mean(eps**2))*1e6)])
+              report["checks"].append(rec)
+              print("FIXED_TIME",rec,flush=True)
+          factor=min(range(5),key=lambda j:max(r["fields"][j][1] for r in report["checks"]))*.5
+          # Audit the actual nonzero unit step as well when zero wins selection.
+          report["sample_choice"]=factor
+          tested=sorted(set([1.,factor]))
+          for t in np.linspace(0.,1.,17):
+              for a in tested:
+                  z=a*path(float(t))
+                  stats=audit.report(t,z)
+                  geo=phys.facts(audit.coords,phys.fjet(shape,audit.coords,t,z))
+                  report.setdefault("geometry",[]).append(dict(time=float(t),factor=a,stats=stats,geometry=geo))
+          save()
+          del audit
+          gc.collect()
+          audit=ap.Atlas(shape,2,.271)
+          N=150;theta=np.linspace(0.,np.pi,N+1);freq=np.arange(N+1.)
+          dense=np.linspace(0.,np.pi,769);C=np.cos(dense[:,None]*freq)
+          h2=(dense[1]-dense[0])**2/8
+          for k,(lo,hi) in enumerate(zip(jumps[:-1],jumps[1:])):
+              ts=lo+.5*(hi-lo)*(1-np.cos(theta));ts[0],ts[-1]=lo,hi
+              ds=np.array([weight(t,k)**6 for t in ts])
+              d=chebyshev_coeff(ds)
+              dd=C@d;d2=float(freq**2@abs(d))
+              dmin=np.maximum(min(ap.wt[k])**6,np.minimum(dd[:-1],dd[1:])-h2*d2)
+              for a in tested:
+                  P=np.stack([1e6*v*triple(audit.original(t)+a*audit.transform(path(float(t)))) for t,v in zip(ts,ds)])
+                  p=chebyshev_coeff(P);del P
+                  maximum=0.;witness=0.
+                  for j in range(0,p.shape[1],256):
+                      part=p[:,j:j+256];u=(C@part.reshape(N+1,-1)).reshape(len(C),-1,3)
+                      err=spectral(u)/dd[:,None];witness=max(witness,float(err.max()))
+                      m=np.maximum(err[1:],err[:-1]);n2=freq**2@spectral(part)
+                      maximum=max(maximum,float(np.max(m+h2*(n2[None,:]+m*d2)/dmin[:,None])))
+                  rec=dict(slab=k,factor=a,witness=witness,upper=maximum)
+                  report["cells"].append(rec);print("TIME_BAND",rec,flush=True);save();del p
+          report["sha256"]=sha256(Path("polar-gradient.npz").read_bytes()).hexdigest()
+          report["status"]="complete";save()
+          print("ALL_GRADIENT_FIELDS",tested,report["cells"],report["sha256"],flush=True)
+          GLOBAL_PROJECTION
+          python -u project.py
+          sha256sum gradient.json polar-gradient.npz project.py
+      - name: Save the homogeneous polar-correction fields and geometry
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r2095-polar-gradient-${{ matrix.level }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/r2087/polar-gradient.npz
+            ${{ runner.temp }}/r2087/gradient.json
+            ${{ runner.temp }}/r2087/project.py
+          retention-days: 90
+          if-no-files-found: warn
