@@ -107,15 +107,15 @@ def analyze(cfg,seed,local,t,angles,subdiv):
 
 def analytic_audit():
     u=np.linspace(.01,.99,231);a=np.linspace(0,1.7,231);l=np.pi/2
-    s=l*(1-u);rr=np.sin(s);z=np.cos(s)
+    s=l*(1-u);rr=np.sin(s);height=np.cos(s)
     n=np.column_stack([np.cos(a),np.sin(a),0*a])
     t=np.column_stack([-np.sin(a),np.cos(a),0*a])
     ez=np.array([0.,0.,1.])
-    X=rr[:,None]*n+z[:,None]*ez
+    X=rr[:,None]*n+height[:,None]*ez
     Xa=rr[:,None]*t
-    Xu=-l*z[:,None]*n+l*rr[:,None]*ez
+    Xu=-l*height[:,None]*n+l*rr[:,None]*ez
     Xaa=-rr[:,None]*n
-    Xau=-l*z[:,None]*t
+    Xau=-l*height[:,None]*t
     Xuu=-l*l*X
     class G:
         def jets(self,h):return np.stack([X,Xa,Xu,Xaa,Xau,Xuu]),None,None
@@ -128,7 +128,7 @@ def analytic_audit():
         pole_mask=np.zeros(len(u),dtype=bool)
         reverse_spline=Reverse()
         g=G()
-        base=np.stack([z,0*u,l*rr,0*u,0*u,-l*l*z])
+        base=np.stack([height,0*u,l*rr,0*u,0*u,-l*l*height])
         z=1.
         unit=np.zeros((6,len(u)))
         ops=[np.zeros((len(u),0)) for _ in range(6)]
