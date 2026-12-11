@@ -355,3 +355,10 @@
 - R940 已证明 [真实标架](results/R940-a-frame-test-in-the-moving-meridian-gauge-recovers-the-whole-position-equations-without-integrating-the-gaussian-curvature.md) 非恒半径的稠密区两联络加横长与整度量等价；平台须另付切向漂移。
 
 - [Six independent world responses in moving convex hulls of the torus](results/R940-real-chords-of-each-torus-section-give-several-hull-preserving-world-directions-and-a-genuinely-variable-induced-initial-metric.md). [The strict directed short-chord certificate](results/R940-four-material-directions-can-obstruct-every-parallel-scale-and-twenty-two-can-obstruct-all-affine-Gauss-deformations-of-one-world.md) bounds the closed affine and Gauss-vector family. [The increasing-coordinate surface](results/R940-independent-increasing-world-coordinates-give-an-exact-linear-full-metric-and-convex-two-sided-normal-bounds-on-a-closed-torus.md) gives an independent physical change.
+
+- R940 已证明 [逐模延伸](results/R940-a-regular-polar-lift-with-modewise-decay-of-the-real-seam-and-free-physical-pole-data.md) 实口三列乘径向幂次和二次多项式，有准确极喷及边界C²控制，截断与定量误差待验。
+- R940 已证明 [连续闭合判据](results/R940-a-continuous-family-of-exact-closure-roots-and-global-separation-from-small-transverse-boxes.md) 四个中点量同盒压缩产生连续根；覆盖中点及两硬臂的支撑投影即能验嵌入。
+- R940 已证明 [斜径实盖](results/R940-an-oblique-seam-and-the-eliminated-common-target-on-the-moving-half-turn-disks.md) 实宽图的上缘斜径有统一雅可比下界；三分量均值消元必须保留相间非对角块。
+- R940 已证明 [跨段两平面](results/R940-all-mixed-normal-ball-tests-of-the-even-roll-reduce-to-two-flat-graphs.md) 在中线覆盖条件下卷盘全对有单位球；曲腰与回段距>2.38，跨段只余固定图的两平面。
+- R940 已证明 [首弯真球](results/R940-the-first-turn-has-both-tangent-balls-even-against-the-whole-oblique-flat-wing.md) 首连接与首曲段对全部真翼有.92双向球；同带经差≤2.81的回段对亦全过。
+- R940 已证明 [回程角点](results/R940-four-corner-enclosures-for-the-complete-annular-ball-test-including-the-oblique-gaps.md) 平带精确双线性，弯带有位置和法向余项；16个角点对保留经差下限，两端翼面对半平面取支撑。
