@@ -373,3 +373,5 @@
 - [R2001](results/R2001-a-common-material-grid-from-the-two-product-caps-to-the-moving-belt.md) One graded polar chart joins the true moving caps, arms and belt with all three Gram entries fitted across eight openings. The independent nine-phase spectrum and rolling-ball distances still fail.
 
 - [R2005](results/R2005-opposite-meridian-turns-force-a-transverse-normal-to-point-back.md) A potential for two Gauss maps continues a common straight extrusion arbitrarily far if both transverse signs persist. Opposite terminal turns in R1997 therefore force at least one sign reversal in any closed common-metric completion.
+
+- [R2009](results/R2009-a-travelling-reversal-of-meridian-curvature-prevents-a-smooth-closed-completion.md) A simple moving zero of axial curvature forces indefinite straight extrusion in a common metric for spatial C3 with Hölder third derivatives, without any normal sign or reach hypothesis. This covers the translated reversal smoothing of R1997.
