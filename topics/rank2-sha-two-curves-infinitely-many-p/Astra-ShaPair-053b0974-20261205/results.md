@@ -453,3 +453,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.595.** [A scalar transfer on the original row and linear-size levels for every depth of the first moment](results/R57-595.md). 旧向量变换在原本征行化为固定二次符号，得到只需 N 整除行列式的精确标量差分互反。固定一对高斯同源，对每个大 q 及任意深度 a 的正密度辅助素数，完整一次矩等于二次对数权重下的这些差分，各水平仅 O(l)。
 
 - **R57.596.** [The old section vanishes on the full conductor kernel and every single weighted pullback is regular](results/R57-596.md). 原旧截面在八点导子核上全零，其有理多项式含Z(Z−1)(Z+1)。任意高斯下标的b乘拉回已全纯，原换分母定理删除f整除限制，并把精确零域扩大到2d(1+i)u整除2Im n。
+
+- **R57.597.** [Correction of the primitive parameter and preservation through the old pullback](results/R57-597.md). Finis导子公式给原始参数d、次数4d，R561的2d错误。次数8d改取明确旧拉回w=[1+i]*v，全部奇导子群环元只重编号，完整一次矩精确不变；R576用低层参数和2n指标修复。原先关于8d原始性及负T0本征值的论证撤回。
