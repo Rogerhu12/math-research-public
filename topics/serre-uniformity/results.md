@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-disjoint-rational-supports-of-dyadic-class-characters-with-a-growing-splitting-range**](results/R2119-disjoint-rational-supports-of-dyadic-class-characters-with-a-growing-splitting-range.md) 已证明。对每个 h≥6 得次数 ≤6·4^h 的可解闭包基域，原 K 给非平凡普通二次类域。不同 h 能探测到各自类特征的有理素数集合逐对不交，非极点必有 v₂(a_q)=h 和 q≥4^{h−1}p²，真极点必有 v₂(q+1)=h。全部层可用同一二次改基删任意有限素集。
+
 - [**R2119-five-residue-classes-in-the-pell-sequence-for-the-aligned-integral-three-and-four-markings**](results/R2119-five-residue-classes-in-the-pell-sequence-for-the-aligned-integral-three-and-four-markings.md) 已证明。整 J、三个符号 K=D=K₃ 且模四在非分裂正规化子内时，Pell 指数模 26165522663340060 只余 0、1、−1、−2、−3，各行又强制 p 惰于相应的五个 CM 域之一。故 p≥167 在五域全分裂时排除此支，三不分歧只需后四域。
 
 - [**R2119-all-admissible-receivers-in-the-single-factor-estimates**](results/R2119-all-admissible-receivers-in-the-single-factor-estimates.md) 已证明。单接收因子的不可除 Sha 维数两界扩至全部可用接收素数，其在有理素数中自然密度为 (p−3)/p。按残余 Frobenius 阶与首次非零主同余层分层，去掉在 K₁ 分裂以及首位非零的限制。
