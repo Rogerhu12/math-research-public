@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2128（Fully equivariant unramified Heisenberg lifts of two original strict CM classes at every finite precision）**。对原严格 CM 格的任意两条方向，在每个精度保留全部交换 Galois 标记并得到在 K 的最大交换扩张上处处局部分裂的 Heisenberg 提升。可指定劈裂辅助素的 Poitou–Tate 逼近保留原坐标及其真正的平方中心角色；跨精度的无新增分歧提升仍有另一障碍。[完整证明](results/R2128-fully-equivariant-unramified-heisenberg-lifts-of-two-original-strict-cm-classes-at-every-finite-precision.md)。
+
 - **R2129（Across every cyclic order the compatible classes principalized over the cubic angular tower are exactly the point evaluations）**。在惯性素数的整个角塔与固定三次扩域中，任许逐层更换循环同源的次数、方向与定义层，能由单条循环同源逐层主化的相容 Brauer–Weil–Châtelet 映射恰为两个真实有理点评值的张成。反扭已失 Tate 线等于原有界迹泛函的零线；该张成外各向量在所有后续邻居中的阶仍至少为 p 的 m−O(1) 次方。[完整证明](results/R2129-across-every-cyclic-order-the-compatible-classes-principalized-over-the-cubic-angular-tower-are-exactly-the-point-evaluations.md)。
 
 - **R2127（Two cyclic covers over the fixed cubic field and the exact first elliptic neighbor image）**。过固定且次数最小的三次扩域，两条真循环盖主化任意原反 CM 类，有理点评值只需其中一条。首个惯性层的真循环同源邻居恰好消去两个已知 Mordell–Weil 维数，原通常 Sha[p] 剩余全部单射到该邻居的对偶同源 Sha 中；同阶所有原始方向的像均具有相同周期。[完整证明](results/R2127-two-cyclic-covers-over-the-fixed-cubic-field-and-the-exact-first-elliptic-neighbor-image.md)。
