@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-an-absolute-exponent-bound-for-the-original-binary-unit",
+  "summary": "实际复三次二挠域只有一个二进位且 J 整时，原模单位 t 是 ε^m，指数 m 有绝对有效界，且 h(J)=|m|R_F+O(1)。因此指定原点标准除子的 p-Kummer 值对所有充分大 p 非零，不需类数假设。还得到 h_F h(J)≪√|D_F|log²(2|D_F|)。",
+  "gap": "变化的 p-类群与整原点、CM 除子的共同特征零支撑仍须处理。单位代表的高度尚不能替代所需的标准高度或全部局部深度。",
+  "more": "继续核对二进位整模型的 Eisenstein socle，以连接同一实际原点和变量 CM 除子的单个模形式分量。",
+  "msg": "bound the fundamental-unit exponent of every integral binary point"
+ }
+]
