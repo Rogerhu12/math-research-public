@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-exact-local-isogeny-selmer-conditions-and-the-moving-ray-class-group**](results/R2119-exact-local-isogeny-selmer-conditions-and-the-moving-ray-class-group.md) 已证明。实际 fundamental cuspidal p 同源的局部常值核条件恰为 conductor≤e_v，双核恰为 U_e。全局两侧 Selmer 精确等于射线类群字符与同一 p 单位映射的核，p 不分歧时普通 S 类群项完全保留。无惯性不变量的实际 Galois 类型在 p 处局部 p 次幂。
+
 - [**R2119-the-complete-local-cubic-character-of-the-actual-b2-cartan-field**](results/R2119-the-complete-local-cubic-character-of-the-actual-b2-cartan-field.md) 已证明。B2且3∥p+1时，在每个 q∤6p 的正三次缺陷素数处，实际 κ_p 的完整局部类为 (d p*)^s，含此前未定的单位部分。两条实际扭曲的局部类恰为 p* 与 d/p*，同点下降又迫互补支的指定三次剩余条件，覆盖全部此类 q。
 
 - [**R2119-one-preselected-fundamental-quotient-detects-every-large-integral-original-point**](results/R2119-one-preselected-fundamental-quotient-detects-every-large-integral-original-point.md) 已证明。对每个充分大 p，可在看原 E 之前选 r∼(logp)^(2+ε) 及一个唯一基本 rp² 商。所有实际整原点在该同一商上都有非 CM 来源的真实 St_r 非挠分量，r-line 域 Kf 秩至少一。证明统一控制 growing r 的两对数常数、exact cuspidal p 类、旧部和全部有限型。

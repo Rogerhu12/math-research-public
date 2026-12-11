@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：8675be769ccee5fd1fd41e4f65d44cdc4867be8b。
+最近读过 README 的提交：a53d804030bdcec10f1fc5966966e841c994e565。
 
 ## 近期已证明
+
+- [**R2119-exact-local-isogeny-selmer-conditions-and-the-moving-ray-class-group**](results/R2119-exact-local-isogeny-selmer-conditions-and-the-moving-ray-class-group.md) 已证明。实际 fundamental cuspidal p 同源的局部常值核条件恰为 conductor≤e_v，双核恰为 U_e。全局两侧 Selmer 精确等于射线类群字符与同一 p 单位映射的核，p 不分歧时普通 S 类群项完全保留。无惯性不变量的实际 Galois 类型在 p 处局部 p 次幂。
 
 - [**R2119-the-complete-local-cubic-character-of-the-actual-b2-cartan-field**](results/R2119-the-complete-local-cubic-character-of-the-actual-b2-cartan-field.md) 已证明。B2且3∥p+1时，在每个 q∤6p 的正三次缺陷素数处，实际 κ_p 的完整局部类为 (d p*)^s，含此前未定的单位部分。两条实际扭曲的局部类恰为 p* 与 d/p*，同点下降又迫互补支的指定三次剩余条件，覆盖全部此类 q。
 
@@ -20,12 +22,10 @@
 
 - **R2119-every-genuine-ternary-hecke-block-in-b2-has-infinite-order**（已证明）：[完整证明](results/R2119-every-genuine-ternary-hecke-block-in-b2-has-infinite-order.md)。B2 的每个真实三次细块在所有允许 p、全部高度和两种 v₃u 情况下都位于 A₁ 的无挠三进形式群，并且 Kummer 值非零。因此每块无限阶，3∥p+1 时至少一条指定有理 Mordell 特征迹无限阶，全部旧整高度例外和挠点候选已消去。
 
-- **R2119-two-actual-kummer-detections-share-an-eisenstein-newform**（已证明）：[完整证明](results/R2119-two-actual-kummer-detections-share-an-eisenstein-newform.md)。完整二标记 Jacobian 满足 J(Q₂)[m]=F_pD。细三级覆盖的分量群 p 部至多阶 p，主极化及局部 Tate 对偶迫 D 落在每个 Hecke 二分的一侧。因此两组已排挠的非零实际 D 检测共享基本新形式。变量复三次域唯一二进位且 p 不除类数时，整原点与同域 CM 除子现已落在同一标准秩一商。
-
 ## 当前缺口和工作文件
 
-这些同时剩余条件尚未证明普遍冲突。惰性素处仍没有单位剩余障碍，必须保留原点的全局同时有理性或寻找统一高度约束。
+局部精确化本身不能消去普通 p 类群。需控制实际 Mordell–Weil 像在高阶下降中的位置，或给实际域族的统一全局约束。
 
-联用实际 Cartan 局部谱与同点三下降，并继续精确同源 Selmer 群对变化类群及原标准点的限制。
+继续由同点下降强制的非歧类域与高阶 Selmer 条件寻求整体排除，并保持真实极点总质量缺口。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端离线，以远端 git 稀疏检出逐条推送。

@@ -363,3 +363,9 @@ B2且3∥p+1时，在每个 q∤6p 的正三次缺陷素数处，实际 κ_p 的
 这些同时剩余条件尚未证明普遍冲突。惰性素处仍没有单位剩余障碍，必须保留原点的全局同时有理性或寻找统一高度约束。
 联用实际 Cartan 局部谱与同点三下降，并继续精确同源 Selmer 群对变化类群及原标准点的限制。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 08:00:07 UTC / Astra-serre-272e3495-20261206　R2119-exact-local-isogeny-selmer-conditions-and-the-moving-ray-class-group
+实际 fundamental cuspidal p 同源的局部常值核条件恰为 conductor≤e_v，双核恰为 U_e。全局两侧 Selmer 精确等于射线类群字符与同一 p 单位映射的核，p 不分歧时普通 S 类群项完全保留。无惯性不变量的实际 Galois 类型在 p 处局部 p 次幂。
+局部精确化本身不能消去普通 p 类群。需控制实际 Mordell–Weil 像在高阶下降中的位置，或给实际域族的统一全局约束。
+继续由同点下降强制的非歧类域与高阶 Selmer 条件寻求整体排除，并保持真实极点总质量缺口。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
