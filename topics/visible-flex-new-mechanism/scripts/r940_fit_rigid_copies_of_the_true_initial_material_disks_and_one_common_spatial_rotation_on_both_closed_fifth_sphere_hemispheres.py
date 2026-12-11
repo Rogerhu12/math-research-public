@@ -226,8 +226,15 @@ def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previou
         q,diag=fit_quaternion(a,b,init,all_t,r,proper_pose(init,all_t,core))
         if q@quat[-1]<0.:q=-q
         quat.append(q);report['phase_fits'].append(dict(time=float(t),quaternion=q.tolist(),**diag));write(report)
+    from fractions import Fraction
     quat=np.asarray(quat)
-    report.update(clock=times.tolist(),quaternions_scalar_first=quat.tolist());write(report)
+    literal=[[Fraction.from_float(float(x)) for x in row] for row in quat]
+    low=Fraction(49,50)
+    if any(sum(x*x for x in row)<low for row in literal):raise ArithmeticError('a stored quaternion is too small')
+    if any(sum(x*y for x,y in zip(a,b))<Fraction(-1,32) for a,b in zip(literal,literal[1:])):
+        raise ArithmeticError('two adjacent stored quaternion lifts have no certified interpolation')
+    report.update(clock=times.tolist(),quaternions_scalar_first=quat.tolist(),
+                  squared_interpolant_norm_lower=str((low-Fraction(1,32))/2));write(report)
     def rotate(t):
         j=min(len(times)-2,max(0,np.searchsorted(times,t,side='right')-1))
         s=(t-times[j])/(times[j+1]-times[j]);q=(1-s)*quat[j]+s*quat[j+1]
