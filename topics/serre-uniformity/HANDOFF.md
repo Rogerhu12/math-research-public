@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：fb5e074e31ae59756b8d9e0be648eaf4e72031e9。
+最近读过 README 的提交：743de26b7c709aa26338b4ae9aae7ee86e76e951。
 
 ## 近期已证明
+
+- **R2119-opposite-normalizer-signs-and-two-large-angular-rankin-centers-on-the-original-negative-line**（已证明）：[完整证明](results/R2119-opposite-normalizer-signs-and-two-large-angular-rankin-centers-on-the-original-negative-line.md)。原点高斯权一系统可以取相反正规化子号，同一中心特征。负号线有精确奇部 p² 的原点非零微分和两个高阶角中心非零。
 
 - **R2119-three-nonzero-central-values-on-the-original-normalizer-quotient-from-gaussian-weight-one**（已证明）：[完整证明](results/R2119-three-nonzero-central-values-on-the-original-normalizer-quotient-from-gaussian-weight-one.md)。原图的高斯权一系统和对偶相乘，强迫 N 不变、原点微分非零且三个中心非零。p 惰性时奇部精确 p²；两共轭输入在两类 p 均给精确奇部与两个大角中心。
 
@@ -20,12 +22,10 @@
 
 - **R2119-the-scalar-original-angle-detects-projective-wild-inertia-at-the-full-nonsplit-auxiliary-prime**（已证明）：[完整证明](results/R2119-the-scalar-original-angle-detects-projective-wild-inertia-at-the-full-nonsplit-auxiliary-prime.md)。p≡1、满像 d≡3 mod4 时，CM 形式与原一维权、辅助四次型的根号为正当且仅当 d 处射影野惯性平凡。逐个约化型化为原 J 判据。
 
-- **R2119-even-central-zeros-selected-by-the-two-actual-quadratic-characters-on-the-binary-marking**（已证明）：[完整证明](results/R2119-even-central-zeros-selected-by-the-two-actual-quadratic-characters-on-the-binary-marking.md)。二标 δ 及其乘 Cartan 号 χ 的两个扭，每个匹配的高阶正则主系列都有中心零。根号只看 δ 的实号和所取扭的二部分歧。若两者恰一个在 2 歧，必有一整类逐型正号零。
-
 ## 当前缺口和工作文件
 
-二部水平和原二标曲线不一定匹配，三中心还未控制实际二次域。
+不同输入的比字符仍不一定通过原点旋转域。
 
-分离正规化子反射负号以及原二标的精确局部型。
+进一步调整辅助标记，使非消失直接发生在原曲线的小标记上。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端仍离线，限流解除后使用远端稀疏检出恢复推送。

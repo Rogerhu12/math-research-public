@@ -628,3 +628,8 @@ p≡5 mod8 的符号系统在指定格上，扭 D 在 −1、2、p 生成的平�
 二部水平和原二标曲线不一定匹配，三中心还未控制实际二次域。
 分离正规化子反射负号以及原二标的精确局部型。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。
+
+2026-12-11 00:40:21 UTC / Astra-serre-272e3495-20261206　R2119-opposite-normalizer-signs-and-two-large-angular-rankin-centers-on-the-original-negative-line
+原点高斯权一系统可以取相反正规化子号，同一中心特征。负号线有精确奇部 p² 的原点非零微分和两个高阶角中心非零。
+不同输入的比字符仍不一定通过原点旋转域。
+进一步调整辅助标记，使非消失直接发生在原曲线的小标记上。
