@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1946（The actual Artin–Schreier coordinate on the full prime-to-p quotient of an auxiliary division orbit）**。对每个惯研究素数构造必分裂的辅助因子，其中至少一因子有单重 p 部分。全余因子迹上的二阶增广系数由一个典范的 Artin–Schreier 坐标和原旧极点的有限和精确读取。原 90 射线上另有真实非异常因子，两存在结论分别成立；逐 Frobenius 轨的异常率为 O(p⁻⁴)。[完整证明](results/R1946-the-actual-artin-schreier-coordinate-on-the-full-prime-to-p-quotient-of-an-auxiliary-division-orbit.md)。
+
 - **R1945（Exact conductor costs and finite reduced Tate–Shafarevich groups in the study-prime anticyclotomic reflection tower）**。固定秩零扭曲的研究素数反圆周塔中，每一反射层的真实对应 2−σ−σ⁻¹ 之核恰给原完整通常 Selmer 群。普通非异常素处的整点范数与 Cornut–Vatsal、Nekovář 的高导子消失使有限约化 Sha[p^n] 含原 p^j Sel_{p^n} 为子商，给出 2+s 条独立的增长方向。[完整证明](results/R1945-exact-conductor-rank-costs-and-finite-reduced-sha-in-the-study-prime-anticyclotomic-reflection-tower.md)。
 
 - **R1944（One rational three-torsion reference and the exact usual ideal at both types of study prime）**。用已有秩零参考 y²=x³+5625 和真实 C9＋三次环类角色交叉表，去掉普通研究素数的局部异常。所有充分大研究素数、任意偶数惯辅集上，参考可逆即原矩生成通常 modified Selmer 的第零 Fitting 理想；全精度点行、全部因子与跨研究素数的同选亦成立。[完整证明](results/R1944-one-rational-three-torsion-reference-and-the-exact-usual-ideal-at-both-types-of-study-prime.md)。
