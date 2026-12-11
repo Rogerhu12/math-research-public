@@ -72,7 +72,7 @@ class Pullback:
         self.n=n;self.x=x;self.f=f
         self.tree=cKDTree(unit(n[f].sum(axis=1)))
         self.inv=np.linalg.inv(n[f].transpose(0,2,1))
-    def eval(self,dirs,ds):
+    def locate(self,dirs):
         idx=self.tree.query(dirs,k=min(36,len(self.f)))[1]
         c=np.einsum('nkij,nj->nki',self.inv[idx],dirs);den=c.sum(axis=2)
         val=np.divide(c,den[:,:,None],out=np.full_like(c,-1e9),where=den[:,:,None]>0)
@@ -82,6 +82,10 @@ class Pullback:
             for i in np.flatnonzero(hit< -1e-6):
                 c0=self.inv@dirs[i];d=c0.sum(axis=1);v=c0/np.where(d>0,d,np.nan)[:,None];good=np.nanmin(v,axis=1)
                 m=np.nanargmax(good);ix[i]=m;hit[i]=good[m]
+        return ix,hit
+
+    def eval(self,dirs,ds):
+        ix,hit=self.locate(dirs)
         j=self.inv[ix];v=np.einsum('nij,nj->ni',j,dirs);w=v/v.sum(axis=1)[:,None];tri=self.x[self.f[ix]]
         X=np.einsum('ni,nij->nj',w,tri)
         deriv=np.einsum('nij,njk,nkl->nil',(tri-X[:,None]).transpose(0,2,1),j,ds)/v.sum(axis=1)[:,None,None]

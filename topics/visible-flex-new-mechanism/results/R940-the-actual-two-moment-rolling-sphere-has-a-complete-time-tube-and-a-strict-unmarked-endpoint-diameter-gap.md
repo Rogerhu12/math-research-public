@@ -307,3 +307,13 @@ Here is a sharper complete-sphere displacement budget for further physical corre
 The first inequality uses (1-(p\cdot c)^2\le 2a(1-x)) on the support. The second maximizes at (x=4/5). For numerical centers and quadratic coefficients one must also pay their unit-length and tangency defects. This budget allows the signed contributions of a previously accepted coefficient and its new correction to cancel at the coefficient level.
 
 [Three complete physical correction fields and the retained physical focal tests](https://github.com/Rogerhu12/math-research-public/actions/runs/48746254549/artifacts/16500299112). ZIP SHA-256 `f5727992565e08fdd3bf04e71a46914c86ce89df4eb0f4b42d747244e302d3f1`.
+
+## A larger physical test radius after changing the initial sphere
+
+Continue from the saved first repairs. The accumulated quadratic coefficients may change sign and the midpoint can spend additional physical displacement. All active cap radii still have positive guard distance from the ten fixed positions, the saddle center and the terminal axial witnesses. The optimizer uses the earlier tangential-quadratic maximum, previously used for the original saddle, to budget the full coefficient sum.
+
+Using the larger physical radius **.988**, the initial, midpoint and terminal sections respectively accepted one, two and one further steps. The new maximum focal ratios on their 1270, 1271 and 1272 true physical addresses were **.99613830, .99600005 and .99604734**. The measured minimum supports were 1.301807, 1.258444 and 1.437707. The lowest observed Gauss curvatures were −.1741334, −.3148222 and −.3068011. The summed absolute radial budgets were .05242420, .06842493 and .01067501. All of the previously detected focal violations are removed at the larger radius. A proof between physical addresses and a continuous-time tube still require control of the whole surface.
+
+This step changes the initial world, so earlier strict diameter and marked inequalities must be applied with new directed displacement and support bounds. The new angular registrations in the next calculation use this repaired three-section geometry and measure both marked motions again.
+
+[Complete accumulated physical fields and every retained normal address](https://github.com/Rogerhu12/math-research-public/actions/runs/48746749164/artifacts/16502036046). ZIP SHA-256 `d6697cbe7f7ec3d40b7423657ca9cc4f7e0b3fb7c4e97451399e12545cacbd0c`.

@@ -1,0 +1,23 @@
+{
+  "mesh_stage": 2,
+  "working_level": 3,
+  "validation_level": 4,
+  "clock_level": 1,
+  "starts": 255,
+  "initial_witness_iterations": 14,
+  "witness_iterations": 24,
+  "macro_target": 2.98,
+  "middle_target": 0,
+  "steps": 14,
+  "tube": 0.985,
+  "guard_bound": 0.999,
+  "trust": 0.62,
+  "physical_component": 0.1,
+  "clock_component": 0.09,
+  "penalty": 0.00012,
+  "added_displacement_budget": 0.115,
+  "phases": [
+    2,
+    1
+  ]
+}
