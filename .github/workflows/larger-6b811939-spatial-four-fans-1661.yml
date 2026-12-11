@@ -26,103 +26,53 @@ jobs:
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
       - uses: actions/download-artifact@v4
         with:
-          run-id: 48887082895
-          pattern: registered-spline-jets-*
+          pattern: simplex-audit-*
+          run-id: 48886670953
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/jets
-      - uses: actions/download-artifact@v4
-        with:
-          run-id: 48881638158
-          pattern: spatial-fourth-195-*
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/old
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Transfer the registered spline family into the entire normal tube
+          path: ${{ runner.temp }}/readout
+      - name: Read the completed calculation of audit section eleven
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          cd "$RUNNER_TEMP"
-          python -m pip install --disable-pip-version-check numpy==2.2.6
-          cat > combine.py <<'COMBINED'
-          """Combine the nine exact derivative words with the certified coarse-sphere root quantities."""
+          cd "$RUNNER_TEMP/readout"
+          curl --fail-with-body --silent --show-error --location --oauth2-bearer "$GH_TOKEN" https://api.github.com/repos/Rogerhu12/math-research-public/actions/jobs/150343010696/logs > eleven.log
+          python - <<'PY'
+          import json,re,hashlib
           from pathlib import Path
-          import hashlib,json
-          import numpy as np
-          from fractions import Fraction as Q
-          def up(x):return float(x)*(1.+2.e-12)+2.e-15
-          def down(x):return float(x)*(1.-2.e-12)-2.e-15
-          def norm(x):return up(np.linalg.norm(x))
-          def dyadic(maximum):
-              x=Q(1)
-              while x>maximum:x/=2
-              return x
-          def run():
-              h=hashlib.sha256()
-              regs=sorted(Path('old').glob('fourthreach*.json'));assert len(regs)==24
-              rows=sorted(v for p in regs for v in json.loads(p.read_text())['roots'])
-              assert len(rows)==20736 and len({tuple(v[:4]) for v in rows})==20736
-              groups=[[],[]];details=[]
-              for s in range(2):
-                  for l in range(3):
-                      for m in range(3):
-                          stem='spline-level-%d-word-%d-chart-%d'%(l,m,s)
-                          f=Path('jets')/(stem+'.npz');summ=json.loads(f.with_suffix('.json').read_text())
-                          assert hashlib.sha256(f.read_bytes()).hexdigest()==summ['output_sha']
-                          h.update(bytes.fromhex(summ['output_sha']))
-                          with np.load(f,allow_pickle=False) as a:z=a['bounds'].copy()
-                          assert np.isfinite(z).all() and np.all(z[0]<=z[1])
-                          groups[s].append(z)
-                          ab=np.amax(np.abs(z),axis=(0,1,2,3))
-                          details.append([s,l,m,norm(ab[:2]),*[up(abs(x).max()) for x in ab[2:]]])
-              total=[];openroots=[];by=[[],[]]
-              for s,g in enumerate(groups):
-                  G=np.stack(g)
-                  keys={(v[1],v[2],v[3]) for v in rows if v[0]==s}
-                  assert keys=={(j,t,q) for j in range(G.shape[3]) for t in range(3) for q in range(12)}
-                  Achart=max(d[3] for d in details if d[0]==s)
-                  assert np.isfinite(Achart)
-                  for row in rows:
-                      if row[0]!=s:continue
-                      _,j,t,q=row[:4]
-                      z=np.amax(np.abs(G[:,:,4*t:4*t+4,j,q]),axis=1)
-                      # [candidate,time quarter,jet,Cartesian]
-                      Ds=np.sqrt(np.sum(z[:,:,:2,:]**2,axis=(2,3)))*(1.+5.e-12)+1.e-14
-                      Hs=np.sqrt(np.sum(z[:,:,2:,:]**2,axis=(2,3))+np.sum(z[:,:,3,:]**2,axis=2))*(1.+5.e-12)+1.e-14
-                      oldA,oldB,low,mag,conn,base=row[9],row[10],row[11],row[13],row[14],row[15]
-                      # First try the entire undamped twelve-direction convex hull using R2253's fine sphere.
-                      c=3.0229
-                      inc=(Hs+Ds*conn)/(low**2)+2*c*Ds/low
-                      closed=(bool(row[4]) and row[5]<c and base+np.max(inc)+4.e-9<c and np.max(Ds)/low<.49)
-                      if not closed:openroots.append([s,j,t,q])
-                      # Now start from an arbitrary certified three-direction film, then add any spline simplex.
-                      ll=down(low-oldA);hh=up(mag+oldB);assert ll>0
-                      d=up(np.max(Ds)/ll);b=up(np.max((Hs+Ds*hh/ll)/ll**2))
-                      by[s].append([d,b,up(np.max(Ds)),up(np.max(Hs))])
-                      total.append([d,b])
-              vmax=max(d[3] for d in details)
-              # One homogeneous scaling for the added spline simplex only. All three old words keep full scale.
-              D=max(x[0] for x in total);H=max(x[1] for x in total)
-              r=Q('0.330795');k=1/r;k0=Q('3.0229');L=Q.from_float(D);G=Q.from_float(H)
-              ceiling=min(Q(1),Q('0.00000006')/(L+Q(1,10**100)),(k-k0-Q('0.000000001'))/(G+2*k*L+Q(1,10**100)),Q('0.00060')/(8*Q.from_float(vmax)+Q(1,10**100)))
-              assert ceiling>0
-              beta=dyadic(ceiling)
-              assert beta*L<Q(1,2) and k0+beta*G<k*(1-beta*L)**2
-              print('SPLINE_TABLE',json.dumps(details,separators=(',',':')))
-              print('SPLINE_TWELVE',len(rows),len(openroots),'MAXIMUM_D',vmax,'POSITION',up(8*vmax),'SHA',h.hexdigest())
-              print('ADDED_SIMPLEX',D,H,'DYADIC',str(beta),'PER_CHART',json.dumps([np.max(x,axis=0).tolist() for x in by]))
-              out=dict(details=details,roots=openroots,total=len(rows),beta=str(beta),derivative=D,hessian=H,sha=h.hexdigest())
-              p=Path('combined-jets.json');p.write_text(json.dumps(out,allow_nan=False,separators=(',',':')))
-              print('COMBINED_OUTPUT',hashlib.sha256(p.read_bytes()).hexdigest())
-          if __name__=='__main__':run()
-          COMBINED
-          python -u combine.py
-          sha256sum combine.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: spline-twelve-coverage
-          path: |
-            ${{ runner.temp }}/combined-jets.json
-            ${{ runner.temp }}/combine.py
+          rows=[]
+          for line in Path('eleven.log').read_text().splitlines():
+              m=re.search(r'\bTHREE_AUDIT ([0-9].*)$',line)
+              if m:
+                  a=m.group(1).split()
+                  rows.append([int(a[0]),*map(float,a[1:])])
+          assert len(rows)==108
+          p=Path('audit-11.json')
+          p.write_text(json.dumps(rows,allow_nan=False))
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='0d095ca126826f84c3149881d41c92fc4a51fafa4d5bc82c7fa92622a3354d12'
+          PY
+      - name: Measure all spectra and identify the remaining physical contact phases
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/readout"
+          python - <<'PY'
+          from pathlib import Path
+          import json,hashlib
+          paths=sorted(Path('.').glob('audit-*.json'))
+          assert len(paths)==16
+          allrows=sorted([r for p in paths for r in json.loads(p.read_text())])
+          assert all(r[0]==i for i,r in enumerate(allrows))
+          assert all(a[1]<b[1] for a,b in zip(allrows,allrows[1:]))
+          peaks=[]
+          for j in (2,3,4,5):
+              i=max(range(len(allrows)),key=lambda i:allrows[i][j])
+              peaks.append(dict(i=i,time=allrows[i][1],value=allrows[i][j]))
+          exact=[r for r in allrows if r[1]==5/256]
+          digest=hashlib.sha256(b''.join(p.read_bytes() for p in paths)).hexdigest()
+          print('ALL_TIME_AUDIT',json.dumps(dict(n=len(allrows),peaks=peaks,three_contact=exact,sha256=digest),separators=(',',':')))
+          for j in (3,4):
+              for lo,hi in [(0,.125),(.125,.25),(.25,.5),(.5,.75),(.75,1.)]:
+                  a=max((r for r in allrows if lo<=r[1]<=hi),key=lambda r:r[j])
+                  print('MAX_ON_WINDOW',j,lo,hi,a[1],a[j])
+          PY
