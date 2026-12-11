@@ -732,3 +732,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [固定口全时法球](results/R940-the-annulus-with-all-junctions-fixed-has-global-balls-on-the-entire-time-interval.md) 全时嵌入与双向.914球已证，保带的达标闭补须D₀>8.9058；先保D₀<9.14。
 - A [变水平腰真双盖](notes/2026-12-11-the-actual-horizontal-curvature-of-the-swept-oval-and-the-signed-caps.md) 独谱.049339/.050417，主焦1.05280/1.06014，球样.28596。
 - A [实盖内八标](notes/2026-12-11-an-eight-mark-orbit-inside-the-actual-lid-with-both-projected-radii-free.md) 内纬材料下界.88514，轴差反升至.89203；独谱.05240/.04813，主焦1.02368/1.01508。
+
+- A 在 .github/workflows/ 增加 global-foot-checks-of-the-sixteen-nonflat-extensions.yml，用于验证16块有正负高斯曲率的真实续接对所有旧足和新足的法球。
