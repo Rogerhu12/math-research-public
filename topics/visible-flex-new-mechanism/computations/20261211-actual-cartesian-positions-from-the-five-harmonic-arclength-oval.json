@@ -50,60 +50,113 @@
   ],
   "time_controls": [
     0,
+    0.25,
     0.5,
+    0.75,
     1
   ],
   "schedule": [
     {
-      "steps": 29,
-      "angles": 55,
+      "steps": 25,
+      "angles": 45,
       "off": [
-        0.071,
-        0.423,
-        0.823
+        0.049,
+        0.436,
+        0.81
       ],
       "shift": 0.257,
       "spec": 2.5,
-      "threshold": 0.0035,
+      "threshold": 0.01,
       "hinge": 0.005,
-      "price": 20,
+      "price": 14.2,
       "orient": 2.8,
-      "mu": 0.0001,
-      "bend": 3.5,
+      "mu": 0.00038,
+      "bend": 2.45,
       "focus": 0.964,
       "times": [
         0,
+        0.085,
+        0.158,
+        0.21153846153846154,
+        0.25,
+        0.343,
+        0.432,
         0.5,
+        0.612,
+        0.75,
+        0.8653846153846154,
+        0.924,
+        1
+      ],
+      "time_controls": [
+        0,
+        0.125,
+        0.25,
+        0.375,
+        0.5,
+        0.625,
+        0.75,
+        0.875,
         1
       ]
     },
     {
-      "steps": 51,
-      "angles": 71,
+      "steps": 29,
+      "angles": 51,
       "off": [
-        0.026,
-        0.246,
-        0.409,
-        0.669,
-        0.879
+        0.094,
+        0.332,
+        0.675,
+        0.944
       ],
       "shift": 0.724,
       "spec": 2.5,
-      "threshold": 0.0015,
+      "threshold": 0.006,
       "hinge": 0.003,
-      "price": 20,
+      "price": 14.2,
       "orient": 3,
-      "mu": 0.000004,
-      "bend": 4.2,
+      "mu": 0.00015,
+      "bend": 2.45,
       "focus": 0.974,
       "times": [
         0,
+        0.058,
+        0.151,
+        0.21153846153846154,
+        0.25,
+        0.315,
+        0.413,
         0.5,
+        0.591,
+        0.677,
+        0.75,
+        0.811,
+        0.8653846153846154,
+        0.955,
+        1
+      ],
+      "time_controls": [
+        0,
+        0.0625,
+        0.125,
+        0.1875,
+        0.25,
+        0.3125,
+        0.375,
+        0.4375,
+        0.5,
+        0.5625,
+        0.625,
+        0.6875,
+        0.75,
+        0.8125,
+        0.875,
+        0.9375,
         1
       ]
     }
   ],
-  "continuation": "Continue the actual 100-step three-surface equation. Remove physical horizontal-axis reflections at the intermediate waist by all eight sine harmonics plus one free first cosine amplitude. Keep endpoint chord and image marking. Replace the common constant Gaussian waist determinant by a negative trigonometric exponential through ten angular waves in material coordinates. Include all its physical derivatives before comparing the entire disk.",
+  "continuation": "Release independent Cartesian maps and waist harmonics at nine then seventeen true physical clocks. Keep one time-zero surface, shared pole determinant and an angular Gaussian waist field common to all maps. Eliminate each separate noninitial physical block by a positive-definite solve and include its response exactly in the initial equation. Restore the old five control family exactly, add intermediate controls by cubic inclusion, and compare training and interstitial times by the complete directional prices.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -140,9 +193,9 @@
     0.0103,
     0.0361,
     3.118,
-    2.954765,
-    3.063096,
-    0.30408
+    2.585828534889032,
+    3.017611,
+    2.69005
   ],
   "ys": [
     0.069749,
@@ -173,9 +226,12 @@
     0.082601,
     0.0853,
     0.0887,
-    0.130018,
-    0.186189,
-    0.101736
+    0.0026,
+    0.004,
+    0.0045,
+    0.126778,
+    0.200661,
+    0.960256
   ],
   "outer": 1.4875,
   "speed_knots": [
@@ -198,10 +254,10 @@
   ],
   "sources": [
     {
-      "id": 16552596238,
-      "zip": "55253ce17df34d5801b4921f9c9c6e67c3726eda816f1280792fbf0918c70ce4",
       "input": "annulus/star-1.npz",
-      "sha": "cb4cb4ba32234fdfe5f1d021db31927a38550bf4b0c86c55afc86ee1a07d5a40"
+      "id": 16554391663,
+      "zip": "bd0c25c31b8a14a1d7aeb90a28033a3478ce25b18057c1b2cb53b09d0fd6b21e",
+      "sha": "ecad0d4dcdabd024a54e1860ee3631d25b9e46885a55975cd25b2e5405edf976"
     }
   ],
   "gap": 0.8988,
@@ -248,34 +304,30 @@
   "chunk": 380,
   "checks": [
     {
-      "angles": 145,
-      "shift": 0.377,
+      "angles": 143,
+      "shift": 0.413,
       "off": [
         0.023,
-        0.167,
-        0.314,
-        0.476,
-        0.547,
-        0.708,
-        0.811,
-        0.962
+        0.217,
+        0.43,
+        0.632,
+        0.915
       ],
-      "clocks": 3
+      "clocks": 9
     },
     {
-      "angles": 183,
-      "shift": 0.713,
+      "angles": 173,
+      "shift": 0.914,
       "off": [
-        0.04,
-        0.217,
-        0.328,
-        0.417,
-        0.552,
-        0.674,
-        0.811,
-        0.977
+        0.037,
+        0.162,
+        0.281,
+        0.43,
+        0.691,
+        0.852,
+        0.968
       ],
-      "clocks": 25
+      "clocks": 49
     }
   ],
   "tolerance": 2e-8,
@@ -284,7 +336,18 @@
     [
       0,
       1
+    ],
+    [
+      0.21153846153846154,
+      1
     ]
+  ],
+  "lifted": [
+    1,
+    2,
+    3,
+    4,
+    5
   ],
   "waist_degree": 5
 }
