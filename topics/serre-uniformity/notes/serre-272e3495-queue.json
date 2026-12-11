@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-exact-additive-descent-throughout-the-noncyclic-higher-tower",
+  "summary": "在第二层非循环的三种横跳上，求得任意 m≥3 的全部加法有限方向。逐个 p 进位去掉末轴差分，精确阈值及两个临界行的矩支撑由 m−2 模六决定。每个兄弟重数的有限维数为 n(pa−a−k−1)+|I|+|S|。同一公式在所有 p 上方同时成立，并保留前层 Weil–Châtelet 限制。",
+  "gap": "已得全部加法方向的局部核，仍需区分实际有理点与相对 Sha，还应处理乘法 Kummer 层的全高度。",
+  "more": "在同一坐标比较乘法对数导数与加法递推，特别检查 p 次导数的额外项。",
+  "msg": "determine the exact additive finite space at every height over a noncyclic second projective level"
+ }
+]
