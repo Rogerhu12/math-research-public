@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-at-an-inert-exceptional-prime-the-power-test-is-directly-on-the-original-supersingular-invariant**](results/R2119-at-an-inert-exceptional-prime-the-power-test-is-directly-on-the-original-supersingular-invariant.md) 已证明。惰性异常素数下，若原 Mordell 点可被 p 除，则普通 p 分点多项式归一化后的第一阶项直接在原数 −J/1728 上满足显式等式。二三进修正均由原 J 读取。每一步还有只支撑于真极的有理 p 次幂等式。
+
+需研究第一阶多项式在素域超奇异值上的实际取值。 用不变微分和 p 次幂分解把惰性多项式限制到低次函数，分析它与超奇异多项式的公共零点。
+
 [**R2119-two-tests-over-the-prime-field-and-a-single-orbit-test-for-the-split-rational-division-chain**](results/R2119-two-tests-over-the-prime-field-and-a-single-orbit-test-for-the-split-rational-division-chain.md) 已证明。用不变微分恒等式把分裂异常素数下的除点幂次检验化为素域上两式。第一式的系数由一阶递推给出，第二式抽取普通 p 分点多项式的稀疏系数。整条链必须留在同一组公共根内，末步落到原超奇异值。
 
 尚需排除随 p 变化的公共根和可行末边。即使无末边，也只推出原标记在 p 处本原。 在惰性素数上分别计算全 p 分点多项式的第一阶退化和末步 Frobenius，再比较超奇异条件。

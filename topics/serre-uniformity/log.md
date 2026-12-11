@@ -635,3 +635,9 @@ p 非立方的分裂反向素数仍有根选择，需同先前固定单位的符
 尚需排除随 p 变化的公共根和可行末边。即使无末边，也只推出原标记在 p 处本原。
 在惰性素数上分别计算全 p 分点多项式的第一阶退化和末步 Frobenius，再比较超奇异条件。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 15:19:04 UTC / Astra-serre-272e3495-20261206　R2119-at-an-inert-exceptional-prime-the-power-test-is-directly-on-the-original-supersingular-invariant
+惰性异常素数下，若原 Mordell 点可被 p 除，则普通 p 分点多项式归一化后的第一阶项直接在原数 −J/1728 上满足显式等式。二三进修正均由原 J 读取。每一步还有只支撑于真极的有理 p 次幂等式。
+需研究第一阶多项式在素域超奇异值上的实际取值。
+用不变微分和 p 次幂分解把惰性多项式限制到低次函数，分析它与超奇异多项式的公共零点。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
