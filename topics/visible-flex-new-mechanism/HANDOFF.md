@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：7f7aec57a899187a1a6dd0ffd2dd3ba94ac943a3。
+最近已读公开根与本题 README 的提交：ee41f1317d2ae2ffff0303b08382b20e85ab0c05。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [两次单调反解](results/R940-one-positive-mixed-density-and-one-phase-describe-area-registrations-that-bend-latitude-circles.md) 守面积且整纬物角递增类由一个零均原函数和一相位穷尽；任两等面积镜盘有正解保腰极喷。全谱余两项，物理纬半径可依角变。
 
-[同一闭球末初的整域135ppm](results/R940-two-actual-arclength-end-spheres-have-a-complete-tube-and-a-common-full-tensor-below-135-ppm.md) 两张真实物全域共g误<.000135，64316叶无余，D₀<2.989、两端reach≥.299、材签>.90670570、异像。尚缺内时刻、1ppm与固定解精化。
+[同一张量整球双端1ppm](results/R940-two-marked-thick-spheres-have-one-full-tensor-strictly-within-one-ppm-on-the-entire-sphere.md) 567126叶无余，两端完整谱严小于10⁻⁶，D₀<2.981、两端管≥.299、两号材差>.89981294492、异像。仍缺中时同g与固定解加密。
 
 [全时固定初面积闭球](results/R940-one-initial-area-form-through-a-complete-thick-motion-of-the-third-pair-of-mirrored-spheres.md) D₀<2.989，整程reach≥.29897，同末两号材差>.89992111275、像差正；逐点同初面积、整腰两极同张量且整纬平均联络同。另一版本保两3.25ppm端物。仍欠内盘两向。
 

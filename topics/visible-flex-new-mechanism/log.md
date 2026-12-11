@@ -560,3 +560,5 @@
 - 2026-12-11 21:43:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全时固定初面积闭球](results/R940-one-initial-area-form-through-a-complete-thick-motion-of-the-third-pair-of-mirrored-spheres.md) D₀<2.989，整程reach≥.29897，同末两号材差>.89992111275、像差正；逐点同初面积、整腰两极同张量且整纬平均联络同。另一版本保两3.25ppm端物。仍欠内盘两向。
 
 - 2026-12-11 21:42:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[增频实端](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#enlarging-both-angular-parities-after-the-first-tail-solve) 保腰极19440位置元5840步，独网双端.72440/.73293ppm。另验整盘.81ppm、整时法管和全时内盘。
+
+- 2026-12-11 21:50:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 [同一张量整球双端1ppm](results/R940-two-marked-thick-spheres-have-one-full-tensor-strictly-within-one-ppm-on-the-entire-sphere.md) 567126叶无余，两端完整谱严小于10⁻⁶，D₀<2.981、两端管≥.299、两号材差>.89981294492、异像。仍缺中时同g与固定解加密。
