@@ -97,3 +97,5 @@
 - [R1833](results/R1833-a-fixed-high-saddle-input-with-complete-latitude-stages-and-direct-normal-ball-tests.md) completes the carried 45 and 65 iterations on the fixed R1879 height-6.05 input, with complete material Gram rows, actual hard-port jets, initial diameter and direct full-body normal-ball tests. The two nine-phase fine validations retain the hard registration but fail in the free shoulders.
 
 - [R1840](results/R1840-the-full-endpoint-tubes-of-both-fitted-gaussian-spheres.md) Both physical endpoints of each fitted Gaussian word have reach at least .333, exceeding one tenth of their original diameter. Together with R1832 their image and material discrepancies are strict.
+
+- [R1866](results/R1866-an-area-obstruction-for-single-quintic-shoulders-with-oblique-incidence.md) proves area above 491 for two single quintic shoulders with normal arrival, arbitrary disk clocks, 9.8 to 10.2 meridian lengths and width corrections through .035. The required initial tube forces area below 449, excluding even 1 ppm for this entire class.
