@@ -1,0 +1,131 @@
+{
+  "run": 48731705928,
+  "source": {
+    "revision": "11b605e3326d9671157f6c3c80344670e886aeca",
+    "workflow": ".github/workflows/larger-6b811939-star-shoulder-curvature-measure-and-whitney-jets.yml",
+    "files": [
+      {
+        "name": "four_turn_rim.py",
+        "terminator": "TRUE_RIM",
+        "bytes": 2520,
+        "sha256": "1406a439fe03a88d046dd79c4d59cd60734abf3f68ff3dc04a95cb10b7b1cd25"
+      },
+      {
+        "name": "star_port_geometry.py",
+        "terminator": "TRUE_GEOMETRY",
+        "bytes": 7551,
+        "sha256": "7f1926a1b662f3c2bbf05526a77fd260b4298fcc9589894d8206c789d47951f2"
+      },
+      {
+        "name": "capsule_word.py",
+        "terminator": "CAPSULE_WORD",
+        "bytes": 9848,
+        "sha256": "388453ea72c42f0aa33f7a1f179054ef446cde8b7b88242e73d267cac9bdeabe"
+      },
+      {
+        "name": "harmonic_quad.py",
+        "terminator": "HARMONIC_QUAD_WORD",
+        "bytes": 12349,
+        "sha256": "9b8ac08125d7a1a0867fbb1b382a1d534cef32b67aff5d18b498711c8a87a581"
+      },
+      {
+        "name": "whitney_quad.py",
+        "terminator": "WHITNEY_WORD",
+        "bytes": 11186,
+        "sha256": "a8b73f89243b1fefb7e4d30c6c5cf23d24537f524e04243bf714b316f941b271"
+      }
+    ]
+  },
+  "parameters": {
+    "grid": [
+      [
+        "16x19",
+        5,
+        5,
+        40
+      ],
+      [
+        "23x29",
+        7,
+        8,
+        55
+      ]
+    ],
+    "audit": [
+      [
+        "31x37",
+        9,
+        10
+      ],
+      [
+        "45x57",
+        13,
+        16
+      ]
+    ],
+    "micro_steps": [
+      0.000003,
+      0.000001
+    ],
+    "command": "WHITNEY_QUAD=<word> python -u whitney_quad.py",
+    "numeric": "Python 3.12, NumPy 2.2.6, SciPy 1.15.3, JAX 0.4.38 CPU x64"
+  },
+  "words": [
+    {
+      "job": 149802342499,
+      "word": "tube",
+      "files": {
+        "whitney_quad.json": {
+          "bytes": 15369,
+          "sha256": "e3e6cb8797a31cef95803c27c7902daf1b55deeafa8f8459625c26c2b2d60220"
+        },
+        "whitney_quad.npz": {
+          "bytes": 12090,
+          "sha256": "70f82d61fa280b740d95457b06120e73bfc2b9574df8a18eadd056bd26cd6909"
+        }
+      }
+    },
+    {
+      "job": 149802342843,
+      "word": "broad",
+      "files": {
+        "whitney_quad.json": {
+          "bytes": 13208,
+          "sha256": "c76f5543f206ba128aefaf42a111b37a33cca6b7b21f762e27d95a61c651fb9d"
+        },
+        "whitney_quad.npz": {
+          "bytes": 7177,
+          "sha256": "f8d29149a739b8f5f54778641c20333012a7bea1879bd7aa48501aec65629674"
+        }
+      }
+    },
+    {
+      "job": 149802342885,
+      "word": "narrow",
+      "files": {
+        "whitney_quad.json": {
+          "bytes": 13152,
+          "sha256": "2aac83c8fff72bed94d07d8ee5c7396a9048c6d135cae125a0f8c988e3a20ce5"
+        },
+        "whitney_quad.npz": {
+          "bytes": 7168,
+          "sha256": "fbd5df486e56c828f399191e42d420b38f2470319fed4893b2faa6ea4a341a86"
+        }
+      }
+    },
+    {
+      "job": 149802342987,
+      "word": "curvature",
+      "files": {
+        "whitney_quad.json": {
+          "bytes": 11617,
+          "sha256": "13865662649618acce7842bfa54b745fdc3d7a307250cdc917efa474c1237f44"
+        },
+        "whitney_quad.npz": {
+          "bytes": 12097,
+          "sha256": "296f149ce67eaedfaa4ff79a364b7a0d796f46fc0e8291c3da7a3e1e20c13565"
+        }
+      }
+    }
+  ]
+}

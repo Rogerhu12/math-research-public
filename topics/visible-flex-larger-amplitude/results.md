@@ -340,3 +340,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1820](results/R1820-a-closed-motion-of-the-fixed-balanced-pair-with-three-quantitative-isometric-patches.md) The fixed balanced unequal-volume endpoints have a closed embedded angular-metric motion with three exact-metric patches and quantitative two-sided surface-normal balls on their union.
 
 - [R1859](results/R1859-curvature-error-controls-the-actual-shoulder-return-and-two-cartesian-gram-rows.md) proves automatic exact return to both genuine poses, two world Gram bounds for nonzero radial curvature error, and a two-jet collar correction with explicit first-form control.
+
+- [R1847](results/R1847-tangential-smoothing-of-the-true-moving-rim-jets-and-a-curvature-measure-test.md) bounds transverse extension from the actual rim jets and records all four signed curvature and conformal-moment fits. The complete inverse-chart and curvature audits failed.
