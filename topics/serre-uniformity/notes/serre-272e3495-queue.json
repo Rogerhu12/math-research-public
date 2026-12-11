@@ -1,0 +1,58 @@
+[
+ {
+  "slug": "R2119-a-primitive-original-generator-the-residual-cm-ratio-and-finite-sha-over-the-ramified-coefficient-ring",
+  "summary": "复三次域仅一个二进位且 p 不分歧时，若实际原单位检测非零且同商有非挠标准 CM 点，则原点生成整个局部化标准格，每条 CM 迹相对原点的比例模 π 正是单位指数比。普通类群的加法特征嵌入有限标准 Sha 的 π 核。p 除类数时所有整 CM 迹必在 π 倍格，均无非 Wieferich 限制。",
+  "gap": "一阶单位比尚不能限定特征零的完整比例，且类数含 p 时允许所有 CM 迹被 π 整除。",
+  "more": "在实际 Kummer 商上求更高的整除障碍，同时比较原点和 CM 轨道的二进方向。",
+  "msg": "work at the coefficient uniformizer for the original generator CM ratio and finite Sha injection"
+ },
+ {
+  "slug": "R2119-a-compulsory-split-prime-on-the-direct-support-from-the-central-character-of-the-other-third",
+  "summary": "整 B2 奇纯三次单位线、3 恰除 p+1 时，另一条实际三分之一点的 Kummer 特征仅能在正向分裂支撑分歧，二和 p 处为零。3 整除 c 时在三处的 Frobenius 值为 −a_p−m，若非零则正向分裂支撑上 3 的三次剩余向量不在 2 和 p 的张成内。",
+  "gap": "该必要条件允许较大的正向支撑且有特征值为零的例外，需要以反向支撑进一步约束同一特征。",
+  "more": "用固定六次域中 p 的范数生成元求全部惰性反向素数的字符值，并检验联合线性条件。",
+  "msg": "force a split direct prime by computing the other third at the two CM centers"
+ },
+ {
+  "slug": "R2119-the-last-two-critical-powers-for-the-third-additive-sphere",
+  "summary": "非循环第二层上第三球的最后临界层完全确定。写 d=n−j，Δ=T^p，则 ΔT^(d−2) 全有限，前一商的充要条件是第 1 至 j+1 号矩为零。中、大横跳时全部有限维数恰为 n(p²−p−d+2)+1。小跳更早的项只允许窄的傅里叶频带。",
+  "gap": "小跳必须追踪临界商以下的项，单靠首个微分和主项矩不能决定所有低次幂。",
+  "more": "用商积坐标与 CM 提升比较，计算小跳中不变导数的下一项及全部实际有限方向。",
+  "msg": "compute the critical powers on the third additive sphere and the full kernel at the two larger jumps"
+ },
+ {
+  "slug": "R2119-exact-third-sphere-additive-descent-at-the-small-transverse-jump",
+  "summary": "第三球小横跳 j=n/3−1 时再有一层有限方向。取兼容的二层 Teichmüller 标记，模全有限的 ΔT^(d−2) 空间，只余 d−4 与 d−3 两行，维数分别 n/3−3 与 n/3。用不变导数的一次 Hasse 修正排除更低各行。",
+  "gap": "全部第三球局部维数已定，仍须辨认进入相对 Sha 的方向，并在任意高度控制同样的有限方向。",
+  "more": "按 p 进位追踪末轴逐层下压时的精确不变导数，检查可否统一计算高层全部阈值。",
+  "msg": "determine the full third-sphere additive descent at the small transverse jump"
+ },
+ {
+  "slug": "R2119-one-linear-system-on-the-direct-support-with-sextic-residues-for-all-inert-opposite-primes",
+  "summary": "整 B2 奇纯三次单位线在 3 恰除 p+1 时，固定 Q(∛2) 内取范数 p 的生成元，求出所有惰性反向素数及 p 为立方的分裂反向素数上另一条实际三分之一点的特征值。它们和全部正向素数的局部条件、二三及 p 的值必须由同一有限域线性系统实现。",
+  "gap": "p 非立方的分裂反向素数仍有根选择，需同先前固定单位的符号乘积配合。",
+  "more": "用同一个有序三分点确定剩余的根，并研究这些方程的共同解。",
+  "msg": "impose a single direct support character system with fixed sextic residues at the inert opposite primes"
+ },
+ {
+  "slug": "R2119-transcendence-of-the-two-cubic-logarithm-directions-at-every-coefficient-embedding",
+  "summary": "分裂 Steinberg 新形式商任意一组在系数域上线性无关的代数点，在每个有限位同一系数嵌入上的对数值均在代数数上线性无关。任一非挠三次标准点仅有一个二进位时，两坐标之比在每个嵌入超越。允许 p 在三次域分歧和内扭。",
+  "gap": "方向超越不能排除两条超越方向相等，也不排除整格约化后两坐标全零。",
+  "more": "将分歧和惰性三次情形的实际 CM 对数首项分别写成有限计算，把每个嵌入的方向同原点比较。",
+  "msg": "prove transcendence of the cubic logarithm direction at every coefficient embedding"
+ },
+ {
+  "slug": "R2119-independent-full-congruence-images-on-every-finite-list-of-fundamental-levels",
+  "summary": "固定 p，任意有限多个不同的基本分裂辅助层同时看，在共同模 π 表示和圆分行列式之外，所有高阶矩阵完全独立。每个 r 处惯性在联合像中正规生成该层整个 SL₂ 第一同余核，每升一级 π 贡献 p³。即使系数位分歧亦然。",
+  "gap": "这些是固定辅助层上的联合 Galois 像，尚需同时控制原点的有理除点域和实际 Kummer 像。",
+  "more": "把完全独立的同余核作用在同一原点的除点塔上，检查平移群能否也同时取满。",
+  "msg": "isolate the entire first congruence kernel of each fundamental representation by its own inertia"
+ },
+ {
+  "slug": "R2119-full-joint-translations-for-the-actual-line-divisors-over-all-fundamental-coefficient-torsion",
+  "summary": "对任意有限多个满射辅助线层及不同类型的二挠原点和 CM 检测，加入各层全部系数挠点后，实际 Kummer 平移仍同时取满各自的二秩系数格。每层取 d_r 个独立值，模 π_r 的 a_r 次幂之联合相对次数为 p 的 2Σa_r d_r 次幂。",
+  "gap": "平移满像给出全部位数上的独立性，仍允许每个固定原点具有这些塔。需从实际约化施加反方向约束。",
+  "more": "在同一有理素数上用原点的约化和 Frobenius 共轭关系限制这些看似自由的位移。",
+  "msg": "prove full joint Kummer translations for the detected line divisors after adjoining all coefficient torsion"
+ }
+]
