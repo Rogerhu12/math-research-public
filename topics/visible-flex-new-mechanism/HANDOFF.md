@@ -30,11 +30,11 @@
 
 ## B global　完整闭球的材料与补面
 
-[第276站起的42段双积分真闭球](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-exact-two-integral-continuation-has-a-complete-normal-tube-at-the-actual-required-radius)：同一闭族D₀<8.07614，全时精确保面积、总均曲率，reach≥.80762、双号材幅>2.42380>.30011D₀、去标>.1536。[任意重标误>.0037](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#every-unmarked-registration-of-the-complete-two-integral-sphere-has-error-greater-than-00037)，保原两标误>.0820180；仿射s,d旧物另>.08290313。[32步改形球](results/R940-the-material-isotopy-and-the-two-signed-displacements-persist-after-a-true-change-of-the-two-integral-sphere.md)全材同伦Jac分子>.16637、严双号>2.42862135/3.08660930、像差>.27071。余胞中真焦<.802517，未过管；独网对数谱.86840。需绕开旧42步两端造新全时共同g。
+[双端和内时同时改形的十二步闭球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md)绕开原两端对。初径样本7.52086，17钟全对数谱1.90453→.75417，独立两号2.25969/2.99610，尚缺全时管与同g。
 
-[原六次球和595段另一实物](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md)：192步三积分球全时reach≥.815286、双宏>2.46644，保原两标的共同误>.30740016；两端标与末像同时改≤.10569946仍排1ppm。595段双积分球独立全管≥.82483、D₀<8.245363、双签>2.47652/3.31783、像差>.14930。
+[第276站的双积分闭族](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md)全时reach≥.80762、D₀<8.07614、双号>2.42380、去标>.1536；真两端任意注册共同误>.0037。另192步三积分球全管≥.815286、双宏>2.46644；595段另一双积分球全管≥.82483、双签>2.47652/3.31783。[另行32步实体](results/R940-the-material-isotopy-and-the-two-signed-displacements-persist-after-a-true-change-of-the-two-integral-sphere.md)严双签>2.42862135/3.08660930、像差>.27071，真焦<.802517已失原管。
 
-[双矩卷盘及真实补面](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md)、[四标分歧覆周期](results/R940-four-marked-values-on-a-closed-sphere-produce-an-unregistered-torus-period-bound-for-every-common-metric.md)、[整盘旋度原函数与材料图](results/R940-an-integrated-angular-curl-and-the-potential-norm-control-the-complete-registered-metric-without-differentiating-the-norm-error.md)；[较早路线完整记录](https://github.com/Rogerhu12/math-research-public/blob/2d819c063b4498160943b6440833d4279f605669/topics/visible-flex-new-mechanism/HANDOFF.md)。
+[双矩卷盘](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md)、[四标分歧盖](results/R940-four-marked-values-on-a-closed-sphere-produce-an-unregistered-torus-period-bound-for-every-common-metric.md)、[整盘旋度注册](results/R940-an-integrated-angular-curl-and-the-potential-norm-control-the-complete-registered-metric-without-differentiating-the-norm-error.md)、[完整前段记录](https://github.com/Rogerhu12/math-research-public/blob/1ea563f5225ae1f15734d98e551d133c465aaff2/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
 ## C exact jet extension
 
