@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-positive-signs-and-genuine-mordell-weil-growth-in-every-deep-auxiliary-neighbor-layer**（已证明）：[完整证明](results/R2119-positive-signs-and-genuine-mordell-weil-growth-in-every-deep-auxiliary-neighbor-layer.md)。同一原曲线的深层 d 邻点表示对所有正交角均给正号。满像 d 且 d^b<q−1、有真极 q 时，每层 Gross 实际新秩至少 2h 乘新增方向数，含 PSL 交域。
+
+深层高维正号还没有排除实际 Mordell–Weil 增长。 比较无真极点的邻域映射与多层解析秩。
+
 **R2119-the-single-discriminant-gross-factor-and-the-actual-auxiliary-steinberg-representation**（已证明）：[完整证明](results/R2119-the-single-discriminant-gross-factor-and-the-actual-auxiliary-steinberg-representation.md)。p≡3 mod4 单判别式 Gross 因子，任意正交角张量实际 d 邻点的增广表示后根号只乘 (−1/d) 的维数次方。满 d 且有大真极时取得真实新秩及单角 Fourier 限制。
 
 同一辅助素的多层增长及无真极的统一控制尚需新的估计。 沿 d 的幂次邻域分离新表示并下推秩增长。

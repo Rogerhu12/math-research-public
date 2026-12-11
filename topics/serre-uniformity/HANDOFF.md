@@ -6,6 +6,8 @@
 
 ## 近期已证明
 
+- **R2119-positive-signs-and-genuine-mordell-weil-growth-in-every-deep-auxiliary-neighbor-layer**（已证明）：[完整证明](results/R2119-positive-signs-and-genuine-mordell-weil-growth-in-every-deep-auxiliary-neighbor-layer.md)。同一原曲线的深层 d 邻点表示对所有正交角均给正号。满像 d 且 d^b<q−1、有真极 q 时，每层 Gross 实际新秩至少 2h 乘新增方向数，含 PSL 交域。
+
 - **R2119-the-single-discriminant-gross-factor-and-the-actual-auxiliary-steinberg-representation**（已证明）：[完整证明](results/R2119-the-single-discriminant-gross-factor-and-the-actual-auxiliary-steinberg-representation.md)。p≡3 mod4 单判别式 Gross 因子，任意正交角张量实际 d 邻点的增广表示后根号只乘 (−1/d) 的维数次方。满 d 且有大真极时取得真实新秩及单角 Fourier 限制。
 
 - **R2119-four-actual-fixed-fields-for-either-full-auxiliary-quartic-type**（已证明）：[完整证明](results/R2119-four-actual-fixed-fields-for-either-full-auxiliary-quartic-type.md)。两类满像辅助四次型均为同一标记四个实际固定域的置换表示之有符号和，每项系数绝对值一。得到秩、Selmer 与局部因子的四域比较。
@@ -20,12 +22,10 @@
 
 - **R2119-the-binary-sign-forces-an-exact-level-four-times-p-squared-zero-at-every-original-point**（已证明）：[完整证明](results/R2119-the-binary-sign-forces-an-exact-level-four-times-p-squared-zero-at-every-original-point.md)。p≥53 时二标号 δ 在精确层 4p² 上有实际正秩和扭中心零。p>5500 可取正则主系列，根号等于 δ 的奇偶性乘以 2 处分歧校正，不限 δ 在 p 处分歧。
 
-- **R2119-every-large-split-parameter-at-every-original-rotation-with-exact-reflection-and-cubic-choices**（已证明）：[完整证明](results/R2119-every-large-split-parameter-at-every-original-rotation-with-exact-reflection-and-cubic-choices.md)。分裂 Borel 与非分裂 Cartan 唯一分解，把左右整数筛分开。除有界小阶对，逐个指定主系列参数、原旋转、三标方向和可选二标均有非挠点。正规化子号仅须满足反射匹配。包括精确 9p 或 36p 的 Steinberg 支。
-
 ## 当前缺口和工作文件
 
-同一辅助素的多层增长及无真极的统一控制尚需新的估计。
+深层高维正号还没有排除实际 Mordell–Weil 增长。
 
-沿 d 的幂次邻域分离新表示并下推秩增长。
+比较无真极点的邻域映射与多层解析秩。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端仍离线，限流解除后使用远端稀疏检出恢复推送。
