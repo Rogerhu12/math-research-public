@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：917cfc09c8892048315bba9188ca9ac7ba0f6bf9
+最近读过的提交：3cb90908fbb629e56bcb8c2ac94398fe2771e224
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,3 +31,7 @@
 ### R2186：Generating the second jet lattice by small prime rotations with subexponential loss
 
 只用 $\ell\le(\log N)^A$ 的分裂素方向，$A>5$，第一格的整旋转差像之和已含第二格的 $b_N$ 倍，$\log b_N\ll N/(\log N)^{A-5-\epsilon}$。用小素因子及二维大筛同时控制所有外素数、驯缺口及主单位。原向量在该商的阶的对数除以 $N$ 有极限，恰为保留的有限通常主部的显式正权和。[完整证明](results/R2186-generating-the-second-jet-lattice-by-small-prime-rotations-with-subexponential-loss.md)。
+
+### R2187：One tame-independent period for the entire inert Gram matrix by moving an elliptic pole between the two slots
+
+总阶 $e=p+1$ 的互补有极测试给关于极阶连续的有符号导数。用总阶 $2e$ 的共同测试搬移 $w^e$ 后，正规化导数以 $e$ 为周期，稠密性迫使恒定。由零权计算出显式原周期 $\gamma_p=-\delta p/(e\log_p\xi)$，所有非平凡矩和原质量均用此单位。无互撞的惯性素数可在任意各自精度共用一个特征零 Gram 矩阵。[完整证明](results/R2187-one-tame-independent-period-for-the-entire-inert-gram-matrix-by-moving-an-elliptic-pole-between-the-two-slots.md)。

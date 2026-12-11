@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2187（One tame-independent period for the entire inert Gram matrix by moving an elliptic pole between the two slots）**。总阶 $e=p+1$ 的互补有极测试给关于极阶连续的有符号导数。用总阶 $2e$ 的共同测试搬移 $w^e$ 后，正规化导数以 $e$ 为周期，稠密性迫使恒定。由零权计算出显式原周期 $\gamma_p=-\delta p/(e\log_p\xi)$，所有非平凡矩和原质量均用此单位。无互撞的惯性素数可在任意各自精度共用一个特征零 Gram 矩阵。[完整证明](results/R2187-one-tame-independent-period-for-the-entire-inert-gram-matrix-by-moving-an-elliptic-pole-between-the-two-slots.md)。
+
 - **R2186（Generating the second jet lattice by small prime rotations with subexponential loss）**。只用 $\ell\le(\log N)^A$ 的分裂素方向，$A>5$，第一格的整旋转差像之和已含第二格的 $b_N$ 倍，$\log b_N\ll N/(\log N)^{A-5-\epsilon}$。用小素因子及二维大筛同时控制所有外素数、驯缺口及主单位。原向量在该商的阶的对数除以 $N$ 有极限，恰为保留的有限通常主部的显式正权和。[完整证明](results/R2186-generating-the-second-jet-lattice-by-small-prime-rotations-with-subexponential-loss.md)。
 
 - **R2185（Full local logarithms on each capitulating trace lattice and one tame prime detecting them integrally）**。真 trace 点的 $p$ 对数在所有 primitive 阶数均非零。各轴完整整格的 $p$ 对数指标由原 Selmer 残余定位控制，非零时整阶同构，零时每阶至少贡献一个 $p$。无需任何研究 $p$ 的假设，一个预选的其他惰性素数可同时检测所有真实轴的完整模 $P_i$ 点格，并令两个旧 MW 生成元在共同最高精度均为零。[完整证明](results/R2185-full-local-logarithms-on-each-capitulating-trace-lattice-and-one-tame-prime-detecting-them-integrally.md)。
