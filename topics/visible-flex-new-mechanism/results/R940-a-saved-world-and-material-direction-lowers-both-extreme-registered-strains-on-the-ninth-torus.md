@@ -103,3 +103,17 @@ For a fixed proposed relative tolerance $0\le e<1$, the same concave area bound 
 $$\|C(c)\|_{\rm op}\le\sqrt{1+e},\qquad \sqrt{1-e}\,\|C(c)\|_{\rm op}\le j(c)$$
 are convex constraints in the integrable field coefficients. Indeed the exact area of $C(c)$ is the product of its two singular values, so the second inequality bounds the smaller singular value below by $\sqrt{1-e}$ whenever $j(c)>0$. For a planar simple shear the cross product is constant in the shear magnitude. The second test is then exact, including the quadratic increase omitted by the tangent lower Gram bound. The two tests in the numerical search retain the same $g_0$ and reprice the full nonlinear spectrum and geometric contacts on every proposed new shape.
 
+
+
+### How much of the marked energy a physical correction must reach
+
+Let $v$ maximize the old marked energy at knot $315$ relative to its initial value, and write $E_{\rm old}$ for that energy. Let $\eta$ be its old harmonic one-form and $J=C_{\rm old}\eta$ the corresponding divergence-free flux. Normalize $d\omega=(\eta^\top C_{\rm old}\eta/E_{\rm old})\,dq$ to total mass one. For any new metric at this knot, in any chosen identification preserving the marking, let $K(p)$ be the ratio of the larger to the smaller relative length stretch from old to new. Pairing the old flux with the new minimizing gradient gives
+$$
+\frac{E_{\rm old}}{E_{\rm new}}\le
+\frac{1}{E_{\rm old}}\int J^\top C_{\rm new}^{-1}J\,dq
+\le 1+\int(K(p)-1)\,d\omega(p).
+$$
+The first inequality is Cauchy–Schwarz after integration by parts. The second follows from the local order $C_{\rm new}^{-1}\preceq K(p)C_{\rm old}^{-1}$. Consequently any world corrected to one part per million relative to the fixed initial metric must satisfy
+$$\int(K-1)\,d\omega >
+1.10753725027710\sqrt{\frac{999999}{1000001}}-1>0.10753614274040.$$
+For example, if $K=1$ off the support of a correction and $K\le2$ on that support, it must carry more than $10.75361\%$ of this original harmonic energy. A cap $K\le1.2$ raises the threshold to $53.76807\%$. These percentages measure harmonic energy, not coordinate area. The finite field comparison selects an explicit dyadic-rational class from the stored directed two-matrix enclosures and separately computes its own lower bound and its flux budget on the proposed new physical shapes.

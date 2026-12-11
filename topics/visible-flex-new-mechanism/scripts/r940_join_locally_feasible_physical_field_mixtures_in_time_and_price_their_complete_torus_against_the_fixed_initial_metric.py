@@ -67,6 +67,42 @@ def endpoint(ep,b,c,w,den=WD):
         valid=bool(min(mark)>arb(3)/10 and img>0))
 
 
+def marked_budget_from_original():
+    from directed_energy_pairs import ratio
+    from scipy.linalg import eigh
+    raw=json.loads((Path('previous')/'directed_marked_energies_of_the_second_accepted_one_thirty_second_world.json').read_text())
+    if raw['world']!=saved.WORLD or 315 not in raw['knots']:raise ArithmeticError('different marked-energy body')
+    metrics=[list(map(arb,row)) for row in raw['matrices']]
+    early,late=[metrics[raw['knots'].index(i)] for i in (0,315)]
+    def matrix(row):
+        a,b,c=[float(x.mid()) for x in row];return np.array([[a,b],[b,c]])
+    _,Z=eigh(matrix(late),matrix(early));v=np.rint(2**20*Z[:,-1]/np.linalg.norm(Z[:,-1])).astype(np.int64)
+    lo,hi=ratio(late,early,[int(x) for x in v])
+    if not lo>1:raise ArithmeticError('chosen marking did not witness the original gap')
+    k=((arb(1000001)/999999).sqrt()).upper()
+    return v/np.linalg.norm(v),dict(integer_class=v.tolist(),ratio=[str(lo),str(hi)],
+                required_excess_for_one_ppm=str((lo/k-1).lower()))
+
+
+def actual_marked_budget(T,V,grid,v,Hnew):
+    old=saved.Periods(T.reshape(*grid,2,3))
+    oldC=old.C.reshape(-1,2,2);alpha=old.D.reshape(-1,2,2)@v
+    flux=(oldC@alpha[...,None])[...,0]
+    site=np.sum(flux*alpha,axis=1);energy=float(np.mean(site))
+    G=T@T.swapaxes(-1,-2);L=np.linalg.inv(np.linalg.cholesky(G))
+    Z=L@V;ev=np.linalg.eigvalsh(Z@Z.swapaxes(-1,-2))
+    dil=np.sqrt(ev[:,1]/ev[:,0]);omega=site/site.sum()
+    area=np.linalg.norm(np.cross(V[:,0],V[:,1]),axis=1)
+    trace=np.einsum('ni,nij->nj',flux,V)
+    trial=float(np.mean(np.sum(trace*trace,axis=1)/area)/energy)
+    realized=energy/float(v@Hnew@v)
+    if realized>trial+1e-7 or trial>1+omega@(dil-1)+1e-7:
+        raise ArithmeticError('discrete Dirichlet/flux or dilation comparison')
+    return dict(weighted_excess=float(omega@(dil-1)),complementary_flux_ratio=trial,
+                actual_class_reduction=float(realized),harmonic_fraction_above_five_percent=float(omega[dil>=1.05].sum()),
+                largest_relative_dilation=float(dil.max()))
+
+
 def main():
     ctx.prec=183;o=Path('world');o.mkdir(exist_ok=True)
     clock,base,bank,oldsel,record,raw=read()
@@ -80,6 +116,7 @@ def main():
     init=model.state(0.);TT=model.jets(0.,q,init,1);L=np.linalg.inv(np.linalg.cholesky(TT@TT.swapaxes(-1,-2)))
     grid=[L@fields.basis(q)[:,1:3],fields.basis(qg),fields.basis(qh)[:,1:3]]
     H0=saved.Periods(model.jets(0.,qh,init,1).reshape(*ht,2,3)).H
+    cls,cert=marked_budget_from_original()
     nodes=np.unique(np.r_[clock,ts[::10],ts[[164,315]],np.array(record['peak_sites']).reshape(-1,3)[:,0],
                           (clock[:-1]+clock[1:])/2,0.,1.])
     weights=np.zeros((len(nodes),2),np.int64)
@@ -90,7 +127,7 @@ def main():
                   float(min(arb(v['lower']) for v in ep['signed'])-arb(3)/10))
     cap=.975*max(0.,allowance-norm(base[-1]))
     S=dict(base_world=saved.WORLD,previous_selection=oldsel,target=record['target'],
-           moving_end_bounds_on_parent=oldproof,selected=-1,finished=False,local=[])
+           moving_end_bounds_on_parent=oldproof,selected=-1,finished=False,local=[],fixed_class=cert,physical_budgets=[])
 
     def save():
         fit.report(o,OUT,S)
@@ -166,6 +203,7 @@ def main():
             if t in ht:
                 phi=saved.Periods((H+a*dH).reshape(*testH,2,3))
                 cost[k,7]=max(cost[k,7],float(fit.distances(phi.H[None],Hstar)[0]))
+                if t==ts[315]:S['physical_budgets'].append(actual_marked_budget(T,H+a*dH,testH,cls,phi.H))
         if (j+1)%40==0:
             S.update(compared_times=j+1,peaks=cost.tolist(),worst_sites=worst.tolist());save()
     eligible=[k for k in range(1,len(gains)) if max(cost[k,:2])<max(cost[0,:2])-1e-8 and max(cost[k,4:7])<1.
