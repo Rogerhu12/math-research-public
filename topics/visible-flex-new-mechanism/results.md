@@ -423,3 +423,4 @@
 - R940 已证明 [同一张量整球双端1ppm](results/R940-two-marked-thick-spheres-have-one-full-tensor-strictly-within-one-ppm-on-the-entire-sphere.md) 567126叶无余，两端完整谱严小于10⁻⁶，D₀<2.981、两端管≥.299、两号材差>.89981294492、异像。仍缺中时同g与固定解加密。
 
 - R940 已证明 [增频双端整域0.81ppm](results/R940-enlarged-cartesian-fields-give-a-whole-sphere-0-81-ppm-tensor-window-on-the-two-marked-ends.md) 671083叶无余，D₀<2.98、两端reach≥.299，双号材差>.89981294492且异像。尚缺同一g贯穿中时和冻结加密。
+- [36个逐时空间方向的真非共形步](<results/R940-bounded-rational-world-directions-lower-the-frozen-tensor-and-the-intrinsic-affinity-errors-on-the-physical-quarter-torus.md>) 将同一固定张量的两个谱误差、两标记模数跨度、无标记端亲和差同时降低，且两种材料运动下界均超过0.3个初径。
