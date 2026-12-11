@@ -159,8 +159,9 @@ def main():
         indices=sorted(set([0,len(candidate)//2,len(candidate)-1]),reverse=True) if len(candidate) else []
         directions=[candidate[index] for index in indices]
         if p[0]>.78*max(np.max(record['peak'][max(0,oldsel)]),1.e-6) and 1.e-5<p[0]<.999:
-            separate=cone.register_at_time(T,be,F,bg2,Th,bh2,ht,H0,r,g['fun'],[1.5,1.5],end,.993*p[0])
-            if len(separate):directions.extend([separate[-1],separate[0]])
+            for polar in (False,True):
+                separate=cone.register_at_time(T,be,F,bg2,Th,bh2,ht,H0,r,g['fun'],[1.5,1.5],end,.993*p[0],polar)
+                if len(separate):directions.extend([separate[-1],separate[0]])
         for row in directions:
             for a in (1.,.5,.25):
                 v=np.rint(WD*a*row[:2]).astype(np.int64)

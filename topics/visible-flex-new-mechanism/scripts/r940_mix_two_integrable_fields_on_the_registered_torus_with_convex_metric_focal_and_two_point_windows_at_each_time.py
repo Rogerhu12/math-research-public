@@ -149,47 +149,74 @@ class MarkedEnergyBound:
         return [lower,error]
 
 
+class PolarAreaWindow:
+    def __init__(self,T):
+        left,_,right=np.linalg.svd(T,full_matrices=False)
+        self.Q=right.swapaxes(-1,-2)@left.swapaxes(-1,-2)
+
+    def lower_cuts(self,U,E,level):
+        A=U@self.Q
+        v,Z=np.linalg.eigh(.5*(A+A.swapaxes(-1,-2)))
+        values=level-v[:,0];idx=np.argsort(values)[-12:]
+        x=Z[idx,:,0];q=self.Q[idx]@x[...,None]
+        grad=-np.einsum('ni,anij,nj->na',x,E[:,idx],q[:,:,0])
+        return [(r,values[j],None) for j,r in zip(idx,grad)]
+
+
 def area_spectrum_cuts(T,E,c,area,eps):
     U=trial(T,E,c)
     vals,V=np.linalg.eigh(U@U.swapaxes(-1,-2))
     v=V[:,:,1];z=np.einsum('ni,nij->nj',v,U)
     s=np.sqrt(np.maximum(0.,vals[:,1]))
     ds=np.einsum('ni,anij,nj->na',v,E,z)/np.maximum(1.e-14,s)[:,None]
-    mass,dm=area.value_grad(c)
     rows=[]
-    for value,grad in ((s-np.sqrt(1.+eps),ds),(np.sqrt(1.-eps)*s-mass,np.sqrt(1.-eps)*ds-dm)):
+    bounds=[(s-np.sqrt(1.+eps),ds)]
+    if isinstance(area,PolarAreaWindow):
+        rows.extend(area.lower_cuts(U,E,np.sqrt(1.-eps)))
+    else:
+        mass,dm=area.value_grad(c)
+        bounds.append((np.sqrt(1.-eps)*s-mass,np.sqrt(1.-eps)*ds-dm))
+    for value,grad in bounds:
         for i in np.argsort(value)[-12:]:
             rows.append((grad[i],value[i],None))
     return rows
 
 
-def register_at_time(T,E,F,W,Th,dTh,grid,H0,r,fun,max_changes,endpoint=None,finite_epsilon=None):
-    # Variables are two weights and a nonnegative slack for each of the two
-    # objectives. The complete harmonic-energy upper bounds are convex in the weights.
-    rows=[];rhs=[]
-    center=np.zeros(2);tested=[]
+def register_at_time(T,E,F,W,Th,dTh,grid,H0,r,fun,max_changes,endpoint=None,finite_epsilon=None,polar=False):
+    # All coefficients act on the whole surface. The optional terminal limit
+    # bounds the sum of per-field displacement weights times |coefficient|.
+    m=len(max_changes);center=np.zeros(m);tested=[]
     energy=MarkedEnergyBound(Th,dTh,grid,H0)
-    area=ConcaveArea(T,E) if finite_epsilon is not None else None
-    # Terminal displacement <= limit guarantees both motion signs and positive image motion.
+    area=(PolarAreaWindow(T) if polar else ConcaveArea(T,E)) if finite_epsilon is not None else None
+    rows=[];rhs=[]
+    for k in range(m):
+        for sign in (-1.,1.):
+            row=np.zeros(2*m+2);row[k]=sign;row[m+k]=-1.
+            rows.append(row);rhs.append(0.)
     if endpoint is not None:
         norms,limit=endpoint
-        for s in ((-1,-1),(-1,1),(1,-1),(1,1)):
-            rows.append([*(norms*np.asarray(s)),0.,0.]);rhs.append(limit)
-    for it in range(10):
+        row=np.zeros(2*m+2);row[m:2*m]=norms
+        rows.append(row);rhs.append(limit)
+    bounds=[(-x,x) for x in max_changes]+[(0.,x) for x in max_changes]+[(0.,2.),(0.,2.)]
+    cost=np.r_[np.zeros(m),np.full(m,1e-5),1.,.08]
+    if area is not None:
+        # The fixed spectral window already specifies both sides, leaving the
+        # marked harmonic bounds and the small size tie-breaker as the objective.
+        cost[-2]=0.;bounds[-2]=(0.,0.)
+    for _ in range(10):
         try:
             observed=(spectral_cuts(T,E,center) if area is None else area_spectrum_cuts(T,E,center,area,finite_epsilon))
             observed+=geometric_cuts(F,W,center,r,fun)+energy.rows(center)
         except (ArithmeticError,np.linalg.LinAlgError):
             break
-        for a,b,j in observed:
-            row=[*a,0.,0.]
-            if j is not None:row[2+j]=-1.
-            rows.append(row);rhs.append(a@center-b)
-        opt=linprog([0.,0.,1.,.08],A_ub=rows,b_ub=rhs,
-             bounds=[(-x,x) for x in max_changes]+[(0.,2.),(0.,2.)],method='highs')
+        for grad,value,obj in observed:
+            row=np.zeros(2*m+2);row[:m]=grad
+            if obj is not None:row[2*m+obj]=-1.
+            rows.append(row);rhs.append(grad@center-value)
+        opt=linprog(cost,A_ub=rows,b_ub=rhs,bounds=bounds,method='highs')
         if not opt.success:break
-        nextpt=opt.x[:2]
-        tested.append([*nextpt,opt.x[-2],opt.x[-1]])
-        if np.linalg.norm(nextpt-center)<1e-6:break
-        center=nextpt
-    return np.asarray(tested).reshape(-1,4)
+        controls=opt.x[:m]
+        tested.append([*controls,opt.x[-2],opt.x[-1]])
+        if np.linalg.norm(controls-center)<1e-6:break
+        center=controls
+    return np.asarray(tested).reshape(-1,m+2)
