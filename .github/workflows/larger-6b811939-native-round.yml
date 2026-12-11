@@ -1,0 +1,192 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-343]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-343
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="f2cd63e0a7f8e43268a48aaa05c151c83bbd2889"
+          root="a789bb81b2df14a80818ecee4a5ff814b0a42d0e"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=["08db345823fe6513021c974bde8cd2781b2f2784"]
+          research=[]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          local_data={}
+          for v in json.loads(r'''[{"num":1990,"message":"Resolve the two metric rows at simple normal zeros and develop the entire actual shoulder","entry":"[R1990](results/R1990-the-two-physical-metric-rows-and-the-branch-at-a-simple-normal-zero.md) 两行度量与角误差在子午法加速度单零点的严格分支选择。四个真帽向腰圈发展的径向行实测小于 5e−11，另两行和腰圈仍失败。","log":"Derived the two-root metric test through simple zeros of meridian normal acceleration. Ran backward position and frame development from the genuine polar rim on all four final R1978 inputs to separate radial accuracy from angular compatibility. Run 48776447142 accepted 42,38,38,48. The actual angular errors exceed .0069 even on the best return.","files":[{"path":"results/R1990-the-two-physical-metric-rows-and-the-branch-at-a-simple-normal-zero.md","body":"# R1990. Resolving the angular discrepancy by the two metric rows along the actual developed meridians\n\n**Exact reduction with a branch condition, and a numerical test on the four physical R1978 inputs.** We can remove the normal component of the three-component angular residual in an exact solve even at certain zeros of the normal acceleration. Small sampled metric errors alone do not justify this elimination in an approximate solve.\n\n## The two branches\n\nUse [R1982](R1982-signed-frame-and-position-return-through-the-positive-collar.md), now starting from the cap at $X=3.2$ and integrating towards $x=0$. Set $E=g_{xx}$, $v=\\sqrt{g_{qq}}$, $a=g_{xq}/v$, $h=\\sqrt{E-a^2}$, $s=\\sqrt E$. Use the complete oriented cap frame $(T,D,N)$ and its actual position as initial data. For any two scalar rates $l,m$ evolve\n$$\n T_x=\\omega D-lN,\\qquad D_x=-\\omega T-mN,\\qquad N_x=lT+mD,\\qquad\n H=P_x=aT+hD,\\quad\n \\omega=\\frac{E_q/2-a v_x}{hv}.\n$$\nThe expression for $\\omega$ follows by dotting $(vT)_x$ with $H$ in a true realization. Orthonormality and $|H|^2=E$ are preserved for arbitrary controls. Write $\\Delta=P_q-vT$, $r=H\\cdot P_q-av$ and $u=|P_q|^2-v^2$. In this paragraph take smooth data up to the cuts, with at least $C^1$ discrepancy and $C^1$ acceleration on the meridian. A shorter formula than the curvature primitive is available without supplying **any** angular shape row. Indeed\n$$\n H\\cdot\\Delta_x=E_q/2-a v_x-hv\\omega=0,\\qquad\n r_x=H_x\\cdot\\Delta .\n$$\nDecompose $\\Delta=\\alpha H/s+\\beta B+\\gamma N$ with $B=(hT-aD)/s$. Put $w=H_x\\cdot B$ and $k=H_x\\cdot N=-(al+hm)$. Then the exact equations are\n$$\n \\alpha=r/s,\\qquad\n \\beta=\\frac{s}{2hv}(u-|\\Delta|^2)-\\frac{a}{h}\\alpha,\\qquad\n k\\gamma=r_x-\\frac{E_x}{2E}r-w\\beta.\n$$\nFor $r=u=0$ and $w^2+k^2>0$ the only possibilities are zero and\n$$\n                  \\Delta_*=-\\frac{2vh}{s}\\frac{k(kB-wN)}{w^2+k^2}.\n$$\nThis follows from the line $w\\beta+k\\gamma=0$ and the circle $\\beta^2+\\gamma^2+2(vh/s)\\beta=0$.\n\nSuppose $k$ at the cap is nonzero and its interior zeros are finite and simple, on any fixed meridian. Then exact vanishing of the two metric rows forces $\\Delta=0$ along this entire meridian. At the initial point the true cap fixes the branch. Wherever $k\\ne0$ the two alternatives are disjoint. At a simple zero with $w\\ne0$, the derivative of $\\Delta_*$ has normal component $2vh k_x/(s w)\\ne0$, so a $C^1$ switch from the zero branch is impossible. If $w=0$ there, the one-sided limiting length of $\\Delta_*$ is $2vh|k_x|/(s\\sqrt{k_x^2+w_x^2})>0$, also preventing a switch. Continue through the finite list and use continuity at the waist. It suffices for the meridian hypothesis to hold on a dense set of angles. This argument imposes no sign restriction on the meridian acceleration across the whole shoulder. The hypothesis is not presumed of arbitrary controls. For instance the formula with $r_x$ shows why a uniform small residual estimate using just the two pointwise row values would require further work.\n\n## Test from the complete polar rim\n\nUse [R1978](R1978-the-real-cartesian-cap-joined-to-a-free-intermediate-waist.md), including its physical value of $d_0$, complete radial Cartesian cap archive and four actual final states. Evaluate the connection directly from the reference positions as $\\omega=D\\cdot P_{xq}/v$. To initialize, use the evaluated surface's own $T=P_q/|P_q|$, $N=(P_q\\times H)/|P_q\\times H|$, $D=N\\times T$, and\n$$\n l=-N\\cdot P_{xq}/|P_q|,\\qquad m=(-N\\cdot P_{xx}-(H\\cdot T)l)/(H\\cdot D).\n$$\nStart with $(x/X)$ times the true cap rates and project the difference into Chebyshev coefficients of degree at most $d$ vanishing at $X$. Use sine frequencies $1,\\ldots,M$ for $l$, cosines $0,\\ldots,M$ for $m$, imposing odd and even half-turn parity respectively at the waist. These are constraints on rates only.\n\nFor each material angle solve the linear integral collocation system of order $3n$ using the exact antiderivatives of the cardinal polynomials with lower limit $X$. Reuse its factorization for the three world components and all derivatives with respect to radial controls. Integrate $H$ to obtain the positions. In this first solve penalize $\\Delta/v$ itself, the frame mismatch under $(T,D,N)\\mapsto(-T,D,-N)$ at the waist with weight $b$, a smoothed excess of $\\sqrt{l^2+m^2}/s$ over $2.966$ with weight $.35$ and rate $100$, and the half-chord deviation from $1.332-.664t$ with weight $.08$. The rate excess only measures the candidate normal's radial derivative. It is not the curvature check.\n\nRun 48776447142 at 44ece357d2d1d0b362110999e357558eec97bf31. Use [the source expansion](../scripts/r1990/source.py) as in R1978, with SECTION zero through three in order. Each section loads the corresponding R1978 archive and checks the old accepted count. All new steps returned. At centered spacing $10^{-7}$ the two scaled directional checks of gradient and quadratic form were below $10^{-9}$.\n\n| Section | $t$ | $d,M$ | $n,n_q$ | $b$ | Accepted |\n|---|---|---|---|---|---|\n| 0 | 1/2 | 14,11 | 41,60 | .15 | 42 |\n| 1 | 1/8 | 15,12 | 43,64 | .15 | 38 |\n| 2 | 1/24 | 15,12 | 43,64 | .15 | 38 |\n| 3 | 1/2 | 21,16 | 54,80 | .55 | 48 |\n\nRedevelop each final field independently at $121$ by $192$. Differentiate the computed **positions** in both variables, without using the exact radial equation as a substitute. Normalize the mixed error by $sv$ and the diagonal errors by the corresponding reference entries. The last column uses the two principal curvatures of these positions.\n\n| Section | Radial | Mixed | Angular | Waist position parity error | Peak absolute curvature |\n|---|---|---|---|---|---|\n| 0 | $4.58\\,10^{-11}$ | .00114315 | .02319242 | .00142884 | 3.27354 |\n| 1 | $4.92\\,10^{-11}$ | .00067187 | .01726594 | .00417278 | 3.22226 |\n| 2 | $4.78\\,10^{-11}$ | .00016701 | .00697758 | .00198381 | 3.11865 |\n| 3 | $4.27\\,10^{-11}$ | .00074562 | .02106667 | .00090076 | 3.46954 |\n\nThe radial column is rounded up. The waist is centered by subtracting the mean. The corresponding second angular waist discrepancies were .12182, .06798, .04106 and .07261. The cap two-jet discrepancies stayed below $1.02\\,10^{-8}$ in this check. These fields fail the other two metric tests and the waist join. The exact implication above cannot promote any of them to a solution.\n\nUncommitted output archives with SHA256 in section order\n\n- 16518317181  43443cffd4701e64010a941b8c29e751620175bc247d3c1ccd5daaee181f3986\n- 16518002476  02cb41a5500bf782873e17a67a824eb1ad2aeb433cd113ed29343e63479747ea\n- 16518856929  6599e7e7d6488ad736f4baff7c6094787ca8d9361bbb3eb4c30b403fdf13461a\n- 16519860755  614540dbf9e1708cd6a90ea200f0cf9b4a0343fcc0d278d74b7502c7bb14392d\n"},{"path":"scripts/r1990/source.py","body":"\"\"\"Write the complete continuation to stdout. Run from the checked-out tree.\"\"\"\nfrom pathlib import Path\nimport sys, runpy, io, contextlib\nbase=Path(__file__).resolve().parent.parent/\"r1978/source.py\"\nif base.name==\"material.py\":\n    src=base.read_text()\nelse:\n    out=io.StringIO()\n    with contextlib.redirect_stdout(out):runpy.run_path(str(base))\n    src=out.getvalue()\na=src.split(\"\\n\")\nedit=[\n    [0,356],\n    \"\\nfrom scipy.linalg import lu_factor,lu_solve\\nfrom scipy.fft import fft,ifft\\ndef unit3(A):\\n    return A/length(A)[...,None]\\ndef get_state(p):\\n    aid,sha,paid=[[16516974354,\\\"31626d208090a05a7182f4aa993c523f3ad53c1fdbbb717758d020801321766a\\\",62],[16518330159,\\\"af0e4defd841098f61e6f9e1712f94c1cc7b7523f41582dad6ea36824cc22dfd\\\",53],[16518565137,\\\"d50819d952514c17c70ad34b07e522749fb0ffb899f4880b5671947a72657082\\\",51],[16517917872,\\\"3b8ac48ebf6e64c9124e81ec2198241d1872b4502e8d0f1c99336d49264c3941\\\",63]][p]\\n    r=get_file(aid,sha)\\n    with np.load(io.BytesIO(r.read('coupled-state.npz')),allow_pickle=False) as file:\\n        assert int(file['paid'])==paid\\n        return file['controls'].copy(),file['config'].copy(),float(file['phase'])\\ndef qder(y):\\n    freq=np.fft.fftfreq(len(y),1/len(y))\\n    if len(y)%2==0:freq[len(y)//2]=0\\n    return ifft(fft(y,axis=0)*((1j*freq).reshape((-1,)+(1,)*(y.ndim-1))),axis=0).real\\ndef shape(V):\\n    P,H,U,R,S,T=np.moveaxis(V,2,0)\\n    v=length(U)\\n    e1=unit3(U);e3=unit3(np.cross(U,H));e2=np.cross(e3,e1)\\n    a=dot(H,e1);h=dot(H,e2)\\n    l=-dot(S,e3)/v;m=(-dot(R,e3)-a*l)/h\\n    return np.stack([l,m],axis=-1),np.stack([e1,e2,e3],axis=-1)\\ndef spatial_knots(N):\\n    u=-np.cos(np.linspace(0,np.pi,N))\\n    V=np.polynomial.chebyshev.chebvander(u,N-1)\\n    J=np.stack([f.integ(lbnd=1)(u)*(X/2) for f in [Chebyshev.basis(i) for i in range(N)]],axis=1)@np.linalg.inv(V)\\n    D=np.stack([Chebyshev.basis(i).deriv()(u)*2/X for i in range(N)],axis=1)@np.linalg.inv(V)\\n    return .5*(u+1)*X,J,D\\ndef smoothk(K):\\n    return .060*np.logaddexp(0,110*(K-2.96))/110\\ndef correction_space(x,q,D,M):\\n    s=2*x/X-1\\n    V=np.polynomial.chebyshev.chebvander(s,D)\\n    Q=[];P=[];L=[];flat=[]\\n    # Free radial coefficients in a separate meridian solve; angular parity and end conditions by harmonic.\\n    for i in range(2):\\n        for m in range(1-i,M+1):\\n            C=[np.ones(D+1)]\\n            if (m+i)%2==0:C.append((-1.)**np.arange(D+1))\\n            Z=null_space(np.array(C))\\n            e=np.sin(m*q) if i==0 else np.cos(m*q)\\n            L.append((i,m,Z))\\n    # assemble the angular registration directly in q x (2(D+1)) x n\\n    return V,L\\ndef design(q,D,L):\\n    n=sum(a.shape[1] for _,_,a in L)\\n    out=np.zeros((len(q),2*(D+1),n))\\n    j0=0\\n    for i,m,Z in L:\\n        e=np.sin(m*q) if i==0 else np.cos(m*q)\\n        out[:,i*(D+1):(i+1)*(D+1),j0:j0+Z.shape[1]]=e[:,None,None]*Z[None,:,:]\\n        j0+=Z.shape[1]\\n    return out\\nclass Cartan:\\n    def __init__(self,D,M,nx,nq,phase,waist):\\n        self.D=D;self.M=M;self.nx=nx;self.nq=nq;self.phase=phase;self.waist=waist\\n        self.x,self.J,self.Dx=spatial_knots(nx)\\n        self.q=2*np.pi*np.arange(nq)/nq\\n        self.V,self.L=correction_space(self.x,self.q,D,M)\\n        self.reg=design(self.q,D,self.L)\\n        self.n=self.reg.shape[-1]\\n        ref=np.stack(geometry(self.x,self.q)[0],axis=2).transpose(1,0,2,3)\\n        P,H,U,R,S,Y=np.moveaxis(ref,2,0)\\n        e=unit3(U);n=unit3(np.cross(U,H));d=np.cross(n,e)\\n        self.a=dot(e,H);self.h=dot(H,d);self.v=length(U);self.E=length(H)\\n        self.spin=dot(d,S)/self.v\\n        rim=cap(self.q,phase,'rim').transpose(1,0,2)\\n        rates,frame=shape(rim[:,None])\\n        self.frame=frame[:,0];self.origin=rim[:,0]\\n        self.base=rates*(self.x[None,:,None]/X)\\n    def start(self,old,cfg):\\n        actual=generate(self.x,self.q,charts(*cfg[:2]),old,self.phase).transpose(1,0,2,3)\\n        Z=shape(actual)[0]-self.base\\n        out=[]\\n        for i,m,B in self.L:\\n            e=np.sin(m*self.q) if i==0 else np.cos(m*self.q)\\n            f=(e@Z[...,i])/(e@e)\\n            out.append(np.linalg.lstsq(self.V@B,f,rcond=1e-11)[0])\\n        return np.concatenate(out)\\n    def evolve(self,z,jac):\\n        r,n,d=self.nq,self.nx,self.D+1\\n        V=self.V\\n        rates=self.base+np.einsum('id,qhd->qih',V,(self.reg@z).reshape(r,2,d))\\n        U=np.zeros((r,n,3,3));U[:,:,2,:2]=rates;U[:,:,:2,2]=-rates\\n        U[:,:,1,0]=self.spin;U[:,:,0,1]=-self.spin\\n        # transpose ODE for the three world rows, so signs in normal columns must be reversed\\n        U[:,:,1,0]*=-1;U[:,:,0,1]*=-1\\n        A=np.empty((r,n,3,3));P=np.empty((r,n,3))\\n        if jac:\\n            dA=np.empty((r,n,3,3,2*d))\\n            dP=np.empty((r,n,3,2*d))\\n        I=np.eye(3*n)\\n        for k in range(r):\\n            mat=I-(self.J[:,None,:,None]*U[k][None].transpose(0,2,1,3)).reshape(3*n,3*n)\\n            fact=lu_factor(mat,check_finite=False)\\n            rhs=np.tile(self.frame[k].T,(n,1))\\n            R=lu_solve(fact,rhs,check_finite=False).reshape(n,3,3)\\n            A[k]=R.transpose(0,2,1)\\n            P[k]=self.origin[k]+self.J@(self.a[k,:,None]*R[:,0]+self.h[k,:,None]*R[:,1])\\n            if jac:\\n                dB=np.zeros((n,3,3,2*d))\\n                dB[:,2,:,:d]=R[:,0,:,None]*V[:,None,:]\\n                dB[:,2,:,d:]=R[:,1,:,None]*V[:,None,:]\\n                dB[:,0,:,:d]=-R[:,2,:,None]*V[:,None,:]\\n                dB[:,1,:,d:]=-R[:,2,:,None]*V[:,None,:]\\n                v1=self.J@dB.reshape(n,-1)\\n                Rj=lu_solve(fact,v1.reshape(3*n,-1),check_finite=False).reshape(n,3,3,2*d)\\n                dA[k]=Rj.transpose(0,2,1,3)\\n                v2=self.a[k,:,None,None]*Rj[:,0]+self.h[k,:,None,None]*Rj[:,1]\\n                dP[k]=(self.J@v2.reshape(n,-1)).reshape(n,3,2*d)\\n        return (P,A,rates,dP,dA) if jac else (P,A,rates)\\n\\n    def residual(self,z,jac=False):\\n        from scipy.special import expit\\n        r,n=self.nq,self.nx\\n        P,A,rates,*aux=self.evolve(z,jac)\\n        W=A[:,0];mid=r//2;fac=1/np.sqrt(n*r)\\n        inv=np.array([1.,-1.,1.])[None,None,:]\\n        defect=qder(P)/self.v[...,None]-A[...,0]\\n        half=.5*(P[0,0]-P[mid,0]);m=np.linalg.norm(half)\\n        target=(1-self.phase)*1.332+self.phase*.668\\n        turn=length(rates)/self.E\\n        reg=100*(turn-2.966)\\n        R=[fac*defect.ravel(),self.waist*(W+np.roll(W,mid,axis=0)*inv).ravel()/np.sqrt(r),\\n           .35*fac*np.logaddexp(0,reg).ravel()/100,np.array([.08*(m-target)])]\\n        R=np.concatenate(R)\\n        if not jac:return R\\n        dP,dA=aux\\n        G=self.reg\\n        PP=dP.reshape(r,n*3,-1)@G\\n        TT=dA[:,:,:,0,:].reshape(r,n*3,-1)@G\\n        J=qder(PP).reshape(r,n,3,-1)/self.v[...,None,None]-TT.reshape(r,n,3,-1)\\n        Wj=(dA[:,0].reshape(r,9,-1)@G).reshape(r,3,3,-1)\\n        HH=self.waist*(Wj+np.roll(Wj,mid,axis=0)*inv[...,None])/np.sqrt(r)\\n        speed=.35*expit(reg)/(self.E*np.maximum(1e-12,length(rates)))\\n        C=(rates[...,None]*self.V[None,:,None,:]).reshape(r,n,-1)\\n        curv=(C@G)*speed[...,None]\\n        grad=.04*(half/m)@(PP[0,:3]-PP[mid,:3])\\n        mat=np.concatenate([fac*J.reshape(-1,len(z)),HH.reshape(-1,len(z)),fac*curv.reshape(-1,len(z)),grad[None]])\\n        return R,mat.T@mat,mat.T@R\\n    def check(self,z):\\n        P,A,rates=self.evolve(z,False)\\n        XX=lambda arr:np.einsum('ij,qjk->qik',self.Dx,arr)\\n        H=XX(P);V=qder(P);L=XX(H);B=qder(H);C=qder(V)\\n        field=np.stack([H,V,L,B,C],axis=2)\\n        J0=np.stack([self.E**2,self.a*self.v,self.v**2],axis=2)\\n        peaks=np.asarray(calc(field.reshape(-1,15),J0.reshape(-1,3))).reshape(self.nq,self.nx,5)\\n        N=unit3(np.cross(V,H))\\n        P=P-P[:,0].mean(axis=0)\\n        trans=P[0,-1]-self.origin[0]\\n        inverse=np.array([1.,-1.,1.,1.,-1.,1.])\\n        Y=np.concatenate([P[:,:,None],field],axis=2)\\n        waist=Y[:,0]+np.roll(Y[:,0],self.nq//2,axis=0)*inverse[None,:,None]\\n        g=cap(self.q,self.phase,'rim').transpose(1,0,2)\\n        g[:,0]+=trans\\n        signed=np.array([1.,1.,.12])\\n        err=length(V/self.v[...,None]-A[...,0])\\n        result=dict(peaks=rowmaxima(peaks.transpose(1,0,2).reshape(-1,5),self.x,self.q),\\n             error=float(err.max()),orthogonal=float(abs(A.transpose(0,1,3,2)@A-np.eye(3)).max()),\\n             radial=float(length(H-self.h[...,None]*A[...,1]-self.a[...,None]*A[...,0]).max()),\\n             min_area=float(length(np.cross(V,H)).min()),support=float((dot(P*signed,N)-.33134*dot(signed*N,N)).min()),\\n             halfChord=float(.5*np.linalg.norm(P[0,0]-P[self.nq//2,0])),\\n             waist=abs(waist).max(axis=(0,2)).tolist(),rim=abs(Y[:,-1]-g).max(axis=(0,2)).tolist())\\n        print('ACTUAL_CARTAN',json.dumps(result),flush=True)\\n        return result\\ndef main():\\n    global cap\\n    cap=Actual()\\n    part=int(os.environ['SECTION'])\\n    D,M,nx,nq,limit,waist=[(14,11,41,60,42,.15),(15,12,43,64,38,.15),(15,12,43,64,38,.15),(21,16,54,80,48,.55)][part]\\n    old,cfg,t=get_state(part)\\n    model=Cartan(D,M,nx,nq,t,waist)\\n    z=model.start(old,cfg)\\n    audit=Cartan(D,M,83,136,t,waist)\\n    initial=audit.check(z)\\n    vec=np.random.default_rng(731+part).normal(size=z.shape);vec/=np.linalg.norm(vec)\\n    init=dict(D=D,M=M,nx=nx,nq=nq,t=t,waist=waist,limit=limit)\\n    checks=[]\\n    history=[];damping=1e-4;st=time.monotonic()\\n    def save():\\n        np.savez_compressed('coupled-state.npz',controls=z,config=[D,M,nx,nq],phase=t,paid=len(history),damping=damping)\\n        Path('coupled-progress.json').write_text(json.dumps(dict(init=init,history=history))+'\\\\n')\\n    save()\\n    y,H,g=model.residual(z,True)\\n    for eps in (1.e-5,1.e-6,1.e-7):\\n        diff=(model.residual(z+eps*vec)-model.residual(z-eps*vec))/(2*eps)\\n        checks.append([eps,float(abs(diff@y-g@vec)/(1+abs(g@vec))),float(abs(diff@diff-vec@H@vec)/(1+diff@diff))])\\n    print('DIFFERENTIAL',checks,flush=True)\\n    if min(max(r[1:]) for r in checks)>2.e-6:raise ArithmeticError(checks)\\n    for it in range(limit):\\n        if it:y,H,g=model.residual(z,True)\\n        diag=np.maximum(H.diagonal(),1e-10)\\n        rr=float(y@y);accepted=False\\n        for trial in range(21):\\n            HH=H.copy();HH.flat[::len(z)+1]+=damping*diag\\n            p=cho_solve(cho_factor(HH,lower=True,overwrite_a=True),-g)\\n            Y=model.residual(z+p)\",\n    [391,395],\n    \"                damping=max(1.e-10,damping*(.34 if ratio>.82 else 2 if ratio<.16 else 1.))\\n                accepted=True;break\\n            damping*=4\",\n    [398,401],\n    \"    model.check(z)\\n    final=Cartan(D,M,121,192,t,waist).check(z)\",\n    [403,408]\n]\nsys.stdout.write(\"\\n\".join(x if isinstance(x,str) else \"\\n\".join(a[x[0]:x[1]]) for x in edit))\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          NATIVE_WORK
