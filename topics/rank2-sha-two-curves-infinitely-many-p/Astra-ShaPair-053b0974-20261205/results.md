@@ -347,3 +347,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.542.** [An exact conductor-order formula from three fixed rational points](results/R57-542.md). 两原曲线各取两独立有理点及一个固定负扭曲点。三点的约化阶给出整除 ℓ+1 的 G_d(ℓ)，每个大 q 上有 v_q I_d=max(0,v_q G_d−b_{q,d})。亏损仅依赖 q，有限即消除原可除余秩。
 
 - **R57.543.** [Exact local law for both conductor orders and simultaneous growth of the geometric inputs](results/R57-543.md). 在固定同余级数内，qᵗ 整除 G 的相对密度为 q^(−t)/(1−q⁻³)，对 I 则 t 要加上固定亏损 b。两行 G 的公因子的不同大素因子数依密度趋于无穷，尚未转给 I。
+
+- **R57.544.** [Simultaneous ordinary reduction on the fixed-field tower, with all bounded isogenies removed](results/R57-544.md). 在导子 11ʲ 的环类塔中，去掉由 7 和 17 的分歧理想给出的四元子群后，任意不同的扭类平移在任何无穷层子列上的普通约化都联合稠密。用固定分裂素数和两坐标单值群定理，无需 GRH。
