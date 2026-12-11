@@ -1,4 +1,4 @@
-name: Enclose the outward principal direction of the actual balanced shoulder throughout the elliptic locus
+name: Impose curvature on the integrated material positions with both differentiated closure rows
 on:
   push:
     branches: [main]
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 6334a1121b893032641854a9067a7924c486c6ce
+      NEW_SOURCE: 6e52416db75ed46df4bc57b36268cc43bddbfdd1
       LAST_READ: f2cd63e0a7f8e43268a48aaa05c151c83bbd2889
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-sign-${{ matrix.part }}
+          name: coupled-complete-cap-physical-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
