@@ -8,7 +8,7 @@ permissions:
 jobs:
   science:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 10
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=42528f0e509140b781dbe0e6b3370024b654a8a6
+          baseline=55deeac4383c580a1c1e40e62cead0c1d49b9b23
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -29,254 +29,103 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Audit the analytic periodic clock on the same actual belt
+      - name: Certify the raised single-mirror diameter bounds with exact rationals
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
           cat > four.cpp <<'ASTRA_LITERAL'
-          // Check the exact two-jet of a moving periodic clock on the actual belt.
+          // Certify the diameter calibration using only the actual initial mirror plane.
           #include <fstream>
           #include <cstdlib>
           int main(){
-          std::ofstream("restore_clock_inputs.py") << R"ASTRA_RESTORE("""Restore the actual belt inputs from the recorded source workflow."""
-          import hashlib
-          import os
-          import subprocess
-          from pathlib import Path
-          repo=Path(os.environ["RUNNER_TEMP"])/"readout-repo"
-          rev="01cc0b221eec5310746670e7e702e8d616baa139"
-          path=".github/workflows/larger-6b811939-spatial-four-fans-1661.yml"
-          subprocess.run(["git","-C",str(repo),"fetch","--quiet","--depth=1","--filter=blob:none","origin",rev],check=True)
-          raw=subprocess.run(["git","-C",str(repo),"show",rev+":"+path],check=True,stdout=subprocess.PIPE).stdout
-          data=b"".join(x[10:] if x.startswith(b"          ") else x for x in raw.splitlines(keepends=True))
-          for name,sha in [
-          ("four_turn_rim.py","a45486b7b97a713bbf9804388d394f834f1d6793"),
-          ("star_port_geometry.py","ac2782a287bb5d80b99775030240410f7eda7dca")]:
-              start=b'std::ofstream("'+name.encode()+b'") << R"ASTRA_PY('
-              if data.count(start)!=1:raise ValueError("unique source "+name)
-              body=data.split(start,1)[1].split(b')ASTRA_PY";',1)[0]
-              actual=hashlib.sha1(b"blob "+str(len(body)).encode()+b"\0"+body).hexdigest()
-              if actual!=sha:raise ValueError("source identity "+name+" "+actual)
-              Path(name).write_bytes(body)
-              print("SOURCE_RESTORED",name,len(body),actual,flush=True)
-          )ASTRA_RESTORE";
-          std::ofstream("latitude_clock_jets.py") << R"ASTRA_PY("""Analytic two-jets of the fixed finite periodic latitude clock."""
-          import numpy as np
-          from scipy.interpolate import CubicSpline
-          from scipy.integrate import cumulative_simpson
-          from scipy.sparse import coo_matrix
-          from scipy.sparse.linalg import splu
+          std::ofstream("single_mirror_bounds.py") << R"ASTRA_PY("""R1849 exact rational checks for the single initial mirror meridian."""
+          from fractions import Fraction as F
+          from math import factorial
           
-          TAU=2*np.pi
-          
-          def product(a,b):
-              return np.stack((a[0]*b[0],a[1]*b[0]+a[0]*b[1],
-                               a[2]*b[0]+2*a[1]*b[1]+a[0]*b[2]))
-          
-          def quotient(a,b):
-              x=a[0]/b[0]
-              dx=(a[1]-x*b[1])/b[0]
-              ddx=(a[2]-2*dx*b[1]-x*b[2])/b[0]
-              return np.stack((x,dx,ddx))
-          
-          def gate(y,L=5.2,width=.03):
-              def factor(v,sign):
-                  u=np.clip(v/width,0.,1.)
-                  inside=(v>0)&(v<width)
-                  a=u**3*(10-15*u+6*u*u)
-                  b=np.where(inside,sign*30*u*u*(1-u)**2/width,0.)
-                  c=np.where(inside,60*u*(1-u)*(1-2*u)/width**2,0.)
-                  return np.array([a,b,c])
-              return product(factor(np.asarray(y),1.),factor(L-np.asarray(y),-1.))
-          
-          def cyclic(h):
-              n=len(h);i=np.arange(n)
-              rows=np.r_[i,i,i];cols=np.r_[(i-1)%n,i,(i+1)%n]
-              values=np.r_[np.roll(h,1),2*(h+np.roll(h,1)),h]
-              return coo_matrix((values,(rows,cols)),shape=(n,n)).tocsc()
-          
-          def inverse_coefficients(alpha,ordinate):
-              # Each input has axes derivative order, periodic node.
-              h=np.diff(alpha,axis=1)
-              if h[0].min()<=0:raise ValueError("distinct ordered arc nodes")
-              d=quotient(np.diff(ordinate,axis=1),h)
-              matrices=[cyclic(a) for a in h]
-              rhs=6*(d-np.roll(d,1,axis=1))
-              lu=splu(matrices[0])
-              m0=lu.solve(rhs[0])
-              m1=lu.solve(rhs[1]-matrices[1]@m0)
-              m2=lu.solve(rhs[2]-matrices[2]@m0-2*matrices[1]@m1)
-              m=np.stack((m0,m1,m2))
-              nextm=np.roll(m,-1,axis=1)
-              B=d-product(h,2*m+nextm)/6
-              C=m/2
-              D=quotient(nextm-m,6*h)
-              coefficients=np.stack((ordinate[:,:-1],B,C,D),axis=1)
-              residual=max(np.max(abs(matrices[0]@m0-rhs[0])),
-                           np.max(abs(matrices[0]@m1+matrices[1]@m0-rhs[1])),
-                           np.max(abs(matrices[0]@m2+2*matrices[1]@m1+matrices[2]@m0-rhs[2])))
-              return coefficients,h,float(residual)
-          
-          def evaluate_inverse(alpha,c,h,queries):
-              q=np.asarray(queries);shape=q.shape;wrapped=np.mod(q.ravel(),TAU)
-              i=np.searchsorted(alpha[0],wrapped,side="right")-1
-              i=np.clip(i,0,len(h[0])-1)
-              xi=wrapped-alpha[0,i]
-              a=c[:,:,i]
-              polynomial=lambda d:((a[d,3]*xi+a[d,2])*xi+a[d,1])*xi+a[d,0]
-              derivative=lambda d:(3*a[d,3]*xi+2*a[d,2])*xi+a[d,1]
-              second=lambda d:6*a[d,3]*xi+2*a[d,2]
-              sx=derivative(0);sxx=second(0)
-              sy=polynomial(1)-alpha[1,i]*sx
-              syy=polynomial(2)-2*alpha[1,i]*derivative(1)-alpha[2,i]*sx+alpha[1,i]**2*sxx
-              syx=derivative(1)-alpha[1,i]*sxx
-              out=np.stack((polynomial(0),sy,syy,sx,syx,sxx))
-              # Global q minimum of the exact piecewise quadratic inverse derivative.
-              B,C,D=c[0,1],c[0,2],c[0,3]
-              vertex=np.clip(np.divide(-C,3*D,out=np.zeros_like(C),where=abs(D)>1.e-30),0.,h[0])
-              candidates=np.stack((B,B+2*C*h[0]+3*D*h[0]**2,
-                                   B+2*C*vertex+3*D*vertex**2))
-              return out.reshape((6,)+shape),float(candidates.min())
-          
-          def one_clock(y,qseed,physical_jets,queries,L=5.2,width=.03):
-              # physical_jets contains R, R_y, R_yy at identical fixed seed angles.
-              data=np.asarray(physical_jets).copy()
-              if data.shape!=(3,len(qseed),3):raise ValueError("position two-jet shape")
-              data[:,-1]=data[:,0]
-              curve=CubicSpline(qseed,data,axis=1,bc_type="periodic")
-              dense=np.linspace(0.,TAU,4*(len(qseed)-1)+1)
-              V,Vy,Vyy=curve(dense,1)
-              speed=np.sqrt(np.sum(V*V,axis=-1))
-              if speed.min()<=0:raise ValueError("regular finite reference spline")
-              speed_y=np.sum(V*Vy,axis=-1)/speed
-              speed_yy=(np.sum(Vy*Vy+V*Vyy,axis=-1)-speed_y**2)/speed
-              integrated=cumulative_simpson(np.stack((speed,speed_y,speed_yy)),x=dense,axis=1,initial=0.)
-              total=integrated[:,-1,None]
-              alpha=TAU*quotient(integrated,total)
-              ordinate=np.stack((dense-alpha[0],-alpha[1],-alpha[2]))
-              # These identities are exact in the periodic lift definition.
-              alpha[:,0]=[0.,0.,0.];alpha[:,-1]=[TAU,0.,0.]
-              ordinate[:,0]=0.;ordinate[:,-1]=0.
-              c,h,residual=inverse_coefficients(alpha,ordinate)
-              s,minimum=evaluate_inverse(alpha,c,h,queries)
-              b,by,byy=gate(y,L,width)
-              Q=np.asarray(queries)+b*s[0]
-              Qy=by*s[0]+b*s[1]
-              Qyy=byy*s[0]+2*by*s[1]+b*s[2]
-              Qq=1+b*s[3];Qyq=by*s[3]+b*s[4];Qqq=b*s[5]
-              old=CubicSpline(alpha[0],ordinate[0],bc_type="periodic")
-              wrapped=np.mod(np.asarray(queries),TAU)
-              errors=[float(np.max(abs(s[k]-old(wrapped,d)))) for k,d in ((0,0),(3,1),(5,2))]
-              stats=dict(speed_minimum=float(speed.min()),node_gap_minimum=float(h[0].min()),
-                         lift_derivative_minimum=float(1+b*minimum),cyclic_residual=residual,
-                         scipy_value_and_angular_jet_errors=errors)
-              return np.stack((Q,Qy,Qyy,Qq,Qyq,Qqq)),stats
-          
-          def compose(position_jets,clock):
-              # position_jets are R,R_y,R_Q,R_yy,R_yQ,R_QQ at the same (y,Q).
-              R,Ry,Rq,Ryy,Ryq,Rqq=position_jets
-              Q,Qy,Qyy,Qq,Qyq,Qqq=clock
-              col=lambda x:x[...,None]
-              Fy=Ry+Rq*col(Qy)
-              Fq=Rq*col(Qq)
-              Fyy=Ryy+2*Ryq*col(Qy)+Rqq*col(Qy**2)+Rq*col(Qyy)
-              Fyq=(Ryq+Rqq*col(Qy))*col(Qq)+Rq*col(Qyq)
-              Fqq=Rqq*col(Qq**2)+Rq*col(Qqq)
-              return np.stack((R,Fy,Fq,Fyy,Fyq,Fqq))
+          def q(x):
+              return F(str(x))
+          def sin_bounds(t):
+              lo=sum((-1)**k*t**(2*k+1)/factorial(2*k+1) for k in range(6))
+              return lo,lo+t**13/factorial(13)
+          def cos_bounds(t):
+              hi=sum((-1)**k*t**(2*k)/factorial(2*k) for k in range(7))
+              return hi-t**14/factorial(14),hi
+          def check(condition,label):
+              if not condition:raise AssertionError(label)
+              print("SINGLE_MIRROR_ASSERT",label,flush=True)
+          def show(name,value):
+              print("SINGLE_MIRROR_BOUND",name,value,float(value),flush=True)
+          h0,h1=q(".71414"),q(".71415")
+          c0,c1=q(".81923"),q(".81924")
+          B0,B1=q("1.041"),q("1.042")
+          S0,S1=B0+q(".0001"),B1+q(".0001")
+          check(h0*h0<q(".51")<h1*h1,"h")
+          check(c0*c0*q("1.49")<1<c1*c1*q("1.49"),"c")
+          check(cos_bounds(B0)[0]**2>q(".255")>cos_bounds(B1)[1]**2,"B")
+          check(2*c1*c1*q(".0001")**2<q(".00012")**2,"g")
+          g0,g1=F(1),q("1.00012")
+          X0=q("2.542")-q(".51")*c1*S1+h0
+          X1=q("2.542")-q(".51")*c0*S0+h1*g1
+          Z0=q(".7")*(g0-c1*h1*S1)+q("1.04")*h0
+          Z1=q(".7")*(g1-c0*h0*S0)+q("1.04")*h1
+          for name,value in (("X0",X0),("X1",X1),("Z0",Z0),("Z1",Z1)):show(name,value)
+          x0,x1,z0,z1=map(q,("2.8206","2.8214","1.0158","1.0167"))
+          check(x0<X0<X1<x1,"initial belt x")
+          check(z0<Z0<Z1<z1,"initial belt z")
+          check(x1*x1+z1*z1<q("3.001")**2,"initial belt radius")
+          check(q(".7")*x0-h1*z1>q(".415")*q("3.001"),"initial belt radial derivative")
+          check(z0*cos_bounds(q(".345"))[0]>x1*sin_bounds(q(".345"))[1],"initial angle lower")
+          check(q("4.44")*cos_bounds(q("1.31"))[1]<q("1.187")*sin_bounds(q("1.31"))[0],"initial angle upper")
+          check(q("1.187")**2+q("4.44")**2>q("4.595")**2,"disk radius lower")
+          check(q(".989")**2>F(250,256) and q(".154")**2>F(6,256),"initial disk tangent")
+          check(q(".989")*q("1.2")+q(".154")*q("4.44")<q(".408")*q("4.595"),"disk radial derivative")
+          check(q("2.542")-S1/c0>q("1.26"),"opposite plate point")
+          check(x0+q("1.456")-h1>q("3.56"),"plate inner centre x")
+          check(q("2.08")*h0-z1+q(".7")>q("1.167"),"plate inner centre z")
+          check(q(".943")**2>F(8,9)>q(".942")**2,"terminal primitive radical")
+          check(q("1.2")-F(25,324)*q("1.2")**3/(3*(1+q(".942")))>q("1.177"),"other disk primitive lower")
+          check(q("1.2")-F(25,324)*q("1.2")**3/6<q("1.178"),"terminal primitive upper")
+          check(q(".273")**2>F(2,27) and q(".963")**2>F(25,27),"other disk normal")
+          check(q("1.177")-q(".273")>=q(".904"),"other disk centre x")
+          check(q("4.19")-q(".963")>=q("3.227"),"other disk centre z")
+          u=q("4.72")
+          for a,b,w,start,end,label in (("3.56","1.167","1.26",".345","1.05","plate"),(".904","3.227","0","1.05","1.31","disk")):
+              a,b,w,start,end=map(q,(a,b,w,start,end))
+              projection=min(a*cos_bounds(x)[0]+b*sin_bounds(x)[0] for x in (start,end))
+              lower=u*u+a*a+b*b+w*w+2*u*projection
+              show(label+"_squared_distance_lower",lower)
+              check(lower>64,label+" centre separation")
+          check(q("4.61")<q("5.72")*q(".903"),"endpoint radii")
+          a=q("4.74");M=q("5.72")
+          check(M*(M-a)<a*a/4,"radial bracket")
+          check(a+a*a/4==q("10.3569"),"calibration constant")
+          check((a-q("4.595"))*q(".408")<q(".06"),"end correction")
+          slope=q("10.3569")*q(".965")-q(".415")*a
+          constant=q(".06")+q(".415")*q("3.001")
+          show("length_slope",slope);show("length_constant",constant)
+          check((q("4.31")-q("1.178"))**2+q("7.2099")**2>q("7.86")**2,"terminal chord")
+          check(F(2,27)>q(".27")**2,"terminal end tilt")
+          check(q("7.2101")<q(".92")*q("7.86"),"first terminal sine")
+          check(slope>q("1.49"),"worst radius endpoint")
+          gap=q("7.86")+q("1.49")-slope-constant
+          show("strict_length_gap",gap)
+          check(gap>q(".017"),"strict length gap")
+          print("SINGLE_MIRROR_COMPLETE",flush=True)
           )ASTRA_PY";
-          std::ofstream("clock_native.py") << R"ASTRA_PY("""Audit analytic moving periodic clocks on the identical actual four-turn belt."""
-          import json
-          from pathlib import Path
-          import numpy as np
-          from scipy.interpolate import CubicSpline
-          from scipy.integrate import cumulative_simpson
-          import star_port_geometry as g
-          import latitude_clock_jets as clock
-          
-          N=512
-          qseed=np.linspace(0.,g.TAU,N+1)
-          dense=np.linspace(0.,g.TAU,4*N+1)
-          queries=g.TAU*(np.arange(257)+.173)/257
-          
-          def literal(t,u,q):
-              P=g.belt(float(t),float(u)-1.,qseed)[0]
-              P[-1]=P[0]
-              sp=CubicSpline(qseed,P,axis=0,bc_type="periodic")
-              speed=g.norm(sp(dense,1))
-              arc=cumulative_simpson(speed,x=dense,initial=0.)
-              a=g.TAU*arc/arc[-1]
-              f=dense-a;f[-1]=f[0]
-              inv=CubicSpline(a,f,bc_type="periodic")
-              b=clock.gate(float(u),2.,.03)[0]
-              Q=np.asarray(q)+b*inv(np.mod(q,g.TAU))
-              return g.belt(float(t),float(u)-1.,Q)[0],Q
-          
-          def finite_jets(t,u,q,h):
-              P=literal(t,u,q)[0]
-              A,B,C,D=[literal(t,u+d,q)[0] for d in (h,-h,2*h,-2*h)]
-              S=(8*(A-B)-C+D)/(12*h)
-              SS=(-C+16*A-30*P+16*B-D)/(12*h*h)
-              A,B,C,D=[literal(t,u,q+d)[0] for d in (h,-h,2*h,-2*h)]
-              T=(8*(A-B)-C+D)/(12*h)
-              TT=(-C+16*A-30*P+16*B-D)/(12*h*h)
-              # Fourth-order mixed differences use the same actual position function.
-              offsets=np.array([-2,-1,1,2]);weights=np.array([1.,-8.,8.,-1.])
-              ST=np.zeros_like(P)
-              for a,wa in zip(offsets,weights):
-                  for b,wb in zip(offsets,weights):
-                      ST+=wa*wb*literal(t,u+a*h,q+b*h)[0]
-              ST/=144*h*h
-              return np.stack((P,S,T,SS,ST,TT))
-          
-          def main():
-              g.calibration()
-              records=[];saved={}
-              for it,t in enumerate((0.,.5,1.)):
-                  for iy,u in enumerate((.015,.31,1.1,1.985)):
-                      Z=g.belt(float(t),u-1.,qseed)
-                      Q,stats=clock.one_clock(u,qseed,Z[[0,1,3]],queries,L=2.,width=.03)
-                      physical=g.belt(float(t),u-1.,Q[0])
-                      analytic=clock.compose(physical,Q)
-                      original,oldQ=literal(t,u,queries)
-                      value=float(np.max(abs(analytic[0]-original)))
-                      clockvalue=float(np.max(abs(Q[0]-oldQ)))
-                      checks=[]
-                      for h in (2.e-4,5.e-5,1.25e-5,3.125e-6):
-                          f=finite_jets(t,u,queries,h)
-                          e=np.max(abs(f-analytic),axis=(1,2))
-                          den=np.maximum(1.,np.max(abs(analytic),axis=(1,2)))
-                          checks.append(dict(h=h,absolute=e.tolist(),relative=(e/den).tolist()))
-                      rec=dict(t=t,u=u,position_error=value,clock_value_error=clockvalue,
-                               **stats,position_difference_checks=checks)
-                      records.append(rec)
-                      saved[str(it)+"_"+str(iy)]=analytic
-                      saved["clock_"+str(it)+"_"+str(iy)]=Q
-                      print("CLOCK_ANALYTIC",json.dumps(rec,allow_nan=False),flush=True)
-                      Path("clock_analytic.json").write_text(json.dumps(records,allow_nan=False)+"\n")
-                      np.savez_compressed("clock_analytic.npz",**saved)
-                      if value>5.e-11 or clockvalue>5.e-12:
-                          raise AssertionError("the same finite clock and physical positions")
-                      if stats["lift_derivative_minimum"]<=0:
-                          raise AssertionError("the actual finite angular lift")
-              print("CLOCK_ANALYTIC_COMPLETE",len(records),flush=True)
-          if __name__=="__main__":main()
-          )ASTRA_PY";
-          return std::system("python3 restore_clock_inputs.py && python3 -m py_compile latitude_clock_jets.py clock_native.py && python3 -u clock_native.py")?1:0;
+          return std::system("python3 -u single_mirror_bounds.py")?1:0;
           }
           ASTRA_LITERAL
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
           export XLA_FLAGS='--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1'
-          python3 -m pip install --disable-pip-version-check --quiet numpy==1.26.4 scipy==1.14.1 jax==0.4.35 jaxlib==0.4.35
           g++ -std=c++17 -O3 -o four four.cpp
           ./four | tee four.txt
           sha256sum four.cpp four.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-analytic-clock-105
+          name: spatial-one-mirror-106
           path: |
             ${{ runner.temp }}/four.cpp
             ${{ runner.temp }}/four.txt
             ${{ runner.temp }}/*.py
-            ${{ runner.temp }}/clock_analytic.*
