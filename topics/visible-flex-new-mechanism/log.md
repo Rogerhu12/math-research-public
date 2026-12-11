@@ -448,3 +448,5 @@
 - 2026-12-11 14:41:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [单一有号曲率测度](results/R940-one-signed-gaussian-measure-gives-uniform-whole-sphere-control-from-weak-moments-under-a-thickness-bound.md) 镜球等腰长，只钉半转极与一腰标。归一保角盘上K dA用双对数势恢复全g；管、面积和三点分离给统一余项，全时弱矩趋同即整球谱一致趋同，有有限多项式上界。 另由两项曲率矩给真实log尺度矩，接已改形闭球。
 
 - [保全部十材标轨迹的等面积流、真实强剪切及192步球的全域换平行量判据](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-original-material-area-can-be-transported-while-all-ten-protected-directions-remain-stationary)
+
+- [同标同三积分等面积球的整法管提高到>.09050初径，两真焦足及共同平行量窗](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#two-independently-attained-principal-curvatures-bracket-the-normal-interval-of-the-marked-equiareal-movie)
