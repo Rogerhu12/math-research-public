@@ -235,3 +235,5 @@
 - [R1955](results/R1955-a-unit-ball-in-the-star-kernel-of-a-shell-through-the-raised-folded-disks.md) checks every scaled interior unit center against every hard exterior sphere and obtains a closed shell with support arbitrarily close to one and the original diameter margin.
 
 - [R1982](results/R1982-signed-frame-and-position-return-through-the-positive-collar.md) A single development from the actual waist has a signed six-component test for the full disk pose and exact first- and second-jet error formulas. The R1970 collar gives a uniform right inverse for small pose corrections, even on planar mirror meridians. The two remaining rows need quantitative control.
+
+- [R1876](results/R1876-a-fixed-embedded-moving-disk-with-three-uniform-sub-ppm-metric-errors.md) verifies a single explicit strongly spatially twice-differentiable cap over its complete material and time domain. The three uniform Gram errors stay below 0.02904, 0.4862 and 0.2274 ppm, and a horizontal monotonicity constant above 0.370 gives an embedding at each time.
