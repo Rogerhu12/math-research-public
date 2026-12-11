@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：efaccdab2d4f1a8996797a8f682e73e6aef74e26
+最近读过的提交：6140da978d4f1c2c3353dd606eeed361b624886f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 
 ## 新增数学结论
 
-### R1920：Infinitely many primitive auxiliary tame rays inherit the nonzero marked 67 obstruction
-
-利用原67射线的57读数、完整辅助核分布和旋分塔内S单位的迹，把无穷外素传播到正密度变化的真实阶67驯角色。给出两向共同核，并证明独立增加辅助素因子时，至少一向能在每个高层检测到外素的比例指数趋一。[完整证明](results/R1920-infinitely-many-primitive-auxiliary-tame-rays-inherit-the-nonzero-marked-67-obstruction.md)。
-
 ### R1921：A common integral factor of the Robert and Brandt arrays and one complete cyclotomic trace
 
 在参考混合坐标为单位的双惯辅助对上，除去两条轴后真实 Robert 阵是同一整因子的平方乘单位，对角表是它与反演的积乘单位。任一本原双非平值及一条完整圆分迹分别给出剩余与任意精度检验。[完整证明](results/R1921-a-common-integral-factor-of-the-robert-and-brandt-arrays-and-one-complete-cyclotomic-trace.md)。
@@ -38,3 +34,7 @@
 ### R1924：The full-degree ramified trace, its local cocycle and exclusion of every distinct principal series
 
 把判别式 −wB 的全部正号一阶试验纳入权二带标 Hecke 全度数迹，规避 q+1 分母。对所有模 p 局部表示给出 Sylow Jordan 块的上同调判据，并证明每个不同诱导角色的主系列在实际完整迹中贡献严格为零。故可以全部删去这些局部块，剩余项仍需非零。[完整证明](results/R1924-the-full-degree-ramified-trace-its-local-cocycle-and-exclusion-of-every-distinct-principal-series.md)。
+
+### R1925：Simultaneous transcendence under finite translations of all even inert logarithm sets
+
+对每个充分大的两型研究素数，任意有限偶数个惯性对数的两条对角剩余级数，连同任意野平移，所有非平凡有限线性组合都超越。包括有理生成元及空集。证明用分裂树的分支和实际系数块的指数增长。[完整证明](results/R1925-simultaneous-transcendence-under-finite-translations-of-all-even-inert-logarithm-sets.md)。
