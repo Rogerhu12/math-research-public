@@ -357,3 +357,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1738. Proved all-order independence of spatial waist longitude derivatives for arbitrary common metrics and transverse charts.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1729. excludes closed extensions with wide upper platforms on the return branch and realizes a smaller platform geometry beyond this exclusion.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1733. matches two moving upper platforms over the full clock by an isometric bridge. Both vertical sides fail different closed-surface tests.

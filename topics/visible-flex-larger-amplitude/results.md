@@ -274,3 +274,5 @@
 - [R1738](results/R1738-independence-of-every-spatial-waist-longitude-jet.md) For each R1734 spatial waist all positive transverse orders of the angular tangent longitude, at arbitrarily many nearby labels, are independent modulo entire functions of time. The flat development gives the exact leading complex singularities for any common metric. A finite clamp followed by finite separated yaw cannot be exact.
 
 - [R1729](results/R1729-width-of-the-three-upper-platforms-and-a-smaller-return-for-joining-them.md) excludes equal upper platforms of radius at least .118 on the planar return branch of R1725 by a two-phase intrinsic distance test. It also realizes smaller platforms with tangential approaches beyond the range of that obstruction.
+
+- [R1733](results/R1733-an-exact-isometric-bridge-between-two-moving-platforms-and-its-two-possible-sides.md) joins two moving platforms on open patches by one exact flat strip over the full clock, with a true curved polar interior. The upward choice violates the inner-ball diameter test and the downward choice meets a forbidden core ball.
