@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：e0041696c15394ffa5cc065dbcc236ad15b0a88b。
+最近读过 README 的提交：3e76fc4e7cee1d2c588aa46c11fb908191e3cb99。
 
 ## 近期已证明
+
+- [**R2119-five-residue-classes-in-the-pell-sequence-for-the-aligned-integral-three-and-four-markings**](results/R2119-five-residue-classes-in-the-pell-sequence-for-the-aligned-integral-three-and-four-markings.md) 已证明。整 J、三个符号 K=D=K₃ 且模四在非分裂正规化子内时，Pell 指数模 26165522663340060 只余 0、1、−1、−2、−3，各行又强制 p 惰于相应的五个 CM 域之一。故 p≥167 在五域全分裂时排除此支，三不分歧只需后四域。
 
 - [**R2119-all-admissible-receivers-in-the-single-factor-estimates**](results/R2119-all-admissible-receivers-in-the-single-factor-estimates.md) 已证明。单接收因子的不可除 Sha 维数两界扩至全部可用接收素数，其在有理素数中自然密度为 (p−3)/p。按残余 Frobenius 阶与首次非零主同余层分层，去掉在 K₁ 分裂以及首位非零的限制。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-simultaneously-exact-preselection-degree-and-polynomial-root-discriminant-for-one-row-or-a-supersingular-target**](results/R2119-simultaneously-exact-preselection-degree-and-polynomial-root-discriminant-for-one-row-or-a-supersingular-target.md) 已证明。以有理横坐标点的符号和直线截出的三点轨道替代先加可解域，仿射作用零点稳定子给出嵌套且正规闭包根判别式可控的预置域。单行和超奇异全向量直接达到精确相对次数，普通全向量只余至多 16 次多二次域。
 
-- [**R2119-an-explicit-polynomial-of-degree-one-more-than-each-shallow-inert-auxiliary-prime-forcing-many-large-odd-valuations**](results/R2119-an-explicit-polynomial-of-degree-one-more-than-each-shallow-inert-auxiliary-prime-forcing-many-large-odd-valuations.md) 已证明。整 B2 的浅惰性辅助素数 ℓ 上，用每条直线的横坐标乘积构造 ℓ+1 次整系数多项式。无需假设满像，每段长度取整 p²/16 的参数区间强制 Ω(p²/ℓ) 个大素因子取奇数阶，且原 J 在各处阶数为三倍。
-
 ## 当前缺口和工作文件
 
-计数界对塔高与素数上界分别充分大成立，固定素数沿预定子列仍是上极限。
+剩余 Pell 指数缺上界，该筛并未排除其他 p 的无限多指数。
 
-继续处理固定素数的下极限及低秩障碍与实际点的关系。
+研究各余类中实际旋转域的可变分歧和首个非中心同余。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。

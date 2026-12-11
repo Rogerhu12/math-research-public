@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-five-residue-classes-in-the-pell-sequence-for-the-aligned-integral-three-and-four-markings**](results/R2119-five-residue-classes-in-the-pell-sequence-for-the-aligned-integral-three-and-four-markings.md) 已证明。整 J、三个符号 K=D=K₃ 且模四在非分裂正规化子内时，Pell 指数模 26165522663340060 只余 0、1、−1、−2、−3，各行又强制 p 惰于相应的五个 CM 域之一。故 p≥167 在五域全分裂时排除此支，三不分歧只需后四域。
+
 - [**R2119-all-admissible-receivers-in-the-single-factor-estimates**](results/R2119-all-admissible-receivers-in-the-single-factor-estimates.md) 已证明。单接收因子的不可除 Sha 维数两界扩至全部可用接收素数，其在有理素数中自然密度为 (p−3)/p。按残余 Frobenius 阶与首次非零主同余层分层，去掉在 K₁ 分裂以及首位非零的限制。
 
 - [**R2119-the-fixed-small-prime-class-test-in-degree-at-most-forty-eight**](results/R2119-the-fixed-small-prime-class-test-in-degree-at-most-forty-eight.md) 已证明。对有限多个 j 以外，射影五挠满或七、十一挠同时满。由三个小素数的混合模曲线属表和 Faltings，固定辅助素数的非极点分裂类域测试降至次数 ≤48，可从固定挠域与固定二次域中取基域。
