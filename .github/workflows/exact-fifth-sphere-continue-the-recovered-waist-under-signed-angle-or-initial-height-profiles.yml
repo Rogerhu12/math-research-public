@@ -171,11 +171,17 @@ jobs:
               def actions(path):
                   return json.loads(subprocess.check_output(['gh','api','repos/'+repo+'/actions/'+path],text=True))
               if actions('runs?status=in_progress&per_page=1')['total_count']>20:raise ValueError('the reserved physical slot is unavailable')
-              rows=actions('runs/'+pinned+'/artifacts?per_page=10')['artifacts']
-              rows=[a for a in rows if not a['expired'] and a['name']=='attained-whole-cap-profile-and-actual-coefficients-'+pinned]
-              if len(rows)!=1 or not rows[0].get('digest','').startswith('sha256:'):raise ValueError('missing unique completed physical archive and digest')
-              incoming=rows[0]
-              cfg={'stage':stage,'additional_physical_archives':inputs+[{'id':incoming['id'],'sha256':incoming['digest'][7:]}]}
+              rows=[a for a in actions('runs/'+pinned+'/artifacts?per_page=40')['artifacts'] if not a['expired']]
+              canonical=[a for a in rows if a['name']=='attained-whole-cap-profile-and-actual-coefficients-'+pinned]
+              if len(canonical)>1:raise ValueError('ambiguous attained cap archive')
+              incoming=canonical
+              if not incoming and stage=='free_axes':
+                  permitted={f'fifth-sphere-independent-fiber-{block}-{pinned}' for block in list(range(8))+['finish']}
+                  incoming=[a for a in rows if a['name'] in permitted]
+                  if len({a['name'] for a in incoming})!=len(incoming):raise ValueError('ambiguous independent time block')
+              if not incoming or any(not a.get('digest','').startswith('sha256:') for a in incoming):
+                  raise ValueError('missing physical archive or authenticated digest')
+              cfg={'stage':stage,'additional_physical_archives':inputs+[{'id':a['id'],'sha256':a['digest'][7:]} for a in incoming]}
               out=Path('responses');out.mkdir(exist_ok=True);(out/(stage+'-input-parameters.json')).write_text(json.dumps(cfg))
           else:
               changed=subprocess.check_output(['git','diff','--name-only','HEAD^','HEAD'],text=True).splitlines()
@@ -244,7 +250,9 @@ jobs:
           16426989242 1b1336f4a84360496e16c2224a274635471321c83690b78e541ac43b684e1cf1 auxiliary'''.splitlines()
           items=[line.split() for line in manifest]
           items+=[(str(z['id']),z['sha256'],'auxiliary') for z in cfg['additional_physical_archives']]
-          if len(items)!=54+{'angles':1,'height':2,'fibers':4,'star':2,'radial':5,'square':6,'circles':7,'free_axes':6}[cfg['stage']]:raise ValueError('unexpected physical coefficient sets')
+          extra_sections=len(incoming)-1 if pinned and cfg['stage']=='free_axes' else 0
+          if len(items)!=54+{'angles':1,'height':2,'fibers':4,'star':2,'radial':5,'square':6,'circles':7,'free_axes':6}[cfg['stage']]+extra_sections:
+              raise ValueError('unexpected physical coefficient sets')
           for u,dest_hash,dest in items:
               if not u.isdecimal() or len(dest_hash)!=64 or any(x not in '0123456789abcdef' for x in dest_hash):
                   raise ValueError('invalid archived physical data')
@@ -255,9 +263,26 @@ jobs:
               with zipfile.ZipFile('input.zip') as z:
                   if any(Path(p).is_absolute() or '..' in Path(p).parts for p in z.namelist()):raise ValueError('invalid archive member')
                   z.extractall(dest)
+          if pinned and cfg['stage']=='free_axes':
+              root=Path('auxiliary')
+              radial=list(root.rglob('angular_radial_actual_fifth_waist_world_and_its_induced_initial_metric.json'))
+              ready=bool(radial and all('physical_height_windows' in json.loads(p.read_text()) and 'coef' in json.loads(p.read_text()) for p in radial))
+              if not ready:
+                  if any(json.loads(p.read_text()).get('steps') for p in radial):raise ValueError('cannot identify stored changed radius')
+                  cfg['stage']='radial'
+                  Path('physical-program').write_text(names['radial'])
+                  with open(os.environ['GITHUB_ENV'],'a') as out:print('FIFTH_CAP_MATERIAL_STAGE=radial',file=out)
+                  (Path('responses')/'resumed-fiber-time-parameters.json').write_text(json.dumps(cfg))
+          if cfg['stage']=='radial':
+              ends=list(Path('auxiliary').rglob('initial_convex_fibers_and_true_two_sided_control_of_every_relative_gram.json'))
+              full=[p for p in ends if 'independent' in json.loads(p.read_text())]
+              if full:
+                  if len(full)!=1:raise ValueError('ambiguous complete fiber world')
+                  out=Path('responses');out.mkdir(exist_ok=True);(out/full[0].name).write_bytes(full[0].read_bytes())
+                  with open(os.environ['GITHUB_ENV'],'a') as env:print('FIFTH_CAP_COMPLETED_FIBER=true',file=env)
           PY
       - name: Check independent material time sections 0
-        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial' && env.FIFTH_CAP_COMPLETED_FIBER != 'true'
         env:
           FIFTH_CAP_PHASE_BLOCK: '0'
         run: |
@@ -266,7 +291,7 @@ jobs:
           cd topics/visible-flex-new-mechanism/scripts
           python "$program" "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - name: Preserve the independent fiber sections 0
-        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial' && env.FIFTH_CAP_COMPLETED_FIBER != 'true'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: fifth-sphere-independent-fiber-0-${{ github.run_id }}
@@ -274,7 +299,7 @@ jobs:
           if-no-files-found: error
           retention-days: 30
       - name: Check independent material time sections 1
-        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial' && env.FIFTH_CAP_COMPLETED_FIBER != 'true'
         env:
           FIFTH_CAP_PHASE_BLOCK: '1'
         run: |
@@ -283,7 +308,7 @@ jobs:
           cd topics/visible-flex-new-mechanism/scripts
           python "$program" "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - name: Preserve the independent fiber sections 1
-        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial' && env.FIFTH_CAP_COMPLETED_FIBER != 'true'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: fifth-sphere-independent-fiber-1-${{ github.run_id }}
@@ -291,7 +316,7 @@ jobs:
           if-no-files-found: error
           retention-days: 30
       - name: Check independent material time sections 2
-        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial' && env.FIFTH_CAP_COMPLETED_FIBER != 'true'
         env:
           FIFTH_CAP_PHASE_BLOCK: '2'
         run: |
@@ -300,7 +325,7 @@ jobs:
           cd topics/visible-flex-new-mechanism/scripts
           python "$program" "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - name: Preserve the independent fiber sections 2
-        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial' && env.FIFTH_CAP_COMPLETED_FIBER != 'true'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: fifth-sphere-independent-fiber-2-${{ github.run_id }}
@@ -308,7 +333,7 @@ jobs:
           if-no-files-found: error
           retention-days: 30
       - name: Check independent material time sections 3
-        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial' && env.FIFTH_CAP_COMPLETED_FIBER != 'true'
         env:
           FIFTH_CAP_PHASE_BLOCK: '3'
         run: |
@@ -317,7 +342,7 @@ jobs:
           cd topics/visible-flex-new-mechanism/scripts
           python "$program" "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - name: Preserve the independent fiber sections 3
-        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial' && env.FIFTH_CAP_COMPLETED_FIBER != 'true'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: fifth-sphere-independent-fiber-3-${{ github.run_id }}
@@ -325,7 +350,7 @@ jobs:
           if-no-files-found: error
           retention-days: 30
       - name: Check independent material time sections 4
-        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial' && env.FIFTH_CAP_COMPLETED_FIBER != 'true'
         env:
           FIFTH_CAP_PHASE_BLOCK: '4'
         run: |
@@ -334,7 +359,7 @@ jobs:
           cd topics/visible-flex-new-mechanism/scripts
           python "$program" "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - name: Preserve the independent fiber sections 4
-        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial' && env.FIFTH_CAP_COMPLETED_FIBER != 'true'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: fifth-sphere-independent-fiber-4-${{ github.run_id }}
@@ -342,7 +367,7 @@ jobs:
           if-no-files-found: error
           retention-days: 30
       - name: Check independent material time sections 5
-        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial' && env.FIFTH_CAP_COMPLETED_FIBER != 'true'
         env:
           FIFTH_CAP_PHASE_BLOCK: '5'
         run: |
@@ -351,7 +376,7 @@ jobs:
           cd topics/visible-flex-new-mechanism/scripts
           python "$program" "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - name: Preserve the independent fiber sections 5
-        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial' && env.FIFTH_CAP_COMPLETED_FIBER != 'true'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: fifth-sphere-independent-fiber-5-${{ github.run_id }}
@@ -359,7 +384,7 @@ jobs:
           if-no-files-found: error
           retention-days: 30
       - name: Check independent material time sections 6
-        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial' && env.FIFTH_CAP_COMPLETED_FIBER != 'true'
         env:
           FIFTH_CAP_PHASE_BLOCK: '6'
         run: |
@@ -368,7 +393,7 @@ jobs:
           cd topics/visible-flex-new-mechanism/scripts
           python "$program" "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - name: Preserve the independent fiber sections 6
-        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial' && env.FIFTH_CAP_COMPLETED_FIBER != 'true'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: fifth-sphere-independent-fiber-6-${{ github.run_id }}
@@ -376,7 +401,7 @@ jobs:
           if-no-files-found: error
           retention-days: 30
       - name: Check independent material time sections 7
-        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial' && env.FIFTH_CAP_COMPLETED_FIBER != 'true'
         env:
           FIFTH_CAP_PHASE_BLOCK: '7'
         run: |
@@ -385,7 +410,7 @@ jobs:
           cd topics/visible-flex-new-mechanism/scripts
           python "$program" "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - name: Preserve the independent fiber sections 7
-        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial' && env.FIFTH_CAP_COMPLETED_FIBER != 'true'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: fifth-sphere-independent-fiber-7-${{ github.run_id }}
@@ -393,7 +418,7 @@ jobs:
           if-no-files-found: error
           retention-days: 30
       - name: Combine the independent fiber sections and their common initial route and energy forms
-        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        if: env.FIFTH_CAP_MATERIAL_STAGE == 'radial' && env.FIFTH_CAP_COMPLETED_FIBER != 'true'
         env:
           FIFTH_CAP_PHASE_BLOCK: 'finish'
         run: |
@@ -402,7 +427,7 @@ jobs:
           cd topics/visible-flex-new-mechanism/scripts
           python "$program" "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - name: Preserve the independent fiber metric and physical geometry
-        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial'
+        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'radial' && env.FIFTH_CAP_COMPLETED_FIBER != 'true'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: fifth-sphere-independent-fiber-finish-${{ github.run_id }}
