@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：a6620e2b0a3583fe4cf0094e429a34f588df96b3。
+最近读过 README 的提交：78d69caf693122be08c83a38fde4b9cb0fe734b3。
 
 ## 近期已证明
+
+- **R2119-the-determinant-paired-original-angles-and-the-positive-sign-at-every-full-split-auxiliary-quartic-type**（已证明）：[完整证明](results/R2119-the-determinant-paired-original-angles-and-the-positive-sign-at-every-full-split-auxiliary-quartic-type.md)。满像辅助素 d、pd≡3 mod4。四次型 V_d 与原角、CM 形式的张量在 determinant 与 genus 扭下相同。p≡3 时任一原角均正号且整延拓；p≡1、d∤p+1 时每个二维原角均正号，已含 d 处分歧。
 
 - **R2119-a-two-primary-hasse-principle-on-the-adjacent-isogenous-factor-for-all-the-moving-shift-and-integral-dyadic-families**（已证明）：[完整证明](results/R2119-a-two-primary-hasse-principle-on-the-adjacent-isogenous-factor-for-all-the-moving-shift-and-integral-dyadic-families.md)。带号相邻同源因子的二幂挠点，在 v₂d 偶、含惰性 3 mod4 歧素或无奇支撑时各层 H¹ 与 H² 满足 Hasse 原理。其余层至多一维，涵盖前述所有四降密度族的两侧。
 
@@ -20,12 +22,10 @@
 
 - **R2119-fourth-descent-equidistribution-at-a-genuine-gaussian-shifted-prime-with-the-directed-frobenius-congruence-imposed**（已证明）：[完整证明](results/R2119-fourth-descent-equidistribution-at-a-genuine-gaussian-shifted-prime-with-the-directed-frobenius-congruence-imposed.md)。移动 ℓ=A²+B²、p|B、(A/p)=−1 的真实高斯移位分裂素。在保原二降与局部零类的指定 Frobenius 条件下，全部四次交替矩阵等分布。
 
-- **R2119-large-angular-order-and-nonzero-primitive-gaussian-weight-one-values-at-every-original-cartan-graph**（已证明）：[完整证明](results/R2119-large-angular-order-and-nonzero-primitive-gaussian-weight-one-values-at-every-original-cartan-graph.md)。原图极化上的非零高斯权一角字符比的共同核含于 μ₄，全部奇素幂均被看见，最大角阶 ≫log p。每个原图在指定标记平移上有无界多个不同本原形式取非零值。
-
 ## 当前缺口和工作文件
 
-野二余支的候选二次类须再判精确存在性；原点的消去仍需局部 Kummer。
+非可解辅助表示不能由全实域或 CM 域的有限角色诱导直接替代，仍缺相应解析秩和实际秩的桥梁。
 
-进一步刻画二进像与相邻模 Hasse 核的实际候选。
+先把这些正号精确对应到原点产生的实际 Mordell–Weil 表示，并寻找独立的秩上界。
 
-类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。
+类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端仍离线，限流解除后使用远端稀疏检出恢复推送。

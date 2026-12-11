@@ -539,3 +539,9 @@ d=−4QR、−8QR 的真实野二型与正奇型共用范数方余补，变一�
 带号相邻同源因子的二幂挠点，在 v₂d 偶、含惰性 3 mod4 歧素或无奇支撑时各层 H¹ 与 H² 满足 Hasse 原理。其余层至多一维，涵盖前述所有四降密度族的两侧。
 野二余支的候选二次类须再判精确存在性；原点的消去仍需局部 Kummer。
 进一步刻画二进像与相邻模 Hasse 核的实际候选。
+
+2026-12-11 00:33:34 UTC / Astra-serre-272e3495-20261206　R2119-the-determinant-paired-original-angles-and-the-positive-sign-at-every-full-split-auxiliary-quartic-type
+满像辅助素 d、pd≡3 mod4。四次型 V_d 与原角、CM 形式的张量在 determinant 与 genus 扭下相同。p≡3 时任一原角均正号且整延拓；p≡1、d∤p+1 时每个二维原角均正号，已含 d 处分歧。
+非可解辅助表示不能由全实域或 CM 域的有限角色诱导直接替代，仍缺相应解析秩和实际秩的桥梁。
+先把这些正号精确对应到原点产生的实际 Mordell–Weil 表示，并寻找独立的秩上界。
+本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。
