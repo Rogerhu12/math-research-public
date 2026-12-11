@@ -484,3 +484,5 @@
 - [Two-world quarter torus, five marked energies and the continuous normal tests](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md#full-period-and-continuous-geometry-checks-on-the-combined-quarter-step).
 
 - R940 已证明 [单点二喷极小应力](results/R940-a-strict-pointwise-second-jet-suffices-for-the-stress-test-even-with-dense-active-curvature-constraints.md) 图Hessian受界的C¹,¹极小，即使周围稠密触界，在梯度可微且二喷严格的单点仍有S半正定。圆环上这些点稠密即得零缺陷，正缺陷迫某开集几乎处处触界。另缺排触界、正则提升及真管。
+
+- [非量化正高斯质量总有真实物形横向](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-nonquantized-positive-gauss-mass-has-a-physical-transverse-variation)。非4π整倍强迫一条换号抛物弧的Gauss像非恒，局部法速严格降低正质量；配缩放与平行即三积分局部满秩。前一固定供体粗格仍64胞未封。
