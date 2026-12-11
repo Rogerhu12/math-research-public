@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-every-genuine-ternary-hecke-block-in-b2-has-infinite-order",
+  "summary": "B2 的每个真实三次细块在所有允许 p、全部高度和两种 v₃u 情况下都位于 A₁ 的无挠三进形式群，并且 Kummer 值非零。因此每块无限阶，3∥p+1 时至少一条指定有理 Mordell 特征迹无限阶，全部旧整高度例外和挠点候选已消去。",
+  "gap": "尚须排除这些由同一原 E 实现的无限阶点与同时二三下降。B2 原曲线并未因辅助点无限阶而排除，变化 Mordell 系数和实际域仍需统一约束。",
+  "more": "继续研究原始细块的整下降和原曲线的全局约束，同时推进共同 Eisenstein 商上的原点与 CM 比较。",
+  "msg": "prove every actual ternary Hecke block in B2 is nontorsion at every height"
+ }
+]
