@@ -83,3 +83,28 @@ The [directed source](https://github.com/Rogerhu12/math-research-public/blob/cdc
 `227dc7a97279ae222866d5a52d3290d1be1dda2db1556a480c4737decfa8a58e`.
 
 Its complete directed output `directed-mirrors.json` has SHA-256 `851fbca4928fc3ba1eacb0b690629fd8cce4dfc88503f94518b810aa2e17b9c5`.
+
+## Whole-time length enclosure for a new explicit physical interpolation
+
+Use the literal corrected support fields on the 17 clocks, joined by affine interpolation of their support coefficients on each of the 16 closed time slabs. The prescribed waist is itself affine. This defines an explicit physical family which need not coincide with a different nonlinear implicit-root family between the knots. The statements here refer to this interpolation.
+
+On one time slab use the local clock $b\in[0,1]$. The two axis support baselines are independent of time. Put $U=h_u$, $V=\Delta h_u$ on one axis, where $\Delta$ is the endpoint difference. With $z'=D\cos(\pi u/2)$ one has
+\[
+ 0\le\frac{d^2}{db^2}\int_0^1\sqrt{z'^2+U^2}\,du
+    =\int_0^1\frac{z'^2V^2}{(z'^2+U^2)^{3/2}}\,du
+    \le\frac1D\int_0^1\frac{V^2}{1-u}\,du.
+\]
+Here $U$ is evaluated at the local clock, $D=1.424\pi/2>2.23681$, and the sine chord inequality applies. The varying support has zero jets through order two at the pole, so $V=O((1-u)^2)$. The integrable majorant justifies the differentiation. For a function with $0\le L''\le B$ on $[0,1]$, the chord lies between $L$ and $L+B/8$, by comparison with the quadratic $Bb(1-b)/2$.
+
+Run 48748108814 computed the final bound in exact rational arithmetic on each of the 32 mirror/slab pairs. More precisely, on spans other than the last one it replaces $1-u$ in the denominator by its minimum and integrates the exact square of the velocity-difference polynomial. On the last span it divides the square by $1-u$ exactly before integrating. The maximum loss relative to the chord is below $1.224727\cdot10^{-7}$.
+
+Write $L_0$ for the corrected long physical length at time zero. Including the previous directed endpoint comparison yields for every clock and both mirrors
+\[
+ |L_i(t)-L_0|<1.224787\cdot10^{-7},\qquad
+ |(L_i(t)/L_0)^2-1|<1.085646\cdot10^{-7}.
+\]
+The 17 previously certified values are used directly. The [continuous calculation](https://github.com/Rogerhu12/math-research-public/blob/5563d268bd3e5ba082c7f0cadadae10c8603d824/topics/visible-flex-new-mechanism/scripts/r940_enclose_complete_mirror_lengths_of_the_literal_cap_fields_and_test_every_common_tensor.py) with [its parameters](https://github.com/Rogerhu12/math-research-public/blob/5563d268bd3e5ba082c7f0cadadae10c8603d824/topics/visible-flex-new-mechanism/computations/20261211-directed-mirror-lengths-of-the-real-endpoint-fields.json) produced artifact 16500859804 with archive SHA-256
+
+`17e53608a279c7881c252855419fbf84adbf0b40e439c06ad176db885753333c`.
+
+The output `continuous-actual-meridians.json` has SHA-256 `6b09c0ebea7df09468b485519ae4fee53ab680322150cb0d8be5a3a669b07339`.
