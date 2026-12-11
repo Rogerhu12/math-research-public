@@ -1,0 +1,49 @@
+name: Full separation of the two signed center sets on the moving annulus
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261211-two-offset-centers-across-changes-of-ruling-on-the-continuous-even-band.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  rolling_disk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 195
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_opposite_normal_centers_and_the_true_initial_diameter_budget_over_the_whole_rolling_annulus.cjs
+            /topics/visible-flex-new-mechanism/computations/20261211-two-offset-centers-across-changes-of-ruling-on-the-continuous-even-band.json
+            /topics/visible-flex-new-mechanism/scripts/r940_four_midpoint_conditions_and_the_whole_moving_jet_of_the_one_free_lid.cjs
+            /topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_flat_material_strip_around_the_scaled_moving_roll_by_changing_rulings.cjs
+            /topics/visible-flex-new-mechanism/scripts/r940_physical_repair_of_the_four_normal_ball_gaps_on_a_closed_material_ribbon.cjs
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_four_equation_rolling_family_on_the_entire_time_interval.cjs
+      - name: Recover the half-turn parent
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16470924962/zip" > parent.zip
+          echo '9682db7521268853bc0403da93a6345f554af388828ea344e4c704d4764dcdd3  parent.zip' | sha256sum -c -
+          mkdir -p annulus
+          unzip -p parent.zip 'family.json' > 'annulus/family.json'
+          echo '7a0ff8592946a376f90b923d4cfbe8eabe03910d568466e55a95d4033fef491a  annulus/family.json' | sha256sum -c -
+      - name: Check both translated sheets and the initial width budget
+        run: node 'topics/visible-flex-new-mechanism/scripts/r940_opposite_normal_centers_and_the_true_initial_diameter_budget_over_the_whole_rolling_annulus.cjs' 'topics/visible-flex-new-mechanism/computations/20261211-two-offset-centers-across-changes-of-ruling-on-the-continuous-even-band.json' reports
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: inner-outer-centers-of-the-rolling-cylinder-${{ github.run_id }}
+          path: reports/
+          retention-days: 30
