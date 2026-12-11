@@ -42,7 +42,7 @@
 
 [两盘能量实物导数](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md) 严证同一四根修管球规定腰钟及上盘下，任意内标和共同g必误>.00575079880。须真改端点。
 
-[整盖正则保角坐标](results/R940-a-regular-logarithmic-disk-a-linear-conformal-system-and-an-exact-finite-Gram-test.md) 固定实物使保角二式线性，完整相对谱由面积对数与奇异值比精确给出，极腰正则。
+[单一有号曲率测度](results/R940-one-signed-gaussian-measure-gives-uniform-whole-sphere-control-from-weak-moments-under-a-thickness-bound.md) 镜球等腰长，只钉半转极与一腰标。归一保角盘上K dA用双对数势恢复全g；管、面积和三点分离给统一余项，全时弱矩趋同即整球谱一致趋同，有有限多项式上界。
 
 [共同密度完整消元](results/R940-eliminating-the-whole-common-density-with-sharp-area-and-length-windows.md) 同材半径两谱包络给尖锐最小误；加精确面积和长度只需截断倒径与阈值两窗，严格可行时保极腰喷。
 
