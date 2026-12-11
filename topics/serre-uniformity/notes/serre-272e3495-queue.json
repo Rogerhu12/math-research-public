@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-exact-local-inertia-and-fewer-global-division-inputs-at-a-supersingular-fixed-target",
+  "summary": "辅助椭圆曲线 A 在 p 也超奇异时，所有高层原标记在局部挠点域上产生的 Kummer 群全部来自惯性，初层次数 p²，全塔初等指数为 0 与各 ⌊iδ⌋。利用局部二次整数环，仅需 e+⌊log_{p²}(D_b/(2e(1−p^{−2})))⌋ 个全局组合。",
+  "gap": "辅助曲线可能普通，须另行区分剩余 p 挠和有限平坦扩张的局部行为。",
+  "more": "比较普通分支的形式群与剩余群，尤其加入挠点域后尚存的惯性平移。",
+  "msg": "Compute the local inertia at supersingular targets and compress global inputs"
+ }
+]
