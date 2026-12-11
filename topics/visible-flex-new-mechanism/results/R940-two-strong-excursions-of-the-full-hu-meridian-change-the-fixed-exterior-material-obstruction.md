@@ -243,3 +243,29 @@ At any \(0<\epsilon<1\), both Loewner bounds hold exactly when \(1-\epsilon\le s
                  \sqrt{\frac{\epsilon(s_1-1+\epsilon)}{1-\epsilon}}\right\}.
 \]
 For a specified value of \(\beta(r)\), intersecting all these intervals imposes one necessary and sufficient pointwise interval on \(\beta'(r)\). The derivative must belong to a single integrated phase with the pole and side conditions. In the preceding arc test, the additive term \(-\ell\beta'\) in \(h\) cancels between the two endpoints. The angle \(\beta(r)\) still changes the sampled initial \(W_0,S_0\).
+
+Forty actual physical and material updates with this radial phase brought the terminal full-metric discrepancy to .12946038. The signed terminal witnesses were .11189750 and 1.00984482. The largest registered discrepancy on the independent time interpolation was .13927792, compared with .14911809 in the preceding seven-harmonic physical movie. That interpolation still has a sampled focal ratio 1.00150837. The centered test of the phase and phase-derivative load differed by less than \(3.34\,10^{-10}\). [The complete physical and material coefficients of the fortieth update](https://github.com/Rogerhu12/math-research-public/actions/runs/48797953269), ZIP SHA256 ec8ed618ff43142f1f893e6ec1ca4032eb12c19aca772d15a1154eb1a55c5ee0.
+
+### What radial rigid motions can change on a noncircular latitude
+
+Use the normalized arclength clock above. Write \(T=X_u/|X_u|\), and let \(W,S\) denote the signed cross coefficient and squared transverse speed in that clock. Bend the actual cap by
+\[
+Y(r,u)=R(r)X(r,u)+d(r),\qquad R^TR'v=\omega\times v,\qquad v_0=R^Td'.
+\]
+This keeps the angular speed at each point. At the two ends one may prescribe constant poses on open collars. In particular the flat inner disk can acquire a genuine independent pose on either side while the outer attaching circle and its full two-jet stay fixed. For \(Y\), the change in \(W\) is exactly \(T\cdot v_0+(X\times T)\cdot\omega\). At any one radius and a specified normalized phase \(\gamma\), a comparison of relative Gram size \(\epsilon\) therefore requires
+\[
+ \left|W-W_0(\xi-\gamma)
+       + T\!\cdot v_0+(X\times T)\!\cdot\omega+\ell\gamma'\right|
+ \le \epsilon\sqrt{S_0(\xi-\gamma)}.
+\]
+Here \(\ell=|\Gamma_r|/(2\pi)\) denotes the latitude circumference divided by \(2\pi\); \(\Gamma_r\) in this notation is the whole latitude at radius \(r\). The formula follows by taking the off-diagonal entry in the initial orthonormal frame. All seven unknown real rates are common to the whole latitude. At fixed \(\gamma\), project \(W-W_0(\cdot-\gamma)\) off the span of the seven real columns \(T,X\times T,1\) in normalized angular \(L^2\). Its residual norm divided by \(\sqrt{\langle S_0\rangle}\) is a necessary lower bound. Minimizing this bound over \(\gamma\) allows every positively oriented exact-arclength registration of that circle and arbitrary radial center and orientation velocities. Its realization on several circles would also require a common differentiable path for each pose and phase.
+
+For the finite computation, use an odd number \(n\) of equally spaced normalized arclength stations. Interpolate \(W_0,S_0\) by the trigonometric polynomials at these stations. For any \(\gamma\), the sampled mean of the shifted \(S_0\) is unchanged. The angular \(L^2\) phase speed of \(W_0\) is \(\big(\sum k^2|\widehat W_{0,k}|^2\big)^{1/2}\), by discrete orthogonality. Orthogonal projection contracts this norm. Sampling \(M\) equally spaced phases thus costs at most \(\pi\big(\sum k^2|\widehat W_{0,k}|^2\big)^{1/2}/M\) in the residual norm. The reported finite value applies to the numerical interpolants. A continuous obstruction for the actual cap also requires errors for coordinate inversion, trigonometric interpolation and the linear projection.
+
+For the independently moving plate calculation the pose uses three radial cutoffs. Each equals one on an open inner disk and zero on an open outer annulus. Their fixed transition intervals are \((.042,1.048),(.078,.641),(.46,1.045)\). Each adds three scalar Euler-angle fields and three translations. This yields six independently adjustable rigid parameters on each physical polar plate as well as different transition profiles away from the plate. All six derivatives of the position use the actual products of rotations, including \(2R'X_r+R''X+d''\) in \(Y_{rr}-RX_{rr}\). At \(t=0\) every new coefficient vanishes. The source separately integrates area, oriented total mean curvature and volume difference against the frozen two-cap initial position. The common waist side cancels in all three differences. Its quadrature uses the physical positions, first derivatives and second derivatives before changes of angular material chart.
+
+A second necessary condition controls the six actual rigid rates. Put \(P=I-TT^T\), \(B\xi=v_0+\omega\times X\), and average in normalized arclength. The upper Schur constraint gives
+\[
+ \big\langle|P(X_r+B\xi)|^2\big\rangle\le(1+\epsilon)\langle S_0\rangle .
+\]
+The right side is independent of \(\gamma\). The minimum of the left side over the six rates is a linear least-squares problem. On any simple, regular, noncircular closed latitude the Gram matrix of \(PB\) is positive definite. In fact a rate in its kernel is a Euclidean Killing field tangent everywhere to the latitude. Its complete rigid flow must preserve that compact curve, hence fixes the curve's arclength centroid. Any nonzero such field generates rotations about an axis through that fixed point. The circular orbit of a point away from the axis is open and closed in the connected regular curve and therefore equals the whole latitude. A circle has exactly the single tangent rotational generator. These are one-latitude necessary bounds. Integrating compatible rates, satisfying the radial lower metric bound and paying all actual physical contacts impose further requirements.
