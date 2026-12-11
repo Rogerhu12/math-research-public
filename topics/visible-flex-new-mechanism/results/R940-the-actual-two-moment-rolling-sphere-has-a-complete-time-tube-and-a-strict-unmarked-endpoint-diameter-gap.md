@@ -285,3 +285,25 @@ Three refinements gave 1,300, 5,140 and 20,500 faces per sphere. Each of the nin
 At the finest resolution the identity rotation gave maximum absolute log relative eigenvalue .616218 at the half phase and .609736 at the terminal phase. The two terminal material-fit lower bounds were .482798 and 2.81313. A second rotation gave terminal displacement bounds 3.60590 and 4.50917, with maximum absolute logarithmic metric error 2.62513. Thus the rotation giving the smaller measured distortion fails the requested pair of material displacements, whereas the alternative still needs a substantial physical or material correction. These are tests on the triangulated approximations. They do not transfer the earlier ten-label displacement proof to new correspondences.
 
 [The nine sphere charts and paired physical positions with the actual witness weights](https://github.com/Rogerhu12/math-research-public/actions/runs/48744703378/artifacts/16500322327). ZIP SHA-256 `128abf8c8e08140801d5d2a604da9588a2fe9d34ce44d1775dd5e2f791cad1be`.
+
+## Physical repair at the independently recovered addresses
+
+The three previous smooth sections were changed in physical space at the measured high-curvature locations. At a center (c), use scalar radial changes given by the fourth power of a truncated affine function of (p\cdot c), multiplied by a constant or one of the three tangential quadratic forms in (p). The changes have continuous derivatives through order three across each support boundary. The actual radius, spherical gradient and spherical Hessian enter both principal-curvature inequalities. Compact supports avoid the ten marked neighborhoods, the common material saddle center and the two terminal axial width rays. For each step both curvatures were reevaluated on every smooth address saved at that time.
+
+| Time | Physical addresses | Accepted steps | Previous sampled focal maximum | New sampled maximum | Remaining addresses above 1 |
+|---|---:|---:|---:|---:|---:|
+| 0 | 1270 | 3 | 1.442662 | .9997450 | 0 |
+| 1/2 | 1271 | 1 | 1.454125 | 1.208132 | 19 |
+| 1 | 1272 | 1 | 1.155651 | .9966824 | 0 |
+
+The radius used in this table is .969861. The upper bounds on the sums of the individual radial displacements were approximately .075, .075 and .0119993. The maximum permitted tube radius must be calculated from the changed initial sphere's own diameter. A bound obtained only by adding twice .075 to its previous diameter upper estimate gives a required working radius below .985. It does not justify using .969861 as the final verification radius. The midpoint section still fails even the lower working test. The three reported minima of Gauss curvature are −.17522, −.36408 and −.30680.
+
+Here is a sharper complete-sphere displacement budget for further physical corrections. For an exactly unit center (c), tangential symmetric (A) with (Ac=0), cap radius (d), (a=1-\cos d), and (x=(1-(1-p\cdot c)/a)_+),
+\[
+  \left|x^4\,p^TAp/2\right|
+  \leq \lVert A\rVert a\,x^4(1-x)
+  \leq \frac{256}{3125}\,\lVert A\rVert a .
+\]
+The first inequality uses (1-(p\cdot c)^2\le 2a(1-x)) on the support. The second maximizes at (x=4/5). For numerical centers and quadratic coefficients one must also pay their unit-length and tangency defects. This budget allows the signed contributions of a previously accepted coefficient and its new correction to cancel at the coefficient level.
+
+[Three complete physical correction fields and the retained physical focal tests](https://github.com/Rogerhu12/math-research-public/actions/runs/48746254549/artifacts/16500299112). ZIP SHA-256 `f5727992565e08fdd3bf04e71a46914c86ce89df4eb0f4b42d747244e302d3f1`.

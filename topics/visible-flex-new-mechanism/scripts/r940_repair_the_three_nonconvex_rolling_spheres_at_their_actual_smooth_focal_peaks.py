@@ -17,7 +17,7 @@ def additions(p,E,centers,radii,A,const):
     return tuple(np.stack(z,axis=1) for z in zip(*bank))
 
 
-def run(q,raw,original,smaller,larger,extra,out,phase):
+def run(q,raw,original,smaller,larger,extra,out,phase,parent=None):
     p=np.vstack((raw['p'],raw['guard_p'],extra['p']))
     E=np.stack([tangent(v) for v in p])
     base=tuple(np.concatenate((raw[i],raw[j],extra[k])) for i,j,k in
@@ -26,12 +26,17 @@ def run(q,raw,original,smaller,larger,extra,out,phase):
     radius=q['tube'];center=original['center'];width=larger['width_dirs'] if larger is not None else np.empty((0,3))
     protected=np.vstack((raw['p'][-10:],center,width))
     peak=lambda z: np.max(np.abs(tensors(*z)[2]),axis=1)*radius
-    f0=peak(z);initial=float(f0.max());selected=[]
+    if parent is None:
+        prev=np.zeros(0);Zp=z;prior=[[] for _ in range(4)]
+    else:
+        prev=parent['coeff'];prior=[list(parent[k]) for k in ('centers','radii','quadratic','constant')]
+        Zp=applied(z,additions(p,E,*[parent[k] for k in ('centers','radii','quadratic','constant')]),prev)
+    f0=peak(Zp);initial=float(f0.max());selected=[]
     for i in np.argsort(f0)[::-1]:
         if f0[i]<q['seed_threshold']:break
         if not selected or max(p[selected]@p[i])<np.cos(q['separation']):selected.append(i)
         if len(selected)>=q['limit']:break
-    C=[];R=[];AA=[];cc=[];bounds=[]
+    C,R,AA,cc=prior
     for i in selected:
         v=p[i];dist=np.min(np.arccos(np.clip(protected@v,-1,1)))
         t0,t1=E[i].T
@@ -40,11 +45,15 @@ def run(q,raw,original,smaller,larger,extra,out,phase):
             if r<.012:continue
             for k,M in enumerate(Ms):
                 C.append(v);R.append(r);AA.append(M);h=r*r/5 if k==3 else 0.;cc.append(h)
-                bounds.append(h if h else .5*np.sin(r)**2)
-    C,R,AA,cc,bounds=map(np.asarray,(C,R,AA,cc,bounds))
+
+    C,R,AA,cc=map(np.asarray,(C,R,AA,cc))
+    # Each quadratic is tangent at the cap center. Writing t for its taper
+    # coordinate bounds t^4(1−t) by 256/3125. Pay the literal tangency defect.
+    un=C/np.linalg.norm(C,axis=1)[:,None];normal_part=np.linalg.norm(np.einsum('nij,nj->ni',AA,un),axis=1)
+    bounds=abs(cc)+np.linalg.norm(AA,ord=2,axis=(1,2))*(1-np.cos(R))*256/3125+2*normal_part+2e-11
     if not len(C):raise ValueError('no nonprotected new true focal directions')
     bank=additions(p,E,C,R,AA,cc)
-    coef=np.zeros(len(C));history=[]
+    coef=np.r_[prev,np.zeros(len(C)-len(prev))];history=[]
     n=len(C);train=(np.arange(len(p))%5!=3)|(f0>=.995)
     for it in range(q['iterations']):
         now=applied(z,bank,coef);cost=peak(now);imax=int(np.argmax(cost))
@@ -53,12 +62,15 @@ def run(q,raw,original,smaller,larger,extra,out,phase):
         cg,mg,_,_=local_prices(tuple(v[active] for v in now),tuple(v[active] for v in bank),radius)
         # Margins for all signed normal curvatures; epigraph permits partial repair.
         # The global sum of absolute maximum scalar displacements is bounded for the accumulated field.
-        A=np.c_[cg,-cg,-np.ones(len(cg))]
-        rhs=mg.copy();dmax=q['amplitude_bound']-abs(coef)@bounds
-        A=np.vstack((A,np.r_[bounds,bounds,0.],np.r_[np.ones(2*n),0.]))
-        rhs=np.r_[rhs,max(0.,dmax),q['coefficient_trust']]
-        sol=linprog(np.r_[np.full(2*n,q['l1_penalty']),1.],A_ub=A,b_ub=rhs,
-                    bounds=[(0,q['component_trust'])]*(2*n)+[(0,None)],method='highs')
+        from scipy.sparse import csr_matrix,hstack,vstack,eye
+        Z=csr_matrix((len(cg),n));Id=eye(n,format='csr');O=csr_matrix((n,1));D=csr_matrix(cg)
+        A=vstack([hstack([D,-D,Z,-np.ones((len(cg),1))]),
+                  hstack([Id,-Id,-Id,O]),hstack([-Id,Id,-Id,O]),
+                  csr_matrix(np.r_[np.zeros(2*n),bounds,0.][None,:]),
+                  csr_matrix(np.r_[np.ones(2*n),np.zeros(n+1)][None,:])],format='csr')
+        rhs=np.r_[mg,-coef,coef,q['amplitude_bound'][phase],q['coefficient_trust']]
+        sol=linprog(np.r_[np.full(2*n,q['l1_penalty']),np.full(n,1e-8),1.],A_ub=A,b_ub=rhs,
+                    bounds=[(0,q['component_trust'])]*(2*n)+[(0,None)]*(n+1),method='highs')
         if not sol.success:break
         step=sol.x[:n]-sol.x[n:2*n]
         for tau in (1.,.5,.25,.125,.0625,.03125):
@@ -93,10 +105,11 @@ def main():
     q=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True,parents=True)
     raw,sp,prev,extra=map(Path,sys.argv[3:7]);rr=sorted(raw.rglob('phase-*-complete-material-rays.npz'));pa=sorted(raw.rglob('physical-nonconvex-*.npz'))
     sc=sorted(sp.rglob('physical-spectral-step-*.npz'));st=sorted(prev.rglob('new-spatial-spectrum-and-curvature-phase-*.npz'));dd=sorted(extra.rglob('additional-true-shell-jets-*.npz'))
+    pr=sorted(Path(sys.argv[7]).rglob('repaired-smooth-rolling-section-*.npz')) if len(sys.argv)>7 else []
     assert len(rr)==len(pa)==len(dd)==3 and len(sc)==len(st)==2
     reports=[]
     for j in range(3):
-        reports.append(run(q,np.load(rr[j]),np.load(pa[j]),np.load(sc[j-1]) if j else None,np.load(st[j-1]) if j else None,np.load(dd[j]),out,j))
+        reports.append(run(q,np.load(rr[j]),np.load(pa[j]),np.load(sc[j-1]) if j else None,np.load(st[j-1]) if j else None,np.load(dd[j]),out,j,np.load(pr[j]) if pr else None))
         (out/'physical-curvature-and-budget.json').write_text(json.dumps(reports,indent=2))
 
 

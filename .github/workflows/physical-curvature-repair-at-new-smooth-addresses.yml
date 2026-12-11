@@ -85,8 +85,14 @@ jobs:
           run-id: 48741330541
           github-token: ${{ github.token }}
           path: dense
+      - uses: actions/download-artifact@v4
+        with:
+          name: three-physically-repaired-rolling-spheres-with-protected-width-and-two-signed-marks
+          run-id: 48746254549
+          github-token: ${{ github.token }}
+          path: previous_repair
       - name: Repair actual physical jets and measure all retained smooth addresses
-        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_repair_the_three_nonconvex_rolling_spheres_at_their_actual_smooth_focal_peaks.py topics/visible-flex-new-mechanism/computations/20261211-local-true-curvature-repair-at-the-dense-rolling-sphere-addresses.json report physical_parent spectral_parent updated dense
+        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_repair_the_three_nonconvex_rolling_spheres_at_their_actual_smooth_focal_peaks.py topics/visible-flex-new-mechanism/computations/20261211-local-true-curvature-repair-at-the-dense-rolling-sphere-addresses.json report physical_parent spectral_parent updated dense previous_repair
       - uses: actions/upload-artifact@v4
         if: always()
         with:

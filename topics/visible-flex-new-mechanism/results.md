@@ -496,3 +496,5 @@
 - [全结点改形闭环面的连续法管](results/R940-a-saved-world-and-material-direction-lowers-both-extreme-registered-strains-on-the-ninth-torus.md#complete-normal-tube-for-the-changed-all-knot-world)。新初径<2.588685457042，332段全部通过，双签>.30750805/.57579168D₀、像差>.18847785；五截面严迫任同伦共度量误差>.05091732706。
 
 - [真密二喷与自由中心球图](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#additional-true-smooth-normal-addresses)。三非凸相1038–1040处真焦峰1.443/1.454/1.156，旧小网漏峰。自由三相球图零翻面，末合法宏转角采样log谱仍2.625。另[两张字面三角整球](results/R940-four-marked-values-on-a-closed-sphere-produce-an-unregistered-torus-period-bound-for-every-common-metric.md#a-strict-error-floor-on-the-two-literal-triangular-spheres)任保四标注册的共同误差严大于379/2379，原光滑世界尚需自己的整能。
+
+- [原1038个以上平滑地址上的新物理二喷修形](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#physical-repair-at-the-independently-recovered-addresses)。初/半/末3/1/1实步在1270–1272点把.969861焦峰降至.999745/1.208132/.996682，半相仍19个超。改初形须按新初径付管。

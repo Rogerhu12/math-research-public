@@ -1,17 +1,23 @@
 {
-  "tube": 0.969861,
-  "seed_threshold": 0.965,
-  "separation": 0.105,
-  "limit": 42,
+  "tube": 0.988,
+  "seed_threshold": 0.974,
+  "separation": 0.072,
+  "limit": 44,
   "patch_radii": [
-    0.21,
-    0.46
+    0.15,
+    0.28,
+    0.52
   ],
-  "iterations": 20,
+  "iterations": 26,
   "l1_penalty": 0.00003,
-  "coefficient_trust": 8,
-  "component_trust": 1.2,
-  "amplitude_bound": 0.075,
-  "accept": 0.997,
-  "exchange": 18
+  "coefficient_trust": 18,
+  "component_trust": 2,
+  "amplitude_bound": [
+    0.07500001,
+    0.43,
+    0.075
+  ],
+  "accept": 0.9966,
+  "exchange": 32,
+  "continued": true
 }
