@@ -30,11 +30,11 @@
 
 ## C exact jet extension
 
-第五球初帽八次有界改形后，$D_0<2.065$，整腰曲率半径 $>.206423$；同相末材宏超 $.3D_0$ 至少 $.00252292$，去标见证 $>.30944491$。旧114初形和旧终腰由离轴双标排到 $\epsilon>.01520826$。[整腰与标记路](results/R940-the-signed-changing-waist-of-the-fifth-sphere-has-a-free-registration-path-and-rolling-width-test.md)。
+第五球初帽 $D_0<2.065$，全腰曲率半径 $>.206423$；末材宏超 $.3D_0$ 至少 $.00252292$，去标见证 $>.30944491$。[整腰与旧114禁标](results/R940-the-signed-changing-waist-of-the-fifth-sphere-has-a-free-registration-path-and-rolling-width-test.md)。
 
-当前整帽竖向半步的独立三Gram谱、焦比、法球超额为 $.62749023,1.19108034,.04193008$。两次 $1/16$ 水平纤维后，8段独立三值 $.62759063,1.17342494,.04193298$；[保存实物已接自由轴](../../.github/workflows/exact-fifth-sphere-radial-continuation-from-the-completed-fiber-world.yml)。新自由轴与初片刚姿同时价腰、两帽和跨帽足，缺全时共靶1ppm及整管。[实际全帽与姿态公式](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md)。
+[第五球真实极点与两帽](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md)：还原初极XYZ与逐时平移后，两极相隔约2.01至2.12，旧重合已撤。现整帽零复制峰为谱差 .619807、焦比1.079361、普通足1.046745，完整三向步降谱至 .604534 时焦升1.216915。新[宽紧支物理修正](scripts/r940_repair_the_measured_focal_and_ordered_contact_sites_of_the_complete_fifth_sphere_with_broad_temporal_world_jets.py)接真实六喷及两端足，全时1ppm和整管仍缺。
 
-[闭合双模球](results/R940-a-complete-thick-reference-with-two-flat-ports-can-preserve-the-tight-two-mode-core-and-have-positive-meridian-excess.md)：旧径规材幅比<.179；新大坡双端2/3模已严证，但1ppm任两帽同外壳，即使重登记仍不足.30D。改[第二外坡](results/R940-two-strong-excursions-of-the-full-hu-meridian-change-the-fixed-exterior-material-obstruction.md)。
+[闭合Hu双模球](results/R940-a-complete-thick-reference-with-two-flat-ports-can-preserve-the-tight-two-mode-core-and-have-positive-meridian-excess.md)单坡固定外壳的任两帽未达 .30D；[第二外坡](results/R940-two-strong-excursions-of-the-full-hu-meridian-change-the-fixed-exterior-material-obstruction.md)已配正则2、3模。两外向活动帽的参考 $D<2.894012$, reach≥.29；各自旋转时同一非零倾平盘用双点消全刚姿可证去标正距，真实有限物的谱和材幅另价。
 
 ## D cap　Bour 环面的共同度量
 
