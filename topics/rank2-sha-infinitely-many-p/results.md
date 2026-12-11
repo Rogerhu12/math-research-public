@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2134（The exact total degree cost of simultaneously principalizing independent full angular marks）**。在惰性和分裂两型素数，对 k 个完整实标记的兼容独立方向，令 q 为模去两点评价后的秩。任意多张、任意阶的二亏格基上循环 étale 盖同时主化它们的最小总对数次数等于 (k+q)m+O(1)，即使任许次数与 p 互素的常数扩张。核心是每一张盖的所有可杀类均由一个平衡型上界生成元控制，其两旧三次投影在共同障碍商中有相同的像。若整个 Hom 能在无界深度节省至 4m−ω(1)，则原通常 p 主部有限。[完整证明](results/R2134-the-exact-total-degree-cost-of-simultaneously-principalizing-independent-full-angular-marks.md)。
+
 - **R2133（One arbitrary cyclic cover detects the full real Brauer mark at both splitting types）**。在惰性和分裂两型素数，完整实 Brauer 标记经一张任意二亏格基上循环 étale 盖所能主化的兼容向量恰是两点评价张成空间。非点向量在任意单盖上至少保留 p^{m−O(1)} 的阶；允许任意额外常数扩张时损失不超过其次数的 p 估值，并由局部可解亏格一扭子的周期等于指数给出同阶反向构造。两张显式正负盖总能主化任何单个标记。[完整证明](results/R2133-one-arbitrary-cyclic-cover-detects-the-full-real-brauer-mark-at-both-splitting-types.md)。
 
 - **R2135（Fixed derived length at the very first division field as the study prime varies）**。对每个固定 h，在所有充分大惯性 p 以及除每倍区间 O_h(√X) 外的普通 p，原通常主部无限迫使首个裸除点域 K(E[p]) 的 Hilbert p-类域塔有导出长度大于 h、指数为 p 的有限商。普通单 CM 槽域亦适用。[完整证明](results/R2135-fixed-derived-length-at-the-very-first-division-field-as-the-study-prime-varies.md)。

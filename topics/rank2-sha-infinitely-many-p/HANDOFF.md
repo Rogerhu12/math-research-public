@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b96fe38f548e8a5d4aba653f103c3ec322531568
+最近读过的提交：c917822c86f5c296e719ad6fa12485803b032591
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -26,10 +26,6 @@
 
 ## 新增数学结论
 
-### R2122：All unramified copies of one division extension over the single field of a rational point
-
-取一个固定非挠有理点的全部除点域 M。对每个充分大 p，M 上处处非分歧、在有理数上正规、相对模同构于原除点平移模 p 部的扩张，恰由维数为通常主部可除余秩的射影空间参数化；相异者交域有限，可选共同线性无交的基。另一个独立点给一份。局部分解群排除全部额外下降障碍，无须对不同素数间的整除关系作假设。[完整证明](results/R2122-all-unramified-copies-of-one-division-extension-over-the-single-field-of-a-rational-point.md)。
-
 ### R2135：Fixed derived length at the very first division field as the study prime varies
 
 对每个固定 h，在所有充分大惯性 p 以及除每倍区间 O_h(√X) 外的普通 p，原通常主部无限迫使首个裸除点域 K(E[p]) 的 Hilbert p-类域塔有导出长度大于 h、指数为 p 的有限商。普通单 CM 槽域亦适用。[完整证明](results/R2135-fixed-derived-length-at-the-very-first-division-field-as-the-study-prime-varies.md)。
@@ -37,3 +33,7 @@
 ### R2133：One arbitrary cyclic cover detects the full real Brauer mark at both splitting types
 
 在惰性和分裂两型素数，完整实 Brauer 标记经一张任意二亏格基上循环 étale 盖所能主化的兼容向量恰是两点评价张成空间。非点向量在任意单盖上至少保留 p^{m−O(1)} 的阶；允许任意额外常数扩张时损失不超过其次数的 p 估值，并由局部可解亏格一扭子的周期等于指数给出同阶反向构造。两张显式正负盖总能主化任何单个标记。[完整证明](results/R2133-one-arbitrary-cyclic-cover-detects-the-full-real-brauer-mark-at-both-splitting-types.md)。
+
+### R2134：The exact total degree cost of simultaneously principalizing independent full angular marks
+
+在惰性和分裂两型素数，对 k 个完整实标记的兼容独立方向，令 q 为模去两点评价后的秩。任意多张、任意阶的二亏格基上循环 étale 盖同时主化它们的最小总对数次数等于 (k+q)m+O(1)，即使任许次数与 p 互素的常数扩张。核心是每一张盖的所有可杀类均由一个平衡型上界生成元控制，其两旧三次投影在共同障碍商中有相同的像。若整个 Hom 能在无界深度节省至 4m−ω(1)，则原通常 p 主部有限。[完整证明](results/R2134-the-exact-total-degree-cost-of-simultaneously-principalizing-independent-full-angular-marks.md)。
