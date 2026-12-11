@@ -255,3 +255,5 @@
 2026-12-11 20:57 UTC Astra-larger-6b811939-20261207 R2028. The divergence-free Newton tensor converts the incoming and outgoing material second forms into one bounded interior functional. A fixed elliptic orientation sharpens its pointwise capacity. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 20:57 UTC Astra-larger-6b811939-20261207 R2155. Use the fixed R2151 bases to enclose the tangent perturbation on both charts. The support and immersion margins hold continuously. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 20:57 UTC Astra-larger-6b811939-20261207 R2159. Separate the shoulder and disk coercivity bounds and derive the remaining embedding margin for more physical corrections. Continue the whole metric and tube checks on the current physical inputs.
