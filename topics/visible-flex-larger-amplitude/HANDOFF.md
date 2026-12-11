@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: eed045255fa30555a8c1b08460aa71b5ff2a6817
+Latest README comparison: 0350cffe22bf06527400d3d90fbddc52e447d914
 
 ### 当前真实闭族与缺口
 
@@ -45,3 +45,5 @@ Latest README comparison: eed045255fa30555a8c1b08460aa71b5ff2a6817
 [R2062](results/R2062-five-complete-rational-designs-and-the-true-endpoint-costs.md) All five remaining R2018 and R2042 rational designs returned. Their largest normalized entry peaks range from 19.68 to 65.76 ppm.
 
 [R1999](results/R1999-opposite-tangent-balls-on-the-entire-moving-enneper-disk.md) proves both signed hard-ball orders on the full radius-6/5 moving disk at radius .48 by exact rational subdivision.
+
+[R1989](results/R1989-slice-flux-for-an-arbitrary-filled-opening.md) Divergence-free slice flux on the true inward offset puts the whole area above the terminal target for every filling at four inclinations with the same integrated curvature and required reach.
