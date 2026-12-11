@@ -1,4 +1,4 @@
-name: Solve both true Codazzi equations in the exactly Gaussian chart at the balanced endpoints
+name: Develop the complete balanced shoulders from a scalar conjugate-circle transport
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -107,194 +107,217 @@ jobs:
               pathlib.Path(name+".py").write_text(textwrap.dedent(src.split(head)[1].split(tail)[0]))
           PY
           cat > gauss_exact.py <<'SURFACE'
-          """Exact determinant chart in true (x,q) coordinates for the balanced analytic endpoint pair."""
+          """Develop a scalar material conjugate map, with Gauss and one whole Codazzi equation."""
           import os,json
           from pathlib import Path
           import numpy as np
-          from numpy.polynomial.legendre import legvander,legder,legval
-          from scipy.interpolate import BarycentricInterpolator,PchipInterpolator
-          from scipy.linalg import cho_factor,cho_solve
-          from common_ray import dot,diff
+          from scipy.interpolate import PchipInterpolator,BarycentricInterpolator
+          from scipy.linalg import cho_solve,cho_factor
+          from numpy.polynomial.legendre import legvander,legval,legder
           from coupled import Actual,Polar,waist
           CUT=3.2
           
-          def geometry(A):
-              _,U,V,H,M,Q=A
-              E,F,G=dot(U,U),dot(U,V),dot(V,V);D=E*G-F*F
-              normal=np.cross(V,U)/np.sqrt(D)[:,:,None]
-              h,m,n=[dot(normal,W) for W in (H,M,Q)]
-              gx=[(G*dot(w,U)-F*dot(w,V))/D for w in (H,M,Q)]
-              gq=[(E*dot(w,V)-F*dot(w,U))/D for w in (H,M,Q)]
-              v=np.sqrt(G);alpha=F/v;beta=np.sqrt(D/G)
-              vx=dot(V,M)/v;ax=(dot(H,V)+dot(U,M)-alpha*vx)/v;bx=(dot(U,H)-alpha*ax)/beta
-              return h,m,n,np.array(gx),np.array(gq),v,alpha,beta,ax,bx,vx,D
-          
-          def basis(x,q,nr,modes):
-              u=x/CUT;l=legvander(2*u-1,nr-1);c=np.eye(nr)
-              dl=np.stack([legval(2*u-1,legder(row)) for row in c],axis=1)
-              trig=np.stack([f(k*q) for k in modes for f in ([np.cos] if k==0 else [np.cos,np.sin])],axis=1)
-              rad=u[:,None]*l;rd=(l+2*u[:,None]*dl)/CUT
-              return [np.einsum('ik,jl->ijkl',r,trig).reshape(len(x),len(q),-1) for r in (rad,rd)]
-          
-          class Surface:
-              def __init__(self,P,M,nx,nq,nr,modes):
-                  self.P=P;self.M=M;self.q=q=2*np.pi*np.arange(nq)/nq;self.x=x=np.linspace(0,CUT,2*nx+1);self.sx=CUT/nx
-                  A=np.moveaxis(np.array([P(X,q) for X in x]),0,1);B=np.moveaxis(np.array([M(X,q) for X in x]),0,1)
-                  f=geometry(A);g=geometry(B);self.hmn=np.array([f[:3],g[:3]]);self.gx,self.gq,self.v,self.a,self.b,self.ax,self.bx,self.vx,self.det=f[3:]
-                  self.A=A;self.B=B;self.rad,self.rx=basis(x,q,nr,modes);self.nr=self.rad.shape[-1];self.det0=f[0]*f[2]-f[1]**2
-                  self.detDelta=(f[0]-g[0])*(f[2]-g[2])-(f[1]-g[1])**2
-                  mismatch=max(float(np.max(abs(a-b))) for a,b in zip(f[3:],g[3:]))
-                  check=float(np.max(abs(self.det0-g[0]*g[2]+g[1]**2)))
-                  print('CHART_ENDPOINT_CALIBRATION',nx,nq,mismatch,check,float(np.max(self.hmn[:,2])),flush=True)
-                  if check>1e-8 or mismatch>1e-8 or np.max(self.hmn[:,2])>=-1e-6:raise ValueError('common noncharacteristic qq chart')
-                  self.gamma=-self.gx[1]*self.b/self.v
+          def dot(a,b):return np.sum(a*b,axis=-1)
+          def dq(a):
+              shape=(1,len(a[0]))+(1,)*(a.ndim-2);m=1j*np.fft.fftfreq(a.shape[1],1/a.shape[1]).reshape(shape)
+              def dr(x):return np.fft.ifft(m*np.fft.fft(x,axis=1),axis=1).real
+              return dr(a.real)+1j*dr(a.imag) if np.iscomplexobj(a) else dr(a)
+          def primitive(f,step):
+              out=np.zeros_like(f);A,B,C=f[:-1:2],f[1::2],f[2::2]
+              out[2::2]=np.cumsum(step*(A+4*B+C)/3,axis=0)
+              out[1::2]=out[:-1:2]+step*(5*A+8*B-C)/12
+              return out
+          def geom(F):
+              _,U,V,H,M,Q=F;E,Vg,G=dot(U,U),dot(U,V),dot(V,V);D=E*G-Vg**2
+              deg=np.sqrt(D);N=np.cross(V,U)/deg[...,None]
+              gx=[(G*dot(w,U)-Vg*dot(w,V))/D for w in (H,M,Q)]
+              gq=[(E*dot(w,V)-Vg*dot(w,U))/D for w in (H,M,Q)]
+              h,m,n=map(lambda w:dot(w,N),(H,M,Q));v=np.sqrt(G);a=Vg/v;b=deg/v
+              return n,m,h*n-m*m,v,a,b,gx[1],gx[2],gq[1],gq[2]
+          def harmonic(points,m):
+              return np.stack([np.ones_like(points)]+[f(k*points) for k in range(1,m+1) for f in (np.cos,np.sin)],axis=-1)
+          class Chart:
+              def __init__(self,P,M,n,nq,nr,mo):
+                  self.x=x=np.linspace(0.,CUT,2*n+1);self.q=q=2*np.pi*np.arange(nq)/nq;self.dx=CUT/(2*n);self.P=P;self.M=M
+                  qq=np.arange(8)*np.pi/4;XX=np.linspace(0,CUT,4*n+1);self.coeff=[]
+                  for end,G in enumerate((P,M)):
+                      bank=np.stack([G(i,qq) for i in XX]);c=np.fft.rfft(bank,axis=2)/8
+                      self.coeff.append(np.stack([c[:,:,0].real]+[v for k in range(1,4) for v in (2*c[:,:,k].real,-2*c[:,:,k].imag)],axis=2))
+                  self.base=[]
+                  for end in (0,1):
+                      def rhs(i,p):
+                          w=geom(self.field(i,p,end));return -w[1]/w[0]
+                      a=q+1j*1.e-23;qs=[];js=[];us=[]
+                      for i in range(0,4*n+1,2):
+                          v=rhs(i,a);qs.append(a.real.copy());js.append(a.imag/1e-23);us.append(v.real)
+                          if i<4*n:
+                              b=rhs(i+1,a+self.dx*v/2);c=rhs(i+1,a+self.dx*b/2);d=rhs(i+2,a+self.dx*c)
+                              a=a+self.dx*(v+2*b+2*c+d)/6
+                      qi,ji,ui=(np.array(k) for k in (qs,js,us))
+                      if np.min(ji)<.003 or not np.isfinite(qi+ji+ui).all():raise ArithmeticError(('endpoint conjugate chart',int(end),float(np.min(ji))))
+                      w=geom(self.field(None,qi[:,:,None],0));values=geom(self.field(None,qi[:,:,None],end));n0=values[0]
+                      coef=w[8]-(w[6]-w[9])*ui[:,:,None]-w[7]*ui[:,:,None]**2
+                      z0=n0**2*ji[:,:,None]**2;forcing=-2*w[7]*w[2]*ji[:,:,None]**2
+                      self.base.append((qi,ji,ui,coef,z0,forcing))
+                      print('ENDPOINT_CONJUGATE_FLOWS',end,float(ji.min()),float(ji.max()),float(np.max(abs(n0))),float(np.max(abs(dq(qi-q[None,:])+1-ji))),flush=True)
+                  u=x/CUT;L=legvander(2*u-1,nr-1);Lx=np.stack([legval(2*u-1,legder(v)) for v in np.eye(nr)],axis=1)
+                  rad=u[:,None]**2*L;rx=(2*u[:,None]*L+2*u[:,None]**2*Lx)/CUT
+                  aa=np.stack([f(k*q) for k in mo for f in ([np.cos] if not k else [np.cos,np.sin])],axis=1)
+                  aq=dq(aa[None])[0]
+                  self.U,self.V,self.X=[np.einsum('ij,kl->ikjl',R,B).reshape(len(x),nq,-1) for R,B in ((rad,aa),(rad,aq),(rx,aa))]
+                  self.ng=self.X.shape[-1]
+              def field(self,ix,q,end):
+                  w=harmonic(q,3)
+                  if ix is None:return np.einsum('xrkj,x...k->rx...j',self.coeff[end][::2],w,optimize=True)
+                  return np.einsum('rkj,...k->r...j',self.coeff[end][ix],w,optimize=True)
               def start(self,t):
-                  self.t=t;self.h,self.m,self.n=((1-t)*self.hmn[0]+t*self.hmn[1]);self.st=waist(self.P,self.M,self.q,t)[0]
-                  # Subtract the exact two endpoint Codazzi equations before collocation.
-                  # Analytic x derivatives of the background n,m only enter through the log scale or a chosen m scale.
-                  self.nx=diff(self.m,axis=1)+(self.gx[1]-self.gq[2])*self.m+self.gq[1]*self.n-self.gx[2]*self.h
-                  self.ds=self.v*self.b;self.dsx=self.vx*self.b+self.v*self.bx
-              def tensor(self,v,der):
-                  nr=self.nr;Z,Zm=v[:nr],v[nr:2*nr]
-                  a=self.rad@Z;ax=self.rx@Z;z=self.rad@Zm;zx=self.rx@Zm
-                  if np.max(abs(a))>4:raise ValueError('log-normal trust region')
-                  scale=np.exp(a);dn=self.n*np.expm1(a);n=self.n+dn
-                  dm=self.ds*z;m=self.m+dm
-                  dh=(self.t*(1-self.t)*self.detDelta+dm*(2*self.m+dm)-self.h*dn)/n;h=self.h+dh
-                  dnx=self.nx*np.expm1(a)+n*ax;dmx=self.dsx*z+self.ds*zx
-                  def cod(wh,wm,wn,wxm,wxn,expand):
-                      def g(a):return a[...,None] if expand else a
-                      cx=wxm-diff(wh,axis=1)-g(self.gx[0]-self.gq[1])*wm-g(self.gq[0])*wn+g(self.gx[1])*wh
-                      cq=wxn-diff(wm,axis=1)-g(self.gx[1]-self.gq[2])*wm-g(self.gq[1])*wn+g(self.gx[2])*wh
-                      return np.stack((cx/g(self.ds*self.b),cq/g(self.ds*self.v)),axis=2)
-                  C=cod(dh,dm,dn,dmx,dnx,False)
-                  if not der:return (h,m,n),C,None,None
-                  S=self.rad;X=self.rx;v0=np.zeros_like(S)
-                  Dn=np.concatenate((n[:,:,None]*S,v0),axis=-1);Dm=np.concatenate((v0,self.ds[:,:,None]*S),axis=-1)
-                  Dh=(2*m[:,:,None]*Dm-h[:,:,None]*Dn)/n[:,:,None]
-                  dN=np.concatenate(((self.nx*scale+n*ax)[:,:,None]*S+n[:,:,None]*X,v0),axis=-1)
-                  dM=np.concatenate((v0,self.dsx[:,:,None]*S+self.ds[:,:,None]*X),axis=-1)
-                  J=cod(Dh,Dm,Dn,dM,dN,True)
-                  return (h,m,n),C,(Dh,Dm,Dn),J
-              def develop(self,tens,jets,history):
-                  h,m,n=tens;v,a,b=self.v,self.a,self.b;g=self.gamma
-                  w=m/v;k=(h-a*w)/b;ng=2*self.nr
-                  if jets is not None:
-                      H,M,_=jets;W=M/v[:,:,None];K=(H-a[:,:,None]*W)/b[:,:,None]
-                  p=self.st.copy();B=None if jets is None else np.zeros((*p.shape,ng))
-                  trail=[p.copy()] if history else []
-                  def matrix(i):
-                      mat=np.zeros((len(self.q),4,4));mat[:,0,1]=b[i];mat[:,0,2]=a[i];mat[:,1,2]=g[i];mat[:,2,1]=-g[i]
-                      mat[:,1,3]=k[i];mat[:,3,1]=-k[i];mat[:,2,3]=w[i];mat[:,3,2]=-w[i]
-                      return mat
-                  def f(mat,p,B,i):
-                      rhs=mat@p
-                      if B is None:return rhs,None
-                      jac=np.einsum('qij,qjvg->qivg',mat,B,optimize=True)
-                      jac[:,1]+=p[:,3,:,None]*K[i,:,None,:];jac[:,2]+=p[:,3,:,None]*W[i,:,None,:]
-                      jac[:,3]-=p[:,1,:,None]*K[i,:,None,:]+p[:,2,:,None]*W[i,:,None,:]
-                      return rhs,jac
-                  def inc(b,h,d):return None if b is None else b+h*d
-                  step=self.sx
+                  self.t=t;self.start_frame,self.start_shape=waist(self.P,self.M,self.q,t)
+                  self.q0,self.v0,self.u0=(self.base[0][j]*(1-t)+self.base[1][j]*t for j in range(3))
+                  for key,ind in (('z0',4),('f0',5)):setattr(self,key,self.base[0][ind]*(1-t)+self.base[1][ind]*t)
+                  self.az=self.base[0][3]*self.base[0][4]*(1-t)+self.base[1][3]*self.base[1][4]*t
+                  frame=self.field(0,self.q,0);G0=dot(frame[2],frame[2]);self.n0=G0*self.start_shape[:,2]
+              def integral(self,v):
+                  Q=self.q0[:,:,None]+self.U@v;Qq=self.v0[:,:,None]+self.V@v;U=self.u0[:,:,None]+self.X@v
+                  G=geom(self.field(None,Q,0));n,m,D,s,a,b,g1,g2,k1,k2=G
+                  c=k1-(g1-k2)*U-g2*U**2;force=-2*g2*D*Qq**2
+                  A=primitive(2*c,self.dx);exp=np.exp(A)
+                  dz=self.n0[:,None]**2-self.z0[0]
+                  Z=self.z0+exp*(dz[None]+primitive((2*(c*self.z0-self.az)+force-self.f0)/exp,self.dx))
+                  return Q,Qq,U,Z,G
+              def develop(self,v,guard=True):
+                  Q,Qq,U,Z,G=self.integral(v);n,m,D,s,a,b,g1,g2,k1,k2=G
+                  if guard and (np.min(Qq.real)<.002 or np.min(Z.real)<=1e-10 or not np.isfinite(Z).all()):raise ValueError(('positive conjugate branch',float(np.min(Qq.real)),float(np.min(Z.real))))
+                  N=-np.sqrt(Z)/Qq;k=D/(N*b);g=-b*(g1+U*g2)/s;speed=a+U*s
+                  p=np.broadcast_to(self.start_frame[:,None],(len(self.q),v.shape[1],4,3)).astype(Q.dtype).copy();history=[p.copy()]
+                  def rhs(i,p):
+                      P,T,V,N=np.moveaxis(p,2,0)
+                      return np.stack((b[i,:,:,None]*T+speed[i,:,:,None]*V,g[i,:,:,None]*V+k[i,:,:,None]*N,-g[i,:,:,None]*T,-k[i,:,:,None]*T),axis=2)
                   for i in range(0,len(self.x)-1,2):
-                      u=f(matrix(i),p,B,i);mat=matrix(i+1)
-                      y=f(mat,p+step*u[0]/2,inc(B,step/2,u[1]),i+1)
-                      z=f(mat,p+step*y[0]/2,inc(B,step/2,y[1]),i+1)
-                      w4=f(matrix(i+2),p+step*z[0],inc(B,step,z[1]),i+2)
-                      p+=step*(u[0]+2*y[0]+2*z[0]+w4[0])/6
-                      if B is not None:B+=step*(u[1]+2*y[1]+2*z[1]+w4[1])/6
-                      if history:trail.append(p.copy())
-                  return p,B,np.asarray(trail)
-          class Problem:
-              def __init__(self,G,disk,rim,hi,t0):
-                  self.g=G;G.start(t0);self.di=disk;self.ri=rim;self.c=disk.origin(t0,hi);self.e=rim.origin(t0,hi)
-              def evaluate(self,v,jac=False,true=False):
-                  g=self.g;ng=2*g.nr;ten,c,dten,j=g.tensor(v[:ng],jac);h,m,n=ten
-                  P,B,trail=g.develop(ten,dten,true)
-                  cap,Jcap,pg=self.di.res(self.di.state(self.c,v[ng:]),jac)
-                  rim=self.ri.rim(self.ri.state(self.e,v[ng:]))
-                  edge=P[:,:2,2]-rim;we=np.sqrt(c.size/edge.size)*1.5;wc=np.sqrt(c.size/cap.size)
-                  residual=np.r_[c.ravel(),we*edge.ravel(),wc*cap.ravel()]
-                  mat=None
+                      h=2*self.dx;y=rhs(i,p);z=rhs(i+1,p+h*y/2);w=rhs(i+1,p+h*z/2);d=rhs(i+2,p+h*w);p+=h*(y+2*z+2*w+d)/6;history.append(p.copy())
+                  hist=np.array(history);F=hist[:,:,:,0];V=hist[:,:,:,2];target=(s*Qq)[::2]
+                  row=dq(F)/target[:,:,:,None]-V
+                  return row,p[:,:,:2,2],Q[-1],(Q,Qq,U,Z,G,hist,k,g)
+          def coeff(data):
+              v=np.fft.rfft(data,axis=0)/len(data)
+              return np.stack([v[0].real]+[w for a in v[1:] for w in (2*a.real,-2*a.imag)])
+          class Loss:
+              def __init__(self,C,disk,rim,hi,t):
+                  C.start(t);self.c=C;self.d=disk;self.f=disk.origin(t,hi)
+                  self.units=np.concatenate((rim.rim(rim.origin(t,hi))[:,:,None],rim.rim_j()),axis=2)
+                  self.sp=coeff(self.units);self.m=(len(self.sp)-1)//2
+                  self.ng=C.ng;self.nb=self.units.shape[-1]-1
+                  self.zref=((1-t)*np.sqrt(C.base[0][4])+t*np.sqrt(C.base[1][4]))**2
+              def ws(self,x):
+                  Q,v,u,z,G=self.c.integral(x)
+                  return np.concatenate((v.reshape(-1,x.shape[1]),(z/self.zref).reshape(-1,x.shape[1])),axis=0)
+              def phaseI(self,x):
+                  V=x[:self.ng].copy();hist=[]
+                  for it in range(17):
+                      w=self.ws(V[:,None])[:,0];target=.003
+                      if np.min(w)>target/2:return V,hist,True
+                      r=np.minimum(0.,w-target)
+                      A=self.columns(V,self.ws);A*= (r<0)[:,None];B=A.T@A
+                      dv=cho_solve(cho_factor(B+.002*np.diag(np.maximum(np.diag(B),1e-5))),-A.T@r);old=r@r;gain=0.
+                      for f in (1.,.5,.25,.125,.0625,.03125,.015625):
+                          n=np.minimum(0.,self.ws((V+f*dv)[:,None])[:,0]-target)
+                          if np.isfinite(n).all() and n@n<old:V+=f*dv;gain=f;break
+                      hist.append([float(w.min()),gain,float(old)])
+                      if not gain:break
+                  return V,hist,False
+              def columns(self,x,fun):
+                  cols=[];N=len(x);eye=np.eye(N)
+                  for i in range(0,N,4):
+                      d=eye[:,i:i+4];vals=fun(x[:,None]+1.e-19j*d)
+                      cols.append(vals.imag/1.e-19)
+                  return np.column_stack(cols)
+              def shoulder(self,v,z,keep=False):
+                  R,p,Q,extra=self.c.develop(v)
+                  nS=np.prod(R.shape[:2])*3
+                  b=harmonic(Q,self.m)
+                  cap=np.einsum('qbk,kvc,c->qbv',b,self.sp,np.r_[1.,z],optimize=True)
+                  edge=p-cap;w=np.sqrt(nS/(2*len(Q)))*2.
+                  out=np.concatenate((np.moveaxis(R,2,-1).reshape(-1,v.shape[1]),np.moveaxis(w*edge,1,-1).reshape(-1,v.shape[1])))
+                  return (out,b,w,edge,extra,R) if keep else out
+              def evaluate(self,x,jac=False,full=False):
+                  ng=self.ng;z=x[ng:];g=self.c
+                  row,w,we,edge,extra,R=self.shoulder(x[:ng,None],z,True)
+                  r,J,pg=self.d.res(self.d.state(self.f,z),jac)
+                  wc=np.sqrt(R.size/r.size);res=np.r_[row[:,0],wc*r.ravel()];A=None
                   if jac:
-                      mat=np.zeros((len(residual),len(v)))
-                      mat[:c.size,:ng]=j.reshape(-1,ng);sl=slice(c.size,c.size+edge.size)
-                      mat[sl,:ng]=we*B[:,:2,2].reshape(-1,ng);mat[sl,ng:]=-we*self.ri.rim_j().reshape(edge.size,-1)
-                      mat[c.size+edge.size:,ng:]=wc*Jcap.reshape(cap.size,-1)
-                  stat=[float(np.max(abs(c[:,:,i]))) for i in (0,1)]+[float(np.max(abs(edge[:,i]))) for i in (0,1)]+[float(np.max(abs(cap))),pg,float(np.max(abs(h*n-m*m-g.det0)))]
-                  if true:
-                      F,T,V,N=np.moveaxis(trail,2,0);qF=diff(F,axis=1);q2F=diff(qF,axis=1)
-                      xF=(g.b[::2,:,None]*T+g.a[::2,:,None]*V);xqF=diff(xF,axis=1)
-                      n0=np.cross(qF,xF);area=np.linalg.norm(n0,axis=-1);n0/=area[:,:,None]
-                      xxF=(g.bx-g.a*g.gamma)[::2,:,None]*T+(g.ax+g.b*g.gamma)[::2,:,None]*V+h[::2,:,None]*N
-                      A=dot(xF,xF);B=dot(xF,qF);C=dot(qF,qF)
-                      hh,mm,nn=[dot(n0,W) for W in (xxF,xqF,q2F)]
-                      H=(C*hh-2*B*mm+A*nn)/(2*area**2);K=(hh*nn-mm*mm)/area**2
-                      # Fixed initial normalized tensor uses the actual orthonormal frame.
-                      Vv=qF/g.v[::2,:,None];Tt=(xF-g.a[::2,:,None]*Vv)/g.b[::2,:,None]
-                      aa=dot(Tt,Tt)-1;bb=dot(Tt,Vv);cc=dot(Vv,Vv)-1
-                      op=abs(aa+cc)/2+np.hypot((aa-cc)/2,bb)
-                      sup=dot((F-.331*n0)*[1.5,1.5,1.],n0)
-                      stat.append([float(np.max(abs(d))) for d in (aa,bb,cc,op,abs(H)+np.sqrt(np.maximum(0,H**2-K)))]+[float(np.min(sup))])
-                      if g.t in (0,1):
-                          known=(g.A if g.t==0 else g.B)
-                          stat.append([float(np.max(np.linalg.norm(d,axis=-1))) for d in (F-known[0,::2],xF-known[1,::2],qF-known[2,::2])])
-                  return residual,mat,stat
-          
-          def make(P,M,n,nq,ny,nj,mc,nr,modes):
-              S=Surface(P,M,n,nq,nr,modes);q=S.q
-              samp=(np.polynomial.legendre.leggauss(ny)[0]+1)/2;disk=Polar(samp,q,nj,mc);rim=Polar(np.array([1.]),q,nj,mc)
+                      A=np.zeros((len(res),len(x)));A[:len(row),:ng]=self.columns(x[:ng],lambda a:self.shoulder(a,z))
+                      A[R.size:len(row),ng:]=-we*np.einsum('qk,kvj->qvj',w[:,0,:],self.sp[:,:,1:],optimize=True).reshape(2*len(w),-1)
+                      A[len(row):,ng:]=wc*J.reshape(r.size,-1)
+                  Q,Qq,U,Z,G,hist,k,gamma=extra
+                  stat=[float(np.max(abs(R))),float(np.max(abs(edge[:,:,0]))),float(np.max(abs(edge[:,:,1]))),float(np.max(abs(r))),pg,float(np.min(Qq)),float(np.min(Z/self.zref))]
+                  if full:
+                      n,m,D,metric_speed,a,bb,_,_,_,_=G;F,T,V,N=np.moveaxis(hist[:,:,0],2,0)
+                      b=bb[::2,:,0];s=metric_speed[::2,:,0];v=(a+U*metric_speed)[::2,:,0]
+                      Qq=Qq[::2,:,0];vact=dq(F)/(s*Qq)[:,:,None];tact=T+(v/b)[:,:,None]*(V-vact)
+                      e=dot(tact,tact)-1;f=dot(tact,vact);gg=dot(vact,vact)-1
+                      op=abs(e+gg)/2+np.hypot((e-gg)/2,f)
+                      Fx=b[:,:,None]*T+v[:,:,None]*V;Ft=dq(F);Nx=np.cross(Ft,Fx);ar=np.linalg.norm(Nx,axis=-1);Nx/=ar[:,:,None]
+                      # Numerical curvature reads the derivatives of the developed physical position.
+                      xx=np.gradient(Fx,g.x[::2],axis=0,edge_order=2);xt=dq(Fx);tt=dq(Ft)
+                      H,M,B=(dot(Nx,W) for W in (xx,xt,tt));E,L,Gg=dot(Fx,Fx),dot(Fx,Ft),dot(Ft,Ft)
+                      mean=(Gg*H-2*L*M+E*B)/(2*ar**2);cur=abs(mean)+np.sqrt(np.maximum(0.,mean**2-(H*B-M*M)/ar**2))
+                      sup=dot((F-.331*Nx)*[1.5,1.5,1.],Nx)
+                      stat.append([float(np.max(abs(k))) for k in (e,f,gg,op,cur)]+[float(np.min(sup))])
+                  return res,A,stat
+          def build(P,M,n,nq,nr,mo,ny,nj,mc):
+              c=Chart(P,M,n,nq,nr,mo);y=(np.polynomial.legendre.leggauss(ny)[0]+1)/2
+              disk=Polar(y,c.q,nj,mc);s=4*nq+1;rim=Polar(np.array([1.]),2*np.pi*np.arange(s)/s,nj,mc)
               z=np.load('hi/holonomy-cap.npz');tt=z['time'];w=(-1.)**np.arange(len(tt));w[[0,-1]]*=.5
-              work=BarycentricInterpolator(tt,z['coeff'].reshape(len(tt),37,23),axis=0,wi=w)
-              def build(t):
-                  hi=work(t)
+              ip=BarycentricInterpolator(tt,z['coeff'].reshape(len(tt),37,23),axis=0,wi=w)
+              def phase(t):
+                  hi=ip(t)
                   if t in (0,1):hi*=0
-                  return Problem(S,disk,rim,hi,float(t))
-              return build,2*S.nr,disk.H.shape[-1]
-          
+                  return Loss(c,disk,rim,hi,float(t))
+              return phase
           def run():
-              word=int(os.environ['SECTION']);p0=np.load('previous-'+str(word)+'/coupled-cap-shoulder.npz')
-              d=float(p0['balanced']);os.environ['BALANCED_D']=str(d)
-              nr,mo,nj,mc,n,nq,ny,nt,its=(4,[0,1,2,4,6],4,6,48,97,25,9,14) if not word else (6,[0,1,2,3,4,6,8],6,8,64,129,33,13,17)
-              p=Actual(d,0);m=Actual(d,1);build,ng,nb=make(p,m,n,nq,ny,nj,mc,nr,mo)
-              prior=PchipInterpolator(p0['t'],p0['coeff'][:,-nb:],axis=0)
-              ts=(1-np.cos(np.pi*np.arange(nt)/(nt-1)))/2;coeff=[];record=[]
-              for ti,t in enumerate(ts):
-                  task=build(t);v=np.r_[np.zeros(ng),prior(t)]
-                  for _ in range(10):
-                      if min(task.di.res(task.di.state(task.c,v[ng:]),False)[2])>.001:break
+              word=int(os.environ['SECTION']);z=np.load('previous-'+str(word)+'/coupled-cap-shoulder.npz')
+              d=float(z['balanced']);os.environ['BALANCED_D']=str(d);P,M=Actual(d,0),Actual(d,1)
+              n,nq,nr,mo,ny,nj,mc,nt,steps=(40,67,4,[0,1,2,4],23,4,6,7,10) if not word else (54,97,5,[0,1,2,3,4,6],31,6,8,9,13)
+              F=build(P,M,n,nq,nr,mo,ny,nj,mc);ts=(1-np.cos(np.pi*np.arange(nt)/(nt-1)))/2;rows=[];vs=[];ind=[]
+              for i,t in enumerate(ts):
+                  j=F(t);ng=j.ng;nb=j.nb
+                  prior=PchipInterpolator(z['t'],z['coeff'][:,-nb:],axis=0);v=np.r_[np.zeros(ng),prior(t)]
+                  if t in (0,1):v*=0.
+                  v[:ng],hist1,ok=j.phaseI(v)
+                  print('TRUE_CONJUGATE_POSITIVITY',word,i,ok,hist1,flush=True)
+                  if not ok:
+                      rows.append([i,False,hist1]);continue
+                  for m in range(10):
+                      if min(j.d.res(j.d.state(j.f,v[ng:]),False)[2])>.001:break
                       v[ng:]*=.5
-                  if t in (0,1):v*=0
-                  res,A,s0=task.evaluate(v,True)
-                  gen=np.random.default_rng(193776+word*100+ti);z=gen.normal(size=len(v));z/=np.linalg.norm(z)
-                  fd=[]
-                  for h in (1e-6,2e-7):
-                      a=task.evaluate(v+h*z)[0];b=task.evaluate(v-h*z)[0];pr=A@z
-                      fd.append(float(np.max(abs((a-b)/(2*h)-pr))/(1+np.max(abs(pr)))))
-                  print('EXACT_DET_VARIATION',ti,fd,s0,flush=True)
-                  if min(fd)>8e-5 or not np.isfinite(fd).all():raise ArithmeticError(('full determinant/cap variation',fd))
-                  lm=.0002;hist=[]
-                  def obj(r):return np.mean(r*r)+.01*np.sqrt(np.mean(r**4))
-                  for it in range(its if 0<ti<len(ts)-1 else 0):
-                      if it:res,A,_=task.evaluate(v,True)
-                      W=1+.01*res**2/np.sqrt(np.mean(res**4)+1e-38);D=(A.T*W[None,:])@A
-                      dv=cho_solve(cho_factor(D+lm*np.diag(np.maximum(np.diag(D),1e-7))),-A.T@(W*res))
-                      score=obj(res);gain=0.
-                      for a in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125,.00390625,.001953125):
-                          try:rn,_,s=task.evaluate(v+a*dv)
-                          except (ValueError,FloatingPointError):continue
-                          if np.isfinite(rn).all() and min(s[5])>5e-6 and obj(rn)<score:
-                              gain=a;score=obj(rn);v+=a*dv;break
-                      lm=max(1e-8,.7*lm) if gain>=.25 else min(1e4,2.1*lm)
-                      hist.append([float(gain),float(score),float(lm)])
-                  s=task.evaluate(v,False,True)[2];coeff.append(v);record.append([float(t),fd,s0,hist,s])
-                  print('GAUSS_EXACT_CAP_PHASE',word,ti,s,flush=True)
-                  np.savez_compressed('two-codazzi-states.npz',p=coeff,t=ts[:len(coeff)],d=d)
-              fg,_,_=make(p,m,2*n,2*nq+1,2*ny+1,nj,mc,nr,mo)
-              I=PchipInterpolator(ts,coeff,axis=0);vals=[]
+                  r,A,st=j.evaluate(v,True);gen=np.random.default_rng(210546+word+i);a=gen.normal(size=len(v));a/=np.linalg.norm(a)
+                  errs=[]
+                  for h in (8e-7,2e-7):
+                      yy=(j.evaluate(v+h*a)[0]-j.evaluate(v-h*a)[0])/(2*h);yy0=A@a
+                      errs.append(float(np.max(abs(yy-yy0))/(1+np.max(abs(yy0)))))
+                  if not np.isfinite(errs).all() or min(errs)>2e-5:raise ArithmeticError(('conjugate variation',i,errs))
+                  lm=.0008;hist=[]
+                  for it in range(steps if 0<i<nt-1 else 0):
+                      if it:r,A,st=j.evaluate(v,True)
+                      W=1+.015*r*r/np.sqrt(np.mean(r**4)+1e-50);B=(A.T*W)@A
+                      dv=cho_solve(cho_factor(B+lm*np.diag(np.maximum(np.diag(B),1e-7))),-A.T@(W*r))
+                      def ss(r):return np.mean(r**2)+.015*np.sqrt(np.mean(r**4))
+                      s=ss(r);alpha=0.
+                      for f in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125):
+                          try:rn,_,sn=j.evaluate(v+f*dv)
+                          except (ArithmeticError,ValueError):continue
+                          if min(sn[4])>1e-6 and np.isfinite(rn).all() and ss(rn)<s:v+=f*dv;alpha=f;s=ss(rn);break
+                      lm=max(1e-8,lm*.7) if alpha>=.25 else min(1.e4,2.2*lm);hist.append([alpha,float(s),lm])
+                  st=j.evaluate(v,False,True)[2];vs.append(v.copy());ind.append(i);rows.append([i,True,hist1,errs,hist,st])
+                  print('TRUE_CONJUGATE_LANDMARK',word,i,st,flush=True)
+                  np.savez_compressed('conjugate-physical-states.npz',t=ts[ind],p=vs,d=d)
+              if len(ind)<2:raise ArithmeticError('endpoint conjugate inputs')
+              fg=build(P,M,2*n,2*nq+1,nr,mo,2*ny+1,nj,mc);ip=PchipInterpolator(ts[ind],vs,axis=0);test=[]
               for t in (1-np.cos(np.pi*np.arange(2*nt-1)/(2*nt-2)))/2:
-                  s=fg(t).evaluate(I(t),False,True)[2];vals.append([float(t),s]);print('GAUSS_EXACT_WHOLE_SHOULDER',word,float(t),s,flush=True)
-              Path('two-codazzi.json').write_text(json.dumps(dict(d=d,training=record,independent=vals),allow_nan=False))
+                  f=fg(t);v=ip(t)
+                  try:stat=f.evaluate(v,False,True)[2]
+                  except ValueError as e:stat=[str(e)]
+                  test.append([float(t),stat]);print('TRUE_CONJUGATE_ALL_THREE',word,float(t),stat,flush=True)
+              Path('full-conjugate-chart.json').write_text(json.dumps(dict(phases=rows,independent=test),allow_nan=False))
           if __name__=='__main__':run()
           SURFACE
           python -m py_compile *.py
@@ -327,8 +350,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: gaussian-balanced-codazzi-${{ matrix.part }}
+          name: balanced-whole-conjugate-map-${{ matrix.part }}
           path: |
-            two-codazzi-states.npz
-            two-codazzi.json
+            conjugate-physical-states.npz
+            full-conjugate-chart.json
           retention-days: 30
