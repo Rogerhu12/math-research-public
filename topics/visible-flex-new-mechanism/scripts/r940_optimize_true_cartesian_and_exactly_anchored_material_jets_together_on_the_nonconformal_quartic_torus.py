@@ -4,7 +4,10 @@ import json
 import numpy as np
 from scipy.optimize import linprog
 from scipy.sparse import coo_matrix
-from class_reserve import interp
+def interp(t,knots,coeff):
+    j=int(np.clip(np.searchsorted(knots,t,side='right')-1,0,len(knots)-2))
+    fraction=(t-knots[j])/(knots[j+1]-knots[j])
+    return (1-fraction)*coeff[j]+fraction*coeff[j+1]
 from harmonic_world import grid
 from density_mob import data
 from normal_density import transform
@@ -145,25 +148,40 @@ def main():
     labels=np.load(root/'retained-canonical-witness-labels.npz')['labels'][ids];mk=mat.FixedMarks(labels)
     fs=(37,43);q=grid(*fs).reshape(-1,2);B=mk.table(q)
     fine=np.unique(np.r_[nodes,(nodes[:-1]+nodes[1:])/2,T[::7],T[-1]])
-    states=[];checks=[];n=base.shape[1];m=mk.n
-    for j,((s,p),t) in enumerate(zip(prior.frames(fam,controls,T,C,fine,fs),fine)):
-        current=interp(t,nodes,base/op.DEN)
-        z,ck=train_state(s,p,current,Q=q if j in (2,len(fine)//2,len(fine)-1) else None,K=B,ci=ci,rad=rad,chart=mk,fs=fs)
-        states.append(z)
-        if ck is not None:checks.append(ck)
-    cases=[(base,np.zeros((len(nodes),2,m),np.int64))];des=['base'];reports=[];end=[bud(base)];jac=[mk.certify(cases[0][1])]
-    for trust,physical,weight in [(.016,.0018,.023),(.035,.004,.06),(.063,.006,.15),(.045,0.,.026)]:
-        sol,out=optimize(states,fine,nodes,mk,n,trust,weight,physical);reports.append(out)
-        if sol is None:continue
-        for alpha in (1.,.5,.25):
-            wr=base+np.rint(alpha*op.DEN*sol[:,:n]).astype(np.int64)
-            mr=np.rint(alpha*mat.DEN*sol[:,n:]).astype(np.int64).reshape(len(nodes),2,m)
-            if any(np.array_equal(wr,a) and np.array_equal(mr,b) for a,b in cases):continue
-            jj=mk.certify(mr);ep=bud(wr)
-            if min(jj)<=0 or ep is None:continue
-            cases.append((wr,mr));des.append([len(reports)-1,alpha]);end.append(ep);jac.append(jj)
-    Wa,Ma=zip(*cases);np.savez_compressed(o/PAR,world=Wa,material=Ma,world_den=op.DEN,material_den=mat.DEN,clock=nodes,centers=ci,labels=labels,
-        basis_shape=mk.shape,anchor_radius=mk.h,parent_physical=np.array(chosen),initial_pole_clock=C)
+    recovered=root/'saved_joint_quartic_world_and_exact_two_shear_trials.npz'
+    if recovered.exists():
+        # These actual dyadic candidates were exported before the first independent price.
+        # Read their exact tensors rather than resolve their four linear programs.
+        with np.load(recovered,allow_pickle=False) as saved:
+            if (int(saved['world_den'])!=op.DEN or int(saved['material_den'])!=mat.DEN
+                or not np.array_equal(saved['clock'],nodes) or not np.array_equal(saved['centers'],ci)
+                or not np.array_equal(saved['labels'],labels) or not np.array_equal(saved['initial_pole_clock'],C)
+                or int(saved['parent_physical'])!=chosen):raise ArithmeticError('different saved physical and material directions')
+            Wa=saved['world'].copy();Ma=saved['material'].copy()
+        if not np.array_equal(Wa[0],base) or np.any(Ma[0]):raise ArithmeticError('wrong original phase at row zero')
+        cases=list(zip(Wa,Ma));des=['original']+[('saved',j) for j in range(1,len(cases))]
+        checks=[];reports=[];end=[bud(w) for w in Wa];jac=[mk.certify(m) for m in Ma]
+        (o/PAR).write_bytes(recovered.read_bytes())
+    else:
+        states=[];checks=[];n=base.shape[1];m=mk.n
+        for j,((s,p),t) in enumerate(zip(prior.frames(fam,controls,T,C,fine,fs),fine)):
+            current=interp(t,nodes,base/op.DEN)
+            z,ck=train_state(s,p,current,Q=q if j in (2,len(fine)//2,len(fine)-1) else None,K=B,ci=ci,rad=rad,chart=mk,fs=fs)
+            states.append(z)
+            if ck is not None:checks.append(ck)
+        cases=[(base,np.zeros((len(nodes),2,m),np.int64))];des=['base'];reports=[];end=[bud(base)];jac=[mk.certify(cases[0][1])]
+        for trust,physical,weight in [(.016,.0018,.023),(.035,.004,.06),(.063,.006,.15),(.045,0.,.026)]:
+            sol,out=optimize(states,fine,nodes,mk,n,trust,weight,physical);reports.append(out)
+            if sol is None:continue
+            for alpha in (1.,.5,.25):
+                wr=base+np.rint(alpha*op.DEN*sol[:,:n]).astype(np.int64)
+                mr=np.rint(alpha*mat.DEN*sol[:,n:]).astype(np.int64).reshape(len(nodes),2,m)
+                if any(np.array_equal(wr,a) and np.array_equal(mr,b) for a,b in cases):continue
+                jj=mk.certify(mr);ep=bud(wr)
+                if min(jj)<=0 or ep is None:continue
+                cases.append((wr,mr));des.append([len(reports)-1,alpha]);end.append(ep);jac.append(jj)
+        Wa,Ma=zip(*cases);np.savez_compressed(o/PAR,world=Wa,material=Ma,world_den=op.DEN,material_den=mat.DEN,clock=nodes,centers=ci,labels=labels,
+            basis_shape=mk.shape,anchor_radius=mk.h,parent_physical=np.array(chosen),initial_pole_clock=C)
     sh=(49,55);specq=np.vstack((grid(61,67,.413).reshape(-1,2),labels,grid(37,39,.833).reshape(-1,2)))
     # Include complete true neighborhoods of each fixed material mark in the spectral grid.
     ax=2*np.pi*(np.arange(9)+.217)/9;v=np.column_stack((np.cos(ax),np.sin(ax)))
