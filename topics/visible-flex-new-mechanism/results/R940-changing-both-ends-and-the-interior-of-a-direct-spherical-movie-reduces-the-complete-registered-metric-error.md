@@ -116,3 +116,21 @@ Here is the physical derivative evaluated in that test. At a true registered nor
  D_vX=s[v/u-n(a\cdot v)/u^2]+d[I-NN^\top]D_vw/|w|.
 \]
 The dot products of the two spatial derivatives give all three Gram entries at each selected time. The calculation separately encloses the area and mean curvature used in each \(s,d\) and differentiates every term of the true material angular polynomial. The [directed full-tensor run](https://github.com/Rogerhu12/math-research-public/actions/runs/48874725834) stores the normalized rays, common frame matrices, both frame sums, and each individual Gram enclosure in artifact `16568918331`, ZIP SHA-256 `f0e3c4eb569fc0108d618406dea53f0157d842d556c806487b3b1898721d564c`.
+
+## Twelve new physical steps with one smooth full tensor
+
+In the material frame orthonormal for the proved parent's initial metric, freeze the four logarithms \(B_i\) of its pulled-back tensors at \(t=1/4,1/2,3/4,1\), and let \(B_5=I\). Use the single tensor \(G=\exp(\sum_{i=1}^5 f_i(p)B_i(p))\), with each scalar \(f_i\) of spherical degree at most three. The field is smooth and positive definite. Changing orthonormal frame conjugates every matrix and its logarithm or exponential, so the definition extends over the material poles. The seed uses half the terminal logarithm; the other weights are zero. This is the geometric mean of the proved parent's endpoint tensors.
+
+A further twelve accepted steps varied 90 physical coefficients across the two ends and the middle, 150 material coefficients and the shared 80 tensor coefficients. Three full directional checks of the log-spectrum derivative, including the Fréchet derivative of the matrix exponential, differed by less than \(3.27\cdot10^{-7}\) at times \(0,1/2,1\) on the tested simple eigenvalues.
+
+| Quantity | Seed | Last actual movie |
+|---|---:|---:|
+| Full absolute log peak, nine working clocks | .8621964038 | .3222449442 |
+| Full absolute log peak, 25 independent clocks and a different angular mesh | .8830485101 | .3674656561 |
+| Numerical initial diameter | 7.5208591714 | 7.2968664355 |
+| Same terminal signed witnesses, proper / improper | 2.2679014222 / 2.7203041014 | 2.1899852333 / 2.6402283904 |
+| Smallest sampled independent focal or support budget | .7755598213 | .7294949131 |
+
+The last movie's independent peak occurs at \(t=23/24\). Both sampled signed witnesses exceed \(.3D_0\approx2.18905993\); the independent geometric budget is slightly smaller than \(D_0/10\approx.72968664\). This movie has different physical spheres and different registration from the completely certified parent above. Its own full-time geometry and frozen metric require separate validation.
+
+The [full-tensor continuation](https://github.com/Rogerhu12/math-research-public/actions/runs/48873632332) saved all thirteen states in `global-spherical-tensor-and-real-joint-physical-movie.npz`, artifact `16569632189`, ZIP SHA-256 `502214e7c9d7be5fff69bfadc7fbf1daf2c29b03615ea89baf68eb913c962ddc`.
