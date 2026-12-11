@@ -17,154 +17,194 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=568d49963db93879842621bae89d1a54e7a850ed
+          baseline=b1df88eaf84935541ae8f402fdecee63c1045933
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
-          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
           test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
           test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
           echo "READ_HEAD $(git rev-parse origin/main)"
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - name: Find physical closed parabolic rings with four marks at the change of curvature
+      - name: Bound every shoulder arc of the moving three arms
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
           cat > four.cpp <<'ASTRA_LITERAL'
-          // Four marks on an actual ring crossing parabolic curvature.
+          // Four constraints per normal from two neighbours on the level circle.
           #include <bits/stdc++.h>
           using namespace std;
-          constexpr double pi=3.141592653589793;
-          struct V{
-           double x,y,z;
-           V operator+(V b)const{return{x+b.x,y+b.y,z+b.z};}
-           V operator-(V b)const{return{x-b.x,y-b.y,z-b.z};}
-           V operator*(double b)const{return{x*b,y*b,z*b};}
-           double dot(V b)const{return x*b.x+y*b.y+z*b.z;}
-           double h() const{return hypot(x,y);}
-          };
-          using A=array<double,13>;
-          double sq(double x){return x*x;}
-          template<size_t N> double poly(array<double,N> a,double z){
-           for(int j=N-1;j>0;--j)for(int k=0;k<j;k++)a[k]+=(a[k+1]-a[k])*z;
-           return a[0];
+          const double pi=3.14159265358979323846,R=.285,Z=.5,d=Z-R,NEG=-1.e8;
+          double sq(double a){return a*a;}
+          double cosine(double x){
+           double t=1.;
+           for(int j=14;j>=1;--j)t=1-t*sq(x)/(2*j*(2*j-1));
+           return t;
           }
-          struct Point{
-           double u,z,b,db,cb,sb,q,y,h,t,f,ct,st,Q,M,L;
-           V C,T,E,N;
+          double sine(double x){
+           double t=1.;
+           for(int j=14;j>=1;--j)t=1-t*sq(x)/(2*j*(2*j+1));
+           return x*t;
+          }
+          struct Cell{
+           double lo,hi,mn;
+           // z >= h[i] - k[i]*x
+           double h[2],k[2];
+           int j=0;
           };
-          double solve(A x,int n,int trial,bool show=false){
-           const double h=pi/2/n,r=x[0],d=3.99;
-           vector<Point> v(n+1);
-           array<double,6>b;array<double,5>db,c;
-           for(int i=0;i<6;i++)b[i]=x[i+1];
-           for(int i=0;i<5;i++){db[i]=5*(b[i+1]-b[i]);c[i]=exp(x[i+7]);}
-           double num=0,den=0,fmax=0;
-           for(int i=0;i<=n;i++){
-             auto&t=v[i];t.u=i*h;t.z=sq(sin(t.u));t.b=poly(b,t.z);t.db=poly(db,t.z);t.cb=cos(t.b);t.sb=sin(t.b);t.q=t.z*poly(c,t.z);
-             double w=i==0||i==n?.5:1;
-             num+=w*t.sb;den+=w*t.q*t.cb;
+          struct Edge{
+           double da,db,w,A,B,xmax,len;
+          };
+          struct Grid{
+           double D,dh,h,cs,sn,c2;
+           int n;
+           vector<vector<Cell>>c;
+           vector<vector<vector<Edge>>> left,right;
+           double disk(int i){
+            return min(1.09999,.99999/cosine(dh*min(i%n,n-i%n)));
            }
-           if(min(num,den)<=.0001)return 2e4+1e3*max(0.,.0001-min(num,den));
-           double a=num/den,sum=0;
-           for(int i=0;i<=n;i++){
-             auto&t=v[i];t.q*=a;t.y=t.q*t.cb-t.sb;t.f=t.cb+t.q*t.sb;
-             if(i)sum+=h*(t.y+v[i-1].y)*.5;
-             t.t=sum;fmax=max(fmax,abs(sum));
-           }
-           double p=min(1.,1.2/max(1.e-15,fmax));
-           for(int it=0;it<9;it++){
-             double F=-n,dF=0;
-             for(int i=0;i<=n;i++){
-              auto&t=v[i];double w=i==0||i==n?.5:1,z=p*t.t,cs=cos(z),f=w*t.f/cs;
-              F+=p*f;dF+=f*(1+z*sin(z)/cs);
+           vector<Cell> cells(int i){
+            double a=disk(i),b=disk(i+n*3/2),lim=D-2*R;
+            double L=a+.18706,H=D-R-b+.00001;
+            if(i==0||i==n){L=1.197;H=1.203;}
+            if(i==1||i==n-1){L=1.197/cs;H=1.203/cs;}
+            int num=max(1,int(ceil((H-L)/h)));
+            vector<Cell> row;
+            for(int j=0;j<num;++j){
+             double l=L+(H-L)*j/num-1.e-10,u=L+(H-L)*(j+1)/num+1.e-10;
+             Cell v{l,u,max(0.,(l+b-lim-.00001)/R)};
+             v.j=j;
+             v.h[0]=(sq(l+b)+sq(d)+sq(R)-sq(lim)-.00002)/(2*R*d);v.k[0]=(u+b)/d;
+             v.h[1]=(3*sq(R)-sq(u-a)-sq(d)-.00002)/(2*R*d);v.k[1]=(u-a)/d;
+             for(int f=0;f<2;f++){
+              double a=v.k[f],b=v.h[f];
+              if(b>1.) v.mn=max(v.mn,(a*b-sqrt(max(0.,1+a*a-b*b)+1.e-10))/(1+a*a)-1.e-9);
              }
-             if(!(dF>1.e-10))return 1.e4;
-             p=clamp(p-F/dF,.0001,1.56/max(1.e-10,fmax));
-             if(abs(F)<1.e-11)break;
+             row.push_back(v);
+            }
+            return row;
            }
-           double m0=2*db[0]+p*p*cos(b[0])*sin(b[0]);
-           double mx=0,dm=0,wr=10,jr=10,sph=10,hr=0,tube=0,angular=0;
-           for(int i=0;i<=n;i++){
-            auto&t=v[i];t.t*=p;t.st=sin(t.t);t.ct=cos(t.t);t.f*=p/t.ct;
-            t.Q=t.q*p;t.M=t.db*sin(2*t.u)-t.f*t.st;t.L=i?sq(t.M)/t.Q:sq(m0)/(a*c[0]*p);
-            mx=max(mx,(t.L+t.Q)/r);
-            tube+=sq(max(0.,(t.L+t.Q)/r-.96));
-            angular+=sq(min(0.,t.f-.15));
-            t.h=i?v[i-1].h+h*(t.f+v[i-1].f)/2:0;
-            V e{cos(t.h),sin(t.h),0},l{-e.y,e.x,0},z{0,0,1},g=z*t.ct-l*t.st;
-            t.T=l*t.ct+z*t.st;t.E=e*t.cb+g*t.sb;t.N=g*t.cb-e*t.sb;
-            t.C=i?v[i-1].C+(t.T+v[i-1].T)*(r*h/2):V{};
+           double chord(const Cell&v,const Cell&w,double ca){
+            double b=0;
+            for(double t:{v.lo,v.hi})for(double s:{w.lo,w.hi})b=max(b,sq(t-s)+2*t*s*(1-ca));
+            return sqrt(b)+1.e-10;
            }
-           auto&a0=v.front(),&a1=v.back();double H=a1.C.z,A0=-a1.C.x,A1=a1.C.y,W=hypot(A0-A1,H),z0=H*.5+x[12];
-           if(abs(a1.h-pi/2)>1.e-6)return 2000+abs(a1.h-pi/2);
-           double local=0,wide=0,balls=0,top=0,tail=0,gap=1.e6;
-           for(int i=0;i<=n;i++){
-             auto&t=v[i];t.C=t.C+V{A0,0,-z0};hr=max(hr,t.C.h());dm=max(dm,sqrt(t.C.dot(t.C)));
-             wide+=sq(max(0.,sqrt(t.C.dot(t.C))-4.5));
-             for(double g:{-1.,0.,1.}){
-              V y=t.C+t.N*g,w=t.T*(r-g*t.Q)-t.E*(g*t.M),f=t.E*(r-g*t.Q)+t.T*(g*t.M);
-              double q=(y.x*w.y-y.y*w.x)/max(.00001,r*y.h()),j=(y.x*f.x+y.y*f.y)/max(.00001,r*y.h());
-              wr=min(wr,q);jr=min(jr,j);
-              local+=sq(min(0.,q-.11))+sq(min(0.,j-.11))+sq(min(0.,y.h()-.5));
-              if(g){
-               double D=hypot(y.h()-d,y.z-g);
-               sph=min(sph,D);balls+=sq(min(0.,D-2.02));
+           double length(double chord){
+             if(chord>.331){throw runtime_error("chord too long");}
+             double v=sq(chord/(2*R)),a=1.,t=1.;
+             for(int j=1;j<=16;j++){
+              t*=v*sq(2*j-1)/(2*j*(2*j+1));
+              a+=t;
+             }
+             return chord*(a+t*v/(1-v))+1.e-9;
+           }
+           Edge edge(const Cell&v,const Cell&w){
+            double da=cs-v.hi/w.lo-1.e-10,db=cs-v.lo/w.hi+1.e-10;
+            double k=0;
+            for(double r:{v.lo,v.hi})for(double s:{w.lo,w.hi})k=max(k,(r*r/s+s-2*r*cs)/(2*R));
+            k+=1.e-10;
+            double A=max({0.,da,-db})/sn,B=k/sn,T=1.;
+            if(A>B)T=(A*B+sqrt(1+A*A-B*B))/(1+A*A)+1.e-9;
+            return {da,db,k,A,B,T,length(chord(v,w,cs))};
+           }
+           Grid(int n0,double width,double diam):D(diam),dh(pi*2/3/n0),h(width),cs(cosine(dh)),sn(sine(dh)),c2(cosine(2*dh)),n(n0),c(n+1),left(n+1),right(n+1){
+             for(int i=0;i<=n;i++)c[i]=cells(i);
+             for(int i=1;i<n;i++)for(auto &b:c[i]){
+              left[i].push_back({});right[i].push_back({});
+              for(auto &a:c[i-1])left[i].back().push_back(edge(b,a));
+              for(auto &a:c[i+1])right[i].back().push_back(edge(b,a));
+             }
+           }
+           double maxx(const Cell&b,const Edge&p,const Edge&q){
+             double x=min(p.xmax,q.xmax),a=max(p.da+q.da,-p.db-q.db);
+             if(a>0)x=min(x,(p.w+q.w)/a+1.e-9);
+             if(x<b.mn)return -1.;
+             for(auto &t:{p,q})for(int j=0;j<2;j++){
+              double H=b.h[j],K=b.k[j],A=t.A,B=t.B;
+              if(H<=K*b.mn)continue;
+              // Require x*x+(A*x-B)_+^2+(H-K*x)_+^2 <= 1 somewhere.
+              double u=clamp(H*K/(1+K*K),b.mn,x);
+              if(A*u>B)u=clamp((H*K+A*B)/(1+K*K+A*A),b.mn,x);
+              if(u*K>H)u=clamp(A*B/(1+A*A),b.mn,x);
+              double F=sq(u)+sq(max(0.,A*u-B))+sq(max(0.,H-K*u));
+              // convex lower tangent test, valid for any trial u
+              double dF=2*(u+A*max(0.,A*u-B)-K*max(0.,H-K*u));
+              if(F+dF*((dF>0?b.mn:x)-u)>1.00000001)return -1.;
+             }
+             return min(1.,x);
+           }
+           double special(const Cell& a,int large){
+             if(!large)return 0;
+             double delta=0;
+             for(double radius:{a.lo,a.hi})for(double x:{1.152,1.155})delta=max(delta,sqrt(sq(radius*c2-x)+sq(radius*sine(2*dh)-.154)+sq(.038)));
+             if(delta>.331)throw runtime_error("endpoint chord");
+             return length(delta+1.e-9);
+           }
+           void run(double lambda,bool detail,int large=1){
+            using Mat=vector<vector<double>>;
+            Mat dp(c[0].size(),vector<double>(c[1].size(),NEG));
+            double maxedge=0;
+            vector<vector<vector<int>>> paths(n+1);
+            for(auto &a:c[0])for(auto &b:c[1]){
+              double l=large?.15401:length(chord(a,b,cs));
+              dp[a.j][b.j]=l*.5-lambda*dh*(a.lo-R*.70);
+            }
+            for(int i=1;i<n;i++){
+             Mat ndp(c[i].size(),vector<double>(c[i+1].size(),NEG));
+             paths[i].resize(c[i].size(),vector<int>(c[i+1].size(),-1));
+             Mat across(c[i-1].size(),vector<double>(c[i+1].size()));
+             for(auto &a:c[i-1])for(auto &q:c[i+1]){
+              double len=chord(a,q,c2);
+              across[a.j][q.j]=i>1+large&&i<n-1-large&&len<=.331?length(len):1.e5;
+             }
+             for(auto &b:c[i])for(auto &a:c[i-1]){
+              double base=dp[a.j][b.j];if(base<NEG/2)continue;
+              auto &p=left[i][b.j][a.j];
+              if(p.xmax<b.mn)continue;
+              for(auto &q:c[i+1]){
+                auto &e=right[i][b.j][q.j];
+                double x=maxx(b,p,e);if(x<0)continue;
+                double edge=max(e.len,p.len);maxedge=max(maxedge,edge);
+                double prev=p.len,post=e.len;
+                if(large){
+                 if(i==1){prev=.15401;post=special(q,1);}
+                 if(i==2)prev=special(b,1);
+                 if(i==n-2)post=special(b,1);
+                 if(i==n-1){prev=special(a,1);post=.15401;}
+                }
+                double v=base+.5*min(prev+post,across[a.j][q.j])-lambda*dh*(b.lo-R*x);
+                if(v>ndp[b.j][q.j]){
+                  ndp[b.j][q.j]=v;paths[i][b.j][q.j]=a.j;
+                }
               }
              }
-             double U=hypot(t.C.h()+d,t.C.z);gap=min(gap,9.94-U);
-             top+=sq(max(0.,U-9.8));
-             if(show&&i%(max(1,n/8))==0)cout<<"ray "<<t.u<<" "<<t.C.x<<" "<<t.C.y<<" "<<t.C.z<<" "<<t.E.z<<" "<<t.N.z<<" "<<t.Q<<" "<<t.M<<" "<<t.L<<'\n';
+             dp.swap(ndp);
+            }
+            vector<int> pick(n+1);
+            double upper=NEG;
+            for(auto &b:c[n-1])for(auto&a:c[n]){
+              double v=dp[b.j][a.j]+.5*(large?.15401:length(chord(b,a,cs)))+lambda*(pi*2/3)*(D*.5-R);
+              if(v>upper){upper=v;pick[n-1]=b.j;pick[n]=a.j;}
+            }
+            cout<<setprecision(14)<<"bounds "<<large<<" "<<n<<" "<<h<<" "<<D<<" "<<lambda<<" "<<upper<<" "<<maxedge<<endl;
+            if(detail&&upper>0){
+              for(int j=n-1;j>=1;--j)pick[j-1]=paths[j][pick[j]][pick[j+1]];
+              cout<<"control "<<lambda;
+              for(int i=0;i<=n;i++)cout<<" "<<c[i][pick[i]].lo;
+              cout<<endl;
+            }
            }
-           double shadow=H-2-a0.cb-a1.cb;
-           double mainCost=30*sq(max(0.,mx-.965))+60*sq(min(0.,wr-.08))+60*sq(min(0.,jr-.08))+10*sq(min(0.,m0-.23))+5*sq(min(0.,m0+.05))+
-           6*sq(min(0.,W-2.06))+5*sq(min(0.,A0*A1-H*H*.5-.25))+5*sq(max(0.,dm-4.56))+40*(tube+local+angular+wide+top)/n;
-           double exterior=4*(sq(min(0.,z0-1.-a0.cb-.01))+sq(min(0.,H-z0-1.-a1.cb-.01)))+12*sq(min(0.,sph-2.02))+36*balls/n+
-           4*sq(max(0.,a0.sb+.1))+4*sq(min(0.,a1.sb-.1));
-           double loss=mainCost+.0001*(r*r+sq(m0)+sq(x[12]))+.00008*(sq(db[0])+sq(db[4]));
-           if(trial==0)loss+=.03*(mx+max(0.,.3-jr)+max(0.,.3-wr))-.002*W;
-           if(trial==1)loss+=exterior;
-           if(trial==2)loss+=exterior*.12+sq(min(0.,shadow-.06))+sq(min(0.,H-2.6));
-           if(show){cout<<"candidate "<<trial<<" "<<n<<" "<<loss<<" "<<p<<" "<<r<<" "<<mx<<" "<<W<<" "<<A0<<" "<<A1<<" "<<H<<" "<<z0<<" "<<shadow<<" "<<m0<<" "<<a0.L<<" "<<-a0.L*(m0+p*a0.L)<<" "<<wr<<" "<<jr<<" "<<dm<<" "<<sph<<" "<<gap<<" "<<mainCost<<" "<<exterior<<endl;}
-           return isfinite(loss)?loss:10000.;
-          }
+          };
           int main(){
-           mt19937_64 rng(397089);
-           uniform_real_distribution<double>U(0.,1.);
-           A lo={2.,-1.44,-1.6,-1.8,-1.,-.4,.2,-2.,-2.,-2.,-2.,-2.,-.9}, hi={5.2,-.02,1.2,1.8,2.1,2.,1.44,2.,2.,2.,2.,2.,.9};
-           A best={3.6,-.6,-.36,.1,.9,1.,1.,0.,0.,0.,0.,0.,0.};
-           cout<<setprecision(17);
-           for(int t:{0,1,2}){
-            const int K=76;vector<A>pop(K);vector<double> f(K);
-            for(int j=0;j<K;j++){
-              for(int k=0;k<13;k++)pop[j][k]=j?lo[k]+U(rng)*(hi[k]-lo[k]):best[k];
-              f[j]=solve(pop[j],48,t);
-            }
-            int b=min_element(f.begin(),f.end())-f.begin();
-            for(int i=0;i<1000;i++){
-             for(int j=0;j<K;j++){
-              int a=U(rng)<.65?b:rng()%K,d=rng()%K,e=rng()%K,start=rng()%13;
-              A y=pop[j];double r=.28+U(rng)*.55;
-              for(int k=0;k<13;k++)if(k==start||U(rng)<.68)
-               y[k]=clamp(pop[a][k]+r*(pop[d][k]-pop[e][k]),lo[k],hi[k]);
-              double g=solve(y,48,t);
-              if(g<f[j]){pop[j]=y;f[j]=g;if(g<f[b])b=j;}
-             }
-            }
-            best=pop[b];double val=solve(best,160,t);
-            for(double step=.01;step>1.e-7;step*=.52){
-             for(int repeat=0;repeat<25;repeat++){
-              bool ch=false;
-              for(int i=0;i<13;i++)for(int j:{-1,1}){
-                A w=best;w[i]=clamp(w[i]+j*step,lo[i],hi[i]);double z=solve(w,160,t);
-                if(z<val){val=z;best=w;ch=true;}
-              }
-              if(!ch)break;
-             }
-            }
-            cout<<"control "<<t;for(auto a:best)cout<<" "<<a;cout<<endl;
-            for(int n:{256,1024,4096})solve(best,n,t,true);
+           for(int n:{22,24,26,28,30,32,34,36}){
+             Grid g(n,.003,2.85);
+             for(double l:{.9,1.1,1.3,1.5,1.7})g.run(l,l==1.5);
+           }
+           for(double d:{2.75,2.80,2.85}){
+             Grid g(28,.0018,d);
+             for(double l:{.9,1.15,1.4,1.65})g.run(l,l==1.4);
+             g.run(1.4,false,0);
            }
           }
           ASTRA_LITERAL
@@ -173,7 +213,7 @@ jobs:
           sha256sum four.cpp four.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: spatial-real-parabolic-rings
+          name: spatial-three-arm-closing-intervals
           path: |
             ${{ runner.temp }}/four.cpp
             ${{ runner.temp }}/four.txt
