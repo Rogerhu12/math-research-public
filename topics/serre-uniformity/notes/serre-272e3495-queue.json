@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-a-positive-proportion-of-the-original-power-classes-for-every-denominator",
+  "summary": "无条件求出任意分母原点至少 p/16+(log 6)p/(8 log p)−O(1) 个特征上的全局 p 次幂类，均为指定圆分单位类。利用低指标的极点消去和高指标配对计数，全部同时向量在共同平移颜色后至多 p(p+2) 种，不依赖极点数、赋值和实圆分域类数。",
+  "gap": "须排除原点在这些方向同时取到指定的全局单位类。",
+  "more": "在同一标记曲线上证明各方向几何独立，并利用同一向量限制不同素数的约化。",
+  "msg": "determine a positive proportion of the global power classes at every denominator"
+ }
+]
