@@ -529,3 +529,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.633.** [An absolutely convergent rational series with sharp common denominators and a loss of a full digit at prime-square cutoffs under failure](results/R57-633.md). 有理前缀的共同分母对数为2M log M+O(M)，其中全部分裂素仅O(M)。惰性p的末块起点必达到分母指数p−1，端点(p²−5)/4也达到恰好等价于原T/p非零。另给同一前缀在分裂素处的模q²修正。
 
 - **R57.634.** [Explicit common nonzero sizes and the second-order prime budget of the original signed Hankel determinants](results/R57-634.md). 每个大惰性p给两行共同的可逆Hankel主块，阶(p²−4p−1)/4恰为模p全秩。普通四次幂范德蒙德打包给全层阶乘界。扣除主项后的原行列式下界含5log2−2L′/L，219另增log3，得到全分裂素超额总量的显式二阶上界。
+
+- **R57.635.** [The complete inert Newton polygon and infinitely recurring exact local determinant bounds](results/R57-635.md). 对每个充分大惰性p确定全体顶点及斜率。第a个顶点的四倍横坐标为5p^a−1或(p−4)p^a−1，反对角唯一极小，给两行无限多个共同阶的精确Hankel赋值。因此每个此类p上的二次下极限精确等于4/(p²−1)，加强全部中心约束仍不改变顶点。
