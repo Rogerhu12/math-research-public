@@ -43,8 +43,10 @@
   ],
   "hinge": 0.0005,
   "radial_soft": 0.00015,
-  "continuation": "Treat each saved physical coefficient as its literal dyadic rational. Enclose both full actual mirror lengths at the endpoints of the prior fields and every corrected clock by interval Simpson estimates with local fourth derivative bounds. Apply the fixed-label endpoint interchange inequality to any common target, without assuming radiality.",
+  "continuation": "Use the proven directed endpoint length enclosures of run 48747650639. Do not repeat any endpoint integral. On the 16 actual affine support segments, integrate the exact squared velocity differences as rational polynomials and enclose the entire time interval by convexity and the second derivative upper bound.",
   "polar_cutoff": 0.09,
   "precision": 192,
-  "subdivisions": 128
+  "subdivisions": 128,
+  "directed_endpoint_error": "0.000000000006064",
+  "continuous_only": true
 }
