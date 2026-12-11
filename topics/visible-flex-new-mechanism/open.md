@@ -16,11 +16,27 @@
 
 [水平截面实算](notes/R940-a-closed-moving-horizontal-support-fit-with-a-common-polar-profile-and-inverse-labels.md) 五相相对误差 .042298、焦率 .966004、嵌套 .964027，初半径 1.477602，待全域包围。
 
+[整球谱严界](results/R940-a-six-percent-uniform-common-metric-bound-and-a-strict-strain-witness-on-the-actual-closed-horizontal-sphere.md) 同一已证实闭面 ε在(.042285,.06)，含双极和全部时刻。初径进一步<2.958990144。须改实际解，不能只加密。
+
+[五相实网格](notes/R940-five-materially-corresponding-meshes-for-the-closed-horizontal-sphere.md) 各 32618 点、65232 面、1239609 字节，固定标号双极到双极；尚非同g。
+
+[消去全经度](results/R940-eliminate-the-longitude-by-a-single-primitive-for-the-entire-nonradial-material-metric.md) 给定实体与材料纬圈，用弧长和平均切向速度恢复唯一零均剪切注册；共同g等价周长、横速、余剪切同时相同。镜圈连续移钟则迫径向。
+
+[共同面积势](results/R940-a-shared-area-potential-gives-the-common-metric-and-a-direct-cartesian-hessian-solver-on-the-entire-cap.md) 一张W(f)、每物一个f和真实XYZ代替双坐标；极点及圈周期、真实Jac和有限缺陷传播均有明式。
+
 [仿射物理场](notes/R940-affine-time-physical-fields-and-two-spectral-hinges-on-the-whole-oval-cap.md) 九相 .029690、焦率 .983693、初半径 1.475536，均为采样。
 
 [非径向六盘](notes/R940-the-full-material-mean-of-three-clocks-with-six-new-physical-solves-in-moving-knots.md) 原三相 .02174，增解六相 .108373，另八时刻 .268533。
 
 [完整肩带后整盖](notes/R940-propagating-the-moving-hyperbolic-shoulder-to-the-actual-exit-before-the-polar-solve.md) 九相传播复核混合二喷差 <2.19e-9，新盘谱误差 .047283、焦率 1.005070。
+
+[释极与腰谱](notes/R940-a-shared-elliptic-pole-and-free-gap-preserving-curvature-spectrum-in-the-horizontal-sphere.md) 实形峰 .027772 后约停滞，下一改全局小块求导，整管须重新付。
+
+[三次全时实体](notes/R940-one-cubic-time-physical-path-and-a-full-material-fourier-tensor-at-seventeen-clocks.md) 十七相谱 .028065，焦1.180514，初半径1.479464。下一在实物极点守共同Gauss喷。
+
+[解析全局导](notes/R940-analytic-global-jet-derivatives-on-the-released-pole-do-not-remove-the-whole-cap-residual.md) 五相最大谱 .031213，初半径1.482715，尚未改善共同g。
+
+[零可行罚](notes/R940-an-exactly-inactive-geometric-penalty-on-the-real-pole-and-waist-family.md) 全物仍 .042169，局部焦1.002534/嵌套1.001622。未把改变目标当完成。
 
 固定同一材料钟 t∈[0,1]，腰标角移 πt/2。现有同物已满足两种振幅和管。须求新的真实水平支撑、极点二次型、正向反坐标和共同 B 或更一般同一张量，使三分量误差同时达标，随即冻结 g 与解支做全域加密。允许同改腰形和角向加速，保持 K<0 的镜腰、腰标轴差和正向 chart。旧三相非径均张量解不作全时解用。
 
