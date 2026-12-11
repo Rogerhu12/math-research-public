@@ -462,3 +462,5 @@
 - R940 已证明 [共同内区的光滑整族目标](results/R940-a-regular-common-metric-functional-with-strict-physical-descent-in-a-shared-interior-region-of-the-moving-disks.md) 允许初形也变。调和面积测度的指数核方差加各相邻列举时钟的共轭边界面积，正值可在任一共用自由内区严格降低。极小若取得则任意共同g方程全解。
 
 - [同一整球全时严格三积分、两号材料大位移与初末异像](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#one-embedded-sphere-motion-preserves-all-three-curvature-and-area-integrals-throughout-its-entire-time-interval)。90372箱全正则、法管>.0000187775；十材标两签>2.46642398/3.40181814>.3D₀，去标差>.13399986。任务厚度与共同度量仍待完成。
+
+- R940 已证明 [加权内法偏移](results/R940-positive-weighted-support-of-the-inner-offset-gives-a-full-tube-even-with-saddle-poles.md) 主率受1/R控制且存在共同对称正定A使内偏移的NᵀA(X−b−RN)非负，则整管成立，允许极鞍。竖权可用一维精确窗。
