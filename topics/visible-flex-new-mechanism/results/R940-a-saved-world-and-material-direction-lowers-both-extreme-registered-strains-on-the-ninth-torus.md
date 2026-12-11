@@ -79,3 +79,21 @@ Its diagonal directional limit gives the covariant acceleration test. Both use t
 Suppose at every time there is a choice with strict uniform margin in these comparisons on the full material manifold, including the two-foot test normalized by $|d|^2$ and its directional diagonal limits. Require compatible selected endpoint choices with the same margin, and impose the terminal motion test on the actual terminal coefficients. All inequalities for each fixed choice then persist in a time neighborhood by compactness of the surface, its unit directions, and the ordered-pair space with direction retained on its diagonal. Finitely many such neighborhoods cover the time interval. A nonnegative partition of unity subordinate to this cover, chosen equal to the selected end weights at the respective ends, gives a continuous $c(t)$ satisfying the same inequalities at every time by convexity. The lower Gram bound gives immersion. Strict positivity of the ordered-pair right side gives injectivity, and projecting to the new tangent plane improves the displayed left side, so Federer's criterion supplies the reach. The comparison tensor remains $g_0$ for the entire movie.
 
 The corresponding numerical construction uses two previously computed independent Fourier fields, both signed focal and ordered two-point data on the current true shape, and full upper and lower Gram eigenvalues. The two period rows guide each proposal. After mixing fields and interpolating weights, the full marked energy matrices are solved again on the resulting physical surfaces. The finite calculations require their own all-time validation before the strict-margin hypothesis applies.
+
+
+### A finite convex bound on both marked harmonic energies
+
+Fix material coordinates of period one, a continuous baseline immersion at each time, and the two actual integrable field loads above. The following test also applies to any finite number of loads. At a material point, write the two rows of $T(c)=dF+\sum_i c_i dV_i$ as $T_1(c),T_2(c)$ and take the baseline unit normal $N$. Write
+$$N\cdot(T_1(c)\times T_2(c))=J_0+\ell\cdot c+c^\top Bc.$$
+Keep the negative semidefinite spectral part $B_-$ of the real symmetric $B$ and set $j(c)=J_0+\ell\cdot c+c^\top B_-c$. Then $j$ is concave and the actual area density satisfies $|T_1(c)\times T_2(c)|\ge j(c)$. Use the convex region where $j(c)>0$ everywhere.
+
+Let $D=I+d\psi$ consist of the columns of any two periodic-potential trial one-forms, $R$ denote the positive quarter turn of the material coordinate plane, and $Q=RDR^\top$. The columns of $Q$ are divergence-free and their means give the identity. For the marked Dirichlet matrix $H(c)$ of the actual perturbed surface the Dirichlet and complementary flux principles yield
+$$
+\begin{aligned}
+H(c)&\preceq\int \frac{(T(c)^\top R^\top D)^\top(T(c)^\top R^\top D)}{j(c)}\,dq,\\
+H(c)^{-1}&\preceq\int \frac{(T(c)^\top Q)^\top(T(c)^\top Q)}{j(c)}\,dq .
+\end{aligned}
+$$
+Indeed, the exact primal area tensor is $\operatorname{adj}(TT^\top)/|T_1\times T_2|$ and its inverse is $TT^\top/|T_1\times T_2|$. Prescribing the mean of the flux gives the inverse effective matrix by completing the square against the minimizing gradients. Replacing the denominator by $j$ increases each quadratic form. Each numerator is the square of an affine linear map of $c$. Dividing its squared norm by a positive concave scalar is convex, by the variational identity $|x|^2/j=\sup_y(2x\cdot y-j|y|^2)$. Thus both upper matrices are convex in Loewner order, and both impose genuine finite constraints with a fixed target matrix. On an exact marked torus of determinant-one $H$, either sharp one-sided comparison determines its reciprocal counterpart as well.
+
+The bounds can therefore be included in the time gluing argument, using a fixed pair of trial fields per time that varies continuously in energy norm. No Hodge stationarity assumption is needed for this finite constraint. For this registered torus the proposed candidates use the two harmonic lifts of the baseline as trials and check their finite matrix bounds against independent perturbed Poisson solves; a continuum claim requires validated integration or enclosure of the spatial integrals.

@@ -79,22 +79,69 @@ def geometric_cuts(F,E,x,r,fun):
     return result
 
 
+class MarkedEnergyBound:
+    """Convex finite upper bounds on the marked primal and dual energies."""
+    def __init__(self,T,E,grid,Htarget):
+        from affine_conformal_rows import Periods
+        p=Periods(T.reshape(*grid,2,3))
+        n=np.cross(T[:,0],T[:,1]);self.j=np.linalg.norm(n,axis=1);n/=self.j[:,None]
+        self.linear=np.einsum('ni,ani->na',n,np.cross(E[:,:,0],T[None,:,1])+np.cross(T[None,:,0],E[:,:,1]))
+        B=np.einsum('ni,abni->nab',n,np.cross(E[:,None,:,0],E[None,:,:,1]))
+        v,U=np.linalg.eigh(.5*(B+B.swapaxes(-1,-2)))
+        self.negative=(U*np.minimum(v,0.)[:,None,:])@U.swapaxes(-1,-2)
+        D=p.D.reshape(-1,2,2);R=np.array([[0.,-1.],[1.,0.]])
+        potential=R.T@D
+        C=np.linalg.cholesky(Htarget)
+        # Q=R D R^T is divergence-free with mean I. The primal numerator is
+        # T^T R^T D; the dual numerator is T^T Q. The overall dual minus sign
+        # drops out of the squared norm.
+        right=[potential@np.linalg.inv(C).T,potential@R.T@C]
+        self.base=[np.swapaxes(T,-1,-2)@P for P in right]
+        self.fields=[np.swapaxes(E,-1,-2)@P for P in right]
+
+    def evaluate(self,c):
+        A=self.negative@c
+        area=self.j+self.linear@c+A@c
+        grad=self.linear+2*A
+        ratio=area/self.j
+        if ratio.min()<=1.e-8:
+            ix=np.argsort(ratio)[:12]
+            return [(-grad[i]/self.j[i],1.e-8-ratio[i],None) for i in ix],[],[]
+        rows=[];matrices=[];derivatives=[]
+        for base,dU in zip(self.base,self.fields):
+            U=trial(base,dU,c)
+            M=np.einsum('nic,nid,n->cd',U,U,1/area)/len(U)
+            partial=np.einsum('anic,nid,n->acd',dU,U,1/area)
+            dM=(partial+partial.swapaxes(-1,-2)-np.einsum('na,nic,nid,n->acd',grad,U,U,1/area**2))/len(U)
+            matrices.append(M);derivatives.append(dM)
+            v,Z=np.linalg.eigh(M)
+            for k in (0,1):
+                rows.append((np.einsum('i,aij,j->a',Z[:,k],dM,Z[:,k]),float(v[k]-1),1))
+        return rows,matrices,derivatives
+
+    def rows(self,c):
+        return self.evaluate(c)[0]
+
+    def check(self,T,E,grid,target,c):
+        from affine_conformal_rows import Periods
+        _,M,A=self.evaluate(c);direction=np.array([.71,-.63]);step=2.**-15
+        if not M:return None
+        B=self.evaluate(c+step*direction)[1];D=self.evaluate(c-step*direction)[1]
+        if not B or not D:return None
+        H=Periods(trial(T,E,c).reshape(*grid,2,3)).H
+        C=np.linalg.cholesky(target);L=np.linalg.inv(C)
+        true=[L@H@L.T,C.T@np.linalg.inv(H)@C]
+        lower=min(float(np.linalg.eigvalsh(m-u)[0]) for m,u in zip(M,true))
+        error=max(float(np.max(abs((b-d)/(2*step)-np.einsum('a,aij->ij',direction,a)))) for b,d,a in zip(B,D,A))
+        return [lower,error]
+
+
 def register_at_time(T,E,F,W,Th,dTh,grid,H0,r,fun,max_changes,endpoint=None):
     # Variables are two weights and a nonnegative slack for each of the two
-    # objectives. H rows guide the search; each accepted shape gets a fresh H solve.
+    # objectives. The complete harmonic-energy upper bounds are convex in the weights.
     rows=[];rhs=[]
     center=np.zeros(2);tested=[]
-    from affine_conformal_rows import Periods
-    PH=Periods(Th.reshape(*grid,2,3))
-    A=PH.inverse.reshape(-1,2,2);den=PH.density.reshape(-1)
-    D=PH.D.reshape(-1,2,2);L=np.linalg.inv(np.linalg.cholesky(H0))
-    value,v=np.linalg.eigh(L@PH.H@L.T)
-    for j in range(2):
-        z=D@(L.T@v[:,j]);a=(A@z[...,None])[...,0]
-        S=den[:,None,None]*(.5*np.sum(z*a,axis=1)[:,None,None]*A-a[:,:,None]*a[:,None,:])
-        der=2*np.einsum('nic,anic->a',S@Th,dTh)/len(Th)
-        for sign in (-1.,1.):
-            rows.append([*(sign*der),0.,-1.]);rhs.append(-sign*(value[j]-1))
+    energy=MarkedEnergyBound(Th,dTh,grid,H0)
     # Terminal displacement <= limit guarantees both motion signs and positive image motion.
     if endpoint is not None:
         norms,limit=endpoint
@@ -102,7 +149,7 @@ def register_at_time(T,E,F,W,Th,dTh,grid,H0,r,fun,max_changes,endpoint=None):
             rows.append([*(norms*np.asarray(s)),0.,0.]);rhs.append(limit)
     for it in range(10):
         try:
-            observed=spectral_cuts(T,E,center)+geometric_cuts(F,W,center,r,fun)
+            observed=spectral_cuts(T,E,center)+geometric_cuts(F,W,center,r,fun)+energy.rows(center)
         except (ArithmeticError,np.linalg.LinAlgError):
             break
         for a,b,j in observed:

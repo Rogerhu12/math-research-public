@@ -105,6 +105,10 @@ def main():
         bg,bg2=field_at(grid[1],clock,base,bank,t)
         bh,bh2=field_at(grid[2],clock,base,bank,t)
         T=L@j0+bt;F=j1+bg;Th=j2+bh
+        if i in (1,len(nodes)-1) or t==ts[315]:
+            test=cone.MarkedEnergyBound(Th,bh2,ht,H0).check(Th,bh2,ht,H0,np.array([.071,-.053]))
+            S.setdefault('finite_variational_bound_and_derivative_checks',[]).append([float(t),test])
+            if test is not None and (test[0]<-3e-7 or test[1]>2e-6):raise ArithmeticError('period variational bound or shape derivative')
         end=(np.array([norm(v[-1]) for v in bank]),cap) if t==1 else None
         candidate=cone.register_at_time(T,be,F,bg2,Th,bh2,ht,H0,r,g['fun'],[1.5,1.5],end)
         def price(v):
@@ -163,8 +167,10 @@ def main():
             S.update(compared_times=j+1,peaks=cost.tolist(),worst_sites=worst.tolist());save()
     eligible=[k for k in range(1,len(gains)) if max(cost[k,:2])<max(cost[0,:2])-1e-8 and max(cost[k,4:7])<1.
               and limits[k]['valid']]
-    S.update(finished=True,peaks=cost.tolist(),worst_sites=worst.tolist(),grids=[len(tests),len(comparison),len(gt),len(testg),len(ht)],
-             selected=int(min(eligible,key=lambda k:(max(cost[k,:2]),cost[k,7])) if eligible else -1),
+    simultaneous=[k for k in eligible if cost[k,7]<cost[0,7]-1e-8]
+    prioritized=simultaneous or eligible
+    S.update(finished=True,simultaneously_improved_periods=simultaneous,peaks=cost.tolist(),worst_sites=worst.tolist(),grids=[len(tests),len(comparison),len(gt),len(testg),len(ht)],
+             selected=int(min(prioritized,key=lambda k:(max(cost[k,:2]),cost[k,7])) if prioritized else -1),
              accepted_scales=gains)
     save();print('actual time-dependent three-dimensional field mixture',
         {k:S[k] for k in ('grids','selected','peaks','previous_selection')},flush=True)
