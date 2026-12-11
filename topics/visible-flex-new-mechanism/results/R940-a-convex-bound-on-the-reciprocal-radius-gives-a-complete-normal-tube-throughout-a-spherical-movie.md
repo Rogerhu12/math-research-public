@@ -709,3 +709,48 @@ The angular certificate uses solid associated Legendre polynomials and their two
 If \(P,Q\) are the two round-frame derivatives of the unboosted sphere chart \(v\), \(A\) is the positive physical area density and \(G_{11},G_{12}\) denote its physical first two Gram entries, use the correlated numerator \(G_{11}Q-G_{12}P-oA\,v\times P\), with \(o\) the orientation sign. Multiplying by the boost's length scale, squaring, and dividing by \(G_{11}A\) gives the actual integrated conformal defect in raw angular coordinates. On 512 by 1024 rectangles its enclosures gave \(E_0<2.13983\,10^{-5}\) and \(E_1<3.87346\,10^{-6}\). The covariance gap strictly separates the rotation orbits of **these actual charts**. A theorem about arbitrary material re-registration also needs the corresponding chart-distortion and centering budgets. The present enclosures alone have not paid that comparison.
 
 Reproduction uses `20261211-directed-smooth-hersch-charts-on-the-two-physical-endpoint-spheres.json` and the whole physical chart interval program. The complete moment intervals are artifact 16563321209, SHA-256 `7a7b4247960f2042c21c269cbc5fa0aa1ea1b02e10bf4c0523246fcc8cfc21a6`.
+
+
+## Every unmarked registration of the complete two-integral sphere has error greater than 0.0037
+
+**Proved.** At the explicit complete-tube station 276 and its forty-two-step terminal sphere, no choice of a common metric and of the two material registrations attains relative error at most \(0.0037\) on both ends. This also holds if one reverses orientation. The same path has the established all-time normal tube, both macroscopic material signs, positive unmarked endpoint displacement, and the two exactly preserved physical integrals. Physical changes after the forty-two-step endpoint give different objects.
+
+For the full angular integration remove absolute scaling. Both the physical area probabilities and the two-dimensional chart Dirichlet energies depend on the true parallel parameter through \(d/s\). The interval for this scalar is \([-.162269,-.158245]\) at the initial sphere and \([.335022,.336303]\) at the terminal sphere. The initial raw coefficients also depend on the same actual positive-area root, within \(1.04928\,10^{-5}\) of its middle value. For every angular vertex, first evaluate the complete composed observables at the two parameter midpoints. Enlarge them by the parameter half-widths times enclosures of the two actual partial derivatives over their product rectangle. The complete angular second-derivative calculation includes the whole parameter rectangle. This accounts for the cancellation between the two physical metric contributions in the anticonformal residual. The final partition has \(1024\times2048\) angular cells on each sphere.
+
+The two true centered area covariance spectra satisfy
+\[
+ .52283563<\lambda_{\max}(P_0)<.52557986,\qquad
+ .45050156<\lambda_{\max}(P_1)<.45155285 .
+\]
+The directed difference of lower and upper endpoints exceeds **.07128279157**. The true angular area first moments have norms bounded respectively by .000996516 and .000348345. The integrated squared chart defects are below \(5.94180\times10^{-7}\) and \(1.14912\times10^{-6}\). Testing both possible orientations of an unknown material map is included in the orthogonal orbit. For a hypothetical relative error of one ppm, the directed upper bound on the orbital transport distance is .032855282 in the forward direction. Even at 100 ppm it is below .035147061. Both contradict the physical covariance difference.
+
+For the stated stronger error threshold, sharpen the elementary first-harmonic estimate. Write \(h=Lx+w\) after Hersch normalization and let \(\eta^2\) upper-bound its round energy excess. The proof above gives \(\|w\|_2\le\eta/2\) and
+\[
+ d=\sqrt{15/2}(1+\sqrt3)\eta/2\ \ge\ \|L^\top L-I\|_F .
+\]
+Whenever \(d<1\), all singular values of \(L\) lie between \(\sqrt{1-d}\) and \(\sqrt{1+d}\). Consequently the first-harmonic error estimate holds with
+\[
+ C(\eta)=\sqrt{\,1/4+(5/8)
+ \left[(1+\sqrt{1+d})/(1+\sqrt{1-d})\right]^2}.
+\]
+Indeed, the numerator uses \(1+\|L\|_{\mathrm{op}}\) in the pointwise comparison of \(|Lx|^2\) to 1; division by \(1+\sigma_{\min}(L)\) bounds the difference from its orthogonal polar factor by the Gram difference. At larger excess the previous constant remains available.
+
+Use the following conservative scalars from the forward directed comparison. For \(\kappa=(1+\varepsilon)/(1-\varepsilon)\),
+\[
+ M\le21.662\kappa,\quad \|\rho_0\|_2<1.27268,\quad I_1>.548447,\quad
+ \gamma_0+\gamma_1<.001345,\quad
+ e\le 2\varepsilon/\sqrt{1-\varepsilon^2}+.00367204\kappa .
+\]
+For the last inequality the certified value of the entire pre-boost error quantity at one ppm is below .00367204. Its two defect terms at zero error are smaller, and increase by at most the factor \(\kappa\) at a positive error. At \(\varepsilon=.0037\), put \(p_0=1-1/\sqrt{3(21.662)\kappa}\). For each step use \(\eta=e(1+p)/(1-p)\), \(T=2\varepsilon+1.27268 C(\eta)\eta\), \(b=(T+.001345)/.548447\), and \(p_{\rm next}=b/(1-b+\sqrt{1-2b})\). Outward upper bounds for \(p,T,b,p_{\rm next}\), evaluated from the unrounded preceding expression, are
+
+| Step | \(p\) | \(T\) | \(b\) | \(p_{\rm next}\) |
+|---:|---:|---:|---:|---:|
+| 0 | .87641004 | .27034990 | .49538953 | .82477462 |
+| 1 | .82477462 | .17062227 | .31355311 | .24173448 |
+| 2 | .24173448 | .02957622 | .05637959 | .02990080 |
+| 3 | .02990080 | .02165226 | .04193160 | .02189390 |
+| 4 | .02189390 | .02142214 | .04151201 | .02166511 |
+
+All denominators are positive. These bounds use fixed-point interval arithmetic with denominator \(10^{30}\); each positive product and quotient is rounded down/up by integer division, and the endpoints of each square root are bounded by the integer square root after multiplication by the denominator. Step four gives \(T+2p<.0652100<.07128279157\). A smaller error would also satisfy the same .0037 comparison. This proves the claim for arbitrary interior registration, even with no marks fixed.
+
+The physical parameter and quadrature inputs are `20261211-correlated-implicit-endpoint-parameters-in-the-full-spherical-area-gauge.json`. Full directed moment intervals and the two independently oriented comparisons are artifact 16563842218, ZIP SHA-256 `510c44f3052be68899ff8caef796c8226f28ed0e7b4ac51f1fa45275b29ec84c`.
