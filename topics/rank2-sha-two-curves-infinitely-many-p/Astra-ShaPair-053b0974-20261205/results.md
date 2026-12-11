@@ -385,3 +385,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.561.** [The old section is rational and every split-line sum vanishes exactly](results/R57-561.md). 两条原曲线的截面都可在 E₁ 上取为 P_d(x²)，P_d 是次数小于 2d 的有理多项式。每条分裂辅助直线上，四次单位轨道内的平移值相等，全部平移值在特征零就和为零。
 
 - **R57.562.** [A rational residue simultaneous at all good factors of a split conductor minus one](results/R57-562.md). 两条共轭分裂线的 theta 平移数组互为有限 Fourier 变换，相差范数 ℓ 的高斯整数 β。一次矩满足 D=β共轭(D)，故可同时下降为模 (ℓ−1)/4 去掉固定坏因子后的一个有理剩余类。任一满阶素因子都给原主部为零。
+
+- **R57.563.** [An integral square identity on the primitive quotient for two split variables](results/R57-563.md). 将固定 theta 平移和与高斯椭圆单位的中心值比较。在各变量去掉平凡特征的整商环内，两者相差平方与一个整单位，单位同时适用于全部方向。第二变量阶充分高时，可在第一变量保留模 qᵃ 的全部一阶信息。
