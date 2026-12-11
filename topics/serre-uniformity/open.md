@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-simultaneous-full-cyclic-cartan-class-quotients-at-all-split-auxiliary-powers-with-all-small-primes-deleted**](results/R2119-simultaneous-full-cyclic-cartan-class-quotients-at-all-split-auxiliary-powers-with-all-small-primes-deleted.md) 已证明。整 B2 不加五处限制，全部 37<ℓ<p²/16 且 ℓ≡1 mod 3 同时任取深度。相应非分裂 Cartan 直积固定域删去所有小素数和所有三次缺陷素数后，普通类群仍满射到整个射影 Cartan 直积，首层二秩至少渐近 p²/(64 log p)。
+
+直积的基域随整个辅助集合变化，不能把这些循环商计入同一个低次数域。 继续从不同辅助素数的共同分歧支撑及原曲线的同一实现找限制。
+
 [**R2119-uniform-positive-density-of-receivers-with-large-nondivisible-sha-over-the-wild-tower**](results/R2119-uniform-positive-density-of-receivers-with-large-nondivisible-sha-over-the-wild-tower.md) 已证明。固定一个接收素数后，在同一非空 Frobenius 条件中，相对自然密度一的另一素数与它组成的固定对在所有充分高层给出正比例不可除 Sha。单项在密度一集合上至少有正的标准化上极限。
 
 第二层以上不再要求接收素数分裂，使用全群迹和非交换分式环上的随机斜矩阵。逐素数的统一下极限仍需控制。 此现象容许大量接收层的提升失败，须找到原曲线强制的额外限制。
