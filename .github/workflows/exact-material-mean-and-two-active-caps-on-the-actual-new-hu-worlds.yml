@@ -1,0 +1,65 @@
+name: Price the two genuine active caps and the finite shared mean on the new Hu profile
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-material-mean-and-two-active-caps-on-the-actual-new-hu-worlds.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical_worlds:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 92
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_build_two_centrally_opposite_active_hu_caps_and_price_the_actual_common_metric_and_rigid_witnesses.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_saved_finite_hu_world_on_a_new_outer_lobe_with_both_true_common_metric_windows.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_both_finite_spectral_windows_against_the_actual_angular_mean_of_the_changed_hu_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_two_priceable_physical_angular_fields_to_finite_amplitude_on_the_closed_high_excess_hu_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_match_both_true_flat_angular_lines_across_the_large_excess_inner_lobe_and_the_retained_compact_core.py
+            /topics/visible-flex-new-mechanism/scripts/r940_integrate_one_radial_position_through_both_true_flat_ports_and_the_entire_closed_hu_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_optimize_the_terminal_compensated_rotation_and_both_full_rigid_landmark_witnesses_of_the_returned_hu_worlds.py
+            /topics/visible-flex-new-mechanism/scripts/r940_repair_the_actual_finite_hu_sphere_with_a_fixed_radial_metric_and_convex_focal_windows_on_both_signs.py
+            /topics/visible-flex-new-mechanism/scripts/r940_retain_the_inner_two_natural_lines_and_match_a_new_outer_high_curvature_lobe_of_the_closed_hu_sphere.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore the changed metric and attained physical worlds
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p data/lobe data/old/hard data/old/soft responses
+          gh api repos/${{ github.repository }}/actions/artifacts/16505992803/zip > lobe.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/16505046703/zip > hard.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/16501124057/zip > soft.zip
+          echo '05532c5bcd5525a120a2d8a2706f442ea36fc6d664f0569af299a9716af9f924  lobe.zip' | sha256sum -c -
+          echo 'd3cbf600c1428fbdd15a184453b7498e6b2b4e031df507d07c44b792a3ffb697  hard.zip' | sha256sum -c -
+          echo '11e49174a54ae8b09cc9c3fc2beda20f3bf3e03848843d60cc4b2987440aec4a  soft.zip' | sha256sum -c -
+          python -m zipfile -e lobe.zip data/lobe
+          python -m zipfile -e hard.zip data/old/hard
+          python -m zipfile -e soft.zip data/old/soft
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.2.6 scipy==1.15.3 clarabel==0.11.1
+      - name: Evaluate the common center and actual paired surfaces at all terminal phases
+        run: |
+          timeout 13m python topics/visible-flex-new-mechanism/scripts/r940_build_two_centrally_opposite_active_hu_caps_and_price_the_actual_common_metric_and_rigid_witnesses.py topics/visible-flex-new-mechanism/scripts/r940_continue_two_priceable_physical_angular_fields_to_finite_amplitude_on_the_closed_high_excess_hu_sphere.py topics/visible-flex-new-mechanism/scripts/r940_match_both_true_flat_angular_lines_across_the_large_excess_inner_lobe_and_the_retained_compact_core.py topics/visible-flex-new-mechanism/scripts/r940_integrate_one_radial_position_through_both_true_flat_ports_and_the_entire_closed_hu_cap.py topics/visible-flex-new-mechanism/scripts/r940_optimize_the_terminal_compensated_rotation_and_both_full_rigid_landmark_witnesses_of_the_returned_hu_worlds.py topics/visible-flex-new-mechanism/scripts/r940_repair_the_actual_finite_hu_sphere_with_a_fixed_radial_metric_and_convex_focal_windows_on_both_signs.py data/old/hard responses/paired
+      - name: Release all actual angular mean Gram components on the second lobe
+        run: |
+          timeout 72m python topics/visible-flex-new-mechanism/scripts/r940_continue_the_saved_finite_hu_world_on_a_new_outer_lobe_with_both_true_common_metric_windows.py topics/visible-flex-new-mechanism/scripts/r940_continue_two_priceable_physical_angular_fields_to_finite_amplitude_on_the_closed_high_excess_hu_sphere.py topics/visible-flex-new-mechanism/scripts/r940_match_both_true_flat_angular_lines_across_the_large_excess_inner_lobe_and_the_retained_compact_core.py topics/visible-flex-new-mechanism/scripts/r940_integrate_one_radial_position_through_both_true_flat_ports_and_the_entire_closed_hu_cap.py topics/visible-flex-new-mechanism/scripts/r940_retain_the_inner_two_natural_lines_and_match_a_new_outer_high_curvature_lobe_of_the_closed_hu_sphere.py topics/visible-flex-new-mechanism/scripts/r940_repair_the_actual_finite_hu_sphere_with_a_fixed_radial_metric_and_convex_focal_windows_on_both_signs.py topics/visible-flex-new-mechanism/scripts/r940_price_both_finite_spectral_windows_against_the_actual_angular_mean_of_the_changed_hu_cap.py data/lobe data/old responses/mean
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: attained-hu-two-active-caps-and-new-meridian-mean-worlds-${{ github.run_id }}
+          path: responses
+          if-no-files-found: warn
+          retention-days: 30
