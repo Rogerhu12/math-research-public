@@ -40,7 +40,7 @@ def oval_points(cfg,t,p):
     return np.column_stack([z,np.zeros(len(p))])
 
 
-def waist_angles(cfg,t,p,w):
+def fixed_angles(cfg,t,p,w):
     c=dict(cfg,arclength_modes=drift(cfg,t,w))
     C=C0(cfg)
     a,rho,rp,rpp=waist(c,t,p)
@@ -63,19 +63,71 @@ def drift(cfg,t,w):
     base[1:]+=t*w[n:2*n-1]+(4*t*(1-t))*w[2*n-1:]
     return base
 
+def extended_turn(cfg,t,phi,w):
+    n=len(cfg["arclength_modes"]);base=3*n-2
+    active=w[:base]
+    b=drift(cfg,t,active)
+    b[0]+=t*cfg["first_motion"]
+    a=w[base:base+n+1]*(4*t*(1-t))
+    b[0]+=a[0];d=a[1:]
+    f=2*np.arange(1,n+1)
+    U=phi[:,None]*f
+    S=np.sin(U);B=np.cos(U)
+    g=1+B@b+S@d
+    alpha=phi+S@(b/f)-B@(d/f)
+    gp=-S@(f*b)+B@(f*d)
+    gpp=-B@(f*f*b)-S@(f*f*d)
+    rho=C0(cfg)/g
+    return alpha,rho,-rho*gp/g,rho*(2*(gp/g)**2-gpp/g)
+
+def primitive(cfg,t,phi,w):
+    # Recover the center-corrected point exactly by half-turn
+    # antisymmetry even after both physical mirrors disappear.
+    if t==0 or t==1:
+        b=drift(cfg,t,w[:3*len(cfg["arclength_modes"])-2])
+        return oval_points(dict(cfg,arclength_modes=b),t,phi)[:,:2].T
+    C=C0(cfg)
+    q,z=np.polynomial.legendre.leggauss(78)
+    # Two panels of equal length.
+    arg=phi[:,None]+np.pi/4*np.r_[q+1,q+3]
+    f=extended_turn(cfg,t,arg.ravel(),w)[0].reshape(arg.shape)
+    return (C*np.pi/8)*np.stack([np.sin(f)@np.r_[z,z],-np.cos(f)@np.r_[z,z]])
+
+def waist_angles(cfg,t,p,w):
+    n=len(cfg["arclength_modes"])
+    if len(w)==n:return fixed_angles(cfg,t,p,w)
+    C=C0(cfg)
+    a,rho,rp,rpp=extended_turn(cfg,t,p,w)
+    if not np.iscomplexobj(w) and np.min(C/rho)<.032:raise ValueError("turn")
+    N=np.array([np.cos(a),np.sin(a)]);T=np.array([-np.sin(a),np.cos(a)])
+    O=[primitive(cfg,t,p,w),C*T,-C*C*N/rho]
+    jet=[rho*N,rp*N+C*T,(rpp-C*C/rho)*N+C*rp/rho*T]
+    # The negative waist Gaussian curvature is an arbitrary
+    # negative trigonometric exponential in MATERIAL longitude.
+    c=w[4*n-1:]
+    m=cfg["waist_degree"]
+    f=2*np.arange(1,m+1)
+    U=np.outer(p-t*np.pi/2,f)
+    def B(j):
+        return c[0]*(j==0)+np.cos(U+j*np.pi/2)@(f**j*c[1:m+1])+np.sin(U+j*np.pi/2)@(f**j*c[m+1:])
+    b=B(0);s=B(1);q=B(2)
+    if not np.iscomplexobj(w) and np.max(abs(b))>6.:raise ValueError("curvature range")
+    fields=np.exp(b)*np.stack([jet[0],jet[1]+s*jet[0],jet[2]+2*s*jet[1]+(q+s*s)*jet[0]])
+    return np.stack([O,fields])
+
 def measured(cfg,w,info=False):
-    phi=np.linspace(0,np.pi/2,201)
-    def c(t):return dict(cfg,arclength_modes=drift(cfg,t,w))
+    phi=np.linspace(0,np.pi,389)
+    def c(t):return dict(cfg,arclength_modes=drift(cfg,t,w[:3*len(cfg["arclength_modes"])-2]))
     clocks=np.linspace(0,1,17)
-    turns=np.concatenate([C0(cfg)/waist(c(t),t,phi)[1] for t in clocks])
+    turns=np.concatenate([C0(cfg)/extended_turn(cfg,t,phi,w)[1] for t in clocks])
     P=oval_points(c(0.),0.,np.array([0.]))[0,0]
     Q=oval_points(c(1.),1.,np.array([np.pi/2]))[0,1]
     high=turns*cfg["R"]/C0(cfg)
     if info:
         return dict(p=float(P),q=float(Q),gap=float(P-Q),min_turn=float(turns.min()),
             max_focus=float(high.max()),maxima=high.reshape(len(clocks),-1).max(axis=1).tolist(),
-            amplitudes=[drift(cfg,t,w).tolist() for t in (0.,.5,1.)])
-    def hinge(z,h):return .5*(z+np.sqrt(z*z+(.16*h)**2))
+            middle=w[3*len(cfg["arclength_modes"])-2:4*len(cfg["arclength_modes"])-1].tolist(),curvature=w[4*len(cfg["arclength_modes"])-1:].tolist())
+    def hinge(z,h):return .5*(z+np.sqrt(z*z+(.13*h)**2))
     return np.r_[cfg["gap_weight"]*hinge(cfg["gap"]-P+Q,.0002),
         cfg["turn_weight"]*hinge(.128-turns,.003),
         cfg["turn_weight"]*hinge(high-.978,.0018)]
@@ -266,7 +318,7 @@ class Surface:
                 focus=peak(np.maximum(hi,lo)),nest=peak(abs(R*k)/np.maximum(abs(hor),1.e-16)),
                 cylindrical=peak(-cylinder),min_z=float(np.min(z/q)),min_p=float(np.min(p)),min_h=float(np.min(hor)),area=float(np.min(area)),
                 metric_determinant=float(det0.min()),rms=float(np.sqrt(np.mean(d11*d11+2*d12*d12+d22*d22))))
-        def plus(w,s,f):return .5*s*(w+np.sqrt(w*w+(.33*f)**2))
+        def plus(w,s,f):return .5*s*(w+np.sqrt(w*w+(.19*f)**2))
         rows=[d11,np.sqrt(2)*d12,d22]
         if cfg["spec"]>0:
             for w in [half+gap,gap-half]:rows.append(plus(w-cfg["threshold"],cfg["spec"],.08*cfg["threshold"]))
@@ -300,7 +352,7 @@ class EndShapes:
     def __init__(self,cfg,y,phi,terms):
         self.cfg=cfg
         self.terms=terms
-        self.k=3*len(cfg["arclength_modes"])-1
+        self.k=4*len(cfg["arclength_modes"])+1+2*cfg["waist_degree"]
         self.p=self.terms[0].p
         self.size=self.k+2*self.p
         self.N=self.terms[0].nodes
@@ -517,6 +569,16 @@ def time_price(H,times,y,phi,cfg):
         size=int(len(pair)),end=float(pairbound(H[0],H[-1]).max()))
 
 def prepare(cfg,o,data):
+    if "end_pair" in data:
+        x=data["X"];n=len(cfg["arclength_modes"])
+        # Keep both physical end maps exactly. Use the mean of their
+        # Eulerian coefficients solely for the initial interior shape.
+        old=2*n
+        coeff=x[old:].reshape(2,o.p)
+        B=np.asarray(cfg["time_controls"])[:,None]
+        U=coeff[0]*(1-B)+coeff[1]*B
+        return np.r_[x[:old-1],np.zeros(n-1),x[old-1],U.ravel()]
+
     # Reuse the actual motion, without any of the old static coefficients.
     x=data["X"];q=o.links[0].terms[0].q
     offset=q.k+3*q.metric_cols
@@ -531,62 +593,10 @@ def prepare(cfg,o,data):
         raise ValueError("time inclusion")
     return np.r_[w,cfg["pole_curvature"],B.ravel()]
 
-def transport(cfg,t,p):
-    # A Cartesian vector field stored in material longitude phi is
-    # rotated horizontally by alpha, then expressed in theta=phi+alpha.
-    m=len(cfg["knots"])-2;n=cfg["modes"]+1;rr=cfg["odd_terms"]
-    assert p==3+3*m*(n+rr)
-    freq=cfg["lifted"]
-    assert min(freq)>=1 and max(freq)<=rr
-    alpha=t*np.pi/2
-    c=np.cos(alpha);s=np.sin(alpha)
-    rot=np.array([[c,-s,0.],[s,c,0.],[0.,0.,1.]])
-    rows=[];cols=[];entries=[]
-    for j,a in enumerate(freq):
-        for axis in range(3):
-            k=2*a-(axis<2)
-            c=np.cos(k*alpha);s=np.sin(k*alpha)
-            q=np.array([[c,-s],[s,c]])
-            for out in range(3):
-                if abs(rot[out,axis])<1.e-15:continue
-                for typ in range(2):
-                    natural=int(out==1)
-                    index=((a-1 if out<2 else a) if typ==natural else m*n+a-1)
-                    r0=3+m*(n+rr)*out+index+np.arange(m)*(n if typ==natural else rr)
-                    for inp in range(2):
-                        value=rot[out,axis]*q[typ,inp]
-                        if abs(value)<1.e-15:continue
-                        rows.extend(r0)
-                        cols.extend(m*(6*j+2*axis+inp)+np.arange(m))
-                        entries.extend([value]*m)
-    return sp.csr_matrix((entries,(rows,cols)),shape=(p,m*6*len(freq)))
-
-class TimeMap:
-    def __init__(self,cfg):
-        self.cfg=cfg
-        self.tc=cfg["time_controls"]
-        m=len(cfg["knots"])-2
-        self.p=3+3*m*(cfg["modes"]+1+cfg["odd_terms"])
-        self.P=CubicSpline(self.tc,np.eye(len(self.tc)),axis=0)
-        self.at=[self.basis(t) for t in self.tc]
-        self.n=self.at[0].shape[1]
-        self.size=self.p*len(self.tc)+self.n
-    def basis(self,t):
-        v=transport(self.cfg,t,self.p)
-        return sp.hstack([v,(2*t-1.)*v],format="csr")
-    def __call__(self,t):
-        weights=self.P(t)
-        base=sp.kron(sp.csr_matrix(weights[None,:]),sp.eye(self.p),format="csr")
-        if t in self.tc:
-            more=sp.csr_matrix((self.p,self.n))
-        else:
-            more=self.basis(t)-sum(w*A for w,A in zip(weights,self.at))
-        return sp.hstack([base,more],format="csr")
-
 class Star:
     def __init__(self,cfg,y,phi):
         self.cfg=cfg
-        self.links=[];self.maps=[];self.clock=TimeMap(cfg)
+        self.links=[];self.maps=[]
         base=cfg["center"]
         cache={}
         tc=cfg["time_controls"]
@@ -599,9 +609,9 @@ class Star:
             self.links.append(obj)
             self.p=obj.p;self.k=obj.k
             self.N+=obj.N
-            R=sp.vstack([self.clock(a),self.clock(b)],format="csr")
+            R=sp.kron(sp.csr_matrix(P([a,b])),sp.eye(self.p),format="csr")
             self.maps.append(sp.block_diag([sp.eye(self.k),R],format="csr"))
-        self.size=self.k+self.clock.size
+        self.size=self.k+len(tc)*self.p
     def evaluate(self,x,jac=False):
         cost=0.;peak=0.
         if jac:g=np.zeros_like(x);H=np.zeros((len(x),len(x)))
@@ -619,10 +629,9 @@ def audit_star(cfg,x,grid):
     y=np.unique(np.r_[marks(cfg,grid["off"]),.000031,.99995])
     phi=np.unique(np.r_[0.,np.pi/2,(np.arange(grid["angles"])+grid["shift"])*np.pi/grid["angles"]])
     times=np.linspace(0.,1.,grid["clocks"])
-    k=3*len(cfg["arclength_modes"])-1
+    k=4*len(cfg["arclength_modes"])+1+2*cfg["waist_degree"]
     w=x[:k-1];K=x[k-1]
-    clock=TimeMap(cfg)
-    U=lambda t:clock(t)@x[k:]
+    U=CubicSpline(cfg["time_controls"],x[k:].reshape(len(cfg["time_controls"]),-1),axis=0)
     H=[];geo=[]
     for t in times:
         blocks=[]
@@ -637,6 +646,7 @@ def audit_star(cfg,x,grid):
         H.append(np.vstack(blocks))
     H=np.stack(H)
     reference=np.mean(H,axis=0)
+    log("LINK_ERRORS",clocks=len(times),left=float(np.max(pairbound(H[0],H[len(H)//2]))),right=float(np.max(pairbound(H[len(H)//2],H[-1]))),ends=float(np.max(pairbound(H[0],H[-1]))))
     lo,hi=price_field(reference,H)
     # Both errors for the direct arithmetic mean, without pointwise
     # rescaling. All fields, not just their spreads, enter this test.
@@ -661,14 +671,16 @@ def main():
             p=Path(cfg["sources"][0]["input"])
             assert hashlib.sha256(p.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
             with np.load(p,allow_pickle=False) as data:
-                if "material" in data:x=data["X"]
-                elif "star" in data:x=np.r_[data["X"],np.zeros(o.clock.n)]
+                if "extra_turn" in data:x=data["X"]
+                elif "star" in data:
+                    saved=data["X"];k0=3*len(cfg["arclength_modes"])-2
+                    x=np.r_[saved[:k0],np.zeros(nw-k0),saved[k0:]]
                 else:x=prepare(cfg,o,data)
             assert len(x)==o.size
-            audit_star(cfg,x,cfg['checks'][0])
+            audit_star(cfg,x,cfg["checks"][0])
         def save(z,name):
             temp=out/"saving.tmp"
-            with temp.open("wb") as h:np.savez_compressed(h,X=z,star=True,material=True,stage=j,time_controls=cfg["time_controls"])
+            with temp.open("wb") as h:np.savez_compressed(h,X=z,extra_turn=True,star=True,stage=j,time_controls=cfg["time_controls"])
             dest=out/(name+".npz");temp.replace(dest)
             return hashlib.sha256(dest.read_bytes()).hexdigest()
         def checkpoint(z,iteration,cost,mu):
