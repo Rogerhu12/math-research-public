@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：80bf3725b683f540323813062c6dcf74b6d9f57d
+最近读过的提交：453e5982bf40c6c9f84f62c2c5ecc7fba9da0cb0
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 
 ## 新增数学结论
 
-### R2128：Fully equivariant unramified Heisenberg lifts of two original strict CM classes at every finite precision
-
-对原严格 CM 格的任意两条方向，在每个精度保留全部交换 Galois 标记并得到在 K 的最大交换扩张上处处局部分裂的 Heisenberg 提升。可指定劈裂辅助素的 Poitou–Tate 逼近保留原坐标及其真正的平方中心角色；跨精度的无新增分歧提升仍有另一障碍。[完整证明](results/R2128-fully-equivariant-unramified-heisenberg-lifts-of-two-original-strict-cm-classes-at-every-finite-precision.md)。
-
 ### R2131：The exact loss from a nearly CM cyclic line and arbitrarily slow separation at ordinary primes
 
 普通素数上任许循环同源次数、方向与附加角层；若循环核在目标 CM 轴的交阶为 p^t，非点评值方向的邻居剩余阶与 p^{max(0,m−t)} 仅差固定因子。故只需使既有纯轴主化中的 m−t 任意慢地无界，即蕴含点评值生成。证明分别采用原偶号曲线的有界点格和反扭驯分量的真秩一增长。[完整证明](results/R2131-the-exact-loss-from-a-nearly-cm-cyclic-line-and-arbitrarily-slow-separation-at-ordinary-primes.md)。
@@ -36,3 +32,7 @@
 ### R2130：The global pole of the ordinary logarithm and the poles from arbitrarily many fixed algebraic directions
 
 每条固定有理方向的实际权精确周期。任多固定方向在同一正密度射线上给独立非零对数极，全部这类极同底层极一致分离。原普通一导可无损至模 p^{k−2} 由互不相交的相邻两个精确高度 p^k、p^{k−1} 上首次出现的本原方向总和读出。 进一步，三代新生方向组成的有限原子测度，在每个至少浅两层的柱上精确给出整张通常测度；因而同时适用于该深度的全部测试函数。[完整证明](results/R2130-the-global-pole-of-the-ordinary-logarithm-and-the-poles-from-arbitrarily-many-fixed-algebraic-directions.md)。
+
+### R2132：A single fixed-ramification tower in every nilpotence class forced by excess usual Selmer rank
+
+由原严格方向构造仅在原集合分歧、在 CM 特征域每处全裂的相容幺幂塔。每权至多一条关系；通常主部无限迫使 Lie 层指数率至少二，且原裸有限除点域的通常 Hilbert p-类域塔导出长度无界。[完整证明](results/R2132-a-single-fixed-ramification-tower-in-every-nilpotence-class-forced-by-excess-usual-selmer-rank.md)。
