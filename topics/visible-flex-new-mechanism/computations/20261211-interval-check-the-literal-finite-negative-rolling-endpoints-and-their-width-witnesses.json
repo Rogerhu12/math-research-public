@@ -131,4 +131,6 @@
   "start": 144,
   "depth": 3,
   "max_unsolved": 12
+,
+  "coordinate_origin": "literal_center_in_the_physical_radial_member"
 }

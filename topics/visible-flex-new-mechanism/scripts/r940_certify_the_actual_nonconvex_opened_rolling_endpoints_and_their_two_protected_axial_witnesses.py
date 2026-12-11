@@ -43,7 +43,8 @@ def check_patch(m,marked):
     a=e*(1-co)*256*(1+eta)**5/3125+2*leak*(1+eta)**4
     cells=[(c,co)]+[(vec(z),dy(rr).cos()) for z,rr in zip(m['other_centers'],m['other_radii'])]
     slack=min((cosine-dot(u,z)).lower() for u in marked for z,cosine in cells)
-    assert slack>0
+    if not slack>0:
+        raise ArithmeticError(('physical protected direction intersects a donor',str(slack)))
     b=sum(abs(dy(w))*((norm(z)-co)/(1-co))**4 for w,(z,co) in zip(m['coeff'],cells[1:]))
     return a.upper(),b.upper(),slack
 
@@ -75,7 +76,9 @@ def main():
         if j==0:
             for row in P:
                 for i in range(3):row[i]+=arb(0,ar('1e-24'))
-        endpoints.append(P);um=[unit([x-s*y for x,y in zip(v,O)]) for v in P]
+        endpoints.append(P);C=vec(base[0 if j==0 else 1]['center']);um=[unit([x-y for x,y in zip(v,C)]) for v in P]
+        saved=base[0 if j==0 else 1]['p'][-len(P):]
+        angle_error=max(norm([x-y for x,y in zip(v,vec(w))]).upper() for v,w in zip(um,saved));print('MARK DIRECTION ENVELOPE',j,angle_error,C,flush=True)
         a,b,sl=check_patch(np.load(patch[2*j]),um);cost.append(a+b);slacks.append(sl)
         f,length=prepare(d,sites,interval,cfg['knots'])
         fp=lambda x:float(x.mid())
