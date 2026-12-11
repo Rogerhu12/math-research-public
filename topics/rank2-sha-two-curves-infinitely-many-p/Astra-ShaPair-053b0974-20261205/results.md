@@ -139,3 +139,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.666.** [A fixed weight-two line for the entire inert angular series and a divided harmonic theta congruence](results/R57-666.md). 任意逐纤维和为零的权，在全部范数p²m壳上的复着色矩严格等于首矩乘固定权二形式的第m系数，包含坏素数和非本原因子。权3p−1的整调和theta在p倍指标逐项有p²。G1反设迫使p²倍指标全有p³，除去前两次后整条级数正是原首位乘这条固定直线。
 
 - **R57.667.** [A common double-pole construction and a fixed holomorphic test space for the inert 137 row](results/R57-667.md). 两行原惰性首位由固定模曲线上二阶极点微分的Cartier像首项读出，微分留数均为零。原137的权二形式在所有大惰性位被Hecke算子严格消去。由固定有理投影可知，原137首位等价于二阶极点系数与固定有限组全纯微分值的配对不全为零。
+
+- **R57.668.** [Finite Gaussian alphabets through all inert depths and two bounded signed measures](results/R57-668.md). 同一对原始截面在每个pⁿ层给跨p、n的有限高斯表。最后一位求和精确降一层，除去偶号分圆因子得到有界整级数。深度n算出其一次系数模pⁿ。每个本原变换是两圆乘积，约去共同圆后为等范数倍率的平移和之比，且有带平移的精确共轭等式。
