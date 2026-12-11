@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=58cdc7a487c42720601d3b5bedf615841751feb1
+          baseline=7945d1c314e69dea412ba3aa4053d99054d71907
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -26,7 +26,7 @@ jobs:
           test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
           echo "READ_HEAD $(git rev-parse origin/main)"
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - name: Use opposing tangent balls at adjacent level points
+      - name: Enforce straight ruling contact along each shoulder
         shell: bash
         run: |
           set -euo pipefail
@@ -69,6 +69,7 @@ jobs:
             double L=a+.18706,H=D-R-b+.00001;
             if(i==0||i==n){L=1.197;H=1.203;}
             if(i==1||i==n-1){L=1.197/cs;H=1.203/cs;}
+            if(n>=30&&(i==2||i==n-2)){L=1.197/c2;H=1.203/c2;}
             int num=max(1,int(ceil((H-L)/h)));
             vector<Cell> row;
             for(int j=0;j<num;++j){
@@ -120,6 +121,17 @@ jobs:
               out[v.j].push_back({q,.00001,.686*cs,.692*cs});
               continue;
              }
+             if(n>=30&&(i==2||i==n-2)){
+              double q=(i==2?-1:1)*sine(2*dh)/c2;
+              out[v.j].push_back({q,.00001,.686*c2,.692*c2});
+              continue;
+             }
+             // Same-height known point with ruling coordinate .170.
+             double angle=min(i,n-i)*dh,co0=cosine(angle),si0=sine(angle);
+             double dx=max({0.,l*co0-1.203,1.197-u*co0}),G=0;
+             for(double r:{l,u})for(double x:{1.197,1.203})G=max(G,sq(r*co0-x)+sq(r*si0-.170));
+             G+=1.e-8;
+             if(2*R*.686*dx>G)continue;
              struct Lower{double H,K,B;};
              vector<Lower> planes;
              for(int j=-6;j<=6;j++){
@@ -142,7 +154,15 @@ jobs:
                 if(K<H*sqrt(A))M=min(M,u+t+1.e-8);
                 if(m>M)break;
               }
-              if(m<=M)out[v.j].push_back({q,g,m,M});
+              if(m>M)continue;
+              double V=sqrt(G)/R+1.e-8;
+              double a=.686*co0-V,b=.692*co0+V;
+              if(M<a||m>b)continue;
+              M=min(M,b);m=max(m,a);
+              double k1=min({m*(q-g),m*(q+g),M*(q-g),M*(q+g)}),k2=max({m*(q-g),m*(q+g),M*(q-g),M*(q+g)});
+              double y=(i<n-i?-1:1)*.689*si0;
+              if(k1>y+.003+V||k2<y-.003-V)continue;
+              out[v.j].push_back({q,g,m,M});
              }
             }
             return out;
@@ -240,11 +260,11 @@ jobs:
            }
           };
           int main(){
-           for(int n:{22,26,30,34}){
-             Grid g(n,.003,2.85);g.run(.05,n==26);
+           for(int n:{22,24,26,28,30,32,34}){
+             Grid g(n,.002,2.85);g.run(.036,n==26||n==30);
            }
-           for(double D:{2.80,2.825,2.85}){
-             Grid g(26,.0016,D);g.run(.032,true);
+           for(int n:{24,26,28,30}){
+             Grid g(n,.0010,2.85);g.run(.023,true);
            }
           }
           ASTRA_LITERAL
@@ -253,7 +273,7 @@ jobs:
           sha256sum four.cpp four.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: spatial-opposed-shoulder-balls
+          name: spatial-straight-shoulder-contacts
           path: |
             ${{ runner.temp }}/four.cpp
             ${{ runner.temp }}/four.txt
