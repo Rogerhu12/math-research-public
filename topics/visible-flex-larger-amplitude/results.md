@@ -262,3 +262,5 @@
 - [R1720](notes/R1720-full-waist-and-mixed-polar-boundary.md) supplements R1712 with the actual macroscopic waist and cap solves, the material turning-angle curvature interpolation and frozen-state differential audits.
 
 - [R1721](results/R1721-a-proportional-tube-test-for-the-three-arms-with-the-full-lower-disk.md) excludes closed continuations of the original moving disk of R1709 with the actual reach requirement of one tenth of the initial diameter, for every diameter and genus. Uses six whole-body support directions and propagation of possible adjacent normal intervals.
+
+- [R1734](results/R1734-a-space-geodesic-changing-torsion-and-six-proper-half-turn-closures.md) A nonplanar geodesic with positive normal curvature and changing torsion has an exact flat strip and, for small tilt, a mixed full annulus of half-width .28, diameter <2.64, signed tube .30 and material >.56. Six proper half-turn closures match the jets but still miss E by ≥.0436 and fail focal thickness.

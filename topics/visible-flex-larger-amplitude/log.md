@@ -345,3 +345,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1720. Tested both true waist developments and four global mixed-sign cap designs against independent physical Gram rows and a known nonrigid endpoint.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1721. rules out the original R1709 full disk for every diameter at proportional reach. The open gaps of R1717 remove necessary contacts in this argument.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1734. Built an exact two-sided spatial waist with mixed curvature, then solved six complete half-turn returns with the true torsion data.
