@@ -3,60 +3,39 @@
   "supplements": [],
   "entries": [
     {
-      "number": 1844,
-      "source": "notes/2026-12-11-all-supersingular-markings-and-their-hecke-graph-as-prime-shells-of-one-fixed-quaternary-genus.md",
-      "result": "results/R1844-all-supersingular-markings-and-their-hecke-graph-as-prime-shells-of-one-fixed-quaternary-genus.md",
-      "title": "All supersingular markings and their Hecke graph as prime shells of one fixed quaternary genus",
-      "summary": "固定四元格族上表示研究素数的全部向量准确参数化所有标记超奇异点，给反构、十六种取向端点和全部好素数邻格。"
+      "number": 1852,
+      "source": "notes/2026-12-11-a-weight-three-test-on-one-fixed-level-with-all-moving-primes-removed.md",
+      "result": "results/R1852-a-weight-three-test-on-one-fixed-level-with-all-moving-primes-removed.md",
+      "title": "A weight-three test on one fixed level with all moving primes removed",
+      "summary": "加一维并在研究素数取自对偶格，单个和两个惯性对数同时降到固定权三，固定层不含研究素数和辅助素数。"
     },
     {
-      "number": 1845,
-      "source": "notes/2026-12-11-circle-sums-separate-the-true-logarithms-after-summing-every-prime-vector-of-a-fixed-lattice.md",
-      "result": "results/R1845-circle-sums-separate-the-true-logarithms-after-summing-every-prime-vector-of-a-fixed-lattice.md",
-      "title": "Circle sums separate the true logarithms after summing every prime vector of a fixed lattice",
-      "summary": "非分裂有限二次曲面上的截面求和能分离各圆。固定格的所有素数向量、取向及邻点合计后，仍有至少常数倍辅助素数个非零方向。"
+      "number": 1853,
+      "source": "notes/2026-12-11-the-fixed-weight-three-form-under-hecke-trace-and-square-changes-of-the-unary-parameter.md",
+      "result": "results/R1853-the-fixed-weight-three-form-under-hecke-trace-and-square-changes-of-the-unary-parameter.md",
+      "title": "The fixed weight-three form under Hecke trace and square changes of the unary parameter",
+      "summary": "改变一元参数的平方因子后得到原权三形式的精确 Hecke 迹、三项关系和全部平方层递推。"
     },
     {
-      "number": 1846,
-      "source": "notes/2026-12-11-one-fixed-lattice-map-for-the-full-neighbor-trace-and-its-exact-overlap-at-every-index.md",
-      "result": "results/R1846-one-fixed-lattice-map-for-the-full-neighbor-trace-and-its-exact-overlap-at-every-index.md",
-      "title": "One fixed lattice map for the full neighbor trace and its exact overlap at every index",
-      "summary": "权三原系数的完整邻格迹由固定格上每格一个余向量给出，重叠项在非奇异指标全消，在辅助素数倍指标留下精确低层项。"
+      "number": 1854,
+      "source": "notes/2026-12-11-all-unary-residues-in-fixed-level-weight-three-through-p-plus-two.md",
+      "result": "results/R1854-all-unary-residues-in-fixed-level-weight-three-through-p-plus-two.md",
+      "title": "All unary residues in fixed level, weight three through p plus two",
+      "summary": "固定层上保留所有一元剩余类，非零平方类的原级数或同时消失或逐类非零，最后一权有精确的导数修正。"
     },
     {
-      "number": 1847,
-      "source": "notes/2026-12-11-the-complete-prime-coefficient-at-one-explicit-quaternary-lattice-and-one-vector.md",
-      "result": "results/R1847-the-complete-prime-coefficient-at-one-explicit-quaternary-lattice-and-one-vector.md",
-      "title": "The complete prime coefficient at one explicit quaternary lattice and one vector",
-      "summary": "取辅助数为层的二十八倍，唯一格上的唯一向量给完整素数指标，三元正交补缩放后判别式十四。垂直方向全和消去。"
+      "number": 1855,
+      "source": "notes/2026-12-11-fixed-prime-tests-and-the-hecke-spectrum-of-two-weight-three-square-classes.md",
+      "result": "results/R1855-fixed-prime-tests-and-the-hecke-spectrum-of-two-weight-three-square-classes.md",
+      "title": "Fixed prime tests and the Hecke spectrum of two weight-three square classes",
+      "summary": "在指定进度可同时使固定谱的辅助 Hecke 作用可逆，并用预先固定的有限组素指标检测完整权三级数。"
     },
     {
-      "number": 1848,
-      "source": "notes/2026-12-11-one-integral-quaternary-shell-at-p-times-q-squared-and-the-exact-number-at-every-direction.md",
-      "result": "results/R1848-one-integral-quaternary-shell-at-p-times-q-squared-and-the-exact-number-at-every-direction.md",
-      "title": "One integral quaternary shell at p times q squared and the exact number at every direction",
-      "summary": "单个整四元式表示研究素数乘辅助素数平方即参数化所有方向的原项，各方向都有同一线性计数主项且零根至多去掉十二个带符号向量。"
-    },
-    {
-      "number": 1849,
-      "source": "notes/2026-12-11-full-four-dimensional-span-at-one-arbitrarily-prescribed-large-prime-in-a-fixed-progression.md",
-      "result": "results/R1849-full-four-dimensional-span-at-one-arbitrarily-prescribed-large-prime-in-a-fixed-progression.md",
-      "title": "Full four-dimensional span at one arbitrarily prescribed large prime in a fixed progression",
-      "summary": "固定进度中预先选定一个大素数，原方向余向量在各格上都张成四维，且可在同一范数和任意指定单位标记中见证。"
-    },
-    {
-      "number": 1850,
-      "source": "notes/2026-12-11-isolating-one-logarithm-after-the-entire-norm-and-prime-shell-sums-at-a-fixed-direction.md",
-      "result": "results/R1850-isolating-one-logarithm-after-the-entire-norm-and-prime-shell-sums-at-a-fixed-direction.md",
-      "title": "Isolating one logarithm after the entire norm and prime shell sums at a fixed direction",
-      "summary": "固定方向后在整个同范数壳和原研究素数壳上，用原整数标记可隔离单个真实对数。在正比于辅助素数多个方向各有正比于研究素数多个非零标记。"
-    },
-    {
-      "number": 1851,
-      "source": "notes/2026-12-11-a-growing-rank-after-the-full-genus-sum-on-a-common-finite-quadric.md",
-      "result": "results/R1851-a-growing-rank-after-the-full-genus-sum-on-a-common-finite-quadric.md",
-      "title": "A growing rank after the full genus sum on a common finite quadric",
-      "summary": "按原质量合并全部格的方向标记矩阵有无界秩。两个整数标记在反向格上留下二元范数方程，得到任意小损失的平方根下界。"
+      "number": 1856,
+      "source": "notes/2026-12-11-detecting-moving-hecke-polynomials-on-one-prescribed-solvable-frobenius-class.md",
+      "result": "results/R1856-detecting-moving-hecke-polynomials-on-one-prescribed-solvable-frobenius-class.md",
+      "title": "Detecting moving Hecke polynomials on one prescribed solvable Frobenius class",
+      "summary": "对有界次数的移动 Hecke 多项式，最高匹配的非复乘谱分量在指定可解 Frobenius 类内给正比例素指标命中。"
     }
   ]
 }
