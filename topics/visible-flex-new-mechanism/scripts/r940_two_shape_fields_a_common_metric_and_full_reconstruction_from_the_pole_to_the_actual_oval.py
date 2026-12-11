@@ -11,25 +11,29 @@ def log(tag,**kw):print(tag,json.dumps(kw),flush=True)
 def spline(cfg,name,left,right):
     x=cfg[name]
     return BSpline(np.r_[[0.]*5,x,[1.]*5],np.eye(len(x)+4)[:,left:-right],5)
-def M0(cfg):
-    return cfg["gap"]/(4**10/(21*comb(20,10))-1/21)
-def C0(cfg):
-    return cfg["base"]+M0(cfg)*comb(20,10)/4**10
+def C0(cfg):return cfg["perimeter_scale"]
+
 def waist(cfg,t,p):
-    M=M0(cfg);C=C0(cfg);f=2*np.arange(1,11)
-    b=np.array([M*2*(-1)**j*comb(20,10+j)/4**10 for j in range(1,11)])
-    b[[1,3,5]]+=cfg["motion"]*t*np.array([25,-168,143])/336
-    lo=np.zeros_like(p);hi=np.full_like(p,np.pi/2)
-    for _ in range(59):
-        a=(lo+hi)/2
-        mid=a+np.sin(np.outer(a,f))@(b/f)/C
-        z=mid<p
-        lo=np.where(z,a,lo);hi=np.where(z,hi,a)
-    a=.5*(lo+hi)
-    rho=C+np.cos(np.outer(a,f))@b
-    ra=-np.sin(np.outer(a,f))@(f*b)
-    raa=-np.cos(np.outer(a,f))@(f*f*b)
-    return a,rho,ra*C/rho,C*C*(raa/rho**2-ra*ra/rho**3)
+    coeff=np.array(cfg["arclength_modes"])
+    coeff[0]+=t*cfg["first_motion"]
+    f=2*np.arange(1,len(coeff)+1)
+    U=np.outer(p,f)
+    g=1+np.cos(U)@coeff
+    a=p+np.sin(U)@(coeff/f)
+    gp=-np.sin(U)@(coeff*f)
+    gpp=-np.cos(U)@(coeff*f*f)
+    rho=C0(cfg)/g
+    return a,rho,-rho*gp/g,rho*(2*(gp/g)**2-gpp/g)
+
+def oval_points(cfg,t,p):
+    q,w=np.polynomial.legendre.leggauss(58)
+    def primitive(p):
+        x=p[:,None]*(1+q)/2
+        a=waist(cfg,t,x.ravel())[0].reshape(x.shape)
+        return (C0(cfg)*p/2)[:,None]*np.column_stack([-np.sin(a)@w,np.cos(a)@w])
+    anchor=-primitive(np.array([np.pi/2]))[0,0]
+    z=primitive(np.asarray(p))+np.array([anchor,0])
+    return np.column_stack([z,np.zeros(len(p))])
 
 class Profile:
     def __init__(self,cfg,v):
@@ -132,10 +136,40 @@ class Fields:
         return np.concatenate(vals)
 
 
+class Meridian:
+    def __init__(self,cfg,t):
+        # Midpoint rule with the integrated curvature at each panel center.
+        n=cfg["meridian_panels"];self.step=cfg["length"]/n
+        self.cfg=cfg
+        y=(np.arange(n)+.5)/n
+        self.profile=Profile(cfg,y)
+        self.q=Fields(cfg,y,np.array([0.,np.pi/2]),t)
+        V=oval_points(cfg,t,np.array([0.,np.pi/2]))
+        self.radii=np.array([V[0,0],V[1,1]])
+    def evaluate(self,z,jac=False):
+        P=self.profile;k=P.k;w=self.step
+        J,Jp,K,DK=P.fields(z[:k])
+        u=self.q.base[0]+self.q.ops[0]@z[k:]
+        c=np.exp(u.reshape(-1,2));a=K[:,None]/c
+        theta=w*(np.cumsum(a,axis=0)-.5*a)
+        turn=w*a.sum(axis=0)
+        x=w*np.sin(theta).sum(axis=0);H=w*np.cos(theta).sum(axis=0)
+        p=self.cfg["axial_price"]
+        f=p*np.r_[turn-np.pi/2,x-self.radii,H[0]-H[1]]
+        if not jac:return f
+        D=np.hstack([np.repeat(DK,2,axis=0)/c.ravel()[:,None],
+            -self.q.ops[0].toarray()*a.ravel()[:,None]]).reshape(len(a),2,-1)
+        def adjoint(y):
+            Q=w*w*(np.cumsum(y[::-1],axis=0)[::-1]-.5*y)
+            return np.einsum("ij,ijk->jk",Q,D)
+        h=adjoint(-np.sin(theta))
+        return f,p*np.vstack([w*D.sum(axis=0),adjoint(np.cos(theta)),h[0]-h[1]])
+
 class Batch:
     def __init__(self,cfg,v,phi):
         self.cfg=cfg;self.profile=Profile(cfg,v)
         self.terms=[Fields(cfg,v,phi,t) for t in cfg["times"]]
+        self.axial=[Meridian(cfg,t) for t in cfg["times"]]
         self.k=self.profile.k;self.p=self.terms[0].p
         self.P=CubicSpline(cfg["time_controls"],np.eye(len(cfg["time_controls"])),axis=0)(cfg["times"])
         self.N=len(self.P)*self.terms[0].nodes
@@ -144,15 +178,17 @@ class Batch:
     def evaluate(self,x,jac=False):
         k=self.k;cost=0.;peak=0.
         if jac:H=np.zeros((len(x),len(x)));g=np.zeros_like(x)
-        for T,q in zip(self.maps,self.terms):
+        for T,q,axial in zip(self.maps,self.terms,self.axial):
             z=T@x
             r=q.rows(z[k:],self.profile,z[:k],jac)
+            extra=axial.evaluate(z,jac)
             if jac:
                 f,A=r
+                f=np.r_[f,extra[0]];A=sp.vstack([A,sp.csr_matrix(extra[1])],format="csr")
                 M=(A.T@A).toarray()
                 H+=np.asarray(T.T@np.asarray(T.T@M).T)
                 g+=T.T@(A.T@f)
-            else:f=r
+            else:f=np.r_[r,extra]
             cost+=float(f@f);peak=max(peak,float(np.max(abs(f))))
         if jac:return cost,peak,g,H
         return cost,peak
@@ -209,13 +245,7 @@ def physical(cfg,vect,t,n,m):
     assert np.linalg.det(R)>.99999
     frames=np.array(point)@R
     V,T,N,F=np.moveaxis(frames,1,0)
-    freq=2*np.arange(1,11)
-    modes=np.array([M0(cfg)*2*(-1)**j*comb(20,10+j)/4**10 for j in range(1,11)])
-    modes[[1,3,5]]+=cfg["motion"]*t*np.array([25,-168,143])/336
-    modes/=1-freq*freq
-    h=C0(cfg)+np.cos(np.outer(theta,freq))@modes
-    ha=-np.sin(np.outer(theta,freq))@(freq*modes)
-    target=component(h*np.cos(theta)-ha*np.sin(theta),h*np.sin(theta)+ha*np.cos(theta),zero)
+    target=oval_points(cfg,t,phi)
     Z=component(zero,zero,1+zero);N0=component(np.cos(theta),np.sin(theta),zero)
     F+=target[0]-F[-1,0]
     fix=np.stack([target-F[-1],Z-V[-1],a[-1,:,None]*(N[-1]-N0)])
@@ -325,7 +355,8 @@ def main():
         for t in ts:
             o=Fields(cfg,Y,np.linspace(0.,np.pi/2,168),t)
             checks.append(o.rows(U(t),Q,x[:Q.k],info=True))
-        log("FRAME_COLUMN_CHECK",sha=sha,checks=checks)
+        residual=[Meridian(cfg,t).evaluate(np.r_[x[:Q.k],U(t)])/cfg["axial_price"] for t in ts]
+        log("FRAME_COLUMN_CHECK",sha=sha,checks=checks,actual_mirrors=np.stack(residual).tolist())
         measured=[physical(cfg,x,t,240,84) for t in ts]
         fine=[physical(cfg,x,t,480,168) for t in [0.,.5,1.]]
         row=dict(stage=j,sha=sha,physical=measured,refined=fine)
