@@ -132,3 +132,28 @@ The [corrected seam evaluation](https://github.com/Rogerhu12/math-research-publi
 The previously unexplained discrepancy is removed. In particular ignoring the connection is now detectably inconsistent on these nonconformal charts even when the correct scalar boundary average is used. The terminal log ratio of the two boundary length factors reaches about .00011770 on this quadrature. None of the moment checks is an estimate of pointwise isometry error.
 
 Archive 16543341601 SHA-256 a82b74a32c45c50decef4b2fa98ed4477ddfdebcbd85f0d518e3a4487b43c974. `equations.json` SHA-256 8bddc397e5a388d6b0517d2e563a8bde42456e073a1f6ff04f908b049549291b, `charts.npz` SHA-256 c8060ad46af127d8bf589c21cbe0c19dbda101a320ff5401421c4df9866fe95c.
+
+## The entire relative spectrum in the physical Newton equations
+
+Starting with the fixed metric and Cartesian fields of the two-jet run, I used the full spectrum for **both** signs in the objective. [Actual program](https://github.com/Rogerhu12/math-research-public/blob/8d3b03fa6d2cee27ae63c261263d3cf4ba8e0991/topics/visible-flex-new-mechanism/scripts/r940_release_the_impossible_common_pole_jet_and_solve_an_exactly_compatible_cubic_physical_family.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/8d3b03fa6d2cee27ae63c261263d3cf4ba8e0991/topics/visible-flex-new-mechanism/computations/20261211-adjusted-common-pole-curvature-with-an-exact-physical-determinant.json) in run 48817590442.
+
+For a time control, the physical degrees are the independent height and two pole parameters, the 220 true normal directions at the Greville sites and nine support coefficients. The six time controls share the Gaussian determinant. The static 349 coefficients have no time dependence. Write $h=(a,b;b,c)$ for the rescaled physical Gram form, $A=\sqrt{\det h}$, $Z=(ds,d\theta)$ with rows in the same coordinates, $j=\det Z$, $P=Z\,\mathrm{adj}(h) Z^T$, and $\lambda=\lambda_{\max}(P)$. At each evaluation point include both
+
+$$
+ e_\pm=\log(A/j)-2s-2m(s,\theta)\ \pm\log(\lambda/(Aj)).
+$$
+
+I differentiated both sparse elliptic systems with the same physical Gram variation, then contracted with the differential of $\lambda$ at its maximizing unit vector. This includes the change of the argument of $m$ and the angular offset of the mark. At coincidence the derivative of the sum of the two even losses exists and the choice of unit vector only affects the local quadratic model. Attached is a reciprocal two-sided wall on the principal curvatures and the anisotropic support test on actual positions. The first-stage directional discrepancy was $5.06\,10^{-10}$ or less and the second-stage discrepancy below $2.04\,10^{-10}$.
+
+After 15 and 23 further accepted steps respectively, re-evaluate the same output fields and metric at each level without refitting. The charts themselves are still recomputed, so this tests discretization of the chart and does not certify a frozen registration.
+
+| cumulative steps | angular panels | clocks | peak relative eigenvalue error | peak log singular ratio | largest $R|\kappa|$ | minimum support test | initial maximum radius |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+|15|256|13|.05491761|.00712060|1.096174|.136556|1.483637|
+|15|512|7|.05176624|.00318914|1.113340|.136531|1.483654|
+|38|256|13|.04890429|.00783170|1.144378|.128983|1.483518|
+|38|512|7|.04891647|.00325996|1.167627|.128920|1.483532|
+
+The last tight peak occurs at $t=0$, disk radius .82917932 and angle 2.82644896. The log scalar part is −.05009955 and the log singular ratio there is .00005383. The signed pole determinant went to −.39233317. Sampled waist radii of curvature stay above .3088187 and the two half-chords differ by .895, but the interior focal test fails on the independent grids. These checks use the full Gram spectrum, independent of the earlier boundary constant issue. The old auxiliary Gaussian constant in this run still used only tangential speed and is discarded. Low order necessary tests here also do not certify the result.
+
+Archive 16541962290 SHA-256 e833b2a93d096132bf090022a6258a86908695f5a063f14b7ffd6a470a62feff. `normal-0.npz` SHA-256 8c17bdce7c52574140ce61a80410838793e6037133832110dff53dcdb0ae5ca9, `normal-1.npz` SHA-256 54b3e45126838f785af8cd33a7da9f70bd0a9c93b705f881cb18b11bdee706fa, `normal-0-ref.json` SHA-256 0854c5ef2f96bf5673bb30f273bf1f191c8ed51e8ba77806aee480f3ac68eb59, `normal-0-tight.json` SHA-256 8b504855cc56eaa4e413c43b4954c854d9aa131a41ce1aeba52356856ec456d1, `normal-1-ref.json` SHA-256 49a66871059a9d958720640a6c01a3f402ae61760d94afda34ef8b879a2dafed, `normal-1-tight.json` SHA-256 14b2b663265f8dbff450c90d7a4402f8167aedcdd51c180bbb4ee0157ec57127.
