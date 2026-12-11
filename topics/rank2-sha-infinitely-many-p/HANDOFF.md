@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：270de175bf9d876999da16661c4d0e0aa8ea1a78
+最近读过的提交：d4fff6f27d9cfca31b01e268a4c70ea13e7932f7
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1905：The study-prime tower, prescribed full moments and exact ordinary and signed orders
-
-将辅助塔改用研究素数 p 本身，核清 p 整除旧类数时的实际自由商层。真扭群一阶矩在任意前缀正比例取遍 Fp。普通与超奇异两类相容约化幂级数均有 μ=0，给出有限层精确阶数和偶性，任一 λ=0 等价于原 −w 总和非零。[完整证明](results/R1905-the-study-prime-tower-prescribed-full-moments-and-exact-ordinary-and-signed-orders.md)。
 
 ### R1906：Global unit roots in every fixed real layer and the two cubic annuli of the original signed determinant
 
@@ -43,3 +39,7 @@
 ### R1910：Full integral rank after grouping by the actual first logarithm and uniform column deletions
 
 完整按第一圆群的 n 个对数值合并后，r>Cq³n 时列张成 Z/n 的全增广空间，任删少于 c r/q 列仍成立。只取第一矩则 r>Cq³ 即可生成整群。来自固定定表的真实列，第二个指定对数收缩仍待非零。[完整证明](results/R1910-full-integral-rank-after-grouping-by-the-actual-first-logarithm-and-uniform-column-deletions.md)。
+
+### R1911：Binary ray class convolutions and the exact old part of the ramified one-logarithm test
+
+在 −w 有理源上把 q 核线字符和分为非主分式理想的二元射线类 theta 卷积，保留所有旧标记 Hom。特征零 Gχ 的 q² Fricke 号正，Gχ−V_qU_qGχ 在 q 新。χ 与逆字符反对称一阶商的 U_q 约化逐全指标等于 S₀(F_E+V_wF_E)，含所有坏素数。[完整证明](results/R1911-binary-ray-class-convolutions-and-the-exact-old-part-of-the-ramified-one-logarithm-test.md)。

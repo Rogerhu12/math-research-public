@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1911（Binary ray class convolutions and the exact old part of the ramified one-logarithm test）**。在 −w 有理源上把 q 核线字符和分为非主分式理想的二元射线类 theta 卷积，保留所有旧标记 Hom。特征零 Gχ 的 q² Fricke 号正，Gχ−V_qU_qGχ 在 q 新。χ 与逆字符反对称一阶商的 U_q 约化逐全指标等于 S₀(F_E+V_wF_E)，含所有坏素数。[完整证明](results/R1911-binary-ray-class-convolutions-and-the-exact-old-part-of-the-ramified-one-logarithm-test.md)。
+
 - **R1910（Full integral rank after grouping by the actual first logarithm and uniform column deletions）**。完整按第一圆群的 n 个对数值合并后，r>Cq³n 时列张成 Z/n 的全增广空间，任删少于 c r/q 列仍成立。只取第一矩则 r>Cq³ 即可生成整群。来自固定定表的真实列，第二个指定对数收缩仍待非零。[完整证明](results/R1910-full-integral-rank-after-grouping-by-the-actual-first-logarithm-and-uniform-column-deletions.md)。
 
 - **R1909（An explicit cyclotomic factor of the annular sum forced by infinitely many unit layers of the original determinant）**。若原有号行列式在无穷多层为单位，则其 Dwork 测度的逐环和在每个指定实驯分支须被一枚显式圆分测度整除。所有充分大研究素数的两三次角均适用；q=67 时 ω^8 分支归约成原反位 Mellin 单位的明确 58 阶有限微分检验。未计算该检验值。[完整证明](results/R1909-an-explicit-cyclotomic-factor-of-the-annular-sum-forced-by-infinitely-many-unit-layers-of-the-original-determinant.md)。
