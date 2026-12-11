@@ -351,5 +351,6 @@
       },
       "target_reach": 0.881
     }
-  }
+  },
+  "proof_scope": "Complete the remaining tangent-ball bounds after the directed winding enclosure."
 }
