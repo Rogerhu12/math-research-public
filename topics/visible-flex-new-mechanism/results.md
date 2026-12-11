@@ -408,3 +408,5 @@
 - R940 已证明 [保轴两喷真变形](results/R940-two-scalar-controls-preserve-the-axis-jets-and-force-distinct-images-of-every-radial-completion.md) 两标量守转角、轴距，可改实腰且共同g全正宽，四轴标两喷全固定。任同径向球闭补保腰，曲率频率迫异像，双签.65仍保。
 
 - R940 已证明 [真动解析卵圆带](results/R940-an-analytic-moving-oval-with-fixed-perimeter-has-a-uniform-hyperbolic-belt-and-actual-reach-including-the-edges.md) 同一负K度量双侧.42光滑续解，.16双球，.13全时达reach .296含边界。轴距差.895、D₀<2.86且异像。反射单盘只余盘内球和高度≥.296|N高|，仍须闭盘共同g。
+
+- R940 已证明 [不依赖度量的异像](results/R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md) 中心反演与水平镜下，严格负K的凸腰唯一。任两时闭补即使非径、近似也不全等；双签.895仅用两端腰标。
