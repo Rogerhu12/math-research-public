@@ -522,3 +522,5 @@
 - [双框架空间型面和真实闭环](results/R940-three-monotone-spatial-profiles-lower-two-fixed-tensor-errors-on-the-genuinely-changed-quarter-torus.md) 第一框架332段远足全清，第二框架同靶峰.32069434；[十三向势场](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md) 的完整张量和两个标记周期跨度同降。
 
 - R940 已证明 [柱坐标整管](results/R940-a-cylindrical-radial-test-for-the-full-normal-tube-without-horizontal-convexity-or-a-bound-on-K-over-c.md) 仅两轴极点、极高差≥2R、主率绝对值≤1/R且水平X·N≥R|N|²，给完整闭面嵌入和管；不要求水平截面凸或K/c受控。
+
+- [双坡球帽的部分相移与任意共同度量](results/R940-two-strong-excursions-of-the-full-hu-meridian-change-the-fixed-exterior-material-obstruction.md#a-moving-circle-obstruction-with-an-arbitrary-common-metric-and-a-partial-phase-sweep)给出匀速空间圆纬整族的材幅上界 $ .194D_0$；[第五球第十七个实际复合层](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#两足位移与腰领三阶起步的实际结果)在新时空网有焦峰1.095604。
