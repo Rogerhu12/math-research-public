@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-prescribed-positive-central-zeros-from-the-two-opposite-ternary-directions-of-a-rational-cube**（已证明）：[完整证明](results/R2119-prescribed-positive-central-zeros-from-the-two-opposite-ternary-directions-of-a-rational-cube.md)。J=t³，K、M=Q(√−3)、三挠旋转域 K₃ 两两不同时，实际相对两条三同源方向在每个大阶主系列、原旋转组合给出正号四维诱导中心零。不要求有真极、二标独立或两标记场无交。
+
+三域重合的分支须另查。非重合时仍需要同一实际域中超额零的上界。
+
 **R2119-prescribed-split-parameters-and-excess-central-order-for-the-actual-binary-neighbours-of-every-original-point**（已证明）：[完整证明](results/R2119-prescribed-split-parameters-and-excess-central-order-for-the-actual-binary-neighbours-of-every-original-point.md)。不再要求真极。二标 S₃ 且符号域 D≠K 时，每个大阶分裂主系列与每个大阶原旋转组合都有精确 p² 本征形式超额零。D 虚则四维正号零，D 实则新四维正号或老负号超额。使用两个实际二邻点，其形式除子经两次校正保留 70 次项。
 
 D=K 时两诱导可能分解；非重合情形仍未控制此二次规模的超额零。
