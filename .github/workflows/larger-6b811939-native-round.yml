@@ -1,0 +1,216 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-494]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-494
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="d453520866032d09e2fc5b8ef34eb6db1ee01ffb"
+          root="1e181a8a138367316f92707e3a5cd37fff8ce84c"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["main",".github/workflows/larger-6b811939-fine-physical-sphere-tube-transfer.yml","4b64fa5100dc3055c5a5400c86663bf286a81c03","85553500a99b643c76636adf860fd29524ebcbe7","Resolve the exact three projection spaces and all six jet corrections"],["main",".github/workflows/larger-6b811939-fine-sphere-reference-normal-cones.yml","","486de02308a61b002f5d9d9de3bb56cf1cf5cd4d","Enclose weighted support in the full perturbed normal cone"],["larger-6b811939-spatial-four-fans-1661",".github/workflows/larger-6b811939-spatial-four-fans-1661.yml","2958eb22acc72b00d03a0b463e2ebe6490c72ce0","cccbd3b75e13818bf28e0b69c324584f234dda16","Bound both principal curvature numerators in continuous time over the redesigned sphere grid"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          head=pull()
+          p=topic+'results/R1980-a-curvature-interval-along-each-conjugate-ray-of-the-balanced-shoulder.md'
+          s=read(p)
+          a=r'v_w=\sqrt{G(0,\theta)}'
+          if a in s:
+              stage(p,s.replace(a,r'v_w=|(X_q)_{xy}(0,\theta)|'))
+              hp=topic+'HANDOFF.md';lp=topic+'log.md'
+              stage(hp,re.sub('Latest README comparison: .*','Latest README comparison: '+head,read(hp)))
+              stage(lp,read(lp).rstrip()+'\n\n'+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 R1980 uses horizontal waist speed in the heading formula, as in the physical program. The vertical component may also vary. Continue the actual curvature and metric checks.\n")
+              git('commit','-m','Use the projected horizontal speed in the balanced waist heading formula'); check_size()
+              while not push(work,'main'):
+                  head=pull();stage(hp,re.sub('Latest README comparison: .*','Latest README comparison: '+head,read(hp)))
+                  git('commit','--amend','--no-edit');check_size()
+              print('PUBLISHED R1980',git('rev-parse','HEAD'))
+          else:print('SPEED_ORIGINAL',[l for l in s.splitlines() if 'v_w' in l])
+          
+          local_data={}
+          for v in json.loads(r'''[{"num":2205,"message":"Fit three curvature-guarded local spatial updates on the fixed redesigned sphere","entry":"[R2205](results/R2205-three-curvature-guarded-spline-updates-on-the-fixed-redesigned-sphere.md) On the fixed R2138 initial form, local minimax spline corrections reduce the four-phase common-grid maximum from 2.602071 to 2.450430, 2.126454 and 1.777855 parts per billion. Both principal curvatures are checked at every accepted step.","log":"Refine the actual finest R2142 movie on its own unchanged initial metric in three spatial meshes. At its recorded worst phase the independent error falls from 2.602071 to 1.777855 parts per billion. Preserve the four physical snapshots, waist constraint and curvature checks.","files":[{"path":"notes/r2205-181.json","body":"{\n  \"source\": {\n    \"revision\": \"1930f3f5a074d954952903c42aa9e6653ed42555\",\n    \"workflow\": \".github/workflows/larger-6b811939-spatial-four-fans-1661.yml\",\n    \"files\": [\n      {\n        \"name\": \"fixed_local.py\",\n        \"terminator\": \"PREVIOUS_FIXED\",\n        \"bytes\": 10291,\n        \"sha256\": \"e536d7cdc6c3648ef9c6d15e04eb2035ffa69d76f261758171c47a4ee07c48e9\"\n      },\n      {\n        \"name\": \"curved.py\",\n        \"terminator\": \"CURVED_WORD\",\n        \"bytes\": 6781,\n        \"sha256\": \"6fc87a5b6faa647d5095242b1fe937d7165012940f4d4d331be0f78a88976ee2\"\n      }\n    ]\n  }\n}"},{"path":"results/R2205-three-curvature-guarded-spline-updates-on-the-fixed-redesigned-sphere.md","body":"# R2205. Three curvature-guarded local spline updates on the fixed redesigned sphere\n\nAt the three R2142 time-slab peak locations and the terminal phase, reduce the true two-sided material metric strain on the same independent spatial grid at each of three successive spatial resolutions. The worst of the four fine-grid readings is $1.7778553\\times10^{-9}$. The largest independent absolute principal curvature of the twelve resulting snapshots is below 3.009740.\n\n## Physical input\n\nUse section 0 of R2138 as the initial surface, with its actual 17-node jointly fitted positions. Add the finest 97-node, five-update time family of R2142. Form the target metric from that same corrected initial surface before constructing the derivative matrices at any later phase. No initial coefficients or waist motion are optimized. The local Cartesian shoulder, disk and quadrant splines on the three levels have shapes $(28,18,14)$, $(42,28,21)$ and $(60,40,29)$. They satisfy the same linear polar and seam jet conditions in the position space used by R2161. The extra row setting the correction of the positive waist mark to zero is imposed in each solve.\n\n## Two-sided spectral fit and curvature constraint\n\nAt a material sample let $F$ be the two tangent rows after whitening by the new target, and let $D(z)$ be the linear map from spatial spline coefficients to the whitened tangent change. The current strain is $R=FF^T-I$. For the linearized update, constrain both eigenvalues of $R+F D(z)^T+D(z)F^T$ to lie in $[-\\tau,\\tau]$ at every training point. The projection of a symmetric matrix onto this constraint in Frobenius norm clips each of its two eigenvalues. Alternate a regularized constrained normal-equation solve with these pointwise projections and the dual-variable update. The three target fractions of the current maximum are $.65,.32,.15$, with 36 iterations per target. The normal matrix has diagonal regularization; projection by its inverse enforces the marked row. The finite iterations supply candidate directions without claiming an optimal solution of the discrete minimax problem.\n\nAt the selected iterations test five damping fractions against the actual quadratic Gram error, with the unchanged position available. Repeat with regularizers $3\\times10^{-10}$ and $10^{-11}$. After each proposed update, check the actual principal curvatures of the new position at the training grid for all six trial amplitudes, including zero. Accept only a candidate with both absolute principal curvatures at most 3.015, and use the smallest measured training strain among the eligible amplitudes. In the disk both the metric and shape tests use physical polar derivatives with their Cartesian pole limits. The independent grid has 151 shifted shoulder radii, 101 shifted disk radii and 103 shifted angular points, with endpoints also included. Its samples do not select the update or damping.\n\n## Common-grid results\n\nAll strain columns below are in **parts per billion** relative to the one fixed R2138 initial form. The curvature column belongs to the fine corrected snapshot at the same time.\n\n| Physical time | R2142 before the local step | Coarse | Middle | Fine | Fine max. absolute curvature |\n|---:|---:|---:|---:|---:|---:|\n| .015225383132953851 | 2.602071 | 2.450430 | 2.126454 | 1.777855 | 3.000262 |\n| .2730435313490123 | 1.446571 | 1.203008 | 1.015232 | .825757 | 2.889201 |\n| .7566990905482439 | 1.115787 | .763089 | .584553 | .523657 | 2.892334 |\n| 1 | 1.061744 | 1.055560 | .779472 | .715679 | 3.009740 |\n\nThe three levels reduce each independent reading. The full four-phase variation remains more than two orders above $10^{-11}$. The stored local updates are four physical snapshots at each level. Their intermediate times, full continuous-space error and full normal tube still require separate verification. The numerical evaluation uses the R2142 basis implementation and its floating seam ties; applying the exact Hermite interpretation and its rounding enclosure is an additional step for a continuous certificate. The pointwise curvature constraint protects local bending on the training grid only.\n\n## Reproduction\n\nRestore [the two scripts](../notes/r2205-181.json), the R2161 local spatial basis, R2118 original state, section 0 of R2138 and the fine R2142 time polynomial. The fresh input SHA-256 for that last file is `49345ebbbfde43787fb829a5b826d60bd598e0c3d6b17297b9d8c816c88a93a4`. [Run 48869710470](https://github.com/Rogerhu12/math-research-public/actions/runs/48869710470) verified all three levels. Each output archive contains its coefficients, full trial history, independent strain, and curvature readings.\n\n| Level | Job | Artifact | ZIP SHA-256 |\n|---:|---:|---:|---|\n| 0 | 150282567515 | 16567096800 | `8f645039ce82c7d79325eef008550f30ac7adc303b0d5db52fafb222546e37a5` |\n| 1 | 150282566911 | 16567171712 | `8be71820d0bb3062a74b86c4731195139ca9e89c5a5aef6a62c800e72f9aad28` |\n| 2 | 150282567609 | 16567181385 | `ce6e2837a8d5e6313018274c35ca866783abc09faf55021a66499d11cec967b1` |\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
