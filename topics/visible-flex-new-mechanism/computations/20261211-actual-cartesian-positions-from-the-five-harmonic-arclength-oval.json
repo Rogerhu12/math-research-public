@@ -52,8 +52,8 @@
   ],
   "schedule": [
     {
-      "steps": 39,
-      "angles": 34,
+      "steps": 35,
+      "angles": 37,
       "shift": 0.349,
       "off": [
         0.136,
@@ -62,22 +62,24 @@
       ],
       "times": [
         0,
+        0.25,
         0.5,
+        0.75,
         1
       ],
       "focus": 0.952,
-      "bend": 0.21,
+      "bend": 0.39,
       "orient": 0.12,
       "hinge": 0.017,
-      "spec": 0,
-      "threshold": 0.019,
-      "price": 2.1,
-      "mu": 0.00058,
-      "slabs": 6
+      "spec": 0.9,
+      "threshold": 0.021,
+      "price": 2.3,
+      "mu": 0.00033,
+      "slabs": 8
     },
     {
-      "steps": 56,
-      "angles": 46,
+      "steps": 52,
+      "angles": 51,
       "shift": 0.727,
       "off": [
         0.067,
@@ -94,17 +96,17 @@
         1
       ],
       "focus": 0.975,
-      "bend": 0.74,
+      "bend": 0.72,
       "orient": 0.27,
       "hinge": 0.006,
-      "spec": 1.6,
-      "threshold": 0.019,
-      "price": 4.7,
-      "mu": 0.000052,
+      "spec": 2.1,
+      "threshold": 0.012,
+      "price": 3.3,
+      "mu": 0.000095,
       "slabs": 16
     }
   ],
-  "continuation": "Use actual spatial coordinates in common material meridian arclength. Prescribe the physical two-jet from the five-mode waist at all clocks. Share J and use an anisotropic, determinant-compatible pole extremum. Spectral error, both curvatures, horizontal section tests, outward normal and vertical orientation are computed on the same positions.",
+  "continuation": "Keep the actual five-frequency positions from the accepted field. Allow one additional common radial speed with exact waist and pole jets and check the sharp independent joint radial window on all actual normalized matrices. Use the physical return, time controls and regular polar jets, and retain all previously representable positions.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -115,8 +117,34 @@
   ],
   "first_motion": 0.004,
   "start_eta": 0,
-  "modes": 9,
+  "modes": 11,
   "xs": [],
   "ys": [],
-  "outer": 1.485
+  "outer": 1.485,
+  "speed_knots": [
+    0,
+    0.032,
+    0.078,
+    0.121,
+    0.175,
+    0.242,
+    0.319,
+    0.398,
+    0.479,
+    0.565,
+    0.652,
+    0.743,
+    0.83,
+    0.896,
+    0.958,
+    1
+  ],
+  "sources": [
+    {
+      "id": 16510009207,
+      "zip": "9f8ac0a5a72727a705e0d208d31e58103da20c077df9e7518ed72c73e76ee7a6",
+      "sha": "f170ebbea478264a1b105ab4e27cd7db3e13a34e2293d151a696d272866af802",
+      "input": "annulus/direct-1.npz"
+    }
+  ]
 }
