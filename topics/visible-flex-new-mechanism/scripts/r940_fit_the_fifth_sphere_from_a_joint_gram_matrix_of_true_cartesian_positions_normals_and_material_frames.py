@@ -781,11 +781,21 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
             local_files=list(directory.rglob('actual-associated-minimal-disks-in-the-fifth-sphere-initial-hull.npz'))
             config=json.loads((Path(environ['GITHUB_WORKSPACE'])/'topics/visible-flex-new-mechanism/computations/2026-12-11-fifth-sphere-actual-axes-and-induced-initial-ball.json').read_text())
             if config.get('continue_the_actual_nonzero_local_disk'):
-                if len(local_files)!=1:raise ValueError('one retained local-disk coefficient file is required')
+                retained=[p for p in local_files if p.parent.name=='local-balls']
+                if len(retained)!=1:raise ValueError('one retained local-disk coefficient file is required')
                 from r940_continue_the_attained_fifth_sphere_by_compact_associated_minimal_disks_inside_its_certified_initial_hull import reconstruct_saved_local
-                current_world,name=reconstruct_saved_local(current_world,local_files[0])
+                current_world,name=reconstruct_saved_local(current_world,retained[0])
                 records['retained local coefficient entry']=name
                 options=options[1:]
+            if config.get('continue_whole_initial_mirror_chords_after_the_two_wide_strips'):
+                from r940_continue_the_attained_fifth_sphere_by_compact_associated_minimal_disks_inside_its_certified_initial_hull import restore_complete_strip
+                current_world,entry=restore_complete_strip(current_world,local_files,merit)
+                rec=apply_disks(current_world,grid,cylinder,contact,r,out/'whole-mirror-bands',merit,times,O,C,win,bounds,mirror=float(az))
+                records['restored two-strip comparison']=entry
+                records['whole initial mirror chords']=[(v['model'],v['norm'],v['peak']) for v in rec['independent']]
+                (out/'full-physical-mirror-band-continuation-of-the-fifth-cap.json').write_text(json.dumps(records,separators=(',',':')))
+                print('COMPLETE INITIAL MIRROR CHORD CONTINUATION',records,flush=True)
+                return
             for name,angle in options:
                 rec=apply_disks(current_world,grid,cylinder,contact,r,out/name,merit,times,O,C,win,bounds,angle)
                 records[name]=[(v['model'],v['norm'],v['peak']) for v in rec['independent']]
