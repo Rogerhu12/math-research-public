@@ -397,3 +397,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1749. builds the common upper disk with three returns and finds a closed-surface obstruction at a straight return. Test outward bowed returns next.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1766. A full meridian-square integral gives the physical pole determinant but leaves pointwise shear and curvature failures.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1774. An explicit local determinant rules out all commuting third frames of the dihedral endpoints. A signed integral gives the arbitrary-clock closed path obstruction.

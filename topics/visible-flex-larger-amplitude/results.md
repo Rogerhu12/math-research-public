@@ -314,3 +314,5 @@
 - [R1749](results/R1749-a-common-upper-disk-on-three-full-returns-through-the-moving-arms.md) joins a common upper disk to the moving arms through three fixed returns, giving two complete circuits, three free boundary components and a signed tube through .285. A single point obstructs closing these straight returns. The [passage search](notes/2026-12-11-r1749-static-passage.md) locates other candidates.
 
 - [R1766](results/R1766-the-true-ring-energy-determines-the-pole-determinant.md) The full longitudinal ring integral forces the true polar determinant for the R1762 negative fourth harmonic. Six full movies retain the forced fourth waist vector and both end maps, with ring discrepancies below 5e-16 but pointwise maxima ≥.03379.
+
+- [R1774](results/R1774-arbitrary-pointwise-rotation-speeds-on-the-dihedral-sphere.md) For the actual R1600 pair only the endpoints up to translation have commuting relative frames, even with arbitrary spatial clocks. A path of pointwise commuting frames from any positive-support closed immersion is rigid.
