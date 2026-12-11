@@ -109,3 +109,5 @@
 - [R1903](results/R1903-an-oblique-common-saddle-metric-with-bounded-curvature-and-area.md) A two-part common metric has both true two-jets, bounded shoulder Gaussian curvature and total area below 361. Both full Cartesian developments failed the metric and tube tests.
 
 - [R1844](results/R1844-oriented-intrinsic-stress-potentials-on-sixteen-physical-mirror-sectors.md) Oriented curvature invariants give coordinates on sixteen actual mirror sectors. Their potential jets correct Gauss there for all time while preserving Codazzi on the full sphere.
+
+- [R1907](results/R1907-a-local-fourth-order-correction-glues-the-true-Codazzi-tensors-on-the-raised-saddle-sphere.md) On a smooth raised sphere with the two intrinsic bounds, one explicit fourth-order correction glues the complete hard second forms to exact Codazzi tensors at every phase. The remaining scalar Gauss equation and the global geometry are open.

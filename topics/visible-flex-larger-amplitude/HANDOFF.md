@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 859fbae4989dc86afe40e24d0adcc29966e74901
+Latest README comparison: 86907398db8caa5a7e5496ef96b480cd522933f4
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/7ffcb0f016460db3fc5f54d7bb0c49946b4c4152/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -27,3 +27,5 @@ Latest README comparison: 859fbae4989dc86afe40e24d0adcc29966e74901
 [R1903](results/R1903-an-oblique-common-saddle-metric-with-bounded-curvature-and-area.md) A two-part common metric has both true two-jets, bounded shoulder Gaussian curvature and total area below 361. Both full Cartesian developments failed the metric and tube tests.
 
 [R1844](results/R1844-oriented-intrinsic-stress-potentials-on-sixteen-physical-mirror-sectors.md) Oriented curvature invariants give coordinates on sixteen actual mirror sectors. Their potential jets correct Gauss there for all time while preserving Codazzi on the full sphere.
+
+[R1907](results/R1907-a-local-fourth-order-correction-glues-the-true-Codazzi-tensors-on-the-raised-saddle-sphere.md) On a smooth raised sphere with the two intrinsic bounds, one explicit fourth-order correction glues the complete hard second forms to exact Codazzi tensors at every phase. The remaining scalar Gauss equation and the global geometry are open.
