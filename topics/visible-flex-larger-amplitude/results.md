@@ -165,3 +165,5 @@
 - [R2193](results/R2193-native-time-numerator-fits.md) Native degree-5/9/13 time numerators on 3/6/12 slabs at fixed angular order 25. All 45 trials exceed 1 ppm; best 8.084969732 ppm at one eighth. The shared terminal field registers 25.1012437875 ppm at full damping.
 
 - [R2197](results/R2197-local-angular-half-angle-transfer.md) Local angular half-angle Hermite transfer gives 0.612361371 ppm on the finest level, 64 time intervals, one-quarter damping. The original angular spline gives 0.612353188 on the same 513-phase grid against 0.802689366 ppm baseline.
+
+- [R2139](results/R2139-reconstructing-whole-sphere-maps-from-one-nonzero-gauss-residual.md) A uniform bound on one scalar Gauss residual yields a global quantitative position and metric estimate on the fixed R2118 sphere. Second forms are controlled under a uniform Sobolev bound.
