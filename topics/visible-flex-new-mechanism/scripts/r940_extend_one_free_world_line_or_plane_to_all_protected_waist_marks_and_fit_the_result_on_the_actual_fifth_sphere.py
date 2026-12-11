@@ -1401,8 +1401,6 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
             val=data['peak'][index]
             if val is None or val[0]>1.e-6 or val[1]>1. or val[2]>1. or val[3]>0.:
                 fit_registered_patches(body,pole,.25,data)
-        if prior and prior.get('completed'):
-            write(prior);continue_initial(prior);return
         def registered(t,sites):
             sites=np.asarray(sites);out=np.empty((len(sites),6,3));inside=sites[:,0]<1.
             ids=np.flatnonzero(inside)
@@ -1421,6 +1419,13 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
                 return float(scores[side,j]),dict(hemisphere='north' if j<count else 'south',material=sites[i].tolist(),
                                                   reflected_upper_cylinder_branch=(-1,1)[side])
             return price
+        if os.environ.get('FIFTH_CAP_BROAD_REPAIRS')=='1':
+            from r940_repair_the_measured_focal_and_ordered_contact_sites_of_the_complete_fifth_sphere_with_broad_temporal_world_jets import main as repair_broad
+            if not pole_repair or not report.get('corrected_cartesian_pole'):
+                raise ValueError('the actual pole and its completed full-cap comparison are required')
+            repair_broad(registered,cylinder,times,bank.RNEW,field,output);return
+        if prior and prior.get('completed'):
+            write(prior);continue_initial(prior);return
         hints=[]
         for a in row.get('trials',[]):
             if a.get('factor')==row.get('accepted_real_factor'):hints=a.get('true_material_hotspots',[]);break
@@ -1466,6 +1471,11 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
         fit_registered_patches(new,final_pole)
 
 
+    if axis_section=='fit' and os.environ.get('FIFTH_CAP_BROAD_REPAIRS')=='1':
+        current=read(path.name)
+        if not current.get('corrected_cartesian_pole') or current['world_input_fingerprint']!=identity:
+            raise ValueError('expected the pole-corrected attained cap')
+        report.clear();report.update(current);save();return
     if axis_section=='fit':
         cached=[json.loads(p.read_text()) for p in auxiliary.rglob(path.name)]
         cached=[q for q in cached if q.get('completed_spatial_fit') and q.get('world_input_fingerprint')==identity]
