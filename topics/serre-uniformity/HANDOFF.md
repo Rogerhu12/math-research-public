@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：b8755028f43227e38776b69bc251321fe7bd933d。
+最近读过 README 的提交：796711f3ebd9ba2e7f52de820b41c774c1d07e27。
 
 ## 近期已证明
+
+- [**R2119-large-taylor-orders-at-the-two-elliptic-fibers**](results/R2119-large-taylor-orders-at-the-two-elliptic-fibers.md) 已证明。双零分支在 1728 与零纤维的每一射影向量总权重分别 ≪H/min(p²,(pH/log p)^{2/5}) 与 ≪H/min(p²,(pH/log p)^{3/7})。同色指数格的极小值控制和多尺度变换的系数精度给出端点计数 ≫p^{4/3} 与 ≫p^{10/7}。
 
 - [**R2119-escaping-two-local-laurent-series-contributions-in-the-principal-projective-tower**](results/R2119-escaping-two-local-laurent-series-contributions-in-the-principal-projective-tower.md) 已证明。在原射影野塔的分式环上，任意两个非零行的斜矩阵 Haar 配对几乎必然避开两个单变量 Laurent 级数项之和的闭包及任一固定平移。允许极阶无界，证明使用下一层主同余子群的非零平面陪集。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-an-error-of-order-one-over-the-exceptional-prime-for-a-single-receiving-factor**](results/R2119-an-error-of-order-one-over-the-exceptional-prime-for-a-single-receiving-factor.md) 已证明。单一接收素数的一致计数结论和任意预定子列的密度一上极限下界均加强到 k/|N|−866/(p+1)。证明将提升配对泛函限制到测试行，再在全部加权次数上计数，损失从 O(p^{−1/3}) 降到 O(1/p)。
 
-- [**R2119-an-odd-sign-coset-of-nonzero-dyadic-traces-and-a-solvable-class-field-base-of-degree-at-most-twenty-four**](results/R2119-an-odd-sign-coset-of-nonzero-dyadic-traces-and-a-solvable-class-field-base-of-degree-at-most-twenty-four.md) 已证明。在旋转符号与二进像的联合群中取一个负号陪集，使每个元素的迹有同一有限二进阶。原三纤维全分裂二次类域的基域次数降到 24，正规闭包可解且对数判别式 o(H)。二挠像有换位时小素数全分裂界提高至 p²，满 S₃ 且旋转域包含在二分点域时次数至多 12。
-
 ## 当前缺口和工作文件
 
-还需在实际局部 Selmer 修正里构造仅含两项的投影并核实有限截断。
+仍须限制原点同时落在大量不同向量上的可能性。
 
-把首项空间的维数界用于固定接收素数的秩下极限。
+继续比较同一直线上的相位条件以及真极点所给分裂约束。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
