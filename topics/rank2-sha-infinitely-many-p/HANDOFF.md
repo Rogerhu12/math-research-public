@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4c87345b0fab6892a11723ccaa0b43ad90174570
+最近读过的提交：c0cc7f73481a576a996d6409ac259e00513b7423
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -16,10 +16,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2037：The Kronecker diagonal and all negative integer terms of the original Gram
-
-原范数恰是一个固定代数 Kronecker 核的偏对角。每个剩余类的全部进位由一个整解析函数及指数衰减的 $C_h/(d+h)$ 给出，$v_p C_h\ge(p-3)h-b$，首项再多一位。首项剩余由一条除点有理函数读出，零移位时再经 Cartier 降为 $p-2$ 阶。[完整证明](results/R2037-the-kronecker-diagonal-and-all-negative-integer-terms-of-the-original-gram.md)。
 
 ### R2038：Canonical integral differences in the full odd ring class point lattice and their first unbounded denominator
 
@@ -56,3 +52,7 @@
 ### R2046：A single linear elliptic ray test with no auxiliary exclusion at either CM type
 
 若 $c(p)=0\bmod p^h$，则所有 $s\equiv1\bmod p^h$ 的分裂辅助上，原单射线对数和即使在完全异常处也为零模 $p^h$，中间异常至少模 $p^{\lceil h/3\rceil}$。加入更高阶分裂辅助 $t$，用高阶原始 $t$ 角色锁定混合点与 theta 的同号，再从两次 Shapiro 导数和紧 Poincaré 提升消掉残余 Euler 障碍。因而通常 $p$ 主部有限等价于固定的单射线立方除法序列在 $p$ 处分母无界，只需取所有分裂辅助，无须先筛异常与外标记。[完整证明](results/R2046-a-single-linear-elliptic-ray-test-with-no-auxiliary-exclusion-at-either-cm-type.md)。
+
+### R2047：The forced first negative term and the transition in the physical Gram
+
+原偏对角在 $d=-1$ 的第一项 $C_{0,1}$ 对每个充分大惯素都满足 $C_{0,1}/p^{p-2}\equiv h_0\bmod p$。由真正平移函数的主部给精确单位，因而 $d=p^j-1$ 的全二项式归一范数估值恰为 $\min(0,p-2-j)$。在临界环带另有一枚简单根控制长度至少 $(p-3)p^{p-2}/3-1$ 的额外整除。[完整证明](results/R2047-the-forced-first-negative-term-and-the-transition-in-the-physical-gram.md)。

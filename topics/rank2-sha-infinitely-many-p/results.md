@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2047（The forced first negative term and the transition in the physical Gram）**。原偏对角在 $d=-1$ 的第一项 $C_{0,1}$ 对每个充分大惯素都满足 $C_{0,1}/p^{p-2}\equiv h_0\bmod p$。由真正平移函数的主部给精确单位，因而 $d=p^j-1$ 的全二项式归一范数估值恰为 $\min(0,p-2-j)$。在临界环带另有一枚简单根控制长度至少 $(p-3)p^{p-2}/3-1$ 的额外整除。[完整证明](results/R2047-the-forced-first-negative-term-and-the-transition-in-the-physical-gram.md)。
+
 - **R2046（A single linear elliptic ray test with no auxiliary exclusion at either CM type）**。若 $c(p)=0\bmod p^h$，则所有 $s\equiv1\bmod p^h$ 的分裂辅助上，原单射线对数和即使在完全异常处也为零模 $p^h$，中间异常至少模 $p^{\lceil h/3\rceil}$。加入更高阶分裂辅助 $t$，用高阶原始 $t$ 角色锁定混合点与 theta 的同号，再从两次 Shapiro 导数和紧 Poincaré 提升消掉残余 Euler 障碍。因而通常 $p$ 主部有限等价于固定的单射线立方除法序列在 $p$ 处分母无界，只需取所有分裂辅助，无须先筛异常与外标记。[完整证明](results/R2046-a-single-linear-elliptic-ray-test-with-no-auxiliary-exclusion-at-either-cm-type.md)。
 
 - **R2045（A single Poincaré fiber at every split auxiliary including partially anomalous places）**。对所有 $m=p^h\mid s-1$ 的分裂辅助，定义 $L(X,Y)$ 使 $\operatorname{coeff}_\lambda(\beta L)$ 为 $((\alpha-1)\beta X,Y)$ 处固定 Poincaré 紧提升的剩余对数，$\alpha$ 为所选 CM Frobenius。$N=L(P_1,P_2)-L(P_2,P_1)$ 统一原非异常点配对与异常行列式。逐惯性代表核混合 Shapiro 类和 Kummer 提升在局部不唯一时的原相对位置，得 $D_sW_{B,s}=\bar\xi c(p)(\bar\delta-\delta\bar\alpha)NQ$，无异常排除。若固定惯标记非平凡，单射线式以完整 $M'$ 清分母成立。[完整证明](results/R2045-a-single-poincare-fiber-at-every-split-auxiliary-including-partially-anomalous-places.md)。
