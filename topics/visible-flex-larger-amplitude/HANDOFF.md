@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 16c073c1966ed49b84fa1671664409814c67a099
+Latest README comparison: 936ea0307fe770555677ce30798ff85a3d29286c
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/d5b6034d852ae482a183f6ecc5c6241b00c1925c/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -43,3 +43,5 @@ Latest README comparison: 16c073c1966ed49b84fa1671664409814c67a099
 [R1724](results/R1724-one-mean-curvature-and-a-directed-focal-exclusion.md) eliminates the full closed-sphere Codazzi system, measures its nonrigid response on the physical metric and excludes the frozen order-38 input by an actual directed focal witness.
 
 [R1738](results/R1738-independence-of-every-spatial-waist-longitude-jet.md) For each R1734 spatial waist all positive transverse orders of the angular tangent longitude, at arbitrarily many nearby labels, are independent modulo entire functions of time. The flat development gives the exact leading complex singularities for any common metric. A finite clamp followed by finite separated yaw cannot be exact.
+
+[R1729](results/R1729-width-of-the-three-upper-platforms-and-a-smaller-return-for-joining-them.md) excludes equal upper platforms of radius at least .118 on the planar return branch of R1725 by a two-phase intrinsic distance test. It also realizes smaller platforms with tangential approaches beyond the range of that obstruction.

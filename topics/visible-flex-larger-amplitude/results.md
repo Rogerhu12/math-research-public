@@ -272,3 +272,5 @@
 - [R1724](results/R1724-one-mean-curvature-and-a-directed-focal-exclusion.md) eliminates the full closed-sphere Codazzi system, measures its nonrigid response on the physical metric and excludes the frozen order-38 input by an actual directed focal witness.
 
 - [R1738](results/R1738-independence-of-every-spatial-waist-longitude-jet.md) For each R1734 spatial waist all positive transverse orders of the angular tangent longitude, at arbitrarily many nearby labels, are independent modulo entire functions of time. The flat development gives the exact leading complex singularities for any common metric. A finite clamp followed by finite separated yaw cannot be exact.
+
+- [R1729](results/R1729-width-of-the-three-upper-platforms-and-a-smaller-return-for-joining-them.md) excludes equal upper platforms of radius at least .118 on the planar return branch of R1725 by a two-phase intrinsic distance test. It also realizes smaller platforms with tangential approaches beyond the range of that obstruction.
