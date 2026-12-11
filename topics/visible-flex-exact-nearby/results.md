@@ -337,3 +337,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 同一对真实正肩的全部空间圈与接盘余量同时稠密](results/R634-one-pair-of-real-radial-controls-with-dense-spatial-and-angular-differentials.md)，原双根度量及两终端球冠固定，一个真实基点的径向控制微分既能逼近全部光滑保速空间变化，也能同时逼近两端的完整高度与完整转角失配变化。
 
 - **已证明** [R634 光滑正肩的全角微分稠密性](results/R634-smooth-positive-collars-with-the-same-full-differential-density.md)，在原正领与终端球冠两端逐阶接度量，保持全部空间圈和两接缝的光滑稠密性。可在任意短的终端开段内只调单个径向函数。
+
+- **已证明** [R634 同一对径向调节同时作用于多个真实位置](results/R634-one-radial-metric-variation-acting-on-several-actual-positions.md)，固定共同双根度量、两肩及球冠，任意预定可数时刻集的每个有限子集均有两整圈的联合光滑微分稠密性。

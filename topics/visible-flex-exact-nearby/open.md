@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[同一对径向调节同时作用于多个真实位置](results/R634-one-radial-metric-variation-acting-on-several-actual-positions.md)未保开握，也没有关于全部时间的统一收敛及同一精确零。
+
 [光滑正肩的全角微分稠密性](results/R634-smooth-positive-collars-with-the-same-full-differential-density.md)全角稠密没有提供目标的有限精确控制或全族法管。
 
 [同一对真实正肩的全部空间圈与接盘余量同时稠密](results/R634-one-pair-of-real-radial-controls-with-dense-spatial-and-angular-differentials.md)需定量实现真实余量的有限改变量、同一握持运动和全时厚度。
