@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6bef6f4e660d2fe64db31a9b4a14d3b67372b5fa
+最近读过的提交：b4ac6a60a554f24f999b12ef2dc08c59532c3b8a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -17,14 +17,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2049：A primitive central value generating the two-dimensional CM division subfield
-
-在每个充分大惯素数的所有充分深真奇层，一个原CM中央值的标定六次幂就在K上生成全部旋分与反圆双塔复合域。奇层 n≥(2+ε)p 时，三条原曲线均一致达到完整 p 部分次数 p^(2n−1)；它们的比值确切消去共同反圆特征。[完整证明](results/R2049-a-primitive-central-value-generating-the-two-dimensional-cm-division-subfield.md)。
-
-### R2050：One fixed integer Brandt table and a product of residue directions detecting every usual primary
-
-将 225 与 25 同射线相乘，用主元归一的酉 Brandt 作用及两轴 Fourier 得单张模 $720$ 整数反对称表 $w$，$Z_s=\prod j^{w_s(j)}\in\mathbf F_s^\times$。点、角一阶式给 $\ell_s(Z_s)$ 在活跃及非异常两型的精确值。令 $Z_s^\ast=Z_s^{a_s(A)-\delta_s-\bar\delta_s}$，则每个充分大 $p$ 的通常主部无限时 $p$ 从不整除这些阶，有限时有无界 $p$ 部分。全程任意分裂辅助，权从固定旧格读出。[完整证明](results/R2050-one-fixed-integer-brandt-table-and-a-product-of-residue-directions-detecting-every-usual-primary.md)。
 
 ### R2051：The directed norm-one product and independence from any fixed list of algebraic units
 
@@ -57,3 +49,7 @@
 ### R2058：A single cusp coefficient on a fixed elliptic modular curve returning the original supersingular tangent
 
 把原指定超奇异切向量准确化为固定椭圆模曲线 Y²=X³−1728 的唯一 cusp 在指数 p 的有标记 Fourier 系数。固定双极选择函数及 η⁻⁴ 消掉其余留数；另证未加权 T_p 返回为固定权四 Serre 导数，并指出承载指定切向的 exact 项需要加权。[完整证明](results/R2058-a-single-cusp-coefficient-on-a-fixed-elliptic-modular-curve-returning-the-original-supersingular-tangent.md)。
+
+### R2059：An integral square at eighty-nine and unbounded orders modulo every fixed finitely generated group
+
+在固定 $89$ 用两个任意深分裂导子的同一行列式和紧 Poincaré 提升，得到 $[T_s^2]\mathcal L_s=u_{89}\#A(\mathbf F_s)H_s^2/s$，其中 $u_{89}\in\mathbf Z_{89}^\times$ 同时适用所有深度。深的中心换位固定每个常数的根式，使三表除去任意固定有限生成乘法群（可取全部共轭、全部幂）后仍有无界 $89$ 阶。未由此排除固定有限素支撑。[完整证明](results/R2059-an-integral-square-at-eighty-nine-and-unbounded-orders-modulo-every-fixed-finitely-generated-group.md)。
