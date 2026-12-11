@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：c23d73ea4ab4d1069201087b8c979d55f6e560d2
+最近读过的提交：c27618c9f13e44bbd1a57f5ac5a6049f3674e2d6
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,10 @@
 
 ## 新增数学结论
 
-### R2150：The horizontal lift of the ordinary étale tower and algebraic independence of the shifted physical logarithms
-
-求出普遍向量扩张上整条普通同源逆塔的水平提升及周期 −j/(90Ω)，建立真实 Cauchy 与对数测度，证明一切非零局部代数离支撑标记除 μ₆ 对称外均代数独立，推广至固定有理点族及正密度二次域标记，并从单一小移位 Frobenius 轨道重构原量。[完整证明](results/R2150-the-horizontal-lift-of-the-ordinary-etale-tower-and-algebraic-independence-of-the-shifted-physical-logarithms.md)。
-
 ### R2151：Two rank-two quadratic twists and a rational norm obstruction independent of the full cyclotomic pro-p tower
 
 秩二二次扭 E65 与 E8125 同时正余秩使单 CM 分槽的 dψ 至少为六，在有理数上给出指数大的 Hasse 范数缺陷，与整个圆分 pro-p 塔（含 Ihara 作用）条件独立。只有一条正时有较弱指数。[完整证明](results/R2151-two-rank-two-quadratic-twists-and-a-rational-norm-obstruction-independent-of-the-full-cyclotomic-pro-p-tower.md)。
+
+### R2153：Finite recovery of the original ordinary derivative from one fixed quadratic logarithmic reading
+
+固定惯性二次标记 √m，以同一真实读数的 O(p²h) 个 Frobenius 共轭有限重构普通一导模 p^h，给出有理分母、截断、差商与输入精度损失。[完整证明](results/R2153-finite-recovery-of-the-original-ordinary-derivative-from-one-fixed-quadratic-logarithmic-reading.md)。
