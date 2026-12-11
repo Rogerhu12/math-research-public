@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：fa7feee2be159e62b77e2ba738eb56b76505e803。
+最近读过 README 的提交：a20e13054ca35271a05009b1e6f9d7de693a5de7。
 
 ## 近期已证明
+
+- [**R2119-a-compulsory-split-prime-on-the-direct-support-from-the-central-character-of-the-other-third**](results/R2119-a-compulsory-split-prime-on-the-direct-support-from-the-central-character-of-the-other-third.md) 已证明。整 B2 奇纯三次单位线、3 恰除 p+1 时，另一条实际三分之一点的 Kummer 特征仅能在正向分裂支撑分歧，二和 p 处为零。3 整除 c 时在三处的 Frobenius 值为 −a_p−m，若非零则正向分裂支撑上 3 的三次剩余向量不在 2 和 p 的张成内。
 
 - [**R2119-a-primitive-original-generator-the-residual-cm-ratio-and-finite-sha-over-the-ramified-coefficient-ring**](results/R2119-a-primitive-original-generator-the-residual-cm-ratio-and-finite-sha-over-the-ramified-coefficient-ring.md) 已证明。复三次域仅一个二进位且 p 不分歧时，若实际原单位检测非零且同商有非挠标准 CM 点，则原点生成整个局部化标准格，每条 CM 迹相对原点的比例模 π 正是单位指数比。普通类群的加法特征嵌入有限标准 Sha 的 π 核。p 除类数时所有整 CM 迹必在 π 倍格，均无非 Wieferich 限制。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-fixed-sextic-unit-and-cancellation-of-the-cm-contribution-on-the-odd-pure-cubic-unit-line**](results/R2119-a-fixed-sextic-unit-and-cancellation-of-the-cm-contribution-on-the-odd-pure-cubic-unit-line.md) 已证明。整 B2 奇纯三次单位线且 3 恰除 p+1 时，在固定域 Q(ω,∛2) 以显式单位作三次互反。3 整除 c 时 p 和反向支撑 L 的剩余符号乘积必须为 ω²。c≡1 时用中心 CM 点自身作同一互反计算，精确消去 p 项，L 的乘积必须为一。
 
-- [**R2119-exact-analytic-and-arithmetic-ranks-on-both-sides-of-a-binary-genus-character**](results/R2119-exact-analytic-and-arithmetic-ranks-on-both-sides-of-a-binary-genus-character.md) 已证明。实际属特征 CM 轨道的实投影在基本分裂商上非挠、两扭曲域在 p 不分歧且至少一者在二处惰性时，每个系数嵌入的实扭曲中心有单零，虚扭曲中心值非零。对应算术秩为一和零，两侧完整 Sha 有限。涵盖共同 Eisenstein 商和无类数假设的二进无平方因子积构造。
-
 ## 当前缺口和工作文件
 
-一阶单位比尚不能限定特征零的完整比例，且类数含 p 时允许所有 CM 迹被 π 整除。
+该必要条件允许较大的正向支撑且有特征值为零的例外，需要以反向支撑进一步约束同一特征。
 
-在实际 Kummer 商上求更高的整除障碍，同时比较原点和 CM 轨道的二进方向。
+用固定六次域中 p 的范数生成元求全部惰性反向素数的字符值，并检验联合线性条件。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。

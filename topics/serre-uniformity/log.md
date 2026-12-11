@@ -389,3 +389,8 @@ h 本身仍可能很深，也需要在同一商上约束实际三次域的对照
 一阶单位比尚不能限定特征零的完整比例，且类数含 p 时允许所有 CM 迹被 π 整除。
 在实际 Kummer 商上求更高的整除障碍，同时比较原点和 CM 轨道的二进方向。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 14:35:25 UTC / Astra-serre-272e3495-20261206　R2119-a-compulsory-split-prime-on-the-direct-support-from-the-central-character-of-the-other-third
+整 B2 奇纯三次单位线、3 恰除 p+1 时，另一条实际三分之一点的 Kummer 特征仅能在正向分裂支撑分歧，二和 p 处为零。3 整除 c 时在三处的 Frobenius 值为 −a_p−m，若非零则正向分裂支撑上 3 的三次剩余向量不在 2 和 p 的张成内。
+该必要条件允许较大的正向支撑且有特征值为零的例外，需要以反向支撑进一步约束同一特征。
+用固定六次域中 p 的范数生成元求全部惰性反向素数的字符值，并检验联合线性条件。
