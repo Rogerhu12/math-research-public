@@ -61,7 +61,7 @@ def restore(p):
     if rec['selected']:
         for a in rec['rounds']:
             if a.get('sites'):recent=np.vstack((recent,np.asarray(a['sites']).reshape(-1,3)))
-    spots=np.unique(np.vstack((recent[:32],spots)),axis=0)
+    spots=np.unique(np.vstack((recent[:32,:3],np.asarray(spots)[:,:3])),axis=0)
     base=proj.world(K,C)
     if fit.digest(base)!=digest:raise ArithmeticError('incorrect admitted starting shape')
     fit.det_margin(M,g['locks'].radius)
