@@ -377,3 +377,5 @@
 - 2026-12-11 23:43:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[联解后冻结三十七盘](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#refitting-the-physical-chords-while-preserving-the-linked-center) 145钟独谱.00272357、焦.99131、初半径1.492824，现检查试管.29866和全时谱.002848。 按新中心切换工作流与真实物；同时已在新时间形态计算精确腰极。
 
 - 2026-12-11 23:44:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[反足空间腰真整盘](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#a-nonplanar-geodesic-on-the-complete-northern-disk) 三阶腰倾.02时中盘谱.0008951，初盘.016时谱.005015且焦1.02474，尚欠全程。 保留全谐空间，调整参考中盘。
+
+- 2026-12-11 23:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 证明与数值。[两张不同闭球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md#real-first-variations-improve-the-ten-step-quartic-tube)各严证全时reach≥.0995D₀。另一支六个物形和材图步的65钟相对中心谱降至.25864015，双号及像差严过；其全管只余最后八分之一。[奇Gauss支持](results/R940-an-odd-gauss-support-can-move-a-closed-spherical-world-on-its-exact-area-and-total-mean-curvature-level-while-keeping-every-width.md)沿精确面积球面改变真实位置，保总均曲率及每个方向的宽度，可与底层改Gauss图的物理方向联动。
