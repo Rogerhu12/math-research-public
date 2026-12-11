@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: e98633d767c247586d2f940ddcfbf680e563f57f
+Latest README comparison: 1b2acd128209b7b3059733eb0d22a354580bc404
 
 ### 当前真实闭族与缺口
 
@@ -33,3 +33,5 @@ Latest README comparison: e98633d767c247586d2f940ddcfbf680e563f57f
 [R1997](results/R1997-two-moving-positive-curvature-caps-in-a-closed-thick-counterturn-sphere.md) A smooth closed counterturn family meets the diameter, reach and both motion tests with one metric on the belt, all eight arms and both new positive-curvature caps of half-width .39. The remaining sectors still require full metric matching.
 
 [R1900](results/R1900-six-nonrigid-interior-collars-in-the-marked-closed-motion.md) Six additional true metric collars retain the closed initial diameter and material witness. The eight connecting annuli remain open.
+
+[R2015](results/R2015-one-area-form-and-three-integral-constraints-on-the-closed-enneper-movie.md) matches the full material area form, volume and total mean curvature on the same closed moving body while exhibiting its remaining meridian shear.

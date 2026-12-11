@@ -365,3 +365,5 @@
 - [R1997](results/R1997-two-moving-positive-curvature-caps-in-a-closed-thick-counterturn-sphere.md) A smooth closed counterturn family meets the diameter, reach and both motion tests with one metric on the belt, all eight arms and both new positive-curvature caps of half-width .39. The remaining sectors still require full metric matching.
 
 - [R1900](results/R1900-six-nonrigid-interior-collars-in-the-marked-closed-motion.md) Six additional true metric collars retain the closed initial diameter and material witness. The eight connecting annuli remain open.
+
+- [R2015](results/R2015-one-area-form-and-three-integral-constraints-on-the-closed-enneper-movie.md) matches the full material area form, volume and total mean curvature on the same closed moving body while exhibiting its remaining meridian shear.
