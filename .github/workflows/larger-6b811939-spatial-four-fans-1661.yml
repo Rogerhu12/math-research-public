@@ -10,6 +10,10 @@ jobs:
   science:
     runs-on: ubuntu-latest
     timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        level: [0,1,2,3]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -55,7 +59,14 @@ jobs:
           run-id: 48866342656
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/fine
-      - name: Certify all-time principal curvatures at the actual poles and waist-axis labels
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16567381659
+          merge-multiple: true
+          run-id: 48870649110
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/spaces
+      - name: Enclose temporal curvature of the fixed repaired R2142 positions at material labels
         shell: bash
         run: |
           set -euo pipefail
@@ -158,24 +169,15 @@ jobs:
               a[5,:len(x)]*=-m*m
               return a
           def position_space(D,M,K):
-              rx,rxx=seam
-              L=[]
-              x0,w=np.polynomial.legendre.leggauss(D+1)
-              y0,v=np.polynomial.legendre.leggauss(K*2+M+2)
-              for m in range(M+1):
-                  E=radial(np.array([0.,X]),np.array([1.]),m,D,K)
-                  H=np.vstack([E[[0,3] if m%2==0 else [1],0],E[0,1]-E[0,2],
-                           E[1,1]-rx*E[1,2],E[3,1]-rxx*E[1,2]-rx*rx*E[3,2]])
-                  H/=np.linalg.norm(H,axis=1)[:,None]
-                  Z=null_space(H)
-                  V=radial((x0+1)*X/2,(y0+1)/2,m,D,K)
-                  U=V*np.array([.03,1,m,.009,.009*m,.009])[:,None,None]*np.sqrt(np.r_[w,.45*v])[None,:,None]
-                  T=U.reshape(-1,Z.shape[0])@Z
-                  _,q=np.linalg.qr(T,mode='reduced')
-                  P=Z@solve_triangular(q,np.eye(len(q)))
-                  assert np.max(abs(H@P))<3e-10
-                  L.append(P)
-              return L
+              words={(25,23,13):0,(46,45,25):1,(59,57,32):2}
+              group=words[(D,M,K)]
+              path=Path('spaces/geometry-spaces.npz')
+              assert hashlib.sha256(path.read_bytes()).hexdigest()=='244d228fa488a0916809c4bc3fa90e51de36609ea71279b5443eb98f0492b668'
+              with np.load(path,allow_pickle=False) as f:
+                  arrays=[[f['g%d_m%d'%(i,m)] for m in range(deg+1)] for i,deg in enumerate((23,45,57))]
+              h=hashlib.sha256(','.join(hashlib.sha256(np.ascontiguousarray(a).tobytes()).hexdigest() for v in arrays for a in v).encode('ascii')).hexdigest()
+              assert h=='3d4125773d6d8ce92c58809c041351878c0237f6e37af302093acb9c85d4a616'
+              return arrays[group]
           def grids(nx,ny,nq,full=False):
               x=.5*X*(1-np.cos(np.linspace(0,np.pi,nx)))
               y=.5*(1+np.cos(np.linspace(0,np.pi,ny)))
@@ -300,6 +302,191 @@ jobs:
               O.baseline=baseline
               return O
           PREVIOUS_FIXED
+          cat > timecurv.py <<'TIMECURV_WORD'
+          """Certify the time dependence algebraically at fixed material labels of the redesigned R2142 family."""
+          import hashlib,json,sys
+          from pathlib import Path
+          import numpy as np
+          from scipy.fft import dct
+          import fixed_local as S
+          from flint import arb,arb_mat,ctx
+          from fractions import Fraction as Q
+          from math import comb
+          ctx.prec=320
+          def ex(x):
+              a,b=float(x).as_integer_ratio();return arb(a)/b
+          def sha(A):
+              return hashlib.sha256(np.ascontiguousarray(A).tobytes()).hexdigest()
+          def hermite_transform():
+              # Exact Chebyshev coefficients of the six degree-five Bernstein functions in (1+xi)/2.
+              matrix=[]
+              for j in range(6):
+                  c=[Q(0)]*6
+                  for a in range(j+1):
+                    for b in range(6-j):
+                      n=a+b
+                      v=Q(comb(5,j)*comb(j,a)*comb(5-j,b)*(-1)**b,32*2**n)
+                      for k in range(n+1):
+                          c[abs(n-2*k)]+=v*comb(n,k)
+                  matrix.append([arb(z.numerator)/z.denominator for z in c])
+              return arb_mat(matrix).transpose()
+          def repaired(L,D,K):
+              X,R=ex(S.X),ex(S.geom.R);rx,rxx=map(ex,S.seam)
+              C=hermite_transform();cache=[]
+              for m,B in enumerate(L):
+                  d0=[arb(1)]*K
+                  d1=[(m+2*j*(j+m+1))/R for j in range(K)]
+                  d2=[(m*(m-1)+(4*m+2)*j*(j+m+1)+2*j*(j-1)*(j+m+1)*(j+m+2))/R**2 for j in range(K)]
+                  rows=[]
+                  for side in (-1,1):
+                    for h in range(3):
+                      active=side==1 or ((m%2==0) and h in (0,2)) or ((m%2==1) and h==1)
+                      vals=[]
+                      for k in range(D+1):
+                          if not active:v=arb(0)
+                          elif h==0:v=arb(side**k)
+                          elif h==1:v=2*(side**(k+1))*k*k/X
+                          else:v=4*(side**k)*k*k*(k*k-1)/(3*X**2)
+                          vals.append(v)
+                      target=[arb(0)]*K if side==-1 else [d0,[rx*v for v in d1],[rx*rx*a+rxx*b for a,b in zip(d2,d1)]][h]
+                      rows.append(vals+[-v for v in target])
+                  exactB=arb_mat([[ex(a) for a in row] for row in B])
+                  error=-(arb_mat(rows)*exactB)
+                  controls=[]
+                  for col in range(B.shape[1]):
+                      a,b,c,d,e,f=[error[i,col] for i in range(6)]
+                      controls.append([a,a+X*b/5,a+2*X*b/5+X*X*c/20,d-2*X*e/5+X*X*f/20,d-X*e/5,d])
+                  fix=C*arb_mat(controls).transpose()
+                  out=B.copy()
+                  for j in range(6):
+                      for k in range(B.shape[1]):
+                          v=exactB[j,k]+fix[j,k]
+                          assert v.rad()<arb('1e-45')
+                          out[j,k]=float(v.mid())
+                  cache.append(out)
+              return cache
+          
+          def clock(ts,t):
+              nodes=[ex(x) for x in ts];n=len(nodes)-1
+              ww=[arb((-1)**j)/(2 if j in (0,n) else 1) for j in range(n+1)]
+              base=ww[0]
+              for v in nodes[1:]:base*=nodes[0]-v
+              match=[j for j,v in enumerate(nodes) if t==v]
+              if match:
+                  j=match[0];q=[arb(int(i==j)) for i in range(n+1)];d=ww[j]
+                  for i,v in enumerate(nodes):
+                      if i!=j:d*=t-v
+              else:
+                  a=[w/(t-v) for w,v in zip(ww,nodes)];h=sum(a);q=[v/h for v in a]
+                  d=h
+                  for v in nodes:d*=t-v
+              d=d/base
+              assert abs(d-1)<arb('1e-8') and sum(abs(v) for v in q)<10
+              assert d.rad()<arb('1e-45') and max(float(a.rad()) for a in q)<1e-45
+              return np.array([float(a.mid()) for a in q]),d
+          
+          def exact_clocks(slab,n,tf):
+              lo,hi=[(0,1),(1,3),(3,4)][slab];wc=[];wl=[];wf=[];den=[]
+              for j in range(n+1):
+                  u=arb(j//n) if j in (0,n) else (1-(arb.pi()*j/n).cos())/2
+                  t=(lo+(hi-lo)*u)/4
+                  a,A=clock(S.told,t);b,B=clock(tf,t)
+                  BW=[ex(S.wt[slab,k])*comb(25,k)*(1-u)**(25-k)*u**k for k in range(26)]
+                  W=sum(BW)
+                  den.append(float((W*A*B).mid()));wc.append([float((c/W).mid()) for c in BW])
+                  wl.append(a);wf.append(b)
+              return np.array(wc),np.array(wl),np.array(wf),np.array(den)
+          
+          def previous():
+              p=Path('fine/coupled-state.npz')
+              assert hashlib.sha256(p.read_bytes()).hexdigest()=='49345ebbbfde43787fb829a5b826d60bd598e0c3d6b17297b9d8c816c88a93a4'
+              with np.load(p,allow_pickle=False) as a:
+                  cfg=list(map(int,a['cfg']));U=a['U'];ts=a['t']
+              assert cfg[:3]==[59,57,32] and len(ts)==97 and not np.any(U[0])
+              return S.position_space(*cfg[:3]),ts,U
+          
+          def eig(M):
+              a,b,c=M[...,0],M[...,1],M[...,2]
+              return .5*abs(a+c)+np.hypot(.5*(a-c),b)
+          
+          def entries(A):
+              return np.stack((A[...,0,0],A[...,0,1],A[...,1,1]),axis=-1)
+          
+          def modes(M):
+              n=len(M)-1
+              z=dct(M,type=1,axis=0)/n
+              z[0]*=.5;z[-1]*=.5
+              return z
+          
+          def values(C,N):
+              p=C.copy()
+              p[1:]*=.5
+              return dct(p,type=1,n=N+1,axis=0)
+          def run(slab):
+              L,ts,fine=previous()
+              groups=[S.L0,S.Lo,L]
+              digests=[[sha(p) for p in g] for g in groups]
+              Path('basis-hash.json').write_text(json.dumps(digests))
+              L0=repaired(S.L0,S.d,S.k);Lo=repaired(S.Lo,S.Do,S.Ko);L=repaired(L,59,32)
+              x,y,q=S.grids(151,101,103);grid=(x,y,q)
+              O0=S.Operator(*grid,L0,S.d,S.k);Oo=S.Operator(*grid,Lo,S.Do,S.Ko);O=S.Operator(*grid,L,59,32)
+              Z=O0.real(S.zinit);g0=S.togram(S.basejet(*grid,0.)+Z)
+              E,F,G=np.moveaxis(g0,-1,0)
+              W=np.zeros(E.shape+(2,2));W[...,0,0]=1./np.sqrt(E)
+              W[...,1,1]=1./np.sqrt(G-F*F/E);W[...,1,0]=-W[...,1,1]*F/E
+              n=3*(25+len(S.told)-1+len(ts)-1)
+              wc,wl,wf,d=exact_clocks(slab,n,ts)
+              old=wl[:,1:]@S.zold;new=wf@fine
+              labels=E.size
+              C=np.lib.format.open_memmap('C.npy','w+',dtype='float64',shape=(n+1,labels,3))
+              R=np.lib.format.open_memmap('R.npy','w+',dtype='float64',shape=(n+1,labels,3))
+              saved=S.movie
+              for j in range(n+1):
+                  def resolved(_):
+                      return tuple((wc[j]@v[slab].reshape(26,-1)).reshape(v.shape[2:]) for v in (S.U0,S.V0))
+                  S.movie=resolved
+                  jet=S.basejet(*grid,0.)+wl[j,0]*Z+Oo.real(old[j])+O.real(new[j])
+                  S.movie=saved
+                  T=W@jet[:,:,1:3,:]
+                  cross=np.cross(T[:,:,0],T[:,:,1])
+                  second=jet[:,:,[3,4,4,5],:].reshape(E.shape+(2,2,3))
+                  B=np.einsum('...ija,...a->...ij',second,cross)
+                  B=W@B@W.swapaxes(-1,-2)
+                  C[j]=entries(B).reshape(labels,3)*d[j]**3
+                  R[j]=entries(T@T.swapaxes(-1,-2)-np.eye(2)).reshape(labels,3)*d[j]**2
+                  if j%91==0:print('JET_TIME',slab,j,float(eig(C[j]).max()/d[j]**3),flush=True)
+              max_by_ring=np.zeros(len(x)+len(y));winner=None
+              N=4*n
+              w2=modes(d*d);w3=modes(d**3)
+              vv=[values(w,N) for w in (w2,w3)];k=np.arange(n+1,dtype='float64')**2
+              reserve=(np.pi/N)**2/8.
+              wd=[reserve*float(np.sum(abs(z)*k)) for z in (w2,w3)]
+              assert all(a.min()>b for a,b in zip(vv,wd))
+              summary=np.zeros(4)
+              for start in range(0,labels,128):
+                  end=min(start+128,labels);outs=[]
+                  for j,buf in enumerate((R,C)):
+                      coeff=modes(np.array(buf[:,start:end,:]))
+                      # ||d²/dtheta² sum A_j cos(j theta)|| <= sum j² ||A_j||.
+                      tail=reserve*(k@eig(coeff))
+                      sample=eig(values(coeff,N))
+                      low=vv[j][:,None]-wd[j]
+                      upper=(sample+tail[None,:])/low
+                      outs.append(upper.max(axis=0))
+                  eps,second=outs
+                  bound=second/(1.-eps)**2
+                  v=int(bound.argmax());idx=start+v
+                  if winner is None or bound[v]>winner[0]:
+                      i,j=divmod(idx,len(q))
+                      winner=[float(bound[v]),'shoulder' if i<len(x) else 'disk',float(np.r_[x,y][i]),float(q[j]),float(eps[v]),float(second[v])]
+                  summary=np.maximum(summary,[float(eps.max()),float(second.max()),float(bound.max()),float(eig(C[:,start:end]).max())])
+                  np.maximum.at(max_by_ring,np.arange(start,end)//len(q),bound)
+              report=dict(slab=slab,time_degree=n,oversample=N,labels=labels,shape=[len(x),len(y),len(q)],
+                          maxima=summary[:3].tolist(),winner=winner,ring_bounds=max_by_ring.tolist())
+              Path('timecurv%d.json'%slab).write_text(json.dumps(report,allow_nan=False))
+              print('ALL_TIME_CURVATURE',slab,summary[:3].tolist(),winner,flush=True)
+          if __name__=='__main__':run(int(sys.argv[1]))
+          TIMECURV_WORD
           cat > axis.py <<'AXIS_WORD'
           """Whole-time principal curvatures at the polar and waist-axis labels of the exact R2142 movie."""
           from pathlib import Path
@@ -455,14 +642,17 @@ jobs:
           AXIS_WORD
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
           export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
-          python -X faulthandler -u axis.py
-          sha256sum axis.py fixed_local.py basis-hash.json axis-curvature.json
+          if [[ ${{ matrix.level }} == 3 ]]; then python -X faulthandler -u axis.py; else python -X faulthandler -u timecurv.py ${{ matrix.level }}; fi
+          sha256sum *.py basis-hash.json
+          if [[ ${{ matrix.level }} == 3 ]]; then sha256sum axis-curvature.json; else sha256sum timecurv${{ matrix.level }}.json; fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-183
+          name: spatial-meridians-184-${{ matrix.level }}
           path: |
             ${{ runner.temp }}/axis.py
+            ${{ runner.temp }}/timecurv.py
             ${{ runner.temp }}/fixed_local.py
             ${{ runner.temp }}/axis-curvature.json
+            ${{ runner.temp }}/timecurv*.json
             ${{ runner.temp }}/basis-hash.json
