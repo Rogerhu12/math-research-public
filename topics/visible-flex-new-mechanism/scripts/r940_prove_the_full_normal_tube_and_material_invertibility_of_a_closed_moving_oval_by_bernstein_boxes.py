@@ -45,7 +45,7 @@ def exact(V,kn,pi):
     M=Q(".895")/(Q(4**10,21*comb(20,10))-Q(1,21))
     C=Q(".323")+M*Q(comb(20,10),4**10)
     y=np.array([[0,0,0,10,-15,6],[0,0,0,4,-7,3],[0,0,0,Q(1,2),-1,Q(1,2)]],dtype=object)*Q(1)
-    p=np.stack([replace(row,Q(1),Q(-1)) for row in y])
+    p,y=y,np.stack([replace(row,Q(1),Q(-1)) for row in y])
     j=np.arange(12,dtype=object)*2
     T=cheb(1);U=np.vstack([unit(12)*0,cheb(2)[:-1]])
     A=tobez(11,Q(-1),Q(2))
@@ -59,7 +59,7 @@ def exact(V,kn,pi):
         N=basis(m,kn)
         B=C*p[0]-K*C*L*L*p[2]+L*y[1]+x[:k]@N
         if b==1:B=quotient(B)
-        assert min(Z@B)>0
+        assert min(Z@B)>0,(m,np.array(Z@B,float))
         yield Z@B
         for t,fields in enumerate(mats):
             rho=np.array([C]+[Q(2*(-1)**i*comb(20,10+i),4**10)*M for i in range(1,11)]+[Q(0)],dtype=object)
@@ -87,7 +87,7 @@ def controls(data,kn):
     # Every individual control is affine in pi, affine in pi^2, or constant.
     for x,y in zip(exact(data,kn,p),exact(data,kn,p+Q(1,10**50)),strict=True):
         a=x.astype('<f8')
-        assert np.max(abs(a))<65536
+        assert np.max(abs(a))<65536,np.max(abs(a))
         for v,w,r in zip(x.flat,y.flat,a.flat):
             z=Q(float(r))
             assert max(abs(z-v),abs(z-w))<Q(1,10**10)
