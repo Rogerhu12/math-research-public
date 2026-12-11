@@ -406,3 +406,5 @@
 - [四步滚壳的面积差及新的全局等面积闭球](results/R940-the-real-expanding-core-forces-an-area-error-under-every-marking-and-a-new-hamiltonian-rolling-sphere-preserves-the-whole-area-form.md)：原四步物两端面积差 $>.00092486036$，任重标的共同度量误差 $>1.87218696$ ppm。新物改为恒定回程、静态横剪与三个刚性平面图，以整个固定基壳的 Hamilton 流携带材料，精确守点态面积；初径 $<8.84000242$，全时 reach $>.88492556$，同末双号 $>2.8409948,2.9173711$，像不全等。仍须全三 Gram 同度量及冻结精化。
 
 - R940 已证明 [保轴两喷真变形](results/R940-two-scalar-controls-preserve-the-axis-jets-and-force-distinct-images-of-every-radial-completion.md) 两标量守转角、轴距，可改实腰且共同g全正宽，四轴标两喷全固定。任同径向球闭补保腰，曲率频率迫异像，双签.65仍保。
+
+- R940 已证明 [真动解析卵圆带](results/R940-an-analytic-moving-oval-with-fixed-perimeter-has-a-uniform-hyperbolic-belt-and-actual-reach-including-the-edges.md) 同一负K度量双侧.42光滑续解，.16双球，.13全时达reach .296含边界。轴距差.895、D₀<2.86且异像。反射单盘只余盘内球和高度≥.296|N高|，仍须闭盘共同g。
