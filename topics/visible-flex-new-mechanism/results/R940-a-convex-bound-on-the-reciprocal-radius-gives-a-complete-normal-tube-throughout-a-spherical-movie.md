@@ -73,3 +73,21 @@ At the fixed saddle, the same tangent frame gives one value of \(A(v,v)\) below 
 This is one whole smooth physical movie with a smooth material registration, a persistent nonconvex point, a uniform tube, both signed material margins and a strict unmarked endpoint gap. No common metric or fixed-input machine-precision refinement follows from these inequalities.
 
 [Full angular enclosures and the continuous material paths](https://github.com/Rogerhu12/math-research-public/actions/runs/48749943774/artifacts/16501994445). Archive SHA-256 c202e1438751e461c080846e045368770cfc2a2a6b6d1af1374f8e0fb857f017.
+
+## The actual full material flow and a common area and mean curvature correction
+
+On the certified degree-six physical family, take the Gaussian tangent velocity described above, with kernel \(\exp(4(n\cdot m-1))\). Its derivative flow gives the full registered first fundamental form at every point where evaluated. A run followed 642 base directions plus the eleven material trajectories. Across 17 time stations the smallest sampled angular Jacobian was .2382937, and the largest error at the prescribed marks was \(7.90\,10^{-10}\). Relative to the initial physical metric, the middle full spectrum occupied [.11414,9.37976], and the terminal spectrum occupied [.04399,66.88024]. These are finite mesh diagnostics of this specific smooth registration.
+
+For \(B=U^2I+qq^\top\), the exact integrands of the area \(A\) and total outward mean curvature \(M=\frac12\int(\kappa_1+\kappa_2)dA\), relative to unit spherical measure, are \(w/U^3\) and \(\frac12\operatorname{tr}(B^{-1}(\nabla^2U+U I))\). Two independent product rules of latitude orders 32 and 58 gave the following.
+
+| Section | Area | Total mean curvature |
+|---|---:|---:|
+| Initial | 85.42470727 | 35.19568362 |
+| Middle | 86.88671137 | 35.35873977 |
+| Terminal | 125.98297161 | 43.53682100 |
+
+The two rules changed these entries across all 17 stations by at most \(1.3\,10^{-8}\) and \(2.6\,10^{-7}\), respectively. The endpoint area mismatch motivates a genuine change in the physical surfaces. If the continuous excess \(E_t=M_t^2-4\pi A_t\) stays positive, set \(s_t=\sqrt{E_0/E_t}\), \(d_t=(M_0-s_tM_t)/(4\pi)+\delta\), and \(Y_t=s_tX_t+d_tN_t\). The signed parallel surface formulas then give the same area and total mean curvature at all times where the parallel is regular and preserves orientation. The raw degree-six movie and the corrected movie are separate physical objects. The sampled excess exceeded 116.68. Testing the full corrected differential \(s_tdX_t+d_t dN_t\) gives two competing signed curvature bounds: \(s_t/\kappa_++d_t\) and \(-s_t/\kappa_--d_t\). Positive radial support adds \(s_t/w+d_t\). The coarse station data suggest a common \(\delta\) close to \(-.1355\); continuous certification requires the integrals and both signs at intermediate times.
+
+For an oriented, embedded parallel with unchanged outward normal the diameter satisfies **\(\operatorname{diam}Y_t=s_t\operatorname{diam}X_t+2d_t\)**, even for a nonconvex original body. For each unit \(e\), the old supporting point has outward normal \(e\) and yields the lower bound \(s_th_X(e)+d_t\) for the new support. A supporting point on the new body also has normal \(e\), giving the reverse bound at its preimage. Applying the identity at both \(e\) and \(-e\) gives the width and then the diameter formula. A fixed \(\delta\) can improve the normalized tube, while the difference of the two endpoint diameters is independent of it.
+
+[Area, signed mean curvature, registered jets, and the two parallel trials](https://github.com/Rogerhu12/math-research-public/actions/runs/48750546487/artifacts/16503102997). Archive SHA-256 4ad0694df21d276045ca479d273b183cab3029aa61923f32c6da1a2eebc109d5.
