@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：d8fef61503f9aa1df830d3e6887535726fe7a8ca。
+最近读过 README 的提交：7cdc0753eb2857f5043de092d41deb59461c12cc。
 
 ## 近期已证明
+
+- [**R2119-the-fourth-power-of-the-fundamental-binary-unit-is-excluded-on-both-aligned-integral-families**](results/R2119-the-fourth-power-of-the-fundamental-binary-unit-is-excluded-on-both-aligned-integral-families.md) 已证明。在复三次二挠域仅有一个二进位的整点支，固定 J−1728 平方类或固定 J 立方类各自已使基本单位四次幂情况有限。两个对齐族均排除该指数。
 
 - [**R2119-the-complete-linear-image-at-every-fixed-finite-set-of-auxiliary-towers-on-the-integral-three-and-four-marking**](results/R2119-the-complete-linear-image-at-every-fixed-finite-set-of-auxiliary-towers-on-the-integral-three-and-four-marking.md) 已证明。整立方 J 且模四保持非分裂 Cartan 时，任一固定有限组辅助素数的完整线性塔联合像除有限个 j 外达到允许的全像，唯一可能的额外关系是二挠符号与三挠旋转符号之积等于行列式的固定二次特征。对全部二次扭曲同时成立。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-large-taylor-orders-at-the-two-elliptic-fibers**](results/R2119-large-taylor-orders-at-the-two-elliptic-fibers.md) 已证明。双零分支在 1728 与零纤维的每一射影向量总权重分别 ≪H/min(p²,(pH/log p)^{2/5}) 与 ≪H/min(p²,(pH/log p)^{3/7})。同色指数格的极小值控制和多尺度变换的系数精度给出端点计数 ≫p^{4/3} 与 ≫p^{10/7}。
 
-- [**R2119-escaping-two-local-laurent-series-contributions-in-the-principal-projective-tower**](results/R2119-escaping-two-local-laurent-series-contributions-in-the-principal-projective-tower.md) 已证明。在原射影野塔的分式环上，任意两个非零行的斜矩阵 Haar 配对几乎必然避开两个单变量 Laurent 级数项之和的闭包及任一固定平移。允许极阶无界，证明使用下一层主同余子群的非零平面陪集。
-
 ## 当前缺口和工作文件
 
-Siegel 排除有限例外依赖所选辅助素数集合，不能直接把异常素数本身加入。
+仍要处理指数一至三和其他二进分解型。
 
-考察这些塔的分歧、类群与实际异常层相容条件。
+继续比较二次幂单位族和两种标记的一致性。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
