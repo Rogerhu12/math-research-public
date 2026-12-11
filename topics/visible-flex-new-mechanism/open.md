@@ -62,6 +62,12 @@
 
 [此前运动鞍腰、全域几何与连续物理帽记录](https://github.com/Rogerhu12/math-research-public/blob/71cb6ad846e851501cebf12f5116842a064b5541/topics/visible-flex-new-mechanism/open.md)。
 
+[五频弧长新腰](results/R940-a-five-mode-intrinsic-curvature-oval-for-the-two-mirror-reconstruction-has-both-large-material-signs.md) 全时平面管>.32059，保腰钟的任意整补两号>.90403715；若有中央反演、水平镜且腰处严格鞍，另全相异像。
+
+[同半径密度与整盘能量](notes/R940-the-common-log-density-on-actual-corrected-disks-and-the-first-minimized-boundary-matrix-motion.md) 新共同密度九时谱.045528，消去该密度同半径仍≥.04166。二次改实盘八迹最小能量升至.99894，独网焦.96463。
+
+[整盘实输运](notes/R940-reconstructing-the-whole-physical-sphere-from-the-fitted-shape-fields-with-both-mirror-closures.md) 首84步后实腰修正1.274、全谱5.605；新物同时付两轴角及位移闭合。
+
 ## B global：有向大幅变腰与两帽的全局延拓
 
 [固定连续热正帽](results/R940-one-explicit-continuum-thermal-cap-matches-the-entire-chiral-parabolic-rim-and-has-a-directed-complete-rolling-radius.md)：真T=2⁻²⁸、边温I(y/.8;8,8)、抛物δ=2⁻¹¹⁰，同一全盘真半径>.2960258709、中心半径<1.409550281、r=.286时P余>.00004752760。原物细网全谱[.20170,3.58379]，共同g未付；独立升台+28物控的.97267有限焦不迁管。
