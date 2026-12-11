@@ -1,4 +1,4 @@
-name: Continue the seven repaired physical disks into a smooth time family
+name: Control both principal curvatures of the physical annulus during the Gram fit
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3]
+        part: [1, 2]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -626,82 +626,332 @@ jobs:
           if __name__=='__main__':run()
           DIRICHLET
           mv threshold.py dirichlet.py
-          cat > threshold.py <<'MOVIE'
-          """A smooth physical Dirichlet disk movie, checked also at the unused true Cauchy times."""
+          cat > cap_rim.py <<'CAPRIM'
+          import numpy as np
+          from scipy.integrate import cumulative_simpson
+          from bridge_cache import Polar,cap,dot
+          
+          def caprim(t,hi,c,degree,modes,nr,nq):
+              q=2*np.pi*np.arange(nq)/nq
+              y=np.linspace(0.,1.,nr+1);r=cap.R*y
+              store=[[] for _ in range(8)]
+              for j in range(0,len(y),5):
+                  ys=y[j:j+5];g=Polar(ys,q,degree,modes)
+                  z=g.state(g.origin(t,hi),c)
+                  _,U,V,hh,_,_=z;E,F,G,D=g.E,g.F,g.G,g.D
+                  gap=1-(G*U*U-2*F*U*V+E*V*V)/D
+                  ep,fp,gp=E-U*U,F-U*V,G-V*V
+                  aa=np.sqrt(ep);bb=fp/aa;cc=np.sqrt(gp-bb*bb)
+                  rate=cc/aa*(g.ch2[0]-(E*V-F*U)/D*hh/gap)
+                  for arr,val in zip(store,(E,F,G,U,V,aa,bb,rate)):arr.append(val)
+              E,F,G,U,V,aa,bb,rate=[np.concatenate(z,axis=0) for z in store]
+              a=aa[0,0];b=bb[0,0];h=np.sqrt(G[0,0]-V[0,0]**2-b*b)
+              angle0=np.arctan2(h*np.sin(q),a*np.cos(q)+b*np.sin(q))
+              angle=angle0[None]+cumulative_simpson(rate,x=r,axis=0,initial=0.)
+              dr=np.stack((aa*np.cos(angle),aa*np.sin(angle)),axis=-1)
+              xy=cumulative_simpson(dr,x=r,axis=0,initial=0.)
+              edge=Polar(np.array([1.]),q,degree,modes)
+              height,U,V,hh,_,_=edge.state(edge.origin(t,hi),c)[:,0]
+              Zrr=hh+edge.ch1[0][0]*U+edge.ch2[0][0]*V
+              p=cap.endpoints(np.array([1.]),q)[0]
+              arr=(dot(p[1][0],p[3][0])-U*Zrr)/aa[-1]
+              e=np.stack((np.cos(angle[-1]),np.sin(angle[-1])),axis=1)
+              perp=np.stack((-e[:,1],e[:,0]),axis=1)
+              drr=arr[:,None]*e+(aa[-1]*rate[-1])[:,None]*perp
+              Yr=np.column_stack((dr[-1],U));Yrr=np.column_stack((drr,Zrr))
+              Y=np.column_stack((xy[-1],height))
+              u=cap.sol.sol(3.2)[0];T=np.tanh(3.2);ux=cap.p(T)**2-cap.p1(T)/2-u*u
+              rx=-u*cap.R;rxx=(u*u-ux)*cap.R
+              return np.stack((Y,rx*Yr,rxx*Yr+rx*rx*Yrr))
+          CAPRIM
+          cat > threshold.py <<'CARTESIAN'
+          """Physical Cartesian outer annulus with its two end positions and second jets held to true material collars."""
           import os,json
           from pathlib import Path
           import numpy as np
+          from numpy.polynomial import Polynomial
+          from numpy.polynomial.legendre import Legendre
+          from scipy.sparse import csr_matrix,kron,hstack,vstack,diags
+          from scipy.sparse.linalg import spsolve
+          from scipy.spatial.transform import Rotation
           from scipy.interpolate import BarycentricInterpolator
-          from scipy.special import expit
-          from dirichlet import CapFit,Flux,Polar,Actual,labels,fit,realize
+          from cap_rim import caprim
+          from bridge_cache import INNER,OUTER,Actual,cap,rows,dot
+          L=OUTER-INNER
           
-          def blend(u):
-              if u<=0:return 0.
-              if u>=1:return 1.
-              return float(expit(1/(1-u)-1/u))
+          def dq(x):
+              n=x.shape[0];k=np.fft.fftfreq(n,1./n)
+              return np.fft.ifft(1j*k.reshape((n,)+(1,)*(x.ndim-1))*np.fft.fft(x,axis=0),axis=0).real
+          
+          def pose(A,U,B,V):
+              a=A.mean(0);b=B.mean(0)
+              left=np.concatenate((A-a,.14*U));right=np.concatenate((B-b,.14*V))
+              q,_,p=np.linalg.svd(left.T@right);O=q@np.diag([1.,1.,np.linalg.det(q@p)])@p
+              return O,b-a@O
+          
+          def angular(q,n):
+              p=q*n/(2*np.pi);i=np.floor(p).astype(int);v=p-i
+              ids=np.stack((i-1,i,i+1,i+2),axis=1)%n
+              a=np.stack(((1-v)**3,3*v**3-6*v*v+4,-3*v**3+3*v*v+3*v+1,v**3),axis=1)/6
+              b=np.stack((-3*(1-v)**2,9*v*v-12*v,-9*v*v+6*v+3,3*v*v),axis=1)*(n/(12*np.pi))
+              shape=(len(q),n);ix=np.repeat(np.arange(len(q)),4)
+              c=np.stack((1-v,3*v-2,1-3*v,v),axis=1)*(n/(2*np.pi))**2
+              return [csr_matrix((v.ravel(),(ix,ids.ravel())),shape=shape) for v in (a,b,c)]
+          
+          def hermite(u):
+              H=[Polynomial(a) for a in ([1,0,0,-10,15,-6],[0,1,0,-6,8,-3],[0,0,.5,-1.5,1.5,-.5],
+                                          [0,0,0,10,-15,6],[0,0,0,-4,7,-3],[0,0,0,.5,-1,.5])]
+              sc=np.array([1,L,L**2,1,L,L**2])
+              return np.array([h(u) for h in H]).T*sc,np.array([h.deriv()(u) for h in H]).T*sc/L,np.array([h.deriv(2)(u) for h in H]).T*sc/L**2
+          
+          class Data:
+              def __init__(self,P,M,t,src,phase,hi,coeff):
+                  self.P,self.M,self.t=P,M,t
+                  q=self.q=src['q']
+                  a=P(INNER,q);am=M(INNER,q);ii=rows(P,M,INNER,q,t)
+                  hb,mb,nb,miss=ii[:4];b,aa,v,gamma=ii[10:]
+                  dn,dm=src['tensor'][:,phase]
+                  h=hb+(miss+2*mb*dm+dm**2-hb*dn)/(nb+dn)
+                  X,T,V,N=np.moveaxis(src['position_frame'][phase],1,0)
+                  Y,Z=a[1],a[2];H,W=a[3],a[4]
+                  vx=dot(Z,W)/v;ax=(dot(Z,H)+dot(Y,W)-aa*vx)/v
+                  bx=(dot(Y,H)-aa*ax)/b
+                  U=b[:,None]*T+aa[:,None]*V
+                  XX=(bx-aa*gamma)[:,None]*T+(ax+b*gamma)[:,None]*V+h[:,None]*N
+                  self.inner=np.stack((X,U,XX))
+                  base=(1-t)*a+t*am
+                  self.seedO,self.seedT=pose(base[0],base[1],X,U)
+                  self.reference=np.array([self.seed(x,q)[[0,1,3]] for x in (INNER,OUTER)])
+                  rr=caprim(t,hi,coeff,14,20,144,len(q))
+                  self.cap=rr- np.array([rr[0].mean(0),np.zeros(3),np.zeros(3)])[:,None]
+                  right=self.reference[1]
+                  self.rotation,self.shift=pose(self.cap[0],self.cap[1],right[0],right[1])
+              def seed(self,x,q):
+                  a=(1-self.t)*self.P(x,q)+self.t*self.M(x,q)
+                  a=a@self.seedO;a[0]+=self.seedT
+                  return a
+          
+          class Outer:
+              def __init__(self,data,nr,nq,degree,modes):
+                  self.data=data;u=np.linspace(0.,1.,nr+1);x=INNER+L*u
+                  self.take=take=np.arange(0,len(data.q),len(data.q)//nq)
+                  q=data.q[take];assert len(q)==nq
+                  self.H,self.Hx,self.Hxx=hermite(u)
+                  self.x=x;self.q=q;seed=np.array([data.seed(i,q) for i in x])
+                  self.seed_u,self.seed_v,self.seed_xx,self.seed_xq,self.seed_qq=[seed[:,i] for i in range(1,6)]
+                  ref=np.array([data.P(i,q)[1:3] for i in x])
+                  self.E=dot(ref[:,0],ref[:,0]);self.F=dot(ref[:,0],ref[:,1]);self.G=dot(ref[:,1],ref[:,1])
+                  p=Polynomial([0,1]);w=64*p**3*(1-p)**3
+                  terms=[w*Legendre.basis(i).convert(kind=Polynomial)(2*p-1) for i in range(degree)]
+                  B,Bq,Bqq=angular(q,modes)
+                  self.Cx=kron(csr_matrix(np.array([f.deriv()(u)/L for f in terms]).T),B,format='csr')
+                  self.Cq=kron(csr_matrix(np.array([f(u) for f in terms]).T),Bq,format='csr')
+                  self.Cxx=kron(csr_matrix(np.array([f.deriv(2)(u)/L**2 for f in terms]).T),B,format='csr')
+                  self.Cxq=kron(csr_matrix(np.array([f.deriv()(u)/L for f in terms]).T),Bq,format='csr')
+                  self.Cqq=kron(csr_matrix(np.array([f(u) for f in terms]).T),Bqq,format='csr')
+                  self.nc=degree*modes;self.sh=(nr+1,nq,3)
+              def evaluate(self,controls,O,s,jac=False,readback=False):
+                  data=self.data
+                  right=data.cap@O;right[0]+=s
+                  delta=np.concatenate((data.inner-data.reference[0],right-data.reference[1]))
+                  dx=np.einsum('rk,kqc->rqc',self.Hx,delta[:,self.take])
+                  dv=np.einsum('rk,kqc->rqc',self.H,np.moveaxis(dq(np.moveaxis(delta,0,1)),1,0)[:,self.take])
+                  X=self.seed_u+dx+(self.Cx@controls.reshape(3,-1).T).reshape(self.sh)
+                  Y=self.seed_v+dv+(self.Cq@controls.reshape(3,-1).T).reshape(self.sh)
+                  e=self.E.ravel();f=self.F.ravel();g=self.G.ravel();root=np.sqrt(e);v=np.sqrt(g-f*f/e)
+                  A=X.reshape(-1,3)/root[:,None]
+                  B=(Y.reshape(-1,3)-(f/e)[:,None]*X.reshape(-1,3))/v[:,None]
+                  t1=(dot(A,A)-1)/2;t2=dot(A,B);t3=(dot(B,B)-1)/2
+                  r=np.r_[t1,t2,t3]
+                  peak=abs(t1+t3)+np.hypot(t1-t3,t2)
+                  if readback:
+                      dc=controls.reshape(3,-1).T
+                      ang=np.moveaxis(delta,0,1);d1=np.moveaxis(dq(ang),1,0)[:,self.take]
+                      d2=np.moveaxis(dq(dq(ang)),1,0)[:,self.take]
+                      Dxx=self.seed_xx+np.einsum('rk,kqc->rqc',self.Hxx,delta[:,self.take])+(self.Cxx@dc).reshape(self.sh)
+                      Dxq=self.seed_xq+np.einsum('rk,kqc->rqc',self.Hx,d1)+(self.Cxq@dc).reshape(self.sh)
+                      Dqq=self.seed_qq+np.einsum('rk,kqc->rqc',self.H,d2)+(self.Cqq@dc).reshape(self.sh)
+                      CR=np.cross(Y,X);area=np.sqrt(dot(CR,CR));normal=CR/np.maximum(area[:,:,None],1.e-20)
+                      h,m,n=[dot(normal,f) for f in (Dxx,Dxq,Dqq)]
+                      ee,ff,gg=dot(X,X),dot(X,Y),dot(Y,Y);a2=np.maximum(area**2,1.e-40)
+                      mean=(gg*h+ee*n-2*ff*m)/(2*a2);K=(h*n-m*m)/a2
+                      curvature=abs(mean)+np.sqrt(np.maximum(0,mean*mean-K));pf=peak.reshape(h.shape)
+                      loc=lambda j:[float(self.x[j[0]]),float(self.q[j[1]])]
+                      return dict(gram=[float(pf.max()),float(np.sqrt(np.mean(pf**2)))],
+                                  peak_at=loc(np.unravel_index(pf.argmax(),pf.shape)),
+                                  edge_gram=[float(pf[0].max()),float(pf[-1].max())],
+                                  curvature=float(curvature.max()),curvature_at=loc(np.unravel_index(curvature.argmax(),pf.shape)),
+                                  area_ratio=float(np.min(area/np.sqrt(self.E*self.G-self.F**2))))
+                  J=None
+                  if jac:
+                      cx=self.Cx.multiply((1/root)[:,None]);cq=(self.Cq-self.Cx.multiply((f/e)[:,None])).multiply((1/v)[:,None])
+                      ja=hstack([cx.multiply(A[:,i,None]) for i in range(3)],format='csr')
+                      jb=hstack([cq.multiply(A[:,i,None])+cx.multiply(B[:,i,None]) for i in range(3)],format='csr')
+                      jc=hstack([cq.multiply(B[:,i,None]) for i in range(3)],format='csr')
+                      motion=[]
+                      for i in range(6):
+                          if i<3:
+                              jet=np.zeros_like(right);jet[0]+=np.eye(3)[i]
+                          else:jet=np.cross(np.eye(3)[i-3],data.cap@O)
+                          du=np.einsum('rk,kqc->rqc',self.Hx[:,3:],jet[:,self.take]).reshape(-1,3)
+                          dv=np.einsum('rk,kqc->rqc',self.H[:,3:],np.moveaxis(dq(np.moveaxis(jet,0,1)),1,0)[:,self.take]).reshape(-1,3)
+                          dA=du/root[:,None];dB=(dv-(f/e)[:,None]*du)/v[:,None]
+                          motion.append(np.r_[dot(A,dA),dot(B,dA)+dot(A,dB),dot(B,dB)])
+                      J=hstack((vstack((ja,jb,jc),format='csr'),csr_matrix(np.array(motion).T)),format='csr')
+                  return r,J,[float(peak.max()),float(np.sqrt(np.mean(peak**2))),float(np.min(np.linalg.norm(np.cross(A,B),axis=1)))]
           
           def run():
               part=int(os.environ['SECTION'])
-              d=float(np.load('previous-1/coupled-cap-shoulder.npz')['balanced'])
-              os.environ['BALANCED_D']=str(d);P,M=Actual(d,0),Actual(d,1)
-              src=np.load('spectral-'+str(part)+'/physical-768-1.6875.npz')
-              bank=np.load('hi/holonomy-cap.npz')
-              w=(-1.)**np.arange(len(bank['time']));w[[0,-1]]*=.5
-              high=BarycentricInterpolator(bank['time'],bank['coeff'].reshape(len(w),37,23),axis=0,wi=w)
-              deg,mo=14,20;times=(1-np.cos(np.pi*np.arange(65)/64))/2
-              np.testing.assert_allclose(times[part*16:part*16+17],src['t'],rtol=0,atol=3.e-16)
-              blank=np.zeros(len(labels(deg,mo)));control={i:blank for i in (24,40)}
-              for p in (1,2):
-                  for f in sorted(Path('solved-'+str(p)).glob('solved-cap-14-*.npz')):
-                      j=int(f.stem.split('-')[-1])+16*p;v=np.load(f)
-                      assert 26<=j<=38 and abs(float(v['t'])-times[j])<5.e-16
-                      if j in control:np.testing.assert_allclose(control[j],v['c'],rtol=5.e-8,atol=2.e-10)
-                      else:control[j]=v['c']
-              assert sorted(control)==list(range(24,41,2))
-              def seed(i,t):
-                  h=blend((t-times[i])/(times[i+2]-times[i]))
-                  return (1-h)*control[i]+h*control[i+2],h
-              corrections={};idx=[];saved=[]
-              for i in range(max(part*16,24),min(part*16+16,40),2):
-                  t=times[i+1];c,h=seed(i,t)
-                  y=(1+np.polynomial.legendre.leggauss(35)[0])/2;q=2*np.pi*np.arange(192)/192
-                  disk=Polar(y,q,deg,mo);origin=disk.origin(t,high(t));sol,_=fit(disk,origin,c.copy(),deg,mo,8)
-                  du=sol-c;assert all(a==0 for a,b in zip(du,labels(deg,mo)) if b[-1]==-1)
-                  corrections[i]=du/(4*h*(1-h));idx.append(i);saved.append(corrections[i]);del disk,origin
-              def coefficient(t):
-                  if t<=times[24] or t>=times[40]:return blank
-                  if t in times[24:41:2]:return control[int(np.flatnonzero(times==t)[0])]
-                  i=int(2*((np.searchsorted(times,t,side='right')-1)//2))
-                  c,h=seed(i,t)
-                  return c+4*h*(1-h)*corrections[i]
-              np.savez_compressed('smooth-cap-knots.npz',index=np.array(idx,dtype=int),delta=np.array(saved),
-                                  even_indices=np.array(sorted(control)),c_even=np.array([control[i] for i in sorted(control)]))
-              flux=Flux(P,49,288);out=[]
-              def audit(t,c,inner):
-                  hi=high(t);maxres=rms=0.;mins=np.full(3,np.inf);nr=45;nq=240
-                  q=2*np.pi*np.arange(nq)/nq
-                  y=np.r_[0.,(1+np.polynomial.legendre.leggauss(nr)[0])/2,1.]
-                  for j in range(0,len(y),4):
-                      chunk=Polar(y[j:j+4],q,deg,mo)
-                      r,_,st=chunk.res(chunk.state(chunk.origin(t,hi),c),False)
-                      maxres=max(maxres,float(np.max(abs(r))));rms+=float(np.sum(r*r));mins=np.minimum(mins,st)
-                  score=None
-                  if inner is not None:
-                      vv=CapFit(P,M,src,inner,hi,flux,3,deg,mo)
-                      edge,_=vv.edge(c);score=float(flux.test(edge)[0][0]);del vv
-                  direct=realize(t,hi,c,deg,mo,96,320)
-                  return [maxres,float(np.sqrt(rms/(len(y)*nq))),*mins.tolist(),score,*direct]
-              for k,t in enumerate(times[part*16:part*16+17]):
-                  c=coefficient(t);r=audit(t,c,k)
-                  print('SMOOTH_TRUE_CAP',k,float(t),r,flush=True);out.append(['true',k,float(t),r])
-                  gi=16*part+k
-                  if 24<=gi<40 and k<16:
-                      for h in (.25,.5,.75):
-                          v=(1-h)*times[gi]+h*times[gi+1];f=audit(v,coefficient(v),None)
-                          print('SMOOTH_OFF_CAP',k,float(v),f,flush=True);out.append(['off',k,float(v),f])
-                  Path('smooth-cap-report.json').write_text(json.dumps(out,allow_nan=False))
+              Pdata=np.load('previous-1/coupled-cap-shoulder.npz');d=float(Pdata['balanced']);os.environ['BALANCED_D']=str(d)
+              P,M=Actual(d,0),Actual(d,1)
+              source=np.load('spectral-'+str(part)+'/physical-768-1.6875.npz')
+              bank=np.load('hi/holonomy-cap.npz');ww=(-1.)**np.arange(len(bank['time']));ww[[0,-1]]*=.5
+              ip=BarycentricInterpolator(bank['time'],bank['coeff'].reshape(len(ww),37,23),axis=0,wi=ww)
+              records=[]
+              import glob
+              for fn in sorted(glob.glob('solved-'+str(part)+'/solved-cap-14-*.npz')):
+                  phase=int(fn.split('-')[-1].split('.')[0]);sol=np.load(fn);t=float(source['t'][phase]);assert t==float(sol['t'])
+                  data=Data(P,M,t,source,phase,ip(t),sol['c'])
+                  for n,q,degree,mode,iters in ((28,96,7,32,18),(42,192,10,48,25)):
+                      fit=Outer(data,n,q,degree,mode);fine=Outer(data,2*n,2*q,degree,mode)
+                      c=np.zeros(3*fit.nc);O=data.rotation.copy();s=data.shift.copy();lm=.0003
+                      r,J,initial=fit.evaluate(c,O,s,True)
+                      u=np.random.default_rng(4+phase).normal(size=J.shape[1]);u/=np.linalg.norm(u)
+                      def trial(u,k):
+                          return c+k*u[:-6],O@Rotation.from_rotvec(k*u[-3:]).as_matrix().T,s+k*u[-6:-3]
+                      tol=2.e-6
+                      measured=(fit.evaluate(*trial(u,tol))[0]-fit.evaluate(*trial(u,-tol))[0])/(2*tol)
+                      jac_error=float(np.max(abs(measured-J@u))/(1+np.max(abs(measured))))
+                      if jac_error>2.e-6:raise ValueError(("Cartesian whole annulus derivative",jac_error))
+                      for _ in range(iters):
+                          r,J,cur=fit.evaluate(c,O,s,True);scale=np.sqrt(np.mean(r**4)+1.e-30)
+                          weight=1+.04*r*r/scale;A=J.T@J.multiply(weight[:,None]);diag=np.maximum(A.diagonal(),1.e-7)
+                          step=spsolve((A+lm*diags(diag)).tocsc(),-J.T@(weight*r));gain=0.
+                          def obj(r):return np.mean(r*r)+.04*np.sqrt(np.mean(r**4))
+                          old=obj(r)
+                          for k in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125):
+                              candidate=trial(step,k);rr,_,check=fit.evaluate(*candidate)
+                              if np.isfinite(rr).all() and obj(rr)<old:
+                                  c,O,s=candidate;gain=k;break
+                          lm=max(1.e-9,.55*lm) if gain>=.25 else min(100.,3*lm)
+                      out=fine.evaluate(c,O,s,readback=True)
+                      print("TRUE_CARTESIAN_ANNULUS",part,phase,t,n,q,initial,fit.evaluate(c,O,s)[2],out,jac_error,flush=True)
+                      records.append([phase,t,n,q,initial,out,jac_error])
+                      np.savez_compressed('outer-cartesian-'+str(n)+'-'+str(phase)+'.npz',c=c,O=O,s=s,t=t)
+                      Path('outer-cartesian.json').write_text(json.dumps(records,allow_nan=False))
           if __name__=='__main__':run()
-          MOVIE
+          CARTESIAN
+          mv threshold.py cartesian.py
+          cat > threshold.py <<'REACH'
+          """Fit the true Cartesian annulus with the exact generalized eigenvalue curvature inequalities."""
+          import os,json,glob
+          from pathlib import Path
+          import numpy as np
+          from scipy.interpolate import BarycentricInterpolator
+          from scipy.sparse import hstack,vstack,csr_matrix,diags
+          from scipy.sparse.linalg import spsolve
+          from scipy.spatial.transform import Rotation
+          import cartesian as cart
+          from cartesian import Data,Actual,dot,dq
+          
+          class Reach(cart.Outer):
+              def curvature(self,c,O,s,der=False):
+                  data=self.data;right=data.cap@O;right[0]+=s
+                  delta=np.concatenate((data.inner-data.reference[0],right-data.reference[1]))
+                  ang=np.moveaxis(delta,0,1)
+                  dz=(delta[:,self.take],np.moveaxis(dq(ang),1,0)[:,self.take],
+                      np.moveaxis(dq(dq(ang)),1,0)[:,self.take])
+                  pull=lambda H,v:np.einsum('rk,kqc->rqc',H,v).reshape(-1,3)
+                  B=(self.Cx,self.Cq,self.Cxx,self.Cxq,self.Cqq)
+                  H=(self.Hx,self.H,self.Hxx,self.Hx,self.H)
+                  order=(0,1,0,1,2)
+                  seeds=(self.seed_u,self.seed_v,self.seed_xx,self.seed_xq,self.seed_qq)
+                  chat=c.reshape(3,-1).T
+                  X,Y,Hxx,Hxq,Hqq=[a.reshape(-1,3)+pull(h,dz[i])+b@chat for a,h,i,b in zip(seeds,H,order,B)]
+                  CR=np.cross(Y,X);area=np.sqrt(dot(CR,CR));N=CR/np.maximum(area[:,None],1.e-20)
+                  gxx=dot(X,X);gxq=dot(X,Y);gqq=dot(Y,Y);ff=gxq/gxx
+                  a=np.sqrt(gxx);b=np.sqrt(np.maximum(gqq-gxq*ff,1.e-20))
+                  xx,xq,qq=[dot(N,F) for F in (Hxx,Hxq,Hqq)]
+                  n1=xx/gxx;n2=(xq-ff*xx)/(a*b);n3=(qq-2*ff*xq+ff*ff*xx)/(b*b)
+                  theta=.5*np.arctan2(2*n2,n1-n3);co=np.cos(theta);si=np.sin(theta)
+                  eigen=np.hypot((n1-n3)/2,n2);avg=(n1+n3)/2
+                  vals=(avg+eigen,eigen-avg);polar=((co,si),(-si,co));motion=[]
+                  if der:
+                      for j in range(6):
+                          if j<3:
+                              jet=np.zeros_like(right);jet[0]+=np.eye(3)[j]
+                          else:jet=np.cross(np.eye(3)[j-3],data.cap@O)
+                          M=np.moveaxis(jet,0,1)
+                          jets=jet[:,self.take],np.moveaxis(dq(M),1,0)[:,self.take],np.moveaxis(dq(dq(M)),1,0)[:,self.take]
+                          motion.append([pull(h[:,3:],jets[k]) for h,k in zip(H,order)])
+                  walls=[];jacs=[]
+                  for sign,mu,(v1,v2) in zip((1.,-1.),vals,polar):
+                      g=(mu-3.0)/3.;walls.append(np.maximum(0.,g))
+                      if not der:continue
+                      # Generalized Rayleigh derivative at the current unit principal direction.
+                      u=v1/a-v2*ff/b;v=v2/b;lm=sign*mu
+                      tangent=u[:,None]*X+v[:,None]*Y
+                      acc=(u*u)[:,None]*Hxx+(2*u*v)[:,None]*Hxq+(v*v)[:,None]*Hqq
+                      ht=acc-lm[:,None]*N
+                      linear=[np.cross(ht,Y)/area[:,None]-2*(lm*u)[:,None]*tangent,
+                              np.cross(X,ht)/area[:,None]-2*(lm*v)[:,None]*tangent,
+                              (u*u)[:,None]*N,(2*u*v)[:,None]*N,(v*v)[:,None]*N]
+                      cols=[]
+                      for d in range(3):
+                          cols.append(sum(basis.multiply(lin[:,d,None]) for basis,lin in zip(B,linear)))
+                      free=np.stack([sum(dot(lin,vel) for lin,vel in zip(linear,dj)) for dj in motion],axis=1)
+                      J=hstack([*cols,csr_matrix(free)],format='csr').multiply((sign*(g>0)/3.)[:,None])
+                      jacs.append(J)
+                  return np.concatenate(walls),vstack(jacs,format='csr') if der else None,float(max(vals[0].max(),vals[1].max()))
+              def system(self,c,O,s,strength,der=False):
+                  g,A,stat=self.evaluate(c,O,s,der)
+                  v,B,k=self.curvature(c,O,s,der)
+                  return np.r_[g,strength*v],vstack((A,strength*B),format='csr') if der else None,(stat,k)
+          
+          def run():
+              part=int(os.environ['SECTION']);d=float(np.load('previous-1/coupled-cap-shoulder.npz')['balanced'])
+              os.environ['BALANCED_D']=str(d);P,M=Actual(d,0),Actual(d,1)
+              source=np.load('spectral-'+str(part)+'/physical-768-1.6875.npz')
+              bank=np.load('hi/holonomy-cap.npz');ww=(-1.)**np.arange(len(bank['time']));ww[[0,-1]]*=.5
+              ip=BarycentricInterpolator(bank['time'],bank['coeff'].reshape(len(ww),37,23),axis=0,wi=ww)
+              records=[]
+              for fn in sorted(glob.glob('solved-'+str(part)+'/solved-cap-14-*.npz')):
+                  phase=int(fn.split('-')[-1].split('.')[0]);sol=np.load(fn);t=float(source['t'][phase]);assert t==float(sol['t'])
+                  data=Data(P,M,t,source,phase,ip(t),sol['c'])
+                  for n,q,degree,mode in ((28,96,7,32),(42,192,10,48)):
+                      model=Reach(data,n,q,degree,mode);fine=cart.Outer(data,2*n,2*q,degree,mode)
+                      old=np.load('cart-'+str(part)+'/outer-cartesian-'+str(n)+'-'+str(phase)+'.npz')
+                      warm=(old['c'],old['O'],old['s'])
+                      plain=(np.zeros(3*model.nc),data.rotation.copy(),data.shift.copy())
+                      def loss(r):return np.mean(r*r)+.06*np.sqrt(np.mean(r**4))
+                      c,O,s=min((warm,plain),key=lambda z:loss(model.system(*z,.22)[0]))
+                      lm=.001;history=[]
+                      def move(u,k):
+                          return c+k*u[:-6],O@Rotation.from_rotvec(k*u[-3:]).as_matrix().T,s+k*u[-6:-3]
+                      # Check the actual curvature derivative independently, including the nonlinear normal and metric.
+                      u=np.random.default_rng(33+phase).normal(size=len(c)+6);u/=np.linalg.norm(u)
+                      rr,A,kk=model.curvature(c,O,s,True);ds=2.e-8
+                      num=(model.curvature(*move(u,ds))[0]-model.curvature(*move(u,-ds))[0])/(2*ds)
+                      err=float(np.max(abs(num-A@u))/(1+np.max(abs(num))))
+                      if err>2.e-4:raise ValueError(('principal curvature derivative',err))
+                      for strength,iters in ((.12,12),(.35,16),(1.,17),(3.,18)):
+                          for _ in range(iters):
+                              r,J,stat=model.system(c,O,s,strength,True);scale=np.sqrt(np.mean(r**4)+1.e-30)
+                              w=1+.06*r*r/scale;A=J.T@J.multiply(w[:,None]);diag=np.maximum(A.diagonal(),1.e-8)
+                              step=spsolve((A+lm*diags(diag)).tocsc(),-J.T@(w*r));oldval=loss(r);gain=0.
+                              for k in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125):
+                                  trial=move(step,k);r2=model.system(*trial,strength)[0]
+                                  if np.isfinite(r2).all() and loss(r2)<oldval:
+                                      c,O,s=trial;gain=k;break
+                              lm=max(1.e-9,.5*lm) if gain>=.25 else min(20.,2.5*lm)
+                          out=fine.evaluate(c,O,s,readback=True)
+                          history.append([strength,out])
+                          print('REACH_AND_METRIC',part,phase,t,n,strength,out,err,flush=True)
+                          np.savez_compressed('reach-cart-'+str(n)+'-'+str(phase)+'-'+str(strength)+'.npz',c=c,O=O,s=s,t=t)
+                      records.append([phase,t,n,err,history])
+                      Path('reach-cart.json').write_text(json.dumps(records,allow_nan=False))
+          if __name__=='__main__':run()
+          REACH
           python -m py_compile *.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
       - name: Restore the original high elliptic-cap starting height
@@ -714,8 +964,10 @@ jobs:
           items.append([*spectrum,'spectral-'+str(part),'physical-768-1.6875'])
           changed=[[16569453357,22194,"d73f6288fa2f0ca7a9acaab1d2121a2cddc51eece7327c5f3b0806bb6f61857f"],[16568459585,48988,"3ab3d48eaf91fc3c09931956c96b4b9fcddb088085a1280380bcb683faddac1c"],[16568354645,45771,"015dc693b18dc7e4bea84b053e5275c6590dcc4663f5917ef73b925507488120"],[16568294888,22393,"f82c3631b898c734b7c233088f266e8bde409f04aaab4ff18af001d91846a0de"]][part]
           items.append([*changed,'changed-'+str(part),'changed-cap-8-0'])
-          sol={"1":[16570653667,64812,"ed9bbe144cdfcce0827a7196ea5620072a3125e8af59c9325b38a7901fb0d8a5"],"2":[16570247853,58419,"b8484349fe90aa334bcab5dd340b94398b99149998fdc570379f9ab868270f5e"]}
-          for k in (1,2):items.append([*sol[str(k)],'solved-'+str(k),'solved-cap-14-'+str(16 if k==1 else 0)])
+          sol={"1":[16570653667,64812,"ed9bbe144cdfcce0827a7196ea5620072a3125e8af59c9325b38a7901fb0d8a5"],"2":[16570247853,58419,"b8484349fe90aa334bcab5dd340b94398b99149998fdc570379f9ab868270f5e"]}[str(part)]
+          items.append([*sol,'solved-'+str(part),'solved-cap-14-'+str(16 if part==1 else 0)])
+          direct={"1":[16571927175,62708,"08aedc9e3903dae81dfd7b7e6bbe30e58f6cd13766e5df36b3c267eec4db70e6"],"2":[16570239452,59458,"2c43c2c78ec0bccbfc0cd9e9977ff7944440e3de050761d99d3c2499fbfe02c8"]}[str(part)]
+          items.append([*direct,'cart-'+str(part),'outer-cartesian-42-'+str(16 if part==1 else 0)])
           for item,size,sha,d,pre in items:
               url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
               z=pathlib.Path(str(item)+".zip")
@@ -758,7 +1010,7 @@ jobs:
                   assert pre+".npz" in f.namelist() and all("/" not in p for p in f.namelist())
                   for p in f.namelist():(out/p).write_bytes(f.read(p))
           PY
-      - name: Read the time-continuous physical cap and recheck the independent incoming front
+      - name: Fit the two principal curvature walls and the complete first fundamental form
         run: |
           python - <<'PY'
           import subprocess
@@ -771,9 +1023,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: balanced-smooth-physical-cap-${{ matrix.part }}
+          name: balanced-curvature-cartesian-${{ matrix.part }}
           path: |
-            smooth-cap-report.json
-            smooth-cap-knots.npz
+            reach-cart.json
+            reach-cart-*.npz
           retention-days: 30
 
