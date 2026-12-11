@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1846（One fixed lattice map for the full neighbor trace and its exact overlap at every index）**。权三原系数的完整邻格迹由固定格上每格一个余向量给出，重叠项在非奇异指标全消，在辅助素数倍指标留下精确低层项。[完整证明](results/R1846-one-fixed-lattice-map-for-the-full-neighbor-trace-and-its-exact-overlap-at-every-index.md)。
+
 - **R1845（Circle sums separate the true logarithms after summing every prime vector of a fixed lattice）**。非分裂有限二次曲面上的截面求和能分离各圆。固定格的所有素数向量、取向及邻点合计后，仍有至少常数倍辅助素数个非零方向。[完整证明](results/R1845-circle-sums-separate-the-true-logarithms-after-summing-every-prime-vector-of-a-fixed-lattice.md)。
 
 - **R1844（All supersingular markings and their Hecke graph as prime shells of one fixed quaternary genus）**。固定四元格族上表示研究素数的全部向量准确参数化所有标记超奇异点，给反构、十六种取向端点和全部好素数邻格。[完整证明](results/R1844-all-supersingular-markings-and-their-hecke-graph-as-prime-shells-of-one-fixed-quaternary-genus.md)。
