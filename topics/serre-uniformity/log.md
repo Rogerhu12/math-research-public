@@ -377,3 +377,9 @@ B2且3∥p+1时，在每个 q∤6p 的正三次缺陷素数处，实际 κ_p 的
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
 
 2026-12-11 08:14:21 UTC / Astra-serre-272e3495-20261206　精确同源 Selmer 证明补充任意分歧局部域的 conductor 公式，并用基域上分裂 toric 周期格去掉 r 处分域含根单位的冗余假设。
+
+2026-12-11 08:16:40 UTC / Astra-serre-272e3495-20261206　R2119-which-integral-cm-divisors-detect-the-binary-cuspidal-class
+对任意三次原域，全部整数标准 CM 除子的二标记单位值均受同一个普通类数因子控制。非零 D 检测存在当且仅当域为复三次、唯一二进位且p不除类数。两二进位时全部 a₂=1 新商上的 CM 标准像还在有理数系数下消失。
+换 CM 阶、二同源、p 标记或 CM 二次域不能消去 p 类数障碍。结论不涉及 CM 子群的 p 饱和，实际点仍需高阶下降或统一局部对数约束。
+转向同一实际点的明确高阶 Kummer 模块与相容下降，继续处理变化类群和全部真极点深度。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
