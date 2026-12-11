@@ -1,0 +1,198 @@
+name: Fit the complete two-ended elliptical cylinder shoulder on its true material clock
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-long-ellipse-complete-shoulder.yml]
+permissions:
+  contents: read
+jobs:
+  whole:
+    name: Fit the complete two-ended elliptical cylinder shoulder on its true material clock ${{ matrix.word }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        word: ["mirror","free"]
+    env:
+      LAT_WORD: broad
+      TRANSPORT_WORD: balanced
+      OFFSET_WORD: metric
+      ELLIPSE_WORD: ${{ matrix.word }}
+      STATIC_WORD: metric
+      OPEN_WORD: broad
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      JAX_ENABLE_X64: "true"
+      XLA_FLAGS: "--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=fc377a3f3feafafbe79b974fed557bb330f2e546
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run the complete new parameter word
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cat > ellipse_shoulder.py <<'ELLIPSE_GENUINE'
+          """A complete elliptical-cylinder shoulder in plane-support and free height coordinates."""
+          from pathlib import Path
+          import json, os
+          import numpy as np
+          from numpy.polynomial.legendre import leggauss
+          from scipy.interpolate import BSpline,CubicSpline,PchipInterpolator
+          from scipy.optimize import minimize
+          import jax
+          jax.config.update('jax_enable_x64', True)
+          import jax.numpy as j
+          
+          TAU=2*np.pi
+          aa,bb,cap,hardheight=2.5,1.35,.24,.12
+          straight,turn,edge,flat=.9,1.03,.05,.28
+          end=straight+turn+flat
+          curvlim=1/.555
+          word=os.environ['ELLIPSE_WORD']
+          
+          def step(x):
+              X=np.clip(x,0,1)
+              return X**3*(10+X*(-15+6*X)),30*X**2*(1-X)**2,60*X*(1-X)*(1-2*X)
+          def primitive(x):
+              u=np.clip(x/edge,0,1)
+              return edge*u**4*(2.5-3*u+u*u)+np.maximum(0,x-edge)
+          def bangle(x):
+              k=np.pi/(2*(turn-edge))
+              return k*(primitive(x)-primitive(x-turn+edge)),k*(step(x/edge)[0]-step((x-turn+edge)/edge)[0])
+          def displacement(x):
+              nodes,w=leggauss(18);off=np.zeros_like(x);high=off.copy()
+              for l,r in ((0,edge),(edge,turn-edge),(turn-edge,turn)):
+                  d=np.clip(x-l,0,r-l)/2;a=bangle(l+d[:,None]*(nodes+1))[0]
+                  off+=d*(np.sin(a)@w);high+=d*(np.cos(a)@w)
+              return off+np.maximum(0,x-turn),high+np.minimum(x,0)
+          def ellipse(th):
+              A=(aa**2+bb**2)/2;B=(aa**2-bb**2)/2
+              h=np.sqrt(A+B*np.cos(2*th));l=-B*np.sin(2*th)/h
+              ll=(-2*B*np.cos(2*th)-l*l)/h
+              lll=(4*B*np.sin(2*th)-3*l*ll)/h
+              return [h,l,ll,lll]
+          def base(s,n):
+              a=.015;b=end-.015
+              knots=np.r_[[a]*6,np.linspace(a,b,n-4)[1:-1],[b]*6]
+              nc=len(knots)-6;B=BSpline(knots,np.eye(nc)[:,3:-3],5,axis=0,extrapolate=False)
+              return np.stack([B(np.clip(s,a,b),k)*((s>a)&(s<b))[:,None] for k in range(3)])
+          def angles(q,m,free):
+              k=np.arange(1,m+1)*2
+              return np.stack([np.concatenate([np.ones((len(q),1))*(l==0),
+                            k**l*np.cos(q[:,None]*k+l*np.pi/2)]+([k**l*np.sin(q[:,None]*k+l*np.pi/2)] if free else []),axis=1) for l in range(4)])
+          
+          class Shape:
+              def __init__(self,nq,ns,n,m,free):
+                  self.q=np.arange(nq)*TAU/nq
+                  self.s=np.unique(np.r_[np.linspace(0,end,ns),.006,.016,straight+np.array([-.001,0,.01,.04,.051,turn-edge,turn-.01,turn,turn+.009]),
+                                 end-.016,end-.006])
+                  s=self.s;q=self.q;x=s-straight
+                  theta,k=bangle(x);off,up=displacement(x);total=displacement(np.array([turn]))[0][0]
+                  z=hardheight+up
+                  f,df,ddf=step((x-turn)/(.84*flat));df/=.84*flat;ddf/=(.84*flat)**2
+                  hs=ellipse(q);anchor=cap+total+flat
+                  h0=np.asarray([[(1-f)[:,None]*v[None,:] for v in hs],
+                                 [-df[:,None]*v[None,:] for v in hs],[-ddf[:,None]*v[None,:] for v in hs]])
+                  h0[0,0]+=(-off+anchor*f)[:,None]
+                  h0[1,0]+=(-np.sin(theta)+anchor*df)[:,None]
+                  h0[2,0]+=(-k*np.cos(theta)+anchor*ddf)[:,None]
+                  z0=np.zeros_like(h0);z0[0,0]=z[:,None];z0[1,0]=np.cos(theta)[:,None];z0[2,0]=(-k*np.sin(theta))[:,None]
+                  self.h0=j.asarray(h0);self.z0=j.asarray(z0)
+                  self.S=j.asarray(base(s,n));self.A=j.asarray(angles(q,m,free))
+                  self.sh=(self.S.shape[-1],self.A.shape[-1],2)
+                  self.nodes=j.asarray(np.stack((np.cos(q),np.sin(q),0*q),-1));self.tan=j.asarray(np.stack((-np.sin(q),np.cos(q),0*q),-1))
+                  self.up=j.array([0.,0.,1.]);self.ds=j.asarray(np.diff(s));self.get=jax.jit(self.calc)
+                  self.grad=jax.jit(jax.value_and_grad(self.loss))
+              def calc(self,p):
+                  T=j.einsum('asr,bqm,rmd->absqd',self.S,self.A,p.reshape(self.sh));h=self.h0+T[...,0];z=self.z0+T[...,1]
+                  emb=lambda a,b,c:a[...,None]*self.nodes+b[...,None]*self.tan+c[...,None]*self.up
+                  D=h[0,0]+h[0,2];P=emb(h[0,0],h[0,1],z[0,0]);U=emb(h[1,0],h[1,1],z[1,0]);V=emb(0*D,D,z[0,1])
+                  Us=emb(h[2,0],h[2,1],z[2,0]);Uq=emb(0*D,h[1,0]+h[1,2],z[1,1]);Vq=emb(-D,h[0,1]+h[0,3],z[0,2])
+                  dot=lambda x,y:j.sum(x*y,axis=-1);n=j.cross(V,U);area=j.sqrt(j.maximum(dot(n,n),1.e-15));N=n/area[...,None]
+                  E=dot(U,U);f=dot(U,V);G=dot(V,V);v=j.sqrt(j.maximum(G,1e-15));r=j.mean(v,axis=1,keepdims=True)
+                  vs=dot(V,Uq)/v;ds=vs/r-v*j.mean(vs,axis=1,keepdims=True)/r**2
+                  delta=(ds+j.roll(ds,-1,axis=1))*(np.pi/len(self.q));Q_s=j.concatenate([0*ds[:,:1],j.cumsum(delta[:,:-1],axis=1)],axis=1)
+                  t=f/v;mu=t-r*Q_s;wt=v/r;M=j.mean(wt*mu,axis=1,keepdims=True)
+                  A=(area/v)**2;B=j.mean(wt*(A+(mu-M)**2),axis=1,keepdims=True)
+                  a=dot(Us,N);b=dot(Uq,N);c=dot(Vq,N);mean=(a*G+c*E-2*b*f)/(2*area**2);K=(a*c-b*b)/area**2
+                  curv=j.abs(mean)+j.sqrt(j.maximum(mean**2-K,1e-17));er=(A+(mu-M)**2)/B-1;mix=(mu-M)/j.sqrt(B)
+                  rate=j.sqrt(B[:,0]);segments=.5*self.ds*(rate[:-1]+rate[1:])
+                  tocap=cap+j.concatenate([j.cumsum(segments[::-1])[::-1],j.zeros(1)])
+                  chord=j.sqrt(h[0,0]**2+h[0,1]**2)-tocap[:,None]
+                  return P,N,v,r,M,B,er,mix,curv,dot(P,N),D,chord,area,z[0,0]
+              def loss(self,p,weights):
+                  P,N,v,r,M,B,e,m,curv,sup,D,chord,area,z=self.calc(p)
+                  soft=lambda x:j.sqrt(1+x*x)-1
+                  agg=lambda a:j.mean(soft(a))+.15*j.max(soft(a))
+                  ge=agg(j.maximum(curv-curvlim,0))+2*agg(2*j.maximum(.56-sup,0))+agg(3*j.maximum(j.linalg.norm(P,axis=-1)-2.76,0))
+                  guards=agg(8*j.maximum(.016-D,0))+agg(5*j.maximum(.012-area,0))+agg(2*j.maximum(.10-z,0))+agg(3*j.maximum(chord,0))
+                  return agg(2*e)+agg(2*m)+weights*ge+guards+1e-5*j.sum(p*p)
+              def report(self,p):
+                  P,N,v,r,M,B,e,m,k,sup,D,gap,area,z=map(np.asarray,self.get(j.asarray(p)))
+                  n=len(self.q);q=self.q;W=(v+np.roll(v,-1,axis=1))*(np.pi/n)/r
+                  Q=np.concatenate([0*W[:,:1],np.cumsum(W[:,:-1],axis=1)],axis=1)
+                  samples=[]
+                  for i in range(len(self.s)):
+                      inv=PchipInterpolator(np.r_[Q[i],TAU],np.r_[q,TAU])
+                      xx=CubicSpline(np.r_[q,TAU],np.r_[P[i],P[i,:1]],axis=0,bc_type='periodic')
+                      samples.append(xx(inv(q)))
+                  X=np.asarray(samples);Xs=CubicSpline(self.s,X,axis=0)(self.s,1)
+                  Xq=np.array([CubicSpline(np.r_[q,TAU],np.r_[row,row[:1]],axis=0,bc_type='periodic')(q,1) for row in X])
+                  U=(Xs-Xq*(M/r)[...,None])/np.sqrt(B)[...,None];V=Xq/r[...,None]
+                  independent=[float(np.max(abs(z[2:-2]))) for z in (np.sum(U*U,-1)-1,np.sum(U*V,-1),np.sum(V*V,-1)-1)]
+                  kmax=np.unravel_index(np.argmax(k),k.shape);col=~np.isfinite(P)
+                  if np.any(col) or not np.isfinite(k.max()):raise ValueError('nonfinite actual geometry')
+                  return dict(analytic_clock=[float(np.max(abs(e))),float(np.max(abs(m)))],position_clock_three_gram=independent,
+                      maxcurv=float(k.max()),curv_at=[float(self.s[kmax[0]]),float(self.q[kmax[1]])],
+                      min_support=float(sup.min()),largest_radius=float(np.linalg.norm(P,axis=-1).max()),
+                      min_projected_radius_curvature=float(D.min()),min_jacobian=float(area.min()),min_height=float(z.min()),
+                      worst_meridian_diameter_excess=float(gap.max()),remaining_meridian_to_pole=float(cap+np.sum(.5*np.diff(self.s)*(np.sqrt(B[1:,0])+np.sqrt(B[:-1,0])))))
+          def main():
+              if word=='mirror':n,m,ns,nq,budgets,weights=18,5,55,64,(75,75),(.05,.28)
+              else:n,m,ns,nq,budgets,weights=20,5,64,76,(85,85),(.10,.24)
+              coarse=Shape(nq,ns,n,m,word!='mirror');fine=Shape(2*nq,2*ns-1,n,m,word!='mirror')
+              p=np.zeros(np.prod(coarse.sh));data=dict(word=word,initial=fine.report(p),stages=[])
+              print('TRUE_ELLIPSE_INITIAL',json.dumps(data['initial']),flush=True)
+              for count,weight in zip(budgets,weights):
+                  def fun(p):
+                      l,d=coarse.grad(j.asarray(p),weight);return float(l),np.asarray(d)
+                  g=minimize(fun,p,jac=True,method='L-BFGS-B',bounds=[(-.85,.85)]*len(p),options=dict(maxiter=count,maxls=30,maxcor=16,ftol=1e-14))
+                  p=g.x;d=dict(iterations=int(g.nit),status=str(g.message),loss=float(g.fun),coarse=coarse.report(p),fine=fine.report(p))
+                  data['stages'].append(d);print('TRUE_ELLIPSE_STAGE',json.dumps(d,allow_nan=False),flush=True)
+                  Path('ellipse-shoulder.json').write_text(json.dumps(data,allow_nan=False)+'\n')
+                  np.savez_compressed('ellipse-shoulder.npz',coeff=p)
+          if __name__=='__main__':main()
+          ELLIPSE_GENUINE
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 'jax[cpu]==0.4.38'
+          python -u ellipse_shoulder.py
+          wc -c ellipse-shoulder.json ellipse-shoulder.npz
+          sha256sum ellipse-shoulder.json ellipse-shoulder.npz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-ellipse-shoulder-${{ matrix.word }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/ellipse-shoulder.json
+            ${{ runner.temp }}/ellipse-shoulder.npz
+            ${{ runner.temp }}/ellipse_shoulder.py
+          retention-days: 90
