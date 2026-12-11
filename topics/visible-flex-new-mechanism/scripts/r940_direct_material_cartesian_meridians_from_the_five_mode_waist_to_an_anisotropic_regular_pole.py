@@ -568,7 +568,7 @@ def audit(cfg,A,test):
         tracks=[]
         for it in range(test["steps"]):
             p,G=eval_at(z,True)
-            A=large(p);peak=A.max()
+            prices=large(p);peak=prices.max()
             if it==0:
                 initial=peak
                 direction=np.random.default_rng(35).normal(size=len(z))
@@ -582,7 +582,7 @@ def audit(cfg,A,test):
             power=test["powers"][min(it,len(test["powers"])-1)]
             G=G[:,:,:,sel]
             W=weights[:,None]**.3*(1.-y[:,None])**.2
-            W=W*(.05+(A[:,sel]/peak)**2)**(.25*(power-2))
+            W=W*(.05+(prices[:,sel]/peak)**2)**(.25*(power-2))
             cost=np.sum((W*p[:,:,sel])**2)
             H=np.zeros((nfree,nfree));b=np.zeros(nfree)
             for i in range(panels):
@@ -655,6 +655,7 @@ def audit(cfg,A,test):
         E,dE=smooth(E,dE,qr,g)
         z,d=optimize(setup(g,E,dE,qr,Gb),np.zeros(nfree),t)
         sol.append(z)
+        np.savez_compressed(Path(sys.argv[2])/"mass-live.npz",coeff=np.stack(sol),times=test["times"][:len(sol)])
         info.append(d)
         result=d.copy();del result["history"]
         log("STEADY",**result)
