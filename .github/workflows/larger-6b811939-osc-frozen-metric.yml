@@ -1,4 +1,4 @@
-name: Mixed-sign whole-hemisphere shape solve and frozen physical differential audit
+name: Whole-sphere mean curvature response and a directed focal bound
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,15 +11,15 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        word: [0, 1, 2, 3, 4, 5, 6, 7]
+        word: [0, 1, 2, 3, 4]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       WORD: ${{ matrix.word }}
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 6cd475e12bc23951172cd9d32ab785ff6544677f
-      LAST_READ: a9f75f63bfb2a85ad5fc95ab81c1dd9f318dba58
+      NEW_SOURCE: 60db52b693bb8f29db11461164d7dc706bcb8c5f
+      LAST_READ: 5b1a480fac6b14fdccc6c55246cf12be97cf35a6
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -53,7 +53,7 @@ jobs:
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path in ("mixed_cap.py","frozen_derivative.py")
+              assert path in ("trace_global.py","point_focal.py")
               pathlib.Path(path).write_text(code)
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
@@ -81,31 +81,30 @@ jobs:
           git -C source fetch --quiet --depth=1 --filter=blob:none origin 069dad6f71022e154bc474848ec05d7ccb2aa761
           git -C source show 069dad6f71022e154bc474848ec05d7ccb2aa761:topics/visible-flex-larger-amplitude/scripts/r1680/coupled_physical.py > two_modes.py
           test "$(git hash-object two_modes.py)" = "$ORIGINAL_SPHERE_SOURCE"
-          python -m py_compile mixed_cap.py frozen_derivative.py two_modes.py
-          pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3
-      - name: Solve one mixed-sign physical hemisphere or audit one frozen original
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 496aaaf50df28caa340c9871367bc73118581327
+          git -C source show 496aaaf50df28caa340c9871367bc73118581327:topics/visible-flex-larger-amplitude/scripts/r1720/mixed-polar-and-frozen-derivative-source.json > mixed-source.json
+          test "$(git hash-object mixed-source.json)" = "6cd475e12bc23951172cd9d32ab785ff6544677f"
+          python - <<'PY'
+          import json,pathlib
+          pathlib.Path("mixed_cap.py").write_text(json.loads(pathlib.Path("mixed-source.json").read_text())["mixed_cap.py"])
+          PY
+          python -m py_compile mixed_cap.py two_modes.py trace_global.py point_focal.py
+          pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+      - name: Solve the physical closed-sphere trace response or certify the frozen focal point
         shell: bash
         run: |
           set -euo pipefail
           if [ "$WORD" -lt 4 ]; then
-            python mixed_cap.py
+            python trace_global.py
           else
-            case "$WORD" in
-              4) id=16476014184; digest=dd0e9ab57fbade801b83ccd4de095c2bcf4a53c8b6e301124092151a33514ca1;;
-              5) id=16477536214; digest=46b0abade152d8c9d142612783a5ba5b90fd6cb9a2471e462c408cef62039cd9;;
-              6) id=16476879213; digest=7c4ea44094c3e21cd89327c8a29045f413b0be5542b6a7395bcb1e5fd7d94f50;;
-              7) id=16478011135; digest=3f677a2b85ee3f1c40e0626cba4d186a0f9a361bb2837bacbe105d72fa5b1ad3;;
-            esac
-            gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > original.zip
-            echo "$digest  original.zip" | sha256sum -c -
-            python frozen_derivative.py
+            python point_focal.py
           fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: mixed-angular-waist-to-pole-${{ matrix.word }}
+          name: elliptic-trace-and-focal-${{ matrix.word }}
           path: |
-            mixed-cap-return.json
-            mixed-cap-physical-frames.npz
-            frozen-derivative.json
+            trace-global-result.json
+            trace-physical-frames.npz
+            point-focal-certificate.json
           retention-days: 30
