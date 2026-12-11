@@ -1,0 +1,27 @@
+# Two distinct Cartesian continuations with complete registered spectra
+
+**Numerical evidence.** Both runs use actual Cartesian cap positions. They have different material fields and different targets.
+
+## Full common tensor and compatible polar Hessian
+
+The [script](https://github.com/Rogerhu12/math-research-public/blob/913016dfff21d954c5d9654557a981702ac1c06a/topics/visible-flex-new-mechanism/scripts/r940_release_the_impossible_common_pole_jet_and_solve_an_exactly_compatible_cubic_physical_family.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/913016dfff21d954c5d9654557a981702ac1c06a/topics/visible-flex-new-mechanism/computations/20261211-adjusted-common-pole-curvature-with-an-exact-physical-determinant.json) in run 48744797836 returned 40 accepted steps. Archive 16503394367 has SHA-256 a7817b5c7cae935fb5c6b30f1d130eddecd365d4d5940701f06dcc50ac2c35b5.
+
+| Output | Independent clocks | Max spectral error | Max focal ratio | Initial radius | SHA-256 |
+| --- | --- | --- | --- | --- | --- |
+| compatible-pole-0.npz | 17 | 0.028063232 | 1.067999202 | 1.490284293 | 1363bd8ba60acf4264cb7827cd13a4a281cb72e6adbfaf0106bef6c822ad039a |
+| compatible-pole-1.npz | 17 | 0.028732760 | 1.040805138 | 1.490849546 | 0de7255683ae7019766e5246948f0bb60503388777f672ef4d627864ff91111d |
+
+
+The [preceding corrected physical run](./R940-the-first-physical-pole-family-and-the-corrected-mixed-coefficient.md) had an independent peak near .041675. Its four-mode comparison was embedded exactly in the nine-mode comparison. Physical mixed coefficients still carry the full factor of two. The signed Hessian transformation fixes the prescribed Gaussian curvature $-.2$ at the pole. Despite lower sampled strain, both stages miss the focal target. The second stage has the smaller focal excess. Its tensor was allowed to vary during search.
+
+## Direct angle on the implicit Cartesian area branch
+
+The [script](https://github.com/Rogerhu12/math-research-public/blob/ad20dcb4c95d4cb29faf9f573f7b6a2a207d2fa2/topics/visible-flex-new-mechanism/scripts/r940_free_the_true_cartesian_material_angle_in_its_own_arclength_frame_and_price_all_relative_gram_components.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/ad20dcb4c95d4cb29faf9f573f7b6a2a207d2fa2/topics/visible-flex-new-mechanism/computations/20261211-direct-registered-material-angle-of-the-actual-cartesian-cap.json) in run 48749817160 returned 34 accepted steps. Archive 16506086048 has SHA-256 437cf658e437a3dec42af889746337c7683d228f88a29da34a9ad2af707cfc6d.
+
+| Output | Independent clocks | Max spectral error | Max focal ratio | Initial radius | SHA-256 |
+| --- | --- | --- | --- | --- | --- |
+| cart-angle-0.npz | 9 | 1.806595415 | 1.450229328 | 1.495724537 | f0da3611e710318cc33bc7b30c6faeb5587736b7ea33c778500d85c5879a04c3 |
+| cart-angle-1.npz | 9 | 1.007348837 | 1.214743668 | 1.494372750 | a076f7bdcce27ba4d554c5c2ad65f5093a7d0773696f7ce374da71ca64eea31e |
+
+
+The physical input is the [returned Cartesian curl branch](./R940-two-actual-cartesian-implicit-integral-continuations-and-the-material-angle-successor.md). The angle lives on its own period-eight material coordinate and its sine correction has clamped waist jets. The second stage's largest error at time zero occurs at $(.0025322,.15690104166666666)$ in the saved chart. Although the error decreased relative to the first stage, the independent relative spectrum and the physical shape both fail. Neither run is a whole-time certificate.
