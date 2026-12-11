@@ -716,3 +716,6 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A 在 .github/workflows/ 增加 actual-far-pairs-on-three-curved-extensions.yml，用于核验跨过相交高度的非平补片对整带和镜片的真实距离。
 
 - A 在 .github/workflows/ 增加 coupled-major-and-minor-curvatures-of-the-swept-spatial-rim.yml，用于改变水平曲率半径和内外口空间二喷，联解有扫座的两盖。
+
+- A [三时窗真补片](results/R940-a-true-common-negative-metric-goes-past-the-crossing-height-with-global-balls-in-three-time-windows.md) 共同负K真补到.002230，越过实相交点；三正长时窗整带与两片双序法球.8979，仍须越过扫端。
+- A [坡波真双盘](notes/2026-12-11-new-spatial-waist-harmonics-and-the-shape-of-both-physical-disks-at-fixed-horizontal-projection.md) 双盖独谱.057160/.055648，主焦1.025723/1.008826，北焦峰已到极区；仍保扫迹和腰标。
