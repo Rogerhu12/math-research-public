@@ -80,14 +80,13 @@ def main():
         return score
     # Price each original knot-to-knot return once in the selected full material map.
     candidates=[];base_times=np.unique(np.r_[held,gt,ts,(ts[:-1]+ts[1:])/2])
-    for c in range(315,322):
-        Z=Y.copy();Z[first:c+1]=P[:c-first+1]
-        model=saved.Movie(Z,ts,g,sublayers)
-        tm=np.unique(np.r_[base_times[(base_times>=ts[c])&(base_times<=ts[c+1])],
-            ts[c]+(ts[c+1]-ts[c])*np.arange(17)/16])
-        s=price(model,tm)
-        candidates.append((c,s))
-        print('one new complete interpolation between the two existing registered worlds',c,s.tolist(),flush=True)
+    prior=read('saved_seven_actual_bridge_prices.json')
+    if (prior['early_graph']!=THIRD or prior['local_marked_parent']!=INTERIOR or
+        prior['target']!=ref.sha or prior['unresolved_parent_focal']!=refined['focal_remaining'] or
+        [r[0] for r in prior['candidate_bridges']]!=list(range(315,322)) or prior['bridge_covers']):
+        raise ArithmeticError('different previously priced bridges')
+    candidates=[(int(c),np.array(v)) for c,v in prior['candidate_bridges']]
+    if any(v.shape!=(7,) or not np.all(np.isfinite(v)) for c,v in candidates):raise ArithmeticError('saved bridge metrics')
     result=dict(whole_world=None,early_graph=THIRD,local_marked_parent=INTERIOR,
         unresolved_parent_focal=refined['focal_remaining'],candidate_bridges=[[int(c),s.tolist()] for c,s in candidates],
         target=ref.sha,initial_diameter=ep['initial_physical_diameter'],signed_motion=[v['lower'] for v in graph['endpoint']['signed']],
@@ -111,6 +110,8 @@ def main():
             seen.update(values);original_report(directory,name,values)
         with tempfile.TemporaryDirectory(dir=root) as temp:
             try:
+                for header in list(root.glob('*.hpp'))+list(root.glob('*.h')):
+                    (Path(temp)/header.name).write_bytes(header.read_bytes())
                 os.chdir(temp)
                 tube.actual=lambda:(Z[c:c+2],ts[c:c+2],mp,dict(ep,raw_diameter=str(initial_cap)))
                 conformal.area.CPP=original_area_cpp
