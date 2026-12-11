@@ -621,14 +621,16 @@ def continue_full_spacetime(initial_world,grid,cylinder,r,output,hfile,times,con
         Q=(S.reshape(len(S),-1)@Z.reshape(len(S),-1).T)*((T@Ti)@T.T)
         Q=(Q+Q.T)/2;mult=.07/max(1e-12,np.median(np.diag(Q)[types==0]));Q*=mult
         buckets=np.stack([types==k for k in range(4)],axis=0).astype(float)
-        A=vstack((-eye(len(S),format='csc'),csc_matrix(buckets)),format='csc')
+        ds=np.maximum(.04,np.sqrt(np.maximum(0.,np.diag(Q))))
+        balanced=Q/ds[:,None]/ds[None,:]
+        A=vstack((-eye(len(S),format='csc'),csc_matrix(buckets/ds[None,:])),format='csc')
         rhs=np.r_[np.zeros(len(S)),[1.,1.6,1.4,3.]]
         sett=clarabel.DefaultSettings();sett.verbose=False;sett.max_iter=100
-        P=csc_matrix(np.triu(Q+np.eye(len(S))*1e-9))
-        sol=clarabel.DefaultSolver(P,-values,A,rhs,[clarabel.NonnegativeConeT(len(rhs))],sett).solve()
+        P=csc_matrix(np.triu(balanced+np.eye(len(S))*1e-10))
+        sol=clarabel.DefaultSolver(P,-values/ds,A,rhs,[clarabel.NonnegativeConeT(len(rhs))],sett).solve()
         if sol.x is None or str(sol.status) not in ('Solved','AlmostSolved'):
             records.append(dict(iteration=iteration,status=str(sol.status)));save('solver');break
-        lam=np.maximum(0.,sol.x);step=-mult*np.einsum('jt,j,jbc->tbc',T@Ti,lam,Z,optimize=True)
+        lam=np.maximum(0.,sol.x)/ds;step=-mult*np.einsum('jt,j,jbc->tbc',T@Ti,lam,Z,optimize=True)
         gains=[1.,.5,.25,.125,.0625,.03125];trials=[]
         for s in gains:
             m,h,detail,newfeet=price(coeff+s*step,base,B,rows_t,cys,q)
