@@ -1,4 +1,4 @@
-name: Co-design the actual boundary turning density, polar Dirichlet height and complete physical annulus
+name: Solve the actual global material Gram and its first two endpoint orders on a pole-regular physical sphere
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -18,8 +18,8 @@ jobs:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       WORD: ${{ matrix.word }}
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 9def46456720d0239c3845f5b75c89d1a6f7f07d
-      LAST_READ: c3064cb7ada19baa7bff22a5abc3a22ef6e2691e
+      NEW_SOURCE: 1749040b249b5ccb0d171a65c3ed4d11aeba8c2a
+      LAST_READ: af1f44220265494583606e7e439db9a05fd43c70
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -53,7 +53,7 @@ jobs:
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "free_material_edges.py"
+              assert path == "closed_position.py"
               pathlib.Path(path).write_text(code)
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
@@ -115,7 +115,7 @@ jobs:
           python - <<'PY'
           import hashlib,json,os,pathlib,subprocess,zipfile
           pathlib.Path("open_angular.py").write_text(json.loads(pathlib.Path("open-source.json").read_text())["open_angular.py"])
-          table={"0":[16480317491,"968cbc136ef36ea38b26ca06502aa875437790620acaa1ed29c7c2c128614d3b"],"1":[16480128118,"2db59e8bc591ee38c7fc51bf75d71563c59842788f176ad6480af37acf3d38b6"],"2":[16480317491,"968cbc136ef36ea38b26ca06502aa875437790620acaa1ed29c7c2c128614d3b"],"3":[16480128118,"2db59e8bc591ee38c7fc51bf75d71563c59842788f176ad6480af37acf3d38b6"]}
+          table={"0":[16484070618,"3189f58690e0d1181a94158c9dab3513aa03b5d94bdf3c7d241bd8cd1890d967"],"1":[16483048379,"22270814a8de3b9063fed154e3b5f69ce3ede8559724749a23157fb5407d2a49"],"2":[16484121397,"f3b0625eb8a82a08239e523ccbf58859e92de911b11ef58a402e58ec8d4f4409"],"3":[16484186538,"dd151ccedc11c37db01426e2479bc0841bd87d10170532765a987aec0312bf79"]}
           artifact,digest=table[os.environ["WORD"]]
           url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(artifact)+"/zip"
           subprocess.run(["curl","--fail","--silent","--show-error","--location","--header","Authorization: Bearer "+os.environ["GH_TOKEN"],url,"--output","original.zip"],check=True)
@@ -123,7 +123,7 @@ jobs:
           folder=pathlib.Path("frozen");folder.mkdir()
           with zipfile.ZipFile(orig) as z:
               files=z.namelist()
-              assert sorted(files)==["actual-profile-physical-fields.npz","actual-profile-results.json"],files
+              assert sorted(files)==["free-material-edge-fields.npz","free-material-edges.json"],files
               for name in files:(folder/name).write_bytes(z.read(name))
           print("FROZEN_INPUT",artifact,digest,flush=True)
           PY
@@ -134,16 +134,16 @@ jobs:
           import pathlib,json
           pathlib.Path("direct_world.py").write_text(json.loads(pathlib.Path("world-source.json").read_text())["direct_world.py"])
           PY
-          python -m py_compile mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py direct_world.py free_material_edges.py
+          python -m py_compile mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py direct_world.py closed_position.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3
-      - name: Fit real material edge functions together with their interior projection and two-sided physical strain
+      - name: Solve the two actual endpoint strain orders, adjust the physical mother, and fit complete material positions
         shell: bash
-        run: python free_material_edges.py
+        run: python closed_position.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: free-material-edges-${{ matrix.word }}
+          name: one-closed-material-position-${{ matrix.word }}
           path: |
-            free-material-edges.json
-            free-material-edge-fields.npz
+            closed-movie.json
+            closed-movie-controls.npz
           retention-days: 30
