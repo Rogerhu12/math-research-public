@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2a464b1e25a37a75c7d000638a30236ea9471987
+最近读过的提交：b3d263c2da53b8bfb0917174d603dca51a3128e6
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1842：Two inert logarithms and one linear harmonic polynomial on both study-prime lattices
-
-两个惰性辅助素数的完整混合对数给同一线性调和式，两个互补格的权二分之五的检验逐层互换并保留精确的指标整除。[完整证明](results/R1842-two-inert-logarithms-and-one-linear-harmonic-polynomial-on-both-study-prime-lattices.md)。
 
 ### R1843：Simultaneous full Selmer localization and the two marked Euler operators at an auxiliary prime
 
@@ -51,3 +47,7 @@
 ### R1849：Full four-dimensional span at one arbitrarily prescribed large prime in a fixed progression
 
 固定进度中预先选定一个大素数，原方向余向量在各格上都张成四维，且可在同一范数和任意指定单位标记中见证。[完整证明](results/R1849-full-four-dimensional-span-at-one-arbitrarily-prescribed-large-prime-in-a-fixed-progression.md)。
+
+### R1850：Isolating one logarithm after the entire norm and prime shell sums at a fixed direction
+
+固定方向后在整个同范数壳和原研究素数壳上，用原整数标记可隔离单个真实对数。在正比于辅助素数多个方向各有正比于研究素数多个非零标记。[完整证明](results/R1850-isolating-one-logarithm-after-the-entire-norm-and-prime-shell-sums-at-a-fixed-direction.md)。
