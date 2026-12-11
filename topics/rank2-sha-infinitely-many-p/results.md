@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1844（All supersingular markings and their Hecke graph as prime shells of one fixed quaternary genus）**。固定四元格族上表示研究素数的全部向量准确参数化所有标记超奇异点，给反构、十六种取向端点和全部好素数邻格。[完整证明](results/R1844-all-supersingular-markings-and-their-hecke-graph-as-prime-shells-of-one-fixed-quaternary-genus.md)。
+
 - **R1843（Simultaneous full Selmer localization and the two marked Euler operators at an auxiliary prime）**。在两个研究标记与原下层 Euler 算子均指定时，同一辅助素数仍可在原整个有限层 Selmer 群上实现任意局部行。[完整证明](results/R1843-simultaneous-full-selmer-localization-and-the-two-marked-euler-operators-at-an-auxiliary-prime.md)。
 
 - **R1842（Two inert logarithms and one linear harmonic polynomial on both study-prime lattices）**。两个惰性辅助素数的完整混合对数给同一线性调和式，两个互补格的权二分之五的检验逐层互换并保留精确的指标整除。[完整证明](results/R1842-two-inert-logarithms-and-one-linear-harmonic-polynomial-on-both-study-prime-lattices.md)。

@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4420db5e79bc064f2c04d3f09f6cb0534184747c
+最近读过的提交：04219f07e62d0d20de1e343b6d7adffec10974e4
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -35,3 +35,7 @@
 ### R1843：Simultaneous full Selmer localization and the two marked Euler operators at an auxiliary prime
 
 在两个研究标记与原下层 Euler 算子均指定时，同一辅助素数仍可在原整个有限层 Selmer 群上实现任意局部行。[完整证明](results/R1843-simultaneous-full-selmer-localization-and-the-two-marked-euler-operators-at-an-auxiliary-prime.md)。
+
+### R1844：All supersingular markings and their Hecke graph as prime shells of one fixed quaternary genus
+
+固定四元格族上表示研究素数的全部向量准确参数化所有标记超奇异点，给反构、十六种取向端点和全部好素数邻格。[完整证明](results/R1844-all-supersingular-markings-and-their-hecke-graph-as-prime-shells-of-one-fixed-quaternary-genus.md)。
