@@ -361,3 +361,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 两原极盘出发的严格正曲率空间发展](results/R634-strict-positive-spatial-disks-at-both-original-turns-with-small-metric-error.md)，保留原真极盘直到真实转折纬，整个物质长度误差<.000024。
 
 - **已证明** [R634 两极到转折圈的精确标记曲率面积与简单退化](results/R634-exact-marked-curvature-area-and-simple-terminal-degeneracy-on-both-pole-developments.md)，保原极片和调整后实边第一迹，抛物边简单，重标记后逐点保持原曲率面积。
+
+- **已证明** [R634 真闭体与两个定量极法向域共存](results/R634-two-macroscopic-registered-polar-normal-domains-on-the-same-exact-curvature-sphere.md)，整张曲率面积精确的球面保留已配准的南北弦半径 .45、.64 法向域及原极点位置。
