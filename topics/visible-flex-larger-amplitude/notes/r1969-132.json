@@ -1,0 +1,14 @@
+{
+  "source": {
+    "revision": "afadf572f25f1c14babc95c58774a49d6cedb617",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "files": [
+      {
+        "name": "straight_face.py",
+        "terminator": "STRAIGHT_FACE",
+        "bytes": 8303,
+        "sha256": "43d694abd7c4f88cccc6a59be054b8dd7027d1acf6a60ed864ebc72a0a7dc28d"
+      }
+    ]
+  }
+}
