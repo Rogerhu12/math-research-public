@@ -520,3 +520,5 @@
 - [真实球面的正质量端点与双曲率可达路径](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#boundary-integration-at-the-actual-implicit-endpoints-and-a-new-connected-path-test)。192步物272个质量窗各宽<.000070235。另一119边真实连通球在596时两侧焦价>.83301>.82450，两签2.47653/3.31783过宏，43时全谱[.19393,5.07689]。
 
 - [双框架空间型面和真实闭环](results/R940-three-monotone-spatial-profiles-lower-two-fixed-tensor-errors-on-the-genuinely-changed-quarter-torus.md) 第一框架332段远足全清，第二框架同靶峰.32069434；[十三向势场](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md) 的完整张量和两个标记周期跨度同降。
+
+- R940 已证明 [柱坐标整管](results/R940-a-cylindrical-radial-test-for-the-full-normal-tube-without-horizontal-convexity-or-a-bound-on-K-over-c.md) 仅两轴极点、极高差≥2R、主率绝对值≤1/R且水平X·N≥R|N|²，给完整闭面嵌入和管；不要求水平截面凸或K/c受控。
