@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-actual-cyclic-derivatives-with-maximal-additive-conductor-at-every-auxiliary-depth**](results/R2119-actual-cyclic-derivatives-with-maximal-additive-conductor-at-every-auxiliary-depth.md) 已证明。每个充分大实际异常对，在任一合格好辅助素数 r 的每一层 n≥1，先取 p 同源邻点，再对邻点 p 标记的循环轨道取第 p−2 次差分。其实际 Kummer 类下降为联合射影域上的加性特征，最上层 W_n 注入 p 处导子指数 p+3 的分次商，且联合域在 p 处的分歧指数恰为 p+1。
+
+下降后得到射线类特征。最大导子仍和整体局部单位的像相容，须控制互反配对的低层贡献。 利用有向末边中禁去反向后仍成立的对数矩、有限尖点型的零幺幂迹和 W_n 的不可约性。接着比较其与单位的局部配对。
+
 [**R2119-a-maximal-break-additive-character-from-a-wild-cyclic-derivative**](results/R2119-a-maximal-break-additive-character-from-a-wild-cyclic-derivative.md) 已证明。在绝对分歧指数 p+1 的实际基本形式群上，若分歧跳数为 p+1 的循环 p 扩张上点的乘法投影来自基域深度一单位，则该点的第 p−2 次群差给出跳数 2p+1 的纯加性 Kummer 类。任何基域特征提升都有最大可能跳数 p+2。
 
 局部计算尚需在实际同源塔中核实标记轨道、零迹、投影来源与整体下降。跳数足够大也未自动违反整体互反律。 第一步从乘法投影的分歧跳数精确反推形式参数阶。再经两个互补的 p 同源核，计算加性特征的导子。
