@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 08cbc6c875d458086c70c48ae5d74ea62ea3c565
+Latest README comparison: 9323fb09ae3e43643ad4f77c6705569666040375
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/7ffcb0f016460db3fc5f54d7bb0c49946b4c4152/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -41,3 +41,5 @@ Latest README comparison: 08cbc6c875d458086c70c48ae5d74ea62ea3c565
 [R1848](results/R1848-five-moving-metric-pieces-with-joint-normal-balls-and-freely-shifted-poles.md) All five true common-metric pieces have joint .33134 two-sided normal balls. The center curves have reach above .99727, and both polar caps can move vertically by .03 while the full longitudinal metric stays fixed.
 
 [R1878](results/R1878-true-complete-graph-caps-from-the-balanced-latitude-through-the-pole.md) constructs actual strongly continuous embedded isometric disks from x=3.2 through the pole at the full balanced shear. The entire plane projection is a diffeomorphism onto a strictly convex domain. The rim now develops from the height equation.
+
+[R1882](results/R1882-closed-angular-motion-retaining-both-full-developed-disks-and-the-waist.md) keeps the full R1878 polar disks, the true moving waist and the whole angular metric on one closed embedded sphere with both marked endpoints. The intervening meridian and mixed rows and the quantitative tube still need proof.
