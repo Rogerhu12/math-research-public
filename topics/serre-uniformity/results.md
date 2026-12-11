@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-exact-analytic-and-arithmetic-ranks-on-both-sides-of-a-binary-genus-character**](results/R2119-exact-analytic-and-arithmetic-ranks-on-both-sides-of-a-binary-genus-character.md) 已证明。实际属特征 CM 轨道的实投影在基本分裂商上非挠、两扭曲域在 p 不分歧且至少一者在二处惰性时，每个系数嵌入的实扭曲中心有单零，虚扭曲中心值非零。对应算术秩为一和零，两侧完整 Sha 有限。涵盖共同 Eisenstein 商和无类数假设的二进无平方因子积构造。
+
 - [**R2119-the-high-additive-selmer-test-and-restriction-from-one-level-lower**](results/R2119-the-high-additive-selmer-test-and-restriction-from-one-level-lower.md) 已证明。非循环第二层以上，任意 m≥3 的局部有限加法类都属于 ΔB_m，Δ=τ^(p^(m−2))−1。模 Δ² 后按初始线求和再乘相应轴平移量，这些行和必须全部相同。故这些类在所有素数处均满足全局 Selmer 条件，其 Weil–Châtelet 像来自前一层的限制。
 
 - [**R2119-a-shared-fundamental-eisenstein-factor-for-the-original-binary-detection-and-every-real-quadratic-unit**](results/R2119-a-shared-fundamental-eisenstein-factor-for-the-original-binary-detection-and-every-real-quadratic-unit.md) 已证明。对任意仅一个二进位、p 不分歧的实二次域 F，用固定 Q(√−3) 的范数拉回构造实际 CM 除子，模单位值为基本单位的 ±8ew_ch_F 次方（相差符号，p 不除 ew_c）。若 p 不除类数，它和任一非零原二挠标准检测有共同基本 Eisenstein 商，在 F 上秩恰一。若 2 在 p 非 Wieferich，该商对所有 F 与原曲线相同。

@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：195ecd8a12c736b244ecc88f03e2d168f4fd144a。
+最近读过 README 的提交：c1efb6adca6a74c10d3bfd48d585aa2d68ea9a25。
 
 ## 近期已证明
+
+- [**R2119-exact-analytic-and-arithmetic-ranks-on-both-sides-of-a-binary-genus-character**](results/R2119-exact-analytic-and-arithmetic-ranks-on-both-sides-of-a-binary-genus-character.md) 已证明。实际属特征 CM 轨道的实投影在基本分裂商上非挠、两扭曲域在 p 不分歧且至少一者在二处惰性时，每个系数嵌入的实扭曲中心有单零，虚扭曲中心值非零。对应算术秩为一和零，两侧完整 Sha 有限。涵盖共同 Eisenstein 商和无类数假设的二进无平方因子积构造。
 
 - [**R2119-the-high-additive-selmer-test-and-restriction-from-one-level-lower**](results/R2119-the-high-additive-selmer-test-and-restriction-from-one-level-lower.md) 已证明。非循环第二层以上，任意 m≥3 的局部有限加法类都属于 ΔB_m，Δ=τ^(p^(m−2))−1。模 Δ² 后按初始线求和再乘相应轴平移量，这些行和必须全部相同。故这些类在所有素数处均满足全局 Selmer 条件，其 Weil–Châtelet 像来自前一层的限制。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-positive-reciprocal-mass-of-simultaneous-primes-in-a-strictly-shorter-interior-interval**](results/R2119-positive-reciprocal-mass-of-simultaneous-primes-in-a-strictly-shorter-interior-interval.md) 已证明。对任意 H≥20+RT，允许三次与二次导子有公因子。对充分大 H，在 H^η 和 H^(1/2−η) 之间两个特征同时非平凡的分裂素数倒数和至少为绝对正数 η。删去乘积不超过 exp(H^η) 的任意额外支撑仍保留至少一半。证明用对数差的正性取代小素数处逐项相等。
 
-- [**R2119-at-most-four-parameters-per-direction-at-the-frobenius-marking-in-a-totally-ramified-cubic-disc**](results/R2119-at-most-four-parameters-per-direction-at-the-frobenius-marking-in-a-totally-ramified-cubic-disc.md) 已证明。在 Frobenius 自身的粗标记处，只要 h/2、A∞ 至少一个赋值小于一，每个固定方向在全分歧三次圆盘中至多有四个参数。若二者之和赋值等于较小值，至多两个。这包含例外诱导剩余系统上 h 不被四整除的全部情形。
-
 ## 当前缺口和工作文件
 
-低层的来源未必在低层满足局部条件。行和恒定给出必要条件，深差分部分的充分性和完整维数尚未确定。
+平方特征给出的实扭曲点与原曲线标准分量属于不同的表示。两者各自的秩和有限性仍允许原点。
 
-用形式群一阶比较继续计算 ΔB_m 的高权部分，并检查实二次 CM 点的精确解析投影。
+推广实际轨道的模单位计算到变化的虚二次域，检查哪些中心非零结论可以同时固定新形式。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
