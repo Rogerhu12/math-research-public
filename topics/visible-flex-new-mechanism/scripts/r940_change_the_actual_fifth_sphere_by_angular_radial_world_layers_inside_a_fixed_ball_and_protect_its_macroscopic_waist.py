@@ -1044,6 +1044,12 @@ def separate_registered_heights(parent,current,field,coef,limits,aux,checkpoint=
         stars,suggested=fit_waist_stars(parent,current,field,coef,limits,mix,blocks,axes,radius,common,dual_rows)
         if suggested is not None:stars["physical_proposal_coefficients"]=suggested.tolist()
         axial["protected_waist_position_extensions"]=stars
+        from r940_extend_one_free_world_line_or_plane_to_all_protected_waist_marks_and_fit_the_result_on_the_actual_fifth_sphere import complete_axis_worlds
+        def save_axes(status):
+            axial["literal_line_and_plane_worlds"]=status
+            if checkpoint is not None:checkpoint(dict(material_tests=len(y),selected=report,free_world_axes=axial,actual_height_reconstruction_error=reconstruction_error))
+        literal=complete_axis_worlds(current,field,coef,np.c_[y,v],mix,axes,common,bank.RNEW,WaistContacts,tensor,RadialAudit(current,9,23,.441),save_axes)
+        axial["literal_line_and_plane_worlds"]=literal
     except (ArithmeticError,ValueError,TypeError,np.linalg.LinAlgError) as exc:axial["unresolved"]=str(exc)
     if checkpoint is not None:checkpoint(dict(material_tests=len(y),selected=report,free_world_axes=axial,actual_height_reconstruction_error=reconstruction_error))
     triples,tri_report=three_height_feet(parent,current,field,coef,aux)
