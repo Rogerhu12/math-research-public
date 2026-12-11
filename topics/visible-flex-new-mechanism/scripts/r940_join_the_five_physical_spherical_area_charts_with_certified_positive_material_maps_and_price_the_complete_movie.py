@@ -58,7 +58,7 @@ def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(exist_ok=True,parents=True)
     ctx.prec=192
     read=lambda n:np.load(next(root.rglob(n)))
-    st=read('different-real-spheres-from-common-area-moments-and-the-same-material-correspondence.npz')
+    st=read(cfg.get('physical_sections_member','different-real-spheres-from-common-area-moments-and-the-same-material-correspondence.npz'))
     P=st['physical'];axes=st['axes'];scalar=st['scalar'];Lscalar=int(np.sqrt(len(scalar)))-1
     charts=[];raw=[];boost=[];rot=[]
     for j in range(5):
@@ -106,6 +106,21 @@ def main():
         diag.append([t,np.max(abs(eig+(H@scalar)[:,None])),np.max(abs(eig+(H@fitted)[:,None])),jac.min(),jac.max()])
     diag=np.array(diag)
     print('ALL ACTUAL CLOCKS WITH ONE FIXED SCALAR OR THE FIVE-SECTION SCALAR',diag[:,1:].min(axis=0),diag[:,1:].max(axis=0),flush=True)
+    if cfg.get('spin_two_comparison'):
+        import r940_build_a_positive_det_one_spin_two_reference_on_the_centered_physical_spherical_movie as spin
+        print('TANGENTIAL TENSOR ADVECTION DIFFERENCE THROUGH THE TWO POLES',spin.check(scan),flush=True)
+        train_data=[spin.section_data(section(t),at(t),train,Lscalar) for t in np.linspace(0,1,cfg['fit_times'])]
+        beta,q,history=spin.fit(train_data,fitted,iterations=cfg['spin_steps'])
+        verdict=[]
+        for t in np.linspace(0,1,cfg['times']):
+            data=spin.section_data(section(t),at(t),scan,Lscalar)
+            val=spin.section_prices(data,beta,q)
+            verdict.append([t,val.min(),val.max()])
+        verdict=np.asarray(verdict)
+        print('ACTUAL COMPLETE MATERIAL CLOCKS ONE DET-ONE ANISOTROPY AND ONE SCALAR',history,
+              float(np.max(abs(verdict[:,1:]))),verdict[:,1:].min(axis=0),verdict[:,1:].max(axis=0),flush=True)
+        np.savez_compressed(out/'global-spin-two-tensor-and-its-complete-independent-clock-prices.npz',
+                            beta=beta,anisotropy=q,history=history,verdict=verdict,times=np.linspace(0,1,cfg['fit_times']))
     init,fin=at(0.),at(1.);s0,s1=section(0.),section(1.)
     saved=st['initial'];dense=joint.sphere(cfg['marks'])[0]@Rotation.from_rotvec([.037,-.053,.077]).as_matrix()
     rays=np.vstack([saved,dense]);target=init.jets(rays)[0];seeds=joint.sphere(5)[0]@Rotation.from_rotvec([.063,-.017,.049]).as_matrix()
