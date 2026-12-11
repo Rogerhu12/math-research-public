@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1909（An explicit cyclotomic factor of the annular sum forced by infinitely many unit layers of the original determinant）**。若原有号行列式在无穷多层为单位，则其 Dwork 测度的逐环和在每个指定实驯分支须被一枚显式圆分测度整除。所有充分大研究素数的两三次角均适用；q=67 时 ω^8 分支归约成原反位 Mellin 单位的明确 58 阶有限微分检验。未计算该检验值。[完整证明](results/R1909-an-explicit-cyclotomic-factor-of-the-annular-sum-forced-by-infinitely-many-unit-layers-of-the-original-determinant.md)。
+
 - **R1908（Two imaginary quadratic rank-zero columns and genuine one-place reflection rays for the entire horizontal modulus）**。选取两条固定虚二次秩零扭曲的原始 Kato 列。正密度反射素数 q=Wn−1 的每个研究因子 p^a∥n 都有两个只在 q 分歧的真射线角色，交叉杯均回到原 E[n]；同一水平整数上的局部阶数由两枚实际 Frobenius 读数决定。[完整证明](results/R1908-two-imaginary-quadratic-rank-zero-columns-and-genuine-one-place-reflection-rays-for-the-entire-horizontal-modulus.md)。
 
 - **R1907（One Eisenstein norm sum with twelve lifts per pair and a positive proportion in every row）**。在 N(a)+N(b)=qr 上每对方向恰十二个 Eisenstein 整数提升，固定旧权乘 [ab]⊗[ab] 的全和等于原张量的 48 倍。对角表每一行、每一列的正值和负值均各占一致的正比例。[完整证明](results/R1907-one-eisenstein-norm-sum-with-twelve-lifts-per-pair-and-a-positive-proportion-in-every-row.md)。
