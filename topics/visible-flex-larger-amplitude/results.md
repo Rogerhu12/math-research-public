@@ -47,3 +47,5 @@
 - [R2116](results/R2116-a-certified-waist-only-obstruction-independent-of-every-polar-trace.md) proves a $c=3.014$ obstruction without specifying any polar trace. The incoming loads alone exceed the full material support by more than .05835 and .07518 at clocks 30 and 32.
 
 - [R2227](results/R2227-angular-metric-control-and-true-reregistration-of-the-fixed-images.md) bounds the initial angular metric variation in both charts. Over 48 times re-registering the R2195 images changes the peak from 1.635641229 to 1.633156613 ppb.
+
+- [R2211](results/R2211-a-second-order-material-net-for-nonlinear-corrections-to-the-complete-fixed-sphere.md) proves a whole-movie bound below .998 ppm. Four spatial resolutions give 1.572715496, 1.527682981, 1.490169659 and 1.426946485 ppb on the same 263 times.

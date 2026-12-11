@@ -42,6 +42,8 @@ R2163 已从这张锁定的细层球面导出 $t=0,1/4,1/2,3/4,1$ 的五份真�
 
 固定同一初面改用三维空间形变，[R2195](results/R2195-a-continuous-nonlinear-ambient-correction-on-the-fixed-fourth-level-sphere.md) 的 $263$ 钟独立读数从 $1.681712395$ 降到 $1.635641229$ ppb。[R2199](results/R2199-three-compact-cubic-position-corrections-on-the-fixed-material-sphere.md) 的三级局部三次场在 $38$ 钟降至 $1.539617288$ ppb，严格的整域上界仍为 $.980$ ppm。[R2203](results/R2203-a-material-tangent-net-permits-larger-whole-sphere-cubic-corrections.md) 把护栏放到 $.998$ ppm，独立 $84$ 钟上第三层 $1.501231329$、第四层 $1.502104998$ ppb。不同审计时刻的数值不能拼成一条严格递减序列。
 
+[R2211](results/R2211-a-second-order-material-net-for-nonlinear-corrections-to-the-complete-fixed-sphere.md) 在同一 263 钟独立格依次由 $1.635578407$ 降到 $1.572715496,1.527682981,1.490169659,1.426946485$ ppb，连续混合给 $1.426946757$ ppb，所有运动全域 $<.998$ ppm 且保厚度和位移。仍要加密时间并把误差降到 $.01$ ppb。[R2227](results/R2227-angular-metric-control-and-true-reregistration-of-the-fixed-images.md) 证初面角导界，另在 48 钟重标 R2195 的像，最好只到 $1.633156613$ ppb。
+
 [R2194](results/R2194-reach-transfer-from-length-distortion-and-a-short-chord-test.md) 在 R2151 上给出不限制切平面转角的短弦检验及全时连续缩放。对采用这种缩放的实际电影，要另验系数或误差，未缩放的读数不能直接移用。
 
 ## 另选初面和独立极帽的进度
