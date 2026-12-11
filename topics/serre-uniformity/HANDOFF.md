@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：57a438eb1dfdf77a3a4c88ae2a14306d0e47b745。
+最近读过 README 的提交：f3f3aed613a876b08daa3c867f9faa86f1bc774e。
 
 ## 近期已证明
+
+- [**R2119-parity-and-a-second-independent-copy-in-the-common-actual-selmer-space**](results/R2119-parity-and-a-second-independent-copy-in-the-common-actual-selmer-space.md) 已证明。固定两素数混合域，p 外只取不分歧局部条件。标准张量 W 的重数 D 与 (rs+1)/2 同奇偶。可对所有最大异常原点预选 r,s 使 D 为正偶数，因而在原来的实际 Kummer 类外至少有第二份独立的 W。
 
 - [**R2119-unshifted-thirds-and-a-nonprincipal-dyadic-prime-at-every-positive-b2-depth**](results/R2119-unshifted-thirds-and-a-nonprincipal-dyadic-prime-at-every-positive-b2-depth.md) 已证明。整 B2、3 恰整除 p+1 且 v₃u=1 的全部正深度 t 中，两条实际指定三分之一点都无需挠点平移，原来的三分域已在相应基域上处处不分歧。至少一个是真正的 Heisenberg 扩张，且至少一个指定纯三次域的唯一二进素理想有精确三阶，甚至不在理想类群的三倍中。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-exact-intersection-of-two-actual-degeneracy-images**](results/R2119-exact-intersection-of-two-actual-degeneracy-images.md) 已证明。在两辅助素数的混合层上，两个差退化拉回的基本型 p 主挠群相交恰为整个二维剩余表示。两份实际尖点完全重合，诱导同构的 Weil 乘数为 (s−1)q_p(s)/((r−1)q_p(r))。证明在带完整射影标记的特殊纤维比较两条环面直线。
 
-- [**R2119-a-full-standard-obstruction-to-splitting-actual-points-at-a-denominator-prime**](results/R2119-a-full-standard-obstruction-to-splitting-actual-points-at-a-denominator-prime.md) 已证明。每个正号真极点 q 都强制原点在经典旧部与其正交补的有理点和之外。两部分有理点的和在整个雅可比中所缺的商含完整秩 q 的模 p 标准表示。该障碍可在有序线对的小域上用 q 处赋值直接检出。
-
 ## 当前缺口和工作文件
 
-纯三次域随原点变化，这些不分歧扩张尚未与原点的其他强制条件矛盾。须把非三倍的指定理想类同同一原点已有的二次层联系。
+第二份是 Selmer 类，尚未断定来自有理点。须比较接收层 t 的模 p² 提升障碍并判定实际类是否来自挠性余核。
 
-继续比较指定的局部分裂和实际类群，并追踪变层可见的 Tate–Shafarevich 分量。
+继续建立变层的模 p² 局部同构判据及交替配对的变化律。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。

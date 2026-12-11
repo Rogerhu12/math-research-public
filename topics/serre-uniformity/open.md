@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-parity-and-a-second-independent-copy-in-the-common-actual-selmer-space**](results/R2119-parity-and-a-second-independent-copy-in-the-common-actual-selmer-space.md) 已证明。固定两素数混合域，p 外只取不分歧局部条件。标准张量 W 的重数 D 与 (rs+1)/2 同奇偶。可对所有最大异常原点预选 r,s 使 D 为正偶数，因而在原来的实际 Kummer 类外至少有第二份独立的 W。
+
+第二份是 Selmer 类，尚未断定来自有理点。须比较接收层 t 的模 p² 提升障碍并判定实际类是否来自挠性余核。 继续建立变层的模 p² 局部同构判据及交替配对的变化律。
+
 [**R2119-unshifted-thirds-and-a-nonprincipal-dyadic-prime-at-every-positive-b2-depth**](results/R2119-unshifted-thirds-and-a-nonprincipal-dyadic-prime-at-every-positive-b2-depth.md) 已证明。整 B2、3 恰整除 p+1 且 v₃u=1 的全部正深度 t 中，两条实际指定三分之一点都无需挠点平移，原来的三分域已在相应基域上处处不分歧。至少一个是真正的 Heisenberg 扩张，且至少一个指定纯三次域的唯一二进素理想有精确三阶，甚至不在理想类群的三倍中。
 
 纯三次域随原点变化，这些不分歧扩张尚未与原点的其他强制条件矛盾。须把非三倍的指定理想类同同一原点已有的二次层联系。 继续比较指定的局部分裂和实际类群，并追踪变层可见的 Tate–Shafarevich 分量。
