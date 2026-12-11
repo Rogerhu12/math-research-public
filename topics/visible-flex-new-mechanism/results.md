@@ -449,7 +449,7 @@
 
 - [六次解析球真实全钟与两积分改形](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-actual-full-material-flow-and-a-common-area-and-mean-curvature-correction)。原初末面积85.42471/125.98297，17真时的末谱.04399..66.88024。缩放＋有符号平行可精确配面积/总平均曲率，先价新实体全程两号曲率及真实直径。
 
-- R940 已证明 [两盘能量实物导数](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md) 整上盘任意内标下，腰弧同余弦两端能量积必≥π²(1−ε)/(1+ε)。有限真试函数即能判，梯度直接改物。
+- R940 已证明 [两盘能量实物导数](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md) 严证同一四根修管球规定腰钟及上盘下，任意内标和共同g必误>.00575079880。须真改端点。
 
 - R940 已证明 [整盖正则保角坐标](results/R940-a-regular-logarithmic-disk-a-linear-conformal-system-and-an-exact-finite-Gram-test.md) 固定实物使保角二式线性，完整相对谱由面积对数与奇异值比精确给出，极腰正则。
 
