@@ -1,4 +1,4 @@
-name: Refine one curvature-controlled physical initial sphere with polynomial corrections on the whole interval
+name: Test exact time degrees on the corrected common metric and independent spatial grids
 on:
   push:
     branches: [main]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0,1,2,3,4,5,6]
+        part: [0,1,2,3,4,5,6,7,8]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 323ac600c72eb24dc797c9587e9a0e3089c7b800
+      NEW_SOURCE: b3f7e33f7d847e368f2ddce800345800c01e0f98
       LAST_READ: d453520866032d09e2fc5b8ef34eb6db1ee01ffb
       OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-target-${{ matrix.part }}
+          name: coupled-complete-cap-audit-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
