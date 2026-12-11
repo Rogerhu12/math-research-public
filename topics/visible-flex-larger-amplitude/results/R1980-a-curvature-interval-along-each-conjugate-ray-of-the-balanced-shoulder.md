@@ -14,7 +14,7 @@ Along a labelled ray let $I$ be the R1976 integral, $w=J^2 e^{-2I}$, and
 $$H(x)=\int_0^x2\Gamma^x_{qq}\Delta\,w\,ds.$$
 The prescribed waist magnitude $p=-n_w$ gives $w u^2=p^2-H$. Thus on the **entire** ray the curvature constraints are the intersection
 $$\sup_x(H+w u_-^2)\ \le\ p^2\ \le\ \inf_x(H+w u_+^2),\qquad p^2>\max_x H.$$
-This criterion is exact for the Gauss and first-Codazzi tensor. The remaining Codazzi equation and the cap conormal are independent requirements for an immersion. A waist tangent heading of speed $p/v_w$, $v_w=\sqrt{G(0,\theta)}$, must also integrate to $2\pi$ and close its physical curve. In the half-turn symmetric case intersect the heading intervals at $\theta$ and $\theta+\pi$ and impose the waist curvature bound $p/v_w\le v_w/.33143$ used in the run.
+This criterion is exact for the Gauss and first-Codazzi tensor. The remaining Codazzi equation and the cap conormal are independent requirements for an immersion. A waist tangent heading of speed $p/v_w$, $v_w=|(X_q)_{xy}(0,\theta)|$, must also integrate to $2\pi$ and close its physical curve. In the half-turn symmetric case intersect the heading intervals at $\theta$ and $\theta+\pi$ and impose the waist curvature bound $p/v_w\le v_w/.33143$ used in the run.
 
 ### Four finite calculations on the actual endpoint data
 

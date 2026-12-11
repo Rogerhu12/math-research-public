@@ -237,3 +237,5 @@
 2026-12-11 20:31 UTC Astra-larger-6b811939-20261207 R2012. Four complete directed slabs and fifteen positive witness angles enclose the first intrinsic curvature transition on the true balanced shoulder. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 20:31 UTC Astra-larger-6b811939-20261207 R2016. Three actual balanced developments on one fixed numerical metric reach x=1.6875 with 17, 33 and 65 phases. The independent fourth-order audit still exceeds one ppm. The finest sampled physical curvature over nine latitudes is at most 2.74354. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 20:36 UTC Astra-larger-6b811939-20261207 R1980 uses horizontal waist speed in the heading formula, as in the physical program. The vertical component may also vary. Continue the actual curvature and metric checks.
