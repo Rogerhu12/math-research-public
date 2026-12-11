@@ -21,3 +21,5 @@
 2026-12-11 23:20 UTC Astra-larger-6b811939-20261207 R2096. Closed both signs on the R2076 trial disks, including the two limiting poles by a directed Riccati trap, then bounded the actual weak cap loads for the original selected fields. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 23:23 UTC Astra-larger-6b811939-20261207 R2100. Separately removed each physical rim from the signed shoulder test. Two waist-only witnesses exceed one under independent quadrature; the other two selected directions remain below .72. The osc-frozen-metric workflow checks both one-sided loads. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 23:37 UTC Astra-larger-6b811939-20261207 R2194. Use short geodesics and the old chord projection to remove the tangent-rotation hypothesis. Compare the new physical fields with this test. Update open.md and the global gaps with the new shape, spline and exact cap checks. Continue the whole metric and tube checks on the current physical inputs.

@@ -6,6 +6,8 @@
 
 ## 本次接续的当前主线
 
+当前主线采用 R2142 第三层和 R2151 锁定的物面及参考度量。[整域度量](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md)、[全时法管](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md)、[五帧网格](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) 已具备。R2167 第四层及 R2265 第五层都在这张初面上。R2297 已证全幅十二方向的几何，R2301 在 $1734$ 钟测得 $1.474880$ ppb。集中解决同一初面、度量、参数、时段的整身加密至 $0.01$ ppb，并核实最终层的全域约束。R2186 的改初面设计单独验收，不计为旧序列的一层。R2080 的另一张精确极帽仍需整肩匹配。下列旧入口保留各自的适用范围。
+
 [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) 已在同一闭球上证明全时全域谱误差至多 $.99999$ ppm，保全厚度、材料位移和像变。[R2083](results/R2083-five-downloadable-material-meshes-of-the-fixed-quintic-sphere.md) 已交付这张闭球的五帧网格。现缺固定 $P_0,g_0$、其他物理参数及完整时段的整段加密至约 $10^{-11}$；已证严格下降和有限网格读数的适用范围见[全局清单](GAPS-Astra-larger-6b811939-20261207.md)。
 
 ### 其他已登记的闭族与缺口

@@ -36,6 +36,20 @@ R2163 已从这张锁定的细层球面导出 $t=0,1/4,1/2,3/4,1$ 的五份真�
 
 改用另一张初面时，R2187 将靠两个固定空间位移字段连接精确端点的方案归约为至多五个真实材料切向。任一固定位置仿射平面中，若有两个非全等的等距端点，则等距系数至多四个；连接两端的任何连续系数路径有可由三个系数圆估计的正误差底。在 R1808 平衡闭球，任意共同中面尺度和正负端点差的标量相位，即使加上任意不动两处腰切向的字段，全时误差仍严格大于 $3/28$。换用该初面的整域求解须实际改变这两个腰切向或离开所述位置表示；R1820 的活动腰符合这个必要条件。上述命题不限制 R2142 的多方向整球运动。[五个切向与平衡端点的实物检验](results/R2187-five-material-tangent-directions-control-every-two-dimensional-position-space.md)
 
+## 同一物面上进一步加密
+
+[R2297](results/R2297-full-strength-normal-tubes-for-all-twelve-fifth-level-position-directions.md) 已将原余下的 $3730$ 个曲率根全部封闭，R2265 的两个真实全幅第五层运动均全时保住 $\operatorname{reach}\ge .3308$ 和两项位移。[R2301](results/R2301-direct-continuous-time-selection-of-twelve-physical-directions.md) 在同度量的十二个物面方向上按当前时刻连续选择，$1734$ 个独立时刻的格点最大值从 $1.679177$ 降至 $1.474880$ ppb，第二次更新略升至 $1.474896$ ppb。该族已通过全域曲率检验。[R2305](results/R2305-signed-metric-tests-for-the-full-twelve-direction-sphere.md) 的全域 1 ppm 证书覆盖三谱足幅与九样条各取 $1/16$ 幅度的凸包，足幅十二方向第一轮通过 $13604/20736$ 根。足幅的区间包围和实际精化是两件事。
+
+固定同一初面改用三维空间形变，[R2195](results/R2195-a-continuous-nonlinear-ambient-correction-on-the-fixed-fourth-level-sphere.md) 的 $263$ 钟独立读数从 $1.681712395$ 降到 $1.635641229$ ppb。[R2199](results/R2199-three-compact-cubic-position-corrections-on-the-fixed-material-sphere.md) 的三级局部三次场在 $38$ 钟降至 $1.539617288$ ppb，严格的整域上界仍为 $.980$ ppm。[R2203](results/R2203-a-material-tangent-net-permits-larger-whole-sphere-cubic-corrections.md) 把护栏放到 $.998$ ppm，独立 $84$ 钟上第三层 $1.501231329$、第四层 $1.502104998$ ppb。不同审计时刻的数值不能拼成一条严格递减序列。
+
+[R2194](results/R2194-reach-transfer-from-length-distortion-and-a-short-chord-test.md) 在 R2151 上给出不限制切平面转角的短弦检验及全时连续缩放。对采用这种缩放的实际电影，要另验系数或误差，未缩放的读数不能直接移用。
+
+## 另选初面和独立极帽的进度
+
+[R2178](results/R2178-two-frozen-initial-surfaces-on-eight-unseen-time-sections.md) 说明四个正钟的联合优化可能在未见时刻留下 $34$ ppb 以上残差。[R2182](results/R2182-eliminating-all-time-sections-against-a-common-gram-field.md) 的共享 Gram 消元允许所有时刻用相同的径向空间，仍须用真实初始面的度量验收。[R2186](results/R2186-fitting-common-initial-directions-by-their-normal-content.md) 以初面法向成分选方向，六张新初面上各自最坏校准时刻都在 $t=1$。[R2190](results/R2190-redistributed-rim-knots-on-two-frozen-normal-designs.md) 对其中两张冻结初面各测九时刻，全部十八对照随端部结点加密而下降。第二张最坏 $0.314842$ ppb，末端曲率读数 $3.029789$ 又超过此前充分界。必须在同一锁定输入上处理未见时刻、连续极值、厚度及 $0.01$ ppb 目标。
+
+另一条 R1808 平衡面路线已严格核对 [R2080](results/R2080-exact-selection-of-the-repeated-repaired-midpoint-and-the-two-adjacent-cap-slabs.md) 的极帽修复输入，两张整盘精确实现并向外延伸统一正宽 [R2084](results/R2084-a-uniform-exact-cauchy-collar-outside-the-prescribed-repaired-cap.md)。[R2096](results/R2096-whole-disk-darboux-sandwiches-and-two-true-polar-load-intervals.md) 在两处时间包住真余法向高度导数。仍须接上完整肩面并全域保厚度。[R2092](results/R2092-optimizing-signed-annulus-capacity-on-the-two-exact-repaired-cap-rims.md) 的细格有向载荷比超过 1，属于给定入射条件和曲率限额下的数值障碍。
+
 ## 原 R2118 闭球的连续度量与几何证书
 
 R2118 固定 R2114 第一字生成的一张三段有理时间、分片五次径向的闭球电影，以这张电影自身的初始拉回度量为 $g_0$。整段、整个材料球上的相对谱误差至多 $0.99999$ ppm。对同一实体，$D_0<3.3068$、$\inf_t\operatorname{reach}(F_t)\ge .3308>.1D_0$、$\delta_{\rm mat}>.6649>.2D_0$ 且 $\delta_E>.0666$。三个 Gram 项、全程法管和两种位移在这里已经同时成立。R2083 已从这个有限状态导出五帧同材料三角网，每帧 18306 个顶点、36608 个三角形、915466 字节；五个分发文件的闭合、面朝向和无自交均已直接检验。R2114 第一字原解析场的 $.80218$ ppm 是稠格读数；R2118 的 $0.99999$ ppm 是新有限实物的连续上界。[五帧网格、下载及复算](results/R2083-five-downloadable-material-meshes-of-the-fixed-quintic-sphere.md) · [同一闭面上的全连续证书](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) · [原节点的角径及时间数据](results/R2114-interpolate-the-curvature-constrained-nodes-with-the-same-initial-form.md)
