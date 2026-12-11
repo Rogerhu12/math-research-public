@@ -145,6 +145,12 @@ def radial_gram_class(z,z0):
 def run(actual,grid,cylinder,r,output,previous,parent,times,contact):
     import os
     root=Path(os.environ.get('GITHUB_WORKSPACE','.'))/'auxiliary'
+    full_jets=list(root.rglob('two-global-bishop-covariant-latitude-fields.npz'))
+    if full_jets:
+        if len(full_jets)!=1:raise ValueError('ambiguous attained covariant cap fit')
+        from r940_fit_the_fifth_sphere_from_a_joint_gram_matrix_of_true_cartesian_positions_normals_and_material_frames import run as recover_gram
+        from r940_reconstruct_the_complete_covariant_two_jets_of_true_fifth_sphere_latitudes_from_their_bishop_frames import interpolate
+        return recover_gram(actual,grid,cylinder,r,output,full_jets[0],times,contact,DiskFields(),interpolate)
     completed=list(root.rglob('five-band-physical-latitude-corrections-with-signed-foot-constraints.npz'))
     if completed:
         if len(completed)!=1:raise ValueError('ambiguous attained finite-cone latitude field')
