@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-an-extra-weight-half-prime-in-the-actual-imaginary-character**](results/R2119-an-extra-weight-half-prime-in-the-actual-imaginary-character.md) 已证明。对 p≡9 mod16 的全部素级二进 Eisenstein 形式及其 p 扭，实际虚符号中允许一个二类投影阶恰为二的奇素数或判别式八，再添任意多权小于 e 的素数（e=1 另有互反条件）。所有这类虚扭的中心值均非零，实际符号域上不增秩。相应的实扭也得到精确秩。
+
+两个及以上重素因子或二类投影平凡的素因子仍可能出现。尚须强制原点在相应反不变部分给出非挠点，或把不增秩与标记的局部约束结合。 把 1728 相遇符号降到 Q(√−p) 的射线类特征，检验其对重素因子的限制。
+
 [**R2119-simple-cusp-zeros-for-actual-full-markings-including-small-inertia-and-inner-twists**](results/R2119-simple-cusp-zeros-for-actual-full-markings-including-small-inertia-and-inner-twists.md) 已证明。在非 CM 秩一旋转范围内，所有实际满标记在每个有限处都满足一个逐盘非恒定的对数方程，每个几何尖点均为简单零，并给出归一极点深度界。包括 p 处小惯性及 p² 级内扭，作用按同一实际特征匹配。
 
 一阶系数非零仍允许其在不同真实极点有很高的赋值。须限制它们的总和，或利用同一方程在整点圆盘的约束。 研究多个实际旋转支撑是否固定相同比例，并推导可计算的反射素数条件。
