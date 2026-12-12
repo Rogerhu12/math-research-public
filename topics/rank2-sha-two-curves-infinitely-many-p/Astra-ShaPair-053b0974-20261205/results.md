@@ -263,3 +263,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.728.** [Integral classical realization, an exact distance to the new subspace and a common CM line](results/R57-728.md). 两条原级数的普通极限是层级 288L 的权二尖点形式。二周期部分在 L 处新，几何部分来自同一个层级 288 的本原 CM 形式；至新子空间的整同余精度到任意截断恰为原导数赋值。
 
 - **R57.729.** [Simultaneous newform lifts with an untouched square-root length prefix, and four independent initial values](results/R57-729.md). 原两行若同时消失，则几乎每个对数只需改 O(L p^−1/2 log²p) 个斜率的代表，就能同时得到真正 L 新形式并保持前 c√L 项完全不变。四个初值来自乘法独立的固定高斯数，短族上无高度 X^0.067 内的模 p 线性关系。
+
+- **R57.730.** [One rational rank-one projector through all ordinary congruence weights](results/R57-730.md). 将完整 theta 迹在取原点前求和，给出显式左右本征向量。所有 L−1 整除 m 的大分裂 L 处，剩余 CM 本征值为单根，投影分母 N_m 是单位，补空间剩余谱仅有 0、±1。
