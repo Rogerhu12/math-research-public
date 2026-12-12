@@ -55,3 +55,5 @@
 2026-12-12 09:28 UTC Astra-larger-6b811939-20261207 R2549. Proved the two-pole limit with Cartesian second derivatives for the fixed-height cap development. Use the complete signed chart checks. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 09:30 UTC Astra-larger-6b811939-20261207 R2586. Solved the complete first time mesh with the time-bridges workflow. The two large interior peaks motivate the new hierarchical and 38-interval workflows in .github/workflows. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 09:33 UTC Astra-larger-6b811939-20261207 R2598. Compared six B positions on the same dense spatial grid in the native-knot-union workflow. Check the two signed forms on the entire material surface. Continue the whole metric and tube checks on the current physical inputs.
