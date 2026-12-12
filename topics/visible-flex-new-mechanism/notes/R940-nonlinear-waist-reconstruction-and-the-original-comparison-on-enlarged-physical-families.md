@@ -552,3 +552,27 @@ The stages below use one reference disk each. The reference and its tensor can m
 Maximum of the best relative directional gradient discrepancies 2.584696e-8. Final shared data, in the order of the common log scale, the waist coefficients followed by the log square root of the polar determinant, are $(-0.0199666894,0.280686434,-0.609513855,0.537806040,-0.154078789,0.120712852,-0.0531025406,-0.507690606)$. The smallest sampled divided area is 0.40914254. Finite stages give neither an all-time path nor a reach bound.
 
 After the last stage the interior focal peak is in the newly inserted slot 4. On the boundary, a direct evaluation of $R C |\sum k_j\cos(4j\phi)|/(\exp(s) q(\phi))$ at $\phi=12638\pi/40000$ in the same slot gives approximately $1.07458$. Here $s$ is the shared log scale. Inserting both new physical shapes exposes the importance of fitting their true seam curvature along with the whole shoulder.
+
+## Nonlinear correction of the three relative metric entries with a common spatial scale
+
+**Numerical evidence.** Use the higher-frequency five physical disks, now adding a common log scale as the first variable. In each trial take the actual nonlinear change of the three metric entries in the old whitening frame, subtract the linearized change and propagate the remainder through the derivatives of the spectral penalties. Apply the transposed position Jacobians to this new right side. Solve with the same factored matrix of the joint step. Test the resulting curved step against the straight one in the actual nonlinear objective, including the geometry penalties and the sign-orbit mark. In the two stages 32 out of 46 and 40 out of 55 accepted steps respectively used this correction.
+
+Use [script](https://github.com/Rogerhu12/math-research-public/blob/5628d0ae7d7ad7e2a1a699830423783a16d8c793/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/5628d0ae7d7ad7e2a1a699830423783a16d8c793/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48914781564. Input annulus/pivot-1.npz SHA-256 6ebe3cdcfa7e8220de7d129c98285f0291a9f98ad93318ba449b001d2e20b427 from archive 16585753769 SHA-256 65a1ea8357e8bb1d5be41e62be8f2a6f83c0385cb58d6e4ee44c67c51fc80579. Output archive 16591609886 SHA-256 40b4a963cd5182d52fc14dfba24f97036227018878e629c438dff154e222258a. pivot-0.npz SHA-256 34eb20b2e7bd5d36c57d65f8e0c72944ab6be350c23c6c7a5bf5789c14feb500, pivot-1.npz SHA-256 2d959f06f44fd4ee110635af8f6cd930e263221be313b131e4134fcf837cfb5a. 
+
+The stages below use one reference disk each. The reference and its tensor can move between stages. The first line uses the input. These are independent checks at 267 angles and 19 radial sites per span. Focal checks use 0.29872. The last two columns apply only to position zero.
+
+|stage|worst index|peak relative Gram|$v$|$\phi$|focal index|focal ratio|$v$|$\phi$|radius|orbit bound|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|input|9|0.00039132631|0.029835579|0.22325334|9|0.9858873|0.01747042|0.1418974|1.493063744|0.8978841107|
+|0|9|0.00038353843|0.027519789|0.18570442|18|0.9875592|0.01631253|0.000000|1.492981356|0.8977993890|
+|1|9|0.00022708005|0.029835579|0.17944627|9|0.9844943|0.0001507368|1.274623|1.492844603|0.8978000468|
+
+Maximum of the best relative directional gradient discrepancies 7.744379e-9. Final shared data, in the order of the common log scale, the waist coefficients followed by the log square root of the polar determinant, are $(-0.0274926245,0.260721505,-0.302431226,-0.0282038103,0.513463566,-0.318987833,0.0756922361,-0.0349151766,0.0803310004,-0.474103300)$. The smallest sampled divided area is 0.41320866. Finite stages give neither an all-time path nor a reach bound.
+
+The last marked orbit was at $v=.00436126316,\phi=0$, with the waist alone giving $.897757369$ approximately. The apparent curvature reserve in the table is misleading because the first radial sample is interior. At the middle pose on the waist the absolute radial curvature times the tested radius is
+$$
+ \frac{R C|\sum k_j|}{\exp(s)(1+\sum w_j)}
+ \simeq\frac{.29872\cdot1.0477\cdot.24567026134}{.97288185806\cdot.07397782026}
+ \simeq1.06830
+$$
+at angle zero, with $s$ the shared log scale. At $\pi/2$ slots 0 and 9 likewise give $1.06796$ and $1.05663$. These direct evaluations use the boundary jets of exactly the saved parameters. Thus the lower interior metric error of 227.1 ppm does not provide a tube of the requested radius. Include the exact left boundary among both fitting and independent nodes.

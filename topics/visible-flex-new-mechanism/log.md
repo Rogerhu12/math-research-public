@@ -489,3 +489,5 @@
 - 2026-12-12 02:43:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿加两独立实盘](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#inserting-two-physical-disks-on-the-near-side-of-the-five-position-clock) 九姿先锁中心谱.006008再放开到.002395，新4号腰焦1.07458。
 
 [两步物理球](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#the-complete-normal-tube-of-the-two-step-normal-field-sphere)已严过全时D₀/10管及两个末标。[另一末球材料环](results/R940-the-oriented-tangent-differential-of-a-prescribed-material-normal-has-a-regular-reconstruction-and-a-finite-winding-test-across-parabolic-folds.md#a-strict-winding-of-minus-one-across-a-whole-annulus-of-the-joint-physical-world)全宽2⁻¹⁵绕−1；一ppm须有贯环的真实边法喷或材图改变。另十阶球的新面积纬钟及实体变化使正质量差.56381到.45294，但独立时空焦1.01730。
+
+- 2026-12-12 02:43:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[共同尺度及非线性改步](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#nonlinear-correction-of-the-three-relative-metric-entries-with-a-common-spatial-scale) 独网谱.00022708，内焦.98450但真腰1.06830。已在全腰保留边节点。
