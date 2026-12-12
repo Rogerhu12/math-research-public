@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1313d34c33b043a7b4e897d80d9f3a9d3530c0af
+最近读过的提交：30d6ce9492da9f986cb13da077902b553b821cee
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -29,10 +29,10 @@
 
 ## 新增数学结论
 
-### R2217：Exact horizontal truncation of the usual primary groups in one two-generator anticyclotomic field
-
-任意选定大分裂素数及有限精度 $b(p)$，一个至多双生成反圆分扩张的反射域 $B$ 有整个限制核恰为 $\bigoplus_p\Sha[p^{b(p)}]$，逐素数均有限。精度盖过有限约化指数时原通常像规范等于完全可除部。非正规点域也可同时捕获各型指定截断并界核指数。[完整证明](results/R2217-exact-horizontal-truncation-of-the-usual-primary-groups-in-one-two-generator-anticyclotomic-field.md)。
-
 ### R2218：Primitive mixed denominator ideals and the exact loss on return to one division slot
 
 将 R2155 的原始点理想扩到所有双阶 $(\pi^m,\bar\pi^b)$ 完全标记。满双除点域的投影类恰为原 $\pi$ 点类延拓，降回单槽为 $p^{b-1}(p-1)$ 倍，对角至多留阶 $p$。三挠平移给不交支撑的同一点类代表，在正密度素数上每份对角支撑都含惰性奇重因子。[完整证明](results/R2218-primitive-mixed-denominator-ideals-and-the-exact-loss-on-return-to-one-division-slot.md)。
+
+### R2219：The same global scalar in the inert Rubin quotient and every primitive wild tame angle
+
+匹配 Néron 微分及 Betti 周期后，$225/5625$ 的固定旧向量比 $\kappa$ 同时控制所有合法角的本原偶导野层 Hecke 比。零温和角上整个 Rubin 比值是 $\kappa(D_C/D_R)^2$，其余给逐支亚纯插值，两行在每支充分深的本原偶导层皆非零。[完整证明](results/R2219-the-same-global-scalar-in-the-inert-rubin-quotient-and-every-primitive-wild-tame-angle.md)。
