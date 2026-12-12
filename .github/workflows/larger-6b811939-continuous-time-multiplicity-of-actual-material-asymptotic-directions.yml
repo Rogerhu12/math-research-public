@@ -1,0 +1,302 @@
+name: Certify repeated real characteristic clocks in the free common metric pencil on the actual sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-continuous-time-multiplicity-of-actual-material-asymptotic-directions.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3,4]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          contacts=0e73548f5b84ad27852cb30aba9c541c0dce5ec3
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$contacts"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$contacts:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2261.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          source=Path('r2261.yml').read_text()
+          for n,t in [('contactbase.py','LOCKED_CONTACT'),('price.py','EXACT_SPLINE_PRICE')]:
+              z=source.split("cat > "+n+" <<'"+t+"'\n",1)[1].split("\n          "+t,1)[0]
+              Path(n).write_text(textwrap.dedent(z)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16571119148
+          run-id: 48881650974
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/witness
+      - name: Scan both quadratic forms and certify the strongest shoulder obstructions
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > exact_cone.py <<'EXACTCONE'
+          """All angular generators at one clock, followed by a 320-bit price for fixed material contacts."""
+          import hashlib,inspect,json,sys
+          from pathlib import Path
+          import numpy as np
+          from flint import arb,ctx
+          import contactbase as E
+          import price as P
+          import fixed_local as S
+          import curved as C
+          from timecurv import repaired
+          
+          def dot(x,y):return np.sum(x*y,axis=-1)
+          def screen(ts):
+              L,curve=C.previous()
+              S.L0=repaired(S.L0,S.d,S.k);S.Lo=repaired(S.Lo,S.Do,S.Ko);L=repaired(L,59,32)
+              x=S.X*(1-np.cos(np.linspace(.001,np.pi-.001,149)))/2
+              q=np.linspace(.0002,np.pi/2-.0002,131)
+              op=S.operators((x,np.array([.64]),q),L,59,32)
+              orient=lambda a:np.stack((a[...,1,1],-a[...,0,1],-a[...,0,1],a[...,0,0]),axis=-1).reshape(a.shape)
+              def calc(t):
+                  j=(op.baseline(t)+op.real(curve(t)))[:-1]
+                  dr=j[:,:,1:3];g=dr@dr.swapaxes(-1,-2);n=np.cross(dr[:,:,0],dr[:,:,1]);n/=np.linalg.norm(n,axis=-1)[...,None]
+                  a,b,c=[dot(n,j[:,:,k]) for k in (3,4,5)]
+                  return g,np.stack((a,b,b,c),axis=-1).reshape(g.shape)
+              g0,b0=calc(0.)
+              W=np.linalg.inv(np.linalg.cholesky(g0))
+              def white(a):return W@a@W.swapaxes(-1,-2)
+              out=[]
+              for it,t in enumerate(ts[1:],1):
+                  gt,bt=calc(t);R=white(gt-g0)*1.e9
+                  forms=[white(b0-bt),white(b0+bt)]
+                  hi=[];lo=[];sign=[]
+                  for Q in forms:
+                      e=np.linalg.eigvalsh(Q);lo.append(e[...,0]);hi.append(e[...,1])
+                      sign.append((e[...,0]>1.e-8).astype(int)-(e[...,1]<-1.e-8).astype(int))
+                  both=sign[0]*sign[1];val=np.zeros(R.shape[:2]);kind=np.full(val.shape,-1)
+                  for j in (0,1):
+                      Y=sign[j][...,None,None]*orient(forms[1-j])
+                      cost=dot(dot(Y,R),np.ones(2))/np.maximum(1.e-14,np.abs(np.linalg.eigvalsh(Y)).sum(axis=-1))
+                      take=cost>val;val[take]=cost[take];kind[take]=j
+                  sr=both[...,None,None]*R;ev,V=np.linalg.eigh(sr);take=(both!=0)&(ev[...,1]>val);val[take]=ev[...,1][take];kind[take]=2
+                  cases=[]
+                  for idx in np.argsort(val.ravel())[::-1]:
+                      i,j=np.unravel_index(idx,val.shape)
+                      if val[i,j]<.00001:break
+                      if any(max(abs(i-a[0]),abs(j-a[1]))<6 for a in cases):continue
+                      cases.append([int(i),int(j),int(kind[i,j]),float(val[i,j]),float(x[i]),float(q[j]),V[i,j,:,1].tolist()])
+                      if len(cases)==3:break
+                  out.append(cases)
+                  print('ONE_CLOCK_SCREEN',t,float(val.max()),int((val>.01).sum()),int((val>.1).sum()),flush=True)
+              return out
+          def old():
+              s=inspect.getsource(E.jet_old)
+              a='total=arb(0)';b='total+=ex(u)*d*ang+ex(v)*p*der';assert s.count(a)==s.count(b)==1
+              s=s.replace(a,'total=[arb(0)]*5')
+              ind=next(l for l in s.splitlines() if b in l).split(b)[0]
+              n=['dd=sum(j*(j-1)*c*s**(j-2) for j,c in enumerate(co) if j>=2)/(h*h)',
+                 'for n,vv in enumerate((d*ang,p*der,dd*ang,d*der,-m*m*p*ang)):total[n]+=vv']
+              s=s.replace(b,('\n'+ind).join(n))
+              env=E.__dict__.copy();exec(s,env)
+              return env['jet_old']
+          def series(raw,x,q):
+              X=E.ex(S.X);r=2*E.ex(x)/X-1;T=[arb(1),r];D=[arb(0),arb(1)];DD=[arb(0),arb(0)]
+              for k in range(2,75):
+                  DD.append(4*D[-1]+2*r*DD[-1]-DD[-2]);D.append(2*T[-1]+2*r*D[-1]-D[-2]);T.append(2*r*T[-1]-T[-2])
+              out=[]
+              for h,fields in enumerate(raw):
+                  sums=[arb(0)]*5
+                  for m,c in fields.items():
+                      arg=E.ex(q)*m
+                      sn,cs=arg.sin(),arg.cos()
+                      a,b=(sn,m*cs) if h==1 else (cs,-m*sn)
+                      p=E.dot(c,T);d=2/X*E.dot(c,D);dd=4/(X*X)*E.dot(c,DD)
+                      for i,z in enumerate((d*a,p*b,dd*a,d*b,-m*m*p*a)):sums[i]+=z
+                  out.append(sums)
+              return out
+          def sumjets(jet,coeff,x,q,t):
+              a=jet(t,x,q,0.,0.)
+              for row in coeff[:3]:
+                  b=series(row,x,q);a=[[x+y for x,y in zip(i,j)] for i,j in zip(a,b)]
+              u,v,uu,uv,vv=map(list,zip(*a))
+              N=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]];l=E.dot(N,N).sqrt();N=[z/l for z in N]
+              return [E.dot(u,u),E.dot(u,v),E.dot(v,v)],[E.dot(N,z) for z in (uu,uv,vv)]
+          def eig(a):
+              p,b,r=a;d=((p-r)**2+4*b*b).sqrt();return [(p+r-d)/2,(p+r+d)/2]
+          def exact_case(t,case,jet,b0,bt):
+              i,j,kind,sample,x,q,wv=case
+              gg,b=sumjets(jet,b0,x,q,0.);g,bb=sumjets(jet,bt,x,q,t)
+              a=1/gg[0].sqrt();c=1/(gg[2]-gg[1]**2/gg[0]).sqrt();u=-gg[1]/gg[0]*c
+              def white(a0):
+                  h,m,l=a0
+                  return [a*a*h,a*(u*h+c*m),u*u*h+2*u*c*m+c*c*l]
+              R=white([i-j for i,j in zip(g,gg)])
+              forms=[white([i+s*j for i,j in zip(b,bb)]) for s in (-1,1)]
+              def sign(z):
+                  e=eig(z)
+                  return 1 if e[0]>0 else (-1 if e[1]<0 else 0)
+              if kind in (0,1):
+                  s=sign(forms[kind]);assert s
+                  d,f,e=forms[1-kind];Y=[s*e,-s*f,s*d];den=sum(abs(v) for v in eig(Y))
+                  val=(Y[0]*R[0]+2*Y[1]*R[1]+Y[2]*R[2])/den
+              else:
+                  s=sign(forms[0])*sign(forms[1]);assert s
+                  u,v=map(E.ex,wv);val=s*(u*u*R[0]+2*u*v*R[1]+v*v*R[2])/(u*u+v*v)
+              bound=val*10**9
+              return dict(t=t,x=x,q=q,kind=kind,lower=float(np.nextafter(float(bound.lower()),-np.inf)),upper=float(np.nextafter(float(bound.upper()),np.inf)),
+                          sample=sample,eig=[[str(e) for e in eig(y)] for y in forms])
+          def main(part):
+              sets=[[0.,.015225383132953851,5/256,6/256,.03125,.0625,.09375],
+                    [0.,.125,.1875,.25,.2730435313490123,.375,.4375],
+                    [0.,.5,.51953125,.625,.75,.7566990905482439,.875,1.]]
+              ts=sets[part];ctx.prec=320
+              # Assemble exact dyadic maps before the floating point routine repairs
+              # its own copy of the maps for candidate selection.
+              cfg,bases,zs=P.model();frozen=E.exact_coefficients(ts,cfg,bases,zs)
+              rows=screen(ts);jet=old();out=[]
+              for i,cases in enumerate(rows,1):
+                  for p in cases:
+                      d=exact_case(ts[i],p,jet,frozen[0],frozen[i]);out.append(d)
+                      assert abs(d['lower']-p[3])<.002
+                      print('ONE_CLOCK_EXACT',part,ts[i],p[4],p[5],d['lower'],d['upper'],p[2],flush=True)
+              path=Path('one-clock-%d.json'%part);path.write_text(json.dumps(dict(times=ts,claims=out),separators=(',',':'))+'\n')
+              print('ONE_CLOCK_DONE',part,hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          EXACTCONE
+      - name: Locate real projective roots and certify distinct zero times on the exact material sphere
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cat > crossing.py <<'TIMEPENCIL'
+          """Scan the number of real zero clocks of one fixed material characteristic line and certify alternating signs for R2151."""
+          import hashlib,json,sys
+          from pathlib import Path
+          import numpy as np
+          from scipy.optimize import brentq
+          from flint import ctx
+          import exact_cone as X
+          S=X.S;E=X.E;P=X.P
+          def forms(z):
+              n=np.cross(z[...,1,:],z[...,2,:]);n/=np.linalg.norm(n,axis=-1)[...,None]
+              return np.einsum('...i,...ji->...j',n,z[...,3:6,:])
+          def blocks(v,cut):
+              ok=np.flatnonzero(abs(v)>cut)
+              if not len(ok):return []
+              pieces=np.split(ok,1+np.flatnonzero(np.signbit(v[ok][1:])!=np.signbit(v[ok][:-1])))
+              return [int(z[np.argmax(abs(v[z]))]) for z in pieces if len(z)]
+          def inspect_times(B):
+              a,b,c=B.T;mid=(a+c)/2;dif=(a-c)/2;rr=np.hypot(dif,b)
+              neg=abs(mid)<rr
+              if not neg.any():return 0,0.,0.,[]
+              arg=np.arctan2(b[neg],dif[neg]);dt=np.arccos(np.clip(-mid[neg]/rr[neg],-1,1))
+              roots=np.sort(np.unique(np.r_[0.,(arg+dt)/2%np.pi,(arg-dt)/2%np.pi,np.pi]))
+              ug=(roots[:-1]+roots[1:])/2;u,v=np.cos(ug),np.sin(ug);V=a[:,None]*u*u+2*b[:,None]*u*v+c[:,None]*v*v
+              # All sample-time sign vectors are constant between the ordered angular zeros.
+              signs=V>0;counts=np.sum(signs[1:]!=signs[:-1],axis=0)
+              keep=np.unique(np.r_[np.argsort(counts)[-7:],np.linspace(0,len(ug)-1,min(19,len(ug)),dtype=int)])
+              best=(0,0.,0.,[])
+              for k in keep:
+                  val=V[:,k];base=blocks(val,1.e-8)
+                  if len(base)<2:continue
+                  want=min(4,len(base));lo=0.;hi=np.max(abs(val))
+                  for _ in range(22):
+                      m=(lo+hi)/2
+                      if len(blocks(val,m))>=want:lo=m
+                      else:hi=m
+                  bb=blocks(val,.98*lo)
+                  z=(len(base)-1,float(lo),float(ug[k]),bb)
+                  if min(z[0],3)>min(best[0],3) or (min(z[0],3)==min(best[0],3) and z[1]>best[1]):best=z
+              return best
+          def jets_at(xx,qq,L,curve):
+              op=S.operators((np.array(xx),np.array([.5]),np.array(qq)),L,59,32)
+              def fn(t):
+                  z=op.baseline(float(t))+op.real(curve(float(t)))
+                  return forms(z[:len(xx)])
+              return fn
+          def family():
+              L,curve=X.C.previous();S.L0=X.repaired(S.L0,S.d,S.k);S.Lo=X.repaired(S.Lo,S.Do,S.Ko);L=X.repaired(L,59,32)
+              return L,curve
+          def price(B,dr):
+              u,v=dr;return B[...,0]*u*u+2*B[...,1]*u*v+B[...,2]*v*v
+          def signs_and_brackets(tset,x,q,ang,times,L,curve):
+              v=np.array([np.cos(ang),np.sin(ang)]);dx=1.e-4;dq=9.e-5
+              fn=jets_at([x-dx,x,x+dx],[q-dq,q,q+dq],L,curve)
+              def val(t):return float(price(fn(t)[1,1],v))
+              roots=[brentq(val,a,b,xtol=2.e-12) for a,b in zip(times,times[1:]) if val(a)*val(b)<0]
+              data=[]
+              for t in roots:
+                  B=fn(t);j=B[1,1];p=(j[0]*v[0]+j[1]*v[1],j[1]*v[0]+j[2]*v[1])
+                  dp=[2*p[1],-2*p[0]]
+                  ds=[(price(B[2,1],v)-price(B[0,1],v))/(2*dx),(price(B[1,2],v)-price(B[1,0],v))/(2*dq)]
+                  data.append((np.array(dp),np.array(ds)))
+              pairs=[[a,b,float(data[a][0]@data[b][1]-data[b][0]@data[a][1])] for a in range(len(data)) for b in range(a)]
+              return roots,pairs
+          def main(part):
+              bands=[(.003,.25),(.25,.85),(.85,1.50),(1.50,2.45),(2.45,3.19)]
+              lo,hi=bands[part];xx=np.linspace(lo,hi,23);qs=np.linspace(.004,np.pi/2-.004,29)
+              ts=np.unique(np.r_[np.linspace(0,1,193),.015225383132953851,5/256,.2730435313490123,.51953125,.703125,.7566990905482439])
+              cfg,bases,zs=P.model();L,curve=family();fn=jets_at(xx,qs,L,curve);B=np.stack([fn(t) for t in ts]);ranks=[];cand=[]
+              for i,x in enumerate(xx):
+                  for j,q in enumerate(qs):
+                      n,s,a,idx=inspect_times(B[:,i,j]);ranks.append(n)
+                      if n>=1:cand.append((min(n,3),s,n,i,j,a,idx))
+              cand.sort(reverse=True,key=lambda v:(v[0],v[1]));chosen=[]
+              for c in cand:
+                  if all(abs(c[3]-z[3])+abs(c[4]-z[4])>=4 for z in chosen):chosen.append(c)
+                  if len(chosen)==3:break
+              et=sorted({0.}|{float(ts[k]) for c in chosen for k in c[-1]})
+              ctx.prec=320;frozen=E.exact_coefficients(et,cfg[:3],bases[:3],zs[:3]);coeff=dict(zip(et,frozen));jet=X.old();records=[]
+              for _,s,n,i,j,a,idx in chosen:
+                  x=float(xx[i]);q=float(qs[j]);u,v=E.ex(np.cos(a)),E.ex(np.sin(a));sample_times=[float(ts[k]) for k in idx];vals=[];sg=[]
+                  for t in sample_times:
+                      _,b=X.sumjets(jet,coeff[t],x,q,t);w=u*u*b[0]+2*u*v*b[1]+v*v*b[2]
+                      assert w>0 or w<0,(x,q,t,w);sg.append(1 if w>0 else -1)
+                      vals.append([float(np.nextafter(float(w.lower()),-np.inf)),float(np.nextafter(float(w.upper()),np.inf))])
+                  assert np.all(np.diff(sg)!=0)
+                  roots,brackets=signs_and_brackets(ts,x,q,a,sample_times,L,curve)
+                  row=dict(x=x,q=q,dir=[float(u.mid()),float(v.mid())],sample_count=n,strict_count=len(sg)-1,t=sample_times,values=vals,approx_roots=roots,approx_brackets=brackets)
+                  records.append(row);print('TRUE_CROSSING',part,json.dumps(row,separators=(',',':')),flush=True)
+              out=Path('crossing-%d.json'%part);report=dict(part=part,n=len(ranks),atleast=[int((np.asarray(ranks)>=k).sum()) for k in range(1,7)],records=records)
+              out.write_text(json.dumps(report,separators=(',',':'))+'\n');print('CROSSING_DONE',part,report['atleast'],hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          TIMEPENCIL
+          python -u crossing.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2459-physical-multitime-characteristics-${{ matrix.part }}
+          path: ${{ runner.temp }}/crossing-${{ matrix.part }}.json
