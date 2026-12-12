@@ -63,3 +63,5 @@
 2026-12-12 05:45 UTC Astra-larger-6b811939-20261207 R2454. Subtracted the scalar transport equation before scaling the Codazzi system. This yields genuine deformations on a closed band even for infinite-order monotone degeneracy with no upper bound on the logarithmic derivative. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 05:46 UTC Astra-larger-6b811939-20261207 R2443. Extended finite spacetime jets by an explicit small weighted enclosing ball problem and an odd reflection. Gave an actual whole-domain transfer estimate using surface amplitude, surface gradient and a global Hessian bound. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 05:46 UTC Astra-larger-6b811939-20261207 R2445. Eliminated the angular tensor conditions of an isometric-core blend in favor of quadratic slope tests and the exact signed curvature interval for the profile acceleration. Continue the whole metric and tube checks on the current physical inputs.

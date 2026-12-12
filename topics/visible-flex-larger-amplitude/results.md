@@ -49,3 +49,5 @@
 - [R2454](results/R2454-an-entire-isometric-band-with-arbitrarily-flat-curvature-degeneracy.md) 固定原面，任取一段非特征负侧弧，K=−b(n)²a，a 光滑正、b 单调趋零，可任意阶甚至无限阶退化。可在弧内指定小的二型变动并封六个周期，得整圈单侧正宽等距运动。
 
 - [R2443](results/R2443-constructing-one-physical-movie-from-bounded-spacetime-jets.md) 四维有限位置一喷可用精确 Lipschitz 延拓与对称平滑实现，值与梯度归结为至多五活动点加权包围球。给出网格到全时度量估计，以及只需物面上幅度和梯度的厚度界。
+
+- [R2445](results/R2445-true-radial-profile-conditions.md) 对任一有限等距核的径向接合，Gram 约束等价于对数斜率的二次不等式。固定斜率后，曲率约束等价于加速度的闭区间，含角向主子式为零时的条件。
