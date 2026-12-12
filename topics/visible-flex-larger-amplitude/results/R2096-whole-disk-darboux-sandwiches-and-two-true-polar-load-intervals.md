@@ -5,7 +5,7 @@
 | Clock | Material time | Lower bound for $1-\lVert dz\rVert_g^2$ on the rim | Upper bound for $\lvert\partial_nz\rvert$ on the rim | True signed outgoing load |
 | --- | --- | ---: | ---: | --- |
 | 30 | $.45099143\ldots$ | .1432538 | .925549 | $[-2.027173,-1.999721]$ |
-| 32 | $.5$ | .1516194 | .921076 | $[-2.161930,-2.134838]$ |
+| 32 | $.5-2^{-54}$ | .1516194 | .921076 | $[-2.161930,-2.134838]$ |
 
 **Whole-disk inequalities.** Restore the exact binary64 coefficients of the two R2076 centre heights $Z$ and their zero-trace responses $w$. Both $Z+\delta w$ and $Z-\delta w$ have precisely the R2052 section-1 Dirichlet data, including its chosen midpoint. In the regular polar frame let $D=\det g$, $f_{ij}=(X_1\times X_2)\cdot X_{ij}$ for the fixed initial physical metric chart and $n_K=f_{11}f_{22}-f_{12}^2$. Then $K=n_K/D^2$. For either candidate $h$ put $H=D\nabla^2_g h$ and $e=D(1-|dh|_g^2)$. The numerator of the Darboux sign test is
 $$
