@@ -395,3 +395,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.794.** [A single primitive with exact local indices on both types throughout an interval](results/R57-794.md). 一个长度为 O(X) 的正整系数组合在 p≤X 的所有充分大素数上、每个截断精确检出原指数，已知精度损失的对数和 O(X log X)。所有移位的公共高斯分母对数只有 O(log² X)。
 
 - **R57.795.** [The exact size order of the large split denominator cost in the consecutive angular construction](results/R57-795.md). R792 的具体 G、W 在两条原行上的前 N 阶，仅大于角参数上限的分裂素数所给对数分母就达 Θ(N²)。结论已包含真实 theta 导数、分母和坐标换回的抵消。
+
+- **R57.796.** [A superfactorial cost for arbitrary sparse sums of short angles in the actual primitives](results/R57-796.md). 不要求连续标签或正权，在两种短角集内证明原 G、W 的大分裂分母对数至少为常数乘 N log N loglog N，处理了多个标签在同一素数消去的情形。
