@@ -1250,6 +1250,7 @@ def parallel_movie(cfg0,cfg,V,K,n,scale,report,weights,shared):
         print('ACTUAL EQUATOR-PRESERVING PARALLEL AND AXIAL TWO-MOMENT MOVIE',json.dumps(out),flush=True)
 
 def enclose_expanded_initial(options,root,out,cfg,V,K,n,scale,old):
+    from r940_integrate_the_area_and_total_mean_curvature_of_the_actual_calibrated_sphere_with_directed_gauss_remainders import split_bernstein
     spec=options['expanded_initial'];nt=options['quadrant'];dg=options['angular_order']
     cfg.update(L=A(str(cfg['length'])),C=A(str(cfg['perimeter_scale'])),k0=A(1),
                top=max(2*cfg['modes']+1,4*cfg['seam_order'],2*n),mesh=[A(str(z)) for z in cfg['knots']])
@@ -1287,7 +1288,7 @@ def enclose_expanded_initial(options,root,out,cfg,V,K,n,scale,old):
             if len(remaining)<10:remaining.append([j,k,vr,float(m),str(ub.sqrt()*2),'enclosure'])
             return
         if rad<spec['radial_depth'] and (rad<4 or ang>=spec['angular_depth'] or rad<=ang+3):
-            parts=[src.split(row) for row in P]
+            parts=[split_bernstein(row) for row in P]
             v0,v1=vr;vm=(v0+v1)/2;depths[0]=max(depths[0],rad+1)
             visit([x[0] for x in parts],lo,hi,rad+1,ang,j,k,[v0,vm])
             visit([x[1] for x in parts],lo,hi,rad+1,ang,j,k,[vm,v1])
