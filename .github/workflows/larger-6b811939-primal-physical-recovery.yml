@@ -1,0 +1,406 @@
+name: Optimize the two even cell potentials on actual moving annuli and reconstruct the normal field
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/larger-6b811939-primal-physical-recovery.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spherical:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3,4,5,6]
+      max-parallel: 5
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      WORD: '0'
+      SECTION: ${{ matrix.part }}
+      PART: waist
+      ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
+      NEW_SOURCE: 4bbba21482cfb18e678bb6d21d0796d76746d2f1
+      LAST_READ: 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Partial pull, compare all three rules, and restore exact source
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
+          export GIT_CONFIG_VALUE_0
+          git clone --quiet --depth=32 --filter=blob:none --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" source
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess
+          from base64 import b64decode
+          from urllib.request import Request,urlopen
+          def fetch(oid):
+              req=Request("https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,
+                          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              with urlopen(req,timeout=60) as f: obj=json.load(f)
+              assert 0<obj["size"]<100000,(oid,obj["size"])
+              raw=b64decode(obj["content"])
+              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
+              return raw
+          rules={"README.md":"6ca87415936647a893e6ea85735f96498077e27f","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          rules["README.md"]="aaab1fabd751117ca136844e2163e6442ee15917"
+          pathlib.Path("rules.json").write_text(json.dumps(rules))
+          pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
+          package=json.loads(fetch(os.environ["NEW_SOURCE"]))
+          for path,code in package.items():
+              assert path in ("coupled.py","cap_rim.py","fixed_dirichlet_cap.py")
+              pathlib.Path(path).write_text(code)
+          PY
+          python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
+          import json
+          for path in json.load(open("rules.json")): print("/"+path)
+          PY
+          git -C source checkout --quiet main
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin "$(cat old-read)"
+          cat > read_rules.py <<'PY'
+          import datetime,json,pathlib,subprocess
+          def git(*a): return subprocess.check_output(["git","-C","source",*a],text=True).strip()
+          old=pathlib.Path("old-read").read_text().strip()
+          git("pull","--quiet","--rebase","origin","main")
+          new=git("rev-parse","HEAD")
+          rules=json.load(open("rules.json"))
+          for path,expected in rules.items():
+              actual=git("rev-parse",new+":"+path)
+              diff=git("diff",old,new,"--",path)
+              if diff: print(diff,flush=True)
+              assert actual==git("rev-parse",old+":"+path) and actual.startswith(expected),(path,actual,expected)
+          print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
+          pathlib.Path("old-read").write_text(new+"\n")
+          PY
+          python read_rules.py
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin a1c4f270894a104e87c19379f30bddcac8bb375f
+          git -C source show a1c4f270894a104e87c19379f30bddcac8bb375f:topics/visible-flex-larger-amplitude/scripts/r1600/directed_geometry.py > directed_geometry.py
+          test "$(git hash-object directed_geometry.py)" = "599883ee447ad5cc1875674d2ee712b32bc98396"
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 535e5befde9951b516aec5aa8d0aaa277bb2fe8c
+          git -C source show 535e5befde9951b516aec5aa8d0aaa277bb2fe8c:topics/visible-flex-larger-amplitude/scripts/r1736/selected-endpoint-certificate.json > selected.json
+          test "$(git hash-object selected.json)" = "955068b2feaae8c500e1cb375d900f0c0fdadb8d"
+          python - <<'PY'
+          import pathlib,json
+          pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
+          PY
+          python -m py_compile coupled.py directed_geometry.py actual_endpoints.py
+          pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3 jax[cpu]==0.4.38
+      - name: Reconstruct true initial and later jets at the same labels of the moving height chart
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat > height_main.py <<'HEIGHTCORE'
+          """True height coordinates for R2151; compute jets at the moving material labels before evaluating the initial metric."""
+          from functools import lru_cache
+          from scipy.interpolate import PchipInterpolator
+          from numpy.polynomial.chebyshev import chebder,chebvander
+          
+          @lru_cache(None)
+          def radial_state(t):
+              U,_=movie(t);ft=guess(t);co=np.zeros((60,58,3))
+              for L,z,D in [(L0,ft[0]*zinit,d),(Lo,ft[1:]@zold,Do),(Lprev,oldZ(t),59)]:
+                  for axis,sl in enumerate(sep(L)):
+                      o=sl.start
+                      for m in modes(L,axis):
+                          n=L[m].shape[1];co[:D+1,m,axis]+=(L[m]@z[o:o+n])[:D+1];o+=n
+                      assert o==sl.stop
+              return U,[chebder(co,m=n,scl=2/X,axis=0) for n in range(3)]
+          def pair(x,q,t):
+              shape=np.broadcast_shapes(np.shape(x),np.shape(q))
+              x,q=[np.broadcast_to(z,shape).ravel() for z in (x,q)];old,coeff=radial_state(t);out=[]
+              for start in range(0,len(x),720):
+                  r=x[start:start+720];a=q[start:start+720];nt=len(r)
+                  U=sample(xk,old,r,False);m=np.arange(58);c=np.cos(a[:,None]*m);s=np.sin(a[:,None]*m)
+                  result=np.empty((nt,6,3));cv=chebvander(2*r/X-1,59)
+                  for ax in range(3):
+                      p=s if ax==1 else c;dp=m*(c if ax==1 else -s)
+                      for j,der in enumerate((0,1,0,2,1,0)):
+                          trig=(dp if j in (2,4) else p)
+                          oldpart=np.sum(U[:,j,:,ax]*trig[:,:26],axis=1)
+                          new=cv[:,:60-der]@coeff[der][:,:,ax]
+                          if j==5:new=-new*(m*m)
+                          result[:,j,ax]=oldpart+np.sum(new*trig,axis=1)
+                  out.append(result)
+              return np.concatenate(out).reshape(shape+(6,3))
+          def check(t):
+              x=np.array([.209,.786,1.312,1.527]);q=np.array([.02,.591,1.249])
+              for tm in [0.,t]:
+                  a,b=evaluate_grid(x,q,tm)
+                  assert np.max(abs(a-pair(x[:,None],q,tm)))<4.e-10
+          def material(z,q,t):
+              xx=np.linspace(0.,X,257)
+              old=pair(xx[:,None],q,t);hs=old[:,:,0,2];labels=[];counts=[]
+              for j in range(len(q)):
+                  a=hs[:,j];lo=np.flatnonzero((a[:-1]<=z[0])&(z[0]<a[1:]));hi=np.flatnonzero((a[:-1]<=z[-1])&(z[-1]<a[1:]))
+                  counts.append([len(lo),len(hi)])
+                  if not len(lo) or not len(hi):raise ValueError('no complete shoulder circle at this longitude')
+                  spans=[(i,k) for i in lo for k in hi if k>=i and np.min(np.diff(a[i:k+2]))>0.]
+                  if not spans:raise ValueError('no monotone shoulder crossing through the full height interval')
+                  i,k=spans[0];v=slice(i,k+2)
+                  labels.append(PchipInterpolator(a[v],xx[v])(z))
+              labels=np.array(labels).T;qq=np.broadcast_to(q,labels.shape);zz=np.broadcast_to(z[:,None],labels.shape)
+              for _ in range(3):
+                  F=pair(labels,qq,t);labels-=(F[:,:,0,2]-zz)/F[:,:,1,2]
+              F=pair(labels,qq,t);P=pair(labels,qq,0.)
+              err=float(np.max(abs(F[:,:,0,2]-zz)));assert err<2.e-12 and F[:,:,1,2].min()>0.
+              zx,zq,zxx,zxq,zqq=np.moveaxis(F[:,:,1:,2],-1,0);a=1/zx;b=-zq*a
+              aa=-zxx*a*a/zx;ab=-(zxx*a*b+zxq*a)/zx;bb=-(zxx*b*b+2*zxq*b+zqq)/zx
+              def reparam(Y):
+                  f,fx,fq,fxx,fxq,fqq=np.moveaxis(Y,-2,0)
+                  mul=lambda v,c:v*c[...,None]
+                  return np.stack((f,mul(fx,a),mul(fx,b)+fq,mul(fxx,a*a)+mul(fx,aa),
+                                   mul(fxx,a*b)+mul(fxq,a)+mul(fx,ab),mul(fxx,b*b)+2*mul(fxq,b)+fqq+mul(fx,bb)),axis=-2)
+              F=reparam(F);P=reparam(P);reserve=27*7.401e-9
+              old=F.copy();F[:,:,0,2]-=reserve*(zz-.148);F[:,:,1:,2]*=(1-reserve)
+              return F,P,old,dict(x=[float(labels.min()),float(labels.max())],root_counts=[np.min(counts,axis=0).tolist(),np.max(counts,axis=0).tolist()],height_error=err)
+          def taper(z,a,b,W):
+              u=np.clip(np.minimum((z-a)/W,(b-z)/W),0.,1.)
+              s=u**3*(10-15*u+6*u*u)
+              d=30*u*u*(1-u)**2/W*np.where(z<.5*(a+b),1.,-1.)
+              P=np.polynomial.Polynomial([0.,0.,0.,10.,-15.,6.]);prim=(P*P).integ()
+              left=W*prim(np.clip((z-a)/W,0.,1.));middle=np.clip(z-a-W,0.,b-a-2*W)
+              right=np.where(z>b-W,W*(prim(1.)-prim(np.clip((b-z)/W,0.,1.))),0.)
+              return s,d,left+middle+right
+          def squash(O,z,a,b,W,delta):
+              T,dT,I=taper(z,a,b,W)
+              F=O.copy();F[:,:,0,2]-=delta*I[:,None]
+              # z itself is the first coordinate in this physical chart.
+              F[:,:,1,2]-=delta*T[:,None]**2;F[:,:,3,2]-=2*delta*(T*dT)[:,None]
+              return F
+          def nullslopes(B):
+              ax=B[...,0,0];bx=B[...,0,1];cx=B[...,1,1];d=bx*bx-ax*cx
+              assert np.min(d)>0. and np.min(abs(cx))>1.e-12
+              return np.stack([(-bx+s*np.sqrt(d))/cx for s in (1.,-1.)],axis=-1)
+          def wave_first(theta,J,p):
+              Q=J.at[0,2:4].set(p[-1]*theta-J[0,1])
+              return jax.jacfwd(derivatives)(jnp.zeros(2),Q,p).T
+          first_batch=jax.jit(jax.vmap(wave_first,in_axes=(0,None,None)))
+          def derivative_fft(A,axis):
+              n=A.shape[axis];kw=np.fft.fftfreq(n,d=1/n);sh=[1,1];sh[axis]=n
+              return np.fft.ifft(np.fft.fft(A,axis=axis)*(1j*kw.reshape(sh)),axis=axis).real
+          def pack3(T):
+              return np.stack((T[...,0,0],np.sqrt(2)*T[...,0,1],T[...,1,1]),axis=-1)
+          def unpack3(v):
+              return np.stack((v[...,0],v[...,1]/np.sqrt(2),v[...,1]/np.sqrt(2),v[...,2]),axis=-1).reshape(v.shape[:-1]+(2,2))
+          def nuclear(v):
+              return np.maximum(abs(v[...,0]+v[...,2]),np.hypot(v[...,0]-v[...,2],np.sqrt(2)*v[...,1]))
+          def eigprice(v):
+              return .5*(abs(v[...,0]+v[...,2])+np.hypot(v[...,0]-v[...,2],np.sqrt(2)*v[...,1]))
+          def primitive(A,ax):
+              n=A.shape[ax];k=np.fft.fftfreq(n,d=1./n);k[0]=1
+              idx=[1,1];idx[ax]=n
+              spec=np.fft.fft(A,axis=ax)/(1j*k.reshape(idx))
+              if ax==0:spec[0,:]=0.
+              else:spec[:,0]=0.
+              return np.fft.ifft(spec,axis=ax).real
+          
+          def primal(X,Y,P,Q,off,D,invL,C,M0,Rm,h):
+              from scipy.optimize import minimize
+              n=len(X); N=n*n
+              T=np.linalg.inv(M0).T@invL@C
+              G=T.swapaxes(-1,-2)@T
+              e,g,u=G[...,0,0],G[...,1,1],G[...,0,1]
+              co=u/np.sqrt(e*g)
+              co2=co**2;si2=np.maximum(1-co2,1.e-20)
+              white=paired(M0,Rm)
+              rev=(-np.arange(n))%n;odd=.5*(white-white[rev][:,rev]);even=white-odd
+              S=paired(T.swapaxes(-1,-2),odd)
+              rr,ss=S[...,0,0]*.5,S[...,1,1]*.5
+              H=(derivative_fft(rr,1)+derivative_fft(ss,0))/D
+              m=H.mean(axis=1,keepdims=True)-H.mean()
+              l=H.mean(axis=0,keepdims=True)-H.mean()
+              a,d=C[...,1,0],C[...,0,1]
+              cm=-np.mean(a*m+d*l)
+              baseR=(1+a)*primitive(l,1)+primitive(d*l,1)+cm*primitive(d,1)
+              baseS=(1+d)*primitive(m,0)+primitive(a*m,0)+cm*primitive(a,0)
+              report=[]
+              sample=np.ix_(np.arange(0,n,3),np.arange(0,n,3))
+              scale=max(1.e-13,float(eigprice(pack3(odd)).max()))
+              star=2*baseR/e/scale;stbr=2*baseS/g/scale
+              def simple(R,S,c2,s2):
+                  # Least spectral norm of a tensor with the two specified directional readings.
+                  p=.5*(R+S);q=.5*(R-S);x=abs(p);y=abs(q);b=x*s2>=y*c2
+                  c2=np.maximum(c2,1.e-28)
+                  z=np.where(b,x+y,np.sqrt(x*x/c2+y*y/s2))
+                  xp=np.where(b,np.sign(p),p/(np.maximum(z,1.e-20)*c2))
+                  yp=np.where(b,np.sign(q),q/(np.maximum(z,1.e-20)*s2))
+                  return z,.5*(xp+yp),.5*(xp-yp)
+              prev={}
+              for deg in [0,3,6,9]:
+                  modes=[(j,k) for j in range(deg+1) for k in range(-deg,deg+1) if j or k>0]
+                  def design(idx):
+                      S=[];V=[];W=[];Z=[]
+                      for j,k in modes:
+                          b0=-np.sin(j*(X[idx]-np.pi/2)+k*(Y[idx]-np.pi/2))/np.hypot(j,k)
+                          S.append((1+a[idx])*j*b0*2/e[idx]);V.append(d[idx]*k*b0*2/g[idx])
+                          W.append(j*b0*2/e[idx]);Z.append(-k*b0*2/g[idx])
+                      return np.array(S+W).reshape(-1,len(star[idx].ravel())),np.array(V+Z).reshape(-1,len(star[idx].ravel()))
+                  r0=star[sample].ravel();s0=stbr[sample].ravel();cc=co2[sample].ravel();dd=si2[sample].ravel()
+                  if deg:
+                      DR,DS=design(sample)
+                      Q0=(DR@DR.T+DS@DS.T)/len(r0)
+                      eig,U=np.linalg.eigh(Q0);V=U/np.sqrt(np.maximum(eig,max(1.e-17,eig[-1]*1.e-12)))
+                      A=V.T@DR;B=V.T@DS
+                      keys=[(i,j,k) for i in range(2) for j,k in modes]
+                      z=np.array([prev.get(k,0.) for k in keys])
+                      w0=np.linalg.solve(V,z)
+                      for p in (4,12,32,80):
+                          def energy(w):
+                              r=r0+w@A;s=s0+w@B
+                              v,dx,dy=simple(r,s,cc,dd)
+                              peak=max(v.max(),1.e-22)
+                              lp=peak*(np.mean((v/peak)**p))**(1/p)
+                              mass=(v/max(lp,1.e-23))**(p-1)/len(v)
+                              return lp+1.e-9*(w@w),A@(mass*dx)+B@(mass*dy)+2.e-9*w
+                          fit=minimize(energy,w0,jac=True,method="L-BFGS-B",options={"maxiter":95,"ftol":5.e-13,"maxcor":18,"gtol":1.e-10})
+                          w0=fit.x
+                      z=V@w0;prev=dict(zip(keys,z))
+                      AA,BB=design(np.s_[:,:])
+                      R=star+(z@AA).reshape(n,n);U1=stbr+(z@BB).reshape(n,n)
+                      del AA,BB
+                  else:R=star;U1=stbr
+                  v=simple(R,U1,co2,si2)[0]*scale
+                  price=float(v.max());tau=price*(1.+2.e-6)+5.e-15
+                  ra=R*e*scale;sb=U1*g*scale
+                  Ap=np.sqrt(np.maximum(0.,(tau*e+ra)*(tau*g+sb)))
+                  Am=np.sqrt(np.maximum(0.,(tau*e-ra)*(tau*g-sb)))
+                  z=tau*u*(Ap-Am)/(Ap+Am)
+                  keep=S.copy();keep[...,0,0]=ra;keep[...,1,1]=sb;keep[...,0,1]=keep[...,1,0]=z
+                  V0=np.linalg.inv(T)
+                  pay=paired(V0.swapaxes(-1,-2),keep)
+                  eff=float(eigprice(pack3(pay)).max())
+                  assert eff<=tau*(1.+1.e-6)+5.e-13
+                  out=S-keep;r=out[...,0,0]*.5;s=out[...,1,1]*.5
+                  H1=(derivative_fft(r,1)+derivative_fft(s,0))/D
+                  mg=float(max(abs(H1.mean(axis=i)).max() for i in (0,1)))
+                  sx=primitive(H1,1);sy=primitive(H1,0)
+                  ax=r-a*sx;ay=(1+d)*sy-s
+                  T1=primitive(ax,0)+primitive(ay.mean(axis=0,keepdims=True),1)
+                  T2=primitive(sx,0)+primitive(sy.mean(axis=0,keepdims=True),1)-T1
+                  Bx=np.stack((derivative_fft(T1,0),derivative_fft(T2,0)),axis=-1)
+                  By=np.stack((derivative_fft(T1,1),derivative_fft(T2,1)),axis=-1)
+                  Dg=C.swapaxes(-1,-2)@np.stack((Bx,By),axis=-1)
+                  Dg=Dg+Dg.swapaxes(-1,-2)
+                  w=(Dg[...,0,1]-out[...,0,1])/(2*off*D)
+                  Dg[...,0,1]-=w*(2*off*D);Dg[...,1,0]=Dg[...,0,1]
+                  err=float(eigprice(pack3(paired(V0.swapaxes(-1,-2),out-Dg))).max())
+                  Z1=T1+w*P;Z2=T2+w*Q
+                  nt=float(abs(w).max()*1.e-9)
+                  tg=float(np.linalg.norm(np.stack((Z1,Z2),axis=-1),axis=-1).max()*h*1.e-9)
+                  report.append(dict(deg=deg,train=float(v[sample].max()),whole=price,completed=eff,
+                        combined=float(eigprice(pack3(pay+even)).max()),line=mg,back=err,normal=nt,tangent=tg))
+              return dict(raw=scale,even=float(eigprice(pack3(even)).max()),fit=report)
+          
+          def test_margin(J,oldJ,gm,target,M0,params,n):
+              a,b,W,sg,alpha,h=params;T=flat(J[0,0],a,b,W)
+              off=sg*np.exp(J[0,4]);A,B=alpha*T*np.exp(J[0,5:7])/h
+              cap=(1+(np.sqrt(2)*(A+B)/(1.06*off))**16)**(-1./16)
+              X,Y=np.meshgrid(np.pi/2+2*np.pi*np.arange(n)/n,np.pi/2+2*np.pi*np.arange(n)/n,indexing='ij')
+              P,Q=np.sqrt(2)*cap*A*np.cos(X),np.sqrt(2)*cap*B*np.cos(Y)
+              px,qe=-np.sqrt(2)*cap*A*np.sin(X)/(2*off),-np.sqrt(2)*cap*B*np.sin(Y)/(2*off)
+              shift=(P+Q)/(2*off);uv=np.stack((X+shift,Y+shift),axis=-1).reshape(-1,2)
+              out=[]
+              for i in range(0,len(uv),256):
+                  rows=uv[i:i+256];nc=len(rows)
+                  if nc<256:rows=np.pad(rows,((0,256-nc),(0,0)),mode='edge')
+                  out.append(np.asarray(first_batch(rows,J,params))[:nc])
+              df=np.concatenate(out).reshape((n,n,2,3))
+              dF=oldJ@df.swapaxes(-1,-2);Rm=(gm-target)+dF+dF.swapaxes(-1,-2)+df@df.swapaxes(-1,-2)
+              Rm*=1.e9
+              # L maps actual material (z,q) tangent vectors to the two corrected footpoint angles, without the fast 1/h.
+              L=J[1:3,2:4].T.copy();L[:,1]+=1.;invL=np.linalg.inv(L)
+              B=paired(invL.T,Rm)
+              C=np.empty((n,n,2,2));C[...,0,0]=1+px;C[...,0,1]=qe;C[...,1,0]=px;C[...,1,1]=1+qe
+              DD=1+px+qe;assert DD.min()>.3
+              S=paired(C.swapaxes(-1,-2),B)
+              r,s=S[...,0,0]*.5,S[...,1,1]*.5
+              H=(derivative_fft(r,1)+derivative_fft(s,0))/DD
+              marginal=H.mean(axis=0)[None,:]+H.mean(axis=1)[:,None]-H.mean()
+              source=DD*marginal;mean=float(source.mean())
+              k=np.fft.fftfreq(n,d=1/n);den=k[:,None]**2+k[None,:]**2;den[0,0]=1.
+              sol=-np.fft.fft2(source)/den;sol[0,0]=0
+              rx=np.fft.ifft2(1j*k[None,:]*sol).real;sy=np.fft.ifft2(1j*k[:,None]*sol).real
+              Sstop=np.zeros_like(S);Sstop[...,0,0]=2*rx;Sstop[...,1,1]=2*sy
+              U=np.linalg.inv(C)@L;Mstop=paired(U.swapaxes(-1,-2),Sstop)
+              return primal(X,Y,P,Q,off,DD,invL,C,M0,Rm,h)
+          def adaptive(t,part,wide):
+              a,b,W=(.13701,.24899,.028) if wide else (.15400001,.19299999,.009)
+              x=np.linspace(a,b,145);q=np.arange(176)*(2*np.pi/176)
+              _,P,O,meta=material(x,q,t)
+              G0=frame(P)[0];GO,_,BO=frame(O);raw=GO-G0;slopes=nullslopes(BO)
+              r=raw[...,0,0,None]+2*slopes*raw[...,0,1,None]+slopes**2*raw[...,1,1,None]
+              demand=max(0.,float(r.max()))*1.08+1.e-11
+              gain=demand/(1+np.sqrt(1.-demand))
+              xs=np.sort(np.r_[a,b,a+(b-a)*(np.arange(103)+.387)/103]);qs=2*np.pi*(np.arange(131)+.253)/131
+              _,ph,oh,held=material(xs,qs,t);g0=frame(ph)[0];M=canonical(g0);gOld=frame(oh)[0];R0=gOld-g0
+              tr=flat(xs,a,b,W);mask=(xs>=a+W)&(xs<=b-W)
+              realold=spec(paired(M,R0))*1.e9
+              records=[]
+              for alpha in (1.,.12):
+                  d=gain
+                  for retry in range(6):
+                      F=squash(O,x,a,b,W,alpha*alpha*d);G,N,B=frame(F);v=nullslopes(B)
+                      feet=np.stack([flows(x,q,v[...,i]) for i in (0,1)],axis=-1)
+                      dq=interp2(x,q,feet,x,q)[:,:,2]+1.
+                      assert dq.min()>.0001
+                      L=np.stack((-v*dq,dq),axis=-1);C=np.linalg.inv(L).swapaxes(-2,-1)
+                      B0=paired(C,B);off=B0[...,0,1];sg=float(np.sign(off[0,0]));assert np.all(off*sg>0.)
+                      H=-raw.copy();T=flat(x,a,b,W)
+                      H[...,0,0]+=d*(2-alpha*alpha*d*T[:,None]**2)
+                      H=paired(C,H);diag=np.diagonal(H,axis1=-1,axis2=-2)
+                      if diag.min()>0.:break
+                      d*=1.4
+                  if diag.min()<=0.:raise RuntimeError('no positive load against the new actual second form')
+                  f=-H[...,0,1]/(2*off);amps=np.sqrt(diag)
+                  dual=L@np.linalg.inv(G)@F[...,1:3,:]
+                  K=np.concatenate((feet,np.log(abs(off))[...,None],np.log(amps),f[...,None],N,dual[...,0,:],dual[...,1,:]),axis=-1)
+                  lim=float(np.max((np.sqrt(2)*amps.sum(axis=-1)/abs(off))*T[:,None]))
+                  Z=interp2(x,q,K,xs,qs);R=np.zeros(Z.shape[:3]+(2,));R[:,:,0,0]=xs[:,None];R[:,:,0,1]=qs;R[:,:,1,0]=1;R[:,:,2,1]=1
+                  Z=np.concatenate((R,Z),axis=-1);J=Z.reshape(-1,6,17)
+                  Gs=squash(oh,xs,a,b,W,alpha*alpha*d);gb=frame(Gs)[0]
+                  target=(1-alpha**2*tr[:,None]**2)[...,None,None]*R0
+                  for factor in (1.,):
+                      nw=max(1,round(1/(lim*alpha*factor)));h=1./nw;p=np.r_[a,b,W,sg,alpha,h]
+                      # Two raw contacts from each region at separated heights, plus two fixed held locations.
+                      labels=[]
+                      for region in (mask,(~mask)&(tr>.15)):
+                          vals=realold.copy();vals[~region]=-np.inf
+                          for j in range(1):
+                              iz,iq=np.unravel_index(np.argmax(vals),vals.shape);labels.append((iz,iq))
+                              vals[max(0,iz-4):iz+5]=-np.inf
+                      labels.append((len(xs)//2,len(qs)//5))
+                      for iz,iq in labels:
+                          word=[]
+                          for n in (75,123):
+                              word.append(test_margin(Z[iz,iq],Gs[iz,iq,1:3],(gb-g0)[iz,iq],target[iz,iq],M[iz,iq],p,n))
+                          rec=dict(t=t,wide=bool(wide),alpha=alpha,h=h,gain=d,factor=factor,z=float(xs[iz]),q=float(qs[iq]),refine=word)
+                          records.append(rec)
+                      tail=[r['refine'][-1] for r in records[-len(labels):]]
+                      print('PRIMAL',part,int(wide),alpha,json.dumps(tail,separators=(',',':')),flush=True)
+              return dict(train=meta,held=held,cut=[a,b,W],original_demand=demand,records=records)
+          part=int(os.environ['SECTION']);ts=(.0078125,.0625,.1875,.375,.51953125,.8125,1.)
+          t=ts[part];check(t)
+          data=[adaptive(t,part,wide) for wide in (True,False)]
+          out=Path('primal-fit-%d.json'%part);out.write_text(json.dumps(dict(time=t,results=data),separators=(',',':'))+'\n')
+          print('PRIMAL_DONE',part,t,hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
+          HEIGHTCORE
+          python - <<'JOIN'
+          from pathlib import Path
+          old=Path('coupled.py').read_text();marker="\npart=int(os.environ['SECTION'])\n"
+          assert old.count(marker)==1
+          Path('coupled.py').write_text(old.split(marker)[0]+'\n'+Path('height_main.py').read_text())
+          JOIN
+          python -u coupled.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2410-primal-wave-recovery-${{ matrix.part }}
+          path: |
+            primal-fit-${{ matrix.part }}.json
