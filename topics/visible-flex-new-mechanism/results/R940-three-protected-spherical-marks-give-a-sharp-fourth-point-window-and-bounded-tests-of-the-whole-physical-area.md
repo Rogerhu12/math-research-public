@@ -87,3 +87,20 @@ The particular old route between terminal marks 3 and 189 therefore has new leng
 For four free draws, permuting the labels permutes the three parity classes, so their exact marginal means at a fixed threshold agree. Sorting the three energies within each tuple before applying a test gives distinct order-statistic tests and still preserves the hyperbolic one-Lipschitz bound on each log energy. With two ordered fixed marks first, exchanging the two free draws acts by \(z\mapsto 1-z\), interchanges the first and second parity classes and fixes the third. These symmetries distinguish a finite sampling discrepancy from a physical difference.
 
 [Physical area and conformal response source](../scripts/r940_integrate_the_unmarked_four_point_area_law_and_its_true_ambient_conformal_response_on_the_thick_sphere.py). The exact saved coefficients, integration controls, per-class derivatives and independent rows are in artifact 16599313800, ZIP SHA-256 `c0d38310dac862fc49b6681d48e8f373ad833aa381284ddfd8b6f42d6c09ba23`.
+
+## Transporting certified four-point data across a physical integration cell
+
+It is possible to use individual four-point period bounds obtained on the physical branched cover, without first certifying the dilatation of a global sphere chart. Let the closed embedded surface have reach at least \(r\). At a cell center \(p\) project orthogonally to its tangent plane. For every \(R\le r/2\) this gives a single graph branch through \(p\) over the entire planar disk of radius \(R\), lying within intrinsic distance \(r\arcsin(R/r)\). Indeed lift each plane radius from its origin. After intrinsic distance \(l\) the true unit normal has turned by at most \(l/r\), so the differential of the projection has least singular value at least \(\cos(l/r)\). Along a lifted planar radius of length \(v\) this yields \(r\sin(l/r)\le v\), hence the lift extends to \(R\) with the claimed length. Lifts on different plane rays have distinct projections. In these fixed coordinates
+\[
+ P=\frac{R}{\sqrt{r^2-R^2}}\ \ge |\nabla f|,
+ \qquad H=\frac{(1+P^2)^{3/2}}r\ \ge\|D^2 f\| .
+\]
+The latter follows directly by comparing the graph's first and second fundamental forms and using \(|k_i|\le1/r\).
+
+Any cell point at intrinsic distance \(\delta<R\) from \(p\) lies on this branch, by projecting a minimizing path and uniqueness of the local lift within the disk. Denote its planar displacement by \(d\), \(|d|\le\delta\). The map \(v\mapsto v+d(1-|v|/R)_+\) fixes the disk boundary. For \(\alpha=\sqrt{1+P^2}\,\delta/R<1\) its extension by the identity has physical dilatation bounded by
+\[
+             K_{\rm move}\le \frac{1+2PH\delta}{1-\alpha}.
+\]
+In fact the graph metric is \(G=I+df\otimes df\), so at old and new planar positions the two quadratic forms bound one another by \(1+2PH\delta\). In the same old metric the derivative is identity plus a rank-one perturbation of norm at most \(\alpha\). In an oriented orthonormal plane basis a rank-one real map has holomorphic and antiholomorphic parts of equal modulus, at most \(\alpha/2\); the derivative of the perturbed identity therefore has dilatation at most \(1/(1-\alpha)\). Multiplying these two bounds gives the displayed estimate.
+
+For a product of four physical cells, choose disjoint such graph patches around the moving centers, avoiding all fixed marks. Applying these maps simultaneously costs at most the largest of their four dilatations. A certified clipped period value at the center tuple then bounds the entire cell product after enlarging by \({\rm Lip}(h)\log K_{\rm move}\). For a cell product whose coordinates approach one another too closely one can enclose \(h\) by its full range and charge its actual product area. This permits a physical-space quadrature using upper and lower bounds on finitely many branched-cover energies and the true cell masses. It does not turn the preceding scrambled samples into interval integrals.
