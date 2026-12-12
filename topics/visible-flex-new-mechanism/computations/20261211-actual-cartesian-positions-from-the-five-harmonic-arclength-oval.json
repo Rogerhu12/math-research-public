@@ -57,7 +57,7 @@
     0.958,
     1
   ],
-  "continuation": "On the identical weighted tensor and original degree eighteen control fields take the physical cubic time offsets from 54 to 81 first-half intervals. Measure the exact-in-time cubic surrogate of the input separately on 12 substeps. Use smooth common ray exposure and damp only the inner core near the fixed middle.",
+  "continuation": "Enclose all locations and all times on this contiguous range of the 54 physical cubic spans with a fixed comparison tensor. Cubic at 0,1/3,2/3,1 on T18 before correction plus exact not-a-knot cubic offset. The parent dyadic values and the trigonometric time labels never change.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -72,7 +72,7 @@
   "first_motion": 0,
   "start_eta": 0,
   "modes": 20,
-  "outer": 1.4935,
+  "outer": 1.49409,
   "speed_knots": [
     0,
     0.032,
@@ -122,7 +122,7 @@
     0.972,
     1
   ],
-  "odd_terms": 5,
+  "odd_terms": 0,
   "chunk": 380,
   "tolerance": 2e-8,
   "center": 0.5,
@@ -138,16 +138,19 @@
     "shift": 0.537,
     "off": [
       0,
-      0.014,
-      0.073,
-      0.159,
-      0.297,
-      0.436,
-      0.556,
-      0.684,
-      0.808,
-      0.92,
-      0.99996
+      0.04561538461538461,
+      0.12253846153846154,
+      0.19946153846153847,
+      0.2763846153846154,
+      0.3533076923076923,
+      0.43023076923076925,
+      0.5071538461538462,
+      0.584076923076923,
+      0.661,
+      0.7379230769230769,
+      0.8148461538461539,
+      0.8917692307692308,
+      0.9686923076923077
     ]
   },
   "seam_order": 6,
@@ -163,18 +166,122 @@
     7,
     8
   ],
+  "fit": [
+    {
+      "nt": 38,
+      "az": 70,
+      "shift": 0.372,
+      "off": [
+        0,
+        0.069,
+        0.259,
+        0.447,
+        0.692,
+        0.842,
+        0.976
+      ],
+      "spec": 2.1,
+      "metric": 0.00125,
+      "guard": 0.946,
+      "guard_w": 0.117,
+      "mu": 0.00001,
+      "scale": 0.001,
+      "times": [
+        0.00017,
+        0.047,
+        0.154,
+        0.208,
+        0.281,
+        0.348,
+        0.414,
+        0.4535,
+        0.495
+      ],
+      "prices": [
+        [
+          172,
+          4,
+          0.00057,
+          0.962,
+          0.16
+        ],
+        [
+          234,
+          6,
+          0.00076,
+          0.969,
+          0.209
+        ]
+      ]
+    },
+    {
+      "nt": 52,
+      "az": 106,
+      "shift": 0.757,
+      "off": [
+        0,
+        0.031,
+        0.148,
+        0.294,
+        0.381,
+        0.5,
+        0.64,
+        0.813,
+        0.93,
+        0.998
+      ],
+      "spec": 2.1,
+      "metric": 0.00118,
+      "guard": 0.952,
+      "guard_w": 0.18,
+      "mu": 0.000002,
+      "scale": 0.001,
+      "times": [
+        0.00017,
+        0.047,
+        0.154,
+        0.208,
+        0.281,
+        0.348,
+        0.414,
+        0.4535,
+        0.495
+      ],
+      "prices": [
+        [
+          196,
+          4,
+          0.00056,
+          0.968,
+          0.198
+        ],
+        [
+          286,
+          7,
+          0.00086,
+          0.969,
+          0.24
+        ]
+      ]
+    }
+  ],
   "waist": 8,
   "point_pressure": 32,
   "introduce": false,
   "count": 180,
-  "ng": 6,
-  "probe": 3,
+  "order": 17,
+  "depth": 17,
+  "quadrant": 240,
+  "ng": 5,
+  "max_angle": 8,
+  "stop_after": 9,
+  "limit": 0.000457,
   "fraction": 0.31,
-  "nt": 81,
-  "full": 266,
+  "stopspan": 8,
+  "time_count": 48,
   "spatial": {
     "angular": 60,
-    "az": 212,
+    "az": 180,
     "off": [
       0,
       0.097,
@@ -210,51 +317,12 @@
       0.991
     ],
     "mu": 0.00016,
-    "guard": 0.9935,
+    "guard": 0.991,
     "steps": 10,
     "ratio": 0.68,
     "dual": 54
   },
-  "simultaneous": [
-    [
-      0.0024,
-      0.72,
-      37
-    ],
-    [
-      0.0012,
-      0.755,
-      48
-    ],
-    [
-      0.0006,
-      0.783,
-      64
-    ],
-    [
-      0.000265,
-      0.82,
-      89
-    ],
-    [
-      0.00013,
-      0.846,
-      90
-    ],
-    [
-      0.00008,
-      0.91,
-      107
-    ],
-    [
-      0.0032,
-      0.81,
-      70
-    ],
-    [
-      0.00042,
-      0.877,
-      90
-    ]
-  ]
+  "nt": 54,
+  "first": 0,
+  "last": 25
 }
