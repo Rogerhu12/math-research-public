@@ -101,3 +101,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.902.** [Initial intervals of vanishing and uniform stabilization in the ramified tower](results/R57-902.md). R516 两行在各奇偶列一旦出现非扭迹点，以后每层都不可被 p 除且本原投影非零。两列初始零层总数≤ν。全部 j>2ν 的本原因子秩精确且整个通常 Ш 有限。
 
 - **R57.903.** [A simultaneous bound for exceptions in all angular weights and all class characters at the ramified prime](results/R57-903.md). 真实微分迹给偶解析函数，原点阶 m 在 2 与 2ν+2 之间。全部正权和全部类扭合计至多 O(√p log p) 个中心值为零，权参数与类数互素时均非零。
+
+- **R57.904.** [Integral ramified Kummer planes and a bound for the local order by the angular weight zero](results/R57-904.md). 两种奇偶列各有自正交整平面，在底层和所有对应本原层均为完整通常 Kummer 像。完整迹的局部类非零，其 T 阶至多为权变量原点阶 m。
