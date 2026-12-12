@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-signed-denominator-character-and-the-odd-four-frame-parity-at-all-eisenstein-levels**](results/R2119-the-signed-denominator-character-and-the-odd-four-frame-parity-at-all-eisenstein-levels.md) 已证明。两符号域均为 Q(√−3) 时，规范化后所有已达层的线性比较角色之三次方恰为同一带符号的极点乘积的二次角色，只取阶为 2 模 4 的极点。由此无额外三次因子的四阶奇中心联合标记对任意分母、任意这些层均为负号。
+
+消去三次分歧的四阶标记必有负号，中央值法在该支上不能直接提供秩零商。其他符号域及保留三次角色的匹配仍开放。 检验二进环面高度能否区分真实有理点所在的超奇异分量，并研究两虚二次域不同时四维 Artin 项的降秩。
+
 [**R2119-hecke-separation-of-the-entire-normalizer-cohomology-from-the-special-fibre**](results/R2119-hecke-separation-of-the-entire-normalizer-cohomology-from-the-special-fibre.md) 已证明。原非分裂正规化子曲线整个模 p 抛物上同调与超奇异点模相交至多次数特征系。杀惰性 CM 迹的 Hecke 角边若仅依赖特殊纤维，必全零。仿射情形再由首个提升方向的有限迹检验控制。
 
 仅依赖特殊纤维的角边已经排除。混合符号是否仿射，以及哪些奇周期特征向量同时杀全体迹，尚未确定。 从 Hilbert 符号的有限系数公式确定提升变量的实际多项式次数，若存在更高次则比较其 Hecke 支撑。
