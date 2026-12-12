@@ -47,3 +47,5 @@
 - [R2686](results/R2686-verified-phase-nodes-for-positive-rational-time-interpolation.md) 共同分母的有理时钟严格化，两段分别 113、101 个全空间检验即足一 ppm，精验用 177、149 个。
 
 - [R2589](results/R2589-exact-fixed-metric-speed-on-every-complete-physical-meridian.md) 原整球全时各子午弧元严格吻合，竖向方程唯一小解，位置改动小于 1.5 微单位。
+
+- [R2690](results/R2690-lowering-the-physical-penalty-and-refitting-the-native-knot-fields.md) 31/48 真位置放松正则后加原生三重结点，峰 .30834→.11519 ppb，后一步均方根反升。

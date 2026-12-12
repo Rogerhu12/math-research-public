@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 115dfacbb70e2b377e627397410b659220fc846e
+Latest README comparison: 7a295bc12cfc8e395de6902b489f8dc442eccf7e
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/896c6510f91b308826e0c6a3e9db4c149758880b/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -33,3 +33,5 @@ Latest README comparison: 115dfacbb70e2b377e627397410b659220fc846e
 [R2686](results/R2686-verified-phase-nodes-for-positive-rational-time-interpolation.md) 共同分母的有理时钟严格化，两段分别 113、101 个全空间检验即足一 ppm，精验用 177、149 个。
 
 [R2589](results/R2589-exact-fixed-metric-speed-on-every-complete-physical-meridian.md) 原整球全时各子午弧元严格吻合，竖向方程唯一小解，位置改动小于 1.5 微单位。
+
+[R2690](results/R2690-lowering-the-physical-penalty-and-refitting-the-native-knot-fields.md) 31/48 真位置放松正则后加原生三重结点，峰 .30834→.11519 ppb，后一步均方根反升。
