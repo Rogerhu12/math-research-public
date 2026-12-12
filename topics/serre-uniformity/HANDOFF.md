@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：c25ada945f189aca59832cb3788a5de768081845。
+最近读过 README 的提交：fbeef4d132c93e30c445f606fb8200dc7248c44d。
 
 ## 近期已证明
+
+- [**R2119-simultaneous-rational-drinfeld-projections-and-a-strict-gaussian-height-test**](results/R2119-simultaneous-rational-drinfeld-projections-and-a-strict-gaussian-height-test.md) 已证明。p≡3 mod4 时，CM 迹支撑在二幂惯性部分的 Tate 格同时满射到各有理非 1728 的 Drinfeld 尾格。充分大 p 有一个实际 Heegner 高度方向在全部这些顶点严格小于 1728 的值，故高斯靶为暴露点。
 
 - [**R2119-all-rational-supersingular-differences-in-the-simple-zero-toric-lattice**](results/R2119-all-rational-supersingular-differences-in-the-simple-zero-toric-lattice.md) 已证明。p≡1 mod4 时 Heegner 商的 Frobenius 固定环路整格模二满射到全部有理超奇异点的增广核。删任一有理坐标后其余坐标在 Z₂ 上任意指定，故该符号的环面单零系统至少 h(−4p)/2−1 个。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-signed-denominator-character-and-the-odd-four-frame-parity-at-all-eisenstein-levels**](results/R2119-the-signed-denominator-character-and-the-odd-four-frame-parity-at-all-eisenstein-levels.md) 已证明。两符号域均为 Q(√−3) 时，规范化后所有已达层的线性比较角色之三次方恰为同一带符号的极点乘积的二次角色，只取阶为 2 模 4 的极点。由此无额外三次因子的四阶奇中心联合标记对任意分母、任意这些层均为负号。
 
-- [**R2119-hecke-separation-of-the-entire-normalizer-cohomology-from-the-special-fibre**](results/R2119-hecke-separation-of-the-entire-normalizer-cohomology-from-the-special-fibre.md) 已证明。原非分裂正规化子曲线整个模 p 抛物上同调与超奇异点模相交至多次数特征系。杀惰性 CM 迹的 Hecke 角边若仅依赖特殊纤维，必全零。仿射情形再由首个提升方向的有限迹检验控制。
-
 ## 当前缺口和工作文件
 
-p≡1 mod4 已在整格上恢复全部有理坐标差，坏高度读到的是逐系统的平方，须处理不同系统各取不同符号的可能。
+已对所有 p≡3 mod4 分离高斯坏靶，尚需用实际辅助高度判定非 CM 点能否与其同靶，且未分开其余各对。
 
-用固定环路格的判别群限制谱上逐点变号，并检查 p≡3 mod4 的尾分量。
+研究 CM 迹支撑的正交补及角向角色，在实际有限靶上增加相互独立的约束。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。各素数塔在阿贝尔闭包上已完全分离，指数已归为实际非裂深度乘积的欧拉函数公式。须排除该乘积无界，尤其是单个大素数的情形。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。最近一次断线时仿射提升分裂与迹秩定理已远程快进提交，部分克隆恢复后已同步。
