@@ -219,3 +219,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.706.** [A uniform lower bound for the sum of the squared valuation matrices](results/R57-706.md). 识别惰性位置的平移为分裂素数的高斯比值。二维乘法平移、四阶矩和带非负角权的上界筛，对每个字符同时排除比值集中在负一附近。各位置赋值向量的平方和与L/log²L倍的原平方范数可比。
 
 - **R57.707.** [Simultaneous lower bounds on the heights and support of the lifted products](results/R57-707.md). 不同L两行全部独立且对大素数饱和。任一同尺度整数组合的高度至少是指数欧氏范数乘常数X/log X。单个L的非平凡组合在至少常数乘L²/log²L个大素理想上有显著的正赋值，也有相同量级的负赋值。
+
+- **R57.708.** [The exact norm obstruction for the singular-modulus products in a dihedral field](results/R57-708.md). 在三处反射的固定域内，解出σ(v)/σ⁻¹(v)=U。其范数模g次幂的阶等于原乘积的阶，能用每个合格惰性素数单独读出。原乘积取一等价于存在范数一解，即便放宽到整个循环域，解仍唯一。
