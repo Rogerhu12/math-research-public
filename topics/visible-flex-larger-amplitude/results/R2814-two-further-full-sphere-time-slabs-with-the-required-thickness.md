@@ -13,7 +13,7 @@ Interval|Time degree|Shoulder singular|Margin|Polar singular|Margin
 2|22|.21048|.00000547|.81765|.00714
 24|34|.22464|.00003713|.81765|.01170
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/173cbf71b8ca269e2e447345044929ef9bdd141c/.github/workflows/larger-6b811939-physical-curvature-over-the-earlier-common-polynomial-motions.yml) · [Public run 48975627174](https://github.com/Rogerhu12/math-research-public/actions/runs/48975627174) parts 0–1 and [Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/333e4abb92b91d354f362ae0aaff529ba52a1db6/.github/workflows/larger-6b811939-control-curvature-on-the-inner-early-and-late-intervals-in-a-global-chebyshev-basis.yml) · [Public run 48973774173](https://github.com/Rogerhu12/math-research-public/actions/runs/48973774173) parts 2–3, using checked R2586 data. SHA-256 of coupled-report.json in interval then chart order follows.
+[Run 48975627174 source](https://github.com/Rogerhu12/math-research-public/commit/173cbf71b8ca269e2e447345044929ef9bdd141c) parts 0–1 and [Run 48973774173 source](https://github.com/Rogerhu12/math-research-public/commit/333e4abb92b91d354f362ae0aaff529ba52a1db6) parts 2–3, using checked R2586 data. SHA-256 of coupled-report.json in interval then chart order follows.
 
 ```
 487339c50dae329d05e8b09bc7605616004d11b59aadb1f58de53a7e34c80600

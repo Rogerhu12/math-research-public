@@ -47,7 +47,7 @@ Interval|Chord|Degree 2|Degree 4|Degree 8
 
 R2570 supplies a sufficient phase test for the time degrees used here. These spatial samples do not establish its hypotheses. R2546 also concerns a different set of position fields. The workflow for hierarchical corrections now retains every earlier time node when solving the next degree.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/e3e521f93ab0c51e33e9912878951055a5e854c2/.github/workflows/larger-6b811939-time-bridges-with-projected-physical-gram-defects.yml) · [Public run 48954033355](https://github.com/Rogerhu12/math-research-public/actions/runs/48954033355). The stored controls are in interval order by residue modulo eight. Each row lists partition, interval count, report SHA-256, position NPZ SHA-256, artifact and ZIP SHA-256.
+[Run 48954033355 source](https://github.com/Rogerhu12/math-research-public/commit/e3e521f93ab0c51e33e9912878951055a5e854c2). The stored controls are in interval order by residue modulo eight. Each row lists partition, interval count, report SHA-256, position NPZ SHA-256, artifact and ZIP SHA-256.
 
 ~~~
 0 4 d7fea1da395ae06ac76a48beccc1758a7fd0ef96c4ee4437b2428ec11aaa2b97 cf2a5b38102c4916dd56726fde1f546fae61768fa14e96bea7b1465fdb1cf83b 16608983308 5f71f247ef52bcd59c6ac1ba1417c06e9f668e52162984667445585008efd77c

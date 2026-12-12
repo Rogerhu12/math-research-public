@@ -33,7 +33,7 @@ Indeed differentiating the gradient power gives the finite sum of products with 
 
 Use each power $4,6,10,16,26,42$ twice, with diagonal ridges $10^{-14},4\cdot10^{-14},3\cdot10^{-13}$ on successive four-step groups. The training and audit grids use five and seven radial probes per cell at shifts .5 and .398 respectively with 254 and 341 interior angles plus both axes. The training power cannot control the peak at every off-grid point by itself.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/0a987747ca420e80d484d63004f524df719e42e0/.github/workflows/larger-6b811939-whole-sphere-newton-in-matrix-powers.yml) · [Public run 48948958851](https://github.com/Rogerhu12/math-research-public/actions/runs/48948958851). In section order the entries give the position NPZ SHA-256, artifact ID and ZIP SHA-256.
+[Run 48948958851 source](https://github.com/Rogerhu12/math-research-public/commit/0a987747ca420e80d484d63004f524df719e42e0). In section order the entries give the position NPZ SHA-256, artifact ID and ZIP SHA-256.
 ~~~
 0 aa1481310c739c073002d9f708da6d7c237f3a1ff70403358c5732c90af14f1a 16606279815 ff1ea69a52c6297259008ee4c08cfd30053f01a56e49877c412a9bdf296f43d2
 1 40b9fc6b5078b873cb531106f71211751133f761e42c6ed6f595572dd93f11a3 16607595166 641d213a9f7fba2ace1d2e1cc3b78fc8fe5d282fe0a7c1852deed67259a397ab

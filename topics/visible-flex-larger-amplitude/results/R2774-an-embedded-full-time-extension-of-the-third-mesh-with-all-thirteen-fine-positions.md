@@ -19,7 +19,7 @@ Interval|Shoulder|$x$|$q$|Disk|$r$|$q/r$
 
 In fact one may take any absolute coefficient sum at most 14 on these 28 fields. The six column bounds multiplied by 14 are each below the corresponding R2694 interior budget $\sqrt{32}(22,92,571,1,4.6,1.4)$. The actual time rule costs at most 4. Thus the R2694 support, displacement and normal estimates all apply. The resulting homotopy with the R2742 paths by time-dependent convex combinations also stays within the common geometric bounds by convexity of the derivative and position allowances. This last assertion is geometric only.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/60e7d016a0cf9c45e884b0e8255ad52f6c6a7ed7/.github/workflows/larger-6b811939-inner-geometry-on-the-second-and-third-b-time-grids.yml) · [Public run 48972098514](https://github.com/Rogerhu12/math-research-public/actions/runs/48972098514) parts 0 and 1 with R2738 controls and R2694 directed arithmetic. The SHA-256 values of coupled-report.json in part order are
+[Run 48972098514 source](https://github.com/Rogerhu12/math-research-public/commit/60e7d016a0cf9c45e884b0e8255ad52f6c6a7ed7) parts 0 and 1 with R2738 controls and R2694 directed arithmetic. The SHA-256 values of coupled-report.json in part order are
 
 ```
 e6a80357cda3a008634728885b88604d1d50ca79738a2a6f5a50279bb209039a

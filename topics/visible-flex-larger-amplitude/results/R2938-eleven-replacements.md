@@ -10,7 +10,7 @@ Indeed $81/256$ is a common knot. On the $784+520$ regular cells the two R2818 d
 
 On $[.75,.776]$ apply the R2778 signed test with R2850 global conversion, piece 18 with 28 time coefficients. All $965+634$ cells close for both signs. The singular bounds exceed $.21659,.81765$, the remaining signed margins exceed $.00004806,.16660$ and the retained and discarded masses are below $6.822,4\cdot10^{-51}$. There is no position change on this piece, which also extends the R2742 common family. Use the same focal reduction as R2898 and that result elsewhere on the displayed set. No claim on the omitted times follows from the eleven metric estimates.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/139b61820db3c9cc7c2f5fbd46459da7bfaf90bf/.github/workflows/larger-6b811939-match-the-thirteen-new-spheres-to-the-continuous-time-motion-by-actual-spatial-jets.yml) · [Public run 48977239463](https://github.com/Rogerhu12/math-research-public/actions/runs/48977239463) part 10 and [Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/51a33783abe877d19bdf7b3d4b54af25fc2904ee/.github/workflows/larger-6b811939-physical-curvature-over-the-later-common-polynomial-motions.yml) · [Public run 48975752595](https://github.com/Rogerhu12/math-research-public/actions/runs/48975752595) parts 10–11, pinned as there. Report SHA-256 in that order
+[Run 48977239463 source](https://github.com/Rogerhu12/math-research-public/commit/139b61820db3c9cc7c2f5fbd46459da7bfaf90bf) part 10 and [Run 48975752595 source](https://github.com/Rogerhu12/math-research-public/commit/51a33783abe877d19bdf7b3d4b54af25fc2904ee) parts 10–11, pinned as there. Report SHA-256 in that order
 
 ```
 909d0b588b21136a4280a5e52954d0382f789a786d540800169471bbf7938d5d

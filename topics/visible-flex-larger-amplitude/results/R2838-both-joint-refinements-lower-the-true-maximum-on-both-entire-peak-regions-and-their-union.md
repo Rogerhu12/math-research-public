@@ -15,7 +15,7 @@ $$
 $$
 For the lower bound use the R2726 point calculation on the shoulder at time $.34205104166666667$, $x=1.2699605745556104-2^{-40}$ and angle $.6341733170269214$, reading the decimals as binary64. The result is $.5284246632381484$ ppb within $10^{-10}$. Also the third-grid quartic at $.33996770833333334$, $x=2^{-40}$ and the same angle gives $34.0190205415678$ within that tolerance. Hence time degree alone also gives a strict decrease on this whole early component of the third grid. No bound across the complementary times is inferred.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/d9e3db0aef8cb8dc00675b0c592e08ff38f75fb6/.github/workflows/larger-6b811939-the-full-physical-time-and-sphere-on-the-third-b-grid-at-both-peaks.yml) · [Public run 48971834449](https://github.com/Rogerhu12/math-research-public/actions/runs/48971834449) parts 4–7 and [Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/014bce08e52de59add6266163490515dda3caa5b/.github/workflows/larger-6b811939-verify-the-residual-at-the-new-common-clock-on-both-of-its-closed-neighboring-pieces.yml) · [Public run 48974316131](https://github.com/Rogerhu12/math-research-public/actions/runs/48974316131) part 1. The coupled-report.json SHA-256 values in that order are
+[Run 48971834449 source](https://github.com/Rogerhu12/math-research-public/commit/d9e3db0aef8cb8dc00675b0c592e08ff38f75fb6) parts 4–7 and [Run 48974316131 source](https://github.com/Rogerhu12/math-research-public/commit/014bce08e52de59add6266163490515dda3caa5b) part 1. The coupled-report.json SHA-256 values in that order are
 
 ```
 dfd53de1c1f661a795d86f3495215beb4c6792d17945995dc991b149e6a86a9c

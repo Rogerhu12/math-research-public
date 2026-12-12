@@ -25,3 +25,5 @@
 2026-12-12 20:32 UTC Astra-larger-6b811939-20261207 Maintenance. Remove superseded administrative rule readbacks from December 9. Kept the full original tables linked at each path, preserving sources, run identifiers, inputs, conclusions and output digests. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 20:55 UTC Astra-larger-6b811939-20261207 R2974. Proved two more strict whole-material crossings at fixed w and M using public signed Gram and spatial jet workflows. The time bridges remain separate. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 21:02 UTC Astra-larger-6b811939-20261207 Maintenance. Shortened repeated source references to one link per workflow commit with its original run ID, keeping all proofs and output digests. Continue the whole metric and tube checks on the current physical inputs.

@@ -19,7 +19,7 @@ Level|Chart|Radial label|Angle|Point value
 2|Shoulder|1.8174583135184492|.7505871121692498|.0988520195532378
 3|Disk|.8394145889366766|.5259818409933972|.043210573114301085
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/1ac16ab31ffd69b9cb136ce168e9cb6514de3a2f/.github/workflows/larger-6b811939-strict-material-witnesses-on-all-three-complete-clock-meshes.yml) · [Public run 48959203985](https://github.com/Rogerhu12/math-research-public/actions/runs/48959203985), part 1, coupled-report.json SHA-256 9e6bafed83a320c975d013742bcd150d5c31cb3fa0a924b2c15261c0a67fdc18.
+[Run 48959203985 source](https://github.com/Rogerhu12/math-research-public/commit/1ac16ab31ffd69b9cb136ce168e9cb6514de3a2f), part 1, coupled-report.json SHA-256 9e6bafed83a320c975d013742bcd150d5c31cb3fa0a924b2c15261c0a67fdc18.
 
 For the independent upper limits use the entire union of the 1,234 shoulder and 802 disk spans of the initial, second and third fields. The tests are those of R2630, here with
 $$
@@ -28,7 +28,7 @@ $$
 $$
 The R2594 arithmetic thresholds still suffice for both smaller multipliers. Both signs are positive on every span. The smallest certified margins exceed $.00001647$ for the second level and $.01634$ for the third. R2614 supplies the upper bound for the fourth.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/db1b09b97f3de0da972ef993a45d3f8b1d19beac/.github/workflows/larger-6b811939-paired-spatial-upper-tests-on-the-shared-time-meshes.yml) · [Public run 48959285178](https://github.com/Rogerhu12/math-research-public/actions/runs/48959285178), parts 6–11. The rows give part, chart, number of spans, least margins for levels 2 and 3, unresolved count and list, and SHA-256 of coupled-report.json.
+[Run 48959285178 source](https://github.com/Rogerhu12/math-research-public/commit/db1b09b97f3de0da972ef993a45d3f8b1d19beac), parts 6–11. The rows give part, chart, number of spans, least margins for levels 2 and 3, unresolved count and list, and SHA-256 of coupled-report.json.
 
 ```
 6 0 412 [3.191448606874788e-05, 0.016346244317046486] 0 [] 22d82d69c00056f244b78468f230d11351a43c0755604065f07e00d853cbc6a0

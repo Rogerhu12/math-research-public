@@ -11,7 +11,7 @@ The upper bounds are R2654, R2662, R2706 and R2726. R2726 gives the lower bounds
 
 Apply the R2726 signed generalized eigenvalue calculation to the following two points with 640-bit ball arithmetic and the same $10^{-10}$ ppb tolerance. Each displayed binary64 radius label is increased by $2^{-40}$ before using the exact radial segment. The degree-eight comparison uses the R2586 archive. Restricting the R2642 degree-sixteen array to every other interior control would change that first position.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/9695eec8cfcf89224d28d7059e54a7f45ee06f1a/.github/workflows/larger-6b811939-separating-the-real-interior-peaks-by-material-directions.yml) · [Public run 48968979344](https://github.com/Rogerhu12/math-research-public/actions/runs/48968979344), parts 0 and 3. Rows give interval, degree, time, chart, label, angle and discrepancy in ppb. SHA-256 of coupled-report.json follows in part order.
+[Run 48968979344 source](https://github.com/Rogerhu12/math-research-public/commit/9695eec8cfcf89224d28d7059e54a7f45ee06f1a), parts 0 and 3. Rows give interval, degree, time, chart, label, angle and discrepancy in ppb. SHA-256 of coupled-report.json follows in part order.
 
 ```
 [8, 8, 0.36592187499999995, 0, 0.0, 0.7113934866471268, 467.699290457132]

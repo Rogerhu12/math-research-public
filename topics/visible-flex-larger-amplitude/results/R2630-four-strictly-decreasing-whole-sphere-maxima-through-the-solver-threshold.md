@@ -23,7 +23,7 @@ Level|$x$|$q$|Absolute spectral value
 2|1.9947701083165366|.9049109618192747|.016493783449487487
 3|1.5865479233494153|.6733879479067013|.010434181220184672
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/145528f50b57150780e1bf663f28e593d2f59056/.github/workflows/larger-6b811939-first-four-separated-material-witnesses-at-the-early-clock.yml) · [Public run 48960643219](https://github.com/Rogerhu12/math-research-public/actions/runs/48960643219), coupled-report.json SHA256 `aae06b18482aea54006a988151655ca2207d5f5e2fb251e3b04ce38156d8ab4f`. The earlier six-label job halted at the disjoint-knot guard on its fifth label. The present four-label job passed every guard and completed. No claim uses the excluded labels.
+[Run 48960643219 source](https://github.com/Rogerhu12/math-research-public/commit/145528f50b57150780e1bf663f28e593d2f59056), coupled-report.json SHA256 `aae06b18482aea54006a988151655ca2207d5f5e2fb251e3b04ce38156d8ab4f`. The earlier six-label job halted at the disjoint-knot guard on its fifth label. The present four-label job passed every guard and completed. No claim uses the excluded labels.
 
 **Upper bounds on all of both charts.** Use the 1,234 and 802 radial intervals of the union of the knots for $X_0,X_2,X_3$, where $X_0$ denotes the initial surface. Form the two actual Grams separately on each cell and apply the R2594 exact integer convolution and interpolation test to
 $$
@@ -34,7 +34,7 @@ The harmonics and multipliers are smaller than the R2594 allowances. The test re
 
 **Time dependence.** For example take the three common physical layers on the whole original time interval. Interpolate each level's fourth increments linearly in its own positive times augmented by the zero field at zero, and the R2578 fifth increments similarly on their own clock set. Thus the fourth motion adds the fifth increment to the complete third motion. These are continuous in spatial $C^2$ and agree with the four positions above. Since the $g$-unit tangent bundle is compact, all four maxima depend continuously on time. The three strict comparisons, the separation at $.01$ and the strict upper bound for level 4 therefore persist in one open time neighborhood of $t_*$. This argument does not quantify its width or control any other interval, and supplies no whole-time curvature bound.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/db1b09b97f3de0da972ef993a45d3f8b1d19beac/.github/workflows/larger-6b811939-paired-spatial-upper-tests-on-the-shared-time-meshes.yml) · [Public run 48959285178](https://github.com/Rogerhu12/math-research-public/actions/runs/48959285178), parts 0 through 5. Rows give part, chart, radial intervals, two minimum margins, unresolved count and index list, and coupled-report.json SHA256.
+[Run 48959285178 source](https://github.com/Rogerhu12/math-research-public/commit/db1b09b97f3de0da972ef993a45d3f8b1d19beac), parts 0 through 5. Rows give part, chart, radial intervals, two minimum margins, unresolved count and index list, and coupled-report.json SHA256.
 
 ```
 0 0 412 [5.739159838238575e-05, 0.0006334467835093756] 0 [] 80720f5f40e650682cec37696818a9dd450c277fe9735ccd06a7ad285f1a1f7d

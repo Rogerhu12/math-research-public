@@ -17,7 +17,7 @@ Thirteen increments|.226|1.206|7.378|.027|7.149|1.276
 
 Thus the combined displacement and differential bounds of R2694 remain $.00038,.0077,.0083$. Apply the same support comparison and spatial homotopy. The diameter price over R2506 is below $2(.016)10^{-6}$. The displacement comparisons use the same $.00076$ allowance against R2151 at both ends together. These estimates hold for every continuous selection with the prescribed new initial map. In particular absolute curvatures at most $3.0238$ would suffice for thickness. The conclusion concerns geometry. The full-time metric test is separate.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/0f53986457a02a9393b5baec9c1df7f399ee60b2/.github/workflows/larger-6b811939-bound-the-whole-physical-cone-for-the-new-common-input.yml) · [Public run 48973819097](https://github.com/Rogerhu12/math-research-public/actions/runs/48973819097) parts 0–2, verifying R2646 row 1 and the seven R2698 solution archives by their pinned hashes and equality of the common field. SHA-256 of coupled-report.json follows in part order.
+[Run 48973819097 source](https://github.com/Rogerhu12/math-research-public/commit/0f53986457a02a9393b5baec9c1df7f399ee60b2) parts 0–2, verifying R2646 row 1 and the seven R2698 solution archives by their pinned hashes and equality of the common field. SHA-256 of coupled-report.json follows in part order.
 
 ```
 def3f7ef45a4a77b8f55b969e2aaa5d578db898d0d846bfd68cd704288833069

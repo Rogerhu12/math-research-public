@@ -14,7 +14,7 @@ The sampled tail changes the sum of absolute cosine coefficient errors by at mos
 
 Newton iteration only proposes the physical times. Reinsert each stored dyadic time into the affine interval, take the actual inverse cosine, and verify by balls that the truncated phase misses its target $j\pi/2$ by less than $10^{-5}$. All intervals passed, with exact endpoints and strict ordering. Together these estimates give the claimed phase bound. Neither the convergence of Newton's method nor the accuracy of a library FFT is assumed.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/f6e8e946db7cee79e913bc2821e95b37a0813157/.github/workflows/larger-6b811939-verified-common-phase-grids-for-the-physical-position-movie.yml) · [Public run 48953875178](https://github.com/Rogerhu12/math-research-public/actions/runs/48953875178). Each row gives slab, NPZ SHA-256, artifact and ZIP SHA-256. Arrays are named `indices`, `short`, `long`, `knots`.
+[Run 48953875178 source](https://github.com/Rogerhu12/math-research-public/commit/f6e8e946db7cee79e913bc2821e95b37a0813157). Each row gives slab, NPZ SHA-256, artifact and ZIP SHA-256. Arrays are named `indices`, `short`, `long`, `knots`.
 ~~~text
 0 309e2f90017be19b67fab4373ccb8f4cea19f4ce33d47c83a882181788673119 16608627040 0000f80fbe3e9ae395dd454d85f7eaf1e3f7fcf3ecd1500b059bfd9f70558269
 1 3a24763df849ea249fa9d95a3f292e6bc8bc01c5fe41a5bb7e705f197b7877df 16608597628 97323dffb19fe77479f1e3d993789c6cb5d2c865019b6a07868eb12e0a85f0c1

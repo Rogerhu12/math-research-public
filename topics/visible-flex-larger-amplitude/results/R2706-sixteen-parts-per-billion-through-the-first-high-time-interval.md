@@ -30,7 +30,7 @@ $$
 $$
 This uses the original drift only once and retains the signed cancellation between the two physical displacement terms through the phase extension.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/0a0de686923e2b36d2b8332db870c22d68e5ff68/.github/workflows/larger-6b811939-rational-slabs-on-the-entire-sphere-with-exact-cosine-phase-controls.yml) · [Public run 48967313230](https://github.com/Rogerhu12/math-research-public/actions/runs/48967313230), parts 0 and 1 with R2682 inputs. Column order as in R2654. Each row ends in the SHA-256 of coupled-report.json.
+[Run 48967313230 source](https://github.com/Rogerhu12/math-research-public/commit/0a0de686923e2b36d2b8332db870c22d68e5ff68), parts 0 and 1 with R2682 inputs. Column order as in R2654. Each row ends in the SHA-256 of coupled-report.json.
 
 ```
 0 8 965 0 [964.0, 351.0, 3.1974814722941507, 3.2, 1.7892066321357292, 0.0006233151489986634, 4.666424739549787, 2.012487554694255e-09, 0.013409320006383618, 0.0005750393483247319, 3203958.0, 0.0422399880201084, 1.1160791450824648e-08] c917cf55013d4a26ef0cd46c9fe1d84af5807e01542987fbfca744e7ef8de74a

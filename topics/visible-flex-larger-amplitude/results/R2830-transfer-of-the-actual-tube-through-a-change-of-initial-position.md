@@ -23,7 +23,7 @@ $$
 $$
 for the jets of $Y_R$ in these frames. This is continuous, has value one at zero and preserves every R2818 weight bound. Thus the full metric estimate still holds. While the modified weight is positive the jet of the actual motion differs from the certified initial segment by at most $10^{-11}$ in each order. The singular value stays above $.199$. The Gram perturbation times $k$ is below $2\cdot10^{-9}$ and the normal and Hessian terms together below $10^{-8}$. The increment $.00010$ in $k$ more than pays these losses and the preceding interpolation loss. Else use R2790 directly. R2798 now gives reach at least $\min(.3308,1/3.02388)>.3307$.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/13ad09e1a6e695cc22d1f8110c056bc0b7c01982/.github/workflows/larger-6b811939-curvature-through-the-two-poles-on-the-actual-thirteen-refitted-spheres-with-one-changed-reference.yml) · [Public run 48976692832](https://github.com/Rogerhu12/math-research-public/actions/runs/48976692832) parts 0–1 with R2710 settings. The coupled-report.json SHA-256 values in chart order are
+[Run 48976692832 source](https://github.com/Rogerhu12/math-research-public/commit/13ad09e1a6e695cc22d1f8110c056bc0b7c01982) parts 0–1 with R2710 settings. The coupled-report.json SHA-256 values in chart order are
 
 ```
 ef4e98bb44c3b93563d41032841f456352fcb83c6e72509a18c234575aa5a660

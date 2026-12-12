@@ -38,7 +38,7 @@ For the fine rule approximate $e$ directly by $|A_{13}+B|^2-1$ of degree at most
 
 **Reproduction.** The 26, 38 and 62 intervals are obtained by augmenting the uniform 12, 24 and 48 interval grids with the same 14 physical labels. Use the binary64 labels as exact dyadics throughout, including in the affine change of coordinates.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/1749682e903d7611b4416abca0d779e7791c4f22/.github/workflows/larger-6b811939-intervalwise-cosine-tails-of-the-true-tangent-columns.yml) · [Public run 48959802648](https://github.com/Rogerhu12/math-research-public/actions/runs/48959802648). Below are slab index, newly encountered intervals in that slab across the three grids, and coupled-report.json SHA256. The complete list of distinct intervals follows, with columns $a,b,d_9,d_{13},d_{14}$. The archived certificates include the individual upper bounds through degree 120.
+[Run 48959802648 source](https://github.com/Rogerhu12/math-research-public/commit/1749682e903d7611b4416abca0d779e7791c4f22). Below are slab index, newly encountered intervals in that slab across the three grids, and coupled-report.json SHA256. The complete list of distinct intervals follows, with columns $a,b,d_9,d_{13},d_{14}$. The archived certificates include the individual upper bounds through degree 120.
 
 ```
 0 24 893e39133f0cf16b556c5b4735245f78909f4b6b0619f54a8e71ce7dacf7f8b4

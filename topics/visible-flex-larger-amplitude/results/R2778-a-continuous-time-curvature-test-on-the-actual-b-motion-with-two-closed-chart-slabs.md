@@ -19,7 +19,7 @@ Run part|Interval|Chart|Cells|Retained time degree|Lower singular bound|Remainin
 1|0|Disk|634|34|.81765|.00676
 0|1|Shoulder|965|17|.21015|.00005909
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/79e8d1e98c4b25e4a5146e904121a9788d68a46d/.github/workflows/larger-6b811939-continuous-time-signed-curvature-on-first-and-last-b-intervals-in-coefficient-order.yml) · [Public run 48971103381](https://github.com/Rogerhu12/math-research-public/actions/runs/48971103381) part 1 and [Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/333e4abb92b91d354f362ae0aaff529ba52a1db6/.github/workflows/larger-6b811939-control-curvature-on-the-inner-early-and-late-intervals-in-a-global-chebyshev-basis.yml) · [Public run 48973774173](https://github.com/Rogerhu12/math-research-public/actions/runs/48973774173) part 0, in that order. Both use the R2586 input fields and verify the archived hashes. Both have zero unresolved cells. SHA-256 of coupled-report.json follows in that order.
+[Run 48971103381 source](https://github.com/Rogerhu12/math-research-public/commit/79e8d1e98c4b25e4a5146e904121a9788d68a46d) part 1 and [Run 48973774173 source](https://github.com/Rogerhu12/math-research-public/commit/333e4abb92b91d354f362ae0aaff529ba52a1db6) part 0, in that order. Both use the R2586 input fields and verify the archived hashes. Both have zero unresolved cells. SHA-256 of coupled-report.json follows in that order.
 
 ```
 85d35900d536f29c2f9e4568eb0894fc92a94a67167d476db09b4ee82963a877

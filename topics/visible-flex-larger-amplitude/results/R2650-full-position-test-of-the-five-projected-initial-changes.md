@@ -26,7 +26,7 @@ The table gives time, design index, projected price, complete penalized linear p
 0.3333333333333333 12 1.1522737421702547e-13 2.7818838543716627e-9 6.189802051766803e-8 2.784866573931408e-9
 ```
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/f35f9d1541e1d6419d549760d242b42c872eefa9/.github/workflows/larger-6b811939-physical-prices-of-five-common-initial-embeddings.yml) · [Public run 48958922286](https://github.com/Rogerhu12/math-research-public/actions/runs/48958922286). Part, NPZ SHA-256, artifact and ZIP SHA-256 follow.
+[Run 48958922286 source](https://github.com/Rogerhu12/math-research-public/commit/f35f9d1541e1d6419d549760d242b42c872eefa9). Part, NPZ SHA-256, artifact and ZIP SHA-256 follow.
 
 ```
 0 b40c3090703f6c0a8b62fed50b614151d229da7f4a4ada646919798831b561e9 16611575737 17040bbacfe4fa23ce9384bacf80178e62d4b563bde067a87bd2a4ba6b2d32ca

@@ -13,7 +13,7 @@ $$
 $$
 of its corresponding smooth point. This estimate concerns the vertices. The reach and metric of a smooth path require their own arguments.
 
-[Offline inputs, exporter and checker](https://github.com/Rogerhu12/math-research-public/actions/runs/48984405195/artifacts/16622316413) · [Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/9ea85249ca5e05874ccce3323c8706418009b537/.github/workflows/larger-6b811939-two-complete-five-frame-mesh-sets-on-the-registered-material-sphere-with-checked-offline-inputs.yml) · [Public run 48984405195](https://github.com/Rogerhu12/math-research-public/actions/runs/48984405195). GitHub Actions archives have a 90-day retention setting. With the workflow dependencies installed, unpack the offline archive, keep the inputs directory in place and run
+[Offline inputs, exporter and checker](https://github.com/Rogerhu12/math-research-public/actions/runs/48984405195/artifacts/16622316413) · [Run 48984405195 source](https://github.com/Rogerhu12/math-research-public/commit/9ea85249ca5e05874ccce3323c8706418009b537). GitHub Actions archives have a 90-day retention setting. With the workflow dependencies installed, unpack the offline archive, keep the inputs directory in place and run
 
 ```sh
 sha256sum -c SHA256SUMS

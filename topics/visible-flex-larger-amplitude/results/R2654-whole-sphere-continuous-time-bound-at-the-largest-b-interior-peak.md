@@ -54,7 +54,7 @@ $$
 $$
 The bound now includes every intervening time. The comparison uses the single initial $g$ at every step.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/94bfe3b77a8f84f0ebdfed57407951936ded1e53/.github/workflows/larger-6b811939-exact-cosine-rows-in-the-full-continuous-slab-test.yml) · [Public run 48963154782](https://github.com/Rogerhu12/math-research-public/actions/runs/48963154782). Use parts 0 and 1. Rows give part, interval, number of radial cells, open cells, column maxima, SHA-256 of coupled-report.json. The last five maxima are the sampled frame defect, sampled transformed correction norm, maximizing flattened index, enlarged frame bound and resulting node price. The archives give the individual cell values.
+[Run 48963154782 source](https://github.com/Rogerhu12/math-research-public/commit/94bfe3b77a8f84f0ebdfed57407951936ded1e53). Use parts 0 and 1. Rows give part, interval, number of radial cells, open cells, column maxima, SHA-256 of coupled-report.json. The last five maxima are the sampled frame defect, sampled transformed correction norm, maximizing flattened index, enlarged frame bound and resulting node price. The archives give the individual cell values.
 
 ```
 0 8 965 0 [964.0, 351.0, 3.1974814722941507, 3.2, 1.7892066321357292, 0.0006233151489986634, 4.666424739549786, 1.221085860280578e-07, 0.013409320006384506, 0.0005750393483247319, 1208476.0, 0.0422399880201112, 2.2196779602036515e-07] 918d71372091fcaf9dd25ea5a83e52e37c6a7d47056fa0e5d9ca8585666cd3b3

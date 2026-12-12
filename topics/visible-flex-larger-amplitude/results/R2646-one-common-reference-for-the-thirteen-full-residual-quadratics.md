@@ -31,7 +31,7 @@ C 1e-12 0.10802886786287892 2.80911854735888e-7 102.03501994452004 12 1 0.441171
 C 1e-14 0.10802885755574221 0.0000028758719508997777 102.03601808925751 12 0.51953125 0.44117467682573935 0.328681811671379 0.3055817522220702 257.17290336964305
 ```
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/fa9b6dd0ff46ea4145bc15a3eb2089885bc2bf5c/.github/workflows/larger-6b811939-minimax-cost-for-the-thirteen-higher-spheres.yml) · [Public run 48962488388](https://github.com/Rogerhu12/math-research-public/actions/runs/48962488388). R2622 lists all input identities. The report SHA-256 is ba88b1a17d64190316ddbcf8f1836f662ce60795592da74379f19accacfc70a8. Part, NPZ SHA-256, artifact and ZIP SHA-256 follow.
+[Run 48962488388 source](https://github.com/Rogerhu12/math-research-public/commit/fa9b6dd0ff46ea4145bc15a3eb2089885bc2bf5c). R2622 lists all input identities. The report SHA-256 is ba88b1a17d64190316ddbcf8f1836f662ce60795592da74379f19accacfc70a8. Part, NPZ SHA-256, artifact and ZIP SHA-256 follow.
 
 ```
 0 e0c1f7c98a5651a7549a7e2bef01c3467d6b4e592d4b841cc80f4ef9b0cad8ec 16612365186 52d12b70220055725d4b5a0c77f7907cc2d721a1a53842fe6447276d948640eb

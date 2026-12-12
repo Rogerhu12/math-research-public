@@ -14,7 +14,7 @@ Time|Upper in ppb|Part of the position archive
 
 **Physical verification.** Use the stored binary64 times. At each of the six additional times start with the R2530 higher position and add the $(1229,768,92)$ increment solved against this initial surface by the procedure of R2698. In particular the 27-pair initial perturbation is shared, including at the earliest clock. Equality of its stored coefficient vectors with the original row 1 of R2646 is checked before reconstructing the basis fields. For the indicated denominator $d$ expand both forms $g'\pm d\cdot10^9((X'_t)^*e-g')$ as in R2698. All multipliers fit the R2626 reserve for $d\le190$. The highest frequency remains 183 on individual derivatives. Including the 27-pair term before quantization preserves the checked mass limits. Each form has strictly positive margin on all 1,278 shoulder cells and all 834 disk cells through the polar limit. Testing both signs is essential for the absolute norm. These bounds concern the modified initial sphere only.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/964fd9ccd45e3c6e1f8832ae1383b2c0f1e70c58/.github/workflows/larger-6b811939-one-new-reference-for-thirteen-full-fine-spheres.yml) · [Public run 48963611880](https://github.com/Rogerhu12/math-research-public/actions/runs/48963611880) first four parts, with the R2698 input and the same column order for the hashes of coupled-state.npz and the containing archive.
+[Run 48963611880 source](https://github.com/Rogerhu12/math-research-public/commit/964fd9ccd45e3c6e1f8832ae1383b2c0f1e70c58) first four parts, with the R2698 input and the same column order for the hashes of coupled-state.npz and the containing archive.
 
 ```
 0 7887e1471c6e317bd0178bea373e107528ca7814b08dd02bc583f265c47a0558 16613504148 8ef39b8158ed447c5124638b6dfa680895f9de74dec649cbcce30cbcbe07eb4f
@@ -23,7 +23,7 @@ Time|Upper in ppb|Part of the position archive
 3 3bb829c24834d741e503357f05a5cbdd168a25b7c5afa07b02d665cd7c069e06 16614936208 fd325afe4400c18367925ed2b695250e322f2082258f9f219cf3bc8014a1ebf7
 ```
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/ce30ae8e53b01881769001d63c71e00b74242c8c/.github/workflows/larger-6b811939-whole-material-sphere-on-the-common-initial-perturbation-otherone.yml) · [Public run 48967782848](https://github.com/Rogerhu12/math-research-public/actions/runs/48967782848) parts 2 through 9 and [Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/f87e2a19109a2efe80c1b9954dc7dc82324e36e5/.github/workflows/larger-6b811939-whole-material-sphere-on-the-common-initial-perturbation-othertwo.yml) · [Public run 48970261729](https://github.com/Rogerhu12/math-research-public/actions/runs/48970261729) parts 0 through 3, in table order after the R2698 row. The fields are part, side, count, remaining margin, unresolved count and indices, and SHA-256 of coupled-report.json.
+[Run 48967782848 source](https://github.com/Rogerhu12/math-research-public/commit/ce30ae8e53b01881769001d63c71e00b74242c8c) parts 2 through 9 and [Run 48970261729 source](https://github.com/Rogerhu12/math-research-public/commit/f87e2a19109a2efe80c1b9954dc7dc82324e36e5) parts 0 through 3, in table order after the R2698 row. The fields are part, side, count, remaining margin, unresolved count and indices, and SHA-256 of coupled-report.json.
 
 ```
 2 0 1278 3.82048960866121e-05 0 [] 54ccb28cec789e40c1167e253f7c76e52273489af2c6cc224558e9352abcf903

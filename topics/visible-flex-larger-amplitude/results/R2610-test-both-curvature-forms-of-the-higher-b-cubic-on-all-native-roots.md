@@ -18,7 +18,7 @@ In the first disk span the five highest component prices, over all windows, were
 
 Use the joint rational controls of R2245 and the shortened normal at the center of the full fifteen-coordinate enclosure. Keep all first-order terms of both forms on each joint control and pay the four added boxes by absolute gradients, retaining the quadratic remainders over their combined range. Split the native tensor along the selected axis to depth at most eight, stopping further subdivisions also at 70 tests per root. A complete root requires both signs on every leaf. Results below are the direct numerical test output. Sharpening the normal projection of the second derivatives requires retaining more of their signed angular and radial dependence.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/cf41cfd830b79f4088816c6e2acac98f7affc87d/.github/workflows/larger-6b811939-true-curvature-of-the-four-layer-whole-moving-sphere.yml) · [Public run 48951846979](https://github.com/Rogerhu12/math-research-public/actions/runs/48951846979). The program pins the source archives and the two R2245 correction hashes. SHA256 of the two physical NPZ arrays by chart, followed by residue, roots, complete roots, positive leaves, unresolved leaves and JSON SHA256.
+[Run 48951846979 source](https://github.com/Rogerhu12/math-research-public/commit/cf41cfd830b79f4088816c6e2acac98f7affc87d). The program pins the source archives and the two R2245 correction hashes. SHA256 of the two physical NPZ arrays by chart, followed by residue, roots, complete roots, positive leaves, unresolved leaves and JSON SHA256.
 
 ```
 0 1f07889181a57dc203bcbd61f0f724fbc435f91073b34964b8000ffbe057c7d6

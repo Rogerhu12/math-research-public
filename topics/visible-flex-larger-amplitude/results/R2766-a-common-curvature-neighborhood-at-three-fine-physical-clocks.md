@@ -15,7 +15,7 @@ $$
 $$
 The positive support estimate of R2734 uses the uniform R2694 family. It applies at either extra clock with the same position bound and a smaller differential perturbation. This proves embedding and the asserted reach via R2155. No time interpolation of the normal or Hessian has been used.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/3649719f4c36803f1ef34fab110687f62166576b/.github/workflows/larger-6b811939-true-curvature-on-the-entire-sphere-from-signed-regular-material-jets.yml) · [Public run 48968642815](https://github.com/Rogerhu12/math-research-public/actions/runs/48968642815) parts 4 through 7. Inputs and proof settings as in R2734. The rows below give part, physical time, side, count, unresolved count, lower singular-value and signed-margin columns, and SHA-256 of coupled-report.json.
+[Run 48968642815 source](https://github.com/Rogerhu12/math-research-public/commit/3649719f4c36803f1ef34fab110687f62166576b) parts 4 through 7. Inputs and proof settings as in R2734. The rows below give part, physical time, side, count, unresolved count, lower singular-value and signed-margin columns, and SHA-256 of coupled-report.json.
 
 ```
 4 0.972 0 1234 0 0.22387158367171386 0.000007011384704152824 3910ce785e9d746376e668cf62b9fb1ef021c2d28bc747f24b77a778df1fd4ad

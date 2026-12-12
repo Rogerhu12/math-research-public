@@ -20,7 +20,7 @@ Time|R2530 on new grid|New peak|New RMS
 
 Use the same knot insertion order, exclusion ratio and eight full solves as R2554. Count 320 interior angular points with five radial probes per span for the solve and 429 with seven probes for reconstruction. Both include the two axes and radial ends. The shifts are $.5$ and $.683$. The table uses ppb throughout, with Frobenius RMS in the last column. The largest peak now comes at $.703125$ and exceeds the largest peak of the more radial R2554 allocation. The later disk cluster persists at $r/R=.7407572742$, with the $.972$ RMS alone still above $.01$ ppb. Neither budget dominates on the full set of times.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/2202e77a9018f19115bf973c731c76ac6b90059a/.github/workflows/larger-6b811939-exact-nested-shoulder-and-disk-enrichment.yml) · [Public run 48948465052](https://github.com/Rogerhu12/math-research-public/actions/runs/48948465052). Parts 7 through 13 use the times of 0 through 6 in R2554, respectively. Part, position NPZ SHA-256, artifact ID and ZIP SHA-256 follow.
+[Run 48948465052 source](https://github.com/Rogerhu12/math-research-public/commit/2202e77a9018f19115bf973c731c76ac6b90059a). Parts 7 through 13 use the times of 0 through 6 in R2554, respectively. Part, position NPZ SHA-256, artifact ID and ZIP SHA-256 follow.
 
 ~~~
 7 4f7a67e285f48139d082cb6de27792c2efdc05a2f19a3f8667814528e300ace1 16607582859 27871622f838dfb6520599f2bf3bd4accb396783b1bee558bc37733b5f29a1fd

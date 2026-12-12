@@ -22,7 +22,7 @@ $$
 $$
 Assemble the Gram matrices of the numerator columns. Use $2h$ shifted cosine rows at half indices and sample every third row and angle of the three-probe spatial rule. Fit by SLSQP with mean weight one and lower constraint .002 at $32h+1$ cosine nodes, starting at all ones. Minimize the means of powers $1,2,5$ of the normalized squared residuals over time, raised to reciprocal powers, with $10^{-13}|w|^2$ added. Update the linearization between the three fits. In the last step multiply the spatial columns also by $(1+\min(1000,|r|^2/(\operatorname{mean}|r|^2+10^{-30})))^{.55}$. For the audit recompute the nonlinear Gram of the positions with seven probes and shift .321, at all interpolation clocks and $(i+.551)/36$, $0\le i<36$. The final maxima occur near $.37859028$ and $.63012809$.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/98082f486843bea55f2673fa60cf77439eaa9848/.github/workflows/larger-6b811939-physical-rational-correction-at-fixed-time-controls.yml) · [Public run 48965206020](https://github.com/Rogerhu12/math-research-public/actions/runs/48965206020) parts 0 and 1. Each row gives part, SHA-256 of coupled-state.npz containing the weights and actual fields, artifact ID, zip SHA-256.
+[Run 48965206020 source](https://github.com/Rogerhu12/math-research-public/commit/98082f486843bea55f2673fa60cf77439eaa9848) parts 0 and 1. Each row gives part, SHA-256 of coupled-state.npz containing the weights and actual fields, artifact ID, zip SHA-256.
 
 ```
 0 58def9fda819eb4b014a0c478c83968b1d1b964acb4878874d6cfcbc0e444933 16612748267 3c705fe7e91f0a3ae3874df3017add3cb53cf5c6948f2d241092769889d20d75
@@ -31,7 +31,7 @@ Assemble the Gram matrices of the numerator columns. Use $2h$ shifted cosine row
 
 **Strict positivity.** Evaluate the exact binary64 weights with a 320-bit ball cosine transform, now on the ideal nodes of the formula for $D$. Bound the resulting polynomial on $256h+1$ cosine nodes by $l,r$, checking the rounded endpoints by balls. Apply the constant-denominator R2558 inequality to $D-(r+l)/2$. Its absolute value on the entire interval is at most $(r-l)/(2\cos(\pi/512))$. For all three fits on each interval the common bounds are $.00196<D<4.21$. The last fit on interval 8 is the tightest lower check there, above $.00196039$. No quality of the fitted roots or optimizer is used for this claim.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/808e38215f4d0da6777d7f7a4e24b18fd297afc5/.github/workflows/larger-6b811939-verified-positive-rational-position-grids-on-both-high-intervals.yml) · [Public run 48966373874](https://github.com/Rogerhu12/math-research-public/actions/runs/48966373874) parts 0 and 1. Rows give interval, SHA-256 of coupled-report.json containing all six phase data sets for that interval, artifact ID, zip SHA-256.
+[Run 48966373874 source](https://github.com/Rogerhu12/math-research-public/commit/808e38215f4d0da6777d7f7a4e24b18fd297afc5) parts 0 and 1. Rows give interval, SHA-256 of coupled-report.json containing all six phase data sets for that interval, artifact ID, zip SHA-256.
 
 ```
 8 3c762fee7364df76f56c7b961da435b78a20509a14a1c6dff4115310fed8933a 16613393495 af7850327ed5a7f905c0d6bcd5aef1876b0370cc324743440766f4383982d129

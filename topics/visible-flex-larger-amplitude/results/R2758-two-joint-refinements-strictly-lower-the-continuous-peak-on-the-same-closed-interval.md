@@ -17,7 +17,7 @@ $$
 
 **Lower tests.** Apply R2726 with the indicated degree, the same physical displacement secant and the R2738 array sampled at stride $8/h$. The quartic label is the displayed value plus $2^{-40}$. The degree-eight label is its displayed value **minus** $2^{-40}$, as it exceeds $.8$ in the point evaluator. At 640 bits the absolute discrepancy from each reported value is below $10^{-10}$ ppb.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/d5520a56b3c5b36581e662e35d528d84967fc465/.github/workflows/larger-6b811939-signed-real-peaks-in-the-second-and-third-space-time-grids.yml) · [Public run 48971552528](https://github.com/Rogerhu12/math-research-public/actions/runs/48971552528) part 2 for both witnesses with SHA-256 of coupled-report.json. [Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/d9e3db0aef8cb8dc00675b0c592e08ff38f75fb6/.github/workflows/larger-6b811939-the-full-physical-time-and-sphere-on-the-third-b-grid-at-both-peaks.yml) · [Public run 48971834449](https://github.com/Rogerhu12/math-research-public/actions/runs/48971834449) parts 0 and 1, with the R2654 row order and SHA-256 of coupled-report.json last. Both programs verify the archived input checksums.
+[Run 48971552528 source](https://github.com/Rogerhu12/math-research-public/commit/d5520a56b3c5b36581e662e35d528d84967fc465) part 2 for both witnesses with SHA-256 of coupled-report.json. [Run 48971834449 source](https://github.com/Rogerhu12/math-research-public/commit/d9e3db0aef8cb8dc00675b0c592e08ff38f75fb6) parts 0 and 1, with the R2654 row order and SHA-256 of coupled-report.json last. Both programs verify the archived input checksums.
 
 ```
 [36, 4, 0.631634375, 0, 0.001680577559146116, 0.9704434984228963, 59.48205008930168]

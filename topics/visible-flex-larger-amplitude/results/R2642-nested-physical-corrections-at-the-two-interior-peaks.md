@@ -19,7 +19,7 @@ The columns are part, zero-based interval, its two clocks, peak at each of the f
 7 3 0.01953125 0.08333333333333333 0.0000024413496155283464 2.926622936247304e-7 1.7429058417966185e-9 2.517695864991504e-10 2.3180574695842012e-11 2.9980782297617403 0.08333333333333333
 ```
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/88f902cc4d265d6ebc310fed13ec688023c3db25/.github/workflows/larger-6b811939-nested-corrections-in-the-long-physical-intervals.yml) · [Public run 48957662686](https://github.com/Rogerhu12/math-research-public/actions/runs/48957662686). Part, position SHA-256, artifact ID and ZIP SHA-256 follow. Each archive includes the full shifted audit.
+[Run 48957662686 source](https://github.com/Rogerhu12/math-research-public/commit/88f902cc4d265d6ebc310fed13ec688023c3db25). Part, position SHA-256, artifact ID and ZIP SHA-256 follow. Each archive includes the full shifted audit.
 
 ```
 0 e5b48a0c8a28c16cadb82b30ea0e82b514af1756de3b36400b3ce113016dbbe8 16610535021 2fa6da893d9852caa5dd06c00252de877feb49c3e72fe05523195ae5309316e8

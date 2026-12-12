@@ -29,7 +29,7 @@ In detail, the exact integers are divided by powers of two, with one rounding to
 
 **Cover and reproducibility.** The 16 residue classes all passed. The least retained margins in the specified local frames are greater than $.0000428$ on the shoulder and $.5033$ on the disk. Thus the two strict inequalities are uniform in material coordinates at this clock. To reproduce, use R2530 B higher part 0 and R2578 part 9, including the archived initial maps and the frozen geometry spaces as pinned in the following public workflow.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/d764958f06e8a9522cfa999de93c132729ef2670/.github/workflows/larger-6b811939-signed-integer-gram-convolution-on-the-early-b-sphere.yml) · [Public run 48956267973](https://github.com/Rogerhu12/math-research-public/actions/runs/48956267973). Rows give part, chart (0 shoulder, 1 disk), intervals, smallest lower margin over both signs, unresolved count, first unresolved indices and SHA256 of coupled-report.json. The radial subdivision counts in these reports refer to each cell individually.
+[Run 48956267973 source](https://github.com/Rogerhu12/math-research-public/commit/d764958f06e8a9522cfa999de93c132729ef2670). Rows give part, chart (0 shoulder, 1 disk), intervals, smallest lower margin over both signs, unresolved count, first unresolved indices and SHA256 of coupled-report.json. The radial subdivision counts in these reports refer to each cell individually.
 
 ```
 0 0 158 0.0007851661789973494 0 [] 86efb59a812f4f9a73736eb5f69089ab44906063edb544c45c6e86f21acce6a1

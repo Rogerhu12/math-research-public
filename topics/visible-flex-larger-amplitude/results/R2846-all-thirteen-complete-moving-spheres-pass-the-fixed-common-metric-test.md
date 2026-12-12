@@ -18,7 +18,7 @@ Clock|1278 shoulder cells|834 disk cells
 
 The comparison concerns the complete sphere at each listed clock, including seam and pole limits. No intervening time bound at this tolerance follows. In particular R2802 still requires changes to the tested intermediate positions on this very input.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/964fd9ccd45e3c6e1f8832ae1383b2c0f1e70c58/.github/workflows/larger-6b811939-one-new-reference-for-thirteen-full-fine-spheres.yml) · [Public run 48963611880](https://github.com/Rogerhu12/math-research-public/actions/runs/48963611880) part 6 and [Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/7b161953fec5fb58dd4b5b93e2ee16e3aeb0fb8f/.github/workflows/larger-6b811939-whole-material-sphere-on-the-common-initial-perturbation-otherthree.yml) · [Public run 48973788400](https://github.com/Rogerhu12/math-research-public/actions/runs/48973788400) parts 4–7. First row lists part, coupled-state.npz SHA-256, artifact ID and ZIP SHA-256. The next four are coupled-report.json SHA-256 in table order.
+[Run 48963611880 source](https://github.com/Rogerhu12/math-research-public/commit/964fd9ccd45e3c6e1f8832ae1383b2c0f1e70c58) part 6 and [Run 48973788400 source](https://github.com/Rogerhu12/math-research-public/commit/7b161953fec5fb58dd4b5b93e2ee16e3aeb0fb8f) parts 4–7. First row lists part, coupled-state.npz SHA-256, artifact ID and ZIP SHA-256. The next four are coupled-report.json SHA-256 in table order.
 
 ```
 6 706b0542e88e12350744f28dce648041725f2454a9a9087079a66815d621d677 16616381490 80c972d371ccd76980eeb68c59c550fec6bddde79afdc5323ed28b0f665b1edf

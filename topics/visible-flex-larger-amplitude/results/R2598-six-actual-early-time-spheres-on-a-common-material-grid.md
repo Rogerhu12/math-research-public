@@ -15,7 +15,7 @@ The third row has a small excess over the target on this grid. The R2554 enrichm
 
 **Reconstruction.** Use the binary64 union of all six saved knot lists, the native material grids and every analytic initial and moving knot list of the three predictor layers evaluated in binary64. This gives 1,091 shoulder and 709 disk radii. In each distinct span add the eight interior Lobatto points for degree nine. Include both ends. The resulting 9,811 and 6,373 radii use 1,281 angles $j\pi/2560$ from mirror to mirror. In each of the eight cyclic partitions include the regular limiting frame at zero, including in the spatial subblocks. Evaluate the XYZ fields and the two fundamental forms of each physical position at the same material labels. The largest peaks are all on the shoulder.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/b97e2e9fcb4d7f04e8f962280a1f071833fdaac0/.github/workflows/larger-6b811939-native-knot-union-in-the-critical-early-physical-layer.yml) · [Public run 48954205067](https://github.com/Rogerhu12/math-research-public/actions/runs/48954205067). The input table is in the order above. Each output row lists partition, NPZ SHA-256, artifact and ZIP SHA-256.
+[Run 48954205067 source](https://github.com/Rogerhu12/math-research-public/commit/b97e2e9fcb4d7f04e8f962280a1f071833fdaac0). The input table is in the order above. Each output row lists partition, NPZ SHA-256, artifact and ZIP SHA-256.
 
 ~~~
 0 f7f912538b89d52b3c55d9316a6206ea838350e8e5e9baa0163fd214a8fcd5c4 16608317828 363c6e94075af0321f8ceee7a1e0148104f9c4cb78b00166f4af4fa041a3c360

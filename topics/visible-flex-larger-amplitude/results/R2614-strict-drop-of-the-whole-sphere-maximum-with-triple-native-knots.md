@@ -9,13 +9,13 @@ Thus $E(X_4)$ is below $.01$ ppb and smaller than $E(X_3)$ by a factor greater t
 
 **A different spatial discretization from R2594.** Use the three common layers, $X_3$ with $(434,284,83)$, and part 1 of the following solve. Every interior radial knot of R2118 has multiplicity three in the new degree-five space. Allow additional simple knots from the high mesh when their relative coordinate is above .95 in either chart or below .032 on the shoulder and the distance to the nearer native break exceeds .037 of the local cell. Use the actual stored dyadics, $(1229,768,92)$ counting intervals with multiplicity and angular modes per component. Angular frequencies thus reach 183. The training step uses seven probes per positive span and eight physical band solves with quadratic reprojection. The proof uses only the resulting field, independently of solver accuracy.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/efb352828529bdd7b284df2c529ab2d27a0fe1b9/.github/workflows/larger-6b811939-streamed-native-hermite-and-exact-quadratic-restoration.yml) · [Public run 48954924037](https://github.com/Rogerhu12/math-research-public/actions/runs/48954924037)
+[Run 48954924037 source](https://github.com/Rogerhu12/math-research-public/commit/efb352828529bdd7b284df2c529ab2d27a0fe1b9)
 
 For the extra layer the verified knot arrays are nondecreasing with $t_i<t_{i+3}$ wherever both indices occur. The endpoint spans have positive length. The standard knot vectors then add five endpoint copies. Each interior univariate basis function is at least $C^2$, and the end equations still apply with repeated interior knots. For instance to suppress a second derivative with the first two positive knots $r_1,r_2$, equal first derivative controls require $(P_1-P_0)/r_1=(P_2-P_1)/r_2$ also when $r_1=r_2$. This is imposed on the first horizontal harmonics at the pole with $P_0=0$. The remaining endpoint conditions are the same as R2506. These changes preserve the spatial regularity of the whole marked sphere.
 
 **Upper bound.** Use the R2594 integer construction for $g\pm 11\cdot10^{10}(X_4^*e-g)$, evaluating the middle native slab. The form multiplier is 10 percent larger. In particular the contribution from rounding both tangent fields is less than $8.0\cdot10^{-7}$ per entry since $3(20+6\cdot10^{-20})6\cdot10^{-20}(2.2\cdot10^{11}+1)$ is below this number. Keep the full $2\cdot10^{-5}$ arithmetic allowance. The 1,234 shoulder and 802 disk intervals split into odd and even indices on each chart. Both signs pass everywhere. The smallest lower margin exceeds $2.60\cdot10^{-6}$ after the allowance.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/66deb88c219744423dc966874bdb515831fe3c76/.github/workflows/larger-6b811939-three-complete-signed-gram-bounds-on-the-native-knot-spheres.yml) · [Public run 48958709226](https://github.com/Rogerhu12/math-research-public/actions/runs/48958709226), parts 0 through 3, in R2594 output format including SHA256.
+[Run 48958709226 source](https://github.com/Rogerhu12/math-research-public/commit/66deb88c219744423dc966874bdb515831fe3c76), parts 0 through 3, in R2594 output format including SHA256.
 
 ```
 0 0 617 2.606132775754467e-06 0 [] 07df40ccd3539d6d2f7ed71609eb052be0a741f132ae2f7e3506c760121557ee
@@ -36,4 +36,4 @@ Grid|Chart|Radius|Angle|Value in ppb
 2|Shoulder|1.8174583135184492|.7505871121692498|.0988520195532378
 3|Disk|.8394145889366766|.5259818409933972|.043210573114301085
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/1ac16ab31ffd69b9cb136ce168e9cb6514de3a2f/.github/workflows/larger-6b811939-strict-material-witnesses-on-all-three-complete-clock-meshes.yml) · [Public run 48959203985](https://github.com/Rogerhu12/math-research-public/actions/runs/48959203985), successful part 1 only, coupled-report.json SHA256 `9e6bafed83a320c975d013742bcd150d5c31cb3fa0a924b2c15261c0a67fdc18`. Other clocks and their neighborhoods require their own enclosures.
+[Run 48959203985 source](https://github.com/Rogerhu12/math-research-public/commit/1ac16ab31ffd69b9cb136ce168e9cb6514de3a2f), successful part 1 only, coupled-report.json SHA256 `9e6bafed83a320c975d013742bcd150d5c31cb3fa0a924b2c15261c0a67fdc18`. Other clocks and their neighborhoods require their own enclosures.

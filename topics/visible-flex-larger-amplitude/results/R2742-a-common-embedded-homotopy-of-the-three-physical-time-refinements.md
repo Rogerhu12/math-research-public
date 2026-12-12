@@ -21,7 +21,7 @@ $$
 $$
 This identity can test extra continuous time weights without any geometric join cost. The nonpositive variance term can increase the *absolute* discrepancy. R2726 and R2730 describe the specified three paths themselves.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/45ac24742a57d6c868c3d7b6b5d6a069e652dd7d/.github/workflows/larger-6b811939-complete-the-physical-time-comparison-by-bounding-the-two-earlier-splines.yml) · [Public run 48970675033](https://github.com/Rogerhu12/math-research-public/actions/runs/48970675033), parts 0 and 1. Records give interval, degree and the two triples of maxima, followed by SHA-256 of coupled-report.json in part order. The pinned degree-eight inputs are those of R2586, including both replaced intervals.
+[Run 48970675033 source](https://github.com/Rogerhu12/math-research-public/commit/45ac24742a57d6c868c3d7b6b5d6a069e652dd7d), parts 0 and 1. Records give interval, degree and the two triples of maxima, followed by SHA-256 of coupled-report.json in part order. The pinned degree-eight inputs are those of R2586, including both replaced intervals.
 
 ```
 8 8 [[2.0583646503556618e-05, 8.083001251790143e-05, 0.0005528535604997819], [8.264188210541643e-07, 3.7618305448890542e-06, 1.0777710898821233e-06]]

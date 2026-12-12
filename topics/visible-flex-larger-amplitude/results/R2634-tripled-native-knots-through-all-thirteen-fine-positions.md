@@ -50,7 +50,7 @@ In the table, each clock is followed by two rows in offset order. Columns are st
 3.3505937227147954e-11 3.644987441481684e-12 4.911326896670588e-12 9.349102003613192e-13 2.964788128297676
 ```
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/efb352828529bdd7b284df2c529ab2d27a0fe1b9/.github/workflows/larger-6b811939-streamed-native-hermite-and-exact-quadratic-restoration.yml) · [Public run 48954924037](https://github.com/Rogerhu12/math-research-public/actions/runs/48954924037). In shard order the following are part, inner position SHA-256, artifact ID and ZIP SHA-256.
+[Run 48954924037 source](https://github.com/Rogerhu12/math-research-public/commit/efb352828529bdd7b284df2c529ab2d27a0fe1b9). In shard order the following are part, inner position SHA-256, artifact ID and ZIP SHA-256.
 
 ```
 0 cc15948837c0700faa392186a7684850cc42bb85c2f8fac9717968ddaccf2b13 16610290937 6ed8f5ddca6fd6554f1ac1003c38d11913c4213e86e529ba655b31dd8ae91073

@@ -37,7 +37,7 @@ Apply the same weighted inverse to the quadratic defect of this position increme
 0.020833333333333332 0.669 3.1529469065688846e-11 1.6962942890078526e-11 2.5948057061921385e-11 1.589569923904902e-11
 ```
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/6f817faeda49143bc602df14e2a539143de31522/.github/workflows/larger-6b811939-spectral-hessian-for-the-actual-two-by-two-gram-error.yml) · [Public run 48958041587](https://github.com/Rogerhu12/math-research-public/actions/runs/48958041587). The eight rows below list part, NPZ SHA-256, artifact and ZIP SHA-256. Each contains the complete physical coefficient vectors and both independent audits.
+[Run 48958041587 source](https://github.com/Rogerhu12/math-research-public/commit/6f817faeda49143bc602df14e2a539143de31522). The eight rows below list part, NPZ SHA-256, artifact and ZIP SHA-256. Each contains the complete physical coefficient vectors and both independent audits.
 
 ```
 0 c2d151118de5949c6023e831f892cdd5d48d2e12c0f5fa012925e0782c9d7fab 16610906186 3b8b1bceaf497123b0cd150ce96e9164f65e015662be29ffbf2e28086006a8d7

@@ -28,7 +28,7 @@ Time|R2530 on new grid|New peak|New RMS
 
 All errors are in ppb. Keep the initial surface and all previous positions as in R2554 and use its eight-step solver with $(602,428,85)$ including multiplicities. The independent grid uses seven offset probes per **distinct** span at shift $.612$ and 349 interior angles plus both axes. All thirteen sampled peaks fall. The largest comes at $.972$ and moves to the shoulder, $x=.719539805$, where its value exceeds the new disk maximum $.019171$ ppb. The error at $.31640625$ drops to $.012364$ ppb. These are new sampled positions. The separate work on every native knot must address the remaining late RMS and newly visible near-waist maxima.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/ddcd0abc7baf10094c2d09ba865fdc4f509649eb/.github/workflows/larger-6b811939-native-third-derivative-jumps-and-real-c2-compensation.yml) · [Public run 48950597726](https://github.com/Rogerhu12/math-research-public/actions/runs/48950597726). The seven partitions have the time lists of R2554. Part, position NPZ SHA-256, artifact ID and ZIP SHA-256 follow.
+[Run 48950597726 source](https://github.com/Rogerhu12/math-research-public/commit/ddcd0abc7baf10094c2d09ba865fdc4f509649eb). The seven partitions have the time lists of R2554. Part, position NPZ SHA-256, artifact ID and ZIP SHA-256 follow.
 
 ~~~
 0 6fab76f8c3c036f54163b3be699481aa2bbdc3c622e3af49ca01e5aefdf186e7 16607871687 90a004794a7461ff65ce1583dc806870e528159a2e1dfbd90650d96fa18dc7ec

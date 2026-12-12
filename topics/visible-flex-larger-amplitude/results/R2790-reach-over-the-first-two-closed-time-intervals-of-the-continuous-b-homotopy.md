@@ -13,7 +13,7 @@ Interval|Chart|Radial cells|Time degree|Singular lower bound|Remaining margin
 
 The first uses direct translation. The second uses the global conversion with retained mass below 6.701 and discarded mass below $4\cdot10^{-51}$. Both unresolved counts are zero. Thus $|\kappa_i|<3.02378$ throughout both intervals by R2778. The reach inequality follows from the R2694 support argument applied in R2742. In particular this also covers the entire motion between the true initial and the early R2566 knot, regardless of the spatial refinements separately tested at that knot.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/79e8d1e98c4b25e4a5146e904121a9788d68a46d/.github/workflows/larger-6b811939-continuous-time-signed-curvature-on-first-and-last-b-intervals-in-coefficient-order.yml) · [Public run 48971103381](https://github.com/Rogerhu12/math-research-public/actions/runs/48971103381) part 0 and [Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/333e4abb92b91d354f362ae0aaff529ba52a1db6/.github/workflows/larger-6b811939-control-curvature-on-the-inner-early-and-late-intervals-in-a-global-chebyshev-basis.yml) · [Public run 48973774173](https://github.com/Rogerhu12/math-research-public/actions/runs/48973774173) part 1. SHA-256 of coupled-report.json in table order follows.
+[Run 48971103381 source](https://github.com/Rogerhu12/math-research-public/commit/79e8d1e98c4b25e4a5146e904121a9788d68a46d) part 0 and [Run 48973774173 source](https://github.com/Rogerhu12/math-research-public/commit/333e4abb92b91d354f362ae0aaff529ba52a1db6) part 1. SHA-256 of coupled-report.json in table order follows.
 
 ```
 db8f2315fac527d1056b29d11bf6d0fb581c2889c9bd6a4656892284487448cd

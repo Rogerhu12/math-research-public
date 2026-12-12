@@ -8,7 +8,7 @@ $$
 $$
 No interpolation of measured peak values is used.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/94bfe3b77a8f84f0ebdfed57407951936ded1e53/.github/workflows/larger-6b811939-exact-cosine-rows-in-the-full-continuous-slab-test.yml) · [Public run 48963154782](https://github.com/Rogerhu12/math-research-public/actions/runs/48963154782). Parts 2 and 3, with the row convention of R2654 including the SHA-256 values of the detailed certificates.
+[Run 48963154782 source](https://github.com/Rogerhu12/math-research-public/commit/94bfe3b77a8f84f0ebdfed57407951936ded1e53). Parts 2 and 3, with the row convention of R2654 including the SHA-256 values of the detailed certificates.
 
 ```
 2 13 965 0 [964.0, 351.0, 3.1974814722941507, 3.2, 1.7892066321357292, 0.0006929722873910498, 4.666424739549786, 2.5091270219076134e-08, 0.013409320006384506, 0.0005750393483247319, 1151982.0, 0.0422399880201112, 6.220342615347947e-08] 9d634d4b2b1291899598d2f3075924238173dced6b75778c6a6bde4a0a49c21d

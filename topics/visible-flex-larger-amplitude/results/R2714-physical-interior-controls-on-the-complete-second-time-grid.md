@@ -19,7 +19,7 @@ Interval|Endpoints|Peak at degree eight|Peak time|Largest RMS
 21|$5/8,\ 2/3$|321.78512|.64243542|38.31556
 37|$.972,\ 1$|.496604|.98791660|.052455
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/666c18bea0a761b7a1441ef3ac1bafb618c03fb5/.github/workflows/larger-6b811939-interior-corrections-on-38-original-physical-intervals.yml) · [Public run 48956613643](https://github.com/Rogerhu12/math-research-public/actions/runs/48956613643). Each row lists part, SHA-256 of coupled-state.npz, artifact ID and SHA-256 of the entire ZIP including coupled-report.json. Part $i$ covers indices congruent to $i$ modulo 13. The file contains all the endpoint clock labels, interior Cartesian controls and shifted measurement records.
+[Run 48956613643 source](https://github.com/Rogerhu12/math-research-public/commit/666c18bea0a761b7a1441ef3ac1bafb618c03fb5). Each row lists part, SHA-256 of coupled-state.npz, artifact ID and SHA-256 of the entire ZIP including coupled-report.json. Part $i$ covers indices congruent to $i$ modulo 13. The file contains all the endpoint clock labels, interior Cartesian controls and shifted measurement records.
 
 ```
 0 5d972c796543bc3151e0cf93d34fd3cd3763a423837ac6dfb90a3990131baab4 16609254180 62cef1fc4f63de18595450d72fc40fd31bdb27ee8523ad8c616753b478998cd1

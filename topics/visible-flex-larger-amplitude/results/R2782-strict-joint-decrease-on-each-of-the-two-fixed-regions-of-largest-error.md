@@ -18,7 +18,7 @@ $$
 $$
 Apply $1.155(B_\pm+.013)+.013+4.51$ as in R2758 with the sharper time factor from R2750. This gives the two upper endpoints. The third refinement on the entire regions still needs further checks.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/d5520a56b3c5b36581e662e35d528d84967fc465/.github/workflows/larger-6b811939-signed-real-peaks-in-the-second-and-third-space-time-grids.yml) · [Public run 48971552528](https://github.com/Rogerhu12/math-research-public/actions/runs/48971552528) part 1 for the point with SHA-256 of coupled-report.json. [Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/463fc54130811d06cc32a536216ef9e5e3c1baa9/.github/workflows/larger-6b811939-full-continuous-bounds-on-both-peaks-of-the-second-b-grid.yml) · [Public run 48971725950](https://github.com/Rogerhu12/math-research-public/actions/runs/48971725950) parts 2 and 3 in R2654 column order with SHA-256 of coupled-report.json last. Parts 0 and 1 with their hashes are in R2750. These use the R2714 inputs.
+[Run 48971552528 source](https://github.com/Rogerhu12/math-research-public/commit/d5520a56b3c5b36581e662e35d528d84967fc465) part 1 for the point with SHA-256 of coupled-report.json. [Run 48971725950 source](https://github.com/Rogerhu12/math-research-public/commit/463fc54130811d06cc32a536216ef9e5e3c1baa9) parts 2 and 3 in R2654 column order with SHA-256 of coupled-report.json last. Parts 0 and 1 with their hashes are in R2750. These use the R2714 inputs.
 
 ```
 [12, 8, 0.35076874999999996, 0, 0.0, 0.653765431212036, 37.92890644603044]

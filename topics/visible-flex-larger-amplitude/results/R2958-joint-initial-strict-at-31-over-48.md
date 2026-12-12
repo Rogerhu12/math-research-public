@@ -30,7 +30,7 @@ $$
 $$
 gives embedding and the same focal reduction by R2694. This is a path continuous in spatial $C^2$ with $D_X<3.306939$ by R2506 and row zero. Each displacement loses below $.000846$ from R2151, leaving material displacement $>.6628>.2D_X$ and image change $>.06450$. Curvature and full-time metric control for this path are separate.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/5e668363da88eb34e07282ef50795182c0c8ee16/.github/workflows/larger-6b811939-both-fine-stressed-spheres-on-the-entire-material.yml) · [Public run 48997982571](https://github.com/Rogerhu12/math-research-public/actions/runs/48997982571) parts 0–1 and [Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/aece0c63794f53fa7e257aa9daf5a059211b31e4/.github/workflows/larger-6b811939-joint-initial-derivative-and-moving-jet-changes.yml) · [Public run 48998573623](https://github.com/Rogerhu12/math-research-public/actions/runs/48998573623) parts 0–1, with the pinned inputs. Report SHA-256 in that order
+[Run 48997982571 source](https://github.com/Rogerhu12/math-research-public/commit/5e668363da88eb34e07282ef50795182c0c8ee16) parts 0–1 and [Run 48998573623 source](https://github.com/Rogerhu12/math-research-public/commit/aece0c63794f53fa7e257aa9daf5a059211b31e4) parts 0–1, with the pinned inputs. Report SHA-256 in that order
 
 ```
 7f3be9185151571f9fc595e64ea2d88088176a2d861e7520c7648f0ce6a17b4f

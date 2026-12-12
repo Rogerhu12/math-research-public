@@ -15,7 +15,7 @@ $$
 $$
 This compares the true suprema. The estimate does not cover the other intervals.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/d5520a56b3c5b36581e662e35d528d84967fc465/.github/workflows/larger-6b811939-signed-real-peaks-in-the-second-and-third-space-time-grids.yml) · [Public run 48971552528](https://github.com/Rogerhu12/math-research-public/actions/runs/48971552528) part 0 for the point, with the R2726 row convention and SHA-256 of coupled-report.json. [Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/463fc54130811d06cc32a536216ef9e5e3c1baa9/.github/workflows/larger-6b811939-full-continuous-bounds-on-both-peaks-of-the-second-b-grid.yml) · [Public run 48971725950](https://github.com/Rogerhu12/math-research-public/actions/runs/48971725950) parts 0 and 1 for the whole sphere with the R2654 convention and final SHA-256 of coupled-report.json. The two programs check the input archives against the embedded hashes.
+[Run 48971552528 source](https://github.com/Rogerhu12/math-research-public/commit/d5520a56b3c5b36581e662e35d528d84967fc465) part 0 for the point, with the R2726 row convention and SHA-256 of coupled-report.json. [Run 48971725950 source](https://github.com/Rogerhu12/math-research-public/commit/463fc54130811d06cc32a536216ef9e5e3c1baa9) parts 0 and 1 for the whole sphere with the R2654 convention and final SHA-256 of coupled-report.json. The two programs check the input archives against the embedded hashes.
 
 ```
 [21, 8, 0.6424354166666666, 0, 0.0, 0.9513899983942268, 321.78511250770487]

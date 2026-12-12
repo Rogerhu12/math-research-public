@@ -17,7 +17,7 @@ $$
  1.415(8.24+.013)+.013+7.71<20 .
 $$
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/0a0de686923e2b36d2b8332db870c22d68e5ff68/.github/workflows/larger-6b811939-rational-slabs-on-the-entire-sphere-with-exact-cosine-phase-controls.yml) · [Public run 48967313230](https://github.com/Rogerhu12/math-research-public/actions/runs/48967313230), parts 2 and 3 with the row convention of R2706. Last column is SHA-256 of coupled-report.json.
+[Run 48967313230 source](https://github.com/Rogerhu12/math-research-public/commit/0a0de686923e2b36d2b8332db870c22d68e5ff68), parts 2 and 3 with the row convention of R2706. Last column is SHA-256 of coupled-report.json.
 
 ```
 2 13 965 0 [964.0, 351.0, 3.1974814722941507, 3.2, 1.7892066321357292, 0.0006929722873910498, 4.666424739549786, 3.1429186467588468e-09, 0.013409320006384506, 0.0005750393483247319, 2248278.0, 0.0422399880201112, 1.3060135441921506e-08] 61f99452f6fa33a4ac42e2c5bdf67ced1ba7ec032cecf6d2808ffd743332894e
@@ -26,7 +26,7 @@ $$
 
 **Lower bounds.** Use the exact R2586 or R2642 control array of the indicated degree, taking the physical endpoint displacement secant and evaluating the cosine cardinal expansion of the *interior displacements* with $1-2(t-a)/(b-a)$ at the given binary64 time $t$. No rounding of the original normalized time is used in this evaluation. Apply the R2678 generalized eigenvalue formula directly to the real tangent expansions of the initial and moving positions. The listed radius label $x$ is increased by $2^{-40}$ before evaluation. Both points are on the shoulder. The first is within $2^{-40}$ of the waist, where there is no ambiguity about the segment. All stored numbers here are binary64 and the final absolute errors at 640 bits are less than $10^{-10}$ ppb.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/9695eec8cfcf89224d28d7059e54a7f45ee06f1a/.github/workflows/larger-6b811939-separating-the-real-interior-peaks-by-material-directions.yml) · [Public run 48968979344](https://github.com/Rogerhu12/math-research-public/actions/runs/48968979344), parts 1 and 2 using the R2586 and R2642 inputs and the indicated signed calculation. Rows give interval, degree, time, chart, $x$, angle and ppb. The last lines are SHA-256 of coupled-report.json in part order.
+[Run 48968979344 source](https://github.com/Rogerhu12/math-research-public/commit/9695eec8cfcf89224d28d7059e54a7f45ee06f1a), parts 1 and 2 using the R2586 and R2642 inputs and the indicated signed calculation. Rows give interval, degree, time, chart, $x$, angle and ppb. The last lines are SHA-256 of coupled-report.json in part order.
 
 ```
 [13, 8, 0.6394674583333333, 0, 0.0, 0.9497633572502434, 566.4483249436316]

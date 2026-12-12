@@ -19,7 +19,7 @@ $$
  \frac{1.266(1.62)(.617+.5)}{.91}\right\}+.013\right)+.013+4.51<14.1 .
 $$
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/1690d1bc216a5f3700dbe8a452d4635949baa22d/.github/workflows/larger-6b811939-nested-positive-time-adjustments-deeparches.yml) · [Public run 48968270000](https://github.com/Rogerhu12/math-research-public/actions/runs/48968270000) part 5 and [Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/76c05e9466db962263b0f6ba941c60819eae6a37/.github/workflows/larger-6b811939-all-direction-test-on-the-late-rational-arc-with-the-measured-cardinal-norm.yml) · [Public run 48984137554](https://github.com/Rogerhu12/math-research-public/actions/runs/48984137554) both parts. Input archive ID and SHA-256, internal coupled-state.npz, common coupled-phase.json and both coupled-report.json digests follow.
+[Run 48968270000 source](https://github.com/Rogerhu12/math-research-public/commit/1690d1bc216a5f3700dbe8a452d4635949baa22d) part 5 and [Run 48984137554 source](https://github.com/Rogerhu12/math-research-public/commit/76c05e9466db962263b0f6ba941c60819eae6a37) both parts. Input archive ID and SHA-256, internal coupled-state.npz, common coupled-phase.json and both coupled-report.json digests follow.
 
 ```
 16618105974 803d0a7d47c2d63eff8eb919713b3252384315e5e1c172cfc02a4e6c3628b60c

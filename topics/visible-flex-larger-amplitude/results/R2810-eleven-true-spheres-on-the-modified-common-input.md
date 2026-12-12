@@ -4,7 +4,7 @@ On the **same motion** of R2798 the true relative spectral error is below $.01$ 
 
 Use R2786 at both labels with $d=100$. Check both signs on the common radial cells by the R2698 signed integer products and remainder estimates. The least remaining margins are above $.000176$ and $.00002537$, respectively. The R2798 knots use these exact recomputed increments. Neither the intervening times nor all local curvatures are certified by these tests.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/f87e2a19109a2efe80c1b9954dc7dc82324e36e5/.github/workflows/larger-6b811939-whole-material-sphere-on-the-common-initial-perturbation-othertwo.yml) · [Public run 48970261729](https://github.com/Rogerhu12/math-research-public/actions/runs/48970261729) parts 6–7 and [Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/7b161953fec5fb58dd4b5b93e2ee16e3aeb0fb8f/.github/workflows/larger-6b811939-whole-material-sphere-on-the-common-initial-perturbation-otherthree.yml) · [Public run 48973788400](https://github.com/Rogerhu12/math-research-public/actions/runs/48973788400) parts 2–3. The programs check all pinned inputs. In R2754 order each row ends with the SHA-256 of coupled-report.json.
+[Run 48970261729 source](https://github.com/Rogerhu12/math-research-public/commit/f87e2a19109a2efe80c1b9954dc7dc82324e36e5) parts 6–7 and [Run 48973788400 source](https://github.com/Rogerhu12/math-research-public/commit/7b161953fec5fb58dd4b5b93e2ee16e3aeb0fb8f) parts 2–3. The programs check all pinned inputs. In R2754 order each row ends with the SHA-256 of coupled-report.json.
 
 ```
 6 0 1278 0.0001761040612081348 0 [] 85386bbca6e4debd466beed2fd46bac5a5b39317b824c5951b169bb45cf738d2

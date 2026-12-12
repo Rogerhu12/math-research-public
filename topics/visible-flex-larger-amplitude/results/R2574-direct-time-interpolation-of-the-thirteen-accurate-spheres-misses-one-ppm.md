@@ -14,7 +14,7 @@ The last two constructions remove all interior clocks of the first three correct
 
 **Sampling.** Use the union of $j/192$, 97 Lobatto times, the fourteen common nodes, their midpoints and all internal predictor nodes. This yields 354 distinct binary64 times. On each radial chart include the native knots, high-grid knots and two points with offsets $(j+.368)/2$ on each high-grid span. Include both mirrors and 185 angular points with offset .249 on the quadrant. This gives $(1653+1075)\cdot187$ sites per time. The metric and principal curvatures are evaluated from actual position jets. These are floating point measurements.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/c925e2928e25b3916f1c78bcec3c0033a31cd9b3/.github/workflows/larger-6b811939-actual-fine-sphere-at-interpolated-native-positions.yml) · [Public run 48951173741](https://github.com/Rogerhu12/math-research-public/actions/runs/48951173741). Parts 0 through 7 use cyclic time assignment. Columns give part, sample count, report SHA-256, state SHA-256, artifact ID and ZIP SHA-256.
+[Run 48951173741 source](https://github.com/Rogerhu12/math-research-public/commit/c925e2928e25b3916f1c78bcec3c0033a31cd9b3). Parts 0 through 7 use cyclic time assignment. Columns give part, sample count, report SHA-256, state SHA-256, artifact ID and ZIP SHA-256.
 
 ~~~
 0 45 8e3fae0236dc3950e0b4a07602c2d645d5517cfd18c54184c0ecc238970f537f 0d6537d3a01bde0b2170a407925093fcf094fdb805c5308d6d165eea6d999512 16607696223 abbfed0b2417099ad0f6343c3a4c6ce45bf23e8b74f3e98b643c0e501e6dc1da

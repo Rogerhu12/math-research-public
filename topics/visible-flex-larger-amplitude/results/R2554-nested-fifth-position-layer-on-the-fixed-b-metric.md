@@ -24,7 +24,7 @@ The first two errors are the relative spectral norm and the last column is the F
 
 Start at zero new displacement at each time. Use eight full band solves with the same waist row and the R2366 second quadratic correction. The respective powers are $2,2,2,2.45,3.1,3.95,5.4,7.2$. Train with five radial probes at .5 and 272 interior angles. Reconstruct both physical positions independently on seven probes at .683 and 365 interior angles, with chart ends and axes included. The same new audit grid is used in the two peak columns, which therefore differ slightly from the earlier R2530 measurements.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/2202e77a9018f19115bf973c731c76ac6b90059a/.github/workflows/larger-6b811939-exact-nested-shoulder-and-disk-enrichment.yml) · [Public run 48948465052](https://github.com/Rogerhu12/math-research-public/actions/runs/48948465052). Radial branch only. Parts 0 to 6 use the explicit time pairs in run(), with a singleton in part 2. Position NPZ SHA-256, artifact ID and ZIP SHA-256 in order.
+[Run 48948465052 source](https://github.com/Rogerhu12/math-research-public/commit/2202e77a9018f19115bf973c731c76ac6b90059a). Radial branch only. Parts 0 to 6 use the explicit time pairs in run(), with a singleton in part 2. Position NPZ SHA-256, artifact ID and ZIP SHA-256 in order.
 
 ~~~
 0 f5352e13ed44627d043d3673edbad039bbd64c22f5cf78e16762f9b02752bc0f 16606940910 46c3d74824298ea5624500c80bfb25f3dc180850d515301ffce7811919946d52

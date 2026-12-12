@@ -26,7 +26,7 @@ The last column is rounded down. Apply the R2726 point calculation with R2646 ro
 $$10^9\frac{|\operatorname{cof}(G):H|+\sqrt{(\operatorname{cof}(G):H)^2-4\det G\det H}}{2\det G}.$$
 The signed enclosure is within $10^{-10}$ ppb of each unrounded result.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/139b61820db3c9cc7c2f5fbd46459da7bfaf90bf/.github/workflows/larger-6b811939-match-the-thirteen-new-spheres-to-the-continuous-time-motion-by-actual-spatial-jets.yml) · [Public run 48977239463](https://github.com/Rogerhu12/math-research-public/actions/runs/48977239463) part 11 and [Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/d3a55c603032fef538a6662624104fb3da430f7b/.github/workflows/larger-6b811939-refined-new-input-prices.yml) · [Public run 48989378499](https://github.com/Rogerhu12/math-research-public/actions/runs/48989378499) parts 0–2. The inputs are pinned in each driver. Report SHA-256 in that order
+[Run 48977239463 source](https://github.com/Rogerhu12/math-research-public/commit/139b61820db3c9cc7c2f5fbd46459da7bfaf90bf) part 11 and [Run 48989378499 source](https://github.com/Rogerhu12/math-research-public/commit/d3a55c603032fef538a6662624104fb3da430f7b) parts 0–2. The inputs are pinned in each driver. Report SHA-256 in that order
 
 ```
 5053258f07d39823aeb0336f3ec88a2495240288226cbd8e6d3047e393a00ccd

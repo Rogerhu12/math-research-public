@@ -22,7 +22,7 @@ $$
 $$
 All these values times $10^9$ lie within $10^{-12}$ of the reported numbers by 640-bit balls. The probes at $29/48$ do not establish a failure.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/5d199857eb630834094ba4e25f55f7610561aadd/.github/workflows/larger-6b811939-compare-the-common-reference-changes-at-the-identical-real-material-points.yml) · [Public run 48974872566](https://github.com/Rogerhu12/math-research-public/actions/runs/48974872566) parts 0–2, archives of R2770 with checked hashes. SHA-256 of coupled-report.json by part follows.
+[Run 48974872566 source](https://github.com/Rogerhu12/math-research-public/commit/5d199857eb630834094ba4e25f55f7610561aadd) parts 0–2, archives of R2770 with checked hashes. SHA-256 of coupled-report.json by part follows.
 
 ```
 b532d0cdc2cad3158d92c2981bdb49313fc8fcee592a5b03d777874061ebd672

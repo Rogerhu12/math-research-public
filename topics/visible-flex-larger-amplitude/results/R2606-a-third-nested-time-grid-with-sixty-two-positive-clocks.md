@@ -64,7 +64,7 @@ The rows give the part number, clock, relative spectral peak, relative Frobenius
 21 0.7708333333333334 2.8006996022666668e-11 5.097323608138765e-12 2.8965902680944557
 ```
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/7bf54121071521d9c1db62ebea32c8d585a66bdd/.github/workflows/larger-6b811939-whole-sphere-position-three-fixed-time-meshes.yml) · [Public run 48949350509](https://github.com/Rogerhu12/math-research-public/actions/runs/48949350509). Part, position SHA-256, artifact ID and ZIP SHA-256 follow.
+[Run 48949350509 source](https://github.com/Rogerhu12/math-research-public/commit/7bf54121071521d9c1db62ebea32c8d585a66bdd). Part, position SHA-256, artifact ID and ZIP SHA-256 follow.
 
 ```
 9 7f5792b0685f3401250cb9971957a49fbb5460bb156b18bde01cba0a337ba310 16607883122 79dc7074fecb554ab7454bdf752ca8f940e4c36d8bffb9c213a4d5eb32f1563e

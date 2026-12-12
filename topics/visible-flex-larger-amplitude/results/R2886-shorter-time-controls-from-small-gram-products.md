@@ -23,7 +23,7 @@ $$
 $$
 Use R2558 on the polynomial and pay the approximation again.
 
-**Reproduction.** [Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/533a8aa54e6776a032ae8814bd0dba3b29fd5faf/.github/workflows/larger-6b811939-norm-small-products.yml) · [Public run 48987361958](https://github.com/Rogerhu12/math-research-public/actions/runs/48987361958). Use the exact binary64 endpoints of the three grids, even and odd interval indices in parts 0 and 1 respectively. SHORT_TEST lists the index, ends, reference count parameter, then $(N,d,10^{15}B_d)$ in the above column order for each degree. Use the ball comparisons in choose, not the printed decimal of the last component. The maximum spectral prices for the three blocks are below 189, 196 and 1. The two coupled-report.json SHA-256 values are
+**Reproduction.** [Run 48987361958 source](https://github.com/Rogerhu12/math-research-public/commit/533a8aa54e6776a032ae8814bd0dba3b29fd5faf). Use the exact binary64 endpoints of the three grids, even and odd interval indices in parts 0 and 1 respectively. SHORT_TEST lists the index, ends, reference count parameter, then $(N,d,10^{15}B_d)$ in the above column order for each degree. Use the ball comparisons in choose, not the printed decimal of the last component. The maximum spectral prices for the three blocks are below 189, 196 and 1. The two coupled-report.json SHA-256 values are
 
 ```
 6aeb38439302d5e7ded912d0e6e01bbc3fc2f0978bfe47280a0a64d8fc4366e7

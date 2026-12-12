@@ -18,7 +18,7 @@ $$
  1.155(.77937+.01371)+.01371<.931 .
 $$
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/9695eec8cfcf89224d28d7059e54a7f45ee06f1a/.github/workflows/larger-6b811939-separating-the-real-interior-peaks-by-material-directions.yml) · [Public run 48968979344](https://github.com/Rogerhu12/math-research-public/actions/runs/48968979344) part 1, R2726 inputs and SHA-256 of coupled-report.json 92868f9fbc0a7743ca248a501edc5d4056d5d69d28bb5e44e4caea08378df87d. [Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/47c2b732dc7cefb16339d546f24c0694153ffa42/.github/workflows/larger-6b811939-bound-the-same-entire-physical-sphere-before-the-two-clock-replacements.yml) · [Public run 48971007821](https://github.com/Rogerhu12/math-research-public/actions/runs/48971007821) parts 0 and 1 for the full enclosure with the R2654 row convention. Each last field is the SHA-256 of coupled-report.json.
+[Run 48968979344 source](https://github.com/Rogerhu12/math-research-public/commit/9695eec8cfcf89224d28d7059e54a7f45ee06f1a) part 1, R2726 inputs and SHA-256 of coupled-report.json 92868f9fbc0a7743ca248a501edc5d4056d5d69d28bb5e44e4caea08378df87d. [Run 48971007821 source](https://github.com/Rogerhu12/math-research-public/commit/47c2b732dc7cefb16339d546f24c0694153ffa42) parts 0 and 1 for the full enclosure with the R2654 row convention. Each last field is the SHA-256 of coupled-report.json.
 
 ```
 0 13 965 0 [964.0, 351.0, 3.1974814722941507, 3.2, 1.7892066321357292, 0.0006929722873910498, 4.666405616543667, 5.75273352084365e-07, 0.013415328953865435, 0.0005750387471999452, 2239063.0, 0.025489505012344326, 7.793617439075346e-07] 1318da3cdc13aa266bbcb13f67ec8bb1bd84e3c77e4be7b94f18c162ca8ad3ec

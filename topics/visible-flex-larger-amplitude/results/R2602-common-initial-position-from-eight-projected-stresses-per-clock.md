@@ -25,7 +25,7 @@ For the 38-clock run with $\ell=.025,\ \mu=10^{-7}$ the sampled norms of the ini
 
 **Reproduction.** In each group columns give partition, state NPZ SHA-256, artifact ID and ZIP SHA-256. The three smoothing lengths appear in increasing order. Each state contains the full physical displacements, including all reporting digits.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/aaa35ffa69030b7267e3e535b99a6767a4203673/.github/workflows/larger-6b811939-projected-physical-stresses-across-thirty-eight-fixed-metric-clocks.yml) · [Public run 48954758389](https://github.com/Rogerhu12/math-research-public/actions/runs/48954758389) for the eight tests per clock.
+[Run 48954758389 source](https://github.com/Rogerhu12/math-research-public/commit/aaa35ffa69030b7267e3e535b99a6767a4203673) for the eight tests per clock.
 
 ~~~
 0 6f0d2ecfe3143f26d1b7184d3315116ae750cdd02d4336841f763431f61f6ee2 16608769436 0e26bd9d149041feccacf4ada07f838794b1137552bca1982e0f48cc2376868d
@@ -39,7 +39,7 @@ For the 38-clock run with $\ell=.025,\ \mu=10^{-7}$ the sampled norms of the ini
 8 0fb20b38ee41936c8a2d88aebf25b84265baecfbb6660b4dcb04267969c99d64 16610235075 a2fa271b064a9476322f92be02238ca19b27fce81db485b38094c8176473d93b
 ~~~
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/574c160c070bab673604172f74b8f9194028d907/.github/workflows/larger-6b811939-initial-metric-on-the-thirteen-high-resolution-material-spheres.yml) · [Public run 48957378424](https://github.com/Rogerhu12/math-research-public/actions/runs/48957378424) for the thirteen-clock fit.
+[Run 48957378424 source](https://github.com/Rogerhu12/math-research-public/commit/574c160c070bab673604172f74b8f9194028d907) for the thirteen-clock fit.
 
 ~~~
 0 f19175452b6b8087a9142e28738c777c4b7520ebad3ccb50e8a4c3740fbcdd9e 16610550196 b1a55f3245848045396ea12b589e471657c5f719fb35dd0b5ea0c96e73b6739a
@@ -47,7 +47,7 @@ For the 38-clock run with $\ell=.025,\ \mu=10^{-7}$ the sampled norms of the ini
 2 c770af1256620cd0f6672b06e67949cc488e95606b863a6395ab188e44904728 16609842935 1b5166daa1a4f5906627d094b94dda66559da0a25b8c93cfc515836a08250e1a
 ~~~
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/bacf1a8e5329f17cc90d6678c6ce47118d1d3b45/.github/workflows/larger-6b811939-coupled-physical-stresses-on-the-entire-second-mesh.yml) · [Public run 48957677926](https://github.com/Rogerhu12/math-research-public/actions/runs/48957677926) for the entire second time mesh.
+[Run 48957677926 source](https://github.com/Rogerhu12/math-research-public/commit/bacf1a8e5329f17cc90d6678c6ce47118d1d3b45) for the entire second time mesh.
 
 ~~~
 0 82dd860aa8fcc127755858c08bab417a84a3400664e5a6bf330254418433a5c8 16609558916 3aa9c42e82b94de222f39c535fb1c5448a96ec99aed26d8a0c3f45181565784b

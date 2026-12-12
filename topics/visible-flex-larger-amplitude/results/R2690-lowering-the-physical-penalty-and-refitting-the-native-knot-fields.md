@@ -25,7 +25,7 @@ Time|Peak 0|Peak 1|Peak 0|Peak 1|RMS 0|RMS 1
 0.3541666666666667|3.253762197798696e-11|4.8805853669866746e-11|3.31126318328546e-11|4.932753609989889e-11|1.3267364727682054e-11|9.973758215035226e-12
 0.6041666666666666|1.7409314564641793e-10|4.752448143992235e-11|1.7409314564641793e-10|4.782036402945059e-11|4.833771567231818e-12|3.730122942639738e-12
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/512f2dc19475c84880a0f15927e6a3e464bbdcf6/.github/workflows/larger-6b811939-resolve-hard-clocks-on-the-continuous-damping-path.yml) · [Public run 48960582870](https://github.com/Rogerhu12/math-research-public/actions/runs/48960582870), parts 0–6. Part 7 failed the time lookup because its archive did not contain $29/48$. The last row uses [Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/4c001fa4fc92b0c87854cd729b7957234d3ed924/.github/workflows/larger-6b811939-stationary-physical-step-at-the-correct-twenty-nine-over-forty-eight-input.yml) · [Public run 48966037975](https://github.com/Rogerhu12/math-research-public/actions/runs/48966037975) with the correct source. The lines give part, SHA-256 of coupled-state.npz, artifact ID and zip SHA-256.
+[Run 48960582870 source](https://github.com/Rogerhu12/math-research-public/commit/512f2dc19475c84880a0f15927e6a3e464bbdcf6), parts 0–6. Part 7 failed the time lookup because its archive did not contain $29/48$. The last row uses [Run 48966037975 source](https://github.com/Rogerhu12/math-research-public/commit/4c001fa4fc92b0c87854cd729b7957234d3ed924) with the correct source. The lines give part, SHA-256 of coupled-state.npz, artifact ID and zip SHA-256.
 
 ```
 0 888c4fddefcf36f6df11973d61fb9cbe11e7a0ba6ee8c3472d02dbe7d6e4a63d 16611013379 090f7b768b093d72a9a18ab02e644e316782549291c83147f74987161fba4e1a
@@ -46,7 +46,7 @@ $31/48$|.232135|.115185|.050502|.061694
 $1/3$|.072221|.031594|.014695|.017289
 $.972$|.078839|.022952|.009267|.010877
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/f69e57c6c3d681fb0bb97a9016071f50b28cd1f2/.github/workflows/larger-6b811939-enriched-knots-after-physical-ridge-removal.yml) · [Public run 48963354169](https://github.com/Rogerhu12/math-research-public/actions/runs/48963354169), parts 0–2 in table order and hashes as above.
+[Run 48963354169 source](https://github.com/Rogerhu12/math-research-public/commit/f69e57c6c3d681fb0bb97a9016071f50b28cd1f2), parts 0–2 in table order and hashes as above.
 
 ```
 0 bcb5b5f920ce7f3bd0fbe858009c47d395a48f6608c309475ec8fbdc62e20093 16612433374 39717df966ca079909b3edea4f22f62b3673932a6c63af354da5716458ac5dc0

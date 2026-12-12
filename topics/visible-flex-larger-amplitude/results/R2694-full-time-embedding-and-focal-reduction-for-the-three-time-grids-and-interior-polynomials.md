@@ -39,7 +39,7 @@ $$
 $$
 Apply that weighted-flow argument to get embedding and the focal reduction. The initial diameter bound is R2506 unchanged. Each displacement comparison loses less than $.00076$ by comparing both maps in the same ambient isometry tests with R2151.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/b0263ab381d3f3e27eadcc74df6a6fde608be1e9/.github/workflows/larger-6b811939-support-and-normal-angle-of-the-three-physical-meshes-and-interior-corrections.yml) · [Public run 48964051079](https://github.com/Rogerhu12/math-research-public/actions/runs/48964051079). Parts 0–7 cover set 4 by interval index modulo eight. Parts 8–13 cover the four groups of stored positions by archive index modulo six. SHA-256 of coupled-report.json in part order follows.
+[Run 48964051079 source](https://github.com/Rogerhu12/math-research-public/commit/b0263ab381d3f3e27eadcc74df6a6fde608be1e9). Parts 0–7 cover set 4 by interval index modulo eight. Parts 8–13 cover the four groups of stored positions by archive index modulo six. SHA-256 of coupled-report.json in part order follows.
 
 ```
 466ea02abc1e81ad1c89e8ea8651d501b5974941fb8c9297b33fc97d5b7d32cc

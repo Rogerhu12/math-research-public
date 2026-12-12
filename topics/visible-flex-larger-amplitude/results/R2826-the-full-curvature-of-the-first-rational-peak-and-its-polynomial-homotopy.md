@@ -19,7 +19,7 @@ Chart|Cells|Lower $s$|Upper $a$|Upper $b$|Upper extra cost|Lower remaining margi
 Shoulder|965|.20840|.00002464|.000872|.001658|.00002857
 Disk|634|.81763|.000000296|.00000687|.00003476|.37132
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/d3fbb9365d353ed59d495f479c206b20767adc1c/.github/workflows/larger-6b811939-both-curvature-signs-on-the-true-rational-b-time-intervals-by-bernstein-comparison.yml) · [Public run 48977500255](https://github.com/Rogerhu12/math-research-public/actions/runs/48977500255) parts 0 and 1. The two coupled-report.json SHA-256 values in table order are
+[Run 48977500255 source](https://github.com/Rogerhu12/math-research-public/commit/d3fbb9365d353ed59d495f479c206b20767adc1c) parts 0 and 1. The two coupled-report.json SHA-256 values in table order are
 
 ```
 c3c90000a42a468473ae7ccb5a459f9bf214456b4db8285f535495a705b85290

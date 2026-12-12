@@ -16,7 +16,7 @@ This applies even with a nonzero weight, directly at the moving time.
 
 On the shoulder verify both changed endpoints by R2710. At $1,.972$ respectively, all 1234 cells pass with singular lower bounds $.22691,.22387$ and remaining signed margins $4.61\cdot10^{-9},6.25\cdot10^{-6}$. At time 1 the disk test independently gives $.81784,.00174$ on 815 cells. With $b=.20,h=302$ from piece 25, R2830's segment loss on the shoulder is below $5\cdot10^{-7}$. The additional jet cutoff error costs below $2\cdot10^{-8}$ by the same calculation with tangent and Hessian bounds 41 and 302. Raising $k$ by $.00010$ more than covers this at singular value .199. Off the supports use R2850.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/13ad09e1a6e695cc22d1f8110c056bc0b7c01982/.github/workflows/larger-6b811939-curvature-through-the-two-poles-on-the-actual-thirteen-refitted-spheres-with-one-changed-reference.yml) · [Public run 48976692832](https://github.com/Rogerhu12/math-research-public/actions/runs/48976692832) parts 2–4, with exact inputs as R2846. SHA-256 of coupled-report.json in part order follows.
+[Run 48976692832 source](https://github.com/Rogerhu12/math-research-public/commit/13ad09e1a6e695cc22d1f8110c056bc0b7c01982) parts 2–4, with exact inputs as R2846. SHA-256 of coupled-report.json in part order follows.
 
 ```
 f99ce021dd9df962f39355dbd48b8d303bf8c31c64524baa8a33dd9d6d82c934
