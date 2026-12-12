@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2520（One fixed rational point and positive single-place torsor certificates for the third moment at every prime）**。固定一真点的反不变 CM 倍，在仅一处可局部不可解的实际有理扭子上的 Tate 配对最大阶同时读全部研究素数。每个尾部在实际极限分布三阶矩发散等价于固定高斯曲线原目标，给出正向见证。[完整证明](results/R2520-one-fixed-rational-point-and-positive-single-place-torsor-certificates-for-the-third-moment-at-every-prime.md)。
+
 - **R2519（One regular auxiliary prime realizes every compatible split CM Bockstein matrix simultaneously）**。分裂研究素数、任多指定严格纤维，置 $D=\sum W_I\otimes U_I$ 为双边全局像张量之和。一枚可任意加深的正则单侧辅助素数可同时实现 $D$ 的任意线性泛函，所有严格边界列为零。用同选杯积原像及一个 Frobenius 乘多枚交换子给出实际元组的充要相容条件。[完整证明](results/R2519-one-regular-auxiliary-prime-realizes-every-compatible-split-cm-bockstein-matrix-simultaneously.md)。
 
 - **R2518（Quadratically many saturated Heegner translates from two absolute split primes and one growing cyclic norm）**。固定两辅助导子和 Witt 精度，可全研究窗用七、十一两水平素数。七类模分歧群阶 $2p^a$，十一类前 $c p^a$ 次幂的完整 $p^a$ 范数给单位矩阵，同一极大域得 $\gg p^{2a}$ 个饱和独立点，额外分歧个数仍绝对有界。[完整证明](results/R2518-quadratically-many-saturated-heegner-translates-from-two-absolute-split-primes-and-one-growing-cyclic-norm.md)。
