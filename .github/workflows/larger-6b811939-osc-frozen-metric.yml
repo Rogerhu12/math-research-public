@@ -1,4 +1,4 @@
-name: Generate the fixed full physical sphere with three equal marked mirror arcs and its five meshes
+name: Generate a complete real sphere with the full metric prescribed on its twelve mirror arcs
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        section: [0,1,2]
+        section: [0,1,2,3]
     runs-on: ubuntu-latest
     timeout-minutes: 280
     env:
@@ -41,13 +41,6 @@ jobs:
           run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: 16568602711
-          run-id: 48875212129
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/source-mesh
       - name: Rebuild the native global material evaluator and calibrate the three actual mirror arcs
         run: |
           set -euo pipefail
@@ -145,15 +138,126 @@ jobs:
                   max(r['levels'][-1]['inverse_infty'] for r in rows),ply,hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':main()
           MIRRORS
+          cat > mirror_net.py <<'NET'
+          """Extend the physical mirror arclength registrations and their prescribed normal stretches over the whole marked sphere."""
+          import os,json,hashlib
+          from pathlib import Path
+          import numpy as np
+          from scipy.interpolate import CubicHermiteSpline,CubicSpline
+          import mirror_lengths as C
+          import minimax as M
+          def dot(a,b):return np.sum(a*b,axis=-1)
+          def dratio(a,b):
+              x=np.linalg.norm(a,axis=-1);y=np.linalg.norm(b,axis=-1)
+              return dot(a-b,a+b)/((x+y)*y)
+          def radial_grid(sub):
+              from scipy.optimize import brentq
+              xcap=[brentq(lambda x:M.meridian_radius(x)[0]-r,M.S.X,M.END) for r in M.S.yk[1:-1]]
+              k=np.unique(np.r_[M.S.xk,xcap,M.END])
+              return np.r_[(k[:-1,None]+np.diff(k)[:,None]*np.arange(sub)[None]/sub).ravel(),M.END]
+          def relative_shift(x,a,b,ax,bx):
+              va=np.linalg.norm(a,axis=-1);vb=np.linalg.norm(b,axis=-1)
+              d=dot(a-b,a+b)/(va+vb);d1=dot(a,ax)/va-dot(b,bx)/vb
+              U=CubicHermiteSpline(x,d,d1,axis=0).antiderivative()
+              D=U(x)-U(x[0]);end=D[-1].copy()
+              # Equality of the true edge lengths is exact. Remove only the displayed quadrature closing error.
+              h=x/(x[-1]-x[0]);D-=h.reshape((-1,)+(1,)*(D.ndim-1))*end
+              vp=dot(b,bx)/vb
+              shift=D/vb;shift-=.5*vp/vb*shift**2
+              shift[0]=0.;shift[-1]=0.
+              return shift,float(np.max(abs(end)))
+          class Register:
+              def __init__(self,f0,ft,scale,sub,na):
+                  self.ft=ft;self.scale=scale
+                  x=radial_grid(sub);qa=np.array([0.,np.pi/2])
+                  a=M.row_grid(f0,x,qa);b=M.row_grid(ft,x,qa)*scale
+                  hs,err1=relative_shift(x,a[:,:,1],b[:,:,1],a[:,:,3],b[:,:,3])
+                  poles=dratio(a[-1,:,1],b[-1,:,1]);rr,rx,rxx=M.meridian_radius(x);rr[-1]=0.
+                  k=[];alpha=[]
+                  for i in range(2):
+                      pos=x+hs[:,i]
+                      # Avoid a false loss of digits when subtracting normalized tangents near a pole.
+                      f=M.row_grid(ft,pos,np.array([qa[i]]))[:,0]*scale
+                      kk=np.empty(len(x));kk[:-1]=dratio(a[:-1,i,2],f[:-1,2]);kk[-1]=(poles[1-i]-poles[i])/(1+poles[i])
+                      rel=np.empty(len(x));h=hs[:,i];rel[:-1]=(rx[:-1]*h[:-1]+.5*rxx[:-1]*h[:-1]**2)/rr[:-1];rel[-1]=poles[i]
+                      k.append(kk);alpha.append(rel)
+                  a0,a1=alpha[0],alpha[1]+k[1]+alpha[1]*k[1]
+                  b0,b1=alpha[0]+k[0]+alpha[0]*k[0],alpha[1]
+                  a0[-1]=a1[-1]=poles[0];b0[-1]=b1[-1]=poles[1]
+                  q=np.linspace(0,np.pi/2,na+1);a=M.row_grid(f0,np.array([0.]),q)[0];b=M.row_grid(ft,np.array([0.]),q)[0]*scale
+                  dh,err2=relative_shift(q,a[:,2],b[:,2],a[:,5],b[:,5]);hg=q+dh
+                  B=M.row_grid(ft,np.array([0.]),hg)[0]*scale;kw=dratio(a[:,1],B[:,1])
+                  c,s=np.cos(q),np.sin(q)
+                  aw=np.zeros_like(q);bw=aw.copy()
+                  aw[:-1]=-2*np.sin(dh[:-1]/2)**2-np.tan(q[:-1])*np.sin(dh[:-1]);aw[-1]=k[1][0]
+                  bw[1:]=-2*np.sin(dh[1:]/2)**2+np.sin(dh[1:])/np.tan(q[1:]);bw[0]=k[0][0]
+                  fx=rx[0]/rr[0]*kw;awx=fx*(1+aw);bwx=fx*(1+bw)
+                  sq=np.stack((c*c,s*s),axis=1)
+                  data=np.stack((a0,a1,b0,b1),axis=-1)
+                  d0=np.array([awx[0],awx[-1],bwx[0],bwx[-1]])
+                  self.edges=CubicSpline(x,data,bc_type=((1,d0),(1,np.zeros(4))))
+                  v=self.edges(0.);vp=self.edges(0.,1);vpp=self.edges(0.,2)
+                  initial=np.stack((sq@v[:2],sq@v[2:]),axis=-1);initialx=np.stack((sq@vp[:2],sq@vp[2:]),axis=-1)
+                  basepp=np.stack((sq@vpp[:2],sq@vpp[2:]),axis=-1)
+                  endpoint=np.stack((aw,bw),axis=-1);endpointx=np.stack((awx,bwx),axis=-1)
+                  unit=np.stack((np.cos(hg),np.sin(hg)),axis=-1);ray=np.stack((c,s),axis=-1)
+                  Pxx=(rxx[0]*(1+endpoint)+2*rx[0]*endpointx+rr[0]*basepp)*ray
+                  d2=(rxx[0]*(1+kw)**2-dot(unit,Pxx))/rr[0]
+                  B=np.stack((endpoint-initial,endpointx-initialx,d2[:,None]*(1+endpoint)),axis=1)
+                  self.edge_mismatch=float(np.max(abs(B[[0,-1]])));B[[0,-1]]=0.
+                  self.boundary=CubicSpline(q,B,bc_type=((1,np.zeros((3,2))),(1,np.zeros((3,2)))))
+                  self.debug=dict(meridian_closure=err1,waist_closure=err2,vertex_compatibility=self.edge_mismatch,
+                      polar_scales=(1+poles).tolist(),max_meridian_shift=float(abs(hs).max()),max_waist_shift=float(abs(dh).max()))
+              def chart(self,x,q,width):
+                  c=np.cos(q);s=np.sin(q);Q=np.stack((c*c,s*s),axis=-1);Q1=np.stack((-2*c*s,2*c*s),axis=-1)
+                  v=self.edges(x);dv=self.edges(x,1);A=self.boundary(q);Aq=self.boundary(q,1)
+                  w,wx,_=M.cutoff(x,width);f=np.stack((w,x*w,x*x*w/2),axis=1);fx=np.stack((wx,w+x*wx,x*w+x*x*wx/2),axis=1)
+                  z=[];zx=[];zq=[]
+                  for i in range(2):
+                      sl=slice(2*i,2*i+2);z.append(v[:,sl]@Q.T+f@A[:,:,i].T)
+                      zx.append(dv[:,sl]@Q.T+fx@A[:,:,i].T);zq.append(v[:,sl]@Q1.T+f@Aq[:,:,i].T)
+                  a,b=z;ax,bx=zx;aq,bq=zq
+                  P=(1+a)*c;T=(1+b)*s;R=np.hypot(P,T);dr=((2*a+a*a)*c*c+(2*b+b*b)*s*s)/(R+1)
+                  px=ax*c;tx=bx*s;pq=aq*c-(1+a)*s;tq=bq*s+(1+b)*c
+                  r,rx,rxx=[v[:,None] for v in M.meridian_radius(x)]
+                  dy=r/rx*dr;dy-=.5*rxx/rx*dy**2;y=x[:,None]+dy;ry=M.meridian_radius(y)[1]
+                  ph=np.arctan2((b-a)*s*c,1+a*c*c+b*s*s)
+                  return y,q[None]+ph,(rx*R+r*(P*px+T*tx)/R)/ry,r*(P*pq+T*tq)/(R*ry),(P*tx-T*px)/R**2,(P*tq-T*pq)/R**2
+          def check(base,reg,x,q,w):
+              y,phi,a,b,c,d=reg.chart(x,q,w);ref=M.row_grid(base,x,q);src=reg.ft(y,phi)*reg.scale
+              X,Q=src[:,:,1],src[:,:,2];F=ref.copy();F[:,:,0]=src[:,:,0]
+              F[:,:,1]=a[:,:,None]*X+c[:,:,None]*Q;F[:,:,2]=b[:,:,None]*X+d[:,:,None]*Q
+              g=M.gram(F,ref)[0];i,k=np.unravel_index(g.argmax(),g.shape)
+              return dict(gram=float(g[i,k]),location=[float(x[i]),float(q[k])],mirror=float(np.max(g[:,[0,-1]])),
+                  waist=float(g[0].max()) if x[0]==0 else 0.,map_jac=float(np.min(a*d-b*c)),
+                  material_move=float(np.linalg.norm(F[:,:,0]-M.row_grid(reg.ft,x,q)[:,:,0]*reg.scale,axis=-1).max()))
+          def main():
+              part=int(os.environ['SECTION']);clock=[[0.,.015225383132953851],[5/256,.125],[.25,.5],[.75,1.]][part]
+              root=Path(os.environ['RUNNER_TEMP']);L,curve,_,_=M.V.geometry();f0=M.FullSurface(L,curve,0.);law=C.rules(8,768);old=C.tangents(f0,law);book=[]
+              for t in clock:
+                  ft=M.FullSurface(L,curve,t);sc=np.exp(C.coefficients(old,C.tangents(ft,law))[0])
+                  for sub,nq in [(2,256),(4,512)]:
+                      r=Register(f0,ft,sc,sub,nq)
+                      x=np.unique(np.r_[0.,M.END*(1-np.cos(np.pi*(np.arange(157)+.413)/157))/2,M.S.X,M.END-.0002])
+                      q=np.pi/2*np.r_[0.,(np.arange(142)+.427)/142,1.]
+                      for w in (.25,.65,1.2):
+                          z=[check(f0,r,x[i:i+9],q,w) for i in range(0,len(x),9)]
+                          peak=max(z,key=lambda a:a['gram'])
+                          row=dict(t=t,sub=sub,nq=nq,width=w,gram=peak['gram'],peak=peak['location'],mirror=max(a['mirror'] for a in z),
+                              waist=max(a['waist'] for a in z),jac=min(a['map_jac'] for a in z),move=max(a['material_move'] for a in z),edges=r.debug)
+                          book.append(row);f=root/('full-mirror-net-%d.json'%part);f.write_text(json.dumps(book,separators=(',',':'))+'\n')
+                          print('FULL_MIRROR_NET',json.dumps(row),hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main()
+          NET
           python -m py_compile mirror_lengths.py minimax.py
           python -m pip install --quiet --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          python -u mirror_lengths.py
+          python -u mirror_net.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: three-physical-mirror-arcs-${{ matrix.section }}
+          name: actual-twelve-mirror-arcs-${{ matrix.section }}
           path: |
-            ${{ runner.temp }}/data/calibrated-mirrors-*.json
-            ${{ runner.temp }}/data/calibrated-mirror-*.ply
+            ${{ runner.temp }}/full-mirror-net-*.json
+            ${{ runner.temp }}/data/mirror_net.py
             ${{ runner.temp }}/data/mirror_lengths.py
           retention-days: 30
