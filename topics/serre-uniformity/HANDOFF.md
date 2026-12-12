@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：9b9a79d6f5c27f1c0b5ac62d110d114ca7c4563b。
+最近读过 README 的提交：166824f90a4afe4c61e8e55a4d109bf8b572fdc0。
 
 ## 近期已证明
+
+- [**R2119-a-large-isogeny-on-every-five-cycle-and-the-limiting-law-on-individual-cycles**](results/R2119-a-large-isogeny-on-every-five-cycle-and-the-limiting-law-on-individual-cycles.md) 已证明。固定任一原点 A，记 s(B) 为到 B 的最小底域同源次数的平方根。任一水平 n 上每个 5 同源环都有相邻两点满足 5s(B)s(B')≥n²，且每个长于 2log₅ n+O(1) 的弧段都有这样的边。素水平 p 时，大多数单环上 s/p 分布趋于模曲面标准区域上的 1/y，最大值趋于 2/√3。给出任意固定长度相邻组的联合分布及短同源的精确计数。
 
 - [**R2119-the-fixed-degree-twenty-five-cycles-and-a-uniform-isogeny-class-criterion**](results/R2119-the-fixed-degree-twenty-five-cycles-and-a-uniform-isogeny-class-criterion.md) 已证明。每个实际水平 n>1 迫使两个固定底域之一上的二亏格 Jacobian 出现次数固定为 25 的简单同源闭链。给定二次扩张上平凡的全部扭曲间的 (5,5) 同源图恰为等长环之并，环长是 (2+i)^r 的一个坐标首次被 n 整除的 r，严格大于 2log₅ n。Serre 一致性等价于仅对这些固定次数简单环限长，也等价于固定维数、底域次数下原椭圆曲线幂的整个底域同源类大小有一致上界。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-joint-two-infinity-selmer-law-over-all-actual-cartan-fields-and-simultaneous-sha-transport**](results/R2119-the-joint-two-infinity-selmer-law-over-all-actual-cartan-fields-and-simultaneous-sha-transport.md) 已证明。取任意一组实际异常素数，令 M 为全部符号域合成，X 为其二次特征群。在有符号平方自由扭曲族中，密度一的整个 X 组的二无穷 Selmer 余秩为仿射线性函数，斜率分布由真极点独立局部概率的有限傅里叶公式给出。M 上总余秩只取 0、[M:Q]/2、[M:Q]。给出正密度子族的精确密度，其全部有理秩为零且各实际异常幂上的两侧 Sha 核同时相同，整 j 时密度为一半。
 
-- [**R2119-two-operators-on-the-class-group-of-a-single-real-division-point-field**](results/R2119-two-operators-on-the-class-group-of-a-single-real-division-point-field.md) 已证明。把恢复全部 Selmer 层所需的模下降到单个实 p^e 阶挠点生成的域 F。完整挠点域 L/F 二次。整 j 时只须 F 的普通类群对一个标量自同构和一个二次范数对应施加两条特征值关系，所得商的对偶就是在 p 处为零的 Selmer 群。一般情形只加一次射线模及真极点处的明确线性关系。无需在 p 部分对 Cartan 群取平均。
-
 ## 当前缺口和工作文件
 
-沿环的长复合具有本原核，排除了仅靠对偶折返造成的假长链。水平 5 的局部同源存在性本身没有限制全局闭合长度。
+很大距离出现在每个环上，且大多数环逼近最佳二维格上界。但不同源簇之间没有统一的同源次数上界，个别环仍可能有异常分布。
 
-研究一组固定小次数的同源同时作用时的独立性和短关系，寻找限制同源类中实际闭链的新输入。
+寻找能排除固定小同源反复作用的全局输入，特别是比较同一二次扩张上全部扭曲的局部约化与同源距离。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端曾中断，其间远程稀疏检出逐条推送，现已恢复本地部分克隆。
