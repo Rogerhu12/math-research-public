@@ -47,3 +47,5 @@
 - [R2335](results/R2335-the-paid-two-wave-periodic-rings-at-fixed-metric-effect.md) 按理想效应定标的两支共相位真波，公开实测全环余项仍超目标改变量。
 
 - [R2339](results/R2339-finite-belt-shortening-preserves-the-fixed-initial-metric-and-the-global-budgets.md) 实物微压缩可在全时竖带同时缩短两条渐近线，保持原初面、全域 .332973 ppm 与 .33078705 法管。
+
+- [R2314](results/R2314-eighteen-elliptic-neighborhoods-with-injective-curvature-pencils-throughout-time.md) 18 个实物材料点附近存在全时正曲率开片，二次型复根严格单射。320 位逐段包围时间导数。
