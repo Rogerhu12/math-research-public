@@ -29,3 +29,5 @@
 - [R2331](results/R2331-finite-common-wave-costs-below-one-hundredth-ppb-on-four-sampled-patches.md) 四片各自独立的共相位真波增量误差在采样格上均低于 .01 ppb，尚非全球总误差。
 
 - [R2323](results/R2323-sampled-monotone-projections-of-the-elliptic-pencil-on-the-waist-and-cap.md) 腰片和两处极盘小片给出实测严格单调投影，较大腰片可由相邻投影和远段盒距检验。
+
+- [R2385](results/R2385-open-supporting-heights-for-elliptic-components-in-a-curvature-area-chamber-or-weighted-half-space.md) 由正曲率积分或加权半空间找每片的开放支撑高度，角点的特征坏方向落在一条大圆内。
