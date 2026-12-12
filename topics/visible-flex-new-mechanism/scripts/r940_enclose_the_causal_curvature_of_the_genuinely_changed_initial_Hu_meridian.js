@@ -41,7 +41,7 @@ function certifyChangedHuRamp(N=3200,deltaNumerator=0,geometryOnly=false){
   for(let j=1;j<=20;j++){const t=2*j+(cos?0:1);p=div(mul(p,sqr),I(t*(t-1)));y=j%2?sub(y,p):add(y,p);}
   const n=42+(cos?0:1),r=div(mul(p,sqr),I(n*(n-1)));return [sub(y,r)[0],add(y,r)[1]];
  }
- function trig(x,cos){if(x[0]<-1.e-8||x[1]>6)throw Error('trigonometric range');const m=(x[0]+x[1])/2,err=Math.max(sub(I(m),I(x[0]))[1],sub(I(x[1]),I(m))[1]),val=scalarTrig(I(m),cos);return [Math.max(-1,sub(val,I(err))[0]),Math.min(1,add(val,I(err))[1])];}
+ function trig(x,cos){if(x[0]<-1.e-8||x[1]>6.4)throw Error('trigonometric range');const m=(x[0]+x[1])/2,err=Math.max(sub(I(m),I(x[0]))[1],sub(I(x[1]),I(m))[1]),val=scalarTrig(I(m),cos);return [Math.max(-1,sub(val,I(err))[0]),Math.min(1,add(val,I(err))[1])];}
  const sinc=x=>I(sub(one,div(sq(x),I(6)))[0],1);
  function law(x){const p=powers(x,16),y=powers(sub(one,x),16);let kr=zero,th=zero;for(let i=8;i<=15;i++)kr=add(kr,scale(mul(p[i-8],y[15-i]),bin(15,i)));for(let i=9;i<=16;i++)th=add(th,scale(mul(p[i-9],y[16-i]),(i-8)*bin(16,i)/16));return {kr,th,p};}
  function angle(bound){const x=Math.max(0,bound),u=mul(I(x),invW),ext=add(div(W,scale(a,2)),div(sub(I(x),W),a));
@@ -63,7 +63,7 @@ function certifyChangedHuRamp(N=3200,deltaNumerator=0,geometryOnly=false){
    const bz=add3(neg(mul(add(mul(sq(kr),ct),mul(kd,st)),mul(sq(d),d))),neg(scale(mul(mul(kr,st),mul(d,d2)),3)),mul(ct,d3));out=out.map((x,j)=>add(x,mul(weight,[tx,tz,ax,az,bx,bz][j])));}
   const [txS,tz,axS,az,bxS,bz]=out,vp=small?powers(v,9):Array(10).fill(one),tx=mul(vp[9],txS),ax=mul(vp[8],axS),D=add(sq(tx),sq(tz)),K=sub(mul(mul(vp[1],txS),az),mul(tz,axS)),T=sub(mul(mul(vp[2],txS),bz),mul(tz,bxS)),acc=add(mul(tx,ax),mul(tz,az));
   const Jv=neg(mul(k,tx)),H=root(D),jp=div(Jv,H),jpp=mul(vp[8],div(mul(k,mul(tz,K)),sq(D)));
-  return {H,jp,jpp,Jv,deriv(J){return add3(mul(mul(add(scale(mul(Jv,tz),3),mul(J,az)),mul(vp[1],K)),D),mul(mul(J,mul(tz,T)),D),neg(scale(mul(mul(J,tz),mul(mul(vp[1],K),acc)),4)));}};}
+  return {H,jp,jpp,Jv,signedCurvatureUnit:K,deriv(J){return add3(mul(mul(add(scale(mul(Jv,tz),3),mul(J,az)),mul(vp[1],K)),D),mul(mul(J,mul(tz,T)),D),neg(scale(mul(mul(J,tz),mul(mul(vp[1],K),acc)),4)));}};}
  if(geometryOnly)return {I,out,add,sub,mul,div,root,expneg,Q,one,zero,neg,sq,scale,add3,k,R,W,pi,powers,data};
  // Each shifted argument has positive derivative. The original angles stay in [0,pi/2], so J is nondecreasing on every cell.
  const delta=Q(deltaNumerator,10000),lower=sub(h,delta);
