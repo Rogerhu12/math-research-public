@@ -71,6 +71,30 @@ def run(options, root, out):
     assert hashlib.sha256(member.read_bytes()).hexdigest() == item['sha']
     raw = np.load(member, allow_pickle=False)
     joint=options['joint_time_sections']
+    if joint.get('diagnostic_cases'):
+        import copy
+        import traceback
+        failures = {}
+        for case in joint['diagnostic_cases']:
+            name = case['name']
+            if not name.isidentifier():
+                raise ValueError(f'invalid diagnostic name {name!r}')
+            selected = copy.deepcopy(options)
+            selected['joint_time_sections'].pop('diagnostic_cases')
+            selected['joint_time_sections'].update(case['tasks'])
+            selected.update(case.get('settings', {}))
+            destination = out / name
+            destination.mkdir(exist_ok=True)
+            try:
+                run(selected, root, destination)
+            except Exception as error:
+                traceback.print_exc()
+                failures[name] = str(error)
+            (out / 'diagnostic-suite-status.json').write_text(
+                json.dumps(dict(last_case=name, failures=failures), indent=2) + '\n')
+        if failures:
+            raise RuntimeError(f'sphere diagnostics requiring recovery: {failures}')
+        return
     if joint.get('area_control_nodes'):
         import copy
         schedule=joint['area_control_nodes']
