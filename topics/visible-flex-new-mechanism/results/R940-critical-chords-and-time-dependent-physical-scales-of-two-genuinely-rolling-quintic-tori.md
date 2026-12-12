@@ -130,3 +130,13 @@ Write $Q_i^L=2Q_i^*-Q_i^*A_i Q_i^*$ and introduce $t\ge0$. The single affine mat
  \begin{pmatrix}H^TQ_1^L H&t I\\t I&Q_0^L\end{pmatrix}\succeq0
 \]
 implies $t\le\sigma_{\min}(Q_1^{1/2}H Q_0^{1/2})$. Replacing both diagonal blocks by the true matrices only increases this block matrix. Its Schur complement and a congruence by $Q_0^{1/2}$ give the claim. At the two reference matrices the best $t$ is the actual smallest singular value. For singular $H$, $t=0$ remains available where the two displayed diagonal blocks are positive semidefinite. The joint fit uses this constraint for the reflected component. It computes the least singular value of the two positive tangents when generating cuts and uses the independent rational comparison of both true endpoint signs after quantization. It saves the complete rational inverse-matrix path even for candidates for which the uniform affine estimate cannot certify the initial radius. Those arrays can enter the local normal-ball checks without repeating the optimization.
+
+### A stronger old rolling radius on the first matrix edge
+
+An anisotropic initial trial that fails the uniform estimate at time zero can still be certified by improving the radius on only the initial edge. Use true cap $D'$ for the changed initial surface. At the first inverse-matrix node let $a_0,h_0$ be directed lower and upper spectral bounds on $A_0$. It suffices to prove an old rolling radius
+\[
+ R_+\ \ge\frac{D' h_0}{10\sqrt{a_0}}.
+\]
+Choose the inverse matrices at all subsequent nodes so that the ordinary already proved base radius $R$ transfers to $D'/10$. On the first edge both endpoint inverse matrices then satisfy the transfer condition for $\max(R,R_+)$, and the convexity of the inverse-matrix condition proves the whole edge. Only original Cartesian intervals that intersect this first edge need the stronger old radius. The material chart is positive and onto throughout, so these geometry checks use the original three-dimensional image.
+
+The implementation explicitly stores every rejected initial inverse array and the actual cap it needs. It sends only promising retained arrays to this stricter initial geometry check, reuses a proved radius for all subsequent trials requiring less, and accounts separately for the original intervals covered at the stronger radius and the rest of the movie at the ordinary radius. A timeout or a remaining box supplies no stronger radius.

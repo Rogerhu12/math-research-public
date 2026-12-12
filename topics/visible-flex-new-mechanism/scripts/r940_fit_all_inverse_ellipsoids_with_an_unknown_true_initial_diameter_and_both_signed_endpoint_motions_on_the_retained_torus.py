@@ -233,6 +233,52 @@ def main():
         for j,M in enumerate(A):
             a,h=proof.spectra(M);x[j]=np.r_[np.asarray(flatten(M),float),float(a),float(h)]
         bank.append((ic,A,newcap));report['accepted'].append(ic);print('actual two-end inverse movie, exact both macros and full affine rolling transfer',ic,cur,flush=True)
+    # If the conservative affine transfer failed only at the initial matrix, first
+    # try a stronger *actual old surface* radius on just the initial physical interval.
+    # All later inverse matrices can already be certified at the ordinary radius.
+    import os,time
+    import physical_bottleneck as geometry
+    candidates=[]
+    for ic,row in enumerate(report['candidates']):
+        if row['initial_transfer']:continue
+        A=[physical.unflatten(np.array([F(v) for v in a],dtype=object)) for a in row['raw_inverse_matrices']]
+        newcap=F(row['new_diameter'])
+        true,factors=proof.correct_nodes(A,newcap,cap,release_initial=True)
+        exact=proof.endpoint(data,proof.inverse(true[0]),proof.inverse(true[-1]),newcap)
+        row['adjusted_terminal_endpoint']=exact
+        if not exact['valid']:continue
+        value=actual_price(C,qcheck,true,nodes);row['interior_corrected_score']=value
+        if value['peak']>=min(rawprice['peak'],arithmetic_price['peak'])-1.e-9:continue
+        lower,upper=proof.spectra(true[0]);needed=proof.sqrt_up(newcap**2*upper**2/lower,10**9)
+        if needed<=cap:raise ArithmeticError('wrong initial transfer classification')
+        row['needed_ordinary_cap_on_first_matrix_edge']=str(needed)
+        candidates.append((value['peak'],needed,ic,true,factors,newcap,value))
+    save()
+    if candidates:
+        cover=physical.law.parent.cover;cover.DEN=d;cert.DEN=d;physical.law.DEN=d;cert.prepare()
+        early=list(range((int(nodes[1])+3)//4));omitted={k:0 for k in range(435) if k not in early}
+        proven=cap;attempted=set();stop=int(os.environ['BOUR_SCIENCE_START'])+297*60
+        report['early_stronger_old_radii']=[]
+        for _,needed,ic,A,factors,newcap,value in sorted(candidates,key=lambda item:item[0]):
+            row=report['candidates'][ic]
+            if needed>proven and needed not in attempted and time.time()+120<stop:
+                if max(needed.numerator,needed.denominator)>=1<<53:raise ArithmeticError('old radius exceeds directed argument range')
+                attempted.add(needed)
+                record=dict(requested=early,diameter_proxy=str(needed));report['early_stronger_old_radii'].append(record)
+                state={}
+                def write():
+                    fresh=state.get('new',{});record.update(positive=fresh.get('certified_slabs',[]),remaining=fresh.get('remaining_box_counts'));save()
+                valid=geometry.geometry(cover,K,dict(D_rational=[needed.numerator,needed.denominator]),omitted,early,
+                    stop,state,write,'stronger-initial-raw-radius-'+str(ic))
+                write()
+                if valid:
+                    if set(record['positive'])!=set(early) or record['remaining']!=[0,0]:raise ArithmeticError('actual tighter first interval was not fully covered')
+                    proven=needed;print('proved stronger radius on the old initial surface intervals',early,str(needed),flush=True)
+            if needed>proven:continue
+            row['interior_inverse_multipliers']=factors;row['endpoint']=row['adjusted_terminal_endpoint']
+            row['extra_initial_raw_cap_used']=str(proven);row['all_435_rolling_slabs']=True;row['price']=value
+            bank.append((ic,A,newcap));report['accepted'].append(ic)
+        save()
     del T,C
     if bank:
         fine=np.vstack([qcheck,physical.law.grid((67,71),.109),physical.law.grid((47,53),.889)])

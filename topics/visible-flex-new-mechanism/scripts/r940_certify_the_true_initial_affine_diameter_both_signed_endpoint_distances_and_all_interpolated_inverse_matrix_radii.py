@@ -140,13 +140,15 @@ def diameter(K,d,oldcap,Q,points,cert,seconds):
     upper=min(crude,sqrt_up(h))
     return upper,dict(initial_chord_square=str(low),complete_square_interval=[str(l),str(h)],upper=str(upper),work=list(map(int,lines[0][3:])))
 
-def correct_nodes(A,cap,oldcap):
+def correct_nodes(A,cap,oldcap,release_initial=False):
     # Only the initial matrix affects this already certified cap. Interior correction expands
     # the physical forms as little as the conservative bounds here require.
     result=[];corrections=[]
     for j,M in enumerate(A):
         lo,hi=spectra(M);factor=min(F(1),oldcap**2*lo/(cap**2*hi**2))
-        if j==0 and factor<1:return None,None
+        if j==0 and factor<1:
+            if not release_initial:return None,None
+            result.append(M);corrections.append("1");continue
         current=M*factor;result.append(current);corrections.append(str(factor))
         if (factor*hi)**2*cap**2>oldcap**2*(factor*lo):raise ArithmeticError('incorrect corrected physical radius')
     return result,corrections
