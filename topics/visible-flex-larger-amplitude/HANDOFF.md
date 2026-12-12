@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 5960a31c6e11359e17c0685b4ceac2357e3d7984
+Latest README comparison: 27d0c5e4beb2f018680b9afefff69bfd5811c6de
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -45,3 +45,5 @@ Latest README comparison: 5960a31c6e11359e17c0685b4ceac2357e3d7984
 [R2882](results/R2882-sharp-reach-for-corrections-on-the-normal-sphere.md) 法向球函数修正使 reach 至多损失 $\|\nabla^2 h+hI\|_\infty$，给出 R2151 上含材料重排的逐时凸充分条件及无损拼接。须解出可行场。
 
 [R2886](results/R2886-shorter-time-controls-from-small-gram-products.md) 全 98 段按乘积尾项定时网。末段八、十六次律若在 94 个钟整球均低于 .0066 ppb，则全段低于 .01 ppb。
+
+[R2890](results/R2890-strict-benefit-of-freeing-the-mark-in-a-two-mesh-response.md) 21 钟两种初面网格计 125 维的离散模型。保留腰点时无移动罚的响应最坏平方费在 (.6274189,.6274291)，释放后在 (.3907284,.3907392)。实际位姿另验。
