@@ -75,3 +75,5 @@
 - [R2204](results/R2204-three-exact-marked-mirror-lengths-on-one-complete-thick-sphere-throughout-the-fixed-motion.md) R2151 整球上用连续三轴伸缩保持三条标记镜线的弧长完全不变。真整域误差 <.44 ppm，reach>.33079978，材料位移与像差仍过线。
 
 - [R2433](results/R2433-a-physical-collar-can-pay-the-parabolic-metric-residual-in-its-own-asymptotic-coordinates.md) 整条材料圈上恢复三项度量。在非特征弧上可让新实物的自身 K 为零，指定横导，并让一阶残差湮灭新核线。
+
+- [R2414](results/R2414-full-parabolic-circle-closure-with-all-six-rigid-periods-and-second-metric-jets.md) 负曲率圆盘有秩一边界时，边上零线至少两次切向。对相近的同零圈度量，用任意一个非特征短弧的六个控制闭合曲线与标架，整圈三项度量误差同时为 O(n³)，容许全部切向点。
