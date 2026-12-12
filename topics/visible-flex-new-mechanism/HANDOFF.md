@@ -50,7 +50,7 @@
 
 [第五球初面与两端软帽实际改形](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#第五球的非仿射位置和真正改变的初度量) 固定初形独谱 .595460→.592505；新初形 .2 步谱 .580030、焦1.10736，.5 步谱 .560946、焦1.21234。保两硬弦与初径上限，从 .2 真末场修两号曲率及法足。
 
-[双坡胡帽的真实软标和边口](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#真实边口与软标的双端复核以及初面平盘的实际代价) 已严格迫两端管半径分别<.233383、.031292；硬赤道保留时至少一标须动>.0628101，给定深软标的厚末补面去标距>.0113856。另一缓帽变初面的最大盘增益.152472得谱2.50336、焦4.21967；接该场弯曲等距开芯。
+[双坡胡帽的真实软标和边口](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#真实边口与软标的双端复核以及初面平盘的实际代价) 已严格迫两端管半径分别<.233383、.031292；硬赤道保留时至少一标须动>.0628101，保两对软硬足的厚末补面去标距>.0113856。另一缓帽变初面的最大盘增益.152472得谱2.50336、焦4.21967；弯芯在固定截断下零收，现放开整环接合。
 
 ## D cap　Bour 环面的共同度量
 
