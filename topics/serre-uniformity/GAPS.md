@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-exponentially-many-bounded-valuations-on-completely-split-primes-by-moving-the-anharmonic-target**](results/R2119-exponentially-many-bounded-valuations-on-completely-split-primes-by-moving-the-anharmonic-target.md) 已证明。固定一个合适的奇粘合交比，移动有理目标，即在任意高度得到 exp(cH/√p) 个独立模 p 范数一类，支撑在同一扭好且 F 全分裂的大素数。选取的非零赋值绝对值有绝对常数界，根式在所有有理椭圆分点域上仍有满秩。证明用射影距离按素数计数。
+
+指数秩来自移动目标，没有把原先固定的三个标记的秩放大。一般等变交比也适用，必须把素数或同余进一步同原曲线紧密关联。
+
 [**R2119-half-power-anharmonic-rank-on-completely-split-good-primes-at-every-height**](results/R2119-half-power-anharmonic-rank-on-completely-split-good-primes-at-every-height.md) 已证明。在所有实际异常素数及任意高度，三个标记之差的交比给出 p^{1/2−o(1)} 个独立原域范数一值，匹配同规模 F=K Q(E[2]) 完全分裂且同一扭有好约化的素数。每个匹配处有一个指定的有理交比轨道。实处用齐次多项式和奇偶频率控制全部退化。
 
 交比达指定轨道不等于某个原标记消失，尚需在匹配素数约束原曲线的 Frobenius 或控制这种支撑的规模。

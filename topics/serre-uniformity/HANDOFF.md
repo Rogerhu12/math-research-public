@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：59261486f310389116de894fd6d64bf6f828defc。
+最近读过 README 的提交：cbe65b6709d7151c7d77bbbcbbfa36c15ab944bc。
 
 ## 近期已证明
+
+- [**R2119-exponentially-many-bounded-valuations-on-completely-split-primes-by-moving-the-anharmonic-target**](results/R2119-exponentially-many-bounded-valuations-on-completely-split-primes-by-moving-the-anharmonic-target.md) 已证明。固定一个合适的奇粘合交比，移动有理目标，即在任意高度得到 exp(cH/√p) 个独立模 p 范数一类，支撑在同一扭好且 F 全分裂的大素数。选取的非零赋值绝对值有绝对常数界，根式在所有有理椭圆分点域上仍有满秩。证明用射影距离按素数计数。
 
 - [**R2119-half-power-anharmonic-rank-on-completely-split-good-primes-at-every-height**](results/R2119-half-power-anharmonic-rank-on-completely-split-good-primes-at-every-height.md) 已证明。在所有实际异常素数及任意高度，三个标记之差的交比给出 p^{1/2−o(1)} 个独立原域范数一值，匹配同规模 F=K Q(E[2]) 完全分裂且同一扭有好约化的素数。每个匹配处有一个指定的有理交比轨道。实处用齐次多项式和奇偶频率控制全部退化。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-common-signs-without-a-discriminant-cutoff-and-own-level-inertness**](results/R2119-common-signs-without-a-discriminant-cutoff-and-own-level-inertness.md) 已证明。若有一个异常素数 p_*≡1 mod4，则任何辅助非分裂正规化子 ℓ≡1 mod4 自动同号，仅可能在 ℓ=5 相差五次分圆二次号，无判别式门槛。所有同号辅助 ℓ≥5 都在 K 惰性。辅助 ℓ≥11 必在自身商域惰性。
 
-- [**R2119-half-power-rank-in-the-actual-cartan-field-at-every-height-and-every-prime**](results/R2119-half-power-rank-in-the-actual-cartan-field-at-every-height-and-every-prime.md) 已证明。对每个充分大实际异常 p、任意整或非整 j，通过奇标量粘合在原虚二次域 K 内得到 p^{1/2+o(1)} 个范数一值，乘法秩 p^{1/2+o(1)}，并匹配同规模 K 分裂素数。实处完整竖直级数中一个独占频率保证至多常数个参数例外。无高度、极点数量或小分裂素数假设。
-
 ## 当前缺口和工作文件
 
-交比达指定轨道不等于某个原标记消失，尚需在匹配素数约束原曲线的 Frobenius 或控制这种支撑的规模。
+指数秩来自移动目标，没有把原先固定的三个标记的秩放大。一般等变交比也适用，必须把素数或同余进一步同原曲线紧密关联。
 
-分析与原 E[2] 同构的交比曲线的极点和局部条件，并对自由标记本身建立统一秩。
+用辅助扭点域的原始元替换有理目标，检验能否强制原 p 分点全分裂；并继续原自由标记的消失条件。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
