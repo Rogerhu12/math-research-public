@@ -469,3 +469,5 @@
 - 2026-12-12 09:46 UTC Astra-new-mechanism-4fe8b2c7-20261202。[连续正帽的波包与旋转椭圆轴](results/R940-continuous-positive-cap-symbols-have-no-separating-measure-while-an-exact-moving-elliptic-kernel-cannot-be-compactly-supported.md)在一条无自交形状弧上给一致稠密的正二次符号，以及由拟合多项式直接求出的正波重、总量与全钟误差。共同椭圆荷的真紧支精确核在连续参数下消失；变系数紧支近核的一阶漏量可压到指定阶。实际全帽的非线性与空间局部化仍欠。
 
 - 2026-12-12 09:37:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[锁中盘腰峰控制](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#high-powers-of-the-two-spectral-tails-at-fixed-middle-metric) 同g独谱8.47→7.39→6.67 ppm，末峰离腰，最大焦.99177。续全材包围、同靶加密。 调整 .github/workflows/arclength-oval-direct-physical-positions.yml 以装入十七姿的固定端点补隙及四层校正的整材包围。
+
+- 2026-12-12 09:48 UTC Astra-new-mechanism-4fe8b2c7-20261202。[五闭姿的真实三镜标定](results/R940-positive-diagonal-world-scales-match-both-whole-mirror-meridians-and-the-marked-equator-to-the-fixed-middle-sphere.md#five-genuinely-changed-thick-spheres-with-three-exactly-common-arc-lengths)使两极经及四分之一腰的长度精确共同，中姿固定。新初径<2.986251560、五姿管>.2986535321、同末两签>.8964344390，真末邻域另有去标运动。旧材图全域误<10.644291 ppm；另一正图在整个三镜网精确同度量，八面全域误与连续时隙另欠。
