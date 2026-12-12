@@ -49,12 +49,22 @@ def frame(g,v):
 @njit(cache=True)
 def shoot(tab,k,p,q,steps):
     v=q-p;g=tensors(tab,k,p)[0]
-    for i in range(7):
+    previous=1e10
+    for i in range(15):
         Y=path(tab,k,p,v,steps);end=Y[-1];delta=q-end[:2];miss=np.max(np.abs(delta))
         ell,T,E=frame(g,v)
-        if miss<8.e-14:return Y,ell,miss
+        if miss<3.e-12:return Y,ell,miss
+        if i>=4 and miss>.70*previous:
+            # Differentiate the actual discrete endpoint if its RK chart crosses a spline knot.
+            M=np.empty((2,2))
+            for j in range(2):
+                h=2e-7*(1+abs(v[j]));a=v.copy();b=v.copy();a[j]+=h;b[j]-=h
+                M[:,j]=(path(tab,k,p,a,steps)[-1,:2]-path(tab,k,p,b,steps)[-1,:2])/(2*h)
+            v=v+np.linalg.solve(M,delta);previous=miss;continue
+        previous=miss
         H=tensors(tab,k,end)[0];_,U,W=frame(H,end[2:4])
         v=v+T*(U@(H@delta))+E*(W@(H@delta))/end[4]
+    print('FAILED SHORT GEODESIC',p[0],p[1],q[0],q[1],miss,steps)
     raise ValueError('geodesic endpoint iteration did not converge')
 
 
