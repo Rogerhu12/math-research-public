@@ -1,4 +1,4 @@
-name: Compile a closed 393-clock physical movie with exact native initial metric and common two-jet seams
+name: Minimize the global continuum metric with exact shared scale nodes and identify remaining 393-clock windows
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -33,305 +33,96 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: new-fit-input
-          run-id: 48899753979
+          name: full-time-signed-scale
+          run-id: 48960814943
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data
+          path: scale
       - uses: actions/download-artifact@v4
         with:
-          name: actual-secant-movie-3
-          run-id: 48946298906
+          name: global-high-clock-cover
+          run-id: 48965908886
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data/seed
+          path: cover
+      - uses: actions/download-artifact@v4
+        with:
+          name: explicit-signed-time-clearance
+          run-id: 48973941298
+          github-token: ${{ github.token }}
+          path: signed
       - uses: actions/download-artifact@v4
         with:
           name: canonical-393-physical-position-movie
           run-id: 48971977412
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/upper
-      - name: Restore the immutable whole-sphere evaluator for physical time stepping
+          path: movie
+      - name: Compute exact joint node prices on the three full native time slabs
         run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP/data"
-          rev=91818e69d566ef0311d66fa72cbace7b492cd2b4
-          path=.github/workflows/larger-6b811939-osc-frozen-metric.yml
-          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
-          git -C "$RUNNER_TEMP/readout-repo" show "$rev:$path" > native.yml
-          python - <<'RESTORE'
-          import textwrap
+          python -m pip install --quiet python-flint==0.8.0 numpy==2.2.6
+          cat > aligned.py <<'SCALE'
+          import hashlib,json,math
           from pathlib import Path
-          s=Path('native.yml').read_text().split("cat > minimax.py <<'SPHERE'\n",1)[1].split('\n          SPHERE\n',1)[0]
-          Path('minimax.py').write_text(textwrap.dedent(s)+'\n')
-          RESTORE
-          cat > native393.py <<'CORE'
-          import numpy as np
-          from pathlib import Path
-          from fixed_local import X,geom,U0,V0,seam,xk,yk
-          from flint import arb,arb_mat,ctx
-          from math import comb
-          import subprocess,ctypes
-          ctx.prec=320
-          def exact(x):
-              a,b=float(x).as_integer_ratio()
-              return arb(a)/b
-          eps=arb(2)**-52
-          def rnd(y):
-              s=float(y)
-              assert abs(y-exact(s)) < eps*abs(y)+arb(2)**-142, str(y)
-              return s
-          def rndv(y):
-              s=float(y)
-              assert abs(y-exact(s)) < eps, str(y)
-              return s
-          def lin(a):
-              return arb_mat([[exact(v) for v in x] for x in a])
-          def cosrow(i,n):
-              return (arb.pi()*i/n).cos()
-          def card(t,x):
-              prod=[arb(1)]
-              for y in x:prod.append(prod[-1]*(t-y))
-              a=arb(1)
-              L=len(x)-1
-              for j in range(L,-1,-1):
-                  prod[j]=prod[j]*a*((-1)**j)/(2 if j==L or not j else 1)
-                  a*=t-x[j]
-              den=sum(prod[:-1])
-              out=[p/den for p in prod[:-1]]
-              assert sum(map(abs,out))<10
-              return out
-          def bern(ww,s):
-              return [w*comb(25,k)*s**k*(1-s)**(25-k) for k,w in enumerate(ww)]
-          def flatten(ww):
-              n=48
-              def inv(j):return 1/sum(bern(ww,(1+cosrow(j,n))/2))**2
-              data=[inv(j) for j in range(n+1)]
-              data[0]/=2;data[n]/=2
-              C=[2*sum(data[j]*cosrow(j*i,n) for j in range(n+1))/n for i in range(n+1)]
-              C[0]/=2;C[-1]/=2
-              worst=arb(0)
-              for i in range(241):
-                  x=cosrow(i,240)
-                  p=sum(c*cosrow(j*i,240) for j,c in enumerate(C))
-                  e=abs(p*sum(bern(ww,(1+x)/2))**2-1)
-                  assert e<arb(1)/200
-                  if e>worst:worst=e
-              print("FLAT",float(worst))
-          def angles(n):
-              out=np.empty((6,58,n+1))
-              for j in range(58):
-                  for k in range(n+1):
-                      a=arb.pi()*(j*k)/(2*n)
-                      c,s=map(rndv,[a.cos(),a.sin()])
-                      out[:,j,k]=[c,s,c,-s,c,-s]
-              return out
-          def convert(D,M,K,disk):
-              # columns of the T-coefficient maps for each radial/angular derivative
-              if not disk:
-                  a=[[int(i<l and (l-i)%2==1)*(1 if not i else 2)*l for l in range(D+1)] for i in range(D+1)]
-                  b=[[M*int(i==l) for l in range(D+1)] for i in range(D+1)]
-                  return arb_mat(a)*(2/exact(X)),arb_mat(b)
-              s=max(M+2*(K-1),1)
-              a=[[0]*K for i in range(s)]
-              b=[[0]*K for i in range(s)]
-              for j in range(K):
-                  # p(z)= sum_{u=0}^j binom(j,u) binom(j+m,j-u) (z-1)^(j-u) z^u
-                  for u in range(j+1):
-                      g=comb(j,u)*comb(j+M,j-u)
-                      for v in range(j-u+1):
-                          h=M+2*(u+v)
-                          if not h:continue
-                          A=g*comb(j-u,v)*(-1)**(j-u-v)
-                          L=h-1
-                          for w in range(L//2+1):
-                              l=L-2*w
-                              U=A*comb(L,w)*(1 if not l else 2)*(1<<(s-L))
-                              a[l][j]+=h*U;b[l][j]+=M*U
-              c=(arb(1)/(1<<s))/exact(geom.R)
-              return arb_mat(a)*c,arb_mat(b)*c
-          def physical_coeff(slab,disk,j,h,left):
-              # physical derivatives from the true endpoint data, including the exact seam
-              P=V0 if disk else U0
-              p=np.zeros((6,26,27,6))
-              A,B=map(exact,seam)
-              for ti in range(27):
-                  s,t=(slab,ti) if ti<26 else (0,0)
-                  for l in range(26):
-                      for a in ([0,1] if l%2 else [2]):
-                          y0,d0,f0=map(exact,P[s,t,j,:,l,a])
-                          if not disk and j+2==len(xk):
-                              y1,v,w=map(exact,V0[s,t,-1,:,l,a])
-                              d1=A*v;f1=A*A*w+B*v
-                          else:y1,d1,f1=map(exact,P[s,t,j+1,:,l,a])
-                          c=h*f0/2
-                          i=(y1-y0)/h-d0-c;k=d1-d0-2*c;v=h*f1/2-c
-                          coeff=[d0,c,10*i-4*k+v,-15*i+7*k-2*v,6*i-3*k+v]
-                          p[a,l,ti,:5]=[rnd((u+1)*z) for u,z in enumerate(coeff)]
-                          if not l:continue
-                          if disk:
-                              if not j:assert y0==0
-                              p[a+3,l,ti,0]=rnd(l*y0/left) if j else 0.
-                              p[a+3,l,ti,1:]=[rnd(l*z) for z in coeff]
-                          else:
-                              p[a+3,l,ti,0]=rnd(l*y0)
-                              p[a+3,l,ti,1:]=[rnd(l*h*z) for z in coeff]
-              mass=float(abs(p).sum(axis=(1,3)).max())
-              assert mass<120,(mass,disk,j)
-              return p,mass
-          def radial_tables(disk,j,knots,h,left,u,v,n):
-              Y=[];X0=[];X1=[]
-              for i in range(n+1):
-                  z=(u+(1-cosrow(i,n))/2)/v
-                  r=left+h*z
-                  t=r/exact(knots[-1])
-                  if not disk:t=2*t-1
-                  A=[arb(1),t]
-                  for l in range(2,120):A.append(2*t*A[-1]-A[-2])
-                  Y.append(list(map(rndv,A)))
-                  R=[z**l for l in range(6)]
-                  X0.append(list(map(rndv,R)))
-                  if not disk:V=R
-                  elif j:V=[left/r]+[h*w/r for w in R[1:]]
-                  else:V=[arb(0)]+R[:5]
-                  X1.append(list(map(rndv,V)))
-              return np.array(X0),np.array(X1),np.array(Y)
-          
-          
-          CORE
-          cat > compile393.py <<'CLOSED'
-          import hashlib,inspect,json,math
-          from pathlib import Path
-          from fractions import Fraction as F
-          from flint import arb,arb_mat,ctx
-          from scipy.optimize import brentq
-          import numpy as np
-          import fixed_local as S
-          import minimax as M
-          import timecurv
-          import native393 as H
-          ctx.prec=384
-          
-          def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
-          def ex(v):
+          from flint import arb,ctx
+          ctx.prec=224
+          def raw(p,h):
+              assert hashlib.sha256(p.read_bytes()).hexdigest()==h
+              return json.loads(p.read_text())
+          def d(v):
               a,b=float(v).as_integer_ratio()
               return arb(a)/b
-          def decode_tables():
-              r=inspect.getsource(timecurv.repaired)
-              assert 'out=B.copy()' in r and 'out[j,k]=float(v.mid())' in r
-              r=r.replace('def repaired(','def exact_repaired(').replace('out=B.copy()','out=exactB').replace('out[j,k]=float(v.mid())','out[j,k]=v')
-              g=dict(vars(timecurv));exec(r,g)
-              return g['exact_repaired']
-          def coord_maps(n,k):
-              nodes=list(map(F.from_float,k));xx=F.from_float(float(S.X));jj=np.searchsorted(k,S.X,side='right')-1
-              live={int(jj):(F(1),F(0),F(0))}
-              for deg in range(1,4):
-                  nxt={}
-                  for i in range(jj-deg,jj+1):
-                      a,b,c=F(0),F(0),F(0)
-                      for j,l,r,sign in [(i,i,i+deg,1),(i+1,i+1,i+deg+1,-1)]:
-                          if j not in live or nodes[r]==nodes[l]:continue
-                          u=(xx-nodes[l] if sign==1 else nodes[r]-xx)/(nodes[r]-nodes[l]);du=F(sign)/(nodes[r]-nodes[l]);v,d,e=live[j]
-                          a+=u*v;b+=du*v+u*d;c+=2*du*d+u*e
-                      nxt[int(i)]=(a,b,c)
-                  live=nxt
-              rx,rxx=[F.from_float(float(v)) for v in S.seam]
-              return [[i,[[z.numerator,z.denominator] for z in (a,b/rx,(c-rxx*b/rx)/rx**2)]] for i,(a,b,c) in live.items()]
-          def compile_basis(ns):
-              R=float(S.geom.R)
-              extra=[M.meridian_radius(M.knots(n)[(M.knots(n)>S.X)&(M.knots(n)<M.END)])[0] for n in ns]
-              allr=np.concatenate(extra+[np.asarray(M.meridian_radius(np.array([M.END-.12,M.END-.35]))[0])])
-              knots=list(map(float,S.yk))
-              for r in sorted(allr):
-                  if 0<r<R and min(abs(r-v) for v in knots)>1.e-8*R:knots.append(float(r))
-              r=np.array(sorted(knots));s=np.array([brentq(lambda x:M.meridian_radius(x)[0]-v,S.X,M.END,xtol=4.e-15) for v in r[1:-1]])
-              rx,rxx=M.meridian_radius(s)[1:]
-              out=dict(cap_knots=r);rim=[]
-              for j,n in enumerate(ns):
-                  k=np.array(M.knots(n));out['sk%d'%j]=k
-                  P=np.zeros((len(r),3,n));P[1:-1]=np.stack(M.basis(s,n),axis=1)
-                  P[1:-1,1]/=rx[:,None];P[1:-1,2]=(P[1:-1,2]-rxx[:,None]*P[1:-1,1])/rx[:,None]**2
-                  out['cap%d'%j]=P;rim.append(coord_maps(n,k))
-              a,asx,ass=M.cutoff(M.END-s,.35);ar=-asx/rx
-              P=np.zeros((len(r),3));P[0,0]=1.;P[1:-1]=np.stack((a,ar,(ass-ar*rxx)/rx**2),axis=1)
-              out['affcap']=P
-              return out,rim
-          def sources():
-              previous=Path('spaces/geometry-spaces.npz');fine=Path('fine/coupled-state.npz')
-              assert sha(previous)=='244d228fa488a0916809c4bc3fa90e51de36609ea71279b5443eb98f0492b668'
-              assert sha(fine)=='49345ebbbfde43787fb829a5b826d60bd598e0c3d6b17297b9d8c816c88a93a4'
-              B=np.load(previous);top=np.load(fine);repair=decode_tables()
-              out=np.zeros((2,6,58,114,120))
-              for group,(D,K,N,V,j0) in enumerate([(S.d,S.k,len(S.L0)-1,S.zinit.reshape(1,-1),0),(S.Do,S.Ko,len(S.Lo)-1,S.zold,1),(59,32,57,top['U'],17)]):
-                  basis=[B['g%d_m%d'%(group,m)] for m in range(N+1)]
-                  fixed=repair(basis,D,K);start=0
-                  for axis in range(3):
-                      for m in range(int(axis!=2),N+1,2):
-                          block=V[:,start:start+basis[m].shape[1]];start+=basis[m].shape[1]
-                          for side in range(2):
-                              br=fixed[m].tolist();Z=arb_mat(br[D+1:] if side else br[:D+1])
-                              Y=H.lin(block)*Z.transpose()
-                              for dr,P in enumerate(H.convert(D,m,K,side)):
-                                  c=Y*P.transpose();a=np.array([[H.rnd(v) for v in row] for row in c.tolist()]);out[side,3*dr+axis,m,j0:j0+len(V),:c.ncols()]=a
-                  assert start==V.shape[1],(start,V.shape)
-              for d in (0,1):
-                  assert abs(out[d]).sum((1,3)).max()<.0221
+          def frac(v):
+              a,b=float(v).as_integer_ratio();return [a,b]
+          def up(v):return math.nextafter(float(v.upper()),math.inf)
+          def low(v):return math.nextafter(float(v.lower()),-math.inf)
+          def clock(i,N):
+              s=min(2,i//N);j=i-s*N
+              a,b=[arb(0),arb(1)/4,arb(3)/4,arb(1)][s:s+2]
+              return a+(b-a)*(1-(arb.pi()*j/N).cos())/2
+          def spans(flags):
+              out=[]
+              for i,a in enumerate(flags):
+                  if a:
+                      if out and out[-1][1]==i:out[-1][1]+=1
+                      else:out.append([i,i+1])
               return out
-          def clocks(kn):
-              bounds=[0.,.25,.75,1.]
-              mac=np.array([float(((1-(arb.pi()*i/6).cos())/2).mid()) for i in range(7)]);mac[[0,-1]]=[0,1]
-              ts=np.array([[a if i==0 else b if i==6 else (1-v)*a+v*b for i,v in enumerate(mac)] for a,b in zip(kn,kn[1:])]);fine=np.load('fine/coupled-state.npz')['t']
-              t1=list(map(ex,S.told));t2=list(map(ex,fine));table=np.zeros((len(ts),7,141));parts=[]
-              for i,vv in enumerate(ts):
-                  slab=min(2,int(np.searchsorted(bounds,(vv[0]+vv[-1])/2,side='right')-1));a,b=map(ex,bounds[slab:slab+2]);assert vv[0]>=bounds[slab] and vv[-1]<=bounds[slab+1],vv;parts.append(slab)
-                  for j,tt in enumerate(vv):
-                      t=ex(tt);z=(t-a)/(b-a);rw=H.bern(list(map(ex,S.wt[slab])),z);rw=[s/sum(rw) for s in rw];v=rw+[arb(0)]+H.card(t,t1)+H.card(t,t2);assert sum(map(abs,v))<21
-                      table[i,j]=[H.rnd(x) for x in v]
-              return ts,table,np.array(parts)
-          def main():
-              p=Path('../upper/canonical-physical-393.npz');seed=Path('seed/secant-movie-3.npz');assert sha(p)=='f8d90c0571abd83b687a54009efb7496c28731dbfc262269b6e1b46d6f056a39'
-              z=np.load(p);k=z['fine_knots'];old=z['old_knots'];assert np.array_equal(k[::2],old)
-              f=np.load(seed);ns=[int(f['n']),165,209];ms=[int(f['m']),40,47]
-              coeff=sources();np.savez_compressed('native393-spectra.npz',C=coeff);del coeff
-              bp,right=compile_basis(ns);ts,tab,slabs=clocks(k)
-              bp.update(time=k,stamps=ts,weights=tab,slab=slabs,n=ns,m=ms);np.savez_compressed('native393-basis.npz',**bp);del bp
-              L,cv,_,_=M.V.geometry();F0=M.FullSurface(L,cv,0.);af=[];words=[]
-              for j,t in enumerate(k):
-                  aff=M.affine(L,cv,float(t))-1;co=M.Anchored(F0,M.FullSurface(L,cv,float(t)),np.ones(3)).coeff[:129];ww=np.zeros((2,3,129))
-                  for m in range(129):
-                      for a in range(3):
-                          if m%2==int(a!=2):ww[int(a==2),a,m]=-co[m,int(a==2),a].imag if a==1 else co[m,int(a==2),a].real
-                  if not j:aff[:]=0;ww[:]=0
-                  af.append(aff);words.append(ww)
-                  if not j%64:print('COMPILED_NATIVE_393_BOUNDARY',j,t,flush=True)
-              np.savez_compressed('native393-anchor.npz',waist=words,aff=af)
-              assert np.asarray(af)[:,2].max()==np.asarray(af)[:,2].min()==0
-              src=['native393-spectra.npz','native393-basis.npz','native393-anchor.npz','native393.py','compile393.py']
-              data=dict(exact_cap_rim=right,sha={p:sha(p) for p in src},controls=sha(p),seed=sha(seed),clocks=len(k))
-              w=Path('native393-book.json');w.write_text(json.dumps(data,separators=(',',':'))+'\n');print('CLOSED_NATIVE_393_SOURCE',data['sha'],sha(w),flush=True)
-          main()
-          CLOSED
-          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          python -u compile393.py &
-          child=$!
-          while kill -0 "$child" 2>/dev/null; do
-            for j in $(seq 1 250); do
-              if ! kill -0 "$child" 2>/dev/null; then break; fi
-              sleep 9
-            done
-            if kill -0 "$child" 2>/dev/null; then
-              (
-                cd "$RUNNER_TEMP/readout-repo"
-                until git pull --rebase origin main; do sleep 10; done
-                git diff --exit-code 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
-                echo "READ_HEAD $(git rev-parse origin/main)"
-              )
-            fi
-          done
-          wait "$child"
+          S=raw(Path('scale/global-signed-scale.json'),'bf0a03c17a8158060fce338ee1b17936f56a5475ca6ac6af8639ea9fcb4ace84')['rows']
+          C=raw(Path('cover/global-peak-clock-cover.json'),'7c5fe8f1305b066c246b85d4c347b66992e7ddfd95d13f1808a49142492bd6ad')['slabs']
+          prior=raw(Path('signed/finite-physical-maximum-clearance.json'),'af29f9cef1ec5b2b97d8db0b7cc91a3e7f3e272570455e6062296aedd089d4b7')
+          import numpy as np
+          z=np.load('movie/canonical-physical-393.npz');phase=z['fine_knots']
+          N=3840;T=arb('2.58e-9');bounds=[]
+          for sl in range(3):
+              active=[[any(a<=i<b for a,b in C[sl]['bands'][sg]['integers']) for i in range(192)] for sg in (0,1)]
+              for i in range(N):
+                  l,h=d(S[sl]['lo'][i//3]),d(S[sl]['hi'][i//3])
+                  if not active[0][i//20]:l=max(l,-T)
+                  if not active[1][i//20]:h=min(h,T)
+                  assert l<=h;bounds.append((l,h))
+          def choose(lo,hi):
+              center=2/(2+lo+hi)
+              return int(round(float((center-1)*2**56)))
+          def scale(i):
+              if i in (0,len(bounds)):return 0
+              return choose(min(bounds[i-1][0],bounds[i][0]),max(bounds[i-1][1],bounds[i][1]))
+          nodes=[scale(i) for i in range(len(bounds)+1)]
+          p=[]
+          for i,(l,h) in enumerate(bounds):
+              price=max(max(1-(1+arb(k)/2**56)*(1+l),(1+arb(k)/2**56)*(1+h)-1) for k in nodes[i:i+2]);p.append(up(price*10**9))
+          def box(th):
+              cuts=spans([v>=th for v in p]);news=[]
+              for a,b in cuts:
+                  L,H=clock(a,N),clock(b,N)
+                  idx=[j for j,(x,y) in enumerate(zip(phase,phase[1:])) if not (d(y)<L or d(x)>H)]
+                  news.append([a,b,low(L),up(H),min(idx),max(idx)])
+              return news
+          old=prior['slabs'][0]['remaining'];cols=[[a,b,low(clock(a,N)),up(clock(b,N))] for a,b in old]
+          book=dict(D=2**56,scale_numerators=nodes,global_ppb=max(p),slabs=[max(p[j*N:(j+1)*N]) for j in range(3)],old_global_max_candidates=cols,higher={str(th):box(th) for th in [2.58,2.6054,2.61088,2.7,3.,3.25,3.5,4.]},prices=p)
+          out=Path('common-node-global-scale.json');out.write_text(json.dumps(book,separators=(',',':'))+'\n')
+          print('EXACT_COMMON_SCALE_LIMIT',book['slabs'],cols,book['higher']['2.61088'],hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
+          SCALE
+          python -u aligned.py
       - uses: actions/upload-artifact@v4
         with:
-          name: native-393-closed-basis
+          name: common-scaled-envelope
           path: |
-            ${{ runner.temp }}/data/native393-*.npz
-            ${{ runner.temp }}/data/native393-book.json
-            ${{ runner.temp }}/data/native393.py
-            ${{ runner.temp }}/data/compile393.py
+            common-node-global-scale.json
+            aligned.py
