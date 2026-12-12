@@ -19,3 +19,5 @@
 - [R2575](results/R2575-signed-metric-jets-enlarge-the-true-all-clock-shoulder-core.md) 有号四阶度量差使同一肩点的全时共同内蕴半径超过 .00003587512，核心误差低于 .008941 ppb。
 
 - [R2539](results/R2539-no-complete-real-material-circle-persists-through-a-time-slab.md) 576 径段乘三时段均已严格排除整条实纬圈上的持续特征，两极另有笛卡尔椭圆证书。
+
+- [R2551](results/R2551-global-persistent-directions-project-to-finitely-many-material-labels.md) 原物面三段各自的持续特征投影均为有限点集，576 段的模检验和实纬圈检验均齐。
