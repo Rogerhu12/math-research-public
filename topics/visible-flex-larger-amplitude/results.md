@@ -71,3 +71,5 @@
 - [R2429](results/R2429-the-physical-wave-energy-must-decay-at-a-transverse-parabolic-arc-at-finite-cubic-price.md) 横截抛物弧上两支有限三次压力的实际根为 O(√|K|)，边界处不可改的误差恰为归一化零方向的残差列长。
 
 - [R2403](results/R2403-giving-the-physical-core-a-spectral-tolerance-before-choosing-the-height-compression.md) R2151 高度环四钟。另配核余量，.51953125 宽带核峰可达 .071903 ppb，含过渡时最佳整带仍为 .829435 ppb，另一时 .8125 宽带整峰降到 .456414。
+
+- [R2204](results/R2204-three-exact-marked-mirror-lengths-on-one-complete-thick-sphere-throughout-the-fixed-motion.md) R2151 整球上用连续三轴伸缩保持三条标记镜线的弧长完全不变。真整域误差 <.44 ppm，reach>.33079978，材料位移与像差仍过线。
