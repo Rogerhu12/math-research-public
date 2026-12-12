@@ -365,3 +365,5 @@
 - R940 已证明 [T18全时610及六真网](results/R940-six-synchronized-meshes-and-two-simultaneous-witnesses-on-the-degree-eighteen-sphere-motion.md) 同原固定混合g，D₀<2.98824、管≥.298832；t=.99962092材>.3000075180D₀且去标>.00004500522D₀，中时去标>.01458523D₀。续同靶1 ppm和精化。
 
 - R940 [饱和法管上的有限共形扰动](results/R940-one-sided-variations-on-a-planar-disk-keep-the-full-original-reach-and-diameter-of-a-closed-sphere.md)在原闭球的实平片及镜像上严格保整管与直径。[649时实际面积、总平均曲率和三镜周长](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md)给十八次及三次后继的面积价16.0639与9.09652 ppm（数值）；全物平行修正的同靶谱分别增到4691及7835 ppm。
+
+- R940 已证明 [任意有限点整时精确共形控制](results/R940-uniform-simultaneous-prescription-of-finitely-many-conformal-factors-throughout-a-moving-sphere.md) 固定管和因子界，三镜轨道任意连续小改δ，环境C²价O(√δ)，零改时定住；不需时间模。待全域同靶下降与几何余。

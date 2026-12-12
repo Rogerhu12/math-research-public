@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：d96859936fdd777ae8c03d769a7a9f2b546db28e。
+最近已读公开根与本题 README 的提交：e795700cf1572e170ec2fba0fc95a1e213375651。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [七层五姿同中面](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#seventh-correction-on-the-same-five-sphere-center) 同一选择网3.225→2.901 ppm、两动姿焦<.995，腰差.8964516174。续第八层和漏峰检查。
 
-[有限点共形控制无例外](results/R940-a-failure-of-finite-conformal-control-forces-a-planar-disk-which-supplies-the-missing-second-variations.md) 三镜C¹,¹球任意有限独立点因子可动。一变不满则实二极Codazzi迫平盘，盘内二变正锥满。续全时近核与固定靶。
+[任意有限点整时精确共形控制](results/R940-uniform-simultaneous-prescription-of-finitely-many-conformal-factors-throughout-a-moving-sphere.md) 固定管和因子界，三镜轨道任意连续小改δ，环境C²价O(√δ)，零改时定住；不需时间模。待全域同靶下降与几何余。
 
 [同靶六十五实姿](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#sixty-five-sampled-whole-positions-with-the-seventeen-position-metric) 新24内姿选网峰≤128.458 ppm，4–6、6–9两隙三次<109 ppm焦<.997，余隙仍有失败。续真实短弦。
 
