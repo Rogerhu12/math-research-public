@@ -798,6 +798,12 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
                     if len(mirrors)!=1 or len(cylinders)!=1:raise ValueError('the two prior complete physical fields are required')
                     parent=restore_mirror_bands(current_world,mirrors[0].parent,merit)
                     parent=restore_cylindrical_field(parent,cylinders[0].parent,merit)
+                    if config.get('join_true_initial_jets_through_a_positive_metric_and_shape_transition'):
+                        import r940_replace_the_measured_fifth_sphere_metric_and_focal_hotspots_by_slow_positive_initial_surface_germs as localized
+                        stored=[p for p in local_files if p.parent.name=='complete-conical-material-cap']
+                        if len(stored)!=1:raise ValueError('one independently priced conical fifth-sphere archive is required')
+                        parent,selected=localized.restore_cone(parent,stored[0],merit)
+                        return localized.run(parent,selected,grid,cylinder,contact,r,out/'positive-initial-germs',times,win,merit)
                     obj=apply_disks(parent,grid,cylinder,contact,r,out/'complete-conical-material-cap',merit,times,O,C,win,bounds,ruled=float(az),conical=True)
                     records['actual cone coefficients and whole-cap independent costs']=[(v['model'],v['norm'],v['peak']) for v in obj['independent']]
                     (out/'whole-cap-cone-and-both-recovered-auxiliary-surfaces.json').write_text(json.dumps(records,separators=(',',':')))
