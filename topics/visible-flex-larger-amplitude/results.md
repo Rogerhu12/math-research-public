@@ -53,3 +53,5 @@
 - [R2562](results/R2562-matrix-power-newton-on-the-same-higher-b-position-space.md) 同一高层位置空间用完整谱幂 Hessian，最差 .038201 ppb，.951 末四步反升，六个末步为零。
 
 - [R2566](results/R2566-two-fixed-b-meshes-with-twenty-six-and-thirty-eight-positive-clocks.md) B 固定初面从 26 增至 38 个正时刻，实物两级峰值 1.885540→.441836 ppb，两处新高峰由最后加权步放大。
+
+- [R2529](results/R2529-pure-angular-certification-and-radial-costs-for-the-material-speed-repair.md) 纯角小量足以全时解材料角速方程，径向项仅需有界，给出全部二喷代价。
