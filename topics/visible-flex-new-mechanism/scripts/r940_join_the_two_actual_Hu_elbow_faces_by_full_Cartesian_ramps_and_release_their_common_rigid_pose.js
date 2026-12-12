@@ -19,14 +19,14 @@ function buildClosedHuScrewTransition(base, balanced, openScrew, time, options) 
       dh=nearSign*(30*f*f+3*bias*f*f*df)/width;
       ddh=(60*f*df+bias*(6*f*df*df-6*f*f))/(width*width);
     }
-    const far=h===0?null:screw.at(v);
+    const far=distance<=0?null:screw.at(v);
     return {J,at(s){
       const a=K*s,cc=Math.cos(a),ss=Math.sin(a),x2=-p.s*p.curvature[0],z2=p.c*p.curvature[0];
       const start=[[(K===0?s:Math.sin(a)/K)-ss*p.x,(K===0?0:2*Math.sin(a/2)**2/K)+cc*p.x,p.z],
         [j*cc,j*ss,0],[-ss*p.c,cc*p.c,p.s],[-K*j*ss,K*j*cc,0],[-K*p.c*cc,-K*p.c*ss,0],[-ss*x2,cc*x2,z2]];
       if(!far)return start;
       const target=far.at(s).map(rotate);target[0][1]+=shift;
-      if(h===1)return target;
+      if(distance>=width)return target;
       const del=target.map((row,i)=>row.map((z,k)=>z-start[i][k]));
       const jet=start.map((row,i)=>row.map((z,k)=>z+h*del[i][k]));
       for(let k=0;k<3;k++){
@@ -161,7 +161,7 @@ function repairActiveHuSurfaces(physics,maker,coeff,limits){
 function evaluateHuCartesianFilm(base,balanced,openScrew,build,seed,t){
  const options={...seed.options,pitch:t*seed.options.pitch,yaw:t*seed.options.yaw,shift:t*seed.options.shift+(seed.options.shiftSine??0)*Math.sin(Math.PI*t)};
  const surface=build(base,balanced,openScrew,t,options),width=options.cut*base.bend;
- const old=balanced.make(0,22), n=(seed.nd+1)*(seed.md-5);
+ const n=(seed.nd+1)*(seed.md-5);
  return {at(v){
    const descriptor=surface.at(v),sign=v<=base.straight+base.bend+base.straight/2?1:-1;
    const y=(sign===1?v-base.straight:base.period-v)/width;
