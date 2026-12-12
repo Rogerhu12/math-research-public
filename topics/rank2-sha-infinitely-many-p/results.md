@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2311（An exact dyadic denominator from positive original theta derivatives at the minimum two-type weights）**。一个正的平方和仅用 $O(X)$ 个原截面真导数，最大权至多 $(2X+1)(2X)^j$，每个主角素数恰用最小权。整个约分分母的平方根恰为 $\prod_{X<p\le2X}p^{(j+1-t_p)_+}$，无外因子或筛分数操作。预筛后的共同乘子对数高度 $O(X/\log X)$。[完整证明](results/R2311-an-exact-dyadic-denominator-from-positive-original-theta-derivatives-at-the-minimum-two-type-weights.md)。
+
 - **R2310（A uniform bound for unit norm indices in all bounded-degree unramified extensions of the CM tower）**。固定 $p$ 的所有野层及所有度至多 $D$ 的未分歧 Galois $p$ 扩张，整个单位范数指数统一有界，深层域均从有限批旧域基变。正常权的单位范数性可由同一固定旧层的范数判定。标记初等扩张中，每个权的普通有理 Iwasawa 模新增 $\Gamma$ 初等因子相同。[完整证明](results/R2310-a-uniform-bound-for-unit-norm-indices-in-all-bounded-degree-unramified-extensions-of-the-cm-tower.md)。
 
 - **R2309（Linear weight precision for the entire two-type band and a sharp sampling bound）**。用两个固定截面的真整导数组成非负平方和，整个约分分母的平方根恰为 $\prod_{X<p\le2X}p^{(M-t_p)_+}$。任意深度 $M$，最大权从单权的指数规模降至 $(2X+1)M(1+O(1/X))$，每项仅用连续窗口。任意整级数样本模型下，最大权相对最优至 $O(1/X)$，$M+1<X$ 时精确最优。[完整证明](results/R2309-linear-weight-precision-for-the-entire-two-type-band-and-a-sharp-sampling-bound.md)。

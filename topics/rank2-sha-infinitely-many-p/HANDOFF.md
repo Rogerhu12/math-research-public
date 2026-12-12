@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：79a79a7ff53bf9a3fff7f52ac5043fb6676e1e80
+最近读过的提交：75a6779a09b707797e2441cc696ecab3cad06e9e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2308：Minimal simultaneous removal of the K3 residue and two-dimensional coefficients in the top Hasse principle
-
-唯一剩余见证在每个闭点的 hensel 局部函数域为零。任意有限多剩余同时主化的最小泛有限度恰为各阶最小公倍数，固定函数开根达到。单类另有次数为周期的常数域，大周期时点域与两点的 adelic 除点域无交。Kato–Jannsen 和循环范数剩余给二维模 $p$ 系数顶次 Hasse 注入，故原残余与所有这类一阶元素的杯积恒零。[完整证明](results/R2308-minimal-simultaneous-removal-of-the-k3-residue-and-two-dimensional-coefficients-in-the-top-hasse-principle.md)。
-
 ### R2309：Linear weight precision for the entire two-type band and a sharp sampling bound
 
 用两个固定截面的真整导数组成非负平方和，整个约分分母的平方根恰为 $\prod_{X<p\le2X}p^{(M-t_p)_+}$。任意深度 $M$，最大权从单权的指数规模降至 $(2X+1)M(1+O(1/X))$，每项仅用连续窗口。任意整级数样本模型下，最大权相对最优至 $O(1/X)$，$M+1<X$ 时精确最优。[完整证明](results/R2309-linear-weight-precision-for-the-entire-two-type-band-and-a-sharp-sampling-bound.md)。
@@ -41,3 +37,7 @@
 ### R2310：A uniform bound for unit norm indices in all bounded-degree unramified extensions of the CM tower
 
 固定 $p$ 的所有野层及所有度至多 $D$ 的未分歧 Galois $p$ 扩张，整个单位范数指数统一有界，深层域均从有限批旧域基变。正常权的单位范数性可由同一固定旧层的范数判定。标记初等扩张中，每个权的普通有理 Iwasawa 模新增 $\Gamma$ 初等因子相同。[完整证明](results/R2310-a-uniform-bound-for-unit-norm-indices-in-all-bounded-degree-unramified-extensions-of-the-cm-tower.md)。
+
+### R2311：An exact dyadic denominator from positive original theta derivatives at the minimum two-type weights
+
+一个正的平方和仅用 $O(X)$ 个原截面真导数，最大权至多 $(2X+1)(2X)^j$，每个主角素数恰用最小权。整个约分分母的平方根恰为 $\prod_{X<p\le2X}p^{(j+1-t_p)_+}$，无外因子或筛分数操作。预筛后的共同乘子对数高度 $O(X/\log X)$。[完整证明](results/R2311-an-exact-dyadic-denominator-from-positive-original-theta-derivatives-at-the-minimum-two-type-weights.md)。
