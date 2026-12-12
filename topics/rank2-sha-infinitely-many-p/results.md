@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2206（The full local balls of actual reference changes with the target fixed and their global rational realization）**。固定 $C$ 和原始中心，实有理 CM 多项式参考变化在每处恰取 $Z(1)+p^{B_p(s)+\mu_p}\mathbf Z_p$。用 Hensel 和弱逼近同时实现全部准许有理数。只需改动任意指定的 $\max d_p$ 个正权比率且不能更少。惯性与 19 均有 $\mu_p=0$。未校准读数最简分母完整留在校正差内。[完整证明](results/R2206-the-full-local-balls-of-actual-reference-changes-with-the-target-fixed-and-their-global-rational-realization.md)。
+
 - **R2201（Optimal capitulation for paired mixed elementary divisors by frozen tame axes）**。固定曲线的独立通常类每阶成对时，在一个双生成元、$p$ 处分裂的反圆分驯分歧平面中达到最低新增秩 $\sum_i(p^{m_i}-1)$。所有共同截断及各条真循环轴的整个限制核恰是指定截断，旧点与各轴真迹整格直和。涵盖完整 $\Sha[p^M]$。[完整证明](results/R2201-optimal-capitulation-for-paired-mixed-elementary-divisors-by-frozen-tame-axes.md)。
 
 - **R2205（Torsion witnesses for arbitrary Weil–Châtelet classes in geometric powers of the fixed curve）**。固定 $E_{225}$ 的任意 $\mathrm{WC}[p]$ 子空间由一个几何幂中的有理挠点同时见证。分裂 $p$、$2d\le p$ 时精确最小维数 $1+2d(p-1)$。惰性单类 $p^2-p+1\le g_{\min}\le p^2$，相对 Sylow 阿贝尔时精确 $p^2$。次数 $p$ 的通常分裂域给每一独立类一个本原的迹零新点。[完整证明](results/R2205-torsion-witnesses-for-arbitrary-weil-chatelet-classes-in-geometric-powers-of-the-fixed-curve.md)。
