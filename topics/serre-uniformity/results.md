@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-no-new-torsion-in-any-full-projective-auxiliary-tower**](results/R2119-no-new-torsion-in-any-full-projective-auxiliary-tower.md) 已证明。任意满射影辅助素数 r≥5 的全部幂次射影域之合成上，原 Jacobian 无任何新增挠点。对任一满足好素数 Eichler–Shimura 关系的有理模 Jacobian 或商，挠点至多降到行列式二次域合成。用行列式一的对合与幺幂元分别处理奇部与二部。
+
 - [**R2119-all-positive-rational-torsion-on-the-one-line-curve-away-from-six**](results/R2119-all-positive-rational-torsion-on-the-one-line-curve-away-from-six.md) 已证明。整个单线 Jacobian 的正号有理挠在 6 外恰为 D₊ 生成的循环群。两处满基上的变换与尖点首项比较给出 Borel 空间维数上界，无需预设 U_r 本征值。
 
 - [**R2119-excluding-positive-r-new-eisenstein-systems-in-characteristic-p**](results/R2119-excluding-positive-r-new-eisenstein-systems-in-characteristic-p.md) 已证明。任意辅助 r≥5、r≠p，正号 r-new 的 r 与 rp² 权二新形式均无剩余特征 p 的次数系统。由中间尖点严格分母界和 Hasse 除法推得；从而对偶新核正号在 6 外全部有理挠阶恰为 gcd(e,r+1)′。
