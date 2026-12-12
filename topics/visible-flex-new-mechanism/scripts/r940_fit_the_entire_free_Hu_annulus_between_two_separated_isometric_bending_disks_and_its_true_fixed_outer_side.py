@@ -164,9 +164,9 @@ def restore(c,folder,make,rad,m):
     return base,frame,int(abs(orbit[0])),dict(radii=selected['radii'],gain=win['gain'],controls=win['coefficients'])
 
 
-def rolling_support_cuts(world,controls,H,rad,frame,knots,times):
+def rolling_support_cuts(world,controls,H,rad,frame,knots,times,kernel):
     """Choose real movable marks for the support planes forced by the protected inward balls."""
-    pmax=lam*a;ymax=mu*a
+    pmax=lam*a;ymax=float(kernel.mu)*a
     angles=np.arange(40)*(2*np.pi/40);cp,sp=np.cos(angles),np.sin(angles)
     ring=np.r_[0.,.5,1.]
     px=np.ravel(ring[:,None]*pmax*cp);yy=np.ravel(ring[:,None]*ymax*sp)
@@ -179,9 +179,8 @@ def rolling_support_cuts(world,controls,H,rad,frame,knots,times):
     if not len(ids):raise ArithmeticError('positive annular chord weights missing')
     allidx=np.arange(H.shape[1]);rows=[];values=[];record=[]
     for t in times:
-        h=clock(t,knots);p=step(t);k=2.1*(1.-p);z=.315+.585*p*p
-        X=np.c_[px*np.sinc(k*px/np.pi),yy,z+.5*k*px**2*np.sinc(k*px/(2*np.pi))**2]@frame.T
-        N=np.c_[-np.sin(k*px),np.zeros(len(px)),np.cos(k*px)]@frame.T
+        h=clock(t,knots)
+        X,N=kernel.coordinates(px,yy,t,frame)
         required=np.max(np.abs(X@D.T)+.27*(1.-np.abs(N@D.T)),axis=0)
         active=np.flatnonzero(required>1.351295+1.e-8)
         if not len(active):continue
@@ -252,8 +251,12 @@ def run(c,folder,make,geometry,saved):
     previous=list(folder.rglob('annular-Bernstein-world-between-the-two-rigidly-certified-macro-Hu-disks.json'))
     if len(previous)>1:raise ValueError('ambiguous previous annular shape')
     resumed=bool(previous)
-    cert=exact.proof()
-    if resumed:cert.update(exact.simultaneous_clock())
+    kernel=None
+    if resumed:
+        import r940_unroll_two_parallel_leg_Hu_cores_through_complete_isometric_ruled_planes_with_a_uniform_normal_tube as kernel
+        cert=kernel.certificate()
+    else:
+        cert=exact.proof()
     _,_,disks,_=core.restore(c,folder,make)
     raw=json.loads(next(folder.rglob('changed-hu-caps-from-the-opposite-label-chord-and-moving-entire-core.json')).read_text())
     rad=np.unique(np.r_[np.linspace(.003,1.058,69),np.linspace(a,b,48),saved,core.reg.rad,
@@ -266,11 +269,11 @@ def run(c,folder,make,geometry,saved):
     times=np.unique(np.r_[knots,np.rint(3*S*(knots[1:]+knots[:-1])/2).astype(int)/(3*S)])
     cache={};path=c['out']/'annular-Bernstein-world-between-the-two-rigidly-certified-macro-Hu-disks.json'
     if resumed:
-        path=c['out']/'synchronized-Hu-disks-and-an-annulus-priced-against-the-initial-short-chord-network.json'
+        path=c['out']/'new-parallel-leg-Hu-disks-and-their-true-annulus-on-the-returned-initial-chord-network.json'
     def base(t):
         t=float(t)
         if t not in cache:
-            oldworld=orig(t);inside=disk(mat,t,frame,simultaneous=resumed)
+            oldworld=orig(t);inside=kernel.disk(mat,t,frame) if resumed else disk(mat,t,frame)
             cache[t]=(scalar_times(P,oldworld)+scalar_times(Q,inside),.5*(oldworld[0]+inside[0]))
         return cache[t]
     co=np.zeros((len(knots),K,3));chosen=[]
@@ -313,7 +316,7 @@ def run(c,folder,make,geometry,saved):
             g=net.network(ref,rad,m,a,hard)
             cut,residual,graph_price,graph_info=graph_cut(g,terminal,ref,H,knots)
             result.setdefault('initial_endpoint_networks',[]).append(graph_info)
-            support,deficit,support_info=rolling_support_cuts(world,co,H,rad,frame,knots,times)
+            support,deficit,support_info=rolling_support_cuts(world,co,H,rad,frame,knots,times,kernel)
             result.setdefault('inward_ball_supports',[]).append(support_info)
             A=vstack((A,cut,support));values=np.r_[values,residual,deficit];kinds=np.r_[kinds,4,np.full(len(deficit),5)]
             scale=np.r_[scale,1.,1.]
