@@ -27,3 +27,5 @@
 - [R2898](results/R2898-ten-changed-positions-and-both-longer-outer-tubes.md) 改后初面五条运动通过十个达标整球，保住四次真峰下降。两外侧厚度扩至 [0,81/256]、[.776,1]，后者除 .951 附近。
 
 - [R2633](results/R2633-two-or-four-signed-contacts-determine-the-optimal-common-metric-at-a-material-point.md) 最优公共度量的相对谱峰由同向两接触或交替四接触定值，四条有时必需。
+
+- [R2819](results/R2819-one-whole-time-motion-passes-the-sparse-shell-systems-through-level-289.md) 同一 R2151 全时运动通过 R2870 第 3 至 289 级，三段下弦阈值 .003438764、.002616714、.002376743。
