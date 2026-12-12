@@ -353,5 +353,6 @@
     "ab3f2d5cc20eb3d1acb6f75851ef9f18735cce3d6a1b3a7e6a4d330f9104efee"
   ],
   "arc_archive": 16611555276,
-  "arc_digest": "5d7100df2503b853b3180d8feacbe20504fc678f218cc7e4b1054c09da853fb6"
+  "arc_digest": "5d7100df2503b853b3180d8feacbe20504fc678f218cc7e4b1054c09da853fb6",
+  "archive_member": "port-j.npz"
 }
