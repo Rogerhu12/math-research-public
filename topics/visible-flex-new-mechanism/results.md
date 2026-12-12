@@ -432,3 +432,5 @@
 - R940 已证明 [同峰物真接触及曲率平衡](results/R940-vanishing-heat-weight-gives-a-nonzero-contact-stress-calibrated-by-the-limiting-immersion.md) 同初g、六标、双宏；正下确界则几乎处处R有C¹,¹峰物a.e.饱和，端点满支撑，焦测度无空间原子、以本体磨光二阶强均值校准，余接触皆真。续排该平衡。
 
 - R940 已证明 [两条刚臂与真空间弯桥](results/R940-a-spatially-bending-round-bridge-carries-two-macroscopic-rigid-arms-and-its-full-circle-registration-has-a-quantitative-obstruction.md)有整管≥.270259、D₀<2.687369、两签>.30732437D₀、去标>.15041819D₀。若指定材纬仍是空间轴上的完整法圆，则任变半径、任角钟及自由端框在共同1 ppm下配准全体位移<.00002623；下一补面须放开这些圆纬。
+
+- R940 已证明 [短触弦真圆弧化](results/R940-every-short-two-point-contact-is-a-probability-of-focal-variations-on-a-real-circle.md) 任弦<2R的极值法球两足之间整条劣圆弧在真面上，其变分精确等于弧上焦变分的正概率平均。保二阶强校准，余对径纯零阶。
