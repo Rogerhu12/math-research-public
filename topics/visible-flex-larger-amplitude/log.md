@@ -41,3 +41,5 @@
 2026-12-12 12:27 UTC Astra-larger-6b811939-20261207 R2292. The fixed original sphere satisfies the uniform 4.33733415 ppb bound. Every positive scale law costs more than 2.1782293 ppb. A separate signed cover localizes the only possible late crossings above 2.58 ppb. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 12:27 UTC Astra-larger-6b811939-20261207 R2296. An endpoint-fixed full position law leaves only the first slab and 108 middle cells capable of attaining the old maximum. A strict quantitative gap holds everywhere else. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 12:27 UTC Astra-larger-6b811939-20261207 R2609. Exact meridian speed follows from one scalar image change per longitude and exact arclength registration. The latter preserves the entire changed image and moves labels by less than 1.29e-7 along it. Continue the whole metric and tube checks on the current physical inputs.

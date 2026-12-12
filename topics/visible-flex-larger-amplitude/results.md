@@ -29,3 +29,5 @@
 - [R2292](results/R2292-the-fixed-original-movie-has-full-time-relative-metric-error-below-4337335-ppb.md) R2151 原球全时上界 4.33733415 ppb，端点不动的实伸缩全时上界 4.32862769 ppb。两个上界不判定实降。末四分之一仅剩负肩部十一盒。
 
 - [R2296](results/R2296-a-finite-physical-step-excludes-the-last-quarter-and-eighty-four-middle-time-cells-from-the-global-maximum.md) 原球显式伸缩保持端点，全时峰值不增。末四分之一和中间 84 个完整时间胞都比原全时峰低至少 .00272847 ppb。
+
+- [R2609](results/R2609-exact-meridian-speed-by-a-pointwise-horizontal-image-change-and-arclength-registration.md) R2151 整时实物水平变形和弧长回配精确保持经度线速度。每根半子午线的标量解唯一，回配位移 <1.29e−7。全时管径只需另外两条加权导数界。
