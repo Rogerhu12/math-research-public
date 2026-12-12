@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-dyadic-normalizer-at-eight-and-the-original-pole-equation**](results/R2119-a-dyadic-normalizer-at-eight-and-the-original-pole-equation.md) 已证明。在八阶非裂标记上保留任意有理分母，分母必为 z^{8P}，z 的素因子均为 ±1 mod8。每个大异常 Cartan 域的奇分歧只在 1,3 mod8，二处惰性。若有一个大异常素数为 1 mod3，则同一参数给出两个原始 (2,6,P) 方程之一。
+
 - [**R2119-the-integral-adelic-index-and-the-forced-ternary-row**](results/R2119-the-integral-adelic-index-and-the-forced-ternary-row.md) 已证明。整 j 的充分大异常曲线满足 [GL₂(Ẑ):G]=cPφ(P)，2≤c≤84。若 j 为立方，则 c 只能为 12、36、48，特别包括有异常素数 s>37 且 s≡1 mod3 的情形。这里 P 是全部大于 37 的非满素数按实际深度组成的乘积。
 
 - [**R2119-the-exact-adelic-index-up-to-a-finite-list-of-small-factors**](results/R2119-the-exact-adelic-index-up-to-a-finite-list-of-small-factors.md) 已证明。若非 CM 原曲线有一枚充分大非满素数，P 是所有大于 37 的非满素数按实际非裂深度组成的乘积，则完整 adelic 指数等于 c Pφ(P)，其中 2≤c≤504。给出必要的有限小因子表及全部大素局部像。每个大异常素数的局部像恰为达到的正规化子层的全逆像。

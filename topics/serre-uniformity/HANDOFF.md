@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：548866e3acd8a79ffa2c74c870b33b0383fe255a。
+最近读过 README 的提交：5baa515ba13e09df0abe44159736046f1f8d9386。
 
 ## 近期已证明
+
+- [**R2119-a-dyadic-normalizer-at-eight-and-the-original-pole-equation**](results/R2119-a-dyadic-normalizer-at-eight-and-the-original-pole-equation.md) 已证明。在八阶非裂标记上保留任意有理分母，分母必为 z^{8P}，z 的素因子均为 ±1 mod8。每个大异常 Cartan 域的奇分歧只在 1,3 mod8，二处惰性。若有一个大异常素数为 1 mod3，则同一参数给出两个原始 (2,6,P) 方程之一。
 
 - [**R2119-the-integral-adelic-index-and-the-forced-ternary-row**](results/R2119-the-integral-adelic-index-and-the-forced-ternary-row.md) 已证明。整 j 的充分大异常曲线满足 [GL₂(Ẑ):G]=cPφ(P)，2≤c≤84。若 j 为立方，则 c 只能为 12、36、48，特别包括有异常素数 s>37 且 s≡1 mod3 的情形。这里 P 是全部大于 37 的非满素数按实际深度组成的乘积。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-exact-rational-adelic-image-and-the-intersections-of-any-two-division-levels**](results/R2119-exact-rational-adelic-image-and-the-intersections-of-any-two-division-levels.md) 已证明。一枚充分大异常素数下，整个有理 adelic 像相对于实际各局部像直积，仅受二挠符号与每个奇非裂外号的行列式关系限制。给出任意两层分点域的精确交。大异常 p 的整塔与全部补塔恰交于 K_p，缺陷四时恰交于 K_p(√−p)。二次扭的整个像不变。
 
-- [**R2119-all-division-towers-are-simultaneously-independent-over-the-abelian-closure**](results/R2119-all-division-towers-are-simultaneously-independent-over-the-abelian-closure.md) 已证明。存在绝对 B。只要非 CM 有理曲线有一个超过 B 的非满素数，它在阿贝尔闭包上的全部分点像就是各个素数塔像的直积，二、三及所有小素数均无例外。最后用三处局部分歧区别二挠三次域和九挠切线三次域。
-
 ## 当前缺口和工作文件
 
-该表留下最小指数以及 P=p 的可能性。非整分支仍有正亏格小层和多尖点，必须用原曲线额外条件控制。
+两条方程容许 z 无界。整性假设下已排除八阶标记与真实立方的共存，有理分母时仍须排除。
 
-对八层非裂标记给出显式分母幂与分歧素数限制，并研究能否应用统一的整数方程方法。
+对有理立方条件确定准确的固定 Mordell 曲线，并做完整的二下降。
 
-全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。各素数塔在阿贝尔闭包上已完全分离。当前须处理单塔的局部互反、变动导子与高度比较。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地执行环境中断，暂以远程方式逐条提交，恢复后接回部分克隆。
+全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。各素数塔在阿贝尔闭包上已完全分离，指数已归为实际非裂深度乘积的欧拉函数公式。须排除该乘积无界，尤其是单个大素数的情形。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本次断线期间的五项结论已逐项远程快进提交，现已恢复部分克隆并同步。
