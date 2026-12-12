@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：ed5743c8c090b6e838006f039ce6c555eac28293。
+最近读过 README 的提交：f29e712deaf1b527ba0191bbd8b5d8fa8abe541d。
 
 ## 近期已证明
+
+- [**R2119-cancellation-of-the-fourth-convolution-term-and-split-prime-supply-beyond-the-first-eighth**](results/R2119-cancellation-of-the-fourth-convolution-term-and-split-prime-supply-beyond-the-first-eighth.md) 已证明。在归一化的早期分裂素数供应问题中，证明 2 处卷积对数的四次项成对消去，再用两个三次交叠项将稀疏性所需区间缩至 (0,9/80)。实际增强乘积超过 D^{1/4+ε} 时，每个极限测度在归一化 (0,9/20) 间均有正质量。
 
 - [**R2119-half-power-rank-at-every-actual-curve-and-matched-classes-of-both-real-signs**](results/R2119-half-power-rank-at-every-actual-curve-and-matched-classes-of-both-real-signs.md) 已证明。不论 j 整性、类数或极点个数，每条原异常曲线在有理双切指定的多二次域上都有至少 p^{1/2−o(1)} 的秩。整 j 时在复共轭的正负两部分各有这么多来自实际匹配的模 p 独立有理点。非整时若模 p 秩丢失，则分母必须有至少 p^{3/2−o(1)} 个不同素因子，且高度几乎全由分裂极点承担。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-exact-first-local-term-of-the-rational-contact-at-every-true-pole**](results/R2119-the-exact-first-local-term-of-the-rational-contact-at-every-true-pole.md) 已证明。非整 j 时除 O_η(p^η) 个 2p 图极化外，有理接触差的第三投影非挠。在每个真极点 q，其二倍的 Tate 代表 u 满足 v_q(u−1)=min(⌊n/2⌋,l₁,l₂)·(−v_q(j))/p。用对数微分在两条短平行边的乘法常数消去全部低阶误差，比较两个首项。无需可提升假设。
 
-- [**R2119-the-sharp-quarter-power-bound-for-the-entire-common-ideal-fibre**](results/R2119-the-sharp-quarter-power-bound-for-the-entire-common-ideal-fibre.md) 已证明。普通类群共值理想障碍的精确临界指数为 1/4，允许任意非单位共同值。对整坐标的高次多重线性式，抽出部分槽位换成列乘积理想的两条短基向量，保持列整除和其余位置的模 P 降秩。达界构造证明只靠此假设不能再降。
-
 ## 当前缺口和工作文件
 
-实际字符可随极化改变，故这里没有在一个固定次数域上违背秩上界。即使字符很多，也需限制它们同时给出的匹配类或分歧。有限极点高度分散时的残余秩还未无条件确定。
+极限素数测度的支撑可逼近零，此时截断低次卷积不再充分。还要利用实际分裂素数的迹约束，或引入不同于单次理想计数的解析输入。
 
-比较所有匹配类在共同 p 分点域上切出的不分歧扩张及接触字符分歧。追踪在每个原点必须同时满足的局部条件。
+检查带符号的 Euler 乘积互逆关系和短迹方程。并用全部实际双切秩给出共同域上的类群条件。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
