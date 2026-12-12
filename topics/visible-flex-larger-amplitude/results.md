@@ -89,3 +89,5 @@
 - [R2286](results/R2286-one-common-reference-and-a-complex-root-test-for-the-entire-time-continuum.md) 正曲率分量只需在一小开片核验全时二型复根为简单弧。配合椭圆延拓及抛物界条件，得到整段共参考设计的全域真物面度量切锥；新初面仍需冻结验收。
 
 - [R2287](results/R2287-the-exact-two-ray-relative-spectral-oracle.md) 两条渐近射线的点态谱范数最小化有显式投影式和对偶支持张量。R2291 已给出实物与理想波两组误差。
+
+- [R2303](results/R2303-a-common-physical-height-strip-on-eight-complete-sampled-spheres.md) 八个完整离散球面上可取同一高度带 .073<z<.323，实测 K<−.05 且两渐近方向单位竖分量绝对值均大于 .05。
