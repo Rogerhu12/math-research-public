@@ -337,3 +337,5 @@
 [十阶闭球四次物形与材图修正](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#signed-material-motion-and-the-unmarked-gap-on-the-four-step-sphere)在同一末相严得双标>2.13495863/2.61463232、去标>.19923633；全时独立焦搜索.993609，初径<7.10337419。[原联合六次终球的横跨材剪](results/R940-the-oriented-tangent-differential-of-a-prescribed-material-normal-has-a-regular-reconstruction-and-a-finite-winding-test-across-parabolic-folds.md#a-certified-material-passage-on-the-joint-terminal-sphere)保指定标点，显式可积幅<.198598546；同环有向下限>.08009628。
 
 - [双坡缓帽实际正径与经度两重注册](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#完整正径与经度重标的独立复价)。倍率 .4 令独网谱2.54930819降到2.48952234，另付焦、普通足、两签。
+
+- R940 已证明 [整时焦区间及自动闭极](results/R940-a-common-curvature-interval-for-the-entire-motion-and-automatic-closure-of-the-cartesian-pole-jet.md) 两个材函数驱动连续时间族。正横曲率下全时焦检为一个开区间；终端K正常数及标量正则限、竖速正等推出单绕与笛卡尔二喷。求贯通的控制。

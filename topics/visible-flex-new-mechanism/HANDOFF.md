@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：56097860b0e578a74da2815861cb38e99cddc634。
+最近已读公开根与本题 README 的提交：4c26af0791904d121abe44f60db2be11fad9ce74。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [五姿腰带回接](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#a-two-jet-preserving-normal-correction-on-the-outer-part-of-the-first-span) 带宽5/64内谱1.30e−12、内焦.98498，法向修正使回接焦1.10406→.98987、谱.00051519。接中间时刻。
 
-物理三次插值的焦峰在肩部，详见 open。
+[整时焦区间及自动闭极](results/R940-a-common-curvature-interval-for-the-entire-motion-and-automatic-closure-of-the-cartesian-pole-jet.md) 两个材函数驱动连续时间族。正横曲率下全时焦检为一个开区间；终端K正常数及标量正则限、竖速正等推出单绕与笛卡尔二喷。求贯通的控制。
 
 [前十行加到87波](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#extra-waves-supported-on-ten-radial-controls-of-the-five-real-disks) 五姿独网谱.00029363，真腰1.05829。加腰接触与共同尺度。
 
