@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-unary-theta-and-cartier-test-for-both-angular-trace-signs**](results/R2119-a-unary-theta-and-cartier-test-for-both-angular-trace-signs.md) 已证明。任一单符号权 2p+3/2 尖点形式，可经匹配二次符号的一元 theta 与 Cartier 单射到整权 p+1，超奇异值给出精确公式。尤其任一非平方 d 可测惰性核。
+
+仍需由整权映射的非消失反推一阶角向系数非零，处理可能的 Hecke 重数。 比较两种符号所得整权矩阵，处理实际商域的剩余爱森斯坦符号。
+
 [**R2119-bounded-sign-rank-and-a-common-frobenius-pattern-at-transition**](results/R2119-bounded-sign-rank-and-a-common-frobenius-pattern-at-transition.md) 已证明。非立方近二次时所有实际字段数绝对有界，至少四个各有 P^c 总层，M 必由大字段奇乘积给出。q≤T^(6/7+c) 的非零真迹在删去坏支撑后迫所有符号全正。
 
 需在固定有限符号群中排除 M 负号跳变，或推出短真迹在某个实际域不分裂。 按符号分拆小导子范围的三循环乘积，分析四循环对数密度，继续角向矩。
