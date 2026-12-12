@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2283（The regulator index at nonprimitive auxiliary pairs and a circle limit for the usual primary group）**。双 Jordan 位的松弛局部像给出横截群精确长度。真实点矩阵残余秩至少一时，原混合矩截断赋值 $\min(e,h_p+2v_p\det U)$，无须假定通常群有限。删去全部真点筛、固定已知 $5$ 锚后，随深度增大，真角在有限时趋圆周均匀分布，在无限时恒为四个本原五次根。[完整证明](results/R2283-the-regulator-index-at-nonprimitive-auxiliary-pairs-and-a-circle-limit-for-the-usual-primary-group.md)。
+
 - **R2282（A square index formula and sharp growth for the finite twist primary in every full reflection field）**。任一全谱反射域上，负扭整个通常主部有限，阶恰是旧点和一条实际 Heegner 轨道负投影生成格的指数平方。循环最小长度 $\delta B+2\sum_i\min(B,s_i)$，双循环最小斜率 $\delta(\delta+4)/2$。分别在无穷多个不同 $p$ 各找一层低于 $2B$ 或 $6B$ 即足够。[完整证明](results/R2282-a-square-index-formula-and-sharp-growth-for-the-finite-twist-primary-in-every-full-reflection-field.md)。
 
 - **R2281（The actual integral Heegner orbit at exact depth and the minimal periodic moment order）**。R2277 的整个有限层以原次数由实际 Heegner 轨道的整数线性组合表示，连饱和也无需。每个指定循环方向的最小周期矩次数精确等于删列 Pfaffian 模 $p^k$ 的 Laurent 逆的极阶。剩余最小 Smith 长为 $a$ 时是 $d-1+2k/a+O(1)$，无剩余对时恒 $d-1$。[完整证明](results/R2281-the-actual-integral-heegner-orbit-at-exact-depth-and-the-minimal-periodic-moment-order.md)。
