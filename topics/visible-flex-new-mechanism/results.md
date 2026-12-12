@@ -451,3 +451,5 @@
 - R940 已证明 [56段整片161](results/R940-fifty-six-joined-cubics-on-one-metric-at-161-ppm-over-the-whole-central-eight-ninths.md) [1/18,17/18]全材全时同一17姿靶，2486204824叶全过，管≥.298648。待首尾八段、再降至1及固定精化。
 
 - R940 已证明 [任意BV选签即球片](results/R940-no-locally-finite-perimeter-choice-of-curvature-sign-on-a-nonround-pressure-patch.md) 局部有限周长集上同号极率a.e.迫两率同号同值。多边形共面积在无内点相内也给正长度重心投影，违短触零长。
+
+- A rigid return circle and straight twisted connector are now fixed in the actual moving parabolic outlet frame. The local mixed two-foot radius at the limiting joint exceeds .739. Full off-diagonal and positive-width rolling and the rest of the closed surface remain open. [Construction](results/R940-a-rigid-circular-return-and-a-straight-connector-share-the-real-moving-parabolic-outlet-of-the-exact-screw-band.md).

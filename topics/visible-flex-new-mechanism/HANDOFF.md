@@ -43,6 +43,9 @@
 [双弯椭圆球](results/R940-a-moving-thick-elliptic-tube-sphere-has-an-explicit-optimal-common-metric-even-with-nonplanar-material-latitudes.md)全管≥.26890939411、D₀<2.687369、双签>.30161047D₀、去标>.14470429D₀，整谱精确.1082733157。原8字共g真环带的闭T²薄层可达1ppm和两宏，管≤层厚/2。独立刚回带18a3ad01局部共g和几何成立，原初圈单个点会引入过短内路。
 
 [新宽口真环带与斜直纹回带](results/R940-an-exact-screw-band-can-be-widened-at-its-two-crossing-strands-and-an-oblique-return-ribbon-has-six-independent-rigid-controls-in-each-gap.md)全相恰等、98,616有向胞，初D<6.976110、两签>2.47151/2.37932、去标>.00954。初交股距>3.27186。新回带在每个开角段可独立调六维刚姿，整正宽三Gram恰等。[新两片全h距>1.430](results/R940-a-new-return-annulus-stays-beyond-two-rolling-radii-from-the-entire-exact-screw-strip-for-the-whole-motion.md)，初D<7.15，末弦>7.7552，双签>.3327D、去标>.04232D，原段全时.715|κ|<.95。[原螺段全时普通足](results/R940-all-ordered-normal-balls-of-the-actual-moving-tapered-screw-strip-pass-through-the-full-pitch-interval.md)全过，故两片并集所有有序法球半径.715。[新抛物纬平端口及六刚姿控制](results/R940-the-exact-moving-screw-strip-has-a-flat-outlet-and-six-independent-rigid-controls-with-strict-rolling.md)全h保共g/双号法球，整闭连接仍待。
+
+New rigid return in the true flat outlet: see the [assembly and two local feet](results/R940-a-rigid-circular-return-and-a-straight-connector-share-the-real-moving-parabolic-outlet-of-the-exact-screw-band.md). Full mixed certification and closing patches remain.
+
 ## D cap　Bour 环面的共同度量
 
 [锚定密度环面的全域严格改进](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-certified-27438192-error-on-the-complete-marked-density-world)已在同一固定9×11共形靶得 .32474994010<E≤2743/8192=.3348388671875，直接形父真下界>.33484460257；435段全管≥.258575411，初径≤2.58575411，双签>.30869280987/.57707921473D₀、去标>.19078187773D₀。靶满足r²|K|<.999964711、全正曲率积分>17.79542737。
