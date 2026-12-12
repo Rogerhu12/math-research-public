@@ -36,3 +36,17 @@
  \delta_E\ge.136732217493.
 \]
 数值下包均用有理数和整数平方根；正弦取交错级数相邻两截断。它们对每种保留这些内芯和初面包络的后续补环成立。两宏和全芯谱已经是同一输入，整闭球的共度量、含软环的有向法足及冻结对象的精化仍须支付。[有理常量和完整芯的核算](../scripts/r940_certify_one_whole_isometric_hu_bending_disk_with_both_macro_distances_and_all_core_and_hard_rolling_contacts.py)
+
+## 同步升高与展开的正宽余量
+
+可把同一初末实物接为另一条真时间路径。取 \(P(t)=10t^3-15t^4+6t^5\)，置 \(k=2.1(1-P)\)、\(h=.315+.585P^2\)。两标、共度量、芯焦界及初面包络全部沿用上述代数恒等式。对任 \(0\le |p|\le p_*=1.185\)，柱半径和高度满足
+\[
+ \rho^2\le p^2\operatorname{sinc}^2(kp)+(.25a)^2(1-p^2/p_*^2),\qquad
+ z=h+\tfrac12kp^2\operatorname{sinc}^2(kp/2).
+\]
+对 \((k/2.1,|p|/p_*)\) 的整个单位方形，在每个二分矩形内下包 \(\sqrt{(1.06-\rho)_+^2+(z-.315)^2}\)，同时上包 \(z\)。归一化 sinc 在所需非负区间单调递减，以第6、7次的偶幂交错部分和夹住，乘除、平方根均朝外取整到 \(10^{-12}\)。1207个终叶、最大深度15，逐点得到
+\[
+  \operatorname{dist}(\text{任意芯点},\text{整个固定硬带})\ge .548000274924>2R,
+  \qquad z\le1.199744830149 .
+\]
+在下芯以 \(|z|\) 取同一界。同步路径经过的中间形状与分段升高路径不同，因而能给软环较低的高度边界；软环的一、二形以及与芯的法球条件仍取决于该路径上实际安装的过渡场。[整方形有向证书](../scripts/r940_certify_one_whole_isometric_hu_bending_disk_with_both_macro_distances_and_all_core_and_hard_rolling_contacts.py)
