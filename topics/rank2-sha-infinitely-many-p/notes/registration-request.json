@@ -2,32 +2,32 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2515,
-      "source": "notes/2026-12-12-cross-reducing-the-actual-ring-class-derivative-reads-the-signed-adelic-coefficient-at-half-the-brandt-depth.md",
-      "result": "results/R2515-cross-reducing-the-actual-ring-class-derivative-reads-the-signed-adelic-coefficient-at-half-the-brandt-depth.md",
-      "title": "Cross-reducing the actual ring class derivative reads the signed adelic coefficient at half the Brandt depth",
-      "summary": "惯性 $q,t\\equiv-1\\bmod120$ 的交叉约化有向点 $S_{q,t}$ 在实际有限群里同时读所有好公因子的有符号系数。$r^a\\parallel d$ 时阶赋值 $(a-t_r/2-e_{q,t}-w_q)_+$，最优时仅需 $a>t_r/2$。两型兼容。"
+      "number": 2519,
+      "source": "notes/2026-12-12-one-regular-auxiliary-prime-realizes-every-compatible-split-cm-bockstein-matrix-simultaneously.md",
+      "result": "results/R2519-one-regular-auxiliary-prime-realizes-every-compatible-split-cm-bockstein-matrix-simultaneously.md",
+      "title": "One regular auxiliary prime realizes every compatible split CM Bockstein matrix simultaneously",
+      "summary": "分裂研究素数、任多指定严格纤维，置 $D=\\sum W_I\\otimes U_I$ 为双边全局像张量之和。一枚可任意加深的正则单侧辅助素数可同时实现 $D$ 的任意线性泛函，所有严格边界列为零。用同选杯积原像及一个 Frobenius 乘多枚交换子给出实际元组的充要相容条件。"
     },
     {
-      "number": 2516,
-      "source": "notes/2026-12-12-one-rational-auxiliary-prime-and-the-gaussian-saturation-index-of-the-original-integral-selmer-image.md",
-      "result": "results/R2516-one-rational-auxiliary-prime-and-the-gaussian-saturation-index-of-the-original-integral-selmer-image.md",
-      "title": "One rational auxiliary prime and the Gaussian saturation index of the original integral Selmer image",
-      "summary": "单个有理素数的高斯饱和指数 $J=[\\mathbf Z_p[i]W:W]$ 有两型全部深度的精确分布。各 $p>Y$ 的乘积整除高斯 Frobenius 第一不变量。所有 $Y$ 上三阶矩发散当且仅当同一原曲线目标成立。"
+      "number": 2520,
+      "source": "notes/2026-12-12-one-fixed-rational-point-and-positive-single-place-torsor-certificates-for-the-third-moment-at-every-prime.md",
+      "result": "results/R2520-one-fixed-rational-point-and-positive-single-place-torsor-certificates-for-the-third-moment-at-every-prime.md",
+      "title": "One fixed rational point and positive single-place torsor certificates for the third moment at every prime",
+      "summary": "固定一真点的反不变 CM 倍，在仅一处可局部不可解的实际有理扭子上的 Tate 配对最大阶同时读全部研究素数。每个尾部在实际极限分布三阶矩发散等价于固定高斯曲线原目标，给出正向见证。"
     },
     {
-      "number": 2517,
-      "source": "notes/2026-12-12-the-full-translation-rank-of-the-hilbert-measure-from-one-physical-coefficient.md",
-      "result": "results/R2517-the-full-translation-rank-of-the-hilbert-measure-from-one-physical-coefficient.md",
-      "title": "The full translation rank of the Hilbert measure from one physical coefficient",
-      "summary": "取固定 $a=120$ 及匹配旧 Atkin–Lehner 的任一奇特征。一个极大域完整读数非零即 Katz 测度在每个驯分量都有有限维核（先除共同幂）。模 $p$ 的球像秩精确为 $\\sum_\\chi (p^{s-1}-h_\\chi)_+$。任意深保有限长核；给明示界后每一球都可检测，且单条原系数的平移已给余有限秩。"
+      "number": 2521,
+      "source": "notes/2026-12-12-classical-homogeneous-weights-for-the-full-katz-measure-by-the-tate-formal-group.md",
+      "result": "results/R2521-classical-homogeneous-weights-for-the-full-katz-measure-by-the-tate-formal-group.md",
+      "title": "Classical homogeneous weights for the full Katz measure by the Tate formal group",
+      "summary": "以 Tate 形式群指数在同权内处理所有除法，固定驯水平的真正单权尖点形式逐项恢复测度。读到指标 $K$ 取 $J=2\\lfloor\\sqrt{pqK/a}\\rfloor$，最大权 $J+2v_p(J!)+6m+5$ 即足够，保模 $p^m$ 全精度。由逆坐标的等距性与有限区间 Vandermonde 行列式为单位消去取整到 $p$ 幂的代价。"
     },
     {
-      "number": 2518,
-      "source": "notes/2026-12-12-quadratically-many-saturated-heegner-translates-from-two-absolute-split-primes-and-one-growing-cyclic-norm.md",
-      "result": "results/R2518-quadratically-many-saturated-heegner-translates-from-two-absolute-split-primes-and-one-growing-cyclic-norm.md",
-      "title": "Quadratically many saturated Heegner translates from two absolute split primes and one growing cyclic norm",
-      "summary": "固定两辅助导子和 Witt 精度，可全研究窗用七、十一两水平素数。七类模分歧群阶 $2p^a$，十一类前 $c p^a$ 次幂的完整 $p^a$ 范数给单位矩阵，同一极大域得 $\\gg p^{2a}$ 个饱和独立点，额外分歧个数仍绝对有界。"
+      "number": 2522,
+      "source": "notes/2026-12-12-every-complete-two-prime-heegner-reading-in-one-supersingular-brandt-operator-after-a-weight-two-sturm-bound.md",
+      "result": "results/R2522-every-complete-two-prime-heegner-reading-in-one-supersingular-brandt-operator-after-a-weight-two-sturm-bound.md",
+      "title": "Every complete two-prime Heegner reading in one supersingular Brandt operator after a weight-two Sturm bound",
+      "summary": "对任意 $7$ 分裂极大 Heegner 域，以回返同源、标量深度及 $p$ 切型精确提取完整 Hilbert 两导数的各深度读数，容许 $p$ 整除类数。以余类三元 theta 乘 unary theta 的权二 Sturm 界，把全部合格域检出压到单个公共素数 $L$ 的 Brandt 矩阵和有限个泛函。仍须无穷变 $p$ 非零。"
     }
   ],
   "read_results": []
