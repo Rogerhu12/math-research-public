@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-rank-one-pencil-and-supersingular-incidences-up-to-every-fixed-exponent-below-one-half**](results/R2119-a-rank-one-pencil-and-supersingular-incidences-up-to-every-fixed-exponent-below-one-half.md) 已证明。通过投影图的实部把反交换格的差限制在同一个秩一矩阵族，再按齐次短方向控制变模迹同余。超奇异关联的幂节省扩至 1/5≤u<1/2，故任意 1/4<u<1/2 的 p^{u+o(1)} 族均有几乎全高结论，整非整皆可。
+
 - [**R2119-the-auxiliary-cubic-cover-at-five-and-all-small-primes-inert-in-the-real-field**](results/R2119-the-auxiliary-cubic-cover-at-five-and-all-small-primes-inert-in-the-real-field.md) 已证明。扭五号给出不可约三次式 Y³+15Y−5(13v−14u)/(u+v)，其分裂域为射影五等分的 S₃ 商，三次环类导子恰由 u+v 中指数非三倍的 r>5 组成。对每个 q<P₀²/4 且 (5/q)=−1 均有局部根，在辅助号域分裂时完全分裂，并给出相应实二次根式的局部立方条件。
 
 - [**R2119-the-twisted-level-five-parameter-and-the-actual-two-division-sign**](results/R2119-the-twisted-level-five-parameter-and-the-actual-two-division-sign.md) 已证明。辅助五号 L=ελ₅ 且原素 p_*≡1 mod4 时，参数满足 Q=5C^{P₀}，分母为 |C|^{5P₀}，每个分母素数 r≡ε(r) mod 5P₀；二挠号 δ=ε[−C]。整 j 时不假设立方已强制 C=−1、δ=ε，参数为相邻 Lucas 数且指标是非零的十二倍数。
