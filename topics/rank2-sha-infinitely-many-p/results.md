@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2551（The sharp Néron height exponent for all two-slot division targets in one genuine tame CM orbit）**。同一低层真实 CM 轨道内，任意双读数模 $r^N$ 所需最大最小典范高度的精度指数恰为 $4\log r/\varphi(r-1)$，随 $r$ 趋零。上界用两个分圆素理想的对偶转移与 Fourier 迹，下界用实际点群的忠实因子和统一正高度差。[完整证明](results/R2551-the-sharp-neron-height-exponent-for-all-two-slot-division-targets-in-one-genuine-tame-cm-orbit.md)。
+
 - **R2550（One integral Heegner derivative realizing every rational point direction at all known ordinary study primes below thirty thousand）**。秩二曲线 $y^2=x^3-17x$ 上，三万以下全部好普通 $p$ 共用一个 $F$、一个真环类导子 $q$ 及生成元。给定深度 $A_p>g_p$ 和本原方向 $u_p$，正密度 $q$ 使 $v_p(q+1)=A_p$ 且完整 $Y_q\equiv B u_p\bmod p^{A_p}$，固定 $B=\prod p^{g_p}$。外处可预选以忠实读取整个正平面，真轨道秩至少 $\sum(p^{A_p-g_p}-1)$。[完整证明](results/R2550-one-integral-heegner-derivative-realizing-every-rational-point-direction-at-all-known-ordinary-study-primes-below-thirty-thousand.md)。
 
 - **R2549（Two ordinary Hermite moments force new independent rotation primes and infinitely many natural boundaries）**。在密度 $1/32$ 的正二次扭种子 $p$，真普通二次矩 $Z_p$ 满足 $0\le v_p Z_p\le1$。用连通阶 $p$ 扭点的等度传输、共用纤维及全分歧得上界。$s=(p-1)/2$ 时 $(3\Omega^s h_s-\Omega^{3s}h_{3s})/2$ 模 $p^2$ 即此非零矩。故前缀至 $3s$ 必有一枚方向在 $p$ 收缩或为非平方。单个相容解的活动角范数平方类秩无穷，并有无限线性独立输入的每个非零有限组合都以单位圆为自然边界。[完整证明](results/R2549-two-ordinary-hermite-moments-force-new-independent-rotation-primes-and-infinitely-many-natural-boundaries.md)。
