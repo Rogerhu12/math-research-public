@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2474（Primitive first Hecke derivatives and high-order usual Selmer classes over prime-to-study-degree fields）**。固定非 CM 源的 $q$ 邻居真点格在原曲线上 $p$ 饱和。每个大 $p$、$a\le cp^2/\log p$，在素于 $p$ 次数的 Cartan 固定域 $B$ 构造真首导数的通常 Selmer 子群 $(\mathbf Z/p^a)^r$，要么全进 $\Sha(B)$，要么反射负点秩至少 $r$。原基直和项独立。[完整证明](results/R2474-primitive-first-hecke-derivatives-and-high-order-usual-selmer-classes-over-prime-to-study-degree-fields.md)。
+
 - **R2473（Unit cofactors and the full unsieved integer denominator criterion at both types without the strict mu input）**。以 R2469 加一条正则角轴证乘子为单位，去掉 R2426 的二变量 $\mu$ 预印本条件。对两型所有充分大 $r$、任意好分裂 $q$，$v_rB_2(q)\ge\min(v_r(q-1),t_r)$，异常处两点精确式亦无该条件。全分母素支撑恰为成功集，均值对数指数即其势。[完整证明](results/R2473-unit-cofactors-and-the-full-unsieved-integer-denominator-criterion-at-both-types-without-the-strict-mu-input.md)。
 
 - **R2472（Persistent original classes and full-primary local point approximation in one Northcott field with many completely split primes）**。任稀分歧塔可有 Northcott 性质、任给逐层新点高度下界及调和发散的全裂素数。在固定延拓和固定密度一辅助集合上，同一二次生成域可实现任意有限组原/逆曲线完整指定主部约化。原奇主通常类在整个无限塔依然注入。[完整证明](results/R2472-persistent-original-classes-and-full-primary-local-point-approximation-in-one-northcott-field-with-many-completely-split-primes.md)。

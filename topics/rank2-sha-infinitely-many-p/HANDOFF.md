@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：524eecef49472d5a7b922940f0447f2b7e406f2e
+最近读过的提交：87184fcd617ac9e0367d99bc23bdd4da30d059ae
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2409 两型正则周期最低赋值为 $s_r$。R2413–29 真整环类�
 
 ## 新增数学结论
 
-### R2472：Persistent original classes and full-primary local point approximation in one Northcott field with many completely split primes
-
-任稀分歧塔可有 Northcott 性质、任给逐层新点高度下界及调和发散的全裂素数。在固定延拓和固定密度一辅助集合上，同一二次生成域可实现任意有限组原/逆曲线完整指定主部约化。原奇主通常类在整个无限塔依然注入。[完整证明](results/R2472-persistent-original-classes-and-full-primary-local-point-approximation-in-one-northcott-field-with-many-completely-split-primes.md)。
-
 ### R2473：Unit cofactors and the full unsieved integer denominator criterion at both types without the strict mu input
 
 以 R2469 加一条正则角轴证乘子为单位，去掉 R2426 的二变量 $\mu$ 预印本条件。对两型所有充分大 $r$、任意好分裂 $q$，$v_rB_2(q)\ge\min(v_r(q-1),t_r)$，异常处两点精确式亦无该条件。全分母素支撑恰为成功集，均值对数指数即其势。[完整证明](results/R2473-unit-cofactors-and-the-full-unsieved-integer-denominator-criterion-at-both-types-without-the-strict-mu-input.md)。
+
+### R2474：Primitive first Hecke derivatives and high-order usual Selmer classes over prime-to-study-degree fields
+
+固定非 CM 源的 $q$ 邻居真点格在原曲线上 $p$ 饱和。每个大 $p$、$a\le cp^2/\log p$，在素于 $p$ 次数的 Cartan 固定域 $B$ 构造真首导数的通常 Selmer 子群 $(\mathbf Z/p^a)^r$，要么全进 $\Sha(B)$，要么反射负点秩至少 $r$。原基直和项独立。[完整证明](results/R2474-primitive-first-hecke-derivatives-and-high-order-usual-selmer-classes-over-prime-to-study-degree-fields.md)。
