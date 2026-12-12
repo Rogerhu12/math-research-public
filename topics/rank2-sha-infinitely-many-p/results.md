@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2478（Unbounded depth and simultaneous sign components of actual Hecke first derivatives over fields of degree prime to the study primes）**。任给有限研究素数集选同一 Tate 普通形源。任意深度 $a_p$ 及 $s$ 条辅助轴，在同一素于各 $p$ 次数的域 $B$ 有 $2^s-1$ 个独立阶 $p^{a_p}$ 真首导数的通常 Selmer 类。向通常群降阶的支撑 $S$ 迫使指定符号新秩并在总域增至少 $\prod_{i\in S}(q_i-1)$ 维。[完整证明](results/R2478-unbounded-depth-and-simultaneous-sign-components-of-actual-hecke-first-derivatives-over-fields-of-degree-prime-to-the-study-primes.md)。
+
 - **R2477（Unit global cofactors on the entire tame ray algebra and the CM tower including the unramified faces）**。两型 $r$、任意有限 $r$ 射线商含研究处野层，原椭圆单位是全群环全局最大子式向量的单位倍，不再取模异常范数。按水平位置删去未分歧处，奇异锥的行列式与范数关系逐个相同。全局结论也传到固定支撑的整 CM 塔。[完整证明](results/R2477-unit-global-cofactors-on-the-entire-tame-ray-algebra-and-the-cm-tower-including-the-unramified-faces.md)。
 
 - **R2476（The exact independent distribution of original period realization by whole quadratic point groups）**。已知非几何原 $p^m$ 类在旧点标零且原阶最大的相中，独立二次域的整个实际点群实现事件独立。各失败率仅依真扭秩与通常阶，给出精确闭式。适用于 CM 及 $389\mathrm a$ 大素数。[完整证明](results/R2476-the-exact-independent-distribution-of-original-period-realization-by-whole-quadratic-point-groups.md)。
