@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6e19866f9a2b88c8fd1a2feb5e2d7d60c19ba657
+最近读过的提交：2cf597fa1b60d3243b2bdbca70710e3085537cdb
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,14 +31,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2476：The exact independent distribution of original period realization by whole quadratic point groups
-
-已知非几何原 $p^m$ 类在旧点标零且原阶最大的相中，独立二次域的整个实际点群实现事件独立。各失败率仅依真扭秩与通常阶，给出精确闭式。适用于 CM 及 $389\mathrm a$ 大素数。[完整证明](results/R2476-the-exact-independent-distribution-of-original-period-realization-by-whole-quadratic-point-groups.md)。
-
-### R2477：Unit global cofactors on the entire tame ray algebra and the CM tower including the unramified faces
-
-两型 $r$、任意有限 $r$ 射线商含研究处野层，原椭圆单位是全群环全局最大子式向量的单位倍，不再取模异常范数。按水平位置删去未分歧处，奇异锥的行列式与范数关系逐个相同。全局结论也传到固定支撑的整 CM 塔。[完整证明](results/R2477-unit-global-cofactors-on-the-entire-tame-ray-algebra-and-the-cm-tower-including-the-unramified-faces.md)。
-
 ### R2478：Unbounded depth and simultaneous sign components of actual Hecke first derivatives over fields of degree prime to the study primes
 
 任给有限研究素数集选同一 Tate 普通形源。任意深度 $a_p$ 及 $s$ 条辅助轴，在同一素于各 $p$ 次数的域 $B$ 有 $2^s-1$ 个独立阶 $p^{a_p}$ 真首导数的通常 Selmer 类。向通常群降阶的支撑 $S$ 迫使指定符号新秩并在总域增至少 $\prod_{i\in S}(q_i-1)$ 维。[完整证明](results/R2478-unbounded-depth-and-simultaneous-sign-components-of-actual-hecke-first-derivatives-over-fields-of-degree-prime-to-the-study-primes.md)。
+
+### R2479：The exact root discriminant of the second division field of the undivided original ordinary angular point
+
+二级挠域上原未除真角的二级分点域，近侧各旧嵌入处全局根判别式对数比贡献 $(\log r)/[F:\mathbf Q]$ 乘 $1+r^{-2},r^{-1},0$，分别读局部深度零、一、至少二。原标记处正贡献恰 $\lambda_r=2$，全局标量尚未指明该处。[完整证明](results/R2479-the-exact-root-discriminant-of-the-second-division-field-of-the-undivided-original-ordinary-angular-point.md)。
