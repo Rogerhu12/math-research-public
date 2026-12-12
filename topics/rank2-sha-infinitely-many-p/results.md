@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2484（Two auxiliary primes test every finite Selmer depth of both original curves without killing any rational points）**。同一对除点全分裂辅助素数可在第一层扩域以整个固定二次点群检验两条高斯曲线全部有限层 Selmer 像，无需消灭旧点。所有深度共用误报界 $2p^{-2}$，不指定嵌入为 $4p^{-2}$。有限深度期望上确界与真成功数误差可求和。[完整证明](results/R2484-two-auxiliary-primes-test-every-finite-selmer-depth-of-both-original-curves-without-killing-any-rational-points.md)。
+
 - **R2483（The original ordinary degree as one upper ramification jump of the unprojected point orbit）**。未投影真点及全部平移的二级分点域，各 tame 指数的惯性分歧跳跃互异。整个域在上编号 $r-1$ 的分级商有阶 $r$ 恰当 $\lambda_r=2$，失败时商为零，无须先投角。[完整证明](results/R2483-the-original-ordinary-degree-as-one-upper-ramification-jump-of-the-unprojected-point-orbit.md)。
 
 - **R2482（One fixed non-CM center supplies arbitrarily deep ordinary Selmer derivatives at all large split study primes）**。固定非 CM 源 $y^2+xy+y=x^3$，普通同源类互反函数的分支公共微分和新邻居的无界不同约化给每层真混合差非 $p$ 整除代表。同一源和旧域同时实现任意有限组大分裂素数的 R2478 无界深度通常 Selmer 类。回原域迹为零。[完整证明](results/R2482-one-fixed-non-cm-center-supplies-arbitrarily-deep-ordinary-selmer-derivatives-at-all-large-split-study-primes.md)。

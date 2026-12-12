@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8462347f274b303483667305c598a449cef41a81
+最近读过的提交：f3c842a3eefba1e17fbc11f852a5dd3c8f3b044a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,6 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2481：Integral division at inert auxiliaries and the exact two-place mixed CM moment at every depth
-
-惯性辅助逐处取模范数后，真 CM 元每处提出一个增广因子，余下是横截局部条件的通常行列式。两枚惯性辅助 $q_i\equiv-1\bmod r^a$ 的原混合一次矩，截断赋值恰 $\min(a,t_r+2v_r\det(P,Q)_{\rm loc})$。两型、任意深度，不用原主部预先有限。[完整证明](results/R2481-integral-division-at-inert-auxiliaries-and-the-exact-two-place-mixed-cm-moment-at-every-depth.md)。
-
 ### R2482：One fixed non-CM center supplies arbitrarily deep ordinary Selmer derivatives at all large split study primes
 
 固定非 CM 源 $y^2+xy+y=x^3$，普通同源类互反函数的分支公共微分和新邻居的无界不同约化给每层真混合差非 $p$ 整除代表。同一源和旧域同时实现任意有限组大分裂素数的 R2478 无界深度通常 Selmer 类。回原域迹为零。[完整证明](results/R2482-one-fixed-non-cm-center-supplies-arbitrarily-deep-ordinary-selmer-derivatives-at-all-large-split-study-primes.md)。
@@ -42,3 +38,7 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 ### R2483：The original ordinary degree as one upper ramification jump of the unprojected point orbit
 
 未投影真点及全部平移的二级分点域，各 tame 指数的惯性分歧跳跃互异。整个域在上编号 $r-1$ 的分级商有阶 $r$ 恰当 $\lambda_r=2$，失败时商为零，无须先投角。[完整证明](results/R2483-the-original-ordinary-degree-as-one-upper-ramification-jump-of-the-unprojected-point-orbit.md)。
+
+### R2484：Two auxiliary primes test every finite Selmer depth of both original curves without killing any rational points
+
+同一对除点全分裂辅助素数可在第一层扩域以整个固定二次点群检验两条高斯曲线全部有限层 Selmer 像，无需消灭旧点。所有深度共用误报界 $2p^{-2}$，不指定嵌入为 $4p^{-2}$。有限深度期望上确界与真成功数误差可求和。[完整证明](results/R2484-two-auxiliary-primes-test-every-finite-selmer-depth-of-both-original-curves-without-killing-any-rational-points.md)。
