@@ -108,16 +108,66 @@ def control_patch(k,sites,K,d,width,gain,rho,W):
         raise ArithmeticError('ill-conditioned local physical jet match')
     return np.rint(increment*d).astype(np.int64)
 
-def apply(K,d,nodes,patches,cap):
+def restored_diameter(directory, record, world, denominator, row, meta, cap):
+    unit = int(record['unit'])
+    if unit != 32768 or record['nodes'][0] != 0:
+        raise ValueError('initial matrix placement differs from the certified projection')
+    diameter_report = json.loads((directory/'critical_chord_enclosures_and_positive_physical_scale_changes_of_both_repaired_late_tori.json').read_text())
+    core = json.loads((directory/parent.CORE_REPORT).read_text())
+    harmonic = core['cases']['harmonic']
+    if (not diameter_report['finished'] or diameter_report['source'] != parent.CORE_RUN
+            or diameter_report['archive'] != parent.CORE_ZIP or not harmonic['all_435_slabs_complete']):
+        raise ValueError('different harmonic diameter and rolling inputs')
+    with np.load(directory/('harmonic-'+parent.CORE_PARAMS), allow_pickle=False) as donor:
+        controls = donor['controls']
+        digest = hashlib.sha256(memoryview(np.ascontiguousarray(controls))).hexdigest()
+        if (digest != harmonic['base_control_sha256'] or digest != str(donor['world_sha256'].item())
+                or any(not np.array_equal(donor[name], value) for name, value in meta.items())):
+            raise ValueError('harmonic first frame belongs to another world or target')
+        old_den = int(donor['spatial_denominator'])
+        if denominator % old_den:
+            raise ValueError('incompatible first-frame control units')
+        original = controls[0].astype(object)*(denominator//old_den)
+        del controls
+    diameter = diameter_report['cases']['harmonic']
+    upper = F(diameter['diameter']['directed_upper'])
+    if upper != F(2585935498297,10**12) or F(diameter['original_radius'])*10 != cap:
+        raise ValueError('different directed initial diameter or rolling cap')
+    coef = np.asarray(row['coefficients'][0],dtype=np.int64)
+    if not 0 <= int(coef[0]) < unit:
+        raise ValueError('invalid initial contraction')
+    alpha = F(unit-int(coef[0]),unit)
+    allowance = (1-alpha)*cap
+    if coef.any():
+        osc = record['initial_oscillations']
+        load = F(2,denominator)
+        for matrix, widths in zip(coef[1:].reshape(-1,3,3),osc,strict=True):
+            load += sum(F(int(width)*sum(abs(int(v)) for v in matrix[i]),denominator*unit)
+                        for i,width in enumerate(widths))
+        if load > allowance:
+            raise ValueError('recorded split did not pay for every initial field')
+    elif not np.array_equal(world[0],original):
+        raise ValueError('zero initial coefficients changed the first body')
+    residual = unit*world[0].astype(object) - (unit-int(coef[0]))*original
+    oscillation = F(sum(int(x) for x in np.ptp(residual,axis=(0,1))),denominator*unit)
+    estimate = alpha*upper + min(allowance,oscillation)
+    if not 0 < estimate < cap:
+        raise ValueError('initial diameter reserve missing')
+    return estimate, dict(source_world=digest,source_upper=str(upper),carrier_weight=str(alpha),
+                          allowed_oscillation=str(allowance),control_oscillation=str(oscillation),
+                          initial_upper=str(estimate),tube_minus_required=str((cap-estimate)/10))
+
+def apply(K,d,nodes,patches,cap,initial_upper):
     Y=K.copy()
     for k,patch in zip(nodes,patches):
         Y[k]=K[k]+patch
     if 0 not in nodes or not np.any(Y[0]-K[0]):return Y,F(1)
     delta=Y[0]-K[0]
     osc=F(sum(int(x) for x in np.ptp(delta,axis=(0,1))),d)
-    limit=(cap-F(2,d))/(cap+osc)
+    if initial_upper+osc<=cap:return Y,F(1)
+    limit=(cap-F(2,d))/(initial_upper+osc)
     scale=F((limit.numerator*SCALE)//limit.denominator,SCALE)
-    if not 0<scale<1 or scale*(cap+osc)+F(2,d)>cap:
+    if not 0<scale<1 or scale*(initial_upper+osc)+F(2,d)>cap:
         raise ValueError('the moved initial world exceeds the original diameter')
     Y[0]=parent.nearest(Y[0],scale)
     return Y,scale
@@ -138,6 +188,8 @@ def main():
         if rho!=F(1025,1024) or sha!=str(z['world_sha256'].item()) or int(z['choice'])!=3 or not np.array_equal(z['scale_ramp'],[429,430,432,433]) or not np.array_equal(z['coefficients'],row['coefficients']):
             raise ValueError('different accepted controls or temporal law')
         meta={k:z[k] for k in ('reference_controls','reference_spatial_denominator','log_metric','log_metric_denominator','initial_product','clock')}
+    initial_upper,reserve=restored_diameter(p,rec,K,d,row,meta,cap)
+    print('directed initial diameter and available absolute rolling margin',reserve,flush=True)
     law=parent.shifts.law
     pr=meta['initial_product']
     def white(q):
@@ -158,7 +210,7 @@ def main():
     W=white(fine)
     times=np.unique(np.r_[np.arange(0,435.01,.5),np.arange(429,433.01,.125),.9998779296875,int(edge)+float(at)])
     base=parent.sample(K,d,fine,W,times,rho)
-    data=dict(source=RUN,archive=ZIP,sha=sha,proposed_nodes=nodes,probe_peak=peak,shift_counterpoint=shift['adverse_points'][0],baseline=base,finished=False,candidates=[],selected=None)
+    data=dict(source=RUN,archive=ZIP,sha=sha,initial_reserve=reserve,proposed_nodes=nodes,probe_peak=peak,shift_counterpoint=shift['adverse_points'][0],baseline=base,finished=False,candidates=[],rejected_fields=[],selected=None)
     def save():(o/OUT).write_text(json.dumps(data))
     save()
     raw=json.loads((p/law.parent.OUT).read_text());cert=law.parent.certified;cert.DEN=d;law.DEN=d
@@ -175,8 +227,13 @@ def main():
             centers[k]=sites
         if not any(centers.values()):continue
         for strength in (.12,.04,.012,.004):
-            patches=[control_patch(k,centers[k],K,d,width,strength,rho,white) for k in nodes]
-            Y,initial_scale=apply(K,d,nodes,patches,cap)
+            try:
+                patches=[control_patch(k,centers[k],K,d,width,strength,rho,white) for k in nodes]
+            except (np.linalg.LinAlgError, ArithmeticError) as exc:
+                data['rejected_fields'].append(dict(width=width,strength=strength,reason=str(exc)))
+                save()
+                continue
+            Y,initial_scale=apply(K,d,nodes,patches,cap,initial_upper)
             ep=law.endpoints(Y,raw,cap)
             if not ep['valid']:continue
             val=parent.sample(Y,d,fine,W,times,rho)
@@ -190,7 +247,7 @@ def main():
     for _,idx in sorted(bank):
         info=data['candidates'][idx];width=info['width'];strength=info['strength'];centers=info['centers']
         patches=[control_patch(k,centers[k],K,d,width,strength,rho,white) for k in nodes]
-        Y,scale=apply(K,d,nodes,patches,cap)
+        Y,scale=apply(K,d,nodes,patches,cap,initial_upper)
         if str(scale)!=info['initial_scale']:raise ValueError('different corrected initial body')
         ch=[k for k in nodes if not np.array_equal(Y[k],K[k])]
         if not ch:continue

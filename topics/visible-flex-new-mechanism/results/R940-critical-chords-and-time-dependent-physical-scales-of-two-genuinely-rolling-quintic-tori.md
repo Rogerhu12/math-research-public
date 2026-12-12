@@ -289,3 +289,23 @@ The active direction on the integer-shift torus supplies an additional material 
 also prescribes the two material derivatives of the intended metric. All three signed errors in the two-by-two Gram are corrected together at the site.
 
 To realize this on the physical spline, use six compact radial-polynomial control fields per separated material center and solve their joint value, first- and second-derivative interpolation equations. The numerical target derivatives only select a new world. Integer rounding, every transition to adjacent knots, and the complete new normal-tube tests use the resulting Cartesian control array. If the initial net moves, the control oscillations bound the increase in diameter, and a directed rational contraction pays this increase together with the final rounding error. The actual harmonic late-time scale and fixed material tensor remain attached to the complete three-world body.
+
+## A strict rolling margin for the three-world projection and a nonaffine volume change
+
+The selected third bank entry, indexed 3, has a certified rolling radius \(R=C/10\) on all 435 intervals, with \(C=51728501/20000000\). Its first frame was built from the harmonic donor. The separate critical-chord enclosure of that donor gives \(D_H\le2585935498297/10^{12}\). In the recorded initial coefficient row put \(a=c_0/32768\). The integer construction has \(0\le c_0<32768\) and gives \(Y_0=(1-a)X_{H,0}+V\), where the oscillation of \(V\), including the coordinate rounding, is at most \(aC\). For the zero row the integer first frames agree. Therefore
+\[
+ R-\tfrac1{10}\operatorname{diam}Y_0
+ \ \ge\ \frac{(1-a)(C-D_H)}{10}
+ \ \ge\ \frac{C-2585935498297/10^{12}}{327680}
+ \ >\ 1.49399\cdot10^{-9}.
+\]
+This comparison uses the original rolling certificate at the larger absolute radius. The updated material-jet solver can also bound the actual oscillation directly by summing the three coordinate ranges of the integer control net for \(V\). It uses the smaller of the two valid bounds before setting the first-frame contraction.
+
+One explicit nonaffine family follows on this same torus. Choose a fixed unit world axis and let \(z\) be its signed coordinate. Take \(L\ge R\) large enough to bound \(|z|\) on every line segment between two surface points throughout the movie. Such a bound is given by the maximum raw control coordinate along the chosen axis multiplied by the largest recorded positive time scale. Keep the other two coordinates fixed and set
+\[
+ z_b=z+b(t)\left(\frac z2+\frac{z^3}{6L^2}\right),
+ \qquad 0\le b(t)\le 2^{-29},\qquad b(0)=b(1)=0.
+\]
+The smooth world map expands the volume Jacobian everywhere when \(b>0\), so at every such time the enclosed volume strictly increases. Its least length multiplier is at least one. On the relevant convex hull its largest differential norm is at most \(1+b\) and its Hessian norm at most \(b/L\). For an old chord \(d\), subtract the new tangent image of its old tangential projection. The absolute new normal component is at most \(((1+b)/R+b/L)|d|^2/2\) by Taylor's theorem and the old two-sided rolling test. The new chord length is at least \(|d|\). Hence the new radius is at least \(R/[1+b(1+R/L)]\ge R/(1+2b)\). Its loss is smaller than \(9.64\cdot10^{-10}\), which the certified diameter margin covers. The unchanged two endpoints retain their original signed and unmarked motion witnesses at the original initial diameter. The material maps remain piecewise polynomial in the spatial variables at each time. The spectral comparison with the single frozen target satisfies \(G\preceq G_b\preceq(1+b)^2G\) pointwise. A tighter maximum error for this deformation requires a separate estimate.
+
+The physical inputs are the third selected projection in run 49003355192 and the harmonic initial diameter in run 49004006878. Their source files, parameter artifacts and original directed checks are identified above.
