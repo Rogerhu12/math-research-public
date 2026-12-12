@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：18e104b746752dbf68674660e48aec2ef29cdd46。
+最近读过 README 的提交：5f03b242746595f2ff8ce7691ba84f606214adf2。
 
 ## 近期已证明
+
+- [**R2119-one-cm-generator-for-a-large-rank-one-quotient-at-every-prime**](results/R2119-one-cm-generator-for-a-large-rank-one-quotient-at-every-prime.md) 已证明。每个充分大 p 上由一个 CM 迹生成的原有理商，秩等于维数；每种允许的素数幂惯性阶 d 贡献至少 ≫_ε [Q(ζ_d+ζ_d⁻¹):Q] p^{1/2−1/(8√e)−ε} 维，p≡3 mod4 时指数 1/2。任意实际有理点在该商的投影由同一 CM 迹乘唯一的系数域元给出。
 
 - [**R2119-inert-cm-traces-force-many-simple-derivatives-at-each-inertia-order**](results/R2119-inert-cm-traces-force-many-simple-derivatives-at-each-inertia-order.md) 已证明。任意 p 惰性的 −D 及 36D(N+1)²<p，每种允许阶 d 的至少 (N−1)[Q(ζ_d+ζ_d⁻¹):Q] 个相异新形式满足 L′(f,1)L(f⊗χ_K,1)≠0，含二幂超尖点型，仅略去 K=Q(i) 的二部。直接使用有理 CM 迹和整循环同源，无类数或对数损失。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-all-negative-rational-torsion-on-the-one-line-curve-away-from-six-p**](results/R2119-all-negative-rational-torsion-on-the-one-line-curve-away-from-six-p.md) 已证明。单线 Jacobian 负号全部有理挠在 6p 外恰为已知 D、Z 两个尖点因子，且均属对偶新核，含剩余特征 r。把除去 J₀(r) 后的类提升，(t−1)e_U 消去提升歧义并给出迹零 Borel 类。
 
-- [**R2119-quarter-power-separation-simultaneously-from-all-rational-supersingular-sources**](results/R2119-quarter-power-separation-simultaneously-from-all-rational-supersingular-sources.md) 已证明。同时允许任意多个不同有理超奇异约化点，原有理 Jacobian 的自由秩下界提高到 ≫_ε k p^{1/4−ε}/log p。若要求每个起点同一整段素数均可用（留一素数），可取指数 1/6−ε。用 Frobenius 反交换格从碰撞同源恢复源核。
-
 ## 当前缺口和工作文件
 
-这些解析秩一因子由 CM 迹本身给出。一个实际非 CM 点若也落在这些因子上，需要比较两个有理向量的系数。
+商的有理秩等于维数，不直接给出通常 Chabauty 的严格不等式。尚不能限制实际点的系数，或保证其在所选商上投影非零。
 
-选取统一的小惰性判别式，量化无条件解析秩一供给及同一惯性阶上的 CM 与实际点约化关系。
+从有理点的分量或局部解析关系限制系数，并比较已知解析秩一商与全谱的有理部分。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
