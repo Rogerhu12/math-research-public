@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8df04ec9666cddc40284a838b67a2f83ba5d68f7
+最近读过的提交：94f6927d54dc39bebbac531698dc356b350c866b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2517：The full translation rank of the Hilbert measure from one physical coefficient
-
-取固定 $a=120$ 及匹配旧 Atkin–Lehner 的任一奇特征。一个极大域完整读数非零即 Katz 测度在每个驯分量都有有限维核（先除共同幂）。模 $p$ 的球像秩精确为 $\sum_\chi (p^{s-1}-h_\chi)_+$。任意深保有限长核；给明示界后每一球都可检测，且单条原系数的平移已给余有限秩。[完整证明](results/R2517-the-full-translation-rank-of-the-hilbert-measure-from-one-physical-coefficient.md)。
-
 ### R2518：Quadratically many saturated Heegner translates from two absolute split primes and one growing cyclic norm
 
 固定两辅助导子和 Witt 精度，可全研究窗用七、十一两水平素数。七类模分歧群阶 $2p^a$，十一类前 $c p^a$ 次幂的完整 $p^a$ 范数给单位矩阵，同一极大域得 $\gg p^{2a}$ 个饱和独立点，额外分歧个数仍绝对有界。[完整证明](results/R2518-quadratically-many-saturated-heegner-translates-from-two-absolute-split-primes-and-one-growing-cyclic-norm.md)。
+
+### R2519：One regular auxiliary prime realizes every compatible split CM Bockstein matrix simultaneously
+
+分裂研究素数、任多指定严格纤维，置 $D=\sum W_I\otimes U_I$ 为双边全局像张量之和。一枚可任意加深的正则单侧辅助素数可同时实现 $D$ 的任意线性泛函，所有严格边界列为零。用同选杯积原像及一个 Frobenius 乘多枚交换子给出实际元组的充要相容条件。[完整证明](results/R2519-one-regular-auxiliary-prime-realizes-every-compatible-split-cm-bockstein-matrix-simultaneously.md)。
