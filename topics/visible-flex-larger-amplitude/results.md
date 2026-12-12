@@ -73,3 +73,5 @@
 - [R2299](results/R2299-a-complete-strictly-contracting-hyperbolic-annulus-at-two-peak-times.md) 实际 R2151 两早时同一整圈 [x₆₀,x₁₆₇] 所有经度 K<−.03 且两渐近单位方向 dx·dz>.02736。两侧刚移给严格实收缩，可用 R2250。
 
 - [R2274](results/R2274-certified-characteristic-compressions-and-an-infinite-negative-subspace-on-the-fine-sphere.md) R2151 同一初面六时均有真实渐近余向的相对应变 <−.25 ppb，可用一条双波路线严格降低六时平方能量，各时位置 Hessian 都有无限维负子空间。
+
+- [R2278](results/R2278-a-negative-ritz-direction-on-the-curvature-controlled-input.md) 固定 R2230 第 0 张，在 .31640625 的有阻尼最低 Ritz 读数 −1.076740。独立格均方根 .200569→.197674 ppb，粗格同钟的谱峰反升。
