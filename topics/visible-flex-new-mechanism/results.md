@@ -356,3 +356,5 @@
 - R940 已证明 [五闭球116 ppm](results/R940-five-scaled-closed-spheres-with-a-single-full-metric-at-116-ppm.md) 全域严证，D₀<2.98626、管≥.298665，末材>.89779994003。全钟精确腰带且各姿短时闭族，缺跨隙与1 ppm。
 
 - R940 已证明 [精确实带与可动正帽](results/R940-two-moments-join-the-exact-moving-belt-to-moving-positive-pole-disks-with-codazzi-exact-everywhere.md) 整时两矩投影对任意过渡a严接两端，Codazzi全球成立，仅余过渡区标量Gauss式及实位管检。
+
+- R940 已证明 [双向实位重建](results/R940-position-reconstruction-from-both-ends-with-integral-gauss-error-and-exact-patches.md) 保真腰与双帽，整球三镜，度量误≤2d+d²+λ(1−λ)B²，可直接用带符号的两重径向积分。管需验实位。

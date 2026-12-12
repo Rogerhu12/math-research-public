@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：b0416aea3a9bbf5af098c54b804985b27e8af65a。
+最近已读公开根与本题 README 的提交：b3bf0233b2af4d79cfb9f32a3cdbcfd1bea13043。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -30,7 +30,7 @@
 
 [真腰共尺度五姿](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#keeping-the-actual-waist-in-the-common-scale-correction) 独谱.00010360、焦.98238，初半径1.492782、标.89779990，另验全域116 ppm。
 
-[标量余量到全局实位](results/R940-one-global-scalar-residual-controls-the-full-metric-of-an-actual-reconstructed-sphere.md) 两极输运加Poisson投影，误≤2η+η²，η=(4+10π√比)e，微残差可保三镜。需另验曲率管。
+[双向实位重建](results/R940-position-reconstruction-from-both-ends-with-integral-gauss-error-and-exact-patches.md) 保真腰与双帽，整球三镜，度量误≤2d+d²+λ(1−λ)B²，可直接用带符号的两重径向积分。管需验实位。
 
 [五实盘继续](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#releasing-the-spare-radius-and-turn-bounds-at-the-scaled-five-positions) 余量内独谱.00009976，焦.98458。首姿转速贴.047，双侧试探中止，已分开域界与软惩罚续。
 
