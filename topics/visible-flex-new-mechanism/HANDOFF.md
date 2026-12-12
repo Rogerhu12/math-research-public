@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：776c178f342f45f5a7bb798989d162d7a0afbbee。
+最近已读公开根与本题 README 的提交：d6fb97af7fc47cbf47260578b159c5b65e970c1f。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [由单线两时到全靶的尖锐界](results/R940-the-sharp-price-of-using-only-two-time-tangent-tests-for-a-whole-registered-motion.md) 只要全物全时任线两时≤.773459 ppm即有光滑共同靶<1 ppm。近临界可用六行列式消方向，续改物。
 
-[焦压力上的测地加速度](results/R940-geodesic-defect-and-first-derivative-separation-of-the-two-focal-signs-on-singular-pressure.md) 定向协变导隔离两号，卷积主方向在受力点均方逼近；余率有隙时，测地缺陷L¹(ρ)=O(h¹ᐟ⁴)。非流线开片。
+[焦压放大](results/R940-the-three-pressure-blowups-and-the-normal-jet-on-their-entire-support-plane.md) 任切测度只可沿受力线平移不变、常面密度或双零线乘积之和。双向载荷处真二喷为谱符号乘k。续定号奇异部分。
 
 [半数短三次全域161](results/R940-thirty-two-of-the-new-short-cubics-certified-at-161-ppm-on-the-seventeen-pose-metric.md) 36t∈[4,9]∪[14,22]∪[27,32]，同靶32段、490170199叶零余，管≥.298648。续其余32段。
 

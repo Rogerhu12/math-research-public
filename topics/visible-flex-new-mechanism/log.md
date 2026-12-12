@@ -382,3 +382,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 17:48:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双分支无隙版](results/R940-two-Lipschitz-choices-force-roundness-even-at-double-curvature-and-fat-switch-sets.md) 两个局部Lipschitz候选形算子即迫整开片同球，含双饱和、重合和无内点正面积切换。续一般可测压力。
 
 - [C 的独立相链刚性回环](results/R940-a-rigid-twisted-return-band-links-the-exact-screw-strip-and-keeps-one-common-metric-on-two-positive-width-parts-of-a-closed-torus.md) 13个真姿位的刚回环与原共g螺带全时严格分开，初原带与回环双序R=.718有向封，初整D<7.12、两签与末跨弦>7.79558。两个正宽片均保真固定三Gram，两连接区仍需整谱/全时厚度。
+
+- 2026-12-12 17:56:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 [焦压放大](results/R940-the-three-pressure-blowups-and-the-normal-jet-on-their-entire-support-plane.md) 任切测度只可沿受力线平移不变、常面密度或双零线乘积之和。双向载荷处真二喷为谱符号乘k。续定号奇异部分。
