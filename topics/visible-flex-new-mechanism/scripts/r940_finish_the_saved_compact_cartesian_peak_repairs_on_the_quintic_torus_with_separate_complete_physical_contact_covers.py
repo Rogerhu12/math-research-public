@@ -18,7 +18,7 @@ PAR='accepted_integer_quintic_movie_from_the_saved_compact_cartesian_peak_jet_re
 BANK='compact_peak_cartesian_world_candidates_before_geometry.npz'
 OLD='physical_cartesian_peak_jet_repairs_of_the_quintic_torus_against_its_frozen_product_reference.json'
 
-def main():
+def main(saved_report=None):
     p=Path('previous');o=Path('world');o.mkdir(exist_ok=True);ctx.prec=190
     raw=json.loads((p/law.parent.OUT).read_text());d=json.loads((p/law.OUT).read_text());past=json.loads((p/OLD).read_text())
     if not raw['entire_tube'] or not d['finished'] or d['selected'] is not None or past['source']!=PRODUCT or past['zip']!=PRODUCT_HASH or past['finished'] or past['chosen'] is not None or len(past['training'])!=3:raise ValueError('different returned physical programs')
@@ -48,6 +48,11 @@ def main():
     stoplist.sort(key=lambda v:v.get('independent',v.get('coarse',{})).get('peak',m['peak']-.0001*v['gain']))
     D=dict(finished=False,source=RUN,zip=HASH,product=PRODUCT,source_rows=past['states'],models=past['training'],parent_score=m,selected=None,trials=[])
     def save():(o/OUT).write_text(json.dumps(D))
+    resumed={}
+    if saved_report:
+        record=json.loads((p/saved_report).read_text())
+        if record['source']!=RUN or record['zip']!=HASH or record['product']!=PRODUCT or record['selected'] is not None:raise ValueError('different partial geometry')
+        resumed={(x['plan'],x['gain']):x for x in record['trials']}
     save()
     print('restored compact physical programs',plans.shape,bank.shape,len(stoplist),flush=True)
     for row in stoplist:
@@ -56,26 +61,31 @@ def main():
         rec=dict(plan=j,gain=h,world_sha256=hashlib.sha256(Y.tobytes(order='C')).hexdigest())
         D['trials'].append(rec);save()
         if 'independent' in row and row['independent']['peak']>=m['peak']-1e-9:continue
-        ep=row.get('endpoint')
-        if ep is None:
-            cap=parent_cap if np.array_equal(Y[0],K[0]) else cert.diameter(Y[0]);ep=law.endpoints(Y,raw,cap)
-        else:cap=F(*ep['D_rational'])
-        rec['endpoint']=ep;save()
-        if not ep['valid']:continue
-        locs=np.unique(np.r_[0,n-1,np.arange(0,n,9),*[min(n-1,int(a[0])) for a in m['arg']]])
-        labels=[];r=float(cap)/10;bad=False;geo=np.zeros(3)
-        for i in locs:
-            a=ray.jets(Y[i]/law.DEN);b=ray.jets(Y[i+1]/law.DEN)
-            for f in (0.,.5,1.):
-                vals=cover.sample(ray,(1-f)*a+f*b,r)
-                geo=np.maximum(geo,[v['price'] for v in vals]);labels.append((max(v['price'] for v in vals),int(i)))
-                if geo.max()>1.000001:bad=True;break
-            if bad:break
-        rec['geometry_screen']=geo.tolist();save()
-        if bad:continue
-        actual=row.get('independent')
-        if actual is None:actual=law.prices(Y,B,W)
-        rec['independent']=actual;save()
+        known=resumed.get((j,h))
+        if known and known['world_sha256']!=rec['world_sha256']:raise ValueError('different saved compact physical world')
+        if known and 'independent' in known and known['endpoint']['valid']:
+            rec.update(known);ep=rec['endpoint'];actual=rec['independent'];labels=[(1.,min(n-1,int(t[0]))) for t in actual['arg']]
+        else:
+            ep=row.get('endpoint')
+            if ep is None:
+                cap=parent_cap if np.array_equal(Y[0],K[0]) else cert.diameter(Y[0]);ep=law.endpoints(Y,raw,cap)
+            else:cap=F(*ep['D_rational'])
+            rec['endpoint']=ep;save()
+            if not ep['valid']:continue
+            locs=np.unique(np.r_[0,n-1,np.arange(0,n,9),*[min(n-1,int(a[0])) for a in m['arg']]])
+            labels=[];r=float(cap)/10;bad=False;geo=np.zeros(3)
+            for i in locs:
+                a=ray.jets(Y[i]/law.DEN);b=ray.jets(Y[i+1]/law.DEN)
+                for f in (0.,.5,1.):
+                    vals=cover.sample(ray,(1-f)*a+f*b,r)
+                    geo=np.maximum(geo,[v['price'] for v in vals]);labels.append((max(v['price'] for v in vals),int(i)))
+                    if geo.max()>1.000001:bad=True;break
+                if bad:break
+            rec['geometry_screen']=geo.tolist();save()
+            if bad:continue
+            actual=row.get('independent')
+            if actual is None:actual=law.prices(Y,B,W)
+            rec['independent']=actual;save()
         if actual['peak']>=m['peak']-1e-9:continue
         geom={};rec['cover']=geom;seq=[i for _,i in sorted(labels,reverse=True)]
         if not full_cover(cover,Y,ep,seq,min(stop,int(time.time())+40*60),geom,save,'compact-saved-'+str(idx)):continue

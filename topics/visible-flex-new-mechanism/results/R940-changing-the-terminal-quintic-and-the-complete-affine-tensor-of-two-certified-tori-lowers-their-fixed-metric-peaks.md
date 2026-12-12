@@ -156,13 +156,13 @@ The integer control laws, terminal certificates and independent prices are in na
 
 ## Strict decrease of the full fixed-metric supremum after changing the physical movie
 
-Let \(e(X,g_0)=\sup_{t,p,i}|\lambda_i(g_0^{-1}G_t(p))-1|\). The two complete 381-slab movies have exactly the same supported initial surface, diameter bound and reference metric \(g_0\). The earlier movie has a directed terminal Rayleigh quotient at least 1.7662597039937369. For the changed movie every tangent direction, material point and time satisfies
+Let \(e(X,g_0)=\sup_{t,p,i}|\lambda_i(g_0^{-1}G_t(p))-1|\). The two complete 381-slab movies have exactly the same supported initial surface, diameter bound and reference metric \(g_0\). The earlier movie has a directed terminal Rayleigh quotient at least \(1988631636186429/1125899906842624\). For the changed movie every tangent direction, material point and time satisfies
 
 \[
 \frac{15}{64}g_0\preceq G_t\preceq\frac{113}{64}g_0.
 \]
 
-Consequently the changed physical movie has \(e\le49/64=0.765625\), strictly below the earlier movie's \(e\ge0.7662597039937369\). Both are embedded throughout, with reach at least 0.259866897 and initial diameter at most 2.59866897. The changed movie's two signed marked witnesses exceed 0.30029896353 and 0.57025532951 times the initial diameter, and its positive unmarked lower bound exceeds 0.15688785221. This bound compares continuum suprema against one fixed tensor. It leaves a gap to the one-ppm goal.
+Consequently the changed physical movie has \(e\le49/64=0.765625\), strictly below the earlier movie's \(e>0.7662597039937368\). Both are embedded throughout, with reach at least 0.259866897 and initial diameter at most 2.59866897. The changed movie's two signed marked witnesses exceed 0.30029896353 and 0.57025532951 times the initial diameter, and its positive unmarked lower bound exceeds 0.15688785221. This bound compares continuum suprema against one fixed tensor. It leaves a gap to the one-ppm goal.
 
 The first calculation accepted 54,640,659 leaves and identified ten remaining material-time rectangles. Resuming only these exact rectangles gave 38,738 further accepted leaves in 77,466 visits, with no residuals. The two partitions therefore contain 54,679,397 accepted leaves. The earned physical control net is choice 14 of run 48954085959. The last ten addresses and the running counts are in the predecessor artifact 16610345804. [The residual verifier](../scripts/r940_finish_the_ten_remaining_boxes_in_the_true_whole_world_metric_decrease_on_the_harmonic_stress_torus.py) and the accepted counts are bound by run 48958373466, artifact 16610439659, SHA-256 `c2ddbec3c0eb22832ae1db51ac03147ad800186c03092ac28d9c100149063ff0`.
 

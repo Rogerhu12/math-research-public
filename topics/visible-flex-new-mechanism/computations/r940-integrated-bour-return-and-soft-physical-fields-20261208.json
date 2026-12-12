@@ -1,5 +1,5 @@
 {
-  "entry": "r940_mix_the_two_real_euclidean_components_of_each_opposite_time_pair_by_an_exact_scaled_orthogonal_transformation_and_check_the_whole_movie.py",
+  "entry": "r940_finish_the_real_geometry_of_a_saved_compact_cartesian_deformation_using_its_previously_priced_full_metric_and_endpoints.py",
   "programs": {
     "continue_from_the_accepted_three_sixteenths.py": [
       "@/r940_continue_the_third_accepted_physical_and_material_torus_step_using_its_recorded_direction_and_fixed_gram_tensor.py",
@@ -1749,24 +1749,28 @@
       "topics/visible-flex-new-mechanism/computations/r940-identify-the-priced-product-reference-and-its-physical-coframe-step.py",
       "86eeecf56018939ab75f48a88e96a32ff59746e3"
     ],
-    "r940_complete_the_true_tube_of_the_actual_frozen_product_metric_stress_fields_across_all_435_physical_slabs.py": [
-      "@/r940_complete_the_true_tube_of_the_actual_frozen_product_metric_stress_fields_across_all_435_physical_slabs.py",
-      "45a8bc38e47079dbcf21e5df7968f77d7bdd8e0b"
-    ],
     "independent_complete_contact_ledger.py": [
       "@/r940_cover_all_slabs_of_each_actual_physical_candidate_in_its_own_directed_contact_ledger.py",
       "450b2b4bb35779a53e226fb455050d85357f7668"
     ],
-    "r940_mix_the_two_real_euclidean_components_of_each_opposite_time_pair_by_an_exact_scaled_orthogonal_transformation_and_check_the_whole_movie.py": [
-      "@/r940_mix_the_two_real_euclidean_components_of_each_opposite_time_pair_by_an_exact_scaled_orthogonal_transformation_and_check_the_whole_movie.py",
-      "27813d3adad97e0fc778b3a9ec1b46033c78e177"
+    "r940_finish_the_saved_compact_cartesian_peak_repairs_on_the_quintic_torus_with_separate_complete_physical_contact_covers.py": [
+      "@/r940_finish_the_saved_compact_cartesian_peak_repairs_on_the_quintic_torus_with_separate_complete_physical_contact_covers.py",
+      "2a206dfb3cd1ff764b081046cb15247efdb2e4b3"
+    ],
+    "r940_finish_the_real_geometry_of_a_saved_compact_cartesian_deformation_using_its_previously_priced_full_metric_and_endpoints.py": [
+      "@/r940_finish_the_real_geometry_of_a_saved_compact_cartesian_deformation_using_its_previously_priced_full_metric_and_endpoints.py",
+      "f194a217818913ee53a0026f6ad55777ca519bf2"
+    ],
+    "attained_compact_geometry.py": [
+      "@/r940_finish_the_saved_compact_cartesian_peak_repairs_on_the_quintic_torus_with_separate_complete_physical_contact_covers.py",
+      "7bbcead7b1abc21f966720ffe6e2f61eab65e0a1"
     ]
   },
   "previous": [
     16502885774,
     "bcc53ab880cd584a65b54abcb1a10d85c355dda8f0f3a1d2e9c38eb123e576ee"
   ],
-  "subject": "Move every pair of true opposite-time worlds by one exact scaled orthogonal transformation and certify the projected three-dimensional movie",
+  "subject": "Resume the full physical geometry of the independently priced compact Cartesian corrections from the actual saved world and metric",
   "additional_previous": [
     [
       16510219091,
@@ -1823,6 +1827,14 @@
     [
       16608359433,
       "2ee72bb855324e511714bb9d9aa17bfcaf747291c870e10482cef14b6ba49d34"
+    ],
+    [
+      16609971698,
+      "053dea4653106e9a98f207dd587e4873d0e4841b43941426e1cc27d0d8a3db0e"
+    ],
+    [
+      16611066092,
+      "c47e072d4832a933d5d2ff094c2a61d33673d634f755561b646934e3a2ef3e59"
     ]
   ],
   "restore_members": [],
@@ -1886,6 +1898,13 @@
     },
     "16608359433": [
       "physical_coframe_and_stress_updates_on_a_fixed_two_section_metric_of_the_verified_quintic_torus.json"
+    ],
+    "16609971698": [
+      "physical_cartesian_peak_jet_repairs_of_the_quintic_torus_against_its_frozen_product_reference.json",
+      "compact_peak_cartesian_world_candidates_before_geometry.npz"
+    ],
+    "16611066092": [
+      "true_physical_geometry_and_fixed_metric_of_the_saved_compact_cartesian_peak_jet_repairs.json"
     ]
   },
   "actual_finished_parent": {
