@@ -1,4 +1,4 @@
-name: Minimize the global continuum metric with exact shared scale nodes and identify remaining 393-clock windows
+name: Enclose the true physical-time discrepancy of every seven-pose segment of the closed 393-clock sphere
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -8,9 +8,14 @@ permissions:
   actions: read
 jobs:
   polar:
+    strategy:
+      fail-fast: false
+      matrix:
+        slab: [0,1,2,3,4,5,6,7]
     runs-on: ubuntu-latest
     timeout-minutes: 345
     env:
+      SLAB: ${{ matrix.slab }}
       OPENBLAS_CORETYPE: 'Haswell'
       OPENBLAS_NUM_THREADS: '2'
       OMP_NUM_THREADS: '2'
@@ -33,96 +38,141 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: full-time-signed-scale
-          run-id: 48960814943
+          name: new-fit-input
+          run-id: 48899753979
           github-token: ${{ github.token }}
-          path: scale
-      - uses: actions/download-artifact@v4
-        with:
-          name: global-high-clock-cover
-          run-id: 48965908886
-          github-token: ${{ github.token }}
-          path: cover
-      - uses: actions/download-artifact@v4
-        with:
-          name: explicit-signed-time-clearance
-          run-id: 48973941298
-          github-token: ${{ github.token }}
-          path: signed
+          path: ${{ runner.temp }}/data
       - uses: actions/download-artifact@v4
         with:
           name: canonical-393-physical-position-movie
           run-id: 48971977412
           github-token: ${{ github.token }}
-          path: movie
-      - name: Compute exact joint node prices on the three full native time slabs
+          path: ${{ runner.temp }}/upper
+      - name: Bound the real radial and Fourier time weights before any spatial sampling
         run: |
-          python -m pip install --quiet python-flint==0.8.0 numpy==2.2.6
-          cat > aligned.py <<'SCALE'
-          import hashlib,json,math
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > native_clocks.py <<'CLOCKS'
+          from functools import lru_cache
           from pathlib import Path
-          from flint import arb,ctx
-          ctx.prec=224
-          def raw(p,h):
-              assert hashlib.sha256(p.read_bytes()).hexdigest()==h
-              return json.loads(p.read_text())
-          def d(v):
-              a,b=float(v).as_integer_ratio()
-              return arb(a)/b
-          def frac(v):
-              a,b=float(v).as_integer_ratio();return [a,b]
-          def up(v):return math.nextafter(float(v.upper()),math.inf)
-          def low(v):return math.nextafter(float(v.lower()),-math.inf)
-          def clock(i,N):
-              s=min(2,i//N);j=i-s*N
-              a,b=[arb(0),arb(1)/4,arb(3)/4,arb(1)][s:s+2]
-              return a+(b-a)*(1-(arb.pi()*j/N).cos())/2
-          def spans(flags):
-              out=[]
-              for i,a in enumerate(flags):
-                  if a:
-                      if out and out[-1][1]==i:out[-1][1]+=1
-                      else:out.append([i,i+1])
-              return out
-          S=raw(Path('scale/global-signed-scale.json'),'bf0a03c17a8158060fce338ee1b17936f56a5475ca6ac6af8639ea9fcb4ace84')['rows']
-          C=raw(Path('cover/global-peak-clock-cover.json'),'7c5fe8f1305b066c246b85d4c347b66992e7ddfd95d13f1808a49142492bd6ad')['slabs']
-          prior=raw(Path('signed/finite-physical-maximum-clearance.json'),'af29f9cef1ec5b2b97d8db0b7cc91a3e7f3e272570455e6062296aedd089d4b7')
+          import hashlib,json,math,os
           import numpy as np
-          z=np.load('movie/canonical-physical-393.npz');phase=z['fine_knots']
-          N=3840;T=arb('2.58e-9');bounds=[]
-          for sl in range(3):
-              active=[[any(a<=i<b for a,b in C[sl]['bands'][sg]['integers']) for i in range(192)] for sg in (0,1)]
-              for i in range(N):
-                  l,h=d(S[sl]['lo'][i//3]),d(S[sl]['hi'][i//3])
-                  if not active[0][i//20]:l=max(l,-T)
-                  if not active[1][i//20]:h=min(h,T)
-                  assert l<=h;bounds.append((l,h))
-          def choose(lo,hi):
-              center=2/(2+lo+hi)
-              return int(round(float((center-1)*2**56)))
-          def scale(i):
-              if i in (0,len(bounds)):return 0
-              return choose(min(bounds[i-1][0],bounds[i][0]),max(bounds[i-1][1],bounds[i][1]))
-          nodes=[scale(i) for i in range(len(bounds)+1)]
-          p=[]
-          for i,(l,h) in enumerate(bounds):
-              price=max(max(1-(1+arb(k)/2**56)*(1+l),(1+arb(k)/2**56)*(1+h)-1) for k in nodes[i:i+2]);p.append(up(price*10**9))
-          def box(th):
-              cuts=spans([v>=th for v in p]);news=[]
-              for a,b in cuts:
-                  L,H=clock(a,N),clock(b,N)
-                  idx=[j for j,(x,y) in enumerate(zip(phase,phase[1:])) if not (d(y)<L or d(x)>H)]
-                  news.append([a,b,low(L),up(H),min(idx),max(idx)])
-              return news
-          old=prior['slabs'][0]['remaining'];cols=[[a,b,low(clock(a,N)),up(clock(b,N))] for a,b in old]
-          book=dict(D=2**56,scale_numerators=nodes,global_ppb=max(p),slabs=[max(p[j*N:(j+1)*N]) for j in range(3)],old_global_max_candidates=cols,higher={str(th):box(th) for th in [2.58,2.6054,2.61088,2.7,3.,3.25,3.5,4.]},prices=p)
-          out=Path('common-node-global-scale.json');out.write_text(json.dumps(book,separators=(',',':'))+'\n')
-          print('EXACT_COMMON_SCALE_LIMIT',book['slabs'],cols,book['higher']['2.61088'],hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
-          SCALE
-          python -u aligned.py
+          from flint import arb,arb_mat,ctx
+          import fixed_local as S
+          ctx.prec=384
+          N=256
+          def ex(x):
+              a,b=float(x).as_integer_ratio();return arb(a)/b
+          def up(x):return float(np.nextafter(float(x.upper()),np.inf))
+          def down(x):return float(np.nextafter(float(x.lower()),-np.inf))
+          def co(i,n):return (arb.pi()*i/n).cos()
+          def cas(t,X):
+              n=len(X)-1;p=[arb(1)]
+              for x in X:p.append(p[-1]*(t-x))
+              z=arb(1)
+              for j in range(n,-1,-1):
+                  p[j]*=z*((-1)**j)/(2 if j in (0,n) else 1);z*=t-X[j]
+              return p[:-1]
+          def radial(t,w,a,b):
+              z=(t-a)/(b-a)
+              return [v*math.comb(25,j)*z**j*(1-z)**(25-j) for j,v in enumerate(w)]
+          def cat(s,t,w,X,a,b):
+              return [radial(t,w,a,b),cas(t,X[0]),cas(t,X[1])]
+          def norms(d,n):
+              return 1/co(d,2*n)
+          @lru_cache(None)
+          def interp(d):
+              # Rows of this exact interval matrix take Lobatto values to degree-d interpolation at the 257 verification angles.
+              c=arb_mat([[co(i*k,d)*(1 if i in (0,d) else 2)*(1 if k in (0,d) else 2)/(2*d) for i in range(d+1)] for k in range(d+1)])
+              v=arb_mat([[co(j*k,N) for k in range(d+1)] for j in range(N+1)])
+              return v*c
+          def measure(s,l,r,w,X,a,b):
+              def weighted(t):
+                  groups=cat(s,t,w,X,a,b);return ([sum(g) for g in groups],groups)
+              mid=(ex(l)+ex(r))/2;half=(ex(r)-ex(l))/2
+              center=weighted(mid)[0]
+              nums=[[],[],[]];den=[[],[],[]];sizes=[25,len(X[0])-1,len(X[1])-1]
+              for j in range(N+1):
+                  z=mid+half*co(j,N);dv,rows=weighted(z)
+                  for k in range(3):
+                      nums[k].append([q/center[k] for q in rows[k]]);den[k].append(dv[k]/center[k])
+              dl=[1-norms(n,N)*max(abs(q-1).upper() for q in de) for n,de in zip(sizes,den)]
+              assert all(z>0 for z in dl),(s,l,r,dl)
+              res=[]
+              for degree in (6,):
+                  mu=[float(((1-co(j,6))/2).mid()) for j in range(7)];nodes=[r if j==0 else l if j==6 else (1-mu[6-j])*l+mu[6-j]*r for j in range(7)]
+                  dat=[[],[],[]]
+                  for t in nodes:
+                      dv,rows=weighted(ex(t))
+                      for k in range(3):dat[k].append([q/dv[k] for q in rows[k]])
+                  mat=interp(degree);ee=[]
+                  for k in range(3):
+                      trial=(mat*arb_mat(dat[k])).tolist()
+                      dif=max(sum(abs(x-y*z).upper() for x,y in zip(row,coefs)) for row,coefs,z in zip(nums[k],trial,den[k]))
+                      ee.append(norms(sizes[k]+degree,N)*dif/dl[k])
+                  # The 120 native basis mass and 3 fine mass bound are component sums over radius and angle of each time control, not sums over time. The signed cardinal error above is bounded in l1.
+                  ej=arb('7.23')*ee[0]+arb('.0221')*(ee[1]+ee[2]);op=arb(6).sqrt()*ej/arb('.22777')
+                  # For a common added position D with ||dD||_g0 <= .01:
+                  ge=op*(2*(arb('1.000000004')+arb('.01'))+op)
+                  res.append(dict(degree=degree,clock_nodes=nodes,groups=[up(z) for z in ee],component_error=up(ej),relative_differential=up(op),gram_with_added_field=up(ge)))
+                  if ge<arb('1e-15'):break
+              return dict(interval=[l,r],denominator_lower=[down(z) for z in dl],prices=res)
+          def main():
+              part=int(os.environ['SLAB']);bounds=[0.,.25,.75,1.];fine=Path('fine/coupled-state.npz')
+              assert hashlib.sha256(fine.read_bytes()).hexdigest()=='49345ebbbfde43787fb829a5b826d60bd598e0c3d6b17297b9d8c816c88a93a4'
+              with np.load(fine) as z:X=[list(map(ex,S.told)),list(map(ex,z['t']))]
+              p=Path('../upper/canonical-physical-393.npz');assert hashlib.sha256(p.read_bytes()).hexdigest()=='f8d90c0571abd83b687a54009efb7496c28731dbfc262269b6e1b46d6f056a39'
+              with np.load(p) as z:kn=z['fine_knots'];assert len(kn)==393
+              rr=[]
+              for it in range(part,392,8):
+                  l,r=map(float,kn[it:it+2]);s=min(2,int(np.searchsorted(bounds,(l+r)/2,side='right')-1));a,b=map(ex,bounds[s:s+2]);assert bounds[s]<=l<r<=bounds[s+1]
+                  v=measure(s,l,r,list(map(ex,S.wt[s])),X,a,b);v['i']=it;rr.append(v)
+                  p=v['prices'][0]
+                  print('GENUINE_393_PHASE_ERROR',it,l,r,p['relative_differential'],p['gram_with_added_field'],flush=True)
+              f=Path('native-true393-%d.json'%part);f.write_text(json.dumps(rr,separators=(',',':'))+'\n');print('NATIVE_393_SOURCE_ERROR',part,max(v['prices'][0]['relative_differential'] for v in rr),hashlib.sha256(f.read_bytes()).hexdigest())
+          main()
+          CLOCKS
+          python -u native_clocks.py &
+          child=$!
+          while kill -0 "$child" 2>/dev/null; do
+            for j in $(seq 1 250); do
+              if ! kill -0 "$child" 2>/dev/null; then break; fi
+              sleep 9
+            done
+            if kill -0 "$child" 2>/dev/null; then
+              (
+                cd "$RUNNER_TEMP/readout-repo"
+                until git pull --rebase origin main; do sleep 10; done
+                git diff --exit-code 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+                echo "READ_HEAD $(git rev-parse origin/main)"
+              )
+            fi
+          done
+          wait "$child"
       - uses: actions/upload-artifact@v4
         with:
-          name: common-scaled-envelope
+          name: native-true393-${{ matrix.slab }}
           path: |
-            common-node-global-scale.json
-            aligned.py
+            ${{ runner.temp }}/data/native-true393-*.json
+            ${{ runner.temp }}/data/native_clocks.py
+  reduce:
+    needs: polar
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: native-true393-*
+          path: parts
+      - run: |
+          python - <<'SUM'
+          from pathlib import Path
+          import json,hashlib
+          fs=sorted(Path('parts').rglob('native-true393-*.json'));assert len(fs)==8
+          z=sorted((r for f in fs for r in json.loads(f.read_text())),key=lambda a:a['i']);assert [r['i'] for r in z]==list(range(392))
+          rows=[dict(i=r['i'],t=r['interval'],e=r['prices'][0]['relative_differential'],groups=r['prices'][0]['groups']) for r in z];worst=max(rows,key=lambda d:d['e']);p=Path('whole393-true-differential.json');p.write_text(json.dumps(dict(worst=worst,rows=rows,source=[hashlib.sha256(f.read_bytes()).hexdigest() for f in fs]),separators=(',',':'))+'\n');print('WHOLE393_TRUE_DIFFERENTIAL',worst,hashlib.sha256(p.read_bytes()).hexdigest())
+          SUM
+      - uses: actions/upload-artifact@v4
+        with:
+          name: whole393-true-differential
+          path: whole393-true-differential.json
