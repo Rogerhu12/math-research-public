@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: f76ea1938dd170fc2591cc188f6f6dddb67ba48f
+Latest README comparison: 5b2891fb812792d417896b8a6b96ecd5f048de9b
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/06a56c77b90d072cd06014da3e4bbfc22dad474b/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -35,3 +35,5 @@ Latest README comparison: f76ea1938dd170fc2591cc188f6f6dddb67ba48f
 [R2618](results/R2618-short-clock-nets-for-the-true-tangents-of-the-full-b-family.md) 26、38、62 段时间网格的 98 个不同区间已逐一严格包住物理切向的余项。对八次位置修正，每段至多 81 钟验 1 ppm，至多 149 钟验 .01 ppb，仍须做各钟空间上界。
 
 [R2627](results/R2627-one-nonnegative-seam-energy-for-joining-exact-physical-annuli-and-caps.md) 用闭圈单位切向的平方距离判定所有相邻环和两帽的拼接。在统一的二喷 Lipschitz 界、角迹四阶界和非特征条件下，总能量 $\varepsilon$ 可给出 $O(\varepsilon^{2/7})$ 度量误差。尚须做出小能量解。
+
+[R2573](results/R2573-explicit-polar-height-shear-with-the-fixed-gauss-determinant.md) 在 R2151 的两极半径 .001 的环境球内给出显式校正，全部时刻严格满足固定初度量的极点 Darboux 行列式。全域误差保持 7.400849 ppb 以内，reach 大于 .33079。
