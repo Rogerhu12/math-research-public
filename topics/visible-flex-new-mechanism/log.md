@@ -357,3 +357,6 @@
 [非圆Hu后背可自由改变平面曲率](results/R940-a-noncircular-Hu-back-has-a-free-planar-curvature-function-with-a-fixed-metric-and-two-rolling-balls.md)，在同一初度量上全时误差 <.166714 ppm，半径 .270259 的两序足都过，近远净距 >.54209112。[独立频率螺背](results/R940-a-free-screw-frequency-preserves-the-metric-and-both-rolling-balls-on-two-separated-moving-Hu-patches.md)的实体补环两层后末态三峰 .272507/1.163029/1.152177，18时复价首先指向 τ=.823；整帽仍需补。
 
 - 2026-12-12 14:44:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[六十五实姿逐短弦重接](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#independent-short-cubic-corrections-between-actual-quarter-positions) 32短三次全时采样峰128.458 ppm，唯0–2第四短隙焦达1.000210，保65实姿续修。 沿用实位置工作流补装各隙的旧端与四分之一修正。
+
+
+B　十八次实物973钟的有号焦独网给内.301696、外.303580。单镜半宽10⁻⁶并按真面积逐时正相似后，同末体积差>4.49×10⁻⁶。为同一物的两矩，零腰球支撑把总均曲化为线性、面积化为负定二次；末位沿精确等值球的小转可留真腰坐标并改体积。[两矩与末体积](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md#a-quadratic-normal-support-keeps-every-waist-point-and-adjusts-both-integrals)。
