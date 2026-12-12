@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-exact-positive-dual-new-torsion-away-from-six-p**](results/R2119-exact-positive-dual-new-torsion-away-from-six-p.md) 已证明。所有辅助素数 r≥5、r≠p 的对偶新核正号有理挠除 6p 外恰由 D_b 生成，阶为 gcd((p−1)/2,r+1) 去 6 部。把惯性迹关系搬到满射影基上的对数微分，经 (t−1)e_U 单射到 Borel 不变微分；r 部用两分支模型排除。
+
+剩余特征 p 的正号挠不能由 p 处异特征惯性迹约束排除。
+
 [**R2119-exact-rational-cusp-images-and-rational-polarization-kernels**](results/R2119-exact-rational-cusp-images-and-rational-polarization-kernels.md) 已证明。以原曲线全部有理挠与退化注入计算单线新商两号的有理尖点像。负号 D、Z 投影独立且阶 e′/m、n′，正号阶 m₊/m。对偶新核到新商极化在有理点上两号核分别恰为 m、gcd(m,r+1) 阶。
 
 此处只确定有理尖点类的像和极化有理核，不能断言新商每个有理挠类都有有理尖点提升。
