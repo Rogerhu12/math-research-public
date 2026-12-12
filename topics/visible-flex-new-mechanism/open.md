@@ -35,7 +35,7 @@
 
 ## D cap　Bour 闭环的全局共同度量
 
-[真实末端改形与非共形下界](<results/R940-changing-the-terminal-quintic-and-the-complete-affine-tensor-of-two-certified-tori-lowers-their-fixed-metric-peaks.md>)：保持全381段厚度的新末世界在自身固定初靶降峰至.77415905，正签仅余.00049204D₀；另件波脊/正仿射新端在原材图逐点任共形仍有严下界.24673630，要改实物或材料配准。
+[真实末端改形与非共形下界](<results/R940-changing-the-terminal-quintic-and-the-complete-affine-tensor-of-two-certified-tori-lowers-their-fixed-metric-peaks.md>)：新末世界全381段厚度已证。另以奇法支撑实改初形且保持其直径，1055时真实初靶峰由.77590825到.77302518，正签余.00047586D₀，完整周期差仍.09976099；另件波脊/正仿射新端在原材图逐点任共形仍有严下界.24673630，要改实物或材料配准。
 
 第二环非零射影极的局部法球新尺度在1090时同靶峰.55066243→.54814585，完整上下窗仍须收紧；原端物已严证去标≥.3332848057515。
 
