@@ -1,0 +1,80 @@
+name: Read the absolute height and radius of every native R2151 position box
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-global-physical-height-from-all-signed-gauss-boxes.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  bound:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Read public rules at the current main
+        run: |
+          set -euo pipefail
+          git clone --quiet --sparse --depth=1 --filter=blob:none --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git rules
+          git -C rules pull --rebase origin main
+          rev=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git -C rules fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C rules diff "$rev" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48916814913
+          github-token: ${{ github.token }}
+          path: packets
+      - name: Take directed physical height and radial bounds without geometric refinement
+        run: |
+          set -euo pipefail
+          python -m pip install --disable-pip-version-check numpy==2.2.6
+          python - <<'HEIGHT'
+          import hashlib,json
+          from pathlib import Path
+          import numpy as np
+          up=lambda v:np.nextafter(v,np.inf)
+          down=lambda v:np.nextafter(v,-np.inf)
+          packets=sorted(Path('packets').rglob('signed-gauss-??.npz'))
+          assert len(packets)==8,[(str(f),f.stat().st_size) for f in Path('packets').rglob('*.npz')]
+          n=0;roots=set();best=[(0.,None)]*2;bytime={};stock=[];axis=[]
+          for f in packets:
+              with np.load(f,allow_pickle=False) as z:k=z['key'];a=z['val']
+              real=(k[:,5]>=0)&(k[:,5]<12);k=k[real];a=a[real]
+              assert np.isfinite(a).all() and a.shape==(len(k),14)
+              n+=len(k);roots.update(map(tuple,np.stack((k[:,0],k[:,1],k[:,5]//4,k[:,3]),axis=1)))
+              l=a[:,2:5];h=a[:,5:8];v=np.maximum(abs(l),abs(h));s=up(v*v)
+              radius=up(np.sqrt(up(up(s[:,0]+s[:,1])+s[:,2])))
+              for j,col in enumerate((v[:,2],radius)):
+                  i=int(col.argmax());z=float(col[i])
+                  if z>best[j][0]:best[j]=(z,k[i].tolist())
+              for t in range(12):
+                  o=k[:,5]==t;bytime[t]=max(bytime.get(t,0.),float(np.max(v[o,2])))
+              # A preliminary support readback keeps both possible north-half
+              # signs under the already proved equatorial reflection.
+              w=np.where(k[:,0]>0,1.,-1.)[:,None];n0=np.minimum(w*a[:,8:11],w*a[:,11:14]);n1=np.maximum(w*a[:,8:11],w*a[:,11:14])
+              for side in (-1.,1.):
+                  zl=np.minimum(side*l[:,2],side*h[:,2]);zh=np.maximum(side*l[:,2],side*h[:,2])
+                  hit=(zh>=down(.2799))&(a[:,1]>=0.)
+                  if not hit.any():continue
+                  nzlo=np.minimum(side*n0[:,2],side*n1[:,2]);nzhi=np.maximum(side*n0[:,2],side*n1[:,2])
+                  p0=l.copy();p1=h.copy();p0[:,2]=down(zl-up(.2799));p1[:,2]=up(zh-down(.2799))
+                  nn0=n0.copy();nn1=n1.copy();nn0[:,2]=nzlo;nn1[:,2]=nzhi
+                  pp=np.stack([u*v for u in (nn0,nn1) for v in (p0,p1)])
+                  dotlo=down(down(down(pp.min(0)[:,0])+down(pp.min(0)[:,1]))+down(pp.min(0)[:,2]))
+                  dothi=up(up(up(pp.max(0)[:,0])+up(pp.max(0)[:,1]))+up(pp.max(0)[:,2]))
+                  yes=hit&(a[:,0]>0.)&(zl>up(.2799))
+                  axis.append([float(nzlo[hit].min()),float(dotlo[hit].min()),int((yes&(nzhi<0.)).sum()),int((yes&(dothi<0.)).sum())])
+              stock.append([f.name,len(k),hashlib.sha256(f.read_bytes()).hexdigest()])
+          assert n==331776 and len(roots)==20736
+          out=dict(boxes=n,roots=len(roots),height=best[0],radius=best[1],height_by_time=bytime,
+                   support=[min(r[0] for r in axis),min(r[1] for r in axis),sum(r[2] for r in axis),sum(r[3] for r in axis)],packets=stock)
+          path=Path('whole-physical-height.json');path.write_text(json.dumps(out,separators=(',',':'))+'\n')
+          print('PHYSICAL_HEIGHT_RESULT',json.dumps({k:v for k,v in out.items() if k!='packets'},separators=(',',':')),hashlib.sha256(path.read_bytes()).hexdigest())
+          HEIGHT
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2371-whole-physical-height
+          path: whole-physical-height.json
