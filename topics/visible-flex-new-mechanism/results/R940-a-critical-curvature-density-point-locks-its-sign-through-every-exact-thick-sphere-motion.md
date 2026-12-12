@@ -99,3 +99,36 @@ Here is one choice of the constants, using area-normalized norms throughout. Let
 \(\|b_t-b_0\|_2\le\sqrt{C_{\rm Cod}^2+2}\|h\|_2\).
 
 Let \(U(p)\in SO(3)\) identify the two oriented spatial tangent frames and normals at \(p\). The Gauss and Weingarten equations with the same tangential connection show \(|\nabla U|^2=2|b_t-b_0|^2\), using the matrix Frobenius norm. Choose \(q>2\), a Sobolev–Poincaré constant \(C_P(g,q)\) for \(\|U-\bar U\|_q\le C_P\|\nabla U\|_2\), and a Morrey constant \(C_M(g,q)\) for \(\operatorname{osc}F\le C_M\|dF\|_q\). These vector-valued constants can, for example, be taken from the scalar component estimates. Some actual rotation \(Q=U(p_*)\) satisfies \(|Q-\bar U|\le\|U-\bar U\|_q\). Then \(\|d(X_t-QX_0)\|_q\le\|U-Q\|_q\), since \(dX_0\) is isometric, and an additional translation fixes one point. One may therefore take \(C(g)=2\sqrt2\,C_M C_P\sqrt{C_{\rm Cod}^2+2}\). This estimate concerns exact common metrics with a curvature budget. Applying it to a numerical film requires independent control of the common metric and the geometric constants.
+
+## A finite-strain sign test from the area of one material ball
+
+Fix a material point \(p\). At every time let the closed embedded surface have reach at least \(R=1/k\) and let its real metric \(G\) satisfy \(\alpha^2g\le G\le\beta^2g\). The test uses the reference metric only through the area of \(B_g(p,L/\alpha)\). Choose \(0<\rho<R\), put \(a=R\arcsin(\rho/R)<L<\pi R\), and define
+\[
+ D=\frac{\beta^2 |B_g(p,L/\alpha)|_g-2\pi R^2(1-\cos(L/R))}
+          {\pi\rho^2[1-\cos((L-a)/R)]},\qquad
+ W=\sec(a/R),\quad m=\tan(a/R).
+\]
+If a frame exists then \(D\ge0\). In the tangent plane at the corresponding real point take the central graph \(f\) over the disk of radius \(\rho\), measuring height along the continuously oriented unit material normal. With normalized flat area average, it satisfies
+\[
+ \left|\fint_{B_\rho}\frac{\Delta f}{2k}\right|^2
+ \ \ge\ 1-W^4D-\tfrac32\left(Wm^2/\sqrt2+W^3\sqrt D\right)^2.       \tag{1}
+\]
+In particular strict positivity of the right side preserves the sign of the averaged height Laplacian through the whole movie. The average is a boundary integral of the first derivatives of the actual graph. It is invariant under the choice of oriented orthonormal axes in the tangent plane and varies continuously with the frame.
+
+To verify the area estimate first work on a smooth frame. The real injectivity radius is at least \(\pi R\). Its conjugate radius has this lower bound by \(K\le R^{-2}\), and a shorter alternative in the injectivity-radius lemma would produce a smooth closed geodesic shorter than \(2\pi R\), contradicting the total-curvature inequality for its spatial unit-speed curve with curvature at most \(1/R\). Integrating the polar Jacobi equation with initial data \(j(0)=0,j'(0)=1\) gives the identity
+\[
+ |B_G(p,L)|_G-2\pi R^2(1-\cos(L/R))
+   =\int_{B_G(p,L)} R^2[1-\cos((L-d_G(p,q))/R)](k^2-K_G(q))\,dA_G .
+\]
+The metric window bounds the first area by \(\beta^2|B_g(p,L/\alpha)|_g\). The integrand has one sign. On the true ball of radius \(a\) this bounds the integral of \(k^2-K_G\) by \(k^2\pi\rho^2 D\).
+
+Start the graph at \(p\) and lift the straight radial rays in the true tangent-plane projection. The angle of the normal along a lift is at most its arc length divided by \(R\). Its projected radial speed for unit arc length is therefore at least the cosine of this angle bound up to arc length \(a\). All rays extend to radius \(\rho=R\sin(a/R)\) in the intrinsic \(a\)-ball. This constructs one continuously selected graph with \(|\nabla f|\le m\). Write \(W_x=\sqrt{1+|\nabla f|^2}\) and \(U_x=I+\nabla f\otimes\nabla f\). For a symmetric representative \(S\) of the actual shape operator, with the consistent graph sign, \(D^2f=W_x U_x^{1/2}S U_x^{1/2}\). Thus
+\[
+ \det D^2 f=W_x^4 K_G\ge k^2-W^4(k^2-K_G),\qquad
+ |(D^2f)^\circ|\le Wk m^2/\sqrt2+W^3|S^\circ|.
+\]
+Since \(|S^\circ|^2=(\kappa_1^2+\kappa_2^2)/2-K_G\le k^2-K_G\), the last integral estimate and \(dx\le dA_G\) bound the normalized flat \(L^2\) norm of the traceless Hessian by \(k(Wm^2/\sqrt2+W^3\sqrt D)\).
+
+Set \(\lambda=\Delta f/2\), \(T=(D^2f)^\circ\). On a Euclidean disk, \(\operatorname{div}T=d\lambda\) and \(\operatorname{Var}\lambda\le 2\fint|T|^2\). In fact the zero-trace divergence right inverse on a disk has squared operator norm two from mean-zero \(L^2\) to the gradient norm. Pair \(T\) with that inverse applied to \(\lambda-\fint\lambda\) and integrate by parts. The disk constant follows from the Babuška–Aziz constant \(1+\Gamma\), where the Friedrichs constant \(\Gamma=1\) for a disk by the orthogonal power series of conjugate harmonic functions. Substitution in \((\fint\lambda)^2=\fint\det D^2f+\tfrac12\fint|T|^2-\operatorname{Var}\lambda\) proves (1). Spatial \(C^2\) frames follow by smooth approximation with \(C^2\) error tending to zero. Every radius strictly below \(R\) persists in such approximations, by the uniform local graph curvature estimate for nearby feet and strict chord inequalities on separated pairs. Apply the smooth estimate and then let the auxiliary radius tend to \(R\). [Costabel and Dauge, Theorem 2.1](https://arxiv.org/abs/1303.6141)
+
+For a directly checkable finite tolerance take \(\alpha^2=1-10^{-6}\), \(\beta^2=1+10^{-6}\), \(\rho=R/5\) and \(L=R/2\). If the reference material ball of radius \(.51R\) at \(p\) has \(K_g\ge q/R^2\), area comparison bounds its sub-ball of radius \(L/\alpha\) by \(2\pi R^2[1-\cos(\sqrt q/(2\alpha))]/q\). When \(q=.90\) this gives \(D<.29010\) and the genuine graph average has magnitude \(>.374\,k\). When \(q=1\) it gives \(D<.0002740\) and magnitude \(>.998\,k\). These inequalities can be checked using \(a/R<.2015\), \(W^2=25/24\), \(m^2=1/24\). Bound \(1-\cos(\sqrt s)\) above through term \(s^7/14!\) and below through term \(-s^6/12!\) of its alternating expansion for \(s\le1\). This finite test concerns actual graph averages at a fixed material point across different induced metrics. It can be applied directly from a verified reference ball area even when no pointwise curvature lower bound for the reference ball is available.
