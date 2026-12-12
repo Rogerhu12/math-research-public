@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-fixed-degree-twenty-five-cycles-and-a-uniform-isogeny-class-criterion**](results/R2119-the-fixed-degree-twenty-five-cycles-and-a-uniform-isogeny-class-criterion.md) 已证明。每个实际水平 n>1 迫使两个固定底域之一上的二亏格 Jacobian 出现次数固定为 25 的简单同源闭链。给定二次扩张上平凡的全部扭曲间的 (5,5) 同源图恰为等长环之并，环长是 (2+i)^r 的一个坐标首次被 n 整除的 r，严格大于 2log₅ n。Serre 一致性等价于仅对这些固定次数简单环限长，也等价于固定维数、底域次数下原椭圆曲线幂的整个底域同源类大小有一致上界。
+
+沿环的长复合具有本原核，排除了仅靠对偶折返造成的假长链。水平 5 的局部同源存在性本身没有限制全局闭合长度。 研究一组固定小次数的同源同时作用时的独立性和短关系，寻找限制同源类中实际闭链的新输入。
+
 [**R2119-all-quadratic-forms-of-the-fixed-base-jacobians-and-uniform-bounds-for-unpolarized-twists**](results/R2119-all-quadratic-forms-of-the-fixed-base-jacobians-and-uniform-bounds-for-unpolarized-twists.md) 已证明。固定两个底域之一和同一个二次扩张，上一分类的每个 n 层恰好是其中任一 Jacobian 在该扩张上平凡的全部非极化扭曲。所有扭曲都仍是底域单的二亏格 Jacobian。Serre 一致性等价于这些二次扩张中扭曲数一致有界，也等价于任意固定维数、底域次数和分裂扩张次数下，对几何同源于有理非 CM 椭圆曲线幂的整个族给出这样的界。
 
 有限扩张的扭曲数问题缩小到了两个固定底域上的二次扩张。已知固定自同构群的有限性仍容许自同构群的同余指数随原点变化。 把这些扭曲之间的同源限制到固定的次数 25，并计算每个闭链的精确长度与其在几何同构上的退化。
