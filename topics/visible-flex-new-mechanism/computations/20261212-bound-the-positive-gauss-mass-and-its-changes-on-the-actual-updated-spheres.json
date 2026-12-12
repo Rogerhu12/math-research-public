@@ -1,0 +1,12 @@
+{
+  "times": [
+    0,
+    0.5,
+    1
+  ],
+  "grids": [
+    160,
+    320
+  ],
+  "include_joint": true
+}
