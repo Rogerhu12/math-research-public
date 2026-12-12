@@ -27,3 +27,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.865.** [One extension in which every finitely generated Galois subgroup misses all original large-primary classes](results/R57-865.md). 同一个有 Northcott 性质的域内，任给有限多个绝对 Galois 元素，每个大素部分的原挠子都有被这些元素同时固定的点。可除主部对应点群完备化多出的不变量，逐素有限生成子群也都看不到。
 
 - **R57.866.** [A real choice of the fixed quaternionic test and the half-degree bound for both splitting types](results/R57-866.md). 可选一个固定的参数化，短族中每个邻点的带权迹平移后都在 A(Q)，每个素位的赋值都等于 t。于是所有分解型统一有 2t<p−1−2k，k≫p^(1/67)/log p。
+
+- **R57.867.** [A two-curve Gaussian derivative system and simultaneous integral primitives of the full neighbor sums](results/R57-867.md). 任意深度下每个原通常主部的半长控制固定参数化的 T 下降。若 G1 失败，在固定正密度级数的所有惰性导子上，完整邻点迹的二倍对每个旋转生成元都有唯一整的迹零差分原像。
