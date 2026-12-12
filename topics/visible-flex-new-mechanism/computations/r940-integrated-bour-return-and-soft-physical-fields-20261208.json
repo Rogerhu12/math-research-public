@@ -1,5 +1,5 @@
 {
-  "entry": "r940_cover_the_actual_selected_free_endpoint_dyadic_torus_at_its_own_certified_diameter.py",
+  "entry": "r940_fit_a_single_complete_initial_surface_tensor_and_positive_spatial_world_fields_on_the_proved_temporal_splice.py",
   "common_source_directory": "topics/visible-flex-new-mechanism/scripts",
   "programs": {
     "core.hpp": [
@@ -10,46 +10,151 @@
       "@/r940_enclose_the_spatial_curvature_and_positive_material_maps_of_every_time_slab_on_a_complete_quintic_spline_torus.py",
       "4ae5afe0478702ff5587cb45c1f0b08593678588"
     ],
-    "intrinsic_path_rectangles.py": [
-      "@/r940_eliminate_the_saved_near_double_normal_pairs_of_the_registered_spline_torus_by_certified_true_material_paths.py",
-      "059ba948d3458ecdadd3af3692e600ad81b45f52"
+    "marks.py": [
+      "@/r940_prove_material_motion_on_the_registered_complete_time_spline_torus_by_exact_inverse_residuals_and_both_quaternion_bounds.py",
+      "c4d21e2c9c4e6d23f6cf32b62c801a53270d3cd1"
     ],
-    "spatial_double_pairs.py": [
-      "@/r940_cover_all_spatial_pairs_and_every_time_of_the_complete_spline_torus_by_local_monotonicity_and_actual_double_normal_chords.py",
-      "e336c0da824381ff0c3f7b7db96c24be9ab99b08"
+    "geometry.py": [
+      "@/r940_free_the_registered_material_map_and_the_common_spatial_tensor_on_the_entire_rigorously_thick_bour_spline_torus.py",
+      "52597ec2782485e657bb641e042c696e5e1bd0e7"
     ],
-    "complete_static_harmonic_torus_reach.py": [
-      "@/r940_certify_the_complete_initial_surface_of_the_new_jointly_scaled_harmonic_torus_by_actual_bernstein_focal_and_global_double_normal_covers.py",
-      "f3cca74e60ffb3f229db5b21d5404bd297bda937"
+    "exact_knots_diameter.py": [
+      "@/r940_certify_the_true_dyadic_biquintic_initial_diameter_and_both_motion_signs_of_the_reconstructed_second_torus.py",
+      "29d8503201fe37df91023f209cc125ddc54e9dc7"
     ],
-    "certify_dynamic_full_step.py": [
-      "@/r940_certify_actual_dynamic_slabs_of_the_full_step_harmonic_torus_using_correlated_covariant_bernstein_focal_matrices_and_global_double_normal_bounds.py",
-      "144b1257608ca59eadeaf87d3903ebafef226051"
+    "parent_quintic.py": [
+      "@/r940_reconstruct_the_second_torus_in_one_explicit_dyadic_quintic_movie_and_improve_its_full_periodic_world_gradients.py",
+      "3cf151059e10f2e7567b5a6fb417ba7b17e801e0"
     ],
-    "r940_cover_the_actual_selected_free_endpoint_dyadic_torus_at_its_own_certified_diameter.py": [
-      "@/r940_cover_the_actual_selected_free_endpoint_dyadic_torus_at_its_own_certified_diameter.py",
-      "d5ae097b302ad459e868baf8b7edec5892a414a4"
+    "contact_rows.py": [
+      "@/r940_correct_the_witnessed_focal_failures_of_the_explicit_biquintic_torus_in_all_cartesian_control_coordinates.py",
+      "4f7f7dcbcbfeed255cb6c23a2d760e77f7df3d5a"
     ],
-    "attained_dyadic_world_continuous_verifier.py": [
-      "@/r940_test_the_moving_focal_and_ordered_chord_extrema_and_cover_the_exact_corrected_second_torus.py",
-      "7fc3e619dfc0f4ee007282964ee5e92d83245f31"
+    "harmonic_rows.py": [
+      "@/r940_differentiate_the_actual_whole_registered_torus_in_a_spatial_cubic_lattice_with_area_and_harmonic_periods.py",
+      "eca3a732f1932da2083e70e7c8609131052ceed0"
     ],
-    "selected_physical_object_and_expected_parent.py": [
-      "topics/visible-flex-new-mechanism/computations/r940-identify-the-harmonic-and-initial-tensor-improving-physical-endpoint-return.py",
-      "51cfa877dbfcb736f9c0cc7662a6b0b07578774c"
+    "released_world_source.py": [
+      "@/r940_change_both_end_shapes_and_the_interior_of_the_dyadic_torus_through_full_cartesian_fields_with_a_shared_initial_metric.py",
+      "174645411bf10867f0a57ef78e4380189796df55"
+    ],
+    "direct_accepted_dyadic_world_and_protected_controls.py": [
+      "@/r940_read_only_the_attained_dyadic_torus_coefficients_and_its_exactly_protected_end_stencils.py",
+      "cd0fe5675f37a51b1b91dd85f9dbed208e447abd"
+    ],
+    "actual_rational_signed_end_witnesses.py": [
+      "@/r940_recover_signed_motion_witnesses_directly_from_the_two_attained_dyadic_control_nets.py",
+      "19d124192fce8786cef43fb57965ee22b8c08d5a"
+    ],
+    "exact_attained_initial_metric_feet.py": [
+      "@/r940_certify_lower_bounds_for_the_registered_metric_error_of_an_attained_dyadic_world_from_moving_exact_material_feet.py",
+      "b5e3b19739a26e71f089d3accd479eebe5771c0c"
+    ],
+    "actual_released_quintic_before_coupling_all_knots.py": [
+      "topics/visible-flex-new-mechanism/computations/r940-bind-the-actual-two-end-quintic-before-solving-the-complete-knot-contact-matrix.py",
+      "05c45cea0d2c922e54e2afece4ced31cfed702c5"
+    ],
+    "attained_two_direction_solver.py": [
+      "@/r940_couple_the_two_neighboring_world_knots_and_the_shared_initial_shape_for_all_actual_quintic_contact_rows.py",
+      "935e6730a104366f9e92bad2bc92c1bc7bfdd625"
+    ],
+    "stable_dyadic_normal_chords.py": [
+      "@/r940_evaluate_arbitrarily_short_ordinary_normal_chords_by_a_piecewise_quintic_integrated_hessian.py",
+      "6cd908eaae5b2d92d17de6c0674ff715fb9a525c"
+    ],
+    "stable_quintic_world_linearisations.py": [
+      "@/r940_differentiate_the_integrated_tangent_and_hessian_stencils_of_the_true_normal_chord_quotient.py",
+      "5ec9e2dda559b64f9516b040b7d73f470f820011"
+    ],
+    "joint_harmonic_area_rows.py": [
+      "@/r940_project_a_whole_harmonic_area_wave_discrepancy_to_both_actual_knot_worlds_with_two_scalar_adjoint_solves.py",
+      "87fa59efac9eed9fbf1ca80dbfa3b2b8a3d9d8da"
+    ],
+    "specified_returned_world_for_its_next_joint_physical_change.py": [
+      "topics/visible-flex-new-mechanism/computations/r940-bind-the-actual-selected-quintic-before-changing-both-harmonic-area-profiles.py",
+      "4f6166a69bbd50db98cc17690ce2569792e7dac1"
+    ],
+    "handed_physical_world_with_harmonic_loads.py": [
+      "@/r940_change_both_ends_and_the_whole_quintic_torus_from_its_returned_fields_with_a_common_phase_and_the_full_registered_tensor.py",
+      "3df6fb465c23330f49cf782e42d0407b937629eb"
+    ],
+    "combined_positive_material_clock.py": [
+      "@/r940_compose_compact_periodic_material_disks_and_positive_shears_and_enclose_the_resulting_true_terminal_labels.py",
+      "603e9351911cc44759cbac8259465e0cc53f451f"
+    ],
+    "registered_world_tangents.py": [
+      "@/r940_couple_a_returned_positive_material_map_to_actual_full_world_tangents_and_keep_the_initial_metric_at_the_same_labels.py",
+      "96c1ca6975a26196554b56b42003edc9341b130f"
+    ],
+    "compact_metric_identity_patches.py": [
+      "@/r940_assemble_compact_periodic_material_jet_patches_at_the_actual_spacetime_tensor_peaks.py",
+      "c8f18a307f02fc0d1facf2e3a4f0348c3a6f0de4"
+    ],
+    "certified_changed_label_positions.py": [
+      "@/r940_enclose_both_rigid_motion_signs_after_releasing_the_final_periodic_material_control_stencils.py",
+      "4a69e65725b9aa4b6fa777787ac4a111be66982c"
+    ],
+    "attained_both_positive_material_layers.py": [
+      "@/r940_fit_globally_monotone_material_coordinates_to_the_certified_second_torus_while_fixing_its_two_real_motion_witnesses.py",
+      "01cc1ba8a30b0eb159d5e1e27b72552826afef0c"
+    ],
+    "bound_actual_positive_clock_and_physical_world.py": [
+      "topics/visible-flex-new-mechanism/computations/r940-bind-the-actual-independent-physical-and-positive-material-returns-before-changing-the-whole-world.py",
+      "1508d410a33df4193eeca6631e54c0fbad47189e"
+    ],
+    "continuous_parent_tube_before_reach_preserving_affine_changes.py": [
+      "topics/visible-flex-new-mechanism/computations/r940-bind-the-proved-all-knot-quarter-before-moving-the-entire-torus-by-positive-matrices.py",
+      "21d7b9bfd2db15d4cdd8887ddad4ff37deee5ae9"
+    ],
+    "reach_preserving_registered_affine_parent.py": [
+      "@/r940_move_the_actual_registered_knot_graph_torus_through_positive_spatial_maps_that_transmit_its_whole_rolling_radius.py",
+      "4f8f4d2a045773d22856896f9ca2a51edc7117ce"
+    ],
+    "r940_fit_a_single_complete_initial_surface_tensor_and_positive_spatial_world_fields_on_the_proved_temporal_splice.py": [
+      "@/r940_fit_a_single_complete_initial_surface_tensor_and_positive_spatial_world_fields_on_the_proved_temporal_splice.py",
+      "8dd543c2793c1a7cc6a107e4ca811bd4ff6f4344"
+    ],
+    "certified_splice_and_preceding_affine_law.py": [
+      "topics/visible-flex-new-mechanism/computations/r940-identify-the-full-tube-splice-and-the-reusable-triangular-spatial-law.py",
+      "2fce35b5c044669d00cc18e44c6573f63082c24e"
     ]
-  },
-  "subject": "Cover every physical time slab after simultaneously reducing the registered initial metric error and the harmonic area waves",
-  "named_previous_members": {
-    "16599945953": {
-      "full_registered_tangent_and_harmonic_area_field_on_the_attained_quintic_torus.json": "full_registered_tangent_and_harmonic_area_field_on_the_attained_quintic_torus.json",
-      "retained_world_lowering_both_the_harmonic_wave_and_own_metric_peak.npz": "retained_world_lowering_both_the_harmonic_wave_and_own_metric_peak.npz"
-    }
   },
   "actual_finished_parent": {
     "workflow_id": 445098604,
-    "run_id": 48930546980,
-    "head_sha": "15190c98d6e7948a5bf14acae127dfd374f8eb91",
-    "artifact_name": "integrated-physical-torus-48930546980"
+    "run_id": 48934138888,
+    "head_sha": "d8f3e6c1700fd5d7bf7e89919000ade48a0f2c01",
+    "artifact_name": "integrated-physical-torus-48934138888"
+  },
+  "subject": "Jointly change the proved temporal splice and a single full static initial-surface comparison metric",
+  "additional_previous": [
+    [
+      16597443258,
+      "ec032df354e541574b327d9067858b56ffdc29f5c8a3275b33d0a989b4b743b6"
+    ],
+    [
+      16596788077,
+      "1f277fc83befb24d66259ae4d28455197e3f7493c4523d1cd5ef04479ab4d100"
+    ],
+    [
+      16599173452,
+      "22b2bf96c2696fcbfbd1d500741d9a85f86aeafbc7bd0b6fb73291227c171639"
+    ]
+  ],
+  "named_previous_members": {
+    "16597443258": {
+      "actual_periodic_peak_disk_changes_of_the_certified_quintic_registration.json": "actual_periodic_peak_disk_changes_of_the_certified_quintic_registration.json"
+    },
+    "16596788077": {
+      "released_terminal_material_labels_on_the_certified_two_end_physical_torus.json": "released_terminal_material_labels_on_the_certified_two_end_physical_torus.json",
+      "positive_chart_layers_and_unfrozen_endpoint_witnesses_on_the_second_torus.npz": "positive_chart_layers_and_unfrozen_endpoint_witnesses_on_the_second_torus.npz"
+    },
+    "16599173452": {
+      "continuous_affine_changes_of_the_globally_thick_registered_knot_graph_world.json": "continuous_affine_changes_of_the_globally_thick_registered_knot_graph_world.json",
+      "rational_triangular_end_maps_and_all_affine_control_grams_along_the_registered_torus.npz": "rational_triangular_end_maps_and_all_affine_control_grams_along_the_registered_torus.npz"
+    },
+    "16600430409": {
+      "certified_splicing_of_actual_physical_knot_intervals_with_a_common_endpoint_world.json": "certified_splicing_of_actual_physical_knot_intervals_with_a_common_endpoint_world.json",
+      "complete_globally_covered_registered_physical_world_after_temporal_splicing.npz": "complete_globally_covered_registered_physical_world_after_temporal_splicing.npz"
+    }
   }
 }
