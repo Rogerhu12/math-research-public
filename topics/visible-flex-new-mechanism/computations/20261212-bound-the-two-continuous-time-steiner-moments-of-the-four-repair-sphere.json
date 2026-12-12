@@ -13,6 +13,8 @@
     8
   ],
   "min_degree": 12,
-  "max_degree": 30,
-  "time_tail": 0.00008
+  "max_degree": 44,
+  "time_tail": 0.00008,
+  "max_depth": 9,
+  "certified_prefix_end": 0.421875
 }
