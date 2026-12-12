@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-recover-all-ordinary-cm-traces-by-level-two-markings**](results/R2119-recover-all-ordinary-cm-traces-by-level-two-markings.md) 已证明。在完整二挠标记上以同源模二迹区分奇偶，任意 n（包括偶数）的算子迹给出分开的 Frobenius 矩。权仅需 4,6,…,p+1，按判别式三角反演即等价于全部普通 CM 迹消失。
+
+仍需让这些标记上的迹约束作用到单个 f，并给出一致的非消失机制。 在 Γ(2) 区分奇偶两类对应的级数上证明固定权模性，给出反向检验的有限界。
+
 [**R2119-real-product-character-of-two-moving-noneisenstein-rotation-fields**](results/R2119-real-product-character-of-two-moving-noneisenstein-rotation-fields.md) 已证明。非立方且任意两个不同的非爱森斯坦实际域，VT 比两组全部层数乘积的 5/2 次幂多固定正幂。整 j 或两组极点全双深时超过 14/5。实乘积角色只付自身导子。
 
 两域结论不要求前导域固定，但不能将每对的约束直接乘出任意多域的同一指数。 对所有合成符号同时应用实角色方法，计入公共分歧在不同乘积中的消除。
