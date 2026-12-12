@@ -2,60 +2,32 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2495,
-      "source": "notes/2026-12-12-one-point-independent-split-ray-prime-gives-the-calibrated-original-ordinary-digit-in-an-exact-finite-group.md",
-      "result": "results/R2495-one-point-independent-split-ray-prime-gives-the-calibrated-original-ordinary-digit-in-an-exact-finite-group.md",
-      "title": "One point-independent split ray prime gives the calibrated original ordinary digit in an exact finite group",
-      "summary": "在单字符域模 $r^3$ 预定射线类可取 $q\\le\\exp(O_F(r^2\\log r))$，$E_1(\\mathbf F_q)[r^\\infty]=(\\mathbf Z/r^2)^2$。原参考投影为阶 $r^2$ 生成元，原分子投影为它的 $rs$ 倍，$I_C'(0)/I_V(0)\\equiv-(r-1)s\\bmod r$。"
+      "number": 2503,
+      "source": "notes/2026-12-12-optimal-inert-brandt-pairs-read-the-genuine-ordinary-central-derivative-at-every-finite-precision.md",
+      "result": "results/R2503-optimal-inert-brandt-pairs-read-the-genuine-ordinary-central-derivative-at-every-finite-precision.md",
+      "title": "Optimal inert Brandt pairs read the genuine ordinary central derivative at every finite precision",
+      "summary": "强普通处，任意 $a\\ge n+1$ 两惯性辅助使旧点行列式为单位、Brandt 阶赋值为 $(a-t_r)_+$，兼读 $D_r\\bmod r^n$。三枚仅靠旧点和局部 Artin 指定，二阶差分商给整个有限群环的 $I_C/I_V$。有限研究窗可共用。"
     },
     {
-      "number": 2496,
-      "source": "notes/2026-12-12-one-height-bounded-rational-prime-classifies-every-original-finite-depth-throughout-any-finite-study-window.md",
-      "result": "results/R2496-one-height-bounded-rational-prime-classifies-every-original-finite-depth-throughout-any-finite-study-window.md",
-      "title": "One height-bounded rational prime classifies every original finite depth throughout any finite study window",
-      "summary": "任意有限研究窗，同一枚高斯分裂有理素数无误标出两个固定原曲线全部真实有限深度平台。共同单坐标系数域度 $\\le8D$，一次射线类取 $\\log\\ell\\ll D\\log(2Q)$。存在性允许最小正旗未知，逐深度可扫遍有限有界素数。"
+      "number": 2504,
+      "source": "notes/2026-12-12-the-actual-all-inert-prime-distribution-of-gaussian-point-generation-and-of-invisible-original-selmer-obstructions.md",
+      "result": "results/R2504-the-actual-all-inert-prime-distribution-of-gaussian-point-generation-and-of-invisible-original-selmer-obstructions.md",
+      "title": "The actual all-inert-prime distribution of Gaussian point generation and of invisible original Selmer obstructions",
+      "summary": "固定全裂族上，所有惰性 $p>Y$ 的整个约化由同一高斯曲线真点生成的事件（两曲线任选一）有实际密度 $1-(1+o(1))/(18Y^9\\log Y)$。紧旗及有限下降旗亦有无条件乘积，原成功数可由加权不可见频率读出。"
     },
     {
-      "number": 2497,
-      "source": "notes/2026-12-12-the-whole-usual-primary-from-the-scalar-distribution-at-one-arbitrarily-high-fixed-order.md",
-      "result": "results/R2497-the-whole-usual-primary-from-the-scalar-distribution-at-one-arbitrarily-high-fixed-order.md",
-      "title": "The whole usual primary from the scalar distribution at one arbitrarily high fixed order",
-      "summary": "固定任意一个偶阶 $n\\ge d=\\dim\\mathrm{Sel}_r$，只用全 $n$ 元 Brandt 整数矩的标量赋值逐次分布，无需子集或单位参考，即唯一恢复原通常主部。精度 $2j+1$ 反求长度至少 $j+1$ 的个数。给每步频率差闭式，只有旧块内的二维剩余核贡献。"
+      "number": 2505,
+      "source": "notes/2026-12-12-simultaneous-harmonic-interpolation-on-both-study-lattices-and-all-depths-of-ramified-hilbert-readings.md",
+      "result": "results/R2505-simultaneous-harmonic-interpolation-on-both-study-lattices-and-all-depths-of-ramified-hilbert-readings.md",
+      "title": "Simultaneous harmonic interpolation on both study lattices and all depths of ramified Hilbert readings",
+      "summary": "任意深 $m$，同一谐多项式在原格及其 $p$ 局部对偶格可独立指定非分歧与分歧真 CM 读数，保持格水平。以大角次数同余校正另一格，得整值 $p^{-L/2}U_p$ 同伴。两种完整 Hilbert 读数任一模 $p^m$ 非零即原通常主部有限，不要求单位。"
     },
     {
-      "number": 2498,
-      "source": "notes/2026-12-12-the-full-first-heegner-derivative-as-one-harmonic-quadratic-ternary-theta-series-at-the-study-prime-itself.md",
-      "result": "results/R2498-the-full-first-heegner-derivative-as-one-harmonic-quadratic-ternary-theta-series-at-the-study-prime-itself.md",
-      "title": "The full first Heegner derivative as one harmonic quadratic ternary theta series at the study prime itself",
-      "summary": "研究素数 $p$ 对辅助域惰性且 $p\\nmid\\#E(\\mathbf F_{p^2})$ 时，权 $7/2$ 的完整 Hilbert 读数扩展到普通非异常情形。超奇异 Cartan 标记至少 $1-2/(p-1)$ 有非零斜率，各给每个第一层读数无穷多个极大 CM 实现。"
-    },
-    {
-      "number": 2499,
-      "source": "notes/2026-12-12-one-exterior-prime-reads-the-genuine-ordinary-central-derivative-to-every-prescribed-precision.md",
-      "result": "results/R2499-one-exterior-prime-reads-the-genuine-ordinary-central-derivative-to-every-prescribed-precision.md",
-      "title": "One exterior prime reads the genuine ordinary central derivative to every prescribed precision",
-      "summary": "真实稳定 CM 塔的中心积分一阶项由预定射线类中一个一次素数的有限域真点平移和给出，有限研究窗全部精度可共用。任一高位非零即全主部有限，单 $r$ 时 $\\log q\\ll_F(r-1)r^{2n-1}(n+1)\\log r$。"
-    },
-    {
-      "number": 2500,
-      "source": "notes/2026-12-12-one-place-gaussian-point-realization-and-the-necessary-reduction-index-and-height-of-any-common-obstruction.md",
-      "result": "results/R2500-one-place-gaussian-point-realization-and-the-necessary-reduction-index-and-height-of-any-common-obstruction.md",
-      "title": "One-place Gaussian point realization and the necessary reduction index and height of any common obstruction",
-      "summary": "单个高斯地方可给两条曲线全深度检验。任何局部失败的研究素数集强制 $T=\\prod p^{t_p}$ 整除约化指数，真点秩四给 $\\ell\\gg T\\log^2(2T)$。指定共同槽的八个独立点给 $\\ell\\gg T\\log^4(2T)$。"
-    },
-    {
-      "number": 2501,
-      "source": "notes/2026-12-12-one-harmonic-lift-on-the-two-local-dual-lattices-reads-inert-and-ramified-full-heegner-traces.md",
-      "result": "results/R2501-one-harmonic-lift-on-the-two-local-dual-lattices-reads-inert-and-ramified-full-heegner-traces.md",
-      "title": "One harmonic lift on the two local dual lattices reads inert and ramified full Heegner traces",
-      "summary": "取 R2498 的物理二阶导数定调和提升，同一权 $7/2$ 整级数在 $p$ 局部对偶格有整伴随 $p^{-1}U_p$。基本指标 $d,pd$ 分别读惰性、分歧辅助域的实际完整 Hilbert 导数，分歧公式为 $[T^{pd}]\\Theta/p=(d/2)S_{pd}$，保第二位且不除类数。任一读数非零即原主部为零。"
-    },
-    {
-      "number": 2502,
-      "source": "notes/2026-12-12-all-witt-depths-of-the-full-heegner-derivative-on-the-same-study-prime-quaternion-lattice.md",
-      "result": "results/R2502-all-witt-depths-of-the-full-heegner-derivative-on-the-same-study-prime-quaternion-lattice.md",
-      "title": "All Witt depths of the full Heegner derivative on the same study-prime quaternion lattice",
-      "summary": "任意深 $m$、$p^m\\mid q+1$，完整 Hilbert 一阶导数等于同格单一谐 theta 的基本系数除 $2(-d)^{L/2}$，不升 $p$ 水平。$2\\le m\\le p-2$ 取 $L=p^{m-1}-1$，一般取充分大 $p^M-1$。非零含非单位即原主部有限。"
+      "number": 2506,
+      "source": "notes/2026-12-12-saturated-translates-of-complete-ramified-subgroup-norms-of-the-two-prime-heegner-derivative-at-every-witt-depth.md",
+      "result": "results/R2506-saturated-translates-of-complete-ramified-subgroup-norms-of-the-two-prime-heegner-derivative-at-every-witt-depth.md",
+      "title": "Saturated translates of complete ramified-subgroup norms of the two-prime Heegner derivative at every Witt depth",
+      "summary": "两真惰性辅助的理想立方体读数在每个 Witt 深度可任给且有无穷极大域实现。取标记分歧理想的完整范数后，可取任意多个分裂理想平移使真实点 $p$ 饱和独立。任意深完整补迹若非零由符号互反律即原主部有限，无需奇偶性。"
     }
   ],
   "read_results": []
