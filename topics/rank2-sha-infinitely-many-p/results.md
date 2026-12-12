@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2531（Two residue maps at one fixed good prime read every original ordinary derivative and its mixed height）**。固定外部有理素数 $q$ 及其在 $F^{ab}$ 上相同的两个绝对处，在 $\mathbf F_{q^{(r-1)r^{2N}}}$ 取同一除法点的两处约化差，全深读所有大强分裂 $r$ 的原导、混合高度和确切主部归一化商。以局部读器的 pro-$r$ 分量收敛积选择两处，二处相对位置仍承载全局信息。[完整证明](results/R2531-two-residue-maps-at-one-fixed-good-prime-read-every-original-ordinary-derivative-and-its-mixed-height.md)。
+
 - **R2530（A spherical Hecke functional for all complete Heegner derivatives and propagation of one nonzero maximal-field reading）**。仅用 $Npqr$ 线性框架得全部良壳的 Hecke 泛函，除 unary theta 后读完整两导数。以二维迹恒等式和 Chebotarev，从一个完整非零域推出某固定 diamond 乘 $T_L$ 正密度非零，密度至少帧点数倒数的四分之一。进而有无穷多个完整非零域，其判别式在种子判别式外两两互素，可逐步匹配种子的不分歧分裂型。[完整证明](results/R2530-a-spherical-hecke-functional-for-all-complete-heegner-derivatives-and-propagation-of-one-nonzero-maximal-field-reading.md)。
 
 - **R2529（One determinant with actual scalars for all inert CM moments and one point-pairing constant）**。在含横截零核心的全惯性群环中直接以局部二阶投影作矩阵行，先消去删处欧拉因子。全部子集的真 CM 整矩除显式局部比例后，同为一个单位乘同一交替图的主子行列式。任意两处用同一个 $\Lambda_r$ 乘两真点约化行列式平方，$v_r(\Lambda_r)=t_r$，无逐对单位及参考条件。[完整证明](results/R2529-one-determinant-with-actual-scalars-for-all-inert-cm-moments-and-one-point-pairing-constant.md)。
