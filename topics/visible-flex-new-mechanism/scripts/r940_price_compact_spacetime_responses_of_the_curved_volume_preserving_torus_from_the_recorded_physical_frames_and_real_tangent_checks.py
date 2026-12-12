@@ -49,7 +49,7 @@ def fit(table,kn,interp,M,trust,initial,weight):
     return C,dict(valid=True,working_peak=float(o.x[m]),objective=float(o.fun))
 
 
-def solve(d, completed_bank=False):
+def solve(d, completed_bank=False, outer_stage=None):
     ctx.prec=180;receipt=d.read('exact_partial_curved_profile_setup_before_reducing_the_world_response.json')
     if receipt.get('finished',False):raise ValueError('different completed world')
     if receipt['selected'] is not None or any(v.get('status')==0 for v in receipt['programs']):
@@ -71,6 +71,7 @@ def solve(d, completed_bank=False):
     stage=None
     if continuation is not None:
         stage=continuation.Returned(d,ico,ct,frame,frs,ID)
+        if outer_stage is not None:stage=outer_stage(d,stage,ico,ct,frame)
         old_fixed=fixed;old_after=afterjet
         def fixed(t,X,T):return stage.tangents(t,*old_fixed(t,X,T))
         def afterjet(t,F):return stage.jets(t,old_after(t,F))
@@ -82,7 +83,8 @@ def solve(d, completed_bank=False):
     earlier=prior_motion(base,frame,den);cap=(arb(earlier['diameter_upper'])/arb(d.ep['physical_s0'][0])).upper()
     if stage is not None:
         cap,marks,ends=stage.endpoints(cap,marks,ends)
-        frs=[(np.asarray(v,dtype=np.int64),int(k)) for v,k in receipt['axes']];axes=[a/k for a,k in frs]
+        frs=[(np.asarray(v,dtype=np.int64),int(k)) for v,k in receipt['axes']] if outer_stage is None else continuation.select_frames(d.pos,d.tang)
+        axes=[a/k for a,k in frs]
     kn=np.unique(np.r_[0.,.13,.31,.51,.69,.82,.92,1.]);zero=np.zeros((len(kn),3,three.op.DIM),np.int64)
     terminal_chord=tuple(ends)
     if len(terminal_chord)!=2:raise ValueError("incomplete actual terminal diameter chord")
@@ -99,9 +101,11 @@ def solve(d, completed_bank=False):
     tt=d.times;q=d.q;spec=np.array([np.array([1-e[:,0].min(),e[:,1].max()-1]) for e in
                                 (np.linalg.eigvalsh(T@T.swapaxes(1,2)) for T in d.tang)])
     baseline=spec.max(0)
-    if np.max(abs(baseline-np.asarray(receipt['baseline'])))>3.e-7:raise ArithmeticError('stored physical baseline disagrees')
+    if outer_stage is None and np.max(abs(baseline-np.asarray(receipt['baseline'])))>3.e-7:raise ArithmeticError('stored physical baseline disagrees')
+    if outer_stage is not None and np.any(baseline>stage.held_sides+3.e-7):raise ValueError('the new actual baseline exceeds its signed parent price')
     S=dict(finished=False,parent=source,partial_run=RUN,partial_zip=HASH,reference=d.view['reference_sha'],setup_checks=receipt['checks'],
-           checked_axes=receipt['axes'],parent_model=stage.chosen,baseline=baseline.tolist(),endpoint=inc,knots=kn.tolist(),programs=[],trials=[])
+           checked_axes=[[a.tolist(),int(k)] for a,k in frs],parent_model=stage.chosen,baseline=baseline.tolist(),endpoint=inc,knots=kn.tolist(),programs=[],trials=[])
+    if outer_stage is not None:S.update(previous_actual_curved_run=stage.RUN,previous_actual_curved_zip=stage.HASH,previous_curved_trial=stage.chosen)
     def save():d.fit.report(d.output,OUT,S)
     save()
     ranks=np.unique(np.r_[np.linspace(0,len(tt)-1,25,dtype=int),np.argsort(-spec[:,0])[:10],np.argsort(-spec[:,1])[:10]])
@@ -138,11 +142,13 @@ def solve(d, completed_bank=False):
                     if norm>1.e-14:pool.append(row/norm)
         if not pool:raise ArithmeticError('empty physical response space')
         a=np.array(pool);E,V=np.linalg.eigh(a.T@a)
-        good=np.flatnonzero(E>1.e-10*E[-1])[-16:];M=V[:,good].T.copy()
+        rank=16 if outer_stage is None else 24
+        good=np.flatnonzero(E>1.e-10*E[-1])[-rank:];M=V[:,good].T.copy()
         M/=np.maximum(abs(M).max(axis=1,keepdims=True),1.e-15)
         S.update(response_rows=len(pool),response_basis_count=len(M),time_sections=len(table),intrinsic_and_geometry_times=choose);save()
         proposals=[]
-        for trust,ini,cost in ((.005,.00025,[.08,.08,.36,.12]),(.013,.0006,[.15,.12,.75,.15]),(.024,.0012,[.045,.045,.18,.08])):
+        fits=((.005,.00025,[.08,.08,.36,.12]),(.013,.0006,[.15,.12,.75,.15]),(.024,.0012,[.045,.045,.18,.08])) if outer_stage is None else ((.0035,.00015,[.08,.08,.26,.1]),(.008,.00035,[.12,.12,.40,.12]),(.016,.0008,[.03,.03,.14,.06]))
+        for trust,ini,cost in fits:
             a,info=fit(table,kn,d.parent.interpolate,M,trust,ini,cost)
             S['programs'].append(info)
             if a is not None:
