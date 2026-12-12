@@ -43,3 +43,5 @@
 2026-12-12 08:54:36 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2422。任一型大 $r$，异常好分裂 $q$ 上 $r\nmid B_2(q)$ 当且仅当原通常 $r$ 主部为零且两有理点生成 $E(\mathbf F_q)/r$。任一本原角的顶范数核有 $2v_\pi\Theta=4+\ell\Sha(A/K)[r^\infty]$（值非零时），四来自两处 Tamagawa 数。改横截条件的残余 Selmer 群给 $v_\pi\Theta\ge s+2-d$，$d$ 是原残余局部秩。无需惰性 $\mu$ 消失输入。
 
 2026-12-12 08:54:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2423。深双标记全最优塔中 $C_{r^j}\times C_{r^i}$、$j\le i$ 的反射域，旧长度增 $i+j$，各 $1\le a\le j$ 新增 $s(r-1)r^{a-1}$ 枚长度 $i+j-2a+1$ 的因子，$\mathrm{res}\,P_0=r^{i+j}P$，残余维数 $sr^j$。横向循环子群上残余群自由，原类是任意深全范数。
+
+2026-12-12 08:54:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2424。对 $X<p\le2X$、$1\le H\le\log X$，允许真实活动辅助 $\ell\le Hp$ 的研究 $p$ 数量及允许全活动双行分裂 $\ell\le Hp^2$ 的 $p$ 数量均 $\ll_E HX/\log^2X$。两个上界筛的奇异因子均平均有界，后一判别式统一为 $-3b^2$。
