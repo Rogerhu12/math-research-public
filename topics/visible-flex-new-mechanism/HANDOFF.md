@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：4c26af0791904d121abe44f60db2be11fad9ce74。
+最近已读公开根与本题 README 的提交：ddce6355624a9e9ad95c035bb13e48e03fde45c2。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -32,7 +32,7 @@
 
 [同刻体积差和三份真网格](results/R940-a-specified-common-witness-time-and-three-material-meshes-on-the-linked-disk-path.md) t=431/432标差>.8960395135、代数体积增>.0117691382，已由半周重验得到异像差>.0004764096。
 
-正三次参数钟的肩焦1.00234超限。
+[五实盘继续](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#releasing-the-spare-radius-and-turn-bounds-at-the-scaled-five-positions) 余量内独谱.00009976，焦.98458。首姿转速贴.047，双侧试探中止，已分开域界与软惩罚续。
 
 五姿腰二喷改.948。十八次时间插值改取66弦查整时谱。 配额中断后按退避恢复。
 

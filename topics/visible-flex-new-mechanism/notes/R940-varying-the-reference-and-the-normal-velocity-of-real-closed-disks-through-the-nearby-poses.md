@@ -134,3 +134,20 @@ On the last independent grid the two noncentral peak errors separately are .0000
 |9|0.874399835|1.28302644|0.976036781|0.406365010|
 
 The large waist excess at the previous output is removed on this grid. This is a change of the physical maps, including the comparison. The 116 ppm interval computation uses those unrounded controls with the common physical scale divided out of both length thresholds. The more permissive target is used for cell enclosures.
+
+## Releasing the spare radius and turn bounds at the scaled five positions
+
+**Numerical evidence.** Use the second saved field of the preceding full-waist solve. Hold the first harmonic at the inner pose. Set the radius target to 1.493018, the marked target to .896436, and the working tube to .298654. Decrease the radius and focal smoothing and release the minimum turning rate to .047. The first saved output had 20 accepted steps including 4 corrected ones.
+
+Use [script](https://github.com/Rogerhu12/math-research-public/blob/ad175a467f58a0527dfb89452fd45a26e8a623c3/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/ad175a467f58a0527dfb89452fd45a26e8a623c3/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48923214268. Input annulus/pivot-1.npz SHA-256 8559010450def5b7131a7cc39d0963eb1c315e3675a1effb920adb5bdf9761cb from archive 16593348102 SHA-256 938cbfa22588e1da84eaf00f0fabbae519f0f3ce92e03f538530816aa1f28509. Output archive 16594689709 SHA-256 a49099a84de99c2d705d8c909104ac6bd9f2fe33ec99577334f80e2e812e251b. pivot-0.npz SHA-256 3280b8a0f529c31af6c141fcc121c8592d22137414169dee6eceda155f13c1da. 
+
+The stages below use one reference disk each. The reference and its tensor can move between stages. The first line uses the input. These are independent checks at 310 angles and 23 radial sites per span. Focal checks use 0.298654. The last two columns apply only to position zero.
+
+|stage|worst index|peak relative Gram|$v$|$\phi$|focal index|focal ratio|$v$|$\phi$|radius|orbit bound|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|input|9|0.00010354422|0.010435714|0.057643951|9|0.9822600|0.2039410|0.6506997|1.492781416|0.8977999297|
+|0|9|0.000099755969|0.031204762|0.095043863|18|0.9845750|0.01619762|1.452126|1.492940467|0.8974918395|
+
+Maximum of the best relative directional gradient discrepancies 2.856483e-9. Final shared data, in the order of the common log scale, the waist coefficients followed by the log square root of the polar determinant, are $(-0.0338608113,-0.0888577359,0.149182860,-0.129659496,0.337283671,0.00655311096,-0.237426426,0.0514506440,0.0414413143,-0.876986413)$. The smallest sampled divided area is 0.44082302. Finite stages give neither an all-time path nor a reach bound.
+
+The waist was also checked on the 20001-angle grid as above. The maximum transverse ratio there was 0.98388059 and the planar ratio 0.98021954. The slot-zero minimum work turn on the fixed guard grid came to .047000000373854545. At the next stage a centered directional test crossed the .047 domain threshold and terminated the run. The turn penalty also started at precisely .047, so the code was rejecting the whole penalized side. Restart at the achieved disk with a smaller hard positivity threshold and unchanged penalty. Only pivot-0.npz from this run is used.
