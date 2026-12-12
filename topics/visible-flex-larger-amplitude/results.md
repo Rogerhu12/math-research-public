@@ -35,3 +35,5 @@
 - [R2234](results/R2234-simultaneous-strict-descent-of-the-worst-time-even-strain-energies.md) 任取有限组偶次幂与正权，可在同一真实运动上同时严格降低它们各自的全时最大积分误差。保持标点邻域，C² 代价为步长平方根阶。
 
 - [R2238](results/R2238-two-interacting-asymptotic-waves-with-a-pointwise-gram-identity.md) 负曲率实物片上，同周期两道渐近波可以同时给出两个独立的非负度量增量，逐点消去全部二阶混项。显式位置与主曲率代价已给出。
+
+- [R2242](results/R2242-a-finite-scale-metric-and-curvature-test-for-double-waves.md) 双波允许近似渐近坐标。给出 h=1/20000 的显式充分条件，余项全谱 <4.002×10⁻¹²，主曲率 <3.006，位移代价 <5.001×10⁻⁹。实际基面和振幅须另验。
