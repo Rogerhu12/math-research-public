@@ -369,3 +369,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.781.** [Rigidity of compressed support and classification of the surviving sections](results/R57-781.md). 对奇分裂范数 N 的同源映射，若所有对应处支撑均缩入指定子群，且 Z 收敛半径超过显式 O(N⁻²) 界，非零整输入要求 N 整除 d，并恰为次数至多 d/N 的整多项式截面拉回。
 
 - **R57.782.** [A common denominator lower bound for compressed sums of finitely many integral rotations](results/R57-782.md). 对一侧仅有限个内旋转的有效组，另一侧允许无穷和。本侧高斯共同分母的模至少为辅助高斯整数模的固定正比例，常数由复均匀化确定，不依赖系数大小或项数。
+
+- **R57.783.** [No compression of any finite sum on the full disk at a split prime away from the denominators](results/R57-783.md). 通过保支撑微分算子、同时消去各项低阶系数及子空间定理，去掉 R782 的分母大小限制。每个有效正组的两侧都必须无穷，任何非空正组的最低行及最低列也都必须无穷。
