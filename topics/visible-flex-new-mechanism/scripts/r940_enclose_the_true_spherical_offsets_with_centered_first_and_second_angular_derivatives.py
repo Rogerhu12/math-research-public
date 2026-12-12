@@ -11,14 +11,24 @@ def main():
     out.mkdir(exist_ok=True,parents=True);obj=out.parent/'centered_rays'
     cpp=Path(__file__).with_suffix('.cpp')
     subprocess.run(['g++','-std=c++17','-O3','-ffp-contract=off','-fno-fast-math','-fopenmp',str(cpp),'-o',str(obj)],check=True)
-    old=np.load(next(source.rglob('endpoint-0-initial-directed-spatial-cover.npz')))['remaining']
-    if old.shape!=(98304,4) or np.any(old[:,1]!=7):raise ArithmeticError('unexpected previous continuous cover')
+    refining=cfg.get('refine_centered',False)
+    if not refining:
+        old=np.load(next(source.rglob('endpoint-0-initial-directed-spatial-cover.npz')))['remaining']
+        if old.shape!=(98304,4) or np.any(old[:,1]!=7):raise ArithmeticError('unexpected previous continuous cover')
     # Partition the actual remaining cells among the 6 cube faces. The separate outputs
     # retain absolute coordinates and record which condition remains uncertain.
     coeff=next(source.rglob('endpoint-0-exported-intervals.txt'))
     for face in cfg['faces']:
-        cells=old[old[:,0]==face]
-        if len(np.unique(cells,axis=0))!=16384:raise ArithmeticError('incomplete cube face')
+        if refining:
+            bad=np.load(next(source.rglob(f'face-{face}-centered-signed-offset-cover.npz')))['remaining']
+            expected=[0,304,97,0,0,0][face]
+            if bad.shape!=(expected,5) or np.any(bad[:,1]!=7) or np.any(bad[:,4]!=2):
+                raise ArithmeticError(('different centered parent',face))
+            cells=np.array([(f,l+1,2*i+a,2*j+b) for f,l,i,j,_ in bad for a in (0,1) for b in (0,1)],dtype=np.int32)
+            if len(cells)==0:continue
+        else:
+            cells=old[old[:,0]==face]
+            if len(np.unique(cells,axis=0))!=16384:raise ArithmeticError('incomplete cube face')
         addr=out.parent/'selected-addresses.txt';np.savetxt(addr,cells,fmt='%d')
         target=out/f'face-{face}-remaining.txt'
         run=subprocess.run([str(obj.resolve()),str(coeff),str(addr),str(target),str(cfg['depth'])],
