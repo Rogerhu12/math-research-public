@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f3be002fd15fbf865adf60956330601eeba52da1
+最近读过的提交：b42567fdd99c52642c836efc35a742486dbac4f1
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2597：The divided central value identity for the two inert companion points in the entire norm quotient
-
-在 R2593 的整双范数商环，真实伴曲点商 $\Theta$ 满足 $(\Theta\Theta^\dagger)=(\det C_{\rm tr}(A;q,\ell))$。两处同时分歧的 Gross–Zagier 比消共同 $B$ 导数，$A,C$ 两份 Robert 元各除去 $XY$ 后，参考 $C$ 端为单位。交换探针允许任意深度，向 $\ell$ 增广保留完整整理想。[完整证明](results/R2597-the-divided-central-value-identity-for-the-two-inert-companion-points-in-the-entire-norm-quotient.md)。
-
 ### R2598：Half the unramified quartic genus characters of degree-eight fields have zero whole study-primary Selmer group
 
 $E:y^2=x^3+39x$，R2594 素数中相对密度一的 $p$，绝对次数八的纯四次底域上有处处不分歧 $(\mathbf Z/4)^{n-1}$ 扩张。非平凡于对角对合的半数特征，任意 $c<1/3$ 时多于 $(\log p)^c$ 个，整个通常 $p$ 主 Selmer 与 Sha 同时零，每野层相应类群与单侧射线亦零。并得无限四次根塔反部可除群消失。[完整证明](results/R2598-half-the-unramified-quartic-genus-characters-of-degree-eight-fields-have-zero-whole-study-primary-selmer-group.md)。
+
+### R2599：Nonvanishing at conductor p cubed on the original pure wild orbit by sieving the critical angular shell
+
+所有充分大普通 $p$，导子 $p^3$ 任意合格驯部分正号自对偶 Hecke 族，所有恰阶 $p^2$ 野角色中心非零。原 $E_{225}$ 平凡驯支 $\lambda_p\le(1/2+o(1))p(p-1)$。双截断角逆后，临界壳用格线 Bonferroni 筛、初等短除数上界和四次矩。[完整证明](results/R2599-nonvanishing-at-conductor-p-cubed-on-the-original-pure-wild-orbit-by-sieving-the-critical-angular-shell.md)。
