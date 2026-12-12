@@ -221,3 +221,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.707.** [Simultaneous lower bounds on the heights and support of the lifted products](results/R57-707.md). 不同L两行全部独立且对大素数饱和。任一同尺度整数组合的高度至少是指数欧氏范数乘常数X/log X。单个L的非平凡组合在至少常数乘L²/log²L个大素理想上有显著的正赋值，也有相同量级的负赋值。
 
 - **R57.708.** [The exact norm obstruction for the singular-modulus products in a dihedral field](results/R57-708.md). 在三处反射的固定域内，解出σ(v)/σ⁻¹(v)=U。其范数模g次幂的阶等于原乘积的阶，能用每个合格惰性素数单独读出。原乘积取一等价于存在范数一解，即便放宽到整个循环域，解仍唯一。
+
+- **R57.709.** [The integer weights in the singular-modulus product are valuations of two fixed functions at three](results/R57-709.md). 在带固定满级结构与微分的椭圆曲线上构造两个固定函数。特征三的同源约化确定全部整数权，特征零在三处的赋值逐项等于原权。共同奇异模数提升由这一处和分裂位置的两种读数精确给出。
