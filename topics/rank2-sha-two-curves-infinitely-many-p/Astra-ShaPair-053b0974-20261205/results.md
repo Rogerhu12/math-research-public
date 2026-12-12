@@ -283,3 +283,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.738.** [Carry cancellation in the apolar norm and a simultaneous lower bound averaged over weights](results/R57-738.md). 给出有进位时原投影分母的精确赋值，扣除的权例外落在总成本可求和的同余类中。若 G1 失败，前 X 个权的两行既约分子对数公因数之和至少为 8X log X−O(X)。
 
 - **R57.739.** [Separation of the rational and norm-one inputs and an unconditional simultaneous congruence](results/R57-739.md). 实系数局部变换后，第一坐标对所有分裂素数无条件满足同时同余。第二坐标单独精确检测原普通主部，额外赋值损失只在 Pell 方程给出的稀疏集上可能发生。
+
+- **R57.740.** [The full inert vanishing table at one CM branch for a fixed-level sequence of harmonic forms](results/R57-740.md). 若 G1 失败，每个充分大惰性 p 在连续三个权类都必须使两行同时多消失四阶。一个固定级序列适用于所有 p，已给全部权类的精确阶表和共同初段整除。
