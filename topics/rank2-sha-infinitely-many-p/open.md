@@ -8,7 +8,7 @@
 
 ## 固定曲线的剩余问题
 
-R2688–2764 须破删轨抵消或传回平凡角。R2489–97 须控阶，R2513–89 须种子，R2615–89 须某层无二阶增广平方根。R2638–50 须控平凡槽，R2665 须满长仅二，R2641 须不变量有界，R2680 须余维二。
+R2697–2701 须破删轨抵消或验 $D_h^{720}\not\equiv1$，R2776 须旧导子类任深非零。R2489–97 须控阶，R2513–89 须种子，R2615–89 须某层无二阶增广平方根。R2638–58 须控平凡槽，R2665 须满长仅二，R2641 须不变量有界，R2680 须余维二。
 
 R1944、2110、2113 须无穷通过。R2132、2306 须界塔导长，R2318–52 须界一次局部虚单位维数至二。R2273、2301 须真矩非零。R2287–98 须界负号不动群至一。
 
@@ -20,7 +20,7 @@ R2313、R2319 须无界区间原导数和非整。R2335 至 R2351 移动主权�
 $$
     \sum_{N(a)+N(b)=qr}\Phi_{EE}(a,b)[ab]_q\otimes[ab]_r\ne0 .
 $$
-这里 $a,b\in\mathbf Z[\omega]$，$C_t=\mathbf F_{t^2}^{\times}/\mathbf F_t^\times$。[固定有界整权及十二个提升](notes/2026-12-11-one-eisenstein-norm-sum-with-twelve-lifts-per-pair-and-a-positive-proportion-in-every-row.md)给该和恰为 $48W_{EE}$。允许取 $r>q^{27}$。[同一第二对数值下的整组消去](notes/2026-12-11-all-prescribed-second-logarithms-and-disjoint-complete-residue-systems-inside-the-actual-columns.md)把模 $n$ 的混合矩缩到式 (2) 的余列，完整余列仍须一起相加。若改取同阶素数，另可证明[标记 Frobenius 对的原张量](notes/2026-12-11-the-integral-tensor-of-frobenius-pairs-its-full-prime-power-bound-and-an-absolute-twelve.md)在无穷多个这样的 $n$ 上乘十二后非零。
+其中 $a,b\in\mathbf Z[\omega]$，$C_t=\mathbf F_{t^2}^{\times}/\mathbf F_t^\times$。[固定有界整权及十二个提升](notes/2026-12-11-one-eisenstein-norm-sum-with-twelve-lifts-per-pair-and-a-positive-proportion-in-every-row.md)给该和恰为 $48W_{EE}$。允许取 $r>q^{27}$。[同一第二对数值下的整组消去](notes/2026-12-11-all-prescribed-second-logarithms-and-disjoint-complete-residue-systems-inside-the-actual-columns.md)把模 $n$ 的混合矩缩到式 (2) 的余列，完整余列仍须一起相加。若改取同阶素数，另可证明[标记 Frobenius 对的原张量](notes/2026-12-11-the-integral-tensor-of-frobenius-pairs-its-full-prime-power-bound-and-an-absolute-twelve.md)在无穷多个这样的 $n$ 上乘十二后非零。
 
 ## 完整素数指标的一条向量与全部方向
 
@@ -36,7 +36,7 @@ $$
 $$
 这是完整权三检验的第 $q$ 项乘已知单位。[单个整壳](notes/2026-12-11-one-integral-quaternary-shell-at-p-times-q-squared-and-the-exact-number-at-every-direction.md)式 (4) 给完全相同的加权和。大 $q$ 下每个方向的研究素数向量数都有同一线性主项。不能只挑方向。
 
-另一充分检验用[共同二次曲面上的矩阵](notes/2026-12-11-a-growing-rank-after-the-full-genus-sum-on-a-common-finite-quadric.md) $H(P,t)$，$u$ 取指定进度中正比于 $p$ 的素数。行指标是方向，列标记为 $n$ 模 $q$ 取到正负号。[逐方向排碰撞](notes/2026-12-11-isolating-one-logarithm-after-the-entire-norm-and-prime-shell-sums-at-a-fixed-direction.md)在整个同范数壳上保留了原对数，矩阵秩 $\gg_{p,u,\varepsilon} q^{1/2-\varepsilon}$。待证无穷多个 $p$ 各有一处 $\sum_P H(P,t)\ne0$。这允许挑列。方向上的常数向量若在左核，高秩本身不能排除原群无限。
+另用[共同二次曲面上的矩阵](notes/2026-12-11-a-growing-rank-after-the-full-genus-sum-on-a-common-finite-quadric.md) $H(P,t)$，$u$ 取指定进度中正比于 $p$ 的素数。行指标是方向，列标记为 $n$ 模 $q$ 取到正负号。[逐方向排碰撞](notes/2026-12-11-isolating-one-logarithm-after-the-entire-norm-and-prime-shell-sums-at-a-fixed-direction.md)在整个同范数壳上保留了原对数，矩阵秩 $\gg_{p,u,\varepsilon} q^{1/2-\varepsilon}$。待证无穷多个 $p$ 各有一处 $\sum_P H(P,t)\ne0$。这允许挑列。方向上的常数向量若在左核，高秩本身不能排除原群无限。
 
 ## 全部第一层除点上的整系数差分
 
