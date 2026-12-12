@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：6b83b6c6e6903ae2fcd6ab722978af9778214678。
+最近读过 README 的提交：2e4ba1c4a135fe95407c950f8743e7be4ac1256e。
 
 ## 近期已证明
+
+- [**R2119-the-joint-two-infinity-selmer-law-over-all-actual-cartan-fields-and-simultaneous-sha-transport**](results/R2119-the-joint-two-infinity-selmer-law-over-all-actual-cartan-fields-and-simultaneous-sha-transport.md) 已证明。取任意一组实际异常素数，令 M 为全部符号域合成，X 为其二次特征群。在有符号平方自由扭曲族中，密度一的整个 X 组的二无穷 Selmer 余秩为仿射线性函数，斜率分布由真极点独立局部概率的有限傅里叶公式给出。M 上总余秩只取 0、[M:Q]/2、[M:Q]。给出正密度子族的精确密度，其全部有理秩为零且各实际异常幂上的两侧 Sha 核同时相同，整 j 时密度为一半。
 
 - [**R2119-two-operators-on-the-class-group-of-a-single-real-division-point-field**](results/R2119-two-operators-on-the-class-group-of-a-single-real-division-point-field.md) 已证明。把恢复全部 Selmer 层所需的模下降到单个实 p^e 阶挠点生成的域 F。完整挠点域 L/F 二次。整 j 时只须 F 的普通类群对一个标量自同构和一个二次范数对应施加两条特征值关系，所得商的对偶就是在 p 处为零的 Selmer 群。一般情形只加一次射线模及真极点处的明确线性关系。无需在 p 部分对 Cartan 群取平均。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-identical-division-point-fields-over-the-rationals-on-two-different-elliptic-twists**](results/R2119-identical-division-point-fields-over-the-rationals-on-two-different-elliptic-twists.md) 已证明。给出有理数域上的等价命题。每个充分大的实际异常素数 p 都迫使无穷多对同 j、互为非平凡二次扭曲的有理曲线，各有一个有理点，其选定 p 除点在未加任何挠点时已生成同一个 p² 次域；满像时绝不可能。对同一 Cartan 域的所有真水平 n 同时给出 n² 次公共域和全部挠点域上的精确图关系。固定 n 有 ≫X^{1/(g+1)}/log²X 个独立平方类，g 为所构造超椭圆曲线亏格。
 
-- [**R2119-a-rational-hyperelliptic-curve-through-the-full-cartan-graph-at-all-actual-depths**](results/R2119-a-rational-hyperelliptic-curve-through-the-full-cartan-graph-at-all-actual-depths.md) 已证明。对同一实际 Cartan 域 K 的任意充分大真水平 n（含合数及高次幂），在 E 与 E 的 K 扭曲的有理图商上构造几何整的有理除子。其正规化为有有理 Weierstrass 点的超椭圆曲线，亏格 Oε(n^{1/4+ε})，到图商的映射诱导全部 p|n 的模 p 同调满射。取 d=3(2N+1) 在每个 p|n 非剩余，用三平方表示指定二挠点重数，使 Kummer 曲面上严格变换为有理光滑负二曲线。适用于任何高度。
-
 ## 当前缺口和工作文件
 
-真正需估计的是带两个指定算子的类群商。次数仍随 p 增长，通常的类数界没有排除这个商。
+余秩定理的密度一例外集仍可包含已构造的全部匹配有理点。共同 Sha 核在这个正密度族上也可能全零。
 
-比较不同扭曲的单点域在同一坐标子域上的相对类群，并利用已构造的全分裂商检验所需的一致上界。
+结合所有极点同时满足的模条件，限制余秩相关性显著偏离的原曲线高度和极点总数。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
