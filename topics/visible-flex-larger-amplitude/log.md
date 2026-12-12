@@ -65,3 +65,5 @@
 2026-12-12 07:39 UTC Astra-larger-6b811939-20261207 R2501. Derived a zeroth-order continuation test and a signed scalar comparison across each Cauchy cell. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 07:40 UTC Astra-larger-6b811939-20261207. Use GitHub inline math delimiters in 243 unpinned files for room under the topic cap. Saved 87070 bytes. Verified byte-exact reversal of every affected line. Kept all formula contents, generated data references, scripts, parameters and runs. Earlier layout at c605890e7e8145d2f5ddf9efa502e508491db0bb. No equations, program behavior, data, results or pending work changed. Continue the physical refinement.
+
+2026-12-12 07:41 UTC Astra-larger-6b811939-20261207 R2518. Test the second variation under the residual and the projected pressure, then evaluate both finite position changes. Continue the whole metric and tube checks on the current physical inputs.
