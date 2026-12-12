@@ -50,7 +50,7 @@ function auditHuMeridianWorldColumns(base,balanced,open,build,bernstein,prepare,
   const s=p.s,v=p.v;let a=side===1?base.straight:base.period-width,b=a+width;
   for(let k=0;k<42;k++){const m=(a+b)/2;if(pos(s,m,side).v<v)a=m;else b=m;}
   const w=(a+b)/2,h=2.e-5,jet=p.orig.map(x=>x.slice());
-  for(let o=0;o<3;o++)for(let i=0;i<n;i++){const id=o*n+i,co=(o===1?1:side)*(t*seed.x[id]+4*t*(1-t)*seed.mid[id]);
+  for(let o=0;o<3;o++)for(let i=0;i<n;i++){const id=o*n+i,co=(o===1?1:side)*(t*seed.x[id]+4*t*(1-t)*(seed.mid[id]+side*(seed.sideMid?.[id]??0)));
    for(let j=0;j<6;j++)jet[j][o]+=co*p.b[6*i+j];}
   const direction=[.53,-.68],position=(d)=>pos(s+d*direction[0],w+d*direction[1],side).x;
   const l=position(-h),r=position(h),z=position(0);
