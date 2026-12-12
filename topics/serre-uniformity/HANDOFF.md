@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：6693d70ba70cd703ef706b56b0b2493016b64012。
+最近读过 README 的提交：2b9c63ea575aba72627eeed3e4332faacb084634。
 
 ## 近期已证明
+
+- [**R2119-the-two-residue-characters-and-ramified-cm-embeddings-on-the-hurwitz-order**](results/R2119-the-two-residue-characters-and-ramified-cm-embeddings-on-the-hurwitz-order.md) 已证明。对任意阶环类角，若二处惰性且该处为非平凡温三次，或二处分歧且该处未歧，在 Hurwitz 序上同时保留 F₄× 与全部 p 标记。每个正则主系列的准确层 4p² 二处符号型非零中心值数 ≫ (p/M)^{1/4}/√log(2M)，M=Dc² 只取 2p 外环导子 c。在该下界趋于无穷时成立。
 
 - [**R2119-the-dihedral-selmer-comparison-for-each-coupled-binary-sign-system**](results/R2119-the-dihedral-selmer-comparison-for-each-coupled-binary-sign-system.md) 已证明。对准确层 4p² 的二处符号型与 p 处正则主系列，所有此型无 CM。对 K 之上的有限阶反圆分 θ，只要其在 p 的角阶大于二且 θ² 的阶大于二，中心值非零就消去同一系数嵌入下对应的有理点分量。允许 θ 在 2 与 p 同时分歧以及非有理角。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-power-growth-after-cancellation-of-full-cubic-inertia-by-the-binary-marking**](results/R2119-power-growth-after-cancellation-of-full-cubic-inertia-by-the-binary-marking.md) 已证明。二挠符号域等于 Cartan 域、p 挠旋转三商与二挠三商在 p 均分歧时，用唯一抵消方向得 M³D log³(2D) ≫ p/log³ p，整点有 MD log⁴(2D) ≫ p/log² p。3 恰除 p+1 时，右端所需导子支撑只来自同向相加的非三倍正接触。包括两个三商独立的满惯性。
 
-- [**R2119-binary-and-rotation-cubic-cancellation-with-all-true-pole-multiplicities**](results/R2119-binary-and-rotation-cubic-cancellation-with-all-true-pole-multiplicities.md) 已证明。二挠 S₃ 域与 p 旋转三商共用 K 时，对任一个在 p 未歧的混合三次特征 θ 置 M=D fθ²。4M<p 时 log den(j)^{1/p} ≤ 2(p−1)log(p+1)/(R(R+1))，R=⌊√((p−1)/M)⌋−1。有限二线同时给单位，乘法二线的四倍项通过倒序递推全部回收。包括满惯性、两个三商独立及 θ 平凡。
-
 ## 当前缺口和工作文件
 
-判别式和环类导子同时增长时，仍须控制每种正则主系列的实际非零谱数。二处的角色须按局部四元数对应来选。
+还要把同一原点的二挠符号与 p 旋转合并，在所有共轭角上同时计算导子。二处分裂时此代数不含所需虚二次域。
 
-在 Hurwitz 序上带二处剩余域标记和完整 p 标记，给二进惰性和二进分歧两种嵌入各自计算 Gram 矩阵。
+分别计算二进分歧、二进惰性两支中可以消去的实际接触集合，代入循环置换定理。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。

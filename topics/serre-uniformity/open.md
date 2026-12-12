@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-two-residue-characters-and-ramified-cm-embeddings-on-the-hurwitz-order**](results/R2119-the-two-residue-characters-and-ramified-cm-embeddings-on-the-hurwitz-order.md) 已证明。对任意阶环类角，若二处惰性且该处为非平凡温三次，或二处分歧且该处未歧，在 Hurwitz 序上同时保留 F₄× 与全部 p 标记。每个正则主系列的准确层 4p² 二处符号型非零中心值数 ≫ (p/M)^{1/4}/√log(2M)，M=Dc² 只取 2p 外环导子 c。在该下界趋于无穷时成立。
+
+还要把同一原点的二挠符号与 p 旋转合并，在所有共轭角上同时计算导子。二处分裂时此代数不含所需虚二次域。 分别计算二进分歧、二进惰性两支中可以消去的实际接触集合，代入循环置换定理。
+
 [**R2119-the-dihedral-selmer-comparison-for-each-coupled-binary-sign-system**](results/R2119-the-dihedral-selmer-comparison-for-each-coupled-binary-sign-system.md) 已证明。对准确层 4p² 的二处符号型与 p 处正则主系列，所有此型无 CM。对 K 之上的有限阶反圆分 θ，只要其在 p 的角阶大于二且 θ² 的阶大于二，中心值非零就消去同一系数嵌入下对应的有理点分量。允许 θ 在 2 与 p 同时分歧以及非有理角。
 
 判别式和环类导子同时增长时，仍须控制每种正则主系列的实际非零谱数。二处的角色须按局部四元数对应来选。 在 Hurwitz 序上带二处剩余域标记和完整 p 标记，给二进惰性和二进分歧两种嵌入各自计算 Gram 矩阵。
