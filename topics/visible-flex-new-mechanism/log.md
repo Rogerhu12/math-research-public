@@ -364,3 +364,5 @@ B　十八次实物973钟的有号焦独网给内.301696、外.303580。单镜�
 - 2026-12-12 14:54:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 [有界像代价给真二阶振幅及轴焦价格](results/R940-a-bounded-heat-cost-controls-spatial-curvature-oscillation-and-probes-the-true-axes.md) 沿均曲流可积D，D有界即给C²,¹ᐟ³。六轴热探针有单侧速界。待取正下确界的光滑临界物并续实解。
 
 - 2026-12-12 15:03:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整带逼峰物C²紧及六轴均真自由](results/R940-a-whole-band-of-near-maximal-poses-has-C2-compactness-and-six-free-axis-neighborhoods.md) 新有界权、同初g和双宏。a.e.R若下确界正，降管O(s)后误距最优O(s)的所有姿态可取C²极限，六轴邻有真管余。需控热项变分；不能混用另一权饱和。
+
+- 2026-12-12 15:04:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[17姿四层余两父片](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#fourth-layer-on-seventeen-poses-leaves-two-parent-panels) 同靶 E₃>115.56282072、E₄>96.15644537 ppm，108全域余(173或174,2,39)两整片焦。续补。 实位工作流换为四层球算术及常时间核。
