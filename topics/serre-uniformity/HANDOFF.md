@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：239d9a9c10c73a047881db4880da781b6fc423f3。
+最近读过 README 的提交：2f5bebec679f1e0d5c6fc272170b2dbdad3fb587。
 
 ## 近期已证明
+
+- [**R2119-an-inert-cm-test-for-every-ordinary-product-reduction-of-the-actual-quartics**](results/R2119-an-inert-cm-test-for-every-ordinary-product-reduction-of-the-actual-quartics.md) 已证明。最小次数 r≥5 的四次曲线若在原曲线的普通好素数 q∤2p 上有可分解的极化约化，则 q 在实际 Cartan 域分裂，原来的整个非分裂 Cartan 代数恰为约化自同态环模 p，p 在相应虚二次域惰性且不除环导子。写 Δ 为约化自同态环判别式，或 |Δ|≤32p/3，或存在二元型表示的 L≥r 与正整数 d,k 使 |Δ|k²=4d(2p−dL)≤4p²/r。特别在所有普通不分裂素数上稳定约化光滑。
 
 - [**R2119-the-stable-graph-a-primitive-cross-ratio-and-the-common-sign-at-every-true-pole**](results/R2119-the-stable-graph-a-primitive-cross-ratio-and-the-common-sign-at-every-true-pole.md) 已证明。对约化二次型最小值 r≥5 且非对角元绝对值至少二的每条有理四次曲线，在每个真极点都给出同一个局部下降特征，恰是使原曲线成为分裂乘法约化的特征。稳定图有三个有理几何分量，双边、双边、单边，四价分量的指定交比恰有 p 阶。以精确乘法周期区分同度量回路格的两种图。条件只丢弃 Oε(p^ε) 个极化。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-density-one-uniform-height-and-mass-bounds-and-the-actual-ramification-exception**](results/R2119-density-one-uniform-height-and-mass-bounds-and-the-actual-ramification-exception.md) 已证明。有一组相对密度一的素数，所有实际奇整点在其上有同一上界 H≪p⁴。平方分母且 H/p⁴ 趋于无穷时，每个真极及实处的质量比例一致趋零，唯一保留的情形须同时满足 p≡3 mod 4、J 在二处非单位、实际 a₀=1、某 q 整除 Cartan 判别式且 q≡1 mod p。用稀疏群环投影强制忠实轨道存在，小子群的全部特征提供任意多个方向。
 
-- [**R2119-a-faithful-character-and-a-fourth-power-bound-in-the-odd-ordinary-progressions**](results/R2119-a-faithful-character-and-a-fourth-power-bound-in-the-odd-ordinary-progressions.md) 已证明。对 p≡3 mod 4、v₂(J)=0、B 平方，若无分裂方向则唯一有效特征轨道必忠实且自逆，实际 a₀²=7 或 1/7，ord_s(2)≫(log p)²/loglog p，s=(p−1)/2 无满足 p>(4k)^{2k} 的非平凡因子 k。因此充分大 p≡7 mod 12 的全部奇整点均有 H≪p⁴。另给 p≡1 mod 4 小二部时单轨的忠实性和阶下界。
-
 ## 当前缺口和工作文件
 
-任意两条保留曲线的下降特征之积在全部真极点局部平凡。尚须控制其他素数处的分歧及全局二次类，也要处理无真极点时的约束。
+此条件仅控制普通处的乘积分解。普通光滑纤维也可能变成超椭圆，且超奇异约化的自同态代数不交换。尚无对变化圆盘上总接触的矛盾。
 
-比较各极化的交比和良好约化处的可分解性，研究同一原点给出的全部下降特征。
+继续研究同一标记下多个极化同时可分解及其对下降特征分歧的约束。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端曾中断，其间远程稀疏检出逐条推送，现已恢复本地部分克隆。
