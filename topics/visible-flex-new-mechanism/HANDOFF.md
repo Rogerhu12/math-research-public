@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：cabab5bc390753845cf00c3edd991e93564afb2d。
+最近已读公开根与本题 README 的提交：4d684fe2be104a9275754cc8e92a8654e204bb82。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -30,7 +30,7 @@
 
 [实带非线性功](results/R940-nonlinear-work-on-the-real-belt-in-two-moving-characteristic-feet.md) 逐层向内，双特征足固定，n阶功余在C^54≤C(1+n)^98|cₙ|²，含导数界。续完整消压与接帽。
 
-[椭球1/32全隙](results/R940-the-ordinary-radius-fold-and-one-explicit-ellipsoid-coordinate-on-the-four-full-gaps.md) 33657叶全过，五实姿四条仿射桥全嵌入，N·TX>.002。普通星形任中心严败。余桥的管与度量。
+[法场回实物](results/R940-constructing-a-common-closed-motion-from-normal-fields-by-a-linear-coframe-and-one-integral.md) 有向法面积相同后共架线性，秩三稠密时只余一条线及一形式积分。真实行波腰三时行列式离腰一阶恢复，续帽。
 
 [实带非线性逆](results/R940-one-explicit-nonlinear-belt-control-for-exact-removal-of-the-phase-residual.md) 小H⁵⁴功精确可给，C⁸静张量。给初闭增广支后仅需按已算单条序列接帽，仍须构成初支与可接性。
 

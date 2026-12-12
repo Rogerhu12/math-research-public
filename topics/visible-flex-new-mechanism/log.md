@@ -417,3 +417,5 @@
 - 2026-12-12 08:02:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿全谱17.11 ppm](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#physical-dilations-and-two-independent-fractions-of-the-actual-disk-registrations) 三网17.04/17.14/17.11，末层中间对实放大2.85 ppm。需全张量、跨隙与锁靶。 本轮共用工作流改读双物理尺度及完整四姿二次式。
 
 - 2026-12-12 08:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 [六标严格位移与九树全物理改形](results/R940-projecting-finite-landmark-distance-images-recovers-a-single-global-material-clock-and-bounds-its-full-metric.md#five-physical-updates-using-every-branch-of-nine-distance-trees)。第四层九层正材钟的六标在同一真实末相严得两号>2.46153834/2.47243470、D₀<7.363550、去标>.07568825；固定线性归一桥保全时管>.02888726。25钟的第五层另加27个世界场、受理五步，独立完整谱[.15192,3.63715]、九场最大距差4.438093，焦.999840仅为采样。
+
+- 2026-12-12 08:11:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 [法场回实物](results/R940-constructing-a-common-closed-motion-from-normal-fields-by-a-linear-coframe-and-one-integral.md) 有向法面积相同后共架线性，秩三稠密时只余一条线及一形式积分。真实行波腰三时行列式离腰一阶恢复，续帽。

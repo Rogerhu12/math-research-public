@@ -392,3 +392,5 @@
 - R940 [奇法支撑实改初形且精确保直径](<results/R940-changing-the-terminal-quintic-and-the-complete-affine-tensor-of-two-certified-tori-lowers-their-fixed-metric-peaks.md>)，全381段管≥.259866897、双签>.30047586/.57007544D₀。真实初靶独网峰.77590825→.77302518，仍需缩小周期与张量误差。
 
 - R940 [释放末端的环面实补焦](<results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md>)，第6组合的838时峰1.00122763→.99658132，双签>.30186419/.56945363D₀，连续法管待证。
+
+- R940 已证明 [法场回实物](results/R940-constructing-a-common-closed-motion-from-normal-fields-by-a-linear-coframe-and-one-integral.md) 有向法面积相同后共架线性，秩三稠密时只余一条线及一形式积分。真实行波腰三时行列式离腰一阶恢复，续帽。
