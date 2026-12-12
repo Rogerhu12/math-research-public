@@ -31,8 +31,9 @@ def recover(root,ref,clock,prod):
 def eig(T):
     a=np.sum(T[...,0,:]*T[...,0,:],axis=-1);b=np.sum(T[...,0,:]*T[...,1,:],axis=-1);c=np.sum(T[...,1,:]*T[...,1,:],axis=-1)
     mid=.5*(a+c);rad=np.hypot(.5*(a-c),b);return mid-rad,mid+rad
-def costs(worlds,ref,w,c,q):
+def costs(worlds,ref,w,c,q,material_scale=None):
     B=law.Basis(q,*law.SH,1);g,_=law.metric(B.jets(ref[0]/law.DEN),B.jets(ref[1]/law.DEN),w);W=np.linalg.inv(np.linalg.cholesky(c*g));tables=[];layers=[]
+    if material_scale is not None:W=W/np.asarray(material_scale)[:,None,None]
     def frame(k):
         a,b=[W@B.jets(K[k]/law.DEN)[:,1:3] for K in worlds]
         return a+WEIGHT[:,None,None,None]*(b-a)/UNIT
