@@ -439,3 +439,27 @@ Choose the two central representatives of the material \(x\)-axis vertices. Thei
 The terminal diameter is less than \(2.987209+2b<2.987610\) by endpoint exchange before insertion. The two endpoint bounded regions are centered. Their areas are below 40.01 by the radius-.29872095 tube bound. For any rigid alignment with Hausdorff error \(\delta\le.0001\), the one-sided parallel-volume inequality consequently gives \(|\Delta V|<41\delta\). Larger errors already imply the displayed conclusion. On this same selected single-width physical movie the full-time fixed-reference metric error is below 1622.160 ppm, and the separate mirror-graph registration has a common flat neighborhood. The complete one-ppm requirement remains open.
 
 Native run 48977475411, job 150642171009, artifact 16618757117, SHA-256 `370ba0f6e7ab2042ee5b2ba507844b4a54c04fe3a37646dbf8e3e54952498836`.
+
+
+### Directed area and total mean curvature of the complete initial sphere
+
+On the complete calibrated initial sphere, 19,614 directed spatial rectangles with six-point Gauss quadrature in each axis enclose
+\[
+ A_0=23.687760013\ \mathbin{\pm}\ 2.14\,10^{-10},\qquad
+ M_0=18.1260822\ \mathbin{\pm}\ 8.99\,10^{-8}.
+\]
+The integral uses its physical diagonal solving the three arc-length equations, all 192 angular panels, every radial knot interval and all eight reflected octants. On the last radial interval the exact polar factors are removed from both forms before integration. Normalized derivatives through order twelve on each entire rectangle bound the two tensor quadrature remainders. A panel failing the remainder or positive-area test is bisected. The previous attempt at angular resolution 72 stopped while checking positive waist turn and supplied no integral bound.
+
+Combine these directed enclosures with the earlier true mirror-period enclosures. Write \(P_\Sigma=P_x+P_y+P_z\) and
+\[
+ v_0=\frac{M_0-\pi P_\Sigma/4}{4\pi-3\pi^2/2},\qquad
+ v_i=\frac{P_\Sigma-6\pi v_0}{8}-\frac{P_i-2\pi v_0}{4}.
+\]
+Substitution, with outward rounding and \(J_0=A_0-(M_0,P_x,P_y,P_z)\cdot v\), gives
+\[
+ .31584871<J_0<.31585812,\quad
+ .55577334<v_0<.55577343,\quad
+ .36014513<v_x,v_y<.36014546,\quad
+ 1.05301806<v_z<1.05301838 .
+\]
+Thus the hypotheses on the true *initial* invariant and dual vector in the sufficient window above are now certified. These initial data also apply to physical corrections whose actual initial coefficients are exactly zero. The time-dependent residuals and the radius of a changed movie require separate estimates. Native run 48977288399, job 150641577458, artifact 16618209865, SHA-256 `7b6c2d31aeab862cdaa29c25b7fc9e23a3d6a1e7d4f2e1b8838aff778a7f7753`.
