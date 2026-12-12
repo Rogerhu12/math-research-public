@@ -1,4 +1,4 @@
-name: Redesign one common physical initial sphere across the complete fourth-position movie
+name: Bound complete cubic and sextic time envelopes of the saved physical secant movement
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -13,7 +13,7 @@ jobs:
       matrix:
         section: [0,1,2,3]
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 280
     env:
       SECTION: ${{ matrix.section }}
       OPENBLAS_NUM_THREADS: '2'
@@ -43,29 +43,11 @@ jobs:
           path: ${{ runner.temp }}/data
       - uses: actions/download-artifact@v4
         with:
-          name: minimax-whole-sphere-0
-          run-id: 48925013981
+          name: actual-secant-movie-${{ matrix.section }}
+          run-id: 48946298906
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data/hard-0
-      - uses: actions/download-artifact@v4
-        with:
-          name: minimax-whole-sphere-1
-          run-id: 48925013981
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data/hard-1
-      - uses: actions/download-artifact@v4
-        with:
-          name: minimax-whole-sphere-2
-          run-id: 48925013981
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data/hard-2
-      - uses: actions/download-artifact@v4
-        with:
-          name: minimax-whole-sphere-3
-          run-id: 48925013981
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data/hard-3
-      - name: Reproduce the original stress test and solve constrained physical shapes
+          path: ${{ runner.temp }}/data/secantstate
+      - name: Restore the immutable whole-sphere evaluator for physical time stepping
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
@@ -79,138 +61,115 @@ jobs:
           s=Path('native.yml').read_text().split("cat > minimax.py <<'SPHERE'\n",1)[1].split('\n          SPHERE\n',1)[0]
           Path('minimax.py').write_text(textwrap.dedent(s)+'\n')
           RESTORE
-          cat > joint_initial.py <<'COMMONSTART'
-          """Joint physical redesign of one common initial sphere and a finite C2 position path through the R2200 fits."""
+          cat > complete_time.py <<'FULLTIME'
+          """Complete-time polynomial envelopes for the same physical position curves at independent material labels."""
           from pathlib import Path
-          import os,json,hashlib
+          import hashlib,json,os
           import numpy as np
-          from scipy.linalg import cho_solve_banded
+          from flint import arb,ctx
           import minimax as M
-          S=M.S
-          HARD=np.array([.015225383132953851,5/256,.5,1.]);Q=np.pi/2
-          def weights(kn,t):
-              a=np.zeros(len(kn));j=min(len(kn)-2,max(0,int(np.searchsorted(kn,t,side='right')-1)))
-              u=np.clip((t-kn[j])/(kn[j+1]-kn[j]),0,1);v=u**3*(10+u*(-15+6*u))
-              a[j]=1-v;a[j+1]=v;return a
-          def costs(candidates,ref):
-              return [float(M.gram(y,ref)[0].max())*1e9 for y in candidates]
-          def solve(R,A,Ar,B,Br,shared):
-              # R has a clock axis. A single shared position word enters all clocks with identical derivative.
-              R=np.asarray(R);nt=len(R);nr,nq=R.shape[1:3];chol,s,ridge=M.assemble(A,Ar,B,Br)
-              def step(z):
-                  rhs=M.adjoint(z.mean(axis=0),A,Ar,B,Br)*s
-                  return cho_solve_banded((chol,True),rhs.ravel(),check_finite=False).reshape(s.shape)*s
-              def action(c):return R+M.apply(c,A,Ar,B,Br)[None]
-              def cost(E):return float(M.peak(E.reshape(nt*nr,nq,3)))
-              c=step(-R);E=action(c);best=(cost(E),c.copy());base=cost(R)
-              for count,fac in ((22,.026),(28,.0038),(28,.00065)):
-                  mass=max(base,.015)*nt*nr*nq*fac;Z=E.copy();U=np.zeros_like(R)
-                  for it in range(count):
-                      c=step(Z-R-U);E=action(c);v=1.6*E-.6*Z
-                      ZZ,_=M.prox((v+U).reshape(-1,nq,3),mass);Z=ZZ.reshape(R.shape);U+=v-Z
-                      if it%4==0 or it+1==count:
-                          peak=cost(E)
-                          if peak<best[0]:best=(peak,c.copy())
-                  c=best[1].copy();E=action(c)
-              return best[1].T*1.e-9,[base,best[0],ridge]
-          def run(part):
-              extra=part//2;couple=bool(part%2)
-              ts=np.unique(np.r_[0.,HARD,([1/128,.0625,.125,.25,.375,.625,.75,.875] if extra else [])])
-              L,curve,_,_=M.V.geometry();base0=M.FullSurface(L,curve,0.);cache={0.:base0}
-              def obj(t):
-                  if t not in cache:cache[t]=M.FullSurface(L,curve,t)
-                  return cache[t]
-              anchored=[];archives=[]
-              for j,t in enumerate(HARD):
-                  z=dict(np.load('hard-%d/minimax-whole-%d-3.npz'%(j,j)));assert z['time']==t
-                  a=M.Anchored(base0,obj(t),1+z['aff']);a.coeff=z['waist'].copy();a.aff=z['aff']
-                  for mode,row in enumerate(a.coeff):
-                      for axis in range(3):
-                          if mode>128 or mode%2!=int(axis!=2):row[:,axis]=0.
-                          elif axis==1:row[:,axis]=1j*row[:,axis].imag
-                          else:row[:,axis]=row[:,axis].real
-                  a.coeff[:,0,2]=0.;a.coeff[:,1,:2]=0.
-                  anchored.append(a);archives.append(z)
-              knot0=np.r_[0.,HARD];hist=[];fields=[]
-              def mother(x,q):
-                  b=[]
-                  for t,a,z in zip(HARD,anchored,archives):
-                      dd=M.displacement(x,q,z['c'],int(z['n']),int(z['m']))
-                      b.append(a.grid(x,q)-M.row_grid(obj(t),x,q)+dd)
-                  return b
-              def ongrid(x,q,old,t):
-                  base=M.row_grid(obj(t),x,q);w=weights(knot0,t)[1:]
-                  for c,d in zip(w,old):
-                      if c:base+=c*d
-                  ws=weights(ts,t)
-                  for n,m,C in fields:
-                      mix=np.einsum('t,tab->ab',ws,C)
-                      if np.any(mix):base+=M.displacement(x,q,mix,n,m)
-                  return base
-              for level,(n,m) in enumerate(((65,17),(101,25),(145,33))):
-                  if extra and level==2:n,m=125,29
-                  x=np.unique(np.r_[M.nodes(n,2,.37,.00016),np.geomspace(.00005,.07,22)]);q=np.r_[0.,(np.arange(2*m+27)+.397)*Q/(2*m+27),Q]
-                  old=mother(x,q);poses=[ongrid(x,q,old,t) for t in ts]
-                  init=poses[0];ys=poses[1:];B,Br,_=M.basis(x,n)
-                  jj,jr,_=M.matrices(init,init,q,m);R=[]
-                  for y in ys:
-                      h=M.gram(y,init);R.append(np.stack((h[1],np.sqrt(2)*h[2],h[3]),axis=-1)*1e9)
-                  common,stat=solve(R,-jj,-jr,B,Br,True);del jj,jr,R
-                  dy=M.displacement(x,q,common,n,m)
-                  opts=[]
-                  for v in (0.,.25,.5,.75,1.):
-                      p=costs(ys,init+v*dy);opts.append([max(p),float(np.mean(p)),v,p])
-                  best=min(opts);init=init+best[2]*dy;C=np.zeros((len(ts),)+common.shape);C[0]=best[2]*common;ind=[]
-                  if couple:
-                      for j,y in enumerate(ys):
-                          a,b,r=M.matrices(y,init,q,m);word,sub=solve([r],a,b,B,Br,False);del a,b
-                          step=M.displacement(x,q,word,n,m);test=[(costs([y+v*step],init)[0],v) for v in (0.,.25,.5,.75,1.)]
-                          val,v=min(test);C[j+1]=v*word;ind.append([sub,v,val])
-                  fields.append((n,m,C))
-                  h=dict(n=n,m=m,initial=stat,rank_frame=list(common.shape),step=best,positive=ind,max_coeff=float(abs(C).max()))
-                  hist.append(h);print('TRUE_COMMON_INITIAL_LEVEL',part,level,json.dumps(h),flush=True)
-              # A second material grid at independent clock offsets sees the resulting single C2 trajectory.
-              clocks=np.unique(np.r_[ts,.5*(ts[:-1]+ts[1:]),.014319,.01783,.06719,.2711,.75339,.98591])
-              results=[]
-              for num,nq,shift in ((423,173,.641),(551,193,.223)):
-                  x=np.unique(np.r_[M.nodes(num,2,shift,.00013),np.geomspace(.000012,.072,66),S.X]);q=np.r_[0.,(np.arange(nq)+shift)*Q/nq,Q]
-                  rec=np.zeros((len(clocks),4));labels=np.zeros((len(clocks),2));pos=np.zeros((len(clocks),2))
-                  for l in range(0,len(x),23):
-                      xx=x[l:l+23];old=mother(xx,q);rr=M.row_grid(base0,xx,q);newini=ongrid(xx,q,old,0.)
-                      # The same fixed and revised reference are used at every positive clock.
-                      for it,t in enumerate(clocks):
-                          y=M.row_grid(obj(t),xx,q);orig=y.copy()
-                          for w,d in zip(weights(knot0,t)[1:],old):
-                              if w:orig+=w*d
-                          test=ongrid(xx,q,old,t);peak=M.gram(test,newini)[0]*1e9;ix=np.unravel_index(peak.argmax(),peak.shape);v=float(peak[ix])
-                          if v>rec[it,2]:labels[it]=xx[ix[0]],q[ix[1]]
-                          rec[it]=np.maximum(rec[it],[M.gram(y,rr)[0].max()*1e9,M.gram(orig,rr)[0].max()*1e9,v,M.stats(test,newini)['curvature']])
-                          pos[it]=np.maximum(pos[it],[np.linalg.norm(newini[:,:,0]-rr[:,:,0],axis=2).max(),np.linalg.norm(test[:,:,0]-orig[:,:,0],axis=2).max()])
-                  results.append(dict(grid=[num,nq,shift],clocks=clocks.tolist(),price=rec.tolist(),worst_labels=labels.tolist(),position=pos.tolist()))
-                  print('COMMON_INITIAL_CHECK',part,num,rec.max(0),[(float(t),rec[list(clocks).index(t)].tolist()) for t in HARD],flush=True)
-              # At the true polar center the added spline positions vanish through the second jet.
-              op=S.operators((np.array([0.]),np.array([0.]),np.array([0.,Q])),L,59,32)
-              def po(t):return (op.baseline(t)+op.real(curve(t)))[-1:]
-              R=po(0.);pole=[]
-              for t in clocks:
-                  j=po(t).copy()
-                  for s,z,a in zip(HARD,archives,weights(knot0,t)[1:]):
-                      if a:j+=a*po(s)*z['aff']
-                  pole.append(float(M.gram(j,R)[0].max())*1e9)
-              p=Path('joint-initial-%d.json'%part);f=Path('joint-initial-%d.npz'%part)
-              np.savez_compressed(f,clock=ts,**{'c%d'%j:C for j,(n,m,C) in enumerate(fields)},basis=np.array([(n,m) for n,m,C in fields]))
-              p.write_text(json.dumps(dict(part=part,ts=ts.tolist(),original_anchors=HARD.tolist(),history=hist,checks=results,pole=pole),separators=(',',':'))+'\n')
-              print('FULL_COMMON_INITIAL',part,max(pole),hashlib.sha256(p.read_bytes()).hexdigest(),hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
-          if __name__=='__main__':run(int(os.environ['SECTION']))
-          COMMONSTART
-          python -m py_compile joint_initial.py minimax.py
+          ctx.prec=192
+          Q=np.pi/2
+          def ex(z):
+              a,b=float(z).as_integer_ratio();return arb(a)/b
+          def fl(z):
+              f=float(z.mid());assert abs(z-ex(f))<arb('3e-16')*abs(z)+arb('1e-35');return f
+          def midpoint_grid():
+              x=np.unique(np.r_[M.nodes(149,2,.813,.00019),np.linspace(.00009,.047,15),1.3969001680482642,2.035668422552843,M.S.X])
+              q=np.unique(np.r_[0.,.0002,(np.arange(113)+.587)*Q/113,Q]);return x,q
+          def source(law):
+              f=Path('secantstate/secant-movie-%d.npz'%law);z=dict(np.load(f));ts=z['knots']
+              assert ts[0]==0. and ts[-1]==1. and all(ts[1:]>ts[:-1])
+              return z,hashlib.sha256(f.read_bytes()).hexdigest()
+          def tangents(shape,w):
+              dx=shape[:,:,1];dq=shape[:,:,2];z0=dq*w[0];a=dx*w[1];b=dq*w[2];z1=a+b
+              amp=max(float(abs(z0).max()),float(abs(a).max()),float(abs(b).max()))
+              return np.stack((z0,z1),axis=2),4e-15*(amp+1e-15)
+          def data(initial,L,curve,t,x,q):
+              cur=M.FullSurface(L,curve,float(t))
+              return M.Anchored(initial,cur,M.affine(L,curve,float(t))).grid(x,q)
+          def perturb(x,q,c,space):
+              (B,Br,_),(axes,T)=space;out=np.empty((len(x),len(q),2,3))
+              for a in range(3):
+                  ix=axes==a;co=c[:,ix]
+                  out[:,:,0,a]=(Br@co)@T[0][:,ix].T
+                  out[:,:,1,a]=(B@co)@T[1][:,ix].T
+              return out
+          def triangle(z):
+              tr=(z[...,0]+z[...,2])/2
+              return abs(tr)+np.hypot((z[...,0]-z[...,2])/2,z[...,1])
+          def dots(j):
+              a,b=j[:,:,0],j[:,:,1];return np.stack((np.sum(a*a,axis=2),np.sum(a*b,axis=2),np.sum(b*b,axis=2)),axis=2)
+          def operator_frames(ref):
+              dx,dq=ref[:,:,1],ref[:,:,2];g=np.einsum('...k,...k->...',dq,dq);c=np.einsum('...k,...k->...',dx,dq)/g
+              d=np.linalg.norm(dx-c[:,:,None]*dq,axis=2)
+              return (1/np.sqrt(g))[:,:,None],(1/d)[:,:,None],(-c/d)[:,:,None]
+          def tables(p,n):
+              ans=[]
+              for j in range(n+1):
+                  u=(1-(arb.pi()*j/n).cos())/2;ws=[]
+                  for k in range(p+1):
+                      v=arb(1)
+                      for i in range(p+1):
+                          if k!=i:v*=((u*p-i)/(k-i))
+                      ws.append(fl(v))
+                  ans.append(ws)
+              factor=fl(1/(arb(p)*arb.pi()/n).cos())*(1+2e-14)
+              return np.array(ans),factor
+          def certify(src,srce,ref,G0,base_err,tables,selector,x,q):
+              J=np.stack([src[i] for i in selector]);errors=np.array([srce[i] for i in selector]);L,factor=tables
+              zj=J[0];D=J[1:]-zj;peak=-1.;raw=-1.;where=[];largest_error=0.
+              # Numerical errors refer to exact arithmetic on the frozen native binary64 tangent samples.
+              mags=float(abs(J).max());dm=float(abs(D).max())
+              for m,ww in enumerate(L):
+                  u=zj+np.tensordot(ww[1:],D,axes=(0,0));h=dots(u);g=h-G0
+                  e=float(abs(ww)@errors)+8e-15*(mags+np.sum(abs(ww))*dm+1e-14)
+                  ee=2.45*e;su=float(np.linalg.norm(u,axis=(2,3)).max())+2.46*e
+                  err=ee*(2*su+ee)+base_err+1.1e-14*(1+su**2);largest_error=max(largest_error,err)
+                  vals=triangle(g);ij=np.unravel_index(vals.argmax(),vals.shape);val=float(vals[ij]);raw=max(raw,val)
+                  if val+err>peak:peak=val+err;where=[int(m),float(x[ij[0]]),float(q[ij[1]])]
+              return dict(nodes_max_ppb=raw*1e9,continuous_time_ppb=peak*factor*1e9,roundoff_ppb=largest_error*1e9,
+                          time_factor=factor,where=where)
+          def main(law):
+              z,digest=source(law);ts=z['knots'];n=int(z['n']);m=int(z['m']);C=[z['pure'],z['feedback']]
+              x,q=midpoint_grid();L,curve,_,_=M.V.geometry();initial=M.FullSurface(L,curve,0.)
+              ref=M.row_grid(initial,x,q);w=operator_frames(ref);W,e=tangents(ref,w);G0=dots(W)
+              eye=np.array([1.,0.,1.]);amp=float(np.linalg.norm(W,axis=(2,3)).max())
+              eg=2.46*e*(2*amp+2.46*e)+1.1e-14*(1+amp**2);kk=float(triangle(G0-eye).max())+eg;assert kk<1e-8
+              space=M.basis(x,n),M.harmonic(q,m);tabs={p:tables(p,40) for p in (3,6)}
+              prev=[(W,e)]*3;rows=[]
+              for j,(t0,t1) in enumerate(zip(ts,ts[1:])):
+                  inputs=[[a] for a,e in prev];errs=[[e] for a,e in prev];marks=[]
+                  for k in range(1,7):
+                      u=k/6;tm=t1 if k==6 else (1-u)*t0+u*t1;raw=data(initial,L,curve,tm,x,q)
+                      a,e=tangents(raw,w);inputs[0].append(a);errs[0].append(e)
+                      for v,co in enumerate(C):
+                          coeff=(1-u)*co[j]+u*co[j+1];delta=perturb(x,q,coeff,space);tmp=raw.copy();tmp[:,:,1:3]+=delta
+                          a,e=tangents(tmp,w);inputs[v+1].append(a);errs[v+1].append(e)
+                  batch=[]
+                  for a,d in zip(inputs,errs):
+                      rec={}
+                      for p,k in ((3,[0,2,4,6]),(6,list(range(7)))):
+                          out=certify(a,d,W,G0,eg,tabs[p],k,x,q);out['continuous_time_ppb']/=(1-kk);rec[str(p)]=out
+                      batch.append(rec)
+                  rows.append(dict(interval=[float(t0),float(t1)],surfaces=batch));prev=[(a[-1],d[-1]) for a,d in zip(inputs,errs)]
+                  if not j%6 or j==len(ts)-2:
+                      f=Path('secant-complete-time-%d.json'%law);doc=dict(level=law,time_knots=ts.tolist(),radial=n,modes=m,
+                          material_grid=[len(x),len(q)],initial_frame_defect=kk,producer_sha256=digest,rows=rows,
+                          scope='Continuous time for interpolated physical surfaces on the held material grid. Directed temporal norming is conditional on the frozen binary64 evaluator samples.')
+                      f.write_text(json.dumps(doc,separators=(',',':'))+'\n')
+                      peaks=[[max(r['surfaces'][k][str(p)]['continuous_time_ppb'] for r in rows) for p in (3,6)] for k in range(3)]
+                      print('WHOLE_TIME_POSITION_GRAM',law,j+1,len(ts)-1,peaks,hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(os.environ['SECTION']))
+          FULLTIME
+          python -m py_compile complete_time.py minimax.py
           python -m pip install --quiet --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          python -u joint_initial.py
+          python -u complete_time.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: new-common-physical-initial-${{ matrix.section }}
+          name: complete-time-secant-${{ matrix.section }}
           path: |
-            ${{ runner.temp }}/data/joint-initial-*.json
-            ${{ runner.temp }}/data/joint-initial-*.npz
-            ${{ runner.temp }}/data/joint_initial.py
+            ${{ runner.temp }}/data/secant-complete-time-*.json
+            ${{ runner.temp }}/data/complete_time.py
+          retention-days: 30
