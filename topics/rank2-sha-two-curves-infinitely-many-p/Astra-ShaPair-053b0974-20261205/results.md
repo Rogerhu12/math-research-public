@@ -269,3 +269,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.731.** [Removing every local unit condition: fixed Gaussian products and a cubic difference at all indices](results/R57-731.md). 两个固定高斯数对序列均无局部整除筛选。三次差分在任意指标为研究位置单位，精确给野主部及全部奇驯阶；跨素数同一个 (U⁴−1)³ 差分在 G1 失败下逐层满足全指标同余，筛后射线上只需取四次幂。
 
 - **R57.732.** [The exact ordinary projection of every mixed monomial on the original two rows](results/R57-732.md). 固定非零有理数列 V_d(D)=h_D T_{d,D}/N_D 无需局部周期。每个普通匹配素数处它精确校准原对数旧分量，并同时给所有非负指数混合单项式的投影，含两端修正。
+
+- **R57.733.** [An all-digit inert reduction for the apolar denominator and both original rows](results/R57-733.md). 每个惰性 p 和任意权 m=(p+1)t+e 都有显式带二项式因子的三行矩阵递推。t 与 pt+1 相加无进位的中心指标（含所有纯幂）与普通指标共用两个非零有理投影，逐素数精确读取原导数。
