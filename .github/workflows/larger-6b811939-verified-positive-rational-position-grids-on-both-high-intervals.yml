@@ -1,0 +1,229 @@
+name: Enclose the physical denominators and phase grids without relying on approximate polynomial roots
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/larger-6b811939-verified-positive-rational-position-grids-on-both-high-intervals.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spherical:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1]
+      max-parallel: 2
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      WORD: '0'
+      SECTION: ${{ matrix.part }}
+      PART: waist
+      ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
+      LAST_READ: 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Partial pull, compare all three rules, and restore exact source
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
+          export GIT_CONFIG_VALUE_0
+          git clone --quiet --depth=32 --filter=blob:none --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" source
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess
+          from base64 import b64decode
+          from urllib.request import Request,urlopen
+          def fetch(oid):
+              req=Request("https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,
+                          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              with urlopen(req,timeout=60) as f: obj=json.load(f)
+              assert 0<obj["size"]<100000,(oid,obj["size"])
+              raw=b64decode(obj["content"])
+              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
+              return raw
+          rules={"README.md":"6ca87415936647a893e6ea85735f96498077e27f","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          rules["README.md"]="aaab1fabd751117ca136844e2163e6442ee15917"
+          pathlib.Path("rules.json").write_text(json.dumps(rules))
+          pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
+          PY
+          python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
+          import json
+          for path in json.load(open("rules.json")): print("/"+path)
+          PY
+          git -C source checkout --quiet main
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin "$(cat old-read)"
+          cat > read_rules.py <<'PY'
+          import datetime,json,pathlib,subprocess
+          def git(*a): return subprocess.check_output(["git","-C","source",*a],text=True).strip()
+          old=pathlib.Path("old-read").read_text().strip()
+          git("pull","--quiet","--rebase","origin","main")
+          new=git("rev-parse","HEAD")
+          rules=json.load(open("rules.json"))
+          for path,expected in rules.items():
+              actual=git("rev-parse",new+":"+path)
+              diff=git("diff",old,new,"--",path)
+              if diff: print(diff,flush=True)
+              assert actual==git("rev-parse",old+":"+path) and actual.startswith(expected),(path,actual,expected)
+          print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
+          pathlib.Path("old-read").write_text(new+"\n")
+          PY
+          python read_rules.py
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin a1c4f270894a104e87c19379f30bddcac8bb375f
+          git -C source show a1c4f270894a104e87c19379f30bddcac8bb375f:topics/visible-flex-larger-amplitude/scripts/r1600/directed_geometry.py > directed_geometry.py
+          test "$(git hash-object directed_geometry.py)" = "599883ee447ad5cc1875674d2ee712b32bc98396"
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 535e5befde9951b516aec5aa8d0aaa277bb2fe8c
+          git -C source show 535e5befde9951b516aec5aa8d0aaa277bb2fe8c:topics/visible-flex-larger-amplitude/scripts/r1736/selected-endpoint-certificate.json > selected.json
+          test "$(git hash-object selected.json)" = "955068b2feaae8c500e1cb375d900f0c0fdadb8d"
+          python - <<'PY'
+          import pathlib,json
+          pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
+          PY
+      - name: Prepare the physical solver
+        shell: bash
+        run: |
+          set -eu
+          cat > coupled.py <<'INLINE_PROGRAM'
+          """Fixed initial metric of the actual R2118 motion. Only the new positions change."""
+          import numpy as np, os,time,hashlib,json,math,io
+          from pathlib import Path
+          from scipy.special import eval_jacobi
+          from scipy.linalg import cho_factor,cho_solve,solve_triangular,null_space
+          from numpy.polynomial import Chebyshev
+          import zipfile,urllib.request
+          from types import SimpleNamespace
+          def get_file(which,sha):
+              req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/%d/zip"%which,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"]})
+              class RemoveAuth(urllib.request.HTTPRedirectHandler):
+                  def redirect_request(self,*a,**k):
+                      r=super().redirect_request(*a,**k)
+                      if r:r.remove_header("Authorization")
+                      return r
+              with urllib.request.build_opener(RemoveAuth()).open(req,timeout=120) as resp:data=resp.read()
+              assert hashlib.sha256(data).hexdigest()==sha
+              return zipfile.ZipFile(io.BytesIO(data))
+          
+          
+          archives=[[16612748267,"3c705fe7e91f0a3ae3874df3017add3cb53cf5c6948f2d241092769889d20d75",4,"58def9fda819eb4b014a0c478c83968b1d1b964acb4878874d6cfcbc0e444933"],[16612818171,"a3a4862f34e4c60a344c63bd5ff7cb4aa40688b10c296d0fdebc4c42eb7b2a46",4,"4e894ba0c85af822038c4549e6898817aa7ffca7681305f7205f8ebc3aca1140"]]
+          from flint import ctx,arb
+          from scipy.fft import dct
+          from scipy.optimize import brentq
+          ctx.prec=320
+          def exact(x):
+              a,b=float(x).as_integer_ratio()
+              return arb(a)/b
+          def cosines(h,W):
+              t=list(map(exact,W))
+              return [sum(t[j]*(arb.pi()*(k*j)/h).cos()*(1 if j in (0,h) else 2) for j in range(h+1))/(h*(2 if k in (0,h) else 1)) for k in range(h+1)]
+          def phaseproof(W,d,k,level):
+              h=len(W)-1
+              n=d+1+2*h if level==0 else 2*(d+h)
+              N=n*2
+              P=cosines(h,W)
+              c=np.array([float(x) for x in P])
+              a=np.r_[.5*c[:0:-1],c[0],.5*c[1:]]
+              z=np.roots(a)
+              Z=z[abs(z)>1.]
+              assert len(Z)==h
+              b=np.poly(Z).real[::-1].copy()
+              if b.sum()<0:b*=-1.
+              b*=np.sqrt(W[0])/b.sum()
+              # b defines the surrogate, without any root accuracy requirement.
+              B=list(map(exact,b))
+              q=B[:]
+              while len(q)>1:
+                  assert abs(q[-1])<q[0]
+                  v=q[-1]/q[0]
+                  q=[x-v*y for x,y in zip(q,q[::-1])][:-1]
+              assert sum(B)>0
+              R=[(1 if not j else 2)*sum(x*y for x,y in zip(B,B[j:])) for j in range(h+1)]
+              err=sum(abs(x-y) for x,y in zip(P,R))
+              M=256*h
+              co=[(arb.pi()*j/M).cos() for j in range(2*M)]
+              vals=[sum(P[j]*co[(i*j)%(2*M)] for j in range(h+1)) for i in range(M+1)]
+              lower=exact(min(float(x) for x in vals)-1.e-11)
+              upper=exact(max(float(x) for x in vals)+1.e-11)
+              assert all(lower<=x<=upper for x in vals)
+              lo=(upper+lower)/2-(upper-lower)/(2*co[0]*(arb.pi()/512).cos())
+              hi=(upper+lower)/2+(upper-lower)/(2*(arb.pi()/512).cos())
+              assert lo>arb(".0005") and hi<9
+              assert err<lo*arb("1e-7"),(err,lo)
+              # Build candidates by lifted arguments and check the phase with balls modulo 2 pi.
+              theta=np.linspace(0,np.pi,8193)
+              def f(x):return np.polynomial.polynomial.polyval(np.exp(1j*x),b)
+              phase=n*theta-4*np.unwrap(np.angle(f(theta)))
+              assert np.all(np.diff(phase)>0)
+              tau=[0.]
+              for j in range(1,N):
+                  target=j*n*np.pi/N
+                  ix=np.searchsorted(phase,target)
+                  x0,x1=theta[ix-1:ix+1]
+                  y0=phase[ix-1]
+                  def root(x):return y0+n*(x-x0)-4*np.angle(f(x)/f(x0))-target
+                  x=brentq(root,x0-1.e-12,x1+1.e-12,xtol=1.e-14)
+                  tau.append(x/np.pi)
+              tau.append(1.)
+              assert np.all(np.diff(tau)>0)
+              mass=0
+              for i,x in enumerate(tau):
+                  u=arb.pi()*exact(x)
+                  p=sum(y*(j*u).cos() for j,y in enumerate(B))
+                  r=sum(y*(j*u).sin() for j,y in enumerate(B))
+                  s=n*u-arb.pi()*i*n/N
+                  # exp(i s) conj(q)^4
+                  A=p*p-r*r;C=-2*p*r
+                  v=A*A-C*C;w=2*A*C
+                  re=s.cos()*v-s.sin()*w
+                  im=s.sin()*v+s.cos()*w
+                  assert re>0 and abs(im)<arb('0.000001')*re,(x,re,im)
+                  z=[(j*u).cos() for j in range(h+1)]
+                  D=sum(a*b for a,b in zip(z,P))
+                  L=[(1+2*sum(z[m]*(arb.pi()*(m*j)/h).cos() for m in range(1,h))+(-1)**j*z[h])/h for j in range(1,h)]
+                  mass=max(mass,float(sum(abs(y*exact(v)/D) for y,v in zip(L,W[1:-1]))))
+              line=[k,level,h,d,n,N,float(lo),float(hi),float(err),mass]
+              print('POSITIVE_PHASE',json.dumps(line),flush=True)
+              return dict(line=line,W=W.tolist(),p=b.tolist(),tau=tau)
+          def main(part):
+              aid,sha,count,inner=archives[part]
+              raw=get_file(aid,sha).read("coupled-state.npz")
+              assert hashlib.sha256(raw).hexdigest()==inner
+              with np.load(io.BytesIO(raw)) as f:
+                  j=int(f['j']);W=f['W'].copy();C=f['C'].copy()
+              assert j==[8,13][part%2] and count==len(W) and not C[0].any() and not C[-1].any()
+              rows=[phaseproof(w,([23,28] if j==8 else [17,21])[level],k,level) for k,w in enumerate(W) if k for level in [0,1]]
+              path=Path('coupled-report.json')
+              path.write_text(json.dumps(rows)+'\n')
+              print('TIME_CERT',hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(os.environ["SECTION"]))
+          INLINE_PROGRAM
+          python -m py_compile coupled.py directed_geometry.py actual_endpoints.py
+          pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3 jax[cpu]==0.4.38
+      - name: Solve the coupled angular frame equations and reconstruct their physical metric
+        run: |
+          set -eu
+          python -u coupled.py &
+          pid=$!
+          while kill -0 "$pid" 2>/dev/null; do
+            for i in $(seq 1 300); do
+              if ! kill -0 "$pid" 2>/dev/null; then break; fi
+              sleep 8
+            done
+            if kill -0 "$pid" 2>/dev/null; then python read_rules.py; fi
+          done
+          wait "$pid"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: coupled-complete-cap-phaseBow-${{ matrix.part }}
+          path: |
+            coupled-state.npz
+            coupled-progress.json
+            coupled-report.json
+          retention-days: 30
