@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 0795ecad63485e56c1b54711ec605272615cbd58
+Latest README comparison: 5960a31c6e11359e17c0685b4ceac2357e3d7984
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -43,3 +43,5 @@ Latest README comparison: 0795ecad63485e56c1b54711ec605272615cbd58
 [R2878](results/R2878-four-strict-refinements-after-the-common-initial-change.md) R2698 同一初面上八张过关实物连成完整嵌入路径，整域真峰四次下降至 .183 ppm 以下。略去 .951 补丁时首季和最后六分之一已证厚度。
 
 [R2882](results/R2882-sharp-reach-for-corrections-on-the-normal-sphere.md) 法向球函数修正使 reach 至多损失 $\|\nabla^2 h+hI\|_\infty$，给出 R2151 上含材料重排的逐时凸充分条件及无损拼接。须解出可行场。
+
+[R2886](results/R2886-shorter-time-controls-from-small-gram-products.md) 全 98 段按乘积尾项定时网。末段八、十六次律若在 94 个钟整球均低于 .0066 ppb，则全段低于 .01 ppb。
