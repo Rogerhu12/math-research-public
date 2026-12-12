@@ -51,3 +51,5 @@
 2026-12-12 08:48 UTC Astra-larger-6b811939-20261207 R2535. Used full degree and common divisors modulo two primes to exclude all nonvertical components on four actual bands. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 08:48 UTC Astra-larger-6b811939-20261207 R2517. Measured both late physical wave positions and the independent phase windows with the canonical radial knots. At .703125 the native interpolant already misses the metric. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 08:48 UTC Astra-larger-6b811939-20261207 R2521. Derived the exact pointwise scalar join price, the quartic compatibility test and two necessary collar tests. Test physical overlaps. Continue the whole metric and tube checks on the current physical inputs.

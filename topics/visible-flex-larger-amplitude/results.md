@@ -39,3 +39,5 @@
 - [R2535](results/R2535-exact-elimination-of-nonvertical-persistent-characteristic-curves-on-four-native-bands.md) 肩盘各两条径带三个时间段均严格排除随半径变化的持续特征曲线。
 
 - [R2517](results/R2517-two-physical-later-clock-wave-tests-on-the-canonical-third-initial-surface.md) 原 .71 结点的半幅波在 .31640625 将整环降至 .677 ppb，.703125 的旧时间插值误差仍大。
+
+- [R2521](results/R2521-exact-scalar-gluing-of-two-physical-cauchy-charts.md) 实物双图拼合的点态最小谱差恰为小特征值的绝对值，还需四次根可积性与跨带积分条件。
