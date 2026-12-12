@@ -81,3 +81,20 @@ The sampled Hermite error stabilizes above 520 ppm, close to the initial materia
 | 9 | 3.22416 | 2.59062 | .994967 |
 
 The initial radius on the finer test is 1.493016573 to within $10^{-9}$, with positive-intercept difference .8964516174 to within $10^{-10}$. The peak at pose zero has moved to $v=.032744$, $\phi=1.51300093$ on this grid. The signed curvature limits remain useful during actual accepted steps. In particular the second accepted step at pose nine approached .9994375 before later moving back below .995. This is still a finite test at five times, with no enclosure of the new spatial fields and no path estimate.
+
+## A third projection at seventeen times on the fixed sixteen-gap reference
+
+**Numerical evidence.** Use [the signed strain and curvature solver](https://github.com/Rogerhu12/math-research-public/blob/5de1c608ab31d8a867fabb429c7a173dcc7a9e95/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/5de1c608ab31d8a867fabb429c7a173dcc7a9e95/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48969104229, archive 16616091789 SHA-256 4e5a6bb9ca6f85038411001d005dc68c71f598bb5b65568240f4bea10342eecb, local-0.npz SHA-256 614038f44aca8fe6b670021bbe94e1c11a74f5561c396517e326ef49c28d8d1e. Start with the two levels of the [282 ppm closed positions](../results/R940-seventeen-complete-spheres-at-282-ppm-with-the-corrected-middle-metric.md), preserving their entire middle surface, including all its coefficients on the waist. Append a zero middle block and optimize the eight independent noncentral disks separately with two eigenvalue signs, nominal focal ratio .993, and the additional initial mark and radial terms. The appended angular level has 80 spans per quadrant. There are 118,090 training and 311,640 finer sites per fundamental piece. The latter sites participate in step selection. Reprice both old and new fields at the latter sites, with ppm values rounded to the precision shown.
+
+| label | old ppm | new ppm | new largest absolute focal ratio |
+|--:|--:|--:|--:|
+| 0 | 256.1940 | 115.5628 | 0.9939899 |
+| 9 | 218.5849 | 48.7175 | 0.9932005 |
+| 14 | 212.0341 | 54.0619 | 0.9930346 |
+| 4 | 210.3069 | 62.6437 | 0.9935114 |
+| 2 | 221.2694 | 78.2178 | 0.9940208 |
+| 6 | 204.0581 | 50.8122 | 0.9937286 |
+| 11 | 207.5242 | 44.6444 | 0.9954148 |
+| 16 | 181.8209 | 36.6330 | 0.9914362 |
+
+The common center remains exact by construction. All eight corrected selection peaks are strictly below even the smallest preceding noncentral selection peak. On this grid the initial radius is about 1.49319648, the axial difference about .896540106, and the largest new strain occurs at $v=.000956$ near the waist of label zero. Continuous material tests are being run separately. The two older temporal bridge fields in each gap cannot simply be cited for this new path. Keeping the same two fields and changing the endpoints adds an affine physical position in time, whose cross terms can change both the strain and the focal bounds.

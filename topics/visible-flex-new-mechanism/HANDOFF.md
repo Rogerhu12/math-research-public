@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：66e5d3f24a5ff4bc22abf39279aeae5cc4cfa217。
+最近已读公开根与本题 README 的提交：90d64950e3a120472511ada4d03b6730ec9b42bf。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [实球双极与曲腰同接](results/R940-one-actual-thick-sphere-motion-exact-on-a-curved-waist-belt-and-both-polar-disks.md) 118段整时单g在原腰邻改曲率为1/7，开腰带及两极盘精确，闭面1460 ppm、管>.29872、双宏。余两环。
 
-[十七闭球282 ppm](results/R940-seventeen-complete-spheres-at-282-ppm-with-the-corrected-middle-metric.md) 新中面同g，12918136叶过，D₀<2.986404、管≥.298648、末腰差>.89673294540。五次补隙独网255.72 ppm但两隙焦失守，续密时及三次全域。
+[十七姿固定中面独改](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#a-third-projection-at-seventeen-times-on-the-fixed-sixteen-gap-reference) 原282 ppm的g，八个独立非中面均改，选择网256.194→115.563 ppm，焦<.996，腰差.896540106。续全域及补隙。
 
 [七层五姿同中面](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#seventh-correction-on-the-same-five-sphere-center) 同一选择网3.225→2.901 ppm、两动姿焦<.995，腰差.8964516174。续第八层和漏峰检查。
 
