@@ -49,9 +49,10 @@ if(require.main===module){
  const M=require('./r940_fit_a_strictly_positive_full_Hu_meridian_registration_to_the_changed_zero_yaw_world.js');
  const chartKernels=require('./r940_continue_the_physical_Hu_elbow_on_the_actual_two_jet_of_its_positive_meridian_registration.js');
  const {prepareHuTimeSlabs,advanceHuPhysicalMovie}=S;
- const seed=require('../computations/20261212-hu-zero-yaw-55-physical-ramp-updates.json'),reg=require('../computations/20261212-hu-positive-meridian-chart-for-the-55th-world.json');
+ const seed=process.argv[4]?require('../computations/20261212-hu-nonuniform-near-curvature-world.json'):require('../computations/20261212-hu-zero-yaw-55-physical-ramp-updates.json'),reg=require('../computations/20261212-hu-positive-meridian-chart-for-the-55th-world.json');
  const near=process.argv[4] ? {sweep:Number(process.argv[4])} : [0,-.25];
- const cfg={near,trainTimes:[.17,.33,.5,.68,.83,1],checkTimes:[.21,.42,.58,.74,.91,1],nx:9,ny:49,gScale:.72,floor:.974,top:20,audit:true};
+ const cfg=process.argv[4]?{near,trainTimes:[.15,.33,.5,.66,.84,1],checkTimes:[.24,.4,.57,.73,.92,1],nx:7,ny:40,gScale:.72,floor:.974,top:16,audit:true}:{near,trainTimes:[.17,.33,.5,.68,.83,1],checkTimes:[.21,.42,.58,.74,.91,1],nx:9,ny:49,gScale:.72,floor:.974,top:20,audit:true};
+ if(process.argv[4])seed.sideMid=seed.sideMid||Array(seed.x.length).fill(0);
  if(!M.certifyMeridianJacobian(reg).positive)throw Error('nonpositive global meridian bound');
  const build=makeHuLongitudinalNearBuild(cfg.near);
  const a=chartKernels.auditHuMeridianWorldColumns(base,bal,open,build,J.bernsteinJets,prepareHuTimeSlabs,seed,reg);
