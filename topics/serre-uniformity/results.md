@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-exponential-detection-after-deleting-all-low-rotation-orders**](results/R2119-exponential-detection-after-deleting-all-low-rotation-orders.md) 已证明。若可变辅助级 r 自身异常，删去所有阶 <r^{1−ε} 的旋转分量后，实际精确级自由支撑仍有指数增长的 Eisenstein 模数。与 Frobenius 轨道常向量取交，用余维控制整格余体积及立方体中心截面，不改变 δ<1/7 的范围。
+
 - [**R2119-exponential-exact-level-eisenstein-quotients-for-every-moving-auxiliary-prime**](results/R2119-exponential-exact-level-eisenstein-quotients-for-every-moving-auxiliary-prime.md) 已证明。任意固定 0<δ<1/7，在每个充分大原例外 p 及每个 (log p)^δ 到两倍之间的素数 r 上，实际自由负号精确 rp² 级有商 Z/n_r，n_r|(p−1)/2 且 log n_r≫_δ r。无高度及辅助满像假设。用同一 Frobenius 配不同平方分圆剩余将全部扭点损失控制在绝对常数内。
 
 - [**R2119-effective-orbit-product-bounds-at-moving-auxiliary-primes**](results/R2119-effective-orbit-product-bounds-at-moving-auxiliary-primes.md) 已证明。任意充分大 r 及 p>r²，在每条有限域迹零椭圆曲线上，r 直线 Frobenius 轨道乘积生成群的阶 N 满足 log p≪r⁷log r·N^{1/d}，d=⌊cr/log r⌋。故 r 在 (log p)^δ 到两倍之间，0<δ<1/7 时 log N≫_δ r。全标记范数重数同时控制元组域次数及高度。

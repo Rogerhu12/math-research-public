@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-exponential-detection-after-deleting-all-low-rotation-orders**](results/R2119-exponential-detection-after-deleting-all-low-rotation-orders.md) 已证明。若可变辅助级 r 自身异常，删去所有阶 <r^{1−ε} 的旋转分量后，实际精确级自由支撑仍有指数增长的 Eisenstein 模数。与 Frobenius 轨道常向量取交，用余维控制整格余体积及立方体中心截面，不改变 δ<1/7 的范围。
+
+检测阶同时来自大旋转及大主系列。须处理两种分圆域在同一有理因子内的重叠。 结合两种阶的最小公倍数及不同惯性阶的不可合并性，给所有可变 r 上统一的实际 Mordell–Weil 秩下界。
+
 [**R2119-exponential-exact-level-eisenstein-quotients-for-every-moving-auxiliary-prime**](results/R2119-exponential-exact-level-eisenstein-quotients-for-every-moving-auxiliary-prime.md) 已证明。任意固定 0<δ<1/7，在每个充分大原例外 p 及每个 (log p)^δ 到两倍之间的素数 r 上，实际自由负号精确 rp² 级有商 Z/n_r，n_r|(p−1)/2 且 log n_r≫_δ r。无高度及辅助满像假设。用同一 Frobenius 配不同平方分圆剩余将全部扭点损失控制在绝对常数内。
 
 很多级同时非零，仍需证明这些实际点不能在所有级达到如此多特征系。各级皆作用在同一原曲线上。 量化不同 r 的原线差及其所需特征系的总秩，分析它们在共同标记覆盖上的独立性。
