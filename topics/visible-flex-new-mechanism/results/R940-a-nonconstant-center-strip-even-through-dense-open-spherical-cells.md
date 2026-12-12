@@ -1,0 +1,42 @@
+# A nonconstant center strip even through dense open spherical cells
+
+**Proved.** Suppose a connected open patch $U$ in the setting of the [circle strip lemma](./R940-a-lipschitz-strip-of-actual-circles-on-a-one-sign-focally-saturated-patch.md) has one principal curvature $\sigma/R$ of $dN$ a.e., with a single fixed sign $\sigma$. There is no gap assumption on the second principal curvature. Put $C=X-\sigma RN$. Either the patch is part of a sphere of radius $R$, or it contains a bi-Lipschitz strip of the form
+$$
+   Y(s,t)=C(s)+R(u(s)\cos t+v(s)\sin t),\qquad N=\sigma(Y-C)/R
+$$
+as in that lemma, with **nonconstant** $C(s)$. The strip can contain open spherical portions, even a dense union of them. The point is to complete a family of arcs across their common-center gaps.
+
+## Selecting a varying transversal
+
+Suppose $C$ is nonconstant. Let $S$ be the relatively closed set of points at which $C$ is not locally constant. Every point of $S$ has arbitrarily small disks on which $C$ is nonconstant. Work in a graph disk of arbitrarily small slope over the tangent plane at one such point. The first part of the circle strip lemma applies unchanged: the projected center image has area zero and from every point of a smaller disk there is a circular contact arc of uniform positive length in the patch, with $C$ constant on it. This uses the [short contact theorem](./R940-every-short-two-point-contact-is-a-probability-of-focal-variations-on-a-real-circle.md) and does not require uniqueness of the circle.
+
+Cover the possible oriented initial tangents by finitely many small closed caps. Within $S$ in the smaller disk the corresponding sets of starting points are relatively closed, by compactness and the explicit circle formula. By Baire there is a subdisk meeting $S$ on whose intersection with $S$ one cap suffices. Rotate the horizontal coordinates so its arcs have a common positive lower bound on the $y$ velocity. Their projected slopes $dx/dy$ can be taken bounded by one, by using a small slope and narrow caps. They continue as graphs up to a common positive height increase, by shortening the arcs.
+
+In any sufficiently small open box about the selected point of $S$, the Lipschitz map $C$ has nonzero derivative on a set of positive area. Otherwise it is constant on the box by integration of weak derivatives. Such differentiability points belong to $S$, and their derivatives annihilate a vector with positive $y$ component by the arcs. Consequently the $x$ derivative there is nonzero. By Fubini and absolute continuity there is a horizontal transversal, renamed $y=0$, on which the center varies. We can take the starting interval arbitrarily short compared with the common arc height by subdividing. Fix a height $h$ much smaller than the graph domain margins and smaller than this common height, with starting interval of length at most $h$. Choose a closed subinterval $[a,b]$ whose endpoints have different centers and belong to the closed set $E$ where the **slice** function $x\mapsto C(x,0)$ is not locally constant. This is possible by taking two points of nonzero slice derivative with different values. Retain $E$ in $[a,b]$, with the endpoints included. It is contained in $S$.
+
+## Ordered limits and equal centers
+
+For each $x\in E$ retain the arcs starting there that are limits of arcs based on the transversal at points of $E$ approaching $x$ with pairwise distinct center values. These limiting starts and arcs exist at every $x$: the slice is continuous, and in any neighborhood showing variation, the values attained outside its locally constant intervals include all but at most countably many intermediate values. At $a,b$ one can also use the original slightly longer transversal to take limits. Use the same cap wherever these sequences are taken. The family is compact, by diagonal selection using approximants avoiding any finite list of center values. Arc convergence includes first derivatives by the circle formula. All arcs run from height zero to $h$.
+
+Arcs with different centers cannot meet. The tangent ball is on the same specified side throughout the graph, so at an intersection its center is fixed by the surface normal. For two retained arcs starting at $x_1<x_2$ with the **same** center, approximate the first by arcs of center different from the second. The order of their horizontal abscissas persists weakly on the full height interval by passage to the limit. At an interior equality the projected slopes would agree, so the two great circles on the same sphere would have the same tangent at that point and would coincide. Uniqueness of the graph continuation back to height zero contradicts the different starts. Thus order is strict at every interior height. Two different arcs from the same start on the same sphere cannot meet again in this small disk, since distinct great circles meet again only at the antipode. This orders even the multiple limits from a single start.
+
+Intersect the compact family with the middle line $y=h/2$. Take the interval from the leftmost to the rightmost intersection. At the ends of each complementary open interval the two bounding arcs have the same center. Indeed either their starts agree or between their starts there is no point of $E$ by strict ordering and existence at every such point. On that open starting interval the center is locally constant and thus constant, and continuity gives equality at its ends.
+
+## Filling a gap
+
+Fix one gap with center $C_0$. In the corresponding spherical patch, central projection from $C_0$ to the horizontal plane at signed distance $R$ on the side of the patch sends great circles to lines. In horizontal components the projection can be taken as
+$$
+      P\longmapsto (C_0)_{\rm hor}
+            +\frac{R(P_{\rm hor}-(C_0)_{\rm hor})}{|P_3-(C_0)_3|} ,
+$$
+followed by a translation. On the small spherical cap the differential in horizontal coordinates is uniformly close to the identity: the horizontal normal is small and the denominator divided by $R$ is close to one. We may translate so the coordinates agree at one middle point. The bounding arcs have diameter and mutual separation $O(h)$, by the initial interval length and slope bounds. Thus the two projected heights differ from the original ones by less than $h/50$, choosing the initial graph slope and $h/R$ sufficiently small. This estimate also holds on the intervening small cap by the same formula. The projected lines have uniformly bounded slopes, say at most two.
+
+Use the two lines on common projected heights $[h/4,3h/4]$. Fill by convex interpolation of their horizontal abscissas at the same projected height, using a constant interpolation parameter along each new line. Every intervening point pulls back to the short great-circle segment between points of the two bounding arcs. The entire segment belongs to the surface by the short contact theorem since it has the same tangent ball at the ends. The disk and $h$ may be chosen with ample margins so all these short segments remain in the patch. The pulled-back interpolating lines give uniformly transverse, ordered, disjoint circular arcs covering the gap at the original middle height and extending at least over $[2h/5,3h/5]$. Their center is $C_0$. This construction, performed in each gap, keeps all other arcs unchanged.
+
+## Regularity of the resulting strip
+
+Now every abscissa $s$ in the middle interval has one such arc; all are ordered throughout the smaller common height range. Apply the projected Taylor graph estimate in the circle strip lemma on both sides of this transversal. More explicitly the initial slopes are uniformly bounded, and at height increment $r$ the abscissas are
+$$
+       s+r w(s)+r^2 E(r,N(s),w(s))
+$$
+with a common smooth remainder of bounded first derivatives. Comparing two arcs at one fixed sufficiently small $|r|$ of sign opposite to their slope difference bounds $|\Delta w|\le C|\Delta s|$ by order and Lipschitz continuity of the surface normal. On a still smaller common range the differences of abscissas are then between one half and twice the initial differences. Changing to arc angle gives the asserted bi-Lipschitz strip with Lipschitz frame, oriented area bounds and the area formula of the linked lemma. Its two outer arcs have different centers by the choice of $a,b$. Shrink slightly inside the interval retaining different values by continuity. This proves the alternative.

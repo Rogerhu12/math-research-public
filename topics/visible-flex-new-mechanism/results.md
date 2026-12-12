@@ -391,3 +391,5 @@
 - [一个完整圆管开领锁住整张连通曲面的Bonnet伙伴；闭圆管环面类在任意重标下刚性](results/R940-one-complete-circular-tube-collar-determines-a-connected-immersion-with-the-same-metric-and-signed-mean-curvature.md) 比较面可自由嵌入，给定同g与有号H即可。另一主向的整圆积分迫原中心恒曲率，螺线万有覆上的另一二型因非零轴向周期不能单值。两个闭圆管的半径由K正负极值直接识别。
 
 - R940 已证明 [两张Lip分支也不行](results/R940-transmitting-signed-focal-pressure-across-Lipschitz-foliations-and-excluding-two-Lipschitz-branches.md) 余率有隙时，两张Lipschitz候选即使K不同也不能承压。移动折线探针得横压力连续，无需叶标二阶导。
+
+- R940 已证明 [球片稠密也有变心圆带](results/R940-a-nonconstant-center-strip-even-through-dense-open-spherical-cells.md) 固定一号真饱和开片，除整球片外，总能越过同心球隙拼出双Lipschitz变心圆带。续用异侧压力。
