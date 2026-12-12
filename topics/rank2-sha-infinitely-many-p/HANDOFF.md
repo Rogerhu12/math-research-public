@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：c25ada945f189aca59832cb3788a5de768081845
+最近读过的提交：4977280bee5b662d8112ec489fbf5e3bfbd3f937
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2722：Polynomial orders for complete divisor sums of the original rank-two modular symbols in every minus-one progression
-
-对 $389\mathrm a1$ 每条 $-1$ 进度，固定旧素分母及有限固定 $L$ 的完整除数矩阶的最小公倍数在正下密度 $q$ 上至少 $q^{1-\epsilon}$。一个固定无重数除数筛条件在正上密度达到此界，全张量余项抵消仍待排除。[完整证明](results/R2722-polynomial-orders-for-complete-divisor-sums-of-the-original-rank-two-modular-symbols-in-every-minus-one-progression.md)。
-
 ### R2723：A nearly linear rank of the original prime angular values modulo the entire group of short directions
 
 除去所有范数至多 $\sqrt{3X}$ 的短方向，剩余真行的秩仍 $\gg X/\log^2 X$，并控制模 $t$ 的秩损失。[完整证明](results/R2723-a-nearly-linear-rank-of-the-original-prime-angular-values-modulo-the-entire-group-of-short-directions.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2724：One global CM divisor tensor whose toric reduction recovers the split Brandt product
 
 取 $K$ 分裂而在固定第二虚二次域惰的 $q$，在切换 Jacobian 上用该第二域的 CM 点构成一枚全局除子张量。导子均 $\ll q$，局部落连通分量，环面特征读出分裂 Brandt 乘积在 $n=\gcd(q-1,q+1+a_q(B))_{(6)'}$ 上的张量。[完整证明](results/R2724-one-global-cm-divisor-tensor-whose-toric-reduction-recovers-the-split-brandt-product.md)。
+
+### R2725：A single integral scalar for all silent modular-symbol quadratics and the actual Poincaré regulator
+
+固定 $389\mathrm a1$ 的普通非异常大素 $p$，所有静默素导子的原二阶模符号皆为同一个整标量 $\gamma_p$ 乘真实点调节子与显式因子。任意多静默导子的混合式共用此标量，其赋值恰为整个通常主部的长度，允许为无穷。[完整证明](results/R2725-a-single-integral-scalar-for-all-silent-modular-symbol-quadratics-and-the-actual-poincare-regulator.md)。
