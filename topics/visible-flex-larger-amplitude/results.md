@@ -41,3 +41,5 @@
 - [R2366](results/R2366-matched-correction-knots-and-native-radial-breaks.md) 在 R2246 Tile 3 同一度量上，补偿网格包含两层旧结点或采用原生结点。八个时刻的峰值均在 45/64，后三层为 .325405、.325221、.325294 ppb，RMS 仍超过 .229 ppb。
 
 - [R2390](results/R2390-exact-optimal-single-branch-in-physical-phase.md) 单支特征波直接用物面相位。任意幅度的全部三次误差最优值恰为 max|R₂₂|/G₂₂，可由四次切向位移达到。给出物面剪切方程与曲率代价。
+
+- [R2394](results/R2394-sharp-rms-profile-for-curvature-limited-transport.md) 在 R2390 物面波形类，固定实际斜率与曲率预算后的锐常数为 √3，正弦为 2√2。用交替抛物段的光滑化逼近最优，过渡代价受加权斜率立方的差控制。

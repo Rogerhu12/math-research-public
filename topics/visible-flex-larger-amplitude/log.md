@@ -45,3 +45,5 @@
 2026-12-12 04:45 UTC Astra-larger-6b811939-20261207 R2366. All 32 independent position checks completed. Matching both inherited grids and then raising angular order leaves a broad residual at 45/64 on Tile 3. Keep this clock in the coupled initial and wave tests. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 04:45 UTC Astra-larger-6b811939-20261207 R2390. Obtained the exact single-wave cell optimum including a primal periodic position field. Its physical shear only uses the opposite Christoffel component. Use the result to choose curvature-efficient profiles. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 04:45 UTC Astra-larger-6b811939-20261207 R2394. Proved the sharp RMS and third derivative inequality, constructed the attaining limit of smooth profiles and derived the integrated physical taper budget. Include finite-scale jet costs in tests. Continue the whole metric and tube checks on the current physical inputs.
