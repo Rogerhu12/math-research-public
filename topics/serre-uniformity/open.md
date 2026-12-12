@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-an-all-level-concentration-bound-for-weighted-singular-principal-series**](results/R2119-an-all-level-concentration-bound-for-weighted-singular-principal-series.md) 已证明。对每个惰性 p 给各原始主系列内的剩余系统分配总量至多一的任意非负权。模三奇异系统的跨主系列总权超过 y 时，素数相对密度至多 exp(−c y log y/log p)，其中 log²p≤y≤p。可加任意可解域条件，九倍层的可约系统另去掉 ±1。证明合并惯性比的 Frobenius 轨道，轨道间由有限单群的独立性给出指数尾界。
+
+任意长的导子乘积可能在不同位置击中不同的剩余系统。须对同一原始点的角和主系列保证联合存活，且不能把素数密度当成实际导子的分布。 在初始配对子式中选择能容许部分奇异系统的整数权，利用独立性同时控制所有候选角块和数目接近 p 的素因子。
+
 [**R2119-simultaneous-residual-inversion-at-almost-all-primes-outside-a-sparse-set-of-levels**](results/R2119-simultaneous-residual-inversion-at-almost-all-primes-outside-a-sparse-set-of-levels.md) 已证明。K=Q(√−3) 时，除至多 X^{o(1)} 个 p≤X 外，所有原始主系列、五种低层的模三可逆性在密度至少 1−2/(p−1)−O_A(p^{−A}) 的同一素数集上成立。二处分歧的四种低层连 2/(p−1) 也可去掉。允许任意多个分解或惰性三次素数，适用于整性判据及两种跨角配对。大像误差在任意给定可解 Frobenius 条件下仍一致。
 
 密度不能保证实际导子的素因子落入可逆集合。仍须控制实际出现的奇异素数、低剩余次数层及小二幂层。 利用同一主系列内及不同主系列间的大像独立性，考察能否对任一层同时避开许多奇异条件，并从实际分支得到额外限制。

@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：068744fcc8526fc3596644789dc212e4c80b87d4。
+最近读过 README 的提交：91b88577d838064c51bb0ee2ed40001bbe53adc0。
 
 ## 近期已证明
+
+- [**R2119-an-all-level-concentration-bound-for-weighted-singular-principal-series**](results/R2119-an-all-level-concentration-bound-for-weighted-singular-principal-series.md) 已证明。对每个惰性 p 给各原始主系列内的剩余系统分配总量至多一的任意非负权。模三奇异系统的跨主系列总权超过 y 时，素数相对密度至多 exp(−c y log y/log p)，其中 log²p≤y≤p。可加任意可解域条件，九倍层的可约系统另去掉 ±1。证明合并惯性比的 Frobenius 轨道，轨道间由有限单群的独立性给出指数尾界。
 
 - [**R2119-simultaneous-residual-inversion-at-almost-all-primes-outside-a-sparse-set-of-levels**](results/R2119-simultaneous-residual-inversion-at-almost-all-primes-outside-a-sparse-set-of-levels.md) 已证明。K=Q(√−3) 时，除至多 X^{o(1)} 个 p≤X 外，所有原始主系列、五种低层的模三可逆性在密度至少 1−2/(p−1)−O_A(p^{−A}) 的同一素数集上成立。二处分歧的四种低层连 2/(p−1) 也可去掉。允许任意多个分解或惰性三次素数，适用于整性判据及两种跨角配对。大像误差在任意给定可解 Frobenius 条件下仍一致。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-integrality-through-unbounded-ternary-conductors-with-a-polynomial-initial-factor**](results/R2119-integrality-through-unbounded-ternary-conductors-with-a-polynomial-initial-factor.md) 已证明。在三挠分划与大旋转的三种实际匹配下，p+1 的去三部分大于 216 时，去 6p 导子包含任意多个指定类的三次分歧素数，余因子 c₀≤p^{1−ε} 即足以迫使原 j 整，且 h(j)≪p²(log(2c₀)+log log p)。因而任何非整反例去掉所有这类三次素数后，余因子仍 ≥p^{1−o(1)}。可用各素数的剩余 Hecke 可逆性代替指定类。
 
-- [**R2119-one-inertia-class-carries-the-marked-principal-series-through-arbitrary-cubic-conductor-products**](results/R2119-one-inertia-class-carries-the-marked-principal-series-through-arbitrary-cubic-conductor-products.md) 已证明。在 K=Q(√−3) 且 p+1 的去三部分充分大的全部层，取 p 处一个惯性元的共轭类，使全部所需主系列的模三 Hecke 迹为 2 而剩余环类角值非 1。去 6p 的初始导子为多对数时，可加入该类任意多个三次导子素数，仍在同一对主系列与实际角上有 ≫log p/log log p 个非零中心值。适用于三处未歧和两种野分歧二进匹配。
-
 ## 当前缺口和工作文件
 
-密度不能保证实际导子的素因子落入可逆集合。仍须控制实际出现的奇异素数、低剩余次数层及小二幂层。
+任意长的导子乘积可能在不同位置击中不同的剩余系统。须对同一原始点的角和主系列保证联合存活，且不能把素数密度当成实际导子的分布。
 
-利用同一主系列内及不同主系列间的大像独立性，考察能否对任一层同时避开许多奇异条件，并从实际分支得到额外限制。
+在初始配对子式中选择能容许部分奇异系统的整数权，利用独立性同时控制所有候选角块和数目接近 p 的素因子。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地执行环境中断，暂以远程方式逐条提交，恢复后接回部分克隆。
