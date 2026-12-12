@@ -154,3 +154,23 @@ Both area and total mean curvature can be restored **without altering the result
  s=-\frac{a+\int d\,\operatorname{tr}(R_++R_-)}{\int\psi_2 w}\psi_2.
 \]
 There is no mixed determinant term because the two bumps have disjoint closed supports. These coefficients restore the exact two integrals at finite amplitude. Each regular donor retains its material normal and hence its entire signed Gauss measure. All changes lie strictly inside the old hull and may avoid any fixed finite marks away from the chosen arc. No exposed point is removed or added. This releases \(G_+\) as a third independent physical scalar at fixed hull and fixed first two integrals. Extending the adjustment across a whole movie requires uniform patch, tube, and attainable-range estimates on the selected actual world.
+
+### A finite metric error test on any closed curve with a prescribed physical normal
+
+Take a material closed curve in a positive Gauss patch. Assume the outward normal map \(N\) on this patch is prescribed and \(dN\) is nonsingular. In the normal sphere's tangent frame write the target first form as \(B=(dN)^{-T}g(dN)^{-1}\). The derivative of an actual candidate position in these coordinates is \(R'\,dn\), with self-adjoint signed-radius matrix \(R'\). Its first form is \((R')^2\). The sign of the definite \(R'\) is constant on the curve. Therefore positional closure on the curve requires
+\[
+                  \oint |R'|\,dn=0
+\]
+as an ordinary three-dimensional vector. Here the tangent planes of the unit sphere are included in the same ambient space throughout the integral.
+
+Suppose \(\ell B\preceq(R')^2\preceq uB\), where \(0<\ell\le1\le u\). Put \(T=B^{1/2}\), \(\delta=\max(1-\sqrt\ell,\sqrt u-1)\). Operator monotonicity of the positive square root gives \(-\delta T\preceq |R'|-T\preceq\delta T\). For every constant world unit vector \(e\), with tangential projection \(e_T=e-(e\cdot n)n\), the mixed bilinear estimate gives the finite necessary condition
+\[
+ \left|e\cdot\oint T\,dn\right|
+ \le \delta\int
+     \sqrt{(e_T^T T e_T)(\dot n^T T\dot n)}\,ds .
+\]
+The derivative is with respect to any common parameter \(s\). This argument differentiates no metric error. Each measured curve excludes all support changes with the same material normal field whenever it violates this inequality. If the fixed metric is unknown and the given initial surface is retained, take \(g=G_0,\ u=(1+\varepsilon)/(1-\varepsilon),\ell=1/u\). A ratio \(b\) of left side to integral then requires
+\[
+ \varepsilon\ge\frac{(1+b)^2-1}{(1+b)^2+1}.
+\]
+For a specified fixed target one instead takes \(\ell=1-\varepsilon,u=1+\varepsilon\). Sufficiently accurate numerical loop integrals can direct a correction of the actual normal field. An exclusion needs directed enclosures of both integrals and of the curvature sign along the complete curve.
