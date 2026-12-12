@@ -8,7 +8,7 @@
 
 ## 固定曲线的剩余问题
 
-R2465–77 已去条件。须使 $B_2(q)/(q-1)$ 全分母均值超任意对数幂或 R2489 真 $W_{EE}$ 阶有无穷素因子。R2497 须控高阶频率。R2513–46 须种子，R2563 须归一点集无限，R2565 须回二阶，R2529–37 已定号，须证非零。
+R2465–77 已去条件。须使 $B_2(q)/(q-1)$ 全分母均值超任意对数幂或 R2489 真 $W_{EE}$ 阶有无穷素因子。R2497 须控频率。R2513–58 须新种子，R2563 须归一点集无限，R2565 须回二阶，R2569 密度一界须压至二。
 
 R1944、2110、2113 须无穷通过。R2132、2306 须界塔导长，R2318–52 须界一次局部虚单位维数至二。R2273、2301 须真矩非零。R2287–98 须界负号不动群至一。
 
@@ -58,7 +58,7 @@ $$
 
 ## 一条固定有理热核和单侧射线的低阶检验
 
-[单侧原轨的首阶界](notes/2026-12-10-a-large-prime-order-one-sided-orbit-with-simultaneous-central-nonvanishing-and-a-bound-for-its-integral-order.md)在正下对数密度的研究素数给 $s<3(p-1)/8$。[两个幂迹](notes/2026-12-10-the-study-prime-frobenius-and-two-trace-tests-in-the-marked-ray-residue-field.md)检测 $s\le3$，仍欠这一低阶界。[固定有理热核](notes/2026-12-10-one-rational-euler-primitive-on-all-inert-critical-disks-without-a-tame-projector.md)在全部惯性临界盘的统一整化分母给同一原曲线的另一检验。
+[单侧原轨的首阶界](notes/2026-12-10-a-large-prime-order-one-sided-orbit-with-simultaneous-central-nonvanishing-and-a-bound-for-its-integral-order.md)在正下对数密度处已由 R2461 压到四分之一。[两个幂迹](notes/2026-12-10-the-study-prime-frobenius-and-two-trace-tests-in-the-marked-ray-residue-field.md)检测 $s\le3$，仍欠这一低阶界。[固定有理热核](notes/2026-12-10-one-rational-euler-primitive-on-all-inert-critical-disks-without-a-tame-projector.md)在全部惯性临界盘的统一整化分母给同一原曲线的另一检验。
 
 在单侧导子 $q$ 的素数阶射线子域上，保留原两枚 Euler 因子，令 $z$ 为原值向该域的迹。在上述族中可取研究素数上方的满剩余次数位置，令 $\tau$ 为其 Frobenius，在剩余域中取 $\tau a=a+1$。原 $z$ 的共轭剩余秩大于 $5p/8$。待证无穷多个 $p$ 各能使 $\operatorname{Tr}(a^2 z)\ne0$，或在这个迹为零时使 $\operatorname{Tr}(a^3 z)\ne0$。在[许多合导子本原斜率](notes/2026-12-10-primitive-slopes-at-many-one-sided-primes-for-one-study-prime.md)上原值也非零，尚缺低矩。
 
