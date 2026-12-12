@@ -238,13 +238,13 @@ jobs:
           def radial_basis(side,D,m,K):
               u=poly([0,1]);one=poly([1])
               if side==0:
-                  v=2*u/ex(S.X)-1;z=[one,v]
+                  v=u*(2/ex(S.X))-1;z=[one,v]
                   for i in range(2,D+1):z.append(2*v*z[-1]-z[-2])
                   return z
-              y=u/ex(S.geom.R);v=2*y*y-1;z=[one,((m+2)*v-m)/2]
+              y=u*(1/ex(S.geom.R));v=2*y*y-1;z=[one,((m+2)*v-m)*(arb(1)/2)]
               for n in range(2,K):
                   a=2*n+m;d=2*n*(n+m)*(a-2)
-                  z.append(((a-1)*(a*(a-2)*v-m*m)*z[-1]-2*(n-1)*(n+m-1)*a*z[-2])/d)
+                  z.append(((a-1)*(a*(a-2)*v-m*m)*z[-1]-2*(n-1)*(n+m-1)*a*z[-2])*(arb(1)/d))
               return [y**m*s for s in z[:K]]
           def global_correct(side,cfg,words):
               degree=59 if side==0 else max(M+2*(K-1) for D,M,K in cfg)
