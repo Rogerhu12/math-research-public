@@ -43,3 +43,5 @@
 - [R2152](results/R2152-a-signed-radial-darboux-integral-controls-the-physical-polar-metric.md) 固定 R2151 可作高度图的盘，发展后径向度量恒等，其余两项由 Darboux 缺陷的一阶带符号径向积分控制，包含极点。
 
 - [R2357](results/R2357-nonnegative-physical-wave-loads-on-complete-saddle-bands-and-at-convex-projected-ends.md) 纯鞍高度带内两次实位移测试消去非负波锥的全部极应力，无须高度横穿。分离的单图端在凸投影条件下给出全域非负锥一致稠密。
+
+- [R2353](results/R2353-uniform-density-of-physical-variations-and-signed-waves-across-weakly-elliptic-graph-disks.md) 若非负曲率区为分离的弱凸单边界图盘且几乎处处严格凸，物理一阶变化加鞍区有号波张量在全域一致稠密，允许抛物界上的奇异测度。
