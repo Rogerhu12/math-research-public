@@ -153,3 +153,15 @@ An independent reader of the three verifier sources and their pinned input mappi
 Keeping its original registered target fixed, this separate movie changes the physical surface by a normal offset and a positive spatial scale. The exact parameters satisfy the two-sided rolling inequality throughout every interpolated time interval. Among eleven laws, the selected law has nonzero normal displacement at 162 time nodes. Its two terminal rigid-fit witnesses exceed \(0.33862693514D_0\) and \(0.61251514907D_0\). On a separate grid of 1,193 times and 14,152 material points the original peak was 0.54791719922, the scale-only alternative gave 0.55719626809, and the selected combination gave 0.54403612316. The lower and upper sampled eigenvalues of the selected field were 0.45645347 and 1.54403612. The curvature and diameter protection comes from the analytic rolling cone and the unchanged initial world. The metric comparison here uses the indicated sample grid.
 
 The integer control laws, terminal certificates and independent prices are in native artifact 16610402960, SHA-256 `1d75bb92abd2b42ad4f856c5ce1251eb62e1235ace20fd8a15b69c16456e03be`, from calculation 48948688222 and [its physical evaluator](../scripts/r940_move_the_certified_projective_torus_on_its_true_parallel_surfaces_and_preserve_the_rolling_radius_and_both_signed_endpoint_constraints.py).
+
+## Strict decrease of the full fixed-metric supremum after changing the physical movie
+
+Let \(e(X,g_0)=\sup_{t,p,i}|\lambda_i(g_0^{-1}G_t(p))-1|\). The two complete 381-slab movies have exactly the same supported initial surface, diameter bound and reference metric \(g_0\). The earlier movie has a directed terminal Rayleigh quotient at least 1.7662597039937369. For the changed movie every tangent direction, material point and time satisfies
+
+\[
+\frac{15}{64}g_0\preceq G_t\preceq\frac{113}{64}g_0.
+\]
+
+Consequently the changed physical movie has \(e\le49/64=0.765625\), strictly below the earlier movie's \(e\ge0.7662597039937369\). Both are embedded throughout, with reach at least 0.259866897 and initial diameter at most 2.59866897. The changed movie's two signed marked witnesses exceed 0.30029896353 and 0.57025532951 times the initial diameter, and its positive unmarked lower bound exceeds 0.15688785221. This bound compares continuum suprema against one fixed tensor. It leaves a gap to the one-ppm goal.
+
+The first calculation accepted 54,640,659 leaves and identified ten remaining material-time rectangles. Resuming only these exact rectangles gave 38,738 further accepted leaves in 77,466 visits, with no residuals. The two partitions therefore contain 54,679,397 accepted leaves. The earned physical control net is choice 14 of run 48954085959. The last ten addresses and the running counts are in the predecessor artifact 16610345804. [The residual verifier](../scripts/r940_finish_the_ten_remaining_boxes_in_the_true_whole_world_metric_decrease_on_the_harmonic_stress_torus.py) and the accepted counts are bound by run 48958373466, artifact 16610439659, SHA-256 `c2ddbec3c0eb22832ae1db51ac03147ad800186c03092ac28d9c100149063ff0`.
