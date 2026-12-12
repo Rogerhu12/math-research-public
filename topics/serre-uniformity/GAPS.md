@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-the-full-interior-rectangle-of-tate-dual-local-coordinate-ratios**](results/R2119-the-full-interior-rectangle-of-tate-dual-local-coordinate-ratios.md) 已证明。在好约化及二次扭好约化的每个超奇异提升，两个 p 进数字都在 2 到 p−2 的偶权上，坐标差比局部非零与 Tate 对偶权非零等价。给出完整读数和全局饱和推论，全部这些互补 Hilbert 符号自动平凡，含末行。
+
+内区互反检验自动消去，不能由它限制实际提升。尚需处理数字 0、1、p−1 及其它约化情形，并用真实类群的额外限制。
+
 [**R2119-the-dyadic-saving-in-the-joint-angular-defect**](results/R2119-the-dyadic-saving-in-the-joint-angular-defect.md) 已证明。在前一联合计数中剥离两个伯努利族强制的 2 幂，局部及全局饱和奇角的统一下界提高为 1.49p/log p。
 
 这给出非零角的下界，仍需检查它们对偶权上的同时相容条件。
