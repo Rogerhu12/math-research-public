@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：eab5e1ac74fbc4cab78a9ea9f931a9ce084cd413。
+最近读过 README 的提交：361b4afdf9651adb243fca6b0784e544279844ac。
 
 ## 近期已证明
+
+- [**R2119-exact-pure-power-hecke-modules-on-all-supersingular-lifts**](results/R2119-exact-pure-power-hecke-modules-on-all-supersingular-lifts.md) 已证明。模 p² 提升的纯单坐标次数 ≤d 函数恰为特殊纤维函数直和权 d(p−1) 的尖点空间，1≤d<p，作用为 lT_l。用扩充 Serre 导子的 d 阶算子实现，两个部分同谱不交，每个新系统在纯方向只出现在唯一的本征线上。
 
 - [**R2119-regular-angular-tests-and-the-derivative-cost-of-two-centre-height-collisions**](results/R2119-regular-angular-tests-and-the-derivative-cost-of-two-centre-height-collisions.md) 已证明。p≡1 mod4 时全部有理超奇异点的实际坏靶仿射秩缺 k，迫使每个本原惯性标号至少 k/2 个导数消失，所有正规奇标号合计至少 (p−1)k/8 个。全谱仅本原标号加主系补迹即仿射独立。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-all-rational-supersingular-differences-in-the-simple-zero-toric-lattice**](results/R2119-all-rational-supersingular-differences-in-the-simple-zero-toric-lattice.md) 已证明。p≡1 mod4 时 Heegner 商的 Frobenius 固定环路整格模二满射到全部有理超奇异点的增广核。删任一有理坐标后其余坐标在 Z₂ 上任意指定，故该符号的环面单零系统至少 h(−4p)/2−1 个。
 
-- [**R2119-the-integral-hecke-action-on-the-two-centre-graph-by-moving-target-divisors**](results/R2119-the-integral-hecke-action-on-the-two-centre-graph-by-moving-target-divisors.md) 已证明。对所有 p≡1 mod4，在两中心半稳定图上用 Weil 配对和普通 étale 商定向，沿超奇异路径移动整条 Hecke 除子，得到图循环格上的整数等式 T_l=(l/p)B_l，确定全部符号和单条路径坐标。
-
 ## 当前缺口和工作文件
 
-两种半稳定图都已把高度秩缺转为逐惯性标号上的高阶零点下界；未证明这些缺失量足够小。两中心情形另有独立二面体环面限制。
+已将全部纯方向化为一级模形式；还需消去混合本征方向并分析实际 CM 迹的非消失。
 
-检验角标号的等式能否借其他合同素数转移到任一给定的单零系统。
+将 Hu–Wang 的混合首项消去与纯幂本征线唯一性结合，确定更高角向权的实际次数。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。各素数塔在阿贝尔闭包上已完全分离，指数已归为实际非裂深度乘积的欧拉函数公式。须排除该乘积无界，尤其是单个大素数的情形。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。最近一次断线时仿射提升分裂与迹秩定理已远程快进提交，部分克隆恢复后已同步。

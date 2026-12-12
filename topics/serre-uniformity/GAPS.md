@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-exact-pure-power-hecke-modules-on-all-supersingular-lifts**](results/R2119-exact-pure-power-hecke-modules-on-all-supersingular-lifts.md) 已证明。模 p² 提升的纯单坐标次数 ≤d 函数恰为特殊纤维函数直和权 d(p−1) 的尖点空间，1≤d<p，作用为 lT_l。用扩充 Serre 导子的 d 阶算子实现，两个部分同谱不交，每个新系统在纯方向只出现在唯一的本征线上。
+
+已将全部纯方向化为一级模形式；还需消去混合本征方向并分析实际 CM 迹的非消失。
+
 [**R2119-regular-angular-tests-and-the-derivative-cost-of-two-centre-height-collisions**](results/R2119-regular-angular-tests-and-the-derivative-cost-of-two-centre-height-collisions.md) 已证明。p≡1 mod4 时全部有理超奇异点的实际坏靶仿射秩缺 k，迫使每个本原惯性标号至少 k/2 个导数消失，所有正规奇标号合计至少 (p−1)k/8 个。全谱仅本原标号加主系补迹即仿射独立。
 
 两种半稳定图都已把高度秩缺转为逐惯性标号上的高阶零点下界；未证明这些缺失量足够小。两中心情形另有独立二面体环面限制。
