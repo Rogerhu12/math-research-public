@@ -7,13 +7,18 @@
     "id": 16610932007,
     "zip": "71094b26325a609919714232f1d32dcf5f6258e6e84222b7c1aef5b44143c41b"
   },
+  "priced_constrained_archive": {
+    "id": 16617426580,
+    "zip": "d5a6167a7b19bc701ffdcda4111b9c51328c95c34fc1be891235970885ea405f"
+  },
+  "priced_world_radius": 0.298721,
   "expanded_initial": {
     "width": [
-      "0",
-      ".0002",
-      ".0002"
+      ".000011",
+      ".000011",
+      ".000025"
     ],
-    "diameter": "2.987205",
+    "diameter": "2.987",
     "radial_depth": 11,
     "angular_depth": 8,
     "strict": true
