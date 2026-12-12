@@ -5,7 +5,7 @@
   "start_K": -0.25,
   "pole_curvature": 1.4904758947841807,
   "length": 2.285732426255858,
-  "R": 0.298648,
+  "R": 0.29885,
   "knots": [
     0,
     0.008,
@@ -13,34 +13,22 @@
     0.041,
     0.04951,
     0.054727,
-    0.0623,
     0.0687,
-    0.0718,
     0.078,
     0.08663,
     0.093781,
     0.1024,
-    0.1058,
     0.113,
     0.121,
-    0.1319,
     0.1378,
-    0.1505,
-    0.1624,
     0.175,
-    0.1861,
     0.21004,
-    0.2276,
     0.242,
     0.254166,
-    0.2665,
-    0.2903,
     0.319,
     0.331482,
-    0.3493,
     0.35913,
     0.398,
-    0.4441,
     0.479,
     0.565,
     0.652,
@@ -69,7 +57,7 @@
     0.958,
     1
   ],
-  "continuation": "Keep all actual seventeen maps, the whole common metric, all odd corrections and all waist coordinates at the original times. Restart from each saved spatial cubic. Increase trust on real curvature increments near the pole and sample times approaching both ends.",
+  "continuation": "Take the same exact nineteen-control movie, central metric and end mark, resetting only its failed nested update. Increase increment regularization by three orders and enforce a simultaneous feasible upper envelope of focal factor, cylinder, height, radius and spectral peak inside every accepted step. Use 19, 37 and 73 control times and independent split grids throughout.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -83,8 +71,8 @@
   ],
   "first_motion": 0,
   "start_eta": 0,
-  "modes": 27,
-  "outer": 1.493039,
+  "modes": 20,
+  "outer": 1.49373,
   "speed_knots": [
     0,
     0.032,
@@ -105,55 +93,13 @@
   ],
   "sources": [
     {
-      "input": "annulus/arc-0.npz",
-      "id": 16604078864,
-      "zip": "f6ef4c01fa8e33eab497ceaf4c1d401ce813fbee802af3d4b40bae32a527df0e",
-      "sha": "1511ee30f8b35071e5e39b618884cdd0b5384497e88392615430b99ca4c420e0"
-    },
-    {
-      "input": "annulus/arc-1.npz",
-      "id": 16604078864,
-      "zip": "f6ef4c01fa8e33eab497ceaf4c1d401ce813fbee802af3d4b40bae32a527df0e",
-      "sha": "d957a56eeef85b7448af23e148e0e2e97c91acd9609de9ad94cd7a590bac72c8"
-    },
-    {
-      "input": "annulus/arc-2.npz",
-      "id": 16604078864,
-      "zip": "f6ef4c01fa8e33eab497ceaf4c1d401ce813fbee802af3d4b40bae32a527df0e",
-      "sha": "9b5f5e3aa196dfb4e08c5c51bcd4723fe7615aa9146778789fe9901f79384388"
-    },
-    {
-      "input": "annulus/arc-3.npz",
-      "id": 16604078864,
-      "zip": "f6ef4c01fa8e33eab497ceaf4c1d401ce813fbee802af3d4b40bae32a527df0e",
-      "sha": "cfe22652938ff2421d3cb4cd510dcae975f1295e29a7194ad8c787e4eac0021a"
-    },
-    {
-      "input": "annulus/arc-4.npz",
-      "id": 16604078864,
-      "zip": "f6ef4c01fa8e33eab497ceaf4c1d401ce813fbee802af3d4b40bae32a527df0e",
-      "sha": "bdf90512e726b2bb8aac8c52ca4a106ffcc62157323ef80a0e1e0221fcd66dde"
-    },
-    {
-      "input": "annulus/arc-5.npz",
-      "id": 16604078864,
-      "zip": "f6ef4c01fa8e33eab497ceaf4c1d401ce813fbee802af3d4b40bae32a527df0e",
-      "sha": "7c1a9f9d1e2d5e56c9d5862f52b063ecc35787a7c26ee8ba7e188b33d5864a8a"
-    },
-    {
-      "input": "annulus/arc-6.npz",
-      "id": 16604078864,
-      "zip": "f6ef4c01fa8e33eab497ceaf4c1d401ce813fbee802af3d4b40bae32a527df0e",
-      "sha": "ead50753a257aff1f093144fa8fc67aad8f442bed2dabc81c2ec668e1871c05f"
-    },
-    {
-      "input": "annulus/arc-7.npz",
-      "id": 16604078864,
-      "zip": "f6ef4c01fa8e33eab497ceaf4c1d401ce813fbee802af3d4b40bae32a527df0e",
-      "sha": "c45ceb3118bd41e0a113c2c5490bf8b634f6a0ff20c83fa10ba5f6122d4a5c0d"
+      "id": 16597358741,
+      "input": "annulus/arrow-1.npz",
+      "sha": "4fd589b749721cd9946b02ea73830fa95011a58011364a0a6be2f33c584fe8f4",
+      "zip": "4e03847040e1dafb10e12476b5b2f5bf006406f782acb86ef4031ab3cee4fb50"
     }
   ],
-  "gap": 0.896837,
+  "gap": 0.89815,
   "tensor_terms": 4,
   "tensor_knots": [
     0,
@@ -182,204 +128,168 @@
   ],
   "radial_bound": 1.49112,
   "check": {
-    "az": 203,
-    "shift": 0.711,
-    "off": [
-      0,
-      0.0001,
-      0.02642857142857143,
-      0.09785714285714286,
-      0.1692857142857143,
-      0.24071428571428571,
-      0.31214285714285717,
-      0.38357142857142856,
-      0.455,
-      0.5264285714285715,
-      0.5978571428571428,
-      0.6692857142857143,
-      0.7407142857142857,
-      0.812142857142857,
-      0.8835714285714286,
-      0.955
-    ]
+    "az": 197,
+    "gauss": 13,
+    "shift": 0.5
   },
-  "seam_order": 7,
+  "seam_order": 6,
   "ids": [
     18,
     0,
-    9,
-    14,
-    4,
+    1,
     2,
+    3,
+    4,
+    5,
     6,
-    11,
-    16
+    7,
+    8
   ],
   "fit": [
     {
-      "az": 103,
-      "shift": 0.534,
+      "add": [],
+      "ticks": 9,
+      "waves": 14,
+      "az": 120,
       "off": [
         0,
-        0.003,
-        0.034,
-        0.108,
-        0.195,
-        0.316,
-        0.427,
-        0.541,
-        0.67,
-        0.76,
-        0.862,
-        0.954,
-        0.992
+        0.008,
+        0.052,
+        0.156,
+        0.32,
+        0.48,
+        0.617,
+        0.772,
+        0.902,
+        0.977,
+        0.999
       ],
-      "schedule": [
-        {
-          "times": [
+      "guard": 0.979,
+      "weight": 0.07,
+      "prices": [
+        [
+          2,
+          4,
+          0.045,
+          0.00113,
+          4.5,
+          [
             [
-              -0.88,
-              1
-            ],
-            [
-              -0.683,
-              1
-            ],
-            [
-              -0.486,
-              1
-            ],
-            [
-              -0.238,
-              1
-            ],
-            [
-              0,
-              1
-            ],
-            [
-              0.238,
-              1
-            ],
-            [
-              0.486,
-              1
-            ],
-            [
-              0.683,
-              1
-            ],
-            [
-              0.88,
-              1
+              0.5,
+              1.2
             ]
-          ],
-          "steps": 17,
-          "limit": 0.00081,
-          "spec": 2.25,
-          "guard": 0.967,
-          "focus": 0.073,
-          "mu": 0.16
-        },
-        {
-          "times": [
+          ]
+        ]
+      ]
+    },
+    {
+      "add": [
+        0.012,
+        0.028,
+        0.063,
+        0.095,
+        0.194,
+        0.43
+      ],
+      "ticks": 18,
+      "waves": 18,
+      "az": 128,
+      "off": [
+        0,
+        0.008,
+        0.052,
+        0.156,
+        0.32,
+        0.48,
+        0.617,
+        0.772,
+        0.902,
+        0.977,
+        0.999
+      ],
+      "guard": 0.98,
+      "weight": 0.086,
+      "prices": [
+        [
+          1,
+          5,
+          0.024,
+          0.000985,
+          6,
+          [
             [
-              -0.928,
-              1
-            ],
-            [
-              -0.756,
-              1
-            ],
-            [
-              -0.594,
-              1
-            ],
-            [
-              -0.392,
-              1
-            ],
-            [
-              -0.2,
-              1
-            ],
-            [
-              0,
-              1
-            ],
-            [
-              0.2,
-              1
-            ],
-            [
-              0.392,
-              1
-            ],
-            [
-              0.594,
-              1
-            ],
-            [
-              0.756,
-              1
-            ],
-            [
-              0.928,
-              1
+              0.5,
+              0.9
             ]
-          ],
-          "steps": 9,
-          "limit": 0.000735,
-          "spec": 3.25,
-          "guard": 0.975,
-          "focus": 0.13,
-          "mu": 0.043
-        }
+          ]
+        ],
+        [
+          1,
+          3,
+          0.018,
+          0.000962,
+          7,
+          [
+            [
+              0.285,
+              0.61
+            ],
+            [
+              0.66,
+              0.61
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "add": [
+        0.126,
+        0.16,
+        0.283,
+        0.62,
+        0.89
+      ],
+      "ticks": 36,
+      "waves": 21,
+      "az": 142,
+      "off": [
+        0,
+        0.004,
+        0.048,
+        0.155,
+        0.277,
+        0.416,
+        0.565,
+        0.68,
+        0.761,
+        0.86,
+        0.957,
+        0.987,
+        0.999
+      ],
+      "guard": 0.981,
+      "weight": 0.113,
+      "prices": [
+        [
+          1,
+          6,
+          0.016,
+          0.000878,
+          8.4,
+          [
+            [
+              0.5,
+              0.86
+            ]
+          ]
+        ]
       ]
     }
   ],
-  "waist": 12,
-  "point_pressure": 112,
+  "waist": 8,
+  "point_pressure": 32,
   "introduce": false,
-  "split": true,
-  "insert": [],
-  "old": [
-    18,
-    0,
-    9,
-    14,
-    4,
-    2,
-    6,
-    11,
-    16
-  ],
-  "repair": false,
-  "probe": {
-    "az": 112,
-    "shift": 0.5,
-    "off": [
-      0,
-      0.012,
-      0.095,
-      0.265,
-      0.434,
-      0.568,
-      0.741,
-      0.872,
-      0.986
-    ]
-  },
-  "order": [
-    4,
-    2,
-    7,
-    5,
-    6,
-    0,
-    1,
-    3
-  ],
-  "samples": 44,
-  "physical_units": "Arc.field and Image.jac must agree exactly in physical units for all nonheader entries. The unused damping method keeps its original scale."
+  "count": 180,
+  "checks": 144
 }
