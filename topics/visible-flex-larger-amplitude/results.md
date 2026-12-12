@@ -45,3 +45,5 @@
 - [R2264](results/R2264-two-positive-physical-times-force-a-metric-correction-even-with-a-freely-chosen-initial-surface.md) 固定 R2200 两个正时刻，任意共同初度量的谱差都严格超过 .8222747515 ppb，须同时移动正时刻。
 
 - [R2590](results/R2590-exact-tangency-and-finite-enrichment-for-one-common-initial-metric.md) 共同初面线性化的投影下界在原点一阶准确，增加实际候选的一列即可沿整条直线准确。
+
+- [R2579](results/R2579-possible-shared-null-vectors-in-170-original-material-and-time-cells.md) 原 82,944 个材料及时段原胞中只余 170 个可能有共同零向量，其中有 784 个子盒待核。
