@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5787583176ede663d8980dd9494302409e2ebe4e
+最近读过的提交：bc91c647d90a1620a23a022642757c97fa9d77eb
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,6 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2490：Prescribing the Hilbert traces on complete ramified ideal subgroups and boxes of split ideal translates
-
-在同一极大 CM 域指定劈裂理想幂盒和全分歧理想子群的真一阶导数相位，完整 $AD$ 迹非零。可令 $[\mathrm{Cl}_F[2]:A]$ 一致有界，但剩余商仍至少 $|\mathrm{disc}F|^{1/2-o(1)}$。[完整证明](results/R2490-prescribing-the-hilbert-traces-on-complete-ramified-ideal-subgroups-and-boxes-of-split-ideal-translates.md)。
-
 ### R2491：Weak ramification at the original ordinary place in one cyclic character field and the strict ray class quotient
 
 单字符域第 $j$ 层相对次数 $(r-1)r^{j-1}$，给完整惯性阶和严格理想类群商。未除二级类在原处 $\lambda_r=2$ 恰为弱分歧且导子平方，失败时全裂。唯一可能图关系仅来自原有理严格类。[完整证明](results/R2491-weak-ramification-at-the-original-ordinary-place-in-one-cyclic-character-field-and-the-strict-ray-class-quotient.md)。
@@ -42,3 +38,7 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 ### R2492：A deterministic height cutoff for all original finite Selmer depths from one Gaussian ray character
 
 两高斯曲线共同的有限辅助集合，$d=p-1$（普通）或 $p^2-1$（惰性），至多 $Cd$ 个分裂素数 $\ell\le\exp(Cd\log p)$ 使全 $\mathrm{Sel}_p$ 同时单射，确定性检验全部真实下降层。假设 ERH 高度界可降至 $Cd^2\log^2p$。[完整证明](results/R2492-a-deterministic-height-cutoff-for-all-original-finite-selmer-depths-from-one-gaussian-ray-character.md)。
+
+### R2493：The joint distribution on every inert Brandt subproduct with independent borders at both types
+
+两型及任意有限研究窗，同批惰性辅助的所有偶子积真整数矩理想按逐次密度服从同一随机交替矩阵的主子式分布。固定旧块 Smith 长度为原群，新增右上块和右下交替块独立均匀。给任意偶阶整矩为单位的精确概率。[完整证明](results/R2493-the-joint-distribution-on-every-inert-brandt-subproduct-with-independent-borders-at-both-types.md)。
