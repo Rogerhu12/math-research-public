@@ -1,0 +1,21 @@
+{
+  "order": 64,
+  "normalization_order": 59,
+  "landmarks": 9,
+  "angular_reference": 0.18,
+  "field_level": 3,
+  "field_rate": 31,
+  "control_level": 2,
+  "fields": 24,
+  "rate": 9,
+  "work_level": 3,
+  "audit_level": 4,
+  "audit_times": 17,
+  "delta": 0.00004,
+  "jet_delta": 0.00024,
+  "metric_contacts": 140,
+  "signature_contacts": 100,
+  "budget": 0.48,
+  "single": 0.065,
+  "steps": 9
+}
