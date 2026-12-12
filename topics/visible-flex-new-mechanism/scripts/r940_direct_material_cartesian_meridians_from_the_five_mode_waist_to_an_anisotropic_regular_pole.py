@@ -526,7 +526,9 @@ class Dual:
             for P in maps[j]:R=R+w*(P.T@P)
         self.reg=R
         mark=maps[0][0][0]-maps[0][1][len(N.phi)-1]
-        self.Hmark=100*(mark.T@mark)
+        self.Hmark=1.e5*(mark.T@mark)
+        self.zero=old.at(0.)[0]
+        self.edge=np.sqrt(dot(self.zero,self.zero))>1.4922
     def apply(self,x):return one_apply(self.maps,x,self.shape)
     def price(self,i,F):
         d=self.N.residual(self.X,F,i==0,False,True)
@@ -544,12 +546,7 @@ class Dual:
         O=np.zeros_like(U)
         v=[row(2*U,O),row(np.sqrt(2.)*V,np.sqrt(2.)*U),row(O,2*V)]
         H=sum(B.T@B for B in v)
-        if i==0:
-            H+=self.Hmark
-            hit=dot(Y[0],Y[0])>1.4926**2
-            if hit.any():
-                D=sum(P[hit.ravel()].multiply(u[hit,None]) for P,u in zip(maps[0],Y[0]))
-                H+=.002*(D.T@D)
+        H+=self.Hmark
         F,A,B,C,D,E=Y
         a,b,c=dot(A,A),dot(A,B),dot(B,B)
         det=a*c-b*b;R=self.N.cfg["R"]
@@ -558,7 +555,7 @@ class Dual:
         foci=[];grad=[]
         w=.0104
         for sign,J in [(1.,kh),(-1.,kl)]:
-            hit=sign*J>.973
+            hit=sign*J>.949
             if not hit.any():continue
             hh=hit.ravel()
             theta=.5*np.arctan2(np.sqrt(2.)*m[hit],(l-n)[hit])
@@ -577,95 +574,45 @@ class Dual:
             rows=[V1,V2,-(R*x*x)*normal,-(2*R*x*y)*normal,-(R*y*y)*normal]
             mat=sum(P[hh].multiply((w*sign*t)[:,None]) for arr,row in zip(maps[1:],rows) for P,t in zip(arr,row)).tocsr()
             mat.eliminate_zeros()
-            foci.append(w*sign*J[hit])
+            ramp=np.clip((sign*J[hit]-.949)/.023,0.,1.)
+            ramp=ramp**2*(3.-2.*ramp)
+            mat=mat.multiply(ramp[:,None]).tocsr()
+            foci.append(w*(self.guard+ramp*(sign*J[hit]-self.guard)))
             grad.append(mat)
-        if i==0:
-            radius=np.sqrt(dot(F,F))
-            hit=radius>1.49294
-            if hit.any():
-                grad.append(sum(P[hit.ravel()].multiply((.24*t[hit]/radius[hit])[:,None]) for P,t in zip(maps[0],F)).tocsr())
-                foci.append(.24*(radius[hit]-1.493346)+w*.993)
+        if self.edge.any():
+            hit=self.edge
+            # Same fixed cone on the component of any instantaneous
+            # correction along a near-support ray of the initial pose.
+            scale=.6
+            a=self.zero[:,hit]
+            b=np.sqrt(dot(a,a))
+            u=scale*a/b
+            W0=sum(P[hit.ravel()].multiply(t[:,None]) for P,t in zip(maps[0],u)).tocsr()
+            grad.append(W0)
+            foci.append(scale*(b-1.493359)+W0@self.current+w*self.guard)
         if grad:
             W=sp.vstack(grad,format='csr')
             k0=np.concatenate(foci)
             H+=W.T@W
         else:W=sp.csr_matrix((0,self.n));k0=np.zeros(0)
         return H,v,err(U,V),W,k0,w
-    def bound(self,i,q):
-        return (q['focus'][0]<self.tube and q['height'][0]<-.004 and q['cylinder'][0]<-.006
-            and (i or (q["radius"][0]<1.49348 and q["gap"]>.89670)))
-    def run(self,i,st,test):
-        x=np.zeros(self.n)
-        norm=lambda p:max(p['peak'][0],.027*max(0.,p['focus'][0]-.986))
-        Y=self.initial[i].copy();T=test.initial[i].copy()
-        old=self.price(i,Y);orig=test.price(i,T)
-        self.tube=test.tube=max(.9994,old["focus"][0]+1.e-7,orig["focus"][0]+1.e-7)
-        assert self.bound(i,old) and self.bound(i,orig)
-        mu=st["mu"]
-        def loss(p,q):return max(norm(p),norm(q))+.13*(norm(p)+norm(q))+.02*(p["rms"]+q["rms"])
-        for step in range(st["steps"]):
-            hi=max(norm(old),norm(orig));goal=min(.00031,st["ratio"]*hi)
-            H,B,e,W,k0,w=self.normal(i,Y)
-            def apply(z):return np.stack([(P@z).reshape(self.shape) for P in B])
-            def adj(r):return sum(P.T@u.ravel() for P,u in zip(B,r))
-            if step==0:
-                rng=np.random.default_rng(45923)
-                u=rng.normal(size=self.n)*1.e-7
-                V=self.apply(u)
-                a,b=whiten(Y+V,self.mult)
-                dif=float(np.max(abs(err(a,b)-e-apply(u)-quad(*whiten(V,self.mult)))))
-                assert dif<1.e-12
-                log("ADJOINT",id=i,n=self.n,gram=dif,nnz=int(H.nnz),memory=memory())
-            L=factor(H+mu*self.reg+sp.eye(self.n,format="csr")*1.e-16)
-            z=e.copy()
-            h=k0.copy()
-            guard=w*st["guard"]
-            log("FOCAL_ROWS",id=i,step=step,rows=len(h),peak=np.max(h,initial=0.)/w)
-            cand=[]
-            for j in range(st["dual"]):
-                r=project(z,goal)
-                p=np.minimum(h,guard)
-                d=L(adj(2*r-z-e)+W.T@(2*p-h-k0))
-                h+=1.75*(k0+W@d-p)
-                v=e+apply(d)
-                z+=1.75*(v-r)
-                if j+1 in (11,33,st["dual"]//2,st["dual"]):
-                    cand.append((j+1,d))
-            best=loss(old,orig);pick=None
-            for idx,d in cand:
-                D=self.apply(d)
-                a,b=whiten(D,self.mult)
-                d2=L(-adj(quad(a,b)))
-                M=self.apply(d2)
-                fine=None
-                for t in [1.,.72,.45,.27,.14,.071,.033,.015,.006]:
-                    for lift in (1.,0.):
-                        f=t*t*lift
-                        p=self.price(i,Y+t*D+f*M)
-                        if not self.bound(i,p) or norm(p)*1.13>=best:continue
-                        if fine is None:fine=(test.apply(d),test.apply(d2))
-                        q=test.price(i,T+t*fine[0]+f*fine[1])
-                        cost=loss(p,q)
-                        if cost<best and max(norm(p),norm(q))<hi and test.bound(i,q):
-                            best=cost;pick=(idx,t,lift,t*d+f*d2)
-            del H,B,L,W
-            if pick is None:
-                mu*=2.1
-                st={**st,"ratio":min(.967,.5*(1.+st["ratio"]))}
-                log("DUAL_LIMIT",id=i,step=step,mu=mu,peak=hi)
-                if mu>5.:break
-                continue
-            idx,t,lift,update=pick
-            x+=update
-            Y=self.initial[i]+self.apply(x)
-            T=test.initial[i]+test.apply(x)
-            old=self.price(i,Y);orig=test.price(i,T)
-            self.tube=test.tube=max(.9994,old["focus"][0]+1.e-7,orig["focus"][0]+1.e-7)
-            log("DUAL_STEP",id=i,step=step,mu=mu,iter=idx,alpha=t,lift=lift,train=old,check=orig,
-                memory=memory(),seconds=time.monotonic()-started)
-            if t<.14:mu*=1.55
-            elif t>.7:mu*=.6
-        return x
+    def propose(self,pose,base,current,mu,goal,cycles):
+        self.current=current
+        Y=base+self.apply(current)
+        H,B,e,W,k0,w=self.normal(pose,Y)
+        def apply(z):return np.stack([(P@z).reshape(self.shape) for P in B])
+        def adj(r):return sum(P.T@u.ravel() for P,u in zip(B,r))
+        L=factor(H+mu*self.reg+sp.eye(self.n,format="csr")*1.e-16)
+        z=e.copy();h=k0.copy()
+        for j in range(cycles):
+            r=project(z,goal)
+            p=np.minimum(h,w*self.guard)
+            d=L(adj(2*r-z-e)+W.T@(2*p-h-k0))
+            h+=1.65*(k0+W@d-p)
+            z+=1.65*(e+apply(d)-r)
+        A,C=whiten(self.apply(d),self.mult)
+        y=L(-adj(quad(A,C)))
+        return d,y
 
 def main():
     global started
@@ -682,47 +629,56 @@ def main():
     n=cfg['nt']
     times=(1.-np.cos(np.pi*np.arange(n+1)/(2*n)))/2
     times[-1]=.5
-    src=cfg["sources"][1]
-    assert hashlib.sha256(Path(src['input']).read_bytes()).hexdigest()==src["sha"]
-    input0=np.load(src["input"],allow_pickle=False)
-    # Lift the symmetric center to the ordinary basis without any resampling.
-    def lift(x):
-        U,V=[sp.vstack(operators(sites,grid['angular'],c),format="csr") for c in [False,True]]
-        D=V@x
-        out=(U.T@D)/np.asarray(U.multiply(U).sum(axis=0)).ravel()
-        assert np.max(abs(U@out-D))<1.e-14
-        return out
-    coeff=[input0["k"+str(i)] for i in range(n+1)]
-    coeff[-1]=lift(coeff[-1])
-    fit.select(grid,False);test.select(grid,False)
     train=Dual(fit,grid,True);check=Dual(test,grid,False)
-    best={}
-    def save(tag,j,s,d,local):
-        for key in ["focus","peak","height","cylinder"]:
-            k=tag+"_"+key
-            for obj in (best,local):
-                if k not in obj or obj[k][0]<d[key][0]:obj[k]=[d[key][0],j,s,*d[key][1:]]
-    log("NATIVE_CUT",n=train.n,sites=int(np.prod(test.geometry)),memory=memory())
-    curves={}
-    for i in cfg["visit"]:
-        t0,t1=times[i:i+2]
-        A,B=coeff[i:i+2]
-        M=.5*(A+B)
-        t=.5*(t0+t1)
-        train.initial={i+1:fit.at(t)+train.apply(M)}
-        check.initial={i+1:test.at(t)+check.apply(M)}
-        initial=check.price(i+1,check.initial[i+1])
-        log("MIDINPUT",id=i,time=t,before=initial)
-        x=train.run(i+1,st,check)
-        curves["l"+str(i)]=x
-        PA,PB,U=check.apply(A),check.apply(B),check.apply(x)
-        local={}
-        for s in np.linspace(0.,1.,cfg["probe"]+1):
-            F=test.at(t0+s*(t1-t0))+(1.-s)*PA+s*PB
-            save("prior",i,s,check.price(1,F),local)
-            save("lift",i,s,check.price(1,F+4*s*(1-s)*U),local)
-        log("MIDCHECK",id=i,after=check.price(1,check.initial[i+1]+U),local=local,totals=best,memory=memory(),seconds=time.monotonic()-started)
-        dst=out/"centers-0.npz"
-        np.savez_compressed(dst,**curves)
-    log("MIDFILE",count=len(curves),totals=best,sha=hashlib.sha256(dst.read_bytes()).hexdigest(),memory=memory(),seconds=time.monotonic()-started)
+    train.guard=st['guard']
+    knots=np.zeros((n+1,train.n))
+    def test_family(coeff,samples,cutoff=np.inf):
+        from scipy.interpolate import CubicSpline
+        spline=CubicSpline(times,coeff)
+        worst={};val=0.;good=True
+        schedule=[(i,0.) for i in range(n+1)]+[(i,j/samples) for j in range(1,samples) for i in range(n)]
+        if samples>1:schedule[n+1:]=sorted(schedule[n+1:],key=lambda w:abs(w[1]-.5))
+        for i,r in schedule:
+            t=times[i] if not r else times[i]+r*(times[i+1]-times[i])
+            t0=test.at(t)+check.apply(coeff[i] if not r else spline(t))
+            d=check.price(i,t0)
+            for key in ['focus','height','peak','cylinder']:
+                w=d[key]
+                if key not in worst or worst[key][0]<w[0]:worst[key]=[w[0],t,i,r,*w[1:]]
+            if not i and not r:
+                worst['gap']=d["gap"];worst['radius']=d["radius"]
+                good=d['gap']>.89667 and d['radius'][0]<1.49372
+            good=good and d['focus'][0]<.9989 and d['height'][0]<-.006 and d['cylinder'][0]<-.022
+            val=max(val,d['peak'][0])
+            if not good or val>cutoff:return np.inf,worst
+        return val,worst
+    best,worst=test_family(knots,cfg["probe"])
+    assert np.isfinite(best)
+    log('TEMP_INPUT',n=train.n,sites=int(np.prod(test.geometry)),peak=best,report=worst)
+    for j,(mu,ratio,cycles) in enumerate(cfg['simultaneous']):
+        D=np.zeros_like(knots);Q=D.copy()
+        for i,t in enumerate(times[:-1]):
+            d,q=train.propose(i,fit.at(t),knots[i],mu,ratio*best,cycles)
+            u=min(1.,(.5-t)/.042);r=u*u*(3.-2.*u)
+            D[i]=r*d;Q[i]=r*r*q
+            if i%16==0:log("TIME_ROW",step=j,i=i,memory=memory(),seconds=time.monotonic()-started)
+        candidate=None;value=best
+        for scale in [1.,.72,.46,.28,.153,.083,.038,.016,.006]:
+            change=knots+scale*D+scale**2*Q
+            new,report=test_family(change,cfg["probe"],value)
+            log("TIME_LINE",step=j,scale=scale,report=report,seconds=time.monotonic()-started)
+            if new<value:
+                candidate=(change,report,scale)
+                value=new
+                if scale>.9 or new<best*.92:break
+            elif candidate is not None:break
+        if candidate is None:
+            log("REJECTED",step=j,peak=best)
+            continue
+        knots,worst,scale=candidate;best=value
+        log("TIME_GO",step=j,scale=scale,peak=best,report=worst,seconds=time.monotonic()-started)
+        dst=out/"tangent-0.npz";np.savez_compressed(dst,coeff=knots,times=times)
+    dst=out/"tangent-0.npz";np.savez_compressed(dst,coeff=knots,times=times)
+    price,final=test_family(knots,cfg['probe']*3)
+    log('TEMP_MOVIE',n=n,peak=price,report=final,sha=hashlib.sha256(dst.read_bytes()).hexdigest(),memory=memory(),seconds=time.monotonic()-started)
 if __name__=="__main__":main()
