@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2330（An integral conductor bound for ray capitulation in high-order marked fields and descent to the pure root field）**。阶 $p^m$ 标记首权射线主化核前 $h$ 个 Smith 指数和至多 $\sum_k\min(h,b_{m,k})$。$h$ 条自由原类至少留 $\sum_k(h-b_{m,k})_+$ 射线长度。除末端有界层外亏格整格已固定，主化等价于纯度标记域的一次根在指定野标量扩张射线主化。[完整证明](results/R2330-an-integral-conductor-bound-for-ray-capitulation-in-high-order-marked-fields-and-descent-to-the-pure-root-field.md)。
+
 - **R2329（Minimum-degree hyperelliptic splitting of a usual class with prescribed fiber and visibility in the Jacobian）**。阶 $n=p^e$ 的通常类可在次数恰 $n$ 的几何连通超椭圆盖 $C\to E$ 消去，属至多 $2n-2$。可指定任一非分支二次纤维有原剩余域的提升，或指定原点上有两个有理点。特征方程由扭秩 $n$ 丛的秩二极部给出。$E[p]$ 不可约时 $E$ 真嵌入 $J_C$，原类在该 Jacobian 中可见。[完整证明](results/R2329-minimum-degree-hyperelliptic-splitting-of-a-usual-class-with-prescribed-fiber-and-visibility-in-the-jacobian.md)。
 
 - **R2328（Abelian and nonlinear covers of the four boundary curves and an exact two-prime detection of every residue）**。四边界在开集上 étale 的几何阿贝尔覆盖中，一边惯性含 $n$ 即 $n^3$ 整除次数，四边同时取等且消整类。非阿贝尔有 $1296n$ 次例，次数 $n$ 不可能。每个原类可用仅在两个移动素数分歧的扭使单变量分量的 Brauer 剩余具 $\pm1/n$ 两个不变量。[完整证明](results/R2328-abelian-and-nonlinear-covers-of-the-four-boundary-curves-and-an-exact-two-prime-detection-of-every-residue.md)。
