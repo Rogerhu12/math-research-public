@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 00e98a421ad0f8b58547d8a420eebb93677ca3d1
+Latest README comparison: 547c7059a43cabcd35492b612953dd9761c36d12
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/1e81f83064ecae2cdbda11cab4eafd5c23d596a7/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb and R2292 sharpens it to 4.33733415 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -33,3 +33,5 @@ Latest README comparison: 00e98a421ad0f8b58547d8a420eebb93677ca3d1
 [R2814](results/R2814-two-further-full-sphere-time-slabs-with-the-required-thickness.md) R2742 同伦全时厚度的已证集合扩至 [0,.01953125] 及 [.951,.972]，覆盖四个整段。
 
 [R2818](results/R2818-actual-end-slabs-after-transferring-the-initial-and-two-terminal-positions.md) 新初面、.972 和 1 三点已嵌进同一全时路径，首末两整段全域误差 <.184 ppm。插值恒等式可同时接入其他时刻。
+
+[R2822](results/R2822-four-genuine-consecutive-decreases-at-each-interior-peak.md) 固定 B、同一时域和全部材料方向，两个难段各自及并集已从二次到有理插值证明连续四次真下降。

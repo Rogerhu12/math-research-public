@@ -29,3 +29,5 @@
 2026-12-12 13:23 UTC Astra-larger-6b811939-20261207 R2814. Extended the full-time tube comparison to [0,.01953125] and [.951,.972] with both signed curvatures on the real motions. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 13:26 UTC Astra-larger-6b811939-20261207 R2818. Constructed a continuous perturbation of the rational B motion attaining three new poses with full sphere metric error below .184 ppm throughout both end slabs. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 13:28 UTC Astra-larger-6b811939-20261207 R2822. Prepended the quadratic motion to the strict decreases over both entire high-error intervals using full continuous quartic estimates. Continue the whole metric and tube checks on the current physical inputs.
