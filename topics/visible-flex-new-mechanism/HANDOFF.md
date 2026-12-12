@@ -30,9 +30,9 @@
 
 ## B global　完整闭球的材料与补面
 
-[全局清单](GAPS.md)及两卷历史区分各件的全域、整时与固定输入精化。[三镜实球与完整正宽镜网](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md)经一次固定镜宽 .0002 扩出：初径<2.987201，全管≥.29872095，末时材料幅>.3002972D₀、去标绝对差>.000021787，整时单一靶的完整谱 <1622.160 ppm。三镜网另可精确共用平度量。五量正根、变镜宽全材登记与固定光滑参考在同文；351步改形的两积分与谱尚待全域定价。
+[十八次球的定宽改形与指定末态](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md#one-specified-terminal-volume-witness-on-the-whole-610-ppm-motion)仅沿y镜插入半宽.00003，保整时全材<610.001 ppm、初径<2.988301、全管≥.2988315。末时材料幅>.3002091D₀、去标绝对差>.0000033028。实初两竖截面积差>2.256920966711，另件JT54的真截差>2.254933682209。另一118段三弧球的指定宽.0002给同末时去标差>.000021787，整时<1622.160 ppm。五量正根、真实初积分与初偏移的最优管预算同文。
 
-[四个实际腰标的时间阶要求](results/R940-the-four-actual-equator-marks-require-at-least-four-polynomial-time-degrees-at-one-ppm.md)在同一T18标位和初始弧长下，单段三次误差须>2.44 ppm，约二进制64舍入需至少六次。固定有限段数及固定次数不能保宏并任意精化；升阶或改变真时间模型仍开放。五姿、整时球、四层距离图和其他真物分别见[当前对照](GAPS.md)。
+[四个腰标的时间阶要求](results/R940-the-four-actual-equator-marks-require-at-least-four-polynomial-time-degrees-at-one-ppm.md)在同一T18标位和初始弧长下，单段三次误差须>2.44 ppm，二进制64舍入至少六次。固定有限段数及固定次数不能保宏并任意精化。[全局清单](GAPS.md)与两卷历史分列3.65 ppm五姿、整时球和独立实物。
 
 ## C exact jet extension
 
