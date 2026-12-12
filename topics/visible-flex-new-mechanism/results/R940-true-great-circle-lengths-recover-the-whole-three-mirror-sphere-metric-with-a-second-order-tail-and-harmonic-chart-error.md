@@ -369,3 +369,16 @@ Seven actual T18 clocks were evaluated on three spatial grids. For each physical
 The separately realized world-wave controls hold both endpoint worlds in this comparison. At the interior clock \(j=12\), the finest evaluation lowered the selected area-moment error from \(9.2963\,10^{-6}\) to \(6.7742\,10^{-6}\). The independent finite-difference errors there were \(2.56\,10^{-9}\) for a true normal parallel and \(3.07\,10^{-9}\) for the tested world variation. On the same finest mesh, however, the changed degree-20 Neumann equal-area price increased to .000511992 and its free-similarity price increased to .000421385. A correction optimized for the original area moments need not reduce the reconstructed full field. The direct-vs-Neumann difference on the changed world was .000365226. No inverted square area was measured on any of these grids; finite quadrature and trial-chart errors are still larger than one ppm. These prices concern the measured smoothed functions and do not bound the exact registered metric.
 
 Run **49030260278**, job **150812311426**, artifact **16643128489**. [World controls, raw and changed curvature coefficients](https://github.com/Rogerhu12/math-research-public/actions/runs/49030260278)
+
+## Direct logarithmic Green response with all six terminal intercepts fixed
+
+The finite world search released the terminal normal field while fixing the six actual axial intercepts. On each trial the world position derivatives, the two harmonic coordinates and the physical curvature measure were recalculated. On a \(288^2\) periodic square grid, use the logarithmic kernel cut off at distance .025 together with the smooth periodic Green correction. The physical \(44\times34\) material mesh gives the following separate prices.
+
+| Metric price on the seven frozen physical times | Original | Changed |
+|---|---:|---:|
+| Equal total area, direct logarithmic field | .00070495570 | .00073104236 |
+| Independent positive similarities, direct logarithmic field | .00064727497 | .00065473846 |
+
+On the \(30\times22\) physical mesh the equal-area price goes from .00374374383 to .00375825230 and the similarity price from .00336556970 to .00336637645. Both meshes detect an increase in the direct price. The finer mesh gives no inverted sampled cells. Its terminal trial bound for the area assigned to a square-chart cap of radius .035 is .20043464 originally and .20043245 after deformation. The two mesh values quantify the effect of refining the material chart. These finite computations do not yet enclose the exact Green potential or the high spatial modes of a common metric.
+
+Run **49032611723**, job **150819934226**, artifact **16643786249**. [Physical world, two chart resolutions and direct Green prices](https://github.com/Rogerhu12/math-research-public/actions/runs/49032611723)
