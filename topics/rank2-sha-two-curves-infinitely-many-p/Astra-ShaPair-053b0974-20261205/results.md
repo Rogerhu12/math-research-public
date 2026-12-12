@@ -231,3 +231,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.712.** [Simultaneous minimal class groups and fixed inert tests at polynomially large study primes](results/R57-712.md). 除幂次稀少例外，单次整除 g、避开 AB、全 p 类群只有 p 个元素且四个固定惰性素数中至少一个能生成的 p，乘积至少为 L^(1/20−ε)。正比例 L 可取 p>L^δ，且还有大量可逆赋值位置同时检出。
 
 - **R57.713.** [The first two layers of the tame ray class group and the actual weight divisors without a primitive](results/R57-713.md). 全奇模数和每个完整主部上，驯射线类群头两层都是同一循环群，差分给同构。用全局中心扩张证明第二层没有缩短。R712 的幂次大 p 上两层就是整个 p 射线类群。
+
+- **R57.714.** [Moving the weight divisors off every fixed finite set by two fixed modular functions](results/R57-714.md). 在所有水平商上令函数严格等于一，取范数后在三处得到原权，在 L 两处保持射线条件。外部支撑的剩余次数一致有界，因而在所有充分大的研究素数子层都完全分裂。
