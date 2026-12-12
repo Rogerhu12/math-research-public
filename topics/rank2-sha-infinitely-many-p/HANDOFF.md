@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：518b6aff1b61d3a30c44905e69e9fdf1fe3ac93c
+最近读过的提交：10e3936e84f66b38aa999be6314c530f0c129851
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,14 +31,10 @@ R2391–2409 两型正则周期最低赋值为 $s_r$。R2413–29 真整环类�
 
 ## 新增数学结论
 
-### R2439：Three genuine mixed order-$r$ periods recover the original ordinary quadratic coefficient
-
-任意正则 $q$，取三个具有共同导子 $qr^2$ 的非零混合斜率，$Y_3-2Y_2+Y_1\ne0$ 当且仅当普通本征 $\bar\lambda=2$。真实联合首式在含本征坐标的所有正则支撑为 $c_r\det D$。[完整证明](results/R2439-three-genuine-mixed-order-r-periods-recover-the-original-ordinary-quadratic-coefficient.md)。
-
-### R2440：One ordinary coordinate detects the full original period after prime-to-p base change and the degree loss at arbitrary places
-
-任意有限 $L/K$ 不必正规，$v=v_p([L:K])$。普通只令一侧点模为零保留原阶至少 $p^{a-v}$，在任意互素次域成功频率 $1-1/p$。惰性用线性和半线性两支及射影深度 $t\le v+1$，保留阶至少 $p^{a-v-t}$。[完整证明](results/R2440-one-ordinary-coordinate-detects-the-full-original-period-after-prime-to-p-base-change-and-the-degree-loss-at-arbitrary-places.md)。
-
 ### R2441：The logarithmic growth exponent of the mean regular denominator counts all finite usual primary groups
 
 以 $M(X)$ 表至 $X$ 的好分裂辅助上 $B_2(q)/(q-1)$ 正则分母的平均。无条件 $\lim\log M(X)/\log\log X$ 恰为充分大研究素数中原通常主部有限者的个数，允许无穷。任意固定 $k$ 枚成功处给 $\gg(\log X)^k$ 下界，恰有 $k$ 枚时上界只多 $\log\log X$。[完整证明](results/R2441-the-logarithmic-growth-exponent-of-the-mean-regular-denominator-counts-all-finite-usual-primary-groups.md)。
+
+### R2442：Power-saving Fourier moments of the actual central values on large prime-order angular orbits
+
+取 $2/3<\beta<0.6759$。除去幂次少数 $q\asymp X$，每个 $r=P^+(q-1)>X^\beta$ 的分裂辅助，原角阶 $r$ 的真实非平凡中心值在所有 $|u|\le X^\delta$ 原始 Eisenstein 频率上的均值同时为 $2L^{(30)}(1,\varepsilon_K)\psi(u)/N(u)+O(X^{-\delta})$。短方向以小阶乘积、长方向以指数 $q$ 格排除；给真实 Euler 角的 Poisson 分布和正比例素数。[完整证明](results/R2442-power-saving-fourier-moments-of-the-actual-central-values-on-large-prime-order-angular-orbits.md)。

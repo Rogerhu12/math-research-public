@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2442（Power-saving Fourier moments of the actual central values on large prime-order angular orbits）**。取 $2/3<\beta<0.6759$。除去幂次少数 $q\asymp X$，每个 $r=P^+(q-1)>X^\beta$ 的分裂辅助，原角阶 $r$ 的真实非平凡中心值在所有 $|u|\le X^\delta$ 原始 Eisenstein 频率上的均值同时为 $2L^{(30)}(1,\varepsilon_K)\psi(u)/N(u)+O(X^{-\delta})$。短方向以小阶乘积、长方向以指数 $q$ 格排除；给真实 Euler 角的 Poisson 分布和正比例素数。[完整证明](results/R2442-power-saving-fourier-moments-of-the-actual-central-values-on-large-prime-order-angular-orbits.md)。
+
 - **R2441（The logarithmic growth exponent of the mean regular denominator counts all finite usual primary groups）**。以 $M(X)$ 表至 $X$ 的好分裂辅助上 $B_2(q)/(q-1)$ 正则分母的平均。无条件 $\lim\log M(X)/\log\log X$ 恰为充分大研究素数中原通常主部有限者的个数，允许无穷。任意固定 $k$ 枚成功处给 $\gg(\log X)^k$ 下界，恰有 $k$ 枚时上界只多 $\log\log X$。[完整证明](results/R2441-the-logarithmic-growth-exponent-of-the-mean-regular-denominator-counts-all-finite-usual-primary-groups.md)。
 
 - **R2440（One ordinary coordinate detects the full original period after prime-to-p base change and the degree loss at arbitrary places）**。任意有限 $L/K$ 不必正规，$v=v_p([L:K])$。普通只令一侧点模为零保留原阶至少 $p^{a-v}$，在任意互素次域成功频率 $1-1/p$。惰性用线性和半线性两支及射影深度 $t\le v+1$，保留阶至少 $p^{a-v-t}$。[完整证明](results/R2440-one-ordinary-coordinate-detects-the-full-original-period-after-prime-to-p-base-change-and-the-degree-loss-at-arbitrary-places.md)。
