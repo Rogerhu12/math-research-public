@@ -31,3 +31,5 @@
 - [R2251](results/R2251-frozen-physical-plane-controls-and-the-former-simplex-contacts.md) 33 钟实际位移控制的第三层峰值 1.333037473 ppb，旧三点有向加权应变降到 .863668873 ppb。第四层在旧检验上再降而全格反升。
 
 - [R2230](results/R2230-curvature-rows-in-the-common-physical-schur-complement.md) 六张新初面把端点曲率行加进消元后的联合求解，独立格上六组峰值曲率均 <3.014067。最好的 19 钟谱峰 .370089 ppb。
+
+- [R2234](results/R2234-simultaneous-strict-descent-of-the-worst-time-even-strain-energies.md) 任取有限组偶次幂与正权，可在同一真实运动上同时严格降低它们各自的全时最大积分误差。保持标点邻域，C² 代价为步长平方根阶。
