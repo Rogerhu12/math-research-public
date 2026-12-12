@@ -69,3 +69,20 @@ At a rank-one encounter, take a unit \(\xi\) with \(v=J\xi^\sharp\) and the real
                         |\partial_v\det_g C| .
 \]
 The second equality differentiates the determinant at rank one. A negative intersection whose common ray crosses the average determinant level transversely gives a genuine first Poisson bracket. Tangency to that level or \(K=0\) makes the first bracket vanish. This explains why a transverse calculation on the equal-sign waist branch alone cannot settle all encounters of a near pair with positive poles and a negative belt. The exact determinant identity uses one common metric; raw approximate poses need their own numerical and interval comparisons.
+
+
+## Rotating parabolic directions force a two-time window
+
+At a common material point of \(K=0\) where \(b_t=k(t)e_t^\flat\otimes e_t^\flat\) has rank one, take the time-independent \(g\)-unit \(v\perp e_{t_0}\). Then \(\beta(t)=b_t(v,v)\) has
+\[
+ \beta'(t_0)=0,\qquad
+ \beta''(t_0)=2k(t_0)\omega^2
+     =2\big(\partial_t b_t(v,e_{t_0})\big)^2/k(t_0),
+\]
+where \(\omega\) is the angular speed of the kernel line in the fixed material metric. For the sign choice \(k>0\), a nonzero \(\omega\) gives a strict temporal minimum. At nearby negative-curvature material points choose \(v(p)\) to be the negative principal direction of the \(t_0\) form, continued from the parabolic kernel. The same normal curvature is negative at \(t_0\) and positive at each \(t_0\pm h\) for fixed sufficiently small \(h>0\) and all sufficiently close such \(p\). Thus one fixed material point and directional ray have two distinct zero times, one on each side. An open set of rays retains these strict inequalities. If \(t_0\) is at a temporal endpoint this observation requires an extension to both sides.
+
+There is an explicit compatibility formula for the two roots of the *principal symbol*. Include spatial point and covector in a parameter \(z\). Near a nondegenerate temporal extremum of the signed symbol \(\beta\), the parametric Morse lemma gives smooth coordinates with \(\beta=\sigma(\rho^2-y(z))\), \(\rho\) monotone in \(t\), \(\sigma=\pm1\). At a transverse parabolic transition \(y\) is a regular parameter: choose a smooth extension of the null covector along the nondegenerate small-eigenvalue branch of the reference second form; the derivative of the critical value of \(\beta\) then equals its spatial derivative, which at that point is a nonzero multiple of the derivative of \(K\). Split a smooth prescribed wave-packet principal amplitude into its temporal even and odd parts
+\[
+              r(z,\rho)=E(z,\rho^2)+\rho O(z,\rho^2).
+\]
+Both functions of the squared variable are smooth up to zero, by Taylor expansion with the even symmetry (and the analogous odd expansion after division by \(\rho\)); use any smooth local extensions to negative squared arguments. With one \(t\)-independent \(h\), the equation \(\beta w-h=r\) requires and, locally at symbol level, is sufficient under the single condition \(O(z,y)=0\) on \(y\ge0\). For \(y>0\) this is the odd divided difference across the two roots, and at zero it is \(r_\rho(z,0)\). Put \(h=-E(z,y)\). The quotient for \(w\) is the sum of the smooth divided differences of \(E\) and \(\rho O\) in the squared variable plus \(\sigma\rho O(z,y)/(\rho^2-y)\). The last term vanishes when \(y\ge0\); on \(y<0\), \(O(z,y)\) is flat at \(y=0\) by the compatibility on the open positive side and smoothness in the regular parameter. The term therefore extends smoothly through the root collision. This neither supplies a pseudodifferential inverse for the complete system nor turns unfiltered point values of the metric residual into an invariant.
