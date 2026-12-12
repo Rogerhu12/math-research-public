@@ -6,6 +6,8 @@ $$
 $$
 We keep the many simultaneous two-sided witnesses of the [first density-one bound](2026-12-12-a-density-one-bound-of-seventy-seven-over-one-hundred-thirty-six-for-the-original-residual-selmer-dimension.md). Here two-sided means that **either** of the two separate one-sided conductors gives the conclusion.
 
+For split study primes the [ordinary rational-block bound](2026-12-12-a-uniform-half-length-bound-for-every-rational-character-block-in-the-ordinary-cm-division-class-group.md) already gives the stronger bound $1+(1/2+o(1))\varphi(r-1)$ for $s_r$, even without a density exception. The new scope here is the inert case and the control of the actual one-sided period orders for both types.
+
 More precisely take $R<r\le 2R$, $X=R^A$, $32/17<A<2$, $\sigma=(10A-17)/6<1/2$ and $h=(r-1)/2$. Apart from $o(R/\log R)$ primes $r$, there are $\gg_A X/(R\log R)$ primes $q\in(X,2X]$, $6r\mid q-1$, with the following dichotomy at both primes $(\lambda)$ over $q$. Use the nonzero order-$r$ marked evaluations of that bound, with $d$ the marking, $\theta$ any nontrivial character, $u=v_{\zeta_r-1}\theta(d)\ge s_r$. Multiply the projected $S=\lambda d^\iota d$ by the fixed line clearing of that proof and write $a_i\in\mathbf Z$ for the resulting coefficients on $\mathbf Z/r$.
 
 For any fixed $\xi>0$ with $\sigma+\xi<1/2$ one of the following alternatives holds.
