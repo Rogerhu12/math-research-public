@@ -29,3 +29,5 @@
 - [R2651](results/R2651-closed-curve-prices-for-integrating-a-corrected-frame-on-the-whole-sphere.md) 有向正交切框的闭曲线积分比控制全域实际位置修正，给出图上有号差分约束与二喷误差代价。
 
 - [R2670](results/R2670-power-penalties-on-the-eigenvalues-of-the-full-material-metric.md) 同一第四层用谱函数二阶权重，早钟两套独立网峰小于 9e−12，.972 和末时峰反升。
+
+- [R2674](results/R2674-minimax-cost-at-all-thirty-eight-physical-clocks.md) 全 38 钟共用初面线性二次型最坏价由 2.134723 降到 1.462089 个 1e−11 单位，单独压十三钟会损害其他时刻。

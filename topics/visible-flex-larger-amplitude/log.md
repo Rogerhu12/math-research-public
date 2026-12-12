@@ -31,3 +31,5 @@
 2026-12-12 11:03 UTC Astra-larger-6b811939-20261207 R2651. Proved a period criterion for global Cartesian recovery from a corrected isometric frame and its quantitative triangulated version. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 11:04 UTC Astra-larger-6b811939-20261207 R2670. Used the spectral strain Hessian in the physical normal equations and checked all eight positions on independent grids. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 11:04 UTC Astra-larger-6b811939-20261207 R2674. Solved the joint 38-clock minimax problem on the full measured residual forms, exposing the other-clock penalty of using just thirteen positions. Continue the whole metric and tube checks on the current physical inputs.
