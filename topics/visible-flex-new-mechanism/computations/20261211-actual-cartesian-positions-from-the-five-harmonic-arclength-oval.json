@@ -69,7 +69,7 @@
     0.958,
     1
   ],
-  "continuation": "Check the complete degree-three motion joining the seventeen improved spheres without changing the reference, endpoints or polar jets. Enclose the degree-six Gram difference as one polynomial in normalized time. Use checked conversions from Arb and subdivide jointly in radius, angle and time. Diameter at the unchanged first frame is treated separately.",
+  "continuation": "Keep all seventeen maps and all eight saved cubics. Add four independent new physical fields on each independent interval times (1-t^2)T_j(t), j=0 through 3. Use the central metric unchanged, including the fine spatial layers. Price the complete quintic motion.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -84,7 +84,7 @@
   "first_motion": 0,
   "start_eta": 0,
   "modes": 27,
-  "outer": 1.493202,
+  "outer": 1.49314,
   "speed_knots": [
     0,
     0.032,
@@ -134,7 +134,7 @@
     0.972,
     1
   ],
-  "odd_terms": 0,
+  "odd_terms": 5,
   "chunk": 380,
   "tolerance": 2e-8,
   "center": 0.5,
@@ -183,19 +183,53 @@
     16
   ],
   "fit": [],
-  "limit": 0.000764,
-  "ng": 1,
-  "quadrant": 240,
-  "depth": 17,
-  "max_angle": 12,
-  "order": 14,
-  "trial_depth": 22,
-  "mark_tolerance": 1e-10,
-  "stop_after": 10,
   "waist": 12,
   "point_pressure": 112,
   "introduce": false,
-  "corrections": [
+  "split": true,
+  "insert": [
+    [
+      4,
+      2
+    ],
+    [
+      9,
+      6
+    ],
+    [
+      14,
+      11
+    ],
+    [
+      18,
+      16
+    ]
+  ],
+  "old": [
+    18,
+    0,
+    9,
+    14,
+    4
+  ],
+  "repair": true,
+  "probe": {
+    "az": 112,
+    "shift": 0.5,
+    "off": [
+      0,
+      0.012,
+      0.095,
+      0.265,
+      0.434,
+      0.568,
+      0.741,
+      0.872,
+      0.986
+    ]
+  },
+  "full": 211,
+  "past": [
     {
       "angular": 24,
       "az": 117,
@@ -265,50 +299,105 @@
       ]
     }
   ],
-  "split": true,
-  "insert": [
+  "slices": 32,
+  "pairs": [
     [
-      4,
+      0,
       2
     ],
     [
-      9,
-      6
+      14,
+      16
     ],
     [
-      14,
+      11,
+      14
+    ],
+    [
+      16,
+      18
+    ],
+    [
+      9,
       11
     ],
     [
-      18,
-      16
+      2,
+      4
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      6,
+      9
     ]
   ],
-  "old": [
-    18,
-    0,
-    9,
-    14,
-    4
-  ],
-  "repair": true,
-  "probe": {
-    "az": 112,
-    "shift": 0.5,
+  "arc": {
+    "az": 137,
     "off": [
       0,
-      0.012,
-      0.095,
-      0.265,
-      0.434,
-      0.568,
-      0.741,
-      0.872,
-      0.986
+      0.074,
+      0.232,
+      0.516,
+      0.787,
+      0.969
+    ],
+    "phases": [
+      [
+        -0.84,
+        -0.49,
+        -0.27,
+        0,
+        0.27,
+        0.49,
+        0.84
+      ],
+      [
+        -0.938,
+        -0.764,
+        -0.524,
+        -0.283,
+        0,
+        0.283,
+        0.524,
+        0.764,
+        0.938
+      ]
+    ],
+    "schedule": [
+      [
+        8,
+        0.00036,
+        0.000252,
+        4.1,
+        0.988,
+        0.197
+      ],
+      [
+        9,
+        0.000018,
+        0.000173,
+        6.1,
+        0.987,
+        0.22
+      ]
     ]
   },
-  "full": 241,
-  "pairs": [
+  "arcfiles": [
+    "b2dbf6b9b7adf49a39dcec1b4282ba0cd063fa64c277c3f73879ee52abb23e3e",
+    "d741d8dfb1d561742d87c298a0255749028043b776d5fb0f5eb1b1233adb0d53",
+    "7546832f679b5057a8b44d5e64fbbe216e7fa6e0ac65da0f32d95c8650331a57",
+    "d61e849e9ae67b3f44b22da2c6c12e002c62ec40dc65204a12f1267390290ba8",
+    "c35e222f9528057654f22ac1a987b547ea74539a843797c9504a51cb8c2420af",
+    "306ef463834d81799759ea5456bbd79db43dbc152266440597cf2522295f0592",
+    "23955dfc8737495537cfe2edcfd89a72d5606392692cc09817a198183f78bb5e",
+    "ab3f2d5cc20eb3d1acb6f75851ef9f18735cce3d6a1b3a7e6a4d330f9104efee"
+  ],
+  "arc_archive": 16611555276,
+  "arc_digest": "5d7100df2503b853b3180d8feacbe20504fc678f218cc7e4b1054c09da853fb6",
+  "original": [
     [
       9,
       11
@@ -342,17 +431,14 @@
       16
     ]
   ],
-  "arcfiles": [
-    "b2dbf6b9b7adf49a39dcec1b4282ba0cd063fa64c277c3f73879ee52abb23e3e",
-    "d741d8dfb1d561742d87c298a0255749028043b776d5fb0f5eb1b1233adb0d53",
-    "7546832f679b5057a8b44d5e64fbbe216e7fa6e0ac65da0f32d95c8650331a57",
-    "d61e849e9ae67b3f44b22da2c6c12e002c62ec40dc65204a12f1267390290ba8",
-    "c35e222f9528057654f22ac1a987b547ea74539a843797c9504a51cb8c2420af",
-    "306ef463834d81799759ea5456bbd79db43dbc152266440597cf2522295f0592",
-    "23955dfc8737495537cfe2edcfd89a72d5606392692cc09817a198183f78bb5e",
-    "ab3f2d5cc20eb3d1acb6f75851ef9f18735cce3d6a1b3a7e6a4d330f9104efee"
+  "added": [
+    0.0034,
+    0.012,
+    0.026,
+    0.0594,
+    0.112,
+    0.1963,
+    0.317
   ],
-  "arc_archive": 16611555276,
-  "arc_digest": "5d7100df2503b853b3180d8feacbe20504fc678f218cc7e4b1054c09da853fb6",
-  "archive_member": "port-j.npz"
+  "angular": 52
 }
