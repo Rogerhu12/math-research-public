@@ -1,72 +1,8 @@
 # 尚未完成的 Serre 一致性问题
 
-[**R2119-strictly-superquadratic-growth-of-the-two-octahedral-radicals-at-every-noncube**](results/R2119-strictly-superquadratic-growth-of-the-two-octahedral-radicals-at-every-noncube.md) 已证明。非立方 J 无条件 VT≫P^(2+c)，任意分母、实际域和全部最大层，彻底去掉 3 mod 6 极点代价。混合符号素数质量为零，偶导子逐个大于 1.13 而平均至多 0.96。
+[**R2119-an-eight-root-e-conductor-gap-for-any-two-large-actual-fields**](results/R2119-an-eight-root-e-conductor-gap-for-any-two-large-actual-fields.md) 已证明。任意立方类及分母，两实际域较小层积 U 迫 V≫U^(8√e−ε)。秩 r≥2 改乘 2−2^(2−r)，且所有偶字符有最小负权导子界，秩可增长。
 
-近二次分支已经彻底排除。VT 仍可随曲线无界增长，须处理单素数高度与分歧不受限的情形，未达 Serre 一致性。 抽出适用于立方的双域导子间距，并寻找控制单个大系数与无界 J 的办法
-
-[**R2119-a-growing-cartan-angle-excludes-positive-reciprocal-mass-of-split-trace-zero-primes**](results/R2119-a-growing-cartan-angle-excludes-positive-reciprocal-mass-of-split-trace-zero-primes.md) 已证明。在判别式与层数均为多项式的任意正幂区间，增长的实际 Cartan 层迫使分裂真迹零素数倒数和趋零，含固定素数深层。近二次时短素数几乎只能全正或全负。
-
-分裂零迹的异常质量已排除，应与全部偶字符的最小负素数界直接联用 对所有非平凡偶字符求和，比较 24√e/35 与平均导子指数
-
-[**R2119-the-burgess-vinogradov-bound-with-negligible-negative-prime-mass**](results/R2119-the-burgess-vinogradov-bound-with-negligible-negative-prime-mass.md) 已证明。短负素数在每个固定正幂内区间倒数质量趋零时，任意二次特征仍有 4√e 倍的导子指数下界，容许所有次幂以下小素数不受控
-
-需把一般二次负号的质量化为多个实际域的混合符号，再由旋转核控制真迹零的素数 在偶字符空间求和导子指数，应用于 VT 的临界假设
-
-[**R2119-an-explicit-crystalline-correction-on-the-dual-gross-lattice**](results/R2119-an-explicit-crystalline-correction-on-the-dual-gross-lattice.md) 已证明。对偶 Gross 格的 Hecke 校正由权 p+3 插值形式的一次导数明确给出，得到不含抽象投影的分歧迹检验
-
-校正项已确定，仍需从分歧与惰性两种 theta 的联立消失恢复 f 比较分歧角向和中两个 Frobenius 方向，检验同时消失的特征子空间
-
-[**R2119-a-fifth-power-for-the-ternary-radical-by-optimizing-the-compact-cubic-kernel**](results/R2119-a-fifth-power-for-the-ternary-radical-by-optimizing-the-compact-cubic-kernel.md) 已证明。非立方近二次时 T≥P^(1/5+ε)。把三循环测度中单位质量右移得到紧核平均≤3(1−exp(−2/3))/2，卷积差只付原函数超调部分
-
-三次导子区间已收至 1/5<log_P T，仍需结合逐次最小权和分歧条件排除其余区间 用 1/5 下界处理小秩符号关系与正非三倍赋值处全部实际系数的公共限制
-
-[**R2119-a-biquadratic-norm-test-for-true-traces-at-eisenstein-inert-primes**](results/R2119-a-biquadratic-norm-test-for-true-traces-at-eisenstein-inert-primes.md) 已证明。任一实际域 K≠M 的系数 r 给 M 惰性且 K 分裂的真实迹检验。最小负层积四次方≪(rD_K)^(1+ε)，近二次迫 rD_K≥T^(12/7+a)
-
-M 惰性与分裂的权重均有导子下界，尚未同时排除小子积在两侧由不同元素取得 联合两类最小值与逐次最小基的不等式，继续加强三循环核的积分估计
-
-[**R2119-from-the-inert-first-lift-kernel-to-both-ternary-theta-vanishings**](results/R2119-from-the-inert-first-lift-kernel-to-both-ternary-theta-vanishings.md) 已证明。惰性一阶核强制 Gross 格与对偶格上的二次调和 theta 同时模 p 消失，后一个由无损 Fricke 迹降到 p/2+3 后作 Shimura 谱排除
-
-双格消失尚未推出系数 f 为零，需要从退化处的混合项反演或控制原格的 p 进可除性 用对偶格在分歧二次序的迹及乘子关系分离修正项，再检验一阶角方向是否仍可能消失
-
-[**R2119-successive-negative-weights-force-rank-at-least-five-at-the-quadratic-transition**](results/R2119-successive-negative-weights-force-rank-at-least-five-at-the-quadratic-transition.md) 已证明。用 ker χ_M 的逐次最小负权基与对偶子空间的导子和，证明非立方近二次时正权实际二次域至少有五个线性无关
-
-低秩被进一步排除。未知所有更高秩能否满足逐次权重与全部单域的导子限制。 联合四维最小基的重列权重和每个系数的 M 负迹探针，压缩剩余秩与 T 的范围
-
-[**R2119-supersingular-dyadic-contacts-with-five-canonical-rational-sections**](results/R2119-supersingular-dyadic-contacts-with-five-canonical-rational-sections.md) 已证明。正二进赋值中除至少十五的三倍数外，实际标记点模四必与五个指定 CM 截面之一重合，含野稳定子及赋值十二情形
-
-模四接触现覆盖所有非极深二进整支，仍需排除严格类群成分或同一顶点，另有深三倍数与极点 在无稳定子的深三倍数分支按 Frobenius 对合固定的标记分析可用的特殊除子，并追查类群在 p 的分歧
-
-[**R2119-a-sixth-of-the-ternary-log-conductor-below-the-four-largest-fields**](results/R2119-a-sixth-of-the-ternary-log-conductor-below-the-four-largest-fields.md) 已证明。近二次时四个最大商域以外的层积≥T^(1/6+a)≥P^(1/48+a/8)，至少五个域各承担固定正权。用两组三字符导子预算与补符号切断四域集中。
-
-仍需联合约束其余多域的所有三字符关系，而不逐个枚举字段。 研究任意符号群的判别式矩阵与最小负权约束，并推进二进 CM 接触。
-
-[**R2119-dyadic-contacts-when-two-ramifies-in-the-dihedral-field**](results/R2119-dyadic-contacts-when-two-ramifies-in-the-dihedral-field.md) 已证明。p≡1 mod 4 且模四重合而 p 顶点不同，奇类数 m 强制固定 HF 的二类秩≥2m/3−1。用二进非分歧倍点与惯性不变量的正合性。
-
-类群条件尚可能满足，m 未必一致增大，仍需排除同顶点与其他二进盘。 研究二进超奇异三阶惯性时的自动接触及三次核阈值对符号支撑的影响。
-
-[**R2119-an-explicit-eighth-power-for-the-ternary-radical-at-transition**](results/R2119-an-explicit-eighth-power-for-the-ternary-radical-at-transition.md) 已证明。非立方近二次过渡时 T≥P^(1/8+ε)。用四循环跳变迫三循环卷积立方根的尾密度≤1，再用有符号三次 Hecke 核的正原函数作定量微分比较。
-
-尚余 1/8<log_P T<1 的可能范围。要联结符号码距离与更精确的三循环质量或排除四循环跳变。 研究最小负号权、判别式和临界三次核的联合限制，并继续二进严格上同调。 磁盘写满中断拉取，已恢复工作区并重试。
-
-[**R2119-a-forced-gap-and-a-jump-in-the-four-cycle-prime-measure**](results/R2119-a-forced-gap-and-a-jump-in-the-four-cycle-prime-measure.md) 已证明。非立方二次过渡迫八面体正级数的归一化极限在 0 有质量 m≥1/2。四循环素数的对数加权密度在 1 前一段为零，右极限为 1/(2m)，且在 (0,1−log_H T² 的极限) 消失。
-
-仅正卷积允许零点原子引起跳变。须用三次与四次真表示间的约束排除这一极端分布。 用判别式、对数导数与其余符号的共同约束排除跳变，并继续固定数域的类群检测。
-
-[**R2119-dyadic-contacts-force-strict-dihedral-classes-in-a-fixed-tower**](results/R2119-dyadic-contacts-force-strict-dihedral-classes-in-a-fixed-tower.md) 已证明。p≡3 mod 4 两有理源模四重合且 p 顶点不同，在指定块迫大量严格二面体 Selmer 类与固定扩张的二类群线性秩。二进普通时自动与 −7 或 −28 的 CM 源模四重合。
-
-需控制该固定数域的严格类群特征，或处理同顶点、二进超奇异及其他素数余类。 利用单位与局部互反约束严格类群，并继续三挠四循环临界分析。
-
-[**R2119-a-unary-theta-and-cartier-test-for-both-angular-trace-signs**](results/R2119-a-unary-theta-and-cartier-test-for-both-angular-trace-signs.md) 已证明。任一单符号权 2p+3/2 尖点形式，可经匹配二次符号的一元 theta 与 Cartier 单射到整权 p+1，超奇异值给出精确公式。尤其任一非平方 d 可测惰性核。
-
-仍需由整权映射的非消失反推一阶角向系数非零，处理可能的 Hecke 重数。 比较两种符号所得整权矩阵，处理实际商域的剩余爱森斯坦符号。
-
-[**R2119-bounded-sign-rank-and-a-common-frobenius-pattern-at-transition**](results/R2119-bounded-sign-rank-and-a-common-frobenius-pattern-at-transition.md) 已证明。非立方近二次时所有实际字段数绝对有界，至少四个各有 P^c 总层，M 必由大字段奇乘积给出。q≤T^(6/7+c) 的非零真迹在删去坏支撑后迫所有符号全正。
-
-需在固定有限符号群中排除 M 负号跳变，或推出短真迹在某个实际域不分裂。 按符号分拆小导子范围的三循环乘积，分析四循环对数密度，继续角向矩。
-
-[**R2119-the-eisenstein-sign-is-forced-with-polynomial-separation-from-every-other-sign**](results/R2119-the-eisenstein-sign-is-forced-with-polynomial-separation-from-every-other-sign.md) 已证明。非立方二次过渡时删去所有 M=Q(√−3) 层后，M 必为其余至少三个实际商域的奇乘积，其他非平凡组合导子≥T^(5/7+a)，非恒等负层积≥T^(3/7+a)。前三组之外仍有 P^a 总权。
-
-M 的负号需要三挠四循环或其他检验，三循环乘积全在其核内，须弥补这一个符号。 以低代价三循环乘积限制符号秩，并检测四循环在临界窗的质量。
+已压缩多个大域共存与相互判别式抵消的可能性。无第二实际域时尚需用同一系数或几何输入产生另一种限制。 检验旋转稀疏性与三挠投影合用能否控制一个大实际域，继续处理二进深盘
 
 ## 1. 对全部实际曲线给出全局排除
 
@@ -219,3 +155,5 @@ B2 已有[判别式下界](results/R2119-a-uniform-four-cycle-prime-and-discrimi
 [此前逐条记录和开放项索引](open-before-all-split-cm-traces-vanish-under-the-inert-first-lift-hypoth-20261212.md)。
 
 [此前逐条记录和开放项索引](open-before-the-eisenstein-sign-is-forced-with-polynomial-separation-fro-20261212.md)。
+
+[此前逐条记录和开放项索引](open-before-an-eight-root-e-conductor-gap-for-any-two-large-actual-field-20261212.md)。
