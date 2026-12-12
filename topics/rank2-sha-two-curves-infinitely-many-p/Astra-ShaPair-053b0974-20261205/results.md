@@ -489,3 +489,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.841.** [Simultaneous separation from every two-dimensional representation over a finite commutative ring](results/R57-841.md). 任意深度及所有不同大素数可同时指定两行任意有限组 H¹ 类的相容值，同时固定所有有限交换环二维表示。证明用正规子群的有限射影直线计数和三维自对偶伴随层。
 
 - **R57.842.** [Arbitrary congruence cohomology is fixed while the two Kummer tables vary freely](results/R57-842.md). 全部合同层紧曲线及去尖点曲线的整上同调在 R841 共同核上恒等。R840 的未变形群环模也恒等，而两条曲线所有有理类仍然可同时赋值。
+
+- **R57.843.** [An exact scalar function of the unperturbed congruence action](results/R57-843.md). 未变形作用的每个纤维上，算术迹都是原行列式乘固定标量。商可由一个固定矩阵读出，在固定扭点子群上与方向无关。
