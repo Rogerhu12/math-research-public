@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：9f26fcc1e0ffabb25aa4a96f354234ca08418d3d
+最近读过的提交：1b64dce2c2b3220d6fcd4456aac234a0111f6980
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2298：The negative fixed subgroup of the reduced primary at every cyclic depth and every study prime
-
-任意大 $p$、任意次数 $p^m$ 分裂导子循环域，约化主部负号不动群 $J$ 等于原正号紧格上一条混合行的核模紧范数。各本原重数一时 $\delta m\le\ell J\le(\delta+2)m$，次数 $p$ 的最小维数恰 $\delta$，不要求有新点。若新角色全为点，未约化不动群改用有理点格及点范数，并给两群差及全部层间映射。[完整证明](results/R2298-the-negative-fixed-subgroup-of-the-reduced-primary-at-every-cyclic-depth-and-every-study-prime.md)。
-
 ### R2299：A growing range of vanishing ordinary and one-prime class groups in every CM division layer
 
 相对密度一的分裂研究 $p$，两定向所有野层和 $2\le j\le\sqrt p/(\log p)^a$，$a>1/2$，普通类群和单个连通 $p$ 位分歧的最大阿贝尔 pro-$p$ 群在 $e_j$ 消失，真 Robert 单位生成整主单位格。固定 $j\ge2$ 只去有限个 $p$。并界更长区间的异常权比例和真三维联合域对齐层。[完整证明](results/R2299-a-growing-range-of-vanishing-ordinary-and-one-prime-class-groups-in-every-cm-division-layer.md)。
@@ -41,3 +37,7 @@
 ### R2300：A raw two-denominator upper bound for the genuine moving central orders
 
 单方向 $a\le m^2$ 的整塔未经截断斜率总低读亏损至多 $(1/2+o(1))\theta(S)$，$T$ 层用两个真整数 $D$ 的商，任一固定下分位数可检验。$r$ 条真比的有理最小公倍数将预算压至 $(2^{-r}+o(1))\theta(S)$，$r+3$ 条短方向的普通最大公因数在全部深度的实际 Gauss 价值上两侧合计误差至多 $(2^{-r-1}+o(1))\theta(S)$。[完整证明](results/R2300-a-raw-two-denominator-upper-bound-for-the-genuine-moving-central-orders.md)。
+
+### R2301：A compatible regulator scalar and exact horizontal Fourier tests for the whole usual primary group
+
+局部有限—奇异映射与 Weil 配对给出 $c_p\in\mathbf Z_p$，$v_pc_p=h_p$，各深度同一原根对归一真矩取回其投影。得到所有 $p^e$ 相位的共同截点精确乘积 Fourier 公式和两点行列式分布。用两有理点模 $q$ 的轨道频率决定的可终止 $X(B)$，将任意稀疏、长度无界的通常有限素数无穷性化为各尾段真相位偏离一。[完整证明](results/R2301-a-compatible-regulator-scalar-and-exact-horizontal-fourier-tests-for-the-whole-usual-primary-group.md)。
