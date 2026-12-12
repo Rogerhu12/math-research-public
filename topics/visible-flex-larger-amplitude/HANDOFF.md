@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 8b394a808fa3b81ef60dbfa902aa1dbe665f8aec
+Latest README comparison: 3194aaf1c70d24ef34148e70ab21e802d6645a4b
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -59,3 +59,5 @@ Latest README comparison: 8b394a808fa3b81ef60dbfa902aa1dbe665f8aec
 [R2966](results/R2966-no-constant-open-stretch-on-the-whole-quintic-refinement-class.md) 任意镜面对称、分片径五次和有限角频的物理增量，连初面也可预先改动。冻结改后初面，任一正钟任何相对特征值都不能在开片恒定；全程正峰总能经同类加密严格下降，尚缺累计降幅。
 
 [R2970](results/R2970-all-thirteen-and-a-thick-quartic.md) R2698 同一初面已将 13 钟同时接入四次严格下降的全程运动。另可在 [.697,.703125] 换成 reach>.3307 的真实四次修正，段内含端点共 13 个整球均小于 .00625 ppb。两种路径的全程误差分开。
+
+[R2300](results/R2300-a-whole-movie-decrease-on-the-same-marked-R2151-sphere.md) 原 R2151 的同一固定初面，393 钟实物全时峰严格下降 >.08145695 ppb，保 reach 与端点。另一路全时 <2.01889939 ppb，厚度待核。
