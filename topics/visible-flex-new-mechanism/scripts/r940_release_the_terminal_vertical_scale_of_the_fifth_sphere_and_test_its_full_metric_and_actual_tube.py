@@ -88,21 +88,21 @@ def vertical_floor(H,V,q):
     val,vec=np.linalg.eigh(V)
     u=vec[:,:,0];w=vec[:,:,1];R=H-np.eye(2)
     x=np.einsum('pi,pij,pj->p',u,R,u);y=np.einsum('pi,pij,pj->p',u,R,w);z=np.einsum('pi,pij,pj->p',w,R,w)
-    k=val[:,1];trace_gain=np.zeros(len(q));good=k>1e-18
+    k=val[:,1];trace_gain=np.zeros(len(q));good=k>0.
     trace_gain[good]=np.maximum(0.,(-x[good]-z[good])/k[good])
     adjusted=R+trace_gain[:,None,None]*V
     bounds=np.max(abs(np.linalg.eigvalsh(adjusted)),axis=1)
-    bounds[~good]=np.linalg.norm(R[~good]@u[~good,:,None],axis=(1,2))
+    bounds[~good]=np.max(abs(np.linalg.eigvalsh(R[~good])),axis=1)
     def interval(e):
-        if np.any(abs(x)>e):return None
+        if np.any(abs(x)>e) or np.any((~good)&(bounds>e)):return None
         lower=0.;upper=np.inf
         for sig in (-1.,1.):
             d=e-sig*x
             if np.any((d<=0)&(y!=0)):return None
             corr=np.divide(y*y,d,out=np.zeros_like(d),where=d>0.)
             if sig==1:
-                if good.any():upper=min(upper,float(np.min(((e-z-corr)/np.maximum(k,1e-300))[good])))
-            elif good.any():lower=max(lower,float(np.max(((-e-z+corr)/np.maximum(k,1e-300))[good])))
+                if good.any():upper=min(upper,float(np.min((e-z-corr)[good]/k[good])))
+            elif good.any():lower=max(lower,float(np.max((-e-z+corr)[good]/k[good])))
         return [lower,upper] if lower<=upper else None
     lo=float(bounds.max());hi=max(lo,float(np.max(abs(np.linalg.eigvalsh(R+V)))))+1e-6
     for _ in range(44):
