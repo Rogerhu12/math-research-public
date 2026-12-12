@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-paired-rotation-logarithms-in-the-actual-dihedral-division-field**](results/R2119-paired-rotation-logarithms-in-the-actual-dihedral-division-field.md) 已证明。固定实际射影除法域的非二次旋转特征，若相应素级 Heegner 投影非挠，两项相反 Fourier 对数与固定 Heegner 对数的行列式必须为零。其微分在每个满基分支非恒零，所有尖点均为简单零，给出真极点归一深度的局部显式上界。
+
+仍须无条件产生实际旋转特征上的非挠 Heegner 点，并同时控制各候选极点的线性形式。局部非恒定本身还不能给统一排除。 在实际二面体域与环类域的交中，以小次数迹和素级 gonality 强制非二次 Heegner 方向。
+
 [**R2119-the-dyadic-kummer-character-of-two-rational-points-and-integral-collisions**](results/R2119-the-dyadic-kummer-character-of-two-rational-points-and-integral-collisions.md) 已证明。p≡1 mod8 时给出任意有理点对的有理二挠 Kummer 平方类。符号由实周期两端决定，p 指数由有理超奇异类在二类群中模四的位置决定。特别 p≡17 mod24 时，整 j 也须在每个 v_r(j) 非三倍的 r≥5、r≠p 上满足同一个显式二次检验。
 
 同一二次条件只控制一部分相遇素数，需把不同 CM 基点的限制与实际符号域、局部惰性及总高度合并。 比较非交换旋转特征上的实际点和 CM 轨道对数，继续加强好素数上的相遇约束。
