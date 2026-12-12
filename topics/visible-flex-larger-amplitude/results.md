@@ -4,7 +4,6 @@
 
 - [R2607](results/R2607-nine-original-material-and-time-pairs-remain-in-the-global-shared-null-test.md) R2151 原球的共同零向量检验由 170 个时空根缩到 9 个根、190 个明确子盒。已有 82,935/82,944 个根通过 R2571 的见证条件。
 
-- [R2569](results/R2569-exact-angular-metric-from-three-dimensional-material-tangents.md) R2151 和 B 的双镜材料球可直接积分三维单位切向，使实际角度量严格等距，保住已对齐的整个极点二喷及接缝。给出径向、混合剩余误差的精确算式。
 
 - [R2618](results/R2618-short-clock-nets-for-the-true-tangents-of-the-full-b-family.md) 26、38、62 段时间网格的 98 个不同区间已逐一严格包住物理切向的余项。对八次位置修正，每段至多 81 钟验 1 ppm，至多 149 钟验 .01 ppb，仍须做各钟空间上界。
 
@@ -29,3 +28,5 @@
 - [R2272](results/R2272-two-consecutive-strict-refinements-over-the-same-continuous-early-shoulder.md) 同一早期闭时间段全肩三层误差区间不相交，连续两次严格下降。
 
 - [R2606](results/R2606-a-third-nested-time-grid-with-sixty-two-positive-clocks.md) 固定 B 三级加密到 62 个正钟，最大实测谱差 1.885540→.441836→.307720 ppb。31/48 暴露新的均方根峰。
+
+- [R2569](results/R2569-exact-angular-metric-from-three-dimensional-material-tangents.md) 补正 R2160 已建立的角度量归一化归属。R2569 的新结果是全变分、剩余两项的定价、两枚 B 实物检验及原球全时位置上界 3.50e−6。
