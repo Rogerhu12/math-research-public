@@ -278,10 +278,18 @@ def bycontrol(cfg,raw):
 def process(section,angles_left,angles_right):
     stats=Counter();fails=[]
     d=cfg["mesh"]
+    hit=None
     for j in range(section,cfg['quadrant'],4):
         mats=[(z*t[1][j]).tolist() for z,t in zip(coeff,models)]
         for k in range(len(d)-1):
             F=[make_field(m,k,cfg,k+2==len(d))[0][:9] for m in mats]
+            if hit is None:
+                u=[sum(p(zero)*comb(len(r)-1,i) for i,p in enumerate(r))/(2**(len(r)-1)) for r in F[0]]
+                N=cross(u[6:9],u[3:6])
+                t=dot(N,u[:3])
+                if t<0 and dot(N,N)>0:
+                    hit=[j,k,str(t/dot(N,N).sqrt()*cfg["scale0"])]
+                    log("TRUE_NEGATIVE",spot=hit)
             why=test(cfg,F,one-d[k],one-d[k+1],stats)
             if why:fails.append([j,0,k]+why)
         stats["angles"]+=1
@@ -311,6 +319,7 @@ def main():
     nt=cfg["quadrant"];D=cfg["order"]
     cfg["h"]=pi/(4*nt)
     models=[angles(zero,v[:n],cfg["top"],2*nt,D,C) for v in V]
+    cfg['scale0']=scale
     cfg['kappa']=A(str(cfg['kappa']))
     cfg['R1']=A(str(cfg['clear']))/scale
     cfg["cos"]=A(str(cfg["ratio"]))
