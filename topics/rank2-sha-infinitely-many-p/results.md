@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2444（The ordinary original period is the exact minimum degree of a placewise point realization）**。任意 $L/K$ 的普通单槽，单侧实际点标零后原评价为通常主部的全对偶，局部模实际点阶的最大值恰为受限通常阶。几乎所有度一位可由逐处任择 $L$ 点实现等价于在 $L$ 主化，原阶 $p^a$ 类所需最低相对次数正好 $p^a$。[完整证明](results/R2444-the-ordinary-original-period-is-the-exact-minimum-degree-of-a-placewise-point-realization.md)。
+
 - **R2443（The native wild period paired with its inverse and a fixed-weight test for ordinary degree two）**。普通真 $\Theta\Theta^*=c_rK_0K_0^*$ 在单位圆盘恒等。用 BHKO 的 $\mu$ 消失可得 $\lambda_\Theta=\lambda_{\rm Katz}=2\lambda_{\rm unary}$。任一固定正 $k$ 的 Teich 修正临界 Katz 值赋值恰为 $2(1+v_r k)$ 等价于 $\lambda=2$。[完整证明](results/R2443-the-native-wild-period-paired-with-its-inverse-and-a-fixed-weight-test-for-ordinary-degree-two.md)。
 
 - **R2442（Power-saving Fourier moments of the actual central values on large prime-order angular orbits）**。取 $2/3<\beta<0.6759$。除去幂次少数 $q\asymp X$，每个 $r=P^+(q-1)>X^\beta$ 的分裂辅助，原角阶 $r$ 的真实非平凡中心值在所有 $|u|\le X^\delta$ 原始 Eisenstein 频率上的均值同时为 $2L^{(30)}(1,\varepsilon_K)\psi(u)/N(u)+O(X^{-\delta})$。短方向以小阶乘积、长方向以指数 $q$ 格排除；给真实 Euler 角的 Poisson 分布和正比例素数。[完整证明](results/R2442-power-saving-fourier-moments-of-the-actual-central-values-on-large-prime-order-angular-orbits.md)。
