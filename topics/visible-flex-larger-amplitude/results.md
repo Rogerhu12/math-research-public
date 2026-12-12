@@ -27,3 +27,5 @@
 - [R2407](results/R2407-the-rational-fast-torus-of-the-physical-gram-and-curvature-at-finite-wave-contacts.md) 真实双波的 Gram 和未归一化二型可消分母成有限三角多项式。在七时刻的指定慢标签算全快角余价，窄带 .51953125 余项上读数 .016121 ppb，末时升到 .219068。
 
 - [R2446](results/R2446-a-two-sided-isometric-neighborhood-of-every-null-tangency-and-exponentially-small-regular-joins.md) 解析输入下从横弧精确解过全部切点，整圈闭合后仅在有限个非特征接点的楔内留误差。对每个固定正整数 q，可使楔宽 O(|n|)，全部阶误差受 exp(−c/|n|^q) 控制。
+
+- [R2430](results/R2430-repeated-radial-knots-on-both-sides-of-the-real-polar-rim.md) 两个 R2354 初面逐个比较四个时刻。把同数系数集中到盘口两侧三重结，末时误差为 .158088 和 .175091 ppb，均高于简单结的 .123104 和 .121794。
