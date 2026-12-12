@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：a9feb1d3a808071fdbba68a1a6f6e71c6acade13。
+最近已读公开根与本题 README 的提交：4be2c9b814e9095d31f12202dee79c36d2f15506。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,7 @@
 
 [肩峰修复后的整时球](results/R940-the-repaired-shoulder-gives-an-all-time-thick-sphere-at-4540-ppm.md) 同一固定g全域谱<.00454，2594094叶0余，D₀<2.98524、整时管≥.29855、临末同刻双签。继续新中心及加密。
 
-[任意重数的流动极点刚性](results/R940-arbitrary-orders-of-separated-moving-rotation-poles-and-a-relative-frame-along-the-tangent-axis.md) 只升重数不行，须碰撞、掉阶、消失或跳出有理转场。继续直接物理插值。
+[高模三次实插值](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-joint-spatial-lift-with-cubic-interpolation-of-physical-positions) 217时谱.00260517，极点邻域v=.98516、t=.444444焦1.04614，修焦。
 
 [三面镜的精确对齐与异像](results/R940-three-material-reflections-give-the-exact-marked-optimum-and-allow-a-sign-changing-waist.md) 变号腰同样可用。五姿末件轴向弦差二阶>16.8，腰内标点严格增强。限流与环境重置后恢复双仓工作。
 

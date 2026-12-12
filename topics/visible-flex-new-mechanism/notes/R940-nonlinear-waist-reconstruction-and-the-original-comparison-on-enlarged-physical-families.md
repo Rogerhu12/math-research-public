@@ -119,3 +119,27 @@ The starts use 245 first-half times including the center, and the listed sampled
 |radius|12|1.493702048|1.493718850|0.000000000|0.3124516315|0.1552316149|3375f30614e6148b262664bd114e7ae6df938bedf6d04f3acec3a340f33faa9c|
 
 The reports are contacts-0.json through contacts-2.json respectively. At $R=.29885$ the shoulder neighborhood near $(.338454,.208953,.652252)$ reaches .99990820. A distinct point near $(.376067,.047600,.372443)$ gives the higher .99996065. Both are closer to the focal limit than the previous grid observation. The initial-radius observation admits very little reduction of $R$ under the required ratio, since even the current sample gives $D_0/10$ about .298744. Feed both interior regions and the new radius contacts into a genuine position correction.
+
+## A joint spatial lift with cubic interpolation of physical positions
+
+**Numerical evidence.** [script](https://github.com/Rogerhu12/math-research-public/blob/a267df43afd1da06d1752cfa943a4ac8e88acffb/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/a267df43afd1da06d1752cfa943a4ac8e88acffb/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48899162236. Insert ten interior radial knots into each of the 37 maps from the linked center solve. Increase Cartesian terms from 21 to 28 per axis. Use not-a-knot cubic interpolation on each half on the physical maps before testing the moving comparison, with an exact chord for the first and last 1/8192 and linear blend over another 1/8192 adjacent to each of these chords. Focal tests use .298765.
+
+Input annulus/half-1.npz SHA-256 1c39b01667ac4ae155ec97c3b52d9f97e5bd66e3b24b193a10bae34e751e1c71 from archive 16578909487 SHA-256 3f3ce15210d3bf4f6eecd14d99bd97f3d8c9d0a529017bba8cf712fcbf5ac742. archive 16586083922 SHA-256 f38cb6d92d10c54a04cec325542ab980c29f69d29235fea40a78e55551eb2c10. half-0.npz SHA-256 0301e2f891fa6288d705f488bb2a79908be22c618c845cb9ded06212e59e4e02, half-1.npz SHA-256 d3eb5860dd365c37dc1109d9188331468558312692a7e84051080e01b142ab30. 
+
+The following are finite samples. Here a block is the work between two penalty changes. The radius column is at the initial time only.
+
+|block|steps|peak|focal ratio|cylindrical margin|initial radius|
+|---:|---:|---:|---:|---:|---:|
+|1|455|0.00433882704|0.981382320|0.141546293|1.49367023|
+|2|493|0.00281218573|0.973867759|0.145168660|1.49314111|
+|3|465|0.00321555369|0.973503120|0.160202076|1.49334212|
+|4|537|0.00258850190|0.973066331|0.140417664|1.49304916|
+
+|saved stage|independent clocks|relative tensor peak|$(t,v,\phi)$|focal ratio|initial radius|end half-chord difference|penultimate difference|
+|---:|---:|---:|---|---:|---:|---:|---:|
+|0|217|0.00307557530|0.00000000, 0.0221020000, 0.184668720|1.06356599|1.49315708|0.897877733|0.889981922|
+|1|217|0.00260516234|0.00000000, 0.0221020000, 0.184668720|1.04613728|1.49305272|0.897929398|0.890054795|
+
+On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.985160000, 0.753950610, 0.444444444)$. The minimum divided vertical speed is 0.0889375676, the minimum divided area is 0.426063058 and the minimum sampled cylinder margin is 0.137479416. 
+The maximum over the local best relative directional differences is 6.69782e-7. The last finite free-comparison window is 0.00219234188 to 0.00219236188, with active pair sampled at 0.000000 and 1.000000. 
+The focal ratio misses the target even at one of the control times. Interpolation between times cannot repair this. The correction has to include the physical controls around the pole, including the annulus between .984 and .987. The physical endpoints and the central comparison have all moved in this run. Neither the free-comparison estimate nor the larger space gives a refinement series for a fixed metric.
