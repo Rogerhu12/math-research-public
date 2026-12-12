@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：dc5f7d22c0c4f88153c0a079478ccc549d367557。
+最近读过 README 的提交：6e8be4fb9787182fc0bb3af00d4222203c604923。
 
 ## 近期已证明
+
+- [**R2119-pairwise-gcd-heights-and-completely-split-finite-mass-for-all-free-marks**](results/R2119-pairwise-gcd-heights-and-completely-split-finite-mass-for-all-free-marks.md) 已证明。任意两不同偶标记的共同正赋值与共同无穷小量之和至多 δ_p H+O(p²√(H log p))，δ_p 一致趋零。若 H/(p⁴ log p)→∞，每个自由交换比值在整个双切域全分裂素数上的正质量为 (2+o(1))H，允许非整 j。对标记线性组合沿 j 取范数，再在单位根上作有限傅里叶反演得到平面方程高度界。
 
 - [**R2119-a-growing-matching-on-completely-split-primes-beyond-height-five-fourths**](results/R2119-a-growing-matching-on-completely-split-primes-beyond-height-five-fourths.md) 已证明。对任意固定 ε>0，若 H≥p^{5/4+ε}，原自由比值强制在同一个双切域完全分裂的不同素数与不同极化间存在幂规模匹配。设 t=liminf(log_p H−1)>1/4，匹配数指数下限至少 min(1/2,2t/3,2t−1/2)，故 t≥3/4 即有半次幂。无整性或极点数限制。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-half-power-matching-after-removing-all-nonsplit-ordinary-products**](results/R2119-half-power-matching-after-removing-all-nonsplit-ordinary-products.md) 已证明。原双切域中至少 p^{1/2−o(1)} 个不同极化的新商匹配同样多不同素数，非全分裂处只有一个换位乘交换的分解群，完全没有非全分裂普通可分解纤维。非全分裂普通匹配必须超椭圆且 q≥p²/4。无穷处占固定高度比例时模 p 次幂秩亦保留。整与非整、极点任意多均有整数秩及素数匹配。
 
-- [**R2119-the-first-transverse-slot-in-a-quotient-of-four-marked-theta-values**](results/R2119-the-first-transverse-slot-in-a-quotient-of-four-marked-theta-values.md) 已证明。在环面二挠标签 c 的位置，四个标记构成的 W_{b,a,c}/R_{a,c} 共用短方向的整段椭圆级数。消去后，首项深度按上特征第三位为零或一分别恰为 l₂/2 或 l₁/2。有限极点和无穷处都成立，后者允许模长固定。
-
 ## 当前缺口和工作文件
 
-只控制匹配位置和个数。高度可小至 p 的常数倍，完全分裂素数还可支撑单个任意深的超椭圆零值。须找出这些深度之间的实际算术联系。
+共同部分已计入特殊纤维的分支碰撞，但单个零值的超大额外重数仍可落在完全分裂的乘积素数上。低高度时误差也可大于主项。
 
-由整化单个标记按 j 取范数，直接控制两个不同标记之商的平面方程高度，定量估计高原高度下完全分裂处的总质量。
+利用同一范数给出各标记目标 j 值的总高度和碰撞素数去重界，再考查这些目标对固定标记评价的约束。继续从不同标记之间的符号关系降低低高度误差。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
