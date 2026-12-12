@@ -819,6 +819,12 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
                                         import r940_repair_the_fifth_sphere_affine_metric_witnesses_by_a_three_coordinate_world_field_that_fixes_its_whole_hard_cylinder as nonlinear_world
                                         aff=list(directory.rglob('terminal-chord-preserving-complete-affine-metrics-of-the-actual-fifth-sphere.json'))
                                         if len(aff)!=1:raise ValueError('the actually attained complete affine fifth movie is required')
+                                        if config.get('repair_the_attained_changed_initial_fifth_surface_with_separate_geometric_limits'):
+                                            import r940_correct_the_two_sided_curvature_and_hard_waist_contacts_of_the_attained_variable_initial_fifth_sphere as geometry_fix
+                                            physical=list(directory.rglob('nonlinear-fifth-world-beyond-both-affine-and-conformal-endpoint-windows.json'))
+                                            induced=list(directory.rglob('true-nonexpanding-initial-fifth-sphere-and-its-full-time-supporting-plane-physical-metrics.json'))
+                                            if len(physical)!=1 or len(induced)!=1:raise ValueError('the completed nonlinear scene and changed initial metric are both required')
+                                            return geometry_fix.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],grid,contact,r,out/'separated-geometry-on-the-new-initial-metric',merit)
                                         resolved=nonlinear_world.run(parent,trials[0],runs[0],applied[0],aff[0],grid,cylinder,contact,r,out/'nonlinear-world-with-fixed-waist',times,merit,config.get('affine_parent_cap_for_spatial_step','1.06-slack'))
                                         if config.get('release_the_initial_fifth_surface_with_nonexpanding_supporting_plane_controls'):
                                             import r940_release_the_true_initial_fifth_sphere_without_enlarging_its_diameter_by_supporting_plane_contractions_and_fit_every_time_against_its_induced_metric as joint_initial
