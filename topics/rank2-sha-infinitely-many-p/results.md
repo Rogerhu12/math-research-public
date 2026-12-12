@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2587（A centered residue of one original Hermite square recovers the exact quadratic central value）**。各大 $q\equiv1\bmod12$，真实二次扭中央数 $|b_q|$ 恰为 $k(\mathrm{Frob}_q\lambda/\lambda)u_{(q-1)/2}(C)^2$ 模 $q$ 的居中剩余绝对值。Hasse 与单位根抵消，破凸给 $|b_q|<q/2$。任意深度 $h$ 用至多 $(2h-1)(q-1)/2$ 权的实际导数消普通周期，深度二无需破凸。[完整证明](results/R2587-a-centered-residue-of-one-original-hermite-square-recovers-the-exact-quadratic-central-value.md)。
+
 - **R2586（Exact growth of the usual two-primary group over locally cyclic multiquadratic fields with every rational twist clean）**。构造每处局部次数至多二的无限多二次 $H_\infty$，$E(H_\infty)=E(\mathbf Q)$，原曲线及一切对应有理二次扭的通常二主部都零，六素数块前缀 $H_t$ 上 $v_2|\Sha|=(6t-3)2^t+4-2t$，层间限制单，显式不变二阶子空间维数 $2(5t-1)$，首层已是全群。[完整证明](results/R2586-exact-growth-of-the-usual-two-primary-group-over-locally-cyclic-multiquadratic-fields-with-every-rational-twist-clean.md)。
 
 - **R2585（Free Selmer torsion and exact division over an arbitrary regular abelian base）**。正则分裂处分歧的任意有限阿贝尔 $r$ 底域群 $G$ 指数 $r^m$，另加单素最优角度。$s_r\le r-2$ 时从第 $m$ 层起每加 $j$ 层，通常 Selmer 的 $r^j$ 挠为 $(\mathbf Z/r^j)[G]$ 自由模秩 $2s_r$，恰是核限制的核。点格不增，限制像为 $r^j$ 倍，约化主部全部长度显式。所有充分大 $r$ 从第 $m+\lceil\log_r s_r\rceil$ 层起亦成立。[完整证明](results/R2585-free-selmer-torsion-and-exact-division-over-an-arbitrary-regular-abelian-base.md)。
