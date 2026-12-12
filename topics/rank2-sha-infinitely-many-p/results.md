@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2419（Factoring the native generator gives exact division above the native depth and a uniform bound on the diagonal）**。本征反圆分深 $j$、tame 深 $i\ge j$ 时实际顶范数核被 $(\sigma-1)^{r^j}$ 杀，长度至多 $2s r^j$。$i>j$ 时 $N_H=r$，$i=j$ 时 $rN_H=r^2$，损失与深度无关。[完整证明](results/R2419-factoring-the-native-generator-gives-exact-division-above-the-native-depth-and-a-uniform-bound-on-the-diagonal.md)。
+
 - **R2418（The ordinary anomalous moment and the two reductions of actual rational points）**。对所有大分裂 $r$，$a=v_r(q-1)$、$b=\max\{j:E[r^j]\subset E(\mathbf F_q)\}>0$，$d$ 为两固定有理点模 $r^b$ 约化行列式赋值。令 $t$ 为原主部长度，可无穷。则 $\min(v_r B_2,a,t+2b)=\min(t+2d,a,t+2b)$。若约化满秩，读到原长度截至 $a$，无须正则辅助。[完整证明](results/R2418-the-ordinary-anomalous-moment-and-the-two-reductions-of-actual-rational-points.md)。
 
 - **R2417（Two integral Euler corrections and the quaternionic quadratic moment at every regular conductor）**。证明两素导子真四元环类和与 CM 标记行列式的平方比较在整个整群环中只差单位，平凡局部方向的 Euler 修正恰补幂等元分母。对任意正则 $q$ 设 $r^a\mid q-1$，若原主部无限则 $v_r(B_2(q))\ge\lceil a/2\rceil$，且 $a>(2c+2)t$ 时至少 $a-t$，其中 $c,t$ 为原余秩与约化长度。有限时 $a>2t$ 的精确取等 $v_r(B_2)=t$ 由两点障碍不退化判定。[完整证明](results/R2417-two-integral-euler-corrections-and-the-quaternionic-quadratic-moment-at-every-regular-conductor.md)。

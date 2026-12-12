@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d57732a5612620e30dcc3e4d3d91cc2637793912
+最近读过的提交：590d077e751fbed3383a572e4e217bc8e6ba2c53
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391、R2409 所有大素数 $r$ 正则周期的最小赋值为 $s_r$，等价�
 
 ## 新增数学结论
 
-### R2417：Two integral Euler corrections and the quaternionic quadratic moment at every regular conductor
-
-证明两素导子真四元环类和与 CM 标记行列式的平方比较在整个整群环中只差单位，平凡局部方向的 Euler 修正恰补幂等元分母。对任意正则 $q$ 设 $r^a\mid q-1$，若原主部无限则 $v_r(B_2(q))\ge\lceil a/2\rceil$，且 $a>(2c+2)t$ 时至少 $a-t$，其中 $c,t$ 为原余秩与约化长度。有限时 $a>2t$ 的精确取等 $v_r(B_2)=t$ 由两点障碍不退化判定。[完整证明](results/R2417-two-integral-euler-corrections-and-the-quaternionic-quadratic-moment-at-every-regular-conductor.md)。
-
 ### R2418：The ordinary anomalous moment and the two reductions of actual rational points
 
 对所有大分裂 $r$，$a=v_r(q-1)$、$b=\max\{j:E[r^j]\subset E(\mathbf F_q)\}>0$，$d$ 为两固定有理点模 $r^b$ 约化行列式赋值。令 $t$ 为原主部长度，可无穷。则 $\min(v_r B_2,a,t+2b)=\min(t+2d,a,t+2b)$。若约化满秩，读到原长度截至 $a$，无须正则辅助。[完整证明](results/R2418-the-ordinary-anomalous-moment-and-the-two-reductions-of-actual-rational-points.md)。
+
+### R2419：Factoring the native generator gives exact division above the native depth and a uniform bound on the diagonal
+
+本征反圆分深 $j$、tame 深 $i\ge j$ 时实际顶范数核被 $(\sigma-1)^{r^j}$ 杀，长度至多 $2s r^j$。$i>j$ 时 $N_H=r$，$i=j$ 时 $rN_H=r^2$，损失与深度无关。[完整证明](results/R2419-factoring-the-native-generator-gives-exact-division-above-the-native-depth-and-a-uniform-bound-on-the-diagonal.md)。
