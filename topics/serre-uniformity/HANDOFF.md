@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：6d2bb6ede18443f4ba5fd8c79f02c353e5cb941e。
+最近读过 README 的提交：8e29e55b77a1782a5004e3fc41f07a121b8c73ac。
 
 ## 近期已证明
+
+- [**R2119-one-common-four-point-halving-torsor-for-the-two-rational-companions**](results/R2119-one-common-four-point-halving-torsor-for-the-two-rational-companions.md) 已证明。正号三分点与负号有理点在二挠识别下有同一二分 Kummer 类。四个半点组成相同 Galois 集，恰为显式四次式 W 的四根；两者同时可二分当且仅当 t 落在同一个四次有理映射的像内。
 
 - [**R2119-independent-cubic-radicals-of-one-raw-profile-over-all-abelian-fields**](results/R2119-independent-cubic-radicals-of-one-raw-profile-over-all-abelian-fields.md) 已证明。单个原始剖面的 z_i 同一标签上，任意预先固定的互异正整数 d 给出 W(z_i^d) 在标记域合成全部阿贝尔数域及固定 M 后仍模立方独立。利用十六次根和 ≥32 个分支点，再以 Cartan 负号排除中心扩张；真极点却全部局部分裂。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-excluding-every-positive-sign-transposition-for-individual-odd-all-distinct-marks**](results/R2119-excluding-every-positive-sign-transposition-for-individual-odd-all-distinct-marks.md) 已证明。每个全异标记的两图比值在 K 分裂而二挠为对换时都是单位，普通及超奇异均成立。用固定椭圆投影与其共轭的提升深度相等，并用特征向量排除交换两平面上同时奇。加权族全高度的半次幂秩只余 F 全分裂和负号对换两类。
 
-- [**R2119-all-distinct-mark-rank-in-the-binary-standard-representation**](results/R2119-all-distinct-mark-rank-in-the-binary-standard-representation.md) 已证明。用全异标记中指定二挠标签所在的坐标赋权 (1,2,−3)。在 F 的赋值向量上任意高度保留 M p^{−o(1)} 的秩，完全排除含三循环的分解群。有限处只须固定一个覆盖至少三分之一质量的环面标签；无穷处原行列式只乘非零整数。
-
 ## 当前缺口和工作文件
 
-所获扩张并未与原曲线分点域的任何必然包含关系冲突。需找出模来源强制其落入受限扩张的机制，或独立限制其分歧。
+二分扭子虽固定于一对伴随曲线之间，但各剖面的四次式仍随 t 变化，不能由单个覆盖的有限性得到一致性。
 
-比较 r 与 z 两组乘法下降的范数和共同分歧，处理两组旋转都降到一维的可能。
+完成旋转模维数一和二时的三次扩张下降并确定局部分歧，然后尝试迫使个别高次幂。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。

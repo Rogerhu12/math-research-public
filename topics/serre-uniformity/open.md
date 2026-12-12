@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-one-common-four-point-halving-torsor-for-the-two-rational-companions**](results/R2119-one-common-four-point-halving-torsor-for-the-two-rational-companions.md) 已证明。正号三分点与负号有理点在二挠识别下有同一二分 Kummer 类。四个半点组成相同 Galois 集，恰为显式四次式 W 的四根；两者同时可二分当且仅当 t 落在同一个四次有理映射的像内。
+
+二分扭子虽固定于一对伴随曲线之间，但各剖面的四次式仍随 t 变化，不能由单个覆盖的有限性得到一致性。 完成旋转模维数一和二时的三次扩张下降并确定局部分歧，然后尝试迫使个别高次幂。
+
 [**R2119-independent-cubic-radicals-of-one-raw-profile-over-all-abelian-fields**](results/R2119-independent-cubic-radicals-of-one-raw-profile-over-all-abelian-fields.md) 已证明。单个原始剖面的 z_i 同一标签上，任意预先固定的互异正整数 d 给出 W(z_i^d) 在标记域合成全部阿贝尔数域及固定 M 后仍模立方独立。利用十六次根和 ≥32 个分支点，再以 Cartan 负号排除中心扩张；真极点却全部局部分裂。
 
 所获扩张并未与原曲线分点域的任何必然包含关系冲突。需找出模来源强制其落入受限扩张的机制，或独立限制其分歧。 比较 r 与 z 两组乘法下降的范数和共同分歧，处理两组旋转都降到一维的可能。
