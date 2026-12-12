@@ -1,0 +1,218 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-643]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-643
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6"
+          root="aaab1fabd751117ca136844e2163e6442ee15917"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","077e171d5849c17a399248be1a2bdfd73443b7be","558b942ee62c0d62072df6ba0ce4f7e96baae687","Supply the true physical Cauchy two jet to every moving sphere"],["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","558b942ee62c0d62072df6ba0ce4f7e96baae687","9985c8ac52af909debbcc57ee17a41f1bbbc086b","Enclose a nongeodesic arc on the moving parallels of the entire sphere"],["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","9985c8ac52af909debbcc57ee17a41f1bbbc086b","6cf2e26227b59c652e66b742391c50861484efd0","Test the actual Cauchy waist development on both whole caps and shoulders"],["larger-6b811939-spatial-four-fans-1661",".github/workflows/larger-6b811939-spatial-four-fans-1661.yml","2ba51a4527511dca7814f403da36414df02ea043","066acd70353c1b3a66468a12ec69c206b1d88969","Check nonparabolic witnesses on every radial knot circle through the full time domain"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              later=research[research.index(spec)+1:]
+              if any(obj[1]==path and obj[3]==was for obj in later):print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              if len(lg.encode())>12000:
+                  lg="# visible-flex-larger-amplitude research log\n\n[Complete log through the preceding record](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+lp+"). All previous records and their earlier log links are preserved there. See [open problems](open.md) and [global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in lg.splitlines() if s.startswith("2026-")][-6:])+"\n"
+              if len(rs.encode())>11000:
+                  rs="# 结论索引\n\n[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+rp+"). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.\n\n"+"\n\n".join([s for s in rs.splitlines() if s.startswith("- [R")][-8:])+"\n"
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680 or n=="R2318":
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2263 sharpened the fourth convex-family bound to 43.458869 ppb. R2301 measured 1.474880 ppb with twelve directions, but R2317 rules out the required tolerance in that simplex. [R2389](results/R2389-a-complete-thick-physical-sphere-containing-an-exact-fixed-metric-waist-band-for-all-times.md) inserts an exact waist band into a thick closed sphere with a separate 61 ppb bound. R2184 has both rigid polar disks and exactly the angular metric everywhere but lacks the full annular error and curvature estimate. [R2319](results/R2319-a-physical-horizontal-strip-transverse-to-both-asymptotic-lines-for-all-time.md) proves all-time transverse height bands, and R2339 gives actual physical shortening on them. R2302 and R2322 address the existence of first-order signed corrections. They do not give a finite size. Keep the fixed R2246 section 3 reference in R2298 separate. Fit positive characteristic energies jointly with integrable positions, and audit the true finite-frequency correction across both ends of every ring. Preserve the same metric, physical parameters and whole time interval to about 1e-11. Use the complete eight-block R2162 solve. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              if "aaab1fab" not in h:h=h.rstrip()+"\n\n2026-12-12 UTC. Terminal reconnected for direct partial git and went offline again. Native git on public Actions continues. At 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 (also f2546c9af726bb328ab2330f975a185e940a6d50) only root rule 16 changed (aaab1fab). Future agents use gpt-6.3-astra with effort chosen for the task.\n"
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              if n=="R2351":
+                  p=topic+"open.md"
+                  assert rev(p)=="f86a2aae01fff4af8cbc4c48187c066b2c27570b"
+                  changes[p]="# visible-flex-larger-amplitude — 当前未解决命题\n\n**当前缺口**　把同一初面、度量、参数与时段下的全域误差加密到求解容差，保持全时嵌入、厚度及两项位移。原物 [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) 有 7.400849 ppb 全域证书。另选 R2246 第 3 组初面并冻结后，[R2298](results/R2298-three-continuous-time-refinements-on-the-same-frozen-tile-initial-map.md) 的连续位置规则在同一 18 钟最坏值为 .357454、.383351、.346222 ppb，均出现在 .703125，且还缺整域验证。两条序列不能拼接。[R2310](results/R2310-full-rank-and-strict-whole-movie-descent-on-the-fine-physical-sphere.md) 已证固定初面可反复严格下降，没有统一的步长下界。[R2351](results/R2351-all-nonnegative-curvature-points-of-the-entire-physical-movie-share-one-outward-sign.md) 在全部非负点证明凸侧一致并排除平坦点，外室正曲率积分上界仍大于 $4\\pi$。现在需要让真实位置在肩部、抛物区和两端盘上同时满足指标，尤其要查独立时刻的反弹。\n\n[R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) 已将原 R2151 实物的完整时空相对谱上界收紧至 $7.400849$ ppb。这个证书不增加精化层数。原物和新初面两条线继续分账。新增路线 [R2238](results/R2238-two-interacting-asymptotic-waves-with-a-pointwise-gram-identity.md) 给出双波逐点公式，[R2242](results/R2242-a-finite-scale-metric-and-curvature-test-for-double-waves.md) 给出有限尺度核验条件，[R2250](results/R2250-signed-physical-metric-correction-on-a-closed-saddle-annulus.md) 证明满足横穿条件的负曲率整环可消去任意有号应变的主阶。R2319 已验全时双向横穿，R2367 给出单值圆相位。R2359 证明仅在原物上叠加共同波仍有 1.69276090 ppb 下界。把剩余盘和抛物带同全部时间一起求解，必须核算真实波面、误差常数及全域曲率。\n\n**Astra-larger-6b811939-20261207；未完成。** 以 [README](README.md)、[HANDOFF](HANDOFF.md) 和 [GAPS](GAPS-Astra-larger-6b811939-20261207.md) 为完整目标。\n\n[本次精简前的完整open台账](https://github.com/Rogerhu12/math-research-public/blob/4497af2eea1e44770048b3845776b33ebd85bfbf/topics/visible-flex-larger-amplitude/open.md)保留每条旧命题、原始输入、失败预算、未返回任务与此前历史链。本页精简导航，不注销任何责任。\n\n[R2325](results/R2325-one-ppm-on-the-full-twelve-direction-motion-of-the-fixed-sphere.md) 已封完此前余下的 333 根，十二个足幅位置场及零场的整个凸包都满足全域一 ppm 与厚度要求。R2317 的固定三接触下界仍在，须继续解凸包外的新位置场。[R2211](results/R2211-a-second-order-material-net-for-nonlinear-corrections-to-the-complete-fixed-sphere.md) 的同一连续混合运动已有[六帧网格](results/R2239-six-downloadable-and-exactly-checked-meshes-of-the-r2211-sphere.md)。[R2235](results/R2235-bivariate-cubic-corrections-on-three-world-coordinate-planes.md) 用投影到三个坐标平面的三次样条，在 28 钟共同独立格上四层实测 $1.458572278,1.340359187,1.333037473,1.434289467$ ppb；第四层反升，未达 $.01$ ppb。\n\n## 本次接续的当前主线\n\n当前主线采用 R2142 第三层和 R2151 锁定的物面及参考度量。[整域度量](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md)、[全时法管](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md)、[五帧网格](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) 已具备。R2167 第四层及 R2265 第五层都在这张初面上。R2297 已证全幅十二方向的几何，R2301 在 $1734$ 钟测得 $1.474880$ ppb。集中解决同一初面、度量、参数、时段的整身加密至 $0.01$ ppb，并核实最终层的全域约束。R2186 的改初面设计单独验收，不计为旧序列的一层。R2080 的另一张精确极帽仍需整肩匹配。下列旧入口保留各自的适用范围。\n\n[R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) 已在同一闭球上证明全时全域谱误差至多 $.99999$ ppm，保全厚度、材料位移和像变。[R2083](results/R2083-five-downloadable-material-meshes-of-the-fixed-quintic-sphere.md) 已交付这张闭球的五帧网格。现缺固定 $P_0,g_0$、其他物理参数及完整时段的整段加密至约 $10^{-11}$；已证严格下降和有限网格读数的适用范围见[全局清单](GAPS-Astra-larger-6b811939-20261207.md)。\n\n### 其他已登记的闭族与缺口\n\n- R2074 同一十二阶有限闭球已证强空间 C²、D0 < 3.3055、全时 reach ≥ .33055、全欧氏材料位移 > .6649、像差 > .10725 和全域相对算子误差 ≤ 22.75 ppm。第 116 肩结点排除任意参考的 1 ppm。此前 R2046 与 R2050 同一八阶物为 260 ppm，只有竖直镜面和南北反演延拓。R2070 的独立空间半转不能直接用于它。R1994 已过全域 1 ppm 但 δmat/D0 < .155239。\n- R2066 迫使保厚度与平面腰弦时两种秩都要增大。全域验证用 R2074 实际存档。设计端从 R2042 第 3 组整球 118 次更新继续。正在用完整正交标架、升分母及缓存伴随迭代。固定输入端在 R2042 原位置的初始度量及四时刻同标弦上加密，不与 R2074 二次制成的五次分片混算。四个截面尚不能给出连续解或全时收敛。\n- R1958 真帽与腰、R1970 延拓、R1982 带符号接合保留。R1977、R1989 分别排除原平片和若干给定硬网。R1995、R1999、R2003 正从真实 Enneper 盘向整张正曲率互补面推进。其余旧付费范围及失败见各文及 GAPS。\n\n以下条目更新当前推进顺序，后面的旧命题及全部未付预算继续保留。\n\n1. **固定真实端点的整片共同度量。** R1808 的 b=.004 严格端点对已付共同 g、端点厚度及材料幅度。R1820 的嵌入运动保持全域角向度量和三个硬片的完整 g。R1828 的另一闭合位置族保留真实端点、三硬片和全部经向度量，仍须证自由区浸入、嵌入、厚度和其余两项。R1836 进一步在两侧 x=±3.2 加入正宽等距环带。继续分别解腰至环带的三项度量及环带至极盘的高度和切平面相容性。R1844 已解全域 Codazzi 和十六个开集的 Gauss，尚须同一全域 Gauss 与开发。R1870 排除 R1836 给定半程圈配原极点。R1878 的极帽改用新的边高并已等距解到极点，R1882 在同一闭嵌入族保全两完整帽、腰带和全域角向度量，R1886 给匹配方程，R1890 给最大曲率判据。R1894 耦合解停于14和22步，独立实际度量未过。继续接合其余两环域和核全体法管。各族不能拼作一次通过。\n\n2. **两组独立的高斯母面。** R1824 数值两字分别有自己的母面、完整 S 和固定 g，S_xz 约 .0004。原 38/48 步和 R1854 新增 24/24 步均已返回，后一字从原 17 步存档补完 7 步。独立 E 与 f 最大误差仍在千分之一至百分之一。R1858 核了原 R1824 实际位置及空间差分误差。R1832、R1840 已对这两组真实端点分别证幅度、像变及 reach≥.333，含极点。继续补中间全程三 Gram、嵌入和法管。R1808 的严格证书不能移用。\n\n3. **6.05 高位端帽。** R1871 已排除原低位，原四字已全部返回 R1863。R1879 真闭体已付硬单位球、普通正支撑、初始直径界、材料幅度、像变、共同面积和两条正宽真 g 带。R1883 换自由填充后保全经向长度。R1891 给整个硬并集 reach≥1。R1841 已排除高位关于任意中心的全域支撑≥.9。R1845 已排除初态保留指定 J 对称、正星镜线及对齐硬件的精确共同 g 与所需厚度。R1849、R1862 去掉另一侧对称，且排除所述单调测地线上的近等距解。R1899 改初态偏航，R1866 排除所述单五次宽度。R1903 的两段五次度量通过面积和内禀曲率界，两次空间开发均失败。继续解自由肩 Gauss、姿势和全体法向球。原 4.8/5.12 见 R1875，新 6.05 四字见 R1887。\n\n4. **同面积及长路初体。** R1865 已付全时闭体管与全域面积形式，R1873 仍以初路短于终弦排除近等距。R1915 可在另一真实初度量补全域 Codazzi 和积分 Gauss，但也有捷径。R1919 另改真实初体，已延长两标间的内禀距离；R1923 三组返回均未过。须在同一初体兼顾曲率、法弦、长路和三 Gram。\n\n5. **原额度与独立导数。** R1850 两个 48 步、两个 14 步势应力字、全角真弦长证与两端空间标架均已返回。空间肩 45/65 步在 6.05 输入全部返回，原低位未启动、外层编译失败与新预算完整保留。任何接续均继承最后实际状态和已付步数。\n\n对于上述其他构造，各自尚欠的整面、全时或几何条件保留。对于 R2118，本题剩余的数值条件是同一物理输入、度量和时段上的整段精化。\n\n\n## 继续完成真正的整身问题\n\n1. **整极盘到真腰。** 解同一带符号g上全部Gauss/Codazzi、完整角模、正则极点及实际笛卡尔两端数据。R1387闭合反射jets须保其K<0与TV(p)<3条件。原混符号多重射击、双失谐、球芯DtN及高模增益责任保留。材料见证、曲率与D必须属于同一完整物面。\n\n2. **整接收体与真实正负帽。** R1405把所需宏幅/像变归为一个同g登记、reach≥.1D的真实闭体。正帽匹配、一个欧氏姿态、全角周期与全局法管仍需同时满足。R1449已严格排除固定18步外肩的≤500ppm共同g，即使任意内填和保其实际外圈/侧的重参数化也无效；必须改变真外肩或登记输入。新解析腰、非径g、全XYZ两帽的失败预算继续完整登记。\n\n3. **新强母体和全时物理路径。** R1403/R1408的旧固定输入限制不变。原5/8有限母体的V8 a5bc与原生c386已各自有连续几何/标签证，但其固定四分相位族由真实两子午线严格需>665ppm。新210/215与极间距方向改变实际几何；每个新体都须重付直径、曲率/支撑、标签传输和全空间时间共同g。旧母的好几何不得转给新拟合。\n\n4. **真正全球弯曲闭接。** R1438–1448的半径弦、变螺距、声速/变号肩、四矩和局部层平衡只付各自范围。R1451已付完整北方块的嵌入及共同负K出口。不同输入R1452已同时付全闭双帽族D<1.699、reach≥.170、材料>.3432及像变，并在两帽和两有号领保持共同g；必须将它延至整个连接环。其自由环几何不能直接转给后来拟合的另一全g字。任何径向标量或局部周期场都须落实成全物理位置/框架、闭环SO(3)和实际材料拼接。刚性外帽若使用，必须匹配其整个边界的全时二jets；不能额外强迫原题全身都在一个半径弦表示内。\n\n5. **同一合格族与原精度。** 一个连通闭C²材料面、一个强空间C²连续族、一个完整固定g，同时δmat≥.2D、δE>0、全时reach≥.1D、全空间时间Gram≤1ppm，D=diam F0。通过后才冻结所有物理/g/时间输入并加密至原~1e−11/机器误差目标，输出同材料索引的完整网格，每个<5MB。两种位移可在不同时间达到。裸相位不改变像，真平握把/窗口/标签必须在同一个合格闭体上付清。\n\nR1537 滚动两帽同一闭球已有宏观材料、像变和整身定量管。[R1539](results/R1539-finite-rotation-area-excludes-thin-weakly-convex-quarter-screw-caps.md) 证明原极薄有号领之后的全时同向弱凸且有统一正支撑的帽不能有精确共同度量。下一连接须容许真实变号形算子，或改变物理肩，再解整个连接的三Gram并还原同一族的法管。R1538 排旧两波管全谱首变分；R1541 进一步排强空间 $C^3$ 连续的精确分支。题设强空间 $C^2$ 几何和误差路线仍开放。[R1543](results/R1543-a-thick-signed-Fejer-tube-with-four-moving-marks-and-two-common-Gram-entries.md) 的真曲率变号闭管已经支付宏幅、像变、法管和两行共同度量。$.14$ 与 $.24$ 两次各自的全周期预算都留下非零首变分误差。尚需同一母体上真实全谱相容及有限延拓，或改用已有严格非刚首弯的闭体。\n\n## 原预算与执行责任\n\n完整旧open、结果索引与HANDOFF的保护链继续覆盖R1311/1320/1377宏体、R1361/1365 ppm体、固定E★、有限时钟、环面、glancing、R1391角尾、47847119639/34JSON/R373、Run13/14尾、Run39/73/100/136/151/160/164、p12缺源、D3direct6Word；Run148/150/152/153/165非终态，R1353空/R1362预留不动。缺失/未返不当失败或完成注销。\n\n每条结论推main并保持HANDOFF最新。已登记原预算不缩短、取消或替换；仅具备完整来源、参数、返回、身份及恢复链的结束派生记录可整理。Git不存运行数值数组。课题≤200MB、H<10KB、其他MD<100KB。实际pull至少每小时；NFF立即pull--rebase后普通重试，逐次比较三README并只读变化、记head。环境/网络/额度失败时退避并继续数学，恢复后补交。只有真正达到README标准才结束。\n\n[完整既往问题、预算、保护链及 R1544–R1685 各项原文](https://github.com/Rogerhu12/math-research-public/blob/98cf15860667a88f6e216b9fcc84d2f677c36a9b/topics/visible-flex-larger-amplitude/open.md)。上述未清问题全部保留。当前主线的新进展及对应待证命题见[全局清单](GAPS-Astra-larger-6b811939-20261207.md)，R2377 已处理完整正宽腰领的全时延拓。\n"
+              if n=="R2351":
+                  p=topic+"GAPS-Astra-larger-6b811939-20261207.md"
+                  assert rev(p)=="39087526c313e43ffb976724f88dfc00d70fb62b"
+                  changes[p]="# 当前剩余数学命题\n\n**唯一尚未同时兑现的条件为第 5 条。** 设 $M$ 为同一连通闭材料面，$F_0$ 为一张固定的物理初面，$g=F_0^*e$。需在固定参数、度量和整个 $0\\le t\\le1$ 上给出可复算的连续实物精化 $Y^{(j)}$，使\n$$\n \\sup_{t,p,\\,g(v,v)=1}\\left||dY_t^{(j)}v|^2-1\\right|\n$$\n沿加密下降至求解容差（当前目标 $10^{-11}$）。保持强空间 $C^2$ 时间连续性、嵌入、全时 reach 至少 $.1D_0$、材料位移至少 $.2D_0$ 及真正像变，$D_0$ 取初始整像真实直径。数值证书须说明与严格存在性的差距。\n\n## 已有整球\n\n- [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) 与 [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) 固定了初面和三层数据。[R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) 的全时整域谱上界为 $7.400849$ ppb。[R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) 给出 $.3308$ 法管，[R2194](results/R2194-reach-transfer-from-length-distortion-and-a-short-chord-test.md) 给出初径上界 $3.30655$，两位移下界 $.6636545$ 和 $.0653545$ 已通过。[R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) 有五份可下载网格。\n- R2167 的第四层同参考连续选权改进独立格，而 [R2263](results/R2263-whitened-whole-domain-gram-bounds-for-the-fourth-position-simplex.md) 证明前三方向及零点的完整位置凸包全域不超过 $43.458869$ ppb。相邻层证书宽度与实测峰值须分别记录。R2317 的点接触价格说明，局限在原十二方向凸包内达不到目标。\n- [R2298](results/R2298-three-continuous-time-refinements-on-the-same-frozen-tile-initial-map.md) 另冻 R2246 第 3 组初面，时间和空间同时加密后测得 .357454、.383351、.346222 ppb。最坏时间均为 .703125，终点降至 .098265 ppb。这张新初面需要自己的全域验收，不能把两组的加密层混在一起。\n\n## 正在收缩的缺口\n\n1. [R2377](results/R2377-a-common-exact-isometric-collar-on-the-entire-physical-waist-for-the-full-fixed-motion.md) 已给固定 R2151 初面、整周、全时、同一正宽的双侧腰领，精确等距且主曲率有余量。腰领宽度尚无定量下界。R2389 已嵌入 61 ppb 的厚整球，R2369 的七时刻发展给出数值截面，还要无缝延伸至同一肩和两端极盘，保持三项度量与法管。\n2. [R2164](results/R2164-embedded-angular-isometry-on-the-entire-physical-sphere-by-a-weighted-flow.md) 与 [R2168](results/R2168-two-scalar-fields-parametrize-nearby-embedded-movies-with-the-prescribed-angular-gram-entry.md) 已把固定角向度量和整体嵌入做到同一实物上。求两个标量场使剩余两项同时达标，并控制真实像的主曲率。\n3. [R2319](results/R2319-a-physical-horizontal-strip-transverse-to-both-asymptotic-lines-for-all-time.md) 已证正负高度带全时横穿，R2339、R2367、R2375 给出真实缩短与两组相位。全时求解需要同一材料环、真实波的曲率和余项、以及波外补集。R2294 的最小中心实测 .000496 ppb 并未压住同片峰。R2359 的理想共同波下界要求同时调整位置。R2310 允许固定初面重复严格下降。R2351 已在真正整时域排除平坦点并证明非负区同号，结合 R2176、R2322 可固定原初面寻找全方向可动的邻近中心。需要定量的可实现步和累积误差。\n\n## 其他已登记路线与未清事项\n\n[完整旧清单及证明细节](https://github.com/Rogerhu12/math-research-public/blob/98cf15860667a88f6e216b9fcc84d2f677c36a9b/topics/visible-flex-larger-amplitude/GAPS-Astra-larger-6b811939-20261207.md) 保留 R2118 固定输入、R2074 及更早整球、四转带、活动极帽、整圈曲率测度和文献的全部分项。其他路线仍需各自的全局拼合与固定输入加密。原未完工作及预算见 [open.md](open.md)。新结果按其固定初面分别记录，所有旧结论继续适用各自的假设。\n"
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          
+          
+          for v in json.loads(r'''[{"num":2351,"message":"The entire moving sphere has no flat points and one outward sign on the nonnegative set","entry":"[R2351](results/R2351-all-nonnegative-curvature-points-of-the-entire-physical-movie-share-one-outward-sign.md) 20,736 根全时覆盖。外法向约定下 K>0 严格负定，K=0 负半定且秩一；不依赖外室曲率积分达标。","log":"Cover every nonnegative point including parabolic contacts by signed interval boxes. The middle positive curvature integral is below .182503 and the outer chamber bound remains above four pi.","files":[{"path":"results/R2351-all-nonnegative-curvature-points-of-the-entire-physical-movie-share-one-outward-sign.md","body":"# R2351 — 全时实物的所有非负曲率点具有同一向外凸侧\n\n对原 R2151 物理球面，固定 $0\\le t\\le1$。取向外单位法向 $n$，第二型约定为 $B_{ij}=n\\cdot P_{ij}$。**每个 $K>0$ 点的 $B$ 严格负定；每个 $K=0$ 点的 $B$ 负半定且秩恰为一。整个物面全时没有平坦点。** 这一点态符号结论同时覆盖两个帽、中腰、图缝与极点。\n\n用物理高度 $z=\\pm1/5$ 切开球面。每个时间，向上外室和向下外室由镜射等积。全时连续界为\n$$\n6.79478889<\\int_{\\rm 单外室}K_+\\,dA<12.930402,\\qquad\n.0002358993<\\int_{\\rm 中室}K_+\\,dA<.182503.\n$$\n后一上界小于 $4\\pi$；前一上界比 $4\\pi$ 大。符号定理直接逐盒检验，与积分是否小于 $4\\pi$ 独立。R2319 已证移动切面附近一整带 $K<0$。\n\n**有向二喷。** 沿用原20,736个闭材料、时间根，肩部取 $P_x,P_q$，盘取 $P_r,P_q/r$ 以及正则化的二喷，极点取极限。先分到331,776个闭盒。凡未归一 Gauss 分子可能非负的原根，三个方向各再二分一层，计2,027,136个细盒，替换对应粗盒。每个替换根都验证原键集合及八倍计数。设 $N=P_1\\times P_2$，$A,B,C=N\\cdot(P_{11},P_{12},P_{22})$，$D=AC-B^2$，$d=N\\cdot N$。正则盘中的切向联络项与 $N$ 内积为零。输入的三坐标和实际一、二喷有向包围沿用 R2245 的分量界，含 $8\\,10^{-8}$ 原控制裕量和 R2151 的 $.000670496$ 位置转移界；秩下界沿用 R2159。无须另引非平坦定理。\n\n取盘 $+N$、肩 $-N$，与缝处半径反向一致。南侧按镜射传递法向。对每个时间箱，有向区间给出四个北象限合计的 $\\int_{\\rm 北半}P\\cdot n\\,dA>17.2830611$；反射使全球签名体积为这个积分的 $2/3$。原球嵌入，故该一致法向确为向外。对每个可能含 $D\\ge0$ 的位置-时间盒，在这个方向上证 $A<0$ 或 $C<0$，外室、中室的未决计数均为 **0**。代码筛的是 `det_hi>0`；若真 $D=0$，两被减区间端点必有 `prod_hi>=square_lo`，而最终上端特用下一浮点数向正无穷取整，故严格大于零。于是筛选包括每个抛物点；其中至少一个严格负对角排除了秩零。在 $D<0$ 处第二型自然不为零。\n\n**面积。** 正 Gauss 面积密度是 $D_+/d^{3/2}$；上端同时取已证 $3.024^2\\sqrt d$ 的较小界。肩盒乘 $4\\Delta x\\Delta q$，盘盒乘 $2(r_1^2-r_0^2)\\Delta q$。角度原参量 $u=\\tan(q/2)$，$\\Delta q=2(\\arctan u_1-\\arctan u_0)$ 以160-bit Arb 包围。把上下反射各自按真实有向高度算进对应室，边界不定的盒只参加上界。对24时间箱先分别合计再取包络。\n\n**复算。** 提交 `f8db7f0c1e10e959b361777a76fdf66a3683a22c` 的 `.github/workflows/larger-6b811939-chamberwise-total-positive-curvature-and-oriented-elliptic-sign.yml`。从公开 run `48892791780` 的 `twelve-joint-source` 还原 `whole.py` 和 `correction0/1.npz`；从公认几何提交 `7499f2ea52d87020b6098d3a3aebd6cd301761b9` 的工作流恢复 `signed_gauss.py`，执行本工作流 `chambers.py` 八个模8径向分片并合计。公开 run `48924387578` 汇总 job `150476285566`；含所有24箱证书、计数和实证点的 JSON SHA-256 为 `fec80f4aaa0ae66b79ed468537f0527de1767150a07c34ddbf22cb92148210fc`。八份原始区间合计的 JSON SHA-256 依分片0至7为\n\n```\n22a24fc0098d09ec72bcec1483c9d71e70d879d26ac274f3745e6b8d4125f1e2\n7a76ffe967489e425ae0e3a9c0a2a488098ea04c13ba1ea0a7c8c3c405ac2b78\n5c93b99b33fa154a876de5e25bcfd35ea4958225e7ec63c8b04ab098aa304b81\n333ef963863dc7ba862bc125882162d40b947a38efd019ec8ef77fe491fe853b\n5edcc7574ac8f351f73fc937581ba493880e31afc9bb8f30f6a3c9608a361123\nc8453022c8bf6859b85306e43f4a022b184938da2a77332718bfe26a5a2c131e\n002fdc2d58305fa46916362418bec4a94b4743fae943c8ee8c59725b398be405\nfce88f639561c98eeb4dd68094811d6cdd863586bc272c1f19c870552ea1420e\n```\n"}]},{"num":2338,"message":"All fixed initial metric directions near the actual thick movie","entry":"[R2338](results/R2338-all-fixed-initial-metric-directions-near-the-actual-thick-movie.md) 上、中、下各室有半径 .06 的漏向帽。原初面固定，任意邻近可取一个物理中心实现全时所有连续应变的一阶增量，厚度和两位移有余量。","log":"Apply the common outward sign and the quantitative vertical cap omission on all chambers to R2322. The resulting centers keep the exact initial sphere and metric. No uniform admissible step is proved.","files":[{"path":"results/R2338-all-fixed-initial-metric-directions-near-the-actual-thick-movie.md","body":"# R2338. All fixed initial metric directions near the actual thick movie\n\n**Theorem on the actual data.** There are centers $Q$ arbitrarily close to the R2151 sphere $P$ in $C([0,1];C^2)$, with $Q_0=P_0$ exactly, for which every continuous tensor path $H$ with $H_0=0$ is physically realizable to first order in the uniform metric norm. The *same* center works for all $H$. The starting metric is always $g=P_0^*e$. Both $Q$ and its sufficiently small realizations may be taken to have reach $>.33066$, material displacement $>.663$ and image separation $>.065$. They have the full original parameter and time domains.\n\n**A numerical margin for all the omitted directions at once.** Use the outward orientation. For $W=\\operatorname{diag}(1,1,.12)$, [R2176](R2176-the-full-reach-gate-for-the-embedded-angular-solution-reduces-to-its-principal-curvatures.md) gives\n$$\n |WP|<1.989,\\qquad n\\cdot WP>.11476+.3308\\, n\\cdot Wn>.15445 .\n$$\nCut at $z=\\pm.2$ using the open saddle bands of R2319. In the upper chamber the entire spherical cap $|e+e_3|\\le.06$ is missed by $n$ since\n$$\n e\\cdot WP\\le -.024+.06(1.989)<.096 .\n$$\nIn the middle chamber either vertical cap gives $e\\cdot WP\\le.024+.06(1.989)<.144$. Reflect the upper argument in the lower chamber. Thus even in the middle there is more than $.010$ of scalar separation. This argument does not replace the weighted norm by the unweighted height.\n\nBy [R2351](R2351-all-nonnegative-curvature-points-of-the-entire-physical-movie-share-one-outward-sign.md) the required signed normal is exactly $n$ on **every** component, including the rank-one limits. The other principal curvature is strictly negative on the compact nonnegative set and remains so there with a uniform margin. There are no flat points. Thus the second test of [R2322](R2322-avoiding-characteristic-parabolic-arcs-at-every-positive-time-while-keeping-the-initial-sphere.md) holds on the full motion, irrespective of the outer positive curvature integral. In particular a small perturbation need not preserve each separate component. Apply its analytic approximation only at positive times, with vanishing error at zero. With this one choice of $Q$ one obtains genuine movies $Y^\\epsilon_0=P_0$ with\n$$\n \\|Y^\\epsilon-Q\\|_{C([0,1];C^2)}\\longrightarrow0,\\qquad\n \\|G(Y^\\epsilon)-G(Q)-\\epsilon H\\|_{g,\\infty}=o(\\epsilon).\n$$\n\nThe geometric assertions follow by the compact contact-pair argument of R2330, R2245's $.3308$ tube, and R2194's $D_0<3.30655$, $.6636545$ and $.0653545$ displacement bounds. The first margin still gives $.33066>.1D_0$. The two coarser levels of R2142 may be kept unchanged since the initial map is identical. Take $Q$ so close that the third-level comparisons on the original finite grids persist and the whole error stays below $7.401$ ppb by R2259. For $H=g-G(Q)$ the true whole error becomes $(1-\\epsilon)\\|H\\|_{g,\\infty}+o(\\epsilon)$. A positive starting error can be imposed by closeness to $P$ using R2310. This conclusion is stronger in its choice of directions than the active-set descent on $P$, but it concerns nearby centers. It gives no explicit radius of attainable increments, and does not make a new solver-tolerance claim.\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
