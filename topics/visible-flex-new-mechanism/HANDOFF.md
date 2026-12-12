@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：f3f00750437c2d125c07b13277e702f652ecd21a。
+最近已读公开根与本题 README 的提交：1afe032f143cf22dd66f55fb14dc5db065099b87。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -30,7 +30,7 @@
 
 [全时十六隙764 ppm](results/R940-one-thick-closed-sphere-motion-on-sixteen-cubic-time-intervals-at-764-ppm.md) 整段三次共实际中面，1256107747叶无余。D₀<2.986404、管≥.298648、末邻域双宏。与914 ppm不同g；待真网、同靶1 ppm及精化。
 
-[冻结混合整时44次](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#keeping-the-same-mixture-through-degree-44-with-a-separate-polar-angle-and-time-test-on-the-waist) 515时同格676.70→638.17→629.61 ppm，最大焦1.01534→.99427。续整时高阶、加极点守卫，须精确恢复依赖边系数。
+[十九控全联改](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#reoptimizing-all-nineteen-controls-and-their-weighted-tensor) 比较面随控制改变，240时独网814.89→520.32 ppm，最大焦.989638。续固定此靶的实三次、全时界。
 
 ## B global　完整闭球的材料与补面
 

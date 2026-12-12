@@ -347,3 +347,5 @@
 - 2026-12-12 11:33:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 [余两环有限方向真降](results/R940-finite-direction-descent-on-both-remaining-annuli-of-one-thick-motion-with-exact-collars.md) 实腰带及双盘精确保留，自由环单径多项式化后固定g。若正误平台，递增有限搜索必失几何余、空间时间紧性或Gram统一径解析界之一。待证明控制。
 
 - 2026-12-12 11:36:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全时十六隙764 ppm](results/R940-one-thick-closed-sphere-motion-on-sixteen-cubic-time-intervals-at-764-ppm.md) 整段三次共实际中面，1256107747叶无余。D₀<2.986404、管≥.298648、末邻域双宏。与914 ppm不同g；待真网、同靶1 ppm及精化。 共享的 arclength-oval-direct-physical-positions.yml 接入全部实弦和中心化转率检验。
+
+- 2026-12-12 11:41:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十九控全联改](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#reoptimizing-all-nineteen-controls-and-their-weighted-tensor) 比较面随控制改变，240时独网814.89→520.32 ppm，最大焦.989638。续固定此靶的实三次、全时界。 共享的 arclength-oval-direct-physical-positions.yml 接入原生梯度及独立时隙试算。
