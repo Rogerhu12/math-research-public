@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-squared-logarithmic-norm-order-at-the-single-original-level-thirteen**](results/R2119-squared-logarithmic-norm-order-at-the-single-original-level-thirteen.md) 已证明。固定 13 级的自由负号范数商 n≫(log p)²，适用于所有原点。任一特征零曲线上，七对或六对加两个单点的所有轨道乘积模根单位秩至少二。有限及无穷对数向量没有相反射线，乘积公式排除秩一。
+
 - [**R2119-the-ambient-thirteen-new-space-has-every-required-odd-inertia-order**](results/R2119-the-ambient-thirteen-new-space-has-every-required-odd-inertia-order.md) 已证明。整个 13 新负号 Hecke 代数总有 T_q↦q+1 的模 p(p−1)/2 商。用判别式 13 的单类 Brandt 集及对合不动点构造。每个 s|(p−1) 的奇主部所有允许的 s 幂阶都出现在该 Eisenstein 局部化，不能以全空间缺少某阶排除原点。
 
 - [**R2119-many-eisenstein-inertia-orders-in-the-actual-thirteen-new-negative-support**](results/R2119-many-eisenstein-inertia-orders-in-the-actual-thirteen-new-negative-support.md) 已证明。实际 13 新负号自由 Hecke 商若 s^b 整除检测阶，奇 s 至少有 b 种互异 s 幂阶的偶主系列出现在实际支撑且在相应素位 Eisenstein 同余。二部至多损失两阶。各自贡献标准秩 ≥13φ(s^j)/2，并有两个降到 13p 的普通候选扭。
