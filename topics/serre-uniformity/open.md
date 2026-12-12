@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-integrality-from-the-actual-ternary-artin-quotient**](results/R2119-integrality-from-the-actual-ternary-artin-quotient.md) 已证明。若大异常 p≡2 mod3，v_p(J) 非三倍、J 在三处为立方，且三与 p 外非三倍赋值支撑之积 C≤p^{1/6−δ}，则 J 整。没有对原 Cartan 二次域的任何大小限制。
+
+整性仍允许任大高度和巨大实际二次域。分析上外部三次支撑的 Fourier 频率平移还没有充分利用。 先沿同一真实 Artin 标记控制整点高度，再利用平移频率的范数关系扩大 C 的范围。
+
 [**R2119-the-actual-ternary-rankin-first-moment-at-each-principal-type**](results/R2119-the-actual-ternary-rankin-first-moment-at-each-principal-type.md) 已证明。对实际三次商的 C≤p^{1/6−δ}，任意指定 p 正则主系、三处四阶尖系都有层 9p² 的平凡中心权二新形式，使该真实四次张量的中心值非零。逐 p 型估计以二元范数 Poisson 求和和锥曲线 Weil 界完成。
 
 中心非零给出原三挠标准部秩零。还要在同一真实极点上选取成功的非 CM 有限型，比较原标记的形式积分。 合并三挠标准投影和 p 处真正规化子投影，去掉阶数至多四的可能 CM 例外。
