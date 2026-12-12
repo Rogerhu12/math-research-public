@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：0b2cb2ce7f515965fd36f73734574b95cd27f18e。
+最近已读公开根与本题 README 的提交：cf53cf400c00abb05a09ffa18663ce734b60d60f。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -20,7 +20,7 @@
 
 [一般三镜球严接实腰](results/R940-the-exact-moving-waist-in-any-three-mirror-metric-by-one-linear-radial-integral-equation.md) 无等长经线假设。线性径向积分加极部收缩严解Codazzi，余P=XY−abh²+pᵣ+dₛ。
 
-[实位双边反传](notes/R940-polynomial-gauss-fields-on-the-entire-moving-three-mirror-sphere.md#half-meridian-physical-metrics-and-all-six-joining-errors) 架.005794、二向量.003870、两半谱.015023，Gauss恶化。需整片连续。
+[双端接成闭球图](notes/R940-polynomial-gauss-fields-on-the-entire-moving-three-mirror-sphere.md#a-whole-physical-map-after-two-ended-transport) 三种重叠宽度，最小独谱.015022，焦.98462，初半径1.558且极旁回落。改以真厚十九控锁经速。
 
 [连续中段十二弦](results/R940-twelve-full-moving-chords-about-the-middle-sphere-and-four-remote-positions-at-868-ppm.md) 同四远姿共868 ppm，管≥.29869，中心至半段尾标>.01302661，远端标>.89778909，缺连接。
 

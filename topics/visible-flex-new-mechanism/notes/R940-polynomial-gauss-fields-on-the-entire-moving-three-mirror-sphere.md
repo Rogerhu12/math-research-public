@@ -57,3 +57,20 @@ Worst best relative directional derivative difference 5.24696951e-8. The input w
 |1|.00579398|.00386952|.01502240|.00269600|
 
 The last metric peak occurs near $(t,\phi)=(.09259259,.04665732)$. The marked sample is .89779559. The smaller signed position defects coexist with larger pointwise Gauss residuals. The new calculations still leave a substantial mismatch and the proposed focal values in the first table are for the prescribed form. Actual curvatures require the reconstructed derivatives. The next step is to control the full physical continuation and the residual together.
+
+## A whole physical map after two ended transport
+
+**Numerical evidence.** Use the last field of the six-integral calculation. Transport the position and orthonormal frame in both directions. At the waist use the full reconstructed turn, including its tail, and at the polar end the limiting Cartesian tangent frame. Translate the latter vertically until the mean heights at $r=H/2$ agree at each clock time. Use the [physical overlap formula](../results/R940-position-reconstruction-from-both-ends-with-integral-gauss-error-and-exact-patches.md) with a quintic smoothstep on a central interval of length $wH$. Evaluate both derivatives of the weight. The radial derivatives use the frame equations and the angular derivatives use periodic differentiation after the two reflections. Thus the focal calculation uses the resulting second derivatives of position on the joined disk.
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/8daeb5e26637be0a59b9064fa3b821c54da104a4/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/8daeb5e26637be0a59b9064fa3b821c54da104a4/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48933967848. Input annulus/moment-1.npz SHA-256 79ff792fb1ca5f17543286ae394cfb8cdca40cdc51bf09eaeb6c8ac68c8c8779, archive 16597334272 SHA-256 3a1e2a325ad6dfcffc2ebdf6272ea167bd4f6210d55fcd1253c7e9e57a19f9b1. Output archive 16599867215 SHA-256 d999d95454f4a09dde7c22844b971b7fe93a1c61d348f97713d2d5806f7397d5. physical-0.json SHA-256 9d08f8fb0c714df5a0c83344912ca3effda5eb3f79603f462733637ee6c27319, physical-1.json SHA-256 02825aa81e1fd754c22b7e75a6f9e49e240aec8865837a8cbafdc65c466a0dde.
+
+|radial steps|quadrant intervals|clocks|$w$|relative Gram|angular|mixed|radial|focal|initial radius|
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|192|94|31|0.3|0.018556749|0.015026679|0.0040476722|0.018556749|0.97511763|1.5581756|
+|192|94|31|0.52|0.015026710|0.015026679|0.0026934524|0.010720287|0.97511763|1.5579904|
+|192|94|31|0.77|0.015030181|0.015030162|0.0024162442|0.0072606808|0.97511763|1.5578004|
+|372|151|61|0.3|0.018407650|0.015021600|0.0039796228|0.018407650|0.98461122|1.5581688|
+|372|151|61|0.52|0.015021633|0.015021600|0.0026524094|0.010634557|0.98461122|1.5579816|
+|372|151|61|0.77|0.015024859|0.015024839|0.0023746159|0.0072022441|0.98461122|1.5577943|
+
+The central choice in the second grid gives pole heights from 1.02682138 to 1.11449431, waist displacement .89779558 and largest relative Gram error near $(t,r,\phi)=(1/12,.33720430,.05201312)$. The maximal initial norm is near $(r,\phi)=(.83096774,.17684462)$. Antipodal symmetry puts the sampled diameter above 3.1159. At $r=2.09548387$ on the first axis at time zero, $-Q_z/a$ is about 2.16368 and the divided cylinder violation about 3.69415 for every tested overlap. The waist-side fitted form and a small sampled focal value do not certify the global tube. A wider overlap reduces the radial error here but leaves the angular peak and the geometric failures. The next implementation applies a hard meridian constraint directly to a thick Cartesian motion.
