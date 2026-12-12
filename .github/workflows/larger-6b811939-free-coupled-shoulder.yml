@@ -1,4 +1,4 @@
-name: Determine the actual cost of fixing a single moving waist coordinate on the three-dimensional body
+name: Freeze a twice adjusted initial sphere and test independent phases and simultaneous spatial refinement
 on:
   push:
     branches: [main]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0,1,2,3,4,5]
+        part: [0,1,2,3,4,5,6,7,8,9,10,11]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -553,7 +553,7 @@ jobs:
                   chol=cholesky_banded(H,lower=True,overwrite_ab=True,check_finite=False)
                   def inv(z):return cho_solve_banded((chol,True),z,check_finite=False)
                   s=inv(self.b)
-                  def project(x):return x if unpin else x-s*((self.b@x)/(self.b@s))
+                  def project(x):return x-s*((self.b@x)/(self.b@s))
                   return lambda r:project(inv(-self.adj(np.einsum('ijr,ijrhl->ijhl',r,V))))
           
           def stats(r):
@@ -849,6 +849,30 @@ jobs:
               E,F,G=np.moveaxis(O.ref,-1,0)
               O.c=F/E;O.a=1/np.sqrt(E);O.d=1/np.sqrt(G-F*O.c)
               return A,predict
+          def stack(cfg,setup,pitch,p,shift):
+              global peak
+              initial,second=setup
+              A,before=new_base(cfg,initial,pitch,p,shift)
+              O=A.O
+              _,f=second
+              peak=float(f["peak"])
+              U=Band(f["ini"],A.grid);del U.O
+              P=Band(f["cfg"],A.grid);del P.O
+              pose=U.real(f["z0"],True);del U
+              from scipy.interpolate import CubicSpline
+              seq=np.arange(len(f["ts"]))
+              if pLevel==0:seq=np.unique(np.r_[seq[::2],len(seq)-1])
+              elif pLevel==1:seq=np.unique(np.r_[seq[seq%4!=3],len(seq)-1])
+              V=f["Z"][seq]
+              scale=CubicSpline(np.r_[0.,f["ts"][seq]],np.eye(len(seq)+1),axis=0)
+              peak=pitch
+              def predict(t):
+                  w=scale(t)
+                  return before(t)+pose*w[0]+P.real(w[1:]@V,True)
+              O.ref=togram(predict(0.))
+              E,F,G=np.moveaxis(O.ref,-1,0)
+              O.c=F/E;O.a=1/np.sqrt(E);O.d=1/np.sqrt(G-F*O.c)
+              return A,predict
           def fullk(A,B,ref):
               E,F,G=np.moveaxis(togram(B),-1,0)
               D=E*G-F**2
@@ -891,10 +915,10 @@ jobs:
                   print('FIT',i,hist[-1],time.monotonic()-start,flush=True)
               return z,hist
           def check(cfg,peak,design,part):
-              setup=profile(cases[design])
+              setup=profile(cases[0]),profile(layers[design])
               ts=times[part]
               print("WARM",cfg,peak,design,part,ts,flush=True)
-              A,base=new_base(cfg,setup,peak,5,.5)
+              A,base=stack(cfg,setup,peak,5,.5)
               Z=[];H=[]
               for t in ts:
                   z,h=fit(A,base(t))
@@ -902,7 +926,7 @@ jobs:
                   np.savez_compressed('coupled-state.npz',cfg=cfg,peak=peak,design=design,ts=ts,Z=Z)
                   Path('coupled-progress.json').write_text(json.dumps(H)+'\n')
               del A,base
-              T,base=new_base(cfg,setup,peak,7,.197)
+              T,base=stack(cfg,setup,peak,7,.232)
               data=[]
               for t,z in zip([0.]+ts,[np.zeros(T.n)]+Z):
                   b=T.O.baseline(t)
@@ -921,15 +945,19 @@ jobs:
               Path('coupled-report.json').write_text(json.dumps(dict(history=H,audit=data))+'\n')
               print('FINISHED_COUPLED',len(Z),hashlib.sha256(Path('coupled-state.npz').read_bytes()).hexdigest(),flush=True)
           cases=[["Tile",3,16587483860,"4853291a58d2857793a65d10c609cb7e33f385aa0a736aeffdd17fba72ee40a7",8,"8f0eab75b8df97c87651d8598174ea452b25ffbe88698ddf347588cfa2e829ff"]]
-          times=[[.015225383132953851,.31640625,.703125,.776,1.]]
-          levels=[[[152,98,51],.71],[[210,140,67],.71],[[252,168,73],.798]]
+          layers=[["Stairs",0,16596258362,"511f1671e696dadb086076fabf7340c50719f41026eef353586e3719dbbf9728",7,"0a1673516b7dd53dcf1576b18dd6eef30fe0460f82e9b526e44ad7abf47e09c4"],["Stairs",1,16595668723,"56b3f093e0e7d024e52e212daeaad8ad88ae87441b6cc2a8565c525842e668bf",7,"9f68bcc8612991f53bab1d1adffd795cd9498b78d2237dbb0fb22d3242d1a8aa"]]
+          times=[[.015225383132953851,.11,.31640625,.51953125, .573, .622],[.697,.703125,.735,.776,.814,.856],[.8809,.916,.951,.989,.995,1.]]
+          levels=[[[165,114,54],.605],[[211,147,66],.713],[[252,189,79],.831]]
           if __name__=="__main__":
               j=int(os.environ["SECTION"])
-              lvl,unpin=divmod(j,2)
-              pLevel=2
+              if j<9:
+                  lvl,part=divmod(j,3)
+                  design=1
+              else:
+                  lvl=2;part=j-9;design=0
+              pLevel=lvl
               cfg,pitch=levels[lvl]
-              print("FREE_OR_HELD",cfg,unpin,flush=True)
-              check(cfg,pitch,0,0)
+              check(cfg,pitch,design,part)
           INLINE_PROGRAM
           python -m py_compile coupled.py directed_geometry.py actual_endpoints.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3 jax[cpu]==0.4.38
@@ -949,7 +977,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-unpin-${{ matrix.part }}
+          name: coupled-complete-cap-stack-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
