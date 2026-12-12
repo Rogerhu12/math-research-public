@@ -397,3 +397,5 @@
 - 2026-12-12 07:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全域三角网距离与初径](results/R940-projecting-a-winding-triangle-sphere-gives-continuous-intrinsic-distance-calibrations-and-diameter-bounds-after-physical-changes.md)：两层(1.25,.35)物的原三标虽过六个必要窗，若守题管，初1–2内距>6.82589090、终有向短路强制共同误>.00249。另一次第三物形层修焦，真D₀<7.19507350、双签>2.166284728、去标>.16015870；整时线性归一桥只证管>.0429077088，另一瞬时Steiner归一桥29时独焦.98091436。需该物自己的全标内距、全管和共同g。
 
 - 2026-12-12 07:32:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿首轮共形坐标](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#the-actual-three-level-pole-solve-and-the-tensor-discrepancy) 72波标量21.02 ppm，实对中盘592.5 ppm；共轭角径导须实解。共享配额中断后退避续推。 共享整球工作流接十九控并行梯度。
+
+- 2026-12-12 07:33:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[新静混合118弦](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#affine-physical-intervals-selected-for-the-new-positive-mixture) 度18场383时独谱815 ppm，实弦另95340材点峰858 ppm、焦.99153。全域目标914 ppm。

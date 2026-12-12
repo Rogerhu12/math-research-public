@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：6743aa8c4ce0df8b4a9d63398a3111bcbe273eaf。
+最近已读公开根与本题 README 的提交：24c594f89d2bcfe6cbc63debcc4a949140c6e37c。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -36,7 +36,7 @@
 
 [66整弦同共形类](results/R940-one-common-conformal-class-on-the-entire-66-chord-motion-and-the-optimal-scalar-window.md) 单Poisson重标保t*=8639/8640双签与管。首弦一腰弧迫>21 ppm，已作前33隙长度线性化。余全域时差与实物精化。
 
-[十九控新实物](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#moving-all-the-actual-controls-against-a-common-positive-mixture) 383时×73500点，静混合g谱峰.001401→.000814886，焦.99234，腰标.89707272。核全域。
+[新静混合118弦](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#affine-physical-intervals-selected-for-the-new-positive-mixture) 度18场383时独谱815 ppm，实弦另95340材点峰858 ppm、焦.99153。全域目标914 ppm。
 
 [冻结g的整时实改](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#a-frozen-central-metric-and-nested-corrections-on-every-time-of-the-nineteen-control-motion) 289时独谱.001337→.001888→.002491、焦1.191；保腰标不足。已另作84弦时检，回母解约束峰。
 
