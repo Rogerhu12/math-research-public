@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 534711ebf8c2a27cd33383f144b52341774e3dd3
+Latest README comparison: 58c1d0f1e94b077d146137581214cc8247ec9332
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/14f3fd3bcf23c7b7fdf700f4c4922f26cc946395/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2171 and R2257 certify the whole fourth-level convex family at .869 ppm and reach .3308. R2265 measured .001560152 ppm at 519 times. R2178 shows that four clocks are insufficient for a new initial design. Use the full eight-block R2162 matrix when solving all sections. The immediate goal is whole-interval refinement to around 1e-11 with the reference held fixed. Keep new initial designs separate. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -35,3 +35,5 @@ Latest README comparison: 534711ebf8c2a27cd33383f144b52341774e3dd3
 [R2144](results/R2144-three-explicit-corrections-close-full-circle-curvature-controls.md) 两条闭腰的完整曲率控制函数只需三个常数校正即可闭合，半周矩阵最小特征值 >.547，并有显式收缩条件。
 
 [R2247](results/R2247-a-common-metric-obstruction-on-two-strictly-positive-time-sections.md) 正时刻 5/256 与 1/16 各自任选十二方向凸包的一点。对任意共同正度量，二者误差仍至少 .8575984181 ppb。
+
+[R2218](results/R2218-three-spatial-levels-on-the-same-twice-adjusted-initial-sphere.md) 固定 R2198 第 3 张初面及度量，16 钟三层峰值 .399770、.395541、.382754 ppb。末帧曲率仍超 R2194 充分条件。
