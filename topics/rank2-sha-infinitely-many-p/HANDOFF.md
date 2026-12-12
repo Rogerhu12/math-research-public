@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b791e8d1ba7567eaaaf930261e9381eec35bd52a
+最近读过的提交：de7a5dd11a94a192441aefe3d59ecfea2edc0a84
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,14 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2762：Both CM components of rational usual classes and almost quadratic heights in solvable splitting fields
-
-原有理 CM 通常类在普通处分裂后两分量均保留完整阶。平方次数、无挠差、超多项式闭包和密度一的交错或对称群扩至两型。可解正规闭包的度 $p$ 主化点实像高度至少 $c_\epsilon p^{2-\epsilon}$。[完整证明](results/R2762-both-cm-components-of-rational-usual-classes-and-almost-quadratic-heights-in-solvable-splitting-fields.md)。
-
-### R2763：One absolute Galois element projects every regular tame fold onto its original diagonal across all large study primes
-
-单一绝对 Galois 元在所有大研究素数上对旧伴随曲线作用为三次旋转，在每一正则等级的全部新系统上作用为一。任意有限组可用同一枚好素数使 $(T_s-2)F_q=-3F_q^{\rm old}$ 同时成立。[完整证明](results/R2763-one-absolute-galois-element-projects-every-regular-tame-fold-onto-its-original-diagonal-across-all-large-study-primes.md)。
-
 ### R2764：Lossless global Tate-module maps at an inert switch and the original finite and singular Kummer coordinates
 
 惯切换两符号各有无损全局 $G_{\mathbf Q}$ 等变映射 $T_pJ^\pm\to B[p^h]$。每个连通点的环面读数与任一点的分量读数分别给其有限和奇异 Kummer 坐标。[完整证明](results/R2764-lossless-global-tate-module-maps-at-an-inert-switch-and-the-original-finite-and-singular-kummer-coordinates.md)。
+
+### R2765：One coefficient of a Siegel symbol in the rational Picard group and its simultaneous finite field tests
+
+对 $389\mathrm a1$ 和 $n\mid q-1$，一枚 $Y(389qn^2)$ 双 Siegel 单位符号用行列式根去扭，保留 $q$ 分量取首导，得到 $H^2(E,\mu_n)^-$ 中 Brauer 像为零的真有理 Picard 类。在一枚 $r\equiv1\bmod q$ 的合格有限域上同时读全部有理点坐标，余处欧拉因子显式。所得点阶的素支撑在固定例外外恰为通常主部有限的素数集。[完整证明](results/R2765-one-coefficient-of-a-siegel-symbol-in-the-rational-picard-group-and-its-simultaneous-finite-field-tests.md)。
