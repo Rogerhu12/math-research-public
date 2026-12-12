@@ -1,5 +1,5 @@
 {
-  "precision": 240,
+  "precision": 200,
   "angular_order": 13,
   "quadrant": 120,
   "joint_time_sections": {
@@ -10,6 +10,16 @@
       "id": 16619300918,
       "zip": "73169a0869d3c8b98e3771e91173f4b835d9a3672795b30a060a23adea910fb1",
       "sha": "90a4a9579dbff823814138fed2141abf775858b41328a910ca4a2da1c47032ef"
+    },
+    "whole_time_moments": {
+      "disk": {
+        "gauss_order": 4,
+        "max_depth": [
+          12,
+          10
+        ],
+        "density_tolerance": "0.00001"
+      }
     },
     "intrinsic_point_witnesses": {
       "quadrant": 72,
