@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：4e1b0fb8f80902344da7623406dcbcdaaf269db8。
+最近已读公开根与本题 README 的提交：ebded34ed141eb69e166702a7e8384843a8bfa94。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -32,7 +32,7 @@
 
 [有限任意多姿全接帽](results/R940-completing-any-finite-set-of-near-parabolic-collars-by-one-positive-metric.md) 任意固定N个互异正二喷同κ附近，真外环一套度量边喷即可同时接盘。紧支二次项双号，分支撑求正规零。待构外环和整时控制。
 
-[实带非线性逆](results/R940-one-explicit-nonlinear-belt-control-for-exact-removal-of-the-phase-residual.md) 小H⁵⁴功精确可给，C⁸静张量。给初闭增广支后仅需按已算单条序列接帽，仍须构成初支与可接性。
+[整时补缝的二次尺度](results/R940-a-quadratic-scale-error-for-the-entire-closed-join-from-the-normal-trace-and-uniform-analytic-time-decay.md) 实外环给全闭误≤Cδ²‖e‖。固定解析边值和近模度量，N个接触含重数即≤Cδ²qᴺ，q<1。余固定外环和无界阶同一小球。
 
 [84弦以真中球为g](results/R940-eighty-four-whole-chords-sharing-the-actual-middle-sphere-metric-at-1499-ppm.md) 18993797叶全过，初径<2.98774、管≥.29885、1499 ppm，末轴差>.89807877。留作诱导靶和混合靶对照。
 

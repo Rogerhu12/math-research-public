@@ -446,3 +446,5 @@
 - R940 已证明 [有限任意多姿全接帽](results/R940-completing-any-finite-set-of-near-parabolic-collars-by-one-positive-metric.md) 任意固定N个互异正二喷同κ附近，真外环一套度量边喷即可同时接盘。紧支二次项双号，分支撑求正规零。待构外环和整时控制。
 
 - R940 已证明 [任意时喷共靶接帽](results/R940-one-exact-positive-cap-motion-with-arbitrary-finite-hermite-contact-at-the-exterior.md) 任意固定总阶N，时钟可合并，邻域与最小时距无关。整时盘同g精确，接缝误含时间节点乘积。缺随N估计和外环。
+
+- R940 已证明 [整时补缝的二次尺度](results/R940-a-quadratic-scale-error-for-the-entire-closed-join-from-the-normal-trace-and-uniform-analytic-time-decay.md) 实外环给全闭误≤Cδ²‖e‖。固定解析边值和近模度量，N个接触含重数即≤Cδ²qᴺ，q<1。余固定外环和无界阶同一小球。
