@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-the-ramified-module-and-the-odd-row-in-its-reflection-presentation**](results/R2119-the-ramified-module-and-the-odd-row-in-its-reflection-presentation.md) 已证明。温和 ω 分量的 p 分歧阿贝尔群，其 p^j 挠元与扣除 p 素点的类群商精确对偶。关系阵只需在原方阵上增加一行反射奇系数。反圆分阶大于圆分阶时，第 k 个行列式理想的赋值至少 2k−1。
+
+特化后的挠元不必来自原挠元；还需使同一实际曲线产生的单位格与这些特殊化条件发生冲突。
+
 [**R2119-a-closed-count-for-all-final-wild-layers-over-any-intermediate-field**](results/R2119-a-closed-count-for-all-final-wild-layers-over-any-intermediate-field.md) 已证明。仅固定前 h−1 层、h≥2 时，无需普通单位基点或类群假设。满支撑关系可先消掉整个圆分加权和，再取类群商。通过全部首项检验的域数等于三个显式指数因子乘一个有限域仿射空间比例，含理想类在中间域主化的情形。
 
 这给出最后 h 层的必要条件数目。首层的本地原始性可能全靠极点，须单独计算；全局问题还缺少对曲线自身单位的控制。
