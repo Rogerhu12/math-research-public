@@ -377,3 +377,5 @@
 - R940 已证明[转轴 Hu 双片的整时交足](results/R940-two-moving-Hu-patches-keep-all-cross-patch-feet-while-the-true-screw-axis-turns-through-a-right-angle.md)。近芯和两肩各 .0589 保原 1 ppm，远螺旋裁至 .86B；全时交片弦 >.54519182>2R，两实际材标的端法迫任共同谱误 >.0197349，排先作完整纯转的中时；续与开面同步的真实摆位。
 
 - R940 [紧等距集的实际光顺和整弦法管](results/R940-a-material-smoothing-of-movies-near-a-compact-family-of-thick-embedded-spheres-loses-vanishing-reach.md)给出同g两图微分差δ的整管损失O(δ³ᐟ²)，任意两图有一二喷差证时为O(Δt²)。紧连通同g集合且几何有余时，每给正容差都可取得同靶的完整光滑电影；精确时间路径仍要额外论证。
+
+- R940 已证明 [真面松区重建](results/R940-recovering-a-free-region-of-the-actual-limit-despite-curvature-peaks-in-the-approximants.md) 固定初靶，几乎处处R∈(.298826,.29883)若正下确界，则有真极限峰每邻域真管紧区正面积或球平片。混光滑极限消高频伪饱和，球平片二阶仍待。
