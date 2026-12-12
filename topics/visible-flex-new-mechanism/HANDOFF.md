@@ -40,7 +40,7 @@
 
 [第五球](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)保原35层与固定初度量。八分切向步在同一网上将谱误 .572430→.569769、焦 1.082735→1.079586、普通足 1.054459→1.053195，柱足 1.010594→1.011757。柱足三坐标续解已保留前两次交换的真实中心，按周期归回偏移后续第三次。
 
-[改变初体的精确 Hu 双片](results/R940-one-nonexpanding-initial-Hu-surface-admits-exact-common-metrics-on-both-moving-patches-with-a-noncylindrical-far-developable.md)用非扩张径向变换选择初物和自身度量，全部时间在整长 .8、平芯 .064、近肩各 .072 与远侧开片上三度量分量精确相同。初开环双序全部通过半径 .270259；运动远片为非圆柱可展面，实际双序足比 <.915371，近远分离 >.54202741。补环两层在此新初度量的末态有限网谱/焦/普通足为 .255668/1.164081/1.159251。两端帽以及补环的共同全谱与全管仍缺。[保旧初形的自由频率壳](results/R940-a-free-screw-frequency-preserves-the-metric-and-both-rolling-balls-on-two-separated-moving-Hu-patches.md)另有 .823 时刻真补层。
+[闭 Hu 初体](results/R940-both-ends-of-the-warped-Hu-annulus-admit-a-closed-initial-sphere-with-the-required-diameter-relative-reach.md)双侧 reach ≥.270259，初径 <2.60848984。其[精确运动双片](results/R940-one-nonexpanding-initial-Hu-surface-admits-exact-common-metrics-on-both-moving-patches-with-a-noncylindrical-far-developable.md)保整长 .8、平芯 .064、近肩各 .072，远片有变直纹。原背位在此半径下迫全补固定初谱误 >.04956759；改位后近远全时分离 >.54816560，远片全足比 <.915371。新末补环三层的独网谱误 .266750、焦 1.160240、普通足 1.140889，尚缺整球共同度量与整时管。
 
 ## D cap　Bour 环面的共同度量
 
