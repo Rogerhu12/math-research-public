@@ -141,3 +141,33 @@ This also gives a static-target pricing problem for data in the actual common ro
   +{1\over J_t}\left(\int(\rho_*-\rho_t)r_t\,d\sigma\right)^2.
 \]
 The supremum over times is convex in the single target density \(\rho_*\). All weights are evaluated on their own actual time's conformal sphere. This formula prices the entire normalized density difference in one quadratic integral and one scalar moment. The RMS first variation allows very fine supported controls. The quantitative second-derivative cost of those controls on each actual smooth film, the nonlinear size of the requested constant trace, and fixed-input refinement remain separate requirements.
+
+
+### Finite local area measurements give two-sided full-density prices
+
+Take a fixed original smooth input and a prescribed positive continuous probability target in the normalized chart. Put \(\lambda=P\,d\mu,\ T=\int d\lambda,\ l=(\rho_*-\rho)/(\rho P)\), and keep \(r=Q/P\). These are intrinsic round-chart scalars. In the canonical square the Jacobian of the fixed inverse map cancels in the density ratio, even at the branch corners by continuity. For a finite continuous nonnegative partition of unity \(\chi_i\), let \(t_i=\int\chi_i\,d\lambda\) and let \(\langle\cdot\rangle_i\) denote its conditional mean. Drop indices of zero measure. Define
+\[
+ C_h=\max_a\left\{\sum_i t_i(\langle l\rangle_i+a\langle r\rangle_i)^2-Ta^2\right\}.
+\]
+This uses just three masses at each site: \(t_i\), \(t_i\langle r\rangle_i=\int\chi_i Q\,d\mu\), and \(t_i\langle l\rangle_i=\int\chi_i(\rho_*-\rho)\,d\sigma\). The scalar coefficient in the denominator of its maximum is \(J_h=T-\sum t_i\langle r\rangle_i^2\ge J>0\). If each support in the actual round sphere has diameter at most \(d\), the squared full price \(C=4c^2\|f\|_{\rm RMS}^2\) above satisfies
+\[
+ 0\le C-C_h\le T\left[\omega_l(d)+
+         {\|\rho_*-\rho\|_{L^1(d\sigma)}\over J}\,\omega_r(d)\right]^2 .
+\]
+Indeed the full expression is the maximum over \(a\) of \(\int(l+ar)^2d\lambda-Ta^2\). At a fixed multiplier its difference from the discrete expression is exactly \(\sum_i t_i\operatorname{Var}_i(l+ar)\). Apply this identity at the full maximizer \(a_*=\int lr\,d\lambda/J\). Nonnegative hat functions on a square grid of side \(h\) give \(d\le2\sqrt2\pi h\) by the inverse-square chart bound proved in the [great-circle result](R940-true-great-circle-lengths-recover-the-whole-three-mirror-sphere-metric-with-a-second-order-tail-and-harmonic-chart-error.md#the-two-physical-harmonic-functions-and-their-finite-error). For a compact family of continuous data with bounded denominators the gap tends uniformly to zero. This test sees the unknown density variation at every degree while using only local area integrals and ordinary spatial moduli.
+
+One may bound the effect of errors in the three sets of masses with no division by an uncertain small cell mass. The discrete price is the maximum of
+\[
+     2\sum_i b_i d_i-\sum_i t_i b_i^2
+                  +2a\sum_i q_i b_i-Ta^2 ,
+ \qquad d_i=t_i\langle l\rangle_i,\quad q_i=t_i\langle r\rangle_i .
+\]
+The exact optimizer lies in \(|a|\le\|\rho_*-\rho\|_1/J,\ |b_i|\le\|l\|_\infty+|a|\). On any common bounding box \((A_b,B_b)\) for these multipliers, the two maxima obtained with exact and approximate masses (both maximized **on this box**) differ by at most \(2B_b\|\Delta d\|_1+B_b^2\|\Delta t\|_1+2A_bB_b\|\Delta q\|_1+A_b^2|\Delta T|\). Taking any feasible trial multipliers supplies a one-sided lower price. This distinguishes a directed finite measurement from a quadrature on the same nodes. For tensor hats, \(\sum_i|\chi_i(u)-\chi_i(v)|\le 2(|u_1-v_1|+|u_2-v_2|)/h\); consequently an \(L^2\) bound for the harmonic chart controls the summed chart contribution to these three mass errors.
+
+There is a separate obstruction to interpreting this distributional derivative as an unrestricted strong metric response. In the frozen principal frame of the particular two-wave preparation let \(S=\operatorname{diag}(s_1(x),s_2(y))=S_0+D^2u\) on the flat periodic microscopic cell, with \(S_0=\operatorname{diag}(\lambda_1,\lambda_2)\). If a constant strain \(E\) is achieved up to operator error \(\eta\) by \(\operatorname{sym}Dw+fS\) with periodic material velocity \(w\), then
+\[
+ |E_{12}|\le\eta,\qquad
+ |E_{11}\lambda_2-E_{22}\lambda_1|
+ \le\eta\langle |s_1|+|s_2|\rangle.
+\]
+The first inequality follows by integration. For the second, the periodic tensor \(\operatorname{diag}(s_2(y),-s_1(x))\) has zero divergence and is pointwise orthogonal to \(S\). Pair and integrate by parts. At zero error and \(S_0\ne0\) the complete set of achievable constant strains is precisely \(\mathbb R S_0\); for \(E=a S_0\) take \(f=a,\ w=-a\nabla u\). In particular at a nonumbilic point a nonzero constant conformal strain cannot be supplied by this separable cell. The result concerns this frozen cell with periodic correctors. It does not preclude changing the macroscopic material velocity, the true extrinsic film, or the underlying cell design. Related membrane and bending compatibility for periodic shells is studied by Nassar and Weber in [Effective isometries of periodic shells](https://arxiv.org/abs/2310.08531).
