@@ -393,3 +393,5 @@
 - R940 已证明 [全时十六隙764 ppm](results/R940-one-thick-closed-sphere-motion-on-sixteen-cubic-time-intervals-at-764-ppm.md) 整段三次共实际中面，1256107747叶无余。D₀<2.986404、管≥.298648、末邻域双宏。与914 ppm不同g；待真网、同靶1 ppm及精化。
 
 - R940 已证明 [五姿两次真峰下降](results/R940-five-spheres-at-5-38-ppm-by-two-sided-projection-with-a-second-strict-decrease-of-the-supremum.md) 同g同五时，E₅<5.38<6.66786<E₄<7.48<8.47424<E₂<9.6 ppm，4555212叶全过。D₀<2.986228、管≥.298654，近末双宏。续第六七层及短枝。
+
+- R940 已证明 [两余环无时紧性检验](results/R940-a-positive-error-plateau-needs-area-concentration-or-unbounded-metric-gradients-with-no-time-compactness-assumption.md) 保精确腰带双极盘和固定g。有限空间方向与连续时权若正误停滞，必失几何余、诱导g梯度无界或单姿近峰面积不消。余控三者与精化。

@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：ab09388d6ff4355ac117385a4ac7a36a9a01890e。
+最近已读公开根与本题 README 的提交：1fc062119f174ff71951706c9ea3813a40a5fa1e。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -20,7 +20,7 @@
 
 [118真极盘整时控制](results/R940-exact-finite-boundary-observations-on-the-two-actual-isometric-caps-of-the-118-interval-motion.md) 原混合靶上取严格单调极两喷；两极盘同g精确，改任意小内片共同g可同时指定任意有限边点及时刻的小法导。整球914 ppm、管≥.29872、双宏保留。待外环精确及统一步长。
 
-[余两环有限方向真降](results/R940-finite-direction-descent-on-both-remaining-annuli-of-one-thick-motion-with-exact-collars.md) 实腰带及双盘精确保留，自由环单径多项式化后固定g。若正误平台，递增有限搜索必失几何余、空间时间紧性或Gram统一径解析界之一。待证明控制。
+[两余环无时紧性检验](results/R940-a-positive-error-plateau-needs-area-concentration-or-unbounded-metric-gradients-with-no-time-compactness-assumption.md) 保精确腰带双极盘和固定g。有限空间方向与连续时权若正误停滞，必失几何余、诱导g梯度无界或单姿近峰面积不消。余控三者与精化。
 
 [五姿同g插时](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#inserting-two-times-in-the-frozen-five-pose-problem-with-free-pole-curvatures) 四次预测后两隙独网误.00253/.00291，焦和极端高度失守。改从邻姿短预测且锁实际进度。
 

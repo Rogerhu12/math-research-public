@@ -351,3 +351,5 @@
 - 2026-12-12 11:41:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十九控全联改](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#reoptimizing-all-nineteen-controls-and-their-weighted-tensor) 比较面随控制改变，240时独网814.89→520.32 ppm，最大焦.989638。续固定此靶的实三次、全时界。 共享的 arclength-oval-direct-physical-positions.yml 接入原生梯度及独立时隙试算。
 
 - 2026-12-12 11:47:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五姿两次真峰下降](results/R940-five-spheres-at-5-38-ppm-by-two-sided-projection-with-a-second-strict-decrease-of-the-supremum.md) 同g同五时，E₅<5.38<6.66786<E₄<7.48<8.47424<E₂<9.6 ppm，4555212叶全过。D₀<2.986228、管≥.298654，近末双宏。续第六七层及短枝。
+
+- 2026-12-12 11:50:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 [两余环无时紧性检验](results/R940-a-positive-error-plateau-needs-area-concentration-or-unbounded-metric-gradients-with-no-time-compactness-assumption.md) 保精确腰带双极盘和固定g。有限空间方向与连续时权若正误停滞，必失几何余、诱导g梯度无界或单姿近峰面积不消。余控三者与精化。
