@@ -34,9 +34,9 @@
 
 ## B global　完整闭球的材料与补面
 
-[当前全局清单](GAPS.md)已分成活摘要与两卷完整历史。118段原闭球全时914 ppm；[三镜精确等长的真实改形](results/R940-positive-diagonal-world-scales-match-both-whole-mirror-meridians-and-the-marked-equator-to-the-fixed-middle-sphere.md)在全时有相同的两条极经和四分之一腰，校准后初径<2.987209、全管≥.298721、末邻域同相双宏。原像三镜十二边在定宽邻域对单一靶严低于一ppm。[六个平顶及十二条柱带](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md)所成闭族全管≥.29872095，覆盖全部宏标的开邻域精确同g。正尺度、平行层和三镜插宽给[五个全局量的精确单根](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md#one-square-root-matches-all-five-complete-sphere-quantities)。八面真实张量和固定输入的整域精化尚欠。五姿5.38 ppm、十六段整时764 ppm及这里的118段运动各属其物。
+[全局清单](GAPS.md)及两卷历史区分各件的全域、整时与固定输入精化。[三镜实球与完整正宽镜网](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md)经一次固定镜宽 .0002 扩出：初径<2.987201，全管≥.29872095，末时材料幅>.3002972D₀、去标绝对差>.000021787，整时单一靶的完整谱 <1622.160 ppm。三镜网另可精确共用平度量。五量正根、变镜宽全材登记与固定光滑参考在同文；351步改形的两积分与谱尚待全域定价。
 
-[四层球的九个正材料图](results/R940-projecting-finite-landmark-distance-images-recovers-a-single-global-material-clock-and-bounds-its-full-metric.md)已有双宏与首末管，欠自身整时.1D₀。另条已证足厚的两步球，其固定二标迫共同误>.11772，须换形。连续正帽的偏极实际二型弧、全钟压力、解析钟和旧路线见[全局第一卷](GAPS-20261212-part-1.md)，卷盘、Hu与环面见[第二卷](GAPS-20261212-part-2.md)。
+[四个实际腰标的时间阶要求](results/R940-the-four-actual-equator-marks-require-at-least-four-polynomial-time-degrees-at-one-ppm.md)在同一T18标位和初始弧长下，单段三次误差须>2.44 ppm，约二进制64舍入需至少六次。固定有限段数及固定次数不能保宏并任意精化；升阶或改变真时间模型仍开放。五姿、整时球、四层距离图和其他真物分别见[当前对照](GAPS.md)。
 
 ## C exact jet extension
 
