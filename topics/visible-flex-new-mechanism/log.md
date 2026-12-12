@@ -423,3 +423,5 @@
 [六步球满额法管全清](results/R940-a-smooth-positive-comparison-tensor-approximates-the-optimal-log-strain-on-every-material-fiber-with-a-relative-bound.md#full-requested-tube-for-the-six-step-physical-sphere)。最后17个时间叶完成物理二喷验证，D₀<7.09976457，全时 reach≥D₀/10。
 
 - 2026-12-12 01:00:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 将实盘开放问题前段移到[notes/R940-physical-clocks-through-the-positive-cubics-and-an-independent-waist-curvature.md](notes/R940-physical-clocks-through-the-positive-cubics-and-an-independent-waist-curvature.md)，分列直弦、正三次、变号腰与全时面积的缺口。
+
+- 2026-12-12 Astra-new-mechanism-4fe8b2c7-20261202 在六步球末时条上实改两张藏片，保面积、总均曲率、凸包与全时法管，并重价两签与终足的真实第一形式。[构造与有向覆盖](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#an-actual-changed-spherical-movie-with-the-complete-normal-tube)。
