@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2605：The difference of two actual trace indices is the real norm kernel length without a companion row condition
-
-去掉 R2601 的伴点检测。令 $j_D$ 为 $D=A,C$ 两单迹在各 CM 槽的旋转含量之和（惯性计两次）。原迹非挠当且仅当交换迹非挠且实范数核通常 Selmer 余秩为 $p-1$，此时整个核主部长度 $j_A-j_C$。在短导子族等于两套真实剩余轨道长度之差（计两槽），相等即给原通常主部零。[完整证明](results/R2605-the-difference-of-two-actual-trace-indices-is-the-real-norm-kernel-length-without-a-companion-row-condition.md)。
-
 ### R2606：Strict primitive class-number bounds in the original split and inert CM division fields
 
 自然密度一集合，固定两秩二 CM 曲线实际分裂和惯性除点域的 $d\le\log p/(\log\log p)^5$ 次子域，本原 $p$ 类长严格小于 $b\varphi(d)/2$，$b=1,2$。分裂二、三、四、六次单边群零，惯性 $p\equiv-1\bmod d$ 时相应槽全野层零。高斯实际双轴四次域全 $p$ 类群至多 $(\mathbf Z/p)^3$。[完整证明](results/R2606-strict-primitive-class-number-bounds-in-the-original-split-and-inert-cm-division-fields.md)。
+
+### R2607：Integral Mordell–Weil stabilization at the first ordinary anticyclotomic layer and a gap for every exterior Selmer corank
+
+充分大普通 $p$，原 $E_{225}$ 在反圆分全塔的点群等于第一层，任一素数的离散 Selmer 与通常群的最大可除部分在各有限高层相同。若第一层原轨消失，各奇辅助 $\ell$（含 $p$）的反射域新 Selmer 余秩至少 $2(p-1)$，在 $K_1$ 上加倍，$\ell=2$ 界折半。[完整证明](results/R2607-integral-mordell-weil-stabilization-at-the-first-ordinary-anticyclotomic-layer-and-a-gap-for-every-exterior-selmer-corank.md)。
