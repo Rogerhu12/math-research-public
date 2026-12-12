@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：527600d238a7f9558384087b25191ab9899bd807。
+最近读过 README 的提交：c25eb5e81ea460f1d25b27790f1444e41b3a553b。
 
 ## 近期已证明
+
+- [**R2119-two-complementary-ramification-sets-from-the-actual-ternary-division-polynomial**](results/R2119-two-complementary-ramification-sets-from-the-actual-ternary-division-polynomial.md) 已证明。在实际 p≡1 mod4、p=D^{θ+o(1)}、θ>1/4 且 j=t³ 的单素数分支，三挠分割符号 R=[t²+12t+144] 与 U=εR 在 2、3 外将判别式素因子分成两个不交支集。除 R 平凡或 U=[−3] 外，两边各自的大素因子指数极限之和至少 4θ−1。每一对数尺度上 R,U 各仅有有界多种可能。给出两例外分支的精确限制。
 
 - [**R2119-one-local-hyperelliptic-target-for-each-deep-excess-of-a-free-mark**](results/R2119-one-local-hyperelliptic-target-for-each-deep-excess-of-a-free-mark.md) 已证明。对每个自由标记，除总质量 O(δ_p H+p²√(H log p)+p⁴log p) 及二处外，其 2H 正质量由全分裂处的单个光滑超椭圆水平目标承担。每处目标的 Legendre 参数及 j 都在 Q_q 内。若约化是乘积，q 还必须属于预先固定的总对数 O(p² log p) 的集合。非最近目标及所有并列项用全体目标的两两高度控制。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-uniform-logarithmic-mass-bound-for-all-nonsplit-product-primes**](results/R2119-a-uniform-logarithmic-mass-bound-for-all-nonsplit-product-primes.md) 已证明。每个原自由交换比值在 q>7、q≠p 的超奇异可分解处满足 |v_q(R)| log q≤32 log(p/2)，且 q³>p/2 时只有 0、±16、±32。连同普通结果，全部非全分裂处的绝对对数赋值总量为 O(p)，不依赖原高度。
 
-- [**R2119-boundedly-many-actual-fields-per-logarithmic-scale-above-the-quarter-power**](results/R2119-boundedly-many-actual-fields-per-logarithmic-scale-above-the-quarter-power.md) 已证明。对每个固定 ξ,c>0，在 X^c≤D≤X 上至多 O_{ξ,c}(1) 个实际虚二次判别式可有增强乘积 ≥D^{1/4+ξ}，截至 X 总数 O_ξ(1+log log X)。用长区间素数上的 Selberg 权正交与理想卷积的整函数极限证明任意固定对数区间上大二次素数偏差的有界例外数。
-
 ## 当前缺口和工作文件
 
-还需要限制单个原点在许多不同 q 处接近各自唯一最近目标的总量，并处理二进主质量。目标的局部有理性未给出全局有理性。低高度时总误差可超过主项。
+用到原素数 p 的外陪集迹为零，不能把 p 替换成增强模数的大小。大因子质量还未使两个支集不相容，R 平凡和 U=[−3] 仍需处理。
 
-把同一原点的所有共轭有序二挠标记及二进范数也纳入最近目标估计。另用实际三挠分点符号控制大判别式缺口。
+在三次单位根域看其他两个分割产生的符号，利用三个支集和紧支集卷积的联合约束。继续分离全分裂处的水平目标。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
