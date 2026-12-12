@@ -1,0 +1,3 @@
+DIRECTION_RUN=48968185921
+DIRECTION_HASH='7b0fafd49aebe02f06a873abe529854cfd5aad7f0e145400f7662daea153b1fe'
+DIRECTION_RECEIPT='genuinely_material_dependent_physical_time_displacements_of_the_fixed_metric_rolling_torus.json'
