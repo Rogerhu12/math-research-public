@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-flatness-at-the-cutoff-of-a-logarithmic-limit-with-a-prime-gap**](results/R2119-flatness-at-the-cutoff-of-a-logarithmic-limit-with-a-prime-gap.md) 已证明。若正卷积极限的素数密度在 2 右邻域消失，则光滑的初段理想密度在 1 处必须与常数 1 各阶相切。此结论允许素数支集趋近 0 且原子质量为零。原子质量正时仅需有界变差就有左极限为 1。因而解析初段不允许该空隙。
+
+真实反序列给出的极限尚无初段解析性。即使各阶相切也可能有光滑非解析初段，需处理粗糙测度以及无穷阶相切。 考查除单一正卷积方程外的乘性约束和极限正性。同时继续收紧匹配分解纤维的素数范围。
+
 [**R2119-unequal-swapped-theta-valuations-on-ordinary-products**](results/R2119-unequal-swapped-theta-valuations-on-ordinary-products.md) 已证明。在普通可分解好纤维上，自由标记若消失则恰有四个，判别式偶、阶指数奇，并由二挠幂零方向给出。交换比值赋值非零时，椭圆曲线乘不可分解曲面的情形必在双切域全分裂。三椭圆因子情形必有 2p=e²L+|Δ|k²，e,k 奇且 q 整除 L/2，故 q<p。
 
 三因子结论用同一原椭圆曲线的 Serre–Tate 参数及两个混合方向，未把 q 整除 L/2 断定为充分。大素数的普通匹配只能在整个双切域全分裂。 用几何 Frobenius 对三因子的置换及法余切方向，把不等赋值约束扩充到超奇异和非二次潜在好约化。
