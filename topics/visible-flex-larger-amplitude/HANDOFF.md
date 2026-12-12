@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: b8868ea0ad1016a3d6c298180a739820d6998b9c
+Latest README comparison: 1de60552c18e41c8d94ae0b66b75229654180354
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/06a56c77b90d072cd06014da3e4bbfc22dad474b/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -25,3 +25,5 @@ Latest README comparison: b8868ea0ad1016a3d6c298180a739820d6998b9c
 [R2610](results/R2610-test-both-curvature-forms-of-the-higher-b-cubic-on-all-native-roots.md) 对 B 高档四层三次运动在 20,736 个原生盒逐一检测两侧曲率不等式。分量绝对界在首个极圈把角向二阶导数抬到 2.41071，给出保留径向抵消的锐积分价。各分片仍有未闭盒。
 
 [R2594](results/R2594-certified-whole-sphere-metric-at-the-early-positive-b-clock.md) 固定 B 初面，R2578 第五层在 $t=0.015225383132953851$ 的整闭球上等距误差严格小于 $10^{-11}$。1,259 个肩带与 838 个极盘区间、两侧符号均已验证。其余时间仍须独立核验。
+
+[R2614](results/R2614-strict-drop-of-the-whole-sphere-maximum-with-triple-native-knots.md) 在 $t=81/256$，B 高档位置的真实最大误差大于 .0432105 ppb。加入原生三重结点精化后，整闭球误差严格小于 $1/110$ ppb，改进超过 4.75 倍。
