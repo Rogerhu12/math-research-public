@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2347（Every multiplier class at fixed native precision for almost every moving prime and approximation to the minimum-weight rational value）**。固定 $j$ 在几乎所有移动 $p$ 上同时遍历模 $p^j$ 的每个乘子剩余类，保留有理样本两向对数幂极值。$k\equiv1$ 给到最小主权 $q_{e_p}$ 的 $j+1$ 位近似，$k\equiv p^{j-1}u$ 给真实深度 $j$。[完整证明](results/R2347-every-multiplier-class-at-fixed-native-precision-for-almost-every-moving-prime-and-approximation-to-the-minimum-weight-rational-value.md)。
+
 - **R2346（A power saving for the proper tame overlap of the original numerator gcd and a logarithmic gap before its saturated exterior primes）**。两型各有 $\gg P/\log^2P$ 个实际素数使整条主权分子公因子的真部分重合项对数 $\ll P^{1-\delta+o(1)}$。其余外部饱和素数均大于 $cP\log P$，且前 $c_1\log P$ 个主权均在该特征之前。[完整证明](results/R2346-a-power-saving-for-the-proper-tame-overlap-of-the-original-numerator-gcd-and-a-logarithmic-gap-before-its-saturated-exterior-primes.md)。
 
 - **R2345（The least genus of an everywhere locally soluble curve in a product of two usual torsors）**。两条奇阶处处局部可解挠子的乘积中，光滑几何整嵌入曲线的最小亏格在生成群循环时为一，否则恰为一加群阶。要求曲线处处局部可解、两投影非常数不改变答案。通常余秩为偶数时只须在某层对每一对将 $n^2+1$ 降到 $n^2$，并给出达到临界亏格的精确比例。[完整证明](results/R2345-the-least-genus-of-an-everywhere-locally-soluble-curve-in-a-product-of-two-usual-torsors.md)。
