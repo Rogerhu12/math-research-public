@@ -121,7 +121,7 @@ def temporal(t,knots):
     return a
 
 
-def section_rows(z,ref,W,tar,tar0,aux,hard,r,clock,stage,budget_target=None):
+def section_rows(z,ref,W,tar,tar0,aux,hard,r,clock,stage,budget_target=None,separate_feet=False):
     T=z[:,1:3];T0=ref[:,1:3];normal=aux['N'];dual=np.linalg.solve(T@T.swapaxes(1,2),T)
     rows=[];e=[];kind=[]
     def add(J,val,tag,J0=None):
@@ -176,7 +176,7 @@ def section_rows(z,ref,W,tar,tar0,aux,hard,r,clock,stage,budget_target=None):
             a=np.einsum('pid,pd->pi',dual[i],d)
             der-=np.einsum('pj,pkjd,pd->pk',a,D[:,:,1:3],n)
         der=2*r*(der/s[:,None]-2*(dot/s**2)[:,None]*np.einsum('pkd,pd->pk',change,d))
-        add(np.sign(val[:,None])*der,abs(val),1)
+        add(np.sign(val[:,None])*der,abs(val),2 if separate_feet and role=="ordinary" else 3 if separate_feet else 1)
     i=old.top(aux['dscore'],55);raw=aux['endpoint'][i];j=raw%len(z)
     p=np.ones((len(i),3));p[raw>=len(z),2]=-1
     feet(i,z[j,0]*p,normal[i],'ordinary',j,p)
@@ -218,7 +218,7 @@ def finite_exchange(z,ref,weights,targets,target0,time_weight,coeff,budget,eps):
         A.append(csr_matrix(rows.reshape(len(ix),-1)));vals.extend(sg*(nt-n0));extrema.append(float(np.max(eig[:,1])))
     return (vstack(A),np.array(vals),np.zeros(len(vals),dtype=int)),extrema
 
-def solve(banks,n,knots,budget=None,limit=None,signed_later=False):
+def solve(banks,n,knots,budget=None,limit=None,signed_later=False,separate_feet=False):
     A=vstack([a for a,b,k in banks]).tocsr();e=np.concatenate([b for a,b,k in banks]);k=np.concatenate([k for a,b,k in banks])
     limit=.85 if limit is None else limit
     if budget is None:budget=csr_matrix(np.kron(np.eye(len(knots)),np.ones((1,n))))
@@ -230,11 +230,14 @@ def solve(banks,n,knots,budget=None,limit=None,signed_later=False):
         A=hstack((A,-A),format='csr')
         budget=hstack((budget,budget),format='csr')
         bounds.extend([(0.,0.)]*n+[(0.,.22)]*(count-n))
-    full=hstack((A,-csr_matrix((k==0)[:,None],dtype=float),-csr_matrix((k==1)[:,None],dtype=float)))
-    B=vstack((full,hstack((budget,csr_matrix((budget.shape[0],2)))))).tocsr()
-    rhs=np.r_[np.where(k==0,.50,.967)-e,np.full(budget.shape[0],limit)]
-    cost=np.r_[np.full(len(bounds),1.5e-5),3.4,6.]
-    ans=linprog(cost,A_ub=B,b_ub=rhs,bounds=bounds+[(0,None)]*2,method='highs')
+    penalties = [3.4, 4., 6., 2.] if separate_feet else [3.4, 6.]
+    levels = np.array([.50, .967, .967, .967] if separate_feet else [.50, .967])
+    slack = [-csr_matrix((k == tag)[:, None], dtype=float) for tag in range(len(penalties))]
+    full = hstack([A, *slack])
+    B = vstack((full, hstack((budget, csr_matrix((budget.shape[0], len(slack))))))).tocsr()
+    rhs = np.r_[levels[k.astype(int)]-e, np.full(budget.shape[0], limit)]
+    cost = np.r_[np.full(len(bounds), 1.5e-5), penalties]
+    ans = linprog(cost, A_ub=B, b_ub=rhs, bounds=bounds+[(0,None)]*len(slack), method='highs')
     if not ans.success:raise ArithmeticError(ans.message)
     controls=ans.x[:count]
     if signed_later:controls=controls-ans.x[count:2*count]
@@ -246,10 +249,81 @@ def run(world,first,middle,axis,affine,nonlinear,initial,last,saved,report,grid,
     return fit_sections(orig,win,grid,contact,r,folder)
 
 
-def fit_sections(orig,win,grid,contact,r,folder,spatial=None,polar=None,material=None,signed_later=False):
+def ordinary_directions(orig, history, grid, material):
+    """Put actual chord gradients at both ordered feet of the largest retained contacts."""
+    base = material.design(orig, history, grid, sys.modules[__name__])
+    centers, widths, target, signs, labels = base
+    ids = np.unique(np.linspace(0, len(widths)-1, min(170, len(widths)), dtype=int))
+    records = [(centers[i], widths[i], target[i], signs[i]) for i in ids]
+    chosen = sorted(history, key=lambda row: -row['ordinary'])
+    # Keep distinct constraint addresses and a few temporal representatives.
+    cases = []
+    seen = set()
+    for row in chosen:
+        p, q, reflected = row['material_feet'][2:5]
+        key = (*np.round(p, 4), *np.round(q, 4), reflected, int(row['t'] * 6))
+        if key not in seen:
+            seen.add(key)
+            cases.append(row)
+        if len(cases) == 14:
+            break
+    pool = sec.canonical(grid(25, 67, .351, labels))
+    clouds = {}
+    for row in cases:
+        p, q, reflected = row['material_feet'][2:5]
+        ti = row['t']
+        if ti not in clouds:
+            xyz = orig(ti, pool)[:, 0]
+            clouds[ti] = np.concatenate((xyz, xyz * [1., 1., -1.]))
+        pool_xyz = clouds[ti]
+        pair = np.asarray([p, q])
+        Z = orig(ti, pair)
+        parity = np.array([1., 1., -1. if reflected else 1.])
+        chord = Z[1, 0] * parity - Z[0, 0]
+        normal = np.cross(Z[0, 1], Z[0, 2])
+        normal /= np.linalg.norm(normal)
+        d2 = chord @ chord
+        if d2 <= 1.e-10:
+            continue
+        # Exact gradient with respect to the displaced second endpoint.
+        direction = normal - 2 * chord * ((normal @ chord)/d2)
+        print('ATTAINED ORDERED ORDINARY CONTACT', ti, row['ordinary'], p, q,
+              reflected, 'squared chord', d2, flush=True)
+        for foot, x, aims in [(p, Z[0, 0], [direction, normal]), (q, Z[1, 0], [direction*parity])]:
+            y, u = foot
+            if not 0. < y < 1.:
+                continue
+            radial = min(.14, .91*y, .91*(1-y))
+            angular = .105
+            for dy, du in ((0., 0.), (.40, 0.), (-.40, 0.), (0., .40), (0., -.40)):
+                cy, cu = y + radial*dy, (u + angular*du) % 1.
+                ry = min(radial, .95*cy, .95*(1-cy))
+                if ry < 1.e-6:
+                    continue
+                dx = pool_xyz-x
+                lengths = np.linalg.norm(dx, axis=1)
+                local = min(.24, max(.035, 1.5*ry))
+                near = np.flatnonzero((lengths > .11*local) & (lengths < 1.9*local))
+                if not len(near):
+                    continue
+                for axis in aims:
+                    projection = (dx[near] @ axis) / (.30*local + lengths[near])
+                    for j in (near[np.argmin(projection)], near[np.argmax(projection)]):
+                        records.append(([cy, cu, angular], ry, pool[j % len(pool)],
+                                        -1. if j >= len(pool) else 1.))
+    # Repeated hot pairs need one actuator, including its literal target sign.
+    unique = {}
+    for center, width, q, sign in records:
+        unique[(*center, width, *q, sign)] = (center, width, q, sign)
+    return (*[np.asarray(v) for v in zip(*unique.values())], labels)
+
+
+def fit_sections(orig,win,grid,contact,r,folder,spatial=None,polar=None,material=None,signed_later=False,separate_feet=False):
     if signed_later and (material is None or spatial is None or polar is None):
         raise ValueError('signed later chords require the material cover and the complete paired-frame oracle')
-    if material is None:
+    if separate_feet:
+        center,width,targetq,signs,labels=ordinary_directions(orig,win['rows'],grid,material)
+    elif material is None:
         center,width,targetq,signs,labels=design(orig,win['rows'],grid)
     else:
         center,width,targetq,signs,labels=material.design(orig,win['rows'],grid,sys.modules[__name__])
@@ -280,6 +354,7 @@ def fit_sections(orig,win,grid,contact,r,folder,spatial=None,polar=None,material
     if material is not None:
         path=folder/'fifth-sphere-true-world-chords-on-the-entire-material-cap-after-the-paired-frame-half-step.json'
     if signed_later:path=folder/'fifth-sphere-signed-later-material-chords-with-a-convex-initial-body.json'
+    if separate_feet:path=folder/'fifth-sphere-ordered-two-foot-chords-and-three-independent-geometry-penalties.json'
     doc=dict(ridge_gain=win['gain'],knots=knots.tolist(),centers=center.tolist(),widths=width.tolist(),
              target_material=targetq.tolist(),target_sign=signs.tolist(),exchange=[],independent=[])
     if tilt is not None:doc['weight_linear_axes']=tilt.tolist()
@@ -313,8 +388,8 @@ def fit_sections(orig,win,grid,contact,r,folder,spatial=None,polar=None,material
         q=sec.canonical(grid(16+5*turn,35+10*turn,.263+.419*turn,labels));ref,ws=docfield(q)
         for t in times:
             zz=orig(t,q);hard_t=hard(t);row,aux=old.measured(zz,ref,q,t,part,contact,r,hard_t)
-            banks.append(section_rows(zz,ref,ws,real_targets(t),real_targets(0.),aux,hard_t,r,temporal(t,knots),t,finite))
-        co=solve(banks,n,knots,budget,limit=None if cap is None else cap-.001,signed_later=signed_later)
+            banks.append(section_rows(zz,ref,ws,real_targets(t),real_targets(0.),aux,hard_t,r,temporal(t,knots),t,finite,separate_feet))
+        co=solve(banks,n,knots,budget,limit=None if cap is None else cap-.001,signed_later=signed_later,separate_feet=separate_feet)
         if spatial is not None:
             for phase in range(2):
                 prior=co if signed_later else np.maximum(co,0.)
@@ -332,7 +407,7 @@ def fit_sections(orig,win,grid,contact,r,folder,spatial=None,polar=None,material
                     banks.append(addition);price.append(mx)
                 name='complete_two_sided_affine_pencil_exchange' if polar is None else 'complete_paired_speed_window_exchange'
                 doc.setdefault(name,[]).append(dict(round=turn,phase=phase,largest=list(np.max(price,axis=0))))
-                co=solve(banks,n,knots,budget,limit=cap-.001,signed_later=signed_later)
+                co=solve(banks,n,knots,budget,limit=cap-.001,signed_later=signed_later,separate_feet=separate_feet)
             if signed_later:
                 co[0]=np.maximum(co[0],0.)
                 doc['negative_later_coefficients']=int(np.count_nonzero(co[1:]<0))
