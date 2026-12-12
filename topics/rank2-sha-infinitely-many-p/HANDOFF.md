@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：89e9f3e2de707b897b928438799723dde3a471c5
+最近读过的提交：886556ca961b8c70cbae641e7f223655a5fa0d2a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -29,10 +29,6 @@
 
 ## 新增数学结论
 
-### R2218：Primitive mixed denominator ideals and the exact loss on return to one division slot
-
-将 R2155 的原始点理想扩到所有双阶 $(\pi^m,\bar\pi^b)$ 完全标记。满双除点域的投影类恰为原 $\pi$ 点类延拓，降回单槽为 $p^{b-1}(p-1)$ 倍，对角至多留阶 $p$。三挠平移给不交支撑的同一点类代表，在正密度素数上每份对角支撑都含惰性奇重因子。[完整证明](results/R2218-primitive-mixed-denominator-ideals-and-the-exact-loss-on-return-to-one-division-slot.md)。
-
 ### R2219：The same global scalar in the inert Rubin quotient and every primitive wild tame angle
 
 匹配 Néron 微分及 Betti 周期后，$225/5625$ 的固定旧向量比 $\kappa$ 同时控制所有合法角的本原偶导野层 Hecke 比。零温和角上整个 Rubin 比值是 $\kappa(D_C/D_R)^2$，其余给逐支亚纯插值，两行在每支充分深的本原偶导层皆非零。[完整证明](results/R2219-the-same-global-scalar-in-the-inert-rubin-quotient-and-every-primitive-wild-tame-angle.md)。
@@ -40,3 +36,7 @@
 ### R2221：One fixed multiple realizes every ordinary Artin class on finitely many primitive diagonals
 
 任意有限多个普通素数与深度可用同一固定倍点，使每个对角原始支撑内的惰性标记单独实现全部指定 Artin 类，交重数可指定为奇数且模任意预定 $p$ 幂为一。给出两个倍数隔离指定因子的补偿式，仍缺无限窗口的一致性。[完整证明](results/R2221-one-fixed-multiple-realizes-every-ordinary-artin-class-on-finitely-many-primitive-diagonals.md)。
+
+### R2222：A solvable mixed-point quotient with precisely the original divisible directions at an ordinary prime
+
+每个大普通 $p$，原 Selmer 仿射域与独立驯反圆分阿贝尔域的混合点商全部可除子群和 Tate 模精确来自原通常群。反射域给有理正号，矩形差的有限块误差不含可除方向。[完整证明](results/R2222-a-solvable-mixed-point-quotient-with-precisely-the-original-divisible-directions-at-an-ordinary-prime.md)。

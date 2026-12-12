@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2222（A solvable mixed-point quotient with precisely the original divisible directions at an ordinary prime）**。每个大普通 $p$，原 Selmer 仿射域与独立驯反圆分阿贝尔域的混合点商全部可除子群和 Tate 模精确来自原通常群。反射域给有理正号，矩形差的有限块误差不含可除方向。[完整证明](results/R2222-a-solvable-mixed-point-quotient-with-precisely-the-original-divisible-directions-at-an-ordinary-prime.md)。
+
 - **R2221（One fixed multiple realizes every ordinary Artin class on finitely many primitive diagonals）**。任意有限多个普通素数与深度可用同一固定倍点，使每个对角原始支撑内的惰性标记单独实现全部指定 Artin 类，交重数可指定为奇数且模任意预定 $p$ 幂为一。给出两个倍数隔离指定因子的补偿式，仍缺无限窗口的一致性。[完整证明](results/R2221-one-fixed-multiple-realizes-every-ordinary-artin-class-on-finitely-many-primitive-diagonals.md)。
 
 - **R2219（The same global scalar in the inert Rubin quotient and every primitive wild tame angle）**。匹配 Néron 微分及 Betti 周期后，$225/5625$ 的固定旧向量比 $\kappa$ 同时控制所有合法角的本原偶导野层 Hecke 比。零温和角上整个 Rubin 比值是 $\kappa(D_C/D_R)^2$，其余给逐支亚纯插值，两行在每支充分深的本原偶导层皆非零。[完整证明](results/R2219-the-same-global-scalar-in-the-inert-rubin-quotient-and-every-primitive-wild-tame-angle.md)。
