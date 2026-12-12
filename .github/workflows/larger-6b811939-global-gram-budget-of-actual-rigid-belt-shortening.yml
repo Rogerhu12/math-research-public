@@ -1,0 +1,215 @@
+name: Pay the entire Gram and reach budgets for actual finite shortening on a physical belt
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-global-gram-budget-of-actual-rigid-belt-shortening.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 320
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        part: [0,1,2,3,4,5,6,7]
+    steps:
+      - name: Read public rules and restore the pinned global curvature enclosure
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules"
+          cd "$RUNNER_TEMP/rules"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          geometry=7499f2ea52d87020b6098d3a3aebd6cd301761b9
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry"
+          git diff "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md
+          git show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > "$RUNNER_TEMP/source.yml"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: twelve-joint-source
+          run-id: 48892791780
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/payload
+      - name: Enclose actual horizontal sections, both material charts and both hemispheres
+        shell: bash
+        env:
+          OPENBLAS_NUM_THREADS: '2'
+          OMP_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python - <<'RESTORE'
+          from pathlib import Path
+          import textwrap
+          src=Path('source.yml').read_text().split("cat > signed_gauss.py <<'GAUSS'\n",1)[1].split('\n          GAUSS',1)[0]
+          out=next(Path('payload').rglob('whole.py')).parent
+          (out/'signed_gauss.py').write_text(textwrap.dedent(src)+'\n')
+          Path('where.txt').write_text(str(out.resolve()))
+          RESTORE
+          cd "$(cat "$RUNNER_TEMP/where.txt")"
+          cat > height.py <<'HEIGHT'
+          """Certify a genuine height strip over every material element and the complete time interval."""
+          import hashlib,inspect,json,sys
+          from pathlib import Path
+          import numpy as np
+          import signed_gauss as G
+          LO,HI=.135,.28
+          TESTS=((.0001,.0001),(.006,.002),(.03,.01),(.05,.02))
+          def down(a):return np.nextafter(a,-np.inf)
+          def up(a):return np.nextafter(a,np.inf)
+          oldprice=G.price
+          def augmented(l,h,chart):
+              original=oldprice(l,h,chart)
+              jets=[(l[:,i,:],h[:,i,:]) for i in range(6)]
+              n=G.cross(jets[1],jets[2]);A,B,C=[G.dot(n,j) for j in jets[3:]]
+              zx=(jets[1][0][:,2],jets[1][1][:,2]);zq=(jets[2][0][:,2],jets[2][1][:,2])
+              cross=G.prod(B,G.prod(zx,zq))
+              H=G.add(G.sub(G.prod(A,G.sq(zq)),G.add(cross,cross)),G.prod(C,G.sq(zx)))
+              det=G.dot(n,n);dh=np.maximum(0.,det[1])
+              den=up(6.05*up(dh*up(np.sqrt(dh))))
+              mag=np.maximum(0.,np.maximum(H[0],-H[1]))
+              gap=np.maximum(0.,down(mag/np.maximum(den,1.e-300)))
+              # Two homogeneous representatives for each null tangent remain valid
+              # when one coefficient of the second form vanishes.
+              discr=G.sub(G.sq(B),G.prod(A,C))
+              dr=(np.maximum(0.,down(np.sqrt(np.maximum(0.,discr[0])))),up(np.sqrt(np.maximum(0.,discr[1]))))
+              minus=lambda a:(-a[1],-a[0])
+              def speed(a,b):
+                  la=G.add(G.prod(a,zx),G.prod(b,zq));aa=(a[0][:,None],a[1][:,None]);bb=(b[0][:,None],b[1][:,None])
+                  v=G.add(G.prod(aa,jets[1]),G.prod(bb,jets[2]));mag=G.sq(la)[0]
+                  norm=G.dot(v,v)[1];return np.maximum(0.,down(mag/np.maximum(norm,1.e-300)))
+              both=[]
+              for u in (dr,minus(dr)):
+                  both.append(np.maximum(speed(C,G.add(minus(B),u)),speed(G.add(B,u),minus(A))))
+              m2=np.maximum(np.maximum(0.,down(gap*gap)),np.minimum(*both))
+              nz=G.sq((n[0][:,2],n[1][:,2]))[0]
+              s2=np.minimum(1.,up(1.-down(nz/np.maximum(dh,1.e-300))))
+              m2=np.where(original[:,1]<-.03,m2,0.)
+              return np.column_stack((original,H[0],H[1],gap,m2,s2))
+          G.price=augmented
+          def height(v):
+              low,high=v[:,4],v[:,7]
+              return np.maximum(0.,np.maximum(low,-high)),np.maximum(abs(low),abs(high))
+          def roots(k):
+              # Endpoints already belong to closed interval rows 0..11.
+              return np.stack((k[:,0],k[:,1],k[:,5]//4,k[:,3]),axis=1)
+          def run(part):
+              G.run(part);file=Path('signed-gauss-%02d.npz'%part)
+              with np.load(file,allow_pickle=False) as a:k=a['key'];v=a['val']
+              keep=(k[:,5]>=0)&(k[:,5]<12);k=k[keep];v=v[keep];r=roots(k);lo,hi=height(v)
+              need=(lo<=HI)&(hi>=LO)
+              selected=set(map(tuple,r[need]));before=len(v)
+              if selected:
+                  src=inspect.getsource(G.run)
+                  swaps=[('matrices(v,1) for v in wa','matrices(v,2) for v in wa'),
+                         ('matrices(v,2) for v in wt','matrices(v,3) for v in wt'),
+                         ('matrices(wr,1)','matrices(wr,2)'),
+                         ('(4*t+u,u,(P@l).min(axis=0),(P@h).max(axis=0))',
+                          '(4*t+u//2,u//2,(P@l).min(axis=0),(P@h).max(axis=0))')]
+                  for a,b in swaps:
+                      assert src.count(a)==1,a
+                      src=src.replace(a,b)
+                  anchor='for ia,M in enumerate(am[q]):';assert src.count(anchor)==1
+                  line=next(z for z in src.splitlines() if anchor in z);indent=line[:len(line)-len(line.lstrip())]
+                  src=src.replace(line,indent+'if (side,j,t,q) not in selected:continue\n'+line)
+                  env=G.__dict__.copy();env['selected']=selected;exec(src,env);env['run'](part)
+                  with np.load(file,allow_pickle=False) as a:k2=a['key'];v2=a['val']
+                  real=(k2[:,5]>=0)&(k2[:,5]<12);k2=k2[real];v2=v2[real];r2=roots(k2)
+                  assert set(map(tuple,r2))==selected
+                  small=np.array([tuple(row) in selected for row in r])
+                  # 2x radial, 2x angular, 2x temporal for every replaced root.
+                  assert len(k2)==8*int(small.sum()),(len(k2),small.sum())
+                  v=np.vstack((v[~small],v2))
+              low,high=height(v);hit=(low<=HI)&(high>=LO)
+              reduced=np.column_stack((low[hit],high[hit],v[hit,1],v[hit,-2],v[hit,-1]))
+              out=Path('height-whole-%02d.npz'%part)
+              np.savez_compressed(out,bad_data=reduced,before=before,after=len(v),refined=len(selected))
+              print('HEIGHT_SHARD',part,before,len(v),len(selected),len(reduced),hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
+          def gaps(a):
+              if len(a)==0:return [[LO,HI]]
+              p=LO;g=[]
+              for l,h in a[np.argsort(a[:,0])]:
+                  if h<p:continue
+                  if l>HI:break
+                  if l>p:g.append([float(p),float(l)])
+                  p=max(p,h)
+                  if p>=HI:break
+              if p<HI:g.append([float(p),HI])
+              return sorted([v for v in g if v[1]-v[0]>1.e-8],key=lambda v:v[0]-v[1])
+          def collect():
+              fs=sorted(Path('.').rglob('height-whole-*.npz'));assert len(fs)==8
+              allv=[];meta=[]
+              for f in fs:
+                  with np.load(f,allow_pickle=False) as z:
+                      allv.append(z['bad_data']);meta.append([int(z[k]) for k in ('before','after','refined')])
+              vals=np.concatenate(allv);res=[];E=7.401e-9
+              for width in (.006,.015,.027,.039):
+                  pool=[]
+                  for left in np.arange(.152,.25,.002):
+                      for taper in (.012,.018,.024,.032):
+                          right=left+width
+                          if left-taper<LO or right+taper>HI:continue
+                          core=(vals[:,0]<=right)&(vals[:,1]>=left)
+                          shell=(vals[:,0]<=right+taper)&(vals[:,1]>=left-taper)
+                          if not np.any(core):continue
+                          m2=float(vals[core,3].min());s2=float(vals[shell,4].max());K=float(vals[core,2].max())
+                          if m2<=0. or K>=-.03:continue
+                          coeff=int(np.ceil(.56/m2))+1;d=coeff*E;h=up(1.876*d/taper)
+                          if d>.001:continue
+                          relative=up(E+2*d*(1+E)*s2+1.e-12)
+                          reach=down(.33079*(1-d)**2/(1+d+.33079*h)-1.e-10)
+                          margin=down((2-d)*coeff*m2-1.-1.e-10)
+                          if reach<=.330656:continue
+                          pool.append(dict(core=[float(left),float(right)],support=[float(left-taper),float(right+taper)],
+                                           m2=m2,s2=s2,K=K,gain=coeff,relative=relative,reach=reach,margin=margin))
+                  if pool:res.append(min(pool,key=lambda e:e['relative']))
+              out=Path('height-whole-report.json');out.write_text(json.dumps(dict(shards=meta,optimal=res),separators=(',',':'))+'\n')
+              print('TRUE_FINITE_GLOBAL',json.dumps(res,separators=(',',':')),hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':
+              if sys.argv[1]=='collect':collect()
+              else:run(int(sys.argv[1]))
+          HEIGHT
+          python -u height.py ${{ matrix.part }}
+          cp height-whole-*.npz height.py "$RUNNER_TEMP/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2339-physical-gram-belt-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/height-whole-*.npz
+            ${{ runner.temp }}/height.py
+  combine:
+    runs-on: ubuntu-24.04
+    needs: audit
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2339-physical-gram-belt-*
+          merge-multiple: true
+      - name: Intersect the material and temporal enclosures
+        run: |
+          python -m pip install --disable-pip-version-check numpy==2.2.6
+          python - <<'REPORT'
+          from pathlib import Path
+          import sys,types
+          shell=types.ModuleType('signed_gauss')
+          shell.price=lambda *a:None
+          sys.modules['signed_gauss']=shell
+          import height
+          height.collect()
+          REPORT
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2339-complete-gram-belt
+          path: height-whole-report.json
