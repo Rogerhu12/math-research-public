@@ -51,7 +51,7 @@ jobs:
           echo '6e198335f91e127f86b25343022d1abbfa4ffe38695890631ffc690219ee409e  previous.zip' | sha256sum -c -
           unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
           printf '%s  %s\n' 'a06a6d5b8022c67c2b1de9e8374ae971611024c22c13788460c010174bf83f28' 'annulus/local-0.npz' | sha256sum -c -
-      - name: Fit local physical cubics at the real equator and both disks
+      - name: Insert the independent intermediate poses at the real equator and both disks
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
