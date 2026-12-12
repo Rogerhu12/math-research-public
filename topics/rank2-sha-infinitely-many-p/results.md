@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2367（An infinite elementary ring class tower with one fixed rank-zero norm kernel, exact primary lengths and cohomologically trivial descent）**。对密度一 $r$，以真联合初形最小次数 $\kappa$ 选一固定循环范数核 $A/K$ 和无限初等反圆分塔。每层 $D$ 上点群及整个通常 Sha 有限且 $v_r\#\Sha(A/D)=2\kappa[D:K]$。限制得所有子群不变量，核限制满射，主群上同调平凡。[完整证明](results/R2367-an-infinite-elementary-ring-class-tower-with-one-fixed-rank-zero-norm-kernel-exact-primary-lengths-and-cohomologically-trivial-descent.md)。
+
 - **R2366（Small arithmetic representatives for every virtual radical and a quadratic height cost for replacing them by points）**。混合单侧标量域每个 $N$ 次虚单位类有高度 $\ll N\sqrt d\log(2N)$ 的实整代表。归一 Weil 函数在所有扭点给一致高度误差，非零原类的阿贝尔点代表与小算术代表相差的 $N$ 次幂因子高度至少 $\beta(1-1/e)N^2/2-O(\sqrt d\log N)$。[完整证明](results/R2366-small-arithmetic-representatives-for-every-virtual-radical-and-a-quadratic-height-cost-for-replacing-them-by-points.md)。
 
 - **R2365（The exact complex cost of solving the two-type integral rotation equation below the leading coefficient radius）**。在 $R\le\exp(-\sum_{p\notin S,\ {\rm split}}\log p/(p-1)^2)$ 的复圆盘，以多项式大小的旋转、至多对数幂个未知整射流解真截面的旋转方程。最小整倍数恰是两型主分母，最小复范数的对数除以 $N$ 极限精确等于通过素数的正权和。逐阶同时满足所有局部格，且在严格内盘只有对数幂损失。[完整证明](results/R2365-the-exact-complex-cost-of-solving-the-two-type-integral-rotation-equation-below-the-leading-coefficient-radius.md)。
