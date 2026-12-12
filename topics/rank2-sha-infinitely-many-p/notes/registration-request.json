@@ -2,32 +2,32 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2363,
-      "source": "notes/2026-12-12-the-coherent-quadratic-toric-form-on-all-regular-split-auxiliaries-and-its-exact-two-prime-test-for-the-original-selmer-group.md",
-      "result": "results/R2363-the-coherent-quadratic-toric-form-on-all-regular-split-auxiliaries-and-its-exact-two-prime-test-for-the-original-selmer-group.md",
-      "title": "The coherent quadratic toric form on all regular split auxiliaries and its exact two-prime test for the original Selmer group",
-      "summary": "所有充分大 $r$，任意正则分裂辅助的实际多元环类元模 $r$ 属于 $I^{\\min(\\dim\\mathrm{Sel}_r,r-1)}$。实际分布关系给协调二次型，任意二次非零都能压至至多两素并推出原 $r$ 主部为零，不预设混合中心非零。"
+      "number": 2367,
+      "source": "notes/2026-12-12-an-infinite-elementary-ring-class-tower-with-one-fixed-rank-zero-norm-kernel-exact-primary-lengths-and-cohomologically-trivial-descent.md",
+      "result": "results/R2367-an-infinite-elementary-ring-class-tower-with-one-fixed-rank-zero-norm-kernel-exact-primary-lengths-and-cohomologically-trivial-descent.md",
+      "title": "An infinite elementary ring class tower with one fixed rank-zero norm kernel, exact primary lengths and cohomologically trivial descent",
+      "summary": "对密度一 $r$，以真联合初形最小次数 $\\kappa$ 选一固定循环范数核 $A/K$ 和无限初等反圆分塔。每层 $D$ 上点群及整个通常 Sha 有限且 $v_r\\#\\Sha(A/D)=2\\kappa[D:K]$。限制得所有子群不变量，核限制满射，主群上同调平凡。"
     },
     {
-      "number": 2364,
-      "source": "notes/2026-12-12-a-controlled-local-period-at-the-study-prime-removes-one-moving-point-mark-and-the-entire-ray-modulus.md",
-      "result": "results/R2364-a-controlled-local-period-at-the-study-prime-removes-one-moving-point-mark-and-the-entire-ray-modulus.md",
-      "title": "A controlled local period at the study prime removes one moving point mark and the entire ray modulus",
-      "summary": "容许在研究素数处有可控补偿周期，移动旧点标记由 $r$ 个降至 $r-1$ 个，成功密度为 $p^{-e(s+1)+\\min(e,(a-u)_+)}$。普通标量理想类最终主化等价于可造只坏两处的真扭子且补偿周期有统一上界。"
+      "number": 2368,
+      "source": "notes/2026-12-12-one-small-height-division-point-marks-every-study-prime-and-the-affine-fields-have-an-exact-common-discriminant.md",
+      "result": "results/R2368-one-small-height-division-point-marks-every-study-prime-and-the-affine-fields-have-an-exact-common-discriminant.md",
+      "title": "One small-height division point marks every study prime and the affine fields have an exact common discriminant",
+      "summary": "全体 $p\\mid N$ 一起只需一枚高度 $O(p_{\\min}^{-1/2})$ 的真除点作标记。仿射域给处处未分歧的循环 $N$ 次覆盖及相同判别式，$E_{225}$ 同倍区间在全部相关分歧处有同局部代数。若所有原余秩均至少二，同一判别式的域数大于 $N^2$。"
     },
     {
-      "number": 2365,
-      "source": "notes/2026-12-12-the-exact-complex-cost-of-solving-the-two-type-integral-rotation-equation-below-the-leading-coefficient-radius.md",
-      "result": "results/R2365-the-exact-complex-cost-of-solving-the-two-type-integral-rotation-equation-below-the-leading-coefficient-radius.md",
-      "title": "The exact complex cost of solving the two-type integral rotation equation below the leading coefficient radius",
-      "summary": "在 $R\\le\\exp(-\\sum_{p\\notin S,\\ {\\rm split}}\\log p/(p-1)^2)$ 的复圆盘，以多项式大小的旋转、至多对数幂个未知整射流解真截面的旋转方程。最小整倍数恰是两型主分母，最小复范数的对数除以 $N$ 极限精确等于通过素数的正权和。逐阶同时满足所有局部格，且在严格内盘只有对数幂损失。"
+      "number": 2369,
+      "source": "notes/2026-12-12-one-compatible-unit-disk-solution-of-all-two-type-rotation-equations-and-the-exact-cost-at-every-prefix.md",
+      "result": "results/R2369-one-compatible-unit-disk-solution-of-all-two-type-rotation-equations-and-the-exact-cost-at-every-prefix.md",
+      "title": "One compatible unit disk solution of all two-type rotation equations and the exact cost at every prefix",
+      "summary": "选定每个分裂素的同一取向，单位方向要求一次整差分像，收缩方向要求二次，另一嵌入只要求整系数。对两型同时在单位圆盘有一组逐阶相容、紧子盘绝对收敛的旋转差分解，当且仅当所保留的通常主部全部无限。任一前缀最小倍数恰为惯性阶乘与普通二次逆公分母之积，闭单位盘额外复代价为 $\\exp(o(N))$。"
     },
     {
-      "number": 2366,
-      "source": "notes/2026-12-12-small-arithmetic-representatives-for-every-virtual-radical-and-a-quadratic-height-cost-for-replacing-them-by-points.md",
-      "result": "results/R2366-small-arithmetic-representatives-for-every-virtual-radical-and-a-quadratic-height-cost-for-replacing-them-by-points.md",
-      "title": "Small arithmetic representatives for every virtual radical and a quadratic height cost for replacing them by points",
-      "summary": "混合单侧标量域每个 $N$ 次虚单位类有高度 $\\ll N\\sqrt d\\log(2N)$ 的实整代表。归一 Weil 函数在所有扭点给一致高度误差，非零原类的阿贝尔点代表与小算术代表相差的 $N$ 次幂因子高度至少 $\\beta(1-1/e)N^2/2-O(\\sqrt d\\log N)$。"
+      "number": 2370,
+      "source": "notes/2026-12-12-small-weil-fibers-for-every-usual-class-and-the-minimum-degree-needed-to-put-several-of-their-points-in-a-solvable-extension.md",
+      "result": "results/R2370-small-weil-fibers-for-every-usual-class-and-the-minimum-degree-needed-to-put-several-of-their-points-in-a-solvable-extension.md",
+      "title": "Small Weil fibers for every usual class and the minimum degree needed to put several of their points in a solvable extension",
+      "summary": "每个有限通常 Selmer 类有真实小高度 Weil 纤维，点域消去对侧分量。经单位根幂移动可在 $K^{ab}$ 上实现含独立 $\\prod A_{n_i}$ 的分解域。使每纤维有点落入最大可解扩张的底域度至少 $\\prod n_i$，在标量底上取等。"
     }
   ],
   "read_results": []
