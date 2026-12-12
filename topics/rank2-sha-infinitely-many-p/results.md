@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2489（The unsquared inert Brandt ideal and the exact order of the two-logarithm integer tensor）**。任意偶数个惯性辅助的真整数表除每处一个增广因子后，在逐处范数商生成横截 Pfaffian 与反向乘积的理想。特别 $a=\min_i v_r(q_i+1)$，两惯性对的 $v_r(\operatorname{ord} W_{EE})=(a-t_r-2d)_+$，$d$ 为两点约化行列式赋值。两型、全深、任意对，完全去掉平方损失。[完整证明](results/R2489-the-unsquared-inert-brandt-ideal-and-the-exact-order-of-the-two-logarithm-integer-tensor.md)。
+
 - **R2488（All finite Selmer depths on a fixed density-half family of inert primes and the sharp three-place coverage threshold）**。密度 $1/2$ 的固定高斯惰性素数族，每 $p$ 只用三处 $p\mid\ell+1$，无旧点相位。两原曲线全深度误报至多 $2p^{-2}$。独立采样 $(p-1)(\log p+c\log\log p)$ 次的短缺率渐近 $(\log p)^{2-c}/(2p)$，横向可求和恰需 $c>2$。[完整证明](results/R2488-all-finite-selmer-depths-on-a-fixed-density-half-family-of-inert-primes-and-the-sharp-three-place-coverage-threshold.md)。
 
 - **R2487（A quadratic point of logarithmic height isolates the original ordinary place in the global root discriminant）**。同一 $E_1$ 上高度 $\le(9/2)\log r+O_F(1)$ 的二次点吸收所有非目标嵌入真角分歧，保原分点阶。全局 $\log(\mathrm{rd}(T_rM_r)/\mathrm{rd}(T_r))$ 为零或 $\log r/(r[F:\mathbf Q])$，后者等价 $\lambda_r=2$。[完整证明](results/R2487-a-quadratic-point-of-logarithmic-height-isolates-the-original-ordinary-place-in-the-global-root-discriminant.md)。
