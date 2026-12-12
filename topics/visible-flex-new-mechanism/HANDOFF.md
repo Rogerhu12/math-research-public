@@ -32,9 +32,9 @@
 
 ## B global　完整闭球的材料与补面
 
-[四层闭球九个正材料图](results/R940-projecting-finite-landmark-distance-images-recovers-a-single-global-material-clock-and-bounds-its-full-metric.md)同物D₀≤7.127999783、首末各1/1024时段reach≥.713、末相两号>2.46153834/2.47243470、去标>.19346304。整时管>.02888726，尚欠整时.1D₀。另件五层球D₀<7.270541262、两号>2.46006641/2.47069632、去标>.11121369；332个测地扇细网五姿整谱[.02164,19.25156]，全管另欠。
+[当前全局清单](GAPS.md)已分成活摘要与两卷完整历史。118段原闭球全时914 ppm；[三镜精确等长的真实改形](results/R940-positive-diagonal-world-scales-match-both-whole-mirror-meridians-and-the-marked-equator-to-the-fixed-middle-sphere.md)在全时有相同的两条极经和四分之一腰，校准后初径<2.987209、末双签>.897048、末邻域去标差正。原像三镜十二边在定宽邻域对单一靶严低于一ppm。[六个平顶及十二条柱带](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md)给另一连续闭球，使覆盖全部宏标的整个开邻域精确同g，保原严格几何界。八面真实张量和同一输入的整域精化尚欠。五姿原中心靶的7.48 ppm与整时914 ppm各属其物。
 
-[真厚两步球的固定二标](results/R940-one-fixed-material-annulus-through-all-the-macro-marks-can-be-made-common-to-arbitrary-precision-at-every-physical-time.md#two-original-marks-suffice-for-both-rigid-signs)迫共同误>.11772；三层物换标后的反向内距迫误>.251838。[全钟测度压力](results/R940-the-polarized-third-variation-of-total-mean-curvature-tests-every-bending-of-a-closed-sphere.md)已控厚带矩，尚须真闭帽响应、全域度量和固定精化。[五姿三镜标定](results/R940-positive-diagonal-world-scales-match-both-whole-mirror-meridians-and-the-marked-equator-to-the-fixed-middle-sphere.md)真初径<2.986252、管>.2986535、末两签>.8964344，三镜网精确同g。另条118段运动的三镜弧全时精确等长并可共g，八面和新物自身全时管门待证。 [全局缺口](GAPS.md)，[此前摘要](https://github.com/Rogerhu12/math-research-public/blob/f49ebb878d/topics/visible-flex-new-mechanism/HANDOFF.md)。
+[四层球的九个正材料图](results/R940-projecting-finite-landmark-distance-images-recovers-a-single-global-material-clock-and-bounds-its-full-metric.md)已有双宏与首末管，欠自身整时.1D₀。另条已证足厚的两步球，其固定二标迫共同误>.11772，须换形。连续正帽的偏极实际二型弧、全钟压力、解析钟和旧路线见[全局第一卷](GAPS-20261212-part-1.md)，卷盘、Hu与环面见[第二卷](GAPS-20261212-part-2.md)。
 
 ## C exact jet extension
 
