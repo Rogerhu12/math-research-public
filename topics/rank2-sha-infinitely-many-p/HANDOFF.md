@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2699：Many large split prime divisors of each genuine angular lift on density-one exterior avoidance subrays
-
-由强射线上真实 $89$ 阶锚选定单个非零旧表范数权，改造为 $q=m\ell+nr$ 三素数并排除其他 $\ell$ 壳。任意外部可逆同余的一条正密度强射线子族中几乎每个 $q$ 都有 $\gg q/\log^2 q$ 个不同 $\ell\asymp q$，在 $W_q$ 上一个有向赋值均为固定 $D\ne0$。五线性形式二阶矩给相对密度一。故 $h(W_q)\gg q/\log q$，存在同一序列对每个 $t\nmid D$ 在 $K^\times/K^{\times t}$ 同时独立。仍须原 $q$ 残值非平凡。[完整证明](results/R2699-many-large-split-prime-divisors-of-each-genuine-angular-lift-on-density-one-exterior-avoidance-subrays.md)。
-
 ### R2700：The Brandt tangent product on Cerednik–Drinfeld components and a component class of exact minus-Euler order
 
 切换 $q$ 的 Shimura 曲线双部 Brandt 图，势 $(f,-f)$ 的分量群阶 $k_q/\gcd(k_q,g_q)$，$k_q=q+1+a_q(B)$，$g_q$ 一致有界。旧 CM 顶点上真 $K_2$ 符号的非水平驯符号三次加权积恰为 $M(q)$，纯顶点配对恒零。深治理可令 $B[p^h]=-1$ 且 $p^{2h}\mid k_q$。[完整证明](results/R2700-the-brandt-tangent-product-on-cerednik-drinfeld-components-and-a-component-class-of-exact-minus-euler-order.md)。
+
+### R2701：A single sequence of cyclic Taylor determinants for the entire split product and its exact complex defect
+
+两固定度 $360$ 截面的互补 Taylor 系数在 $6h=q-1$ 逐一给全整权。固定次数插值给 $K$ 上一列循环行列式 $D_h$，旧射线上 $D_h\bmod\pi=Z_q$ 覆盖全部标签。复端 $1-|D_h|^2$ 双向等价于系数高阶循环差的平方和乘 $h$，且 $\ll\exp(-6h\log h+O(h))$。每个非零表上严格正，模 $q$ 恒为零。还须排除回避族上 $D_h^{720}\equiv1$，即另一方向的同余。[完整证明](results/R2701-a-single-sequence-of-cyclic-taylor-determinants-for-the-entire-split-product-and-its-exact-complex-defect.md)。
