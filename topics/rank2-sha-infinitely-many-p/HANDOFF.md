@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：06ce7f4203319904a5190e501aceba1f828a380d
+最近读过的提交：109c9e3c71586657a06ba4d2fe38e298b0f2b211
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2409 两型正则周期最低赋值为 $s_r$。R2413–29 真整环类�
 
 ## 新增数学结论
 
-### R2459：Simultaneous integral Kummer control of the exact angular rows with one-digit separation from the old points
-
-强分裂射线真实忠实行除尽后，两定向全部 $\varphi(r-1)$ 行在 $G_{F^{\rm ab}}$ 上的联合 Kummer 像满整 Tate 乘积。可在任一阿贝尔分裂条件内让两原点双向读数为零至任意精度，仅留真正 $\omega$ 行的 $r$ 倍指定单位。仅两个镜面型可能损一位。[完整证明](results/R2459-simultaneous-integral-kummer-control-of-the-exact-angular-rows-with-one-digit-separation-from-the-old-points.md)。
-
 ### R2460：Quantitative escape and simultaneous short imaginary quadratic realizations of original Selmer reductions
 
 固定非几何混合原类，单处最小二次实现判别式 $d(\ell)$ 的 $\limsup d(\ell)/(\log\log\ell\log\log\log\ell)\ge1/\log2$。任意 $s$ 个局部模 $M$ 余类有真正虚二次点同时实现，判别式 $\ll\min(Q^3,(CM^2)^{3s}Q^{3/2}\log^3(2Q))$。[完整证明](results/R2460-quantitative-escape-and-simultaneous-short-imaginary-quadratic-realizations-of-original-selmer-reductions.md)。
+
+### R2461：A strict quarter bound with a square-root gap for the actual one-sided period and the original Selmer dimension
+
+正下对数密度的研究素数 $r$，各有幂次多个分裂辅助 $q$，两侧原标记周期阶 $u$ 同时满足 $\dim\mathrm{Sel}_r(E/\mathbf Q)\le u\le(r-1)/4-(1-o(1))\sqrt r/2$。R2457 的真大系数与稀疏整 Gauss 商矛盾，排除整个四分之一以上范围。[完整证明](results/R2461-a-strict-quarter-bound-with-a-square-root-gap-for-the-actual-one-sided-period-and-the-original-selmer-dimension.md)。
