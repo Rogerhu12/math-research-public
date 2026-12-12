@@ -140,3 +140,39 @@ Test it against \(\psi=(1-|z|^2/h^2)_+^2\) on a disk of radius \(h\), with \(e^u
 If \(|K_g|\le(1-\beta)k^2\) on the disk, both phases have positive area whenever \(\beta>e^{2a}-1\) and \(mh>R\sqrt{12a/(\beta-e^{2a}+1)}\). For \(a=5\cdot10^{-7},\ R=.299,\ \beta=.5\), \(mh>.00104\) suffices. This test uses a log-factor bound after actual conformal registration.
 
 Finally, two doubly saturated isometric \(C^{1,1}\) spheres are rigidly congruent if their signed mean curvatures agree on the positive-curvature material set. Both mean curvatures vanish on the saddle set, so they agree everywhere almost everywhere. The difference of the second forms is a weak trace-free Codazzi tensor. In conformal coordinates its quadratic differential is holomorphic by the weak Cauchy–Riemann equation, and a sphere has no nonzero holomorphic quadratic differential. The first and second forms therefore agree almost everywhere; on each chart the two adapted frames obey the same weak Gauss–Weingarten equations, making their relative Euclidean rotation constant. This also applies after one global choice of the normal signs and uses a common oriented material sphere.
+
+
+### The eroded body and the singular part of the convex hull
+
+Here the full two-sided reach enters in addition to the pointwise curvatures. Let \(\Omega\) be the compact body bounded by the sphere, let signed distance \(d\) be negative in its interior, and set \(C=\{d\le -R\}\). Then
+\[
+ \Omega=C+\overline B_R,\qquad
+ \operatorname{dist}(x,C)=\max(0,R+d(x)),\qquad
+ \operatorname{reach}(C)\ge 2R .
+\]
+For every boundary point \(p\) the center \(p-RN(p)\) belongs to \(C\), by the limiting interior ball at \(p\). For an interior point with \(-R<d<0\), or an exterior point at any distance, choose a closest boundary point \(p\); the displacement lies on its signed normal. The center just given attains the distance \(R+d\) and the signed-distance Lipschitz bound proves optimality. Differentiability of \(d\) on the old open two-sided tube now gives uniqueness of the closest \(C\)-point whenever \(0<\operatorname{dist}(x,C)<2R\). This argument for erosion applies to any such thick sphere.
+
+Write \(h\) for the support function of \(\operatorname{conv}C\) on the unit sphere. The support function of \(\operatorname{conv}\Omega\) is \(h+R\). For a doubly saturated sphere the positive measure
+\[
+                 \mu=\Delta_{\mathbb S^2}h+2h
+\]
+is singular with respect to spherical area. Its total mass satisfies
+\[
+                 \mu(\mathbb S^2)\ge 2\pi\bigl(\operatorname{diam}\Omega-2R\bigr).
+\]
+To see the singularity, omit the null set of directions where the convex support has multiple maximizers. Also omit the Gauss image of the surface null set where either the true graph is not twice differentiable, the Lipschitz normal is not differentiable, or double saturation fails. A Lipschitz map of two-dimensional charts takes such a null set to a spherical null set. At any remaining direction \(n\), its unique maximizer \(p\) is a point of the original surface and \(N(p)=n\). Its supporting tangent plane and the second-order graph expansion give \(S(p)\ge0\) with the outward convention. Thus \(S(p)=I/R\).
+
+Take any nearby direction \(n'\) and choose any maximizer \(p'\) on the original boundary. Compactness and uniqueness at \(n\) imply \(p'\to p\). Differentiability of the graph and normal there implies
+\[
+ n'-n=R^{-1}\Pi_{T_p}(p'-p)+o(|p'-p|),\qquad
+ p'-p=R(n'-n)+o(|n'-n|).
+\]
+This holds uniformly over these choices of maximizing points, in the sense of the displayed little-oh limit. The corresponding convex-core supporter is \(p'-Rn'\); conversely all supporters of the core's convex hull at \(n'\) belong to the convex hull of such points. Therefore its support-point map has zero derivative almost everywhere. More explicitly, at the Alexandrov twice-differentiability points of the convex degree-one homogeneous extension of \(h\), its gradient is the unique supporter. The displayed expansion gives zero for its tangential derivative, or equivalently \(\nabla^2_{\mathbb S^2}h+hI=0\) almost everywhere for the absolutely continuous part of the convex Hessian. That matrix measure is positive; taking its trace proves the assertion. Finally \(\int 2h=\int(h(n)+h(-n))\,d\sigma\). The integrand is at least \(D_C|e\cdot n|\) for any diameter direction \(e\) of \(C\), and \(D_C=\operatorname{diam}\Omega-2R\). The integral of \(|e\cdot n|\) is \(2\pi\). In particular a global \(W^{2,1}\) convex support function on a doubly saturated thick sphere forces \(C\) to be a point and the body to be round. A positive lower bound on the singular mass is compatible with weak convergence to a smooth reference hull.
+
+There is an independent geometric verification in the mean-convex case. If \(H\ge0\) a.e., there is no negative-umbilic phase, and \(p\mapsto p-RN(p)\) has rank at most one a.e.; its image has zero two-dimensional measure. This image contains \(\partial C\), since boundary points of \(C\) have \(d=-R\). Hence \(C\) has no interior (a compact body containing a ball has boundary of positive two-dimensional measure, by radial projection from the ball center). As a result \(C=\partial C\) lies in that image. It is connected: the map taking \(x\in\Omega\setminus C\) to its unique nearest core point and fixing \(C\) is a continuous retraction onto \(C\), using the positive reach just proved. A compact, non-singleton connected set has topological dimension at least one; for positive-reach sets the topological and Hausdorff dimensions agree and are integers. Since \(\mathcal H^2(C)=0\), a non-singleton core in this case has dimension one. Theorem 8.8 of Rataj and Zajíček now gives a simple \(C^{1,1}\) curve (possibly closed), with a nonempty open arc. [Rataj and Zajíček, *On the structure of sets with positive reach*, Theorem 8.8 and equation (5)](https://arxiv.org/pdf/1604.08841).
+
+On an interior arc the entire radius-\(R\) normal circle about each center belongs to the original surface, since \(R<\operatorname{reach}(C)\) and \(\Omega=C+\overline B_R\). Use an arc-length coordinate and an orthonormal normal frame with no normal rotation. At almost every center the curvature vector is defined and has norm at most \(1/(2R)\). In a unit radial direction \(n\) the offset surface has the circular principal curvature \(1/R\); its other curvature is
+\[
+ -\frac{\gamma''\cdot n}{1-R\gamma''\cdot n}.
+\]
+The coordinate Jacobian is positive. On a set of angles of positive length near a direction perpendicular to \(\gamma''\), its absolute value is strictly less than \(1/R\). Integrating over a positive-length subarc contradicts double saturation. Therefore in the mean-convex case the core is a singleton and the sphere is round. Equivalently, every nonround doubly saturated thick sphere has a negative-umbilic phase of positive area.
