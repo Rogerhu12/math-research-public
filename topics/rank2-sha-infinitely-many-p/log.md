@@ -93,3 +93,5 @@
 2026-12-12 19:20:08 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2691。原 $Z_q^2$ 和 $E_9$ 完整范一抬升在每个正相对密度回避族有 $\mathbf E h(W_q)\le8\,\mathbf E B_q\log\log X+O(X)$。水平带覆盖去除大筛幂损，伴随因子同 harmonic 权抵消，可用 $O(X)$ 代价回收 $X/\log^8 X$ 以下分裂素。
 
 2026-12-12 19:22:10 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2692。充分大 $p\equiv1\bmod360$，惯性 $s\equiv-1\bmod p^a$，构造剩余 $1\oplus\varepsilon_K$ 的普通权二父形式，定四元判别式为 $s$，同族有尖点二面体权一端。任意有限分裂角族在每个充分深单侧扭 $\xi$ 上同一参照中心非零，Katz 值赋值 $1/\varphi(p^a)+\lambda_\chi/\varphi(\operatorname{ord}\xi)$。
+
+2026-12-12 19:22:14 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2693。全部分裂 $q$ 的真 $Z_q$ 由固定有理方向 $b/a$、模 $(720m)$ 周期的整数表恢复，$m=N(a)+N(b)\le\sqrt{3q/2}$。半径 $\sqrt q$ 内无碰撞，恰给比例 $\pi^2/(9\zeta_K(2))+o(1)$，余项用最短代表唯一选取。全乘积有仅含范数至多 $\sqrt{3q/2}$ 素理想的全局提升。

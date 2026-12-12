@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2691：A double-logarithmic mean height for the complete angular lift by exact harmonic weight cancellation
-
-原 $Z_q^2$ 和 $E_9$ 完整范一抬升在每个正相对密度回避族有 $\mathbf E h(W_q)\le8\,\mathbf E B_q\log\log X+O(X)$。水平带覆盖去除大筛幂损，伴随因子同 harmonic 权抵消，可用 $O(X)$ 代价回收 $X/\log^8 X$ 以下分裂素。[完整证明](results/R2691-a-double-logarithmic-mean-height-for-the-complete-angular-lift-by-exact-harmonic-weight-cancellation.md)。
-
 ### R2692：Ordinary residually Eisenstein definite parents of the original curve with a nonzero reference and exact Katz content
 
 充分大 $p\equiv1\bmod360$，惯性 $s\equiv-1\bmod p^a$，构造剩余 $1\oplus\varepsilon_K$ 的普通权二父形式，定四元判别式为 $s$，同族有尖点二面体权一端。任意有限分裂角族在每个充分深单侧扭 $\xi$ 上同一参照中心非零，Katz 值赋值 $1/\varphi(p^a)+\lambda_\chi/\varphi(\operatorname{ord}\xi)$。[完整证明](results/R2692-ordinary-residually-eisenstein-definite-parents-of-the-original-curve-with-a-nonzero-reference-and-exact-katz-content.md)。
+
+### R2693：Every split angular product from periodic directions of norm at most the square root of three halves times the prime
+
+全部分裂 $q$ 的真 $Z_q$ 由固定有理方向 $b/a$、模 $(720m)$ 周期的整数表恢复，$m=N(a)+N(b)\le\sqrt{3q/2}$。半径 $\sqrt q$ 内无碰撞，恰给比例 $\pi^2/(9\zeta_K(2))+o(1)$，余项用最短代表唯一选取。全乘积有仅含范数至多 $\sqrt{3q/2}$ 素理想的全局提升。[完整证明](results/R2693-every-split-angular-product-from-periodic-directions-of-norm-at-most-the-square-root-of-three-halves-times-the-prime.md)。
