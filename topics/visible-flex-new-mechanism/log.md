@@ -443,3 +443,5 @@
 - 2026-12-12 08:46:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五闭球9.6 ppm](results/R940-five-entire-thick-spheres-at-9-6-ppm-by-two-levels-of-physical-position-cubics.md) 两层实三次全材2552256叶全过，初径<2.98625、管≥.298654、腰标>.89643599829，末小段双距。续冻结中姿精化、补隙。
 
 - 2026-12-12 08:52:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 [两实靶精确极盘](results/R940-exact-isometries-at-both-poles-for-the-actual-metrics-of-the-118-interval-path-and-five-cubic-spheres.md) 118弦整时保原g与914 ppm、管≥.29872、双宏，极盘全时零误；五姿保原中物及9.6 ppm、极盘同样贯通。盘宽仅存在，续接外环。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 接入十七姿九盘局部联解。
+
+- 2026-12-12 08:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 [四层闭球](results/R940-projecting-finite-landmark-distance-images-recovers-a-single-global-material-clock-and-bounds-its-full-metric.md#the-entire-fourth-initial-sphere-has-reach-at-least-0713) 99507个叶胞过初相.713真管，D₀≤7.127999783。另件[五层闭球332测地扇](results/R940-three-geodesic-sides-and-the-difference-of-the-actual-radial-curvatures-control-the-whole-spherical-material-triangle.md)独立五姿整度量谱[.02164,19.25156]，仅拟合边长留下片内误差。
