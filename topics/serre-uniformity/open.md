@@ -1,76 +1,8 @@
 # 尚未完成的 Serre 一致性问题
 
-[**R2119-a-uniform-physical-rank-bound-at-true-poles-for-moving-fields-and-every-large-principal-order**](results/R2119-a-uniform-physical-rank-bound-at-true-poles-for-moving-fields-and-every-large-principal-order.md) 已证明。非整 j、二处不分裂的变化 Cartan 域，在二挠标记匹配和奇导子局部同为二次或三次时，任取大阶主系列标号 m 及可删因子乘积 Q，只要 m>(2DQ)^C·2^{ω(p−1)+ω(p+1)}τ(p+1)，其余导子必须击中 ≥p/(2DQ)^C 条复线。所有 p 同余类均可，C 绝对，允许三处野导子。含双有限和与三处剩余不可约判据。
+[**R2119-a-five-term-identity-and-the-period-of-the-paired-binary-sums**](results/R2119-a-five-term-identity-and-the-period-of-the-paired-binary-sums.md) 已证明。模二双有限和的乘法自相关满足五项恒等式。只要自相关非零，全部双非零特征的阶的最小公倍数 d 满足 d⁴≫p 及 d³R≫p，其中 R 是双非零特征个数。对 p≡3 模四的相对密度一素数，存在满足二处非平凡和双非零条件、阶大于 p^{1/√loglog p} 的特征。
 
-仍有二处分裂、判别式超过幂次范围及奇异素数任意大的缺口。纯三次检验暂未包括判别式三的额外单位。 给模二的双有限和建立大阶下界，在密度一的 p≡3 模四层上消去小阶同余例外，并让判别式随层增长。
-
-[**R2119-one-forbidden-split-prime-per-ideal-class-uniform-separation-for-moving-cartan-fields**](results/R2119-one-forbidden-split-prime-per-ideal-class-uniform-separation-for-moving-cartan-fields.md) 已证明。对变化的二处不分裂虚二次域，证明全类群分离的绝对多项式界。相同普通类中两个小的平移候选之比落入有界角核，故其分裂赋值差完全一致。每类只须避开一个分裂素数，用四维筛一次选出小范数代表。含任意移动奇导子乘积、模二与模三、单一主系列权重及正规化子。
-
-须把统一的物理矩阵秩下界传到实际导子和原点，在变化二次域中比较同一标号的可约及不可约部分。 用最高次与低次 Hecke 图分离和单个真极点的联合消失，把固定域、二次导子的删除结论提升到随 p 幂次增长的域及三次导子。
-
-[**R2119-an-exponentially-rare-true-pole-is-required-at-many-inert-levels-with-no-congruence-exception**](results/R2119-an-exponentially-rare-true-pole-is-required-at-many-inert-levels-with-no-congruence-exception.md) 已证明。任取 η<1/8，在每个充分大二倍区间有 ≫X/log²X 个 p≡3 模四的素数层，使固定二处分歧域、二挠符号与旋转在二处相消的实际异常对必须有奇深真极点，且某个此类素数落在相对任意可解 Frobenius 条件密度 ≤exp(−p^η) 的集合。无 q 模 p 同余例外。可预设 p+1 含任意固定二三幂。
-
-这些极端集合依赖 p，不能从它们的相对密度推出原曲线没有这样的分母。还须统一处理未筛选的 p、变化域及二进不匹配。 把自相关的平移检验推进到任意奇阶标号，并以实际极点处的局部参数检验极端集合是否能在同一原点实现。
-
-[**R2119-deleting-a-moving-product-of-small-conductor-primes-at-a-single-principal-label**](results/R2119-deleting-a-moving-product-of-small-conductor-primes-at-a-single-principal-label.md) 已证明。非整 j、固定二处分歧域和 p≡3 模四，在阶 ≥p^ε 的单一主系列标号上，可任选乘积 Q≤p^{ε/(10⁵h_K)} 的奇二次导子因子先行排除。其余因子仍须使 ≫K p/Q⁵ 条线失效，双有限和条件下其中至多一条模二可约。特别可排除三，或任意固定有限集合。
-
-仍需在实际奇深真极点上排除不可约系统同时失效，并处理没有双有限和标号的惰性层。 借助二元和的自相关及移位素数筛构造可检测的高阶标号，强制三处之外的极端奇异真极点。
-
-[**R2119-linear-irreducible-singular-support-on-a-single-odd-principal-type-at-a-true-pole**](results/R2119-linear-irreducible-singular-support-on-a-single-odd-principal-type-at-a-true-pole.md) 已证明。非整 j、固定二处分歧域、p≡3 模四，实际奇二次导子在任一满足双有限和条件且阶 ≥p^ε 的单个主系列标号上必须击中 ≫K p 条模二不可约特征线。无需 q 模 p 的小阶例外，允许所有 q≡±1 模 p。一般标号的失效维数也有同一下界，含可约部分。
-
-结论仍需找到适合的单个标号，并排除实际真极点全部落在不可约系统的小密度集合中。非整性在此处用于消去共同好系统。 对二元和的乘法自相关取二及五的平移差，构造能保证该标号的素数层，并估计实际奇二次导子必须命中的不可约小集合。
-
-[**R2119-one-reducible-line-from-two-binary-sums-in-the-dyadic-sign-module**](results/R2119-one-reducible-line-from-two-binary-sums-in-the-dyadic-sign-module.md) 已证明。p≡3 模四、主系列标号为非平凡奇阶。若其平方特征及逆特征的两个显式模二有限和都非零且平方特征在二处非平凡，4p² 符号型每个该标号恰有一条模二可约的复特征线。直接用 Weierstrass 横坐标构造两个常数项，以 Hasse 正合列控制整个主分量。
-
-还需在能检测原点的主系列阶上找到足够多这样的标号，或把一个这样的标号与同一原点处的大秩下界直接相交。 计算两个二元和的乘积在乘法群上的反变换，给出可核实的高阶双非零条件，再用于任意奇二次导子的实际非整原点。
-
-[**R2119-quadratic-conductor-multiplicity-without-a-congruence-condition-on-the-inert-prime**](results/R2119-quadratic-conductor-multiplicity-without-a-congruence-condition-on-the-inert-prime.md) 已证明。二处分歧的固定虚二次域，任意充分大惰性层 p，在二处和二挠符号匹配且奇局部因子均二次时，真实导子必须使 p^{2−o(1)} 条标号特征线的模二检验失效。消去了 p≡3 模四的限制。二阶元有固定射影直线时改用完整单位和的像格，截断系数环保留全部径向幂零信息。
-
-p≡1 模四时还要区分剩余不可约大像、Q(i) 二面体和可约主分量。两种同余类都缺少排除所有奇深真极点的论证。 在超奇异空间计算两个 Eisenstein 常数项同时为单位时的精确可约重数，寻找无需小阶同余例外的大像方向。
-
-[**R2119-separating-two-angular-sets-of-unequal-orders-through-the-entire-radial-ramification**](results/R2119-separating-two-angular-sets-of-unequal-orders-through-the-entire-radial-ramification.md) 已证明。对 p−1 上二或三的任意幂，证明全径向的角阶分离定理。只要合并后有线性多个有界度的非零图项，及每个低指数角的好系统数为对数级，便迫使失效维数和达到 p² exp(−C L₂ L₃)。允许左右角阶不同，不要求特征形的伽罗瓦作用经角群分解。
-
-须逐一验证真实 Hurwitz 配对的整除性、单位投影、正交性和联合消失上界，尤其是二阶单位元固定射影直线的情形。 对 p≡1 模四保留整环上的单位和像格，组合全类群与角阶分离，消去 p 同余限制。
-
-[**R2119-averaging-the-full-radial-character-in-a-truncated-cyclotomic-ring**](results/R2119-averaging-the-full-radial-character-in-a-truncated-cyclotomic-ring.md) 已证明。剩余特征二或三整除 p−1 时，在截断圆分环中保留主系列特征的幂零部分。证明任意秩 r≥p exp(−C L₂ L₃) 的直和项，经径向作用及稠密角集投影后，平均像长度至少为 r 乘环长再除以 O(L₂³)。允许大素幂、重复角标签和稀疏右输入。
-
-这是有限矩阵定理。还须在真实角指数上构造同时满足平移与特征线分离的集合，检查配对整格和合并后的计数。 把截断环平均应用到二处分歧、p≡1 模四的全类群图，保留全部实际二次导子。
-
-[**R2119-excluding-every-dihedral-residue-in-characteristic-two-by-the-tame-cubic-good-reduction-field**](results/R2119-excluding-every-dihedral-residue-in-characteristic-two-by-the-tame-cubic-good-reduction-field.md) 已证明。p≡3 模四的二挠符号型主系列中，大奇阶惯性的模二不可约表示均为大像。用三次温扩张上的好约化及 Fontaine 上分歧界排除 Q(√±2)，用 p 惰性排除 Q(i)。故奇二次导子必须含小阶同余因子、相对密度 ≤exp(−p^ε) 的因子或 ≥p^{1−2ε} 个不同奇异因子。
-
-可约系统仍可能使全部真极点通过小阶同余例外，需去掉该例外或控制 Eisenstein 主分量的维数。 在固定菱形特征的模二超奇异空间定位可约部分，研究两支 Eisenstein 级数的常数项和重数。
-
-[**R2119-a-quadratic-conductor-obstruction-in-characteristic-two-at-every-inert-level-three-modulo-four**](results/R2119-a-quadratic-conductor-obstruction-in-characteristic-two-at-every-inert-level-three-modulo-four.md) 已证明。二处分歧的固定 Cartan 域、p≡3 模四，在二处与二挠符号匹配并消去全部三次惯性时，任意实际奇二次导子必须使模二 Hecke 检验在 p^{2−o(1)} 条主系列标号特征线上失效。奇导子允许三及任意多个大素因子。第四次接触相消的分支只需考察三和奇深真极点。
-
-重数包括模二可约及二面体系统，尚不能由此断言所有奇深极点都在非可解小密度集合中。 分析模二的可约与二面体主分量，先分离所需的同余条件和可能的额外二次域。
-
-[**R2119-the-two-ramified-ideal-contributions-in-characteristic-two**](results/R2119-the-two-ramified-ideal-contributions-in-characteristic-two.md) 已证明。固定二处分歧的虚二次域、p≡3 模四，二处保留非平凡三次型。全类群模二配对在三个预选奇 Hecke 指数中至少一个有线性秩的中间矩阵。两种二理想贡献互为逆元，和为负一。高斯域先合并单位轨道再约化，并保留偶阶角标记。
-
-须把这个模二秩下界与真实导子处的 Hecke 递推连接，特别是高斯域的单位除数及大二幂角阶。 把二次局部特征先在真实导子上作傅里叶反演，再利用全类群指标恢复低导子矩阵，统计失效的特征线。
-
-[**R2119-the-irreducible-singular-support-alternative-over-every-fixed-nonsplit-dyadic-cartan-field**](results/R2119-the-irreducible-singular-support-alternative-over-every-fixed-nonsplit-dyadic-cartan-field.md) 已证明。任意固定二处不分裂的虚二次 Cartan 域、p≡2 模三，在二挠符号或同域二挠三次角匹配且二与 p 外局部阶均整除三时，去 6p 导子必须击中 p^{2−o(1)} 条有不可约剩余表示的复特征线。故或含相对密度 ≤exp(−p^ε) 的因子，或有 ≥p^{1−2ε} 个不同奇异素因子。允许非平凡类群和三处野导子。
-
-阈值仍依赖 K；三处以外有二次惯性、二处分裂、p≡1 模三以及单个极端奇异素数仍可能发生。给出统一界还要排除同一曲线上的两类支撑。 对照实际符号域、接触和极点深度，把全类群定理用于原始素数集，研究这些素数上的局部相容性。
-
-[**R2119-protecting-the-leading-graph-from-every-lower-hecke-degree-at-three**](results/R2119-protecting-the-leading-graph-from-every-lower-hecke-degree-at-three.md) 已证明。任意固定的二处不分裂虚二次域 K≠Q(√−3) 中，三处的两边导子多项式可直接放入全类群分离引理。选三进范数赋值恰为最高次数的图，所有低次项均因三处局部整性而不能重合。覆盖三处分裂、惰性和分歧，并容许水平理想造成的额外平移。
-
-需将全类群的真实角相位在三处和各额外导子上同时反演，确保所用的初始矩阵确实来自同一个有理点支撑。 完成任意固定二处不分裂域上的有理点比较，核对故障乘法和非紧局部传送，给出相应的不等式。
-
-[**R2119-three-fixed-hecke-indices-separate-the-whole-ideal-class-sum**](results/R2119-three-fixed-hecke-indices-separate-the-whole-ideal-class-sum.md) 已证明。对任意固定的虚二次域 K≠Q(√−3)、二处不分裂，在 Hurwitz 序预选三个奇 Hecke 指数。角核大小 O_K(log²p) 时，至少一项经全类群加权后在模三中仍有线性多个不相消的矩阵位置。若三个都失败，则三个有互不相交分裂支撑的独立元素模 p 落入同一个小群，短乘法关系与高度矛盾。含二分歧、二理想类与高斯单位修正。
-
-尚须把全部类群的权与三幂反演、主系列抽样及实际有理点比较对接，并处理二处分裂和变化的域。 将三算子引理应用于二挠符号及二挠三次方向的原始标记，把异常层的一致重数传到任意固定二处不分裂域。
-
-[**R2119-the-actual-dyadic-correction-and-a-valuation-test-for-singular-support**](results/R2119-the-actual-dyadic-correction-and-a-valuation-test-for-singular-support.md) 已证明。实际 K=Q(√−3) 时，二挠符号乘忠实旋转的二进二次部分恰在 v₂(J)=4,6 为 χ₋₄ 的限制，其他行均平凡。真极点全偶深时，只要二、三进赋值满足列出的任一行，去 6p 的非三倍赋值素数就必须包含相对密度 ≤exp(−p^ε) 的奇异因子，或至少 p^{1−2ε} 个不同奇异素数。无需预设符号域或局部方向。
-
-剩余赋值行可能同时需要二进分歧符号和三进野标记，现有两个四元数模型不能直接同时实现。还须排除奇深极点以及两类奇异支撑。 研究无二标记的三进分划行和它的二进移位，在不同二进导子上比较同一上层配对，继续削减未覆盖的真实分支。
-
-[**R2119-the-binary-sign-at-ring-exponent-two-with-the-ternary-division-marking**](results/R2119-the-binary-sign-at-ring-exponent-two-with-the-ternary-division-marking.md) 已证明。K=Q(√−3) 的符号分划乘积在三处未歧、二处为 χ₋₄ 的限制乘任意温三次时，也得到每个惰性层的不可约奇异重数和素数二择一。用二处基导子二的最后幺幂字符实现符号，恒等配对中两个非正规化子双陪集的系数为四，无需范数七算子。
-
-三处野分歧与二处深符号同时出现时，现有低型未给出这一配对。奇深真极点还会贡献其他二次局部字符。 确定原曲线何时产生这一个二进修正，结合三进秩表写出不依赖抽象局部字符的结论。
-
-[**R2119-the-actual-three-adic-rank-of-the-rotation-and-partition-inertias**](results/R2119-the-actual-three-adic-rank-of-the-rotation-and-partition-inertias.md) 已证明。K=Q(√−3) 时完全确定三处旋转与分划两个惯性特征的秩。二者非零且成比例恰在 v₃(J)=4 且 J/81≡−1 模三，或 v₃(J)≥6 被三整除且单位部分 ≡±7 模九。还给出各自消失及独立的全部行，从而在许多真实赋值条件下直接选出必须有奇异素因子的正接触方向。
-
-局部秩不能决定两处相对取向的全局符号。极点深度不全为偶数和二处不匹配时仍有额外二次项。 分析二进三次惯性与二挠符号的精确关系，进一步去掉正接触定理中的附加二进假设。
+密度一仍允许无穷多个例外层，最小公倍数下界不能直接替代单个大阶特征。须把这些标号用于变化域的实际原点。 用大阶因子在剩余域给出的指数下界，迫使密度一层的实际奇二次导子含不可约极端因子，允许判别式和删除因子一起增长。
 
 ## 1. 对全部实际曲线给出全局排除
 
@@ -163,3 +95,5 @@ B2 已有[判别式下界](results/R2119-a-uniform-four-cycle-prime-and-discrimi
 [此前逐条记录和开放项索引](open-before-an-unbounded-conductor-exclusion-from-the-norm-seven-pairing-20261212.md)。
 
 [此前逐条记录和开放项索引](open-before-the-actual-three-adic-rank-of-the-rotation-and-partition-ine-20261212.md)。
+
+[此前逐条记录和开放项索引](open-before-a-five-term-identity-and-the-period-of-the-paired-binary-sum-20261212.md)。
