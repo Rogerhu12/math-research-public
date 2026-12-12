@@ -332,6 +332,11 @@ jobs:
           if __name__=='__main__':main(int(sys.argv[1]))
           
           DIFFEOGRAM
+      - name: Construct and audit the global spacetime Whitney field
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
           cat > whitney.py <<'WHITNEYMOVIE'
           """Evaluate the exact minimum-Lipschitz scalar Whitney gradient on complete time/position samples of the closed body."""
           import hashlib,itertools,json,sys
