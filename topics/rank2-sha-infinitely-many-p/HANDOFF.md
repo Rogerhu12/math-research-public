@@ -35,3 +35,7 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 ### R2659：One fixed abelian surface supplies positive integral Frobenius weights for the unshifted ordinary derivative at every split prime
 
 固定 $C:y^2=x^3+9$ 使 $\beta=\alpha_A\alpha_B=\alpha_C^2$。曲面 $C\times C$ 中间上同调的整迹权 $(p^j+1-\#C(\mathbf F_{p^j}))^2+2p^j$ 与 $D_i$ 卷积，给所有普通 $p$ 同一严格递增正整数列，截断赋值为 $\min(n,2t)$。生成函数的 $p$ 进半径恰一或至少 $p$，分别对应原导非零或零。[完整证明](results/R2659-one-fixed-abelian-surface-supplies-positive-integral-frobenius-weights-for-the-unshifted-ordinary-derivative-at-every-split-prime.md)。
+
+### R2660：The integral Pfaffian of the two-source point quotient on arbitrary simultaneously regular ring class groups
+
+$A,B,C$ 在全部新增分裂处同时正则的有限环类 $p$ 群商上，真实共同靶点格内整双源商生成原 $A$ 的无平方 Pfaffian 理想。用迹因子平方的四分解粘去导子分支，另加深正则轴及 Weierstrass 开平方。最优角轴首阶精确为原剩余维数的一半。[完整证明](results/R2660-the-integral-pfaffian-of-the-two-source-point-quotient-on-arbitrary-simultaneously-regular-ring-class-groups.md)。

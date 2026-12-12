@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2660（The integral Pfaffian of the two-source point quotient on arbitrary simultaneously regular ring class groups）**。$A,B,C$ 在全部新增分裂处同时正则的有限环类 $p$ 群商上，真实共同靶点格内整双源商生成原 $A$ 的无平方 Pfaffian 理想。用迹因子平方的四分解粘去导子分支，另加深正则轴及 Weierstrass 开平方。最优角轴首阶精确为原剩余维数的一半。[完整证明](results/R2660-the-integral-pfaffian-of-the-two-source-point-quotient-on-arbitrary-simultaneously-regular-ring-class-groups.md)。
+
 - **R2659（One fixed abelian surface supplies positive integral Frobenius weights for the unshifted ordinary derivative at every split prime）**。固定 $C:y^2=x^3+9$ 使 $\beta=\alpha_A\alpha_B=\alpha_C^2$。曲面 $C\times C$ 中间上同调的整迹权 $(p^j+1-\#C(\mathbf F_{p^j}))^2+2p^j$ 与 $D_i$ 卷积，给所有普通 $p$ 同一严格递增正整数列，截断赋值为 $\min(n,2t)$。生成函数的 $p$ 进半径恰一或至少 $p$，分别对应原导非零或零。[完整证明](results/R2659-one-fixed-abelian-surface-supplies-positive-integral-frobenius-weights-for-the-unshifted-ordinary-derivative-at-every-split-prime.md)。
 
 - **R2658（Exact orders and highest elementary divisors of the three-primary groups in a rank-stable cubic tower）**。R2654 实塔次数 $M=3^t$、$J$ 个新分支素数，整个三主部的阶的三进赋值为 $2\cdot3^{t-1}J-2t$，合成 CM 场后阶为实层平方。阶 $3^{t+1}$ 循环因子数在两场均为 $2\operatorname{rank}(\sum_{h\ne0}a_h^{-1}h_Ih_B)$，标记子集 $I,B$ 非空。$t\ge2$ 时非零配对至少给两个，能分别达到 $2$ 或 $2(2^t-1)$。同一正上密度研究 $p$ 的 $\mathbf Q(\sqrt[3]p),\mathbf Q(\sqrt[6]p),K(\sqrt[3]p),K(\sqrt[6]p)$ 四域原曲线全 $\Sha[3^\infty]$ 均零，两纯平移的秩二阶三群在实三次域同处完全主化。原 $p$ 主部仍未定。[完整证明](results/R2658-exact-orders-and-highest-elementary-divisors-of-the-three-primary-groups-in-a-rank-stable-cubic-tower.md)。
