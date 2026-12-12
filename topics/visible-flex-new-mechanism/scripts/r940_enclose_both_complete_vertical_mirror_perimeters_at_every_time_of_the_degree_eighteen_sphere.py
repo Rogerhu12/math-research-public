@@ -1,0 +1,130 @@
+"""Directed true arclengths and their degree-36 time energy on the T18 closed sphere."""
+import json
+
+from flint import arb as A, arb_mat as Matrix, ctx
+
+import r940_118_physical_source as position
+import r940_calibrate_the_three_complete_mirror_arcs_on_every_time_of_the_certified_118_chord_motion as arc
+
+
+def length_bounds(points, depth):
+    if depth == 0:
+        def distance(p, q):
+            return ((p[0] - q[0])**2 + (p[1] - q[1])**2).sqrt()
+        chord = distance(points[0], points[-1])
+        polygon = sum(distance(a, b) for a, b in zip(points, points[1:]))
+        return chord.union(polygon)
+    left, right = [], []
+    row = points
+    while row:
+        left.append(row[0])
+        right.append(row[-1])
+        row = [((a[0] + b[0]) / 2, (a[1] + b[1]) / 2) for a, b in zip(row, row[1:])]
+    return length_bounds(left, depth - 1) + length_bounds(right[::-1], depth - 1)
+
+
+def time_range(values):
+    # This half-circle represents one real mirror at all times. The time parameter
+    # is theta; the integrable Q built from its initial speed has degree 36.
+    top = len(values) - 1
+    assert top == 108
+    reference = values[0]
+    middle = [v.mid() - reference.mid() for v in values]
+    low_degree = 36
+    cosine = [(A.pi()*j/top).cos() for j in range(top + 1)]
+    coeffs = []
+    for k in range(top):
+        acc = middle[0] + middle[top] * (-1)**k
+        for j in range(1, top):
+            i = k*j % (2*top)
+            acc += 2 * middle[j] * cosine[min(i, 2*top-i)]
+        weight = min(top-low_degree, top-k)
+        coeffs.append(acc * (2 if k else 1) * weight / (2*top*(top-low_degree)))
+    grid = 8192
+    cos_grid = [(A.pi()*j/grid).cos() for j in range(grid+1)]
+    lo = A(0)
+    hi = A(0)
+    for i in range(grid+1):
+        sample = coeffs[0]
+        for k in range(1, len(coeffs)):
+            j = k*i % (2*grid)
+            sample += coeffs[k]*cos_grid[min(j, 2*grid-j)]
+        if sample.lower() < lo:
+            lo = sample.lower()
+        if sample.upper() > hi:
+            hi = sample.upper()
+    derivative = sum(k*abs(c).upper() for k,c in enumerate(coeffs))
+    error = derivative * A.pi()/(2*grid)
+    e = A('.000610')
+    length_ratio = ((1+e)/(1-e)).sqrt()
+    energy_slack = (length_ratio-1)**2 * reference.upper() / 2
+    # V=(108 F_108 - 36 F_36)/72 has discrete L1 norm <= 2.
+    error += 3*energy_slack/2 + 2*max(v.rad().upper() for v in values) + reference.rad().upper()
+    return [str((lo-error).lower()), str((hi+error).upper())]
+
+
+def run(options, root, out, cfg, raw):
+    ctx.prec = options['precision']
+    settings = options['joint_time_sections']['all_time_mirror_perimeters']
+    depth = int(settings['curve_subdivisions'])
+    assert 4 <= depth <= 10
+    poses, shared, curvature, waist_variables = arc.controls(cfg, raw)
+    assert len(poses) == 19
+    position.waist_k = shared
+    scale = position.exact(raw['x'][0]).exp()
+    cfg.update(L=A(str(cfg['length'])), C=A(str(cfg['perimeter_scale'])), k0=A(1),
+               mesh=[A(str(x)) for x in cfg['knots']],
+               top=max(2*cfg['modes']+1,4*cfg['seam_order'],2*waist_variables))
+    cells = len(cfg['mesh'])-1
+    material = []
+    for pose in poses:
+        turn = pose[:waist_variables]
+        _, dx, dy = arc.angle_data(turn, options['quadrant'], options['angular_order'], cfg['C'])
+        basis = position.bernstein(cfg, pose[waist_variables:], curvature)
+        row = []
+        for side in (0,1):
+            angular = arc.boundary_vector(turn, shared, dx, dy, cfg['C'], cfg['top'], side)
+            cart = basis * Matrix([[a] for a in angular])
+            for j in range(cells):
+                for b in range(6):
+                    for coordinate in (side,2):
+                        row.append(scale*cart[18*j+6*coordinate+b,0])
+        material.append(row)
+    weights = []
+    for j in range(55):
+        if j % 6 == 0:
+            weights.append([A(int(k==j//6)) for k in range(19)])
+        else:
+            weights.append([A(1 if k in (0,18) else 2)/18 *
+                            sum((A('.5') if h in (0,18) else A(1)) *
+                                (A.pi()*h*j/108).cos()*(A.pi()*h*k/18).cos()
+                                for h in range(19)) for k in range(19)])
+    clocks = (Matrix(weights) * Matrix(material)).tolist()
+    values = [[], []]
+    for j, clock in enumerate(clocks):
+        row = []
+        for side in (0,1):
+            length = A(0)
+            for k in range(cells):
+                off = (side*cells+k)*12
+                points = list(zip(clock[off:off+12:2], clock[off+1:off+12:2]))
+                length += 4*length_bounds(points, depth)
+            row.append(length)
+            values[side].append(length)
+        print('TWO TRUE MIRROR LENGTHS AT T18 ANGLE',j,*(str(a) for a in row),flush=True)
+    # side 0 is the y=0 mirror containing the x intercept. The second
+    # half of the physical movie exchanges the two vertical mirrors.
+    quarter = values[0][-1].intersection(values[1][-1])
+    values[0][-1] = quarter
+    values[1][-1] = quarter
+    perimeters = {}
+    for side, name in ((0,'y'),(1,'x')):
+        all_values = values[side] + values[1-side][-2::-1]
+        change = time_range(all_values)
+        perimeters[name] = dict(initial=str(all_values[0]),change=change,
+                                half_angle_nodes=[str(a) for a in values[side]])
+    report = dict(physical_positions=19, material_cells=cells, curve_subdivisions=depth,
+                  time_samples_on_half_movie=55, whole_time_result=perimeters)
+    (out/'all-time-directed-t18-meridian-perimeters.json').write_text(json.dumps(report,indent=2)+'\n')
+    print('T18 COMPLETE PHYSICAL MERIDIAN PERIMETERS THROUGHOUT TIME',
+          json.dumps({k:(v['initial'],v['change']) for k,v in perimeters.items()}),flush=True)
