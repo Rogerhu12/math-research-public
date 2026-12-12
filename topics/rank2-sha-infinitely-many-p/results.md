@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2569（A density-one bound of seventy-seven over one hundred thirty-six for the original residual Selmer dimension）**。对密度一的两型原研究素数 $r$，$\dim_{\mathbf F_r}\mathrm{Sel}_r(E_{225}/\mathbf Q)\le(77/136+o(1))(r-1)$。任取 $32/17<A<2$，几乎每个 $r\asymp R$ 的 $\gg R^{A-1}/\log R$ 枚 $q\asymp R^A$ 两侧真实一侧角首阶均 $\le((4A-3)/8+o(1))(r-1)$。用原有理函数连通核小指数非零、两类互素理想方向至三重的乘积估计及真实自相关整范数。 分裂原维数已有更强 R2376。[完整证明](results/R2569-a-density-one-bound-of-seventy-seven-over-one-hundred-thirty-six-for-the-original-residual-selmer-dimension.md)。
+
 - **R2568（Finite logarithmic derivative tests preserve arbitrary abelian splitting in the rectangular CM construction）**。任固定有限阿贝尔 $L/K$ 和个数 $s$，对正密度普通 $p$ 及任 $k\ge1$ 有 $s$ 个相异 $q$ 同时全裂 $L,E[p^k]$，保持 R2564 的全部界。用商椭圆曲线上的自同构及 Noetherian 性给任一非恒定亚纯函数的有限个倍乘比例检验。[完整证明](results/R2568-finite-logarithmic-derivative-tests-preserve-arbitrary-abelian-splitting-in-the-rectangular-cm-construction.md)。
 
 - **R2567（Uncalibrated division at two distinct fixed supersingular primes recovers the original success set almost surely）**。两个固定不同外惯性素的 Frobenius 唯一除点作差得真全局扭点。对 Haar 几乎每一固定第二标记，同时恢复所有成功素数。$b$ 个独立标记全部源逐项精确概率为成功素数上 $(1-p^{-2b})(1-p^{1-2b})$ 的乘积。未校准点阶联合平均密度 $p^{-j-v_pc(p)}(1-p^{-2})/(1-p^{-3})^2$。[完整证明](results/R2567-uncalibrated-division-at-two-distinct-fixed-supersingular-primes-recovers-the-original-success-set-almost-surely.md)。
