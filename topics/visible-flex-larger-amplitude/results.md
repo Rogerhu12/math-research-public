@@ -71,3 +71,5 @@
 - [R2343](results/R2343-angular-and-temporal-refinement-of-the-common-waves-on-the-actual-world-controls.md) 24 至 768 个方向、281 钟的共能量方案实测由 2.53673 降至 2.53238 随后略反弹。
 
 - [R2355](results/R2355-strict-physical-shoulder-prices-against-every-common-wave-direction.md) 固定 R2151 位置的理想共相位波在 19 个正时刻均有严格正谱价格，最强 1.39464985 ppb，不限方向数及能量。
+
+- [R2359](results/R2359-strict-multitime-wave-prices-on-the-entire-material-projective-circle.md) 九钟上固定原实物、无限方向共同波的严格剩余下界为 1.69276090 ppb，若要求全时非共振，另一点达到 2.54911003 ppb。
