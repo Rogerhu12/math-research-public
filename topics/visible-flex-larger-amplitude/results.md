@@ -25,3 +25,5 @@
 - [R2615](results/R2615-global-positive-spatial-gain-for-full-time-averaging-on-the-original-sphere.md) 原球 82,944 对时空片的持续特征检查全部闭合，得全域弱时间平均的正空间增益，尚缺位置逆。
 
 - [R2634](results/R2634-tripled-native-knots-through-all-thirteen-fine-positions.md) 固定 B 的十三钟峰值和均方根均下降，十钟的两套错位网格低于 1e−11，剩 .916、.972 和 1。
+
+- [R2272](results/R2272-two-consecutive-strict-refinements-over-the-same-continuous-early-shoulder.md) 同一早期闭时间段全肩三层误差区间不相交，连续两次严格下降。
