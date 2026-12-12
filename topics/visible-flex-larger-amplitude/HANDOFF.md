@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 0f91f173c43f229f3711d5d65e55a62d5439ca0b
+Latest README comparison: f6819aa86fad06f137e2d2a49db35ee55a91fcc6
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/6bcb2d5ebcf5c00266fd4e4d9b1c2df3a097d480/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -39,3 +39,5 @@ Latest README comparison: 0f91f173c43f229f3711d5d65e55a62d5439ca0b
 [R2982](results/R2982-necessary-change-of-the-normal-field.md) R2151 四钟在原位置 .000137 邻域内要达 .01 ppb，法向值或一阶导数须真正改变，任意切平面内转角也不能避开。
 
 [R2986](results/R2986-two-more-continuous-b-slabs.md) 固定 B 的 Y_R、Y_16 及其同伦已证 reach >.3307，余 (133/256,.622) 及 (2/3,.703125)。
+
+[R2990](results/R2990-terminal-octic-refinement.md) R2698 同一初面末段 [.972,1] 的整球全时峰，四次粗网 >3.471、八次中网在 (.55384,2.15) ppb。
