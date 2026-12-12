@@ -71,3 +71,5 @@
 - [R2240](results/R2240-the-exact-waist-circumference-and-its-transverse-second-length-variation-coexist-on-one-thick-closed-motion.md) 腰周度量和横向平行圈长度二阶变分同时精确，标定面全时 reach>.33077493。
 
 - [R2479](results/R2479-all-three-joined-ambient-motions-satisfy-one-ppm-throughout-time.md) R2439 三档世界坐标场全时整个物面误差上界依次 172.085、354.874、966.434 ppb。
+
+- [R2481](results/R2481-smooth-physical-two-wave-matching-on-overlaps.md) 同一渐近相位系内用相差四分之一周期的两振幅重叠，在振幅零点仍有光滑单位置。
