@@ -1,0 +1,14 @@
+{
+  "pieces": 16,
+  "subwindows": 4,
+  "time_depth": 1,
+  "moment_grid": 64,
+  "spatial": [
+    48,
+    96,
+    192,
+    384,
+    768
+  ],
+  "angular_cap": 8000
+}
