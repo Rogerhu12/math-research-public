@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：2a2b526494ed8c6b87732a3c59d2f62b2244344b。
+最近已读公开根与本题 README 的提交：49de392cf5cc69fa123893bb36f250837b63e86b。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -36,7 +36,7 @@
 
 五姿腰二喷改.948。十八次时间插值改取66弦查整时谱。 配额中断后按退避恢复。
 
-[对角镜9135维联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#physical-disks-through-a-moving-diagonal-waist-harmonic) 中盘正弦.032时独谱.00066785、内网焦.99481，腰线本身1.05333越界。把边界代数约束入解。
+[对角镜保腰焦](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#repairing-the-actual-waist-in-the-moving-diagonal-reflection-family) 中央正弦.046时逆权腰焦.97968、内焦.99218，独网谱.00064428。联加速度。
 
 十八次修峰解已做正定恢复，现验非匀整弦。
 

@@ -35,3 +35,32 @@ For the last coefficient vector the same velocity at other amplitudes gives the 
 |0.1||||||
 
 The largest of the best directional cost-gradient discrepancies is 3.3119666e-9. The reference moves in the fit. This is a local direction together with two distant positions. The connecting motions and convergence at a fixed comparison are additional requirements.
+
+## Repairing the actual waist in the moving diagonal reflection family
+
+**Numerical evidence.** Continue [the physical diagonal family](R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#physical-disks-through-a-moving-diagonal-waist-harmonic) with central first sine coefficient .032 and then .046. Preserve both the sine and cosine sections of the turn and the shared curvature. The old interior fit missed a waist focal ratio above 1.053. Now include the signed waist inequalities themselves in the nonlinear solve. In $\theta=2\phi$ take the 768 nodes, $m=767-10=757$, $h=\pi/(m+2)$, and divide harmonic $j$ of both the turn $q$ and waist curvature $K$ by
+$$
+ \rho_j=\frac{(m+1-j)\cos(jh)+\sin((j+1)h)/\sin h}{m+2}.
+$$
+This is the normalized autocorrelation at lag $j$ of the sine vector with entries $\sin(ih)$, $1\le i\le m+1$, by the product-to-sum formula. Its nonnegative Fourier power kernel has mean one and degree $m$. Discrete convolution of the corrected nodal values against this kernel divided by 768 recovers every original coefficient without aliasing since $m+10<768$. Write $Q,J$ for the two corrected nodal arrays. Penalize negative parts of $Q-.085,\ .9765 C/R-Q,\ .9765 Q\pm RCJ$, with multiplier 1.1. This is a soft objective. The final comparisons against unity and strict positivity are what matter geometrically.
+
+Use [script](https://github.com/Rogerhu12/math-research-public/blob/ffaf4d1aa3597638f0abdf5b4520341793f2bcb5/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/ffaf4d1aa3597638f0abdf5b4520341793f2bcb5/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48916215953. Input annulus/pivot-1.npz SHA-256 e357cdc2459ad48bcc84dfec14fc761a1506892ac0b8ac09744ac16c73d89696 from archive 16591300605 SHA-256 5d7553df6fea9be76fdbbf311b115b72d5404f8560167b99ade3b0f42b580174. Output archive 16593377136 SHA-256 85d241cdd8c93ad6fc210f229f59dd051e0be9477c9a9600eeb183c1c28bb921. pivot-0.npz SHA-256 ba908b109124c7eca1a1beb4ebdee0c61fe061e3caf84f97ada36e456d534156, pivot-1.npz SHA-256 646ecebdce2623d277bcbcce654ace9b42f6d167c50e099cacf37eefedbd6770. 
+
+The stages below use one reference disk each. The reference and its tensor can move between stages. The first line uses the input. These are independent checks at 315 angles and 16 radial sites per span. Focal checks use 0.29872. The last two columns apply only to position zero.
+
+|stage|worst index|peak relative Gram|$v$|$\phi$|focal index|focal ratio|$v$|$\phi$|radius|half-chord gap|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|input|9|0.00066784797|0.030347286|0.20696371|0|1.052856|5.600000e-7|1.531853|1.493152179|0.8977944971|
+|0|9|0.00063715911|0.030347286|0.20696371|0|0.9909034|0.1463587|0.4880008|1.493153513|0.8977928219|
+|1|9|0.00064427752|0.030347286|0.20696371|18|0.9921778|0.02091871|1.431482|1.493149417|0.8977880123|
+
+Maximum of the best relative directional gradient discrepancies 3.049305e-9. Final shared data, in the order of the waist coefficients followed by the log square root of the polar determinant, are $(0.276198972,-0.477507184,0.374822984,0.178570347,-0.119460409,0.0301123352,0.0391017982,-0.0387488811,0.0313703642,0.0460624960,-0.0229135596,0.285016845)$. The smallest sampled divided area is 0.35197816. Finite stages give neither an all-time path nor a reach bound.
+
+Taking all three maps in the first and second stages, the extrema of the corrected nodal tests are as follows.
+
+|center sine|min $Q$|max $RQ/C$|max $RC\,\lvert J\rvert/Q$|
+|---:|---:|---:|---:|
+|.032|.08402556|.97682572|.97842542|
+|.046|.08384490|.97706363|.97967939|
+
+These values have ample margin against zero and unit curvature ratio, even though the tighter optimization targets are missed. No rounding enclosure or complete interior tube test was carried out. Keeping the first sine mode nonzero removes the previous two-axis condition at the middle, while the interior error remains above the desired tolerance.
