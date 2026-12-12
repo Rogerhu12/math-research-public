@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：9b4a7da49bd4faeb00f60fd200b8f731d4ee757a。
+最近读过 README 的提交：ff7de548f6916e22d1ef1957a1d67bf0c22969f6。
 
 ## 近期已证明
+
+- [**R2119-a-polynomial-denominator-bound-from-all-cubic-cusp-coefficients-at-once**](results/R2119-a-polynomial-denominator-bound-from-all-cubic-cusp-coefficients-at-once.md) 已证明。在严格小惯性分支，M 为实际三次 Artin 导子，R=floor(sqrt((p−1)/M))≥1，则 log den(j)^{1/p}≤(p−1) log((p−2)(2p+2)/(9(p−1)))/(2R(R+1))≤M log p。全部真极点同时计入。类数一原非整点因此必须有 M≥(1/d−o(1)) log p/log log p，真实 CM 比较时可取 d=1。
 
 - [**R2119-unimodular-initial-fourier-coefficients-for-the-actual-small-inertia-cubic-period**](results/R2119-unimodular-initial-fourier-coefficients-for-the-actual-small-inertia-cubic-period.md) 已证明。小惯性三次商的实际 Artin 导子 M<p 时，所有对应秩零系统张成的空间中，前 R=floor(sqrt((p−1)/M)) 个 Fourier 系数可同时任意指定为整数，所得形式及 Fricke 变换在 p 外整。使用每个导子 fn 的主类作为第 n 个坐标，允许 n 含 2、3、导子素数及重复素因子。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-linear-radical-bound-for-the-square-of-every-original-cartan-cluster**](results/R2119-a-linear-radical-bound-for-the-square-of-every-original-cartan-cluster.md) 已证明。设 S 为原 j 的非三倍正接触和 j−1728 的奇正接触在五以上的素数积。同一二次域的全部原 Cartan 层数值之积 P 在整点满足 P²≤82944 S。任意分母时，惰性真极点 q 直接给 2P≤q+1，全部分裂时每个极点只在右端添 (q+1)/2。多个不同域有共同的按秩计因子的乘积界。
 
-- [**R2119-simultaneous-residual-sturm-at-all-cusps-of-common-local-type**](results/R2119-simultaneous-residual-sturm-at-all-cusps-of-common-local-type.md) 已证明。对同一组指定素数局部表示相同的权二新形式和其余各处升层的线性组合，给出剩余 Sturm 界。每个公用二次导子素数 q 贡献 q+1 个尖点，恰好把 q(q+1) 缩至 q。系数素数可以整除其余水平，包含全部降层特征和非平凡整系数组合。
-
 ## 当前缺口和工作文件
 
-需要把该整格同时施于一枚实际真极点的同一完整标记，并验证所有低次项在全部共轭素理想上可合并。
+该上界和超多项式下界已经排除类数一且实际三次导子固定的所有非整点。整点及无界导子仍要分开处理。
 
-借助三色线和同一圆分理想，给所有真极点的总深度一个随 M 变化的上界。
+将整点的线性根基界接到同一实际小惯性域，检验移动 CM 参考族及正接触未受限的分支。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
