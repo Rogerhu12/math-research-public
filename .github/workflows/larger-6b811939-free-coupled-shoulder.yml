@@ -1,4 +1,4 @@
-name: Fit the shared physical polar annulus jointly with full moving positions at eighteen clocks
+name: Fit the entire shared reference subspace through matrix-free projections at eighteen physical clocks
 on:
   push:
     branches: [main]
@@ -917,54 +917,6 @@ jobs:
               return A,predict
           layers=[["Stairs",0,16596258362,"511f1671e696dadb086076fabf7340c50719f41026eef353586e3719dbbf9728",7,"0a1673516b7dd53dcf1576b18dd6eef30fe0460f82e9b526e44ad7abf47e09c4"],["Stairs",1,16595668723,"56b3f093e0e7d024e52e212daeaad8ad88ae87441b6cc2a8565c525842e668bf",7,"9f68bcc8612991f53bab1d1adffd795cd9498b78d2237dbb0fb22d3242d1a8aa"]]
           pLevel=2
-          def shape_control(A,U,O,trial,t,bases,z0,Z,mu,prior):
-              # Keep the first shape layer near the disk rim, and let the data choose
-              # complementary global modes from all tested times, including the off-grid ones.
-              from scipy.linalg import qr
-              import scipy.ndimage as nd
-              n,ell=U.N,U.L
-              def project(v):return trial@(trial.T@v)
-              def finish(X):
-                  D=np.array(X).T
-                  w=np.linalg.norm(D,axis=0)
-                  Q,R,per=qr(D[:,w>1.e-28]/w[w>1.e-28],mode='economic',pivoting=True)
-                  return Q[:,abs(R.diagonal())>2.e-6]
-              j0=ini[0]+2
-              # The join terms are coupled by the three exact endpoint jet equations.
-              # Start with e_z and the lowest odd horizontal modes at both sides.
-              ids=[]
-              for j in range(j0-4,j0+8):
-                  for m0 in range(9):
-                      v=np.zeros((n,3,ell));v[j,2,m0]=1.
-                      ids.append(project(v.ravel()))
-              for j in range(j0-1,j0+3):
-                  for m0 in range(4):
-                      v=np.zeros((n,3,ell));v[j,0,m0]=1.
-                      ids.append(project(v.ravel()))
-              Q=finish(ids)
-              g0,J0=O.residual(bases[0]+U.real(z0),True)
-              columns=[]
-              for i,b in enumerate(bases[1:]):
-                  r,W=O.residual(b+A.real(Z[i]),True);r-=g0
-                  solve=A.solve(W,max(1.e-14,mu))
-                  P=r
-                  for j in range(3):
-                      P+=lin(W,A.real(solve(P)))
-                      if j==1:continue
-                      w=project(U.adj(np.einsum("ijr,ijrhl->ijhl",P,J0)))
-                      columns.append(w)
-                      if j==2:
-                          for aa in (1.25,3.5):
-                              columns.append(project(nd.gaussian_filter(w.reshape(n,3,ell),(aa,0.,.35),mode='nearest').ravel()))
-                  del solve,W
-              Y=np.array(columns).T
-              B=finish((Y-Q@(Q.T@Y)).T)
-              y=B-Q@(Q.T@B)
-              ans=np.column_stack([Q,y])[:,:184]
-              ans-=np.outer(U.b,(U.b@ans)/(U.b@U.b))
-              assert np.linalg.norm(U.b@ans)<1.e-10
-              print("RIM_CONTROL",n,Q.shape,B.shape,ans.shape,flush=True)
-              return np.ascontiguousarray(ans)
           def hybrid(cfg,ini,ts,budget,part):
               start=time.monotonic()
               print("AVAILABLE",shutil.disk_usage("."),flush=True)
@@ -990,107 +942,125 @@ jobs:
                               z[:]=us;break
                   print("PREDICT",i,t,stats(O.residual(B+A.real(z))),time.monotonic()-start,flush=True)
               del B,W
-              trial=control_basis(U,ini,bases[0]);T=None
+              T=control_basis(U,ini,bases[0])
               archive={}
               records=[]
-              print("SHARED_BAND",cfg,ini,ts.tolist(),U.n,A.n,time.monotonic()-start,flush=True)
-              def getDof(z0,Z,weights=None):
-                  base=O.residual(bases[0]+U.real(z0))
-                  res=[];weighted=[]
-                  for i,(b,z) in enumerate(zip(bases[1:],Z)):
-                      q=O.residual(b+A.real(z))-base
-                      res.append(stats(q))
-                      if weights is not None:weighted.append(np.linalg.norm(q*weights[i][:,:,None]))
-                  vals=np.array(res)
-                  return [float(np.linalg.norm(vals[:,1])),float(vals[:,0].max()),res,float(np.linalg.norm(weighted))]
-              previous=getDof(z0,Z)
-              print('START',previous[:2],flush=True)
+              print("FULL_SHAPE",cfg,ini,ts.tolist(),T.shape,A.n,time.monotonic()-start,flush=True)
+              def residual(z0,Z,weights=None):
+                  rr=O.residual(bases[0]+U.real(z0))
+                  data=[]
+                  for i,b in enumerate(bases[1:]):
+                      R=O.residual(b+A.real(Z[i]))-rr
+                      data.append(stats(R)[:2]+[float(np.linalg.norm(R*(weights[i][:,:,None] if weights is not None else 1.)))])
+                  d=np.array(data)
+                  return [float(d[:,0].max()),float(np.linalg.norm(d[:,1])),float(np.linalg.norm(d[:,2])),data]
+              prior=residual(z0,Z)
+              def maximum(z0,Z):
+                  top=0.
+                  for j,t in enumerate(np.r_[0.,ts]):
+                      if .10<t<.93:continue
+                      F=bases[j]+(A.real(Z[j-1],True) if j else U.real(z0,True))
+                      E,B,G=np.moveaxis(togram(F),-1,0)
+                      det=E*G-B*B
+                      u=np.cross(F[:,:,1],F[:,:,2])/np.sqrt(det)[:,:,None]
+                      l,m,w=[dot(F[:,:,i],u) for i in (3,4,5)]
+                      a=(l*G+w*E-2*m*B)/(2*det)
+                      top=max(top,float(np.max(abs(a)+np.sqrt(np.maximum(0.,a*a-(l*w-m*m)/det)))))
+                  return top
+              def adj(B,J,w):
+                  return B.adj(np.einsum('ijr,ijrhl->ijhl',w,J))
+              def linear(J0,v):
+                  return lin(J0,U.real(T@v))
+              print("INITIAL",prior[:3],maximum(z0,Z),flush=True)
               for it in range(budget):
-                  mu=[2.e-13,2.3e-14,8.e-15,5.e-15,4.e-15,4.e-15,4.e-15,7.e-15,1.e-14,2.e-14][it]
-                  floor=[2.e-12,3.e-14,5.e-15,2.e-15,1.e-15,1.e-15,1.e-15,1.e-15,1.e-15,2.e-15][it]
-                  p=[2,2,2,2.4,2.9,3.4,4,4.3,5,6][it]
-                  r0,J0=O.residual(bases[0]+U.real(z0),True)
-                  if it in (0,4):T=shape_control(A,U,O,trial,ts,bases,z0,Z,mu,T)
-                  V0=lifted(U,J0,T)
-                  D0=V0.reshape(-1,T.shape[1])
-                  diag=np.einsum('ji,ji->i',D0,D0)
-                  H=np.diag(len(ts)*floor*np.maximum(diag,1.e-5))
-                  scale=(previous[0]**2)/len(ts)
-                  g=np.zeros(len(H));systems=[];independent=[];weights=[]
-                  for idx,(b,z) in enumerate(zip(bases[1:],Z)):
-                      r,W=O.residual(b+A.real(z),True);r-=r0
-                      beta=np.minimum(200.,(1.+dot(r,r)/(scale+1.e-26))**(.25*p-.5))
-                      # Equalize residual energy across material time with a small early emphasis on the interior.
-                      price=(previous[2][idx][1]**2+scale*.12)/(scale*1.12+1.e-27)
-                      beta*=np.clip(price**(min(1.,it/5)*.20),.52,1.9)
-                      x,y,_=A.grid
-                      radius=np.r_[x/X,y]
-                      beta*=np.sqrt(1.+(.18+.12*it)*np.exp(-((radius-.995)/.0075)**2))[:,None]
-                      weights.append(beta)
-                      W*=beta[:,:,None,None,None];r*=beta[:,:,None]
-                      C,e,x,link,save=assemble(A,V0.copy(),W,r,mu,beta,idx)
-                      H+=C
-                      g+=e
-                      independent.append(stats((r+lin(W,A.real(x)))/beta[:,:,None]))
-                      systems.append((x,link,save,r,W,beta))
-                      print('COMPRESSED',it,idx,independent[-1][:2],time.monotonic()-start,flush=True)
-                  H=(H+H.T)/2
-                  R=cho_factor(H,lower=True,check_finite=False)
-                  def common(rhs):return cho_solve(R,rhs,check_finite=False)
-                  v=limit_kappa(R,common(g),A,U,T,bases,ts,z0,Z,systems)
-                  Y=np.array([row[0]+row[1]@v for row in systems])
-                  # High order defect iterations with the same moving and shape factors.
-                  def project_step(a,Y):
-                      Q0=qres(O,U.real(T@a));small=np.zeros_like(g);E=[]
-                      for k,(_,link,save,r,W,beta) in enumerate(systems):
-                          d=A.real(Y[k]);q=beta[:,:,None]*(qres(O,d)-Q0)
-                          rhs=A.adj(np.einsum('ijr,ijrhl->ijhl',q,W))
-                          name,anchor=save
-                          if name:L=np.load(name,mmap_mode="r")
-                          else:
-                              H1=A.form(W);H1[0]+=mu*np.maximum(H1[0],1.e-6)
-                              L=cholesky_banded(H1,lower=True,overwrite_ab=True,check_finite=False);del H1
-                          t=cho_solve_banded((L,True),-rhs,check_finite=False)
-                          t-=anchor*(A.b@t)
-                          del L
-                          small+=D0.T@(q*beta[:,:,None]).ravel()-link.T@rhs
-                          E.append(t)
-                      w=common(small)
-                      return w,np.array([z+sys0[1]@w for z,sys0 in zip(E,systems)])
-                  tests=[]
-                  before=getDof(z0,Z,weights)
-                  best=before;v0=z0;V2=Z
-                  def offer(h,j,u,B):
-                      nonlocal best,v0,V2
-                      cur=z0+T@u
-                      mov=Z+B
-                      val=getDof(cur,mov,weights)
-                      tests.append([h,j,*val[:2],val[-1]])
-                      if val[-1]<best[-1]:
-                          v0=cur;V2=mov;best=val
-                      return val[-1]
-                  a,E=project_step(v,Y)
-                  for h in (1.,.56,.3,.16,.08,.04,.02):
-                      u=h*v+h*h*a
-                      B=h*Y+h*h*E
-                      last=offer(h,2,u,B)
-                      if last<before[-1]*4.:
-                          for j in range(3,7):
-                              w,F=project_step(u,B)
-                              u=h*v+w
-                              B=h*Y+F
-                              new=offer(h,j,u,B)
-                              if new>last*.998:break
-                              last=new
-                      if best[-1]<before[-1]*.998:break
-                  for row in systems:
-                      if row[2][0]:Path(row[2][0]).unlink()
-                  del row,systems,link,r,W,D0,V0
-                  print("REPROJECTED",it,mu,floor,before[:2],tests,time.monotonic()-start,flush=True)
-                  if best[-1]>=before[-1]:break
-                  z0=v0;Z=V2;previous=best
-                  records.append(dict(independent=independent,tests=tests,actual=best))
-                  np.savez_compressed('coupled-state.npz',cfg=cfg,ini=ini,ts=ts,z0=z0,Z=Z,paid=len(records),peak=peak,part=part,**archive)
+                  mu=[2.e-13,3.e-14,8.e-15,5.e-15,8.e-15,1.7e-14,3.e-14][it]
+                  p=[2.,2.,2.,2.35,2.75,3.3,4.1][it]
+                  norm0=prior[1]**2/len(ts)
+                  g0,J0=O.residual(bases[0]+U.real(z0),True)
+                  W=[];diag=[];rhs=[];weights=[];sub=[];invrow=[]
+                  for i,base0 in enumerate(bases[1:]):
+                      r,J=O.residual(base0+A.real(Z[i]),True);r-=g0
+                      beta=np.minimum(100.,(1+dot(r,r)/(norm0+1.e-27))**(.25*p-.5))
+                      beta*=np.clip((.10+prior[3][i][1]**2/(norm0+1.e-27))**.115,.73,1.6)
+                      J*=beta[:,:,None,None,None]
+                      V=A.form(J)
+                      F=np.maximum(V[0],1.e-6)
+                      V[0]+=mu*F
+                      L=cholesky_banded(V,lower=True,overwrite_ab=True,check_finite=False)
+                      k=cho_solve_banded((L,True),A.b,check_finite=False)
+                      invrow.append(k/(A.b@k));diag.append(mu*F)
+                      name="pre_%d.npy"%i
+                      if shutil.disk_usage(".").free>L.nbytes+710000000:np.save(name,L);sub.append(name)
+                      else:sub.append(L)
+                      W.append(J);weights.append(beta);rhs.append(r*beta[:,:,None])
+                      del L,V
+                  def solve(i,f):
+                      L=np.load(sub[i],mmap_mode="r") if type(sub[i])==str else sub[i]
+                      x=cho_solve_banded((L,True),adj(A,W[i],f),check_finite=False)
+                      return x-invrow[i]*(A.b@x)
+                  def project(v,data=False):
+                      y=linear(J0,v) if v is not None else None
+                      loss=0.;tx=np.zeros_like(g0);steps=[]
+                      for i,r in enumerate(rhs):
+                          q=r if y is None else y*weights[i][:,:,None]
+                          x=solve(i,q)
+                          e=q-lin(W[i],A.real(x))
+                          tx+=e*weights[i][:,:,None]
+                          loss+=np.sum(e*e)+diag[i]@(x*x)
+                          if data:steps.append(x)
+                      return T.T@adj(U,J0,tx),float(loss),steps
+                  b,loss,x0=project(None,True)
+                  # Full reference Jacobian. Use its exact diagonal plus a small Euclidean term.
+                  diag0=U.form(J0)[0].copy()
+                  reg=len(ts)*(2.e-15*((T*T).T@diag0)+2.e-10*len(J0)*len(grid[2])/U.N)
+                  r=b.copy()
+                  v=np.zeros_like(r)
+                  direc=r.copy();hist=[]
+                  r0=np.linalg.norm(r)
+                  best=loss;opt=v.copy()
+                  print("FULL_RHS",it,T.shape,loss,r0,time.monotonic()-start,flush=True)
+                  for j in range([14,22,36,36,28,24,20][it]):
+                      w,cost,_=project(direc)
+                      w+=reg*direc
+                      curv=cost+direc@(reg*direc)
+                      if curv<=0:break
+                      norm=r@r
+                      step=norm/curv
+                      v+=step*direc
+                      r-=step*w
+                      val=loss-v@(b+r)
+                      hist.append([j,float(val),float(np.linalg.norm(r)),float(np.linalg.norm(v))])
+                      if val>=0 and val<best:best=val;opt=v.copy()
+                      if j%6==5:print('KRYLOV',it,hist[-1],time.monotonic()-start,flush=True)
+                      if np.linalg.norm(r)<r0*1.e-6:break
+                      direc=r+(r@r)/norm*direc
+                  v=opt;dv=T@v
+                  _,_,link=project(v,True)
+                  Y=np.array(link)-np.array(x0)
+                  D=qres(O,U.real(dv))
+                  E=np.array([solve(i,(D-qres(O,A.real(y)))*weights[i][:,:,None]) for i,y in enumerate(Y)])
+                  before=residual(z0,Z,weights);data=[]
+                  best=before[2];z1=z0;Z1=Z
+                  cap=max(3.0204,maximum(z0,Z)+.0001)
+                  for h in [1.,.65,.4,.24,.13,.07,.03]:
+                      trial=z0+h*dv;X1=Z+h*Y+h*h*E
+                      c=residual(trial,X1,weights)
+                      top=maximum(trial,X1)
+                      data.append([h,c[:3],top])
+                      if c[2]<best and top<cap:
+                          z1=trial;Z1=X1;best=c[2]
+                  if best>=before[2]*.9995:
+                      trial=Z-np.array(x0)
+                      c=residual(z0,trial,weights)
+                      top=maximum(z0,trial);data.append([-1,c[:3],top])
+                      if c[2]<best and top<cap:z1=z0;Z1=trial;best=c[2]
+                  z0=z1;Z=Z1;prior=residual(z0,Z)
+                  for name in sub:
+                      if type(name)==str:Path(name).unlink()
+                  del W,sub,rhs,invrow
+                  print("FULL_STEP",it,prior[:2],data,time.monotonic()-start,flush=True)
+                  records.append(dict(cg=hist,trials=data,actual=prior))
+                  np.savez_compressed('coupled-state.npz',cfg=cfg,ini=ini,ts=ts,z0=z0,Z=Z,paid=len(records),peak=peak,part=part)
                   Path('coupled-progress.json').write_text(json.dumps(records)+'\n')
               assert np.max(abs(Z@A.b))<1.e-10 and abs(U.b@z0)<1.e-10
               del A,O,U,bases
@@ -1115,12 +1085,11 @@ jobs:
           if __name__=="__main__":
               import shutil
               part=int(os.environ["SECTION"])
-              ini,freq,L,peak,design=[
-                  ((34,25,16),4,54,.842,1),
-                  ((35,25,17),4,55,.891,0),
-                  ((38,29,16),4,58,.798,1)][part]
-              cfg=ini[0]*freq,ini[1]*freq,L
-              ts=[.015225383132953851,.095,.26,.31640625,.51953125,.594,.65,.697,.703125,.735,.776,.814,.856,.8809,.916,.951,.989,1.]
+              ini,cfg,peak,design=[
+                  ((32,22,14),(126,88,48),.699,0),
+                  ((42,29,19),(144,105,53),.764,0),
+                  ((42,29,19),(144,105,53),.764,1)][part]
+              ts=[.015225383132953851,.11,.31640625,.51953125,.573,.622,.697,.703125,.735,.776,.814,.856,.8809,.916,.951,.989,.995,1.]
               hybrid(cfg,ini,np.array(ts),7,part)
           INLINE_PROGRAM
           python -m py_compile coupled.py directed_geometry.py actual_endpoints.py
@@ -1141,7 +1110,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-ringFit-${{ matrix.part }}
+          name: coupled-complete-cap-fullRef-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
