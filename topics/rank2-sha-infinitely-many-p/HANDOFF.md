@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2631：The empty-or-cofinite exterior prime dichotomy for the complete original first wild character and the single finite group of exceptions
-
-分裂 $\ell\ne p$ 的普通类群 $\theta$ 对偶恰为连通处严格 Selmer 核。原第一野零则每 $\ell$ 每角均有类，非零则两侧真角例外 $\ell^{\dim}$ 乘积整除同一迹零簇有限通常群阶。第一野非零等价于任一外素缺任一角，亦等价于余有限外素的全部指定角无类。[完整证明](results/R2631-the-empty-or-cofinite-exterior-prime-dichotomy-for-the-complete-original-first-wild-character-and-the-single-finite-group-of-exceptions.md)。
-
 ### R2632：Two real involutions and one fixed Frobenius at eleven read the fine line at all large primes
 
 同一 11-Frobenius 的平方在各 $p\ne11$ 上为 $-11$。用两个实对合及固定 7-Frobenius 取两反实槽，能固定一条 11 延拓使各大 $p$ 至少一槽无损。Haar 随机双槽、单槽亏损概率各为 $p^{-2},p^{-1}$，真评价最小赋值读归一化标量。[完整证明](results/R2632-two-real-involutions-and-one-fixed-frobenius-at-eleven-read-the-fine-line-at-all-large-primes.md)。
+
+### R2633：One three-generator CM orbit with full inert spectrum and the exact original restriction kernel
+
+设 $s_p=2k+2\ge4,\ k<p$（涵盖所有充分大普通及密度一惯性候选）。每 $n=p^m$ 有同一 $C_n^3$ 域，实反射域上原整个 Weil–Châtelet 限制核恰 $\Sha[n]$，点秩 $2+n^2(n-1)$。同一真 CM 点在惯性非平凡的全部角色精确占一秩，惯性平凡的其余新角色全零秩。三个参数同时校正全部混合初等因子，任意下层相容。[完整证明](results/R2633-one-three-generator-cm-orbit-with-full-inert-spectrum-and-the-exact-original-restriction-kernel.md)。
