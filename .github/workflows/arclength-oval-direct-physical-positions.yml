@@ -30,7 +30,7 @@ jobs:
         with:
           python-version: '3.12.14'
       - run: |
-          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 cvxopt==1.3.2
       - name: Restore the actual physical control field
         env:
           GH_TOKEN: ${{ github.token }}
@@ -51,7 +51,7 @@ jobs:
           echo '0951fb02322731ee2395d47a03e3b19d59f7ba3bf8d36e240d0dd92eb19017ee  previous.zip' | sha256sum -c -
           unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
           printf '%s  %s\n' '343b0fbeeb37220b19e77c6acbd4b4251474648a5dcd38ec83ae44446023138d' 'annulus/local-0.npz' | sha256sum -c -
-      - name: Compare the two endpoints of the fixed-target refinement at true material labels
+      - name: Project both spectral signs on a new fine physical control mesh
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
