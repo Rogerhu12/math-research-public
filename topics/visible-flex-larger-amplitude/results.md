@@ -29,3 +29,5 @@
 - [R2446](results/R2446-a-two-sided-isometric-neighborhood-of-every-null-tangency-and-exponentially-small-regular-joins.md) 解析输入下从横弧精确解过全部切点，整圈闭合后仅在有限个非特征接点的楔内留误差。对每个固定正整数 q，可使楔宽 O(|n|)，全部阶误差受 exp(−c/|n|^q) 控制。
 
 - [R2430](results/R2430-repeated-radial-knots-on-both-sides-of-the-real-polar-rim.md) 两个 R2354 初面逐个比较四个时刻。把同数系数集中到盘口两侧三重结，末时误差为 .158088 和 .175091 ppb，均高于简单结的 .123104 和 .121794。
+
+- [R2212](results/R2212-the-original-area-element-on-99-percent-of-the-fixed-material-sphere-with-the-complete-mirror-metric-still-exact.md) 在 R2204 实物上用统一 C² 配准保留十二边完整度量，把全部面积元偏差限制在初始面积合为 1% 的八个固定开盘内。其余 99% 初始面积逐点全时保面积，内部剪切仍待解。
