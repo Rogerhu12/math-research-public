@@ -27,7 +27,11 @@ def envelope(L,e,k,a,r):
     sv=np.linalg.svd(J,compute_uv=False)
     m=np.min(sv[:,-1]);M=np.max(sv[:,0]);b=k*(e@e)*np.linalg.norm(a)
     if np.linalg.norm(e)*np.linalg.norm(a)>.65 or m<.25:raise ValueError('noninvertible candidate')
-    return (M+r*b)/(m*m)
+    # Compare both rank-one endpoint inverses in the actual Hessian direction.
+    # For every old unit normal n, the exact normal covector at the new foot is J_p^{-1} n.
+    H=M*np.eye(3)+r*k*np.linalg.norm(a)*np.outer(e,e)
+    inv=np.linalg.inv(J);C=(inv@H)@inv.swapaxes(1,2)
+    return min((M+r*b)/(m*m),float(np.linalg.eigvalsh(C)[:,-1].max()))
 
 
 def endspectrum(T):
