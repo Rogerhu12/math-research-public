@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4977280bee5b662d8112ec489fbf5e3bfbd3f937
+最近读过的提交：a80928621c24f204bb5030cf63003fd1b28f241e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2739：One nonreal cubic auxiliary turns the original self-pairings into fully ramified quadratic angular moments
-
-一枚固定非实三次辅助角色将原自配对化为全分歧二次角矩，得六矩反演与可移除的欧拉因子。[完整证明](results/R2739-one-nonreal-cubic-auxiliary-turns-the-original-self-pairings-into-fully-ramified-quadratic-angular-moments.md)。
-
 ### R2740：High relative-conductor nontorsion CM differences on classical factors congruent to the old companion
 
 在正密度切换素数上，固定外环类塔的高相对导子 CM 差在与旧伴随曲线同余的特征零新因子上非挠，至少一个这样的系统支持无界外导子。仍须控制旧曲线通常群。[完整证明](results/R2740-high-relative-conductor-nontorsion-cm-differences-on-classical-factors-congruent-to-the-old-companion.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2741：The same rank-two scalar at every good prime conductor with the exact reduction index
 
 $389\mathrm a1$ 的全部好素导子，在普通非异常大素数处真张量 $T_q=-2D_E\gamma_p R_q$。严格侧取同时约化核，以另一枚高精度静默素数消去约化指数，不损失任何原深度，包括完全分裂。[完整证明](results/R2741-the-same-rank-two-scalar-at-every-good-prime-conductor-with-the-exact-reduction-index.md)。
+
+### R2742：Torsion-translated divisors at arbitrary level and their odd Kummer classes
+
+$389\mathrm a1$ 的绝对交换子含同时反转全部挠点的 $-I$，故任意维数与挠阶、绝对阿贝尔域上挠平移除子函数的奇 Kummer 部恒零。固定秩三六挠曲线在 $p\equiv5\bmod6$ 的有理挠标记给两份完整一次主级数，联合根域与通常 Selmer 域相对除域不交。[完整证明](results/R2742-torsion-translated-divisors-at-arbitrary-level-and-their-odd-kummer-classes.md)。
