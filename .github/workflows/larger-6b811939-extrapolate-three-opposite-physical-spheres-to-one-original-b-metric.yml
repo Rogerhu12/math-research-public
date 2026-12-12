@@ -1050,16 +1050,16 @@ jobs:
                   return 1e9*np.stack((a*O.a**2,(b-O.c*a)*O.a*O.d,(c-2*O.c*b+O.c**2*a)*O.d**2),axis=-1)
               T,before=problem(7,.5);F=before(target)+T.real(zb,True);O=T.O
               O.baseline.cache_clear();del before
-              initial=referror(O,F);tans=wh(O,F);del F
+              reference_error=referror(O,F);tans=wh(O,F);del F
               # Retain only smooth physical tangent corrections. At 1e-11 accuracy their single-precision storage
               # is ample for selecting coefficients; held values below reconstruct the world positions in float64.
               jac=np.empty((len(C),)+tans.shape,dtype=np.float32)
               for i in range(len(C)):jac[i]=wh(O,T.real(C[i]))
               del T,O
-              shape=initial.shape[:2]
+              shape=reference_error.shape[:2]
               J=jac.reshape(len(C),-1)
               def frame(co):return (co.astype(np.float32)@J).reshape(tans.shape).astype(np.float64)
-              def residual(delta):return initial+1e9*(sym(tans,delta)+.5*sym(delta,delta))
+              def residual(delta):return reference_error+1e9*(sym(tans,delta)+.5*sym(delta,delta))
               best=min(ctrl,key=lambda co:np.max(signorm(residual(frame(co))))).copy()
               for epoch in range(3):
                   delta=frame(best);base=residual(delta);local=tans+delta
@@ -1092,7 +1092,7 @@ jobs:
                   tags.append('physical_minimax_'+str(epoch+1));ctrl.append(best)
                   print('B_MIXLP_TRAIN',epoch,cost,float(np.max(signorm(residual(frame(best))))),len(rows),flush=True)
                   del changes
-              del jac,J,tans,initial,delta,local,base
+              del jac,J,tans,reference_error,delta,local,base
               gc.collect();audit=[]
               for shift in (.317,.863):
                   T,before=problem(9,shift);F=before(target)+T.real(zb,True)
