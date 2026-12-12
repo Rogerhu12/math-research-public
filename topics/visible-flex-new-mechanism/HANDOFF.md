@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：2a5095779d5d958ee31f0043bc2db5c33e84ee1c。
+最近已读公开根与本题 README 的提交：ce0b69b63ac99e26eb12ff99ecdf72ad73c783c4。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -30,7 +30,7 @@
 
 [应力矩固定损失](results/R940-the-translated-hyperbolic-moment-is-onto-with-a-fixed-loss-of-ten-derivatives-away-from-the-waist.md) 真行波第十导原子沿两族传播，固定离腰条带 H^k 映满时间 H^(k+10)，速度矩失九阶。待真帽支及非线性余界。
 
-[实物平方径折返](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#failure-of-ordinary-radius-at-the-initial-disk) 中盘角K误5e−14，初姿实支撑采到−.167254，普通星形失败。已换椭球等位面与其梯度投影。
+[椭球1/32全隙](results/R940-the-ordinary-radius-fold-and-one-explicit-ellipsoid-coordinate-on-the-four-full-gaps.md) 33657叶全过，五实姿四条仿射桥全嵌入，N·TX>.002。普通星形任中心严败。余桥的管与度量。
 
 [整钟单压力方程](results/R940-one-pressure-parameter-and-a-stationary-phase-for-correcting-the-whole-closed-motion.md) G=g+λQ、⟨S,Q⟩=t时势导=−λ，对g导恰S。给弱球不动点和真带标量逆。余全帽增广支与时范数。
 

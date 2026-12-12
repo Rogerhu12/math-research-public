@@ -371,3 +371,5 @@
 - R940 已证明 [实物椭球角逆](results/R940-an-ellipsoidal-level-replaces-the-failed-star-coordinate-on-all-the-real-cylindrical-disk-families.md) 五姿、十七姿及66整弦同取小κ，沿TX角图全局唯一、局部可逆且保管。余把各姿共形类和标量同时拉齐。
 
 - R940 已证明 [66整弦同共形类](results/R940-one-common-conformal-class-on-the-entire-66-chord-motion-and-the-optimal-scalar-window.md) 单Poisson重标保t*=8639/8640双签与管。首弦一腰弧迫>21 ppm，已作前33隙长度线性化。余全域时差与实物精化。
+
+- R940 已证明 [椭球1/32全隙](results/R940-the-ordinary-radius-fold-and-one-explicit-ellipsoid-coordinate-on-the-four-full-gaps.md) 33657叶全过，五实姿四条仿射桥全嵌入，N·TX>.002。普通星形任中心严败。余桥的管与度量。

@@ -389,3 +389,5 @@
 - 2026-12-12 07:17:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 [66整弦同共形类](results/R940-one-common-conformal-class-on-the-entire-66-chord-motion-and-the-optimal-scalar-window.md) 单Poisson重标保t*=8639/8640双签与管。首弦一腰弧迫>21 ppm，已作前33隙长度线性化。余全域时差与实物精化。
 
 - 2026-12-12 07:18:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[冻结g的整时实改](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#a-frozen-central-metric-and-nested-corrections-on-every-time-of-the-nineteen-control-motion) 289时独谱.001337→.001888→.002491、焦1.191；保腰标不足。已另作84弦时检，回母解约束峰。
+
+- 2026-12-12 07:25:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 [椭球1/32全隙](results/R940-the-ordinary-radius-fold-and-one-explicit-ellipsoid-coordinate-on-the-four-full-gaps.md) 33657叶全过，五实姿四条仿射桥全嵌入，N·TX>.002。普通星形任中心严败。余桥的管与度量。 共享实盘工作流接五姿统一坐标与共轭角三阶加密。
