@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-the-exact-adelic-index-up-to-a-finite-list-of-small-factors**](results/R2119-the-exact-adelic-index-up-to-a-finite-list-of-small-factors.md) 已证明。若非 CM 原曲线有一枚充分大非满素数，P 是所有大于 37 的非满素数按实际非裂深度组成的乘积，则完整 adelic 指数等于 c Pφ(P)，其中 2≤c≤504。给出必要的有限小因子表及全部大素局部像。每个大异常素数的局部像恰为达到的正规化子层的全逆像。
+
+整个问题中仍可有单个 p、P=p 的指数增长。局部分类将其精确化，尚未给出 P 的绝对上界。
+
 [**R2119-exact-cancellation-at-each-pole-in-the-full-precision-angular-condition**](results/R2119-exact-cancellation-at-each-pole-in-the-full-precision-angular-condition.md) 已证明。好超奇异二扭分支的全精度 Hilbert 测度条件不需要 j 整。每个真极点上方所有素位的 tame 符号和逐个为零，含任意接近有理轴的成对方向。非水平项对本原行的斜率乘积在整数上抵消，水平项用实际局部反射配对。
 
 局部条件已对任意分母成立，尚需判断是否在一般局部提升上非平凡。缺陷三、四、六仍需其他输入。
