@@ -1,4 +1,4 @@
-"""Ball enclosures on outward support of the five marked disks and every time between.
+"""Ball enclosures on transversality to the ellipsoid gradient of the five marked disks and every time between.
 Use exact binary64 geometry controls. The profile constants and knots are
 the decimals in the input. Angle handled by Taylor with last derivative
 over the entire interval. Quintic radial splines in Bernstein form.
@@ -200,7 +200,7 @@ def triangle(a,b):
 def support(x,y,r,c,left):
     u,v=x[3:6],x[6:9];i,j=y[3:6],y[6:9]
     N=[cross(v,u),[t/2 for t in zipadd(cross(v,i),cross(j,u))],cross(j,i)]
-    X=x[:3];Y=y[:3]
+    X=[x[0],x[1],cfg['kappa']*x[2]];Y=[y[0],y[1],cfg['kappa']*y[2]]
     z=[dot(N[0],X),(dot(N[0],Y)+2*dot(N[1],X))/3,
        (dot(N[2],X)+2*dot(N[1],Y))/3,dot(N[2],Y)]
     if all(w>0 for w in z):
@@ -311,6 +311,8 @@ def main():
     nt=cfg["quadrant"];D=cfg["order"]
     cfg["h"]=pi/(4*nt)
     models=[angles(zero,v[:n],cfg["top"],2*nt,D,C) for v in V]
+    cfg['kappa']=A(str(cfg['kappa']))
+    cfg['R1']=A(str(cfg['clear']))/scale
     cfg["cos"]=A(str(cfg["ratio"]))
     cfg["cinner"]=A(str(cfg["bridge_ratio"]))
     cfg["rinner"]=A(str(cfg["bridge_R"]))/scale
@@ -334,5 +336,5 @@ def main():
     result=dict(stats=dict(stats),bad=sorted(fails),quadrant=nt,limit=cfg["limit"])
     dest=out/"disks.json";dest.write_text(json.dumps(result))
     result.pop("bad")
-    log("STAR_FIVE",**result,examples=sorted(fails)[:8],ranges=sorted(set((p,k) for j,p,k,*u in fails))[:50],sha=hashlib.sha256(dest.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
+    log("ELLIPTIC_FIVE",**result,examples=sorted(fails)[:8],ranges=sorted(set((p,k) for j,p,k,*u in fails))[:50],sha=hashlib.sha256(dest.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
 if __name__=="__main__":main()
