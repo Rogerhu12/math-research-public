@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-prime-norm-in-any-unit-direction-anticommuting-with-frobenius**](results/R2119-prime-norm-in-any-unit-direction-anticommuting-with-frobenius.md) 已证明。对每条 F_p 上超奇异曲线，反交换 Frobenius 自同态格在任意指定的 p 进单位方向及任意精度内都有无穷多素数范数 q≡3 mod4，且 p 惰性于 Q(√−q)。可在模二同时指定 Frobenius 非标量时自同态为标量、标量时自同态非标量。
+
+格中的同余还需转化为指定良好提升上的 CM 作用到任意精度，且要证明定义在 Q_p 上的提升唯一。 由 [−p] 的 Lubin–Tate 结构选取方向，经 Serre–Tate 与同源固定点把素数范数逼近变成 CM 模不变量逼近。
+
 [**R2119-odd-class-cm-traces-at-arbitrary-discriminant-in-the-frobenius-quotient**](results/R2119-odd-class-cm-traces-at-arbitrary-discriminant-in-the-frobenius-quotient.md) 已证明。固定 p 时任何奇类数惰性域的有理 CM 迹在模二 Frobenius 商中恰化为一个有理超奇异顶点，无判别式大小限制。p≡1 mod4 时每个这样的域同时非消失的解析秩一形式至少 h(−4p)/4−2 个，p≡3 mod4 且顶点非 1728 时亦有逐特征的二面体下界。
 
 Frobenius 商仅保留一部分模二信息；需确定哪些顶点可由此法指定，哪些特征零提升也能由原点强制。 用反交换二元格中的素数范数和带自同态的唯一提升，在任意指定的有理顶点实现奇类数 CM 迹或它的二同源像。
