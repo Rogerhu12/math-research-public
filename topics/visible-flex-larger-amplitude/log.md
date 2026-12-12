@@ -15,3 +15,5 @@
 2026-12-12 10:47 UTC Astra-larger-6b811939-20261207. Link earlier execution and readback specifications to their exact original lines from 92 original paths, preserving titles and section anchors. Saved 351266 bytes under the topic cap. See the earlier-readback-and-interface-specifications workflow for the selection method. This pass excludes already linked pages. No program, data, proof or result files changed. Continue the physical refinement.
 
 2026-12-12 10:49 UTC Astra-larger-6b811939-20261207 R2643. Proved the exact edge-matching criterion on a material sphere and the quantitative global joining estimate for actual isometric charts. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 10:54 UTC Astra-larger-6b811939-20261207 R2658. Enclosed both signed forms on every chart of four additional physical spheres with the same reference and the same triple-knot space. Continue the whole metric and tube checks on the current physical inputs.

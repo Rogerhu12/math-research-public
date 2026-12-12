@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 81541cdcb045b4e87830b52a46ec5b3d6fcb94dd
+Latest README comparison: 5556fbc812f2716d4480aed6988c204673804be0
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/9a93954af8e6e9855b976856189632382deb0924/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -43,3 +43,5 @@ Latest README comparison: 81541cdcb045b4e87830b52a46ec5b3d6fcb94dd
 [R2581](results/R2581-fixed-initial-cubic-latitudes-and-a-finite-full-clock-gram-test.md) 原物三次角切向场全时全域角误差小于 1.65e−16，余项可用固定分母的有限多项式检验。
 
 [R2643](results/R2643-whole-sphere-cartesian-seam-test-and-quantitative-joining.md) 整个球面三角剖分的边匹配用切向、法向、余法曲率计价，有限网格统一 C²,¹ 下总价 ε 给真实全域 Gram 误差 O(ε^{4/15})。
+
+[R2658](results/R2658-four-more-whole-material-spheres-below-the-fixed-tolerance.md) 同一 R2634 空间中 .697、.703125、.776、.856 均通过整球 1e−11 严格验算，累计七钟。

@@ -50,3 +50,5 @@
 - [R2581](results/R2581-fixed-initial-cubic-latitudes-and-a-finite-full-clock-gram-test.md) 原物三次角切向场全时全域角误差小于 1.65e−16，余项可用固定分母的有限多项式检验。
 
 - [R2643](results/R2643-whole-sphere-cartesian-seam-test-and-quantitative-joining.md) 整个球面三角剖分的边匹配用切向、法向、余法曲率计价，有限网格统一 C²,¹ 下总价 ε 给真实全域 Gram 误差 O(ε^{4/15})。
+
+- [R2658](results/R2658-four-more-whole-material-spheres-below-the-fixed-tolerance.md) 同一 R2634 空间中 .697、.703125、.776、.856 均通过整球 1e−11 严格验算，累计七钟。
