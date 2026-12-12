@@ -5,7 +5,7 @@
   "start_K": -0.25,
   "pole_curvature": 1.4904758947841807,
   "length": 2.285732426255858,
-  "R": 0.29885,
+  "R": 0.29884,
   "knots": [
     0,
     0.008,
@@ -57,7 +57,7 @@
     0.958,
     1
   ],
-  "continuation": "Check every physical chord after solving the moving waist laws and scale of the nineteen Cartesian controls. Keep a single physical central reference everywhere.",
+  "continuation": "Move all physical positions and the scale. In the forward pass impose the meridian speed of the actual central disk and the original endpoints by three integral constraints per meridian. Differentiate the projected position and its two-jet, including the inverse of the moment Jacobian.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -72,7 +72,7 @@
   "first_motion": 0,
   "start_eta": 0,
   "modes": 20,
-  "outer": 1.49387,
+  "outer": 1.49356,
   "speed_knots": [
     0,
     0.032,
@@ -99,7 +99,7 @@
       "zip": "4e03847040e1dafb10e12476b5b2f5bf006406f782acb86ef4031ab3cee4fb50"
     }
   ],
-  "gap": 0.89815,
+  "gap": 0.89743,
   "tensor_terms": 4,
   "tensor_knots": [
     0,
@@ -116,7 +116,7 @@
     0.972,
     1
   ],
-  "odd_terms": 0,
+  "odd_terms": 5,
   "chunk": 380,
   "tolerance": 2e-8,
   "center": 0.5,
@@ -128,24 +128,9 @@
   ],
   "radial_bound": 1.49112,
   "check": {
-    "az": 158,
-    "shift": 0.537,
-    "off": [
-      0,
-      0.04561538461538461,
-      0.12253846153846154,
-      0.19946153846153847,
-      0.2763846153846154,
-      0.3533076923076923,
-      0.43023076923076925,
-      0.5071538461538462,
-      0.584076923076923,
-      0.661,
-      0.7379230769230769,
-      0.8148461538461539,
-      0.8917692307692308,
-      0.9686923076923077
-    ]
+    "az": 148,
+    "shift": 0.5,
+    "quad": 12
   },
   "seam_order": 6,
   "ids": [
@@ -162,23 +147,14 @@
   ],
   "fit": [
     {
-      "nt": 38,
-      "az": 70,
+      "nt": 24,
+      "az": 66,
       "shift": 0.372,
-      "off": [
-        0,
-        0.069,
-        0.259,
-        0.447,
-        0.692,
-        0.842,
-        0.976
-      ],
       "spec": 2.1,
       "metric": 0.00125,
       "guard": 0.946,
       "guard_w": 0.117,
-      "mu": 0.00001,
+      "mu": 0.000008,
       "scale": 0.001,
       "times": [
         0.00017,
@@ -193,42 +169,31 @@
       ],
       "prices": [
         [
-          172,
-          4,
-          0.00057,
-          0.962,
-          0.16
+          71,
+          2,
+          0.00063,
+          0.964,
+          0.19
         ],
         [
-          234,
-          6,
-          0.00076,
-          0.969,
-          0.209
+          86,
+          4,
+          0.00085,
+          0.972,
+          0.22
         ]
-      ]
+      ],
+      "quad": 6
     },
     {
-      "nt": 52,
-      "az": 106,
+      "nt": 34,
+      "az": 92,
       "shift": 0.757,
-      "off": [
-        0,
-        0.031,
-        0.148,
-        0.294,
-        0.381,
-        0.5,
-        0.64,
-        0.813,
-        0.93,
-        0.998
-      ],
       "spec": 2.1,
       "metric": 0.00118,
       "guard": 0.952,
       "guard_w": 0.18,
-      "mu": 0.000002,
+      "mu": 0.0000026,
       "scale": 0.001,
       "times": [
         0.00017,
@@ -243,77 +208,25 @@
       ],
       "prices": [
         [
-          196,
-          4,
-          0.00056,
-          0.968,
-          0.198
+          93,
+          3,
+          0.000615,
+          0.972,
+          0.17
         ],
         [
-          286,
-          7,
-          0.00086,
-          0.969,
-          0.24
+          105,
+          5,
+          0.00082,
+          0.975,
+          0.19
         ]
-      ]
+      ],
+      "quad": 8
     }
   ],
   "waist": 8,
   "point_pressure": 32,
   "introduce": false,
-  "count": 180,
-  "den": 4320,
-  "order": 13,
-  "depth": 13,
-  "quadrant": 336,
-  "ng": 5,
-  "max_angle": 9,
-  "stop_after": 900,
-  "limit": 0.001499,
-  "breakpoints": [
-    0,
-    26,
-    119,
-    202,
-    270,
-    342,
-    403,
-    455,
-    513,
-    565,
-    618,
-    678,
-    739,
-    794,
-    849,
-    900,
-    949,
-    993,
-    1034,
-    1075,
-    1116,
-    1155,
-    1192,
-    1229,
-    1270,
-    1312,
-    1355,
-    1398,
-    1444,
-    1493,
-    1543,
-    1591,
-    1637,
-    1684,
-    1726,
-    1770,
-    1820,
-    1871,
-    1925,
-    1981,
-    2039,
-    2105,
-    2160
-  ]
+  "count": 69
 }
