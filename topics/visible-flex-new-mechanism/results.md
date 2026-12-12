@@ -410,9 +410,9 @@
 
 - R940 已证明 [凸合新初肩的特征曲率界](results/R940-the-half-opened-Hu-cylinder-forces-a-curvature-excess-on-a-causal-sector-for-every-C2-exact-isometric-ramp.md#the-changed-initial-shoulder-with-its-original-exponential-face) 在真实指数近脸的一个中时强迫 \(R|\mathrm{II}_{\rho\rho}|>1.00873976\)；全区间有向证验证了单侧比较所需的单调性。已经释放近脸的实坡仍可改形。
 
-- R940 已证明 [435段交叉实物在一张固定共形靶上严格改进两父](results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md#the-crossover-now-beats-both-complete-worlds-on-the-same-frozen-log-metric)，误差全域在(.32227528218,345/1024]，两父分别>.33788043892/.35680255917；自身全管、双向材幅及去标幅均已证。
+- R940 [435段交叉物与同靶两父](results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md#the-crossover-now-beats-both-complete-worlds-on-the-same-frozen-log-metric)。交叉物全管和宏量、两父点态下界已证。二阶取数错误使345/1024的86盒补算无效，正在原址重验。
 
-- R940 已证明 [整域99个共形靶胞与435段真正下降](results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md#the-actual-frozen-metric-has-null-positive-spectral-levels-at-every-time)，任时任正谱水平集均为零面积且归一管有严格余，薄峰定理给同靶真物理下降，能否达到1 ppm仍待证。独立6维投影物亦已全域优于原物所有恒相似。
+- R940 已证明 [整域99个共形靶胞与435段真正下降](results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md#the-actual-frozen-metric-has-null-positive-spectral-levels-at-every-time)，任时任正谱水平集均为零面积且归一管有严格余，薄峰定理给同靶真物理下降，能否达到1 ppm仍待证。独立6维投影物在1699/4096的55盒补算因同一底层差分错误待重验。
 
 - R940 已证明 [物理面上双侧热重标](results/R940-a-two-sided-parabolic-relabeling-of-thick-spheres-with-error-loss-linear-in-heat-time.md) 光滑任意厚球，正向上墙和逆向上墙同受控。真谱只增Cs，C只需两侧曲率，像与厚度不动，标位移O(√s)。续统一寿命、正热时紧性及控累计损。
 
