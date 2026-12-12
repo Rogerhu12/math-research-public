@@ -37,3 +37,5 @@
 - [R2387](results/R2387-matching-the-measured-asymptotic-compression-before-paying-the-physical-height-waves.md) 实际高度带双波七钟，.51953125 窄核从 .761580 到 .118288 ppb，另组含过渡整环 .761580 到 .750809 ppb。末时仍有曲率障碍。
 
 - [R2378](results/R2378-the-curvature-weight-of-transported-characteristic-energies.md) Codazzi 将两支传输化成乘以负曲率四次根后的闭形式。给出可消三阶误差的能量族与横穿过渡的精确最优代价。
+
+- [R2366](results/R2366-matched-correction-knots-and-native-radial-breaks.md) 在 R2246 Tile 3 同一度量上，补偿网格包含两层旧结点或采用原生结点。八个时刻的峰值均在 45/64，后三层为 .325405、.325221、.325294 ppb，RMS 仍超过 .229 ppb。
