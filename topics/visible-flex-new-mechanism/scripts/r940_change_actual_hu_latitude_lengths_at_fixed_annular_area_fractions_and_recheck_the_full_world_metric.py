@@ -56,7 +56,9 @@ def restore(c,parent,make):
     rr=json.loads(next(parent.rglob('true-radial-and-longitude-states-of-the-changed-complete-hu-caps.json')).read_text())
     tc=np.array(rr['time_knots']);states=np.array([np.zeros((len(reg.rad),2))]+[o['states'] for o in rr['lattice']])
     pc=(np.array([np.zeros(len(reg.rad))]+[o['phase'] for o in ar['lattice']]),rr['original_phase_gain'])
-    best=min(rr['independent'],key=lambda b:avg.merit(b['sections']))
+    complete=[b for b in rr['independent'] if b['sections'] and b['sections'][0]['t']==0.
+              and b['sections'][-1]['t']==1. and b['radial_derivative_lower']>0.]
+    best=min(complete,key=lambda b:max(k['gram'] for k in b['sections']))
     def world(r,nu,density,t):
         p=reg.original_phase(r,t,orbit,ar,pc);rs,d,dd,b,db,ddb,_=reg.profile(r,t,tc,states,best['gain'])
         sr=np.unique(np.r_[r,rs]);raw=bank(sr,nu,density,np.unique([0.,t]));zero=np.zeros_like(r)
