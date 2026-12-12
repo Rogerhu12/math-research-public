@@ -421,3 +421,5 @@
 - 2026-12-12 08:11:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 [法场回实物](results/R940-constructing-a-common-closed-motion-from-normal-fields-by-a-linear-coframe-and-one-integral.md) 有向法面积相同后共架线性，秩三稠密时只余一条线及一形式积分。真实行波腰三时行列式离腰一阶恢复，续帽。
 
 - 2026-12-12 08:14:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿实样条8.40 ppm](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#local-physical-cubics-at-all-five-spheres) 腰和帽同改，独谱26.44→16.65→8.4011，焦.98764内，腰标.896436。中盘同动，续加密、锁靶及过隙。 .github/workflows/actual-dual-partial-pull-continuation.yml 随私库条款变化更新双仓部分拉取。共用物形工作流接整钟升阶和四姿实算参数次序修正。
+
+- 2026-12-12 08:19:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿四向实测](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#the-unrestricted-four-form-price-on-both-registered-physical-pairs) 旧五姿改物尺度与时钟，去静靶形状限制，两网16.474/16.401 ppm。已换更优局部样条实物。 共用工作流切换到三层局部样条与双层9.6 ppm整域覆盖。

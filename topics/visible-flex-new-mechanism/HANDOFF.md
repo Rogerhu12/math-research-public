@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：86458b74017913f44be74774f76d1ffdbce3671e。
+最近已读公开根与本题 README 的提交：64c69c50232d8dc1324d76f61d429b0c8c8aacf5。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [五姿实样条8.40 ppm](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#local-physical-cubics-at-all-five-spheres) 腰和帽同改，独谱26.44→16.65→8.4011，焦.98764内，腰标.896436。中盘同动，续加密、锁靶及过隙。
 
-[五姿全谱17.11 ppm](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#physical-dilations-and-two-independent-fractions-of-the-actual-disk-registrations) 三网17.04/17.14/17.11，末层中间对实放大2.85 ppm。需全张量、跨隙与锁靶。
+[五姿四向实测](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#the-unrestricted-four-form-price-on-both-registered-physical-pairs) 旧五姿改物尺度与时钟，去静靶形状限制，两网16.474/16.401 ppm。已换更优局部样条实物。
 
 [实物椭球角逆](results/R940-an-ellipsoidal-level-replaces-the-failed-star-coordinate-on-all-the-real-cylindrical-disk-families.md) 五姿、十七姿及66整弦同取小κ，沿TX角图全局唯一、局部可逆且保管。余把各姿共形类和标量同时拉齐。
 
