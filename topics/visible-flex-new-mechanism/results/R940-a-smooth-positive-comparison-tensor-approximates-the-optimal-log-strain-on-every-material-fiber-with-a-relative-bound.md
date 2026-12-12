@@ -70,3 +70,12 @@ The next computation evaluated the two genuine endpoint parallel transfers and u
 On the same six-step sphere, the surviving 174,673 angular cells were refined over 155 time leaves using 610 directed moment evaluations. At the full requested radius 2,939 cells remained. At \(0.999\) times that radius 1,368 remained. Every cell closed at \(0.995\) times the requested radius. Consequently the complete physical movie satisfies \(\operatorname{reach}(F_t)\geq 0.0995D_0\) with the same signed and unmarked endpoint bounds. The reusable unresolved cells are in run 48903592465, artifact 16585632882, ZIP SHA-256 `973975f6f4331ca3ea8b1305faa6b6638c410a8a186d1d1b4e362b3b88b41687`.
 
 Further subdivision of the remaining 2,939 cells used 59 moment evaluations on 14 time leaves. All cells at \(0.999\) times the requested radius closed. This proves \(\operatorname{reach}(F_t)\geq0.0999D_0\) on the entire six-step movie. At the full requested radius the finer partition retained 3,688 cells, all in the final thirty-second of time. The reusable cells are in run 48905487234, artifact 16586955188, ZIP SHA-256 `6fb0fd3beb422602f2f0b5c11ebec1b5a1a6bb633e7b635a1906e99da63cce9a`.
+
+### Full requested tube for the six-step physical sphere
+
+The final 3,688 angular cells were refined within their actual 17 time leaves using 70 directed moment times. Every remaining full-radius cell closed. Thus for every \(t\in[0,1]\) this same six-step physical sphere is embedded and satisfies
+\[
+   \operatorname{reach}(F_t)\ \geq D_0/10,\qquad
+   D_0<7.09976457 .
+\]
+At the single terminal time its two signed material displacements are greater than \(2.134505443935\) and \(2.612649705813\); the unmarked endpoint separation exceeds \(0.21624\). All use the material map with positive determinant throughout this same movie. A directed test near \(t=0.9999847412109375\) on one of the last candidate rays gave a focal radius above \(0.71084\). The independent 65-clock strain .25864015030 is a finite measurement. A common metric at one part per million, followed by fixed-input refinement, remains open. The final all-space-and-time calculation is in run 48908355657, artifact 16586119982, ZIP SHA-256 `3924b229ceeae1d9ddcd946a55e7bf2f09b48c5577395395a0c91fad88054fab`.
