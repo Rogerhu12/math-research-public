@@ -520,7 +520,7 @@ class Frame:
             # Both pose and quarter counterpart occur at each central label.
             top=np.log(np.maximum(hi,hi[:,::-1]))
             bot=np.log(np.minimum(lo,lo[:,::-1]))
-            out.append((top,bot))
+            out.append(M)
         return out
 
 def cycles(L):
@@ -535,33 +535,97 @@ def cycles(L):
     assert np.max(L+b[:,None]-b[None,:])<=d+1.e-13
     return d,b
 
-def choose(test,data,mixes):
-    # Index 0 = central disk, 1 = both end disks, 2 = both intermediate disks.
-    n=len(mixes)
-    table=np.zeros((2*n+1,2*n+1))
-    C=data[0][0][0]
-    z=np.zeros_like(C)
-    blocks=[(z,z)]+sum(data,[])
-    for i,(p,q) in enumerate(blocks):
-        for j,(u,v) in enumerate(blocks):
-            table[i,j]=np.max(p-v)
+
+def quarter(M):
+    B=M[:,:,::-1].copy();B[1]*=-1.
+    return B
+def pairs(ori):
+    mats=[(G,quarter(G)) for G in ori]
+    T=np.zeros((len(ori),len(ori)))
+    for i,A in enumerate(ori):
+        # All mirrored comparisons follow by the change phi -> pi/2-phi.
+        for j in range(i+1):
+            for B in mats[j]:
+                E=pencil(B,A)
+                T[i,j]=max(T[i,j],np.log(np.max(E[-2])))
+                T[j,i]=max(T[j,i],-np.log(np.min(E[-1])))
+    return T
+def four(frame,F):
+    # Five actual metrics, already carrying the physical scales.
+    A=F[0]
+    p=np.stack([pencil(A,W)[-2:] for W in F])
+    a=np.max(p[:,0],axis=0);b=np.min(p[:,1],axis=0)
+    upper=np.max(a/b)
+    lo=1.;tight=None;idx=[]
+    for i,P in enumerate(F):
+        for j,Q in enumerate(F):
+            if i==j:continue
+            z=pencil(Q,P)[-2]
+            if np.max(z)>lo:
+                lo=np.max(z);tight=[i,j,*frame.where(z)]
+            if i<j:idx.append((i,j))
+    # Only cells whose central rescaling upper bound can still exceed
+    # the global lower bound need the same-side tests.
+    mask=a/b>lo-3.e-13
+    M=np.stack([P[:,mask] for P in F])
+    assert M.shape[2]>0
+    neg={(i,j):np.minimum(0.,det(M[i]-M[j])) for i,j in idx}
+    def test(q):
+        W=[[det(q*B-A) for B in M] for A in M]
+        for i,j in idx:
+            for k,l in idx:
+                r=W[i][k]*W[j][l];s=W[i][l]*W[j][k]
+                u=q*q*neg[i,j]*neg[k,l]-r-s
+                bad=(u>0)&(u*u>4*r*s)
+                if np.any(bad):
+                    h=np.argmax(bad)
+                    v,w=np.nonzero(mask)
+                    return [i,j,k,l,float(frame.N.v[v[h]]),float(frame.N.phi[w[h]])]
+        return None
+    qlo=lo+5.e-13
+    qhi=max(upper+1.e-12,qlo)
+    bad=test(qlo)
+    witness=bad
+    if bad is not None:
+        assert test(qhi) is None
+        while qhi-qlo>3.e-12:
+            m=(qlo+qhi)*.5
+            w=test(m)
+            if w is None:qhi=m
+            else:qlo=m;witness=w
+    else:qhi=qlo
+    def err(q):return float((q-1)/(q+1))
+    return dict(pair=err(lo),tensor=err(qhi),central=err(upper),tight=tight,
+           four=witness,count=int(np.sum(mask)),all=int(mask.size))
+def select(frame,time,values):
+    A=gram(frame.shapes[18])[:,:-3]
+    T=pairs([A]+sum(values,[]))
+    n=len(time)
     plans=[]
-    for i,a in enumerate(mixes):
-        for j,b in enumerate(mixes):
-            ix=[0,i+1,j+1+n];L=table[np.ix_(ix,ix)]
+    for i,a in enumerate(time):
+        for j,b in enumerate(time):
+            ix=[0,i+1,j+1+n];L=T[np.ix_(ix,ix)]
             d,y=cycles(L)
-            plans.append((float(np.tanh(d*.5)),i,j,float(np.tanh(np.max(L)*.5)),y))
-    err,i,j,flat,w=min(plans,key=lambda p:p[0])
-    ii=[0,i+1,j+1+n]
-    top=np.maximum.reduce([blocks[k][0]+u for k,u in zip(ii,w)])
-    low=np.minimum.reduce([blocks[k][1]+u for k,u in zip(ii,w)])
-    density=.5*(np.exp(top)+np.exp(low))
-    best=np.maximum(np.exp(top)/density-1.,1.-np.exp(low)/density)
-    assert abs(np.max(best)-err)<1.e-12
-    assert np.max(abs(w))<.00015
-    return dict(error=err,without=flat,without_opt=min(v[3] for v in plans),
-        location=test.where(best),blend=[mixes[i],mixes[j]],scale=(w*.5).tolist(),
-        fixed=[[mixes[i],p,u] for p,i,j,u,v in plans if i==j]),table,density
+            plans.append((float(np.tanh(d*.5)),i,j,y.tolist()))
+    best=np.inf;reports=[];winner=None
+    first=[(i,j,[0.,0.,0.]) for i,j in [(0,0),(n-1,n-1)]]
+    first+=[(i,j,y) for cost,i,j,y in plans if i==j and i in (0,n-1)]
+    for i,j,w in first:
+        F=[A]+[x for P in [values[0][i],values[1][j]] for x in (P,quarter(P))]
+        F=[P*np.exp(u) for P,u in zip(F,[w[0],w[1],w[1],w[2],w[2]])]
+        reports.append(dict(blend=[time[i],time[j]],logscale=[u/2 for u in w],**four(frame,F)))
+    tested=[]
+    for price,i,j,w in sorted(plans):
+        if price>=best:break
+        assert np.max(np.abs(w))<.00015
+        F=[A]+[x for P in [values[0][i],values[1][j]] for x in (P,quarter(P))]
+        F=[P*np.exp(u) for P,u in zip(F,[w[0],w[1],w[1],w[2],w[2]])]
+        z=four(frame,F)
+        tested.append([i,j,price,z['tensor']])
+        if z['tensor']<best:
+            best=z['tensor']
+            winner=dict(blend=[time[i],time[j]],logscale=[u/2 for u in w],**z)
+    return dict(pair_floor=min(p[0] for p in plans),chosen=winner,reference=reports,trials=len(tested)),T
 
 def main():
     start=time.monotonic()
@@ -579,10 +643,10 @@ def main():
         for id in cfg["ids"][1:]:
             C,badge=test.angular(id,solutions[id])
             data.append(test.intervals(A,C,id,cfg["blends"]))
-            log("CLOCK_ALIGNMENT",id=id,level=j,anis=badge["anis"],seconds=time.monotonic()-start)
-        result,table,den=choose(test,data,cfg["blends"])
+            log("TENSOR_ALIGNMENT",id=id,level=j,anis=badge["anis"],seconds=time.monotonic()-start)
+        result,table=select(test,data,cfg["blends"])
         dst=out/f"window-{j}.npz"
-        np.savez_compressed(dst,table=table,density=den,**{f"harmonic{v}":x for v,x in solutions.items()})
-        log("CLOCK_END",stage=j,report=result,sha=hashlib.sha256(dst.read_bytes()).hexdigest(),seconds=time.monotonic()-start)
+        np.savez_compressed(dst,table=table,**{f"harmonic{v}":x for v,x in solutions.items()})
+        log("TENSOR_END",stage=j,report=result,sha=hashlib.sha256(dst.read_bytes()).hexdigest(),seconds=time.monotonic()-start)
         del data,test
 if __name__=="__main__":main()
