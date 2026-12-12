@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2264（Simultaneous near-minimum valuations at every Taylor order in a small primitive window）**。同一质量一有理乘子保留原一导，在各保留素数及所有 $d_p\le t\le T$ 同时把可达最小估值误差压到 $\lceil\log_p(2T)\rceil$。与小整数窗合用只多 $O(m+\pi(m)\log T)$ 高度，仍缺主常数节省。[完整证明](results/R2264-simultaneous-near-minimum-valuations-at-every-taylor-order-in-a-small-primitive-window.md)。
+
 - **R2263（One simultaneous norm and the split-prime formula for the cubic class conic）**。全部严格线的联合域上 Hasse 范数障碍只有平方特征。一个三次椭圆单位是联合范数，解可移至至多 $d$ 个完全分裂素位，除子第一矩与平方 Artin 类给出 R2260 的二次式。[完整证明](results/R2263-one-simultaneous-norm-and-the-split-prime-formula-for-the-cubic-class-conic.md)。
 
 - **R2262（The entire saturated Kummer lattice on close cyclic directions and unequal orders）**。从一组循环方向逐层分开的数目读其饱和迹零点格中全部原可除 Selmer 标记。约化部分为零时第 $i$ 条的长度恰为 $B-c_i$，$c_i+1$ 是首次能区别 $i$ 条方向的层数。两条不同阶的可除类可用同一轨道同时达到阶数乘积的次数下界。[完整证明](results/R2262-the-entire-saturated-kummer-lattice-on-close-cyclic-directions-and-unequal-orders.md)。
