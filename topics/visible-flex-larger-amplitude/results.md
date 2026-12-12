@@ -59,3 +59,5 @@
 - [R2599](results/R2599-three-true-curvature-zeros-force-a-positive-full-time-scalar-price.md) 原球一条射线三次曲率为零，任意共同参考与有界法向乘子仍须 .04699055 ppb，需完整空间修复。
 
 - [R2553](results/R2553-explicit-common-material-radius-for-both-prescribed-height-caps.md) 原球两极定高抛物发展可在全时延至材料半径 .004，角、混两项精确，径向项待控。
+
+- [R2603](results/R2603-exact-full-time-isometric-annulus-through-the-three-root-material-direction.md) 含三零钟射线的整圈 x=1/4 有全时共同正宽的精确等距环带。宽度及与外部拼接仍待定量。
