@@ -9,10 +9,14 @@ permissions:
   actions: read
 jobs:
   rolling_disk:
+    strategy:
+      fail-fast: false
+      matrix:
+        piece: [0, 1]
     runs-on: ubuntu-latest
     timeout-minutes: 350
     env:
-      OPENBLAS_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
       PYTHONUNBUFFERED: '1'
     steps:
@@ -43,11 +47,11 @@ jobs:
           mkdir -p annulus
           unzip -p parent.zip 'arrow-1.npz' > 'annulus/arrow-1.npz'
           echo 'd42e47d6f1adba6dd8cfc9d06b4b595509417b6bf1fabe0e03ceaf07a2a23544  annulus/arrow-1.npz' | sha256sum -c -
-      - name: Fit the full physical position field and verify the blocked gradient
-        run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
+      - name: Cover the whole physical time series against the frozen central disk
+        run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports ${{ matrix.piece }}
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: direct-five-frequency-${{ github.run_id }}
+          name: direct-five-frequency-${{ github.run_id }}-${{ matrix.piece }}
           path: reports/
           retention-days: 30
