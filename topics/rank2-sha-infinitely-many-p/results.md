@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2720（Resolving the signs of the actual divided point on cyclotomic orbits）**。实际整除点的群环商与三次 Brandt 表在深度一生成同一理想。若模 $p$ 首非零次数小于 $p$ 则任意深度成立。最优方向上，$2k$ 维时 $k<p$ 可取所有深度，一般可取 $h>1+(k-1)/(p-1)$。[完整证明](results/R2720-resolving-the-signs-of-the-actual-divided-point-on-cyclotomic-orbits.md)。
+
 - **R2719（The typical logarithmic height and simultaneously primitive exterior valuations of the original angular product）**。密度一射线上原高度为 $q(\log q)^{\beta-1+o(1)}$，$\beta=(2+\sqrt3)/6$，且有许多避开任意固定集合的本原外部赋值。[完整证明](results/R2719-the-typical-logarithmic-height-and-simultaneously-primitive-exterior-valuations-of-the-original-angular-product.md)。
 
 - **R2718（Exact transfer between the modular symbols at two prime conductors and simultaneous lower bounds over a density-one set of conductors）**。$q+d=Ln$，$B\mid n$ 时两素导子的真整符号在 $(LB)^{-1}$ 处相等。固定奇 $m$ 与 $LC$ 互素，任意相容进度内相对密度一的 $q$，符号和指数全部 $m^2$ 个组合各出现至少 $(\log q)^{\log 2-\epsilon}$ 对，可再固定几何 Frobenius。显式除数集的 Euler 积中二次矩全部偶阶角色在密度一的 $q$ 上消失。[完整证明](results/R2718-exact-transfer-between-the-modular-symbols-at-two-prime-conductors-and-simultaneous-lower-bounds-over-a-density-one-set-of-conductors.md)。

@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0e5203ee5433e7a74744cdbfedd0300716ac5bd7
+最近读过的提交：c25ada945f189aca59832cb3788a5de768081845
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -39,3 +39,7 @@ $q+d=Ln$，$B\mid n$ 时两素导子的真整符号在 $(LB)^{-1}$ 处相等。�
 ### R2719：The typical logarithmic height and simultaneously primitive exterior valuations of the original angular product
 
 密度一射线上原高度为 $q(\log q)^{\beta-1+o(1)}$，$\beta=(2+\sqrt3)/6$，且有许多避开任意固定集合的本原外部赋值。[完整证明](results/R2719-the-typical-logarithmic-height-and-simultaneously-primitive-exterior-valuations-of-the-original-angular-product.md)。
+
+### R2720：Resolving the signs of the actual divided point on cyclotomic orbits
+
+实际整除点的群环商与三次 Brandt 表在深度一生成同一理想。若模 $p$ 首非零次数小于 $p$ 则任意深度成立。最优方向上，$2k$ 维时 $k<p$ 可取所有深度，一般可取 $h>1+(k-1)/(p-1)$。[完整证明](results/R2720-resolving-the-signs-of-the-actual-divided-point-on-cyclotomic-orbits.md)。
