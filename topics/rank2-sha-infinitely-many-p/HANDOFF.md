@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：47875f0c127d19a3f39c790be8b465141ba6f3b2
+最近读过的提交：14aa491468ec60918e69b064e9c84d872582ad9f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2538：Full Selmer evaluation rows at new ordinary study primes on the same auxiliary primes as complete Heegner witnesses
-
-任有限多个新普通 $\ell_i$ 和深度 $k_i$，正密度同一 $L$ 在旧种子惰，$v_{\ell_i}(a_L)=v_{\ell_i}(L+1)=k_i$，同时实现原曲线与种子扭的整个有限层通常 Selmer 群的任意评价行。每个 $L$ 又在有完整旧非零读数的另一域真分裂，有固定二进理想类关系。[完整证明](results/R2538-full-selmer-evaluation-rows-at-new-ordinary-study-primes-on-the-same-auxiliary-primes-as-complete-heegner-witnesses.md)。
-
 ### R2539：One two-generated fixed field with zero whole Weil–Châtelet primary and prime-supported division differences of the original points
 
 在同一固定超奇异纤维的两个 Frobenius 的固定域 $L^*$ 上，全部充分大强分裂 $r$ 同时有完整 Weil–Châtelet 主部为零，$E_1(L^*)/r^N\simeq(\mathbf Z/r^N)^2$，可用真实低层点生成。整除截面差像在直和中稠密。原通常 Selmer 在该域的有限系数限制本身为零。[完整证明](results/R2539-one-two-generated-fixed-field-with-zero-whole-weil-chatelet-primary-and-prime-supported-division-differences-of-the-original-points.md)。
+
+### R2540：Sharp-period genus-one splitting of an explicit two-place cyclic algebra on every old-point candidate
+
+高斯两曲线固定双点及分裂环面扩张，对真点筛出的惰性 $\ell$，显式循环除代数由亏格一曲线劈开，常数 Brauer 核无多余，period=index 为真点所迫最小值，有同度闭点及正规模型。尚需去掉一个对双点不可见的支撑处。[完整证明](results/R2540-sharp-period-genus-one-splitting-of-an-explicit-two-place-cyclic-algebra-on-every-old-point-candidate.md)。
