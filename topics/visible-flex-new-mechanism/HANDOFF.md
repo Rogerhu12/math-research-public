@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：625440d13c5e46ccc1b5ae6f1702e08fda68ffb8。
+最近已读公开根与本题 README 的提交：2731587687b2fbf9faede84e59e1f4bf99b201fc。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -10,17 +10,13 @@
 
 [五姿同靶三次严格降峰](results/R940-five-entire-spheres-at-3-65-ppm-after-a-third-strict-decrease-on-one-unchanged-metric.md) 4818156叶全过，3.20106415<E₆<3.65<4.76586511<E₅<5.38<6.66786<E₄<7.48<8.47424<E₂<9.6 ppm。管≥.298654，双宏同刻；仍需1 ppm、整时与精化。
 
-[原十六段热重标](results/R940-the-real-sixteen-gap-motion-retains-its-images-center-and-all-six-marks-under-uniform-gradient-regularization.md) 不换真实C²中面g和所有物理像，六轴标全冻，谱上界.000764+69s≤.0018。每个正热时有跨输入统一空间C¹,¹⁄³²界，累积谱损仍需消去。
-
-[实球双极与曲腰同接](results/R940-one-actual-thick-sphere-motion-exact-on-a-curved-waist-belt-and-both-polar-disks.md) 118段整时单g在原腰邻改曲率为1/7，开腰带及两极盘精确，闭面1460 ppm、管>.29872、双宏。余两环。
+[实球双极与曲腰同接](results/R940-one-actual-thick-sphere-motion-exact-on-a-curved-waist-belt-and-both-polar-disks.md) 118段整时单g在原腰邻改曲率为1/7，开腰带及两极盘精确，闭面1460 ppm、管>.29872、双宏。余两环。 [热重标](results/R940-the-real-sixteen-gap-motion-retains-its-images-center-and-all-six-marks-under-uniform-gradient-regularization.md)可留物像和轴标，正热时统一梯度模但有累积谱损。
 
 [十七姿固定中面独改](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#a-third-projection-at-seventeen-times-on-the-fixed-sixteen-gap-reference) 原282 ppm的g，八个独立非中面均改，选择网256.194→115.563 ppm，焦<.996，腰差.896540106。续全域及补隙。
 
 [七层五姿同中面](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#seventh-correction-on-the-same-five-sphere-center) 同一选择网3.225→2.901 ppm、两动姿焦<.995，腰差.8964516174。续第八层和漏峰检查。
 
-[118真极盘整时控制](results/R940-exact-finite-boundary-observations-on-the-two-actual-isometric-caps-of-the-118-interval-motion.md) 原混合靶上取严格单调极两喷；两极盘同g精确，改任意小内片共同g可同时指定任意有限边点及时刻的小法导。整球914 ppm、管≥.29872、双宏保留。待外环精确及统一步长。
-
-[固定近一权消去面积条件](results/R940-a-fixed-arbitrarily-small-weight-on-the-two-annuli-reduces-positive-plateaux-to-loss-of-compactness-or-thickness.md) 同一g、精确腰极与全时，环境微分同胚搜索。加权误与真误任意近等价，若正平台则失几何余或P=dFg⁻¹dFᵀ的预定模，尤须诱导g梯度无界。待控后二项。
+[固定近一权消去面积条件](results/R940-a-fixed-arbitrarily-small-weight-on-the-two-annuli-reduces-positive-plateaux-to-loss-of-compactness-or-thickness.md) 同一g、精确腰极与全时，环境微分同胚搜索。加权误与真误任意近等价，若正平台则失几何余或P=dFg⁻¹dFᵀ的预定模，尤须诱导g梯度无界。待控后二项。 [两极盘有限法导](results/R940-exact-finite-boundary-observations-on-the-two-actual-isometric-caps-of-the-118-interval-motion.md)可同g指定。
 
 [十七姿换中面和密时复试](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#changing-the-middle-or-increasing-the-phase-grid-does-not-by-itself-keep-the-tube) 换中面186 ppm焦1.00055，原中面五次首隙密训焦仍1.03615。保留固定中面三层，补隙需双号焦。
 
