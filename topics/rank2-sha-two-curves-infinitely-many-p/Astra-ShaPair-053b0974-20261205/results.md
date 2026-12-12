@@ -345,3 +345,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.769.** [No D-finite generating function can supply the required analytic inputs](results/R57-769.md). 在每个大有效组内，未旋转输入的解析分支维数或奇点数至少有一个达到辅助范数平方根除以对数的量级，或为无限。用奇点平移和 theta 交换子排除对这些输入任意编号所得的二元 D 有限生成函数。
 
 - **R57.770.** [A fixed column has unbounded denominator growth and Artin–Schreier boundary degrees](results/R57-770.md). 在任何这样的原多项式分解中，有一列固定的旋转和在无穷多个分裂 q 的半径恰为 q^(−2r−1/(q−1))。边界尾项约化次数正好 q，故该列不能有指数公分母，也不能满足线性微分方程。
+
+- **R57.771.** [Arbitrarily small exponential cost for the simultaneous integral relations](results/R57-771.md). 每组增添 b 个固定旋转的全部子集乘积。两行整关系的舍入成本至多 exp((2δ_b+o(1))n)，其中 δ_b=O(b²/2^b)，保留分裂迹条件且无需扩大有限处的分母。
