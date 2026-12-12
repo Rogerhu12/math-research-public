@@ -61,3 +61,5 @@
 - [R2534](results/R2534-physical-development-to-one-fixed-circle-on-three-nested-time-grids.md) 17、29、53 时相直至 x=1.6，后两档最坏采样 .001155 和 .002410 ppb；末时宽接回仍 >5 ppb。
 
 - [R2538](results/R2538-coupling-the-periodic-waist-traces-and-the-outer-position-on-the-closed-sphere.md) 腰线自由模与外侧真实位置同解，最细早钟约 2.5343 ppb，t=.75 接回后 .9081 ppb，未获全局达标。
+
+- [R2527](results/R2527-all-directions-have-at-most-second-order-time-contact-throughout-the-movie.md) 指定材料片全时全方向的时间零点重数至多二，607 个时间盒无未决，局部空间增益提高到 1/8。
