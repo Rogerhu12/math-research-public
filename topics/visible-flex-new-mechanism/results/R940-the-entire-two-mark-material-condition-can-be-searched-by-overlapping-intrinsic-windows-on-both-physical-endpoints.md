@@ -103,3 +103,26 @@ Indeed the weighted minimum \(f(w)\) is concave as the infimum of affine functio
 If the maximum lies on an edge and is positive, the two active masses are each \(1/2\) by the explicit two-point formula \(f(w)=w(1-w)(c_0-c_1)^2\). Match their midpoints and the directions of their chords. The two active errors have equal size \(r=|c_0-c_1|/2\). The one-sided derivative of \(f\) toward the third vertex is the minimum, over these optimal two-point placements, of the third squared error minus \(r^2\). It is nonpositive, so a residual axial rotation places the third vertex at error at most \(r\). Concretely its least possible error is the Euclidean norm of the differences of the two signed axial projections and the two perpendicular distances from the anchor lines. The same placement of the triangle vertices extends to a spatial rigid motion of either sign. If the maximum equals zero all three corresponding side lengths agree already. At a lone vertex \(f=0\). This proves the formula including the simplex boundary.
 
 For finite floating-point optimization, any tested weight supplies a lower value and any actual rigid placement supplies an independent upper value for the marked minimax. Their gap reports numerical quality without assuming a local optimizer succeeded. Directed point coordinates and arithmetic are needed to turn a marginal numerical inequality into a certificate.
+
+
+### A tube and an unmarked endpoint test for the exact stored Gaussian displacement
+
+Let the parent movie \(X_t\) have reach at least \(R>0\) for all \(t\). With fixed centers \(p_j\), width \(\sigma>0\), and world three-vectors \(c_j\), apply the ambient diffeomorphism
+\[
+ \Psi_t(x)=x+t\sum_j c_j\exp(-|x-p_j|^2/(2\sigma^2)).
+\]
+Let \(M\ge\sum_j|c_j|\), \(a=e^{-1/2}M/\sigma<1\), \(b=M/\sigma^2\). The first derivative differs from identity by at most \(a\) and the second derivative has norm at most \(b\). For the second assertion the Gaussian tangential and radial Hessian eigenvalues, after multiplying by \(\sigma^2\), are \(-e^{-u^2/2}\) and \((u^2-1)e^{-u^2/2}\), both of absolute value at most one. The ambient map is globally bi-Lipschitz. For any pair of points on the parent surface, its component normal to the old tangent plane is bounded by the old chord squared divided by \(2R\). Taylor's formula and the new tangent plane \(d\Psi_t(TX_t)\) bound the new normal component by \(\big((1+a)/R+b\big)\) times half the old squared chord. The whole new chord is at least \(1-a\) times the old. The two-point reach criterion therefore gives every raw section the same lower radius
+\[
+ R_{\rm raw}=\frac{(1-a)^2}{(1+a)/R+b}.
+\]
+A positive scale \(s(t)\) and parallel offset \(q(t)\) with \(\sup|q|<R_{\rm raw}\) then give a complete closed embedded movie with reach at least \(\inf s\, (R_{\rm raw}-\sup|q|)\). For any two regular feet of a parallel the normal at the shifted point is the same as at the parent foot; the whole smaller normal tube is a subset of the old normal coordinates. In particular one may interpolate \(s(t)=1+t(s_1-1)\), \(q(t)=tq_1\) to the *exact stored terminal normalization*. This creates a particular bridge with these physical endpoints. Its area and total mean curvature need not coincide with the continuously Steiner-normalized movie in between.
+
+At the terminal endpoint subtract the one rigid translation \(\frac12\sum c_j\). The displacement of every raw point from its parent is bounded by
+\[
+ m=\tfrac12\max_{\epsilon_j\in\{-1,1\}}\left|\sum_j\epsilon_j c_j\right|,
+\]
+since each Gaussian lies in \([0,1]\) and the norm attains its maximum over the coefficient cube at a vertex. Suppose the parent unmarked diameter witness is \(\Delta=|D_1-D_0|/2\). From \(|D_1^{\rm new}-s_1D_1|\le2s_1(m+|q_1|)\), with the initial surface held fixed, every rigid alignment of these endpoint images has Hausdorff distance at least
+\[
+ s_1\Delta-\tfrac12|s_1-1|D_0-s_1(m+|q_1|).
+\]
+This uses the original diameter difference; it requires no bound on the distance of the terminal shape from the coordinate origin. The [two-endpoint source](../scripts/r940_change_both_physical_spheres_and_their_competing_marked_routes_while_recomputing_the_initial_diameter.py) evaluates both formulas by rounding each Euclidean coefficient norm upwards using integer square roots, and uses the exact stored binary scale and offset. This calculation applies first to the six-update Gaussian object; additional physical changes must be accounted for separately.
