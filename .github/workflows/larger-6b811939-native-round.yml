@@ -1,0 +1,292 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-635]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-635
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6"
+          root="aaab1fabd751117ca136844e2163e6442ee15917"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["larger-6b811939-spatial-four-fans-1661",".github/workflows/larger-6b811939-spatial-four-fans-1661.yml","90c428074460a8e51bdff757686268613b9f3072","86c232d33b8c81b0dda53d65988fb3a19ed7b5f6","Verify the two curvature signs along the full moving waist in the physical movie"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              later=research[research.index(spec)+1:]
+              if any(obj[1]==path and obj[3]==was for obj in later):print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              if len(lg.encode())>12000:
+                  lg="# visible-flex-larger-amplitude research log\n\n[Complete log through the preceding record](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+lp+"). All previous records and their earlier log links are preserved there. See [open problems](open.md) and [global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in lg.splitlines() if s.startswith("2026-")][-6:])+"\n"
+              if len(rs.encode())>11000:
+                  rs="# 结论索引\n\n[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+rp+"). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.\n\n"+"\n\n".join([s for s in rs.splitlines() if s.startswith("- [R")][-8:])+"\n"
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2171 and R2257 certify the whole fourth-level convex family at .869 ppm and reach .3308. R2265 measured .001560152 ppm at 519 times. R2178 shows that four clocks are insufficient for a new initial design. Use the full eight-block R2162 matrix when solving all sections. R2238 realizes interacting characteristic waves. R2250 absorbs signed strain on a transverse saddle annulus, with a rigid translation on each side. Test the true annuli and solve the remaining upper and lower regions on their full domains. The immediate goal is whole-interval refinement to around 1e-11 with the reference held fixed. Keep new initial designs separate. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              if "aaab1fab" not in h:h=h.rstrip()+"\n\n2026-12-12 UTC. Terminal reconnected for direct partial git and went offline again. Native git on public Actions continues. At 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 (also f2546c9af726bb328ab2330f975a185e940a6d50) only root rule 16 changed (aaab1fab). Future agents use gpt-6.3-astra with effort chosen for the task.\n"
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          
+          import collections,ast,io,tokenize
+          head=pull()
+          items=[line.split('\t',1) for line in git("ls-tree","-r","HEAD","--",topic).splitlines() if '\t' in line]
+          allfiles={p:a.split()[2] for a,p in items if p.startswith(topic)}
+          avail={p:h for p,h in allfiles.items() if p.endswith((".json",".md",".txt",".py",".jl",".cpp",".tsv",".csv"))}
+          print('SCAN_TOTAL',len(items),len(avail),flush=True)
+          objects=list(set(avail.values()))
+          for i in range(0,len(objects),520):
+              p=subprocess.run(["git","-c","fetch.negotiationAlgorithm=noop","fetch","--no-auto-maintenance","--quiet","--no-tags","--no-write-fetch-head","--recurse-submodules=no","--filter=blob:none","--stdin","origin"],cwd=work,input=('\n'.join(objects[i:i+520])+'\n').encode(),capture_output=True)
+              if p.returncode:
+                  print("SCAN_FETCH",p.stderr.decode()[-260:])
+                  git("sparse-checkout","add","--no-cone",*["/"+topic+"**/*"+ext for ext in [".json",".md",".txt",".py",".jl",".cpp",".tsv",".csv"]])
+                  break
+          def texts():
+              pipe=subprocess.Popen(['git','cat-file','--batch'],cwd=work,stdin=subprocess.PIPE,stdout=subprocess.PIPE)
+              for path,key in avail.items():
+                  pipe.stdin.write((key+'\n').encode());pipe.stdin.flush()
+                  bits=pipe.stdout.readline().split()
+                  assert len(bits)==3 and bits[1]==b'blob'
+                  size=int(bits[2]);b=pipe.stdout.read(size)
+                  assert pipe.stdout.read(1)==b'\n'
+                  if size<100000:yield path[len(topic):],key,b
+              pipe.stdin.close();assert pipe.wait()==0
+          refs=set();names=collections.Counter();stats=collections.Counter()
+          for path,key,b in texts():
+              refs.update(re.findall(rb'(?<![a-f0-9])(?:[a-f0-9]{64}|[a-f0-9]{40})(?![a-f0-9])',b))
+              if not path.endswith('.md'):names.update(re.findall(rb'[a-zA-Z0-9._-]+\.(?:json|py)',b))
+              stats[(P(path).suffix,path.split('/')[0] if '/' in path else 'top')]+=len(b)
+          print("SCAN_SIZES",stats.most_common(20),flush=True)
+          
+          import itertools
+          available={};md=[];dup=collections.defaultdict(list);pinned=set()
+          for path,key,b in texts():
+              hashed=key.encode() in refs or hashlib.sha256(b).hexdigest().encode() in refs
+              if hashed:pinned.add(path)
+              ext=P(path).suffix
+              if not hashed and ext=='.md' and len(b)>10000:
+                  md.append((len(b),path,b.split(b'\n')[0][:160].decode(errors='ignore')))
+              if ext=='.py' and not hashed and len(b)>1000:
+                  available[path]=b
+                  for a in re.split(rb'(?m)^(?=def |class )',b):
+                      if len(a)>650:dup[hashlib.sha256(a).digest()].append((len(a),path))
+          
+          def safe(s):
+              if '\t' in s or any(t in s for t in ['__file__','__loader__','inspect.','coding:','__spec__']):return
+              t=re.sub('^(?:    )+',lambda x:'\t'*(len(x.group())//4),s,flags=re.M)
+              if len(s)-len(t)<240 or t.expandtabs(4)!=s:return
+              def tokens(u):
+                  return [(a.type,a.string if a.type!=tokenize.INDENT else '') for a in tokenize.generate_tokens(io.StringIO(u).readline)]
+              if tokens(t)!=tokens(s) or ast.dump(ast.parse(t,type_comments=True))!=ast.dump(ast.parse(s,type_comments=True)):return
+              compile(t,'<candidate>','exec')
+              return t
+          rows=[]
+          for path,b in available.items():
+              if names[P(path).name.encode()]:continue
+              s=b.decode()
+              try:t=safe(s)
+              except Exception:continue
+              if t:rows.append((len(s)-len(t),path))
+          print("TABS4",len(rows),sum(x for x,y in rows),sum(x for x,y in rows if x>=900))
+          for a in sorted(rows,reverse=True)[:36]:print("SAFE4",a)
+          repeated={};D={};N=collections.Counter();mixed=[]
+          for path,key,b in texts():
+              if not path.endswith('.md') or path in pinned:continue
+              case=path.split('/')[0]
+              if case not in ('notes','results'):continue
+              for para in b.split(b'\n\n'):
+                  if len(para)<320:continue
+                  k=hashlib.sha256(para).digest()
+                  if k in repeated:
+                      r=case,len(para)>1300
+                      N[r]+=len(para)-120
+                      if k not in D:D[k]=[0,len(para),repeated[k],path,para[:85].decode(errors='ignore')]
+                      D[k][0]+=len(para)
+                  else:repeated[k]=path
+              lines=b.splitlines()
+              lns=[x for x in lines if re.search(rb'(?i)(?:git pull|README|origin/main|HEAD |main[ :\x60]+[a-f0-9]{40})',x) and len(x)<400]
+              if sum(map(len,lns))>1200:mixed.append((sum(map(len,lns)),path,len(b)))
+          print("DUPMD",N.most_common())
+          for i in sorted(D.values(),reverse=True)[:14]:print("MDPARA",i)
+          print("RECEIPTS",len(mixed),sum(a for a,b,c in mixed))
+          for i in sorted(mixed,reverse=True)[:20]:print("PULLROWS",i)
+          
+          for v in json.loads(r'''[{"num":2385,"message":"Open supporting heights in a curvature-area chamber or a weighted half-space","entry":"[R2385](results/R2385-open-supporting-heights-for-elliptic-components-in-a-curvature-area-chamber-or-weighted-half-space.md) 由正曲率积分或加权半空间找每片的开放支撑高度，角点的特征坏方向落在一条大圆内。","log":"Used the Gauss image to identify candidate exposed noncharacteristic levels on individual elliptic components.","files":[{"path":"results/R2385-open-supporting-heights-for-elliptic-components-in-a-curvature-area-chamber-or-weighted-half-space.md","body":"# R2385. Open sets of supporting heights for elliptic components in a curvature-area chamber or a weighted half-space\n\nLet $F$ be an embedded oriented $C^2$ material sphere with unit normal $n$. For a connected component $\\Omega$ of $\\{K>0\\}$ let $m=\\sigma n$, where the constant sign $\\sigma$ is chosen so that its second form $B_m$ is negative definite on $\\Omega$. Consider the ambient linear heights $h_e=e\\cdot F$, $e\\in S^2$.\n\n**Supporting direction theorem.** If $\\int_\\Omega K\\,dA<4\\pi$, there is a nonempty open set of directions such that every maximum of $h_e$ on $\\overline\\Omega$ lies on $\\partial\\Omega$ with $dh_e\\ne0$. More generally it suffices that $m(\\overline\\Omega)$ omit one direction. A single bound $\\int_C K_+\\,dA<4\\pi$ in a height chamber $C$ supplies the area condition for every elliptic component contained there, independently of their number or holes.\n\nIndeed at an interior extremum $e=\\pm m$, and at an interior maximum the negative definiteness forces $e=m$. The Gauss map of a $C^2$ immersion is $C^1$. The area formula bounds the area of $m(\\Omega)$ by $\\int_\\Omega K\\,dA$ and gives zero area to $n(\\partial\\Omega)$, since $K=0$ there. The same holds for the antipodal boundary image. The set $m(\\overline\\Omega)$ is compact. Under either hypothesis its complement contains an open set. Removing the two compact zero-area boundary Gauss images still leaves a nonempty open set. For each remaining direction compactness gives a maximum, its location is on the boundary, and neither orientation of the normal there equals the supporting direction.\n\n**A weighted half-space in the physical geometry.** Suppose a symmetric positive definite $W$ satisfies $n\\cdot WF>0$. Let $v$ be a unit vector with $v\\cdot WF\\ge0$ on $\\overline\\Omega$. Then $-v\\notin n(\\overline\\Omega)$, so $-\\sigma v\\notin m(\\overline\\Omega)$. The preceding result applies, and the directions can be chosen arbitrarily close to $-\\sigma v$. In the strict support geometry of [R2155](R2155-the-full-time-tangent-rank-and-focal-test-on-the-fine-physical-sphere.md), $W=\\operatorname{diag}(1,1,.12)$. An upper or lower material component confined to the corresponding geometric half-space therefore has supporting directions near one of the two verticals. The sign is determined separately on each elliptic component.\n\nFor a sphere equivariant under the physical reflection $z\\mapsto-z$ and the material waist reflection, embeddedness identifies the whole preimage of $z=0$ with the material fixed circle. If a material point maps into that plane then its reflected partner maps to the same point, so the two labels agree. Conversely every fixed label maps into the plane. Consequently a strict saddle bound along this single circle implies that the closure of every positive component is in one of the two open height half-spaces. This sufficient condition uses the actual geometry. The sign of the entire waist is a separate numerical question.\n\n**Selecting noncharacteristic supporting levels.** At a fixed nonflat parabolic point $p$ with null line $\\mathbb R u$ the directions with $dh_e(p)\\ne0$ and characteristic height level obey $e\\cdot dF_p(u)=0$. They are contained in a single great circle, even at a corner or singularity of the boundary of $\\Omega$. A countable collection of such points can therefore be handled simultaneously in any of the open sets above. At an interior point of a regular boundary arc, a noncritical supporting height is constant to first order along the arc. Its level direction is the boundary tangent, so a non-null boundary tangent gives the noncharacteristic test directly. In particular the theorem supplies a noncharacteristic supporting level if the remaining boundary points that can support a noncritical height maximum form a countable set of nonflat parabolic points. Finitely many connected components or a finite family of bad points need no quantitative angular separation.\n\nThese statements locate supporting levels on the geometric components. An application to an equilibrium stress must also account for any stress supported on the intervening parabolic arcs and any changes of analytic material chart.\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
