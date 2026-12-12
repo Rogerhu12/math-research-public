@@ -45,3 +45,39 @@ The physical change varies all three edge-length integrals by \(o(1)\). Their Ja
 At each vertex take a square in its exact tangent plane. Along every edge use the true arclength of its new middle curve and the true signed length along its straight generators. The first fundamental form of \(\gamma(\ell)+de\) is \(d\ell^2+dd^2\), since \(e\) is constant and orthogonal to \(\gamma'\). Where a strip enters a square its centerline is a straight coordinate axis. The charts agree in that plane up to the fixed oriented exchanges of the two axes. Choose one uniform positive half-width inside all these open pieces. The twelve edge lengths, six planar crosses and incidence relations determine exactly the same glued Euclidean metric for every time, including along every circuit of the graph. The edge and vertex maps extend to an isotopy of the material sphere by taking a narrower closed neighborhood inside the constructed one and applying isotopy extension. The reference flat metric likewise extends smoothly to the rest of the sphere. The exact comparison proved here is on the specified open neighborhood. The eight remaining faces have genuine moving boundary data.
 
 For the actual three-length input, before any stronger normal-radius certificate is used one may take any \(r<.2985234614\), initial diameter below any fixed number greater than \(2.987208792\), and terminal signed displacements above any fixed threshold less than \(.8970482977\). A strict lower bound on the registered whole-surface strain is not required by the argument: in the previous material coordinates any upper error greater than \(1622.158\) ppm remains available. The four equatorial marked vertices stay at their original positions during both surgeries and move by \(o(1)\) under the final diagonal recalibration. The old same-time marked and unmarked positive margins persist at a fixed common witness time by uniform convergence. This establishes a single genuine closed family with the asserted local exactness; the material registration attaining one ppm on all eight faces, and fixed-input global refinement, remain to be constructed.
+
+## One whole-sphere registration that is exact on the marked equatorial annulus
+
+For the calibrated input the original parameter is \((v,\phi)\), where \(v=0\) is the equator and \(r_p=1-v\) vanishes at the pole of either cap. The frozen comparison \(W\) at the equator is \(L_0^2\,dv^2+C_0^2\,d\phi^2\), with both speeds constant. This follows directly from each of its nineteen original Cartesian immersions. Their first vertical speed is \(L_0\), the horizontal meridional velocity is zero, and the common waist speed is \(C_0\). The scalar constants include the common original spatial scale.
+
+Let \(b_t\) carry angle \(a\) to that point of the calibrated equator having arclength \(C_0a\) from its fixed axis mark. Write \(s=.000353630451\) and \(\epsilon=.000914\). The original uncalibrated equatorial Gram lies between \((1\pm\epsilon)W\), and the true three-axis multipliers lie between \(e^{-s}\) and \(e^s\). Consequently
+\[
+ e^{-s}/\sqrt{1+\epsilon}\ \le b'_t\le e^s/\sqrt{1-\epsilon},
+ \quad \|b'_t-1\|_\infty<.000813,\quad
+ d=\|b_t-a\|_\infty<.000639 .
+\]
+The last inequality uses the two fixed endpoints of each quadrant. In the arbitrarily small twelve-edge surgery the bounds persist with an arbitrarily small addition. In a literal equatorial surgery that leaves the waist curve unchanged these estimates are unchanged.
+
+Extend this waist angle by \(\theta=a+\chi(r_p)(b_t(a)-a)\). The cutoff is one outside a polar neighborhood and zero very close to the pole. Using the logarithmic cutoff of the planar construction gives \(\sup |r_p\chi'|\) as small as desired and keeps the map exactly the identity near each pole. Its angular derivative is positive everywhere.
+
+Near the equator solve \(Z_t(V,\theta)=L_0v\) for \(V\) in the true physical height of the altered surface. The vertical jet at the waist of the calibrated input is \(L_0 A_{zz}(t)>0\), independently of angle. The additional twelve-edge surgery perturbs this jet by arbitrarily little. Extend \(V-v\) to zero on a slightly wider equatorial strip by a second logarithmic cutoff. The changes satisfy
+\[
+ |V-v|=O(v),\qquad |\partial_a V|=o(1),\qquad
+ |\partial_v V-1|\le e^s-1+o(1).
+\]
+Here the errors are uniform in time as the surgery and both equatorial widths shrink, and \(o(1)\) includes the cutoff derivative loss. For the mixed derivative one uses \(Z_t(0,\theta)=0\), regularity and \(\inf\partial_v Z_t>0\). Use the radial correction where the angular cutoff is exactly one. The new map is a diffeomorphism: the angular map has positive angular derivative, the radial extension has positive radial derivative, and the two transition supports are disjoint. At \(v=0\) use signed \(v\) by the actual waist reflection. On a uniform positive strip its image is the true cylinder, with complete induced tensor \(L_0^2dv^2+C_0^2 da^2\).
+
+Here is an explicit price for the rest of this same map. Normalize \(W\) in the coframe \((dv,r_p\,da)\), writing the matrix \(\overline W\), and define
+\[
+ c=\sup {|W_{va}|\over\sqrt{W_{vv}W_{aa}}}<1,\qquad
+ P=\sup\|\overline W^{-1/2}(\partial_a\overline W)\overline W^{-1/2}\|,\qquad
+ D=.000813\sqrt{(1+c)/(1-c)} .
+\]
+The normalized coefficients stay bounded and uniformly positive up to the regular polar jets, and the angular derivatives used here have one-sided bounds there. The definition uses just the fixed tensor \(W\). If \(D<1\), then for every \(\eta>0\), with sufficiently fine spatial transitions, a single static smooth comparison and a single material registration for the whole motion have the following two-sided whole-sphere multipliers, up to an additive \(\eta\) on either boundary:
+\[
+ (1-.001622158)e^{-.000639 P}(1-D)^2,\qquad
+ (1+.001622158)e^{.000639 P}(1+D)^2 .
+\]
+On the positive-width marked cylinder both multipliers can be replaced by exactly one.
+
+Indeed the normalized differential of the material map is diagonal up to \(o(1)\): the angular cutoff gives an entry bounded by \(d\sup|r_p\chi'|\), and the height adjustment gives \(\partial_aV/r_p=o(1)\) on its equatorial support. The pullback coframe ratio \((1-V)/(1-v)=1+o(1)\) there and is one everywhere else. For a diagonal perturbation with coordinate entries bounded by .000813, conjugation by the square root of a positive matrix costs at most \(\sqrt{(1+c)/(1-c)}\): first normalize its two diagonal entries and then use the eigenvalues \(1\pm c\) of the resulting correlation matrix. Changing the angle by at most \(d\) costs \(e^{\pm Pd}\) in the Loewner order. The arbitrarily small radial displacement in a fixed equatorial chart costs \(1+o(1)\) by continuity. Multiply by the old-coordinate whole-surface estimate. Finally change \(W\) to its constant waist value on a smaller fixed strip, blending through positive tensors on the remaining narrow strip. This changes either comparison by \(o(1)\), and gives the stated exactness on the common annulus. If a smooth static reference is needed away from the strip, a smooth approximation in quadratic-form norm preserves the strict multipliers with the same allowance. The finite price still involves the two stated suprema on \(W\); the earlier 1622.158 ppm alone does not price this new common registration.
