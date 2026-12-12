@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2249（A single wild character and the square-character class groups of unramified strict lines）**。单除点域上一条严格线的全分裂未分歧循环域中，平方特征二次平移差为零的普通类群角色由紧支撑交替形式的正交补及至多一个野特征控制。首层维数恰是 $d-1$ 或 $d-2$，跳跃方向就是根。[完整证明](results/R2249-a-single-wild-character-and-the-square-character-class-groups-of-unramified-strict-lines.md)。
+
 - **R2248（Simultaneous optimal cyclic point norms and a permutation of all divisible directions）**。同一双循环域的所有循环子域同时达到真实 Heegner 轨道最小指数和原通常主化最大值。原余秩正时每条 $p^n$ 轴的点范数恰是 $p^n M_F$，原余秩为二时可使循环方向与原可除群的满阶循环子群在每层一一对应，原有限约化部分仅损失固定 $w$ 层。[完整证明](results/R2248-simultaneous-optimal-cyclic-point-norms-and-a-permutation-of-all-divisible-directions.md)。
 
 - **R2247（Three conjugate values in one division-point field recover every truncated usual primary group）**。在真正度 $p^m$ 的单点除点域中，以局部共同单位和三个共轭的二阶差分取出整个严格 Selmer 群。奇数 Smith 位恢复通常 $\Sha[p^m]$，相容根理想的普通类在非正规塔中逐层范数相容。[完整证明](results/R2247-three-conjugate-values-in-one-division-point-field-recover-every-truncated-usual-primary-group.md)。
