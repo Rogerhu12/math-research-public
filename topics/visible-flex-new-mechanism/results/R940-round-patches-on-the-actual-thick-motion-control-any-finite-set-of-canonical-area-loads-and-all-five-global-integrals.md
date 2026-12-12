@@ -197,3 +197,30 @@ For two or more actual times one gets a target-independent lower bound without o
       =\int{r_i b\over w}d\sigma-a_i .
 \]
 Then the unconstrained minimizing density is \((b-\sum_j\theta_jr_j)/w\); its weighted cost is a lower bound for the worst-time cost of **every** common positive target. The only zero direction of the diagonal penalty is the constant-coordinate direction, which the weighted Gram term strictly detects, proving invertibility. Equality on the weighted nonnegative problem holds if this minimizing density is nonnegative. Independently, a mixture of the actual time densities with fixed nonnegative scalar coefficients is a positive common target with a directly evaluable upper price. The integrals can be bounded by the preceding local mass test. This construction concerns the squared physical normal-speed price for normalized canonical area and the first integrated-mean constraint; it does not equate that price with a finite-amplitude metric error.
+
+
+### A fixed negative-curvature disk limits the simultaneous high-frequency response
+
+Fix one mirror-normalized physical sphere and its true round conformal coordinates. Suppose its second form \(b\) is smooth on an open disk of strictly negative Gaussian curvature away from the mirror edges. The original T18 sphere at its initial time has such a disk. Its smooth negative-curvature waist has nearby interior points on a smooth spatial cell, and one may take a smaller disk whose distinct mirror images are disjoint. Use \(H=\operatorname{tr}_g b/2\), \(b^\circ=b-Hg\), \(d\mu=dA/A_{\rm total}\), and the convention that outward normal speed \(f\) changes the induced metric by \(2fb\). Write \(K_g V=(\operatorname{sym}\nabla V)^\circ\).
+
+In the fixed normalized conformal chart the first derivative of log probability density is
+\[
+ {\cal T}f=2Hf+\operatorname{div}_g V_f-\int 2Hf\,d\mu,
+ \qquad K_gV_f=-f b^\circ .
+\]
+Material tangential velocities disappear on passing to the canonical chart. On the three-mirror equivariant subspace the conformal Killing operator has trivial kernel. On the round sphere the three coordinate reflections fix no common nonzero rotation or infinitesimal Möbius translation. The conformal Killing equation is conformally invariant. Its elliptic estimate and compactness therefore give \(\|V_f\|_{H^1(g)}\le C_g\|f\|_{L^2(\mu)}\). Only the wave disk needs smoothness of all orders. The global first-order estimate also holds for a uniformly regular \(C^1\) metric on the compact smooth sphere. These facts bound \({\cal T}:L^2(\mu)\to L^2(\mu)\).
+
+On a smaller disk choose a smooth real submersion \(\phi\) whose level curves are integral curves of one of the two asymptotic line fields. Put \(e=\nabla\phi/|d\phi|_g\), \(A_e=2e^\flat\otimes e^\flat-g\), and take a smooth nonzero compactly supported amplitude \(\chi\). For an integer \(n\) put \(v_n=\chi\cos(n\phi)\) and \(S_n=A_e v_n\), then extend both to the disjoint mirror images. The stress \(S_n\) is trace-free. Since \(A_e(d\phi)=d\phi\), the full derivative at frequency \(n\) cancels in
+\[
+ \operatorname{div}S_n-dv_n
+ =\cos(n\phi)\,[\,\chi\operatorname{div}A_e+(A_e-I)d\chi\,].
+\]
+Integration by parts along \(Z=\nabla\phi/|d\phi|_g^2\), for which \(Z\phi=1\), bounds the \(H^{-1}\) norm of this residual by \(C_{\chi,\phi,g}/n\). The same integration shows \(|\int v_n\,d\mu|=O(n^{-1})\) and \(\|v_n-\int v_n\,d\mu\|_2\to\|\chi\|_2/\sqrt2\), using the extended amplitude.
+
+In the normalized load pairing integrate \(S_n:K_gV_f\) by parts. Its leading coefficient is
+\[
+ 2H-A_e:b^\circ=2b(e^\perp,e^\perp)=0 .
+\]
+Consequently \(|\int v_n{\cal T}f\,d\mu|\le C\|f\|_2/n\) for every normal speed, including speeds constrained to preserve other global integrals. A prescribed unit density derivative in the direction of the centered \(v_n\) costs at least \(c_0 n\) in RMS speed, whenever it is attainable at all. This holds on the same physical input for every \(n\). For an approximate phase with \(\sup_{\operatorname{supp}\chi}|b(e^\perp,e^\perp)|\le d\), the pairing has the explicit additional error \(2d\|\chi\|_2\|f\|_2\). A measured residual paired with this test can thus price a proposed physical correction even if its asymptotic lines are only approximately known.
+
+There is also a statement for actual finite lists of round harmonics. On the compact support in the true round chart, \(\|v_n\|_{H^k(S^2)}\le C_k n^k\) for each fixed positive integer \(k\). Orthogonal harmonic projection through degree \(D=\lceil n^{1+1/k}\rceil\) has tail at most \(C_k/n\) in round \(L^2\), hence also in \(L^2(\mu)\) by boundedness of the density. The projection preserves the mirror symmetries. After subtracting its physical mean this polynomial retains a nonvanishing \(L^2(\mu)\) norm and its pairing with \({\cal T}\) still has norm \(O(1/n)\). Thus the cost of covering the unit ball of prescribed density pairings through degree \(D\) on this fixed sphere is at least \(c_k D^{k/(k+1)}\) along these cutoffs. In particular it diverges. The finite-degree signed spherical-core construction above obtains a uniform RMS cost by preparing the physical sphere for the selected cutoff. Any proposed passage to all degrees on one fixed smooth input must control how its actual prescribed residual projects onto these asymptotic tests. The lower bound for an arbitrary unit direction alone gives no lower bound on the present movie's particular residual.
