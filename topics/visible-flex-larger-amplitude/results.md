@@ -45,3 +45,5 @@
 - [R2734](results/R2734-the-terminal-fine-sphere-and-a-physical-neighborhood-with-the-full-tube.md) R2634 固定 B 末态已证厚度。给出可供继续降误差时使用的三维位置和两阶导数扰动余量，仍保嵌入、末态厚度及位移。
 
 - [R2738](results/R2738-three-joint-refinements-on-the-two-fixed-regions-of-largest-interior-error.md) 相同 B 初面和两个固定原时段，三层径角时间同步加密，八次时间实物持出峰依次为 566.449、321.786、.782 ppb 以下。线性、二次、四次也逐层实测下降，尚非全程上界。
+
+- [R2742](results/R2742-a-common-embedded-homotopy-of-the-three-physical-time-refinements.md) R2586、R2642、R2682 的三条实物路径以及逐时凸组合都为全时嵌入，保同一初面、全部原时刻节点和两种位移余量。对这整个同伦只需另验局部曲率即可判厚度。
