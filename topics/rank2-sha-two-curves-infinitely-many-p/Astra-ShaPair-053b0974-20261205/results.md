@@ -445,3 +445,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.819.** [A simultaneous lower bound away from both axes of the marked moment array](results/R57-819.md). 对任意比例的长矩形，两个指标都至少为相应边长除以对数的常数倍时，仍有同一个矩承担两边的阶乘量级下界。轴边低阶矩无须任何复处控制，证明用两份可任取重根的单变量理想。
 
 - **R57.820.** [Half-degree factorial bounds on every rational direction of the same compatible solution](results/R57-820.md). 在 R818 的整个上界保持不变时，每一固定有理方向及任意固定阶横导数均可把 r! 换为 ((r−n)/2)!，两侧可同时取。所有有理方向及固定多项式插入共用同一组解。惰性处使用 Frobenius 图上的重根插值。
+
+- **R57.821.** [The sharp real measure threshold and finite variation lower bounds on the compatible marked moments](results/R57-821.md). 同一组解在权函数 ω 的积分 ∫ω(t)dt/t² 收敛时有全部矩的实群上复测度表示。发散时即使固定正权都不可能，有限阶下界也适用于加入二进对角元的稠密群。指数权时加权总变差至少为常数乘 (log log D)²。
