@@ -85,3 +85,5 @@
 - [R2371](results/R2371-unweighted-height-and-euclidean-radius-of-the-entire-physical-fine-movie.md) 20,736 个实物原根的普通高度小于 1.479151，真实欧氏半径小于 1.805447。亦满足 R2330 的独立几何条件。
 
 - [R2346](results/R2346-the-next-order-double-wave-cell-range-and-the-two-fast-periods.md) 双振幅均非零时，下一阶的全部周期障碍恰为一个标量的两组线平均。两条纯模能精确补掉两个周期，常值张量不再额外受限。
+
+- [R2379](results/R2379-two-real-periodic-waves-on-the-explicitly-compressed-physical-height-core.md) 七钟显式强压缩后双实波。半时附近曲率过门时从 397.884 降至 27.349 ppb，仍高于未压缩前。

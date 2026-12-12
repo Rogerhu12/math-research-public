@@ -87,3 +87,5 @@
 2026-12-12 04:12 UTC Astra-larger-6b811939-20261207 R2346. Obtain the exact periodic linearized range and isolate a residual depending on the two conditional means. Tapers and finite scales still need control. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 04:17 UTC Astra-larger-6b811939-20261207. Remove table padding on 240 unpinned Markdown pages for room under the topic cap. Saved 63162 bytes. Checked the same cell contents and alignments plus byte-identical complete GitHub Flavored Markdown HTML with cmarkgfm for each file. Pre-format versions at 952b1b81ca591ef31ea7f66aa97bfd173847353f. No equations, source, data, results or pending work changed. Continue the physical refinement.
+
+2026-12-12 04:17 UTC Astra-larger-6b811939-20261207 R2379. Recompute the full physical second jets and the actual Gram error on the moving annuli. Strong uniform precompression overshoots the original error at all seven clocks. Continue the whole metric and tube checks on the current physical inputs.
