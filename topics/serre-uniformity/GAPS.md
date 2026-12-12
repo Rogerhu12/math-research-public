@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-all-height-rank-over-the-cartan-field-from-one-small-split-prime-of-the-polarization-discriminant**](results/R2119-all-height-rank-over-the-cartan-field-from-one-small-split-prime-of-the-polarization-discriminant.md) 已证明。若 −8p 有奇分裂素数 ℓ≤p^{1/4−ε}，原 K 中 U₂ 的乘法秩在一切高度和任意极点集下均 ≥(√p/ℓ)p^{−o(1)}，且给出同规模的分裂素数匹配。故每个 [X^c,X] 内除 O_{c,η}(1) 个 p 外秩至少 p^{1/2−η}。
+
+小分裂素数条件来自实际极化判别式 −8p；极稀疏的 p 仍可能皆无 p^{1/4−ε} 以下的奇分裂素数。支撑只知在原 K 分裂，仍需与导子或分解约束矛盾。
+
 [**R2119-a-common-odd-minimum-cancels-the-entire-elliptic-factor-over-the-cartan-field**](results/R2119-a-common-odd-minimum-cancels-the-entire-elliptic-factor-over-the-cartan-field.md) 已证明。若两个保留极化有相同的奇最小值 N≤√p 且 N≡3 mod4，适当定向后 U₂ 在所有真极点和实尖点有完全相同的椭圆因子。商减一在每个真极点的精确赋值是 min(⌈n/2⌉,⌈n′/2⌉)·(−v_q(j)/p)，两深度不同，实处有相同对数主项。
 
 抵消给出原二次域中无须扩到双切域的深度，但尚需足够多的重合奇最小值；两个分裂因子均在四分之一次幂边缘时直接相乘可能超过 √p。
