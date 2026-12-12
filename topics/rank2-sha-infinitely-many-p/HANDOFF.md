@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2630：Quadratic and cubic study-prime shifts vanish together for the rank-two Fermat curve of parameter sixty-five
-
-手证 $\mathbf Q(\sqrt[3]{260})$ 类数奇，原 $C_{65}$ 全 $\operatorname{Sel}_2$ 维数二且整个 $2$ 主部零。密度 $1/10368$ 类的相对密度一处可取 R2626 同批老素，所有 $d=p\prod q_i^{e_i}$ 的二次扭全 $\operatorname{Sel}_2$、解析秩和研究 $\operatorname{Sel}_{p^\infty}/K$ 都零。六次根域剩平凡及两原始六次项。[完整证明](results/R2630-quadratic-and-cubic-study-prime-shifts-vanish-together-for-the-rank-two-fermat-curve-of-parameter-sixty-five.md)。
-
 ### R2631：The empty-or-cofinite exterior prime dichotomy for the complete original first wild character and the single finite group of exceptions
 
 分裂 $\ell\ne p$ 的普通类群 $\theta$ 对偶恰为连通处严格 Selmer 核。原第一野零则每 $\ell$ 每角均有类，非零则两侧真角例外 $\ell^{\dim}$ 乘积整除同一迹零簇有限通常群阶。第一野非零等价于任一外素缺任一角，亦等价于余有限外素的全部指定角无类。[完整证明](results/R2631-the-empty-or-cofinite-exterior-prime-dichotomy-for-the-complete-original-first-wild-character-and-the-single-finite-group-of-exceptions.md)。
+
+### R2632：Two real involutions and one fixed Frobenius at eleven read the fine line at all large primes
+
+同一 11-Frobenius 的平方在各 $p\ne11$ 上为 $-11$。用两个实对合及固定 7-Frobenius 取两反实槽，能固定一条 11 延拓使各大 $p$ 至少一槽无损。Haar 随机双槽、单槽亏损概率各为 $p^{-2},p^{-1}$，真评价最小赋值读归一化标量。[完整证明](results/R2632-two-real-involutions-and-one-fixed-frobenius-at-eleven-read-the-fine-line-at-all-large-primes.md)。
