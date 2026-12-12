@@ -91,3 +91,5 @@
 - [R2287](results/R2287-the-exact-two-ray-relative-spectral-oracle.md) 两条渐近射线的点态谱范数最小化有显式投影式和对偶支持张量。R2291 已给出实物与理想波两组误差。
 
 - [R2303](results/R2303-a-common-physical-height-strip-on-eight-complete-sampled-spheres.md) 八个完整离散球面上可取同一高度带 .073<z<.323，实测 K<−.05 且两渐近方向单位竖分量绝对值均大于 .05。
+
+- [R2290](results/R2290-the-two-connection-difference-and-uniform-linear-density-on-a-material-pair.md) 两个可动截面可用同一切向协向量消去导数，在秩三处逐点求解。各胞一处秩三、无共同平点时，线性度量差在全闭面上一致稠密。
