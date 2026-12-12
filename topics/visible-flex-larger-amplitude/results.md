@@ -27,3 +27,5 @@
 - [R2563](results/R2563-nonlinear-world-jet-selector-and-its-intrinsic-error-cost.md) 双曲片两喷目标直接选三次真实位置，代价按度量两喷差计，拼合仍需统一边值。
 
 - [R2550](results/R2550-projected-quartic-response-and-the-physical-cost-of-a-shared-initial-metric.md) 共同初面四次模型价格下降，但重解在额外 .972 达 .27142 ppb、末时曲率 3.12774。
+
+- [R2554](results/R2554-nested-fifth-position-layer-on-the-fixed-b-metric.md) B 径向再加密后 13 个时刻最高 .033529 ppb，12 处下降，末七处峰值同在盘半径 .7484623。
