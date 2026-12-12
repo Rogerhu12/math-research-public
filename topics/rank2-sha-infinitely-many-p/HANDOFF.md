@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5c87c33c186a376b39b3fd161208118348b1c277
+最近读过的提交：efe5a8ba1657cca225b0d63e8c6d4f0ad471efea
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2358 密度一处须压有限 Sha 极化核。R2342、R2352、R2362 须界真�
 
 ## 新增数学结论
 
-### R2361：Subexponential last minima for the relations on a fixed square of CM rotations
-
-两枚不同分裂素的 CM 旋转 $g,h$，任给 $\epsilon>0$ 可取固定方阵 $0\le i,j\le D$，使全部大权 $n$ 的行 $1-g^{in}h^{jn}$ 零关系由长度至多 $e^{\epsilon n}$ 的 Eisenstein 整向量张成。用短方程的有限零概形、各重数的外积高度与移动公因子定理控制最后一个逐次极小。[完整证明](results/R2361-subexponential-last-minima-for-the-relations-on-a-fixed-square-of-cm-rotations.md)。
-
 ### R2362：Ordinary capitulation in all abelian overfields and the mixed unit heights of one fixed point at arbitrarily many primes
 
 绝对 $K$-阿贝尔超域的 $p$-Sylow 为 $P$ 时，真根群普通主化核长至多 $c(P)-m$，$c$ 计循环子群。共同整单位对数若至多混合 $d$ 个辅助素数，则 $h(v)\gg_K N\sqrt{\sum(1-1/e_p)^2}/d^2$。一条有理点可同时有任意多个 $e_p\ge p$。[完整证明](results/R2362-ordinary-capitulation-in-all-abelian-overfields-and-the-mixed-unit-heights-of-one-fixed-point-at-arbitrarily-many-primes.md)。
+
+### R2363：The coherent quadratic toric form on all regular split auxiliaries and its exact two-prime test for the original Selmer group
+
+所有充分大 $r$，任意正则分裂辅助的实际多元环类元模 $r$ 属于 $I^{\min(\dim\mathrm{Sel}_r,r-1)}$。实际分布关系给协调二次型，任意二次非零都能压至至多两素并推出原 $r$ 主部为零，不预设混合中心非零。[完整证明](results/R2363-the-coherent-quadratic-toric-form-on-all-regular-split-auxiliaries-and-its-exact-two-prime-test-for-the-original-selmer-group.md)。
