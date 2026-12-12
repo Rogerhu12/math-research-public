@@ -32,7 +32,7 @@
 
 [定宽末态和三弧校准](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md)：十八次实球沿y镜插.00003，全时全材<610.001 ppm、初径<2.988301、全管≥.2988315，末时材料幅>.3002091D₀、去标>1.1052 ppm D₀。另件三弧118段母全时管≥.298750，沿y插.000349后同末时去标>12.7258 ppm D₀，静靶<1622.160 ppm。四腰标在单段三次上强制误差>2.44 ppm。
 
-[全物两矩](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md)：JT54两完整面积严分，任何配准或静靶误差>9.09648606 ppm。T18面积价约16.06 ppm；双镜交换插条同时等化两矩并给末体积差，后继须自验初径、管、全谱。
+[全物两矩](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md)：JT54两完整面积严分，任何配准或静靶误差>9.09648606 ppm。T18面积价约16.06 ppm；单镜半宽10⁻⁶、逐时正相似后面积精确恒定，同末体积差>4.49×10⁻⁶，整时法管待核。双镜交换可联解两矩。
 
 [临界球的焦曲率与普通接触](results/R940-an-intrinsic-focal-test-and-negative-gauss-mass-obstruct-almost-everywhere-saturation-of-a-thick-sphere.md)：有中央内球且r<H<5r时，几乎处处饱和须有正立体角的暴露焦足。解析空间胞可按二次、三次齐次结式定位。整球光顺、平片保管、各支实物和精化缺口见[全局清单](GAPS.md)。
 
