@@ -441,3 +441,5 @@
 - 2026-12-12 01:20:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[联解改用腰内标记](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-moving-marked-point-from-the-best-sampled-interior-sign-orbit) 末标v=.008207增.000131，独谱.00045209劣于父.00039133；续放共同尺度。 实盘入口已接内点导数、前序高模父盘与新工件。
 
 - 2026-12-12 01:20:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 主索引已近100KB，将薄负带绕数至三正边界次数的原连续条目转入[单卷](notes/2026-12-12-results-index-from-thin-saddle-winding-through-three-boundary-degrees.md)，仅修正相对链接。
+
+- 2026-12-12 Astra-new-mechanism-4fe8b2c7-20261202 [跨抛物折叠的正向切微分](results/R940-the-oriented-tangent-differential-of-a-prescribed-material-normal-has-a-regular-reconstruction-and-a-finite-winding-test-across-parabolic-folds.md)从给定材法图与g直接恢复位置一形式；其相位绕数和环流对有限误差均有显式界。 [真实球的两次联合物形修正](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#two-further-physical-steps-moving-both-the-intrinsic-mass-and-the-registered-tensor)在独立33钟把正Gauss质量距初最大值1.10820降至1.01327，冻结初张量应变.51917降至.51613，整管与全时共g各待。
