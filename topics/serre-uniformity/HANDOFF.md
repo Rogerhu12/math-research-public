@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：2dd3cd1ef7aee1057006ab088cb0d341ad87917c。
+最近读过 README 的提交：0b698c277f3dc70cd4e5a4f5bcde0a3d76366210。
 
 ## 近期已证明
+
+- [**R2119-simultaneous-full-mordell-splitting-and-the-cubic-residue-of-the-vertical-frequency**](results/R2119-simultaneous-full-mordell-splitting-and-the-cubic-residue-of-the-vertical-frequency.md) 已证明。若原三分点模 p 秩 ≤p^{1/2−ε}，固定 μ=1 后可同时保留几乎所有参数及 1−o(1) 的高度质量，使每个保留真极点满足 6|d、每条保留 Mordell 曲线局部好且模 p 全分裂。同一素数处 D_{f−2}(Z_r)/D₂(Z_r) 在所有保留角上具有相同三次剩余类。
 
 - [**R2119-an-eisenstein-norm-condition-on-almost-all-pole-mass-from-small-mordell-rank**](results/R2119-an-eisenstein-norm-condition-on-almost-all-pole-mass-from-small-mordell-rank.md) 已证明。若有理三分点的模 p 秩 ≤p^{1/2−ε}，则 1−o(1) 的高度质量在 q≡1 mod 3p 且 q=N(1+pα) 的真极点上，α 为非零 Eisenstein 整数，q≥(p−1)²，某个所选 g 满足 6|gd。利用少量立方扭共同分点的剩余值碰撞，覆盖任意高度。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-six-free-binary-marks-and-an-exact-pole-depth-for-two-small-gluings**](results/R2119-six-free-binary-marks-and-an-exact-pole-depth-for-two-small-gluings.md) 已证明。取两个小素数处的标量粘合和六个自由标记，直接得到原域范数一 theta 乘积比。真极点处减一深度为 (t−s+1)/(2f) 乘原来的单位深度，重数 p^{o(1)}。除乘积约化外非单位必来自全分裂处的自由偶标记消失。
 
-- [**R2119-exponentially-many-bounded-valuations-on-completely-split-primes-by-moving-the-anharmonic-target**](results/R2119-exponentially-many-bounded-valuations-on-completely-split-primes-by-moving-the-anharmonic-target.md) 已证明。固定一个合适的奇粘合交比，移动有理目标，即在任意高度得到 exp(cH/√p) 个独立模 p 范数一类，支撑在同一扭好且 F 全分裂的大素数。选取的非零赋值绝对值有绝对常数界，根式在所有有理椭圆分点域上仍有满秩。证明用射影距离按素数计数。
-
 ## 当前缺口和工作文件
 
-剩下可在六倍深度且 CM 曲线模 p 全分裂的素数上积累高度质量。需同时控制许多不同扭在同一素数处的局部类。
+逐素数的分圆单位三次剩余条件可由极稀少的完全分裂素数实现。仍需排除实际分母主要由它们组成，或构造对这批素数也保留剩余秩的伴随点。
 
-把单次碰撞推进到几乎每个参数，固定 μ=1 提取交比分圆因子的三次剩余一致性。
+在有限处用低高度的有理参数改动三个标记的对称表达式，强制分母素数上有非平凡惯性，并保留原二挠和有理三分点。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
