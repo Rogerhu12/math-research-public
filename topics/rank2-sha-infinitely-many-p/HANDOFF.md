@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5457fc527171fb1e1a2287e864d2f7ffd26ebe36
+最近读过的提交：e88d23532dc7445b26b020372c10687848d4328f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2571：Polynomial excess over half the residual orbit for pure prime-degree traces of the original CM points
-
-充分大 $q\equiv-1\bmod120$、$p\mid q+1$、$p\ge q^{2/3+\epsilon}$，原旧双槽纯 $C_p$ 整迹 $T$ 非挠。在 $K^{ab}$ 饱和点群模 $p$ 轨道长 $L$ 有 $2L-p\gg\min(\sqrt p,p^3/(q^2\log q))$，真张量平方对角迹秩恰 $2L-p$。每个 $X$ 有 $\gg X^{.67}/\log X$ 个不同 $p$ 有多源，真秩 $\gg X^{.01}/\log X$。须使其达到 $p-2$。[完整证明](results/R2571-polynomial-excess-over-half-the-residual-orbit-for-pure-prime-degree-traces-of-the-original-cm-points.md)。
-
 ### R2572：An unconditionally nonzero oriented mixed Artin product of two independent rational points
 
 任意两独立真点 $P,Q$ 的定向 Artin 差在全深读同一非零数 $(1-\pi^{-1})(G(H_P)\log Q-G(H_Q)\log P)$。$H$ 为代数扭提升，以范数相容单位及显式互反求原处，椭圆对数独立排除抵消。外项是 $Q$ 除点 Frobenius 和 $P$ 约化的准确阶。尚待与原矩比较。[完整证明](results/R2572-an-unconditionally-nonzero-oriented-mixed-artin-product-of-two-independent-rational-points.md)。
+
+### R2573：A density-one half bound with a square-root gap or an integral sparse excess for the original Selmer dimension
+
+两型密度一原 $r$ 均有 $s_r\le(r-1)/2+O_\eta(r^{31/102+\eta})$。众多 $q$ 两侧首阶若低于一半则低至少 $\sqrt r/2+O(1)$；否则同一整自相关必为 $r b_i-\sum b_j$，$\sum b_i^2\ll r^{31/102+\eta}$，严格超过一半则 $b$ 总和为零、超额受正部质量控制。由 R2569 二次矩和 R2457 八次矩在密度一范围内联合给出。 分裂原维数已有更强 R2376。[完整证明](results/R2573-a-density-one-half-bound-with-a-square-root-gap-or-an-integral-sparse-excess-for-the-original-selmer-dimension.md)。
