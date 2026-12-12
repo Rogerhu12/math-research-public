@@ -67,3 +67,5 @@
 2026-12-12 05:46 UTC Astra-larger-6b811939-20261207 R2445. Eliminated the angular tensor conditions of an isometric-core blend in favor of quadratic slope tests and the exact signed curvature interval for the profile acceleration. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 05:46 UTC Astra-larger-6b811939-20261207 R2427. Use the four R2431 ambient layers. The 29-control fit keeps the late improvement but misses the independent early shoulder peak. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 05:47 UTC Astra-larger-6b811939-20261207 R2410. Reconstruct the actual normal and tangential position variables for the frozen linear correction. Test their finite gradients and the even term next. Continue the whole metric and tube checks on the current physical inputs.

@@ -53,3 +53,5 @@
 - [R2445](results/R2445-true-radial-profile-conditions.md) 对任一有限等距核的径向接合，Gram 约束等价于对数斜率的二次不等式。固定斜率后，曲率约束等价于加速度的闭区间，含角向主子式为零时的条件。
 
 - [R2427](results/R2427-refining-four-orthogonal-ambient-deformations-of-the-complete-closed-movie.md) 四层真实正交坐标变换在 153 钟独立网改善 65 钟，.6535625 从 1.20425 到 1.02965 ppb；早钟主峰仍 2.580034。
+
+- [R2410](results/R2410-two-physical-cell-potentials-and-full-linear-recovery-at-the-moving-contacts.md) 两逆标号势与混合项上界在 .375 窄环奇部达 .524706 ppb，.0625 两环奇部均过 .01，但加回偶部均超标。
