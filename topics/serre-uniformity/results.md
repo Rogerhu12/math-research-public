@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-equivariant-sixteenth-roots-of-the-raw-theta-quotients-give-large-cubic-values**](results/R2119-equivariant-sixteenth-roots-of-the-raw-theta-quotients-give-large-cubic-values.md) 已证明。原三个 theta 比值的所有两两商有相容的十六次根，恰按原二挠标签置换和 Cartan 符号取逆。根加倒数在遗漏标签的三次子域内生成该域，且高度一致 ≫H/√p。两个图上相同的八级标记消去全部 theta 乘子。
+
 - [**R2119-one-cubic-surface-of-small-height-for-both-actual-mordell-twist-parameters**](results/R2119-one-cubic-surface-of-small-height-for-both-actual-mordell-twist-parameters.md) 已证明。所有实际 λ_r 同时由两个固定的可分二元三次型表示，一个可约，另一个不可约且分裂域恰为原二挠域。等式定义同一光滑三次曲面，系数高度 ≪1+log N_E，曲面有有理 Eckardt 点，其切平面截出三条共轭直线。
 
 - [**R2119-excluding-every-positive-sign-transposition-for-individual-odd-all-distinct-marks**](results/R2119-excluding-every-positive-sign-transposition-for-individual-odd-all-distinct-marks.md) 已证明。每个全异标记的两图比值在 K 分裂而二挠为对换时都是单位，普通及超奇异均成立。用固定椭圆投影与其共轭的提升深度相等，并用特征向量排除交换两平面上同时奇。加权族全高度的半次幂秩只余 F 全分裂和负号对换两类。
