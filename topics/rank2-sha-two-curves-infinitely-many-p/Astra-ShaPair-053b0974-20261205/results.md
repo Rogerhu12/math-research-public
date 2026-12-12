@@ -37,3 +37,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.870.** [Nonzero fixed modular projections for wild descent and density one in characteristic zero at the moving degrees](results/R57-870.md). 用同一条原曲线的两个投影做野分歧下降。两行都可选到固定的 CM 圆盘展开，使五次项非零且对相对密度一的惰性 p，p+2 次项在特征零非零。仍需逐 p 的整除控制。
 
 - **R57.871.** [A fixed Taylor coefficient for the first wild angular component on the modular curve](results/R57-871.md). 惰性 p 的野分歧点在整参数上恰有赋值一。固定展开的线性项为零，p+2 次项在 p 上整。若原 Ш[p] 非零，则该项在 p 上所有素位都被 p 整除。
+
+- **R57.872.** [Small-order tame weights at a split study prime](results/R57-872.md). 选择低阶特征补偿椭圆单位的高阶导数。两行同时在相对密度一的分裂 p 上有 s_p≤(1/2+o(1))φ(p−1)。任意 ε>0 都有固定素数级数使两行最终满足 s_p≤εp。
