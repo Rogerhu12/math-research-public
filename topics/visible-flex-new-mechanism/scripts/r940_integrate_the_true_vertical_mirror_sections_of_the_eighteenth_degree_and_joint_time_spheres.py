@@ -472,6 +472,7 @@ def sampled_integrals(options, root, out, cfg, raw):
             gc.collect()
             continue
         rows=[[],[]]
+        normal_support_rows=[]
         previous=[None,None];links=[[],[]]
         active=-1
         for (i,q),t in zip(schedule,clocks):
@@ -486,6 +487,12 @@ def sampled_integrals(options, root, out, cfg, raw):
                 Y=fit.at(t)
                 weights=[np.prod([(q-h)/(four[k]-h) for j,h in enumerate(four) if j!=k]) for k in range(4)]
                 cubic=sum(w*y for w,y in zip(weights,samples))
+            if spec.get('normal_square_support'):
+                from r940_price_the_complete_two_moment_normal_square_support_on_the_degree_eighteen_sphere import support_prices
+                previous_support = normal_support_rows[-1] if normal_support_rows else None
+                normal_support_rows.append(support_prices(Y,fit.ref,area_weight,N,
+                                            spec['normal_square_support'],previous_support))
+                continue
             # The corrected physical motion is the four-value cubic of the complete T18
             # position on each physical-time interval, plus its saved not-a-knot cubic.
             for name,field in enumerate((Y,cubic+env['one_apply'](fit.maps[1],correction(t),fit.geometry))):
@@ -502,6 +509,17 @@ def sampled_integrals(options, root, out, cfg, raw):
                 record=state(field,fit.ref,radial_weight,angular_weight,area_weight,N,
                              rows[name][0] if rows[name] else None)
                 rows[name].append(record)
+        if spec.get('normal_square_support'):
+            from r940_price_the_complete_two_moment_normal_square_support_on_the_degree_eighteen_sphere import summarize
+            settings=spec['normal_square_support']
+            result=summarize(clocks,normal_support_rows,settings['initial_supports'],
+                             settings['initial_diameter_upper'],out,level)
+            results[f'T18-normal-support-{level}']=result
+            print('T18 WAIST-PRESERVING NORMAL SUPPORT AT TWO FIXED MOMENTS',
+                  order,az,json.dumps(result),flush=True)
+            del fit,N
+            gc.collect()
+            continue
         if spec.get('geometry_prices'):
             for name,table in zip(('T18','JT54'),rows):
                 pr=np.asarray(table)
