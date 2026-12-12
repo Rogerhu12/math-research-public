@@ -49,3 +49,5 @@
 - [R2439](results/R2439-complete-ambient-position-refinement-on-the-actual-closed-movie.md) 真实整球三维样条在去重 148 钟峰 2.562352、2.472486、2.267588 ppb，24 nm 控制盒保全时几何。
 
 - [R2459](results/R2459-one-fixed-material-characteristic-belongs-to-three-actual-times.md) 原球 x=.25 的同一材料方向在四钟二型严格正负正负，故至少三次渐近，R940 的至多双重前提不成立。
+
+- [R2502](results/R2502-ordered-chains-of-unmarked-images-suffice-for-full-time-fixed-input-refinement.md) 分胞半迹判据只须相邻无标号像单向距趋零，毋须统一时间连续模或同标号近基面。原时钟上恢复保初面的 C² 运动，谱误差 O(n⁻²)。
