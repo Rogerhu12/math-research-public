@@ -43,3 +43,5 @@
 - [R2493](results/R2493-sharp-partial-payment-of-a-flat-principal-deficit.md) 抛物点单向周期波的最小剩余为 dΛ/(1+Λ)，强向残量限制最优修补比例。
 
 - [R2487](results/R2487-physical-waist-to-pole-primitives-of-the-polar-coframe.md) 极分解后分别从腰、极积分再匹配，最细中段约 1.401 ppb，整段最大未降。
+
+- [R2491](results/R2491-free-node-positions-fitted-on-overlapping-physical-gram-patches.md) 保留二喷后拟合实物节点值把早钟粗层峰从 67.20 降到 29.81 ppb，仍高于原面。
