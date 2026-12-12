@@ -1,0 +1,217 @@
+name: Match the Gauss equation on actual frozen-material tracks with cubic three-dimensional position corrections
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-cubic-physical-metric-jet-after-the-gauss-compatibility-condition.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3,4,5,6,7]
+      max-parallel: 4
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    env:
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          contacts=0e73548f5b84ad27852cb30aba9c541c0dce5ec3
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$contacts"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$contacts:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2261.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          source=Path('r2261.yml').read_text()
+          for n,t in [('contactbase.py','LOCKED_CONTACT'),('price.py','EXACT_SPLINE_PRICE')]:
+              z=source.split("cat > "+n+" <<'"+t+"'\n",1)[1].split("\n          "+t,1)[0]
+              Path(n).write_text(textwrap.dedent(z)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16571119148
+          run-id: 48881650974
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/witness
+      - name: Restore the immutable full-body physical jet and power-center computations
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          pinned=0fea36fa37493546ca6ed950998ed2bf30df63ab
+          git -C rules-main fetch --quiet --depth=1 --filter=blob:none origin "$pinned"
+          git -C rules-main show "$pinned:.github/workflows/larger-6b811939-optimal-spacetime-whitney-extension-of-real-physical-isometry-jets.yml" > exact-whitney.yml
+          python - <<'FIXEDSOURCE'
+          from pathlib import Path
+          from textwrap import dedent
+          src=Path('exact-whitney.yml').read_text()
+          for filename,marker in [('exact_cone.py','EXACTCONE'),('separated.py','DIFFEOGRAM'),('whitney.py','WHITNEYMOVIE')]:
+              head="          cat > "+filename+" <<'"+marker+"'\n"
+              assert src.count(head)==1
+              body=src.split(head,1)[1].split("\n          "+marker+"\n",1)[0]
+              Path(filename).write_text(dedent(body)+'\n')
+          FIXEDSOURCE
+      - name: Match actual second metric derivatives and evaluate physical cubic patch radii
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cat > cubic.py <<'TRUECUBIC'
+          """Build actual cubic position patches preserving the metric through its second material derivatives."""
+          import hashlib,itertools,json,sys
+          from pathlib import Path
+          import numpy as np
+          import whitney as U
+          F=U.F;S=U.S
+          pairs=[(0,0),(0,1),(1,1)]
+          def op(grid,L,curve):
+              x,y,q=grid;A=S.operators(grid,L,59,32)
+              def ev(t):return A.baseline(float(t))+A.real(curve(float(t)))
+              return ev
+          def raw(z,r,disk):
+              out=z.copy()
+              if disk:
+                  out[...,2,:]=r*z[...,2,:]
+                  out[...,4,:]=r*z[...,4,:]+z[...,2,:]
+                  out[...,5,:]=r*r*z[...,5,:]-r*z[...,1,:]
+              return out
+          def dense(j):
+              return j[[0,1,1,2]].reshape(2,2,3)
+          def metric2(T,H,C):
+              y=[]
+              for a,b in pairs:
+                  for c,d in pairs:
+                      y.append(C[a+c+d]@T[b]+C[b+c+d]@T[a]+H[a,c]@H[b,d]+H[a,d]@H[b,c])
+              return np.array(y)
+          def constraints():
+              mat=np.zeros((9,4,2));k=0
+              for a,b in pairs:
+                  for c,d in pairs:
+                      mat[k,a+c+d,b]+=1;mat[k,b+c+d,a]+=1;k+=1
+              m=mat.reshape(9,8);assert np.linalg.matrix_rank(m)==8
+              return np.linalg.pinv(m)
+          def third(scan,h):
+              mid=len(scan)//2;ids=[0,1,3,4];weights=np.array([1.,-8.,8.,-1.])/(12*h)
+              ds=np.tensordot(weights,scan[ids,mid,3:],1);dq=np.tensordot(weights,scan[mid,ids,3:],1)
+              return np.stack((ds[0],(2*ds[1]+dq[0])/3,(ds[2]+2*dq[1])/3,dq[2]))
+          def coefficients(c,c0,V,V0,solver):
+              z=c[1:3];v=c0[1:3];h=dense(c[3:]);h0=dense(c0[3:])
+              g=v@v.T;W=np.linalg.inv(np.linalg.cholesky(g));_,_,A=U.true_jets(c[None],g[None],W[None]);d=z@A[0].T*1.e-9;T=z+d
+              nin=np.cross(v[0],v[1]);nin/=np.linalg.norm(nin);n=np.cross(T[0],T[1]);n/=np.linalg.norm(n)
+              rr=np.linalg.solve(g,T)
+              corr=np.einsum('ki,abk->abi',rr,np.einsum('ki,abi->abk',v,h0)-np.einsum('ki,abi->abk',T,h))
+              b0=np.einsum('abi,i->ab',h0,nin);b=np.einsum('abi,i->ab',h,n)
+              bb=W@b@W.T;bb0=W@b0@W.T
+              cof=np.array([[bb[1,1],-bb[0,1]],[-bb[0,1],bb[0,0]]])
+              D=np.linalg.det(bb);Delta=np.linalg.det(bb0)-D;mag=np.sum(bb*bb);disc=mag*mag+4*D*Delta
+              if disc<=0 or mag<1.e-24:raise ValueError(('nonregular Gauss adjustment',disc,mag))
+              alpha=2*Delta/(mag+np.sqrt(disc));wi=np.linalg.inv(W)
+              nb=wi@(alpha*cof)@wi.T
+              cost=float(np.linalg.norm(alpha*cof,2));assert abs(np.linalg.det(bb+alpha*cof)-np.linalg.det(bb0))<1.e-11*(1+abs(D))
+              quad=corr+nb[...,None]*n
+              rhs=metric2(v,h0,V0)-metric2(T,h+quad,V)
+              units=(solver@rhs).reshape(4,2);C=units@rr
+              err=np.max(abs(metric2(T,h+quad,V+C)-metric2(v,h0,V0)))
+              zero=np.zeros((4,3))
+              return [(d,np.zeros_like(corr),zero),(d,corr,zero),(d,quad,C)],cost,float(err)
+          def cutoff(k,inner,outer):
+              s=np.clip((k-inner**2)/(outer**2-inner**2),0.,1.);c=1.-s**3*(10.-15.*s+6.*s*s)
+              cp=-30*s*s*(1-s)**2/(outer**2-inner**2)
+              cpp=-60*s*(1-s)*(1-2*s)/(outer**2-inner**2)**2
+              return c,cp,cpp
+          def field(z,g0,offset,g,L,H,C,rin,rout):
+              u=offset;C4=C[[0,1,1,2,1,2,2,3]].reshape(2,2,2,3)
+              Au=L+np.einsum('abi,nb->nai',H,u)+.5*np.einsum('abci,nb,nc->nai',C4,u,u,optimize=True)
+              Hu=H+np.einsum('abci,nc->nabi',C4,u)
+              f=u@L+.5*np.einsum('abi,na,nb->ni',H,u,u)+np.einsum('abci,na,nb,nc->ni',C4,u,u,u,optimize=True)/6
+              gr=2*u@g;w,ds,dss=cutoff(np.sum((u@g)*u,axis=1),rin,rout)
+              dw=ds[:,None]*gr;hw=dss[:,None,None]*gr[:,:,None]*gr[:,None,:]+2*ds[:,None,None]*g
+              df=w[:,None,None]*Au+dw[:,:,None]*f[:,None,:]
+              hh=w[:,None,None,None]*Hu+hw[:,:,:,None]*f[:,None,None,:]+dw[:,:,None,None]*Au[:,None,:,:]+dw[:,None,:,None]*Au[:,:,None,:]
+              J=z[:,1:3];m=J@df.swapaxes(-1,-2);w0=np.linalg.inv(np.linalg.cholesky(g0))
+              E=F.cong(w0,J@J.swapaxes(-1,-2)-g0+m+m.swapaxes(-1,-2)+df@df.swapaxes(-1,-2))
+              q=z.copy();q[:,0]+=w[:,None]*f;q[:,1:3]+=df;q[:,3:]+=hh[:,[0,0,1],[0,1,1]]
+              return F.spec(E)*1.e9,F.curvature(q),np.linalg.norm(df.reshape(len(df),-1),axis=1)
+          def main(part):
+              which,slab=divmod(part,4);disk=bool(which)
+              v=.8019022051627388 if disk else 1.3541385696887518;q=.8063421144213802 if disk else .5131268000863328
+              R=S.geom.R;vc=v*R if disk else v
+              L,curve=F.C.previous();S.L0=F.X.repaired(S.L0,S.d,S.k);S.Lo=F.X.repaired(S.Lo,S.Do,S.Ko);L=F.X.repaired(L,59,32)
+              def make(r,a):
+                  grid=(np.array([.3]),r/R,a) if disk else (r,np.array([.5]),a)
+                  e=op(grid,L,curve);s=slice(1,None) if disk else slice(0,len(r))
+                  return lambda t:raw(e(t)[s],r[:,None,None],disk)
+              h=3.e-5;zst=make(vc+h*np.arange(-2,3),q+h*np.arange(-2,3));zh=make(vc+h*.5*np.arange(-2,3),q+h*.5*np.arange(-2,3))
+              a0=zst(0.);c0=a0[2,2];g=c0[1:3]@c0[1:3].T;inv=np.linalg.inv(g)
+              # Grid spans every tapered support; independent geometric shells report the covered measured points.
+              rawgrid=np.unique(np.r_[np.linspace(-1.2,1.2,101),np.zeros(1),np.sign(np.arange(-20,21))*2**(-np.abs(np.arange(-20.,21.))/2)])
+              rad=vc+.105*np.sqrt(inv[0,0])*rawgrid;ang=q+.105*np.sqrt(inv[1,1])*rawgrid
+              assert rad.min()>0 and (rad.max()<R if disk else rad.max()<S.X) and ang.min()>0 and ang.max()<np.pi/2
+              test=make(rad,ang);old=test(0.).reshape(-1,6,3);J=old[:,1:3];g0=J@J.swapaxes(-1,-2)
+              dr,dq=np.meshgrid(rad-vc,ang-q,indexing='ij');off=np.stack((dr.ravel(),dq.ravel()),axis=1);md=np.sqrt(np.einsum('ni,ij,nj->n',off,g,off))
+              bounds=[0.,.0625,.375,.75,1.];lo,hi=bounds[slab:slab+2]
+              more=[.0078125,.01171875,.015225383132953851,5/256,6/256,.2730435313490123,.4453125,.51953125,.703125,.7566990905482439]
+              times=np.unique(np.r_[np.linspace(lo,hi,7),[t for t in more if lo<=t<=hi]])
+              C0=third(a0,h);C0h=third(zh(0.),h/2);solver=constraints();rows=[]
+              for t in times:
+                  zz=zst(t);z=zz[2,2];Z=test(t).reshape(-1,6,3);methods,cost,cerr=coefficients(z,c0,third(zz,h),C0,solver)
+                  methods2,_,_=coefficients(z,c0,third(zh(t),h/2),C0h,solver);variation=float(np.max(abs(methods[-1][-1]-methods2[-1][-1])))
+                  if t==0:methods=[tuple(np.zeros_like(v) for v in z) for z in methods]
+                  world=np.linalg.norm(Z[:,0]-z[0],axis=1);oldprice=F.spec(F.cong(np.linalg.inv(np.linalg.cholesky(g0)),Z[:,1:3]@Z[:,1:3].swapaxes(-1,-2)-g0))*1.e9
+                  result=[]
+                  for j,(d,A,B) in enumerate(methods):
+                      for inner in (.015,.030,.060):
+                          outer=1.75*inner;e,k,der=field(Z,g0,off,g,d,A,B,inner,outer)
+                          shell=md<=outer;core=md<=inner
+                          rings=[]
+                          for radius in (.0005,.001,.002,.004,.008,.016,.032,.064):
+                              mask=world<=radius
+                              rings.append([radius,int(mask.sum()),float(e[mask].max()),float(oldprice[mask].max())])
+                          row=dict(order=j+1,core=inner,outer=outer,raw_core=float(oldprice[core].max()),core_peak=float(e[core].max()),raw_taper=float(oldprice[shell].max()),taper_peak=float(e[shell].max()),kappa=float(k[shell].max()),gradient=float(der[shell].max()),radii=rings)
+                          result.append(row)
+                  data=dict(t=float(t),cost=cost,compatibility=cerr,deriv_stencil_difference=variation,r=result)
+                  rows.append(data);print('CUBIC_PHYSICAL',part,json.dumps(data,separators=(',',':')),flush=True)
+              name=Path('cubic-%d.json'%part);name.write_text(json.dumps(dict(part=part,center=[vc,q],rows=rows),separators=(',',':'))+'\n')
+              print('CUBIC_DONE',part,len(rows),len(Z),hashlib.sha256(name.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          TRUECUBIC
+          python -u cubic.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2471-true-cubic-physical-contacts-${{ matrix.part }}
+          path: ${{ runner.temp }}/cubic-${{ matrix.part }}.json
