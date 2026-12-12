@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：5b956187378a56f850e72ac11e6ceb71aae36c62。
+最近读过 README 的提交：4265bfb348cdc390e7f7cb6b7f935ad77ac04738。
 
 ## 近期已证明
+
+- [**R2119-bounded-sign-rank-and-a-common-frobenius-pattern-at-transition**](results/R2119-bounded-sign-rank-and-a-common-frobenius-pattern-at-transition.md) 已证明。非立方近二次时所有实际字段数绝对有界，至少四个各有 P^c 总层，M 必由大字段奇乘积给出。q≤T^(6/7+c) 的非零真迹在删去坏支撑后迫所有符号全正。
 
 - [**R2119-the-eisenstein-sign-is-forced-with-polynomial-separation-from-every-other-sign**](results/R2119-the-eisenstein-sign-is-forced-with-polynomial-separation-from-every-other-sign.md) 已证明。非立方二次过渡时删去所有 M=Q(√−3) 层后，M 必为其余至少三个实际商域的奇乘积，其他非平凡组合导子≥T^(5/7+a)，非恒等负层积≥T^(3/7+a)。前三组之外仍有 P^a 总权。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-strict-separation-of-the-ternary-and-quartic-radicals-at-transition**](results/R2119-strict-separation-of-the-ternary-and-quartic-radicals-at-transition.md) 已证明。非立方任意分母，VT≤P^(2+b) 迫 T≤P^(1−c)、V≥P^(1+c)。每个非 M 系数 r 均有 T≤r^(4/3)P^(2/3−c)，只有三个非 M 域则 T≤P^(7/9−c)。
 
-- [**R2119-fixed-cm-reduction-test-for-all-poles-and-rational-cm-contacts**](results/R2119-fixed-cm-reduction-test-for-all-poles-and-rational-cm-contacts.md) 已证明。固定 CM 秩一商的共同约化检验不需要未知 Mordell–Weil 格指数。所有极点或与有理 CM 点碰撞的好素数须共享足够多 Hecke 因子，两种情形的必要秩分别至少 p^(1/8−1/(16√e)−o(1))、p^(3/8−o(1))，后者要求 p 顶点不同。
-
 ## 当前缺口和工作文件
 
-M 的负号需要三挠四循环或其他检验，三循环乘积全在其核内，须弥补这一个符号。
+需在固定有限符号群中排除 M 负号跳变，或推出短真迹在某个实际域不分裂。
 
-以低代价三循环乘积限制符号秩，并检测四循环在临界窗的质量。
+按符号分拆小导子范围的三循环乘积，分析四循环对数密度，继续角向矩。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。各素数塔在阿贝尔闭包上已完全分离，指数已归为实际非裂深度乘积的欧拉函数公式。须排除该乘积无界，尤其是单个大素数的情形。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。最近一次断线时仿射提升分裂与迹秩定理已远程快进提交，部分克隆恢复后已同步。
