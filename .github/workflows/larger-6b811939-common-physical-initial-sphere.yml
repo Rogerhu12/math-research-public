@@ -1,0 +1,327 @@
+name: One physical nonaffine initial metric for three whole-sphere refinements
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-common-physical-initial-sphere.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          fourier_commit=e16a1c0f873d3a21cd4b42745a579ce096ab440d
+          cubic_commit=b2426d60c870d65419c8aa3a48b858fc502202d8
+          hessian_commit=9d415e4b95ff8f86a4a14a73e57378d25f8ced46
+          directional_commit=c70448686ab6172f1f5917b185a1b3647a2c4884
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$fourier_commit" "$cubic_commit" "$hessian_commit" "$directional_commit"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$fourier_commit:.github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml" > r2195.yml
+          git -C rules-main show "$cubic_commit:.github/workflows/larger-6b811939-continuous-cubic-world-fields.yml" > r2199.yml
+          git -C rules-main show "$hessian_commit:.github/workflows/larger-6b811939-projected-hessian-material-net.yml" > r2211.yml
+          git -C rules-main show "$directional_commit:.github/workflows/larger-6b811939-directional-gram-reweighted-cubic.yml" > r2215.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          s=Path('r2195.yml').read_text().split("<<'WORLD'\n",1)[1].split("\n          WORLD",1)[0]
+          Path('smooth_world_update.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2199.yml').read_text().split("<<'CUBIC'\n",1)[1].split("\n          CUBIC",1)[0]
+          Path('spatial_cubic.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2211.yml').read_text().split("<<'HESS'\n",1)[1].split("\n          HESS",1)[0]
+          Path('projected_hessian.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2215.yml').read_text().split("<<'DIRECTION'\n",1)[1].split("\n          DIRECTION",1)[0]
+          Path('directional.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2195-nonaffine-*
+          run-id: 48892142824
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fourier
+      - name: Compute the physical common-metric fit
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > initial.py <<'COMMON_REFERENCE'
+          """Fit one embedded initial sphere to physical-time Gram envelopes and retain it throughout."""
+          from pathlib import Path
+          import glob,hashlib,json,sys
+          import numpy as np
+          import directional as D
+          H,B,F,J,C,S=D.H,D.B,D.F,D.J,D.C,D.S
+          CAP=np.array([40.,4.,1500.])
+          INITIAL=((.20,.60),(.10,.70),(.05,1.))
+          POSITIVE=((.21,.63),(.105,.78),(.0525,1.))
+          FIT_TIMES=np.unique(np.r_[np.linspace(0.,1.,17),np.arange(1,13)/256,
+                                    .015225383132953851,.2730435313490123,.51953125,.7566990905482439])
+          AUDIT_TIMES=np.unique(np.r_[np.linspace(0.,1.,65),np.arange(1,19)/256,np.arange(1,4)/1024,
+                                      .015225383132953851,.2730435313490123,.7566990905482439,.5429907,.5915059,.4692779])
+          def body(dimensions):
+              bank={}
+              for name in sorted(glob.glob('fourier/nonaffine-*.npz')):
+                  with np.load(name,allow_pickle=False) as f:
+                      bank.update({float(t):c[0] for t,c in zip(f['t'],f['weights'])})
+              L,curve=C.previous();S.L0=J.repaired(S.L0,S.d,S.k);S.Lo=J.repaired(S.Lo,S.Do,S.Ko)
+              L=J.repaired(L,59,32);Q,paths=J.spectral()
+              prior=J.grid(J.coords(99,67,73,.5),L,Q)
+              fitting=H.sample_grid((93,69,83,.317),L,Q,curve)
+              grids=[H.sample_grid(k,L,Q,curve) for k in dimensions]
+              def get(t):
+                  P,op0,dp0=prior;z=curve(t);v=[p(t) for p in paths]
+                  four=J.old_weights(P,op0.baseline(t)+op0.real(z),[dp0.real(p) for p in v])
+                  if float(t) in bank:c=bank[float(t)]
+                  else:
+                      G,op,dp,ini,_=fitting;xf,wf=F.state(t,G,op,dp,z,v,four)
+                      ar=F.residual(wf,ini);ad=F.features(xf,wf)
+                      c=F.select(t,ar,wf,ad,F.raw_fit(ar,wf,ad),55.)
+                  ans=[]
+                  for G,op,dp,ini,_ in grids:
+                      x,w=F.state(t,G,op,dp,z,v,four);f=B.ftangent(x,w,c)
+                      pos=x.copy()
+                      for j,((k,mode),a) in enumerate(zip(F.WORDS,c)):
+                          if not a:continue
+                          q=x*F.K[j];v0=np.cos(q);v0[:,k]=np.sin(q[:,k])
+                          pos[:,k]+=a*np.prod(v0,axis=1)/1.e9
+                      ans.append((pos,w+f/1.e9,F.residual(w,ini)+B.lin(w,f)+F.packed(f)/1.e9))
+                  return ans
+              return get
+          def action(x,w,h,cc):
+              pieces=[]
+              for start in range(0,len(x),3072):
+                  sl=slice(start,start+3072);_,m=B.operators(x[sl],w[sl],h)
+                  pieces.append(B.spline_change(m,cc))
+              return np.concatenate(pieces)
+          def ref_step(A,n,h,limit,w,lo,hi):
+              T=D.TEST;cc=np.zeros((3,n**3));change=np.zeros_like(w)
+              def value(delta):
+                  return (B.lin(w,delta)+F.packed(delta)/1.e9)@T.T
+              def size(z):return max(float(np.max(hi-z)),float(np.max(z-lo)))
+              for p in (2,5,11,23,47):
+                  at=value(change);l=lo-at;u=hi-at
+                  peak=max(size(at),1.e-10)
+                  wl=.0001+(abs(l)/(peak+.015))**p;wu=.0001+(abs(u)/(peak+.015))**p
+                  mass=np.einsum('nd,di,dj->nij',(wl+wu)/len(T),T,T,optimize=True)
+                  target=((wl*l+wu*u)@T)/len(T)
+                  G,active,_=D.jac(A,w+change/1.e9);GT=G.T.tocsr()
+                  sq=G.copy();sq.data**=2
+                  diag=sq.T@np.diagonal(mass,axis1=1,axis2=2).T.ravel()
+                  ridge=.00012+.00003*diag;inv=1./(diag+ridge)
+                  def op(v):
+                      g=(G@v).reshape(3,-1).T
+                      return GT@np.einsum('nij,nj->ni',mass,g,optimize=True).T.ravel()+ridge*v
+                  b=GT@target.T.ravel();v=np.zeros_like(b);res=b.copy();z=inv*res;y=z.copy();e=res@z
+                  for _ in range(56):
+                      hy=op(y);a=e/(y@hy+1.e-28);v+=a*y;res-=a*hy
+                      z=inv*res;ne=res@z;y=z+ne/(e+1.e-28)*y;e=ne
+                  trial=cc.copy();trial.ravel()[active]+=v
+                  cost=B.budget(trial,n,h);trial*=min(1.,float(np.min(limit/(cost+1.e-30))))
+                  dc=trial-cc;dg=B.spline_change(A,dc)
+                  steps=(0.,.0625,.125,.25,.5,.75,1.)
+                  a=steps[int(np.argmin([size(value(change+s*dg)) for s in steps]))]
+                  cc+=a*dc;change+=a*dg
+              return cc,change
+          def fit():
+              get=body([(111,79,89,.413)]);x,w,_=get(0.)[0];lo=hi=None
+              initial=F.packed(w)@D.TEST.T
+              for t in FIT_TIMES:
+                  if t==0:continue
+                  r=get(t)[0][2]@D.TEST.T
+                  lo=r.copy() if lo is None else np.minimum(lo,r)
+                  hi=r.copy() if hi is None else np.maximum(hi,r)
+              direct=float(np.max((hi-lo)/(2*initial+(hi+lo)/1.e9)))
+              dg=np.zeros_like(w);spent=np.zeros(3);words={};scores=[]
+              for i,(h,fraction) in enumerate(INITIAL):
+                  left=(B.lin(w,dg)+F.packed(dg)/1.e9)@D.TEST.T
+                  n,A=B.operators(x,w,h);cc,inc=ref_step(A,n,h,fraction*(CAP-spent),w+dg/1.e9,lo-left,hi-left)
+                  spent+=B.budget(cc,n,h);dg+=inc;words['c%d'%i]=cc;del A
+                  now=(B.lin(w,dg)+F.packed(dg)/1.e9)@D.TEST.T
+                  scores.append(max(float(np.max(hi-now)),float(np.max(now-lo))))
+              assert np.all(spent<=CAP*(1.+1.e-11))
+              path=Path('fixed-initial.npz');np.savez_compressed(path,**words)
+              rec=dict(times=len(FIT_TIMES)-1,fit_directional_floor_ppb=direct,
+                       old=float(max(np.max(hi),-np.min(lo))),changed=scores,budget=spent.tolist(),
+                       npz_sha256=hashlib.sha256(path.read_bytes()).hexdigest())
+              Path('initial-fit.json').write_text(json.dumps(rec,separators=(',',':'))+'\n')
+              print('REFERENCE_FIT',json.dumps(rec),flush=True)
+          def cholesky(w):
+              g=F.packed(w);l=np.sqrt(g[:,0]);k=g[:,1]/(F.SQ*l);m=np.sqrt(g[:,2]-k*k)
+              return l,k,m
+          def white_rows(w,L):
+              l,k,m=[z[:,None] for z in L]
+              a=w[:,0]/l
+              return np.stack((a,(w[:,1]-k*a)/m),axis=1)
+          def white_gram(r,L):
+              l,k,m=L;a=r[:,0]/l**2;b=(r[:,1]/F.SQ/l-k*a)/m
+              return np.stack([a,F.SQ*b,(r[:,2]-k*k*a-2*k*m*b)/m**2],axis=1)
+          def audit(part):
+              H.BUDGET=CAP.copy()
+              dims=[(103,77,83,.183),(139,97,113,.367),(241,171,173,.683)]
+              get=body(dims);zero=get(0.)
+              with np.load('fixed-initial.npz',allow_pickle=False) as f:words=[f['c%d'%i] for i in range(len(INITIAL))]
+              shifts=[];frames=[]
+              for x,w,r0 in zero:
+                  u=sum(action(x,w,h,c) for (h,_),c in zip(INITIAL,words))
+                  shifts.append(r0+B.lin(w,u)+F.packed(u)/1.e9)
+                  frames.append(cholesky(w+u/1.e9))
+              results=[]
+              for it,t in enumerate(AUDIT_TIMES):
+                  if it%10!=part:continue
+                  if t==0.:
+                      results.append(dict(t=0.,old=0.,new=[0.]*4));continue
+                  state=get(t);xs=[s[0] for s in state]
+                  ww=[white_rows(s[1],L) for s,L in zip(state,frames)]
+                  rr=[white_gram(s[2]-d,L) for s,d,L in zip(state,shifts,frames)]
+                  x=np.concatenate(xs[:2]);w=np.concatenate(ww[:2]);r=np.concatenate(rr[:2])
+                  split=len(xs[0]);spent=np.zeros(3);rho=max(0.,1.-256.*t)**2
+                  df=np.zeros_like(w);dh=np.zeros_like(ww[-1])
+                  if rho:
+                      df=rho*sum(action(x,w,h,c) for (h,_),c in zip(INITIAL,words))
+                      dh=rho*sum(action(xs[-1],ww[-1],h,c) for (h,_),c in zip(INITIAL,words))
+                  readings=[F.all_size(rr[-1]+B.lin(ww[-1],dh)+F.packed(dh)/1.e9)]
+                  for h,share in POSITIVE:
+                      n,A=B.operators(x,w,h)
+                      target=r+B.lin(w,df)+F.packed(df)/1.e9
+                      cc,added,_=D.update(t,A,n,h,share,w+df/1.e9,target,split,spent)
+                      spent+=B.budget(cc,n,h);df+=(1.-rho)*added;del A
+                      dh+=(1.-rho)*action(xs[-1],ww[-1],h,cc)
+                      readings.append(F.all_size(rr[-1]+B.lin(ww[-1],dh)+F.packed(dh)/1.e9))
+                  assert np.all(spent<=CAP*(1.+1.e-11))
+                  results.append(dict(t=float(t),old=F.all_size(state[-1][2]),new=readings))
+                  print('REFERENCE_READ',t,results[-1]['old'],readings,flush=True)
+              out=Path('reference-audit-%d.json'%part);out.write_text(json.dumps(results,separators=(',',':'))+'\n')
+              print('REFERENCE_OUT',part,len(results),hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':
+              if sys.argv[1]=='fit':fit()
+              else:audit(int(sys.argv[1]))
+          COMMON_REFERENCE
+          python -u initial.py fit
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2243-common-initial-sphere
+          path: |
+            ${{ runner.temp }}/initial.py
+            ${{ runner.temp }}/fixed-initial.npz
+            ${{ runner.temp }}/initial-fit.json
+  audit:
+    needs: fit
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          fourier_commit=e16a1c0f873d3a21cd4b42745a579ce096ab440d
+          cubic_commit=b2426d60c870d65419c8aa3a48b858fc502202d8
+          hessian_commit=9d415e4b95ff8f86a4a14a73e57378d25f8ced46
+          directional_commit=c70448686ab6172f1f5917b185a1b3647a2c4884
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$fourier_commit" "$cubic_commit" "$hessian_commit" "$directional_commit"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$fourier_commit:.github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml" > r2195.yml
+          git -C rules-main show "$cubic_commit:.github/workflows/larger-6b811939-continuous-cubic-world-fields.yml" > r2199.yml
+          git -C rules-main show "$hessian_commit:.github/workflows/larger-6b811939-projected-hessian-material-net.yml" > r2211.yml
+          git -C rules-main show "$directional_commit:.github/workflows/larger-6b811939-directional-gram-reweighted-cubic.yml" > r2215.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          s=Path('r2195.yml').read_text().split("<<'WORLD'\n",1)[1].split("\n          WORLD",1)[0]
+          Path('smooth_world_update.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2199.yml').read_text().split("<<'CUBIC'\n",1)[1].split("\n          CUBIC",1)[0]
+          Path('spatial_cubic.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2211.yml').read_text().split("<<'HESS'\n",1)[1].split("\n          HESS",1)[0]
+          Path('projected_hessian.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2215.yml').read_text().split("<<'DIRECTION'\n",1)[1].split("\n          DIRECTION",1)[0]
+          Path('directional.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2195-nonaffine-*
+          run-id: 48892142824
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fourier
+      - uses: actions/download-artifact@v4
+        with:
+          name: r2243-common-initial-sphere
+          path: ${{ runner.temp }}
+      - name: Compare three actual refinements with the same new initial metric
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python -u initial.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2243-reference-audit-${{ matrix.part }}
+          path: ${{ runner.temp }}/reference-audit-${{ matrix.part }}.json
