@@ -1,20 +1,23 @@
-name: Enclose physical total mean curvature on the original fixed sphere and the whole-time parallel-offset gap
+name: Reoptimize broad and fine physical fields together against the two previous unseen R2200 grids
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
-    paths: [.github/workflows/larger-6b811939-osc-frozen-metric.yml]
+    paths: ['.github/workflows/larger-6b811939-osc-frozen-metric.yml']
 permissions:
   contents: read
   actions: read
 jobs:
-  science:
-    runs-on: ubuntu-latest
-    timeout-minutes: 290
+  polar:
     strategy:
       fail-fast: false
-      max-parallel: 3
       matrix:
-        part: [0,1,2,3]
+        section: [0,1,2,3]
+    runs-on: ubuntu-latest
+    timeout-minutes: 280
+    env:
+      SECTION: ${{ matrix.section }}
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -34,156 +37,138 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: twelve-joint-source
-          run-id: 48892791780
+          name: new-fit-input
+          run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - name: Test the full angular length variation on native physical cells
+      - uses: actions/download-artifact@v4
+        with:
+          name: minimax-whole-sphere-${{ matrix.section }}
+          run-id: 48925013981
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          name: local-cartesian-exchange-${{ matrix.section }}
+          run-id: 48946287240
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/local-input
+      - name: Rebuild the native global material evaluator and calibrate the three actual mirror arcs
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
-          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cat > parallel.py <<'GAUSS'
-          """Directed physical first variation of closed parallels through the entire material and time domain."""
+          rev=91818e69d566ef0311d66fa72cbace7b492cd2b4
+          path=.github/workflows/larger-6b811939-osc-frozen-metric.yml
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/readout-repo" show "$rev:$path" > native.yml
+          python - <<'RESTORE'
+          import textwrap
           from pathlib import Path
-          import json,hashlib,sys
+          s=Path('native.yml').read_text().split("cat > minimax.py <<'SPHERE'\n",1)[1].split('\n          SPHERE\n',1)[0]
+          Path('minimax.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+          cat > joint_local.py <<'JOINTLOCAL'
+          """Joint nonlinear broad/fine Cartesian correction on previously unseen complete physical material grids."""
+          from pathlib import Path
+          import json,hashlib,os
           import numpy as np
-          import whole as H
-          def halve(w,M):
-              w=np.asarray(w,dtype=float);p=M.copy();l=[];r=[];wl=[];wr=[]
-              while len(w):
-                  l.append(p[0]);r.append(p[-1]);wl.append(w[0]);wr.append(w[-1])
-                  d=w[1:]+w[:-1]
-                  p=(w[:-1,None]*p[:-1]+w[1:,None]*p[1:])/d[:,None];w=.5*d
-              return [(np.array(wl),np.array(l)),(np.array(wr[::-1]),np.array(r[::-1]))]
-          def matrices(w,depth):
-              w=np.array(w,dtype=float);ms=[(w,np.eye(len(w)))]
-              for i in range(depth):ms=[a for v,m in ms for a in halve(v,m)]
-              for v,m in ms:assert np.all(m>=0.) and max(abs(m.sum(axis=1)-1.))<3.e-12
-              return [m for v,m in ms]
-          def lo(x):return np.nextafter(x,-np.inf)
-          def hi(x):return np.nextafter(x,np.inf)
-          def add(a,b):return (lo(a[0]+b[0]),hi(a[1]+b[1]))
-          def sub(a,b):return (lo(a[0]-b[1]),hi(a[1]-b[0]))
-          def prod(a,b):
-              c=np.array([a[i]*b[j] for i in range(2) for j in range(2)])
-              return (lo(c.min(axis=0)),hi(c.max(axis=0)))
-          def sq(a):
-              l,h=a;return (np.maximum(0.,lo(np.where((l<=0.)&(h>=0.),0.,np.minimum(l*l,h*h)))),hi(np.maximum(l*l,h*h)))
-          def dot(a,b):
-              c=prod(a,b);return add(add((c[0][...,0],c[1][...,0]),(c[0][...,1],c[1][...,1])),(c[0][...,2],c[1][...,2]))
-          def cross(a,b):
-              l=[];h=[]
-              for i,j in ((1,2),(2,0),(0,1)):
-                  v=sub(prod((a[0][...,i],a[1][...,i]),(b[0][...,j],b[1][...,j])),prod((a[0][...,j],a[1][...,j]),(b[0][...,i],b[1][...,i])))
-                  l.append(v[0]);h.append(v[1])
-              return np.stack(l,-1),np.stack(h,-1)
-          widths=[.18,.29,.44,.65]
-          def inv(a):return lo(1/a[1]),hi(1/a[0])
-          def total(a):
-              return add(add((a[0][...,0],a[1][...,0]),(a[0][...,1],a[1][...,1])),(a[0][...,2],a[1][...,2]))
-          def component(a,i):return a[0][:,i],a[1][:,i]
-          def signed(l,h,side):
-              u,v,uu,uv,vv=[(l[:,j],h[:,j]) for j in range(5)]
-              n=cross(u,v);z=total(sq(n));aa=np.maximum(lo(np.sqrt(np.maximum(0,z[0]))),.74390 if side else .05187),hi(np.sqrt(z[1]))
-              E,G,F=total(sq(u)),total(sq(v)),dot(u,v)
-              L,M,N=dot(n,uu),dot(n,uv),dot(n,vv)
-              den=inv(prod((2.,2.),sq(aa)))
-              num=sub(add(prod(G,L),prod(E,N)),prod((2.,2.),prod(F,M)))
-              H=prod(num,den)
-              H=np.maximum(H[0],-3.023*aa[1]-1e-12),np.minimum(H[1],3.023*aa[1]+1e-12)
-              assert np.all(H[0]<=H[1])
-              if side:H=-H[1],-H[0]
-              return np.stack((aa[0],aa[1],H[0],H[1]),axis=1)
-          def run(shard):
-              import math
-              from flint import arb,ctx
-              ctx.prec=192
-              def ex(a):
-                  x,y=float(a).as_integer_ratio();return arb(x)/y
-              x,y,U,V,wt,seam=H.loadbody();assert seam[0]<0
-              angle=H.angles(12);aw=np.array([v[0] for v in angle]);f,g=[np.vstack([a[1][i] for a in angle]) for i in range(2)]
-              # Check both full refinements on the same finite controls and multiply the signed density by exact angular weights.
-              rows=[]
-              for ad,rd in ((3,2),(4,3)):
-                  nt=2**ad;nr=2**rd
-                  am=np.array([matrices(v,ad) for v in aw]);av=[]
-                  for q in range(12):
-                      v=[]
-                      for j in range(nt):
-                          l=arb(nt*q+j)/(12*nt);r=arb(nt*q+j+1)/(12*nt)
-                          dt=16*(r.atan()-l.atan())
-                          v.append([lo(float(dt.lower())*(1-1e-13)),hi(float(dt.upper())*(1+1e-13))])
-                      av.append(v)
-                  av=np.array(av);summ=[];count=0
-                  for side,(r,body) in enumerate(((x,U),(y,V))):
-                      with np.load('correction%d.npz'%side,allow_pickle=False) as z:cor=z['bounds'].copy()
-                      for j in range(shard,len(r)-1,4):
-                          ax,wr=H.finite_radial(r,body[0],j,side,V[0],seam);a=ax[0];ns=len(wr);rm=np.array(matrices(wr,rd))
-                          tab=np.empty((12,51,ns,5,3))
-                          for c in range(3):
-                              for k in range(1,6):
-                                  v=g if (c==1)^(k in (2,4)) else f
-                                  tab[:,:,:,k-1,c]=(a[:,k,c]@v.T).reshape(ns,12,51).transpose(1,2,0)
-                          assert np.max(abs(tab))<100
-                          left=ex(r[j]);dh=(ex(r[j+1])-left)/nr
-                          rad=[]
-                          for u in range(nr):
-                              l=left+u*dh;h=l+dh;z=(h*h-l*l)/2 if side else dh
-                              rad.append([lo(float(z.lower())*(1-1e-13)),hi(float(z.upper())*(1+1e-13))])
-                          rad=np.array(rad);rr=[]
-                          for q in range(12):
-                              B=np.einsum('zij,jrs->zirs',am[q],tab[q].reshape(51,ns,15),optimize=True)
-                              for aj,b in enumerate(B):
-                                  T=np.einsum('wkj,ijs->wiks',rm,b,optimize=True)
-                                  low=lo(T.min(axis=(1,2)).reshape(-1,5,3)-8e-8+cor[0,0,j,q])
-                                  hig=hi(T.max(axis=(1,2)).reshape(-1,5,3)+8e-8+cor[1,0,j,q])
-                                  vals=signed(low,hig,side);ww=prod(tuple(rad.T),tuple(av[q,aj]))
-                                  block=[]
-                                  for k in range(2):
-                                      z=prod(ww,(vals[:,2*k],vals[:,2*k+1]));block.extend([math.fsum(z[0])-1e-14,math.fsum(z[1])+1e-14])
-                                  rr.append(block);count+=len(vals)
-                          summ.append([math.fsum(k) for k in zip(*rr)])
-                  vals=[math.fsum(k)+(-1 if j%2==0 else 1)*2e-9 for j,k in enumerate(zip(*summ))]
-                  rows.append(dict(angular=nt,radial=nr,cells=count,area=vals[:2],total_mean_curvature=vals[2:]))
-                  print('NATIVE_MEAN_PART',shard,rows[-1],flush=True)
-              p=Path('initial-native-mean-%d.json'%shard);p.write_text(json.dumps(rows,separators=(',',':'))+'\n')
-              print('NATIVE_MEAN_DIGEST',shard,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
-          if __name__=='__main__':run(int(sys.argv[1]))
-          GAUSS
-          export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
-          python -u parallel.py ${{ matrix.part }}
+          from scipy import sparse
+          from scipy.optimize import linprog
+          import sys
+          sys.path.insert(0,'local-input')
+          import physical_local as B
+          M=B.M;Q=B.Q;END=B.END
+          def prep(grid,fields,dtype='f4'):
+              banks=[B.bank(grid,pts,rx,rq,dtype) for rx,rq,pts in fields]
+              return [tuple(sparse.hstack([u[axis][j] for u in banks],format='csr') for j in (0,1)) for axis in range(3)]
+          def locate(g,rx,rq,lim,domain):
+              err=g.metrics();ix=np.flatnonzero(domain)
+              rank=ix[np.argsort(-err[ix])];picked=[];bins={}
+              for k in rank[:min(len(rank),70000)]:
+                  x=float(g.x[k]);q=float(g.q[k]);i=int(x/rx*3);j=int(q/rq*3)
+                  near=[z for a in range(i-2,i+3) for b in range(j-2,j+3) for z in bins.get((a,b),())]
+                  if any(((x-v[0])/rx)**2+((q-v[1])/rq)**2<.3 for v in near):continue
+                  point=(x,q);picked.append(point);bins.setdefault((i,j),[]).append(point)
+                  if len(picked)>=lim:break
+              return np.array(picked)
+          def tail(e):
+              n=max(35,len(e)//350);return float(np.partition(e,-n)[-n:].mean())
+          def fit(groups,train,test,hold,lv):
+              banks=[prep(g,groups) for g in (train,test)];gg=(train,test);P=3*sum(len(a) for _,_,a in groups)
+              cc=np.zeros((3,P));rows=[];rhs=[];seen=set();hist=[]
+              def rank(c):
+                  val=[g.change(m,c)[0] for g,m in zip(gg,banks)]
+                  peak=max(float(a.max()) for a in val);high=max(tail(v) for v in val)
+                  return peak+.035*high,peak,high
+              best=(rank(cc),cc.copy());bestpeak=(best[0][1],cc.copy())
+              for it in range(35):
+                  for idx,(g,m) in enumerate(zip(gg,banks)):
+                      e,r=g.change(m,cc);sel=g.contact(e,980);p,b,h=r[sel].T;phase=np.arctan2(2*b,p-h);sg=np.sign(p+h);new=[]
+                      for j,k in enumerate(sel):
+                          code=(idx,int(k),int(sg[j]),round(float(phase[j]),4))
+                          if code not in seen:seen.add(code);new.append(k)
+                      if new:
+                          J,l=B.supporting(g,m,r,np.array(new,dtype=int));rows.append(J);rhs.append(l)
+                  A=sparse.vstack(rows,format='csr');y=np.concatenate(rhs);N=len(y)
+                  hi=-y;hot=hi>np.quantile(hi,.82);grad=np.asarray(A[hot].mean(axis=0)).ravel()
+                  reg=2e-6/np.sqrt(P);objective=np.r_[reg+.035*grad,reg-.035*grad,1.]
+                  lhs=sparse.hstack((A,-A,-np.ones((N,1))),format='csr')
+                  res=linprog(objective,A_ub=lhs,b_ub=y,bounds=[(0.,4.)]*(6*P)+[(0.,None)],method='highs',
+                      options={'primal_feasibility_tolerance':1e-8,'dual_feasibility_tolerance':1e-8})
+                  if not res.success:break
+                  challenger=(res.x[:3*P]-res.x[3*P:6*P]).reshape(3,P);base=best[1]
+                  for t in (1.,.65,.35,.15,.07,.025,.01):
+                      c=base+t*(challenger-base);sc=rank(c)
+                      if sc[1]<bestpeak[0]:bestpeak=(sc[1],c.copy())
+                      if sc[0]<best[0][0]:best=(sc,c.copy())
+                  hist.append([it,float(res.x[-1]),best[0],bestpeak[0],len(y)])
+                  cc=challenger if it%2==0 else best[1]
+                  if it>=7 and len(hist)>5 and max(v[4] for v in hist[-5:])==min(v[4] for v in hist[-5:]):break
+              # Select the best strict maximum. The tail-guided trials only generate directions and never set the acceptance price.
+              c=bestpeak[1]
+              for g,m in zip(gg,banks):g.change(m,c,True)
+              del banks
+              for g in hold:
+                  m=prep(g,groups,'f8');g.change(m,c,True);del m
+              return c,hist
+          def run(part):
+              t=(.015225383132953851,5/256,.5,1.)[part];L,curve,_,_=M.V.geometry();init=M.FullSurface(L,curve,0.);ft=M.FullSurface(L,curve,t)
+              base=M.Anchored(init,ft,M.affine(L,curve,t));z=np.load('minimax-whole-%d-3.npz'%part)
+              n,m,c=int(z['n']),int(z['m']),z['c'];old=[]
+              for i in range(5):
+                  v=np.load('local-input/physical-local-%d-%d.npz'%(part,i));co=v['c']*1e9
+                  if np.max(abs(co))>0:old.append((float(v['width'][0]),float(v['width'][1]),v['centers'],co))
+              def grid(nr,sub,rshift,angles,qshift):
+                  x=np.unique(np.r_[M.nodes(nr,sub,rshift,.00013),np.linspace(.0001,.045,28),M.S.X,END-np.geomspace(.00014,.035,17)])
+                  q=np.r_[0.,(np.arange(angles)+qshift)*Q/angles,Q];g=B.Grid(init,base,c,n,m,x,q)
+                  for rx,rq,pt,co in old:
+                      h=B.bank(g,pt,rx,rq,'f8');g.change(h,co,True);del h
+                  return g
+              train=grid(329,2,.41,173,.43);check=grid(501,2,.73,227,.83)
+              hold=[grid(577,2,.193,197,.251),grid(641,2,.593,241,.617)]
+              book=[dict(level=-1,trained=[g.report() for g in (train,check)],independent=[g.report() for g in hold])]
+              print('REAL_JOINT_BASE',part,json.dumps(book[0]),flush=True)
+              saved={};broad=[(rx,rq,pt) for rx,rq,pt,co in old[:2]]
+              for lv in range(3):
+                  specs=[(.15,.112,105,check.x>.058),(.029,.092,65,check.x<.15)] if lv==0 else ([(.103,.085,155,check.x>.025),(.017,.061,75,check.x<.1),(.14,.12,30,check.x>M.S.X)] if lv==1 else [(.066,.067,185,check.x>.032),(.010,.047,95,check.x<.09),(.14,.12,37,check.x>M.S.X)])
+                  groups=broad+[(rx,rq,locate(check,rx,rq,lim,mask)) for rx,rq,lim,mask in specs]
+                  co,h=fit(groups,train,check,hold,lv);off=0
+                  for k,(rx,rq,pt) in enumerate(groups):
+                      key='level%d-family%d'%(lv,k);ncol=3*len(pt);saved[key+'-coef']=co[:,off:off+ncol]*1e-9;saved[key+'-center']=pt;saved[key+'-width']=np.array([rx,rq]);off+=ncol
+                  rec=dict(level=lv,families=[[rx,rq,len(pt)] for rx,rq,pt in groups],trained=[g.report() for g in (train,check)],independent=[g.report() for g in hold],history=h)
+                  book.append(rec);f=Path('joint-local-%d.json'%part);f.write_text(json.dumps(book,separators=(',',':'))+'\n')
+                  np.savez_compressed('joint-local-%d.npz'%part,**saved);print('REAL_JOINT_LOCAL',part,lv,json.dumps({k:v for k,v in rec.items() if k!='history'}),hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(os.environ['SECTION']))
+          JOINTLOCAL
+          python -m py_compile joint_local.py minimax.py local-input/physical_local.py
+          python -m pip install --quiet --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python -u joint_local.py
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: initial-native-mean-${{ matrix.part }}
+          name: real-joint-local-${{ matrix.section }}
           path: |
-            ${{ runner.temp }}/data/initial-native-mean-*.json
-            ${{ runner.temp }}/data/parallel.py
-  reduce:
-    needs: science
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: initial-native-mean-*
-          path: results
-      - name: Price the complete-time gap using the rational variation theorem
-        run: |
-          python - <<'REDUCE'
-          import json,math,hashlib
-          from pathlib import Path
-          paths=sorted(Path('results').rglob('initial-native-mean-*.json'));assert len(paths)==4
-          j=[json.loads(p.read_text()) for p in paths];out=[]
-          for i in range(2):
-              A=[math.fsum(k[i]['area'][l] for k in j)+(-1 if l==0 else 1)*1e-9 for l in range(2)]
-              I=[math.fsum(k[i]['total_mean_curvature'][l] for k in j)+(-1 if l==0 else 1)*1e-9 for l in range(2)]
-              ia=0. if I[0]*I[1]<=0 else min(abs(v) for v in I)
-              d=7.400849e-9;lower=max(0.,ia-.000074*A[1])**2/((1+d)*A[1])-4*math.pi-1e-9
-              out.append(dict(initial_area=A,initial_total_mean=I,all_time_minkowski_gap_lower=lower))
-          p=Path('complete-time-minkowski-gap.json');p.write_text(json.dumps(out,separators=(',',':'))+'\n')
-          print('TOTAL_MEAN_GAP',json.dumps(out),hashlib.sha256(p.read_bytes()).hexdigest())
-          REDUCE
-      - uses: actions/upload-artifact@v4
-        with:
-          name: entire-time-total-mean-gap
-          path: complete-time-minkowski-gap.json
+            ${{ runner.temp }}/data/joint-local-*.json
+            ${{ runner.temp }}/data/joint-local-*.npz
+            ${{ runner.temp }}/data/joint_local.py
+          retention-days: 30
