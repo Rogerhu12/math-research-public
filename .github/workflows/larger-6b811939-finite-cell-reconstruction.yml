@@ -1,4 +1,4 @@
-name: Measure finite physical positions and curved cell recovery at moving contacts
+name: Select whole annulus wavelengths from the joint two-wave curvature tests on true material sections
 on:
   push:
     branches: [main]
@@ -370,6 +370,48 @@ jobs:
               DD=1+px+qe;assert DD.min()>.3
               action,y=physical(oldJ,base,J,L,C,P,Q,off,h)
               return primal(X,Y,P,Q,off,DD,invL,C,M0,Rm,h,action,y,target)
+          
+          def optimal_scale(g,B,r,limit):
+              from scipy.optimize import minimize_scalar
+              b=np.abs(B[...,0,1]);B=np.abs(B).copy()
+              B[...,0,0]=0.;B[...,1,1]=0.
+              assert np.all(b>1.e-9) and np.min(np.linalg.eigvalsh(limit*g-B))>0
+              assert np.min(np.linalg.eigvalsh(limit*g+B))>0
+              d=np.sqrt(r)
+              def matrices(s):
+                  U=np.linalg.inv(limit*g+s*B)-s*.5/b[...,None,None]
+                  return U*d[...,None,:]*d[...,None]
+              A=matrices(1);C=matrices(-1)
+              def maxspec(T):
+                  V=np.linalg.eigvalsh(T)[...,1]
+                  p=np.unravel_index(V.argmax(),b.shape)
+                  return float(V[p]),[int(k) for k in p]
+              pp,ix=maxspec(A);mm,iy=maxspec(C)
+              scale=max(pp,mm)
+              assert scale>0
+              def env(T):
+                  aa=(T/scale).reshape(-1,2,2)
+                  a,b=aa[:,0,0],aa[:,1,1]
+                  v=aa[:,0,1]**2
+                  def fun(x):
+                      return max(0.,float(np.max(b+v/np.maximum(1.e-17,x-a))))
+                  return float(max(0.,np.max(a))),fun
+              x,F=env(A);y,G=env(C)
+              l=x+y;u=2.00001
+              status=[1.,1.,1.,1.]
+              for j in range(35):
+                  mid=(l+u)/2
+                  z=minimize_scalar(lambda v:F(v)+G(mid-v),bounds=(x,mid-y),method="bounded",options={"xatol":1.e-12})
+                  p=z.x
+                  if z.fun<mid:
+                      u=mid
+                      status=[p,F(p),mid-p,mid-F(p)]
+                  else:l=mid
+              xd,xe,yd,ye=np.array(status)*scale
+              margin=[float(np.linalg.eigvalsh(np.diag([xd,xe])-A)[...,0].min()),float(np.linalg.eigvalsh(np.diag([yd,ye])-C)[...,0].min())]
+              assert min(margin)>-1.e-9*scale
+              return dict(sine=np.sqrt(2.)*scale,tri=np.sqrt(3.)/np.pi*u*scale,pair=[pp,ix,mm,iy],allocation=[xd,xe,yd,ye],margin=margin)
+          
           def adaptive(t,part,wide):
               a,b,W=(.13701,.24899,.028) if wide else (.15400001,.19299999,.009)
               x=np.linspace(a,b,145);q=np.arange(176)*(2*np.pi/176)
@@ -383,7 +425,7 @@ jobs:
               tr=flat(xs,a,b,W);mask=(xs>=a+W)&(xs<=b-W)
               realold=spec(paired(M,R0))*1.e9
               records=[]
-              for alpha in (1.,.4,.12):
+              for alpha in (1.,):
                   d=gain
                   for retry in range(6):
                       F=squash(O,x,a,b,W,alpha*alpha*d);G,N,B=frame(F);v=nullslopes(B)
@@ -406,8 +448,10 @@ jobs:
                   Z=np.concatenate((R,Z),axis=-1);J=Z.reshape(-1,6,17)
                   Gs=squash(oh,xs,a,b,W,alpha*alpha*d);gb=frame(Gs)[0]
                   target=(1-alpha**2*tr[:,None]**2)[...,None,None]*R0
-                  for factor in (1.,):
-                      nw=max(1,round(1/(lim*alpha*factor)));h=1./nw;p=np.r_[a,b,W,sg,alpha,h]
+                  opts=[optimal_scale(paired(C,G),B0,alpha*T[:,None,None]*amps,k) for k in (3.0235,3.,2.98)]
+                  print('PERIOD',part,wide,lim,opts,flush=True)
+                  for factor in (1.006,1.14,1.38):
+                      nw=max(1,int(1/(max(opts[1]['sine'],lim*alpha/1.25)*factor)));h=1./nw;p=np.r_[a,b,W,sg,alpha,h]
                       # Two raw contacts from each region at separated heights, plus two fixed held locations.
                       labels=[]
                       for region in (mask,(~mask)&(tr>.15)):
@@ -420,17 +464,17 @@ jobs:
                           word=[]
                           for n in (75,123):
                               word.append(test_margin(Z[iz,iq],Gs[iz,iq],(gb-g0)[iz,iq],target[iz,iq],M[iz,iq],p,n))
-                          rec=dict(t=t,wide=bool(wide),alpha=alpha,h=h,gain=d,factor=factor,z=float(xs[iz]),q=float(qs[iq]),refine=word)
+                          rec=dict(opt=opts,t=t,wide=bool(wide),alpha=alpha,h=h,gain=d,factor=factor,z=float(xs[iz]),q=float(qs[iq]),refine=word)
                           records.append(rec)
                       tail=[r['refine'][-1] for r in records[-len(labels):]]
                       for row in tail:
-                          print('FINITE',part,int(wide),alpha,json.dumps(row,separators=(',',':')),flush=True)
+                          print('REPRICED',part,int(wide),factor,h,json.dumps(row,separators=(',',':')),flush=True)
               return dict(train=meta,held=held,cut=[a,b,W],original_demand=demand,records=records)
           part=int(os.environ['SECTION']);ts=(.0078125,.0625,.1875,.375,.51953125,.8125,1.)
           t=ts[part];check(t)
           data=[adaptive(t,part,wide) for wide in (True,False)]
-          out=Path('finite-wave-%d.json'%part);out.write_text(json.dumps(dict(time=t,results=data),separators=(',',':'))+'\n')
-          print('FINITE_DONE',part,t,hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
+          out=Path('joint-wave-%d.json'%part);out.write_text(json.dumps(dict(time=t,results=data),separators=(',',':'))+'\n')
+          print('JOINT_DONE',part,t,hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
           HEIGHTCORE
           python - <<'JOIN'
           from pathlib import Path
@@ -441,6 +485,6 @@ jobs:
           python -u coupled.py
       - uses: actions/upload-artifact@v4
         with:
-          name: r2458-finite-wave-recovery-${{ matrix.part }}
+          name: r2498-joint-wave-recovery-${{ matrix.part }}
           path: |
-            finite-wave-${{ matrix.part }}.json
+            joint-wave-${{ matrix.part }}.json
