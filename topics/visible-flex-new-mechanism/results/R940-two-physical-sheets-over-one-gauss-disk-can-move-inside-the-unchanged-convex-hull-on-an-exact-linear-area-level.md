@@ -257,3 +257,18 @@ The maximum and minimum of each directional supporting height of the parallel su
  7.51634916183<D_1<7.51693301125.
 \]
 The same final material points yield signed witnesses greater than 2.13349217083 and 2.61449289145 against the true threshold \(0.3D_0<2.13101225699\). Half the diameter difference gives an unmarked Euclidean-orbit Hausdorff distance above .20648748594. This replaces the preceding padded numerical initial diameter for this world. Its all-time tube remains open. The later fold-and-latitude experiment has the same initial sphere because both added time profiles vanish there; its independently changed terminal positions require their own witness evaluation. Run 48921691399, artifact 16594097424, ZIP SHA-256 `872f8f857b471b16220202ebe82ac350ac878018e18275177219f5901a93a833`.
+
+### Four further accepted physical and material corrections restore the focal window in an independent extrema search
+
+The input is the returned degree-ten sphere with six changing latitude registrations described above. The continuation uses both independent temporal coefficients of its seven physical shape directions and the 24 latitude/longitude coefficients. At every iteration, the initial-value tensor is evaluated at exactly the same material point as the moving tensor. The stationary point search moves the material position in a spherical tangent coordinate chart and moves time in an interval containing the active sample. The accepted material and physical coefficients are saved together. The fixed initial surface and its directed diameter bound \(D_0<7.10337418995\) apply because the new controls vanish at \(t=0\).
+
+Four accepted steps increased the retained contact count from 65 to 175. A second search on a rotated spherical grid and 49 times, with its own starting points and continuous optimization, returned the following values. The radius in the curvature and support columns is the larger budget \(R=.71058\).
+
+| Actual field | Largest absolute log metric eigenvalue relative to its initial tensor | Largest \(R|\kappa_i|\) | Minimum radial support minus \(R\) | Largest positive-Gauss-mass difference from the initial section |
+|---|---:|---:|---:|---:|
+| Input | .526012371 | 1.026012235 | .276160118 | .452596657 |
+| Four-step output | .525795959 | .993608793 | .274492640 | .379464388 |
+
+The two signed terminal witnesses in this search exceed \(3R\) by .0032272679 and .4829017154. Each latitude update is an actual diffeomorphism. For level \(l\) and latitude coefficients \(c_{jp}\), its all-time derivative is at least \(1-(2+l(l+1)/2)\sum_j|c_{j0}|\), since the two time profiles have modulus at most one. For the literal output these bounds have minimum above .91300182 and product above .70958538; the fixed angular map is composed separately. The focal search locates off-grid points and provides no interval upper bound for the full curvature field. A certificate for the whole time interval, the two continued terminal witnesses, and the remaining common-metric error are separate questions.
+
+Run 48921731513, artifact 16593878611, ZIP SHA-256 `5664b0448eb1284f63dbd4a5679168b6d9e525b459546afa09440243316c88ab`. The saved position is `actual-repaired-focal-and-material-spherical-contact-position.npz`; `retained-real-spherical-space-time-contacts.npz` records the transferred contact bank.
