@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2508（A genuine two-place point compatibility test for every study prime with an unconditional rational-prime-pair tail）**。高斯固定族两处真点分别满而共同实现不足，单槽概率 $(Q+1)/Q^4$，额外 $h$ 个真 Selmer 类仍可共同实现再乘 $Q^{-h}$。两型 $p$ 的实际有理素数对分布均有无条件无限乘积。[完整证明](results/R2508-a-genuine-two-place-point-compatibility-test-for-every-study-prime-with-an-unconditional-rational-prime-pair-tail.md)。
+
 - **R2507（A fixed semiabelian point for the original ordinary mixed CM height and an effective uniform valuation bound）**。固定四维半阿贝尔 $J/K$ 的固定全有限处紧点 $\Gamma$ 由 $L(\log_r\Gamma)$ 给真混合高度 $b_r$，共轭分量局部除尽深度为 $v_r(b_r)-1$。用 CM 和 Fuchs–Pham 得 $1\le v_r(b_r)\ll r^{12}(1+\log r)^7$ 有效界。[完整证明](results/R2507-a-fixed-semiabelian-point-for-the-original-ordinary-mixed-cm-height-and-an-effective-uniform-valuation-bound.md)。
 
 - **R2506（Saturated translates of complete ramified-subgroup norms of the two-prime Heegner derivative at every Witt depth）**。两真惰性辅助的理想立方体读数在每个 Witt 深度可任给且有无穷极大域实现。取标记分歧理想的完整范数后，可取任意多个分裂理想平移使真实点 $p$ 饱和独立。任意深完整补迹若非零由符号互反律即原主部有限，无需奇偶性。[完整证明](results/R2506-saturated-translates-of-complete-ramified-subgroup-norms-of-the-two-prime-heegner-derivative-at-every-witt-depth.md)。
