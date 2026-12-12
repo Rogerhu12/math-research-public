@@ -98,6 +98,9 @@ jobs:
               dest=Path('runset/previous');dest.mkdir(exist_ok=True)
               with zipfile.ZipFile(archive) as z:
                   names=c.get('named_previous_members',{}).get(str(i))
+                  if isinstance(names,list):
+                      if any(not isinstance(n,str) for n in names) or len(set(names))!=len(names):raise ValueError('invalid member names')
+                      names={n:n for n in names}
                   seen=set()
                   for name in z.namelist():
                       base=Path(name).name
