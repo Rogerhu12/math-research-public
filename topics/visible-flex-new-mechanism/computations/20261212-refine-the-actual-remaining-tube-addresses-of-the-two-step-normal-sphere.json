@@ -1,9 +1,9 @@
 {
-  "start_member": "physical-normal-world-retained-cells.npz",
-  "old_remaining": 161558,
+  "start_member": "actual-normal-world-refined-contact-addresses.npz",
+  "old_remaining": 519,
   "pieces": 16,
   "moment_grid": 96,
-  "levels": 3,
-  "time_depth": 3,
+  "levels": 4,
+  "time_depth": 4,
   "batch": 20000
 }
