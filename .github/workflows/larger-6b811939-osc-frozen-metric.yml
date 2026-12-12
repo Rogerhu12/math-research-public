@@ -1,4 +1,4 @@
-name: Close both true cap refinements on the same two continuous shoulder intervals
+name: Fit continuous physical radial squared gains to the whole original R2151 motion and bound their curvature
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -13,16 +13,12 @@ jobs:
       max-parallel: 2
       matrix:
         part: [0,1,2,3]
-        chart: [1]
     runs-on: ubuntu-latest
-    timeout-minutes: 355
+    timeout-minutes: 300
     env:
       SECTION: '${{ matrix.part }}'
-      CHART: '${{ matrix.chart }}'
-      PARTS: '4'
-      REGION: near
       OPENBLAS_CORETYPE: 'Haswell'
-      OPENBLAS_NUM_THREADS: '3'
+      OPENBLAS_NUM_THREADS: '2'
       OMP_NUM_THREADS: '2'
     steps:
       - name: Pull main and read the governing README differences
@@ -49,359 +45,125 @@ jobs:
           path: ${{ runner.temp }}/data
       - uses: actions/download-artifact@v4
         with:
-          name: actual-secant-movie-3
-          run-id: 48946298906
+          name: common-scaled-envelope
+          run-id: 48977667362
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data/seed
-      - uses: actions/download-artifact@v4
-        with:
-          name: canonical-393-physical-position-movie
-          run-id: 48971977412
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/upper
-      - uses: actions/download-artifact@v4
-        with:
-          name: native-393-closed-basis
-          run-id: 48976802459
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/compiled
-      - uses: actions/download-artifact@v4
-        with:
-          name: shared-extra-seed
-          run-id: 48962697718
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/initial
-      - name: Extend the signed physical Gram comparison over each entire native cell
+          path: ${{ runner.temp }}/shared-scales
+      - name: Solve the physical radial gains and evaluate their exact rank-one Gram term
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
           python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cp ../compiled/native393.py native393.py
-          cat > price393.py <<'ENTIRE'
+          cat > radial_world.py <<'RADIAL'
           from pathlib import Path
-          import numpy as np, ctypes,hashlib,json,os,subprocess,math
-          from functools import lru_cache
-          from flint import arb,ctx
-          import native393 as N
-          import fixed_local as S
-          ctx.prec=320
-          ex=N.exact
-          def sha(f):return hashlib.sha256(Path(f).read_bytes()).hexdigest()
-          def nearest(v):
-              z=float(v.mid())
-              assert abs(v-ex(z))<arb(2)**-52*abs(v)+arb(2)**-135
-              return z
-          def basis(x,k,j):
-              a={j:(arb(1),arb(0))}
-              for d in range(1,4):
-                  out={}
-                  for i in range(j-d,j+1):
-                      u=v=arb(0)
-                      for ix,l,h,s in ((i,i,i+d,1),(i+1,i+1,i+d+1,-1)):
-                          if ix not in a or k[h]==k[l]:continue
-                          p,f=a[ix];dd=s/(k[h]-k[l]);z=(x-k[l] if s==1 else k[h]-x)/(k[h]-k[l])
-                          u+=z*p;v+=dd*p+z*f
-                      out[i]=(u,v)
-                  a=out
-              return list(a.values())
-          def cut(x,w,active):
-              if not active:return arb(0),arb(0)
-              u=x/ex(w);return 1-u**3*(10-15*u+6*u*u),-30*u*u*(1-u)**2/ex(w)
-          def hermite(a,b,h):
-              f,p,c=a[0],h*a[1],h*h*a[2]/2
-              e=b[0]-f-p-c;k=h*b[1]-p-2*c;l=h*h*b[2]/2-c
-              return [f,p,c,10*e-4*k+l,-15*e+7*k-2*l,6*e-3*k+l]
-          def powers(z):
-              return [arb(1),z,z*z,z**3,z**4,z**5]
-          def timed(n):
-              u0=[(1-(arb.pi()*i/6).cos())/2 for i in range(7)]
-              w=[];raw=[]
-              for j in range(n+1):
-                  t=(1-(arb.pi()*j/n).cos())/2;raw.append(nearest(t));row=[]
-                  for i,x in enumerate(u0):
-                      v=arb(1)
-                      for k,y in enumerate(u0):
-                          if i!=k:v*=(t-y)/(x-y)
-                      row.append(nearest(v))
-                  w.append(row)
-              return np.array(w),np.array(raw)
-          def trig(n):
-              angles=[arb.pi()*i/(2*n) for i in range(4*n)]
-              c=np.array([nearest(v.cos()) for v in angles]);s=np.array([nearest(v.sin()) for v in angles])
-              ix=np.arange(129)[:,None]*np.arange(n+1)[None,:]%(4*n)
-              return np.ascontiguousarray([c[ix],s[ix],c[ix],-s[ix],c[ix],-s[ix]])
-          def sp(a,b,c):
-              return abs((a+c)*.5)+np.hypot((a-c)*.5,b)
-          def frame(ref,Q):
-              v=ref[:,len(ref[0])//2,:];t=np.stack([v[:3].T,v[3:].T],axis=1)
-              g=t@t.swapaxes(-1,-2);val,U=np.linalg.eigh(g);T=(U/np.sqrt(val)[:,None,:])@U.swapaxes(-1,-2)
-              w=[];m=[]
-              for i,j in ((0,0),(0,1),(1,1)):
-                  A=Q[0,0:17:2].T if i==j else Q[1,2:17:2].T
-                  coef=np.rint(np.linalg.lstsq(A,T[:,i,j],rcond=None)[0]*2**34)/2**34
-                  w.append(A@coef);m.append(np.abs(coef).sum())
-              return np.ascontiguousarray(w),float(np.sqrt(m[0]**2+2*m[1]**2+m[2]**2))*(1+1e-12)+1e-15
-          def grams(v):
-              return np.array([(v[:3]**2).sum(axis=0),(v[:3]*v[3:]).sum(axis=0),(v[3:]**2).sum(axis=0)])
-          def white(v,W):
-              a,b,c=v;u,y,z=W;return a*u*u+2*b*u*y+c*y*y,a*u*y+b*(u*z+y*y)+c*y*z,a*y*y+2*b*y*z+c*z*z
-          def machine():
-              s=r'''
-              #include <math.h>
-              #include <stdlib.h>
-              double price(const double* E,const double* G,const double* W,long nt,long nr,long nq,double* out){
-                const long m=nr*nq,sz=nt*m; double best=-1.;
-                double *H=malloc(sizeof(double)*3*sz);if(!H)return -4.;
-                for(long it=0;it<nt;it++){
-                  double hi=0,positive=-1.,negative=-1.;
-                  for(long r=0;r<nr;r++)for(long q=0;q<nq;q++){
-                    const long k=r*nq+q,j=it*m+k;
-                    double a=-G[k],b=-G[m+k],c=-G[2*m+k];
-                    for(int i=0;i<3;i++){double x=E[i*sz+j],y=E[(3+i)*sz+j];a+=x*x;b+=x*y;c+=y*y;}
-                    const double u=W[q],y=W[nq+q],z=W[2*nq+q];
-                    const double A=a*u*u+2*b*u*y+c*y*y,B=a*u*y+b*(u*z+y*y)+c*y*z,C=a*y*y+2*b*y*z+c*z*z;
-                    const double mid=.5*(A+C),gap=.5*sqrt((A-C)*(A-C)+4*B*B),h=fabs(mid)+gap;
-                    positive=fmax(positive,mid+gap);negative=fmax(negative,-mid+gap);
-                    if(!isfinite(h)){free(H);return -2.;}if(h>hi)hi=h;H[3*j]=A;H[3*j+1]=B;H[3*j+2]=C;
-                  }out[5*it]=hi;out[5*it+1]=negative;out[5*it+2]=positive;if(hi>best)best=hi;
-                }
-                for(long it=0;it<nt;it++){
-                  double ur=0.,ut=0.;
-                  for(long r=0;r<nr;r++)for(long q=0;q<nq;q++){
-                    const double *a=H+3*(it*m+r*nq+q);
-                    const double *b=H+3*(it*m+(nr/2)*nq+q);
-                    const double *d=H+3*((nt/2)*m+r*nq+q);
-                    double x=a[0]-b[0],y=a[1]-b[1],z=a[2]-b[2];
-                    ur=fmax(ur,.5*(fabs(x+z)+sqrt((x-z)*(x-z)+4*y*y)));
-                    x=a[0]-d[0];y=a[1]-d[1];z=a[2]-d[2];
-                    ut=fmax(ut,.5*(fabs(x+z)+sqrt((x-z)*(x-z)+4*y*y)));
-                  }out[5*it+3]=ur;out[5*it+4]=ut;
-                }free(H);return best;
-              }'''
-              Path('price393.c').write_text(s)
-              subprocess.run(['cc','-O3','-march=native','-fno-math-errno','-ffp-contract=off','-shared','-fPIC','price393.c','-lm','-o','price393.so'],check=True)
-              f=ctypes.CDLL('./price393.so').price;f.argtypes=[ctypes.c_void_p]*3+[ctypes.c_long]*3+[ctypes.c_void_p];f.restype=ctypes.c_double;return f
-          def cdot(k,t,s):
-              if s==len(k)-1:s-=1
-              e=(t-k[s])/(k[s+1]-k[s]);return e
-          def words(Craw,n,m):
-              out=np.zeros((len(Craw),n,3,129));j=0
-              for a in range(3):
-                  for k in range(int(a!=2),2*m+1,2):out[:,:,a,k]=Craw[:,j,:];j+=1
-              assert j==Craw.shape[1];return out
-          def rim_data(axis,n,spec):
-              t=np.empty((3,n),dtype=object);t.fill(arb(0))
-              for i,jets in spec:
-                  for l,(a,b) in enumerate(jets):t[l,i]=arb(a)/b
-              return t
-          def per_nodes(dataset,disk,j,l,r,cr):
-              K=S.yk if disk else S.xk;L=ex(l);R=ex(r);h=ex(K[j+1])-ex(K[j])
-              rr=[R if i==0 else (L if i+1==len(cr) else (L+R+(R-L)*u)/2) for i,u in enumerate(cr)]
-              mid=(L+R)/2;first=(l==0.)
-              X=[];X1=[];rad=[];xf=[];rf=[]
-              for x in rr:
-                  z=(x-ex(K[j]))/h;pow=powers(z);X.append([nearest(v) for v in pow])
-                  if not disk:A=pow
-                  elif j:A=[ex(K[j])/mid]+[h*v/mid for v in pow[1:]]
-                  elif first:A=[arb(0)]+pow[:5]
-                  else:A=[arb(0)]+[h*v/mid for v in pow[1:]]
-                  X1.append([nearest(v) for v in A])
-                  u=x/ex(K[-1]) if disk else 2*x/ex(K[-1])-1
-                  t=[arb(1),u]
-                  while len(t)<120:t.append(2*u*t[-1]-t[-2])
-                  rad.append([nearest(v) for v in t])
-                  xf.append(nearest(x/mid) if disk and not first else 1.)
-                  rf.append(nearest(x if first else mid) if disk else 1.)
-              return list(map(np.array,(X,X1,rad,xf,rf))),rr,mid
-          def corrections_shoulder(rr,mid,ks,all_fields,anchors):
-              # Return 393 Fourier coframes on this native radial stripe.
-              ns=len(rr);z=np.zeros((393,6,ns,129));q=np.arange(129)
-              U=[];V=[]
-              for x in rr:
-                  f,df=cut(x,.24,mid<ex(.24));U.append(list(map(nearest,[df,df*x+f])));V.append(list(map(nearest,[f,f*x])))
-              for a in range(3):
-                  c=anchors[:,0,a,:];d=anchors[:,1,a,:]
-                  z[:,a]=np.array(U)[None,:,0,None]*c[:,None]+np.array(U)[None,:,1,None]*d[:,None]
-                  z[:,3+a]=q*(np.array(V)[None,:,0,None]*c[:,None]+np.array(V)[None,:,1,None]*d[:,None])
-              load=float(np.abs(z).sum(axis=-1).max())
-              for k,C in zip(ks,all_fields):
-                  ik=int(np.searchsorted(k,float(rr[-1].mid()),side='right')-1)
-                  ixs=np.arange(ik-3,ik+1);k=list(map(ex,k))
-                  B=[];Bx=[]
-                  for x in rr:
-                      cb,db=cut(x,.12,mid<ex(.12));b=basis(x,k,ik)
-                      B.append([nearest((1-cb)*a) for a,v in b]);Bx.append([nearest((1-cb)*v-db*a) for a,v in b])
-                  B=np.array(B);Bx=np.array(Bx)
-                  # C[nclock,4,3,129] exact dyed controls on this stripe.
-                  A=C[:,ixs].reshape(393,4,-1)
-                  v=(B@A).reshape(393,ns,3,129).transpose(0,2,1,3)
-                  d=(Bx@A).reshape(393,ns,3,129).transpose(0,2,1,3)
-                  load+=max(float((abs(B)@abs(A)).reshape(393,ns,3,129).__mul__(q).sum(-1).max()),
-                            float((abs(Bx)@abs(A)).reshape(393,ns,3,129).sum(-1).max()))
-                  z[:,:3]+=d;z[:,3:]+=q*v
-              assert load<.05,load
-              return z,None
-          
-          def cap_maps(rr,mid,rk,book,RB,ns,Kfields,aff,endpoint):
-              ri=int(np.searchsorted(rk,float(rr[-1].mid()),side='right')-1);width=ex(rk[ri+1])-ex(rk[ri]);zero=(rr[-1]==0)
-              ww=[powers((r-ex(rk[ri]))/width) for r in rr];q=np.arange(129)
-              def sample(a,b,per=False):
-                  co=hermite(a,b,width);f=[];d=[];ang=[]
-                  for r,w in zip(rr,ww):
-                      f.append(nearest(sum(c*y for c,y in zip(co,w))))
-                      d.append(nearest(sum(i*co[i]*w[i-1] for i in range(1,6))/width))
-                      if per:
-                          if zero:
-                              assert ri==0 and co[0]==0
-                              ang.append(nearest(sum(co[i]*w[i-1] for i in range(1,6))/width))
-                          else:ang.append(nearest(sum(c*y for c,y in zip(co,w))/mid))
-                  return f,d,ang
-              count=len(rr);af=RB['affcap']
-              p,dp,_=sample(list(map(ex,af[ri])),list(map(ex,af[ri+1])))
-              p=np.array(p);dp=np.array(dp);assert max(abs(dp))<10000 and max(abs(p))<2
-              zs=np.zeros((len(endpoint),6,count,129));load=0.
-              for it,(n,store,C) in enumerate(zip(ns,[RB['cap%d'%i] for i in range(3)],Kfields)):
-                  lo=store[ri];hi=store[ri+1];right=(ri+2==len(rk));rim=rim_data(it,n,book['exact_cap_rim'][it]) if right else None
-                  who=np.any(lo!=0,axis=0)|np.any(hi!=0,axis=0)
-                  if right:
-                      for j,_ in book['exact_cap_rim'][it]:who[j]=True
-                  cols=np.flatnonzero(who)
-                  if not len(cols):continue
-                  bb=[];bg=[]
-                  for ix in cols:
-                      end=list(rim[:,ix]) if right else list(map(ex,hi[:,ix]))
-                      f,d,g=sample(list(map(ex,lo[:,ix])),end,True);bb.append(d);bg.append(g)
-                  B=np.asarray(bb).T;G=np.asarray(bg).T;A=C[:,cols].reshape(len(endpoint),len(cols),-1)
-                  for loc,T,fac in [(0,B,1),(3,G,q)]:
-                      v=(T@A).reshape(len(endpoint),count,3,129).transpose(0,2,1,3)
-                      zs[:,loc:loc+3]+=v*fac
-                      load+=float(((abs(T)@abs(A)).reshape(len(endpoint),count,3,129)*fac).sum(-1).max())
-              assert load<.05,load
-              assert np.max(np.abs(aff))<.001
-              # endpoint[t,6,nr,58] contains unsigned native Fourier coframe coefficients.
-              # For nonzero horizontal harmonics its fourth/sixth rows equal m times position divided by the local coordinate scale.
-              radius=np.array([nearest(r if zero else mid) for r in rr]);k=np.arange(58);inv=np.zeros(58);inv[1:]=1/k[1:]
-              for ax in range(2):
-                  z=endpoint[:,3+ax]*(radius[:,None]*inv[None])
-                  zs[:,ax,:,:58]+=aff[:,ax,None,None]*(p[None,:,None]*endpoint[:,ax]+dp[None,:,None]*z)
-                  zs[:,3+ax,:,:58]+=aff[:,ax,None,None]*p[None,:,None]*endpoint[:,3+ax]
-              assert np.abs(zs).sum(-1).max()<.05
-              return zs,None
-          def analytic_degree(l,r,disk):
-              from flint import arb_poly
-              L,R=ex(l),ex(r);size=ex((S.yk if disk else S.xk)[-1])
-              c=(L+R)/(2*size) if disk else (L+R)/size-1
-              d=(R-L)/(2*size) if disk else (R-L)/size
-              n=119 if disk else 59;v=[arb(0) for _ in range(39)];a=arb_poly([c,d]);p=arb_poly([1]);q=a
-              for k in range(2,n+1):
-                  p,q=q,2*a*q-p;t=arb(0)
-                  for j in range(k,0,-1):
-                      t+=abs(q[j])
-                      if j-1<len(v):v[j-1]+=t
-              return next(i for i in range(5,len(v)) if v[i]/50<arb('1e-18'))
-          def body_matrices(P,C,tab,disk,first):
-              X,U,R,XF,_=tab;nr=len(X)
-              full=np.zeros((6,nr,58,141))
-              for off,B in [(0,X),(3,U)]:
-                  modes=P[off:off+3]@B.T
-                  full[off:off+3,:,:26,:27]=modes.transpose(0,3,1,2)
-              v=(C.reshape(-1,120)@R.T).reshape(6,58,114,nr).transpose(0,3,1,2)
-              if disk and not first:v[3:]*=XF[None,:,None,None]
-              full[:,:,:,27:]=v
-              return full
-          def fixed_at(A,T):
-              return (A@T.T).transpose(3,0,1,2)
-          def ar_nodes(H,j,disk,sl):
-              K=S.yk if disk else S.xk;le=ex(K[j]);h=ex(K[j+1])-le
-              p,m=N.physical_coeff(sl,disk,j,h,le);assert m<7.23
-              return p
-          def source_states():
-              st=np.load('../upper/canonical-physical-393.npz');s=np.load('seed/secant-movie-3.npz')
-              kn=st['fine_knots'];old=st['old_knots'];assert len(kn)==393 and np.array_equal(old,kn[::2])
-              ns=[int(s['n']),165,209];ms=[int(s['m']),40,47];compact=[]
-              for a in (s['feedback'].swapaxes(1,2),st['stage1'],st['stage2']):
-                  if len(a)==393:out=a.copy()
-                  else:
-                      out=np.empty((393,)+a.shape[1:]);out[::2]=a
-                      t=(kn[1::2]-old[:-1])/(old[1:]-old[:-1]);out[1::2]=(1-t[:,None,None])*a[:-1]+t[:,None,None]*a[1:]
-                  out[0]=0
-                  compact.append(out)
-              return [words(C,n,m) for C,n,m in zip(compact,ns,ms)],ns,ms
-          def cardinal(t,kn):
-              if any(t==x for x in kn):return [arb(int(t==k)) for k in kn]
-              weights=[]
-              for j,x in enumerate(kn):
-                  v=arb(1)
-                  for k,y in enumerate(kn):
-                      if j!=k:v*=(t-y)/(x-y)
-                  weights.append(v)
-              return weights
-          def timecoeff(t,told,fine):
-              z=ex(t)*4
-              raw=[arb(math.comb(25,j))*ex(w)*z**j*(1-z)**(25-j) for j,w in enumerate(S.wt[0])]
-              w=[v/sum(raw) for v in raw]+[arb(0)]+N.card(ex(t),told)+N.card(ex(t),fine)
-              assert len(w)==141 and sum(map(abs,w))<21
-              return [nearest(v) for v in w]
-          def run():
-              global Cnative
-              import fixed_local as S
-              part=int(os.environ['SECTION']);dataset=Path('../compiled');book=json.loads((dataset/'native393-book.json').read_text());assert all(sha(dataset/p)==d for p,d in book['sha'].items())
-              path=Path('../initial/extra-true-words.npz');assert sha(path)=='cbc5191e0d612914ef5db5b72602e9b72d4f65fdb6d9c9e9eba66059eda4655d'
-              bank=np.load(path);D=dict(np.load(dataset/'native393-basis.npz'));anc=np.load(dataset/'native393-anchor.npz');rr=D['cap_knots'];ts=bank['dates'];parts=bank['pieces'];assert ts[0]==0 and np.asarray(parts).shape==(2,7)
-              ns=list(map(int,bank['n']));ms=list(map(int,bank['m']));assert ns[1:]==[165,209] and ms[1:]==[40,47]
-              fields=[words(bank['c%d'%j].swapaxes(1,2),n,m) for j,(n,m) in enumerate(zip(ns,ms))]
-              for j in range(3):assert np.array_equal(bank['k%d'%j],D['sk%d'%j])
-              Cnative=np.load(dataset/'native393-spectra.npz')['C'][1];assert abs(Cnative).sum((1,3)).max()<.0221
-              clocks=[timecoeff(t,list(map(ex,S.told)),list(map(ex,np.load('fine/coupled-state.npz')['t']))) for t in ts]
-              clocks=np.array(clocks);K0=np.zeros(141);K0[[26,27,44]]=1;check=clocks[0].copy();assert check[0]==1 and check[26]==0;check[0],check[26]=0.,1.;assert np.array_equal(check,K0)
-              Aref=np.array([np.interp(ts,D['time'],anc['aff'][:,h]) for h in range(3)]).T
-              for it in (parts[0,0],parts[0,-1],parts[1,-1]):
-                  pos=np.flatnonzero(D['time']==ts[it]);assert len(pos)==1 and np.array_equal(Aref[it],anc['aff'][pos[0]])
-              cut=[rr[0]]
-              for l,r in zip(rr,rr[1:]):
-                  n=1 if l==0 else max(1,int(np.ceil(np.log(r/l)/np.log(1.045))))
-                  if l and n>1:cut.extend(np.geomspace(l,r,n+1)[1:-1])
-                  cut.append(r)
-              NQ=704;NT=64;Q=trig(NQ);f=machine()
-              nodes=[arb(j)/6 for j in range(7)];W=np.array([[nearest(k) for k in cardinal((1-(arb.pi()*j/NT).cos())/2,nodes)] for j in range(NT+1)])
-              assert np.max(np.sum(abs(W),axis=1))<5;out=[]
-              @lru_cache(maxsize=4)
-              def raw(j):return ar_nodes(None,j,1,0)
-              for i in range(part,len(cut)-1,4):
-                  l,r=map(float,cut[i:i+2]);jm=int(np.clip(np.searchsorted(S.yk,l,side='right')-1,0,len(S.yk)-2))
-                  degree=2*max(8,analytic_degree(l,r,1)+6);NR=max(72,int(np.ceil(3.9*degree)));cr=[(arb.pi()*j/NR).cos() for j in range(NR+1)]
-                  tab,rn,mid=per_nodes(D,1,jm,l,r,cr);A=body_matrices(raw(jm),Cnative,tab,1,l==0)
-                  ref=(A@K0)@Q[:,:58];G=np.ascontiguousarray(grams(ref));w,mass=frame(ref,Q);assert mass<40
-                  v,b,c=white(G,w);nf=float(sp(v-1,b,c-1).max())
-                  gram=lambda err:3.1*(2.45*mass*err+4e-14*(1+mass))+1e-14*(1+mass**2)
-                  eg=gram(4.e-13);et=gram(2.2e-12);up=lambda v:float(v.upper())*(1+1e-12)
-                  kr=up(1/(arb(degree)*arb.pi()/(2*NR)).cos());kq=up(1/(arb(288)*arb.pi()/(4*NQ)).cos());kt=up(1/(12*arb.pi()/(2*NT)).cos())
-                  k0=kr*up(1/(arb(146)*arb.pi()/(4*NQ)).cos())*(nf+eg)+3e-14;assert k0<.65
-                  ep=fixed_at(A,clocks);stage=[]
-                  for level in (1,2,3):
-                      C,_=cap_maps(rn,mid,rr,book,D,ns[:level],fields[:level],Aref,ep);res=[]
-                      for ids in parts:
-                          coef=W@clocks[ids];assert np.max(abs(coef[:,:26]).sum(1))<3.05 and np.max(abs(coef[:,27:]).sum(1))<63
-                          T=np.zeros((6,NT+1,NR+1,129));T[:,:,:,:58]=(A@coef.T).transpose(0,3,1,2)
-                          # The rounded seven material updates are synthesized before the physical Gram product.
-                          Y=np.tensordot(W,C[ids],axes=([1],[0])).transpose(1,0,2,3);T+=Y
-                          V=np.ascontiguousarray(T.reshape(6,-1,129)@Q);prices=np.zeros((NT+1,5))
-                          mx=f(V.ctypes.data,G.ctypes.data,w.ctypes.data,NT+1,NR+1,NQ+1,prices.ctypes.data);assert 0<=mx<1e-7
-                          rawhi=(mx+eg+et)*kr*kq*kt
-                          center=np.array(prices[:,3:5]).max(0)+2*(eg+et+4e-14)
-                          ur=up((arb(degree)*arb.pi()/NR)**2/8);ut=up((12*arb.pi()/NT)**2/8)
-                          alt=(mx+eg+et+(ur*center[0]+ut*center[1])*kr*kt+6e-14)*kq
-                          lo=max(0.,(mx-eg-et)/(1+k0))*1e9-1e-6
-                          hi=min(rawhi,alt)/(1-k0)*1e9+6e-5;res.append([float(lo),float(hi)])
-                      stage.append(res)
-                  out.append(dict(i=i,r=[l,r],levels=stage)); 
-                  if len(out)%40==0:print('PAIRED_REAL_CAP_STRIPES',part,len(out),np.max([u['levels'] for u in out],axis=0).tolist(),flush=True)
-              report=Path('extra-levels-cap-%d.json'%part);report.write_text(json.dumps(dict(part=part,total=len(cut)-1,dates=[[float(ts[k[0]]),float(ts[k[-1]])] for k in parts],rows=out,input=sha(path),basis=sha(dataset/'native393-book.json')),separators=(',',':'))+'\n')
-              print('TWO_REAL_CAP_BANDS',part,np.max([v['levels'] for v in out],axis=0).tolist(),sha(report),flush=True)
-          if __name__=='__main__':run()
-          
-          ENTIRE
-          python -u price393.py &
+          from fractions import Fraction as Fr
+          import hashlib,json,math,os
+          import numpy as np
+          from scipy.interpolate import BSpline
+          from scipy.optimize import linprog
+          import three,fixed_local as S
+          den=2**55
+          ppb=10**9
+          sizes=[4,8,16]
+          def mesh(kind):
+              nx,ny,nq,off=[(125,85,71,.281),(197,139,113,.637),(231,167,137,.411)][kind]
+              def cheb(n,u):return (1-np.cos(np.pi*(np.arange(n)+u)/n))/2
+              x=np.unique(np.r_[0.,S.X*cheb(nx,off),S.xk[kind::4],S.X])
+              y=np.unique(np.r_[0.,cheb(ny,1-off),S.yk[kind::4]/S.geom.R,1.])
+              q=np.r_[0.,np.pi*(np.arange(nq)+off)/(2*nq),np.pi/2]
+              return x,y,q
+          def geometry(grid,L,curve):
+              O=S.operators(grid,L,59,32);I=O.baseline(0.)+O.real(curve(0.))
+              x,y,q=grid;pos=np.r_[x,y];side=np.r_[np.zeros(len(x),int),np.ones(len(y),int)]
+              sid,angle=np.broadcast_arrays(side[:,None],q[None,:]);rad,_=np.broadcast_arrays(pos[:,None],angle)
+              labels=np.stack((sid,rad,angle),axis=-1).reshape(-1,3);I=I.reshape(-1,6,3)
+              def dot(a,b):return np.einsum('ij,ij->i',a,b)
+              ia,ib=I[:,1],I[:,2];a=np.sqrt(dot(ia,ia));c=dot(ia,ib)/(a*a);b=np.sqrt(dot(ib-ia*c[:,None],ib-ia*c[:,None]))
+              assert min(a.min(),b.min())>.2
+              X=ia/a[:,None];Z=(ib-ia*c[:,None])/b[:,None]
+              grp=(labels[:,0].astype(int)*80+np.minimum(np.floor(labels[:,1]/np.where(labels[:,0]==1,1.,S.X)*10),9).astype(int)*8+np.minimum(np.floor(labels[:,2]*16/np.pi),7).astype(int))
+              blocks=[np.flatnonzero(grp==j) for j in np.unique(grp)]
+              def data(t):
+                  J=O.baseline(float(t))+O.real(curve(float(t)));P,fx,fq=np.moveaxis(J.reshape(-1,6,3)[:,:3],1,0)
+                  dx=(fx-ia)/a[:,None];dz=(fq-ib-(fx-ia)*c[:,None])/b[:,None];U=X+dx;V=Z+dz
+                  R=np.stack((dot(dx,U+X),dot(dx,V)+dot(X,dz),dot(dz,V+Z)),axis=1)*ppb
+                  y=dot(P,P)/4;assert y.max()<1 and y.min()>=0
+                  p=dot(P,U);q=dot(P,V);return y,R,p,q
+              return labels,blocks,data
+          def spline(y,n):
+              T=np.r_[[0.]*3,np.arange(n+1)/n,[1.]*3];M=np.zeros((n+3,n+1));M[:n,:n]=np.eye(n);M[n:,-1]=1.
+              fun=BSpline(T,M,3);return fun(y),fun.derivative()(y)
+          def values(obs,B,D,z):
+              y,R,p,q=obs;w=B@z;dw=D@z;u=1+w/ppb
+              rank=.5*dw+y*dw**2/(4*ppb*u)
+              P=R*u[:,None];P[:,0]+=w+rank*p*p;P[:,1]+=rank*p*q;P[:,2]+=w+rank*q*q
+              mid=(P[:,0]+P[:,2])/2;gap=np.hypot((P[:,0]-P[:,2])/2,P[:,1]);th=.5*np.arctan2(2*P[:,1],P[:,0]-P[:,2])
+              return mid+gap,gap-mid,th,w,dw
+          def detail(obs,lab,B,D,z):
+              hi,lo,th,w,dw=values(obs,B,D,z);i=int(np.maximum(hi,lo).argmax());positive=hi[i]>=lo[i];v=th[i]+(0 if positive else np.pi/2);y,R,p,q=obs
+              ray=(p[i]*np.cos(v)+q[i]*np.sin(v))**2
+              quadratic=float(y[i]*dw[i]**2*ray/(4*(ppb+w[i])))
+              return [float(max(hi[i],lo[i])),*lab[i].tolist(),int(positive),float(v),float(y[i]),float(w[i]),float(dw[i]),quadratic]
+          def solve(obs,lab,part,n):
+              y,R,p,q=obs;B,D=spline(y,n);z=np.zeros(n+1);best=z.copy();costbest=np.inf;terms=[];rhs=[];trace=[]
+              for it in range(16):
+                  hi,lo,theta,w,dw=values(obs,B,D,z);cost=max(hi.max(),lo.max())
+                  if cost<costbest:best=z.copy();costbest=cost
+                  for sign,vals in ((1,hi),(-1,lo)):
+                      ids=np.unique(np.r_[np.argpartition(vals,-20)[-20:],[ix[np.argmax(vals[ix])] for ix in part]])
+                      ang=theta[ids]+(0 if sign==1 else np.pi/2);v=np.cos(ang);s=np.sin(ang);M=R[ids]
+                      G=1+(M[:,0]*v*v+2*M[:,1]*v*s+M[:,2]*s*s)/ppb;ray=(p[ids]*v+q[ids]*s)**2
+                      wt=w[ids];d=dw[ids];a=G-ray*y[ids]*d*d/(4*(ppb+wt)**2);b=ray*(.5+y[ids]*d/(2*(ppb+wt)))
+                      row=sign*(a[:,None]*B[ids]+b[:,None]*D[ids]);terms.append(np.c_[row,-np.ones(len(ids))]);rhs.append(row@z-vals[ids])
+                  lp=linprog(np.r_[np.zeros(n+1),1.],A_ub=np.vstack(terms),b_ub=np.concatenate(rhs),bounds=[(-24.,24.)]*(n+1)+[(0,None)],method='highs')
+                  assert lp.success;trace.append([float(cost),float(lp.fun)])
+                  if it>=5 and cost<lp.fun+3e-6:break
+                  z=lp.x[:-1]
+              hi,lo,_,_,_=values(obs,B,D,z);cost=max(hi.max(),lo.max())
+              if cost<costbest:best=z
+              return np.rint(best*(den/ppb)).astype(np.int64),trace
+          def budgets(n,controls):
+              # The last three Bernstein controls agree. The radial law extends as a constant of class C2.
+              z=[Fr(int(i),den) for i in controls];full=z[:-1]+[z[-1]]*3;A=max(map(abs,full));step=max(abs(b-a) for a,b in zip(full,full[1:]));B=3*n*step;C=12*n*n*step;m=1-A
+              L=A+B/m;H=Fr(3,2)*B/m+C/m+B*B/(2*m**3);k=((1+L)*Fr('3.0229')+H)/(1-L)**2
+              reserve=Fr('.11476')-2*A-2*L*(Fr('1.805447')+2*Fr('.3308'));assert L<Fr('.01') and reserve>0 and k<Fr('3.02424')
+              residual=(1+Fr('7.400849e-9'))*(A+2*B+B**2/m)+Fr('7.400849e-9')
+              return [math.nextafter(float(v),math.inf) for v in (A,B,C,L,H,k,residual*ppb)]
+          def clocks():
+              rows=[0.,.25,.5,.75,1.,.012001338359569583,.0133805901580126,.0147,.015225383132953851,5/256,.1618723,.17,.18,.1889995,5/8,.637884375,31/48,.735,.916,.972]
+              for a,b in zip([0.,.25,.75],[.25,.75,1.]):rows.extend(a+(b-a)*(1-np.cos(np.pi*np.arange(13)/12))/2)
+              return np.unique(rows)
+          def run(part):
+              L,curve,_,_=three.geometry();ts=clocks();seams=np.array([0.,.25,.5,.75,1.]);lo,hi=seams[part:part+2]
+              owned=np.flatnonzero((ts[:-1]>=lo)&(ts[1:]<=hi));assert ts[owned[0]]==lo and ts[owned[-1]+1]==hi
+              ids=np.r_[owned,owned[-1]+1];tables={};traces=[];sf=next(Path('../shared-scales').rglob('common-node-global-scale.json'))
+              assert hashlib.sha256(sf.read_bytes()).hexdigest()=='77b75d8d93fb60239eabc008499843aa3dcc7e3d1df3926c02ac04bf394482d3';sq=json.loads(sf.read_text());assert sq['D']==2**56
+              common=dict(zip(seams,[round(Fr(sq['scale_numerators'][k],2)) for k in (0,3840,5760,7680,11520)]));assert common[0.]==common[1.]==0
+              lab,groups,field=geometry(mesh(0),L,curve)
+              for j in ids:
+                  obs=field(ts[j])
+                  for n in sizes:
+                      if ts[j] in common:z=np.full(n+1,common[ts[j]],np.int64);trace=[]
+                      else:z,trace=solve(obs,lab,groups,n)
+                      tables[n,j]=z;traces.append([int(j),n,trace,budgets(n,z)])
+              del field,lab,groups,obs
+              import gc;gc.collect();tests=[]
+              for grid in (1,2):
+                  lab,_,field=geometry(mesh(grid),L,curve)
+                  for j in owned:
+                      for u in (0.,.31,.67,1.):
+                          t=float((1-u)*ts[j]+u*ts[j+1]);obs=field(t);r=[]
+                          for n in sizes:
+                              z=((1-u)*tables[n,j]+u*tables[n,j+1])*(ppb/den);B,D=spline(obs[0],n)
+                              r.append([detail(obs,lab,B,D,np.zeros_like(z)),detail(obs,lab,B,D,z)])
+                          tests.append(dict(grid=grid,j=int(j),u=u,t=t,rows=r))
+                      print('ACTUAL_RADIAL_WORLD_INTERVAL',part,grid,j,tests[-2]['rows'],flush=True)
+                  del field,lab,obs;gc.collect()
+              out=Path('radial-world-%d.json'%part);out.write_text(json.dumps(dict(part=part,knots=ts.tolist(),controls=[(n,int(j),tables[n,j].tolist()) for n in sizes for j in ids],den=den,trials=tests,geometry=traces),separators=(',',':'))+'\n')
+              print('CLOSED_RADIAL_WORLD_PART',part,hashlib.sha256(out.read_bytes()).hexdigest())
+          if __name__=='__main__':run(int(os.environ['SECTION']))
+          RADIAL
+          python -u radial_world.py &
           child=$!
           while kill -0 "$child" 2>/dev/null; do
             for j in $(seq 1 250); do
@@ -409,51 +171,51 @@ jobs:
               sleep 9
             done
             if kill -0 "$child" 2>/dev/null; then
-              (
-                cd "$RUNNER_TEMP/readout-repo"
-                until git pull --rebase origin main; do sleep 10; done
-                git diff --exit-code 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
-                echo "READ_HEAD $(git rev-parse origin/main)"
-              )
+              (cd "$RUNNER_TEMP/readout-repo" && git pull --rebase origin main && git diff --exit-code 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
             fi
           done
           wait "$child"
       - uses: actions/upload-artifact@v4
         with:
-          name: actual-cap-for-shared-early-positions-${{ matrix.part }}
+          name: full-radial-gain-${{ matrix.part }}
           path: |
-            ${{ runner.temp }}/data/extra-levels-cap-*.json
-            ${{ runner.temp }}/data/price393.py
+            ${{ runner.temp }}/data/radial-world-*.json
+            ${{ runner.temp }}/data/radial_world.py
   reduce:
     needs: polar
     runs-on: ubuntu-latest
     steps:
       - uses: actions/download-artifact@v4
         with:
-          pattern: actual-cap-for-shared-early-positions-*
-          path: caps
-      - uses: actions/download-artifact@v4
-        with:
-          name: true-extra-high-time-refinements
-          run-id: 49010418115
-          github-token: ${{ github.token }}
-          path: shoulders
+          pattern: full-radial-gain-*
+          path: output
       - run: |
-          python - <<'MERGE'
+          python - <<'JOIN'
+          import json,hashlib,math
+          from fractions import Fraction as F
           from pathlib import Path
-          import hashlib,json
-          sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
-          f=next(Path('shoulders').rglob('tight-extra-refinements.json'));assert sha(f)=='fc33e5c567227184ced4d755dac77bc84b4c72a1c618a7687f5f81e54dc531e5'
-          s=json.loads(f.read_text());fs=sorted(Path('caps').rglob('extra-levels-cap-*.json'));assert len(fs)==4
-          caps=[json.loads(p.read_text()) for p in fs];assert all(z['input']==s['input'] and z['dates']==s['intervals'] for z in caps)
-          rows=[w for z in caps for w in z['rows']];assert sorted(v['i'] for v in rows)==list(range(caps[0]['total']))
-          ll=[[[max(v['levels'][k][s0][h] for v in rows) for h in (0,1)] for k in range(3)] for s0 in (0,1)]
-          whole=[[[max(ll[i][k][h],s['levels'][i][k][h]) for h in (0,1)] for k in range(3)] for i in (0,1)]
-          both=[[max(v[k][h] for v in whole) for h in (0,1)] for k in range(3)]
-          out=Path('two-whole-closed-position-refinements.json');out.write_text(json.dumps(dict(intervals=s['intervals'],shoulder=s['levels'],cap=ll,whole=whole,total=both,strict_per_interval=[[v[k+1][1]<v[k][0] for k in (0,1)] for v in whole],input=s['input'],sources=[sha(f)]+[sha(p) for p in fs]),separators=(',',':'))+'\n')
-          print('CLOSED_PHYSICAL_REFINEMENTS_AT_TWO_ADJOINING_BANDS',whole,both,sha(out))
-          MERGE
+          fs=sorted(Path('output').rglob('radial-world-*.json'));assert len(fs)==4;docs=[json.loads(f.read_text()) for f in fs]
+          ts=docs[0]['knots'];assert all(x['knots']==ts for x in docs)
+          ctr={}
+          for d in docs:
+              for n,j,z in d['controls']:
+                  if (n,j) in ctr:assert ctr[n,j]==z
+                  ctr[n,j]=z
+          rows=[r for d in docs for r in d['trials']];geometry=[r for d in docs for r in d['geometry']]
+          assert len(rows)==8*(len(ts)-1) and all(ctr[n,0]==ctr[n,len(ts)-1]==[0]*(n+1) for n in (4,8,16))
+          stages=[]
+          for k,n in enumerate((4,8,16)):
+              a,b=[max(rows,key=lambda r:r['rows'][k][i][0]) for i in (0,1)]
+              allz=[[F(t,2**55) for t in ctr[n,j]] for j in range(len(ts))]
+              A=max(abs(x) for z in allz for x in z);step=max(abs(a-b) for z in allz for a,b in zip(z,z[1:]));B=3*n*step;C=12*n*n*step;m=1-A
+              L=A+B/m;H=F(3,2)*B/m+C/m+B*B/(2*m**3);cur=((1+L)*F('3.0229')+H)/(1-L)**2
+              re=(1+F('7.400849e-9'))*(A+2*B+B**2/m)+F('7.400849e-9');assert cur<F('3.02424') and F('.11476')>2*A+2*L*(F('1.805447')+2*F('.3308'))
+              g=[math.nextafter(float(v),math.inf) for v in (A,B,C,L,H,cur,re*10**9)]
+              stages.append(dict(n=n,base=[a['t'],a['rows'][k][0]],actual=[b['t'],b['rows'][k][1]],global_geometry=g))
+          out=Path('physical-radial-world-all-time.json');out.write_text(json.dumps(dict(knots=ts,stages=stages,controls={str(n):[ctr[n,j] for j in range(len(ts))] for n in (4,8,16)},den=2**55,sources=[hashlib.sha256(f.read_bytes()).hexdigest() for f in fs]),separators=(',',':'))+'\n')
+          print('FULL_PHYSICAL_RADIAL_WORLD_GAINS',stages,hashlib.sha256(out.read_bytes()).hexdigest())
+          JOIN
       - uses: actions/upload-artifact@v4
         with:
-          name: complete-shared-early-refinement-bands
-          path: two-whole-closed-position-refinements.json
+          name: physical-radial-world-all-time
+          path: physical-radial-world-all-time.json
