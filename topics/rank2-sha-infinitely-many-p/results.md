@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2340（The exact density of one-place genus-one torsors gives a sharp finite-level test for usual primary finiteness）**。标记分裂素中有单处局部全周期扭子的密度等于通常 $\Sha[n]$ 对偶随机两元生成循环群的概率。通常主部有限等价于某层超过 $C_p/n+(1-C_p)/n^4$，首层阈值 $1/p+1/p^2-1/p^3$。若度小于 $n^2$ 的辅助域使每个一次标记素均有单处扭也足够。[完整证明](results/R2340-the-exact-density-of-one-place-genus-one-torsors-gives-a-sharp-finite-level-test-for-usual-primary-finiteness.md)。
+
 - **R2339（A quarter-level progression estimate for the physical theta tests and two almost-prime neighbours of the extreme rational weights）**。原能量乘 CM 小频率测试在任意 $\theta<1/4$ 有 $\tau(d)^2$ 加权的全剩余类平均误差 $O(X\exp(-\gamma\sqrt{\log X}))$。双维正筛使每个大二进窗内真有理比仍有两向极值，且两邻数均仅有有界多个大素因子。[完整证明](results/R2339-a-quarter-level-progression-estimate-for-the-physical-theta-tests-and-two-almost-prime-neighbours-of-the-extreme-rational-weights.md)。
 
 - **R2338（Two everywhere unramified marked towers with the same old point layers detect positive usual corank beyond both old points）**。一侧射线经整坐标和转移保有精确标记读数。连接分解群单权为循环，未分歧标记至多漏一线。若通常余秩正，则两条在任意指定深度前同旧点的处处未分歧标记塔联合转移模两旧点仍有阶至少 $p^{k-O(1)}$ 的新类。[完整证明](results/R2338-two-everywhere-unramified-marked-towers-with-the-same-old-point-layers-detect-positive-usual-corank-beyond-both-old-points.md)。
