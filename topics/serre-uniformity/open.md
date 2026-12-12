@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-quantitative-rank-of-all-rotation-signs-from-any-class-number-one-level**](results/R2119-quantitative-rank-of-all-rotation-signs-from-any-class-number-one-level.md) 已证明。任意类数一实际商域 F 给出全部符号秩 ≪A log(2A)，A=1+log(10+V)/log(2P_F)。非立方且全部类数一层合占固定正幂就有 VT≫P^(2+b)。
+
+首要剩余情形为全部类数一乘积只有 P 的任意小幂，特别是唯一异常素数给出变化的大类数域。 尝试用非主理想幂的真实迹或独立于类数一域的低导子正系数检验。
+
 [**R2119-boundedly-many-actual-fields-from-one-large-gaussian-or-eisenstein-level**](results/R2119-boundedly-many-actual-fields-from-one-large-gaussian-or-eisenstein-level.md) 已证明。高斯或爱森斯坦子积 ≥(10+V)^κ 即迫使同曲线全部实际商域个数有界（可取并其余各素数），包含任意分母及立方情形。非立方且该子积 ≥P^κ 时无条件 VT≫P^(2+b)。
 
 条件仍需指定两个域之一承载相当的深度。两者都小或均不出现时须找到同样可用的正迹来源。 推广短迹稀少性到任意小判别式商域，或用独立正级数绕过固定比较曲线。
