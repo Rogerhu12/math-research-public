@@ -67,7 +67,7 @@ def coefficient_model(raw,k,mesh,h):
             if dv:line=src.grad(line,width)
             terms=line
             for da in range(4-dv):
-                if da:terms=[p.derivative()/h for p in terms]
+                if da:terms=[p.derivative()*(1/h) for p in terms]
                 fields[axis,dv,da]=terms
     return fields
 
