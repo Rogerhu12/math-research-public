@@ -1,56 +1,10 @@
 {
-  "precision": 168,
+  "precision": 192,
   "angular_order": 15,
   "quadrant": 120,
   "joint_time_sections": {
-    "true_cartesian_area_loads": {
-      "fixed_normal_degrees": [
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "world_order": 4,
-      "derivative_budget": 0.001,
-      "clocks": [
-        0,
-        6,
-        12,
-        18,
-        24,
-        30,
-        36
-      ],
-      "meshes": [
-        [
-          30,
-          22,
-          3
-        ],
-        [
-          44,
-          34,
-          4
-        ]
-      ],
-      "audit_clock": 12,
-      "neumann_degrees": [
-        6,
-        12,
-        20
-      ],
-      "release_terminal_axes": true,
-      "green_cutoffs": [
-        [
-          160,
-          0.041666666666666664
-        ],
-        [
-          288,
-          0.025
-        ]
-      ]
+    "all_time_mirror_perimeters": {
+      "true_waist_energy_matrix": true
     }
   }
 }
