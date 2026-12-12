@@ -130,14 +130,37 @@ def proposal(Y,G0,L0,H0):
                 angular_green=float(np.max(np.abs(H[:,:,1:]-H0[:,:,1:]))))
 
 
+@njit(cache=True)
+def mirror_arcs(tab,knots,nodes,weights):
+    result=np.zeros(3)
+    for k in range(len(knots)-1):
+        lo=knots[k];b=(knots[k+1]-lo)/2
+        for i in range(len(nodes)):
+            v=lo+b*(1+nodes[i])
+            for j,phi in enumerate((0.,np.pi/2)):
+                z=near.material_jet(tab,knots,v,phi)[1]
+                result[j]+=b*weights[i]*sqrt(z@z)
+    panels=tab.shape[1]-1;h=np.pi/(2*panels)
+    for a in range(panels):
+        for i in range(len(nodes)):
+            phi=h*(a+(1+nodes[i])/2);z=near.material_jet(tab,knots,0.,phi)[2]
+            result[2]+=h/2*weights[i]*sqrt(z@z)
+    return result
+
+
 def main():
     c=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(exist_ok=True,parents=True)
     conf=json.loads((root/'actual-fixed-nine-ppm-input.json').read_text());model=near.coefficients(root,conf)
     q,F,E,opp,fixed=mesh(c);shifts={};records=[];last={}
     for level,(panels,n) in enumerate(c['resolutions']):
-        stage={};ref=None
+        stage={};ref=None;arc_ref=None
         for ix in (2,0,1):
             tab,k=near.tabulate(model,ix,panels)
+            qa,wa=np.polynomial.legendre.leggauss(12);qb,wb=np.polynomial.legendre.leggauss(24)
+            arcs=mirror_arcs(tab,k,qb,wb);coarse_arc=mirror_arcs(tab,k,qa,wa)
+            if ix==2:arc_ref=arcs
+            print('MIRROR MERIDIANS AND EQUATOR',ix,panels,arcs.tolist(),
+                  ((arcs/arc_ref)**2*1e6-1e6).tolist(),np.max(abs(arcs-coarse_arc)),flush=True)
             def inspect(points):
                 P,L,ends,er=edges(tab,k,points,E,n);G,H,r,s=fans(tab,k,points,F,opp,P,L,n)
                 return (G,L,H),ends,max(er,r),s
