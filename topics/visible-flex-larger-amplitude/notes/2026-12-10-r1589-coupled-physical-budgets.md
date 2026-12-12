@@ -1,5 +1,7 @@
 # R1589. Original closed physical returns and complete control chain
 
+[Full original manifest and recovery information](https://github.com/Rogerhu12/math-research-public/blob/d3fd1185de50bde89951b91614297b90d6bd55ea/topics/visible-flex-larger-amplitude/notes/2026-12-10-r1589-coupled-physical-budgets.md)
+
 All runs here are native GitHub Actions. Each matrix has six zero-based words; source links and the selectors below identify the dependency pins, actual original driver and all parameter choices. The [R1585 budget](2026-12-10-r1585-physical-polar-responses.md) produces the six parent ZIP files. This note records new scientific budgets separately from both their predecessors and the article's exact assertions.
 
 - [two_polar_responses.py](../scripts/r1589/two_polar_responses.py); INVERSE_BVP = 0..5.
@@ -14,46 +16,16 @@ Python 3.12, numpy 2.2.6 (except the moment-only run), scipy 1.15.3 for the BVP 
 
 Run 48537832391 carries out all 36 planned continuations, using the six original certified centers as initial data. The applied controls move the physical metric and do not define a common-metric motion. Coarse and fine Lobatto charts use different degrees, and a separate grid checks every chart. The arclength sign convention for the mixed shape variable is decreasing height.
 
-The last accepted Newton iterate before a nonacceptance is tabulated. The gap is the waist semiaxis difference, C is a sampled shape norm and E the held curvature-equation residual; none is a direct full Cartesian metric or reach proof.
+The full original table reports the last accepted Newton iterate before each rejection. The gap is the waist semiaxis difference, C is a sampled shape norm and E the held curvature-equation residual; none is a direct full Cartesian metric or reach proof.
 
-word|angular count|p4/W|W|gap|C|E|next W
--|-|-|-|-|-|-|-
-0|8|0.255|0.5|0.3329632506690413|4.159263545929545|0.1141934208855675|0.55
-0|8|0.39|0.8|0.5317259291955378|7.047067972285404|1.1352991604401552|0.85
-0|8|-0.16|0.75|0.5004357498632208|7.964706641088808|0.6071203153052638|0.8
-0|13|0.255|0.5|0.3329636007891621|4.158804986687624|0.0035165972458746086|0.55
-0|13|0.39|0.8|0.5317298937826823|7.2110496608157435|0.09704937567964222|0.85
-0|13|-0.16|0.75|0.5004357223890482|8.009458478566508|0.02167861516570113|0.8
-1|8|0.255|0.85|0.5649194594381743|6.7868126238951065|0.3415092207767563|0.9
-1|8|0.39|0.75|0.49821529302183865|6.225382763011631|0.23401602222828943|0.8
-1|8|-0.16|0.65|0.4351917077533285|4.990600528742206|1.3351703649855757|0.7
-1|13|0.255|0.85|0.5649210068928241|6.860847975948778|0.033605696138256924|0.9
-1|13|0.39|0.75|0.4982164571840664|6.226647475626944|0.023604914767900498|0.8
-1|13|-0.16|0.65|0.43518621956341064|4.988676307723919|0.12929678605911565|0.7
-2|8|0.255|0.85|0.5647236705180775|8.424871601575209|0.6556522955605626|0.9
-2|8|0.39|0.7|0.4650038406969814|5.908544068402915|0.6232906592867824|0.75
-2|8|-0.16|0.7|0.47101974133224855|9.103796879696862|1.4689117714850877|0.75
-2|13|0.255|0.85|0.5647199668614148|8.768155948372682|0.09383587503542312|0.9
-2|13|0.39|0.7|0.46499871110342716|5.909001452153543|0.11797691754108897|0.75
-2|13|-0.16|0.7|0.47100194161078335|9.161172168229925|0.17997226787335752|0.75
-3|8|0.255|0.6|0.39959259237592515|8.435476832641104|2.07814400670717|0.65
-3|8|0.39|0.5|0.33287171522461356|5.283856995370226|0.9753884904442796|0.55
-3|8|-0.16|0.65|0.43797739871825725|6.161782514827927|1.0501786575419327|0.7
-3|13|0.255|0.55|0.3662514321306508|5.636638392317655|0.127309233519445|0.6
-3|13|0.39|0.5|0.3328840284469471|5.28388529616032|0.46412771746940207|0.55
-3|13|-0.16|0.3|0.20010088411426796|3.6282377545508213|0.0009088363089442275|0.35
-4|8|0.255|0.9|0.5979799590223491|9.031374760930587|0.47608305840929965|0.95
-4|8|0.39|0.8|0.5312386573170294|7.581805748177391|0.553880135575811|0.85
-4|8|-0.16|0.65|0.43573305346797586|5.717940566006587|1.2272412720663066|0.7
-4|13|0.255|0.9|0.5979806583686716|9.318970247385709|0.051150775717501706|0.95
-4|13|0.39|0.8|0.5312384414821846|7.605549582620063|0.0707903635861249|0.85
-4|13|-0.16|0.65|0.4357324812844925|5.714588729034373|0.19047564222267965|0.7
-5|8|0.255|0.9|0.5986996353550399|7.6238268135743485|0.2150757956200442|0.95
-5|8|0.39|0.85|0.5650669051580091|7.513992202606618|0.20667348468692914|0.9
-5|8|-0.16|0.7|0.47186995917111785|9.323533468103124|2.2900031285563838|0.75
-5|13|0.255|0.9|0.5986889175476361|7.621588453155705|0.024472529186118364|0.95
-5|13|0.39|0.85|0.565062929064797|8.988495062160126|0.27659411690930424|0.9
-5|13|-0.16|0.7|0.4719572427918497|9.480979897822477|1.6013918622156105|0.75
+The original table linked above gives gap, C, E, next W for these angular count, p4/W, W values in order.
+
+- Word 0 uses (8, 0.255, 0.5), (8, 0.39, 0.8), (8, -0.16, 0.75), (13, 0.255, 0.5), (13, 0.39, 0.8), (13, -0.16, 0.75).
+- Word 1 uses (8, 0.255, 0.85), (8, 0.39, 0.75), (8, -0.16, 0.65), (13, 0.255, 0.85), (13, 0.39, 0.75), (13, -0.16, 0.65).
+- Word 2 uses (8, 0.255, 0.85), (8, 0.39, 0.7), (8, -0.16, 0.7), (13, 0.255, 0.85), (13, 0.39, 0.7), (13, -0.16, 0.7).
+- Word 3 uses (8, 0.255, 0.6), (8, 0.39, 0.5), (8, -0.16, 0.65), (13, 0.255, 0.55), (13, 0.39, 0.5), (13, -0.16, 0.3).
+- Word 4 uses (8, 0.255, 0.9), (8, 0.39, 0.8), (8, -0.16, 0.65), (13, 0.255, 0.9), (13, 0.39, 0.8), (13, -0.16, 0.65).
+- Word 5 uses (8, 0.255, 0.9), (8, 0.39, 0.85), (8, -0.16, 0.7), (13, 0.255, 0.9), (13, 0.39, 0.85), (13, -0.16, 0.7).
 
 For word 5 at ratio .255 the finest accepted .90 has gap .5986889, C=7.62159 and held error .02447. No macroscopic fit passed the combined physical and full-metric requirements. The second-order obstruction is a different question, answered by run 48538620308 on the original six unchanged root boxes. Every one has strictly positive quadratic moment. Its exact polynomial tail accounting and the absolute integer enclosures are in the [article](../results/R1589-the-four-dimensional-second-bending-and-its-vertical-obstruction.md).
 

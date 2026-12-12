@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 320ccf0dae8300654b71c1ba1f95296a623989b1
+Latest README comparison: 5a63f77697be5b9575e536f60281c7b1ae8766a2
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -29,3 +29,5 @@ Latest README comparison: 320ccf0dae8300654b71c1ba1f95296a623989b1
 [R2914](results/R2914-optimal-directional-gram-price.md) 将 R2910 的两倍损失消去。一个至多 24 阶的半定规划给出所有实际参数和切向下的最小最坏代价，同时保留真实共同初面。
 
 [R2918](results/R2918-terminal-arc-lower-witnesses.md) R2698 末段两档全实物的真峰下界和最高档中钟下界。原 .986 位置即使任择公共度量仍须 >.01802648 ppb，需改位置。
+
+[四次实物桥](notes/2026-12-12-short-common-reference-quartic.md) R2698 同一度量在 [.697,.703125] 两独网 22 钟的最大采样误差从 217.344 经 4.635 到 <.003681 ppb。整段误差 49000813154、厚度 49001011308 和低次对照 49001295158 仍待验证。 右延展 49001676943，初段 49001942307，四钟真位姿联立 49002543348。
