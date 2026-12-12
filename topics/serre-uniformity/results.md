@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-one-fewer-lifting-digit-for-all-transverse-point-field-symbols**](results/R2119-one-fewer-lifting-digit-for-all-transverse-point-field-symbols.md) 已证明。对每个 n≥2，好超奇异方程的系数模 p^{n+1} 一致时，点域中所有带 p 挠偏移的 pⁿ 阶坐标差比之间的 p-Hilbert 符号相同，包含相容范数单位。证明保留临界深度差二的项，由标量惯性消去。
+
 - [**R2119-a-square-root-rank-of-the-actual-first-variation-forms**](results/R2119-a-square-root-rank-of-the-actual-first-variation-forms.md) 已证明。全部互补权的一阶变化系数在几何超奇异点上的评价矩阵，秩至少为 ⌈⌊√((p−5)/2)/4⌋/2⌉。用二幂处的三阶递推消去 Bernoulli 常数项，再以有理频率和合流 Vandermonde 取得一致下界。
 
 - [**R2119-a-nonzero-first-deformation-form-in-every-characteristic-above-thirty-seven**](results/R2119-a-nonzero-first-deformation-form-in-every-characteristic-above-thirty-seven.md) 已证明。对每个 p>37，原行列式的一阶变化系数 Ψ₄ 是非零的权 p+3 尖点形式，至少有一个非特殊几何超奇异点取值非零。只须比较首两个 Fourier 系数，不依赖 Bernoulli 数的正则性。
