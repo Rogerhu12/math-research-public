@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-odd-gluing-radicals-survive-all-rational-elliptic-division-fields**](results/R2119-odd-gluing-radicals-survive-all-rational-elliptic-division-fields.md) 已证明。原域中每个范数一类的 p 幂根式在同时加入所有有理椭圆曲线的挠点、分点及指定上同调域后仍无损，允许模 p 满射的任意辅助曲线及旧定理的全部混合基本层。故小高度时有 p^{1/2−o(1)} 条满 Z_p 平移，任意高度时有同秩及显式指数界。
+
+即使辅助曲线取遍所有有理椭圆曲线，也不能借分点包含关系消去这批根式；须找到额外限制实际分歧素数的几何或算术关系。
+
 [**R2119-half-power-valuation-rank-modulo-p-at-good-primes-without-a-class-group-loss**](results/R2119-half-power-valuation-rank-modulo-p-at-good-primes-without-a-class-group-loss.md) 已证明。若 H≤(2/3−ε)p log p，奇粘合范数一值在同一有理扭的好素数上模 p 赋值秩 ≥p^{1/2−o(1)}，完全无类群损失。关键是逐标记的射影高度使 h(W_r)≤6H+O(log p)，好素数上除去十六次幂后用行列式控制剩余秩。另得任意高度的辅助模数界。
 
 好素数上已产生许多独立分歧类，仍需证明它们受原椭圆曲线的额外全局约束；大高度下行列式估计本身不控制模 p 秩。
