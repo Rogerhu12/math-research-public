@@ -69,7 +69,7 @@
     0.958,
     1
   ],
-  "continuation": "Use position quintics in both material coordinates starting at the original pivot. Enforce the two mirror symmetries and central quarter action directly in the degree-five control arrays. Clamp the polar two-jet using an open knot vector there. Continue simultaneously with one target induced by the central pose.",
+  "continuation": "Use only the actual initial anisotropic closed sphere of the three represented poses. Fit the entire radial metric in two free speed splines at once with all spatial positions, including variable true polar height and both principal curvatures. Retain a long marked quarter shift. This tests the missing static carrier. No unmarked change claimed for rotation alone.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -84,7 +84,7 @@
   "first_motion": 0,
   "start_eta": 0,
   "modes": 27,
-  "outer": 1.493075,
+  "outer": 1.49304,
   "speed_knots": [
     0,
     0.032,
@@ -111,7 +111,7 @@
       "zip": "9c3c7c1691024be582eb9a39143ac84eeab883ac36e9ce1fde05c12c5165da55"
     }
   ],
-  "gap": 0.896437,
+  "gap": 0.8966,
   "tensor_terms": 4,
   "tensor_knots": [
     0,
@@ -175,40 +175,47 @@
   "introduce": false,
   "patch": [
     {
-      "angular": 56,
+      "angular": 32,
       "add": [],
-      "az": 164,
+      "az": 85,
       "off": [
         0,
-        0.047,
-        0.186,
-        0.329,
-        0.563,
-        0.737,
-        0.913,
+        0.035,
+        0.242,
+        0.465,
+        0.734,
+        0.958,
         0.998
       ],
       "schedule": [
         [
-          10,
-          0.000003,
-          0.000013,
-          2.2,
-          0.985,
-          0.177
+          21,
+          0.016,
+          0.09,
+          0.38,
+          0.966,
+          1.25
         ],
         [
-          10,
-          7e-8,
-          0.000007,
-          3.7,
-          0.985,
-          0.185
+          22,
+          0.001,
+          0.019,
+          0.86,
+          0.978,
+          1.75
+        ],
+        [
+          22,
+          0.00001,
+          0.008,
+          0.89,
+          0.983,
+          2.55
         ]
       ]
     },
     {
-      "angular": 80,
+      "angular": 56,
       "add": [
         0.011,
         0.025,
@@ -228,7 +235,7 @@
         0.865,
         0.974
       ],
-      "az": 222,
+      "az": 166,
       "off": [
         0,
         0.02,
@@ -241,23 +248,23 @@
       ],
       "schedule": [
         [
-          11,
-          7e-7,
-          0.000005,
-          4.6,
-          0.987,
-          0.187
+          17,
+          0.001,
+          0.012,
+          0.83,
+          0.972,
+          2.05
         ],
         [
-          12,
-          2e-8,
-          0.000003,
-          6.4,
-          0.987,
-          0.196
+          23,
+          0.000007,
+          0.0048,
+          0.92,
+          0.981,
+          3.25
         ]
       ]
     }
   ],
-  "full": 407
+  "full": 287
 }
