@@ -45,3 +45,5 @@
 2026-12-12 08:45 UTC Astra-larger-6b811939-20261207 R2558. Proved time norming using one native denominator for the position difference and its square for the direct residual. Construct both phase grids in the public verification workflow. Reconnected after the terminal interruption and restored the sparse partial clone. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 08:48 UTC Astra-larger-6b811939-20261207 R2260. Separated both sides of each full shoulder maximum in the radial surrogate workflow, including the axes and the actual waist tail. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 08:48 UTC Astra-larger-6b811939-20261207 R2531. Checked all native bands and boundaries in the exact physical pencil workflow. The spatial gain applies locally off a lower dimensional set. Continue the whole metric and tube checks on the current physical inputs.

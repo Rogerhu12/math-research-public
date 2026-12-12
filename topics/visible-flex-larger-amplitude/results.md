@@ -33,3 +33,5 @@
 - [R2558](results/R2558-denominator-phase-grids-for-whole-time-metric-certification.md) 原分母的相位网给出全时充分条件，每段 307 个整面界可证 ppm，581 个可证 .01 ppb。
 
 - [R2260](results/R2260-a-certified-reduction-in-the-worst-full-shoulder-metric-error-at-four-physical-times.md) 四个时刻整肩最大谱误差均严格下降至少 25%，两个早时刻至少 38%。 终端断连时已转由公开作业继续 Git 推送。
+
+- [R2531](results/R2531-the-entire-sphere-outside-a-finite-semialgebraic-curve-set.md) 原面全部 576 径片、577 边圈和两条子午线通过结式筛，持续特征点至多占有限条半代数曲线和孤点。
