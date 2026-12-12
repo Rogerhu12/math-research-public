@@ -55,7 +55,7 @@ def moving_witness_row(K,tk,hit,r,den=DEN):
     if hit['kind']=='focal':
         if 'direction' in hit:v=np.asarray(hit['direction'],float)
         else:
-            _,e,dirs=repair.focal_state(F[:1]);v=dirs[0,int(np.abs(e[0]).argmax())]
+            _,_,_,e,dirs=repair.focal_state(F[:1]);v=dirs[0,int(np.abs(e[0]).argmax())]
         v=v/np.linalg.norm(v@T);v2=np.array([v[0]**2,2*v[0]*v[1],v[1]**2])
         Y=v2@F[0,3:];sg=np.copysign(1.,n@Y);val=r*sg*(n@Y);tan=v@T
         a=np.linalg.solve(G,T@Y)
@@ -259,7 +259,7 @@ def gain_windows(K,tk,field,metric,geometry,ep,guards):
             val=2*R*s*(normal*d).sum(1)/np.maximum((d*d).sum(1),1.e-20)
             ix=repair.top(val,6);P.append((s,Z[ix,1:3],dZ[ix,1:3],d[ix],dZ[ii[ix],0]-dZ[ix,0]))
     X,dX,T,dT=np.concatenate(M,axis=1);Z,dZ=np.concatenate(F,axis=1)
-    signs=np.concatenate([np.full(len(v[1]),v[0]) for v in P]);pt,pv,d,dv=[np.concatenate([v[j] for v in P]) for j in range(1,5)]
+    foot_signs=np.concatenate([np.full(len(v[1]),v[0]) for v in P]);pt,pv,d,dv=[np.concatenate([v[j] for v in P]) for j in range(1,5)]
     wh0=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(1,2)))
     table=[]
     for num in range(0,321):
@@ -277,12 +277,12 @@ def gain_windows(K,tk,field,metric,geometry,ep,guards):
         if np.min(length)<=1e-14:
             table.append([num,2.,2.,1e4,None,-1.]);continue
         n/=length[:,None];ch=d+h*dv
-        foot=2*radius*signs*(n*ch).sum(1)/np.maximum((ch*ch).sum(1),1.e-22)
+        foot=2*radius*foot_signs*(n*ch).sum(1)/np.maximum((ch*ch).sum(1),1.e-22)
         geo=max(radius*abs(e).max(),foot.max())
-        signs=[np.sqrt(max(0.,w@macros.poses(X+h*dx,Y+h*dy,w,sign)[2]))/(10*radius) for w,sign,X,Y,dx,dy in label_sets]
-        ratio=min(signs,default=float('inf'))
+        mark_ratios=[np.sqrt(max(0.,w@macros.poses(x+h*dx,y+h*dy,w,sign)[2]))/(10*radius) for w,sign,x,y,dx,dy in label_sets]
+        ratio=min(mark_ratios,default=float('inf'))
         image=(np.linalg.norm((terminal+h*de)[1]-(terminal+h*de)[0])-10*radius)/2
-        table.append([num,*map(float,peaks),float(geo),float(ratio) if signs else None,float(image)])
+        table.append([num,*map(float,peaks),float(geo),float(ratio) if mark_ratios else None,float(image)])
     g=np.array([z[:4] for z in table])
     good=np.array([v[5]>0 and (v[4] is None or v[4]>.3) for v in table])
     ok=np.flatnonzero((g[:,0]>0)&(g[:,3]<1.)&good)
@@ -342,17 +342,40 @@ def main():
     r=np.nextafter(float(Fraction(*ep['D_rational'])/10),np.inf)
     prev=json.loads((p/previous.OUT).read_text());rec=prev['trials'][pick if pick is not None else 0]
     eps=max(.002,max(rec['spectrum'][1])-.018)
-    guards=macros.labels(K,Fraction(*ep['D_rational']))
-    fresh=all(Fraction(*z['absolute'])>Fraction(3,10)*Fraction(*ep['D_rational']) for z in guards)
-    print('directly reconstructed rational signed motions of the two physical ends',[z['absolute'] for z in guards],fresh,flush=True)
-    work,ties,origin,b=store_rows(K,tk,B,C,A,shape,r,eps,carried,guards if fresh else [])
-    proposals=coupled_dual(K,tk,work,ties,origin,b,mask,(21,23),.0008,fresh)
-    del work,ties,origin,b
-    S=dict(source=ID,source_zip=ZIP,selected_parent=pick,reference=ref_sha,endpoint_mask=int((~mask).sum()),
-           threshold=float(eps),reconstructed_end_witnesses=guards,all_signed_labels_free=fresh,active_extra_sites=len(extra),checks=[d for _,d in proposals],trials=[],finished=False)
-    save=lambda:(o/OUT).write_text(json.dumps(S));save()
-    for i,(z,d) in enumerate(proposals):
-        np.savez_compressed(o/('all_coupled_knot_direction_%d.npz'%i),field=z,times=tk,denominator=DEN,source=ID)
+    if (p/OUT).exists():
+        checkpoint=json.loads((p/OUT).read_text())
+        if (checkpoint['source'],checkpoint['source_zip'],checkpoint['selected_parent'],checkpoint['reference'])!=(ID,ZIP,pick,ref_sha):
+            raise ArithmeticError('saved search used a different actual parent')
+        if checkpoint['trials'] or checkpoint['finished'] or len(checkpoint['checks'])!=2:
+            raise ArithmeticError('unexpected completed gain before this recovery')
+        guards=checkpoint['reconstructed_end_witnesses']
+        fresh=all(Fraction(*z['absolute'])>Fraction(3,10)*Fraction(*ep['D_rational']) for z in guards)
+        if fresh!=checkpoint['all_signed_labels_free'] or int((~mask).sum())!=checkpoint['endpoint_mask']:
+            raise ArithmeticError('the endpoint proof or the protected set changed')
+        proposals=[]
+        for i,d in enumerate(checkpoint['checks']):
+            with np.load(p/('all_coupled_knot_direction_%d.npz'%i),allow_pickle=False) as saved:
+                if int(saved['source'])!=ID or int(saved['denominator'])!=DEN or not np.array_equal(saved['times'],tk):
+                    raise ArithmeticError('saved world field does not use this time grid and parent')
+                z=saved['field']
+            if z.shape!=K.shape or z.dtype!=np.int32 or (not d['all_endpoint_coordinates'] and np.any(z[[0,-1]][:,~mask])):
+                raise ArithmeticError('different world controls or protected material marks')
+            proposals.append((z,d))
+        S=dict(checkpoint,recovered_direction_archive=16593670377)
+        save=lambda:(o/OUT).write_text(json.dumps(S));save()
+        print('saved complete physical fields and marks restored',len(proposals),[int(np.count_nonzero(z)) for z,_ in proposals],flush=True)
+    else:
+        guards=macros.labels(K,Fraction(*ep['D_rational']))
+        fresh=all(Fraction(*z['absolute'])>Fraction(3,10)*Fraction(*ep['D_rational']) for z in guards)
+        print('directly reconstructed rational signed motions of the two physical ends',[z['absolute'] for z in guards],fresh,flush=True)
+        work,ties,origin,b=store_rows(K,tk,B,C,A,shape,r,eps,carried,guards if fresh else [])
+        proposals=coupled_dual(K,tk,work,ties,origin,b,mask,(21,23),.0008,fresh)
+        del work,ties,origin,b
+        S=dict(source=ID,source_zip=ZIP,selected_parent=pick,reference=ref_sha,endpoint_mask=int((~mask).sum()),
+               threshold=float(eps),reconstructed_end_witnesses=guards,all_signed_labels_free=fresh,active_extra_sites=len(extra),checks=[d for _,d in proposals],trials=[],finished=False)
+        save=lambda:(o/OUT).write_text(json.dumps(S));save()
+        for i,(z,d) in enumerate(proposals):
+            np.savez_compressed(o/('all_coupled_knot_direction_%d.npz'%i),field=z,times=tk,denominator=DEN,source=ID)
     parent.cert.prepare()
     times=np.unique(np.r_[tk,(tk[:-1]+tk[1:])/2,(np.arange(89)+.554)/89,(np.arange(107)+.347)/107])
     gt=np.unique(np.r_[tk,(tk[:-1]+tk[1:])/2,(np.arange(97)+.671)/97,(np.arange(109)+.831)/109])
