@@ -12,7 +12,7 @@ RUN=48954085959
 HASH='89c97752abf29b8372168dff08fb67629b1c9471446067e522c675a4eef6c72c'
 OUT='universal_fixed_initial_metric_after_the_harmonic_and_rolling_radius_world_stress_step.json'
 
-def main():
+def main(residual_job=None):
     p=Path('previous');o=Path('world');o.mkdir(exist_ok=True);joint=proof.joint
     datum,rec,a0,end,axes,cut,res,laws,old,early,late=joint.restore(p)
     K,tk,den,ep,R,cap,guards,cells,nodes,scales,_=datum
@@ -53,7 +53,10 @@ def main():
     (old[-1].astype('<f8')/den).tofile(older)
     ret=dict(finished=False,source=RUN,zip=HASH,body=14,tolerance=[49,64],initial_cap=6,old_directed_lower=oldlower)
     def save():(o/OUT).write_text(json.dumps(ret))
-    save()
+    if residual_job is None:save()
+    if residual_job is not None:
+        try:return residual_job(ret,o)
+        finally:binary.unlink(missing_ok=True);older.unlink(missing_ok=True)
     try:
         proof.compile_source()
         subprocess.run(['./exact_joined_metric',str(int(os.environ['BOUR_SCIENCE_START'])+300*60)],check=True)
