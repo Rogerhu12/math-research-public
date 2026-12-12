@@ -5,7 +5,7 @@
   "start_K": -0.25,
   "pole_curvature": 1.4904758947841807,
   "length": 2.285732426255858,
-  "R": 0.29885,
+  "R": 0.298654,
   "knots": [
     0,
     0.008,
@@ -13,22 +13,34 @@
     0.041,
     0.04951,
     0.054727,
+    0.0623,
     0.0687,
+    0.0718,
     0.078,
     0.08663,
     0.093781,
     0.1024,
+    0.1058,
     0.113,
     0.121,
+    0.1319,
     0.1378,
+    0.1505,
+    0.1624,
     0.175,
+    0.1861,
     0.21004,
+    0.2276,
     0.242,
     0.254166,
+    0.2665,
+    0.2903,
     0.319,
     0.331482,
+    0.3493,
     0.35913,
     0.398,
+    0.4441,
     0.479,
     0.565,
     0.652,
@@ -57,7 +69,7 @@
     0.958,
     1
   ],
-  "continuation": "Take the same exact nineteen-control movie, central metric and end mark, resetting only its failed nested update. Increase increment regularization by three orders and enforce a simultaneous feasible upper envelope of focal factor, cylinder, height, radius and spectral peak inside every accepted step. Use 19, 37 and 73 control times and independent split grids throughout. Include the shift key required at initialization although the enforced symmetric physical sampling uses a linspace.",
+  "continuation": "Change the five physical spheres in local tensor cubic bases. Horizontal coefficients are free even variations at the waist, vertical coefficients can change the normal derivative. All three coordinates vanish to order three at the tips. Solve the coupled spectral and tube fit directly using a sparse Cholesky factorization. Save each physical increment and reevaluate the full field on a disjoint dense grid.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -71,8 +83,8 @@
   ],
   "first_motion": 0,
   "start_eta": 0,
-  "modes": 20,
-  "outer": 1.49373,
+  "modes": 27,
+  "outer": 1.493018,
   "speed_knots": [
     0,
     0.032,
@@ -93,13 +105,13 @@
   ],
   "sources": [
     {
-      "id": 16597358741,
-      "input": "annulus/arrow-1.npz",
-      "sha": "4fd589b749721cd9946b02ea73830fa95011a58011364a0a6be2f33c584fe8f4",
-      "zip": "4e03847040e1dafb10e12476b5b2f5bf006406f782acb86ef4031ab3cee4fb50"
+      "id": 16602995023,
+      "input": "annulus/pivot-1.npz",
+      "sha": "5942790f92722618220befc2fcbd3d9fac09b523be2e8bd3d369476e1827768a",
+      "zip": "9c3c7c1691024be582eb9a39143ac84eeab883ac36e9ce1fde05c12c5165da55"
     }
   ],
-  "gap": 0.89815,
+  "gap": 0.896436,
   "tensor_terms": 4,
   "tensor_knots": [
     0,
@@ -128,171 +140,125 @@
   ],
   "radial_bound": 1.49112,
   "check": {
-    "az": 197,
-    "gauss": 13,
-    "shift": 0.5
+    "az": 357,
+    "shift": 0.318,
+    "off": [
+      0,
+      0.00008,
+      0.022266666666666667,
+      0.08893333333333334,
+      0.15560000000000002,
+      0.22226666666666667,
+      0.2889333333333333,
+      0.35559999999999997,
+      0.4222666666666666,
+      0.48893333333333333,
+      0.5556,
+      0.6222666666666666,
+      0.6889333333333333,
+      0.7555999999999999,
+      0.8222666666666666,
+      0.8889333333333334,
+      0.9556,
+      0.994,
+      0.9995
+    ]
   },
-  "seam_order": 6,
+  "seam_order": 7,
   "ids": [
     18,
     0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8
+    9
   ],
-  "fit": [
+  "waist": 12,
+  "point_pressure": 112,
+  "introduce": false,
+  "patch": [
     {
+      "angular": 40,
       "add": [],
-      "ticks": 9,
-      "waves": 14,
-      "az": 120,
+      "az": 152,
       "off": [
         0,
-        0.008,
-        0.052,
-        0.156,
-        0.32,
-        0.48,
-        0.617,
-        0.772,
-        0.902,
-        0.977,
-        0.999
+        0.076,
+        0.224,
+        0.379,
+        0.568,
+        0.756,
+        0.928,
+        0.997
       ],
-      "guard": 0.979,
-      "weight": 0.07,
-      "prices": [
+      "schedule": [
         [
-          2,
-          4,
-          0.045,
-          0.00113,
-          4.5,
-          [
-            [
-              0.5,
-              1.2
-            ]
-          ]
-        ]
-      ],
-      "shift": 0.5
-    },
-    {
-      "add": [
-        0.012,
-        0.028,
-        0.063,
-        0.095,
-        0.194,
-        0.43
-      ],
-      "ticks": 18,
-      "waves": 18,
-      "az": 128,
-      "off": [
-        0,
-        0.008,
-        0.052,
-        0.156,
-        0.32,
-        0.48,
-        0.617,
-        0.772,
-        0.902,
-        0.977,
-        0.999
-      ],
-      "guard": 0.98,
-      "weight": 0.086,
-      "prices": [
-        [
-          1,
-          5,
-          0.024,
-          0.000985,
-          6,
-          [
-            [
-              0.5,
-              0.9
-            ]
-          ]
+          12,
+          0.000002,
+          0.000014,
+          3,
+          0.986,
+          0.19
         ],
         [
-          1,
-          3,
-          0.018,
-          0.000962,
+          12,
+          9e-8,
+          0.0000105,
           7,
-          [
-            [
-              0.285,
-              0.61
-            ],
-            [
-              0.66,
-              0.61
-            ]
-          ]
+          0.987,
+          0.172
         ]
-      ],
-      "shift": 0.5
+      ]
     },
     {
+      "angular": 72,
       "add": [
-        0.126,
-        0.16,
-        0.283,
-        0.62,
-        0.89
+        0.011,
+        0.025,
+        0.0595,
+        0.0745,
+        0.108,
+        0.116,
+        0.162,
+        0.203,
+        0.227,
+        0.276,
+        0.309,
+        0.387,
+        0.519,
+        0.61,
+        0.707,
+        0.865,
+        0.974
       ],
-      "ticks": 36,
-      "waves": 21,
-      "az": 142,
+      "az": 231,
       "off": [
         0,
-        0.004,
-        0.048,
-        0.155,
-        0.277,
-        0.416,
-        0.565,
-        0.68,
-        0.761,
-        0.86,
-        0.957,
-        0.987,
-        0.999
+        0.033,
+        0.15,
+        0.301,
+        0.51,
+        0.662,
+        0.814,
+        0.929,
+        0.998
       ],
-      "guard": 0.981,
-      "weight": 0.113,
-      "prices": [
+      "schedule": [
         [
-          1,
-          6,
-          0.016,
-          0.000878,
-          8.4,
-          [
-            [
-              0.5,
-              0.86
-            ]
-          ]
+          12,
+          3e-7,
+          0.0000078,
+          4.2,
+          0.987,
+          0.174
+        ],
+        [
+          11,
+          1.1e-8,
+          0.0000061,
+          8,
+          0.987,
+          0.185
         ]
-      ],
-      "shift": 0.5
+      ]
     }
   ],
-  "waist": 8,
-  "point_pressure": 32,
-  "introduce": false,
-  "count": 180,
-  "checks": 144
+  "full": 337
 }
