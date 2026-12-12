@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2683：Removing the six fifth-place neighbors and cancelling half the height of the complete angular lift
-
-$E_9$ 的惰性五邻点化为单一范五 Möbius 变换，给范一全角平方提升，原 $Z_q^2$ 同法。非分裂赋值全零，分裂 $\ell$ 每层有号差一致 $O(\sqrt q)$，绝对小素预算有主项，高度至多 $\frac12 B_q\log q+O(q)$，$B_q$ 为绝对总权。[完整证明](results/R2683-removing-the-six-fifth-place-neighbors-and-cancelling-half-the-height-of-the-complete-angular-lift.md)。
-
 ### R2684：One bounded cubic Brandt table and the exact prime support of a single multiplicative angular residue
 
 秩一 $B$ 的有界定四元表与旧三次权在 $A,C$ 同时正则的全部分裂导子整给原 Pfaffian。反演对称后一个整数坐标给每个 $q$ 独立于研究素数的 $M(q)\in\mathbf F_q^\times/\mu_3$，其阶避开 $\#A(\mathbf F_q)\#C(\mathbf F_q)$ 部分的全素支撑恰是成功素数集，除固定有限例外。最优 $q$ 阶指数 $v_p(q-1)-t_p/2$。[完整证明](results/R2684-one-bounded-cubic-brandt-table-and-the-exact-prime-support-of-a-single-multiplicative-angular-residue.md)。
+
+### R2685：A single rational scale for the entire physical cross correlation and its exact opposite content
+
+原度九十截面单位对交叉整群环 $B_n$，所有 $p,n$ 有同一正有理标度 $d$，仅一依赖 $p$ 的符号，$B_n=\pm d\alpha^n(\alpha T_n-\operatorname{Ver}T_{n-1})$。共轭素处全表含量至少 $n$，$n\ge3$ 恰 $n$，原线性矩至少 $2n$。除 $\alpha^{2n}$ 即得无外分母整逼近。[完整证明](results/R2685-a-single-rational-scale-for-the-entire-physical-cross-correlation-and-its-exact-opposite-content.md)。
