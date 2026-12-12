@@ -1111,7 +1111,7 @@ jobs:
                   return R.reshape(J.shape[:3])*1e-9
               edge=[signed(A.O,base(float(u))) for u in (0.,1.)]
               banks=[];gains=[];prices=[]
-              def coeff(stored,scales,u):
+              def correction_at(stored,scales,u):
                   v=np.zeros(A.n)
                   for tab,sc in zip(stored,scales):
                       v+=sc*(cardinal(len(tab)-1)(u)@tab)
@@ -1121,7 +1121,7 @@ jobs:
                   nodes=knots(degree);tab=np.zeros((degree+1,A.n))
                   diag=np.zeros((degree+1,len(tests)))
                   for k,u in enumerate(nodes):
-                      Y=base(float(u))+A.real(coeff(banks,gains,float(u)))
+                      Y=base(float(u))+A.real(correction_at(banks,gains,float(u)))
                       R=signed(A.O,Y);v0=plane(A.O,Y)
                       if 0<k<degree:
                           tab[k]=solve(addition(R-((1-u)*edge[0]+u*edge[1])))
