@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：7babff28d005e0a45c19cab0d5a54b19a2b76055。
+最近已读公开根与本题 README 的提交：74523981d31d0fd216bb91b8402ca217c902bdf3。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [由单线两时到全靶的尖锐界](results/R940-the-sharp-price-of-using-only-two-time-tangent-tests-for-a-whole-registered-motion.md) 只要全物全时任线两时≤.773459 ppm即有光滑共同靶<1 ppm。近临界可用六行列式消方向，续改物。
 
-[正曲率有限周长区必脐](results/R940-a-finite-perimeter-definite-region-of-the-peak-sphere-is-umbilic-without-any-sign-hypothesis.md) K≥δ>0无需预定符号，借梯度度数把两号分出有限周长。K₊属BV则正值只许k²，迹属BV则整片圆（无间隙假设）。
+[同一受力峰物双主率全饱和](results/R940-the-selected-thick-peak-can-be-forced-to-have-both-principal-curvatures-extremal-almost-everywhere.md) 新增双偏置相位并用余行列式挡异号压力，保原频率，迫a.e. S²=k²I。仅余正负球值与双饱和鞍值的可测混合。
 
 [56段整片161](results/R940-fifty-six-joined-cubics-on-one-metric-at-161-ppm-over-the-whole-central-eight-ninths.md) [1/18,17/18]全材全时同一17姿靶，2486204824叶全过，管≥.298648。待首尾八段、再降至1及固定精化。
 
