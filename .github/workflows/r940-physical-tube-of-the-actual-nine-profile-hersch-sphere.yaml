@@ -1,0 +1,71 @@
+name: Bound the complete time-dependent tube of the nine-profile Hersch sphere
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261212-enclose-the-all-time-tube-of-the-nine-profile-physical-hersch-sphere.json
+permissions:
+  actions: read
+  contents: read
+jobs:
+  geometry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/r940-true-inverse-physical-mark-and-whole-tube-of-the-connected-area-sections.yaml
+            /topics/visible-flex-new-mechanism/computations/20261212-enclose-the-all-time-tube-of-the-nine-profile-physical-hersch-sphere.json
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_true_inverse_material_witnesses_and_the_physical_tube_of_the_joined_five_hersch_spheres.py
+      - name: Restore the recorded scientific dependency paths
+        shell: bash
+        run: |
+          python - <<'PY' | git sparse-checkout set --no-cone --stdin
+          from pathlib import Path
+          manifest = '.github/workflows/r940-true-inverse-physical-mark-and-whole-tube-of-the-connected-area-sections.yaml'
+          paths = {line.strip() for line in Path(manifest).read_text().splitlines() if line.strip().startswith('/topics/visible-flex-new-mechanism/')}
+          paths.update(["/topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_normal_tube_of_the_nine_profile_hersch_world_with_exact_degree_eight_time_controls.py","/topics/visible-flex-new-mechanism/scripts/r940_enclose_the_real_first_variation_integrals_and_second_time_derivatives_of_the_quartic_spherical_steiner_offsets.py","/topics/visible-flex-new-mechanism/scripts/r940_certify_the_remaining_spherical_tube_cells_with_correlated_second_order_physical_parallel_offsets.py","/topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_nine_profile_sphere_with_all_three_composed_hersch_material_maps.py","/topics/visible-flex-new-mechanism/scripts/r940_certify_the_material_postmap_and_test_the_actual_quartic_hersch_sphere_for_a_true_interior_focal_obstruction.py","/topics/visible-flex-new-mechanism/scripts/r940_refine_only_the_remaining_material_and_time_cells_of_the_balanced_sphere_and_test_actual_representative_contacts.py","/.github/workflows/r940-true-inverse-physical-mark-and-whole-tube-of-the-connected-area-sections.yaml","/topics/visible-flex-new-mechanism/computations/20261212-enclose-the-all-time-tube-of-the-nine-profile-physical-hersch-sphere.json","/topics/visible-flex-new-mechanism/scripts/r940_certify_the_true_inverse_material_witnesses_and_the_physical_tube_of_the_joined_five_hersch_spheres.py"])
+          for path in sorted(paths):
+              print(path)
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install scientific and directed arithmetic
+        run: |
+          python -m pip install --only-binary=:all: numpy scipy numba python-flint
+      - name: Restore the three fixed physical inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          restore() {
+            id="$1"
+            expected="$2"
+            target="$3"
+            temp="$(mktemp)"
+            mkdir -p "$target"
+            for delay in 0 75 150 300 600 900 1200 1800; do
+              sleep "$delay"
+              if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/$id/zip" > "$temp"; then
+                echo "$expected  $temp" | sha256sum -c -
+                unzip -q "$temp" -d "$target"
+                rm -f "$temp"
+                return 0
+              fi
+            done
+            rm -f "$temp"
+            return 1
+          }
+          restore 16511705355 d752eed45fc44d6cb89f8c891364c83f0b47aa60eab28a5b7f4947c4172a325a parent/raw
+          restore 16513111265 81ea23dc816e7a93e85fc47385816f5371c1a766f1f2b9e7573cf12b39a94e7d parent/balanced
+          restore 16578452178 8aaac031446376c3cd8f1314e8e98710eb15d4647236ee3e2870b9ad3919e1b7 parent/new-hersch-world
+          restore 16584687946 0f2f26dadac2f9664be619eac9a0a1c37ed9f3cfd073817b5e75d471e2442505 parent/accepted-postmap
+          restore 16587010049 20ee7b4f117b5b272ec980b6e709f8b62e00e188241ee2ee596d810020a8f582 parent/endpoint-proof
+      - name: Evaluate the new physical family
+        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_normal_tube_of_the_nine_profile_hersch_world_with_exact_degree_eight_time_controls.py topics/visible-flex-new-mechanism/computations/20261212-enclose-the-all-time-tube-of-the-nine-profile-physical-hersch-sphere.json parent report
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: continuous-nine-profile-physical-time-and-normal-tube
+          path: report/
