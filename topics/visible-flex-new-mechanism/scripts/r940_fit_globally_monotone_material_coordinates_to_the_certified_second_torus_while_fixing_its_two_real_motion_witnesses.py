@@ -117,7 +117,7 @@ def differences():
     return diff(0),diff(1)
 
 
-def propose(K,tk,den,layers,nodes,guards,q,onset):
+def propose(K,tk,den,layers,nodes,guards,q,onset,release_marks=False,diameter=None):
     W0=parent.geom.Basis(q,*SH,1).jets(K[0].astype(float)/den)[:,1:3]
     W=np.linalg.inv(np.linalg.cholesky(W0@W0.swapaxes(1,2)));mat=mat_basis(q,1)
     train=np.unique(np.r_[nodes,tk[::4],(tk[:-1]+tk[1:])[::6]/2,(np.arange(49)+.643)/49,onset])
@@ -143,11 +143,27 @@ def propose(K,tk,den,layers,nodes,guards,q,onset):
     diag=kron(eye(nt),block_diag((GRID[0]*nx,GRID[1]*ny)),format='csr')
     penalty=(eye(n)+8*(dx.T@dx+dy.T@dy)+5*dt.T@dt).tocsc()
     both=hstack((mat,-np.ones((mat.shape[0],1))),format='csc')
+    mark_budget=[]
+    if release_marks:
+        from actual_rational_signed_end_witnesses import poses
+        if diameter is None:raise ValueError('actual initial diameter required')
+        for mark in guards:
+            pts=np.array(mark['q']);ww=np.asarray(mark['weights'],float);ww/=ww.sum()
+            first=physical_jet(K,tk,den,pts,0.,layers,nodes,1)[:,0]
+            end=physical_jet(K,tk,den,pts,1.,layers,nodes,1)
+            _,er,loss=poses(first,end[:,0],ww,mark['sign'])
+            charges=2*ww[:,None]*np.einsum('pi,pai->pa',er,end[:,1:3])
+            weights=mat_basis(pts,0)[0]
+            local=np.concatenate([weights.T@charges[:,j] for j in range(2)])
+            mark_budget.append(float(ww@loss-(.30004*diameter)**2))
+            line=hstack([csr_matrix((1,n-2*NC)),csr_matrix(-local[None,:]),csr_matrix((1,1))])
+            both=vstack([both,line],format='csc')
     rest=vstack([diag,eye(n)],format='csc')
     constraints=vstack([both,hstack((rest,csr_matrix((rest.shape[0],1))))],format='csc')
-    rhs=np.array(b);mask=witness_mask(guards);bound=np.full((nt,2,NC),.045);bound[0]=0;bound[-1,:,mask]=0
-    lo=np.r_[np.full(len(b),-np.inf),np.full(n,-.69),-bound.ravel()]
-    hi=np.r_[rhs,np.full(n,np.inf),bound.ravel()]
+    rhs=np.array(b);mask=witness_mask(guards);bound=np.full((nt,2,NC),.045);bound[0]=0
+    if not release_marks:bound[-1,:,mask]=0
+    lo=np.r_[np.full(len(b)+len(mark_budget),-np.inf),np.full(n,-.69),-bound.ravel()]
+    hi=np.r_[rhs,mark_budget,np.full(n,np.inf),bound.ravel()]
     out=[];meta=[]
     for strength in (.045,.3):
         # OSQP minimizes half the quadratic form plus the common peak.
@@ -158,7 +174,8 @@ def propose(K,tk,den,layers,nodes,guards,q,onset):
         meta.append(dict(weight=strength,status=str(s.info.status),rows=len(b),controls=n))
         if s.x is None or not np.all(np.isfinite(s.x)) or np.max(np.abs(s.x[:-1]))>.20:continue
         f=s.x[:-1].reshape(nt,2,*GRID)
-        f[0]=0;f[-1].reshape(2,-1)[:,mask]=0
+        f[0]=0
+        if not release_marks:f[-1].reshape(2,-1)[:,mask]=0
         out.append((f.copy(),len(meta)-1));meta[-1]['predicted_peak']=float(s.x[-1])
     return out,meta,fd
 
