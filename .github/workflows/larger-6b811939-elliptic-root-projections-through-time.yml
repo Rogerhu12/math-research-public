@@ -27,7 +27,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
           cd "$RUNNER_TEMP/rules-main"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
           geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
           fourier_commit=e16a1c0f873d3a21cd4b42745a579ce096ab440d
           cubic_commit=b2426d60c870d65419c8aa3a48b858fc502202d8
@@ -189,8 +189,8 @@ jobs:
               V=np.stack(velocities)
               arg=np.sort(np.arctan2(V[...,1],V[...,0]),axis=0)
               gaps=np.diff(np.concatenate((arg,arg[:1]+2*np.pi),axis=0),axis=0)
-              gap=gaps.max(axis=0);rad=np.min(np.linalg.norm(V,axis=-1),axis=0)
-              local=rad*np.cos(.5*(2*np.pi-gap));local[~(valid&region)]=-1.e8
+              gap=gaps.max(axis=0);speedmin=np.min(np.linalg.norm(V,axis=-1),axis=0)
+              local=speedmin*np.cos(.5*(2*np.pi-gap));local[~(valid&region)]=-1.e8
               for half in (1,3,5):
                   broad=minimum_filter(local,size=2*half+1,mode='constant',cval=-1.e8)
                   ids=np.argpartition(broad.ravel(),-min(24,broad.size))[-min(24,broad.size):]
