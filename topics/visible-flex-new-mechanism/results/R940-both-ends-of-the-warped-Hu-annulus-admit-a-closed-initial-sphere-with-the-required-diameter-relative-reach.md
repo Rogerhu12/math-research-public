@@ -60,3 +60,29 @@ The two protected patches inside the annulus retain their full-time metric and r
 Here $\chi=1-(10y^3-15y^4+6y^5)$ up to $y=q/.42=1$ and vanishes afterwards. All three evaluations lie in the original annulus. The three weights reproduce the value and outward derivatives of order one and two because their moments at $-1,-2,-3$ are $1,1,1$. Together with $w'(0)=1,w''(0)=0$, this gives a spatial $C^2$ map across both seams using only point evaluations of the source surface. The remaining straight length and the entire cap move rigidly, including the marked points. On the initial time the correction vanishes identically. Local regularity and two-sided reach of the moving proximal collars still need repair. The global signed and unmarked inequalities persist for any completion keeping the initial image and these two terminal marks.
 
 Use `--long-legs` for the directed diameter and endpoint calculations and `--long-world` for the actual sampled joins and global two-foot tests. The shorter capsule above uses its own initial diameter. Neither numerical endpoint witness supplies the missing all-time metric and reach on the moving joins.
+
+
+## A complete moving sphere with all-time reach and both endpoint inequalities
+
+There is a full-time embedded alternative to the independent moving back. Bend the entire longer straight capsule by the same family of normal-strip maps used in the initial proof. Throughout $|s|\le.4$ use the opening curvature
+\[
+ \kappa_u(s)=\frac{k(1-u)}{1-u+u e^{6s}},\qquad 0\le u\le1.
+\]
+Extend this same formula slightly past the rim and multiply it on $.4<|s|<.408$ by the same cubic taper as in the initial construction. This matches both curvature and its first derivative across both joins; the one-sided continuation of the *value alone* would fail to match the longitudinal second derivative for nonzero section offset. Integrate the curvature into the unit-speed centerline with its tangent at $s=0$ fixed. On the outer straight legs and the end caps use the rigid transformation given by the actual integrated end center and tangent. The initial and terminal poses agree with the macroscopic bounds above, with terminal end center coordinate exactly $.408$ in the outward direction.
+
+For every $u$, $0\le\kappa_u(s)\le k$, and the turning angle on either side of the middle tangent has absolute value at most $k(.4+.008)<\pi/2$. The preceding normal-strip proof now applies at **every time** to the complete closed sphere. In particular the construction is continuous in the spatial $C^2$ topology, consists of embedded spheres, and has reach at least $.270259>D_0/10$ throughout. Both marked signs and the unmarked endpoint inequality hold. On the two complete end caps, straight legs, and the flat part $x=0$ of the meridian the material metric is exactly constant. On the bent part the metric is $(1-\kappa_u x)^2ds^2+H(v)^2dv^2$. This complete motion and the separately prescribed exact far developable are different physical worlds.
+
+A second clock gives an explicit common-tensor bound over the entire material sphere. Use $\kappa_u=c\kappa_0$, $c=1-u$, on the bent part including its smooth joins. Set $M=2.827$; the outward computation of the actual maximum untrimmed material factor gives $J_0<2.826515$, and convex mixing and clipping preserve this upper bound. Scale the complete world at each time by $\sigma=\sqrt{M/(1+c(M-1))}$. This scale is at least one and is exactly one initially. Thus the full-time reach estimate still holds. If $z=-\kappa_0x$, then $0\le z\le M-1$. Set
+\[
+ h=(1+z)ds^2+H(v)^2dv^2
+\]
+on the tube and let $h$ be the actual initial first form on the caps, which agree on a straight collar. The two elementary inequalities
+\[
+ (1+c(M-1))(1+z)\le M(1+cz),\qquad
+ (1+cz)^2\le(1+c(M-1))(1+z)
+\]
+give $h\preceq G_u\preceq M h$ everywhere, including the bent shoulders and both poles. The left inequality follows by subtracting the two sides, obtaining $(1-c)(M-1-z)\ge0$ on the larger side. For the upper one, $1+cz$ is bounded both by $1+c(M-1)$ and by $1+z$. Consequently $g=(1+M)h/2$ is one fixed metric with uniform relative spectral error below **.47739744**. If a smooth reference is desired the uniformly positive $C^1$ tensor can be smoothed with an arbitrarily small loss in this strict upper bound.
+
+In this scaled motion the actual terminal marked chord exceeds **5.05610636**, $\delta_{\rm mat}>.71105994D_0$ for both signs, and $\delta_E>.45709907D_0$. The scale and the chosen curvature law specify one complete continuous family, so each inequality refers to the same material map, fixed metric and initial diameter. Achieving one part per million remains open.
+
+The source exposes `--complete-proof` for the all-domain calculation and `--complete-world` for the explicit two-jets of both caps, the whole annulus, and the ordered cross-pair audit.
