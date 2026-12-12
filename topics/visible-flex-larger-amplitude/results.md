@@ -77,3 +77,5 @@
 - [R2485](results/R2485-cap-metric-with-rigid-and-free-island-continuations.md) 自由帽四钟负岛峰 .345531 至 1.048980 ppb，固定整岛的两次拼接均超 1 ppm 和曲率裕量。
 
 - [R2510](results/R2510-exact-metric-transfer-across-the-complete-native-saddle-annulus.md) 原球两侧 .273232 至 1.203888 的整材料环带上，全时可精确消去统一正比例误差，初始短时全消。保持原初面、厚度、两位移，整球 <7.401 ppb。两边同时贴合还须出边数据。
+
+- [R2483](results/R2483-directed-spatial-brackets-for-three-genuine-characteristic-clocks.md) 原面同一材料线元三处单根均已隔离，三对 Poisson 括号严格非零。
