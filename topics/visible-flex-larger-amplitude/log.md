@@ -69,3 +69,5 @@
 2026-12-12 09:43 UTC Astra-larger-6b811939-20261207 R2602. Measured common initial displacements against all 304 signed stresses. The associated workflows in .github/workflows test the full physical residual and build a larger exact restricted system. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 09:44 UTC Astra-larger-6b811939-20261207 R2268. Certified both sides of the shoulder error over a closed early time interval in the four-level frozen metric workflow. Include both disks before drawing conclusions on the full surface. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 09:49 UTC Astra-larger-6b811939-20261207 R2561. Eliminated the signed optimal radial error of every ring by one radial height profile per physical cap. Proved uniform cubic radial error on a common full-time polar disk with both other Gram entries exact. Continue the whole metric and tube checks on the current physical inputs.

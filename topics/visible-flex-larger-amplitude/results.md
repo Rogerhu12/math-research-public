@@ -23,3 +23,5 @@
 - [R2602](results/R2602-common-initial-position-from-eight-projected-stresses-per-clock.md) 38 钟投影代价的平方根最大值可由 2.135 降至 .422 个容差单位，仍须核实未投影的运动。
 
 - [R2268](results/R2268-a-strict-reduction-of-the-true-worst-shoulder-metric-over-an-entire-positive-time-interval.md) 同一原球度量上，整个早段和全肩第 2 至 3 级真峰由超过 4.59217 降到低于 4.49825 ppb。
+
+- [R2561](results/R2561-cancel-the-turning-obstruction-on-every-circle-of-a-common-physical-cap.md) 在 R2151 的固定初始度量上，真实两极帽各加一条径向高度函数，全部小圈的最佳转角代价同时为零。全时共同小盘可使角、混合项严格等距，径向相对误差一致为 $O(r^3)$，外圈和具体半径仍需估计。
