@@ -323,3 +323,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.758.** [Quadratic multiplicity on nonzero minors by a second, split interval](results/R57-758.md). 每列同时平移 ηX² 次，整段惰性素数所需公因子对数达到 X³ 量级。在另一段分裂素数处，三个矩阵逐列乘 ℓ 后都满列秩，故被检验的替换子式确实有非零项。
 
 - **R57.759.** [Bounded common sampling by a fixed matrix recurrence, with a nonzero split certificate](results/R57-759.md). 只用有界多个共同下标即可同时精确恢复整段惰性素数的原检验，系数向量满足固定的一阶矩阵递推。另一处分裂素数保证原矩阵和两个替换矩阵均有非零子式。
+
+- **R57.760.** [All denominator layers of the corrected primitive by a vanishing sum over each wild orbit](results/R57-760.md). 按第一次 p 同源分组，每组 p 个留数之和精确为零。利用该消去和不同理想，证明校正后的 CJ 每一层首分母的准确位置和首位，包括任意高的 p 幂共振。
