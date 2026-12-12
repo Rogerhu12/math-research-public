@@ -32,10 +32,11 @@
 
 - [R2609](results/R2609-exact-meridian-speed-by-a-pointwise-horizontal-image-change-and-arclength-registration.md) R2151 整时实物水平变形和弧长回配精确保持经度线速度。每根半子午线的标量解唯一，回配位移 <1.29e−7。全时管径只需另外两条加权导数界。
 
-- [R2758](results/R2758-two-joint-refinements-strictly-lower-the-continuous-peak-on-the-same-closed-interval.md) 同一 B 初面在 [5/8,31/48] 同时加密空间和时间两次，真最大值依次 >566.448、(321.785,557)、(.78190,10.3) ppb。末层的四次到八次也有真下降。
 
 - [R2691](results/R2691-two-actual-normal-field-corrections-leave-the-late-b-contacts-essentially-stationary-at-first-order.md) 原 B 的 .972、1 两钟逐点优化法向一阶项降幅极小，投回真实位置后全量步增加谱峰。
 
 - [R2762](results/R2762-three-successive-decreases-from-the-quartic-over-the-two-original-interior-peaks.md) 第一档 8、13 两段并集上的真最大值从四次到八次、十六次、有理钟连续三次严格降低。八次早段 <.787 ppm，后段 <.931 ppm。
 
 - [R2766](results/R2766-a-common-curvature-neighborhood-at-three-fine-physical-clocks.md) R2634 的 .015225383132953851、.972、1 三个实物姿态都有严格管径，且共享一组二喷扰动余量。.972 用 R2663 优化前的姿态。
+
+- [R2758](results/R2758-two-joint-refinements-strictly-lower-the-continuous-peak-on-the-same-closed-interval.md) 同一 B 初面在 [5/8,31/48] 同时加密空间和时间两次，真最大值依次 >566.448、(321.785,557)、(.78190,10.3) ppb。末层的四次到八次也有真下降。
