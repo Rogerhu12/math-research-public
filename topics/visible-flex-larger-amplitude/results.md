@@ -63,3 +63,5 @@
 - [R2267](results/R2267-two-further-oblique-position-refinements-on-the-same-redesigned-sphere.md) 同一 R2243 初面上斜坐标更新三步，88 钟独立峰依次 1.432178、1.405800、1.409896 ppb。限导数版全域 <.999 ppm，两版整时法管 >.33079。
 
 - [R2266](results/R2266-three-position-resolutions-on-the-first-curvature-constrained-initial-surface.md) 固定 R2230 第 0 张新初面，十六正钟实测 .659757→.467831→.410801 ppb，三层最坏同在 .31640625。末时 .099680 ppb，曲率峰均 <3.014074。
+
+- [R2270](results/R2270-simultaneous-physical-waves-using-a-common-material-phase-and-moving-normal-heights.md) 共同相位波可以在同一材料区任意有限叠加，正曲率亦可。以横向第二型比选各时振幅，消去两两混频和一阶慢变项，误差 O(ε^{5/4})，初面随设计改变。
