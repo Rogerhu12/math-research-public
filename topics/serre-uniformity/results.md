@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-odd-pole-ideal-with-the-exact-multiplicities-and-simultaneous-class-orders**](results/R2119-the-odd-pole-ideal-with-the-exact-multiplicities-and-simultaneous-class-orders.md) 已证明。非整点在 K(μ_p) 的最大实子域内，可对每个极点统一选一处上方素理想。保留实际重数 −v_q(j)/p 后，其乘积在 ω ε_K 整 p 进类群分量严格为零。所有奇角子域上相反理想的共轭生成群阶同时整除只由 p 与子域次数决定的显式整数。
+
 - [**R2119-all-odd-angular-regulators-and-their-exact-order-class-number-factors**](results/R2119-all-odd-angular-regulators-and-their-exact-order-class-number-factors.md) 已证明。整点实际坐标差构成的单位格在每个奇旋转角都满秩，首野权上 p 饱和。所有精确阶角的相对类数因子几何均值同时 ≫ε (pD)^{1/2−ε}/(pH)。类数大于一且 H≤p^{2+o(1)} 时每项均 ≥p^{1/6+δ}，全域相对类数至少 p^{(1/12+δ/3)p}。
 
 - [**R2119-the-exact-count-over-fixed-inertias-and-the-affine-correction-at-depth-one**](results/R2119-the-exact-count-over-fixed-inertias-and-the-affine-correction-at-depth-one.md) 已证明。任意层固定可行极点惯性后，允许首位为零的精确歧义数为指定类群核的阶乘 1 或 p。首层另给出含全部不可见首位的精确公式，区分普通虚单位能否单独校正 p 处规范。

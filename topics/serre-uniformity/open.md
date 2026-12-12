@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-odd-pole-ideal-with-the-exact-multiplicities-and-simultaneous-class-orders**](results/R2119-the-odd-pole-ideal-with-the-exact-multiplicities-and-simultaneous-class-orders.md) 已证明。非整点在 K(μ_p) 的最大实子域内，可对每个极点统一选一处上方素理想。保留实际重数 −v_q(j)/p 后，其乘积在 ω ε_K 整 p 进类群分量严格为零。所有奇角子域上相反理想的共轭生成群阶同时整除只由 p 与子域次数决定的显式整数。
+
+这把非整点的真实重数接入全局类群，仍允许一切投影均主化。需要保留这些主元在本身素点的完整同余与实对数。 把奇角除子算子与同一点的实对数矩阵联立，研究不依赖极点位置的精确射线条件。
+
 [**R2119-all-odd-angular-regulators-and-their-exact-order-class-number-factors**](results/R2119-all-odd-angular-regulators-and-their-exact-order-class-number-factors.md) 已证明。整点实际坐标差构成的单位格在每个奇旋转角都满秩，首野权上 p 饱和。所有精确阶角的相对类数因子几何均值同时 ≫ε (pD)^{1/2−ε}/(pH)。类数大于一且 H≤p^{2+o(1)} 时每项均 ≥p^{1/6+δ}，全域相对类数至少 p^{(1/12+δ/3)p}。
 
 这是对实际整点的统一必要条件。相对类数理论上可以很大，仍需证明椭圆单位格不能同时有这些指数，或导出更小的高度上界。 比较实际角单位格与圆单位格的共同指数、同余和不可见方向，处理高度未达近二次的剩余类以及非整点。
