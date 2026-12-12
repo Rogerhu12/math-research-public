@@ -389,7 +389,7 @@
 
 - R940 已证明 [三维经速投影](results/R940-an-exact-radial-metric-projection-for-the-cartesian-disks-preserving-both-jets.md) 保真盘两端二喷，全钟原地解径向系数。余|A|+B²/ε≤ε与整管，已接实控联解。
 
-- R940 [两端物理弦及内距窗的全查](results/R940-the-entire-two-mark-material-condition-can-be-searched-by-overlapping-intrinsic-windows-on-both-physical-endpoints.md)。3288330对/端细网最大2.02790088（门2.12992937），24改物粗格最高2.12407369且焦1.17135。另六步真物半差2.07206245，10242点再缩端路至7.02219270，窗尚差.02545568。
+- R940 [两端物理弦及内距窗的全查](results/R940-the-entire-two-mark-material-condition-can-be-searched-by-overlapping-intrinsic-windows-on-both-physical-endpoints.md)。3288330对/端细网最大2.02790088（门2.12992937），24改物粗格最高2.12407369且焦1.17135。另六步真物半差2.07206245，10242点再缩端路至7.02219270，窗尚差.02545568。另三标两签2.12901446、距门.00091491，六条有限距离必要窗过。
 
 - R940 [两姿球面应力、共渐近方向与时间重根](results/R940-simultaneous-asymptotic-directions-locate-the-loss-of-ellipticity-for-a-common-spherical-metric.md)。无共同渐近给两姿全局满射；精确同g混号球每对必有共渐近，每个光滑时刻至少一个方向兼零法率时间导。
 
@@ -418,3 +418,5 @@
 - R940 已证明 [非线性局部开](results/R940-nonlinear-local-solvability-for-simultaneous-metric-errors-at-finitely-many-immersions.md) 逃逸且无应力的光滑有限组可严格解附近误差，给H¹⁴初误、H¹¹⁴上界的截断迭代。余实物半径与跨钟同g。
 
 - R940 已证明 [密时的中点应力](results/R940-midpoint-stresses-constrain-every-doubling-and-force-large-inverses-on-smooth-isometric-motions.md) 真弯一般右侧逆必超时频各幂。实际二分有独立应力行，真运动三次载降到五次。按真实弦解这一行与校正平均曲率。
+
+- R940 [总平均曲率的三阶极化与闭球全部光滑应力](results/R940-the-polarized-third-variation-of-total-mean-curvature-tests-every-bending-of-a-closed-sphere.md)。可二阶延拓时三次势在整个弯曲空间的梯度须零。一个腰带静张量可管速度矩，其他独立弯曲方向与同g整闭仍需验证。
