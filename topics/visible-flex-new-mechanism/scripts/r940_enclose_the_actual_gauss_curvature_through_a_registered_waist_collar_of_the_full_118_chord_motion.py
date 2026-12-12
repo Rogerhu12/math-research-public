@@ -175,6 +175,12 @@ def cylinder_certificate(cfg0,root,out,cfg,V,K,n,scale,old):
     for i in range(1,slices):bounds[i]=small*(ratio*i/slices).exp()
     intervals=[(A(0).union(small),'core')]+[(a.union(b),'transition') for a,b in zip(bounds,bounds[1:])]
     factors=[radial_factors(v,span,small,large,name) for v,name in intervals]
+    chord_radii=None
+    if cfg0.get('actual_per_chord'):
+        table=json.loads((root/'actual-continuous-mirror-calibrations.json').read_text())
+        if [q['chord'] for q in table]!=list(range(len(cfg['breakpoints'])-1)):raise ValueError('different corrected time partition')
+        chord_radii=[(A('.298721')*A(q['reach_loss_factor'])).upper() for q in table]
+        assert max(chord_radii)<A('.298925')
     height_factor=radial_factors(small,span,small,large,'core')
     R=A(cfg0['local_original_radius']);eps=A(cfg0['local_relative_metric'])
     f=A(old['absolute_log_scale_bound']).upper().exp()
@@ -191,7 +197,26 @@ def cylinder_certificate(cfg0,root,out,cfg,V,K,n,scale,old):
             left=angular_box(rows[t],angle,cfg['h']);right=angular_box(rows[t+1],angle,cfg['h'])
             for k,F in enumerate(factors):
                 w0=world_box(left,F);w1=world_box(right,F)
-                failure=checked_patch(merged(w0,w1),R,eps)
+                required=chord_radii[t] if chord_radii is not None else R
+                failure=checked_patch(merged(w0,w1),required,eps)
+                def time_check(x,y,room):
+                    verdict=checked_patch(merged(x,y),required,eps)
+                    if not verdict or not room:return verdict
+                    mid=[[(s+t)/2 for s,t in zip(a,b)] for a,b in zip(x,y)]
+                    return time_check(x,mid,room-1) or time_check(mid,y,room-1)
+                if failure and cfg0.get('time_depth',0):
+                    failure=time_check(w0,w1,cfg0['time_depth'])
+                if failure and cfg0.get('local_radial_depth',0):
+                    vl,vh=intervals[k][0].lower(),intervals[k][0].upper()
+                    zone=intervals[k][1]
+                    def refine_radial(vl,vh,remaining):
+                        sf=radial_factors(vl.union(vh),span,small,large,zone)
+                        a0=world_box(left,sf);b0=world_box(right,sf)
+                        res=time_check(a0,b0,cfg0.get('time_depth',0))
+                        if not res or not remaining:return res
+                        vm=(vl+vh)/2
+                        return refine_radial(vl,vm,remaining-1) or refine_radial(vm,vh,remaining-1)
+                    failure=refine_radial(vl,vh,cfg0['local_radial_depth'])
                 if not failure and t==0 and not src.dot(w0[0],w0[0])<radius0**2:
                     failure='initial diameter'
                 if failure:
