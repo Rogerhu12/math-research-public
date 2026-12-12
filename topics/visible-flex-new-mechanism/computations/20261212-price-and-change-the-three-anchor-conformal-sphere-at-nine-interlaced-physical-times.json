@@ -1,0 +1,20 @@
+{
+  "clocks": 5,
+  "order": 64,
+  "steps": 2,
+  "work_mesh": 3,
+  "work_sites": 2,
+  "verify_meshes": [
+    3,
+    4,
+    5
+  ],
+  "verify_sites": 3,
+  "difference": 0.00003,
+  "radius": 0.012,
+  "coefficient_limit": 0.092,
+  "geometry_order": 28,
+  "triangle_level": 3,
+  "triangle_count": 52000,
+  "triangle_neighbors": 64
+}
