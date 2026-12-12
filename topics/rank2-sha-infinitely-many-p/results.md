@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2676（The complete companion Selmer group at a fully exceptional prime and the exact gluing of the two Heegner quotients）**。正密度新 $q$ 的 $B$ Frobenius 为 $1+p\bmod p^2$，旧点全标记。双半约化、局部范数与联合同源给出 $B(F')$ 整个通常主部为零，整点格分裂。真双源商本原与增广分支分别同余 $-\Theta,+\Theta$，分母障碍恰旧无平方理想模 $p$。深旧角轴全部原始与新非平凡混合角色有精确 $d/2$ 赋值与三项真非零。[完整证明](results/R2676-the-complete-companion-selmer-group-at-a-fully-exceptional-prime-and-the-exact-gluing-of-the-two-heegner-quotients.md)。
+
 - **R2675（A single cubed-conductor sign selects the positive mixed branch that retains the original first derivative）**。共同 $[90]$ 相消后 $F=c_p Z^2$，$Z=U_C U_V^*$。任一导子 $p^3$ 真角即定所有层的校准符号。正谱 $c_p(Z\pm Z^*)^2$ 除谱差后，一支恒零质量，一支保留 $-4c_p Z'(0)^2$。剩余和特征零首阶取向相异恰当 $\lambda-\operatorname{ord}_0 U_C$ 奇。[完整证明](results/R2675-a-single-cubed-conductor-sign-selects-the-positive-mixed-branch-that-retains-the-original-first-derivative.md)。
 
 - **R2674（Exact central valuations at every depth and the full trace kernel in a deeply ramified cyclic block）**。任意长度循环 $p^n$ 真扩域，各全支撑满阶选择及每条阶 $p^i$ 分支精确 $v_p(L_{\rm alg})=s/\varphi(p^i)$，$s=\dim\operatorname{Sel}_p$。逐项算 Néron、整格对偶、双边扭点、分歧惯性分支及同源，证明所有忠实迹簇和全迹簇零秩 $p$-BSD 及全 $\Sha[p^\infty]=0$。整个循环群在 $E(L_i)$ 的原主部与各模 Selmer 上平凡。可嵌进 R2670 共同塔。非平凡因子总阶 $is$，有限约化增长 $if$，差 $i(R+d)$ 中的 $d$ 由额外临界处 Tamagawa 补足。[完整证明](results/R2674-exact-central-valuations-at-every-depth-and-the-full-trace-kernel-in-a-deeply-ramified-cyclic-block.md)。
