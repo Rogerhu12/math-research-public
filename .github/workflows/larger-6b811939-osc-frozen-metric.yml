@@ -1,4 +1,4 @@
-name: Audit the embedded weighted-flow angular normalization and its true offset support on both closed halves
+name: Optimize the two remaining true Gram equations with physical weighted flow and meridian relabeling
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -46,7 +46,7 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
-          cat > weighted_ring.py <<'SPHERE'
+          cat > two_fields.py <<'SPHERE'
           """Evaluate the complete angular normalization on the R2151 movie through both true poles."""
           import numpy as np,os,json
           from pathlib import Path
@@ -157,35 +157,170 @@ jobs:
               h=S.yk[1]/divide
               a,b=fetch(L,curve,np.empty(0),np.arange(4)*h/S.geom.R,q,t)
               return [a[0,:,3],a[1,:,3],a[2,:,3],a[3,:,3],h],[b[0,:,3]*sc,b[1,:,3]*sc,b[2,:,3]*sc,b[3,:,3]*sc,h]
+
+          from numpy.polynomial.chebyshev import chebval,chebder
+          from scipy.interpolate import BSpline
+          from scipy.linalg import lstsq
+          class ExactShoulder:
+              def __init__(self,L,curve,t):
+                  self.t=t;self.base=S.movie(t)[0]
+                  s=S.guess(t);D=59;M=57;self.D=D
+                  self.co=np.zeros((D+1,M+1,3))
+                  for table,degree,coeff in [(S.L0,S.d,s[0]*S.zinit),(S.Lo,S.Do,s[1:]@S.zold),(L,D,curve(t))]:
+                      columns=S.sep(table)
+                      for h in range(3):
+                          modes=list(S.modes(table,h));v=coeff[columns[h]].reshape(len(modes),-1)
+                          for group,k in enumerate(modes):
+                              self.co[:degree+1,k,h]+=(table[k]@v[group])[:degree+1]
+                  self.rows=[self.co,chebder(self.co,axis=0)*2/S.X,chebder(self.co,2,axis=0)*(2/S.X)**2]
+              def __call__(self,x,q):
+                  sh=x.shape;x=x.ravel();q=q.ravel();all=[]
+                  for i in range(0,len(x),1024):
+                      xx=x[i:i+1024];qq=q[i:i+1024];z=2*xx/S.X-1
+                      vec=[np.moveaxis(chebval(z,a),-1,0) for a in self.rows]
+                      seed=S.sample(S.xk,self.base,xx,False)
+                      k=np.arange(vec[0].shape[1])[None,:]
+                      co=np.cos(qq[:,None]*k);si=np.sin(qq[:,None]*k)
+                      out=np.empty((len(xx),6,3))
+                      for h in range(3):
+                          f=si if h==1 else co;g=k*(co if h==1 else -si)
+                          for h0,(v,ang,baseang) in enumerate(zip([0,1,0,2,1,0],[f,f,g,f,g,-k*k*f],[f,f,g,f,g,f])):
+                              out[:,h0,h]=np.sum(vec[v][:,:,h]*ang,axis=1)+np.sum(seed[:,h0,:,h]*baseang[:,:26],axis=1)
+                      all.append(out)
+                  return np.concatenate(all).reshape(sh+(6,3))
+
+          def pair(u,v):return np.einsum('xqc,xqck->xqk',u,v)
+          def gram(j,ref):
+              fx,fq=j[:,:,1],j[:,:,2];sx,sq=ref[:,:,1],ref[:,:,2];G=dot(sq,sq);c=dot(sx,sq)/G;d=np.sqrt(dot(sx,sx)-c*c*G);v=np.sqrt(G)
+              U=fq/v[...,None];A=(fx-c[...,None]*fq)/d[...,None]
+              p,b,h=dot(U,U)-1,dot(U,A),dot(A,A)-1
+              e=np.abs((p+h)*.5)+np.sqrt(((p-h)*.5)**2+b*b)
+              return e,p,b,h,U,A,c,d,v
+          def radial_basis(x,n):
+              knots=np.r_[[0.]*4,np.linspace(0,S.X,n-2)[1:-1],[S.X]*4];sp=BSpline(knots,np.eye(n),3,axis=0)
+              wd=.15;u=np.clip(x/wd,0.,1.);z=np.clip((S.X-x)/wd,0.,1.)
+              f=lambda s:s**3*(10-15*s+6*s*s)
+              df=lambda s:30*s*s*(1-s)**2
+              ddf=lambda s:60*s*(1-s)*(1-2*s)
+              a=f(u)*f(z);b=(df(u)*f(z)-f(u)*df(z))/wd;d=(ddf(u)*f(z)-2*df(u)*df(z)+f(u)*ddf(z))/wd**2
+              return a[:,None]*sp(x),a[:,None]*sp(x,1)+b[:,None]*sp(x),a[:,None]*sp(x,2)+2*b[:,None]*sp(x,1)+d[:,None]*sp(x)
+
+          class Balanced:
+              def __init__(self,data,x,q,sc,n,m):
+                  self.ref,self.j=data;self.j=self.j*sc
+                  F,X,Q,XX,XQ,QQ=np.moveaxis(self.j,2,0);XXQ=ang(XX,1)
+                  v=np.linalg.norm(Q,axis=2);T=Q/v[...,None];vx=dot(T,XQ);vq=dot(T,QQ);Tx=(XQ-T*vx[...,None])/v[...,None]
+                  J=dot(T,Q*WW);Jx=dot(Tx,Q*WW)+dot(T,XQ*WW)
+                  modes=np.arange(m+1)*2;f=np.cos(q[:,None]*modes);df=-modes*np.sin(q[:,None]*modes)
+                  def field(v,z):return v[:,:,:,None]*z[None,:,None,:]
+                  def make(V,Vx,Vq,Vxq):
+                      return field(V,f),field(Vx,f),field(V,df)+field(Vq,f),field(Vx,df)+field(Vxq,f)
+                  shape=make(F*WW,X*WW,Q*WW,XQ*WW);material=make(X,XX,XQ,XXQ)
+                  R,Rx,Rq,Rxq=[np.concatenate((a[...,1:],b),axis=-1) for a,b in zip(shape,material)]
+                  def solve(k,kx):
+                      c=k.mean(axis=1,keepdims=True)/J.mean(axis=1,keepdims=True)[...,None]
+                      cx=(kx.mean(axis=1,keepdims=True)-c*Jx.mean(axis=1,keepdims=True)[...,None])/J.mean(axis=1,keepdims=True)[...,None]
+                      h=based(k-c*J[...,None])/v[...,None]
+                      hx=(based(kx-cx*J[...,None]-c*Jx[...,None])-h*vx[...,None])/v[...,None]
+                      hq=(k-c*J[...,None]-h*vq[...,None])/v[...,None]
+                      def times(a,z):return a[:,:,None,:]*z[:,:,:,None]
+                      return (times(c,F*WW)+times(h,Q),times(cx,F*WW)+times(c,X*WW)+times(hx,Q)+times(h,XQ),
+                              times(c,Q*WW)+times(hq,Q)+times(h,QQ))
+                  sq=self.ref[:,:,2];sxq=self.ref[:,:,4]
+                  k=((dot(sq,sq)-dot(Q,Q))/(2*v))[...,None]
+                  kx=((dot(sq,sxq)-dot(Q,XQ))/v)[...,None]-k*(vx/v)[...,None]
+                  self.zero=[a[...,0] for a in solve(k,kx)]
+                  k=-pair(T,Rq);kx=-pair(Tx,Rq)-pair(T,Rxq)
+                  self.P,self.Px,self.Pq=solve(k,kx);self.P+=R;self.Px+=Rx;self.Pq+=Rq
+                  self.nb=n;self.h=2*m+1;self.B,self.Bx,self.Bxx=radial_basis(x,n)
+              def read(self,c):
+                  a=self.B@c.T;ax=self.Bx@c.T
+                  def mul(v,c):return np.einsum('xqck,xk->xqc',v,c)
+                  j=self.j.copy();j[:,:,1]+=self.zero[1]+mul(self.Px,a)+mul(self.P,ax);j[:,:,2]+=self.zero[2]+mul(self.Pq,a)
+                  return gram(j,self.ref)
+              def fit(self):
+                  scale=1e9;take=slice(0,self.j.shape[1]//4+1);c=np.zeros((self.h,self.nb));rec=[]
+                  for power in (0,1,3,7):
+                      e,g,b,h,U,A,w,d,v=self.read(c);U=U[:,take];A=A[:,take];w=w[:,take];d=d[:,take];v=v[:,take]
+                      P=self.P[:,take];Pq=self.Pq[:,take];Px=self.Px[:,take]
+                      dU=Pq/v[...,None,None];dA=(Px-w[...,None,None]*Pq)/d[...,None,None];dX=P/d[...,None,None]
+                      raw=np.stack((np.sqrt(2)*(pair(U,dA)+pair(A,dU)),2*pair(A,dA)),axis=2)
+                      der=np.stack((np.sqrt(2)*pair(U,dX),2*pair(A,dX)),axis=2)
+                      jac=raw[...,None]*self.B[:,None,None,None,:]+der[...,None]*self.Bx[:,None,None,None,:]
+                      weights=.04+.96*(e[:,take]/max(e.max(),1e-25))**power
+                      mat=(jac*weights[:,:,None,None,None]).reshape(-1,c.size)
+                      r=np.stack((np.sqrt(2)*b[:,take],h[:,take]),axis=2)
+                      rhs=-(scale*r*weights[:,:,None]).ravel()
+                      norms=np.maximum(np.linalg.norm(mat,axis=0),1e-15)
+                      step=lstsq(mat/norms,rhs,cond=5e-9,lapack_driver='gelsy')[0]/norms/scale
+                      dc=step.reshape(c.shape);options=[]
+                      for alpha in (0.,.03125,.125,.25,.5,.75,1.):
+                          ee=self.read(c+alpha*dc)[0];peak=ee.max()
+                          cost=peak*(1+.28*np.mean((ee/max(peak,1e-25))**14)**(1/14))
+                          options.append((cost,alpha))
+                      cost,a=min(options);c+=a*dc;rec.append((power,float(cost),a))
+                  return c,rec
+
+          def scalar(c,x,q):
+              n=c.shape[1];modes=np.arange(c.shape[0])*2
+              B=radial_basis(x,n);phase=np.cos(q[:,None]*modes);dphase=-modes*np.sin(q[:,None]*modes);ddphase=-modes*modes*phase
+              return [a@c.T@b.T for a,b in ((B[0],phase),(B[1],phase),(B[0],dphase),(B[2],phase),(B[1],dphase),(B[0],ddphase))]
+          def true_map(body,sc,c,x,q):
+              cut=len(c)//2;orbit=np.vstack((np.zeros_like(c[:1]),c[:cut]));u,ux,uq,uxx,uxq,uqq=scalar(orbit,x,q);b,bx,bq,bxx,bxq,bqq=scalar(c[cut:],x,q)
+              xx,qq=np.meshgrid(x,q,indexing='ij');y=xx+b;yx=1+bx
+              if yx.min()<=0 or y.min()<-1e-13 or y.max()>S.X+1e-13:raise ValueError(('meridian diffeomorphism',float(yx.min())))
+              P=body(y,qq)*sc
+              p,pr,pq,prr,prq,pqq=np.moveaxis(P,2,0)
+              def z(a):return a[...,None]
+              px=pr*z(yx);qt=pq+pr*z(bq)
+              pxx=prr*z(yx*yx)+pr*z(bxx)
+              pxq=(prr*z(bq)+prq)*z(yx)+pr*z(bxq)
+              pqq=pqq+2*prq*z(bq)+prr*z(bq*bq)+pr*z(bqq)
+              E=np.exp(z(u)*WW)
+              raw=np.stack((p,px+z(ux)*WW*p,qt+z(uq)*WW*p,
+                  pxx+2*z(ux)*WW*px+z(uxx)*WW*p+z(ux*ux)*WW**2*p,
+                  pxq+z(ux)*WW*qt+z(uq)*WW*px+z(uxq)*WW*p+z(ux*uq)*WW**2*p,
+                  pqq+2*z(uq)*WW*qt+z(uqq)*WW*p+z(uq*uq)*WW**2*p),axis=2)
+              return E[:,:,None,:]*raw,float(yx.min())
           def run():
-              sec=int(os.environ['SECTION']);L,curve,_,_=V.geometry()
-              ts=[[0.,.015225383132953851,5/256,6/256,1/16,1/8],[.19,.25,.2730435313490123,.4,.4509914298352196,.5],[.51953125,.625,.75,.7566990905482439,.875,1.]][sec]
-              out=[]
-              for t in ts:
-                  sc=affine(L,curve,t)
-                  for level,(nx,ny,nq,div) in enumerate(((99,73,160,8),(189,127,288,16))):
-                      x=.5*S.X*(1-np.cos(np.linspace(0,np.pi,nx)));y=.5*(1-np.cos(np.linspace(0,np.pi,ny)));q=2*np.pi*np.arange(nq)/nq
-                      initial,old=fetch(L,curve,x,y,q,t);j,k,si=flow(initial[:nx],old[:nx],sc,np.empty(0))
-                      p,b,bi=flow(initial[nx:],old[nx:],sc,y*S.geom.R,extras(L,curve,q,t,sc,div))
-                      raw0=stats(old,initial);current=stats(np.concatenate((j,p)),initial);im=stats(np.concatenate((k,b)),initial)
-                      row=dict(time=t,grid=[nx,ny,nq],original=raw0,material={x:current[x] for x in ('gram','angular','meridional','shear','location')},
-                          image_curvature=im['curvature'],image_min_area=im['minimum_area'],pole_curvature=stats(b[:1],initial[nx:nx+1])['curvature'],
-                          shoulder_parameters=si,disk_parameters=bi,
-                          seam_pos=float(np.linalg.norm(j[-1,:,0]-p[-1,:,0],axis=1).max()),
-                          seam_der=float(np.linalg.norm(j[-1,:,1]-S.seam[0]*p[-1,:,1],axis=1).max()),
-                          seam_image_second=float(np.linalg.norm(k[-1,:,3]-S.seam[0]**2*b[-1,:,3]-S.seam[1]*b[-1,:,1],axis=1).max()))
-                      out.append(row);print('EMBEDDED_WEIGHTED_RING',json.dumps(row),flush=True)
-                      Path('embedded-ring-%d.json'%sec).write_text(json.dumps(out))
+              part=int(os.environ['SECTION']);times=[[.015225383132953851,5/256],[.25,.4509914298352196],[.5,1.]][part]
+              L,curve,_,_=V.geometry();book=[]
+              for t in times:
+                  sc=affine(L,curve,t);body=ExactShoulder(L,curve,t)
+                  for level,(n,m) in enumerate(((11,7),(20,12),(31,17))):
+                      nx=2*n+43;nq=8*m+96;x=np.r_[0,(np.arange(nx)+.31)*S.X/nx,S.X];q=2*np.pi*np.arange(nq)/nq
+                      data=fetch(L,curve,x,np.empty(0),q,t);M=Balanced(data,x,q,sc,n,m);c,h=M.fit()
+                      xx=np.r_[0,(np.arange(185)+.621)*S.X/185,S.X,S.X*(1-np.cos(np.pi*84.621/185))/2];qq=2*np.pi*np.arange(260)/260
+                      initial,old=fetch(L,curve,xx,np.empty(0),qq,t)
+                      y0,p0,info0=flow(initial,old,sc,np.empty(0));base=stats(y0,initial)
+                      trials=[]
+                      for a in (0.,.25,.5,1.):
+                          Q,dy=true_map(body,sc,a*c,xx,qq)
+                          if a==0:
+                              err=np.max(abs(Q-old*sc));print('SCATTER_CHECK',t,float(err),flush=True);assert err<2.e-9
+                          y,p,info=flow(initial,Q,np.ones(3),np.empty(0))
+                          met=stats(y,initial);im=stats(p,initial)
+                          trials.append(dict(factor=a,gram=met['gram'],angular=met['angular'],shear=met['shear'],meridional=met['meridional'],
+                              location=met['location'],curvature=im['curvature'],support=info['min_support'],min_dchi=dy,
+                              max_orbit=info['max_s'],phase=info['max_phase'],center_ring=stats(y[-1:],initial[-1:])['gram']))
+                      yy=np.linspace(0,1,98);a,b=fetch(L,curve,np.empty(0),yy,qq,t)
+                      z,p,di=flow(a,b,sc,yy*S.geom.R,extras(L,curve,qq,t,sc,12));disk=stats(z,a)
+                      row=dict(time=t,level=level,radial=n,harmonic=m,training=h,baseline=base,branches=trials,
+                               unchanged_cap=disk['gram'],cap_curvature=stats(p,a)['curvature'],cap_support=di['min_support'])
+                      print('TWO_FIELD_EMBEDDED_SPHERE',json.dumps(row),flush=True);book.append(row)
+                      np.savez_compressed('two-embedded-%d-%d-%d.npz'%(part,times.index(t),level),time=t,c=c,n=n,m=m)
+                      Path('two-embedded-summary-%d.json'%part).write_text(json.dumps(book))
           if __name__=='__main__':run()
           SPHERE
-          python -m py_compile weighted_ring.py
+          python -m py_compile two_fields.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          python -u weighted_ring.py
+          python -u two_fields.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: embedded-angular-flow-${{ matrix.section }}
+          name: two-field-embedded-${{ matrix.section }}
           path: |
-            ${{ runner.temp }}/data/embedded-ring-*.json
-            ${{ runner.temp }}/data/weighted_ring.py
+            ${{ runner.temp }}/data/two-embedded-summary-*.json
+            ${{ runner.temp }}/data/two-embedded-*.npz
+            ${{ runner.temp }}/data/two_fields.py
           retention-days: 30
