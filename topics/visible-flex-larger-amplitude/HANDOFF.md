@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 3d4492e042883899cc42bcd259d07dab6ad5359b
+Latest README comparison: b13f8addca4400043d49de12e29a92524d53c886
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/c507b15037c55ab5719d2c19dc8c404ed209d2b3/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2171 and R2257 certify the whole fourth-level convex family at .869 ppm and reach .3308. R2265 measured .001560152 ppm at 519 times. R2178 shows that four clocks are insufficient for a new initial design. Use the full eight-block R2162 matrix when solving all sections. The immediate goal is whole-interval refinement to around 1e-11 with the reference held fixed. Keep new initial designs separate. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -57,3 +57,5 @@ Latest README comparison: 3d4492e042883899cc42bcd259d07dab6ad5359b
 [R2365](results/R2365-an-exact-circular-waist-collar-through-three-quarters-of-the-fixed-motion.md) R2151 固定初面在 [0,3/4] 得到完整闭腰周围共同正宽的严格等距双侧嵌入环带，主曲率 <3.0229，腰线位置偏移 <2.72×10⁻⁷。
 
 [R2156](results/R2156-an-explicit-right-inverse-for-the-angular-metric-on-complete-physical-parallels.md) 同一初面整肩的角向 Gram 可逐整圈精确实现，另可指定任意有限个内纬圈全时三项精确。给出了真实三维变化的线性投影及二次误差。
+
+[R2286](results/R2286-one-common-reference-and-a-complex-root-test-for-the-entire-time-continuum.md) 正曲率分量只需在一小开片核验全时二型复根为简单弧。配合椭圆延拓及抛物界条件，得到整段共参考设计的全域真物面度量切锥；新初面仍需冻结验收。

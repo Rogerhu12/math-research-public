@@ -85,3 +85,5 @@
 - [R2365](results/R2365-an-exact-circular-waist-collar-through-three-quarters-of-the-fixed-motion.md) R2151 固定初面在 [0,3/4] 得到完整闭腰周围共同正宽的严格等距双侧嵌入环带，主曲率 <3.0229，腰线位置偏移 <2.72×10⁻⁷。
 
 - [R2156](results/R2156-an-explicit-right-inverse-for-the-angular-metric-on-complete-physical-parallels.md) 同一初面整肩的角向 Gram 可逐整圈精确实现，另可指定任意有限个内纬圈全时三项精确。给出了真实三维变化的线性投影及二次误差。
+
+- [R2286](results/R2286-one-common-reference-and-a-complex-root-test-for-the-entire-time-continuum.md) 正曲率分量只需在一小开片核验全时二型复根为简单弧。配合椭圆延拓及抛物界条件，得到整段共参考设计的全域真物面度量切锥；新初面仍需冻结验收。
