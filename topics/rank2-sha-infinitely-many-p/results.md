@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2499（One exterior prime reads the genuine ordinary central derivative to every prescribed precision）**。真实稳定 CM 塔的中心积分一阶项由预定射线类中一个一次素数的有限域真点平移和给出，有限研究窗全部精度可共用。任一高位非零即全主部有限，单 $r$ 时 $\log q\ll_F(r-1)r^{2n-1}(n+1)\log r$。[完整证明](results/R2499-one-exterior-prime-reads-the-genuine-ordinary-central-derivative-to-every-prescribed-precision.md)。
+
 - **R2498（The full first Heegner derivative as one harmonic quadratic ternary theta series at the study prime itself）**。研究素数 $p$ 对辅助域惰性且 $p\nmid\#E(\mathbf F_{p^2})$ 时，权 $7/2$ 的完整 Hilbert 读数扩展到普通非异常情形。超奇异 Cartan 标记至少 $1-2/(p-1)$ 有非零斜率，各给每个第一层读数无穷多个极大 CM 实现。[完整证明](results/R2498-the-full-first-heegner-derivative-as-one-harmonic-quadratic-ternary-theta-series-at-the-study-prime-itself.md)。
 
 - **R2497（The whole usual primary from the scalar distribution at one arbitrarily high fixed order）**。固定任意一个偶阶 $n\ge d=\dim\mathrm{Sel}_r$，只用全 $n$ 元 Brandt 整数矩的标量赋值逐次分布，无需子集或单位参考，即唯一恢复原通常主部。精度 $2j+1$ 反求长度至少 $j+1$ 的个数。给每步频率差闭式，只有旧块内的二维剩余核贡献。[完整证明](results/R2497-the-whole-usual-primary-from-the-scalar-distribution-at-one-arbitrarily-high-fixed-order.md)。
