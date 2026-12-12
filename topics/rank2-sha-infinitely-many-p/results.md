@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2536（The study place compensates a genuine anti-invariant Brauer value with exact density at both prime types）**。固定两条高斯曲线，以研究 $p$ 的旧点对数原始核逐层标记。支撑限于 $\{p,\ell\}$，在 $p$ 边界为零、在 $\ell$ 取 $1/p^e$ 的真实有理扭子密度恰 $p^{-e(2+\delta_p)}$，两型相同。乘积分布二阶矩无穷恰当窗口中某通常主部有限。[完整证明](results/R2536-the-study-place-compensates-a-genuine-anti-invariant-brauer-value-with-exact-density-at-both-prime-types.md)。
+
 - **R2535（One fixed supersingular fiber, two canonical division sections and the optimal residue degree for every ordinary tangent）**。固定惰性 $q$，所有研究处及层数的准典范点归约在同一有限集。两绝对处给唯一 Frobenius 固定的相容除法截面，其差读真实原导。精度 $r^N$ 所需除法点、原导和混合高度的共同剩余扩张次数精确为 $\operatorname{ord}_{r^N}((-q)^f)$。[完整证明](results/R2535-one-fixed-supersingular-fiber-two-canonical-division-sections-and-the-optimal-residue-degree-for-every-ordinary-tangent.md)。
 
 - **R2534（Dyadic ideal classes of a full Heegner witness at every prime splitting a fixed finite extension）**。从一个完整非零种子造固定 $h,K$，种子分歧处不加标架，合并环导子并调节幂次。每个充分大全裂 $L$ 有 $\Lambda(U_2^hT_L)=2S_{\rm seed}$，给判别式至多 $4\cdot2^hL$ 且赋值不增的新完整见证，$L$ 真分裂且 $[\mathfrak l]=[\mathfrak p_2]^{-h}$。可使 $L$ 同时惰于已有有限串见证。[完整证明](results/R2534-dyadic-ideal-classes-of-a-full-heegner-witness-at-every-prime-splitting-a-fixed-finite-extension.md)。

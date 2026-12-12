@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8696742f8a03ff0c29651809e44ea84e98012852
+最近读过的提交：5834bf9a9e3605ca43d664bd94a037fb5923b8fd
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2534：Dyadic ideal classes of a full Heegner witness at every prime splitting a fixed finite extension
-
-从一个完整非零种子造固定 $h,K$，种子分歧处不加标架，合并环导子并调节幂次。每个充分大全裂 $L$ 有 $\Lambda(U_2^hT_L)=2S_{\rm seed}$，给判别式至多 $4\cdot2^hL$ 且赋值不增的新完整见证，$L$ 真分裂且 $[\mathfrak l]=[\mathfrak p_2]^{-h}$。可使 $L$ 同时惰于已有有限串见证。[完整证明](results/R2534-dyadic-ideal-classes-of-a-full-heegner-witness-at-every-prime-splitting-a-fixed-finite-extension.md)。
-
 ### R2535：One fixed supersingular fiber, two canonical division sections and the optimal residue degree for every ordinary tangent
 
 固定惰性 $q$，所有研究处及层数的准典范点归约在同一有限集。两绝对处给唯一 Frobenius 固定的相容除法截面，其差读真实原导。精度 $r^N$ 所需除法点、原导和混合高度的共同剩余扩张次数精确为 $\operatorname{ord}_{r^N}((-q)^f)$。[完整证明](results/R2535-one-fixed-supersingular-fiber-two-canonical-division-sections-and-the-optimal-residue-degree-for-every-ordinary-tangent.md)。
+
+### R2536：The study place compensates a genuine anti-invariant Brauer value with exact density at both prime types
+
+固定两条高斯曲线，以研究 $p$ 的旧点对数原始核逐层标记。支撑限于 $\{p,\ell\}$，在 $p$ 边界为零、在 $\ell$ 取 $1/p^e$ 的真实有理扭子密度恰 $p^{-e(2+\delta_p)}$，两型相同。乘积分布二阶矩无穷恰当窗口中某通常主部有限。[完整证明](results/R2536-the-study-place-compensates-a-genuine-anti-invariant-brauer-value-with-exact-density-at-both-prime-types.md)。
