@@ -90,17 +90,34 @@ def marker_windows(data,Astar):
         u,sv,_=np.linalg.svd(root[1]@H@root[0])
         S=(u*(sv+1.e-13))@u.T;R=np.linalg.inv(root[1]);U=R@S@R;V=H.T@np.linalg.solve(U,H)
         correction=4*sv[-1] if sg*proof.signs.determinant(C[2])<0 else 0.
-        windows.append(([signs(X-V),signs(Y-U)],correction))
+        windows.append(([signs(X-V),signs(Y-U)],correction,H))
     def add(cuts,x,s):
         actual=[physical.unflatten(x[j,:6]) for j in (0,len(x)-1)]
-        for Ws,corr in windows:
-            bound=2*corr;grad=[]
+        for Ws,corr,H in windows:
+            bound=0.;grad=[]
+            # The reflected-sign correction uses a 6x6 affine block with both lower
+            # matrix tangents. Its hypograph is convex, and the bound agrees at the anchor.
+            zgrad=[np.zeros((3,3)),np.zeros((3,3))]
+            if corr>0:
+                lower=[2*ref[k]-ref[k]@actual[k]@ref[k] for k in range(2)]
+                positive=True
+                for k,L in enumerate(lower):
+                    ev,E=np.linalg.eigh(L);e=E[:,0]
+                    if ev[0]<=1.e-9:
+                        v=ref[k]@e;row=physical.quadratic_rows(v)
+                        cuts.line([((0,len(x)-1)[k],np.r_[row,0.,0.])],0.,False,2*e@ref[k]@e-1.e-9)
+                        positive=False
+                if not positive:continue
+                R0,R1=[square_root(L) for L in lower]
+                left,sv,right=np.linalg.svd(R1@H@R0);small=sv[-1];bound+=4*small
+                for k,v in enumerate((right[-1],left[:,-1])):
+                    y=ref[k]@np.linalg.solve((R0,R1)[k],v)
+                    zgrad[k]=-2*small*np.outer(y,y)
             for k in (0,1):
                 Q=np.linalg.inv(actual[k]);pos,neg=Ws[k];Qs=ref[k]
                 bound+=np.trace((2*Qs-Qs@actual[k]@Qs)@pos)-np.trace(Q@neg)
-                g=-Qs@pos@Qs+Q@neg@Q
-                vals,v=np.linalg.eigh(root[k]@actual[k]@root[k]);direction=root[k]@v[:,-1]
-                bound-=.5*corr*vals[-1];g-=.5*corr*np.outer(direction,direction);grad.append(-dual(g))
+                g=-Qs@pos@Qs+Q@neg@Q+zgrad[k]
+                grad.append(-dual(g))
             value=.09/s-bound;ds=-.09/s**2
             pieces=[(j,np.r_[grad[k],0.,0.]) for k,j in enumerate((0,len(x)-1))]
             rhs=ds*s+sum(grad[k]@x[j,:6] for k,j in enumerate((0,len(x)-1)))-value
@@ -152,7 +169,7 @@ def main():
     _,feet=cert.diameter_lower(K[0]);proof.prepare_diameter()
     q0=physical.law.grid((83,89),.173);pts=physical.law.Basis(q0,*physical.law.SH,0).jets(K[0]/d)[:,0]
     from scipy.spatial import ConvexHull,distance
-    ids=ConvexHull(pts).vertices;v=pts[ids];D=distance.cdist(v,v);rr,cc=np.unravel_index(np.argpartition(D.ravel(),-600)[-600:],D.shape)
+    ids=ConvexHull(pts).vertices;v=pts[ids];D=distance.cdist(v,v);nlong=min(600,D.size);rr,cc=np.unravel_index(np.argpartition(D.ravel(),-nlong)[-nlong:],D.shape)
     chords=np.vstack([v[rr]-v[cc],np.asarray(cert.exact_point(K[0],feet[0]),float)-np.asarray(cert.exact_point(K[0],feet[1]),float)])
     q=np.vstack([physical.EARLY,physical.law.grid((37,41),.313),physical.law.grid((31,37),.547)])
     qcheck=np.vstack([q,physical.law.grid((53,59),.719),physical.law.grid((41,43),.113)])
@@ -200,9 +217,11 @@ def main():
                 preliminary=actual_price(C,qcheck,A,nodes)
                 newcap,Dproof=proof.diameter(K[0],d,cap,Q0,feet,cert,48)
                 chosen,factors=proof.correct_nodes(A,newcap,cap)
-                row=dict(gain=gain,initial_anisotropy=str(axial),initial_matrix=metadata([A[0]])[0],new_diameter=str(newcap),diameter_proof=Dproof,preliminary=preliminary,initial_transfer=bool(chosen is not None))
+                row=dict(gain=gain,initial_anisotropy=str(axial),initial_matrix=metadata([A[0]])[0],new_diameter=str(newcap),diameter_proof=Dproof,preliminary=preliminary,raw_inverse_matrices=metadata(A),initial_transfer=bool(chosen is not None))
                 report['candidates'].append(row);ic=len(report['candidates'])-1
-                if chosen is None:save();continue
+                if chosen is None:
+                    row['unadjusted_endpoint']=proof.endpoint(data,Q0,proof.inverse(A[-1]),newcap)
+                    save();continue
                 exact=proof.endpoint(data,proof.inverse(chosen[0]),proof.inverse(chosen[-1]),newcap)
                 row.update(endpoint=exact,interior_inverse_multipliers=factors)
                 if not exact['valid']:save();continue
