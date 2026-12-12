@@ -1,4 +1,4 @@
-name: Reconstruct an integral tilted height patch of the fixed physical shoulder at its true strain contacts
+name: Fit a sum of actual local Darboux reconstructions across each fixed shoulder
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -13,7 +13,7 @@ jobs:
       matrix:
         section: [0,1,2]
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 240
     env:
       SECTION: ${{ matrix.section }}
       OPENBLAS_NUM_THREADS: '2'
@@ -212,72 +212,123 @@ jobs:
               return dict(grid=[nr,nq],input=before,corrected=after,darboux=float(np.max(abs(residuals))),min_gauss=float((KD/D).min()),
                           max_gauss=float((KD/D).max()),min_vertical_normal_sq=float(gap.min()),rim_changes=jets,
                           position_change=float(np.linalg.norm(field,axis=-1).max())),(y,u,newu,metric)
-          def compact(old,new,metric,y,lamb):
-              r=y[:,None];selection=(y>.54)&(y<.98)
-              pp=old[:,:,0];center=pp[0,0]
-              pos=new[:,:,0]-center
-              active=pos[selection].reshape(-1,3);rhs=(pp-new[:,:,0])[selection].ravel()
+          def nearest_pose(old,new,y):
+              band=(y>.53)&(y<.97)
+              p=old[:,:,0];center=p[0,0];relative=new[:,:,0]-center;active=relative[band].reshape(-1,3)
               A=np.concatenate((np.broadcast_to(np.eye(3),(len(active),3,3)),
-                                np.stack([np.cross(np.eye(3)[i],active) for i in range(3)],axis=2)),axis=2)
-              rigid=np.linalg.lstsq(A.reshape(-1,6),rhs,rcond=1.e-11)[0]
-              R=Rotation.from_rotvec(rigid[3:]).as_matrix()
-              shifted=new.copy();shifted[:,:,0]=pos@R.T+center+rigid[:3];shifted[:,:,1:]=new[:,:,1:]@R.T
-              d=shifted-old
-              v=np.clip((y-.48)/.52,0,1);eta=1-(10*v**3-15*v**4+6*v**5)
-              eta1=-(30*v*v-60*v**3+30*v**4)/.52;eta2=-(60*v-180*v*v+120*v**3)/.52**2
-              # In the polar orthonormal frame Hess(eta)=(eta'',0,eta'/r).
-              delta=d*eta[:,None,None,None]
-              delta[:,:,1]+=eta1[:,None,None]*d[:,:,0]
-              delta[:,:,3]+=2*eta1[:,None,None]*d[:,:,1]+eta2[:,None,None]*d[:,:,0]
-              delta[:,:,4]+=eta1[:,None,None]*d[:,:,2]
-              delta[:,:,5]+=(eta1/np.where(y>0,y,1))[:,None,None]*d[:,:,0]
-              scores=[]
-              for f in ([0.,.125,.25,.5,.75,1.] if lamb is None else [lamb]):
-                  v=old+f*delta;score=measured(v,metric);scores.append((score[0],f,score))
-              _,f,score=min(scores)
-              return dict(amplitude=f,compact_gram=score[0],compact_curvature=score[2],
-                          peak_displacement=float(np.linalg.norm(f*delta[:,:,0],axis=-1).max()),
-                          center_before=measured(old[:1],tuple(x[:1] for x in metric))[0],
-                          center_after=measured((old+f*delta)[:1],tuple(x[:1] for x in metric))[0]),f
+                               np.stack([np.cross(np.eye(3)[i],active) for i in range(3)],axis=2)),axis=2)
+              rhs=(p-new[:,:,0])[band].ravel()
+              move=np.linalg.lstsq(A.reshape(-1,6),rhs,rcond=1.e-12)[0];R=Rotation.from_rotvec(move[3:]).as_matrix()
+              out=new@R.T;out[:,:,0]+=center-center@R.T+move[:3]
+              return out-old
+
+          def ztable(y,m,n):
+              a=S.radial(np.array([0.]),y,m,0,n)[:,1:,1:]
+              R=S.geom.R;return a*np.array([1,R,R,R**2,R**2,R**2])[:,None,None]
+
+          class Patch:
+              def __init__(self,chart,y,delta,rad=12,harm=16):
+                  self.meta=np.array([chart.xc,chart.qc,chart.lx,chart.lq]);self.factor=1.
+                  self.rad,self.harm=rad,harm;self.coeff=np.zeros((harm+1,2,rad,3))
+                  fc=np.fft.rfft(delta@chart.axes.T,axis=1)/delta.shape[1]
+                  for m in range(harm+1):
+                      n=max(3,rad-m//3);a=ztable(y,m,n)
+                      b=np.vstack((a[0],.04*a[1],.001*a[3]));norm=np.maximum(np.linalg.norm(b,axis=0),1.e-17)
+                      f=fc[:,m]*(2 if m else 1.)
+                      for phase,data in enumerate((f.real,-f.imag)):
+                          vals=np.concatenate((data[:,0],.04*data[:,1],.001*data[:,3]))
+                          c=lstsq(b/norm,vals,cond=1.e-11,lapack_driver='gelsy')[0]/norm[:,None]
+                          self.coeff[m,phase,:n]=c
+              def value(self,x,q):
+                  sh=x.shape;x=x.ravel();q=q.ravel()
+                  xc,qc,lx,lq=self.meta;u=(x-xc)/lx;v=(q-qc)/lq;radius=np.hypot(u,v)
+                  active=(radius<1);out=np.zeros((len(x),6,3))
+                  if not np.any(active):return out.reshape(sh+(6,3))
+                  r=radius[active];theta=np.arctan2(v[active],u[active])
+                  d=np.zeros((len(r),6,3))
+                  for m in range(self.harm+1):
+                      n=max(3,self.rad-m//3);a=ztable(r,m,n)
+                      co=np.cos(m*theta);sn=np.sin(m*theta)
+                      for ph,(f,g) in enumerate(((co,-m*sn),(sn,m*co))):
+                          if not m and ph:continue
+                          tr=np.stack((f,f,g,f,g,f))
+                          d+=np.moveaxis((a@self.coeff[m,ph,:n])*tr[...,None],0,1)
+                  w=np.clip((r-.48)/.52,0.,1.)
+                  eta=1-(10*w**3-15*w**4+6*w**5)
+                  e1=-(30*w*w-60*w**3+30*w**4)/.52;e2=-(60*w-180*w*w+120*w**3)/.52**2
+                  z=d*eta[:,None,None]
+                  z[:,1]+=e1[:,None]*d[:,0]
+                  z[:,3]+=2*e1[:,None]*d[:,1]+e2[:,None]*d[:,0]
+                  z[:,4]+=e1[:,None]*d[:,2]
+                  z[:,5]+=(e1/np.where(r>0,r,1.))[:,None]*d[:,0]
+                  p,dr,dt,rr,rt,tt=np.moveaxis(z,1,0)
+                  co=np.cos(theta)[:,None];sn=np.sin(theta)[:,None]
+                  out[active]=np.stack((p,(co*dr-sn*dt)/lx,(sn*dr+co*dt)/lq,
+                      (co*co*rr-2*co*sn*rt+sn*sn*tt)/lx**2,
+                      (co*sn*(rr-tt)+(co*co-sn*sn)*rt)/(lx*lq),
+                      (sn*sn*rr+2*co*sn*rt+co*co*tt)/lq**2),axis=1)
+                  return self.factor*out.reshape(sh+(6,3))
+
+          class Changing:
+              def __init__(self,base):self.base=base;self.patches=[]
+              def __call__(self,x,q):
+                  v=self.base(x,q)
+                  for p in self.patches:v+=p.value(x,q)
+                  return v
+
+          def strain(jets,metric):
+              E,F,G,D=metric;u,v=jets[:,:,1],jets[:,:,2];e,f,g=dot(u,u)-E,dot(u,v)-F,dot(v,v)-G
+              t=(G*e+E*g-2*F*f)/(2*D)
+              return abs(t)+np.sqrt(np.maximum(0,t*t-(e*g-f*f)/D))
+          def grid(nx,nq,shift):
+              def axis(n,vmax):return vmax*np.r_[0,(np.arange(n)+shift)/n,1.]
+              return np.meshgrid(axis(nx,S.X),axis(nq,np.pi/2),indexing='ij')
+          def score(e):
+              m=float(e.max());return m*(1+.4*np.mean((e/max(m,1e-25))**14)**(1/14))
 
           def run():
               global chart
-              sec=int(os.environ['SECTION']);L,curve,_,_=V.geometry()
-              t,xc,qc=[(.015225383132953851,1.3562973,.5139025),(5/256,1.35,.51),(.5,1.35,.51)][sec]
-              initial,now=ExactShoulder(L,curve,0.),ExactShoulder(L,curve,t)
-              # Compare the scattered evaluation against the original two-dimensional pinned operator.
-              xx=np.array([.23,1.42,2.62]);qq=np.array([.19,.64,1.21])
-              O=S.operators((xx,np.array([1.]),qq),L,59,32);gx,gq=np.meshgrid(xx,qq,indexing='ij')
-              val=O.baseline(t)+O.real(curve(t));err=float(np.max(abs(val[:3]-now(gx,gq))))
-              print('SCATTERED_CHECK',err,flush=True);assert err<5e-10
-              xx=np.linspace(.3,2.65,173);qq=np.linspace(.08,1.47,127)
-              G,Q=np.meshgrid(xx,qq,indexing='ij')
-              ini=initial(G,Q);mov=now(G,Q);metric=intrinsic(ini)[0]
-              def map_error(m,metric):
-                  E,F,G,D=metric;u,v=m[:,:,1],m[:,:,2];de,df,dg=dot(u,u)-E,dot(u,v)-F,dot(v,v)-G
-                  h=(G*de+E*dg-2*F*df)/(2*D)
-                  return abs(h)+np.sqrt(np.maximum(0,h*h-(de*dg-df**2)/D))
-              peak=map_error(mov,metric);ind=np.unravel_index(peak.argmax(),peak.shape)
-              if sec>0:xc=float(xx[ind[0]]);qc=float(qq[ind[1]])
-              reports=[]
-              for cut,(lx,lq) in enumerate(((.24,.17),(.42,.25))):
-                  lq=min(lq,.92*qc,.92*(np.pi/2-qc));lx=min(lx,.92*xc,.92*(S.X-xc))
-                  chart=Local(initial,now,xc,qc,lx,lq)
-                  for degree,freq in ((6,5),(11,9),(17,13)):
+              sec=int(os.environ['SECTION']);t=[.015225383132953851,5/256,.5][sec]
+              L,curve,_,_=V.geometry();initial=ExactShoulder(L,curve,0.);field=Changing(ExactShoulder(L,curve,t))
+              x,q=grid(151,107,.27);hx,hq=grid(223,159,.683)
+              O=S.operators((np.array([0.]),np.linspace(0,1,113),np.linspace(0,np.pi/2,137)),L,59,32)
+              j=O.baseline(t)+O.real(curve(t));i=O.baseline(0.)+O.real(curve(0.));cap=measured(j[1:],intrinsic(i[1:])[0])
+              J=field(x,q);G=intrinsic(initial(x,q))[0]
+              H=field(hx,hq);Q=intrinsic(initial(hx,hq))[0]
+              rr=strain(J,G);eh=strain(H,Q)
+              records=[];tried=[];weights=[]
+              for attempt in range(14):
+                  allowed=(x>.12)&(x<S.X-.12)&(q>.035)&(q<np.pi/2-.035)
+                  for a,b,wx,wq in tried:allowed&=((x-a)/(.46*wx))**2+((q-b)/(.46*wq))**2>1
+                  contact=np.unravel_index(np.argmax(np.where(allowed,rr,-1)),rr.shape);xc,qc=x[contact],q[contact]
+                  width=.34 if attempt%2==0 else .48
+                  lx=min(width,.9*xc,.9*(S.X-xc));lq=min(.7*width,.9*qc,.9*(np.pi/2-qc))
+                  tried.append((xc,qc,lx,lq));chart=Local(initial,field,xc,qc,lx,lq)
+                  degree,freq=(9,7) if attempt<7 else (13,10)
+                  try:
                       c,hist=solve(L,curve,t,degree,freq)
-                      audits=[];amp=None
-                      for nr,nq in ((80,112),(151,188)):
-                          info,data=develop(L,curve,t,degree,freq,c,nr,nq)
-                          y,old,new,m=data
-                          report,amp=compact(old,new,m,y,amp)
-                          audits.append(dict(**info,**report))
-                      outside=((G-xc)/lx)**2+((Q-qc)/lq)**2>=1
-                      row=dict(t=t,center=[xc,qc],halfwidths=[lx,lq],level=[degree,freq],iteration=hist,
-                               outside_peak=float(np.max(peak[outside])),original_sample_peak=float(peak.max()),audits=audits)
-                      print('LOCAL_TILTED_DARBOUX',json.dumps(row),flush=True);reports.append(row)
-                      np.savez_compressed('local-tilted-%d-%d-%d.npz'%(sec,cut,degree),coeff=c,
-                                          chart=[xc,qc,lx,lq],degree=degree,frequency=freq,amplitude=amp,axes=chart.axes)
-                      Path('local-tilted-%d.json'%sec).write_text(json.dumps(reports))
+                      info,surf=develop(L,curve,t,degree,freq,c,96,128)
+                  except (ValueError,np.linalg.LinAlgError,FloatingPointError) as e:
+                      print('LOCAL_GRAPH_LEFT',attempt,str(e),flush=True);continue
+                  y,old,new,met=surf
+                  p=Patch(chart,y,nearest_pose(old,new,y))
+                  D=p.value(x,q);DH=p.value(hx,hq)
+                  candidates=[]
+                  for f in (-.5,0.,.0625,.125,.25,.5,.75,1.,1.25):
+                      err=strain(J+f*D,G);candidates.append((score(err),f,err))
+                  _,f,next_r=min(candidates,key=lambda row:row[0])
+                  nexth=strain(H+f*DH,Q);prior=float(eh.max())
+                  stat=dict(index=attempt,center=[float(xc),float(qc)],width=[float(lx),float(lq)],weight=f,exterior_cap=cap,
+                            previous_hold=prior,training=float(next_r.max()),hold=float(nexth.max()),
+                            whole_peak=float(max(nexth.max(),cap[0])),local_input=info['input'],local_raw=info['corrected'],
+                            chart_height=info['min_vertical_normal_sq'],position_size=float(np.max(np.linalg.norm(f*D[:,:,0],axis=-1))))
+                  if f:
+                      p.factor=f;field.patches.append(p);J+=f*D;H+=f*DH;rr=next_r;eh=nexth;weights.append(f)
+                      np.savez_compressed('fixed-contact-field-%d-%02d.npz'%(sec,attempt),time=t,meta=p.meta,coeff=p.coeff,factor=f)
+                  records.append(stat);print('PATCHED_TRUE_SHOULDER',json.dumps(stat),flush=True)
+                  Path('fixed-patched-%d.json'%sec).write_text(json.dumps(records))
+              last=measured(H,Q)
+              print('PHYSICAL_COMPLETE_SHOULDER',t,cap,last,weights,flush=True)
           if __name__=='__main__':run()
           POLAR
           python -m py_compile physical_polar.py
@@ -286,8 +337,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: fixed-local-tilted-${{ matrix.section }}
+          name: fixed-physical-contact-fields-${{ matrix.section }}
           path: |
-            ${{ runner.temp }}/data/local-tilted-*.json
-            ${{ runner.temp }}/data/local-tilted-*.npz
+            ${{ runner.temp }}/data/fixed-patched-*.json
+            ${{ runner.temp }}/data/fixed-contact-field-*.npz
           retention-days: 30
