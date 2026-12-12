@@ -416,3 +416,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 18:17:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 [面积点也反求受力方向](results/R940-focal-direction-concentration-at-area-points-and-roundness-from-one-sided-measure-comparison.md) 纵使焦压无面积密度，疏频尺度归一压力也集中到真极线。任一号在开片被另一号有限倍支配即整片为球。
 
 - 2026-12-12 18:20:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 [每个非球片必付换号代价](results/R940-a-necessary-divergence-law-for-switching-the-pressure-sign-on-every-nonround-patch.md) 设f=面积压力密度×(k²+K)，局部1/(f√log(e+1/f))可积即球片。用跨号点对与整块二次焦亏。
+
+- 2026-12-12 18:26:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 [保留短三次与真接触极限的完整问题链接](notes/2026-12-12-shortened-real-time-cubics-and-the-initial-contact-limit.md)，继续首隙联合纠正和压力签分解。
