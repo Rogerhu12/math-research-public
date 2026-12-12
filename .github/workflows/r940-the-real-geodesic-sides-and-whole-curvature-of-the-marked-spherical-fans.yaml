@@ -1,0 +1,84 @@
+name: Refit the complete marked spherical triangulation using physical geodesics and curvature
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261212-the-true-geodesic-sides-and-radial-curvatures-on-both-complete-spherical-disks.json
+permissions:
+  actions: read
+  contents: read
+jobs:
+  geometry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/r940-targeted-continuous-contact-cell-refinement-for-the-seven-step-sphere.yaml
+            /topics/visible-flex-new-mechanism/computations/20261212-the-true-geodesic-sides-and-radial-curvatures-on-both-complete-spherical-disks.json
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_positive_common_parallel_of_the_changed_full_tensor_sphere_at_all_material_and_physical_times.py
+      - name: Restore the recorded scientific dependency paths
+        shell: bash
+        run: |
+          python - <<'PY' | git sparse-checkout set --no-cone --stdin
+          from pathlib import Path
+          manifest = '.github/workflows/r940-targeted-continuous-contact-cell-refinement-for-the-seven-step-sphere.yaml'
+          paths = {line.strip() for line in Path(manifest).read_text().splitlines() if line.strip().startswith('/topics/visible-flex-new-mechanism/')}
+          paths.update(["/topics/visible-flex-new-mechanism/scripts/r940_rebuild_the_entire_changed_spherical_registration_from_actual_geodesic_edges_and_jacobi_fans.py","/topics/visible-flex-new-mechanism/scripts/r940_short_geodesic_shooting_and_jacobi_fields_on_raw_physical_spherical_rays.py","/topics/visible-flex-new-mechanism/scripts/r940_price_all_four_physical_layers_in_geometric_ray_coordinates_and_isolate_the_actual_focal_peaks.py","/topics/visible-flex-new-mechanism/scripts/r940_certify_the_actual_six_material_witnesses_of_the_fourth_spherical_shape_and_its_nine_layer_full_positive_clock.py","/topics/visible-flex-new-mechanism/scripts/r940_register_the_entire_changed_spherical_movie_by_smooth_landmark_fields_and_positive_maps_fixing_the_three_true_marks.py","/topics/visible-flex-new-mechanism/scripts/r940_select_actual_triangles_by_all_three_intrinsic_distances_and_change_both_worlds_along_their_competing_geodesics.py","/topics/visible-flex-new-mechanism/scripts/r940_enclose_all_three_intrinsic_sides_at_both_ends_of_the_three_layer_focal_repaired_sphere.py","/topics/visible-flex-new-mechanism/scripts/r940_certify_the_new_initial_diameter_both_geometric_marks_and_three_layer_bridge_by_propagating_the_actual_parent_mesh.py","/topics/visible-flex-new-mechanism/scripts/r940_lower_bound_the_true_marked_spherical_intrinsic_distance_by_a_global_calibration_on_a_projecting_triangle_sphere.py","/topics/visible-flex-new-mechanism/scripts/r940_enclose_both_changed_spherical_triangles_their_true_initial_diameter_and_a_normal_tube_between_the_physical_endpoints.py","/topics/visible-flex-new-mechanism/scripts/r940_remove_the_independent_focal_contacts_of_the_changed_three_mark_sphere_with_time_localized_world_fields.py","/topics/visible-flex-new-mechanism/scripts/r940_repair_the_changed_three_marked_spheres_and_relax_the_actual_material_nodes_of_every_competing_intrinsic_path.py","/topics/visible-flex-new-mechanism/scripts/r940_change_both_physical_spheres_and_their_competing_marked_routes_while_recomputing_the_initial_diameter.py","/topics/visible-flex-new-mechanism/scripts/r940_release_a_third_true_material_point_after_the_physical_chord_and_distance_shortcuts_change.py","/topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_spherical_chord_and_its_competing_intrinsic_shortcuts_by_smooth_ambient_fields.py","/topics/visible-flex-new-mechanism/scripts/r940_match_all_endpoint_pairs_by_their_intrinsic_intervals_and_move_the_endpoint_conformally.py","/topics/visible-flex-new-mechanism/scripts/r940_tabulate_both_actual_complementary_disk_area_coordinates_and_smooth_the_protected_arc_clocks.py","/topics/visible-flex-new-mechanism/scripts/r940_recover_the_actual_material_shear_on_both_complete_marked_spherical_disks.py","/topics/visible-flex-new-mechanism/scripts/r940_construct_an_arclength_registered_material_circle_through_all_actual_marks_of_the_certified_two_step_sphere.py","/topics/visible-flex-new-mechanism/scripts/r940_repair_the_true_space_time_focal_contacts_on_the_sphere_with_coupled_physical_folds_and_positive_latitude_changes.py","/topics/visible-flex-new-mechanism/scripts/r940_couple_positive_axial_latitude_changes_to_true_fold_motion_of_the_released_two_endpoint_sphere.py","/topics/visible-flex-new-mechanism/scripts/r940_jointly_release_the_initial_diameter_and_both_ends_of_the_high_degree_fold_corrected_spherical_movie.py","/topics/visible-flex-new-mechanism/scripts/r940_move_the_entire_sphere_by_a_spectrally_resolved_normal_speed_at_every_parabolic_fold.py","/topics/visible-flex-new-mechanism/scripts/r940_jointly_move_the_normal_loop_sphere_using_its_positive_gauss_mass_the_frozen_full_tensor_and_both_true_marked_witnesses.py","/topics/visible-flex-new-mechanism/scripts/r940_certify_the_marked_endpoints_and_actual_normal_tube_after_two_global_normal_circulation_steps.py","/topics/visible-flex-new-mechanism/scripts/r940_vary_the_actual_spherical_normal_field_against_closed_polar_metric_circulations_and_the_initial_registered_tensor.py","/topics/visible-flex-new-mechanism/scripts/r940_move_the_actual_registered_strain_of_both_opposite_gauss_sheets_with_an_area_neutral_prescribed_second_jet.py","/topics/visible-flex-new-mechanism/scripts/r940_make_a_continuous_area_neutral_two_sheet_physical_change_on_the_certified_six_step_spherical_movie.py","/topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_normal_tube_of_the_nine_profile_hersch_world_with_exact_degree_eight_time_controls.py","/topics/visible-flex-new-mechanism/scripts/r940_enclose_the_real_first_variation_integrals_and_second_time_derivatives_of_the_quartic_spherical_steiner_offsets.py","/topics/visible-flex-new-mechanism/scripts/r940_certify_the_remaining_spherical_tube_cells_with_correlated_second_order_physical_parallel_offsets.py","/topics/visible-flex-new-mechanism/scripts/r940_enclose_explicit_stereographic_gauss_inverses_and_the_finite_area_capacity_of_two_true_physical_sheets.py","/topics/visible-flex-new-mechanism/scripts/r940_move_the_physical_sixth_degree_sphere_on_an_exact_gauss_support_area_level_and_reprice_the_entire_material_metric.py","/topics/visible-flex-new-mechanism/scripts/r940_locate_two_unexposed_physical_gauss_sheets_on_the_sixth_degree_sphere_and_move_them_on_the_same_linear_area_level.py","/topics/visible-flex-new-mechanism/scripts/r940_certify_actual_opposite_interior_gauss_inverses_and_a_nonzero_area_correction_on_the_terminal_sphere.py","/topics/visible-flex-new-mechanism/scripts/r940_certify_the_true_inverse_material_witnesses_and_the_physical_tube_of_the_joined_five_hersch_spheres.py","/topics/visible-flex-new-mechanism/scripts/r940_solve_the_covariant_relative_power_center_and_its_actual_material_metric_loads_on_the_sphere.py","/topics/visible-flex-new-mechanism/scripts/r940_change_a_thick_spherical_movie_and_one_global_positive_tensor_built_from_its_actual_pullback_metrics.py","/.github/workflows/r940-targeted-continuous-contact-cell-refinement-for-the-seven-step-sphere.yaml","/topics/visible-flex-new-mechanism/computations/20261212-the-true-geodesic-sides-and-radial-curvatures-on-both-complete-spherical-disks.json","/topics/visible-flex-new-mechanism/scripts/r940_certify_the_positive_common_parallel_of_the_changed_full_tensor_sphere_at_all_material_and_physical_times.py"])
+          for path in sorted(paths):
+              print(path)
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install scientific and directed arithmetic
+        run: |
+          python -m pip install --only-binary=:all: numpy scipy numba python-flint clarabel
+      - name: Restore the four fixed physical inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          restore() {
+            id="$1"
+            expected="$2"
+            target="$3"
+            temp="$(mktemp)"
+            mkdir -p "$target"
+            for delay in 0 75 150 300 600 900 1200 1800; do
+              sleep "$delay"
+              if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/$id/zip" > "$temp"; then
+                echo "$expected  $temp" | sha256sum -c -
+                unzip -q "$temp" -d "$target"
+                rm -f "$temp"
+                return 0
+              fi
+            done
+            rm -f "$temp"
+            return 1
+          }
+          restore 16511705355 d752eed45fc44d6cb89f8c891364c83f0b47aa60eab28a5b7f4947c4172a325a parent/raw
+          restore 16513111265 81ea23dc816e7a93e85fc47385816f5371c1a766f1f2b9e7573cf12b39a94e7d parent/balanced
+          restore 16570061301 f22a1a9e1d4adfaa94e8d5ad342054cdd64472a833e7bb28a63c2d1821335154 parent/physical-offset
+          restore 16580731103 7036c706f70c1fe833510e72617991909d10180186989810ca146bbdd569a52f parent/six-more-steps
+          restore 16584049866 e5e467f22a5da3572574c88d2d1c928fd931ef532a1eb7cb6d087c436ad4e310 parent/two-gauss-sheets
+          restore 16582677104 138f70d7d320ae6776c20a694b5459f54a2b048ac96506e164e666ff3abde61d parent/original-six-step-geometry
+          restore 16589516055 2b9a07011ccd83402a7c1836f96d085a04b24a67e5e14df0f5920652d209bc3b parent/changed-normal-world
+          restore 16596992455 09c5a19409a3d6b6324a6ed06846b47ce811dac35a7e0382e879fd47e77e25f7 parent/three-real-marks
+          restore 16600230875 57aa7c8f56296d8341146d995cd07b5127b5174a3421f91650c5b71ae781c942 parent/exhaustive-chords
+          restore 16602685030 4bae9c2d0a459f4d0b3a93653189c18bca72c9862db714d8aed220fe198c20ef parent/changed-shortcuts
+          restore 16603126598 be5d6132b5e60d034b4e5706d11d3c267e8b8c768fbf9937c1361117c7b679ee parent/three-released-labels
+          restore 16603263671 049d0141a519cf1cd045f1f5492b5eca6989c8efd2a986933f953f429dfbb46b parent/two-physical-endpoints
+          restore 16604348841 524dc1244e88db062e216e59310e847938b35b0793d64dd45f73eb371c371af0 parent/six-recurved-routes
+          restore 16605490060 f9e640c97ad5906aa0f72033b78e0012cb74235c1843dbbd301d454036679b70 parent/real-focal-repair
+          restore 16605710799 8392bd8c257f412fd5a9600a3b7e802c245ec4b0dced15da372416f13330128e parent/three-layer-reach-and-diameter
+          restore 16606220717 e0a8baa2ff71017f499fc77019ccc4b22c9ee8f37b28d9a2787097adc7f69a5a parent/fourth-layer-with-three-distance-images
+          restore 16605459264 c7c1628d95c56c19ff3893017370f9b8d243459c94e16921ca439c7b0fbce9e9 parent/whole-positive-material-clock
+          restore 16607280988 5291978e78ebfcf82d8b77b8fb838aa2b1817413697eef8156cc3366226ac006 parent/fifth-physical-distance-shape
+      - name: Rebuild the real geodesic fans and refit all movable material vertices
+        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_rebuild_the_entire_changed_spherical_registration_from_actual_geodesic_edges_and_jacobi_fans.py topics/visible-flex-new-mechanism/computations/20261212-the-true-geodesic-sides-and-radial-curvatures-on-both-complete-spherical-disks.json parent report
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-physical-geodesic-fans-and-continuous-corrected-vertex-clock
+          path: report/
