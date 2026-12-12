@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：cf3c251510cddcf94820bfbd26c378c48a847bf3。
+最近读过 README 的提交：52139d3e977aa79326c3376b4725e0a88806f3c8。
 
 ## 近期已证明
+
+- [**R2119-a-split-trace-form-and-a-linear-ordinary-discriminant-test**](results/R2119-a-split-trace-form-and-a-linear-ordinary-discriminant-test.md) 已证明。普通 CM 迹的导数为权 2p+3/2 的四级加空间尖点形式，判别式只需 D≤p。故惰性一阶核强迫所有普通迹消失对每个 p>37 成立。
 
 - [**R2119-strict-separation-of-the-ternary-and-quartic-radicals-at-transition**](results/R2119-strict-separation-of-the-ternary-and-quartic-radicals-at-transition.md) 已证明。非立方任意分母，VT≤P^(2+b) 迫 T≤P^(1−c)、V≥P^(1+c)。每个非 M 系数 r 均有 T≤r^(4/3)P^(2/3−c)，只有三个非 M 域则 T≤P^(7/9−c)。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-one-gaussian-test-and-the-odd-triple-width-radical**](results/R2119-one-gaussian-test-and-the-odd-triple-width-radical.md) 已证明。奇阶极点令二挠符号独立，单个 Gaussian 素数检验给 dT^(1−2η)≫P^(4−ε)，任意非立方 VT·O₃^δ 严格超二次。
 
-- [**R2119-strict-quadratic-growth-of-the-binary-discriminant-times-the-ternary-radical**](results/R2119-strict-quadratic-growth-of-the-binary-discriminant-times-the-ternary-radical.md) 已证明。对任意非立方 j，一切实际异常素数完整层数之积 P 均满足 d₂T≍VOT≫P^(2+b)，b 绝对正。整 j 时即 VT，无商域数目、深度占比或类数限制。用两个三循环素数补齐二挠符号。
-
 ## 当前缺口和工作文件
 
-纯三次分歧根基 T 仍可能在 P 的两个正幂之间，V 主导时如何防止多场并存未知。
+惰性与普通迹都已是同权线性范围的有限检测，尚需证明二者共同消失迫使 f 为零。
 
-用二面体诱导的次凸界与小导子符号的同时控制缩小过渡区间。
+在同一半整权空间比较两张迹映射的 Hecke 特征子空间与核。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。各素数塔在阿贝尔闭包上已完全分离，指数已归为实际非裂深度乘积的欧拉函数公式。须排除该乘积无界，尤其是单个大素数的情形。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。最近一次断线时仿射提升分裂与迹秩定理已远程快进提交，部分克隆恢复后已同步。
