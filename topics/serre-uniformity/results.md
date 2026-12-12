@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-three-distinct-moving-fields-at-a-quadratic-transition**](results/R2119-three-distinct-moving-fields-at-a-quadratic-transition.md) 已证明。非立方任意分母，VT<P^(2+b) 时至少三个不同的实际商域各有 P^a 的层，类数均大于一。以最大组作负号筛种子，尾项二矩强迫第三组。
+
 - [**R2119-legendre-polynomial-and-residue-matrices-for-split-traces**](results/R2119-legendre-polynomial-and-residue-matrices-for-split-traces.md) 已证明。全部普通 CM 消失等价于有限组 Legendre 多项式系数矩阵的迹消失，最高权可化为超奇异参数差与商映射计数的显式线性式。
 
 - [**R2119-one-gaussian-test-and-the-odd-triple-width-radical**](results/R2119-one-gaussian-test-and-the-odd-triple-width-radical.md) 已证明。奇阶极点令二挠符号独立，单个 Gaussian 素数检验给 dT^(1−2η)≫P^(4−ε)，任意非立方 VT·O₃^δ 严格超二次。
