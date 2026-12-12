@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2696（A common nonzero residual Katz measure and one Weierstrass degree for all active inert tame depths）**。同批惯性处各非平凡角的真实 Katz 测度除去各自生成元差后，任意深度有同一非零剩余测度及同一 Weierstrass 次数 $d_S$。原正号偶集若 $d_S=0$ 则原残余维数不超 $|S|$，故一对即足够。[完整证明](results/R2696-a-common-nonzero-residual-katz-measure-and-one-weierstrass-degree-for-all-active-inert-tame-depths.md)。
+
 - **R2695（The large exterior prime in the full angular lift kills every conjugation-invariant small-cofactor character）**。外 $\ell>X/\log^8X$ 的真赋值来自两条素生成元 $\rho,\bar\rho$ 的差，令该坐标为 $\rho t$，$Nt\ll\log^8X$，按旧模数展开后所有 $\chi=\chi^c$ 项逐个为零。其余字符的调和绝对预算指数 $\gamma_d=(2d)^{-1}\sum|1+\zeta_d^j|\le2/3$，联合筛 $\ell$ 及 $(\ell m+NB)/c$ 两素数得实际 $K^1$ 抬升平均高度 $\ll X(\log\log X)^{2/3}$，固定回避族保留。[完整证明](results/R2695-the-large-exterior-prime-in-the-full-angular-lift-kills-every-conjugation-invariant-small-cofactor-character.md)。
 
 - **R2694（One integral Poincaré point reads the entire prime-power tame point pairing and its regulator）**。固定 $389$ 曲线静默 $q$，$m=p^a\mid q-1$ 与局部无挠的大 $p$，Poincaré 整提升 $U$ 的真有限域值 $u_q=[\#E(\mathbf F_q)]U(q)$ 给 $B_{q,m}(P,Q)=\#E(\mathbf F_q)^{-1}\operatorname{ind}_{q,m}(u_q)$。有限平坦纤维积和 $I_1$ 整点可除消去旧修正。两点表对称等分布。张量行列式在密度一导子有渐近 $\log_3 X$ 个增长素数达到整个 $p^{v_p(q-1)}$ 阶。[完整证明](results/R2694-one-integral-poincare-point-reads-the-entire-prime-power-tame-point-pairing-and-its-regulator.md)。
