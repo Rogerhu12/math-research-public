@@ -118,17 +118,7 @@ def all_time_radius(stages,peak,profiles,R):
     return R,history
 
 
-def main():
-    cfg=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(exist_ok=True,parents=True);ctx.prec=192
-    def get(name):return np.load(next(root.rglob(name)))
-    first=get('physical-shortcut-and-chord-correction.npz');last=get('physical-corrections-of-both-ends-and-recomputed-initial-diameter.npz')
-    route=get('two-physically-scaled-endpoints-and-all-six-relaxed-intrinsic-paths.npz')
-    peak=get('time-local-focal-repair-on-the-two-changed-three-mark-endpoints.npz')
-    fourth=get('actual-reselected-three-intrinsic-sides-and-both-changed-fourth-layer-spherical-sections.npz')
-    clock=get('genuine-positive-registration-of-the-entire-landmark-matched-spherical-movie.npz')
-    model=core.fit.bank.old.Actual(root,cfg);base=core.make_base(root,model)
-    old_record=json.loads((root/'original-six-step-geometry'/'directed-two-ends-and-the-positive-polynomial-material-map.json').read_text())
-    old_chart=transferred_chart(model,get('frozen-full-tensor-parallel-physical-and-material-movie.npz'),old_record)
+def physical_stages(first,last,route,peak,fourth):
     stages=core.current_stages((first,last,route,peak));profiles=fourth['profiles']
     if not np.array_equal(profiles[:,0],np.linspace(0,1,len(profiles))):raise ArithmeticError('time nodes')
     split=int(fourth['split']);coeff=fourth['scalars'][:,None]*fourth['directions']
@@ -142,6 +132,21 @@ def main():
         field.mass=sum(length(a).upper() for a in field.a)
         field.lip=(-arb(1)/2).exp()*field.mass/field.var.sqrt();field.hess=field.mass/field.var
         stages[i].append((field,dy(vals[4]),dy(vals[5])))
+    return stages,profiles
+
+
+def main():
+    cfg=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(exist_ok=True,parents=True);ctx.prec=192
+    def get(name):return np.load(next(root.rglob(name)))
+    first=get('physical-shortcut-and-chord-correction.npz');last=get('physical-corrections-of-both-ends-and-recomputed-initial-diameter.npz')
+    route=get('two-physically-scaled-endpoints-and-all-six-relaxed-intrinsic-paths.npz')
+    peak=get('time-local-focal-repair-on-the-two-changed-three-mark-endpoints.npz')
+    fourth=get('actual-reselected-three-intrinsic-sides-and-both-changed-fourth-layer-spherical-sections.npz')
+    clock=get('genuine-positive-registration-of-the-entire-landmark-matched-spherical-movie.npz')
+    model=core.fit.bank.old.Actual(root,cfg);base=core.make_base(root,model)
+    old_record=json.loads((root/'original-six-step-geometry'/'directed-two-ends-and-the-positive-polynomial-material-map.json').read_text())
+    old_chart=transferred_chart(model,get('frozen-full-tensor-parallel-physical-and-material-movie.npz'),old_record)
+    stages,profiles=physical_stages(first,last,route,peak,fourth)
     apply,bounds,proj_error=clock_fields(clock)
     charts=[material_chart(model,j) for j in (0,1)]
     points=[[],[]];err=arb(0)
