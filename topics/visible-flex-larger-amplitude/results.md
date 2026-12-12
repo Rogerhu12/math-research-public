@@ -33,3 +33,5 @@
 - [R2790](results/R2790-reach-over-the-first-two-closed-time-intervals-of-the-continuous-b-homotopy.md) R2742 各条实物路径在整个 [0,.015225383132953851] 均已严格通过厚度，比初时单球结论扩展到两个连续闭时间段。
 
 - [R2794](results/R2794-strict-joint-refinement-through-the-entire-late-peak-on-three-embedded-paths.md) [5/8,2/3] 的三次网格真峰依次 >566.448、(321.785,520)、(.78190,8.90) ppb。38 段路径的全时嵌入及位移也通过。
+
+- [R2798](results/R2798-one-full-time-embedded-sphere-through-all-new-common-reference-positions.md) 固定 R2698 新初面，所有十三个重算姿态已组成同一全时嵌入路径，位移满足要求，厚度只待局部曲率。
