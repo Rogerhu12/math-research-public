@@ -1,5 +1,5 @@
 'use strict';
-function certifyChangedHuRamp(N=3200){
+function certifyChangedHuRamp(N=3200,deltaNumerator=0){
  const buf=new ArrayBuffer(8),view=new DataView(buf);
  function adjacent(x,up){
   if(!Number.isFinite(x))throw Error('nonfinite interval endpoint');
@@ -65,18 +65,19 @@ function certifyChangedHuRamp(N=3200){
   const Jv=neg(mul(k,tx)),H=root(D),jp=div(Jv,H),jpp=mul(vp[8],div(mul(k,mul(tz,K)),sq(D)));
   return {H,jp,jpp,Jv,deriv(J){return add3(mul(mul(add(scale(mul(Jv,tz),3),mul(J,az)),mul(vp[1],K)),D),mul(mul(J,mul(tz,T)),D),neg(scale(mul(mul(J,tz),mul(mul(vp[1],K),acc)),4)));}};}
  // Each shifted argument has positive derivative. The original angles stay in [0,pi/2], so J is nondecreasing on every cell.
+ const delta=Q(deltaNumerator,10000),lower=sub(h,delta);
  let stateJ=one,travel=zero,up=null,end=null,margin=Infinity;
  for(let i=0;i<N;i++){const lo=scale(du,i),hi=scale(du,i+1),v=[Math.max(0,lo[0]),hi[1]],small=(i+1)/N<=.02,d=data(v,small),J1=add(stateJ,mul(du,d.Jv)),J=[Math.min(stateJ[0],J1[0]),Math.max(stateJ[1],J1[1])],s=d.deriv(J);
   if(!(s[0]>0))throw Error('curvature derivative sign unresolved in bin '+i+' '+s);margin=Math.min(margin,s[0]);
-  const c=root(div(d.jpp,J)),den=root(sub(sq(h),sq(d.jp)));travel=add(travel,mul(du,div(mul(d.H,c),den)));stateJ=J1;
+  const c=root(div(d.jpp,J)),den=root(sub(sq(lower),sq(d.jp)));travel=add(travel,mul(du,div(mul(d.H,c),den)));stateJ=J1;
   if(50*(i+1)===21*N||i+1===N){const e=data(hi,false),r={jp:e.jp,J:J1,c:root(div(e.jpp,J1)),travel};if(i+1===N)end=r;else up=r;}
  }if(!up||up.travel[1]>=half[0]||end.travel[1]>=L[0])throw Error('travel window');
  const highest=x=>div(mul(k,h),add(h,mul(sub(k,h),expneg(mul(I(6),x)))));
- const H=highest(scale(L,2)),Hu=highest(add(L,half)),q=(e,n)=>div(e.J,root(sub(sq(n),sq(e.jp))));
+ const H=add(highest(scale(L,2)),delta),Hu=add(highest(add(L,half)),delta),q=(e,n)=>div(e.J,root(sub(sq(n),sq(e.jp))));
  const P=q(end,H),gain=mul(root(div(up.c,end.c)),sub(q(up,Hu),q(up,H))),Qv=add(P,gain);
  const focal=div(scale(mul(R,sq(end.c)),2),add(div(one,P),div(one,Qv)));
  if(focal[0]<=1||gain[0]<=0)throw Error('curvature excess not certified '+focal);
- return {N,up,end,H,Hu,P,Q:Qv,focal,margin};
+ return {N,deltaNumerator,up,end,H,Hu,P,Q:Qv,focal,margin};
 }
 if(typeof module!=='undefined')module.exports=certifyChangedHuRamp;
-if(typeof require!=='undefined'&&require.main===module)console.log(certifyChangedHuRamp(Number(process.argv[2]||3200)));
+if(typeof require!=='undefined'&&require.main===module)console.log(certifyChangedHuRamp(Number(process.argv[2]||3200),Number(process.argv[3]||0)));
