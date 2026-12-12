@@ -21,7 +21,7 @@ function run(timeNeighborhood=false) {
     if(!base.defined) throw Error('frequency cover failed');
     const focal=[];
     for(let band=0;band<64;band+=8)
-        focal.push(verifyCurvaturePolynomial(base,cfg,band,band+8,19,95,100));
+        focal.push(verifyCurvaturePolynomial(base,cfg,band,band+8,32,95,100));
     if(focal.some(v=>v.failed)) throw Error('focal price failed at the short-path radius');
     const endpoint=base.g.Q(cfg.h1,1000),h=timeNeighborhood?[base.g.Q(155499,100000)[0],endpoint[1]]:endpoint,pair=[],layers=[[320,64,8],[640,112,16],[1280,144,32]];
     let rows;
