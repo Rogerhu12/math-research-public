@@ -457,3 +457,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.825.** [Optimal exponential variation at all truncations in a single compatible arithmetic solution](results/R57-825.md). 若一原行在集外通常主部全无限，则可取同一相容整解达到每阶最优 (log log D)² 变差。给定指数权，实群上它由 R824 的紧支撑分布和任意小的光滑齐次修正表示。
 
 - **R57.826.** [A three-quarter factorial bound in every direction and simultaneous half-degree bounds in all rational directions](results/R57-826.md). 若一原行在集外通常主部全无限，则同一个相容整解每个次数 r 的代价可降至 (r!)^{3/4} 乘指数，全部固定有理方向同时保留半次数阶乘界。矩阵指数生成函数为至多四阶整函数。
+
+- **R57.827.** [Optimal simultaneous top lattice growth, with a smaller exponent at the elliptic edge](results/R57-827.md). 设 b=(r−n)/2，单个标记顶格最优张成向量的对数长度为 (3r/4−n²/(4r))(log(r+1)+log(b+1))/2+O(r)，端点 n=r 仅四分之一阶乘。相容整解达到此上界并保留 R820 变宽方向界。
