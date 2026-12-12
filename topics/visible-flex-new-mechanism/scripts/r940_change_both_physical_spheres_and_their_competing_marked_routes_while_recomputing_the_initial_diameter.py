@@ -209,6 +209,22 @@ def registered_metric(model,prior,t,sq,c,centers,width,new_sq,d,weights,A):
 
 
 
+
+def triangle_upper(x,y,w):
+    """A realizable rigid placement; at an edge optimize the unused axial rotation."""
+    if min(w)>2e-6:
+        X=x-w@x;Y=y-w@y
+        U,s,Vh=np.linalg.svd((X*w[:,None]).T@Y)
+        return np.max(np.linalg.norm(X@(U@Vh)-Y,axis=1))
+    ids=np.argsort(w)[::-1];i,j,k=ids
+    dx=x[j]-x[i];dy=y[j]-y[i]
+    a=np.linalg.norm(dx);b=np.linalg.norm(dy)
+    xk=x[k]-(x[i]+x[j])/2;yk=y[k]-(y[i]+y[j])/2
+    u,v=xk@dx/a,yk@dy/b
+    rx=np.linalg.norm(xk-u*dx/a);ry=np.linalg.norm(yk-v*dy/b)
+    return max(abs(a-b)/2,np.hypot(u-v,rx-ry))
+
+
 def frozen_wavelengths(root,cfg):
     tensors=np.load(next(root.rglob('actual-slow-normal-and-two-wave-gains-on-the-changed-spatial-movie.npz')))
     G=tensors['grams'];B=tensors['forms'];coef=tensors['solutions'];w=tensors['weights']
@@ -293,12 +309,14 @@ def main():
             if fit.success and objective(fit.x)<objective(w0[:2]):
                 best=np.r_[fit.x,1-fit.x.sum()];best=np.maximum(0,best);best/=best.sum()
             amp=np.min(procrustes(*pts,best))
+            upper=triangle_upper(*pts,best)
+            if upper+1e-6<amp:raise ValueError('impossible triangle primal/dual bounds')
             windows=[]
             for (x,n),j in zip(surfaces,ids):
                 pp=path_graph(x,j,refD/10);windows.append(lower_upper(x,n,j,refD/10,pp))
             g=min(np.min(stretch*windows[1][1]-windows[0][0]),np.min(stretch*windows[0][1]-windows[1][0]))
             score=min(amp-.3*refD,.5*(g-cfg['path_reserve']))
-            print('INDEPENDENT PRE-STEP CONTINUOUS TRIANGLE WEIGHTS AND ALL SIX DISTANCE WINDOWS',row[0],labels0,best,amp,g,score,flush=True)
+            print('INDEPENDENT PRE-STEP CONTINUOUS TRIANGLE WEIGHTS AND ALL SIX DISTANCE WINDOWS',row[0],labels0,best,amp,'actual rigid upper',upper,'gap',upper-amp,'distance slack and score',g,score,flush=True)
             fixed.append((score,labels0,best))
         _,labels,weights=max(fixed,key=lambda z:z[0])
     else:
