@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-dyadic-contacts-when-two-ramifies-in-the-dihedral-field**](results/R2119-dyadic-contacts-when-two-ramifies-in-the-dihedral-field.md) 已证明。p≡1 mod 4 且模四重合而 p 顶点不同，奇类数 m 强制固定 HF 的二类秩≥2m/3−1。用二进非分歧倍点与惯性不变量的正合性。
+
+类群条件尚可能满足，m 未必一致增大，仍需排除同顶点与其他二进盘。 研究二进超奇异三阶惯性时的自动接触及三次核阈值对符号支撑的影响。
+
 [**R2119-an-explicit-eighth-power-for-the-ternary-radical-at-transition**](results/R2119-an-explicit-eighth-power-for-the-ternary-radical-at-transition.md) 已证明。非立方近二次过渡时 T≥P^(1/8+ε)。用四循环跳变迫三循环卷积立方根的尾密度≤1，再用有符号三次 Hecke 核的正原函数作定量微分比较。
 
 尚余 1/8<log_P T<1 的可能范围。要联结符号码距离与更精确的三循环质量或排除四循环跳变。 研究最小负号权、判别式和临界三次核的联合限制，并继续二进严格上同调。 磁盘写满中断拉取，已恢复工作区并重试。
