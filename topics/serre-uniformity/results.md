@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-linear-common-mass-bound-for-free-marks-with-different-repeated-and-singleton-labels**](results/R2119-a-linear-common-mass-bound-for-free-marks-with-different-repeated-and-singleton-labels.md) 已证明。两个自由标记的重复标签不同且单独标签也不同，则在全部奇素数 q≠p 上共同正赋值总质量 O(p)，与 H 无关。共同消失只能在 q<2p 的超奇异乘积处，逐处乘 log q 至多 32 log(64p⁴)。深共同消失迫使一个椭圆投影的拉回矩阵各项在四元数代数内交换，从而两个标记不可能同时在该平面为奇。
+
 - [**R2119-two-independent-oriented-functions-supported-only-at-non-cm-hyperelliptic-points**](results/R2119-two-independent-oriented-functions-supported-only-at-non-cm-hyperelliptic-points.md) 已证明。取两组偶标记在所有二阶标架上的交换比值之积，得到原定向曲线上两个乘法独立的有理函数。它们在每个 CM 点及尖点均为单位，两除子的支集互不相交，各有约 p² 次且全为非 CM 光滑超椭圆目标。原有理点处取值在 K 内范数一，非单位处必在 K 分裂。
 
 - [**R2119-a-quarter-power-witness-from-an-auxiliary-cartan-normalizer-of-either-type**](results/R2119-a-quarter-power-witness-from-an-auxiliary-cartan-normalizer-of-either-type.md) 已证明。同一实际 K 的原层乘积 P₀ 含 p≡1 mod4 时，任一辅助奇素数 ℓ=D^{o(1)} 的 Cartan 正规化子，除三种明确符号关系外，强制 P₀≤D^{1/4+o(1)}。特别 j=t³ 且 P₀≥D^{1/4+ξ} 时，原三挠必有商特征恰等于 ε 的正规化子。两组相对特征的导子积各自至多 D^{2+o(1)}，允许任意多真极点。
