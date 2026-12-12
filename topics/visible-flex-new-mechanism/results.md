@@ -411,3 +411,5 @@
 - R940 已证明 [焦压力上的测地加速度](results/R940-geodesic-defect-and-first-derivative-separation-of-the-two-focal-signs-on-singular-pressure.md) 定向协变导隔离两号，卷积主方向在受力点均方逼近；余率有隙时，测地缺陷L¹(ρ)=O(h¹ᐟ⁴)。非流线开片。
 
 - R940 已证明 [整时457六网格](results/R940-two-simultaneous-displacement-bounds-and-six-meshes-for-the-108-span-motion.md) 108段同刻两证，t≈.99956336 材料>.30000000991D₀、无标>.00004250726D₀，中央无标>.0145689253D₀。续改真像。
+
+- R940 已证明 [半数短三次全域161](results/R940-thirty-two-of-the-new-short-cubics-certified-at-161-ppm-on-the-seventeen-pose-metric.md) 36t∈[4,9]∪[14,22]∪[27,32]，同靶32段、490170199叶零余，管≥.298648。续其余32段。
