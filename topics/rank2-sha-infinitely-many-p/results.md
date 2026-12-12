@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2533（One split and inert calibration and the factor three in the actual toric pair up to sign）**。同一整本征向量、环类取共同单位轨道一次，R2429 的 $\gamma_r$ 同时校准惰性 Brandt 对。实际二元矩为 $\pm3\gamma_r\rho_i\rho_j\det(f_i,f_j)^2\bmod r^a$。先证真 CM 分裂二次系数用 R2529 的 $\Lambda_r/(-3)$，再在多角轴未平方恒等式里跟踪单位平方根，保满精度。[完整证明](results/R2533-one-split-and-inert-calibration-and-the-factor-three-in-the-actual-toric-pair-up-to-sign.md)。
+
 - **R2532（Global lifting of locally admissible anti-invariant Brauer classes with one invisible inert compensating prime）**。两条原曲线固定半阿贝尔边界局部整体抬起保预定 WC 值及全局阶，只添一枚在 $\mathrm{Br}(K)$ 不可见的惰性补偿素。模式族最小补偿素数为配对函数模最小生成元数。[完整证明](results/R2532-global-lifting-of-locally-admissible-anti-invariant-brauer-classes-with-one-invisible-inert-compensating-prime.md)。
 
 - **R2531（Two residue maps at one fixed good prime read every original ordinary derivative and its mixed height）**。固定外部有理素数 $q$ 及其在 $F^{ab}$ 上相同的两个绝对处，在 $\mathbf F_{q^{(r-1)r^{2N}}}$ 取同一除法点的两处约化差，全深读所有大强分裂 $r$ 的原导、混合高度和确切主部归一化商。以局部读器的 pro-$r$ 分量收敛积选择两处，二处相对位置仍承载全局信息。[完整证明](results/R2531-two-residue-maps-at-one-fixed-good-prime-read-every-original-ordinary-derivative-and-its-mixed-height.md)。
