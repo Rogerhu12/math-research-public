@@ -19,3 +19,5 @@
 - [R2630](results/R2630-four-strictly-decreasing-whole-sphere-maxima-through-the-solver-threshold.md) 同一 B 度量在 $t=.015225383132953851$ 的四层真实整球最大误差严格满足 $E_1>E_2>E_3>.01>E_4$（ppb）。三次严格下降在共同开时间邻域保持，尚未定量覆盖全时。
 
 - [R2611](results/R2611-physical-cauchy-development-of-a-full-shoulder-annulus-at-eight-clocks.md) 原度量全肩环八钟真实发展，七个正钟独立网均低于 .000089 ppb，直接回接最高 15.556673 ppb。
+
+- [R2577](results/R2577-exact-mirror-average-of-all-six-latitude-pose-controls.md) 逐圈全部六种刚体速度的四镜平均精确半正定条件，双镜竖移可由标量检验构造。
