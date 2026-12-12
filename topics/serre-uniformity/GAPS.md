@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-fixed-prime-openness-over-all-rational-abelian-surface-torsion**](results/R2119-fixed-prime-openness-over-all-rational-abelian-surface-torsion.md) 已证明。对任意固定有限组 ℓ≥5，即使三个射影剩余表示重合，加入所有有理阿贝尔曲面的一切扭点域后联合像仍开。若原联合深度为 k≥1，则加入后深度至多 4(k+1)。用三阶双循环群的四个特征直线构造在所有曲面上平凡的四重交换子。
+
+固定 ℓ 的开像已涵盖全部剩余重合，仍需给原输入深度统一上界或从原异常点强迫一项不可能出现的提升。
+
 [**R2119-linear-rank-over-original-torsion-without-any-rotation-coincidences**](results/R2119-linear-rank-over-original-torsion-without-any-rotation-coincidences.md) 已证明。原始两列 s=0,…,m 的 W(r_i^{3^s}),W(z_i^{3^s}) 在原 E 全挠点域中模立方秩为 k_r,k_z。若 δ≠ε 则 3k_r+k_z≥m−26。恒有 3k_z+k_r≥m−26−b_ε。前者或 p≡1 mod3 时保留线性秩，不要求任何旋转重合。
 
 只剩 δ=ε 且 p≡2 mod3 时需要控制同号例外素数自身的三阶二挠惯性，或换取不产生该项的根式。
