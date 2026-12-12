@@ -59,3 +59,5 @@
 - [R2438](results/R2438-full-shared-normal-projection-and-the-repeated-late-cap-contact.md) 1260 个共同初面控制在十八时钟实物峰值 .337747 ppb，.735 起十钟的峰值同在盘半径 .99486193 和 π/2。
 
 - [R2462](results/R2462-symmetry-breaking-second-variations-of-the-physical-gram-on-the-closed-sphere.md) 放开全部七个非平凡镜像扇区的实物方向，最强抵消在 .776 约 12.13%，返回方向沿整条射线的平方误差都在零步最小。
+
+- [R2423](results/R2423-certified-full-time-spectral-peaks-and-world-heights-at-eight-fixed-material-labels.md) 固定八点的有向整时真谱峰，七点整时在高度带外，两点峰值下界超过 2.60 ppb；盘上两点亦严格超 .01。
