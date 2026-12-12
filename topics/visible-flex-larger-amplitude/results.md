@@ -73,3 +73,5 @@
 - [R2403](results/R2403-giving-the-physical-core-a-spectral-tolerance-before-choosing-the-height-compression.md) R2151 高度环四钟。另配核余量，.51953125 宽带核峰可达 .071903 ppb，含过渡时最佳整带仍为 .829435 ppb，另一时 .8125 宽带整峰降到 .456414。
 
 - [R2204](results/R2204-three-exact-marked-mirror-lengths-on-one-complete-thick-sphere-throughout-the-fixed-motion.md) R2151 整球上用连续三轴伸缩保持三条标记镜线的弧长完全不变。真整域误差 <.44 ppm，reach>.33079978，材料位移与像差仍过线。
+
+- [R2433](results/R2433-a-physical-collar-can-pay-the-parabolic-metric-residual-in-its-own-asymptotic-coordinates.md) 整条材料圈上恢复三项度量。在非特征弧上可让新实物的自身 K 为零，指定横导，并让一阶残差湮灭新核线。
