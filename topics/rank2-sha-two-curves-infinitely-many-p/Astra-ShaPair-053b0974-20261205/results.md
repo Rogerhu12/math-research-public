@@ -257,3 +257,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.725.** [The full local unit quotient at every depth and the exact cost of a common conductor](results/R57-725.md). 实分圆局部单位的平方特征商恰为 Z/p^a。显式实分圆单位同时读出每个原一次矩，损失恰为其他素因子的 s−1 因子，在分圆数子群内最优，同倍区间任意多个素数和任意深度都无损。
 
 - **R57.726.** [Full global norms at the very same auxiliary prime, uniformly through the real tower](results/R57-726.md). 一个底层剩余符号非零就给全塔完整平方特征范数理想 (p^b,σ_L−1)，证明导子代价可对全部全局单位最优。任意有限组研究素数同时施加此条件不影响原两行的几何阶分布。
+
+- **R57.727.** [Uniform decimation of the two logarithmic theta series at every split prime](results/R57-727.md). 计入所有秩零矩阵后，U_L 的逐层差在全部 Fourier 指标上精确等于原矩乘同一固定级数及低层校正。野分量一致展开成二周期项、同一普通稳定化的几何项和 O(L^n)，后项前的几何系数赋值恰为原普通导数赋值。
