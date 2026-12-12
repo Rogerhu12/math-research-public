@@ -1,222 +1,395 @@
-name: Enclose the physical first and second clock differences through the checked native sixteen-degree interpolation
+name: Tighten only the critical nested physical shoulder cells with exact binary cuts and signed small forward-error bounds
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
-    paths: ['.github/workflows/larger-6b811939-osc-frozen-metric.yml']
+    paths: [.github/workflows/larger-6b811939-osc-frozen-metric.yml]
 permissions:
   contents: read
   actions: read
 jobs:
-  polar:
+  update:
     strategy:
       fail-fast: false
-      max-parallel: 3
       matrix:
-        part: [0,1,2,3,4,5]
-    runs-on: ubuntu-latest
-    timeout-minutes: 345
+        part: [0,1,2,3]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 260
     env:
-      SECTION: '${{ matrix.part }}'
-      OPENBLAS_CORETYPE: 'Haswell'
-      OPENBLAS_NUM_THREADS: '2'
-      OMP_NUM_THREADS: '2'
+      SECTION: ${{ matrix.part }}
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
     steps:
-      - name: Pull main and read the governing README differences
+      - name: Pull the public rules and restore the pinned R2265 geometry code
         shell: bash
         run: |
           set -euo pipefail
-          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
-          cd "$RUNNER_TEMP/readout-repo"
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
           until git pull --rebase origin main; do sleep 10; done
           baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
-          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          contacts=0e73548f5b84ad27852cb30aba9c541c0dce5ec3
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$contacts"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
           echo "READ_HEAD $(git rev-parse origin/main)"
-          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$contacts:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2261.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          source=Path('r2261.yml').read_text()
+          for n,t in [('contactbase.py','LOCKED_CONTACT'),('price.py','EXACT_SPLINE_PRICE')]:
+              z=source.split("cat > "+n+" <<'"+t+"'\n",1)[1].split("\n          "+t,1)[0]
+              Path(n).write_text(textwrap.dedent(z)+'\n')
+          RESTORE
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: new-fit-input
-          run-id: 48899753979
+          artifact-ids: 16573371695
+          run-id: 48884905410
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data
+          merge-multiple: true
+          path: ${{ runner.temp }}
       - uses: actions/download-artifact@v4
         with:
-          name: native-393-closed-basis
-          run-id: 48976802459
+          artifact-ids: 16571119148
+          run-id: 48881650974
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/compiled
+          path: ${{ runner.temp }}/witness
       - uses: actions/download-artifact@v4
         with:
-          pattern: exact-algebraic-native-clock-*
-          run-id: 48984884974
+          name: tight-extra-clock-${{ matrix.part }}
+          run-id: 48970651993
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/sixteen
-      - name: Bound true Cartesian clock error before any spatial grid is imposed
+          path: ${{ runner.temp }}
+      - name: Prove the three position prices on the same material cells and time nodes
         run: |
           set -euo pipefail
-          cd "$RUNNER_TEMP/data"
-          cp ../compiled/native393.py native393.py
+          cd "$RUNNER_TEMP"
           python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cat > physical_time393.py <<'CURVES'
-          from functools import lru_cache
+          cat > extra.py <<'EXTRACERT'
+          """Directed complete-shoulder Gram return on the same finite R2200 fourth-level physical surface."""
           from pathlib import Path
-          import hashlib,json,math,os
+          from functools import lru_cache
+          import hashlib,math,os,json
           import numpy as np
-          from flint import arb,arb_mat,ctx
-          import fixed_local as S
-          ctx.prec=384
-          N=36
-          def ex(x):
-              a,b=float(x).as_integer_ratio();return arb(a)/b
-          def up(x):return float(np.nextafter(float(x.upper()),np.inf))
-          def down(x):return float(np.nextafter(float(x.lower()),-np.inf))
-          def co(i,n):return (arb.pi()*i/n).cos()
-          def cas(t,X):
-              n=len(X)-1;p=[arb(1)]
-              for x in X:p.append(p[-1]*(t-x))
-              z=arb(1)
-              for j in range(n,-1,-1):
-                  p[j]*=z*((-1)**j)/(2 if j in (0,n) else 1);z*=t-X[j]
-              return p[:-1]
-          def radial(t,w,a,b):
-              z=(t-a)/(b-a)
-              return [v*math.comb(25,j)*z**j*(1-z)**(25-j) for j,v in enumerate(w)]
-          def cat(s,t,w,X,a,b):
-              return [radial(t,w,a,b),cas(t,X[0]),cas(t,X[1])]
-          def norms(d,n):
-              return 1/co(d,2*n)
-          @lru_cache(None)
-          def interp(d):
-              # Rows of this exact interval matrix take Lobatto values to degree-d interpolation at the 257 verification angles.
-              c=arb_mat([[co(i*k,d)*(1 if i in (0,d) else 2)*(1 if k in (0,d) else 2)/(2*d) for i in range(d+1)] for k in range(d+1)])
-              v=arb_mat([[co(j*k,N) for k in range(d+1)] for j in range(N+1)])
-              return v*c
-          
-          import native393 as H
-          ctx.prec=512
-          def true_weights(t,w,X,a,b):
-              z=(t-a)/(b-a);p=[arb(1)];q=[arb(1)]
-              for j in range(25):p.append(p[-1]*z);q.append(q[-1]*(1-z))
-              f=[v*math.comb(25,j)*p[j]*q[25-j] for j,v in enumerate(w)];g=sum(f)
-              assert abs(g).lower()>0
-              return [[x/g for x in f],H.card(t,X[0]),H.card(t,X[1])]
-          def nums(l,r,actual,w,X,a,b,rest):
-              left,right=ex(l),ex(r);middle=(left+right)/2;half=(right-left)/2
-              pts=[right if j==0 else left if j==16 else middle+half*co(j,16) for j in range(17)]
-              fine=[true_weights(t,w,X,a,b) for t in pts];coarse=[true_weights(ex(t),w,X,a,b) for t in actual[::-1]]
-              out=[]
-              for k,n in enumerate((25,16,96)):
-                  D=interp(16)*arb_mat([v[k] for v in fine])-interp(6)*arb_mat([v[k] for v in coarse]);J=np.empty((N+1,n+1));err=arb(0)
-                  for j,row in enumerate(D.tolist()):
-                      en=arb(0)
-                      for h,v in enumerate(row):
-                          m=float(v.mid());assert math.isfinite(m),(l,r,k,j,h,str(v))
-                          J[j,h]=m;en+=abs(v-ex(m))
-                      err=max(err,en.upper())
-                  out.append((J,up(norms(16,N)),up(err),float(rest[k])))
-              return out
-          def fold(t,disk,cell_width,K):
-              # t[theta,cell,6,m,power]. The native angular block uses the bounded F_q/r words from R2150.
-              absval=abs(t);native=K is None
-              if native:
-                  nr=t.shape[1];width=np.asarray(cell_width);pw=np.arange(6)
-                  first=absval.sum((3,4)).max()
-                  rr=(absval[:,:,:3]*(pw[None,None,None,None,:]/width[None,:,None,None,None])).sum((3,4)).max()
-                  if disk:
-                      rlo=np.asarray(cell_width)*0 # overwritten from the original global cell list
-                      oldj=CURRENT[0];kn=S.yk
-                      denom=np.asarray([kn[j] if j else kn[1] for j in range(oldj,oldj+nr)])
-                      u=absval[:,:,:3].copy();v=absval[:,:,3:].copy()
-                      # For native j>0 the angular basis is (left/r,h*z/r,...), uniformly <=1 in all powers.
-                      # In j=0 the first angular row is unused, its remaining rows have powers 0,...,4.
-                      # The constant part of each covariant polar numerator vanishes by physical smoothness.
-                      if oldj==0:u[:,0,:,:,0]=0;v[:,0,:,:,:2]=0
-                      m=np.arange(t.shape[3])[None,None,None,:,None]
-                      mix=max(((m*u+v).sum((3,4))/denom[None,:,None]).max(),((u+m*v).sum((3,4))/denom[None,:,None]).max())
-                  else:
-                      m=np.arange(t.shape[3])[None,None,None,:,None];mix=(absval*m).sum((3,4)).max()
-                  return np.array([first,max(rr,mix)])
-              # Single fixed spectral group. Cartesian second jets on the disk use cancellation of the constant at y=0,
-              # followed by Markov's bound |T'_k|<=k^2 on the physical normalized disk diameter.
-              m=np.arange(t.shape[3])[None,None,None,:,None];k=np.arange(t.shape[4])[None,None,None,None,:]
-              first=absval.sum((3,4)).max()
-              rr=(absval[:,:,:3]*(k*k)*(1.0/float(S.geom.R) if disk else 2.0/float(S.X))).sum((3,4)).max()
-              U,V=absval[:,:,:3],absval[:,:,3:]
-              if disk:
-                  B=(k*k)/float(S.geom.R)
-                  mix=max(((m*U+V)*B).sum((3,4)).max(),((U+m*V)*B).sum((3,4)).max())
-              else:mix=(absval*m).sum((3,4)).max()
-              return np.array([first,max(rr,mix)])
-          CURRENT=[0]
-          def main():
-              import native393 as H
-              p=int(os.environ['SECTION']);sl=p//2;disk=p%2
-              root=Path('../compiled');book=json.loads((root/'native393-book.json').read_text())
-              files=['native393-spectra.npz','native393-basis.npz','native393.py']
-              for f in files:assert hashlib.sha256((root/f).read_bytes()).hexdigest()==book['sha'][f]
-              C=np.load(root/files[0])['C'][disk].transpose(2,0,1,3)
-              data=np.load(root/files[1]);ts=data['stamps'];kn=data['time'];rows=np.flatnonzero(data['slab']==sl)
-              g0=[0.,.25,.75,1.];a,b=map(ex,g0[sl:sl+2]);w=list(map(ex,S.wt[sl]))
-              fn=Path('fine/coupled-state.npz');assert hashlib.sha256(fn.read_bytes()).hexdigest()=='49345ebbbfde43787fb829a5b826d60bd598e0c3d6b17297b9d8c816c88a93a4'
-              X=[list(map(ex,S.told)),list(map(ex,np.load(fn)['t']))]
-              K=S.yk if disk else S.xk;nh=len(K)-1;rr=[]
-              for j in range(nh):
-                  L=ex(K[j]);B,m=H.physical_coeff(sl,disk,j,ex(K[j+1])-L,L)
-                  assert m<7.23;rr.append(B[:,:,:26,:].transpose(2,0,1,3))
-              body=np.stack(rr,axis=1)
-              widths=np.diff(K);height=max(10.,5/min(widths),59,120**2*60/min(float(S.geom.R),float(S.X)),60/(K[1] if disk else 1.))
-              result=[];inputs=sorted(Path('../sixteen').rglob('algebraic-393-*.json'));assert len(inputs)==4
-              rem={}
-              for fsrc in inputs:
-                  item=json.loads(fsrc.read_text())
-                  for v in item['rows']:rem[v['i']]=v['groups']
-              assert set(rem)==set(range(392))
-              for it in rows:
-                  l,r=map(float,kn[it:it+2]);weights=nums(l,r,ts[it],w,X,a,b,rem[int(it)]);total=np.zeros(2)
-                  for group,(E,factor,err,tail) in enumerate(weights):
-                      first=0;mid=len(E)//2;ix=int(np.argmax(abs(E[mid])));mass=7.23 if group==0 else .0221
-                      un=E.shape[1];alpha=float(np.max(abs(E).sum(axis=1)))
-                      # Bounds converting the exact row, the actual sampled coefficient column, and BLAS dot accumulations.
-                      allowance=(un+16)*2.3e-16*2.1*mass*alpha+2.1*mass*err+2e-36
-                      if group==0:
-                          bound=np.zeros(2)
-                          for start in range(0,nh,12):
-                              end=min(start+12,nh);CURRENT[0]=start;A=body[:,start:end];v=(E@(A-A[ix]).reshape(un,-1)).reshape((len(E),)+A.shape[1:])
-                              bound=np.maximum(bound,fold(v,disk,widths[start:end],None))
-                      else:
-                          A=(C[:17] if group==1 else C[17:])[:,None];v=(E@(A-A[ix]).reshape(un,-1)).reshape((len(E),)+A.shape[1:])
-                          bound=fold(v,disk,None,True)
-                      total+=factor*(bound*(1+3e-12)+allowance*np.array([1.,height*3])+1e-25)+2.1*mass*tail*np.array([1.,height*3])
-                  relative=np.sqrt(6.)*total[0]/(.8625 if disk else .22777)*(1+1e-12)
-                  u=dict(i=int(it),span=[l,r],first=float(total[0]),second=float(total[1]),relative=float(relative))
-                  result.append(u);print('TRUE_393_PHYSICAL_COEFFICIENT_REMAINDER',p,it,u,flush=True)
-              f=Path('physical-time-remainder-%d.json'%p);f.write_text(json.dumps(dict(part=p,source=book['sha'],sixteen=[hashlib.sha256(v.read_bytes()).hexdigest() for v in inputs],rows=result),separators=(',',':'))+'\n');print('SIGNED_NATIVE_393_TIME_ERROR',p,max(v['relative'] for v in result),max(v['second'] for v in result),hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
-          main()
-          CURVES
-          python -u physical_time393.py &
-          child=$!
-          while kill -0 "$child" 2>/dev/null; do
-            for j in $(seq 1 250); do
-              if ! kill -0 "$child" 2>/dev/null; then break; fi
-              sleep 9
-            done
-            if kill -0 "$child" 2>/dev/null; then
-              (
-                cd "$RUNNER_TEMP/readout-repo"
-                until git pull --rebase origin main; do sleep 10; done
-                git diff --exit-code 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
-                echo "READ_HEAD $(git rev-parse origin/main)"
-              )
-            fi
-          done
-          wait "$child"
+          from flint import ctx,arb
+          import contactbase as E,price as P,fixed_local as S
+          ctx.prec=240
+          ex=E.ex
+          NQ=576;NR=208;M=128;H=M+1
+          def fl(z):
+              f=float(z.mid())
+              assert abs(z-ex(f)) < arb('3e-16')*abs(z)+arb('1e-34')
+              return f
+          def pn(x,n):
+              p=[arb(1)]
+              if n:p.append(x)
+              for i in range(2,n+1):p.append(2*x*p[-1]-p[-2])
+              return p
+          def cutoff(x,w,active):
+              if not active:return arb(0),arb(0)
+              a=x/ex(w)
+              return 1-a**3*(10-15*a+6*a*a),-30*a*a*(1-a)**2/ex(w)
+          def bvals(x,k,ii):
+              a={ii:(arb(1),arb(0))}
+              for d in (1,2,3):
+                  v={}
+                  for j in range(ii-d,ii+1):
+                      y=arb(0);dy=arb(0)
+                      if j in a and k[j+d]>k[j]:
+                          inv=1/(k[j+d]-k[j]);u=(x-k[j])*inv;p,q=a[j];y+=u*p;dy+=inv*p+u*q
+                      if j+1 in a and k[j+d+1]>k[j+1]:
+                          inv=1/(k[j+d+1]-k[j+1]);u=(k[j+d+1]-x)*inv;p,q=a[j+1];y+=u*p;dy+=u*q-inv*p
+                      v[j]=(y,dy)
+                  a=v
+              return list(a.values())
+          def partition(n,end):
+              a=int(round((n-3)*.61));s=np.linspace(0,1,a+1)
+              u=(.58*s+.21*(1-np.cos(np.pi*s)))*S.X;b=n-3-a;s=np.linspace(0,1,b+1)
+              z=S.X+(.58*s+.21*(1-np.cos(np.pi*s)))*(end-S.X)
+              return np.r_[[0.]*4,u[1:],z[1:-1],[end]*4]
+          def initial_words(t):
+              slab=0 if t<=.25 else (1 if t<=.75 else 2);first,last=[0.,.25,.75,1.][slab:slab+2]
+              a=(ex(t)-ex(first))/(ex(last)-ex(first))
+              tt=[ex(v)*math.comb(25,k)*a**k*(1-a)**(25-k) for k,v in enumerate(S.wt[slab])]
+              total=sum(tt);weight=[v/total for v in tt];active=[(i,w) for i,w in enumerate(weight) if w!=0]
+              @lru_cache(maxsize=3)
+              def jets(j):
+                  edge=(j==len(S.xk)-1);source=S.V0[slab,:,-1] if edge else S.U0[slab,:,j]
+                  out={}
+                  for axis in range(3):
+                      for m in range(int(axis!=2),26,2):
+                          v=[sum(w*ex(source[i,d,m,axis]) for i,w in active) for d in range(3)]
+                          if edge:
+                              h,k=map(ex,S.seam);v=[v[0],h*v[1],h*h*v[2]+k*v[1]]
+                          out[axis,m]=v
+                  return out
+              @lru_cache(maxsize=3)
+              def words(j):
+                  z0,z1=jets(j),jets(j+1);h=ex(S.xk[j+1])-ex(S.xk[j])
+                  out=np.zeros((6,2,3,H))
+                  for a,m in z0:
+                      f,df,d2=z0[a,m];g,dg,g2=z1[a,m];u=h*df;v=h*h*d2/2;e=g-f-u-v;k=h*dg-u-2*v;l=h*h*g2/2-v
+                      z=[f,u,v,10*e-4*k+l,-15*e+7*k-2*l,6*e-3*k+l]
+                      for i,y in enumerate(z):
+                          out[i,0,a,m]=fl(y)
+                          if i:out[i-1,1,a,m]=fl(y*i/h)
+                  return out.reshape(6,-1)
+              return words
+          def spectral(rows):
+              degree=max(len(v)-1 for r in rows[:3] for field in r for v in field.values());out=np.zeros((degree+1,2,3,H))
+              for a in range(3):
+                  for m in range(H):
+                      v=[arb(0) for k in range(degree+1)]
+                      for r in rows[:3]:
+                          for k,z in enumerate(r[a].get(m,[])):v[k]+=z
+                      d=[arb(0) for k in range(degree+3)]
+                      for i in range(degree-1,-1,-1):d[i]=d[i+2]+2*(i+1)*v[i+1]
+                      d[0]/=2
+                      for i in range(degree+1):
+                          out[i,0,a,m]=fl(v[i]);out[i,1,a,m]=fl(d[i]*2/ex(S.X))
+              return out.reshape(degree+1,-1),degree
+          def fitwords(z,kn):
+              cfg=z['c'];m=int(z['m']);n=int(z['n']);assert 2*m==M
+              co=np.zeros((n,3,H));ix=0
+              for a in range(3):
+                  for k in range(int(a!=2),2*m+1,2):
+                      co[:,a,k]=cfg[ix];ix+=1
+              assert ix==len(cfg)
+              ws=z['waist'];keep=np.zeros((2,3,H));loss=np.zeros((2,2,3))
+              for k,v in enumerate(ws):
+                  for a in range(3):
+                      w=v[:,a];odd=(a==1)
+                      parity=(k%2==int(a!=2))
+                      if k<H and parity:
+                          keep[:,a,k]=-w.imag if odd else w.real
+                          w=w.real if odd else w.imag
+                      else:w=abs(w.real)+abs(w.imag)
+                      loss[0,:,a]+=abs(w);loss[1,:,a]+=k*abs(w)
+              # Uniform unrepresented native first-jet amplitudes on the full circle.
+              tail=np.array([7.813*(loss[0,0]+.24*loss[0,1])+loss[0,1],loss[1,0]+.24*loss[1,1]])*(1+1e-12)+1e-30
+              return co,keep,tail
+          def mul(a,b):
+              # Independent absolute error for converting 240-bit entries and a binary64 dot with at most 129 terms.
+              y=a@b;e=(1.2e-15+(a.shape[-1]+3)*1.13e-16)*(abs(a)@abs(b))+1e-29
+              return y,e
+          def sumterms(terms):
+              y=sum(a for a,b in terms);e=sum(b+8e-16*abs(a) for a,b in terms)+1e-29
+              return y,e
+          def boxdata(a,b,j,ii,kn,cosr,d):
+              A=ex(a);B=ex(b);mid=.5*(a+b);s0=ex(S.xk[j]);h=ex(S.xk[j+1])-s0;XX=ex(S.X)
+              T=[];B0=[];V=[];D0=[];D1=[];AN=[];AD=[]
+              assert h>0,(a,b,j,S.xk[j:j+2])
+              for inode,r in enumerate(cosr):
+                  x=B if inode==0 else (A if inode==len(cosr)-1 else (A+B+(B-A)*r)/2)
+                  u=(x-s0)/h; powers=[arb(1)]
+                  for k in range(5):powers.append(powers[-1]*u)
+                  if not all(v.is_finite() for v in powers):raise ArithmeticError((a,b,j,ii,inode,str(u),str(x),str(h)))
+                  B0.append([fl(v) for v in powers]);T.append([fl(v) for v in pn(2*x/XX-1,d)])
+                  ca,cc=cutoff(x,.12,mid<.12);bb=bvals(x,kn,ii)
+                  D0.append([fl((1-ca)*p) for p,q in bb]);D1.append([fl((1-ca)*q-cc*p) for p,q in bb])
+                  f,df=cutoff(x,.24,mid<.24);AN.append([fl(f),fl(f*x)]);AD.append([fl(df),fl(df*x+f)])
+              return [np.array(i) for i in (B0,T,D0,D1,AN,AD)]
+          def trigtables():
+              ang=[arb.pi()*j/(2*NQ) for j in range(4*NQ)]
+              cos=np.array([fl(v.cos()) for v in ang]);sin=np.array([fl(v.sin()) for v in ang]);k=np.arange(H);idx=k[:,None]*np.arange(NQ+1)[None]%(4*NQ)
+              return cos[idx],sin[idx]
+          def evaluate(co,er,Q,tail):
+              c,s=Q;k=np.arange(H);J=[];ee=0.
+              for i in (1,0):
+                  vv=[]
+                  for a in range(3):
+                      z=co[:,i,a];e=er[:,i,a]
+                      tab=(s if a==1 else c) if i==1 else (c if a==1 else -s)
+                      w=1 if i==1 else k
+                      active=np.flatnonzero(np.any(z!=0,axis=0)); y=(z*w)[:,active]@tab[active]; fac=1.2e-15+(len(active)+3)*1.13e-16
+                      ee=max(ee,float(np.max(np.sum((e+fac*abs(z))*w,axis=1)))+tail[0 if i else 1,a])
+                      vv.append(y)
+                  J.append(np.stack(vv,axis=-1))
+              return np.stack(J,axis=2),ee+1e-27
+          def sp(a):return abs((a[...,0,0]+a[...,1,1])/2)+np.hypot((a[...,0,0]-a[...,1,1])/2,a[...,0,1])
+          def white(J,Q):
+              mid=J[len(J)//2];G=mid@mid.swapaxes(-1,-2);a,b=np.linalg.eigh(G);Y=(b/np.sqrt(a)[:,None,:])@b.swapaxes(-1,-2)
+              c,s=Q;k=np.arange(0,17,2);ans=np.zeros((len(mid),2,2));mass=0.
+              for i,j in [(0,0),(0,1),(1,1)]:
+                  base=c[k].T if i==j else s[k[1:]].T
+                  coef=np.round(np.linalg.lstsq(base,Y[:,i,j],rcond=None)[0]*2**34)/2**34
+                  ans[:,i,j]=ans[:,j,i]=base@coef;mass+=float(np.sum(abs(coef)))**2*(1 if i==j else 2)
+              return ans,np.sqrt(mass)*(1+1e-12)
+          def radial_surrogate(nodes,error,Tr,rd,qd):
+              from scipy.fft import dct
+              # The selected binary64 coefficients define an actual low-degree polynomial separately at each frozen longitude.
+              coeff=dct(nodes,axis=0,type=1)/NR;coeff[0]*=.5
+              angular=fl(1/(arb(qd)*arb.pi()/(4*NQ)).cos())*(1+2e-14)
+              full=fl(1/(arb(rd)*arb.pi()/(2*NR)).cos())*(1+2e-14);options=[]
+              for d in (7,14,28):
+                  cc=coeff[:d+1];pp=(Tr[:,:d+1]@cc.reshape(d+1,-1)).reshape(nodes.shape)
+                  eps=2e-13*float(abs(cc).sum(axis=0).max())+1e-26
+                  small=fl(1/(arb(d)*arb.pi()/(2*NR)).cos())*(1+2e-14)
+                  proxy=float(sp(pp).max())+eps;remainder=float(sp(nodes-pp).max())+eps+error+1e-25
+                  options.append([angular*(small*proxy+full*remainder),d,proxy,remainder])
+              return min(options,key=lambda x:x[0])
+          from scipy.fft import dct,dst
+          def tables(N):
+              ans=[]
+              for j in range(N+1):
+                  u=(1-(arb.pi()*j/N).cos())/2;row=[]
+                  for k in range(7):
+                      w=arb(1)
+                      for l in range(7):
+                          if l!=k:w*=(6*u-l)/(k-l)
+                      row.append(fl(w))
+                  ans.append(row)
+              return np.array(ans)
+          def coeff(z,odd,dr,dq):
+              v=dct(z,axis=0,type=1)/NR;v[[0,-1]]*=.5;v=v[:dr+1]
+              if odd:v=dst(v[:,1:-1],axis=1,type=1)/NQ;return v[:,:dq]
+              v=dct(v,axis=1,type=1)/NQ;v[:,[0,-1]]*=.5;return v[:,:dq+1]
+          def matrices(U,dr,dq,eqr,Q):
+              # Binary64 coefficients define a single tensor polynomial on the whole real spatial cell.
+              p=np.empty_like(U);mass=0.
+              for i,j in ((0,0),(0,1),(1,1)):
+                  odd=i!=j;c=coeff(U[...,i,j],odd,dr,dq)
+                  q=Q[1][2:2*dq+1:2] if odd else Q[0][:2*dq+1:2]
+                  p[...,i,j]=p[...,j,i]=(eqr[:,:dr+1]@c)@q
+                  mass+=float(abs(c).sum())*(2 if odd else 1)
+              return p,mass*(1+1e-12)+1e-27
+          def fitframe(J,eqr,Q):
+              g=J@J.swapaxes(-1,-2);a,b=np.linalg.eigh(g);I=(b/np.sqrt(a)[...,None,:])@b.swapaxes(-1,-2)
+              Y,m=matrices(I,5,24,eqr,Q);return Y,m
+          def sf(r,q):
+              return fl(1/(arb(r)*arb.pi()/(2*NR)).cos()/(arb(q)*arb.pi()/(4*NQ)).cos())*(1+1e-13)
+          def spatial(V,er,rd,qd,eqr,Q):
+              opts=[];full=sf(rd,qd)
+              for dr,dq in ((6,12),(11,23),(19,40),(28,56)):
+                  P,m=matrices(V,dr,dq,eqr,Q);pe=2.5e-13*m+1e-27
+                  proxy=float(sp(P).max())+pe;rem=float(sp(V-P).max())+pe+er+1e-25
+                  opts.append(sf(dr,2*dq)*proxy+full*rem)
+              return min(opts)*(1+1e-12)+1e-16
+          def timeprice(y,e,ref,eg,kk,rd,qd,eqr,Q):
+              N=40;rows=tables(N);dy=y[1:]-y[0];dm=float(abs(dy).max());ym=float(abs(y[0]).max());vals=[];errs=[];up=[];low=0
+              for w in rows:
+                  Y=y[0]+np.tensordot(w[1:],dy,axes=1)
+                  eps=float(abs(w)@e)+2.46*8e-15*(ym+float(abs(w).sum())*dm+1e-15)
+                  m=float(np.linalg.norm(Y,axis=(-2,-1)).max());g=Y@Y.swapaxes(-1,-2);H0=g-ref
+                  err=eg+eps*(2*m+eps)+5e-15*(1+m*m);vals.append(H0);errs.append(err)
+                  up.append(spatial(H0,err,rd,qd,eqr,Q));low=max(low,(float(sp(H0).max())-err-1e-15)/(1+kk))
+              # The second-derivative remainder pays only the true temporal oscillation. Deduct the first value before coefficient extraction.
+              A=np.asarray(vals);cc=dct(A-A[0],axis=0,type=1)/N;cc[0]*=.5
+              ce=2*sum(errs)/N+2e-13*float(np.max(abs(A)))+2e-26
+              # Coefficients n>0: the subtracted common value is exactly orthogonal to every nonconstant DCT row.
+              rem=0.
+              for j in range(1,13):
+                  Hc=cc[j];rem+=j*j*(sf(rd,qd)*(float(sp(Hc).max())+2*ce+1e-16))
+              gap=(np.pi/N)**2*rem/8*(1+1e-12)+1e-16
+              ordinary=fl(1/(6*arb.pi()/N).cos())*max(up)*(1+1e-12)+1e-16
+              return [max(0.,low*1e9),min(ordinary,max(up)+gap)/(1-kk)*1e9,gap*1e9]
+          def run(shard):
+              p=Path('extra-true-words.npz');z=np.load(p);ts=z['dates'].tolist();ws=np.moveaxis(z['ws'],1,-1).reshape(len(ts),2,-1)
+              cfg,bases,states=P.model();raw=E.exact_coefficients(ts,cfg,bases,states);cs=[spectral(r) for r in raw];deg=max(d for c,d in cs);cw=[c for c,d in cs];native=[initial_words(t) for t in ts]
+              knots=[];aks=[];fields=[]
+              for k in range(3):
+                  n,m=int(z['n'][k]),int(z['m'][k]);kn=z['k%d'%k];knots.append(kn);aks.append(list(map(ex,kn)))
+                  co=np.zeros((len(ts),n,3,H));jj=0
+                  for a in range(3):
+                      for b in range(int(a!=2),2*m+1,2):co[:,:,a,b]=z['c%d'%k][:,:,jj];jj+=1
+                  fields.append(co)
+              cuts=np.unique(np.r_[S.xk,.12,.24,S.X,*[kn[(kn>=0)&(kn<=S.X)] for kn in knots]])
+              rd=2*max(8,deg)+10;qd=2*M+96;assert rd<NR and qd<2*NQ
+              cr=[(arb.pi()*i/NR).cos() for i in range(NR+1)];Q=trigtables();eqr=np.array([[fl((arb.pi()*i*j/NR).cos()) for j in range(29)] for i in range(NR+1)])
+              rows=[];zero=np.zeros((2,3))
+              source=Path('new-extra-shoulder-%d.json'%shard);prior=json.loads(source.read_text());source_hash=hashlib.sha256(source.read_bytes()).hexdigest();assert prior['source_sha256']==hashlib.sha256(p.read_bytes()).hexdigest()
+              previous={r['i']:r for r in prior['cells']};limits=[1.489,1.4715];tasks=[]
+              for i,(a,b) in enumerate(zip(cuts,cuts[1:])):
+                  if i%4!=shard:continue
+                  r=previous[i];assert r['x']==[a,b]
+                  targets=[s for s in range(2) if r['price'][s][2][1]>=limits[s]]
+                  if targets:
+                      bound=[a,a+(b-a)/2,b]
+                      assert a<bound[1]<b
+                      for j0 in range(2):tasks.append((i,j0,bound[j0],bound[j0+1],targets))
+              processed={}
+              for i,piece,a,b,targets in tasks:
+                  mid=(a+b)/2;j=min(len(S.xk)-2,np.searchsorted(S.xk,mid,side='right')-1);extra=[]
+                  for k,(kn,ak) in enumerate(zip(knots,aks)):
+                      ii=min(len(kn)-5,np.searchsorted(kn,mid,side='right')-1)
+                      B,T,D,D1,U,U1=boxdata(a,b,j,ii,ak,cr,deg);extra.append((D,D1,ii))
+                  # The common factors B,T,U,U1 do not depend on which B-spline knot set was used.
+                  samples=[[] for k in range(3)];errors=[[] for k in range(3)]
+                  for it,t in enumerate(ts):
+                      y,er=sumterms([mul(B,native[it](j)),mul(T[:,:len(cw[it])],cw[it])])
+                      y=y.reshape(-1,2,3,H);er=er.reshape(y.shape)
+                      if it==0:
+                          J,e0=evaluate(y,er,Q,zero);W,mass=fitframe(J,eqr,Q);assert mass<90
+                          def project(J,e):
+                              Z=W@J;ee=mass*(2.46*e+3.2e-14*(1+float(abs(J).max())))+1.e-26;return Z,ee
+                          Y,e=project(J,e0);ref=Y@Y.swapaxes(-1,-2);norm=float(np.linalg.norm(Y,axis=(-2,-1)).max());eg=e*(2*norm+e)+5e-15*(1+norm*norm)
+                          kk=spatial(ref-np.eye(2),eg,rd,qd,eqr,Q);assert kk<.2,(i,kk)
+                          for k in range(3):samples[k].append(Y);errors[k].append(e)
+                          continue
+                      ary=[];ers=[]
+                      for mat in (U,U1):
+                          vi,ei=mul(mat,ws[it]);ary.append(vi.reshape(-1,3,H));ers.append(ei.reshape(-1,3,H))
+                      av=np.stack(ary,axis=1);y,er=sumterms([(y,er),(av,np.stack(ers,axis=1))])
+                      for k,(D,D1,ii) in enumerate(extra):
+                          co=fields[k][it,ii-3:ii+1].reshape(4,-1);vals=[];errs=[]
+                          for mat in (D,D1):
+                              v,e=mul(mat,co);vals.append(v.reshape(-1,3,H));errs.append(e.reshape(-1,3,H))
+                          y,er=sumterms([(y,er),(np.stack(vals,axis=1),np.stack(errs,axis=1))]);J,ej=evaluate(y,er,Q,zero);Y,e=project(J,ej)
+                          samples[k].append(Y);errors[k].append(e)
+                  for seg in targets:
+                      ids=z['pieces'][seg];k=2
+                      d=timeprice(np.asarray([samples[k][j] for j in ids]),np.asarray([errors[k][j] for j in ids]),ref,eg,kk,rd,qd,eqr,Q)
+                      processed.setdefault((i,seg),[]).append((piece,a,b,d))
+                  print('TIGHT_NESTED',shard,i,piece,targets,[processed[i,s][-1][-1] for s in targets],flush=True)
+              for (i,s),parts in processed.items():
+                  parts.sort();assert len(parts)==2 and [r[0] for r in parts]==[0,1] and parts[0][2]==parts[1][1]
+                  cell=previous[i];assert cell['x']==[parts[0][1],parts[-1][2]];original=cell['price'][s][2]
+                  d=[max(r[-1][j] for r in parts) for j in range(3)]
+                  original[0]=max(original[0],d[0]);original[1]=min(original[1],d[1]);assert original[0]<=original[1]
+              rows=list(previous.values())
+              d=dict(part=shard,dates=ts,segments=z['pieces'].tolist(),radial=NR,angle=NQ,time=40,cells=rows,retightened=len(processed),prior=source_hash,highest=np.max([r['price'] for r in rows],axis=0).tolist(),source_sha256=hashlib.sha256(p.read_bytes()).hexdigest())
+              f=Path('tight-extra-shoulder-%d.json'%shard);f.write_text(json.dumps(d,separators=(',',':'))+'\n');print('TIGHT_NESTED_WHOLE_SHOULDER',shard,d['highest'],hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(os.environ['SECTION']))
+          EXTRACERT
+          python -u extra.py
       - uses: actions/upload-artifact@v4
         with:
-          name: physical-native-time393-${{ matrix.part }}
+          name: tight-extra-continuum-${{ matrix.part }}
           path: |
-            ${{ runner.temp }}/data/physical_time393.py
-            ${{ runner.temp }}/data/physical-time-remainder-*.json
+            ${{ runner.temp }}/extra.py
+            ${{ runner.temp }}/extra-true-words.npz
+            ${{ runner.temp }}/tight-extra-shoulder-*.json
+  reduce:
+    needs: update
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tight-extra-continuum-*
+          path: data
+      - run: |
+          python - <<'SUM'
+          from pathlib import Path
+          import json,hashlib
+          files=sorted(Path('data').rglob('tight-extra-shoulder-*.json'));assert len(files)==4
+          part=[json.loads(f.read_text()) for f in files];assert len({r['source_sha256'] for r in part})==1
+          p=part[0];n=len(p['segments']);res=[[[max(r['highest'][j][i][k] for r in part) for k in (0,1)] for i in range(3)] for j in range(n)]
+          d=dict(intervals=[[p['dates'][a[0]],p['dates'][a[-1]]] for a in p['segments']],levels=res,whole=[[max(row[i][k] for row in res) for k in (0,1)] for i in range(3)],input=p['source_sha256'],reports=[hashlib.sha256(f.read_bytes()).hexdigest() for f in files])
+          f=Path('tight-extra-refinements.json');f.write_text(json.dumps(d,separators=(',',':'))+'\n');print('TRUE_EXTRA_SHOULDER_STAGES',d,hashlib.sha256(f.read_bytes()).hexdigest())
+          SUM
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tight-actual-extra-refinements
+          path: tight-extra-refinements.json
