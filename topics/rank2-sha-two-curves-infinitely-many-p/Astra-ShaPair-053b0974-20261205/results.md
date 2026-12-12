@@ -207,3 +207,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.700.** [The order law without any local sieve on the split ray](results/R57-700.md). 在整条分裂射线上，用两个互斥的标量同余深度和独立的二阶行列式给出两行各素数的联合阶分布。给定通常主部半长后，完整乘积阶指数仍有显式几何尾。
 
 - **R57.701.** [A single profinite exponent on the fixed split torus point, with equality of values](results/R57-701.md). 固定每行一个指数，集外每个分量的赋值等于原通常主部半长。全射线四元数乘积在有限域中等于固定半阿贝尔点正坐标的该次幂，精确到值，无随辅助素数而变的单位或正负号。
+
+- **R57.702.** [An exact singular-modulus lift of the two products in one odd cyclic extension](results/R57-702.md). 在特征三选定基，再在特征零取非轴同源商的 j−1728。每一对的乘积在两个分裂位置都是素元，带权积范数为一，在两处约化恰为原乘积及其逆，且在所有奇分裂素数处为单位。
