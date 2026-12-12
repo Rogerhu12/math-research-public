@@ -10,6 +10,8 @@
 
 ## A root　同一真实闭球上的两向度量
 
+[调整中盘的时间六阶](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#infinitesimal-and-higher-order-metric-equations-on-the-adjusted-middle-disk) 一阶谱残差.02718，w₁=.003六阶真盘焦1.05657。联改中盘、奇速度及实步。
+
 [三次实插值加极峰](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#correcting-the-interior-polar-contact-of-the-thirty-seven-position-cubic) 217时谱.002240、焦1.00752转至v=.18937。
 
 [联动钟原样细分](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#exact-insertion-into-the-coupled-piecewise-affine-time-correction) 九段到十八段，397时谱.003419→.004428、内焦.99636，初径球笼仍过。

@@ -442,3 +442,36 @@ The maximum over the local best relative directional differences is 3.78831e-9. 
 Use [script](https://github.com/Rogerhu12/math-research-public/blob/71ace952c78bbfa0a565ee7090c439a550276d87/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/71ace952c78bbfa0a565ee7090c439a550276d87/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48914094313, archive 16590937675 SHA-256 ce45d6ba1a21965689d75c5b9536aff94f69ae03d49ef53466769584fdb45aa6, disks.json SHA-256 53bb5af4f8d433bf3bdf04f78ef199161dce995a791a936b0fcf5b4dd5b27759, axis.json SHA-256 db2f949df83eef1cd0cae071f06182fc5b913ded369aeba183971d5d175bc16e on precisely that entire span of the first disk. Reducing the trial radius to .298685, increasing the angular Taylor degree from 13 to 17, and allowing radial depth 17 and extra angular depth 14 gives 24,548 accepted leaves and the same count of failures. Both computations give a sampled material-axis witness at $v=.00410546112060546875$, with norm between .89783055032934 and .89783055032935. That witness does not resolve the focal problem.
 
 The discrepancy is already present at the boundary. At $\phi=.995$ in position zero the ratio $.298685\,C |J|/q$ exceeds 1.027 using the first-order turn $q$ and shared Gauss field $J$ of the unmodified positions. The boundary acceleration therefore requires an actual correction. Its cause is distinct from the even-order primitive issue. Both orders used here are odd.
+
+## Infinitesimal and higher order metric equations on the adjusted middle disk
+
+**Numerical evidence.** Use the [adjusted middle map](../results/R940-the-sign-changing-waist-has-a-uniform-exact-annulus-for-the-prescribed-central-disk-metric.md) itself as comparison on the complete double disk. Freeze its waist curvature polynomial, pole determinant and all position coefficients. Write $x=w_1$ for the first moving arclength turn coefficient, in its original units. Require the moving disk at $-x$ to be the quarter-turn conjugate of the one at $x$. This separates the formal equations into two linear systems.
+
+Write $(Z_j,B_j)$ for the coefficients of $x^j$ in header and free body, and $F_j$ for the Cartesian position coefficients after **nonlinear reconstruction**. In the body, at frequency index $l$ the horizontal coefficients satisfy $Y_l=(-1)^{l+j}X_l$ and vertical coefficients vanish for $l+j$ odd. The changing turn coefficients have index of parity $j$. Pole height may vary at even orders and logarithmic anisotropy at odd orders. The clock gives $(w_1)_j=[j=1]$. In particular the dimensions before fixing the clock are 933 for even orders and 904 for odd orders.
+
+If $U_i$ is the derivative of $F_i$ in a reference orthonormal frame at a material point, the coefficient to cancel is
+$$
+ \sum_{i=0}^j U_i^T U_{j-i}.
+$$
+The $j$-th header and body enter only through the linearization at the fixed center. Use the lower orders in the power series for the unit normal, reciprocal turn, polar exponentials and arclength integral, then apply the resulting known term on the right. The linear operator in each parity is computed once. Fit the two diagonal entries and $\sqrt2$ times the mixed entry with a small quadratic regularizer on the field and its spatial derivatives. The solve uses normal equations in binary64. The independent coefficient check uses the nonlinear recursion again on a different grid. At nonzero $x$ substitute the truncated **parameters** in the original analytic map before measuring its first and second derivatives.
+
+Use [script](https://github.com/Rogerhu12/math-research-public/blob/bbace4f5e3f7ae64503926cc080212e700f6af95/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/bbace4f5e3f7ae64503926cc080212e700f6af95/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48917090088. Input annulus/pivot-1.npz SHA-256 735f6a3d2f238b3a062204ec4e6a5f5ac472de3418ef29ed5556bdb2817221ee from archive 16586360028 SHA-256 901d38a1916471c5334e2ed4c0c51e1440e27cf3ed04ba65f0d60a38cb251e65. Output archive 16590949314 SHA-256 4fb2f442f64591d4ff6400a44c446e05630c8dd8910da8a8ed78bea0fc209a30. Fit at $30\cdot8$ radial sites and 89 angular sites, check at $30\cdot12$ and 179 respectively. For $\mu=10^{-8}$ the columns give the spectral peak of the individual coefficient, its rms, maximum Euclidean position coefficient, and the independently reconstructed full relative error and focal ratio at $x=.01$ using all coefficients through that degree. The radius in the ratio is $.29869$.
+
+|degree|coefficient peak|rms|max position|relative metric|focus|
+|---:|---:|---:|---:|---:|---:|
+|1|0.02718033|0.004207732|0.3491187|0.0002783250|1.268116|
+|2|0.2754078|0.02160610|0.6126361|0.0002759402|1.197917|
+|3|4.462622|0.2672556|5.588971|0.0002762849|1.208782|
+|4|236.0662|12.11813|507.6375|0.0002762959|1.205224|
+|5|14563.96|674.1478|9195.547|0.0002762953|1.205564|
+|6|554995.7|27096.37|1001781|0.0002762945|1.205743|
+
+For all three regularization choices the first-order peak occurs at $(v,\phi)=(.2882578783,.8928779053)$ on this check. At $x=.003$ the degree-six parameters in block zero give metric peak $.00008196590$ and focal ratio $1.05657$. The waist principal curvature ratio is below $.746$ there. At $x=.033$ the predicted minimum turn is already negative. Small regularization changes do not solve the linearized defect.
+
+|block|regularizer|first-order peak|series and price file SHA-256 in order|
+|---:|---:|---:|---|
+|0|1e-8|0.02718033|598ca9ca64629f3f57d1556e2cb5a07dddd86ad869c74d915785356c7e9287bb 06d2f223f21c728199dabf2a94d903819bf2a065eac852a5e999302a2ff63a38|
+|1|1e-10|0.02717993|aea967dfbec92ef18e95db8728398cee4f11a83baa9972a7300d7f5fe0eac3dc ed4b2e3fcbe5eea47ee3f9537b82f40853c4317cc47dc99e0450d533942601a5|
+|2|2e-12|0.02717992|b91b0abedc55f7f3a6196ee9e20262070f0b192e45e4243718fa73b9a85fd956 ca5832fe96f97d48735629eb3da816ddf88c3083dde679f22879b80184338d16|
+
+Files are series-i.npz and prices-i.json, with i the block number. The coefficient peaks are sampled residuals from a finite, regularized system. They do not prove an obstruction to an infinitesimal bending. This result motivates varying the center jointly with a normalized velocity, while retaining the actual distant poses and a positive finite excursion in the objective.
