@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2721（The integral Kato cofactor and the usual Selmer determinant on the whole silent tame group ring）**。$389\mathrm a1$ 在普通非异常大素数的全静默驯群环上，原实周期 Kato 类是松弛矩阵余子式的单位倍。补入奇异定位行，真实加号元素生成通常 Selmer 对偶的第零 Fitting 理想，含全部非本原面。[完整证明](results/R2721-the-integral-kato-cofactor-and-the-usual-selmer-determinant-on-the-whole-silent-tame-group-ring.md)。
+
 - **R2720（Resolving the signs of the actual divided point on cyclotomic orbits）**。实际整除点的群环商与三次 Brandt 表在深度一生成同一理想。若模 $p$ 首非零次数小于 $p$ 则任意深度成立。最优方向上，$2k$ 维时 $k<p$ 可取所有深度，一般可取 $h>1+(k-1)/(p-1)$。[完整证明](results/R2720-resolving-the-signs-of-the-actual-divided-point-on-cyclotomic-orbits.md)。
 
 - **R2719（The typical logarithmic height and simultaneously primitive exterior valuations of the original angular product）**。密度一射线上原高度为 $q(\log q)^{\beta-1+o(1)}$，$\beta=(2+\sqrt3)/6$，且有许多避开任意固定集合的本原外部赋值。[完整证明](results/R2719-the-typical-logarithmic-height-and-simultaneously-primitive-exterior-valuations-of-the-original-angular-product.md)。
