@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-a-square-root-rank-of-the-actual-first-variation-forms",
+  "summary": "全部互补权的一阶变化系数在几何超奇异点上的评价矩阵，秩至少为 ⌈⌊√((p−5)/2)/4⌋/2⌉。用二幂处的三阶递推消去 Bernoulli 常数项，再以有理频率和合流 Vandermonde 取得一致下界。",
+  "gap": "秩下界允许许多零行，尚不能保证实际有理点的局部检测，且需把非零变化量接入真正的高层必要条件。",
+  "more": "核查有理超奇异点的共同零点、横向高层配对及其提升精度。",
+  "msg": "Prove square-root growth of the geometric variation rank via the full dyadic recurrence"
+ }
+]
