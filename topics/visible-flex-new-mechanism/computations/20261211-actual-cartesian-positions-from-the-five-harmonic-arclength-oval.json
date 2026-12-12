@@ -5,7 +5,7 @@
   "start_K": -0.25,
   "pole_curvature": 1.4904758947841807,
   "length": 2.285732426255858,
-  "R": 0.298772,
+  "R": 0.298725,
   "knots": [
     0,
     0.008,
@@ -57,7 +57,7 @@
     0.958,
     1
   ],
-  "continuation": "Refine the actual weighted 19-control motion from its latest fitted scale and turn. Compare native contraction, normalization and all derivatives to the vectorized original before taking each preconditioned series. The common tensor responds to each physical control.",
+  "continuation": "Full two-piece cover. Each job takes four of each eight consecutive angular panels. Freeze the actual 31 percent weighted metric and the physical affine motion of the latest scaled nineteen-control solution.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -72,7 +72,7 @@
   "first_motion": 0,
   "start_eta": 0,
   "modes": 20,
-  "outer": 1.49321,
+  "outer": 1.49356,
   "speed_knots": [
     0,
     0.032,
@@ -99,7 +99,7 @@
       "zip": "61cc56d0a3d5e310147fe5d3c92ef351683bb07794c4a9f2b591ec480200d24c"
     }
   ],
-  "gap": 0.89716,
+  "gap": 0.89704,
   "tensor_terms": 4,
   "tensor_knots": [
     0,
@@ -116,7 +116,7 @@
     0.972,
     1
   ],
-  "odd_terms": 5,
+  "odd_terms": 0,
   "chunk": 380,
   "tolerance": 2e-8,
   "center": 0.5,
@@ -128,8 +128,8 @@
   ],
   "radial_bound": 1.49112,
   "check": {
-    "az": 197,
-    "shift": 0.28,
+    "az": 158,
+    "shift": 0.537,
     "off": [
       0,
       0.04561538461538461,
@@ -162,9 +162,56 @@
   ],
   "fit": [
     {
-      "nt": 60,
-      "az": 107,
-      "shift": 0.393,
+      "nt": 38,
+      "az": 70,
+      "shift": 0.372,
+      "off": [
+        0,
+        0.069,
+        0.259,
+        0.447,
+        0.692,
+        0.842,
+        0.976
+      ],
+      "spec": 2.1,
+      "metric": 0.00125,
+      "guard": 0.946,
+      "guard_w": 0.117,
+      "mu": 0.00001,
+      "scale": 0.001,
+      "times": [
+        0.00017,
+        0.047,
+        0.154,
+        0.208,
+        0.281,
+        0.348,
+        0.414,
+        0.4535,
+        0.495
+      ],
+      "prices": [
+        [
+          172,
+          4,
+          0.00057,
+          0.962,
+          0.16
+        ],
+        [
+          234,
+          6,
+          0.00076,
+          0.969,
+          0.209
+        ]
+      ]
+    },
+    {
+      "nt": 52,
+      "az": 106,
+      "shift": 0.757,
       "off": [
         0,
         0.031,
@@ -178,96 +225,36 @@
         0.998
       ],
       "spec": 2.1,
-      "metric": 0.00047,
-      "guard": 0.965,
+      "metric": 0.00118,
+      "guard": 0.952,
       "guard_w": 0.18,
-      "mu": 3.7e-7,
+      "mu": 0.000002,
       "scale": 0.001,
       "times": [
-        0.001,
-        0.017,
-        0.064,
-        0.107,
-        0.181,
-        0.2277,
-        0.314,
-        0.385,
-        0.407,
-        0.456,
-        0.489,
-        0.045,
-        0.1146,
-        0.037,
-        0.083
+        0.00017,
+        0.047,
+        0.154,
+        0.208,
+        0.281,
+        0.348,
+        0.414,
+        0.4535,
+        0.495
       ],
       "prices": [
         [
-          372,
+          196,
           4,
-          0.000446,
-          0.978,
-          0.12
+          0.00056,
+          0.968,
+          0.198
         ],
         [
-          542,
-          6,
-          0.000398,
-          0.978,
-          0.12
-        ]
-      ]
-    },
-    {
-      "nt": 72,
-      "az": 128,
-      "shift": 0.572,
-      "off": [
-        0,
-        0.004,
-        0.071,
-        0.201,
-        0.34,
-        0.447,
-        0.556,
-        0.677,
-        0.792,
-        0.91,
-        0.973,
-        0.997
-      ],
-      "spec": 2.1,
-      "metric": 0.00037,
-      "guard": 0.965,
-      "guard_w": 0.18,
-      "mu": 1.8e-7,
-      "scale": 0.001,
-      "times": [
-        0.001,
-        0.017,
-        0.064,
-        0.107,
-        0.181,
-        0.2277,
-        0.314,
-        0.385,
-        0.407,
-        0.456,
-        0.489
-      ],
-      "prices": [
-        [
-          526,
-          4,
-          0.000246,
-          0.979,
-          0.11
-        ],
-        [
-          470,
-          6,
-          0.000316,
-          0.98,
-          0.143
+          286,
+          7,
+          0.00086,
+          0.969,
+          0.24
         ]
       ]
     }
@@ -275,6 +262,76 @@
   "waist": 8,
   "point_pressure": 32,
   "introduce": false,
-  "count": 239,
+  "count": 180,
+  "den": 4320,
+  "order": 15,
+  "depth": 17,
+  "quadrant": 384,
+  "ng": 5,
+  "max_angle": 12,
+  "stop_after": 150,
+  "limit": 0.000914,
+  "breakpoints": [
+    0,
+    24,
+    90,
+    161,
+    192,
+    220,
+    260,
+    326,
+    387,
+    438,
+    483,
+    526,
+    574,
+    615,
+    654,
+    696,
+    736,
+    776,
+    816,
+    854,
+    891,
+    927,
+    963,
+    998,
+    1031,
+    1062,
+    1090,
+    1118,
+    1144,
+    1170,
+    1197,
+    1226,
+    1256,
+    1288,
+    1323,
+    1358,
+    1393,
+    1426,
+    1458,
+    1491,
+    1524,
+    1557,
+    1589,
+    1618,
+    1644,
+    1670,
+    1699,
+    1731,
+    1763,
+    1797,
+    1834,
+    1873,
+    1909,
+    1945,
+    1979,
+    2013,
+    2050,
+    2092,
+    2142,
+    2160
+  ],
   "fraction": 0.31
 }
