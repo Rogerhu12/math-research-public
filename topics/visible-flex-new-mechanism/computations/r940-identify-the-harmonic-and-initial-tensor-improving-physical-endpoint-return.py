@@ -1,0 +1,5 @@
+ID=48930546980
+ZIP="3fcb818dd12453ed330ba96af5f9e154bdb83196a34f24367a94fdf211d6de7a"
+PARENT=48926527880
+REPORT="full_registered_tangent_and_harmonic_area_field_on_the_attained_quintic_torus.json"
+CHOICES=[('selected_joint','retained_world_lowering_both_the_harmonic_wave_and_own_metric_peak.npz')]
