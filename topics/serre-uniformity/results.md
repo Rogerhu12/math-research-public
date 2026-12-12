@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-kummer-self-pairing-of-the-rational-cusp-generator**](results/R2119-the-kummer-self-pairing-of-the-rational-cusp-generator.md) 已证明。有理尖点生成元 Q 的 Kummer 自配对在 p 的赋值模 m 恰为 −6B(e/m)∑i²l_i，其中 l_i 是除法单位的各尖点阶。故在 J(Q) 整体去扭后可保留的最大检测模数为 m₀=gcd(m,(e/m)∑i²l_i)，且仍满射。对任意奇偶 e 用首项和驯分歧显式下降。
+
 - [**R2119-all-rational-torsion-on-the-original-normalizer-away-from-six-p-is-cuspidal**](results/R2119-all-rational-torsion-on-the-original-normalizer-away-from-six-p-is-cuspidal.md) 已证明。在原 J_ns⁺(p) 上，素于 6p 的全部有理扭点恰等于有理尖点子群的相应部分，为阶 m 的循环群。以模 s 的 Cartier 不动微分、Steinberg 单子模及双陪集上的二阶差分控制生成元个数。排除 s | p+1 的奇阶超尖表示。
 
 - [**R2119-full-positive-sign-detection-at-the-prescribed-auxiliary-primes**](results/R2119-full-positive-sign-detection-at-the-prescribed-auxiliary-primes.md) 已证明。实际原直线差在 r 新正号精确 rp² 级也有 Eisenstein 商，阶至少 h/gcd(h,log_a r)，h 是 gcd(e,r+1) 的素于六部分。规定原根同余级同时检测两种符号的全部惯性与旋转配对，两符号总秩至少 ∑(m_s−1)(b_s−1)。用特征 s 的权二障碍去掉正号旧形式。
