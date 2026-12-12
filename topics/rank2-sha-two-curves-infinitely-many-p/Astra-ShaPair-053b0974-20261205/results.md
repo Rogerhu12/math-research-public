@@ -383,3 +383,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.788.** [Sharp growth of actual integral series after adding a sparse set of angles](results/R57-788.md). 在每组方格增加 O(B log² B) 个标签，若 G1 失败则同时存在开圆盘整解，每一固定非零正组的 B(n)/n 倍系数对数上极限恰为两基高度之和的一半。因而角网和解析尾项本身不能把成本再提高。
 
 - **R57.789.** [All tame residues in one determinant of a consecutive prefix](results/R57-789.md). 两条原行共用显式非零规模和行号，每条仅用前 N+O(√N) 个数据。各素数插值和惰性列碰撞给出的整除已占满 N² log N 主项，额外整除只剩 O(N²) 预算。
+
+- **R57.790.** [Separating both original rows modulo all algebraic rotation differences](results/R57-790.md). 对每个酉角色，代数函数作右端的有限旋转差分恒等式迫使两条原行的系数分别在该角色为零。包括分歧、极点和任意层，故每个非扭旋转的固定解 W 均超越。
