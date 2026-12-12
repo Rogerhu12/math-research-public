@@ -70,7 +70,7 @@ def design(orig,history,grid):
     return np.array(physical),np.array(widths),np.array(targets),np.array(signs),labels
 
 
-def weights(initial,center,width):
+def weights(initial,center,width,tilt=None):
     X=initial[:,None,:,:];d=(X[:,:,0]-center)/width[None,:,None]
     V=X[:,:,1:3]/width[None,:,None,None]
     Q=np.sum(d*d,axis=2);p=np.maximum(0.,1.-Q)
@@ -81,6 +81,17 @@ def weights(initial,center,width):
     W[:,:,1:3]=-4*p[:,:,None]**3*J
     W[:,:,3:]=-4*p[:,:,None]**3*D2
     for i,(a,b) in enumerate(((0,0),(0,1),(1,1)),3):W[:,:,i]+=12*p*p*J[:,:,a]*J[:,:,b]
+    if tilt is not None:
+        tilted=np.any(tilt!=0.,axis=1)
+        factor=np.where(tilted[None,:],.5*(1.+np.einsum('pka,ka->pk',d,tilt)),1.)
+        first=.5*np.einsum('pksa,ka->pks',V,tilt)
+        second=.5*np.einsum('pksa,ka->pks',X[:,:,3:]/width[None,:,None,None],tilt)
+        polarized=W*factor[:,:,None]
+        polarized[:,:,1:3]+=W[:,:,0,None]*first
+        polarized[:,:,3:]+=W[:,:,0,None]*second
+        for j,(a,b) in enumerate(((0,0),(0,1),(1,1)),3):
+            polarized[:,:,j]+=W[:,:,a+1]*first[:,:,b]+W[:,:,b+1]*first[:,:,a]
+        return polarized
     return W
 
 
@@ -109,7 +120,7 @@ def temporal(t,knots):
     return a
 
 
-def section_rows(z,ref,W,tar,tar0,aux,hard,r,clock,stage):
+def section_rows(z,ref,W,tar,tar0,aux,hard,r,clock,stage,budget_target=None):
     T=z[:,1:3];T0=ref[:,1:3];normal=aux['N'];dual=np.linalg.solve(T@T.swapaxes(1,2),T)
     rows=[];e=[];kind=[]
     def add(J,val,tag,J0=None):
@@ -128,7 +139,21 @@ def section_rows(z,ref,W,tar,tar0,aux,hard,r,clock,stage):
         for k,sg in ((0,-1),(1,1)):
             val=sg*(l[:,k]-1);i=choose(val);b=V[i,:,k]
             dt=columns(z[i],W[i],tar);d0=columns(ref[i],W[i],tar0)
-            add(sg*dots(i,dt,T,b),val[i],0,-sg*l[i,k,None]*dots(i,d0,T0,b))
+            if budget_target is None:
+                add(sg*dots(i,dt,T,b),val[i],0,-sg*l[i,k,None]*dots(i,d0,T0,b))
+            else:
+                cap,eps=budget_target
+                # Jensen with the certified local sum of the actual cutoffs.
+                # At zero cutoff the entire one-jet vanishes exactly.
+                relative=1.+sg*eps
+                dnow=sg*dots(i,dt,T,b);dstart=-sg*relative*dots(i,d0,T0,b)
+                positive=dt if sg==1 else d0
+                vectors=np.einsum('pi,pkid->pkd',b,positive[:,:,1:3]);chi=W[i,:,0]
+                sq=np.einsum('pkd,pkd->pk',vectors,vectors)
+                price=np.divide(sq,chi,out=np.zeros_like(sq),where=chi>0)
+                if sg==1:dnow+=cap*price
+                else:dstart+=relative*cap*price
+                add(dnow,val[i],0,dstart)
     B=np.einsum('pid,pd->pi',z[:,3:],normal)[:,[0,1,1,2]].reshape(-1,2,2)
     l,V=eig(T,B)
     for k,sg in ((0,-1),(1,1)):
@@ -163,12 +188,42 @@ def section_rows(z,ref,W,tar,tar0,aux,hard,r,clock,stage):
     return vstack(rows),np.array(e),np.array(kind)
 
 
-def solve(banks,n,knots):
+
+def finite_exchange(z,ref,weights,targets,target0,time_weight,coeff,budget,eps):
+    ct=time_weight@coeff;c0=coeff[0]
+    def bounds(x,tar,co):
+        T=x[:,1:3];G=T@T.swapaxes(1,2);i=np.flatnonzero(co>0.)
+        if not len(i):return G,G
+        blocks=[];cost=[]
+        for p in range(0,len(x),96):
+            cut=slice(p,p+96);ww=weights[cut][:,i];d=columns(x[cut],ww,tar[i])[:,:,1:3]
+            ad=np.einsum('k,pkia->pia',co[i],d);tt=T[cut];lin=tt@ad.swapaxes(1,2)+ad@tt.swapaxes(1,2)
+            inv=np.divide(1.,ww[:,:,0],out=np.zeros_like(ww[:,:,0]),where=ww[:,:,0]>0.)
+            q=np.einsum('k,pk,pkia,pkja->pij',co[i],inv,d,d,optimize=True)
+            blocks.append(G[cut]+lin);cost.append(budget*q)
+        lo=np.concatenate(blocks);return lo,lo+np.concatenate(cost)
+    lt,ut=bounds(z,targets,ct);l0,u0=bounds(ref,target0,c0);T=z[:,1:3];T0=ref[:,1:3]
+    L=np.linalg.inv(np.linalg.cholesky(T0@T0.swapaxes(1,2)));A=[];vals=[];extrema=[]
+    for sg,pen in ((1,ut-(1+eps)*l0),(-1,(1-eps)*u0-lt)):
+        eig,V=np.linalg.eigh(L@pen@L.swapaxes(1,2));ix=old.top(eig[:,1],44);v=np.einsum('pji,pj->pi',L[ix],V[ix,:,1])
+        def data(x,tar):
+            D=columns(x[ix],weights[ix],tar)[:,:,1:3];U=np.einsum('pi,pia->pa',v,x[ix,1:3]);w=np.einsum('pi,pkia->pka',v,D)
+            chi=weights[ix,:,0];q=np.einsum('pka,pka->pk',w,w)
+            q=np.divide(q,chi,out=np.zeros_like(q),where=chi>0.)
+            return 2*np.einsum('pa,pka->pk',U,w),budget*q,np.sum(U*U,axis=1)
+        dt,pt,nt=data(z,targets);d0,p0,n0=data(ref,target0);relative=1+sg*eps
+        jt=sg*dt+(pt if sg==1 else 0.);j0=-sg*relative*d0+(relative*p0 if sg==-1 else 0.)
+        rows=jt[:,None,:]*time_weight[None,:,None];rows[:,0]+=j0
+        A.append(csr_matrix(rows.reshape(len(ix),-1)));vals.extend(sg*(nt-n0));extrema.append(float(np.max(eig[:,1])))
+    return (vstack(A),np.array(vals),np.zeros(len(vals),dtype=int)),extrema
+
+def solve(banks,n,knots,budget=None,limit=None):
     A=vstack([a for a,b,k in banks]).tocsr();e=np.concatenate([b for a,b,k in banks]);k=np.concatenate([k for a,b,k in banks])
     full=hstack((A,-csr_matrix((k==0)[:,None],dtype=float),-csr_matrix((k==1)[:,None],dtype=float)))
-    budget=np.kron(np.eye(len(knots)),np.ones((1,n)))
-    B=vstack((full,hstack((csr_matrix(budget),csr_matrix((len(knots),2)))))).tocsr()
-    rhs=np.r_[np.where(k==0,.50,.967)-e,np.full(len(knots),.85)]
+    limit=.85 if limit is None else limit
+    if budget is None:budget=csr_matrix(np.kron(np.eye(len(knots)),np.ones((1,n))))
+    B=vstack((full,hstack((budget,csr_matrix((budget.shape[0],2)))))).tocsr()
+    rhs=np.r_[np.where(k==0,.50,.967)-e,np.full(budget.shape[0],limit)]
     cost=np.r_[np.full(n*len(knots),1.5e-5),3.4,6.]
     ans=linprog(cost,A_ub=B,b_ub=rhs,bounds=[(0,.22)]*(n*len(knots))+[(0,None)]*2,method='highs')
     if not ans.success:raise ArithmeticError(ans.message)
@@ -177,7 +232,15 @@ def solve(banks,n,knots):
 
 def run(world,first,middle,axis,affine,nonlinear,initial,last,saved,report,grid,contact,r,folder,merit):
     orig,win=restore(world,first,middle,axis,affine,nonlinear,initial,last,saved,report,merit)
-    center,width,targetq,signs,labels=design(orig,win['rows'],grid);n=len(width)
+    return fit_sections(orig,win,grid,contact,r,folder)
+
+
+def fit_sections(orig,win,grid,contact,r,folder,spatial=None):
+    center,width,targetq,signs,labels=design(orig,win['rows'],grid)
+    tilt=None
+    if spatial is not None:
+        center,width,targetq,signs,tilt=spatial.polarized(orig,center,width,targetq,signs,labels)
+    n=len(width)
     knots=np.linspace(0,1,8);parity=np.c_[np.ones((n,2)),signs];targets={}
     def real_targets(t):
         if t not in targets:targets[t]=orig(t,targetq)[:,0]*parity
@@ -185,7 +248,7 @@ def run(world,first,middle,axis,affine,nonlinear,initial,last,saved,report,grid,
     def W(zz):
         # Bound temporary memory independently of the number of true contacts.
         out=np.empty((len(zz),n,6))
-        for i in range(0,len(zz),80):out[i:i+80]=weights(zz[i:i+80],center,width)
+        for i in range(0,len(zz),80):out[i:i+80]=weights(zz[i:i+80],center,width,tilt)
         return out
     def docfield(q):
         z=orig(0.,q);return z,W(z)
@@ -195,28 +258,51 @@ def run(world,first,middle,axis,affine,nonlinear,initial,last,saved,report,grid,
     hot=[max(win['rows'],key=lambda row:row[k]) for k in keys]
     times=np.unique(np.r_[knots,.5*(knots[:-1]+knots[1:]),[row['t'] for row in hot]])
     folder=Path(folder);folder.mkdir(parents=True,exist_ok=True)
-    path=folder/'common-variable-initial-fifth-sphere-from-convex-combinations-of-real-material-chords.json'
+    path=folder/('common-variable-initial-fifth-sphere-from-convex-combinations-of-real-material-chords.json' if spatial is None else 'new-fifth-sphere-with-spatially-local-joint-convex-chord-budgets.json')
     doc=dict(ridge_gain=win['gain'],knots=knots.tolist(),centers=center.tolist(),widths=width.tolist(),
              target_material=targetq.tolist(),target_sign=signs.tolist(),exchange=[],independent=[])
+    if tilt is not None:doc['weight_linear_axes']=tilt.tolist()
     probe=sec.canonical(np.asarray(labels));zt=orig(1.,probe);zi,Wprobe=docfield(probe)
     coeff=np.ones(n)/n;end=real_targets(1.);vel=np.array([.62,-.43]);sq=np.array([vel[0]**2,2*np.prod(vel),vel[1]**2])
     def ray(z,h):return z[:,0]+h*np.einsum('i,pid->pd',vel,z[:,1:3])+h*h/2*np.einsum('i,pid->pd',sq,z[:,3:])
     def check(h):
         x=ray(zi,h);y=ray(zt,h);d=(x[:,None,:]-center)/width[None,:,None];w=np.maximum(1-np.sum(d*d,axis=2),0.)**4
+        if tilt is not None:w*=np.where(np.any(tilt!=0.,axis=1)[None,:],.5*(1.+np.einsum('pka,ka->pk',d,tilt)),1.)
         return y+np.einsum('k,pk,pkd->pd',coeff,w,end-y[:,None,:])
     jets=apply(zt,Wprobe,end,coeff);h=8e-6;v=np.einsum('i,pid->pd',vel,jets[:,1:3]);a=np.einsum('i,pid->pd',sq,jets[:,3:])
     err1=float(np.max(abs((check(h)-check(-h))/(2*h)-v)/(1+abs(v))))
     err2=float(np.max(abs((check(h)-2*check(0.)+check(-h))/h**2-a)/(1+abs(a))))
     if max(err1,err2)>1.2e-4:raise ArithmeticError(('actual product six-jet finite difference failed',err1,err2))
     doc['world_jet_difference']=[err1,err2]
+    rounded=spatial.octant_rows(center,width) if spatial is not None else None
+    budget=spatial.temporal_budget(rounded,knots) if spatial is not None else None
+    cap=None if spatial is None else .24
+    finite=None if spatial is None else (cap,.50)
     banks=[]
     for turn in range(2):
         q=sec.canonical(grid(16+5*turn,35+10*turn,.263+.419*turn,labels));ref,ws=docfield(q)
         for t in times:
             zz=orig(t,q);hard_t=hard(t);row,aux=old.measured(zz,ref,q,t,part,contact,r,hard_t)
-            banks.append(section_rows(zz,ref,ws,real_targets(t),real_targets(0.),aux,hard_t,r,temporal(t,knots),t))
-        co=solve(banks,n,knots);doc['controls']=co.tolist()
-        if max(co.sum(axis=1))>.85000001 or co.min()<-1.e-9:raise ArithmeticError('convex coefficient gate')
+            banks.append(section_rows(zz,ref,ws,real_targets(t),real_targets(0.),aux,hard_t,r,temporal(t,knots),t,finite))
+        co=solve(banks,n,knots,budget,limit=None if cap is None else cap-.001)
+        if spatial is not None:
+            for phase in range(2):
+                prior=np.maximum(co,0.);price=[]
+                for t in times[times>0]:
+                    h=temporal(t,knots);zz=orig(t,q)
+                    addition,mx=finite_exchange(zz,ref,ws,real_targets(t),real_targets(0.),h,prior,cap,.50)
+                    banks.append(addition);price.append(mx)
+                doc.setdefault('complete_two_sided_affine_pencil_exchange',[]).append(dict(round=turn,phase=phase,largest=list(np.max(price,axis=0))))
+                co=solve(banks,n,knots,budget,limit=cap-.001)
+            co=np.maximum(co,0.)
+        doc['controls']=co.tolist()
+        if spatial is None:
+            if max(co.sum(axis=1))>.85000001 or co.min()<-1.e-9:raise ArithmeticError('global coefficient budget')
+        else:
+            value,ok=spatial.certify(rounded,co,spatial.Fraction(6,25))
+            if not ok:raise ArithmeticError(('local all-space convex cover failed',str(value)))
+            doc['whole_initial_space_weight_bound']=[value.numerator,value.denominator]
+            doc['cover_rows']=len(rounded)
         doc['exchange'].append(dict(points=len(q),max_weight=float(co.sum(axis=1).max())))
         fields.loc.save(path,doc)
         if turn==0:
