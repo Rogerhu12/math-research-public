@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2405（The joint prime distribution of the actual minimal toric orders on one auxiliary conductor）**。任取有限批符合密度一假设的原素数 $r$，在同一正则辅助素数 $t$ 满足每个 $r^2\mid t-1$ 的条件下，实际环类周期达到最小赋值 $s_r$ 的事件彼此独立，概率各为 $\prod_{i\le s_r/2}(1-r^{1-2i})$。可再固定任意相容线性 CM、同余及旧处分裂数据。每个 $r$ 的单素实际最低赋值有相对密度至少 $1-r/(r^2-1)$。[完整证明](results/R2405-the-joint-prime-distribution-of-the-actual-minimal-toric-orders-on-one-auxiliary-conductor.md)。
+
 - **R2404（The minimum common point field of all permanent CM paths and an exact horizontal root-discriminant ratio）**。同一 $p$ 全部永久最小判别式节点的最小非正规公域次数为 $p^{m(1+s_p)}$。固定基变换后混合所有大分裂 $p\le X$，永久公域与旧公域根判别式比的对数为 $\tfrac12\sum\frac{p-2}{p-1}(p^{-1}-p^{-1-s_p})\log p$，任一无界子序列比为 $o(X^{1/4})$ 即足够。[完整证明](results/R2404-the-minimum-common-point-field-of-all-permanent-cm-paths-and-an-exact-horizontal-root-discriminant-ratio.md)。
 
 - **R2403（Every finite-height elliptic Selmer obstruction is the orthogonal of an actual finite tame difference image）**。$(\tau S_m[r^n])^\perp=S_m[r^m]\cap r^n S_m$，$n\ge m$ 时对应原群 $r^{n-m}$ 可提升部分。$B_m(\tau y,\mathrm{res}\,z)=\operatorname{CT}_E(\mathrm{cor}\, y,z)$，深度一用 $D_u$ 的逆读通常 Cassels 障碍矩阵的像。[完整证明](results/R2403-every-finite-height-elliptic-selmer-obstruction-is-the-orthogonal-of-an-actual-finite-tame-difference-image.md)。
