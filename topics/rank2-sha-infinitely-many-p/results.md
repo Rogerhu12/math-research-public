@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2776（The exact rational point line of each deep empty Heegner transfer and a fixed-precision test for the whole primary）**。深切换的两个符号空导子 Heegner 转移在有限情形生成原有理点平面的指定直线乘 $p^{t_p/2}$。无限情形在半精度全零，故某固定精度上任深出现非零恰判整个通常主部有限。[完整证明](results/R2776-the-exact-rational-point-line-of-each-deep-empty-heegner-transfer-and-a-fixed-precision-test-for-the-whole-primary.md)。
+
 - **R2775（Independent full-depth CM rotations, a covariance formula for the original diagonals, and a density bound for actual prime coefficients）**。固定全部正则新谱和旧域标量根式后，各大素数的范数一 CM 四次幂仍可独立开到全深。三次轨道内两行真好素 Fourier 系数的协方差精确为 $2\det(\rho_B(g)) b_{q_i}b_{q_j}$，读回自身旧系数乘积。[完整证明](results/R2775-independent-full-depth-cm-rotations-a-covariance-formula-for-the-original-diagonals-and-a-density-bound-for-actual-prime-coefficients.md)。
 
 - **R2774（A short rational basis of CM covering sections and small symmetric splitting fields with prescribed Frobenius）**。固定度良约化基变换以迹降回原有理域保留最小点高度首项。普通 CM 素幂的循环核 theta 截面给完整短有理基，指定局部约化仍有 $O(n\log(2nh))$ 高度。三处约化即得原有理域恰度 $n$ 且正规群为 $S_n$ 的小点域。[完整证明](results/R2774-a-short-rational-basis-of-cm-covering-sections-and-small-symmetric-splitting-fields-with-prescribed-frobenius.md)。
