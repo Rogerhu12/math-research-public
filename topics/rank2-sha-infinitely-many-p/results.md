@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2510（Unit Heegner derivative norms on cyclic groups of unbounded study-prime power order at one fixed split ideal prime）**。固定容许 $p,m,q,r$，每个充分大 $a$ 在极大域实现阶 $2p^a$ 的素理想类及固定分歧群，完整 $p^a$ 子群真双导迹和平移读数成指定单位矩阵，给 $n2^{b+1}p^a$ 个饱和独立点。循环素数可固定为七。完整补迹未控。[完整证明](results/R2510-unit-heegner-derivative-norms-on-cyclic-groups-of-unbounded-study-prime-power-order-at-one-fixed-split-ideal-prime.md)。
+
 - **R2509（All-depth fixed-level contractions and separation of the unary residues without raising the level）**。任意 $m,\ p^m\mid q+1$，一辅助的完整 Hilbert 导数按一元变量 $n\bmod p$ 的正负对可逐一分离，仍只用与 $p,q,m$ 无关的固定水平。以次数 $c p^M$ 逼近零并用有限 Weil 商在模 $p^m$ 下降，精确保留每个同余块的高位。任一非零即整个通常主部有限。[完整证明](results/R2509-all-depth-fixed-level-contractions-and-separation-of-the-unary-residues-without-raising-the-level.md)。
 
 - **R2508（A genuine two-place point compatibility test for every study prime with an unconditional rational-prime-pair tail）**。高斯固定族两处真点分别满而共同实现不足，单槽概率 $(Q+1)/Q^4$，额外 $h$ 个真 Selmer 类仍可共同实现再乘 $Q^{-h}$。两型 $p$ 的实际有理素数对分布均有无条件无限乘积。[完整证明](results/R2508-a-genuine-two-place-point-compatibility-test-for-every-study-prime-with-an-unconditional-rational-prime-pair-tail.md)。
