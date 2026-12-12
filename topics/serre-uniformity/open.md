@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-thirty-five-over-ninety-six-for-the-entire-common-ideal-fibre**](results/R2119-thirty-five-over-ninety-six-for-the-entire-common-ideal-fibre.md) 已证明。对普通类群全部共值理想障碍，剔除 P>D^{35/96+ε}，允许共同剩余值不是单位。用任意短素理想列的三线性式，把跨组条件独立、两种角度分组和列处高阶插值合并。实际增强模数超过此界时，在 √D 与 P² 之间有固定指数余量的区间内，分裂素数个数必须有幂节省。
+
+35/96 是共值理想步骤的无条件指数。要传递给所有原曲线，还缺足够短的分裂素数迹输入。不能把已有的非定量区间缩短直接代入。 研究正对数卷积允许的空档长度，或改用不要求单个分裂素数的复合迹约束。同步核对有理双切单条提升的限制。
+
 [**R2119-conditional-multilinear-independence-on-the-short-prime-ideal-table**](results/R2119-conditional-multilinear-independence-on-the-short-prime-ideal-table.md) 已证明。在短素理想列上，每个固定行数可实现三者之一：所有多重仿射积独立、模数指数至多 A−β、或在有限参数上线性化后各组三行的最高次系数秩可相加。最后一种的主方向同时通过两个指定角度。用第二组基底先除去素范数公因子。
 
 把主方向按角度成比例关系分组，再用角度秩及对角消失格给三次总秩下界，和二次上界相撞。 合成短理想列上的无条件严格幂节省，再检验所需大分裂素数的迹输入可否同期降到新指数。
