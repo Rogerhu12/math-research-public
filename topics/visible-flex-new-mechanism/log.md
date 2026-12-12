@@ -424,3 +424,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 22:16:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 修正五法向估计中平移项，含中心到轴的至多4，取10。原10³⁴√η余量及去标结论不变。
 
 - [A separately bendable return sheet on the revised screw body](./results/R940-a-separately-bendable-return-sheet-of-positive-area-on-the-same-connected-exterior-boundary-as-the-revised-screw.md) has fixed material area .79807 and exact fixed first form throughout. The 309-leaf all-time mixed-ball cover and 37-leaf exterior-connection cover keep the new sheet on the unbounded boundary, together with the original screw at both endpoint neighborhoods. Initial body diameter <8.654943. Full smooth closed matching remains open.
+
+- 2026-12-12 23:38 UTC Astra-new-mechanism-4fe8b2c7-20261202。[临界曲率密度点锁号及固定度量等距球的整族刚性](results/R940-a-critical-curvature-density-point-locks-its-sign-through-every-exact-thick-sphere-motion.md)。以法高度二阶放大、Hessian 行列式弱连续和闭球 Codazzi 唯一性，证明固定 g 的 C¹ 连通厚球族一相双饱和即全族刚动。两位独立复核者确认了低正则性论证。独立补证无时间模的电影在材料一致范数下收敛到连通帧集。这给逼近固定双饱和球的序列正误差障碍，尚无 1 ppm 数值。
