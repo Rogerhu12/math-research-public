@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2657（One list of inert primes attaining all Smith minima at every wild order with uniform positive density）**。普通 $p\equiv1\bmod360$，任意精度 $h$ 同一组 $s_p$ 个惯素的每个偶前缀，在平凡角、全部野层、剩余整轴同时达到原 Smith 尾和的可见最小值，逐次相对密度下界 $e^{-1/5}-o(1)$，一致于 $h$。若第一原轨非零则只须平凡角及剩余轴两套检验。[完整证明](results/R2657-one-list-of-inert-primes-attaining-all-smith-minima-at-every-wild-order-with-uniform-positive-density.md)。
+
 - **R2656（The unsquared Selmer Pfaffian in the actual two-source Heegner point lattice at short split conductors）**。所有 $p>\sqrt s+1$、$p\mid s-1$ 的好分裂素 $s$，实际 $B$ 自由双源点格内 $(\Theta_s)=(\operatorname{Pf}N_s)$。$p>s^{2/3+\epsilon}$ 时每一本原角色真非零，有限通常 Selmer 长度 $2m_s$，最小生成数为原维数 $d$，$d/2\le m_s\le(p-1)/2$。幂次多个不同短导子，尚须 $m_s=1$。[完整证明](results/R2656-the-unsquared-selmer-pfaffian-in-the-actual-two-source-heegner-point-lattice-at-short-split-conductors.md)。
 
 - **R2655（Denominator-free positive integer traces of the mixed Robert product recover the original ordinary central derivative）**。真混合 Robert 积 $-J^2c_{\eta,A} c_{\eta^{-1},A_0}/p^{i+1}$ 除正谱差逐层取迹，所得 $D_i\in p^{i-1}\mathbf Z_{\ge0}$，$i\ge2$ 严格正，无外素分母。互逆角 Gauss 积恰 $p^{i+1}$，余因子为 $\beta=\alpha_A\alpha_{A_0}$ 的 $i+1$ 次。正整数数字 $D_i/p^{i-1}$ 在 $z=p/\beta$ 处的级数等于固定单位乘 $U'_p(0)^2$。[完整证明](results/R2655-denominator-free-positive-integer-traces-of-the-mixed-robert-product-recover-the-original-ordinary-central-derivative.md)。
