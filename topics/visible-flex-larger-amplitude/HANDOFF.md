@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 1d2e232e1c45faae3a5893b731f8473187c0dfa9
+Latest README comparison: 755fbf83003f0ea44a25634e9569a461fd57d4ca
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/c507b15037c55ab5719d2c19dc8c404ed209d2b3/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2171 and R2257 certify the whole fourth-level convex family at .869 ppm and reach .3308. R2265 measured .001560152 ppm at 519 times. R2178 shows that four clocks are insufficient for a new initial design. Use the full eight-block R2162 matrix when solving all sections. The immediate goal is whole-interval refinement to around 1e-11 with the reference held fixed. Keep new initial designs separate. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -39,3 +39,5 @@ Latest README comparison: 1d2e232e1c45faae3a5893b731f8473187c0dfa9
 [R2270](results/R2270-simultaneous-physical-waves-using-a-common-material-phase-and-moving-normal-heights.md) 共同相位波可以在同一材料区任意有限叠加，正曲率亦可。以横向第二型比选各时振幅，消去两两混频和一阶慢变项，误差 O(ε^{5/4})，初面随设计改变。
 
 [R2275](results/R2275-physical-node-blocks-improve-three-oblique-refinements.md) 固定 R2243，33 钟独立格前三层 1.495434→1.363833→1.261486 ppb；第四层反升至 2.169476 ppb。
+
+[R2279](results/R2279-a-common-physical-initial-sphere-after-eliminating-moving-normal-fields.md) 20 钟共用新初面经真实法向场修正后，88 钟独立峰从 2.628898 降至 1.618480 ppb，在 5/256 后两层无增益，整管 >.33078。

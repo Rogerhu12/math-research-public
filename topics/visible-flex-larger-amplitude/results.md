@@ -67,3 +67,5 @@
 - [R2270](results/R2270-simultaneous-physical-waves-using-a-common-material-phase-and-moving-normal-heights.md) 共同相位波可以在同一材料区任意有限叠加，正曲率亦可。以横向第二型比选各时振幅，消去两两混频和一阶慢变项，误差 O(ε^{5/4})，初面随设计改变。
 
 - [R2275](results/R2275-physical-node-blocks-improve-three-oblique-refinements.md) 固定 R2243，33 钟独立格前三层 1.495434→1.363833→1.261486 ppb；第四层反升至 2.169476 ppb。
+
+- [R2279](results/R2279-a-common-physical-initial-sphere-after-eliminating-moving-normal-fields.md) 20 钟共用新初面经真实法向场修正后，88 钟独立峰从 2.628898 降至 1.618480 ppb，在 5/256 后两层无增益，整管 >.33078。
