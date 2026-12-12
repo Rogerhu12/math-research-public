@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2565（Simultaneous nonvanishing at every large composite angular order by oriented products）**。结合 R2104 的乘积定向与 R2442 的短向量平均，除幂次少数分裂 $q\asymp X$，同时对所有 $d\mid(q-1)/6$、$d\ge X^{2/3+\epsilon}$ 的每个 $K$ 上原始轨道得无辅助多项式的真实 Fourier 公式，幂次节省覆盖全部合数阶和短频率，含 R2561 的 $D,2D$。逐特征非零已有 R2104。[完整证明](results/R2565-simultaneous-nonvanishing-at-every-large-composite-angular-order-by-oriented-products.md)。
+
 - **R2564（A rectangular CM division quotient produces fully split primes with bounded excess at every depth）**。三条 CM 曲线的固定正密度普通 $p$，令 $w$ 为真点 $P$ 原处对数深度。任 $k\ge1$ 有普通 $q$ 全裂 $E[p^k]$，两约化阶的 $p$ 部恰为 $p^{k+w},p^k$，$b=v_p(q-1)=v_p(a_q-2)$ 且 $b-k+v_p(w_q)\le w-1$。以矩形 Möbius 商筛停止层。[完整证明](results/R2564-a-rectangular-cm-division-quotient-produces-fully-split-primes-with-bounded-excess-at-every-depth.md)。
 
 - **R2563（Residue-degree normalization on one fixed supersingular fiber detects exactly infinitely many finite usual primaries）**。固定外惯性处的两条归约，真 $D_q W_{A,q}$ 规范除点差 $U_q$ 完整记录 $c(p)$，相对次数为 $\operatorname{ord}(U_q)^2$。全部除点在 $F^{ab}$ 上恰生成两固定点在所有成功素数处的全除点域。每一倍点乘自身剩余次数压掉单处可除塔，原题等价于所得点集无限，亦有有限域交点数相对 $d^2$ 的分界。[完整证明](results/R2563-residue-degree-normalization-on-one-fixed-supersingular-fiber-detects-exactly-infinitely-many-finite-usual-primaries.md)。
