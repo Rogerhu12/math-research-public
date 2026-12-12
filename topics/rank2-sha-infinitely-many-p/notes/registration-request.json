@@ -2,88 +2,88 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2463,
-      "source": "notes/2026-12-12-one-effective-auxiliary-isolates-the-genuine-unit-angular-row-and-attains-all-original-primary-minima.md",
-      "result": "results/R2463-one-effective-auxiliary-isolates-the-genuine-unit-angular-row-and-attains-all-original-primary-minima.md",
-      "title": "One effective auxiliary isolates the genuine unit angular row and attains all original primary minima",
-      "summary": "任意有限批强分裂研究素数，同一异常辅助只留原已除尽 $b=1$ 真角为指定单位，余角清到 $j_r$ 位。两旧点模 $r$ 成基，$\\gcd(N,B_2(q))$ 达真实最小截断，$\\log q\\ll_F (\\prod\\varphi(r^{j_r})^2)\\log(2MN)$。"
+      "number": 2475,
+      "source": "notes/2026-12-12-an-inert-frobenius-test-for-the-original-ordinary-degree-two-using-the-local-commutator.md",
+      "result": "results/R2475-an-inert-frobenius-test-for-the-original-ordinary-degree-two-using-the-local-commutator.md",
+      "title": "An inert Frobenius test for the original ordinary degree two using the local commutator",
+      "summary": "原 tame 层的局部闭交换子精确检测未除原角的研究处可除深度。由有限 Kummer 域构造二次扩张，惯性定向素理想上的原角模 $r^2$ 非零率为 $1-1/r$ 或零，恰分 $\\lambda=2$ 与更高。其他真实角、旧 Selmer 与伴点读数可全消。"
     },
     {
-      "number": 2464,
-      "source": "notes/2026-12-12-two-independent-cm-reduction-coordinates-on-fixed-genus-two-curves-and-genuinely-sparse-common-quadratic-point-fields.md",
-      "result": "results/R2464-two-independent-cm-reduction-coordinates-on-fixed-genus-two-curves-and-genuinely-sparse-common-quadratic-point-fields.md",
-      "title": "Two independent CM reduction coordinates on fixed genus-two curves and sparse common quadratic point fields",
-      "summary": "固定属二双商给出 $E_{225},E_{1/225}$ 或两高斯曲线。任意有限批 $\\ell\\gg M^8$ 的两曲线局部余类可由同一真实二次域的反不变量点实现。前一对可令无限多个独立实现域的全部分歧素数并集自然密度零。"
+      "number": 2476,
+      "source": "notes/2026-12-12-the-exact-independent-distribution-of-original-period-realization-by-whole-quadratic-point-groups.md",
+      "result": "results/R2476-the-exact-independent-distribution-of-original-period-realization-by-whole-quadratic-point-groups.md",
+      "title": "The exact independent distribution of original period realization by whole quadratic point groups",
+      "summary": "已知非几何原 $p^m$ 类在旧点标零且原阶最大的相中，独立二次域的整个实际点群实现事件独立。各失败率仅依真扭秩与通常阶，给出精确闭式。适用于 CM 及 $389\\mathrm a$ 大素数。"
     },
     {
-      "number": 2465,
-      "source": "notes/2026-12-12-full-rectangular-tame-tangents-for-the-global-cm-complex-and-the-strict-fiber-at-an-anomalous-place.md",
-      "result": "results/R2465-full-rectangular-tame-tangents-for-the-global-cm-complex-and-the-strict-fiber-at-an-anomalous-place.md",
-      "title": "Full rectangular tame tangents for the global CM complex and the strict fiber at an anomalous place",
-      "summary": "两型研究素数上，以任意深度的单侧正则射线辅助，在指定旧处 Frobenius 为零时张满全局 CM 复形的全部矩形切矩阵。单一异常处加严格条件后，去掉来自局部 $H^0$ 的列，矩形变为可张满的方阵。两个旧位的 Frobenius 线性式可另取独立。"
+      "number": 2477,
+      "source": "notes/2026-12-12-unit-global-cofactors-on-the-entire-tame-ray-algebra-and-the-cm-tower-including-the-unramified-faces.md",
+      "result": "results/R2477-unit-global-cofactors-on-the-entire-tame-ray-algebra-and-the-cm-tower-including-the-unramified-faces.md",
+      "title": "Unit global cofactors on the entire tame ray algebra and the CM tower including the unramified faces",
+      "summary": "两型 $r$、任意有限 $r$ 射线商含研究处野层，原椭圆单位是全群环全局最大子式向量的单位倍，不再取模异常范数。按水平位置删去未分歧处，奇异锥的行列式与范数关系逐个相同。全局结论也传到固定支撑的整 CM 塔。"
     },
     {
-      "number": 2466,
-      "source": "notes/2026-12-12-a-strict-selmer-rank-bound-from-the-initial-length-of-an-actual-heegner-trace-and-growth-along-its-new-prime-factors.md",
-      "result": "results/R2466-a-strict-selmer-rank-bound-from-the-initial-length-of-an-actual-heegner-trace-and-growth-along-its-new-prime-factors.md",
-      "title": "A strict Selmer rank bound from the initial length of an actual Heegner trace and growth along its new prime factors",
-      "summary": "真实惯性 Heegner 多导子迹，新轴全取首导数。令 $b_s$ 为第一轴亏维、$k$ 为在旧处严格的原正 Selmer 维数。真惯性读数和互反律迫使 $k\\le b_s$ 或 $b_s+1$，后一等号时真末向量在原严格群。单导子迹给 $d\\le p+1-m$。"
+      "number": 2478,
+      "source": "notes/2026-12-12-unbounded-depth-and-simultaneous-sign-components-of-actual-hecke-first-derivatives-over-fields-of-degree-prime-to-the-study-primes.md",
+      "result": "results/R2478-unbounded-depth-and-simultaneous-sign-components-of-actual-hecke-first-derivatives-over-fields-of-degree-prime-to-the-study-primes.md",
+      "title": "Unbounded depth and simultaneous sign components of actual Hecke first derivatives over fields of degree prime to the study primes",
+      "summary": "任给有限研究素数集选同一 Tate 普通形源。任意深度 $a_p$ 及 $s$ 条辅助轴，在同一素于各 $p$ 次数的域 $B$ 有 $2^s-1$ 个独立阶 $p^{a_p}$ 真首导数的通常 Selmer 类。向通常群降阶的支撑 $S$ 迫使指定符号新秩并在总域增至少 $\\prod_{i\\in S}(q_i-1)$ 维。"
     },
     {
-      "number": 2467,
-      "source": "notes/2026-12-12-a-large-order-bound-for-the-two-cm-frobenius-roots-and-the-local-range-of-the-genuine-angular-rows.md",
-      "result": "results/R2467-a-large-order-bound-for-the-two-cm-frobenius-roots-and-the-local-range-of-the-genuine-angular-rows.md",
-      "title": "A large-order bound for the two CM Frobenius roots and the local range of the genuine angular rows",
-      "summary": "$r\\mid q-1$、$r\\ge X^\\beta$ 分裂 CM 对，剩余 Frobenius 根阶至多 $H$ 只占 $O_\\beta(H^2(\\sqrt X+X^{1-\\beta}))$ 对。正比例大因子族除幂次少数外，根阶 $>X^{1/4-\\epsilon}$，相应小阶扭看不到原真角的剩余读数。"
+      "number": 2479,
+      "source": "notes/2026-12-12-the-exact-root-discriminant-of-the-second-division-field-of-the-undivided-original-ordinary-angular-point.md",
+      "result": "results/R2479-the-exact-root-discriminant-of-the-second-division-field-of-the-undivided-original-ordinary-angular-point.md",
+      "title": "The exact root discriminant of the second division field of the undivided original ordinary angular point",
+      "summary": "二级挠域上原未除真角的二级分点域，近侧各旧嵌入处全局根判别式对数比贡献 $(\\log r)/[F:\\mathbf Q]$ 乘 $1+r^{-2},r^{-1},0$，分别读局部深度零、一、至少二。原标记处正贡献恰 $\\lambda_r=2$，全局标量尚未指明该处。"
     },
     {
-      "number": 2468,
-      "source": "notes/2026-12-12-one-arbitrarily-sparsely-ramified-multiquadratic-field-realizes-all-finite-original-reduction-patterns-with-seven-prime-generators.md",
-      "result": "results/R2468-one-arbitrarily-sparsely-ramified-multiquadratic-field-realizes-all-finite-original-reduction-patterns-with-seven-prime-generators.md",
-      "title": "One arbitrarily sparsely ramified multiquadratic field realizes all finite original reduction patterns with seven-prime generators",
-      "summary": "一个固定全实多二次域可用单个二次生成域实现任意奇 $M$ 和充分大各 $\\ell$ 的任意有限原曲线、逆曲线局部元组。每个生成域至多七处分歧，彼此支撑不交，总支撑计数可任意稀疏，生成域扭秩及二次 Selmer 维数一致有界。"
+      "number": 2480,
+      "source": "notes/2026-12-12-one-fixed-rank-one-point-tests-both-original-gaussian-curves-at-every-study-prime-in-a-finite-set-with-summable-error.md",
+      "result": "results/R2480-one-fixed-rank-one-point-tests-both-original-gaussian-curves-at-every-study-prime-in-a-finite-set-with-summable-error.md",
+      "title": "One fixed rank-one point tests both original Gaussian curves at every study prime in a finite set with summable error",
+      "summary": "同一个 $G_5$ 的秩一点 $(-4,6)$ 可在同一辅助素数检验 $G_{137},G_{219}$ 于任意有限研究素数集的全紧 Selmer 像，双正余秩时误报率至多 $2/p^2$，原有一个成功则必检出。"
     },
     {
-      "number": 2469,
-      "source": "notes/2026-12-12-an-integral-global-cofactor-by-moving-regular-primes-with-no-two-variable-mu-hypothesis.md",
-      "result": "results/R2469-an-integral-global-cofactor-by-moving-regular-primes-with-no-two-variable-mu-hypothesis.md",
-      "title": "An integral global cofactor by moving regular primes with no two-variable mu hypothesis",
-      "summary": "两型均不用二变量 $\\mu$ 假设。在任意有限异常分裂角群逐个取模范数元后，可在任意深正则射线上提升的全局类都是有符号最大子式向量的整倍数。极限矩阵的余子式无高度一公因子。水平特化后仅可能旧 Frobenius 因子，在相应位置改严格并用 R2465 排除。"
+      "number": 2481,
+      "source": "notes/2026-12-12-integral-division-at-inert-auxiliaries-and-the-exact-two-place-mixed-cm-moment-at-every-depth.md",
+      "result": "results/R2481-integral-division-at-inert-auxiliaries-and-the-exact-two-place-mixed-cm-moment-at-every-depth.md",
+      "title": "Integral division at inert auxiliaries and the exact two-place mixed CM moment at every depth",
+      "summary": "惯性辅助逐处取模范数后，真 CM 元每处提出一个增广因子，余下是横截局部条件的通常行列式。两枚惯性辅助 $q_i\\equiv-1\\bmod r^a$ 的原混合一次矩，截断赋值恰 $\\min(a,t_r+2v_r\\det(P,Q)_{\\rm loc})$。两型、任意深度，不用原主部预先有限。"
     },
     {
-      "number": 2470,
-      "source": "notes/2026-12-12-a-power-sized-improvement-past-the-middle-derivative-of-the-actual-prime-order-heegner-traces.md",
-      "result": "results/R2470-a-power-sized-improvement-past-the-middle-derivative-of-the-actual-prime-order-heegner-traces.md",
-      "title": "A power-sized improvement past the middle derivative of the actual prime-order Heegner traces",
-      "summary": "计数实际环类迹的 Gauss 分点。高度平均与整格精确维数给 $\\binom pw/2\\le p^{\\max(0,(p-1)/2-b-1)}$。真 shifted 两族缺陷 $b\\le (p-1)/2-cp^{1/67}/\\log p$，幂次多个中位以下导数非零。"
+      "number": 2482,
+      "source": "notes/2026-12-12-one-fixed-non-cm-center-supplies-arbitrarily-deep-ordinary-selmer-derivatives-at-all-large-split-study-primes.md",
+      "result": "results/R2482-one-fixed-non-cm-center-supplies-arbitrarily-deep-ordinary-selmer-derivatives-at-all-large-split-study-primes.md",
+      "title": "One fixed non-CM center supplies arbitrarily deep ordinary Selmer derivatives at all large split study primes",
+      "summary": "固定非 CM 源 $y^2+xy+y=x^3$，普通同源类互反函数的分支公共微分和新邻居的无界不同约化给每层真混合差非 $p$ 整除代表。同一源和旧域同时实现任意有限组大分裂素数的 R2478 无界深度通常 Selmer 类。回原域迹为零。"
     },
     {
-      "number": 2471,
-      "source": "notes/2026-12-12-inert-auxiliaries-prescribe-the-original-ordinary-angular-row-and-detect-the-complete-cubic-derivatives.md",
-      "result": "results/R2471-inert-auxiliaries-prescribe-the-original-ordinary-angular-row-and-detect-the-complete-cubic-derivatives.md",
-      "title": "Inert auxiliaries prescribe the original ordinary angular row and detect the complete cubic derivatives",
-      "summary": "强分裂研究素数，在惯性辅助可逐一指定全部 $\\varphi(r-1)/2$ 条定向忠实行至任给精度。与旧 Selmer 及秩一伴点至多一条剩余关系，能择两枚辅助隔离原单位并给独立旧点行。真实一导二导目标奇异值非零恰等价原 $\\Sha[r]=0$。"
+      "number": 2483,
+      "source": "notes/2026-12-12-the-original-ordinary-degree-as-one-upper-ramification-jump-of-the-unprojected-point-orbit.md",
+      "result": "results/R2483-the-original-ordinary-degree-as-one-upper-ramification-jump-of-the-unprojected-point-orbit.md",
+      "title": "The original ordinary degree as one upper ramification jump of the unprojected point orbit",
+      "summary": "未投影真点及全部平移的二级分点域，各 tame 指数的惯性分歧跳跃互异。整个域在上编号 $r-1$ 的分级商有阶 $r$ 恰当 $\\lambda_r=2$，失败时商为零，无须先投角。"
     },
     {
-      "number": 2472,
-      "source": "notes/2026-12-12-persistent-original-classes-and-full-primary-local-point-approximation-in-one-northcott-field-with-many-completely-split-primes.md",
-      "result": "results/R2472-persistent-original-classes-and-full-primary-local-point-approximation-in-one-northcott-field-with-many-completely-split-primes.md",
-      "title": "Persistent original classes and full-primary local point approximation in one Northcott field with many completely split primes",
-      "summary": "任稀分歧塔可有 Northcott 性质、任给逐层新点高度下界及调和发散的全裂素数。在固定延拓和固定密度一辅助集合上，同一二次生成域可实现任意有限组原/逆曲线完整指定主部约化。原奇主通常类在整个无限塔依然注入。"
+      "number": 2484,
+      "source": "notes/2026-12-12-two-auxiliary-primes-test-every-finite-selmer-depth-of-both-original-curves-without-killing-any-rational-points.md",
+      "result": "results/R2484-two-auxiliary-primes-test-every-finite-selmer-depth-of-both-original-curves-without-killing-any-rational-points.md",
+      "title": "Two auxiliary primes test every finite Selmer depth of both original curves without killing any rational points",
+      "summary": "同一对除点全分裂辅助素数可在第一层扩域以整个固定二次点群检验两条高斯曲线全部有限层 Selmer 像，无需消灭旧点。所有深度共用误报界 $2p^{-2}$，不指定嵌入为 $4p^{-2}$。有限深度期望上确界与真成功数误差可求和。"
     },
     {
-      "number": 2473,
-      "source": "notes/2026-12-12-unit-cofactors-and-the-full-unsieved-integer-denominator-criterion-at-both-types-without-the-strict-mu-input.md",
-      "result": "results/R2473-unit-cofactors-and-the-full-unsieved-integer-denominator-criterion-at-both-types-without-the-strict-mu-input.md",
-      "title": "Unit cofactors and the full unsieved integer denominator criterion at both types without the strict mu input",
-      "summary": "以 R2469 加一条正则角轴证乘子为单位，去掉 R2426 的二变量 $\\mu$ 预印本条件。对两型所有充分大 $r$、任意好分裂 $q$，$v_rB_2(q)\\ge\\min(v_r(q-1),t_r)$，异常处两点精确式亦无该条件。全分母素支撑恰为成功集，均值对数指数即其势。"
+      "number": 2485,
+      "source": "notes/2026-12-12-alternating-integral-transverse-complexes-and-full-angular-tangents-after-any-even-number-of-inert-changes.md",
+      "result": "results/R2485-alternating-integral-transverse-complexes-and-full-angular-tangents-after-any-even-number-of-inert-changes.md",
+      "title": "Alternating integral transverse complexes and full angular tangents after any even number of inert changes",
+      "summary": "任意偶数个惯性辅助处同时改横截条件，在逐处范数商上得到整交替矩阵。额外正则分裂角轴在整个剩余横截群上张满全部交替切矩阵，允许任高深度，故通用 Pfaffian 初项非零。"
     },
     {
-      "number": 2474,
-      "source": "notes/2026-12-12-primitive-first-hecke-derivatives-and-high-order-usual-selmer-classes-over-prime-to-study-degree-fields.md",
-      "result": "results/R2474-primitive-first-hecke-derivatives-and-high-order-usual-selmer-classes-over-prime-to-study-degree-fields.md",
-      "title": "Primitive first Hecke derivatives and high-order usual Selmer classes over prime-to-study-degree fields",
-      "summary": "固定非 CM 源的 $q$ 邻居真点格在原曲线上 $p$ 饱和。每个大 $p$、$a\\le cp^2/\\log p$，在素于 $p$ 次数的 Cartan 固定域 $B$ 构造真首导数的通常 Selmer 子群 $(\\mathbf Z/p^a)^r$，要么全进 $\\Sha(B)$，要么反射负点秩至少 $r$。原基直和项独立。"
+      "number": 2486,
+      "source": "notes/2026-12-12-prescribed-frobenius-subgroup-traces-of-genuine-hilbert-class-heegner-derivatives-for-maximal-cm-orders.md",
+      "result": "results/R2486-prescribed-frobenius-subgroup-traces-of-genuine-hilbert-class-heegner-derivatives-for-maximal-cm-orders.md",
+      "title": "Prescribed Frobenius-subgroup traces of genuine Hilbert-class Heegner derivatives for maximal CM orders",
+      "summary": "每个充分大分裂 $p$ 和任意多预定惯性辅助，同一极大 CM 域内 $p$ 上 Frobenius 群整轨道的真实一阶导数可逐一指定。可强制任意充分大可用轨道长 $d$，$Q=p^d$ 时不同域 $\\gg\\sqrt Q/\\log Q$。余下 Hilbert 商总迹未控。"
     }
   ],
   "read_results": []
