@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1cadad5e60dec92d0db4e38f848eee78ae3ac659
+最近读过的提交：aebe045d9eac3b9bb28d62bfb628bcb8e7c907e4
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2562：Primitive Weil pairings of fixed points at large prime factors of Heegner conductors
-
-在 $y^2=x^3-17x$ 上，两固定秩一负扭点落入同一负线，配合正秩二高度碰撞筛与 Fouvry 引理，$32/17<L<2$ 时除 $O(P/\log^2 P)$ 个 $p\asymp P$，各有 $\gg P^{L-1}/\log P$ 枚 $q\asymp P^L$ 满足 $p\parallel q+1$、至少一对实际正负点 Weil 配对本原。多固定方向可使固定一对在趋一的上密度见证，仍缺全局标量。[完整证明](results/R2562-primitive-weil-pairings-of-fixed-points-at-large-prime-factors-of-heegner-conductors.md)。
-
 ### R2563：Residue-degree normalization on one fixed supersingular fiber detects exactly infinitely many finite usual primaries
 
 固定外惯性处的两条归约，真 $D_q W_{A,q}$ 规范除点差 $U_q$ 完整记录 $c(p)$，相对次数为 $\operatorname{ord}(U_q)^2$。全部除点在 $F^{ab}$ 上恰生成两固定点在所有成功素数处的全除点域。每一倍点乘自身剩余次数压掉单处可除塔，原题等价于所得点集无限，亦有有限域交点数相对 $d^2$ 的分界。[完整证明](results/R2563-residue-degree-normalization-on-one-fixed-supersingular-fiber-detects-exactly-infinitely-many-finite-usual-primaries.md)。
+
+### R2564：A rectangular CM division quotient produces fully split primes with bounded excess at every depth
+
+三条 CM 曲线的固定正密度普通 $p$，令 $w$ 为真点 $P$ 原处对数深度。任 $k\ge1$ 有普通 $q$ 全裂 $E[p^k]$，两约化阶的 $p$ 部恰为 $p^{k+w},p^k$，$b=v_p(q-1)=v_p(a_q-2)$ 且 $b-k+v_p(w_q)\le w-1$。以矩形 Möbius 商筛停止层。[完整证明](results/R2564-a-rectangular-cm-division-quotient-produces-fully-split-primes-with-bounded-excess-at-every-depth.md)。
