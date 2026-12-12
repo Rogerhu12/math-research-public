@@ -144,3 +144,28 @@ This follows by taking the rank-one Schur complement in both focal inequalities.
 Indeed write \(H=T/(1/a+1/b_+)\) and \(h=\max u-\min u\). Each regular intermediate value is crossed at least once in each direction, giving the occupation measure on the range of \(u\) a lower bound \((1/a+1/b_+)\,dv/T\). This can equally be proved by integrating along a passage from the minimum to the maximum and a return passage. Thus \(h\le H\). About the midpoint of the range, the forced uniform part contributes \(h^3/(12H)\) to the second moment and the remaining mass contributes at most \((1-h/H)h^2/4\). The variance is at most their sum \(h^2/4-h^3/(6H)\), maximized at \(h=H\). A triangular slope with the two constant allowed derivative values reaches that variance; smoothing it periodically preserves the pointwise slope inequalities and approaches the supremum.
 
 A smooth periodic waveform \(f\) with mean zero can be used in the single-phase formula. With \(F'=f\) and \(J'=(f')^2-\langle(f')^2\rangle\) periodic, choose the normal displacement \(Af(\lambda\phi)/\lambda\) and the two tangential fields \(-AF(\lambda\phi)dX(W)/\lambda^2\) and \(-A^2 J(\lambda\phi)dX(\nabla_g\phi)/(2\lambda)\). Their leading metric is \(A^2\langle(f')^2\rangle d\phi^2\). The preceding bound quantifies the tradeoff for its leading curvature and metric terms only. Variable frames, second derivatives of envelopes, intersecting carriers, and the actual global normal tube have their own costs. In particular it cannot certify a finite corrugation using just two pointwise curvature margins.
+
+
+## Removing a prescribed defect on the whole regular parabolic interface
+
+Let \(\Gamma\) be a smooth embedded closed material curve, possibly the full regular component \(K_X=0\) of a smooth pose. Write \(s\) for its old arc length, \(T=X_s\), \(U=dX(\nu)\) for the unit tangent vector to the surface in the chosen material conormal direction \(\nu\), and \(C=T_s\) for its world curvature vector. On a fixed material collar any sufficiently small smooth target tensor increment \(D\) can be realized exactly *on the curve* in all three entries by a compactly supported change of the actual immersion of size \(O(\|D\|_{C^j})\) in \(C^j\) for each fixed \(j\ge1\), with constants depending on the reference collar. The curve's image is allowed to move. This applies in particular where its direction is asymptotic or its normal curvature vanishes.
+
+For the linear statement choose \(V|_\Gamma=hT-cC\) with
+\[
+ c=\frac{\int_\Gamma D_{ss}\,ds}{2\int_\Gamma |C|^2\,ds},
+ \qquad h'=D_{ss}/2-c|C|^2 .
+\]
+The denominator is positive, even uniformly at bounded length since \(\int|C|^2ds\ge 4\pi^2/L\) by Fenchel and Cauchy--Schwarz. The periodic \(h\) exists and \(2T\cdot V_s=D_{ss}\). Assign
+\[
+ \partial_\nu V=(D_{s\nu}-U\cdot V_s)T +\tfrac12D_{\nu\nu}U .
+\]
+These values and conormal derivatives extend from the curve by a fixed cutoff in collar coordinates. This proves exact matching at first order, including where both the scalar geodesic and normal curvatures vanish at an individual point.
+
+For literal nonlinear matching first change the closed image curve to \(\gamma-cC\). Its length derivative at zero is \(\int|C|^2ds\), so a unique small \(c\) makes its total length equal to \(\int\sqrt{(G+D)_{ss}}\,ds\). Choose a fixed marked origin on the curve and rematch exact cumulative arc lengths, giving a curve \(Y_0(s)\) of the desired speed \(a=\sqrt{(G+D)_{ss}}\). Set \(\widetilde T=(Y_0)_s/a\) and let \(\widetilde U\) be the normalized projection of \(U\) onto \(\widetilde T^\perp\). Give the new curve the physical conormal derivative
+\[
+ Y_\nu= (G+D)_{s\nu}\widetilde T/a+
+        \sqrt{(G+D)_{\nu\nu}-(G+D)_{s\nu}^2/a^2}\,\widetilde U .
+\]
+The square root is positive. The difference of these two jets from \((X,X_\nu)\) extends by an affine function of the transverse material coordinate near zero, times a smooth cutoff supported in the fixed collar. Smallness preserves immersion; strict global geometric margins persist for a sufficiently small \(C^2\) change. The scalar implicit function, arc-length map, and projection have bounded smooth derivatives on a sufficiently small data neighborhood. If the target and reference vary smoothly in time and the collars have uniform bounds, the construction is continuous in time. The same argument applies simultaneously on finitely many disjoint such components. It does not address a birth, intersection or degeneration of the selected curves.
+
+For \(D=\delta^2 D_0\) with smooth bounded data, the remaining tensor \(G+D-G_Y\) is zero on the entire selected curve and \(O(\delta^2 d)\) at material distance \(d\) in its fixed collar. This follows from the \(C^1\) bound for the remaining tensor. Thus discarding a strip of width \(h\) near a regular parabolic component in a later wave construction need leave only \(O(\delta^2h)\) from this step. If \(|dK_X|\) is uniformly bounded below on the old parabolic set, a uniformly \(C^3\)-small change of order \(\delta^2\) places any new zeros in that collar within \(O(\delta^2)\) of the old zero set. The remaining metric defect at those zeros is then \(O(\delta^4)\). One still needs to control the saddle and elliptic solves with their actual degenerating constants, possible other components, and the whole time family. [The earlier common marked curve and its fixed annulus](R940-one-fixed-material-annulus-through-all-the-macro-marks-can-be-made-common-to-arbitrary-precision-at-every-physical-time.md) gives related material arc-length matching on an already supplied moving curve.
