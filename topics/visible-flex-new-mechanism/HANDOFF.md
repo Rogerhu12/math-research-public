@@ -36,7 +36,7 @@
 
 ## D cap　Bour 环面的共同度量
 
-[三轴1/16](results/R940-three-monotone-spatial-profiles-lower-two-fixed-tensor-errors-on-the-genuinely-changed-quarter-torus.md)已证332段全管、两签>.30684555/.57511976D₀、去标差>.18560528，同伦误差>.04590682。[36向物](results/R940-bounded-rational-world-directions-lower-the-frozen-tensor-and-the-intrinsic-affinity-errors-on-the-physical-quarter-torus.md)同靶双侧.31761973/.31726983，两签>.30567273/.57309505D₀；端亲和排任配准误差≤.01157721，同伦误差>.05091470。等面积行134另取真实Cholesky(P)，任配准误差>.01128783、同伦>.05161976814；远双法已清、焦余三段。
+[三轴1/16](results/R940-three-monotone-spatial-profiles-lower-two-fixed-tensor-errors-on-the-genuinely-changed-quarter-torus.md)已证332段全管、两签>.30684555/.57511976D₀、去标差>.18560528，同伦误差>.04590682。[36向物](results/R940-bounded-rational-world-directions-lower-the-frozen-tensor-and-the-intrinsic-affinity-errors-on-the-physical-quarter-torus.md)逐时真面积归一后同靶双侧.31767064/.31727076，双签>.30624382/.57383977D₀，去标差>.18366834；任配准误差>.01157721，同伦>.05091470，整管待证。等面积行134另取真实Cholesky(P)，任配准误差>.01128783、同伦>.05161976814；远双法已清、焦余三段。
 
 [三层世界横剪](results/R940-three-successive-volume-preserving-ambient-shears-lower-both-sides-of-the-same-fixed-metric-error-on-the-returned-torus.md)同靶双侧.31552376/.31588796，两签>.30643877/.57551414D₀，去标差>.18986703。[第二环](results/R940-a-time-dependent-combination-of-three-physical-fields-restores-the-focal-window-and-lowers-the-held-tensor-peak-on-the-second-torus.md)668时同靶峰.335562849，独焦.999981974，两签>.300803813/.569846195D₀。这两物整管待证。
 

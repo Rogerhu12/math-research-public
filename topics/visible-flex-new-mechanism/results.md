@@ -460,3 +460,5 @@
 - [Hu 双帽的水平弦修正与开盘替换](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#copying-whole-terminal-support-disks-into-the-initial-hu-surface)在独立网将所需法向面积从 .414119 降至 .369033，现有初帽正定材料量仍小于 .216463。[第五球两种整帽实际改形](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#第五球两种整帽材料载荷的实际非零比较)中，镜带与柱弯的非零步均未改进原关联盘留下的共同谱和双侧厚度。
 
 - R940 已证明 [任意次单极点刚性](results/R940-no-flex-of-a-closed-immersion-has-separated-simple-rational-rotation-poles-in-any-degree.md) 闭面真位置的相对转场若时极点简单、全材不碰不消失，则只给刚动。研究重极点、变阶与直接物理插值。限流后已恢复双仓工作。
+
+- [36向环面的严格同面积物理归一](results/R940-bounded-rational-world-directions-lower-the-frozen-tensor-and-the-intrinsic-affinity-errors-on-the-physical-quarter-torus.md#the-exact-common-area-physical-family)给两签>.30624382/.57383977D₀、去标差>.18366834；同靶1731时误差.31767064，任配准仍须误差>.01157721。
