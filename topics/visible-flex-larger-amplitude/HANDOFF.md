@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 62914f54e4885e677b0eb3c79137653585a92e73
+Latest README comparison: 0965d154c7026b690b0992b7cb24579ac5e7d479
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/9a93954af8e6e9855b976856189632382deb0924/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -31,3 +31,5 @@ Latest README comparison: 62914f54e4885e677b0eb3c79137653585a92e73
 [R2642](results/R2642-nested-physical-corrections-at-the-two-interior-peaks.md) 保持 26 段端点不变，仅替换第 8 和 13 段为十六次嵌套位置，合并实测峰降至 .125587 ppm。
 
 [R2638](results/R2638-a-twelvefold-drop-at-the-entry-to-the-second-high-interval.md) 固定 B 的 .622 全球最大谱差从大于 .07949468 ppb 降到小于 1/160 ppb，严格降逾十二倍。
+
+[R2619](results/R2619-surface-normal-start-and-physical-return-cost-on-a-complete-shoulder-ring.md) 真环以曲面法向图起始，过渡峰从 15.56 降至 3.074 ppb 内，仍高于对应原环。

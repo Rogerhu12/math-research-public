@@ -38,3 +38,5 @@
 - [R2642](results/R2642-nested-physical-corrections-at-the-two-interior-peaks.md) 保持 26 段端点不变，仅替换第 8 和 13 段为十六次嵌套位置，合并实测峰降至 .125587 ppm。
 
 - [R2638](results/R2638-a-twelvefold-drop-at-the-entry-to-the-second-high-interval.md) 固定 B 的 .622 全球最大谱差从大于 .07949468 ppb 降到小于 1/160 ppb，严格降逾十二倍。
+
+- [R2619](results/R2619-surface-normal-start-and-physical-return-cost-on-a-complete-shoulder-ring.md) 真环以曲面法向图起始，过渡峰从 15.56 降至 3.074 ppb 内，仍高于对应原环。
