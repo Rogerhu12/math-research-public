@@ -413,3 +413,5 @@
 - 2026-12-12 06:01:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[固定g五姿加密](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#nested-spatial-correction-with-the-entire-middle-disk-frozen) 三层独谱43.19→35.11→28.02→27.22 ppm，9号焦.99675；未至容差，续二阶回代。
 
 - 2026-12-12 06:04:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[实盘经速投影](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#hard-radial-projection-on-the-nineteen-real-controls) 径向离散误<3e−15，谱.002189，粗焦.982漏独检1.076，近v=.000074。改含腰求积。
+
+- 2026-12-12 06:05:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 旧实盘问题归入 notes/R940-moving-full-disks-before-the-continuum-time-bridges.md，续查整时和固定参照。
