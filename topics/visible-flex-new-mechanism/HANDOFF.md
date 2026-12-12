@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：bb5238be08ce293a6a1e20913b8847f097ce65bd。
+最近已读公开根与本题 README 的提交：a7419891558534a8beec57bb3fdbf31208cf3578。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [实弦整腰精确速](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#two-exact-speed-corrections-leaving-the-physical-meridian-acceleration-alone) 491时独谱1048 ppm、焦.99077，消去6.29焦失败。续用时间二阶余做连续界、接整带。
 
-[整时全边界变化](results/R940-continuous-time-boundary-control-by-actual-changes-of-one-metric-on-a-small-interior-patch.md) 真正盘一小片上复根随时为单弧，则任满足三个平面闭合线性式的全时边法导方向均可用单一内部g改动的真实整时解以任意相对精度实现。缺统一步长与实外环。
+[五姿同g插时](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#inserting-two-times-in-the-frozen-five-pose-problem-with-free-pole-curvatures) 四次预测后两隙独网误.00253/.00291，焦和极端高度失守。改从邻姿短预测且锁实际进度。
 
 [118实弦不限有限步真降](results/R940-every-finite-polynomial-update-of-the-118-interval-motion-still-admits-a-strict-fixed-metric-improvement.md) 原19混合g冻结，腰原函数独立排任何有限多项式物改的面积峰，每步可严格降全域误并保管>.29872与两距。尚欠总降量。
 

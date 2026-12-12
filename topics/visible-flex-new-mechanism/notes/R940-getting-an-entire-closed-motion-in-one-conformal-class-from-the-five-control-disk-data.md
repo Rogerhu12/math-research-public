@@ -416,3 +416,18 @@ $$
 Indeed only the normal component of the second partials enters, and stationarity of the Rayleigh quotient disposes of the variation in direction. For either sign with signed value above .951 add its derivative row to the linear system with weight .00086. Use the same reflected projection scheme as above, projecting each of these extra coordinates from above at the weighted .99465. Recheck both true principal values nonlinearly. The two-grid acceptance ceiling for focus is .99871.
 
 The peak errors in ppm on the selection grid of 1176032 sites per octant are 3.201065 and 3.061342 rounded up, with maximum focal ratios .995352 and .998455. Training gives 3.193850 and 2.911676 ppm. At the initial pose the selection grid gives radius 1.49301670 and axis difference .89645151862. All twelve outer steps at each pose were accepted. In particular the extra conditions still leave usable steps, while the second pose shows a gap between sampled and fitting curvatures. The full supremum, one ppm, the other times and a refinement to tolerance remain open.
+
+## Inserting two times in the frozen five-pose problem with free pole curvatures
+
+**Numerical evidence of a failed insertion.** Interpolate the five actual positions through the first five correction levels by the unique quartic at times $j/4$. The exchange used for the other two independent positions also reverses the sign of each odd angular derivative when evaluated in reverse order. Keep the comparison metric and all five original positions exactly fixed. At each new time add a fresh tensor cubic with 72 angular spans and three further vertical columns supported on $v\ge.75$. Writing $d=1-v$ these columns are
+$$
+          e(4d),\quad d^2(1-4d)^3,\quad d^2(1-4d)^3\cos(2\phi)
+$$
+with $e(u)=1-10u^3+15u^4-6u^5$. This permits direct changes of the pole height and two diagonal curvatures. Use the spectral and signed focal projections with a merit cost also pricing the height and cylinder maxima. See [the two independent solves](https://github.com/Rogerhu12/math-research-public/blob/0b9882138f89387c92856b6a5fa6f86b2f5c043a/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/0b9882138f89387c92856b6a5fa6f86b2f5c043a/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48966198218, archive 16613965599 SHA-256 8ddb0331a7b9dc2132271ea1942a8e35615c899562eac4a7c3cec776a37e392a.
+
+| time | initial error | new error | focal | file and SHA-256 |
+|:--|--:|--:|--:|:--|
+| 0.375 | 0.117689 | 0.00252976 | 1.027639 | middle-0.npz 5245d443860015d6814df71538ed7af32930d9fa9f8e8589e72acedb59c836e1 |
+| 0.125 | 0.227860 | 0.00290282 | 1.126297 | middle-1.npz c6ad6bf1e16124920b36d72bbdc394111ea4275f30cfec04d6d545c00e2fcf1b |
+
+These values are on the second grid, which participates in selection. At $t=1/8$ even the height and inner-cylinder signs fail near $v=.9844$, despite the much smaller error. Thus direct global quartic prediction of the large gaps is poor. A short predictor from a single endpoint can retain the focal margins and will require a progress condition on an actual axis or another material observable to keep the fit from returning to its parent.
