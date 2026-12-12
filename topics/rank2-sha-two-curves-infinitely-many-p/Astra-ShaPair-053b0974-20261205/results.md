@@ -213,3 +213,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.703.** [Invertible valuation matrices of the entire orbit at inert primes](results/R57-703.md). 当4L=q+r为两素数之和且q>L为惰性时，奇异模数轨道在q上的赋值矩阵是两倍的恒等加平移，行列式仅含2。利用 Frobenius 不可提升到模 q² 证明重数恰为二。
 
 - **R57.704.** [Many invertible valuation matrices on almost the whole original ray](results/R57-704.md). 给出所需范围的二素数表示估计。除小于任意固定对数幂比例的例外，原射线上每个L都有至少常数乘L/log²L个不同惰性素数，分别给出全轨道的可逆赋值矩阵。
+
+- **R57.705.** [The two actual exponent rows have positive definite second moment and remain independent in the singular-modulus lifts](results/R57-705.md). 固定两张小表，由一个共同四次单位与两个独立矩阵得到联合频率，误差O(L^−1/2)。两行二阶矩极限正定，约化到任意大素数仍独立。在任一合格惰性位置，其提升的全部大素数幂整除只来自指数本身。
