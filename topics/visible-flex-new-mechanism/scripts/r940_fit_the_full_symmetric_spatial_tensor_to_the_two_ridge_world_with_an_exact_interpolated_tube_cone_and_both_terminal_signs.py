@@ -79,7 +79,7 @@ def wave_at(z,T,row):
 
 
 def real(x):
-    x=F(x);return arb(x.numerator)/x.denominator
+    x=F(int(x) if isinstance(x,np.integer) else x);return arb(int(x.numerator))/int(x.denominator)
 
 
 def terminal(K,den,cap,chart,guards,L,first,second,A,old):
@@ -156,10 +156,10 @@ def main():
     D=dict(finished=False,source=RUN,source_sha=HASH,actual_parent_trial=CHOICE,static_reference=two.prior.REF,
            old_harmonic_prices=data['marked_periods_and_area'],reference_area_periods=data['reference_area_periods'],training=events,
            radius=[(cap/10).numerator,(cap/10).denominator])
-    ends=[terminal(K,den,cap,c,guards,A[-1],F1[-1],F2[-1],law[-1],data['ends'][CHOICE]) for law in laws]
-    D['endpoints']=ends
     np.savez_compressed(out/PAR,source=RUN,sha256=HASH,choice=CHOICE,denominator=UNIT,nodes=nodes,
                         positive_triangular_controls=laws,rolling_eigenvalue_bounds=certs)
+    ends=[terminal(K,den,cap,c,guards,A[-1],F1[-1],F2[-1],law[-1],data['ends'][CHOICE]) for law in laws]
+    D['endpoints']=ends
     mats=(laws/UNIT)@(laws/UNIT).swapaxes(-1,-2)
     qf=np.unique(np.vstack([qe,site((71,79),.193),site((43,51),.629)]),axis=0);W=white(qf)
     ts=np.unique(np.r_[tk,ft,st,nodes,(tk[1:]+tk[:-1])/2,(np.arange(179)+.61)/179,(np.arange(149)+.381)/149])

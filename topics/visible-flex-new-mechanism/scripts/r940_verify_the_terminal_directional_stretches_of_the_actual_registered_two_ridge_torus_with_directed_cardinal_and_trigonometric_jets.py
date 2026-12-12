@@ -7,7 +7,7 @@ ONE=arb(1);ZERO=arb(0)
 
 
 def real(v):
-    v=F(v);return arb(v.numerator)/v.denominator
+    v=F(int(v) if isinstance(v,np.integer) else v);return arb(int(v.numerator))/int(v.denominator)
 
 
 def weights(p,t):
