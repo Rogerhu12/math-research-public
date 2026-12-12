@@ -46,3 +46,5 @@
 - [R2770](results/R2770-six-physical-tests-outside-the-original-thirteen-clock-fit.md) 共同初面在 31/48 的双网峰由 .16640 降至 .02909 ppb 以下，但 1/48 恶化。六个额外钟中每组仅 29/48 的两网都达标。
 
 - [R2774](results/R2774-an-embedded-full-time-extension-of-the-third-mesh-with-all-thirteen-fine-positions.md) 一条 B 整时嵌入路径保留 R2758 第三档高峰段及 R2634 十三张实物原位，初末态和 .972 的管径已证。中间曲率与整时精度仍须闭合。
+
+- [R2778](results/R2778-a-continuous-time-curvature-test-on-the-actual-b-motion-with-two-closed-chart-slabs.md) 首段极盘和次段肩部的全材料全时曲率已证 <3.02378。给出三变量有号曲率检验，区分局部幂级数与全局 Chebyshev 两种严密计算。
