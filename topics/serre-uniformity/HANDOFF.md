@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：03c08b3066303459c66bf186b0941fe5aa55376e。
+最近读过 README 的提交：80a395d5ddc8c3301ee9a5d5181ae9bf57a03241。
 
 ## 近期已证明
+
+- [**R2119-relative-cubic-orientations-with-large-rotation-and-one-cyclic-shift**](results/R2119-relative-cubic-orientations-with-large-rotation-and-one-cyclic-shift.md) 已证明。二挠 S₃ 域与 Cartan 共用二次域 K、二处惰性时，若二挠三次角与阶至少 (p+1)/6 的实际旋转之积在二处未歧，则去 p 环导子 c 满足 D³c²≥p^{2−o(1)}。在二处两边均无三次惯性时，两个互补的三次接触积分别有此下界，总积 U 满足 D³U≥p^{2−o(1)}。二处同时三次分歧时，对指定方向成立。
 
 - [**R2119-nearly-quadratic-conductor-barriers-and-cancellation-of-all-odd-quartic-contacts**](results/R2119-nearly-quadratic-conductor-barriers-and-cancellation-of-all-odd-quartic-contacts.md) 已证明。二处惰性且有三次惯性、二挠符号未歧时，取 C 为 6p 外非三倍正接触与奇阶真极点的素数积，已无需满 p 惯性。二处分歧时分别有只计额外符号分歧或只计奇阶真极点的判据。在每个适用行 M=DC² 至少满足 MD²≥p^{2−o(1)}，且 M≤p^{2−ε} 时原 j 必整。计奇阶极点的两行因此还强迫整性范围内的奇极点积回到一。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-dihedral-selmer-comparison-for-each-coupled-binary-sign-system**](results/R2119-the-dihedral-selmer-comparison-for-each-coupled-binary-sign-system.md) 已证明。对准确层 4p² 的二处符号型与 p 处正则主系列，所有此型无 CM。对 K 之上的有限阶反圆分 θ，只要其在 p 的角阶大于二且 θ² 的阶大于二，中心值非零就消去同一系数嵌入下对应的有理点分量。允许 θ 在 2 与 p 同时分歧以及非有理角。
 
-- [**R2119-rational-shift-operators-for-coupled-hecke-and-high-order-rotation-characters**](results/R2119-rational-shift-operators-for-coupled-hecke-and-high-order-rotation-characters.md) 已证明。对任意奇数 d>1 整除 p+1，使用 X₀(4p²) 上二挠有序对的符号和 p 挠有序对的旋转标号。若每个正则主系列和每个原始角都有 t 个相应实际有理点分量为零的复系统，则原 j 整且高度 O(p² log p/t)。整格与有理算子同时保留 Hecke 和角的嵌入，不要求单个系统同时满足所有共轭角。
-
 ## 当前缺口和工作文件
 
-仍可能有很大的正接触支撑或奇极点支撑，也未覆盖所有二进类型。二处惰性但原三阶惯性消失时，符号型不再自动给出上述局部周期。
+两边在二处的惯性可能不匹配。共同域固定时仍允许两组接触同时很大，变化域时也须限制 D。
 
-检验没有二处三阶惯性时能否借用原二挠域的三次角，尤其在与 Cartan 域无关时；同步检查变化二次域的判别式范围。
+计算两种二进惯性不匹配时的实际局部模型，寻求避免共同域假设及去掉接触积的新标记。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
