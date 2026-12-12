@@ -2,6 +2,8 @@
 
 Take $E:y^2=x^3+225$, $K=\mathbf Q(\sqrt{-3})$, $\psi=\psi_E$ of type one and the normalization of the [prime-order angular moments](2026-12-12-power-saving-fourier-moments-of-the-actual-central-values-on-large-prime-order-angular-orbits.md). Write $L_\chi=L_K(\psi\chi,1)$ and $c_0=2L^{(30)}(1,\varepsilon_K)>0$. A primitive $u\in\mathcal O_K$ has coprime integral basis coordinates.
 
+The [squarefree angular inverse](2026-12-11-minimal-analytic-rank-beyond-bounded-index-by-an-exact-squarefree-angular-inverse.md) already proves individual nonvanishing in this range, even without a conductor exceptional set, by an auxiliary polynomial. We use its orientation argument for products. The point here is the power-saving Fourier asymptotic **without that polynomial**, uniform over all exact composite orders and short frequencies outside one small exceptional set.
+
 Fix $0<\epsilon<1/3$. There exists $\delta>0$ such that for every good split $q$ in $X<q\le 2X$ outside $O_\epsilon(X^{1-\delta})$ exceptions the following holds **simultaneously** for every
 $$
                    d\mid(q-1)/6,\qquad d\ge X^{2/3+\epsilon}.
