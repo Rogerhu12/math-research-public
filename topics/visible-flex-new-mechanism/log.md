@@ -378,3 +378,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 15:33:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五真姿同靶降到2.898以内](results/R940-five-complete-poses-at-2-898-ppm-and-a-strict-decrease-below-both-preceding-levels.md) 5224262叶全过，2.65885097<E₈<2.898<2.90058432<E₇，另E₈<3.20106415<E₆。管≥.298654、双宏同刻。现标任靶>1.32942 ppm，需改物、补隙及精化。 实位工作流换用八层球算术全域核。
 
 - 2026-12-12 15:38:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 [由单线两时到全靶的尖锐界](results/R940-the-sharp-price-of-using-only-two-time-tangent-tests-for-a-whole-registered-motion.md) 只要全物全时任线两时≤.773459 ppm即有光滑共同靶<1 ppm。近临界可用六行列式消方向，续改物。
+
+- 2026-12-12 16:53:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 [一个负曲率实螺面片](results/R940-a-thick-negative-curvature-helicoidal-patch-has-no-continuous-active-principal-line.md)在半径R满足全部有向法弦且R²K∈(−3/8,−1/8)，其唯一饱和的主方向在每个开子片都没有连续代表。固定正则负曲率度量下，两张C¹候选二型若在每个开集都以正测度出现，则与Codazzi矛盾。 构造、双侧法弦和双候选排除均由独立会话复核。
