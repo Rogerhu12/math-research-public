@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-octic-residues-and-ideal-classes-of-the-actual-ramified-primes**](results/R2119-octic-residues-and-ideal-classes-of-the-actual-ramified-primes.md) 已证明。p≡1 mod8 时，四次射线符号等于模 p 八次特征乘 Q(√−p) 导子二环类群上的任一八次特征。以 h 为剩余指数、i 为理想类指数，所有实际反射分歧素数都须满足 (2/h)(2/i)=同一常号乘 η(r)^{(p−1)/8}。整点中 1 mod4 分歧素数若为模 p 四次幂，必有 h≡i mod8。特别 n≥8 时二类投影平凡强制八次幂。
+
+此同余直接限制真实分歧素数，仍允许两种高权类。须把同时符合的类与实际秩、原点方向以及所有其他相遇条件联立。 用分歧理想的二类权与八次条件比较实际域上模二新形式的秩和非整极点符号，删除与实际数据不相容的混合迹条件。
+
 [**R2119-the-ramified-cm-trace-calibrates-every-reflection-sign**](results/R2119-the-ramified-cm-trace-calibrates-every-reflection-sign.md) 已证明。反射素数 r 的判别式 −r 最大阶 CM 迹在其自身分歧素数 r 的形式约化模二恰等于 1728 上由 Frobenius 给定的标记。由此每两个射线符号之比等于同一对 CM 迹在 p 和无穷处的两个标记差之积。纳入 r=3 后可由任一反射素数与原点的两位直接定标。
 
 反射符号的相对常数已经由标准 CM 迹确定。在无反射分歧素数或全部同号时仍须结合其他标记和高度来排除原点。 比较 j=0 相遇给出的两位和实际反射约束，处理二处的细分形变和完整符号域上的秩限制。
