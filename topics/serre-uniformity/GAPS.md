@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-an-unconditional-sparse-set-of-levels-for-moving-curves-of-superpolynomial-radical**](results/R2119-an-unconditional-sparse-set-of-levels-for-moving-curves-of-superpolynomial-radical.md) 已证明。令 L=log X，L≤B≤L^{3/2}/log L。对 X 至 2X 的实际异常素数，允许逐个重新选择原曲线、Cartan 域和全部极点，若正接触素数与真极点的总根基≤exp B，则这样的素数只有 O(X exp(−c L²/B)) 个。特别每个固定幂次界都有幂节省。用三次与一次 L 函数两种不同宽度的零点密度界。
+
+这是异常素数的稀疏估计，仍然允许一列任意稀疏的反例，也没有覆盖根基过大者。
+
 [**R2119-linear-in-the-additive-radical-after-level-lowering-with-arbitrary-original-poles**](results/R2119-linear-in-the-additive-radical-after-level-lowering-with-arbitrary-original-poles.md) 已证明。辅助特征 r≥5 降层后，符号纤维上的原层乘积严格小于 20736 S c_r ∏(q+1)，只计 r 不整除其深度的真极点，r 不整除 S 时 c_r=1，否则 c_r=r+1。若用另一实际异常特征，所有真极点均免费。多个域有好辅助特征时得到全乘积 O(S²)，单域在 13 或 17 无极点余项时有 O(S)。
 
 仍可能只有一个异常域，而且每个可用的辅助特征均留下很大的极点。要比较惯性带来的损失与真实曲线的分母或增加可用的无极点特征。
