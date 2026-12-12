@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：5c5301e2532698d4bba269c6a5a1d2aba25210ea。
+最近已读公开根与本题 README 的提交：90731a8639a0713c516131c77d42f3080c5d5601。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -28,7 +28,7 @@
 
 [66弦全域2095 ppm及三网格](results/R940-simultaneous-displacements-on-an-entire-final-interval-and-three-meshes-for-the-66-chord-motion.md) D₀<2.98804、整管≥.29887；0<1−t≤.0975/216全段双签，107957/108000两距>.3000666/.00006194 D₀。续整时定g加密。
 
-[应力矩固定损失](results/R940-the-translated-hyperbolic-moment-is-onto-with-a-fixed-loss-of-ten-derivatives-away-from-the-waist.md) 真行波第十导原子沿两族传播，固定离腰条带 H^k 映满时间 H^(k+10)，速度矩失九阶。待真帽支及非线性余界。
+[实带非线性功](results/R940-nonlinear-work-on-the-real-belt-in-two-moving-characteristic-feet.md) 逐层向内，双特征足固定，n阶功余在C^54≤C(1+n)^98|cₙ|²，含导数界。续完整消压与接帽。
 
 [椭球1/32全隙](results/R940-the-ordinary-radius-fold-and-one-explicit-ellipsoid-coordinate-on-the-four-full-gaps.md) 33657叶全过，五实姿四条仿射桥全嵌入，N·TX>.002。普通星形任中心严败。余桥的管与度量。
 

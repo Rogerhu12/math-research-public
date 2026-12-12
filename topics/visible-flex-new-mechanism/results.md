@@ -381,3 +381,5 @@
 - R940 已证明 [实峰下降](results/R940-physical-descent-at-the-active-time-pairs-of-a-closed-conformal-motion.md) 同共形类全时峰集局部含于法曲率非零弧即有真正下降，保严格几何。需控制步长与稠密峰。
 
 - R940 已证明 [同时峰平衡](results/R940-time-balanced-physical-descent-with-countably-many-peak-curves.md) 无下降则有同边缘时刻概率，几乎每时两端条件分布均避一切法曲率非零曲线。否则整时同类真降，余定量与面峰。
+
+- R940 已证明 [实带非线性功](results/R940-nonlinear-work-on-the-real-belt-in-two-moving-characteristic-feet.md) 逐层向内，双特征足固定，n阶功余在C^54≤C(1+n)^98|cₙ|²，含导数界。续完整消压与接帽。
