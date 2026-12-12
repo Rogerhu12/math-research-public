@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2780（The transverse Pfaffian removes the square-root precision loss on every empty transfer, including imprimitive point rows）**。横截 Pfaffian 去掉空转移的半精度损失，非本原点行也给 $p^{t_p/2}$ 乘对应直线生成元的精确模；无限主部时全精度零。[完整证明](results/R2780-the-transverse-pfaffian-removes-the-square-root-precision-loss-on-every-empty-transfer-including-imprimitive-point-rows.md)。
+
 - **R2779（A single residual CM condition isolates the original row at 89 and gives nonuniform prime limits at every depth）**。在 $89$ 处单一 CM 剩余条件分离原角形式旧项，无需分离其他旧形式。各深度可令任长给定前缀全零，整行素指标零值的相对密度却指数衰减。[完整证明](results/R2779-a-single-residual-cm-condition-isolates-the-original-row-at-eighty-nine-and-gives-nonuniform-prime-limits-at-every-depth.md)。
 
 - **R2778（Small symmetric splitting points on every odd elliptic Selmer covering, including multiplicative reduction）**。任一固定 $E/\mathbf Q$ 的充分大奇数阶局部可解覆盖均有恰度 $n$ 的零迹像点，正规群 $S_n$，高度 $O_E(n\log n)$。可实现的固定好处截面同余模 $h$ 只提高至 $O_E(n\log(2nh))$。用全地方 Néron 函数和商曲线高度处理乘法坏处。[完整证明](results/R2778-small-symmetric-splitting-points-on-every-odd-elliptic-selmer-covering-including-multiplicative-reduction.md)。
