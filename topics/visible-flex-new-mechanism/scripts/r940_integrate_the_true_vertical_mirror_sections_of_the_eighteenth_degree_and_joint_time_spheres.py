@@ -285,6 +285,29 @@ def sampled_integrals(options, root, out, cfg, raw):
             record.extend(vertical_change((F,U,V),N,(a,b,c),(l,m,n),K,tr,
                           8*area*area_weight,target,A0,M0))
         return record
+    def geometry_threshold(Y,mesh,t):
+        F,U,V,P,Q,D=Y
+        dot=env['dot']
+        a,b,c=dot(U,U),dot(U,V),dot(V,V)
+        cross=env['cross'](V,U)
+        area=np.sqrt(dot(cross,cross))
+        n=cross/area
+        l,m,g=(-dot(n,T) for T in (P,Q,D))
+        trace=(c*l-2*b*m+a*g)/area**2
+        K=(l*g-m*m)/area**2
+        delta=np.sqrt(np.maximum(0,trace**2/4-K))
+        kmax=trace/2+delta
+        mink=trace/2-delta
+        nz2=n[0]**2+n[1]**2
+        if np.min(nz2)<=0:raise ValueError('horizontal normal vanishes at a sampled interior latitude')
+        support=(F[0]*n[0]+F[1]*n[1])/nz2
+        vert=U[2]/(1-mesh.v[:,None])
+        def extremum(value,sign,reciprocal=False):
+            ir,ia=np.unravel_index(np.argmin(sign*value),value.shape)
+            y=float(value[ir,ia])
+            return [1/y if reciprocal else y,t,float(mesh.v[ir]),float(mesh.phi[ia])]
+        return [extremum(support,1),extremum(kmax,-1,True),extremum(-mink,-1,True),
+                extremum(vert,1)]
     def round_jets(Y,mesh):
         # g = ds^2 + cos(s)^2 da^2 with s=pi*v/2 is the fixed unit round sphere.
         _,U,V,P,Q,D=Y
@@ -357,6 +380,9 @@ def sampled_integrals(options, root, out, cfg, raw):
             # The corrected physical motion is the four-value cubic of the complete T18
             # position on each physical-time interval, plus its saved not-a-knot cubic.
             for name,field in enumerate((Y,cubic+env['one_apply'](fit.maps[1],correction(t),fit.geometry))):
+                if spec.get('geometry_prices'):
+                    rows[name].append(geometry_threshold(field,N,t))
+                    continue
                 if spec.get('physical_chord_prices'):
                     jets=round_jets(field,N)
                     current=(jets,*jet_norm(jets))
@@ -367,6 +393,20 @@ def sampled_integrals(options, root, out, cfg, raw):
                 record=state(field,fit.ref,radial_weight,angular_weight,area_weight,N,
                              rows[name][0] if rows[name] else None)
                 rows[name].append(record)
+        if spec.get('geometry_prices'):
+            for name,table in zip(('T18','JT54'),rows):
+                pr=np.asarray(table)
+                answer=dict(half_clocks=len(pr),spatial=[order,az],finite_material_and_time=True)
+                for k,key in enumerate(('cylindrical_support_radius','positive_focal_radius','negative_focal_radius','minimum_regular_height_speed')):
+                    ii=np.argmin(pr[:,k,0])
+                    answer[key]=pr[ii,k].tolist()
+                key=f'{name}-{level}'
+                results[key]=answer
+                np.savez_compressed(out/(key+'-signed-focal-and-cylinder-prices.npz'),times=clocks,prices=pr)
+                print('TRUE CYLINDRICAL SUPPORT AND SIGNED FOCAL RADII',key,json.dumps(answer),flush=True)
+            del fit,N
+            gc.collect()
+            continue
         if spec.get('physical_chord_prices'):
             for name,data in zip(('T18','JT54'),links):
                 q=np.asarray(data)
@@ -424,6 +464,7 @@ def sampled_integrals(options, root, out, cfg, raw):
         del fit,N
         gc.collect()
     filename='full-chord-two-jet-prices.json' if spec.get('physical_chord_prices') else 'two-integral-parallel-and-five-quantity-prices-on-both-time-families.json'
+    if spec.get('geometry_prices'):filename='physical-signed-focal-and-cylindrical-thresholds.json'
     (out/filename).write_text(json.dumps(results,indent=2)+'\n')
 
 
