@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-a-square-root-of-cusp-support-in-every-residual-characteristic-and-two-uniform-conductor-bounds",
+  "summary": "用三段平方根参数和四次加法平移，在每个固定剩余尖点对两种奇偶性证明乘法支撑的二重积集有正密度，支撑至少为 p 的平方根量级。两条适用二次行的原非整点去 p 导子至少 p^{5/2−ε}，有利二进型的虚符号 S3 三次域判别式至少 p^{1/2−ε}。",
+  "gap": "二重积集的正密度还允许两组各约根号多个、阶近乎互素的角色。须控制单个大阶分量或把角均值改为适合这些子群的估计。",
+  "more": "考察角色支撑在各个小指数子群上的分布及三挠标记给出的独立 Rankin 扭曲。",
+  "msg": "prove square-root cusp support in every residual characteristic and two uniform conductor bounds"
+ }
+]
