@@ -1488,6 +1488,9 @@ def initial_mirror_sections(options,cfg,V,K,n,scale,shared,old,out):
 
 def main():
     cfg0=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(parents=True,exist_ok=True);ctx.prec=cfg0['precision']
+    if cfg0.get('joint_time_sections'):
+        import r940_integrate_the_true_vertical_mirror_sections_of_the_eighteenth_degree_and_joint_time_spheres as sections
+        return sections.run(cfg0,root,out)
     cfg=json.loads((root/'controls.json').read_text());spec=cfg['sources'][0]
     if hashlib.sha256((root/spec['input']).read_bytes()).hexdigest()!=spec['sha']:raise ValueError('changed original surface')
     raw=np.load(root/spec['input']);V,Ks,K,n=arc.controls(cfg,raw);src.waist_k=Ks;scale=src.exact(raw['x'][0]).exp()
