@@ -35,3 +35,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.869.** [A first angular component at wild conductor $p^2$](results/R57-869.md). 对每个充分大惰性 p，固定映射在导子 p² 的第一角分量的参数赋值至少 p+2。原 Ш[p] 非零时至少 2p+3。区分原通常 Kummer 像与首项靠分歧跳跃 1 和 2p²−1，不预设扭后条件。
 
 - **R57.870.** [Nonzero fixed modular projections for wild descent and density one in characteristic zero at the moving degrees](results/R57-870.md). 用同一条原曲线的两个投影做野分歧下降。两行都可选到固定的 CM 圆盘展开，使五次项非零且对相对密度一的惰性 p，p+2 次项在特征零非零。仍需逐 p 的整除控制。
+
+- **R57.871.** [A fixed Taylor coefficient for the first wild angular component on the modular curve](results/R57-871.md). 惰性 p 的野分歧点在整参数上恰有赋值一。固定展开的线性项为零，p+2 次项在 p 上整。若原 Ш[p] 非零，则该项在 p 上所有素位都被 p 整除。
