@@ -61,3 +61,5 @@
 - [R2462](results/R2462-symmetry-breaking-second-variations-of-the-physical-gram-on-the-closed-sphere.md) 放开全部七个非平凡镜像扇区的实物方向，最强抵消在 .776 约 12.13%，返回方向沿整条射线的平方误差都在零步最小。
 
 - [R2423](results/R2423-certified-full-time-spectral-peaks-and-world-heights-at-eight-fixed-material-labels.md) 固定八点的有向整时真谱峰，七点整时在高度带外，两点峰值下界超过 2.60 ppb；盘上两点亦严格超 .01。
+
+- [R2449](results/R2449-finite-parabolic-core-ratios.md) 中心度量一喷匹配时精确计算定比例过渡的极限曲率；同核二型只需二次多项式检验，并有核心宽度的必要不等式。
