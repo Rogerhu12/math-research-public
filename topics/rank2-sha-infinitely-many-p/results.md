@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2619（Seventh powers of Robert units and independent supersingular reduction tests for the original first wild orbits）**。原第一野中心消失迫使所有指定角向 Robert 单位差在真单位群为 $\ell$ 次幂，可取 $\ell=7$。对惯性 $t\equiv-1\bmod\ell$，同一二次剩余域检验全零精确相对密度 $\ell^{-r_p}$，各固定有限研究窗独立。$r_p$ 为无类群角分量剩余度总和，正即原第一层非零。[完整证明](results/R2619-seventh-powers-of-robert-units-and-independent-supersingular-reduction-tests-for-the-original-first-wild-orbits.md)。
+
 - **R2618（A square-root logarithmic saving and whole cyclotomic class groups over growing multiquadratic fields）**。固定阶 $d$、二次导子 $f\le(\log X)^A$，整 Bernoulli 轨道坏素数 $O(X f^{\varphi(d)/2}(\log\log X)^{O_d(1)}/\log^{3/2}X)$。相对密度一处对任意 $c<1/2$，全部 $q\le c\log\log p$ 平方根与原生三、四、六次圆分子域的合成全 $p$ 类群皆零。[完整证明](results/R2618-a-square-root-logarithmic-saving-and-whole-cyclotomic-class-groups-over-growing-multiquadratic-fields.md)。
 
 - **R2617（The exact minimum at all real norm depths and its slope for the original divisible primary）**。原 Selmer 余秩 $2u$，有限余群成对正长度 $a_i$ 升序，$s_j=\sum_{i\le j}a_i$。检测两固定点的惯性辅助中，实 $p^m$ 全范数核单源轨道指数长度的最小值最终恰为 $m(u-1)+\sum_j s_j$，给出浅层精确理想公式。任意长有限层窗均有正密度同一 $q$ 同时取等。故这些真有限主部半长的最小值斜率恰为原可除余秩的一半。[完整证明](results/R2617-the-exact-minimum-at-all-real-norm-depths-and-its-slope-for-the-original-divisible-primary.md)。
