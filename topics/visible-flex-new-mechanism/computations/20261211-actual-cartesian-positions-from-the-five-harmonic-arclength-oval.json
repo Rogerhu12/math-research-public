@@ -1,10 +1,9 @@
 {
-  "H": 2.24,
-  "K": 1.1,
   "C": 1.0477,
   "R": 0.29869,
+  "edge_count": 137,
   "frames": 7,
-  "audit": 11,
+  "audit": 13,
   "waist_data": {
     "A": [
       1.269946286792688,
@@ -47,89 +46,97 @@
   },
   "stages": [
     {
-      "size": [
-        5,
-        8,
-        8
-      ],
-      "split": 1,
-      "loss": [
-        [
-          345,
-          [
-            19,
-            0.25,
-            0.43,
-            1e-11
-          ]
-        ],
-        [
-          527,
-          [
-            41,
-            0.61,
-            0.61,
-            4e-12
-          ]
-        ]
-      ]
-    },
-    {
-      "size": [
-        9,
-        12,
-        11
+      "degrees": [
+        24,
+        32
       ],
       "split": 2,
       "loss": [
         [
-          645,
+          641,
           [
-            32,
-            0.3,
-            0.43,
-            5e-13
+            3100,
+            5,
+            61,
+            2,
+            4e-10,
+            0.012,
+            0.00004,
+            34
           ]
         ],
         [
-          952,
+          908,
           [
-            67,
-            1.5,
-            0.75,
-            2e-13
+            4200,
+            9,
+            73,
+            6,
+            1.5e-10,
+            0.05,
+            0.00011,
+            31
+          ]
+        ],
+        [
+          1366,
+          [
+            4400,
+            13,
+            89,
+            13,
+            1e-10,
+            0.14,
+            0.00031,
+            30
           ]
         ]
       ]
     },
     {
-      "size": [
-        13,
-        19,
-        15
+      "degrees": [
+        28,
+        36
       ],
       "split": 3,
       "loss": [
         [
-          856,
+          1405,
           [
-            53,
-            0.35,
-            0.46,
-            3e-14
+            3500,
+            10,
+            93,
+            8,
+            1.5e-10,
+            0.25,
+            0.0005,
+            29.5
           ]
         ],
         [
-          1308,
+          1995,
           [
-            91,
-            2.7,
-            0.71,
-            1e-14
+            4000,
+            16,
+            97,
+            21,
+            4e-11,
+            0.87,
+            0.0007,
+            29.5
           ]
         ]
       ]
     }
   ],
-  "purpose": "Solve the one-moment equations for the actual prescribed eight-frequency moving waist of a full sphere. Keep a regular pole, two Codazzi equations and the whole waist in each trial."
+  "purpose": "Use both moving meridians as actual plane curves in the hard equatorial inversion. Include simultaneous pole, rolling ball, height and cylinder tests and steer to a smaller area.",
+  "sources": [
+    {
+      "id": 16597115478,
+      "input": "annulus/scalar-2.npz",
+      "sha": "793f9303fdd3a5a2083aac1920f114e16a2630fd3be4ac0104403a3f55d0b749",
+      "zip": "e8c57b1adf582037241981b9de5366385310af6c6bf79d83d39959d6cd2c8af1"
+    }
+  ],
+  "initial": 1.4926
 }
