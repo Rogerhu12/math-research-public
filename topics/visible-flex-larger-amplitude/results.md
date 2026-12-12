@@ -19,3 +19,5 @@
 - [R2778](results/R2778-a-continuous-time-curvature-test-on-the-actual-b-motion-with-two-closed-chart-slabs.md) 首段极盘和次段肩部的全材料全时曲率已证 <3.02378。给出三变量有号曲率检验，区分局部幂级数与全局 Chebyshev 两种严密计算。
 
 - [R2782](results/R2782-strict-joint-decrease-on-each-of-the-two-fixed-regions-of-largest-error.md) 同一 B 初面由 26 钟至 38 钟同步加密，在两固定区域各自整球真峰都下降。第二档较早、较晚两区分别在 (37.9289,81)、(321.785,520) ppb。
+
+- [R2699](results/R2699-two-global-tangent-fields-lower-rms-strain-while-transferring-the-late-b-maximum-to-the-shoulder.md) 原 B 的 .972 与 1，法高消元后的两切场能降均方，但整球峰转到肩部并上升。
