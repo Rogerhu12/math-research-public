@@ -353,3 +353,5 @@
 - R940 已证明 [线性约束重建整族](results/R940-a-linear-number-of-constraints-for-a-thick-material-motion-at-quadratic-strain-accuracy.md) 每姿O(h⁻²)点和约束，局部三次及√h远网保O(h²)谱、R−O(h)管。严格余C²精确族直接过。待实同靶链。
 
 - [两条新435段实物](results/R940-two-independently-shaped-physical-tori-keep-all-435-rolling-intervals-while-lowering-the-sampled-strain-on-one-conformal-metric.md)分别改全结点增益与时空143个混合系数，均严格全管、双宏。后者初径≤2.58693155、管≥.258693155，双签>.308878/.577110D₀，固定靶独网误差.318255。
+
+- R940 已证明 [精确C²路径的有限判据](results/R940-exact-motions-and-exact-connected-sets-from-two-different-finite-position-tests.md) 固定g和R，稀网链各级通过⇔C¹,¹精确连通集；加空间二阶系数振幅及各尺度遍历块数⇔C²真运动。等号可留，待实链。

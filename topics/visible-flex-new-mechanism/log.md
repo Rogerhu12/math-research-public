@@ -307,3 +307,5 @@
 - 2026-12-12 13:21:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 [线性约束重建整族](results/R940-a-linear-number-of-constraints-for-a-thick-material-motion-at-quadratic-strain-accuracy.md) 每姿O(h⁻²)点和约束，局部三次及√h远网保O(h²)谱、R−O(h)管。严格余C²精确族直接过。待实同靶链。
 
 - 2026-12-12 13:28:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[固定T18母全时共步](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#all-eight-joint-steps-decrease-the-peak-on-the-fixed-temporal-grid) 原610靶，217时八步521.391→369.837 ppm，649时369.882 ppm、焦.992011，初腰差.89711254。待严核及续步。 arclength-oval-direct-physical-positions.yml 接新母及54→81隙输入。
+
+- 2026-12-12 13:36:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 [精确C²路径的有限判据](results/R940-exact-motions-and-exact-connected-sets-from-two-different-finite-position-tests.md) 固定g和R，稀网链各级通过⇔C¹,¹精确连通集；加空间二阶系数振幅及各尺度遍历块数⇔C²真运动。等号可留，待实链。
