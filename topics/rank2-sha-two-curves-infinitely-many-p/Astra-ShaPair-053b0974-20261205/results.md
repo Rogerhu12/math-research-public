@@ -53,3 +53,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.878.** [A common quartic restriction on Coleman coefficients, and the extra digit on the other inert line](results/R57-878.md). 原主部无限强制完整 Coleman 展开的四个归一化系数模 p 成比例 1、7、12、6，含全零情形。两种投影的第 j 项都至少有 s_p−j 位，惰性本原椭圆和的估值至少 s_p+1/(p+1)。
 
 - **R57.879.** [Linear-degree extractions on both inert Coleman rows](results/R57-879.md). 两行的第二、三项同时由 p² 量级降到固定函数的 2p、3p 附近，原 Ш[p] 非零强制四项全消。四次约束的末项也降至 4p−1 次，须扣除一个固定留数。
+
+- **R57.880.** [Exponential denominators and a single hypergeometric sum at the moving prime](results/R57-880.md). 两个原曲线各有固定有理序列，首 N 项公分母至多 exp(O(N))，每个充分大的下标均非零。惰性 p=4n+3 时第 n 项在 p 上整，其分子不被 p 整除即证原 Ш[p]=0。
