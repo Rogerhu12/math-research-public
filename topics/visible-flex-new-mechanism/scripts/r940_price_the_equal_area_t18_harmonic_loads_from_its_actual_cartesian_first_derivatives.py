@@ -118,6 +118,18 @@ def evaluate(jet, material, modes, coefficients, derivatives, capture_capacity=F
         H = (inverse[..., 0, 0]*b[..., 0]+2*inverse[..., 0, 1]*b[..., 1]
              +inverse[..., 1, 1]*b[..., 2])/2
         K = (b[..., 0]*b[..., 2]-b[..., 1]**2)/np.linalg.det(gram)
+        if capture_capacity=='green':
+            gu=np.einsum('qhracb,hraci->qhrabi',grad,uv[ids],optimize=True)
+            signed_det=np.linalg.det(gu)*np.array([-1.,1.])[None,:,None,None]
+            square_weight=signed_det*material['weights'][:,None,None,None]
+            density=np.sqrt(np.linalg.det(gram))
+            nonzero=abs(signed_det)>0
+            log_area=np.zeros_like(density)
+            log_area[nonzero]=.5*np.log(density[nonzero]/abs(signed_det[nonzero]))
+            return dict(uv=value.reshape(-1,2),mass=(measure*K).ravel(),
+                        physical=4*measure.ravel()/area,area=area,
+                        square=square_weight.ravel(),log_area=log_area.ravel(),
+                        inverted_area=float(-np.minimum(square_weight,0).sum()))
         if capture_capacity!='fixed':
             result = (moments/area, area, capacities, 4*measure.ravel()/area, H.ravel(), K.ravel(), phi)
             return (*result,value.reshape(-1,2)) if capture_capacity=='local' else result
@@ -461,14 +473,30 @@ def wave_value_gradient(pos, axis, wave):
     return value,grad
 
 
-def apply_mirror_waves(jet, bank, coeff):
-    updated=jet[:3].copy()
+def apply_mirror_waves(jet, bank, coeff, second=False):
+    updated=jet[:6 if second else 3].copy()
     for (axis,wave),a in zip(bank,coeff):
         if a==0:
             continue
         value,grad=wave_value_gradient(jet[0],axis,wave)
         updated[0,...,axis]+=a*value
         updated[1:3,...,axis]+=a*np.einsum('vrak,rak->vra',jet[1:3],grad)
+        if second:
+            angles=jet[0]*wave
+            factors=np.cos(angles)
+            first=-np.asarray(wave)*np.sin(angles)
+            factors[...,axis]=np.sin(angles[...,axis])
+            first[...,axis]=wave[axis]*np.cos(angles[...,axis])
+            hess=np.empty((*value.shape,3,3))
+            for u in range(3):
+                for v in range(3):
+                    if u==v:
+                        hess[...,u,v]=-wave[u]**2*value
+                    else:
+                        hess[...,u,v]=first[...,u]*first[...,v]*factors[...,3-u-v]
+            for l,(u,v) in enumerate(((1,1),(1,2),(2,2)),3):
+                updated[l,...,axis]+=a*(np.einsum('...i,...i->...',jet[l],grad)+
+                    np.einsum('...i,...ij,...j->...',jet[u],hess,jet[v],optimize=True))
     return updated
 
 
@@ -507,6 +535,7 @@ def fixed_normal_worlds(settings,root,out,cfg,raw):
         controls,interpolate=physical_jets(cfg,raw,root,nr,na,off,second=True)
         mat=material_integration(nr,na,off,wr)
         records,world_controls=[],[]
+        green_raw,green_changed=[],[]
         for index,j in enumerate(settings['clocks']):
             time=(1-np.cos(np.pi*j/36))/2
             jet=np.einsum('j,jirak->irak',interpolate(19,time)[0],controls)
@@ -584,6 +613,13 @@ def fixed_normal_worlds(settings,root,out,cfg,raw):
                     if price<best:
                         chosen=gain*trial
                         best=price
+            if settings.get('neumann_degrees'):
+                g=evaluate(jet,mat,[(0,0)],zero,False,capture_capacity='green')
+                green_raw.append(neumann_measurements(g,settings['neumann_degrees']))
+                if np.any(chosen):
+                    changed=apply_mirror_waves(jet,bank,chosen,second=True)
+                    g=evaluate(changed,mat,[(0,0)],zero,False,capture_capacity='green')
+                green_changed.append(neumann_measurements(g,settings['neumann_degrees']))
             audit={}
             if j==settings['audit_clock']:
                 h=2.e-6
@@ -605,6 +641,88 @@ def fixed_normal_worlds(settings,root,out,cfg,raw):
                                 normal_vs_world_columns=float(np.max(abs(J-Jshape))),audit=audit))
             print('FIXED T18 CANONICAL NORMAL AND WORLD',nr,na,order,j,singular,before,best,transport,audit,flush=True)
         inherited=world_controls
-        levels.append(dict(mesh=(nr,na,order),records=records))
+        green={}
+        if green_raw:
+            for label,values in (('raw',green_raw),('changed',green_changed)):
+                green[label]=compare_neumann_movies(values,settings['neumann_degrees'])
+                np.savez_compressed(out/f't18-neumann-{label}-{nr}-{na}.npz',
+                    clocks=np.asarray(settings['clocks']),
+                    curvature=np.stack([item['curvature'] for item in values]),
+                    direct_log_area=np.stack([item['direct'] for item in values]),
+                    square_mass=np.stack([item['constant'] for item in values]))
+            print('TRUE NEUMANN CURVATURE AND DIRECT LOG AREA',nr,na,order,json.dumps(green),flush=True)
+        levels.append(dict(mesh=(nr,na,order),records=records,neumann=green))
         (out/'t18-fixed-world-normal-response-and-feasible-harmonic-loads.json').write_text(
             json.dumps(dict(modes=modes,world=bank,levels=levels),indent=2)+'\n')
+
+
+def neumann_measurements(data,degrees):
+    n=np.arange(max(degrees)+1)
+    u,v=data['uv'].T
+    cu=np.cos(np.pi*u[:,None]*n)
+    cv=np.cos(np.pi*v[:,None]*n)
+    multiplicity=np.where(n,2,1)
+    gamma=multiplicity[:,None]*multiplicity[None,:]
+    def moments(weights):
+        return gamma*(cu.T@(weights[:,None]*cv))
+    return dict(curvature=moments(data['mass']),
+                direct=moments(data['square']*data['log_area']),
+                constant=moments(data['square']),
+                uv=data['uv'],physical=data['physical'],area=data['area'],
+                inverted_area=data['inverted_area'])
+
+
+def cycle_price(fields):
+    values=fields.reshape(len(fields),-1)
+    n=len(values)
+    edges=np.array([[max(a-b) for b in values] for a in values])
+    lengths=[np.zeros(n)]
+    for _ in range(n):
+        lengths.append((edges+lengths[-1][None,:]).max(axis=1))
+    slopes=np.stack([(lengths[-1]-lengths[k])/(n-k) for k in range(n)])
+    width=float(max(0.,slopes.min(axis=0).max()))
+    prices=np.zeros(n)
+    for _ in range(n-1):
+        prices=np.maximum(prices,(edges-width+prices[None,:]).max(axis=1))
+    prices-=prices[0]
+    actual=float(np.max(np.ptp(values-prices[:,None],axis=0)))
+    if abs(width-actual)>5.e-10:
+        raise ArithmeticError('the free similarity cycle price failed its primal comparison')
+    return dict(width=width,metric=float(np.tanh(width/2)),log_shifts=prices.tolist())
+
+
+def compare_neumann_movies(values,degrees):
+    first=values[0]
+    results={}
+    for d in degrees:
+        n=np.arange(d+1)
+        lap=np.pi**2*(n[:,None]**2+n[None,:]**2)
+        tau=.5/d**2
+        heat=np.exp(-tau*lap)
+        inverse=np.zeros_like(lap)
+        inverse[lap>0]=1/lap[lap>0]
+        sites=np.linspace(0,1,6*d+1)
+        cs=np.cos(np.pi*sites[:,None]*n)
+        cu=np.cos(np.pi*first['uv'][:,0,None]*n)
+        cv=np.cos(np.pi*first['uv'][:,1,None]*n)
+        fields,raw_errors=[],[]
+        for v in values:
+            curv=(v['curvature']-first['curvature'])[:d+1,:d+1]*inverse
+            direct=(v['direct']-first['direct'])[:d+1,:d+1]
+            direct[0,0]=0
+            smoothed=curv*heat
+            predicted=cs@smoothed@cs.T
+            measured=cs@(direct*heat)@cs.T
+            log_ratio=2*np.einsum('pi,ij,pj->p',cu,smoothed,cv,optimize=True)
+            logmass=np.log(first['physical']@np.exp(log_ratio))
+            fields.append(2*predicted-logmass)
+            raw_errors.append(float(np.max(abs(predicted-measured))))
+        fields=np.stack(fields)
+        width=float(np.max(np.ptp(fields,axis=0)))
+        results[str(d)]=dict(heat=tau,equal_area_metric=float(np.tanh(width/2)),
+                             cycle=cycle_price(fields),direct_max_error=raw_errors,
+                             sampled_grid=6*d+1)
+    result=dict(degrees=results,quarter_gauss=[float(v['curvature'][0,0]) for v in values],
+                signed_square_area=[float(v['constant'][0,0]) for v in values],
+                inverted_area=[v['inverted_area'] for v in values])
+    return result
