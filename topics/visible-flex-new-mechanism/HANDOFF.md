@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：beb94cd88d4118ffd183ac507df8c5b68fc84f8c。
+最近已读公开根与本题 README 的提交：37b4a5a7182598fe1aebbf989b9d3876cdfb9502。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [固定同一中盘的真实径向九阶](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#the-actual-first-span-cauchy-recurrence-on-the-two-noncentral-disks) 首跨1/16谱≤1.55e−11，1/8焦1.09756，紧支回接过焦。改中盘高阶喷。
 
-[调整中盘的时间六阶](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#infinitesimal-and-higher-order-metric-equations-on-the-adjusted-middle-disk) 一阶谱残差.02718，w₁=.003六阶真盘焦1.05657。联改中盘、奇速度及实步。
+[五实盘共选十一阶](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#successive-projection-of-the-five-first-spans-with-a-full-return-to-their-original-caps) 带宽1/16谱1.12e−13、内焦.97572，回接焦1.06907。独立缩短二阶导数的回接。
 
 物理三次插值的焦峰在肩部，详见 open。
 

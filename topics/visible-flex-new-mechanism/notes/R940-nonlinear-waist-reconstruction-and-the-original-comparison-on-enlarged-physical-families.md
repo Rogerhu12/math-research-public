@@ -576,3 +576,29 @@ $$
  \simeq1.06830
 $$
 at angle zero, with $s$ the shared log scale. At $\pi/2$ slots 0 and 9 likewise give $1.06796$ and $1.05663$. These direct evaluations use the boundary jets of exactly the saved parameters. Thus the lower interior metric error of 227.1 ppm does not provide a tube of the requested radius. Include the exact left boundary among both fitting and independent nodes.
+
+## Successive projection of the five first spans with a full return to their original caps
+
+**Numerical evidence.** Use the [convergent joint metric recursion](../results/R940-the-five-physical-disks-determine-one-analytic-metric-by-minimizing-every-successive-position-coefficient.md) on the five adjusted quintics with equal weights. Here $u=v/.008$. At each order take the particular solution with the new central coefficient zero. For the others, obtain the three particular components by the recursion in [the fixed-reference computation](#the-actual-first-span-cauchy-recurrence-on-the-two-noncentral-disks). Project the five discrepancies in the three moving frames, using the two conjugates explicitly even when evaluating in the first quadrant. Derivatives in angle are propagated on the same polynomials before taking the numerical values.
+
+Use [script](https://github.com/Rogerhu12/math-research-public/blob/c14e7ddb43ee7c04c3140ab4786600fe5e187442/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/c14e7ddb43ee7c04c3140ab4786600fe5e187442/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48920697454. Input annulus/pivot-1.npz SHA-256 735f6a3d2f238b3a062204ec4e6a5f5ac472de3418ef29ed5556bdb2817221ee from archive 16586360028 SHA-256 901d38a1916471c5334e2ed4c0c51e1440e27cf3ed04ba65f0d60a38cb251e65. Output archive 16593192970 SHA-256 938206e689ea5d465c08c055f53d5dfbde4250f3491514ab86bcebcac8e762c5, joint-front.json SHA-256 e2ed142fc76ace966753ce999f1e2d47d8b5c31957fc7f894643c897ec0302e0. The angular primitive uses order 31. The code checks the conjugacy of all five input fields through two angular derivatives at the quadrantal sites. It also checks that the interval jets for the new metric differences contain zero at the new radial order through two angular derivatives. The extrema below use floating point on 256 angular centers and 101 values each on $[0,w]$ and $[w,1]$. No error bound on the infinite tail is inferred.
+
+On the inner part use the simultaneous series truncated at the stated degree. On the rest of the first span apply the quintic return in the joint proof, using that series for the two-jet at the join. Keep the outer spans unchanged. Both comparisons use the actual newly obtained middle map at that width and degree. The focal columns are maxima for radius 0.29869, including the middle map. The last two columns give the maximum change of inner position from the original adjusted quintic and the maximum change of the second derivative with respect to $u$ on the return.
+
+|degree|width|inner metric|inner focus|return metric|return focus|position|second derivative|
+|---:|---:|---:|---:|---:|---:|---:|---:|
+|3|0.0625|0.000002110076|0.9764345|0.0005142972|1.075448|2.082137e-7|0.0004639337|
+|5|0.0625|3.137175e-8|0.9757185|0.0005142972|1.069136|1.625732e-7|0.0002366716|
+|7|0.0625|4.602793e-10|0.9757216|0.0005142972|1.069075|1.625655e-7|0.0002366142|
+|9|0.0625|6.870620e-12|0.9757216|0.0005142972|1.069074|1.625655e-7|0.0002366137|
+|11|0.015625|1.998401e-15|0.9753986|0.0005142972|1.001520|2.642392e-9|0.00006408853|
+|11|0.03125|1.776357e-15|0.9753991|0.0005142972|1.009681|2.086321e-8|0.0001248253|
+|11|0.0625|1.113555e-13|0.9757216|0.0005142972|1.069074|1.625655e-7|0.0002366137|
+|11|0.125|2.117467e-10|1.007327|0.0005142972|1.233743|0.000001233331|0.0004241920|
+|11|0.1875|1.715067e-8|1.026823|0.0005142972|1.477462|0.000003945663|0.0005676850|
+|11|0.25|3.830082e-7|1.035805|0.0005391173|1.828424|0.000008863121|0.0008138708|
+|11|0.375|0.00003000006|1.037185|0.0006552282|3.050932|0.00002679243|0.001806607|
+|11|0.5|0.0006487159|1.384994|0.002442397|5.957521|0.00005666948|0.003933096|
+|11|0.75|0.02118568|66.88608|0.2157506|158.7855|0.0003460290|0.1023254|
+
+At degree 11 and width 0.0625, the output entries for the largest inner and return focal ratios are $(0.9757216, 201.0000, 0.06250000, 1.236389, 1.000000)$ and $(1.069074, 4.000000, 0.4375000, 0.02761165, 1.000000)$. The entries are value, angular index, normalized radius, angle, and slot among 0, 9, 18. Comparison across different widths changes the joined reference. The inner maps through successive orders come from a single metric problem. A fixed metric tolerance on the whole closed path and a rigorous radius of convergence remain open.

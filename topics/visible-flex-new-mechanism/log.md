@@ -493,3 +493,5 @@
 - 2026-12-12 02:43:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[共同尺度及非线性改步](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#nonlinear-correction-of-the-three-relative-metric-entries-with-a-common-spatial-scale) 独网谱.00022708，内焦.98450但真腰1.06830。已在全腰保留边节点。
 
 - 2026-12-12 02:46:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五姿607 ppm与子午线见证](results/R940-five-thick-positions-and-a-full-meridian-witness-at-607-ppm.md) 均已证，D₀<2.98682、管≥.298685，末标>.89782970144；可同g接入整时精确腰带且各姿有短时闭族。缺时隙和1 ppm。 原物真腰焦>1.02784；二喷乘.948，末余241角片在.298685重包全过。
+
+- 2026-12-12 02:47:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五实盘共选十一阶](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#successive-projection-of-the-five-first-spans-with-a-full-return-to-their-original-caps) 带宽1/16谱1.12e−13、内焦.97572，回接焦1.06907。独立缩短二阶导数的回接。 在1/8时内焦也越界，尚非正宽认证。
