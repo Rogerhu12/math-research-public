@@ -361,3 +361,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.777.** [The full ordinary distribution law with exactly two defects per effective auxiliary prime](results/R57-777.md). 若 G1 失败，全部输入可在所有分裂环层零质量。对预定的任意小半径损失，可令每个普通组和保留原测度完整递推。在各有效辅助素数上只有两个输入例外、缺陷相反，且不能再少。
 
 - **R57.778.** [Arbitrary simultaneous precision on the full disk and the size of the exceptional defects](results/R57-778.md). 逐素数任意预设有限精度，仍可保留整个开单位盘和全部分裂环层的零质量。两例外缺陷的赋值总量有界，原列表中有无穷多个素数的缺陷在次线性精度已可见。
+
+- **R57.779.** [Forcing unit defects by nonzero projections at different primes](results/R57-779.md). 构造两套旋转，使每行无穷多个指定组在任意解中都生效。先在 L 检出实际原行，再在指定组所有范数素因子 p 处证明两项递推缺陷都有次数 O(√log p) 的单位矩。
