@@ -53,3 +53,5 @@
 - [R2655](results/R2655-integrating-orthonormal-cartesian-frames-in-two-nested-whole-sphere-position-spaces.md) 四钟全物面正交切框投回位置，.972 降至 .829585 ppb，实测环流仍非零。
 
 - [R2694](results/R2694-full-time-embedding-and-focal-reduction-for-the-three-time-grids-and-interior-polynomials.md) 证明三档时网、十三钟加层及 R2642 整时多项式运动全时嵌入和两位移，厚度只余局部曲率。
+
+- [R2698](results/R2698-one-common-initial-surface-crosses-the-late-clock-barrier-on-the-whole-sphere.md) 在 .972 原 B 末层真峰高于 .02295347 ppb，共同初面修正并重解后整球严格低于 1/152 ppb，分别使用各自固定度量。

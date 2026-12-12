@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 1690d1bc216a5f3700dbe8a452d4635949baa22d
+Latest README comparison: d1a099cd46f2c4d670bec659b6c2f80d32ed1644
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/896c6510f91b308826e0c6a3e9db4c149758880b/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -39,3 +39,5 @@ Latest README comparison: 1690d1bc216a5f3700dbe8a452d4635949baa22d
 [R2655](results/R2655-integrating-orthonormal-cartesian-frames-in-two-nested-whole-sphere-position-spaces.md) 四钟全物面正交切框投回位置，.972 降至 .829585 ppb，实测环流仍非零。
 
 [R2694](results/R2694-full-time-embedding-and-focal-reduction-for-the-three-time-grids-and-interior-polynomials.md) 证明三档时网、十三钟加层及 R2642 整时多项式运动全时嵌入和两位移，厚度只余局部曲率。
+
+[R2698](results/R2698-one-common-initial-surface-crosses-the-late-clock-barrier-on-the-whole-sphere.md) 在 .972 原 B 末层真峰高于 .02295347 ppb，共同初面修正并重解后整球严格低于 1/152 ppb，分别使用各自固定度量。
