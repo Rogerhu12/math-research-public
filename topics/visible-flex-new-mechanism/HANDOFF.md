@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：5921960119554c634feb884e63872e833b2ecb67。
+最近已读公开根与本题 README 的提交：9c7d1bdb24e4a715cf402e4e7ef5f64e9c920d31。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -32,7 +32,7 @@
 
 [椭球1/32全隙](results/R940-the-ordinary-radius-fold-and-one-explicit-ellipsoid-coordinate-on-the-four-full-gaps.md) 33657叶全过，五实姿四条仿射桥全嵌入，N·TX>.002。普通星形任中心严败。余桥的管与度量。
 
-[整钟单压力方程](results/R940-one-pressure-parameter-and-a-stationary-phase-for-correcting-the-whole-closed-motion.md) G=g+λQ、⟨S,Q⟩=t时势导=−λ，对g导恰S。给弱球不动点和真带标量逆。余全帽增广支与时范数。
+[实带非线性逆](results/R940-one-explicit-nonlinear-belt-control-for-exact-removal-of-the-phase-residual.md) 小H⁵⁴功精确可给，C⁸静张量。给初闭增广支后仅需按已算单条序列接帽，仍须构成初支与可接性。
 
 [66整弦同共形类](results/R940-one-common-conformal-class-on-the-entire-66-chord-motion-and-the-optimal-scalar-window.md) 单Poisson重标保t*=8639/8640双签与管。首弦一腰弧迫>21 ppm，已作前33隙长度线性化。余全域时差与实物精化。
 

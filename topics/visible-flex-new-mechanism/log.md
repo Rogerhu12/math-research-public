@@ -409,3 +409,5 @@
 - 2026-12-12 07:50:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 [实带非线性功](results/R940-nonlinear-work-on-the-real-belt-in-two-moving-characteristic-feet.md) 逐层向内，双特征足固定，n阶功余在C^54≤C(1+n)^98|cₙ|²，含导数界。续完整消压与接帽。 本轮 .github/workflows/arclength-oval-direct-physical-positions.yml 接入十九控物形核、118弦双区整验、双调和、保护峰和局部样条五姿输入。
 
 - 2026-12-12 07:52:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿双调和复算](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#two-independent-harmonic-fields-at-each-actual-physical-disk) 末层标量21.016 ppm，实对中盘29.766 ppm。续全张量静靶和真物。共享配额中断已恢复。
+
+- 2026-12-12 07:52:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 [实带非线性逆](results/R940-one-explicit-nonlinear-belt-control-for-exact-removal-of-the-phase-residual.md) 小H⁵⁴功精确可给，C⁸静张量。给初闭增广支后仅需按已算单条序列接帽，仍须构成初支与可接性。
