@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-depth-weighted-reflected-ideal-classes-at-every-true-pole**](results/R2119-depth-weighted-reflected-ideal-classes-at-every-true-pole.md) 已证明。在 K(ζ_p) 的 ω ε_K 理想类分量，每个真极点 r 给出按 p^{u_r} 加权的类，u_r=v_p(−v_r(j))−1。所有加权类必须有系数全为单位的关系。精确计算相应根式空间维数；足够深的极点即使位置、数目都未知，也不增大首层域及原点计数。
+
+任意浅极点及加权理想类阶大的深极点仍可改变根式。还需控制同一 Tate 方向在更高层和不同系数中的相容性。 追踪加权关系在高阶圆分群环的提升，联合反射标记与实际系数的二次剩余类。
+
 [**R2119-the-ordinary-unit-line-through-the-entire-attained-cartan-depth**](results/R2119-the-ordinary-unit-line-through-the-entire-attained-cartan-depth.md) 已证明。若整点实际达到正规化子深度 h，则前 h 个反圆分 p 主层逐层只由 (K,p) 决定。各层 K(μ_{p^n}) 的指定单位格在圆分群环上自由秩一，与本地单位格同构。证明在范数前先在子群上精确除以 p^{n−1}，再算整格行列式。
 
 实际对角给到 2h−1 层，余下至多 h−1 层仍可能相差未分歧角色。还要处理全部真极点的赋值贡献。 利用已证的整格局部同构检验余层主化障碍，另把真极点阶引入单位格。
