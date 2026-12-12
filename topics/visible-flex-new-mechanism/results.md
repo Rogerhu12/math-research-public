@@ -375,7 +375,7 @@
 
 - R940 已证明 [椭球1/32全隙](results/R940-the-ordinary-radius-fold-and-one-explicit-ellipsoid-coordinate-on-the-four-full-gaps.md) 33657叶全过，五实姿四条仿射桥全嵌入，N·TX>.002。普通星形任中心严败。余桥的管与度量。
 
-- R940 [全域三角网距离与初径](results/R940-projecting-a-winding-triangle-sphere-gives-continuous-intrinsic-distance-calibrations-and-diameter-bounds-after-physical-changes.md)：两层(1.25,.35)物的原三标虽过六个必要窗，若守题管，初1–2内距>6.82589090、终有向短路强制共同误>.00249。另一次第三物形层修焦，真D₀<7.19507350、双签>2.166284728、去标>.16015870；整时线性归一桥只证管>.0429077088，另一瞬时Steiner归一桥29时独焦.98091436。该三层物同三标的六个有向内距已证，1–2边迫误>.00255733709，1–3反向迫误>.25183803075。 [截断距标签名的整球投影](results/R940-projecting-finite-landmark-distance-images-recovers-a-single-global-material-clock-and-bounds-its-full-metric.md)用有限真锚的距离像恢复一个全局材料微分同胚；三条正则距离的eikonal给相对谱显式上界，当前真实物仍需认证整像及切面角。
+- R940 [全域三角网距离与初径](results/R940-projecting-a-winding-triangle-sphere-gives-continuous-intrinsic-distance-calibrations-and-diameter-bounds-after-physical-changes.md)：两层(1.25,.35)物的原三标虽过六个必要窗，若守题管，初1–2内距>6.82589090、终有向短路强制共同误>.00249。另一次第三物形层修焦，真D₀<7.19507350、双签>2.166284728、去标>.16015870；整时线性归一桥只证管>.0429077088，另一瞬时Steiner归一桥29时独焦.98091436。该三层物同三标的六个有向内距已证，1–2边迫误>.00255733709，1–3反向迫误>.25183803075。 [截断距标签名的整球投影](results/R940-projecting-finite-landmark-distance-images-recovers-a-single-global-material-clock-and-bounds-its-full-metric.md)用有限真锚的距离像恢复一个全局材料微分同胚；三条正则距离的eikonal给相对谱显式上界，当前真实物仍需认证整像及切面角。 第四层九层正材钟的六标在同一真实末相严得两号>2.46153834/2.47243470、D₀<7.363550、去标>.07568825；固定线性归一桥保全时管>.02888726。25钟的第五层另加27个世界场、受理五步，独立完整谱[.15192,3.63715]、九场最大距差4.438093，焦.999840仅为采样。
 
 - [两件实环的全时管与同靶下降；末端一材点的非共形严下界](<results/R940-changing-the-terminal-quintic-and-the-complete-affine-tensor-of-two-certified-tori-lowers-their-fixed-metric-peaks.md>)。
 
