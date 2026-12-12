@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: e6ea1a9af81d5a7f6de63d58043fc261d8ed7bf1
+Latest README comparison: 3bc520055681e7fd4982e7ff789ca754ee14e84e
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/9a93954af8e6e9855b976856189632382deb0924/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -37,3 +37,5 @@ Latest README comparison: e6ea1a9af81d5a7f6de63d58043fc261d8ed7bf1
 [R2646](results/R2646-one-common-reference-for-the-thirteen-full-residual-quadratics.md) 原 B 的十三张全残差线性二次型统一求极小极大，最大带罚 RMS 从 .857074 降到 .336087 个 1e−11 单位。
 
 [R2650](results/R2650-full-position-test-of-the-five-projected-initial-changes.md) 38 钟实物检验表明八投影预测会大幅低估全价，.972 的第 12 方案重投影后实际 RMS 仍超过 1.26 ppb。
+
+[R2654](results/R2654-whole-sphere-continuous-time-bound-at-the-largest-b-interior-peak.md) 固定 B 的 R2642 最坏第 8 段，全材料、方向和连续时间相对谱误差严格小于 .35 ppm，纠正过采样末频。
