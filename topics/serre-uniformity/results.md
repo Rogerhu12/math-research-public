@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-all-dyadic-depths-at-actual-gaussian-collisions**](results/R2119-all-dyadic-depths-at-actual-gaussian-collisions.md) 已证明。p≡1 mod8 时，整点在 1728 上的 i 稳定标记碰撞通过前 k−1 层检验后，第 k 层仍有正密度的严格新排除，允许事先指定有限阿贝尔完全分裂。对固定附加域，在相应单位根式分裂素数中可通过比例为 O_p,L(2^{−k})。
+
 - [**R2119-arbitrary-division-at-one-shallow-prime-with-the-required-wild-field**](results/R2119-arbitrary-division-at-one-shallow-prime-with-the-required-wild-field.md) 已证明。固定实际温和商后，对分裂与惰性两型各有正密度的单个浅导子使满标记迹被任意预定 p 次幂整除。若 p 不除类数，还能同时实现指定 p 处野特征与该浅处分歧的二面体扩张。故仅用低层整除及这些域条件不能去掉浅极点。
 
 - [**R2119-a-full-level-division-test-with-the-actual-shallow-euler-factors**](results/R2119-a-full-level-division-test-with-the-actual-shallow-euler-factors.md) 已证明。首个双倍层的野投影全消失，强制原层满标记迹扣尖点后在实际温和域上可被 p 整除。浅极点恰给出算子 T_q−1−χ_K(q)，没有未知的类群平移。推到原正规化子，整 j 时得到最大阶复乘迹在有理点群上的整除性。

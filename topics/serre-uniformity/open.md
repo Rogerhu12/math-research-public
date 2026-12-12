@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-all-dyadic-depths-at-actual-gaussian-collisions**](results/R2119-all-dyadic-depths-at-actual-gaussian-collisions.md) 已证明。p≡1 mod8 时，整点在 1728 上的 i 稳定标记碰撞通过前 k−1 层检验后，第 k 层仍有正密度的严格新排除，允许事先指定有限阿贝尔完全分裂。对固定附加域，在相应单位根式分裂素数中可通过比例为 O_p,L(2^{−k})。
+
+此比例相对于变化的分裂域，不能直接推断全部素因子的密度。还须处理反射素数和任意标记，并把不同素数联立。 取二次特征的单位，将所有碰撞约束在同一个全局指数上。
+
 [**R2119-arbitrary-division-at-one-shallow-prime-with-the-required-wild-field**](results/R2119-arbitrary-division-at-one-shallow-prime-with-the-required-wild-field.md) 已证明。固定实际温和商后，对分裂与惰性两型各有正密度的单个浅导子使满标记迹被任意预定 p 次幂整除。若 p 不除类数，还能同时实现指定 p 处野特征与该浅处分歧的二面体扩张。故仅用低层整除及这些域条件不能去掉浅极点。
 
 这不实现有理椭圆曲线。仍须利用高层的野特征本身、实际提升矩阵或真实极点的其他条件，整点的最大阶也未被这个构造处理。 在高层上检验主除子与浅导子分歧，另查整点的椭圆接触条件。
