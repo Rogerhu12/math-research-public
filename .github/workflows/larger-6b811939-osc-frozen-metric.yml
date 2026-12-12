@@ -1,4 +1,4 @@
-name: Certify the incompatible phases of the entire frozen waist table with two fixed fields
+name: Certify the actual repaired closed-waist controls and their angular closure parameters
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -142,102 +142,60 @@ jobs:
               Path('directed-rim.json').write_text(json.dumps(report))
           if __name__=='__main__':main()
           RIM
-          cat > strict_flux.py <<'ALLPHASE'
-          """Project every stored waist trace on one fixed cap-independent field by rigorous common Fourier kernels."""
+          cat > strict_flux.py <<'CONTROL'
+          """Validate the angular controls in the actual original balanced waist frame."""
           import json,os
           from pathlib import Path
-          from fractions import Fraction
-          import numpy as np
           from directed_rim import A,g,b,one,zero,sq,dot,exact
-          
           def main():
-              selected=int(os.environ['SECTION']);rows=json.loads(Path('one-rim-fields.json').read_text())
-              field=next(r for r in rows if r['index']==selected and r['cut']==1 and r['training']==[49,288])
-              v=list(map(exact,field['free']));v=[-sum(v[26*j+i] for j in range(3)) for i in range(26)]+v
-              W=[[sum((-1)**j*v[26*j+2*m+d] for j in range(4)) for m in range(13)] for d in range(2)]
-              dx=one/640;st=(one,zero,zero)
-              for j in range(1080):st,_=g.march(*st,j*dx,dx)
-              data=b.field_at(st,A(27)/16);N=16384;step=2*A.pi()/N
-              circles=[((A.pi()*i/N).cos(),(A.pi()*i/N).sin()) for i in range(2*N)]
-              mids=[[],[]];unc=[zero,zero];ends=[zero,zero]
-              for i in range(N):
-                  q=g.hull(i*step,(i+1)*step);H=b.harmonics(q);U=b.point(data,H,1,0);V=b.point(data,H,0,1)
-                  XY=b.point(data,H,1,1);QQ=b.point(data,H,0,2);speed=b.length(V[0]);G=sq(speed)
-                  sd=b.length(g.cross(U[0],V[0]));F=dot(U[0],V[0]);basis=[one]
-                  for m in range(1,7):basis.extend(((m*q).cos(),(m*q).sin()))
-                  u,vv=[sum(c*y for c,y in zip(row,basis)) for row in W]
-                  wn=sd/speed*u;wt=F/speed*u+speed*vv
-                  weights=[-(wn/G+F*wt/(G*sd))*speed,wt*speed/sd]
-                  for dim,w in enumerate(weights):
-                      mid=w.mid();mids[dim].append(mid);unc[dim]+=g.absolute(w-mid)*step
-                  for j in (0,1):
-                      n=b.normal(g.cross(V[j],U[j]));ends[j]+=step*(weights[0]*dot(n,QQ[j])+weights[1]*dot(n,XY[j]))
-              K=[[],[]]
-              for k in range(385):
-                  sinc=step if k==0 else 2*(k*step/2).sin()/k
-                  index=np.remainder((2*np.arange(N)+1)*k,2*N).tolist()
-                  for d in (0,1):
-                      cs=sinc*sum(c*circles[m][0] for c,m in zip(mids[d],index))
-                      ss=sinc*sum(c*circles[m][1] for c,m in zip(mids[d],index))
-                      K[d].append((cs,ss))
-              # Adjoint DFT. These weights act directly on the exact 768 input samples.
-              n=768;angles=[((2*A.pi()*j/n).cos(),(2*A.pi()*j/n).sin()) for j in range(n)]
-              samples=[[],[]]
-              for d in (0,1):
-                  for j in range(n):
-                      acc=zero
-                      for k,(cs,ss) in enumerate(K[d]):
-                          x,y=angles[(j*k)%n];fac=one/n if k in (0,384) else 2*one/n
-                          acc+=fac*(cs*x+ss*y)
-                      samples[d].append(acc)
-              def read(values,d):
-                  vals=[exact(float(x).hex()) for x in values]
-                  core=sum(x*y for x,y in zip(samples[d],vals));amp=zero
-                  for k in range(385):
-                      fac=one/n if k in (0,384) else 2*one/n
-                      cs=fac*sum(x*angles[(j*k)%n][0] for j,x in enumerate(vals))
-                      ss=zero if k in (0,384) else fac*sum(x*angles[(j*k)%n][1] for j,x in enumerate(vals))
-                      amp+=g.hi(sq(cs)+sq(ss)).sqrt()
-                  return core+g.hull(-unc[d]*amp,unc[d]*amp)
-              ceiling={30:g.ar('.52805'),32:g.ar('.57562')}[selected];records=[];chosen={}
-              for section in range(4):
-                  z=np.load(f'src-{section}.npz')
-                  for local,t0 in enumerate(z['t']):
-                      idx=16*section+local;t=exact(float(t0).hex())
-                      I=(one-t)*ends[0]+t*ends[1]+sum(read(values,d) for d,values in enumerate(z['tensor'][:,local,:]))
-                      rec=dict(section=section,index=idx,time=float(t0).hex(),lo=str(g.lo(I)),hi=str(g.hi(I)),
-                               deficit_lower=str(g.lo(I)-ceiling),excluded=bool(g.lo(I)>ceiling))
-                      records.append(rec);chosen.setdefault(idx,rec)
-              assert len(chosen)==65 and len(records)==68
-              bad=[j for j in sorted(chosen) if chosen[j]['excluded']]
-              consecutive=[j for j in range(64) if chosen[j]['excluded'] and chosen[j+1]['excluded']]
-              out=dict(selected=selected,theta_result_intervals=N,uncertainty_weight=list(map(str,unc)),endpoint_loads=list(map(str,ends)),
-                       excluded_clocks=bad,excluded_intervals_starting_at=consecutive,rows=records)
-              print('FULL_FROZEN_TIME_PROJECTION',json.dumps({k:v for k,v in out.items() if k!='rows'}),flush=True)
-              print('FROZEN_CRITICAL_PROJECTIONS',json.dumps([x for x in records if x['index'] in (24,26,28,30,32,34,36,38,40)]),flush=True)
-              Path('frozen-time-interval-loads.json').write_text(json.dumps(out))
+              index=int(os.environ['SECTION'])
+              rows=json.loads(Path('physical-waist-repair.json').read_text());rec=next(r for r in rows if r.get('nq')==768)
+              coef=list(map(exact,rec['waist']));scale=list(map(exact,rec['normalizers']))
+              physical=next(r for r in json.loads(Path('flux-coefficients.json').read_text()) if r['index']==index)
+              t=exact(physical['time']);data=b.field_at((one,zero,zero),zero)
+              def local(q):
+                  H=b.harmonics(q);U=b.point(data,H,1,0);V=b.point(data,H,0,1);QQ=b.point(data,H,0,2)
+                  head=[]
+                  for u,v,x in zip(U,V,QQ):
+                      n=b.normal(g.cross(v,u));speed=(sq(v[0])+sq(v[1])).sqrt()
+                      head.append(-dot(n,x)/speed)
+                  modes=[]
+                  for k in range(1,5):modes.extend(((2*k*q).cos(),(2*k*q).sin()))
+                  basis=sum(c*y/r for c,y,r in zip(coef,modes,scale))
+                  return head[0],head[1],head[1]-head[0],basis
+              report=[]
+              for count in (16384,65536):
+                  dq=2*A.pi()/count;S2=S3=DB=DDB=zero
+                  for i in range(count):
+                      _,_,delta,B=local(g.hull(i*dq,(i+1)*dq))
+                      dd=sq(delta);S2+=dd;S3+=dd*delta;DB+=delta*B;DDB+=dd*B
+                  assert S2>0
+                  beta=DB/S2;alpha=(DDB-beta*S3)/S2
+                  lowest=one;highest=zero;h0=one;deform=zero;maxrate=zero
+                  for i in range(count):
+                      a,b0,delta,B=local(g.hull(i*dq,(i+1)*dq));h=B-alpha-beta*delta;blend=t+h
+                      lowest=min(lowest,g.lo(blend));highest=max(highest,g.hi(blend))
+                      rate=a+blend*delta;h0=min(h0,g.lo(rate));maxrate=max(maxrate,g.hi(rate))
+                      deform+=sq(delta*h)
+                  ans=dict(index=index,N=count,blend=[str(lowest),str(highest)],min_heading_rate=str(h0),max_heading_rate=str(maxrate),
+                           signed_change_squared_integral_lower=str(g.lo(deform*dq)),second_moment_lower=str(g.lo(S2*dq)),
+                           alpha=str(alpha),beta=str(beta),passed=bool(lowest>0 and highest<1 and h0>0 and deform>0))
+                  print('DIRECTED_TRUE_WAIST_CONTROL',json.dumps(ans),flush=True);report.append(ans)
+                  Path('true-closed-waist-control.json').write_text(json.dumps(report))
           if __name__=='__main__':main()
-          ALLPHASE
+          CONTROL
           python -m py_compile directed_rim.py strict_flux.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3
       - name: Restore both signed comparison and test field arrays
         run: |
           set -euo pipefail
-          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16581375347/zip > tests.zip
-          echo '76dee3f0d7d131b97c4b9cc3629974fbc85351b3cfb47e509b17fdf0f7d5d957  tests.zip' | sha256sum -c -
-          unzip -p tests.zip one-rim-fields.json > one-rim-fields.json
-          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16567475179/zip > archive-0.zip
-          echo 'd58f0a57e3b47e5c2252ccf4496aebce5129995cdda01586713d7688c97f7299  archive-0.zip' | sha256sum -c -
-          unzip -p archive-0.zip physical-768-1.6875.npz > src-0.npz
-          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16566560870/zip > archive-1.zip
-          echo '9df0adeea09e6c5651372fb23a5453241c83ae5d282a6e0b6c48a01ee18a7cde  archive-1.zip' | sha256sum -c -
-          unzip -p archive-1.zip physical-768-1.6875.npz > src-1.npz
-          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16565757010/zip > archive-2.zip
-          echo '7d971b3d080cfabc9f1082f7076ef1cdecef46fb938b7a6bb6e5f0f6ecad80c1  archive-2.zip' | sha256sum -c -
-          unzip -p archive-2.zip physical-768-1.6875.npz > src-2.npz
-          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16567220211/zip > archive-3.zip
-          echo '51cfe6edaa9b81f3fa0ab6aba6b2577abd7f3836489f776d2c38a4df7b6c0b2d  archive-3.zip' | sha256sum -c -
-          unzip -p archive-3.zip physical-768-1.6875.npz > src-3.npz
+          if [ "$SECTION" = 30 ]; then id=16584839414; digest=17b6045b4f88af25dad65c9a2ba9bfe65e54581e269680484f031829f6fb443d; else id=16585336481; digest=e4e2a6e3b985d60bad0548059df7ff4d6524bac4ff78ddee7b585ad3577f1ae0; fi
+          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip > controls.zip
+          echo "$digest  controls.zip" | sha256sum -c -
+          unzip -p controls.zip physical-waist-repair.json > physical-waist-repair.json
+          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16577930847/zip > comparison.zip
+          echo '08d069af1b7b60e080d10849f6e8f485e3c7a71b5b5cc70f19b8971bd4ad7dbc  comparison.zip' | sha256sum -c -
+          unzip -p comparison.zip flux-coefficients.json > flux-coefficients.json
       - name: Directed full-circle integration on the actual metric
         run: |
           python - <<'PY'
@@ -251,6 +209,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: all-phase-frozen-waist-loads-${{ matrix.part }}
-          path: frozen-time-interval-loads.json
+          name: exact-heading-controlled-waist-${{ matrix.part }}
+          path: true-closed-waist-control.json
           retention-days: 30
