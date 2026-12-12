@@ -1,5 +1,5 @@
 {
-  "entry": "r940_change_true_peak_time_worlds_by_exact_material_translations_and_bound_the_initial_diameter_by_their_real_cartesian_variance.py",
+  "entry": "r940_repair_the_two_actual_late_focal_slabs_of_the_harmonic_and_anisotropic_world_candidates_by_a_positive_local_spatial_scale.py",
   "programs": {
     "continue_from_the_accepted_three_sixteenths.py": [
       "@/r940_continue_the_third_accepted_physical_and_material_torus_step_using_its_recorded_direction_and_fixed_gram_tensor.py",
@@ -1931,54 +1931,34 @@
     ],
     "r940_repair_the_two_actual_late_focal_slabs_of_the_harmonic_and_anisotropic_world_candidates_by_a_positive_local_spatial_scale.py": [
       "@/r940_repair_the_two_actual_late_focal_slabs_of_the_harmonic_and_anisotropic_world_candidates_by_a_positive_local_spatial_scale.py",
-      "1409bc2f3aeeef2c9652d499b0f205cc3c986b4b"
-    ],
-    "halfdensity_shape_loads.py": [
-      "@/r940_change_the_two_fully_rolling_tori_using_the_harmonic_area_halfdensity_spectrum_and_its_actual_periodic_poisson_shape_derivatives.py",
-      "dbd864f5147fcb7bb31e642b987cec1a8bd6eb0a"
-    ],
-    "localized_focal_scale_repairs.py": [
-      "@/r940_repair_the_two_actual_late_focal_slabs_of_the_harmonic_and_anisotropic_world_candidates_by_a_positive_local_spatial_scale.py",
-      "1409bc2f3aeeef2c9652d499b0f205cc3c986b4b"
-    ],
-    "prior_conformal_metric_rays.py": [
-      "@/r940_enclose_the_static_conformal_curvature_measure_and_full_physical_torus_strain_against_the_one_returned_spatial_log_factor.py",
-      "269265cc9a9e03be12104b64c8350ac9564c5ef6"
-    ],
-    "r940_continue_the_saved_physical_halfdensity_torus_rows_and_repair_the_seven_thousand_remaining_late_focal_boxes.py": [
-      "@/r940_continue_the_saved_physical_halfdensity_torus_rows_and_repair_the_seven_thousand_remaining_late_focal_boxes.py",
-      "9db0484afa3e2b23f1e831856b5249adaff846df"
-    ],
-    "r940_change_true_peak_time_worlds_by_exact_material_translations_and_bound_the_initial_diameter_by_their_real_cartesian_variance.py": [
-      "@/r940_change_true_peak_time_worlds_by_exact_material_translations_and_bound_the_initial_diameter_by_their_real_cartesian_variance.py",
-      "e5e39a540aec5a24216a4b5ce211e73ecd044b17"
-    ],
-    "corrected_crossover_window.py": [
-      "@/r940_bind_the_verified_second_order_cover_of_the_actual_log_conformal_crossover_for_new_cartesian_shift_modes.py",
-      "c968bfe5c47f26f8b4bbf7cd9e28b01b4832bee4"
-    ],
-    "attained_conformal_window.py": [
-      "@/r940_bind_the_returned_full_curvature_proof_and_eighty_six_spacetime_addresses_of_the_conformal_crossover.py",
-      "e02a9f1de4c1f3f29765fe34a03f578894008f4a"
+      "21e293501cb0a5293a9fb5d7b72ddb1f841a5a5d"
     ]
   },
   "previous": [
     16608483279,
     "c75d3f28135f43fcd478dcdb51ff431db07835d9b5ceff8f788ccf3a0818ec13"
   ],
-  "subject": "True Cartesian knot changes and strict initial diameter decrease on a fully certified conformal torus",
+  "subject": "Precisely reconstruct the two saved moving tori at their original 198- and 196-bit endpoint prices, then finish their remaining late focal rectangles",
   "additional_previous": [
     [
-      16614810046,
-      "6147037b817a562b4a5dbfbe49569079cfcb770e4dd1d1f7b800dfd6650f6c8e"
+      16620710144,
+      "ecc251f1d553474c0fb6837bf71af52b295939d1881489b95e3cacd99c32f2cb"
     ],
     [
-      16616236841,
-      "09e66938976e454da1f22ce9c67b4462adcd2fed40436830a5fb50b1b953d50d"
+      16620290222,
+      "6c98a1c2292415813b4a4ed79b908ce12da310bc5ba2348b07354db1fd6cc4fb"
     ],
     [
-      16619275730,
-      "b90a3fecc056bc19c00735f356880fe01a74202c56173fed0e681ecd36f55bc3"
+      16621292180,
+      "6e3df2e4458b1f1ac5f4b0a7954f5ef4739348c3647d5d094a57a3270bb34bac"
+    ],
+    [
+      16621850614,
+      "7c79ccf3887e528579d7a108fd12fdc44f935b7dd6a2ec1ab09786b3d41cd2ba"
+    ],
+    [
+      16617373122,
+      "d86f9bedd39dab4c7abd6692c589a728aae04f4717e22773d6e5fb3323b8b0db"
     ]
   ],
   "restore_members": [],
@@ -1987,15 +1967,27 @@
       "independent_dyadic_quintic_reconstruction_and_true_full_slab_geometry_of_the_repaired_terminal_support_torus.json": "independent_dyadic_quintic_reconstruction_and_true_full_slab_geometry_of_the_repaired_terminal_support_torus.json",
       "dyadic_quintic_control_movie_sampled_from_the_genuine_repaired_registered_support_torus.npz": "dyadic_quintic_control_movie_sampled_from_the_genuine_repaired_registered_support_torus.npz"
     },
-    "16614810046": [
-      "new_physical_crossover_and_one_smooth_curvature_controlled_conformal_metric_on_the_closed_torus.json",
-      "complete_candidate_world_and_fixed_periodic_log_metric_coefficients_after_two_field_selection.npz"
+    "16620710144": [
+      "spatially_independent_physical_blends_of_the_accepted_patch_and_fourier_tori_on_their_frozen_tensor.json",
+      "retained_rolling_torus_after_spatial_blending_of_patch_and_fourier_displacements.npz"
     ],
-    "16616236841": [
-      "curvature_mass_and_complete_material_strain_of_the_physical_crossover_with_its_frozen_conformal_metric.json"
+    "16620290222": [
+      "new_physical_clock_for_the_cartesian_patches_across_the_entire_conformal_crossover.json",
+      "actual_retained_cartesian_patches_with_independent_gain_at_every_physical_knot.npz"
     ],
-    "16619275730": [
-      "positive_material_minors_and_directed_violations_on_the_last_conformal_crossover_rectangles.json"
+    "16617373122": [
+      "accepted_cartesian_control_patches_on_the_true_conformal_crossover.npz"
+    ],
+    "16621292180": [
+      "true_normal_harmonic_and_area_loads_against_the_frozen_conformal_metric_on_the_complete_rolling_patch_torus.json",
+      "actual_torus_controls_after_coupling_intrinsic_period_pressure_to_two_spectral_and_two_ball_signs.npz",
+      "harmonic-shape-load-5-continuous-new-full-step-slab-counts.txt",
+      "harmonic-shape-load-5-remaining-full-step-focal.txt"
+    ],
+    "16621850614": [
+      "nine_physical_matrix_entries_and_a_second_embedded_torus_field_on_the_early_and_terminal_metric_peaks.json",
+      "true-initial-matrix-3-continuous-new-full-step-slab-counts.txt",
+      "true-initial-matrix-3-remaining-full-step-focal.txt"
     ]
   },
   "common_source_directory": "topics/visible-flex-new-mechanism/scripts"

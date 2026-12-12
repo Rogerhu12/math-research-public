@@ -20,6 +20,8 @@ def control(p,n):
         if key!=hashcontrol(Y):raise ValueError('Cartesian input hash mismatch')
         return Y,{k:z[k] for k in ('clock','reference_controls','reference_spatial_denominator','spatial_denominator','log_metric','log_metric_denominator','initial_product')}
 def rebuild(p,mode):
+    # Each donor stored the full directed Arb strings at its own working precision.
+    ctx.prec = 198 if mode == 'matrix' else 196
     if mode=='matrix':
         K,info=control(p,SPACE);P,info2=control(p,CLOCK)
         if any(not np.array_equal(a,info2[k]) for k,a in info.items()):raise ValueError('different matrix donor references')
@@ -52,7 +54,12 @@ def rebuild(p,mode):
     if addr.shape!=(sum(counts.values()),4) or len(set(map(tuple,addr)))!=len(addr) or {int(k):int((addr[:,0]==k).sum()) for k in np.unique(addr[:,0])}!=counts:raise ValueError('incomplete old focal addresses')
     raw=json.loads((p/law.parent.OUT).read_text());cap=F(*row['endpoint']['D_rational']);C=law.parent.certified
     law.DEN=int(info['spatial_denominator']);C.DEN=law.DEN
-    if C.diameter(Y[0])!=cap or law.endpoints(Y,raw,cap)!=row['endpoint']:raise ValueError('reconstructed physical endpoints do not match the saved row')
+    actual_cap=C.diameter(Y[0])
+    if actual_cap!=cap:raise ValueError((mode,'different initial diameter',str(actual_cap),str(cap)))
+    actual=law.endpoints(Y,raw,cap)
+    if actual!=row['endpoint']:
+        raise ValueError((mode,'different reconstructed endpoint fields',[(k,actual.get(k),row['endpoint'].get(k)) for k in set(actual)|set(row['endpoint']) if actual.get(k)!=row['endpoint'].get(k)]))
+    print('recovered original directed endpoints at donor precision',mode,ctx.prec,hashcontrol(Y),flush=True)
     return Y,info,idx,row,addr
 def compile_local():
     V=law.parent.cover
