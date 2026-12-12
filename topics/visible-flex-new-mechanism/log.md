@@ -377,3 +377,5 @@
 - 2026-12-12 12:52 UTC C [异向直母的整块平近脸](results/R940-a-developable-Hu-near-face-with-varying-rulings-preserves-its-whole-material-metric-and-supplies-both-shoulder-jets.md) 在凸合初肩上各相精确保 \(ds^2+dz^2\)，允许 \(\mathrm{II}_{sz}\) 随腰位变化。原近脸误 .06358，实际整肩17时仍有焦比 1.19286243、足比 1.16311602，缺口落在过渡环。
 
 - 2026-12-12 12:31:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双侧热至1800 ppm统一寿命](results/R940-positive-heat-time-compactness-and-uniform-lifespan-for-both-sides-of-the-real-metric.md) 光滑物理厚球，正热时C¹,¹⁄³²界独立于原应变导和物理二型连续模，像不动、谱损Cs。续C²原物与固定g累计。
+
+- 2026-12-12 12:36:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 [原十六段热重标](results/R940-the-real-sixteen-gap-motion-retains-its-images-center-and-all-six-marks-under-uniform-gradient-regularization.md) 不换真实C²中面g和所有物理像，六轴标全冻，谱上界.000764+69s≤.0018。每个正热时有跨输入统一空间C¹,¹⁄³²界，累积谱损仍需消去。 双仓部分拉取任务中断且日志不可取，已恢复触发；三份规则无变化。
