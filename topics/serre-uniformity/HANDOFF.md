@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：80a395d5ddc8c3301ee9a5d5181ae9bf57a03241。
+最近读过 README 的提交：bb4da00c332f343f95006d7eddd2e37a025f1520。
 
 ## 近期已证明
+
+- [**R2119-simultaneous-primitive-frequencies-by-isolation-of-a-single-cusp-direction**](results/R2119-simultaneous-primitive-frequencies-by-isolation-of-a-single-cusp-direction.md) 已证明。任意 m|p−1、d|p+1，令 E₀=2(p−1)(p+1)·2^{ω(m)+ω(d)}/(md)。若 E₀<p，固定真尖的首项在阶恰为 m 与 d 的频率上必有非零项，权重可取任意非零数。复单位权时这些项的平均模方与 p 之差至多 E₀。这消去了大旋转时主系列指数上的次幂损失。
 
 - [**R2119-relative-cubic-orientations-with-large-rotation-and-one-cyclic-shift**](results/R2119-relative-cubic-orientations-with-large-rotation-and-one-cyclic-shift.md) 已证明。二挠 S₃ 域与 Cartan 共用二次域 K、二处惰性时，若二挠三次角与阶至少 (p+1)/6 的实际旋转之积在二处未歧，则去 p 环导子 c 满足 D³c²≥p^{2−o(1)}。在二处两边均无三次惯性时，两个互补的三次接触积分别有此下界，总积 U 满足 D³U≥p^{2−o(1)}。二处同时三次分歧时，对指定方向成立。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-two-residue-characters-and-ramified-cm-embeddings-on-the-hurwitz-order**](results/R2119-the-two-residue-characters-and-ramified-cm-embeddings-on-the-hurwitz-order.md) 已证明。对任意阶环类角，若二处惰性且该处为非平凡温三次，或二处分歧且该处未歧，在 Hurwitz 序上同时保留 F₄× 与全部 p 标记。每个正则主系列的准确层 4p² 二处符号型非零中心值数 ≫ (p/M)^{1/4}/√log(2M)，M=Dc² 只取 2p 外环导子 c。在该下界趋于无穷时成立。
 
-- [**R2119-the-dihedral-selmer-comparison-for-each-coupled-binary-sign-system**](results/R2119-the-dihedral-selmer-comparison-for-each-coupled-binary-sign-system.md) 已证明。对准确层 4p² 的二处符号型与 p 处正则主系列，所有此型无 CM。对 K 之上的有限阶反圆分 θ，只要其在 p 的角阶大于二且 θ² 的阶大于二，中心值非零就消去同一系数嵌入下对应的有理点分量。允许 θ 在 2 与 p 同时分歧以及非有理角。
-
 ## 当前缺口和工作文件
 
-两边在二处的惯性可能不匹配。共同域固定时仍允许两组接触同时很大，变化域时也须限制 D。
+旋转阶很小时一次孤立不一定成立。真尖的剩余域中不能用复数平均模方代替非零性。
 
-计算两种二进惯性不匹配时的实际局部模型，寻求避免共同域假设及去掉接触积的新标记。
+只保留原始主系列，将导子界写成显式对数损失，并检查固定方向上的单角检测及小旋转情况。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
