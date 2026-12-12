@@ -63,3 +63,39 @@ Here are details for the regularity in material coordinates. On a smaller coordi
 Using the uniform Lipschitz bound to replace \(m\) by \(x\) proves a uniform quadratic second-difference bound in the coordinate chart. Local convolution and polarization give a uniform \(C^{1,1}\) bound for all members of \(\mathcal K\). Infinitesimal lengths give \(F^*e=g\) everywhere. Consequently uniform convergence on \(\mathcal K\) implies \(C^1\) convergence, by difference quotients and the common spatial derivative modulus. Connectedness in the uniform topology is therefore sufficient for the preceding rigidity theorem.
 
 In particular, suppose representatives from a sequence of movies converge uniformly to a fixed doubly saturated realization of \(g\) with \(|S|^2=2/R^2\) almost everywhere and reach at least \(R\). If another pair of frames in each movie has a fixed positive lower bound on the maximum material displacement after optimal rigid alignment, such a vanishing-strain sequence is impossible. The representative survives in the same compact connected limit as the two other frames. Rigidity puts the latter in one rigid orbit, while the displacement after optimal rigid alignment changes by at most the sum of the two uniform material-map errors. The same argument applies when the static comparison metrics converge uniformly to \(g\) with uniform positivity. This conclusion supplies a qualitative gap for that fixed limiting input. Establishing that a particular critical construction produces its saturated surface in this same connected set is an additional hypothesis.
+
+## All closed embedded topologies
+
+The rigidity conclusion and the connected-limit corollary hold for a closed embedded surface of **any genus**. In the preceding proof the weak holomorphic quadratic differential vanishes on the material set \(E=\{K_g=k^2\}\) itself, since both second forms there are the same \(\sigma k g\). This set has positive area. Indeed every exterior support direction occurs as the outward normal of some support point. The normal is Lipschitz in local material coordinates and sends the material null set of bad second-order points to a spherical null set. Its critical values also have zero spherical area by the area formula. At a remaining support point the second differential of the height is semidefinite. Both principal curvatures there have absolute value \(k\), after also discarding the Gauss image of the exceptional material null set, so \(K_g=k^2\). The area formula now gives \(\int_E K_g\,dA_g\ge4\pi\). A nonzero holomorphic quadratic differential on any connected Riemann surface has isolated zeros. Its vanishing on \(E\) implies that the second forms agree everywhere as weak forms, as required. This argument applies in particular to a closed torus.
+
+## Every positive-curvature material density point keeps its elliptic sign
+
+A more general sign statement does not require saturation. Under the original uniform curvature bound, take a Lebesgue point \(p\) of \(K_g\) with \(K_g(p)=K_*>0\), still normalizing \(g(p)=I\). In the same rescaling of the normal height, \(\det D^2 f_{r,t}\to K_*\) in \(L^1(B_1)\) as \(r\downarrow0\), uniformly in the chosen frame. In fact \(D^2 f_{r,t}\) is the second form multiplied by the inner product of the two nearby normals, plus a tangential connection term of size \(O(r)\). The Gauss equation gives \(\det b_t=K_g\det g\) almost everywhere. Uniform boundedness of the second forms, the Lipschitz metric and Lebesgue differentiation of \(K_g\) give the assertion. For any sequence of radii tending to zero and any choice of frames, the previous compactness and determinant identity therefore give a limiting \(W^{2,\infty}\) function satisfying
+\[
+             \det D^2 f=K_* \quad\text{a.e. on }B_1 .
+\]
+The elliptic Monge–Ampère convexity theorem implies that, up to one global change of sign, \(f\) is locally convex throughout this connected disk. Its signed trace is consequently at least \(2\sqrt{K_*}\) in that sign almost everywhere. In particular every blow-up has a weighted Laplacian average separated from zero for the same nonnegative unit-integral test function. [Lewicka, Mahadevan and Pakzad, Theorem 2.3](https://softmath.seas.harvard.edu/wp-content/uploads/2019/10/2015-17.pdf)
+
+It follows as before that the sign of this average is fixed on the connected set of frames for every sufficiently small radius. Taking a common Lebesgue point of the two chosen second forms recovers the sign of their trace at \(p\). Thus for any two frames the signs of the definite forms agree almost everywhere on **all of** \(\{K_g>0\}\), including measurable subsets with empty interior. With one fixed material orientation, the measures \(K_g\,1_{\{b_t>0\}}dA_g\) and \(K_g\,1_{\{b_t<0\}}dA_g\) are separately independent of the frame. Here the inequalities denote positive or negative definite second forms.
+
+## A quantitative near-saturation consequence for an exactly shared metric
+
+For any two frames of such a family put \(h=H_t-H_0\), using the signed half trace for the same material normal. A direct pointwise bound is
+\[
+ |h|\le D_k(K_g),\qquad
+ D_k(K)=
+ \begin{cases}
+ (k-\sqrt K)^2/(2k),&K>0,\\
+ (k^2+K)/k,&K\le0 .
+ \end{cases}
+\]
+For \(K>0\) the two traces have the same sign. The magnitude of their half trace belongs to \([\sqrt K,(k+K/k)/2]\). For \(K\le0\) it is at most \((k+K/k)/2\), by fixing the product of two real eigenvalues in \([-k,k]\). This proves both rows.
+
+For a fixed smooth sphere metric this gives a quantitative upper bound on material motion
+\[
+           \delta_{\rm mat}(X_t,X_0)\le C(g)\,\|D_k(K_g)\|_{L^2(g)} .
+\]
+Here is one choice of the constants, using area-normalized norms throughout. Let \(C_{\rm Cod}(g)\) be a bound on the solution of \(\operatorname{div}_g T=dh\) in trace-free symmetric two-tensors, from \(L^2\) in \(h\) to \(L^2\) in \(T\), on compatible data. It is finite by elliptic estimation for divergence in \(H^{-1}\) and the absence of holomorphic quadratic differentials. Equivalently, the adjoint trace-free symmetric gradient has a bounded right inverse from \(L^2\) to \(H^1\) and integration by parts moves the derivative off \(h\). The Codazzi equations give this system for \(T=(b_t-b_0)^\circ\), hence
+\(\|b_t-b_0\|_2\le\sqrt{C_{\rm Cod}^2+2}\|h\|_2\).
+
+Let \(U(p)\in SO(3)\) identify the two oriented spatial tangent frames and normals at \(p\). The Gauss and Weingarten equations with the same tangential connection show \(|\nabla U|^2=2|b_t-b_0|^2\), using the matrix Frobenius norm. Choose \(q>2\), a Sobolev–Poincaré constant \(C_P(g,q)\) for \(\|U-\bar U\|_q\le C_P\|\nabla U\|_2\), and a Morrey constant \(C_M(g,q)\) for \(\operatorname{osc}F\le C_M\|dF\|_q\). These vector-valued constants can, for example, be taken from the scalar component estimates. Some actual rotation \(Q=U(p_*)\) satisfies \(|Q-\bar U|\le\|U-\bar U\|_q\). Then \(\|d(X_t-QX_0)\|_q\le\|U-Q\|_q\), since \(dX_0\) is isometric, and an additional translation fixes one point. One may therefore take \(C(g)=2\sqrt2\,C_M C_P\sqrt{C_{\rm Cod}^2+2}\). This estimate concerns exact common metrics with a curvature budget. Applying it to a numerical film requires independent control of the common metric and the geometric constants.
