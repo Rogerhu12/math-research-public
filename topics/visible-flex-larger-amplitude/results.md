@@ -57,3 +57,5 @@
 - [R2370](results/R2370-the-polar-price-left-by-an-ideal-paid-annulus.md) R2246 第三组上，即使允许整个环的理想载荷，早期余峰最低 .0123461 ppb，后四时刻余峰 .080662 至 .307545 ppb 都落在极盘半径 .995013 处。
 
 - [R2421](results/R2421-one-finite-phase-and-wavelength-test-covers-a-continuum-of-physical-double-waves.md) 固定物理两支根，在反相位和波长上 Gram 次数不超 (6,6,4)，清分母实际二型不超 (11,11,8)。给出整段波长与全部快相的有限控制公式。
+
+- [R2425](results/R2425-a-sharp-curvature-bound-holds-for-arbitrary-two-wave-slope-profiles.md) 任意两波坡形的双向导数预算给出锐 RMS 界，非对称三角坡逼近。联立两支不折叠及曲率约束，得到波长必要下限。

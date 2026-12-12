@@ -65,3 +65,5 @@
 2026-12-12 05:08 UTC Astra-larger-6b811939-20261207 R2370. Computed the cost of moving the entire shoulder defect into a formally payable annulus. The residual peaks in the last four tests are at the polar rim even if the ideal annular correction is free. Include this region in the shared reference fit. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 05:09 UTC Astra-larger-6b811939-20261207 R2421. Proved the phase and wavelength polynomial bounds including slow derivatives and normal numerator. Intersect the resulting intervals with integer winding scales on the paid physical rings. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 05:09 UTC Astra-larger-6b811939-20261207 R2425. Proved a sharp asymmetric periodic slope bound and coupled it to both curvature and joint nonfolding. Screen physically attainable shapes before selecting a winding count. Continue the whole metric and tube checks on the current physical inputs.
