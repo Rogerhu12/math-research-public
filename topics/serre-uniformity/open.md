@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-an-elliptic-two-by-two-theta-determinant-at-the-quarter-period**](results/R2119-an-elliptic-two-by-two-theta-determinant-at-the-quarter-period.md) 已证明。模长可固定时，两个上特征相反的椭圆 theta 函数在相差原始 p 阶实位移、虚部为负四分之一周期的点上组成二阶行列式，任取两项之间正负号均不消失。其绝对值及倒数至多 exp(O(L+log p))。两个零点分别位于实轴和半虚周期线上。
+
+该引理解决短方向求和后的主系数。尚须找出新商的最低格点和其他格点之间的间隔，以及有限处的相同系数。 应用到四个三元 theta 级数的交叉乘积，统一新商在各极点的深度，再从深度重数推出素数匹配。
+
 [**R2119-a-common-burgess-dilation-and-the-total-mass-of-large-discriminant-factors**](results/R2119-a-common-burgess-dilation-and-the-total-mass-of-large-discriminant-factors.md) 已证明。对任意实际增强乘积指数极限 θ>1/4，按降序取判别式各奇素因子指数极限 λᵢ，则 Σλᵢ>8θ−2。每个 j 还给出 2θ−1/2<max(λ_{j+1},(Σ_{i≤j}λᵢ)/4+λ_{j+1}/2)。每步模数差分都保持同一个 Burgess 伸缩参数和末端带符号平均。
 
 此式限制判别式大因子的总对数质量，尚允许近素数判别式和高度任意大的原点。需要利用实际标记之外的乘性数据或独立几何输入。 对含大素因子的判别式继续寻找短迹样本。几何侧完成带全异标记的同行商在全体极点和无穷处的首项。
