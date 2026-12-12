@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 45928657a098574589f7844524715cbb28c0aba5
+Latest README comparison: 3096c7262ee93ab82921e6bfe5009431f14a1745
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -35,3 +35,5 @@ Latest README comparison: 45928657a098574589f7844524715cbb28c0aba5
 [R2922](results/R2922-finite-time-common-initial-surface.md) 若共用初面有 m 个变量，至多 m+1 个独立时刻的联立凸检验即可刻画所给约束的全程可行性。含实际厚度、真峰逐档严格下降与时间胶合，不需假设解随钟连续。
 
 [R2926](results/R2926-position-only-convex-tests-without-a-hessian-bound.md) R2151 固定度量只须独立时刻的位置凸问题，不需导数字段或二喷先验。平滑后曲率低于 3.02413，仍需找到可行位置。
+
+[R2930](results/R2930-integral-test-for-the-full-metric-on-the-actual-fine-sphere.md) R2151 只须核实光滑三分量势的积分不等式。由显式支撑函数选全局无旋一形式，位移预算由实物经线长度自动满足。

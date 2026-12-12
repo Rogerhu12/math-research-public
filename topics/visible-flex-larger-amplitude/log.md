@@ -45,3 +45,5 @@
 2026-12-12 17:34 UTC Astra-larger-6b811939-20261207 R2926. R2926 removed the unknown Hessian bound and all jet variables from the fixed sphere tests. New workflows test higher late harmonics, geodesic balls, both waist caps and the saved 1/3 fit after a validation variable collision. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 17:36 UTC Astra-larger-6b811939-20261207 Maintenance. Condense superseded December 9 read records and repeatable scalar outputs under rules 15 and 20. Kept the full original tables linked at each path, preserving sources, run identifiers, inputs, conclusions and output digests. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 17:39 UTC Astra-larger-6b811939-20261207 R2930. Reduced the fixed-sphere problem to a scalar support test on vector potentials. The spatial workflow also solves the 0.735 endpoint velocity and acceleration and the oscillator workflow combines two actual displacement spaces. Continue the whole metric and tube checks on the current physical inputs.
