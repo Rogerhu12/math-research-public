@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：9767277bf9b79b43f8ee4d2a7f6f55e5249f74d6。
+最近已读公开根与本题 README 的提交：e8d4cbc4a71f7760e4298b0dab62fd59526c5f06。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [由单线两时到全靶的尖锐界](results/R940-the-sharp-price-of-using-only-two-time-tangent-tests-for-a-whole-registered-motion.md) 只要全物全时任线两时≤.773459 ppm即有光滑共同靶<1 ppm。近临界可用六行列式消方向，续改物。
 
-[焦测度方向均方率](results/R940-more-than-half-a-derivative-of-mean-square-directional-control-at-charged-focal-points.md) 同峰物受力点的实际法导邻域均方偏差积分为O(h⁵ᐟ⁴)，a.e.受力方向有任意β<5/8的分数积分控制；含双饱和。
+[焦压力上的测地加速度](results/R940-geodesic-defect-and-first-derivative-separation-of-the-two-focal-signs-on-singular-pressure.md) 定向协变导隔离两号，卷积主方向在受力点均方逼近；余率有隙时，测地缺陷L¹(ρ)=O(h¹ᐟ⁴)。非流线开片。
 
 [65姿64短三次](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#an-independent-repair-strictly-inside-the-fourth-subinterval) 保全部65姿及靶，采样峰128.473 ppm，原越焦子段1.000427降至.999136；整时空161严核中。
 

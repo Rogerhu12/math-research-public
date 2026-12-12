@@ -370,3 +370,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - [螺旋商为8字的真等距整环带](results/R940-an-exactly-isometric-screw-annulus-with-a-closed-figure-eight-quotient-attains-both-macroscopic-signs.md) 全h∈[0,5/4]由64有理胞锁唯一签平方根，全两端圆周闭合。初D<6.959686，双向刚体位移>2.38717896/2.14281069、去标>.12865703。全时法管与两张口盘待证。
 
 - [C 的真螺环闭T²与两签](results/R940-the-embedded-exact-screw-annulus-closes-to-a-torus-with-arbitrarily-small-metric-error-and-both-macroscopic-witnesses.md) 全h嵌入经48×1024有向覆盖，原环边界链数绝对值1。独立光滑闭T²对同一静g任意小误差兼两记号宏和去标，薄壳法管上界d/2；完整厚闭物另待。源与回件见正文。
+
+- 2026-12-12 17:36:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 [焦压力上的测地加速度](results/R940-geodesic-defect-and-first-derivative-separation-of-the-two-focal-signs-on-singular-pressure.md) 定向协变导隔离两号，卷积主方向在受力点均方逼近；余率有隙时，测地缺陷L¹(ρ)=O(h¹ᐟ⁴)。非流线开片。
