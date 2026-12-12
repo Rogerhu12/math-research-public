@@ -1,4 +1,5 @@
 {
   "shape_grid": 192,
-  "diameter_grid": 896
+  "diameter_grid": 896,
+  "frozen_material_reference": "frozen-full-tensor-parallel-physical-and-material-movie.npz"
 }
