@@ -9,12 +9,12 @@ import r940_glue_the_same_physical_hu_material_disks_by_interpolating_their_full
 disks=slow.disks
 
 
-def recover(parent,make):
+def recover(parent,make,rad):
     fit=json.loads(next(parent.rglob('continuous-hu-patch-poses-and-transition-coefficients-of-the-new-initial-metric.json')).read_text())
     actual=json.loads(next(parent.rglob('slow-logarithmic-full-gram-and-shape-operator-transitions-of-the-actual-hu-cap.json')).read_text())
     rows=[v for v in actual['independent'] if v['log_length'] is not None]
     best=min(rows,key=lambda v:(max(x['gram'] for x in v['sections']),max(x['focal'] for x in v['sections'])))
-    tags=actual['patches'];rad=actual['tube'];physical,old,knots,_=disks.chord.restore_saved(parent,make)
+    tags=actual['patches'];physical,old,knots,_=disks.chord.restore_saved(parent,make)
     def world(n,nu,r,times):
         data=physical(n,nu,r,times,rad);r=data[0.][1].radii
         clock=disks.phase_jet(*map(np.asarray,actual['material_clock']),r)
@@ -71,7 +71,7 @@ def peaks(rows):
 
 
 def run(c,parent,make,geom,saved):
-    world,tags,knots,restored=recover(parent,make);r=c['tube'];flag=c['flag'];center=np.array([v[0] for v in tags])
+    r=c['tube'];world,tags,knots,restored=recover(parent,make,r);flag=c['flag'];center=np.array([v[0] for v in tags])
     critical=[max(restored['sections'],key=lambda a:a[x])['t'] for x in ('gram','focal','ordinary','opposite','forced')]
     times=np.unique(np.r_[0.,.25,.5,.75,1.,critical]);ranges=np.array(c['Plate'].SPANS).ravel()
     path=c['out']/'positive-averages-of-the-attained-moving-hu-longitudes-and-their-own-initial-metrics.json'
