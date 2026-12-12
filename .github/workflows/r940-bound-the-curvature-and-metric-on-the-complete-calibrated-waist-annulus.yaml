@@ -38,7 +38,7 @@ jobs:
           root=Path('frozen')
           options=json.loads(Path('topics/visible-flex-new-mechanism/computations/20261212-certified-collar-of-the-calibrated-continuous-equatorial-metric.json').read_text())
           corr=options['calibration_archive']
-          continuation=options.get('continued_moment_archive') or options.get('mirror_moment_archive')
+          continuation=options.get('continued_moment_archive') or options.get('mirror_moment_archive') or options.get('constrained_moment_archive')
           for spec in json.loads((root/'controls.json').read_text())['sources']+[corr]+([continuation] if continuation else []):
               archive=Path(str(spec['id'])+'.zip')
               for hold in (0,75,150,300,600,900,1200,1800):
@@ -50,7 +50,8 @@ jobs:
               assert hashlib.sha256(archive.read_bytes()).hexdigest()==spec['zip']
               with zipfile.ZipFile(archive) as z:
                   if spec is continuation:
-                      for member in ('calibrated-moment-physical-0.npz','actual-moment-covered-clocks-1.json'):
+                      members=('continued-true-normal-moment-correction-1.npz',) if options.get('constrained_moment_archive') else ('calibrated-moment-physical-0.npz','actual-moment-covered-clocks-1.json')
+                      for member in members:
                           matches=[n for n in z.namelist() if Path(n).name==member]
                           assert len(matches)==1
                           (root/member).write_bytes(z.read(matches[0]))
