@@ -1,0 +1,15 @@
+# R2453. Three sectionwise physical refinements with smooth nonnegative saddle metric loads
+
+The R2333 mode-2 physical spline data at $t=.0166015625,.0199404296875,.443359375$ give the following independently sampled results when each section receives its own physical position update. The same original R2151 initial geometry is used to construct the material positions. The loaded columns add the two regularized, nonnegative asymptotic rank-one forms of each new physical position. The last column measures the curvature of the actual position before those ideal metric loads.
+
+| $t$ | Starting physical Gram, ppb | Smallest smooth loaded radius seen on the independent grid, ppb | Bare position radius at that iterate, ppb | Maximum absolute principal curvature at that iterate |
+|---:|---:|---:|---:|---:|
+| .0166015625 | .905222 | .147253246 | 7.100295 | 2.999681 |
+| .0199404296875 | .726265 | .214116675 | 4.758534 | 2.997784 |
+| .443359375 | .893982 | .702039096 | 12.994249 | 2.845849 |
+
+**How the positions are defined.** Start with $\texttt{U.baseline}+\texttt{actual(prior)}$ for the stored R2333 field on that grid. Add a new vector from the original seam-matched Cartesian spline space and an independent scalar field along a smoothed normal, computed in the initial material coordinates. The angular and radial derivatives through order two come from these position fields. The scalar basis has compact radial supports $.13,.074,.049$, with two nonlinear iterations per support. The normal approximation uses a separate support of .075. Each fit uses both asymptotic rays on the saddle set and tests the change on the original training atlas. The audit recomputes the real principal forms, both rays, and the smooth load on $\texttt{J.coords(313,209,223,.939)}$.
+
+The third section attained its lowest held-out loaded radius after the second update. Later training acceptance increased it to .755818649 ppb on that same independent set, with a bare radius of 20.830208 ppb. The first two sections attained their reported minima at the last accepted step. These values concern three individual times and ideal metric loads. They measure a different fit from the common-direction solve of R2437. The sampling and the ideal positive forms leave whole-domain and finite physical wave estimates open.
+
+**Reproduction.** Immutable workflow $\texttt{.github/workflows/larger-6b811939-spatial-four-fans-1661.yml}$ at $\texttt{ec2ab602dd8418a5e63405c6d6d3dbc9855e7649}$, public run 48922300941. Jobs 150464216945, 150464216675, 150464216999 published their full seven-row held-out histories, in the time order of the table. Their JSON SHA-256 digests are $\texttt{10ef12d02f203073df00e4d8bdef146fb8b55602a85ec7149d08e9ebea79981a}$, $\texttt{05982dab0316d5d4bad60f80bae6fcfe023f64b85b3881299ee1801699ecbf16}$, and $\texttt{f980b97d624513129ea65d09db173287a3e8949e2f94dafa42a91329dfa45774}$. The workflow stores the final coefficient banks. The printed iterate-by-iterate measurements identify the intermediate third-section minimum and the immutable program reconstructs that iterate.

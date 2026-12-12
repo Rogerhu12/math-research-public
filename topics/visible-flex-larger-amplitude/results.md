@@ -19,3 +19,5 @@
 - [R2478](results/R2478-scalar-cell-energy-and-total-area-suffice-for-fixed-input-recovery-on-the-whole-sphere.md) 固定初面只需单侧分胞半迹超额趋零和总面积下界，配合曲率、位置及无标号像时间连续模即得 C¹,¹ 真等距与保初面 O(1/n) 的 C² 整球逼近。 终端断线时转由公开作业执行逐条 Git 推送。
 
 - [R2457](results/R2457-whole-time-transport-of-a-reference-saddle-island-and-exclusion-of-other-characteristic-contacts.md) 覆盖整个负曲率岛的刚性内片只须固定边界正性，另给移动原岛的双标量排除及全时根盒判据。
+
+- [R2453](results/R2453-three-independent-physical-saddle-loads.md) 三钟分别拟合两个光滑非负载荷后独立网峰 .147253、.214117、.702040 ppb，同步裸位置仍有 7.100、4.759、12.994 ppb。
