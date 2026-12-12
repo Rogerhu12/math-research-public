@@ -1,0 +1,281 @@
+name: Six closed full-sphere meshes of the actual R2211 movie
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-full-r2211-material-meshes.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          fourier_commit=e16a1c0f873d3a21cd4b42745a579ce096ab440d
+          cubic_commit=b2426d60c870d65419c8aa3a48b858fc502202d8
+          hessian_commit=bead081e26ee1f37bf3b9eaf579cf17cc35b4818
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$fourier_commit" "$cubic_commit" "$hessian_commit"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$fourier_commit:.github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml" > r2195.yml
+          git -C rules-main show "$cubic_commit:.github/workflows/larger-6b811939-continuous-cubic-world-fields.yml" > r2199.yml
+          git -C rules-main show "$hessian_commit:.github/workflows/larger-6b811939-projected-hessian-material-net.yml" > r2211.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          s=Path('r2195.yml').read_text().split("<<'WORLD'\n",1)[1].split("\n          WORLD",1)[0]
+          Path('smooth_world_update.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2199.yml').read_text().split("<<'CUBIC'\n",1)[1].split("\n          CUBIC",1)[0]
+          Path('spatial_cubic.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2211.yml').read_text().split("<<'HESS'\n",1)[1].split("\n          HESS",1)[0]
+          Path('projected_hessian.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2195-nonaffine-*
+          run-id: 48892142824
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fourier
+      - name: Fit a continuous global spatial update and compare on an offset material grid
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > meshes.py <<'MESH'
+          """Export the actual R2211 mixed position fields on the complete material sphere."""
+          from pathlib import Path
+          import glob,hashlib,json,sys
+          import numpy as np
+          from scipy import sparse
+          from scipy.sparse.csgraph import connected_components
+          import projected_hessian as H
+          B,F,J,C,S=H.B,H.F,H.J,H.C,H.S
+          TIMES=(0.,5/256,.25,.5,.75,1.)
+          def four_position(x,c):
+              out=np.zeros_like(x)
+              for z,((j,mode),w) in enumerate(zip(F.WORDS,c)):
+                  if not w:continue
+                  angle=x*F.K[z];a=np.cos(angle);a[:,j]=np.sin(angle[:,j])
+                  out[:,j]+=w*np.prod(a,axis=1)
+              return out
+          def spline_position(x,cc,n,h):
+              c=cc.reshape(3,n,n,n);out=np.zeros_like(x)
+              a=[B.card(x[:,j],h) for j in range(3)]
+              for z in range(64):
+                  ix=(z//16,(z//4)%4,z%4)
+                  ids=[a[j][0][:,ix[j]] for j in range(3)]
+                  assert max(np.max(abs(i)) for i in ids)<n
+                  v=c[:,abs(ids[0]),abs(ids[1]),abs(ids[2])].T*np.stack([np.sign(i) for i in ids],axis=1)
+                  out+=v*(a[0][1][:,ix[0]]*a[1][1][:,ix[1]]*a[2][1][:,ix[2]])[:,None]
+              return out
+          def mesh(x,nx,ny,nq):
+              v=x.reshape(nx+ny,nq,3);disk=v[nx:]
+              assert np.max(abs(v[0,:,2]))<2.e-10 and np.max(abs(disk[0]-disk[0,0]))<2.e-10
+              assert np.max(abs(v[nx-1]-disk[-1]))<2.e-10
+              upper=list(v[:nx])+list(disk[-2:0:-1])
+              rev=np.array([1.,1.,-1.]);rings=[r*rev for r in upper[:0:-1]]+upper
+              pos=np.vstack([disk[0,0]*rev,np.asarray(rings).reshape(-1,3),disk[0,0]])
+              faces=[]
+              for j in range(nq):
+                  k=(j+1)%nq;faces.append((0,1+k,1+j))
+                  for r in range(len(rings)-1):
+                      a=1+r*nq;b=a+nq
+                      faces.append((a+j,a+k,b+k));faces.append((a+j,b+k,b+j))
+                  a=1+(len(rings)-1)*nq;faces.append((a+j,a+k,len(pos)-1))
+              tri=np.array(faces,np.int32)
+              v1=pos[tri[:,1]]-pos[tri[:,0]];v2=pos[tri[:,2]]-pos[tri[:,0]]
+              normal=np.cross(v1,v2);assert np.min(np.linalg.norm(normal,axis=1))>1.e-12
+              volume=np.einsum('ij,ij->',pos[tri[:,0]],normal)/6
+              assert abs(volume)>.01
+              if volume<0:tri=tri[:,[0,2,1]]
+              edge=np.concatenate([tri[:,[0,1]],tri[:,[1,2]],tri[:,[2,0]]])
+              pairs,count=np.unique(np.sort(edge,axis=1),axis=0,return_counts=True)
+              assert np.all(count==2) and len(pos)-len(pairs)+len(tri)==2
+              assert len(np.unique(edge,axis=0))==len(edge)
+              graph=sparse.coo_matrix((np.ones(len(pairs)),pairs.T),shape=(len(pos),len(pos)))
+              assert connected_components(graph,directed=False,return_labels=False)==1
+              return pos,tri
+          def write_ply(path,x,t):
+              head=('ply\nformat binary_little_endian 1.0\ncomment R2211 fixed material indexing\n'
+                    'element vertex %d\nproperty double x\nproperty double y\nproperty double z\n'
+                    'element face %d\nproperty list uchar int vertex_indices\nend_header\n')%(len(x),len(t))
+              faces=np.empty(len(t),dtype=[('count','u1'),('indices','<i4',(3,))]);faces['count']=3;faces['indices']=t
+              path.write_bytes(head.encode('ascii')+x.astype('<f8').tobytes()+faces.tobytes())
+          def main(part):
+              t=TIMES[part];bank={}
+              for name in sorted(glob.glob('fourier/nonaffine-*.npz')):
+                  with np.load(name,allow_pickle=False) as a:bank.update({float(t):w[0] for t,w in zip(a['t'],a['weights'])})
+              L,curve=C.previous();S.L0=J.repaired(S.L0,S.d,S.k);S.Lo=J.repaired(S.Lo,S.Do,S.Ko)
+              L=J.repaired(L,59,32);Q,paths=J.spectral();z=curve(t);v=[p(t) for p in paths]
+              P,op0,dp0=J.grid(J.coords(99,67,73,.5),L,Q)
+              four=J.old_weights(P,op0.baseline(t)+op0.real(z),[dp0.real(p) for p in v])
+              grids=[H.sample_grid(d,L,Q,curve) for d in [(151,109,127,.353),(189,139,157,.197)]]
+              c=bank[t];start=F.bounds(c);spent=start.copy()
+              x=[];W=[];U=[];base=[];r=[];delta=[]
+              for G,op,dp,ini,_ in grids:
+                  xx,ww=F.state(t,G,op,dp,z,v,four);uu=B.ftangent(xx,ww,c)
+                  x.append(xx);W.append(ww);U.append(uu);base.append(F.residual(ww,ini))
+                  r.append(base[-1]+B.lin(ww,uu)+F.packed(uu)/1.e9);delta.append(np.zeros_like(uu))
+              E=H.frame(W[1]);theta=H.fproject(x[1],E,c);third=H.fthird(c)
+              gbase=380.+489.*min(1.,max(0.,float(np.sum(four))))
+              cap=(997.9-gbase)/(1.+gbase/1.e9);g0=2*start[1]+start[1]**2/1.e9
+              scores=[max(F.all_size(e) for e in r)];steps=[]
+              for h,partbudget in H.LEVELS:
+                  n,A=B.operators(x[0],W[0],h);m,V=B.operators(x[1],W[1],h);assert n==m
+                  wc=[w+(u+d)/1.e9 for w,u,d in zip(W,U,delta)]
+                  cc=H.candidates(t,h,partbudget,spent,(A,wc[0],r[0]),(V,wc[1],r[1]))
+                  spent+=B.budget(cc,n,h)
+                  for j,M in enumerate((A,V)):
+                      delta[j]+=B.spline_change(M,cc);up=U[j]+delta[j]
+                      r[j]=base[j]+B.lin(W[j],up)+F.packed(up)/1.e9
+                  del A,V,M
+                  d,b=spent[1:];ell=grids[1][4];g=H.relative_net(W[1],U[1]+delta[1])
+                  first=g+ell*(2*3.023*(2*d+d*d/1.e9)+2*(1.+d/1.e9)*b)
+                  theta+=H.cubproject(x[1],E,cc,n,h);third+=H.cubthird(cc,n,h)
+                  second=g+ell*(2*3.023*(2*d+d*d/1.e9)+2*(H.tangential_norm(theta)+d*b/1.e9))
+                  second+=ell**2*(third+3*3.023*b)
+                  both=min(first,second);mix=(spent[1]-start[1])**2/1.e9
+                  alpha=(cap-g0)/max(cap-g0,both+mix-g0)
+                  val=0.
+                  for j in (0,1):
+                      up=U[j]+alpha*delta[j]
+                      val=max(val,F.all_size(base[j]+B.lin(W[j],up)+F.packed(up)/1.e9))
+                  scores.append(val);steps.append((h,n,cc,alpha))
+              s=np.array(scores);weight=np.exp(-np.minimum(700.,(s-min(s))/.006));weight/=weight.sum()
+              nx,ny,nq=45,33,96
+              grid,op,dp=J.grid((np.linspace(0.,S.X,nx),np.linspace(0.,1.,ny),2*np.pi*np.arange(nq)/nq),L,Q)
+              orig,_=F.state(t,grid,op,dp,z,v,four);field=four_position(orig,c)
+              for j,(h,n,cc,alpha) in enumerate(steps):
+                  effective=sum(weight[k+1]*steps[k][3] for k in range(j,len(steps)))
+                  field+=effective*spline_position(orig,cc,n,h)
+              assert np.linalg.norm(field,axis=1).max()<1000.+1.e-7
+              pts,tris=mesh(orig+field/1.e9,nx,ny,nq)
+              out=Path('R2211-t%d-of-256.ply'%round(256*t));write_ply(out,pts,tris)
+              b=out.read_bytes();assert len(b)<5_000_000
+              digest=hashlib.sha256(b).hexdigest()
+              record=dict(time=t,file=out.name,vertices=len(pts),triangles=len(tris),bytes=len(b),sha256=digest,
+                          euler=2,boundary_edges=0,components=1)
+              Path('mesh-%d.json'%part).write_text(json.dumps(record,separators=(',',':'))+'\n')
+              print('MOVIE_MESH',json.dumps(record,separators=(',',':')),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          MESH
+          python -u meshes.py ${{ matrix.part }}
+      - name: Check the emitted binary64 triangles using CGAL exact constructions and predicates
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libcgal-dev libgmp-dev libmpfr-dev
+          cat > exact_mesh.cpp <<'CGAL_CHECK'
+          #include <CGAL/Exact_predicates_exact_constructions_kernel.h>
+          #include <CGAL/Polygon_mesh_processing/self_intersections.h>
+          #include <CGAL/Surface_mesh.h>
+          #include <CGAL/boost/graph/helpers.h>
+          #include <CGAL/version.h>
+          #include <cstdint>
+          #include <cstring>
+          #include <fstream>
+          #include <iostream>
+          #include <limits>
+          #include <sstream>
+          #include <stdexcept>
+          #include <string>
+          #include <vector>
+          using Kernel = CGAL::Exact_predicates_exact_constructions_kernel;
+          using Mesh = CGAL::Surface_mesh<Kernel::Point_3>;
+          template<typename T> T read_number(std::istream& in) {
+              T v;
+              if (!in.read(reinterpret_cast<char*>(&v), sizeof(T))) throw std::runtime_error("incomplete PLY field");
+              return v;
+          }
+          int main(int argc, char **argv) {
+              static_assert(sizeof(double)==8 && std::numeric_limits<double>::is_iec559);
+              const std::uint16_t endian=1;
+              if(argc!=2 || *reinterpret_cast<const unsigned char*>(&endian)!=1) return 2;
+              std::ifstream in(argv[1],std::ios::binary);
+              std::string line;
+              if(!std::getline(in,line)||line!="ply") return 3;
+              if(!std::getline(in,line)||line!="format binary_little_endian 1.0") return 4;
+              std::size_t nv=0,nf=0;
+              while(std::getline(in,line)&&line!="end_header") {
+                  std::istringstream stream(line);std::string e,kind;std::size_t count;
+                  if(stream>>e>>kind>>count && e=="element") {
+                      if(kind=="vertex") nv=count;
+                      if(kind=="face") nf=count;
+                  }
+              }
+              if(line!="end_header"||nv==0||nf==0) return 5;
+              Mesh mesh;std::vector<Mesh::Vertex_index> vertices;
+              for(std::size_t i=0;i<nv;++i) {
+                  const double x=read_number<double>(in),y=read_number<double>(in),z=read_number<double>(in);
+                  const Kernel::Point_3 point(x,y,z);
+                  vertices.push_back(mesh.add_vertex(point));
+              }
+              for(std::size_t i=0;i<nf;++i) {
+                  if(read_number<std::uint8_t>(in)!=3) return 6;
+                  Mesh::Vertex_index ids[3];
+                  for(auto& id:ids) {
+                      const auto v=read_number<std::int32_t>(in);
+                      if(v<0||static_cast<std::size_t>(v)>=nv) return 7;
+                      id=vertices[v];
+                  }
+                  if(CGAL::collinear(mesh.point(ids[0]),mesh.point(ids[1]),mesh.point(ids[2]))) return 8;
+                  if(mesh.add_face(ids[0],ids[1],ids[2])==Mesh::null_face()) return 9;
+              }
+              if(in.get()!=std::char_traits<char>::eof()||!CGAL::is_valid_polygon_mesh(mesh)||
+                 !CGAL::is_triangle_mesh(mesh)||!CGAL::is_closed(mesh)) return 10;
+              if(CGAL::Polygon_mesh_processing::does_self_intersect<CGAL::Sequential_tag>(mesh)) return 11;
+              std::cout<<"EXACT_MESH_AUDIT CGAL "<<CGAL_VERSION_STR<<" vertices "<<nv<<" faces "<<nf
+                       <<" degenerate 0 self_intersections 0"<<std::endl;
+          }
+          CGAL_CHECK
+          g++ -std=c++17 -O1 -g0 exact_mesh.cpp -lmpfr -lgmp -o exact_mesh
+          files=(R2211-t*-of-256.ply)
+          test "${#files[@]}" -eq 1
+          ./exact_mesh "${files[0]}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2239-physical-mesh-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/R2211-t*-of-256.ply
+            ${{ runner.temp }}/mesh-${{ matrix.part }}.json
