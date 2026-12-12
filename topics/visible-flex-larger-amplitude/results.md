@@ -47,3 +47,5 @@
 - [R2559](results/R2559-all-clock-intrinsic-core-on-the-actual-shoulder-sphere.md) 同一肩点全时共同内蕴球半径 1.2938278e−6，三次位置修正后严格小于 .002189 ppb，尚缺拼合。
 
 - [R2567](results/R2567-nonzero-curvature-clock-in-full-material-cells.md) 实物 82944 个材料胞与时段配对中 70831 个已证有整胞非零曲率时刻。
+
+- [R2571](results/R2571-isolated-persistent-labels-through-parabolic-clocks.md) 持续特征仅余孤立标签时，只需每片某一时刻曲率非零即可跨越其余抛物时刻，需验证该假设。
