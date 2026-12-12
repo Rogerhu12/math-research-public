@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2302（Three integral strict marks force exponentially many central ideal classes in each small weight）**。若有三条独立整严格类，在相对密度一的普通研究处，所有 $m$ 在原 $F[m]$ 上构造处处未分歧、连通处全裂的相容整 Lie 商。直到 $\sqrt p/(\log p)^a$，第 $j-1$ 层普通类群在 $j$ 权的真商含至少 $2\,\mathrm{Witt}_j(2)$ 条满阶线，原底层同权类群为零。[完整证明](results/R2302-three-integral-strict-marks-force-exponentially-many-central-ideal-classes-in-each-small-weight.md)。
+
 - **R2301（A compatible regulator scalar and exact horizontal Fourier tests for the whole usual primary group）**。局部有限—奇异映射与 Weil 配对给出 $c_p\in\mathbf Z_p$，$v_pc_p=h_p$，各深度同一原根对归一真矩取回其投影。得到所有 $p^e$ 相位的共同截点精确乘积 Fourier 公式和两点行列式分布。用两有理点模 $q$ 的轨道频率决定的可终止 $X(B)$，将任意稀疏、长度无界的通常有限素数无穷性化为各尾段真相位偏离一。[完整证明](results/R2301-a-compatible-regulator-scalar-and-exact-horizontal-fourier-tests-for-the-whole-usual-primary-group.md)。
 
 - **R2300（A raw two-denominator upper bound for the genuine moving central orders）**。单方向 $a\le m^2$ 的整塔未经截断斜率总低读亏损至多 $(1/2+o(1))\theta(S)$，$T$ 层用两个真整数 $D$ 的商，任一固定下分位数可检验。$r$ 条真比的有理最小公倍数将预算压至 $(2^{-r}+o(1))\theta(S)$，$r+3$ 条短方向的普通最大公因数在全部深度的实际 Gauss 价值上两侧合计误差至多 $(2^{-r-1}+o(1))\theta(S)$。[完整证明](results/R2300-a-raw-two-denominator-upper-bound-for-the-genuine-moving-central-orders.md)。
