@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：5603b1b8804163d7bc20353ae5af4551ac21379f。
+最近读过 README 的提交：979aaaee1f1696e72b9fa5406e4c4851957b7810。
 
 ## 近期已证明
+
+- [**R2119-many-nonzero-twists-with-a-binary-sign-and-simultaneous-principal-types**](results/R2119-many-nonzero-twists-with-a-binary-sign-and-simultaneous-principal-types.md) 已证明。任意多大奇素数的乘积 M，在 2 指定符号型、在每个奇素数指定正则主系。实际二次扭除去 M 后的导子 D₀≤M^{1/2−η} 且总根数为正时，至少有 M^{1−o(1)}/D₀ 个中心非零的不同复系统。另给只靠短条带与素数平方的较弱幂次下界。
 
 - [**R2119-the-exact-supersingular-mass-of-the-isogeny-translations**](results/R2119-the-exact-supersingular-mass-of-the-isogeny-translations.md) 已证明。超奇异点上一阶同源平移项的范数加权总和恰为 −(ℓ−1)q_p(ℓ)/24，其中 q_p 是 Fermat 商。用 p 同源曲线两支的交点和判别式模单位算出所有 ℓ≠p 的公式。总有一个 ℓ<p 使它非零。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-every-fixed-auxiliary-nebentypus-with-a-prescribed-even-principal-pair**](results/R2119-every-fixed-auxiliary-nebentypus-with-a-prescribed-even-principal-pair.md) 已证明。对任意固定 m>1、任意模 m 的偶角色 χ（可非本原），每个充分大素数 p 的每个正则偶主系都在某个精确级 t p²、t|m、中心为 χ 的解析秩零新形式上出现。全 m 标记的首频因此能带非平凡标量角色。证明只用两个尖的 Mellin 积分。
 
-- [**R2119-precision-two-at-every-transverse-depth-in-the-original-point-tower**](results/R2119-precision-two-at-every-transverse-depth-in-the-original-point-tower.md) 已证明。任意好超奇异短式的系数模 p² 同时确定所有深度 n≥2、所有 [m]P_n+R（R 为 p 挠点）的横向坐标差比值及相容判别式函数的 p-Hilbert 符号。非本原倍数由加法缺陷恒等式和奇数次 Cartier 化到同一权二消失。
-
 ## 当前缺口和工作文件
 
-还须将这条非零质量与一阶提升上未平滑的局部符号相连，不能把几何总量直接作为实际有理点的非零值。
+须在同一原实尖点上选出首项足够大的系统，并使整 Hecke 对应同时消去余谱，才能比较高度。
 
-检查全一阶形变集合的 Eisenstein 特征空间，并处理对合与权变换。
+在复合层构造范数受控的整 Hecke 对应，配合同域 CM 周期下界排除有界剩余导子的混合关系。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
