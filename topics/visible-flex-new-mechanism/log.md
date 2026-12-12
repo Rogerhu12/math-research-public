@@ -301,3 +301,5 @@
 - 2026-12-12 13:11:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五姿同靶三次严格降峰](results/R940-five-entire-spheres-at-3-65-ppm-after-a-third-strict-decrease-on-one-unchanged-metric.md) 4818156叶全过，3.20106415<E₆<3.65<4.76586511<E₅<5.38<6.66786<E₄<7.48<8.47424<E₂<9.6 ppm。管≥.298654，双宏同刻；仍需1 ppm、整时与精化。
 
 - 2026-12-12 13:16:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 较早的初弦腰钟和闭球结果与日志分卷，缩合热重标及两极控制入口。续真中点间隙检查及十八次同靶。
+
+- 2026-12-12 13:17:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十八次实隙中点](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#real-midpoint-corrections-on-the-degree-eighteen-motion) 中点全≤305.798 ppm焦<.993557，隙内1161.19 ppm焦1.05711。转共步。 使用 arclength-oval-direct-physical-positions.yml 接通真实中心与双输入。
