@@ -209,6 +209,8 @@ def round_check():
 def run(options, root, out, cfg, raw):
     round_check()
     s = options['joint_time_sections']['true_cartesian_area_loads']
+    if s.get('direct_green_worlds'):
+        return match_direct_green_fields(s,root,out,cfg,raw)
     if s.get('fixed_normal_degrees'):
         return fixed_normal_worlds(s,root,out,cfg,raw)
     if s.get('local_density_levels'):
@@ -750,12 +752,13 @@ def compare_neumann_movies(values,degrees):
     return result
 
 
-def cutoff_neumann_movie(values, grid, alpha):
-    """Period-two reflected heat kernel with its logarithmic singularity capped."""
+from functools import lru_cache
+
+
+@lru_cache(maxsize=4)
+def cutoff_green_grid(grid,alpha):
     from scipy.special import exp1
 
-    if grid%2 or not 0<alpha<=.5:
-        raise ValueError('expected an even reflected grid and 0<alpha<=1/2')
     z=2*np.fft.fftfreq(grid)
     xx,yy=np.meshgrid(z,z,indexing='ij')
     kernel=np.full((grid,grid),-.25)
@@ -776,6 +779,15 @@ def cutoff_neumann_movie(values, grid, alpha):
             if lam:
                 kernel+=np.exp(-lam)*np.cos(np.pi*(i*xx+j*yy))/(4*lam)
     transform=np.fft.rfft2(kernel)
+
+    return xx,yy,transform
+
+
+def cutoff_neumann_movie(values, grid, alpha, return_fields=False):
+    """Period-two reflected heat kernel with its logarithmic singularity capped."""
+    if grid%2 or not 0<alpha<=.5:
+        raise ValueError('expected an even reflected grid and 0<alpha<=1/2')
+    xx,yy,transform=cutoff_green_grid(grid,alpha)
 
     def splat(uv,weights):
         cloud=np.zeros((grid,grid))
@@ -806,7 +818,7 @@ def cutoff_neumann_movie(values, grid, alpha):
     # These finite masses can be bracketed separately in physical quadrature.
     radii=(.035,.05,.075,.1,.15)
     extra=2*np.sqrt(2.)*(2/grid)
-    disk_masks={h:np.fft.rfft2((xx**2+yy**2<=(h+extra)**2).astype(float))
+    disk_masks={} if return_fields else {h:np.fft.rfft2((xx**2+yy**2<=(h+extra)**2).astype(float))
                 for h in radii}
     raw0=np.clip(values[0]['uv'],0,1)
     fields=[]
@@ -822,6 +834,8 @@ def cutoff_neumann_movie(values, grid, alpha):
         diff=2*(potential-reference)
         log_norm=float(np.log(values[0]['physical']@np.exp(sample(diff,raw0))))
         fields.append(diff[:grid//2+1,:grid//2+1]-log_norm)
+        if return_fields:
+            continue
         area_cloud=splat(mapped,v['physical']*v['area']/4)
         area_fft=np.fft.rfft2(area_cloud)
         caps={str(h):float(np.max(np.fft.irfft2(area_fft*mask,s=(grid,grid))))
@@ -831,9 +845,125 @@ def cutoff_neumann_movie(values, grid, alpha):
                                 square_energy=v['dirichlet'].tolist(),
                                 absolute_quarter_curvature=v['absolute_curvature']))
     fields=np.asarray(fields)
+    if return_fields:
+        return fields
     width=float(np.max(np.ptp(fields,axis=0)))
     return dict(grid=grid,alpha=alpha,
                 discrete_equal_area_metric=float(np.tanh(width/2)),
                 discrete_free_similarity=cycle_price(fields),
                 reference_relative_extrema=[[float(f.min()),float(f.max())] for f in fields],
                 charts=diagnostics)
+
+
+def match_direct_green_fields(settings,root,out,cfg,raw):
+    """Fit every pair's sampled equal-area field, then recompute the actual physical motion."""
+    from scipy.optimize import linprog
+    clocks=settings['clocks']
+    if sorted(set(clocks))!=clocks or clocks[0]!=0 or clocks[-1]!=36:
+        raise ValueError('missing an endpoint or nonmonotone actual clock')
+    degree=settings['world_order']
+    bank=mirror_wave_bank(degree)
+    cost=np.array([max(np.linalg.norm(w),.30075*np.dot(w,w)) for _,w in bank])
+    budget=settings['derivative_budget']
+    if not 0<budget<=1.e-4:
+        raise ValueError('unpaid ambient perturbation')
+    pairs=sorted(set((axis,wave[axis]) for axis,wave in bank))
+    groups=[[i for i,(a,w) in enumerate(bank) if (a,w[a])==pair] for pair in pairs]
+    # The differences vanish pointwise on each of the three physical axes.
+    directions=[]
+    for level in range(1,max(map(len,groups))):
+        for ids in groups:
+            if len(ids)<=level:
+                continue
+            d=np.zeros(len(bank))
+            d[ids[level]]=budget*(1-1.e-9)/(cost[ids[0]]+cost[ids[level]])
+            d[ids[0]]=-d[ids[level]]
+            directions.append(d)
+    directions=np.asarray(directions[:settings['green_directions']])
+    if len(directions)<3:
+        raise ValueError('insufficient axis-preserving physical directions')
+    K=len(directions);T=len(clocks);l1=np.zeros((T-1,2*(T-1)*K+1))
+    for j in range(T-1):
+        l1[j,2*j*K:2*(j+1)*K]=1
+    def physical(coeff):
+        v=coeff@directions
+        for ids in groups:
+            v[ids[0]]=-sum(v[k] for k in ids[1:])
+        if cost@abs(v)>budget:
+            raise ArithmeticError('physical derivative constraint')
+        return v
+    zero=np.zeros(len(bank));levels=[];inherited=None
+    parameters=settings['direct_green_worlds']
+    grid,alpha=parameters['grid'],parameters['alpha']
+    for nr,na,nq in settings['meshes']:
+        roots,weights=np.polynomial.legendre.leggauss(nq)
+        off=(1+roots)/2;mat=material_integration(nr,na,off,weights/2)
+        controls,interpolate=physical_jets(cfg,raw,root,nr,na,off,second=True)
+        jets=[np.einsum('j,jirak->irak',interpolate(19,(1-np.cos(np.pi*clock/36))/2)[0],controls) for clock in clocks]
+        def measure(j,v):
+            jet=apply_mirror_waves(jets[j],bank,v,second=True) if np.any(v) else jets[j]
+            result=evaluate(jet,mat,[(0,0)],np.zeros(9),False,capture_capacity='green')
+            return neumann_measurements(result,[1])
+        reference=measure(0,zero)
+        def field(d):
+            return cutoff_neumann_movie([reference,d],grid,alpha,return_fields=True)[1].ravel()
+        raw_data=[reference]+[measure(j,zero) for j in range(1,T)]
+        baseline=np.stack([field(d) for d in raw_data])
+        initial=float(np.ptp(baseline,axis=0).max())
+        response=np.zeros((T,K,baseline.shape[1]))
+        for j in range(1,T):
+            for k,v in enumerate(directions):
+                plus=field(measure(j,v*.5))
+                minus=field(measure(j,-v*.5))
+                response[j,k]=plus-minus
+        rows=list(l1);rhs=[1.]*(T-1);used=set();coeff=np.zeros((T,K))
+        objective=np.zeros(2*(T-1)*K+1);objective[-1]=1.
+        for _ in range(35):
+            predicted=baseline+np.einsum('tk,tkp->tp',coeff,response)
+            extra=0
+            for i in range(T):
+                for j in range(T):
+                    if i==j:continue
+                    diff=predicted[i]-predicted[j]
+                    for idx in np.argpartition(diff,-3)[-3:]:
+                        key=(i,j,int(idx))
+                        if key in used:continue
+                        used.add(key);extra+=1
+                        row=np.zeros_like(objective);row[-1]=-1
+                        for t,sign in ((i,1),(j,-1)):
+                            if t:
+                                k=2*(t-1)*K
+                                row[k:k+K]=sign*response[t,:,idx]
+                                row[k+K:k+2*K]=-sign*response[t,:,idx]
+                        rows.append(row);rhs.append(baseline[j,idx]-baseline[i,idx])
+            if not extra:break
+            result=linprog(objective,A_ub=np.stack(rows),b_ub=rhs,bounds=(0,None),method='highs',
+                           options={'primal_feasibility_tolerance':1.e-10,'dual_feasibility_tolerance':1.e-10})
+            if not result.success:raise RuntimeError(result.message)
+            separated=result.x[:-1].reshape(T-1,2,K)
+            coeff[1:]=separated[:,0]-separated[:,1]
+            coeff[1:]/=np.maximum(1.,np.abs(coeff[1:]).sum(axis=1))[:,None]
+        proposed=np.stack([physical(v) for v in coeff])
+        best=initial;best_world=np.zeros_like(proposed);best_data=raw_data
+        prices={}
+        candidates=[('recomputed-'+str(g),g*proposed) for g in (1.,.5,.25,.125)]
+        if inherited is not None:candidates.insert(0,('transferred',inherited))
+        for tag,world in candidates:
+            ds=[reference]+[measure(j,world[j]) for j in range(1,T)]
+            ar=np.stack([field(d) for d in ds]);val=float(np.ptp(ar,axis=0).max())
+            prices[tag]=float(np.tanh(val/2))
+            if val<best:
+                best=val;best_world=world.copy();best_data=ds
+        inherited=best_world
+        monitors={}
+        for g,a in settings.get('green_cutoffs',[]):
+            for label,ds in [('raw',raw_data),('changed',best_data)]:
+                vv=cutoff_neumann_movie(ds,g,a)
+                monitors[f'{label}-{g}-{a}']=[vv['discrete_equal_area_metric'],vv['discrete_free_similarity']['metric']]
+        row=dict(mesh=[nr,na,nq],grid=grid,alpha=alpha,raw=float(np.tanh(initial/2)),accepted=float(np.tanh(best/2)),
+                 candidates=prices,controls=best_world.tolist(),budgets=(np.abs(best_world)@cost).tolist(),monitor=monitors,
+                 maximum_inverted_area=float(max(d['inverted_area'] for d in best_data)))
+        levels.append(row)
+        (out/'direct-physical-waves-matched-to-the-sampled-curvature-green-fields.json').write_text(
+            json.dumps(dict(bank=bank,directions=directions.tolist(),clocks=clocks,levels=levels),indent=2)+'\n')
+        print('DIRECT CHANGED-WORLD GREEN FIELD TEST',nr,na,nq,json.dumps({k:v for k,v in row.items() if k!='controls'}),flush=True)
