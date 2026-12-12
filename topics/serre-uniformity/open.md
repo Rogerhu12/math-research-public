@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-excluding-every-positive-sign-transposition-for-individual-odd-all-distinct-marks**](results/R2119-excluding-every-positive-sign-transposition-for-individual-odd-all-distinct-marks.md) 已证明。每个全异标记的两图比值在 K 分裂而二挠为对换时都是单位，普通及超奇异均成立。用固定椭圆投影与其共轭的提升深度相等，并用特征向量排除交换两平面上同时奇。加权族全高度的半次幂秩只余 F 全分裂和负号对换两类。
+
+负号对换仍可能是光滑超椭圆点，不能只靠控制乘积约化删去。两种分解群都要求实际标记消失。 分类负号对换的惯性和 Frobenius，考察多标记关系能否把消失限制到全分裂处。
+
 [**R2119-all-distinct-mark-rank-in-the-binary-standard-representation**](results/R2119-all-distinct-mark-rank-in-the-binary-standard-representation.md) 已证明。用全异标记中指定二挠标签所在的坐标赋权 (1,2,−3)。在 F 的赋值向量上任意高度保留 M p^{−o(1)} 的秩，完全排除含三循环的分解群。有限处只须固定一个覆盖至少三分之一质量的环面标签；无穷处原行列式只乘非零整数。
 
 这些列取值于 F，不能只按 K 的范数一性质推断支撑。还要逐个审查二挠对换和交换正负图的分解群。 证明 K 分裂时普通二挠对换的逐标记消去，再对 K 非分裂的行作 Frobenius 分类。
