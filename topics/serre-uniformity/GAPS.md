@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-one-rational-bitangent-and-the-full-bitangent-field-on-every-actual-quartic**](results/R2119-one-rational-bitangent-and-the-full-bitangent-field-on-every-actual-quartic.md) 已证明。上条三维簇产生的每条曲线都是光滑平面四次曲线，恰一条有理双切线，故有次数至多二的闭点。所有曲线的 28 条双切线作为 Galois 集完全相同，分裂域恰为原二挠域与 Cartan 域之合成。给出两种交域情形的轨道表。最小几何椭圆次数 r 可在有理数域上以次数至多 4r 实现为到某个椭圆曲线的映射。
+
+有理双切线给出二次除子，未给出有理点，且未消去各自的下降扭曲。仍须限制相同双切线域上的曲线或其椭圆映射次数。
+
 [**R2119-the-exact-genus-three-jacobian-spectrum-from-the-actual-two-p-graph**](results/R2119-the-exact-genus-three-jacobian-spectrum-from-the-actual-two-p-graph.md) 已证明。每个实际异常素数 p>37 给出同一个有理三维簇，其全部有理主极化按有理同构计恰有 h(−8p)/4+(1−(2/p))/4 个，在代数闭包上仍互异，全部是光滑三亏格曲线的几何 Jacobian。各曲线都有有理模型，Jacobian 允许二次扭曲。给出每条曲线到任意椭圆曲线的最小几何次数，除至多两个极化外几何极化自同构群仅正负一。
 
 须限制这个有理三维簇上的曲线总数或最小椭圆映射次数。Torelli 下降的二次特征可以变化，不能假设所有有理 Jacobian 同构。
