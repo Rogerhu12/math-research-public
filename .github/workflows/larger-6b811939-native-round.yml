@@ -1,0 +1,216 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-658]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-658
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6"
+          root="aaab1fabd751117ca136844e2163e6442ee15917"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["main",".github/workflows/larger-6b811939-primal-physical-recovery.yml","","1f9be45bf415251e6c74c061a7a3b9ee4f06fe99","Optimize the two even cell potentials on actual moving annuli and reconstruct the normal field"],["main",".github/workflows/larger-6b811939-actual-raw-gram-lower-bounds-by-clock-and-physical-height-chamber.yml","","f2645a5a8e837480b555f051be1e1b4b94f52789","Bound the Gram deficit by actual height chamber through the full physical movement"],["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","6d6cd7e22290630f127c5fc10990c842c0b2f8b3","ec2fd2ccde88ad2efcdd0c50d703232a0fc0123e","Move the outer shoulder contacts and recalculate all directional prices"],["larger-6b811939-spatial-four-fans-1661",".github/workflows/larger-6b811939-spatial-four-fans-1661.yml","d894ff022fda84b9865b4253bae1415cd99ef588","bd8f2785f452222f9734e837d8967ae4e9850548","Solve the full polar disk and the adjacent shoulder with matched second derivatives"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              later=research[research.index(spec)+1:]
+              if any(obj[1]==path and obj[3]==was for obj in later):print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              if len(lg.encode())>12000:
+                  lg="# visible-flex-larger-amplitude research log\n\n[Complete log through the preceding record](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+lp+"). All previous records and their earlier log links are preserved there. See [open problems](open.md) and [global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in lg.splitlines() if s.startswith("2026-")][-6:])+"\n"
+              if len(rs.encode())>11000:
+                  rs="# 结论索引\n\n[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+rp+"). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.\n\n"+"\n\n".join([s for s in rs.splitlines() if s.startswith("- [R")][-8:])+"\n"
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680 or n=="R2378":
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2263 sharpened the fourth convex-family bound to 43.458869 ppb. R2301 measured 1.474880 ppb with twelve directions, but R2317 rules out the required tolerance in that simplex. [R2389](results/R2389-a-complete-thick-physical-sphere-containing-an-exact-fixed-metric-waist-band-for-all-times.md) inserts an exact waist band into a thick closed sphere with a separate 61 ppb bound. R2184 has both rigid polar disks and exactly the angular metric everywhere but lacks the full annular error and curvature estimate. [R2319](results/R2319-a-physical-horizontal-strip-transverse-to-both-asymptotic-lines-for-all-time.md) proves all-time transverse height bands, and R2339 gives actual physical shortening on them. R2322 and R2342 give first-order signed corrections without a finite step size. R2351 controls the nonflat curvature signs, R2338 separates the polar and saddle Gauss images. R2391 excludes common nonresonant waves even with independent normal heights on that reference. R2387 reduces the narrow central peak at .51953125 to .118288 ppb with a real physical wave but the tapers then cost 2.841673 ppb. R2350 and R2374 give the cubic profile correction and its residual, R2378 gives the intrinsic transport law. Fit the carrier and tapered loads together. Separately R2246 Tile 3 peaks near 45/64 even with matched radial knots. R2354 varies a second shared initial field, check also the polar rim at t=1. Do not mix the resulting metrics. Preserve the same metric, physical parameters and whole time interval to about 1e-11. Use the complete eight-block R2162 solve. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              h=re.sub(r'\n2026-12-12 UTC\. Terminal reconnected[^\n]*', '', h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              if spec==research[2]:
+                  for j in range(30):
+                      head=pull()
+                      if rev(topic+"results/R2402-integer-winding-by-angular-redistribution-of-the-material-phase.md"):break
+                      time.sleep(20)
+                  else:raise RuntimeError('Review prior publication before starting next pair')
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          
+          
+          for v in json.loads(r'''[{"num":2406,"message":"Reduce the exact cubic spectral price to two scalar polynomials and eliminate the mixed entry","entry":"[R2406](results/R2406-the-primal-spectral-price-by-two-scalar-even-potentials.md) 用两条输运函数的一维原函数给出可行余张量。优化两个偶势的首导即可判定真实三次谱峰是否低于给定值，混合项由矩阵区间交集直接回代。","log":"Eliminated the normal coefficient from the pointwise uniform spectral test. The remaining two even potentials give nested exact-price infima and a smooth mixed-entry recovery, valid through vanishing amplitudes.","files":[{"path":"results/R2406-the-primal-spectral-price-by-two-scalar-even-potentials.md","body":"# R2406. Reduce the exact cubic spectral price to two scalar polynomials and eliminate the mixed entry\n\n**Exact primal test.** Use R2346's two inverse labels, columns $T_\\xi,T_\\eta$, $a=p'/(2b),d=q'/(2b),J=1+a+d>0$. Take any smooth odd source tensor $R$ under joint reflection, in particular R2374's entire cubic coefficient. Let $G$ be the fixed positive reference in the original fast coordinates. Write $g_{ij}=G(T_i,T_j)$ in the pulled-back frame. This reduces the **uniform spectral** optimization to two scalar even trigonometric polynomials and elementary inequalities. It applies also at vanishing amplitudes.\n\nFor the source set $r=R(T_\\xi,T_\\xi)/2,\\ s=R(T_\\eta,T_\\eta)/2$, $H=(r_\\eta+s_\\xi)/J$. Let $m_1$ be the $\\eta$-mean of $H$ minus its joint mean and $m_2$ the $\\xi$-mean minus the joint mean. Put\n$$\n C=-\\langle a m_1\\rangle-\\langle d m_2\\rangle .\n$$\nThis is the joint mean since $\\langle JH\\rangle=0$. For the cubic physical source one can use just\n$$\n m_i=-(L_i-\\langle L_i\\rangle)/2\n$$\nfrom R2374. Indeed the integral pairing with the cofactor Hessian of $\\alpha(\\xi)$ is\n$$\n 2\\left\\langle \\alpha''s/J-\\alpha'(a's+d'r)/J^2\\right\\rangle\n =-2\\langle\\alpha'H\\rangle .\n$$\nHere $D^2_y\\xi$ is the negative of $[a'D\\xi\\otimes D\\xi+d'D\\eta\\otimes D\\eta]/J$. Integrating the first term in $\\xi$ cancels $a's$, and integrating in $\\eta$ gives the last equality. Exchange labels for the other pairing.\n\nLet $P$ denote the zero-mean primitive after subtracting the mean of its one-variable argument. A particular pair of remaining diagonal halves is\n$$\n r_*=(1+a)P m_2+P(d m_2)+C P d,\\qquad\n s_*=(1+d)P m_1+P(a m_1)+C P a .\n$$\nIndeed $\\partial_\\eta r_*+\\partial_\\xi s_*=J(m_1+m_2+C)$. Both halves are odd. Taking zero mixed entry leaves exactly the required line averages and the rest is removable by R2350, with no division by either amplitude.\n\n**All competing diagonals.** Vary even periodic scalar functions $U,V$ freely and set\n$$\n r'=r_*+(1+a)U_\\xi+V_\\xi,\\qquad\n s'=s_*+dU_\\eta-V_\\eta .\n$$\nThese are precisely the available odd diagonals. In the original fast tangent variable of R2346 take $A_1=U+V,A_2=-V$. The added diagonal halves are $T_\\xi\\cdot A_\\xi,T_\\eta\\cdot A_\\eta$. Conversely every tangential field admits this representation, and the normal variable changes only the mixed entry. Joint odd projection of any competing residual cannot increase its norm since the norm ball is symmetric and $g_{ij}$ are even. Even tangent potentials and odd normal field suffice by the cell parity. Only the *first* derivatives of the two scalar fields enter these formulas.\n\n**Test at price $\\tau>0$.** Define\n$$\n A_\\pm=\\sqrt{(\\tau g_{11}\\pm2r')(\\tau g_{22}\\pm2s')}.\n$$\nRequire at every phase\n$$\n 2|r'|<\\tau g_{11},\\qquad 2|s'|<\\tau g_{22},\\qquad\n 2\\tau|g_{12}|< A_-+A_+ .\n$$\nThese inequalities hold for some two even trigonometric polynomials if and only if the frozen optimum is strictly below $\\tau$. This is a convex feasibility test because the geometric mean is concave on the positive quadrant.\n\nIndeed the two strict matrix inequalities for the remaining tensor are the displayed diagonal tests plus intersection of two open intervals for its mixed entry. Their centers and radii are $(\\tau g_{12},A_-)$ and $(-\\tau g_{12},A_+)$. Under strict overlap the smooth choice\n$$\n z=\\tau g_{12}(A_+-A_-)/(A_-+A_+)\n$$\nlies in both and is odd. The linearized normal freedom recovers this entry by dividing its required increment by $-2bJ$ in the pulled-back mixed equation, after accounting for the tangent contribution. The R2346 change of unknowns then gives physical position correctors. Conversely a smooth strict competitor keeps positive margins on the compact torus, so approximate its two even potentials in $C^1$ by even trigonometric polynomials. This proves the equivalence and convergence of the nested degree infima without imposing a cutoff on the mixed entry.\n\nThe first particular pair uses only the two slow transport functions. The final formula allows the entire off-diagonal tensor to be optimized without an independent mesh of normal coefficients. The test still ranges over all fast phases, and an actual finite-frequency wave has to include the correction's derivatives at higher orders.\n"}]},{"num":2200,"message":"Reconstruct the active material prices after four physical Cartesian refinements","entry":"[R2200](results/R2200-physical-position-refinements-move-two-strict-all-direction-wave-witnesses-to-the-outer-shoulder.md) R2151 整球四层实物细化将早时旧点价格降至 .828212 ppb，但外肩 x=2.035668 两处重新出现 >1.21636 与 >1.15887 ppb 的严格价格。","log":"Recomputed the full early-time wave cone on Cartesian corrections through 86657 coefficients. The old contact weakens while two rigorous all-direction contacts remain farther out on the shoulder. Include the new labels in the next actual fit.","files":[{"path":"results/R2200-physical-position-refinements-move-two-strict-all-direction-wave-witnesses-to-the-outer-shoulder.md","body":"# R2200. Physical position refinements move two strict all-direction wave witnesses to the outer shoulder\n\nAt the two difficult early times of the fixed R2151 movement, four complete Cartesian surface fits move the main original wave obstruction away from its old material label. At $t=.015225383132953851$ the certified price at $(x,q)=(1.3969001680482642,.0002)$ changes from $1.39464985607$ to $.82821195717$ ppb. At another old point $(.3994958813907708,.1330796891903374)$ the test that originally returned $1.12883306774$ ppb now gives no positive lower bound. The fourth real shape has a new all-direction lower bound of $1.21636981774$ ppb at $x=2.035668422552843$. The same outer shoulder radius carries a bound of $1.15887949047$ ppb at $5/256$. These are bounds on the remaining common-wave relaxation for the specified physical shapes. Further changes of the world positions remain available.\n\n## Four physical fits on the same fixed initial sphere\n\nUse the original curve, degree-five shoulder join, real disks and $g_*=F_0^*e$ from R2151. The Cartesian fields and true waist and polar registration are as in [R2192](R2192-cartesian-position-corrections-across-the-true-waist-shoulder-seam-and-polar-disk-of-the-fixed-fine-sphere.md). The spline and longitude counts $(n,m)$ are $(117,34),(205,44),(321,56),(449,64)$; the horizontal modes have odd orders up to $2m-1$ and the vertical modes even orders through $2m$. The last field has 86,657 real position coefficients. The fit uses a common spectral threshold on all material cells. The proximal step clips the two eigenvalues of each whitened strain matrix, with one threshold for the sum of the excess absolute eigenvalues over all cells. Use the three stages of 38, 52 and 60 iterations in the pinned generator. Independent longitude nodes number 312 and the opposite radial offsets use both the fixed 501-control-knot mesh and the current spline cells. The full step is evaluated on the actual first derivatives after adding the three-component position field.\n\n| Fixed time | Level 1 ppb | Level 2 ppb | Level 3 ppb | Level 4 ppb |\n|---|---:|---:|---:|---:|\n| $.015225383132953851$ | 2.428 | 1.580 | 1.449 | 1.432 |\n| $5/256$ | 1.768 | 1.397 | 1.380 | 1.387 |\n| $1/2$ | .612 | .551 | .449 | .431 |\n| $1$ | .833 | .668 | .579 | .529 |\n\nThe table is a sampled whole-surface maximum. A separate rigorous, pointwise calculation below concerns the same frozen numerical shape at each displayed clock.\n\n## Rebuilding the wave cone after the world coordinates change\n\nWrite the five derivatives of the new position at each tested label in the order $F_x,F_q,F_{xx},F_{xq},F_{qq}$. The immutable R2355 source reconstructs the corrected R2151 coefficients from the original physical Hermite and Fourier words. Add the actual fitted Cartesian displacement and the waist correction to these derivatives. For each cubic spline evaluate the Cox–de Boor recursion on the four active bases with its first two derivatives. Treat the saved real coefficients, the regenerated knots and the clock and label words as exact binary64 values. Evaluate the finite longitude series, the polynomial cutoffs and the tensor products using 320-bit Arb. At these shoulder points the polar cutoff vanishes. Both fundamental forms then use the true new tangents and the unit normal obtained from their cross product.\n\nIn the fixed initial orthonormal basis put $R=g_t-g_*$ and $H_\\pm=B_0\\pm B_t$, with the new second form $B_t$. If $H_j$ is definite of sign $s$, the test $Y=s\\,\\mathrm{adj}(H_{-j})$ is nonnegative on every common-wave generator. As in [R2355](R2355-strict-physical-shoulder-prices-against-every-common-wave-direction.md), $\\langle Y,R\\rangle/\\|Y\\|_*$ is a lower bound after arbitrary nonnegative superposition over all wave directions. The other valid test uses the largest eigenvalue of $\\operatorname{sign}(H_-)\\operatorname{sign}(H_+)R$ if both forms are definite. Take the larger certified test and zero. A zero entry records the outcome of these tests. The angular cone need not be discretized.\n\n| Time | Physical label $(x,q)$ | Original ppb | Fourth physical fit ppb |\n|---|---|---:|---:|\n| $.015225383132953851$ | $(1.3969001680482642,.0002)$ | 1.39464985607 | .82821195717 |\n| $.015225383132953851$ | $(2.035668422552843,1.1840372309684606)$ | .52556521715 | 1.21636981774 |\n| $5/256$ | $(1.3969001680482642,.0002)$ | 1.31102305799 | .73477986678 |\n| $5/256$ | $(2.035668422552843,1.1752880961096293)$ | .62036425728 | 1.15887949047 |\n| $1/2$ | $(.12884157669328733,1.2565170614359173)$ | .25419384814 | .32127585471 |\n| $1$ | $(1.9036214597649868,.0002)$ | .12078747897 | .42333291283 |\n\nEvery displayed price in this table is rounded down. The numerical search locates candidate labels. The pointwise intervals in the output supply the bounds. At the first new outer label the four fitted prices are respectively greater than $1.27369332379$, $1.27259004890$, $1.23099370997$ and $1.21636981774$ ppb. These true outer labels are separated from the near-waist sampled full-strain maxima of the finest position fit, so a correction localized to the full-strain peak alone would leave a finite shoulder cost.\n\n## Reproduction\n\n[Position generator at 91818e69](https://github.com/Rogerhu12/math-research-public/blob/91818e69d566ef0311d66fa72cbace7b492cd2b4/.github/workflows/larger-6b811939-osc-frozen-metric.yml), [run 48925013981](https://github.com/Rogerhu12/math-research-public/actions/runs/48925013981). [Exact new-form program at d3d19391](https://github.com/Rogerhu12/math-research-public/blob/d3d193911798703cd1023c5060f933002257ed54/.github/workflows/larger-6b811939-osc-frozen-metric.yml), [run 48929921651](https://github.com/Rogerhu12/math-research-public/actions/runs/48929921651). The latter restores the three original R2355 contacts per clock from run 48924773811, independently selects three disjoint maxima on each of the original and four changed shoulder fields, and evaluates all five physical surfaces at their union.\n\n| Clock in table order | Real position archive and ZIP SHA-256 | Exact contact archive and ZIP SHA-256 |\n|---|---|---|\n| 0 | 16596112057 · e0ac9a39b45fa73d3fb876f8d086a45cda622934fc5704f44cadd6948c835139 | 16597508361 · 2babb6ca683d7e47df4b7a5ecb01fdea6df0609f99a9ef83ff046a05c4df72dd |\n| 1 | 16595457489 · e881fb600d00fd069c1b6f310c1535207854e5f751c15f904400f229d782d4d2 | 16597678970 · a1e3593201bc15fecb7b20c1cc229e272e278deb3d13499a739d9d66a17b9e76 |\n| 2 | 16595053781 · c5faac690fda90243791535159d80d96db03f83bbc571ec1d43207b8dc993879 | 16597108579 · b12928e68653e4f7845fedadcc9572ea8c8e0e72862c51fc5bb0e4c55905f91d |\n| 3 | 16595622440 · 72ef6cc71c9aa5bb1923cca0ea526442b4ed15eb73213686ab1974bc8ff6da04 | 16597093226 · 807341404cf973c1d9b433c7e7f4ad0d8e11bccb0b27c809a325fc7a8a3f3ddd |\n\nThe four uncompressed contact reports have SHA-256, in that order, 447e1a685e7ae651f2b79f2a1323c373f62f0d6d34168ddbc8ad3e8829505d39, 516e26c8a5d5a4e8b8fb9ca3d6f1edd96d1195e07407de16ed0c2d972f413e64, ff20f2fd7b7696dea36148595ee9e8cfd276db09eed621ceff780839aac04424, and eeb3b9d2622c152fddadc45c187b8480e64586d64b0ba51c8c97835288c9a4b7.\n"}]},{"num":2429,"message":"Control the characteristic energy approaching a transverse parabolic curve","entry":"[R2429](results/R2429-the-physical-wave-energy-must-decay-at-a-transverse-parabolic-arc-at-finite-cubic-price.md) 横截抛物弧上两支有限三次压力的实际根为 O(√|K|)，边界处不可改的误差恰为归一化零方向的残差列长。","log":"Derived the necessary transverse rate near a simple parabolic arc and the exact edge price invariant under normal heights and characteristic loads. Force genuine position components at the null directions.","files":[{"path":"results/R2429-the-physical-wave-energy-must-decay-at-a-transverse-parabolic-arc-at-finite-cubic-price.md","body":"# R2429. The physical wave energy must decay at a transverse parabolic arc at finite cubic price\n\nLet a smooth parabolic arc of an immersed surface have $dK\\ne0$, rank-one second form, and kernel transverse to the arc. On its negative-curvature side choose an ordinary material chart $(x,y)$, with the arc $x=0$ and the saddle at $x>0$. Let two R2238 waves have fixed wavelength parameter $h>0$, bounded physical amplitude roots $r_i=hA_i$, and a uniform positive margin in the inverse-phase Jacobian in the normalized asymptotic coordinates below. Suppose the magnitudes of the R2413 cubic tent numerators, multiplied by $h^3$ and divided by the actual dual stress norms for a smooth positive reference metric, are at most $\\epsilon$. Locally up to the arc,\n$$\n |r_1|+|r_2| \\ \\le\\ C\\,{\\epsilon\\over h^2}\\sqrt{x}.\n$$\nThe constant is local and depends on the smooth geometry, reference metric and fold margin. In the chosen chart the ideal wave tensor is therefore $O(\\epsilon^2 x/h^4)$. A vanishing price forces both roots to vanish on each incoming characteristic. These are statements about the cubic price; a conclusion for the exact odd Gram requires the fifth-order allowance of R2413.\n\n**Coordinates at the arc.** Transversality of the null line to $x=0$ gives a nonzero $dy^2$ coefficient in the second form. Since $K$ vanishes simply, after restricting the chart we may write the form as\n$$\n c(x,y)\\big[(dy-a(x,y)\\,dx)^2-x\\,d(x,y)\\,dx^2\\big],\n \\qquad |c|\\ge c_0>0,\\quad d\\ge d_0>0 .\n$$\nOn a small strip take $u,v$ to be the entering $y$-labels at $x=0$ of the respective real flows $dy/dx=a\\pm\\sqrt{xd}$. These ordinary differential equations are uniformly Lipschitz in $y$ up to the edge. Their label derivatives $u_y,v_y$ are bounded above and away from zero by the scalar variational equation. We have $du=u_y(dy-(a+\\sqrt{xd})dx)$ and the analogous formula for $dv$ with the other sign. In this chart the mixed coefficient of the second form is $b=c/(2u_yv_y)$. It stays bounded away from zero and infinity. The physical covectors $du,dv$ have bounded length and coalesce at the edge. The coordinate tangent vectors of $(u,v)$ have length $O(x^{-1/2})$; in particular all components of the reference metric in these coordinates are $O(x^{-1})$.\n\n**Transport budget.** Along $u=\\text{constant}$ one has $|dv/dx|=2\\sqrt{xd}\\,v_y=O(\\sqrt{x})$, while $|K|\\asymp x$. R2413 bounds the dual stress norm $M$ by $C/x$, since its line and area costs are each bounded by a constant times the largest reference metric component under the assumed Jacobian margin and bounded amplitudes. Consequently the R2417 weighted length from the edge to $x$ satisfies\n$$\n \\int M\\, {|K|^{1/4}\\over |b|}\\,|dv|\n \\le C\\int_0^x s^{-1/4}\\,ds \\le C' x^{3/4}.\n$$\nThe transported scalar $|K|^{1/4}r_1$ tends to zero at the edge by boundedness of $r_1$. Integrate the R2378 curvature-weighted derivative formula, or R2417, from $0$ to $x$. Division by $|K|^{1/4}$ proves the estimate. Exchange the two labels for $r_2$.\n\nThe exponent is sharp for these two scalar prices. On the genuine graph $F(x,y)=(x,y,y^2/2-x^3/6)$ one can take $u=y-2x^{3/2}/3,\\ v=y+2x^{3/2}/3$. For $r_i$ a fixed multiple of $\\sqrt{x}$, $\\partial_v(|K|^{1/4}r_1)=O(x^{-3/4})$ along $u=\\text{constant}$. Its cubic numerator is $O(h^2 x^{-1})$, and the singular line of the R2413 stress has dual cost at least $G_{22}\\asymp x^{-1}$ for a smooth uniformly positive reference metric. The normalized cubic price stays bounded. The same applies on the second characteristic; no smooth extension of this particular oscillatory position through $x=0$ is asserted.\n\n**An invariant material test at the exact edge.** At a parabolic point let $\\nu$ span the second-form kernel. The limiting characteristic covectors annihilate $\\nu$; their squares and the second form are all multiples of the same rank-one tensor. For any symmetric residual $E$ their joint best spectral fit, allowing an arbitrary signed normal height, has error exactly\n$$\n { \\sqrt{(E\\nu)^T G^{-1}(E\\nu)} \\over \\sqrt{\\nu^TG\\nu}} .\n$$\nIn a $G$-orthonormal frame with first vector $\\nu/|\\nu|_G$, these changes affect only the lower-right entry of $E$. Its norm is bounded below by that of the fixed first column. Choosing the remaining diagonal entry as the negative of the first attains equality. Apply this to $E=g_t-g_0$ to price the two residual components which require a genuine material position correction at that parabolic point.\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
