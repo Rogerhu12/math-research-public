@@ -27,3 +27,5 @@
 - [R2634](results/R2634-tripled-native-knots-through-all-thirteen-fine-positions.md) 固定 B 的十三钟峰值和均方根均下降，十钟的两套错位网格低于 1e−11，剩 .916、.972 和 1。
 
 - [R2272](results/R2272-two-consecutive-strict-refinements-over-the-same-continuous-early-shoulder.md) 同一早期闭时间段全肩三层误差区间不相交，连续两次严格下降。
+
+- [R2606](results/R2606-a-third-nested-time-grid-with-sixty-two-positive-clocks.md) 固定 B 三级加密到 62 个正钟，最大实测谱差 1.885540→.441836→.307720 ppb。31/48 暴露新的均方根峰。

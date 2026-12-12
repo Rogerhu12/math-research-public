@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: fd9a5edf2c8a5575ca40e7d453a5a9738af81715
+Latest README comparison: 504a87762739c908ac6662106594cf6ca069f481
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/06a56c77b90d072cd06014da3e4bbfc22dad474b/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -53,3 +53,5 @@ Latest README comparison: fd9a5edf2c8a5575ca40e7d453a5a9738af81715
 [R2634](results/R2634-tripled-native-knots-through-all-thirteen-fine-positions.md) 固定 B 的十三钟峰值和均方根均下降，十钟的两套错位网格低于 1e−11，剩 .916、.972 和 1。
 
 [R2272](results/R2272-two-consecutive-strict-refinements-over-the-same-continuous-early-shoulder.md) 同一早期闭时间段全肩三层误差区间不相交，连续两次严格下降。
+
+[R2606](results/R2606-a-third-nested-time-grid-with-sixty-two-positive-clocks.md) 固定 B 三级加密到 62 个正钟，最大实测谱差 1.885540→.441836→.307720 ppb。31/48 暴露新的均方根峰。
