@@ -24,72 +24,11 @@
 
 ## 2　当前身份与实际目录
 
-对象|当前精确值
--|-
-outer schema|public-live128-direct-loop-source-composition-request-v1
-current full request schema|public-live128-direct-loop-source-original-full112-FD-fullDN-request-v1
-request_number|252
-namespace|visible-live128-direct-loop-source252
-plan schema|R605-direct-loop-source-complete-source-plan-v1
-来源准备record schema|R604-direct-R583-original248-complete-source-preparation-v1
-来源necessary schema|上项加-necessary-v1
-science reader schema|R605-live128-direct-loop-source-original-full112-necessary-v1
-来源准备目录|RUNNER_TEMP/request252-source-preparation
-完整当前request|上目录/current-request252.json
-来源record / map|上目录/source-views.json / complete-source-map.json
-完整原R583绑定|上目录/R583/source-binding.json
-实际桥接回执|上目录/R583/bridge-receipt.json
-
-来源准备schema精确使用R604已声明的新作用域；它不表示request_number变成604。真正科学namespace与全部252角色独立。原248准备仍在其真实request248-source-preparation目录，作为本job来源祖先；不沿用其科学namespace。
-
-HERE必须等于GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations，VISIBLE_COMPUTATIONS指同处。当前生成源和原科学callee使用这个真实目录。原恢复源/topic输入路径仍各有独立真实来源，不能把临时科学input说成checkout代码。
-
-公开小outer本身不装完整旧source大字典；它绑定原248完整生成过程。完整current252 request在实际job内根据实际父文件形成，其bytes/SHA由source-views.json、GITHUB_ENV与GITHUB_OUTPUT传递，运行/读回/清理都使用该真实新SHA。不能把小outer SHA当成完整currentrequest SHA。
+[Original interface specification, lines 26–48](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request252-direct-source-and-complete-necessary-interface.md?plain=1#L26-L48).
 
 ## 3　完整来源集合
 
-当前集合为471=368public+103generated。原248全部454保留；新增5public，两个原R583 includes与十个当前caller，共12generated。原91generated不删除或改字。新增public除当前generator外是：
-
-basename|B|SHA-256
--|-:|-
-root_20261116_loop_rounding_observation.hpp|4657|0bc58ed32c05efc5bd2833ef0f0faf61b1093db2676f7bc993198318b4acef9c
-root_20261116_loop_rounding_observation.py|22648|0b769cc0558758ce2415c0374c3286bb8433d377286259821e9e588e5550635e
-root_20261116_complete_six_layer_R583_source_relations.py|17338|2a7c44446089d2136c096ffca73b8870a5b062f49f725515f5bafcb3fd40a77f
-root_20261116_R583_direct_source_bridge_and_complete_ancestry.py|25170|95ed33dfce8d335a7a1881c8d0ab5f5bce07345707d2bddf38f14a8f5b4599e5
-
-R583原六参数plans作为明确source metadata完整绑定；它们不混作Python源码。原完整source集合、generated集合、输出顺序和literal替换计数都在当前plan及实际receipt内。
-
-原R583输出|basename|B|SHA-256
--|-|-:|-
-primal|root_20261116_loop_rounding_observation_primal128.cpp|28149|dc8a2394379d6d8ca4187aff2979b5a31b17d07af39e5b566224bab26eeebe76
-trace|root_20261116_loop_rounding_observation_trace128.cpp|36388|37e54b0483727dc1c579474239764b1c2beca0af7f0dd64a04911ef5cdd0e4c0
-
-当前角色|真正生成basename|B|SHA-256
--|-|-:|-
-owner|geometry_20261116_live128_direct_loop_source_same_call_owner.py|27047|ed7ac3861aff9597782526eb9bf8ac66e77d0d2901f612e4f134f86e7eb832aa
-system|exact_20261116_live128_direct_loop_source_current576_system.py|29059|cdbd471cf3b2362c1a49f6fc53a3ce25a3982924cc802a9c01a72c11f7e2bfde
-qr|exact_20261116_live128_direct_loop_source_current576_chain_qr.py|21849|f0b6b3857fab3e1f8dc6823b8c1224d834a85c1d7a683aacf4d180f5aa084fd3
-pipeline|geometry_20261116_live128_direct_loop_source_call_pipeline.py|43247|bd5ecca53f416e097d0a0b2573f17207f9e57be73c7a2c4de3322137310af38b
-call|geometry_20261116_live128_direct_loop_source_current_call.mjs|45423|d8d1fd026fd029bb8b052fc20a908fadcccd42ee90067ca618bd58170b978555
-worker|geometry_20261116_live128_direct_loop_source_worker.mjs|8318|bbd7ece36f5376143351e707f058d809f8dbc2a3c023898fff01b2f1eab5da76
-client|geometry_20261116_live128_direct_loop_source_tail_client.py|41832|3fd866d310f1bd66c159e26555d61607814fb3cc8ed827ce234e624fbff828f9
-fulldn|geometry_20261116_live128_direct_loop_source_original_full_dn.py|48115|2114e16548191ca5ca880c40332f52042281409da9717c301e33ae0984317e2f
-runner|geometry_20261116_live128_direct_loop_source_owned_run.py|39316|8737ac36d1370dff549d7ac8ed9e454e3a40c8b58f30455e497f40c78322c881
-reader|root_20261116_live128_direct_loop_source_necessary.py|67199|962177319479bf78133358e0d71f47aa0fdbaebc385956913f3a22c4185e36de
-
-十角色依次产生。完整literal plan引用真实248/其祖先baselines，并验证before精确次数；生成输出写入实际HERE后再核完整bytes/SHA。它不是只替换报告名称。owner、system、QR、pipeline、call、worker、client、fullDN、runner、reader中相关路径/固定SHA/import/argv/schema全部真实级联。
-
-五祖先plans：
-
-角色|路径|B|SHA-256
--|-|-:|-
-synthesis|notes/R572-exact-root-synthesis-products-complete-source-plan.json|14796|25e8a39b5c8beaaa0b8b049d79f0e5d278622aa4f62e156fcd50cfceb50f1a64
-product|notes/R564-exact-lifted-factor-product-complete-source-plan.json|13514|cd4c90cbfc9e48acdd06a692885121627355df477955104981713d248cafca4a
-average|notes/R561-normal-dyadic-average-complete-source-plan.json|13708|5667d987ea5b7387bb0c4f6c61d86cd9ea94035299da91d3c7889fb1cde5f5a7
-reuse|notes/R550-accepted-root-evaluation-complete-source-plan.json|12303|14b5c02071359276be2988dc273d6864df3d61e728df10df5b1bddc498134457
-word|notes/R535-native-root-finite-words-complete-source-plan.json|10232|f3b7900f0e670441404c707dce2144241ee9b72581c5999dd8ce95b91764607b
-
-当前R583plan本身为notes/R583-loop-rounding-observation-complete-source-plan.json，24218B/9e1ac431926c76e0e77858695e2d1772e07eb58dcaba1211f2c9eca7328af0f1。实际安装只调用一次R583 installer；R572→R564→R561→R550→R535只形成来源，不逐层重复安装。完整24依赖和编译结果必须保留原实际receipt。
+[Original interface specification, lines 50–93](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request252-direct-source-and-complete-necessary-interface.md?plain=1#L50-L93).
 
 ## 4　真实 source-only CLI 与原完整返回
 
@@ -120,13 +59,7 @@ source-views.json逐阶段记录parent_child、R583_child、R583命令、完整B
 
 ## 5　完整当前request如何形成
 
-generator以本job实际current248为输入，保原科学字段和原454映射，另插入当前来源/执行角色、source maps、R583完整合同、R605_direct_source_bridge及R605_loop_rounding_observation。必要reader仍返回这些真实合同。
-
-继承的原资源策略是R593明确6000→12000那一次变化；252没有新增资源整数变化。parent完整request的科学字段保JSON类型和值，不在新outer中重抄成另一个有潜在差异的科学配方。
-
-source_contract要求实际471。public部分为368，generated103；工作流核currentrequest/map/record身份、全部source SHA和两README，再执行原Python compile与Node --check。此处是实际Actions原语法步骤，不在作者环境运行或新增独立fixture。
-
-当前source准备失败时不会形成完整currentrequest/environment。后续原语法/恢复/科学按真实workflow跳过；always来源读回仍尽可能返回实际错误与未生成范围。当前science reader不存在时必须保真实缺失，不能让祖先reader冒252成功。
+[Original interface specification, lines 122–130](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request252-direct-source-and-complete-necessary-interface.md?plain=1#L122-L130).
 
 ## 6　保留的输入、有限问题与数组布局
 

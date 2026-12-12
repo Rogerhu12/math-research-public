@@ -25,21 +25,7 @@
 
 ## 2. 七个发布文件的最终身份
 
-路径相对于题目目录，唯一工作流路径相对于仓库根。接口本身的身份由发布交接清单给出，避免自引用 SHA。
-
-角色|路径|bytes|SHA256
--|-|-:|-
-composition|`computations/root_20261116_request220_sampling_refinement_composition.py`|47343|`f3e8ce8ebdfdd7df7f2ccd78da7c203f185de3f9c17403e0fb489e2f5cf18fca`
-owner|`computations/geometry_20261116_request220_owned_roles.py`|25670|`4afc01350bbaa239556f3b3edab6260b727e772df3b04351e357b0831149efc3`
-runner|`computations/geometry_20261116_request220_joint_refinement.py`|48824|`7dbc1dc3a52a812eef742e892601a539bd8908cf62179e0c68527f6a0b5af55b`
-reader|`computations/root_20261116_request220_refinement_necessary.py`|42493|`e887a1ced3906a4975d34815c12900a2b817318c02e9354db2e23883b7309a1c`
-plan|`notes/request220-complete-coast-base-native-source-plan.json`|66325|`14970cc2fea0f5245218ae0752e5659747a69d6d5a22d25252fe166a48c7a786`
-request|`notes/current-C-coast-base-zero-linear-gzip-incremental-M-refinement220-request.json`|99218|`f6ca63871733d3f5e48ef3eb8d540fc137806ceb1ae74cef01af6b21e25f3aba`
-workflow|`.github/workflows/visible-current-C-coast-base-zero-linear-gzip-incremental-M-refinement220.yml`|94508|`c1cb332dc9bd9b9b2c0b94b94477152c55d4448323dbd32f6b727142ae39524f`
-
-仓库为 Rogerhu12/math-research-public；题目为 topics/visible-flex-larger-amplitude。原218发布内容为 44f5f282f0154cce3e23fe873d3f220c5e39e9fe，实际218执行 head 为 0f101b697beb04db9bf6c225a488755e191f3a54。R507正式结论发表于 494cc311a431553e61ad44202985e2737c6e92a2。本次 request/workflow 不复用该实际 run。
-
-本次外层 schema 为 public-current-C-coast-base-zero-linear-gzip-incremental-M-refinement-and-displays-request-v1。内部仍真实执行明确派生的205子合同：其 schema public-actual202-accurate-ten450-closed-geometry-request-v1 和 request_number=205 是来源接口，不是把本次实际 run 改成旧205。派生请求全文有独立 bytes/SHA；所有原 GITHUB_RUN_ID、GITHUB_SHA 与同 job 收据都是本次真实值。
+[Original interface specification, lines 27–43](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request220-explicit-coast-base-complete-chain-interface.md?plain=1#L27-L43).
 
 ## 3. R503 新初点的准确含义
 
@@ -82,17 +68,7 @@ R449/R481已经区分 factory requested_parameter_domain 所覆盖的控制范�
 
 ### 3.3 新 schema 与同 job 绑定
 
-candidate adapter：R503-actual202-explicit-coast-base-new-accurate-ten-candidate-adapter-v1。
-
-recipe：R503-explicit-actual202-coast-base-accurate-ten-joint-full453-to-frozen450-recipe-v1。
-
-driver：R503-actual202-coast-base-accurate-ten-joint-full453-to-frozen450-physical-DN-v1。
-
-launcher：R503-actual202-coast-base-ten-full453-frozen450-owned-process-launch-v1。
-
-actual202220 是本次明确来源 kind。旧输入 schema、内部205 deadline 和原算法家族名称可以按来源合同保留；实际 candidate/driver/launcher/source receipt 必须是上面新的 tuple。当前 launcher 对 candidate.schema 的断言已经跟随实际 adapter，继承218对未刊旧断口的修复，不再拿 R449 或 R496 名义 schema 冒充 R503。
-
-prepare 写 actual202-coast-base-accurate-ten-model-recipe.json；binding 在真实 sampler/config 形成后写 actual202-coast-base-ten-full453-frozen450-recipe.json。显式 sampling reserve=3600 在 recipe 哈希形成前绑定，不能在 bind 后静默改 recipe。原 cut_radius 取原结构模板的准确字面；72c所需九字段完整，不借新初点删掉原 cut 责任。
+[Original interface specification, lines 84–96](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request220-explicit-coast-base-complete-chain-interface.md?plain=1#L84-L96).
 
 ## 4. 来源图、实际目录与六次生成
 
@@ -117,27 +93,11 @@ R498/R499 的218组合|51|source-views-gzip218/result.json|完整压缩存储/�
 
 ### 4.2 HERE 与执行来源
 
-实际源码目录是本 job 的 GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations。所有新 view 与它们的实际 driver、profile、checkpoint、client 都在同一个真实目录，cfg.computations 与 driver HERE 保持一致。原输入库/78原源仍由原协议恢复，不能用半份私有 import 树或未绑定 sys.path 绕过缺依赖。
-
-新计划由已发表 R496 generator 的原完整字节执行。原 R503 preview generator 要求 RUNNER_TEMP；本次不调用它，也不假称它在 GITHUB_WORKSPACE 通过。实际 R496 generator 的文字生成合同、当前工作树目录、源文件身份和结果路径明确记录。
-
-三个公开 plan 的临时副本先在原 namespace 绝对起点之后写到 actual computations，再按六层真实生成。已存在的旧科学源不覆盖；每层完整源身份、替换次数、实际输出全SHA仍核。若源生成不完整，不产生伪造的完整 receipt，也不启动对应科学层。
+[Original interface specification, lines 119–125](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request220-explicit-coast-base-complete-chain-interface.md?plain=1#L119-L125).
 
 ### 4.3 新定义和后级 loader 的关键身份
 
-下面列出真正跨来源边界的输出；完整46件与六个未改角色由新计划及 request.native_registration.current_roles 定义。表中的文件不是新增 Git全文文件。
-
-<!-- ended-admin-table 0 -->
-25 行行政来源身份与完整原计划共用：[request220-complete-coast-base-native-source-plan.json](request220-complete-coast-base-native-source-plan.json)、[request218-complete-gzip-native-source-plan.json](request218-complete-gzip-native-source-plan.json)；[逐字恢复原表及全文](../scripts/restore_ended_admin_markdown_tables.mjs)。
-
-六个完整复用实际218字节的当前角色如下。它们仍实际绑定并位于 current graph 内，而不是与两个失效历史 owner 混在一起：
-
-<!-- ended-admin-table 1 -->
-6 行行政来源身份与完整原计划共用：[request220-complete-coast-base-native-source-plan.json](request220-complete-coast-base-native-source-plan.json)、[request218-complete-gzip-native-source-plan.json](request218-complete-gzip-native-source-plan.json)；[逐字恢复原表及全文](../scripts/restore_ended_admin_markdown_tables.mjs)。
-
-首 phase checkpoint 沿原43f动态 writer，实际 driver_source 是本次 b754fc53…；same-far phase 沿 bf7d writer，实际当前driver为1c475d15…；union-M 使用真正新0c2a3f1b… writer和5720889d… driver。实际native source closure、config、完整十词/数组与当前来源均逐层传递，schema相同本身不能授权旧loader吞入新client。
-
-原 R496 已修的 same-far joint legacy/hook硬SHA连接继续在本次真实级联内；不将原未到该点的214/216等run失败归于这条源码发现。
+[Original interface specification, lines 127–141](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request220-explicit-coast-base-complete-chain-interface.md?plain=1#L127-L141).
 
 ## 5. R507 的精确修复与历史字节范围
 
@@ -279,33 +239,15 @@ initialize在唯一原clock内登记原owner和plan副本；materialize依六层
 
 ### 10.2 实际路径与后级字段
 
-首phase真launch/result、actual_final_checkpoint与directory字段保持原实际API。首闭面输出在 base/closed-postsolve/ 下，原五角色目录分别存在时才可消费。first shared为 shared_field/result.json，atlas为 original_cuff_atlas/original-cuff-target-atlas.json。
-
-新runner结果为 base/refinement220/result.json。后级实际几何在 base/refinement220/level1-geometry 与 level2-geometry 下，仍各有上述shared/atlas相对路径。field_input带真实family、directory/resultSHA、checkpoint目录、cuffreceipt与currentCreceipt；level0、level1、level2各自源家族分别声明，不能用“当前场”一词抹掉来源差异。
-
-M source/recipe/schema、same-far resolution、原112 config与actual parent CP都由真实role输入传入。后续几何持有actual first shared/A/B；需B的测量如无B，返回明确未付，不以推断材料记录伪造齐备。
+[Original interface specification, lines 281–287](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request220-explicit-coast-base-complete-chain-interface.md?plain=1#L281-L287).
 
 ### 10.3 当前 source tuple 给独立后继
 
-未来若把本次完整链作字节子合同，应固定本次request/workflow全文和实际run/source，另立同job当前角色，不复写本次已刊代码。首来源kind为actual202220，driver/launcher/policy/post等取第4节最终identity；原deadline仍request205-owned-job-science-deadline-v1且必须绑定真实原receipt。
-
-union当前cut/target/shared/material/metric/evidence不是原R464旧SHA：分别使用第4节 union_cut、union_prefix、union_shared、union_material、union_metric、evidence的真实新文件。首original112和same-far数学loader未因新初点擅换公式，实际driver/native/CP来源仍新登记。未经显式来源组合的R489/R495/R500/R504后继不能凭family字符串冒已支持本次，且本文件不宣称这些新same-C角色已调用。
+[Original interface specification, lines 289–293](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request220-explicit-coast-base-complete-chain-interface.md?plain=1#L289-L293).
 
 ## 11. 必要读回、原错误及 quiet/cleanup
 
-原205七类必要读回保留，新增本次独立refinement和composition必要body。各reader只对实际当前文件按其原选择规则读，不把缺失文件补为null success，也不把producer硬编码说明当实际事件证据。R507已经表明report的概括句可能出现而其body缺失；本次必须以真实frame/identity/文件状态判断。
-
-composition帧为 BEGIN_REQUEST220_SOURCE_COMPOSITION_NECESSARY / END_REQUEST220_SOURCE_COMPOSITION_NECESSARY，marker为request220-composition-readback-complete.json，schema为request220-original218-coast-base-zero-linear-gzip-refinement-composition-v1-readback-complete。单body上限90000 B。实际源组合超限仍按该程序真实异常处理，不保证未来一定低于上限，不用拆包/编码传大表规避。
-
-R499规则帧仍是原BEGIN/END_REQUEST205_NECESSARY_RULE_RESOURCE_SUMMARY，marker仍rule-readback-complete.json及其原schema。新body按R499固定files/resources列与准确共享地图表示，保缺失/null/原数字词、类型、负零、地址顺序和所有已选字段。原90K超限70与原错误范围保留；raw不能因reader没生成而被当成已读空文件。
-
-rules necessary和composition necessary分别为独立always步骤，规则读回70不使composition未调用。新refinement reader保所有实际solve/geometry/held/evidence/display/rule/资源错误及原未访地址、真实source输入与outputs身份。内部大表仍只临时，必要选择不等于root逐值读全部矩阵。源identity完整也不等于数值或严格准确证据完整。
-
-新reader最后cleanup仍同时要求C、CUT、CONSTRUCTION、FAR、BVP、RULES、CLOSED、REFINEMENT、COMPOSITION九范围的真实收据满足原条件，以及当前同run/source的实际PID/startticks/pgid/sid和nested sessions全部quiet。父共享runner group不要求空；只能处理本job确有归属的子树，unknown不得当quiet。
-
-任何必要body超限、实际错误、marker缺失或未知进程归属都保raw并skip cleanup，直至runner销毁；不能写“cleanup step success”就推所有原raw已删。没有artifact、Release、Git原科学raw或分片大stdout。只有当前所有实际消费者与必要读回结束、真实quiet满足，才按原目录白名单清理。
-
-所有新增读回同用原2700余量，不因三个level产生三次新余量。原大科学stderr限额与错误选择没有因未来容量预测放宽；实际字节超限要如实报告。
+[Original interface specification, lines 295–309](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request220-explicit-coast-base-complete-chain-interface.md?plain=1#L295-L309).
 
 ## 12. 条件来源命题与未付范围
 

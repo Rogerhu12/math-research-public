@@ -14,38 +14,7 @@
 
 ## 2. 发布件、基线和来源集合
 
-以下五件为实际运行/接线文本，加本接口共六件发布。前三个JSON/Python和request放题目 `computations/`；workflow放仓库 `.github/workflows/`；本接口放题目 `notes/`。所有单件小于100KB。临时 `publication-files.json` 仅交接身份表，不要求刊Git；展开的21份源码仅在Actions临时目录生成，本地review文本也不刊Git。
-
-文件|bytes|SHA256
--|-:|-
-`root_20261116_zero_eliding_contracted_source_views.py`|19034|`846a5d0cad1b17edb43333e6e7e77076ccf2024c6a1168ab828c82889344ef40`
-`request211-zero-eliding-contracted-source-plan.json`|81398|`4d19708494cf1f33b8fcbe47053769b9fe7653d6cc33624a7e3126db77787fda`
-`actual119-batch3-zero-eliding-contracted-trace211-lambda0p001-recipe.json`|18761|`1a949e873bfb4ef8e4cc87a132911c023e5ba8318c8979a45ef2f3218d9e29a7`
-`public-six-control-zero-eliding-contracted-trace-r273-request.json`|80994|`5985662c19540f55c9bf1d2137ebc568db9d70bd026ffddd4bc89f0d0112a4ed`
-`visible-larger-public-six-control-zero-eliding-contracted-trace-r273.yml`|40779|`f41620174215096ab1c1ecb1ee2dd801fafa6eee3040147bc3848b5396fcf7f0`
-
-固定原210五运行件：generator15871/d07ec010、plan35215/bc167385、recipe13544/67d7db28、request67622/5b6e8787、workflow37506/818a97f7。完整旧字节保在本次独立交付的 `baselines/`；差异始终对这些固定字节，不以R472之后只改叙述的210接口替换旧科学基线。原210发表时接口25628/577f8fec仅作历史；其后 root 将“声明集合不自动等于递归导入闭包”的文字更正，不改变本次固定差异基线。
-
-来源集合按真实角色分开：
-
-集合|项数|本请求如何取得
--|-:|-
-原210公共源|143|全部原SHA逐项保留，真实公开工作树读取后复制
-新增R474两源|2|已刊原字节，直接复制，不生成视图
-本次新generator|1|公开新源，自身份核对后复制
-原缺失递归依赖|1|原6817B源码，原字节复制并进入当前full112 PINS
-原210历史视图|11|按原208公共base和原210字面计划重新生成，不向Git读取不存在的展开文件
-当前211视图|10|仍从原208公共base，按完整组合计划生成新名称和新SHA
-合计|168|147公共＋21临时生成；互斥且并集恰等request.source_sha256
-
-原208的140项、原195的127项、原145的115项及原210的154项都按原SHA保留；旧entry/client/hook/reader作为历史来源，不作为当前执行入口。新14项是4项公共源和10项生成视图；其中缺失模块早已公开，仅是本请求新纳入执行来源。
-
-R474发表提交为 `9ff15fddedfa1be31f9e486b225c4a64c9f6e7fd`。实际直接复制的两件为：
-
-- `geometry_20261116_finite_trace_zero_coefficient_linear.mjs`，4832B，`eb487b2dff111d0af543a722c0882d28f7408eeb61e4e25559cef147d2e16e02`；
-- `geometry_20261116_original64_zero_eliding_finite_trace_flow.mjs`，9510B，`1a5ce3f7b2af7016b2752af1654be68d1d708c3b4cc6660fbec33bb468f09ae1`。
-
-R471 variation `d4f2f32b61c084a67615ebb26b88b62c7d18de06056f09f5f68f86efa0f143e0`、零非线性flux helper `e6ce93089c0ee03324fbaeb86ced15b1852b3ad498b322c4adfd959d7c869fde`、R466 contraction helper `2592a0a56433ca0bdd0d2f28b5a8de2c580b00e4a4a60d2ccecdd7849104fe59` 完全不改。
+[Original interface specification, lines 16–49](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request211-zero-eliding-complete-trace-interface.md?plain=1#L16-L49).
 
 ## 3. R472缺失模块的真实递归来源与目录责任
 
@@ -175,45 +144,13 @@ science step / job|330 / 350分钟
 
 ## 7. 必要读回、九计数和未完成位置
 
-reader当前schema为 `request211-original64-zero-eliding-contracted-trace-r273-necessary-readback-v1`。它保持原所有必要H请求、原native scalar trace、试探表、原失效地址、R273整链摘要、FD/full-DN/audit门与异常，并追加R474实际线性统计。原R466和R471八计数不替换；新线性统计位于每engine `finiteTraceStatistics.linear_zero_elision`，原hook记录完整实际对象，新reader按实际原行提取。
-
-九个新增整数字段为：`calls_started`、`calls_completed`、`finite_input_calls`、`original_complete_loop_calls`、`actual_A_entries_checked`、`actual_used_T_entries_checked`、`zero_j_terms_skipped`、`scalar_products_skipped`、`retained_j_terms_completed`。reader只加总原整数字段；缺键/非整数字段进入missing scopes，不补造。两种actual fallback reason为 `actual-A-entry-nonfinite` 和 `actual-used-T-entry-nonfinite`。
-
-每个被记录engine还保实际first_stage/stage_count、完整小 `last_observation`、calls_started/completed与资格scope。last包括phase、已检查输入index、first_nonfinite_input、row、shape_index、j_action、j_completed、completed和inner columns是否逐项未记录。它不补全中断时未记录k，也不把循环已返回解释成输出有限。原fallback完整循环不插逐列计数；其current_inner_columns_not_individually_recorded保持诚实。
-
-原reader的 `small_original` 对小字典递归保原标量；列表仅在≤8且全为标量时直接保留，否则给原解析对象canonical身份与count。一般字符串保前1600B并附原全文身份，最外异常traceback选择2400B；因此本文不声称所有长错误全文都会进工具。已知原native错误位置/试探与accepted root更新/line decision等由原显式投影保必要正文。科学完整stdout/stderr、完整矩阵、trace、exact ledger和每次局部数组留Actions临时文件，不拆分、不编码来绕90KB。
-
-帧为：
-
-`BEGIN_REQUEST211_ZERO_ELIDING_CONTRACTED_TRACE_R273_NECESSARY_SUMMARY`
-
-及对应END。compute和report复用同一ASCII正文，SHA不含分隔LF；磁盘 `scalar-summary.json` 带末LF，marker按该实际磁盘文件另记身份。report只校验当前schema、bytes/SHA、90KB，不把job绿色改成native成功。
-
-超过90000B时，完整必要投影只保临时，返回小超限状态和原identity，summary_complete/transport_complete均false、return70；不输出部分试探却称完整，也不增limit。读取失败、科学partial和工程70在实际结论中分别处理。
+[Original interface specification, lines 177–193](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request211-zero-eliding-complete-trace-interface.md?plain=1#L177-L193).
 
 ## 8. 原进程归属、绝对钟和清理
 
-runner继续用实际新session启动唯一科学child，记录PID/PGID/SID/start_ticks；原尾worker由该实际子链创建。always reader先核真实wrapper/child归属，只处理已证自有进程，不杀共享runner组。PID复用、未知归属、读取异常或仍live均使必要读回不完整，保raw直到runner销毁。
-
-workflow仍在原rules runner中执行当前wrapper，记录原共享rules父的PID/start_ticks，不要求共享PGID空。读回后再次核child静止及rules父已退出/原身份，只有必要marker当前run/source/request/recipe/reader/summary全文身份一致且fresh quiet时，才删本namespace。科学失败若错误已完整必要读取且quiet，仍允许清理；传输失败或未知归属不主动清理。
-
-原逐correction的closed raw退休仍在真实delta验证、完整metadata记录之后，保持内存状态和返回delta；不声称全部correction大数组同时存在。原固定704387088B/次只是已知固定binary字段，排除可变JSON、整数ledger和失败临时，不构成空间保证。
-
-文件名和当前schema/marker/events/report均为211；原190/195/208/210等历史schema仍明确在provenance或旧全文里，不全局替换成当前身份。新source receipt真实关联private HERE。原规则README同步和已阅baseline按原workflow明确传递，未改原科学checkout。
+[Original interface specification, lines 195–203](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request211-zero-eliding-complete-trace-interface.md?plain=1#L195-L203).
 
 ## 9. 完整差异、交付与实际边界
 
-临时交付目录中：
+[Original interface specification, lines 205–219](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request211-zero-eliding-complete-trace-interface.md?plain=1#L205-L219).
 
-- `diffs/*.complete.diff`：generator、plan、recipe、request、workflow及当前每个view的全文差异；
-- `current-ten-generated-views-relative-to-210.complete.diff`：十个当前view相对对应原210视图的完整合并差异；
-- `generated-review-only/`：仅供文本阅读的21份展开源码，不是刊Git的输出；
-- `source-text-preservation.json`：旧154逐pin、历史11对象/原patch、输入/执行/r273/几何/原数学policy与旧字节一致的JSON/文本比对记录；
-- `public-source-evidence/` 和 `source-literal-reference-inventory.json`：固定b418源文与读过的字面引用清单，只是临时来源检查材料；
-- `publication-files.json`：六件待发布路径、bytes/SHA和小blob身份的临时交接清单。
-
-没有执行已交generator；本地只是以相同明确文本替换规则形成review文本并核完整输出身份。Actions才会在实际namespace、真实源树/实际GITHUB_RUN_ID/SHA下运行生成器及全部原科学。正常Actions已有的Python/JS/shell语法处理保留；没有为此新增本地compile或科学fixture。
-
-本接口与已刊[R473](../results/R473-zero-coefficient-elision-in-complete-finite-trace-linear-products.md)、[R474](../results/R474-finite-input-zero-coefficient-linear-implementation.md)、[R471](../results/R471-zero-nonlinear-split-flux-finite-trace-fast-path.md)、[R466](../results/R466-recorded-factor-contracted-finite-trace-implementation.md)分别承担来源、条件算术和实际实现边界。[R472](../results/R472-actual210-private-import-closure-failure-before-native.md)承担旧210已发生的启动事实；它不提供本次性能或接受证据。
-
-后续actual211预留R475，只能根据真正终态写结果：实际生成/导入错误、原数学拒绝、原资源停止、必要运输失败、已完成与未访的科学范围均须保留。本文没有未来run、当前新H或接受父，也没有新增比较/审计/验收门。

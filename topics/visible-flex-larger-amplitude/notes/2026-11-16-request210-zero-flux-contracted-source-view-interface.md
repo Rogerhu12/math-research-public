@@ -83,30 +83,7 @@ root_20261116_zero_flux_contracted_source_views.py
 
 ## 4. 真实路径与导入
 
-责任|实际路径/来源
--|-
-Git 与规则同步|原真实 `GITHUB_WORKSPACE`，从不改成临时源码目录
-公开源输入|`GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations`
-新实际模块目录|`RUNNER_TEMP/visible-original64-zero-flux-contracted-trace210/runtime-source-views/computations`
-新 request/recipe|该私有目录中的原字节副本
-78 原 source 恢复|原 `prepare_public_source(Path.cwd(), ...)` 明确收到真实仓库，输出独立 `original-public-source`
-原数学输入|原历史 commit 恢复到新 namespace 的 `mathematical-inputs`
-两冻结 ready|原真实文件恢复到新 namespace 的 `frozen-geometry-inputs`，经原环境变量显式传入
-Node 原 source root/topic|恢复的真实 `VISIBLE_FLEX_SOURCE_ROOT`/`VISIBLE_FLEX_SOURCE_TOPIC`，不指向生成源目录
-科学/规则/reader 导入|实际私有 `VISIBLE_COMPUTATIONS` 和相应 `PYTHONPATH`
-生成 receipt|`runtime-source-views/source-views.json`，完整 source/run/job 与 public/private 身份
-
-已逐文本检查的实际 caller 边界如下。
-
-原 3b8 rules runner 的仓库来源是 `GITHUB_WORKSPACE`；复制它不会把 Git 操作转到私有目录。原 public_resume 的函数明确接受 repo，工作流仍调用 `prepare_public_source(Path.cwd(),...)`，不调用依赖 `__file__.parents` 默认 repo 的旧 CLI。
-
-新 protocol base 有一个真实必要修正：原 `REPO = HERE.parents[2]` 在私有目录会指错，因此新视图显式使用 `Path(os.environ['GITHUB_WORKSPACE']).resolve()`。其 `public_asset` 的安全相对路径、原 Git 读取和完整身份规则不放宽。当前四输入、base config 和两 ready 仍按原合同显式给入。
-
-原 family/prepare/fullDN 的相邻源检查实际走它们自己的 `HERE`；声明的143份公开source已复制到同一私有目录；R472确认其中仍漏原physical response递归依赖，不能称完整可执行闭包。新 full112、client、hook、system、QR、height、loader 和 flow 都以新独立 basename 真正加载，不存在只在 receipt 上改来源名的转发。
-
-原 loader 的 sourceRoot/topic 仍是被恢复的原求根/分裂源码。它保留原 exact capacity/observer splice 和逆向恢复检查，随后明确导入新的私有 flow。新 hook 逐个核 loader/flow/variation/R466 helper/**R471 helper** 的实际 SHA。新 full/client 的真实 PINS 同样包含 R471 helper。
-
-新 reader 依赖标准库生成器模块。因此实际科学 PYRUN、规则父进程读回 PYRULEOWNER、清理 PYCLEAN 都显式使用私有 `PYTHONPATH`；reader 文件作为脚本运行时，其真实父目录也是该私有目录。未用公开模块假装私有 `__file__`，也未改任何既有 path 检查来绕过真实来源。
+[Original interface specification, lines 85–110](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request210-zero-flux-contracted-source-view-interface.md?plain=1#L85-L110).
 
 ## 5. 11 个实际生成视图
 
@@ -198,19 +175,7 @@ Node|heap6144
 
 ## 9. 原钟与执行顺序
 
-计算 job350分钟、science step330分钟、科学 wrapper18000秒保持原合同。生成/源码绑定/输入恢复是原科学启动前的源码准备；原 wrapper 一旦启动科学 child，使用同一绝对 monotonic deadline 向 finite root、R273 factor 和原 height path 传递，没有按 root/方向/FD 重启钟。R273 原末60秒传输余量不变。
-
-实际顺序：
-
-1. 正常 checkout/runtime 与新 private source views。
-2. 原源码闭包、原配方和正常 Actions 语法检查；原 Python AST/compile、Node `--check` 仅在公开 Actions 进行。
-3. 恢复原四数学输入、两 ready、78 原源。
-4. 原 3b8 规则同步 runner 调用实际新 private runner；原 README 同步、pull/rebase/变化停止逻辑保持。
-5. 新 runner 启动一个实际独占 process group 内的完整 full112 driver；原输入preflight、zeroH、正H/currentJ/R273/原试步、endpoint/FD/fullDN/final audit 依真实原控制流执行。
-6. always 必要 reader：先按原 PID/start/PGID/SID/boot 身份确认或停止本请求自己拥有的进程组，再读本次实际记录。
-7. 原规则父进程独立身份确认；完整必要 marker 与 fresh quiet 齐时才删除整 namespace，包含临时生成源码。
-
-18000秒是有限资源上限，不保证完整 zeroH、正H J、原32轮或所有 final责任可在本 run 内完成。预算终止是资源 partial，不能填成数学拒绝、完整 J 或 native success。新 R471 支路未测，不给加速比例或预算必成结论。
+[Original interface specification, lines 200–214](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request210-zero-flux-contracted-source-view-interface.md?plain=1#L200-L214).
 
 ## 10. 必要读回与新统计
 
@@ -230,14 +195,7 @@ Node|heap6144
 
 ## 11. 失败、未开始与清理边界
 
-需要明确区分四类事实：
-
-1. **源码生成失败。** 生成器只有全部成功才写完整 receipt。在此之前发生真实源缺失、计数、SHA、路径或I/O错误时，可能有临时部分文件，但不存在可声称完成的 receipt。Actions 该步真实 stderr/traceback 保持在原日志，后续正常依赖的科学步骤不启动。always reader可能尚无可执行的新私有 reader，不能据此声称生成过必要科学摘要。工作流专门记录 `source_view_generation_outcome`；非success时清理明确 `removed=false`、`complete_source_view_receipt_claimed=false`，保留临时 namespace 至 runner销毁。不会制造一个成功 source receipt、科学结果或旧run替代品。
-2. **R471资格false。** 这不是退出或新数学拒绝，实际执行原完整 angular loop。原false原因与计数照真实字段返回。
-3. **实际科学/资源失败。** 沿原 selected-root/noJ/R273/driver 的原错误和预算控制，所有未返回阶段保持未付；没有捕获错误后换算法重跑整段的额外机制。
-4. **读回/quiet失败。** 原 summary/marker 或实际拥有组静止未成立时不删仍活跃或未读raw，不把hash身份当内容完成。清理状态必须按本次原日志填写，本文不预填未来 `removed`。
-
-新生成器不创建科学 child，不新增独占进程组，也没有取代原 runner 的 group owner。生成失败时“保留直到runner销毁”是正常错误保留规则，不是声称有可跨job续接的状态。下一实验仍须重新生成原输入和当前场。
+[Original interface specification, lines 232–241](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request210-zero-flux-contracted-source-view-interface.md?plain=1#L232-L241).
 
 ## 12. 来源条件与本地完成范围
 

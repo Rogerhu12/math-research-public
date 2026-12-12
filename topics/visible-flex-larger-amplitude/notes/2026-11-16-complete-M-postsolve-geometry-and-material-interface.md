@@ -16,41 +16,7 @@ R442 的20运行件已经原字节刊于22a454e3a4705fef552a1938beef655a8bd1ac53
 
 ## 2. 完整发布表
 
-以下12件发布到 topics/visible-flex-larger-amplitude/computations/；完整当前字节均在独立工作目录 current-C-modes-postsolve-R451。
-
-角色|文件|bytes|SHA256
--|-|-:|-
-prefixMetric|geometry_20261116_continuous_ten_M_prefix_metric.py|32797|56a3a9fed5b52130199e0fd6d6d6d72d6d12a82fbbf9c248e77608e8bfd056be
-atlas|geometry_20261116_current_C_M_original_cuff_atlas.py|29387|97e4a49f0a9913094dec5f78b173437028f553a5bf0aa36f0b0b9d53929a9621
-cut|geometry_20261116_current_C_M_accurate_cut_patch.py|26078|747b9d1f77b307529aeb65e3ad31e831b9f54238916bcae23fa578efd6a76492
-cap|geometry_20261116_current_C_M_fixed_cap_balls.py|23637|21f755aad5bb5616356005f575db76c1a6826b3a33197a14e1d6910aa069984a
-metric|geometry_20261116_current_C_M_live_query_complete_metric.py|55048|fc35c6408aacbf2131a89fbac37ca4ae98c1665d9fbdc4ba78a50a43ca7f3a47
-reach|geometry_20261116_current_C_M_complete_reach_cover.py|60459|e69cf21c3800c8ca8b145ac0ea89233ed59571a6c51ca02a7078211b2d254210
-block|geometry_20261116_current_C_M_complete_block_reach_cover.py|45618|1915bc51508f2a2f8028594a8808fdeb902ea88782a161d94dae14da6b41340e
-held|geometry_20261116_current_C_M_held_and_rigidity_inputs.py|53783|9c5615bbf8f0c895d75b84d7aed0f4297a10c3b0b624336d93bb37b150715c51
-material|geometry_20261116_current_C_M_common_material_phase.py|35335|db7df14743f1f91dc507918e1676ee8198227a8f28c60d25fc55c83993af7fb7
-postsolve|geometry_20261116_current_C_M_postsolve_geometry.py|61527|c5aeb8ba8cfd1aebeeaf4f0305006398fedbc3de868f9e74a78135129d548642
-postHeld|geometry_20261116_current_C_M_postsolve_held.py|43979|0020018c238f18f5afc9b9ac343d50b053a052bcc752d362e7f1bc1cd8b70647
-reader|root_20261116_current_C_M_postsolve_necessary.py|27197|e48b7b2626d478efb1e591db462a49bbc5b50573547ced0ce6bd122b8d4445da
-
-下表是每份完整 diff 的实际原基线。prefixMetric 的旧源在 R441 中仍保持 R400 字节；atlas至held 是已刊 R441；postsolve/postHeld/reader 是已刊 R448；material 是已刊 R447。没有以未发表草稿为基线。
-
-角色|原文件|bytes|SHA256
--|-|-:|-
-prefixMetric|geometry_20261115_continuous_ten_frozen450_prefix_metric.py|32761|011ca7db8f0f2d18450f6d85495209b79315d9c9a4fd2c3a066ada957b07de84
-atlas|geometry_20261116_current_C_resolution_original_cuff_atlas.py|29116|d0b03a367f3ece13b06949d5218a992e6ee3e9a41364499070d3f5f475a150a0
-cut|geometry_20261116_current_C_resolution_accurate_cut_patch.py|26070|8811f89c7395bb4aed1adabe6c6825c801e1e41a9d80d416b0a4746596ae9a52
-cap|geometry_20261116_current_C_resolution_fixed_cap_balls.py|23665|ca53bdc5c0cdd5764065301f0edb1259d083fdffa9f3d767a5a38b4a7cafe364
-metric|geometry_20261116_current_C_resolution_live_query_complete_metric.py|55053|fd263af28a7d55a7246a49283d367e420786f48f16556dd5a7d61406b1c8459b
-reach|geometry_20261116_current_C_resolution_complete_reach_cover.py|60452|745b245eddd27c10522012756a33bd842b3883d918845de49cc2cdacbeed1a05
-block|geometry_20261116_current_C_resolution_complete_block_reach_cover.py|45582|f27556bcfbeb72ac3ad7142bbc5089e1168fdc7966fe91757e1a201b7dbfe957
-held|geometry_20261116_current_C_resolution_held_and_rigidity_inputs.py|53737|144da57a9d55547fa3b85ccb43c0f4261db2e2dcb41e91094c8d3a16c9b7d7b1
-material|geometry_20261116_current_C_common_material_phase.py|31871|305eaf50958788caa2a7d0174f361cb08d3cf47e08fd3a7c3f9b9c44292a4ab8
-postsolve|geometry_20261116_current_C_radial_resolution450_postsolve_geometry.py|57405|64086e8dc283507442ab519f7fa139b748259948d2e9c5a419227363b33c67b8
-postHeld|geometry_20261116_current_C_radial_resolution450_postsolve_held.py|43989|8ffa2e6fe2f9e30f5c4aada0f9adcbb9af2e28152e0ce019291bda5bffffbbcb
-reader|root_20261116_current_C_radial_resolution450_postsolve_necessary.py|27246|a087f6b4fe1ace727c2867eab5d34a8915fec1a007996bb96ced8392d289c71f
-
-每件都有 role-complete-baseline.diff。manifest 记录完整原/新 bytes/SHA、公路径、本地路径及 diff 身份；这些比较文件只是可重得的临时工作材料，不要求入 Git，也不成为运行或数学门。
+[Original interface specification, lines 18–54](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-complete-M-postsolve-geometry-and-material-interface.md?plain=1#L18-L54).
 
 ## 3. 哪些数学本来通用，哪些确实改维度
 
@@ -122,22 +88,7 @@ current/fixed target、actual_resolution、全部10字、数组及native/final a
 
 ### 5.1 原 clock 和 resource 字段
 
-resources精确提供：
-
-- free_bytes_reserve；
-- node_heap_mib；
-- child_shutdown_reserve_seconds；
-- stage_budgets_seconds，键恰为 radial_replay、original_cuff_atlas、shared_field、metric、reach，每项显式正资源秒。
-
-原deadline schema可且只可为真实origin对应的 request193-owned-job-science-deadline-v1 或 request203-owned-job-science-deadline-v1。schema/source/recipe/bytes/SHA/run/commit一起核；science_seconds_from_namespace=18900、readback_reserve_seconds=2700保原来源。每子阶段按当时剩余时间和shutdown reserve裁剪，资源未付保未开始原因；没有为新M重新开18900秒。
-
-radial命令继续使用原capacity loader07d45b95。仅在这个真实子进程环境显式写：
-
-    VISIBLE_FLEX_SOURCE_TOPIC = actual source_topic
-    VISIBLE_FLEX_TAIL_MODE_CAPACITY = actual checkpoint M
-    VISIBLE_FLEX_TAIL_CAPACITY_RECORD = this geometry output/radial-capacity-record.json
-
-这个差异解决新M调用不能继承原origin的112容量。元数据保存 actual_radial_capacity_binding 和返回后的 actual_radial_capacity_receipt；reader把它们原样作为必要生命周期字段返回。N/steps不在此回退到旧值。
+[Original interface specification, lines 124–141](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-complete-M-postsolve-geometry-and-material-interface.md?plain=1#L124-L141).
 
 ### 5.2 construction 与真实首闭面
 
@@ -191,26 +142,7 @@ new_cut还会建立独立准确field identity和准确target成员；旧数值na
 
 ## 7. 必要 reader 和临时数据责任
 
-主reader：
-
-    python root_20261116_current_C_M_postsolve_necessary.py \
-      --directory ACTUAL_POSTSOLVE_DIRECTORY \
-      --out ACTUAL_NECESSARY_JSON
-
-结果schema：
-
-    R451-current-C-complete-M-block-postsolve-one-necessary-conclusion-v1
-
-唯一frame：
-
-    BEGIN_CURRENT_C_TEN_FROZEN_M_BLOCK_POSTSOLVE_NECESSARY
-    END_CURRENT_C_TEN_FROZEN_M_BLOCK_POSTSOLVE_NECESSARY
-
-它只读标准库JSON/实际metadata，不导入科学或重新算数值。必须见procedure真正finally返回和每个原owner/group静止才读closed结果。保存五角色实际源/结果原SHA/bytes、原失败字符串、当前部分scope和原rank/地址；原stderr只按既有8192字节必要excerpt及完整身份返回，省略正文范围明确，不把大stderr或科学树编码拆传。
-
-metric保完整原未付root/cell地址和R426必要state；reach保完整当前block、singleton空间/相位、curvature/frontier与未开始后缀；它们不由计数推造成功。原历史大ledger值不返，只保身份和明确未逐值读取范围。
-
-90000字节是单份必要结论界限。超限明确summary/readback incomplete并exit70；不会拆包、截取原数组或借多个摘要绕界。原详细临时文件仍留在Actions，当前程序不cleanup。未来外层只有在所需readback成功、原owner静止后才可按原namespace生命周期清理；否则保partial并留至runner销毁。
+[Original interface specification, lines 193–214](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-complete-M-postsolve-geometry-and-material-interface.md?plain=1#L193-L214).
 
 ## 8. 独立 held 的真实调用
 

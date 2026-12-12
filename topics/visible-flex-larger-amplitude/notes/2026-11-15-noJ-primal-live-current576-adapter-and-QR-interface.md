@@ -24,48 +24,11 @@
 
 ## 2. 配套 client 与启动初猜
 
-配套生产者为 geometry 的独立文件：
-
-- `geometry_20261114_noj_primal_live_tail_client.py`；
-- `geometry_20261114_noj_primal_live_tail_client_hook.mjs`。
-
-配套总接口见 [noJ-primal live client 与 full-DN 接口](2026-11-15-noJ-primal-live-client-and-full-DN-interface.md)。两端按当前 checkout 的固定 basename 作双向源身份绑定：client 硬锁本次两个 SHA；adapter 对 snapshot 中 launcher/hook SHA 与实际文件逐字核对，避免双向硬编码造成哈希循环。
-
-父锚必须是第 73 轮生产者的实际完成结果，schema 为 `completed-native73-noj-primal-literal-JSON-anchor-v1`。所绑定的生产者源为 `938fbec22f0733fff6ceb22e6e9b7a9e12942c12d1eae31c608d8f517702df8c`，hook 为 `099798e9c57f09b82f7532ea184d124446aeeb2cdbafe452390cb794b8db405d`。父结果和原响应的实际 SHA 由后续输入提供，本次没有填写未来结果 SHA，也没有宣称运行中的第 73 轮已接受。
-
-父锚保留完整 `producer_result`、`original_response`、`parent_primal_flow_installation` 收据，以及 `native_accepted/full_J_returned/full_audit_returned=true` 的实际生产者声明。client 在启动前读取并核原件；每个 snapshot 保存这些完整收据，不在每轮重复装载父大文件。
-
-种子明确使用 `original-response-JSON-decoded-binary64-v1`：原响应 JSON 解码后的完整 577×224 数组重新导出为 raw 和负零 sidecar。这不是对 JSON 序列化前未保存符号零的恢复，`pre_JSON_negative_zero_preservation_claimed=false`。同一 live worker 内仅 bootstrap 的 `native_call=1, iteration=0` 核当前 raw 状态等于这个 literal seed；后续请求不得重置为父状态。第 61 轮失败态固定 SHA `b34…` 不进入本次 adapter 的启动条件。
+[Original interface specification, lines 26–39](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-noJ-primal-live-current576-adapter-and-QR-interface.md?plain=1#L26-L39).
 
 ## 3. 每个请求和每个迭代的真实绑定
 
-`native_call` 必须为正整数；`nonlinear_iteration` 与 `snapshot_sequence` 是该 call 内从零起的相同非负整数。目录由 client 按 `call-0001/iteration-000/{snapshot,qr}` 分离，所有子进程 stdout/stderr 留在对应迭代文件，不进入原 Node JSON 协议 stdout。
-
-每个 snapshot 绑定本次 `current_request` 的完整 `request.json` 和 SHA。其 request 三字段仍为 `height`、`jacobian`、`audit`，高度保留全部 112 模式。`height_negative_zero_columns` 只恢复该次 JS 请求实际导出的负零位，先核排序、范围和每个零字，再与 `physical-height` 的全部 raw bytes 比较。
-
-`bootstrap_request` 与 `seed_assigned` 仅在 call 1 为真。call 1 的 H 必须等于父锚实际 H；后续 call 使用自己的 H、target、σ、原 predictor/fallback 和 live 缓存状态，不强加父 H 相等或 seed 相等。每个请求的 context 还绑定新 `primal_flow_source_sha256`，避免把同一进程后续调用误标为旧 flow。
-
-以下三种 snapshot schema 均为新身份：
-
-文件|schema
--|-
-`result.json`|`noj-primal-live-current-native576-withJ-snapshot-result-v1`
-`context.json.gz`|`noj-primal-live-current-native576-withJ-snapshot-context-v1`
-`array-manifest.json`|`noj-primal-live-current-native576-withJ-snapshot-arrays-v1`
-
-完整当前数组合同保持：
-
-数组|形状
--|-
-`base-states`|577×224
-`stage-jacobians`|576×224×224
-`stage-out`、`stage-residuals`|各 576×224
-`original-scales`|1×577
-`cut-residual`、`end-residual`、`original-far-graph`、`physical-height`、`cut-target`|各 1×112
-
-全部数学数组仍按有限 binary64 原词、完整形状、逐 chunk 与整体 SHA 核；σ 必须正。minA/minD 仅为原 numberRecord 元数据，允许按实际 IEEE 字和分类保存无穷/NaN，不另加有限门。原 norm 的既有有限合同保持。原 `rawNode=[0,72,144,216,288,360,432,504,576]` 为九个物理边界映射，不误认为 577 项。
-
-cut/far 残差按当前真实值保存；不要求零，不投影或清零任何方向分量。全 576 个当前 J/r/out、577 个当前状态和尺度均进入本次身份，不借第 28/61/73 轮旧 J 改标签。
+[Original interface specification, lines 41–69](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-noJ-primal-live-current576-adapter-and-QR-interface.md?plain=1#L41-L69).
 
 ## 4. 新 flow 与原 evaluate 的明确范围
 
@@ -110,37 +73,9 @@ exact_DF_of_IEEE_map_not_claimed = true
 
 ## 6. 子求解 CLI 与输出
 
-由实际 live hook 同步启动，命令为：
-
-```bash
-python computations/exact_20261114_noj_primal_live_current576_damped_chain_qr.py \
-  --snapshot-directory ACTUAL_CALL_ITERATION_SNAPSHOT \
-  --snapshot-result-sha256 ACTUAL_COMPLETE_RESULT_SHA256 \
-  --eta 1 \
-  --exact-workers 2 \
-  --max-factor-bytes 2147483648 \
-  --out NEW_INDEPENDENT_QR_DIRECTORY
-```
-
-如显式传 `--factor-budget-seconds`，仍按冻结因子源的真实预算语义运行；此处不凭空加入数值停止阈值。CLI 必须使用不存在且不覆盖 snapshot 的独立目录。
-
-输出|schema 或内容
--|-
-`result.json.gz`|`complete-native-noj-primal-live-current576-damped-square-root-direction-v1`
-`input-binding.json.gz`|`noj-primal-live-current-native576-complete-linear-system-binding-v1`
-`native-direction-checkpoint.json.gz`|`complete-native-noj-primal-live-current576-damped-direction-v1`
-`output-array-manifest.json.gz`|`complete-native-noj-primal-live-current576-damped-direction-arrays-v1`
-`current576-exact-readback.json.gz`|`noj-primal-live-current-native576-complete-exact-direction-readback-v1`
-`summary.json`|`native-noj-primal-live-current576-damped-chain-small-summary-v1`，保原小文件降级范围
-`factor-report.json.gz`、`factor-index.json.gz`、`formed-stage-inventory.json.gz`|当前完整因子、形成模型身份及诊断
-`large-arrays/`|全部因子、纯常数、当前输入副本、完整 δ/z 与全部 exact 行账
-
-`native_delta` 与 `native_direction_checkpoint` 顶层字段保持。每个完整结果、checkpoint、manifest、factor index、精确行块和见证都继承实际 `snapshot_result/native_call/nonlinear_iteration/snapshot_sequence/current_state_sha256/request_height_float64le_sha256`。新增 flow 直接字段为 `primal_flow_source_sha256`；system binding 中相应字段名是 `new_variational_implementation_source_sha256`，并保完整 implementation 字典。
+[Original interface specification, lines 112–139](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-noJ-primal-live-current576-adapter-and-QR-interface.md?plain=1#L112-L139).
 
 ## 7. 存储与验证范围
 
-一个完整当前 snapshot 的十数组 raw 总量沿原 576 维合同为 234318472 B；577 个因子及全部纯常数 raw 为 464891392 B。还需保存输入副本、z/δ/checkpoint、整数账、形成报告及原父协议产物。它们不能因为校正已返回而删掉常数或把 raw 完整性改成仅哈希声明。
+[Original interface specification, lines 141–146](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-noJ-primal-live-current576-adapter-and-QR-interface.md?plain=1#L141-L146).
 
-原 32 GiB 单调用安排不能自动作为任意多个 live protocol requests 的磁盘上界。工作流应按实际请求/迭代预算记录容量；此两子源只保原每次 factor 存储上界，不擅改 native 的最大迭代或原试步数。大 payload 仅走 artifact 的 `large-arrays` 路径，Git 只出版源码和有界小报告。
-
-本批静态回执 `unchanged-mathematical-source-check.json` 验证：原所有数组访问/完整 J streaming 的 AST 除来源文字相同；numberRecord 核完全同源；完整 exact/checkpoint 计算除新类/schema 相同；QR 的完整 `main` 除 adapter 类与声明身份元数据相同。该范围包括全部罚项、常数、精确行读回和原输出保全。它不冒 runtime 测试、原 RHS/J 重算或后续科学结果。

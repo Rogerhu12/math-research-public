@@ -28,42 +28,13 @@ worker/client 的派生只含来源、文件和 schema 字面变化。sampler �
 
 ## 3. 精确 schema
 
-入口或原件|schema
--|-
-新 sampler result|`R456-current-C-same-complete-far-family-fresh-radial-sampling-v1`
-新 sampler standalone necessary|`R456-same-far-fresh-grid-one-necessary-readback-v1`
-新 native worker|`R456-current-C-complete112-live-native-worker-v1`
-新 TailClient|`R456-current-C-complete112-live-tail-client-v1`
-新 450 driver|`R456-current-C-continuous-ten-frozen450-same-far-resolution-original-full-DN-v1`
-新实际 recipe|`R456-explicit-current-C-ten-frozen450-same-far-resolution-refinement-v1`
-新 owner|`R456-current-C-frozen450-same-far-resolution-owned-launch-v1`
-新 owner input|owner schema 加 `-input-v1`
-solve necessary|`R456-current-C-same-far-resolution450-one-necessary-readback-v1`
-新 postsolve|`R456-current-C-same-far-resolution450-same-job-live-query-block-geometry-v1`
-新 postsolve input|postsolve schema 加 `-input-v1`
-postsolve necessary|`R456-current-C-same-far-resolution450-block-postsolve-one-necessary-conclusion-v1`
-held wrapper|`R456-current-C-same-far-resolution450-same-job-held-after-shared-v1`
-held input / necessary|held schema 分别加 `-input-v1` / `-necessary-v1`
-
-新 native config 仍是原 `current-C-complete112-client-config-v1`，完整 geometry 仍是 `current-C-native-radial-geometry-bundle-v1`。它们保持原字段数学意义，但明确指向新 sampler/worker/client 的真实完整 source map；这不是把旧科学结果改 schema。
-
-新 checkpoint 使用已发表 writer `geometry_20261116_continuous_ten_resolution_checkpoint.py`，SHA `bf7dedd2135e3f6b54bc806a17064428111b502b6ddb8572ec66a883b1ce34ad`，schema `R441-current-continuous-ten-resolution450-physical-DN-checkpoint-v1`。新 manifest 的 `actual_driver_source` 和 runtime closure 是实际新 driver，不会改名旧父 manifest。
+[Original interface specification, lines 30–51](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-current-C-same-far-complete450-refinement-interface.md?plain=1#L30-L51).
 
 ## 4. 原始来源与允许的父
 
 ### 4.1 三个原始来源
 
-owner 的 `origin_launch_directory/result.json` 必须是以下三者之一，且为同一实际 run/source。新 sampler 的 `ORIGINS` 也独立列同三个 launcher/clock；不会修改已发表 R450 的全局常量。
-
-kind|launcher 文件及完整SHA|driver 文件及完整SHA
--|-|-
-`original193`|`geometry_20261115_continuous_ten_full453_frozen450_launch.py` / `6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66`|`geometry_20261115_continuous_ten_full453_frozen450_physical_dn.py` / `11dd72f42ce955d341852dcc3637e1164e488810eff98c9204843109ba7c3db8`
-`joint203`|`geometry_20261116_continuous_ten_joint_full453_frozen450_launch.py` / `cb05724bbedf71951524d187d242c1783d244bc729241ec91a91e0a9cf8f02d7`|`geometry_20261116_continuous_ten_joint_full453_frozen450_physical_dn.py` / `5400aa4a724b0403e6a89db2ea056f489dc336e685fa85e2ef1ef0fc51569592`
-`actual202205`|`geometry_20261116_actual202_accurate_ten_full453_frozen450_launch.py` / `227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7`|`geometry_20261116_actual202_accurate_ten_full453_frozen450.py` / `56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615`
-
-三者原 clock schema 分别为 `request193-owned-job-science-deadline-v1`、`request203-owned-job-science-deadline-v1`、`request205-owned-job-science-deadline-v1`。实际 deadline 文件必须正是该 launcher 的 `actual_job_deadline`，并与其 recipe SHA 和原18900/2700字段一致。
-
-原 positive 数值族为 sampler `965c277c5aad5a3b5c8c817600d4c435186d9ce1b267b0b59f6e7a8fa69de390`、client `acb8b67b8e44dbfae9b0d166bfc75910f2c48a6aca238571db44d20520a0a1f9`；joint203 和 actual202205 的原 joint 族为 sampler `32b0b7e2b02f54f5086b6c9485c1f63bce4702c3a690fed49bbc78d9d690d5f4`、client `02e1645248ef01ffff10a50c2198194fafd40709254816408e1b9944e1cd0ae1`。更换来源不能只给一个相似 schema。
+[Original interface specification, lines 55–67](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-current-C-same-far-complete450-refinement-interface.md?plain=1#L55-L67).
 
 ### 4.2 父字段的真实合同
 
@@ -275,45 +246,11 @@ construction, resources, metric, reach, c_queries
 
 ## 10. actual202205额外第一A/B来源
 
-只有origin确为actual202205时，新postsolve要求输入`first_parameter_procedure`，其值恰是实际R452 `procedure.json` 的`{file,bytes,sha256}`。原193/203保既有first_shared合同，不要求新增来源；也不接收一个将被忽略的205字段。
-
-注册的R452源：
-
-- runner `geometry_20261116_actual202_ten450_parameter_block_postsolve.py`，`89a90b2d5d762510c228c5d3a4f6fe27a573c890b760268aecace2a44ab9e010`；
-- policy `geometry_20261116_actual202_ten450_closed_parameter_policy.py`，`b49769f13f69bf30b82988b1ca57382c602d4b74bc3ae8a6c2b5d1e0ee3df7a8`。
-
-`bind_first_parameter_source`实际读取该procedure及原input，并核其schema/source、`actual202205`、`initial-construction`、同launch/deadline、真实shared stage的`original_result`和原genuine checkpoint。随后读取`actual_selected_construction.outputs.first_construction_freeze`，核原policy、A、target canonical identity、全十词、完整construction words和首112材料定义。
-
-若`actual_material_transport`存在，完整读取其`original_record`并核同source/A/clock/first checkpoint/target/词/`initial_capture`/`definition_capture_complete`。原大registration、normalization等不塞必要summary；只返真正读取的完整identity和范围。没有B则明确`actual_common_material_pullback_unpaid`，不把它或原metric/reach/held失败作新几何成功门。
-
-本实现没有调用R447，也没有把首core的Φ换进当前场。当前Φ/SE2/R249由当前checkpoint重求。公开固定闭目标的共同材料解释仍沿R443条件；不把A/B的保存等同实际共轭或统一C²收敛。
+[Original interface specification, lines 277–290](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-current-C-same-far-complete450-refinement-interface.md?plain=1#L277-L290).
 
 ## 11. postsolve必要读回与held
 
-五角色reader：
-
-```text
-python root_20261116_current_C_same_far450_postsolve_necessary.py \
-  --directory ACTUAL_POSTSOLVE_DIRECTORY --out FRESH_NECESSARY_JSON
-```
-
-保原完整block frontier、single-rank空间/相位stack、union待工、curvature和live-query未付/错误；已退ledger大正文仅原identity/address范围，不声称完整工具回传。增加实际A/B来源摘要。每份仍≤90000B，否则70；不清理。原step outputs保`postsolve_summary`、`postsolve_summary_bytes`、`postsolve_summary_sha256`、`postsolve_readback_complete`。
-
-held调用：
-
-```text
-python geometry_20261116_current_C_same_far450_postsolve_held.py run \
-  --input ACTUAL_HELD_INPUT --input-sha256 ACTUAL_SHA
-python geometry_20261116_current_C_same_far450_postsolve_held.py readback \
-  --directory ACTUAL_HELD_DIRECTORY --computations ACTUAL_COMPUTATIONS \
-  --out FRESH_HELD_NECESSARY_JSON
-```
-
-held input恰含：`schema`、`postsolve_directory`、`postsolve_procedure_sha256`、`postsolve_input`、`postsolve_input_sha256`、`witness_plan`、`witness_plan_sha256`、`held`、`resources`、`out`。postsolve source/schema/input三元只认本冻结新post；不把不明新版本当原R448。
-
-`held`恰含原8项：`active_depth`、`position_max_depth`、`position_radius_goal`、`interval_bits`、`sqrt_bits`、`max_position_cells`、`max_prefix_points`、`max_tail_witnesses`。`resources`恰含`held_budget_seconds`、`child_shutdown_reserve_seconds`、`free_bytes_reserve`。witness仍须实际当前场原plan；本文没有从首旧场复制一个点就称新场完成。
-
-held仅依实际radial/cuff/shared来源，不依metric/reach通过。它再次用新post binder读取同一来源和绝对钟；实际R441 held数学源不变。其necessary全文保原必要范围、失败/当前/后缀，成功大记录只身份；单90KB，no cleanup，超限70。
+[Original interface specification, lines 292–317](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-current-C-same-far-complete450-refinement-interface.md?plain=1#L292-L317).
 
 ## 12. 已复用数学源码与直接来源
 

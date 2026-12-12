@@ -8,22 +8,7 @@
 
 ## 1　两个新增文件和准确身份
 
-实际文件|bytes|SHA256
--|-:|-
-[geometry_20261116_continuous_ten_incremental_M_refinement.py](../computations/geometry_20261116_continuous_ten_incremental_M_refinement.py)|51265|`cf86639189e98e7fe5c99f6dfba566fac6dbfd3b142c17ea8b22df6bb039ce28`
-[geometry_20261116_continuous_ten_incremental_M_checkpoint.py](../computations/geometry_20261116_continuous_ten_incremental_M_checkpoint.py)|55236|`7545962063692edc34bbbce9893b038a9f408383208f72ad28a5608440781e39`
-
-新 driver 直接基于已发表 `geometry_20261116_continuous_ten_frozen_M_refinement.py`（46180 B / `395da6c8d43c0d31e59c58a2089fb4b116900a9b3192fa8d76456fc680adde12`）。新 CP 基于 `geometry_20261116_continuous_ten_frozen_M_checkpoint.py`（45664 B / `18399ec7d7ad44f03d491fdf60a54794decfe8854c8115d7ebd55ed014ed5e93`）。两份完整文本 diff 可从上述四份实际源码重建，临时 diff/manifest/builder 不提交。
-
-新 schema：
-
-角色|字面值
--|-
-driver/session|`R463-current-C-continuous-ten-incremental-M-original-full-DN-v1`
-recipe|`R463-explicit-current-C-ten-incremental-M-refinement-v1`
-recipe.operation|`same-job-genuine-incremental-M-fresh-original-solve`
-checkpoint|`R463-current-continuous-ten-incremental-M-physical-DN-checkpoint-v1`
-driver stdout event|`R463-original-complete-incremental-M-refinement-returned`
+[Original interface specification, lines 10–27](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-incremental-M-original-full-DN-and-checkpoint-interface.md?plain=1#L10-L27).
 
 ## 2　复用实际数学源，不改其全局标签
 
@@ -97,29 +82,7 @@ R462 `configure` 产生原配置文件 receipt 后，外层可另写新调用配
 
 ## 4　新 driver 的 CLI
 
-该命令必须由同一实际 owned deadline 的外层在公开 Actions 调用；以下符号路径和 SHA 是调用者实际对象的占位名称，不是现成配方或派发命令。
-
-```text
-python COMPUTATIONS/geometry_20261116_continuous_ten_incremental_M_refinement.py
-  --recipe ACTUAL_RECIPE
-  --recipe-sha256 ACTUAL_RECIPE_SHA256
-  --accepted ORIGINAL_ACCEPTED96
-  --accepted-sha256 ORIGINAL_ACCEPTED96_SHA256
-  --parent-directory ACTUAL_PARENT_CHECKPOINT_DIRECTORY
-  --parent-manifest-sha256 ACTUAL_PARENT_CHECKPOINT_SHA256
-  --tail-config ACTUAL_UNION_BVP_CONFIG
-  --tail-config-sha256 ACTUAL_UNION_BVP_CONFIG_SHA256
-  --tail-source-root ACTUAL_ORIGINAL_SOURCE_TOPIC
-  --tail-client COMPUTATIONS/geometry_20261116_current_C_incremental_M_tail_client.py
-  --jac-workers 2
-  --node-heap 6144
-  --out FRESH_TEMP_RESULT_DIRECTORY
-  --work FRESH_TEMP_FACTOR_DIRECTORY
-```
-
-`--tail-client` 可省略，此时 driver 仍选固定的新 R462 client；若给出则路径必须完全对应。`jac-workers=2`、`node-heap=6144` 是保留的原选择，不允许另值。`accepted` 是原 genuine96/1024 constructor/source 文件，仍核原完整 SHA、原 success/status、原 law 及 `/fixed_scalar_profile/geometry` 精确 pointer；它不是本次 accepted 父。
-
-`out` 与 `work` 必须均在真实 `RUNNER_TEMP` 内、相互分离、都是空的新目录，而且不能包含原 recipe/accepted/parent/config/source/HERE。没有隐藏的临时输入恢复或默认父；没有 `--budget-seconds` 重起钟参数。本包只保留调用者负责原全局绝对钟的合同。
+[Original interface specification, lines 99–123](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-incremental-M-original-full-DN-and-checkpoint-interface.md?plain=1#L99-L123).
 
 ## 5　完整 recipe 字段
 
@@ -197,82 +160,15 @@ R464 独立配置只添加自己的 provenance、正规化可选 `modes`；不�
 
 ## 8　live writer 与 own reader
 
-实际 API：
-
-```text
-checkpoint.load_profile(code_directory)
-checkpoint.load_parent_checkpoint(directory, manifest_sha256, code_directory)
-checkpoint.require_parent_instance(parent, code_directory)
-checkpoint.actual_union_native_binding(report, config, mode_count)
-
-checkpoint.LiveCheckpointWriter(
-    owner, flow, boundary, separated, original_core_module, raw_client,
-    driver_source=ACTUAL_DRIVER_PATH,
-    complete_source_sha256=ACTUAL_RUNTIME_CLOSURE,
-    original_law=ACTUAL_ORIGINAL_LAW, parent=ACTUAL_PARENT)
-
-writer.capture(
-    original_result=ACTUAL_UNANNOTATED_FULL_DN_RESULT,
-    fd_result=ACTUAL_FD,
-    fd_anchor_response=ACTUAL_CURRENT_H_RESPONSE,
-    final_native_response=ACTUAL_FINAL_J_AND_AUDIT,
-    physical_cut_audit=ACTUAL_PHYSICAL_CUT_RECORD,
-    out=FRESH_CHECKPOINT_DIRECTORY)
-
-checkpoint.Checkpoint(directory, manifest_sha256, code_directory)
-checkpoint_instance.require_frozen_M()
-```
-
-writer 核真实 profile/flow/boundary/separated 实例、原实际 core/augmented/boundary/cut audit 源、完整 runtime closure，且实际 writer/driver 自身都在 closure 内。它只在原未注释 full-DN 文件已经接受、原 FD 和末真实 native/audit 来源吻合后捕获；不把未执行的 response 补零。
-
-原完整数组包括 mesh、physical states/RHS、augmented states/RHS、完整 core、原两 mean/常数行 drift 等；原十词固定。原物理 RHS 与 augmented RHS 有各自真正计算语义，原代码并未强迫它们逐词相同。末实际 H 仍按原 trace 重算，原 `1e-12` 同场绑定责任不变；没有新 seam 数值阈值。
-
-新 `original_native_binding.complete_far_union_binding` 包含原/新 source tuple、原完整 union member、原112结果/geometry/row/matrix、新全 M 行、新深端、真实 far/μ 和完整频率范围。其 `all_native_responses_J_means_and_BVP_gates_must_be_fresh` 是责任标记；真正已完成状态由原实际接受/FD/末 audit 判断，不能在 driver 初次 bind 时提前写作已完成。
-
-CP 把完整 R462 `result.json` 逐字复制为 `members.native_geometry_result`，于是原 112 完整 binding 与新完整 M binding 的原对象均保存。它不复制整个 external geometry/row/error ledger 目录；后继 radial/closed-field 消费必须在同 job 持有这些真实 raw，不能只凭 CP 的 SHA 恢复不存在的数组。
-
-own reader 除原全部成员、数组、target、FD、末 response 与源闭包检查外，再调用同 `actual_union_native_binding` 核该实际复制结果，并与 manifest 的联合来源记录完全比较。它不能创建 accepted field。
+[Original interface specification, lines 199–235](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-incremental-M-original-full-DN-and-checkpoint-interface.md?plain=1#L199-L235).
 
 ## 9　CP 读取 CLI 与实际输出
 
-```text
-python COMPUTATIONS/geometry_20261116_continuous_ten_incremental_M_checkpoint.py
-  --directory ACTUAL_CHECKPOINT_DIRECTORY
-  --manifest-sha256 ACTUAL_CHECKPOINT_SHA256
-  --code-directory COMPUTATIONS
-  --require-frozen
-  --out FRESH_TEMP_CHECKPOINT_READOUT
-```
-
-这条命令执行真实字段/数组比较，仍只允许公开 Actions。`--out` 必须是 RUNNER_TEMP 内尚不存在的新文件。stdout 只给 readout 文件 receipt、维数和实际 frozen 标志；完整 readout 写入原临时文件。本包没有声称它是已封装的单份 90KB workflow readback。
-
-driver 主要原输出保留：
-
-路径（相对 `out`）|原范围
--|-
-`adapter-status.json`|实际 phase、source/recipe/输入、当前维数、原 gates、异常/未起范围、native calls/关闭状态
-`refined-M/initial-guess/mode-seed-plan.json`|原节点/knots 并集、字词身份、显式容量、旧/新维数、真初猜来源
-`refined-M/initial-guess/complete-nested-seed-binding.json`|完整原 preflight 返回后的 seed/RHS 和固定 target 绑定
-`refined-M/initial-guess/phase-binding.json`|完整当前 phase、原配置与全部 source closure
-`refined-M/initial-guess/prepared.json.gz`|真完整初猜/新 RHS，仅临时
-`refined-M/actual-H-response/actual-first-height-input.json`|真当前 H 全字词与来源
-`refined-M/actual-H-response/initial-actual-H-tail.json.gz`|真 current H 的完整 native/J
-`refined-M/actual-H-response/original-five-cut-comparisons.json`|原五字段实际双方值/字与原 `isclose`
-`refined-M/actual-H-response/response-check.json`|完整两组 FD、所有原层/方向与原接受字段
-`refined-M/full-DN/`|原完整 solve、末 J/audit、物理 cut 与所有状态
-`refined-M/accepted-checkpoint/`|仅真正末接受后写出的新 CP；未接受时不捏造
-
-阶段名仍是 `refined-M`，方便外层明确保持原路径合同；schema/source 已为新 R463，不因目录名相同重标原 M 结果。
+[Original interface specification, lines 237–266](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-incremental-M-original-full-DN-and-checkpoint-interface.md?plain=1#L237-L266).
 
 ## 10　返回、绝对钟、必要读取和 raw
 
-正常返回是否接受由原 `status==0`、真实 final checkpoint、零活跃维数决定。原 cut/FD 未过时保原状态；原 full-DN 失败保原 code/phase。显式容量/安全整数不足返回 75，`resource_partial=true`，不据此叫数学无解。普通异常保 repr/traceback 与原 phase/未起后缀，然后按原程序抛出。若 runtime/input 在 session 初始化前失败，外层仍须保原 stderr 和未起范围，不能假设 `adapter-status.json` 一定存在。
-
-`finally` 对已经创建的 current owner 原样尝试关闭，保关闭异常、所有已返回 native calls、leases 状态。原程序的数值返回与实际 quiescence 是两件事；不能仅因 exit0 主动删 raw。
-
-**本包没有 owned launcher、绝对钟执行器、最终 90KB necessary reader 或 cleanup marker。** R464 必须按原同 job 的 actual deadline 将完整新 M deep、R462 sample→configure、driver 的 setup/求解/末门一起安排在实际剩余资源内，不能启动时重新获得完整时长。科学 child 必须使用原受控 session/group、TERM→KILL、join/实际 quiet 合同；真正读取所有必要错误、partial/未起地址和成员身份之后才具备后继 cleanup 条件。
-
-完整原成功大矩阵/全部 raw 不传 Git 或 artifacts；必要 reader 不编码分块搬运它们。reader 自身若不能完整支付必要范围或超过 90000 B，只能诚实 metadata partial/70并保 raw。这里没有给这些尚未接好的工作流责任一个提前“通过”的布尔值。
+[Original interface specification, lines 268–276](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-incremental-M-original-full-DN-and-checkpoint-interface.md?plain=1#L268-L276).
 
 ## 11　原 112 binding、材料与几何的后继责任
 

@@ -12,18 +12,7 @@ R449 把 actual202 的实际末十维候选明确投影并绑定到新的准确�
 
 ## 2. 新来源 tuple 与原 JSON 兼容
 
-`upstream_kind` 必须为 `actual202205`；实际上游目录由205总 helper读取本 job 的 `BVP-launch/result.json` 后给出。新 runner 用独立环境复制原 R438 `bind_original193` 函数正文，仅把函数名和完整 producer/source/schema/deadline tuple换为本分支。原判断、完整两阶段、当前 checkpoint、十词、原 C 与 geometry 绑定的正文不删减。
-
-新 launcher 的 recipe schema 是 `R449-explicit-actual202-projected-accurate-ten-joint-full453-to-frozen450-recipe-v1`。它实际保存 `actual_candidate_binding` receipt；后闭面层消费这个 launcher 的完整原字节身份及其真实 driver/checkpoint。它不自己重算投影，不把 actual202 的旧有限族末点认作准确连续族的已接受解，也不把 candidate-binding 成功当作 full453 或450接受。
-
-原两个小 JSON 保持原字节：
-
-- `current-ten450-first-closed-parameter-policy.json`：完整构造与 witness 政策。
-- `current-ten450-first-closed-work-choices.json`：原五阶段、两次参数动作和 held 的工作参数。
-
-新 policy 显式固定 `POLICY_SCHEMA = "R437-current-ten450-explicit-closed-parameter-policy-v1-recipe-v1"`，不再用新的 producer schema 拼出不存在的 recipe schema。新 runner 也用这个独立常量检查 policy。因此原2198字节 JSON无需重写 schema，原3356字节 work choices亦不改其科学或资源数值。work choices 中关于193/203的历史说明不充当205来源授权；实际来源严格由新的 `actual202205`、实际205截止时间字节及本表精确源身份决定。
-
-policy 的 `INPUT_SCHEMA`、结果 schema、首次 freeze、材料定义、transport schema使用新 R452 前缀。旧 R437 freeze 不能改名当作 R452 freeze：`first_construction` 和 `first_transport` 仍核真实同源、同 policy、同截止时间及原完整对象。policy 保留原193/203明确 origin表项并新增 actual202205；runner保留原 R438 原193/R431分支，加本actual202205分支。原 joint203 首闭面仍使用原 R437 文件；这里没有用新别名覆盖原 joint203入口。
+[Original interface specification, lines 14–27](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-actual202-ten450-first-closed-parameter-block-interface.md?plain=1#L14-L27).
 
 ## 3. 四件真实 CLI
 
@@ -80,16 +69,7 @@ reuse分支另须 `first_construction_freeze` 与 `first_material_transport`，�
 
 ## 5. 原完整接受与同场绑定为何仍然成立
 
-新 `bind_actual202205` 只在自己的函数环境中替换 launcher、driver、deadline及完整源码pin。没有修改已加载 BASE 的全局常量，更没有把旧driver记录的schema改成新schema。原正文逐项保留：
-
-1. 同 job `run_id/source_commit`；真实 launcher source/schema；deadline原bytes/SHA与launcher记录相等；deadline recipeSHA等于实际 upstream recipe。
-2. 上游完整driver已返回、实际child exit0、原有限BVP接受、owned group确实quiet；resource/external interruption仍按原字段保真。未接受时返回原not-started后缀，不用小残差推成功。
-3. 原 adapter status完整字节、独立新driver身份；`success/new_coupled_finite_acceptance/actual_design453_accepted/actual_frozen450_accepted/native_owner_closed/all_phase_leases_released`均沿原意义；原owner关闭异常仍必须不存在。
-4. 两阶段严格为 design453/frozen450，实际维数453/450；每阶段原main接受和完整fullDN exit仍保；十词逐一相同。
-5. 真43f writer checkpoint及其 actual driver source；active参数0、fixed core targets0、维数450；明确没有由453删三行重标450。
-6. checkpoint的 geometry 与实际输入 geometry result同字节；同一 f12f C结果与原native binding同字节；完整runtime closure、十词和target identity均保留来源。
-
-因此若本分支实际通过原绑定，所接对象就是新 R449原门真正接受的450有限场。它仍不等于准确连续解、C²闭嵌入或课题成功；这些结论需要后续原消费者真实支付。若任何原前提未返，绑定或not-started记录保其真实范围，不伪造父对象。
+[Original interface specification, lines 82–93](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-actual202-ten450-first-closed-parameter-block-interface.md?plain=1#L82-L93).
 
 ## 6. 执行顺序与独立责任
 
@@ -134,15 +114,7 @@ runtime或资源不足保原partial、当前/未访后缀，不把停止叫数�
 
 ## 9. 必要读回、完整范围与清理边界
 
-新reader保原R438所有五stage选择器，并逐项加入原两parameter动作。实际geometry对象和大ledger都留同job临时目录。完整block frontier、当前single-rank、union未决及原错误范围按原R438/R435选择器保留；已退未付leaf在原ledger中的地址与完整身份不冒为正文逐行回传。来源/成功大数组的身份读取也不冒逐数值科学复核。
-
-两parameter每个原row包含started/未启动理由/actualexit/resource/external/ownedprocess及原结果来源；有绑定的实际小result时，保operation/completed/returned/error/pending、资源和原deadline、实际选择W/H/全marker、实际四witness、原material记录来源及未执行pullback范围。重复成功构造正文只选择一次；不存在的key不自行填零、未返回不填通过。
-
-新runner必要主schema、held必要schema及frames见末身份表。原step output键不改：reader写 `postsolve_summary/postsolve_summary_bytes/postsolve_summary_sha256/postsolve_readback_complete`；held readback写 `postsolve_held_summary/postsolve_held_summary_bytes/postsolve_held_summary_sha256`。这些是step outputs；总workflow可以仅给report传身份和outcome，原必要全文保compute各自frame，不把它们拼成新的大job输出。
-
-每个原必要对象仍单独限制90000字节，不提升上限、不分包编码。必要输出超过上限，保原requested bytes/SHA、诚实70及raw未读/未删状态；元数据解析失败也不能推原科学反证。没有承诺实际真实场的所有失败scope必定小于90KB。
-
-reader首先确认原五stage与两parameter所有实际owned过程quiet，读取前后重核原文件字节。held另核其独立child和同postsolve来源。四源均不删除raw、不上传artifact、不创建总体清理授权。205总helper/owner必须在其全部原必要读回、真实quiet和原marker条件成立后自行决定清理；缺返回、未知范围、oversize或不quiet均不能从本层一个exit推可删除。
+[Original interface specification, lines 136–146](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-actual202-ten450-first-closed-parameter-block-interface.md?plain=1#L136-L146).
 
 ## 10. 调用方必须保留的实际输入与完整依赖
 
@@ -192,25 +164,11 @@ held 必要结果|`R452-actual202-ten450-parameter-block-same-job-held-after-sha
 
 ## 13. 最终冻结身份
 
-四源的目标均位于topic `computations/`，本接口位于 `notes/`。表中byte/SHA按实际完整UTF-8原件；下面diff/manifest仅暂存，非新的科学输出。
-
-角色|文件|bytes|SHA-256
--|-|-:|-
-policy|[geometry_20261116_actual202_ten450_closed_parameter_policy.py](../computations/geometry_20261116_actual202_ten450_closed_parameter_policy.py)|37958|`b49769f13f69bf30b82988b1ca57382c602d4b74bc3ae8a6c2b5d1e0ee3df7a8`
-runner|[geometry_20261116_actual202_ten450_parameter_block_postsolve.py](../computations/geometry_20261116_actual202_ten450_parameter_block_postsolve.py)|26899|`89a90b2d5d762510c228c5d3a4f6fe27a573c890b760268aecace2a44ab9e010`
-reader|[root_20261116_actual202_ten450_parameter_block_postsolve_necessary.py](../computations/root_20261116_actual202_ten450_parameter_block_postsolve_necessary.py)|10412|`e3a4a70277c3267ff412e1ac3f63590be135ed28f5cfc3c1e553e4e2e9cd7f3c`
-held|[geometry_20261116_actual202_ten450_parameter_block_postsolve_held.py](../computations/geometry_20261116_actual202_ten450_parameter_block_postsolve_held.py)|5449|`8d0927cc335faa6a0a639f0f0ecec063ee2d65bbc0ef11bd990eb118aa971ffb`
+[Original interface specification, lines 194–203](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-actual202-ten450-first-closed-parameter-block-interface.md?plain=1#L194-L203).
 
 ### 13.1 本次实际上游来源
 
-来源|文件|bytes|SHA-256
--|-|-:|-
-driver|[geometry_20261116_actual202_accurate_ten_full453_frozen450.py](../computations/geometry_20261116_actual202_accurate_ten_full453_frozen450.py)|34835|`56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615`
-launcher|[geometry_20261116_actual202_accurate_ten_full453_frozen450_launch.py](../computations/geometry_20261116_actual202_accurate_ten_full453_frozen450_launch.py)|20657|`227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7`
-
-Driver schema：`R449-actual202-projected-accurate-ten-joint-full453-to-frozen450-physical-DN-v1`。Launcher schema：`R449-actual202-accurate-ten-full453-frozen450-owned-process-launch-v1`。Deadline schema：`request205-owned-job-science-deadline-v1`。真实 namespace由205入口给出为 `visible-current-C-actual202-ten450-closed-geometry205`，本层仅核实际路径/receipt，不另造创建时刻。
-
-上游最新修订只补R449准确模板必需的原 `cut_radius` 字段，并把helper pin级联到driver/launcher。旧6bb/47f9来源快照已废弃；不得用它们替换本表56cb/227e。当前candidate helper SHA为 `ee3675ce3465930f2ce32283a468f5fad464639ca6ccda6352f027f00f0c6c38`。本四源没有复制该helper算法；真实上游仍须实际完成其自身绑定和全部原门。
+[Original interface specification, lines 205–214](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-actual202-ten450-first-closed-parameter-block-interface.md?plain=1#L205-L214).
 
 ### 13.2 原 JSON 与生命周期
 
@@ -227,17 +185,7 @@ Driver schema：`R449-actual202-projected-accurate-ten-joint-full453-to-frozen45
 
 ### 13.3 原科学角色的精确来源
 
-角色|文件|SHA-256
--|-|-
-完整径向|[geometry_20261115_current_C_ten450_radial_readout.mjs](../computations/geometry_20261115_current_C_ten450_radial_readout.mjs)|`5cc3134ed58aed45efea012219aa2e889624c47b41d5ee9f558da231806ab568`
-原cuff atlas|[geometry_20261115_current_C_original_cuff_target_atlas.py](../computations/geometry_20261115_current_C_original_cuff_target_atlas.py)|`02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2`
-shared field|[geometry_20261115_current_C_ten450_shared_field.py](../computations/geometry_20261115_current_C_ten450_shared_field.py)|`6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3`
-完整live metric|[geometry_20261115_current_C_ten_live_query_complete_metric.py](../computations/geometry_20261115_current_C_ten_live_query_complete_metric.py)|`77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892`
-同C按需query|[geometry_20261115_same_job_C_live_query_provider.py](../computations/geometry_20261115_same_job_C_live_query_provider.py)|`07fc4e41a6318c43a6e03313356df4df7538ccd5ea110406434b2e420c09bcd9`
-固定盒metric原依赖|[geometry_20261115_current_C_ten_complete_relative_metric.py](../computations/geometry_20261115_current_C_ten_complete_relative_metric.py)|`28b7245a134d3556085bc1884cd2edf6b0cdaf4976c58e3dc6d5327ce19a7590`
-完整块reach|[geometry_20261116_current_C_ten_complete_block_reach_cover.py](../computations/geometry_20261116_current_C_ten_complete_block_reach_cover.py)|`e3fcd9eb7ed304cd502c7e03186d65a2d414366c8ad47313c5754aa43ded66ad`
-逐叶reach原依赖|[geometry_20261115_current_C_ten_complete_reach_cover.py](../computations/geometry_20261115_current_C_ten_complete_reach_cover.py)|`3ea1ef9fb56ec10301defa18d832681d6061d8646e78893957ca160279b71834`
-独立原held/δE|[geometry_20261115_current_C_ten_held_and_rigidity_inputs.py](../computations/geometry_20261115_current_C_ten_held_and_rigidity_inputs.py)|`c87b3a9b9d17f74d8c4f4066f65318e50fed5a56143f620628049a86dcf77ef2`
+[Original interface specification, lines 229–241](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-actual202-ten450-first-closed-parameter-block-interface.md?plain=1#L229-L241).
 
 ### 13.4 实际变更与可复核范围
 

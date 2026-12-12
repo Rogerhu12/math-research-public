@@ -48,49 +48,11 @@ GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations
 
 ## 3. 原 source/input 闭包与数量
 
-actual206的recipe有107个source pin，独立worker构成第108个。213逐值保留这108个公开来源，不删除或替换任一旧source。
-
-新增关系为：
-
-- 新formatter：1个公开源码；
-- 新标准库source-view生成器：1个公开源码；
-- 新helper view：1个实际生成源码，进入新recipe；
-- 新worker view：1个实际生成源码，由外层request绑定。
-
-因此新recipe有111个source pin；外层独立worker使实际显式身份数为112。其中110个是公开source，2个是本次确定生成source。这个112不是新的科学维数，也不是transitive import完备性结论。
-
-原parameter_sha256字典保持完全相同，仍仅原source-dependencies.json：7de25376ab0ec10277840ccdca8ec6b46b41bee6add97acd9d38c06bbc8cd941。source plan有独立外层身份，不冒原数学参数文件。
-
-workflow还保留对actual191与actual200来源子合同的原逐项比较。新增actual206比较确认：
-
-- 原107 recipe pins逐值相同，旧独立worker SHA也保留；
-- 原model_flags、parameter_sha256、parent_artifact、parent_warm、parent_status逐值相同；
-- 原39 query_specs、actual_query_endpoint_nodes、gap_condensation、source_entry、mathematical_producer、domain_operator、FD_entry、zero_B_layout_nodes、complete_B_local_coordinates逐值相同。
-
-新recipe和request中的actual206_provenance完整列原run、job、source、两份overflow身份及旧source身份；不是把旧计算输入接到本次warm链。
+[Original interface specification, lines 50–71](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request213-fixed-context-whole-chain-readback-interface.md?plain=1#L50-L71).
 
 ## 4. 真正source生成顺序
 
-生成CLI为：
-
-```text
-python -u root_20261116_thirty_nine_context_source_views.py
-  --request public-thirty-nine-context-batch-request.json
-```
-
-workflow先按完整request SHA核本次合同，再按request.generator的真实字节/SHA核实际生成器。生成器以真实GITHUB_WORKSPACE/computations为唯一代码目录，随后核plan完整bytes/SHA、原206两个完整base source、每个字面替换实际出现次数、最终输出完整bytes/SHA。
-
-两个目标basename必须是新文件，不能覆盖原source。每件生成源小于100000字节。落盘后核完整字节；两件均成功后才记录all_generated_sources_complete=true。
-
-来源回执位于：
-
-```text
-RUNNER_TEMP/visible-source-views-thirty-nine-213/result.json
-```
-
-它是源形成/错误元数据，不含科学数组。小帧为BEGIN/END_REQUEST213_SOURCE_VIEWS_METADATA。生成器只返回真实已完成文件范围，不把第一个文件成功当两件都成功。
-
-回执保持真实computations、GITHUB_WORKSPACE、run/attempt/source、request与plan身份、完整生成源身份、逐替换次数。科学进程尚未启动。回执过90KB仍真实70，不拆出错误树；未读源诊断保留。
+[Original interface specification, lines 73–94](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request213-fixed-context-whole-chain-readback-interface.md?plain=1#L73-L94).
 
 ### 生成失败的边界
 
@@ -102,92 +64,15 @@ source-generation成功后还可能遇到原source/schema/规则绑定错误；�
 
 ## 5. 当前schema、文件名和帧
 
-角色|实际声明
--|-
-外层request|thirty_nine-real-pair-context-continuation-request-v1；request=213
-model/source recipe|actual98-thirty-nine-model-and-FD-context-recipe-v1；request=213
-生成器|request213-original206-explicit-necessary-source-views-v1
-source plan|request213-original206-necessary-context-source-plan-v1
-实际worker|thirty_nine-real-pair-context-batches-v1
-实际helper|actual98-thirty-nine-context-necessary-source-and-scalar-support-v1
-formatter|R479-complete39-fixed-semantic-context-composition-v1
-最终单份必要文档|request213-one-necessary-whole-chain-contexts-v1
-
-当前request文件是public-thirty-nine-context-batch-request.json，当前recipe是public-thirty-nine-context-model-recipe.json。原owner验证函数现在真实读取这份request以及新worker/helper完整SHA，不沿用旧206当前文件名。
-
-科学完成后的单份primary帧：
-
-```text
-BEGIN_REQUEST213_WHOLE_CHAIN_NECESSARY_SUMMARY
-END_REQUEST213_WHOLE_CHAIN_NECESSARY_SUMMARY
-```
-
-always恢复仍是独立必要读回动作，帧：
-
-```text
-BEGIN_REQUEST213_WHOLE_CHAIN_RECOVERY_NECESSARY_SUMMARY
-END_REQUEST213_WHOLE_CHAIN_RECOVERY_NECESSARY_SUMMARY
-```
-
-它不是分包。每一次完整whole-chain文档都独立受90000字节界；不能把primary和recovery互相拼成被截断的大对象。该workflow只有原单compute job，不另制造report job。
+[Original interface specification, lines 104–133](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request213-fixed-context-whole-chain-readback-interface.md?plain=1#L104-L133).
 
 ## 6. formatter的实际调用与表示
 
-旧206的summarize、domain_record、fd_record、all-contracts-false收集、QP选中字段、错误字符串收集正文都保留。新helper在原assemble_chain已经形成全部必要字段后，实际调用necessary_contexts.compose(report)。
-
-formatter只对这个已选对象作七类固定操作：
-
-1. 同一batch/trial的四个candidate子记录只有完整已选行序列canonical相等时才被complete_RMS引用；引用保原完整角色表行位置。
-2. 原interval左右端点/midpoint站点只有全部实际出现字值都相等且确实重复时才共享。冲突或缺失列保原行内值。
-3. 原RMS站点只按该实际evaluation的原RMS check fraction与interval分享原返回字值，不由mesh或fraction形成新站点。
-4. 仅在恰有一份实际typed-query定义且原kind/interval/fraction逐字相同时，失败行分享这三个原地址字段。原station和beta统计仍逐行保留。
-5. 只有固定SHARED_METADATA白名单、而且全部实际行canonical相等的元数据，才成为该表共享表头。
-6. 只合并原表中相邻相同上下文；后现同上下文另起新块，展开顺序保留原整表行序。
-7. 真实连续batch且前批eligible，当前完整input_pair与前批完整produced_pair逐字相等时，才显式引用这份真实pair回执。
-
-每一种候选表示仅在其完整JSON较原表示更小时采用。两种形式都保留同一必要语义。最终还加入实际formatter来源、旧已选文档bytes/SHA、每种变换的实际使用范围；因此仍不承诺最终总字节更少或小于90000。
-
-所有原错误、FD contraction失败、试步数值、失败样本和未返后缀都保留。科学值a/ap/app、beta、曲率、残差、实际merit、alpha、FD误差、权重等没有成为通用数值字典。不存在科学树分段、数组编码或“只保哈希即可恢复”的路径。
-
-原206摘要正文没有返回，本次也没有以另一个run的摘要替它作尺寸fixture。213真实容量只能由自身原读回确定。
+[Original interface specification, lines 135–153](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request213-fixed-context-whole-chain-readback-interface.md?plain=1#L135-L153).
 
 ## 7. 科学调用与budget逐项保持
 
-实际worker调用仍为：
-
-```text
-python -u geometry_20261116_thirty_nine_context_batches.py
-  --repo-root GITHUB_WORKSPACE
-  --request computations/public-thirty-nine-context-batch-request.json
-```
-
-它仍由原root_20261114_current576_rules_runner.py启动，原规则进程2700秒周期真pull/rebase/diff-stop合同不改。独立namespace前缀为visible-thirty-nine-213-；规则目录为visible-thirty-nine-213-rules。
-
-原预算和方法：
-
-项目|当前实际值/范围
--|-
-最大model/FD pairs|8；不保证全部完成
-chain budget|10500秒；恢复输入和公开source后开始的原批间钟
-单原model|1次原iteration；1200秒
-condensed|600秒
-trial/recovery reserve|90/30秒
-原线搜索上限|17档
-damping|270
-LSMR/projection/dual sweeps|原200/200/200
-最大working rows|原512
-角数/J workers|原4096/2
-线程环境|原BLAS/OMP/MKL/NumExpr均1
-科学step|原175分钟，覆盖恢复和FD调用
-整job|原195分钟
-always必要读回step|原10分钟
-Python/NumPy/SciPy|原3.12.14/2.3.5/1.17.0
-
-原8批过程中，下一批仍只能消费本job上一原model真实产出的pair，并在原freshFD完整返回且原implementation_check_passed、prepared SHA、complete_current_warm_boundary_FD_actually_recomputed条件满足后使用。
-
-原complete39、LEFT/MID/RIGHT typed查询、全部4096角真实评价、原RMS完整检查、完整外变量响应、原merit、原17档、原QP/矩阵/恢复方法、原FD所有方向/步长/Richardson/阈值不变。新formatter不得新增拒绝候选的数学条件。
-
-这里仍是原有限affine尾response上的优化warm链，native_or_full_DN_requested=false；不能从8批完成或所有FD通过宣称新的非零native完整解。
+[Original interface specification, lines 155–191](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request213-fixed-context-whole-chain-readback-interface.md?plain=1#L155-L191).
 
 ## 8. 读回与静止生命周期
 

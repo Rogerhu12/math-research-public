@@ -58,57 +58,7 @@ geometry bundle仍是current-C-native-radial-geometry-bundle-v1。这个layout�
 
 ## 4. 正式schema和启动参数
 
-新driver result schema：
-
-    current-C-projective-R300-v3-three-active-complete453-physical-DN-v1
-
-新recipe：
-
-    explicit-current-C-projective-R300-v3-three-active-complete453-recipe-v1
-
-新launcher result：
-
-    current-C-projective-R300-full453-owned-process-launch-v1
-
-新deadline：
-
-    request169-owned-job-science-deadline-v1
-
-新reader：
-
-    current-C-projective-R300-full453-complete-scalar-readback-v1
-
-其余原current-C client config、geometry、linear snapshot/response与wire protocol保持原完整layout。没有静默接受旧sampler result schema。
-
-launcher参数完整沿159：
-
-    python geometry_20261115_current_C_projective_full453_launch.py
-      --recipe ACTUAL_169_RECIPE
-      --recipe-sha256 ACTUAL_RECIPE_SHA
-      --accepted ACTUAL_ORIGINAL_ACCEPTED_FILE
-      --accepted-sha256 ORIGINAL_ACCEPTED_SHA
-      --complete-seed ACTUAL_COMPLETE453_FILE
-      --factory-directory SAME_JOB_CURRENT_FACTORY
-      --factory-result-sha256 ACTUAL_FACTORY_RESULT_SHA
-      --tail-config SAME_JOB_NEW_PROJECTIVE_CLIENT_CONFIG
-      --tail-config-sha256 ACTUAL_CONFIG_SHA
-      --tail-source-root ACTUAL_RESTORED_SOURCE_TOPIC
-      --computations ACTUAL_COMPUTATIONS
-      --job-deadline ACTUAL_SAME_JOB_169_DEADLINE
-      --out FRESH_EXCLUSIVE_LAUNCH_DIRECTORY
-
-complete-seed的字节SHA、明确mesh/states JSON pointer及来源仍在recipe.complete_initial_guess内核验。它只作初猜；原全部状态/RHS、当前target、MaterialTrace和H都会实际重求。
-
-readback参数：
-
-    python root_20261115_current_C_projective_full453_scalar_readout.py
-      --launch-directory ACTUAL_LAUNCH_DIRECTORY
-      --sampler-directory SAME_JOB_PROJECTIVE_SAMPLER
-      --sampler-result-sha256 ACTUAL_SAMPLER_RESULT_SHA
-      --computations ACTUAL_COMPUTATIONS
-      --out FRESH_SIBLING_READBACK_DIRECTORY
-
-sampler-result-sha256在原reader中为可选参数，以便原结果缺失时仍读未启动/失败原件；已产出的实际结果应由workflow传完整SHA。读回绝不借另一个运行的几何或补造缺失文件。
+[Original interface specification, lines 60–112](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-current-C-projective-full453-physical-DN-interface.md?plain=1#L60-L112).
 
 ## 5. 原真实H和完整求解顺序保留
 
@@ -155,21 +105,11 @@ R357改变的是数值far行表示。准确齐次边界在正比例下相同，�
 
 ## 8. 资源、外部中断与完整清理
 
-§10的最终workflow已明确选择资源；源码没有为169新增call cap或改变原最大迭代。原launcher记录的18个算法入口上界是说明，不是第19次阻止科学的门。
-
-实际sampler声明完整112射影传播14400s/25M计划，但同job还有C重建、cut、factory、deep、全部采样、完整BVP与读回。各预算之和不能冒充在一个GitHub job内一定完成。namespace的18900秒对BVP前各段是启动资源计划，不是通用绝对kill钟；sampler绑定/runtime setup仍排除在其两个内部phase时钟之外。原BVP launcher开始后，才按原代码实际执行其同namespace截止和7200秒过程上限的较早者。平台step/job硬限、实际剩余裁剪及读回预留在§10明确。
-
-本launcher保留159实际修正的SIGTERM/SIGINT语义：子进程新session由本源实际拥有，外部信号不能令其成为失控的孤立科学组。原stdout/stderr留完整，退出/关闭/资源/外部信号分别记；未确认自有group静止时不冒完整读回或主动清理。
-
-新reader的complete_scalar_readback依旧要求quiescence以及所有实际read errors为空。失败exit2；成功exit0。完整原trial/FD/参数/final字段和每个sampler candidate由bounded语义块输出；原大状态、RHS、J与factor只做完整身份/明确省略，不重算。
-
-主控workflow只能在读回实际成功与原组静止后删除此次独占临时树。不得用job success、hash一个失败摘要或日志尾段代替完整读取。没有本169科学raw被预存到Git、Release或共享artifact。
+[Original interface specification, lines 157–167](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-current-C-projective-full453-physical-DN-interface.md?plain=1#L157-L167).
 
 ## 9. 交付边界
 
-本组三源不需要先等168零响应成功才能被审读或发表；真正运行时必须由同job实际完成的完整sampler提供输入。这个依赖是原真实来源合同，不是额外审批门。
-
-三份科学/reader薄适配的改动范围仍为来源/schema/完整reader接线；最终workflow另含标准库资源/进程身份记录。实际发布commit与运行号在发生后另行记录，所有数学结果以该次完整原读回为准。
+[Original interface specification, lines 169–173](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-current-C-projective-full453-physical-DN-interface.md?plain=1#L169-L173).
 
 ## 10. 最终三运行件与完整临时生命周期
 
@@ -191,33 +131,11 @@ computations/public-current-C-projective-full453-physical-DN-request.json|37078|
 
 ### 10.1 启动与资源
 
-独占临时根为 RUNNER_TEMP/visible-current-C-projective-full453169。嵌入标准库helper request169_owned_process.py 是12476B/SHA a2af90fceba09ed8d061b781151afab9bcb156cad3c4c23fb0b91b2d6d035e34。它不import数学；只绑定同job/request/recipe、保存原与实际argv、按实际启动时点分配资源、记录PID/start_ticks及科学独占session。
-
-原规则runner3b8b6dd5保持2700秒周期和真实pull/README变更停止。GitHub token只给规则父进程；科学子进程移除GH_TOKEN/GITHUB_TOKEN/MR_TOKEN。每个原C、construction、deep、sampling、BVP步骤均只通过原runner实际建立的独占科学session启动，不在--command后插入多余裸--。
-
-namespace建立时声明18900秒科学计划和2700秒读回余量，job硬上限360分钟。原C3600秒/75分钟step、两次construction domain300秒/20分钟step、deep5分钟step、cut10分钟读回均不改。
-
-sampling声明linear14400秒、point1800秒、25M工作尝试、原depth32/.5norm/12defect/24Taylor、2GiB动态reserve。实际规则startup结束后观察remaining，先预留原BVP7200秒，给两sampling phase共同乘上
-
-    min(1, max(0, remaining - 7200) / (14400 + 1800))
-
-这个比例仅是资源裁剪，不改变方程、完整112范围、误差门、逆像覆盖、原native验收或任意数值阈值。实际原argv、比例和两个有效预算全部存receipt；若无正余量则未启动并记partial。sampling的285分钟step和job360分钟仍是实际外层硬限；setup不纳入内部clock的事实不会被这个计划掩盖。
-
-BVP不修改原recipe。它进入原launcher后，以7200秒和实际namespace剩余时间的较小值作为自有完整过程预算；原SIGTERM/SIGINT转发、TERM/KILL/join与外部中断记录保持。即使已过deadline，仍允许原launcher写出其原始未启动/资源scope；不是由新helper伪造一个数学拒绝。BVP step135分钟。原每linear child1800秒继续与采样linear14400秒明确分开。
-
-初始32GiB可用盘和动态2GiB reserve只是资源要求，没有全流程必完成承诺。18个原算法入口是源级上界说明，不是第19次阻止调用的新增门。全部32/10/17/8和原容差保留。
+[Original interface specification, lines 193–209](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-current-C-projective-full453-physical-DN-interface.md?plain=1#L193-L209).
 
 ### 10.2 原读取与marker
 
-C、cut、construction、deep、BVP/native、rules六个实际读回步骤全部保留。最后阶段C/deep/rules各5分钟、BVP完整语义30分钟合计45分钟仅为资源预留；前段cut/construction已有各自原读回。单job若遇平台中断，不宣称这个预留必然兑现。
-
-BVP读回前先观察全部已登记规则父PID/start_ticks及科学独占PGID。父可能继承runner公共group，因此只核父PID原start_ticks，不要求公共组为空。独立BVP子组还必须有同run/source的原launcher quiescence结果。活流或未知身份会输出未付范围、阻止主动清理，不能以hash可变流冒完整读回。
-
-原新169 reader exit0且scalar-summary明确complete_scalar_readback_without_recorded_read_error=true、owned_group_quiescent_before_readback=true后，workflow才写同run/source的readback-complete.json，绑定实际reader和原summary字节SHA。这是读取完成marker，不是BVP接受。原summary超过单块界时走既有-index-split协议，完整成员仍在stdout；不拼大对象或截trial。
-
-规则读回保全部rule-sync、owned-rule-sync-processes、实际deadline、原recipe、当前native config和dispatch元数据。原mirror在out树之外，不递归打印clone或凭据。规则helper解析失败返回非零，成功才写同job rule-readback-complete.json。
-
-cleanup同时要求六个读回步骤success、两个marker同run/source、原owner再次确认为静止、独立BVP组的原quiescence结果。否则明确保raw直到runner销毁，不主动删除未读输出。只删除自有namespace，包含本次恢复的自有输入副本；不触原repo、外部input或别人的进程。
+[Original interface specification, lines 211–221](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-current-C-projective-full453-physical-DN-interface.md?plain=1#L211-L221).
 
 ### 10.3 已完成的源级核与未发生的结果
 

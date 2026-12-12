@@ -78,24 +78,7 @@ tail anchor / 原零响应初猜资料|6815|e788a28deca2720f1b530c0f60a9301578cc
 
 ## 4. hook 精确改动与原 warm 保全
 
-原 disk core SHA 为 ac2fc99923962d1ee63257a3d118a1bccd25ed1aca64c4fd10460e675c3295b3；原 runtime core SHA 为 f29dc9c7f992fd773f96ca57ec1822f3e28365f653473ee424743801f1e6a96f。
-
-运行时只替换唯一文字：
-
-    const cor=correction(ev,states,target);
-
-为当前 bridge 调用，传入原 ev、states、target、scales、it、M、K、depth。原 internal solve 的唯一边界、evaluate 和十档 trial 源分别绑定 d7d063fe...、9725a6c9...、603924d1...；实际 instrumentation 保原文、替换文、哈希和精确逆向还原记录。Function.toString 不被伪造。
-
-engine-loader 在原唯一 coreURL 编译锚点前插入该变换；worker-loader 在原唯一 let initial,predicted=false 后插入每次 request 的 context 记录。后者**不赋值 initial 或 predicted**。原冷初始化、tangent predictor、warm fallback、last 更新和最终 sensitivity 都继续走原代码。旧原 worker 与两个加载包装的实际 SHA 仍分别绑定。
-
-新 session_origin 明示：
-
-- imported_native_state=False；
-- imported_response_cache=False；
-- supplied_seed=False；
-- original_warm_predictor_and_fallback_retained=True。
-
-它同时保存本次 input/runtime config 和 source-origin 收据、完整 numerical source map 和数学配置。call1也不是外部 seed。每个正整数 native_call 的独立 request.json 保存完整112 height、Jacobian/audit请求布尔、negative-zero sidecar；当前 snapshot必须逐词匹配该次 request H。后续协议请求继续同一个原 worker/owner。
+[Original interface specification, lines 80–99](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request145-current-R273-original-warm-full112-interface.md?plain=1#L80-L99).
 
 ## 5. 每次 correction 的完整当前系统
 
@@ -160,52 +143,15 @@ child stdout/stderr只进每iteration的独立文件，不写原worker JSON协�
 
 ## 7. 原十试步、路径及full112最终责任
 
-每次 correction 返回后原 ten-loop仍按原十个alpha逐一重新noJ，原 guard/strict norm及失败报告原文保留。原迭代上限32、tolerance2e−9不改。全部112Q/112Pi、226维flow中的两个mean、cut/stage/far都保持原原生范围。
-
-路径策略完整列在recipe/request，原零请求先行；第一个正值 s=1/64。只在原 native 真converged后晋升 last_converged_s及调用者记录；原worker last的更新仍由原worker负责。成功后下一increment×2、上限1/4，s达到1时直接传原H_star完整数组，不通过乘1另造近似目标。
-
-中间请求 jacobian:false 仅不请求返回 endpoint J；原native内部fresh withJ仍执行。s=1必须 jacobian:true。任何数学拒绝必须从真正原response、配置、source、current H和原trace/trials完成绑定后分类；不依据Python异常文字或空response猜成mathfailure。
-
-第一个正高度原数学拒绝使本轮path停止；protocol/record/QR异常停止为明确partial。不能把新QR exception当原DSA拒绝。零请求失败单独记录。最大64 bootstrap calls和总墙钟只限制资源，不给不存在性结论。
-
-s=1真通过后，同一个 SharedNativeClient/worker继续：
-
-1. 原真实current-H完整338×112 endpoint response及完整边界 FD；
-2. 原full-DN main，338物理行、完整112core、3active控制，共453状态，left341/right112；
-3. 原RMS/material/域/边界、17 inner trials、8 outer预算；
-4. 最后fresh native J与原audit，以及原physical final cut audit。
-
-collocation tolerance1e−6、BC1e−11、FD5e−5及原native2e−9不变。原高109自由core没有因初猜低三简化而删除。未支付的phase保持缺失/false；中间H收敛、完整QR成功、独立readout成功都不能写成full-DN或完整闭曲面成功。
-
-本轮并未将最终原 graph-based heightJetJacobian/sensitivity改成R273边界导数。它仍必须真实执行并通过原责任，可能自身失败；此时不得借已成功的 nonlinear correction填充 endpointJ或audit。也不把既有旧64 J或audit贴为新128结果。
+[Original interface specification, lines 162–181](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request145-current-R273-original-warm-full112-interface.md?plain=1#L162-L181).
 
 ## 8. 预算、完整临时产物与清理边界
 
-wrapper的18000秒绝对科学预算从启动独立scientific child前开始，包含新的prepare/preflight、零请求、所有H请求、withJ、QR/exact、FD/fullDN和最终audit。不是每次correction另得18000秒。
-
-client把同一monotonic deadline的实际剩余量映射到本机Unix时间，hook启动新因子前读取剩余秒数，传给原factor budget并留60秒transport余量。外层wrapper拥有实际科学进程组，墙钟/规则信号时先TERM后按原宽限KILL。factor局部budget不能替代全局绝对stop。没有预承诺32×10或最后audit能在本run全部完成。
-
-资源参数：Node heap6144 MiB、exact workers2、factor raw上限2147483648 B、BLAS/OMP/MKL线程各1；job350分钟、science step330分钟。每个闭合correction已知固定binary704387088 B，包含原两个formed-boundary-rho；它不含可变整数ledger/JSON/其他full-DN产物，不冒完整磁盘上界。
-
-同步child成功退出、完整delta已在内存验证、returned-correction和journal写完之后，后续原native仅使用内存delta，不再读该correction的线性payload。此时对 snapshot/large-arrays 与 qr/large-arrays 全部文件逐bytes/SHA清点，保存完整inventory和retirement收据，再只删除这两个闭合目录。原states及delta不被改写。因子、常数、exact ledger是先真实产生再清理，没有省略计算冒已完成。
-
-retirement异常只记录清理失败，不改已经完成的候选，也不作为native拒绝。未闭合/失败child产物留至末readout；always cleanup随后只清本request的RUNNER_TEMP树。所有recomputable raw、完整field和factor都不上传artifact、Release或Git。旧frozen helper中历史descriptor标签不授权新上传；本轮顶层保存合同明确temporary-only。
+[Original interface specification, lines 183–193](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request145-current-R273-original-warm-full112-interface.md?plain=1#L183-L193).
 
 ## 9. 原值读回、失败传输与90KB边界
 
-client在每次原solve返回或抛错后，将实际closed correction journal逐行打印为 request145_original_R273_correction。大记录显式标 summary_complete=false 并保原record size/SHA；不把被省略字段变成空成功。
-
-新reader只读已有JSON/log，不读取已删除大数组或重跑模型。它分别保留：
-
-- 原height path全request主表、完整原trace/trials/response与warm/fallback事件；
-- 每correction的实际H/state/matrix身份、withJ原norm/minA/minD、eta、完整QR原summary、factor计数/formed model/exact读数；
-- 真正child exit/signal、原stderr/stdout文本范围、bridge-failure及原checkpoint/delta描述符；
-- 完整临时raw清点/删除receipt的scope；这些metadata不冒新数组字节审计；
-- 原endpointJ、boundary FD、fullDN/finalaudit是否实际返回，以及原全部失败/partial标志。
-
-reader还按实际iteration目录补充被外层信号中断、尚未写journal的点；没有returned-correction就不称方向已经返回。每个额外compute事件也有明确89KB范围，超限为省略记录而非造成功。
-
-最终紧凑JSON≤90000 B，经GITHUB_OUTPUT传给独立report job。首次降级即 summary_complete=false，明确被摘要的section及原完整对象哈希；极端情况记录真实transport_error，绝不由readout成功推断scientific成功。hash口径是compact UTF8 JSON，不含打印分隔LF。report job只打印这一个摘要与bytes/SHA；主控需要时可再读compute事件。原重新计算数据不作为新长期附件。
+[Original interface specification, lines 195–209](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request145-current-R273-original-warm-full112-interface.md?plain=1#L195-L209).
 
 ## 10. 实际CLI与工作流
 
@@ -228,22 +174,5 @@ reader还按实际iteration目录补充被外层信号中断、尚未写journal�
 
 ## 11. 冻结文件清单
 
-下列 runtime、recipe、request 位于本topic computations；workflow位于 .github/workflows/。每件都是一个完整小文本Git blob，不是文件分片；blob创建不移动任何branch/ref。
+[Original interface specification, lines 230–249](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request145-current-R273-original-warm-full112-interface.md?plain=1#L230-L249).
 
-文件|字节数|SHA256|Git blob
--|-:|-|-
-`exact_20261115_original_r273_current576_system.py`|28284|`3557608524becae2bbf1c2100af12c865082329efccbd5078008cb2c8591c101`|`201df7ef56490681985ea825172ffaeb2e7ac15d`
-`exact_20261115_original_r273_current576_chain_qr.py`|21836|`d5d9874242499df7a79fe4411a420de0cfe8464c64c80dd9c18ec501d226a296`|`3c83010c02930241539f3a225bd5af8f9732dc3b`
-`geometry_20261115_original_r273_tail_client_hook.mjs`|46729|`f13b0a0d3f7e6d3487f0eda92dc9e76117137ee106c9f33471e762e35c9106e0`|`bc95be5fd5edb50ff5b49d57ce24838f06e9a7ae`
-`geometry_20261115_original_r273_tail_client.py`|18253|`2fe2c25233061de0fd89b7af72cba5ddd2e2d144889492ec42156f781c4828a9`|`53559673565da980e55a58bcfd9927f44644520a`
-`geometry_20261115_original_r273_height_path.py`|23355|`73c62d94a60eb1ee2fd50d68c14d6af29c590729fcdb764c5c4036ca963305ed`|`59e0b294ecde023f1525fefb72fc2fd020eda692`
-`geometry_20261115_six_control_r273_height_full112.py`|46439|`d1f21025a91234252c856cb15bf26ce48e2628e8fa92352a9d98ffd53b14a69d`|`e70e762a79f6ccb021e5a35f188552f1f9949e36`
-`root_20261115_six_control_r273_height_run.py`|9959|`f5f86bbac39011ea18396aecd62db2af86a2f2ed787199523e0ac8cb3a89f754`|`533d2d4639e232b6c3c9155d6b48e67aaad0df27`
-`root_20261115_six_control_r273_height_scalar_readout.py`|37864|`be629d07ce38ad67ea436f8ce1cf55b3484c06e5db7fff575ad755d4bac9d84d`|`4a1bea3d6b8a0d5abc7f93cd7fba9b706896e3f1`
-`actual119-batch3-r273145-lambda0p001-recipe.json`|5807|`e9f724327bbe0303d1de4e832e2f56cd704cd71c6d396d5cfbc4eb00fb78ef33`|`a9f25e7b378a85798423e24cca608dd32ad317e9`
-`public-six-control-r273-height-request.json`|27494|`8800b003bb21dc36d7d4a9739d9f0e8e9f16109754d2d4a9c8f628012a24c99c`|`ba40915842a86adc911aa2b8ad5e8b1f5edac991`
-`visible-larger-public-six-control-r273-height.yml`|17831|`ee8c23ff2d31828416a2d21fd6b5ddc2fe1db0df0efe8cff84e8f12c9a494904`|`e6240358da0aa6714a1ce902aa1cae32b481914e`
-
-完整相对diff的基线为第3节所列原件及实际124 wrapper/reader/recipe/request/workflow。diff和静态检查可从源重新取得，不是不可替代的科学数据，也不是第145轮接受的附加门。
-
-本接口仅给出尚未运行的第145轮可执行合同。实际开始、原拒绝、工程失败、资源中断、当前H端点成功或最终full-DN结果，均待原Actions记录逐项决定。

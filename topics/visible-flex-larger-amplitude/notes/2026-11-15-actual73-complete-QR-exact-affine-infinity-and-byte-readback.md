@@ -16,55 +16,11 @@ Actual73 的三轮完整当前 QR 都返回了方向。每轮保存的全部 cut
 
 ## 2. 两次实际执行与保全来源
 
-项目|已发生的身份
--|-
-原 native Actions|[43657001633](https://github.com/Rogerhu12/math-research-public/actions/runs/43657001633)，source `9515d5aaf7c68f8efd366438d6bd81ce73c3486f`，job `132637631246`
-原完整 artifact|`14141540502`，`visible-mainline-nojprimalnative-43657001633-1`，1,752,742,419 B
-原 ZIP SHA-256|`3430597bc72c02c387b62fd908b229c87c7caa01d4d14e2599c66f834480eef9`
-完整读回 + 独立 R276 Actions|[43664753410](https://github.com/Rogerhu12/math-research-public/actions/runs/43664753410)，source `4a2824deaf68a6fd1a55ae464aa87737956a42f7`，job `132661544403`，success
-读回 artifact|`14142311462`，4,389,973 B，ZIP SHA `e75cb8837efc6779d0f3a24df892bcc42928a25dca950f2bf594ba3b7abecf55`
-原 native result|`result.json`，7,583 B，SHA `ade4fdac3adce104cb4e216e9d2f40b219bfca47d2c027ac548e6c65f65ab394`
-本文完整原字段读数|[2026-11-15-actual73-complete-QR-R276-original-readout.json.gz](2026-11-15-actual73-complete-QR-R276-original-readout.json.gz)，96289 B，SHA `9a4df921100a7635a9e91c140557fadc7c6335ed809d6522e57979025e4e3f93`
-本地返回报告字节回执|[2026-11-15-actual73-returned-reports-byte-receipt.json](https://github.com/Rogerhu12/math-research-public/blob/b658b6b7c2d1bf971bef34e6f7afd406d9ce771d/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual73-returned-reports-byte-receipt.json#L1)
-
-原科学 step 失败；原完整 artifact 上传成功；原 publisher 又单独因 HANDOFF 规则行重基冲突失败。后续读回 job 的成功表示传输、字节审计与独立诊断完成，不能改写前一科学结论。后续仅恢复已有小原件的出版，没有重跑 native。
-
-本地只读这份已由 root 唯一下载并核 size/SHA/CRC 的小 artifact。所有科学数值来自原 Actions 或独立 R276 Actions；本地操作限 SHA、gzip/JSON 完整读取、描述符/字段相等、数量统计与原字段排版。下列 64 位十进制有效数字显示串均逐字复制；完整整数分子分母仍在读数中，显示串不是区间外包，也没有用于本地重新比较。
+[Original interface specification, lines 18–33](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual73-complete-QR-exact-affine-infinity-and-byte-readback.md?plain=1#L18-L33).
 
 ## 3. 三个当前系统的完整身份与字节范围
 
-原失败61末态只作为第一次原始初猜，未复用它的旧 J、旧残差或旧范数。每轮 snapshot 都绑定本轮 fresh withJ 的完整 577×224 状态、576×224×224 J、stage-out、stage-residuals、原 σ、cut/end、target、完整 physical H 与 far graph。原 9 项 `rawNode` 物理映射没有被误作 577 项；cut/far 当前误差没有投影掉或清零。
-
-新 flow `f9b292c4…` 是独立标识的 noJ-primal 变分实现：完整 226 态先沿原 noJ 运算顺序推进，切向再只读该次捕获的 root/RHS 字段。它不是原旧 withJ 的同字节别名。原 core 的 `evaluate` 正文和十试步正文分别绑定 `9725a6c9…`、`603924d1…`；只将唯一 core correction 调用替换为 R273，另外明示替换 `flowStateWithJacobian`。
-
-轮次|当前状态 SHA-256|当前完整有限矩阵 SHA-256|形成后 QR 目标 SHA-256
--|-|-|-
-0|`b34daaf8ad1841b452707c669236ba38731d1f97506af4bbfe1a22e39d814013`|`3394f1eafb4a2b22400c92ebf0378a5cb37a7cdd77484bb79bcf3887ba214dfe`|`9358e9f3a088e1718f9ce94af88fe4be50445fd190fe71f17ab555a0cec30f51`
-1|`a45516548d6a4862da3d1a7e1c86b37a3cd97a6eed00fc34ea00ff4cbc0ee0ef`|`bcbf0e418f338e3366fdb569d4549b46ee52b64756bd9e3e13a8b12bc38e6ed0`|`d1574092ea4da74a0603a82146ba4b43703a1b8a26ea8425f9b2b5c9fe14071f`
-2|`f6abeb044a692342f2e3184776bacb34ddb2cf499517fecbc41fb36e7e279ad6`|`6ea4b16fa7e41ae1099a3e792b67c19cf6c9d4ae41f5c3209fa84d43c5f8fbd8`|`e14302add5514343df9f2f0766405dd41dd9d0b8d44d559e9fc6d10b029daf3c`
-
-每轮的实际 Actions 字节范围相同：
-
-已保全对象|每轮范围
--|-
-当前 snapshot|10 个数组、583 个原 chunk、576 个完整 J block、234,318,472 原字节
-QR 输出|1,168 个数组描述；其中 1,167 个 f64 数组，另有完整精确行账
-完整节点因子|577 个节点，全部 R/S/affine；最终块保完整 R/affine
-纯常数|全部 129,248 行保留；与因子合计 464,891,392 B
-罚项|577 个原节点的 ηI，各一次，η=1
-精确原方程行账|578 个 block = cut + 576 stage + far，共 129,248 行；不含人为增加的 η 罚行
-原坐标方向|全部 577×224、129,248 个有限 binary64 分量，checkpoint 与完整原 rawδ 字节相同
-三角结构|14,411,152 个 R 下三角零字逐位核验
-
-完整原 ZIP 有 5,358 个成员，解包总字节 2,139,890,233；Actions 输入目录 inventory 的 5,359 项还包含取件器回执。该 Actions reader 完整检查所有实际导出文件，三轮均 `passed=true`、`complete_qr_scope_verified=true`，`actual_audit_errors=[]`。每轮均读完所有精确行、原行序、每 block 的 J/δ/σ 身份和保存的最大见证；这里的 byte reader 没有重做乘积、求和、除法或重新取最大。
-
-本地对返回小包 87 个文件完整读入/解压/解析，核了 35 份逐字导出的原 native 包；将每轮完整 detail 中所有文件、1,167 个 raw 描述、577 组因子/常数描述及 R276 的原输入，对照 Actions 的完整 inventory。所有链接相同，零差异。此处的全大阵审计发生在 Actions，本地没有再次读 1.75 GB ZIP 或重载原完整 J/因子。未导出的形成后 V/rho 系数只保原 hash/身份，不冒称独立大阵审计。
-
-轮次|完整精确行账未压缩字节|未压缩 SHA-256|完整原 δ SHA-256
--|-|-|-
-0|11929600|`821c36e89dc0d4177f8a0767b1559c27464b3819b9247d5daaa173fe60e6b718`|`b0b03de8a586ccaffeb39c8a99fab08cba5d90df23ad7c3d3f7a45f49c60eba3`
-1|11918628|`9255765336168a6c054fa5f9ee2c61fb36d904aa5222374c07634c2468902ac8`|`1de947f4b3625dde52cc0ad7d2eb6bd9e20dcbb8c3bc2b4196a8199fb6a05ac8`
-2|11922601|`78d86c828bafbea15720c366245e49bbd43b38769c89886f2ada7aae8a6ee179`|`4b4b1aaacd96910635a03f97d45957ae995c724997a0e18b66ac1d06408e294a`
+[Original interface specification, lines 35–68](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual73-complete-QR-exact-affine-infinity-and-byte-readback.md?plain=1#L35-L68).
 
 ## 4. QR 目标、精度与原未缩放 exact 读回分开
 

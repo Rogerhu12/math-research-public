@@ -14,30 +14,7 @@
 
 ## 2. 最终文件与来源闭包
 
-以下SHA均指最终完整UTF-8源码/配置原字节。除workflow位于仓库根.github/workflows，运行源码和request位于本题computations。kernel是已经发布的R405原件，其余六运行源、request、workflow和本接口是192独立发布件。
-
-角色|文件|bytes|SHA256
--|-|-:|-
-kernel|geometry_20261115_native_exact_digit128.hpp|18871|5c2a0cb17c5fedfa5fe98b193d586b2e82171de20ddc61bcbfdf04ec556329fc
-header|geometry_20261115_native_exact_digit_operator_trace128.hpp|28018|c80e4288f39ffc32fd569a7810d95ffa01fa14671fc2b1bc6acdb0d890698809
-stage|geometry_20261115_native_exact_digit_operator_stage128.cpp|12664|a9f13b780ee41d2233a238ac3e833afe7228a69f254040576c91bdcb2a3e236c
-launcher|geometry_20261115_native_exact_digit_operator_final128.py|28767|b6fc7a0e2053b51baf5c47273614f57858238a377289215accc53a50bba6311f
-helper|geometry_20261115_native_exact_digit_operator_final128_same_job.py|38353|a1bd516f9c7af35ce4e04154edc31e70363cd066cb7188df15edc359b02b26b4
-bridge|geometry_20261115_native_exact_digit_operator_final128_bridge.mjs|15783|8a42c96fb50c9fbfecc881ba10ad7e067c36deb28e69184873b63517719874a6
-reader|root_20261115_native_exact_digit128_necessary.py|36795|cb01ec862ad0ae0164ba73c9b25c21cb5a1657f9ea64fafbcbb104aa99862c9e
-request|public-native-exact-digit-final128-request.json|54752|a04aa73c1ae4a1f73af77203233295914937f421c45295f9bbac8908e17352cd
-workflow|visible-larger-public-native-exact-digit-final128.yml|29498|6c56f6f4d36faacc214b6706e891fb454399b62ecc475fadc3f75febf7498def
-
-本请求源表为原190完整70 pins原值保留，再加七个实际新运行源，共77。保留旧文件作来源约束不等于执行旧入口：
-
-- 新stage实际include新算子header；新header同时includeR405内核及原190 header。
-- 原190 header提供原容器、元数据SHA、原标量helper等，并继续include原186 hoisted header。
-- 原186 header继续实际提供D6现场记录、完整primal、名义因子回代和原reference接口。
-- 原950e operator header由原v2 qualifier在同一个临时编译目录生成4610派生副本；完整非空geometry参数batch仍走这个原R305 fallback。
-- 原190 stage/launcher/helper/bridge/reader只作为冻结来源，不能误作本次执行件。旧70所有pins未改。
-- 原R283数值prefix、shared trace、boundary与physical来源按原v2 qualifier消费；不加入strict single-field证书三源，也不以single-field代替576×224。
-
-编译时精确复制新header、R405 kernel、原190 header、原186 header和新stage，逐字SHA核对；随后绑定原qualified fallback与完整原prefix。只有实际translation-unit路径改为这个临时副本，原g++ flags不变。引入的依赖仅为已经使用的GCC unsigned128和标准C++容器，无Boost/BLAS。
+[Original interface specification, lines 16–41](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request192-full-bit-dyadic-complete-final128-interface.md?plain=1#L16-L41).
 
 ## 3. 真实原输入与首个当前现场
 
@@ -144,42 +121,11 @@ stage线程|4
 
 ## 7. 同job元数据与一次必要读回
 
-新的主要schema为：
-
-实际对象|schema
--|-
-request|public-native-persistent128-exact-digit-final-components-request-v1
-same-job helper|native-persistent128-exact-digit-same-job-final-components-procedure-v1
-component launcher|native-persistent128-exact-digit-contracted-trace-final-components-launch-v1
-stage|native-persistent128-complete-dyadic-recorded-stage-maps-v1
-必要summary|native-exact-digit128-complete-chain-necessary-readback-v1
-
-内部资源计划/lifecycle的独立exact_digit schema由同一helper与bridge逐字对接；它不是旧190字段的重标签。当前源SHA、真实run/source环境和所有原输入/输出file receipts仍绑定本次执行。
-
-同job临时目录使用native-exact_digit-final128-owned-work；close receipt为native192-child-close.json。完整原stdout/stderr、root traces、矩阵、column payload、owner journal及四组件summary只保本次Actions临时文件。
-
-always必要reader仅做stdlib JSON/字节/SHA选择，不打开科学array进行新计算。它保原owner所有实际trial/evaluation与实际key-set，只有完整字面相等的evaluation才共享；保全部请求stage的真实地址和原失败/未完字段，只有非地址字段完整相等才共享一个正文。成功大列、矩阵、因子等只给原identity/count和已读取范围。
-
-192新增完整聚合digit计数：真实span/limb最大值、fast/wide调用、integer partial数量、原nonfinite失败、rounded-zero/subnormal/overflow、宽整数长度等。它们是实际运行结果，不作为接受门。完整原C残差、原component flags、所有真实异常与未启动下游仍属于必要范围。
-
-公开只输出一份ASCII JSON，硬上限90000 bytes，标记为BEGIN_VISIBLE192_NECESSARY_SUMMARY / END_VISIBLE192_NECESSARY_SUMMARY。没有将完整大树、科学stdout或矩阵编码/拆分后搬运。若实际必要选择超限，诚实transport_complete=false并返回协议70，不能声称complete，也不靠删科学试探通过读回。
-
-工程错误原文按原reader的必要行选择规则返回，同时保完整原file bytes/SHA及明确未返回范围。编译错误不能只有SHA却丢失所有可解释原文；但科学大stdout不伪装成诊断分包。
+[Original interface specification, lines 146–168](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request192-full-bit-dyadic-complete-final128-interface.md?plain=1#L146-L168).
 
 ## 8. 清理责任
 
-原owner/probe的临时metadata视图与插入点沿190，只换实际helper/bridge/component身份。数值owner的原每次trial/QR消费规则保留；最终组件现场直到必要reader执行后才允许清理。
-
-清理需要：
-
-- 实际fresh child已wait/reap且close收据成立；
-- 本次必要summary真实完成、transport完整；
-- 观察到request-owned目录内没有仍活跃的owned进程；
-- workflow再次核同目录/uid/containment与对应原收据。
-
-science失败但必要scope完整且owner已静止，可以清本次可再生临时文件；必要scope不完整、读回超限或quiet未付则明确skip。runner最终销毁不等于可恢复现场。没有上传新artifact、Release或Git raw，没有把输出换名当后继accepted原件。
-
-actual91旧只读树的权限恢复仍只限本request真实同uid owned目录，不跟随符号链接、不操作其他目录。新入口不执行任何外部消息或分支变更。
+[Original interface specification, lines 170–183](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request192-full-bit-dyadic-complete-final128-interface.md?plain=1#L170-L183).
 
 ## 9. 文件差异与静态完成范围
 

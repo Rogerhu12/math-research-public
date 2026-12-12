@@ -144,45 +144,7 @@ probe失败可能只完成第一列；实际调用数和未返回记录照实保
 
 ## 6. 原输入、完整source与唯一请求
 
-四数学输入仍是第142轮的原字节：
-
-输入|bytes|SHA256
--|-:|-
-accepted|2614352|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`
-prepared|4220043|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`
-tail_anchor|6815|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`
-tail_config|2161|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`
-
-按原 workflow 从历史 `8bd267107cc8710d371f3b62c02986655ac965b0` 精确取回到本请求 RUNNER_TEMP 并核原size/SHA，原78源恢复也保留。不向当前main、Release或新artifact保存这些可重算数据。
-
-原93个运行/来源pins和5个support pins全部不变。新增 helper、producer、wrapper后为96项，新增reader后support为6项。31→33科学闭包仅新增新helper及新producer；R3105004、旧R299d4c9、旧1425acf均保留原身份。旧142 wrapper/reader只作历史来源，不执行。
-
-新 producer `R259-nine-control-full-three-direct-normal-response-carried-radius-trust-recipe-v1`；status `nine-control-direct-normal-response-carried-radius-status.json`。
-完整reader `nine-control-direct-normal-response-full3-curved-trust-segmented-scalar-readback-no-raw-retention-v1`。
-wrapper `same-nine-control-direct-normal-response-eight-direction-single-temporary-batch-v1`。
-request `public-nine-control-direct-normal-response-single-temporary-batch-request-v1`。
-
-文件安装位置：
-
-- 四Python源、配方和请求：`topics/visible-flex-larger-amplitude/computations/`；
-- workflow：`.github/workflows/visible-larger-public-nine-control-direct-normal-response.yml`；
-- 本接口：`topics/visible-flex-larger-amplitude/notes/2026-11-15-request146-direct-two-normal-response-interface.md`。
-
-唯一push trigger只匹配 `computations/public-nine-control-direct-normal-response-request.json` 的完整topic路径，不修改旧142请求或workflow。保留原 Python3.12.14、NumPy2.3.5、SciPy1.17.0、python-flint0.9.0及单线程环境。原metadata runner每2700秒真实pull/read双README、遇新规则停科学；科学checkout固定。当前已读root/topic blob分别为 `21bd547f56590b7f2dd279d0297efb289a9b2783` / `bff8aea253a9e6a7a4fac28d810ac454c5499fec`。规则更新必须按实际新内容处理，不能绕过原runner。
-
-workflow保原H唯一规则记录行及原大小约束、git no-GC/merge.stat=false、原token隔离和进程组停止责任。新wrapper实际CLI为：
-
-```text
-python -u <computations>/geometry_20261115_nine_control_direct_normal_response_temporary_batch.py
-  --request <computations>/public-nine-control-direct-normal-response-request.json
-  --request-sha256 <该请求实际完整SHA256>
-  --repository-directory <本次固定checkout>
-  --original-input-paths <RUNNER_TEMP中原四输入路径JSON>
-  --rules-directory <本请求rule-sync>
-  --out <RUNNER_TEMP>/nine-control-direct-normal-response-temporary-batch
-```
-
-wrapper再调用新producer的原四输入、显式recipe及其SHA、实际半径、`--candidate-steps 8 --backtracks 20 --normal-iterations 12 --normal-backtracks 20 --normal-target-tolerance 1e-8 --candidate-resonance-tolerance 1e-8 --interval-bits 160 --interval-depth 14`。没有重跑第142轮轨迹、读取失联raw、native bridge或隐藏第二child。
+[Original interface specification, lines 146–186](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request146-direct-two-normal-response-interface.md?plain=1#L146-L186).
 
 ## 7. 完整输出和临时生命周期
 
@@ -194,28 +156,5 @@ wrapper再调用新producer的原四输入、显式recipe及其SHA、实际半�
 
 ## 8. 冻结文件与完整差异
 
-role|文件|bytes|SHA256
--|-|-:|-
-helper|`geometry_20261115_nine_control_direct_normal_full_merit_candidate.py`|24043|`485e5fd8b71bce6365084cca518a2b42e2e58d302933bd868c38995b59ad6a55`
-producer|`geometry_20261115_small_core_nine_control_direct_normal_response_recipe.py`|51746|`c717bafb95854bef7b60048a8194b9949a30fbff29bc5e1eee8a0dbb25cf233b`
-reader|`root_20261115_small_core_nine_control_direct_normal_response_scalar_readout.py`|33912|`60b9fa8ba6b071f367ea89efb23add861a473957d26dce8476feda7841f9e95c`
-wrapper|`geometry_20261115_nine_control_direct_normal_response_temporary_batch.py`|59280|`0824c5830d310eaf11d68567c535fa5d9b0c5f093466e3dc79bfabc1b82464a0`
-recipe|`actual142-final-nine-control-direct-normal-response-recipe.json`|2455|`63e9ccc0e45c3b3e5a3c5f4a5cad1aa3ed6ddc682e3c98ca2155a80eb4665ebe`
-request|`public-nine-control-direct-normal-response-request.json`|58056|`80f2fa09dd1e4a853d652d86754fe74394c1f5344c57325a127d38ff0f2d3ae0`
-workflow|`visible-larger-public-nine-control-direct-normal-response.yml`|23724|`8e01c9d238d77df3b263be66d4e10ef2eb9ae326a5796acbbf1f6717d4736bb9`
+[Original interface specification, lines 196–221](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request146-direct-two-normal-response-interface.md?plain=1#L196-L221).
 
-四源及三接线均只创建无ref的公开Git blob作文本保全，由主控统一发布；这里没有更新branch、commit、PR或触发Actions。旧来源无修改。
-
-以下差异是每个新文件相对真实基线的**完整文本差异**：helper对R29919265B/d4c9，其他对第142轮冻结文件。既有93+5pins及全部4inputs的相等检查只比较原字符串/JSON身份。
-
-差异|bytes|SHA256|未引用Git blob
--|-:|-|-
-helper|9322|`aa726b9093e73536e8dc795e3309b6003e0225a859a90ae46e88e8ec31e0fe39`|`f296d8f5f91b6b915a8498fc410548a54ab5ad9f`
-producer|14850|`85e2cf1d1df2d04ce82d4389d47e70f9b842f45ee57df54fff569e058d25d661`|`dc8dc85901895022a013baf0b739531331dd9365`
-reader|9983|`796b0a2e2712c1a8fa4ffb5e49547d603a2a6dfede202b042e08dfea98bb4765`|`dad57f9f62b49474cf95a126e97bf061cb4b9080`
-wrapper|14212|`a7e786401b07062eae6842ed7f57e3127469db146de4cfb28114d8bf5e830f4d`|`26f977d2ed1f1202e25bd65ee161d2c70ac0332f`
-recipe|2421|`c41dbfc51ea5e1997f219ce2689a38e07e750ef8015ecd668a18f3074dd5f056`|`b9970f2e17fda67eb58ef2c0dd745d55aa5a3bfe`
-request|46528|`863ba5fb88c7cfdec6b6dca4ecf64817e500004cce3ad0a985650eaa3164ddfb`|`3de900b5e24016c29c67e37db3e663f7223dc2f5`
-workflow|26910|`ce022f291a2b8af7ffb78cd0a2352ef64a17844508d0d9db5a4f0a54938ef203`|`ca875613024f601a066ccce290400b0fab897d6c`
-
-源码检查仅包含原文本读取、逐项替换的逆恢复、原数值块字节比较、完整差异、JSON字段及来源闭包/哈希。终端失联期间未声称本地Python AST、Bash或数值测试已运行；已保留原Actions setup对全部源的AST/compile步骤。没有生成科学fixture，也没有以独立审计作为新科学门。

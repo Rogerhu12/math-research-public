@@ -12,46 +12,11 @@
 
 ## 2. 冻结运行文件
 
-文件|字节|SHA-256
--|-:|-
-root_20261115_continuous_nine_target_enclosures.py|69431|6dfb79be9b77e85ffff496e4349b9c6b01c1ab74f28d0a64bf76d4dc8cadb768
-public-continuous-nine-target-enclosures-request.json|13405|a4894d6bc0388121c07e6b4b47d019d1004a14f5a44878415ba9f1f7e9cfffe3
-visible-larger-public-continuous-nine-target-enclosures.yml|50748|3995b487f98f3c61cf28cc0418f666c9cb1ae6748156930718fb889f4ed5a9e9
-
-第一、第二件目标路径在本课题`computations/`；workflow目标为`.github/workflows/visible-larger-public-continuous-nine-target-enclosures.yml`。本接口目标为`notes/2026-11-15-request151-common-coordinate-target-enclosure-interface.md`。全部为新文件，不修改已发表147源、request或workflow；科学源全diff就是该新源全文。
-
-原对照workflow为`visible-larger-public-continuous-nine-construction.yml`，38,452 B / f539e75219d2c7c85fbf335c5e1d17ccc9a2fae3e3af56b631c5d4a0516a034a。本地两份完整差异为`workflow-relative-to147.diff`、`request-relative-to147.diff`，只是可由公开源重得的临时静态材料，不是要保存的科学数据。
+[Original interface specification, lines 14–24](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request151-common-coordinate-target-enclosure-interface.md?plain=1#L14-L24).
 
 ## 3. 原子147与当前完整来源
 
-真正传给原wrapper的仍是`public-continuous-nine-v3-construction-request.json`：17,398 B / 4b6f78bb25e0d87354e2ad786637fc9e4db5c7c34774d3cad4716638552ba707。其schema仍`public-continuous-nine-v3-construction-request-v1`、request_number仍147，不能把其中一个字段改151后声称同原件。
-
-当前源闭包恰为原19件加独立消费者，共20件。没有把旧source当新producer的自身身份。
-
-完整source basename|SHA-256
--|-
-geometry_20261115_stored_continuous_E_cover_v3.py|f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df
-geometry_20261115_stored_continuous_E_cover_v2.py|004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea
-geometry_20261115_stored_continuous_E_cover.py|9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed
-tail_frozen_geometry.mjs|db6664fcd7be618d2b684c39c01c53d97833d11e14af206b12c71e4b058713e3
-strong_frozen_calibration_factory.mjs|77e9d2fc0e277ef69c9a4300ceba2d3d6b03056fc6a4868fab049a1a1c290247
-closure_bounded_point_cache.mjs|35289a4de44ec409bc211f82c7a1bee81a10c6bc1c5fb31e4ca9a8634cc09043
-exact_20261114_closed_background.mjs|be358bf780c88ebd85cdf07d9e8d2cc3b37ca20a4d8ea3a1ba69e7c40c2c4e1b
-exact_20261114_public_resume.py|11399783f01b145ee3f23d88213af368daee9c16dfb858b40dd7316870b300a5
-source-dependencies.json|7de25376ab0ec10277840ccdca8ec6b46b41bee6add97acd9d38c06bbc8cd941
-root_20261114_current576_rules_runner.py|3b8b6dd5eb5df373ffa14525f02e1a0376bafc2da91ce564631f771752e2afde
-geometry_20261115_stored_C_v3_cut_twojet_readout.py|1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed
-geometry_20261114_full_prefix_operator.py|a9a25d96eeb286d9f2214f997c992e50e42f6e6ec2bc59c136a183febe2a0703
-geometry_20261114_full_scalar_profile.py|8ff23e31a58d0f8b087929d69ac8d6f9b6f2777615e50eef5ebe40ed7b6bed6b
-geometry_20261114_prefix_controls_profile.py|f019e6b33c8e1776d5cca87c22efadd0f999766b894be855efb53ad10b4d6a24
-geometry_20261114_full_dn_augmented.py|f76b9c37b8549bc670ad5fe95ccc2da6c1da1a967256f21d23eba4973495d87e
-geometry_20261115_continuous_nine_scalar_factory_v3.py|0d89370df95c6063cb336182d87137705d5e4ddb87625a3fb1b58b35695a621e
-geometry_20261115_continuous_nine_scalar_numeric_v3.py|7cfab12ebb8bf4a948336e7c605ea096a9597be43a4582f166f9067850ea4b60
-geometry_20261115_continuous_nine_augmented_v3.py|d86f6fdf3cf59df3d45c907c655fe54ab830180facd27b7402e649b2e14d151b
-geometry_20261115_continuous_nine_v3_actual_construction.py|738dd352cf62fbd47eb80e867ac441b7d0c179074cbee93fb8dd6528ba0d4cb0
-root_20261115_continuous_nine_target_enclosures.py|6dfb79be9b77e85ffff496e4349b9c6b01c1ab74f28d0a64bf76d4dc8cadb768
-
-原request的原公式source map、source-dependencies恢复合同、连续C精度/六primitive/160×9头部/全部深尾、cut完整查询及原whole查询不动。恢复由原`prepare_public_source`执行一次，原输入通过公开历史8bd267107cc8710d371f3b62c02986655ac965b0中的真实blob恢复；当前checkout不被切换。
+[Original interface specification, lines 26–55](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request151-common-coordinate-target-enclosure-interface.md?plain=1#L26-L55).
 
 ### 3.1 原1800s来源与本次3600s实际预算分开
 
@@ -170,49 +135,11 @@ R330固定语义叶盒的宽度不能靠无限u二分消除；本请求不改E�
 
 ## 9. 真实文件与中断恢复
 
-RUNNER_TEMP下新目录`visible-continuous-nine-151/target-enclosures`仅属本请求。正常输出有：
-
-- `input-binding.json`：当前所有source/input/result身份，完整tail binder、实际core/recipe、全部definition逐字段比较、参数字和partition字；
-- `original-Q-to-fixed-grid.json`：每个原DAG节点的Q端点、新grid盒和包含核；
-- `complete-public-query-plan.json`：全部419原闭公共片；
-- `all-evaluated-nodes.jsonl`：每次完整科学查询的全原返回；
-- `cover-transactions.jsonl`：真实coarse commit、split begin/commit，所有正在进行的两子责任；
-- `complete-current-cover.jsonl`、`complete-unresolved-frontier.jsonl`：最终全部叶与未决/反证/未访问范围；
-- `result.json`：完整结论、每原片覆盖、来源与文件身份；`summary.json`：独立report读回。
-
-每个完整node及每次已提交split立即打印；正常结束逐叶打印当前完整cover和每个pending/refuted记录，不只给计数或SHA。完整input/grid/result元数据按12000个ASCII字符分段，外层JSON每帧≤89000 B，可按序拼回原canonical文本。最终独立report上限90000 B，含全部总flags与实际原结果身份，完整科学行在compute日志。
-
-独立`--readback-only`模式在always步骤执行，仅解析本job原JSON/字节和事务，不求任何新多项式/区间/norm。正常有summary时核完整result后直接重印。若没有summary，它逐条转发所有实际node，按已提交coarse/split重建当前cover IDs；用已记录端点字符串核两子拼接，不重算有理值。未完成split保父，所有未提交原片与全部pending逐项输出；没有plan时明确缺计划，不捏造419区间。尾部破损JSON行以完整原字节的surrogateescape→内层ASCII JSON保全，不只留hash。
-
-正常科学返回0表示这个有限消费者的覆盖、域与宽度工作目标均已完成；2表示实际来源/实现/包含异常；3表示合法保全的未决/资源范围；4表示已由闭包围支持的至少一个准确域反证。它们均不等于native结果。报告传输超限另记70、summary_complete=false、transport_complete=false，不改原scientific_controlled_exit_code。always metadata recovery不会把原科学exit改0：workflow另保`steps.target.outcome`及原E/construct outcome。
-
-外部强制杀进程、整个job截止或服务日志丢失仍不能保证所有最后字节已刷出；恢复只消费确实存在且完整的行，不冒完整未保存的后缀。原始结果及规则runner actual状态在清理前读完；没有artifact、Release或Git raw。
+[Original interface specification, lines 172–190](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request151-common-coordinate-target-enclosure-interface.md?plain=1#L172-L190).
 
 ## 10. 实际CLI与同job编排
 
-新科学CLI为：
-
-~~~sh
-python -u root_20261115_continuous_nine_target_enclosures.py \
-  --request COMPUTATIONS/public-continuous-nine-target-enclosures-request.json \
-  --original-request COMPUTATIONS/public-continuous-nine-v3-construction-request.json \
-  --inputs-directory BASE/original-inputs \
-  --tail-cover-directory BASE/continuous-E \
-  --cut-twojet-readout BASE/cut-twojet-readout/cut-twojet-readout.json \
-  --construction-directory BASE/construction \
-  --code-directory COMPUTATIONS --repository-directory WORKSPACE \
-  --out BASE/target-enclosures
-~~~
-
-`COMPUTATIONS`、`BASE`、`WORKSPACE`在workflow中替换为真实绝对路径；不是待补科学输入。`BASE`为RUNNER_TEMP内明确151目录，`WORKSPACE`保持触发source checkout。
-
-源内仅Actions同库能运行算术。当前E先显式3600s、cut完整readout，再原factory两次300s域检查和真实numeric compilation；新target900s随后独立进行。原C数学、精度、六primitive及完整查询不缩减；只有这次E工作预算由原1471800s增加到3600s。新workflow保原checkout/setup固定action、Python3.12.14、python-flint0.9.0、numpy2.3.5；job150min，E step75、cut10、construct20、target20、metadata recovery10min，各预算是独立工作/外部控制上限，不能据其绿色推数学完成。
-
-E、construction和target各用原3b8 rules runner真实启动pull/rebase和2700s监视；仅明确覆为本次实际已读21bd/bff README文本，不改runner策略。Git令牌只在规则父进程环境，三个科学child移除GH_TOKEN/GITHUB_TOKEN/MR_TOKEN。科学checkout保持触发SHA；README变更仍原停止，不偷偷ack新规。H记录/真实规则事件保持原机制。
-
-target总计时从main入口开始，不从adaptive中间重新计。受控科学结束后完整metadata序列化和纯读回不计为新增区间查询；20min外层为这些收尾保留余量。job150min不构成所有指定最大步耗尽的保证，若实际外部截止则按真实可读partial记录，不能冒完成。
-
-report job只重印原E、cut、construction三摘要及独立151摘要/identity；原147各schema保持原样。新target的完整未决/全列元数据在compute日志，不用report的90KB壳替代它们。
+[Original interface specification, lines 192–216](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request151-common-coordinate-target-enclosure-interface.md?plain=1#L192-L216).
 
 ## 11. 静态完成与尚未执行
 

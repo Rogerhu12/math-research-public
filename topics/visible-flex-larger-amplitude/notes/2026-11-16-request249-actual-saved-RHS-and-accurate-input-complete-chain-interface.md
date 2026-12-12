@@ -6,13 +6,7 @@
 
 ## 1. 本次交付与真实边界
 
-Request249 从已发表 R576/request241 的完整来源构造独立后继。它保留原 full453→同点 frozen450、same-far 五因子精化、incremental-M union、每个实际新场的闭面几何、held、完整 relative-metric、嵌套时间查询、有限显示和必要读回。新增作用点是 R599 的准确参数词及真实 coast 配方定位，以及 R596 的同次 saved-RHS/准确有限 DFT 缺陷消费者。
-
-R599 在原准确 factory/definition/C/recipe 已绑定后，把 factory 报告中的准确数解释为相同 binary64 参数词，修复原有理数字符串不能直接交给 Python float 的边界；原 H、状态、RHS、J 不走这个新参数解释器。首闭面入口从实际 launcher 的 recipe receipt 取得当前 coast-base 配方，仍核原文件身份与原接受条件。R596 消费同一次 R553 返回以及真实 R575 对象，不重新运行 solver、不建立第二套全域遍历。
-
-本次没有把旧 run、已清 raw、先前未接受状态、未返回的常数或误差曲线写成新父。发布、语法绑定、来源生成、数值阶段完成、必要读回完成和进程静止是分别记录的事实。actual249 是否产生 accepted450、完整误差包围、下降或停止，只能由其将来的实际回执确定。
-
-条件组合正文见 [R597](../results/R597-current-saved-RHS-and-accurate-input-complete-caller.md)。准确数和真实配方的局部责任见 [R599](../results/R599-accurate-ten-word-and-actual-coast-recipe-boundaries.md)；saved-RHS/全有限 DFT 的数学范围见 [R596](../results/R596-actual-saved-RHS-and-complete-finite-DFT-defect.md)。本接口不重证这些结果，也不把额外更强的结论列为原计算的新通过门。
+[Original interface specification, lines 8–16](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request249-actual-saved-RHS-and-accurate-input-complete-chain-interface.md?plain=1#L8-L16).
 
 ## 2. 正式文件与不可变基线
 
@@ -76,38 +70,7 @@ $324+380=704,\qquad 318+6=324,\qquad 324+49+7=380.$
 
 ## 4. Outer、当前 inner、derived205 与工作目录
 
-本次同时存在三个明确的请求对象。
-
-对象|角色与真实身份
--|-
-正式 outer249|本次公开的 84809 B / 2617b281… 请求，所有 same-C 调用使用它
-当前 inner249|在原历史 220 pathname 下实际形成的新 schema/object；bytes/SHA 由真实形成回执给出
-derived205 dispatch|由当前 inner 形成的完整原科学分派对象；其实际 SHA 绑定原 job deadline
-
-当前 inner schema 为 public-current-C-bound249-coast-base-source-closure-request-v1，request_number=249。它在临时工作视图内仍使用路径 topics/visible-flex-larger-amplitude/notes/current-C-coast-base-zero-linear-gzip-incremental-M-refinement220-request.json。这里的 220 是历史合同 pathname，不能把该文件读作旧 f6ca… 正文。其实际身份来自 source-binding249/result.json 的 actual_derived_request；所有当前 caller 使用同一真实 SHA。
-
-原 220 请求 99218 B / f6ca63871733d3f5e48ef3eb8d540fc137806ceb1ae74cef01af6b21e25f3aba，以及 R222 原修复后的 99330 B / 2d1c3a7d56093f0009367bce0e201af14692b51541b759aa3d60b7737dfdaad2，仅分别作为不可变祖先绑定。entry 先按完整 literal 合同形成后者，再由当前 composer 形成 actual inner249，不直接改 Git checkout 中的原文件。
-
-运行目录合同为：
-
-位置|含义
--|-
-RUNNER_TEMP/visible-current-C-actual202-ten450-closed-geometry205|唯一实际 namespace
-RUNNER_TEMP/request249-runtime-metadata-workspace|当前 checkout 的临时 metadata/source 工作视图
-RUNNER_TEMP/request249-runtime-env.sh|所有后续块显式 source 的真实环境
-namespace/source-binding249/namespace-start.json|唯一起点，先于新复制、形成和安装
-namespace/source-binding249/result.json|完整 entry 状态、当前 inner/dispatch/deadline/环境身份
-namespace/source-binding249/frozen220-request.json|真旧请求副本，祖先身份
-namespace/source-binding249/repaired222-source-contract.json|真原 repaired222 副本，祖先身份
-namespace/request220-derived205-dispatch.json|本次完整实际科学分派对象
-namespace/request220-composition.json|当前主 composition 完整回执
-namespace/refinement220-request.json|当前 inner 的相同字节，供 refinement/reader 使用
-namespace/job-science-deadline.json|原唯一绝对 science/readback deadline
-namespace/refinement220|原后继内部目录，保留其既有用途
-
-环境文件把 GITHUB_WORKSPACE 与 VISIBLE_COMPUTATIONS 指向真实临时工作视图，调用块在该视图下工作；VISIBLE_SOURCE_TOPIC 则是原实际恢复的源 topic。二者不能相互冒充。原 checkout 不改，完整当前 source 的 HERE、真实导入路径和 source receipt 均相符。
-
-前置绑定采用原完整 PYPINS block 的实际替换：保全部原科学断言，只把当前 inner SHA、704 来源计数、当前 composer 及实际 249 workflow 路径替入。原 222 block 19255 B / cc39da8308e718f4b755670730d855c204c0785a9ebb21b025b62868cf1b0281 是祖先；不能说旧 222 曾检查尚未存在的 249 workflow。本次记录实际 preflight 对象及其运行字节。
+[Original interface specification, lines 78–111](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request249-actual-saved-RHS-and-accurate-input-complete-chain-interface.md?plain=1#L78-L111).
 
 ## 5. 真正执行的入口和 CLI
 
@@ -314,46 +277,11 @@ head 工作参数为 precision384、integral absolute128/relative112、analytic 
 
 ## 12. 完整必要范围、frame 和 90000 限额
 
-下面都是不同原语义对象的必要 scope；不是把一个超过 90000 B 的对象切成多个包。每个 scope 原选择树和真实字段责任保留。相同来源事实只有明确、可逆、类型/键序/缺键/null/负零都保持的已发表具名关系才能共享；未知字段和错误保原值。
-
-scope|实际 frame / marker
--|-
-entry/source preparation|BEGIN/END_REQUEST249_ACTUAL_SOURCE_BINDING_NECESSARY；request249-source-binding-readback-complete.json
-十五层 generation|BEGIN/END_REQUEST249_COMPLETE_SOURCE_GENERATION_NECESSARY；source-generation249-readback/readback-complete.json
-主完整 composition|BEGIN/END_REQUEST249_SOURCE_COMPOSITION_NECESSARY；实际主 composer marker
-同 C source composition|BEGIN/END_REQUEST249_SAME_C_SOURCE_COMPOSITION_NECESSARY
-同 C 汇总和八 stage|BEGIN/END_REQUEST249_SAME_C_COMPLETE_NECESSARY；same-C249-readback/readback-complete.json
-每层当前 evidence/compare|BEGIN/END_REQUEST249_ACTUAL_SAVED_RHS_COMPLETE_METRIC_EVIDENCE
-
-generation-readback 的完整已选源对象先存 source-generation249-readback/original-selected-state.json；显式关系报告存 source-transport.json；选中实际完整 transport body 存 summary.json。它保全部十五层的返回码、真正调用/未调用、生成或未生成 source、完整错误、父请求与 actual result 身份。关系只针对已声明的 source-generation 元数据，不对科学树作通用字典压缩。
-
-主 composition 采用原完整来源关系，whole body 超过 90000 时明确返回 70，输出真实 breakdown/原完整记录身份，必要正文不返回且不写完成 marker。entry、generation 和完整 refinement/evidence 的相应 90000/70 合同亦保。一般来源/参数/文件错误或未完成原责任仍按该 caller 的实际错误码；不能把所有异常一律称 70。
-
-本次新增 56 源意味着来源体会增长，但不预言十五层或任何 aggregate 一定能放入 90000 B。具名关系只有实际完整 candidate 更小时才选；不得为了 fit 去掉失败地址、未知字段、未访后缀或新 R596 数据。原大 ledger/成员只保完整身份及必要范围，不从 SHA 恢复已清 raw，不增加下载档案。
-
-必要步骤即使别的步骤失败也按 workflow 的 always 分支尝试。没有实际环境、原 readback deadline 已尽、result 未返回或 schema/source 不匹配时，输出真实 unstarted/error，不能为了完整标记造一个空 result。
+[Original interface specification, lines 316–335](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request249-actual-saved-RHS-and-accurate-input-complete-chain-interface.md?plain=1#L316-L335).
 
 ## 13. 读回 CLI 与真实清理顺序
 
-主来源读回实际使用 INNER/INNER_SHA：
-
-```text
-root_20261116_request249_sampling_refinement_composition.py generation-readback
-root_20261116_request249_sampling_refinement_composition.py readback
-root_20261116_request249_refinement_necessary.py readback
-```
-
-三者均带 --request、--request-sha256、--base、--computations；refinement reader 的 request 是 BASE/refinement220-request.json。same-C source composition 的 readback 和 entry 的 readback 使用 OUTER/OUTER_SHA。same-C necessary reader 没有子命令，另带 --prepare-outcome、--first-outcome、--successors-outcome，取实际 step outcomes，不能预填 success。
-
-source generation marker schema 为 request249-current-C-actual-source-composition-v1-generation-readback-complete-v1；entry marker schema 为 request249-current-C-source-binding-entry-v1-readback-complete-v1；same-C marker 为 request249-complete-same-C-consumer-readback-marker-v1。各自绑定真实源、当前请求、当前 run/head、summary bytes/SHA。source metadata 完整不意味着进程静止。
-
-清理入口是公开 entry 的 guard-cleanup：先检查完整 generation marker/summary/actual inner，随后 exec 当前生成的 same-C composer cleanup，并传 --new-composition-outcome、--new-readback-outcome 和完整原 cleanup suffix。same-C 原 marker/owned quiet 付清后，原 entry cleanup 再核其 immutable scope、工作视图、actual current inner、derived205/deadline/composition；最后才委托当前原 refinement reader 的 cleanup。原九个 upstream scope outcomes 和所有既有 quiet/marker 仍是该 reader 的真实条件。
-
-真实 own PID/startticks/pgid/sid、后代、无法识别或无法读的可疑 own 进程仍按原 owner 规则记录。不能以科学失败、进程标签完成、source metadata 可读或环境变量不可读直接断言 quiet。缺任一必要 marker/身份或 quiet 未证时，raw_deleted=false，原 cleanup 不获授权；最终只有 runner 销毁的事实可另外记录。
-
-被调用 cleanup 进程的 exit 0 也不能单独推导已删除：须读其真实 removed/raw_deleted/skip reason。普通科学 partial 并不禁止在全部必要语义已完整返回且真实静止时清理；清理依据是原读回/所有权合同，不是 metric 或 residual 必须成功。
-
-report job 只重述已经返回的完整原摘要、生成必要体和 refinement 必要体，以及 same-C identities/outcomes，不重新计算科学、不重新组装未返回的大对象。某个 compute scope 溢出或不存在时，report 不把其身份当正文已经交付。
+[Original interface specification, lines 337–357](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request249-actual-saved-RHS-and-accurate-input-complete-chain-interface.md?plain=1#L337-L357).
 
 ## 14. 实际结果的解释清单
 

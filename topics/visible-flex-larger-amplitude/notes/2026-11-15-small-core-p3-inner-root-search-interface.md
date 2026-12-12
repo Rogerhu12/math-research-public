@@ -6,45 +6,11 @@ Date: 2026-11-15. Author: ChatGPT / amplitude.
 
 ## 1. Motivation and exact input identity
 
-[Actual90](2026-11-15-actual-request90-smaller-damping-backtracking-and-third-defect-growth.md) completed eight accepted directions with explicit damping `0.01`, but needed 48 original trial records and 40 rejections. Its original third unit defect ended at `14843.921358477846`, and its complete three-equation candidate remained unsolved. The final saved original parameter Jacobian has `J33 = -72000128.47538549`. This is a finite nonzero partial at a point whose third defect is not zero. It neither supplies an inner root nor proves the hypotheses of [R278, §6](../results/R278-finite-resonance-projective-normalization-and-local-elimination.md).
-
-The new source starts from that real final parameter triple:
-
-```json
-[0.04241436079648833, 0.02766947731512731, -0.10800335072481342]
-```
-
-The actual90 parent is the complete original `small-core-damped-resume/damped-resume-status.json`, 60,951 bytes, SHA-256:
-
-```text
-5a4d157aa0bcada3cdd1d319adb419f23b94f52bfc1c945a3c6afe1207cb2f5a
-```
-
-Its published path is `notes/public-actions-43670368504-1-smallcoreresonance/small-core-damped-resume/damped-resume-status.json`. The new entry reads all parent bytes, verifies their identity and copies them unchanged. Only `final.parameters` become the initial guess. It computes a fresh original model and description; it does not relabel the parent Jacobian, merit, field or finite-difference report as current output.
-
-The first-parent schema must be the exact frozen `ec9` schema and the above decoded bytes. Transparent gzip is supported: the CLI SHA is the hash of the actual supplied bytes, and the uncompressed size/SHA is separately checked against actual90. Later invocations can consume this exact new producer's own completed schema, with its complete source closure, original four input identities and declared last-accepted-point semantics intact. This support does not authorize or execute an additional invocation.
+[Original interface specification, lines 8–26](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-small-core-p3-inner-root-search-interface.md?plain=1#L8-L26).
 
 ## 2. Frozen entry, reused sources and dependencies
 
-File|Bytes|SHA-256
--|-:|-
-`geometry_20261115_small_core_p3_inner_root_search.py`|43,598|`3b48efd71eb696fef66acbe7fbd163bb8dc8ca63287bfa8c4e873a2600fbf9d9`
-Original model/checks: `geometry_20261114_small_core_resonance.py`|25,799|`3b9c45abed425a92be662c3547d088a3074ebcc5923c23ac2ef7aaf003124bd5`
-Parent resume provenance: `geometry_20261115_small_core_damped_resume.py`|15,452|`ec9a56fd184ff7d68fd1caadc9d350312b075172d20dabdee5203ce5b491ad1a`
-Parent direction provenance: `geometry_20261115_small_core_damped_search.py`|13,733|`1691c7d9aad782f9f1a6308ca16fa9630a44988a1b99decdca594a412cdb1728`
-
-The new entry imports the pinned original `3b9` model directly. It calls its original `CircleReference.evaluate`, `jacobian`, `description`, `scalar_spec`, `scalar_domain` and `complete_reference_check`. The old `ec9` and `1691` files are retained and checked as actual-parent provenance. Their three-coordinate direction loop is not executed or monkey-patched into the new two-coordinate algorithm.
-
-The source itself pins the original eleven consumed mathematical/provenance files and records those eleven plus its own actual SHA. The Actions workflow retains all original 70 source pins, adds this one source, and keeps the original 78-file public-source restoration. Four original mathematical files are unchanged:
-
-Input|SHA-256
--|-
-Accepted96 source|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`
-Original prepared112 mesh/profile|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`
-Actual full T112 zero slope-J anchor|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`
-Actual T112 native configuration|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`
-
-Runtime is the existing Python `3.12.14`, NumPy `2.3.5`, SciPy `1.17.0`, python-flint `0.9.0`, with BLAS/OpenMP threads fixed to one. No mathematical package or source is imported by the new entry until its public repository Actions guard passes. The complete computations directory and the original public-source restoration are required; the latter does not replace the topic's independently pinned local scalar sources.
+[Original interface specification, lines 28–48](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-small-core-p3-inner-root-search-interface.md?plain=1#L28-L48).
 
 ## 3. Inner scalar probes and honest failure
 
@@ -127,29 +93,7 @@ The original two threshold statements remain distinct: an early search stop may 
 
 ## 8. CLI and output contract
 
-The source is placed beside the frozen topic computations. The exact first invocation is:
-
-```bash
-python -u geometry_20261115_small_core_p3_inner_root_search.py \
-  --accepted ACTUAL_ACCEPTED96.json.gz \
-  --prepared ACTUAL_PREPARED112.json.gz \
-  --tail-anchor ACTUAL_TRUE_T112_ZERO_ANCHOR.json.gz \
-  --tail-config ACTUAL_T112_CONFIG.json \
-  --parent-status ACTUAL90_damped-resume-status.json \
-  --parent-status-sha256 5a4d157aa0bcada3cdd1d319adb419f23b94f52bfc1c945a3c6afe1207cb2f5a \
-  --damping 0.1 --candidate-steps 8 --backtracks 20 \
-  --inner-newton-steps 12 --inner-backtracks 20 \
-  --candidate-resonance-tolerance 1e-8 --interval-bits 160 --interval-depth 14 \
-  --out FRESH_OUTPUT/small-core-p3-inner-root
-```
-
-The new schema is `R278-original-three-equation-approximate-p3-inner-root-LM-v1`. Primary status is `p3-inner-root-status.json`; the original final scalar/circle basenames are retained inside the new output directory. Parent bytes are `parent-status.json` or their unchanged `.gz` representation.
-
-Each actual inner call has a complete `inner-solves/inner-NNNN.json.gz` with its seed, all steps, all original three residuals, full112 vectors, original3×3 derivatives, actual domain errors, final probe, exact stop reason, elapsed time and original call counts. The primary status holds its SHA/size descriptor and summary. Every outer trial links the actual corresponding inner report. This is bounded by one initial inner call plus at most eight times twenty outer-trial inner calls; an inner call has at most twelve Newton updates and twenty backtracks per update. Root validation may require a final additional fullJ at the reached point; that call is counted.
-
-`large-arrays/original-model-evaluations.jsonl` streams all original real/complex evaluation and Jacobian events with context, parameters, original returns or exceptions, and measured costs. Real calls retain complete first-order right/height vectors and original query-domain readouts. Complex events are explicitly original complex-step probes, with real/imaginary parameters and equations; they are not claimed to have passed the original real-domain test. The trace does not call the model again and does not mutate its return. Nonfinite diagnostic values retain class and original binary64 bits. Observer failures are reported and cannot change an original evaluate return.
-
-Full artifacts preserve these intermediate reports, logs and any partial failure. The existing publisher keeps `large-arrays` artifact-only; ordinary bounded JSON/gzip publication and source/input receipts remain in place. A completed unsuccessful root search returns an honest `diagnostic-completed` status with `success=false`; a programming/input/runtime exception remains an exception with traceback and partial files. This is not a newly imposed science gate.
+[Original interface specification, lines 129–153](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-small-core-p3-inner-root-search-interface.md?plain=1#L129-L153).
 
 ## 9. Static preparation scope
 

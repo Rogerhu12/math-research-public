@@ -6,27 +6,7 @@
 
 ## 1. 完整新文件和原公开基线
 
-新Python、MJS和request在本题computations；workflow在仓库根.github/workflows。本文在notes。旧152的全部原文件、请求、run和科学结果保持其原身份。
-
-新文件|字节|SHA-256|Git blob
--|-:|-|-
-geometry_20261115_native_operator_qualified_v2_final128_same_job.py|41364|`024a3c67ada93c908d86c68c4ba0326270d81d314a9c154439f5fc42266b8d2d`|`3f76106aa1c7e16b00cb03376474371cce914d10`
-geometry_20261115_native_operator_qualified_v2_final128_bridge.mjs|17228|`f68e51d1d95aa0ccb0bd9b56e759fa5b20c36f03643f35292af6add633e0b9b5`|`17c86b3057d57a7e0d5ea554968142eb780c3b9c`
-public-native-operator-qualified-v2-final128-request.json|37592|`cfa6fe343d227a98a3a755263ea7302ad7f3437f71adc82effd5a639d88ee697`|`2f1405da4493093158892bc3344ec6ea5c1df246`
-visible-larger-public-native-operator-qualified-v2-final128.yml|28811|`f2af3e84ec060aa0117d21d12842b20cd88d20735e9560fb140a70cfe4446b7d`|`a37e1a7cd724142981ebb6e15091f99acfcda788`
-
-共用geometry_20261115_native128_qualified_json_components_v2.py已随161提交ce2b12c0f391a008343866ed9fe649f44d91ed28发布：17484字节，SHA-256 `5e68f581d75f3a9fe61acadd016f8c7b6f3bcec245fb39b342a3fecdd0b267bf`，Git blob `1662a4021ee399881e7e05e01e1468ed69f65b07`。160独立消费它，不要求161先成功；其strict-field分支在160不执行。
-
-原四件逐字取自实际152触发提交0bee3ef1e3587c2a530d98f5657f12e16179b489：
-
-原文件|字节|SHA-256
--|-:|-
-geometry_20261115_native_operator_qualified_final128_same_job.py|41293|`7c6b02680f4159e4666bf5111438b9fcaaf043b4994cd258bad43a2ab397c4f6`
-geometry_20261115_native_operator_qualified_final128_bridge.mjs|17193|`0ccbc8241740b830b3eed0ba2b0e257a21ce93922848c88ad5b500ac5e5e9258`
-public-native-operator-qualified-final128-request.json|34173|`9b69f49733d53c23395871a9311e4d0eedea58a221f30cb9fe10de58cac51cd8`
-visible-larger-public-native-operator-qualified-final128.yml|28467|`7cc94e0b66f432a54ae8626ae7a22da0282b39dfe6b33a551a5558ac8a36df7f`
-
-原source_sha256的55个键和每一个原值全部保留；新增本次runtime、bridge及共用v2三项，总58。workflow的完整58名称集合与request一致。原52/47更早来源声明仍保留，独立新源相对原52的计数由3变6，不把旧shim/runtime当成新执行别名。原78-source公开历史恢复与实际79件slope-adapter消费范围依原152保持。
+[Original interface specification, lines 8–30](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request160-qualified-v2-complete-final128-interface.md?plain=1#L8-L30).
 
 ## 2. 实际错误及唯一编译变换
 
@@ -57,16 +37,7 @@ stage只改std::vector<BatchStats> stats(p.depth)和size_t done=0;BatchStats tot
 
 ## 4. 清理前的全部四个组件
 
-同job必须把本次真实存在的packet、binding、执行owner source、precleanup owner summary、final-state.f128交给原消费者；每件全SHA核当前文件。缺实际状态则记未启动，不能由历史达tol推填。状态存在时不额外要求native_accepted先为true。
-
-1. stages：原R305独立cached-angular/nominal-factor contracted action，全部576段、每段224方向；完整226状态包括两个mean。保持原root有限trace、独立C及全部角表，不偷换成单个selected field或仅少数列。
-2. boundary：只在原stage数学输入完整时执行原R302完整112边界响应和全部链；其实际依赖条件与退出码不变。数值pivot不是严格非共振证书。
-3. endpoint：只在原boundary完整时执行全部338×112混合端点响应。前112坡度及meanSlope用有限root trace RHS variation；second、meanSecond、height沿原对称cut程序。全338解析导数的声明仍false。
-4. audit：保留独立预算，即使stage或boundary未完成也按原真实状态/几何尝试原物理jet和metric程序；它使用原C-based physical jet定义，不冒finite-root径向导数、连续ODE证书或无穷尾。
-
-stage科学schema仍native-persistent128-shared-angular-contracted-trace-stage-maps-v1，未改成旧R302 stage标记。组件总schema更新为native-persistent128-qualified-JSON-and-statistics-contracted-trace-components-launch-v2；新同jobschema为native-persistent128-qualified-v2-JSON-same-job-final-components-procedure-v1。真实source及schema互相核对。
-
-四项都完成也不自动构成原native/fullDN接受，更不能完成本题闭面/全t/同g/reach/整像held标准。当前实验是完整原有限末态责任；159的新C非零BVP及整面课题按各自真实来源并行继续。
+[Original interface specification, lines 59–70](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request160-qualified-v2-complete-final128-interface.md?plain=1#L59-L70).
 
 ## 5. 真实预算、依赖和终止
 
@@ -89,20 +60,9 @@ report job|5分钟
 
 ## 6. 完整原字段和错误读回
 
-沿152原实现保留NATIVE_PERSISTENT128 marker、90000-byte帧/72000语义value软界及完整typed-tree成员流。所有对象键、数组长度、键/下标路径、完整stage/column行与未访范围均保留；字符串分段或独立原canonical byte流不以hash代替内容。整体原文件bytes/SHA、重组canonical身份与原序列化有差异时的完整原JSON字节通道都保持。
-
-每个组件正常、失败或异常返回后，先读其实际stdout、外层stderr和保留的子compile/science stdout/stderr，再读取完整原summary。原错误按12000-byte UTF8-surrogateescape分段，并在内层ASCII JSON中转义；offset/index/每块与整流SHA均保留，没有总错误字节截断。Node保完整owner stderr；workflow always补读仍存在的命名诊断后才删除本请求临时树。
-
-primary小于90000字节只是完整compute语义流的索引。所有原returncode、summary_complete/transport_complete、partial/null/absent均保留；另一通道恢复完整文本只另记transport recovery，不篡改原child退出或科学flags。实际大型状态/因子只声明其原字节数/SHA和执行范围，不声称凭SHA完整读入矩阵或可恢复已删文件。
-
-最后report使用BEGIN_VISIBLE160_SCALAR_SUMMARY/END_VISIBLE160_SCALAR_SUMMARY及实际SHA/bytes，对原完整primary逐字核同。原所有子事件标记保留，解析器可按旧152的无数值重建通道读取。所有raw仅RUNNER_TEMP；consumer结束和原诊断读回后才cleanup，不写Git/Release或新artifact。
+[Original interface specification, lines 91–99](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request160-qualified-v2-complete-final128-interface.md?plain=1#L91-L99).
 
 ## 7. 规则、来源检查与已做范围
 
-workflow只由本独立request路径的main push触发；并发组visible-larger-public-native-operator-qualified-v2-final128，cancel-in-progress=false。原其他请求不修改、不等待。科学checkout固定为实际触发提交；原rules runner在独立镜像每2700秒真实pull/rebase并更新H的规则行，双README变化依原逻辑立即停止科学以应用新规则。
+[Original interface specification, lines 101–108](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request160-qualified-v2-complete-final128-interface.md?plain=1#L101-L108).
 
-根README blob为21bd547f56590b7f2dd279d0297efb289a9b2783，topic为bff8aea253a9e6a7a4fac28d810ac454c5499fec；160发布前另核当前main，仅有变化才读差异。终端失联期间官方集成读取/发布不是git pull；不伪记真pull，恢复后补做。规则/取件token不传科学child，个人PAT不入任何源或连接参数。
-
-已经完成：原公开四文本读取；55原source键/值逐项保持；58 workflow名称集合及三个新增source实际SHA一致；runtime/bridge全部明确替换可逆回原全文；workflow来源块和所有替换可逆回原全文；JSON语法及所有修改后的元数据字段核对；原预算、科学参数和输入结构逐项同。请求的六个experiment变化键恰为launcher、bridge、entry、component_launcher、component_report_schema、same_job_report_schema。
-
-尚未声称：本地Python AST、Node语法、bash语法、C++编译或任何科学测试通过。本地没有可用终端；Actions沿原正常语法检查和真实编译执行，没有新增fixture、独立审查批准或数值门。本接口不含未来run ID、证书数值或接受锚。

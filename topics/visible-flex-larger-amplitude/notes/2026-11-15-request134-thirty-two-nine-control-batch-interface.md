@@ -6,33 +6,7 @@
 
 ## 1. 直接接线文件与身份
 
-角色|文件|SHA-256
--|-|-
-新编排入口，48,045 B|`geometry_20261115_nine_control_thirty_two_temporary_batches.py`|`fd5d78f3a24b4f5bbcb38c59bc25ca9405244f6253de5438bc00776b4e1fb5bb`
-八批历史编排，只核身份、不执行|`geometry_20261115_nine_control_temporary_batches.py`|`b15a6571a1ebc5dc72f1037212fd86a10d7a5848957c2faca4ae9e7fd69f21bb`
-原九控制科学入口|`geometry_20261115_small_core_nine_control_curved_recipe.py`|`824c0967e5de5cc9079a80018b66b1232c78ce406a6de4e0d7ab4cdee876bdaf`
-原九控制标量族|`geometry_20261115_small_core_nine_control_family.py`|`086572f9a9fc172d671f050e9b343b66c4a57c5c88867537a1e8a3daa5ab9629`
-原完整分段读者|`root_20261115_small_core_nine_control_curved_scalar_readout.py`|`f57a7dfae95f3e629aa412003e10ea4e32a9821b754c3d575318f97b09b7317d`
-
-新的 workflow 为 `.github/workflows/visible-larger-public-nine-control-thirty-two-batches.yml`。它只由 `main` 上独立请求路径 `topics/visible-flex-larger-amplitude/computations/public-nine-control-thirty-two-batch-request.json` 的变更触发，使用独立 concurrency group，不更改旧八批 workflow。
-
-实际父运行是 [actual131 / 43703108343](https://github.com/Rogerhu12/math-research-public/actions/runs/43703108343)，源码提交 `2d211e0d443605cb9d1a4923a1c04779ae0fb7f3`；compute `132778318692` / report `132779364699` 均已 success。现已从原八批读回中明确选择**第8批真实末点**，不是借用 actual129 或尚未生成的场。其末 merit 为 `5.003044586685377`，原单位/full112/非零场/native/success flags 均 false。完整事实另见 [R292](../results/R292-actual131-eight-nine-control-batches.md)。
-
-```json
-[0.3057074693619713,0.21544106767239993,0.34809352591797277,-0.06492906012951118,-0.017596440125950196,0.9344695470130586,1.0750055163710799,0.6824836558052793,0.8828952762682266]
-```
-
-所选原 status 为 2,369,304 B / `34841beafbc0261eb189f0898c6903e675a82f017b4d7fdb5c28671c6c57baf9`；原 primary 62,567 B / `f6ce9ba64fc74db62f37e60e78dac5f9b7e6c580efec12930a19e5a8a8603c20`；完整分段 view 129,655 B / `639aadd57dc3b58373a2ffd21c66826c2760705a82b3682e91651f54ba8ea096`。原 status 数据已在原 Actions 按规则消费清理，本地从原日志重建的是 primary/view/链的文字身份，不冒重新独立读取原 status payload。
-
-直接可发布接线为：
-
-文件|bytes|SHA-256
--|-:|-
-`actual131-final-batch-nine-control-parameter-recipe.json`|2287|`bf8e80aada9f4b009257f4bd8144fbbbeadda1dc99ec1808c25ee2bdb02d95cc`
-`public-nine-control-thirty-two-batch-request.json`|43351|`aaef1c381c2e15ef3f0552b8360b26ce8628fa4ebd1617653a5f6ad5863aabd7`
-`visible-larger-public-nine-control-thirty-two-batches.yml`|18690|`262e5175fb27d4fae9f54e92c298f94a6ad418a28e0b7fd99f90aed3c6fbc896`
-
-新 pretty recipe 不冒等于原 compact recipe；由原字段按原紧凑编码重建的原 restart 正好 1,840 B / `21bebe26f6690981d8cf13c396d090e7194e51723e17fbc08c2343f26450f2b3`。这些是 JSON 字节与参数位串核对，没有新模型运算。Request134 的未来 run 与实际结果仍未预填。
+[Original interface specification, lines 8–36](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request134-thirty-two-nine-control-batch-interface.md?plain=1#L8-L36).
 
 ## 2. 唯一变化与原科学责任
 
@@ -50,21 +24,7 @@
 
 ## 3. 初始 recipe 与后续真实来源
 
-recipe 仍使用原 `R259-explicit-nine-control-raw-quadratic-shape-recipe-v1`。九参数顺序仍是 `[p1,p2,p3,theta1,theta2,theta3,eta1,eta2,eta3]`。完整原三支撑偶、奇、原二次形状公式不变；不把实际非零二次系数重标为零。
-
-首 recipe 必须绑定实际131所选成功读回批次的：
-
-- 原 run/source、原科学 basename / SHA / schema；
-- 原 status 的 bytes/SHA；原正常 primary 的 bytes/SHA；
-- `parameter_field=final.parameters` 及九个原字面参数；
-- 原四输入 SHA 与原完整九族 family；
-- 明确选的是哪个实际批次，而非只写“最后点”。
-
-workflow 把已实际读回的 actual131 run/source、完整九参数、recipe bytes/SHA 和两份原件 SHA 写入守卫；短 request/recipe 同时精确绑定这些值。`original131_summary_provenance` 保留选中的原 status/primary 身份，明确它是正常分段读回，不是超限 fallback。这里读的是先前公开日志中的真实字面来源，不声称新 job 读取了已经按第15条删除的父原始 status payload。
-
-从第二批起，来源更强：本 job 完整读取刚结束批次的真实 status、原 reader primary 和分段完整性声明，逐值核当前 recipe/family/source/input；原 `final.parameters` 与 `last_accepted_parameters` 按 binary64 字节比较。随后才能生成短的 own-schema recipe，记录本 job 的真实 run/source/status/primary 身份。新批次重新 evaluate 并形成初始完整 description/J；不传旧 J、merit、状态数组、FD 或域结果。
-
-原半径在每批新 `main` 中显式重设为 `.1`。recipe 不携带信赖半径状态，所以这一轨迹不能写成连续信赖域状态的延拓。
+[Original interface specification, lines 52–68](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request134-thirty-two-nine-control-batch-interface.md?plain=1#L52-L68).
 
 ## 4. 继续条件与停止的准确含义
 
@@ -82,22 +42,7 @@ explicit total direction budget completed, counting accepted and rejected direct
 
 ## 5. 每批完整读回与临时生命周期
 
-同一批的顺序严格是：原 science 完成或失败 → 原 reader 运行 → reader stdout 逐字写入本批外框 → primary 逐字单独输出 → 完整原 status 与输入、来源、trace 字节身份读取 → 形成可用的下一短 recipe → 删除该批自有临时树。中途失败时，不跳过必要读回去生成继承 recipe；工作流末尾只清理本请求所有的临时目录。
-
-每批框架保留原通用标签：
-
-```text
-BEGIN_VISIBLE_NINE_BATCH_001_ORIGINAL_READER_STDOUT
-... 原 reader 全部具名分段和原事件 ...
-END_VISIBLE_NINE_BATCH_001_ORIGINAL_READER_STDOUT
-BEGIN_VISIBLE_NINE_BATCH_001_PRIMARY
-... 原完整 primary JSON ...
-END_VISIBLE_NINE_BATCH_001_PRIMARY
-```
-
-批号可至 `032`，每份原 reader stdout、primary 与重启 recipe 都有单独字节数/SHA。原 reader 内部段名/路径/组 SHA 不改；各批外框分隔同名组。独立 report job 只传链索引，不把 32 份 primary 拼入一个 GITHUB_OUTPUT。所有可重算大 status、trace、域证书与科学数组都只在 Actions 临时目录，消费后删除，不上传 artifact/Release、不提交到 Git。
-
-若父 raw 已按规则清理，日志保存的输出 SHA 是再现身份，不等于该 raw payload 仍可独立下载核验。原子读回当时完成与后续保留范围要分开表述。
+[Original interface specification, lines 84–101](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request134-thirty-two-nine-control-batch-interface.md?plain=1#L84-L101).
 
 ## 6. 全32行的链索引与未完成后缀
 
@@ -119,13 +64,7 @@ END_VISIBLE_NINE_BATCH_001_PRIMARY
 
 ## 8. source closure、恢复与墙钟预算
 
-新请求的 `source_sha256` 为85项：原84项保留，再加新独立 wrapper；原 b15 只作历史身份，不被 import 或执行。workflow support2项仍为原规则 runner 与原分段 reader。原科学 producer 的 consumed source closure 仍是26项，并要求 origin/current 两套值相同。工作流核每个实际源字节；不会把 source85误称为一次模型实际 import85。
-
-四原数学输入从公开历史 `8bd267107cc8710d371f3b62c02986655ac965b0` 临时恢复，原78 public source 的恢复机制保留，不恢复可重算大数据进 main。原 source topic 放独立 RUNNER_TEMP namespace。
-
-规则监控仍是冻结 `root_20261114_current576_rules_runner.py` 的真实 `pull --rebase` / 两 README 比较 / 2700秒周期；只用请求中确已阅读的当前 README 原字节替换旧内嵌 baseline。HANDOFF 原唯一“规则同步记录：”行和10KB边界保持。`merge.stat=false` 仅避免 Git diffstat 读取已删大 blob，不改监控或数学。
-
-compute job 90分钟、science step 75分钟、report job10分钟保持。3600秒是**批间**检查，不中断一个正在执行的原 child，也不是新科学误差门。外部时间或规则信号保原进程组传播和 partial 读回语义；没有延长某个原子求解的方向/回溯/精度预算。
+[Original interface specification, lines 121–129](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request134-thirty-two-nine-control-batch-interface.md?plain=1#L121-L129).
 
 ## 9. 冻结与实际执行边界
 

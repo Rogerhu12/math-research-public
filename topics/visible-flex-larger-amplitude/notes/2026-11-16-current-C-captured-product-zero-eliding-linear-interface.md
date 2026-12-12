@@ -21,34 +21,7 @@ R474 发布 commit 为 `9ff15fddedfa1be31f9e486b225c4a64c9f6e7fd`。R491 原门�
 
 ## 2. 原运行来源合同
 
-205正式请求为 `notes/current-C-actual202-accurate-ten-closed-geometry205-request.json`，97406 B／`06ae0670329d38b77448ef43f54021da3c5eb2575e9e7a290cec6b2968c1f6c4`，source `e17aef55b9cc4d3f53054d2b79c853ff395d1227`。其顶层154公开源码、`pruefer_provider.complete_current_native_source_sha256` 的完整30项，以及 driver 原递归来源职责均是原请求的不同集合，不可拿其中一个数代称全部传递闭包。
-
-214正式请求为 `current-C-actual202-shallow-inverse-incremental-M-refinement214-request.json`，42062 B／`c81530feca5c61e9a901937abf2e5c2704562f6eeaff0cbb70b817ec48519fe1`，source `29df28d35ef85a7c4a6474c28451c58d9f25c802`。它明确引用原205子合同，同时保留后级R456/R464来源和实际生成视图。生成视图是各次Actions按完整基线／逐anchor生成的真实新文件，不是可从Git下载的旧source slot。
-
-216目前仅作为已读取草稿的来源上下文；后置coast metric/evidence改变不意味着native工厂改变。本接口不冻结216的草稿全文SHA、不借用其未来发布或运行结果。下表是已亲读实际调用点与完整原字节身份；它不是“已经执行全部代码”的声明。
-
-实际角色|basename|bytes|SHA-256
--|-|-:|-
-`original_f9b`|`geometry_20261114_noj_matched_variational_engine.mjs`|8624|`f9b292c4c3f80d1d7b3030ea0350416746795377833661af8d3095e349a73ad9`
-`fixed112_owner`|`geometry_20261115_current_C_general_robin_native.mjs`|24004|`fae2cb0fface7eadcc955fe09a07e9b59a7df8cd692bccc6cdf826c691eb8349`
-`completeM_owner`|`geometry_20261116_current_C_M_general_robin_native.mjs`|24496|`fb951f3688673a01b698bb7c606d6a854c061816e139bae55e51a176b4439f8c`
-`first205_driver`|`geometry_20261116_actual202_accurate_ten_full453_frozen450.py`|34835|`56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615`
-`first205_legacy_driver`|`geometry_20261115_current_C_pruefer_joint_full453_physical_dn.py`|64245|`c71d616936cf33e43965906c7cc99face01d06a12433420474b688b8d76b946d`
-`first205_client`|`geometry_20261115_current_C_pruefer_joint_tail_client.py`|23164|`02e1645248ef01ffff10a50c2198194fafd40709254816408e1b9944e1cd0ae1`
-`first205_worker`|`geometry_20261115_current_C_pruefer_joint_native_worker.mjs`|18377|`d015a52c126b26a749ed1dfd60d613fdf09c54826a9465c7e38824d41bda6e4a`
-`samefar112_driver`|`geometry_20261116_continuous_ten_frozen450_same_far_refinement.py`|53190|`9d76552d2a7b1dfc9e80ae9a3236fbb0d961007ca5052f702ffa6e18c3ac4a35`
-`samefar112_sampler`|`geometry_20261116_current_C_same_far_registered_resampling.py`|50459|`5f14be90b0e5ae36ee624ece930d46fa1205eee0efcc6e2a97decca15e7011d5`
-`samefar112_client`|`geometry_20261116_current_C_same_far_registered_tail_client.py`|23250|`b778a3e15ec16a1f9f6cfcda2f75dc520a94a26d12fb50046e2dd5b22684fbd7`
-`samefar112_worker`|`geometry_20261116_current_C_same_far_registered_native_worker.mjs`|18780|`43ab8159593c240a68e399ab739c56c6681ac1cbf6b3cc0fae0f5309ef8a7e8c`
-`unionM_driver`|`geometry_20261116_continuous_ten_incremental_M_refinement.py`|51265|`cf86639189e98e7fe5c99f6dfba566fac6dbfd3b142c17ea8b22df6bb039ce28`
-`unionM_checkpoint`|`geometry_20261116_continuous_ten_incremental_M_checkpoint.py`|55236|`7545962063692edc34bbbce9893b038a9f408383208f72ad28a5608440781e39`
-`unionM_sampler`|`geometry_20261116_current_C_incremental_M_far_union.py`|52848|`5da13c5f94c59be9f002f906a373d5320ed64d0ac0254af1746a1e5c8ce13c46`
-`unionM_client`|`geometry_20261116_current_C_incremental_M_tail_client.py`|23746|`d9db5098b8dbf8ebabb83fb25c060faaa0acf28dd9075654b550bdf07ac5a710`
-`unionM_worker`|`geometry_20261116_current_C_incremental_M_native_worker.mjs`|18663|`b536850a32fb8c26f7bc7a06483a4d3823662ea2fd2a9235e77dbdca069b6b08`
-`first112_checkpoint`|`geometry_20261115_continuous_ten_frozen450_checkpoint.py`|36989|`43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae`
-`refined112_checkpoint`|`geometry_20261116_continuous_ten_resolution_checkpoint.py`|43561|`bf7dedd2135e3f6b54bc806a17064428111b502b6ddb8572ec66a883b1ce34ad`
-
-完整原链还保所有原 C/factory/cut/finite-head/far、线性child、profile、full-DN、physical audit和source恢复职责。未来入口从原请求完整 map 作并集，不能只用本表重建一个较短的“完整闭包”。本表列出本项真实调用与来源注册的相关节点，未列的原 pin 必须按原完整请求逐项保持。
+[Original interface specification, lines 23–52](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-current-C-captured-product-zero-eliding-linear-interface.md?plain=1#L23-L52).
 
 ## 3. 公共 JavaScript API
 
@@ -124,21 +97,7 @@ const owner = ownerModule.createCurrentCNative({
 
 ### 3.3 真实身份表示
 
-旧 `spec.original_runtime_sha256` 仍绑定首先加载的原源码集合；不能把它的旧 `noJ` 字词写成新工厂已经执行的证据。新binder返回：
-
-```text
-runtime.receipts.noJ
-  file, bytes, sha256                 实际新caller
-  original_loaded_noJ_source          原f9b完整receipt
-  original_loaded_factory_replaced_by_explicit_caller = true
-  unchanged_R474_linear_helper        实际helper完整receipt
-  original_product_source            实际原product完整receipt
-  finite_root_trace_derivative_installed = false
-```
-
-因此原owner在创建identity时 `original_runtime=plain(runtime.receipts)` 将获得真实新执行来源，同时保已加载原文件的证据。没有把原 `fae2/fb951.owner_source_sha256` 改成其他文件；这两个owner本身仍可以原字节复用。
-
-该机制不是loader拦截、未绑定搜索路径或运行后重标。新caller唯一相对模块import为同目录已刊R474 helper，其他新增import仅Node标准库。原原始source topic与computations职责保持；若未来采用私有source views，实际 `HERE/config.computations/moduleAt/import` 必须指向同一个真实代码目录，并保存原公开基线与新最终SHA。
+[Original interface specification, lines 126–142](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-current-C-captured-product-zero-eliding-linear-interface.md?plain=1#L126-L142).
 
 ## 4. 原runtime七个源及原程序对象
 

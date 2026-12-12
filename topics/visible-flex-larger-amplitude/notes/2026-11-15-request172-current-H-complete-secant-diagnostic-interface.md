@@ -147,58 +147,11 @@ far|112|$112+576\cdot224+j$；$q_{576,\Pi}-Gq_{576,Q}$
 
 ## 7. 原件数组与目录合同
 
-每个真实请求、迭代及观察对象有独立目录，不复用上轮文件名承载当前数组。核心小 schema 为：
-
-对象|schema
--|-
-当前诊断模型|current-H-secanted-model-input-v1
-实际状态输入|current-H-actual-state-input-v1
-实际 noJ 返回|current-H-actual-noJ-observation-v1
-原十档循环观察|current-H-actual-ten-trial-loop-observation-v1
-准确分解总结果|current-H-complete-original576-secant-decomposition-v1
-单个实际 trial 分解|current-H-one-observed-trial-exact-decomposition-v1
-最终小读回|request172-current-H-necessary-secant-scalar-readback-v2
-
-其中 secanted 是当前冻结字段字面，不是另一个未实现 schema。model 绑定实际 snapshot/result、当前 QR result、完整 current-state SHA、当前矩阵 SHA、H/target/sigma、来源和 R360 SHA。
-
-每次 observation 输入保存 actual-states[577,224] 的原 Float64Array f64le bytes。正常返回保存 stage-residuals[576,224]、stage-out[576,224]、cut-residual[1,112]、end-residual[1,112]；cut 是对该实际 T 和当前 target 用同原表达式作的只读减法副本，stage/far 来自原返回数组。每阵保 dtype/order/shape、完整闭 chunk 行覆盖、raw SHA、bytes。负零依原二进制保存，不经 JSON 数值再恢复状态。
-
-flow-scalars 保存每段原 meanHeight、实际 minA/minD 的 numberRecord；noJ 的无穷占位照实保分类和原 words，不加新的 finite guard。原完整 226 状态推进中的两个 mean 仍由原科学函数计算；本观察接口只导出其真实返回的 meanHeight 和，未虚构两个单独 mean 数组。原 guard 未返回完整 residual 时，不从 stage-out 或基态反推缺失原 residual。
-
-原 QR 的 current576-all-exact-rows.jsonl.gz 每块 kind/node/global 起点、完整 signed e、原 J-stage SHA 与当前 identity 均须对应新 snapshot。这个旧 ledger 每行本身没有另一个 schema；其完整 report、manifest 与源身份一起校验，不能只按同名文件取数。
+[Original interface specification, lines 149–169](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request172-current-H-complete-secant-diagnostic-interface.md?plain=1#L149-L169).
 
 ## 8. CLI 与执行资源
 
-launcher：
-
-```
-python root_20261115_current_H_secant_run.py \
-  --request COMPUTATIONS/public-six-control-current-H-secant-request.json \
-  --recipe COMPUTATIONS/actual119-batch3-current-H-secant172-lambda0p001-recipe.json \
-  --inputs-directory OWNED_INPUTS \
-  --source-topic RESTORED_ORIGINAL_78_SOURCE \
-  --out OWNED_BASE/execution
-```
-
-准确子程由真实 hook 构造 argv，shell=false：
-
-```
-python exact_20261115_current_H_secant_decomposition.py \
-  --iteration-directory ACTUAL_ITERATION \
-  --model-sha256 ACTUAL_DIAGNOSTIC_MODEL_SHA \
-  --loop-sha256 ACTUAL_DIAGNOSTIC_LOOP_SHA \
-  --budget-seconds ACTUAL_CLIPPED_REMAINDER \
-  --workers 2 \
-  --out ACTUAL_ITERATION/diagnostic-exact
-```
-
-model/loop SHA 在实际产生之后取原文件字节，不预填未来值。准确子程每轮显式预算 900 秒，再按全局剩余预算与 60 秒原传输余量裁剪。原 R273 eta1/exact-workers2/factor-bytes2147483648 保留。准确子程不调用 RHS/root/RK/QR/native，仅做新准确算术。
-
-原科学 global deadline 18000 秒从 launcher 完成自身来源/argv准备、启动科学 child 之前的单调时钟起实际执行，包含本次新增 baseline、额外三档和分解耗时；它不把前面 checkout、恢复输入、规则 startup 和 launcher 自身此前的文件绑定伪计为已覆盖；不是增加原 native 32 轮或原十档的数量。science step 330 分钟，compute job 350 分钟；小读回 step 上限 30 分钟、独立 report 5 分钟。各限额并非可以相加后保证都完成，job 硬限可能先到；外部中断及未读后缀必须原样报告，不能承诺无条件留足最后读回时长。
-
-原外层迭代 8、原 inner 17、native 32、每轮原试步 10、native tol2e−9、collocation1e−6、BC1e−11、FD5e−5、max-nodes1200、material/physical angles4096、Node heap6144 全不变。过小的资源剩余只可导致明确 partial，不构成根不存在、目标域失败或原数学拒绝。
-
-原 64 bootstrap 上限保持原角色，含零与末 J；本次不再另加基于“估计总请求数”的科学 call 门。每个真实请求的身份和原路径照实记录，原 fullDN 后续调用仍受实际总资源约束。
+[Original interface specification, lines 171–202](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request172-current-H-complete-secant-diagnostic-interface.md?plain=1#L171-L202).
 
 ## 9. 原数据退役与故障分责
 
@@ -214,50 +167,11 @@ model/loop SHA 在实际产生之后取原文件字节，不预填未来值。�
 
 ## 10. 单份必要摘要、原件内部读取和条件清理
 
-reader CLI：
-
-```
-python root_20261115_current_H_secant_scalar_readout.py \
-  --directory OWNED_BASE/execution \
-  --request COMPUTATIONS/public-six-control-current-H-secant-request.json \
-  --recipe COMPUTATIONS/actual119-batch3-current-H-secant172-lambda0p001-recipe.json \
-  --rules-directory OWNED_BASE/rule-sync \
-  --compute-outcome ACTUAL_STEP_OUTCOME \
-  --out OWNED_BASE/scalar-readout
-```
-
-这是标准库原件读取器，不调用科学模块。它在 Actions 内完整读取选择范围的 JSON、JSONL 和日志字节并核文件身份；不是把这些大对象编码成小 part 后交 connector 重建。普通 large-arrays 仅统计现存文件/字节，生产者原 descriptor 不改；完整数组和准确全行 ledger 不由这个 reader 重算。
-
-正常只输出一份不超过 90000 字节的紧凑 ASCII JSON；trial 与 maxima 使用一个明确列定义的表，避免每行重复长字段名，保留全部必要标量值，schema 为 request172-current-H-necessary-secant-scalar-readback-v2。必要标量包括：
-
-- 实际 process、height path、FD/fullDN 最终状态和真实错误/未执行范围；
-- 各实际原 trial 与额外 trial 的原 alpha 指数、是否完整返回、原 norm/words、gate、guard/error、输入状态 SHA 和原 observation/report 文件身份；
-- 各完整或部分 trial 的 129248 行完成范围、全行 identity 标志；
-- 原准确消费者已经算出的全局 withJ、noJ base、trial、ideal、b、Aq、s、d、realized-affine 的 decimal68 sigma-max 及其原 global/node/coordinate 位置；
-- 原打印 norm 与原准确 sigma-max 比较中的十进制读数、完整 comparison 对象身份；
-- 此前 native trace/trial 中选定的原迭代 norm、步长、接受/错误等简明字段，以及实际 partial 后缀。
-
-这里只复制原 decimal68 和位置，不重新做任何数学比较。完整有理分子/分母、全部 dyadic row witness、各 family 的完整大极值对象仍有原文件和 parsed-object 身份，但其值不全部输出。cut/stage/far 仍在科学 consumer 的全部 129248 行之内；小摘要没有凭未导出 witness 宣称独立逐数复核。
-
-所有 JSONL 原行在 Actions 内按原 bytes 读取；小摘要只取明确字段。解析失败与未完末行记录原 offset、bytes/SHA、LF 状态和有限原文摘段，剩余内容明确未导出。日志整流只在 Actions 内 hash/读取；错误原文选择首部 traceback/实际错误行和末部错误行，记录原行号与 byte offset。文件过多时明确只选最前两与最后两份错误文件，其他选择表有身份；不是声称完整 stderr 已返回。巨大 stdout、完整源码树、重复 producer 树和多 MB witness 不分块/编码搬出。
-
-正常摘要输出三个 GITHUB_OUTPUT 键：scalar_summary、scalar_summary_bytes、scalar_summary_sha256。SHA 针对单份紧凑 ASCII JSON，不含分隔 LF；临时文件另含末 LF，marker 按其真实文件字节和 SHA 核。没有 semantic-begin/part/end、没有 index-split 大对象重构协议。
-
-如果必要原 trial 标量表本身仍超过 90000 字节，reader 不静默截成“完整”。它仅输出 schema request172-current-H-necessary-secant-readback-incomplete-v2 的小失败范围，保原科学末状态、计数与大摘要身份，明确必要表未全导出，返回 2；raw 保留至 runner 销毁，不写 complete marker。这是工程读回未完成，不是原 native/BVP 数学拒绝。解析/身份/活流错误同样不得出 complete 标志。没有把这样的不足改为第 11 个接受门或额外 epsilon 条件。
-
-读前/读后按 launcher 的独占 child PGID、PID、start_ticks、session 身份检查 quiescence。父 Python 可能属于 runner 共享 PGID，工作流只核其 PID 与 start_ticks 已退出或已由不同实例复用，不要求共享组为空，也不 kill runner。launcher 使用 start_new_session=True，捕获 SIGTERM/SIGINT 后只停止自有子组，等待退出并保存现场；外部信号不冒数学失败。当前输出仍活时 reader 只能标明已观察前缀，不能授权清理。
-
-只有完整必要摘要已经输出、内部所选原件读取完成且原科学组已止，reader 才返回 0 并写 request172-necessary-owned-scalar-readback-marker-v2。工作流另输出一份本身很小的规则父 owner 收据，不允许该 record 超限后分块。cleanup 再核 marker 的实际 run/source、request/recipe/reader SHA、执行目录和 scalar-summary 原 bytes/SHA，重新观察 owned group 与规则父 PID；只有 scalar step success 且证据齐全，才删除 RUNNER_TEMP/visible-current-H-secant172。否则不主动删尚活或尚未完成必要读回的数据。
-
-规则 runner 的 mirror 在另一 sibling 临时目录，不在 rule-sync 子树；没有 clone/config/凭据递归回传。实际规则 metadata 与错误状态照原值选入小摘要，规则变化仍由原 runner 停止科学。没有 artifact/release/raw Git 上传。
+[Original interface specification, lines 216–253](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request172-current-H-complete-secant-diagnostic-interface.md?plain=1#L216-L253).
 
 ## 11. 规则、公开运行与报告边界
 
-工作流仅 main 上 computations/public-six-control-current-H-secant-request.json 的 push 触发，独立 concurrency，cancel-in-progress=false。root 唯一发布/调度，本文件没有预填未来 run/commit/job。
-
-规则基线为 root README blob21bd547f56590b7f2dd279d0297efb289a9b2783 与题 README blobbff8aea253a9e6a7a4fac28d810ac454c5499fec；原 rules runner 原源 pin、2700 秒真实 pull/rebase 周期及规则改变停止语义保持。GH_TOKEN 只供原父规则 runner 使用，科学 child 沿原机制去除认证环境。源 checkout 的真实本次 commit 不被规则 mirror 的新 head 替换；日志分别记录两种身份。
-
-report job 只核并重复这一单份必要摘要或明确 incomplete 的原 bytes/SHA，不存在待 connector 拼接的大对象。完整大 witness/日志不在报告中，只保其身份与未导出范围。报告不补读未产生数据、不把 workflow success 解释成 native/BVP/连续域成功。若主步骤无输出，给 unavailable 结构和实际 compute/readback 结果，不填 0 残差。
+[Original interface specification, lines 255–261](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request172-current-H-complete-secant-diagnostic-interface.md?plain=1#L255-L261).
 
 ## 12. 实际后继读取应回答的问题
 

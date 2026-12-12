@@ -6,17 +6,7 @@
 
 ## 1. 本轮交付及精确身份
 
-以下五件是拟登记的完整交付。manifest 只是临时交接清单，不计为题内产物。展开的组件源码及CPP仅供本次文本核对和未来Actions实际生成，不另存Git。
-
-文件（topic相对）|字节|SHA-256
--|-:|-
-computations/geometry_20261116_native_physical_radial_mode_cache128.hpp|5253|959d43bffc27665f30dffe4e98bb00fc007ee10fc3f3e519589c0c3d854fcd51
-computations/geometry_20261116_native128_physical_radial_cache_source.py|13235|22e64c73005918527815269930f94ad4413bbc129120cb9dd5686a78a58873c6
-notes/r515-physical128-radial-mode-cache-source-plan.json|8662|5950052fac0d9c23e96f29421c03df79f4748828b2d7a6e9a4ed7f40bd090666
-results/R515-physical128-local-radial-mode-word-sharing.md|16739|93d225ae7423a21f2ccc7c51e52ee1531ca0db12df3c7b8891ce10562ccd649f
-本接口|以登记的完整字节/SHA为准|不把自身hash写入自身正文
-
-完整数学范围、原词表达式、负零/次正规及非有限边界见[R515正文](../results/R515-physical128-local-radial-mode-word-sharing.md)。这不是对old physical程序增加一个新数值检查。
+[Original interface specification, lines 8–20](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-physical128-local-radial-mode-cache-interface.md?plain=1#L8-L20).
 
 ## 2. 实际被消除的重复
 
@@ -80,95 +70,19 @@ API|行为
 
 ### 4.3 编译路径和收据
 
-编译目录仍是当前组件创建的独占RUNNER_TEMP子目录。新头及两个旧头以完整字节拷贝到此处，原生成 `native_frozen_trace128_prefix.inc` 已存在。新CPP就在同目录，引用新的实际头；不能在另一目录生成却仍宣称旧HERE。
-
-命令与原请求只在一个translation-unit argv位置不同。原 `-O3 -fopenmp -frounding-math -ffp-contract=off -fno-fast-math`、两个include路径、`-lquadmath`、输出executable和seconds保留。
-
-实际binding文件：
-
-```text
-<component>/compile/physical-radial-mode-cache-source-binding.json
-```
-
-schema：
-
-```text
-R515-physical128-finite-radial-mode-cache-source-composition-v1
-```
-
-完整字段包括implementation、upstream_factory、prepared_ancestor_source、实际三份header拷贝、每项替换次数及before/after完整SHA、真正actual_executed_source/path/command、原command、原R283 prefix、缓存范围和未宣称的接受/速度范围。
-
-原R493 factory会写自己的source收据。它嵌入新binding的 `upstream_prepared_but_not_compiled_binding`；字段 `upstream_receipt_execution_labels_are_preparation_ancestry_only=True` 明确旧嵌套收据中的“executed”用语不表示祖先CPP实际被编译。最终唯一g++调用使用新c0364bcd源。
-
-进程结果实际新增key为
-
-```text
-live128_physical_radial_mode_cache_source_binding
-```
-
-并保真正actual_executed_command及original_requested_compile_command。非physical路径仍用原key。必要source事件前缀为 `LIVE128_RADIAL_MODE_CACHE_SOURCE `，事件只传绑定文件与实际源身份，不传展开源码或科学大表。
+[Original interface specification, lines 82–110](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-physical128-local-radial-mode-cache-interface.md?plain=1#L82-L110).
 
 ## 5. 完整组件 source view
 
-原完整组件入口[geometry_20261116_live128_final_components.py](../computations/geometry_20261116_live128_final_components.py)为32027 B / `2369787d7454c4f3d0e9f91cbf4f82327f73046bc637c6180361bff877d0b866`。
-
-source plan的 `component_layer` 从这份完整文本生成：
-
-```text
-geometry_20261116_live128_cached_radial_final_components.py
-32429 B
-0a7f47213789bc4779a6241b121f636d2356302b9f258fdf7a94b3dec4b02f8b
-```
-
-只有五项字面变更：说明、实际组件schema、qualifier basename、完整旧/新来源并集、明确physical源变化的scope字段。新schema为
-
-```text
-R515-live128-cached-radial-final-components-launch-v1
-```
-
-原OWN_PINS条目全部保留；原qualifier仍以明确旧basename加入，新qualifier与新头另加入。原base.PINS继续完整检查，不将新adapter的名字当成旧06a257身份。组件view必须生成在真实完整computations目录，并与实际HERE一致；完整closure来自已刊原组件，不把本文三个文件误当成全部runtime依赖。
-
-完整四角色 `stages/boundary/endpoint/audit` 都通过该同一view调用；因此其原 `validate_prior` 的同schema/source/实际inputs/完整manifest核对仍成立。不能拿另一wrapper的旧stage摘要改标签塞入新boundary。
-
-本轮提供此明确可生成、可调用的组件view，但不修改旧live owner的VIEW_PLAN、pipeline或已有请求。因此没有“R501当前已经用了cache”的声明。后继entry要接live owner时，需公开更新其实际component源码、schema和原必要consumer对应来源；这一步是尚待实际组合的工作，不是新增科学阈值。
+[Original interface specification, lines 112–134](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-physical128-local-radial-mode-cache-interface.md?plain=1#L112-L134).
 
 ## 6. 原完整CLI参数
 
-新组件view接受原全部参数，名称与数学含义不变：
-
-参数|原合同
--|-
-`--component`|stages / boundary / endpoint / audit
-`--packet`、`--packet-binding`、`--owner-summary`、`--owner-source`、`--state`|每件都要真实路径及各自 `--expected-…-sha256`
-`--physical-packet`、`--physical-binding`|对应物理角色的真实同状态包及各自expected SHA
-`--original-source-root`|原实际恢复完整源目录
-`--stage-output`、`--expected-stage-summary-sha256`|boundary的真实完整stage前件
-`--boundary-output`、`--expected-boundary-summary-sha256`|endpoint的真实完整boundary前件
-`--seconds`|原本组件含绑定/编译的墙钟上限
-`--scientific-seconds-cap`|原可选主C++上限，不改变总钟
-`--absolute-deadline-monotonic`|原父同host绝对deadline，按原min裁剪
-`--threads`|原1–4范围；未来完整入口仍须使用其原确定值
-`--first-stage 0 --stages 576`|完整实际stage范围
-`--first-column 0 --columns 224`|完整实际state列范围
-`--reference-columns`|原明确可选诊断，默认none，不新增门
-`--retain-temporary-for-same-job`|原同job真实消费者保留责任
-`--out`|原fresh owned RUNNER_TEMP目录
-
-可接受原 `--operator-components` 前缀。不给未存在的packet、state、秒数或run预填值。本文未触发这些命令。
-
-boundary仍要求完整同状态stage数据，endpoint仍要求完整boundary；audit仍从真实各节点独立重放原query/advance，不能借endpoint完成代替。新source不改变原native/fullDN接受字段，也不将四complete合成为接受。
+[Original interface specification, lines 136–160](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-physical128-local-radial-mode-cache-interface.md?plain=1#L136-L160).
 
 ## 7. 必要读回、局部失败和清理
 
-新adapter不直接删除文件、不建新session、不扩科学预算。编译与科学进程、PID/quiet/原deadline和cleanup全部由原管理器负责；不会在有限缓存不满足时另起一次科学，也不会吞下资源throw。
-
-完整component摘要仍含原scientific_report、process、compile及source_receipts。新增sourcebinding位于实际compile.process的新key；全文留在原临时树，短事件只给完整身份。原局部owner-to-parent reply仍是bounded index，不冒公开完整必要读回。
-
-当前主reader没有被本轮默改。将来实际entry的必要reader须至少明确选出新实际source identity与scope，或者明示只读了完整binding身份；不能保旧key列表后宣称新binding正文已返回。所有原科学必要值、错误、stage/query/advance/column未访地址保持原选择，不删减以给新metadata腾空间。单90KB及超限出口照原规则；本文不保证未来摘要尺寸、不分包、也不把原未返111829B摘要作为fixture。
-
-物理查询中途失败时，新缓存不向读回提供一份虚假的完成统计。原endpoint的symmetric/analytic列进度、audit每query后未完advance、原极值partial标志继续由原程序返回。新增内存分配或运行时资源异常也照原真实错误报告。
-
-临时生成CPP/组件view/源收据只在同job保留至原真实消费者与必要读回完成、owner静止之后清理。Git只保存本接口§1五件，不保存展开源、raw或日志。
+[Original interface specification, lines 162–172](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-physical128-local-radial-mode-cache-interface.md?plain=1#L162-L172).
 
 ## 8. 误差责任与可用性边界
 

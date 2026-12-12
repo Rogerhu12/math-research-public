@@ -54,63 +54,15 @@
 
 ### 3.2 原 source96、当前 native config 与 source root
 
-`--accepted` 是原实际 accepted96 构造源，SHA 必须同时等于 CLI、recipe 和原 family `EXPECTED['accepted']`。它只提供固定原 core geometry、原 law 与构造元数据；不是新阶段接受点。原 geometry pointer 必须为 `/fixed_scalar_profile/geometry`，所选 geometry canonical SHA 与准确 factory 的 `core_input` 相同。
-
-`--tail-config/--tail-config-sha256` 绑定本次真实完整 current-C 配置。原 `bind_current_native` 保留完整 C 输入、同一 cover result、准确 binary cut、原 positive Prüfer sampler、完整112 far rows、576 stage、数值代表与准确族的区别及同 job factory/source/run 身份。cut 可除或完整 infinite DN 不在此被假定。
-
-`--tail-source-root` 是该原配置要求的真实源根。默认 `--tail-client` 为与本源同目录的 `geometry_20261115_current_C_pruefer_positive_tail_client.py`；如果显式传入，其 resolve 路径和原 SHA 仍必须完全相同。不能换一个碰巧有相同 JSON 字段的 owner。
+[Original interface specification, lines 56–62](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-current-ten-frozen450-mesh-refinement-interface.md?plain=1#L56-L62).
 
 ## 4. Recipe：只有父身份和明确 mesh 容量是新选择
 
-本接口不提供可运行 recipe，更不预填未来 parent SHA。将来实际小 JSON 至少要保源码检查的以下字段。
-
-字段|准确要求
--|-
-`schema`|`explicit-current-C-ten-frozen450-nested-mesh-refinement-v1`
-`operation`|`same-job-genuine-frozen450-nested-mesh-fresh-original-solve`
-`parameter_order`|`p1,p2,p3,theta1,theta2,theta3,eta1,eta2,eta3,xi` 的完整有序数组
-`all_ten_selected_from_actual_parent_without_changes`|JSON `true`；实际还由 parent/target/原 writer 核，不凭该标签通过
-`parent_checkpoint_sha256`|本次真实 parent manifest 全 SHA
-`accepted_source_sha256`|原 accepted96 全 SHA，与原固定来源相同
-`height_sign`|原实际 parent 的 `-1` 或 `1`，不能改变
-`max_nodes`|实际明确正整数且至少2；完整新 seed 放不下即资源 partial
-`field_modes / field_angular_quadrature`|`112 / 2048`
-`physical_state_dimension / state_dimension / tail_modes`|`338 / 450 / 112`
-`active_parameter_count / fixed_core_targets`|`0 / 0`
-`material_angles / physical_angles`|`4096 / 4096`
-`outer_iterations / original_inner_trial_count`|`8 / 17`
-`collocation_tolerance / boundary_tolerance`|`1e-6 / 1e-11`
-`original_boundary_FD_threshold`|`5e-5`
-
-新十词不由 recipe 指定，而从 parent 的 `complete_ten_float64le` 解出并按完整 target 身份复核。这里没有原 453 的三个 active scalar 行，也没有新增低三 core 目标或新的 `lambda_target`。全部 core112 仍在真实450未知量中。
-
-`max_nodes` 不暗用旧1200上限；它只是本次真实资源容量。源码从不为满足容量而删掉一个 parent 节点、一个可表示 midpoint 或一个 literal knot。没有“节点越多就接受”的新门。
+[Original interface specification, lines 64–88](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-current-ten-frozen450-mesh-refinement-interface.md?plain=1#L64-L88).
 
 ## 5. 完整 CLI 与路径规则
 
-```sh
-python COMPUTATIONS/geometry_20261115_continuous_ten_frozen450_mesh_refinement.py \
-  --recipe ACTUAL_SMALL_RECIPE \
-  --recipe-sha256 ACTUAL_RECIPE_SHA256 \
-  --accepted ORIGINAL_ACCEPTED96_JSON \
-  --accepted-sha256 ORIGINAL_ACCEPTED96_SHA256 \
-  --parent-directory ACTUAL_SAME_JOB_FROZEN450_DIRECTORY \
-  --parent-manifest-sha256 ACTUAL_PARENT_MANIFEST_SHA256 \
-  --tail-config ACTUAL_CURRENT_NATIVE_CONFIG \
-  --tail-config-sha256 ACTUAL_CONFIG_SHA256 \
-  --tail-source-root ACTUAL_ORIGINAL_SOURCE_ROOT \
-  --tail-client COMPUTATIONS/geometry_20261115_current_C_pruefer_positive_tail_client.py \
-  --jac-workers 2 \
-  --node-heap 6144 \
-  --out NEW_EMPTY_OWNED_RESULT_DIRECTORY \
-  --work NEW_EMPTY_OWNED_FACTOR_DIRECTORY
-```
-
-大写项均为未来实际值占位，不是可运行父场。`--tail-client`、`--jac-workers`、`--node-heap` 可省到原默认；若传入仍须是原 `2/6144`，不能改变。其它列出项都 required。
-
-新 `temporary_paths` 完整保留原工程护栏：out/work 均为 `RUNNER_TEMP` 的真后代，二者不相同也不互为祖先；owned 输出不能包含任何实际 recipe、source96、parent directory、config、source root 或本源码目录。输出目录可新建，若已存在则必须为空。它只改变旧 helper 的实际输入清单，没有新科学阈值。
-
-当前源没有 `--budget-seconds`、绝对 deadline、读回参数、cleanup 参数或新 solve-call cap。未来外层 caller 必须显式提供原总资源与 owner signal/进程结束机制。不能因 status 中有 “whole clock owned by caller” 的声明就称这个 caller 已经实现。
+[Original interface specification, lines 90–114](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-current-ten-frozen450-mesh-refinement-interface.md?plain=1#L90-L114).
 
 ## 6. 新 mesh 和初猜的逐词责任
 
@@ -138,30 +90,7 @@ python COMPUTATIONS/geometry_20261115_continuous_ten_frozen450_mesh_refinement.p
 
 ## 8. 实际临时文件和 checkpoint 来源
 
-输出根下只有一个 `refined450` phase。主要原件如下；未执行到的文件不应预造。
-
-路径（相对 out）|实际内容
--|-
-`adapter-status.json`|绑定、phase、当前真实验收/异常、原调用与owner生命周期；可包含较大 metadata，不是已压缩必要摘要
-`refined450/initial-guess/nested-mesh-plan.json`|全并集、原词身份、literal knots、机器分辨率与声明容量
-`refined450/initial-guess/complete-nested-seed-binding.json`|只有原完整 preflight 返回后才有；fresh RHS、父 node/state words 和真实 target 保持
-`refined450/initial-guess/current-native-full-BVP-config.json`|原 current config 仅加 modes112/spacing2 的原兼容副本
-`refined450/initial-guess/current-profile-native-port.json`|当前 profile/native 真实 port 与原来源
-`refined450/initial-guess/phase-binding.json`|全450/十词/parent/source/target/原门及当前 geometry绑定
-`refined450/initial-guess/prepared.json.gz`|真完整450初猜、fresh RHS、实际specification和上述binding
-`refined450/actual-H-response/actual-first-height-input.json`|原MaterialTrace算出的完整新H、原字和SHA
-`refined450/actual-H-response/initial-actual-H-tail.json.gz`|真实当前响应与完整338×112J，非父替代
-`refined450/actual-H-response/original-five-cut-comparisons.json`|原五项数值word及isclose结果，未改profile target
-`refined450/actual-H-response/response-check.json`|原完整FD/收缩/全部direction与阈值
-`refined450/full-DN/driver-status.json`|原 full-DN 真实phase与finite acceptance
-`refined450/full-DN/actual.json.gz`|原main未改source/schema/profile字段的真实末结果，存在也仍须核原status
-`refined450/full-DN/actual-tail-final-audit.json.gz`|真完整末J与fresh audit/两均值来源
-`refined450/full-DN/physical-test-final-cut-audit.json`|原完整物理cut及倍角责任
-`refined450/accepted-checkpoint/checkpoint.json` 及其原members|仅原main接受后由原43f217 writer真实生成，再由原reader require_frozen450
-
-原 core 及 preparation 还会写其原诊断/原矩阵文件；本表不授权删掉它们或缩短科学输出。完整因素与原大数组只在调用方自有临时根中保留，root15禁止将它们当仓库/Release/大日志附件提交。
-
-writer 最后还比较 parent 与当前 `current_target_identity`，保原H绑定容差及原FD/final/audit全部条件。这里的原H检查不是新增门，R400已定位其旧来源；小H差不等于准确C/连续目标已认证。
+[Original interface specification, lines 140–165](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-current-ten-frozen450-mesh-refinement-interface.md?plain=1#L140-L165).
 
 ## 9. 返回值、partial 与尚未接上的必要 reader
 

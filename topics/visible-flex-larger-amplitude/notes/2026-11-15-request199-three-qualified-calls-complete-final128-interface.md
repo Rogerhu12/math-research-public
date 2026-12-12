@@ -38,34 +38,7 @@
 
 ## 3. 不变的科学源与精确 source-view
 
-直接复用的核心身份如下：
-
-角色|SHA256
--|-
-196 SIMD数学 header|`b183eeecf4f3009bf202dd0f465c8d4fdb17d8cc0ce14bb90d1ed5e6ecf485ac`
-196 SIMD stage C++|`b6537c6ce86754a6a2a75eb928e543a7083fa2311eb70a4764066f2a70dda91a`
-R405完整113bit／wide／RN kernel|`5c2a0cb17c5fedfa5fe98b193d586b2e82171de20ddc61bcbfdf04ec556329fc`
-R414 signed even／odd SIMD kernel|`1695b945c706523036ab85d46e1db89494719ff1b5a86efe469c39d696a556e6`
-原190 recorded header基线|`b16fac2b38cc873da63a759f505fde7ccf5b3b6fd9bd0f709647b65be78a7dc8`
-共享186 hoisted primal／fallback header|`ab246a536ba65399174aeafb56582d398c648700c51e5b0d3b11c29090c2ec4d`
-通用R305 fallback原源|`950e1810106f2d268dd87da89be9c042ad3d3a014ea25e7c688701d731a3ddb0`
-原v2 JSON／统计名限定shim|`5e68f581d75f3a9fe61acadd016f8c7b6f3bcec245fb39b342a3fecdd0b267bf`
-持久128 C++ owner|`7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd`
-
-新header只在原第353–354行的三个实际调用前增加 `preassembled_trace128::`，总增69字节。将字段0／1／2的三个新词各逆换一次，全部正文恢复原24706字节b16。声明、原hoisted委托、primal、finite检查、C方向残差、两三角回代、所有stage／column循环、root／RHS／RK数学均不改变。
-
-原196 header的 quoted include basename仍是 `geometry_20261115_native_preassembled_operator_trace128.hpp`。新launcher在自己唯一、全新的RUNNER_TEMP编译目录中执行明确来源视图：
-
-- 核原b16文件及新24775字节f82文件全部SHA；
-- 核上述3个独特调用位置及完整逆变换；
-- 将新f82原字节写到原include所需basename；
-- 其余SIMD header、R405／R414 kernel、共享hoisted header及stage C++原样复制；
-- 仍由旧v2 qualifier生成原R305通用fallback和原四组件的限定视图；
-- 原R283 prefix保持原hash，stage实际translation unit与quoted include从同目录解析。
-
-因此实际编译目录里的旧basename不再代表旧b16字节。新 `native199-three-call-source-view-v1` 记录旧original baseline、新independently frozen source、compiled include basename、三项replacement和whole_inverse_bytes_equal_original；compiler绑定逐件保 `original`、`executed`，仅此一件 `source_bytes_unchanged=false`。其余复制件为true，不能用一个“所有header逐字不变”笼统标签盖住这个区别。
-
-编译命令仅切到实际临时translation-unit路径；原g++、gnu++17、O3、OpenMP、frounding-math、ffp-contract=off、fno-fast-math、quadmath及include顺序保持。没有新全局mavx2／march=native／BLAS依赖。R414原runtime CPU选择与完整scalar fallback沿原源码执行，不作为科学门。
+[Original interface specification, lines 40–69](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request199-three-qualified-calls-complete-final128-interface.md?plain=1#L40-L69).
 
 ## 4. 完整当前现场与四组件仍须真做
 
@@ -83,26 +56,7 @@ endpoint仍保原first112+meanSlope的有限trace/RHS变分与其余second／mea
 
 ## 5. 独立schema、argv和实际请求号
 
-request schema为 `public-native-persistent128-simd-namespace-qualified-final-components-request-v1`，`request_number=199`，lane为 `nativesimdqualifiedfinal128`。唯一push触发文件是本新request；旧196触发路径不改。
-
-当前component wrapper schema：
-`native-persistent128-simd-digit-qualified-namespace-final-components-launch-v1`。
-
-当前same-job schema：
-`native-persistent128-simd-digit-qualified-namespace-same-job-final-components-procedure-v1`。
-
-原SIMD stage C++没有变化，其科学report schema仍严格为：
-`native-persistent128-complete-simd-dyadic-recorded-stage-maps-v1`。
-
-新的necessary schema：
-`native-simd-digit128-qualified-namespace-complete-chain-necessary-readback-v1`。
-
-原owner的通用 `native-persistent128-chord-launch-summary-v1` 保持；具体source_sha256、cpp_source_sha256、input/state绑定仍核本次真实入口，不能仅凭schema借旧run。entry分派仍只读取sys.argv[1]，原guard的command-tail不被错误当作当前owner入口。
-
-workflow实际启动新same-job helper并传原参数：
-`--total-seconds 19200 --readback-cleanup-reserve-seconds 120 --final-stages-seconds 8000 --final-boundary-seconds 600 --final-endpoint-seconds 600 --final-audit-seconds 1800 --seconds 6000 --threads 4 --fresh-replay-reserve-seconds 1200 --matched-trace none --final-stage-columns 0`，连同本job恢复的 `--original91-directory`、`--source-topic` 和新 `--out`。component仍用 `--operator-components` 及原全部实际packet／state／physical输入SHA和当前absolute deadline。
-
-necessary reader现在准确检查 `request["request_number"]==199`，形成正文的 `request_number` 也是199。它不放宽或取消身份检查。所有source basename、独立schema、workflow lane、report环境变量、关闭收据文件名和最终正文marker都与199一致；旧190／192／196字符串只在其历史来源、旧source名和如 `same_small_coefficient_graph_as190_claimed=false` 的原数学范围中保留。
+[Original interface specification, lines 85–106](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request199-three-qualified-calls-complete-final128-interface.md?plain=1#L85-L106).
 
 ## 6. 完整预算、资源区别与规则同步
 
@@ -127,23 +81,11 @@ Python3.12.14、Node24.22.1、numpy2.3.5、scipy1.17.0、原action pins、原614
 
 ## 7. 一份必要summary及本次明确增加的源视图读回
 
-reader仍只做stdlib原JSON／文本／bytes处理，不重算矩阵、norm、域或interval。它在科学child实际返回后读取本job完整owner／component临时报告，保所有实际owner trial／evaluation、原key集合及相等字典引用，缺键不当null。stage／column原完整地址与未付范围保留；只有其余原字段完全相等才共享一条内容，不能猜一个suffix代替原地址。
-
-原successful stage大矩阵、完整列详情和原trace数组只返回identity／count；完整原文件在Actions读取后按职责清理，不经编码分片搬运。所有实际原component flags、pending／失败、source／state绑定、science70与metadata70、audit原字段和真正原error都保持。原R414 runtime backend、各even／odd／tail／scalar／wide计数及原R405统计按实际报告读回，不由有无header推断。
-
-本reader对新编译绑定仅增加一小项必要来源：`explicit_qualified_recorded_include_views` 返回实际compiler复制表中唯一有 `explicit_qualified_source_view` 的原行，包含旧b16、新独立header和实际include字节及逆变换结果。完整compiler绑定另保原identity；不搬完整stage科学表。component两个新declared flags也按原返回值选出，不自行写入成功值。
-
-最终只在 `BEGIN_VISIBLE199_NECESSARY_SUMMARY`／`END_VISIBLE199_NECESSARY_SUMMARY` 之间输出一份必要ASCII JSON，硬上界90000字节。实际超过或缺必要字段时诚实失败，不能截科学范围、拆块编码或把内部owner compact当最终complete。原engineering stderr／compiler stdout在临时目录完整读取，正文只给必要原行、完整身份及明确遗漏范围；科学stdout不包装成错误数据另传。没有数值预演，不能保证未来任何实际报告必小于上限。
-
-报告job只传这份正文的bytes／SHA并打印它，或显式“summary missing”状态。新的编号修复不让缺失原组件细账变成complete。root逐值可读范围以实际必要结论为准，不声称完整大矩阵已由root逐值读完。
+[Original interface specification, lines 129–139](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request199-three-qualified-calls-complete-final128-interface.md?plain=1#L129-L139).
 
 ## 8. owner静止与清理
 
-owner／probe／bridge均继续把原raw清理推迟到原always必要reader后。新request-owned目录为 `native-simd_qualified_digit-final128-owned-work` 及各199独立前缀；关闭收据为 `native199-child-close.json`。原generic close schema保留，source/run及当前文件路径绑定真实本次对象。
-
-只有必要summary_complete／transport_complete／cleanup_allowed都true且原child已reap，workflow才进一步检查同uid的实际request-owned路径进程是否静止；匹配进程、不可读项或缺收据都让cleanup跳过。旧91只读父目录只在本请求自身树内按同uid加owner权限，不跟符号链接，然后才删除。不会修改或终止其他运行的目录／进程。
-
-原raw不进Git、Release或新artifact。即使skip主动cleanup，也不承诺runner销毁后仍可恢复；未来继续数学工作需要真实重新生成现场，不能把新summary／SHA当成完整128状态。
+[Original interface specification, lines 141–147](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request199-three-qualified-calls-complete-final128-interface.md?plain=1#L141-L147).
 
 ## 9. 完整差异、冻结与未付结论
 

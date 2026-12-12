@@ -25,69 +25,11 @@ control、原权重定义、原实际merit、全部域检查、17档回溯和原
 
 ## 2. 新源及冻结身份
 
-新独立文件|字节数|SHA256
--|-:|-
-`geometry_20261114_twenty_two_query_domain_operator.py`|32106|`083abbf5e7f6dfede4f717d059192011e2ca4f895ff2f57e2d3760f49d06feb0`
-`geometry_20261114_twenty_two_query_condensed_warm.py`|42120|`2b01d4384f312a435b4e00feb9296c93a15aebe063a29fe9c588ac230aaf867a`
-`geometry_20261114_twenty_two_query_condensed_response.py`|2619|`08f8343b56b1f000ec2439b3d3d949260b26a3da5ad1dc6820788a1fd45be481`
-`geometry_20261114_twenty_two_query_collocation_observer_warm.py`|16728|`240837606d8b98214d25a6c0fe8b5546ce5b4994349bea39af32e96e22241ffa`
-
-冻结21-query四源一字不改。新domain绑定原21domain
-`0007a3dd345cb60172c75ef6490fa3f0bbcfdc178be90e532120302fc6c15a65`；
-新warm递归保留原21的`SOURCE_NAMES/FROZEN`，并钉住原21warm
-`b7956525ce484c4ed17724c2d84c04b6080688e2d0afc8367c5ba46cbf8626f2`。
-R270凝聚库仍为`84792d912120058c19c90097c5de7ded6f82ffea8aba61a8ac34c3eb961cac0b`，
-局部QP仍为`ea93b88df867bd2d365bb783963ad4455d652057252384c2eecba899433e2173`。
-原完整QR、A/J、边界、C投影和warm引擎没有改写。
-
-每个新文件旁的`.py.diff`保留相对冻结21源的完整差异。静态回执
-`twenty-two-source-static-check.json`为4363B，SHA
-`942282ae235657f30790775bc4833cb3eaf42c2d4df625709395f898543d96c7`。
-它核实7个核心计算函数、12个只读observer函数的AST逐项相同，原中点
-导数赋值AST相同，FD全文仅名称/身份替换可逆。检查只涉及源文本、AST、
-整数索引和SHA，没有导入科学模块或执行数值。
+[Original interface specification, lines 27–49](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-14-twenty-two-query-condensed-interface.md?plain=1#L27-L49).
 
 ## 3. Typed行序、实际支持及node484的身份变化
 
-固定行序为以下15个left-RMS，然后7个原collocation midpoint；每组
-包含原物理角index0–2047：
-
-```text
-LEFT = (466,467,468,469,470,471,472,473,475,477,479,480,481,482,484)
-MID  = (473,475,477,480,481,482,485)
-```
-
-left分数仍为`0.17267316464601146`，midpoint分数为0.5。
-`kind/query_index/fraction`共同定义查询，重复interval不合并两种查询。
-新增left484使原mid查询的typed索引整体后移一位；所有索引从当前
-`QUERY_SPECS`重建，不沿用旧21行号。
-
-对象|新22-query身份
--|-
-完整未知量|原236036个缩放坐标
-不等式模型行数|`22×2048 = 45056`
-唯一捕获cell|16个；原唯一完整A/J构造中的只读捕获
-实际查询端点|nodes466–486，共21节点
-实际B列并集|21个338维物理节点及3个control，共7101列
-R270声明连续局部布局|同nodes466–486及3个control，共7101列
-当前零布局列|无；`zero_layout_indices`为空int64数组
-原C可修正支持|nodes471–482及3个control，共4059列
-
-原21模型为保持R270连续布局而保留了node484的338个零B列。新增
-left484使用真实端点484、485，原J/P捕获现在包含node484，因此它的B
-列已实际存在。声明局部维数7101没有增大；实际B列并集从6763补齐为
-7101，实际捕获端点从20增加至21。不能把这次变化表述为B支持完全未变。
-
-新代码直接声明空`zero_layout_indices`，避免对空列表调用concatenate。
-它核对`local_indices`与`block_column_union_indices`相同；每个block的
-local索引依据当前声明布局重新映射。full/local正向和转置仍使用同一套
-实际行，完整全坐标scatter和共享节点累加保持原实现。模型SHA、manifest、
-export及verify同时保存实际和声明布局；当前身份明确
-`formerly_zero_layout_node484_now_has_actual_B_columns=True`及
-`complete_capture_includes_original_endpoint484=True`。
-
-完整父producer作为历史原样保留。历史21及更早层中的zero484说明仍然
-准确描述其旧模型，不能递归篡改；新22当前模型不能继续沿用旧零列声称。
+[Original interface specification, lines 51–91](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-14-twenty-two-query-condensed-interface.md?plain=1#L51-L91).
 
 ## 4. 新left484的完整原Hermite链
 
@@ -138,28 +80,7 @@ outside等于原raw方向。
 
 ## 6. 首次真实父pair与own-schema续接
 
-首次父场严格为实际68原warm/status：
-
-字段|原身份
--|-
-science run/source|`43653811809` / `9ad4c5d56a85ba952d6e9a538c49fbd3aae4fa14`
-parent schema|`exact-constraint-twenty-one-query-condensed-complete-H-warm-v1`
-原压缩warm|4827392B，`3f45b939752cbe338ab5037a481ee2639b40783950ca4664d23c8ff168f4d535`
-原JSON status|2007513B，`f4de267f1630201fb077b9d6245016760868f9a20a5b4624db08e780ce2f90e9`
-公开status gzip|242383B，`4ce10967f799b887540049617bfa16b59d171dd0019396906d6dde628450365c`
-
-公开路径为
-`notes/public-actions-43653811809-1-condensedqp/twenty-one-condensed-warm/`。
-工作流透明解压status并核原JSON字节SHA，不重新序列化；压缩warm原字节
-直接复制。两种status别名同时存在时必须解码为相同原字节。原完整父
-`optimization_warm`子树、源账、标量、mesh、常数core/control与原validator
-保持，状态仍明确`success=False`、`new_coupled_finite_acceptance=False`。
-
-新schema为`exact-constraint-twenty-two-query-condensed-complete-H-warm-v1`。
-首次21-schema父必须匹配上述实际68双SHA；未来真实完成的22-schema
-warm/status可用明确新双SHA一次调用继续，仍按原完整producer验证。
-不会把初猜或pending状态冒作完成父场。observer的独立执行源身份进入
-当前输出账，数学producer是新的22warm源，不冒称旧21产生新45056行。
+[Original interface specification, lines 140–163](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-14-twenty-two-query-condensed-interface.md?plain=1#L140-L163).
 
 ## 7. 精确CLI及不变预算
 
@@ -204,29 +125,5 @@ python -u "$VISIBLE_COMPUTATIONS/geometry_20261114_twenty_two_query_condensed_re
 
 ## 8. 输出、静态回执及唯一调度草稿
 
-输出保留完整原model/trials、所有typed角读数、原midpoint与col只读
-observer、B/Gamma/Pi/原J捕获、R270局部root/affine/recovery、QP数组、
-同一固定模型中的C/H选择、完整原残差后验和新warm/FD来源。observer
-只读取原返回数组和原一次权重；异常记报告，不改原finite/merit或决定。
+[Original interface specification, lines 206–232](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-14-twenty-two-query-condensed-interface.md?plain=1#L206-L232).
 
-交付草稿仅更新原`visible-larger-public-condensed-qp.yml`及唯一触发文件
-`public-condensed-qp-request.json`。本地文件为：
-
-- `/tmp/visible-larger-request72-workflow.yml`，23090B，SHA
-  `c139ecacdbd7338b1e18e284cf49fb0ea1c68069cd64ed07938789bb1a8eb6ec`。
-- `/tmp/visible-larger-request72-request.json`，12795B，SHA
-  `bdeed8cf973e1c9d09462044d89dcb582da4cdd8231521359658e80eba22d5b9`。
-- 每个文件旁的`.diff`为相对实际68草稿的完整差异。
-- `/tmp/visible-larger-request72-static-check.json`，8975B，SHA
-  `ec6908e42af132401f72e7c8f1dc84fddd7020690dc9c907b8d56712ed4e4751`。
-
-43个请求源pin逐字匹配；原39个加新22四源，publisher仍钉
-`627393d1ba77b5e13dcf34da64204d0554a7c009770a2d80a1353c3f16b007fe`。
-43源AST、11段bash语法及6段内联Python AST通过；所有预算字面值与68
-一致。父21与输出22两个schema门分别保留，没有把父字段一并改名。
-只有已有工作流的一次新请求，不创建第二条重复dispatch入口。
-
-以上均为源码/字节/语法核，不代表72已经执行。实际运行后仍须先读全部
-原试步、最近失败的真实阶段和完整查询范围，再决定下一步；不同轮次
-重冻结权重的merit不能直接相减。root负责普通Git、实际pull/README
-检查、推送和唯一调度。

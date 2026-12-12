@@ -16,40 +16,7 @@
 
 ## 2. 冻结运行件及来源范围
 
-文件|原字节数|SHA-256
--|-:|-
-geometry_20261115_current_C_full453_physical_dn.py|62101|ea68a0036d096fb06785fe8f43c1c3263ef0b3baf110d7af6b2b90767bc2397b
-geometry_20261115_current_C_full453_launch.py|19169|1feac6d53bf211de2c9bce78929d2f586e02b3a59d4ca037590e3a2a4aa33ea9
-root_20261115_current_C_full453_scalar_readout.py|18307|c0aa52af6669d3226566280b40a836843645e289220ec2f0f21f535090e5f665
-current-C-full453-physical-DN159-recipe.json|9160|950c61771b9af555f0ea60826c6b3c8a91758068f271a321304ce23d6c09915c
-public-current-C-full453-physical-DN-request.json|31594|c75cda0ca309d29a37faa1f8ea3e4f9bc8df128ab01c3b64549cf94013c71d0b
-visible-larger-public-current-C-full453-physical-DN.yml|58403|8e3349181590b7d3ad0d98cb09b812b11ea63e8fb7a1d0d32a6bb8cdaca341f8
-
-前三文件和 recipe/request 位于 computations；工作流位于根 .github/workflows。request 保留57个直接文件的完整 SHA 表；各原模块的完整依赖闭包仍由其原 checked_sources / FROZEN_SOURCES 在实际入口逐文件检查。57是直接派发 pin 数，不冒整个传递依赖闭包的文件总数。
-
-关键现有对象：
-
-责任|原冻结文件 / SHA
--|-
-C 的准确连续约定|geometry_20261115_stored_continuous_E_cover_v3.py / f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df
-深端全112图|geometry_20261115_stored_continuous_C_far_graph.py / fe66789e7d94ab014662250e90642ab7fda3084b39c00b93836459220b33bb2a
-受证双坐标传播核|geometry_20261115_stored_C_finite_head_flux.py / 4531b5b35093fa9c0010f9fdbd6700dcf4b099c076b5a3d69d20ccafda8af87d
-原147明确 R323 构造|geometry_20261115_continuous_nine_v3_actual_construction.py / 738dd352cf62fbd47eb80e867ac441b7d0c179074cbee93fb8dd6528ba0d4cb0
-准确九控制 factory v3|geometry_20261115_continuous_nine_scalar_factory_v3.py / 0d89370df95c6063cb336182d87137705d5e4ddb87625a3fb1b58b35695a621e
-九控制数值 profile v3|geometry_20261115_continuous_nine_scalar_numeric_v3.py / 7cfab12ebb8bf4a948336e7c605ea096a9597be43a4582f166f9067850ea4b60
-当前完整物理 RHS 适配|geometry_20261115_continuous_nine_augmented_v3.py / d86f6fdf3cf59df3d45c907c655fe54ab830180facd27b7402e649b2e14d151b
-当前 profile/BVP 同源 binder|geometry_20261115_continuous_C_full112_binding.py / c0bda3350b30b9659c326112eaf8f411d0bb6f825a7a3f81fcc6c7502ed3f952
-实际物理半径与远端行 sampler|geometry_20261115_current_C_radial_sampling.py / 1dec587d72d4c9c9805fd090951df49d751755a4334645d2f410d18c2287e812
-完整非线性 owner|geometry_20261115_current_C_general_robin_native.mjs / fae2cb0fface7eadcc955fe09a07e9b59a7df8cd692bccc6cdf826c691eb8349
-同步线性桥|geometry_20261115_current_C_synchronous_linear_bridge.mjs / 67e3b23c9e5306764db3d6b8e0392eb8f59d4b63bfb671a0703fe33b2146c286
-general-Robin QR / 全112 RHS|exact_20261115_current_C_general_robin_chain.py / 946251656306a6cbe137513e12bac305c7758e5ec7306995a63314bd0f400bb5
-当前 live client|geometry_20261115_current_C_tail_client.py / 8c7bd23a2eb3be5d4b739483973912b273ca3f2282fc52b312e1c4bdf53c5616
-冻结完整原生 scalar reader|root_20261115_current_C_native_scalar_readout.py / 2f2386afab07e5acc9b6ec155f782cb1ba1c8df5a879607effd5985c151784ff
-原 complete full-DN main|geometry_20261114_full_dn_solve.py / c6a1f4d8025508ee49fe9324b3401440a2de88329d0b78ef0d0814860c2d3162
-原 complete band 后端|geometry_20261114_lifted_modes_banded_full_dn.py / 390387db4700f64302b76ee684f9a810a611c57c6617eb67d4597a9fa18905c4
-原物理角边界|geometry_20261114_physical_test_boundary.py / 3975eb0daf8941516962a46d33efef614aa1f9759a979165e7cc0f83a2838681
-
-完整 prior implementation 来源还包括独立九控制 full112 的 00e4d2c3413cfa6c1df915b9d85050bf375ab88c04e8756149d4ea0533ef3bd8。其实际 target 及 tail 被本入口明确替换；它原接口中仅属于旧 finite 标量/旧 anchor 的标签不继承。
+[Original interface specification, lines 18–53](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-current-C-full453-physical-DN-interface.md?plain=1#L18-L53).
 
 ## 3. 五个历史原件与具体初猜证据
 
@@ -178,41 +145,7 @@ $$
 
 ## 8. 可直接调用的 CLI
 
-所有实际科学调用必须在本公开仓库 Actions 中。source guard 同时检查 GITHUB_ACTIONS 与 GITHUB_REPOSITORY。
-
-完整 BVP driver：
-
-~~~text
-python -u geometry_20261115_current_C_full453_physical_dn.py
-  --recipe ACTUAL_RECIPE
-  --recipe-sha256 ACTUAL_RECIPE_SHA
-  --accepted ORIGINAL_ACCEPTED
-  --accepted-sha256 b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff
-  --complete-seed ORIGINAL_PREPARED453
-  --factory-directory ACTUAL_SAME_JOB_FACTORY
-  --factory-result-sha256 ACTUAL_FACTORY_RESULT_SHA
-  --tail-config ACTUAL_SAME_JOB_CURRENT_CONFIG
-  --tail-config-sha256 ACTUAL_CONFIG_SHA
-  --tail-source-root RESTORED_ORIGINAL_SOURCE_TOPIC
-  --tail-client geometry_20261115_current_C_tail_client.py
-  --jac-workers 2 --node-heap 6144
-  --out FRESH_DRIVER_OUT --work FRESH_BAND_WORK
-~~~
-
-实际工作流从全局资源 launcher 调用上面入口。launcher 还需要 --computations、--job-deadline、--out，外部 --out 是独占 BVP-launch 根；内部 driver 输出为 full-BVP，band factor 在 banded-work。其余实际原输入/结果 SHA 与上面相同。job-deadline 是 namespace 建立时产生的小 metadata，绑定本 recipe SHA、run/source、真实起时和315分钟 science 窗口；它不是未来 scientific result。
-
-读回器：
-
-~~~text
-python -u root_20261115_current_C_full453_scalar_readout.py
-  --launch-directory ACTUAL_BVP_LAUNCH
-  --sampler-directory ACTUAL_CURRENT_GEOMETRY
-  --sampler-result-sha256 ACTUAL_GEOMETRY_RESULT_SHA
-  --computations ACTUAL_COMPUTATIONS
-  --out FRESH_SCALAR_READBACK_SIBLING
-~~~
-
-所有实际结果 SHA 在同作业原文件存在之后现算。没有预填 sampler、factory、H、J、BVP或future run的 SHA。
+[Original interface specification, lines 180–216](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-current-C-full453-physical-DN-interface.md?plain=1#L180-L216).
 
 ## 9. 资源、进程和失败语义
 
@@ -245,25 +178,7 @@ BVP source自身的失败、node/guard/line-search失败、语法或 I/O 失败�
 
 ## 10. 完整原读回、90KB分段与清理
 
-独立 reader 只导入冻结153的标准库 reader。无科学库、求值器、RHS、积分、FD、QR 或 Arb 计算。它完成：
-
-- 全部实际 BVP status、FD各方向/层级、preflight/inner trial/outer/audit原值；
-- 全部原 native-trace / native-trials JSONL，逐原行输出，不受最终JSON是否完整影响；
-- 全部原 Python/Node/linear stdout及stderr，不只末尾或首异常 hash；
-- 坏JSON/坏行的完整原字节，以及即便语法有效但没有LF的最后一行原字节；
-- 所有真实 current native calls、各 correction/sensitivity 子进程的原范围、各 RHS 最大残差、完整 manifest/descriptors、所有存在的原数组/factor/ledger文件流式 SHA；
-- sampler 真正112条 general far rows 的原区间、代表值及误差小行，仍逐行输出；
-- 全部自有文件身份与明确被省略的大可重算成员的 canonical SHA/长度索引。
-
-一个语义块大于90000B时，冻结 reader 的 emit 按原 JSON 容器/成员递归分段；单个很长标量按其完整 canonical JSON 的12000B字节片段输出。不截 trial 列表，不把超限原块只替为一个 hash。日志使用 UTF-8 surrogateescape，原 byte offset、bytes、SHA 和恢复编码规则都记录。
-
-有效大 states/RHS/mesh/J/factor 数组及重复完整 compiler/input 树不进入stdout；完整原文件/成员被读取并哈希，其省略 scope逐项列出。它们不是丢失的失败说明，也不被用来在读回器里重新推 norm、H 或接受。所有原 scalar 和完整 trial list 保留。
-
-主 summary 超90KB时，其完整 index 也按同一语义协议进入compute日志，GITHUB_OUTPUT只保短索引；report不会拼回一个超大8-call或18-call块。主索引明确只涵盖此前各原输出块，避免不可能的自引用SHA。读错、owner未退出或原JSON不完整时，对应“完整 scalar已保存”标志保持 false，不冒完整证据。
-
-五个主 report分别保 C、cut、far、construction、BVP原摘要；全部详细段在本次原compute日志。report只校原bytes/SHA并重印，不运行数学；其success不是BVP接受结论。
-
-清理在全部always读回之后，只删这个159 namespace及其内部原source/input副本。检查确切basename、RUNNER_TEMP归属、无symlink以及实际 quiescence。任何完整读回步骤失败或进程未确认退出，则不主动删自有现场，保持到runner销毁；不上传raw，也不删除仓库或其它任务文件。 完整BVP reader以自己的 complete_scalar_readback 标志决定0或2退出，规则receipt reader遇原读错亦非零；因此读取错误不会被步骤绿色掩盖而误触清理。这是原数据生命周期责任，不重判科学接受。原Git历史输入仍可按固定ref/SHA恢复。
+[Original interface specification, lines 247–267](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-current-C-full453-physical-DN-interface.md?plain=1#L247-L267).
 
 ## 11. 与既有结果的边界
 
@@ -275,10 +190,5 @@ R339 的全cut双坐标传播尚未付完整112非零分母；159没有把它改
 
 ## 12. 发布及源码检查范围
 
-唯一触发为 computations/public-current-C-full453-physical-DN-request.json 的main push，工作流名 visible-larger-public-current-C-full453-physical-DN.yml，独立concurrency且不取消已运行任务。原147/151/153工作流、原科学源码和已有请求均不改。
+[Original interface specification, lines 277–284](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-current-C-full453-physical-DN-interface.md?plain=1#L277-L284).
 
-当前根README blob21bd547f56590b7f2dd279d0297efb289a9b2783、题README bff8aea253a9e6a7a4fac28d810ac454c5499fec；每个有规则父进程的实际阶段绑定该版并保原实时同步。正文未把API读当前source称作本地git pull。
-
-本轮仅源码文本、已存在小metadata和SHA核对；终端探测返回无可用环境，故不填写新本地 AST、Node、bash-n 或科学执行结果。实际 Actions 的57源码 pin/AST/Node检查明确列在科学步骤之前。仅小文本blob用于交付，root独占Git refs和派发；临时完整diff仅便于主控读修改，非额外验收门，也不提交可重算static receipt。
-
-实现已完整给出。它的下一有意义证据就是本次实际同job C/factory/sampler/current-H/FD/full-BVP/fresh-audit的原返回及完整partial scope，而不是再添加一套合成fixture或先把未来数值写进文档。

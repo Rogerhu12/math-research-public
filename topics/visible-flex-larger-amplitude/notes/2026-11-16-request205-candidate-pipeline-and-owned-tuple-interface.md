@@ -4,19 +4,7 @@
 
 ## 1. 冻结身份与旧件范围
 
-目录 `/workspace/visible-larger-working/actual202-accurate-ten205/`；公开源码路径为 `topics/visible-flex-larger-amplitude/computations/`。
-
-当前文件|字节|SHA256|Git blob
--|-:|-|-
-`geometry_20261116_actual202_accurate_ten_pipeline.py`|32025|`baa207cc4902ea029b7be21fac7f4a0f878a4075bca733f6a76108a656a076ba`|`e2f7719a7fffa39283c9b12667d2e4791a92f510`
-`geometry_20261116_actual202_accurate_ten_full453_frozen450_launch.py`|20657|`227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7`|`70a455364cd96e7ab2a69016ce8173904e05fc01`
-`root_20261116_actual202_accurate_ten_two_phase_necessary_readout.py`|29882|`80c26207dea0d393a102dabba9f1e5ed9580460cc40876d2668975ae9499af1f`|`4006c3b348ee6ad66d3f55c94b47a2a9ac8b8a09`
-
-三份完整文本差异均在同目录：`pipeline.complete.diff`46746字节、SHA256 `a4b2fc75a5236f86562645cea376ad504172b2a190f3ce679291c19b8a6a3837`；`launcher.complete.diff`7202字节、SHA256 `e4ab623caaa7234637d3079face99d0825bb3a23ec2aeaf71e45354aa03b9813`；`reader.complete.diff`10975字节、SHA256 `4d1a7a1cb257e2b4cc44aa84c067a55adea66db8e8b83ef2cf463033b3087d50`。临时 `publication-files.json` 汇总实际发布路径/身份，不要求把该交接清单或旧raw入库。
-
-基线为 R444 已刊 pipeline `c825f632fa9ab030ef47128f884e548c6fc629395e28e0009df1d22d19deb15f`、launcher `cb05724bbedf71951524d187d242c1783d244bc729241ec91a91e0a9cf8f02d7`、reader `4e9a46fbdd12d94dfe723b1163b5d04fe0dfc6c3bfc8d6f9dacabd11dbab5106`。旧源完整不改，旧203仍有自己的当前来源合同。新三件不能假称原tuple。
-
-R449当前 helper 是31509字节、`ee3675ce3465930f2ce32283a468f5fad464639ca6ccda6352f027f00f0c6c38`；driver34835字节、`56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615`。它们已补原准确模板的 `cut_radius` 第九结构字段；首刊 c557 版本没有执行。该修正不是新cut、投影中点或科学门。本文三源只接受这两个最终身份，早期未刊47f9 launcher不再使用。
+[Original interface specification, lines 6–20](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request205-candidate-pipeline-and-owned-tuple-interface.md?plain=1#L6-L20).
 
 ## 2. 总请求的明确名字
 
@@ -146,53 +134,15 @@ pipeline汇总schema为 `request205-actual202-accurate-ten-construction-v1-actua
 
 ## 7. BVP组件launcher与原完整数值路径
 
-launcher schema `R449-actual202-accurate-ten-full453-frozen450-owned-process-launch-v1`；driver schema `R449-actual202-projected-accurate-ten-joint-full453-to-frozen450-physical-DN-v1`；recipe schema `R449-explicit-actual202-projected-accurate-ten-joint-full453-to-frozen450-recipe-v1`。
-
-相对cb057，launcher只改当前tuple/205 deadline与事件，新增必填 `--candidate-binding` / `--candidate-binding-sha256`、实际输入receipt，以及生成recipe字节与candidate报告的对应检查。原Popen、start_new_session、SIGTERM/SIGKILL、wait/reap、磁盘资源、finally、共享7200与原绝对截止算法保留。
-
-```bash
-python <current-launcher> \
-  --recipe <base/actual202-ten-BVP-input/actual202-accurate-ten-full453-frozen450-recipe.json> \
-  --recipe-sha256 <实际SHA> \
-  --candidate-binding <base/actual202-ten-BVP-input/adapter-result.json> \
-  --candidate-binding-sha256 <实际SHA> \
-  --accepted <原accepted96文件> --accepted-sha256 <原b4d2完整SHA> \
-  --complete-seed <原699乘453真实seed文件> \
-  --factory-directory <base/construction/factory> --factory-result-sha256 <实际SHA> \
-  --tail-config <base/current-C-BVP-client-config.json> --tail-config-sha256 <实际SHA> \
-  --tail-source-root <实际恢复的source_topic> --computations <comp> \
-  --job-deadline <base/current-BVP-deadline.json> --out <base/BVP-launch>
-```
-
-输出仍 `BVP-launch/result.json`、`BVP-launch/full-BVP/adapter-status.json`及原 `design453` / `frozen450`目录；launch保 `actual_job_deadline`原receipt、`actual_candidate_binding`原receipt、实际driver/source、子进程/quiet/停止原因和原两个phase。实际checkpoint由43f在原各phase接受后生成；`actual_driver_source`是当前56cb，而非原5400。来源检查不是新的数学接受阈值。
-
-全部原科学参数继续：M112/N2048，原完整338物理jet，453三active/七shape冻结，后继完整450十shape全冻；原8外迭代/17内回溯、RMS1e−6/BC1e−11/FD5e−5，native32×10/tol2e−9，原新当前H/全部112/fresh finalJ/audit。原共用7200 process上限受原namespace剩余时间裁剪，不重启phase钟。
+[Original interface specification, lines 148–170](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request205-candidate-pipeline-and-owned-tuple-interface.md?plain=1#L148-L170).
 
 ## 8. phase必要reader的范围
 
-```bash
-python <current-phase-reader> \
-  --launch-directory <base/BVP-launch> --sampler-directory <base/current-geometry> \
-  --sampler-result-sha256 <若实际存在则传其原SHA> \
-  --candidate-binding <base/actual202-ten-BVP-input/adapter-result.json> \
-  --computations <comp> --out <fresh-base/necessary-BVP-readback>
-```
-
-sampler的SHA选项原本可省；未产出时不要伪造SHA。candidate路径必传，但如果整个binding/launch未起，它的缺失如实记录。若实际child已启动，reader要求launcher消费的candidate bytes/SHA与当前文件吻合。
-
-reader显式核当前launcher schema/source/driver、当前R449 adapter source/run/commit、当前driver schema/source。旧base `19878e48…`元数据reader照原加载，原 `fd_view`、`phase_documents`、`native_view` 等科学选择函数完整文本未改。每phase原FD方向/误差层/flags按原专用函数逐项返回；native全existing records在Actions解析，最后真实迭代的标量trial/失败linear保正文，早期大trial/J/factors为完整身份。新R449必要scope含原factory/C/config/recipe/driver receipts、实际预留、center诊断和错误，不把adapter的0次BVP计数混同外层sampler已做工作。
-
-原34b/19878元数据reader的一般字符串和日志选择范围保持：一般字符串用原 `short(...,1800)` 字节前缀和完整identity；匹配日志行用1200字节前缀，仅首2行/末1行及其原行身份；一般长度大于16的列表只identity。不能把这种异常/traceback选择表示说成原大日志全文。FD逐方向/逐层使用专用函数，不受泛用长列表缩写；成功大数值见证只身份。
-
-body schema `actual202-accurate-ten-current-C-live-full453-and-frozen450-necessary-readback-v1`。stdout标记 `BEGIN_REQUEST205_ACTUAL202_TEN_TWO_PHASE_NECESSARY` / `END_REQUEST205_ACTUAL202_TEN_TWO_PHASE_NECESSARY`。GITHUB_OUTPUT仍 `bvp_summary/bvp_summary_bytes/bvp_summary_sha256` 三键。完整necessary summary与临时index各有实际identity，超90000字节诚实metadata failure70且不写cleanup marker；没有再切块编码大数据。
+[Original interface specification, lines 172–188](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request205-candidate-pipeline-and-owned-tuple-interface.md?plain=1#L172-L188).
 
 ## 9. construction必要reader与独立清理责任
 
-construction读回在binding尝试后只调用一次：`pipeline readback --request … --base … --code-directory …`。它先调用root实际 `execution.owned_process_helper` 的 `observe`，确认原科学groups quiet，才读真实文件。
-
-stdout标记 `BEGIN_REQUEST205_ACTUAL202_TEN_CONSTRUCTION_NECESSARY` / `END_REQUEST205_ACTUAL202_TEN_CONSTRUCTION_NECESSARY`；GITHUB_OUTPUT仍 `construction_summary/construction_summary_bytes/construction_summary_sha256`。文件为 `construction-necessary-summary.json`，同canonical ASCII含LF；marker `construction-readback-complete.json`只说明这份来源scope读完。缺文件列为未起/失败，不自动判科学完成。全部恢复/prepare/factory/bind异常与未访范围按当前原字段保留，full factory ledger仍临时。
-
-三新源不删除raw。root总体清理还必须等待BVP、postsolve/held、其余原必要读回和实际全部owner静止；不能仅凭一个早期construction marker撤掉C source panels/index、450 checkpoint或geometry。R426可继续需要原C四metadata及两source panel/index到metric完成；下游都须在该真实现场使用它们，清理后的SHA不能重建这个场。
+[Original interface specification, lines 190–196](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request205-candidate-pipeline-and-owned-tuple-interface.md?plain=1#L190-L196).
 
 ## 10. 同钟的完整后继与未付范围
 

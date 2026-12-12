@@ -6,20 +6,7 @@
 
 ## 1. 文件、来源与相对 actual140 的改动
 
-新文件目标均在本公开库。两 Python/JavaScript 运行文件及 request 位于 topics/visible-flex-larger-amplitude/computations；workflow 位于 .github/workflows；本接口位于本课题 notes。
-
-新文件|字节|SHA256
--|-:|-
-geometry_20261115_literal_root_certificate_same_job.py|40195|44f888683fc1b0c0e61da33e7a011e77782e6f5d717e4f4608dcbcdab2916e9a
-geometry_20261115_literal_root_certificate_bridge.mjs|17751|476c8f789395ef1c0630c6bbb86f2e1fbd3adcf9af241b90442adcfc796bb5c2
-public-native-literal-root-certificate-request.json|32920|f6171df844a9688d3674c4bdb9f31885aae512e8440bb4118b13ff2a9a4906d2
-visible-larger-public-native-literal-root-certificate.yml|25462|102770152cdb3956ea3cdef2896e81fabe48ba6b30d4d4b0dbda875c9b47bc59
-
-编排基线是 actual140 source commit 242c1f0251c57f56f19e67b88b2e4dc4d5cac614 的以下四件：same_job 30043 B/f0ca0d4300252a7db2cb95da4ea6991605b59cea2132fa2526faafb58e120141；bridge 16367 B/00f1a43b95295cb29bec930b06a6418e7b5245cfb06d122fd9c1314cfa68dfd1；request 28483 B/1eb108e7834b4e3c8644dc346ae1965d376fb0c93cc662f63d28a2b9ec9f3d40；workflow 24807 B/bd511de4fc1e578641aa4a4e2d2a8e49d847b5ea595740f98c50b2054d56aca8。完整四份文本 diff 随交付提供，不改这些旧文件。
-
-实际差异为：独立名称/schema/trigger；将原 post-owner stages→boundary→endpoint/audit 次序换为一个显式 selected-field certificate；增加清理前的完整 JSON 成员读回；保留 argv 首位置分派和全部原 source-factory 往返检查；原全局期限、原 owner、fresh 源和 R273 数学不改。stage_count=576 在 request 中显式列出并与 workflow 校验一致。
-
-完整 source_sha256 表有 58 件：旧 actual140 的 52 个 pin 原值全部保留，新增三件已发表严格消费者、两件本次运行适配和一件已发表共用编译 shim。旧源码即使只保来源也明确保留其角色，不将 58 件都称作本轮新算法。原 source-dependencies.json 所声明的 78 件历史原始源另外按原 prepare_public_source 全部恢复并逐件记录；它们不冒作这 58 件的别名。
+[Original interface specification, lines 8–23](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request150-same-job-literal-root-certificate-interface.md?plain=1#L8-L23).
 
 ## 2. 已发表消费者与共用编译修补
 
@@ -72,13 +59,7 @@ request 同时列各 Git blob。只恢复这两个真正被原 client 消费的�
 
 ## 4. 同作业清理前身份和 hook
 
-本次 source factory 精确绑定原 owner 767a4c4b329779fd200e6ec6f674ab62db9f6a65984628299d1f2241f83dd322 与 fresh probe 2683e8e13a8d73d6c08500e9d3716d5bac5dc2e66648a17c8e1d75d246c62107。原 owner 数学正文不改。仅在原 seal_tree 清理边界前插入 post_owner_components，并在原 bounded fallback 白名单中保该原记录；两处逆替换恢复原完整 owner 文本。原 fresh probe 仅修正原64最终责任标签和 outer transport 传播，亦可精确逆回完整原文。
-
-入口分派只看 argv 第一位置。guard 的 --command 后即使含 --owner-child，也不会误把 guard 进程当 owner。原 guard 的同进程组和 PID/starttime 后代停止方法继续使用。
-
-消费者接收五份同作业仍存在的原文件，并逐个检查真实 bytes/SHA：packet、packet-binding、当前 owner-source、precleanup-owner-summary、solve/final-state.f128。handoff 是当前 owner_result 的原值投影，不是伪造历史 status；同时记录原 owner SHA、真实执行 factory SHA、实际当前末态和原 owner_final 记录身份。不要求 shooting tolerance 或 native acceptance 为读取前提；有完整真实末态才能消费，无末态则明确 not-started。
-
-原 physical packet 与 78 原源加 206d82 slope adapter 仍逐字保留为同配置 provenance；本轮未调用 physical evaluator，不由“有 packet”写成“审计完成”。stage、boundary、mixed endpoint 和 physical audit 的科学执行不在本轮范围。
+[Original interface specification, lines 74–82](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request150-same-job-literal-root-certificate-interface.md?plain=1#L74-L82).
 
 ## 5. 严格对象、230 列与输出
 
@@ -137,26 +118,7 @@ certificate 入口同时收总 allowance、certificate 算术 cap 和 absolute U
 
 ## 8. 完整输出、原退出码与清理顺序
 
-基础严格消费者的 bounded summary 可能超过85KB。它原来会保 full certificate/result.json，但把 summary.column_rows 设 null、summary_complete=false 并 exit70；外 launcher 也可能再产生自己的 summary overflow。150 不修改这些已发表逻辑，不把二者原状态改成 true。
-
-本次显式传 --retain-temporary-for-same-job。父进程在该 child 完全返回、原清理前，依次读取真实 launcher/result.json 与 certificate/result.json，全文件身份、schema、actual owner/state binding 和源 SHA 都记录。然后按真实 JSON 成员边界无损输出：
-
-- 小对象/数组或完整 scalar 原样输出为 whole-value，保 JSON_path、canonical bytes/SHA 和原文件 bytes/SHA；
-- 超界对象只分到其真实键，超界数组只分到其真实索引；对象 key 清单、数组长度、空容器明确保留；
-- 普通对象、数组和 scalar按完整 JSON 值输出，不用 base64，不把长整数截成近似；
-- 若单个完整 JSON token 或键目录超界，输出它的完整 canonical JSON bytes流，每块12000原字节，并明确 JSON_path、完整 token的 bytes/SHA及重建方式；不是只保哈希，也没有丢失后缀；
-- 普通语义帧目标不超过60000 B；字节帧以 ASCII JSON编码后严格小于88000 B，为原90000 B watcher留下外层记录空间；
-- 全部230列若实际产生，其所有原 columns 值、root update 条目及未决后缀都在 compute log 的语义流，不只是 SHA 或 top 摘要。
-
-当文件本来就是该 canonical JSON，整文件可由这些值与 canonical 规则重构并核原 SHA；否则明确只保证所有 JSON 值可恢复，并单列原文件 bytes/SHA，不声称重建其空白排版。
-
-每层状态分别保留：original_child_returncode、original_launcher_summary_complete、original_strict_consumer_returncode、original_strict_consumer_summary_complete、child_summary_transport_complete。只有完整两份原 result 已读回，才另写 child_transport_failure_recovered_from_actual_full_result；这个标志不覆盖原70、不把原 summary_complete=false 改 true，也不把 unresolved 改成科学完成。
-
-最终 report job只输出小于90000 B的 compact index。它保原 owner/科学/传输 flags、文件身份及完整语义流位置；若230列长整数使 index 超过20000 B，可从这个 index移除列表，完整列已经先输出。随后若仍大，只保明确列出的 scalar index，仍指向完整原值流并记录其 complete状态。这是摘要范围声明，不是丢弃原结果再自称完整。
-
-共用 shim保持已发表的逐行输出不改；150额外在finally读取外 child stderr及retain目录内所有实际 compiler/exporter/certifier的stderr.log，所以shim的单行上限不能导致原诊断正文被丢。每个文件无总字节上限，按12000原字节依序输出offset、index、chunk bytes/SHA和完整文件bytes/SHA。每块先UTF8 surrogateescape解码，再以ensure_ascii JSON得到内层ASCII字符串，放入外层event的text_json_ascii；解码为json.loads(text_json_ascii).encode('utf-8','surrogateescape')，逐块拼接可核原完整SHA。双层编码避免原frozen watcher的ensure_ascii=False重编码遇lone surrogate出错。无论有效UTF8、非法字节还是跨块多字节序列，原bytes都可重建。bridge的owner.stderr采用相同codec/块大小，原超过70/80KB只hash的分支已移除。
-
-父适配对原NATIVE_PERSISTENT128小event逐字转发；大于80000 B的event按完整JSON成员展开，过长单token也走上述完整byte-value流。若原行根本不是可安全重编码的JSON，则仍完整保其原bytes，并另记parse_error，不把它误判数学拒绝。每条新字节event的完整marker行不超过88000 B；最终完整读回只有在所有块写出且累计bytes/SHA与原文件相同时才记录complete。若发生真实I/O或墙钟中断，不能提前宣称完整。以上仅传输修订，不改科学三源或任何接受判据。最后原 owner 清理、bridge清理和 workflow own-tree清理才执行。无 raw artifact、Release、Git 输出；数据和临时静态回执均可从脚本、参数、来源重新获得。
+[Original interface specification, lines 139–160](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request150-same-job-literal-root-certificate-interface.md?plain=1#L139-L160).
 
 ## 9. flags 的科学含义
 

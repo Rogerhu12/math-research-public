@@ -20,30 +20,7 @@
 
 ## 2. 完整源码身份
 
-文件|字节|SHA256|Git blob
--|-:|-|-
-geometry_20261115_native_shared_trace128.hpp|13605|bcca73719ffb98d5d0aed5bc4c88c789343be048475aae22a3b495097f345c6b|9f06915b4e53ed480b6ded8a0119e35f914a1029
-geometry_20261115_native_batched_stage128.cpp|8642|7c59da157746292d89c0857e7a0fa44bb590de1ae1a2e1b9cbea8ff18e006eab|7f1e7c6183168ccc4974b1d9a8874346a8835be5
-geometry_20261115_native_boundary128.cpp|12493|c218f12850e513cc58151e679c26de038f37b105dd187696e6f785ec4667fe96|ec983b2b64c31a436cc084b41ff4fd56b397ac21
-geometry_20261115_native_final128_packet.mjs|9051|824b7440d2604e828df4326b1cef1b1bf332d203eeb7e81968704d2febdcd7c2|23007b420e45e519122267d9010e4fd08814fd47
-geometry_20261115_native_physical128.hpp|12683|4b0569a245147e346149d462d974a80cac853bcf9d5abf13700b743acd33af35|4aee233af0fe614941a13641f6994ca3398b6800
-geometry_20261115_native_physical_final128.cpp|18055|a0904ea0ea632da9e9c58f7b75b5ce2440a89e7b54916f44bfc84a27905b8415|2ce5368fa6d6ee5aacfcc08218a844dd0d87e5c5
-geometry_20261115_native_final128_components.py|25877|ddbe1a49cb18cf363c5e1144d3b49484225b0cc8756154a1cfbdec8a18443045|c61bbead086a77175b9610ea0efeda4ced50ba7f
-
-组件launcher还逐字锁定以下既有源：
-
-既有文件|SHA256
--|-
-geometry_20261115_native_trace_variation128.cpp|8c40b4c7ed214a16afd06cd0157bf861822cb217a72bd0117bbed7f2c954204d
-geometry_20261115_native_trace_variation128.py|8229212bb6804db7eee99ea661a490d3cced756e8a98471c09e22ad74cdb8b76
-geometry_20261115_native_trace_variation128_bridge.mjs|61e21ded03f1569c7d05742d3059553d1f3830c52a62643fd64883bc821c83a7
-geometry_20261115_native_primal128.cpp|1b59cd1059c147f3fedf28a663fed25049c80a42d782838506aba4a7b7df591d
-geometry_20261115_native_primal128_bridge.mjs|3655c81a5771deaa26a0d22b8fc4bbbead0302cd06983ddd4f5d12eded44ebe8
-geometry_20261115_native_persistent128.cpp|7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd
-
-R283 C++的唯一换行加main锚之前全文作为生成include，31738B，SHA256 fd676b38fbc83abeccf85ca6956b325d15b26425f9147e3d52d2283cd1ae4956。只去掉独立main；F_direction、C_direction、spd_solve_taped、spd_solve_direction、rhs_from_root等定义原样保留。生成include不是另外一份数值源，也不把它标成完整R283可执行文件。
-
-新launcher使用g++的gnu++17、O3、OpenMP、frounding-math、ffp-contract=off、fno-fast-math和libquadmath；这些与133最终编译语义一致。尚无新实际编译器回执。不得把源检查或预期编译成功写成已运行结果。
+[Original interface specification, lines 22–47](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-native-persistent128-final-components-and-shared-trace-interface.md?plain=1#L22-L47).
 
 ## 3. 已亲读的原末态责任
 
@@ -232,47 +209,11 @@ audit组件每stage从真实128 node n+1独立起步。每个查询保存全部N
 
 ## 10. 精确CLI与同job绑定
 
-新Python入口为geometry_20261115_native_final128_components.py。
-
-四种component分别是stages、boundary、endpoint、audit。每次都必须提供实际仍存在的文件与完整SHA：
-
-~~~text
---packet PATH --packet-binding PATH
---expected-packet-sha256 SHA
---expected-packet-binding-sha256 SHA
---owner-summary PATH --expected-owner-summary-sha256 SHA
---owner-source PATH --expected-owner-source-sha256 SHA
---state PATH --expected-state-sha256 SHA
---seconds SECONDS --threads THREADS --out FRESH_RUNNER_TEMP_DIRECTORY
-~~~
-
-owner-summary必须是真实source-bound owner记录；末态receipt必须匹配完整577×224×16字节。run/repository/attempt/source必须与当前Actions作业相同。它可以是失败/partial owner留下的完整状态，身份核不要求已接受。禁止只有历史hash而没有实际文件时虚构恢复。
-
-stages默认全部576stage/224列。明确子集参数first-stage/stages/first-column/columns只用于请求实际子集，其结果不能供完整boundary消费。
-
-boundary、endpoint、audit另需：
-
-~~~text
---physical-packet PATH --expected-physical-packet-sha256 SHA
---physical-binding PATH --expected-physical-binding-sha256 SHA
---original-source-root PATH
-~~~
-
-物理binding的configuration_identity须逐对象等于原packet actual_call_identity。source_receipts路径均相对original-source-root；launcher实读全部bytes，并强制原core/physical-jets/actual-metric/cusp-grid/analytic-slope五源码身份。全部physical packet chunks连续覆盖原bytes，各块SHA逐字核，不在Python重做几何或科学。
-
-boundary另需实际stages组件输出及其summary SHA；endpoint另需实际boundary组件输出及summary SHA。此前组件的source、state、packet和完整临时manifest逐项核同。未完成全列的数据不能被读成完整矩阵，这只是缺失输入的识别。
-
---retain-temporary-for-same-job使输出留给下一组件。默认在manifest及紧凑读回形成后删除新数值目录和可执行文件，只留小compact-summary供父进程读取。没有artifact/Release/Git raw上传，也不支持跨run继续删失state。
-
-所有编译/科学进程继承原rules-runner进程组；不另开detached group。受控结束只向记录的PID/starttime及其后代发信号。科学每组件seconds显式≤20000，threads≤4；另有编译300秒与退出grace。boundary还需一次物理组件编译及最多60秒forcing形成。父workflow必须按总时间支付，不能把这些额外工作藏在一个名义科学预算里。
+[Original interface specification, lines 234–268](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-native-persistent128-final-components-and-shared-trace-interface.md?plain=1#L234-L268).
 
 ## 11. 133清理边界的确定限制
 
-已完整读取133 Python的finally：它先形成完整summary/compact并打印，随后遍历out目录删除全部子目录，且删除summary.json；外层bridge返回后才再删work。故在原bridge的spawnSync返回后调用这些消费者为时已晚。
-
-最小独立后继必须显式派生一个新launcher/driver，在133原finally的数值目录删除块**之前**接入本消费者，并保存该派生源的真实SHA及逆向还原身份。冻结133本身不改。callback需要当时真实packet、binding、final-state、owner-summary及物理packet；它们不能靠历史SHA再造。
-
-本次提供的是可调用的数值组件及其完整绑定launcher；没有偷偷给133挂callback、改变其资源配比或选择未来run。后继若把callback接入，须以新源身份和明确总预算发布。当前owner-source参数已为这类真实新派生源留出显式pin，不会把新执行源伪称767a4c4b。
+[Original interface specification, lines 270–276](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-native-persistent128-final-components-and-shared-trace-interface.md?plain=1#L270-L276).
 
 ## 12. 完整输出和部分范围
 

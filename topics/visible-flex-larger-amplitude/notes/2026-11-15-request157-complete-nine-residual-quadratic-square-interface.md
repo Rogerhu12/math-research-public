@@ -6,45 +6,11 @@
 
 ## 1. 完整交付与版本
 
-以下七个运行/参数/接线文本全部为新basename。旧154、149及其全部祖先源码保留。此接口和R336另作为正式文档；完整相对154差异为纯源文本比较，不是删除旧文件的patch。
-
-文件|字节|SHA256|Git blob
--|-:|-|-
-geometry_20261115_nine_control_decimal_residual_quadratic_trust.py|31941|ef61c5f19370a302b198901a7691fda31ed0a6619d9f9dcafc147f6b1bdc3180|b87263d33fa2230b770b26c23e936ae872c0e7a4
-geometry_20261115_small_core_nine_control_decimal_residual_quadratic_recipe.py|28570|54167dff0ce67e9f8fe0fa5d2899c35f0f99534077f2530d90b296eee7537100|fc5f76e3ec7ed1163d167cfb4a631535330cad39
-root_20261115_nine_control_decimal_residual_quadratic_scalar_readout.py|17532|a49ebce03156e8ee620ea7cab62e51c32f2a924458ad6d2320e85cf91398897d|4c985ef65567c31162afbf643a266bf96c82c2f9
-geometry_20261115_nine_control_decimal_residual_quadratic_temporary_batch.py|22398|c992f30af23a94535a6dff70342172f5a066498c77e53a15e60e0e2222ac90f8|b766bb9631ca47f41dff9f2af847d1daeb8fe80e
-public-nine-control-decimal-residual-quadratic-parameter-recipe.json|3184|2dba85467fd34435efc0a4f44ed0335c787c049a6095735b955ad365aa62f49f|f0fdb094aded81faae239cd5da7e91c94bda134b
-public-nine-control-decimal-residual-quadratic-request.json|55526|94e01eeb04f24f93463d0d59602b228c7ea061186edb54f5d99bb35168199dd6|c4d084d13298d8a352b5a86011753c79ffc5aeb3
-visible-larger-public-nine-control-decimal-residual-quadratic.yml|22302|905e137e0d4724f9aa2a7d60aadb265e1643e73afa543a17ff4527aa883aceaf|def050c07731df85359836dd991d02238bdb3515
-
-同一组完整比较由七份 `request157-{search,producer,reader,wrapper,recipe,request,workflow}-relative-to-frozen154.diff` 提供。正式发布位置：Python与JSON在本课题computations；workflow在仓库根.github/workflows；本文在notes。差异对象只供审读，不要求作为额外科学检查或附加发表门。
+[Original interface specification, lines 8–22](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request157-complete-nine-residual-quadratic-square-interface.md?plain=1#L8-L22).
 
 ## 2. 真实父点、字节来源与新策略
 
-原run为43724606619，source为2a4ce61f26a2f9d6f0f2729e037ee6c0b8220e5b，producer为geometry_20261115_small_core_nine_control_decimal_curvature_recipe.py，原schema为R259-nine-control-persistent-decimal50-ambient-curvature-trust-v1。
-
-原status 5,917,531B / b4c1e07a3d81dd8eb64f3ba28a889f2868accd3b666c14c3deb4ddccef835e83；原primary 88,658B / 7e03106069419b6d701bc0b86479c96fbf9615bdb8b761e01142110bd6ab5fed；完整scalar view 5,920,990B / 92e24bf835966ad980f44bd8b93f0476a2bdbd7ed85e617bbe6848fbe069b1f7。上述原输出已按R335读取，本次执行不下载、伪造或重序列化它们作新status。
-
-实际九参数从原final.parameters逐字符串复制：
-
-```json
-[
-  "0.30552141421813587451511124647832115183365931393255",
-  "0.21644994882174284564428467846307106691034173126682",
-  "0.34270115519083356085666200795448211747040865537076",
-  "-0.063223397664120006022611230482040760191219350613381",
-  "-0.017474484994182094846554068297420896682316648212971",
-  "0.93761127574242591532855416219549982285362989617547",
-  "1.0751308300363195964465271254236787053010018303407",
-  "0.68868929652522927733976315755005254248094417316641",
-  "0.93853619119844242504207635330603652071213943405455"
-]
-```
-
-真实父radius为字符串0.000078125。新experiment明确使用0.01，父radius只作provenance；这不是carry-radius续批，也不是与154同一基点的单变量因果对照。
-
-运行recipe独立schema为R259-explicit-nine-control-decimal50-residual-quadratic-exploration-recipe-v1。它严格绑定origin run/source/producer/schema/status bytes+SHA/primary bytes+SHA以及原parameter/radius字段。九参数必须为有限Decimal字符串，不经过float转换；原J、Hessian、state、merit、FD不继承，全部按当前p重新计算。后续本新producer的ownschema也可作为显式parent，仍需真实来源字段及明确新策略；当前只有一批八方向请求。
+[Original interface specification, lines 24–48](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request157-complete-nine-residual-quadratic-square-interface.md?plain=1#L24-L48).
 
 ## 3. 同一有限模型与完整闭包
 
@@ -105,29 +71,7 @@ residual-GN使用$\lambda=\|K^TQ\|/\delta$及增广$[K;\sqrt\lambda I]$完整QR�
 
 ## 6. 完整模型与失败读回
 
-producer schema为R259-nine-control-persistent-decimal50-residual-quadratic-square-trust-v1，原status basename为nine-control-decimal50-residual-quadratic-status.json。
-
-每个outer row的direction_model包括：
-
-- 当前原完整F/J/3×9×9 Hessian、完整缩放A/三H、原点梯度、radius、相同primal word比较和第一/二阶J差；
-- model_updates每次完整Q、K、九梯度、9×9模型Hessian及完整有限谱引导；
-- 全移位尝试、九解、九项线性残差、pivot或失败pivot；因子/formed-matrix cells明确仅canonical JSON SHA，未宣称独立导出因子文件；
-- 每次完整QR的12残差、9stationarity残差、排列/对角与显式Q/R细胞hash范围；
-- 21候选槽全部的实际弦、projection、斜率、曲率，完整trial表、原点斜率、global候选索引、内部是否接受和exception；
-- 每个更新剩余候选索引、每个候选剩余20档索引、移位bracket/refinement未访索引及剩余32更新；
-- 最终global_model_candidate_count、胜者完整引用、九位移、fresh原方向action、真实slope、失败或完成范围。
-
-模型trial固定列名为：
-
-```text
-trial, beta, actual_relative_point, full_three_model_residual, full_three_model_merit, model_Armijo_bound, formed_relative_point_L2, within_formed_global_ball, formed_original_point_slope, eligible_for_final_model_selection, global_candidate_index, accepted_for_inner_model_update, exception
-```
-
-矩阵/残差字符串由原Decimal50返回；reader不计算科学量。完整raw status先映射成scalar view：schema另存producer_status_schema，searches映射outer_searches，其他原字段无白名单丢弃。每段及primary都≤90000B；大数组按具名JSON路径、连续列表范围分段并保各段及完整组/整view canonical SHA，不能把方向或模型trial截掉。原所有真实normal记录照保。模型失败时完整已算记录和明确partial仍读回。
-
-新reader schema为original-nine-control-decimal50-residual-quadratic-segmented-complete-readback-v1。stdout主标记为BEGIN_VISIBLE157_PRIMARY / END_VISIBLE157_PRIMARY；wrapper保原reader全部stdout于BEGIN_VISIBLE157_ORIGINAL_READER_STDOUT之间。chain为BEGIN_VISIBLE157_CHAIN_SUMMARY，schema为nine-control-persistent-decimal50-residual-quadratic-square-single-batch-v1。
-
-chain仍有全部8计划方向行，不到达的行写started=false及实际原因；新增每方向内部update数、模型点数/候选数、选择的model merit与completion字段。完整内部矩阵/试探不塞入GITHUB_OUTPUT；它们完整在compute的无损分段中。report只转发≤90KB完整chain索引及SHA。若索引真超限则保明确失败，不删除字段伪称完成。
+[Original interface specification, lines 107–131](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request157-complete-nine-residual-quadratic-square-interface.md?plain=1#L107-L131).
 
 ## 7. 原最终检查与持久点/投影区别
 
@@ -169,16 +113,9 @@ Python3.12.14/numpy2.3.5/scipy1.17.0/python-flint0.9.0，三BLAS线程变量均1
 
 ## 9. 规则同步、错误保存及清理
 
-原root_20261114_current576_rules_runner.py文件保持冻结。只有当前两README全文及已审blob作为BASELINES进入其原入口，2700秒真pull/rebase/差异停止、唯一H规则行及原process-group责任不变。当前根21bd547f56590b7f2dd279d0297efb289a9b2783，课题bff8aea253a9e6a7a4fac28d810ac454c5499fec；有真实新差异时按原规则停并重读，不改runner绕过。
-
-workflow保git merge.stat=false。runner临时Git对象缓存只为原来源恢复/同步，非新增科学raw归档。完整科学及reader stdout/stderr在清理前按原字节范围分段打印；workflow直接ensure_ascii=True输出，可完整恢复非UTF8原错误字节，不经过会重编码lone-surrogate的中间watcher。producer尚未建status时的实际stderr也保，不能仅留hash。
-
-最后仅清本请求RUNNER_TEMP内的science/input/public-source cache；先完整reader及chain，再owned cleanup。没有把可重算raw放main、Release或新artifact。清理成功不冒科学完成，清理失败也不改任何数学终门。
+[Original interface specification, lines 171–177](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request157-complete-nine-residual-quadratic-square-interface.md?plain=1#L171-L177).
 
 ## 10. 文本核对与实际读回责任
 
-已做的仅是纯文本/JSON/UTF8 SHA元数据操作：确认原104+8表逐项不变、原4输入/运行库/README相同、origin39=current154、current41为其加2、九参数与原154final字符串一致、半径字符串一致、新源pin与当前文本一致、recipe size/SHA吻合、全部交付小于100KB。环境不可用，未声称本地AST、编译、模型或fixture运行；workflow原源AST步骤仍保留。
+[Original interface specification, lines 179–184](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request157-complete-nine-residual-quadratic-square-interface.md?plain=1#L179-L184).
 
-所有比较diff为完整文本差异，没有省略科学函数变化。producer初末投影/FD/Arb/圆函数调用及原异常/finally责任保留；reader无损分段及wrapper临时生命周期只变身份、闭包与必要的模型计数字段。真正科学结果须由唯一公开run完成后逐原segment重建；当前没有未来run/artifact/新接受值。
-
-Request157实际将直接检验有限tensor模型能否给出比154更有效的真实位移，且同时保存为何模型良好或失配的三向量证据。成功的模型内迭代、较小模型残差或有效FD都不等同于原方程大步通过。

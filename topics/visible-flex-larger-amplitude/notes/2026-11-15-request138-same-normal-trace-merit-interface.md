@@ -29,19 +29,7 @@
 
 ## 2. 五个独立执行／接线文件
 
-文件（均置于本题 computations，workflow 除外）|字节数|SHA256
--|-:|-
-`geometry_20261115_small_core_nine_control_same_trace_merit_recipe.py`|50825|`e8704af6daa13eac4d0301a6ef1debdca4c9cb0b10a806544644a2e1d162329a`
-`root_20261115_small_core_nine_control_same_trace_merit_scalar_readout.py`|32682|`4973404938189fc37b8563508da7212959a34d1527abd1c5910f717f27e504cd`
-`geometry_20261115_nine_control_same_trace_merit_temporary_batches.py`|55234|`79c178f4ea76880e0a1cc01ead06cf95fb0e98e74f8f6b8dacedfa98b5f95ad6`
-`public-nine-control-same-trace-merit-request.json`|52545|`1f203c07b9d6780acdc1e9422fb48840d1579dda735b10cc9947eea6cf914ea4`
-`.github/workflows/visible-larger-public-nine-control-same-trace-merit.yml`|21180|`2effcf049445664a0b164876f9df0934d592015fe961b7a01d7e6e80b01c3d30`
-
-调用已经独立发布的 R299 helper：
-
-`geometry_20261115_nine_control_same_trace_full_merit_candidate.py`，19,265 B，SHA256 `d4c9cd448b81e3c506984a273cb0e050cf806ebc109ad4d2b140cec9fa8d2cbf`。
-
-本次不改这个 helper，也不改原 824c 九族 producer、ed786 的 135 producer、原 f57/24c5 reader、原 fd5/df85 wrappers 或 family0865。
+[Original interface specification, lines 31–45](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request138-same-normal-trace-merit-interface.md?plain=1#L31-L45).
 
 ## 3. 唯一候选算法变化
 
@@ -74,33 +62,7 @@ $W(p)+0.2\alpha\,r^\mathsf TJv$
 
 ## 4. 完整 normal 标量读回
 
-旧 reader 的17个 trial 列保持。独立新 reader 增加：
-
-`outer_searches[i].complete_normal_traces[j].complete_original_normal_scalar_record`
-
-该值直接取原 status 中对应的整个 `normal_correction`，包含：
-
-- 全部 normal iterations、各自全部 trials、接受／拒绝原因、原参数、三残差、target error、原 full3 和 inner merit；
-- 每个实际 normal J、完整二维 QR scalar 报告、原 slope、更新与停止；
-- 所有原 evaluation errors 和 exceptions；
-- 原工作返回、全部 selector samples、选择来源、有限数旗标、原保存与读回 merit 词比较；
-- 不完整 normal 调用在原 status 中真实留下的记录，不补造其未执行部分。
-
-不再只复制第一／最后异常样本而将中间内容仅以 hash 代替。原完整状态副本、mesh 和矩阵 raw payload 不在日志中重复；这里保留的是原 normal 的完整 JSON 标量记录。没有新 evaluate、J、merit、范数或 FD。
-
-使用原无损结构分段器：每段至多90,000 UTF-8字节，可声明对象／列表及精确子路径、完整子值、连续列表范围或字符串范围。每组 canonical bytes/SHA、每段 bytes/SHA、ordered part-index SHA 和 full view SHA 均保留。输出段是原 scalar 日志协议，不是把 raw 数据拆块提交 Git/Release。
-
-新 schema：
-
-- producer：`R259-nine-control-full-three-two-normal-same-trace-merit-carried-radius-trust-recipe-v1`；
-- status：`nine-control-same-trace-merit-carried-radius-status.json`；
-- primary：`nine-control-same-trace-merit-carried-radius-full3-curved-trust-segmented-scalar-readback-no-raw-retention-v1`；
-- complete view：`nine-control-same-trace-merit-carried-radius-full3-curved-trust-scalar-view-v1`；
-- segment：`nine-control-same-trace-merit-carried-radius-complete-direction-scalar-segment-v1`。
-
-段分隔符为 `BEGIN_VISIBLE_NINE_SAME_TRACE_MERIT_<GROUP>_PART_<NNNNN>` 与相应 END。每个 batch 仍有独立 `VISIBLE_NINE_BATCH_XXX_ORIGINAL_READER_STDOUT` 外框及单独 primary，便于完整重建。完整 FD/Arb/circle 若自身超出 primary 预算，可移到有名完整组；不能删掉字段使其假装小于90KB。
-
-结构分段只解决传输大小，不限制 normal 科学调用，也不缩减任何原试探。若完整组索引仍超过90KB，保留已经输出的段并明确 transport incomplete；不得冒 complete summary。完整 normal 记录可能比135显著增大；日志或资源失败须诚实保留，不据此改变原数学门。
+[Original interface specification, lines 76–104](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request138-same-normal-trace-merit-interface.md?plain=1#L76-L104).
 
 ## 5. 32批生命周期与停止
 
@@ -137,33 +99,7 @@ $W(p)+0.2\alpha\,r^\mathsf TJv$
 
 ## 7. Actions接线、四输入与清理
 
-独立 push trigger 仅为：
-
-`topics/visible-flex-larger-amplitude/computations/public-nine-control-same-trace-merit-request.json`
-
-工作流为 `.github/workflows/visible-larger-public-nine-control-same-trace-merit.yml`，不改原135 trigger。Python3.12.14、NumPy2.3.5、SciPy1.17.0、python-flint0.9.0及BLAS单线程保持。compute job90分钟，science step75分钟，独立report10分钟，保持135的资源合同。
-
-四个原数学输入保持完整 bytes/SHA，经公开历史提交
-`8bd267107cc8710d371f3b62c02986655ac965b0`
-暂时恢复到本request的 RUNNER_TEMP；原78source恢复流程不变。旧准备数据不重新入库，本任务不启动native求解。原零H高度J仍只是原模型/圆检查的给定输入，不构成非零native锚。
-
-科学调用形态为：
-
-```text
-python -u geometry_20261115_nine_control_same_trace_merit_temporary_batches.py
-  --request <本次公开request文件>
-  --request-sha256 <该原文件实际SHA>
-  --repository-directory <触发checkout>
-  --original-input-paths <本request临时四输入路径JSON>
-  --rules-directory <本request规则同步目录>
-  --out <本request全新temporary-batches目录>
-```
-
-wrapper逐批给原child完整四输入／短配方／实际半径及全部原预算，并单独执行当前reader。上面没有未来run、未取得的父输出或虚构完成状态。
-
-已读根README新差异仅补充协调方对另一课题可重算数据的删除及历史恢复说明；第15条规则本身不变。原规则runner3b8保持2700秒实际pull/rebase/README差异检查；工作流只按已读根README blob21bd547f及本题bff8aea2覆盖其metadata BASELINES。H保原唯一规则行，科学checkout不随runner改变；Git `merge.stat=false` 保留。child环境按原方式不继承令牌与Git命令配置，令牌不写输出。
-
-每批消费后清理raw；最终always链摘要在最终owned临时输入、sourcecache、科学目录清理之前。清理仅本request RUNNER_TEMP树，不跟随symlink，按原所属用户调整只读目录删除责任。无artifact、Release或raw提交；report只接完整32行小链索引，不能累积32份primary到GITHUB_OUTPUT。
+[Original interface specification, lines 139–167](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request138-same-normal-trace-merit-interface.md?plain=1#L139-L167).
 
 ## 8. 是否值得做，以及弱方向精度边界
 
@@ -193,8 +129,5 @@ $$
 
 ## 9. 本地源级验证范围
 
-只作文本、完整diff、SHA/JSON、AST和Bash语法；没有导入模型、运行reader、计算新merit/J/FD/Arb、做fixture或本地科学。
+[Original interface specification, lines 195–200](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request138-same-normal-trace-merit-interface.md?plain=1#L195-L200).
 
-五个非candidate数值函数、完整outer循环及final/except/finally文本与135相同；wrapper 的 original_stop 及另外九个参数／半径／CLI／读回／配方函数 AST 相同。四执行组件sourcepin、90+4表、首26/current29、原2,407B父配方一致。工作流8个shell片段与5个inline Python仅静态语法通过。
-
-完整相对135差异独立提供：producer、reader、wrapper、request、workflow五份。旧科学源原字节未改。上述检查是已完成的实现说明，不是附加科学验收／独立审查门；实际数值仍只在本公开仓库Actions得到。

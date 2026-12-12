@@ -41,40 +41,11 @@ recipe以 `initial_parameter_origin` 保存以上来源，供冻结reader直接�
 
 ## 2. 四个发布文件及独立触发
 
-发布位置|字节数|SHA-256
--|-:|-
-`computations/actual127-batch8-nine-height-path128-lambda0p001-recipe.json`|4868|`739a2a00be77cdcc0c4596393da55335c16a07a361cf0a635b5b2f9228fdcff8`
-`computations/public-nine-control-height-path-request.json`|24859|`2ef24cc239f609131dc1692557bd20be02a1236bb765a4df0e3c8c480537c0e5`
-根 `.github/workflows/visible-larger-public-nine-control-height-path.yml`|17040|`dcdcfe05b3efea538314884738c9f2b8c74412b6c8ea6cc4282f280c80700ff4`
-`notes/2026-11-15-request128-actual127-nine-control-height-path-interface.md`|本文|不自引用自身SHA；交付清单记录
-
-前三者组成唯一新请求。workflow只在main上该课题 `computations/public-nine-control-height-path-request.json` 的push触发；独立concurrency group不取消已运行任务，没有另加第二个手动触发入口。旧124的workflow、request和科学源都不改。
-
-request schema为 `public-nine-control-height-path-request-v1`，request number为128，lane为 `nineheightpath`。recipe schema为 `explicit-nine-control-height-path-nonzero112-recipe-v1`。全部输出属于新的实际运行，不能把原124的事件标签、原127状态或新的report成功改称科学接受。
+[Original interface specification, lines 43–54](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request128-actual127-nine-control-height-path-interface.md?plain=1#L43-L54).
 
 ## 3. 执行源、哈希基线与真实依赖
 
-实际执行的三份九H源原字节不变：
-
-角色|文件|SHA-256
--|-|-
-完整九控制设计场及H(s)入口|`geometry_20261115_nine_control_height_continuation_full112.py`|`0433e1014a4d55ca52554ec5b17e9afa1d01a3b8e376d2afda890b26c35aa924`
-总预算／进程组外壳|`root_20261115_nine_control_height_path_run.py`|`d075af46b0dc57aafa4b484eee292e309fcd83adcd95e7c0a30a2a534e770d5e`
-原字段读回|`root_20261115_nine_control_height_path_scalar_readout.py`|`c756ede79cba7a4490f97801e8afe31e51e373a5e0946df89c7ab0f489ec2427`
-原完整112高度路径helper|`geometry_20261115_original_tail_height_path.py`|`e830a1679908cdc0cdd8c1ecd5663bbf6b82b24a3d52e44cf678aedc227eee48`
-原真实尾client|`exact_20261114_true_tail_client.py`|`1cdf0e14ae3f71dd57a8c0ab3036f11943929860296153ca7886e20e7b445a09`
-
-原数学和生命周期合同见[九H适配器接口](2026-11-15-nine-control-same-worker-height-path-full112-interface.md)及[九H外壳／reader接口](2026-11-15-nine-control-height-path-runner-and-readout-interface.md)。本请求不重复实现solver、改变root、RHS、native Newton、完整FD或fullDN。
-
-完整request含**110个源码SHA pin**：原124的103个逐个保留，新增7个为九族、九候选producer、九批次外壳、00e4九full112基线及本次0433／d075／c756。旧source同时存在不表示都执行：
-
-- 807f六full112、557f六H入口及00e4九full112仅作原来源哈希基线；本次实际入口始终是0433。
-- 原824c候选搜索和b15批次外壳只绑定参数来源，不在本次复跑搜索。
-- 旧120／124外壳、旧reader及原publisher仍列在保留表中，但本workflow不调用它们。
-- 0433实际显式 `closure` 合并有29项，全部包含在110项表中；29不是对所有传递import数量的冒称。
-- 原 `prepare_public_source` 仍一次恢复完整78份原public来源；这与本课题110项来源／执行／运维pin的计数口径不同。
-
-未连接same-g450消费者、closed SavedPrefix或未来的场重构dispatch；不把九scalar设计场冒成旧v3／v4 scalar身份。原入口仍为338个物理未知量、完整112 core及3个active标量，共453维；109个高core未知量保留，边界仍为左341行、右112行。九个设计量全部固定后的450维问题属于独立后继。
+[Original interface specification, lines 56–78](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request128-actual127-nine-control-height-path-interface.md?plain=1#L56-L78).
 
 ## 4. 四原输入与两个ready槽的临时恢复
 
@@ -100,27 +71,7 @@ accepted，原free3 `stage-00/actual.json.gz`|2614352|`b4d2b98abc1da2dd149ca28e8
 
 ## 5. 原e830高度路径完整policy
 
-本recipe和request同时保留原helper的全部policy字段，按原数值逐项一致：
-
-项目|本请求显式值
--|-
-schema|`explicit-original-complete112-height-path-policy-v1`
-首个正增量|`0.015625`，即1/64
-接受后增量倍数／最大增量|2／0.25
-明确原数学拒绝后的倍数／最小增量|0.5／`9.5367431640625e-7`
-bootstrap请求总上限|64，包含零H和最终J请求
-零H／中间出口J|false／false
-端点出口完整J|true
-bootstrap audit|false；最终原audit仍须真实完成
-端点全H词|直接使用原 `H_star` 全部浮点词
-整体科学预算|18000秒
-资源限制的解释|partial，不宣称数学不存在
-
-路径参数s缩放当前新初猜得到的**全112个H分量**。它不改变lambda，不是表面族相位，也不能只对低三分量续接。先在真正的新worker、空client缓存且无initialCheckpoint下求全零H；之后只有原native真实收敛才推进 `last_converged_s`。中间设置 `jacobian=false` 仅是不要求出口完整J，原内部Newton的withJ未取消。
-
-只有原helper验证同源、同配置、同H、原record／trace明确且Python缓存未变的数学拒绝，才缩小正增量。IPC或记录不明、异常退出不会被猜成可缩步的数学拒绝。零H失败不推断正高度不存在；最小增量、次数及墙钟边界均诚实保留。
-
-达到端点仍必须取得原 `jacobian=true` 的完整当前H响应。随后同一个owner/client/worker继续原实际H边界FD、完整fullDN及最终fresh native J／audit。原17次回溯、节点／中点／两套RMS、BC、材料域及真实tail更新全部保留。
+[Original interface specification, lines 102–124](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request128-actual127-nine-control-height-path-interface.md?plain=1#L102-L124).
 
 ## 6. 科学预算和原门
 
@@ -154,27 +105,7 @@ Python3.12.14、Node24.22.1、numpy2.3.5、scipy1.17.0、python-flint0.9.0沿原
 
 ## 8. 90KB读回、真实接受身份与边界
 
-冻结c756reader保 `scalar_summary`、`scalar_summary_bytes`、`scalar_summary_sha256` 三个GITHUB_OUTPUT键。report仅复述一份compact UTF-8 JSON并复核长度／SHA，使用：
-
-```text
-BEGIN_NINE_CONTROL_HEIGHT_PATH_SCALAR_SUMMARY
-<实际原字段和实际阶段标志>
-END_NINE_CONTROL_HEIGHT_PATH_SCALAR_SUMMARY
-```
-
-哈希不含标记和分隔换行。没有output时给小的unavailable对象；reader过大时沿原次序记录sectioncounts、缩减具名细节并标 `summary_complete=false`，必要时输出诚实失败对象。不会把缺少阶段用旧127、零H响应或旧FD补齐。report成功与真实科学子进程结果分开。
-
-若将来真正通过全部原门，当前producer身份必须仍是：
-
-```text
-schema = nine-control-height-path-three-active-nonzero112-complete-physical-DN-v1
-source_sha256 = 0433e1014a4d55ca52554ec5b17e9afa1d01a3b8e376d2afda890b26c35aa924
-binding = nine_control_full112_implementation
-```
-
-binding保四输入、recipe、全部实际source闭包、完整九参数、六固定shape、三active、453责任及e830policy；只有真实端点完成才含 `completed_height_path_status`。最终field、response、audit仍是原完整求解器实际产物。本文并不声称目前已有这个accepted输出，也不把它改名成00e4、旧六族或same-g450以适配后继硬锁。
-
-本实验即使通过完整非零设计场门，仍不代替独立same-g450求解／加密、封闭Cartesian装配、全t嵌入、reach或课题完成标准。现阶段的具体目标是把真实127参数作为显式初猜，在完整原方程和原门下实际尝试正lambda场。
+[Original interface specification, lines 156–178](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-15-request128-actual127-nine-control-height-path-interface.md?plain=1#L156-L178).
 
 ## 9. 相对124的完整差异及本地检查范围
 

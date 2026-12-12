@@ -12,16 +12,7 @@
 
 ## 2. 本包文件与冻结身份
 
-发布路径（题目录下）|bytes|SHA-256
--|-:|-
-`computations/geometry_20261116_current_C_incremental_M_far_union.py`|52848|`5da13c5f94c59be9f002f906a373d5320ed64d0ac0254af1746a1e5c8ce13c46`
-`computations/geometry_20261116_current_C_incremental_M_native_worker.mjs`|18663|`b536850a32fb8c26f7bc7a06483a4d3823662ea2fd2a9235e77dbdca069b6b08`
-`computations/geometry_20261116_current_C_incremental_M_tail_client.py`|23746|`d9db5098b8dbf8ebabb83fb25c060faaa0acf28dd9075654b550bdf07ac5a710`
-`results/R462-same-C-old-mode-far-families-and-new-mode-propagation.md`|19065|`6d6e0875600c14440aaac1c081704d30e6fa39d4e92d285ed788bff43dd94079`
-
-本接口自身身份在交付 manifest 中。`publication-files.json` 和两个来源薄层的完整 `.diff` 是暂存交付文件，不加入题目录重复保存无改动依赖。联合 sampler 是新独立文件；worker/client 的差异仅来源名、schema、说明，不改原完整 M native、响应、QR、两 mean 或原接受算法。
-
-本地仅进行了源码文本读写、原 callee 对照与 bytes/SHA/diff；没有 import、AST、compile、fixture、科学算术或程序测试。不能把未执行写成运行已验证。
+[Original interface specification, lines 14–25](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-incremental-M-complete-far-union-interface.md?plain=1#L14-L25).
 
 ## 3. 实际依赖，不复制旧数学核
 
@@ -82,21 +73,7 @@ family|原 sampler|SHA-256
 
 ## 4. 输入对象与同一准确 C 的绑定
 
-`sample` 必须得到真实同一 job／repository／source 的以下独立原件：
-
-1. f12f 完整 C cover 的 `result.json` 及其实际全部 input binding、source_radial_panels、query_inverse_cover、query plan/results、自然 Rout 和真实 binary cut point 查询。
-2. 原112 deep 目录及完整 `result.json`／row stream。
-3. 原112 positive 或 joint sampler 的真正 **completed/native_geometry_ready** result、geometry、完整112行文档、原 far matrix、node μ、required prefix，以及原 complete mode／tube／coverage／commit／prepared／coefficient／inverse ledgers；joint 还包括原 numerical selection ledger。
-4. 本次独立 R442 全 M deep 目录／result／全部物理频率行与真实适用条件。即使旧112不重复传播，也不以旧 R312 常数冒新增频率 deep 已付。
-5. 真原193、joint203 或 actual202205 launcher 的 result 及它实际消费的 absolute deadline 文件。
-
-旧112必须是上述原 sampler 的完整结果。当前窄入口不消费“原 far 完成但原 grid/result 尚未完成”的部分结果，也不把 R456 重新采样输出改标签当原 positive/joint；调用者必须继续保最初旧源 raw。这是已复用原完整 binding 的输入范围，不是给 BVP 增加接受门。
-
-旧、新 data 的完整 C core 准确相同；共同子合同还逐项比较 `actual_cover_result`、`actual_cover_input_binding`、`actual_complete_source_stream`、`actual_complete_inverse_stream`、`actual_query_plan`、`actual_query_results`、`actual_point_query`、`original_binary_cut_exact_rational`。两个 deep binding 仍分别保留，没有强行要求旧、新 deep source 或不同合法盒相等。
-
-旧 far 点保真正原 binary64 半径、四量点包围、所有 inverse leaves、原数值字与误差；μ 来自原 node-mu 最后一字并与全部原 row 的 μ 字核同。所有新增模式都用这两个准确有限坐标字。不能重取一个新的 far midpoint/μ 后继承旧 Q/Π 行。
-
-同一个准确 C／根选择族在每个模式被包含，但联合数值代表仍不必来自一个共同准确 C realization。该限制保在 result、geometry、row document、config 和 worker scope；没有把 C 盒中心或旧 finite selector 变成目标。
+[Original interface specification, lines 84–100](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-incremental-M-complete-far-union-interface.md?plain=1#L84-L100).
 
 ## 5. `sample` 的完整 CLI
 
@@ -187,58 +164,11 @@ far处 μ 严格保旧末字，其他 μ 由新原样本形成。native 的实�
 
 ## 7. 独立 native 配置与 client／worker
 
-```text
-python geometry_20261116_current_C_incremental_M_far_union.py configure
-  --directory ACTUAL_UNION --result-sha256 SHA
-  --original-config ORIGINAL112_CONFIG --original-config-sha256 SHA
-  --computations COMPUTATIONS --out FRESH_CONFIG_FILE
-  --quadrature N
-```
-
-必须消费本源实际 completed/native_geometry_ready result。`original-config` 是与所复用原112 sampler result对应的 `current-C-complete112-client-config-v1`，不是任意后继 M 或 R456 parent native config。它的原 geometry result 与已绑定旧112 source必须同bytes/SHA；全部原 `source_sha256` 映射真实文件核同。
-
-新 config保原 source_topic、original_runtime_sha256、32迭代／10试探／2e−9／eta0完整策略、线性预算与原所有正量条件，只实际更新独立schema／source tuple／新geometry／M／quadrature／真实steps。quadrature为明确偶数且N>8M，沿原完整角积分输入合同；不是新的rank／验收阈值。
-
-schema如下：
-
-对象|schema
--|-
-union result|`R462-current-C-old112-and-new-M-far-union-fresh-sampling-v1`
-geometry|`R462-current-C-incremental-M-native-radial-geometry-bundle-v1`
-config|`R462-current-C-incremental-M-client-config-v1`
-client|`R462-current-C-incremental-M-live-tail-client-v1`
-worker|`R462-current-C-incremental-M-live-native-worker-v1`
-原 native runtime spec|`current-C-complete-M-native-runtime-spec-v1`（原样）
-
-`TailClient(config,sources,prefix,node_heap=6144)` 保原四参数API、loadGeometry全维/原clock外层要求、每次完整M请求、完整η0敏感度与原raw word边界。worker对新result/geometry只接受真实独立source与同run/source；native/bridge/QR/原source_topic数学没有复制或缩减。
-
-`configure` **不调用 native**，配置中的 `every_new_native_response_J_mean_and_factor_must_be_fresh` 是后继义务。现 R442/R457 driver 的 source校验还不接受本tuple；必须独立注册后才可继续完整M endpoint与BVP，不能靠改metadata或删来源校验执行。
+[Original interface specification, lines 189–216](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-incremental-M-complete-far-union-interface.md?plain=1#L189-L216).
 
 ## 8. 必要读回、quiet与清理
 
-```text
-python geometry_20261116_current_C_incremental_M_far_union.py readback
-  --directory ACTUAL_UNION --result-sha256 SHA
-  --computations COMPUTATIONS --out FRESH_READBACK_DIRECTORY
-```
-
-该命令仅Actions内标准库元数据读取，不启动科学算术，不消耗已过期的科学budget来阻止错误读回。外层必须先确认sampler已退出／join，保原complete quiet并给予读回时间；本包没有把仅读者成功冒成全部外部进程已止。
-
-它完整读取实际 result、全部生成ledger的每个byte／行数／SHA。complete-unpaid-scope及new-mode-all-rows解析全部原行，必要正文保全部错误／当前stack／未访地址与每个新模式的完整scope状态。完整 union row文件全解析并核身份，正文保全M逐模式来源／全局列／原两word／原row identity；巨大成功候选、系数和array正文留Actions原件。完成geometry的全部实际arrays完整hash核，不重新科学计算。
-
-`summary.json` schema为 `R462-complete-old-new-mode-union-one-necessary-readback-v1`，包括 producer_result、原字段存在性保留、必要original、完整旧ledger身份、新generated ledger身份、union/geometry完整身份与明确未运输scope。缺键不补null冒原字段。
-
-标准输出是一个独立小frame：
-
-```text
-BEGIN_R462_INCREMENTAL_M_FAR_UNION_NECESSARY
-<one complete JSON object>
-END_R462_INCREMENTAL_M_FAR_UNION_NECESSARY
-```
-
-若存在GITHUB_OUTPUT，键为 `incremental_M_far_summary`（实际路径）、`incremental_M_far_summary_bytes`、`incremental_M_far_summary_sha256`。单体上限90000 bytes；极端M或完整未付范围超限时诚实返回70并留下完整临时summary/raw，不能静默删错误、升限、分段或编码大raw。没有承诺任意M/失败都适配90KB。
-
-**无命令删除raw。** 后继统一workflow只能在所有必要读回成功、实际summary身份成立和所有自有科学组quiet之后清理其自身namespace；这里只提供元数据，不替未来外层生成虚构cleanup marker。
+[Original interface specification, lines 218–242](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-incremental-M-complete-far-union-interface.md?plain=1#L218-L242).
 
 ## 9. 后继最小注册与未付责任
 

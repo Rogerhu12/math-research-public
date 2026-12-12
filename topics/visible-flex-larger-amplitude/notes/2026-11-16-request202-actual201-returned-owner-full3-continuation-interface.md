@@ -48,59 +48,15 @@
 
 ## 2. 七件发布范围
 
-下表为六个运行／参数文件的完整 UTF-8 字节身份；本文是第七件文档。临时 `publication-files.json` 列七件准确映射，清单与文本差异是可从源重新生成的临时元数据，不作为科学输出保存。
-
-仓库相对路径|字节|SHA256
--|-:|-
-`topics/visible-flex-larger-amplitude/computations/geometry_20261116_actual201_ten_predictor_normal_resume.py`|56686|`874d81aeeaaaf68e4802fe8b11b4e87e334ebf27b9ed39e21e4618dd92b98c24`
-`topics/visible-flex-larger-amplitude/computations/root_20261116_actual201_ten_predictor_normal_resume_readout.py`|49199|`b146e743a397386613393afe807849375df4c790b1c251d1d522fc04ace8d2b4`
-`topics/visible-flex-larger-amplitude/computations/geometry_20261116_actual201_ten_predictor_normal_resume_temporary.py`|22890|`e07f1cf82d582d3f23bcb8964e5cec987f417ca2c27854439c0a34454ec3e87d`
-`topics/visible-flex-larger-amplitude/computations/actual201-returned-ten-predictor-normal-parameters.json`|23072|`4ccea87c28a79f4714169ca7a670e3fd61cbc1a7bcda3bfb8394bdd45e5451b9`
-`topics/visible-flex-larger-amplitude/computations/public-actual201-ten-predictor-normal-resume-request.json`|80466|`f56f97cb96ee37a53b3a5fb19e73386f53f2d6b84e5421b1485a840e358d749c`
-`.github/workflows/visible-larger-public-actual201-ten-predictor-normal-resume.yml`|33535|`193fa3af9e6e404858fd229cabd3075b19555f54b5ba2eeefb5d9cf6984ac7b5`
-
-新身份明确为：
-
-- 科学 schema：`R259-actual201-returned-owner-full-three-normal-continuation-v1`；
-- 科学 status：`actual201-ten-predictor-normal-resume-status.json`；
-- 配方 schema：`R259-actual201-returned-owner-ten-predictor-normal-continuation-recipe-v1`；
-- 请求 schema：`public-actual201-ten-predictor-normal-resume-request-v1`，`request_number=202`；
-- wrapper schema：`request202-one-persistent-ten-predictor-normal-continuation-v1`；
-- 必要读回 schema：`request202-persistent-ten-full3-normal-necessary-readback-v1`；
-- 最终正文帧：`BEGIN_VISIBLE202_COMPACT_SUMMARY` 与 `END_VISIBLE202_COMPACT_SUMMARY`。
+[Original interface specification, lines 50–71](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request202-actual201-returned-owner-full3-continuation-interface.md?plain=1#L50-L71).
 
 ## 3. 相对已发布 actual201 的全部改动边界
 
-基线是 source `aa2f1d05470df29f8e4546ccc990b99432a56a44` 的完整七件，而非某个审稿缓存。旧 producer 为54384字节／`2911f896d2366b0cc4cf4095e7f260a412dada90cbd790936751810d036f4da1`；旧 reader 为49199字节／`cb724a6e5c3c7f79a9381b53d6e77e13edc5bd4323e08dfb826a438143b02df9`；旧 wrapper 为22890字节／`809cf513f25dbed1ff937e28d5a7b949c93d49f8fe20e55338d35e28539eed43`。旧配方21198／`119d751645425d343f38720a4145bf50831551756a431b5dda53e90df18d7712`、旧请求77482／`9c30ac0d61c7cb3672c3dbc1f2f5fab47cd3b65b879226ce1357f9a7344ae981`、旧 workflow33137／`5b836f552375445d2d36e476cf07bf954aff87b8331ca7e415c389adbc948f9b`均按真实字节取作差异基线。
-
-producer 新增 `ACTUAL201_PRODUCER`、其 SHA、完整真实 `ACTUAL201_ORIGIN` 与十词，旧 ACTUAL183／185／189／194／198 常量逐行保留。当前 recipe 分支明确从实际198切换到实际201；原来源检查、独立新 basename/schema、当前来源计数和事件标签随之更新。完整 `original_normal_counts` 与 `continue_original_blocks` 函数正文逐字不变，原数学模型、QR/Cauchy、法向 helper、真实试探、全部末消费者正文不改。它是有独立身份的新 producer；不能把源字节相同或原 source SHA 继续成立作为描述。
-
-配方仍只有原两种合法入口语义：本次明确固定的 actual201 partial 返回 owner，或本新 schema 将来真正完成且至少一次原接受的 own-schema 记录。后一个分支仍要求真实 status/summary/source/run/size 与本 producer 来源，不能把本次 partial 父伪称 own completed。对未来其它 partial 续接也不能伪造完成状态。
-
-reader 只更新当前 producer/schema/status/hash、request202标记与53件当前闭包；所有必要标量选择、原字段读法、错误／未返范围和90KB策略保持。wrapper 只更新新三源／配方／请求身份、123+21 pins、52→53闭包及标签；原 `Processes` 生命周期、2400秒终止、readout、错误和静止清理语义保持。
-
-请求另外纠正了一处纯文字历史残留：旧 `arithmetic_contract.persistent_owner` 仍写 Actual189；本请求将它准确写作 Actual201。该对象其它数值／算术字段不动。冻结 helper 的 `future_initial_parent_must_be_actual183_complete_final_words_not_prefilled` 字段仍逐字保留；它是首次引入历史标签，现行父入口由本 recipe 与独立 schema 明确绑定，不让这个历史标签虚构一个新父 gate。
-
-工作流保留旧全部 explicit pin 项，再新增本三件；不能用名称替换覆盖旧祖先 pin。当前 parent guards、配方完整 hash、request hash、source计数与 namespace 同步。原 setup、源恢复、规则 runner、科学命令参数、report 与 cleanup 的控制流不改。
+[Original interface specification, lines 73–85](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request202-actual201-returned-owner-full3-continuation-interface.md?plain=1#L73-L85).
 
 ## 4. 完整来源闭包
 
-整个请求保留原201的122个科学 pins，再新增当前 producer，合计123。工作流支持保留原19个 pins，再新增 reader 和 wrapper，合计21。原 ancestor来源、原metadata支持文件和四个数学输入均不替换或删除。
-
-当前 producer 真正消费的闭包从 actual201 的52件扩为53件。新 `origin_producer` 完整等于旧 `current_producer`；新 `current_producer` 是该52件加新 producer 一件。原41件九控制基础及全部后继来源准确保留，不能把父52冒作当前53。科学 producer、reader、wrapper、request 与 workflow 都以同一数目和每个 basename/SHA 绑定。
-
-原201 producer 现在只作字节绑定的来源；它的 main 不再次执行。原6b55完整十维方向、原3bec完整三残差法向 helper、原0924 family及8cb8 model仍为实际数学调用者。原低维／旧搜索主程序没有因保存在 pin 集里而重复执行。R378与R392的完整原算法责任不变。
-
-四个原数学输入仍由既定历史 commit `8bd267107cc8710d371f3b62c02986655ac965b0` 恢复原文件字节：
-
-输入角色|原字节|SHA256
--|-:|-
-`accepted`|2614352|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`
-`prepared`|4220043|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`
-`tail_anchor`|6815|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`
-`tail_config`|2161|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`
-
-原公开78源缓存仍由原恢复接口生成于 RUNNER_TEMP，原source身份全部保持。它与123科学pins、21支持pins、当前53消费闭包是不同层级，不能合并一个计数来省略真实来源。
+[Original interface specification, lines 87–104](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request202-actual201-returned-owner-full3-continuation-interface.md?plain=1#L87-L104).
 
 ## 5. 数学方法与原门完全保持
 
@@ -151,19 +107,7 @@ wrapper所开科学和reader children不另建 detached session，继承该规�
 
 ## 8. 单份必要读回责任
 
-reader完整读取实际status与原嵌套记录，只做JSON／字节／地址与原字段选择。它不重算FD、Merit、投影、矩阵或接受门。单份必要正文保以下范围：
-
-- 全128计划方向与16块地址、所有实际原alpha的地址／决策／原必要计数、每个真实接受Armijo bound与owner merit；
-- 全部已执行与未启动后缀、normal更新／primal／response已开始但未返回状态、原停止原因与错误；
-- 所有实际嵌套试探在Actions中的完整分类和完整原对象身份；必要正文选取首末实际owner点、相应真实参数／三残差／merit与投影／工作点范围；
-- 初始／末十词、三残差、merit，原FD各必要级别最大误差／flags／异常，原scalar／circle／full112实际存在的终检字段；
-- 当前source／input／recipe／origin／status字节身份，wrapper与规则运行实际结局、传输／资源／数学停止分责。
-
-原完整Q/R/J、全FD扰动表、完整112矩阵、所有中间working vector等仍只在Actions临时对象中，必要正文不字典编码或分段重构它们。中间所有 formed slope／predictor merit历史按原201已声明的必要选择，不冒逐词已被主控重读；首末原值、全history身份、全部地址／决策／owner merit和接受bound范围准确保留。
-
-完整工程stderr每文件≤12000字节时保原text；更大时仅全身份与显式首末6000字节片段，必要error步骤失败且主动cleanup不合格。这一原传输限制不冒完整错误全文。必要summary若超过90000字节，原over-budget身份/范围与exit70保留，标明传输不完整，不扩大上限、不拆包、不截科学树来假称完整。
-
-compute与独立report通过原GITHUB_OUTPUT传同一必要JSON。report只打印完整单份正文、bytes/SHA和实际compute结果；它不运行或恢复科学。summary SHA口径为最终ASCII正文原字节，不含日志分隔LF。未来实际字节数未预言，也未在本地以科学fixture演示能够容纳。
+[Original interface specification, lines 153–167](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request202-actual201-returned-owner-full3-continuation-interface.md?plain=1#L153-L167).
 
 ## 9. 完整重算入口与本轮未做事项
 

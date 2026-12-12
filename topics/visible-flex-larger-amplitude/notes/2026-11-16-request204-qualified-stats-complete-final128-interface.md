@@ -16,23 +16,7 @@
 
 ## 2. 发布文件与 89→94 来源集合
 
-所有 computations 文件位于 `topics/visible-flex-larger-amplitude/computations/`；workflow 位于 `.github/workflows/`；本文位于本课题 `notes/`。本次包含七个新发布文件，另显式引用已发表的 R445 stage。完整 94 项来源字典逐项在 request 内，不以本表替代。
-
-角色 / basename|UTF-8 bytes|SHA256
--|-:|-
-已发表 stage：`geometry_20261116_native_simd_stats_qualified_stage128.cpp`|12691|`eca87efc267d692e401d2ed49904d3d8e73cc16cad12eb3ae24042328f81025e`
-component launcher：`geometry_20261116_native_simd_stats_qualified_final128.py`|31930|`e5c85e6bf5e864de39b0675f997c716466ead0dd158a6c22b73c714257e7433f`
-bridge：`geometry_20261116_native_simd_stats_qualified_final128_bridge.mjs`|15829|`718f1c475b4722eaddeae9eb5bf610c438f2a0c221a7e26e10850fbf00126471`
-same-job helper：`geometry_20261116_native_simd_stats_qualified_final128_same_job.py`|38408|`8855ef79037bf552f44bd926e92ff5b2874fa17e8e35e1773c6344b71fd2c37c`
-necessary reader：`root_20261116_native_simd_stats_qualified128_necessary.py`|37574|`93335c21f6129b1f7ae5c62b2ae7db5e90039fcb30ccfdef1a3951985cb24ee7`
-request：`public-native-simd-stats-qualified-final128-request.json`|76649|`7e6f600e76ea5023c63e98fe0a3899e0eb532d7d65f672a59f5bc4411e9bd871`
-workflow：`visible-larger-public-native-simd-stats-qualified-final128.yml`|31909|`b5854ae59730074bd2f634c011fec64d39e5c77498e0b9f537534dd117d07ce0`
-
-原 request199 为 67933 B / `7901f228bef74811d70e93fefe3eb8bc8e70675bfc4ffcc2d841112d889125d5`，其 `source_sha256` 实际含 89 个不同 basename。本次保留这 89 个键和值，追加上表 stage 和四个新运行/读回源，得到 94 项；workflow 的原 89 个 `required` 名称也完整保留，再追加这五个名称。没有通过全局换名删除旧 pin。
-
-新 `input_contract.independent_new_source_count=5`、`total_source_count=94`。旧 request199 内继承的 `7/84` 字段另置于明确的 `historical_count_fields_in_original199_request`；它们不是本次计数，也不是原 request199 实际字典长度。新 `frozen199_source_baseline` 保留其 source commit、request/workflow 原 bytes/SHA、89 项范围和旧入口的历史角色。
-
-R445 stage 的公开 commit 为 `00dd915451868adb3557f24c67b4579033139ed5`，Git blob 为 `16559cb793d00206a616ab982334ac9b8da695f3`。四新入口、request、workflow 的小文本 blob 在完整 `publication-files.json` 中列明；同目录完整差异和来源字节回执只供源级复核，不是计算产物，也不作为新的运行门。
+[Original interface specification, lines 18–36](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request204-qualified-stats-complete-final128-interface.md?plain=1#L18-L36).
 
 ## 3. 实际编译源与保留的历史限定视图
 
@@ -54,20 +38,7 @@ R445 stage 的公开 commit 为 `00dd915451868adb3557f24c67b4579033139ed5`，Git
 
 ## 4. 当前 schema、编号及来源依赖
 
-实际对象|当前 schema
--|-
-request|`public-native-persistent128-simd-stats-qualified-final-components-request-v1`
-same-job procedure|`native-persistent128-simd-digit-stats-qualified-same-job-final-components-procedure-v1`
-component launcher summary|`native-persistent128-simd-digit-stats-qualified-final-components-launch-v1`
-stage scientific report|`native-persistent128-complete-simd-dyadic-recorded-stage-maps-v1`
-necessary readback|`native-simd-digit128-stats-qualified-complete-chain-necessary-readback-v1`
-compiler input binding|`native128-simd-stats-qualified-operator-compiler-input-v1`
-
-stage report schema 沿原 R414 实际 stage 输出，类型限定并未创造新的数学 report；不能为了换请求号把真实 stage schema 改标签。component/helper/reader 有独立当前 schema 和源 SHA。bridge 通过环境传入本次 helper 的实际源 SHA，helper 固定新 bridge 与新 component launcher 的 SHA；这样保留原无自引用 hash 环的接线。
-
-reader 的 `build().request_number` 与 `main()` 的 request guard 两处均为 **204**。workflow 的 request schema、number、lane、component source/schema、report schema、所有当前事件、summary framing、close receipt 和 owned directories 均同步。原请求 192/196 的实际错误给出了为什么两处常数都要准确的来源证据；本次不以存在新源码推断已成功读回。
-
-lane 为 `nativesimdstatsqualifiedfinal128`。stdout 分隔符为 `BEGIN_VISIBLE204_NECESSARY_SUMMARY` / `END_VISIBLE204_NECESSARY_SUMMARY`；GITHUB_OUTPUT 三键仍为 `scalar_summary`、`scalar_summary_bytes`、`scalar_summary_sha256`。打印分隔 LF 不计入该 scalar body 的 bytes/SHA；临时 `necessary-summary.json` 的末 LF 和原 file receipt 另按真实字节处理。
+[Original interface specification, lines 56–71](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request204-qualified-stats-complete-final128-interface.md?plain=1#L56-L71).
 
 ## 5. 同一个新现场内的完整科学链
 
@@ -145,11 +116,7 @@ engineering stderr/compiler stdout 在 Actions 内完整读其原文件以取身
 
 ## 9. 原静止、条件清理和异常边界
 
-same-job helper 沿原 owner/probe 临时 metadata reversals、precleanup hook 和生命周期。原数值 owner 的每方向 raw 退休规则不变；末态和各 component 输入/输出留在同一 job 至原消费者、necessary reader 完成。helper 在实际 fresh child poll/wait 后写 `native204-child-close.json`；reader 核 child reaped 和同用户 `/proc` cmdline 中本请求 owner/probe 路径的静止观察，相关 unreadable 记录不会默认为 quiet。
-
-workflow 最后仅在 necessary schema/current provenance、`summary_complete`、`transport_complete`、`cleanup_allowed` 及 child reaped 同时成立后，再扫描三棵自有路径。任何匹配或 unreadable、必要摘要缺失/超限均明确 skip cleanup。只有真 quiet 后才删本请求三棵树；actual91 readonly 目录按原同属主、非 symlink 约束恢复 owner 权限再删。该工程合同不增数学接受门，也不宣称能恢复 runner teardown 后的 raw。
-
-没有新 artifact、Release、Git raw 或归档上传。未来如果本次仍工程失败或资源 partial，新的实验必须从同公开 input/source 真重生原前缀，不能用本次摘要、word、hash 或已删父件冒充活跃 owner。后续实际 R446 将分别记 job 状态、编译状态、科学阶段、完整/未付地址、必要传输与清理，不以 job success 代数学完成。
+[Original interface specification, lines 147–153](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request204-qualified-stats-complete-final128-interface.md?plain=1#L147-L153).
 
 ## 10. 本地完成范围与复核材料
 
@@ -161,6 +128,5 @@ workflow 最后仅在 necessary schema/current provenance、`summary_complete`�
 
 ## 11. 发布后的实际source/run绑定
 
-[204实际运行](https://github.com/Rogerhu12/math-research-public/actions/runs/43789310271)已由公开push启动，source189579b508930d99d9c2dbc481967fd972766919，官方in_progress；入口request7e6f600e/workflowb5854ae5未改，R446由amplitude唯一终态读回。当前仅元数据，未取运行中日志，编译/native/组件完成不预填。
+[Original interface specification, lines 163–166](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request204-qualified-stats-complete-final128-interface.md?plain=1#L163-L166).
 
-触发提交的源文件、request和workflow字节与第2节完全相同。本文后加元数据绑定不触发另一科学运行；两份README经最近真实pull核对未变。初始官方元数据没有提供任何编译或数学通过证据。

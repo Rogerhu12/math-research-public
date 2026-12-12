@@ -152,42 +152,11 @@ python -u "$VISIBLE_COMPUTATIONS/root_20261116_request217_same_C_necessary.py" \
 
 ## 7. 必要读回与清理
 
-每个语义角色的完整必要对象分别返回：完整新 head；三个实际 metric；实际存在的三个 measurement；实际 compare。原成功大数组/完整逐行科学账本按原必要范围留在同 job，返回完整身份及已选的失败/未访地址，不能假称全部科学行已独立复算。
-
-每个必要对象各自仍有90000字节限制。极端未决或stderr过大时保原件，不分包、不编码、不提高门槛，不为塞入上限丢弃必要失败地址。最终主摘要本身超过90000B时reader返回70；某个独立角色body未完整返回、超限或身份不合时，该角色complete=false，最终主reader通常返回2，不能把所有子路径统称为70。源/输入初始化异常可在主摘要建立前直接异常退出，不能补造完整receipt或marker。新组合摘要只汇总 actual stage scope、各原必要身份、原规则元数据、原退出/资源/外部中断及quiet；不把数个大正文再复制进 job outputs/report。
-
-measure/compare 的数学退出2并不自动令必要读取失败；若其原完整必要对象实际返回且来源/指针/quiet齐备，原数学错误、partial和未访按正文保留。相反，仅有exit0、hash或某个frame名字也不能补造缺失原值。
-
-新清理 marker 位于 same-C217-readback/readback-complete.json，绑定 repository、run_id、source_commit、complete、quiescent 与必要摘要 bytes/SHA。composition另有独立必要 marker。实际次序为217新增完整marker与quiet→222entry.cleanup的真实修复/工作视图责任→原220九scope及原quiet清理。原所有底座成功读回步骤、原marker、原owner observation、原允许删除路径继续检查。任一必要未返、scope未知、真实进程仍活或原身份不符都保原raw；本入口不在单个阶段结束时先退科学输入。
-
-report只接新增必要summary身份和步骤outcome。完整新增正文保在compute日志各自frame中；这一点不减少终态唯一读取者对新增必要scope的责任。
-
+[Original interface specification, lines 154–165](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request217-same-C-refinement-complete-chain-interface.md?plain=1#L154-L165).
 
 ### 7.1 最终必要 reader 的明确范围
 
-当前 reader 为 root_20261116_request217_same_C_necessary.py，35746 B / c64ef46a766d91ccb2f5dc684b4b663f8bdc75aa31e57c3f1f866f186c63600e。它通过真实runner.Binding读取实际derived220，不另把祖先f6ca写成当前请求。CLI为上一节的七个必需参数组，prepare/first/successors的实际step outcome均保留。
-
-主schema是 request217-complete-same-C-consumer-necessary-readback-v1，主frame为：
-
-~~~text
-BEGIN_REQUEST217_SAME_C_COMPLETE_NECESSARY
-END_REQUEST217_SAME_C_COMPLETE_NECESSARY
-~~~
-
-marker schema是 request217-complete-same-C-consumer-readback-marker-v1，路径为 base/same-C217-readback/readback-complete.json。只有完整必要scope、真实quiet、已完成归属观察且无外部signal才写complete/quiet marker。reader本身不删除raw。
-
-八个stage按原固定顺序全部保留。未启动者返回其真正reason，不要求不存在的结果文件。已启动者必须有真实result，按对应原source/schema和完整bytes/SHA绑定后读取其必要对象：
-
-stage|原必要对象的真实取得方式
--|-
-head_recompute|调同一head source的readback；保原complete/quiet marker和新source/cut未付范围
-level0_metric、level1_metric、level2_metric|各自原metric目录的summary.json，核source/schema/result指针后完整发该角色frame
-level0_measure、level1_measure、level2_measure|同一evidence source的readback；核原actual_complete_result
-compare|同一evidence source的series readback；保持完整系列schema和原层/比较结果
-
-这些是不同语义责任的独立原必要对象，不是把一个超过90000 B的对象切成八份。主摘要只再保这些正文的完整身份及实际scope；report不复制每个大对象，唯一终态读取者仍须按compute中原角色frame读齐实际必要正文。
-
-完整source-generation metadata及完整orchestration/stages/fields/errors/unstarted scope保在主必要对象。实际科学children的stderr保全原字节，以UTF-8 surrogateescape表示；stdout返回完整原文件身份，原必需result/error/pending已分别由相应必要body返回，不声称stdout全行都另传。
+[Original interface specification, lines 167–191](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request217-same-C-refinement-complete-chain-interface.md?plain=1#L167-L191).
 
 ### 7.2 原 rules 选择器与固定必要列
 
@@ -229,25 +198,7 @@ expand_rule_files给出明确逆表示，但不在运行中新增对拍或接受
 
 ### 9.1 最终六个执行与元数据文件
 
-以下表为实际冻结字节，不包含尚未产生的运行结果。除workflow外，路径均在本课题；完整diff及临时publication清单只作交接，不另存可再生展开。
-
-责任|正式相对路径|bytes|SHA-256
--|-|-:|-
-同C两slot runner|topics/visible-flex-larger-amplitude/computations/geometry_20261116_request217_same_C_refinement.py|45394|3c56bbdd264babfe128d2895a8498bb3003669b60fc17245c608a3b59004a2f7
-全部必要 reader|topics/visible-flex-larger-amplitude/computations/root_20261116_request217_same_C_necessary.py|35746|c64ef46a766d91ccb2f5dc684b4b663f8bdc75aa31e57c3f1f866f186c63600e
-完整composition|topics/visible-flex-larger-amplitude/computations/root_20261116_request217_same_C_composition.py|30178|ea0b98b410e04dc1abcc0eeb20f38d3cbd74a84a4854a258ce3ab749cdc4406f
-完整八view计划|topics/visible-flex-larger-amplitude/notes/request217-complete-same-C-source-plan.json|80964|68c284041ccb330e4d61f66161a0799643b9fd83c90016ddcdde3d9649a4b4de
-独立217请求|topics/visible-flex-larger-amplitude/notes/current-C-same-semantic-head-refinement217-request.json|26106|dbb6c4c6b4e8fecb955c40fa90c271733dccddef70c3bda9104829bd86a6a75c
-独立217完整workflow|.github/workflows/visible-current-C-same-semantic-head-refinement217.yml|86586|e361dfc2b7b932a6ec9ddbf923612c95af329ad23c2181252a9f3f8fdaf6c2a7
-
-四个额外公开数学baseline属于已有论文/source责任，仍明确绑定原字节：
-
-原baseline|bytes|SHA-256
--|-:|-
-computations/geometry_20261116_same_C_full_head_refinement.py|42246|0ce2f7ab8d1cfc95097ac8089c41ecc1f888343c8432255bd91b1d6cc5d3f8f8
-computations/geometry_20261116_same_C_refined_leaf_target_and_cut.py|35549|a7b1bd9d64db43986b5718d664dc6209227cd89a0cd9fb490e8dc6f9f4482aa7
-computations/geometry_20261116_same_C_refined_metric_family_bridge.py|12303|06656a5ed8bd020d7ab476ed9790f8fc9e4e75d3e7f61ef9c9cc1fb765ddfc74
-computations/geometry_20261116_same_C_refined_head_tail_queries.py|29687|2ab6b97fc77c520ed8b888d31a766d9e4e744fb40dc8af46dfd4d287f015b580
+[Original interface specification, lines 231–251](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request217-same-C-refinement-complete-chain-interface.md?plain=1#L231-L251).
 
 ### 9.2 八个实际生成源
 
@@ -295,13 +246,5 @@ actual derived220（工作视图）|topics/visible-flex-larger-amplitude/notes/c
 
 ### 9.4 当前workflow、真正slot与源验证范围
 
-222六件已于main 6643ea831419fb5adf1fd5d21fdbc918fe86c4cd发表；该运行的后续科学结果不作为217输入。这里保留实际99393 B / 312005867b9a144c04e2cc47afb7620de2d43b1ecb3f9f9ad2a509f8746458d3，不使用一个未运行的修订版。
+[Original interface specification, lines 297–307](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request217-same-C-refinement-complete-chain-interface.md?plain=1#L297-L307).
 
-222的PYPINS全文仍把旧220 workflow作为原语法检查对象；不得倒写成222已检查了自身全部workflow。217的composer从该真实222文件提取完整19255 B / cc39da8308e718f4b755670730d855c204c0785a9ebb21b025b62868cf1b0281块，只将其中声明的旧220 workflow pathname替为本次真正217 workflow，再在Actions正常执行该metadata/源码语法块。完整原块、改后块、实际当前workflow与outer request身份记录在same-C217-composition/actual-upstream-preflight.json。这是当前217真实接线，不修改旧222执行字节，也不声称一种额外科学审核。
-
-工作流保push与workflow_dispatch入口；当前compute360min、原contents:write/actions:read及report5min不变。两个新slot分别是same_C_first与same_C_successors，均由原绑定clock裁剩余时间。原refinement只要求其原bind220实际准备条件，不依赖新metric/measure通过。新增source/readback步骤是same_C_bind、same_C_prepare、same_C_composition_scalar和same_C_scalar；修复readback为repair_scope。第一次source准备失败时只保其真实错误与partial元数据，不能补造已接受场或完整成功receipt。
-
-实际cleanup环境保原九outcome：C、cut、construction、far、BVP、rules、closed、refinement、composition。新composer另外接收本次composition和necessary两个实际outcome；其marker与最新quiet齐后，原222cleanup与原220scope仍逐一承担各自条件。report仅输出新必要summary的bytes/SHA、实际步骤outcome及原compute状态；全部新增科学必要body与准确pending scope仍只在compute日志。绿色report不能代替这些正文或任何数学成功。
-
-
-上表与最终request的真实source descriptor一致；实际217结果编号仍为R490。没有实际run时不填写accepted父、完成查询、数值误差、全域pass或清理成功。

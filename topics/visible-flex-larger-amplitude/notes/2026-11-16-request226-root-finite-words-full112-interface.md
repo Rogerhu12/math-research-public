@@ -23,25 +23,7 @@ workflow（相对repo）|.github/workflows/visible-larger-public-live128-root-wo
 
 ## 2. 实际schema、命名与祖先边界
 
-角色|当前字面
--|-
-request|public-live128-root-words-original-full112-FD-fullDN-request-v1
-request_number|226
-namespace|visible-live128-root-words226
-source preparation|R536-live128-root-words-source-view-preparation-v1
-current policy|R536-current-H-live128-root-words-client-policy-v1
-owner|R536-current-H-live128-root-words-owner-call-v1
-pipeline|R536-current-H-live128-root-words-call-pipeline-v1
-assembly|R536-current-H-live128-root-words-response-assembly-v1
-runner|R536-live128-root-words-original-full112-owned-procedure-v1
-fullDN|R536-live128-root-words-actual63-H-original-FD-and-complete-fullDN-v1
-science necessary|R536-live128-root-words-original-full112-necessary-v1
-source necessary|R536-live128-root-words-source-view-preparation-v1-necessary
-原job clock|R493-original-full112-live128-job-deadline-v1
-
-原225 request64734B/42fe3eff48338d540707c690d6aadd0cfdfeaa278a1145b1db885bea9df37285和plan55391B/6e8109e64bafb6e78428298ccc25a5b4d71df29c0b224b0ea20076da006dd1c6保字节，原R527_source_composition成员是明确祖先，不是本次producer。新R536_source_composition负责当前actual request/source/namespace。
-
-owner内部VIEW_PLAN仍原R527 engineering来源及其完整derived SHA，不能把该嵌套JSON也随外层标签改掉。真正owner_scope的compile_owner由R535明示替换，实际安装和编译另有回执。源文件还在或source准备完成，不等于原运行体全字未改。
+[Original interface specification, lines 25–45](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request226-root-finite-words-full112-interface.md?plain=1#L25-L45).
 
 ## 3. Source准备的具体CLI与文件
 
@@ -129,35 +111,15 @@ python -u "$COMP/geometry_20261116_live128_root_words226_owned_run.py" cleanup \
 
 ## 6. 真正编译安装与来源记录
 
-same-call owner实际构造原engineering scope，得到owner_scope后才调用install_root_finite_words。它要求source-views.json当前226/R536/run/complete，且generated中本owner的实际identity一致。随后读取唯一路径R535/source-binding.json，核整个body与source child实际返回相等，加载完整固定SHA的R535 adapter，最后在同owner_scope调用install_owner_compiler。
-
-三个记录位于call/owner-call-procedure.json：
-
-- root_finite_word_cache_source_preparation：完整source-views.json descriptor；
-- root_finite_word_cache_source_binding：actual_file descriptor与整个actual_binding；
-- root_finite_word_cache_compiler_installation：R535真实安装函数完整返回。
-
-初始值明确null，按真实阶段更新；失败时不造后继record。原owner_scope.main随后真正调用已安装compile_owner，沿原g++ flags、原process group、原编译时限和原remaining clock。实际compiler output写在owner/summary.json的compilation.root_finite_word_cache_compilation_source_binding中；compiler_completed=true只在真正原g++0且executable存在时形成。
-
-原actual_cpp_source 7789仍是persistent CPP，其include链已由明确R535 source替换。新included_primal_source/included_trace_source_view与原ancestors分列，旧frozen_R283_numerical_prefix_is_byte_identical和only_frozen_trace_standalone_main_excluded诚实false。install的actual_compile_not_yet_called=true不被reader提升成编译成功。
+[Original interface specification, lines 131–143](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request226-root-finite-words-full112-interface.md?plain=1#L131-L143).
 
 ## 7. 五原物理source的实际输入目录
 
-current_call真实创建call/physical-source-inputs，包含以下原字节：ac2f core、2b96 physical jets、36e4 metric、b12f cusp、206d numerical slope。原源来自实际Public78 topic/source-root及真正HERE，完整digest和实际原路径在source plan中给定。
-
-每件先核原SHA，独占写副本并复核bytes/SHA。完整或partial记录在call/physical-source-input-binding.json；ctx.record.actual_physical_source_input_binding记录其真实descriptor。sourceReceipts使用真实五件相对basename，runPipeline最后fields将original_source_root设为实际副本目录，原pipeline/owner/物理binder因此一致。
-
-该修复没有修改原packet数值生成体或缩减整条session/source closure。新的binding文字/SHA如实保；失败复制不等于数学拒绝，副本complete不等于owner/compile/packet/fullDN成功。reader固定同call路径完整选择这份小manifest，不以五件计数替代实际源身份。
+[Original interface specification, lines 145–151](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request226-root-finite-words-full112-interface.md?plain=1#L145-L151).
 
 ## 8. Science必要、报告与清理
 
-真正science frame为BEGIN_REQUEST226_ROOT_WORDS_LIVE128_ORIGINAL_FULLDN_NECESSARY_SUMMARY及对应END。单份ASCII JSON连同实际末LF的完整字节身份由marker/step outputs记录，body全≤90000B。overflow仍70，raw保到原正确清理或runner销毁，不分段/通用编码传输。
-
-所有旧选择保持：实际call、H/trial/owner/stage/endpoint/audit、FD/fullDN、rules和stderr。新增完整RootStats、18cache字段/full last、原真实compiler和source安装、五源manifest按附录的具名表表达；全表头/索引/值都计入同90K。不保证新信息在所有运行里必能装下。
-
-workflow中source必要直接使用generator实际输出；science必要先运行真实reader，再对真实文件核request/schema/run/SHA后转发同一body。report分别核单份source/science bytes/SHA及真正run/source，不能用一个scope补另一个或以job颜色当科学结论。若science文件缺失或后续运输验证失败，会把该step此前的necessary_readback_complete显式置false。
-
-cleanup仍需两份必要scope完整、实际当前request/run/source ownership和重新观察的owned namespace quiet。科学partial已完整读回并满足原条件时仍可清理其自有raw；未完整读回、超限70、未知owner或quiet未证时保留。source metadata与必要文件在科学namespace外，不由原science cleanup冒额外权限删除。
+[Original interface specification, lines 153–161](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request226-root-finite-words-full112-interface.md?plain=1#L153-L161).
 
 ## 9. 正式注册、唯一dispatch与未付
 
@@ -216,19 +178,7 @@ u_angular_rows_fallback
 
 ### A4. 实际准备、安装与编译各自来源
 
-每个真实call另读同目录owner-call-procedure.json，保文件存在/完整bytes/SHA/读取错误和选定过程身份、call/run/source/PID、返回、resource/error/traceback字段。三个明确新增成员按**实际存在性**读取：
-
-原成员|实际范围
--|-
-root_finite_word_cache_source_preparation|当前source-views.json完整descriptor
-root_finite_word_cache_source_binding|actual_file descriptor与完整actual_binding
-root_finite_word_cache_compiler_installation|原install_owner_compiler完整返回
-
-这三项初始null会保持null；不存在时输出中仍不存在，不制造空dict或默认false。保两项真实新过程旗original_persistent_main_solve_replay_source_unchanged、root_primal_uses_declared_R535_finite_word_source；不保留一个未经实际源支持的“原root数值体全字未改”声明。
-
-owner/summary.json若有compilation，返回其**完整原对象**，包含root_finite_word_cache_compilation_source_binding的真实完整值。R535原adapter只在实际g++返回0且executable存在后形成compiler_completed=true记录；reader不从prepare或installation推这一步，不从无compilation成员推数学失败。
-
-编译未返时仍能读到owner-call-procedure的source/installation阶段和实际错误，原stderr完整选择也不减。reader没有从source-binding里的compiler_completed=false改写成true，没有从compiler输出存在推root曾完成。
+[Original interface specification, lines 218–232](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request226-root-finite-words-full112-interface.md?plain=1#L218-L232).
 
 ### A5. 物理源码实际复制记录
 

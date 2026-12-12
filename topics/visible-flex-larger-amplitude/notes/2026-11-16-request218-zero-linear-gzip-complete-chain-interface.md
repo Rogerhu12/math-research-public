@@ -8,26 +8,7 @@
 
 ## 1. 正式文件与实际来源
 
-除 workflow 外，源码位于本题 computations，两个新 JSON 位于 notes。本接口位于 notes。以下 SHA256 指文件完整 UTF-8 字节，均包含文件原来的末尾换行约定。
-
-角色|文件|字节|SHA256
--|-|-:|-
-composition|`root_20261116_request218_sampling_refinement_composition.py`|44508|`c1da749b238539fdf38d273ca19f1ead201819b642a194c00b8ece1000f24859`
-owner|`geometry_20261116_request218_owned_roles.py`|24261|`483fe835e651ec8b499e30e73f6b8bcc7e2b1bf9289b6d0114141b2fa9b66ba9`
-runner|`geometry_20261116_request218_joint_refinement.py`|48701|`11f5359b4c9b0930643483d3d6ae86871f2c481c1a14048046205c556a6b28bb`
-reader|`root_20261116_request218_refinement_necessary.py`|42460|`f61ddaf8d7ba1b5dfdef6499a0b720c28abbd99b9d291cf732c90572f5d29470`
-gzip_plan|`request218-complete-gzip-native-source-plan.json`|60306|`7621ddc780b16a0c07fa52cbd97c45dee67a26625c4b7322e79dc09f9cee7136`
-request|`current-C-zero-linear-gzip-incremental-M-refinement218-request.json`|95251|`8945e38bd7dec8ad72355515b09051f88ff275fb14ab888b1cfad654efc7a615`
-workflow|`.github/workflows/visible-current-C-zero-linear-gzip-incremental-M-refinement218.yml`|92730|`1c32571314db923c2beb8ca61df47214b2826dd0cebeca92b63426701cd5c3fa`
-
-完整入口请求 schema 为 `public-current-C-zero-linear-gzip-incremental-M-refinement-and-displays-request-v1`，编号218。它明确绑定以下已刊来源，而不消费其旧运行现场：
-
-- Request216 正式入口提交 `634c4c85dbdb402965d5dc0bbc1ab756878ce87d`；原 request 为57819字节 / `994c1f2ef39e27e793b977f913f84bee4f4c4406431e23da5dc7dcf716cbdd55`，原 workflow 为97966字节 / `bcb85d7399009698fac7cbbc34424ea28c73edc1927730302c3460dbc372baf8`。
-- R494 当前 native caller 已刊 `f863b71c0fd82b4b6b5a131ce2d99b14dea7bc95`；R496 五件已刊 `6c3c3eadc4dd46dcfa183c73847f25a55035213f`。
-- R498 完整 gzip 四件已刊 `0d825bb808b2ec68c26c38fca439db7efbbc3150`；R499 固定语义必要表示已刊 `7ee415e2f36d89ff6f9bdca88573a89696ba0e90`。
-- 原205请求97406字节 / `06ae0670329d38b77448ef43f54021da3c5eb2575e9e7a290cec6b2968c1f6c4`保持完整祖先字节。派生的当前 dispatch 有自己的完整字节、SHA、run_id和source_commit，不冒该旧请求原字节。
-
-临时 publication manifest 和展开 diff 只用于交接，不列入本次仓库文件。完整51视图已由新 JSON 中110组完整 before/after 字面串、334次指定应用、逐文件原身份和输出身份给出；不再将可重建的51份展开全文存入 Git。
+[Original interface specification, lines 10–31](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request218-zero-linear-gzip-complete-chain-interface.md?plain=1#L10-L31).
 
 ## 2. 完整源集合及实际目录
 
@@ -53,19 +34,7 @@ workflow|`.github/workflows/visible-current-C-zero-linear-gzip-incremental-M-ref
 
 ## 3. 三层实际来源映射
 
-首次准确C及两阶段的主要角色如下。此表的源文件位于 computations；第五层生成文件不从 Git 假下载。
-
-<!-- ended-admin-table 0 -->
-16 行行政来源身份与完整原计划共用：[request218-complete-gzip-native-source-plan.json](request218-complete-gzip-native-source-plan.json)、[request218-current-C-zero-linear-source-plan.json](request218-current-C-zero-linear-source-plan.json)；[逐字恢复原表及全文](../scripts/restore_ended_admin_markdown_tables.mjs)。
-
-后两层与其独立几何/材料消费者逐个绑定如下。worker/client及全部 checkpoint 闭包的精确身份仍同时列入完整计划和请求，不以相同 schema 代替实际 source 身份。
-
-<!-- ended-admin-table 1 -->
-13 行行政来源身份与完整原计划共用：[request218-complete-gzip-native-source-plan.json](request218-complete-gzip-native-source-plan.json)、[request218-current-C-zero-linear-source-plan.json](request218-current-C-zero-linear-source-plan.json)；[逐字恢复原表及全文](../scripts/restore_ended_admin_markdown_tables.mjs)。
-
-首次真实 origin kind 为 `actual202218`；内部来源仍保原205接口 schema、namespace、deadline schema和实际原数值字段。这些字样表示本次调用的来源协议，不表示旧205运行或旧初猜已被接受。所有收据用本次真实 `GITHUB_RUN_ID`/`GITHUB_SHA`。
-
-后两层上游 kind 分别为 `R496-zero-linear-same-far-resolution450` 与 `R496-zero-linear-incremental-M`。新完整 M checkpoint 真 schema为 `R496-current-continuous-ten-zero-linear-incremental-M-physical-DN-checkpoint-v1`；新 driver和真实 runtime closure写入该 checkpoint，不能把新状态贴旧7545或旧112来源标签。
+[Original interface specification, lines 55–69](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request218-zero-linear-gzip-complete-chain-interface.md?plain=1#L55-L69).
 
 ## 4. 一次 namespace、原时间预算与实际命令
 
@@ -153,17 +122,7 @@ R498改变RUNNER_TEMP内的完整存储方式；它不将科学raw编码后经�
 
 ## 8. 已确认candidate schema修正
 
-已发表R49649视图计划的firstlauncher有一处静态不一致：candidate已写出
-
-`R496-actual202-new-accurate-ten-zero-linear-candidate-adapter-v1`
-
-而该launcher的比较仍用原
-
-`R449-actual202-new-accurate-ten-candidate-adapter-v1`。
-
-本次51层在独立新launcher内把这一个完整比较字面改为实际R496 schema；该新文件最终为20682字节 / `a66b4c0666bd5765893d17828b063b695d262193f7310a26434b6c13ff04402d`。然后完整级联来源SHA到owner、读回、postsolve与外层runner。原R496计划/旧源保持公开原字节，先生成再形成新层；不悄改历史来源，不新增科学条件，也不据静态差异给未到该处的旧运行归因。
-
-因此当前root曾缓存的旧218 runner/plan草稿身份已经失效；本接口第1表的11f5359b runner和7621ddc7计划是最终提交对象。
+[Original interface specification, lines 155–167](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request218-zero-linear-gzip-complete-chain-interface.md?plain=1#L155-L167).
 
 ## 9. 两级真正父链及原资源上限
 
@@ -223,11 +182,7 @@ refinement frame为 `BEGIN_REQUEST218_REFINEMENT_NECESSARY` / 对应END；摘要
 
 ## 13. 所有真实owner、quiet与清理
 
-原205生命周期以及新nested owner保PID、/proc start ticks、boot_id、PGID、SID、实际观察后代和独立nested session。不能以父group为空推出全部owned子树静止；身份冲突、未知或活进程都不给quiet。外部SIGTERM/SIGINT按原流程转发，资源拒绝、timeout、signal、数学失败分别保原值。
-
-清理前要求九个实际步骤outcome均success：C、CUT、CONSTRUCTION、FAR、BVP、RULES、CLOSED、REFINEMENT、COMPOSITION。进一步逐一核同run/source的原BVP complete/quiet、rules、construction、closed、新refinement与composition marker及各摘要bytes/SHA；重新观察原owner和新run/reader独立owner树实际quiet。composition必须同时绑定实际outer和真实dispatch，不能用另一个同schema文件替代。
-
-只有上述原读回与实际进程条件齐备才删除本次namespace。任何缺失/超限/未知/仍活动都记录cleanup_skipped，raw只留至runner销毁，不上传raw、不另造checkpoint恢复。所有gzip账本同样要保到包括后两层真实复用者和必要读回结束；不是首BVP读完即可提前删。资源储存合同只决定现场是否可安全释放，不是新的科学接受门。
+[Original interface specification, lines 225–231](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-request218-zero-linear-gzip-complete-chain-interface.md?plain=1#L225-L231).
 
 ## 14. 条件结论与明确未付项
 

@@ -23,42 +23,11 @@ core plan 含 boundary/owner/components/assembly/current_call 五个角色。com
 
 ## 2. 真正的祖先、两件原库及来源数量
 
-已刊 R527/request225 的原请求是 computations/public-live128-paired-cache-original-full112-FD-fullDN-request.json，64734 bytes / 42fe3eff48338d540707c690d6aadd0cfdfeaa278a1145b1db885bea9df37285。其源生成器为 root_20261116_live128_paired_cache225_source_views.py，22915 bytes / b30d418965454b63d5a0e8f6bc50277e38849e959e24ec92552bc722ec83a3ce；完整 plan 为 notes/r527-live128-paired-cache225-complete-source-plan.json，55391 bytes / 6e8109e64bafb6e78428298ccc25a5b4d71df29c0b224b0ea20076da006dd1c6。
-
-该祖先实际包含342个 public 源和14个生成源。其 generator 先把 R518 的12个中间来源在内存中按原文生成，再调用原 R522 generator 形成3件真实源，最后写出225的11个独立 caller。内部225/旧221编号只表示来源合同，不启动那些历史实验，不导入旧响应，也不创建科学钟。
-
-本节新增两件 R532 原字库：
-
-文件|bytes|SHA256
--|-:|-
-geometry_20261116_live128_projected_stage_binding.py|25000|fab3790936e6516bd39f445a2fc8384196cb1479405a10588f9007d821751cbf
-geometry_20261116_live128_same_dn_projected_stages.mjs|32316|2279a605df5ee41c5400c658018722fd52e6add40ee35ff38dbca1a31b2bb76a
-
-它们已随 R532 正式发布于 5c851c142b2eed951c3469caefb3e494e0d20ec7。其依赖 exact_20261116_binary128_live_response_projection.py / b2336bcf56ba294efd1ba19e02b5d9acaedebb6eb669489fa1d869be7259626e 保原字节。
-
-真实有限来源集合为342 public +14祖先 generated +2库 +1新generator +13新views =372；其中新的 generated_source_sha256 含14+13=27件。全部旧356项逐值保留。此有限表不宣称发现任意未列的动态 import，也不把旧字节视为新执行成功。source-views.json 与 complete-source-map.json 给出这次实际生成的路径、全部 SHA 和原件关系。
+[Original interface specification, lines 25–40](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-current-owner128-same-DN-projected-model-complete-interface.md?plain=1#L25-L40).
 
 ## 3. 十三个实际新文件
 
-下面全部位于真实 computations，作为 plan 的输出存在；它们的最终字节已按文本替换形成。当前没有本地导入、AST、编译、fixture 或科学试跑。
-
-角色|新 basename|bytes|完整 SHA256
--|-|-:|-
-boundary|geometry_20261116_live128_projected_model_boundary128.cpp|12844|0364ea5cc8173f40dbe7a375fbca798987dcd75b4f67b90470c638352ae8ecb9
-owner|geometry_20261116_live128_projected_model_same_call_owner.py|22514|9b4f8281eb1e713ffea90a7f858dbb1c445b648b1cba1e13f9e8b876f23138d0
-components|geometry_20261116_live128_projected_model_final_components.py|38561|c4b3a5eb05fc4d4ae6767c2c08f75ea38a5a5538366fcd3264ff59cec17bb04e
-assembly|geometry_20261116_live128_projected_model_response_assembly.py|33269|863790de6c0c2020d79150ac99134b2a8ee74592cc42669127ca7df296a0f21a
-system|exact_20261116_live128_projected_model_current576_system.py|29007|9e3d86e0d37a6097c8d8fb37c6242a2c02be088562c8d0aa62acb40bdcb61355
-qr|exact_20261116_live128_projected_model_current576_chain_qr.py|21846|2f11cfe808ac30228328680ef830d000c6f0d2e0ecc2c4f19415e94bdc69c405
-pipeline|geometry_20261116_live128_projected_model_call_pipeline.py|43162|2a62b302cdcab4d68b27a4fbdc430269e00cc6735c22e562d74177aaee5e0962
-call|geometry_20261116_live128_projected_model_current_call.mjs|45370|9c177171efb859cfc6fe617370ac838fa387bcfc9b042bd66fcc4db071159689
-worker|geometry_20261116_live128_projected_model_worker.mjs|8306|47da77fb4639b4c97bbe96f85500eff36f94270acc90b51aca195d33ab7dbe58
-client|geometry_20261116_live128_projected_model_tail_client.py|33640|5c17157a392d7e713e2817697b73aa15b803182efe8df10936e910711f68d5af
-fulldn|geometry_20261116_live128_projected_model_original_full_dn.py|38909|46329929f49011ba1aec4af7a4c03e67ce6a11faa46d9c040df4f5f12d76db92
-runner|geometry_20261116_live128_projected_model_owned_run.py|39295|10880b3313c289484d4d96413af8a5b5dd561170752e87caba7081094b6b3c6c
-reader|root_20261116_live128_projected_model_necessary.py|49013|57f88e68f607f2f22f746840b4b53d42c87ef46cd219efa42ab5a050f0f0d8ab
-
-所有当前 caller 的实际 name/pin 在生成计划中级联。旧源继续保留为祖先，不能用来源清单中仍有旧名来推断旧 caller 仍被调用。当前 physical boundary 只有来源/schema/标记变化，原 c218 数值主体保留；原 R515 物理缓存组件仍用于 endpoint/audit。
+[Original interface specification, lines 42–62](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-current-owner128-same-DN-projected-model-complete-interface.md?plain=1#L42-L62).
 
 ## 4. 源码准备的真实 CLI、文件与非科学读回
 
@@ -88,29 +57,7 @@ readback 输出 RUNNER_TEMP/request229-source-preparation-necessary.json；frame
 
 ## 5. 新 schema 与真实进程角色
 
-角色|schema/namespace
--|-
-owner|R534-current-H-owner128-before-projected-model-v1
-components|R534-current-H-owner-projected64-model-components-v1
-stage|R534-current-owner-projected64-exact-lifted-stage-model-v1
-boundary|R534-current-owner-projected64-model-boundary128-v1
-assembly|R534-current-H-live128-projected-model-response-assembly-v1
-pipeline|R534-current-H-live128-projected-model-call-pipeline-v1
-pipeline_input|R534-current-H-live128-projected-model-call-pipeline-input-v1
-policy|R534-current-H-live128-projected-model-client-policy-v1
-runner|R534-live128-projected-model-original-full112-owned-procedure-v1
-reader|R534-live128-projected-model-original-full112-necessary-v1
-request|public-live128-projected-model-original-full112-FD-fullDN-request-v1
-fulldn|R534-live128-projected-model-actual63-H-original-FD-and-complete-fullDN-v1
-namespace|visible-live128-projected-model229
-window|R534-current-owner-projected-model-stage-clock-v1
-
-worker 的真实 ready 标记为：
-
-- tailJacobian = R534-owner128-current-projected64-model-mixed338-v1；
-- liveResponseArithmetic = R534-current-H-owner128-with-projected64-linear-model-and-original128-values-v1。
-
-旧 R493 session、snapshot、snapshot context、manifest、native persistent owner summary 和原 deadline schema 保留，因为其对象格式与数学职责保持。四个当前来源 owner/client/current_call/worker 必须由真实新文件身份组成 R532-declared-current128-source-tuple-v1，不能用旧名字配新 SHA 或相反。
+[Original interface specification, lines 90–114](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-current-owner128-same-DN-projected-model-complete-interface.md?plain=1#L90-L114).
 
 ## 6. 待建229入口应保留与应明确更新的字段
 
@@ -144,22 +91,7 @@ worker 的真实 ready 标记为：
 
 ## 7. 实际原初始输入与读取边界
 
-本组合继承以下真实输入身份，均从原固定 commit 8bd267107cc8710d371f3b62c02986655ac965b0 按原 bytes/SHA 恢复。表中是 runtime 文件名，不将新名字误标为原 Git path；原完整 path/blob 在冻结225请求的 original_inputs 中保留。
-
-角色|runtime basename|stored bytes|SHA256
--|-|-:|-
-accepted|historical-accepted-prefix.json.gz|2614352|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff
-warm|actual63-warm-001.json.gz|4799943|6934054f06c42ab20bc0401133d91bffe9cf90ca4b8f42c14524091d15f82b0a
-warm_status|actual63-driver-status.json.gz|231286|6443fce5e818ff20fd36075f6038ee60630d0b77e8ed2304d41e4d072ea6a005
-tail_config|original112-tail-config.json|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5
-frozen_ledger_ready|frozen-ledger-ready.json|109004|563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6
-frozen_stored_ready|frozen-stored-ready.json|29774|c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d
-
-actual63 原run为43646179305/source db6d728f30ee2d0c9ea62c96c622d8d85d2354b2。解压 status 必须仍是1810333 bytes / 8785231faf9785c29dffc37bf4415d235d4dbb78d249a06f7cdbe658aef76f46，原 JSON bytes 不重新序列化。原完整 port 从 warm 中的 /complete_scalar_profile/complete_original_port 真读取后写成一个明确的新 transport 文件，不冒历史 port-file SHA。
-
-actual91 使用原 whole artifact14145200674、run43672150224、name visible-mainline-modelresponse-43672150224-1，stored10267458 bytes / 78b8ae3da20890c5726f7f53228ffeeb8a7fae41eb2c12477139089860aea2b6。它只提供原失败73的整状态初猜。actual63 只提供原 prefix warm；两者都不是当前接受 native/完整fullDN的父证书。不得由本接口的表推断新 owner 会成功。
-
-原 Public78 恢复 helper 返回真实 source topic 及 topic/repro/source-root。这两个路径是真正原数值源码的来源；新临时五文件目录只供物理 packet binder 使用，不替代整个 Public78 源目录。
+[Original interface specification, lines 146–163](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-current-owner128-same-DN-projected-model-complete-interface.md?plain=1#L146-L163).
 
 ## 8. 未来实际 runner / reader 的调用顺序
 
@@ -285,20 +217,7 @@ audit cap|1800秒，实际请求才保留
 
 ## 14. 必要读回的新增选择和原始不变范围
 
-主reader保原225的全部当前calls、owner/trials/final/replay、stage/boundary/endpoint/audit flags、原FD与fullDN必要范围、rules和完整stderr；新增以下实际对象：
-
-- 原post deferred状态和真实handoff，区分未启动与失败；
-- 原128与一次RN64的身份、projected point诊断及模型的全范围/未访；
-- lift输入与输出全identity、当前失败stage/array/word及后缀；
-- window、guardlaunch/registry/ready/stop/exit/reap、真实allowance和resource timeout；
-- 当前五物理source输入manifest；
-- 新post/source/model标记及真实responseassembly错误。
-
-每一类成功大raw数组仍只回完整身份，实际consumer在Actions读原件。clock成功记录按具名真实stage范围/原顺序身份/次数及原remaining极值呈现；错误原文与失败地址保留。不得将当前尚未回返的大raw科学内容根据文件SHA“恢复”。
-
-主单必要正文最多90000 bytes，超限70写namespace/necessary-summary-overflow.json，返回其真实identity并necessary_readback_complete=false，保raw且禁止cleanup。源准备另有非科学单份necessary，不能用多frame拆一份科学raw。所有原childstderr在实际selector中保；极端长错误可真实导致70，本接口不承诺无限错误必能塞下。
-
-step outputs只含必要文件路径/bytes/SHA及完整性布尔；报告如何转发须未来workflow明确绑定真实文件，不把未返正文说成已读。
+[Original interface specification, lines 287–302](https://github.com/Rogerhu12/math-research-public/blob/ea336e00f44cdffac2d5f489ae673bcdd522d0e6/topics/visible-flex-larger-amplitude/notes/2026-11-16-current-owner128-same-DN-projected-model-complete-interface.md?plain=1#L287-L302).
 
 ## 15. 原scope quiet与cleanup
 
