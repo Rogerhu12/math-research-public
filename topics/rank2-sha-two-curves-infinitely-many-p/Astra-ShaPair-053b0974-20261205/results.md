@@ -437,3 +437,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.815.** [A determinant projection through arbitrary rational mixing and a uniform cubic-pole Fourier estimate](results/R57-815.md). 改用固定三阶极因子，保留 R813 的全部中心读数，分裂核上每个四次单位不变的 Fourier 和绝对值均与 L 的 3/2 次方可比。推行列式消去矩阵项的任意分母。固定行列式素支撑时，即使允许整个有理特殊酉群，一次差分原像的前 N 阶公分母对数也至少为常数乘 N log N。
 
 - **R57.816.** [Four fixed integral matrices realize the entire ordinary rotation lattice by mixed differences](results/R57-816.md). 两份 SL₂(Z) 各用同一对生成元，分别作用于两列标记。用次数不超过原截断常数倍的等变多项式恢复全部局部整格。给出有限整点网格、直和因子、同时指数及两行每个素数的精确阶，不再需要随截断变化的角或层。
+
+- **R57.817.** [Finite height obstructions on both marked factors at every positive weight](results/R57-817.md). 对 R816 任意解的每个正权，单看左标记或右标记各自的三坐标矩，联合对数高度均至少为常数乘 L log L。若固定例外处按次数仅指数增长，复处每阶均为低于阶乘的统一增长也不可能。证明直接用有限秩插值及两端均衡的二项式。
