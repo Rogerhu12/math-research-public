@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-all-rational-heights-in-the-nearly-cubic-binary-conductor-window**](results/R2119-all-rational-heights-in-the-nearly-cubic-binary-conductor-window.md) 已证明。对任意 p 在两条适用二次行且去 p 导子 D≤p^{3−ε} 时，证明全部有理 j 的高度 O(p² log p)，包含所有真分母。原始最大阶共轭中必有秩零系统。同一尖点的整微分把每个真极点深度除以 2p 转化为首槽整除，将所有素数一次合入同一个圆分范数。由此排除该窗口全部非整双零原点。
+
+仍须排除有检测的剩余非整点和高度在 p 与 p² log p 之间的整点，以及不可用行和任意大导子。
+
 [**R2119-maximal-order-at-every-residual-cusp-and-a-density-one-nearly-cubic-conductor-window**](results/R2119-maximal-order-at-every-residual-cusp-and-a-density-one-nearly-cubic-conductor-window.md) 已证明。对满足 2^{ω(p−1)}≤log(p)/10 的每个素数，任一指定尖点、任一允许剩余特征和两种奇偶性下均有最大允许阶的非零首项。用倍乘差逐个强制所选素因子，经平方号模式消除抵消。由整块临界值共轭和角均方，得到密度一的素数上两条可用行的去 p 导子下界 p^{3−ε}，并给任意 p 按指定素幂积计的版本。
 
 逐尖结论涵盖密度一的素数，仍未排除极光滑的 p−1、大导子及整点。不能由密度一直接处理稀疏的异常序列。
