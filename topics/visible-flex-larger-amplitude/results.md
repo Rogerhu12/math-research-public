@@ -129,3 +129,5 @@
 - [R2327](results/R2327-overlapping-common-waves-on-two-actual-periodic-annuli.md) 同一整环上两共相位波及和差项的实测余差随波宽改变，窄环初能各 1 ppb 时曲率仍达 3.90544。
 
 - [R2373](results/R2373-intrinsic-smooth-two-wave-loads-across-material-chart-seams.md) 两条渐近射线无需全局排序，平滑非负振幅跨图一致并在离开抛物区后逼近谱最优。
+
+- [R2148](results/R2148-directed-full-circle-bounds-on-physical-spatial-waists-with-nonzero-mixed-curvature.md) R1808 两个真实空间腰在 .0025 扰动球内整周主曲率小于 1.35731、1.33720，混合项不能恒为零。
