@@ -38,3 +38,22 @@ Use \(R=.270259\), \(k=.997/.31\), and a symmetric initial bend of transverse le
 All these inequalities have slack with \(333/106<\pi<355/113\) and \(\sin x\ge x-x^3/6\).
 
 Even a patch of total longitudinal width \(.34\) at each phase is excluded under the same hypotheses. With \(L=.17\), the corresponding bounds at \(.30\) are \(C<.489727\), \(J'<1.065920\), and \(h_*<3.071623<.997/.31\). Since \(k\sin(.35)>1.065920\), the terminal turn is now less than \(.35+(.2\pi-.30)/.270259<1.565<\pi/2\). No choice of the meridian profile under these conditions completes the prescribed turn and the exact motion. The argument gives a constraint on the initial shape, the available longitudinal interval, and all cylindrical traces together. It does not assign a numerical error floor at a finite metric tolerance. A motion whose near face genuinely varies along the longitudinal material coordinate remains outside the homogeneous-trace assumption.
+
+## Curvature may vary along each cylindrical seam
+
+Assume at every \(h\in(0,k)\) that there exists a single phase and an entire interval of width \(2L\) on which the near face is an extrusion of a planar curve, with \(m_0=0\) and \(h\le\kappa(s)\le D h\). For example, on a fixed interval the minimum of the actual seam curvature varies continuously if the family is continuous in spatial \(C^2\). Require the stated contrast bound at the phases used. In addition to the previous hypotheses, assume \(J^3J''\) is nondecreasing on the convex prefix. This condition gives comparison for the spatially varying traces.
+
+Indeed write \(a=J'\), \(c=\sqrt{J''/J}\), \(d\tau=dv/J\), and use the [two characteristic quantities](R940-the-half-opened-Hu-cylinder-forces-a-curvature-excess-on-a-causal-sector-for-every-C2-exact-isometric-ramp.md) \(P=q+w/c\), \(Q=q-w/c\), where \(q=1/n\), \(w=m/n\). The derivative of the source of \(P\) with respect to \(Q\) is \(a(1+c^2P^2)+c_\tau/(2c)\), and the other off-diagonal derivative interchanges \(P,Q\). Both are nonnegative since \(a\ge0\) and \((J^2c)'\ge0\). At birth both variables have the continuous initial value \(1/\kappa(s)\). The same characteristic comparison on an inward domain therefore bounds both variables between \(q_{Dh}\) and \(q_h\), where \(q_H=J/\sqrt{H^2-J'^2}\). The formal upper-curvature comparison \(q_{Dh}\) is defined even if \(Dh>k\). These comparison fields are independent of \(s\), so moving their characteristics introduces no extra spatial derivative in the inequalities. The singular birth comparison follows first from the integrated trace and then from the scalar positive-part bound on the most violated component, as in the cited proof.
+
+The upper bound controls both side speeds by the same integral used before to select \(h>h_*\). The lower bound gives \(|l|=2c^2PQ/(P+Q)\ge c^2q_{Dh}\). Thus the same elimination gives
+\[
+ R^2(J'')^2\le (D^2-1)(J')^2+D^2 C^2/L^2.
+\]
+Set \(A=D/(RL)\), \(B=\sqrt{D^2-1}/R\), \(Z=AC+BJ'\). The displayed inequality gives \(J''\le Z\). Consequently \(Z'\le A\sqrt Z+ BZ\) and
+\[
+ \sqrt Z\le S(v):=\frac{A}{B}(e^{Bv/2}-1),\quad
+ C(v)\le\int_0^v S(u)\,du,\quad J'(v)\le\int_0^v S(u)^2\,du.
+\]
+Use the continuous limit \(S(v)=Av/2\) for \(D=1\). The inequalities again continue while the explicit upper bounds keep \(h_*<k\).
+
+For the actual \(L=.4\) and \(D=43/25=1.72\), 64 right-end rectangles at \(v=.30\) give \(C<.480384\), \(J'<1.095410\), hence \(h_*<1.626<k\). They imply \(\theta(.30)<.35\) and total turn \(<1.565<\pi/2\). The [exact integer check](../scripts/r940_bound_all_longitudinal_Hu_seam_curvatures_in_one_real_phase_and_enclose_the_remaining_turn.js) bounds both coefficients in \(S\) from above, uses a positive Taylor series with a geometric tail, and verifies the final turn with rational bounds on sine and pi. This excludes the specified class even when the longitudinal curvature at each selected phase ranges by 72 percent. The actual exponential opening front with much larger contrast and the two-seam Cartesian correction are different cases.
