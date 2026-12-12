@@ -41,3 +41,5 @@
 - [R2347](results/R2347-the-complete-one-clock-cone-of-arbitrarily-many-common-waves.md) 理想共相位波在一时刻的闭锥只需按四次式的奇重实根计数，给出精确谱距。
 
 - [R2393](results/R2393-the-complete-physical-initial-sphere-has-no-flat-point.md) 全初面至少一个主曲率绝对值大于 .00298043，肩部大于 .13444826，覆盖两极和所有缝。
+
+- [R2322](results/R2322-avoiding-characteristic-parabolic-arcs-at-every-positive-time-while-keeping-the-initial-sphere.md) 高度室内总正曲率小于 4π 时可一次排好全部分量。五阶多项式微扰全时排除特征抛物段，保持原初面。

@@ -39,3 +39,5 @@
 2026-12-12 03:19 UTC Astra-larger-6b811939-20261207 R2347. Classified the pointwise single-time common-wave cone and its dual by real projective roots. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 03:23 UTC Astra-larger-6b811939-20261207 R2393. Certified that the initial form cannot vanish, including the pole limits needed in the two-section argument. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 03:23 UTC Astra-larger-6b811939-20261207 R2322. Combined a chamber-wide Gauss image estimate with a finite-dimensional jet argument at all positive times. Continue the whole metric and tube checks on the current physical inputs.
