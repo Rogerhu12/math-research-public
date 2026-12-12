@@ -1,0 +1,68 @@
+{
+  "directed": {
+    "initial": {
+      "t": 0,
+      "n": 3300,
+      "half": [
+        0.9307205644140816,
+        0.9333413478519667
+      ],
+      "diameterUpper": 2.6911212516476586,
+      "rotationError": 0.00038399784371746505,
+      "polarPositionError": 0.00130607503076891,
+      "trueRollingRadius": 0.270259,
+      "minCenterlineJacobian": 0.012189873417720263
+    },
+    "terminal": {
+      "t": 1,
+      "n": 3300,
+      "half": [
+        1.8365571974931647,
+        1.839331077019337
+      ],
+      "diameterUpper": 3.862762315891493,
+      "rotationError": 0.00038399784371746505,
+      "polarPositionError": 0.00130607503076891,
+      "trueRollingRadius": 0.270259,
+      "minCenterlineJacobian": 0.012189873417720263
+    },
+    "twoSignedMaterialLower": 0.33562807661980937,
+    "unmarkedLower": 0.18245055713068245,
+    "clockAndLocality": {
+      "angularlyReleasedMetricPeakUpper": 0.5487824755527928,
+      "middleAngularlyReleasedPeakUpper": 0.0008473252406175824,
+      "threeIntrinsicBallRadiiInLongitudinalMaterial": 0.005390252707581238,
+      "trueIntrinsicBallRadius": 0.0009
+    }
+  },
+  "localPhysicalChecks": [
+    {
+      "t": 0.18,
+      "maxGramRelative": 2.6522670621913455e-13,
+      "maxOrientedSecondForm": 6.861265178542194e-13,
+      "maxNeighborhoodChord": 4.215394302879965e-10,
+      "matchedPatches": 336
+    },
+    {
+      "t": 0.53,
+      "maxGramRelative": 1.522287519387844e-13,
+      "maxOrientedSecondForm": 1.7920207029771914e-13,
+      "maxNeighborhoodChord": 2.8709609082439025e-10,
+      "matchedPatches": 336
+    },
+    {
+      "t": 0.77,
+      "maxGramRelative": 1.8184238374681158e-13,
+      "maxOrientedSecondForm": 2.0260514058664077e-13,
+      "maxNeighborhoodChord": 6.239677193713763e-10,
+      "matchedPatches": 336
+    },
+    {
+      "t": 1,
+      "maxGramRelative": 2.4690843144151277e-13,
+      "maxOrientedSecondForm": 3.593426579226388e-13,
+      "maxNeighborhoodChord": 1.5525366872637912e-10,
+      "matchedPatches": 336
+    }
+  ]
+}
