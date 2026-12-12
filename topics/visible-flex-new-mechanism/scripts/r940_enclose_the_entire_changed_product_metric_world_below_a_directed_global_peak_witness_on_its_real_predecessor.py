@@ -7,7 +7,6 @@ from scipy.optimize import minimize
 from flint import ctx
 import physical_product_coframe_update as law
 from exact_product_metric_window import complete_window
-from actual_peak_world_identity import RUN,HASH,REPORT,PARAMETERS
 
 OUT='directed_point_comparison_and_complete_relative_metric_of_the_genuine_product_reference_physical_update.json'
 def exact(K,ref,k,p,W,C,integer_direction):
@@ -57,6 +56,7 @@ def witnesses(K,ref,W,C):
     return result
 
 def main():
+    from actual_peak_world_identity import RUN,HASH,REPORT,PARAMETERS
     p=Path('previous');o=Path('world');o.mkdir(exist_ok=True);ctx.prec=180
     donor=json.loads((p/law.OUT).read_text());real=json.loads((p/REPORT).read_text());j=real['selected']
     if not real['finished'] or j is None:raise ValueError('new accepted physical object required')
