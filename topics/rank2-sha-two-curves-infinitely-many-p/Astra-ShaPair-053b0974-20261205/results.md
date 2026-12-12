@@ -67,3 +67,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.885.** [An integral determinant over the full second wild layer and its recovery from the old function](results/R57-885.md). 野分歧次数 p² 的整个扩张上，极大理想给出局部通常商的一个自由基。原 A 行前 p² 项恢复同一整行列式模 p，所有阶 p 角色的通常长度均可读至 p−1，反循环商是单位乘 Pfaffian 平方。
 
 - **R57.886.** [Two base-p digits, reflection of all leading coefficients, and simultaneous detection in wild directions](results/R57-886.md). a_{1+h+pl} 模 p 非零的最小 h+l 等于完整野行列式的阶 t≥s_p。首项交换两数字乘 (−1)^t。二次只需 a₃、a_{p+2}，任一非零则至少 p−1 个方向长度恰为二。
+
+- **R57.887.** [The two moving Hecke coefficients, the two rational wild directions and the tame residual realization](results/R57-887.md). 原固定函数的 p−1、p²+p−2 次系数 H、K 恢复二次项。K/(−p) 为单位恰对应分圆长度二，4H/p²+K/p 为单位恰对应反分圆和第一角位置两处长度同时为二。
