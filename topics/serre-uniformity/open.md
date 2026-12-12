@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-quadratic-conductor-multiplicity-without-a-congruence-condition-on-the-inert-prime**](results/R2119-quadratic-conductor-multiplicity-without-a-congruence-condition-on-the-inert-prime.md) 已证明。二处分歧的固定虚二次域，任意充分大惰性层 p，在二处和二挠符号匹配且奇局部因子均二次时，真实导子必须使 p^{2−o(1)} 条标号特征线的模二检验失效。消去了 p≡3 模四的限制。二阶元有固定射影直线时改用完整单位和的像格，截断系数环保留全部径向幂零信息。
+
+p≡1 模四时还要区分剩余不可约大像、Q(i) 二面体和可约主分量。两种同余类都缺少排除所有奇深真极点的论证。 在超奇异空间计算两个 Eisenstein 常数项同时为单位时的精确可约重数，寻找无需小阶同余例外的大像方向。
+
 [**R2119-separating-two-angular-sets-of-unequal-orders-through-the-entire-radial-ramification**](results/R2119-separating-two-angular-sets-of-unequal-orders-through-the-entire-radial-ramification.md) 已证明。对 p−1 上二或三的任意幂，证明全径向的角阶分离定理。只要合并后有线性多个有界度的非零图项，及每个低指数角的好系统数为对数级，便迫使失效维数和达到 p² exp(−C L₂ L₃)。允许左右角阶不同，不要求特征形的伽罗瓦作用经角群分解。
 
 须逐一验证真实 Hurwitz 配对的整除性、单位投影、正交性和联合消失上界，尤其是二阶单位元固定射影直线的情形。 对 p≡1 模四保留整环上的单位和像格，组合全类群与角阶分离，消去 p 同余限制。

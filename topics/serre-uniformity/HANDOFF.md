@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：880d95a752e9bdaef476393ee33a5674bf647afa。
+最近读过 README 的提交：c605890e7e8145d2f5ddf9efa502e508491db0bb。
 
 ## 近期已证明
+
+- [**R2119-quadratic-conductor-multiplicity-without-a-congruence-condition-on-the-inert-prime**](results/R2119-quadratic-conductor-multiplicity-without-a-congruence-condition-on-the-inert-prime.md) 已证明。二处分歧的固定虚二次域，任意充分大惰性层 p，在二处和二挠符号匹配且奇局部因子均二次时，真实导子必须使 p^{2−o(1)} 条标号特征线的模二检验失效。消去了 p≡3 模四的限制。二阶元有固定射影直线时改用完整单位和的像格，截断系数环保留全部径向幂零信息。
 
 - [**R2119-separating-two-angular-sets-of-unequal-orders-through-the-entire-radial-ramification**](results/R2119-separating-two-angular-sets-of-unequal-orders-through-the-entire-radial-ramification.md) 已证明。对 p−1 上二或三的任意幂，证明全径向的角阶分离定理。只要合并后有线性多个有界度的非零图项，及每个低指数角的好系统数为对数级，便迫使失效维数和达到 p² exp(−C L₂ L₃)。允许左右角阶不同，不要求特征形的伽罗瓦作用经角群分解。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-protecting-the-leading-graph-from-every-lower-hecke-degree-at-three**](results/R2119-protecting-the-leading-graph-from-every-lower-hecke-degree-at-three.md) 已证明。任意固定的二处不分裂虚二次域 K≠Q(√−3) 中，三处的两边导子多项式可直接放入全类群分离引理。选三进范数赋值恰为最高次数的图，所有低次项均因三处局部整性而不能重合。覆盖三处分裂、惰性和分歧，并容许水平理想造成的额外平移。
 
-- [**R2119-three-fixed-hecke-indices-separate-the-whole-ideal-class-sum**](results/R2119-three-fixed-hecke-indices-separate-the-whole-ideal-class-sum.md) 已证明。对任意固定的虚二次域 K≠Q(√−3)、二处不分裂，在 Hurwitz 序预选三个奇 Hecke 指数。角核大小 O_K(log²p) 时，至少一项经全类群加权后在模三中仍有线性多个不相消的矩阵位置。若三个都失败，则三个有互不相交分裂支撑的独立元素模 p 落入同一个小群，短乘法关系与高度矛盾。含二分歧、二理想类与高斯单位修正。
-
 ## 当前缺口和工作文件
 
-须逐一验证真实 Hurwitz 配对的整除性、单位投影、正交性和联合消失上界，尤其是二阶单位元固定射影直线的情形。
+p≡1 模四时还要区分剩余不可约大像、Q(i) 二面体和可约主分量。两种同余类都缺少排除所有奇深真极点的论证。
 
-对 p≡1 模四保留整环上的单位和像格，组合全类群与角阶分离，消去 p 同余限制。
+在超奇异空间计算两个 Eisenstein 常数项同时为单位时的精确可约重数，寻找无需小阶同余例外的大像方向。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地执行环境中断，暂以远程方式逐条提交，恢复后接回部分克隆。
