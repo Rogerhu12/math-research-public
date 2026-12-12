@@ -165,7 +165,10 @@ function evaluateHuWholeProtectedOpening(base,initial,parentAt,actualGauge,clock
  const g=(s,v)=>actualGauge(s,v,t),sweep=huMovingSectionChart(base,initial,t);
  const custom=t===1?makeHuExplicitTerminalChart(base,initial,{amplitude,width:.36,steps:144}):sweep.chart;
  const change=buildHuCompressedTerminalChange(base,initial,parent,g,options.outer,options.compression,custom);
- return {at(v){const incoming=parent.at(v);
+ return {at(v){
+  // The closed material seam has both 0 and period as valid representatives.
+  if(v===base.period)v=0;
+  const incoming=parent.at(v);
   if(v>=0&&v<=base.straight){return {...incoming,at(s){const a=sweep.curve(s);return [[a.x,a.y,v-base.straight/2],[a.c,a.sn,0],[0,0,1],[-a.h*a.sn,a.h*a.c,0],[0,0,0],[0,0,0]];}};}
   const sample=change(v);return {...incoming,at(s){const p=incoming.at(s),d=sample(s);return d?p.map((row,i)=>row.map((x,j)=>x+d[i][j])):p;}};
  }};
