@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：c28502486ead97419b8fb0a55caa3d51d5f10884
+最近读过的提交：cdc065931de22eca4dcdcec4aa34e18fd1638b8f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391、R2409 所有大素数 $r$ 正则周期的最小赋值为 $s_r$，等价�
 
 ## 新增数学结论
 
-### R2407：Two independent optimal auxiliaries lift every original residual Selmer class as an actual first difference
-
-合成域 $I^2$ 湮灭的残余 Selmer 模去原群后为 $\ker(\sum D_i:S^b\to S^*)$。两最优方向上任意原类 $x$ 都能同时实现 $\tau_1 y=x,\ \tau_2y=-D_2^{-1}D_1x$，另给各有限高度及离散极限的全体一阶差分张量。[完整证明](results/R2407-two-independent-optimal-auxiliaries-lift-every-original-residual-selmer-class-as-an-actual-first-difference.md)。
-
 ### R2408：A pure mixed ray extension of the permanent point field with exact unit residues and relative root discriminant
 
 永久点域的单位在指定未分歧地方残域范数恰为同一 $\mu_6$ 的各约化。射线核满射至 $(\prod\mathbf F_p^\times)/\mu_6$。乘入真实纯射线域的相对根判别式对数为 $\tfrac12\sum(1-1/(p-1))\log(p)/p^{1+s_p}$。[完整证明](results/R2408-a-pure-mixed-ray-extension-of-the-permanent-point-field-with-exact-unit-residues-and-relative-root-discriminant.md)。
+
+### R2409：All tame depths on one optimal prime and a canonical free summand measuring the original Selmer corank
+
+所有充分大 $r$，任意正则 $r^m$ 阶原始角周期赋值至少 $s_r$，等号恰为底层一阶障碍可逆。整塔每层同样取等。顶层通常 $\operatorname{Sel}_{r^m}$ 自由秩 $s_r$，整个离散 Selmer 在有理旋转算子下的像是其自由直和项，商自由秩精确为原 Selmer 余秩。任意有限批 $r$ 同一辅助素可取，独立比例与深度无关。[完整证明](results/R2409-all-tame-depths-on-one-optimal-prime-and-a-canonical-free-summand-measuring-the-original-selmer-corank.md)。
