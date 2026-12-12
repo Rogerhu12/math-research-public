@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：686e63ba78fba91f34d90d909a208443f4e3e878。
+最近读过 README 的提交：76156b99c753b7dad730be32f6e79fdec2a7d46e。
 
 ## 近期已证明
+
+- [**R2119-an-ordinary-prime-for-the-actual-artin-rank-zero-implication-at-overlapping-level**](results/R2119-an-ordinary-prime-for-the-actual-artin-rank-zero-implication-at-overlapping-level.md) 已证明。原三挠的奇二面体商 ρ 与非 CM 权二平凡中心 g 即使在同一素数分歧，只要 L(g⊗ρ,1) 非零，A_g 在该分裂域上的 ρ 部分秩就为零。证明同时满足普通性、可区别性及 Euler 系统大像条件。
 
 - [**R2119-the-actual-ternary-artin-resolvent-and-the-overlapping-rankin-sign**](results/R2119-the-actual-ternary-artin-resolvent-and-the-overlapping-rankin-sign.md) 已证明。原异常 p≡2 mod3、v_p(J) 非三倍、J 在三处为立方时，真实三挠划分商是 Q(√−3,∛J) 的标准表示 ρ。对 p 正则主系、三处四阶尖系的权二新形式，张量根数恒正，导子 (3pC)^4，C 只取三与 p 以外非三倍赋值的支撑。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-exact-cancellation-at-each-pole-in-the-full-precision-angular-condition**](results/R2119-exact-cancellation-at-each-pole-in-the-full-precision-angular-condition.md) 已证明。好超奇异二扭分支的全精度 Hilbert 测度条件不需要 j 整。每个真极点上方所有素位的 tame 符号和逐个为零，含任意接近有理轴的成对方向。非水平项对本原行的斜率乘积在整数上抵消，水平项用实际局部反射配对。
 
-- [**R2119-a-single-integral-generator-for-the-entire-scalar-hilbert-measure-test**](results/R2119-a-single-integral-generator-for-the-entire-scalar-hilbert-measure-test.md) 已证明。每个好超奇异有理局部提升上，所有倍点归一化差在标量 Iwasawa 代数上有同一个显式整生成元。由二至 p−2 倍的二阶差生成整个权二消没理想。全精度加权积分的所有检验等价于单个函数 f₂² f₃ 的自配对，任意逼近有理轴也成立。
-
 ## 当前缺口和工作文件
 
-正号尚不能保证中心非零。为使原标记的有理像成为挠点，必须同时取得这个真实 Artin 商上的秩零和极点处非零的首项。
+尚需对变化的实际三次号控制非零中心值，不能仅按固定扭推断，也须保持指定的各处有限型。
 
-逐项核实普通辅助素与 Euler 系统假设，再用 Eisenstein 整数的范数求和研究固定型中心值。
+在 Z[ζ₃] 上按范数展开权一系数，核对 p 处的非退化锥曲线和以及所有其余模数的总损失。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。各素数塔在阿贝尔闭包上已完全分离，指数已归为实际非裂深度乘积的欧拉函数公式。须排除该乘积无界，尤其是单个大素数的情形。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本次断线期间的五项结论已逐项远程快进提交，现已恢复部分克隆并同步。
