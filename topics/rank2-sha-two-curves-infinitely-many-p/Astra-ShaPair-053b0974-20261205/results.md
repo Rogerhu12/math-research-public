@@ -29,3 +29,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.866.** [A real choice of the fixed quaternionic test and the half-degree bound for both splitting types](results/R57-866.md). 可选一个固定的参数化，短族中每个邻点的带权迹平移后都在 A(Q)，每个素位的赋值都等于 t。于是所有分解型统一有 2t<p−1−2k，k≫p^(1/67)/log p。
 
 - **R57.867.** [A two-curve Gaussian derivative system and simultaneous integral primitives of the full neighbor sums](results/R57-867.md). 任意深度下每个原通常主部的半长控制固定参数化的 T 下降。若 G1 失败，在固定正密度级数的所有惰性导子上，完整邻点迹的二倍对每个旋转生成元都有唯一整的迹零差分原像。
+
+- **R57.868.** [Both complete auxiliary Sha groups in the fixed Gaussian orbit index](results/R57-868.md). 用换行互反与逆不同理想的周期确定两簇全部素数的共同上界。短族上原辅助簇整个 Ш 的阶至多 (C√ℓ log ℓ)^(p−1)，t≤(25/67+o(1))p，原 Ш[p] 维数至多 (50/67+o(1))p。
