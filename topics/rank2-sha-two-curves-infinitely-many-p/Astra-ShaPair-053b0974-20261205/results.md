@@ -365,3 +365,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.779.** [Forcing unit defects by nonzero projections at different primes](results/R57-779.md). 构造两套旋转，使每行无穷多个指定组在任意解中都生效。先在 L 检出实际原行，再在指定组所有范数素因子 p 处证明两项递推缺陷都有次数 O(√log p) 的单位矩。
 
 - **R57.780.** [Sharp radius for the full distribution law and the local price of growing accuracy](results/R57-780.md). 固定例外集时，精确分裂递推允许的共同开盘半径恰为 exp(−∑ log p/(p−1)²)。在全单位盘解中每个固定分裂处仅有限项可达到随初始阶线性增长的精度。局部首项代价的两个区间都已证明。
+
+- **R57.781.** [Rigidity of compressed support and classification of the surviving sections](results/R57-781.md). 对奇分裂范数 N 的同源映射，若所有对应处支撑均缩入指定子群，且 Z 收敛半径超过显式 O(N⁻²) 界，非零整输入要求 N 整除 d，并恰为次数至多 d/N 的整多项式截面拉回。
