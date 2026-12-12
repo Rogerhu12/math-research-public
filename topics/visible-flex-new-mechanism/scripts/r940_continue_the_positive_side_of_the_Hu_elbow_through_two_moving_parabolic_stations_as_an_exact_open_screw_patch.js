@@ -4,7 +4,7 @@ function makeHuOpenScrew(base,balanced,pitch,cutFraction=.46){
   const center=1-k*old.ring(st+B/2).x,dk=k*a,p2=pitch*pitch;
   const left=st+cutFraction*B,right=base.period-cutFraction*B,mid=st+B+st/2;
   function stationary(c){const j=center-dk*c;return c*j*(j*j-p2)-dk*p2*(1-c*c);}
-  if(Math.abs(pitch)>.85||cutFraction>.49||cutFraction<.42)throw Error('outside the tracked strip input');
+  if(Math.abs(pitch)>.85||cutFraction>.49||(cutFraction<.42&&cutFraction!==0))throw Error('outside the tracked strip input');
   let lo=0,hi=.18;for(let i=0;i<72;i++){const mid=(lo+hi)/2;if(stationary(mid)>0)hi=mid;else lo=mid;}
   const c0=pitch===0?0:(lo+hi)/2,J0=center-dk*c0,omega=k*Math.sqrt((1-c0*c0)/(1-p2/(J0*J0))),h=k*k/(omega*omega);
   const b2=h*dk*dk,b1=-2*h*center*dk+2*c0*b2,b0=h*center*center+(1-h)*dk*dk+2*c0*b1-c0*c0*b2;
@@ -32,7 +32,7 @@ function makeHuOpenScrew(base,balanced,pitch,cutFraction=.46){
     for(let i=0;i<4;i++)for(const s of [-1,1]){const j=jets(mid+s*half*nodes[i]);Z+=weights[i]*j.z1;V+=weights[i]*j.v1;}return [Z*half,V*half];
   }
   // Integrate both continuous primitives with all initial spline joins as nodes.
-  const breaks=[left,st+.7*B,st+.85*B,st+B,mid,2*st+B,2*st+1.15*B,2*st+1.3*B,right].sort((a,b)=>a-b);
+  const breaks=[left,st+.15*B,st+.3*B,st+.7*B,st+.85*B,st+B,mid,2*st+B,2*st+1.15*B,2*st+1.3*B,2*st+1.7*B,2*st+1.85*B,right].filter(v=>v>=left&&v<=right).sort((a,b)=>a-b);
   const xs=[breaks[0]];
   for(let i=1;i<breaks.length;i++){
     const n=Math.ceil((breaks[i]-breaks[i-1])/(.045*B));
