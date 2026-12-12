@@ -42,7 +42,7 @@
 
 [第五球的可变初形与双足](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)。.75、.25 后的八分之一步改变初度量 .084074；独网谱 .57051712、焦 1.05783645、普通足 1.04870951、硬柱 1.00825483。下一修正在该实际初度量上固定初形。
 
-[Hu 双坡的 C² 单侧特征](results/R940-the-half-opened-Hu-cylinder-forces-a-curvature-excess-on-a-causal-sector-for-every-C2-exact-isometric-ramp.md)：原初肩的真实指数开口一相有 \(R|\mathrm{II}_{\rho\rho}|>1.01630\)，凸合新初肩保持同样指数脸也有 >1.00873。[联合所有近柱相位](results/R940-all-pure-cylindrical-Hu-phases-together-bound-the-growth-of-every-convex-initial-meridian.md)还限制任何凸初子午的出生斜率。以上均为精确等距必要条件。[中时释放近脸和两缝的真场](computations/20261212-hu-two-seam-world-after-the-independent-contact-exchange.json)在共同新初度量上独网谱 .28475310、焦 1.16044676、足 1.14645349；加[九个真实刚姿](computations/20261212-hu-nine-physical-rigid-poses-and-direct-seventeen-time-tube-pricing.json)得 .28254538、1.16087851、1.14691980。紧支14步的独网焦升到1.19005，仍从九姿继续；外帽及全管待闭合。
+[实际终平脸与两条正宽肩](results/R940-an-explicit-terminal-Hu-face-and-two-positive-width-shoulders-meet-one-ppm-and-every-local-and-ordinary-foot.md)在同一凸合初度量上给整长 .8、平芯 .064、两肩各 .069 原材宽，三Gram全域 <.786 ppm，半径 .270259 的全部片内双号焦和有序弦足均 <.881。相邻整帽尚未接齐。 [指定两侧边高的精确终肩](results/R940-a-terminal-flat-Hu-face-has-an-exact-positive-width-isometric-shoulder-along-its-entire-straight-edge.md)另有全长正宽。[17真框并独核两足](results/R940-the-half-opened-Hu-cylinder-forces-a-curvature-excess-on-a-causal-sector-for-every-C2-exact-isometric-ramp.md#physical-frame-corrections-checked-on-33-times)在 33 时同格 4.34 亿有序对把焦/足降至 1.14759/1.14177，谱 .29410；安装整块精确可展中脸后[两肩局部再接](computations/20261212-hu-seventeen-fitted-true-shoulder-joins-of-the-exact-ruled-face.json)为 .29410、1.16572、1.14582。
 
 ## D cap　Bour 环面的共同度量
 
