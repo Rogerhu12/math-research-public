@@ -84,3 +84,9 @@ Take \(\psi=(1-4|z|^2)_+^2\). It and its first derivatives vanish on the boundar
       +\frac{4M^2}{R}\|H\|_2\|\psi\|_2,
 \]
 proving the second alternative and the stated consequences. No continuity of the intrinsic curvature or the active principal line enters this disk estimate.
+
+The gradient input \(U\) can also be eliminated if the same bounds \(m,M\) on \(e^u\) are known on the concentric disk of radius two. Since \(|\Delta u|\le M^2/R^2\), use the disk of radius one centered at each point of the inner disk. The derivative at the center of the harmonic extension of the boundary values has norm at most \(2\log(M/m)/\pi\), by projecting the Poisson kernel derivative onto the gradient direction and subtracting the midpoint of the boundary range. The zero-boundary Green derivative kernel at the center has absolute value \((|w|^{-1}-|w|)/(2\pi)\), of integral \(2/3\). Thus in the preceding formulas one may take
+\[
+ U=\frac{2}{\pi}\log(M/m)+\frac{2 M^2}{3R^2}.
+\]
+This last estimate needs only two-sided bounds on the conformal factor of the *unknown* saturated surface in the larger disk, as supplied by a common comparison metric and a bound on its log error.
