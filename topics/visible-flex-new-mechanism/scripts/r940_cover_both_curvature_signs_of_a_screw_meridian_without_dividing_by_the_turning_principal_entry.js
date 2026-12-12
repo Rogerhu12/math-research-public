@@ -60,6 +60,6 @@ function verifyCurvaturePolynomial(base,cfg,loBand=0,hiBand=64,maxDepth=18){
 }
 
 if(require.main===module){const b=certifyCurrentMetric(input,1024,128);if(!b.defined)throw Error('unproved frequency');
- const radius=Number(process.argv[2]||87),rows=[];for(let j=0;j<8;j++)rows.push(verifyCurvaturePolynomial(b,input,j*8,j*8+8,19,radius));
+ const radius=Number(process.argv[2]||87),denominator=Number(process.argv[3]||100),rows=[];for(let j=0;j<8;j++)rows.push(verifyCurvaturePolynomial(b,input,j*8,j*8+8,19,radius,denominator));
  if(rows.some(x=>x.failed))throw Error('incomplete curvature window');console.log(JSON.stringify(rows,null,2));}
 module.exports={verifyCurvaturePolynomial};
