@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5d744ca9c5a0ab4e626dd9a1f6fc9de0d1871a74
+最近读过的提交：550d1964a0ecc25d7a8f628d5efb5a0b957a5a0e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2544：Genuine two-place genus-one splitting at the sharp period and the exact price of the index
-
-每个大 $p$ 每一深度 $e$ 都有正比例仅 $\{p,\ell\}$ 两处无点，Jac 为原曲线、period=index=$p^{e+a}$ 达最佳，常数 Brauer 核为阶 $p^e$ 显式循环代数。给任意指数及最佳指数的精确候选占比，深度之比最终 $p^{-\delta}$。[完整证明](results/R2544-genuine-two-place-genus-one-splitting-at-the-sharp-period-and-the-exact-price-of-the-index.md)。
-
 ### R2545：Compatible critical disk rotations with arbitrarily long first tests at every ordinary prime
 
 在每个分裂 $p$ 任定有限但可任意长的首格窗口 $J_p$，把 R2369 改成窗口内先用真单位矩格、窗口外用系数差分。全局仍逐阶延拓、取开单位盘绝对正规收敛，并可仅一枚输入在删处有分母。精确前缀代价在分裂处为 $\max(e_p(\min(N,J_p)),d'_p(N))$ 减原赋值取正部。无穷解仍等价于全部保留主部无限。[完整证明](results/R2545-compatible-critical-disk-rotations-with-arbitrarily-long-first-tests-at-every-ordinary-prime.md)。
+
+### R2546：Square-root many independent complete Heegner witnesses with private ramified primes and all three local splitting types
+
+从任一赋值 $v<m$ 的完整非零种子，可保有限旧局部分歧与单位平方类，得到判别式 $\le X$ 的 $\gg\sqrt X/\log X$ 个线性不交见证，各有私有分歧素 $L\asymp\sqrt X$ 且赋值 $\le v$。由半整权系数下界、导子范数排有限平方类，再用 $U(L)-(a_L-1)V(L)$ 与 Sturm 界。亦有同一无限列上所有有限三值分裂表。[完整证明](results/R2546-square-root-many-independent-complete-heegner-witnesses-with-private-ramified-primes-and-all-three-local-splitting-types.md)。

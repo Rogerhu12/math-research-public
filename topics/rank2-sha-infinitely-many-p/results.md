@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2546（Square-root many independent complete Heegner witnesses with private ramified primes and all three local splitting types）**。从任一赋值 $v<m$ 的完整非零种子，可保有限旧局部分歧与单位平方类，得到判别式 $\le X$ 的 $\gg\sqrt X/\log X$ 个线性不交见证，各有私有分歧素 $L\asymp\sqrt X$ 且赋值 $\le v$。由半整权系数下界、导子范数排有限平方类，再用 $U(L)-(a_L-1)V(L)$ 与 Sturm 界。亦有同一无限列上所有有限三值分裂表。[完整证明](results/R2546-square-root-many-independent-complete-heegner-witnesses-with-private-ramified-primes-and-all-three-local-splitting-types.md)。
+
 - **R2545（Compatible critical disk rotations with arbitrarily long first tests at every ordinary prime）**。在每个分裂 $p$ 任定有限但可任意长的首格窗口 $J_p$，把 R2369 改成窗口内先用真单位矩格、窗口外用系数差分。全局仍逐阶延拓、取开单位盘绝对正规收敛，并可仅一枚输入在删处有分母。精确前缀代价在分裂处为 $\max(e_p(\min(N,J_p)),d'_p(N))$ 减原赋值取正部。无穷解仍等价于全部保留主部无限。[完整证明](results/R2545-compatible-critical-disk-rotations-with-arbitrarily-long-first-tests-at-every-ordinary-prime.md)。
 
 - **R2544（Genuine two-place genus-one splitting at the sharp period and the exact price of the index）**。每个大 $p$ 每一深度 $e$ 都有正比例仅 $\{p,\ell\}$ 两处无点，Jac 为原曲线、period=index=$p^{e+a}$ 达最佳，常数 Brauer 核为阶 $p^e$ 显式循环代数。给任意指数及最佳指数的精确候选占比，深度之比最终 $p^{-\delta}$。[完整证明](results/R2544-genuine-two-place-genus-one-splitting-at-the-sharp-period-and-the-exact-price-of-the-index.md)。
