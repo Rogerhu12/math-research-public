@@ -801,6 +801,13 @@ def cutoff_neumann_movie(values, grid, alpha):
                 ans+=w*field[(ix[:,0]+i)%grid,(ix[:,1]+j)%grid]
         return ans
 
+    # An upper bound for the area assigned by the sampled trial cloud to
+    # any disk: bilinear transfer and nearest query node cost two diagonals.
+    # These finite masses can be bracketed separately in physical quadrature.
+    radii=(.035,.05,.075,.1,.15)
+    extra=2*np.sqrt(2.)*(2/grid)
+    disk_masks={h:np.fft.rfft2((xx**2+yy**2<=(h+extra)**2).astype(float))
+                for h in radii}
     raw0=np.clip(values[0]['uv'],0,1)
     fields=[]
     diagnostics=[]
@@ -815,7 +822,11 @@ def cutoff_neumann_movie(values, grid, alpha):
         diff=2*(potential-reference)
         log_norm=float(np.log(values[0]['physical']@np.exp(sample(diff,raw0))))
         fields.append(diff[:grid//2+1,:grid//2+1]-log_norm)
-        diagnostics.append(dict(inverted_area=v['inverted_area'],
+        area_cloud=splat(mapped,v['physical']*v['area']/4)
+        area_fft=np.fft.rfft2(area_cloud)
+        caps={str(h):float(np.max(np.fft.irfft2(area_fft*mask,s=(grid,grid))))
+              for h,mask in disk_masks.items()}
+        diagnostics.append(dict(trial_cap_area_upper_samples=caps,inverted_area=v['inverted_area'],
                                 clipped=float(np.max(abs(mapped-v['uv']))),
                                 square_energy=v['dirichlet'].tolist(),
                                 absolute_quarter_curvature=v['absolute_curvature']))
