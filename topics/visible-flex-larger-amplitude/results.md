@@ -27,3 +27,5 @@
 - [R2834](results/R2834-a-strict-drop-on-the-unchanged-second-spatial-mesh-with-thirty-two-degree-rational-time.md) 固定中层空间与初面，在 [1/3,3/8] 把真峰从大于 37.9289 降到小于 10 ppb。由整段导数界补齐这条有理运动的嵌入。
 
 - [R2838](results/R2838-both-joint-refinements-lower-the-true-maximum-on-both-entire-peak-regions-and-their-union.md) 两处高峰区及其并集，都已证同一初面上径向、角向和时间两次联合加密各自严格降低真实最大值，并集终值小于 9.86 ppb。
+
+- [R2842](results/R2842-twelve-clocks-force-a-change-of-response-in-the-sixty-two-clock-model.md) 62 钟有限模型中，已验证仅 12 个时刻就迫使改动响应或增添初面方向。限制只适用于所存二次型。
