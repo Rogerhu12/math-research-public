@@ -49,3 +49,23 @@ For a compact time interval and one spatial ray, put \(\beta(t)=2b_t(v,v)\) and 
 extends smoothly there. If it has no zeros bounded away from zero, use \(h=0\). In a neighborhood of a simple root extended slightly beyond a temporal endpoint use the same formula. On the compact unit cosphere, where these alternatives cover with uniform bounds and unambiguous single roots, local choices of \(h,w\) can be combined with a time-independent smooth partition in the spatial ray. Lift \(h\) to \(h\,v^\flat\otimes v^\flat\) and solve the remaining two tangential symbol rows. The construction costs a temporal derivative in the scalar division. Multiple distinct roots impose equality of the values of \(r\) there; higher multiplicities also require the intervening time derivatives to vanish. Distinct branches also need a *single* physical \(H\) at operator level. For example with the exact model \((t-P)w_t+H=f_t\) and a self-adjoint \(P\), a smooth solution prescribes the diagonal spectral value of \(H\) from \(f_t\) on the spectrum. A second branch \((t-Q)\) can prescribe a different value. Scalar division at a single spatial ray does not certify equality of those requirements. Spatial-frequency dependent evaluation at \(t_*(x,\xi)\), its lower-order commutators, boundary transmission and the full infinite-dimensional global inverse are not proved by this symbol calculation.
 
 If a joint solution is constructed by a fixed reproducible convergent series, bounds on \(\sum_{j>n}\|\delta g_j\|\) define one computable limiting \(g_*\) to which every refinement can be compared. Summable corrections in \(C^0_tC^2_x\) preserve the regularity of an all-time limit. The five- and nine-pose certificates with different fitted tensors do not provide these tails or the missing time intervals.
+
+## Every positive-to-negative material route has an opposite-sign crossing for a near pair
+
+This more localized condition uses only two exact poses. Orient the normals consistently through their continuous family. On the common material surface take \(C=(b_1+b_2)/2,\ D=b_1-b_2\), with determinants and norms relative to \(g\). Then
+\[
+                  \det C=K-\tfrac14\det D .
+\]
+On a positive component the two forms have the same definite sign, hence \(C\) is definite. If \(K\le-k_0<0\) and \(\|D\|_{\rm op}<2\sqrt{k_0}\) somewhere, \(C\) is indefinite there. Every material curve from the former region to that point must encounter \(\det C=0\). At a rank-one encounter choose a positive orthonormal frame whose first vector \(v\) spans \(\ker C\). The relation \(\operatorname{cof}C:D=0\) gives \(D(v,v)=0\). Thus \(b_1(v,v)=b_2(v,v)=0\), and \(m_i=b_i(v,Jv)\) satisfy \(m_1=-m_2\) and \(m_1^2=-K\). At a rank-zero encounter the two forms are negatives of each other. The positive-component sign rule excludes \(K>0\), so again there is a common real ray. At either kind of encounter
+\[
+                  -\tfrac14\|D\|_{\rm op}^2\le K\le0 .
+\]
+Consequently if the two poses are \(O(\Delta t)\) apart in second form, a crossing sits in the \(O(\Delta t^2)\) curvature window on *each* such route. Near a regular zero level with \(|\nabla K|\) bounded below this also bounds distance to that level, locally. The intersection can be disconnected or degenerate.
+
+At a rank-one encounter, take a unit \(\xi\) with \(v=J\xi^\sharp\) and the real symbols \(q_i(p,\xi)=b_i(J\xi^\sharp,J\xi^\sharp)\). In a geodesic orthonormal frame the fiber gradients at a common root have magnitude \(2|m_i|\) and lie along \(v\), with the common orientation sign. Hence on this opposite-sign branch
+\[
+   |\{q_1,q_2\}|=4\sqrt{-K}\,|(\nabla_v C)(v,v)|
+       =\frac{4\sqrt{-K}}{|\operatorname{tr}_g C|}\,
+                        |\partial_v\det_g C| .
+\]
+The second equality differentiates the determinant at rank one. A negative intersection whose common ray crosses the average determinant level transversely gives a genuine first Poisson bracket. Tangency to that level or \(K=0\) makes the first bracket vanish. This explains why a transverse calculation on the equal-sign waist branch alone cannot settle all encounters of a near pair with positive poles and a negative belt. The exact determinant identity uses one common metric; raw approximate poses need their own numerical and interval comparisons.
