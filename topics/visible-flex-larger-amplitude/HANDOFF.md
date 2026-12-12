@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 579c856847bfee44b08818ac4cc068dfcf853ef1
+Latest README comparison: 0704bb02abde385b0243e6b8bf1852e7b648d50c
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/1e81f83064ecae2cdbda11cab4eafd5c23d596a7/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb and R2292 sharpens it to 4.33733415 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -59,3 +59,5 @@ Latest README comparison: 579c856847bfee44b08818ac4cc068dfcf853ef1
 [R2850](results/R2850-reach-on-both-rational-arcs-and-the-terminal-motion.md) 同一 B 的两条有理弧及同伦、[0,1/12] 和 [.856,1] 的整面 reach 均 >.3307。
 
 [R2854](results/R2854-both-end-slabs-on-the-new-metric.md) R2698 共同初面在 [0,7/512] 及 [.972,1] 同时满足全域误差 <.184 ppm、reach >.3307。
+
+[R2723](results/R2723-two-late-original-b-spheres-strict-whole-surface-peak-brackets.md) 原 B 的 R2707 姿态在 .972、1 的全域峰分别严格在 (1/70,1/66)、(1/85,1/82) ppb，均超过 .01 ppb。

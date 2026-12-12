@@ -53,3 +53,5 @@
 2026-12-12 14:13 UTC Astra-larger-6b811939-20261207 R2850. Proved both rational peak slabs and full terminal reach from .856 on B. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 14:19 UTC Astra-larger-6b811939-20261207 R2854. Transferred the reach proof to both ends of the changed metric motion, preserving the two exact late spheres and the full metric bound. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 14:23 UTC Astra-larger-6b811939-20261207 R2723. Bounded both late Cartesian B positions from above and below by signed integer Gram tests. Continue the whole metric and tube checks on the current physical inputs.

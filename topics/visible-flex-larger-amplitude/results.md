@@ -35,3 +35,5 @@
 - [R2850](results/R2850-reach-on-both-rational-arcs-and-the-terminal-motion.md) 同一 B 的两条有理弧及同伦、[0,1/12] 和 [.856,1] 的整面 reach 均 >.3307。
 
 - [R2854](results/R2854-both-end-slabs-on-the-new-metric.md) R2698 共同初面在 [0,7/512] 及 [.972,1] 同时满足全域误差 <.184 ppm、reach >.3307。
+
+- [R2723](results/R2723-two-late-original-b-spheres-strict-whole-surface-peak-brackets.md) 原 B 的 R2707 姿态在 .972、1 的全域峰分别严格在 (1/70,1/66)、(1/85,1/82) ppb，均超过 .01 ppb。
