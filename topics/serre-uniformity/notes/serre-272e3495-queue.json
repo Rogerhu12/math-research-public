@@ -1,0 +1,30 @@
+[
+ {
+  "slug": "R2119-a-linear-radical-bound-for-the-square-of-every-original-cartan-cluster",
+  "summary": "设 S 为原 j 的非三倍正接触和 j−1728 的奇正接触在五以上的素数积。同一二次域的全部原 Cartan 层数值之积 P 在整点满足 P²≤82944 S。任意分母时，惰性真极点 q 直接给 2P≤q+1，全部分裂时每个极点只在右端添 (q+1)/2。多个不同域有共同的按秩计因子的乘积界。",
+  "gap": "真极点大小与两组正接触的根基仍可随原点无界增长。尚须把这条界同降层后能删去的极点和真实有理点的算术联系起来。",
+  "more": "在辅助剩余特征上逐项核对保留 3、4、6 阶惯性时的共同局部型，缩短不收费极点的模 Sturm 检验。",
+  "msg": "bound the square of each Cartan cluster linearly in the additive radical"
+ },
+ {
+  "slug": "R2119-quartic-inertia-at-all-cusps-and-removal-of-every-residual-radical-loss",
+  "summary": "对四次惯性的剩余主系列，在全部尖点将单位频率与高阶频率分开。前者对每个二次扭完全相同，后者的符号由两条实际整迹承担。因此若所有真极点在所选域均分裂，多域乘积界右端可删去 B 的全部附加因子。整点有 P²≤82944 S·4^{d−1}。",
+  "gap": "对于多域在不同真极点有不同惰性符号的情形，还须对其采用不同的降层特征并保持公用的局部展开。",
+  "more": "将这一局部计算施于降层新形式，保留所有实际层数的同时分担，改进与极点无关的乘积估计。",
+  "msg": "remove all quartic-inertia losses in the simultaneous radical bound by a local Fourier calculation"
+ },
+ {
+  "slug": "R2119-linear-in-the-additive-radical-after-level-lowering-with-arbitrary-original-poles",
+  "summary": "辅助特征 r≥5 降层后，符号纤维上的原层乘积严格小于 20736 S c_r ∏(q+1)，只计 r 不整除其深度的真极点，r 不整除 S 时 c_r=1，否则 c_r=r+1。若用另一实际异常特征，所有真极点均免费。多个域有好辅助特征时得到全乘积 O(S²)，单域在 13 或 17 无极点余项时有 O(S)。",
+  "gap": "仍可能只有一个异常域，而且每个可用的辅助特征均留下很大的极点。要比较惯性带来的损失与真实曲线的分母或增加可用的无极点特征。",
+  "more": "研究异常辅助特征本身是正接触素数时的权重变化，以及能否从解析零点密度约束单个剩余族。",
+  "msg": "lower the simultaneous residual Sturm bound to a single additive radical for arbitrary poles"
+ },
+ {
+  "slug": "R2119-an-unconditional-sparse-set-of-levels-for-moving-curves-of-superpolynomial-radical",
+  "summary": "令 L=log X，L≤B≤L^{3/2}/log L。对 X 至 2X 的实际异常素数，允许逐个重新选择原曲线、Cartan 域和全部极点，若正接触素数与真极点的总根基≤exp B，则这样的素数只有 O(X exp(−c L²/B)) 个。特别每个固定幂次界都有幂节省。用三次与一次 L 函数两种不同宽度的零点密度界。",
+  "gap": "这是异常素数的稀疏估计，仍然允许一列任意稀疏的反例，也没有覆盖根基过大者。",
+  "more": "对小于固定幂的原二次域判别式，用 Burgess 及筛法给惰性素数的调和质量下界，消除稀疏二次域的例外。",
+  "msg": "prove a uniform power saving for moving exceptional levels up to superpolynomial radical"
+ }
+]
