@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2625：One inert conductor with split variables realizes every primitive finite Selmer vector at both study types
-
-两型充分大 $p$、任意 $m$，同一惯性 $q$ 加 $s_p(s_p+1)/2$ 个正则分裂处，一条实际单惯性点轨道的不同 $p^m$ 次循环投影在饱和核逐个实现原 $\operatorname{Sel}_{p^m}$ 全部原始向量。每条所选轴全谱，实范数核主部恰 $(\mathbf Z/p^m)^{s_p}$，单槽指数长度 $ms_p/2$，同一轴所有下层相容。也可预先固定检测一条原行的 $q$，在严格子群得到指数 $m(s_p-2)/2$。[完整证明](results/R2625-one-inert-conductor-with-split-variables-realizes-every-primitive-finite-selmer-vector-at-both-study-types.md)。
-
 ### R2626：Eight ninths of growing cubic radical packets vanish at the actual study prime of a fixed rank-two Fermat curve
 
 固定秩二费马曲线 $C_{65}$，密度 $1/81$ 类中相对密度一处可取无界多三次根，$N=65p^b\prod q_i^{a_i},A=\sum a_i$，所有 $(A,b)\ne0$ 标记全 $\mathrm{Sel}_3=0$、解析秩零、研究 $\mathrm{Sel}_{p^\infty}/K=0$。其余全 $\mathrm{Sel}_3$ 维数恰二。整研究群与通常主部由三次根域精确下降至度九下域，单辅助时与原 $K$ 同且点群不增。[完整证明](results/R2626-eight-ninths-of-growing-cubic-radical-packets-vanish-at-the-actual-study-prime-of-a-fixed-rank-two-fermat-curve.md)。
+
+### R2627：Unconditional faithful class-free old characters with any prescribed fixed part of the original CM character at every first wild angle
+
+固定普通 $p$ 与 $(d,p)=1$，在指定无限外素进程中至少 $\ell^{1/\varphi(d)-o(1)}$ 个忠实旧 $\theta^j$ 在 $H_d$ 精确保留原 $\theta$，每个非平凡第一层角的通常 $\ell$ 类群同时为零。$d=1,2$ 近线性多，$d=6$ 可留住原六次标记。[完整证明](results/R2627-unconditional-faithful-class-free-old-characters-with-any-prescribed-fixed-part-of-the-original-cm-character-at-every-first-wild-angle.md)。
