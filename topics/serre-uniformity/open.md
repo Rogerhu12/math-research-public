@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-arbitrary-division-at-one-shallow-prime-with-the-required-wild-field**](results/R2119-arbitrary-division-at-one-shallow-prime-with-the-required-wild-field.md) 已证明。固定实际温和商后，对分裂与惰性两型各有正密度的单个浅导子使满标记迹被任意预定 p 次幂整除。若 p 不除类数，还能同时实现指定 p 处野特征与该浅处分歧的二面体扩张。故仅用低层整除及这些域条件不能去掉浅极点。
+
+这不实现有理椭圆曲线。仍须利用高层的野特征本身、实际提升矩阵或真实极点的其他条件，整点的最大阶也未被这个构造处理。 在高层上检验主除子与浅导子分歧，另查整点的椭圆接触条件。
+
 [**R2119-a-full-level-division-test-with-the-actual-shallow-euler-factors**](results/R2119-a-full-level-division-test-with-the-actual-shallow-euler-factors.md) 已证明。首个双倍层的野投影全消失，强制原层满标记迹扣尖点后在实际温和域上可被 p 整除。浅极点恰给出算子 T_q−1−χ_K(q)，没有未知的类群平移。推到原正规化子，整 j 时得到最大阶复乘迹在有理点群上的整除性。
 
 单用 q≡χ_K(q) mod p 及分裂极点在温和域分裂，可能让整除算子本身在模 p 时消失。整点需直接检验最大阶迹。 检验哪些低层整除性被局部条件自动满足，并回到高层主除子的野分歧。
