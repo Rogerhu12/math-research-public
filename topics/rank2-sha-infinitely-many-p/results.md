@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2609（The exact minimum and the law of the first nonzero single inert trace on the original curve）**。各充分大 $p$，$s_p=2k$。任意单惯性 $q\equiv-1\bmod120p$ 的真实 $E_{225}$ 迹旋转含量至少 $k-1$，达到下界的精确比例 $(1-p^{-1})(1-p^{-2k})\prod_{i=1}^{k-1}(1-p^{-2i-1})$，有限多 $p$ 独立。取等时实范数核主部恰 $(\mathbf Z/p)^{s_p-2}$，真实迹饱和首线在整个原 Selmer 射影空间均匀。若 $k<p$，原 $k$ 次二项式导数本身给该线，低次全零。[完整证明](results/R2609-the-exact-minimum-and-the-law-of-the-first-nonzero-single-inert-trace-on-the-original-curve.md)。
+
 - **R2608（Arbitrary abelian markings and disjoint supporting prime sets for genuine two-source centers）**。给有限阿贝尔 $M/K$ 及固定 $s$，两型大 $p$ 的每个 $e>d$ 有 $s$ 对互不交支撑素数集，均在 $M,E[p^{2e}]$ 全裂，真实带权中心阶至少 $p^{e-d}$。另有单一 adelic 对在 $G_{K^{ab}}$ 的中心交换子同时给各 $d_p$，所有经阿贝尔塔作用的原一阶上同调类及 Taylor 系数皆消于此中心。[完整证明](results/R2608-arbitrary-abelian-markings-and-disjoint-supporting-prime-sets-for-genuine-two-source-centers.md)。
 
 - **R2607（Integral Mordell–Weil stabilization at the first ordinary anticyclotomic layer and a gap for every exterior Selmer corank）**。充分大普通 $p$，原 $E_{225}$ 在反圆分全塔的点群等于第一层，任一素数的离散 Selmer 与通常群的最大可除部分在各有限高层相同。若第一层原轨消失，各奇辅助 $\ell$（含 $p$）的反射域新 Selmer 余秩至少 $2(p-1)$，在 $K_1$ 上加倍，$\ell=2$ 界折半。[完整证明](results/R2607-integral-mordell-weil-stabilization-at-the-first-ordinary-anticyclotomic-layer-and-a-gap-for-every-exterior-selmer-corank.md)。
