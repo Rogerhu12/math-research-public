@@ -100,7 +100,10 @@ class Nodes:
         self.radial=1.-v[:,None]
         base=(np.arange(st["az"])+st["shift"])/st["az"]
         extra=np.r_[0.,np.asarray(st.get("witness",[.031,.082,.145,.197,.251,.345,.402]))]
-        self.phi=phi=np.linspace(0.,np.pi/2,st["az"]+1)
+        angle_index=np.unique(np.concatenate([np.arange(m+1,dtype=np.int64)*(5040//m) for m in cfg["anchors"]]))
+        assert all(5040%m==0 for m in cfg["anchors"]) and np.all(angle_index+angle_index[::-1]==5040)
+        self.phi=phi=angle_index*(np.pi/10080.)
+        phi[-1]=np.pi/2
         self.mark_count=1
         q=np.polynomial.Polynomial
         e=q([1.,0.,0.,-10.,15.,-6.]);f=q([0.,1.,0.,-6.,8.,-3.])
@@ -192,7 +195,7 @@ class Image:
         M=N.M
         self.nm=M+1+(M//2+1) if self.center else 3*(M+1)
         self.h=np.r_[np.arange(N.ns),N.ns+np.r_[np.arange(1,N.nw,2),N.nw]] if self.center else np.arange(N.nh)
-        if self.id==9:self.h=self.h[self.h!=N.ns]
+        if not self.center and not self.end:self.h=self.h[self.h!=N.ns]
         self.nh=len(self.h);self.dim=self.nh+self.nm*N.p
         self.waves=np.zeros((6,3,self.nm,len(N.phi)))
         for k,(_,j) in enumerate(N.pairs):
@@ -493,25 +496,24 @@ def one_apply(maps,x,shape):
     return np.asarray([[U@(P@x).reshape(U.shape[1],V.shape[1])@V.T for U,V,P in W] for W in maps])
 
 class Dual:
-    def __init__(self,old,grid,training,center=False):
+    def __init__(self,old,grid,training):
         self.N=N=old.N
         self.X=old.base[0]
         self.target=gram(self.X)
         self.initial=old.base[1:]
         self.sizes=old.sizes
-        self.n=old.dims[int(not center)];self.shape=old.geometry
+        self.n=old.dims[1];self.shape=old.geometry
         self.mult=create(N,self.X)
         if training:
-            old.ids=[18 if center else 0];self.maps=maps=old.basis(grid,True)[0]
-        else:self.maps=old.maps[int(not center)]
+            old.ids=[0];self.maps=maps=old.basis(grid,True)[0]
+        else:self.maps=old.maps[1]
         if not training:return
         R=0.
         for j,w in enumerate([.0003,1.,1.,.000013,.000024,.000013]):
             for P in maps[j]:R=R+w*(P.T@P)
         self.reg=R
         mark=maps[0][0][0]-maps[0][1][len(N.phi)-1]
-        self.mark=mark
-        self.Hmark=1.*(mark.T@mark)
+        self.Hmark=100*(mark.T@mark)
     def apply(self,x):return one_apply(self.maps,x,self.shape)
     def price(self,i,F):
         d=self.N.residual(self.X,F,i==0,False,True)
@@ -534,16 +536,16 @@ class Dual:
             hit=dot(Y[0],Y[0])>1.4926**2
             if hit.any():
                 D=sum(P[hit.ravel()].multiply(u[hit,None]) for P,u in zip(maps[0],Y[0]))
-                H+=.002*(D.T@D)
+                H+=.007*(D.T@D)
         F,A,B,C,D,E=Y
         a,b,c=dot(A,A),dot(A,B),dot(B,B)
         det=a*c-b*b;R=self.N.cfg["R"]
         N=cross(B,A)/np.sqrt(det)
         l,m,n,kh,kl=pencil((a,b,c),[-R*dot(N,t) for t in [C,D,E]])
         foci=[];grad=[]
-        w=.0053
+        w=.00086
         for sign,J in [(1.,kh),(-1.,kl)]:
-            hit=sign*J>.92
+            hit=sign*J>.951
             if not hit.any():continue
             hh=hit.ravel()
             theta=.5*np.arctan2(np.sqrt(2.)*m[hit],(l-n)[hit])
@@ -564,33 +566,6 @@ class Dual:
             mat.eliminate_zeros()
             foci.append(w*sign*J[hit])
             grad.append(mat)
-        radial=np.broadcast_to(self.N.radial,a.shape)
-        floor=A[2]/radial
-        hit=floor<.065
-        if hit.any():
-            wa=.00069
-            grad.append(maps[1][2][hit.ravel()].multiply((-wa/radial[hit])[:,None]).tocsr())
-            foci.append(w*.9921+wa*(.0305-floor[hit]))
-        cyl=(dot(F[:2],N[:2])-R*dot(N[:2],N[:2]))/radial**2
-        hit=cyl<.105
-        if hit.any():
-            wc=.00053
-            h=hit.ravel();r2=radial[hit]**2
-            Z=F[:,hit]-2*R*N[:,hit];Z[2]=0.
-            I=dot(Z,A[:,hit]);J=dot(Z,B[:,hit])
-            x=(c[hit]*I-b[hit]*J)/det[hit];y=(a[hit]*J-b[hit]*I)/det[hit]
-            nn=N[:,hit];t=nn.copy();t[2]=0.
-            vals=[t,-x*nn,-y*nn]
-            grad.append(sum(P[h].multiply((-wc*u/r2)[:,None]) for row,matrix in zip(vals,maps[:3]) for u,P in zip(row,matrix)).tocsr())
-            foci.append(w*.9921+wc*(.060-cyl[hit]))
-        if i==0:
-            grad.append(-.8*self.mark)
-            foci.append(np.array([.8*(.89650-(F[0,0,0]-F[1,0,-1]))+w*.9934]))
-            radius=np.sqrt(dot(F,F))
-            hit=radius>1.49350
-            if hit.any():
-                grad.append(sum(P[hit.ravel()].multiply((.24*t[hit]/radius[hit])[:,None]) for P,t in zip(maps[0],F)).tocsr())
-                foci.append(.24*(radius[hit]-1.493787)+w*.993)
         if grad:
             W=sp.vstack(grad,format='csr')
             k0=np.concatenate(foci)
@@ -598,8 +573,8 @@ class Dual:
         else:W=sp.csr_matrix((0,self.n));k0=np.zeros(0)
         return H,v,err(U,V),W,k0,w
     def bound(self,i,q):
-        return (q['focus'][0]<.99961 and q['height'][0]<-.016 and q['cylinder'][0]<-.036
-            and (i or (q["radius"][0]<1.49382 and q["gap"]>.6*q['radius'][0]+.000052)))
+        return (q['focus'][0]<.99945 and q['height'][0]<-.029 and q['cylinder'][0]<-.061
+            and (i or (q["radius"][0]<1.493145 and q["gap"]>.89633)))
 def flip_e(E):
     W=E[:,:,::-1].copy()
     W[1]*=-1.
@@ -607,38 +582,29 @@ def flip_e(E):
 def normop(E):
     a,b,c=E
     return .5*(abs(a+c)+np.sqrt((a-c)**2+2.*b*b))
-def unified(vals):
-    B=sum(vals[:-1])+.5*vals[-1]
-    return (B+flip_e(B))/(2*len(vals)-1)
-def center_field(vals,n):
-    c=unified(vals)
-    best=c.copy()
-    bound=np.maximum.reduce([normop(w-c) for w in vals])
-    bound=np.maximum(bound,bound[:,::-1])
+def unified(x,y):
+    return (x+flip_e(x)+y+flip_e(y))*.2
+def center_field(x,y,n,goal=1.e-6):
+    # In the whitened central frame. Reflection preserves the
+    # triangular orthogonalizer with the sign of its shear reversed.
+    base=x+flip_e(x)+y+flip_e(y)
+    c=base*.2
     for j in range(n):
-        diff=[w-c for w in vals]
-        v=np.maximum.reduce([normop(q) for q in diff])
-        v=np.maximum(v,v[:,::-1])
-        use=v<bound
-        np.copyto(best,c,where=use)
-        bound=np.minimum(bound,v)
-        threshold=(.74+.235*(1.-.703**j))*v
-        q=[z-project(z,threshold) for z in diff]
-        w=[(normop(d)>threshold).astype(float) for d in diff]
-        d=unified(q)
-        weight=sum(w[:-1])+.5*w[-1]
-        weight=(weight+weight[:,::-1])/(2*len(vals)-1)
-        c+=.92*d/np.maximum(weight,1.e-14)
-    return best
+        P=project(x-c,goal)
+        Q=project(y-c,goal)
+        c=.2*(base-P-flip_e(P)-Q-flip_e(Q)-project(-c,goal))
+    return c
+def quality(x,y,c):
+    values=[normop(c),normop(x-c),normop(y-c)]
+    return max(float(q.max()) for q in values)/(1.-float(values[0].max()))
 def evaluate(D,Y,steps=8,log_info=False):
     old=[D.price(i,v) for i,v in enumerate(Y)]
-    A=[err(*whiten(v,D.mult)) for v in Y]
-    c=center_field(A,steps)
-    def price(c):return max(float(normop(x-c).max()) for x in A)/(1.-float(normop(c).max()))
-    bound=price(c)
+    x,y=[err(*whiten(v,D.mult)) for v in Y]
+    c=center_field(x,y,steps)
+    bound=quality(x,y,c)
     good=all(D.bound(i,q) for i,q in enumerate(old))
     if log_info:
-        group=A+[flip_e(x) for x in A[:-1]]
+        group=[x,flip_e(x),y,flip_e(y),np.zeros_like(x)]
         lb=0.
         for j in range(1,len(group)):
             for i in range(j):
@@ -646,9 +612,14 @@ def evaluate(D,Y,steps=8,log_info=False):
                 if ratio.max()>lb:
                     u,v=np.unravel_index(np.argmax(ratio),ratio.shape)
                     lb=float(ratio[u,v]);pair=[i,j,float(D.N.v[u]),float(D.N.phi[v])]
-        log("CENTER_EVAL",active=pair,lower=lb,old=old,bound=bound,mean=price(unified(A)),center_shift=float(normop(A[-1]).max()),steps=steps,
-            ref=float(normop(c).max()),sites=int(np.prod(c.shape[1:])),good=good,seconds=time.monotonic()-started,memory=memory())
-    return bound if good else np.inf
+        log("CENTER_EVAL",active=pair,lower=lb,old=old,bound=bound,mean=quality(x,y,unified(x,y)),steps=steps,
+            ref=float(normop(c).max()),sites=int(np.prod(x.shape[1:])),good=good,seconds=time.monotonic()-started,memory=memory())
+    # Keep the reconstruction valid even if the enriched grid reveals
+    # an initially missed focal exclusion. The log records feasibility separately.
+    extra=max(max(0.,q['focus'][0]-.99918) for q in old)
+    if old[0]['radius'][0]>=1.49320 or old[0]['gap']<.89625:return np.inf
+    if any(q['height'][0]>=-.016 or q['cylinder'][0]>=-.032 for q in old):return np.inf
+    return bound+.00096*extra
 
 class Local:
     def __init__(self,D,i,Y,mu):
@@ -672,11 +643,10 @@ class Local:
         a,b=whiten(D.apply(self.d),D.mult)
         return self.work(-self.adj(quad(a,b)))
 
-def propose(train,central,Y,mu,goal,cycles,guard):
-    bases=[train]*(len(Y)-1)+[central]
-    rows=[Local(D,i,F,mu) for i,(D,F) in enumerate(zip(bases,Y))]
-    y=unified([r.e for r in rows])
-    vals=[y.copy() for q in rows]
+def propose(train,Y,mu,goal,cycles,guard):
+    rows=[Local(train,i,F,mu) for i,F in enumerate(Y)]
+    y=unified(rows[0].e,rows[1].e)
+    vals=[y.copy() for q in range(3)]
     gamma=1.62
     for z in range(cycles):
         move=[]
@@ -685,13 +655,83 @@ def propose(train,central,Y,mu,goal,cycles,guard):
             shift=.5*(d-project(d,goal))
             move.append(vals[j]+shift)
             row.step(row.z-shift,guard,gamma)
+        # Central independent variable is only a copy of the
+        # common tensor. Its physical surface remains fixed.
+        move.append(project(vals[2],goal))
         r=[2*a-b for a,b in zip(move,vals)]
-        c=unified(r)
+        c=unified(r[0],r[1])+.1*(r[2]+flip_e(r[2]))
         for v,m in zip(vals,move):v+=gamma*(c-m)
         if z in [0,cycles-1]:
             log("CONSENSUS",at=z,goal=goal,maxdual=max(float(abs(p.z).max()) for p in rows),
                 norm=float(normop(c).max()),memory=memory(),seconds=time.monotonic()-started)
-    return [row.d for row in rows],[row.lift(D) for row,D in zip(rows,bases)]
+    return [row.d for row in rows],[row.lift(train) for row in rows]
+
+
+def marks(check,Y,cfg,clock):
+    # One pair comprises azimuth j and its exchanged material azimuth.
+    v,w=check.shape
+    x,y=[err(*whiten(p,check.mult)) for p in Y]
+    center=center_field(x,y,7)
+    value=np.maximum.reduce([normop(x-center),normop(y-center),normop(center)])
+    pressure=np.zeros_like(value)
+    for P in Y:
+        _,A,B,C,D,E=P
+        a,b,c=dot(A,A),dot(A,B),dot(B,B)
+        N=cross(B,A)/np.sqrt(a*c-b*b)
+        _,_,_,hi,lo=pencil((a,b,c),[-cfg["R"]*dot(N,t) for t in (C,D,E)])
+        pressure=np.maximum(pressure,np.maximum(hi,-lo))
+    half=(w+1)//2
+    def pair(p):return np.maximum(p,p[:,::-1])[:,:half].ravel()
+    V=pair(value);F=pair(pressure)
+    def top(z,n):return np.argpartition(z,-n)[-n:]
+    select=cfg['select']
+    rng=np.random.default_rng(1221+clock)
+    # Uniform strata in the whole rectangular index range.
+    size=cfg["strata"]
+    spread=((np.arange(size)+rng.random(size))*len(V)/size).astype(np.int64)
+    indices=np.unique(np.r_[0,spread,top(F,select//3),top(V,select)])
+    a,b=np.divmod(indices,half)
+    i=np.stack((a,a),axis=1);j=np.stack((b,w-1-b),axis=1)
+    log("ENRICH",cycle=clock,sites=int(i.size),maximal=float(V.max()),focus=float(F.max()),seconds=time.monotonic()-started)
+    return i,j
+
+def compact(P):
+    ind=np.argsort(-np.abs(P),axis=1)[:,:4]
+    wt=np.take_along_axis(P,ind,axis=1)
+    assert abs(np.sum(P*P)-np.sum(wt*wt))<2.e-12*(1+np.sum(P*P))
+    return ind,wt
+
+def sampled(check,Y,i,j):
+    import copy
+    z=copy.copy(check)
+    z.shape=i.shape
+    z.maps=[]
+    for jets in check.maps:
+        U,V,_=jets[0]
+        si,x=compact(U);sj,y=compact(V)
+        u=i.ravel();v=j.ravel();N=len(u)
+        index=(si[u,:,None]*V.shape[1]+sj[v,None,:]).reshape(-1)
+        val=(x[u,:,None]*y[v,None,:]).reshape(-1)
+        B=sp.csr_matrix((val,index,np.arange(0,16*N+1,16)),shape=(N,U.shape[1]*V.shape[1]))
+        B.eliminate_zeros()
+        maps=[]
+        for _,_,M in jets:
+            F=(B@M).tocsr();F.eliminate_zeros();F.sort_indices();maps.append(F)
+        z.maps.append(maps)
+    z.mult=tuple(f[i,j] for f in check.mult)
+    R=0.
+    for a,c in enumerate([.0003,1.,1.,.000013,.000024,.000013]):
+        for M in z.maps[a]:R=R+c*(M.T@M)
+    z.reg=R
+    P=z.maps[0]
+    mark=P[0][0]-P[1][1]
+    z.Hmark=100*(mark.T@mark)
+    T=[F[:,:,i,j] for F in Y]
+    v0=np.random.default_rng(54).normal(size=check.n)*1.e-7
+    diff=float(np.max(np.abs(z.apply(v0)-check.apply(v0)[:,:,i,j])))
+    assert diff<1.e-10
+    log("MAP_TEST",error=diff,memory=memory(),seconds=time.monotonic()-started)
+    return z,T
 
 def main():
     global started
@@ -711,29 +751,26 @@ def main():
         grid=dict(knots=knots,angular=st["angular"])
         sites=sorted(set(knots+[v for gg,_ in history for v in gg['knots']]))
         test=Sheet(cfg,parent,grid,dict(sites=sites,az=cfg['full'],off=cfg["check"]["off"]),history,False)
-        fit=Sheet(cfg,parent,grid,dict(sites=sites,az=st["az"],off=st["off"]),history,False)
-        x=np.zeros(fit.count)
-        log("PATCH_INPUT",level=j,variables=len(x),train=fit.audit(x),check=test.audit(x),seconds=time.monotonic()-started)
-        train=Dual(fit,grid,True);check=Dual(test,grid,False)
-        TC=Dual(fit,grid,True,True);XC=Dual(test,grid,False,True)
-        n=fit.count
-        def position(D,x):
-            C=TC if D is train else XC
-            return [X+D.apply(x[fit.sizes[i+1]:fit.sizes[i+2]]) for i,X in enumerate(D.initial)]+[C.X+C.apply(x[:fit.sizes[1]])]
-        Y=position(train,x);T=position(check,x)
+        x=np.zeros(test.count)
+        check=Dual(test,grid,False)
+        log("PATCH_INPUT",level=j,variables=len(x),check=test.audit(x),seconds=time.monotonic()-started)
+        def position(x):
+            return [X+check.apply(x[test.sizes[i+1]:test.sizes[i+2]]) for i,X in enumerate(check.initial)]
+        T=position(x)
         hi=evaluate(check,T,8,True)
-        log("CONSENSUS_START",n=n,train=evaluate(train,Y),peak=hi)
+        log("CONSENSUS_START",n=check.n,peak=hi)
         assert np.isfinite(hi)
         for cycle,(mu,ratio,nsteps) in enumerate(cfg["schedule"]):
-            a,b=propose(train,TC,Y,mu,ratio*hi,nsteps,st["guard"])
-            push=np.concatenate(a[-1:]+a[:-1]);lift=np.concatenate(b[-1:]+b[:-1])
+            I,J=marks(check,T,cfg,cycle)
+            train,Y=sampled(check,T,I,J)
+            a,b=propose(train,Y,mu,ratio*hi,nsteps,st["guard"])
+            del train,Y
+            push=np.r_[np.zeros(test.sizes[1]),*a];lift=np.r_[np.zeros(test.sizes[1]),*b]
             rate=hi;winner=None
             for r in [1.,.67,.4,.23,.14,.079,.037,.017,.008]:
                 v=x+r*push+r*r*lift
-                cost1=evaluate(train,position(train,v))
-                if not np.isfinite(cost1) or cost1>1.055*rate:continue
-                cost2=evaluate(check,position(check,v))
-                log("CENTER_LINE",cycle=cycle,scale=r,value=cost2,train=cost1)
+                cost2=evaluate(check,position(v))
+                log("CENTER_LINE",cycle=cycle,scale=r,value=cost2)
                 if cost2<rate:
                     rate=cost2
                     winner=v,r
@@ -743,14 +780,14 @@ def main():
                 log("CENTER_REJECT",cycle=cycle,peak=hi)
                 continue
             x,alpha=winner
-            Y=position(train,x);T=position(check,x)
+            T=position(x)
             hi=evaluate(check,T,8,True)
             log("CENTER_GO",cycle=cycle,peak=hi,alpha=alpha,seconds=time.monotonic()-started)
-        log('MOVING_CENTER',amount=float(np.linalg.norm(x[:fit.sizes[1]])))
+        assert np.all(x[:test.sizes[1]]==0.)
         history.append((grid,x))
         dst=out/f"local-{j}.npz"
         np.savez_compressed(dst,**{f"level{k}":b for k,(g,b) in enumerate(history)})
-        for q in [0,14,33]:
+        for q in [0,21,60]:
             evaluate(check,T,q,True)
         log("COUPLED_END",level=j,peak=hi,sha=hashlib.sha256(dst.read_bytes()).hexdigest(),
             seconds=time.monotonic()-started,memory=memory())
