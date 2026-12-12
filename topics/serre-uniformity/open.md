@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-squares-in-the-actual-dihedral-class-numbers-and-angular-unit-indices**](results/R2119-squares-in-the-actual-dihedral-class-numbers-and-angular-unit-indices.md) 已证明。所有精确阶类数商均为整数，唯一可能分母是未分歧三次层的 3。D>4 且奇 d>3 整除 p+1 时，精确阶类数商和单位指数商都是完全平方，给出反射子域中的平方根及三次层的精确修正。
+
+反射公式仍允许大小相容的整数平方。还需从同一个旋转群的整表示中提取层间限制和实际全局上界。 求出反射子域在所有 ℓ 幂层的类群秩函数，并继续联立坐标差的两个局部读数。
+
 [**R2119-the-paired-class-groups-of-the-actual-tame-anticyclotomic-tower**](results/R2119-the-paired-class-groups-of-the-actual-tame-anticyclotomic-tower.md) 已证明。对每个 ℓ≥5、ℓ^a∣p+1，实际反圆分塔全部 ℓ 类群由同一反演不变方阵给出。设原域 K 的 ℓ 秩为 r，反射固定子域的类数每层至少新增 ℓ^r 因子，首层 ℓ 秩至少 r。
 
 增长仍取决于原 K 的类群，尤其允许 r=0。需把整层的反射固定类群和单位指数的关系同时读出。 确定反射两侧的整模及每层秩，比较所有奇阶的单位指数和类数平方公式。
