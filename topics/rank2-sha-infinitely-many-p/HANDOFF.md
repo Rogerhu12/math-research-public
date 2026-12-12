@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：73f7fa88f701e31183bf6217ce63f1afdb26e67d
+最近读过的提交：0aafaec664ba322482854dee1655c2442bac43a9
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,6 @@
 
 ## 新增数学结论
 
-### R2256：A forced cubic class above a vanishing cubic block and its single elliptic unit
-
-充分大且在 $K(E[20])$ 完全分裂的 $p$ 上，基域平方与立方特征消失。未分歧线上二次与三次理想层差至多一，由一条椭圆单位的歧义类决定。非零 $\Sha[p]$ 强迫某条线有新三次普通类。[完整证明](results/R2256-a-forced-cubic-class-above-a-vanishing-cubic-block-and-its-single-elliptic-unit.md)。
-
 ### R2257：The orbit coefficients of every primitive original mark have full-sized support and large energy near the top conductor
 
 在全谱双循环域，任一本原标记的有理轨道表达都须用正比例的共轭。限 $p$ 幂分母时最小 $\ell^1$ 和 $\ell^2$ 代价分别为 $|G|p^b$、$\sqrt{|G|}p^b$ 量级，近顶导子上已有大谱能量。[完整证明](results/R2257-the-orbit-coefficients-of-every-primitive-original-mark-have-full-sized-support-and-large-energy-near-the-top-conductor.md)。
@@ -42,3 +38,7 @@
 ### R2258：The sharp cubic bound for how many cyclic fields kill one usual class
 
 任一原可除群的阶 $p^b$ 类，在轴深 $b+w$ 的三对角双循环族中，至多被 $p^{b+w}\rho_3(b)$ 个满阶子域消去。精确上界由分裂三次式的根数给出，任意正余秩均能达到，全部命中域的补扩张可同时无分歧。[完整证明](results/R2258-the-sharp-cubic-bound-for-how-many-cyclic-fields-kill-one-usual-class.md)。
+
+### R2259：Almost periodic support of the original Taylor moments and an effective upper bound on a missing interval
+
+真主测度矩的正支撑是模 $p-1$ 的非空余类并，截至 $X$ 只遗漏 $O_p(1+\log^*X)$ 项。倒数 Hankel 每单位大小的深度斜率趋于 $d_p-1$。用首样本及分层整值多项式给出无未知局部常数的后继矩界。[完整证明](results/R2259-almost-periodic-support-of-the-original-taylor-moments-and-an-effective-upper-bound-on-a-missing-interval.md)。
