@@ -1,68 +1,8 @@
 # 尚未完成的 Serre 一致性问题
 
-[**R2119-flatness-at-the-cutoff-of-a-logarithmic-limit-with-a-prime-gap**](results/R2119-flatness-at-the-cutoff-of-a-logarithmic-limit-with-a-prime-gap.md) 已证明。若正卷积极限的素数密度在 2 右邻域消失，则光滑的初段理想密度在 1 处必须与常数 1 各阶相切。此结论允许素数支集趋近 0 且原子质量为零。原子质量正时仅需有界变差就有左极限为 1。因而解析初段不允许该空隙。
+[**R2119-a-half-level-bound-at-every-supersingular-product-with-unequal-swapped-valuations**](results/R2119-a-half-level-bound-at-every-supersingular-product-with-unequal-swapped-valuations.md) 已证明。所有潜在好超奇异匹配的可分解纤维在 q>3 时都满足 q<p/2，允许非二次好约化扩张。任一 Frobenius 提升在几何纤维上给出平方为 −q 的自同态。正号下甚至无须不等赋值，只要可分解就有 q<2p。负号且三因子交换时，用两个法方向被同时交换排除大 q。
 
-真实反序列给出的极限尚无初段解析性。即使各阶相切也可能有光滑非解析初段，需处理粗糙测度以及无穷阶相切。 考查除单一正卷积方程外的乘性约束和极限正性。同时继续收紧匹配分解纤维的素数范围。
-
-[**R2119-unequal-swapped-theta-valuations-on-ordinary-products**](results/R2119-unequal-swapped-theta-valuations-on-ordinary-products.md) 已证明。在普通可分解好纤维上，自由标记若消失则恰有四个，判别式偶、阶指数奇，并由二挠幂零方向给出。交换比值赋值非零时，椭圆曲线乘不可分解曲面的情形必在双切域全分裂。三椭圆因子情形必有 2p=e²L+|Δ|k²，e,k 奇且 q 整除 L/2，故 q<p。
-
-三因子结论用同一原椭圆曲线的 Serre–Tate 参数及两个混合方向，未把 q 整除 L/2 断定为充分。大素数的普通匹配只能在整个双切域全分裂。 用几何 Frobenius 对三因子的置换及法余切方向，把不等赋值约束扩充到超奇异和非二次潜在好约化。
-
-[**R2119-residual-multiplicative-rank-of-the-swapped-theta-ratios**](results/R2119-residual-multiplicative-rank-of-the-swapped-theta-ratios.md) 已证明。若无穷处占固定正比例高度，或固定正比例分母高度落在 s 个极点，自由标记比值在次数至多十二的原双切域内模 p 次幂的秩（后一情形加 s）至少 p^{1/2−o(1)}。故原域 p 类群或赋值不被 p 整除的素数匹配至少有相应大小。纯交换存在时只需类群负部。
-
-此处 p 类群是固定一次异常对的低次域类群，但该域仍随曲线变化。剩余匹配要求赋值模 p 非零，仍需控制可分解及超椭圆支持。 改用二挠标记的几何消失判据和形变的首项限制哪些分解纤维能有不等赋值。另查许多分裂极点的不同 p 次根剩余相位。
-
-[**R2119-frobenius-fixed-projections-and-the-supersingular-product-test**](results/R2119-frobenius-fixed-projections-and-the-supersingular-product-test.md) 已证明。q>3、q≠p 且原 E 或共同二次扭在 q 好超奇异时，若 q 在 K 分裂，主极化可分解有完全的二次阶表示判据，阶为 Frobenius 中心化子，特别 q≤p²/r。q 惰性时，要么 q<2p 且有独立投影行，要么有反交换 Frobenius 的带标记迹零自同态和相应四元数局部符号限制。后者也足以构造分解。
-
-惰性素数可以任意大，反交换的 CM 特化仍可能实现。需利用交换比值的赋值确实不同来排除更多乘积情形。 检查强制匹配中两个标记在同一可分解位置的实际交点重数。另将交换比值乘法独立性提升到模 p。
-
-[**R2119-an-exact-criterion-for-every-ordinary-product-in-the-marked-threefold**](results/R2119-an-exact-criterion-for-every-ordinary-product-in-the-marked-threefold.md) 已证明。任意普通潜在好约化 q∤2p，极化可分解当且仅当 CM 阶模 p 等于实际标记 Cartan 代数，且有原始表示 L 和正奇数 d 满足 d(2p−dL)=|Δ|t²。CM 共轭与第三坐标变号合成的对合保持整端环并固定至少一个椭圆因子，消去独立行例外。无二挠 Frobenius 条件。
-
-充要条件仍容许实际普通约化在许多不同的 CM 阶上分解。匹配中的两个交换标记还须有不同赋值，单是分解不够。 在特殊纤维区分两个标记的消失与赋值。另在超奇异约化利用 Frobenius 置换确定剩余投影类型和短阶。
-
-[**R2119-a-dependent-elliptic-projection-at-any-good-fibre-and-the-odd-degree-condition**](results/R2119-a-dependent-elliptic-projection-at-any-good-fibre-and-the-odd-degree-condition.md) 已证明。在任意几何潜在好纤维 q∤2p，只要主极化椭圆投影的前两映射有理相关，其原始公因子次数 d 必为奇数，且存在迹零自同态 β，β²=−dm，m=2p−dL。其二进合同迫使判别式恰为 −dm 的阶嵌入原纤维，dm≤p²/r，模 p 作用给出实际 Cartan。反过来这样的带标记迹零自同态足以构造投影。无需普通或 Frobenius 假设。
-
-超奇异的独立行尚可存在。普通时尚需证明每个分解均有一个相关行，才可得到不含其他分支的充要判据。 利用普通 CM 端环上的共轭和超奇异 Frobenius 对主分解因子的置换分别找固定因子，确定相关行的适用范围。
-
-[**R2119-a-half-power-matching-of-distinct-primes-on-the-free-theta-orbit-at-every-actual-curve**](results/R2119-a-half-power-matching-of-distinct-primes-on-the-free-theta-orbit-at-every-actual-curve.md) 已证明。任意整或非整 j 原异常曲线，在同一个次数 ≤12 的双切域中，自由轨道上指定交换比值的乘法秩至少 p^{1/2−o(1)}。存在这么多两两不同的潜在好素数 q 不整除 2p，与同样多不同的极化一一配对。每对要么几何可分解，要么 q 在整个双切域全分裂且超椭圆。允许事先指定任意幂规模极化子族并保留其指数。
-
-该匹配消除了只在有限个素数上有高重数的可能，尚未区分超椭圆和可分解两种匹配的数量，也未限制这些素数的最大尺寸。仍要把各约化的共同原点和实际标记连起来。 给普通及超奇异可分解位置加上原 CM 标记、二挠与小自同态约束。比较不同支撑及同一二次域中的相对单位。
-
-[**R2119-a-swapped-even-theta-ratio-at-every-true-pole-and-at-infinity**](results/R2119-a-swapped-even-theta-ratio-at-every-true-pole-and-at-infinity.md) 已证明。交换自由轨道中最后两槽所得的偶 theta 比值在每个真极点都是单位。给定 E 的二挠环面直线时，四个匹配标记满足 v_q(R−1)=(n+1+l₁)(−v_q(j))/(2p)。无穷处高度至少 cp 时同样得到精确首项，允许短方向的模长不趋零。所有比值在原双切域内。
-
-须从不同深度的实际比值推出真正不同的潜在好约化支撑。还要区分其中的可分解约化与全分裂超椭圆约化。 按 E 的三个可能环面方向选取共同极点，再用所有局部首项控制乘法关系，排除由固定小群的单位和素数高重数造成的解释。
-
-[**R2119-the-inertia-orbits-of-the-thirty-six-even-divisors**](results/R2119-the-inertia-orbits-of-the-thirty-six-even-divisors.md) 已证明。实际偶 theta 标记中 12 个稳定子平凡。整 j 时它们强制 (24+o(1))H 的总正质量只能来自 2、p、可分解纤维或在整个双切域全分裂的素数。另有 12 个同时排除 q>3 的 Cartan 分歧不可分解纤维。按六种标记写出分解群限制。上一条第四节统一为权八归一化，二进微分修正上界为 24。
-
-权重可落在相同素数的不同共轭位置。特别是可分解纤维的多个消失标记和高重数，仍可能承担要求的质量。全分裂条件不限制单个素数的重数。 在普通及超奇异可分解约化上分别利用小自同态和二挠模结构缩小可能支撑。再比较二进和 p 处的重数模式。
-
-[**R2119-thirty-six-individual-finite-theta-null-masses-over-the-original-bitangent-field**](results/R2119-thirty-six-individual-finite-theta-null-masses-over-the-original-bitangent-field.md) 已证明。整 j 时每个保留的极化都有 36 个独立计量的偶 theta 常数值，定义在同一个次数 ≤12 的原双切域内。取十六次幂并除去椭圆判别式平方后，每个数的有限正赋值总量为 2H+O(H/r+log p)，分母只含有界二次幂。奇数好特征处四类几何纤维分别有 0、1、6、9 个消失。用乘子线丛的四次平凡化降到单个特征的定义域。
-
-这些都是带重数的估计，可能集中于少数地方，需排除可分解、二进和 p 处同时承担大部分质量。非整点无穷处接近内部零因子时还需不同下界。 对 36 类一起使用实际惯性和 Frobenius 置换。强制一批质量在 Cartan 分歧以外，分析可分解特殊纤维对应的短自同态。
-
-[**R2119-the-total-saturation-index-and-a-uniform-depth-for-the-contact-class-group-quotients**](results/R2119-the-total-saturation-index-and-a-uniform-depth-for-the-contact-class-group-quotients.md) 已证明。m=p^{1/2+o(1)} 个独立垂直接触点在各自有理扭曲中饱和的 Smith 指数 b_i 满足平均值 ≤1/2+(1/4)log_p(m(m+s+1))+O((1+log_p(s+1))/√log p)，s 为极点数。在 s≤p^{4k−5/2−ε} 时，第 k 层已强制 p^{1/2−o(1)} 个非零类群方向，k 固定。对任意 s 给出过渡深度。
-
-极点数增大使保证有效的层数增长，类群的共同基域和二次扩张也随之变化。尚无能够排除这些指定增长率的上界。 分析每个极化必须承担的坏约化总量。用有理奇 theta 除子的接触平方类和超椭圆退化条件定位相对分歧。
-
-[**R2119-a-half-power-tate-module-quotient-of-split-class-groups-at-every-actual-curve**](results/R2119-a-half-power-tate-module-quotient-of-split-class-groups-at-every-actual-curve.md) 已证明。全部整及非整原点都强制类群范数逆极限有至少 p^{1/2−o(1)} 秩的指定 Tate 模商，在 p 和所有真极点全分裂。每层基域次数 ≤32(p²−1)p^{12k−4} 后按字符至多取二次扩张。用同扭曲内形式点的 Smith 基底，至多四个固定除点塔处理 p 处，模 p 亏损仅平移有限层。无需更高 Cartan 层或极点个数限制。
-
-逆极限秩已无条件得到。但有限层落后量可随分母增长，且类群基域和二次层并非固定。还需把强制增长和曲线专有的点、高度或分歧相联系。 用多点局部高度的相邻奇偶矩改善所有 Smith 指数的总和。对平衡极化求模形式在无穷处及有限坏约化处的总量约束。
-
-[**R2119-two-contact-divisions-and-a-common-base-for-the-unramified-class-group-quotients**](results/R2119-two-contact-divisions-and-a-common-base-for-the-unramified-class-group-quotients.md) 已证明。至多加入两个指定接触点的 p 除点及相应字符，即得次数 ≤8(p²−1)p⁴ 的共同 Galois 基域 B。保留至少一半实际模 p 独立类后，余下各字符在 B 的至多二次扩张上切出处处不分歧、在 p 和所有真极点全分裂的相对类群商。整 j 或有惰性极点时无须减半。整 j 的同时商维数 ≥p^{1/2−o(1)}。
-
-各相对类群来自同一 B 但其二次扩张可不同。B 本身及分歧都依赖于原点，不能把同时商误算为 B 的类群商。 在全部 p 幂层同时消去 p 处局部 Kummer 类，找出哪些归一化类群增长限制可以检测这些指定扩张。
-
-[**R2119-the-actual-contact-twist-and-kummer-point-from-fifth-order-theta-data-at-zero**](results/R2119-the-actual-contact-twist-and-kummer-point-from-fifth-order-theta-data-at-zero.md) 已证明。直接在未扭的实际主极化三维簇上，由有理奇 theta 除子在零点的五阶展开算出水平扭曲 χ=τρ。取 Hessian 共轭方向，三次项 Ax³+By³、五次项中 x⁴y 系数 C₄₁ 给出 χ 的有理平方类 −C₄₁/(3A²B)。另用八阶线性系统恢复接触差在正负商中的点，无需反解 Abel 积分。
-
-该平方类并无已证的统一支撑上界。需要控制不同极化下其奇赋值同时出现的位置和相互重合，才能限制实际字符数或它们承载的 Kummer 类。 求实际字符分歧在好约化及特殊退化层的贡献，并将除点扩张限制到同一小次数基域的二次扩张上。
-
-[**R2119-cancellation-of-the-fourth-convolution-term-and-split-prime-supply-beyond-the-first-eighth**](results/R2119-cancellation-of-the-fourth-convolution-term-and-split-prime-supply-beyond-the-first-eighth.md) 已证明。在归一化的早期分裂素数供应问题中，证明 2 处卷积对数的四次项成对消去，再用两个三次交叠项将稀疏性所需区间缩至 (0,9/80)。实际增强乘积超过 D^{1/4+ε} 时，每个极限测度在归一化 (0,9/20) 间均有正质量。
-
-极限素数测度的支撑可逼近零，此时截断低次卷积不再充分。还要利用实际分裂素数的迹约束，或引入不同于单次理想计数的解析输入。 检查带符号的 Euler 乘积互逆关系和短迹方程。并用全部实际双切秩给出共同域上的类群条件。
-
-[**R2119-half-power-rank-at-every-actual-curve-and-matched-classes-of-both-real-signs**](results/R2119-half-power-rank-at-every-actual-curve-and-matched-classes-of-both-real-signs.md) 已证明。不论 j 整性、类数或极点个数，每条原异常曲线在有理双切指定的多二次域上都有至少 p^{1/2−o(1)} 的秩。整 j 时在复共轭的正负两部分各有这么多来自实际匹配的模 p 独立有理点。非整时若模 p 秩丢失，则分母必须有至少 p^{3/2−o(1)} 个不同素因子，且高度几乎全由分裂极点承担。
-
-实际字符可随极化改变，故这里没有在一个固定次数域上违背秩上界。即使字符很多，也需限制它们同时给出的匹配类或分歧。有限极点高度分散时的残余秩还未无条件确定。 比较所有匹配类在共同 p 分点域上切出的不分歧扩张及接触字符分歧。追踪在每个原点必须同时满足的局部条件。
+由此 q>p 的所有匹配在整个双切域全分裂。尚不能从匹配规模本身断定有这样的素数。小 q 仍有普通三因子和超奇异分解可能。 进一步用短阶的判别式及形变的第二个法方向，约束普通三因子能贡献的赋值差与小素数总量。
 
 ## 1. 对全部实际曲线给出全局排除
 
@@ -163,3 +103,5 @@ B2 已有[判别式下界](results/R2119-a-uniform-four-cycle-prime-and-discrimi
 [此前逐条记录和开放项索引](open-before-thirteen-lifted-bitangents-force-the-pole-mass-to-split-in-b-20261212.md)。
 
 [此前逐条记录和开放项索引](open-before-half-power-rank-at-every-actual-curve-and-matched-classes-of-20261212.md)。
+
+[此前逐条记录和开放项索引](open-before-a-half-level-bound-at-every-supersingular-product-with-unequ-20261212.md)。

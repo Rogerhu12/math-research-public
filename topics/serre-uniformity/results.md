@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-half-level-bound-at-every-supersingular-product-with-unequal-swapped-valuations**](results/R2119-a-half-level-bound-at-every-supersingular-product-with-unequal-swapped-valuations.md) 已证明。所有潜在好超奇异匹配的可分解纤维在 q>3 时都满足 q<p/2，允许非二次好约化扩张。任一 Frobenius 提升在几何纤维上给出平方为 −q 的自同态。正号下甚至无须不等赋值，只要可分解就有 q<2p。负号且三因子交换时，用两个法方向被同时交换排除大 q。
+
 - [**R2119-flatness-at-the-cutoff-of-a-logarithmic-limit-with-a-prime-gap**](results/R2119-flatness-at-the-cutoff-of-a-logarithmic-limit-with-a-prime-gap.md) 已证明。若正卷积极限的素数密度在 2 右邻域消失，则光滑的初段理想密度在 1 处必须与常数 1 各阶相切。此结论允许素数支集趋近 0 且原子质量为零。原子质量正时仅需有界变差就有左极限为 1。因而解析初段不允许该空隙。
 
 - [**R2119-unequal-swapped-theta-valuations-on-ordinary-products**](results/R2119-unequal-swapped-theta-valuations-on-ordinary-products.md) 已证明。在普通可分解好纤维上，自由标记若消失则恰有四个，判别式偶、阶指数奇，并由二挠幂零方向给出。交换比值赋值非零时，椭圆曲线乘不可分解曲面的情形必在双切域全分裂。三椭圆因子情形必有 2p=e²L+|Δ|k²，e,k 奇且 q 整除 L/2，故 q<p。
