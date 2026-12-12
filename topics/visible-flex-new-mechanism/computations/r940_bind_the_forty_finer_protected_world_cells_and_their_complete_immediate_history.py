@@ -1,0 +1,3 @@
+PARENT=48971577261
+ARCHIVE='81cbc9e57c99b3094eb9610a7d014b17341dedbd80ab45cc9aa042daf74a0390'
+PARTIAL='exact_temporal_scale_and_true_directed_witnesses_on_the_last_protected_tensor_cells.json'
