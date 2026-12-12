@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2706：At most twelve rank-one quadratic twists annihilate a fixed rational $p$-adic direction in the anticyclotomic height
-
-对 $389\mathrm a1$ 每个普通 $p$，非零 Mordell–Weil $p$ 进方向与虚二次解析秩一扭反不变点的反圆分高度至多在十二域为零，有理方向至多四域。任意十三域的半阿贝尔局部对数在完备域或 $\mathbf C_p$ 上张满三维。惰性分歧用非零反不变迹，分裂时两局部项相加。真通用范数有同一例外界。[完整证明](results/R2706-at-most-twelve-rank-one-quadratic-twists-annihilate-a-fixed-rational-p-adic-direction-in-the-anticyclotomic-height.md)。
-
 ### R2707：A logarithmic power saving in the mean height of the original angular product from both five-adic characters
 
 原强射线 $h(W_q)=h(Q_q)/3$，均值 $\ll X(\log\log X)^\beta/(\log X)^{1-\beta}$，$\beta=(2+\sqrt3)/6$。二面角 $\chi/\chi^c$ 两槽阶皆为二或六，大外素两槽同时按真射线系数分组，大互补范数多出对数幂节省，高素幂部分亦有幂次节省。[完整证明](results/R2707-a-logarithmic-power-saving-in-the-mean-height-of-the-original-angular-product-from-both-five-adic-characters.md)。
+
+### R2708：The exact angular vanishing frequency after any finite pro-$p$ Frobenius test and an obstruction to fixed unit symbols
+
+任给定域 $F$ 及 $F(\mu_p)$ 上有限 $p$ 扩张的兼容 Frobenius 柱，成功 $p$ 的真 Brandt 阶达最大指数的条件密度 $1-1/p$，失败则恒无 $p$ 部。每一固定非挠代数数都有正密度 $q$ 使其非 $p$ 次幂而 $M(q)$ 为 $p$ 次幂。[完整证明](results/R2708-the-exact-angular-vanishing-frequency-after-any-finite-pro-p-frobenius-test-and-an-obstruction-to-fixed-unit-symbols.md)。
