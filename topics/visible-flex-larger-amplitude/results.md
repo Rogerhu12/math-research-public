@@ -65,3 +65,5 @@
 - [R2402](results/R2402-integer-winding-by-angular-redistribution-of-the-material-phase.md) 把周期足点按各横段容许的频率重新参数化。可用绕数由最小波长倒数的环平均控制，给出统一整数的三阶相对代价因子及全时连续构造。
 
 - [R2406](results/R2406-the-primal-spectral-price-by-two-scalar-even-potentials.md) 用两条输运函数的一维原函数给出可行余张量。优化两个偶势的首导即可判定真实三次谱峰是否低于给定值，混合项由矩阵区间交集直接回代。
+
+- [R2200](results/R2200-physical-position-refinements-move-two-strict-all-direction-wave-witnesses-to-the-outer-shoulder.md) R2151 整球四层实物细化将早时旧点价格降至 .828212 ppb，但外肩 x=2.035668 两处重新出现 >1.21636 与 >1.15887 ppb 的严格价格。
