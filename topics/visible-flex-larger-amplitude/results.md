@@ -87,3 +87,5 @@
 - [R2337](results/R2337-an-explicit-ambient-motion-normalizes-six-material-planes-at-every-time.md) 六个旧接触点全时真实缺陷 <3.829774 ppb，全时两两距离 >.05980471。显式外场同时配准六个完整切平面。
 
 - [R2140](results/R2140-independent-angular-and-mixed-curvatures-on-closed-physical-waists.md) 两条新闭腰可在任意有限标点同时独立小改角向、混合第二形式，并维持解析等距领。
+
+- [R2144](results/R2144-three-explicit-corrections-close-full-circle-curvature-controls.md) 两条闭腰的完整曲率控制函数只需三个常数校正即可闭合，半周矩阵最小特征值 >.547，并有显式收缩条件。
