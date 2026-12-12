@@ -461,3 +461,5 @@
 - 2026-12-12 09:15:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 [过零通量与实平段](results/R940-transport-and-signed-boundary-work-of-the-polar-response-across-a-change-of-type.md) 正帽边界功正且对称，系数行列式av⁴/J。通量穿零，平段可按入射一喷唯一显式推进。余匹配正负两段。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 以核十七姿的两层实修正和修改后的中姿。
 
 - 2026-12-12 09:17:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[实弦整腰精确速](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#two-exact-speed-corrections-leaving-the-physical-meridian-acceleration-alone) 491时独谱1048 ppm、焦.99077，消去6.29焦失败。续用时间二阶余做连续界、接整带。
+
+- 2026-12-12 09:24:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。旧中靶高阶再改，独谱27.306→22.327 ppm，第二层初物反弹。见整球共形与实物笔记。改 .github/workflows/arclength-oval-direct-physical-positions.yml 接整腰二阶余和十七姿镜面对称解包重算。
