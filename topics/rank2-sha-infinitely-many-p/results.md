@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2763（One absolute Galois element projects every regular tame fold onto its original diagonal across all large study primes）**。单一绝对 Galois 元在所有大研究素数上对旧伴随曲线作用为三次旋转，在每一正则等级的全部新系统上作用为一。任意有限组可用同一枚好素数使 $(T_s-2)F_q=-3F_q^{\rm old}$ 同时成立。[完整证明](results/R2763-one-absolute-galois-element-projects-every-regular-tame-fold-onto-its-original-diagonal-across-all-large-study-primes.md)。
+
 - **R2762（Both CM components of rational usual classes and almost quadratic heights in solvable splitting fields）**。原有理 CM 通常类在普通处分裂后两分量均保留完整阶。平方次数、无挠差、超多项式闭包和密度一的交错或对称群扩至两型。可解正规闭包的度 $p$ 主化点实像高度至少 $c_\epsilon p^{2-\epsilon}$。[完整证明](results/R2762-both-cm-components-of-rational-usual-classes-and-almost-quadratic-heights-in-solvable-splitting-fields.md)。
 
 - **R2761（The first tame derivative of the global Kato vector is a rational point combination at every prime conductor）**。任意大 $p$ 和 $m=p^a\mid q-1$ 上真全局 Kato 类首导恰为有理点 $\pm\gamma_p P\operatorname{adj}(H_q)\lambda$ 的 Kummer 类，$\lambda=(N_p/p)\log P^t$。证明扰动奇异定位的整余子式，严格行消指标。所有原导数恰遍历 $p^{h_p+\min v_p\lambda_i}$ 倍有理点子群，定向静默导子上等分布。[完整证明](results/R2761-the-first-tame-derivative-of-the-global-kato-vector-is-a-rational-point-combination-at-every-prime-conductor.md)。
