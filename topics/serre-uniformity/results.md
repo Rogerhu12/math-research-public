@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-exact-rational-cusp-images-and-rational-polarization-kernels**](results/R2119-exact-rational-cusp-images-and-rational-polarization-kernels.md) 已证明。以原曲线全部有理挠与退化注入计算单线新商两号的有理尖点像。负号 D、Z 投影独立且阶 e′/m、n′，正号阶 m₊/m。对偶新核到新商极化在有理点上两号核分别恰为 m、gcd(m,r+1) 阶。
+
 - [**R2119-independent-rational-hecke-traces-at-every-large-level**](results/R2119-independent-rational-hecke-traces-at-every-large-level.md) 已证明。任取原正规化子曲线上 k 个在 p 处超奇异 j 两两不同的有理点，其 k−1 个点差与各点全部短素数 Hecke 度零迹（留两素数）在有理自由群里同时独立，秩至少 ≫ k p^{1/8}/log p。由正则模型非特殊链交数直接读出模 p−1 的系数差，不要求 Merel 公因子非平凡。
 
 - [**R2119-simultaneous-separation-from-all-rational-supersingular-vertices**](results/R2119-simultaneous-separation-from-all-rational-supersingular-vertices.md) 已证明。每个有理超奇异起点 x，固定 ℓ=101 或 103，每个 q 在 cp^{1/8} 到两倍之间，有一个终点在 T_{ℓq}[x] 中系数恰为 w_x，且在任一别的有理起点或别的 1、ℓ、q′、ℓq′ 级均无贡献。将跨起点碰撞同源与 Frobenius 共轭比较，迫使小自同态交换。
