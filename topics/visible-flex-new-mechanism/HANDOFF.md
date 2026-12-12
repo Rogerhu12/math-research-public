@@ -42,7 +42,7 @@
 
 [第五球的可变初形与双足](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)。.75、.25 后的八分之一步改变初度量 .084074；独网谱 .57051712、焦 1.05783645、普通足 1.04870951、硬柱 1.00825483。下一修正在该实际初度量上固定初形。
 
-[实际终平脸与两条正宽肩](results/R940-an-explicit-terminal-Hu-face-and-two-positive-width-shoulders-meet-one-ppm-and-every-local-and-ordinary-foot.md)在同一凸合初度量上给整长 .8、平芯 .064、两肩各 .069 原材宽，三Gram全域 <.786 ppm，半径 .270259 的全部片内双号焦和有序弦足均 <.881。相邻整帽尚未接齐。 [指定两侧边高的精确终肩](results/R940-a-terminal-flat-Hu-face-has-an-exact-positive-width-isometric-shoulder-along-its-entire-straight-edge.md)另有全长正宽。[17真框并独核两足](results/R940-the-half-opened-Hu-cylinder-forces-a-curvature-excess-on-a-causal-sector-for-every-C2-exact-isometric-ramp.md#physical-frame-corrections-checked-on-33-times)在 33 时同格 4.34 亿有序对把焦/足降至 1.14759/1.14177，谱 .29410；安装整块精确可展中脸后[两肩局部再接](computations/20261212-hu-seventeen-fitted-true-shoulder-joins-of-the-exact-ruled-face.json)为 .29410、1.16572、1.14582。
+[同一固定正宽的整时 Hu 开口](results/R940-an-explicit-terminal-Hu-face-and-two-positive-width-shoulders-meet-one-ppm-and-every-local-and-ordinary-foot.md#the-whole-opening-with-the-true-initial-surface-on-both-fixed-shoulders)从真实凸合初面开直后接实际终肩。整长 .8、平芯 .064 与两肩各 .0589 原材宽的全时三Gram <.997 ppm，半径 .270259 的所有片内有序足和焦 <.872。外肩及其足尚缺。 单独终肩还可扩至 .069。余肩[17姿与完整正材图](results/R940-the-half-opened-Hu-cylinder-forces-a-curvature-excess-on-a-causal-sector-for-every-C2-exact-isometric-ramp.md#a-second-material-coordinate-on-the-corrected-frames)在同一37时独网上把谱从 .29505630 降至 .28380821；物理焦/足仍有超限。
 
 ## D cap　Bour 环面的共同度量
 
