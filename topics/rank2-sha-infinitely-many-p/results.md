@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2586（Exact growth of the usual two-primary group over locally cyclic multiquadratic fields with every rational twist clean）**。构造每处局部次数至多二的无限多二次 $H_\infty$，$E(H_\infty)=E(\mathbf Q)$，原曲线及一切对应有理二次扭的通常二主部都零，六素数块前缀 $H_t$ 上 $v_2|\Sha|=(6t-3)2^t+4-2t$，层间限制单，显式不变二阶子空间维数 $2(5t-1)$，首层已是全群。[完整证明](results/R2586-exact-growth-of-the-usual-two-primary-group-over-locally-cyclic-multiquadratic-fields-with-every-rational-twist-clean.md)。
+
 - **R2585（Free Selmer torsion and exact division over an arbitrary regular abelian base）**。正则分裂处分歧的任意有限阿贝尔 $r$ 底域群 $G$ 指数 $r^m$，另加单素最优角度。$s_r\le r-2$ 时从第 $m$ 层起每加 $j$ 层，通常 Selmer 的 $r^j$ 挠为 $(\mathbf Z/r^j)[G]$ 自由模秩 $2s_r$，恰是核限制的核。点格不增，限制像为 $r^j$ 倍，约化主部全部长度显式。所有充分大 $r$ 从第 $m+\lceil\log_r s_r\rceil$ 层起亦成立。[完整证明](results/R2585-free-selmer-torsion-and-exact-division-over-an-arbitrary-regular-abelian-base.md)。
 
 - **R2584（A genuine two-point split auxiliary determinant for every sufficiently large inert study prime）**。对一切充分大惰性 $p$ 及任 $e>C_p$，有普通 $q$ 全裂 $E[p^{2e}]$，两个独立真点中一点的整数倍 $[-p]^eP$ 的原生扭约化 $A$ 与另一点通常 Kummer 行 $B$ 满足 $v_p(\det(A,B))+v_p(w_q(P))\le C_p$。原处利用 Lubin–Tate、范数相容单位和迹零投影。[完整证明](results/R2584-a-genuine-two-point-split-auxiliary-determinant-for-every-sufficiently-large-inert-study-prime.md)。
