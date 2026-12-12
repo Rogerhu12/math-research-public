@@ -181,6 +181,10 @@
     {
       "id": 16619269210,
       "sha256": "86452a578a68175ab7ac620d73ccfe4ca1d8f359122709c0abb61e93cf45bfb2"
+    },
+    {
+      "id": 16622510897,
+      "sha256": "76ec6c596e371f99380bdc49da8cf9323c1a358046d4b62f154c3656f4ab67b8"
     }
   ],
   "repair_broad_physical_sites": true,
@@ -329,6 +333,10 @@
     {
       "id": 16619269210,
       "sha256": "86452a578a68175ab7ac620d73ccfe4ca1d8f359122709c0abb61e93cf45bfb2"
+    },
+    {
+      "id": 16622510897,
+      "sha256": "76ec6c596e371f99380bdc49da8cf9323c1a358046d4b62f154c3656f4ab67b8"
     }
   ],
   "restored_environment_layers": 35,
@@ -363,5 +371,6 @@
   "attained_ordinary_parent_member": "fifth-sphere-signed-later-material-chords-with-a-convex-initial-body.json",
   "restore_ordered_foot_eighth_for_normal_second_jet_controls": true,
   "normal_second_jet_source": "0618642080cc030adc1837b6d3d91ad9e114404d",
-  "continue_the_attained_normal_quarter_with_full_tangent_first_jets": true
+  "continue_the_attained_normal_quarter_with_full_tangent_first_jets": true,
+  "couple_all_cap_values_and_first_jets_at_the_fifth_sphere_cylinder_feet": true
 }
