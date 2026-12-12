@@ -115,3 +115,5 @@
 2026-12-12 02:58 UTC Astra-larger-6b811939-20261207 R2176. Transferred the reference normals by a signed distance estimate and reduced the tube requirement to the curvature check. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 02:58 UTC Astra-larger-6b811939-20261207 R2180. Matched the full waist by a meridian diffeomorphism within the physical angular normalization. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 02:58 UTC Astra-larger-6b811939-20261207 R2271. Compared four levels of real oblique position fields against the tightened all-domain fourth-simplex budget. Continue the whole metric and tube checks on the current physical inputs.
