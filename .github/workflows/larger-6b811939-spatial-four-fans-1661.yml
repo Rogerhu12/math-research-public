@@ -1,4 +1,4 @@
-name: Solve the velocity and acceleration of the accepted 0.735 sphere and join both ends physically
+name: Solve and reconstruct the missing common-reference physical midpoint inside 0.703125 to 0.735
 on:
   push:
     branches: [larger-6b811939-spatial-four-fans-1661]
@@ -156,8 +156,8 @@ jobs:
               v[z0]=((c+z*(2*d+z*(3*e+4*z*f)))/h**2)[z0]
               w[z0]=(((2-m*m)*c+z*((3-m*m)*d+z*((4-m*m)*e+z*(5-m*m)*f)))/h**2)[z0]
               return np.stack((p,s,q,u,v,w),axis=1)
-          def basejet(x,y,q,t):return native_jet(x,y,q,*movie(t))
-          def native_jet(x,y,q,U,V):
+          def basejet(x,y,q,t):
+              U,V=movie(t)
               C=np.concatenate([sample(xk,U,x,False),sample(yk,V,y*geom.R,True)])
               F=np.empty((len(C),len(q),6,3))
               m=np.arange(26)
@@ -477,21 +477,6 @@ jobs:
                   funcs.append(out)
               return funcs,loc.ravel(),mult.ravel()
           
-          def accumulate(x,y,q,out,bundles):
-              for L,D,K,z in bundles:
-                  cols=sep(L)
-                  for h in range(3):
-                      mm=list(modes(L,h))
-                      row=z[cols[h]].reshape(len(mm),-1)
-                      values=[];trig=[]
-                      for m,r in zip(mm,row):
-                          T=radial(x,y,m,D,K)
-                          values.append(T@(L[m]@r))
-                          a=np.sin(m*q) if h==1 else np.cos(m*q)
-                          b=m*np.cos(m*q) if h==1 else -m*np.sin(m*q)
-                          trig.append(np.stack([a,a,b,a,b,a]))
-                      out[:,:,:,h]+=(np.stack(values,axis=-1)@np.stack(trig,axis=1)).transpose(1,2,0)
-              return out
           def streamed(grid):
               from functools import lru_cache
               O=object.__new__(Operator)
@@ -502,49 +487,23 @@ jobs:
                   out=basejet(x,y,q,t)
                   w=guess(t)
                   bundles=[(L0,d,k,w[0]*zinit),(Lo,Do,Ko,w[1:]@zold),(Lprev,59,32,oldZ(t))]
-                  return accumulate(x,y,q,out,bundles)
+                  for L,D,K,z in bundles:
+                      cols=sep(L)
+                      for h in range(3):
+                          mm=list(modes(L,h))
+                          row=z[cols[h]].reshape(len(mm),-1)
+                          values=[];trig=[]
+                          for m,r in zip(mm,row):
+                              T=radial(x,y,m,D,K)
+                              values.append(T@(L[m]@r))
+                              a=np.sin(m*q) if h==1 else np.cos(m*q)
+                              b=m*np.cos(m*q) if h==1 else -m*np.sin(m*q)
+                              trig.append(np.stack([a,a,b,a,b,a]))
+                          out[:,:,:,h]+=(np.stack(values,axis=-1)@np.stack(trig,axis=1)).transpose(1,2,0)
+                  return out
               O.baseline=original
               return O
           
-          def normalized_jet(c0,c1,c2):
-              p=c0.sum();q0=c0/p;q1=(c1-c1.sum()*q0)/p
-              return q1,(c2-c1.sum()*q1-c2.sum()*q0)/p
-          def bary_jet(z,t,step):
-              xx=np.asarray(z.xi,dtype=np.longdouble);ww=np.asarray(z.wi,dtype=np.longdouble)
-              tt=np.longdouble(t);hh=np.longdouble(step);same=xx==tt
-              if np.any(same):
-                  k=int(np.flatnonzero(same)[0])
-                  q0=np.zeros_like(ww);w1=q0.copy();w2=q0.copy();q0[k]=ww[k]
-                  dx=tt-xx[~same];w1[~same]=hh*ww[~same]/dx;w2[~same]=-hh*w1[~same]/dx
-                  return normalized_jet(q0,w1,w2)
-              dx=tt-xx;g=ww/dx;l=-hh/dx
-              return normalized_jet(g,g*l,g*l*l)
-          def analytic_background_jet(grid,t,step,order):
-              x,y,q=grid
-              ts=[0.,.25,.75,1.];slab=int(np.searchsorted(ts,t)-1)
-              t0=np.longdouble(t);dt=np.longdouble(ts[slab+1]-ts[slab])
-              z=(t0-np.longdouble(ts[slab]))/dt;h=np.longdouble(step)/dt
-              j=np.arange(26);c=np.asarray(wt[slab],dtype=np.longdouble)*np.array([math.comb(25,int(i))*z**int(i)*(1-z)**int(25-i) for i in j])
-              g=h*(j/z-(25-j)/(1-z))
-              b=.5*(g*g-h*h*(j/z**2+(25-j)/(1-z)**2))
-              weights=normalized_jet(c,c*g,c*b)[order-1]
-              raw=[np.asarray((weights@p[slab].reshape(26,-1)).reshape(p.shape[2:]),dtype=float) for p in (U0,V0)]
-              out=native_jet(x,y,q,*raw)
-              v=bary_jet(guess,t,step)[order-1];d1=np.asarray(v[1:]@zold,dtype=float)
-              z2=bary_jet(oldZ,t,step)[order-1];d2=np.asarray(z2@oldZ.yi,dtype=float).ravel()
-              return accumulate(x,y,q,out,[(L0,d,k,float(v[0])*zinit),(Lo,Do,Ko,d1),(Lprev,59,32,d2)])
-          def tangent(A,z):
-              x,y,q=A.grid
-              Z=(z[A.loc]*A.mult).reshape(A.N,3,A.L)
-              out=np.empty((len(x)+len(y),len(q),2,3))
-              for h in range(3):
-                  for i in range(2):out[:,:,i,h]=(A.D[i]@Z[:,h])@A.Q[h][i]
-              return out
-          def first(J,v):return np.einsum('ijrhl,ijlh->ijr',J,v)
-          def quadratic(O,T):
-              u=O.a[:,:,None]*T[:,:,0]
-              v=O.d[:,:,None]*(T[:,:,1]-O.c[:,:,None]*T[:,:,0])
-              return np.stack((dot(u,u),np.sqrt(2)*dot(u,v),dot(v,v)),axis=-1)
           class Band:
               def __init__(self,cfg,grid):
                   self.grid=grid
@@ -1048,9 +1007,9 @@ jobs:
               assert all(k in initial for k in [.697,.703125,.735])
               assert np.array_equal(prev[0],olderx) and np.array_equal(prev[1],oldery)
               ts=[.697,.703125,.735]
-              left=ts[1];right=left+(ts[2]-left)/6.
+              left=ts[1];right=ts[2]
               old_span=left-ts[0];big_span=ts[2]-left
-              assert .25<ts[0]<left<right<ts[2]<.75
+              assert .25<ts[0]<left<right<.75
               entries=[2,3,4,1]
               uu=.5-.5*np.cos(np.pi*np.arange(9)/8)
               uu[4]=.5
@@ -1111,84 +1070,77 @@ jobs:
                   return result
               polys=cardinal_poly(uu)
               zjets=np.asarray([[f.deriv(j)(1.)/math.factorial(j) for f in polys] for j in range(1,5)])@za
+              middle=left+.5*(right-left);rate=(right-left)/old_span
+              def material(p,shift):
+                  A,f=problem(p,shift);P=A.O.baseline
+                  ends=[f(t)+A.real(z,True)-P(t) for t,z in zip(ts,V0)]
+                  old,origin,end=ends
+                  back=origin-old;chord=end-origin;del ends,old,end
+                  def seed(u,kind,alpha):
+                      t=left+u*(right-left);v=u*rate
+                      Y=P(t)+origin+u*chord
+                      if alpha and kind:
+                          tail=u**(kind+1)
+                          Y+=alpha*((tail-u)*chord+(v-tail*rate)*back)
+                          zz=sum((v**j-tail*rate**j)*zjets[j-1] for j in range(1,kind+1))
+                          Y+=A.real(alpha*zz,True)
+                      return Y
+                  return A,seed
               global new_grid
               native=new_grid
-              tb=ts[1];tr=ts[2];span=tr-tb;rate=span/(tb-ts[0])
-              def poses(p,shift):
-                  A,f=problem(p,shift);P=A.O.baseline
-                  vals=[f(t)+A.real(z,True)-P(t) for t,z in zip(ts,V0)]
-                  return A,P,vals
-              A,P,ends=poses(7,.5)
-              C=P(tr)+ends[2];_,J=A.O.residual(C,True)
-              S=analytic_background_jet(A.grid,tr,span,1)[:,:,1:3].copy()+ends[2][:,:,1:3]-ends[1][:,:,1:3]
-              T=analytic_background_jet(A.grid,tr,span,2)[:,:,1:3].copy()
-              if hasattr(P,'cache_clear'):P.cache_clear()
-              del C,P,ends,A.raw;gc.collect()
-              z1=np.zeros(A.n);z2=np.zeros(A.n);history=[]
-              for it,(power,mu) in enumerate(((2.,1.4e-13),(2.,3.0e-14),(2.8,3.2e-14),(4.,6.3e-14))):
-                  V=S+tangent(A,z1);l=first(J,V)
-                  Q=T+tangent(A,z2);a=first(J,Q)+quadratic(A.O,V)
-                  lv=dot(l,l);av=dot(a,a)
-                  score=.5*(lv/(lv.mean()+1e-35)+av/(av.mean()+1e-35))
-                  beta=np.minimum(1e3,(1+score)**(.25*power-.5))
-                  try:solve=A.solve(J*beta[:,:,None,None,None],mu)
-                  except np.linalg.LinAlgError:solve=A.solve(J*beta[:,:,None,None,None],max(2e-13,mu))
-                  dz=solve(l*beta[:,:,None]);z1+=dz;V+=tangent(A,dz)
-                  rhs=first(J,Q)+quadratic(A.O,V)
-                  dz=solve(rhs*beta[:,:,None]);z2+=dz;Q+=tangent(A,dz)
-                  after=[stats(first(J,V)),stats(first(J,Q)+quadratic(A.O,V))]
-                  history.append([stats(l),stats(a),after,float(A.b@z1),float(A.b@z2)])
-                  print('RIGHT_ENDPOINT_ANALYTIC_JETS',it,history[-1],flush=True)
-                  np.savez_compressed('coupled-state.npz',cfg=cfg,x=xnew,y=ynew,ts=[tb,tr],long=ts,z1=z1,z2=z2,w=w,source=16628415426)
-                  Path('coupled-progress.json').write_text(json.dumps(history)+'\n')
-                  del solve,dz,V,Q,l,a,lv,av,score,beta,rhs;gc.collect()
-              del A,J,S,T;gc.collect()
-              report=dict(ts=[tb,tr],long=ts,history=history,held=[],modes=['end-secant','full-Hermite-five','outgoing-right-quadratic'])
+              x=np.unique(np.r_[np.linspace(0,X,91),np.linspace(1.27,1.85,17)])
+              y=np.unique(np.r_[np.linspace(0,1,68),np.linspace(.73,.94,17)])
+              theta=np.unique(np.r_[np.linspace(0,np.pi/2,85),np.linspace(.58,.84,17)])
+              new_grid=lambda *args:(x,y,theta)
+              try:B,g=material(3,.5)
+              finally:new_grid=native
+              options=[(0,0.)]+[(j,v) for j in (2,3,4) for v in (-.25,.25,.5,.75,1.,1.25)]
+              scores=[]
+              for k,a in options:
+                  Y=g(.5,k,a)
+                  pr=stats(B.O.residual(Y))
+                  scores.append([k,a,*pr,fullk(B,Y,None)[0]])
+              choice=min(scores,key=lambda r:r[2])
+              kind,alpha=int(choice[0]),float(choice[1])
+              print('TRUE_CENTER_START',middle,kind,alpha,scores,flush=True)
+              del B,g,Y;gc.collect()
+              A,g=material(7,.5)
+              body=g(.5,kind,alpha)
+              if hasattr(A.O.baseline,'cache_clear'):A.O.baseline.cache_clear()
+              del g,A.raw;gc.collect()
+              z,hist=fit(A,body);del body,A;gc.collect()
+              np.savez_compressed('coupled-state.npz',cfg=cfg,x=xnew,y=ynew,ts=[middle],long=ts,kind=kind,alpha=alpha,Z=z[None],w=w,previous=16628415426)
+              Path('coupled-progress.json').write_text(json.dumps(hist)+'\n')
+              report=dict(t=middle,long=ts,kind=kind,alpha=alpha,screen=scores,history=hist,held=[])
               for shift in (.317,.863):
-                  us=np.unique(np.r_[0.,1.,np.linspace(0,1,25),1-np.array([.003,.008,.02,.045,.09,.14,.2]),(np.arange(13)+shift)/13])
-                  peak=-1.;xs,ys,theta=native(*cfg,9,shift)
-                  worst=np.zeros((len(us),3));m2=worst.copy();ks=worst.copy();mark=worst.copy();N=0
-                  locations=[[None]*3 for u in us]
-                  jet1=np.zeros(4);jet2=np.zeros(4);checks=np.zeros(2)
+                  peak=-1.;xs,ys,q=native(*cfg,9,shift)
+                  bound=np.zeros(2);rms=np.zeros(2);km=np.zeros(2)
+                  loc=[None,None];marks=[];norms=np.zeros(6);total=0
                   for piece,(xx,yy) in enumerate(zip(np.array_split(xs[1:],24),np.array_split(ys[1:],24))):
-                      grid=np.r_[0.,xx],np.r_[0.,yy],theta
+                      grid=np.r_[0.,xx],np.r_[0.,yy],q
                       new_grid=lambda *args:grid
-                      try:B,P,es=poses(8,shift)
+                      try:B,g=material(9,shift)
                       finally:new_grid=native
-                      old,le,ri=es;delta=ri-le;del es
-                      l1=rate*(le-old+B.real(zjets[0],True));l2=rate**2*B.real(zjets[1],True)
-                      r1=delta+B.real(z1,True);r2=B.real(z2,True)
                       M=np.ones(len(xx)+len(yy)+2,dtype=bool)
                       if piece:M[[0,len(grid[0])]]=False
-                      N+=int(M.sum())*len(theta)
-                      C=P(tr)+ri;_,J=B.O.residual(C,True)
-                      d1=analytic_background_jet(B.grid,tr,span,1);d2=analytic_background_jet(B.grid,tr,span,2)
-                      V=(d1+r1)[:,:,1:3];Q=(d2+r2)[:,:,1:3]
-                      for values,out in ((first(J,V),jet1),(first(J,Q)+quadratic(B.O,V),jet2)):
-                          st=stats(values)
-                          if st[0]>out[0]:out[:]=[st[0],st[1],float(np.r_[grid[0],grid[1]][st[2]]),float(theta[st[3]])]
-                      if piece==0:
-                          # This only checks the analytic differentiator. All accepted trajectories use its rational formulas.
-                          eps=2.**-9;f0=P(tr);pm=P(tr-eps*span);pp=P(tr+eps*span)
-                          checks[:]=[float(np.max(abs((pp-pm)/(2*eps)-d1))),float(np.max(abs((pp+pm-2*f0)/(2*eps*eps)-d2)))]
-                      del C,J,V,Q,d1,d2;gc.collect()
-                      for it,u in enumerate(us):
-                          t=tb+span*u;bg=P(t);v=1-u
-                          H=u**3*(10-15*u+6*u*u)
-                          rays=[bg+le+u*delta,bg+le+H*delta+(u-6*u**3+8*u**4-3*u**5)*l1+(u*u*v**3)*l2+(-4*u**3+7*u**4-3*u**5)*r1+(u**3*v*v)*r2,bg+ri-v*r1+v*v*r2]
-                          for j,Y in enumerate(rays):
-                              a=physical(togram(Y),B.O.ref);ir,iq=np.unravel_index(a.argmax(),a.shape)
-                              if a[ir,iq]>worst[it,j]:
-                                  worst[it,j]=a[ir,iq];locations[it][j]=[int(ir>=len(grid[0])),float(np.r_[grid[0],grid[1]][ir]),float(theta[iq])]
-                              err=B.O.residual(Y)[M];m2[it,j]+=float(np.sum(dot(err,err)))
-                              ks[it,j]=max(ks[it,j],fullk(B,Y,None)[0]);mark[it,j]=float(Y[0,0,0,0])
-                      del B,P,old,le,ri,l1,l2,r1,r2,rays,bg;gc.collect()
-                  assert N==(len(xs)+len(ys))*len(theta)
-                  record=[[float(u),tb+span*u,[[float(worst[it,j]),float(np.sqrt(m2[it,j]/N)),locations[it][j],float(ks[it,j]),float(mark[it,j])] for j in range(3)]] for it,u in enumerate(us)]
-                  report['held'].append(dict(shift=shift,rows=record,velocity=jet1.tolist(),acceleration=jet2.tolist(),derivative_check=checks.tolist()))
-                  print('RIGHT_ENDPOINT_REAL_JET_PRICES',shift,worst.max(axis=0).tolist(),jet1.tolist(),jet2.tolist(),flush=True)
-                  Path('coupled-report.json').write_text(json.dumps(report)+'\n')
-              print('RIGHT_ENDPOINT_HASH',hashlib.sha256(Path('coupled-state.npz').read_bytes()).hexdigest(),hashlib.sha256(Path('coupled-report.json').read_bytes()).hexdigest(),flush=True)
+                      total+=int(M.sum())*len(q)
+                      Y=g(.5,kind,alpha)
+                      D=B.real(z,True)
+                      norms=np.maximum(norms,np.linalg.norm(D,axis=-1).max(axis=(0,1)))
+                      for k,A0 in enumerate((Y,Y+D)):
+                          G=physical(togram(A0),B.O.ref)
+                          ir,iq=np.unravel_index(G.argmax(),G.shape)
+                          if G[ir,iq]>bound[k]:
+                              bound[k]=G[ir,iq];loc[k]=[int(ir>=len(grid[0])),float(np.r_[grid[0],grid[1]][ir]),float(q[iq])]
+                          r=B.O.residual(A0)[M];rms[k]+=float(np.sum(dot(r,r)))
+                          km[k]=max(km[k],fullk(B,A0,None)[0])
+                          if piece==0:marks.append(float(A0[0,0,0,0]))
+                      del B,g,Y,D,G,A0,r;gc.collect()
+                  assert total==(len(xs)+len(ys))*len(q)
+                  row=dict(shift=shift,samples=total,peak=bound.tolist(),rms=np.sqrt(rms/total).tolist(),location=loc,curvature=km.tolist(),mark=marks,change=norms.tolist())
+                  report['held'].append(row);Path('coupled-report.json').write_text(json.dumps(report)+'\n')
+                  print('FULL_PHYSICAL_MIDDLE',middle,row,flush=True)
+              print('CENTER_PUBLIC_HASH',hashlib.sha256(Path('coupled-state.npz').read_bytes()).hexdigest(),hashlib.sha256(Path('coupled-report.json').read_bytes()).hexdigest(),flush=True)
           if __name__=="__main__":run(int(os.environ["SECTION"]))
           INLINE_PROGRAM
           python -m py_compile coupled.py directed_geometry.py actual_endpoints.py
@@ -1209,7 +1161,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: right-endpoint-true-double-jet-${{ matrix.part }}
+          name: center-right-extension-physical-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
