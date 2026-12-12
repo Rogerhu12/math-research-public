@@ -12,9 +12,10 @@ jobs:
     timeout-minutes: 290
     strategy:
       fail-fast: false
-      max-parallel: 3
+      max-parallel: 2
       matrix:
-        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]
+        part: [0,1,2,3,4,5]
+        level: [0,1,2]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -34,143 +35,299 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: twelve-joint-source
-          run-id: 48892791780
+          name: new-fit-input
+          run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - name: Prove the signed parabolic propagation coefficient on the true fixed material sphere
+      - name: Develop the fixed original height on the physical parabolic polar domain and audit all Cartesian derivatives
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cat > signed_gauss.py <<'GAUSS'
-          """Sign and position enclosures on the R2151 material sphere, including every original time and spatial root."""
+          cat > actual_cauchy.py <<'COMPARE'
+          """Explicit Cauchy development of the actual closed x=1.354 circle, in native Gauss--Codazzi increments."""
+          import sys,hashlib,json
           from pathlib import Path
-          import json,hashlib,sys
           import numpy as np
-          import whole as H
-          def halve(w,M):
-              w=np.asarray(w,dtype=float);p=M.copy();l=[];r=[];wl=[];wr=[]
-              while len(w):
-                  l.append(p[0]);r.append(p[-1]);wl.append(w[0]);wr.append(w[-1])
-                  d=w[1:]+w[:-1]
-                  p=(w[:-1,None]*p[:-1]+w[1:,None]*p[1:])/d[:,None];w=.5*d
-              return [(np.array(wl),np.array(l)),(np.array(wr[::-1]),np.array(r[::-1]))]
-          def matrices(w,depth):
-              w=np.array(w,dtype=float);ms=[(w,np.eye(len(w)))]
-              for i in range(depth):ms=[a for v,m in ms for a in halve(v,m)]
-              for v,m in ms:assert np.all(m>=0.) and max(abs(m.sum(axis=1)-1.))<3.e-12
-              return [m for v,m in ms]
-          def lb(x):return np.nextafter(x,-np.inf)
-          def ub(x):return np.nextafter(x,np.inf)
-          class I:
-              __array_priority__=1001
-              def __init__(self,a,b=None):
-                  if isinstance(a,I):self.a,self.b=a.a,a.b;return
-                  self.a=np.asarray(a);self.b=self.a if b is None else np.asarray(b)
-              def __add__(self,o):
-                  o=I(o);return I(lb(self.a+o.a),ub(self.b+o.b))
-              __radd__=__add__
-              def __sub__(self,o):
-                  o=I(o);return I(lb(self.a-o.b),ub(self.b-o.a))
-              def __rsub__(self,o):return I(o)-self
-              def __neg__(self):return I(-self.b,-self.a)
-              def __mul__(self,o):
-                  o=I(o);a,b,c,d=self.a*o.a,self.a*o.b,self.b*o.a,self.b*o.b
-                  return I(lb(np.minimum(np.minimum(a,b),np.minimum(c,d))),ub(np.maximum(np.maximum(a,b),np.maximum(c,d))))
-              __rmul__=__mul__
-              def __truediv__(self,o):
-                  o=I(o)
-                  if np.any((o.a<=0)&(o.b>=0)):raise ArithmeticError('denominator')
-                  return self*I(lb(1/o.b),ub(1/o.a))
-              def __rtruediv__(self,o):return I(o)/self
-              def sq(self):
-                  return I(np.maximum(0,lb(np.where((self.a<=0)&(self.b>=0),0,np.minimum(self.a*self.a,self.b*self.b)))),ub(np.maximum(self.a*self.a,self.b*self.b)))
-              def sqrt(self):
-                  if np.any(self.a<=0):raise ArithmeticError('sqrt')
-                  return I(lb(np.sqrt(self.a)),ub(np.sqrt(self.b)))
-              def mag(self):return np.maximum(abs(self.a),abs(self.b))
-              def midrad(self):
-                  c=self.a+.5*(self.b-self.a);return c,ub(np.maximum(c-self.a,self.b-c))
-          def dot(a,b):return sum(x*y for x,y in zip(a,b))
-          def norm(a):return sum(x.sq() for x in a).sqrt()
-          def cross(a,b):return [a[i]*b[j]-a[j]*b[i] for i,j in ((1,2),(2,0),(0,1))]
-          def addv(a,b):return [x+y for x,y in zip(a,b)]
+          import fixed_local as S
+          import three as T
+          L,curve,_,_=T.geometry()
+          def geom(x,q,t):
+              out=[[],[]]
+              for xx in np.array_split(x,max(1,(len(x)+19)//20)):
+                  xp=np.unique(np.r_[0.,xx,S.X]);sel=np.searchsorted(xp,xx);op=S.operators((xp,np.array([0.,.85,1.]),q),L,59,32)
+                  for v,tk in zip(out,(t,0.)):
+                      f=op.baseline(tk)+op.real(curve(tk));v.append(f[sel].copy())
+              return [np.concatenate(v) for v in out]
+          def dot(x,y):return np.sum(x*y,axis=-1)
+          def transpose(x):return x.swapaxes(-2,-1)
+          def data(F):
+              T=F[...,1:3,:];g=T@transpose(T);x,q=F[...,1,:],F[...,2,:];s=np.linalg.norm(q,axis=-1);a=g[...,0,1]/s
+              raw=np.cross(x,q);area=np.linalg.norm(raw,axis=-1);d=area/s;n=raw/area[...,None];tau=q/s[...,None]
+              E=(x-a[...,None]*tau)/d[...,None];B=np.stack((tau,E,n),axis=-1)
+              ga=np.linalg.solve(g,T@transpose(F[...,3:6,:]));h=np.einsum('...ji,...i->...j',F[...,3:6,:],n)
+              C=np.stack((ga[...,0,0]-ga[...,1,1],ga[...,1,0],-ga[...,0,1],ga[...,0,1]-ga[...,1,2],ga[...,1,1],-ga[...,0,2]),axis=-1)
+              return dict(F=F,ga=ga,C=C,h=h,s=s,a=a,d=d,B=B,k=h[...,1]**2-h[...,0]*h[...,2])
+          def signed_gram(f0,f,j):
+              a,b= j[:,:,1:3,:],f[:,:,1:3,:];r=f0[:,:,1:3,:]
+              W=np.linalg.inv(np.linalg.cholesky(r@transpose(r)));e=(b@transpose(b)-r@transpose(r))+b@transpose(a)+a@transpose(b)+a@transpose(a)
+              ee=W@e@transpose(W);v=np.max(np.abs(np.linalg.eigvalsh(ee)),axis=-1)*1.e9
+              combined=f+j;d=data(combined);h=d['h'];B=h[:,:,[0,1,1,2]].reshape(v.shape+(2,2,));Wn=np.linalg.inv(np.linalg.cholesky(combined[:,:,1:3,:]@transpose(combined[:,:,1:3,:])))
+              return v,float(np.max(np.abs(np.linalg.eigvalsh(Wn@B@transpose(Wn)))))
+          def fourier_shift(v,m,shift,der=0):
+              # v has array axes (radial,theta,...); all reported held angles differ from all evolution angles.
+              mult=np.exp(1j*m*(shift*2*np.pi/len(m)))*(1j*m)**der
+              return np.fft.ifft(np.fft.fft(v,axis=1)*mult.reshape((1,-1)+(1,)*(v.ndim-2)),axis=1).real
           
-          from functools import lru_cache
-          def price(J,P,side,radius):
-              # J is the fixed initial surface, P the current true Cartesian jets.
-              def zero(x):return I(np.zeros_like(x.a))
-              def vec(Z,k):return [Z[k,h] for h in range(3)]
-              U,Q,C=vec(J,1),vec(J,2),vec(J,5);V,T,A=vec(P,1),vec(P,2),vec(P,5)
-              if side:
-                  Qp=[radius*a-b for a,b in zip(C,U)];Zp=radius*A[2]-V[2]
+          def mirror_world(z):
+              n=z.shape[1];k=n//4;quarter=z[:,:k+1].copy();quarter[:,0,:,1]=0.;quarter[:,k,:,0]=0.
+              j=np.arange(n);sg=j//k;idx=np.where(sg%2,k-j%k,j%k)
+              sign=np.stack((np.where((sg==1)|(sg==2),-1,1),np.where(sg>=2,-1,1),np.ones(n)),axis=-1)
+              return quarter[:,idx]*sign[None,:,None,:]
+          
+          
+          # Every triplet stores the value, first radial derivative and second radial derivative.
+          # Shapes are (3, radial, angular, components), where a scalar has one component.
+          def mul(a,b):
+              return np.stack((a[0]*b[0],a[1]*b[0]+a[0]*b[1],a[2]*b[0]+2*a[1]*b[1]+a[0]*b[2]))
+          def sc(a,b):
+              return mul(a,b).sum(axis=-1,keepdims=True)
+          def invsqrt(a):
+              v=1/np.sqrt(a[0]);return np.stack((v,-.5*v**3*a[1],.75*v**5*a[1]**2-.5*v**3*a[2]))
+          def crossj(a,b):
+              return np.stack((np.cross(a[0],b[0]),np.cross(a[1],b[0])+np.cross(a[0],b[1]),np.cross(a[2],b[0])+2*np.cross(a[1],b[1])+np.cross(a[0],b[2])))
+          def aq(a,m):
+              # Preserve the real trigonometric interpolant's derivative at material nodes.
+              return np.stack([fourier_shift(v,m,0.,1) for v in a])
+          def normj(a):return mul(a,invsqrt(sc(a,a)))
+          def ring(F,m):
+              y=np.stack([F[:,:,i] for i in (0,1,3)])
+              x2_q=fourier_shift(F[:,:,3],m,0.,1)
+              yq=np.stack((F[:,:,2],F[:,:,4],x2_q))
+              yqq=aq(yq,m);yqq[0]=F[:,:,5]
+              return y,yq,yqq
+          def frenet(first,second):
+              T=normj(first);raw=second-mul(T,sc(T,second));N=normj(raw);B=crossj(T,N)
+              return T,N,B,sc(raw,N)
+          def smooth(x,a,b):
+              u=np.clip((x-a)/(b-a),0.,1.);inside=(x>a)&(x<b)
+              return np.stack((1-u**3*(10-15*u+6*u*u),-inside.astype(float)*30*u*u*(1-u)**2/(b-a),-inside.astype(float)*60*u*(1-u)*(1-2*u)/(b-a)**2))[:,:,None,None]
+          
+          def mixed_geom(rad,q,t,disk):
+              if not disk:return geom(rad,q,t)
+              out=[[],[]]
+              for rr in np.array_split(rad,max(1,(len(rad)+25)//26)):
+                  yy=np.unique(np.r_[0.,rr/S.geom.R,1.]);ii=np.searchsorted(yy,rr/S.geom.R)
+                  op=S.operators((np.array([0.,S.X]),yy,q),L,59,32)
+                  for dst,clock in zip(out,(t,0.)):
+                      F=op.baseline(clock)+op.real(curve(clock));dst.append(F[ii+2].copy())
+              return [np.concatenate(a) for a in out]
+          def radial_input(lev,disk):
+              x=np.asarray(S.yk if disk else S.xk);d=(x[1:]-x[:-1])[:,None]
+              frac=np.arange(1,(1,2,3)[lev])/(1,2,3)[lev]
+              add=(x[:-1,None]+d*frac).ravel()
+              return np.unique(np.r_[x,add] if disk else np.r_[x,add,2.14,2.87])
+          def tangent_scaling(q,t):
+              Ft,F0=mixed_geom(np.array([0.]),q,t,True);ix=len(q)//4
+              a=np.array([Ft[0,0,1,0],Ft[0,ix,1,1]]);b=np.array([F0[0,0,1,0],F0[0,ix,1,1]])
+              return (b-a)/a,b-a,b,a
+          def physical_curves(r,q,F,F0,ds,disk):
+              m=np.rint(np.fft.fftfreq(len(q),1/len(q)));Nq=len(q);XYZ=np.array([ds[0],ds[1],0.])
+              J=np.stack([F[:,:,k] for k in (0,1,3)]);J0=np.stack([F0[:,:,k] for k in (0,1,3)])
+              if disk:
+                  alpha=np.zeros((3,len(r),1,1));alpha[0]=1.
+                  # These are derivatives of the *normalized* angular tangent, including the central closed cell.
+                  def normq(f):
+                      v=f[:,:,2];vx=f[:,:,4];vxx=fourier_shift(f[:,:,3],m,0.,1)-2*vx
+                      vxx[1:]/=r[1:,None,None];vxx[0]=0.
+                      return np.stack((v,vx,vxx))
+                  base=normq(F);zero=normq(F0)
               else:
-                  # Propagation out from the upper polar center runs towards decreasing shoulder x.
-                  Qp=C;Zp=A[2];U=[-u for u in U];V=[-u for u in V]
-              g=Q[0].sq()+Q[1].sq()+(Q[2]-T[2])*(Q[2]+T[2])
-              if g.a<=0:return [0.,-1.e30,1.e30,-1.e30]
-              D=dot(U,Q)-V[2]*T[2]
-              lm=-dot(U,Qp)+V[2]*Zp;nn=dot(Q,Qp)-T[2]*Zp
-              num=g*lm+D*nn;sig=g.sqrt();k=num/(g*sig);left=sum(a.sq() for a in U)-V[2].sq()-D.sq()/g
-              return [float(sig.a),float(k.a),float(k.b),float(left.a)]
-          def run(part):
-              x,y,U,V,wt,seam=H.loadbody();sl=part//6;side=(part%6)//3;par=part%3;r=(x,y)[side];body=(U,V)[side]
-              with np.load('correction%d.npz'%side) as src:cor=src['bounds'].copy()
-              angles=H.angles(12);wa=np.array([o[0] for o in angles]);f,g=[np.vstack([o[1][i] for o in angles]) for i in range(2)]
-              am=[[matrices(v,d) for d in range(5)] for v in wa];tm=[matrices(wt[sl],d) for d in range(6)]
-              rows=[];examples=[];bounds=[]
-              for j in range(par,len(r)-1,3):
-                  store=[]
-                  for source in (0,sl):
-                      a,wr=H.finite_radial(r,body[source],j,side,V[source],seam);nr=len(wr);A=np.empty((12,26,51,nr,5,3))
-                      for h in range(3):
-                          for k in range(1,6):
-                              tab=g if ((h==1)^(k in (2,4))) else f
-                              A[:,:,:,:,k-1,h]=(a[:,:,k,h]@tab.T).reshape(26,nr,12,51).transpose(2,0,3,1)
-                      assert np.max(abs(A))<100 and np.min(wt[source])*np.min(wa)*min(wr)>1.e-12;store.append(A)
-                  rm=[matrices(wr,d) for d in range(4)];summary=np.empty((8,4,4));summary[:]=[1.e30,1.e30,-1.e30,1.e30];cnt=np.zeros((8,4),int)
-                  for q in range(12):
-                      ar=store[1][q].reshape(26,51,nr,15);ref=store[0][q,0].reshape(51,nr,15)
-                      @lru_cache(192)
-                      def space(i,a,k,b):
-                          az=am[q][i][a];rz=rm[k][b]
-                          Z=np.einsum('ij,tjrs->tirs',az,ar,optimize=True);Z=np.einsum('ij,tqjs->tqis',rz,Z,optimize=True)
-                          F=np.einsum('ij,jrs->irs',az,ref,optimize=True);F=np.einsum('ij,qjs->qis',rz,F,optimize=True)
-                          fl=np.nextafter(F.min(axis=(0,1)).reshape(5,3)-1.40e-7+cor[0,0,j,q],-np.inf);fu=np.nextafter(F.max(axis=(0,1)).reshape(5,3)+1.40e-7+cor[1,0,j,q],np.inf)
-                          return Z.min(axis=(1,2)),Z.max(axis=(1,2)),fl,fu
-                      def box(i,a,k,b,l,c):
-                          lo,up,fl,fu=space(i,a,k,b);M=tm[l][c];co=4*sl+(c>>(l-2))
-                          pl=np.nextafter((M@lo).min(axis=0).reshape(5,3)-1.40e-7+cor[0,co,j,q],-np.inf);pu=np.nextafter((M@up).max(axis=0).reshape(5,3)+1.40e-7+cor[1,co,j,q],np.inf)
-                          def unpack(a,b):
-                              out=np.empty((6,3),dtype=object)
-                              for j0 in range(5):
-                                  for h in range(3):out[j0+1,h]=I(a[j0,h],b[j0,h])
-                              return out
-                          rl=I(r[j])+I(b/2**k,(b+1)/2**k)*(I(r[j+1])-I(r[j]))
-                          return price(unpack(fl,fu),unpack(pl,pu),side,rl)
-                      def visit(key,count):
-                          i,a,k,b,l,c=key;z=box(*key);count[0]+=1
-                          if (z[0]<=0 or z[1]<=0<=z[2] or z[3]<=0) and count[0]<64:
-                              choices=[(2*2**-i if i<4 else -1,0),(1.2*2**-k if k<3 else -1,2),(1.5*2**-l if l<5 else -1,4)]
-                              val,ax=max(choices)
-                              if val>0:
-                                  d=list(key);d[ax]+=1;d[ax+1]*=2;visit(tuple(d),count);d[ax+1]+=1;visit(tuple(d),count);return
-                          aa=b*2**(3-k);bb=(b+1)*2**(3-k);tt=c>>(l-2);h=summary[aa:bb,tt];h[:,0]=np.minimum(h[:,0],z[0]);h[:,1]=np.minimum(h[:,1],z[1]);h[:,2]=np.maximum(h[:,2],z[2]);h[:,3]=np.minimum(h[:,3],z[3]);cnt[aa:bb,tt]+=1
-                          if z[2]<0 and len(examples)<80:examples.append([j,q,key,z])
-                      for a in range(2):
-                          for b in range(2):
-                              for c in range(4):visit((1,a,1,b,2,c),[0])
-                      space.cache_clear()
-                  assert np.all(cnt>0);rows.append([j,summary.tolist()]);bounds.append([j,float(r[j]),float(r[j+1])])
-                  if len(rows)%12==0:print('TRUE_PROJECTED_PARABOLIC_REGION',part,j,summary[:,:,1].min(),summary[:,:,3].min(),flush=True)
-              p=Path('projected-parabolic-%02d.json'%part);p.write_text(json.dumps(dict(slab=sl,side=side,par=par,rows=rows,bounds=bounds,negative=examples),allow_nan=False))
-              print('ORIGINAL_MATERIAL_TWO_GRAM',part,len(rows),min(np.asarray(r[1])[:,:,0].min() for r in rows),min(np.asarray(r[1])[:,:,1].min() for r in rows),len(examples),hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
-          if __name__=='__main__':run(int(sys.argv[1]))
-          GAUSS
+                  alpha=-smooth(r,2.14,2.87);alpha[0]+=1.
+                  base=ring(F,m)[1];zero=ring(F0,m)[1]
+              G=mul(alpha,J)*XYZ;vs=mul(alpha,base)*XYZ;Q=base+vs;Qp=aq(Q,m)
+              if not disk:
+                  Qp[0]=F[:,:,5]+alpha[0]*F[:,:,5]*XYZ
+              T,N,B,D=frenet(Q,Qp);nq=aq(N,m);half=.5*mul(invsqrt(D),invsqrt(D))
+              # The small dyadic factors do not enter a subtraction of order-one metric tensors.
+              E=sc(base-zero,base+zero)+2*sc(base,vs)+sc(vs,vs)
+              a=half;b=mul(half,sc(nq,nq));forcing=mul(half,E);u=forcing.copy();trace=[]
+              for it in range(7):
+                  p=aq(u,m);v=forcing+mul(a,mul(p,p))+mul(b,mul(u,u));trace.append(float(abs(v[0]-u[0]).max()));u=v
+              if disk:
+                  weights=np.zeros((3,len(r),1,1));weights[0,:,0,0]=r;weights[1]+=1.
+                  h=mul(weights,u)
+              else:h=u
+              dh=mul(h,N);total=G+dh;total=np.moveaxis(mirror_world(np.moveaxis(total,0,2)),2,0)
+              old=total.copy()
+              if disk:
+                  total[0,0]=0.;total[2,0]=0.;total[1,0,:,0]=ds[0]*F[0,0,1,0]*np.cos(q);total[1,0,:,1]=ds[1]*F[0,Nq//4,1,1]*np.sin(q);total[1,0,:,2]=0.
+              else:
+                  total[0,0,:,2]=0.;total[1,0,:,:2]=0.;total[2,0,:,2]=0.
+              return total,dict(den=float(D[0].min()),max_h=float(abs(h[0]).max()),max_hq=float(abs(aq(h,m)[0]).max()),iteration=trace,boundary=float(abs(old[:,0]-total[:,0]).max()),finite=bool(np.isfinite(total).all()))
+          def checks_full(x,q,t,cost,shift,frac,disk):
+              n=len(q);m=np.rint(np.fft.fftfreq(n,1/n));w=np.diff(x)[:,None,None]
+              A=cost[0,:-1];B=cost[1,:-1]*w;C=cost[2,:-1]*w*w/2;d=cost[0,1:]-A-B-C;e=cost[1,1:]*w-B-2*C;f=cost[2,1:]*w*w/2-C
+              poly=np.stack((A,B,C,10*d-4*e+f,-15*d+7*e-2*f,6*d-3*e+f));s=frac
+              a=sum(z*s**i for i,z in enumerate(poly));ax=sum(i*poly[i]*s**(i-1) for i in range(1,6))/w
+              axx=sum(i*(i-1)*poly[i]*s**(i-2) for i in range(2,6))/w**2
+              js=np.stack((fourier_shift(a,m,shift),fourier_shift(ax,m,shift),fourier_shift(a,m,shift,1),fourier_shift(axx,m,shift),fourier_shift(ax,m,shift,1),fourier_shift(a,m,shift,2)),axis=2)
+              xh=x[:-1]+frac*np.diff(x);qh=q+shift*2*np.pi/n;F,F0=mixed_geom(xh,qh,t,disk)
+              if disk:
+                  r=xh[:,None,None];js[:,:,2]/=r;js[:,:,4]=(js[:,:,4]-js[:,:,2])/r;js[:,:,5]=(js[:,:,5]/r+js[:,:,1])/r
+              val,k=signed_gram(F0,F,js);old,k0=signed_gram(F0,F,np.zeros_like(js))
+              qerr=F[:,:,2]-F0[:,:,2]+js[:,:,2];angular=abs(dot(qerr,F[:,:,2]+F0[:,:,2]+js[:,:,2]))/dot(F0[:,:,2],F0[:,:,2])*1.e9
+              masks=((xh>=0,xh<=.05*S.geom.R,(xh>.05*S.geom.R)&(xh<.9*S.geom.R),xh>=.9*S.geom.R) if disk else (xh>=0,xh<.266872,(xh>=.266872)&(xh<=1.521047),(xh>1.521047)&(xh<2.14),xh>=2.14))
+              xx=F[:,:,1];qq=F[:,:,2];x0=F0[:,:,1];q0=F0[:,:,2];dx=xx-x0+js[:,:,1];dq=qq-q0+js[:,:,2]
+              rg=abs(dot(dx,xx+x0+js[:,:,1]))/dot(x0,x0)*1.e9
+              mg=abs(dot(dx,q0)+dot(x0,dq)+dot(dx,dq))/np.sqrt(dot(x0,x0)*dot(q0,q0))*1.e9
+              if "CORE" in globals():
+                  lo,hi=CORE[int(disk)];masks=tuple(masks)+((xh>=lo)&(xh<=hi),)
+              out=[]
+              for ids in masks:
+                  if not ids.any():out.append(None);continue
+                  i,j=np.unravel_index(np.where(ids[:,None],val,-1).argmax(),val.shape)
+                  out.append([float(val[i,j]),float(old[ids].max()),float(angular[ids].max()),float(xh[i]),float(qh[j]),float(rg[ids].max()),float(mg[ids].max())])
+              return dict(shift=shift,frac=frac,rows=out,curvature=k,original_curvature=k0)
+          def obj_mesh(path,sh,cap):
+              import gzip
+              n=sh.shape[1];ix=(np.arange(80)*n//80);use=min(65,len(sh));xs=np.unique(np.rint(np.linspace(0,len(sh)-1,use)).astype(int))
+              ys=np.unique(np.rint(np.linspace(1,len(cap)-2,43)).astype(int))[::-1];north=np.concatenate((sh[xs][:,ix],cap[ys][:,ix]));N=north.shape[1];K=len(north)
+              rings=np.concatenate((north[:0:-1]*[1,1,-1],north));v=rings.reshape(-1,3);lower=len(v);v=np.concatenate((v,cap[0,:1]*[1,1,-1],cap[0,:1]));faces=[]
+              for j in range(len(rings)-1):
+                  for i in range(N):
+                      a=j*N+i;b=j*N+(i+1)%N;faces.extend(((a,b,b+N),(a,b+N,a+N)))
+              for i in range(N):
+                  u=(i+1)%N;faces.extend(((lower,u,i),(lower+1,(len(rings)-1)*N+i,(len(rings)-1)*N+u)))
+              faces=np.array(faces,dtype=int);A,B,C=np.moveaxis(v[faces],1,0)
+              if (A*np.cross(B,C)).sum()<0:faces=faces[:,[0,2,1]]
+              buf=['# R2151 actual polar-tangent scaled material speed repair\n']
+              buf+=['v %.13g %.13g %.13g\n'%tuple(p) for p in v]
+              buf+=['f %d %d %d\n'%tuple(f+1) for f in faces]
+              path.write_bytes(gzip.compress(''.join(buf).encode(),compresslevel=8,mtime=0));assert path.stat().st_size<5000000
+              return [len(v),len(faces),path.stat().st_size,hashlib.sha256(path.read_bytes()).hexdigest()]
+          
+          
+          def spectral(n):
+              K=n//4;j=np.arange(K+1);m=np.arange(K+1);angle=j[:,None]*m*np.pi/K
+              co,si=np.cos(angle),np.sin(angle)
+              Dsin=(co[:,1:-1]*(2*m[1:-1]))@(2*si[1:-1,1:-1].T/K)
+              w=np.ones(K+1);w[[0,-1]]=.5
+              Dcos=(-si[1:-1]*(2*m))@((2/K)*w[:,None]*w[None,:]*co.T)
+              return Dsin,Dcos
+          def primitive2(a,m):
+              w=np.fft.fft(a,axis=0);mult=np.zeros(len(m),complex);nz=m!=0;mult[nz]=1/(1j*m[nz]);mult[len(m)//2]=0.
+              return np.fft.ifft(w*mult[:,None],axis=0).real
+          def angles_odd(f):
+              K=len(f)-1
+              a=np.r_[f,f[-2:0:-1]*(-1)]
+              return np.r_[a,a]
+          def dist(rad,lev,disk):
+              kn=np.array(S.yk if disk else S.xk)
+              if disk:
+                  lo=kn[1]/2**(lev+2);gg=np.geomspace(lo,kn[-1],int(np.ceil(np.log(kn[-1]/lo)/(.105,.063,.037)[lev]))+1)
+                  x=np.unique(np.r_[0.,lo,kn,gg]);x[np.argmin(abs(x-lo))]=lo
+                  return x
+              return radial_input(lev,False)[::-1]
+          def make_source(edges,q,t,ds,disk,orient):
+              mid=np.sqrt(edges[:-1]*edges[1:]) if disk else (edges[:-1]+edges[1:])/2
+              allx=np.unique(np.r_[edges,mid]);ie=np.searchsorted(allx,edges);im=np.searchsorted(allx,mid);F,F0=mixed_geom(allx,q,t,disk)
+              r=allx[:,None,None];y0=F0[:,:,1];y=F[:,:,1];Q=F0[:,:,2];Qt=F[:,:,2]
+              if disk:q0=r*F0[:,:,5]-y0;qt=r*F[:,:,5]-y
+              else:q0=F0[:,:,5].copy();qt=F[:,:,5].copy();y=-y;y0=-y0
+              xy0=(1+ds)*Qt[:,:,:2];xy2=(1+ds)*qt[:,:,:2];yr=(1+ds)*y[:,:,:2]
+              sigt=np.linalg.norm(xy0,axis=-1);tt=xy0/sigt[...,None];nt=orient*np.stack((-tt[:,:,1],tt[:,:,0]),axis=-1)
+              thetaq=dot(nt,xy2)/sigt;at=dot(yr,tt);kt=-dot(yr,nt)*thetaq
+              Z=Qt[:,:,2];Zq=qt[:,:,2];zr=y[:,:,2]
+              ss=dot(Q[:,:,:2],Q[:,:,:2])+(Q[:,:,2]-Z)*(Q[:,:,2]+Z);positive=ss>1.e-6
+              sig=np.sqrt(np.maximum(ss,1.e-6));cross=dot(y0,Q)-zr*Z;ac=cross/sig
+              k=(-dot(y0,q0)+zr*Zq)/sig+cross*(dot(Q,q0)-Z*Zq)/sig**3
+              if t==0.:sig=sigt.copy();ac=at.copy();k=kt.copy()
+              H=dot(y0,y0)-zr*zr-ac*ac
+              schur=dot(y0,y0)-dot(y0,Q)**2/dot(Q,Q)
+              return dict(F=F,F0=F0,ix=ie,im=im,edges=edges,tt=tt,nt=nt,st=sigt,s=sig,yt=thetaq,a=ac,at=at,k=k,kt=kt,H=H,schur=schur,positive=positive,disk=disk,x=allx)
+          def advance(P,j,v,ops,dt):
+              D,Dc=ops;n=len(v);ss=slice(0,n);yt=P['yt'][j,ss];a=P['a'][j,ss];k=P['k'][j,ss];s=P['s'][j,ss];s0=P['st'][j,ss];at=P['at'][j,ss];kt=P['kt'][j,ss]
+              y=yt+D@v[1:-1]
+              if min(yt.min(),y.min(),k.min(),s.min())<.004 or P['H'][j].min()<1.e-5 or not P['positive'][j].all():raise ArithmeticError('projected material type or convexity')
+              dq=y-yt
+              dif=(k-kt)/y-kt*dq/(y*yt)
+              r=((a-at)/s+at*(s0-s)/(s0*s))*yt +a/s*dq
+              r=r[1:-1]-(Dc@dif)/s[1:-1]+(1/s0[1:-1]-1/s[1:-1])*(Dc@(kt/yt))
+              mat=(a[1:-1]/s[1:-1])[:,None]*D[1:-1]+(Dc*(k/y**2)[None,:])@D/s[1:-1,None]
+              dv=np.linalg.solve(np.eye(n-2)-(.5*dt)*mat,dt*r);out=v.copy();out[1:-1]+=dv
+              if not np.isfinite(out).all() or abs(out).max()>.15:raise ArithmeticError('orientation correction')
+              return out
+          def position(P,j,phi,ops,ds,m):
+              K=len(phi)-1;dphi=ops[0]@phi[1:-1];yy=P['yt'][j,:K+1]+dphi
+              if yy.min()<.003 or P['k'][j].min()<.003 or P['H'][j].min()<=1.e-6:raise ArithmeticError('stopped material angle')
+              p=angles_odd(phi);yd=np.r_[dphi,dphi[-2:0:-1]];yd=np.r_[yd,yd]
+              s,st=P['s'][j],P['st'][j];a,at=P['a'][j],P['at'][j];kn,kt,yn=P['k'][j],P['kt'][j],P['yt'][j]
+              T,N=P['tt'][j],P['nt'][j];sn=np.sin(p);cm=-2*np.sin(p/2)**2;T1=cm[:,None]*T+sn[:,None]*N;N1=-sn[:,None]*T+cm[:,None]*N
+              v=(yn+yd);dr=(a-at)[:,None]*T+a[:,None]*T1-((kn-kt)/v-kt*yd/(v*yn))[:,None]*N-(kn/v)[:,None]*N1
+              scale=P['x'][j] if P['disk'] else 1.;dq=scale*((s-st)[:,None]*T+s[:,None]*T1)
+              f=P['F'][j];z=primitive2(dq,m)+f[:,0,:2]*ds
+              vx=(dr if P['disk'] else -dr)+f[:,1,:2]*ds
+              price=float((abs((kn/v)**2-P['H'][j])/P['schur'][j]).max()*1.e9)
+              return np.pad(z,((0,0),(0,1))),np.pad(vx,((0,0),(0,1))),float(yy.min()),float(abs(p).max()),price
+          def solvepatch(P,phi,ops,ds,m):
+              d=P['disk'];x=P['edges'];n=len(m);v=np.zeros((len(x),n,3));vx=v.copy();first=1 if d else 0;stop=first-1;fail=None;best=1.e10;ang=0.;peak=0.;vf=phi.copy()
+              for i in range(first,len(x)):
+                  try:
+                      if i>first:
+                          dt=np.log(x[i]/x[i-1]) if d else x[i-1]-x[i]
+                          vv=advance(P,P['im'][i-1],phi,ops,dt)
+                      else:vv=phi
+                      y,u,mn,alpha,cost=position(P,P['ix'][i],vv,ops,ds,m);v[i]=y;vx[i]=u;best=min(best,mn);ang=max(ang,alpha);peak=max(peak,cost);phi=vv;stop=i
+                  except (ArithmeticError,np.linalg.LinAlgError) as e:fail=str(e);break
+              if d:
+                  f=P['F'][P['ix'][0]];vx[0,:,:2]=f[:,1,:2]*ds
+              return v,vx,phi,dict(steps=max(0,stop-first+1),stop=int(stop),at=float(x[max(0,stop)]),failure=fail,min_y=best,max_angle=ang,radial_law_ppb=peak)
+          def make_world(x,v,vx,stop,disk,taper,ds):
+              from scipy.interpolate import CubicSpline
+              j=max(0,stop);order=np.arange(j+1) if disk else np.arange(j,-1,-1)
+              ret=np.zeros((3,len(x),v.shape[1],3))
+              if len(order)<3:return ret
+              xs=x[order];z=v[order];u=vx[order];a=CubicSpline(xs,u,axis=0)(xs,nu=1)
+              if disk:a[0]=0.
+              if taper:
+                  width=min(.14,.44*(xs[-1]-xs[0]))
+                  if disk:gate=smooth(xs,xs[-1]-width,xs[-1])
+                  else:gate=-smooth(xs,xs[0],xs[0]+width);gate[0]+=1.
+                  y=mul(np.stack((z,u,a)),gate)
+              else:y=np.stack((z,u,a))
+              ret[:,order]=y
+              return ret
+          def main_para(part,lev):
+              t=(0.,5/256,.31640625,.5,.703125,1.)[part];n=(144,208,288)[lev];q=np.arange(n)*2*np.pi/n;m=np.rint(np.fft.fftfreq(n,1/n));ops=spectral(n);ds,delta,rf,aa=tangent_scaling(q,t)
+              rr=dist(None,lev,True);xx=dist(None,lev,False)
+              orient=np.sign(aa[0]*aa[1]);cap=make_source(rr,q,t,ds,True,orient);shoulder=make_source(xx,q,t,ds,False,orient)
+              phi=np.zeros(n//4+1);v,u,phi,capdoc=solvepatch(cap,phi,ops,ds,m)
+              wholecap=capdoc['stop']==len(rr)-1
+              if wholecap:w,wx,phi,shdoc=solvepatch(shoulder,phi,ops,ds,m)
+              else:w=np.zeros((len(xx),n,3));wx=w.copy();shdoc=dict(steps=0,stop=-1,at=float(xx[0]),failure='cap did not reach rim')
+              reaches=wholecap and shdoc['steps']>3
+              c=make_world(rr,v,u,capdoc['stop'],True,not reaches,ds)
+              f=make_world(xx,w,wx,shdoc['stop'],False,True,ds) if reaches else np.zeros((3,len(xx),n,3));f=f[:,::-1];x=xx[::-1]
+              d1,d2=map(float,S.seam);target=np.stack((c[0,-1],d1*c[1,-1],d1*d1*c[2,-1]+d2*c[1,-1]));join=[float(abs(f[i,-1]-target[i]).max()) for i in range(3)];f[:,-1]=target
+              for z in (c,f):z[:]=np.moveaxis(mirror_world(np.moveaxis(z,0,2)),2,0)
+              f[0,0,:,2]=0.;f[1,0,:,:2]=0.;f[2,0,:,2]=0.;c[0,0]=0.;c[2,0]=0.;c[1,0]=np.stack((delta[0]*np.cos(q),delta[1]*np.sin(q),0*q),axis=-1)
+              global CORE
+              shlow=shdoc["at"]+min(.14,.44*(float(S.X)-shdoc["at"])) if reaches else 1.e20
+              caphigh=rr[-1] if reaches else max(0.,capdoc["at"]-min(.14,.44*capdoc["at"]))
+              CORE=((shlow,float(S.X)),(0.,caphigh));docs=[];files=[]
+              for d,(r,z) in enumerate(((x,f),(rr,c))):
+                  rows=[checks_full(r,q,t,z,sh,fr,bool(d)) for sh,fr in ((.313,.217),(.671,.761))]
+                  docs.append(rows);print("ACTUAL_PARABOLIC_CORE",part,lev,d,[r["rows"][-1] for r in rows],flush=True);p=Path('height-parabolic-%d-%d-%d.npz'%(part,lev,d));np.savez_compressed(p,x=r,nq=n,t=t,quarter=np.moveaxis(z,0,2)[:,:n//4+1],scale=ds);files.append(hashlib.sha256(p.read_bytes()).hexdigest())
+              pos=[shoulder['F'][shoulder['ix'][::-1],:,0]+f[0],cap['F'][cap['ix'],:,0]+c[0]];pos[0][-1]=pos[1][-1]
+              mesh=obj_mesh(Path('height-parabolic-%d-%d.obj.gz'%(part,lev)),*pos)
+              print('ACTUAL_TWO_GRAM_DEVELOPMENT',part,lev,capdoc,shdoc,join,[[[v['rows'][0][j] for j in (0,2,5,6)] for v in h] for h in docs],flush=True)
+              p=Path('height-parabolic-%d-%d.json'%(part,lev));p.write_text(json.dumps(dict(t=t,level=lev,cap=capdoc,shoulder=shdoc,held=docs,seam=join,files=files,mesh=mesh),allow_nan=False));print('PHYSICAL_PARABOLIC_SHA',part,lev,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main_para(int(sys.argv[1]),int(sys.argv[2]))
+          COMPARE
           export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 PYTHONFAULTHANDLER=1
-          python -u signed_gauss.py ${{ matrix.part }}
+          python -u actual_cauchy.py ${{ matrix.part }} ${{ matrix.level }}
       - uses: actions/upload-artifact@v4
         with:
-          name: projected-parabolic-${{ matrix.part }}
-          path: ${{ runner.temp }}/data/projected-parabolic-*.json
+          name: height-parabolic-${{ matrix.part }}-${{ matrix.level }}
+          path: ${{ runner.temp }}/data/height-parabolic-*
