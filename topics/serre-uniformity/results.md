@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-fixed-genus-fifteen-obstruction-to-cubic-radicals-over-the-actual-label-fields**](results/R2119-a-fixed-genus-fifteen-obstruction-to-cubic-radicals-over-the-actual-label-fields.md) 已证明。任意固定数域 M 上，当 p 充分大，三个原始 w_i=ω²(r_i−ω)/(r_i−ω²) 在 M K Q(E[2],ω) 中都不是立方。否则给出同一条亏格 15 三角曲线的有界次数点；由 Faltings 和二倍闭点除子的极点次数排除所有不在同一纤维的三次点。
+
 - [**R2119-equivariant-sixteenth-roots-of-the-raw-theta-quotients-give-large-cubic-values**](results/R2119-equivariant-sixteenth-roots-of-the-raw-theta-quotients-give-large-cubic-values.md) 已证明。原三个 theta 比值的所有两两商有相容的十六次根，恰按原二挠标签置换和 Cartan 符号取逆。根加倒数在遗漏标签的三次子域内生成该域，且高度一致 ≫H/√p。两个图上相同的八级标记消去全部 theta 乘子。
 
 - [**R2119-one-cubic-surface-of-small-height-for-both-actual-mordell-twist-parameters**](results/R2119-one-cubic-surface-of-small-height-for-both-actual-mordell-twist-parameters.md) 已证明。所有实际 λ_r 同时由两个固定的可分二元三次型表示，一个可约，另一个不可约且分裂域恰为原二挠域。等式定义同一光滑三次曲面，系数高度 ≪1+log N_E，曲面有有理 Eckardt 点，其切平面截出三条共轭直线。

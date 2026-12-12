@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-fixed-genus-fifteen-obstruction-to-cubic-radicals-over-the-actual-label-fields**](results/R2119-a-fixed-genus-fifteen-obstruction-to-cubic-radicals-over-the-actual-label-fields.md) 已证明。任意固定数域 M 上，当 p 充分大，三个原始 w_i=ω²(r_i−ω)/(r_i−ω²) 在 M K Q(E[2],ω) 中都不是立方。否则给出同一条亏格 15 三角曲线的有界次数点；由 Faltings 和二倍闭点除子的极点次数排除所有不在同一纤维的三次点。
+
+该定理排除三个单独的立方类消失，但不能直接排除三者相乘成共同域的立方。必须控制三次旋转下的范数或使模构造强迫某个固定覆盖提升。 把旋转范数和正号三分点下降类精确比较，再扩展固定覆盖排除到多个互异分支集。
+
 [**R2119-equivariant-sixteenth-roots-of-the-raw-theta-quotients-give-large-cubic-values**](results/R2119-equivariant-sixteenth-roots-of-the-raw-theta-quotients-give-large-cubic-values.md) 已证明。原三个 theta 比值的所有两两商有相容的十六次根，恰按原二挠标签置换和 Cartan 符号取逆。根加倒数在遗漏标签的三次子域内生成该域，且高度一致 ≫H/√p。两个图上相同的八级标记消去全部 theta 乘子。
 
 三次坐标已有固定多项式表达式，仍须证明哪些额外覆盖的点不可能同时存在。任意换参数所得的三次点不享有原始十六次幂。 在固定三角覆盖上用二倍三次闭点的线性系排除个别三次下降元素为立方，再研究整个范数。
