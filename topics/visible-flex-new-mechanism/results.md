@@ -420,3 +420,5 @@
 - R940 已证明 [密时的中点应力](results/R940-midpoint-stresses-constrain-every-doubling-and-force-large-inverses-on-smooth-isometric-motions.md) 真弯一般右侧逆必超时频各幂。实际二分有独立应力行，真运动三次载降到五次。按真实弦解这一行与校正平均曲率。
 
 - R940 [总平均曲率的三阶极化与闭球全部光滑应力](results/R940-the-polarized-third-variation-of-total-mean-curvature-tests-every-bending-of-a-closed-sphere.md)。可二阶延拓时三次势在整个弯曲空间的梯度须零。一个腰带静张量可管速度矩，其他独立弯曲方向与同g整闭仍需验证。
+
+- R940 已证明 [66弦全域2095 ppm及三网格](results/R940-simultaneous-displacements-on-an-entire-final-interval-and-three-meshes-for-the-66-chord-motion.md) D₀<2.98804、整管≥.29887；0<1−t≤.0975/216全段双签，107957/108000两距>.3000666/.00006194 D₀。续整时定g加密。
