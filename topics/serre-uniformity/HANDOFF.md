@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：6d1b9d9e75ad672fc38ba354f7a8fbe9b7e49b8c。
+最近读过 README 的提交：068744fcc8526fc3596644789dc212e4c80b87d4。
 
 ## 近期已证明
+
+- [**R2119-simultaneous-residual-inversion-at-almost-all-primes-outside-a-sparse-set-of-levels**](results/R2119-simultaneous-residual-inversion-at-almost-all-primes-outside-a-sparse-set-of-levels.md) 已证明。K=Q(√−3) 时，除至多 X^{o(1)} 个 p≤X 外，所有原始主系列、五种低层的模三可逆性在密度至少 1−2/(p−1)−O_A(p^{−A}) 的同一素数集上成立。二处分歧的四种低层连 2/(p−1) 也可去掉。允许任意多个分解或惰性三次素数，适用于整性判据及两种跨角配对。大像误差在任意给定可解 Frobenius 条件下仍一致。
 
 - [**R2119-unbounded-products-in-the-hurwitz-pairing-including-the-wild-ternary-lattice**](results/R2119-unbounded-products-in-the-hurwitz-pairing-including-the-wild-ternary-lattice.md) 已证明。实际 K=Q(√−3) 时，二处未歧的二挠三次乘积和二处温三次的二挠符号乘积，均可带任意三处环导子深度；还可插入三处野分歧的三挠分划角。若去 6p 导子全为指定同一惯性类的三次素数，必要有 2^{v₂(p+1)}≪3^{2v₃(p+1)}4^{ω(p+1)}log⁷p。三处用两条特征线的整格保持配对非退化。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-one-inertia-class-carries-the-marked-principal-series-through-arbitrary-cubic-conductor-products**](results/R2119-one-inertia-class-carries-the-marked-principal-series-through-arbitrary-cubic-conductor-products.md) 已证明。在 K=Q(√−3) 且 p+1 的去三部分充分大的全部层，取 p 处一个惯性元的共轭类，使全部所需主系列的模三 Hecke 迹为 2 而剩余环类角值非 1。去 6p 的初始导子为多对数时，可加入该类任意多个三次导子素数，仍在同一对主系列与实际角上有 ≫log p/log log p 个非零中心值。适用于三处未歧和两种野分歧二进匹配。
 
-- [**R2119-isolating-a-determinant-in-characteristic-three-at-the-marked-principal-series**](results/R2119-isolating-a-determinant-in-characteristic-three-at-the-marked-principal-series.md) 已证明。在任意与 p−1 互素的特征，固定非二次角后对主系列特征作差分。若各行的有向极点互异，且 2^{ω(p−1)}k!∏s_i≤p/10，则存在同一原始主系列使 k 行独立，s_i 为行内项数。允许逆向重合和任意非零剩余权。特别在特征三、多对数项数时得到 ≫log p/log log p 行。
-
 ## 当前缺口和工作文件
 
-尚须处理包含任意其他素数的实际导子，以及 p+1 无大二幂的层。野三标记并非在全部二进型都有所需低层频率。
+密度不能保证实际导子的素因子落入可逆集合。仍须控制实际出现的奇异素数、低剩余次数层及小二幂层。
 
-考察素数幂模数的一般支撑冲突，寻找可同时利用不同余类的秩估计，继续削弱大二幂条件。
+利用同一主系列内及不同主系列间的大像独立性，考察能否对任一层同时避开许多奇异条件，并从实际分支得到额外限制。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地执行环境中断，暂以远程方式逐条提交，恢复后接回部分克隆。
