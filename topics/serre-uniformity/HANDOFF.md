@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：564a371df682d1cd4d2921a227a5bc8e8069c2d4。
+最近读过 README 的提交：79c577dc2e7e290fe1eeca3c5243b19a43b764d6。
 
 ## 近期已证明
+
+- [**R2119-mordell-rank-over-the-actual-cubic-radicals-and-a-twist-sensitive-residual-bound**](results/R2119-mordell-rank-over-the-actual-cubic-radicals-and-a-twist-sensitive-residual-bound.md) 已证明。按 Δ 的立方扭分块，有理三分点在各块及共同立方根式域上的总秩 ≥p^{1/2−o(1)}。若 H≤p^{3/2−ε} 则模 p 仍有同量级。更一般仅需 H 除以每块非六倍赋值素数的对数质量加一满足此界，因每个非挠点本身已支付该质量。
 
 - [**R2119-two-independent-mordell-points-and-a-rational-third-from-the-three-odd-marks**](results/R2119-two-independent-mordell-points-and-a-rational-third-from-the-three-odd-marks.md) 已证明。三个奇粘合标记给出二挠与原曲线在 K 上同构的伴随曲线，其有理判别式 Δ 的平方类固定。Mordell 曲线 y²=x³−1728Δ 及其 K 扭均有非挠有理点，且迹显式被三整除。真极点上两符号的形式深度分别是 (b+g/6)d 和 gd/6，实处用有限的低次挠点排除所有退化。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-half-power-anharmonic-rank-on-completely-split-good-primes-at-every-height**](results/R2119-half-power-anharmonic-rank-on-completely-split-good-primes-at-every-height.md) 已证明。在所有实际异常素数及任意高度，三个标记之差的交比给出 p^{1/2−o(1)} 个独立原域范数一值，匹配同规模 F=K Q(E[2]) 完全分裂且同一扭有好约化的素数。每个匹配处有一个指定的有理交比轨道。实处用齐次多项式和奇偶频率控制全部退化。
 
-- [**R2119-an-anharmonic-test-for-complete-splitting-and-its-first-term-at-all-poles**](results/R2119-an-anharmonic-test-for-complete-splitting-and-its-first-term-at-all-poles.md) 已证明。用奇粘合的三个逐标记商构造交比 t，取勒让德 j 函数在两个自由有理轨道的比值并除以共轭。新范数一值的非单位支撑（除固定有限集）全在 F=K Q(E[2]) 完全分裂，乘积约化也适用。真极点处减一的深度是 (b_r+g_r)(−v_q(j)/p)，其中 g_r 是 μ 与 f−μ 中的奇数。
-
 ## 当前缺口和工作文件
 
-判别式平方类固定仍留下有理数模立方的扭参数，不同参数的 Mordell 群尚未全部放到同一有理曲线上。
+若 H 很大且判别式模六次幂的支撑小，尚须排除多数组合可被 p 整除。共同立方根式域的次数也可能很高。
 
-按立方扭分块，在共用根式域上控制迹的三分点的联合秩、模 p 秩和局部深度。
+用极点处分点剩余的局部碰撞排除几乎所有低模 p 秩情形，并分析判别式根式域分歧。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。

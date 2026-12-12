@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-mordell-rank-over-the-actual-cubic-radicals-and-a-twist-sensitive-residual-bound**](results/R2119-mordell-rank-over-the-actual-cubic-radicals-and-a-twist-sensitive-residual-bound.md) 已证明。按 Δ 的立方扭分块，有理三分点在各块及共同立方根式域上的总秩 ≥p^{1/2−o(1)}。若 H≤p^{3/2−ε} 则模 p 仍有同量级。更一般仅需 H 除以每块非六倍赋值素数的对数质量加一满足此界，因每个非挠点本身已支付该质量。
+
 - [**R2119-two-independent-mordell-points-and-a-rational-third-from-the-three-odd-marks**](results/R2119-two-independent-mordell-points-and-a-rational-third-from-the-three-odd-marks.md) 已证明。三个奇粘合标记给出二挠与原曲线在 K 上同构的伴随曲线，其有理判别式 Δ 的平方类固定。Mordell 曲线 y²=x³−1728Δ 及其 K 扭均有非挠有理点，且迹显式被三整除。真极点上两符号的形式深度分别是 (b+g/6)d 和 gd/6，实处用有限的低次挠点排除所有退化。
 
 - [**R2119-bounded-ordinary-discriminant-at-cubic-binary-actions-on-the-free-triple**](results/R2119-bounded-ordinary-discriminant-at-cubic-binary-actions-on-the-free-triple.md) 已证明。二挠局部作用含三循环的普通三椭圆积，若自由标记消失则 |Δ|≤4f⁸。两符号间的 f² 极化同源在模二酉标架上的一个四步复合非标量。结合投影迹估计，删去所有此类普通素数后自由标记的半次幂秩和匹配数不变。
