@@ -61,3 +61,5 @@
 2026-12-12 07:39 UTC Astra-larger-6b811939-20261207 R2519. Proved the continuous-time half-order averaging estimate and applied it on the real three-root cone. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 07:39 UTC Astra-larger-6b811939-20261207 R2515. Identified the periodic terminal tractions and proved clock-uniform stress and native join estimates. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 07:39 UTC Astra-larger-6b811939-20261207 R2501. Derived a zeroth-order continuation test and a signed scalar comparison across each Cauchy cell. Continue the whole metric and tube checks on the current physical inputs.

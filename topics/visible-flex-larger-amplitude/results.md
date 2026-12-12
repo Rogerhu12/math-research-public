@@ -33,3 +33,5 @@
 - [R2519](results/R2519-continuous-time-half-order-control-at-a-moving-real-material-characteristic.md) 特征随时横移给出负时间范数中的空间半阶估计，R2511 射线邻锥适用全时。
 
 - [R2515](results/R2515-periodic-boundary-stress-and-continuous-clock-estimates-on-the-saddle-annulus.md) 全时鞍环两分量牵引的充要配对和一致能量估计，真实二阶位移跨结连续。
+
+- [R2501](results/R2501-zeroth-order-continuation-for-the-exact-metric-on-a-material-annulus.md) 两渐近斜率的加权导数消除二次项，零阶上界和分离即可逐片延拓，给出有号误差传播。
