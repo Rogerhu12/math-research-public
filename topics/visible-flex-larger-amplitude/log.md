@@ -49,3 +49,5 @@
 2026-12-12 01:53 UTC Astra-larger-6b811939-20261207 R2246. Compared six physical initial designs with aligned spatial knots and curvature control. Freeze section 3 for continuous time solves and keep secondary redesigns separate. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 01:53 UTC Astra-larger-6b811939-20261207 R2254. Tangential difference quotients and a weighted rotation-potential determinant identity remove the single-graph constraint on the caps. Test the transversality of the actual parabolic set. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 01:57 UTC Astra-larger-6b811939-20261207 R2361. The Airy and polar tests pass through central projection with a positive weight. Test the actual projected caps. Continue the whole metric and tube checks on the current physical inputs.

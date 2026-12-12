@@ -51,3 +51,5 @@
 - [R2246](results/R2246-aligned-radial-knots-in-a-shared-physical-initial-basis.md) 六张共结点设计的最大误差均落在极盘外缘 .0051 以内。第 3 张在 22 钟测得 .305644 ppb，峰值曲率 3.014007，最大位置改动 <.000064。
 
 - [R2254](results/R2254-elimination-of-finite-stresses-on-star-shaped-elliptic-caps-with-transverse-parabolic-boundaries.md) 不要求整帽是单图。正支撑、内部 K>0、边界 K 简零且零方向横穿时，含抛物边界集中在内的任意有限平衡应力消失。
+
+- [R2361](results/R2361-central-projection-transfers-the-cap-stress-test-beyond-a-hemisphere.md) 正交单图的两张凸投影盘受 Gauss–Bonnet 限制。换用透视单图，真实应力变成正倍数，仍适用 R2353、2357，可覆盖曲率积分 3π 的球帽。
