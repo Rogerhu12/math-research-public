@@ -1,5 +1,5 @@
 {
- "entry": "r940_put_the_two_attained_thick_tori_in_a_true_conformal_world_representation_with_polynomial_normalized_metric_and_full_rolling_control.py",
+ "entry": "r940_complete_the_eighty_six_remaining_torus_rectangles_on_the_genuine_fixed_conformal_metric_using_the_full_material_derivatives_with_certified_second_differences.py",
  "programs": {
   "continue_from_the_accepted_three_sixteenths.py": [
    "@/r940_continue_the_third_accepted_physical_and_material_torus_step_using_its_recorded_direction_and_fixed_gram_tensor.py",
@@ -1833,32 +1833,20 @@
    "@/r940_complete_the_eighty_six_remaining_torus_rectangles_on_the_genuine_fixed_conformal_metric_using_the_full_material_derivatives.py",
    "055091929ffb50a0090ae539e4e609c44e221c1b"
   ],
-  "r940_certify_the_new_cartesian_eigenvector_patch_world_against_the_same_frozen_conformal_metric_as_its_complete_crossover_parent.py": [
-   "@/r940_certify_the_new_cartesian_eigenvector_patch_world_against_the_same_frozen_conformal_metric_as_its_complete_crossover_parent.py",
-   "f54baf9b44372d5718f743e5985b1ee313a125e7"
+  "r940_complete_the_eighty_six_remaining_torus_rectangles_on_the_genuine_fixed_conformal_metric_using_the_full_material_derivatives_with_certified_second_differences.py": [
+   "@/r940_complete_the_eighty_six_remaining_torus_rectangles_on_the_genuine_fixed_conformal_metric_using_the_full_material_derivatives_with_certified_second_differences.py",
+   "2c04247c466cb40c114338794fc427f2a8e2573b"
   ],
-  "accepted_cartesian_patch_world.py": [
-   "@/r940_bind_the_certified_quarter_gain_of_the_spatial_cartesian_eigenvector_patch_at_both_spectral_signs.py",
-   "4f48da457d46cb195c5e5e5c8346cfb55250da75"
-  ],
-  "prior_conformal_metric_rays.py": [
-   "@/r940_enclose_the_static_conformal_curvature_measure_and_full_physical_torus_strain_against_the_one_returned_spatial_log_factor.py",
-   "269265cc9a9e03be12104b64c8350ac9564c5ef6"
-  ],
-  "r940_put_the_two_attained_thick_tori_in_a_true_conformal_world_representation_with_polynomial_normalized_metric_and_full_rolling_control.py": [
-   "@/r940_put_the_two_attained_thick_tori_in_a_true_conformal_world_representation_with_polynomial_normalized_metric_and_full_rolling_control.py",
-   "93776f750b81bd5b2c77364fee33d290e0688c73"
-  ],
-  "exact_analytic_collar_inputs.py": [
-   "@/r940_bind_the_strict_crossover_spectrum_and_the_exact_nonconstant_log_cells_for_the_two_analytic_tori.py",
-   "4f73bf0662841641cca0d68384b2c9f92078fb48"
+  "verified_cardinal_second_differences.py": [
+   "@/r940_use_true_second_and_mixed_cardinal_differences_and_test_the_compiled_quintic_evaluator_on_three_independent_quadratic_fields.py",
+   "78c9e842a0bb921414162b37f0db5064ff6a0c45"
   ]
  },
  "previous": [
   16608483279,
   "c75d3f28135f43fcd478dcdb51ff431db07835d9b5ceff8f788ccf3a0818ec13"
  ],
- "subject": "Move both physical closed tori into an integral conformal frame with a polynomial full metric, retained diameter and quantified rolling bounds",
+ "subject": "Verify actual second and mixed cardinal derivatives before certifying G93 material rectangles",
  "additional_previous": [
   [
    16614810046,
@@ -1867,18 +1855,6 @@
   [
    16616236841,
    "09e66938976e454da1f22ce9c67b4462adcd2fed40436830a5fb50b1b953d50d"
-  ],
-  [
-   16617373122,
-   "d86f9bedd39dab4c7abd6692c589a728aae04f4717e22773d6e5fb3323b8b0db"
-  ],
-  [
-   16617101479,
-   "3b6586553842ecd9c03400c6e29f1ba28e62dfd96868defb5cda4ddc985779e6"
-  ],
-  [
-   16617397252,
-   "dd3c4b0fb5202b506b5ab8610c6f8474bc4590782479131535869c0a67947d62"
   ]
  ],
  "restore_members": [],
@@ -1895,17 +1871,7 @@
    "curvature_mass_and_complete_material_strain_of_the_physical_crossover_with_its_frozen_conformal_metric.json": "curvature_mass_and_complete_material_strain_of_the_physical_crossover_with_its_frozen_conformal_metric.json",
    "continuous-joined-material-tile-counts.txt": "original-conformal-ledger.txt",
    "continuous-joined-material-boxes-remaining.txt": "original-conformal-boxes.txt"
-  },
-  "16617373122": [
-   "physical_eigenvector_patches_on_the_crossover_against_its_single_fixed_log_metric.json",
-   "accepted_cartesian_control_patches_on_the_true_conformal_crossover.npz"
-  ],
-  "16617101479": [
-   "positive_material_minors_and_directed_violations_on_the_last_conformal_crossover_rectangles.json"
-  ],
-  "16617397252": [
-   "exact_nonconstant_log_cells_and_strict_geometric_margin_of_the_selected_conformal_torus.json"
-  ]
+  }
  },
  "common_source_directory": "topics/visible-flex-new-mechanism/scripts"
 }
