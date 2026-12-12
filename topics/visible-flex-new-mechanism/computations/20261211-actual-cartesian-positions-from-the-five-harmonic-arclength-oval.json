@@ -5,7 +5,7 @@
   "start_K": -0.25,
   "pole_curvature": 1.4904758947841807,
   "length": 2.285732426255858,
-  "R": 0.298772,
+  "R": 0.298685,
   "knots": [
     0,
     0.008,
@@ -57,7 +57,7 @@
     0.958,
     1
   ],
-  "continuation": "Keep the degree-18 motion of the second native output as the background, its complete mixture fixed at all stages. Fit independent physical spline corrections at 19 times in the first half, with a symmetric middle chart. Add piecewise linear interpolation of corrections only. Reprice both motions on the same full time grid including interior times.",
+  "continuation": "Keep all nineteen actual positions and the original positive weights of the second native output. Use exact degree 18 in position, degree 36 in Gram. On the Chebyshev angle localize by root interpolation with a bounded derivative remainder, then subdivide position, reference, and both signs of the relative Gram error by Bernstein subdivision on a shared spatial chart.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -72,7 +72,7 @@
   "first_motion": 0,
   "start_eta": 0,
   "modes": 20,
-  "outer": 1.4935,
+  "outer": 1.493391,
   "speed_knots": [
     0,
     0.032,
@@ -116,7 +116,7 @@
     0.972,
     1
   ],
-  "odd_terms": 5,
+  "odd_terms": 0,
   "chunk": 380,
   "tolerance": 2e-8,
   "center": 0.5,
@@ -132,18 +132,19 @@
     "shift": 0.537,
     "off": [
       0,
-      0.00004,
-      0.063,
-      0.17,
-      0.26,
-      0.395,
-      0.512,
-      0.61,
-      0.701,
-      0.789,
-      0.89,
-      0.97,
-      0.9998
+      0.04561538461538461,
+      0.12253846153846154,
+      0.19946153846153847,
+      0.2763846153846154,
+      0.3533076923076923,
+      0.43023076923076925,
+      0.5071538461538462,
+      0.584076923076923,
+      0.661,
+      0.7379230769230769,
+      0.8148461538461539,
+      0.8917692307692308,
+      0.9686923076923077
     ]
   },
   "seam_order": 6,
@@ -159,56 +160,117 @@
     7,
     8
   ],
+  "fit": [
+    {
+      "nt": 38,
+      "az": 70,
+      "shift": 0.372,
+      "off": [
+        0,
+        0.069,
+        0.259,
+        0.447,
+        0.692,
+        0.842,
+        0.976
+      ],
+      "spec": 2.1,
+      "metric": 0.00125,
+      "guard": 0.946,
+      "guard_w": 0.117,
+      "mu": 0.00001,
+      "scale": 0.001,
+      "times": [
+        0.00017,
+        0.047,
+        0.154,
+        0.208,
+        0.281,
+        0.348,
+        0.414,
+        0.4535,
+        0.495
+      ],
+      "prices": [
+        [
+          172,
+          4,
+          0.00057,
+          0.962,
+          0.16
+        ],
+        [
+          234,
+          6,
+          0.00076,
+          0.969,
+          0.209
+        ]
+      ]
+    },
+    {
+      "nt": 52,
+      "az": 106,
+      "shift": 0.757,
+      "off": [
+        0,
+        0.031,
+        0.148,
+        0.294,
+        0.381,
+        0.5,
+        0.64,
+        0.813,
+        0.93,
+        0.998
+      ],
+      "spec": 2.1,
+      "metric": 0.00118,
+      "guard": 0.952,
+      "guard_w": 0.18,
+      "mu": 0.000002,
+      "scale": 0.001,
+      "times": [
+        0.00017,
+        0.047,
+        0.154,
+        0.208,
+        0.281,
+        0.348,
+        0.414,
+        0.4535,
+        0.495
+      ],
+      "prices": [
+        [
+          196,
+          4,
+          0.00056,
+          0.968,
+          0.198
+        ],
+        [
+          286,
+          7,
+          0.00086,
+          0.969,
+          0.24
+        ]
+      ]
+    }
+  ],
   "waist": 8,
   "point_pressure": 32,
   "introduce": false,
   "count": 180,
-  "ng": 6,
-  "probe": 9,
+  "order": 17,
+  "depth": 17,
+  "quadrant": 288,
+  "ng": 5,
+  "max_angle": 8,
+  "stop_after": 14,
+  "limit": 0.000632,
   "fraction": 0.31,
-  "nt": 18,
-  "full": 245,
-  "spatial": {
-    "angular": 60,
-    "az": 180,
-    "off": [
-      0,
-      0.097,
-      0.277,
-      0.512,
-      0.752,
-      0.915,
-      0.9996
-    ],
-    "add": [
-      0.004,
-      0.014,
-      0.025,
-      0.033,
-      0.044,
-      0.051,
-      0.063,
-      0.071,
-      0.082,
-      0.087,
-      0.096,
-      0.104,
-      0.116,
-      0.125,
-      0.144,
-      0.169,
-      0.192,
-      0.222,
-      0.297,
-      0.356,
-      0.62,
-      0.936,
-      0.991
-    ],
-    "mu": 0.00016,
-    "guard": 0.993,
-    "steps": 10,
-    "ratio": 0.68,
-    "dual": 54
-  }
+  "stopspan": 8,
+  "time_count": 48
 }
