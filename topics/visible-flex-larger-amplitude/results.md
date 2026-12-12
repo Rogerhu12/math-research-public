@@ -45,3 +45,5 @@
 - [R2525](results/R2525-two-free-functions-for-physical-rings-of-prescribed-material-speed.md) 逐圈实物可用两个自由函数实现精确角速，给出周期主法向高度存在唯一的显式充分条件。
 
 - [R2559](results/R2559-all-clock-intrinsic-core-on-the-actual-shoulder-sphere.md) 同一肩点全时共同内蕴球半径 1.2938278e−6，三次位置修正后严格小于 .002189 ppb，尚缺拼合。
+
+- [R2567](results/R2567-nonzero-curvature-clock-in-full-material-cells.md) 实物 82944 个材料胞与时段配对中 70831 个已证有整胞非零曲率时刻。
