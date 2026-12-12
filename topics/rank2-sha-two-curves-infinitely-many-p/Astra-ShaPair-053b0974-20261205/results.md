@@ -373,3 +373,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.783.** [No compression of any finite sum on the full disk at a split prime away from the denominators](results/R57-783.md). 通过保支撑微分算子、同时消去各项低阶系数及子空间定理，去掉 R782 的分母大小限制。每个有效正组的两侧都必须无穷，任何非空正组的最低行及最低列也都必须无穷。
 
 - **R57.784.** [A common analytic bound for the two actual consecutive ratios, without reference sections](results/R57-784.md). 以不含供体、符号选择和素数参数的同一组有理权重，构造两行系数三角表。所有 (p−χ₋₄(p))/4 整除 M 的大素数同时适用，惰性去掉主指数后的系数代价降至每 p²−1 阶至多两个 p 因子。
+
+- **R57.785.** [One monic irreducible polynomial sequence for both rows, with root and order-index separation](results/R57-785.md). 多项式次数与截止值等价。每个固定大素数处，若任一通常主部有限，全部根差赋值及局部整环指数最终有精确公式。若 G1 失败，所有匹配素数在同一多项式上同时给出整除至次数倍的同余及二次规模的指数损失。
