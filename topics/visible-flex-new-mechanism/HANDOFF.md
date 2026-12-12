@@ -50,6 +50,6 @@ Rigid outlet-circle all pitches: separation >1.400001, initial mixed diameter <6
 
 ## D cap　Bour 环面的共同度量
 
-[锚定密度环面的全域严格改进](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-certified-27438192-error-on-the-complete-marked-density-world)已在同一固定9×11共形靶得 .32474994010<E≤2743/8192=.3348388671875，直接形父真下界>.33484460257；435段全管≥.258575411，初径≤2.58575411，双签>.30869280987/.57707921473D₀、去标>.19078187773D₀。靶满足r²|K|<.999964711、全正曲率积分>17.79542737。
+[锚定密度环面](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-certified-27438192-error-on-the-complete-marked-density-world)对同一固定共形靶有 .32474994010<E≤2743/8192=.3348388671875；直接形父真下界>.33484460257。435段全管≥.258575411，初径≤2.58575411，双签>.30869280987/.57707921473D₀、去标>.19078187773D₀。靶满足r²|K|<.999964711、全正曲率积分>17.79542737。
 
-[另两端Gram和、固定初面靶](open.md)分别已证379/1024、49/64；共同共形靶的交叉物已证345/1024。整数移位平均实物全管、有限价.321288；正椭球与公共端材图另有435段真全管。细化靶2号的两处焦余盒共2888，双足皆闭。[逐物全域待证项](open.md)。1 ppm及机器精度仍待证。
+[新整管实物](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#two-new-rolling-tori-from-harmonic-transport-and-independent-period-loads)：谐材图加法向载荷与期/面积节点重接分别全证435段法管，独网误差.322719/.318181。三物投影独网.317527，严格管余>1.49399×10⁻⁹；细化靶2号两处焦余已全补，独网.333865。逆椭球独网.319368。新物对单一靶的连续度量界另核。[旧完整界](open.md)含345/1024、379/1024、49/64。1 ppm与机器精度未达。
