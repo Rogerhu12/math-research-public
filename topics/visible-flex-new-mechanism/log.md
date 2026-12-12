@@ -336,3 +336,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 16:40:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 [焦测度方向均方率](results/R940-more-than-half-a-derivative-of-mean-square-directional-control-at-charged-focal-points.md) 同峰物受力点的实际法导邻域均方偏差积分为O(h⁵ᐟ⁴)，a.e.受力方向有任意β<5/8的分数积分控制；含双饱和。
 
 - 2026-12-12 16:41:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 将多盘物形至十九控前后的早期日志与十七姿之前的一段结论索引分卷至 notes/020、021 对应文件。
+
+- [双肘独立变材料速度与转率，注册纬圈为非平面曲线](results/R940-independent-speed-and-bending-on-both-arms-gives-a-thick-closed-sphere-with-nonplanar-material-rings.md) 同一实际球全时管≥.270259、两签>.30156962D₀、去标>.14466344D₀，保面积/体积/总均曲，完整固定度量误差<.124098。

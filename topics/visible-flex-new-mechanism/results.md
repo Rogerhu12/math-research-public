@@ -375,3 +375,5 @@
 - R940 已证明 [焦压力按异侧球心分签](results/R940-directional-first-jets-on-singular-focal-stress-and-separation-by-the-opposite-center.md) 强校准给奇异压力下定向法导均方极限。以X+sRN作探针，同号只余零阶，异号正二阶投影有BV密度；焦压力局部≤Cr。含双率全饱和。
 
 - R940 已证明 [焦测度方向均方率](results/R940-more-than-half-a-derivative-of-mean-square-directional-control-at-charged-focal-points.md) 同峰物受力点的实际法导邻域均方偏差积分为O(h⁵ᐟ⁴)，a.e.受力方向有任意β<5/8的分数积分控制；含双饱和。
+
+- [双肘独立变材料速度与转率，注册纬圈为非平面曲线](results/R940-independent-speed-and-bending-on-both-arms-gives-a-thick-closed-sphere-with-nonplanar-material-rings.md) 同一实际球全时管≥.270259、两签>.30156962D₀、去标>.14466344D₀，保面积/体积/总均曲，完整固定度量误差<.124098。

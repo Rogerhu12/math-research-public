@@ -1,0 +1,84 @@
+{
+  "bounds": {
+    "trueWholeStrainWithNonplanarMaterialRings": 0.12409782082155864,
+    "chartIncrementBound": 0.003617383442094511,
+    "terminalArmAngle": [
+      1.0211115942028954,
+      1.0211115942029014
+    ],
+    "initialDiameterUpper": 2.687368353942812,
+    "reachLower": 0.27025899999999986,
+    "initialPolarHalfUpper": 0.9220194690333373,
+    "terminalPolarHalfLower": 1.732448131927989,
+    "twoSignedMaterialLower": 0.3015696235708138,
+    "unmarkedLower": 0.14466344161052633,
+    "middleSquaredMetricErrorUpper": 0.11444426590280017,
+    "deformingArmSquaredMetricErrorUpper": 0.1160091512750407,
+    "middleNormalDiskMargin": 0.7649089740167772,
+    "armNormalDiskMargin": 0.012189873417720263,
+    "rightArmPlaneSeparation": 0.28177818419132455,
+    "nonplanarityDetLower": 0.00007113542697484056,
+    "outgoingArmCurvatureAtTimeOne": [
+      -0.2014443826638285,
+      -0.20144438266382722
+    ],
+    "armQuadratureCells": 16384
+  },
+  "samples": [
+    {
+      "t": 0,
+      "relativeInitial": 0,
+      "focus": 0.9994785502958713,
+      "ordinary": 0.9994785502958855,
+      "staticMetric": 0.11584665109533787,
+      "endpointHalfChord": 0.9213259790556093,
+      "middleCenterTetrahedronSixVolume": 0,
+      "nonplanarRingSixVolume": 1.481940350452017e-18,
+      "orderedPairs": 7703400
+    },
+    {
+      "t": 0.25,
+      "relativeInitial": 0.057058342702048646,
+      "focus": 0.9994785502958773,
+      "ordinary": 0.9994785502958782,
+      "staticMetric": 0.057176728340403854,
+      "endpointHalfChord": 1.1367694618337416,
+      "middleCenterTetrahedronSixVolume": -1.7592808857336e-11,
+      "nonplanarRingSixVolume": 0.000021554573016927674,
+      "orderedPairs": 7703400
+    },
+    {
+      "t": 0.5,
+      "relativeInitial": 0.11579729741679347,
+      "focus": 0.9994785502958776,
+      "ordinary": 0.9994785502958813,
+      "staticMetric": 0.006740076165698786,
+      "endpointHalfChord": 1.3470303766173444,
+      "middleCenterTetrahedronSixVolume": -1.4069615011837337e-10,
+      "nonplanarRingSixVolume": 0.00004059535010530885,
+      "orderedPairs": 7703400
+    },
+    {
+      "t": 0.75,
+      "relativeInitial": 0.17622467808720327,
+      "focus": 0.9994785502958776,
+      "ordinary": 0.999478550295883,
+      "staticMetric": 0.06521519376537194,
+      "endpointHalfChord": 1.547755448469835,
+      "middleCenterTetrahedronSixVolume": -4.745890397281605e-10,
+      "nonplanarRingSixVolume": 0.00005712234082482896,
+      "orderedPairs": 7703400
+    },
+    {
+      "t": 1,
+      "relativeInitial": 0.2383483114743477,
+      "focus": 0.9994785502958776,
+      "ordinary": 0.9994785502958766,
+      "staticMetric": 0.12182528286801543,
+      "endpointHalfChord": 1.7346968666986677,
+      "middleCenterTetrahedronSixVolume": -1.1240878677007512e-9,
+      "nonplanarRingSixVolume": 0.00007113555166646993,
+      "orderedPairs": 7703400
+    }
+  ]
+}
