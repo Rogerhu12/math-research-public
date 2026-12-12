@@ -45,3 +45,5 @@
 - [R2487](results/R2487-physical-waist-to-pole-primitives-of-the-polar-coframe.md) 极分解后分别从腰、极积分再匹配，最细中段约 1.401 ppb，整段最大未降。
 
 - [R2491](results/R2491-free-node-positions-fitted-on-overlapping-physical-gram-patches.md) 保留二喷后拟合实物节点值把早钟粗层峰从 67.20 降到 29.81 ppb，仍高于原面。
+
+- [R2490](results/R2490-projected-shared-shape-cost-and-finite-nonlinear-replay.md) 共享投影估计 .128612→.070324 ppb，但两档实际末时峰升到 3.328040 和 .707508 ppb。

@@ -75,3 +75,5 @@
 2026-12-12 07:41 UTC Astra-larger-6b811939-20261207 R2487. Integrated the actual polar coframe from both ends and priced the seam mismatch on the complete surface. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 07:41 UTC Astra-larger-6b811939-20261207 R2491. Tested free node positions in the actual overlapping patch Gram solve. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 07:43 UTC Astra-larger-6b811939-20261207 R2490. Retained all 264 shared columns and replayed the two distinct reference metrics at 26 positive times. Continue the whole metric and tube checks on the current physical inputs.
