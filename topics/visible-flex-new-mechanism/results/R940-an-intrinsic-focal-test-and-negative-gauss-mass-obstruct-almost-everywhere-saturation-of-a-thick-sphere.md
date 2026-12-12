@@ -55,3 +55,23 @@ Let \(U\) denote the measurable region \(0<K<r^{-2}\) where \(H\) is definite. T
 A test requiring fewer point evaluations is available on connected **real analytic metric cells**. Form the binary quadratic \(P(v)=H(v,v)\) and binary cubic \(Q(v)=(\nabla_vH)(v,v)\). A common nonzero real root forces their homogeneous resultant to vanish. Its zero set is intrinsic, since invertible frame changes multiply the resultant by a nonzero factor. In an analytic frame the resultant is analytic even across \(K=0\) and \(K=r^{-2}\), using the polynomial expression for \(H\). A single rigorous nonzero value anywhere in a connected analytic metric cell proves the nonumbilic focal set in that entire cell has zero positive Gauss mass. It also rules out identically \(K=r^{-2}\) on that cell, so its umbilic focal set has zero mass as well. If such witnesses cover the cells up to area zero and \(\mathcal N<4\pi\), **no realization of that metric with reach at least \(r\) can be saturated almost everywhere at \(r\)**. The Gauss-map count itself started at \(C^{1,1}\); smoothness of \(X\) is never required across a parabolic curve or a spline seam.
 
 For a positive-error conformal realization \(e^{2f}g\), these tests use its own intrinsic curvature. A small uniform bound on \(f\) by itself does not transport the curvature mass or the Hessian test from the frozen reference \(g\). A fixed-input refinement converging exactly to \(g\) does permit the test on its exact limiting realizations. The existence of a complete one-ppm motion still needs all the other requirements in the topic.
+
+
+## A central interior ball can replace the negative-curvature test
+
+Suppose a closed ball \(\overline B(O,b)\) is contained in the enclosed body. If a globally supporting foot \(p\) at a regular direction \(n\) has paired inward contact as above, its partner is \(p-2rn\) with outward normal \(-n\). The partner's exterior radius-\(r\) ball has center \(p-3rn\). Its interior is disjoint from the central interior ball, forcing
+\[
+                          |p-3rn-O|\ \ge\ b+r .
+\]
+Thus any positive area of directions where *every* supporting foot violates this bound must be supplied by focal supporting feet under the saturation hypothesis. The same argument uses any known interior ball and does not require its center to be a symmetry center.
+
+In particular take \(b=r\), set \(H=\max_{p\in\Sigma}|p-O|\), and assume \(r<H<5r\). At a maximizing foot \(p_0=O+Hn_0\), any supporting foot \(p\) in direction \(n\) satisfies \(n\cdot(p-O)\ge H\,n\cdot n_0\), so
+\[
+ |p-3rn-O|^2\le H^2+9r^2-6rH\,n\cdot n_0<4r^2
+ \quad\hbox{when}\quad n\cdot n_0>\frac{H^2+5r^2}{6rH}.
+\]
+The cutoff is strictly less than one in the stated range. Focal supporting normals therefore occupy at least
+\[
+                  2\pi\left(1-\frac{H^2+5r^2}{6rH}\right)>0
+\]
+of spherical area. If all analytic material cells have passed the nonzero resultant test, this already contradicts almost-everywhere saturation, regardless of the amount of negative curvature. For \(b>r\) the angular cutoff uses \(H^2+9r^2-(b+r)^2\) in its numerator. For a centrally symmetric embedded sphere of reach at least \(r\), the center ball is interior as proved by the [signed-distance and central reflection argument](https://github.com/Rogerhu12/math-research-public/commit/8939dcf3); alternatively it suffices to prove interiority and the ball for the particular family. Central symmetry also gives \(H=D/2\). The diameter or supporting cap here belongs to the same instantaneous surface whose saturation is tested.
