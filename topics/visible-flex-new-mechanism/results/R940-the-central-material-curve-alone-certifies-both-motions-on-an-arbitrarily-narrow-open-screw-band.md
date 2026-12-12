@@ -1,0 +1,9 @@
+# Both signs of the macroscopic material displacement persist on arbitrarily thin screw strips
+
+All marked points can be kept on the single material curve `s=0` of the [revised screw meridian](./R940-a-new-initial-screw-phase-and-meridian-fit-the-inward-hull-and-marked-displacement-after-the-four-ball-obstruction.md). At the true initial pitch `−.245` and terminal pitch `1.557`, five points force a maximal displacement exceeding `2.6285638967` for every proper rigid motion. Six points force a displacement exceeding `2.8465608104` for every orientation-reversing rigid motion. The full closed diameter budget `8.7` needs `2.61`.
+
+The entries in the receipt give the transverse fractions `w/(4π)=index/288` and nonnegative integer weights, normalized within each sign. The longitudinal coordinate is always zero. Each endpoint cloud uses 147456 closed intervals in its true meridional and longitudinal primitives. A weighted four-dimensional Procrustes test on the interval midpoints, followed by subtraction of the weighted position uncertainties, certifies the two numbers.
+
+Consequently any positive-width retained strip surrounding that central curve has the same two witnesses. Its exact common first fundamental form and the earlier focal certificate survive restriction. Its initial inward centers are a subset of the previously enclosed family. Strictness of the endpoint bounds also preserves both conclusions on a sufficiently short time interval preceding the terminal phase. A complete closing surface must still satisfy its geometric constraints at every time. This result permits the transverse retained width to be chosen after designing the rest of the surface.
+
+[Reproducible central witnesses](../scripts/r940_pay_both_motion_signs_with_actual_marks_on_the_central_screw_curve.js) · [Weights and directed prices](../computations/20261212-actual-central-curve-macroscopic-marks-on-the-changed-screw-meridian.json)

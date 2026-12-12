@@ -42,6 +42,8 @@ The changed screw family with initial pitch −.245 and final 1.557 has common m
 
 The complete extension now has strict focal radius >.92 and [both signs of center separation at intrinsic distance ≤.92](results/R940-short-intrinsic-paths-on-the-complete-curvature-controlled-extension-separate-opposite-signed-ball-centers.md).
 
+Any strictly positive width may be retained: [the central curve already pays both marked discrepancies](results/R940-the-central-material-curve-alone-certifies-both-motions-on-an-arbitrarily-narrow-open-screw-band.md) >2.6285638967/2.8465608104.
+
 ## D cap　Bour 环面的共同度量
 
 [锚定密度环面](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-certified-27438192-error-on-the-complete-marked-density-world)对同一固定共形靶有 .32474994010<E≤2743/8192=.3348388671875；直接形父真下界>.33484460257。435段全管≥.258575411，初径≤2.58575411，双签>.30869280987/.57707921473D₀、去标>.19078187773D₀。靶满足r²|K|<.999964711、全正曲率积分>17.79542737。

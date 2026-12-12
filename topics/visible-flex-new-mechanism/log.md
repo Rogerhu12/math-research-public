@@ -400,3 +400,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 21:14:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 [同靶五姿九层全域](results/R940-ninth-level-five-entire-embeddings-strictly-below-2-648-ppm-on-the-unchanged-middle.md) 2.53768621<E₉<2.648<2.65885097<E₈ ppm，管≥.298654。原标任靶>1.26884，续改真物和时隙。 整物区间脚本及 .github/workflows/arclength-oval-direct-physical-positions.yml 接入九层位移。
 
 - 2026-12-12 21:24:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 移存前段日志与结论索引，保留入口。执行进程重置后已由主干、研究分支与原生计算续上，无需重跑已完成的核验。
+
+- [Central curve alone pays both rigid-motion signs](results/R940-the-central-material-curve-alone-certifies-both-motions-on-an-arbitrarily-narrow-open-screw-band.md) — On the revised screw movie every positive strip width preserves true material end bounds >2.6285638967/2.8465608104 against a complete initial diameter budget of 8.7.
