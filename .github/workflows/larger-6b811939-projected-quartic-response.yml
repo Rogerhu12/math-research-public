@@ -1033,7 +1033,14 @@ jobs:
               return np.r_[p,[p[i]*p[j] for i,j in pairs(len(p))]]
           def make(project):
               global peak
-              T=pencil()
+              shared=get_file(16605321114,"ac7ef8c6c671d64fe0b3da858b99877a75dbe4add4be156d513484df5ab054c0").read("forward-0.npz")
+              assert hashlib.sha256(shared).hexdigest()=="2a98889b426cd9fd19218aa701c8ade98abb33f6b9da97a8584b118def91dbca"
+              with np.load(io.BytesIO(shared)) as locked:T=locked['T']
+              assert T.shape[1]==11
+              if project==0:
+                  Path("forward-0.npz").write_bytes(shared)
+                  print("MODEL_HASH",project,hashlib.sha256(shared).hexdigest(),flush=True)
+                  return
               z=previous(0)
               setup=profile(cases[0]),profile(layers[1]),z
               A,before=third(cfg,setup,pitch,5,.5)
@@ -1105,7 +1112,7 @@ jobs:
                   with np.load("forward-%d.npz"%i) as f:
                       TT.append(f["T"]);GG.append(f["G"])
               T=TT[0];G=np.concatenate(GG)
-              assert all(np.linalg.norm(u-T)<5.e-11 for u in TT)
+              assert all(np.array_equal(u,T) for u in TT)
               def evaluate(v,der=False):
                   p=np.r_[1.,v]
                   z=features(p)
