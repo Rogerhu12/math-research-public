@@ -7,8 +7,14 @@ permissions:
   contents: read
   actions: read
 jobs:
-  prepare:
+  jets:
     runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        level: [0,1,2]
+        side: [0,1]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -23,263 +29,217 @@ jobs:
           git diff "$baseline" origin/main -- "${rules[@]}"
           echo "READ_HEAD $(git rev-parse origin/main)"
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: new-fit-input
-          run-id: 48899753979
+          name: spline-signed-common
+          run-id: 48887082895
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
       - uses: actions/download-artifact@v4
         with:
-          pattern: new-shape-2-*
+          pattern: new-shape-${{ matrix.level }}-*
           run-id: 48899753979
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/data/fresh
-      - name: Prepare the nested clock and physical native-break dictionaries
+      - name: Enclose all signed spatial jets of the actual ten material positions
         run: |
+          set -euo pipefail
           cd "$RUNNER_TEMP/data"
-          cat > native.py <<'NATIVE'
-          """Fit real positions on native radial breaks at two nested sets of physical times."""
-          import gc,hashlib,json,sys
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > freshjets.py <<'PROGRAM'
+          """Signed native material jets of the thirty actual position increments, on their stored nonuniform knots."""
           from pathlib import Path
+          import sys,json,hashlib
           import numpy as np
-          import field as U
-          import fixed_local as S
-          import adaptive as A
-          import curved as C
-          import joined as J
-          import three as T
-          from direct import choose
+          from flint import arb,ctx
+          import spline201 as S
+          import rational201 as R
           
-          def bracket(ts,t):
-              i=int(np.clip(np.searchsorted(ts,t,side='right')-1,0,len(ts)-2))
-              return i,float(np.clip((t-ts[i])/(ts[i+1]-ts[i]),0.,1.))
+          def run(level,side):
+              ctx.prec=200;s=S.S;files=sorted(Path('fresh').glob('new-field-%d-*.npz'%level));assert len(files)==10
+              alljet=[];times=[];scale=[]
+              for p in files:
+                  with np.load(p,allow_pickle=False) as d:
+                      z=d['coeff'];kn=[d[k] for k in ('x','y','q')];times.append(float(d['time']))
+                  peak=max(float(np.max(abs(z))),1e-240);plans=[R.plan(kn,s.X,s.geom.R,s.seam,h) for h in range(3)]
+                  rr=S.old_ranges([R.q(x)*R.q(s.geom.R if side else s.X) for x in kn[side]],list(map(R.q,s.yk if side else s.xk)))
+                  qq=S.old_ranges([R.qa(R.q(x))*arb.pi()/2 for x in kn[2]],[(arb(j)/12).atan()*2 for j in range(13)])
+                  out=np.empty((2,len(rr),12,5,3));off=0
+                  for h,(zp,em,P,m,nb,ax,mark) in enumerate(plans):
+                      n=zp.shape[1]*P.shape[1]+len(m);c=z[off:off+n];off+=n
+                      cut=slice(nb,None) if side else slice(0,nb)
+                      sc=(zp[cut]@c[:-len(m)].reshape(zp.shape[1],P.shape[1]))@P.T;hm=em[cut]*c[-len(m):]
+                      e=4.2e-12*peak+1.e-230
+                      raw=S.native(sc,hm,e,e,(ax[side],ax[2]),None,m,h,S.trigtable(kn[2],m,h))
+                      b=S.remap(S.jets(raw,side,ax[side]),rr,qq).transpose(1,2,3,0)
+                      pad=5e-13*np.max(abs(b),axis=0)+1.e-220
+                      out[:,:,:,:,h]=b+np.stack((-pad,pad))
+                  assert off==len(z) and np.all(out[0]<=out[1]) and np.isfinite(out).all()
+                  alljet.append(out);scale.append(float(np.max(abs(out))))
+              a=np.array(alljet);assert np.all(np.diff(times)>0)
+              stem='freshjet-%d-%d'%(level,side);np.savez_compressed(stem+'.npz',t=times,bounds=a)
+              p=Path(stem+'.json');mx=np.max(abs(a),axis=(0,1,2,3))
+              p.write_text(json.dumps(dict(level=level,chart=side,t=times,jet=mx.tolist(),sha=hashlib.sha256(Path(stem+'.npz').read_bytes()).hexdigest()),allow_nan=False))
+              print('FRESH_SIGNED',level,side,mx.tolist(),float(np.linalg.norm(mx[:2])),hashlib.sha256(p.read_bytes()).hexdigest())
+          if __name__=='__main__':run(*map(int,sys.argv[1:]))
+          PROGRAM
+          export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2
+          python -u freshjets.py ${{ matrix.level }} ${{ matrix.side }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fresh-signed-${{ matrix.level }}-${{ matrix.side }}
+          path: ${{ runner.temp }}/data/freshjet-*
+  metric:
+    needs: jets
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 7
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: last-native-metric
+          run-id: 48899746795
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: small-metric-*
+          run-id: 48899746795
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/data/last
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: direct-check-*
+          run-id: 48893427623
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/data/nodes
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fresh-signed-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/data
+      - name: Certify the true time-varying baseline and three added material interpolants on every native root
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 python-flint==0.8.0
+          cat > freshroots.py <<'PROGRAM'
+          """Full-time signed bound for additions to the actual interpolated twelve-direction baseline."""
+          from pathlib import Path
+          import hashlib,json,sys
+          import numpy as np
+          import gram12 as G
+          import whole as H
           
-          def interp(ts,vals,t):
-              i,h=bracket(ts,t)
-              return (1.-h)*vals[i]+h*vals[i+1]
+          def weights(ts,u):
+              z=np.zeros((len(u),len(ts)));j=np.clip(np.searchsorted(ts,u,side='right')-1,0,len(ts)-2)
+              a=np.clip((u-ts[j])/(ts[j+1]-ts[j]),0.,1.)
+              rows=np.arange(len(u));z[rows,j]=1.-a;z[rows,j+1]=a;return z
           
-          def geometry():
-              records=sorted(r for p in Path('nodes').glob('direct-*.json') for r in json.loads(p.read_text()))
-              assert len(records)==1734 and all(r[0]==i for i,r in enumerate(records))
-              times=np.array([r[1] for r in records]);b=np.maximum(0.,np.array([r[-1] for r in records]))
-              b/=np.maximum(1.,b.sum(axis=1,keepdims=True))
-              return times,b,T.geometry()
-          
-          def incoming():
-              paths=sorted(Path('fresh').glob('new-field-2-*.npz'));assert len(paths)==10
-              bank=[]
-              for p in paths:
-                  with np.load(p,allow_pickle=False) as f:
-                      bank.append((float(f['time']),tuple(f['shape']),[f[k].copy() for k in ('x','y','q')],f['coeff'].copy()))
-              assert np.all(np.diff([d[0] for d in bank])>0) and bank[0][0]>0. and bank[-1][0]<1.
-              _,sh,kn,z=bank[0];bank.insert(0,(0.,sh,kn,np.zeros_like(z)))
-              return bank
-          
-          def schedule(bank):
-              coarse=np.r_[[d[0] for d in bank],1.]
-              return coarse,np.sort(np.r_[coarse,(coarse[1:]+coarse[:-1])/2])[1:]
-          
-          def oldjet(G,bank,t):
-              i,h=bracket([d[0] for d in bank],t)
-              d=None
-              for j,a in [(i,1.-h),(i+1,h)]:
-                  _,shape,kn,z=bank[j];A.install(shape,kn)
-                  v=C.physical(shape,G,0.,z)
-                  d=a*v if d is None else d+a*v
+          def lookup():
+              d={}
+              for path,pattern in [('oldmetric','gram12-*.json'),('nodeprev','gram-node-*.json'),('last','small-gram-*.json')]:
+                  files=sorted(Path(path).glob(pattern));assert len(files)==24
+                  for p in files:
+                      for row in json.loads(p.read_text()):
+                          k=tuple(row[:4]);v=np.minimum(float(row[4]),np.array(row[6]))
+                          d[k]=np.minimum(d[k],v) if k in d else v
+              assert len(d)==20736 and all(x.shape==(4,9) and x.max()<1 for x in d.values())
               return d
           
-          def baseline(G,O,D,geom,t,b):
-              L,curve,L4,path=geom
-              return U.baseline(G,O,D,L,curve,L4,path,t,b)
-          
-          def newknots(G,F,coarse):
-              x,y,q=G.coords
-              peak=np.max(abs(np.linalg.eigvalsh(C.residual(C.tangent(G,F)))),axis=1).reshape(len(x)+len(y),len(q))
-              result=[]
-              for original,coord,energy,native,target in zip(coarse,(x/S.X,y/S.geom.R,q/(np.pi/2)),
-                   (peak[:len(x)].max(1),peak[len(x):].max(1),peak.max(0)),
-                   (S.xk/S.X,S.yk/S.geom.R,np.array([])),(126,86,64)):
-                  h=original.copy()
-                  w=.025+.975*(energy/max(energy.max(),1.e-15))**3
-                  while len(h)-1<target:
-                      score=[]
-                      for a,b in zip(h,h[1:]):
-                          pick=(a<=coord)&(coord<=b)
-                          score.append((b-a)*(max(w[pick]) if pick.any() else np.interp((a+b)/2,coord,w)))
-                      j=int(np.argmax(score));a,b=h[j:j+2];mid=(a+b)/2
-                      # Align new radial breaks with the original physical surface where the third jet changes.
-                      pool=native[(native>a+.23*(b-a))&(native<b-.23*(b-a))]
-                      if len(pool):mid=pool[np.argmin(abs(pool-mid))]
-                      h=np.insert(h,j+1,mid)
-                  result.append(h)
-              return tuple(len(h)-1 for h in result),result
-          
-          def fit(index):
-              times,weights,geo=geometry();L,curve,L4,path=geo;bank=incoming();coarse,ss=schedule(bank)
-              t=float(ss[index]);b=interp(times,weights,t)
-              P,OP,DP=J.grid(J.coords(221,147,169,.413),L,L4)
-              pose=baseline(P,OP,DP,geo,t,b);prior=oldjet(P,bank,t)
-              trial=[(C.size(C.residual(C.tangent(P,pose+a*prior))),a) for a in (0.,.125,.25,.5,.75,1.) if C.curvature(pose+a*prior)<3.015]
-              assert trial;scale=float(min(trial)[1]);sh,kn=newknots(P,pose+scale*prior,bank[-1][2])
-              del pose,prior,P,OP,DP;gc.collect()
-              A.install(sh,kn);G=C.ap.Atlas(sh,3,.713);O=C.set_reference(G,L);x,y,q=G.coords;D=S.Operator(x,y/S.geom.R,q,L4,74,40)
-              B,OB,DB=J.grid(J.coords(313,209,223,.941),L,L4)
-              f=baseline(G,O,D,geo,t,b)+scale*oldjet(G,bank,t)
-              g=baseline(B,OB,DB,geo,t,b)+scale*oldjet(B,bank,t)
-              A.install(sh,kn);v=C.tangent(G,f);z=np.zeros(G.n)
-              def check(z):
-                  a=g+C.physical(sh,B,0.,z)
-                  return [1000.*C.size(C.residual(C.tangent(B,a))),C.curvature(a)]
-              stages=[check(z)]
-              for j in range(4):
-                  base=v+G.transform(z)
-                  dz=C.update(G,base,(1.e-10,5.e-12)[j])[0] if j<2 else U.reweighted(G,base,(5,12)[j-2],5.e-12)
-                  physical=f+C.physical(sh,G,0.,z);inc=C.physical(sh,G,0.,dz);tan=G.transform(dz)
-                  trial=[(C.size(C.residual(base+a*tan)),-a) for a in (0.,.0625,.125,.25,.5,.75,1.) if C.curvature(physical+a*inc)<3.015]
-                  if not trial:break
-                  cost,neg=min(trial);z-=neg*dz;stages.append(check(z))
-                  print('NATIVE_FIT',index,t,j,-neg,1000.*cost,stages[-1],flush=True)
-              stem='native-%02d'%index
-              np.savez_compressed(stem+'.npz',time=t,amp=scale,shape=sh,x=kn[0],y=kn[1],q=kn[2],z=z)
-              p=Path(stem+'.json');p.write_text(json.dumps(dict(index=index,t=t,amp=scale,shape=sh,dof=int(G.n),stages=stages),allow_nan=False))
-              print('NATIVE_FINAL',index,t,sh,G.n,scale,stages,hashlib.sha256(p.read_bytes()).hexdigest())
-          
-          def basemovie(O,D,H,mapper,curve,path,t,b):
-              f=O.baseline(t)+O.real(curve(t))
-              for i,p in enumerate(path):f+=b[i]*D.real(p(t))
-              w=mapper(t)
-              for i,h in enumerate(H):f+=((b[3+3*i:6+3*i]@w)@h).reshape(f.shape)
-              return f
-          
-          def audit(shard):
-              times,weights,geo=geometry();L,curve,L4,path=geo;bank=incoming();coarse,dense=schedule(bank)
-              G,OG,DG=J.grid(J.coords(181,125,137,.327),L,L4);B,OB,DB=J.grid(J.coords(287,193,201,.893),L,L4)
-              H,Z,mapper=J.splines(G,B)
-              t0=[r[0] for r in bank];og=[];ob=[]
-              for t,sh,kn,z in bank:
-                  A.install(sh,kn);og.append(C.tangent(G,C.physical(sh,G,0.,z)));ob.append(C.physical(sh,B,0.,z))
-              gs=[np.zeros_like(og[0])];bs=[np.zeros_like(ob[0])];ts=[0.];files=sorted(Path('resolved').glob('native-*.npz'));assert len(files)==len(dense)
-              for p,want in zip(files,dense):
-                  with np.load(p,allow_pickle=False) as f:
-                      t=float(f['time']);assert t==want
-                      sh=tuple(f['shape']);kn=[f[k].copy() for k in ('x','y','q')];z=f['z'].copy();a=float(f['amp'])
-                  A.install(sh,kn);gs.append(a*interp(t0,og,t)+C.tangent(G,C.physical(sh,G,0.,z)));bs.append(a*interp(t0,ob,t)+C.physical(sh,B,0.,z));ts.append(t)
-              ix=[i for i,t in enumerate(ts) if t in coarse];assert len(ix)==len(coarse);cg=[gs[i] for i in ix];cb=[bs[i] for i in ix]
-              probes=np.unique(np.r_[ts,(np.arange(384)+.583)/384.,.5*(1.-np.cos(np.pi*np.arange(81)/80.)),times[(times>=.008)&(times<=.026)]])
-              out=[]
-              for i,t in enumerate(probes):
-                  if i%12!=shard:continue
-                  b=interp(times,weights,t);f=C.tangent(G,basemovie(OG,DG,H,mapper,curve,path,t,b));g=basemovie(OB,DB,Z,mapper,curve,path,t,b)
-                  dg=np.array([interp(t0,og,t),interp(coarse,cg,t),interp(ts,gs,t)]);db=[interp(t0,ob,t),interp(coarse,cb,t),interp(ts,bs,t)]
-                  x=np.empty(0);stages=[]
-                  for k in range(4):
-                      gap=0.
-                      if k:
-                          a=np.r_[x,0.];x,gap,ii=choose(f,dg[:k],a) if t else (a,0.,0)
-                      full=g.copy()
-                      for a,d in zip(x,db):full+=a*d
-                      stages.append([1000.*C.size(C.residual(C.tangent(B,full))),C.curvature(full),float(gap),x.tolist()])
-                  out.append([i,float(t),len(probes),stages])
-              p=Path('native-audit-%02d.json'%shard);p.write_text(json.dumps(out,allow_nan=False))
-              print('NATIVE_AUDIT',shard,len(out),[max(r[3][k][0] for r in out) for k in range(4)])
-          if __name__=='__main__':(fit if sys.argv[1]=='fit' else audit)(int(sys.argv[2]))
-          NATIVE
-          python -m py_compile native.py
+          def run(sec):
+              db=lookup()
+              rows=sorted(r for p in Path('nodes').glob('direct-*.json') for r in json.loads(p.read_text()))
+              assert len(rows)==1734 and all(r[0]==i for i,r in enumerate(rows))
+              clocks=np.array([r[1] for r in rows]);raw=np.maximum(0.,np.array([r[-1] for r in rows]))
+              raw/=np.maximum(1.,raw.sum(axis=1,keepdims=True));raw=np.c_[np.maximum(0.,1-raw.sum(axis=1)),raw]
+              x,y,U,V,wt,seam=H.loadbody();aa=H.angles(12);f,g=[np.vstack([a[1][i] for a in aa]) for i in range(2)];out=[]
+              for side,(r,body) in enumerate(((x,U),(y,V))):
+                  Z=[]
+                  for il in range(3):
+                      with np.load('freshjet-%d-%d.npz'%(il,side),allow_pickle=False) as d:
+                          if il==0:ns=np.r_[0.,d['t']]
+                          assert np.array_equal(ns[1:],d['t'])
+                          Z.append(d['bounds'][:,:,:,:,:2,:].copy())
+                  Z=np.array(Z)
+                  with np.load('correction%d.npz'%side,allow_pickle=False) as d:base=d['bounds'][:,:,:,:,:2,:].copy()
+                  source=.03 if side else .38;gmin=.74390 if side else .05187
+                  cuts=np.array([0,1,2,3,4,6,8,10,12,13,14,15,16])/16.
+                  tabs=[]
+                  for a,b in zip(cuts,cuts[1:]):
+                      ts=np.unique(np.r_[a,b,clocks[(a<clocks)&(clocks<b)],ns[(a<ns)&(ns<b)]])
+                      tabs.append((weights(clocks,ts)@raw,weights(ns,ts)))
+                  for j in range(sec,len(r)-1,24):
+                      for t in range(3):
+                          a,wr=H.finite_radial(r,body[t],j,side,V[t],seam);nr=len(wr)
+                          O=np.zeros((12,26,51,nr,2,3))
+                          for h in range(3):
+                              for k in range(2):
+                                  tab=g if (h==1)^(k==1) else f
+                                  O[:,:,:,:,k,h]=(a[:,:,k+1,h]@tab.T).reshape(26,nr,12,51).transpose(2,0,3,1)
+                          assert np.max(abs(O))<100;ww=G.scalar_w(wt[t])
+                          for q in range(12):
+                              mesh=np.stack((O[q].min(axis=(1,2)),O[q].max(axis=(1,2))),axis=1)[:,:,None,:,:]
+                              zones=[v for u,w in zip(G.split_time(mesh,wt[t]),ww) for v in G.split_time(u,w)]
+                              old=db[side,j,t,q];best=1.;peak=0.;peaks=[];starts=[]
+                              B=Z[:,:,:,j,q].reshape(-1,2,2,3)
+                              cross=(2*.00004/gmin)*np.sqrt(np.sum(np.max(abs(B),axis=1)**2,axis=(1,2)))
+                              for h,zone in enumerate(zones):
+                                  n=4*t+h;lo=zone.min(axis=(0,1,2))+base[0,n,j,q]-6.e-8
+                                  hi=zone.max(axis=(0,1,2))+base[1,n,j,q]+6.e-8
+                                  lin,quad=G.bound(lo,hi,B,gmin,1.);v=lin+quad
+                                  if not side:
+                                      l,k=G.bound(lo,hi,B,.575,4.);v=np.minimum(v,l+k)
+                                  mid=.5*(lo+hi);gg=mid@mid.T
+                                  if np.linalg.det(gg)>1.e-9:
+                                      W=np.linalg.inv(np.linalg.cholesky(gg))
+                                      if np.max(abs(W))<50:
+                                          l,k=G.bound(lo,hi,B,None,W);v=np.minimum(v,l+k)
+                                  price=(1.e6*(v+cross)*(1+6.e-11)+.000005).reshape(3,10)
+                                  wo,wn=tabs[n];prior=wo@np.r_[source,np.full(3,.869),old[h]]+.0000002
+                                  inc=wn[:,1:]@price.T+.0000002
+                                  bound=np.max(prior[:,None]+inc);peak=max(peak,float(bound))
+                                  best=min(best,float(np.min((1-prior[:,None]-.000001)/inc)))
+                                  peaks.append(float(bound));starts.append(float(prior.max()))
+                              out.append([side,j,t,q,peak,max(0.,best),peaks,starts])
+              p=Path('fresh-root-%02d.json'%sec);p.write_text(json.dumps(out,allow_nan=False,separators=(',',':')))
+              print('FRESH_DOMAINS',sec,len(out),sum(r[4]<1 for r in out),min(r[5] for r in out),max(r[4] for r in out))
+          if __name__=='__main__':run(int(sys.argv[1]))
+          PROGRAM
+          export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2
+          python -u freshroots.py ${{ matrix.part }}
       - uses: actions/upload-artifact@v4
         with:
-          name: native-common
-          path: ${{ runner.temp }}/data/
-  fit:
-    needs: prepare
-    runs-on: ubuntu-latest
-    timeout-minutes: 220
-    strategy:
-      fail-fast: false
-      max-parallel: 5
-      matrix:
-        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]
-    steps:
-      - name: Pull main and read the governing README differences
-        shell: bash
-        run: |
-          set -euo pipefail
-          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
-          cd "$RUNNER_TEMP/readout-repo"
-          until git pull --rebase origin main; do sleep 10; done
-          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
-          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
-          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
-          git diff "$baseline" origin/main -- "${rules[@]}"
-          echo "READ_HEAD $(git rev-parse origin/main)"
-          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - uses: actions/download-artifact@v4
-        with:
-          name: native-common
-          path: ${{ runner.temp }}/data
-      - name: Solve the next full spatial position on aligned material breaks
-        run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP/data"
-          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3
-          python -u native.py fit ${{ matrix.part }}
-      - uses: actions/upload-artifact@v4
-        with:
-          name: native-fit-${{ matrix.part }}
-          path: ${{ runner.temp }}/data/native-[0-9]*
-  audit:
-    needs: fit
-    runs-on: ubuntu-latest
-    timeout-minutes: 220
-    strategy:
-      fail-fast: false
-      max-parallel: 6
-      matrix:
-        part: [0,1,2,3,4,5,6,7,8,9,10,11]
-    steps:
-      - name: Pull main and read the governing README differences
-        shell: bash
-        run: |
-          set -euo pipefail
-          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
-          cd "$RUNNER_TEMP/readout-repo"
-          until git pull --rebase origin main; do sleep 10; done
-          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
-          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
-          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
-          git diff "$baseline" origin/main -- "${rules[@]}"
-          echo "READ_HEAD $(git rev-parse origin/main)"
-          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - uses: actions/download-artifact@v4
-        with:
-          name: native-common
-          path: ${{ runner.temp }}/data
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: native-fit-*
-          merge-multiple: true
-          path: ${{ runner.temp }}/data/resolved
-      - name: Audit nested whole-time material-position words
-        run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP/data"
-          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3
-          python -u native.py audit ${{ matrix.part }}
-      - uses: actions/upload-artifact@v4
-        with:
-          name: native-audit-${{ matrix.part }}
-          path: ${{ runner.temp }}/data/native-audit-*.json
+          name: fresh-domain-${{ matrix.part }}
+          path: ${{ runner.temp }}/data/fresh-root-*.json
   summary:
-    needs: audit
+    needs: metric
     runs-on: ubuntu-latest
     steps:
       - name: Pull main and read the governing README differences
@@ -297,20 +257,31 @@ jobs:
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
       - uses: actions/download-artifact@v4
         with:
-          pattern: native-audit-*
+          pattern: fresh-domain-*
           merge-multiple: true
           path: ${{ runner.temp }}/data
-      - name: Reconcile all time phases of the independent whole-body audit
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fresh-signed-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/data
+      - name: Reconcile every root and both regular material frames
         run: |
           cd "$RUNNER_TEMP/data"
-          python - <<'CHECK'
-          import hashlib,json
+          python - <<'REPORT'
+          import hashlib,json,math
           from pathlib import Path
-          p=sorted(Path('.').glob('native-audit-*.json'));assert len(p)==12
-          rs=sorted(r for a in p for r in json.loads(a.read_text()))
-          assert len(rs)==rs[0][2] and all(r[0]==i and r[2]==len(rs) for i,r in enumerate(rs))
-          for k in range(4):
-              worst=max(rs,key=lambda r:r[3][k][0])
-              print('NATIVE_MOVIE',k,len(rs),worst[1],worst[3][k],max(r[3][k][1] for r in rs),max(r[3][k][2] for r in rs))
-          print('NATIVE_AUDIT_HASH',hashlib.sha256(b''.join(f.read_bytes() for f in p)).hexdigest())
-          CHECK
+          p=sorted(Path('.').glob('fresh-root-*.json'));v=[r for a in p for r in json.loads(a.read_text())]
+          assert len(p)==24 and len(v)==20736 and len(set(tuple(r[:4]) for r in v))==20736
+          for side in range(2):
+              a=[r for r in v if r[0]==side];step=min(r[5] for r in a);beta=1.
+              while beta>step and beta>2**-80:beta*=.5
+              if step<=0:beta=0.
+              print('FULL_FRESH_DOMAIN',side,len(a),sum(r[4]<1. for r in a),step,beta,max(r[4] for r in a),max(max(r[7]) for r in a))
+              print('FRESH_WORST',side,max(a,key=lambda r:r[4]))
+          print('FRESH_ROOT_HASH',hashlib.sha256(b''.join(f.read_bytes() for f in p)).hexdigest())
+          p=sorted(Path('.').glob('freshjet-*.json'));assert len(p)==6
+          for f in p:
+              w=json.loads(f.read_text());print('FRESH_JET',w['level'],w['chart'],math.sqrt(sum(x*x for q in w['jet'][:2] for x in q)),[max(q) for q in w['jet'][2:]])
+          print('FRESH_DERIVATIVE_HASH',hashlib.sha256(b''.join(f.read_bytes() for f in p)).hexdigest())
+          REPORT
