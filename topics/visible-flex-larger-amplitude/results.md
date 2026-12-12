@@ -29,3 +29,5 @@
 - [R2718](results/R2718-strict-global-improvement-at-all-thirteen-clocks-of-one-metric.md) 同一初面十三钟从第三到第四层的真整球峰逐钟严格下降，十钟低于 .01 ppb，另三钟严格在目标以上。十三钟最大值从高于 .07949468 降至 .02295347 与 .025 ppb 之间。
 
 - [R2722](results/R2722-the-full-cost-of-including-thirty-one-over-forty-eight.md) 在同一第三层上，加入含 31/48 的八钟后，共同初值 129 维线性拟合的带罚峰从 6.67104 降至 1.20432 个 1e−11 单位。只优化残差降到 .85246，带罚峰升至 2.33684。
+
+- [R2667](results/R2667-transporting-a-changed-initial-surface-back-to-the-b-metric.md) 转回原 B 时，.972 理想切框低于 .006 ppb，实际位置误差超过 14 ppb，投影为可积场仍超过 10 ppb。
