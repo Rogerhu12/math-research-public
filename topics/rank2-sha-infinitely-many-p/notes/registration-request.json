@@ -2,60 +2,88 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2455,
-      "source": "notes/2026-12-12-the-global-division-depth-of-the-actual-faithful-tame-component-and-a-half-primitive-bound.md",
-      "result": "results/R2455-the-global-division-depth-of-the-actual-faithful-tame-component-and-a-half-primitive-bound.md",
-      "title": "The global division depth of the actual faithful tame component and a half-primitive bound",
-      "summary": "在非零强分裂射线上，两向忠实分量至少 $(1/2-o(1))\\varphi(r-1)$ 枚在全阿贝尔域原始。真 Teich 指定分量除深至多 $(1+O(\\log\\log r/\\log r))\\varphi(r-1)/2$。除尽后在原轨道域上可加任意有限阿贝尔分裂条件检出。"
+      "number": 2463,
+      "source": "notes/2026-12-12-one-effective-auxiliary-isolates-the-genuine-unit-angular-row-and-attains-all-original-primary-minima.md",
+      "result": "results/R2463-one-effective-auxiliary-isolates-the-genuine-unit-angular-row-and-attains-all-original-primary-minima.md",
+      "title": "One effective auxiliary isolates the genuine unit angular row and attains all original primary minima",
+      "summary": "任意有限批强分裂研究素数，同一异常辅助只留原已除尽 $b=1$ 真角为指定单位，余角清到 $j_r$ 位。两旧点模 $r$ 成基，$\\gcd(N,B_2(q))$ 达真实最小截断，$\\log q\\ll_F (\\prod\\varphi(r^{j_r})^2)\\log(2MN)$。"
     },
     {
-      "number": 2456,
-      "source": "notes/2026-12-12-exact-simultaneous-minimum-point-field-degrees-for-mixed-periods-at-arbitrarily-many-study-primes.md",
-      "result": "results/R2456-exact-simultaneous-minimum-point-field-degrees-for-mixed-periods-at-arbitrarily-many-study-primes.md",
-      "title": "Exact simultaneous minimum point-field degrees for mixed periods at arbitrarily many study primes",
-      "summary": "任意多两型通常阶乘积 $N$ 在奇数次逐处模拟域上给精确最低次数与真分裂等价。无平方因子 $N$ 或同一二倍区间内各阶至多 $p^2$ 时，对任意非正规域最低次数亦为 $N$。"
+      "number": 2464,
+      "source": "notes/2026-12-12-two-independent-cm-reduction-coordinates-on-fixed-genus-two-curves-and-genuinely-sparse-common-quadratic-point-fields.md",
+      "result": "results/R2464-two-independent-cm-reduction-coordinates-on-fixed-genus-two-curves-and-genuinely-sparse-common-quadratic-point-fields.md",
+      "title": "Two independent CM reduction coordinates on fixed genus-two curves and sparse common quadratic point fields",
+      "summary": "固定属二双商给出 $E_{225},E_{1/225}$ 或两高斯曲线。任意有限批 $\\ell\\gg M^8$ 的两曲线局部余类可由同一真实二次域的反不变量点实现。前一对可令无限多个独立实现域的全部分歧素数并集自然密度零。"
     },
     {
-      "number": 2457,
-      "source": "notes/2026-12-12-a-power-saving-energy-bound-and-a-large-entry-of-the-same-integral-one-sided-self-correlation.md",
-      "result": "results/R2457-a-power-saving-energy-bound-and-a-large-entry-of-the-same-integral-one-sided-self-correlation.md",
-      "title": "A power-saving energy bound and a large entry of the same integral one-sided self-correlation",
-      "summary": "单侧秩二真标记的整自相关 $S$，在 $q\\asymp X$、$r=P^+(q-1)>X^\\beta$、$2/3<\\beta<0.6759$ 上除幂次节省的例外，两处分裂位置同时有 $\\max|S_i|\\gg\\sqrt q$ 及 $\\sum|S_i|^2\\ll_\\epsilon q^{1+\\epsilon}(q/r)^{1/3}$。证明在全部单侧导子用八次矩大筛，再在原素阶子群内与二次矩插值。"
+      "number": 2465,
+      "source": "notes/2026-12-12-full-rectangular-tame-tangents-for-the-global-cm-complex-and-the-strict-fiber-at-an-anomalous-place.md",
+      "result": "results/R2465-full-rectangular-tame-tangents-for-the-global-cm-complex-and-the-strict-fiber-at-an-anomalous-place.md",
+      "title": "Full rectangular tame tangents for the global CM complex and the strict fiber at an anomalous place",
+      "summary": "两型研究素数上，以任意深度的单侧正则射线辅助，在指定旧处 Frobenius 为零时张满全局 CM 复形的全部矩形切矩阵。单一异常处加严格条件后，去掉来自局部 $H^0$ 的列，矩形变为可张满的方阵。两个旧位的 Frobenius 线性式可另取独立。"
     },
     {
-      "number": 2458,
-      "source": "notes/2026-12-12-a-positive-proportion-of-the-residual-orbit-of-the-actual-shifted-prime-heegner-trace.md",
-      "result": "results/R2458-a-positive-proportion-of-the-residual-orbit-of-the-actual-shifted-prime-heegner-trace.md",
-      "title": "A positive proportion of the residual orbit of the actual shifted-prime Heegner trace",
-      "summary": "原 $\\ell+1=pg$、$p>X^{.67}$ 非挠 Heegner 部分迹在 $E(D)/p$ 中循环维数至少 $(1/134-o(1))(p-1)$。同一 $p$ 多导子联合维数至少 $\\sum(k_\\ell-1)$。取迹前每个大 $p$ 都有真实邻点轨道维数至少 $(1/2-o(1))(p-1)$。"
+      "number": 2466,
+      "source": "notes/2026-12-12-a-strict-selmer-rank-bound-from-the-initial-length-of-an-actual-heegner-trace-and-growth-along-its-new-prime-factors.md",
+      "result": "results/R2466-a-strict-selmer-rank-bound-from-the-initial-length-of-an-actual-heegner-trace-and-growth-along-its-new-prime-factors.md",
+      "title": "A strict Selmer rank bound from the initial length of an actual Heegner trace and growth along its new prime factors",
+      "summary": "真实惯性 Heegner 多导子迹，新轴全取首导数。令 $b_s$ 为第一轴亏维、$k$ 为在旧处严格的原正 Selmer 维数。真惯性读数和互反律迫使 $k\\le b_s$ 或 $b_s+1$，后一等号时真末向量在原严格群。单导子迹给 $d\\le p+1-m$。"
     },
     {
-      "number": 2459,
-      "source": "notes/2026-12-12-simultaneous-integral-kummer-control-of-the-exact-angular-rows-with-one-digit-separation-from-the-old-points.md",
-      "result": "results/R2459-simultaneous-integral-kummer-control-of-the-exact-angular-rows-with-one-digit-separation-from-the-old-points.md",
-      "title": "Simultaneous integral Kummer control of the exact angular rows with one-digit separation from the old points",
-      "summary": "强分裂射线真实忠实行除尽后，两定向全部 $\\varphi(r-1)$ 行在 $G_{F^{\\rm ab}}$ 上的联合 Kummer 像满整 Tate 乘积。可在任一阿贝尔分裂条件内让两原点双向读数为零至任意精度，仅留真正 $\\omega$ 行的 $r$ 倍指定单位。仅两个镜面型可能损一位。"
+      "number": 2467,
+      "source": "notes/2026-12-12-a-large-order-bound-for-the-two-cm-frobenius-roots-and-the-local-range-of-the-genuine-angular-rows.md",
+      "result": "results/R2467-a-large-order-bound-for-the-two-cm-frobenius-roots-and-the-local-range-of-the-genuine-angular-rows.md",
+      "title": "A large-order bound for the two CM Frobenius roots and the local range of the genuine angular rows",
+      "summary": "$r\\mid q-1$、$r\\ge X^\\beta$ 分裂 CM 对，剩余 Frobenius 根阶至多 $H$ 只占 $O_\\beta(H^2(\\sqrt X+X^{1-\\beta}))$ 对。正比例大因子族除幂次少数外，根阶 $>X^{1/4-\\epsilon}$，相应小阶扭看不到原真角的剩余读数。"
     },
     {
-      "number": 2460,
-      "source": "notes/2026-12-12-quantitative-escape-and-simultaneous-short-imaginary-quadratic-realizations-of-original-selmer-reductions.md",
-      "result": "results/R2460-quantitative-escape-and-simultaneous-short-imaginary-quadratic-realizations-of-original-selmer-reductions.md",
-      "title": "Quantitative escape and simultaneous short imaginary quadratic realizations of original Selmer reductions",
-      "summary": "固定非几何混合原类，单处最小二次实现判别式 $d(\\ell)$ 的 $\\limsup d(\\ell)/(\\log\\log\\ell\\log\\log\\log\\ell)\\ge1/\\log2$。任意 $s$ 个局部模 $M$ 余类有真正虚二次点同时实现，判别式 $\\ll\\min(Q^3,(CM^2)^{3s}Q^{3/2}\\log^3(2Q))$。"
+      "number": 2468,
+      "source": "notes/2026-12-12-one-arbitrarily-sparsely-ramified-multiquadratic-field-realizes-all-finite-original-reduction-patterns-with-seven-prime-generators.md",
+      "result": "results/R2468-one-arbitrarily-sparsely-ramified-multiquadratic-field-realizes-all-finite-original-reduction-patterns-with-seven-prime-generators.md",
+      "title": "One arbitrarily sparsely ramified multiquadratic field realizes all finite original reduction patterns with seven-prime generators",
+      "summary": "一个固定全实多二次域可用单个二次生成域实现任意奇 $M$ 和充分大各 $\\ell$ 的任意有限原曲线、逆曲线局部元组。每个生成域至多七处分歧，彼此支撑不交，总支撑计数可任意稀疏，生成域扭秩及二次 Selmer 维数一致有界。"
     },
     {
-      "number": 2461,
-      "source": "notes/2026-12-12-a-strict-quarter-bound-with-a-square-root-gap-for-the-actual-one-sided-period-and-the-original-selmer-dimension.md",
-      "result": "results/R2461-a-strict-quarter-bound-with-a-square-root-gap-for-the-actual-one-sided-period-and-the-original-selmer-dimension.md",
-      "title": "A strict quarter bound with a square-root gap for the actual one-sided period and the original Selmer dimension",
-      "summary": "正下对数密度的研究素数 $r$，各有幂次多个分裂辅助 $q$，两侧原标记周期阶 $u$ 同时满足 $\\dim\\mathrm{Sel}_r(E/\\mathbf Q)\\le u\\le(r-1)/4-(1-o(1))\\sqrt r/2$。R2457 的真大系数与稀疏整 Gauss 商矛盾，排除整个四分之一以上范围。"
+      "number": 2469,
+      "source": "notes/2026-12-12-an-integral-global-cofactor-by-moving-regular-primes-with-no-two-variable-mu-hypothesis.md",
+      "result": "results/R2469-an-integral-global-cofactor-by-moving-regular-primes-with-no-two-variable-mu-hypothesis.md",
+      "title": "An integral global cofactor by moving regular primes with no two-variable mu hypothesis",
+      "summary": "两型均不用二变量 $\\mu$ 假设。在任意有限异常分裂角群逐个取模范数元后，可在任意深正则射线上提升的全局类都是有符号最大子式向量的整倍数。极限矩阵的余子式无高度一公因子。水平特化后仅可能旧 Frobenius 因子，在相应位置改严格并用 R2465 排除。"
     },
     {
-      "number": 2462,
-      "source": "notes/2026-12-12-an-arbitrary-number-of-genuine-first-derivative-axes-from-one-residual-heegner-orbit-at-the-same-prime.md",
-      "result": "results/R2462-an-arbitrary-number-of-genuine-first-derivative-axes-from-one-residual-heegner-orbit-at-the-same-prime.md",
-      "title": "An arbitrary number of genuine first derivative axes from one residual Heegner orbit at the same prime",
-      "summary": "始于同一 $p$ 阶 $m>0$ 的真实 Heegner 残余轨道，可添任意多导子使真迹 $D_{p-m}^{(1)}\\prod_{i\\ge2}D_1^{(i)}U_s\\ne0$，轨道维数至少 $m(p-1)^{s-1}$。以最高不变向量的实际下降选 Chebotarev 素数，新轴全取首导数。"
+      "number": 2470,
+      "source": "notes/2026-12-12-a-power-sized-improvement-past-the-middle-derivative-of-the-actual-prime-order-heegner-traces.md",
+      "result": "results/R2470-a-power-sized-improvement-past-the-middle-derivative-of-the-actual-prime-order-heegner-traces.md",
+      "title": "A power-sized improvement past the middle derivative of the actual prime-order Heegner traces",
+      "summary": "计数实际环类迹的 Gauss 分点。高度平均与整格精确维数给 $\\binom pw/2\\le p^{\\max(0,(p-1)/2-b-1)}$。真 shifted 两族缺陷 $b\\le (p-1)/2-cp^{1/67}/\\log p$，幂次多个中位以下导数非零。"
+    },
+    {
+      "number": 2471,
+      "source": "notes/2026-12-12-inert-auxiliaries-prescribe-the-original-ordinary-angular-row-and-detect-the-complete-cubic-derivatives.md",
+      "result": "results/R2471-inert-auxiliaries-prescribe-the-original-ordinary-angular-row-and-detect-the-complete-cubic-derivatives.md",
+      "title": "Inert auxiliaries prescribe the original ordinary angular row and detect the complete cubic derivatives",
+      "summary": "强分裂研究素数，在惯性辅助可逐一指定全部 $\\varphi(r-1)/2$ 条定向忠实行至任给精度。与旧 Selmer 及秩一伴点至多一条剩余关系，能择两枚辅助隔离原单位并给独立旧点行。真实一导二导目标奇异值非零恰等价原 $\\Sha[r]=0$。"
+    },
+    {
+      "number": 2472,
+      "source": "notes/2026-12-12-persistent-original-classes-and-full-primary-local-point-approximation-in-one-northcott-field-with-many-completely-split-primes.md",
+      "result": "results/R2472-persistent-original-classes-and-full-primary-local-point-approximation-in-one-northcott-field-with-many-completely-split-primes.md",
+      "title": "Persistent original classes and full-primary local point approximation in one Northcott field with many completely split primes",
+      "summary": "任稀分歧塔可有 Northcott 性质、任给逐层新点高度下界及调和发散的全裂素数。在固定延拓和固定密度一辅助集合上，同一二次生成域可实现任意有限组原/逆曲线完整指定主部约化。原奇主通常类在整个无限塔依然注入。"
+    },
+    {
+      "number": 2473,
+      "source": "notes/2026-12-12-unit-cofactors-and-the-full-unsieved-integer-denominator-criterion-at-both-types-without-the-strict-mu-input.md",
+      "result": "results/R2473-unit-cofactors-and-the-full-unsieved-integer-denominator-criterion-at-both-types-without-the-strict-mu-input.md",
+      "title": "Unit cofactors and the full unsieved integer denominator criterion at both types without the strict mu input",
+      "summary": "以 R2469 加一条正则角轴证乘子为单位，去掉 R2426 的二变量 $\\mu$ 预印本条件。对两型所有充分大 $r$、任意好分裂 $q$，$v_rB_2(q)\\ge\\min(v_r(q-1),t_r)$，异常处两点精确式亦无该条件。全分母素支撑恰为成功集，均值对数指数即其势。"
+    },
+    {
+      "number": 2474,
+      "source": "notes/2026-12-12-primitive-first-hecke-derivatives-and-high-order-usual-selmer-classes-over-prime-to-study-degree-fields.md",
+      "result": "results/R2474-primitive-first-hecke-derivatives-and-high-order-usual-selmer-classes-over-prime-to-study-degree-fields.md",
+      "title": "Primitive first Hecke derivatives and high-order usual Selmer classes over prime-to-study-degree fields",
+      "summary": "固定非 CM 源的 $q$ 邻居真点格在原曲线上 $p$ 饱和。每个大 $p$、$a\\le cp^2/\\log p$，在素于 $p$ 次数的 Cartan 固定域 $B$ 构造真首导数的通常 Selmer 子群 $(\\mathbf Z/p^a)^r$，要么全进 $\\Sha(B)$，要么反射负点秩至少 $r$。原基直和项独立。"
     }
   ],
   "read_results": []
