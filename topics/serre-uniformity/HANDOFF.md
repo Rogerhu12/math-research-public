@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：a1172c8c9cc74588f463bb25a81085bfd283f0c3。
+最近读过 README 的提交：a7a0175dc1d12e6e59427fcc8f0a8aa0191b85c5。
 
 ## 近期已证明
+
+- [**R2119-residual-multiplicative-rank-of-the-swapped-theta-ratios**](results/R2119-residual-multiplicative-rank-of-the-swapped-theta-ratios.md) 已证明。若无穷处占固定正比例高度，或固定正比例分母高度落在 s 个极点，自由标记比值在次数至多十二的原双切域内模 p 次幂的秩（后一情形加 s）至少 p^{1/2−o(1)}。故原域 p 类群或赋值不被 p 整除的素数匹配至少有相应大小。纯交换存在时只需类群负部。
 
 - [**R2119-frobenius-fixed-projections-and-the-supersingular-product-test**](results/R2119-frobenius-fixed-projections-and-the-supersingular-product-test.md) 已证明。q>3、q≠p 且原 E 或共同二次扭在 q 好超奇异时，若 q 在 K 分裂，主极化可分解有完全的二次阶表示判据，阶为 Frobenius 中心化子，特别 q≤p²/r。q 惰性时，要么 q<2p 且有独立投影行，要么有反交换 Frobenius 的带标记迹零自同态和相应四元数局部符号限制。后者也足以构造分解。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-thirty-six-individual-finite-theta-null-masses-over-the-original-bitangent-field**](results/R2119-thirty-six-individual-finite-theta-null-masses-over-the-original-bitangent-field.md) 已证明。整 j 时每个保留的极化都有 36 个独立计量的偶 theta 常数值，定义在同一个次数 ≤12 的原双切域内。取十六次幂并除去椭圆判别式平方后，每个数的有限正赋值总量为 2H+O(H/r+log p)，分母只含有界二次幂。奇数好特征处四类几何纤维分别有 0、1、6、9 个消失。用乘子线丛的四次平凡化降到单个特征的定义域。
 
-- [**R2119-the-total-saturation-index-and-a-uniform-depth-for-the-contact-class-group-quotients**](results/R2119-the-total-saturation-index-and-a-uniform-depth-for-the-contact-class-group-quotients.md) 已证明。m=p^{1/2+o(1)} 个独立垂直接触点在各自有理扭曲中饱和的 Smith 指数 b_i 满足平均值 ≤1/2+(1/4)log_p(m(m+s+1))+O((1+log_p(s+1))/√log p)，s 为极点数。在 s≤p^{4k−5/2−ε} 时，第 k 层已强制 p^{1/2−o(1)} 个非零类群方向，k 固定。对任意 s 给出过渡深度。
-
 ## 当前缺口和工作文件
 
-惰性素数可以任意大，反交换的 CM 特化仍可能实现。需利用交换比值的赋值确实不同来排除更多乘积情形。
+此处 p 类群是固定一次异常对的低次域类群，但该域仍随曲线变化。剩余匹配要求赋值模 p 非零，仍需控制可分解及超椭圆支持。
 
-检查强制匹配中两个标记在同一可分解位置的实际交点重数。另将交换比值乘法独立性提升到模 p。
+改用二挠标记的几何消失判据和形变的首项限制哪些分解纤维能有不等赋值。另查许多分裂极点的不同 p 次根剩余相位。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
