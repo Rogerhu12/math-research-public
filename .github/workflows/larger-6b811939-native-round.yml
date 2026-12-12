@@ -1,0 +1,207 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-567]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-567
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="d453520866032d09e2fc5b8ef34eb6db1ee01ffb"
+          root="1e181a8a138367316f92707e3a5cd37fff8ce84c"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["main",".github/workflows/larger-6b811939-actual-projected-controls-and-contacts.yml","ff495b9de5e45533d96d0845dbf6a833018e42cf","1ca55f0aa19579f0520e62271b6d1fc3786c96a8","Resolve the unique joint witness after downloading the public archive"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              if len(lg.encode())>55000:
+                  lg="# visible-flex-larger-amplitude research log\n\n[Complete log through the preceding record](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+lp+"). All previous records and their earlier log links are preserved there. See [open problems](open.md) and [global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in lg.splitlines() if s.startswith("2026-")][-6:])+"\n"
+              if len(rs.encode())>41000:
+                  rs="# 结论索引\n\n[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+rp+"). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.\n\n"+"\n\n".join([s for s in rs.splitlines() if s.startswith("- [R")][-8:])+"\n"
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2171 and R2257 certify the whole fourth-level convex family at .869 ppm and reach .3308. R2265 measured .001560152 ppm at 519 times. R2178 shows that four clocks are insufficient for a new initial design. Use the full eight-block R2162 matrix when solving all sections. The immediate goal is whole-interval refinement to around 1e-11 with the reference held fixed. Keep new initial designs separate. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          
+          
+          for v in json.loads(r'''[{"num":2210,"message":"Eliminate common normal heights at one true material point","entry":"[R2210](results/R2210-one-contact-eliminates-every-common-normal-height-on-the-locked-movie.md) excludes all common normal heights within .00008 on R2151 with thick initial image. Three exact rows at one point force an error above 2.066 ppb.","log":"Applied the common-height determinant to the true second jets. All remaining scalar design work also varies the moving positions. Repaired the artifact lookup in the projected-control workflow.","files":[{"path":"results/R2210-one-contact-eliminates-every-common-normal-height-on-the-locked-movie.md","body":"# R2210. Eliminate common normal heights at one true material point\n\n**Proved.** On the exact R2151 movie $P$ take any common spatial height $f$, $|f|\\le .00008$, on the moving unit normals. Suppose the initial graph has the smoothness and reach in R2206. The relative metric error of $Y_t=P_t+f n_t$ against its own induced initial metric exceeds $2.066\\cdot10^{-9}$. One common material change preserves this bound. A search with transported heights therefore also needs independent moving corrections.\n\nUse one actual R2179 shoulder point $(x,q)=(1.4348079551843502,.05354101898385395)$. Interpret both decimals and the first time as their nearest binary64 values.\n\n|Time|Tangent in shoulder coordinates|\n|---|---|\n|.015225383132953851|$(1,0)$|\n|1|$(1,-1/4)$|\n|1|$(1,0)$|\n\nFor each row compute the first and second forms $a,b$ with normal parallel to $P_x\\times P_q$, and $c=ba^{-1}b$. Contract $a_t-a_0,-2(b_t-b_0),c_t-c_0$ with the tangent twice and divide by the initial squared tangent length. Write $r,l,q'$ for the resulting columns and $w=l\\times q'$. Exact elimination of both powers of $f$ as in [R2206](R2206-common-normal-heights-and-the-curvature-cost-of-smoothing.md) gives\n$$\n \\sup_t\\|Y_t^*e-Y_0^*e\\|_{Y_0^*e}\\ge\\frac{|w\\cdot r|}{1.002\\|w\\|_1}.\n$$\nThe directed lower bound before division by 1.002 is $20703691/10^{16}$. Reversing the continuous normal leaves the absolute quotient unchanged.\n\n[price.py](../scripts/r2210/price.py) prints the computation for the R2162 environment. The floating search only proposes rows. At 320 bits evaluate the exact physical Hermite polynomial through two derivatives, plus the R2151 Chebyshev expansions after six endpoint repairs and exact time interpolation. The columns and the determinant ratio use Arb. The latter interval is centered at $2.07036922213312108954\\ldots\\cdot10^{-9}$ with radius below $6\\cdot10^{-91}$. [Run 48905616235](https://github.com/Rogerhu12/math-research-public/actions/runs/48905616235), ZIP 16585144362, SHA-256 `0b9b070a7c037040ce182d883235c575bab6c638660dace10a7dbe6cb5daef61`.\n"},{"path":"scripts/r2210/price.py","body":"from pathlib import Path\nimport subprocess,sys\nbase=Path(__file__).resolve().parents[1]/\"r2162/full-band.py\"\nprefix=subprocess.check_output([sys.executable,str(base)]).decode()[:10643]\nprint(prefix+r\u0027\u0027\u0027import sys\nfrom fractions import Fraction\nfrom flint import arb,arb_mat,ctx\nsrc=sys.modules[__name__]\ndef ex(x):\n    p,q=float(x).as_integer_ratio()\n    return arb(p)/q\n\ndef exq(x):return arb(x.numerator)/x.denominator\ndef amat(a):return arb_mat([[ex(x) for x in r] for r in a])\ndef dot(a,b):return sum((x*y for x,y in zip(a,b)),arb(0))\n\ndef repaired(L,D,K,m):\n    X,R=ex(src.X),ex(src.geom.R)\n    rx,rxx=[ex(s) for s in src.seam]\n    def ch(l,s,d):\n        if d==0:return arb(s**l)\n        if d==1:return 2*s**(l+1)*l*l/X\n        return 4*s**l*l*l*(l*l-1)/(3*X*X)\n    J=arb_mat([[ch(l,s,d) for l in range(6)] for s in (-1,1) for d in range(3)]).inv()\n    d1=[(m+2*j*(j+m+1))/R for j in range(K)]\n    d2=[(m*(m-1)+(4*m+2)*j*(j+m+1)+2*j*(j-1)*(j+m+1)*(j+m+2))/(R*R) for j in range(K)]\n    G=[]\n    for side in (-1,1):\n        for d in range(3):\n            active=side==1 or (m%2==0 and d in (0,2)) or (m%2==1 and d==1)\n            target=([arb(1)]*K,[rx*v for v in d1],[rx*rx*e+rxx*v for e,v in zip(d2,d1)])[d] if side==1 else [arb(0)]*K\n            G.append([ch(l,side,d) if active else arb(0) for l in range(D+1)]+[-v for v in target])\n    T=amat(L);H=J*(arb_mat(G)*T)\n    for i in range(6):\n        for j in range(T.ncols()):T[i,j]-=H[i,j]\n    return arb_mat([[T[i,j] for j in range(T.ncols())] for i in range(D+1)])\n\ndef loaded():\n    def unpack(n,sha,mem):\n        p=src.get_file(n,sha).read(mem)\n        with np.load(io.BytesIO(p),allow_pickle=False) as z:return {k:z[k] for k in z.files}\n    cs=unpack(16567381659,\"7f31054ada06236aa203c5cd5dbae3db5b5651669caa11344d3593d2e7e98865\",\"geometry-spaces.npz\")\n    fine=unpack(16564689306,\"a47856ee74ce7b3d821fb64fd51acd26f9f6844bb4baee0ed6b137afd264fd9a\",\"coupled-state.npz\")\n    cfg=[(src.d,src.m,src.k),(src.Do,src.Mo,src.Ko),(59,57,32)]\n    bases=[[cs[f\"g{i}_m{m}\"] for m in range(M+1)] for i,(D,M,K) in enumerate(cfg)]\n    zs=[(src.zinit.reshape(1,-1),src.told,\"first\"),(src.zold,src.told,\"later\"),(fine[\"U\"],fine[\"t\"],\"all\")]\n    return cfg,bases,zs\n\ndef times(x,t):\n    q=[Fraction.from_float(float(v)) for v in x];z=Fraction.from_float(float(t))\n    if z in q:return [arb(int(v==z)) for v in q]\n    w=[Fraction((-1)**i,2 if i in (0,len(x)-1) else 1)/(z-v) for i,v in enumerate(q)];a=sum(w)\n    return [exq(v/a) for v in w]\n\ndef exact_coefficients(ts,cfg,bases,zs):\n    store=[[[{} for h in range(3)] for j in range(6)] for t in ts]\n    for ig,(L,(D,M,K)) in enumerate(zip(bases,cfg)):\n        gr=[ig] if ig<3 else [3,4,5]\n        reduced=[repaired(l,D,K,m) for m,l in enumerate(L)]\n        for j in gr:\n            U,x,mode=zs[j]\n            weight=[times(x,t) for t in ts]\n            if mode==\"first\":weight=[v[:1] for v in weight]\n            if mode==\"later\":weight=[v[1:] for v in weight]\n            W=arb_mat(weight)\n            off=0\n            for h in range(3):\n                for m in range(int(h!=2),M+1,2):\n                    nr=reduced[m].ncols()\n                    A=(W*amat(U[:,off:off+nr]))*reduced[m].transpose()\n                    off+=nr\n                    for it in range(len(ts)):\n                        store[it][j][h][m]=[A[it,k] for k in range(A.ncols())]\n            assert off==U.shape[1]\n    return store\n\ndef jet_old(t,x,q,u,v):\n    X=src.xk\n    j=np.clip(np.searchsorted(X,x,side=\"right\")-1,0,len(X)-2)\n    h=ex(X[j+1])-ex(X[j]);s=(ex(x)-ex(X[j]))/h\n    bounds=(0,.25,.75,1);slab=0 if t<=.25 else (1 if t<=.75 else 2)\n    w=(ex(t)-ex(bounds[slab]))/(ex(bounds[slab+1])-ex(bounds[slab]))\n    ws=[ex(z)*math.comb(25,k)*w**k*(1-w)**(25-k) for k,z in enumerate(src.wt[slab])]\n    a=sum(ws);ws=[z/a for z in ws]\n    def value(k,l,n,axis):\n        if k==len(X)-1:\n            b,e=[ex(z) for z in src.seam]\n            vals=[dot(ws,[ex(z) for z in src.V0[slab,:,-1,i,l,axis]]) for i in range(3)]\n            return (vals[0],b*vals[1],b*b*vals[2]+e*vals[1])[n]\n        return dot(ws,[ex(z) for z in src.U0[slab,:,k,n,l,axis]])\n    result=[]\n    for ax in range(3):\n        total=[arb(0)]*5\n        for m in range(int(ax!=2),26,2):\n            a,ad,add=[value(j,m,b,ax) for b in range(3)]\n            z,zd,zdd=[value(j+1,m,b,ax) for b in range(3)]\n            y=h*ad;e=h*h*add/2;i=z-a-y-e;k=h*zd-y-2*e;l=h*h*zdd/2-e\n            co=(a,y,e,10*i-4*k+l,-15*i+7*k-2*l,6*i-3*k+l)\n            p=sum(c*s**j for j,c in enumerate(co))\n            d=sum(j*c*s**(j-1) for j,c in enumerate(co) if j)/h\n            arg=ex(q)*m;ang=arg.sin() if ax==1 else arg.cos();der=m*(arg.cos() if ax==1 else -arg.sin())\n            dd=sum(j*(j-1)*c*s**(j-2) for j,c in enumerate(co) if j>1)/(h*h)\n            terms=[d*ang,p*der,dd*ang,d*der,-m*m*p*ang]\n            total=[a+b for a,b in zip(total,terms)]\n        result.append(total)\n    return result\n\ndef jet_series(raw,x,q,u,v):\n    X=ex(src.X);r=2*ex(x)/X-1\n    E=[arb(0),arb(0)]\n    T=[arb(1),r];D=[arb(0),arb(1)]\n    for k in range(2,75):\n        E.append(4*D[-1]+2*r*E[-1]-E[-2])\n        T.append(2*r*T[-1]-T[-2]);D.append(2*T[-2]+2*r*D[-1]-D[-2])\n    ans=[]\n    for h,modes in enumerate(raw):\n        y=[arb(0)]*5\n        for m,c in modes.items():\n            w=ex(q)*m;a=w.sin() if h==1 else w.cos();b=m*(w.cos() if h==1 else -w.sin())\n            p=dot(c,T);d=(2/X)*dot(c,D);dd=(2/X)**2*dot(c,E)\n            terms=[d*a,p*b,dd*a,d*b,-m*m*p*a]\n            y=[a0+b0 for a0,b0 in zip(y,terms)]\n        ans.append(y)\n    return ans\n\ndef forms(t,x,q,cf):\n    old=jet_old(t,x,q,0,0)\n    for field in cf[:3]:\n        add=jet_series(field,x,q,0,0)\n        old=[[a+b for a,b in zip(s,v)] for s,v in zip(old,add)]\n    p,r,h,j,k=map(list,zip(*old))\n    E,F,G=dot(p,p),dot(p,r),dot(r,r)\n    D=E*G-F*F\n    assert D>0\n    n=[c/D.sqrt() for c in cross(p,r)]\n    a,b,c=[dot(n,v) for v in (h,j,k)]\n    def row(i,u):\n        v=ex(u[0]);w=ex(u[1])\n        l=a*v+b*w;m=b*v+c*w\n        return [v*v*E+2*v*w*F+w*w*G,-2*(v*l+w*m),(G*l*l-2*F*l*m+E*m*m)/D]\n    return row\ndef cross(a,b):\n    return [a[j]*b[k]-a[k]*b[j] for j,k in [(1,2),(2,0),(0,1)]]\ndef price():\n    import itertools\n    ctx.prec=320\n    witness=src.get_file(16571119148,\"f1fa86a661b0670d54d1d260be5174878c15ddc4a0de0ba521d74a5cf37db87c\").read(\"convex-hull-witness.json\")\n    assert hashlib.sha256(witness).hexdigest()==\"1eff74d4032a5a4ff01607ac57fc690a09096da64dedd9fc5f7a37e6ffc54ba6\"\n    trials=json.loads(witness)\n    ts=[0.,5/256,.015225383132953851,1.,.5,.25,.75]\n    cfg,bases,zs=loaded()\n    X=exact_coefficients(ts,cfg,bases,zs)\n    data=[]\n    for trial in trials:\n        for contact in trial['contacts']:\n            x,q=contact[:2]\n            A=[forms(t,x,q,z) for t,z in zip(ts,X)]\n            axes=[(1,j/4) for j in range(-4,5)]+[(j/4,1) for j in range(-3,4)]\n            rows=[];key=[]\n            for i in range(1,len(ts)):\n                for u in axes:\n                    I=A[0](i,u);J=A[i](i,u)\n                    assert I[0]>0\n                    rows.append([(b-a)/I[0] for b,a in zip(J,I)])\n                    key.append([ts[i],*u])\n            V=np.array([[float(a) for a in z] for z in rows])\n            ix=np.array(list(itertools.combinations(range(len(rows)),3)))\n            W=np.cross(V[ix,1],V[ix,2])\n            gap=np.abs(np.sum(W*V[ix,0],axis=1))/(1.e-65+np.sum(abs(W),axis=1))\n            q0=ix[np.argmax(gap)]\n            r,a,b=map(list,zip(*(rows[i] for i in q0)))\n            w=cross(a,b)\n            val=abs(dot(w,r))/sum(map(abs,w))\n            lo=int(float(val)*1.e16)-1\n            assert val>arb(lo)/10**16\n            log=dict(x=x,q=q,tests=[key[i] for i in q0],rows=[[str(v) for v in rows[i]] for i in q0],lo=lo,value=str(val))\n            data.append(log)\n            print(\"PRICE_TEST\",x,q,log['tests'],lo,str(val),flush=True)\n    Path('coupled-report.json').write_text(json.dumps(data)+'\\n')\n    np.savez('coupled-state.npz',lower=[v[\"lo\"] for v in data])\n    print('FINISHED_COUPLED',len(data),hashlib.sha256(Path('coupled-state.npz').read_bytes()).hexdigest(),flush=True)\nprice()\n\u0027\u0027\u0027,end=\"\")\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
