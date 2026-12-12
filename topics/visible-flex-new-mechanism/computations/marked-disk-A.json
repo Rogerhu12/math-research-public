@@ -1,27 +1,33 @@
 {
- "title": "让五姿共同度量与两支真实位置同步变动",
+ "title": "分离真实五姿上成对与四姿共同靶的代价",
  "edits": [
   {
-   "path": "notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md",
-   "text": "\n## 让五姿共同度量与两支真实位置同步变动\n\n[五副本投影](https://github.com/Rogerhu12/math-research-public/blob/1b240b95e600f815be707423cee469ab579b47f2/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/1b240b95e600f815be707423cee469ab579b47f2/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48991056413。接八层 Octave 的原始位置，母控制、前八层、原材料、时间指标 (0,9,18,27,36)/36 均不动。只增加一层 144 角格与参数表的加结点三次场，指标 0、9 各自独立，27、36 按镜像生成，18 的位置完全锁定。令 W 为 18 的 Gram，在 W 正交标架内以 X,Y 表示前两姿减单位阵。翻转 J 是角脚反序且反号交叉分量，五份残差为 X,JX,Y,JY,0。求共同中心 I+C。\n\n1. 对 X,Y 各建独立位置增量的线性化 Gram 和有向焦点半空间，各给中心一份副本。投影到 ‖Z−C‖≤e 时把 Z−C 到谱球的余量各还一半，故 Z,C 同动。物理位置步各用自己的稀疏因子；共识步取反射对称五份平均，中央的副本投到以零为心的球。松弛 1.62。二次 Gram 项用原因子补偿，再用真实新位置复算选步。\n2. 审计中心从五份平均起，迭代 C←平均(Z−Π₁(Z−C))，Π₁ 是半径 1 ppm 的谱球投影。即使没收敛，max‖Z−C‖/(1−max‖C‖) 仍是该离散表的可行上估；任两份之差的范数除以 2 加两份之和的范数是任意共同度量的下估。这里全用双精度，不能取代严格包围。\n3. 原位与新位同一张 971280 脚检表，八轮中心上估从 2.856747103 经六个单位步、0.4 和 0.017 降到 1.841354987 ppm。额外 60 轮定价得新下、上估 1.78034834、1.83269842 ppm，纯平均 2.29001779。原位仅在 (.027065,0) 的 X 与 JX 就给 2.42252035，新位最重抽查对转到 (.110273,.26344076327124444) 的 JX 与 Y。固定旧 W 的检表峰反增至 3.19147353，所以这里不是同一 W 的延续。新位检表 R=.298654 时最大焦比 .99854017，初径半径最大 1.49301604，末腰差 .89645173。尚须全域共同中心、闭合几何和时隙证书，未达 1 ppm。\n\narchive 16627068804 SHA-256 016ff517b8fbc83018be59fed0843201e39ee4baf79c12eaf02208bd3dc05aa5，local-0.npz SHA-256 2bf043888aa427f0384f4d9ec5eede6b925dcb9c1cf73f4b73033d7a5ca0954b。重算由参数内两父输入及其登记链开始。\n",
+   "path": "results/R940-two-distinct-obstructions-to-recentering-the-eight-layer-sphere-on-the-given-labels.md",
+   "text": "# Two distinct obstructions to recentering the eight-layer sphere on the given labels\n\n**Proved.** Keep exactly the [eight-layer physical maps](./R940-five-complete-poses-at-2-898-ppm-and-a-strict-decrease-below-both-preceding-levels.md) and their material coordinates. For the five poses in time order, every common tensor costs strictly more than $2.42942802$ ppm in maximum relative error. At another interior point even the sharp pair test underprices the actual requirement by more than $0.23597762$ ppm. This second effect involves four different poses and is relevant to the design of new maps.\n\nAt one material point let $p$ be the exact infimum passing all pair tests and $q$ the exact common tolerance on that tangent plane. Apply the [determinant criterion](./R940-eliminating-every-tangent-direction-from-the-common-metric-test-and-recovering-the-center.md) to the five Gram matrices in order $0,9,18,27,36$ with denominator 36. The following are strict enclosures in ppm. The final column gives the failing ordered pair or two pairs at the lower endpoint for $q$, in **zero-based table indices**.\n\n| $v$ | $\\phi$ in radians | $p$ | $q$ | witness |\n|---:|---:|---:|---:|---|\n| .0312941200777 | .00000001 | (2.42942802,2.42942804) | (2.42942802,2.42942804) | (4,0) |\n| .0128628000777 | .160285340885867 | (1.72213238,1.72213239) | (1.95811001,1.95811002) | (4,0) against (3,1) |\n\n[Ball verifier and point finder](https://github.com/Rogerhu12/math-research-public/blob/e9c943af0a855b4256ed65e44b644f8d99d4df2b/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/e9c943af0a855b4256ed65e44b644f8d99d4df2b/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48992005352. The initial double-precision search only chooses the two decimal inputs displayed here. For the proof one can replace the loop's search with these two pairs directly. Use the exact binary coefficients, decimal mesh and angular Taylor enclosures of the linked physical certificate. Evaluate the radial Bernstein polynomials at the stated interior argument and the angular polynomials at the normalized argument within their panel, proving both memberships by strict comparisons. For the last two poses evaluate the first two at $\\pi/2-\\phi$ in reverse order and negate the off-diagonal Gram entry. This uses the same radial and angular scalings for all five.\n\nAt an endpoint $j$ in units $10^{-8}$ ppm the ball test uses $e=j/10^{14}$. At a lower endpoint a negative diagonal or determinant of a pair difference proves pair failure. The second row's lower $q$ instead passes the strict pair tests but gives two strictly negative difference determinants and a strictly reversed squared inequality (1) of the criterion. At every upper endpoint all required tests pass strictly. If a difference determinant might be zero the squared test is still checked before accepting, with a negative failure used only for two proved incomparable pairs. The reported strict margins allow no equality ambiguity. Subtracting the upper $p$ from the lower $q$ on row two gives the stated loss.\n\narchive 16626878436 SHA-256 a84dab4c15520ae5daabf2d138aefa42c0357d3fcc91bf623336b1a4aae26b0a, cone.json SHA-256 80992aef5025ac99abb52c6d1f258e2e60ca6f1c1b78f00fc07677e298182818. These local obstructions leave the ninth layer and other physical changes free.\n",
+   "op": "create",
+   "old": null
+  },
+  {
+   "path": "results.md",
+   "text": "- R940 已证明 [八层真靶下界](results/R940-two-distinct-obstructions-to-recentering-the-eight-layer-sphere-on-the-given-labels.md) 任靶>2.42942802 ppm。另一脚成对只需1.72213239，四姿真需>1.95811001。续更改真位置。",
    "op": "append",
    "old": null
   },
   {
    "path": "HANDOFF.md",
-   "text": "[真实五姿联调](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md) 第九层与共同靶同步变动，97万脚约1.78035–1.83270 ppm，原八层同脚下估2.42252。待全域与时隙。",
+   "text": "[八层真靶下界](results/R940-two-distinct-obstructions-to-recentering-the-eight-layer-sphere-on-the-given-labels.md) 任靶>2.42942802 ppm。另一脚成对只需1.72213239，四姿真需>1.95811001。续更改真位置。",
    "op": "replace",
-   "old": "[17姿同靶严格降到127](results/R940-seventeen-closed-poses-strictly-improved-on-the-same-center-to-127-ppm.md) E₂>256.19401816、115.56282062<E₃<127 ppm，23912234叶全过，D₀<2.986448、管≥.298648，末腰差>.8965401057568。续64隙。"
+   "old": "[五真姿同靶降到2.898以内](results/R940-five-complete-poses-at-2-898-ppm-and-a-strict-decrease-below-both-preceding-levels.md) 5224262叶全过，2.65885097<E₈<2.898<2.90058432<E₇，另E₈<3.20106415<E₆。管≥.298654、双宏同刻。现标任靶>1.32942 ppm，需改物、补隙及精化。"
   },
   {
    "path": "open.md",
-   "text": "正宽回接要同时检查内带谱和外带焦。 [真实五姿联调](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md) 第九层与共同靶同步变动，97万脚约1.78035–1.83270 ppm，原八层同脚下估2.42252。待全域与时隙。",
+   "text": "正宽回接要同时检查内带谱和外带焦。 [八层真靶下界](results/R940-two-distinct-obstructions-to-recentering-the-eight-layer-sphere-on-the-given-labels.md) 任靶>2.42942802 ppm。另一脚成对只需1.72213239，四姿真需>1.95811001。续更改真位置。",
    "op": "replace",
    "old": "正宽回接要同时检查内带谱和外带焦。"
   },
   {
    "path": "log.md",
-   "text": "- 2026-12-12 16:48:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[真实五姿联调](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md) 第九层与共同靶同步变动，97万脚约1.78035–1.83270 ppm，原八层同脚下估2.42252。待全域与时隙。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 接入八层与实靶联合投影。",
+   "text": "- 2026-12-12 16:50:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 [八层真靶下界](results/R940-two-distinct-obstructions-to-recentering-the-eight-layer-sphere-on-the-given-labels.md) 任靶>2.42942802 ppm。另一脚成对只需1.72213239，四姿真需>1.95811001。续更改真位置。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 核验八层五姿锥。",
    "op": "append",
    "old": null
   }
