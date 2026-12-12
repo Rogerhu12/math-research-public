@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-no-missing-dyadic-eisenstein-lift-for-any-rational-source**](results/R2119-no-missing-dyadic-eisenstein-lift-for-any-rational-source.md) 已证明。任意 p≡1 mod8，每个实际有理点和每个奇类数惰性 CM 迹的自由 Hecke 轨道都含全部模二 Eisenstein 提升，二次扭和允许的高次主系列一个不漏。所有这些形式在每一这样的虚二次扭上同时非消失。尖点 Frobenius 恒等式完全去除挠损。
+
 - [**R2119-parity-of-dyadic-lift-multiplicities-and-the-gross-factor**](results/R2119-parity-of-dyadic-lift-multiplicities-and-the-gross-factor.md) 已证明。p≡3 mod8 的素级模二 Hecke 局部几何长度为奇数当且仅当来自导子二类群核上非平凡的二面体特征。每个这样的系统恰有一个四次惯性自扭提升。由 T₂ 特征多项式零根重数给出实际点检测整个 Gross 因子的充分条件。
 
 - [**R2119-a-common-rank-one-eisenstein-factor-for-every-rational-source**](results/R2119-a-common-rank-one-eisenstein-factor-for-every-rational-source.md) 已证明。p≡9 mod16 时，每个实际点和所有奇类数惰性 CM 迹在同一预先指定的素级二次扭因子上均非挠，该因子在系数域上秩恰一。每个这样的素级二进 Eisenstein 提升都出现，四次型至多漏一个。一般 p≡1 mod8 至多损失 v₂(p−1)−2 个行列式长度。

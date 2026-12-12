@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-no-missing-dyadic-eisenstein-lift-for-any-rational-source**](results/R2119-no-missing-dyadic-eisenstein-lift-for-any-rational-source.md) 已证明。任意 p≡1 mod8，每个实际有理点和每个奇类数惰性 CM 迹的自由 Hecke 轨道都含全部模二 Eisenstein 提升，二次扭和允许的高次主系列一个不漏。所有这些形式在每一这样的虚二次扭上同时非消失。尖点 Frobenius 恒等式完全去除挠损。
+
+有了所有指定因子的秩一结论，还需在同一整 Hecke 环上比较点的系数并约束实际曲线。 由分量群整长度与秩一结论确定局部化 Mordell–Weil 格和有理点系数的整性。
+
 [**R2119-parity-of-dyadic-lift-multiplicities-and-the-gross-factor**](results/R2119-parity-of-dyadic-lift-multiplicities-and-the-gross-factor.md) 已证明。p≡3 mod8 的素级模二 Hecke 局部几何长度为奇数当且仅当来自导子二类群核上非平凡的二面体特征。每个这样的系统恰有一个四次惯性自扭提升。由 T₂ 特征多项式零根重数给出实际点检测整个 Gross 因子的充分条件。
 
 需把单个点的有理超奇异约化条件与指定特征零因子联系起来，局部几何长度的奇偶尚不排除多对附加提升。 研究固定 CM 域的深层单线与良好提升的局部比较，并推进同一秩一因子的整系数约束。
