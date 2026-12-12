@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2285（Saturated adjacent denominators, strong exterior congruences and an optimal-depth filter on original weights）**。饱和真邻分母的外项由有限个真实 $D_d$ 控制，混合增量落到同符号强射线。$\log L\sim m\log m$ 可排除直至 $\exp((\log m)^2)$ 的外部好素数。用渐近最小正权的真三点比可完全滤出目标最大公因数，截断光滑分母的对数极限为二减去单零处权重。[完整证明](results/R2285-saturated-adjacent-denominators-strong-exterior-congruences-and-an-optimal-depth-filter-on-original-weights.md)。
+
 - **R2284（The cubic norm conic bounds every aligned ordinary class layer and controls a fixed power of the square quotient）**。非零锥给出 $e_{2+n}(I^nP/I^{n+1}P)$ 的 $2(n+1)$ 上界，$n\ge2p$ 时压到锥的有理点数（根基矩阵零时加一）。纯平方顶的整类群商 $M$ 的 $p^4M$ 由锥上循环域普通类群控制，仅根基点有理时 $p^3M$ 已由单一 $\mathrm{Cl}(M_a)$ 控制。[完整证明](results/R2284-the-cubic-norm-conic-bounds-every-aligned-ordinary-class-layer-and-controls-a-fixed-power-of-the-square-quotient.md)。
 
 - **R2283（The regulator index at nonprimitive auxiliary pairs and a circle limit for the usual primary group）**。双 Jordan 位的松弛局部像给出横截群精确长度。真实点矩阵残余秩至少一时，原混合矩截断赋值 $\min(e,h_p+2v_p\det U)$，无须假定通常群有限。删去全部真点筛、固定已知 $5$ 锚后，随深度增大，真角在有限时趋圆周均匀分布，在无限时恒为四个本原五次根。[完整证明](results/R2283-the-regulator-index-at-nonprimitive-auxiliary-pairs-and-a-circle-limit-for-the-usual-primary-group.md)。
