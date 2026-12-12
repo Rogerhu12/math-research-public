@@ -67,3 +67,41 @@ Write \(\nabla_{e_i}e_1=\omega_i e_2\). The two Codazzi equations become
 All coefficients outside \(\sigma\) are continuous. Both signs occur densely in measure, so the first identity gives \(\omega_2=0,\ e_2m=2\omega_1 m\). The second puts \(e_2\sigma\) in \(L^\infty_{\rm loc}\). In a \(C^1\) flow box for \(e_2\), apply the one-dimensional weak derivative along almost every flow line. A Lipschitz representative of a binary function is constant there. Hence \(e_2\sigma=0\) distributionally. Comparing signs again gives \(e_1m=0,\ e_2d=\omega_1d\). Differentiating \(d=c-m^2/c\) now yields \(\omega_1(d+4m^2/c)=0\). The frame is parallel in both directions, which contradicts \(K<0\).
 
 In the explicit helicoid the two regular alternatives in the shape formula generally have different determinants at the same material point. The selected curvature is only measurable. On a regular fixed negative-curvature metric, the last argument shows why varying the normal curvature sign in two regular candidate fields cannot supply a dense mixture. It leaves open mixtures without such regular fields, as well as matching to the macroscopic marks, common metric and global tube of a closed moving sphere.
+
+### An exact common metric through a reduction of the focal curvature
+
+On a smaller region of this same helicoid, reducing its physical pitch gives a genuinely isometric path to a surface of revolution. The largest absolute principal curvature at the rotational end can be made less than \((1/2+\eta)/R\) for any fixed \(\eta>0\). At the original end it equals \(1/R\) almost everywhere, and its principal line has no continuous representative. Both signed \(R\)-chord inequalities hold on the same material subdisk for the entire path. The boundary curves move; an exterior for a closed surface is still required.
+
+Here are the reconstruction formulas, including the material angular shift. Put
+\[
+ du=(w/\sqrt G)\,ds,\qquad d\theta=dv+(F/G)\,ds,\qquad C(u)=\sqrt G .
+\]
+The initial intrinsic metric is \(du^2+C^2d\theta^2\). Pick a compact interval where \(\sin\alpha\) has a fixed nonzero sign \(\xi\). Such intervals exist arbitrarily close to \(s=0\). Indeed an open interval with \(\alpha\equiv0\) close to zero would give \(\alpha'=0,\ a=q=0\) although both possible prescribed values of \(a\) stay away from zero there. For \(0\le p\le R\), define
+\[
+ r_p=\sqrt{C^2-p^2},\qquad r_p'=CC'/r_p,\qquad
+ z_p'=\xi\,C\sqrt{1-(r_p')^2}/r_p,\qquad
+ \psi_p'=-p z_p'/C^2,\qquad \gamma=\theta+\psi_p(u).
+\]
+At \(p=R\), the radicand is \(\rho^2\sin^2\alpha/w^2>0\). For smaller \(p\) it increases. Choose the integration constants continuously, matching the original placement at \(p=R\). Then
+\[
+ Y_p=(r_p\cos\gamma,r_p\sin\gamma,z_p+p\gamma)
+\]
+has \(|Y_{p,\theta}|^2=C^2,\ Y_{p,u}\cdot Y_{p,\theta}=0,\ |Y_{p,u}|^2=1\) exactly. On the selected compact region the formulas give a path continuous in \(C^{1,1}\) with a common \(C^{1,1}\) bound.
+
+Set \(B=(1-(C')^2)/C^2\). In the orthonormal \(u,\theta\) frame the mixed normal curvature is \(m_p=p/C^2\) and the parallel normal curvature \(q_p\) satisfies
+\[
+ q_p^2=B-p^2/C^4,\qquad
+ \operatorname{tr} S_p=(K+B)/q_p,\qquad K=-C''/C \quad\text{a.e.}
+\]
+The first two identities follow by differentiating \(Y_p\), or from the curvature of its parallel helix and the Gauss equation. In particular, although the pitch changes, the signed Gaussian curvature of every material point of twice differentiability is fixed. Wherever \(K<0\) the shape operator norm is
+\[
+ \|S_p\|=\bigl(\sqrt{(\operatorname{tr}S_p)^2-4K}
+                      +|\operatorname{tr}S_p|\bigr)/2 .
+\]
+On the chosen interval \(K+B=q_R\operatorname{tr}S_R\ne0\) a.e. Thus \(\|S_p\|\) decreases strictly as \(p\) decreases; its smaller absolute eigenvalue grows correspondingly. At the initial state \(C=\sqrt2R,\ C'=1/\sqrt2,\ B=1/(4R^2)\). The limiting \(K\) as \(s\to0\) is \(-1/(4R^2)\) uniformly over both possible signs at differentiability points. For \(p=0\) we have \(|q_0|=\sqrt B\) and the other principal curvature \(K/q_0\), which proves the stated bound after choosing the subinterval close enough to zero. The signed chord argument above uses uniform chart and first-derivative bounds and applies after one common restriction for all pitches. The difference in essential supremum of the principal curvatures also distinguishes the physical images.
+
+There are smooth finite-width versions of the entire path. Replace the binary choice of \(a\) by a smooth interpolation between
+\[
+            -c+m^2/(c+q)\quad\text{and}\quad c-m^2/(c-q).
+\]
+For \(|q|<c\) and \(m^2<c^2-q^2\), this interval is precisely the set of \(a\) making both matrices \(cI\pm S\) positive semidefinite. Smooth plateaus at its two endpoints realize both active signs on actual subintervals. Take plateaus accumulating at a desired finite resolution, or a fixed single smooth plateau with a neighboring transition, and reduce the material interval until \(R^2K\in(-3/8,-1/8)\) throughout. The same pitch reconstruction gives a smooth exact-metric movie on that disk, with the full local signed chord bound. Its intrinsic \(C(u)\) is the one obtained from that particular smoothed ODE. The everywhere-dense sign switching statement belongs to the original \(C^{1,1}\) example.
