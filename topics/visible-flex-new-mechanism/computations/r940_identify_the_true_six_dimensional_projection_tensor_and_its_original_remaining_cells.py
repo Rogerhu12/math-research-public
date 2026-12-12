@@ -1,0 +1,3 @@
+PARENT=48964610137
+ARCHIVE='f62e87b294ef10fc4c0292accfb1aef688fc15351d3ef21883ed9c36c5bdee87'
+PRICE='directed_point_comparison_and_complete_relative_metric_of_the_genuine_product_reference_physical_update.json'

@@ -312,3 +312,5 @@ The continuous check at \(47/128\) passed 191,682,692 leaves but left 1,079 mate
 e_{\rm new}\le379/1024=.3701171875 < .37051928480 < e_{\rm parent}.
 \]
 The same material registration and the same frozen comparison metric appear throughout. The finite new independent maximum .36083065099 is not the continuous upper bound. The refined addresses and exact parent comparison are in native 48967405010, artifact SHA-256 `1ac4acadd6bc98a6dcf82b4086be7b0e5f889b83bc9c27698438570ccb229967`.
+
+On the independent six-dimensional projection world, the directed initial diameter bound is 2.55472019. The rolling radius is at least .255472019, the marked bounds exceed .30975840205 and .57750850982 times its initial diameter, and the absolute unmarked lower bound exceeds .18719963048. A directed physical point gives relative strain exceeding .41382445547. At 53/128, the continuous test passed 141,999,345 leaves with 680 original material-time cells unresolved, recorded in native 48964610137, SHA-256 `f62e87b294ef10fc4c0292accfb1aef688fc15351d3ef21883ed9c36c5bdee87`.
