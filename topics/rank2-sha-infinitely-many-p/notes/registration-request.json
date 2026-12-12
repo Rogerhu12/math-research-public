@@ -2,32 +2,88 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2402,
-      "source": "notes/2026-12-12-the-optimal-simultaneous-unramified-local-degree-of-one-small-point-representing-classes-at-many-study-primes.md",
-      "result": "results/R2402-the-optimal-simultaneous-unramified-local-degree-of-one-small-point-representing-classes-at-many-study-primes.md",
-      "title": "The optimal simultaneous unramified local degree of one small point representing classes at many study primes",
-      "summary": "同一实际小点表示混合 $n$ 全部通常 lift，所有研究处的正规闭包同时无分歧。对窄区间中 $t$ 个不同素数之积及 $d=n^j$，每个研究处的正规剩余次数同时达 $jt$，多地差异下界迫使此值最优，保留全对称群、高度及判别式界。"
+      "number": 2406,
+      "source": "notes/2026-12-12-the-height-cost-of-complete-splitting-at-every-study-prime-for-one-point-on-a-mixed-selmer-covering.md",
+      "result": "results/R2406-the-height-cost-of-complete-splitting-at-every-study-prime-for-one-point-on-a-mixed-selmer-covering.md",
+      "title": "The height cost of complete splitting at every study prime for one point on a mixed Selmer covering",
+      "summary": "混合通常 lift 的同一 $S_d$ 点域可在全部 $p\\mid n$ 全分裂。令 $W=\\sum \\log p/(\\#E(\\mathbf F_p)(1-1/p))$，$H=\\hat h(Q)/\\deg\\pi$，则最小 $H$ 在 $W/2$ 与 $W$ 间，误差 $O((t+1)\\log d/d)$。所造原域另有 $\\log\\mathrm{rd}(D)\\le dH+O((t+1)\\log d)$。"
     },
     {
-      "number": 2403,
-      "source": "notes/2026-12-12-every-finite-height-elliptic-selmer-obstruction-is-the-orthogonal-of-an-actual-finite-tame-difference-image.md",
-      "result": "results/R2403-every-finite-height-elliptic-selmer-obstruction-is-the-orthogonal-of-an-actual-finite-tame-difference-image.md",
-      "title": "Every finite-height elliptic Selmer obstruction is the orthogonal of an actual finite tame difference image",
-      "summary": "$(\\tau S_m[r^n])^\\perp=S_m[r^m]\\cap r^n S_m$，$n\\ge m$ 时对应原群 $r^{n-m}$ 可提升部分。$B_m(\\tau y,\\mathrm{res}\\,z)=\\operatorname{CT}_E(\\mathrm{cor}\\, y,z)$，深度一用 $D_u$ 的逆读通常 Cassels 障碍矩阵的像。"
+      "number": 2407,
+      "source": "notes/2026-12-12-two-independent-optimal-auxiliaries-lift-every-original-residual-selmer-class-as-an-actual-first-difference.md",
+      "result": "results/R2407-two-independent-optimal-auxiliaries-lift-every-original-residual-selmer-class-as-an-actual-first-difference.md",
+      "title": "Two independent optimal auxiliaries lift every original residual Selmer class as an actual first difference",
+      "summary": "合成域 $I^2$ 湮灭的残余 Selmer 模去原群后为 $\\ker(\\sum D_i:S^b\\to S^*)$。两最优方向上任意原类 $x$ 都能同时实现 $\\tau_1 y=x,\\ \\tau_2y=-D_2^{-1}D_1x$，另给各有限高度及离散极限的全体一阶差分张量。"
     },
     {
-      "number": 2404,
-      "source": "notes/2026-12-12-the-minimum-common-point-field-of-all-permanent-cm-paths-and-an-exact-horizontal-root-discriminant-ratio.md",
-      "result": "results/R2404-the-minimum-common-point-field-of-all-permanent-cm-paths-and-an-exact-horizontal-root-discriminant-ratio.md",
-      "title": "The minimum common point field of all permanent CM paths and an exact horizontal root-discriminant ratio",
-      "summary": "同一 $p$ 全部永久最小判别式节点的最小非正规公域次数为 $p^{m(1+s_p)}$。固定基变换后混合所有大分裂 $p\\le X$，永久公域与旧公域根判别式比的对数为 $\\tfrac12\\sum\\frac{p-2}{p-1}(p^{-1}-p^{-1-s_p})\\log p$，任一无界子序列比为 $o(X^{1/4})$ 即足够。"
+      "number": 2408,
+      "source": "notes/2026-12-12-a-pure-mixed-ray-extension-of-the-permanent-point-field-with-exact-unit-residues-and-relative-root-discriminant.md",
+      "result": "results/R2408-a-pure-mixed-ray-extension-of-the-permanent-point-field-with-exact-unit-residues-and-relative-root-discriminant.md",
+      "title": "A pure mixed ray extension of the permanent point field with exact unit residues and relative root discriminant",
+      "summary": "永久点域的单位在指定未分歧地方残域范数恰为同一 $\\mu_6$ 的各约化。射线核满射至 $(\\prod\\mathbf F_p^\\times)/\\mu_6$。乘入真实纯射线域的相对根判别式对数为 $\\tfrac12\\sum(1-1/(p-1))\\log(p)/p^{1+s_p}$。"
     },
     {
-      "number": 2405,
-      "source": "notes/2026-12-12-the-joint-prime-distribution-of-the-actual-minimal-toric-orders-on-one-auxiliary-conductor.md",
-      "result": "results/R2405-the-joint-prime-distribution-of-the-actual-minimal-toric-orders-on-one-auxiliary-conductor.md",
-      "title": "The joint prime distribution of the actual minimal toric orders on one auxiliary conductor",
-      "summary": "任取有限批符合密度一假设的原素数 $r$，在同一正则辅助素数 $t$ 满足每个 $r^2\\mid t-1$ 的条件下，实际环类周期达到最小赋值 $s_r$ 的事件彼此独立，概率各为 $\\prod_{i\\le s_r/2}(1-r^{1-2i})$。可再固定任意相容线性 CM、同余及旧处分裂数据。每个 $r$ 的单素实际最低赋值有相对密度至少 $1-r/(r^2-1)$。"
+      "number": 2409,
+      "source": "notes/2026-12-12-all-tame-depths-on-one-optimal-prime-and-a-canonical-free-summand-measuring-the-original-selmer-corank.md",
+      "result": "results/R2409-all-tame-depths-on-one-optimal-prime-and-a-canonical-free-summand-measuring-the-original-selmer-corank.md",
+      "title": "All tame depths on one optimal prime and a canonical free summand measuring the original Selmer corank",
+      "summary": "所有充分大 $r$，任意正则 $r^m$ 阶原始角周期赋值至少 $s_r$，等号恰为底层一阶障碍可逆。整塔每层同样取等。顶层通常 $\\operatorname{Sel}_{r^m}$ 自由秩 $s_r$，整个离散 Selmer 在有理旋转算子下的像是其自由直和项，商自由秩精确为原 Selmer 余秩。任意有限批 $r$ 同一辅助素可取，独立比例与深度无关。"
+    },
+    {
+      "number": 2410,
+      "source": "notes/2026-12-12-the-exact-change-of-the-original-compact-torsion-length-at-a-complementary-pair-of-cm-places.md",
+      "result": "results/R2410-the-exact-change-of-the-original-compact-torsion-length-at-a-complementary-pair-of-cm-places.md",
+      "title": "The exact change of the original compact torsion length at a complementary pair of CM places",
+      "summary": "两型研究素数均可。好分裂 $q$ 一侧严格、另一侧放宽后，增广整 Selmer 核在原核中指数长度为严格侧局部像长度 $e$，二次群挠长精确为 $t+2(b-e)$，$b$ 为该侧局部群长度。残余维数为 $s$ 或 $s+2$，由真实残余局部化判断。"
+    },
+    {
+      "number": 2411,
+      "source": "notes/2026-12-12-the-exact-reduced-primary-group-and-full-residual-norm-lifting-on-a-bicyclic-optimal-composite.md",
+      "result": "results/R2411-the-exact-reduced-primary-group-and-full-residual-norm-lifting-on-a-bicyclic-optimal-composite.md",
+      "title": "The exact reduced primary group and full residual norm lifting on a bicyclic optimal composite",
+      "summary": "双循环全部 $r+1$ 条线最优时，限制原离散群恰为顶层 $r^2$ 倍，约化 Sha 把旧长度增二再添 $s(r-1)$ 个一次因子。残余 Selmer 在每条有理循环子群上自由，每个原类均为真残余全范数。"
+    },
+    {
+      "number": 2412,
+      "source": "notes/2026-12-12-one-actual-quadratic-relative-different-sees-even-arbitrarily-sparse-finiteness-primes-of-the-original-cm-curve.md",
+      "result": "results/R2412-one-actual-quadratic-relative-different-sees-even-arbitrarily-sparse-finiteness-primes-of-the-original-cm-curve.md",
+      "title": "One actual quadratic relative different sees even arbitrarily sparse finiteness primes of the original CM curve",
+      "summary": "反槽旧域给正槽二次不同理想提供权 $p$。固定二进基变换后由单个实际二次 $Y/H$ 实现 $4D\\log(\\mathrm{rd}(Y)/\\mathrm{rd}(H))=\\sum\\log p/p^{s_p}$，其中 $D=\\max P$ 最小。该幂次根判别式比无界等价于无穷多个分裂处通常主群有限。"
+    },
+    {
+      "number": 2413,
+      "source": "notes/2026-12-12-one-rational-integer-moment-at-a-split-prime-for-the-entire-usual-primary-at-arbitrary-depth.md",
+      "result": "results/R2413-one-rational-integer-moment-at-a-split-prime-for-the-entire-usual-primary-at-arbitrary-depth.md",
+      "title": "One rational integer moment at a split prime for the entire usual primary at arbitrary depth",
+      "summary": "任给有限批充分大 $r$ 和精度 $a_r$，可取正密度同一分裂素 $q$，在同一整四元环类和上读全部原群。$c_r$ 为通常 Selmer 余秩，$t_r$ 为约化有限群长度。高精度时首个有界赋值的整数矩为第 $c_r$ 矩，赋值 $t_r$。若主部无限则二阶整数矩赋值至少 $a_r-\\lfloor\\log_r(2c_r)\\rfloor-t_r$，若有限则恰 $t_r$。"
+    },
+    {
+      "number": 2414,
+      "source": "notes/2026-12-12-a-local-two-point-determinant-evaluates-the-mixed-angular-derivative-through-the-full-invariant-depth.md",
+      "result": "results/R2414-a-local-two-point-determinant-evaluates-the-mixed-angular-derivative-through-the-full-invariant-depth.md",
+      "title": "A local two-point determinant evaluates the mixed angular derivative through the full invariant depth",
+      "summary": "令 $b$ 为 $q$ 两个 CM 根减一的最小赋值，$e$ 为严格侧原紧核像长，$a=v_r(q-1)$。若原主部有限，混合核上真一阶配对的非对角元 $D$ 满足 $\\min(b-e+v_rD,b,a)=\\min(v_r\\det(\\operatorname{red}_q(P,Q)),b,a)$。两型研究素数的障碍都由两固定点的实际局部坐标读出。"
+    },
+    {
+      "number": 2415,
+      "source": "notes/2026-12-12-all-native-slopes-on-one-tame-prime-and-an-integral-trace-identity-over-ordinary-anticyclotomic-layers.md",
+      "result": "results/R2415-all-native-slopes-on-one-tame-prime-and-an-integral-trace-identity-over-ordinary-anticyclotomic-layers.md",
+      "title": "All native slopes on one tame prime and an integral trace identity over ordinary anticyclotomic layers",
+      "summary": "对非异常普通 $r$，单个正则辅助可使所有不超过指定深度的本原 tame 角乘阶不高于其阶的本征反圆分角同时中心非零。混合循环顶增广通常主部初等维数为 $2s$。本征层度 $r^j$ 的双层上 $r^j(r-N_H)$ 消整个离散群，顶范数核指数至多 $r^{j+1}$。"
+    },
+    {
+      "number": 2416,
+      "source": "notes/2026-12-12-both-ordinary-and-supersingular-primes-in-one-quadratic-different-and-the-full-unramified-affine-field-tree-over-unramified-coefficients.md",
+      "result": "results/R2416-both-ordinary-and-supersingular-primes-in-one-quadratic-different-and-the-full-unramified-affine-field-tree-over-unramified-coefficients.md",
+      "title": "Both ordinary and supersingular primes in one quadratic different and the full unramified affine field tree over unramified coefficients",
+      "summary": "惰性研究处也由满标量的 Teichmüller 作用迫使忠实仿射点稳定子为补群，得到全部极小域及分解距离。统一 $q_p=p,p^2$ 后，一个真二次不同满足 $4D\\log(\\mathrm{rd}(Y)/\\mathrm{rd}(H))=\\sum\\log(q_p)/q_p^{s_p}$，无界等价于无穷多原通常主群有限。"
+    },
+    {
+      "number": 2417,
+      "source": "notes/2026-12-12-two-integral-euler-corrections-and-the-quaternionic-quadratic-moment-at-every-regular-conductor.md",
+      "result": "results/R2417-two-integral-euler-corrections-and-the-quaternionic-quadratic-moment-at-every-regular-conductor.md",
+      "title": "Two integral Euler corrections and the quaternionic quadratic moment at every regular conductor",
+      "summary": "证明两素导子真四元环类和与 CM 标记行列式的平方比较在整个整群环中只差单位，平凡局部方向的 Euler 修正恰补幂等元分母。对任意正则 $q$ 设 $r^a\\mid q-1$，若原主部无限则 $v_r(B_2(q))\\ge\\lceil a/2\\rceil$，且 $a>(2c+2)t$ 时至少 $a-t$，其中 $c,t$ 为原余秩与约化长度。有限时 $a>2t$ 的精确取等 $v_r(B_2)=t$ 由两点障碍不退化判定。"
     }
   ],
   "read_results": []
