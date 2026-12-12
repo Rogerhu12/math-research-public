@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2254（A conductor-weighted height bound for actual original marks at every tame inertia group）**。真实 Kummer 代表的多重惯性差分除去完整模 $M$ 后在各相关导子处落形式群，给出 $M^2(\sum\log(q)/e_q-C_E)$ 型高度下界。本原惯性商的循环限制还迫使独立标记逐个导子支付代价。[完整证明](results/R2254-a-conductor-weighted-height-bound-for-actual-original-marks-at-every-tame-inertia-group.md)。
+
 - **R2253（How many cyclic subfields are needed for the first two old point norms?）**。在一族全谱双循环域中，限定实际点的有理角色支撑在至多 $k$ 条循环方向上，允许整个饱和点格。原两条点范数相对平凡范数的最大长度斜率，在 $k\le\delta$、$k=\delta+1$、$k\ge\delta+2$ 时依次为零、一、二。[完整证明](results/R2253-how-many-cyclic-subfields-are-needed-for-the-first-two-old-point-norms.md)。
 
 - **R2252（Integral prescription of the two first tame blocks with disjoint conductors）**。两个驯方向的导子可取为不交，在实际常数块取整基之后，精确指定整线性行和二次交替块（模与行的楔积）。所有混合轴的补扩张均无分歧。[完整证明](results/R2252-integral-prescription-of-the-two-first-tame-blocks-with-disjoint-conductors.md)。
