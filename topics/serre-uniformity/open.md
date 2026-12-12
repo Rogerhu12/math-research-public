@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-height-and-quadratic-discriminants-in-the-wild-binary-switch**](results/R2119-height-and-quadratic-discriminants-in-the-wild-binary-switch.md) 已证明。三处非立方、二处非三倍赋值、二挠符号 δ 在二未歧时，若三次号与 δε_K 的去 6p 联合支撑 C≤p^{1/2−η}，则 h(J)≪_ε p^{7/4+ε}√C。全部大异常深度积同阶有界，p 必为唯一最大且深度一。Cartan 判别式与二号判别式都至少 p^{16/3+c}。
+
+本支允许 δ 与 ε_K 在巨大共同分歧上完全抵消。当前谱估计对 C 过大时无效，独立的裸三次整性旧界也要求三处局部立方。 转到二处分歧的定四元数代数，核对真实三处野角色的标记和轴重数，扩大补位支而非逐一枚举二次域。
+
 [**R2119-full-rank-on-inert-hecke-rows-for-each-actual-cubic-rankin-type**](results/R2119-full-rank-on-inert-hecke-rows-for-each-actual-cubic-rankin-type.md) 已证明。在裸三次与二号补位两种正根数情形，去小处支撑 C≤p^{1/2−δ} 时，每一个容许的 p 主系都至少有 ≫p^{1/4−ε}/√C 个非零四次中心值系统，即使合并 χ₋₃ 扭对。其惰性素特征值向量张成全部选定坐标。
 
 裸三次支已有更强的跨型高度估计。本界新在每一个型的满行秩和二号补位支，仍需处理小支撑范围以外或全局负号的原点。 在补位支使用有界 Artin 对应，合并整数点的真实深度、二次分歧与新高度上界。
