@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2237（Three tame generators at bounded extra depth and polynomial multipliers for all original marks）**。每个大双分裂 $p$ 存在常数 $c,K$，在群 $(\mathbf Z/p^{b+c})^3$ 的驯环类域中，一条实际 Heegner 迹轨道同时表示全部原 $\operatorname{Sel}_{p^b}(E/F)$。乘子系数为总次至多 $Kb$ 的三元二项式多项式，第 $a$ 次系数可除以 $p^{\lfloor(a-1)/K\rfloor}$。用形式群中的逐次超平面截取及带权关系消去，不要求 $p>d$。[完整证明](results/R2237-three-tame-generators-at-bounded-extra-depth-and-polynomial-multipliers-for-all-original-marks.md)。
+
 - **R2236（One fixed old point represents every ordinary class-group quotient element by a single tame cup）**。固定 $(-6,3)$，每个大分裂处的 $B_m$ 各元素都由单个驯素数的杯积实现。在指定标记纤维上各值等频，零率 $\rho=1/|B_m|$。若 $\rho>p^{-3m}$，则该素数的通常主部有限。真实根域的主化仍须处理所选驯素数的分支。[完整证明](results/R2236-one-fixed-old-point-represents-every-ordinary-class-group-quotient-element-by-a-single-tame-cup.md)。
 
 - **R2235（Additive-shift independence of the actual theta ratios and many distinct unit tame centers）**。任意多个不同固定六倍平移的原 theta 比与权在两型素数权进度代数独立。两型密度一的 $p$ 各有 $\gg\sqrt p/\log p$ 个真实两分支皆单位且中心比模 $p$ 互异的非平温和角。内区中心不存在任意固定次数和固定多移位的代数递推。[完整证明](results/R2235-additive-shift-independence-of-the-actual-theta-ratios-and-many-distinct-unit-tame-centers.md)。

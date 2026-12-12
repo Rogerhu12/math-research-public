@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8a177932b095711cd0c8996379262e38c9eabba2
+最近读过的提交：90fd1961d47f0af94f95825880b333444021b6c9
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2233：One actual tame Heegner orbit for all original marks, and conductor-independent complete trace operators
-
-在判别式 $-71,-239$ 的辅助域，一条实际完整 Heegner 迹的整共轭轨道模 $p^b$ 已表示全部原标记。可使删除每个整驯坐标的迹算子恰为 $-2$。野迹给乘子谱代价下界，主化两条独立原类所需驯次数指数至少 $b-e_p$。[完整证明](results/R2233-one-actual-tame-heegner-orbit-for-all-original-marks-and-conductor-independent-complete-trace-operators.md)。
-
 ### R2234：The sharp factorial scale of a full Amice set by the addition kernel
 
 由 $D(z+w)$ 的双向整坐标变换和惯性曲率，任何非零扰动的导数大小必在无穷多阶达到所保留普通素数的阶乘部分乘固定指数。绝对密度 $\Delta$ 给锐阶 $1/(1-\Delta)$，加权遗漏和有限时排除二阶最小型。放宽惯性至原曲率时，上界与下界仅差指数因子且可保留全部普通处原迹及二重零。[完整证明](results/R2234-the-sharp-factorial-scale-of-a-full-amice-set-by-the-addition-kernel.md)。
@@ -45,3 +41,7 @@
 ### R2236：One fixed old point represents every ordinary class-group quotient element by a single tame cup
 
 固定 $(-6,3)$，每个大分裂处的 $B_m$ 各元素都由单个驯素数的杯积实现。在指定标记纤维上各值等频，零率 $\rho=1/|B_m|$。若 $\rho>p^{-3m}$，则该素数的通常主部有限。真实根域的主化仍须处理所选驯素数的分支。[完整证明](results/R2236-one-fixed-old-point-represents-every-ordinary-class-group-quotient-element-by-a-single-tame-cup.md)。
+
+### R2237：Three tame generators at bounded extra depth and polynomial multipliers for all original marks
+
+每个大双分裂 $p$ 存在常数 $c,K$，在群 $(\mathbf Z/p^{b+c})^3$ 的驯环类域中，一条实际 Heegner 迹轨道同时表示全部原 $\operatorname{Sel}_{p^b}(E/F)$。乘子系数为总次至多 $Kb$ 的三元二项式多项式，第 $a$ 次系数可除以 $p^{\lfloor(a-1)/K\rfloor}$。用形式群中的逐次超平面截取及带权关系消去，不要求 $p>d$。[完整证明](results/R2237-three-tame-generators-at-bounded-extra-depth-and-polynomial-multipliers-for-all-original-marks.md)。
