@@ -133,3 +133,5 @@
 2026-12-12 20:55:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2711。任给 $(H,30)=1$ 和单位 $u$，在 $\pi\equiv1\bmod720,\ q\equiv u\bmod H$ 的全体上，原高度均值 $\gg_{H,u} X/(\log X)^{1-\gamma_*}$，$\gamma_*\ge1/2$。增长由 $\ell>q/2$ 的完整有向赋值贡献。Kane 二素数定理的任意对数幂例外使有限倍数窗 Hecke 抽取可在真实素数差上实现。
 
 2026-12-12 20:55:25 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2712。同一正异常 $q$ 有 $\pi_B\equiv1+p^h\bmod p^{h+1}$，$Q$ 生两半约化且通常 $\Sha(B/L_q)[p^\infty]=0$。原分子 $U_q$ 的 $D U_q/p^h$ 是实际全局 $p$ 整点。两半约化差 $y_q$ 满足 $\min(h,2v_p y_q)=\min(h,2v_p\log M(q))$，原通常主部有限当且仅当某 $h,q$ 有 $2v_p y_q<h$，有限时任意 $h>t_p$ 可达到 $v_p y_q=t_p/2$。
+
+2026-12-12 20:55:30 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2713。三曲线角表的全部旧平移在每个 $m\equiv1\bmod720$ 有整变量 Hecke 等式。保留二元实参的范数 $m$ 求和除十二恰为 $\sum_{N\mathfrak a=m}\psi_B(\mathfrak a)T_h(\psi_B(\mathfrak a)z)$。正次齐次矩是同一 $\psi_B^{k+1}$ 在固定级别的系数。任一大分裂 $p$ 限制到两坐标均为单位并按比值推前后，整级数为原角测度乘同一普通稳定形式，含所有 $p$ 倍指标。
