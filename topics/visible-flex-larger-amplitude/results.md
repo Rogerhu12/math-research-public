@@ -27,3 +27,5 @@
 - [R2714](results/R2714-physical-interior-controls-on-the-complete-second-time-grid.md) 固定 B 第二档 38 段全做段内位置，八次持出峰 .321786 ppm，除两段外低于 .497 ppb。
 
 - [R2718](results/R2718-strict-global-improvement-at-all-thirteen-clocks-of-one-metric.md) 同一初面十三钟从第三到第四层的真整球峰逐钟严格下降，十钟低于 .01 ppb，另三钟严格在目标以上。十三钟最大值从高于 .07949468 降至 .02295347 与 .025 ppb 之间。
+
+- [R2722](results/R2722-the-full-cost-of-including-thirty-one-over-forty-eight.md) 在同一第三层上，加入含 31/48 的八钟后，共同初值 129 维线性拟合的带罚峰从 6.67104 降至 1.20432 个 1e−11 单位。只优化残差降到 .85246，带罚峰升至 2.33684。
