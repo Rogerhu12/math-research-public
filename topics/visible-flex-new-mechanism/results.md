@@ -385,3 +385,5 @@
 - [椭圆真球任两端重标仍须误差>3400 ppm；移动扭率球的未标内蕴时间钟](results/R940-unmarked-intrinsic-separations-for-the-elliptic-bridge-and-the-travelling-torsion-sphere.md) 初.29真测球面积/π>.09111869734而全可容末球<.09109546081；另一真球沿K极小弧的可识别长度从.00601084增至.39911792，任两不同相不等距。
 
 - R940 已证明 [受力峰物的全部局部刚体对称](results/R940-any-continuous-local-rigid-symmetry-on-the-charged-sphere-forces-a-round-piece.md) 任何非零连续刚体对称开片必为半径R球片。横切投影无需活动线连续，可排两号两线密换的粗螺面。
+
+- R940 已证明 [全向真实大圆恢复三镜球的单一度量](results/R940-true-great-circle-lengths-recover-the-whole-three-mirror-sphere-metric-with-a-second-order-tail-and-harmonic-chart-error.md)。有限斜圆物理调节雅可比为对角；整球有限Funk反演有显式二阶尾，两个真实方形混合能量给共形图误差。T18的两次固定椭圆求解给全时误能<5.2×10⁻²⁰。另以真初腰等分面积对所有圆形比较度量严限误差>.30166。
