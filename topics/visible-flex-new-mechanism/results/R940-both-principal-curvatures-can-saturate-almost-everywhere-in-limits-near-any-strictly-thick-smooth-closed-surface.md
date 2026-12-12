@@ -90,3 +90,27 @@ The gradient input \(U\) can also be eliminated if the same bounds \(m,M\) on \(
  U=\frac{2}{\pi}\log(M/m)+\frac{2 M^2}{3R^2}.
 \]
 This last estimate needs only two-sided bounds on the conformal factor of the *unknown* saturated surface in the larger disk, as supplied by a common comparison metric and a bound on its log error.
+
+
+### A two-phase test for the intrinsic metric
+
+Let an oriented connected \(C^{1,1}\) embedded sphere satisfy \(S^2=k^2 I\) almost everywhere for the fixed constant \(k=1/R>0\). The Gauss map takes both tangent lengths to \(k\) times their initial lengths almost everywhere. Its signed Jacobian is the intrinsic curvature \(K\), which takes the two values \(\pm k^2\). The meridian example cited above saturates its meridian curvature. The graph-space theorem at the start of this article saturates both curvatures and allows the induced metric to change.
+
+An open material disk on which \(K=-k^2\) almost everywhere is impossible. There the mean curvature vanishes almost everywhere. In a small graph chart the vertical height therefore solves the minimal graph equation in divergence form, also weakly. Bounded slope gives interior regularity and hence a smooth minimal graph. Its two principal curvatures are the distinct constants \(k,-k\). In a local principal frame the two Codazzi equations set both connection coefficients to zero. Its metric would be flat, contradicting \(K=-k^2\).
+
+On an open disk where \(K=k^2\) almost everywhere, write \(dN=\sigma k\,dX\) with \(\sigma\) taking values in \(\{-1,1\}\). Use the first two Cartesian coordinates of a graph chart as coordinates \(x,y\). Then \(dN_1=\sigma k\,dx\), \(dN_2=\sigma k\,dy\). Taking distributional exterior derivatives gives both partial derivatives of \(\sigma\) zero. On this disk \(N-\sigma kX\) is constant, so its image is a patch of a sphere of radius \(R\).
+
+Two regularity criteria now force the entire closed sphere to be round.
+
+1. Suppose \(K\) is locally of vanishing mean oscillation. On a compact coordinate disk, write \(u\) for the fraction of each small ball occupied by \(K=+k^2\), using coordinate area. Its mean absolute oscillation is exactly \(4k^2u(1-u)\). If the two phases had density points in this disk, balls of any sufficiently small common radius centered at those two points would have fractions on opposite sides of \(1/2\). The fraction varies continuously as the center moves along a fixed interior path between the points. A ball with mean absolute oscillation \(k^2\) would result at arbitrarily small radii. This excludes two phases on a connected open set with locally vanishing mean oscillation. A positive continuous area density gives the same argument and the same value on a half-filled ball. In the absence of the regularity hypothesis, every neighborhood of every negative-phase density point contains both phases in positive measure by the preceding minimal-graph argument. It therefore contains arbitrarily small balls with mean absolute curvature oscillation exactly \(k^2\).
+
+2. Suppose \(K\in W_{\rm loc}^{s,p}\) for \(0<s<1\), \(1\le p<\infty\), and \(sp\ge1\). In a bounded coordinate disk the two-valued jump satisfies \(|K(x)-K(y)|^p=(2k^2)^{p-1}|K(x)-K(y)|\). The fractional seminorm therefore controls the integral of \(|K(x)-K(y)|/|x-y|^3\). Proposition 1 of Brézis makes \(K\) constant almost everywhere on each connected disk. This includes \(W^{1/2,2}_{\rm loc}\). The same argument applies to \(S\) with this regularity when represented in a Lipschitz orthonormal frame, since determinant is Lipschitz on bounded matrices. [Brézis, *How to recognize constant functions. Connections with Sobolev spaces*, Russian Math. Surveys 57 (2002), 693–708](https://doi.org/10.4213/rm533).
+
+Under either hypothesis only the positive disk alternative survives. The connected sphere has a common center by overlap, hence is the entire round sphere. For an arbitrary doubly saturated sphere let \(A_+,A_-,A_s\) be the physical areas where respectively \(S=+kI,\ S=-kI,\ \det S=-k^2\). Writing \(A\) for total area and \(M=\int\mathrm{tr}(S)/2\,dA\), Gauss–Bonnet and the degree of the outward Gauss map give
+\[
+ A_s=(A-4\pi R^2)/2,\qquad
+ A_\pm=(A+4\pi R^2\pm 2RM)/4 .
+\]
+These tests apply separately to each actual limit and its own intrinsic metric.
+
+The orientation hypothesis in the Riemannian Liouville theorem is material here. Kupferman, Maor and Shachar prove rigidity for a differential which is an orientation-preserving isometry almost everywhere. The saddle phase reverses orientation. Equidimensional Lipschitz isometric extension results allow general maps. A graph with induced metric \(g\) and height \(f\) instead requires the orthogonality of the symmetric matrix \(R g^{-1/2}D^2 f\,g^{-1/2}/\sqrt{1+|\nabla f|^2}\). Dacorogna, Marcellini and Paolini classify piecewise smooth planar potentials with an a.e. orthogonal Euclidean Hessian under a locally finite partition. Their operator and partition hypotheses are different. [Kupferman, Maor and Shachar, *Reshetnyak rigidity for Riemannian manifolds*](https://arxiv.org/abs/1701.08892). [Kirchheim, Spadaro and Székelyhidi, *Equidimensional isometric maps*](https://arxiv.org/abs/1408.6737). [Dacorogna, Marcellini and Paolini, *Functions with orthogonal Hessian*](https://people.dimai.unifi.it/marcellini/lavori/DMP_Differential_Integral_Eq_2010.pdf).
