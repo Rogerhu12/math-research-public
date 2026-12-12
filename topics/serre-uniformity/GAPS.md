@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-matching-prime-rich-classes-to-two-short-factors-in-the-scarce-ideal-case**](results/R2119-matching-prime-rich-classes-to-two-short-factors-in-the-scarce-ideal-case.md) 已证明。若 0 与 0.24 之间任一固定正指数的小理想都不足满指数，则同时得到稠密的两个短理想乘积和同类平移后的分裂素数。范数指数 α+γ=0.505，0.239≤α≤0.252，每个相关类有 D^{0.001−o(1)} 个分裂素数，允许预删幂节省个素数。两种尺度逐类比较后，共同素因子质量精确相消。
+
+仍需排除在这些边上由实际迹平面产生的小整数双线性同余。短理想充足的另一支可用任意指数的列乘积和严格缩短的素数区间。
+
 [**R2119-a-strictly-shorter-interval-of-split-primes-from-positive-logarithmic-convolution**](results/R2119-a-strictly-shorter-interval-of-split-primes-from-positive-logarithmic-convolution.md) 已证明。对每个固定 b>1，存在 δ>0，对所有充分大的负基本判别式 −D，在 D^{(b+δ)/4} 至 D^{(b+1−δ)/4} 之间某个二倍区间有 T D^{-o(1)} 个分裂素数。正测度对数卷积在临界长度的两个端点不能同时跳跃。单独处理归一化理想质量无界的序列。
 
 取 b=2 已把产生迹平面所需的样本上限从 3/4 降低固定绝对量。要改进全部实际增强乘积，还需处理 1/4 以下没有足量短理想的情形。
