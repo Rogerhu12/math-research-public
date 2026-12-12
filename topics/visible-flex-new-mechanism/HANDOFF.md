@@ -42,11 +42,11 @@
 
 ## B global　完整闭球的材料与补面
 
-[两步闭球及后继实形](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md)。两步球全时reach≥D₀/10，双签>2.134216/2.612822、去标>.215687。四步十阶球D₀<7.103375，双签>2.134958/2.614632、去标>.199236；原1835129地址再付7826190检全清，整时reach≥.710338>D₀/10。再三次物形/材图步将独立正Gauss质量差降至.357838，初对数谱升至.538021。
+[两步与四步厚闭球](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md)均已严过全管和双宏，仍欠同g。两步原两标半弦差>2.13519427，但对应内距强制误>.11772219。[释放端标后的全部实物对](results/R940-the-entire-two-mark-material-condition-can-be-searched-by-overlapping-intrinsic-windows-on-both-physical-endpoints.md)细网最大2.02790088，门2.12992937。下一实步同时改变终弦和各条短路。
 
-[穿所有宏标的共同材料圆与整球登记](results/R940-one-fixed-material-annulus-through-all-the-macro-marks-can-be-made-common-to-arbitrary-precision-at-every-physical-time.md)可同时保全时逐材面积和任意指定精度的正宽环；两个补盘仍需控剪切。两步球仅3/189两标弦差即使两签均>2.13519427；原配对共同应变须>.11772219，原三标则>.17375640。已释放初末六个位置，按三条真捷径共同筛三角，再改整球及守两积分。新[仿射正质量门](results/R940-antipodal-normal-multiplicity-gives-the-full-range-of-positive-gauss-mass-under-physical-linear-changes.md)对两步物保初形时迫半时条件数>1.31523；1/64步几何仅有限检。原六步球保持末法图严迫误≥.01514134。
+[联合主符号及球上指数](results/R940-simultaneous-asymptotic-directions-locate-the-loss-of-ellipticity-for-a-common-spherical-metric.md)给两姿无共渐近时满射，又证精确混号球两姿必须共有渐近方向。[相同圆极与有限阶负肩](results/R940-two-coincident-polar-caps-cannot-separate-across-an-ordinary-finite-order-negative-curvature-birth.md)在纬向法率不零及所述正则时不能分离。开放不同实际正极片可避该初值条件。全钟仍须同时解决交会与静态g，五/九姿证各用自身张量。
 
-[全局缺口与其它已证闭球](GAPS.md)；[此前B摘要](https://github.com/Rogerhu12/math-research-public/blob/f49ebb878d/topics/visible-flex-new-mechanism/HANDOFF.md)。
+[全局缺口与其它已证闭球](GAPS.md)，[此前B摘要](https://github.com/Rogerhu12/math-research-public/blob/f49ebb878d/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
 ## C exact jet extension
 
