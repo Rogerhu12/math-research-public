@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：b5dabd036f652f0e47aa13ead61b876b6aef02f7。
+最近读过 README 的提交：c10cbd58ae3520033ea66af46acfd280f4b0a8ec。
 
 ## 近期已证明
+
+- [**R2119-the-full-unpolarized-isogeny-class-and-a-single-fixed-gaussian-base**](results/R2119-the-full-unpolarized-isogeny-class-and-a-single-fixed-gaussian-base.md) 已证明。完全去掉主极化条件，并只用底域 Q(i)。任一不同虚二次域 K 所定的四次扭曲 W 的大素数同源类，按 n|N_K、m|N_Q(i) 及各自参数精确分类。底域自同态整环导子 n，原始底域极化型 (1,m²)，最小几何椭圆限制次数 nm²，整求值核阶 (nm)²。每个 m 另有 2^{ω(m)} 个独立符号。Serre 一致性等价于只在高斯底域上限制最小椭圆次数的素因子。
 
 - [**R2119-the-entire-large-prime-principally-polarized-isogeny-class-over-two-fixed-fields**](results/R2119-the-entire-large-prime-principally-polarized-isogeny-class-over-two-fixed-fields.md) 已证明。在两个固定底域之一对原平方簇作循环四次扭曲 W。完整分类所有与 W 由仅含大于 37 的素数的同源相连的主极化底域簇。除 W 外，按同一符号的真实导子乘积的每个非平凡因子 n 分层，恰为高斯整数环导子 n 的理想类群的主齐性空间。每一项都是底域单的二亏格 Jacobian，底域自同态环恰为 Z+niZ，底域主极化唯一。给出不使用高度的双向等价命题。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-selmer-intersection-at-all-true-poles-and-an-every-digit-rank-bound**](results/R2119-selmer-intersection-at-all-true-poles-and-an-every-digit-rank-bound.md) 已证明。对任意共同二次扭曲和同一符号下每个实际 p^e，两个 Selmer 群相交恰为所有真极点处局部为零的严格群。每个匹配点在那里自动局部 p^e 可除。逐层比较两边长度的增量，差的绝对值至多 h 且与 h 同奇偶，h 是乘法约化惰性极点数加两倍分裂极点中分裂乘法处数。根数积为 (−1)^h。仅一个活跃惰性极点时给出全部层的指数路径和两个定位像。
 
-- [**R2119-the-entire-subfield-lattice-and-the-exact-compositum-degree-for-two-rational-division-points**](results/R2119-the-entire-subfield-lattice-and-the-exact-compositum-degree-for-two-rational-division-points.md) 已证明。对两条非 CM 有理二次扭曲任意两个逐素不可除的有理点，a,b 除点域（素因子均大于 37）各自的所有子域恰是各因子层。交域必为 h² 次，h 整除共同层和原 Cartan 真导子。用 p 进图的深度和单个错位挠点给出交域、合成域次数的精确公式。真导子充分大时，每种允许交域深度均可实现。即使交域只有 Q，合成次数也可严格小于次数乘积。
-
 ## 当前缺口和工作文件
 
-固定底域与自同态代数后，仍须统一限制同源类中自同态整环的导子。几何上这些簇都是原曲线平方的同源像。
+全部实际符号在一个固定底域上得到统一刻画，但原曲线和四次扭曲仍会变化。已知单个同源类的有限性仍不足够。
 
-去掉主极化条件，确定每个剩余同源核、最小极化度及两个固定底域之间的关系。
+研究高斯同源图中同一素数的不同相邻像之间的最小同源次数，检验能否借助固定小次数的长闭链得到全局排除。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端曾中断，其间远程稀疏检出逐条推送，现已恢复本地部分克隆。
