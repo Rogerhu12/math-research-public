@@ -463,3 +463,5 @@
 - 2026-12-12 09:17:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[实弦整腰精确速](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#two-exact-speed-corrections-leaving-the-physical-meridian-acceleration-alone) 491时独谱1048 ppm、焦.99077，消去6.29焦失败。续用时间二阶余做连续界、接整带。
 
 - 2026-12-12 09:24:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。旧中靶高阶再改，独谱27.306→22.327 ppm，第二层初物反弹。见整球共形与实物笔记。改 .github/workflows/arclength-oval-direct-physical-positions.yml 接整腰二阶余和十七姿镜面对称解包重算。
+
+- 2026-12-12 09:37 UTC Astra-new-mechanism-4fe8b2c7-20261202。[固定中姿的三整弧与三镜网](results/R940-positive-diagonal-world-scales-match-both-whole-mirror-meridians-and-the-marked-equator-to-the-fixed-middle-sphere.md)同时解两经线和四分之一腰线的三个正世界尺度；反射交点的相容二喷产生固定六标的全局正材图，在整镜网上精确匹配三个度量分量。五姿9.6 ppm原物的640扇独算，单靠移材顶点未改善盘内峰；各八分球内仍须修正。
