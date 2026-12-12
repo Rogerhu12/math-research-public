@@ -1215,12 +1215,76 @@ def parallel_movie(cfg0,cfg,V,K,n,scale,report,weights,shared):
         (report/f'true-parallel-and-axial-moments-{iq}.json').write_text(json.dumps(out,indent=2)+'\n')
         print('ACTUAL EQUATOR-PRESERVING PARALLEL AND AXIAL TWO-MOMENT MOVIE',json.dumps(out),flush=True)
 
+def enclose_expanded_initial(options,root,out,cfg,V,K,n,scale,old):
+    spec=options['expanded_initial'];nt=options['quadrant'];dg=options['angular_order']
+    cfg.update(L=A(str(cfg['length'])),C=A(str(cfg['perimeter_scale'])),k0=A(1),
+               top=max(2*cfg['modes']+1,4*cfg['seam_order'],2*n),mesh=[A(str(z)) for z in cfg['knots']])
+    x0=old['endpoints'][0];diag=[A(x).exp()*scale for x in x0['log_scale']]
+    widths=[A(str(x)) for x in spec['width']]
+    if min(widths)<0 or dg%2!=1:raise ValueError('positive widths and odd Taylor remainder required')
+    arcs=src.angles(A(0),V[0][:n],cfg['top'],2*nt,dg,cfg['C'])[1]
+    coeff=src.bernstein(cfg,V[0][n:],K);size=sum(x*x for x in widths)
+    target=A(str(spec['diameter']))/2;extra=A('0.0000005')
+    leaves=0;remaining=[];lower=A(0);upper=A(0);depths=[0,0]
+    def range_on(q,lo,hi):
+        h=(hi-lo)/2;m=(lo+hi)/2
+        return q(m)+A(0,1)*h*q.derivative()(lo.union(hi))
+    def visit(P,lo,hi,rad,ang,j,k,vr):
+        nonlocal leaves,lower,upper
+        R2,*xyz=P;m=(lo+hi)/2
+        # The half-time initial pose itself is fixed; sample the true center of the radial Bernstein interval.
+        mark=[]
+        for row in xyz:
+            vals=[q(m) for q in row]
+            while len(vals)>1:vals=[(x+y)/2 for x,y in zip(vals,vals[1:])]
+            mark.append(vals[0])
+        at=sum((abs(x)+d)**2 for x,d in zip(mark,widths))
+        lower=max(lower,at.lower())
+        bound=max(range_on(q,lo,hi).upper() for q in R2)+size
+        for row,d in zip(xyz,widths):
+            if d>0:bound+=2*d*max(abs(range_on(q,lo,hi)).upper() for q in row)
+        ub=bound.upper()
+        if ub<target**2 or not spec.get('strict',True) and ub<lower+extra:
+            leaves+=1;upper=max(upper,ub);return
+        if at>target**2 and spec.get('strict',True):
+            if len(remaining)<10:remaining.append([j,k,vr,float(m),str(at.sqrt()*2),'directed point'])
+            return
+        if rad>=spec['radial_depth'] and ang>=spec['angular_depth']:
+            if len(remaining)<10:remaining.append([j,k,vr,float(m),str(ub.sqrt()*2),'enclosure'])
+            return
+        if rad<spec['radial_depth'] and (rad<4 or ang>=spec['angular_depth'] or rad<=ang+3):
+            parts=[src.split(row) for row in P]
+            v0,v1=vr;vm=(v0+v1)/2;depths[0]=max(depths[0],rad+1)
+            visit([x[0] for x in parts],lo,hi,rad+1,ang,j,k,[v0,vm])
+            visit([x[1] for x in parts],lo,hi,rad+1,ang,j,k,[vm,v1])
+        else:
+            depths[1]=max(depths[1],ang+1)
+            visit(P,lo,m,rad,ang+1,j,k,vr);visit(P,m,hi,rad,ang+1,j,k,vr)
+    for j,M in enumerate(arcs[:nt]):
+        raw=(coeff*M).tolist()
+        for k in range(len(cfg['mesh'])-1):
+            xyz=[[Poly(y)*diag[i] for y in raw[18*k+6*i:18*k+6*i+6]] for i in range(3)]
+            R2=src.dots(xyz,xyz)
+            visit([R2,*xyz],A(-1),A(1),0,0,j,k,[0.,1.])
+            if remaining:break
+        if remaining:break
+    complete=not remaining
+    mk=A(x0['axis'][0])-A(x0['axis'][1])+widths[0]-widths[1]
+    ret=dict(complete=complete,widths=list(map(str,widths)),positive_leaves=leaves,depths=depths,
+             lower_diameter=str(2*lower.sqrt()),upper_diameter=str(2*upper.sqrt()) if complete else None,
+             marked_lower=str(mk.lower()),requested=str(2*target),first_remaining=remaining)
+    print('DIRECTED DIAMETER OF THE POSITIVE MIRROR EXPANSION',json.dumps(ret),flush=True)
+    (out/'directed-initial-diameter-and-physical-mark-after-positive-mirror-insertion.json').write_text(json.dumps(ret,indent=2)+'\n')
+
+
 def main():
     cfg0=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(parents=True,exist_ok=True);ctx.prec=cfg0['precision']
     cfg=json.loads((root/'controls.json').read_text());spec=cfg['sources'][0]
     if hashlib.sha256((root/spec['input']).read_bytes()).hexdigest()!=spec['sha']:raise ValueError('changed original surface')
     raw=np.load(root/spec['input']);V,Ks,K,n=arc.controls(cfg,raw);src.waist_k=Ks;scale=src.exact(raw['x'][0]).exp()
     old=json.loads((root/'certified-118-interval-three-arc-correction.json').read_text())
+    if cfg0.get('expanded_initial'):
+        return enclose_expanded_initial(cfg0,root,out,cfg,V,K,n,scale,old)
     if cfg0.get('coupled_quadrature'):
         return coupled_mirror_moments(cfg0,cfg,V,K,n,scale,out,Matrix(arc.cardinal_rows(cfg)),np.asarray(Ks,dtype=float))
     if cfg0.get('mirror_moment_archive'):
