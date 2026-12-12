@@ -53,7 +53,8 @@ jobs:
                   (root/name).write_bytes(subprocess.check_output(['git','show',revision+':topics/visible-flex-new-mechanism/'+relative]))
           corr=options.get('calibration_archive')
           continuation=options.get('continued_moment_archive') or options.get('mirror_moment_archive') or options.get('constrained_moment_archive') or options.get('priced_constrained_archive') or options.get('joint_time_sections',{}).get('correction')
-          for spec in json.loads((root/'controls.json').read_text())['sources']+([corr] if corr else [])+([continuation] if continuation else []):
+          sample=options.get('joint_time_sections',{}).get('area_extrema_archive')
+          for spec in json.loads((root/'controls.json').read_text())['sources']+([corr] if corr else [])+([continuation] if continuation else [])+([sample] if sample else []):
               archive=Path(str(spec['id'])+'.zip')
               for hold in (0,75,150,300,600,900,1200,1800):
                   if hold:time.sleep(hold)
@@ -63,6 +64,12 @@ jobs:
               result.check_returncode()
               assert hashlib.sha256(archive.read_bytes()).hexdigest()==spec['zip']
               with zipfile.ZipFile(archive) as z:
+                  if spec is sample:
+                      name=sample['member']
+                      matches=[n for n in z.namelist() if Path(n).name==name]
+                      assert len(matches)==1
+                      (root/name).write_bytes(z.read(matches[0]))
+                      continue
                   if spec is continuation:
                       if options.get('joint_time_sections'):
                           members=('tangent-0.npz',)
