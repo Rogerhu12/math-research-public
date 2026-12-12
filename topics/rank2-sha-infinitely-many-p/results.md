@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2574（Integral tame Katz moments bound the corank and the elementary divisors of the entire usual primary group）**。固定 CM 秩二曲线普通 $p$、任意多个驯循环导子，Kataoka 的积分 Fitting 定理给 Katz 元属于 $I^{2+r}\prod(p^{b_i},I)$。精度 $p^a$ 的 $d$ 次矩赋值 $g<a$ 则可除余秩 $r\le d-2$ 且删去 $d-2-r$ 个最大有限因子后的长度至多 $g$。另以 Jaswal 预印本的解析恒等式为条件，得 $E_{34}$ 四元数整表全斜率、全精度二阶界。[完整证明](results/R2574-integral-tame-katz-moments-bound-the-corank-and-the-elementary-divisors-of-the-entire-usual-primary-group.md)。
+
 - **R2573（A density-one half bound with a square-root gap or an integral sparse excess for the original Selmer dimension）**。两型密度一原 $r$ 均有 $s_r\le(r-1)/2+O_\eta(r^{31/102+\eta})$。众多 $q$ 两侧首阶若低于一半则低至少 $\sqrt r/2+O(1)$；否则同一整自相关必为 $r b_i-\sum b_j$，$\sum b_i^2\ll r^{31/102+\eta}$，严格超过一半则 $b$ 总和为零、超额受正部质量控制。由 R2569 二次矩和 R2457 八次矩在密度一范围内联合给出。 分裂原维数已有更强 R2376。[完整证明](results/R2573-a-density-one-half-bound-with-a-square-root-gap-or-an-integral-sparse-excess-for-the-original-selmer-dimension.md)。
 
 - **R2572（An unconditionally nonzero oriented mixed Artin product of two independent rational points）**。任意两独立真点 $P,Q$ 的定向 Artin 差在全深读同一非零数 $(1-\pi^{-1})(G(H_P)\log Q-G(H_Q)\log P)$。$H$ 为代数扭提升，以范数相容单位及显式互反求原处，椭圆对数独立排除抵消。外项是 $Q$ 除点 Frobenius 和 $P$ 约化的准确阶。尚待与原矩比较。[完整证明](results/R2572-an-unconditionally-nonzero-oriented-mixed-artin-product-of-two-independent-rational-points.md)。

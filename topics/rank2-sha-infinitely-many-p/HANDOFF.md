@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e88d23532dc7445b26b020372c10687848d4328f
+最近读过的提交：cb5b06560e8b58337da473ae7171dc993d1080cc
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -39,3 +39,7 @@ R2593–2609 两惯性伴曲点商的整恒等式给 $E_{225}$ 实范数核主�
 ### R2573：A density-one half bound with a square-root gap or an integral sparse excess for the original Selmer dimension
 
 两型密度一原 $r$ 均有 $s_r\le(r-1)/2+O_\eta(r^{31/102+\eta})$。众多 $q$ 两侧首阶若低于一半则低至少 $\sqrt r/2+O(1)$；否则同一整自相关必为 $r b_i-\sum b_j$，$\sum b_i^2\ll r^{31/102+\eta}$，严格超过一半则 $b$ 总和为零、超额受正部质量控制。由 R2569 二次矩和 R2457 八次矩在密度一范围内联合给出。 分裂原维数已有更强 R2376。[完整证明](results/R2573-a-density-one-half-bound-with-a-square-root-gap-or-an-integral-sparse-excess-for-the-original-selmer-dimension.md)。
+
+### R2574：Integral tame Katz moments bound the corank and the elementary divisors of the entire usual primary group
+
+固定 CM 秩二曲线普通 $p$、任意多个驯循环导子，Kataoka 的积分 Fitting 定理给 Katz 元属于 $I^{2+r}\prod(p^{b_i},I)$。精度 $p^a$ 的 $d$ 次矩赋值 $g<a$ 则可除余秩 $r\le d-2$ 且删去 $d-2-r$ 个最大有限因子后的长度至多 $g$。另以 Jaswal 预印本的解析恒等式为条件，得 $E_{34}$ 四元数整表全斜率、全精度二阶界。[完整证明](results/R2574-integral-tame-katz-moments-bound-the-corank-and-the-elementary-divisors-of-the-entire-usual-primary-group.md)。
