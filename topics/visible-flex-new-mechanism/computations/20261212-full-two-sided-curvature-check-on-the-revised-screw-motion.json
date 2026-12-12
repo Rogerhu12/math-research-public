@@ -1,0 +1,66 @@
+[
+  {
+    "visited": 64,
+    "passed": 64,
+    "critical": 0,
+    "centered": 7,
+    "failed": 0,
+    "first": []
+  },
+  {
+    "visited": 92,
+    "passed": 78,
+    "critical": 0,
+    "centered": 30,
+    "failed": 0,
+    "first": []
+  },
+  {
+    "visited": 376,
+    "passed": 220,
+    "critical": 0,
+    "centered": 218,
+    "failed": 0,
+    "first": []
+  },
+  {
+    "visited": 85028,
+    "passed": 42546,
+    "critical": 4175,
+    "centered": 38371,
+    "failed": 0,
+    "first": []
+  },
+  {
+    "visited": 4902,
+    "passed": 2483,
+    "critical": 46,
+    "centered": 2437,
+    "failed": 0,
+    "first": []
+  },
+  {
+    "visited": 336,
+    "passed": 200,
+    "critical": 0,
+    "centered": 200,
+    "failed": 0,
+    "first": []
+  },
+  {
+    "visited": 64,
+    "passed": 64,
+    "critical": 0,
+    "centered": 31,
+    "failed": 0,
+    "first": []
+  },
+  {
+    "visited": 64,
+    "passed": 64,
+    "critical": 0,
+    "centered": 0,
+    "failed": 0,
+    "first": []
+  }
+]

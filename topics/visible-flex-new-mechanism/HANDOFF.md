@@ -38,6 +38,8 @@
 
 The changed screw family with initial pitch −.245 and final 1.557 has common metric exactly, actual inward hull <8.654943 for budget 8.7 (r=.87), and two signed endpoint bounds >2.73691813/2.95633733. [Input, source and unresolved completion](results/R940-a-new-initial-screw-phase-and-meridian-fit-the-inward-hull-and-marked-displacement-after-the-four-ball-obstruction.md). The earlier .92 full motion is excluded by [four real opposite centers](https://github.com/Rogerhu12/math-research-public/commit/373e05b5e85f943eb6a790ba934f9be8a81115a4). Independent fifth sphere: restore 49023655227 A16641045343 recentered full-gain NPZ, next true principal-curvature exchange 49030654483; Gram/focal/contact sampled at .563024/1.06418/1.04661/1.00256. [Actual parent and recovery](results/R940-a-full-gain-sparse-world-step-reduces-all-four-checked-obstructions-of-the-five-mode-waist-sphere.md).
 
+[Full focal certificate](results/R940-the-changed-screw-meridian-has-a-two-sided-focal-margin-through-every-pitch-including-the-turning-latitudes.md) at R=.87 on the complete extension, 90926 real material–pitch rectangles, zero unresolved. Nonlocal balls remain.
+
 ## D cap　Bour 环面的共同度量
 
 [锚定密度环面](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-certified-27438192-error-on-the-complete-marked-density-world)对同一固定共形靶有 .32474994010<E≤2743/8192=.3348388671875；直接形父真下界>.33484460257。435段全管≥.258575411，初径≤2.58575411，双签>.30869280987/.57707921473D₀、去标>.19078187773D₀。靶满足r²|K|<.999964711、全正曲率积分>17.79542737。

@@ -476,3 +476,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 21:00:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[共同度量消去全部射线](results/R940-eliminating-every-tangent-direction-from-the-common-metric-test-and-recovering-the-center.md) 成对过后，每两对不相容姿仅余六行列式一条不等式，含等号并可反求靶。另[原靶81隙修复](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#repair-of-the-transient-curvature-excess-on-the-eighty-one-time-intervals) 十二分检表303.323 ppm，焦.99630。
 
 - 2026-12-12 21:02:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 首大隙合计更正为 15+8+12+8=43，新增 39 姿，表中四行原值不变。
+
+- [Full focal margin on the revised screw film](results/R940-the-changed-screw-meridian-has-a-two-sided-focal-margin-through-every-pitch-including-the-turning-latitudes.md) — Both signs throughout the entire analytic extension for R=.87. 90926 rectangles, all decided, including the true double zeros of the curvature polynomial.
