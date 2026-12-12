@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-many-eisenstein-inertia-orders-in-the-actual-thirteen-new-negative-support**](results/R2119-many-eisenstein-inertia-orders-in-the-actual-thirteen-new-negative-support.md) 已证明。实际 13 新负号自由 Hecke 商若 s^b 整除检测阶，奇 s 至少有 b 种互异 s 幂阶的偶主系列出现在实际支撑且在相应素位 Eisenstein 同余。二部至多损失两阶。各自贡献标准秩 ≥13φ(s^j)/2，并有两个降到 13p 的普通候选扭。
+
 - [**R2119-logarithmic-norm-order-on-the-thirteen-new-negative-free-part**](results/R2119-logarithmic-norm-order-on-the-thirteen-new-negative-free-part.md) 已证明。所有原点的 13 新负号自由 Hecke 商模数统一加强为 n≫log p。对几何特殊纤维的 Frobenius 轨道乘积取关系格，将最短关系提升到总高度 O(λ₁) 的点，在另一条失败的短关系上用乘积公式。特殊剩余 j 用局部范数回到同一格。
 
 - [**R2119-growing-norm-order-on-the-actual-thirteen-new-negative-free-part**](results/R2119-growing-norm-order-on-the-actual-thirteen-new-negative-free-part.md) 已证明。局部尖点范数在两个旧退化像的全部 M 有理点上恒零。下降后再作负号差及扭点消除，原直线差在 13 新负号自由 Hecke 子模上仍有 T_q↦q+1 的 Z/n 商，n|(p−1)/2 且 n≫√log p。整旧像不损失任何因子。

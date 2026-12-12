@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-many-eisenstein-inertia-orders-in-the-actual-thirteen-new-negative-support**](results/R2119-many-eisenstein-inertia-orders-in-the-actual-thirteen-new-negative-support.md) 已证明。实际 13 新负号自由 Hecke 商若 s^b 整除检测阶，奇 s 至少有 b 种互异 s 幂阶的偶主系列出现在实际支撑且在相应素位 Eisenstein 同余。二部至多损失两阶。各自贡献标准秩 ≥13φ(s^j)/2，并有两个降到 13p 的普通候选扭。
+
+强迫出现的各阶仍可能同时存在，需区分全新空间能提供的同余与实际自由点能到达的同余。 直接在判别式 13 的定四元数代数上核查新负号空间的整 Eisenstein 深度，判断是否存在纯局部类型矛盾。
+
 [**R2119-logarithmic-norm-order-on-the-thirteen-new-negative-free-part**](results/R2119-logarithmic-norm-order-on-the-thirteen-new-negative-free-part.md) 已证明。所有原点的 13 新负号自由 Hecke 商模数统一加强为 n≫log p。对几何特殊纤维的 Frobenius 轨道乘积取关系格，将最短关系提升到总高度 O(λ₁) 的点，在另一条失败的短关系上用乘积公式。特殊剩余 j 用局部范数回到同一格。
 
 新下界仍比可用的 (p−1)/2 小。关键在于能否证明复提升上至少两条独立的乘法方向以同时压制最后两项逐次极小值。 估计所有轨道乘积在各无穷及有限处的对数向量，检验全体共线是否可能。
