@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-the-entire-adelic-kummer-defect-is-bounded-by-the-actual-cartan-depth**](results/R2119-the-entire-adelic-kummer-defect-is-bounded-by-the-actual-cartan-depth.md) 已证明。对任意非 CM 有理 E、二次域 K 和其上任意二次扭曲 B，加入 B 全部挠点后，任意 m 个模 p 独立的 K 点的 p 进联合平移像 W 含 p^e 倍全格。e 是原 E 在符号域 K 的真实 Cartan 深度，p>37。指数为平方，至多 p^{2e⌊m/2⌋}。两点时恰为模 p^r 的单个图关系，0≤r≤e。逐素分析证明加入所有其他挠点不再损失任何平移，包括其他异常素数同时存在的情形。
+
+指数上界按真实异常深度变化。双点平移关系可以达到多深仍须由实际点构造检验，固定曲线的开像不能给一致上界。
+
 [**R2119-many-independent-dihedral-quadratic-twists-with-the-same-division-field-defect**](results/R2119-many-independent-dihedral-quadratic-twists-with-the-same-division-field-defect.md) 已证明。在每个实际异常 p 的二亏格族上，相对判别式范数 ≤X 的扭曲中，至少 ≫_{E,p} X^{1/3}/log⁷X 个在全部非零组合上有同一 p² 次除点域。这些二次域与各自共轭域在 K(E[p]) 上一起线性无关，每个四次域的正规闭包是八阶二面体扩张。取共同合成域后，每对点的相同除点域与其他各对（含共轭）全部独立。无整性或高度限制。
 
 下界常数和起始 X 均依赖原点。同一平面内的扩张重合仍与不同平面间的完全独立相容，须限制这些扭曲上允许的异常素数或加强扭曲计数上界。
