@@ -305,318 +305,132 @@ jobs:
               print('ALL_PHASE_WORD',section,mat.t,len(report),hashlib.sha256(p.read_bytes()).hexdigest())
           if __name__=='__main__':run(int(sys.argv[1]))
           PHASE
-      - name: Prepare cofactor.py
+      - name: Compare smooth asymmetric physical profiles
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
-          cat > cofactor.py <<'COFACTOR'
-          """Periodic cofactor correction of full finite physical waves on six R2333 patches."""
+          cat > skew.py <<'SKEW'
+          """Test physically realized asymmetric smooth slope profiles on six fixed R2333 saddle patches."""
           from pathlib import Path
           import hashlib,json,sys
           import numpy as np
-          from scipy.ndimage import map_coordinates
-          from scipy.interpolate import make_interp_spline
-          from actual_wave import Material,cell,gate,smooth,stencil,finite,wiggle,frame,curv,residual,tr
-          from all_phase import geo,first,spec
-          
-          def tor(N):
-              a=2*np.pi*np.arange(N)/N
-              q=np.meshgrid(a,a,indexing='ij')
-              k=np.fft.fftfreq(N,1/N)
-              K=np.meshgrid(k,k,indexing='ij');return q,K
-          def transform(a):return np.fft.fft2(a,axes=(0,1))
-          def back(a):return np.fft.ifft2(a,axes=(0,1)).real
-          def sample(z,q):
-              N=len(z);idx=np.stack(q)*(N/(2*np.pi));s=z.shape
-              v=z.reshape(N,N,-1)
-              return np.stack([map_coordinates(v[:,:,k],idx,order=5,mode='grid-wrap') for k in range(v.shape[-1])],axis=-1).reshape(s)
-          def freq(c,h,tau,Y,inv):
-              eta,f,L,I,b,rt=c;A,B=rt*tau/h;s2=np.sqrt(2.)
-              if inv:
-                  xi,nu=Y
+          from actual_wave import Material,cell,gate,tr,frame,stencil,finite,residual,curv
+          from all_phase import geo,first,spec,differentiated
+          def shapefn(M,duty):
+              k=np.arange(1,M+1);cc=np.zeros(2*M+1,complex)
+              if duty is None:cc[M+1]=1/np.sqrt(2.)
               else:
-                  u,v=Y;s=0.
-                  for k in range(15):
-                      xi=u-s;nu=v-s
-                      ss=s2*(A*np.cos(xi)+B*np.cos(nu));den=2*b-s2*(A*np.sin(xi)+B*np.sin(nu))
-                      s=s-(2*b*s-ss)/den
-                  xi,nu=u-s,v-s
-              F=s2*A*np.sin(xi);H=s2*B*np.sin(nu);p=s2*A*np.cos(xi);q=s2*B*np.cos(nu);l=p+q;ofs=l/(2*b)
-              den=2*b-F-H
-              W=-F-H-(l*l+A*A+B*B)/(4*b)
-              Z0=(-A*A*np.sin(2*xi)+B*B*np.sin(2*nu))/4+(A*A-B*B)*l/(4*b)
-              Z=np.stack((Z0+2*b*q-H*l-l**3/(12*b),-Z0+2*b*p-F*l-l**3/(12*b)),axis=-1)
-              dZ=np.stack(((A*A-p*p)/2,-B*B/2-2*b*H-q*q/2-p*q,-A*A/2-2*b*F-p*p/2-p*q,(B*B-q*q)/2),axis=-1).reshape(xi.shape+(2,2))
-              x=-F;y=-H
-              Q=np.stack((-x+x*x/den,b+x*y/den,b+x*y/den,-y+y*y/den),axis=-1).reshape(xi.shape+(2,2))
-              return dict(W=W,Z=Z,dZ=dZ,dW=np.stack((-p,-q),axis=-1),Q=Q,J=den/(2*b),go=(xi+ofs,nu+ofs),inv=(xi,nu),xz=(x,y))
-          def tap(rx,rq,x,y):
-              def v(z,R):
-                  w=(.99-abs(z)/R)/.54
-                  if w<=0:return 0.,0.
-                  if w>=1:return 1.,0.
-                  u=float(smooth(w));du=u*(1-u)*(1/w**2+1/(1-w)**2)
-                  return u,-np.sign(z)*du/(.54*R)
-              a,da=v(x,rx);b,db=v(y,rq)
-              return a*b,np.array([da*b,a*db])
-          def reflected(v):
-              n=len(v);i=(n//2-np.arange(n))%n
-              return v[i[:,None],i[None,:]]
-          def oddpart(v):return .5*(v-reflected(v))
-          def transfer(T,Q,U,wav,inv,k,b,G,odd=False):
-              A,B=k;P=transform(T)
-              sv=back(-(A*A)*P[:,:,1,1]-(B*B)*P[:,:,0,0]+2*A*B*P[:,:,0,1])
-              H=inv['J']*sample(sv,inv['go']);axis=H.mean(0)[None,:]+H.mean(1)[:,None]-H.mean()
-              f=sample(axis,wav['inv'])/wav['J'];F=transform(f)
-              eig=G[1,1]*A*A-2*G[0,1]*A*B+G[0,0]*B*B;eig[0,0]=1.;F[0,0]=0.
-              psi=back(-F/eig);S=T-psi[:,:,None,None]*G
-              tors=(A*B!=0);V=np.zeros_like(F);HH=transform(H-axis);V[tors]=-HH[tors]/(4*b*A[tors]*B[tors]);vm=back(V)
-              J=inv['J'];M=np.mean(J[:,:,None,None]*(sample(S,inv['go'])+2*vm[:,:,None,None]*inv['Q']),axis=(0,1))
-              if odd:
-                  vm=oddpart(vm)
-              else:
-                  x,y=inv['xz'];x2=np.mean(x*x);y2=np.mean(y*y);a=M[0,0]/(2*x2);d=M[1,1]/(2*y2);z=-(M[0,1]+a*x2+d*y2)/(2*b)
-                  vm=vm+z+a*x+d*y
-              v=sample(vm,wav['inv']);E=S+2*v[:,:,None,None]*wav['Q'];EE=transform(E)
-              den=A*A+B*B;den[0,0]=1.;ve=EE[:,:,0,0]*A+EE[:,:,0,1]*B;we=EE[:,:,1,0]*A+EE[:,:,1,1]*B
-              half=(A*ve+B*we)/(2*den);Ur=[]
-              for i,vv in enumerate((ve,we)):
-                  vj=(vv-half*k[i])/(1j*den);vj[0,0]=0.;Ur.append(back(vj))
-              cov=np.stack(Ur,axis=-1)-v[:,:,None]*wav['dW']
-              return cov,v,psi
-          def solve(G,G0,c,h,x,y,rx,rq,coordinates,k):
-              tau,dt=tap(rx,rq,x,y);N=len(k[0]);M=13.;ints=np.r_[np.arange(14),np.arange(N-13,N)];zero=np.zeros((len(ints),len(ints),3),dtype=complex)
-              if tau<1.e-14:return [zero]*4,[0.]*9
-              coef=c[:1]+(c[1]*tau*tau,)+c[2:5]+(c[5]*tau,)
-              fa=freq(c,h,tau,coordinates,False);fb=freq(c,h,tau,coordinates,True)
-              base=first(G,h,coef,fa);dual=G['gi']@G['u'];nu=G['n']
-              dw=.00001;pa=freq(c,h,tau+dw,coordinates,False);pb=freq(c,h,tau-dw,coordinates,False)
-              wt=(pa['W']-pb['W'])/(2*dw);zt=(pa['Z']-pb['Z'])/(2*dw)
-              ds=(h*h*wt+2*c[1]*tau)[:,:,None]*nu+h**3*np.einsum('...i,ia->...a',zt,dual)
-              base+=(c[3].T@dt)[None,None,:,None]*ds[:,:,None,:]
-              gram=(G['g']-G0['g'])+base@G['u'].T+G['u']@tr(base)+base@tr(base)
-              W=G0['W'];val=lambda z:float(1.e9*np.max(spec(W@z@W.T)))
-              kk=np.array([*range(14),*range(-13,0)]);ka,kb=np.meshgrid(kk,kk,indexing='ij');WK=W@np.stack((ka.ravel(),kb.ravel()))
-              fields=[];stats=[val(gram),tau,val(oddpart(gram))]
-              for odd in (False,True):
-                  if not odd and tau<.14:
-                      fields.extend([zero,zero]);stats.extend([0.]*3);continue
-                  goal=-oddpart(gram) if odd else -gram
-                  u,v,psi=transfer(goal,fa['Q'],G['u'],fa,fb,k,c[4],G['g'],odd)
-                  world=h*np.einsum('...i,ia->...a',u,dual)+v[:,:,None]*nu
-                  bank=transform(world)/N**2;bank=bank[ints[:,None],ints[None,:]]
-                  if not odd:bank*=float(smooth(np.clip((tau-.14)/.23,0.,1.)))
-                  kcost=np.sum(np.linalg.norm(bank.reshape(-1,3),axis=-1)*np.sum(WK**2,axis=0))/h**2
-                  limit=(1.+min(1.e30,kcost/.47)**4)**(-.25)
-                  fields.extend([bank,bank*limit]);stats.extend([val(psi[:,:,None,None]*G['g']),float(kcost),float(limit)])
-              return fields,stats
-          from math import comb
-          def envelope(t):
-              arg=(.995-np.abs(t))/.17
-              a=np.zeros((3,len(t)));a[0]=smooth(arg)
-              i=(arg>0)&(arg<1);v=arg[i];s=a[0,i];g=v**-2+(1-v)**-2;dg=-2/v**3+2/(1-v)**3
-              a[1,i]=s*(1-s)*g*(-np.sign(t[i])/.17)
-              a[2,i]=s*(1-s)*((1-2*s)*g*g+dg)/.17**2
-              return a
-          def interpolate(bank,s,coords,r):
-              m=make_interp_spline(s,np.eye(len(s)),axis=0,k=5);v=np.array([m(coords,nu=j) for j in (0,1,2)]);e=envelope(coords)
-              return [sum(comb(i,j)*v[j]*e[i-j,:,None] for j in range(i+1))/r**i for i in range(3)]
-          def lifted(bank,s,sx,sy,rx,ry,L,h,ph):
-              A=interpolate(bank,s,sx,rx);B=interpolate(bank,s,sy,ry)
-              def coeff(i,j):return np.einsum('xa,abklw,yb->xyklw',A[i],bank,B[j],optimize=True)
-              n=(bank.shape[2]-1)//2;k=np.r_[np.arange(n+1),np.arange(-n,0)];u,v=np.meshgrid(k,k,indexing='ij')
-              px=(u*L[0,0]+v*L[1,0])/h;py=(u*L[0,1]+v*L[1,1])/h
-              phase=np.exp(1j*(sx[:,None,None,None]*rx*px+sy[None,:,None,None]*ry*py+u*ph[0]+v*ph[1]))
-              def price(i,j,w):return np.einsum('xyklw,xykl,kl->xyw',coeff(i,j),phase,w,optimize=True).real
-              one=np.ones_like(px)
-              F=price(0,0,one)
-              dr=price(1,0,one)+price(0,0,1j*px);dq=price(0,1,one)+price(0,0,1j*py)
-              rr=price(2,0,one)+2*price(1,0,1j*px)-price(0,0,px**2)
-              rq=price(1,1,one)+price(1,0,1j*py)+price(0,1,1j*px)-price(0,0,px*py)
-              qq=price(0,2,one)+2*price(0,1,1j*py)-price(0,0,py**2)
-              return np.stack((F,dr,dq,rr,rq,qq),axis=-2)
-          def original(mat,c,centre,radii,h,sx,sy):
-              cx,cy=centre;rx,ry=radii;L=c[2];xx0=cx+rx*sx;qq0=cy+ry*sy
-              ds=.018*h/max(abs(L[:,0]));dt=.018*h/max(abs(L[:,1]));xx,I=stencil(xx0,ds);qq,Q=stencil(qq0,dt)
-              ff,ref=mat.surface(xx,qq);ff*=1-c[0];ij=(I[0][:,None],Q[0][None,:]);def0=ff[ij];ref=ref[ij]
-              out=[]
-              for ph in ((0.,0.),(.71,1.37),(2.33,.49),(.34,2.71)):
-                  v=wiggle(ff,xx-cx,qq-cy,rx,ry,c,h,ph);a=def0+finite(v,I,Q,ds,dt,1);b=def0+finite(v,I,Q,ds,dt,2)
-                  ga,wa,na,ba=frame(ref);ra=a[:,:,1:3];rb=b[:,:,1:3]
-                  diff=spec(wa@(ra@tr(ra)-rb@tr(rb))@tr(wa))
-                  out.append((ph,a,ref,float(1.e9*diff.max())))
-              return out
-          def run(sec,level):
-              mat=Material(sec);n,N=[(13,64),(19,96)][level];q,k=tor(N)
-              s=np.linspace(-1.,1.,n)
-              probes=np.array([-.992,-.95,-.889,-.806,-.737,-.664,-.583,-.509,-.438,-.301,-.185,-.041,0.,.157,.318,.459,.533,.607,.698,.799,.916,.991])
-              test=(probes,probes[::-1]*-.997);out=[];fields={}
-              for idx,(cx,cy,rx,ry,pose,source,m0) in enumerate(mat.choose()):
-                  c=cell(pose,source);raw,ref=mat.surface(cx+rx*s,cy+ry*s);raw*=1-c[0]
-                  grid=[[geo(raw[i,j],c[3]) for j in range(n)] for i in range(n)]
-                  base=[[geo(ref[i,j],c[3]) for j in range(n)] for i in range(n)]
+                  cc[M+1:]=-(1.-np.exp(-2j*np.pi*k*duty))*(1-k/(M+1))/(k*k)
+                  cc[M+1:]/=np.sqrt(2*np.sum(abs(cc[M+1:])**2))
+              cc[:M]=np.conj(cc[:M:-1]);idx=1j*k
+              p=cc[M+1:];pq=-.5*np.convolve(cc,cc)[2*M+1:]/(1j*np.arange(1,2*M+1))
+              z=dict(p=p,dx=idx*p,P=p/idx,G=-p/idx**2,I=pq)
+              def ev(key,x):
+                  return 2.*np.real(np.polynomial.polynomial.polyval(np.exp(1j*x),np.r_[0.,z[key]]))
+              y=ev('dx',2*np.pi*np.arange(4096)/4096);mid=.5*(y.max()+y.min());rad=.5*(y.max()-y.min())/np.cos(M*np.pi/4096)
+              return ev,(float(mid-rad),float(mid+rad))
+          def pol(c,h,tau,xy,ff):
+              b=c[4];A,B=c[5]*tau[...,None]/h if np.ndim(tau)==0 else (c[5][0]*tau/h,c[5][1]*tau/h)
+              (e0,r0),(e1,r1)=ff;xx,yy=xy
+              p=A*e0('p',xx);q=B*e1('p',yy);P=A*e0('P',xx);Q=B*e1('P',yy);m=p+q
+              pX=A*e0('dx',xx);qY=B*e1('dx',yy);dg=2*b+pX+qY
+              z=A*A*e0('I',xx)-B*B*e1('I',yy)+(A*A-B*B)*m/(4*b)
+              W=-P-Q-(m*m+A*A+B*B)/(4*b)
+              Z=np.stack(np.broadcast_arrays(z+2*b*B*e1('G',yy)-Q*m-m**3/(12*b),
+                                            -z+2*b*A*e0('G',xx)-P*m-m**3/(12*b)),axis=-1)
+              br=lambda v:np.broadcast_to(v,W.shape)
+              dW=-np.stack((br(p),br(q)),axis=-1)
+              dZ=np.stack((br((A*A-p*p)/2),-B*B/2-2*b*Q-q*q/2-p*q,-A*A/2-2*b*P-p*p/2-p*q,br((B*B-q*q)/2)),axis=-1).reshape(W.shape+(2,2))
+              v=np.stack((br(pX),br(qY)),axis=-1)
+              film=v[...,None]*v[...,None,:]/dg[...,None,None];film[...,0,0]-=pX;film[...,1,1]-=qY
+              return dict(W=W,Z=Z,dW=dW,dZ=dZ,den=dg,film=film,inverse=np.eye(2)-np.ones((2,1))*v[...,None,:]/dg[...,None,None])
+          def rangeinfo(c,h,G,ff):
+              z=np.asarray([v[1] for v in ff])*c[5][:,None]/h;b=c[4]
+              all=[]
+              for x in z[0]:
+                  for y in z[1]:
+                      u=np.array([x,y]);M=G['B']-np.diag(u)+np.outer(u,u)/(2*b+x+y)
+                      all.append([float(spec(G['W']@M@G['W'].T)),float((2*b+x+y)/(2*b))])
+              return max(a[0] for a in all),min(a[1] for a in all)
+          def center_data(G,ref,nb,c,h,M,ff,dx,dy):
+              N=40*M;v=2*np.pi*np.arange(N)/N
+              F=pol(c,h,np.asarray(1.),(v[:,None],v[None,:]),ff);inc=first(G,h,c,F);D=G['u']+inc
+              ch=inc@G['u'].T+G['u']@tr(inc)+inc@tr(inc);L=G['W'];L0=ref['W']
+              metric=float(np.max(spec(L0@(G['g']-ref['g']+ch)@L0.T)))/np.cos(6*M*np.pi/N)**2
+              dg=float(np.max(spec(L@ch@L.T)))/np.cos(6*M*np.pi/N)**2;lead,jmin=rangeinfo(c,h,G,ff)
+              d1=np.stack([differentiated(inc,i) for i in range(2)],axis=2)
+              rapid=np.einsum('...mi,...mja->...ija',F['inverse'],d1)/h
+              A=G['orient']*np.cross(D[:,:,0],D[:,:,1])/np.sqrt(np.linalg.det(G['g']))
+              result=[]
+              for dl in (1,2):
+                  der=[]
+                  for i,step in enumerate((dx,dy)):
+                      a,b,d,e=[first(gg,h,c,F) for gg in nb[(i,dl)]]
+                      der.append((a-8*b+8*d-e)/(6*step*dl))
+                  second=G['H']+rapid+np.einsum('ki,k...ja->...ija',c[3],np.stack(der))
+                  nu=np.einsum('...a,...ija->...ij',A,(second+np.swapaxes(second,-2,-3))/2)
+                  rem=F['den'][...,None,None]*(L@(nu-G['B']-F['film'])@L.T)
+                  bound=float(np.max(spec(rem)))/(2*abs(c[4])*jmin*np.cos(10*M*np.pi/N)**2)
+                  result.append([(lead+bound)/(1.-dg)**2,bound])
+              return [metric*1e9,dg*1e9,lead,jmin,*result[0],*result[1]]
+          def actual(F,x,y,R,c,h,phase,ff):
+              rx,ry=R;X=x[:,None];Y=y[None,:];cut=gate(X,Y,rx,ry);A=cut*c[5][0]/h;B=cut*c[5][1]/h
+              b=c[4];L=c[2];u=(L[0,0]*X+L[0,1]*Y)/h+phase[0];v=(L[1,0]*X+L[1,1]*Y)/h+phase[1]
+              e0,e1=ff[0][0],ff[1][0]
+              z=np.zeros_like(cut);lo=np.full_like(z,-32.);hi=-lo
+              for j in range(23):
+                  xx,yy=u-z,v-z;val=z-(A*e0('p',xx)+B*e1('p',yy))/(2*b)
+                  der=1+(A*e0('dx',xx)+B*e1('dx',yy))/(2*b)
+                  if np.max(abs(val))<5.e-13:break
+                  lo=np.where(val<=0,z,lo);hi=np.where(val>0,z,hi)
+                  nz=z-val/der;z=np.where((nz>=lo)&(nz<=hi),nz,(lo+hi)/2)
+              assert np.max(abs(z-(A*e0('p',u-z)+B*e1('p',v-z))/(2*b)))<1.e-9
+              core=pol(c,h,cut,(u-z,v-z),ff);g,w,n,B0=frame(F);uv=c[3].T@F[...,1:3,:]
+              tan=np.einsum('...j,...jk,...ka->...a',core['Z'],np.linalg.inv(uv@tr(uv)),uv)
+              return (c[1]*cut*cut+h*h*core['W'])[...,None]*n+h**3*tan
+          def run(sec,lev):
+              M=(5,9)[lev];mat=Material(sec);rows=[];duties=(.17,.27,.37,.5,.63,.73,.83)
+              sh={d:shapefn(M,d) for d in (None,*duties)}
+              for idx,(cx,cy,rx,ry,pose,base,inc) in enumerate(mat.choose()):
+                  c=cell(pose,base);G=geo((1-c[0])*pose,c[3]);ref=geo(base,c[3])
+                  dx=max(1.e-9,1.e-4*rx);dy=max(1.e-9,1.e-4*ry);ks=np.array([-4,-2,-1,0,1,2,4])
+                  x=cx+ks*dx/2;q=cy+ks*dy/2;F,_=mat.surface(x,q);F*=1-c[0];nb={}
+                  for dl in (1,2):
+                      ids=np.searchsorted(ks,dl*np.array([-2,-1,1,2]))
+                      nb[0,dl]=[geo(F[i,3],c[3]) for i in ids];nb[1,dl]=[geo(F[3,j],c[3]) for j in ids]
                   h0={1:[.00010,.000075],2:[.00010,.000050],6:[.00016,.000050]}[sec][idx]
-                  for ih,h in enumerate((h0,1.55*h0)):
-                      banks=[np.empty((n,n,27,27,3),dtype=np.complex128) for _ in range(4)];diagn=[]
-                      for i in range(n):
-                          for j in range(n):
-                              values,ts=solve(grid[i][j],base[i][j],c,h,rx*s[i],ry*s[j],rx,ry,q,k)
-                              for bi,z in enumerate(values):banks[bi][i,j]=z
-                              diagn.append(ts)
-                      verify=original(mat,c,(cx,cy),(rx,ry),h,*test);gateval=gate(rx*test[0][:,None],ry*test[1][None,:],rx,ry)
-                      plateau=gateval>.999999;active=gateval>.15
-                      for bn,bank in enumerate(banks):
-                          aa=[0.,.03125,.0625,.125,.25,.5,.75,1.];cost=[np.zeros(6) for a in aa]
-                          for ph,z,ref,delta in verify:
-                              inc=lifted(bank,s,*test,rx,ry,c[2],h,ph)
-                              for i,a in enumerate(aa):
-                                  Y=z+a*inc;er=residual(Y,ref)
-                                  try:km=curv(Y)
-                                  except np.linalg.LinAlgError:km=np.full(er.shape,1.e100)
-                                  row=np.array([er.max(),er[active].max(),er[plateau].max(),er[np.argmin(abs(test[0])),np.argmin(abs(test[1]))],km.max(),delta])
-                                  cost[i]=np.maximum(cost[i],row)
-                          acceptable=[(u[0],i) for i,u in enumerate(cost) if u[4]<3.02295]
-                          best=min(acceptable)[1] if acceptable else int(np.argmin([a[0] for a in cost]))
-                          rec=dict(section=sec,level=level,patch=idx,h=h,mode=['full','full_curvature','odd','odd_curvature'][bn],input=m0,phase_points=N,slow_samples=n,best=aa[best],baseline=cost[0].tolist(),
-                                   measured=cost[best].tolist(),scales=aa,all=[a.tolist() for a in cost],solver=np.max(diagn,axis=0).tolist(),curvature_ok=bool(acceptable))
-                          out.append(rec);print('COFACTOR_PATCH',json.dumps(rec),flush=True)
-                          if aa[best]:fields['p%dh%dm%d'%(idx,ih,bn)]=bank
-              stem='cofactor-patches-%d-%d'%(sec,level);np.savez_compressed(stem+'.npz',**fields);p=Path(stem+'.json')
-              p.write_text(json.dumps(dict(rows=out,hash=hashlib.sha256(Path(stem+'.npz').read_bytes()).hexdigest()),allow_nan=False))
-              print('COFACTOR_PATCH_END',sec,level,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+                  pos=np.array([-.975,-.89,-.77,-.685,-.59,-.51,-.425,-.26,0.,.17,.32,.46,.62,.75,.82,.92,.98])
+                  for fac in (.62,.78,.91,1.,1.23,1.52):
+                      h=h0*fac;cho=[]
+                      for a in duties:
+                          for b in duties:
+                              shape=(sh[a],sh[b]);lead,margin=rangeinfo(c,h,G,shape)
+                              if margin>.115:cho.append((lead,a,b))
+                      sets=[('sine',None,None),('symmetric',.5,.5)]
+                      if cho:
+                          _,a,b=min(cho);sets.append(('optimum',a,b))
+                      sx=cx+rx*pos;sy=cy+ry*pos;ds=.010*h/(M*max(abs(c[2][:,0])));dt=.010*h/(M*max(abs(c[2][:,1])))
+                      xx,I=stencil(sx,ds);qq,J=stencil(sy,dt);raw,rf=mat.surface(xx,qq);raw*=1.-c[0]
+                      ids=(I[0][:,None],J[0][None,:]);body=raw[ids];old=rf[ids];plate=gate(rx*pos[:,None],ry*pos[None,:],rx,ry)>.99999
+                      for nm,a,b in sets:
+                          ff=(sh[a],sh[b]);lead,margin=rangeinfo(c,h,G,ff)
+                          if margin<=.075:continue
+                          deg=1 if a is None else M
+                          mid=center_data(G,ref,nb,c,h,deg,ff,dx,dy);ph=[]
+                          for off in ((0.,0.),(.713,1.373),(2.331,.49)):
+                              inc=actual(raw,xx-cx,qq-cy,(rx,ry),c,h,off,ff)
+                              a1=body+finite(inc,I,J,ds,dt,1);a2=body+finite(inc,I,J,ds,dt,2)
+                              e=residual(a1,old);k=curv(a1)
+                              ph.append([float(e.max()),float(e[plate].max()),float(k.max()),float(np.max(abs(e-residual(a2,old))))])
+                          rr=dict(section=sec,t=mat.t,patch=idx,M=M,h=h,mode=nm,duty=[a,b],centre=mid,physical=np.max(ph,axis=0).tolist())
+                          rows.append(rr);print('SKEW_CELL',json.dumps(rr),flush=True)
+              p=Path('skew-%d-%d.json'%(sec,lev));p.write_text(json.dumps(dict(rows=rows),allow_nan=False))
+              print('SKEW_END',sec,lev,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':run(*map(int,sys.argv[1:]))
-          COFACTOR
-      - name: Prepare price_transport.py
-        run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP/data"
-          cat > price_transport.py <<'TRANSPORT'
-          """Finite-amplitude dual pricing on the six actual R2401 wave patches."""
-          from pathlib import Path
-          import json,hashlib,sys
-          import numpy as np
-          from actual_wave import Material,cell,tr
-          from all_phase import geo,first,spec
-          from cofactor import tor,freq,tap,oddpart,transfer
-          
-          def cof(z):
-              a,b,c=z[...,0,0],z[...,0,1],z[...,1,1]
-              return np.stack((c,-b,-b,a),axis=-1).reshape(z.shape)
-          def nuclear(z,G):
-              L=np.linalg.cholesky(G);v=L.T@z@L
-              return np.maximum(abs(v[...,0,0]+v[...,1,1]),np.hypot(v[...,0,0]-v[...,1,1],2*v[...,0,1]))
-          def contract(a,b):return np.sum(a*b,axis=(-1,-2))
-          def potential(N,j,axis):
-              i=np.arange(N);k=(N//2-j)%N;length=(k-j)%N
-              assert length
-              lo=-np.pi*length/N;hi=lo+np.pi;left=(i-j)%N
-              z=np.where(left<length,hi,lo);w=abs(z)
-              z[[j,k]]=(lo+hi)/2;w[[j,k]]=(abs(lo)+abs(hi))/2
-              return k,(z[:,None],w[:,None]) if axis==0 else (z[None,:],w[None,:])
-          def pressures(R,S,y,fa,gref,b):
-              N=len(R);xc,yc=fa['xz'];d=fa['J']*2*b;J=fa['J'];xi,nu=fa['inv'];A,B=S
-              # The original coordinate map is y=X(xi,nu), where X uses slopes p,q.
-              p=A*np.sqrt(2.)*np.cos(xi);q=B*np.sqrt(2.)*np.cos(nu)
-              H=np.eye(2)-np.ones((2,1))*np.stack((xc,yc),axis=-1)[...,None,:]/d[...,None,None]
-              outer=lambda a:a[...,None]*a[...,None,:]
-              hess=(outer(H[...,0,:])*p[...,None,None]+outer(H[...,1,:])*q[...,None,None])/d[...,None,None]
-              reg=cof(hess);rp=J*contract(reg,R);rd=J*nuclear(reg,gref)
-              output=[];signed=[]
-              for axis in range(2):
-                  sing=cof(outer(H[...,axis,:]));num=J*contract(sing,R);den=J*nuclear(sing,gref)
-                  num,den=np.mean(num,axis=1-axis),np.mean(den,axis=1-axis)
-                  rows=[]
-                  for j in (0,N//16,N//8,3*N//16,9*N//16,5*N//8,11*N//16):
-                      k,(g,w)=potential(N,j,axis)
-                      numer=.5*(num[j]-num[k])+np.mean(g*rp)
-                      norm=.5*(den[j]+den[k])+np.mean(w*rd)
-                      rows.append([j,float(1.e9*numer/norm),float(1.e9*numer),float(norm)])
-                  output.append(max(rows,key=lambda r:abs(r[1])));signed.append(rows[0])
-              return output,signed
-          def one(g,ref,c,h,x,y,rx,ry,lam,coords,mode):
-              tau,dt=tap(rx,ry,x,y);dg=c[3].T@dt
-              sc=(c[0],c[1]*lam*lam,c[2],c[3],c[4],c[5]*lam)
-              cc=(sc[0],sc[1]*tau*tau,sc[2],sc[3],sc[4],sc[5]*tau)
-              if tau<1.e-12:return None
-              fa=freq(sc,h,tau,coords,True);Y=fa['go'];inc=first(g,h,cc,fa)
-              A,B=sc[5]*tau/h;xi,nu=coords;p=np.sqrt(2.)*A*np.cos(xi);q=np.sqrt(2.)*B*np.cos(nu);P=np.sqrt(2.)*A*np.sin(xi);Q=np.sqrt(2.)*B*np.sin(nu);m=p+q;bb=c[4]
-              dW=-(P+Q+(A*A+B*B)/(2*bb))/tau
-              It=(-A*A*np.sin(2*xi)+B*B*np.sin(2*nu))/4;tm=(A*A-B*B)*m/(4*bb);tq=m**3/(12*bb)
-              dZ=np.stack((2*It+3*tm+2*bb*q-2*Q*m-3*tq,-2*It-3*tm+2*bb*p-2*P*m-3*tq),axis=-1)/tau
-              dZ-=fa['dZ'].sum(axis=-1)*(m/(2*bb*tau))[...,None]
-              dual=g['gi']@g['u'];ds=(h*h*dW+2*sc[1]*tau)[...,None]*g['n']+h**3*np.einsum('...i,ia->...a',dZ,dual)
-              inc+=dg[None,None,:,None]*ds[:,:,None,:]
-              H=inc@g['u'].T+g['u']@tr(inc)+inc@tr(inc)
-              R=oddpart(H);G=ref['g'];W=ref['W'];peak=float(1.e9*spec(W@R@W.T).max())
-              high,signed=pressures(R,sc[5]*tau/h,coords,fa,G,c[4])
-              # Predicted signed numerators of R2409 for the 0,pi test; divide by Gjj for normalized pressure.
-              pred=4*np.sqrt(2.)*h*h*c[4]*c[5]*np.array([dg[1]-tau*g['Gamma'][1,1,1],dg[0]-tau*g['Gamma'][0,0,0]])*1.e9
-              L=fa['W']+sc[1]*tau*tau/h**2;Z=fa['Z'];di=fa['dW'];gi=g['gi'];u=g['u'];B0=g['B']
-              tangent=np.einsum('...ji,ja->...ia',gi@fa['dZ']-L[...,None,None]*(gi@B0),u)
-              conn=np.einsum('lik,...l->...ki',g['Gamma'],Z)
-              D=-np.einsum('...ji,ja->...ia',gi@conn,u)+dg[None,None,:,None]*np.einsum('...i,ia->...a',dZ,dual)[:,:,None,:]
-              slow=(dW+2*sc[1]*tau/h**2)[...,None]*dg
-              V=np.einsum('il,...l->...i',B0@gi,Z)
-              q3=u@tr(D)+di[...,None]*slow[...,None,:];r3=h**3*(q3+tr(q3))
-              q5=tangent@tr(D)+V[...,None]*slow[...,None,:];r5=h**5*(q5+tr(q5))
-              scale=1./np.cos(5*np.pi/len(xi))**2
-              cap=float(1.e9*scale*np.max(spec(W@r5@W.T)))
-              split=float(1.e9*np.max(spec(W@(R-r3-r5)@W.T)))
-              h3,s3=pressures(r3,sc[5]*tau/h,coords,fa,G,bb);h5,s5=pressures(r5,sc[5]*tau/h,coords,fa,G,bb)
-              den=np.array([z[3] for z in signed]);p3=np.array([z[2] for z in s3]);p5=np.array([z[2] for z in s5]);pa=lam*pred
-              common=[];cost=[]
-              dims=[((B/(np.sqrt(2.)*bb))**2,G[1,1],G[0,0]),((A/(np.sqrt(2.)*bb))**2,G[0,0],G[1,1])]
-              for j,(s0,w1,w2) in enumerate(dims):
-                  atom=w1+(1/np.sqrt(1.-s0)-1.)*w2;common.append(float(den[j]-atom));cost.append(float(atom))
-              # A proven upper bound on the continuous area cost, using only the positive Jacobian margin.
-              dmin=2*abs(bb)-np.sqrt(2.)*(abs(A)+abs(B));assert dmin>0
-              top=np.linalg.eigvalsh(G).max()
-              upper=np.sqrt(2.)*(abs(A)+abs(B))*top/(2*abs(bb))*(1.+np.hypot(A,B)*np.sqrt(2.)/dmin)**2
-              safe=max(max(abs(pa)/(np.array(cost)+upper))-cap,0.)
-              bound=max(abs(r[1]) for r in high);assert np.isfinite(bound) and np.isfinite(peak)
-              return dict(l=lam,peak=peak,lower=bound,optimized=high,signed=signed,pred=pred.tolist(),den0=[float(G[1,1]),float(G[0,0])],tau=tau,
-                          exact3=pa.tolist(),third=p3.tolist(),fifth=p5.tolist(),cap5=cap,reconstruction=split,area=common,
-                          atom=cost,area_upper=float(upper),lower_analytic=float(safe),quadrature3_error=float(np.max(abs(pa-p3))))
-          def main(sec,level):
-              mat=Material(sec);N=(48,80)[level];coord,_=tor(N);s=np.array([-.974,-.86,-.78,-.695,-.614,-.535,-.446,-.33,0.,.31,.451,.524,.588,.637,.719,.805,.863,.921,.973])
-              res=[]
-              for idx,(cx,cy,rx,ry,pose,src,baseline) in enumerate(mat.choose()):
-                  c=cell(pose,src);f,r=mat.surface(cx+rx*s,cy+ry*s);f*=1.-c[0]
-                  geos=[[geo(f[i,j],c[3]) for j in range(len(s))] for i in range(len(s))];refs=[[geo(r[i,j],c[3]) for j in range(len(s))] for i in range(len(s))]
-                  h0={1:[.00010,.000075],2:[.00010,.000050],6:[.00016,.000050]}[sec][idx]
-                  for h in (h0,h0*1.55):
-                      vals=[]
-                      for i,x in enumerate(rx*s):
-                          for j,y in enumerate(ry*s):
-                              tau,dt=tap(rx,ry,x,y)
-                              if tau<.02:continue
-                              if not (i%2==j%2==0 or (i==8 or j==8)):continue
-                              z=one(geos[i][j],refs[i][j],c,h,x,y,rx,ry,1.,coord,0)
-                              vals.append((i,j,z))
-                      best=max(vals,key=lambda a:a[2]['lower']);outer=max(vals,key=lambda a:a[2]['peak']);inner=max([a for a in vals if a[2]['tau']>.9999],key=lambda a:a[2]['lower'])
-                      audits=[]
-                      for i,j,v in (best,outer,inner):
-                          if any(a['ij']==[i,j] for a in audits):continue
-                          clock=[v]
-                          for lam in (.5,.125,.0078125):
-                              clock.append(one(geos[i][j],refs[i][j],c,h,rx*s[i],ry*s[j],rx,ry,lam,coord,0))
-                          high,_=tor(2*N);fine=one(geos[i][j],refs[i][j],c,h,rx*s[i],ry*s[j],rx,ry,1.,high,0)
-                          vlow=one(geos[i][j],refs[i][j],c,h,rx*s[i],ry*s[j],rx,ry,.0078125,high,0)
-                          audits.append(dict(ij=[i,j],slow=[float(cx+rx*s[i]),float(cy+ry*s[j])],scales=clock,fine=fine,fine_low=vlow))
-                      row=dict(patch=idx,section=sec,t=mat.t,h=h,N=N,slow=len(vals),center=[cx,cy],audits=audits,
-                               best=[best[0],best[1],best[2]['lower'],best[2]['peak']],peak=[outer[0],outer[1],outer[2]['lower'],outer[2]['peak']],
-                               plateau=[inner[0],inner[1],inner[2]['lower'],inner[2]['peak']])
-                      res.append(row)
-                      for a in audits:
-                          f=a['fine'];l=a['fine_low'];pra=np.array(l['pred']);me=np.array([z[2] for z in l['signed']])/l['l']
-                          print('FULL_CUBIC_PRESSURE',sec,idx,h,a['ij'],f['lower'],f['lower_analytic'],f['peak'],f['tau'],f['exact3'],f['third'],f['fifth'],f['cap5'],f['quadrature3_error'],f['reconstruction'],f['area'],flush=True)
-              p=Path('full-cubic-%d-%d.json'%(sec,level));p.write_text(json.dumps(dict(rows=res),allow_nan=False))
-              print('CUBIC_END',sec,level,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
-          if __name__=='__main__':main(*map(int,sys.argv[1:]))
-          TRANSPORT
-          export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
-          python -u price_transport.py ${{ matrix.section }} ${{ matrix.level }}
+          SKEW
+          export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 PYTHONFAULTHANDLER=1
+          python -u skew.py ${{ matrix.section }} ${{ matrix.level }}
       - uses: actions/upload-artifact@v4
         with:
-          name: full-cubic-${{ matrix.section }}-${{ matrix.level }}
-          path: ${{ runner.temp }}/data/full-cubic-*
+          name: skew-profile-${{ matrix.section }}-${{ matrix.level }}
+          path: ${{ runner.temp }}/data/skew-*.json
