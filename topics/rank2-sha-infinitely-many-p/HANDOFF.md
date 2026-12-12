@@ -39,3 +39,7 @@ CM 惰素幂 $n=p^m$ 的最小小轨道，正规闭包在最大阿贝尔域上�
 ### R2759：The original tame diagonal from a linear-size window of complete off-diagonal angular products
 
 固定倍数 $C$ 下，只用 $n\le Cq$ 且 $q\nmid n$ 的完整全局角乘积和固定小项可恢复真对角。系数与角读数无关，所有深度共用。[完整证明](results/R2759-the-original-tame-diagonal-from-a-linear-size-window-of-complete-off-diagonal-angular-products.md)。
+
+### R2760：The opposite CM orientations on an inert switch read the original single-inert trace index in both Steinberg signs
+
+同一惯素 $q$ 的旧分量周期在奇角上全零，反向 CM 取向的连通环面读数则在两 Steinberg 符号、每个本原角特征上同时给出 $1+\nu_A$ 的精确赋值。[完整证明](results/R2760-the-opposite-cm-orientations-on-an-inert-switch-read-the-original-single-inert-trace-index-in-both-steinberg-signs.md)。
