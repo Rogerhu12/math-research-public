@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2650：An exact rank-two Fermat cubic has five vanishing sextic translates at the study prime
-
-同一条固定 Fermat 曲线有理秩恰二，与三同源伴侣的通常 $3$ 主部均零。正上密度的 $p$ 同时有五个非平凡原生六次移位整个 $K$ 上研究主 Selmer 零。两纯三次移位的通常 $3$ 主部为 $(\mathbf Z/3)^2$，另三个混合移位全 $\mathrm{Sel}_3$ 零。无穷多参数中任取有限条有共同正上密度集。[完整证明](results/R2650-an-exact-rank-two-fermat-cubic-has-five-vanishing-sextic-translates-at-the-study-prime.md)。
-
 ### R2651：Strictly positive rational spectral sums recover the valuation of the actual unshifted ordinary derivative at every precision
 
 所有大普通 $p$，实际 Robert 中心比除以正谱差后逐层取和 $L_i\in\mathbf Z_{(p)}$，$v_p(L_i)\ge i-1$，$i\ge2$ 严格正。以最小正整数替换 R2669 的三次根权，得严格递增正有理 $P_{p,n}\equiv-H(0)\bmod p^n$，$v_pH(0)=2v_p U'_p(0)$。参考范数积一次幂可清分母，无权三次矩另给六倍赋值。[完整证明](results/R2651-strictly-positive-rational-spectral-sums-recover-the-valuation-of-the-actual-unshifted-ordinary-derivative-at-every-precision.md)。
+
+### R2652：Algebraic linear independence of all four one-sided CM height entries at the original point
+
+两份正规化 Ribet 对数代数化 $2h_jz_i$。一个固定半阿贝尔点上的全体环面特征给每个大普通 $p$ 原单侧 CM 高度四项模代数常数、普通阿贝尔及乘法对数的代数线性独立。代数方向 $(x:y)$ 及非零代数向量 $v,w$ 的 $v^t(xC+yA)w$ 仅在 $x=0$ 且向量成比例时落入平凡空间。[完整证明](results/R2652-algebraic-linear-independence-of-all-four-one-sided-cm-height-entries-at-the-original-point.md)。
