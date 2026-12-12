@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：1606c100ed2fa70530242bc5a263b1fd698afad5。
+最近已读公开根与本题 README 的提交：35aea54ca8ed3c8cd838e9afd848ae3141c643dc。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -10,7 +10,7 @@
 
 **校正中。下列7.5、3.25、.81 ppm端球、相应全管与面积、6270/4540/2848 ppm整时球的严格性暂撤，含后续依赖。** 偶阶角原函数不能直接抵消两端余项。新算法以19阶重包常数，不能包含的片重算。独立五姿首形腰上焦约1.028，真修首跨二喷乘.948；固定修后中盘给整时精确厚环，尚未闭合。另在独立十八次全程运动上取66非匀物理弦验整球谱。
 
-[九段邻时联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-single-moving-central-metric-and-a-coupled-clock-across-both-shoulders) 289时谱.00341760，焦1.371降至1.0571仍越界，初半径过。按全函数细分加内点。
+[十八次保中心双峰再解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#the-fixed-degree-eighteen-middle-disk-after-adding-both-actual-contact-neighborhoods) 325时谱.00195229，另61854材点整时估.00196157、焦.990064；检验正定恢复与离网峰。
 
 [联解改用腰内标记](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-moving-marked-point-from-the-best-sampled-interior-sign-orbit) 末标v=.008207增.000131，独谱.00045209劣于父.00039133；续放共同尺度。
 

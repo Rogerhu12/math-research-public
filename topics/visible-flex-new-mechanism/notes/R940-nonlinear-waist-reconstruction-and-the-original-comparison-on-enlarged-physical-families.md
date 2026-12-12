@@ -229,3 +229,27 @@ The stages below use one reference disk each. The reference and its tensor can m
 Maximum of the best relative directional gradient discrepancies 2.881345e-9. Final shared data, in the order of the waist coefficients followed by the log square root of the polar determinant, are $(0.238527740,-0.260085024,-0.0623252580,0.640603412,-0.467214175,0.220569940,-0.0484794746,0.0323424465,0.247252864)$. The smallest sampled divided area is 0.31020292. Finite stages give neither an all-time path nor a reach bound.
 
 The maximizing test tracks were axial at each stage. The material radii at input and the two outputs were .00688758, .00878621 and .00820726, versus waist-only half-chord gaps .8977953351, .8976495219 and .8976589871. The final interior label improves the gap by more than .000131 on this grid. Despite that release, the final worst metric discrepancy is higher than on the parent, with its limiting sample still on disk nine. The parent remains the better design by that comparison. Keep the improved criterion and release the imposed common spatial scale in the next design.
+
+## The fixed degree eighteen middle disk after adding both actual contact neighborhoods
+
+**Numerical evidence.** [script](https://github.com/Rogerhu12/math-research-public/blob/a9feb1d3a808071fdbba68a1a6f6e71c6acade13/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/a9feb1d3a808071fdbba68a1a6f6e71c6acade13/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48907908320. Retain the exact physical degree-eighteen interpolation scheme and the same middle control. Rebuild all nine free positions and their quarter-shifted mates while including the two earlier contact regions in the spatial and time sets. No low-turn control was blended during transfer. There are 16533 variables. Use tube radius .29887 for the focal check.
+
+Input annulus/half-0.npz SHA-256 dc6ad07b9a48451d4f3923ba12dfe0569e757722b62a33497d9fa3ad63f0f273 from archive 16585313106 SHA-256 bf0813f665e4d74e4439cbac96be123d7178a9f51e805f2df076095b995e497c. archive 16587564723 SHA-256 c4c2c45b0ce1954768a1cfad3ce4f6ac37fec9dbef9da679c8b2bd8142b0ee81. half-0.npz SHA-256 cfaec9eb745fab83e8235c5968d469f4013e6a941ac4bf03dbea0b625c0bc89c. 
+
+The following are finite samples. Here a block is the work between two penalty changes. The radius column is at the initial time only.
+
+|block|steps|peak|focal ratio|cylindrical margin|initial radius|
+|---:|---:|---:|---:|---:|---:|
+|1|336|0.00242953731|0.970571987|0.120149526|1.49368732|
+|2|425|0.00206147873|0.972614151|0.119502836|1.49363173|
+|3|320|0.00193680138|0.974040819|0.119579374|1.49355239|
+
+|saved stage|independent clocks|relative tensor peak|$(t,v,\phi)$|focal ratio|initial radius|end half-chord difference|penultimate difference|
+|---:|---:|---:|---|---:|---:|---:|---:|
+|0|325|0.00195228759|1.00000000, 0.0342620000, 1.53317917|0.989634832|1.49353195|0.898091732|0.885611835|
+
+On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.0593393603, 1.24633810, 0.617283951)$. The minimum divided vertical speed is 0.0543965504, the minimum divided area is 0.473338993 and the minimum sampled cylinder margin is 0.117247149. 
+The maximum over the local best relative directional differences is 1.01722e-8. The last finite free-comparison window is 0.00181497581 to 0.00181499581, with active pair sampled at 0.000000 and 0.1327160. 
+On a separate set of 61854 material points, 649 cosine nodes gave maximum tensor sample .001954104451 at $(t,v,\phi)=(1,.034774,1.533139384)$ and maximum focal sample .990063319 near $(.387052138,.059855,.331322060)$. Applying the scalar trigonometric norm estimate to the directional relative errors gives a floating time estimate .001961568813. The separate cubic Hermite test of the four polynomial constraints (focal Schur complement after clearing denominators, divided height velocity, cylinder dot and squared cylinder inequality) gave lower estimates .000930635233, .0655304492, .1309777609 and .00380395705. The fourth-derivative allowance uses absolute cosine coefficients weighted by the fourth power of their frequency and a factor $(\pi/648)^4/384$.
+
+The new tests are below .002 for the tensor and one for the focal ratio. The old continuous optimizer and these sampled estimates use different searches. No claim is made on the untested spatial regions or rounding. Apply the separate positive reconstruction to the physical controls and recover new candidate extremizers.
