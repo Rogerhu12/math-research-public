@@ -151,11 +151,11 @@ def save(path,obj):
 def run(world0,first,middle,axis,affine_report,grid,cylinder,contact,r,folder,times,score):
     base,_,_=affine.restore(world0,first,middle,axis,score);obj=json.loads(Path(affine_report).read_text())
     keys=('gram','focal','ordinary','cylinder','all_angle_deficit','hard_focal')
-    def cost(x):
-        rows=x['rows']
-        return max(v['gram'] for v in rows)+1.6*max(0.,max(max(v[k] for k in keys[1:4]) for v in rows)-1)+3*max(0.,max(v['all_angle_deficit'] for v in rows))
-    choices=[x for x in obj['independent'] if x['rows'] and x['rows'][0]['t']==0. and x['rows'][-1]['t']==1.]
-    parent=min(choices,key=cost);knots=np.array(parent['knots']);co=np.array(parent['symmetric_metric'])
+    # Fix the actual full-affine state with the lower registered spectrum
+    # and the two endpoint witnesses evaluated using their available slack.
+    parent=next(x for x in obj['independent'] if x['focal_cap']=='1.06-slack'
+                and x['rows'] and x['rows'][0]['t']==0. and x['rows'][-1]['t']==1.)
+    knots=np.array(parent['knots']);co=np.array(parent['symmetric_metric'])
     def orig(t,q):return base(t,q)@np.linalg.cholesky(affine.matrix(affine.interpolate(t,knots,co)))
     hot=[max(parent['rows'],key=lambda q:q[k]) for k in keys]
     labels=[]
