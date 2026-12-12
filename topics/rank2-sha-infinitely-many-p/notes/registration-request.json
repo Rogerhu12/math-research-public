@@ -2,81 +2,88 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2523,
-      "source": "notes/2026-12-12-the-exact-skew-hermitian-compatibility-law-for-one-regular-auxiliary-at-an-inert-cm-study-prime.md",
-      "result": "results/R2523-the-exact-skew-hermitian-compatibility-law-for-one-regular-auxiliary-at-an-inert-cm-study-prime.md",
-      "title": "The exact skew-Hermitian compatibility law for one regular auxiliary at an inert CM study prime",
-      "summary": "在惰性 $r$ 的 $k=\\mathbf F_{r^2}$ 上合并原类与共轭对偶类。单枚真实辅助素数可实现所有严格纤维上给定元组，当且仅当 $\\lambda(t)=-\\sigma\\lambda(\\tau t)$ 在 $D\\cap\\tau D$ 成立。必要性用杯积对称部的全局 Kummer 字符，充分性用交换子生成全部反 Hermitian 扰动。"
+      "number": 2534,
+      "source": "notes/2026-12-12-dyadic-ideal-classes-of-a-full-heegner-witness-at-every-prime-splitting-a-fixed-finite-extension.md",
+      "result": "results/R2534-dyadic-ideal-classes-of-a-full-heegner-witness-at-every-prime-splitting-a-fixed-finite-extension.md",
+      "title": "Dyadic ideal classes of a full Heegner witness at every prime splitting a fixed finite extension",
+      "summary": "从一个完整非零种子造固定 $h,K$，种子分歧处不加标架，合并环导子并调节幂次。每个充分大全裂 $L$ 有 $\\Lambda(U_2^hT_L)=2S_{\\rm seed}$，给判别式至多 $4\\cdot2^hL$ 且赋值不增的新完整见证，$L$ 真分裂且 $[\\mathfrak l]=[\\mathfrak p_2]^{-h}$。可使 $L$ 同时惰于已有有限串见证。"
     },
     {
-      "number": 2524,
-      "source": "notes/2026-12-12-one-order-p-antivariant-brauer-lift-density-detects-the-whole-usual-primary-on-a-fixed-family-of-primes.md",
-      "result": "results/R2524-one-order-p-antivariant-brauer-lift-density-detects-the-whole-usual-primary-on-a-fixed-family-of-primes.md",
-      "title": "One order-p anti-invariant Brauer lift density detects the whole usual primary on a fixed family of primes",
-      "summary": "一个规范单阶 $p$ 反不变 Brauer 类的实际单处扭子提升密度 $D_1>p^{-4}$ 恰等价原通常主部有限。亦等价于某个有限全局阶上限已过此门槛，且 $D_{j+1}/D_j=p^{-3-\\delta_p}$。"
+      "number": 2535,
+      "source": "notes/2026-12-12-one-fixed-supersingular-fiber-two-canonical-division-sections-and-the-optimal-residue-degree-for-every-ordinary-tangent.md",
+      "result": "results/R2535-one-fixed-supersingular-fiber-two-canonical-division-sections-and-the-optimal-residue-degree-for-every-ordinary-tangent.md",
+      "title": "One fixed supersingular fiber, two canonical division sections and the optimal residue degree for every ordinary tangent",
+      "summary": "固定惰性 $q$，所有研究处及层数的准典范点归约在同一有限集。两绝对处给唯一 Frobenius 固定的相容除法截面，其差读真实原导。精度 $r^N$ 所需除法点、原导和混合高度的共同剩余扩张次数精确为 $\\operatorname{ord}_{r^N}((-q)^f)$。"
     },
     {
-      "number": 2525,
-      "source": "notes/2026-12-12-a-power-saving-classical-weight-cutoff-for-the-entire-inert-hilbert-test-by-four-rational-phases.md",
-      "result": "results/R2525-a-power-saving-classical-weight-cutoff-for-the-entire-inert-hilbert-test-by-four-rational-phases.md",
-      "title": "A power-saving classical weight cutoff for the entire inert Hilbert test by four rational phases",
-      "summary": "$p,q\\equiv11\\bmod120,\\ p\\mid q+1,\\ q\\le p^C$。两个固定平方类的四个 CRT 根至少一个允许短惯素倍增，使完整非零惰性域导数保真降到指标 $O(pq\\,p^{-2\\delta})$。任意 $\\delta<1/24$，固定水平 $16N$、权 $O(pq\\,p^{-\\delta})$ 即检出所有此类模 $p$ 非零，$q\\ge p^2$ 时可取 $\\delta<1/12$。"
+      "number": 2536,
+      "source": "notes/2026-12-12-the-study-place-compensates-a-genuine-anti-invariant-brauer-value-with-exact-density-at-both-prime-types.md",
+      "result": "results/R2536-the-study-place-compensates-a-genuine-anti-invariant-brauer-value-with-exact-density-at-both-prime-types.md",
+      "title": "The study place compensates a genuine anti-invariant Brauer value with exact density at both prime types",
+      "summary": "固定两条高斯曲线，以研究 $p$ 的旧点对数原始核逐层标记。支撑限于 $\\{p,\\ell\\}$，在 $p$ 边界为零、在 $\\ell$ 取 $1/p^e$ 的真实有理扭子密度恰 $p^{-e(2+\\delta_p)}$，两型相同。乘积分布二阶矩无穷恰当窗口中某通常主部有限。"
     },
     {
-      "number": 2526,
-      "source": "notes/2026-12-12-the-old-forward-two-isogeny-operator-and-the-trace-fifteen-shell-for-every-maximal-heegner-field.md",
-      "result": "results/R2526-the-old-forward-two-isogeny-operator-and-the-trace-fifteen-shell-for-every-maximal-heegner-field.md",
-      "title": "The old forward two-isogeny operator and the trace-fifteen shell for every maximal Heegner field",
-      "summary": "以层 $6075$ 上的旧有向二步 $2$-同源段及生成元 $(\\pm15+\\sqrt{-d})/2$，范数 $(d+225)/4$。原处 $p$ 只增至对数精度即可强迫真迹 $\\pm15$，由基本判别式得极大性。一项固定正向 $U_2$ 幂乘良 Hecke 壳精确读出完整 Hilbert 陪集。"
+      "number": 2537,
+      "source": "notes/2026-12-12-residual-orientations-fix-every-actual-brandt-moment-and-the-split-scalar-at-full-depth.md",
+      "result": "results/R2537-residual-orientations-fix-every-actual-brandt-moment-and-the-split-scalar-at-full-depth.md",
+      "title": "Residual orientations fix every actual Brandt moment and the split scalar at full depth",
+      "summary": "对每个偶子集 $S$，添加足够多的正则分裂角变量。两边各除自身欧拉常数后，模 $r$ 的最低齐次式之比乘 $(-1)^{m_S/2}$ 唯一指定 $C_r$ 的平方根 $\\chi_S$，不依赖辅助组。即使两个原矩均非单位或为零，仍在全深有 $A_S=\\chi_S H_S$ 和 $\\gamma_r=-\\chi_\\varnothing\\Lambda_r/j^2$。用模 $r$ 图行列式及真实整数首项即可定各相对号。"
     },
     {
-      "number": 2527,
-      "source": "notes/2026-12-12-one-fixed-adelic-commutator-is-visible-on-the-actual-mordell-weil-bocksteins-and-invisible-to-every-ordinary-angular-point.md",
-      "result": "results/R2527-one-fixed-adelic-commutator-is-visible-on-the-actual-mordell-weil-bocksteins-and-invisible-to-every-ordinary-angular-point.md",
-      "title": "One fixed adelic commutator is visible on the actual Mordell–Weil Bocksteins and invisible to every ordinary angular point",
-      "summary": "同一对全局 Galois 元的交换子使所有大研究素数上真点与对偶严格点组合的辅助 Bockstein 非零，可在任意有限组以一枚共同辅助素数实现。但该交换子在全部原普通角一阶点及环面探针上为零。另有单个全局元在所有强分裂处全深读 $D_r$ 与混合高度。"
+      "number": 2538,
+      "source": "notes/2026-12-12-full-selmer-evaluation-rows-at-new-ordinary-study-primes-on-the-same-auxiliary-primes-as-complete-heegner-witnesses.md",
+      "result": "results/R2538-full-selmer-evaluation-rows-at-new-ordinary-study-primes-on-the-same-auxiliary-primes-as-complete-heegner-witnesses.md",
+      "title": "Full Selmer evaluation rows at new ordinary study primes on the same auxiliary primes as complete Heegner witnesses",
+      "summary": "任有限多个新普通 $\\ell_i$ 和深度 $k_i$，正密度同一 $L$ 在旧种子惰，$v_{\\ell_i}(a_L)=v_{\\ell_i}(L+1)=k_i$，同时实现原曲线与种子扭的整个有限层通常 Selmer 群的任意评价行。每个 $L$ 又在有完整旧非零读数的另一域真分裂，有固定二进理想类关系。"
     },
     {
-      "number": 2528,
-      "source": "notes/2026-12-12-one-fixed-compensating-prime-and-a-two-place-torsor-density-equal-to-the-inverse-power-of-the-original-corank.md",
-      "result": "results/R2528-one-fixed-compensating-prime-and-a-two-place-torsor-density-equal-to-the-inverse-power-of-the-original-corank.md",
-      "title": "One fixed compensating prime and a two-place torsor density equal to the inverse power of the original corank",
-      "summary": "一个旧点满秩锚同时覆盖两条原曲线与任意有限研究窗，惰性移动素上局部阶 $p$ 的双支撑真扭子有精确相对密度 $p^{-\\delta}$，可令两处局部阶恰 $p$。"
+      "number": 2539,
+      "source": "notes/2026-12-12-one-two-generated-fixed-field-with-zero-whole-weil-chatelet-primary-and-prime-supported-division-differences-of-the-original-points.md",
+      "result": "results/R2539-one-two-generated-fixed-field-with-zero-whole-weil-chatelet-primary-and-prime-supported-division-differences-of-the-original-points.md",
+      "title": "One two-generated fixed field with zero whole Weil–Châtelet primary and prime-supported division differences of the original points",
+      "summary": "在同一固定超奇异纤维的两个 Frobenius 的固定域 $L^*$ 上，全部充分大强分裂 $r$ 同时有完整 Weil–Châtelet 主部为零，$E_1(L^*)/r^N\\simeq(\\mathbf Z/r^N)^2$，可用真实低层点生成。整除截面差像在直和中稠密。原通常 Selmer 在该域的有限系数限制本身为零。"
     },
     {
-      "number": 2529,
-      "source": "notes/2026-12-12-one-determinant-with-actual-scalars-for-all-inert-cm-moments-and-one-point-pairing-constant.md",
-      "result": "results/R2529-one-determinant-with-actual-scalars-for-all-inert-cm-moments-and-one-point-pairing-constant.md",
-      "title": "One determinant with actual scalars for all inert CM moments and one point-pairing constant",
-      "summary": "在含横截零核心的全惯性群环中直接以局部二阶投影作矩阵行，先消去删处欧拉因子。全部子集的真 CM 整矩除显式局部比例后，同为一个单位乘同一交替图的主子行列式。任意两处用同一个 $\\Lambda_r$ 乘两真点约化行列式平方，$v_r(\\Lambda_r)=t_r$，无逐对单位及参考条件。"
+      "number": 2540,
+      "source": "notes/2026-12-12-sharp-period-genus-one-splitting-of-an-explicit-two-place-cyclic-algebra-on-every-old-point-candidate.md",
+      "result": "results/R2540-sharp-period-genus-one-splitting-of-an-explicit-two-place-cyclic-algebra-on-every-old-point-candidate.md",
+      "title": "Sharp-period genus-one splitting of an explicit two-place cyclic algebra on every old-point candidate",
+      "summary": "高斯两曲线固定双点及分裂环面扩张，对真点筛出的惰性 $\\ell$，显式循环除代数由亏格一曲线劈开，常数 Brauer 核无多余，period=index 为真点所迫最小值，有同度闭点及正规模型。尚需去掉一个对双点不可见的支撑处。"
     },
     {
-      "number": 2530,
-      "source": "notes/2026-12-12-a-spherical-hecke-functional-for-all-complete-heegner-derivatives-and-propagation-of-one-nonzero-maximal-field-reading.md",
-      "result": "results/R2530-a-spherical-hecke-functional-for-all-complete-heegner-derivatives-and-propagation-of-one-nonzero-maximal-field-reading.md",
-      "title": "A spherical Hecke functional for all complete Heegner derivatives and propagation of one nonzero maximal-field reading",
-      "summary": "仅用 $Npqr$ 线性框架得全部良壳的 Hecke 泛函，除 unary theta 后读完整两导数。以二维迹恒等式和 Chebotarev，从一个完整非零域推出某固定 diamond 乘 $T_L$ 正密度非零，密度至少帧点数倒数的四分之一。进而有无穷多个完整非零域，其判别式在种子判别式外两两互素，可逐步匹配种子的不分歧分裂型。"
+      "number": 2541,
+      "source": "notes/2026-12-12-a-natural-boundary-at-the-critical-radius-from-finite-ordinary-tests-of-increasing-length.md",
+      "result": "results/R2541-a-natural-boundary-at-the-critical-radius-from-finite-ordinary-tests-of-increasing-length.md",
+      "title": "A natural boundary at the critical radius from finite ordinary tests of increasing length",
+      "summary": "在每个分裂 $p$ 仅取一个有限首格检验长度 $J_p$，可预先一次选定。对全局整的 $A=Uf(X)$，若在开单位盘全纯并通过几乎所有这些有限检验，则只要能穿过圆周任何一小段作解析延拓，就必为原 $C$ 的倍数。用增大共形半径、首非零整系数及代数分支有限迹检验，亦适用于有限 $K$ 线性组合。"
     },
     {
-      "number": 2531,
-      "source": "notes/2026-12-12-two-residue-maps-at-one-fixed-good-prime-read-every-original-ordinary-derivative-and-its-mixed-height.md",
-      "result": "results/R2531-two-residue-maps-at-one-fixed-good-prime-read-every-original-ordinary-derivative-and-its-mixed-height.md",
-      "title": "Two residue maps at one fixed good prime read every original ordinary derivative and its mixed height",
-      "summary": "固定外部有理素数 $q$ 及其在 $F^{ab}$ 上相同的两个绝对处，在 $\\mathbf F_{q^{(r-1)r^{2N}}}$ 取同一除法点的两处约化差，全深读所有大强分裂 $r$ 的原导、混合高度和确切主部归一化商。以局部读器的 pro-$r$ 分量收敛积选择两处，二处相对位置仍承载全局信息。"
+      "number": 2542,
+      "source": "notes/2026-12-12-the-full-native-ring-class-orbit-lattice-and-every-primitive-study-power-character-from-a-complete-unit-heegner-derivative.md",
+      "result": "results/R2542-the-full-native-ring-class-orbit-lattice-and-every-primitive-study-power-character-from-a-complete-unit-heegner-derivative.md",
+      "title": "The full native ring-class orbit lattice and every primitive study-power character from a complete unit Heegner derivative",
+      "summary": "完整单位读数使含全部 Hilbert $p$ 部分的双惯性范数商饱和嵌入实际 Heegner 点群，两惯性均非平凡的每个 $p$ 幂角色皆有非零点与非零 $L'$。读数赋值 $v<m$ 时，两惯性全部消失的阶数层数之和至多 $v$，共同角色核阶至多 $p^v$；可先取任意与惯性乘积交平凡的子群范数。"
     },
     {
-      "number": 2532,
-      "source": "notes/2026-12-12-global-lifting-of-locally-admissible-anti-invariant-brauer-classes-with-one-invisible-inert-compensating-prime.md",
-      "result": "results/R2532-global-lifting-of-locally-admissible-anti-invariant-brauer-classes-with-one-invisible-inert-compensating-prime.md",
-      "title": "Global lifting of locally admissible anti-invariant Brauer classes with one invisible inert compensating prime",
-      "summary": "两条原曲线固定半阿贝尔边界局部整体抬起保预定 WC 值及全局阶，只添一枚在 $\\mathrm{Br}(K)$ 不可见的惰性补偿素。模式族最小补偿素数为配对函数模最小生成元数。"
+      "number": 2543,
+      "source": "notes/2026-12-12-the-full-ordinary-series-on-one-two-generated-galois-group-and-all-angular-windows-over-the-same-minimal-residue-field.md",
+      "result": "results/R2543-the-full-ordinary-series-on-one-two-generated-galois-group-and-all-angular-windows-over-the-same-minimal-residue-field.md",
+      "title": "The full ordinary series on one two-generated Galois group and all angular windows over the same minimal residue field",
+      "summary": "整个普通 Iwasawa 系数在 R2539 的固定二生成群上消去变量扭曲，$H^1$ 自由秩一，真 $z_C$ 在 $z_V$ 基下的坐标是完整原物理比值。模 $(r^N,X^k)$ 只需环类深度 $N+\\lfloor\\log_r(k-1)\\rfloor+1$，剩余域次数仍为 $\\operatorname{ord}_{r^N}((-q)^f)$。"
     },
     {
-      "number": 2533,
-      "source": "notes/2026-12-12-one-split-and-inert-calibration-and-the-factor-three-in-the-actual-toric-pair-up-to-sign.md",
-      "result": "results/R2533-one-split-and-inert-calibration-and-the-factor-three-in-the-actual-toric-pair-up-to-sign.md",
-      "title": "One split and inert calibration and the factor three in the actual toric pair up to sign",
-      "summary": "同一整本征向量、环类取共同单位轨道一次，R2429 的 $\\gamma_r$ 同时校准惰性 Brandt 对。实际二元矩为 $\\pm3\\gamma_r\\rho_i\\rho_j\\det(f_i,f_j)^2\\bmod r^a$。先证真 CM 分裂二次系数用 R2529 的 $\\Lambda_r/(-3)$，再在多角轴未平方恒等式里跟踪单位平方根，保满精度。"
+      "number": 2544,
+      "source": "notes/2026-12-12-genuine-two-place-genus-one-splitting-at-the-sharp-period-and-the-exact-price-of-the-index.md",
+      "result": "results/R2544-genuine-two-place-genus-one-splitting-at-the-sharp-period-and-the-exact-price-of-the-index.md",
+      "title": "Genuine two-place genus-one splitting at the sharp period and the exact price of the index",
+      "summary": "每个大 $p$ 每一深度 $e$ 都有正比例仅 $\\{p,\\ell\\}$ 两处无点，Jac 为原曲线、period=index=$p^{e+a}$ 达最佳，常数 Brauer 核为阶 $p^e$ 显式循环代数。给任意指数及最佳指数的精确候选占比，深度之比最终 $p^{-\\delta}$。"
+    },
+    {
+      "number": 2545,
+      "source": "notes/2026-12-12-compatible-critical-disk-rotations-with-arbitrarily-long-first-tests-at-every-ordinary-prime.md",
+      "result": "results/R2545-compatible-critical-disk-rotations-with-arbitrarily-long-first-tests-at-every-ordinary-prime.md",
+      "title": "Compatible critical disk rotations with arbitrarily long first tests at every ordinary prime",
+      "summary": "在每个分裂 $p$ 任定有限但可任意长的首格窗口 $J_p$，把 R2369 改成窗口内先用真单位矩格、窗口外用系数差分。全局仍逐阶延拓、取开单位盘绝对正规收敛，并可仅一枚输入在删处有分母。精确前缀代价在分裂处为 $\\max(e_p(\\min(N,J_p)),d'_p(N))$ 减原赋值取正部。无穷解仍等价于全部保留主部无限。"
     }
   ],
   "read_results": []
