@@ -75,19 +75,21 @@ function coverTravellingTwist(g,profile,t,n=4200){
  const phase=s=>add(mul(spin1,smooth(div(sub(s,s1),w1))),mul(spin2,smooth(div(sub(s,s2),w2))));
  const aplus=(a,b)=>a.map((v,i)=>add(v,b[i])),smul=(a,b)=>a.map(v=>mul(v,b)),zero=[I(0),I(0),I(0)],axis=[[one,I(0),I(0)],[I(0),one,I(0)],[I(0),I(0),one]];
  const set=(P,v)=>P.reduce((a,c,i)=>aplus(a,smul(c,v[i])),zero);
- let B=axis,C=zero,ang=angle(I(0)),ch=phase(I(0)),maxRad=0;
+ let B=axis,C=zero,ang=angle(I(0)),ch=phase(I(0)),maxRad=0,witness;
  const boundNorm=v=>root(add(sq(v[0]),add(sq(sub(v[1],cy)),sq(v[2]))));
  for(let i=1;i<=n;i++){
    const s=scale(h,i),aa=angle(s),chi=phase(s),v=sub(aa,ang),mc=div(add(ch,chi),I(2)),u=cos(mc),w=sin(mc),c=cos(v),sn=sin(v),j=sub(one,c);
    maxRad=Math.max(maxRad,add(boundNorm(C),h)[1]);C=aplus(C,smul(B[0],h));
    B=[[c,mul(u,sn),mul(w,sn)],[neg(mul(u,sn)),sub(one,mul(sq(u),j)),neg(mul(mul(u,w),j))],[neg(mul(w,sn)),neg(mul(mul(w,u),j)),sub(one,mul(sq(w),j))]].map(col=>set(B,col));
    ch=chi;ang=aa;
+   if(i===Math.floor(.855*n/(.355+.553*1.515+.001))){const n0=aplus(smul(B[1],cos(ch)),smul(B[2],sin(ch))),foot=aplus(C,smul(n0,neg(r)));witness=[neg(foot[0]),foot[1],neg(foot[2])];}
  }
  maxRad=Math.max(maxRad,boundNorm(C)[1]);C=aplus(C,smul(B[0],leg));maxRad=Math.max(maxRad,boundNorm(C)[1]);
  const dirErr=div(mul(h,add(spin1,spin2)),scale(rho,2)),len=add(l,lb),posErr=mul(len,add(dirErr,div(h,scale(rho,2)))),endErr=add(posErr,mul(add(leg,add(rim,ec)),dirErr)),bodyErr=add(posErr,mul(leg,dirErr));
  const polar=aplus(C,smul(B[0],[rim[0],add(rim,ec)[1]])),half=root(add(sq(polar[0]),sq(polar[2])));
  const hLo=sub(half,endErr)[0],hHi=add(half,endErr)[1],D=scale(add(add(add(I(maxRad),bodyErr),r),ec),2);
- return {t,n,half:[hLo,hHi],diameterUpper:D[1],rotationError:dirErr[1],polarPositionError:endErr[1],trueRollingRadius:.270259,minCenterlineJacobian:sub(one,div(add(r,R),rho))[0]};
+ const raw=root(polar.reduce((z,v,j)=>add(z,sq(sub(v,witness[j]))),I(0))),Dlow=sub(raw,add(endErr,add(posErr,mul(r,dirErr))));
+ return {diameterLowerAtTwoActualMaterialFeet:Dlow[0],t,n,half:[hLo,hHi],diameterUpper:D[1],rotationError:dirErr[1],polarPositionError:endErr[1],trueRollingRadius:.270259,minCenterlineJacobian:sub(one,div(add(r,R),rho))[0]};
 }
 
 function checkTranslatedLocalPatches(make,t){
