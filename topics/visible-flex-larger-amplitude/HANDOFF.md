@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 5b58eceae20c4f931748030348cc946ecc8cdfab
+Latest README comparison: 08072e81f39e35f9298ce545d45085ffee7b06ff
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/14f3fd3bcf23c7b7fdf700f4c4922f26cc946395/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2171 and R2257 certify the whole fourth-level convex family at .869 ppm and reach .3308. R2265 measured .001560152 ppm at 519 times. R2178 shows that four clocks are insufficient for a new initial design. Use the full eight-block R2162 matrix when solving all sections. The immediate goal is whole-interval refinement to around 1e-11 with the reference held fixed. Keep new initial designs separate. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -51,3 +51,5 @@ Latest README comparison: 5b58eceae20c4f931748030348cc946ecc8cdfab
 [R2230](results/R2230-curvature-rows-in-the-common-physical-schur-complement.md) 六张新初面把端点曲率行加进消元后的联合求解，独立格上六组峰值曲率均 <3.014067。最好的 19 钟谱峰 .370089 ppb。
 
 [R2234](results/R2234-simultaneous-strict-descent-of-the-worst-time-even-strain-energies.md) 任取有限组偶次幂与正权，可在同一真实运动上同时严格降低它们各自的全时最大积分误差。保持标点邻域，C² 代价为步长平方根阶。
+
+[R2238](results/R2238-two-interacting-asymptotic-waves-with-a-pointwise-gram-identity.md) 负曲率实物片上，同周期两道渐近波可以同时给出两个独立的非负度量增量，逐点消去全部二阶混项。显式位置与主曲率代价已给出。
