@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-one-actual-tate-period-realizes-all-the-interpolated-local-characters**](results/R2119-one-actual-tate-period-realizes-all-the-interpolated-local-characters.md) 已证明。用同一个有理 J=1728−d(A/q^P)² 的真正 Tate 参数，在唯一极点同时实现所有指定 p 的局部匹配，含模 p² 对角的非分歧值及二挠符号域。仍可用另一处良约化让全部大于 37 的剩余像满射。
+
+首位根式和真正 Tate 参数在极点处的同时匹配也不足以保证全局表示。还未迫使实际的全局 Miller 值与这些拟议根式一致。
+
 [**R2119-reflection-parity-and-even-elementary-divisors-in-the-mixed-class-module**](results/R2119-reflection-parity-and-even-elementary-divisors-in-the-mixed-class-module.md) 已证明。混合类群的最小关系阵可取反射不变系数。纯反圆分特化的每一个初等因子赋值皆偶；混合时直到显式阈值前亦然。相应类数下界从 r(1+(p+1)(p^{h−1}−1)/(p−1)) 加强到 r(1+(p+2)(p^{h−1}−1)/(p−1))。
 
 反射类群非零时有更强的增长和奇偶限制。零分量时必须通过实际椭圆曲线标记、单位或极点的本地方程施加限制。
