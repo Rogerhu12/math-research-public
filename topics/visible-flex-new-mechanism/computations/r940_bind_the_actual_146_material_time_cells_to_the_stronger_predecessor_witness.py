@@ -1,0 +1,3 @@
+STRONG_RUN=48968311999
+STRONG_ARCHIVE='66308e81e49ff96372e09611aa52a2e008c25d41a688eeec4ef6ce290026add6'
+STRONG_RECEIPT='full_coverage_of_the_twenty_remaining_protected_stress_world_boxes_and_its_tighter_old_witness_test.json'
