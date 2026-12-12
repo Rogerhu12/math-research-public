@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-an-absolute-bound-for-the-support-of-all-real-nonsplit-quadratic-relations**](results/R2119-an-absolute-bound-for-the-support-of-all-real-nonsplit-quadratic-relations.md) 已证明。同一有理非 CM 曲线上，任意多个奇素数的非裂正规化子所给实二次角色若乘积平凡，参与素数的乘积有绝对上界。允许任意分母和变化二次域。证明用一个指定有限尖系和其余偶主系的中央非消失及实际真极点首系数。
+
 - [**R2119-one-fewer-lifting-digit-for-all-transverse-point-field-symbols**](results/R2119-one-fewer-lifting-digit-for-all-transverse-point-field-symbols.md) 已证明。对每个 n≥2，好超奇异方程的系数模 p^{n+1} 一致时，点域中所有带 p 挠偏移的 pⁿ 阶坐标差比之间的 p-Hilbert 符号相同，包含相容范数单位。证明保留临界深度差二的项，由标量惯性消去。
 
 - [**R2119-a-square-root-rank-of-the-actual-first-variation-forms**](results/R2119-a-square-root-rank-of-the-actual-first-variation-forms.md) 已证明。全部互补权的一阶变化系数在几何超奇异点上的评价矩阵，秩至少为 ⌈⌊√((p−5)/2)/4⌋/2⌉。用二幂处的三阶递推消去 Bernoulli 常数项，再以有理频率和合流 Vandermonde 取得一致下界。
