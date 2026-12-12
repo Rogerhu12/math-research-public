@@ -71,3 +71,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.887.** [The two moving Hecke coefficients, the two rational wild directions and the tame residual realization](results/R57-887.md). 原固定函数的 p−1、p²+p−2 次系数 H、K 恢复二次项。K/(−p) 为单位恰对应分圆长度二，4H/p²+K/p 为单位恰对应反分圆和第一角位置两处长度同时为二。
 
 - **R57.888.** [The complementary derivative orbit and the transfer from the first angular length to a fixed disk](results/R57-888.md). 角位置 j、p+2−j 的通常剩余维数相差一，逆角位置维数一且定位非零。第一角位置长度 e₁≥4 强制固定圆盘 p+2 项消失，≥6 再强制 2p+3 次同余。
+
+- **R57.889.** [All odd cyclic layers of the full Gaussian tower and recovery of the usual residual Selmer dimensions](results/R57-889.md). 所有奇层的本原扭曲都有恰好 s_p 个非单位因子。一条极限直线恢复全部奇层的通常局部条件。若 R886 的 t<p，至少 p+1−t 个方向的所有提升从奇数第三层起，本原长度恒为 t，整层剩余维数等于显式短块长度加 t。
