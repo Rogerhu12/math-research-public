@@ -1,0 +1,402 @@
+name: Check the polar-frame compatibility of the exact moving Gauss maps at the physical peaks
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/larger-6b811939-polar-gate.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spherical:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0]
+      max-parallel: 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      WORD: '0'
+      SECTION: ${{ matrix.part }}
+      PART: waist
+      ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
+      LAST_READ: 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Partial pull, compare all three rules, and restore exact source
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
+          export GIT_CONFIG_VALUE_0
+          git clone --quiet --depth=32 --filter=blob:none --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" source
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess
+          from base64 import b64decode
+          from urllib.request import Request,urlopen
+          def fetch(oid):
+              req=Request("https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,
+                          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              with urlopen(req,timeout=60) as f: obj=json.load(f)
+              assert 0<obj["size"]<100000,(oid,obj["size"])
+              raw=b64decode(obj["content"])
+              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
+              return raw
+          rules={"README.md":"6ca87415936647a893e6ea85735f96498077e27f","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          rules["README.md"]="aaab1fabd751117ca136844e2163e6442ee15917"
+          pathlib.Path("rules.json").write_text(json.dumps(rules))
+          pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
+          PY
+          python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
+          import json
+          for path in json.load(open("rules.json")): print("/"+path)
+          PY
+          git -C source checkout --quiet main
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin "$(cat old-read)"
+          cat > read_rules.py <<'PY'
+          import datetime,json,pathlib,subprocess
+          def git(*a): return subprocess.check_output(["git","-C","source",*a],text=True).strip()
+          old=pathlib.Path("old-read").read_text().strip()
+          git("pull","--quiet","--rebase","origin","main")
+          new=git("rev-parse","HEAD")
+          rules=json.load(open("rules.json"))
+          for path,expected in rules.items():
+              actual=git("rev-parse",new+":"+path)
+              diff=git("diff",old,new,"--",path)
+              if diff: print(diff,flush=True)
+              assert actual==git("rev-parse",old+":"+path) and actual.startswith(expected),(path,actual,expected)
+          print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
+          pathlib.Path("old-read").write_text(new+"\n")
+          PY
+          python read_rules.py
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin a1c4f270894a104e87c19379f30bddcac8bb375f
+          git -C source show a1c4f270894a104e87c19379f30bddcac8bb375f:topics/visible-flex-larger-amplitude/scripts/r1600/directed_geometry.py > directed_geometry.py
+          test "$(git hash-object directed_geometry.py)" = "599883ee447ad5cc1875674d2ee712b32bc98396"
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 535e5befde9951b516aec5aa8d0aaa277bb2fe8c
+          git -C source show 535e5befde9951b516aec5aa8d0aaa277bb2fe8c:topics/visible-flex-larger-amplitude/scripts/r1736/selected-endpoint-certificate.json > selected.json
+          test "$(git hash-object selected.json)" = "955068b2feaae8c500e1cb375d900f0c0fdadb8d"
+          python - <<'PY'
+          import pathlib,json
+          pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
+          PY
+      - name: Prepare the physical solver
+        shell: bash
+        run: |
+          set -eu
+          cat > coupled.py <<'INLINE_PROGRAM'
+          """Certify both signs of the complete Gram difference at a fixed positive physical time."""
+          import numpy as np, os,time,hashlib,json,math,io
+          from pathlib import Path
+          from scipy.special import eval_jacobi
+          from scipy.linalg import cho_factor,cho_solve,solve_triangular,null_space
+          from numpy.polynomial import Chebyshev
+          import zipfile,urllib.request
+          from types import SimpleNamespace
+          def get_file(which,sha):
+              req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/%d/zip"%which,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"]})
+              class RemoveAuth(urllib.request.HTTPRedirectHandler):
+                  def redirect_request(self,*a,**k):
+                      r=super().redirect_request(*a,**k)
+                      if r:r.remove_header("Authorization")
+                      return r
+              with urllib.request.build_opener(RemoveAuth()).open(req,timeout=120) as resp:data=resp.read()
+              assert hashlib.sha256(data).hexdigest()==sha
+              return zipfile.ZipFile(io.BytesIO(data))
+          
+          def loadbody():
+              z=get_file(16543322183,"ebbae2b69afa2132ad617b2dc6773b6df560281108322727570ef6e013d74f60").read('coupled-state.npz')
+              assert hashlib.sha256(z).hexdigest()=="99623fed03fa4cb0b78a59c644280d4961e297b03cecf613bbe167d6c8cd65e6"
+              with np.load(io.BytesIO(z),allow_pickle=False) as f:
+                  x,y,U,V,wt,seam=tuple(np.ascontiguousarray(f[k]) for k in ["x","y","U","V","wt","seam"])
+              assert np.min(wt)>.8 and np.max(wt)<4
+              assert np.array_equal(U[1:,0],U[:-1,-1]) and np.array_equal(V[1:,0],V[:-1,-1])
+              assert np.all(U[:,:,0,0,::2,:]==0) and np.all(U[:,:,0,1,1::2,:]==0) and np.all(U[:,:,0,2,::2,:]==0)
+              for Q0 in (U,V):
+                  assert np.all(Q0[:,:,:,:,::2,:2]==0) and np.all(Q0[:,:,:,:,1::2,2]==0)
+              return x,y,U,V,wt,seam
+          
+          xk,yk,U0,V0,wt,seam=loadbody()
+          X=xk[-1];geom=SimpleNamespace(R=yk[-1])
+          a,b=seam
+          from flint import arb,arb_mat,ctx,fmpz_poly,arb_poly
+          ctx.prec=640
+          def q(a):
+              u,v=float(a).as_integer_ratio()
+              return arb(u)/v
+          def middle(a):
+              x=float(a)
+              assert abs(a-q(x))<arb("1e-13")*max(1.,abs(x))
+              return x
+          
+          from functools import lru_cache
+          def retrieve():
+              aid,sha,paid,inner=[16564940522,"ab395f43f0c05a1210978cef80a6fe489c8d6cc6222e0410332debf0d23b5023",27,"3481625ace55e283319d6ddd88aa5f737786778534b96a25651c35ea9533b9b1"]
+              data=get_file(aid,sha).read('coupled-state.npz')
+              assert hashlib.sha256(data).hexdigest()==inner
+              with np.load(io.BytesIO(data)) as a:
+                  assert int(a['paid'])==paid
+                  return a['cfg'].tolist(),a['t'].copy(),a['z0'].copy(),a['z'].copy()
+          def saved():
+              aid,sha,count,inner=[16564689306,"a47856ee74ce7b3d821fb64fd51acd26f9f6844bb4baee0ed6b137afd264fd9a",86,"49345ebbbfde43787fb829a5b826d60bd598e0c3d6b17297b9d8c816c88a93a4"]
+              raw=get_file(aid,sha).read("coupled-state.npz")
+              assert hashlib.sha256(raw).hexdigest()==inner
+              with np.load(io.BytesIO(raw)) as f:
+                  cfg=f['cfg'].tolist()
+                  assert cfg==[59,57,32,133,94,98,96] and not f['U'][0].any()
+                  return f['t'].copy(),f['U'].copy()
+          
+          def corrected(basis,D,K):
+              X,R=q(X0),q(R0)
+              rx,rxx=map(q,seam)
+              def cheb(l,side,d):
+                  if d==0:return arb(side**l)
+                  if d==1:return 2*side**(l+1)*l*l/X
+                  return 4*side**l*l*l*(l*l-1)/(3*X*X)
+              J=arb_mat([[cheb(l,s,h) for l in range(6)] for s in (-1,1) for h in range(3)]).inv()
+              result=[]
+              for m,L in enumerate(basis):
+                  assert L.shape[0]==D+K+1
+                  d1=[(m+2*j*(j+m+1))/R for j in range(K)]
+                  d2=[(m*(m-1)+(4*m+2)*j*(j+m+1)+2*j*(j-1)*(j+m+1)*(j+m+2))/(R*R) for j in range(K)]
+                  rows=[]
+                  for side in (-1,1):
+                      for d in range(3):
+                          active=side==1 or (m%2==0 and d in (0,2)) or (m%2==1 and d==1)
+                          target=([arb(1)]*K,[rx*v for v in d1],[rx*rx*e+rxx*v for e,v in zip(d2,d1)])[d] if side==1 else [arb(0)]*K
+                          rows.append([cheb(l,side,d) if active else arb(0) for l in range(D+1)]+[-v for v in target])
+                  A=arb_mat([[q(v) for v in row] for row in L])
+                  C=J*(arb_mat(rows)*A)
+                  for j in range(6):
+                      for k in range(A.ncols()):A[j,k]=A[j,k]-C[j,k]
+                  result.append(A)
+              return result
+          
+          
+          def load_inputs():
+              frozen=get_file(16567381659,"7f31054ada06236aa203c5cd5dbae3db5b5651669caa11344d3593d2e7e98865")
+              raw=frozen.read("geometry-spaces.npz")
+              assert hashlib.sha256(raw).hexdigest()=="244d228fa488a0916809c4bc3fa90e51de36609ea71279b5443eb98f0492b668"
+              with np.load(io.BytesIO(raw),allow_pickle=False) as f:
+                  return [corrected([f[f"g{g}_m{m}"] for m in range(M+1)],D,K) for g,(D,M,K) in enumerate(cfgs)]
+          
+          
+          X0,R0=X,geom.R
+          old,told,zinit,zold=retrieve()
+          tfine,zfine=saved()
+          cfgs=[tuple(old[:3]),tuple(old[3:6]),(59,57,32)]
+          Aq=arb(0)
+          def mulweights(row,M):
+              assert len(row)==len(M)
+              return [sum((w*q(u) for w,u in zip(row,col) if w!=0),arb(0)) for col in M.T]
+          def bary(points,t):
+              if t in points:return [arb(int(t==y)) for y in points]
+              a=[(arb((-1)**j)/(q(t)-q(u)))/(2 if j in (0,len(points)-1) else 1) for j,u in enumerate(points)]
+              return [b/sum(a) for b in a]
+          def fixed_parameters(t):
+              assert len(told)%2==len(tfine)%2==1
+              w=bary(told,t)
+              return [[w[0]*q(a) for a in zinit],mulweights(w[1:],zold),mulweights(bary(tfine,t),zfine)]
+          def classes():
+              return [(h,2*j+(h!=2)) for h in range(3) for j in range(105)]
+          def spectral_position(side,t,mats):
+              sets=fixed_parameters(t)
+              f={}
+              Lx=arb_poly([-1,2/q(X)])
+              Y=arb_poly([0,1/q(geom.R)])
+              Y2=Y*Y
+              for (D,M,K),blocks,v in zip(cfgs,mats,sets):
+                  cheb=[arb_poly([1]),Lx]
+                  for j in range(2,D+1):cheb.append(2*Lx*cheb[-1]-cheb[-2])
+                  pos=0
+                  for h in range(3):
+                      for m in range(int(h!=2),M+1,2):
+                          T=blocks[m];n=T.ncols()
+                          z=T*arb_mat([[vv] for vv in v[pos:pos+n]])
+                          pos+=n
+                          if side:
+                              z0=arb_poly([0])
+                              for j in range(K):
+                                  G=sum((math.comb(j,u)*math.comb(j+m,j-u)*(Y2-1)**(j-u)*Y2**u for u in range(j+1)),arb_poly([0]))
+                                  z0+=G*z[D+1+j,0]
+                              a=z0*Y**m
+                          else:
+                              a=sum((cheb[j]*z[j,0] for j in range(D+1)),arb_poly([0]))
+                          f[h,m]=f.get((h,m),arb_poly([0]))+a
+                  assert pos==len(v)
+              return f
+          def interval(points,c):
+              lo=0;hi=len(points)-1
+              while hi>lo+1:
+                  k=(lo+hi)//2
+                  if points[k]<c:lo=k
+                  else:hi=k
+              assert points[lo]<c<points[lo+1]
+              return lo
+          def native(side,t):
+              slab=0 if t<.25 else (1 if t<.75 else 2)
+              u,v=U0[slab],V0[slab]
+              k=[0.,.25,.75,1.]
+              s=(q(t)-q(k[slab]))/q(k[slab+1]-k[slab])
+              W=[math.comb(25,j)*q(a)*s**j*(1-s)**(25-j) for j,a in enumerate(wt[slab])]
+              W=[v/sum(W) for v in W]
+              a,b=map(q,seam)
+              @lru_cache(maxsize=5)
+              def pose(i):
+                  def get(h,m,k):
+                      A=v if side or i==len(xk)-1 else u
+                      j=-1 if (not side and i==len(xk)-1) else i
+                      return sum((f*q(x) for f,x in zip(W,A[:,j,k,m,h]) if not f==0),arb(0))
+                  out=[]
+                  for h,m in labels:
+                      if m>25:continue
+                      V,R,S=(get(h,m,k) for k in range(3))
+                      if not side and i==len(xk)-1:R,S=a*R,b*R+a*a*S
+                      out.append((V,R,S))
+                  return out
+              K=list(map(q,yk if side else xk))
+              def build(c,d):
+                  j=interval(K,d/2 if c==0 else c)
+                  h=K[j+1]-K[j]
+                  P=pose(j);Q=pose(j+1)
+                  z=arb_poly([(c-K[j])/h,d/h])
+                  cols=[]
+                  for (a,b,e),(A,B,E) in zip(P,Q):
+                      f=b*h;g=e*h*h/2
+                      m=A-a-f-g;n=B*h-f-2*g;o=E*h*h/2-g
+                      cols.append([a,f,g,10*m-4*n+o,-15*m+7*n-2*o,6*m-3*n+o])
+                  T=[z**k for k in range(6)]
+                  return arb_mat([[p[j] for p in T] for j in range(6)])*arb_mat([list(row) for row in zip(*cols)])
+              return build
+          labels=classes()
+          def translated(P,c,d):
+              D=119
+              g=arb_poly([c**j/math.factorial(j) for j in range(D+1)])
+              h=[d**j/math.factorial(j) for j in range(D+1)]
+              for key,f in P.items():
+                  a=g*f
+                  yield key,[a[D-j]*h[j] for j in range(D+1)]
+          def reverse(P):
+              assert max(z.degree() for z in P.values())<=119
+              return {k:arb_poly([p[j]*math.factorial(j) for j in reversed(range(120))]) for k,p in P.items()}
+          
+          from scipy.optimize import brentq
+          mats=load_inputs()
+          @lru_cache(maxsize=6)
+          def prepared(side,t):
+              return native(side,t),reverse(spectral_position(side,t,mats))
+          def row(side,t,r):
+              n,P=prepared(side,t)
+              K={k:p[:3] for k,p in translated(P,q(r),arb(1))}
+              C=n(q(r),arb(1))
+              for i,k in enumerate(k for k in labels if k[1]<=25):
+                  for j in range(3):K[k][j]+=C[j,i]
+              return K
+          def floatjet(Z,angles):
+              V=np.zeros((5,3,len(angles)))
+              for (h,m),v in Z.items():
+                  a,b,c=map(float,v)
+                  f=np.sin(m*angles) if h==1 else np.cos(m*angles)
+                  g=m*np.cos(m*angles) if h==1 else -m*np.sin(m*angles)
+                  V[:,h]+=np.array([b*f,a*g,2*c*f,b*g,-m*m*a*f])
+              return V
+          def exact(Z,ang):
+              V=[[arb(0)]*3 for _ in range(5)]
+              for (h,m),(a,b,c) in Z.items():
+                  x=q(ang)*m
+                  C=x.cos();S=x.sin()
+                  f,g=(S,m*C) if h==1 else (C,-m*S)
+                  for j,u in enumerate((b*f,a*g,2*c*f,b*g,-m*m*a*f)):V[j][h]+=u
+              return V
+          def dot(u,v):return sum(x*y for x,y in zip(u,v))
+          def cross(u,v):return [u[j]*v[k]-u[k]*v[j] for j,k in [(1,2),(2,0),(0,1)]]
+          def prices(X,V,sqrt):
+              u,v=X[:2]
+              a=1/sqrt(dot(u,u))
+              c=dot(u,v)*a*a
+              d=1/sqrt(dot(v,v)-c*dot(u,v))
+              x,y,i,j,k=V
+              normal=cross(x,y)
+              n=sqrt(dot(normal,normal))
+              E,F,G=dot(x,x),dot(x,y),dot(y,y)
+              A,B,C=dot(normal,i)/n,dot(normal,j)/n,dot(normal,k)/n
+              E,F,G=a*a*E,a*d*(F-c*E),d*d*(G-2*c*F+c*c*E)
+              A,B,C=a*a*A,a*d*(B-c*A),d*d*(C-2*c*B+c*c*A)
+              t=sqrt(E*G-F*F)
+              z=sqrt(E+G+2*t)*t
+              # S^{-1} II in the initial orthonormal coordinates, up to overall sign
+              x=((G+t)*A-F*B)/z
+              y=((G+t)*B-F*C)/z
+              u=((E+t)*B-F*A)/z
+              v=((E+t)*C-F*B)/z
+              return x+v,(x-v)**2+(y+u)**2,y-u
+          def audit(case):
+              side,t=case
+              grid=xk if not side else yk
+              radii=(grid[:-1]+grid[1:])/2
+              angles=np.linspace(.0001,np.pi/2-.0001,199)
+              candidates=[]
+              scope=[1.e20,-1.e20,1.e20,0.]
+              for i,r in enumerate(radii):
+                  Z=row(side,0.,r);P=row(side,t,r)
+                  M,D,A=prices(floatjet(Z,angles),floatjet(P,angles),np.sqrt)
+                  scope=[min(min(M),scope[0]),max(max(M),scope[1]),min(min(abs(M)),scope[2]),max(max(abs(A)),scope[3])]
+                  def scalar(z):return prices(floatjet(Z,np.array([z])),floatjet(P,np.array([z])),np.sqrt)
+                  ids=np.where(M[:-1]*M[1:]<0)[0]
+                  for j in ids:
+                      v=brentq(lambda a:scalar(a)[0][0],angles[j],angles[j+1],xtol=1.e-13)
+                      p,d,k=scalar(v)
+                      candidates.append((float(abs(k[0])/(np.sqrt(d[0])+1.e-18)),r,v))
+                  j=np.argmax(abs(A)-4.48e-6*abs(M)-5.01e-12*np.sqrt(D))
+                  candidates.append((float((abs(A[j])-4.48e-6*abs(M[j]))/(np.sqrt(D[j])+1.e-18)),r,angles[j]))
+              print("CANDIDATE_COUNTS",case,len(candidates),scope,flush=True)
+              out=[]
+              for score,r,v in sorted(candidates,reverse=True)[:8]:
+                  S,T,H=prices(exact(row(side,0.,r),v),exact(row(side,t,r),v),lambda x:x.sqrt())
+                  D=T.sqrt()
+                  price=(abs(H)*arb(".99999999999")-abs(S)*arb(".000004473")-D*arb(".000000000005001"))*10**9
+                  gap=(abs(H)*arb(".99999999999")-abs(S)*arb(".000016")-D*arb(".000000000005001"))*10**9
+                  y=[S,D,H*10**9,price,gap]
+                  assert all(abs(x-q(float(x)))<arb("1e-7") for x in y)
+                  line=[side,t,float(r),float(v),*map(float,y)]
+                  print("SYMMETRY_GATE",json.dumps(line),flush=True)
+                  out.append(line)
+              return [scope,out]
+          info=[]
+          for ts in [.015225383132953851,.637884375,.986,1.]:
+              for side in [0,1]:
+                  info.append(audit((side,ts)))
+                  Path('coupled-progress.json').write_text(json.dumps(info,allow_nan=False)+'\n')
+          p=Path('coupled-report.json');p.write_bytes(Path('coupled-progress.json').read_bytes())
+          print("GATE_HASH",hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          INLINE_PROGRAM
+          python -m py_compile coupled.py directed_geometry.py actual_endpoints.py
+          pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3 jax[cpu]==0.4.38
+      - name: Solve the coupled angular frame equations and reconstruct their physical metric
+        run: |
+          set -eu
+          python -u coupled.py &
+          pid=$!
+          while kill -0 "$pid" 2>/dev/null; do
+            for i in $(seq 1 300); do
+              if ! kill -0 "$pid" 2>/dev/null; then break; fi
+              sleep 8
+            done
+            if kill -0 "$pid" 2>/dev/null; then python read_rules.py; fi
+          done
+          wait "$pid"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: coupled-complete-cap-polarGate-${{ matrix.part }}
+          path: |
+            coupled-state.npz
+            coupled-progress.json
+            coupled-report.json
+          retention-days: 30
