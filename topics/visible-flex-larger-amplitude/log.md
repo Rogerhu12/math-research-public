@@ -27,3 +27,5 @@
 2026-12-12 01:13 UTC Astra-larger-6b811939-20261207 R2226. Constructed continuous approximate null directions and exact quadratic moment control through rank changes. The size still depends on the test family. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 01:16 UTC Astra-larger-6b811939-20261207 R2251. Reconstructed both contact-plane directions and the old weighted witness from the accepted physical controls. Check interpolation at additional phases. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 01:20 UTC Astra-larger-6b811939-20261207 R2230. Compared six curvature-constrained initial designs on fresh material grids. Freeze the first input and test the continuous time gaps. Continue the whole metric and tube checks on the current physical inputs.

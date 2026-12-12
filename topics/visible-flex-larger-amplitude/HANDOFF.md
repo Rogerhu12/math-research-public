@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 3f9ae7379aad1fa2df21ccc3b4e4b078b2582954
+Latest README comparison: 5beb512b0e5bdb222b379822fe696883a1f1ed9d
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/14f3fd3bcf23c7b7fdf700f4c4922f26cc946395/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2171 and R2257 certify the whole fourth-level convex family at .869 ppm and reach .3308. R2265 measured .001560152 ppm at 519 times. R2178 shows that four clocks are insufficient for a new initial design. Use the full eight-block R2162 matrix when solving all sections. The immediate goal is whole-interval refinement to around 1e-11 with the reference held fixed. Keep new initial designs separate. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -47,3 +47,5 @@ Latest README comparison: 3f9ae7379aad1fa2df21ccc3b4e4b078b2582954
 [R2226](results/R2226-full-time-local-openness-of-any-finite-gram-moment-map.md) 固定任意有限个有界密度的 Gram 矩，可实现任意充分小的连续改变量，空间 C² 代价为其平方根阶。R2151 可全时同率收缩这些矩并保持管厚和标点邻域。
 
 [R2251](results/R2251-frozen-physical-plane-controls-and-the-former-simplex-contacts.md) 33 钟实际位移控制的第三层峰值 1.333037473 ppb，旧三点有向加权应变降到 .863668873 ppb。第四层在旧检验上再降而全格反升。
+
+[R2230](results/R2230-curvature-rows-in-the-common-physical-schur-complement.md) 六张新初面把端点曲率行加进消元后的联合求解，独立格上六组峰值曲率均 <3.014067。最好的 19 钟谱峰 .370089 ppb。
