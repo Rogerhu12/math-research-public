@@ -447,3 +447,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.820.** [Half-degree factorial bounds on every rational direction of the same compatible solution](results/R57-820.md). 在 R818 的整个上界保持不变时，每一固定有理方向及任意固定阶横导数均可把 r! 换为 ((r−n)/2)!，两侧可同时取。所有有理方向及固定多项式插入共用同一组解。惰性处使用 Frobenius 图上的重根插值。
 
 - **R57.821.** [The sharp real measure threshold and finite variation lower bounds on the compatible marked moments](results/R57-821.md). 同一组解在权函数 ω 的积分 ∫ω(t)dt/t² 收敛时有全部矩的实群上复测度表示。发散时即使固定正权都不可能，有限阶下界也适用于加入二进对角元的稠密群。指数权时加权总变差至少为常数乘 (log log D)²。
+
+- **R57.822.** [The optimal half-factorial denominator for simultaneous completion to full integral matrix moments](results/R57-822.md). 允许任意共用标量逐权变化，固定第四项，所有未指定角矩任填。完整整值矩阵矩和局部环面矩的最优对数公分母均为 ½N log N+O(N)。惰性两指数因子分离与分裂异号欧拉项各贡献四分之一。
