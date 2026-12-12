@@ -836,6 +836,11 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
                                                         import r940_rebuild_each_fifth_sphere_inside_its_own_hull_while_solving_for_one_actual_initial_metric_across_all_times as hull_fields
                                                         layers=list(directory.rglob('fifth-true-cylinder-interior-and-exterior-world-corrections.json'))
                                                         if len(layers)!=1:raise ValueError('the completed cylinder interior and exterior field is required')
+                                                        if config.get('release_local_chord_budgets_and_signed_first_jets_in_the_true_fifth_sphere'):
+                                                            import r940_fit_independent_true_contact_regions_of_the_fifth_sphere_with_spatially_certified_convex_chord_budgets as local_hulls
+                                                            restored=list(directory.rglob('common-variable-initial-fifth-sphere-from-convex-combinations-of-real-material-chords.json'))
+                                                            if len(restored)!=1:raise ArithmeticError('expected one completed eight-clock common initial physical candidate')
+                                                            return local_hulls.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],moved[0],layers[0],restored[0],grid,contact,r,out/'new-local-hull-chord-budgets',merit)
                                                         return hull_fields.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],moved[0],layers[0],grid,contact,r,out/'convex-hull-sections-and-common-initial-metric',merit)
                                                     return rim_fields.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],moved[0],grid,contact,r,out/'interior-exterior-waist-fields',merit)
                                                 return moving_boxes.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],grid,contact,r,out/'two-moving-spatial-knot-boxes',merit)
