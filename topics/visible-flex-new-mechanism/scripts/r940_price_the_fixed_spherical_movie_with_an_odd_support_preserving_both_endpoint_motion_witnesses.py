@@ -101,11 +101,11 @@ def main():
     basis=U/sup.sq[:,None]
     print('TRUE ENDPOINT NULLSPACE',U.shape,np.linalg.svd(normalized,compute_uv=False).tolist(),np.max(np.abs(rows@U)),flush=True)
     times=np.linspace(0,1,cfg['times'])
-    q,a=joint.quad(cfg['support_quad']);a*=4*np.pi/a.sum()
+    q,quad_weights=joint.quad(cfg['support_quad']);quad_weights*=4*np.pi/quad_weights.sum()
     qr=free.first.last.RawGeometry(axes,q)
     def center(sc):
         N,T=surface(qr,q,sc,True)
-        return U.T@(((a*T)@sup.basis(N))/(2*sup.sq))
+        return U.T@(((quad_weights*T)@sup.basis(N))/(2*sup.sq))
     dim=U.shape[1]
     scs=[section(clock(t)@P) for t in times]
     centers=np.asarray([center(sc) for sc in scs])
@@ -130,6 +130,14 @@ def main():
         inputs=np.stack(mats,axis=1);cent=[]
         for i in range(0,len(inputs),96):cent.append(power.solve(inputs[i:i+96],(2,8,32,64),5e-15)[0])
         return np.linalg.inv(np.linalg.cholesky(np.concatenate(cent)))
+    if cfg.get('both_ends'):
+        from r940_move_both_marked_ends_of_the_reciprocal_sphere_without_decreasing_either_signed_witness import solve
+        parent=get('protected-odd-spherical-support-and-its-actual-endpoint-kernel.npz')
+        def full_center(sc):
+            n,tau=surface(qr,q,sc,True)
+            return ((quad_weights*tau)@sup.basis(n))/(2*sup.sq)
+        solve(cfg,out,parent,sup,initial,final,weights,P,axes,section,material,full_center,whitener)
+        return
     rays=np.vstack([joint.sphere(level)[0]@Rotation.from_rotvec(rot).as_matrix() for level,rot in cfg['angular_banks']])
     W=whitener(rays)
     grays=joint.sphere(cfg['geometry_level'])[0]@Rotation.from_rotvec([.031,-.026,.145]).as_matrix()
