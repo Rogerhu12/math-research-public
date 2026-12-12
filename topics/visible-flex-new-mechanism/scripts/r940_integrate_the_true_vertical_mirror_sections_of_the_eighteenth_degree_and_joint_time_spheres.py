@@ -70,6 +70,8 @@ def run(options, root, out):
     member = root / item['input']
     assert hashlib.sha256(member.read_bytes()).hexdigest() == item['sha']
     raw = np.load(member, allow_pickle=False)
+    if options['joint_time_sections'].get('physical_integrals'):
+        return sampled_integrals(options,root,out,cfg,raw)
     V, shared, K, n = src.bycontrol(cfg, raw)
     src.waist_k = shared
     pose = V[0]
@@ -116,3 +118,136 @@ def run(options, root, out):
     result['extra_width']=joint['extra_width']
     (out/'directed-true-mirror-sections-of-the-physical-parent-and-corrected-sphere.json').write_text(json.dumps(result,indent=2)+'\n')
     print('DIRECTED PHYSICAL INITIAL MIRROR SECTIONS ON THE TWO TIME FAMILIES',json.dumps(result),flush=True)
+
+
+def sampled_integrals(options, root, out, cfg, raw):
+    """Re-evaluate the pinned Cartesian two-jets and the transferred metric at common physical times."""
+    from scipy.interpolate import CubicSpline
+    import gc
+
+    joint = options['joint_time_sections']
+    spec = joint['physical_integrals']
+    source = (root/'joint-time-position-source.py').read_text()
+    needed = {'spline','C0','waist','oval_points','waist_angles','drift','dot','cross','gram',
+              'pencil','reflected','matrix_basis','eliminate','operators','interpolation',
+              'Nodes','Image','Joint','Sheet','one_apply'}
+    syntax = ast.parse(source)
+    keep = [q for q in syntax.body if isinstance(q,(ast.ClassDef,ast.FunctionDef)) and q.name in needed]
+    from scipy.interpolate import BSpline
+    env = dict(np=np,sp=sp,BSpline=BSpline,comb=comb)
+    exec(compile(ast.Module(body=keep,type_ignores=[]),'<published-353c95ca-position-maps>','exec'),env)
+    assert len(keep)==len(needed)
+    with np.load(root/'tangent-0.npz',allow_pickle=False) as saved:
+        controls=saved['coeff'].copy()
+        knots=saved['times'].copy()
+    correction=CubicSpline(knots,controls)
+    count=spec['temporal_subdivisions']
+    assert count%3==0 and len(knots)==55
+    offsets=np.arange(count)/count
+    schedule=[(i,q) for i in range(54) for q in offsets]+[(53,1.)]
+    clocks=np.array([knots[i]+q*(knots[i+1]-knots[i]) for i,q in schedule])
+    four=np.arange(4)/3
+    radial=sorted(set(cfg['knots']+joint['radial_add']))
+    grid=dict(knots=radial,angular=joint['angular'])
+    results={}
+    B=np.full((4,4),4.);np.fill_diagonal(B,0.)
+    B[0,:]=2*np.pi;B[:,0]=2*np.pi;B[0,0]=4*np.pi
+    def eig(cov,reference):
+        a,b,c=cov
+        A,F,C=reference
+        q=F/A
+        p=a/A
+        h=(b-q*a)/np.sqrt(A*C-F*F)
+        r=(c-2*q*b+q*q*a)/(C-q*F)
+        mid=(p+r)/2
+        rad=np.hypot((p-r)/2,h)
+        return float(np.min(mid-rad)),float(np.max(mid+rad))
+    def state(Y,target,radial_weight,angular_weight,area_weight,mesh,reference_integrals):
+        F,U,V,P,Q,D=Y
+        dot=env['dot']
+        a,b,c=dot(U,U),dot(U,V),dot(V,V)
+        cross=env['cross'](V,U);area=np.sqrt(dot(cross,cross));N=cross/area
+        l,m,n=(-dot(N,T) for T in (P,Q,D))
+        tr=(c*l-2*b*m+a*n)/area**2
+        K=(l*n-m*m)/area**2
+        kmax=np.abs(tr/2)+np.sqrt(np.maximum(0,(tr/2)**2-K))
+        actualA=8*np.sum(area*area_weight)
+        actualM=4*np.sum(tr*area*area_weight)
+        Px=4*mesh.L*np.sum(radial_weight*np.sqrt(a[:,-1]))
+        Py=4*mesh.L*np.sum(radial_weight*np.sqrt(a[:,0]))
+        Pz=4*mesh.C*np.sum(angular_weight*np.sqrt(c[0]))
+        moments=[actualA,actualM,Px,Py,Pz]
+        A0,M0=reference_integrals[:2] if reference_integrals is not None else moments[:2]
+        d=np.sqrt((A0-M0*M0/(4*np.pi))/(actualA-actualM*actualM/(4*np.pi)))
+        z=(M0-d*actualM)/(4*np.pi)
+        if not np.isfinite(d) or d<=abs(z)*np.max(kmax):raise ValueError('incorrect parallel branch')
+        first=eig((a,b,c),target)
+        # Cayley-Hamilton gives II I^-1 II = tr(S) II - K I.
+        t=d*d-z*z*K;v=2*d*z+z*z*tr
+        second=eig((t*a+v*l,t*b+v*m,t*c+v*n),target)
+        return [*moments,*first,d,z,*second,np.max(kmax),F[0,0,0]-F[1,0,-1]]
+    for level,(order,az) in enumerate(spec['spatial']):
+        # Uniform angle grid contains all correction knots and uses composite Simpson weights.
+        assert az%2==0 and az%grid['angular']==0
+        q,w=np.polynomial.legendre.leggauss(order)
+        off=np.r_[0.,(q+1)/2]
+        radial_weight=(np.diff(radial)[:,None]*np.r_[0.,w/2]).ravel()
+        angular_weight=np.ones(az+1);angular_weight[1:-1:2]=4;angular_weight[2:-1:2]=2
+        angular_weight*=np.pi/(6*az)
+        fit=env['Sheet'](cfg,raw,grid,dict(sites=radial,off=off,az=az))
+        N=fit.N
+        area_weight=radial_weight[:,None]*angular_weight[None,:]*(N.L*N.C*(1-N.v[:,None]))
+        rows=[[],[]]
+        active=-1
+        for (i,q),t in zip(schedule,clocks):
+            if active!=i:
+                active=i
+                samples=[fit.at(knots[i]+h*(knots[i+1]-knots[i])) for h in four]
+            nearest=int(np.argmin(abs(four-q)))
+            if abs(four[nearest]-q)<1.e-12:
+                Y=samples[nearest]
+                cubic=Y
+            else:
+                Y=fit.at(t)
+                weights=[np.prod([(q-h)/(four[k]-h) for j,h in enumerate(four) if j!=k]) for k in range(4)]
+                cubic=sum(w*y for w,y in zip(weights,samples))
+            # The corrected physical motion is the four-value cubic of the complete T18
+            # position on each physical-time interval, plus its saved not-a-knot cubic.
+            for name,field in enumerate((Y,cubic+env['one_apply'](fit.maps[1],correction(t),fit.geometry))):
+                record=state(field,fit.ref,radial_weight,angular_weight,area_weight,N,
+                             rows[name][0] if rows[name] else None)
+                rows[name].append(record)
+        for name,table in zip(('T18','JT54'),rows):
+            a=np.asarray(table)
+            moments=a[:,1:5];duals=np.linalg.solve(B,moments.T).T
+            J=a[:,0]-np.einsum('ij,ij->i',moments,duals)
+            if np.min(J*J[0])<=0:raise ValueError('no five-quantity positive scale')
+            d=np.sqrt(J[0]/J)
+            shifts=np.linalg.solve(B,(moments[0]-d[:,None]*moments).T).T
+            # The other half swaps the two vertical periods, keeping the initial targets fixed.
+            ar=a[-2::-1].copy();ar[:,[2,3]]=ar[:,[3,2]]
+            af=np.vstack([a,ar]);am=af[:,1:5];du=np.linalg.solve(B,am.T).T
+            jf=af[:,0]-np.einsum('ij,ij->i',am,du)
+            df=np.sqrt(jf[0]/jf)
+            full_shift=np.linalg.solve(B,(am[0]-df[:,None]*am).T).T
+            rb=float(spec['gauge_radius'])
+            m1=float(np.min(df*rb-full_shift[:,0]));m2=float(np.min(df*rb+full_shift[:,0]))
+            extrema=lambda x:[float(np.min(x)),float(np.max(x))]
+            result=dict(spatial_level=[order,az],full_clocks=len(af),initial=a[0,:5].tolist(),
+                full_moment_range=[extrema(col) for col in af[:,:5].T],
+                input_metric=[float(np.min(a[:,5])),float(np.max(a[:,6]))],
+                two_moment_true_scale=extrema(a[:,7]),two_moment_true_parallel=extrema(a[:,8]),
+                two_moment_metric=[float(np.min(a[:,9])),float(np.max(a[:,10]))],
+                maximum_sampled_curvature=float(np.max(a[:,11])),first_mark_gap=float(a[0,12]),
+                two_moment_inherited_radius=float(np.min(a[:,7]*rb-abs(a[:,8]))),
+                assumed_gauge_radius=rb,five_invariant=extrema(jf),five_scale=extrema(df),
+                five_minimum_initial_width=np.maximum(0,-np.min(full_shift[:,1:],axis=0)).tolist(),
+                five_best_parallel=(m1-m2)/2,five_allowable_expanded_diameter=10*(.4*m1+.6*m2),
+                finite_time_and_material_quadrature=True)
+            key=f'{name}-{level}';results[key]=result
+            np.savez_compressed(out/(key+'-true-moment-and-metric-prices.npz'),
+                                time=clocks,records=a,full_scale=df,full_parallel_and_width=full_shift)
+            print('PHYSICAL FIVE INTEGRALS AND TWO-MOMENT PARALLEL METRIC',key,json.dumps(result),flush=True)
+        del fit,N
+        gc.collect()
+    (out/'two-integral-parallel-and-five-quantity-prices-on-both-time-families.json').write_text(json.dumps(results,indent=2)+'\n')
