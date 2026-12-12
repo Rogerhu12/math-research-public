@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e8cd895a35c8de5ef9c12bf8002a8ff9db9df7c2
+最近读过的提交：a02a8a710e71e31b11f109b7f60a5b5d573a29b9
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,14 +31,10 @@ R2342、R2352 须界真类群跳跃。R2349、R2353 约束原公分子全部外�
 
 ## 新增数学结论
 
-### R2336：The same exceptional primes and local periods realize every detection thickness including zero
-
-同样的 $d+1$ 个外素、局部全周期、全局周期指标 $n$ 和全部局部零常数群，可用 $e+1$ 条属一盖把整个通常 $\Sha[n]$ 的拉回逐档乘 $p^h$，从指定自由槽全忠实到全零。[完整证明](results/R2336-the-same-exceptional-primes-and-local-periods-realize-every-detection-thickness-including-zero.md)。
-
-### R2337：An exact index formula on two locally soluble genus-one curves and counting the maximal defects
-
-两条处处局部可解的属一曲线 $T_\xi,T_\eta$，令 $d=\operatorname{ord}\xi$，$m=\operatorname{ord}(\eta\bmod\xi)$，$m\eta=a\xi$。在 $k(T_\xi)$ 上第二条的周期为 $m$，指标恰 $m\gcd(m,d)/\gcd(m,d,a)$。最大 $p$ 进缺口为原指数赋值的一半下整，分层计数精确恢复通常可除余秩。[完整证明](results/R2337-an-exact-index-formula-on-two-locally-soluble-genus-one-curves-and-counting-the-maximal-defects.md)。
-
 ### R2338：Two everywhere unramified marked towers with the same old point layers detect positive usual corank beyond both old points
 
 一侧射线经整坐标和转移保有精确标记读数。连接分解群单权为循环，未分歧标记至多漏一线。若通常余秩正，则两条在任意指定深度前同旧点的处处未分歧标记塔联合转移模两旧点仍有阶至少 $p^{k-O(1)}$ 的新类。[完整证明](results/R2338-two-everywhere-unramified-marked-towers-with-the-same-old-point-layers-detect-positive-usual-corank-beyond-both-old-points.md)。
+
+### R2339：A quarter-level progression estimate for the physical theta tests and two almost-prime neighbours of the extreme rational weights
+
+原能量乘 CM 小频率测试在任意 $\theta<1/4$ 有 $\tau(d)^2$ 加权的全剩余类平均误差 $O(X\exp(-\gamma\sqrt{\log X}))$。双维正筛使每个大二进窗内真有理比仍有两向极值，且两邻数均仅有有界多个大素因子。[完整证明](results/R2339-a-quarter-level-progression-estimate-for-the-physical-theta-tests-and-two-almost-prime-neighbours-of-the-extreme-rational-weights.md)。
