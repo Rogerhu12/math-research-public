@@ -42,11 +42,9 @@
 
 ## B global　完整闭球的材料与补面
 
-[两步与四步厚闭球](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md)均已严过全管和双宏，仍欠同g。两步原两标半弦差>2.13519427，但对应内距强制误>.11772219。[释放端标后的全部实物对](results/R940-the-entire-two-mark-material-condition-can-be-searched-by-overlapping-intrinsic-windows-on-both-physical-endpoints.md)细网最大2.02790088，门2.12992937。下一实步同时改变终弦和各条短路。
+[原两步球和四步球](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md)均严过整管双宏，但两步原标内距迫误>.11772219。[改两端与三材标](results/R940-the-entire-two-mark-material-condition-can-be-searched-by-overlapping-intrinsic-windows-on-both-physical-endpoints.md)的九步球双签2.190575、样点初径7.096053，独三边六距窗皆正；独焦1.002985须修、全谱仍远。此前六步终球另有严管>.384975、去标>.096788的接桥。
 
-[联合主符号及球上指数](results/R940-simultaneous-asymptotic-directions-locate-the-loss-of-ellipticity-for-a-common-spherical-metric.md)给两姿无共渐近时满射，又证精确混号球两姿必须共有渐近方向。[相同圆极与有限阶负肩](results/R940-two-coincident-polar-caps-cannot-separate-across-an-ordinary-finite-order-negative-curvature-birth.md)在纬向法率不零及所述正则时不能分离。开放不同实际正极片可避该初值条件。全钟仍须同时解决交会与静态g，五/九姿证各用自身张量。
-
-[全局缺口与其它已证闭球](GAPS.md)，[此前B摘要](https://github.com/Rogerhu12/math-research-public/blob/f49ebb878d/topics/visible-flex-new-mechanism/HANDOFF.md)。
+[闭球的连续压力与实际连接差](results/R940-the-polarized-third-variation-of-total-mean-curvature-tests-every-bending-of-a-closed-sphere.md)给测度余核、横特征曲线无荷及两姿代数修正。精确厚带的全钟应力矩右逆已有；整帽要控全部压力、几何二次余和固定输入精化。[全局缺口](GAPS.md)；[历史](https://github.com/Rogerhu12/math-research-public/blob/f49ebb878d/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
 ## C exact jet extension
 
