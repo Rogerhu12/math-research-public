@@ -491,3 +491,5 @@
 [九个真实型面、三叠加材图的整时闭球法管](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md#complete-normal-tube-of-the-nine-profile-hersch-sphere)。D₀<6.31802434，两签>1.89655466/3.16269661、去标>.48770，完整时空间嵌入且reach≥D₀/10。97钟固定靶独谱.868463。
 
 - R940 已证明 [整时正定检验](results/R940-a-positive-reconstruction-of-all-time-tensor-and-normal-tube-inequalities-for-polynomial-positions.md) 十八次位置的谱、焦、柱可用36/54/72次充分式和非负权恢复，全等价式仅需至126次。待查实物。
+
+[六次球真实抛物折点与正曲率质量](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#independent-physical-changes-at-refined-material-maxima-and-parabolic-folds)。另两次真实法图步同时降低闭圈比与冻结初张量误差；独立正负片在次高末足改善其局部应变。
