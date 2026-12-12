@@ -33,3 +33,5 @@
 - [R2902](results/R2902-convex-hull-of-double-contacts.md) 固定初度量或消去参考度量后，若每一正时刻两号同点饱和的像共线，则有全时严格一阶下降。一般障碍须承载于各时刻双饱和像的凸包。
 
 - [R2906](results/R2906-double-contact-at-zero-mean-curvature.md) 固定度量无严格一阶下降时，某正钟两号同点饱和必含开片，或在零平均曲率处有正长度且两饱和方向均渐近。只须检验这个更小集合。
+
+- [R2910](results/R2910-simultaneous-gram-majorants.md) 同一物理初面联立任意多正钟，每点每钟两条至多五阶的矩阵不等式即包住全部方向。对完整提升空间的凸二次上界，额外代价迹最小，最坏方向至多两倍最优。

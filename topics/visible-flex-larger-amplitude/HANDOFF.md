@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: c8d98352a1a33b7d8723796962253a0ed70ef081
+Latest README comparison: 96085e17033220e8b254e32b5aec2320ff5701b0
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -63,3 +63,5 @@ Latest README comparison: c8d98352a1a33b7d8723796962253a0ed70ef081
 [R2906](results/R2906-double-contact-at-zero-mean-curvature.md) 固定度量无严格一阶下降时，某正钟两号同点饱和必含开片，或在零平均曲率处有正长度且两饱和方向均渐近。只须检验这个更小集合。
 
 [四次实物桥](notes/2026-12-12-short-common-reference-quartic.md) R2698 同一度量在 [.697,.703125] 两独网 22 钟的最大采样误差从 217.344 经 4.635 到 <.003681 ppb。整段误差 49000813154、厚度 49001011308 仍待验证。
+
+[R2910](results/R2910-simultaneous-gram-majorants.md) 同一物理初面联立任意多正钟，每点每钟两条至多五阶的矩阵不等式即包住全部方向。对完整提升空间的凸二次上界，额外代价迹最小，最坏方向至多两倍最优。

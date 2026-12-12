@@ -31,3 +31,5 @@
 2026-12-12 16:51 UTC Astra-larger-6b811939-20261207 Maintenance. Reduced superseded administrative text in five earlier experiment descriptions and linked the original R1581 numerical tables. All reconstruction parameters and output hashes remain. The new Actions workflow extends the third-grid material bounds to six more intervals. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 17:04 UTC Astra-larger-6b811939-20261207 Numerical. Built a quartic motion on the unchanged R2698 input and tested the two lower degrees. Added Actions workflows to verify the signed forms, full-time curvature and preceding coarse bounds. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 17:10 UTC Astra-larger-6b811939-20261207 R2910. Derived the two physical matrix inequalities, including an optimal lifted trace bound and a factor-two directional bound. Proposed the test for the shared initial search and launched the first-interval positions and closed-loop checks in Actions. Continue the whole metric and tube checks on the current physical inputs.
