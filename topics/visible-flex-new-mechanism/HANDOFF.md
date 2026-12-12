@@ -30,11 +30,11 @@
 
 ## B global　完整闭球的材料与补面
 
-[定宽末态和三弧校准](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md)：十八次实球沿y镜插.00003，全时全材<610.001 ppm、初径<2.988301、全管≥.2988315，末时材料幅>.3002091D₀、去标>1.1052 ppm D₀。另件三弧118段母全时管≥.298750，沿y插.000349后同末时去标>12.7258 ppm D₀，静靶<1622.160 ppm。四腰标在单段三次上强制误差>2.44 ppm。
+[全物两矩](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md)的两张全盘有向面积，在原JT54、T18分别排任配准≤9.09648606、14.56711594 ppm。T18定宽归一后全时精确等面积，初径<2.988243、整管>.2990148、末材>.3002148D₀、无标>1.86×10⁻⁷，静靶<1220.002 ppm。JT54独立改形全时等面积、末两签>.3002197D₀、无标>1.86×10⁻⁷、静靶<914.002 ppm；现有管>.29869545，原面积增长<.00215即够自身十分之一初径。
 
-[全物两矩](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md)：原JT54、T18的两整盘分别排任配准误差≤9.09648606、14.5671159377 ppm。T18单镜半宽10⁻⁶逐时归一后，全时精确等面积，初径<2.988243、整管>.2988265、末材>.3002148D₀、无标>1.86×10⁻⁷。固定靶<1220.002 ppm。
+[T18两个正镜宽](results/R940-two-positive-mirror-widths-and-a-degree-45-schlafli-primitive-price-both-moments-on-the-whole-degree-eighteen-sphere.md)给全时两矩的真实标量窗；45次Schläfli原函数用108等角卷积，连续余<.000170。须核55个钟的全盘记录及面积下侧。更早的[定宽末态及三弧校准](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md)保各自原物和管。
 
-[绝对焦饱和](results/R940-a-closed-sphere-with-one-curvature-saturated-in-absolute-value-almost-everywhere-is-round-under-differentiable-gaussian-curvature.md)的C²闭球若K可微必为圆球；[三镜C¹,¹反例](results/R940-a-three-mirror-sphere-with-dense-changes-of-meridian-curvature-has-a-complete-normal-tube-and-no-smooth-patch.md)可有整管和a.e.饱和且无任何C²开片。正则性与饱和须在同一峰上获得。精确逐材面积、三足定价、三镜图及实算见[全局清单](GAPS.md)。
+绝对焦饱和的C²闭球在K可微时必圆，而三镜C¹,¹球可有整管、a.e.饱和但无C²开片；粗螺面负片也可无连续活动线。极值压力仍为另一个条件。全局证书、手性补面与未付项见[GAPS](GAPS.md)。
 
 ## C exact jet extension
 
