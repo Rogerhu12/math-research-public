@@ -1,0 +1,221 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-594]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-594
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="d453520866032d09e2fc5b8ef34eb6db1ee01ffb"
+          root="1e181a8a138367316f92707e3a5cd37fff8ce84c"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["main",".github/workflows/larger-6b811939-global-height-and-material-ring-gaps.yml","","821850742c1905c3340e58c225687628c64f00b3","Locate entire transverse saddle bands on the fixed sphere in two coordinates"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              if len(lg.encode())>55000:
+                  lg="# visible-flex-larger-amplitude research log\n\n[Complete log through the preceding record](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+lp+"). All previous records and their earlier log links are preserved there. See [open problems](open.md) and [global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in lg.splitlines() if s.startswith("2026-")][-6:])+"\n"
+              if len(rs.encode())>41000:
+                  rs="# 结论索引\n\n[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+rp+"). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.\n\n"+"\n\n".join([s for s in rs.splitlines() if s.startswith("- [R")][-8:])+"\n"
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2171 and R2257 certify the whole fourth-level convex family at .869 ppm and reach .3308. R2265 measured .001560152 ppm at 519 times. R2178 shows that four clocks are insufficient for a new initial design. Use the full eight-block R2162 matrix when solving all sections. R2238 realizes interacting characteristic waves. R2250 absorbs signed strain on a transverse saddle annulus, with a rigid translation on each side. Test the true annuli and solve the remaining upper and lower regions on their full domains. The immediate goal is whole-interval refinement to around 1e-11 with the reference held fixed. Keep new initial designs separate. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              if n=="R2250":
+                  p=topic+"open.md"
+                  assert rev(p)=="89451fd6c259466e13f6009f5d12835baf1afce2"
+                  old_text=read(p)
+                  anchor="**Astra-larger-6b811939-20261207；未完成。** 以 [README](README."
+                  assert old_text.count(anchor)==1
+                  changes[p]=old_text.replace(anchor,"[R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) 已将原 R2151 实物的完整时空相对谱上界收紧至 $7.400849$ ppb。这个证书不增加精化层数。原物和新初面两条线继续分账。新增路线 [R2238](results/R2238-two-interacting-asymptotic-waves-with-a-pointwise-gram-identity.md) 给出双波逐点公式，[R2242](results/R2242-a-finite-scale-metric-and-curvature-test-for-double-waves.md) 给出有限尺度核验条件，[R2250](results/R2250-signed-physical-metric-correction-on-a-closed-saddle-annulus.md) 证明满足横穿条件的负曲率整环可消去任意有号应变的主阶。检验实际整圈的双向横穿，把剩余盘和抛物带同全部时间一起求解，必须核算真实波面、误差常数及全域曲率。\n\n"+anchor)
+              if n=="R2250":
+                  p=topic+"GAPS-Astra-larger-6b811939-20261207.md"
+                  assert rev(p)=="a8e1fe04f964e94ab9ca7bacf837e8761cdac55e"
+                  old_text=read(p)
+                  anchor="任务未完成。须在同一张连通闭材料曲面上给出对时间在空间 $C^2$ 范数下连续的嵌入 $F_t$ 和一个固定度量 $"
+                  assert old_text.count(anchor)==1
+                  changes[p]=old_text.replace(anchor,"[R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) 已将原 R2151 实物的完整时空相对谱上界收紧至 $7.400849$ ppb。这个证书不增加精化层数。原物和新初面两条线继续分账。新增路线 [R2238](results/R2238-two-interacting-asymptotic-waves-with-a-pointwise-gram-identity.md) 给出双波逐点公式，[R2242](results/R2242-a-finite-scale-metric-and-curvature-test-for-double-waves.md) 给出有限尺度核验条件，[R2250](results/R2250-signed-physical-metric-correction-on-a-closed-saddle-annulus.md) 证明满足横穿条件的负曲率整环可消去任意有号应变的主阶。检验实际整圈的双向横穿，把剩余盘和抛物带同全部时间一起求解，必须核算真实波面、误差常数及全域曲率。\n\n"+anchor)
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          
+          
+          for v in json.loads(r'''[{"num":2250,"message":"Signed physical metric correction on a closed saddle annulus","entry":"[R2250](results/R2250-signed-physical-metric-correction-on-a-closed-saddle-annulus.md) 若环带两渐近方向横穿同一族截面且沿固定空间方向同向，则任意有号短缺 ε 可由两侧刚性平移和两根全周波修到 O(ε^{5/4})，光滑时 O(ε^{3/2})，二阶代价可预定。","log":"One integer frequency on a full saddle annulus, with a rigid translation at each end, removes the sign restriction. Locate the applicable transverse bands and solve their complements.","files":[{"path":"results/R2250-signed-physical-metric-correction-on-a-closed-saddle-annulus.md","body":"# R2250. Signed physical metric correction on a closed saddle annulus\n\n**Theorem.** Let $P_t$ be a movie of immersions of a closed surface, continuous in spatial $C^2$. Suppose it has a fixed separating annulus with smooth material coordinates $(s,\\theta)\\in[0,1]\\times\\mathbb R/(2\\pi\\mathbb Z)$, with uniformly Lipschitz second derivatives there. Let $B$ denote the moving second form. Assume throughout the annulus\n$$\n \\det B<0,\\qquad ds(v)\\,d(e\\cdot P)(v)>0\n \\quad\\text{on both nonzero null lines of }B ,\n$$\nwhere $e=e_t$ is a spatially constant continuous unit vector. For instance one can use height for $s$, up to increasing rescaling, if the horizontal circles are nowhere asymptotic. Let $H_t$ be any continuous family of uniformly spatially Lipschitz symmetric tensors supported in a fixed compact subannulus of the interior. There is **no sign condition** on $H_t$. Let $0\\le \\tau(t)\\le1$ be continuous with $\\tau(0)=0$.\n\nFor every $\\rho>0$ and all sufficiently small $\\epsilon>0$ there are actual positions $Y_t$, continuous in spatial $C^2$, with\n$$\n \\|G(Y)-G(P)-\\epsilon\\tau^2 H\\|_\\infty\\le C_\\rho\\epsilon^{5/4},\n \\qquad\n \\|Y-P\\|_{C^0}\\le C_\\rho\\epsilon,\\quad\n \\|Y-P\\|_{C^1}\\le C_\\rho\\sqrt\\epsilon,\\quad\n \\|Y-P\\|_{C^2}<\\rho.\n$$\nAll estimates hold on the full movie in fixed material norms. At every zero of $\\tau$ the map is unchanged. On the two sides, including collars, the changes are spatially constant translations, one of them zero. For smooth data with bounded spatial derivatives through order five the metric remainder is $O_\\rho(\\epsilon^{3/2})$. The construction uses exactly two circle-valued phases and one common integer frequency, without an angular seam.\n\n### Removing the sign restriction by a translation\n\nChoose a smooth nonnegative cutoff $a(s)$ supported in the interior and one near the given support. Put $\\chi(s)=\\int_0^s a(r)^2\\,dr$ and extend by its two constant values. Set\n$$\n U=-L\\chi e,\\quad D=H+2L\\,ds\\odot d(e\\cdot P),\n \\qquad H=J_P(U)+a^2 D ,\n$$\nwhere $J_P(U)=2\\operatorname{sym}(dP^T dU)$ and $\\odot$ averages the two orders. The transversality is strict on the compact unit null directions, so a fixed $L$ makes $D$ strictly positive on both throughout. On the two complementary sides $J_P(U)=0$ exactly.\n\nIn a null basis $B$ has only mixed entry $b\\ne0$. Set $f=-D_{12}/(2b)$. Then $D+2fB$ is diagonal with positive entries. The term $f n$ for the unit normal $n$ has $J_P(f n)=-2f B$. The two positive diagonal entries can therefore be supplied by R2238. This argument depends only on the signs of the two null evaluations even if $\\det D<0$.\n\n### Global phases and regularity\n\nFirst let $h=1/N$ for a large positive integer $N$, and write $\\delta=\\sqrt h$. Smooth $B,D$ spatially at scale $\\delta$, using bounded Lipschitz extension at the ends and periodic convolution in angle. Denote the results by $B_0,D_0$. They differ from the originals by $O(\\delta)$, their first derivatives are bounded, and derivatives of orders two and three are $O(\\delta^{-1})$ and $O(\\delta^{-2})$. Strict signs persist. The null fields of $B_0$ have the form $\\partial_s+\\lambda_\\pm\\partial_\\theta$ with separated, bounded real slopes. Indeed $B_0(\\partial_\\theta,\\partial_\\theta)$ stays away from zero. The same derivative estimates hold for the ordered slopes.\n\nFor each field assign to a point the angle at which its integral curve meets $s=0$. Write the resulting circle maps as $u,v$. Their lifts increase by $2\\pi$ under one turn. Their angular derivatives are exponentials of signed integrals of $\\partial_\\theta\\lambda_\\pm$ along the curves, hence bounded above and away from zero. Since $u_s=-\\lambda_+u_\\theta$ and $v_s=-\\lambda_-v_\\theta$, $(du,dv)$ is a uniformly invertible coframe. Its derivatives of orders one and two are $O(\\delta^{-1})$ and $O(\\delta^{-2})$. To see this, differentiate the scalar flow equation two and three times in its starting angle. The inhomogeneous terms involve respectively $\\lambda_{\\theta\\theta}$ times bounded factors, then $\\lambda_{\\theta\\theta\\theta}$ times bounded factors and $\\lambda_{\\theta\\theta}$ times the second flow derivative. Integrate the linear equations with bounded first-order coefficient, invert in angle, and use the transport equations for the remaining derivatives.\n\nAll the following coordinate formulas are local in $(u,v)$ but depend only on this coframe and the periodic arguments $(Nu,Nv)$. Injectivity of the phase pair is unnecessary. Compute $b,f$ as above with $B_0,D_0$ in the phase coframe and write\n$$\n D_0+2f B_0=p\\,du^2+q\\,dv^2 .\n$$\nHere $p,q$ are bounded above and below by positive constants, and $|b|$ is bounded below. All three and $f$ have slow derivatives of orders $j=1,2$ bounded by $C\\delta^{-j}$.\n\n### Real positions and error orders\n\nTake $N=\\lfloor c/\\sqrt\\epsilon\\rfloor$ with $c>0$ small and fixed, and put $k=\\sqrt\\epsilon/h\\le c$. In [R2238](R2238-two-interacting-asymptotic-waves-with-a-pointwise-gram-identity.md) use the amplitudes\n$$\n A=k\\tau a\\sqrt p,\\qquad D_{\\rm wave}=k\\tau a\\sqrt q .\n$$\nThe inverse denominator is uniformly separated from zero by taking $c$ small. Denote the cell functions there by $W,Z_i$. Smooth $n$ and the two material dual tangents of $P$ in the original annular coordinates at scale $h$ with an even kernel on the support. They are $C^{1,1}$, so the value errors are $O(h^2)$, first derivative errors $O(h)$ and second derivatives bounded. Call the smoothed normal $n_h$ and multiply the smoothed dual tangents by the components of $du,dv$ to obtain $T_h^1,T_h^2$ (approximating $dP((du)^\\sharp),dP((dv)^\\sharp)$). Use\n$$\n Y=P+\\epsilon\\tau^2 U+h^2(W+k^2\\tau^2a^2 f)n_h+h^3\\sum_i Z_i T_h^i.\n$$\nAll cell terms vanish in the collars. These are $C^2$ spatial maps continuous in time by continuous dependence of the smoothed data, flows and inverse cell. Each fast derivative through order two is $O(c)$ for the cell functions; taking $j$ slow derivatives as well costs at most $C\\delta^{-j}$ for the required orders by the uniform inverse denominator.\n\nFor clarity, put $M=W+k^2\\tau^2a^2f$. The first derivative equals\n$$\n dP+h\\,d_fW\\, n+\\epsilon\\tau^2 dU\n +h^2(M\\,dn+\\sum_i d_f Z_i\\,T^i)\n +h^2 d_s M\\, n+O(h^3/\\delta).\n$$\nHere $d_f$ uses the unscaled phase coframe and $d_s$ holds the fast arguments fixed. The true $n,T^i$ can be used in this expansion by the preceding smoothing errors. The term with $d_s M$ is normal and contributes only $O(h^3/\\delta)$ to the metric. By the pointwise cell identity, replacing $B$ by $B_0$ at cost $O(h^2\\delta)$, the remaining increment is\n$$\n \\epsilon\\tau^2[J_P(U)+a^2(p\\,du^2+q\\,dv^2-2fB_0)]\n =\\epsilon\\tau^2[J_P(U)+a^2 D_0].\n$$\nReplacing $D_0$ by $D$ costs $O(\\epsilon\\delta)$. This proves the asserted metric bound. Directly differentiating the position twice gives a leading fast Hessian of $W$ times $n_h$ of norm at most $C c$ with constant independent of $c$ for small $c$. The other terms are $O(h/\\delta+h^2/\\delta^2)$ or smaller. Choose $c$ and then $\\epsilon$ for the required $C^2$ cost. The lower order position bounds follow from the same formula. With smooth data use the actual fields without smoothing and all slow derivatives are bounded, giving the improved order.\n\nIn particular an entire signed residual supported in such a band admits uniform superlinear correction with arbitrarily small fixed curvature cost. This is a local-in-size result. It does not locate such an annulus on R2151 or control the constants at its measured error scale. The residual outside the band is unchanged, and a new step cannot assume uniform Lipschitz bounds on the new second jets.\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
