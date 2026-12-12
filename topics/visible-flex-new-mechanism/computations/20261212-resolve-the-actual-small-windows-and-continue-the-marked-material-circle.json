@@ -1,0 +1,20 @@
+{
+  "waves": [
+    4,
+    8,
+    16,
+    32
+  ],
+  "order": 48,
+  "chunk": 4096,
+  "latitude_nodes": 81,
+  "azimuth_nodes": 100,
+  "audit_latitude_nodes": 145,
+  "audit_azimuth_nodes": 180,
+  "pieces": 5,
+  "order_spatial": 7,
+  "audit_pieces": 10,
+  "audit_order_spatial": 9,
+  "bisect": 23,
+  "minimum_aperture": 0.0001
+}
