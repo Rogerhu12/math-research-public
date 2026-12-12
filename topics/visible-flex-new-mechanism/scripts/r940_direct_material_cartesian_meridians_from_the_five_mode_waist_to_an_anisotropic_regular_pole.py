@@ -88,7 +88,7 @@ class Nodes:
         self.cfg=cfg;self.st=st;self.M=M
         self.nk=cfg["seam_order"]+1
         self.ns=self.nk+1
-        self.nw=cfg["waist"];self.nh=self.ns+self.nw+2
+        self.nh=self.ns+10
         self.L=L=cfg["length"];self.C=C=cfg["perimeter_scale"]
         a=np.array(cfg["knots"]);self.nseg=len(a)-1
         self.p=len(a)-2
@@ -104,7 +104,7 @@ class Nodes:
         self.pairs=[(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)]
         self.freq=4*np.arange(self.nk)
         self.kwaves=np.stack([np.cos(np.outer(self.freq,phi)+j*np.pi/2)*self.freq[:,None]**j for j in range(3)])
-        self.turn=np.cos(np.outer(2*np.arange(1,self.nw+1),np.linspace(0.,np.pi/2,401)))
+        self.turn=np.cos(np.outer(2*np.arange(1,9),np.linspace(0.,np.pi/2,401)))
         for i,j in self.pairs:
             scale=L**(-i)*(C*(1.-v))**(-j)
             bs=B(v,i)
@@ -122,9 +122,9 @@ class Nodes:
             poles[3,2]=c2[:,None]*(2**j)*np.cos(2*phi+j*np.pi/2)
             self.tail.append(poles)
     def seamjet(self,z):
-        S=z[:self.ns];w=z[self.ns:self.ns+self.nw];H,b=z[self.ns+self.nw:self.nh]
+        S=z[:self.ns];w=z[self.ns:self.ns+8];H,b=z[self.ns+8:self.nh]
         c=dict(self.cfg,arclength_modes=w)
-        O,W=waist_angles(c,0.,self.phi,np.zeros(self.nw,dtype=z.dtype))
+        O,W=waist_angles(c,0.,self.phi,np.zeros(8,dtype=z.dtype))
         D=np.einsum("k,jkp->jp",S[:-1],self.kwaves)
         X=np.zeros((3,3,3,len(self.phi)),dtype=z.dtype)
         X[0,:,:2]=O
@@ -183,7 +183,7 @@ class Image:
         self.center=id==18;self.end=id==0
         M=N.M
         self.nm=M+1+(M//2+1) if self.center else 3*(M+1)
-        self.h=np.r_[np.arange(N.ns),N.ns+np.r_[np.arange(1,N.nw,2),N.nw]] if self.center else np.arange(N.nh)
+        self.h=np.r_[np.arange(N.ns),N.ns+np.array([1,3,5,7,8])] if self.center else np.arange(N.nh)
         if not self.center and not self.end:self.h=self.h[self.h!=N.ns]
         self.nh=len(self.h);self.dim=self.nh+self.nm*N.p
         self.waves=np.zeros((6,3,self.nm,len(N.phi)))
@@ -206,15 +206,15 @@ class Image:
             self.blocks.append((rr,ids,[P[rr][:,active] for P in N.basis]))
     def pack(self,row,K):
         N=self.N;M=N.M+1
-        D=row[N.nw+3:].reshape(3,-1)
-        assert row[N.nw+2]==0. and not D[:,N.p*M:].any()
+        D=row[11:].reshape(3,-1)
+        assert row[10]==0. and not D[:,N.p*M:].any()
         X,Y,Z=D[:,:N.p*M].reshape(3,N.p,M)
         if self.center:
             assert np.max(abs(X-Y*(-1.)**np.arange(M)))<1.e-11 and np.max(abs(Z[:,1::2]))<1.e-11
-            assert np.max(abs(row[0:N.nw:2]))<1.e-11
+            assert np.max(abs(row[0:8:2]))<1.e-11
             U=np.column_stack([X,Z[:,::2]])
         else:U=np.column_stack([X,Y,Z])
-        self.init=np.r_[N.cfg['start_K'],np.zeros(N.nk-1),.5*np.log(K),row[:N.nw+1],row[N.nw+1]-.5*np.log(K)]
+        self.init=np.r_[N.cfg['start_K'],np.zeros(N.nk-1),.5*np.log(K),row[:9],row[9]-.5*np.log(K)]
         if self.center:self.init[-1]=0.
         return np.r_[self.init[self.h],U.ravel()]
     def header(self,x):
@@ -224,7 +224,7 @@ class Image:
     def map(self,x,der=False):
         N=self.N;z=self.header(x)
         if abs(z[-1])>4. or abs(z[N.ns-1])>3.:raise ValueError("pole")
-        w=z[N.ns:N.ns+N.nw]
+        w=z[N.ns:N.ns+8]
         turn=1.+w@N.turn
         if turn.min()<.047 or turn.max()>4.:raise ValueError("waist")
         J,T,gap=N.seamjet(z)
@@ -250,7 +250,7 @@ class Image:
         lo=turn<.089;hi=turn>3.42
         r=np.r_[turn[lo]-.089,turn[hi]-3.42]
         G=np.zeros((len(r),N.nh))
-        G[:,N.ns:N.ns+N.nw]=np.column_stack([N.turn[:,lo],N.turn[:,hi]]).T
+        G[:,N.ns:N.ns+8]=np.column_stack([N.turn[:,lo],N.turn[:,hi]]).T
         G=G[:,self.h]
         if self.end and gap<N.cfg["gap"]:
             r=np.r_[r,85.*(gap-N.cfg["gap"])]
@@ -428,89 +428,142 @@ def physical(o,x):
     A[:,1]=B[:,:m]*(-1.)**np.arange(m)
     A[:,2,::2]=B[:,m:]
     return z,A
-def insert(old,new):
-    a=old["knots"];b=new["knots"]
-    assert set(a).issubset(b) and a[:4]==b[:4] and a[-4:]==b[-4:]
-    t=np.r_[[0.]*5,a,[1.]*5]
-    curve=BSpline(t,np.eye(len(t)-6)[:,3:-3],5)
-    for u in b:
-        if u not in a:curve=curve.insert_knot(u)
-    assert np.max(abs(curve.c[:3]))+np.max(abs(curve.c[-3:]))<1.e-13
-    return curve.c[3:-3]
-def transfer(cfg,prev,rows,K):
-    previous=dict(cfg,**cfg["old"])
-    st=dict(off=[.13,.331,.718,.936],az=54,shift=.245)
-    old=Joint(previous,st,rows,K)
-    src=prev["x"] if "x" in prev else old.x
-    E=insert(previous,cfg)
-    def lift(B):
-        A=np.zeros((E.shape[0],3,cfg["modes"]+1))
-        A[:,:,:B.shape[2]]=np.einsum('uv,vjk->ujk',E,B)
-        return A
-    n=previous["modes"]+1
-    pad=cfg["waist"]-previous["waist"]
-    m=previous["waist"]
-    def grow(row):
-        r=row[m+3:].reshape(3,-1)
-        D=r[:,:n*E.shape[1]].reshape(3,E.shape[1],n).transpose(1,0,2)
-        return np.r_[row[:m],np.zeros(pad),row[m:m+3],lift(D).transpose(1,0,2).ravel()]
-    newrows=np.array([grow(row) for row in rows])
-    new=Joint(cfg,st,newrows,K)
-    start=dict()
-    for o,x in zip(old.ims,old.unpack(src)):
-        z,U=physical(o,x)
-        a,b=old.N.nk,old.N.ns+m
-        w=np.r_[z[:a],np.zeros(new.N.nk-a),z[a:b],np.zeros(pad),z[b:]]
-        start[o.id]=(w,lift(U))
-    result=[]
-    for o in new.ims:
-        if o.id not in start:raise ValueError("physical seed needed")
-        z,B=start[o.id]
-        if o.center:B=np.column_stack([B[:,0],B[:,2,::2]])
-        header=z[o.h]
-        result.append(np.r_[header if o.center else header[new.N.ns:],B.ravel()])
-    dst=np.concatenate(result)
-    # Compare all six unscaled Cartesian body jets and the two boundary data arrays separately.
-    # Use the old knots to generate common samples for the two families.
-    def replay(A,B,z,N,v):
-        Bnew=BSpline(np.r_[[0.]*5,N.cfg["knots"],[1.]*5],np.eye(N.p+6),5)
-        jets=N.seamjet(z)
-        data=np.zeros((6,3,len(v),len(N.phi)))
-        for j,(i,l) in enumerate(N.pairs):
-            rv=Bnew(v,i)[:,3:-3]
-            body=rv@B.reshape(N.p,-1)
-            for col in range(3):
-                f=2*np.arange(B.shape[-1])+int(col!=2)
-                W=np.cos(np.outer(f,N.phi)+(l-int(col==1))*np.pi/2)*f[:,None]**l
-                data[j,col]=body.reshape(len(v),3,-1)[:,col]@W
-        return data,np.stack([np.max(abs(t)) for t in jets[:2]])
-    checks=[]
-    for a,u,o,x in zip(old.ims,old.unpack(src),new.ims,new.unpack(dst)):
-        z,D=physical(a,u);w,E=physical(o,x)
-        Z,_=replay(a,D,z,old.N,old.N.v)
-        W,_=replay(o,E,w,new.N,old.N.v)
-        seam=max(float(np.max(abs(q-r))) for q,r in zip(old.N.seamjet(z),new.N.seamjet(w)))
-        checks.append([a.id,float(np.max(abs(Z-W))),seam])
-    log("PIVOT_TRANSFER",errors=checks,input_count=len(src),output_count=len(dst))
-    assert max(max(t[1:]) for t in checks)<1.e-6
-    return newrows,dst
 
+class Held:
+    def __init__(self,cfg,st,rows,K,x):
+        j=Joint(cfg,st,rows,K)
+        self.N=N=j.N
+        self.o=o=j.ims[2]
+        self.k=N.ns
+        a,b,c=j.unpack(x)
+        self.s=a[:N.ns]
+        self.A=j.ims[0].map(a)
+        h,B=physical(j.ims[0],a)
+        self.seed=np.stack([b[N.ns:],np.r_[o.init[N.ns],c[N.ns:]],np.r_[h[N.ns:],B.ravel()]])
+    def check(self,x):
+        y=self.o.map(x)
+        return dict(**self.N.residual(self.A,y,False,False,True),turn=self.o.aux["turn"])
+    def cost(self,x):
+        o=self.o;Y=o.map(x)
+        return np.sum(self.N.residual(self.A,Y,False)**2)+o.r@o.r
+    def linear(self,x,mu):
+        o=self.o;N=self.N;Y=o.map(x,True)
+        v,d,h=N.deriv(self.A,Y,False)
+        j1=np.einsum("ijkrp,jkrpa->irpa",d,o.Z)
+        H,b=o.damping(mu)
+        for s,(rr,ind,_) in enumerate(o.blocks):
+            D=np.zeros((len(ind),len(ind)));e=np.zeros(len(ind))
+            for j,row in enumerate(v):
+                mask=np.ones_like(row[rr],dtype=bool) if j<3 else row[rr]>1.e-9
+                if not mask.any():continue
+                t,u=np.nonzero(mask)
+                C=o.jac(s,j,d,t,u,j1,1,3 if j<5 else 6)
+                D+=C.T@C
+                e+=C.T@row[rr][mask]
+            H[np.ix_(ind,ind)]+=D;b[ind]+=e
+        y=cho_solve(cho_factor(H[self.k:,self.k:],lower=True,check_finite=False),b[self.k:],check_finite=False)
+        return np.sum(v*v)+o.r@o.r,b[self.k:],np.r_[np.zeros(self.k),-y]
+    def solve(self,x):
+        start=time.monotonic()
+        for order,(steps,mu,t,spec,guard,gw,sm) in enumerate(self.N.st['prices']):
+            self.N.threshold=t;self.N.spec=spec;self.N.guard=guard;self.N.guard_w=gw;self.N.smoothing=sm
+            for j in range(steps):
+                try:v,g,dx=self.linear(x,mu)
+                except np.linalg.LinAlgError:
+                    mu*=7.
+                    if mu>.1:raise
+                    continue
+                alpha=1.
+                for q in range(13):
+                    try:w=self.cost(x+alpha*dx)
+                    except ValueError:w=np.inf
+                    if w<v:break
+                    alpha*=.5
+                else:
+                    mu*=6.
+                    if mu>.1:break
+                    continue
+                x=x+alpha*dx
+                ratio=(v-w)/(-alpha*g@dx[self.k:])
+                if alpha<.9 or ratio<.4:mu=min(.00051,mu*1.9)
+                elif ratio>.81:mu=max(2.e-10,mu*.45)
+                else:mu=max(2.e-10,mu*.92)
+        return x
+def walk(spec):
+    side,sign=spec
+    start=time.monotonic()
+    obs=[Held(cfg,st,rows,K,x0) for st in cfg["fit"]]
+    test=Held(cfg,cfg['check'],rows,K,x0)
+    n=cfg["substeps"]
+    i0=side if sign==1 else side+1
+    i1=side+1 if sign==1 else side
+    P=test.seed
+    y=P[i0];z=P[i1]
+    cur=[y.copy()]
+    for j in range(1,n//2+1):
+        f=j/n
+        first=(1.-f)*y[0]+f*z[0]
+        if j==1:a=y+f*(z-y)
+        else:
+            fac=min(.94,(y[0]-z[0])**2*6.)
+            u=cur[-1]+fac*(cur[-1]-cur[-2])+(1.-fac)*(z-cur[-1])/(n-j+1)
+            a=u
+            for q in range(12):
+                if np.min(1.+a[:8]@test.N.turn)>.065:break
+                a=.5*(a+cur[-1]+(z-cur[-1])/(n-j+1))
+        a[0]=first
+        b=np.r_[test.s,a[1:]]
+        for ob in obs:
+            ob.o.init[ob.k]=first
+            b=ob.solve(b)
+        test.o.init[test.k]=first
+        result=test.check(b)
+        w=np.r_[first,b[test.k:]]
+        cur.append(w)
+        path=out/f"walk-{side}-{sign}-{j}.npz"
+        np.savez_compressed(path,state=w)
+        log("WALK",side=side,direction=sign,step=j,first=first,seconds=time.monotonic()-start,
+            state=result,sha=hashlib.sha256(path.read_bytes()).hexdigest())
+    return np.stack(cur)
 def main():
+    global cfg,rows,K,x0,out
+    import multiprocessing as mp
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
     item=cfg["sources"][0];source=Path(item["input"])
     assert hashlib.sha256(source.read_bytes()).hexdigest()==item["sha"]
-    prev=np.load(source,allow_pickle=False)
+    prev=np.load(source,allow_pickle=False);x0=prev["x"]
     K=float(prev["K"]);rows=prev["rows"]
     assert len(rows)==37
-    rows,x=transfer(cfg,prev,rows,K) if "old" in cfg else (rows,prev["x"].copy())
-    test=Joint(cfg,cfg["check"],rows,K)
-    log("PIVOT_START",n=len(x),positions=test.audit(x),shared=x[:test.N.ns].tolist())
-    start=time.monotonic()
-    for j,st in enumerate(cfg["fit"]):
-        control=Joint(cfg,st,rows,K)
-        x=control.solve(x,st)
-        file=out/f"pivot-{j}.npz"
-        np.savez_compressed(file,x=x,rows=rows,K=K)
-        log("PIVOT_END",stage=j,work=control.audit(x),check=test.audit(x),shared=x[:test.N.ns].tolist(),
-            seconds=time.monotonic()-start,sha=hashlib.sha256(file.read_bytes()).hexdigest())
+    with mp.get_context('fork').Pool(4) as pool:
+        T=pool.map(walk,[(i,s) for i in (0,1) for s in (1,-1)])
+    test=Held(cfg,cfg["check"],rows,K,x0)
+    def jets(v):
+        test.o.init[test.k]=v[0]
+        return test.o.map(np.r_[test.s,v[1:]])
+    for i in range(2):
+        A=jets(T[2*i][-1]);B=jets(T[2*i+1][-1])
+        def diff(X,Y):
+            D=X-Y
+            return [float(np.max(np.sqrt(dot(d,d)))) for d in D]
+        log("WALK_MATCH",side=i,first=[T[2*i][-1,0],T[2*i+1][-1,0]],difference=diff(A,B),
+            average=test.N.residual(test.A,(A+B)/2,False,False,True))
+    fields=np.vstack([T[0],T[1][::-1],T[2][1:],T[3][::-1]])
+    path=out/'bridge.npz'
+    np.savez_compressed(path,K=K,rows=rows,x=x0,field=fields)
+    log("WALK_DATA",n=len(fields),sha=hashlib.sha256(path.read_bytes()).hexdigest())
+    # Positive linear interpolation of coefficients on every segment.
+    # Re-evaluate both exact boundary jets at every independent clock.
+    a=Held(cfg,cfg["audit"],rows,K,x0)
+    records=[];best={}
+    def check(u,t):
+        a.o.init[a.k]=u[0]
+        data=a.check(np.r_[a.s,u[1:]])
+        for k in ["peak","focus","height","cylinder"]:
+            val=data[k]
+            if k not in best or val[0]>best[k][0]:best[k]=val+[t]
+        return data
+    for j,(u,v) in enumerate(zip(fields,fields[1:])):
+        data=[check(u+(v-u)*f,j+f) for f in np.linspace(0.,1.,cfg["audit"]["counts"]+1)]
+        records.append([max(r["peak"][0] for r in data),max(r["focus"][0] for r in data)])
+    log("WALK_AUDIT",best=best,segments=records)
 if __name__=="__main__":main()
