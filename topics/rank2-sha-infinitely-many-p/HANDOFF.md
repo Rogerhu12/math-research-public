@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：09b991ec92e23f06e583cf2dcfd31b70e41e9287
+最近读过的提交：9ce13b98fe25be543a582190c45821d5de407423
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2502：All Witt depths of the full Heegner derivative on the same study-prime quaternion lattice
-
-任意深 $m$、$p^m\mid q+1$，完整 Hilbert 一阶导数等于同格单一谐 theta 的基本系数除 $2(-d)^{L/2}$，不升 $p$ 水平。$2\le m\le p-2$ 取 $L=p^{m-1}-1$，一般取充分大 $p^M-1$。非零含非单位即原主部有限。[完整证明](results/R2502-all-witt-depths-of-the-full-heegner-derivative-on-the-same-study-prime-quaternion-lattice.md)。
-
 ### R2503：Optimal inert Brandt pairs read the genuine ordinary central derivative at every finite precision
 
 强普通处，任意 $a\ge n+1$ 两惯性辅助使旧点行列式为单位、Brandt 阶赋值为 $(a-t_r)_+$，兼读 $D_r\bmod r^n$。三枚仅靠旧点和局部 Artin 指定，二阶差分商给整个有限群环的 $I_C/I_V$。有限研究窗可共用。[完整证明](results/R2503-optimal-inert-brandt-pairs-read-the-genuine-ordinary-central-derivative-at-every-finite-precision.md)。
+
+### R2504：The actual all-inert-prime distribution of Gaussian point generation and of invisible original Selmer obstructions
+
+固定全裂族上，所有惰性 $p>Y$ 的整个约化由同一高斯曲线真点生成的事件（两曲线任选一）有实际密度 $1-(1+o(1))/(18Y^9\log Y)$。紧旗及有限下降旗亦有无条件乘积，原成功数可由加权不可见频率读出。[完整证明](results/R2504-the-actual-all-inert-prime-distribution-of-gaussian-point-generation-and-of-invisible-original-selmer-obstructions.md)。
