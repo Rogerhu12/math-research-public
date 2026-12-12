@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2425（An unsquared integral toric ideal and lossless moments at all regular angular conductors）**。任意正则环类 $r$ 群商上，未平方真整数环类元生成的理想恰为通常单槽 Selmer 复形的 Pfaffian 理想乘其逆标号像。在任意精度临时增加高阶可逆辅助，用旧局部环的幂零过滤消除平方根歧义。原主部无限时所有正则 $q$ 的 $B_2(q)$ 被 $q-1$ 的完整 $r$ 部分整除。有限时存在且仅此时存在正则 $q$ 使该整除失败。[完整证明](results/R2425-an-unsquared-integral-toric-ideal-and-lossless-moments-at-all-regular-angular-conductors.md)。
+
 - **R2424（An unconditional density-one lower scale for the first active prime and for two simultaneous CM rows）**。对 $X<p\le2X$、$1\le H\le\log X$，允许真实活动辅助 $\ell\le Hp$ 的研究 $p$ 数量及允许全活动双行分裂 $\ell\le Hp^2$ 的 $p$ 数量均 $\ll_E HX/\log^2X$。两个上界筛的奇异因子均平均有界，后一判别式统一为 $-3b^2$。[完整证明](results/R2424-an-unconditional-density-one-lower-scale-for-the-first-active-prime-and-for-two-simultaneous-cm-rows.md)。
 
 - **R2423（The entire reduced primary group on all rectangles of a deep optimal tame pencil）**。深双标记全最优塔中 $C_{r^j}\times C_{r^i}$、$j\le i$ 的反射域，旧长度增 $i+j$，各 $1\le a\le j$ 新增 $s(r-1)r^{a-1}$ 枚长度 $i+j-2a+1$ 的因子，$\mathrm{res}\,P_0=r^{i+j}P$，残余维数 $sr^j$。横向循环子群上残余群自由，原类是任意深全范数。[完整证明](results/R2423-the-entire-reduced-primary-group-on-all-rectangles-of-a-deep-optimal-tame-pencil.md)。
