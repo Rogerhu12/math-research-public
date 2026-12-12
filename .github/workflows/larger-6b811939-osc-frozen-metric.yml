@@ -1,21 +1,23 @@
-name: Enclose every signed Jacobi integral before the time supremum on the physical registered waist
+name: Fit finite quadratic combinations of low-strain physical position directions on the complete fixed sphere
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
-    paths: [.github/workflows/larger-6b811939-osc-frozen-metric.yml]
+    paths: ['.github/workflows/larger-6b811939-osc-frozen-metric.yml']
 permissions:
   contents: read
   actions: read
 jobs:
-  waist:
-    runs-on: ubuntu-latest
-    timeout-minutes: 120
+  polar:
     strategy:
       fail-fast: false
       matrix:
-        slab: [0,1,2]
+        section: [0,1,2,3]
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
     env:
-      SECTION: ${{ matrix.slab }}
+      SECTION: ${{ matrix.section }}
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -35,177 +37,152 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: spline-signed-common
-          run-id: 48887082895
+          name: new-fit-input
+          run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - name: Enclose the two material speeds and the Gauss curvature of a fixed-metric waist continuation
+      - uses: actions/download-artifact@v4
+        with:
+          name: minimax-whole-sphere-${{ matrix.section }}
+          run-id: 48925013981
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/minstate
+      - name: Build and test finite three-dimensional near-kernel bends on the physical sphere
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
-          old=0bcfb25d7ceb140a811cb9ac9b8d0cba7d3f8b5e
-          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$old"
-          git -C "$RUNNER_TEMP/readout-repo" show "$old":.github/workflows/larger-6b811939-spatial-four-fans-1661.yml > waist.yml
-          python - <<'RESTORE'
-          from pathlib import Path
-          s=Path('waist.yml').read_text()
-          for n,tag in [('fixed_local.py','PREVIOUS_FIXED'),('waist.py','WAIST_WORD')]:
-              text=s.split("          cat > "+n+" <<'"+tag+"'\n",1)[1].split('          '+tag+'\n',1)[0]
-              text=''.join(x[10:] if x.startswith(' '*10) else x for x in text.splitlines(keepends=True))
-              if n=='waist.py':
-                  a=text.index('    arr=np.array([[rounded(pc[i,j])')
-                  b=text.index('    return arr,den',a)+len('    return arr,den')
-                  text=text[:a]+'    return pc,dc'+text[b:]
-              Path(n).write_text(text)
-          RESTORE
-          cat > index_native.py <<'WAISTLAW'
-          """Certify the registered waist Jacobi integral by clearing its actual homogeneous denominator."""
-          import os,math,json,hashlib
+          cp "$RUNNER_TEMP/minstate/minimax.py" .
+          cat > quadratic.py <<'QUADRATIC'
+          """Fit and test finite quadratic combinations of low-strain ambient position directions."""
+          import os,json,hashlib,inspect
           from pathlib import Path
           import numpy as np
-          from flint import arb,ctx
-          import waist as W
-          import fixed_local as S
-          ctx.prec=320
-          def up(a):return float(a.upper())*(1+1e-12) + 1e-36 if a>0 else float(a.upper())+1e-12*(1+abs(float(a.upper())))
-          def low(a):return float(a.lower())-1e-12*(1+abs(float(a.lower())))
-          def exact(v):return W.ax(float(v))
-          def conv(a):
-              v=float(a.mid());assert abs(a-exact(v))<arb('3e-16')*abs(a)+arb('1e-46')
-              return v
-          def arr(a):return np.array([[conv(a[i,j]) for j in range(a.ncols())] for i in range(a.nrows())])
-          def centers(q,n):
-              v=[arb.pi()*j/(2*n) for j in range(4*n)]
-              return [np.array([conv(z.cos()) for z in v]),np.array([conv(z.sin()) for z in v])]
-          def initboxes(P,m):
-              n=len(P[0]);out=[];ii=np.arange(n);zero=arb(0)
-              for j in range(m):
-                  x=(arb.pi()*j/(2*m)).union(arb.pi()*(j+1)/(2*m))
-                  a=[x*k for k in range(n)];c=[z.cos() for z in a];s=[z.sin() for z in a]
-                  v=[sum((p*w for p,w in zip(row,s if W.SIN[i] else c)),zero) for i,row in enumerate(P)]
-                  A,B,C,D,E,G,H=v
-                  Aq=sum((-k*p*s[k] for k,p in enumerate(P[0])),zero)
-                  speed=(B*B+C*C).sqrt();assert speed>0
-                  V=(B*E-C*D)*(B*H-C*G);I=V/speed**3
-                  energy=Aq*Aq/speed
-                  out.append([low(speed),up(speed),low(I),up(I),up(abs(2*A*Aq)),up(abs(I)),low(energy-I),up(energy-I)])
-              return np.array(out)
-          def prod(A,B):
-              a,e=A;b,f=B;v=a*b
-              er=(abs(a)*f+abs(b)*e+e*f+4e-16*abs(v)+1e-40)*(1+1e-13)
-              return v,er
-          def minus(A,B,sgn=-1):
-              a,e=A;b,f=B;v=a+sgn*b
-              return v,(e+f+4e-16*(abs(a)+abs(b))+1e-40)*(1+1e-13)
-          def formula(P):
-              _,B,C,D,E,G,H=P
-              V=prod(minus(prod(B,E),prod(C,D)),minus(prod(B,H),prod(C,G)))
-              v=minus(prod(B,B),prod(C,C),1);Q=prod(v,v)
-              return V,Q
-          def integral_weights():
-              from fractions import Fraction as F
-              out=[]
-              for k in range(-2,4):
-                  p=[F(1)]
-                  for j in range(-2,4):
-                      if j==k:continue
-                      a=[F(0)]*(len(p)+1)
-                      for h,v in enumerate(p):
-                          a[h]-=j*v/(k-j);a[h+1]+=v/(k-j)
-                      p=a
-                  out.append(sum(v/(i+1) for i,v in enumerate(p)))
-              assert sum(out)==1
-              return np.array(list(map(float,out)))
-          def lag_weights():
-              rr=[]
-              for k in range(32):
-                  x=(arb(k)/32).union(arb(k+1)/32);row=[]
-                  for u in range(-2,4):
-                      a=arb(1)
-                      for v in range(-2,4):
-                          if v!=u:a*=(x-v)/(u-v)
-                      row.append(up(abs(a)))
-                  rr.append(row)
-              return np.asarray(rr)
-          def run(part):
-              nt,nq=1536,3072;deg=137;nm=58
-              P,D=W.coefficients(part);Z=arr(P).reshape((deg+1,7,nm));den=arr(D).ravel()
-              old=W.old(0)[0];extra=W.projected(S.L0,S.zinit[None],S.d,S.k)[0]
-              initial=np.array([W.aq(x+y) for x,y in zip(old,extra)],dtype=object).reshape(7,nm)
-              init=np.asarray([[conv(x) for x in row] for row in initial])
-              I=initboxes(initial,nq);assert I[:,0].min()>0.
-              # One time-cosine table and the two true longitude trigonometric tables.
-              cs=centers(0,nt)[0];T=cs[np.outer(2*np.arange(nt+1),np.arange(deg+1))%(4*nt)]
-              co,si=centers(0,nq)
-              v=T@den;dmin=v.min()-math.pi/(2*nt)*np.dot(np.arange(len(den)),abs(den))*(1+1e-10)-2e-12*(1+abs(den).sum())
-              assert dmin>0
-              H=(T@Z.reshape(deg+1,-1)).reshape(nt+1,7,nm);mass=abs(Z).sum(axis=(0,2))*(1+1e-10)+1e-35
-              e=5.1e-14*mass+1e-37;m0=abs(init).sum(1)*(1+1e-10)+1e-38;e0=2.1e-14*m0+1e-38
-              grid=np.zeros(nq+1);sg=np.zeros((nt+1,nq+1));se=np.zeros(nq+1)
-              for j in range(0,nq+1,96):
-                  ix=np.arange(j,min(j+96,nq+1));ang=np.outer(np.arange(nm),ix)%(4*nq)
-                  V=[];F=[]
-                  for a in range(7):
-                      b=(si if W.SIN[a] else co)[ang];V.append((H[:,a,:]@b,e[a]));F.append((init[a]@b,e0[a]))
-                  A,B=formula(V);C,G=formula(F)
-                  k,ek=minus(prod(A,G),prod(C,B))
-                  grid[ix]=(abs(k)+ek).max(axis=0)*(1+1e-12)+1e-38
-                  sg[:,ix]=k;se[ix]=np.broadcast_to(ek,k.shape).max(axis=0)*(1+1e-12)+1e-38
-              time_factor=up(1/(arb(4*deg)*arb.pi()/(2*nt)).cos())
-              qdegree=8*57;h=math.pi/(2*nq);qfactor=up(1/(arb(qdegree)*arb.pi()/(4*nq)).cos())
-              global_bound=(time_factor*qfactor*grid.max())*(1+1e-10)+1e-37
-              remainder=9/720*(qdegree*h)**6*global_bound*(1+1e-10)+1e-37
-              # Equispaced six-point interpolation on each angle interval. Reflection across
-              # either end is valid for the scalar cleared polynomial.
-              idx=np.arange(nq)[:,None]+np.arange(-2,4)[None];idx=abs(idx);idx=np.minimum(idx,2*nq-idx)
-              cells=([time_factor*grid[idx]@ww for ww in lag_weights()])
-              N=np.max(cells,axis=0)*(1+1e-10)+remainder
-              delta=7.4008491e-9;df=7.401e-9
-              raw=N/((dmin*(1-1e-11))**4*(1-delta)**2*I[:,0]**8)
-              unsigned=float(np.mean(raw*I[:,1]))*(1+1e-10)+1e-36
-              # Signed quadrature for the finite time polynomial.  Its longitude
-              # weight 1/v0^7 is frozen. The discarded factor (v0/vt)^4 is within
-              # 2.1 delta of one by R2259.
-              wl=(1/I[:,1]**7)*(1-1e-12);wh=(1/I[:,0]**7)*(1+1e-12)
-              wm=(wl+wh)*.5;wr=(wh-wl)*.5+1e-13*wh
-              mu=integral_weights();coef=np.zeros(nq+1)
-              for j,muw in enumerate(mu):np.add.at(coef,idx[:,j],wm*muw/nq)
-              # Bound the absolute dot-product roundoff and the six integrated
-              # Lagrange weights; the node error bound already includes all
-              # homogeneous tensor arithmetic.
-              en=abs(coef)@se+1e-10*(np.abs(coef)@grid+np.mean(wh)*global_bound)+1e-36
-              mgrid=float(np.max(abs(sg@coef)))+en
-              angular_error=float(np.mean(wr*N+wh*remainder))*(1+1e-10)+1e-36
-              mpeak=(time_factor*mgrid+angular_error)*(1+1e-10)+1e-35
-              ratio_correction=2.1*delta*float(np.mean(N*wh))*(1+1e-10)+1e-35
-              E=(mpeak+ratio_correction)/(dmin*(1-1e-11))**4*(1+1e-10)+1e-35
-              L=float(np.mean(I[:,1]))*(1+1e-10)
-              phase=df*(2*np.pi*L)/(8*min(I[:,0]))*(1+1e-10)
-              movewt=9.15*L*(7.85e-11+np.max(I[:,4])*phase)
-              w=(1+df)*E+df*np.mean(I[:,5])*(1+1e-10)+movewt
-              ilo=float(np.mean(I[:,2]))-1e-10*(1+max(abs(I[:,2])));ihi=float(np.mean(I[:,3]))+1e-10*(1+max(abs(I[:,3])))
-              if ilo>0:im=ilo
-              elif ihi<0:im=-ihi
-              else:im=0
-              eta=(w*(1+1e-10)+1e-35)/max(im,1e-30)
-              if eta<1:
-                  lo=min(1/math.sqrt(1+delta),math.sqrt(1-eta))*(1-1e-11)
-                  hi=max(1/math.sqrt(1-delta),math.sqrt(1+eta))*(1+1e-11)
-                  reach=.3308*lo**2/hi
-              else:lo=0;hi=1e100;reach=0
-              idx=[2*math.pi*float(np.mean(I[:,6]))-1e-8,2*math.pi*float(np.mean(I[:,7]))+1e-8]
-              report=dict(part=part,nt=nt,nq=nq,den_lower=float(dmin),coefficient_masses=mass.tolist(),
-                  numerator_max=global_bound,quadrature_remainder=remainder,local_max=float(raw.max()),integral_abs_error=E,
-                  unsigned_average=unsigned,signed_grid=mgrid,longitude_weight_error=angular_error,signed_time_peak=mpeak,registered_weight_allowance=float(movewt),phase_bound=phase,I0_average=[ilo,ihi],Lpp=idx,ratio_error=float(eta),
-                  affine_singular=[lo,hi],reach_lower=reach,pass_full_radius=bool(reach>.330655),pass_old_radius=bool(reach>.330795))
-              f=Path('signed-index-native-%d.json'%part);f.write_text(json.dumps(report)+'\n')
-              print('SIGNED_WAIST_INDEX_NATIVE',json.dumps(report),hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
-          if __name__=='__main__':run(int(os.environ['SECTION']))
-          WAISTLAW
-          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3
-          python -u index_native.py
+          from scipy.linalg import cho_solve_banded
+          from scipy.optimize import minimize
+          import minimax as M
+          def metric(a,b):
+              p=np.sum(a[0]*b[0],axis=-1);h=np.sum(a[1]*b[1],axis=-1)
+              s=(np.sum(a[0]*b[1],axis=-1)+np.sum(b[0]*a[1],axis=-1))/np.sqrt(2.)
+              return np.stack((p,s,h),axis=-1)
+          def rootgrad(C,B,Br,H,Hq,coords,v,c,d):
+              va=[];ua=[]
+              for k in range(3):
+                  ix=coords==k
+                  q=(B@C[:,ix])@Hq[:,ix].T;r=(Br@C[:,ix])@H[:,ix].T
+                  va.append(q/v);ua.append((r-c*q)/d)
+              return np.stack(va,axis=-1),np.stack(ua,axis=-1)
+          def fit(ref,prev,x,q,n,m):
+              A,Ar,R=M.matrices(prev,ref,q,m);A=A.astype('f');Ar=Ar.astype('f')
+              B,Br,_=M.basis(x,n);_,p,b,h,U,T,c,d,v=M.gram(prev,ref)
+              h0,(H,Hq,_)=M.harmonic(q,m);nm=len(h0)
+              # The strain is computed using the actual 3D Gram. P only chooses a smooth
+              # inner product to search the same real Cartesian coefficient space.
+              freq=np.r_[2*np.arange(m)+1,2*np.arange(m)+1,2*np.arange(m+1)]
+              scale=1+freq**2;Z1=Br.T@Br;Z0=B.T@B
+              def P(z):return Z1@z+(Z0@z)*scale
+              make=inspect.getsource(M.assemble).replace('(1e-11,1e-10,1e-9)','(1e-14,1e-13,1e-12,1e-11)')
+              env=M.__dict__.copy();exec(make,env);chol,sc,ridge=env['assemble'](A,Ar,B,Br)
+              def solve(rhs):
+                  return cho_solve_banded((chol,True),(rhs*sc).ravel(),check_finite=False).reshape(sc.shape)*sc
+              def inner(a,b):return np.einsum('aij,bij->ab',a,b,optimize=True)
+              def ortho(z):
+                  from scipy.linalg import solve_triangular
+                  a=np.array([np.r_[(Br@y).ravel(),((B@y)*np.sqrt(scale)).ravel()] for y in z])
+                  _,R0=np.linalg.qr(a.T,mode='reduced')
+                  return solve_triangular(R0.T,z.reshape(len(z),-1),lower=True,check_finite=False).reshape(z.shape)
+              rng=np.random.default_rng(1934701);V=ortho(rng.normal(size=(12,n,nm)))
+              for it in range(7):
+                  # Rescale every column before orthogonalization to control the dynamic range.
+                  Y=np.array([solve(P(y)) for y in V]);Y/=np.linalg.norm(Y,axis=(1,2))[:,None,None]
+                  V=ortho(Y)
+              linear=np.array([M.apply(y,A,Ar,B,Br) for y in V]);g=(linear.reshape(len(V),-1)@linear.reshape(len(V),-1).T)
+              _,vec=np.linalg.eigh((g+g.T)*.5);Z=np.einsum('ab,bij->aij',vec.T[:6],V,optimize=True)
+              grads=[];ratios=[];loc=[]
+              for k,y in enumerate(Z):
+                  gr=rootgrad(y,B,Br,H,Hq,h0,v,c,d);ss=np.sqrt(np.sum(gr[0]**2+gr[1]**2,axis=-1));a=ss.max()
+                  Z[k]/=a;gr=tuple(o/a for o in gr);grads.append(gr)
+                  lin=M.apply(Z[k],A,Ar,B,Br);ratios.append([float(M.peak(lin)),float(np.linalg.norm(lin)/np.linalg.norm(ss/a))])
+                  i,j=np.unravel_index(ss.argmax(),ss.shape);loc.append([float(x[i]),float(q[j])])
+              MZ=np.array([P(y) for y in Z]);IZ=np.array([solve(y) for y in MZ]);g=inner(MZ,IZ)
+              def tangent(E):
+                  y=solve(-M.adjoint(E,A,Ar,B,Br));w=np.linalg.solve((g+g.T)/2,np.einsum('aij,ij->a',MZ,y))
+                  return y-np.einsum('a,aij->ij',w,IZ)
+              # Keep the six selected displacement coefficients when removing the linearly
+              # correctable part of each genuine quadratic tensor.
+              ii,jj=np.triu_indices(len(Z));ls=[R]+[M.apply(y,A,Ar,B,Br)*np.sqrt(1e9) for y in Z]
+              ls.extend(metric(grads[i],grads[j])*(1 if i==j else 2) for i,j in zip(ii,jj))
+              C=np.array([tangent(a) for a in ls])
+              E=np.array([a+M.apply(y,A,Ar,B,Br) for a,y in zip(ls,C)]);del ls
+              def mon(a):
+                  return np.r_[1.,a,a[ii]*a[jj]]
+              def monjac(a):
+                  t=np.zeros((len(E),len(a)));t[1:1+len(a)]=np.eye(len(a))
+                  for k,(i,j) in enumerate(zip(ii,jj),1+len(a)):t[k,i]+=a[j];t[k,j]+=a[i]
+                  return t
+              tot=E.shape[1]*E.shape[2];F=E.reshape(len(E),tot,3)
+              # Fix one training set using the largest uncorrected residual together
+              # with a reproducible uniform sample; include the nearest shoulder core.
+              score=np.linalg.norm(F[0],axis=1)
+              nsel=min(tot,3200);pick=np.unique(np.r_[np.argsort(-score)[:nsel],rng.choice(tot,nsel,replace=False)])
+              G=F[:,pick].reshape(len(E),-1);hist=[];candidates=[np.zeros(len(Z))]
+              for start in [np.zeros(len(Z)),rng.uniform(-.25,.25,len(Z)),rng.uniform(-1.,1.,len(Z)),rng.uniform(-2.,2.,len(Z))]:
+                  a=start
+                  for pp in (4,10):
+                      def fun(a):
+                          X=(mon(a)@G).reshape(-1,3);norm=np.sqrt(np.sum(X*X,axis=1)+1e-30)
+                          vmax=max(float(norm.max()),1e-10);s=norm/vmax;y=s**(pp-2)
+                          av=np.mean(s**pp);value=vmax*av**(1/pp)
+                          adj=(y[:,None]*X)*(av**(1/pp-1)/(len(norm)*vmax))
+                          return value,monjac(a).T@(G@adj.ravel())
+                      out=minimize(fun,a,jac=True,method='L-BFGS-B',bounds=[(-6.,6.)]*len(Z),
+                                   options=dict(maxiter=80,ftol=1e-12,gtol=2e-9))
+                      a=out.x
+                  candidates.append(a)
+              best=None
+              for a in candidates:
+                  M0=mon(a);pred=np.tensordot(M0,E,axes=(0,0));y=np.tensordot(M0,C,axes=(0,0))*1e-9+np.tensordot(a,Z,axes=(0,0))*np.sqrt(1e-9)
+                  gr=rootgrad(y,B,Br,H,Hq,h0,v,c,d)
+                  actual=R+1e9*M.apply(y,A,Ar,B,Br)+1e9*metric(gr,gr)
+                  pk=float(M.peak(actual));hist.append(dict(a=a.tolist(),reduced=float(M.peak(pred)),actual_train_ppb=pk,
+                      physical_gradient=float(np.max(np.sqrt(np.sum(gr[0]**2+gr[1]**2,axis=-1))))))
+                  if best is None or pk<best[0]:best=(pk,y.copy(),len(hist)-1)
+              return best[1].T,dict(ridge=ridge,strain_over_gradient=ratios,locations=loc,trials=hist,selected=best[2])
+          def main():
+              root=Path(os.environ['RUNNER_TEMP']);part=int(os.environ['SECTION'])
+              zz=np.load(root/'minstate'/('minimax-whole-%d-3.npz'%part));P=zz['c'];N=int(zz['n']);M0=int(zz['m']);t=float(zz['time'])
+              L,cur,_,_=M.V.geometry();f0=M.FullSurface(L,cur,0.);ft=M.FullSurface(L,cur,t);base=M.Anchored(f0,ft,M.affine(L,cur,t))
+              def prior(x,q):return base.grid(x,q)+M.displacement(x,q,P,N,M0)
+              book=[]
+              for lev,(n,m) in enumerate([(45,13),(73,20),(105,28)]):
+                  x=M.nodes(n,3,.417,.0003);q=np.linspace(0,np.pi/2,3*m+23);ref=M.row_grid(f0,x,q);prev=prior(x,q)
+                  y,info=fit(ref,prev,x,q,n,m)
+                  xx=np.unique(np.r_[M.nodes(501,3,.633,.0001),M.nodes(n,3,.583,.0001)]);qq=np.pi/2*np.r_[0,(np.arange(312)+.387)/312,1.]
+                  rows={a:dict(whole=0.,core=0.,cap=0.,waist=0.,physical_l2=0.,curvature=0.,peak=None) for a in (0.,.25,.5,1.)}
+                  for i in range(0,len(xx),27):
+                      xh=xx[i:i+27];r=M.row_grid(f0,xh,qq);p=prior(xh,qq);dy=M.displacement(xh,qq,y,n,m)
+                      for a,row in rows.items():
+                          z=p+a*dy;err=M.gram(z,r)[0]*1e9
+                          if row['whole']<err.max():
+                              j,k=np.unravel_index(err.argmax(),err.shape);row['whole']=float(err[j,k]);row['peak']=[float(xh[j]),float(qq[k])]
+                          for tag,ix in [('core',(xh>.15)&(xh<3.1)),('cap',xh>=M.S.X),('waist',xh<=.04)]:
+                              if ix.any():row[tag]=max(row[tag],float(err[ix].max()))
+                          row['physical_l2']=max(row['physical_l2'],float(np.linalg.norm(a*dy[:,:,0],axis=-1).max()))
+                          row['curvature']=max(row['curvature'],M.stats(z,r)['curvature'])
+                  record=dict(t=t,level=lev,n=n,m=m,search=info,held=rows);book.append(record)
+                  np.savez_compressed(root/('physical-quadratic-%d-%d.npz'%(part,lev)),c=y,n=n,m=m,time=t)
+                  path=root/('physical-quadratic-%d.json'%part);path.write_text(json.dumps(book,separators=(',',':'))+'\n')
+                  print('TRUE_QUADRATIC_MODE',json.dumps(record),hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)
+          main()
+          QUADRATIC
+          python -m py_compile quadratic.py
+          python -m pip install --quiet --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python -u quadratic.py
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: signed-index-native-${{ matrix.slab }}
-          path: ${{ runner.temp }}/data/signed-index-native-*.json
+          name: physical-quadratic-bends-${{ matrix.section }}
+          path: |
+            ${{ runner.temp }}/physical-quadratic-*.npz
+            ${{ runner.temp }}/physical-quadratic-*.json
+            ${{ runner.temp }}/data/quadratic.py
+          retention-days: 30
