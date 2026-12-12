@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2713：All moving variables and all old translates in the exact CM Hecke series of the angular table
-
-三曲线角表的全部旧平移在每个 $m\equiv1\bmod720$ 有整变量 Hecke 等式。保留二元实参的范数 $m$ 求和除十二恰为 $\sum_{N\mathfrak a=m}\psi_B(\mathfrak a)T_h(\psi_B(\mathfrak a)z)$。正次齐次矩是同一 $\psi_B^{k+1}$ 在固定级别的系数。任一大分裂 $p$ 限制到两坐标均为单位并按比值推前后，整级数为原角测度乘同一普通稳定形式，含所有 $p$ 倍指标。[完整证明](results/R2713-all-moving-variables-and-all-old-translates-in-the-exact-cm-hecke-series-of-the-angular-table.md)。
-
 ### R2714：Independent integer values of the original modular symbols at the same rational marks in every minus-one progression
 
 固定模形式的同余周期像稳定为非零整格。每个 $-1$ 进度均能选同一批 $1/(L_*\ell_i)$，对真整模符号独立切换有限菜单，指定幂级 Kummer 指数和 Poincaré Frobenius 可同时固定。原始张量在真圆分单位格有自然整提升，任意多个对角块可统一为 $2C$ 的单位块。任意预先固定的有限有理标记都可被另一个 $-1$ 进度全部杀掉。尚未排除其余项抵消。[完整证明](results/R2714-independent-integer-values-of-the-original-modular-symbols-at-the-same-rational-marks-in-every-minus-one-progression.md)。
+
+### R2715：The exact logarithmic power in the mean height of the original angular values on every exterior progression
+
+一切固定外部进数用同一个 $\beta=(2+\sqrt3)/6$，原高度均值介于常数倍 $X/\log^{1-\beta}X$ 与 $X(\log\log X)^\beta/\log^{1-\beta}X$ 之间。强制活跃补槽阶六，含仅有 $F_2$ 的情形，在固定 $A\ell$ 壳用惯性障碍和二素差同时实现实际赋值。[完整证明](results/R2715-the-exact-logarithmic-power-in-the-mean-height-of-the-original-angular-values-on-every-exterior-progression.md)。
