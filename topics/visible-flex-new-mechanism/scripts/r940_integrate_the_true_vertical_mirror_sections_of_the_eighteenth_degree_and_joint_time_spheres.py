@@ -462,6 +462,12 @@ def sampled_integrals(options, root, out, cfg, raw):
         angular_weight*=np.pi/(6*az)
         fit=env['Sheet'](cfg,raw,grid,dict(sites=radial,off=off,az=az))
         N=fit.N
+        if spec.get('area_registered_triples'):
+            import r940_register_the_true_degree_eighteen_spheres_by_area_and_price_all_equal_density_triples as registration
+            registration.run(fit,raw,spec['area_registered_triples'],out,level)
+            del fit,N
+            gc.collect()
+            continue
         if not spec.get('intrinsic_focal_mass'):
             area_weight=radial_weight[:,None]*angular_weight[None,:]*(N.L*N.C*(1-N.v[:,None]))
         if spec.get('intrinsic_focal_mass'):
