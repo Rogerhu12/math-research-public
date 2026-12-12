@@ -57,3 +57,5 @@
 - [R2326](results/R2326-both-complements-of-a-full-shoulder-annulus-on-three-fixed-initial-spheres.md) 同一环带外的两补集在 R2246 第 3 初面早期两钟测得 .015324 和 .012262 ppb，扣除理想有号修正才成立。
 
 - [R2330](results/R2330-ordering-all-positive-components-by-a-shifted-support-plane-and-an-interior-ball.md) 只用加权支撑、厚度和 |z|<2.27，便可为任意剩余正曲率分量并找非临界支撑方向，允许不同凹凸符号。
+
+- [R2363](results/R2363-the-actual-affine-core-keeps-both-asymptotic-lines-and-pays-two-strictly-positive-loads.md) 最宽实物仿射压缩核精确保留两渐近线，有显式双正能量和法高的全时界。
