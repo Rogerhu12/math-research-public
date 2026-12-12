@@ -30,11 +30,9 @@
 
 ## B global　完整闭球的材料与补面
 
-[原T18强管及全时共面积、共腰长的新物](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md#a-stronger-signed-tube-and-an-entire-sphere-with-exactly-constant-area-and-waist-length)。原球41.33亿正叶封内.30075、外.302；新物管>.30047、同刻双签>.30021D₀、去标>1.8×10⁻⁷、静张量<.00948。原JT54与T18的面积分别排任注册≤9.09649与14.56712 ppm。
+[T18原物及共面积、共腰长闭球](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md#a-stronger-signed-tube-and-an-entire-sphere-with-exactly-constant-area-and-waist-length)。原球内管.30075、外管.302；新物管>.30047、同刻双签>.30021D₀、去标>1.8×10⁻⁷、静靶<.00948。[另一个双镜宽闭球](results/R940-two-positive-mirror-widths-and-a-degree-45-schlafli-primitive-price-both-moments-on-the-whole-degree-eighteen-sphere.md#both-physical-moments-are-exactly-constant-throughout-the-entire-closed-motion)全时精确共面积、总均曲与整管。原JT54与T18的面积各排任注册到9.09649与14.56712 ppm。
 
-[T18双正镜宽](results/R940-two-positive-mirror-widths-and-a-degree-45-schlafli-primitive-price-both-moments-on-the-whole-degree-eighteen-sphere.md#both-physical-moments-are-exactly-constant-throughout-the-entire-closed-motion)全时精确共面积与总均曲，末双签>.30004D₀、去标>.000111、静靶<.00730。不同四量试物在649钟过几何预算，连续五量仍开。
-
-[正负真球芯](results/R940-round-patches-on-the-actual-thick-motion-control-any-finite-set-of-canonical-area-loads-and-all-five-global-integrals.md)在每一原钟给任全密度h的放宽法速RMS<3.411‖h‖₂，保两矩和三镜周。局部正质量及连续模可封全频价，但强胞适配与真实可达步仍欠。[全局缺口](GAPS.md)。
+[方形曲率势](results/R940-true-great-circle-lengths-recover-the-whole-three-mirror-sphere-metric-with-a-second-order-tail-and-harmonic-chart-error.md#uniform-log-potential-recovery-from-a-trial-chart-allowing-folds)用真实两调和能和一档局部面积给全点误界，可容试图翻折；实物保轴释放末形的两网在49032611723。[闭补多足门](results/R940-the-two-signed-center-sets-have-an-optimal-gradient-extension-and-their-second-moments-constrain-every-closed-tube.md#four-terminal-feet-exclude-a-closed-completion-of-the-redesigned-screw)已对换子午线的整段螺带证明任拓扑原样闭补均失败，初两足迫R>.88、末四足超必要窗>.10394；更早截段另价。[全局缺口](GAPS.md)。
 
 ## C exact jet extension
 
