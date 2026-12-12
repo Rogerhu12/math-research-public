@@ -1,4 +1,4 @@
-name: Jointly price 275 normal controls on eighteen high resolution physical solves and test two nonlinear steps
+name: Freeze all 1260 normal controls of the best full projection and resolve the repeated polar rim maximum
 on:
   push:
     branches: [main]
@@ -689,7 +689,7 @@ jobs:
               x=R[:,0].copy()
               del B,R
               name='tri_%03d.npy'%index
-              name=None
+              np.save(name,L)
               del L,S
               a=V[:,:,:,0].copy()
               ca=A.adj(np.einsum('ijr,ijrhl->ijhl',a,W))
@@ -705,14 +705,12 @@ jobs:
               assert np.max(abs(ray+V[:,:,:,0]-a))<2.e-6
               print('CHECK',error,err0,err1,flush=True)
               G=Y.T@(penalty[:,None]*Y)
-              erased=r+lin(W,A.real(x))
-              value=float(np.sum(erased**2)+penalty@(x*x))
-              h=-Y.T@(penalty*x)
+              h=np.zeros(len(G))
               for j in range(0,len(V),32):
                   ll=V[j:j+32].reshape(-1,Y.shape[1])
                   G+=ll.T@ll
-                  h+=ll.T@erased[j:j+32].ravel()
-              return G,h,value,stats(erased),stats(r)
+                  h+=ll.T@r[j:j+32].ravel()
+              return G,h,x,Y,(name,anchor)
           def lin(J,field):
               return np.einsum('ijrhl,ijlh->ijr',J,field[:,:,1:3])
           def qres(O,field):
@@ -916,19 +914,9 @@ jobs:
                   hist.append([p,h,mu,stats(r),stats(r+linear),stats(q),float(z@A.b)])
                   print('FIT',i,hist[-1],time.monotonic()-start,flush=True)
               return z,hist
-          fixed=[[16599790198,"1e780437eb62039d907ea6edf42ba8e5fec71539238e14c76dc741dee7598859",6,"6844290e8c3ab56c7bc19e536a4f1a56eef733575d7d2868138467ada317e0c0"],[16598574258,"6a4a844232d5d2acd4fb82a0ff4a570fc565cc4aabec4064a74de3170e88b6ea",6,"4eb137a8dab68e67e31685cdefed5abfcafde01bf932bb8d4700281c5fbed8e6"],[16598672418,"45deedb29b2106ed8cd8d00962bf49f9f21996b08cca765d212d5ca9882cc48b",6,"35809e3c1879082978467420b074a11518d6eeb29f39b54ce01325a034d46918"]]
-          adapt=["Adapt",0,16600865074,"fe54bc25d6afe811321f51dedc0dcb5926210fbffefd6a9d8cdfdfe268b762d4",8,"32c8eed1c5cd2e4c3ca76769f1afaf2084d7e83c147e359782be156bfbc54ad5"]
+          fixed=["FullRef",1,16600168067,"830c22422d2f9303526881c4b864d088a73f3b93430bb61678d8c0e69741e573",7,"a1f4ba17bae7a1dba40d9f461f3999398aee6b36b5b613018f5cd0bea8ec8038"]
           def previous(variant):
-              if variant:return profile(adapt)[1]
-              z=[];ts=[]
-              for aid,sha,count,inner in fixed:
-                  raw=get_file(aid,sha).read("coupled-state.npz")
-                  assert hashlib.sha256(raw).hexdigest()==inner
-                  with np.load(io.BytesIO(raw)) as f:
-                      cfg=f["cfg"].tolist();k=float(f["peak"])
-                      assert cfg==[252,189,79] and k==.831
-                      ts.extend(f["ts"].tolist());z.append(f["Z"].copy())
-              return dict(cfg=cfg,peak=k,ts=np.array(ts),Z=np.vstack(z))
+              return profile(fixed)[1]
           def third(cfg,setup,pitch,p,shift):
               global peak
               A,before=stack(cfg,setup[:2],pitch,p,shift);O=A.O
@@ -949,155 +937,45 @@ jobs:
               E,F,G=np.moveaxis(O.ref,-1,0)
               O.c=F/E;O.a=1/np.sqrt(E);O.d=1/np.sqrt(G-F*O.c)
               return A,compose
+          def check(cfg,peak,design,part):
+              setup=profile(cases[0]),profile(layers[0]),previous(design)
+              ts=times[part]
+              print("WARM",cfg,peak,design,part,ts,flush=True)
+              A,base=third(cfg,setup,peak,5,.5)
+              Z=[];H=[]
+              for t in ts:
+                  z,h=fit(A,base(t))
+                  Z.append(z);H.append(h)
+                  np.savez_compressed('coupled-state.npz',cfg=cfg,peak=peak,design=design,ts=ts,Z=Z)
+                  Path('coupled-progress.json').write_text(json.dumps(H)+'\n')
+              del A,base
+              T,base=third(cfg,setup,peak,7,.367)
+              data=[]
+              for t,z in zip([0.]+ts,[np.zeros(T.n)]+Z):
+                  b=T.O.baseline(t)
+                  old=base(t);u=old+T.real(z,True)
+                  note=T.O.inspect(u,b)
+                  note.update(t=float(t),anchor=float(z@T.b),start=T.O.inspect(old,b)['peak'],Kpoint=fullk(T,u,b))
+                  s=T.O.residual(u)
+                  z0=note['where'][0]
+                  x,y,q=T.grid
+                  m=togram(u)
+                  rms=np.sqrt(np.mean(dot(s,s),axis=1))
+                  blocks=[(0,len(x)),(len(x),len(m))]+[(int(k),int(l)) for k,l in zip(np.searchsorted(x,[0.,.35,1.,1.54,1.9]),np.searchsorted(x,[.35,1.,1.54,1.9,X]))]
+                  note["bands"]=[[float(z) for z in stats(s[i:j])[:2]] for i,j in blocks if i<j]
+                  print("RELOCKED",json.dumps(note),flush=True)
+                  data.append(note)
+              Path('coupled-report.json').write_text(json.dumps(dict(history=H,audit=data))+'\n')
+              print('FINISHED_COUPLED',len(Z),hashlib.sha256(Path('coupled-state.npz').read_bytes()).hexdigest(),flush=True)
           cases=[["Tile",3,16587483860,"4853291a58d2857793a65d10c609cb7e33f385aa0a736aeffdd17fba72ee40a7",8,"8f0eab75b8df97c87651d8598174ea452b25ffbe88698ddf347588cfa2e829ff"]]
           layers=[["Stairs",0,16596258362,"511f1671e696dadb086076fabf7340c50719f41026eef353586e3719dbbf9728",7,"0a1673516b7dd53dcf1576b18dd6eef30fe0460f82e9b526e44ad7abf47e09c4"],["Stairs",1,16595668723,"56b3f093e0e7d024e52e212daeaad8ad88ae87441b6cc2a8565c525842e668bf",7,"9f68bcc8612991f53bab1d1adffd795cd9498b78d2237dbb0fb22d3242d1a8aa"]]
-          times=[[.015225383132953851,.11,.31640625,.51953125, .573, .622],[.697,.703125,.735,.776,.814,.856],[.8809,.916,.951,.989,.995,1.]]
-          times.append([.029,.1464466094067262,.211,.505,.747,.7938926261462365,.8535533905932737,.934])
-          def control_basis(U,ini,F):
-              sx,sy,L=ini
-              def greville(n,r):
-                  f=spline(geom_knots(n,r))
-                  return np.asarray([f.t[j+1:j+6].mean() for j in range(len(f.c))])
-              x,y,q=U.grid
-              xp=greville(sx,X)[:-3]
-              yp=greville(sy,geom.R)[::-1]/geom.R
-              ii=np.r_[np.argmin(abs(xp[:,None]-x),axis=1),len(x)+np.argmin(abs(yp[:,None]-y),axis=1)]
-              n=np.cross(F[ii,:,1],F[ii,:,2])
-              n/=np.linalg.norm(n,axis=2,keepdims=True)
-              n[len(xp):]*=-1.
-              mask=((U.loc==np.arange(U.n))&(U.mult!=0)).reshape(U.N,3*L)
-              b=np.cos(2*np.arange(5)*q[:,None])
-              T=np.zeros((U.n,U.N*(L-2)));start=0
-              pinv=[np.linalg.pinv(pair[0].T) for pair in U.Q]
-              for j in range(U.N):
-                  c=np.vstack([pinv[h]@(n[j,:,h,None]*b) for h in range(3)])
-                  c*=mask[j,:,None]
-                  T[j*3*L:(j+1)*3*L,start:start+5]=c
-                  start+=5
-              T=T[:,:start]
-              T-=np.outer(U.b,(U.b@T)/(U.b@U.b))
-              assert np.linalg.norm(U.b@T)<1.e-10
-              return T
-          pLevel=2
-          cfg=[252,189,79]
-          ini=[28,20,12]
-          pitch=.831
-          spitch=.83
-          def project(section):
-              global peak
-              z=previous(0)
-              full=profile(cases[0]),profile(layers[1])
-              A,before=stack(cfg,full,pitch,5,.5);O=A.O
-              F0=before(0.)
-              r0,J=O.residual(F0,True)
-              peak=spitch
-              U=Band(ini,A.grid);del U.O
-              T=control_basis(U,ini,F0)
-              peak=pitch
-              initialJ=J
-              V=lifted(U,J,T)
-              scale=np.einsum('ijrd,ijrd->d',V,V)
-              rN=r0.shape[0]*r0.shape[1]
-              print("FINE_SPACE",section,A.n,U.n,T.shape,V.shape,rN,flush=True)
-              results=[];start=time.monotonic()
-              for i in range(3*section,3*section+3):
-                  t=z["ts"][i]
-                  F=before(t)+A.real(z["Z"][i])
-                  r,J=O.residual(F,True);r-=r0
-                  mu=6.e-15
-                  if i!=3*section:V=lifted(U,initialJ,T)
-                  try:
-                      G,h,c,paid,bare=assemble(A,V,J,r,mu,np.ones(r.shape[:2]),i)
-                  except np.linalg.LinAlgError:
-                      mu=3.e-14
-                      G,h,c,paid,bare=assemble(A,V,J,r,mu,np.ones(r.shape[:2]),i)
-                  del V
-                  results.append((int(i),float(t),G,h,c))
-                  print("SAVED_PRESSURE",i,t,mu,c,paid,bare,np.linalg.norm(h),time.monotonic()-start,flush=True)
-              path=Path('response-%d.npz'%section)
-              np.savez_compressed(path,T=T,diag=scale,n=rN,ts=z["ts"][3*section:3*section+3],
-                                  G=np.stack([r[2] for r in results]),h=np.stack([r[3] for r in results]),f=np.array([r[4] for r in results]))
-              print("MATERIAL_HASH",section,hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)
-          def choose():
-              cols=[];ref=None
-              for part in range(6):
-                  with np.load('response-%d.npz'%part) as bank:
-                      T=bank['T']
-                      if ref is None:ref=T
-                      assert np.linalg.norm(ref-T)<1.e-7
-                      cols.append([bank[k] for k in ('G','h','f','ts')])
-                      n=int(bank['n']);diag=bank['diag']
-              G,h,f,ts=map(np.concatenate,zip(*cols))
-              # Each of the eighteen quadratic costs includes the moving Tikhonov term and the exact constrained projection.
-              N=G.shape[-1]
-              diag0=1.2e-15*diag+4.e-11*n/(ini[0]+ini[1]+7)
-              def costs(v):
-                  return f-2*(h@v)+np.einsum('ijk,j,k->i',G,v,v)
-              wt=np.ones(len(h));trials=[]
-              for it in range(9):
-                  H=np.einsum("i,ijk->jk",wt,G)/wt.sum()+np.diag(diag0)
-                  H=(H+H.T)/2
-                  rhs=wt@h/wt.sum()
-                  v=cho_solve(cho_factor(H),rhs)
-                  cost=costs(v);assert cost.min()>-1.e-20
-                  trials.append((float(np.max(cost)+diag0@(v*v)),v))
-                  weight=np.maximum(cost,1.e-26)
-                  wt=.61*wt+.39*(weight/weight.mean())**1.35
-              score,v=min(trials,key=lambda p:p[0])
-              dv=ref@v
-              print("REDUCTION",np.sqrt(f/n).tolist(),np.sqrt(np.maximum(costs(v),0.)/n).tolist(),np.linalg.norm(dv),flush=True)
-              return dv
-          def replay(part):
-              global peak
-              change=choose()
-              setup=profile(cases[0]),profile(layers[1]),previous(0)
-              from scipy.interpolate import CubicSpline
-              card=CubicSpline(np.r_[0.,setup[-1]["ts"]],np.r_[1.,np.zeros(18)])
-              ts=times[part]
-              A,fun=third(cfg,setup,pitch,5,.5)
-              O=A.O
-              peak=spitch;U=Band(ini,A.grid);del U.O
-              dx=U.real(change,True)
-              assert abs(change@U.b)<2.e-10
-              peak=pitch
-              def setref(J,Y):
-                  J.ref=togram(Y);E,F,G=np.moveaxis(J.ref,-1,0)
-                  J.c=F/E;J.a=1/np.sqrt(E);J.d=1/np.sqrt(G-F*J.c)
-              levels=[1.,.45]
-              entries=[];history=[];start=time.monotonic()
-              for t in ts:
-                  model=fun(t);row=[]
-                  for alpha in levels:
-                      setref(O,fun(0.)+alpha*dx)
-                      pose=model+alpha*card(t)*dx
-                      y,rec=fit(A,pose)
-                      row.append(y);history.append(rec)
-                      print("TRAINED",part,t,alpha,rec[-1][-2],time.monotonic()-start,flush=True)
-                  entries.append(row)
-                  Path('coupled-progress.json').write_text(json.dumps(history)+'\n')
-                  np.savez_compressed("coupled-state.npz",ini=ini,peak=pitch,spitch=spitch,levels=levels,ts=ts,z0=change,Z=entries,cfg=cfg)
-              del A,O,fun,U,dx
-              A,fun=third(cfg,setup,pitch,7,.247)
-              O=A.O
-              peak=spitch;U=Band(ini,A.grid);del U.O
-              dx=U.real(change,True);peak=pitch
-              data=[]
-              for j,alpha in enumerate(levels):
-                  first=fun(0.)+alpha*dx
-                  setref(O,first)
-                  for i,t in enumerate([0.]+ts):
-                      y=entries[i-1][j] if i else np.zeros(A.n)
-                      pos=fun(t)+alpha*card(t)*dx+A.real(y,True)
-                      item=O.inspect(pos,O.baseline(t))
-                      item.update(t=float(t),alpha=alpha,markerr=float(A.b@y))
-                      print("FINE_COMPARISON",json.dumps(item),flush=True)
-                      data.append(item)
-              Path("coupled-report.json").write_text(json.dumps(data)+'\n')
-              print('FINISHED_COUPLED',len(entries),hashlib.sha256(Path('coupled-state.npz').read_bytes()).hexdigest(),flush=True)
+          times=[[.622,.735,.776,.916,1.],[.015225383132953851,.51953125,.693,.856,.8809,.972]]
           if __name__=="__main__":
               j=int(os.environ["SECTION"])
-              if os.environ.get("REGIME")=="replay":replay(j)
-              else:project(j)
+              pLevel=2
+              design,part=divmod(j,2)
+              cfg,peak=[([188,136,63],.681),([272,211,68],.764),([253,181,86],.805)][design]
+              check(cfg,peak,design,part)
           INLINE_PROGRAM
           python -m py_compile coupled.py directed_geometry.py actual_endpoints.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3 jax[cpu]==0.4.38
@@ -1117,124 +995,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: responses-${{ matrix.part }}
-          path: response-*.npz
-          retention-days: 30
-  reassess:
-    needs: spherical
-    strategy:
-      fail-fast: false
-      matrix:
-        part: [0,1,2,3]
-    runs-on: ubuntu-latest
-    timeout-minutes: 320
-    env:
-      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      REGIME: replay
-      WORD: '0'
-      SECTION: ${{ matrix.part }}
-      PART: waist
-      ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      LAST_READ: 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
-      OPENBLAS_NUM_THREADS: '3'
-      OMP_NUM_THREADS: '1'
-      MKL_NUM_THREADS: '1'
-    steps:
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Partial pull, compare all three rules, and restore exact source
-        shell: bash
-        run: |
-          set -euo pipefail
-          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
-          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
-          export GIT_CONFIG_VALUE_0
-          git clone --quiet --depth=32 --filter=blob:none --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" source
-          python - <<'PY'
-          import hashlib,json,os,pathlib,subprocess
-          from base64 import b64decode
-          from urllib.request import Request,urlopen
-          def fetch(oid):
-              req=Request("https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,
-                          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
-              with urlopen(req,timeout=60) as f: obj=json.load(f)
-              assert 0<obj["size"]<100000,(oid,obj["size"])
-              raw=b64decode(obj["content"])
-              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
-              return raw
-          rules={"README.md":"6ca87415936647a893e6ea85735f96498077e27f","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
-          rules["README.md"]="aaab1fabd751117ca136844e2163e6442ee15917"
-          pathlib.Path("rules.json").write_text(json.dumps(rules))
-          pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
-          PY
-          python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
-          import json
-          for path in json.load(open("rules.json")): print("/"+path)
-          PY
-          git -C source checkout --quiet main
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin "$(cat old-read)"
-          cat > read_rules.py <<'PY'
-          import datetime,json,pathlib,subprocess
-          def git(*a): return subprocess.check_output(["git","-C","source",*a],text=True).strip()
-          old=pathlib.Path("old-read").read_text().strip()
-          git("pull","--quiet","--rebase","origin","main")
-          new=git("rev-parse","HEAD")
-          rules=json.load(open("rules.json"))
-          for path,expected in rules.items():
-              actual=git("rev-parse",new+":"+path)
-              diff=git("diff",old,new,"--",path)
-              if diff: print(diff,flush=True)
-              assert actual==git("rev-parse",old+":"+path) and actual.startswith(expected),(path,actual,expected)
-          print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
-          pathlib.Path("old-read").write_text(new+"\n")
-          PY
-          python read_rules.py
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin a1c4f270894a104e87c19379f30bddcac8bb375f
-          git -C source show a1c4f270894a104e87c19379f30bddcac8bb375f:topics/visible-flex-larger-amplitude/scripts/r1600/directed_geometry.py > directed_geometry.py
-          test "$(git hash-object directed_geometry.py)" = "599883ee447ad5cc1875674d2ee712b32bc98396"
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin 535e5befde9951b516aec5aa8d0aaa277bb2fe8c
-          git -C source show 535e5befde9951b516aec5aa8d0aaa277bb2fe8c:topics/visible-flex-larger-amplitude/scripts/r1736/selected-endpoint-certificate.json > selected.json
-          test "$(git hash-object selected.json)" = "955068b2feaae8c500e1cb375d900f0c0fdadb8d"
-          python - <<'PY'
-          import pathlib,json
-          pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
-          PY
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: responses-*
-          merge-multiple: true
-      - name: Reconstruct the same physical solver
-        shell: bash
-        run: |
-          set -eu
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin "$GITHUB_SHA"
-          git -C source show "$GITHUB_SHA:.github/workflows/larger-6b811939-free-coupled-shoulder.yml" > same-workflow.yml
-          python - <<'EXTRACT'
-          from pathlib import Path
-          a=Path("same-workflow.yml").read_text().split("cat > coupled.py <<'INLINE_PROGRAM'\n",1)[1].split("\n          INLINE_PROGRAM\n",1)[0]
-          assert all(l.startswith(" "*10) for l in a.splitlines())
-          Path("coupled.py").write_text("\n".join(l[10:] for l in a.splitlines())+"\n")
-          EXTRACT
-          python -m py_compile coupled.py directed_geometry.py actual_endpoints.py
-          pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3 jax[cpu]==0.4.38
-      - name: Solve the coupled angular frame equations and reconstruct their physical metric
-        run: |
-          set -eu
-          python -u coupled.py &
-          pid=$!
-          while kill -0 "$pid" 2>/dev/null; do
-            for i in $(seq 1 300); do
-              if ! kill -0 "$pid" 2>/dev/null; then break; fi
-              sleep 8
-            done
-            if kill -0 "$pid" 2>/dev/null; then python read_rules.py; fi
-          done
-          wait "$pid"
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: coupled-complete-fine-frozen-${{ matrix.part }}
+          name: coupled-complete-cap-frozen1260-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
