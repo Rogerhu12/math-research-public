@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：f07085de08a7129ffd75e1c81ea38696b0b7c1f7。
+最近读过 README 的提交：145528f50b57150780e1bf663f28e593d2f59056。
 
 ## 近期已证明
+
+- [**R2119-the-sharp-quarter-power-bound-for-the-entire-common-ideal-fibre**](results/R2119-the-sharp-quarter-power-bound-for-the-entire-common-ideal-fibre.md) 已证明。普通类群共值理想障碍的精确临界指数为 1/4，允许任意非单位共同值。对整坐标的高次多重线性式，抽出部分槽位换成列乘积理想的两条短基向量，保持列整除和其余位置的模 P 降秩。达界构造证明只靠此假设不能再降。
 
 - [**R2119-the-rational-bitangent-at-every-pole-and-a-small-third-coordinate-for-any-lift**](results/R2119-the-rational-bitangent-at-every-pole-and-a-small-third-coordinate-for-any-lift.md) 已证明。非整 j 时唯一有理双切在每个真极点的两个接触各自有理，精确确定退化图位置。若这一条的接触差能在有界次数域上提升，大最小值时第三因子有高度 O(H/p) 的有理非挠点，所有 Cartan 惰性极点总质量为 O(H/p^{1/3})，单个极点及无穷处为 O(H/p^{1/5})。用两条平行边的周期排除奇数长度时可能的移动。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-strict-quarter-power-saving-in-every-selected-trilinear-ideal-block**](results/R2119-a-strict-quarter-power-saving-in-every-selected-trilinear-ideal-block.md) 已证明。在稠密理想表所选每组三行上，构造三条独立整三线性式，系数至多 D^{23/100+o(1)}，求值可除列范数（至多损失次幂可忽略因子），且至少一条在任意稠密子列不恒零。临界列指数 1/4 下，若增强模数指数超过 221/600，则这些式的全部求值总秩至多二次量级。
 
-- [**R2119-angular-rank-and-six-independent-products-for-every-selected-triple-of-ideal-rows**](results/R2119-angular-rank-and-six-independent-products-for-every-selected-triple-of-ideal-rows.md) 已证明。在普通类行与任意固定正指数的短本原理想列上，角度表没有稠密有界秩分解。可取任意固定条行和公共稠密列，任意两行的四个多重线性积独立，每三行的八个积至少六个独立，结论在稠密子列上保持。用列理想强制所有斜率关系同时经过零和无穷。
-
 ## 当前缺口和工作文件
 
-单一有理双切给出了更强的惰性极点界，仍允许全部高度分散在分裂素数。要在没有可提升性时也排除第三坐标为零，并利用其最先非零局部项。
+已把共值步骤降到精确临界尺度。若实际增强乘积仍超过 D^{1/4+ε}，则在 √D 与 P² 内部必须没有满指数的分裂素数样本。不能直接假设它们在这样短的区间内存在。
 
-直接计算典范零点在第三坐标上的乘积到首个非零阶，随后用同一曲线多极化比较形式群深度。
+另取复合迹输入或加强对数卷积以缩短空档。在临界线下须利用实际迹的额外信息，不再只处理共值理想假设。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
