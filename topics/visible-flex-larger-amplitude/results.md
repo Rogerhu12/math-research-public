@@ -77,3 +77,5 @@
 - [R2278](results/R2278-a-negative-ritz-direction-on-the-curvature-controlled-input.md) 固定 R2230 第 0 张，在 .31640625 的有阻尼最低 Ritz 读数 −1.076740。独立格均方根 .200569→.197674 ppb，粗格同钟的谱峰反升。
 
 - [R2282](results/R2282-two-one-sided-asymptotic-constraints-on-the-moving-material-splines.md) 原 R2151 三钟两格，放开鞍区而改拟两条单侧条件，仅细格 5/256 的外部和零向超额同时降低。其真实位置峰仍 50.16629 ppb。
+
+- [R2255](results/R2255-three-temporal-interpolants-of-the-same-physical-cubic-controls.md) 9、17、33 结点连续位置插值，342 个独立时相的最坏峰 1.640137、1.640137、1.549296 ppb，三层全域均 <.998 ppm。
