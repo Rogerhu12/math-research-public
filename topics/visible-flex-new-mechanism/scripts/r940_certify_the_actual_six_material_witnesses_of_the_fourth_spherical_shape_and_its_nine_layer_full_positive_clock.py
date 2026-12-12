@@ -65,6 +65,32 @@ def material_chart(model,i):
     return lambda p:angular.mapped(p,rows,bank)
 
 
+def transferred_chart(model,frozen,record):
+    raw=model.model.rawfield;mat=model.model.mat;old=frozen['field']
+    if raw.shape!=old.shape or len(mat)!=4:raise ArithmeticError(('stored material controls',raw.shape,old.shape,mat.shape))
+    clock_weights=np.zeros((len(raw),len(mat)),dtype=int)
+    clock_weights[1,0]=1;clock_weights[2,1]=4;clock_weights[2,3]=2
+    clock_weights[3,2]=4;clock_weights[4,3]=-2
+    M=arb(0);D=arb(0);em=arb(0);ed=arb(0)
+    for l,A in enumerate(raw):
+        row=[];diff=[]
+        for j,c in enumerate(A):
+            v=cert.vdy(c)
+            if j<mat.shape[1]:
+                for m,w in enumerate(clock_weights[l]):
+                    if w:v=cert.plus(v,cert.vdy(mat[m,j]),int(w))
+            o=cert.vdy(old[l,j]);row.append(o);diff.append(cert.plus(v,o,-1))
+        for k in range(int(np.sqrt(len(A)))):
+            ii=slice(k*k,(k+1)**2);t=arb(1) if l<2 else arb(1)/4
+            scale=t*arb(2*k+1).sqrt();dscale=scale*(arb(k*(k+1))/2).sqrt()
+            rv=sum(cert.dot(x,x) for x in row[ii]).sqrt();dv=sum(cert.dot(x,x) for x in diff[ii]).sqrt()
+            M+=scale*rv;D+=dscale*rv;em+=scale*dv;ed+=dscale*dv
+    loss=em*(D+ed)**2+M*ed*(2*D+ed)
+    lower=dy(float(record['chart'][-1][4]))-loss
+    if not lower>0:raise ArithmeticError(('uncertified original material chart',str(lower),str(loss)))
+    return cal.lower(lower),cal.upper(loss)
+
+
 def all_time_radius(stages,peak,profiles,R):
     history=[]
     for j,col in enumerate([6,8,10,4]):
@@ -88,6 +114,8 @@ def main():
     fourth=get('actual-reselected-three-intrinsic-sides-and-both-changed-fourth-layer-spherical-sections.npz')
     clock=get('genuine-positive-registration-of-the-entire-landmark-matched-spherical-movie.npz')
     model=core.fit.bank.old.Actual(root,cfg);base=core.make_base(root,model)
+    old_record=json.loads((root/'original-six-step-geometry'/'directed-two-ends-and-the-positive-polynomial-material-map.json').read_text())
+    old_chart=transferred_chart(model,get('frozen-full-tensor-parallel-physical-and-material-movie.npz'),old_record)
     stages=core.current_stages((first,last,route,peak));profiles=fourth['profiles']
     if not np.array_equal(profiles[:,0],np.linspace(0,1,len(profiles))):raise ArithmeticError('time nodes')
     split=int(fourth['split']);coeff=fourth['scalars'][:,None]*fourth['directions']
@@ -122,7 +150,7 @@ def main():
         pt=[cert.endpoint(base[i],charts[i](unit(cert.vdy(v))),stages[i]) for v in q[[a,b]]]
         chord.append(length(cert.plus(pt[0],pt[1],-1)))
     rep=dict(signed=[cal.lower(a) for a in amps],radius=cal.lower(newR),stage_radii=hist,clock_bounds=bounds,
-             exact_clock_to_saved_chord=cal.upper(err),projective_endpoint_repair=proj_error,
+             exact_clock_to_saved_chord=cal.upper(err),projective_endpoint_repair=proj_error,original_positive_chart_lower_and_rounding_loss=old_chart,
              diameter_chords=[cal.lower(z) for z in chord],audits=[])
     print('DIRECTED SIX TRUE MATERIAL MARKS AND ALL NINE CLOCKS',json.dumps(rep),flush=True)
     for level in cfg['levels']:
@@ -131,5 +159,5 @@ def main():
         rep['audits'].append(rec)
         (out/'directed-six-true-marks-and-the-four-layer-closed-spherical-bridge.json').write_text(json.dumps(rep,indent=2)+'\n')
         print('DIRECTED FOURTH-LAYER WHOLE INITIAL DIAMETER',json.dumps(rec),flush=True)
-        if rec['unmarked_lower']>0 and min(rec['signed_margins'])>0:break
+        if rec['unmarked_lower']>0 and min(rec['signed_margins'])>0 and cal.upper(D)<cfg.get('diameter_goal',1e20):break
 if __name__=='__main__':main()
