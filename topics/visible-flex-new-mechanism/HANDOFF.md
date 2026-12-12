@@ -50,7 +50,7 @@
 
 [第五球与可变初形](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)。两切架全方向分离选第二个真实半步；其相对上一初形谱变化 .41789685，全三Gram .56975361，焦／普通／硬柱 1.07068239／1.05890784／1.01473131，角亏 .00260927。下步恢复同一半步，使用可达邻腰邻极的周期材料支撑真实弦，保初直径和硬端两喷。
 
-[双坡 Hu 的平行腿](results/R940-two-parallel-legged-Hu-cores-unroll-through-complete-isometric-planes-of-uniform-positive-reach-and-force-both-macro-distances.md)有完整等距芯。提高摆位的3888参环末自由顶点比仍>1.0350、独立焦438488。[两个全闭嵌入同伦](results/R940-an-explicit-ambient-isotopy-closes-the-two-Hu-witness-disks-with-both-macroscopic-displacements-and-a-controlled-initial-diameter.md)初径<2.70259、双签>.86918、像差>.231969；真子午足曲率>2000或>5。欲过1ppm，负芯缘至硬圈任一初路须另绕>.13415235，曲率和共同径向弧长仍须同时补齐。
+[双坡 Hu 旧末横芯](results/R940-opposite-rolling-balls-rule-out-the-old-horizontal-Hu-core-and-two-new-complete-end-caps-have-room-for-the-required-tube.md)的有向真法球给 reach≤.18375，而原硬侧要求≥.27，故保留这些有向端足的任何软环不能补齐。新末高度与整帽另建，受保护芯的等距数据及两宏见[真实闭球](results/R940-an-explicit-ambient-isotopy-closes-the-two-Hu-witness-disks-with-both-macroscopic-displacements-and-a-controlled-initial-diameter.md)。
 
 ## D cap　Bour 环面的共同度量
 
