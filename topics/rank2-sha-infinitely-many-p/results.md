@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2669（One original Robert value in the glued reference lattice and the entire ordinary central derivative）**。所有大普通 $p$，第三、四野层的整相容性唯一校准三次根 $\xi$。秩零参考逐层加权增量和 $B_n$ 的真旋转格 $\mathcal L_n$ 中，单个原 Robert 值 $a_{n,A}\in(\sigma-1)^2\mathcal L_n$。它在二次至三次差分商（循环阶 $p^n$）的阶恰 $p^{(n-2v_p U'_p(0))_+}$，任一层非零即判原整个通常主部有限，反之亦然。[完整证明](results/R2669-one-original-robert-value-in-the-glued-reference-lattice-and-the-entire-ordinary-central-derivative.md)。
+
 - **R2668（The original Selmer dimension as the codimension of two disjoint genuine Heegner reductions at one new prime）**。新 $B[p^h]$ 全裂、旧环类全裂、三次标记非平凡的正密度 $q$，共轭纤维各同构于完整旧点格模 $p^h$。定向原点真约化分别落在单侧，给旧 $\Theta$ 理想的两份，交换源给全空间。每个充分大 $p$ 可令其真实剩余余维恰为原通常 Selmer 维数。[完整证明](results/R2668-the-original-selmer-dimension-as-the-codimension-of-two-disjoint-genuine-heegner-reductions-at-one-new-prime.md)。
 
 - **R2667（Two nonnegative integral mixed spectra and their unequal orders at the actual ordinary center）**。由混合积的整下降得 $r=\sqrt{q_Aq_B}$ 正有理，真谱 $Y_\pm=X_\eta+X_{\eta^{-1}}\pm2r P_A(\eta) P_B(\eta)$ 全部为实圆分非负整数。$D_i^\pm\in p^{i-1}\mathbf Z_{\ge0}$，总和 $4D_i$。两支恰一保持原中心阶和首项赋值，另一支恒零或提高两倍奇数阶。[完整证明](results/R2667-two-nonnegative-integral-mixed-spectra-and-their-unequal-orders-at-the-actual-ordinary-center.md)。
