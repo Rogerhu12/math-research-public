@@ -111,3 +111,5 @@
 - [R2298](results/R2298-three-continuous-time-refinements-on-the-same-frozen-tile-initial-map.md) R2246 第 3 组冻结后的 11、16、21 个正时结点及三层空间加密，18 钟峰 .357454、.383351、.346222 ppb，均在 .703125。终点降到 .098265 ppb。
 
 - [R2377](results/R2377-a-common-exact-isometric-collar-on-the-entire-physical-waist-for-the-full-fixed-motion.md) R2151 固定初面、完整时段及整周腰线存在同一正宽双侧精确等距领，主曲率绝对值小于 3.0229，中心圈偏差小于 1.924e−8。
+
+- [R2172](results/R2172-a-strictly-elliptic-central-disk-and-a-hyperbolic-point-on-each-fixed-polar-cap.md) 初始极盘 r/R≤5/16 的 9767 个终胞全部严格正曲率，但 (13/16,π/4) 处 K<−.02518989。
