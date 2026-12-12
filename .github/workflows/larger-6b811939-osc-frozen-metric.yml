@@ -1,20 +1,23 @@
-name: Enclose the full rational control polygon of the physical Newton stress and its fixed-metric work
+name: Redesign one common physical initial sphere across the complete fourth-position movie
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
-    paths: [.github/workflows/larger-6b811939-osc-frozen-metric.yml]
+    paths: ['.github/workflows/larger-6b811939-osc-frozen-metric.yml']
 permissions:
   contents: read
   actions: read
 jobs:
-  science:
-    runs-on: ubuntu-latest
-    timeout-minutes: 290
+  polar:
     strategy:
       fail-fast: false
-      max-parallel: 3
       matrix:
-        part: [0,1,2,3]
+        section: [0,1,2,3]
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      SECTION: ${{ matrix.section }}
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -34,166 +37,180 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: twelve-joint-source
-          run-id: 48892791780
+          name: new-fit-input
+          run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - name: Test the full angular length variation on native physical cells
+      - uses: actions/download-artifact@v4
+        with:
+          name: minimax-whole-sphere-0
+          run-id: 48925013981
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/hard-0
+      - uses: actions/download-artifact@v4
+        with:
+          name: minimax-whole-sphere-1
+          run-id: 48925013981
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/hard-1
+      - uses: actions/download-artifact@v4
+        with:
+          name: minimax-whole-sphere-2
+          run-id: 48925013981
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/hard-2
+      - uses: actions/download-artifact@v4
+        with:
+          name: minimax-whole-sphere-3
+          run-id: 48925013981
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/hard-3
+      - name: Reproduce the original stress test and solve constrained physical shapes
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
-          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cat > parallel.py <<'GAUSS'
-          """Directed physical first variation of closed parallels through the entire material and time domain."""
+          rev=91818e69d566ef0311d66fa72cbace7b492cd2b4
+          path=.github/workflows/larger-6b811939-osc-frozen-metric.yml
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/readout-repo" show "$rev:$path" > native.yml
+          python - <<'RESTORE'
+          import textwrap
           from pathlib import Path
-          import json,hashlib,sys
+          s=Path('native.yml').read_text().split("cat > minimax.py <<'SPHERE'\n",1)[1].split('\n          SPHERE\n',1)[0]
+          Path('minimax.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+          cat > joint_initial.py <<'COMMONSTART'
+          """Joint physical redesign of one common initial sphere and a finite C2 position path through the R2200 fits."""
+          from pathlib import Path
+          import os,json,hashlib
           import numpy as np
-          import whole as H
-          def halve(w,M):
-              w=np.asarray(w,dtype=float);p=M.copy();l=[];r=[];wl=[];wr=[]
-              while len(w):
-                  l.append(p[0]);r.append(p[-1]);wl.append(w[0]);wr.append(w[-1])
-                  d=w[1:]+w[:-1]
-                  p=(w[:-1,None]*p[:-1]+w[1:,None]*p[1:])/d[:,None];w=.5*d
-              return [(np.array(wl),np.array(l)),(np.array(wr[::-1]),np.array(r[::-1]))]
-          def matrices(w,depth):
-              w=np.array(w,dtype=float);ms=[(w,np.eye(len(w)))]
-              for i in range(depth):ms=[a for v,m in ms for a in halve(v,m)]
-              for v,m in ms:assert np.all(m>=0.) and max(abs(m.sum(axis=1)-1.))<3.e-12
-              return [m for v,m in ms]
-          def lo(x):return np.nextafter(x,-np.inf)
-          def hi(x):return np.nextafter(x,np.inf)
-          def add(a,b):return (lo(a[0]+b[0]),hi(a[1]+b[1]))
-          def sub(a,b):return (lo(a[0]-b[1]),hi(a[1]-b[0]))
-          def prod(a,b):
-              c=np.array([a[i]*b[j] for i in range(2) for j in range(2)])
-              return (lo(c.min(axis=0)),hi(c.max(axis=0)))
-          def sq(a):
-              l,h=a;return (np.maximum(0.,lo(np.where((l<=0.)&(h>=0.),0.,np.minimum(l*l,h*h)))),hi(np.maximum(l*l,h*h)))
-          def dot(a,b):
-              c=prod(a,b);return add(add((c[0][...,0],c[1][...,0]),(c[0][...,1],c[1][...,1])),(c[0][...,2],c[1][...,2]))
-          def cross(a,b):
-              l=[];h=[]
-              for i,j in ((1,2),(2,0),(0,1)):
-                  v=sub(prod((a[0][...,i],a[1][...,i]),(b[0][...,j],b[1][...,j])),prod((a[0][...,j],a[1][...,j]),(b[0][...,i],b[1][...,i])))
-                  l.append(v[0]);h.append(v[1])
-              return np.stack(l,-1),np.stack(h,-1)
-          widths=[.18,.29,.44,.65]
-          def inv(a):return lo(1/a[1]),hi(1/a[0])
-          def total(a):
-              return add(add((a[0][...,0],a[1][...,0]),(a[0][...,1],a[1][...,1])),(a[0][...,2],a[1][...,2]))
-          def component(a,i):return a[0][:,i],a[1][:,i]
-          def view(a,angles,rmat,amat):
-              # a[time,radial,jet,coordinate,harmonic] has common time-independent spatial denominators.
-              nt,nr=a.shape[:2];nq=amat.shape[1];g=np.empty((nt,nr,nq,5,3))
-              for j in range(5):
-                  for h in range(3):
-                      v=angles[int((h==1)^(j in (1,3)))]
-                      g[:,:,:,j,h]=a[:,:,1+j,h]@v.T
-              assert np.max(abs(g))<160
-              tar=np.einsum('vj,tjkab->tvkab',rmat,g,optimize=True)
-              return np.einsum('zk,tvkab->tvzab',amat,tar,optimize=True).reshape(nt,-1,5,3)
-          def cell(initial,control,c0,boxes,side,slab):
-              sig=.86250 if side else .22777
-              e=1.7e-7
-              l=initial.min(0)-e+c0[0];h=initial.max(0)+e+c0[1];center=(l+h)/2;rad=np.maximum(h-center,center-l)+1.e-13
-              u,v=center[:2];ru,rv=np.linalg.norm(rad[:2],axis=1)
-              w=1/np.maximum(np.linalg.norm(center[:2],axis=1),.21)
-              T=center[:2]*w[:,None];ert=np.linalg.norm(rad[:2]*w[:,None])
-              small=np.linalg.svd(T,compute_uv=False)[-1]
-              lam=max((sig*min(w))**2,max(0.,small-ert-3e-13)**2)*(1-1.e-12)-1e-14
-              assert lam>0
-              ar=np.linalg.norm(np.cross(u,v));arerr=ru*np.linalg.norm(v)+rv*np.linalg.norm(u)+ru*rv+2e-12
-              area=(max(sig**2*(1-1e-12),ar-arerr),ar+arerr)
-              sc=np.r_[w,w[0]**2,np.sqrt(2)*w.prod(),w[1]**2]
-              # Any control vertex of a fixed position/material derivative word has absolute error below e.
-              dd=np.diff(control,axis=0)
-              tv=[]
-              heights=np.maximum(abs(control.min((0,1)))+0.,abs(control.max((0,1))))
-              corr=np.maximum(abs(boxes[0]),abs(boxes[1])).max(0)
-              widths=(boxes[1]-boxes[0]+2e-12)*(1+1e-12)
-              incr=223*widths.max(0)+widths.sum(0)
-              for ix in (slice(0,2),slice(2,5)):
-                  unit=sc[ix,None]
-                  # Full old polygon length at each material point is bounded by the sum of the hull maxima for its individual differences.
-                  ao=(abs(dd[:,:,ix])+2*e)*unit;old=np.linalg.norm(ao.reshape(25,ao.shape[1],-1),axis=2).max(1).sum()
-                  fine=np.sum(unit*incr[ix]);tv.append((old+fine)*(1+2e-12)+1e-12)
-              M=np.linalg.norm((heights[2:]+e+corr[2:]+1e-12)*sc[2:,None])*(1+2e-12)+1e-12
-              d=(7.400849e-9,4.484277e-9,3.943056e-9)[slab]
-              k=3.0229;vj=2192*d/(1-d);vb=(tv[1]+M*tv[0]/np.sqrt(lam*(1-d)))/lam
-              stress_var=(vb/(1-d)+np.sqrt(2)*k*(1+d)*vj/(1-d))*(1+2e-12)+1e-12
-              # Pairing by operator-nuclear duality at the endpoint, Frobenius duality inside.
-              endpoint=d/4*min(2*k*(1+d),np.sqrt(2)*M/lam)/(1-d)
-              path=d*np.sqrt(2)/4*stress_var
-              return area,float(endpoint),float(path),[M,lam,*tv]
-          def run(shard):
-              import math
-              from flint import arb,ctx
-              ctx.prec=192
-              def ex(v):
-                  i,j=float(v).as_integer_ratio();return arb(i)/j
-              x,y,U,V,wt,seam=H.loadbody();angles=H.angles(12);sums=[[],[],[],[],[],[]];worst=[]
-              for side,(edges,body) in enumerate(((x,U),(y,V))):
-                  with np.load('correction%d.npz'%side) as z:C=z['bounds'].copy()
-                  assert C.shape==(2,12,len(edges)-1,12,5,3)
-                  for j in range(shard,len(edges)-1,4):
-                      aa=[H.finite_radial(edges,body[sl],j,side,V[sl],seam) for sl in range(3)]
-                      wr=aa[0][1];assert all(np.array_equal(wr,v[1]) for v in aa)
-                      rparts=matrices(wr,1);lo=ex(edges[j]);dr=(ex(edges[j+1])-lo)/2
-                      records=[]
-                      for k,(aw,af) in enumerate(angles):
-                          for a,amat in enumerate(matrices(aw,2)):
-                              q0=arb(4*k+a)/48;q1=arb(4*k+a+1)/48
-                              dq=16*(q1.atan()-q0.atan())
-                              for b,rm in enumerate(rparts):
-                                  r0=lo+b*dr;r1=r0+dr;measure=((r1**2-r0**2)/2 if side else dr)*dq
-                                  wu=float(np.nextafter(float(measure.upper()),np.inf))*(1+2e-13)
-                                  wl=float(np.nextafter(float(measure.lower()),-np.inf))*(1-2e-13)
-                                  # Split the low-degree native tensor in angular and radial material coordinates. Corrections retain their own 12-bin signed boxes.
-                                  ctrl=[view(t[0],af,rm,amat) for t in aa]
-                                  ini=ctrl[0][0];c0=C[:,0,j,k]
-                                  rows=[cell(ini,ctrl[sl],c0,C[:,4*sl:4*sl+4,j,k],side,sl) for sl in range(3)]
-                                  al,ah=rows[0][0];end=max(r[1] for r in rows)
-                                  val=[wl*al,wu*ah,wu*ah*end]+[wu*ah*r[2] for r in rows]
-                                  for t,v in zip(sums,val):t.append(float(v))
-                                  records.append([end+sum(r[2] for r in rows),j,k,a,b,*rows[-1][3]])
-                      worst.append(max(records))
-                      if not (j-shard)%32:print('NATIVE_STRESS_VARIATION',shard,side,j,max(records),flush=True)
-              total=[math.fsum(x)*(1+(1 if i else -1)*1e-11)+(1 if i else -1)*1e-13 for i,x in enumerate(sums)]
-              p=Path('physical-stress-variation-%d.json'%shard);p.write_text(json.dumps(dict(total=total,worst=max(worst),shard=shard),separators=(',',':'))+'\n')
-              print('STRESS_POLYGON_END',shard,total,max(worst),hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
-          if __name__=='__main__':run(int(sys.argv[1]))
-          GAUSS
-          export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
-          python -u parallel.py ${{ matrix.part }}
+          from scipy.linalg import cho_solve_banded
+          import minimax as M
+          S=M.S
+          HARD=np.array([.015225383132953851,5/256,.5,1.]);Q=np.pi/2
+          def weights(kn,t):
+              a=np.zeros(len(kn));j=min(len(kn)-2,max(0,int(np.searchsorted(kn,t,side='right')-1)))
+              u=np.clip((t-kn[j])/(kn[j+1]-kn[j]),0,1);v=u**3*(10+u*(-15+6*u))
+              a[j]=1-v;a[j+1]=v;return a
+          def costs(candidates,ref):
+              return [float(M.gram(y,ref)[0].max())*1e9 for y in candidates]
+          def solve(R,A,Ar,B,Br,shared):
+              # R has a clock axis. A single shared position word enters all clocks with identical derivative.
+              R=np.asarray(R);nt=len(R);nr,nq=R.shape[1:3];chol,s,ridge=M.assemble(A,Ar,B,Br)
+              def step(z):
+                  rhs=M.adjoint(z.mean(axis=0),A,Ar,B,Br)*s
+                  return cho_solve_banded((chol,True),rhs.ravel(),check_finite=False).reshape(s.shape)*s
+              def action(c):return R+M.apply(c,A,Ar,B,Br)[None]
+              def cost(E):return float(M.peak(E.reshape(nt*nr,nq,3)))
+              c=step(-R);E=action(c);best=(cost(E),c.copy());base=cost(R)
+              for count,fac in ((22,.026),(28,.0038),(28,.00065)):
+                  mass=max(base,.015)*nt*nr*nq*fac;Z=E.copy();U=np.zeros_like(R)
+                  for it in range(count):
+                      c=step(Z-R-U);E=action(c);v=1.6*E-.6*Z
+                      ZZ,_=M.prox((v+U).reshape(-1,nq,3),mass);Z=ZZ.reshape(R.shape);U+=v-Z
+                      if it%4==0 or it+1==count:
+                          peak=cost(E)
+                          if peak<best[0]:best=(peak,c.copy())
+                  c=best[1].copy();E=action(c)
+              return best[1].T*1.e-9,[base,best[0],ridge]
+          def run(part):
+              extra=part//2;couple=bool(part%2)
+              ts=np.unique(np.r_[0.,HARD,([1/128,.0625,.125,.25,.375,.625,.75,.875] if extra else [])])
+              L,curve,_,_=M.V.geometry();base0=M.FullSurface(L,curve,0.);cache={0.:base0}
+              def obj(t):
+                  if t not in cache:cache[t]=M.FullSurface(L,curve,t)
+                  return cache[t]
+              anchored=[];archives=[]
+              for j,t in enumerate(HARD):
+                  z=dict(np.load('hard-%d/minimax-whole-%d-3.npz'%(j,j)));assert z['time']==t
+                  a=M.Anchored(base0,obj(t),1+z['aff']);a.coeff=z['waist'].copy();a.aff=z['aff']
+                  for mode,row in enumerate(a.coeff):
+                      for axis in range(3):
+                          if mode>128 or mode%2!=int(axis!=2):row[:,axis]=0.
+                          elif axis==1:row[:,axis]=1j*row[:,axis].imag
+                          else:row[:,axis]=row[:,axis].real
+                  a.coeff[:,0,2]=0.;a.coeff[:,1,:2]=0.
+                  anchored.append(a);archives.append(z)
+              knot0=np.r_[0.,HARD];hist=[];fields=[]
+              def mother(x,q):
+                  b=[]
+                  for t,a,z in zip(HARD,anchored,archives):
+                      dd=M.displacement(x,q,z['c'],int(z['n']),int(z['m']))
+                      b.append(a.grid(x,q)-M.row_grid(obj(t),x,q)+dd)
+                  return b
+              def ongrid(x,q,old,t):
+                  base=M.row_grid(obj(t),x,q);w=weights(knot0,t)[1:]
+                  for c,d in zip(w,old):
+                      if c:base+=c*d
+                  ws=weights(ts,t)
+                  for n,m,C in fields:
+                      mix=np.einsum('t,tab->ab',ws,C)
+                      if np.any(mix):base+=M.displacement(x,q,mix,n,m)
+                  return base
+              for level,(n,m) in enumerate(((65,17),(101,25),(145,33))):
+                  if extra and level==2:n,m=125,29
+                  x=np.unique(np.r_[M.nodes(n,2,.37,.00016),np.geomspace(.00005,.07,22)]);q=np.r_[0.,(np.arange(2*m+27)+.397)*Q/(2*m+27),Q]
+                  old=mother(x,q);poses=[ongrid(x,q,old,t) for t in ts]
+                  init=poses[0];ys=poses[1:];B,Br,_=M.basis(x,n)
+                  jj,jr,_=M.matrices(init,init,q,m);R=[]
+                  for y in ys:
+                      h=M.gram(y,init);R.append(np.stack((h[1],np.sqrt(2)*h[2],h[3]),axis=-1)*1e9)
+                  common,stat=solve(R,-jj,-jr,B,Br,True);del jj,jr,R
+                  dy=M.displacement(x,q,common,n,m)
+                  opts=[]
+                  for v in (0.,.25,.5,.75,1.):
+                      p=costs(ys,init+v*dy);opts.append([max(p),float(np.mean(p)),v,p])
+                  best=min(opts);init=init+best[2]*dy;C=np.zeros((len(ts),)+common.shape);C[0]=best[2]*common;ind=[]
+                  if couple:
+                      for j,y in enumerate(ys):
+                          a,b,r=M.matrices(y,init,q,m);word,sub=solve([r],a,b,B,Br,False);del a,b
+                          step=M.displacement(x,q,word,n,m);test=[(costs([y+v*step],init)[0],v) for v in (0.,.25,.5,.75,1.)]
+                          val,v=min(test);C[j+1]=v*word;ind.append([sub,v,val])
+                  fields.append((n,m,C))
+                  h=dict(n=n,m=m,initial=stat,rank_frame=list(common.shape),step=best,positive=ind,max_coeff=float(abs(C).max()))
+                  hist.append(h);print('TRUE_COMMON_INITIAL_LEVEL',part,level,json.dumps(h),flush=True)
+              # A second material grid at independent clock offsets sees the resulting single C2 trajectory.
+              clocks=np.unique(np.r_[ts,.5*(ts[:-1]+ts[1:]),.014319,.01783,.06719,.2711,.75339,.98591])
+              results=[]
+              for num,nq,shift in ((423,173,.641),(551,193,.223)):
+                  x=np.unique(np.r_[M.nodes(num,2,shift,.00013),np.geomspace(.000012,.072,66),S.X]);q=np.r_[0.,(np.arange(nq)+shift)*Q/nq,Q]
+                  rec=np.zeros((len(clocks),4));labels=np.zeros((len(clocks),2));pos=np.zeros((len(clocks),2))
+                  for l in range(0,len(x),23):
+                      xx=x[l:l+23];old=mother(xx,q);rr=M.row_grid(base0,xx,q);newini=ongrid(xx,q,old,0.)
+                      # The same fixed and revised reference are used at every positive clock.
+                      for it,t in enumerate(clocks):
+                          y=M.row_grid(obj(t),xx,q);orig=y.copy()
+                          for w,d in zip(weights(knot0,t)[1:],old):
+                              if w:orig+=w*d
+                          test=ongrid(xx,q,old,t);peak=M.gram(test,newini)[0]*1e9;ix=np.unravel_index(peak.argmax(),peak.shape);v=float(peak[ix])
+                          if v>rec[it,2]:labels[it]=xx[ix[0]],q[ix[1]]
+                          rec[it]=np.maximum(rec[it],[M.gram(y,rr)[0].max()*1e9,M.gram(orig,rr)[0].max()*1e9,v,M.stats(test,newini)['curvature']])
+                          pos[it]=np.maximum(pos[it],[np.linalg.norm(newini[:,:,0]-rr[:,:,0],axis=2).max(),np.linalg.norm(test[:,:,0]-orig[:,:,0],axis=2).max()])
+                  results.append(dict(grid=[num,nq,shift],clocks=clocks.tolist(),price=rec.tolist(),worst_labels=labels.tolist(),position=pos.tolist()))
+                  print('COMMON_INITIAL_CHECK',part,num,rec.max(0),[(float(t),rec[list(clocks).index(t)].tolist()) for t in HARD],flush=True)
+              # At the true polar center the added spline positions vanish through the second jet.
+              op=S.operators((np.array([0.]),np.array([0.]),np.array([0.,Q])),L,59,32)
+              def po(t):return (op.baseline(t)+op.real(curve(t)))[-1:]
+              R=po(0.);pole=[]
+              for t in clocks:
+                  j=po(t).copy()
+                  for s,z,a in zip(HARD,archives,weights(knot0,t)[1:]):
+                      if a:j+=a*po(s)*z['aff']
+                  pole.append(float(M.gram(j,R)[0].max())*1e9)
+              p=Path('joint-initial-%d.json'%part);f=Path('joint-initial-%d.npz'%part)
+              np.savez_compressed(f,clock=ts,**{'c%d'%j:C for j,(n,m,C) in enumerate(fields)},basis=np.array([(n,m) for n,m,C in fields]))
+              p.write_text(json.dumps(dict(part=part,ts=ts.tolist(),original_anchors=HARD.tolist(),history=hist,checks=results,pole=pole),separators=(',',':'))+'\n')
+              print('FULL_COMMON_INITIAL',part,max(pole),hashlib.sha256(p.read_bytes()).hexdigest(),hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(os.environ['SECTION']))
+          COMMONSTART
+          python -m py_compile joint_initial.py minimax.py
+          python -m pip install --quiet --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python -u joint_initial.py
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: physical-stress-variation-${{ matrix.part }}
+          name: new-common-physical-initial-${{ matrix.section }}
           path: |
-            ${{ runner.temp }}/data/physical-stress-variation-*.json
-            ${{ runner.temp }}/data/parallel.py
-  reduce:
-    needs: science
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: physical-stress-variation-*
-          path: results
-      - name: Price the complete-time gap using the rational variation theorem
-        run: |
-          python - <<'REDUCE'
-          import json,math,hashlib
-          from pathlib import Path
-          paths=sorted(Path('results').rglob('physical-stress-variation-*.json'));assert len(paths)==4
-          j=[json.loads(p.read_text()) for p in paths];out=[]
-          cols=[math.fsum(r['total'][k] for r in j)*(1+(-1 if k==0 else 1)*1e-12)+(-1 if k==0 else 1)*1e-13 for k in range(6)]
-          bound=math.fsum(cols[2:])/cols[0]*(1+1e-12)+1e-15
-          out=dict(area=cols[:2],endpoint=cols[2]/cols[0],variations=[v/cols[0] for v in cols[3:]],total_mean_per_initial_area=bound)
-          p=Path('physical-closed-stress-variation.json');p.write_text(json.dumps(out,separators=(',',':'))+'\n')
-          print('FIXED_METRIC_STRESS_VARIATION',json.dumps(out),hashlib.sha256(p.read_bytes()).hexdigest())
-          REDUCE
-      - uses: actions/upload-artifact@v4
-        with:
-          name: complete-physical-stress-variation
-          path: physical-closed-stress-variation.json
+            ${{ runner.temp }}/data/joint-initial-*.json
+            ${{ runner.temp }}/data/joint-initial-*.npz
+            ${{ runner.temp }}/data/joint_initial.py
