@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：d5520a56b3c5b36581e662e35d528d84967fc465。
+最近已读公开根与本题 README 的提交：463fc54130811d06cc32a536216ef9e5e3c1baa9。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -30,7 +30,7 @@
 
 [全时十六隙764 ppm](results/R940-one-thick-closed-sphere-motion-on-sixteen-cubic-time-intervals-at-764-ppm.md) 整段三次共实际中面，1256107747叶无余。D₀<2.986404、管≥.298648、末邻域双宏。与914 ppm不同g；待真网、同靶1 ppm及精化。
 
-[十九控全联改](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#reoptimizing-all-nineteen-controls-and-their-weighted-tensor) 比较面随控制改变，240时独网814.89→520.32 ppm，最大焦.989638。续固定此靶的实三次、全时界。
+[新混合固定时隙](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#holding-the-reoptimized-tensor-fixed-across-actual-temporal-interpolants) 独网Hermite半程9→24隙2234→521 ppm，71直隙561 ppm；初端误差不因加时消失。续原十八次全域与固定靶空间改形。
 
 ## B global　完整闭球的材料与补面
 

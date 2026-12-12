@@ -355,3 +355,5 @@
 - 2026-12-12 11:50:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 [两余环无时紧性检验](results/R940-a-positive-error-plateau-needs-area-concentration-or-unbounded-metric-gradients-with-no-time-compactness-assumption.md) 保精确腰带双极盘和固定g。有限空间方向与连续时权若正误停滞，必失几何余、诱导g梯度无界或单姿近峰面积不消。余控三者与精化。
 
 - 2026-12-12 11:54:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿三条定标短枝](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#three-short-physical-branches-with-the-true-mark-increment-imposed) 原中面，四分之一姿腰差−.00075独峰4.358 ppm，中姿+.012为61.5 ppm，初支第二站焦失守。续控支间与行程。
+
+- 2026-12-12 11:55:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[新混合固定时隙](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#holding-the-reoptimized-tensor-fixed-across-actual-temporal-interpolants) 独网Hermite半程9→24隙2234→521 ppm，71直隙561 ppm；初端误差不因加时消失。续原十八次全域与固定靶空间改形。

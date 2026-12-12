@@ -51,3 +51,22 @@ See [the constrained branch continuation](https://github.com/Rogerhu12/math-rese
 | 1 | 7 | -0.094 | 252.5502 | 1.042541 | e1b8478dfb0f8eb6517f636333a8b78e8dfaf006f697ab20db260d0ada35322f |
 
 The first quarter-branch step reaches a distinct true mark while its sampled error falls from 4.647 to 4.358 ppm. The middle branch gets to +.012 at about 61.5 ppm without a sampled focal excess. The initial branch already fails the focal test at the second station and has a height sign failure near the pole by the fifth. Neither the spacing between consecutive stations nor the entire surface is certified in this calculation. Larger changes need more than the first tangent predictor, particularly for the initial branch.
+
+## Holding the reoptimized tensor fixed across actual temporal interpolants
+
+**Numerical evidence.** Use the preceding second file arrow-1.npz, all nineteen positions and the same positive weights. All the following interpolants are evaluated against this very same tensor. See [the phase comparison](https://github.com/Rogerhu12/math-research-public/blob/bc148d895b2f856c514879b572b5b62ab14e4b8e/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/bc148d895b2f856c514879b572b5b62ab14e4b8e/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48969927817, archive 16615072736 SHA-256 3e5b581aaab37eade47b03f6f9e1273e82e98de99326f95201dc45b1397a4f11, limits.json SHA-256 c3b241124949e7a10bc022d6d2dcb953a37ca90d01bce551b36728ed77ff2a61.
+
+On the first half choose $n$ intervals at $t_j=(1-\cos(j\pi/(2n)))/2$. Interpolate the full physical polynomial by cubics with its true position and time derivative at both ends of every interval. Test at eleven equally spaced times per interval on 95340 sites per octant, with $R=.298685$. For the separate chords use a greedy variable time lattice with denominator 8640 followed by the same separate spatial checks and six subdivisions of each chord. The reflected half uses the quarter exchange. Values are rounded for display.
+
+| time construction | half-interval count | sampled peak in ppm | focal ratio |
+|:--|--:|--:|--:|
+| Hermite | 9 | 2233.7425 | 0.9961159 |
+| Hermite | 14 | 701.4200 | 0.9841811 |
+| Hermite | 19 | 538.3646 | 0.9853798 |
+| Hermite | 24 | 520.6976 | 0.9869806 |
+| Hermite | 31 | 520.6976 | 0.9870036 |
+| chord | 71 | 560.2760 | 0.9849692 |
+| chord | 61 | 602.6515 | 0.9860003 |
+| chord | 53 | 671.0923 | 0.9866238 |
+
+The sampled Hermite error stabilizes above 520 ppm, close to the initial material error of the polynomial itself. The other components of the geometric checks retain the required signs on this grid. Further time subdivision alone at the very same initial position cannot alter that initial discrepancy. The direct whole-time check should retain the actual degree-18 coefficients, and subsequent spatial improvement should keep this target fixed.
