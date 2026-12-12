@@ -79,6 +79,10 @@ To prove this, separate the symmetric and antisymmetric coefficients of $v\otime
 
 For the original rank-two problem, [R2648](2026-12-12-two-simple-anticyclotomic-factors-and-the-exact-quadratic-jet-criterion-for-the-original-katz-function.md) already ensures the true-point minor is nonzero in the pure anticyclotomic direction. The present result locates that minor among a full independent system of first-order point heights. The extra rational Selmer directions, when present, have no known realization by the algebraic points used in (3). Their absence for infinitely many $p$ remains to be shown.
 
+## Earlier instances and scope
+
+For E225 the [December 9 mixed-height theorem](2026-12-09-the-mixed-height-of-two-rational-points-and-the-ordinary-hamilton-derivative-of-the-coefficient-225-curve.md) already proves nonvanishing of the single alternating point-height entry. In the companion two-curve project, [the 243rd supplement to R57](../../rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-053b0974-20261205/results/R57-two-hundred-forty-third-supplement-the-ordinary-mordell-weil-pfaffian-and-the-original-first-moment.md) proves independence of the four one-sided entries for each of two Gaussian CM curves, and jointly for their eight entries. The present formula uses the symmetric and alternating Ribet products (1) on the Eisenstein curve, realizes all $d^2$ coefficients of an arbitrary independent point set in one common torus calculation, and gives the algebraic-vector classification (7).
+
 ## Sources
 
 * The normalized Ribet logarithm and its formal pairing identity are established in [R2640](2026-12-12-a-nonzero-ribet-logarithm-and-the-de-rham-determinant-of-two-independent-rational-points.md). The cited $p$-adic analytic subgroup theorem is the algebraic-subgroup version of C. Fuchs and D. H. Pham, *The $p$-adic analytic subgroup theorem revisited*. [Original paper](https://arxiv.org/abs/1502.00768).
