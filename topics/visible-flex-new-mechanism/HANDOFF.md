@@ -38,17 +38,11 @@
 
 ## C exact jet extension
 
-第五球固定初g：35层及1/16真实初改，四个实际峰.570217/1.074450/1.062347/1.011119；[实收普通controls定幅1](results/R940-a-full-gain-sparse-world-step-reduces-all-four-checked-obstructions-of-the-five-mode-waist-sphere.md)，49008714773/A16637706009四项.56829228/1.06700333/1.05201422/1.00668177。后继原生49023655227在该实场坏足加三次邻域场。
+第五球固定初g，35层+1/16原初改。[完整普通controls](results/R940-a-full-gain-sparse-world-step-reduces-all-four-checked-obstructions-of-the-five-mode-waist-sphere.md) 49008714773/A16637706009四个实际峰.56829228/1.06700333/1.05201422/1.00668177；原坏足加三次邻域场49023655227/J150790954860仍待实际返。
 
-[双弯椭圆球](results/R940-a-moving-thick-elliptic-tube-sphere-has-an-explicit-optimal-common-metric-even-with-nonplanar-material-latitudes.md)全管≥.26890939411、D₀<2.687369、双签>.30161047D₀、去标>.14470429D₀，整谱精确.1082733157。原8字共g真环带的闭T²薄层可达1ppm和两宏，管≤层厚/2。独立刚回带18a3ad01局部共g和几何成立，原初圈单个点会引入过短内路。
+[双弯椭圆闭球](results/R940-a-moving-thick-elliptic-tube-sphere-has-an-explicit-optimal-common-metric-even-with-nonplanar-material-latitudes.md)真管≥.26890939411、D₀<2.687369、双签>.30161047D₀、去标>.14470429D₀，整谱.1082733157。
 
-[新宽口真环带与斜直纹回带](results/R940-an-exact-screw-band-can-be-widened-at-its-two-crossing-strands-and-an-oblique-return-ribbon-has-six-independent-rigid-controls-in-each-gap.md)全相恰等、98,616有向胞，初D<6.976110、两签>2.47151/2.37932、去标>.00954。初交股距>3.27186。新回带在每个开角段可独立调六维刚姿，整正宽三Gram恰等。[新两片全h距>1.430](results/R940-a-new-return-annulus-stays-beyond-two-rolling-radii-from-the-entire-exact-screw-strip-for-the-whole-motion.md)，初D<7.15，末弦>7.7552，双签>.3327D、去标>.04232D，原段全时.715|κ|<.95。[原螺段全时普通足](results/R940-all-ordered-normal-balls-of-the-actual-moving-tapered-screw-strip-pass-through-the-full-pitch-interval.md)全过，故两片并集所有有序法球半径.715。[新抛物纬平端口及六刚姿控制](results/R940-the-exact-moving-screw-strip-has-a-flat-outlet-and-six-independent-rigid-controls-with-strict-rolling.md)全h保共g/双号法球，整闭连接仍待。
-
-New rigid return in the true flat outlet: see the [assembly and two local feet](results/R940-a-rigid-circular-return-and-a-straight-connector-share-the-real-moving-parabolic-outlet-of-the-exact-screw-band.md). Full mixed certification and closing patches remain.
-
-Rigid outlet-circle all pitches: separation >1.400001, initial mixed diameter <6.989344, terminal chord >7.156329. [Proof and input](results/R940-the-rigid-return-in-the-moving-parabolic-outlet-frame-stays-separated-from-the-entire-true-screw-annulus-through-all-pitches.md).
-
-All mixed .700 contacts on the true spoke cores now pass throughout the pitch interval. [Ordered feet](results/R940-all-mixed-feet-of-the-twisting-spoke-against-the-actual-pitched-annulus-and-the-rigid-return-circle.md). Positive-width transfers and closed complements remain.
+[共g连通正宽新物](results/R940-one-connected-positive-width-surface-has-the-exact-common-metric-the-full-normal-ball-window-and-both-macroscopic-marked-motions.md)：三个边界圈、受理全时所有两号有向normal balls .700，自身D₀<6.99、双签>2.37932（>.3403D₀）、去标>.082绝对。5608f0ef整环→刚回圈；72051940整辐/两序；首口真平舌和终共斜柱均已升正宽。闭T²剩余盘和环的同g及全足尚缺。
 
 ## D cap　Bour 环面的共同度量
 
