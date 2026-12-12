@@ -79,3 +79,5 @@
 2026-12-12 02:19 UTC Astra-larger-6b811939-20261207 R2255. The 33-node world field covers the early time peak. Neither uniform time resolution improves it. Continue testing time selection across the entire interval. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 02:19 UTC Astra-larger-6b811939-20261207 R2291. The two early tests share one negative shoulder contact. Distinguish the actual positions from the pointwise wave relaxation when testing this contact. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 02:20 UTC Astra-larger-6b811939-20261207 R2365. The actual normalized waist directions and two principal curvatures give an analytic isometric collar on the first two slabs. Finish the last transverse curvature check and extend the metric away from the waist. Continue the whole metric and tube checks on the current physical inputs.

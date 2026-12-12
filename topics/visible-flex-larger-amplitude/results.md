@@ -81,3 +81,5 @@
 - [R2255](results/R2255-three-temporal-interpolants-of-the-same-physical-cubic-controls.md) 9、17、33 结点连续位置插值，342 个独立时相的最坏峰 1.640137、1.640137、1.549296 ppb，三层全域均 <.998 ppm。
 
 - [R2291](results/R2291-five-physical-world-spline-levels-with-two-asymptotic-controls-eliminated.md) 八钟五级实物场，容许理想渐近波后第二级最坏 1.491182 ppb；两早时落在同一肩点，未加波实物峰 5.47381、6.82599 ppb。
+
+- [R2365](results/R2365-an-exact-circular-waist-collar-through-three-quarters-of-the-fixed-motion.md) R2151 固定初面在 [0,3/4] 得到完整闭腰周围共同正宽的严格等距双侧嵌入环带，主曲率 <3.0229，腰线位置偏移 <2.72×10⁻⁷。
