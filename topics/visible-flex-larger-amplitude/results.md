@@ -21,3 +21,5 @@
 - [R2830](results/R2830-transfer-of-the-actual-tube-through-a-change-of-initial-position.md) R2698 新初面已通过整球曲率。与 R2818 的接合经二喷控制后，首段 [0,7/512] 全程同时达到厚度和 .184 ppm。
 
 - [R2625](results/R2625-a-three-axis-change-of-the-b-position-lowers-the-measured-shoulder-peak-at-31-over-48.md) 原 B 在 31/48 的三个坐标轴分别缩放后，两套整面持出网的峰值都降至 .252 ppb 以下，但均方根上升。
+
+- [R2707](results/R2707-two-late-positions-on-the-original-b-sphere.md) 原 B 保持初面，.972 和 1 的双网实测上限分别降至 .01466、.011964 ppb，待验全域。
