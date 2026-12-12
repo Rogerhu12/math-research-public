@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-complex-conjugation-and-simultaneous-reversal-on-all-oriented-cm-orbits**](results/R2119-complex-conjugation-and-simultaneous-reversal-on-all-oriented-cm-orbits.md) 已证明。对任意奇合数水平及所有 CM 导子，证明非分裂 Cartan 有向曲线上所有 CM 与尖点的轨道除子，在水平素数处不分歧且复共轭居中的系数域上，复共轭作用等于同时反向。阿贝尔系数域可放宽到惯性阶为奇数。实际符号扭曲后，任一此类闭点的剩余域都不能含在水平处不分歧的 CM 子域。给出 CM 支撑函数取值及 Jacobian 上迹的直接推论。
+
+轨道对称性排除了不加辅助标记而仅靠加这类系数的反向差，但尚未区分所有实际点和特殊点。水平处有偶数惯性的新系数仍可能检测到差异。
+
 [**R2119-a-large-isogeny-on-every-five-cycle-and-the-limiting-law-on-individual-cycles**](results/R2119-a-large-isogeny-on-every-five-cycle-and-the-limiting-law-on-individual-cycles.md) 已证明。固定任一原点 A，记 s(B) 为到 B 的最小底域同源次数的平方根。任一水平 n 上每个 5 同源环都有相邻两点满足 5s(B)s(B')≥n²，且每个长于 2log₅ n+O(1) 的弧段都有这样的边。素水平 p 时，大多数单环上 s/p 分布趋于模曲面标准区域上的 1/y，最大值趋于 2/√3。给出任意固定长度相邻组的联合分布及短同源的精确计数。
 
 很大距离出现在每个环上，且大多数环逼近最佳二维格上界。但不同源簇之间没有统一的同源次数上界，个别环仍可能有异常分布。
