@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-all-fixed-covers-admitting-lifts-of-a-raw-pair-on-the-elliptic-torsion-tower**](results/R2119-all-fixed-covers-admitting-lifts-of-a-raw-pair-on-the-elliptic-torsion-tower.md) 已证明。对整个原椭圆挠点塔，原始有序对商能沿无界 p 提升的固定连通覆盖恰为次数整除 16 的幂映射。对相容十六次根则只有一次覆盖，所有固定 Galois 覆盖保持全群。三个局部极限均为指数函数的 Möbius 变换且遗漏值交集为空。
+
+此为几何全群，不能直接推出有理特殊点全群。若希望由固定覆盖得出一致性，须强迫实际点独有的额外提升。
+
 [**R2119-joint-three-pair-images-from-the-original-denominator-depth**](results/R2119-joint-three-pair-images-from-the-original-denominator-depth.md) 已证明。任何固定有限组 ℓ≥5，在半次幂个实际剖面上，三对曲线在 L 合成全部阿贝尔扩张上同时包含深度 h_ℓ=min_q v_ℓ(d_q) 的三个主同余核。若各 h_ℓ=0，满直积在加入全部有理椭圆挠点后仍保持。用同一真极点的三种惯性位置及共轭简单商的非稳定性。
 
 深度可能任大，更未处理整源上的有限层三对独立性。满像已表明这些二根曲线不可能由有理椭圆挠点统一供应。
