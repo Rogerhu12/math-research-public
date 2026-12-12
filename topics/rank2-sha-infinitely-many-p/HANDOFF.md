@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：c7696b4a2ea64e8c5d4108d7adf2b83e5fb6d79f
+最近读过的提交：3a7d21823c471c1016ae192bda4d5fcba196da97
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2285：Saturated adjacent denominators, strong exterior congruences and an optimal-depth filter on original weights
-
-饱和真邻分母的外项由有限个真实 $D_d$ 控制，混合增量落到同符号强射线。$\log L\sim m\log m$ 可排除直至 $\exp((\log m)^2)$ 的外部好素数。用渐近最小正权的真三点比可完全滤出目标最大公因数，截断光滑分母的对数极限为二减去单零处权重。[完整证明](results/R2285-saturated-adjacent-denominators-strong-exterior-congruences-and-an-optimal-depth-filter-on-original-weights.md)。
-
 ### R2286：All elementary divisors and capitulation maps of the finite twist in the minimal cyclic towers
 
 三对角域内每座循环塔的负扭整个有限主部为 $(\mathbf Z/p^m)^\delta\oplus\bigoplus_i(\mathbf Z/p^{\min(m,s_i)})^2$。在同一组坐标上给出所有限制与余限制。首层到顶层恰杀 $\#\{i:s_i<B\}$ 维，故有一座这种塔杀掉首层恰一半维数，当且仅当原通常主部有限。[完整证明](results/R2286-all-elementary-divisors-and-capitulation-maps-of-the-finite-twist-in-the-minimal-cyclic-towers.md)。
@@ -41,3 +37,7 @@
 ### R2287：The universal half-order bound for capitulation of the rank-one twist and its exact defect
 
 任意全谱循环塔及 $1\le m<j$，负扭有限主部 $Z_m$ 的长度减去向上限制核长度的两倍至少为 $\delta m$，固定 $m$ 的全体塔上最小值恰为 $\delta m$。另有 $(\mathbf Z/p^m)^\delta$ 子商。无须指定三对角域，某层限制核阶平方等于全群阶，或某层指数小于 $p^m$，均等价于原主部有限。[完整证明](results/R2287-the-universal-half-order-bound-for-capitulation-of-the-rank-one-twist-and-its-exact-defect.md)。
+
+### R2288：A degree-five divisor from the quartic unit and ordinary class number growth on a smooth conic
+
+真四次单位的二阶关系在光滑锥上是次数五线丛截面，非零即高层及 $p^4$ 倍整平方商最多五个循环方向。无须假设非零，每个顶层普通类数比至少 $p^4$，至多十条外至少 $p^5$。最小等号迫全联合四次单位指数恰 $p$，并给整个 $p^2$ 次中间域的真整单位范数。[完整证明](results/R2288-a-degree-five-divisor-from-the-quartic-unit-and-ordinary-class-number-growth-on-a-smooth-conic.md)。
