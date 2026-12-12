@@ -370,3 +370,5 @@
 - R940 已证明 [一般三镜球严接实腰](results/R940-the-exact-moving-waist-in-any-three-mirror-metric-by-one-linear-radial-integral-equation.md) 无等长经线假设。线性径向积分加极部收缩严解Codazzi，余P=XY−abh²+pᵣ+dₛ。
 
 - R940 [十阶四步球全管](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#the-complete-normal-tube-of-the-four-step-degree-ten-sphere) 最后1835129地址0余，reach≥.710338>D₀/10，两签与去标同物；另两步球的[同三点同权证](results/R940-one-fixed-material-annulus-through-all-the-macro-marks-can-be-made-common-to-arbitrary-precision-at-every-physical-time.md#three-material-points-certify-both-signs-on-the-actual-two-step-sphere)两号各>2.13519359。
+
+- [两步真球三条初末内距各自严格不交](results/R940-one-fixed-material-annulus-through-all-the-macro-marks-can-be-made-common-to-arbitrary-precision-at-every-physical-time.md#the-three-original-marked-distances-require-a-physical-or-endpoint-change)，原三标配对误差须>.17375640。另有[固定三标后任第四点的精确窗口与整面积检验](results/R940-three-protected-spherical-marks-give-a-sharp-fourth-point-window-and-bounded-tests-of-the-whole-physical-area.md)，每一项在1 ppm下容差不足4.000000000001 ppm。
