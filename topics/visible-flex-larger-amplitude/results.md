@@ -79,3 +79,5 @@
 - [R2282](results/R2282-two-one-sided-asymptotic-constraints-on-the-moving-material-splines.md) 原 R2151 三钟两格，放开鞍区而改拟两条单侧条件，仅细格 5/256 的外部和零向超额同时降低。其真实位置峰仍 50.16629 ppb。
 
 - [R2255](results/R2255-three-temporal-interpolants-of-the-same-physical-cubic-controls.md) 9、17、33 结点连续位置插值，342 个独立时相的最坏峰 1.640137、1.640137、1.549296 ppb，三层全域均 <.998 ppm。
+
+- [R2291](results/R2291-five-physical-world-spline-levels-with-two-asymptotic-controls-eliminated.md) 八钟五级实物场，容许理想渐近波后第二级最坏 1.491182 ppb；两早时落在同一肩点，未加波实物峰 5.47381、6.82599 ppb。

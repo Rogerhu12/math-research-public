@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 24e20f1992c845f95f149811a5466925d493e43f
+Latest README comparison: aade32118d532ecbcdf6898d66a8d694d64ad526
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/c507b15037c55ab5719d2c19dc8c404ed209d2b3/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2171 and R2257 certify the whole fourth-level convex family at .869 ppm and reach .3308. R2265 measured .001560152 ppm at 519 times. R2178 shows that four clocks are insufficient for a new initial design. Use the full eight-block R2162 matrix when solving all sections. The immediate goal is whole-interval refinement to around 1e-11 with the reference held fixed. Keep new initial designs separate. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -51,3 +51,5 @@ Latest README comparison: 24e20f1992c845f95f149811a5466925d493e43f
 [R2282](results/R2282-two-one-sided-asymptotic-constraints-on-the-moving-material-splines.md) 原 R2151 三钟两格，放开鞍区而改拟两条单侧条件，仅细格 5/256 的外部和零向超额同时降低。其真实位置峰仍 50.16629 ppb。
 
 [R2255](results/R2255-three-temporal-interpolants-of-the-same-physical-cubic-controls.md) 9、17、33 结点连续位置插值，342 个独立时相的最坏峰 1.640137、1.640137、1.549296 ppb，三层全域均 <.998 ppm。
+
+[R2291](results/R2291-five-physical-world-spline-levels-with-two-asymptotic-controls-eliminated.md) 八钟五级实物场，容许理想渐近波后第二级最坏 1.491182 ppb；两早时落在同一肩点，未加波实物峰 5.47381、6.82599 ppb。
