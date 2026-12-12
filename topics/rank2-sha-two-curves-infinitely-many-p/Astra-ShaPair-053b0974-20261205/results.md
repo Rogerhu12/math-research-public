@@ -393,3 +393,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.793.** [One integer matrix of each order for all study primes, with every Smith factor recording the ordinary test](results/R57-793.md). 对每个 B 用前 2B 项构造一张整数矩阵。所有 hₚ p≤2B 的充分大素数同时适用，每个 Smith 因子的赋值截到 L+1 都等于两行原指数之小者截到相同深度，模 p 非零即满列秩。
 
 - **R57.794.** [A single primitive with exact local indices on both types throughout an interval](results/R57-794.md). 一个长度为 O(X) 的正整系数组合在 p≤X 的所有充分大素数上、每个截断精确检出原指数，已知精度损失的对数和 O(X log X)。所有移位的公共高斯分母对数只有 O(log² X)。
+
+- **R57.795.** [The exact size order of the large split denominator cost in the consecutive angular construction](results/R57-795.md). R792 的具体 G、W 在两条原行上的前 N 阶，仅大于角参数上限的分裂素数所给对数分母就达 Θ(N²)。结论已包含真实 theta 导数、分母和坐标换回的抵消。
