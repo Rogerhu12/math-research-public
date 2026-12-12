@@ -14,7 +14,7 @@ disks=angular.disks
 shared=disks.shared
 
 
-def recover(parent,make):
+def recover(parent,make,rad):
     previous=json.loads(next(parent.rglob('positive-averages-of-the-attained-moving-hu-longitudes-and-their-own-initial-metrics.json')).read_text())
     if len(previous['independent'])<2:raise ValueError('the completed independent Hu fields are required')
     def score(field):
@@ -22,7 +22,7 @@ def recover(parent,make):
         return np.log1p(p['gram'])+.60*np.log1p(p['focal'])+.32*np.log1p(p['ordinary'])+5.0*max(0.,.810777-min(signed))
     candidates=[q for q in previous['independent'] if q['parameters'][0]]
     chosen=min(candidates,key=score)
-    base,tags,knots,_=angular.recover(parent,make)
+    base,tags,knots,_=angular.recover(parent,make,rad)
     width,turn,amp,inner,outer=chosen['parameters']
     def world(n,nu,r,times):
         z,r=base(n,nu,r,times);w=angular.weight(r,inner,outer)
@@ -196,7 +196,7 @@ def select(A,b,kind,x,y,D,trust,penalty):
 
 
 def run(settings,parent,make,geom,saved):
-    world,tags,knots,chosen=recover(parent,make);ps=parameters();flag=settings['flag'];rad=settings['tube']
+    rad=settings['tube'];world,tags,knots,chosen=recover(parent,make,rad);ps=parameters();flag=settings['flag']
     centers=np.array([v[0] for v in tags]);ranges=np.array(settings['Plate'].SPANS).ravel()
     hot=[max(chosen['sections'],key=lambda row:row[k])['t'] for k in ('gram','focal','ordinary','opposite','rim')]
     times=np.unique(np.r_[0.,.25,.5,.75,1.,hot])
