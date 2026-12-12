@@ -37,7 +37,7 @@ def matrix(p):
     return np.array([[xx,xy,0.],[xy,yy,0.],[0.,0.,zz]])
 
 
-def solve(z,ref,q,t,shape,r,aux,cap,waist):
+def solve(z,ref,q,t,shape,r,aux,cap,waist,slack=None):
     T=z[:,1:3];T0=ref[:,1:3];W=np.linalg.inv(np.linalg.cholesky(T0@T0.swapaxes(1,2)));U=W@T
     N=aux['N'];ns=row(N)
     b=np.einsum('pki,pi->pk',z[:,3:],N)[:,[0,1,1,2]].reshape(-1,2,2);B=W@b@W.swapaxes(1,2)
@@ -60,8 +60,13 @@ def solve(z,ref,q,t,shape,r,aux,cap,waist):
     if t==1.:
         h=np.stack((waist[0,0]-waist[2,0],waist[1,0]-waist[3,0]))
         if np.max(abs(h[:,2]))>2e-10:raise ValueError('the terminal protected material chords must be horizontal')
-        h[:,2]=0.;h/=np.linalg.norm(h,axis=1)[:,None]
-        eq=np.c_[row(h),np.zeros(2)];eqb=np.ones(2)
+        h[:,2]=0.;lens=np.linalg.norm(h,axis=1);h/=lens[:,None]
+        if slack is None:
+            eq=np.c_[row(h),np.zeros(2)];eqb=np.ones(2)
+        else:
+            short,long=slack
+            append(row(h[short:short+1]),(1+.003999/lens[short])**2)
+            append(-row(h[long:long+1]),-(1-.499999/lens[long])**2)
     elif t==0.:return [*identity,0.]
     p=identity.copy();e=0.
     def active(v):
@@ -107,16 +112,29 @@ def run(world,first,middle,axis,grid,cylinder,contact,r,folder,times,score):
         p=v['material_feet'];labels.extend([*p[:4],p[5],*p[6]])
     q=secants.canonical(grid(18,39,.382,labels));base=shape(0.,q)
     waist_q=np.c_[np.zeros(4),np.arange(4)/4];wa=shape(1.,waist_q)
+    Dcap=3225349463/1562500000
+    initial_waist=shape(0.,waist_q)
+    lengths=lambda z:np.linalg.norm(z[:2,0]-z[2:,0],axis=1)
+    before=lengths(initial_waist);after=lengths(wa);short=int(np.argmax(before-after));long=int(np.argmax(after))
+    slack=(short,long) if (short!=long and (before[short]-after[short])/2>.3*Dcap+.0025 and
+                            (after[long]-Dcap)/2>.3094) else None
+    obj['waist_bounds']=dict(initial=before.tolist(),terminal=after.tolist(),diameter_bound=Dcap,short=short,long=long,
+                             certified_parent_slack_used=bool(slack is not None))
     obj['all_affine_terminal_floor']=separator.run(shape(1.,q),base,q,wa);save()
+    print('FIFTH SPECTRAL FLOOR WITHOUT ANY ENDPOINT CHORD CONDITIONS',
+          obj['all_affine_terminal_floor']['all_affines_without_macro_constraints'].get('uniform_error_floor'),flush=True)
     print('THREE ACTUAL DIRECTIONS AND ALL TERMINAL AFFINE METRICS',obj['all_affine_terminal_floor'].get('uniform_error_floor'),
           obj['all_affine_terminal_floor']['relaxed_all_affine_lp'],flush=True)
-    caps=(1.,1.06,1.20,1.61,2.30);states=[[] for _ in caps]
+    caps=(1.,1.06,1.20,1.61,2.30);states=[[] for _ in caps];relaxed=[None for _ in caps]
     for t in knots:
         z=shape(float(t),q);pk,aux=secants.contact(z,base,r,cylinder(float(t),q),q,t,shape,contact)
-        for i,cap in enumerate(caps):states[i].append(solve(z,base,q,t,shape,r,aux,cap,wa))
+        for i,cap in enumerate(caps):
+            states[i].append(solve(z,base,q,t,shape,r,aux,cap,wa))
+            if t==1. and slack is not None:relaxed[i]=solve(z,base,q,t,shape,r,aux,cap,wa,slack)
         obj['working'].append(dict(t=float(t),metric=[v[-1] for v in states],old=pk.tolist()));save()
     candidates=[(None,np.tile(identity,(len(knots),1)))]
-    for cap,vals in zip(caps,states):
+    alternatives=list(zip(caps,states))+[(str(c)+'-slack',vs[:-1]+[last]) for c,vs,last in zip(caps,states,relaxed) if last is not None]
+    for cap,vals in alternatives:
         if not any(v is not None for v in vals):continue
         co=np.asarray([identity if v is None else v[:4] for v in vals])
         if not any(abs(co-c).max()<1e-8 for _,c in candidates):candidates.append((cap,co))
@@ -147,7 +165,14 @@ def run(world,first,middle,axis,grid,cylinder,contact,r,folder,times,score):
             if t==1.:
                 check=transform(t,waist_q)
                 data['terminal_chord_squared_errors']=[float(abs(np.sum((check[i,0]-check[i+2,0])**2)-np.sum((wa[i,0]-wa[i+2,0])**2))) for i in (0,1)]
-                if max(data['terminal_chord_squared_errors'])>1e-7:raise ArithmeticError('lost a terminal horizontal displacement witness')
+                lens=lengths(check)
+                data['terminal_marked_margin']=(before[short]-lens[short])/2-.3*Dcap
+                data['terminal_unmarked_diameter_witness']=(lens[long]-Dcap)/2
+                if str(info['focal_cap']).endswith('-slack'):
+                    if lens[short]-after[short]>.004 or after[long]-lens[long]>.50:
+                        raise ArithmeticError('lost a protected terminal macro margin')
+                elif max(data['terminal_chord_squared_errors'])>1e-7:
+                    raise ArithmeticError('lost a terminal horizontal displacement witness')
             info['rows'].append(data)
         save()
     for item in obj['independent']:
