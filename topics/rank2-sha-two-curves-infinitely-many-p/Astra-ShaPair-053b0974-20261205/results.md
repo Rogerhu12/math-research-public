@@ -353,3 +353,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.773.** [Impossibility of finite cancellation on the unit disk, and of infinite cancellation with one base](results/R57-773.md). 单位盘上的整解析输入在有限个不同旋转下若和为零，则全部为零。先从椭圆逆函数边界得到有理性，再用 theta 平移交换子证明独立。单个基底的全部整数幂也不能相消。
 
 - **R57.774.** [Two fixed angular generators suffice, with necessarily unbounded transverse support](results/R57-774.md). 原多项式单位盘分解可把组内辅助旋转限制在 5 与 13 两个固定素数的非负幂。第二个指数可任意缓慢增长。但每个非零正编号组的两个指数均无界，任一新纪录层上另一方向的跨度必趋于无穷。
+
+- **R57.775.** [Vanishing on the full local additive group and support at the moving primes](results/R57-775.md). 对任意慢增长的双基分解，逐块推前到整个局部域的测度和为零，有统一周期测试误差界。一个列表中每个变动辅助素数处，通常主部的原对数导数恰等于单组一侧的导数，另一侧测度支撑缩入真子群。
