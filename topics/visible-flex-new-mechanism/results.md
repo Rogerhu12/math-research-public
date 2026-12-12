@@ -409,3 +409,5 @@
 - [C 的真螺环闭T²与两签](results/R940-the-embedded-exact-screw-annulus-closes-to-a-torus-with-arbitrarily-small-metric-error-and-both-macroscopic-witnesses.md) 全h嵌入经48×1024有向覆盖，原环边界链数绝对值1。独立光滑闭T²对同一静g任意小误差兼两记号宏和去标，薄壳法管上界d/2；完整厚闭物另待。源与回件见正文。
 
 - R940 已证明 [焦压力上的测地加速度](results/R940-geodesic-defect-and-first-derivative-separation-of-the-two-focal-signs-on-singular-pressure.md) 定向协变导隔离两号，卷积主方向在受力点均方逼近；余率有隙时，测地缺陷L¹(ρ)=O(h¹ᐟ⁴)。非流线开片。
+
+- R940 已证明 [整时457六网格](results/R940-two-simultaneous-displacement-bounds-and-six-meshes-for-the-108-span-motion.md) 108段同刻两证，t≈.99956336 材料>.30000000991D₀、无标>.00004250726D₀，中央无标>.0145689253D₀。续改真像。
