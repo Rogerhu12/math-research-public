@@ -341,3 +341,5 @@
 - 2026-12-12 14:24:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[实球双极与曲腰同接](results/R940-one-actual-thick-sphere-motion-exact-on-a-curved-waist-belt-and-both-polar-disks.md) 118段整时单g在原腰邻改曲率为1/7，开腰带及两极盘精确，闭面1460 ppm、管>.29872、双宏。余两环。 [旧靶52次](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#both-polar-and-waist-tests-at-degree-52-on-the-older-fixed-mixture)选网618.502 ppm、焦.993874。
 
 - 2026-12-12 15:02 UTC C [第五球实际切向八分步](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md#actual-tangent-first-jets-on-the-focal-corrected-quarter) 固定初谱误 .572430→.569769，焦与普通弦同步改善，柱足比升至1.011757；已启动从同一八分步调整柱足实际位置与一阶导的全时独立检验。
+
+- 2026-12-12 15:12 UTC C [自由螺旋频率的真双肩](results/R940-a-free-screw-frequency-preserves-the-metric-and-both-rolling-balls-on-two-separated-moving-Hu-patches.md)同一初形、p到.4、ω到2.4，远片三Gram精确，两有序足/焦<.628510，全部时间两片净距>.54355156。实体补环168系数后终态独网谱/焦/普通足 .334813/1.200847/1.178077，仍缺全环及两端帽。
