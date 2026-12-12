@@ -40,3 +40,5 @@
 - [R2638](results/R2638-a-twelvefold-drop-at-the-entry-to-the-second-high-interval.md) 固定 B 的 .622 全球最大谱差从大于 .07949468 ppb 降到小于 1/160 ppb，严格降逾十二倍。
 
 - [R2619](results/R2619-surface-normal-start-and-physical-return-cost-on-a-complete-shoulder-ring.md) 真环以曲面法向图起始，过渡峰从 15.56 降至 3.074 ppb 内，仍高于对应原环。
+
+- [R2646](results/R2646-one-common-reference-for-the-thirteen-full-residual-quadratics.md) 原 B 的十三张全残差线性二次型统一求极小极大，最大带罚 RMS 从 .857074 降到 .336087 个 1e−11 单位。
