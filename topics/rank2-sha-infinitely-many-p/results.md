@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2265（A full cyclic Heegner field of the exact order for every divisible usual class）**。任意原可除群的阶 $p^B$ 类都可在一个次数恰 $p^B$ 的全谱驯循环域上消失，整个 Weil–Châtelet 限制核就是它生成的线，无须约化部分为零。任两条独立可除类由同一真实轨道在次数恰为两阶之积的域上同时消去。[完整证明](results/R2265-a-full-cyclic-heegner-field-of-the-exact-order-for-every-divisible-usual-class.md)。
+
 - **R2264（Simultaneous near-minimum valuations at every Taylor order in a small primitive window）**。同一质量一有理乘子保留原一导，在各保留素数及所有 $d_p\le t\le T$ 同时把可达最小估值误差压到 $\lceil\log_p(2T)\rceil$。与小整数窗合用只多 $O(m+\pi(m)\log T)$ 高度，仍缺主常数节省。[完整证明](results/R2264-simultaneous-near-minimum-valuations-at-every-taylor-order-in-a-small-primitive-window.md)。
 
 - **R2263（One simultaneous norm and the split-prime formula for the cubic class conic）**。全部严格线的联合域上 Hasse 范数障碍只有平方特征。一个三次椭圆单位是联合范数，解可移至至多 $d$ 个完全分裂素位，除子第一矩与平方 Artin 类给出 R2260 的二次式。[完整证明](results/R2263-one-simultaneous-norm-and-the-split-prime-formula-for-the-cubic-class-conic.md)。
