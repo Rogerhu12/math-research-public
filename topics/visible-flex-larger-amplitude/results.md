@@ -33,3 +33,5 @@
 - [R2667](results/R2667-transporting-a-changed-initial-surface-back-to-the-b-metric.md) 转回原 B 时，.972 理想切框低于 .006 ppb，实际位置误差超过 14 ppb，投影为可积场仍超过 10 ppb。
 
 - [R2726](results/R2726-two-strict-decreases-on-the-full-pair-of-interior-intervals.md) 同一 B 初面及两个高峰时段的并集上，整时整球真最大值连续两次严格下降。八次大于 566.448 ppb，十六次在 125.586 与 350 之间，正分母有理运动低于 20。
+
+- [R2597](results/R2597-one-scalar-per-antipodal-meridian-closes-both-physical-poles.md) 每条对跖半子午线只需一个总长标量即可在原两极固定时精确配准，位置改动小于 4.4e−5，配准保持整像。
