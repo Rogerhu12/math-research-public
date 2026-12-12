@@ -422,3 +422,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 22:15:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 [短螺片去标见证](results/R940-a-short-open-screw-patch-forces-a-quantitative-unmarked-gap-after-arbitrary-closed-completions.md) 同一短片五法定螺距，分离足够的末段任意闭补均有一刻δE≥10⁻¹⁴⁰。可换远端，仍须管与共同g。
 
 - 2026-12-12 22:16:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 修正五法向估计中平移项，含中心到轴的至多4，取10。原10³⁴√η余量及去标结论不变。
+
+- [A separately bendable return sheet on the revised screw body](./results/R940-a-separately-bendable-return-sheet-of-positive-area-on-the-same-connected-exterior-boundary-as-the-revised-screw.md) has fixed material area .79807 and exact fixed first form throughout. The 309-leaf all-time mixed-ball cover and 37-leaf exterior-connection cover keep the new sheet on the unbounded boundary, together with the original screw at both endpoint neighborhoods. Initial body diameter <8.654943. Full smooth closed matching remains open.
