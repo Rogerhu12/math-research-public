@@ -1,0 +1,214 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-721]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-721
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6"
+          root="aaab1fabd751117ca136844e2163e6442ee15917"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              assert git("remote","get-url","--push","origin",cwd=repo)==url
+              assert git("rev-parse","HEAD^",cwd=repo)==git("rev-parse","origin/"+branch,cwd=repo)
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s in [topic+k for k in ["log.md","results.md","HANDOFF.md"]] or re.fullmatch(topic+r"results/R[0-9a-zA-Z_.-]+\.md",s) or s in [spec[1] for spec in research if spec[0]==branch] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              later=research[research.index(spec)+1:]
+              if any(obj[1]==path and obj[3]==was for obj in later):print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              if len(lg.encode())>12000:
+                  lg="# visible-flex-larger-amplitude research log\n\n[Complete log through the preceding record](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+lp+"). All previous records and their earlier log links are preserved there. See [open problems](open.md) and [global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in lg.splitlines() if s.startswith("2026-")][-6:])+"\n"
+              if len(rs.encode())>11000:
+                  rs="# 结论索引\n\n[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+rp+"). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.\n\n"+"\n\n".join([s for s in rs.splitlines() if s.startswith("- [R")][-8:])+"\n"
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680 or n=="R2378":
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2263 sharpened the fourth convex-family bound to 43.458869 ppb. R2301 measured 1.474880 ppb with twelve directions, but R2317 rules out the required tolerance in that simplex. [R2389](results/R2389-a-complete-thick-physical-sphere-containing-an-exact-fixed-metric-waist-band-for-all-times.md) inserts an exact waist band into a thick closed sphere with a separate 61 ppb bound. R2184 has both rigid polar disks and exactly the angular metric everywhere but lacks the full annular error and curvature estimate. [R2319](results/R2319-a-physical-horizontal-strip-transverse-to-both-asymptotic-lines-for-all-time.md) proves all-time transverse height bands, and R2339 gives actual physical shortening on them. R2322 and R2342 give first-order signed corrections without a finite step size. R2351 controls the nonflat curvature signs, R2338 separates the polar and saddle Gauss images. R2391 excludes common nonresonant waves even with independent normal heights on that reference. R2387 reduces the narrow central peak at .51953125 to .118288 ppb with a real physical wave but the tapers then cost 2.841673 ppb. R2350 and R2374 give the cubic profile correction and its residual, R2378 gives the intrinsic transport law. Fit the carrier and tapered loads together. Separately R2246 Tile 3 peaks near 45/64 even with matched radial knots. R2354 varies a second shared initial field, check also the polar rim at t=1. Do not mix the resulting metrics. Preserve the same metric, physical parameters and whole time interval to about 1e-11. Use the complete eight-block R2162 solve. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              h=re.sub(r'\n2026-12-12 UTC\. Terminal reconnected[^\n]*', '', h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          
+          head=pull()
+          for prior in ("results/R2519-continuous-time-half-order-control-at-a-moving-real-material-characteristic.md","results/R2515-periodic-boundary-stress-and-continuous-clock-estimates-on-the-saddle-annulus.md","results/R2501-zeroth-order-continuation-for-the-exact-metric-on-a-material-annulus.md"):
+              if rev(topic+prior):print("ALREADY",prior)
+          for v in json.loads(r'''[{"num":2519,"message":"Continuous-time half-order control at a moving real material characteristic","entry":"[R2519](results/R2519-continuous-time-half-order-control-at-a-moving-real-material-characteristic.md) 特征随时横移给出负时间范数中的空间半阶估计，R2511 射线邻锥适用全时。","log":"Proved the continuous-time half-order averaging estimate and applied it on the real three-root cone.","files":[{"path":"results/R2519-continuous-time-half-order-control-at-a-moving-real-material-characteristic.md","body":"# R2519. Continuous-time half-order control at a moving real material characteristic\n\nLet $t$ range over an actual interval of movie time. On a smooth material coordinate patch suppose the simple characteristic branch of the reduced first-order symbol factors as an elliptic multiple of $\\xi_x+a(t,x,q)\\xi_q$, with $|\\partial_t a|\\ge c>0$. After localizing in the interior set $X_t=\\partial_x+a\\partial_q$. For every $s>1/2$ and compactly supported smooth amplitude $z(t,x,q)$ one has\n$$\n \\|z\\|_{H^{-s}_t H^{1/2}_{x,q}}\\le C_s\\big(\\|X_t z\\|_{L^2_{t,x,q}}+\\|z\\|_{L^2_{t,x,q}}\\big).\n$$\nThe estimate uses an entire time interval and permits arbitrarily close clock directions. Zero extension inside a larger time circle defines the displayed negative norm. The same estimate holds after multiplying the output by any fixed smooth function of $t,x,q$.\n\n**Characteristic averaging.** Write $\\alpha_{t,r}(x,q)$ for the $q$-coordinate of the $X_t$ characteristic at $x=r$, passing through $(x,q)$. Then $\\alpha_x=-a\\alpha_q,\\ \\alpha_q>0$, and\n$$\n \\det(\\nabla_{x,q}\\alpha,\\nabla_{x,q}\\partial_t\\alpha)=(\\partial_t a)\\alpha_q^2 .\n$$\nFor fixed $r$, $A_r F(x,q)=\\int k(t,r,x,q)F(t,\\alpha_{t,r}(x,q))\\,dt$ is a localized generalized Radon transform of order $-1/2$. To check the canonical graph condition, its kernel has phase $\\eta(\\alpha-u)$. The output covector is $\\eta\\nabla\\alpha$. Its derivative with respect to $(t,\\eta)$ has determinant $\\pm\\eta(\\partial_t a)\\alpha_q^2$. Conversely the input data fix $t,\\eta,\\alpha,\\eta\\partial_t\\alpha$ up to sign conventions, which recover $(x,q)$ locally by the same determinant. Thus the graph Fourier integral operator estimate gives $A_r:L^2_{t,u}\\longrightarrow H^{1/2}_{x,q}$. A finite cutoff partition yields uniform constants for compact $r$-ranges. All characteristic derivatives and this determinant vary uniformly. A factor $e^{int}$ can be put entirely on $F$, so the bound is uniform in the temporal Fourier index $n$. [Generalized Radon transforms and their Sobolev order](https://doi.org/10.1007/s12220-016-9729-4).\n\nUse Duhamel from a slice below the compact spatial support. Write $F=X_tz$. At each $r$ the average is $A_r(e^{int} F(t,r,\\cdot))$, multiplied by the indicator $x\\ge r$ and integrated in $r$. The indicator has norm one on $L_x^2 H_q^{1/2}$; Minkowski and Cauchy–Schwarz on the bounded $r$ interval therefore give that norm uniformly in $n$. Cutoffs and smooth zeroth-order factors add $C\\|z\\|_2$. The same conclusion holds for $az$ by using $a$ in the smooth amplitude. For the full spatial norm use the equation for the time coefficient $z_n=\\int e^{int}z_t\\,dt$, which gives\n$$\n \\partial_x z_n=F_n-\\partial_q(az)_n+((\\partial_q a)z)_n .\n$$\nThe right side is uniformly bounded in $L_x^2H_q^{-1/2}$. The Fourier inequality $|\\xi_x|\\le(\\langle\\xi_q\\rangle+\\xi_x^2/\\langle\\xi_q\\rangle)/2$ gives the complete $H^{1/2}_{x,q}$ bound. Square and sum with weight $\\langle n\\rangle^{-2s}$. This proves the estimate. Equivalently, for a scalar source supported inside the patch, transposition of the outgoing-zero Cauchy solver and its energy estimate give an interior $L^2_{t,x,q}$ solution bound for incoming-zero transport in terms of the source $H^s_tH^{-1/2}_{x,q}$ norm (with an interior cutoff on the source). Time regularity is spent explicitly here. The estimate does not control a uniform-time norm of the solution.\n\n**Several time roots of the same ray.** At a simple projective root write $Q(t,x,q,\\theta)=B_t(v_\\theta,v_\\theta)$ in unit angular coordinates. Then $\\dot\\theta=-Q_t/Q_\\theta$. A nonzero $Q_t$ is exactly the temporal transversality used above, after choosing a transverse $x$ coordinate. At the R2483 material triple the three $Q_t$ and all three $Q_\\theta$ are separately bounded away from zero. The three disjoint time neighborhoods each satisfy the estimate on a common open material/covector cone. Applying it to a time partition gives the estimate across their union without any pairwise slope-separation factor. If all remaining clocks on that ray are elliptic, compactness extends this argument to the full original time interval on a smaller common cone, as R2511 verifies. Elliptic clocks are controlled by their order-one parametrix. Smooth order-zero row changes and conic cutoff commutators contribute the displayed $L^2$ term. This applies to the adjoint scalar reduction of R940 without using its shared initial-metric column. An estimate on the full cotangent circle, nonlinear closing of the movie, and compatibility at its outer spatial boundary require further work.\n\n[Directed three-clock data](https://github.com/Rogerhu12/math-research-public/actions/runs/48943809368) · [R940 physical symbol reduction](https://github.com/Rogerhu12/math-research-public/blob/8deb0e2a4b2f00b73c3303cf126debb27101e5a0/topics/visible-flex-new-mechanism/results/R940-a-local-half-derivative-right-inverse-at-the-actual-crossing-waist-directions.md).\n"}]},{"num":2515,"message":"Periodic boundary stress and uniform continuous-clock estimates on the actual saddle annulus","entry":"[R2515](results/R2515-periodic-boundary-stress-and-continuous-clock-estimates-on-the-saddle-annulus.md) 全时鞍环两分量牵引的充要配对和一致能量估计，真实二阶位移跨结连续。","log":"Identified the periodic terminal tractions and proved clock-uniform stress and native join estimates.","files":[{"path":"results/R2515-periodic-boundary-stress-and-continuous-clock-estimates-on-the-saddle-annulus.md","body":"# R2515. Periodic boundary stress and uniform continuous-clock estimates on the actual saddle annulus\n\nUse the R2151 material cylinder $a\\le x\\le b,\\ q\\in\\mathbb R/2\\pi\\mathbb Z$. On $[.273232,1.056029]$, the directed certificate gives $K<0$ and $dx(v)\\,dz(v)>.0625$ for either normalized asymptote at every original time. In particular $B_{22}=B_{qq}\\ne0$. Compactness gives a common positive lower bound on $|B_{22}|$, on $-\\det B$, and on the separation of the two characteristic speeds. The following first-variation result describes the boundary condition left by an exact evolution across the whole circumference. R2510 treats nonlinear development.\n\nWrite $u_i=V\\cdot P_i,\\ h=V\\cdot n$ for the actual world displacement. For prescribed squared-metric variation $S$, the three equations are $S_{ij}=\\nabla_i u_j+\\nabla_j u_i-2hB_{ij}$. Put $d=B_{11}/B_{22},\\ e=B_{12}/B_{22}$. Eliminating $h=(\\nabla_2u_2-S_{22}/2)/B_{22}$ gives\n$$\n Lu=\\partial_xu+M\\partial_q u+Cu=f,\\qquad\n M=\\begin{pmatrix}0&-d\\\\1&-2e\\end{pmatrix},\\qquad\n f=((S_{11}-dS_{22})/2,\\ S_{12}-eS_{22}).\n$$\nThe rows of $C$ are $-\\Gamma_{11}+d\\Gamma_{22}$ and $-2\\Gamma_{12}+2e\\Gamma_{22}$. Its characteristic speeds are $-e\\pm\\sqrt{e^2-d}$. The smooth positive symmetrizer given by the sum of squares of the two real spectral projectors has uniform bounds and uniformly bounded first derivatives on the finitely many native radial pieces. Periodicity cancels the angular boundary term in the energy estimate. The symmetrizer is continuous across the radial joins.\n\nLet $U_t(x,s)$ be the homogeneous evolution. For initial trace $g_t$, the unique other trace is\n$$\n b_t=U_t(b,a)g_t+\\int_a^bU_t(b,s)f_t(s)\\,ds .\n$$\nAll possible pairs of tangential boundary values are characterized by this identity for each original $t$, including $t=0$. Equivalently for every smooth periodic terminal covector $z_t$ solve $L_t^* w_t=-\\partial_x w_t-\\partial_q(M_t^T w_t)+C_t^T w_t=0,\\ w_t(b)=z_t$. Then\n$$\n \\langle b_t,z_t\\rangle-\\langle g_t,w_t(a)\\rangle\n   =\\int_a^b\\langle f_t,w_t\\rangle\\,dx.\n$$\nHomogeneous stress in coordinate density form is $T^{11}=w_1/2,\\ T^{12}=w_2/2,\\ T^{22}=-dw_1/2-ew_2$. It satisfies $B:T=0$ and $S:T=f\\cdot w$. Thus all interface obstructions are detected by the **two periodic terminal traction functions**. Testing after integration against arbitrary functions of time gives the same a.e. statement, or the pointwise one for continuous traces. Recover the terminal normal value from $b_t,\\partial_q b_t,S_{22}$ before identifying prescribed three-dimensional boundary positions.\n\nEnergy and angular differentiation yield, uniformly in real $t$,\n$$\n \\sup_x\\|u_t(x)\\|_{H_q^s}\\le C_s(\\|g_t\\|_{H_q^s}\n +\\|S_t\\|_{L_x^1 H_q^s}),\\qquad\n \\|h_t\\|_{L_x^2 H_q^{s-1}}\\le C_s(\\|u_t\\|_{L_x^2H_q^s}+\\|S_t\\|_{L_x^2H_q^{s-1}}).\n$$\nThey hold in $L^2_t$ with the same constants. Differentiating $k$ times in $t$ adds forcings $(\\partial_t^jM)\\partial_q\\partial_t^{k-j}u$. One extra angular derivative per time derivative suffices on each smooth time piece, with one-sided compatibility at its joins. Zero $g_0,S_0$ gives $V_0=0$ for the actual original surface. For a compactly supported inhomogeneous density stress, put $G=B:T$ and eliminate $T^{22}$ by adding $G/B_{22}$ to the homogeneous formula. In the adjoint evolution the new terms cost at most a constant times $|G|+|\\partial_q G|$ and the two components of ${\\rm div}_g T$ (with the bounded density conversion). Terminal zero and backwards energy give\n$$\n \\|T\\|_{L^2_{t,x,q}}\\le C(\\|{\\rm div}_g T\\|_{L^2_{t,x,q}}+\n                  \\|G\\|_{L^2_{t,x}H_q^1}).\n$$\nThis removes the homogeneous compactly supported kernel on the **fixed annulus**, independently of the number, separation, or multiplicity of clock samples.\n\n**Radial knots.** For the native piecewise smooth sphere its $C^2$ matching jets, with arbitrary $q$ derivatives, suffice. Take data with continuous $S,\\partial_x S,\\partial_x^2 S_{22}$, including native differences of first forms in the indicated slots. Recover $V$ by pairing with the frame $P_x,P_q,P_{qq}$. The third component is $V\\cdot P_{qq}=\\partial_q u_2-S_{22}/2$. Its determinant is nonzero since $B_{22}\\ne0$. The evolution gives common traces of $u,\\partial_xu$ and their angular derivatives, hence $V,V_x$ match. Differentiating $V_x\\cdot P_x=S_{11}/2$ and $V_x\\cdot P_q=S_{12}-V_q\\cdot P_x$ across the knot shows that the jump of $V_{xx}$ pairs to zero with $P_x,P_q$. It follows that $(V\\cdot P_q)_{xx}$ matches, as $P_{xxq}$ matches. Taking its angular derivative and differentiating the third frame equation twice radially shows $V_{xx}$ also has zero jump against $P_{qq}$, since $P_{xxqq}$ matches. Thus the actual displacement is $C^2$ even when $P_{xxx}$ jumps.\n\n[All-time oriented saddle-ring certificate](https://github.com/Rogerhu12/math-research-public/actions/runs/48919152917) · [R2510 nonlinear annular development](https://github.com/Rogerhu12/math-research-public/commit/cc34be2a41cce84c5b0931dc5f1c804d017d155d).\n"}]},{"num":2501,"message":"A zeroth-order continuation test for the exact metric on a full material annulus","entry":"[R2501](results/R2501-zeroth-order-continuation-for-the-exact-metric-on-a-material-annulus.md) 两渐近斜率的加权导数消除二次项，零阶上界和分离即可逐片延拓，给出有号误差传播。","log":"Derived a zeroth-order continuation test and a signed scalar comparison across each Cauchy cell.","files":[{"path":"results/R2501-zeroth-order-continuation-for-the-exact-metric-on-a-material-annulus.md","body":"# R2501. A zeroth-order continuation test for the exact metric on a full material annulus\n\nUse the orientation, coordinates and signed Gauss–Codazzi equations of R2510. With R2510's piecewise regularity and matching assumptions, let $g$ be one prescribed metric on $[a,b]\\times S^1$, $k=\\sqrt{-K_g\\det g}>0$, $\\ell=\\log k$, and write $L,M,N$ for the second form entries in $x,q$. Set $u=(M+k)/N,\\ v=(M-k)/N,\\ h=u-v,\\ s=(u+v)/2,\\ p=uv$. The sign of $h$ may be negative. Write\n$$\n A=(\\Gamma^x_{xx}-\\Gamma^q_{xq})s+\\Gamma^q_{xx}-\\Gamma^x_{xq}p,\\qquad\n B=(\\Gamma^x_{xq}-\\Gamma^q_{qq})s+\\Gamma^q_{xq}-\\Gamma^x_{qq}p .\n$$\nWith $D_z=\\partial_x-z\\partial_q$, the exact system becomes\n$$\n D_vu=f=A-uB+\\tfrac h2(\\ell_x-u\\ell_q),\\qquad\n D_uv=g_1=A-vB-\\tfrac h2(\\ell_x-v\\ell_q).\n$$\nIndeed $L/N=p,\\ M/N=s,\\ 2k/N=h$. In the first equation the term $-2kk_q/N$ from differentiating $L=(M^2-k^2)/N$ changes $-v k_q$ to $-u k_q$. The second equation follows with the opposite sign of $k$.\n\n**Continuation depends only on bounds for the two slopes and their separation.** On each radial cell put $P=h u_q,\\ Q=h v_q$. Direct differentiation gives\n$$\n D_vP=\\big((f-g_1)/h+f_u\\big)P+f_vQ+h\\,\\partial_q f,\\qquad\n D_uQ=(g_1)_uP+\\big((f-g_1)/h+(g_1)_v\\big)Q+h\\,\\partial_q g_1 .\n$$\nHere each partial derivative in $q$ holds $u,v$ fixed. For example $D_vh=f-g_1-hv_q$, cancelling the product $hu_qv_q$. If $u,v$ stay bounded and $|h|$ has a positive lower bound, this is a linear estimate for their first angular derivatives with bounded coefficients. Periodic characteristics and Gronwall bound them on the entire finite radial interval. The original equations then bound radial derivatives on each cell. Higher angular derivatives, when needed for smooth data, follow successively by differentiating the first-order equations. The top derivatives occur linearly, with already bounded lower derivatives. Local periodic characteristic solutions therefore continue to the far edge. At native knots $\\ell_x$ can jump. Restart with the common $u,v$. Recover $N=2k/h,\\ M=sN,\\ L=pN$. Angular derivatives match. R2510's Gauss–Weingarten integration gives the periodic $C^2$ physical immersion from compatible incoming data. This argument requires piecewise bounded spatial derivatives of the displayed coefficients, including their explicit first angular derivatives.\n\n**A computable error estimate.** Let $U,V$ be the slopes of a known native immersion with metric $g_n$, and let $f_n,g_{1n}$ be its sources. On a radial cell choose a tube $\\max(|u-U|,|v-V|)\\le r$ with $2r<\\inf|U-V|$. Write $b_0$ for a uniform upper bound on\n$$\n \\max\\{|f(U,V)-f_n(U,V)|,\\ |g_1(U,V)-g_{1n}(U,V)|\\}.\n$$\nFor the target coefficients take the supremum over the tube and the material circle of\n$$\n A_*=\\max\\{ f_u+|f_v+U_q|,\\quad (g_1)_v+|(g_1)_u+V_q|\\}.\n$$\nThen the upper right radial derivative of $e=\\max(\\|u-U\\|_\\infty,\\|v-V\\|_\\infty)$ satisfies $D^+e\\le A_*e+b_0$. To see this, the first equation for the difference is\n$D_v(u-U)=f(u,v)-f_n(U,V)+(v-V)U_q$, and the second exchanges the two slopes. Apply the mean-value formula on the common straight segment and take the signed extremum on the periodic circle. At either extremum the transport term has zero angular derivative. The self coefficient keeps its sign. For a cell of width $d$, propagate\n$$\n e_{\\rm out}\\le e^{A_*d}e_{\\rm in}+b_0\\,d\\,\\operatorname{exprel}(A_*d),\\qquad\n \\operatorname{exprel}(z)=(e^z-1)/z,\\quad\\operatorname{exprel}(0)=1.\n$$\nIf both endpoint upper bounds lie strictly below $r$, the scalar comparison stays below $r$ throughout this cell. Iterate at every material join. All quantities for $g=g_0$ use the target and native Cartesian three-jets and the incoming error; Gaussian curvature of either actual immersion is obtained from its own second form. A successful strict chain gives **the complete prescribed metric $g_0$** on this annulus with its moving incoming curve. Sampling the chain offers a numerical diagnostic. A rigorous conclusion for a specific surface and time range requires outward bounds for every entry including time, angle and the one-sided radial derivatives.\n\nOn a planar mirror waist, let $\\rho=\\mathrm{length}_0/\\mathrm{length}_t$ and let $\\phi$ be the incoming arclength relabelling of R2510. Fix the vertical branch for the transverse vector $U_{\\rm edge}$. Reflection gives $M_{\\rm edge}=0$, and $N_{\\rm edge}(q)=\\rho\\phi'(q)^2 N_t(\\phi(q))$. The incoming scalar error relative to the native waist is therefore\n$\\sup_q |k_0(q)/N_{\\rm edge}(q)-k_t(q)/N_t(q)|$. This uses the moving physical waist. The more general incoming curve construction of R2510 applies at any interior starting circle.\n\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
