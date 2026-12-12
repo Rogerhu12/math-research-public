@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：72a5b2c54cc08db4f3adbe481b78f60421adfe5d。
+最近读过 README 的提交：feb731fc51238d3e958903af444e67286d533b3a。
 
 ## 近期已证明
+
+- [**R2119-independent-odd-power-classes-for-every-fixed-list-of-shifts-of-a-raw-pair**](results/R2119-independent-odd-power-classes-for-every-fixed-list-of-shifts-of-a-raw-pair.md) 已证明。固定任一奇素数 l、固定数域及有限个互异非零常数 a，原始同一有序对 r 的全部 r−a 在标记域合成固定域上模 l 次幂独立，还可除去固定有限生成子群。十六次根次数至多六，任两移位给出至少 32 个分支点；单移位用取逆和再开根处理。
 
 - [**R2119-the-rotation-norm-of-the-three-raw-radicals-is-the-trace-third-descent**](results/R2119-the-rotation-norm-of-the-three-raw-radicals-is-the-trace-third-descent.md) 已证明。原始三分点的三同源下降类正是三个非立方元旋转范数的逆。该类非零时在负号固定扩域上仍非零，三类独立并给出 81 阶的 C₃≀C₃ 扩张。范数为零时仍有一维或二维，所有真极点在相对根式扩张中分裂。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-an-invertible-four-angle-system-for-all-distinct-marks-at-arbitrary-height**](results/R2119-an-invertible-four-angle-system-for-all-distinct-marks-at-arbitrary-height.md) 已证明。在六个全异标记上得到全高度的 M p^{−o(1)} 赋值秩与匹配。用一条剩余频率隔离四阶行列式中的正号项，以近对角矩阵证明逐纤维非零。无穷处仅须剔除有界个剖面，即使 H 与 p 同阶也成立。
 
-- [**R2119-all-distinct-theta-marks-and-exact-head-cancellation-with-five-scalar-signs**](results/R2119-all-distinct-theta-marks-and-exact-head-cancellation-with-five-scalar-signs.md) 已证明。六个三坐标全异的偶标记能同时消去三个最短向量的全部竖直和。在固定五素数乘积的标量图上用四个符号乘积，得到任一真极点处精确首阶 b_s d，b_s 为互异的正整数且与 √p 同阶。
-
 ## 当前缺口和工作文件
 
-范数为零时尚不能排除三类重合。范数非零时还需利用扩张的特殊分歧，而非只用群阶。
+不能把有限常数集换成随原曲线变化的任意集合。要使结论直接排除反序列，还需从同源图或原标记中找出强制固定覆盖提升的机制。
 
-用固定高亏格覆盖控制多个有理函数的模素数独立性，并比较正负号的二分覆盖。
+比较两个下降符号的二分点扭子，再研究上述独立性在变化的分点塔中能否保持。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
