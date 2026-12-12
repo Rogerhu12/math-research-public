@@ -321,3 +321,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.757.** [Simultaneous linear multiplicity at every prime in a common interval](results/R57-757.md). 同一矩阵的每列可同时加入 ηX 个平移，仍在区间内所有惰性素数处满列秩。若 G1 失败，两组替换子式均被整段惰性素数乘积的 ⌊ηX⌋ 次幂整除，所需公因子对数达到 X² 量级。
 
 - **R57.758.** [Quadratic multiplicity on nonzero minors by a second, split interval](results/R57-758.md). 每列同时平移 ηX² 次，整段惰性素数所需公因子对数达到 X³ 量级。在另一段分裂素数处，三个矩阵逐列乘 ℓ 后都满列秩，故被检验的替换子式确实有非零项。
+
+- **R57.759.** [Bounded common sampling by a fixed matrix recurrence, with a nonzero split certificate](results/R57-759.md). 只用有界多个共同下标即可同时精确恢复整段惰性素数的原检验，系数向量满足固定的一阶矩阵递推。另一处分裂素数保证原矩阵和两个替换矩阵均有非零子式。
