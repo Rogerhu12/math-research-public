@@ -39,3 +39,5 @@
 - [R2569](results/R2569-exact-angular-metric-from-three-dimensional-material-tangents.md) R2151 和 B 的双镜材料球可直接积分三维单位切向，使实际角度量严格等距，保住已对齐的整个极点二喷及接缝。给出径向、混合剩余误差的精确算式。
 
 - [R2618](results/R2618-short-clock-nets-for-the-true-tangents-of-the-full-b-family.md) 26、38、62 段时间网格的 98 个不同区间已逐一严格包住物理切向的余项。对八次位置修正，每段至多 81 钟验 1 ppm，至多 149 钟验 .01 ppb，仍须做各钟空间上界。
+
+- [R2627](results/R2627-one-nonnegative-seam-energy-for-joining-exact-physical-annuli-and-caps.md) 用闭圈单位切向的平方距离判定所有相邻环和两帽的拼接。在统一的二喷 Lipschitz 界、角迹四阶界和非特征条件下，总能量 $\varepsilon$ 可给出 $O(\varepsilon^{2/7})$ 度量误差。尚须做出小能量解。
