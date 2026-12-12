@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：a8dcd89a0e0896835eb54bdee3c52afea979a277。
+最近读过 README 的提交：52ddf4aa31c79ed156589a396529142919c37cfd。
 
 ## 近期已证明
+
+- [**R2119-when-binary-markings-split-the-actual-cartan-field-integrally**](results/R2119-when-binary-markings-split-the-actual-cartan-field-integrally.md) 已证明。在完整二挠标记层，原有理二挠非零、二挠符号实奇或虚偶、或符号域在级别处分歧时，原 K 中的反向比都有整单位估值阵，消除了先前的二倍因子。全部其余情形在任一与 K 不同的固定奇判别式虚二次域上同样成立，也可改用次数至多三的实二挠点域。
 
 - [**R2119-saturated-norm-one-values-on-the-original-pair-alone-in-every-allowed-quadratic-field**](results/R2119-saturated-norm-one-values-on-the-original-pair-alone-in-every-allowed-quadratic-field.md) 已证明。完全去掉一次比较除子。对每个可行二次域 R，在原有向曲线上取系数域为 RK 的第三个二次域的函数，除子只含单边 CM 轨道，原点和反向点的比值直接落在 R 并有范数一，分裂位估值矩阵为整单位阵。包括模二在内全部幂次同时独立。只需两个固定虚二次系数域之一即可无条件得到实二次取值。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-fixed-degree-twenty-five-cycles-and-a-uniform-isogeny-class-criterion**](results/R2119-the-fixed-degree-twenty-five-cycles-and-a-uniform-isogeny-class-criterion.md) 已证明。每个实际水平 n>1 迫使两个固定底域之一上的二亏格 Jacobian 出现次数固定为 25 的简单同源闭链。给定二次扩张上平凡的全部扭曲间的 (5,5) 同源图恰为等长环之并，环长是 (2+i)^r 的一个坐标首次被 n 整除的 r，严格大于 2log₅ n。Serre 一致性等价于仅对这些固定次数简单环限长，也等价于固定维数、底域次数下原椭圆曲线幂的整个底域同源类大小有一致上界。
 
-- [**R2119-all-quadratic-forms-of-the-fixed-base-jacobians-and-uniform-bounds-for-unpolarized-twists**](results/R2119-all-quadratic-forms-of-the-fixed-base-jacobians-and-uniform-bounds-for-unpolarized-twists.md) 已证明。固定两个底域之一和同一个二次扩张，上一分类的每个 n 层恰好是其中任一 Jacobian 在该扩张上平凡的全部非极化扭曲。所有扭曲都仍是底域单的二亏格 Jacobian。Serre 一致性等价于这些二次扩张中扭曲数一致有界，也等价于任意固定维数、底域次数和分裂扩张次数下，对几何同源于有理非 CM 椭圆曲线幂的整个族给出这样的界。
-
 ## 当前缺口和工作文件
 
-这一实现仍然允许变化判别式和新的分裂素因子，不能直接把取值当成固定支撑的单位。原虚二次域 K 在无辅助层上仍受反向恒等式阻止。
+辅助域上的相对范数一不保证回到 K 后非平凡。实偶和虚奇符号且级别不分歧时仍须确定有理轨道是否能分开。
 
-考察完整二挠标记的局部符号和辅助层，区分哪些取值真正落在原 K，哪些只能出现在相对扩域。
+检验完整 S3 时反向闭轨道的强制合并，以及剩余单一虚二次 CM 域的射线类作用。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
