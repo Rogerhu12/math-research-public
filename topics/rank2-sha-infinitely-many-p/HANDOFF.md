@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：24ddba8b64402be8f5518119824c6c223aa70b50
+最近读过的提交：2c1b2aa2ceace289e80d9db487b54388b3446053
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -29,14 +29,10 @@
 
 ## 新增数学结论
 
-### R2210：One tame prime faithfully reads the mixed saturation of true capitulation points
-
-一个驯素数的分支差分在两平面纯迹点上整消失，在混合饱和商上以单位 Vandermonde 忠实读出整个原 $\Sha[p^M]$ 各个初等因子。某一处双槽全阶挠差生成整个除点域，同一素数的第一平面纯轴惯性约化为零。[完整证明](results/R2210-one-tame-prime-faithfully-reads-the-mixed-saturation-of-true-capitulation-points.md)。
-
-### R2214：The entire usual Tate–Shafarevich group as the torsion of a single quotient of Mordell–Weil groups
-
-同一对分歧不交的独立 Galois 域 $U,V$ 使 $E_{225}$ 的全部通常 $\Sha$ 规范同构于 $E(UV)/(E(U)+E(V))$ 的扭子群，含 2、3 及全部可除部。总复合域有 Northcott 性和可预设的逐层高度缺口。对每条有理椭圆曲线同一对域也在各自全部充分大素数处给精确同构。[完整证明](results/R2214-the-entire-usual-tate-shafarevich-group-as-the-torsion-of-a-single-quotient-of-mordell-weil-groups.md)。
-
 ### R2216：The exact global weight scale and the full ordinary angular convolution square
 
 算清四条原 Hermite 行的权标量 $B_{c,D}=\tau_c^2(f_c/\bar f_c)/D$。匹配 Igusa 周期后全普通角群上原 Katz 测度等于真实一元测度卷积平方乘标量与平移 $[N(f_c)/D]$。原 $E_{225}$ 度 90 得固定有理平移 $[90]$，与 $5625$ 比较后的交叉平方只差固定代数常数。[完整证明](results/R2216-the-exact-global-weight-scale-and-the-full-ordinary-angular-convolution-square.md)。
+
+### R2213：One fixed rotation and exact index jumps without primitive root conditions
+
+只除一次固定旋转 $g=(2+\sqrt{-3})/(2-\sqrt{-3})$，每窗至多 $7N+1$ 列整缩放取轨道阶。相邻阶商在 $p-\chi_K(p)\mid N$ 时最终等于野层常数加 $(1+v_pN)$ 乘原有限性指标（取赋值）。两次整数 gcd 给无假阳性、逐素数最终准确的检测，完全容许异常提升。[完整证明](results/R2213-one-fixed-rotation-and-exact-index-jumps-without-primitive-root-conditions.md)。
