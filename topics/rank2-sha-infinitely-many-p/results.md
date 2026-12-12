@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2315（A factorial correction below the Gaussian threshold and an order-two entire test with only genuine first-digit denominator primes）**。固定 Euler 原函数乘 $\lfloor(n+1)/5\rfloor!^2$ 得十阶双 Laplace 整函数。用二分中央二项递推则保留二阶、型 $2^{16/5}\kappa$。两者约分分母精确给 $n\pm1$ 中原一导为单位的素数乘积，消去全部非主背景，无固定素数转嫁。[完整证明](results/R2315-a-factorial-correction-below-the-gaussian-threshold-and-an-order-two-entire-test-with-only-genuine-first-digit-denominator-primes.md)。
+
 - **R2314（A degree-p one-sided ray bound for the original corank and the stable and transient unit norm groups）**。一侧完整 pro-$p$ 群在 $F_\infty$ 上自由。两旧点严格方向的度 $p$ 标记域 $J$ 满足 $2+r\le d_\pi(J)=1+\dim V_\pi(J)$，仅须在选定 $\pi$ 位检验虚单位。单线循环上各权真单位范数指数最终恒定，向下范数像恰为旧 Iwasawa 歧义商。[完整证明](results/R2314-a-degree-p-one-sided-ray-bound-for-the-original-corank-and-the-stable-and-transient-unit-norm-groups.md)。
 
 - **R2313（One binomial normalizes both types and linear forms in the target alone read all depths）**。用 $\binom{(a-1)/2}{e_a/6}$ 同时归一两型，真线性组合只用原 $C$ 导数，无参考导数输入。普通最大权至多 $(2X+1)(1+O(1/X))M$，惯性改为 $5/4+O(1/X)$，整段分母恰为 $\prod_{X<p\le2X}p^{(M-t_p)_+}$。每项高度 $O(XM\log(2XM))$，精度任意。[完整证明](results/R2313-one-binomial-normalizes-both-types-and-linear-forms-in-the-target-alone-read-all-depths.md)。
