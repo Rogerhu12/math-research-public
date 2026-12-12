@@ -28,20 +28,9 @@ Haar原cache [22,59,17]/112半步/rtol2e−9，独立[35,94,25]/176/4e−10；�
 
 八件总92568B；下列每一件已逐字读取并核字节、SHA256及Git blob，request/manifest中的同件引用已一致。
 
-```json
-[{"path":"topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_disk_killing.py","bytes":22050,"git_blob_sha":"d3b8055dfc579c5af75cdebf7b5f387a39b6d8c4",
-"sha256":"963dc71f97d70c0a5bf80ad33da22a1ea4e3600347c8e26c2023772a111b6f6e"},{"path":"topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_disk_killing_fields.py",
-"bytes":10779,"git_blob_sha":"b66bae3ab3aace5e990c858c630bd9c0d1a993e2","sha256":"cddef04056578a3e2b14f4506c3484b8ed0ee9e0de98757a0572617924805469"},
-{"path":"topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_disk_killing_target.py","bytes":4055,"git_blob_sha":"3fdd92c129db20f41376dab916a4e6dbb9607164",
-"sha256":"030b617ad9fa9d5e8ec626dd9732fc751eb2670935867294f882a3c27c2cf2f2"},{"path":"topics/visible-flex-larger-amplitude/computations/bent-disk-killing-design-v1.json",
-"bytes":6379,"git_blob_sha":"941e52186d2c5880e2a7238b86c407d7340fed67","sha256":"49d65de32d08824e6721f8a9163fb13c209118b483645b668520da9baa8af087"},
-{"path":"topics/visible-flex-larger-amplitude/scripts/resume_20261128/observe_bent_disk_search.py","bytes":14863,"git_blob_sha":"c47dde7a91a32216afdb5f41ef2952fa3cb4b22c",
-"sha256":"72e7af7195e1087fa96f3a93b6f1963e60ae8d1ee13d4036f647673f8c25b450"},{"path":".github/workflows/visible-larger-run38-bent-disk-killing.yml",
-"bytes":3243,"git_blob_sha":"1e4e83bb485b65036a5ccab9d2d79b7507875690","sha256":"e28beec77f44d3f0db79409c190e19e21c10b929d54139c2a9c1aa8e31c92dfd"},
-{"path":"topics/visible-flex-larger-amplitude/computations/run38-bent-disk-killing-request.json","bytes":12337,"git_blob_sha":"19758fd6ad47d091b7ca50d53465d009578a4e6c",
-"sha256":"fde46166e4a63fd8743091d2e6d5a9692f958cee15a79adc12bf797fcf2818cb"},{"path":"topics/visible-flex-larger-amplitude/computations/run38-complete-bent-disk-killing-source-and-launch-delivery.json",
-"bytes":18862,"git_blob_sha":"5a4e0fd38857610f28925c82a258dbccd8ed1827","sha256":"88ebbe53c71c68139c4c13e2d9780b4c929bd1093abe9dd8f3833acce444f3fa"}]
-```
+
+[Historical identity table in full, lines 31–44](https://github.com/Rogerhu12/math-research-public/blob/4def0a6554a7ce54768353489a10ceefe99ff9e2/topics/visible-flex-larger-amplitude/notes/2026-11-28-run38-free-radial-Killing-complete-launch.md?plain=1#L31-L44).
+
 
 此发布不等于已执行或已解。真实run由公开Actions返回后立即续记；不干预33–35尚在运行的科学子进程，不把36/37旧失败当新求解。
 

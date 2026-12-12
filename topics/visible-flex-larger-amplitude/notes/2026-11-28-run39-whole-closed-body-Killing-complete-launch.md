@@ -45,19 +45,9 @@ R741的(1+δ)exp(tε)−1在代码中仅用工作网格最大值形成估计；�
 
 ## 七件完整新交付身份
 
-```json
-[{"path":"topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_body_killing.py","bytes":12986,"git_blob_sha":"5e432c8f543b1ce6a7eb15a30575617d335deb74",
-"sha256":"41f3b38d47fe4fabe69513056dbc9146d8bd44e0a30f12feddfeff0c61532e2a"},{"path":"topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_body_atlas.py",
-"bytes":7229,"git_blob_sha":"493b8aeed145723f91c69acd834da0617974b1ac","sha256":"873bcabafc61a7223736d7806201e289349f838359e59c539f27fafc066ad102"},
-{"path":"topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_body_ambient.py","bytes":9718,"git_blob_sha":"e56606a1371dfb52dc404e49ac632faa8b0ffe96",
-"sha256":"80476f120f0c45b60ef11fbc9b8e953216ab6e55d8f85fc3a737acbf356316a3"},{"path":"topics/visible-flex-larger-amplitude/computations/bent-body-killing-design-v1.json",
-"bytes":3914,"git_blob_sha":"e79298177128e989c32f9c47a8a4d4bb1e41f0ad","sha256":"6a3264161732a9e18ae7b3347344ef51a268292864d02b5b1f10e16894bc0eec"},
-{"path":".github/workflows/visible-larger-run39-bent-body-killing.yml","bytes":3254,"git_blob_sha":"de855249021ec79f8e4e4988c37c67ebb1801240",
-"sha256":"97fca22427c14ad560f6c62a68c8b7559d4c0bb7317012e08706d6ed5c80723c"},{"path":"topics/visible-flex-larger-amplitude/computations/run39-bent-body-killing-request.json",
-"bytes":12873,"git_blob_sha":"9a0959d4895b2706f8e11bf5c5c2387cde1590b8","sha256":"db295a4c9a9b124fbeed983c4d9b38349a78e0c70bd47020de0106cae6d2fb27"},
-{"path":"topics/visible-flex-larger-amplitude/computations/run39-complete-bent-body-killing-source-and-launch-delivery.json",
-"bytes":16944,"git_blob_sha":"d1dbd0fe840cdaa61084d6324c51169248492106","sha256":"863da2e0b0da9787df9dea9e639aaf45ae4e48d162cbcbfffad917b172fbcb36"}]
-```
+
+[Historical identity table in full, lines 48–60](https://github.com/Rogerhu12/math-research-public/blob/4def0a6554a7ce54768353489a10ceefe99ff9e2/topics/visible-flex-larger-amplitude/notes/2026-11-28-run39-whole-closed-body-Killing-complete-launch.md?plain=1#L48-L60).
+
 
 现在仅发布启动，课题未完成；39和39b、40续作须最终满足全t强C²、完整同g≤1e−6、宏观held/grip、全reach/含反射δE、真实三维度加密和完整多t mesh。已登记38失败不重做为新结论。
 

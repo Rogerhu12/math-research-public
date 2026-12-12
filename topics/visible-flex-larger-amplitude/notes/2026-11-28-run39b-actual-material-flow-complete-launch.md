@@ -16,19 +16,9 @@ raw NPZ只在原runner，故新job先依原13 whole inputs中的parent原参数�
 
 ## 完整新件身份
 
-```json
-[{"path":"topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_body_flow_actual.py","bytes":9244,"sha256":"98d5aaa7a45ee7b51626f6e13f804965802eeef4fc43da68aea25636c0698eac",
-"git_blob_sha":"68e91b81977056522920f6ed517fa199dfe6c1d2"},{"path":"topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_body_flow_field.py",
-"bytes":10290,"sha256":"7339a1501a8edc44c65ffa977847b4ac5a9fe0ce4540cbaba4122bdb4cbf7a0b","git_blob_sha":"bdf6c7925a87a4bc515cc2c0b3b5339116317ecb"},
-{"path":"topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_body_flow_track.py","bytes":11825,"sha256":"1425b51ce99d8c908e421096aa7e4f0f91233124a9da3224efc91395fb8a6109",
-"git_blob_sha":"8bbba1b825cc4236955392aad4134890db3fe663"},{"path":"topics/visible-flex-larger-amplitude/computations/bent-body-actual-flow-design-v1.json",
-"bytes":3286,"sha256":"ec4068b8e2783135ace2104dd9dd7129bdc2e30ac8ae484671ac121b67d25d1f","git_blob_sha":"bccdaa0ba3e0eab9f7bb81084d21ce46866440f8"},
-{"path":".github/workflows/visible-larger-run39b-bent-body-flow.yml","bytes":3760,"sha256":"23ff23601ea9423620942bb2329e272e7b4e99a630072e3ce2dd2f95f85cb89e",
-"git_blob_sha":"5cc0fd00753147456cf1dbebf95700a5d2c23943"},{"path":"topics/visible-flex-larger-amplitude/computations/run39b-bent-body-flow-request.json",
-"bytes":16496,"sha256":"17b9d3493d0cdbcc87e0ea3d4c1769367c3c8e205c259d8fe7aa3099d395a975","git_blob_sha":"6664330da403ec275f9f9ae1e2896cfd1e126650"},
-{"path":"topics/visible-flex-larger-amplitude/computations/run39b-complete-actual-flow-delivery.json","bytes":23131,
-"sha256":"a087954ae99f6141c1f918c88bff39ca33625df10d6382d612d95e8e408d25f3","git_blob_sha":"7293b8113cd94c8d788d776201826d8e0fac4231"}]
-```
+
+[Historical identity table in full, lines 19–31](https://github.com/Rogerhu12/math-research-public/blob/4def0a6554a7ce54768353489a10ceefe99ff9e2/topics/visible-flex-larger-amplitude/notes/2026-11-28-run39b-actual-material-flow-complete-launch.md?plain=1#L19-L31).
+
 
 ## 原完整参数与入口
 

@@ -40,17 +40,9 @@
 
 ## 六件整体身份
 
-```json
-[{"path":"topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_end_phase.py","bytes":14744,"sha256":"0b2ce5d260bdc4160b972d7b36cc0567660c6bbc18d56eb722265e6f0b04b701",
-"git_blob_sha":"269265194f8f7230ba9d46ea501efb8d838e52a6"},{"path":"topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_end_phase_fields.py",
-"bytes":10301,"sha256":"5305a955f3f5a0f37a3097388b025889584ce2033fe82bcab0140ab8330b31ba","git_blob_sha":"bb38c6577c143a2cebb7fe76d5cd9a24eb9fa1fb"},
-{"path":"topics/visible-flex-larger-amplitude/computations/bent-end-phase-design-v1.json","bytes":4374,"sha256":"d9a5c7e543b187fc6ce00cad5b0ed1661a74ad6c9054d623b0f51675e708b4bd",
-"git_blob_sha":"aab93de98359b55bc9327659e8ee4b143e15bc38"},{"path":".github/workflows/visible-larger-run40-bent-end-phase.yml",
-"bytes":3468,"sha256":"2f8e45c4c8fc977d123f7036830346cc1ca3dcfca3f781870b5451e2e908288a","git_blob_sha":"f8b2fd0ad981410cf6ab7ac1fdc1062537ede134"},
-{"path":"topics/visible-flex-larger-amplitude/computations/run40-bent-end-phase-request.json","bytes":16626,"sha256":"7191ea67e6c3c33a7a5b87974bd27878ebb86dbaa5e39a85c8e2ff3b88b9facc",
-"git_blob_sha":"6bdb6e6d065a586b07aee728fc7bb7776a885c9b"},{"path":"topics/visible-flex-larger-amplitude/computations/run40-complete-bent-end-phase-source-and-launch-delivery.json",
-"bytes":19865,"sha256":"f84c8c4a3a8dcde2d543979c09ce3fe8df7d8ecbc684f6a0c27d4d0af2ba9f49","git_blob_sha":"0fb15ec3c351cdfe90831e9b0f798df1d38961c0"}]
-```
+
+[Historical identity table in full, lines 43–53](https://github.com/Rogerhu12/math-research-public/blob/4def0a6554a7ce54768353489a10ceefe99ff9e2/topics/visible-flex-larger-amplitude/notes/2026-11-28-run40-direct-full-phase-complete-launch.md?plain=1#L43-L53).
+
 
 ## 全原入口及公共环境
 
