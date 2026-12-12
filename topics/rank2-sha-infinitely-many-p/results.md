@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2221（One fixed multiple realizes every ordinary Artin class on finitely many primitive diagonals）**。任意有限多个普通素数与深度可用同一固定倍点，使每个对角原始支撑内的惰性标记单独实现全部指定 Artin 类，交重数可指定为奇数且模任意预定 $p$ 幂为一。给出两个倍数隔离指定因子的补偿式，仍缺无限窗口的一致性。[完整证明](results/R2221-one-fixed-multiple-realizes-every-ordinary-artin-class-on-finitely-many-primitive-diagonals.md)。
+
 - **R2219（The same global scalar in the inert Rubin quotient and every primitive wild tame angle）**。匹配 Néron 微分及 Betti 周期后，$225/5625$ 的固定旧向量比 $\kappa$ 同时控制所有合法角的本原偶导野层 Hecke 比。零温和角上整个 Rubin 比值是 $\kappa(D_C/D_R)^2$，其余给逐支亚纯插值，两行在每支充分深的本原偶导层皆非零。[完整证明](results/R2219-the-same-global-scalar-in-the-inert-rubin-quotient-and-every-primitive-wild-tame-angle.md)。
 
 - **R2218（Primitive mixed denominator ideals and the exact loss on return to one division slot）**。将 R2155 的原始点理想扩到所有双阶 $(\pi^m,\bar\pi^b)$ 完全标记。满双除点域的投影类恰为原 $\pi$ 点类延拓，降回单槽为 $p^{b-1}(p-1)$ 倍，对角至多留阶 $p$。三挠平移给不交支撑的同一点类代表，在正密度素数上每份对角支撑都含惰性奇重因子。[完整证明](results/R2218-primitive-mixed-denominator-ideals-and-the-exact-loss-on-return-to-one-division-slot.md)。
