@@ -1,4 +1,4 @@
-
+"""Jointly bend an entire marked disk family using linked metric differences, actual physical curvature and independent four-contact tests."""
 import numpy as np
 from scipy.interpolate import BSpline,CubicSpline
 from scipy import sparse as sp
@@ -63,875 +63,923 @@ def drift(cfg,t,w):
     out[0]-=t*cfg["first_motion"]
     return out
 
-def dot(X,Y):
-    return np.sum(X*Y,axis=0)
-def cross(X,Y):
-    return np.cross(X,Y,axis=0)
-def gram(Y):
-    F,V,W=Y[:3]
-    return np.stack([dot(V,V),dot(V,W),dot(W,W)])
-def pencil(X,P):
-    a,b,c=X
-    p,q,r=P
-    D=a*c-b*b
-    e=p/a;f=(q-e*b)/np.sqrt(D)
-    m=(r*a-2*q*b+p*c)/(2*D)
-    gap=np.sqrt((m-e)**2+f*f+1.e-28)
-    return e,np.sqrt(2.)*f,2*m-e,m+gap,m-gap
+def measured(cfg,w,info=False):
+    phi=np.linspace(0,np.pi/2,201)
+    def c(t):return dict(cfg,arclength_modes=drift(cfg,t,w))
+    clocks=np.linspace(0,1,17)
+    turns=np.concatenate([C0(cfg)/waist(c(t),t,phi)[1] for t in clocks])
+    P=oval_points(c(0.),0.,np.array([0.]))[0,0]
+    Q=oval_points(c(1.),1.,np.array([0.]))[0,0]
+    high=turns*cfg["R"]/C0(cfg)
+    if info:
+        return dict(p=float(P),q=float(Q),gap=float(P-Q),min_turn=float(turns.min()),
+            max_focus=float(high.max()),maxima=high.reshape(len(clocks),-1).max(axis=1).tolist(),
+            amplitudes=[drift(cfg,t,w).tolist() for t in (0.,.5,1.)])
+    def hinge(z,h):return .5*(z+np.sqrt(z*z+(.05*h)**2))
+    return np.r_[cfg["gap_weight"]*hinge(cfg["gap"]-P+Q,.0002),
+        cfg["turn_weight"]*hinge(.128-turns,.003),
+        cfg["turn_weight"]*hinge(high-.978,.0018)]
 
-# The material coordinates and the physical maps are carried over.
-# The shared waist Gauss curvature is now a trigonometric polynomial.
-# The pole determinant is also a joint variable.  The first half consists
-# of independent physical positions coupled by an actual reference map.
-class Nodes:
-    def __init__(self,cfg,st,M):
-        self.cfg=cfg;self.st=st;self.M=M
-        self.nk=cfg["seam_order"]+1
-        self.ns=self.nk+1
-        self.nw=cfg["waist"];self.nh=self.ns+self.nw+2
-        self.L=L=cfg["length"];self.C=C=cfg["perimeter_scale"]
-        a=np.array(cfg["knots"]);self.nseg=len(a)-1
-        self.p=len(a)-2
-        t=np.r_[[0.]*5,a,[1.]*5]
-        B=BSpline(t,np.eye(len(t)-6),5)
-        self.nv=len(st["off"])
-        self.v=v=(a[:-1,None]+np.outer(np.diff(a),st["off"])).ravel()
-        self.radial=1.-v[:,None]
-        self.phi=phi=np.unique(np.r_[0.,(np.arange(st["az"])+st["shift"])/st["az"]*np.pi/2,st.get("extra",[]),np.pi/2])
-        q=np.polynomial.Polynomial
-        e=q([1.,0.,0.,-10.,15.,-6.]);f=q([0.,1.,0.,-6.,8.,-3.])
-        self.basis=[];self.seam=[];self.tail=[]
-        self.pairs=[(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)]
-        self.freq=4*np.arange(self.nk)
-        self.kwaves=np.stack([np.cos(np.outer(self.freq,phi)+j*np.pi/2)*self.freq[:,None]**j for j in range(3)])
-        self.turn=np.cos(np.outer(2*np.arange(1,self.nw+1),np.linspace(0.,np.pi/2,401)))
+def jacobian(fun,w):
+    return np.stack([fun(w+1.e-22j*z).imag*1.e22 for z in np.eye(len(w))],axis=-1)
+
+class Profile:
+    def __init__(self,cfg,v):
+        L=self.L=cfg["length"];C=C0(cfg)
+        K0=cfg["start_K"];kp=cfg["pole_curvature"];q=np.pi/(2*L)
+        a=1/(q*C)-1
+        b=.5*(1-K0/q**2)-a
+        d=a-b+(1+a)*(1-kp/q**2)/6
+        Z=np.polynomial.Polynomial([0,1])
+        F=C*Z*(1+a*(1-Z*Z)+b*(1-Z*Z)*Z**2+d*(1-Z*Z)**2*Z**2)
+        c=np.sin(np.pi/2*(1-v));u=-q*np.sin(np.pi*v/2)
+        self.B=np.stack([F(c),F.deriv()(c)*u,F.deriv(2)(c)*u*u-F.deriv()(c)*q*q*c])
+        P=spline(cfg,"profile_knots",4,5)
+        self.D=np.stack([P(v,i)/L**i for i in range(3)])
+        self.k0=self.D.shape[-1]
+        self.speeds=spline(cfg,"speed_knots",3,3)(v)
+        self.k1=self.k0+self.speeds.shape[1]
+        self.k=self.k1+3*len(cfg["arclength_modes"])-2
+        self.metric_cols=2*cfg["tensor_terms"]*(len(cfg["tensor_knots"])-2)
+    def fields(self,x):
+        J,Jp,Jpp=self.B+self.D@x[:self.k0]
+        if np.min(J)<=0:raise ValueError("radial collapse")
+        K=-Jpp/J
+        DK=-(self.D[2]+K[:,None]*self.D[0])/J[:,None]
+        return J,Jp,K,DK
+
+def weight(A,w):return A.multiply(w[:,None]).tocsr()
+def embed(O,n,right):
+    Z=sp.csr_matrix((O.shape[0],n))
+    return sp.hstack([O,Z] if right else [Z,O],format="csr")
+
+class Surface:
+    def __init__(self,cfg,v,phi,t):
+        self.cfg=cfg;self.v=v;self.phi=phi;self.t=t
+        C=C0(cfg);L=cfg["length"];K=cfg["start_K"]
+        self.V=np.repeat(v,len(phi));self.nodes=len(self.V)
+        self.q=Profile(cfg,v)
         P=np.polynomial.Polynomial
-        u=P([0.,1./a[1]])
-        relief=.5*a[1]**2*cfg['relief']*u**2*(1.-u)**3
-        for i,j in self.pairs:
-            scale=L**(-i)*(C*(1.-v))**(-j)
-            bs=B(v,i)
-            self.basis.append(scale[:,None]*bs[:,3:-3])
-            self.seam.append(np.stack([e.deriv(i)(v),L*f.deriv(i)(v),
-                -L*L*(bs[:,2]*a[1]*a[2]/20-np.where(v<a[1],relief.deriv(i)(v),0.))])*scale)
-            c0=(-1)**i*e.deriv(i)(1.-v)*scale
-            c1=(-1)**i*L*f.deriv(i)(1.-v)*scale
-            c2=-L*L*bs[:,-3]*(1.-a[-2])*(1.-a[-3])*scale/20.
-            poles=np.zeros((4,3,len(v),len(phi)))
-            poles[0,0]=c1[:,None]*np.cos(phi+j*np.pi/2)
-            poles[0,1]=c1[:,None]*np.sin(phi+j*np.pi/2)
-            poles[1,2]=c0[:,None]*int(j==0)
-            poles[2,2]=c2[:,None]*int(j==0)
-            poles[3,2]=c2[:,None]*(2**j)*np.cos(2*phi+j*np.pi/2)
-            self.tail.append(poles)
-    def seamjet(self,z):
-        S=z[:self.ns];w=z[self.ns:self.ns+self.nw];H,b=z[self.ns+self.nw:self.nh]
-        c=dict(self.cfg,arclength_modes=w)
-        O,W=waist_angles(c,0.,self.phi,np.zeros(self.nw,dtype=z.dtype))
-        D=np.einsum("k,jkp->jp",S[:-1],self.kwaves)
-        X=np.zeros((3,3,3,len(self.phi)),dtype=z.dtype)
-        X[0,:,:2]=O
-        X[1,0,2]=1.
-        for j in range(3):
-            X[2,j,:2]=sum(comb(j,i)*W[i]*D[j-i] for i in range(j+1))
-        h=np.exp(S[-1])
-        return X,np.array([1.,H,h*np.cosh(b),h*np.sinh(b)]),O[0,0,0]-O[0,1,-1]
-    def residual(self,A,Y,initial,center=False,detail=False):
-        # A is the central reference, Y is a moving position.
-        F,V,W,B,C,D=Y
-        a,b,c=dot(V,V),dot(V,W),dot(W,W)
-        det=a*c-b*b
-        if not np.iscomplexobj(Y) and np.min(det)<.01:raise ValueError("immersion")
-        N=cross(W,V)/np.sqrt(det);R=self.cfg["R"]
-        L=[-R*dot(N,S) for S in [B,C,D]]
-        _,_,_,kh,kl=pencil((a,b,c),L)
-        vert=V[2]/self.radial;rad=np.sqrt(dot(F,F))
-        e,f,g,hi,lo=pencil(gram(A),(a,b,c))
-        if detail:
-            def worst(v):
-                i,j=np.unravel_index(np.argmax(v),v.shape)
-                return [float(v[i,j]),float(self.v[i]),float(self.phi[j])]
-            d=np.maximum(hi-1.,1.-lo)
-            cyl=(dot(F[:2],N[:2])-R*dot(N[:2],N[:2]))/self.radial**2
-            return dict(peak=worst(d),rms=float(np.sqrt(np.mean(d**2))),focus=worst(np.maximum(kh,-kl)),
-                height=worst(-vert),cylinder=worst(-cyl),radius=worst(rad),area=float(np.min(np.sqrt(det))))
-        def pos(z,h=None):
-            if h is None:h=self.smoothing
-            d=.5*(z+np.sqrt(z*z+h*h))
-            return d
-        t=self.threshold;spec=self.spec
-        r=[e-1.,f,g-1.,spec*pos(hi-1.-t,.038*t),spec*pos(1.-lo-t,.038*t)] if not center else []
-        r.extend([self.guard_w*pos(kh-self.guard),self.guard_w*pos(-kl-self.guard),.7*pos(.057-vert)])
-        if initial:r.append(9.*pos(rad-self.cfg["outer"],.00011))
-        return np.stack(r)
-    def deriv(self,A,Y,initial,center=False):
-        r=self.residual(A,Y,initial,center)
-        d=np.zeros((len(r),*Y.shape))
-        h=np.zeros((len(r),*Y.shape))
-        y=Y.astype(complex);a=A.astype(complex)
-        for j in range(int(not initial),6):
-            for k in range(3):
-                y[j,k]+=1.e-21j
-                d[:,j,k]=self.residual(A,y,initial,center).imag*1.e21
-                y[j,k]=Y[j,k]
-                if not center and j in (1,2):
-                    a[j,k]+=1.e-21j
-                    h[:,j,k]=self.residual(a,Y,initial,center).imag*1.e21
-                    a[j,k]=A[j,k]
-        return r,d,h
-
-class Image:
-    def __init__(self,N,id):
-        self.N=N;self.id=id
-        self.center=id==18;self.end=id==0
-        M=N.M
-        self.nm=M+1+(M//2+1) if self.center else 3*(M+1)
-        self.h=np.r_[np.arange(N.ns),N.ns+np.r_[np.arange(1,N.nw,2),N.nw]] if self.center else np.arange(N.nh)
-        if not self.center and not self.end:self.h=self.h[self.h!=N.ns]
-        self.nh=len(self.h);self.dim=self.nh+self.nm*N.p
-        self.waves=np.zeros((6,3,self.nm,len(N.phi)))
-        for k,(_,j) in enumerate(N.pairs):
-            for i in range(3):
-                u=np.arange(M+1)
-                if self.center and i==2:u=u[::2]
-                f=2*u+int(i!=2)
-                W=np.cos(np.outer(f,N.phi)+(j-int(i==1))*np.pi/2)*f[:,None]**j
-                if self.center:
-                    if i==1:W*=(-1.)**u[:,None]
-                    if i==2:self.waves[k,i,M+1:]=W
-                    else:self.waves[k,i,:M+1]=W
-                else:self.waves[k,i,i*(M+1):(i+1)*(M+1)]=W
-        self.blocks=[]
-        for s in range(N.nseg):
-            rr=slice(s*N.nv,(s+1)*N.nv)
-            active=np.flatnonzero(np.any(N.basis[0][rr]!=0.,axis=0))
-            ids=np.r_[np.arange(self.nh),self.nh+(active[:,None]*self.nm+np.arange(self.nm)).ravel()]
-            self.blocks.append((rr,ids,[P[rr][:,active] for P in N.basis]))
-    def pack(self,row,K):
-        N=self.N;M=N.M+1
-        D=row[N.nw+3:].reshape(3,-1)
-        assert row[N.nw+2]==0. and not D[:,N.p*M:].any()
-        X,Y,Z=D[:,:N.p*M].reshape(3,N.p,M)
-        if self.center:
-            assert np.max(abs(X-Y*(-1.)**np.arange(M)))<1.e-11 and np.max(abs(Z[:,1::2]))<1.e-11
-            assert np.max(abs(row[0:N.nw:2]))<1.e-11
-            U=np.column_stack([X,Z[:,::2]])
-        else:U=np.column_stack([X,Y,Z])
-        self.init=np.r_[N.cfg['start_K'],np.zeros(N.nk-1),.5*np.log(K),row[:N.nw+1],row[N.nw+1]-.5*np.log(K)]
-        if self.center:self.init[-1]=0.
-        return np.r_[self.init[self.h],U.ravel()]
-    def header(self,x):
-        z=self.init.copy()
-        z[self.h]=x[:self.nh]
+        e=P([1,0,0,-10,15,-6]);f=P([0,1,0,-6,8,-3]);g=P([0,0,.5,-1.5,1.5,-.5])
+        spl_t=np.r_[[0.]*5,cfg["knots"],[1.]*5]
+        bs=BSpline(spl_t,np.eye(len(spl_t)-6)[:,[2,-3]],5)
+        def short_left(i):return (bs(v,i)[:,0]/L**i)*(cfg["knots"][1]*cfg["knots"][2]/20)
+        def short_right(i):return (bs(v,i)[:,1]/L**i)*((1.-cfg["knots"][-2])*(1.-cfg["knots"][-3])/20)
+        self.sigma=np.sqrt(cfg["pole_curvature"])
+        spl=spline(cfg,"knots",3,3)
+        n=cfg["modes"];self.d=spl.c.shape[1]*(n+1)
+        self.p=3*self.d+2
+        self.bases=[];self.operators=[];self.pole=[]
+        # Exact angular derivatives of the prescribed waist, the moving normal
+        # acceleration and the smooth tangent plane with a free polar Hessian.
+        a,rho,rp,rpp=waist(cfg,t,phi)
+        N=np.array([np.cos(a),np.sin(a)]);T=np.array([-np.sin(a),np.cos(a)])
+        circle=np.array([np.cos(phi),np.sin(phi)])
+        point=oval_points(cfg,t,phi)[:,:2].T
+        O=[point,C*T,-C*C*N/rho]
+        jet=[rho*N,rp*N+C*T,(rpp-C*C/rho)*N+C*rp/rho*T]
+        self.inputs=[(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)]
+        freq=2*np.arange(n+1)
+        for i,j in self.inputs:
+            ops=[];base=[]
+            # V and W use a fixed auxiliary angular scale C(1-v).
+            def tensor(b,A):return np.outer(b,A).ravel()
+            def left(p):return p.deriv(i)(v)/L**i
+            def right(p):return (-1)**i*p.deriv(i)(1-v)/L**i
+            scale=(C*(1-self.V))**(-j)
+            for axis in range(3):
+                odd=int(axis<2)
+                w=freq+odd
+                M=np.cos(np.outer(phi,w)+(j-int(axis==1))*np.pi/2)*w**j
+                op=sp.kron(sp.csr_matrix(spl(v,i)/L**i),sp.csr_matrix(M),format="csr")
+                if axis<2:
+                    E=tensor(left(e),O[j][axis])-K*L*L*tensor(short_left(i),jet[j][axis])
+                    E+=L*tensor(right(f),np.cos(phi+(j-axis)*np.pi/2))
+                else:
+                    E=L*tensor(left(f),np.full(len(phi),float(j==0)))
+                base.append(E*scale);ops.append(weight(op,scale))
+            self.bases.append(np.stack(base))
+            self.operators.append(ops)
+            C2=2**j*np.cos(2*phi+j*np.pi/2)
+            unit=np.full(len(phi),float(j==0))
+            self.pole.append(np.stack([scale*tensor(right(e),unit),
+                -scale*L**2*tensor(short_right(i),unit),-scale*L**2*tensor(short_right(i),C2)]))
+        self.pole=np.stack(self.pole)
+        self.bases=np.stack(self.bases)
+        self.orig=waist_angles(cfg,t,phi,np.zeros(len(cfg["arclength_modes"])))
+        self.active=[]
+        r=P([0.,0.,0.,10.,-15.,6.])
+        for i,j in self.inputs:
+            # Quintic Hermite data at the waist. Use powers of the distance
+            # to the pole and scale angular derivatives before contraction.
+            d=(C*(1-v))**(-j)*(-1.)**i/L**i
+            self.active.append(np.stack([r.deriv(i)(1-v)*d,-K*L*L*short_left(i)*(C*(1-v))**(-j)]))
+        # Add the missing parity of the three Cartesian coordinates.
+        # These are physical fields in the moving longitude. The comparison
+        # tensor, in contrast, is stationary in material longitude.
+        self.npre=self.d
+        rr=cfg["odd_terms"]
+        self.d+=spl.c.shape[1]*rr
+        self.p=3*self.d+3
+        self.phase=phi
+        self.k=self.q.k+3*self.q.metric_cols
+        G=spline(cfg,"tensor_knots",3,3)(v)
+        A0=np.outer(self.phase,2*np.arange(1,cfg["tensor_terms"]+1))
+        self.target=sp.kron(sp.csr_matrix(G),sp.csr_matrix(np.column_stack([np.cos(A0),np.sin(A0)])),format="csr")
+        self.mixed=[]
+        for r,(i,j) in enumerate(self.inputs):
+            scale=(C*(1-self.V))**(-j)
+            for col in range(3):
+                shift=1 if col<2 else 2
+                freq=2*np.arange(rr)+shift
+                b=np.cos(np.outer(phi,freq)+(j-int(col!=1))*np.pi/2)*freq**j
+                extra=sp.kron(sp.csr_matrix(spl(v,i)/L**i),sp.csr_matrix(b),format="csr")
+                self.operators[r][col]=sp.hstack([self.operators[r][col],weight(extra,scale)],format="csr")
+            h=short_right(i)
+            self.mixed.append(-scale*L**2*np.outer(h,2**j*np.sin(2*phi+j*np.pi/2)).ravel())
+        self.mixed=np.stack(self.mixed)
+    def correction(self,w,jac):
+        def angles(z):return waist_angles(self.cfg,self.t,self.phi,z)
+        b=angles(w)-self.orig
+        a=np.stack([np.einsum("iv,ica->cva",l,b[:,j]).reshape(2,-1) for l,(_,j) in zip(self.active,self.inputs)])
+        if jac:
+            u=jacobian(angles,w)
+            self.angle_der=np.stack([np.einsum("iv,icad->cvad",l,u[:,j]).reshape(2,-1,len(w)) for l,(_,j) in zip(self.active,self.inputs)])
+        return a
+    def direct(self,x,w,jac):
+        # x=(K,height,log principal value, angle, Cartesian fields).
+        eta=x[2];K=x[0]
+        if abs(eta)>4 or abs(K)>18:raise ValueError("polar range")
+        l=np.exp(eta);r=K/l
+        h=.5*(l+r);d=.5*(l-r)
+        angle=2*x[3];p=np.cos(angle);q=np.sin(angle)
+        z=self.bases+np.stack([np.stack([a@b for a,b in zip(row,x[4:].reshape(3,-1))]) for row in self.operators])
+        z[:,:2]+=self.correction(w,jac)
+        rotated=self.pole[:,2]*p+self.mixed*q
+        z[:,2]+=self.pole[:,0]*x[1]+self.pole[:,1]*h+rotated*d
+        if jac:self.tail=np.stack([.5*(self.pole[:,1]-rotated)/l,self.pole[:,0],d*self.pole[:,1]+h*rotated,
+            2*d*(self.mixed*p-self.pole[:,2]*q)],axis=-1)
         return z
-    def map(self,x,der=False):
-        N=self.N;z=self.header(x)
-        if abs(z[-1])>4. or abs(z[N.ns-1])>3.:raise ValueError("pole")
-        w=z[N.ns:N.ns+N.nw]
-        turn=1.+w@N.turn
-        if turn.min()<.047 or turn.max()>4.:raise ValueError("waist")
-        J,T,gap=N.seamjet(z)
-        dJ=[];dT=[];dg=[]
-        if der:
-            for j in self.h:
-                v=z.astype(complex);v[j]+=1.e-22j
-                a,b,c=N.seamjet(v)
-                dJ.append(a.imag*1.e22);dT.append(b.imag*1.e22);dg.append(c.imag*1.e22)
-            dJ=np.stack(dJ);dT=np.stack(dT)
-        body=x[self.nh:].reshape(N.p,-1)
-        Y=[];Z=[]
-        for j,(_,order) in enumerate(N.pairs):
-            a=np.einsum("sr,scp->crp",N.seam[j],J[:,order])
-            a+=np.einsum("i,icrp->crp",T,N.tail[j])
-            for axis in range(3):a[axis]+=N.basis[j]@body@self.waves[j,axis]
-            Y.append(a)
-            if der:
-                b=np.einsum("sr,hscp->crph",N.seam[j],dJ[:,:,order])
-                b+=np.einsum("hi,icrp->crph",dT,N.tail[j])
-                Z.append(b)
-        self.aux=dict(gap=float(gap),turn=[float(turn.min()),float(turn.max())],w=w.tolist())
-        lo=turn<.089;hi=turn>3.42
-        r=np.r_[turn[lo]-.089,turn[hi]-3.42]
-        G=np.zeros((len(r),N.nh))
-        G[:,N.ns:N.ns+N.nw]=np.column_stack([N.turn[:,lo],N.turn[:,hi]]).T
-        G=G[:,self.h]
-        if self.end and gap<N.cfg["gap"]:
-            r=np.r_[r,85.*(gap-N.cfg["gap"])]
-            if der:G=np.vstack([G,85.*np.array(dg)])
-        self.r=r;self.dg=G
-        self.Y=np.stack(Y)
-        if der:self.Z=np.stack(Z)
-        return self.Y
+    def columns(self,D):
+        w=np.einsum('icn,icnk->nk',D[:,:2],self.angle_der)
+        tail=np.einsum("ij,ijk->jk",D[:,2],self.tail)
+        O=[sp.csr_matrix(w),sp.csr_matrix(tail)]
+        for col in range(3):
+            Q=sum(weight(self.operators[i][col],D[i,col]) for i in range(6) if np.any(D[i,col]))
+            if not sp.issparse(Q):Q=sp.csr_matrix((self.nodes,self.d))
+            O.append(Q)
+        return sp.hstack(O,format="csr")
 
-    def damping(self,mu):
-        H=np.zeros((self.dim,self.dim))
-        H[:self.nh,:self.nh]=np.diag(mu*(.006+np.sum(self.Z[1:3]**2,axis=(0,1,2,3))))
-        for j,a in enumerate((0.,1.,1.,.000018,.000036,.000018)):
-            if a:
-                w=self.waves[j]
-                H[self.nh:,self.nh:]+=mu*a*np.kron(self.N.basis[j].T@self.N.basis[j],np.einsum("kip,kjp->ij",w,w))
-        H[:self.nh,:self.nh]+=self.dg.T@self.dg
-        H.flat[::self.dim+1]+=1.e-14
-        b=np.zeros(self.dim);b[:self.nh]=self.dg.T@self.r
-        return H,b
-    def jac(self,s,k,h,t,u,jets,i0,i1):
-        rr,ids,P=self.blocks[s]
-        B=np.zeros((len(u),P[0].shape[1],self.nm))
-        for j in range(i0,i1):
-            w=self.waves[j]
-            x=h[k,j,:,rr][:,t,u]
-            a=np.einsum("cn,cmn->nm",x,w[:,:,u])
-            B+=P[j][t,:,None]*a[:,None,:]
-        return np.column_stack([jets[k,rr][t,u],B.reshape(len(u),-1)])
+    def local(self,X,r,speed,target,info=False):
+        cfg=self.cfg
+        dot=lambda a,b:(a*b).sum(axis=0)
+        F,V,W,A,B,D=X
+        q=1.-self.V
+        a=dot(V,V);b=dot(V,W);c=dot(W,W)
+        det=a*c-b*b
+        area=np.sqrt(det)
+        N=np.cross(W.T,V.T).T/area
+        l=-dot(N,A);m=-dot(N,B);n=-dot(N,D)
+        mean=(c*l+a*n-2*b*m)/(2*det)
+        k=(l*n-m*m)/det
+        # Use a nonnegative sum of squares for the principal half-gap.
+        e=l/a
+        f=(m-b*e)/area
+        split=np.sqrt((mean-e)**2+f*f+1.e-24)
+        z=V[2];u=W[2]
+        hor=(l*u*u-2*m*u*z+n*z*z)/(a*u*u-2*b*u*z+c*z*z+1.e-30)
+        p=dot(F[:2],N[:2])/q**2
+        R=cfg["R"];hi=R*(mean+split);lo=R*(split-mean)
+        cylinder=p-R*dot(N[:2],N[:2])/q**2
+        radius=np.sqrt(dot(F,F))
+        if not np.iscomplexobj(X) and (np.min(det)<.005 or not np.all(np.isfinite(hor))):raise ValueError("immersion range")
+        u,v,w=target
+        E=a/speed**2-1.-u;G=c/r**2-1.-w;B=b/(r*speed)-v
+        x=1+u;y=1+w
+        det0=x*y-v*v
+        if not np.iscomplexobj(target) and (min(x)<.5 or min(det0)<.48):raise ValueError("tensor cone")
+        d11=E/x;d12=(B-v*d11)/np.sqrt(det0)
+        d22=(G*x-2*v*B+v*v*d11)/det0
+        half=.5*(d11+d22)
+        gap=np.sqrt((.5*(d11-d22))**2+d12*d12+1.e-24)
+        if info:
+            def peak(w):
+                h=int(np.argmax(w));i,j=divmod(h,len(self.phi))
+                return [float(w[h]),float(self.v[i]),float(self.phi[j])]
+            return dict(time=float(self.t),relative=peak(abs(half)+gap),radius=peak(radius),
+                focus=peak(np.maximum(hi,lo)),nest=peak(abs(R*k)/np.maximum(abs(hor),1.e-16)),
+                cylindrical=peak(-cylinder),min_z=float(np.min(z/q)),min_p=float(np.min(p)),min_h=float(np.min(hor)),area=float(np.min(area)),
+                metric_determinant=float(det0.min()),rms=float(np.sqrt(np.mean(d11*d11+2*d12*d12+d22*d22))))
+        def plus(w,s,f):return .5*s*(w+np.sqrt(w*w+(.084*f)**2))
+        rows=[d11,np.sqrt(2)*d12,d22]
+        if cfg["spec"]>0:
+            for w in [half+gap,gap-half]:rows.append(plus(w-cfg["threshold"],cfg["spec"],.08*cfg["threshold"]))
+        for w in [hi,lo]:rows.append(plus(w-cfg["focus"],cfg["bend"],cfg["hinge"]))
+        # Every offset is a radial graph in the cylindrical chart. No K/c price.
+        for w in [.123-z/q,.041-cylinder]:rows.append(plus(w,cfg["orient"],.006))
+        if self.t==0.:rows.append(plus(radius-cfg["outer"],cfg["price"],.00017))
+        return np.stack(rows)
 
-def addlocal(c,o,der,H,b,mu):
-    # Variable order for each joint solve is central position and
-    # moving position with just the shared scalars removed from the latter.
-    N=c.N;ns=N.ns
-    v,d,h=der
-    core=o.center
-    if not core:
-        U,w=o.damping(mu)
-        B=np.zeros((c.dim,o.dim))
-        j0=np.einsum("ijkrp,jkrpa->irpa",h[:5],c.Z)
-    j1=np.einsum("ijkrp,jkrpa->irpa",d,o.Z)
-    for s,(rr,ind,_) in enumerate(o.blocks):
-        ic=c.blocks[s][1]
-        cols=len(ind)+(0 if core else len(ic))
-        D=np.zeros((cols,cols));e=np.zeros(cols)
-        for j,x in enumerate(v):
-            metric=not core and j<5
-            mask=np.ones_like(x[rr],dtype=bool) if metric and j<3 else x[rr]>1.e-9
-            if not mask.any():continue
-            t,u=np.nonzero(mask)
-            J=o.jac(s,j,d,t,u,j1,int(metric or not o.end),3 if metric else 6)
-            if metric:
-                Q=c.jac(s,j,h,t,u,j0,1,3)
-                J=np.column_stack([J,Q])
-            D[:J.shape[1],:J.shape[1]]+=J.T@J
-            e[:J.shape[1]]+=J.T@x[rr][mask]
-        l=len(ind)
-        if core:H[np.ix_(ind,ind)]+=D;b[ind]+=e
+def mean_eigenvalues(H0,H1):
+    u,v,w=.5*(H0+H1)
+    l,m,n=.5*(H0-H1)
+    det=u*w-v*v
+    x=l/u
+    y=(m-v*x)/np.sqrt(det)
+    z=(n*u-2*m*v+v*v*x)/det
+    h=.5*(x+z);q=np.sqrt((.5*(x-z))**2+y*y+1.e-28)
+    return x,y,z,h,q
+
+def metric_rows(H0,H1,cfg):
+    x,y,z,h,q=mean_eigenvalues(H0,H1)
+    def pos(w):return .5*cfg["spec"]*(w+np.sqrt(w*w+(.075*cfg["threshold"])**2))
+    return np.stack([x,np.sqrt(2.)*y,z,pos(h+q-cfg["threshold"]),pos(q-h-cfg["threshold"])])
+
+def gram(X):
+    _,V,W=X[:3]
+    dot=lambda a,b:(a*b).sum(axis=0)
+    return np.stack([dot(V,V),dot(V,W),dot(W,W)])
+
+class EndShapes:
+    def __init__(self,cfg,y,phi,terms):
+        self.cfg=cfg
+        self.terms=terms
+        self.k=3*len(cfg["arclength_modes"])
+        self.p=self.terms[0].p
+        self.size=self.k+2*self.p
+        self.N=self.terms[0].nodes
+        I=sp.eye(self.size,format="csr")
+        self.map=[I[np.r_[0:self.k,self.k+i*self.p:self.k+(i+1)*self.p]] for i in range(2)]
+    def evaluate(self,x,jac=False,info=False):
+        cfg=self.cfg;cut=self.k-1
+        w=x[:cut]
+        X=[o.direct((T@x)[cut:],w,jac) for T,o in zip(self.map,self.terms)]
+        H=[gram(z) for z in X]
+        M=metric_rows(*H,cfg)
+        v0,v1,v2,h,q=mean_eigenvalues(*H)
+        vals=np.abs(h)+q;peak=float(np.max(vals))
+        unit=np.ones(self.N);zero=np.zeros((3,self.N))
+        if info:
+            loc=int(np.argmax(vals));o=self.terms[0];i,j=divmod(loc,len(o.phi))
+            rows=[g.local(z,unit,unit,zero,True) for g,z in zip(self.terms,X)]
+            prop=lambda k:max((r[k]+[r["time"]] for r in rows),key=lambda a:a[0])
+            # Keep only true physical checks. The auxiliary unit Gram
+            # in local has no effect on these tests.
+            return dict(peak=peak,site=[float(o.v[i]),float(o.phi[j]),float(h[loc]),float(q[loc])],
+                rms=float(np.sqrt(np.mean(vals**2))),positive=float(np.max(h+q)),negative=float(np.max(q-h)),
+                focal=prop("focus"),cylinder=prop("cylindrical"),radius=rows[0]["radius"],
+                minimum_z=min(r["min_z"] for r in rows),area=min(r["area"] for r in rows))
+        extra=[g.local(z,unit,unit,zero)[5:] for g,z in zip(self.terms,X)]
+        val=measured(cfg,w)
+        cost=float(np.sum(M**2)+sum(np.sum(e**2) for e in extra)+val@val)
+        if not jac:return cost,peak
+        size=self.project.shape[1]
+        gradient=np.zeros(size);Hess=np.zeros((size,size))
+        def contract(T,f):
+            live=np.flatnonzero(abs(f)>1.e-11)
+            if not len(live):return
+            U=T[live]@self.project;U.eliminate_zeros()
+            gradient[:]+=U.T@f[live]
+            for k in range(0,len(live),cfg["chunk"]):
+                L=U[k:k+cfg["chunk"]];ids=np.unique(L.indices)
+                if len(ids)==0:continue
+                B=L[:,ids].toarray()
+                Hess[np.ix_(ids,ids)]+=B.T@B
+        damp=1.e-22
+        grads=[]
+        for i in range(2):
+            C=[v.astype(complex) for v in H]
+            deriv=[]
+            for j in range(3):
+                C[i][j]+=1j*damp
+                deriv.append(metric_rows(*C,cfg).imag/damp)
+                C[i][j]=H[i][j]
+            grads.append(np.stack(deriv))
+        for row,f in enumerate(M):
+            cols=[]
+            for i in range(2):
+                z=X[i]
+                a,b,c=grads[i][:,row]
+                D=np.zeros_like(z)
+                D[1]=2*a*z[1]+b*z[2]
+                D[2]=b*z[1]+2*c*z[2]
+                cols.append(self.terms[i].columns(D)@self.map[i])
+            contract(cols[0]+cols[1],f)
+        for i,o in enumerate(self.terms):
+            trial=X[i].astype(complex)
+            ds=np.empty((len(extra[i]),*trial.shape))
+            for j in range(6):
+                for col in range(3):
+                    trial[j,col]+=1j*damp
+                    ds[:,j,col]=o.local(trial,unit,unit,zero)[5:].imag/damp
+                    trial[j,col]=X[i][j,col]
+            for D,f in zip(ds,extra[i]):contract(o.columns(D)@self.map[i],f)
+        B=jacobian(lambda v:measured(cfg,v),w)
+        B=(self.project[:cut].T@B.T).T
+        gradient+=B.T@val
+        Hess+=B.T@B
+        return cost,peak,gradient,Hess
+
+def marks(cfg,off):
+    v=np.array(cfg["knots"])
+    return (v[:-1,None]+np.outer(np.diff(v),off)).ravel()
+
+def pairbound(A,B):
+    u,v,w=np.moveaxis(A+B,-1,0)
+    l,m,n=np.moveaxis(A-B,-1,0)
+    det=u*w-v*v
+    x=l/u
+    y=(m-v*x)/np.sqrt(det)
+    z=(n*u-2*m*v+v*v*x)/det
+    return np.abs(.5*(x+z))+np.hypot(.5*(x-z),y)
+
+def price_field(H,V):
+    # Eigenvalue interval of V relative to H.
+    u,v,w=np.moveaxis(H,-1,0)
+    l,m,n=np.moveaxis(V,-1,0)
+    det=u*w-v*v
+    x=l/u
+    y=(m-v*x)/np.sqrt(det)
+    z=(n*u-2*m*v+v*v*x)/det
+    half=.5*(x+z);gap=np.hypot(.5*(x-z),y)
+    return half-gap,half+gap
+
+def cuts(H,times,tol):
+    from scipy.optimize import linprog
+    from scipy.linalg import eigh
+    # Dimension three. At each new active direction impose its
+    # exact interval over all clocks, including the two extremizers.
+    rows=[];side=[];tags=[]
+    def add(u):
+        v=np.array([u[0]**2,2*u[0]*u[1],u[1]**2])
+        h=H@v;lo=int(h.argmin());hi=int(h.argmax())
+        rows.extend([np.r_[-v/h[hi],-1.],np.r_[v/h[lo],-1.]])
+        side.extend([-1.,1.])
+        tags.extend([[float(times[hi]),1,*u.tolist()],[float(times[lo]),-1,*u.tolist()]])
+    for a in np.arange(8)*np.pi/8:add(np.array([np.cos(a),np.sin(a)]))
+    for j in range(48):
+        opt=linprog([0.,0.,0.,1.],A_ub=rows,b_ub=side,bounds=[(None,None)]*4,method="highs-ds",
+            options=dict(primal_feasibility_tolerance=1.e-10,dual_feasibility_tolerance=1.e-10))
+        if not opt.success:raise ValueError(opt.message)
+        v=opt.x[:3];e=opt.x[3]
+        small,large=price_field(H,v)
+        hi=large.max()-1;lo=1-small.min()
+        upper=max(hi,lo)
+        if upper<e+tol:
+            active=[]
+            for q,r in zip(tags,-opt.ineqlin.marginals):
+                if r>1.e-7:active.append(q+[float(r)])
+            return dict(lower=float(e),upper=float(upper),Z=v.tolist(),active=active,
+                rounds=j+1)
+        for i,z in [(int(np.argmin(small)),0),(int(np.argmax(large)),1)]:
+            def matrix(a):return np.array([[a[0],a[1]],[a[1],a[2]]])
+            f=eigh(matrix(v),matrix(H[i]))[1][:,z]
+            add(f/np.linalg.norm(f))
+    raise ValueError("unfinished directional price")
+
+def time_price(H,times,y,phi,cfg):
+    n=len(times)
+    pair=np.zeros(H.shape[1])
+    clocks=np.zeros((H.shape[1],2),int)
+    for i in range(1,n):
+        for j in range(i):
+            z=pairbound(H[i],H[j])
+            high=z>pair
+            pair[high]=z[high];clocks[high]=[j,i]
+    def addr(i):return [float(y[i//len(phi)]),float(phi[i%len(phi)])]
+    def spread(V):
+        a,b=price_field(H,V)
+        p=a.min(axis=0);q=b.max(axis=0)
+        return (q-p)/(p+q)
+    # A valid pointwise upper using the optimal scale on each of
+    # several positive definite candidate rays. The arithmetic mean
+    # of the worst pair is especially effective.
+    envelope=spread(H.mean(axis=0))
+    ix=np.arange(len(pair))
+    envelope=np.minimum(envelope,spread(H[clocks[:,0],ix]+H[clocks[:,1],ix]))
+    if np.any(pair>envelope+1.e-10):raise ValueError("window")
+    sort=np.argsort(-envelope)
+    worst=int(pair.argmax())
+    def solve(i):
+        return dict(site=addr(i),pair=float(pair[i]),pair_clocks=times[clocks[i]].tolist(),
+            **cuts(H[:,i],times,cfg["tolerance"]))
+    maximum=solve(worst);sup=maximum["upper"];count=1
+    for i in sort:
+        if envelope[i]<maximum["lower"]+cfg["tolerance"]:break
+        if i==worst:continue
+        r=solve(i);count+=1
+        if r["lower"]>maximum["lower"]:maximum=r
+        sup=max(sup,r["upper"])
+    return dict(pair=float(pair.max()),pair_site=addr(worst),
+        pair_time=times[clocks[worst]].tolist(),arithmetic=float(envelope.max()),
+        full=maximum,upper=float(max(sup,maximum["lower"]+cfg["tolerance"])),priced=count,
+        size=int(len(pair)),end=float(pairbound(H[0],H[-1]).max()))
+
+def symmetry(cfg):
+    # Keep the two vertical reflections in a fixed material frame.
+    # Return is minus one spatial quarter-turn after a positive
+    # material quarter-turn. On the mirror-adapted modes it is an
+    # involution: exchange horizontal blocks and multiply by (-1)^j.
+    m=len(cfg["knots"])-2;nf=cfg["modes"]+1;ng=cfg["odd_terms"]
+    r=m*(nf+ng);p=3+3*r
+    active=(np.arange(m)[:,None]*nf+np.arange(nf)[None,:]).ravel()
+    sign=np.tile((-1.)**np.arange(nf),m)
+    one=np.r_[0,1,*[3+i*r+active for i in range(3)]]
+    r0=sp.eye(p,format="csr")[:,one]
+    # At the center equality of the two pole curvatures forces
+    # log lambda=log K / 2. Those entries are handled separately.
+    H=np.flatnonzero(sign>0)
+    size=1+len(active)+len(H)
+    center=sp.lil_matrix((p,size));center[0,0]=1.
+    for i,a in enumerate(active):
+        center[3+a,i+1]=1.
+        center[3+r+a,i+1]=sign[i]
+    for j,i in enumerate(H):
+        center[3+2*r+active[i],1+len(active)+j]=1.
+    return p,r0.tocsr(),center.tocsr()
+
+class Quarter:
+    def __init__(self,cfg,y,phi):
+        self.cfg=cfg
+        self.mu=cfg["mu"]
+        self.p,E,C=symmetry(cfg)
+        self.k=3*len(cfg["arclength_modes"])
+        self.Q=EndShapes(cfg,y,phi,[Surface(cfg,y,phi,t) for t in [0.,.5]])
+        self.N=self.Q.N
+        self.n=len(cfg["arclength_modes"])
+        idx=np.r_[0:self.n,2*self.n:3*self.n-1:2]
+        P=sp.eye(self.k,format="csr")[:,idx]
+        self.map=sp.block_diag([P,E,C],format="csr")
+        self.size=self.map.shape[1]+1
+        self.ids=idx
+        self.E=E;self.C=C
+        # All geometry variables except the common determinant enter
+        # via a sparse linear lift. Parameter zero is log K.
+        self.der=np.zeros(self.k+2*self.p)
+        self.der[self.k+self.p+1]=.5
+    def initial(self,raw):
+        N=self.n;K=raw[self.k-1]
+        assert K>0
+        # The endpoint axis reflections need not be exact on input.
+        # Least squares orthogonal projection initializes the new space.
+        z=np.r_[raw[:self.k],raw[self.k:self.k+self.p],raw[self.k+self.p:self.k+2*self.p]]
+        c=np.asarray(self.map.power(2).sum(axis=0)).ravel()
+        return np.r_[np.log(K),self.map.T@z/c]
+    def physical(self,x):
+        if abs(x[0])>6:raise ValueError("determinant")
+        z=self.map@x[1:]
+        z[self.k-1]=np.exp(x[0]);z[self.k+self.p+1]=.5*x[0]
+        return z
+    def movie(self,x):
+        z=self.physical(x)
+        w=z[self.k:self.k+self.p]
+        m=len(self.cfg["knots"])-2;nf=self.cfg["modes"]+1
+        J=w[3:].reshape(3,-1)[[1,0,2]].copy()
+        J[:,:m*nf].reshape(3,m,nf)[:]*=(-1.)**np.arange(nf)
+        return np.r_[z,w[0],x[0]-w[1],0.,J.ravel()]
+    def evaluate(self,x,jac=False):
+        z=self.physical(x)
+        if not jac:return self.Q.evaluate(z,False)
+        b=self.der.copy();b[self.k-1]=z[self.k-1]
+        self.Q.project=sp.hstack([sp.csr_matrix(b[:,None]),self.map],format="csr")
+        return self.Q.evaluate(z,True)
+
+def cosine_nodes(M):
+    return np.linspace(1.,-1.,2*M+1)
+
+def material_series(rows):
+    M=len(rows)//2
+    def f(r):
+        v=float(np.clip((1.-r)*M,0.,2*M))
+        j=min(int(v),2*M-1)
+        return rows[j]+(v-j)*(rows[j+1]-rows[j])
+    return f
+
+def refine(cfg,prev,K):
+    # Subdivide the largest true midpoint defect with equal sublengths.
+    # At entry the old nine actual disks are retained. Reparameterize
+    # the intervals only after all insertions for this stage.
+    n=len(cfg["arclength_modes"]);m=len(prev)//2
+    phi=np.arange(32)*np.pi/64
+    v=marks(cfg,[.14,.52,.91])
+    o=Surface(cfg,v,phi,0.)
+    ref=prev[m]
+    def induced(row):
+        w=row[:n]-np.array(cfg["arclength_modes"])
+        return gram(o.direct(np.r_[K,row[n:]],w,False)).T
+    G=induced(ref)
+    def price(row):
+        a,b=price_field(G,induced(row))
+        return float(max((1-a).max(),(b-1).max()))
+    rows=list(prev)
+    while m<cfg["half"]:
+        mid=[.5*(u+v) for u,v in zip(rows,rows[1:])]
+        scores=[price(y) for y in mid[:m]]
+        j=int(np.argmax(scores))
+        log("MIDDLE_SELECT",M=m,scores=scores,chosen=j)
+        rows.insert(2*m-j,mid[-j-1]);rows.insert(j+1,mid[j]);m+=1
+    assert m==cfg["half"]
+    log("ACTUAL_ANGLES",M=m,first=[float(v[0]) for v in rows[:m+1]])
+    return np.stack(rows)
+
+class Ladder:
+    def __init__(self,cfg,y,phi):
+        self.cfg=cfg
+        self.M=cfg["half"]
+        self.clocks=cosine_nodes(self.M)[:self.M]
+        self.head=Quarter(cfg,y,phi)
+        self.inner=Quarter(dict(cfg,price=0.,gap_weight=0.),y,phi)
+        self.N=self.head.N*self.M
+        self.shared=1+self.head.n//2+self.head.C.shape[1]
+        self.n=self.head.n+self.head.E.shape[1]
+        self.size=self.shared+self.n*self.M
+        self.maps=[]
+        for j in range(self.M):
+            a=self.shared+j*self.n
+            self.maps.append(np.r_[0:self.shared,a:a+self.n])
+        h=self.head.n
+        c=h//2
+        T=sp.eye(self.shared+self.n,format="csr")
+        self.collect=sp.vstack([T[[0]],T[self.shared:self.shared+h],
+            T[1:1+c]-T[self.shared+1:self.shared+h:2],
+            T[self.shared+h:],T[1+c:self.shared]],format="csr")
+        assert self.collect.shape==(self.head.size,)*2
+        # The last local disk is the shared central field. Lift it
+        # into the endpoint convention, including the log eigenvalue.
+        A=sp.lil_matrix((self.n,self.shared))
+        for j in range(c):A[2*j+1,1+j]=1.
+        A[h:,1+c:]=self.head.E.T@self.head.C
+        A[h+1,0]=.5
+        base=np.array(cfg["arclength_modes"])
+        self.offset=np.zeros(self.n)
+        self.offset[:h:2]=-base[::2]
+        self.center=A.tocsr()
+        self.N*=len(cfg["samples"])
+
+    def initial(self,data):
+        q=self.head;h=q.n
+        if "ladder" in data:
+            K=float(data["K"])
+            self.inserted=refine(self.cfg,data["rows"],K)
+            f=material_series(self.inserted)
         else:
-            U[np.ix_(ind,ind)]+=D[:l,:l];w[ind]+=e[:l]
-            H[np.ix_(ic,ic)]+=D[l:,l:];b[ic]+=e[l:]
-            B[np.ix_(ic,ind)]+=D[l:,:l]
-    if core:return
-    H[:ns,:ns]+=U[:ns,:ns]
-    H[:,:ns]+=B[:,:ns]
-    H[:ns,:]+=B[:,:ns].T
-    b[:ns]+=w[:ns]
-    B[:ns,ns:]+=U[:ns,ns:]
-    return U[ns:,ns:],w[ns:],B[:,ns:]
+            x=data["X"]
+            K=x[q.k-1]
+            Y=x[q.k:].reshape(3,q.p)
+            w=np.array(self.cfg["arclength_modes"])+x[:h]
+            W=np.stack([w,w.copy(),w*(-1.)**np.arange(1,h+1)])
+            W[1,::2]=0.
+            W[1,1::2]+=x[2*h:3*h-1:2]
+            f=material_series(localized(self.cfg,np.column_stack([W,Y]),K))
+        ctr=f(0.)
+        base=np.array(self.cfg["arclength_modes"])
+        norm=np.asarray(q.C.power(2).sum(axis=0)).ravel()
+        prefix=np.r_[np.log(K),(ctr[:h]-base)[1::2],(q.C.T@ctr[h:])/norm]
+        local=[]
+        for r in self.clocks:
+            row=f(r)
+            local.append(np.r_[row[:h]-base,q.E.T@row[h:]])
+        self.slices=[]
+        for j in range(self.M):
+            # An arclength-angle hyperplane at each internal node.
+            u=(self.inserted[j+1,:h]-self.inserted[j-1,:h])/np.arange(1,h+1)**2
+            u/=max(np.linalg.norm(u),1.e-8)
+            self.slices.append((u,float(u@local[j][:h])))
+        return np.r_[prefix,np.concatenate(local)]
 
-class Joint:
-    def __init__(self,cfg,stage,rows,K):
-        self.cfg=cfg
-        N=self.N=Nodes(cfg,stage,cfg["modes"])
-        self.ims=[Image(N,i) for i in cfg["ids"]]
-        c=self.ims[0];assert c.center
-        self.x=np.concatenate([im.pack(rows[im.id],K)[0 if im.center else N.ns:] for im in self.ims])
-        self.pivot=c.dim
-    def unpack(self,x):
-        i=self.pivot
-        yield x[:i]
-        for o in self.ims[1:]:
-            n=o.dim-self.N.ns
-            yield np.r_[x[:self.N.ns],x[i:i+n]]
-            i+=n
-        assert i==len(x)
-    def audit(self,x):
-        out=[]
-        N=self.N
-        for o,a in zip(self.ims,self.unpack(x)):
-            Y=o.map(a)
-            if o.center:A=Y
-            out.append(dict(id=o.id,**o.aux,**N.residual(A,Y,o.end,o.center,True)))
-        return out
-    def cost(self,x):
-        v=0.
-        for o,a in zip(self.ims,self.unpack(x)):
-            Y=o.map(a)
-            if o.center:A=Y
-            v+=np.sum(self.N.residual(A,Y,o.end,o.center)**2)+o.r@o.r
-        return v
-    def linear(self,x,mu):
-        from scipy.linalg import solve_triangular
-        v=0.;leaves=[];G=[]
-        c=self.ims[0]
-        for o,a in zip(self.ims,self.unpack(x)):
-            Y=o.map(a,True)
-            if o.center:
-                A=Y;H,b=o.damping(mu);bb=b.copy()
-            der=self.N.deriv(A,Y,o.end,o.center)
-            v+=np.sum(der[0]**2)+o.r@o.r
-            node=addlocal(c,o,der,H,b,mu)
-            del der
-            if node is None:continue
-            U,w,B=node
-            G.append(w)
-            T=cho_factor(U,lower=True,check_finite=False)[0]
-            Z=solve_triangular(T,B.T,lower=True,check_finite=False)
-            y=solve_triangular(T,w,lower=True,check_finite=False)
-            H-=Z.T@Z
-            leaves.append((T,Z,y))
-            del o.Z
-        g=np.concatenate([b,*G])
-        for T,Z,y in leaves:b-=Z.T@y
-        u=-cho_solve(cho_factor(H,lower=True,check_finite=False),b,check_finite=False)
-        dx=np.concatenate([u,*[-solve_triangular(T,y+Z@u,lower=True,trans="T",check_finite=False) for T,Z,y in leaves]])
-        return v,g,dx
-    def solve(self,x,stage):
-        start=time.monotonic()
-        for order,(steps,mu,t,spec,guard,gw,sm) in enumerate(stage['prices']):
-            self.N.threshold=t;self.N.spec=spec;self.N.guard=guard;self.N.guard_w=gw;self.N.smoothing=sm
-            for j in range(steps):
-                try:v,g,dx=self.linear(x,mu)
-                except np.linalg.LinAlgError:
-                    mu*=12.
-                    if mu>.2:raise
-                    continue
-                if j==0:
-                    b=g/np.linalg.norm(g);errors=[]
-                    for u in [1.e-6,1.e-7,1.e-8,1.e-9,1.e-10,1.e-11]:
-                        f=(self.cost(x+u*b)-self.cost(x-u*b))/(4*u)
-                        errors.append(float(abs(f-g@b)/max(1.e-14,abs(g@b))))
-                    log("PIVOT_DERIV",errors=errors)
-                    if min(errors)>.0005:raise ValueError("gradient")
-                alpha=1.
-                for q in range(13):
-                    try:w=self.cost(x+alpha*dx)
-                    except ValueError:w=np.inf
-                    if w<v:break
-                    alpha*=.5
-                else:
-                    mu*=6.
-                    if mu>.1:break
-                    continue
-                x=x+alpha*dx
-                ratio=(v-w)/(-alpha*g@dx)
-                if j%5==0 or j==steps-1:
-                    a=self.audit(x)
-                    log("PIVOT_STEP",stage=order,index=j,alpha=alpha,cost=w,mu=mu,ratio=ratio,elapsed=time.monotonic()-start,
-                        peak=[p["peak"][0] for p in a],focus=max(p["focus"][0] for p in a),radius=a[1]["radius"][0],gap=a[1]["gap"])
-                if alpha<.9 or ratio<.4:mu=min(.00024,mu*1.84)
-                elif ratio>.81:mu=max(2.e-12,mu*.52)
-                else:mu=max(2.e-12,mu*.92)
-        return x
+    def fields(self,x):
+        q=self.head;h=q.n
+        F=[];back=[]
+        for j,ind in enumerate(self.maps):
+            p=self.collect@x[ind]
+            z=q.movie(p);U=z[q.k:].reshape(3,q.p)
+            w=np.array(self.cfg["arclength_modes"])+z[:h]
+            F.append(np.r_[w,U[0]])
+            back.append(np.r_[w*(-1.)**np.arange(1,h+1),U[2]])
+            if not j:
+                w[::2]=0.
+                w[1::2]+=z[2*h:3*h-1:2]
+                center=np.r_[w,U[1]]
+        return np.stack(F+[center]+back[::-1])
 
-def physical(o,x):
-    # Return the actual physical coefficients, including the fixed harmonic
-    # and the full body of the symmetric reference position.
-    z=o.header(x)
-    B=x[o.nh:].reshape(o.N.p,-1)
-    if not o.center:return z,B.reshape(o.N.p,3,-1)
-    m=o.N.M+1
-    A=np.zeros((o.N.p,3,m))
-    A[:,0]=B[:,:m]
-    A[:,1]=B[:,:m]*(-1.)**np.arange(m)
-    A[:,2,::2]=B[:,m:]
-    return z,A
-def mul(a,b):
-    return np.stack([sum(a[i]*b[k-i] for i in range(k+1)) for k in range(len(a))])
-def exp_series(a):
-    y=[np.exp(a[0])]
-    for k in range(1,len(a)):y.append(sum(i*a[i]*y[k-i] for i in range(1,k+1))/k)
-    return np.stack(y)
-def reciprocal(a):
-    y=[1./a[0]]
-    for k in range(1,len(a)):y.append(-sum(a[i]*y[k-i] for i in range(1,k+1))*y[0])
-    return np.stack(y)
+    def evaluate(self,x,jac=False):
+        cost=0.;peak=0.;a=self.shared;n=self.n
+        if jac:
+            g=np.zeros_like(x);H=np.zeros((len(x),len(x)))
+        coords=x[a:].reshape(self.M,n)
+        center=self.center@x[:a]+self.offset
+        for j,ind in enumerate(self.maps):
+            u=ind[a:]
+            following=j+1<self.M
+            v=self.maps[j+1][a:] if following else None
+            last=coords[j+1] if following else center
+            nu,anchor=self.slices[j]
+            weight=self.cfg["slice_weight"] if j else 0.
+            coh=weight*(nu@coords[j,:self.head.n]-anchor)
+            cost+=coh*coh
+            if jac:
+                indx=u[:self.head.n]
+                g[indx]+=coh*weight*nu
+                H[np.ix_(indx,indx)]+=weight**2*np.outer(nu,nu)
+            for t in self.cfg["samples"]:
+                alpha=1.-t
+                w=np.r_[x[:a],alpha*coords[j]+t*last]
+                o=self.head if not j and t==0. else self.inner
+                s=o.evaluate(self.collect@w,jac)
+                cost+=s[0];peak=max(peak,s[1])
+                if not jac:continue
+                z=self.collect.T@s[2]
+                T=self.collect.T@(self.collect.T@s[3]).T
+                B=T[:a,a:];C=T[a:,a:]
+                g[:a]+=z[:a];g[u]+=alpha*z[a:]
+                H[:a,:a]+=T[:a,:a]
+                H[:a,u]+=alpha*B
+                H[np.ix_(u,u)]+=alpha*alpha*C
+                if t:
+                    if following:
+                        g[v]+=t*z[a:]
+                        H[:a,v]+=t*B
+                        H[np.ix_(u,v)]+=alpha*t*C
+                        H[np.ix_(v,v)]+=t*t*C
+                    else:
+                        L=self.center
+                        g[:a]+=t*(L.T@z[a:])
+                        M=L.T@B.T;P=L.T@C
+                        H[:a,:a]+=t*(M+M.T)+t*t*(L.T@P.T)
+                        H[:a,u]+=alpha*t*P
+        if not jac:return cost,peak
+        H=np.triu(H)+np.triu(H,1).T
+        return cost,peak,g,(H,None,np.maximum(np.diag(H),self.N*1.e-11))
+    def step(self,state,g,mu):
+        H,_,diag=state
+        a=self.shared
+        S=H.copy();S[np.diag_indices_from(S)]+=mu*diag
+        b=g.copy()
+        solves=[]
+        for j,ind in enumerate(self.maps):
+            # With the central field kept until the end, the only
+            # remaining neighbors are this center and the next time.
+            u=ind[a:]
+            v=self.maps[j+1] if j+1<self.M else np.arange(a)
+            L=cho_factor(S[np.ix_(u,u)],lower=True,check_finite=False)
+            R=S[np.ix_(u,v)]
+            mat=cho_solve(L,np.column_stack([R,b[u]]),check_finite=False)
+            P=mat[:,:-1];d=mat[:,-1]
+            S[np.ix_(v,v)]-=R.T@P;b[v]-=R.T@d
+            solves.append((u,v,P,d))
+        z=np.zeros_like(b)
+        z[:a]=cho_solve(cho_factor(S[:a,:a],lower=True,check_finite=False),-b[:a],check_finite=False)
+        for u,v,P,d in solves[::-1]:z[u]=-d-P@z[v]
+        eq=np.max(abs(H@z+mu*diag*z+g))/max(1.,np.max(abs(g)))
+        if eq>1.e-5:raise np.linalg.LinAlgError("chain residual")
+        return z,float(eq)
 
-class MetricSeries:
-    def __init__(self,cfg,stage,raw):
-        K=float(raw["K"]);rows=raw["rows"]
-        joint=Joint(cfg,stage,rows,K)
-        disk=joint.ims[0]
-        self.N=N=joint.N
-        self.z,self.B=physical(disk,raw["x"][:disk.dim])
-        self.wave=joint.ims[1].waves
-        self.header_index={u:np.r_[np.arange(1-u,N.nw,2),N.nw+u].astype(int) for u in (0,1)}
-        self.basis={}
-        M=N.M+1
-        for parity in [0,1]:
-            sign=(-1.)**(np.arange(M)+parity)
-            xy=self.wave[:,:,:M]+self.wave[:,:,M:2*M]*sign[None,None,:,None]
-            self.basis[parity]=np.concatenate([xy,self.wave[:,:,2*M+parity::2]],axis=2)
-        Y=self.eval(self.z,self.B)
-        self.center=Y
-        _,U,V=Y[:3]
-        a,b,c=gram(Y);self.area=np.sqrt(a*c-b*b)
-        self.white=(1./np.sqrt(a),-b/(np.sqrt(a)*self.area),np.sqrt(a)/self.area)
-        P,Q=self.whitepair(Y);zero=np.zeros_like(P)
-        row=np.array([[2*P,zero],[np.sqrt(2.)*Q,np.sqrt(2.)*P],[zero,2*Q]])
-        l,m,n=self.white
-        self.der=np.stack([row[:,0]*l+row[:,1]*m,row[:,1]*n],axis=1)
-    def calc(self,jets,tail,body):
-        N=self.N
-        Y=[]
-        for j,(_,order) in enumerate(N.pairs):
-            a=np.einsum("sr,scp->crp",N.seam[j],jets[:,order])
-            a+=np.einsum("i,icrp->crp",tail,N.tail[j])
-            U=N.basis[j]@body.reshape(N.p,-1)
-            for i in range(3):a[i]+=U@self.wave[j,i]
-            Y.append(a)
-        return np.stack(Y)
-    def eval(self,z,B):
-        return self.calc(*self.N.seamjet(z)[:2],B)
-    def whitepair(self,Y):
-        l,m,n=self.white
-        return np.array([Y[1]*l,Y[1]*m+Y[2]*n])
-    def gram_coeff(self,F,k):
-        z=[self.whitepair(V) for V in F]
-        v=sum(np.einsum("acrp,bcrp->abrp",z[i],z[k-i]) for i in range(k+1))
-        return np.stack([v[0,0],np.sqrt(2.)*v[0,1],v[1,1]])
-    def order(self,Z,B):
-        # Actual nonlinear Cartesian coefficient at the last order.
-        N=self.N;C=N.C;phi=N.phi;z=np.stack(Z)
-        order=len(Z)-1
-        if not order:return self.center.copy()
-        w=z[:,N.ns:N.ns+N.nw]
-        f=2*np.arange(1,N.nw+1)
-        def normal(args):
-            a=(w/f)@np.sin(np.outer(f,args));a[0]+=args
-            return exp_series(1j*a)
-        # Y_x(0) uses the same arclength quadrature as the disk code.
-        nodes,weights=np.polynomial.legendre.leggauss(66)
-        x=phi[:,None]*(1+nodes)/2
-        d=normal(x.ravel())[-1].reshape(x.shape)
-        P=1j*C*phi/2*(d@weights)
-        assert phi[-1]==np.pi/2
-        P=P-P[-1].real
-        F=np.outer(f,phi)
-        q=w@np.cos(F);q[0]+=1.
-        qp=-(w*f)@np.sin(F);qpp=-(w*f**2)@np.cos(F)
-        m=reciprocal(q)
-        rho=C*m
-        b=mul(m,qp);rp=-mul(rho,b)
-        rpp=mul(rho,2.*mul(b,b)-mul(m,qpp))
-        a=normal(phi);ja=1j*a
-        O=[P,C*ja[-1],-C*mul(q,a)[-1]]
-        W=[mul(rho,a)[-1],(mul(rp,a)+C*ja)[-1],
-            (mul(rpp-C*q,a)-C*mul(b,ja))[-1]]
-        D=np.einsum("k,jkp->jp",self.z[:N.nk],N.kwaves)
-        J=np.zeros((3,3,3,len(phi)))
-        for l in range(3):
-            J[0,l,:2]=[O[l].real,O[l].imag]
-            v=sum(comb(l,i)*W[i]*D[l-i] for i in range(l+1))
-            J[2,l,:2]=[v.real,v.imag]
-        t=z[:,-1]
-        g=np.exp(self.z[N.ns-1])
-        pos=exp_series(t)[-1];neg=exp_series(-t)[-1]
-        T=np.array([0.,z[-1,-2],g*(pos+neg)/2,g*(pos-neg)/2])
-        return self.calc(J,T,B[-1])
-    def build(self,parity):
-        N=self.N;v=N.v;p=N.phi
-        # Left-right parity eliminates the reflected body coefficients.
-        g=self.basis[parity];m=g.shape[2]
-        ids=N.ns+self.header_index[parity]
-        raw=[]
-        for i in ids:
-            z=self.z.astype(complex)
-            z[i]+=1.e-22j
-            raw.append(self.eval(z,np.zeros_like(self.B)).imag*1.e22)
-        raw=np.stack(raw,axis=-1)
-        lead=len(ids);dim=lead+N.p*m
-        J=np.zeros((3,len(v),len(p),dim))
-        J[:,:,:,:lead]=np.einsum('sjcrp,jcrph->srph',self.der,raw[1:3],optimize=True)
-        D=np.zeros((dim,dim))
-        for j,weight in enumerate([1.e-3,1.,1.,1.e-5,2.e-5,1.e-5]):
-            H=N.basis[j]
-            # Squared norm of velocity and its derivative fields.
-            D[:lead,:lead]+=weight*np.einsum('crph,crpk->hk',raw[j],raw[j],optimize=True)
-            D[lead:,lead:]+=weight*np.kron(H.T@H,np.einsum('cmp,cnp->mn',g[j],g[j]))
-            D[:lead,lead:]+=weight*np.einsum('crph,rd,cmp->hdm',raw[j],H,g[j],optimize=True).reshape(lead,-1)
-        D[lead:,:lead]=D[:lead,lead:].T
-        for j in (1,2):
-            T=np.einsum('scrp,cmp->srpm',self.der[:,j-1],g[j],optimize=True)
-            for k in range(N.p):
-                h=N.basis[j][:,k]
-                ix=np.flatnonzero(h)
-                start=lead+k*m
-                J[:,ix,:,start:start+m]+=T[:,ix]*h[ix][None,:,None,None]
-        J=J.reshape(-1,dim)
-        return J,J.T@J,D+1.e-11*np.eye(dim)
-    def unpack(self,u,parity):
-        N=self.N
-        z=np.zeros_like(self.z)
-        ids=N.ns+self.header_index[parity]
-        z[ids]=u[:len(ids)]
-        B=np.zeros_like(self.B);M=N.M+1
-        a=u[len(ids):].reshape(N.p,-1)
-        B[:,0]=a[:,:M];B[:,1]=B[:,0]*(-1.)**(np.arange(M)+parity);B[:,2,parity::2]=a[:,M:]
-        return z,B
-    def audit(self,Z,B):
-        N=self.N;results=[]
-        for x in N.cfg["trials"]:
-            def at(V):return sum(a*x**j for j,a in enumerate(V))
-            z=at(Z)
-            turn=1.+z[N.ns:N.ns+N.nw]@N.turn
-            if min(turn)<.041 or abs(z[-1])>10:
-                results.append(dict(x=x,turn=float(min(turn))));continue
-            F=self.eval(z,at(B))
-            try:info=N.residual(self.center,F,False,False,True)
-            except ValueError:
-                results.append(dict(x=x,turn=float(min(turn)),immersion=False));continue
-            K0=self.z[:N.nk]@N.kwaves[0]
-            q=1.+z[N.ns:N.ns+N.nw]@np.cos(np.outer(2*np.arange(1,N.nw+1),N.phi))
-            ratio=N.cfg['R']*np.max(np.maximum(q/N.C,(1.-N.cfg['relief'])*N.C*np.abs(K0)/q))
-            results.append(dict(x=x,turn=float(min(turn)),ratio=float(ratio),**info))
-        return results
-    def report(self,H,F):
-        a,b,c=H;b=b/np.sqrt(2.)
-        e=.5*(abs(a+c)+np.hypot(a-c,2*b))
-        i,j=np.unravel_index(np.argmax(e),e.shape)
-        return dict(spec=[float(e[i,j]),float(self.N.v[i]),float(self.N.phi[j])],
-            rms=float(np.sqrt(np.mean(e**2))),size=np.max(np.sqrt(np.sum(F**2,axis=1)),axis=(1,2)).tolist())
-
-# A variable central map coupled to an actual odd velocity field.
-def seam_velocity(N,z,v):
-    # Differentiate the arclength primitive, normal, reciprocal turn
-    # and common waist jet at a moving central disk.
-    C=N.C;p=N.phi
-    w=z[N.ns:N.ns+N.nw];u=v[N.ns:N.ns+N.nw]
-    typ=np.result_type(z,v)
-    f=2*np.arange(1,N.nw+1)
-    def angled(phi):
-        S=np.sin(np.outer(f,phi))/f[:,None]
-        a=phi+w@S
-        return np.stack([np.cos(a),np.sin(a)]),u@S
-    g,eta=angled(p)
-    t=np.array([-g[1],g[0]])
-    q,l=[np.stack([(b*f**j)@np.cos(np.outer(f,p)+j*np.pi/2) for j in range(3)]) for b in (w,u)]
-    q[0]+=1.
-    b=l[0]/q[0]
-    b1=(l[1]-b*q[1])/q[0]
-    b2=(l[2]-2*b1*q[1]-b*q[2])/q[0]
-    r=C/q[0];r1=-r*q[1]/q[0]
-    r2=r*(2*(q[1]/q[0])**2-q[2]/q[0])
-    dr=-r*b;dr1=-r1*b-r*b1;dr2=-r2*b-2*r1*b1-r*b2
-    dW=[dr*g+r*eta*t,
-         (dr1-C*eta)*g+r1*eta*t,
-         (dr2-C*l[0]-C*r1/r*eta)*g+((r2-C*q[0])*eta-C*b1)*t]
-    D=np.einsum("k,jkp->jp",z[:N.nk],N.kwaves)
-    J=np.zeros((3,3,3,len(p)),dtype=typ)
-    nodes,weights=np.polynomial.legendre.leggauss(66)
-    x=p[:,None]*(nodes+1.)/2
-    O,E=angled(x.ravel())
-    a=-C*p/2*((O*E).reshape(2,len(p),-1)@weights)
-    a[0]-=a[0,-1].copy()
-    J[0,0,:2]=a
-    J[0,1,:2]=-C*g*eta
-    J[0,2,:2]=-C*(l[0]*g+q[0]*eta*t)
-    for j in range(3):
-        J[2,j,:2]=sum(comb(j,i)*dW[i]*D[j-i] for i in range(j+1))
-    return J,np.array([0.,0.,0.,np.exp(z[N.ns-1])*v[-1]],dtype=typ)
-
-class Velocity(Image):
-    def __init__(self,c):
-        N=c.N
-        self.c=c;self.N=N;self.id=99;self.center=False;self.end=False
-        # The initial ns entries of this block are dummy entries, so that
-        # this block has exactly the same elimination order as other poses.
-        # Shared variables enter its map through the central derivatives.
-        self.h=np.r_[np.arange(N.ns),N.ns+np.arange(2,N.nw,2),N.nh-1].astype(int)
-        self.nh=len(self.h)
-        M=N.M+1;self.nm=M+M//2;self.dim=self.nh+self.nm*N.p
-        self.waves=np.zeros((6,3,self.nm,len(N.phi)))
-        for j,(_,k) in enumerate(N.pairs):
-            for a in range(3):
-                m=np.arange(M) if a<2 else np.arange(1,M,2)
-                f=2*m+int(a<2)
-                W=np.cos(np.outer(f,N.phi)+(k-int(a==1))*np.pi/2)*f[:,None]**k
-                if a==1:W*=(-1.)**(m+1)[:,None]
-                if a<2:self.waves[j,a,:M]=W
-                else:self.waves[j,a,M:]=W
-        self.cut=self.nh
-        self.h=np.r_[self.h,c.h[N.ns:]]
-        self.nh=len(self.h)
-        self.odd=self.nm
-        self.nm+=c.nm
-        self.dim=self.nh+self.nm*N.p
-        self.waves=np.concatenate([self.waves,c.waves],axis=2)
-        # first field is the odd velocity, then the full step, then
-        # the physical value for half of this parameter variation.
-        self.mul=np.array([[1.,0.],[1.,1.],[.375,.375**2],[.72,.72**2]])
-        self.mult=self.mul[:,(np.arange(self.nm)>=self.odd).astype(int)]
-        self.blocks=[]
-        for s in range(N.nseg):
-            rr=slice(s*N.nv,(s+1)*N.nv)
-            ac=np.flatnonzero(np.any(N.basis[0][rr]!=0.,axis=0))
-            ids=np.r_[np.arange(self.nh),self.nh+(ac[:,None]*self.nm+np.arange(self.nm)).ravel()]
-            self.blocks.append((rr,ids,[P[rr][:,ac] for P in N.basis]))
-    def front(self,z,v):
-        N=self.N
-        odd=v.copy();odd[self.h[self.cut:]]=0.
-        V,T=seam_velocity(N,z,odd)
-        j,t,_=N.seamjet(z+v);a,b,_=N.seamjet(z)
-        U=[V,j-a];W=[T,t-b]
-        for l,q in self.mul[2:]:
-            k,p,_=N.seamjet(z+q*v+(l-q)*odd)
-            U.append(k-a);W.append(p-b)
-        return np.stack(U),np.stack(W)
-    def map(self,x,der=False):
-        N=self.N;c=self.c
-        z=c.header(c.at);v=np.zeros_like(z)
-        v[N.ns]=N.amplitude;v[self.h[N.ns:]]=x[N.ns:self.nh]
-        self.z=z;self.v=v
-        w=(z+v)[N.ns:N.ns+N.nw];turn=1.+w@N.turn
-        if min(turn)<.046 or max(turn)>3.65 or abs(v[-1])>2.:raise ValueError("odd motion")
-        u=z+.25*v;u=u.copy();u[N.ns]+=.25*v[N.ns]
-        u[self.h[N.ns:self.cut]]+=.25*v[self.h[N.ns:self.cut]]
-        q=1.+u[N.ns:N.ns+N.nw]@N.turn
-        if min(q)<.046 or max(q)>3.65:raise ValueError("halfway")
-        V,T=self.front(z,v)
-        def decode(A,B):
-            return np.stack([np.einsum('sr,dscp->dcrp',N.seam[j],A[:,:,k])+
-                np.einsum('di,icrp->dcrp',B,N.tail[j]) for j,(_,k) in enumerate(N.pairs)],axis=1)
-        Y=decode(V,T)
-        body=x[self.nh:].reshape(N.p,self.nm)
-        for j in range(6):
-            H=N.basis[j]@body
-            for i in range(3):Y[:,j,i]+=(H[None]*self.mult[:,None,:])@self.waves[j,i]
-        self.aux=dict(turn=[float(min(turn)),float(max(turn))],w=w.tolist(),axis=float(v[-1]))
-        self.r=np.zeros(0);self.dg=np.zeros((0,self.nh))
-        if der:
-            self.Zc=np.empty((*Y.shape,c.nh))
-            self.Zv=np.zeros((*Y.shape,self.nh))
-            for b,indices,dst in [(0,c.h,self.Zc),(1,self.h[N.ns:],self.Zv)]:
-                for k,i in enumerate(indices):
-                    a=[z.astype(complex),v.astype(complex)]
-                    a[b][i]+=1.e-21j
-                    r,t=self.front(*a)
-                    dst[...,k+(N.ns if b else 0)]=decode(r.imag*1.e21,t.imag*1.e21)
-            self.Z=self.Zv[1]
-        return Y
-    def residual(self,A,Y,detail=False):
-        N=self.N
-        V,X,Q2,Q3=Y
-        P,Q=A[1:3];U,W=V[1:3]
-        da=2*dot(P,U);db=dot(U,Q)+dot(P,W);dc=2*dot(Q,W)
-        e,f,g,hi,lo=pencil(gram(A),(da,db,dc))
-        if detail:
-            out=N.residual(A,A+X,False,False,True)
-            val=np.maximum(hi,-lo)/N.amplitude
-            r,p=np.unravel_index(np.argmax(val),val.shape)
-            out["linear"]=[float(val[r,p]),float(N.v[r]),float(N.phi[p])]
-            out["energy"]=float(np.sqrt(np.mean(val**2)))
-            out['early']=N.residual(A,A+Q2,False,False,True)
-            out['late']=N.residual(A,A+Q3,False,False,True)
-            return out
-        # Fit both the infinitesimal equation and a physical finite excursion.
-        m=N.st["weight"]/N.amplitude
-        return np.concatenate([m*np.stack([e,f,g]),N.residual(A,A+X,False,False),N.residual(A,A+Q2,False,False),N.residual(A,A+Q3,False,False)],axis=0)
-    def linearize(self,A,Y):
-        r=self.residual(A,Y)
-        a=A.astype(complex);y=Y.astype(complex)
-        h=np.zeros((len(r),*A.shape));d=np.zeros((len(r),*Y.shape))
-        for j in range(1,6):
-            for k in range(3):
-                a[j,k]+=1.e-21j;h[:,j,k]=self.residual(a,Y).imag*1.e21
-                a[j,k]=A[j,k]
-                for b in ([0,1,2,3] if j<=2 else [1,2,3]):
-                    y[b,j,k]+=1.e-21j;d[:,b,j,k]=self.residual(A,y).imag*1.e21
-                    y[b,j,k]=Y[b,j,k]
-        return r,d,h
-    def combine(self,der,H,b,mu):
-        v,d,h=der;c=self.c;N=self.N
-        U,w=self.damping(mu)
-        B=np.zeros((c.dim,self.dim))
-        Q=np.einsum("ijkrp,jkrpa->irpa",h,c.Z)
-        for i in range(4):Q+=np.einsum("ijkrp,jkrpa->irpa",d[:,i],self.Zc[i])
-        J=sum(np.einsum("ijkrp,jkrpa->irpa",d[:,i],self.Zv[i]) for i in range(4))
-        t=d.sum(axis=1)
-        for s,(rr,ind,_) in enumerate(self.blocks):
-            ic=c.blocks[s][1];l=len(ind);m=l+len(ic)
-            D=np.zeros((m,m));e=np.zeros(m)
-            for j,x in enumerate(v):
-                mask=np.ones_like(x[rr],dtype=bool) if j<3 or (j-3)%8<3 else x[rr]>1.e-9
-                if not mask.any():continue
-                a,u=np.nonzero(mask)
-                k=3 if j<3 or (j-3)%8<5 else 6
-                M=self.jac(s,j,t,a,u,J,1,k)
-                which=0 if j<3 else 1+(j-3)//8
-                M[:,self.nh:]*=np.tile(self.mult[which],(M.shape[1]-self.nh)//self.nm)
-                T=np.column_stack([M,c.jac(s,j,h,a,u,Q,1,k)])
-                D+=T.T@T;e+=T.T@x[rr][mask]
-            U[np.ix_(ind,ind)]+=D[:l,:l];w[ind]+=e[:l]
-            H[np.ix_(ic,ic)]+=D[l:,l:];b[ic]+=e[l:]
-            B[np.ix_(ic,ind)]+=D[l:,:l]
-        ns=N.ns
-        return U[ns:,ns:],w[ns:],B[:,ns:]
-
-class Combined:
-    def __init__(self,cfg,stage,rows,K):
-        self.cfg=cfg
-        N=self.N=Nodes(cfg,stage,cfg["modes"])
-        self.ims=[Image(N,i) for i in cfg["ids"]]
-        c=self.ims[0];assert c.center
-        self.x=np.concatenate([im.pack(rows[im.id],K)[0 if im.center else N.ns:] for im in self.ims])
-        self.pivot=c.dim
-        self.ims.append(Velocity(c))
-    def unpack(self,x):
-        i=self.pivot
-        yield x[:i]
-        for o in self.ims[1:]:
-            n=o.dim-self.N.ns
-            yield np.r_[x[:self.N.ns],x[i:i+n]]
-            i+=n
-        assert i==len(x)
-    def audit(self,x):
-        out=[]
-        N=self.N
-        for o,a in zip(self.ims,self.unpack(x)):
-            if o.center:o.at=a
-            Y=o.map(a)
-            if o.center:A=Y
-            out.append(dict(id=o.id,**o.aux,**(o.residual(A,Y,True) if o.id==99 else N.residual(A,Y,o.end,o.center,True))))
-        return out
-    def cost(self,x):
-        v=0.
-        for o,a in zip(self.ims,self.unpack(x)):
-            if o.center:o.at=a
-            Y=o.map(a)
-            if o.center:A=Y
-            v+=np.sum((o.residual(A,Y) if o.id==99 else self.N.residual(A,Y,o.end,o.center))**2)+o.r@o.r
-        return v
-    def linear(self,x,mu):
-        from scipy.linalg import solve_triangular
-        v=0.;leaves=[];G=[]
-        c=self.ims[0]
-        for o,a in zip(self.ims,self.unpack(x)):
-            if o.center:o.at=a
-            Y=o.map(a,True)
-            if o.center:
-                A=Y;H,b=o.damping(mu);bb=b.copy()
-            der=o.linearize(A,Y) if o.id==99 else self.N.deriv(A,Y,o.end,o.center)
-            v+=np.sum(der[0]**2)+o.r@o.r
-            node=o.combine(der,H,b,mu) if o.id==99 else addlocal(c,o,der,H,b,mu)
-            del der
-            if node is None:continue
-            U,w,B=node
-            G.append(w)
-            T=cho_factor(U,lower=True,check_finite=False)[0]
-            Z=solve_triangular(T,B.T,lower=True,check_finite=False)
-            y=solve_triangular(T,w,lower=True,check_finite=False)
-            H-=Z.T@Z
-            leaves.append((T,Z,y))
-            del o.Z
-        g=np.concatenate([b,*G])
-        for T,Z,y in leaves:b-=Z.T@y
-        u=-cho_solve(cho_factor(H,lower=True,check_finite=False),b,check_finite=False)
-        dx=np.concatenate([u,*[-solve_triangular(T,y+Z@u,lower=True,trans="T",check_finite=False) for T,Z,y in leaves]])
-        return v,g,dx
-    def solve(self,x,stage):
-        start=time.monotonic()
-        for order,(steps,mu,t,spec,guard,gw,sm) in enumerate(stage['prices']):
-            self.N.threshold=t;self.N.spec=spec;self.N.guard=guard;self.N.guard_w=gw;self.N.smoothing=sm
-            for j in range(steps):
-                try:v,g,dx=self.linear(x,mu)
-                except np.linalg.LinAlgError:
-                    mu*=12.
-                    if mu>.2:raise
-                    continue
-                if j==0:
-                    b=g/np.linalg.norm(g);errors=[]
-                    for u in [1.e-6,1.e-7,1.e-8,1.e-9,1.e-10,1.e-11]:
-                        f=(self.cost(x+u*b)-self.cost(x-u*b))/(4*u)
-                        errors.append(float(abs(f-g@b)/max(1.e-14,abs(g@b))))
-                    log("PIVOT_DERIV",errors=errors)
-                    if min(errors)>.0005:raise ValueError("gradient")
-                alpha=1.
-                for q in range(13):
-                    try:w=self.cost(x+alpha*dx)
-                    except ValueError:w=np.inf
-                    if w<v:break
-                    alpha*=.5
-                else:
-                    mu*=6.
-                    if mu>.1:break
-                    continue
-                x=x+alpha*dx
-                ratio=(v-w)/(-alpha*g@dx)
-                if j%5==0 or j==steps-1:
-                    a=self.audit(x)
-                    log("PIVOT_STEP",stage=order,index=j,alpha=alpha,cost=w,mu=mu,ratio=ratio,elapsed=time.monotonic()-start,
-                        peak=[p["peak"][0] for p in a],focus=max(p["focus"][0] for p in a),linear=a[-1]['linear'][0],radius=a[1]["radius"][0],gap=a[1]["gap"])
-                if alpha<.9 or ratio<.4:mu=min(.00024,mu*1.84)
-                elif ratio>.81:mu=max(2.e-12,mu*.52)
-                else:mu=max(2.e-12,mu*.92)
-        return x
+def arrow_run(o,x,checkpoint):
+    cfg=o.cfg;mu=cfg["mu"];start=time.monotonic()
+    for j in range(cfg["steps"]):
+        c,w,g,state=o.evaluate(x,True)
+        if j==0:
+            v=np.random.default_rng(84).normal(size=len(x));v/=np.linalg.norm(v)
+            test=[]
+            for h in [2.e-7,2.e-8,2.e-9]:
+                d=(o.evaluate(x+h*v)[0]-o.evaluate(x-h*v)[0])/(2*h)
+                test.append(float(abs(d-2*g@v)/max(1.,abs(2*g@v))))
+            log("ARROW_START",price=c,peak=w,dimension=len(x),sites=o.N,errors=test)
+            if min(test)>5.e-5:raise ValueError("arrow differential")
+        ok=False
+        for trial in range(10):
+            try:d,eq=o.step(state,g,mu)
+            except np.linalg.LinAlgError:
+                mu*=8.
+                continue
+            first=-g@d
+            quad=first-mu*(state[2]@(d*d))
+            for i in range(10):
+                step=.5**i
+                try:val,peak=o.evaluate(x+step*d)
+                except (ValueError,FloatingPointError,np.linalg.LinAlgError):continue
+                gain=(c-val)/max(2*first*step-quad*step**2,1.e-30)
+                if np.isfinite(gain) and gain>.04:
+                    x=x+step*d
+                    mu=np.clip(mu*(.38 if step==1 and gain>.72 else .69 if step>=.5 and gain>.39 else 1.32 if step>=.25 else 2.7),1.e-11,1.)
+                    checkpoint(x,j+1)
+                    log("ARROW_STEP",iteration=j,cost=val,peak=peak,eq=eq,mu=float(mu),gain=float(gain),
+                        step=step,seconds=time.monotonic()-start)
+                    ok=True
+                    break
+            if ok:break
+            mu*=8
+        del state
+        if not ok:break
+    return x
 
 
-def lift(V,v):
-    n=V.N.ns
-    no=V.cut-n
-    b=np.zeros((V.N.p,V.nm))
-    b[:,:V.odd]=v[no:].reshape(V.N.p,V.odd)
-    return np.r_[v[:no],np.zeros(V.nh-V.cut),b.ravel()]
+def interpolation(size,t):
+    # Physical interpolation, with both reflected and unreflected disk
+    # derivatives at all Chebyshev-Lobatto controls.
+    x=1.-2.*np.atleast_1d(t)
+    V=np.polynomial.chebyshev.chebvander(x,size-1)
+    k=np.arange(size)
+    A=np.cos(np.pi*np.outer(k,k)/(size-1))*2./(size-1)
+    A[[0,-1]]*=.5;A[:,[0,-1]]*=.5
+    return V@A
 
-def scale(V,v,alpha):
-    n=V.N.ns
-    w=v.copy()
-    w[:V.cut-n]*=alpha;w[V.cut-n:V.nh-n]*=alpha*alpha
-    B=w[V.nh-n:].reshape(V.N.p,V.nm)
-    B[:,:V.odd]*=alpha
-    B[:,V.odd:]*=alpha*alpha
+
+def audit_ladder(cfg,K,rows,test,collocation):
+    y=np.unique(np.r_[marks(cfg,test["off"]),.000031,.99995])
+    phi=np.unique(np.r_[0.,np.pi/2,(np.arange(test["angles"])+test["shift"])*np.pi/2/test["angles"]])
+    if collocation:times=(1-cosine_nodes(len(rows)//2))/2
+    else:times=np.linspace(0.,1.,test["clocks"])
+    h=len(cfg["arclength_modes"])
+    f=material_series(rows)
+    tmap=interpolation(len(rows),times)
+    H=[];geo=[];marks_x=[];turns=[]
+    chord=np.array([oval_points(dict(cfg,arclength_modes=r[:h]),0.,np.array([0.]))[0,0] for r in rows])
+    marks_x=tmap@chord
+    for row in rows:
+        c=dict(cfg,arclength_modes=row[:h])
+        turns.append(np.min(C0(c)/waist(c,0.,np.arange(321)*np.pi/640)[1]))
+    for radial in np.array_split(y,3):
+        o=Surface(cfg,radial,phi,0.)
+        def pose(q):return o.direct(np.r_[K,q[h:]],q[:h]-np.array(cfg["arclength_modes"]),False)
+        all_poses=np.stack([pose(row) for row in rows])
+        tables=[]
+        for r,t in enumerate(times):
+            X=np.einsum("i,iakn->akn",tmap[r],all_poses)
+            tables.append(gram(X).T)
+            unit=np.ones(o.nodes)
+            z=o.local(X,unit,unit,np.zeros((3,o.nodes)),True)
+            z["time"]=float(t);geo.append(z)
+        H.append(np.stack(tables))
+        del o,all_poses
+    H=np.concatenate(H,axis=1)
+    lo,hi=price_field(H[len(times)//2],H)
+    err=np.maximum(hi-1,1-lo)
+    ti,jj=np.unravel_index(err.argmax(),err.shape)
+    def worst(k):
+        return max((z[k]+[z["time"]] for z in geo if k!="radius" or z["time"]==0.),key=lambda row:row[0])
+    log("HALF_TEST",collocation=collocation,times=len(times),peak=float(err[ti,jj]),
+        pos=[float(times[ti]),float(y[jj//len(phi)]),float(phi[jj%len(phi)])],
+        gap=float(marks_x[0]-marks_x[-1]),near_gap=float(marks_x[0]-marks_x[-2]),
+        first=float(rows[0,0]),near_first=float(tmap[-2]@rows[:,0]),turn=float(min(turns)),
+        focal=worst("focus"),cylinder=worst("cylindrical"),radius=worst("radius"),
+        min_z=min(z["min_z"] for z in geo),min_area=min(z["area"] for z in geo))
+    log("HALF_PRICE",**time_price(H,times,y,phi,cfg))
+def dot(u,v):
+    return np.sum(u*v,axis=0)
+def outer(u,v):
+    return np.cross(u,v,axis=0)
+
+def pencil(Y,Z):
+    # Eigenvalues of Z relative to Y and their differential with
+    # respect to Z. Return gradients with the cross term doubled.
+    a,b,c=Y;l,m,n=Z
+    D=a*c-b*b
+    u=1./np.sqrt(a);v=-b/np.sqrt(a*D);w=np.sqrt(a/D)
+    x=l*u*u;y=u*(l*v+m*w);z=l*v*v+2*m*v*w+n*w*w
+    h=.5*(x+z);p=.5*(x-z)
+    r=np.sqrt(p*p+y*y+1.e-28)
+    def pull(f,g):
+        i=.5*(f+g);j=.5*(f-g)/r
+        d=i+j*p;e=j*y;k=i-j*p
+        return d*u*u+2*e*u*v+k*v*v,2*(e*u*w+k*v*w),k*w*w
+    return h+r,h-r,pull
+
+
+
+def posemass(cfg,n):
+    # A symmetric probability on the actual material maps. The endpoint
+    # atoms each get half weight in the Lobatto part of the measure.
+    assert n%2
+    w=cfg["mix"]*np.r_[.5,np.ones(n-2),.5]/(n-1)
+    w[n//2]+=1.-cfg["mix"]
     return w
 
+def weighted(cfg,U):
+    return np.einsum('i,ijn->jn',posemass(cfg,len(U)),np.stack([gram(p) for p in U]))
+
+def grid(cfg,rows,K,groups):
+    h=len(cfg["arclength_modes"])
+    f=cfg["frozen"][-1]
+    v=np.unique(np.r_[marks(cfg,groups["off"]),f["extra"],0.,.03425,.03477,.05985,.99983,.30234,.30504,.934324,.15346])
+    phi=np.unique(np.r_[0.,np.pi/2,(np.arange(groups["az"])+groups["shift"])*np.pi/(2*groups["az"]),f["angles0"],.03765,.3313,.11263,.4131,.42679,1.45934])
+    o=Surface(cfg,v,phi,0.)
+    def pose(r):return o.direct(np.r_[K,r[h:]],r[:h]-np.array(cfg["arclength_modes"]),False)
+    P=np.stack([pose(r) for r in rows])
+    return o,P,phi
+
+def lattice(cfg,rows,K,groups):
+    o,P,phi=grid(cfg,rows,K,groups)
+    a,b,c=weighted(cfg,P)
+    D=a*c-b*b
+    E=np.column_stack([a,b,c])
+    u=1./np.sqrt(a);w=np.sqrt(a/D);v=-b/np.sqrt(a*D)
+    # Express all maps in one and the same material orthonormal frame.
+    A=P[:,1]*u
+    B=P[:,1]*v+P[:,2]*w
+    R=np.stack([A,B],axis=1).reshape(len(rows),-1)
+    n=cfg["den"]
+    T=interpolation(len(rows),np.arange(n//2+1)/n)
+    def at(j):return (T[j]@R).reshape(2,3,-1)
+    def quadratic(U):
+        a,b=U
+        return np.stack([dot(a,a),dot(a,b),dot(b,b)])
+    def peak(M):
+        a,b,c=M
+        return .5*(a+c+np.hypot(a-c,2*b))
+    def walk(e):
+        t=0
+        breakpoints=[0]
+        X=at(0)
+        I=np.array([1.,0.,1.])[:,None]
+        L=I-quadratic(X)
+        G=cfg["ng"]
+        record=[]
+        while t<n//2:
+            def test(k):
+                Y=at(k)
+                Q=I-quadratic(Y)
+                GG=quadratic(X-Y)
+                price=-1.
+                for j in range(G):
+                    u=j/G;v=(j+1)/G
+                    Z=peak((1-(u+v)/2)*L+(u+v)/2*Q+((u+v)/2-u*v)*GG)
+                    z=np.max(Z)
+                    if z>price:
+                        price=z
+                        i=Z.argmax()
+                        site=[j,float(o.V[i]),float(phi[i%len(phi)])]
+                return float(price),site
+            left=t
+            right=min(n//2,t+cfg["trial_jump"])
+            while test(right)[0]<e:
+                left=right
+                if left==n//2:break
+                right=min(n//2,t+2*(left-t))
+            while right-left>1:
+                mid=(left+right)//2
+                if test(mid)[0]<e:left=mid
+                else:right=mid
+            if left==t:raise ValueError("no first step")
+            k=left if left==n//2 else t+max(1,int((left-t)*cfg["safety"]))
+            value,site=test(k)
+            record.append([value,t,k,site])
+            t=k
+            X=at(t);L=I-quadratic(X)
+            breakpoints.append(t)
+        return dict(breakpoints=breakpoints,price=max(record),target=e)
+    return [walk(e) for e in cfg["budgets"]]
+def inspect(cfg,rows,K,groups,items):
+    o,P,phi=grid(cfg,rows,K,groups)
+    n=cfg["den"]
+    t=np.arange(n//2+1)/n
+    T=interpolation(len(rows),t)
+    P=P.reshape(len(rows),-1)
+    def at(k):return (T[k]@P).reshape(6,3,-1)
+    G=weighted(cfg,P.reshape(len(rows),6,3,-1))
+    def check(item):
+        seq=item["breakpoints"]
+        best={}
+        def save(key,Z,time):
+            i=np.argmax(Z);val=float(Z[i])
+            if key not in best or val>best[key][0]:best[key]=[val,time,float(o.V[i]),float(phi[i%len(phi)])]
+        X=at(0)
+        for a,b in zip(seq,seq[1:]):
+            Y=at(b)
+            gx=gram(X);gy=gram(Y);z=gram(Y-X)
+            for j in range(cfg["ng"]):
+                u=j/cfg["ng"];v=(j+1)/cfg["ng"]
+                h=(u+v)/2
+                _,lo,_=pencil(G,(1-h)*gx+h*gy-(h-u*v)*z)
+                save("mixed",1-lo,(a*(1-h)+b*h)/n)
+            for r in range(cfg["probe"]+1):
+                w=r/cfg["probe"];time=(a*(1-w)+b*w)/n
+                Q=(1-w)*X+w*Y
+                F,U,V,A,B,D=Q
+                g=gram(Q)
+                hi,lo,_=pencil(G,g)
+                save("metric",np.maximum(hi-1.,1.-lo),time)
+                normal=outer(V,U)/np.sqrt(g[0]*g[2]-g[1]*g[1])
+                kh,kl,_=pencil(g,[-cfg["R"]*dot(normal,q) for q in [A,B,D]])
+                save("focus",np.maximum(kh,-kl),time)
+                save("height",-U[2]/(1.-o.V),time)
+                save("cylinder",(cfg["R"]*dot(normal[:2],normal[:2])-dot(normal[:2],F[:2]))/(1.-o.V)**2,time)
+                if not a and not r:save("radius",np.sqrt(dot(F,F)),0.)
+            X=Y
+        return dict(n=len(seq)-1,sites=o.nodes,best=best,**item)
+    return [check(d) for d in items]
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
-    item=cfg["sources"][0];source=Path(item["input"])
-    assert hashlib.sha256(source.read_bytes()).hexdigest()==item["sha"]
-    raw=np.load(source,allow_pickle=False)
-    K=float(raw["K"]);rows=raw["rows"];n=len(raw["x"])
-    start=time.monotonic()
-    test=Combined(cfg,cfg["check"],rows,K)
-    V=test.ims[-1]
-    amp=float(raw["amplitude"])
-    test.N.amplitude=amp
-    x=np.r_[raw["x"],scale(V,raw["coefficients"],amp)]
-    before=test.audit(x)
-    log("TANGENT_INPUT",positions=before,shared=x[:test.N.ns].tolist())
-    assert before[-1]["peak"][0]<.0006
-    for j,st in enumerate(cfg["fit"]):
-        work=Combined(cfg,st,rows,K)
-        # Retain both physical coefficient functions on amplitude changes.
-        request=st["amplitude"]
-        for fraction in [1.,.75,.5,.35,.2,.1,.05,0.]:
-            target=amp+fraction*(request-amp)
-            work.N.amplitude=target
-            test.N.amplitude=target
-            z=x.copy()
-            z[n:]=scale(V,x[n:],target/amp)
-            try:
-                if test.audit(z)[-1]["turn"][0]<.049 and fraction:continue
-                work.audit(z)
-            except ValueError:continue
-            break
-        else:raise RuntimeError("input")
-        log("STRETCH",old=amp,request=request,target=target)
-        amp=target
-        x=work.solve(z,st)
-        file=out/f"accelerated-{j}.npz"
-        np.savez_compressed(file,x=x[:n],coefficients=scale(V,x[n:],1./amp),rows=rows,K=K,amplitude=amp)
-        audits=[]
-        for a in np.unique(np.r_[cfg["test_amplitudes"],amp*np.linspace(.025,1.,40)]):
-            z=x.copy();z[n:]=scale(V,z[n:],a/amp)
-            test.N.amplitude=a
-            try:
-                c=test.ims[0];args=list(test.unpack(z));c.at=args[0]
-                A=c.map(args[0]);Y=V.map(args[-1])
-                result=test.N.residual(A,A+Y[1],False,False,True)
-                audits.append(dict(a=float(a),turn=V.aux['turn'][0],**result))
-            except ValueError:audits.append(dict(a=float(a),invalid=True))
-        test.N.amplitude=amp
-        report=out/f"audits-{j}.json";report.write_text(json.dumps(audits))
-        group=[p for p in audits if p["a"]<=amp]
-        ok=[v for v in group if not v.get('invalid')]
-        logs={f:max(ok,key=lambda q:q[f][0]) for f in ['peak','focus','height','cylinder']}
-        log("ACCELERATION",stage=j,amplitude=amp,steps=len(group),bad=len(group)-len(ok),
-            check=test.audit(x),shared=x[:test.N.ns].tolist(),worst=logs,report=hashlib.sha256(report.read_bytes()).hexdigest(),
-            seconds=time.monotonic()-start,sha=hashlib.sha256(file.read_bytes()).hexdigest())
-        del work
+    raw=Path(cfg["sources"][0]["input"])
+    assert hashlib.sha256(raw.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
+    data=np.load(raw,allow_pickle=False)
+    cfg.update(cfg["schedule"][-1])
+    assert data["chebyshev_xyz"]
+    y=data["rows"];K=float(data["K"])
+    begin=time.monotonic()
+    items=lattice(cfg,y,K,cfg["search"])
+    log("BREAKS",items=items,seconds=time.monotonic()-begin)
+    verify=inspect(cfg,y,K,cfg["validation"],items)
+    dest=out/"limits.json";dest.write_text(json.dumps(verify))
+    log("PROBE",data=verify,sha=hashlib.sha256(dest.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
 if __name__=="__main__":main()
