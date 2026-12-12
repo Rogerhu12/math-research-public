@@ -132,3 +132,15 @@ The compact corrections are centered at the returned metric and contact sites. T
 The eighth is a complete world field, with every old layer, every new coefficient, the time coordinates and both material/world direction tables retained. Its first three entries improve simultaneously while its cylinder contact grows. The stored full controls are in the [attained physical archive](https://github.com/Rogerhu12/math-research-public/actions/runs/48982171890/artifacts/16622510897), SHA256 `76ec6c596e371f99380bdc49da8cf9323c1a358046d4b62f154c3656f4ab67b8`. The independent evaluation used the 31-by-67 offset grid enlarged by the exchanged addresses and the intervening time stations. All four columns give finite evaluations on this one physical movie.
 
 The continuation restores the actual eighth and preserves its initial reference. At each new cylinder hotspot it releases all three position components and both first derivatives in all three directions. Each exchange includes the differential at the actual nonzero world reached within the fit. The complete two-foot and focal evaluations are charged again on a separate grid.
+
+## The attained coupled cylinder sixteenth
+
+The combined value and first-jet loads use three world coordinates at the moving cap feet of the hard cylinder. Each finite field fixes time zero. The new ordered-foot search includes the rejected contacts from each physical exchange. On the same independent grid the resulting common-step prices are
+
+| Applied coefficient | Relative spectrum | Focal ratio | Ordinary two-foot ratio | Cylinder ratio |
+|---|---:|---:|---:|---:|
+| 0 | .5707530671 | 1.0795856910 | 1.0634269237 | 1.0117570231 |
+| 1/16 | .5702167645 | 1.0744499756 | 1.0623466045 | 1.0111182928 |
+| 1/8 | .5696807826 | 1.2350191253 | 1.1159785044 | 1.0104789818 |
+
+The sixteenth improves all four monitored quantities on this grid. The eighth introduces a larger focal violation. The retained coefficients belong to the sixteenth of the last physical proposal. The separately measured re-centered exchange has focal ratio 1.534515274. The authenticated complete output is artifact 16626733423, SHA-256 `3b02a8f2a2c9355d49b781ef37697ecbe87cd4e09b83c00555fd2425f83f3c51`. The continuation applies this same field first and uses both the accepted addresses and the eighth's rejected feet in a coefficient-penalized three-coordinate finite fit. The source verifies the reconstructed parent's four sampled peaks and its unchanged time-zero coefficients. These measurements leave violations of the requested tube and metric windows.
