@@ -1,0 +1,16 @@
+[
+ {
+  "slug": "R2119-simultaneous-mordell-weil-lifts-of-the-quartic-boundaries-at-bounded-pole-count",
+  "summary": "固定原 j 分母素因子数的上界，包括全部整 j。对 r≥c√p 的实际四次曲线，每个非挠双切线差在三维同源图上给出非零边界。它和它乘实际 Cartan 元 u 的像在至多 12 次的同一分裂域 F 上、同一个二次扭曲的椭圆曲线中同时由 Mordell–Weil 点实现，且模 p 线性无关。给出这两个类的具体表示和点的高度矩阵界。",
+  "gap": "二次扭曲可随接触变化。满二维实际提升并未排除原点，且真极点数无界时须另证高度下界。",
+  "more": "用各极化二元型的表示数限制同一边界能在多少个极化中出现，并处理不同扭曲之间的共同信息。",
+  "msg": "force two simultaneous Mordell-Weil lifts from every nontorsion contact at bounded pole count"
+ },
+ {
+  "slug": "R2119-subpower-multiplicity-of-a-fixed-contact-boundary-across-the-entire-large-minimum-spectrum",
+  "summary": "固定原 j 分母素因子数上界。r≥c√p 的全部实际极化中，同一扭曲和同一接触边界（允许正负）至多出现 Oε,c(p^ε) 次。故有至少 p^{1/2−o(1)} 个不同的实际匹配类，且在同一三维簇的同一 Kummer 商上，不同极化合计至少这么多个互异非挠点，均在同一个 F 上有理。用模 p 同一直线内的短向量强制秩至多四，再由对偶格取值把各二元型限制到有界多整数的表示。",
+  "gap": "匹配类的总数下界并未给出同一扭曲上的相同量级下界。二次特征仍可变化，同一小次数域的 Kummer 商也可能有很多点。",
+  "more": "继续利用同一扭曲内 u 作用的双向条件，或从有理曲线上的有界次除子产生更强的共同约束。",
+  "msg": "bound the multiplicity of each signed contact boundary across all large minimum polarizations"
+ }
+]
