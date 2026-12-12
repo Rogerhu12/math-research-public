@@ -10,7 +10,7 @@ permissions:
 jobs:
   rolling_disk:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 315
     env:
       OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
@@ -37,13 +37,13 @@ jobs:
         run: |
           for delay in 0 75 150 300 600 900 1200 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16596120587/zip" > parent.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16596520430/zip" > parent.zip; then break; fi
           done
-          echo '138e35a1b0a1548a5aac4790e68ff0c4844bc5384325d1a6a51aa47351f7b0c1  parent.zip' | sha256sum -c -
+          echo '517f54a40b92b63793b8052d5e5223855a209eefbce64bf132b828c3968bd987  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'half-1.npz' > 'annulus/half-1.npz'
-          echo '4f31c7ca366914fb6c0b71edda684302ec00936b03aee2e17c423fd1d5452e20  annulus/half-1.npz' | sha256sum -c -
-      - name: Cover the whole physical time series against all nineteen weighted metrics
+          unzip -p parent.zip 'accelerated-1.npz' > 'annulus/accelerated-1.npz'
+          echo 'd034b81b0b627541c08c1d15139870517d8e43eab5323d1098b95c0f9f0e972f  annulus/accelerated-1.npz' | sha256sum -c -
+      - name: Cover the whole physical time series against the frozen central disk
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
