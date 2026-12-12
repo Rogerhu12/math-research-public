@@ -67,3 +67,5 @@
 - [R2505](results/R2505-certified-noncharacteristic-saddle-annulus-through-the-material-circle-x-1-354.md) 原面全时全角 .266872–1.521047 严格负曲率且整圆非特征，腰侧和外侧有正曲率反例。
 
 - [R2252](results/R2252-two-sided-metric-certificates-on-the-entire-physical-r2200-shoulder-at-four-clocks.md) R2200 第四层四时刻整肩双边验证，末时刻 .53 至 .892138 ppb。
+
+- [R2543](results/R2543-removing-isolated-persistent-labels-from-continuous-time-material-estimates.md) 负曲率光滑片上孤立持续特征点仍有全时正则增益，需验实际零集。
