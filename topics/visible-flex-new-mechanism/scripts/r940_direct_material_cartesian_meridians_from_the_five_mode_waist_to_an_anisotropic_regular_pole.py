@@ -148,7 +148,7 @@ class Nodes:
         L=[-R*dot(N,S) for S in [B,C,D]]
         _,_,_,kh,kl=pencil((a,b,c),L)
         vert=V[2]/self.radial;rad=np.sqrt(dot(F,F))
-        e,f,g,hi,lo=pencil(gram(A),(a,b,c))
+        e,f,g,hi,lo=pencil(A,(a,b,c))
         if detail:
             def worst(v):
                 i,j=np.unravel_index(np.argmax(v),v.shape)
@@ -192,7 +192,7 @@ class Image:
         M=N.M
         self.nm=M+1+(M//2+1) if self.center else 3*(M+1)
         self.h=np.r_[np.arange(N.ns),N.ns+np.r_[np.arange(1,N.nw,2),N.nw]] if self.center else np.arange(N.nh)
-        if self.id==9:self.h=self.h[self.h!=N.ns]
+        
         self.nh=len(self.h);self.dim=self.nh+self.nm*N.p
         self.waves=np.zeros((6,3,self.nm,len(N.phi)))
         for k,(_,j) in enumerate(N.pairs):
@@ -395,36 +395,52 @@ def factor(H):
         cholmod.solve(C,b)
         return np.array(b).ravel()
     return solve
+def interpolation(size,t):
+    # Physical interpolation, with both reflected and unreflected disk
+    # derivatives at all Chebyshev-Lobatto controls.
+    x=1.-2.*np.atleast_1d(t)
+    V=np.polynomial.chebyshev.chebvander(x,size-1)
+    k=np.arange(size)
+    A=np.cos(np.pi*np.outer(k,k)/(size-1))*2./(size-1)
+    A[[0,-1]]*=.5;A[:,[0,-1]]*=.5
+    return V@A
+
+
+
 class Sheet:
-    def __init__(self,cfg,parent,grid,st,history,keep=True):
-        self.cfg=cfg;self.ids=cfg["ids"]
+    def __init__(self,cfg,parent,grid,st,center=False):
+        self.cfg=cfg
         st=dict(st,sites=np.array(st["sites"]),shift=.5)
-        obj=Joint(cfg,st,parent["rows"],float(parent["K"]))
+        rows=parent["rows"].copy();rows[18]=rows[9]
+        obj=Joint(cfg,st,rows,float(parent["K"]))
         self.N=N=obj.N
-        self.base=[o.map(z) for o,z in zip(obj.ims,obj.unpack(parent["x"]))]
-        self.geometry=self.base[0].shape[2:]
-        for g,x in history:
-            moved=self.jets(x,self.basis(g,False))
-            for y,v in zip(self.base,moved):y+=v
-            del moved
-        self.maps=self.basis(grid,keep)
-        self.dims=[(a[0][0] if keep else a[0][0][2]).shape[1] for a in self.maps]
+        base=[o.map(z) for o,z in zip(obj.ims,obj.unpack(parent["x"]))]
+        data=base[1:]+base[:1]
+        self.geometry=data[0].shape[2:]
+        self.ids=[18 if center else 0]
+        self.maps=self.basis(grid,False)*2
+        self.dims=[a[0][0][2].shape[1] for a in self.maps]
         self.sizes=np.r_[0,np.cumsum(self.dims)]
-        self.count=sum(self.dims)
-        self.keep=keep
-        self.locked=cfg.get('frozen',False)
-        if not keep:return
-        self.reg=[]
-        for B in self.maps:
-            Z=0.
-            for j,a in enumerate([.001,1.,1.,.000004,.000008,.000004]):
-                for D in B[j]:Z=Z+a*(D.T@D)
-            self.reg.append(Z)
-        self.regular=sp.block_diag(self.reg,format="csr")
-        self.reg=[]
-        self.mark=self.maps[1][0][0][0]-self.maps[1][0][1][len(N.phi)-1]
-        self.mark=sp.hstack([sp.csr_matrix((1,self.sizes[1])),self.mark,
-            sp.csr_matrix((1,self.count-self.sizes[2]))],format='csr')
+        self.X=np.stack(data)
+        def flip(y):
+            z=y[[0,1,2,3,4,5]][:,[1,0,2],:,::-1].copy()
+            z[[2,4]]*=-1.
+            return z
+        weights=np.full(19,cfg['fraction']/18)
+        weights[0]*=.5;weights[-1]*=.5;weights[9]+=1.-cfg['fraction']
+        self.ref=sum(w*gram(y) for w,y in zip(weights,list(data)+[flip(y) for y in data[-2::-1]]))
+        self.base=[self.ref]
+    def at(self,t):
+        a=interpolation(19,t)[0]
+        x=self.X.reshape(len(self.X),-1)
+        R=(a[:10]@x).reshape(self.X.shape[1:])
+        M=(a[-1:9:-1]@x[:9]).reshape(self.X.shape[1:])[[0,1,2,3,4,5]][:,[1,0,2],:,::-1].copy()
+        M[[2,4]]*=-1.
+        return R+M
+    def select(self,grid,center):
+        self.ids=[18 if center else 0]
+        self.maps=self.basis(grid,False)*2
+        self.dims=[a[0][0][2].shape[1] for a in self.maps]
     def basis(self,g,keep):
         N=self.N;m=g['angular']
         knots=g['knots'];angles=np.linspace(0.,np.pi/2,m+1)
@@ -484,7 +500,7 @@ def project(E,goal):
     return np.stack([b+x*p,p*y,b-x*p])
 
 def create(N,X):
-    A,B,C=gram(X)
+    A,B,C=X
     d=A*C-B**2
     return 1./np.sqrt(A),-B/np.sqrt(A*d),np.sqrt(A/d)
 
@@ -496,13 +512,13 @@ class Dual:
     def __init__(self,old,grid,training):
         self.N=N=old.N
         self.X=old.base[0]
-        self.target=gram(self.X)
-        self.initial=old.base[1:]
+        self.target=self.X
+        self.initial={}
         self.sizes=old.sizes
         self.n=old.dims[1];self.shape=old.geometry
         self.mult=create(N,self.X)
         if training:
-            saved=old.ids;old.ids=[0];self.maps=maps=old.basis(grid,True)[0];old.ids=saved
+            self.maps=maps=old.basis(grid,True)[0]
         else:self.maps=old.maps[1]
         if not training:return
         R=0.
@@ -540,9 +556,9 @@ class Dual:
         N=cross(B,A)/np.sqrt(det)
         l,m,n,kh,kl=pencil((a,b,c),[-R*dot(N,t) for t in [C,D,E]])
         foci=[];grad=[]
-        w=.0053
+        w=.0104
         for sign,J in [(1.,kh),(-1.,kl)]:
-            hit=sign*J>.951
+            hit=sign*J>.973
             if not hit.any():continue
             hh=hit.ravel()
             theta=.5*np.arctan2(np.sqrt(2.)*m[hit],(l-n)[hit])
@@ -568,7 +584,7 @@ class Dual:
             hit=radius>1.49294
             if hit.any():
                 grad.append(sum(P[hit.ravel()].multiply((.24*t[hit]/radius[hit])[:,None]) for P,t in zip(maps[0],F)).tocsr())
-                foci.append(.24*(radius[hit]-1.493155)+w*.993)
+                foci.append(.24*(radius[hit]-1.493346)+w*.993)
         if grad:
             W=sp.vstack(grad,format='csr')
             k0=np.concatenate(foci)
@@ -576,19 +592,19 @@ class Dual:
         else:W=sp.csr_matrix((0,self.n));k0=np.zeros(0)
         return H,v,err(U,V),W,k0,w
     def bound(self,i,q):
-        return (q['focus'][0]<self.maxfocus and q['height'][0]<-.009 and q['cylinder'][0]<-.01
-            and (i or (q["radius"][0]<1.493198 and q["gap"]>.89651)))
+        return (q['focus'][0]<self.tube and q['height'][0]<-.004 and q['cylinder'][0]<-.006
+            and (i or (q["radius"][0]<1.49348 and q["gap"]>.89670)))
     def run(self,i,st,test):
         x=np.zeros(self.n)
-        norm=lambda p:max(p['peak'][0],.019*max(0.,p['focus'][0]-.993))
+        norm=lambda p:max(p['peak'][0],.027*max(0.,p['focus'][0]-.986))
         Y=self.initial[i].copy();T=test.initial[i].copy()
         old=self.price(i,Y);orig=test.price(i,T)
-        self.maxfocus=test.maxfocus=max(.9991,old["focus"][0]+1.e-6,orig["focus"][0]+1.e-6)
+        self.tube=test.tube=max(.9994,old["focus"][0]+1.e-7,orig["focus"][0]+1.e-7)
         assert self.bound(i,old) and self.bound(i,orig)
         mu=st["mu"]
         def loss(p,q):return max(norm(p),norm(q))+.13*(norm(p)+norm(q))+.02*(p["rms"]+q["rms"])
         for step in range(st["steps"]):
-            hi=max(norm(old),norm(orig));goal=st["ratio"]*hi
+            hi=max(norm(old),norm(orig));goal=min(.00031,st["ratio"]*hi)
             H,B,e,W,k0,w=self.normal(i,Y)
             def apply(z):return np.stack([(P@z).reshape(self.shape) for P in B])
             def adj(r):return sum(P.T@u.ravel() for P,u in zip(B,r))
@@ -637,79 +653,76 @@ class Dual:
                 mu*=2.1
                 st={**st,"ratio":min(.967,.5*(1.+st["ratio"]))}
                 log("DUAL_LIMIT",id=i,step=step,mu=mu,peak=hi)
-                if mu>.018:break
+                if mu>5.:break
                 continue
             idx,t,lift,update=pick
             x+=update
             Y=self.initial[i]+self.apply(x)
             T=test.initial[i]+test.apply(x)
             old=self.price(i,Y);orig=test.price(i,T)
-            self.maxfocus=test.maxfocus=max(.9991,old["focus"][0]+1.e-7,orig["focus"][0]+1.e-7)
+            self.tube=test.tube=max(.9994,old["focus"][0]+1.e-7,orig["focus"][0]+1.e-7)
             log("DUAL_STEP",id=i,step=step,mu=mu,iter=idx,alpha=t,lift=lift,train=old,check=orig,
                 memory=memory(),seconds=time.monotonic()-started)
             if t<.14:mu*=1.55
             elif t>.7:mu*=.6
         return x
 
-def knots_for(cfg,p):
-    return dict(knots=sorted(set(cfg["knots"]+p["add"])),angular=p["angular"])
 def main():
     global started
     started=time.monotonic()
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
-    def read(s):
-        f=Path(s["input"])
-        assert hashlib.sha256(f.read_bytes()).hexdigest()==s["sha"]
-        return np.load(f,allow_pickle=False)
-    parent,cubic=map(read,cfg["sources"])
-    history=[(knots_for(cfg,p),cubic["level"+str(i)]) for i,p in enumerate(cfg["past"])]
-    grid=history[-1][0]
-    st=cfg["arc"];sites=grid['knots']
-    fit=Sheet(cfg,parent,grid,dict(st,sites=sites),history,False)
-    test=Sheet(cfg,parent,grid,dict(sites=sites,az=cfg["full"],off=cfg["check"]["off"]),history,False)
+    item=cfg["sources"][0];source=Path(item["input"])
+    assert hashlib.sha256(source.read_bytes()).hexdigest()==item["sha"]
+    parent=np.load(source,allow_pickle=False)
+    st=cfg["spatial"]
+    sites=sorted(set(cfg['knots']+st['add']))
+    grid=dict(knots=sites,angular=st['angular'])
+    fit=Sheet(cfg,parent,grid,dict(sites=sites,az=st['az'],off=st['off']))
+    test=Sheet(cfg,parent,grid,dict(sites=sites,az=cfg['full'],off=cfg["check"]["off"]))
+    n=cfg['nt']
+    times=(1.-np.cos(np.pi*np.arange(n+1)/(2*n)))/2
+    times[-1]=.5
+    src=cfg["sources"][1]
+    assert hashlib.sha256(Path(src['input']).read_bytes()).hexdigest()==src["sha"]
+    input0=np.load(src["input"],allow_pickle=False)
+    # Lift the symmetric center to the ordinary basis without any resampling.
+    def lift(x):
+        U,V=[sp.vstack(operators(sites,grid['angular'],c),format="csr") for c in [False,True]]
+        D=V@x
+        out=(U.T@D)/np.asarray(U.multiply(U).sum(axis=0)).ravel()
+        assert np.max(abs(U@out-D))<1.e-14
+        return out
+    coeff=[input0["k"+str(i)] for i in range(n+1)]
+    coeff[-1]=lift(coeff[-1])
+    fit.select(grid,False);test.select(grid,False)
     train=Dual(fit,grid,True);check=Dual(test,grid,False)
-    log("PORT_ATLAS",memory=memory(),sites=int(np.prod(test.geometry)),variables=train.n,gap=float(test.base[1][0,0,0,0]-test.base[1][0,1,0,-1]))
-    n=cfg["div"]
-    assert train.n==check.n
-    from scipy.interpolate import CubicSpline
-    nodes=np.linspace(0.,1.,n+1)
-    for j,(i,r) in enumerate(cfg["pairs"]):
-        index=cfg["original"].index([i,r])
-        file=Path(f"port-{index}.npz")
-        assert hashlib.sha256(file.read_bytes()).hexdigest()==cfg["arcfiles"][index]
-        data=np.load(file,allow_pickle=False)
-        assert list(data["pair"])==[i,r]
-        paths=[]
-        for F in [fit,test]:
-            ids=F.ids;F.ids=[0]
-            A,B=F.jets(data["x"],F.basis(history[1][0],False)*2)
-            F.ids=ids
-            paths.append([F.base[ids.index(i)],F.base[ids.index(r)],A,B])
-        def pose(p,t):
-            U,V,A,B=paths[p]
-            return (1-t)*U+t*V+4*t*(1-t)*(A+(2*t-1)*B)
-        coeff=np.zeros((n+1,train.n))
-        for h,t in enumerate(nodes[1:-1],1):
-            train.initial={h:pose(0,t)}
-            check.initial={h:pose(1,t)}
-            log("START_INSIDE",pair=[i,r],s=t,price=check.price(h,check.initial[h]))
-            coeff[h]=train.run(h,st,check)
-            log("END_INSIDE",pair=[i,r],s=t,price=check.price(h,check.initial[h]+check.apply(coeff[h])),seconds=time.monotonic()-started)
-        dst=out/f"quarters-{j}.npz"
-        np.savez_compressed(dst,x=coeff,pair=[i,r])
-        totals={}
-        def add(mode,t,F):
-            score=check.price(1,F)
-            z=totals.setdefault(mode,{})
-            for tag in ["peak","height","cylinder","focus"]:
-                x=score[tag]
-                if tag not in z or z[tag][0]<x[0]:z[tag]=[x[0],t,*x[1:]]
-        smooth=CubicSpline(nodes,coeff,axis=0,bc_type='natural')
-        for t in np.linspace(0.,1.,cfg['slices']+1):
-            l=min(int(t*n),n-1);s=t*n-l
-            F=pose(1,t)
-            add('input',t,F)
-            add('linear',t,F+check.apply((1-s)*coeff[l]+s*coeff[l+1]))
-            add('spline',t,F+check.apply(smooth(t)))
-        log("PORT_CLOSE",pair=[i,r],totals=totals,sha=hashlib.sha256(dst.read_bytes()).hexdigest(),seconds=time.monotonic()-started,memory=memory())
+    best={}
+    def save(tag,j,s,d,local):
+        for key in ["focus","peak","height","cylinder"]:
+            k=tag+"_"+key
+            for obj in (best,local):
+                if k not in obj or obj[k][0]<d[key][0]:obj[k]=[d[key][0],j,s,*d[key][1:]]
+    log("NATIVE_CUT",n=train.n,sites=int(np.prod(test.geometry)),memory=memory())
+    curves={}
+    for i in cfg["visit"]:
+        t0,t1=times[i:i+2]
+        A,B=coeff[i:i+2]
+        M=.5*(A+B)
+        t=.5*(t0+t1)
+        train.initial={i+1:fit.at(t)+train.apply(M)}
+        check.initial={i+1:test.at(t)+check.apply(M)}
+        initial=check.price(i+1,check.initial[i+1])
+        log("MIDINPUT",id=i,time=t,before=initial)
+        x=train.run(i+1,st,check)
+        curves["l"+str(i)]=x
+        PA,PB,U=check.apply(A),check.apply(B),check.apply(x)
+        local={}
+        for s in np.linspace(0.,1.,cfg["probe"]+1):
+            F=test.at(t0+s*(t1-t0))+(1.-s)*PA+s*PB
+            save("prior",i,s,check.price(1,F),local)
+            save("lift",i,s,check.price(1,F+4*s*(1-s)*U),local)
+        log("MIDCHECK",id=i,after=check.price(1,check.initial[i+1]+U),local=local,totals=best,memory=memory(),seconds=time.monotonic()-started)
+        dst=out/"centers-0.npz"
+        np.savez_compressed(dst,**curves)
+    log("MIDFILE",count=len(curves),totals=best,sha=hashlib.sha256(dst.read_bytes()).hexdigest(),memory=memory(),seconds=time.monotonic()-started)
 if __name__=="__main__":main()
