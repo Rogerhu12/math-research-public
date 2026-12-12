@@ -17,6 +17,7 @@ def full_cover(cover,Y,ep,first,deadline,result,save,tag):
     with tempfile.TemporaryDirectory(prefix='candidate-contact-',dir=root) as tmp:
         tmp=Path(tmp);work=tmp/'world';work.mkdir()
         for s in sources:(tmp/(s+'.py')).symlink_to(root/(s+'.py'))
+        (tmp/'core.hpp').symlink_to((root/'core.hpp').resolve(strict=True))
         try:
             os.chdir(tmp);cover.OUT=work
             def checkpoint():
