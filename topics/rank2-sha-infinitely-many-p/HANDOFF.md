@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1c39ce87a065fbf8c0e80bf64ee9b02f7c6159fb
+最近读过的提交：91b41f00fa8a52fb6c7de15746e7a93ac2749493
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2578：A simultaneous zero genus component over growing tame fields for a density-one set of study primes
-
-密度一 $p$，取 $q\asymp p^{2+\eta}$、$q\equiv1\bmod p$，任意预定多星图属扭解析秩零且归一中心值为 $p$ 单位。$E_{34}$ 在全 $q$ 导子 $p$ 环类塔与可增长多二次底域添 $\sqrt q$ 后通常 Selmer 及主部均不增长。另以 Jaswal 解析恒等式为条件得整偶角色环 $Q^2=qAA^\iota$ 及全 $2p^j$ 分支单位。[完整证明](results/R2578-a-simultaneous-zero-genus-component-over-growing-tame-fields-for-a-density-one-set-of-study-primes.md)。
-
 ### R2579：A real Selmer line gives the exact alternative between point norms and capitulation of the entire original primary group
 
 固定反射与 Hilbert 90 从原整迹得到在 $q$ 严格的有理 Selmer 线 $\ell_q$。实 $r$ 次域点范数模 $r$ 若为 $\ell_q$ 则整个通常主群限制核零，若为零则限制核恰为 $\ell_q$ 的阶 $r$ 像。先并入固定点分域，多源分域次数指数的余项等于这些限制核张成维数的二倍。[完整证明](results/R2579-a-real-selmer-line-gives-the-exact-alternative-between-point-norms-and-capitulation-of-the-entire-original-primary-group.md)。
+
+### R2580：One fixed semiabelian point reads the two usual Kummer rows by a Frobenius commutator at both study types
+
+固定半阿贝尔扩张的真点 $W\mapsto P$、同一 adelic $\sigma$，两型所有大 $p,e$。任意全裂 $q$ 的 $[g,\sigma g\sigma^{-1}]$ 在真实全除域精确给出 $\pm2J^2 e_{p^e}(\kappa_q P,\kappa_q Q)$，读到通常两行的行列式，无两槽 Frobenius 商。待使 R2576 的支撑强制真中心非零。[完整证明](results/R2580-one-fixed-semiabelian-point-reads-the-two-usual-kummer-rows-by-a-frobenius-commutator-at-both-study-types.md)。
