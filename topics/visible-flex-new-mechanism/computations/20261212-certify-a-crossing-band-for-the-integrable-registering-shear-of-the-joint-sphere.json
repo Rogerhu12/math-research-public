@@ -1,0 +1,15 @@
+{
+  "angles": 512,
+  "radial_splits": [
+    1,
+    4,
+    16
+  ],
+  "angular_halfwidth_powers": [
+    9,
+    11,
+    13
+  ],
+  "angular_panels": 8,
+  "goal": 0.2
+}
