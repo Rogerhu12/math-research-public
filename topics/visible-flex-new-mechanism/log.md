@@ -325,3 +325,5 @@
 - 2026-12-12 14:17:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 已证明 [Hu 双口捷径](results/R940-an-intrinsic-shortcut-between-the-two-open-mouths-excludes-all-rigid-placements-of-the-Hu-screw-patch.md)。登记同一远壳两足和改初面的材料路径，裁口 .46B/.58B 均排 1 ppm；实物转向缩短远壳并释放外肩形状。
 
 - 2026-12-12 14:04:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 [管壁须在峰点邻域正面积累积](results/R940-contact-must-accumulate-in-positive-area-at-a-maximizing-material-point.md) 固定光滑初g、六标和双宏。若正下确界则极限接触图两端投影在某峰每邻域正面积，余处无球平片且服从实双极正交关系。待排稠密焦。
+
+- 2026-12-12 14:30:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 已证明[转轴 Hu 双片的全时交足](results/R940-two-moving-Hu-patches-keep-all-cross-patch-feet-while-the-true-screw-axis-turns-through-a-right-angle.md)。以真实回转半径差覆盖所有跨片足，转位/开合最小弦均大于二倍 .270259。完整过渡现按同一真实初形重构。
