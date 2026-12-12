@@ -173,6 +173,10 @@
     {
       "id": 16611529551,
       "sha256": "ecb0445a0b4d7fca3bee9a14653a9df44ee3aa6ce278bed796baa881ffa600dc"
+    },
+    {
+      "id": 16615380715,
+      "sha256": "a068ce9a5d30bab40b48576ce073b62635576361621b8090feadd607b714e374"
     }
   ],
   "repair_broad_physical_sites": true,
@@ -344,5 +348,6 @@
   "signed_material_chord_parent_gain": 0.75,
   "signed_material_chord_parent_member": "fifth-sphere-true-world-chords-on-the-entire-material-cap-after-the-paired-frame-half-step.json",
   "expose_the_two_ordered_feet_of_the_attained_signed_quarter": true,
-  "attained_ordinary_parent_member": "fifth-sphere-signed-later-material-chords-with-a-convex-initial-body.json"
+  "attained_ordinary_parent_member": "fifth-sphere-signed-later-material-chords-with-a-convex-initial-body.json",
+  "restore_ordered_foot_eighth_for_normal_second_jet_controls": true
 }
