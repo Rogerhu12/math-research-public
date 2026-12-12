@@ -29,7 +29,7 @@ def harmonic_stresses(section,initial):
     return summary,force,float(np.log(eig[-1])),hforce.reshape(-1,2,3)
 
 
-def responses(W,T,raw,material,initial,area_sites,r):
+def responses(W,T,raw,initial,area_sites,r):
     s=wave.Section(raw[:,1:3].reshape(*initial.shape,2,3),area_sites,initial.k)
     info,Fwave,H,Fperiod=harmonic_stresses(s,initial)
     val,V=np.linalg.eigh(T@T.swapaxes(1,2));lo=val[:,0];hi=val[:,1]
@@ -124,7 +124,7 @@ def main():
     for j,t in enumerate(knots):
         if not j:continue
         Z=world(q,t);T=w@Z[:,1:3];raw=world(qh,t)
-        cases,stats=responses(Z,T,raw,q,s0,qh,float(r));training.append([float(t),stats])
+        cases,stats=responses(Z,T,raw,s0,qh,float(r));training.append([float(t),stats])
         _,s=ridge.score(*ridge.endspectrum(T),1.);paths[1][j,8]=s
         for i,(_,row) in enumerate(cases):paths[2+i][j]=row
     for j in (3,4,5):
@@ -144,7 +144,7 @@ def main():
     qs=np.unique(np.vstack([q,site((61,71),.43),site((57,67),.761)]),axis=0);W=white(qs)
     ts=np.unique(np.r_[tk,(tk[1:]+tk[:-1])/2,knots,(np.arange(137)+.281)/137,(np.arange(113)+.633)/113])
     low=np.full(len(paths),np.inf);hi=np.full(len(paths),-np.inf);times=np.zeros((len(paths),2))
-    D=dict(finished=False,source=RUN,source_sha=HASH,reference=[21,16],independent=[len(ts),len(qs)],endpoints=ends,training=training)
+    D=dict(finished=False,source=RUN,source_sha=HASH,reference=[21,16],exact_initial_relative_error=[5,21],independent=[len(ts),len(qs)],endpoints=ends,training=training)
     def save():(o/OUT).write_text(json.dumps(D))
     for i,t in enumerate(ts):
         z=world(qs,t);T=W@z[:,1:3]
