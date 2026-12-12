@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-growing-cartan-angle-excludes-positive-reciprocal-mass-of-split-trace-zero-primes**](results/R2119-a-growing-cartan-angle-excludes-positive-reciprocal-mass-of-split-trace-zero-primes.md) 已证明。在判别式与层数均为多项式的任意正幂区间，增长的实际 Cartan 层迫使分裂真迹零素数倒数和趋零，含固定素数深层。近二次时短素数几乎只能全正或全负。
+
+分裂零迹的异常质量已排除，应与全部偶字符的最小负素数界直接联用 对所有非平凡偶字符求和，比较 24√e/35 与平均导子指数
+
 [**R2119-the-burgess-vinogradov-bound-with-negligible-negative-prime-mass**](results/R2119-the-burgess-vinogradov-bound-with-negligible-negative-prime-mass.md) 已证明。短负素数在每个固定正幂内区间倒数质量趋零时，任意二次特征仍有 4√e 倍的导子指数下界，容许所有次幂以下小素数不受控
 
 需把一般二次负号的质量化为多个实际域的混合符号，再由旋转核控制真迹零的素数 在偶字符空间求和导子指数，应用于 VT 的临界假设
