@@ -37,21 +37,28 @@ jobs:
         run: |
           for delay in 0 75 150 300 600 900 1200 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16602995023/zip" > parent.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16600086573/zip" > parent.zip; then break; fi
           done
-          echo '9c3c7c1691024be582eb9a39143ac84eeab883ac36e9ce1fde05c12c5165da55  parent.zip' | sha256sum -c -
+          echo 'fad7e5d01e0619bb986432f6276e5362b39d607fcd2115370d8d4a848a382ea7  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'pivot-1.npz' > 'annulus/pivot-1.npz'
-          echo '5942790f92722618220befc2fcbd3d9fac09b523be2e8bd3d369476e1827768a  annulus/pivot-1.npz' | sha256sum -c -
-          id=16615797495
+          unzip -p parent.zip 'pivot-3.npz' > 'annulus/pivot-3.npz'
+          echo '3ad625aa350f0408b60da92c38245fff10f91a4bc0d835a37107c69ffc2c0f6a  annulus/pivot-3.npz' | sha256sum -c -
+          id=16616091789
           for delay in 0 60 180 420 960 1800; do
             sleep "$delay"
             if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > previous.zip; then break; fi
           done
-          echo '1644db6f5d86a3c54915bb7db705f417e4a0e4a8bf28b2b599224521bc8b8f5d  previous.zip' | sha256sum -c -
+          echo '4e5a6bb9ca6f85038411001d005dc68c71f598bb5b65568240f4bea10342eecb  previous.zip' | sha256sum -c -
           unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
-          printf '%s  %s\n' '3b67253f6f61b73fdf4452e578e7a647aa20f2849f71162634816c9eb49e0c18' 'annulus/local-0.npz' | sha256sum -c -
-      - name: Fit local physical cubics at the real equator and both disks
+          printf '%s  %s\n' '614038f44aca8fe6b670021bbe94e1c11a74f5561c396517e326ef49c28d8d1e' 'annulus/local-0.npz' | sha256sum -c -
+          ports_id=16611555276
+          for delay in 0 75 180 450 960 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$ports_id/zip" > bridges.zip; then break; fi
+          done
+          echo '5d7100df2503b853b3180d8feacbe20504fc678f218cc7e4b1054c09da853fb6  bridges.zip' | sha256sum -c -
+          unzip bridges.zip 'port-*.npz'
+      - name: Fit all interior quarter points of the actual cubic paths on the fixed central sphere
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
