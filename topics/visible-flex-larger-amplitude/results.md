@@ -31,3 +31,5 @@
 - [R2511](results/R2511-exactly-three-continuous-characteristic-clocks-and-certified-elliptic-complement.md) 指定射线全时三段严格根数 1、0、2，窗内横截且补集椭圆。
 
 - [R2519](results/R2519-continuous-time-half-order-control-at-a-moving-real-material-characteristic.md) 特征随时横移给出负时间范数中的空间半阶估计，R2511 射线邻锥适用全时。
+
+- [R2515](results/R2515-periodic-boundary-stress-and-continuous-clock-estimates-on-the-saddle-annulus.md) 全时鞍环两分量牵引的充要配对和一致能量估计，真实二阶位移跨结连续。
