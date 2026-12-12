@@ -7,9 +7,48 @@ import r940_enclose_the_true_material_tangent_phase_on_a_whole_closed_curve_with
 old=reg.old
 dy=reg.dy
 class Winding(reg.Price):
+    def radial_derivative(self,radius):
+        import math
+        o=self.loop;L=math.isqrt(len(o.cc[0]))-1;order=2*L+3
+        self.degree=L;self.q=arb(1)/16384
+        angles=[2*arb.pi()*i/order for i in range(order)]
+        def circle(rr):
+            st,ct=rr.sin(),rr.cos();samples=[]
+            for phi in angles:
+                cs,si=phi.cos(),phi.sin();P=o.b*cs+o.c*si;v=-o.b*si+o.c*cs
+                m=o.center*ct+P*st;dp=reg.A([-o.center*st+P*ct,v]).T;row=[]
+                for c in o.cc:
+                    h,z=old.material_raw(m,dp,c,o.bank);row.extend(h);row.extend(z.ravel())
+                samples.append(row)
+            return reg.A(samples)
+        S=(circle(dy(radius)+self.q)-circle(dy(radius)-self.q))/(2*self.q)
+        self.da=[S.sum(axis=0)/order];self.db=[0]
+        for j in range(1,L+1):
+            self.da.append((reg.A([(j*t).cos() for t in angles])@S)*(arb(2)/order))
+            self.db.append((reg.A([(j*t).sin() for t in angles])@S)*(arb(2)/order))
+        # For fac*P(z)*(x+iy)^m, |x+iy|, |z| and each tangent component are <=1.
+        # Each raw column (including its unit tangent derivative) is a trigonometric
+        # polynomial of degree at most L in the material radius, for any azimuth.
+        simple=[];first=[]
+        for m,co,fac in o.bank:
+            reps=2 if m else 1
+            simple.extend([abs(fac)*sum(abs(v) for v in co)]*reps)
+            first.extend([abs(fac)*sum((j+m)*abs(v) for j,v in enumerate(co))]*reps)
+        uu=[]
+        for c in o.cc:
+            mat=reg.A([[v.abs_upper() for v in row] for row in c])
+            uu.extend(mat.T@reg.A(simple));uu.extend(np.repeat(mat.T@reg.A(first),2))
+        self.sup=reg.A(uu)
+    def widen(self,radius,halfwidth):
+        if not hasattr(self,'da'):self.radial_derivative(radius)
+        L=self.degree;self.d=arb(0,1)*halfwidth
+        self.rem=self.sup*arb(0,1)*(halfwidth**2*L**2/2+halfwidth*self.q**2*L**3/6)
     def pair(self,phi):
-        x=self.a[0].copy()
-        for j in range(1,len(self.a)):x+=self.a[j]*(j*phi).cos()+self.b[j]*(j*phi).sin()
+        x=self.a[0].copy();diff=self.da[0].copy()
+        for j in range(1,len(self.a)):
+            c=(j*phi).cos();t=(j*phi).sin()
+            x+=self.a[j]*c+self.b[j]*t;diff+=self.da[j]*c+self.db[j]*t
+        x=x+diff*self.d+self.rem
         rp=[old.jetunit(x[s:s+3],x[s+3:s+9].reshape(3,2)) for s in (0,9)]
         o=self.loop
         _,D=old.unit_normal_and_position(*rp[0],o.axes,o.co[0],o.scale,o.offset)
@@ -64,13 +103,16 @@ def main():
     rows=next(c['loops'] for c in source if c['t']==1)
     row=max((z for z in rows if z[2] and z[6]<1),key=lambda z:z[3])
     f=Winding(data,row[0],row[1],[1.,0.,0.],scale,off)
-    for eps in cfg['floors']:
-        try:result=prove(f,cfg['pieces'],cfg['depth'],dy(eps))
-        except ArithmeticError as exc:
-            print('ADAPTIVE MATERIAL PHASE NEEDS A LOWER CERTIFICATE TARGET',eps,str(exc),flush=True);continue
-        result.update(center=row[0],radius=row[1],numerical_winding=row[2],goal=eps)
-        assert result['winding']!=0
-        print('DIRECTED NONZERO MATERIAL TANGENT WINDING AND FIXED-NORMAL FLOOR',{k:v for k,v in result.items() if k not in ['vertices','sides']},flush=True)
-        (out/'whole-circle-directed-normal-phase-winding-and-signed-dyadic-polygon.json').write_text(json.dumps(result));return
+    for power in cfg.get('halfwidth_powers',[None]):
+        gap=arb(2)**(-power) if power is not None else arb(0)
+        f.widen(row[1],gap)
+        for eps in cfg['floors']:
+            try:result=prove(f,cfg['pieces'],cfg['depth'],dy(eps))
+            except ArithmeticError as exc:
+                print('ADAPTIVE NORMAL ANNULUS NEEDS A SMALLER WIDTH OR TARGET',power,eps,str(exc),flush=True);continue
+            result.update(center=row[0],radius=row[1],halfwidth_power=power,numerical_winding=row[2],goal=eps)
+            assert abs(result['winding'])%2==1
+            print('DIRECTED NONZERO MATERIAL TANGENT WINDING AND FIXED-NORMAL FLOOR',{k:v for k,v in result.items() if k not in ['vertices','sides']},flush=True)
+            (out/'whole-circle-directed-normal-phase-winding-and-signed-dyadic-polygon.json').write_text(json.dumps(result));return
     raise ArithmeticError('no complete winding cover on the requested panel depths')
 if __name__=='__main__':main()
