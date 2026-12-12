@@ -344,3 +344,20 @@ The separate check uses 482 angular subdivisions and eleven radial nodes per joi
 Largest absolute area discrepancy falls from 1.600834 to .393181 ppm. Id 2 limits it, with the height test just beyond .029. Largest spectral peak 101.668017 ppm occurs at id 0. Sampled focal ratio .99578742 at id 14, initial radius 1.49319780, intercept gap .896510299. This improves the third field at the finite feet with explicit area control. The fourth field of the other solve has its own full-surface certificate. No interval area test, full-geometry check for these new maps, or time bridge is inferred.
 
 [Area and positions](https://github.com/Rogerhu12/math-research-public/blob/5f03b242746595f2ff8ce7691ba84f606214adf2/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/5f03b242746595f2ff8ce7691ba84f606214adf2/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48990553032. Output local-0.npz SHA-256 5c9b6a5f7318adfda38c59b4486e1e8302e38332d580ac83d40998a4581f1ac5, archive 16628278003 SHA-256 ba39f01318580cd6344a2901ba24e17eb8a1cc6f379ea64172e775fbbdb049d9.
+
+## Moving the central embedding with all other independent poses at seventeen times
+
+**Numerical evidence.** [Coupled physical corrections](https://github.com/Rogerhu12/math-research-public/blob/7c82b0d1c6ef4c02ef12576372d388a440fd4952/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/7c82b0d1c6ef4c02ef12576372d388a440fd4952/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48995653660 in run 48995653660, archive 16629124148 SHA-256 3e98701e6b38b450afaa4b9de35aa83219d6dd8b833830b89f3b03d26f2fd321, local-0.npz SHA-256 f45191b8a23ec08108d7cadd659cec03c23f0ecf3860f020fd450a59ae995410. Start at the full four-layer solution *before* multiplying the fourth field at label 14 by $19/20$. The variables are 48,014 new displacement coefficients in the 40-angle space including the symmetric central block. In a frame orthonormal for the present central map use the eight equations
+$$
+ E_i=G_i-G_{18},\qquad L_i h=D G_i h_i-D G_{18}h_{18}.
+$$
+Every coupled Douglas–Rachford iteration projects onto both signed spectral bounds and the linearized focus bounds. The normal matrix couples the eight blocks through the first block. The optional correction solves with the same matrix against the negative quadratic Gram differences. Reconstruct the central metric at **each** nonlinear evaluation, including on the independent grid. Signed exchange supplies the other eight maps and preserves the new center.
+
+Five accepted steps gave the following measured largest errors in ppm. Each entry tests all material directions at each sampled site.
+
+|label|18|0|9|14|4|2|6|11|16|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|initial|0|95.445|37.729|30.133|46.824|76.578|24.833|33.397|20.115|
+|moved|0|84.496|64.190|83.976|68.637|82.862|59.059|60.389|53.617|
+
+The final center increment has Euclidean coefficient norm $.00747963$. On the 441,558-site test per pose the largest focal product at radius $.29869$ was $.99910604$ or less, initial maximum norm $1.49334141$ or less and initial intercept difference $.89626724$ or more. The fit used 65,688 sites per pose and had only $71.977$ ppm at the end. This large discrepancy calls for forcing the actual high-error sites into the next linearization. The gain here uses a **different** common metric. It has no implication for fixed-metric refinement. Neither embedding nor the between-site or between-time inequalities have been certified for these new maps.

@@ -376,3 +376,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 17:45:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整时457六网格](results/R940-two-simultaneous-displacement-bounds-and-six-meshes-for-the-108-span-motion.md) 108段同刻两证，t≈.99956336 材料>.30000000991D₀、无标>.00004250726D₀，中央无标>.0145689253D₀。续改真像。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 接真三次控制和网格。首八短隙半径检查因漏接细分函数中断，已修复续算。
 
 - 2026-12-12 17:38:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 [半数短三次全域161](results/R940-thirty-two-of-the-new-short-cubics-certified-at-161-ppm-on-the-seventeen-pose-metric.md) 36t∈[4,9]∪[14,22]∪[27,32]，同靶32段、490170199叶零余，管≥.298648。续其余32段。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 接入四分位、短三次和替换数组并分区核验。
+
+- 2026-12-12 17:46:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[联动中面](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#moving-the-central-embedding-with-all-other-independent-poses-at-seventeen-times) 17真姿连中面同移，复价95.445→84.496 ppm、训练71.977。新靶，须补足高误差点并重查面积。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 接中央联立求解。
