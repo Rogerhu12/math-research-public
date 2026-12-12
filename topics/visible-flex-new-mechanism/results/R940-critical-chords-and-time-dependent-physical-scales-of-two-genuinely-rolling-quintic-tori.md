@@ -68,3 +68,57 @@ The [homogeneous spatial fit](../scripts/r940_release_positive_homogeneous_spati
  \pm y^TCy+[\pm(|y|^2-1)-e]d\le0,\qquad Q=I+C/d.
 \]
 It retains the endpoint matrices and uses exact integer semidefinite tests on the quantized time knots. Its independent check evaluates both eigenvalues from the literal new matrices. The inverse-matrix diameter formulation above additionally permits the initial physical matrix to move and requires the resulting endpoint witnesses to be repriced.
+
+## Both signed endpoint motions in the same inverse-matrix program
+
+Fix one set of positively weighted corresponding endpoint marks for each motion sign. Normalize its weights to total mass one and subtract each endpoint's weighted mean. Let $C_0,C_1$ be its two covariance matrices and $H$ the terminal-by-initial cross covariance. For physical forms $Q_i=A_i^{-1}$ the exact minimum mean squared discrepancy after translations and rotations of determinant $\sigma$ is
+\[
+ \operatorname{tr}(Q_0 C_0)+\operatorname{tr}(Q_1 C_1)
+ -2\|Q_1^{1/2} H Q_0^{1/2}\|_*
+ +4\,\mathbf 1_{\sigma\det H<0}\,\sigma_{\min}(Q_1^{1/2}H Q_0^{1/2}).
+\]
+It provides a lower bound on the maximum corresponding-point discrepancy after each such motion.
+
+Choose a fixed positive $U$ and $V=H^T U^{-1}H$. The block matrix with diagonal $U,V$ and cross term $H$ is positive semidefinite. After congruence by the two physical square roots this gives $2\|Q_1^{1/2}H Q_0^{1/2}\|_*\le\operatorname{tr}(Q_1 U)+\operatorname{tr}(Q_0 V)$. Set $W_1=C_1-U$ and $W_0=C_0-V$. At each endpoint split $W_i=W_i^+-W_i^-$ into positive semidefinite parts. At fixed positive reference $Q_i^*=(A_i^*)^{-1}$ a concave lower bound on $\operatorname{tr}(Q_i W_i)$ is
+\[
+ \operatorname{tr}[(2Q_i^*-Q_i^* A_i Q_i^*)W_i^+]-
+ \operatorname{tr}(A_i^{-1} W_i^-).
+\]
+The first term follows by squaring $A_i^{-1/2}-A_i^{1/2}Q_i^*$; the second term is concave in $A_i$ and its hypograph has a Schur complement formulation. The bound is exact at $A_i^*$. Choose $A_i\preceq b_i A_i^*$ with $b_i>0$. Writing $\delta_*=\sigma_{\min}((Q_1^*)^{1/2}H(Q_0^*)^{1/2})$ gives
+\[
+ \sigma_{\min}(Q_1^{1/2}H Q_0^{1/2})
+ \ \ge\ \frac{\delta_*}{\sqrt{b_0b_1}}
+ \ \ge\ \delta_*\left(2-\frac{b_0+b_1}{2}\right).
+\]
+The first step factors the new cross matrix through the two reference square roots. The second is the affine support of the convex function $(b_0b_1)^{-1/2}$ at $(1,1)$. If the reference cross matrix $K=(Q_1^*)^{1/2}H(Q_0^*)^{1/2}$ has full rank, take $U=(A_1^*)^{1/2}(KK^T)^{1/2}(A_1^*)^{1/2}$ for equality also in the nuclear-norm bound at the reference. In the singular case a positive perturbation of this choice gives the same value in the limit; certified finite approximations retain their actual margins.
+
+Let $m_\sigma$ be no greater than the sum of the two concave lower bounds and the signed correction above. The single $2\times2$ condition
+\[
+ \begin{pmatrix}m_\sigma & 0.3\\0.3&s\end{pmatrix}\succ0
+\]
+ensures the corresponding signed discrepancy is strictly larger than $0.3D$. It uses exactly the same global $s$ as the complete diameter and tube conditions. For a terminal chord $z_1$, the lower bound $z_1^T(2Q_1^*-Q_1^*A_1Q_1^*)z_1$ also gives a convex sufficient test that its length exceeds any prescribed multiple of the actual initial diameter. In particular, a strict positive diameter increase supplies a Hausdorff lower bound equal to half that increase. A prior upper bound $D_K$ on the diameter permitted by the independently certified curvature of the comparison target can be imposed by $s\ge D_K^{-2}$. All these conditions admit changes of both endpoint matrices.
+
+There is also a direct rational check after selecting the trial. For rational $Q_0,Q_1,H$ set $M=Q_0H^TQ_1H$, $T=\operatorname{tr}M$, $B=(T^2-\operatorname{tr}(M^2))/2$, and $v=\sigma\det(H)\sqrt{\det(Q_0)\det(Q_1)}$. The four signed quaternion support roots have monic polynomial
+\[
+ z^4-2Tz^2-8v z+T^2-4B.
+\]
+Their reality follows from the physical singular values of the two-end cross matrix; $M$ is similar to its symmetric positive semidefinite squared-singular-value matrix. For a positive rational $z$, nonnegative translated cubic, quadratic and linear coefficients together with a strictly positive translated constant are equivalent to every root being strictly below $z$. In particular, the single algebraic radical in this check can be compared to a rational by a sign test and exact squaring. This prices both signed witnesses with both endpoints changed.
+
+### Local normal balls when the uniform affine estimate is too small
+
+If the old initial lower bound on reach is exactly one tenth of its actual diameter, no nonsimilarity at that single surface can preserve the required ratio **by the uniform affine estimate alone**. The new diameter is at least the old diameter times the smallest singular value; the estimate only gives the old radius times the square of the smallest singular value divided by the largest. A new initial diameter computation can recover existing diameter slack. To exploit actual local curvature and contact directions one may instead impose the following constraints at the affected feet.
+
+Write $C=X_1\times X_2$ for the old raw normal. An ordinary ordered chord $w=X(q)-X(p)$ on the image under $Q^{1/2}$ obeys the two signed ball conditions for radius $1/(10\sqrt{s})$ exactly when
+\[
+ 5(w^TA^{-1}w)\sqrt{s\, C^TA C}\ge |C\cdot w|.
+\]
+For a material direction take $w=X_v$ and replace the multiplier five by ten and the right hand side by $|C\cdot X_{vv}|$. These identities follow by transforming the normal covector by $Q^{-1/2}$. Given a fixed trial vector $b$, the lower support $\ell=2b\cdot w-b^TA b$ satisfies $\ell\le w^TA^{-1}w$, with equality at $b=A^{-1}w$. After requiring $\ell\ge0$, the resulting sufficient inequalities are convex in $A,s$ by the concavity of the four-factor geometric mean on $(\ell,\ell,s,C^TAC)$. Matching the true $b$ individually gives equality of this test at any reference matrix. During construction these constraints can use the actual curved feet that limited a prior trial. A complete certificate must account for every untested pair and focal direction.
+
+On a Cartesian time edge for $X$ and a linear edge for $A$, the exact ordinary check at fixed material feet is nonnegativity of
+\[
+25s\,[w^T\operatorname{adj}(A)w]^2(C^TAC)
+ -(\det A)^2(C\cdot w)^2 .
+\]
+Its degree in time is at most thirteen. At fixed material direction the focal polynomial uses coefficient 100 and $C\cdot X_{vv}$ in the last term, with the same degree bound. Positive definiteness of $A$ and immersion of the underlying world ensure that clearing the denominators is legitimate.
+
+The [joint physical fit](../scripts/r940_fit_all_inverse_ellipsoids_with_an_unknown_true_initial_diameter_and_both_signed_endpoint_motions_on_the_retained_torus.py) uses both endpoint inverse matrices, every interior matrix, the common inverse squared diameter, both signed registration witnesses and the terminal long chord. Its [directed verifier](../scripts/r940_certify_the_true_initial_affine_diameter_both_signed_endpoint_distances_and_all_interpolated_inverse_matrix_radii.py) transforms outward Bézier control hulls using an exact rational $LDL^T$ decomposition and outward square roots. It prices the actual candidate's initial diameter and both signed endpoint polynomials. The verifier corrects interior inverse matrices by positive scalar factors when needed to prove all time edges by the uniform affine transfer. The local degree-thirteen tests above give a separate option if that transfer does not certify an initial trial. An independent full spatial and temporal spectrum still requires its own covering proof.
