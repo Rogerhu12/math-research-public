@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2514（Uniform congruence mixing for Heegner derivative sums on closed isogeny walks and a bound on the remaining ramified classes）**。非回溯 Heegner Witt 算子在新标记边空间两步范数 $\le\ell^{-1/10}$。R2510 的完整 $p^a$ 单位范数、确切阶及饱和模同时可令额外分歧素数数目绝对有界。即使并入全部二阶类，剩余指数仍达判别式的 $1/2-\epsilon$ 次幂。[完整证明](results/R2514-uniform-congruence-mixing-for-heegner-derivative-sums-on-closed-isogeny-walks-and-a-bound-on-the-remaining-ramified-classes.md)。
+
 - **R2513（A fixed tame level Katz measure separating every integer and every complete inert Hilbert reading）**。四元调和延拓给固定驯水平的 Katz 测度，可分离每个整数 $n$，不只模 $p$。第 $k$ 项权坐标 $v$ 满足 $n=v+pqk/(4av)$。合并全部旧奇特征，测度非零等价于至少一个极大惰性域完整 Hilbert 读数非零。可任深分球而 $q+1$ 仍仅需原精度。[完整证明](results/R2513-a-fixed-tame-level-katz-measure-separating-every-integer-and-every-complete-inert-hilbert-reading.md)。
 
 - **R2512（The full integral two-place compatibility index and the third-moment threshold for the original usual primary）**。两处真点与紧 Selmer 同时实现的整指数在每槽各深有精确几何分布。所有 $p>Y$ 的紧兼容商阶在实际极限分布的三阶矩无穷恰当至少一处原通常主部有限，否则三阶矩为 $1+O(1/Y)$。[完整证明](results/R2512-the-full-integral-two-place-compatibility-index-and-the-third-moment-threshold-for-the-original-usual-primary.md)。
