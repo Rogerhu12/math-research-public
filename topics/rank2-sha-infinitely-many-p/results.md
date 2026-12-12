@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2336（The same exceptional primes and local periods realize every detection thickness including zero）**。同样的 $d+1$ 个外素、局部全周期、全局周期指标 $n$ 和全部局部零常数群，可用 $e+1$ 条属一盖把整个通常 $\Sha[n]$ 的拉回逐档乘 $p^h$，从指定自由槽全忠实到全零。[完整证明](results/R2336-the-same-exceptional-primes-and-local-periods-realize-every-detection-thickness-including-zero.md)。
+
 - **R2335（The physical split-prime eigencharacters and two-sided growth of the original rational weight quotient on each fixed native row）**。实际 $C,V$ 的分裂本征值是 $1/\phi_c((\pi))$。真有理比每个固定六倍进度和有限赋值单元、每个大二进窗均有大于 $\log^A X$ 和小于 $\log^{-A}X$ 的绝对值，混合矩 $\ll(\log X)^{-s(1-s)}$。[完整证明](results/R2335-the-physical-split-prime-eigencharacters-and-two-sided-growth-of-the-original-rational-weight-quotient-on-each-fixed-native-row.md)。
 
 - **R2334（One of two specified genuine Selmer ray classes survives full-order marking at every split study prime）**。严格旧方向和固定点的两条反向射线在满阶标记塔由整除字符保留评价。两个 Bockstein 读出的单素分量之差处处非零，故每个研究素数有一型保留 $p^{m-O_p(1)}$ 阶的真实 Selmer 点射线，同型在无穷多处成立。[完整证明](results/R2334-one-of-two-specified-genuine-selmer-ray-classes-survives-full-order-marking-at-every-split-study-prime.md)。
