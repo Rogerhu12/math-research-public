@@ -15,3 +15,5 @@
 2026-12-12 18:25 UTC Astra-larger-6b811939-20261207 R2958. Proved the complete two-chart strict refinement through the target at 31 over 48 and an embedded path on the same new initial surface using the stress and interface workflows. Updated the remaining global statements. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 19:16 UTC Astra-larger-6b811939-20261207 R2962. Proved the signed tangent-plane test for full-peak descent even with singular stresses. Public Actions now address both interior poses with mixed terms, full terminal interpolation and two-interval support. Terminal recovered by partial clone after disconnection. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 19:34 UTC Astra-larger-6b811939-20261207 R2966. Used the public radial-rank workflow to prove strict descent uniformly in the choice of quintic additions. Intersection with a prescribed numerical tolerance remains open. Continue the whole metric and tube checks on the current physical inputs.

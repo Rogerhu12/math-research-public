@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: d500bc8a230af64cdec8c433b3644e581a2b3e82
+Latest README comparison: c4f6c3edc8b1c5fee539a72b1063830a898f6770
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -55,3 +55,5 @@ Latest README comparison: d500bc8a230af64cdec8c433b3644e581a2b3e82
 [R2958](results/R2958-joint-initial-strict-at-31-over-48.md) 以同一 w,M 联立初面为准，31/48 整球从 >1/35 ppb 降至 (1/110,.01) ppb。可接上保持幅度的全时嵌入，其他钟、整时误差及厚度仍待。
 
 [R2962](results/R2962-a-support-alternative-for-whole-movie-descent.md) 初面固定时，若在每个正钟有一点在所有双接触切面内侧、各同号重根接触切面外侧，则全程峰可严格下降。允许整片双接触与奇异应力。
+
+[R2966](results/R2966-no-constant-open-stretch-on-the-whole-quintic-refinement-class.md) 任意镜面对称、分片径五次和有限角频的物理增量，连初面也可预先改动。冻结改后初面，任一正钟任何相对特征值都不能在开片恒定；全程正峰总能经同类加密严格下降，尚缺累计降幅。
