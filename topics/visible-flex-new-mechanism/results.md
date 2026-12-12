@@ -334,6 +334,7 @@
 
 - [第五球完整仿射末态及逐材共形因子的下界](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#完整仿射补帽的实际末态与逐材共形余量)。真实建设场谱 .595460294、焦比1.08256953。两端自由仿射并可逐材共形伸缩时，36列有理输入箱的谱误差仍大于 .005900985。
 - [第五球实际软帽和初度量共同改变](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#第五球的非仿射位置和真正改变的初度量)。五分之一步的独谱 .580030、焦1.10736；半步独谱 .560946、焦1.21234。
+- [两类法足与两主率分开修正后的第五球](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#初度量冻结后同时改善两主率两类法弦和完整谱)。同一新初形上半步四项均下降，独谱 .577594355、焦1.08563849。
 
 [十阶闭球四次物形与材图修正](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#signed-material-motion-and-the-unmarked-gap-on-the-four-step-sphere)在同一末相严得双标>2.13495863/2.61463232、去标>.19923633；全时独立焦搜索.993609，初径<7.10337419。[原联合六次终球的横跨材剪](results/R940-the-oriented-tangent-differential-of-a-prescribed-material-normal-has-a-regular-reconstruction-and-a-finite-winding-test-across-parabolic-folds.md#a-certified-material-passage-on-the-joint-terminal-sphere)保指定标点，显式可积幅<.198598546；同环有向下限>.08009628。
 
