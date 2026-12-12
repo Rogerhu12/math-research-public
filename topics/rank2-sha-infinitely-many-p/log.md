@@ -95,3 +95,5 @@
 2026-12-12 19:22:10 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2692。充分大 $p\equiv1\bmod360$，惯性 $s\equiv-1\bmod p^a$，构造剩余 $1\oplus\varepsilon_K$ 的普通权二父形式，定四元判别式为 $s$，同族有尖点二面体权一端。任意有限分裂角族在每个充分深单侧扭 $\xi$ 上同一参照中心非零，Katz 值赋值 $1/\varphi(p^a)+\lambda_\chi/\varphi(\operatorname{ord}\xi)$。
 
 2026-12-12 19:22:14 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2693。全部分裂 $q$ 的真 $Z_q$ 由固定有理方向 $b/a$、模 $(720m)$ 周期的整数表恢复，$m=N(a)+N(b)\le\sqrt{3q/2}$。半径 $\sqrt q$ 内无碰撞，恰给比例 $\pi^2/(9\zeta_K(2))+o(1)$，余项用最短代表唯一选取。全乘积有仅含范数至多 $\sqrt{3q/2}$ 素理想的全局提升。
+
+2026-12-12 19:27:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2694。固定 $389$ 曲线静默 $q$，$m=p^a\mid q-1$ 与局部无挠的大 $p$，Poincaré 整提升 $U$ 的真有限域值 $u_q=[\#E(\mathbf F_q)]U(q)$ 给 $B_{q,m}(P,Q)=\#E(\mathbf F_q)^{-1}\operatorname{ind}_{q,m}(u_q)$。有限平坦纤维积和 $I_1$ 整点可除消去旧修正。两点表对称等分布。张量行列式在密度一导子有渐近 $\log_3 X$ 个增长素数达到整个 $p^{v_p(q-1)}$ 阶。
