@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-uniform-small-order-count-for-every-supersingular-fibre-at-thirteen**](results/R2119-a-uniform-small-order-count-for-every-supersingular-fibre-at-thirteen.md) 已证明。在 (X,2X] 中存在任一超奇异曲线使十四条直线轨道乘积的联合阶 ≤B 的素数只有 O(B³/log X) 个。每个阶 m 对应一个对数大小 O(m²) 的非零整数。故密度一的 p 上实际 13 新负号自由模数 ≥p^{1/3−o(1)}。
+
 - [**R2119-rational-cuspidal-torsion-on-the-thirteen-new-quotient**](results/R2119-rational-cuspidal-torsion-on-the-thirteen-new-quotient.md) 已证明。13 新商有阶为 p(p−1)/2 的素于六部分的有理循环扭点群，由尖点差的像生成。其提升在 13 处分支群上恰好同构到该部分。好 Hecke 按次数作用，w₁₃ 为负。用两个退化拉回之差及严格半稳定模型计算。
 
 - [**R2119-uniform-old-system-loss-for-the-actual-moving-auxiliary-prime**](results/R2119-uniform-old-system-loss-for-the-actual-moving-auxiliary-prime.md) 已证明。原 r≥13 射影满时，以几何好约化上所有直线 Frobenius 轨道乘积生成群的阶 N 为输入，实际自由负号的精确 rp² 级支撑有 Eisenstein 商 Z/n，n|(p−1)/2 且 N|48 num((r−1)/12) n。用 Mazur 素级指数及同步 Frobenius 近似去掉 p 旧分量。

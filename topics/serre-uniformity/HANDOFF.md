@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：75df10f5253e9e59be4d756795c7f495da07da50。
+最近读过 README 的提交：76c05e9466db962263b0f6ba941c60819eae6a37。
 
 ## 近期已证明
+
+- [**R2119-a-uniform-small-order-count-for-every-supersingular-fibre-at-thirteen**](results/R2119-a-uniform-small-order-count-for-every-supersingular-fibre-at-thirteen.md) 已证明。在 (X,2X] 中存在任一超奇异曲线使十四条直线轨道乘积的联合阶 ≤B 的素数只有 O(B³/log X) 个。每个阶 m 对应一个对数大小 O(m²) 的非零整数。故密度一的 p 上实际 13 新负号自由模数 ≥p^{1/3−o(1)}。
 
 - [**R2119-rational-cuspidal-torsion-on-the-thirteen-new-quotient**](results/R2119-rational-cuspidal-torsion-on-the-thirteen-new-quotient.md) 已证明。13 新商有阶为 p(p−1)/2 的素于六部分的有理循环扭点群，由尖点差的像生成。其提升在 13 处分支群上恰好同构到该部分。好 Hecke 按次数作用，w₁₃ 为负。用两个退化拉回之差及严格半稳定模型计算。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-growing-norm-order-on-the-actual-thirteen-new-negative-free-part**](results/R2119-growing-norm-order-on-the-actual-thirteen-new-negative-free-part.md) 已证明。局部尖点范数在两个旧退化像的全部 M 有理点上恒零。下降后再作负号差及扭点消除，原直线差在 13 新负号自由 Hecke 子模上仍有 T_q↦q+1 的 Z/n 商，n|(p−1)/2 且 n≫√log p。整旧像不损失任何因子。
 
-- [**R2119-trivial-integral-degeneracy-kernel-for-the-nonsplit-normalizer**](results/R2119-trivial-integral-degeneracy-kernel-for-the-nonsplit-normalizer.md) 已证明。任意不同的素数 r 与 p>3，从 X_ns⁺(p) 的两张退化拉回之和给出 Jacobian 平方到 Y_r 的闭浸入，连 2、3 初等部分也无核。沿 r 处格树拼接有限特征，用 Serre 同余子群定理，再用抛物和椭圆稳定子消去整个同余商。
-
 ## 当前缺口和工作文件
 
-有理扭点与实际自由点的质地不同，需明确产生局部范数配对的是哪个有理扭点及哪个对偶 Kummer 类。
+计数不排除所有实际例外素数都处在稀疏集合中，必须推进无例外逐点约束。
 
-将实分圆范数商的循环代数写成尖点差上同调类，计算其在对偶新子簇上的限制。
+对可变满像辅助级建立任意高的逐点对数幂增长，并确定何时能同时选取这样的级。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
