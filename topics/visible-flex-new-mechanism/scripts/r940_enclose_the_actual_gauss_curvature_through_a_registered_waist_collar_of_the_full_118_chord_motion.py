@@ -214,12 +214,92 @@ def cylinder_certificate(cfg0,root,out,cfg,V,K,n,scale,old):
     print('ACTUAL CHANGED FLAT CYLINDER',json.dumps(report),flush=True)
     (out/'complete-literal-cylinder-and-compact-join.json').write_text(json.dumps(report,indent=2)+'\n')
 
+
+def reference_clock_bounds(cfg0,root,out,cfg,V,K,n,scale):
+    """Enclose the angular derivative and correlation of this one fixed full middle metric."""
+    nt=cfg0['quadrant'];degree=cfg0['angular_order']
+    cfg.update(L=A(str(cfg['length'])),C=A(str(cfg['perimeter_scale'])),k0=A(1),
+               top=max(2*cfg['modes']+1,4*cfg['seam_order'],2*n),
+               mesh=[A(str(k)) for k in cfg['knots']],h=src.pi/(4*nt))
+    # A common fixed world scale has no effect on either dimensionless price.
+    coeff=[src.bernstein(cfg,v[n:],K) for v in V]
+    angles=[src.angles(A(0),v[:n],cfg['top'],2*nt,degree,cfg['C'])[1] for v in V]
+    m=9
+    mix=A(str(cfg['fraction']))
+    weights=[mix/(2*m)*(A(1)/2 if i in (0,2*m) else 1)+(1-mix if i==m else 0) for i in range(2*m+1)]
+    assert len(V)==len(weights)
+    maxc=A(0);maxP=A(0);seen=0;remain=[];last=len(cfg['mesh'])-2
+    for j in range(nt):
+        pos=[(B*A0[j]).tolist() for B,A0 in zip(coeff,angles)]
+        for k,(lo,hi) in enumerate(zip(cfg['mesh'],cfg['mesh'][1:])):
+            fields=[]
+            for row in pos:
+                axes=[]
+                for axis in range(3):
+                    start=18*k+6*axis
+                    p=[Poly(x) for x in row[start:start+6]]
+                    U=src.grad(p,hi-lo)
+                    Va=[x.derivative()*(1/cfg['h']) for x in p]
+                    if k==last:
+                        Va=src.down(Va,hi-lo)
+                    dU=[x.derivative()*(1/cfg['h']) for x in U]
+                    dV=[x.derivative()*(1/cfg['h']) for x in Va]
+                    axes.append([U,Va,dU,dV])
+                fields.append(axes)
+            def assess(data,depth):
+                nonlocal maxc,maxP,seen
+                G=[A(0) for _ in range(6)]
+                for W,pose in zip(weights,data):
+                    U,Vv,dU,dV=[[src.hull(axis[bit]) for axis in pose] for bit in range(4)]
+                    t=[src.dot(U,U),src.dot(U,Vv),src.dot(Vv,Vv),2*src.dot(U,dU),
+                       src.dot(dU,Vv)+src.dot(U,dV),2*src.dot(Vv,dV)]
+                    for i,s in enumerate(t):G[i]+=W*s
+                a,b,c,ax,bx,cx=G
+                if a>0 and c>0:
+                    z=(a.lower()*c.lower()).sqrt()
+                    cor=(abs(b).upper()/z).upper()
+                    if cor<1:
+                        P=((max(abs(ax).upper()/a.lower(),abs(cx).upper()/c.lower())+abs(bx).upper()/z)/(1-cor)).upper()
+                        if cor<A(cfg0['reference_corr']) and P<A(cfg0['reference_log_slope']):
+                            maxc=max(maxc,cor);maxP=max(maxP,P);seen+=1
+                            return True
+                if depth>=cfg0['reference_radial_depth']:return False
+                children=[[[[[] for field in axis] for axis in pose] for pose in data] for branch in (0,1)]
+                for t,pose in enumerate(data):
+                    for i,axis in enumerate(pose):
+                        for b,band in enumerate(axis):
+                            left,right=src.split(band)
+                            children[0][t][i][b]=left;children[1][t][i][b]=right
+                return assess(children[0],depth+1) and assess(children[1],depth+1)
+            def cover(a,b,depth):
+                box=a.union(b)
+                projected=[[[[s(box) for s in row] for row in axis] for axis in pose] for pose in fields]
+                if assess(projected,0):return
+                if depth>=cfg0['reference_angular_depth']:
+                    remain.append([j,k,str(a),str(b)]);return
+                mid=(a+b)/2
+                cover(a,mid,depth+1);cover(mid,b,depth+1)
+            cover(A(-1),A(1),0)
+            if len(remain)>=cfg0['stop_after']:break
+        if len(remain)>=cfg0['stop_after']:break
+    good=not remain
+    report=dict(complete=good,positive_rectangles=seen,remaining=remain[:20],tested_angles=j+1)
+    if good:
+        D=A('.000813')*((1+maxc)/(1-maxc)).sqrt();eta=A('.001622158')
+        report.update(c=str(maxc),P=str(maxP),normalized_derivative=str(D),
+                      global_lower=str(((1-eta)*(-A('.000639')*maxP).exp()*(1-D)**2).lower()),
+                      global_upper=str(((1+eta)*(A('.000639')*maxP).exp()*(1+D)**2).upper()))
+    print('ACTUAL FULL REFERENCE FOR ONE COMMON CYLINDRICAL CLOCK',json.dumps(report),flush=True)
+    (out/'global-reference-prices-for-the-exact-cylindrical-clock.json').write_text(json.dumps(report,indent=2)+'\n')
+
 def main():
     cfg0=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(parents=True,exist_ok=True);ctx.prec=cfg0['precision']
     cfg=json.loads((root/'controls.json').read_text());spec=cfg['sources'][0]
     if hashlib.sha256((root/spec['input']).read_bytes()).hexdigest()!=spec['sha']:raise ValueError('changed original surface')
     raw=np.load(root/spec['input']);V,Ks,K,n=arc.controls(cfg,raw);src.waist_k=Ks;scale=src.exact(raw['x'][0]).exp()
     old=json.loads((root/'certified-118-interval-three-arc-correction.json').read_text())
+    if cfg0.get('reference_clock'):
+        return reference_clock_bounds(cfg0,root,out,cfg,V,K,n,scale)
     if cfg0.get('literal_cylinder'):
         return cylinder_certificate(cfg0,root,out,cfg,V,K,n,scale,old)
     bound=A(old['absolute_log_scale_bound']).upper();r=A(old['reach_lower']).lower()
