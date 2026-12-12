@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-unconditional-in-the-inert-level-nearly-quadratic-singular-multiplicity",
+  "summary": "去掉三幂大小和 p+1 分解的全部限制。在 K=Q(√−3) 的两种实际配对且去 6p 全为三次局部因子的条件下，每个充分大惰性 p 的实际导子必须击中至少 p² exp(−C log₂p log₃p) 个带标号的复系统，仅计主系列指数 ≤exp((log₂p)²)。这里 log_j 是迭代对数。没有预设可逆性或奇异素数数目。",
+  "gap": "尚须从实际分歧与共同角条件排除如此多的奇异系统，并处理不匹配的低层、非三次余因子和变化 Cartan 域。",
+  "more": "对每个 p 估计单个 q 同时击中的系统数，利用大像独立性，在无任何例外层下得到必须出现的低密度因子或很多不同素因子。",
+  "msg": "force nearly quadratic singular multiplicity without any inert-level exceptions"
+ }
+]
