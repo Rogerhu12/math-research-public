@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2374（The center and the degree of the normal closure of small divided points recover the subgroup of usual classes）**。固定底域 $F_0=K^{ab}$ 添加全部旧点的全部除点。实际独立小纤维点再取除点的合成域相对次数恰为 $(\prod n_i)|\langle z_i\rangle|$，正规闭包的中心与所选通常类子群对偶。全层次数除去纤维次数读出整个 $\Sha[p^m]$ 的阶。[完整证明](results/R2374-the-center-and-the-degree-of-the-normal-closure-of-small-divided-points-recover-the-subgroup-of-usual-classes.md)。
+
 - **R2373（Critical Hankel rigidity and a boundary energy obstruction for the compatible rotation equation）**。代数坐标有固定公分母的源若满足 $\sum_{j\le m}j|[z^{6j}]A|^2=o(m)$，则 $A/U$ 有理。相容旋转方程仍可令各源分别仅一个代数系数有分母，且除有限源外首项整。将有限回缩推广至亚纯截面，证明这些解的总加权边界能量不为 $o(m)$，尤其不可能在单位圆上总平方可和。[完整证明](results/R2373-critical-hankel-rigidity-and-a-boundary-energy-obstruction-for-the-compatible-rotation-equation.md)。
 
 - **R2372（The minimum-discriminant affine CM field tree has exactly $p$ to the usual corank infinitely prolongable children）**。固定单侧线性商的满仿射域有精确判别式下界。所有取等者组成域树，旧点父节点的无穷续枝数为 $p^s$，$s$ 为原通常余秩。某一有限深度可续子枝数低于 $p^2$ 即证明主部有限。[完整证明](results/R2372-the-minimum-discriminant-affine-cm-field-tree-has-exactly-p-to-the-usual-corank-infinitely-prolongable-children.md)。
