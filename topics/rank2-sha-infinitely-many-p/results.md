@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2292（A quartic dichotomy inside the derived group of the actual unramified tower）**。光滑锥上四次关系若为零，全部 $p+1$ 原轴各有真四阶差分四次类域。若非零，实际类四未分歧域度 $p^{15}$，第二导群恰一条四次标记，原平方二维类域在 $Y$ 上有非交换 Heisenberg 提升。另给低次关系反例说明仅亚交换上界不足。[完整证明](results/R2292-a-quartic-dichotomy-inside-the-derived-group-of-the-actual-unramified-tower.md)。
+
 - **R2291（Both reflection groups and the sharp minima at every coefficient precision in all full cyclic fields）**。三对角循环反射域中，正号通常群约化部分各对长度恰 $a_i+\min(m,s_{i-1})$，负扭为 $\min(m,s_i)$ 再加 $\delta$ 个 $m$。在所有全谱循环域和任意系数精度上，这两组同时取截断长度最小值。给出正号约化部分的限制及余限制映射。[完整证明](results/R2291-both-reflection-groups-and-the-sharp-minima-at-every-coefficient-precision-in-all-full-cyclic-fields.md)。
 
 - **R2290（An iterated-logarithmic height gain on fixed windows of the genuine theta ratios）**。原正权相邻比除 $O_\varepsilon(X^\varepsilon)$ 个外有高度至少 $c_\varepsilon 2^{\log^*X/8}\log X$。用普通去 Euler 的批次回复给满秩有理见证，固定惯性扩盘给一致零点界。即使删去固定有限好素集，分子与分母分别在比例区间贡献 $\gg X\log X\cdot 2^{\log^*X/8}$。[完整证明](results/R2290-an-iterated-logarithmic-height-gain-on-fixed-windows-of-the-genuine-theta-ratios.md)。
