@@ -88,3 +88,20 @@ The denominator is nonzero. The two-sheet area formula gives exactly zero change
       (J_\pm+QJ_{N,\pm})^\top(J_\pm+QJ_{N,\pm}).
 \]
 On the positive sheet \(R_+\) is definite. In Gauss coordinates the linear change is \(R_+Q+QR_+\); in an eigenbasis its three component multipliers are \(2r_1,r_1+r_2,2r_2\), all nonzero. Hence every sufficiently small prescribed positive-sheet first form at the center is attained exactly by the inverse function theorem. This simultaneously fixes the change on the other sheet. Scaling toward zero preserves the previously established strict patch margins. Matching a common tensor across all material points and times requires more than this local control.
+
+### Independent physical jets at the two actual feet
+
+Write the separate support perturbations as \(h_+=s+d\) and \(h_-=s-d\) on the same normal disk. Put \(Q_h=\nabla^2h+hI\), \(w=\operatorname{tr}(R_+-R_-)\), and \(v=\operatorname{tr}(R_++R_-)\). The complete integral changes, with the stated outward convention, are
+\[
+ \Delta M=2\int d\,d\sigma,\qquad
+ \Delta A=\int(sw+dv)\,d\sigma+2\int\operatorname{cof}(Q_s):Q_d\,d\sigma.
+\]
+The cross term follows by expanding the two determinants. These equalities hold at finite amplitude as long as the two branches retain their orientations.
+
+Take three mutually disjoint open subdisks in the certified region. The first contains the central normal. The other two provide corrections. In the first, select compact cutoffs of quadratic functions for \(s,d\) so that their zero and first jets vanish and \(Q_{s+d}(n_0)\), \(Q_{s-d}(n_0)\) are any two prescribed small symmetric matrices. Add a multiple of a fixed nonnegative bump in the second subdisk to \(d\) to make its integral zero. In the third subdisk take a nonnegative bump \(\psi\) with \(\int\psi w\,d\sigma\ne0\), as guaranteed by either certified weight interval. The entire corrected \(d\) vanishes there. Adding
+\[
+              -\frac{\Delta A(s,d)}{\int\psi w\,d\sigma}\,\psi
+\]
+to \(s\) restores the area exactly and leaves the other terms fixed. All corrections tend to zero in every required norm with the two prescribed matrices. Consequently the hull, signed material Gauss measure and total mean curvature remain fixed, while the two centers have independent prescribed changes of their Gauss-coordinate signed-radius matrices. Their positions and normals remain fixed.
+
+On either sheet the linearization of \(R\mapsto R^2\) is invertible precisely when its two eigenvalues and their sum are nonzero. This always holds on the positive branch. On a negative branch it holds away from zero mean curvature. Under these hypotheses the two entire first forms at the central material points are independently prescribable near their original values. A common support on both sheets is the special case \(d=0\). Exact integral control at finitely many points can likewise use fixed correction disks away from these points; it does not supply the tensor field between them.
