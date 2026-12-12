@@ -1,4 +1,4 @@
-name: Test smooth signed material weights on the two verified physical B poses at 697 and 703125
+name: Find signed time polynomials through all thirteen verified positions using their true common metric
 on:
   push:
     branches: [larger-6b811939-spatial-four-fans-1661]
@@ -1044,105 +1044,122 @@ jobs:
           def gvec(A,B):
               m=A@np.swapaxes(B,-1,-2)
               return np.stack((m[...,0,0],(m[...,0,1]+m[...,1,0])/np.sqrt(2.),m[...,1,1]),axis=-1)
-          def scalar_product(s,t):
-              return prod(s,t[:,:,:,None])[:,:,:,0]
+          def lob(k):
+              u=np.sin(.5*np.pi*np.arange(k+1)/k)**2
+              u[0]=0.;u[-1]=1.
+              return u
           
-          def invariants(I):
-              return np.stack([scalar_product(I[:,:,:,h],I[:,:,:,h])/3. for h in range(3)],axis=-1)
+          def weights(ts,ia,u,ids):
+              x=(ts[ids]-ts[ia])/(ts[ia+1]-ts[ia])
+              hit=np.flatnonzero(abs(x-u)<2.e-15)
+              c=np.zeros(len(ts))
+              if len(hit):c[ids[hit[0]]]=1.;return c
+              for k,j in enumerate(ids):
+                  v=np.arange(len(x))!=k
+                  c[j]=np.prod((u-x[v])/(x[k]-x[v]))
+              c[ia]+=1.-sum(c)
+              return c
           
-          def pick_centers(Z,residual,n):
-              v=Z[:,:,0].reshape(-1,3)
-              w=pk(residual).reshape(-1);w=w/(np.max(w)+1.e-100)
-              ids=[int(np.argmax(w))];d=np.full(len(v),np.inf)
-              for j in range(n-1):
-                  d=np.minimum(d,np.sum((v-v[ids[-1]])**2,axis=1))
-                  ids.append(int(np.argmax(d*(.32+.68*w))))
-              return v[ids]
+          def options(ts,ia):
+              out=[('moving',[ia,ia+1])]
+              center=(ts[ia]+ts[ia+1])/2
+              other=sorted(set(range(len(ts)))-{ia,ia+1},key=lambda i:abs(ts[i]-center))
+              for degree in (1,2,3,4,6,8):
+                  ids=sorted([ia,ia+1]+other[:degree-1])
+                  if max(abs(weights(ts,ia,u,ids)).sum() for u in lob(40))>24.:continue
+                  for mode in ('moving','whole'):
+                      if (mode,ids) not in out:out.append((mode,ids))
+              return out
           
-          def scalar_weights(Z,centers):
-              one=np.zeros(Z.shape[:-1]);one[:,:,0]=1.
-              yield one
-              for h in range(3):yield Z[:,:,:,h]
-              for c,width in centers:
-                  d=Z.copy();d[:,:,0]-=c
-                  q=sum(scalar_product(d[:,:,:,h],d[:,:,:,h]) for h in range(3))*(-.5/width**2)
-                  s=np.exp(q[:,:,0])
-                  B=s[:,:,None]*q
-                  B[:,:,0]=s
-                  for k,(a,b) in enumerate([(1,1),(1,2),(2,2)],3):B[:,:,k]+=s*q[:,:,a]*q[:,:,b]
-                  yield B
+          def frozen_arc(H,old,base,poses,ts,need_full):
+              I=old(0.)
+              cvt=(lambda P:P) if need_full else (lambda P:whiten(H,P[:,:,1:3]).reshape(-1,2,3))
+              Vs=[];Bs=[]
+              for t in ts:
+                  p=I if t==0. else old(t)+H.real(poses[t],True)
+                  Vs.append(cvt(p));Bs.append(cvt(base(t)))
+              return cvt(I),np.array(Vs),np.array(Bs),lambda t:cvt(base(t))
           
-          def prepare(H,f,lower,poses,stamps,part):
-              I=f(0.)
-              def body(t):return lower(t) if part==0 else H.O.baseline(t)
-              def corr(t):return (f(t)-body(t))+H.real(poses[t],True)
-              D=[corr(t) for t in stamps];Da,Db=D[:2]
-              fields=[Da,Db-Da]
-              for t,C in zip(stamps[2:],D[2:]):
-                  v=(t-stamps[0])/(stamps[1]-stamps[0])
-                  fields.append(C-((1.-v)*Da+v*Db))
-              def base(u):
-                  if u==0:return f(stamps[0])+H.real(poses[stamps[0]],True)
-                  if u==1:return f(stamps[1])+H.real(poses[stamps[1]],True)
-                  return body(stamps[0]+u*(stamps[1]-stamps[0]))+(1.-u)*Da+u*Db
-              return I,invariants(I),fields,base
+          def localpack(fixed,ts,ia,K=8):
+              I,V,B,base=fixed;a,b=ts[ia:ia+2]
+              Bn=np.array([B[ia] if j==0 else B[ia+1] if j==K else base(a+(b-a)*u)
+                  for j,u in enumerate(lob(K))])
+              def evaluate(u,opts):
+                  if u<=0.:return np.repeat(V[ia:ia+1],len(opts),axis=0)
+                  if u>=1.:return np.repeat(V[ia+1:ia+2],len(opts),axis=0)
+                  center=B[ia]+np.tensordot(card(K,u),Bn-B[ia],axes=1)
+                  out=[]
+                  for mode,ids in opts:
+                      w=weights(ts,ia,u,ids)
+                      if mode=='whole':v=V[ia]+np.tensordot(w,V-V[ia],axes=1)
+                      else:v=center+np.tensordot(w,V-B,axes=1)
+                      out.append(v)
+                  return np.array(out)
+              return evaluate
           
-          def solve_weights(H,I,Y,D,coarse):
-              T=whiten(H,Y[:,:,1:3]).reshape(-1,2,3)
-              r0=(H.O.residual(Y)-H.O.residual(I)).reshape(-1,3)
-              nc=len(D);allc=np.zeros(nc);track=[];coarsefit=None
-              def val(r):
-                  v=pk(r)*1.e9
-                  return float(v.max()),float(np.sqrt(np.mean(v*v)))
-              for subset in (coarse,np.arange(nc)):
-                  A=D[subset];naa=len(A)
-                  c=allc[subset].copy()
-                  for order in (2.,3.,4.,6.,10.,16.,24.):
-                      d=np.einsum('i,inlh->nlh',c,A,optimize=True)
-                      U=T+d;r=r0+2*gvec(T,d)+gvec(d,d)
-                      J=np.stack([2*gvec(U,E) for E in A],axis=-1)*1.e9
-                      raw=pk(r)
-                      ww=(.12+.88*(raw/(raw.max()+1.e-100))**2)**min(5.,(order-2)/3.)
-                      # Preserve weak contacts during the weight exchange.
-                      J=J.reshape(-1,naa);weights=np.repeat(ww,3)
-                      n=np.maximum(np.sqrt(np.mean(J**2,axis=0)),1.e-21)
-                      J=J/n
-                      N=J.T@(weights[:,None]*J);g=J.T@(weights*r.ravel()*1.e9)
-                      try:z=np.linalg.solve(N+(1.e-10*np.trace(N)/naa+1.e-15)*np.eye(naa),-g)/n
+          def signed_fields(Y,u):
+              D=Y[1:]-Y[0]
+              return Y[0],np.concatenate((D,(2*u-1.)*D))
+          
+          def optimize_movie(I,ev,opts):
+              ts=lob(13)[1:-1]
+              lists=[signed_fields(ev(u,opts),u) for u in ts]
+              P=np.concatenate([r for r,d in lists])
+              A=np.concatenate([d for r,d in lists],axis=1)
+              T=np.tile(I,(len(ts),1,1));r0=gvec(P-T,P+T)
+              count=len(A);z=np.zeros(count);out=[]
+              def residual(z):
+                  v=np.einsum('i,inlh->nlh',z,A,optimize=True)
+                  return r0+2*gvec(P,v)+gvec(v,v),v
+              for n in (count//2,count):
+                  for order in (2.,3.,5.,9.,14.,22.,30.):
+                      r,v=residual(z);price=pk(r);top=price.max()+1.e-100
+                      wt=(.025+.975*(price/top)**2)**min((order-2)/3.,5.)
+                      J=np.stack([2*gvec(P+v,d) for d in A[:n]],axis=-1).reshape(-1,n)*1.e9
+                      sc=np.maximum(1.e-20,np.linalg.norm(J,axis=0)/np.sqrt(len(J)))
+                      J/=sc
+                      w=np.repeat(wt,3);N=J.T@(w[:,None]*J)
+                      rhs=-(J.T@(w*r.ravel()*1.e9))
+                      try:step=np.linalg.solve(N+(1.e-14+3.e-13*N.trace()/n)*np.eye(n),rhs)/sc
                       except np.linalg.LinAlgError:break
-                      V=np.einsum('i,inlh->nlh',z,A,optimize=True);line=2*gvec(U,V);quad=gvec(V,V)
-                      oldmax=float(np.max(raw))
-                      def score(h):
-                          q=pk(r+h*line+h*h*quad)/(oldmax+1.e-100)
-                          return float(np.mean(q**order)**(1./order))
-                      h=min([0.,.125,.25,.5,.75,1.],key=score);c+=h*z
-                  allc[subset]=c
-                  if coarsefit is None:coarsefit=allc.copy()
-                  d=np.einsum('i,inlh->nlh',c,A,optimize=True);track.append(val(r0+2*gvec(T,d)+gvec(d,d)))
-              return allc,coarsefit,[val(r0)]+track
+                      hlist=[0.,.0625,.125,.25,.5,.75,1.]
+                      if abs(step).sum()>12.:step*=12./abs(step).sum()
+                      dv=np.einsum('i,inlh->nlh',step,A[:n],optimize=True)
+                      g=2*gvec(P+v,dv);q=gvec(dv,dv)
+                      feasible=[h for h in hlist if np.linalg.norm(z[:n]+h*step,1)<=12.+1.e-12]
+                      h=min(feasible,key=lambda v:float(np.mean((pk(r+v*g+v*v*q)/top)**order))**(1/order))
+                      z[:n]+=h*step
+                  out.append(z.copy())
+              return out
           
-          def reconstruct(base,Z,fields,centers,coef):
-              n=len(fields);nW=len(coef)//n
-              K=np.zeros((n,*Z.shape[:-1]))
-              C=np.reshape(coef,(nW,n))
-              for row,s in zip(C,scalar_weights(Z,centers)):K+=row[:,None,None,None]*s
-              return base+sum(prod(k,d) for k,d in zip(K,fields))
+          def sampled_price(I,ev,opts,C,n=88):
+              K=9;count=len(opts);levels=np.zeros(count+len(C));arg=np.zeros_like(levels)
+              for u in lob(n):
+                  Y=ev(u,opts)
+                  P,A=signed_fields(Y,u)
+                  for j,s in enumerate(list(Y)+[P+np.tensordot(c,A,axes=1) for c in C]):
+                      peak=pk(gvec(s-I,s+I)).max()*1.e9
+                      if peak>levels[j]:levels[j]=peak;arg[j]=u
+              # This secant factor acts on the exact time polynomial at each spatial test label.
+              return levels,levels/np.cos(K*np.pi/n),arg
           
-          def train(H,f,lower,poses,stamps,part,us):
-              I,Z,S,B=prepare(H,f,lower,poses,stamps,part)
-              R=H.O.residual(B(.5))-H.O.residual(I)
-              a=pick_centers(Z,R,12);b=pick_centers(Z,R,26)
-              centers=[(c,.24) for c in a]+[(c,.103) for c in b]
-              D=np.array([whiten(H,prod(s,d)[:,:,1:3]).reshape(-1,2,3) for s in scalar_weights(Z,centers) for d in S])
-              coef=[];constant=[];scores=[]
-              for j,u in enumerate(us):
-                  Y=B(u)
-                  if j in (0,len(us)-1):
-                      c=np.zeros(len(D));co=c.copy();v=float(pk(H.O.residual(Y)-H.O.residual(I)).max()*1.e9);hist=[[v,0.]]*3
-                  else:c,co,hist=solve_weights(H,I,Y,D,np.arange(len(S)))
-                  coef.append(c);constant.append(co);scores.append(hist)
-                  print('SIGNED_MATERIAL_CLOCK',part,float(u),hist,'coefficient_max',float(abs(c).max()),flush=True)
-              return np.array(coef),np.array(constant),centers,scores
+          def net(m,n,q,phase):
+              def p(k,s):
+                  x=(np.arange(k)+s)/k
+                  return np.unique(np.r_[0.,x,1.])
+              return p(m,phase)*X,p(n,1.-phase),p(q,phase)*np.pi/2
+          
+          def graded_grid(fixed,ts,ia,opt,idx,z,H,K=9):
+              ev=localpack(fixed,ts,ia)
+              out=[];maxk=0.
+              for u in lob(K):
+                  raw=ev(u,opt)
+                  P,A=signed_fields(raw,u)
+                  Y=raw[idx] if idx<len(opt) else P+np.tensordot(z,A,axes=1)
+                  maxk=max(maxk,fullk(H,Y,None)[0])
+                  out.append(Y)
+              return entire(H,out,fixed[0],K),maxk
+          
           def run(part):
               global xnew,ynew,peak,pLevel
               pLevel=2
@@ -1190,53 +1207,56 @@ jobs:
                           poses[float(t)]=z.copy()
               assert len(poses)==13
           
-              stamps=[a,b,.622,.735,.776,.51953125]
-              us=.5-.5*np.cos(np.pi*np.arange(9)/8);us[0]=0.;us[-1]=1.
+          
+              ts=np.array([0.]+sorted(poses))
+              parts=[[5,6,8,10,12,0,2],[4,7,9,11,3,1]]
               global new_grid
-              native=new_grid
+              orig=new_grid
               def get(grid):
                   global new_grid
                   new_grid=lambda *args:grid
                   try:return problem(4,.5)
-                  finally:new_grid=native
-              grid=(np.linspace(0.,X,85),np.linspace(0.,1.,59),np.linspace(0.,np.pi/2,49))
-              H,f,lower=get(grid)
-              C,constant,centers,trainlog=train(H,f,lower,poses,stamps,part,us)
-              np.savez_compressed('coupled-state.npz',coef=C,constant=constant,centers=np.array([list(c)+[h] for c,h in centers]),us=us,stamps=stamps,part=part)
-              del H,f,lower
-              report=dict(body=['three-layer','R2151'][part],times=stamps,train=trainlog,hold=[],metric='R2698 common initial W[1]')
-              Path('coupled-report.json').write_text(json.dumps(report)+'\n')
-              for p,phase in [(2,.377),(5,.831)]:
-                  peak=-1.;xx,yy,q=native(*cfg,p,phase)
-                  bounds=np.zeros((3,2,3));K=np.zeros(3);dev=np.zeros((3,6));maxloc=[]
-                  for h,(rx,ry) in enumerate(zip(np.array_split(xx[1:],32),np.array_split(yy[1:],32))):
-                      grid=np.r_[0.,rx],np.r_[0.,ry],q
-                      H,f,lower=get(grid)
-                      I,Z,fields,B=prepare(H,f,lower,poses,stamps,part)
-                      Y=[B(u) for u in us]
-                      for mode in range(3):
-                          if mode==0:snap=Y
-                          else:
-                              coef=C if mode==2 else constant
-                              snap=[reconstruct(y,Z,fields,centers,c) for y,c in zip(Y,coef)]
-                          for j,o in enumerate((4,8)):
-                              ro=entire(H,snap[::8//o],I,o)
-                              if ro[0]>bounds[mode,j,0]:
-                                  bounds[mode,j]=ro
-                          for j,s in enumerate(snap):
-                              K[mode]=max(K[mode],fullk(H,s,None)[0])
-                              dev[mode]=np.maximum(dev[mode],np.linalg.norm(s-Y[j],axis=-1).max(axis=(0,1)))
-                          if mode==2:
-                              Ymid=snap[4];i,j=np.unravel_index(pk(H.O.residual(Ymid)-H.O.residual(I)).argmax(),Ymid.shape[:2])
-                              maxloc.append([float(pk(H.O.residual(Ymid)-H.O.residual(I))[i,j]*1e9),int(i>=len(grid[0])),np.r_[grid[0],grid[1]][i],q[j]])
-                          del snap
-                      del H,f,lower,Y,fields,B
-                      if h%4==3:print('SIGNED_MATERIAL_HOLD',p,h,bounds.tolist(),K.tolist(),flush=True)
-                  entry=dict(p=p,phase=phase,degree4_8= bounds.tolist(),nodal_curvature=K.tolist(),nodal_change=dev.tolist(),middle_physical_worst=max(maxloc))
-                  report['hold'].append(entry)
-                  Path('coupled-report.json').write_text(json.dumps(report)+'\n')
-                  print('TRUE_SPACE_VARYING_SIGNED_INTERPOLATION',part,entry,flush=True)
-              print('SIGNED_SPATIAL_HASH',hashlib.sha256(Path('coupled-state.npz').read_bytes()).hexdigest(),hashlib.sha256(Path('coupled-report.json').read_bytes()).hexdigest(),flush=True)
+                  finally:new_grid=orig
+              rows={};Crows={};saves={};optsall={}
+              H,old,f=get(net(34,24,27,.371))
+              fixed=frozen_arc(H,old,f,poses,ts,False)
+              for i in parts[part]:
+                  opts=options(ts,i);optsall[i]=opts;ev=localpack(fixed,ts,i);C=optimize_movie(fixed[0],ev,opts)
+                  x,y,t=sampled_price(fixed[0],ev,opts,C)
+                  Crows[i]=C;saves['C%d'%i]=np.array(C)
+                  rows[i]=dict(a=ts[i],b=ts[i+1],options=opts,train_peak=x.tolist(),train_time_bound=y.tolist(),train_arg=t.tolist())
+                  print('ALL_PHYSICAL_ARCS_TRAIN',i,rows[i],flush=True)
+                  np.savez_compressed('coupled-state.npz',ts=ts,**saves)
+                  Path('coupled-report.json').write_text(json.dumps(rows)+'\n')
+              del H,old,f,fixed,ev
+              H,old,f=get(net(69,49,55,.823))
+              fixed=frozen_arc(H,old,f,poses,ts,False)
+              promising=[]
+              for i in parts[part]:
+                  opts=optsall[i];C=Crows[i];ev=localpack(fixed,ts,i)
+                  x,y,t=sampled_price(fixed[0],ev,opts,C)
+                  idx=int(y.argmin())
+                  rows[i].update(held_peak=x.tolist(),held_time_bound=y.tolist(),held_arg=t.tolist(),best=idx)
+                  if y[idx]<.018:promising.append((float(y[idx]),i))
+                  print('ALL_PHYSICAL_ARCS_INDEPENDENT',i,rows[i]['a'],rows[i]['b'],'best',idx,'price_ppb',float(y[idx]),'original',float(y[0]),'whole',float(y[1]),flush=True)
+                  Path('coupled-report.json').write_text(json.dumps(rows)+'\n')
+              del H,old,f,fixed,ev
+              if promising:
+                  _,i=min(promising);opts=optsall[i];idx=rows[i]['best']
+                  z=Crows[i][idx-len(opts)] if idx>=len(opts) else None
+                  for p,phase in [(2,.397),(5,.811)]:
+                      peak=-1.;xx,yy,q=orig(*cfg,p,phase);bound=np.zeros(3);km=0.
+                      for bx,by in zip(np.array_split(xx[1:],40),np.array_split(yy[1:],40)):
+                          H,old,f=get((np.r_[0.,bx],np.r_[0.,by],q))
+                          fixed=frozen_arc(H,old,f,poses,ts,True)
+                          val,curv=graded_grid(fixed,ts,i,opts,idx,z,H)
+                          if val[0]>bound[0]:bound=val
+                          km=max(km,curv)
+                          del H,old,f,fixed
+                      rows[i]['dense'+str(p)]=dict(degree9=list(map(float,bound)),curvature_samples=float(km))
+                      Path('coupled-report.json').write_text(json.dumps(rows)+'\n')
+                      print('ALL_PHYSICAL_ARCS_DENSE',i,p,bound,km,flush=True)
+              print('ALL_ACTUAL_ARCS_HASH',hashlib.sha256(Path('coupled-state.npz').read_bytes()).hexdigest(),hashlib.sha256(Path('coupled-report.json').read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':run(int(os.environ['SECTION']))
           INLINE_PROGRAM
           python -m py_compile coupled.py directed_geometry.py actual_endpoints.py
@@ -1257,7 +1277,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: actual-signed-material-waist-arc-${{ matrix.part }}
+          name: all-actual-signed-time-arcs-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
