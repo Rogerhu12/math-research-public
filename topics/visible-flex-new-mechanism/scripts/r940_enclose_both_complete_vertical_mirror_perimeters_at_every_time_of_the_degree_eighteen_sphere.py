@@ -7,20 +7,37 @@ import r940_118_physical_source as position
 import r940_calibrate_the_three_complete_mirror_arcs_on_every_time_of_the_certified_118_chord_motion as arc
 
 
-def length_bounds(points, depth):
+def box_norm(x, y):
+    """Euclidean norm with a nonnegative radicand even across both coordinate axes."""
+    if not (x.is_finite() and y.is_finite()):
+        raise ArithmeticError(f'nonfinite meridian coordinate difference {x}, {y}')
+    bounds = []
+    for v in (x, y):
+        lo, hi = v.lower(), v.upper()
+        lower_abs = lo if lo > 0 else (-hi if hi < 0 else A(0))
+        bounds.append((lower_abs, abs(v).upper()))
+    lower = (bounds[0][0]**2 + bounds[1][0]**2).sqrt()
+    upper = (bounds[0][1]**2 + bounds[1][1]**2).sqrt()
+    return lower.union(upper)
+
+
+def velocity_length(steps, depth):
+    # steps are the consecutive quintic Bernstein differences. Five times
+    # their degree-four Bernstein polynomial is the interval velocity.
     if depth == 0:
-        def distance(p, q):
-            return ((p[0] - q[0])**2 + (p[1] - q[1])**2).sqrt()
-        chord = distance(points[0], points[-1])
-        polygon = sum(distance(a, b) for a, b in zip(points, points[1:]))
+        chord = box_norm(sum(v[0] for v in steps), sum(v[1] for v in steps))
+        polygon = sum(box_norm(x, y) for x, y in steps)
         return chord.union(polygon)
-    left, right = [], []
-    row = points
+    left, right, row = [], [], steps
     while row:
-        left.append(row[0])
-        right.append(row[-1])
-        row = [((a[0] + b[0]) / 2, (a[1] + b[1]) / 2) for a, b in zip(row, row[1:])]
-    return length_bounds(left, depth - 1) + length_bounds(right[::-1], depth - 1)
+        left.append((row[0][0]/2, row[0][1]/2))
+        right.append((row[-1][0]/2, row[-1][1]/2))
+        row = [((x[0]+y[0])/2, (x[1]+y[1])/2) for x, y in zip(row, row[1:])]
+    return velocity_length(left, depth-1) + velocity_length(right[::-1], depth-1)
+
+
+def length_bounds(points, depth):
+    return velocity_length([(q[0]-p[0],q[1]-p[1]) for p,q in zip(points,points[1:])], depth)
 
 
 def time_range(values):
@@ -173,6 +190,8 @@ def run(options, root, out, cfg, raw):
                 for b in range(6):
                     for coordinate in (side,2):
                         row.append(scale*cart[18*j+6*coordinate+b,0])
+        if not all(v.is_finite() for v in row):
+            raise ArithmeticError(f"nonfinite spatial controls at pose {len(material)}, dx={dx}, dy={dy}, K={curvature}, scale={scale}")
         material.append(row)
     weights = []
     for j in range(55):
@@ -193,6 +212,8 @@ def run(options, root, out, cfg, raw):
                 off = (side*cells+k)*12
                 points = list(zip(clock[off:off+12:2], clock[off+1:off+12:2]))
                 length += 4*length_bounds(points, depth)
+            if not (length.is_finite() and length.lower() > 0):
+                raise ArithmeticError(f"invalid mirror perimeter at time index {j}, side {side}: {length}")
             row.append(length)
             values[side].append(length)
         print('TWO TRUE MIRROR LENGTHS AT T18 ANGLE',j,*(str(a) for a in row),flush=True)
@@ -205,6 +226,8 @@ def run(options, root, out, cfg, raw):
     for side, name in ((0,'y'),(1,'x')):
         all_values = values[side] + values[1-side][-2::-1]
         change = time_range(all_values)
+        if not all(A(v).is_finite() for v in change):
+            raise ArithmeticError(f"nonfinite time enclosure for {name}: {change}")
         perimeters[name] = dict(initial=str(all_values[0]),change=change,
                                 half_angle_nodes=[str(a) for a in values[side]])
     report = dict(physical_positions=19, material_cells=cells, curve_subdivisions=depth,
