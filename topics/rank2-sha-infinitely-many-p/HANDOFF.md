@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：53b7c85634050132ab381be83ff814189c7c7cb1
+最近读过的提交：b47e693730817531eb6bb2e77d56e3b4dda5ccab
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2409 两型正则周期最低赋值为 $s_r$。R2413–29 真整环类�
 
 ## 新增数学结论
 
-### R2470：A power-sized improvement past the middle derivative of the actual prime-order Heegner traces
-
-计数实际环类迹的 Gauss 分点。高度平均与整格精确维数给 $\binom pw/2\le p^{\max(0,(p-1)/2-b-1)}$。真 shifted 两族缺陷 $b\le (p-1)/2-cp^{1/67}/\log p$，幂次多个中位以下导数非零。[完整证明](results/R2470-a-power-sized-improvement-past-the-middle-derivative-of-the-actual-prime-order-heegner-traces.md)。
-
 ### R2471：Inert auxiliaries prescribe the original ordinary angular row and detect the complete cubic derivatives
 
 强分裂研究素数，在惯性辅助可逐一指定全部 $\varphi(r-1)/2$ 条定向忠实行至任给精度。与旧 Selmer 及秩一伴点至多一条剩余关系，能择两枚辅助隔离原单位并给独立旧点行。真实一导二导目标奇异值非零恰等价原 $\Sha[r]=0$。[完整证明](results/R2471-inert-auxiliaries-prescribe-the-original-ordinary-angular-row-and-detect-the-complete-cubic-derivatives.md)。
+
+### R2472：Persistent original classes and full-primary local point approximation in one Northcott field with many completely split primes
+
+任稀分歧塔可有 Northcott 性质、任给逐层新点高度下界及调和发散的全裂素数。在固定延拓和固定密度一辅助集合上，同一二次生成域可实现任意有限组原/逆曲线完整指定主部约化。原奇主通常类在整个无限塔依然注入。[完整证明](results/R2472-persistent-original-classes-and-full-primary-local-point-approximation-in-one-northcott-field-with-many-completely-split-primes.md)。
