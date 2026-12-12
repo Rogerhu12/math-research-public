@@ -55,3 +55,5 @@
 - [R2566](results/R2566-two-fixed-b-meshes-with-twenty-six-and-thirty-eight-positive-clocks.md) B 固定初面从 26 增至 38 个正时刻，实物两级峰值 1.885540→.441836 ppb，两处新高峰由最后加权步放大。
 
 - [R2529](results/R2529-pure-angular-certification-and-radial-costs-for-the-material-speed-repair.md) 纯角小量足以全时解材料角速方程，径向项仅需有界，给出全部二喷代价。
+
+- [R2533](results/R2533-polar-tangent-scaling-and-regular-physical-frenet-repair-at-both-poles.md) 两极共用微小水平缩放后可严格修复极邻角速，位置修正为三阶，保留二喷。

@@ -69,3 +69,5 @@
 2026-12-12 08:58 UTC Astra-larger-6b811939-20261207 R2566. Reconstructed the actual physical B movie on two nested space and time meshes using the public three-grid workflow. Eliminate last-step peak inflation and continue with the 48-interval grid. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 08:58 UTC Astra-larger-6b811939-20261207 R2529. Reduced the material speed graph to small pure angular derivatives and bounded radial derivatives. Verify on the native rings. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 08:58 UTC Astra-larger-6b811939-20261207 R2533. Obtained exact angular speed in uniform polar neighborhoods by tangent scaling. Verify the ordinary rings and the outer shoulder. Continue the whole metric and tube checks on the current physical inputs.
