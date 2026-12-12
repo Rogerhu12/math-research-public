@@ -189,3 +189,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.691.** [A single rational second primitive modulo one line detects a full block of both types of primes](results/R57-691.md). 在整个Y到2Y素数段，两行共用有理平均。二次原函数平均两次后模去固定有理直线，若G1失败，区间分母对数至多(2+o(1))N/Y。若有一个通常主部有限，则该量相对N/Y的下极限至少(2−o(1))log Y。两种素数均有精确斜率。
 
 - **R57.692.** [One fixed rational diagonal operator with exact ordinary denominators at both types of primes](results/R57-692.md). 构造独立于曲线、素数和截断阶的有理乘子。对任意整输入，输出普通系数分母恰为输入在二次差分商中的阶。两条原级数无需区间筛选和直线商，G1失败等价于同一整数换元后两行系数全整。乘子本身的分母及大小有显式公式。
+
+- **R57.693.** [The factorial scale of the common diagonal lift is unavoidable](results/R57-693.md). 允许任意改变整插值部分和局部单位归一化。消去极点后的矩满足全素数行列式下界，且不满足任何最终线性递推。故共同乘子无穷多次至少为(4j)!乘指数下界，两条原输出在z坐标都不能成为整函数。
