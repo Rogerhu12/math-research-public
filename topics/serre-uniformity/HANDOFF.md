@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：c85d535d53b7740b12cd02e61a3364a8c050d56f。
+最近读过 README 的提交：e391b4b923c2126756398864ce6496117e7ed6c4。
 
 ## 近期已证明
+
+- [**R2119-a-high-three-part-obstruction-in-each-individual-principal-series**](results/R2119-a-high-three-part-obstruction-in-each-individual-principal-series.md) 已证明。三幂部分 P=3^{v₃(p+1)} 超过 C·4^{ω(d)}log⁷p 时，每一个指数 ≤p^{1/3} 的主系列单独就必须有 ≫p/(4^{ω(d)}log⁴p) 个系统被导子击中。包括 d=1,2。取两组三进余类后各自在特征零反演，正规化子项因每个纤维除三后仍被三整除而消失。
 
 - [**R2119-retaining-three-power-angular-fibres-at-the-entire-actual-conductor**](results/R2119-retaining-three-power-angular-fibres-at-the-entire-actual-conductor.md) 已证明。对两种实际配对，固定角指数模 B=3^b 的一个单位余类，把该余类的全部三幂共轭列先反演为 H 个整示性列。保留 dH 个角坐标，N/(dH)≤108B，不再因高三幂而坍缩。完整导子上的分解水平项变为两个加权平移。坏剩余分量的总秩损失仍只计一次，允许两边余类不同。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-an-all-level-concentration-bound-for-weighted-singular-principal-series**](results/R2119-an-all-level-concentration-bound-for-weighted-singular-principal-series.md) 已证明。对每个惰性 p 给各原始主系列内的剩余系统分配总量至多一的任意非负权。模三奇异系统的跨主系列总权超过 y 时，素数相对密度至多 exp(−c y log y/log p)，其中 log²p≤y≤p。可加任意可解域条件，九倍层的可约系统另去掉 ±1。证明合并惯性比的 Frobenius 轨道，轨道间由有限单群的独立性给出指数尾界。
 
-- [**R2119-simultaneous-residual-inversion-at-almost-all-primes-outside-a-sparse-set-of-levels**](results/R2119-simultaneous-residual-inversion-at-almost-all-primes-outside-a-sparse-set-of-levels.md) 已证明。K=Q(√−3) 时，除至多 X^{o(1)} 个 p≤X 外，所有原始主系列、五种低层的模三可逆性在密度至少 1−2/(p−1)−O_A(p^{−A}) 的同一素数集上成立。二处分歧的四种低层连 2/(p−1) 也可去掉。允许任意多个分解或惰性三次素数，适用于整性判据及两种跨角配对。大像误差在任意给定可解 Frobenius 条件下仍一致。
-
 ## 当前缺口和工作文件
 
-仍须在反演后的共同支撑上证明上下秩冲突，处理低阶剩余角和高三幂同时出现时的正规化子项。
+三幂较低处未必能靠三进余类本身隔离支撑。任意深度仍须排除大规模的实际奇异系统。
 
-先利用三幂同余块本身做大三幂情形，再让反演后的三幂坐标参加多主系列抽样，以去掉全部三幂大小限制。
+在剩余角阶较大时将三幂反演与多主系列抽样结合，保留反演后的全部纤维坐标。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地执行环境中断，暂以远程方式逐条提交，恢复后接回部分克隆。
