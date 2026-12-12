@@ -40,7 +40,7 @@
 
 [第五球与可变初形](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)。实际 .75 接 .25，初g改变 .00024372，谱 .57064220、焦 1.05772961、普通 1.04885710、硬柱 1.01249722。后继从实足两端与三种几何独立余量接。
 
-[Hu 半展近柱的 C² 焦障碍](results/R940-the-half-opened-Hu-cylinder-forces-a-curvature-excess-on-a-causal-sector-for-every-C2-exact-isometric-ramp.md)。纵齐近面强迫侧移 <.33355 的负坡焦比 >1.1379，与远面摆位无关。此为精确同 g 门。[变螺距远开壳](results/R940-the-positive-side-of-the-Hu-elbow-has-an-exact-variable-pitch-immersion-and-a-single-normal-tube-across-both-parabolic-meridians.md)仍可用。零偏航[55步实坡系数](computations/20261212-hu-zero-yaw-55-physical-ramp-updates.json)独网三Gram .292953、焦 1.147549、足 1.147470。下一输入改变中时近面准线的纵向曲率，仍守其精确平度量。
+[Hu 半展近柱的 C² 焦障碍](results/R940-the-half-opened-Hu-cylinder-forces-a-curvature-excess-on-a-causal-sector-for-every-C2-exact-isometric-ramp.md)。纵齐近柱焦比 >1.1379；任连续近柱曲率落在 [k/4,3k/4] 时，侧移 <.392558、焦比 >1.07527。此为精确同 g 门。[变螺距远开壳](results/R940-the-positive-side-of-the-Hu-elbow-has-an-exact-variable-pitch-immersion-and-a-single-normal-tube-across-both-parabolic-meridians.md)仍可用。零偏航[55步实坡系数](computations/20261212-hu-zero-yaw-55-physical-ramp-updates.json)独网三Gram .292953、焦 1.147549、足 1.147470。下一输入把近面曲率低值区沿纵向移动，越过上述整带，仍守其精确平度量。
 
 ## D cap　Bour 环面的共同度量
 
