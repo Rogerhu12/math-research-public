@@ -28,7 +28,14 @@ def directions(r,z,nu):
 
 
 def area_leaf_response(z,D,r,nu):
-    ok=(r>=reg.rad[0])&(r<=reg.rad[-1]);p=r[ok]
+    # Nearby material stations can represent the same integral abscissa after
+    # normalization. Keep exact annular boundaries and distinct interior
+    # stations for the area integral; the full spatial Gram still uses all tags.
+    ids=np.flatnonzero((r>=reg.rad[0])&(r<=reg.rad[-1]));keep=[int(ids[0])]
+    for i in ids[1:-1]:
+        if r[i]-r[keep[-1]]>1e-9 and r[ids[-1]]-r[i]>1e-9:keep.append(int(i))
+    keep.append(int(ids[-1]));ok=np.asarray(keep,int);p=r[ok]
+    if len(p)<4:raise ArithmeticError('too few distinct material nodes for cumulative area')
     X=z.reshape(6,len(r),nu,3)[:,ok];V=D.reshape(len(D),6,len(r),nu,3)[:,:,ok]
     xr,xa=X[1:3]
     normal=np.cross(xr,xa);j=np.linalg.norm(normal,axis=-1);normal/=j[:,:,None]
