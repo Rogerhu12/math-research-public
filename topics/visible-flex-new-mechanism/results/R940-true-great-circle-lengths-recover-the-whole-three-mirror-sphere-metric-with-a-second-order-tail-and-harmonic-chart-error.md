@@ -64,3 +64,26 @@ These genuine physical directions give a diagonal invertible Jacobian. If there 
 ## Physical input
 
 The [T18 source for the two physical mixed problems](../scripts/r940_recover_the_canonical_round_directions_of_the_true_eighteenth_degree_spheres_by_two_harmonic_functions.py) uses the published nineteen positions and true Cartesian pole heights, a separate round reference square, and an independent cotangent solve for each world shape. The first request uses 24 directions and seven physical positions. Trial diagonal world changes require solving the square again. It preserves the initial and final shapes and restricts each logarithmic scale to \(3\cdot10^{-5}\). The [complete two-module configuration](https://github.com/Rogerhu12/math-research-public/commit/aa75292bcb9eb7baf5256b5b0218c525f9e54a90) runs this separately from the all-time vertical mirror integral. The finite-element and great-circle values will be reported separately from the bounds above.
+
+## The same static elliptic inverse works for every physical time
+
+The T18 and JT54 proofs already provide one fixed \(W\) with \((1-e)W\le G_t\le(1+e)W\) over the entire continuous movie, for \(e=.000610\) and \(.000457\), respectively. For each of the two mixed boundary conditions, use the Dirichlet inner product of \(W\) on its zero-trace test space. The conductivity of \(G_t\) in a \(W\)-orthonormal frame has reciprocal eigenvalues in \([\kappa^{-1},\kappa]\), \(\kappa=\sqrt{(1+e)/(1-e)}\). Let \(u_0,v_0\) be the true square coordinates of \(W\). In their common unit square the summed physical energy density is precisely the conductivity trace. Consequently the initial summed squared energy error in the true \(G_t\) norm obeys
+\[
+  \eta_0=E_{G_t}(u_0)+E_{G_t}(v_0)-2
+       \le \kappa+\kappa^{-1}-2 .
+\]
+This has order \(e^2\) uniformly, including at both types of square corner.
+
+Starting with either potential \(w_j\), solve only the fixed mixed zero-trace problem
+\[
+ a_W(c_j,\psi)=a_{G_t}(w_j,\psi),\qquad
+ w_{j+1}=w_j-\sqrt{1-e^2}\ c_j .
+\]
+The operator \(T\) on the zero-trace space defined by \(a_W(Tz,\psi)=a_{G_t}(z,\psi)\) has spectrum in \([\kappa^{-1},\kappa]\). It is self-adjoint in both energy inner products. The spectral radius and energy operator norm of \(I-\sqrt{1-e^2}\,T\) are at most \(e\), since \(\sqrt{1-e^2}\,\kappa=1+e\) and \(\sqrt{1-e^2}/\kappa=1-e\). Thus the two combined \(G_t\) error energies after \(j\) fixed-inverse steps are at most \(e^{2j}\eta_0\). For T18 this is below \(5.2\cdot10^{-20}\) after two and \(2.0\cdot10^{-26}\) after three. For JT54 the corresponding bounds are \(9.2\cdot10^{-21}\) and \(2.0\cdot10^{-27}\). These are rigorous **continuum iteration** bounds. An approximate static potential or each inexact static solve needs its own residual. An error \(\epsilon_j\) in the combined physical energy norm contributes at most \(\sum_{j=1}^k e^{k-j}\epsilon_j\) to the final norm, plus \(e^k\) times the initial norm error. Instead of estimating each correction separately, one may validate the single final pair by the physical excess energy above. Clamping is needed only for the final cap lookup.
+
+Every iterate can also be implemented with finitely many fixed elliptic loads for all continuous times. In \(W\)-orthonormal coordinates write \(I+H=G_t\). The relative conductivity is
+\[
+ (I+\operatorname{cof}H)\,[1+s]^{-1/2},\qquad
+ s=\det(I+H)-1,\quad |s|\le 2e+e^2=:\eta .
+\]
+Truncating the binomial series after degree \(b\) in \(s\) has conductivity operator error at most \((1+e)\eta^{b+1}/(1-\eta)\). On T18 \(b=4\) gives less than \(2.72\cdot10^{-15}\). Replacing the physical bilinear form in a load by this polynomial costs at most that operator error times the trial potential energy norm in the \(W\) frame, followed by the equivalence factor between energy norms and the stated relaxation factor. In T18 the position degree is 18, so the Gram degree is at most 36, the determinant degree at most 72, and the polynomial conductivity degree at most \(36+72b\). A fixed spatial elliptic inverse acts on its time coefficients one at a time. The same reasoning on each true JT54 cubic interval gives degree at most \(6+12b\). This construction supplies actual time-uniform error control without replacing intermediate times by untested frames or identifying the original material directions with conformal angles.
