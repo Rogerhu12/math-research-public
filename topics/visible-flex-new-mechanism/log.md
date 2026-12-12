@@ -428,3 +428,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 18:52:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任意BV选签即球片](results/R940-no-locally-finite-perimeter-choice-of-curvature-sign-on-a-nonround-pressure-patch.md) 局部有限周长集上同号极率a.e.迫两率同号同值。多边形共面积在无内点相内也给正长度重心投影，违短触零长。
 
 - A rigid return circle and straight twisted connector are now fixed in the actual moving parabolic outlet frame. The local mixed two-foot radius at the limiting joint exceeds .739. Full off-diagonal and positive-width rolling and the rest of the closed surface remain open. [Construction](results/R940-a-rigid-circular-return-and-a-straight-connector-share-the-real-moving-parabolic-outlet-of-the-exact-screw-band.md).
+
+- The whole-pitch tapered annulus and its new rigid return in the true outlet frame have separation >1.400001, initial mixed diameter <6.989344 and a terminal mixed chord >7.156329. All 99+4 coarse pitch deficits were refined to zero. [Directed certificate](results/R940-the-rigid-return-in-the-moving-parabolic-outlet-frame-stays-separated-from-the-entire-true-screw-annulus-through-all-pitches.md).

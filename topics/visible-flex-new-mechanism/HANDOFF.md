@@ -46,6 +46,8 @@
 
 New rigid return in the true flat outlet: see the [assembly and two local feet](results/R940-a-rigid-circular-return-and-a-straight-connector-share-the-real-moving-parabolic-outlet-of-the-exact-screw-band.md). Full mixed certification and closing patches remain.
 
+Rigid outlet-circle all pitches: separation >1.400001, initial mixed diameter <6.989344, terminal chord >7.156329. [Proof and input](results/R940-the-rigid-return-in-the-moving-parabolic-outlet-frame-stays-separated-from-the-entire-true-screw-annulus-through-all-pitches.md).
+
 ## D cap　Bour 环面的共同度量
 
 [锚定密度环面的全域严格改进](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-certified-27438192-error-on-the-complete-marked-density-world)已在同一固定9×11共形靶得 .32474994010<E≤2743/8192=.3348388671875，直接形父真下界>.33484460257；435段全管≥.258575411，初径≤2.58575411，双签>.30869280987/.57707921473D₀、去标>.19078187773D₀。靶满足r²|K|<.999964711、全正曲率积分>17.79542737。
