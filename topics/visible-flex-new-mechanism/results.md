@@ -426,3 +426,5 @@
 - R940 已证明 [整时应力矩全可控](results/R940-one-static-tensor-can-prescribe-the-entire-stress-moment-on-an-exact-thick-hyperbolic-motion.md) 半宽.425精确双曲实带仍有管.29869和两签。实张量给任意光滑矩，H^(14+3k)→C^k。余含帽补方程与非线性。配额恢复。
 
 - R940 已证明 [整钟单压力方程](results/R940-one-pressure-parameter-and-a-stationary-phase-for-correcting-the-whole-closed-motion.md) G=g+λQ、⟨S,Q⟩=t时势导=−λ，对g导恰S。给弱球不动点和真带标量逆。余全帽增广支与时范数。
+
+- R940 已证明 [十七闭球696 ppm](results/R940-seventeen-whole-thick-spheres-with-one-metric-at-696-ppm.md) 5507816叶全清，D₀<2.98638、管≥.298648、腰标>.89683046990。整时开腰精确，十六隙补盘中。
