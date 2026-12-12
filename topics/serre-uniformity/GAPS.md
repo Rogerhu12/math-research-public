@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-no-residual-eisenstein-system-in-characteristic-p-at-level-p-squared**](results/R2119-no-residual-eisenstein-system-in-characteristic-p-at-level-p-squared.md) 已证明。对每个 p≥5，权二平凡特征 p² 新形式不存在模 p 迹 T_q≡1+q 的系统。控制中间尖点的严格分母，再以低于 Hasse 滤过的权作一级迹。故 p>37 时原 Jacobian 的全部素于六有理扭点恰为阶 m 的有理尖点循环群。
+
+尚须从局部 Kummer 检测中区别全局非 CM 原点，尤其 m=1 时没有这项扭点。
+
 [**R2119-the-kummer-self-pairing-of-the-rational-cusp-generator**](results/R2119-the-kummer-self-pairing-of-the-rational-cusp-generator.md) 已证明。有理尖点生成元 Q 的 Kummer 自配对在 p 的赋值模 m 恰为 −6B(e/m)∑i²l_i，其中 l_i 是除法单位的各尖点阶。故在 J(Q) 整体去扭后可保留的最大检测模数为 m₀=gcd(m,(e/m)∑i²l_i)，且仍满射。对任意奇偶 e 用首项和驯分歧显式下降。
 
 将二次矩与超奇异分量群上的自配对比较，并控制非 CM 原点与有理 CM 一次除子的差。
