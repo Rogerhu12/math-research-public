@@ -105,3 +105,5 @@
 - [R2160](results/R2160-a-closed-global-angular-normalization-on-the-physical-fine-sphere.md) 固定 R2151 初面与时段，构成全球角向度量完全相等的实物映射。两极三项也精确，距原映射小于 .00018。
 
 - [R2164](results/R2164-embedded-angular-isometry-on-the-entire-physical-sphere-by-a-weighted-flow.md) 按加权流轨平衡每圈长再换角标，得到全时嵌入、精确角向度量及两极三项。材料位移大于 .6635，像差大于 .0653。
+
+- [R2168](results/R2168-two-scalar-fields-parametrize-nearby-embedded-movies-with-the-prescribed-angular-gram-entry.md) 精确固定角向度量后，两个标量场给出局部所有邻近对称嵌入，余下两项的导数含显式周长投影。
