@@ -327,3 +327,5 @@
 - 2026-12-12 14:04:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 [管壁须在峰点邻域正面积累积](results/R940-contact-must-accumulate-in-positive-area-at-a-maximizing-material-point.md) 固定光滑初g、六标和双宏。若正下确界则极限接触图两端投影在某峰每邻域正面积，余处无球平片且服从实双极正交关系。待排稠密焦。
 
 - 2026-12-12 14:30:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 已证明[转轴 Hu 双片的全时交足](results/R940-two-moving-Hu-patches-keep-all-cross-patch-feet-while-the-true-screw-axis-turns-through-a-right-angle.md)。以真实回转半径差覆盖所有跨片足，转位/开合最小弦均大于二倍 .270259。完整过渡现按同一真实初形重构。
+
+- 2026-12-12 14:07:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[八层五姿同中面](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#eighth-projection-on-the-fixed-five-position-target) 同网2.905→2.659 ppm，双号焦<.99607、腰差.896451699。查2.898全域。 已接 arclength-oval-direct-physical-positions.yml 的全域有向计算。
