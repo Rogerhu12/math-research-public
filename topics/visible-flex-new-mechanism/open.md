@@ -20,7 +20,7 @@
 
 [全参数正三次钟](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-positive-cubic-clock-on-the-parameters-with-nonlinear-reconstruction) 217时谱.00232987，肩v=.180291焦1.043921，须连腰同修。
 
-[五姿态高模实盘](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#an-exact-lift-of-the-five-positions-before-adding-new-physical-waves) 4613→8653维，末独谱.00039133、焦.98589，非固定g收敛；改用腰内标记。
+[五姿态高模实盘](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#an-exact-lift-of-the-five-positions-before-adding-new-physical-waves) 4613→8653维，末独谱.00039133、焦.98589，非固定g收敛；改用腰内标记。 [联解改用腰内标记](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-moving-marked-point-from-the-best-sampled-interior-sign-orbit) 末标v=.008207增.000131，独谱.00045209劣于父.00039133；续放共同尺度。
 
 [九段邻时联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-single-moving-central-metric-and-a-coupled-clock-across-both-shoulders) 289时谱.00341760，焦1.371降至1.0571仍越界，初半径过。按全函数细分加内点。
 
