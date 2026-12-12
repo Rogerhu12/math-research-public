@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0782ee0321e047257f9539ad2d51f3411735bd47
+最近读过的提交：b7c66d3ca10af2601ea4bcff966a066cd0f146ea
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -38,3 +38,7 @@ R2358–2409 对全部充分大 $r$ 的正则原始环类周期在所有深度�
 ### R2387：A countably atomic genuine toric measure on a quotient of unbounded exponent with arbitrarily precise integral Selmer tails
 
 $s_r<r-1$ 时构造无界指数辅助商，归一化真周期测度在有限支撑坐标子群上可数原子，系数 $r$ 进趋零。任给递增精度 $P_n,m_n$ 实现全群环逐次同余模 $r^{P_n}$，第 $N$ 项起的尾塔到精度 $m_N$ 为整 Selmer 诱导。[完整证明](results/R2387-a-countably-atomic-genuine-toric-measure-on-a-quotient-of-unbounded-exponent-with-arbitrarily-precise-integral-selmer-tails.md)。
+
+### R2388：Smallest simply connected centers realizing the original CM strict groups by congruence points
+
+原 CM 槽进入单连通半单中心的最小维数为各 $\varphi(p^b)(p^{2b}-1)/2$ 之和。原严格群是算术同余点群的商，容许任意加深同余。最小环面的自同源以原槽为整个主核，严格类由有理点实现并给环面类群真下界。[完整证明](results/R2388-smallest-simply-connected-centers-realizing-the-original-cm-strict-groups-by-congruence-points.md)。

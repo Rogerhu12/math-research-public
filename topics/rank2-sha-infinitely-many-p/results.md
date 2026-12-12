@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2388（Smallest simply connected centers realizing the original CM strict groups by congruence points）**。原 CM 槽进入单连通半单中心的最小维数为各 $\varphi(p^b)(p^{2b}-1)/2$ 之和。原严格群是算术同余点群的商，容许任意加深同余。最小环面的自同源以原槽为整个主核，严格类由有理点实现并给环面类群真下界。[完整证明](results/R2388-smallest-simply-connected-centers-realizing-the-original-cm-strict-groups-by-congruence-points.md)。
+
 - **R2387（A countably atomic genuine toric measure on a quotient of unbounded exponent with arbitrarily precise integral Selmer tails）**。$s_r<r-1$ 时构造无界指数辅助商，归一化真周期测度在有限支撑坐标子群上可数原子，系数 $r$ 进趋零。任给递增精度 $P_n,m_n$ 实现全群环逐次同余模 $r^{P_n}$，第 $N$ 项起的尾塔到精度 $m_N$ 为整 Selmer 诱导。[完整证明](results/R2387-a-countably-atomic-genuine-toric-measure-on-a-quotient-of-unbounded-exponent-with-arbitrarily-precise-integral-selmer-tails.md)。
 
 - **R2386（Small point representatives over the original ground field from the Arakelov slopes of the actual Selmer coverings）**。每个通常 $n$-Selmer 升由自身域上的实际非挠点代表全 $[n]$-Kummer，域度至多 $n^2$，高度 $O_E(\log n)$。原类恰阶 $n$ 时可取度 $n$、高度 $O_E(n\log n)$。单 CM 同源在 $K$ 上可取度至多 $n$ 与对数高度。加权 Minkowski 给虚根高度 $n\log(\mathrm{rd}\,L)/2+O(n)$。[完整证明](results/R2386-small-point-representatives-over-the-original-ground-field-from-the-arakelov-slopes-of-the-actual-selmer-coverings.md)。
