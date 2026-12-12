@@ -32,7 +32,7 @@
 
 [全物两矩](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md)的两张全盘有向面积，在原JT54、T18分别排任配准≤9.09648606、14.56711594 ppm。T18定宽归一后全时精确等面积，初径<2.988243、整管>.2990148、末材>.3002148D₀、无标>1.86×10⁻⁷，静靶<1220.002 ppm。JT54独立改形全时等面积、末两签>.3002197D₀、无标>1.86×10⁻⁷、静靶<914.002 ppm；现有管>.29869545，原面积增长<.00215即够自身十分之一初径。
 
-[T18两个正镜宽](results/R940-two-positive-mirror-widths-and-a-degree-45-schlafli-primitive-price-both-moments-on-the-whole-degree-eighteen-sphere.md)给全时两矩的真实标量窗；45次Schläfli原函数用108等角卷积，连续余<.000170。须核55个钟的全盘记录及面积下侧。更早的[定宽末态及三弧校准](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md)保各自原物和管。
+[T18双正镜宽](results/R940-two-positive-mirror-widths-and-a-degree-45-schlafli-primitive-price-both-moments-on-the-whole-degree-eighteen-sphere.md)整时精确等面积、整管>.29901999、自初径<2.989938、终两签>.30004D₀、去标>.000111、静靶<.00730。28全盘已给连续面积差∈(−.000156829,.000634128)，55个有宽度的时间邻域再保精确总均曲。余隙45次Schläfli的有向余<.00003409。[定宽后仍排新相似](results/R940-two-physical-moment-clocks-exclude-arbitrary-time-dependent-similarities-on-the-degree-eighteen-sphere-and-its-equal-area-film.md)在原半球标签下>4.50 ppm。
 
 绝对焦饱和的C²闭球在K可微时必圆，而三镜C¹,¹球可有整管、a.e.饱和但无C²开片；粗螺面负片也可无连续活动线。极值压力仍为另一个条件。全局证书、手性补面与未付项见[GAPS](GAPS.md)。
 
