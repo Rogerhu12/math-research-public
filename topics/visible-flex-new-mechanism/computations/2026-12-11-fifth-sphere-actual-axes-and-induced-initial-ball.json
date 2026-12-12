@@ -185,6 +185,10 @@
     {
       "id": 16622510897,
       "sha256": "76ec6c596e371f99380bdc49da8cf9323c1a358046d4b62f154c3656f4ab67b8"
+    },
+    {
+      "id": 16623118492,
+      "sha256": "9663dcc01b54bc7d7dce3a0141f8c5e38b2d33337138992ece5d8154a30c39c6"
     }
   ],
   "repair_broad_physical_sites": true,
@@ -337,6 +341,10 @@
     {
       "id": 16622510897,
       "sha256": "76ec6c596e371f99380bdc49da8cf9323c1a358046d4b62f154c3656f4ab67b8"
+    },
+    {
+      "id": 16623118492,
+      "sha256": "9663dcc01b54bc7d7dce3a0141f8c5e38b2d33337138992ece5d8154a30c39c6"
     }
   ],
   "restored_environment_layers": 35,
@@ -372,5 +380,6 @@
   "restore_ordered_foot_eighth_for_normal_second_jet_controls": true,
   "normal_second_jet_source": "0618642080cc030adc1837b6d3d91ad9e114404d",
   "continue_the_attained_normal_quarter_with_full_tangent_first_jets": true,
-  "couple_all_cap_values_and_first_jets_at_the_fifth_sphere_cylinder_feet": true
+  "couple_all_cap_values_and_first_jets_at_the_fifth_sphere_cylinder_feet": true,
+  "restore_two_completed_cylinder_foot_exchanges": true
 }
