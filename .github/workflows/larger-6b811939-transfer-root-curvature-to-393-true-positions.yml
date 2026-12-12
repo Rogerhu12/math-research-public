@@ -1,0 +1,131 @@
+name: Transfer actual 393-position spacetime curvature and reach using the matched 20736 original material roots
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: ['.github/workflows/larger-6b811939-transfer-root-curvature-to-393-true-positions.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  polar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      OPENBLAS_CORETYPE: 'Haswell'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: canonical-393-physical-position-movie
+          run-id: 48971977412
+          github-token: ${{ github.token }}
+          path: movie
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: physical393-geometry-*
+          run-id: 48985324151
+          github-token: ${{ github.token }}
+          path: geocells
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: physical-native-time393-*
+          run-id: 48997755090
+          github-token: ${{ github.token }}
+          path: signedtime
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: spatial-fourth-195-*
+          run-id: 48881638158
+          github-token: ${{ github.token }}
+          path: rootcurv
+      - name: Transfer the old actual curvature caps to the new physical derivatives on the same roots
+        run: |
+          python -m pip install --quiet numpy==2.2.6
+          cat > root_curv393.py <<'LOCAL'
+          from fractions import Fraction as F
+          from pathlib import Path
+          import hashlib,json,math
+          import numpy as np
+          def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+          def load(f):return json.loads(f.read_text())
+          def ceiling(v):return math.nextafter(float(v),math.inf)
+          def floor(v):return math.nextafter(float(v),-math.inf)
+          prior=sorted(Path('rootcurv').rglob('fourthreach*.json'));sources=sorted(Path('geocells').rglob('geometric393-*.json'));exact=sorted(Path('signedtime').rglob('physical-time-remainder-*.json'))
+          assert (len(prior),len(sources),len(exact))==(24,8,6)
+          mat=Path('movie/canonical-physical-393.npz');assert sha(mat)=='f8d90c0571abd83b687a54009efb7496c28731dbfc262269b6e1b46d6f056a39'
+          knots=np.load(mat)['fine_knots'];assert len(knots)==393
+          roots=[]
+          for f in prior:
+              z=load(f);assert z['columns'][-5:]==['sigma_min','sigma_max','hess','connection','base_k'];roots.extend(z['roots'])
+          R=np.asarray(roots);assert len(R)==20736 and len(set(map(tuple,R[:,:4])))==20736
+          rr={}
+          for f in sources:
+              z=load(f);side=z['disk']
+              for v in z['records']:
+                  key=(side,v['native']);a=np.array([v[k] for k in ('max_position','max_flat_first','max_flat_hessian')])
+                  rr[key]=np.maximum(rr.get(key,np.zeros(3)),a)
+          assert set(rr)=={tuple(row[:2]) for row in R}
+          pos,D,H=np.array([rr[tuple(w[:2])] for w in R]).T
+          ep={}
+          for f in exact:
+              z=load(f);sd=z['part']%2
+              for r in z['rows']:
+                  key=(r['i'],sd);assert key not in ep;ep[key]=r
+          assert len(ep)==784
+          length=1.555*(max(v['r'][1] for p in sources for z in [load(p)] if z['disk']==0 for v in z['records'])+3.142)+3.085*max(v['r'][1] for p in sources for z in [load(p)] if z['disk']==1 for v in z['records'])
+          assert length>0
+          K=3.02424;den=2**30;rows=[];pcounts=[];qcounts=[]
+          def step(i,Q):
+              a,b=knots[i:i+2];times=[sl for sl,(l,r) in enumerate(zip([0.,.25,.75],[.25,.75,1.])) if a<r and b>l]
+              ix=np.flatnonzero(np.isin(R[:,2],times));side=R[ix,0].astype(int)
+              d0=np.array([ep[i,s]['first'] if Q else 0. for s in (0,1)])
+              h0=np.array([ep[i,s]['second'] if Q else 0. for s in (0,1)])
+              e0=max(ep[i,s]['relative'] for s in (0,1)) if Q else 0.
+              # Radius and both curvature signs are certified separately at every old space-time root.
+              s=R[ix,11];conn=R[ix,14];k=R[ix,15]+1e-12
+              up=lambda z:np.nextafter(z,np.inf)
+              dn=lambda z:np.nextafter(z,-np.inf)
+              df=up(D[ix]+up(2.4500000001*d0[side]));hh=up(H[ix]+up(3.4650000001*h0[side]))
+              c=up(df/s);cov=up(up(hh+up(conn*df))/dn(s*s));pp=up(pos[ix]+up(e0*(length+1e-10)))
+              assert np.all(s>.22) and np.all(conn>=0) and np.all(k<K)
+              def tests(v):
+                  vc=up(v*c);v1=np.maximum(0,dn(1-vc));lhs=up(k+up(v*cov));rhs=dn(dn(K)*dn(v1*v1))
+                  return np.maximum.reduce([up(lhs-rhs),up(vc-1),up(up(v*df)-dn(.008)),up(up(v*pp)-dn(.001))])
+              l=0;r=den
+              while l<r:
+                  m=(l+r+1)//2
+                  if np.all(tests(m/den)<-1e-12):l=m
+                  else:r=m-1
+              data=tests(l/den);j=int(data.argmax());assert data[j]<-1e-12
+              return l,int((tests(1.)< -1e-12).sum()),len(ix),[int(v) for v in R[ix[j],:4]],ceiling(float(data[j]))
+          for i in range(392):
+              p=step(i,False);q=step(i,True)
+              rows.append(dict(i=i,t=knots[i:i+2].tolist(),native_step=p[0],polynomial_step=q[0],native_full_roots=p[1],polynomial_full_roots=q[1],roots=p[2],native_worst=p[3:],polynomial_worst=q[3:]))
+          out=dict(den=den,minimum=[min(v[k] for v in rows) for k in ('native_step','polynomial_step')],full_counts=[sum(v[k]==den for v in rows) for k in ('native_step','polynomial_step')],length_upper=ceiling(length+1e-10),rows=rows,curvature=K,support_tube=.3308,original_diameter_upper=3.30655,sources=dict(prior=[sha(f) for f in prior],geometry=[sha(f) for f in sources],time=[sha(f) for f in exact],movie=sha(mat)))
+          z=Path('rootwise-physical-393-safety.json');z.write_text(json.dumps(out,separators=(',',':'))+'\n')
+          print('ROOTWISE_REAL_393_GEOMETRIC_MOTION',out['minimum'],out['full_counts'],sha(z),flush=True)
+          LOCAL
+          python -u root_curv393.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rootwise-physical-393-curvature
+          path: |
+            rootwise-physical-393-safety.json
+            root_curv393.py
