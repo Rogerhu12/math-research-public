@@ -363,3 +363,5 @@
 - R940 已证明 [一矩自由正帽](results/R940-one-polynomial-moment-gives-a-closed-waist-and-an-automatic-polar-jet-without-a-fixed-cap.md) 选h反积，解一个矩得闭腰；径向a可逐模定真腰。极二喷自动，Gauss只余多项式Xl−ah²+a″。运行时重置后恢复续算。
 
 - R940 [改形下的正Gauss质量与实际双矩归正](results/R940-antipodal-normal-multiplicity-gives-the-full-range-of-positive-gauss-mass-under-physical-linear-changes.md) 给出对极重数的完整范围；两步球所需条件数>1.31523，17钟根与33钟真几何分别检验。[完整补盘的正材图](results/R940-one-fixed-material-annulus-through-all-the-macro-marks-can-be-made-common-to-arbitrary-precision-at-every-physical-time.md#one-monotone-scalar-inverse-on-each-complete-complementary-disk)可在两极、跨缝和全盘同用，剩余剪切须在改形中控制。
+
+- R940 已证明 [非径向帽保整带](results/R940-exact-waist-projection-for-longitude-dependent-polynomial-and-smooth-cap-metrics.md) 反积h可保跨号带实边。多项式a一次逐模相除锁定，光滑a收缩<1/2。须降Gauss且验实管。
