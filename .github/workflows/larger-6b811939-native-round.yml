@@ -1,0 +1,209 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-623]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-623
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="d453520866032d09e2fc5b8ef34eb6db1ee01ffb"
+          root="1e181a8a138367316f92707e3a5cd37fff8ce84c"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","4e739874144e1262ac51416ee4aafbb02dd63d8e","b8d37524fba253df4335a9465c0a3bf16b77508f","Check curvature and both remaining Gram entries of the embedded angular graph"],["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","b8d37524fba253df4335a9465c0a3bf16b77508f","5f05149bbad9e2fba05cca3b9ca167d2c4a39fd0","Solve the two physical angular controls at three nonlinear scales"],["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","5f05149bbad9e2fba05cca3b9ca167d2c4a39fd0","c7ed9d5ad5e9ad2533d5fa94ed6fd28784694284","Refine all four levels of the constrained two field banded system"],["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","c7ed9d5ad5e9ad2533d5fa94ed6fd28784694284","fe51d6e8879fcbf777c502354b07f6c23c8267b9","Measure the complete angular derivative normalization at eighteen times"],["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","fe51d6e8879fcbf777c502354b07f6c23c8267b9","f10f7f378278112dbfcc704adff3f24686929716","Fit free angular velocities at nine physical times"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              later=research[research.index(spec)+1:]
+              if any(obj[1]==path and obj[3]==was for obj in later):print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              if len(lg.encode())>55000:
+                  lg="# visible-flex-larger-amplitude research log\n\n[Complete log through the preceding record](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+lp+"). All previous records and their earlier log links are preserved there. See [open problems](open.md) and [global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in lg.splitlines() if s.startswith("2026-")][-6:])+"\n"
+              if len(rs.encode())>41000:
+                  rs="# 结论索引\n\n[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+rp+"). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.\n\n"+"\n\n".join([s for s in rs.splitlines() if s.startswith("- [R")][-8:])+"\n"
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2171 and R2257 certify the whole fourth-level convex family at .869 ppm and reach .3308. R2265 measured .001560152 ppm at 519 times. R2178 shows that four clocks are insufficient for a new initial design. Use the full eight-block R2162 matrix when solving all sections. R2238 realizes interacting characteristic waves. R2250 absorbs signed strain on a transverse saddle annulus, with a rigid translation on each side. Test the true annuli and solve the remaining upper and lower regions on their full domains. The immediate goal is whole-interval refinement to around 1e-11 with the reference held fixed. Keep new initial designs separate. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          
+          
+          for v in json.loads(r'''[{"num":2160,"message":"A closed global angular normalization through both poles","entry":"[R2160](results/R2160-a-closed-global-angular-normalization-on-the-physical-fine-sphere.md) 固定 R2151 初面与时段，构成全球角向度量完全相等的实物映射。两极三项也精确，距原映射小于 .00018。","log":"Integrated the complete normalized angular derivatives through the poles. Preserve the fixed initial sphere and both terminal displacement witnesses.","files":[{"path":"results/R2160-a-closed-global-angular-normalization-on-the-physical-fine-sphere.md","body":"# R2160. A closed global angular normalization on the physical fine sphere, through both poles\n\n**Proved on the fixed R2151 data.** There is a spatial-$C^2$ movie $Y_t$ on the same whole material sphere, continuous in this norm, with $Y_0=F_0$ and exact equality $|(Y_t)_q|^2=g_{*qq}$ on every complete parallel. Both poles have the full initial tangent Gram tensor. At every time and material label, $|Y_t-F_t|<.00018$. Its terminal displacement witnesses satisfy $\\delta_{\\rm mat}>.6634745>.2D_0$ and $\\delta_E>.0651745$. This example is a physical integration of complete angular derivatives. Its two remaining Gram entries, global immersion, embedding and reach need their own verification.\n\nLet $F$ be the specific physical movie of [R2151](R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md). Its fixed initial diameter is $D_0<3.30795$. The relative spectral error of its Gram tensor against $g_*=F_0^*e$ is below $\\epsilon=.38\\,10^{-6}$ on the entire spacetime. Each physical position on each parallel is a trigonometric polynomial of longitude of degree at most $m=57$. Use physical coordinates with the two vertical mirror planes of this movie and regular Cartesian material polar coordinates $u=r\\cos q,\\ v=r\\sin q$. [R2150](R2150-uniform-gram-control-on-the-fine-physical-sphere.md)\n\n**Fixing both polar first jets.** At a pole the two first derivatives are $a_t e_1,b_t e_2$ by the two mirrors. The values $a_t,b_t$ are nonzero throughout the movie by regularity, so each has constant sign. The opposite material half has the same horizontal derivatives, up to the fixed chart reflection, by the equatorial mirror. Apply to the whole surface the linear map\n$$\n A_t=\\operatorname{diag}(a_0/a_t,b_0/b_t,1),\\qquad P_t=A_tF_t .\n$$\nIt is continuous in time, $A_0=I$, and its horizontal factors lie between $(1+\\epsilon)^{-1/2}$ and $(1-\\epsilon)^{-1/2}$ by the physical metric estimate at the poles.\n\n**An exact closed angular derivative.** On a nonpolar parallel let $v_*=\\sqrt{g_{*qq}}$, $T=P_q/|P_q|$, $Q=v_*T$. Its horizontal components have zero mean by the rotation $q\\mapsto q+\\pi$. Its vertical component has zero mean by the mirror $q\\mapsto -q$, which reverses a longitude derivative. Denote by $\\mathcal I Z$ the unique periodic zero-mean primitive of a zero-mean vector $Z$ in longitude. Put\n$$\n Y=P+\\mathcal I(Q-P_q).\n$$\nThis is a Cartesian map with $Y_q=Q$. It has the original finite reflection symmetries by uniqueness of the zero-mean primitive. It equals $F_0$ at the initial time. Across each native radial join use a common meridian coordinate. The two meridian derivatives of position agree there as functions of longitude; their longitude derivatives therefore agree as well. Two meridian derivatives of $Q$ and mixed or angular derivatives of the primitive match across each join. The reflection at the waist obeys the same identity.\n\nFor completeness, in the innermost polar cell all spatial words have finite radial Taylor expansions with smooth angular coefficients. Horizontal position has no quadratic Taylor term because it is odd under $(u,v)\\mapsto(-u,-v)$; vertical position has no linear term. The first horizontal term of $P$ is precisely the one of $F_0$. Consequently $|P_q|^2=r^2 L(q)^2+O(r^4)$ and $v_*^2=r^2 L(q)^2+O(r^4)$ with $L(q)>0$ uniformly. The quotients after removing $r^2$ are smooth in the radial variable and longitude down to $r=0$. Thus $v_*/|P_q|-1=r^2 H(r,q)$ with $H$ and its first two radial and angular derivatives bounded. The correction $\\mathcal I(Q-P_q)$ is $r^3$ times a function with these bounded derivatives. In regular material coordinates it extends with zero first and second jets: its derivatives of orders zero, one and two are respectively $O(r^3),O(r^2),O(r)$. These bounds are uniform in time by compactness and the same positive $L$. This proves the claimed spatial-$C^2$ movie and both polar metric identities.\n\n**Physical distance transferred from the original sphere.** Set $b=(1-\\epsilon)^{-1/2}-1$ and $\\rho=\\sqrt{(1+\\epsilon)/(1-\\epsilon)}-1$. For each circle let $L_0$ be its initial length and $L_F$ its length at the current time. The horizontal displacement between opposite longitudes is exactly $2|F_{xy}|$. The half circle joining them has length $L_F/2$, hence $|P-F|\\le bL_F/4\\le b\\sqrt{1+\\epsilon}L_0/4$. Also $|\\,|P_q|-v_*\\,|\\le \\rho v_*$ by the bounds for $A_t$ and $F_t^*e$. Any periodic zero-mean primitive has supremum norm at most half the total variation of its values: its distance from any other value is at most half the length of the closed trace; average the resulting bound. Therefore $|Y-P|\\le\\rho L_0/2$.\n\nFinally $L_0\\le 4m D_0$. For every unit vector $e$ the scalar $e\\cdot F_0$ on the circle has range at most $D_0$ and at most $2m$ critical points unless constant, by the trigonometric polynomial degree. Its total variation is at most $2mD_0$. Averaging over unit $e$ gives $L_0/2$ on the left, since the spherical average of $|e\\cdot w|$ equals $|w|/2$. Combining the estimates gives\n$$\n \\|Y-F\\|_\\infty\\le mD_0\\bigl(b\\sqrt{1+\\epsilon}+2\\rho\\bigr)<.00018 .\n$$\nHere $b<1.901\\,10^{-7}$ and $\\rho<3.801\\,10^{-7}$. Both displacements are 1-Lipschitz in this terminal same-material norm with the initial map unchanged, by the triangle inequality for each rigid registration before taking the infimum. This gives the numbers in the claim from R2151.\n\n**Two usable physical controls at each angular velocity.** More generally let $Z(x,q)\\perp T(x,q)$ have the symmetry of the longitude derivative, be supported away from the poles and satisfy $|Z|<v_*$. The formula\n$$\n Q_Z=\\sqrt{v_*^2-|Z|^2}\\,T+Z\n$$\nhas the same vanishing three angular means and exactly the required length. Its integral therefore produces complete closed physical parallels. At $Z=0$ the added infinitesimal angular derivative is precisely $Z$, so the two components in $T^\\perp$ are free; any allowed meridian-dependent center may be added separately. This supplies the actual angular derivatives for a two-entry Gram solve. At the unperturbed poles use the normalization already proved. [Whole-parallel projection](R2156-an-explicit-right-inverse-for-the-angular-metric-on-complete-physical-parallels.md)\n"}]},{"num":2164,"message":"Embedded angular isometry on the entire physical sphere by a weighted flow","entry":"[R2164](results/R2164-embedded-angular-isometry-on-the-entire-physical-sphere-by-a-weighted-flow.md) 按加权流轨平衡每圈长再换角标，得到全时嵌入、精确角向度量及两极三项。材料位移大于 .6635，像差大于 .0653。","log":"Proved global embedding and angular matching for the physical weighted graph, including fixed pole jets and both terminal half chords.","files":[{"path":"results/R2164-embedded-angular-isometry-on-the-entire-physical-sphere-by-a-weighted-flow.md","body":"# R2164. Embedded angular isometry on the entire physical sphere by a weighted flow on its parallels\n\n**Proved.** The fixed R2151 material sphere and time interval admit a continuous spatial-$C^2$ movie of embeddings $Y_t$ with original initial map, exact angular Gram entry on every parallel, and the entire initial tangent metric at the two poles. It satisfies $\\delta_{\\rm mat}>.6635>.2D_0$ and $\\delta_E>.0653$. The physical image is specified by one scalar per latitude and time. Its embedding conclusion allows arbitrarily large meridian derivatives of that scalar. A bound on the other two Gram entries and the required normal tube remain separate.\n\nUse the physical R2151 movie $F_t$, the two fixed vertical mirror planes, and $W=\\operatorname{diag}(1,1,.12)$. The original weighted support of this embedded sphere is strictly positive. Consequently its projection along the flow $\\exp(uW)$ to the unit sphere is a diffeomorphism. Indeed every ray of this flow crosses the unit sphere once, the support makes the projection a local diffeomorphism, and compactness and simple connectivity of the unit sphere give degree one. Let $A_t$ be the horizontal diagonal map matching the initial first derivatives at both poles in [R2160](R2160-a-closed-global-angular-normalization-on-the-physical-fine-sphere.md). It commutes with $W$, takes the set of all flow orbits bijectively to itself, and preserves transversality. Thus $P=A_tF_t$ is also a single transverse graph over those orbits. [R2151](R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) · [R2245](R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md)\n\nFor each nonpolar latitude $x$, choose $s=s_t(x)$ by the one-dimensional equation\n$$\n L(s)=\\int_0^{2\\pi}|\\exp(sW)P_q|\\,dq\n     =L_0(x)=\\int_0^{2\\pi}\\sqrt{g_{*qq}}\\,dq .\n$$\nSince $.12I\\le W\\le I$, direct differentiation gives $.12\\le \\partial_s\\log L\\le1$; moreover $L(s)$ tends to zero and infinity at the two ends. There is a unique solution. The original relative Gram error $\\epsilon=.38\\,10^{-6}$ and the polar factors of $A_t$ imply\n$$\n \\sqrt{(1-\\epsilon)/(1+\\epsilon)}\n \\le L(0)/L_0 \\le \\sqrt{(1+\\epsilon)/(1-\\epsilon)},\\qquad\n |s|\\le {1\\over .24}\\log{1+\\epsilon\\over1-\\epsilon}<3.168\\,10^{-6}.\n$$\nSet $S=\\exp(sW)P$. Its projection along $W$ is exactly that of $P$ at every material label. In particular $S$ is a one-sheeted regular embedding whenever $s$ is spatially $C^2$. This does not require a small slope bound on $s$.\n\nOn the complete circle define $\\psi(x,0)=0$ and $\\int_0^{\\psi(x,q)}|S_q|=\\int_0^q\\sqrt{g_{*qq}}$. It is a circle diffeomorphism by the equal total lengths. The desired map is $Y(x,q)=S(x,\\psi(x,q))$. The two meridian reflections imply that $0,\\pi/2,\\pi,3\\pi/2$ are fixed by this angular reparametrization. On the meridian joins all transverse derivatives of order at most two of the length integrands agree in the common chart, by the matching of those derivatives of position as functions of longitude. The implicit functions thus match there and across the waist reflection.\n\nTo verify the poles, use $r$ as the physical polar material radius and divide both sides of the perimeter equation by $r$. The divided integrands are smooth one-sided in $r$ and in longitude in the first native strip, with strictly positive value at $r=0$. As in R2160 the horizontal first jets of $P$ equal those of $F_0$, the horizontal quadratic terms vanish, and vertical position has no linear term. At $s=0$ the divided perimeter discrepancy is therefore $O(r^2)$. The implicit derivative in $s$ is positive already at $r=0$, so $s=r^2 h(r)$ with smooth one-sided $h$. This scalar is spatially $C^2$ in the polar Cartesian coordinates, since its quadratic term is a constant multiple of $r^2$ and the remainder has zero two-jet there. It leaves both polar first jets unchanged. Also $|S_q|/r=L(q)+O(r^2)$ and $\\sqrt{g_{*qq}}/r=L(q)+O(r^2)$ with the same strictly positive $L(q)$. The implicit angular inverse satisfies $\\psi=q+r^2 h_1(r,q)$ with bounded derivatives through order two. Its material Cartesian change is the identity plus a term of order $r^3$ with vanishing two-jet, hence it is a spatial-$C^2$ diffeomorphism at each pole as well. All Taylor coefficients and the positive divisors vary continuously and uniformly over the compact time interval. At $t=0$ the affine factors are one, $s=0$ and $\\psi=q$.\n\n**Terminal witnesses.** Every singular value of $\\exp(sW)A_t$ lies between $.9999966$ and $1.0000034$. R2118 has initial waist radius above $1.3751$ and terminal waist radius below $.7102$ at $q=0$, with central antipodes. R2151 moves any such material point by less than $.000671$ at either endpoint. The new initial map is R2151 itself; the new terminal waist radius is below $1.0000034(.7102+.000671)$. The difference from the initial radius is therefore above $.6635$, the lower bound on the material discrepancy after every Euclidean alignment. The terminal R2118 outer shoulder witness has norm above $1.72$ with its antipode. The new terminal image contains an antipodal pair with half chord above $.9999966(1.72-.000671)$. Half its excess over the initial diameter bound $D_0<3.30795$ gives the claimed image discrepancy. [R2118](R2118-one-ppm-on-a-single-thick-closed-motion.md)\n\n**What the remaining geometry check measures.** All principal curvatures and the two-point normal tube depend only on $S$, before the angular reparametrization. For example, in regular coordinates\n$$\n S_x=e^{sW}(P_x+s_xWP),\\quad\n S_{xx}=e^{sW}(P_{xx}+2s_xWP_x+s_{xx}WP+s_x^2 W^2P),\\quad\n S_{xq}=e^{sW}(P_{xq}+s_xWP_q).\n$$\nThe scalar derivatives are $s_x=(L_0'-L_x)/L_s$ and $s_{xx}=(L_0''-L_{xx}-2L_{xs}s_x-L_{ss}s_x^2)/L_s$. The subscripts on $L(x,s)$ on the right are partial derivatives with independent $x,s$; at the pole use the divided perimeter. Thus only two derivatives of a single longitude-averaged scalar enter the physical image check. The angular inverse and its first meridian derivative are needed for the remaining material Gram entries, but no derivative of it enters the shape-operator or reach test.\n"}]},{"num":2168,"message":"Two scalar fields parametrize nearby embedded movies with the prescribed angular Gram entry","entry":"[R2168](results/R2168-two-scalar-fields-parametrize-nearby-embedded-movies-with-the-prescribed-angular-gram-entry.md) 精确固定角向度量后，两个标量场给出局部所有邻近对称嵌入，余下两项的导数含显式周长投影。","log":"Factored the physical material diffeomorphism and differentiated the true length and arclength equations. Test both remaining Gram components on the whole body.","files":[{"path":"results/R2168-two-scalar-fields-parametrize-nearby-embedded-movies-with-the-prescribed-angular-gram-entry.md","body":"# R2168. Two scalar fields parametrize nearby embedded movies with the prescribed angular Gram entry\n\n**Proved.** On a regular material annulus of the R2164 weighted graph, the two remaining Gram conditions can be posed as two equations for scalar fields, with closure, angular speed and embedding built into the actual position map. Locally this retains every nearby symmetric map satisfying the prescribed angular metric. On the fixed R2151 sphere the controls can be supported inside any union of such annuli; the original pole completion then applies.\n\nUse $W=\\operatorname{diag}(1,1,.12)$ and the original pole-aligned weighted graph $P$ of [R2164](R2164-embedded-angular-isometry-on-the-entire-physical-sphere-by-a-weighted-flow.md). Take a meridian material diffeomorphism $\\Phi(x,q)=(\\chi(x,q),q)$, $\\chi_x>0$, equal to the identity at the ends of a chosen collar, and a real height $u(x,q)$ along the $W$-flow. Both have the original mirror symmetries. Form\n$$\n H=e^{uW}P(\\chi,q).\n$$\nIts orbit projection is the same as that of $P\\circ\\Phi$, hence $H$ is a transverse, single-sheeted embedded graph for every finite $u$. At each $x$ solve the strictly increasing scalar equation $\\int|e^{sW}H_q|\\,dq=L_0(x)$. Let $S=e^{sW}H$, and use the unique circle diffeomorphism $\\psi$ based at $0$ given by $\\int_0^\\psi |S_q|=\\int_0^q\\sqrt{g_{*qq}}$. Then $Y(x,q)=S(x,\\psi(x,q))$ is a physical embedded map with the prescribed angular metric. In particular this construction permits $u$ to depend on both coordinates, and the meridian variation can change the material assignment of the shape. The orbit scalar $s$ may be absorbed into the angular mean of $u$. Spatial and temporal regularity are as in R2164; for local smooth controls in a native chart all operations are smooth. The charts on a meridian join require the indicated derivatives in a common regular meridian coordinate.\n\n**Local completeness.** On an annulus suppose $\\widetilde Y$ is another sufficiently $C^1$-nearby symmetric embedded map with the same angular metric, with the same exterior maps when support is imposed. Using the common orbit projection, write $\\widetilde Y(x,q)=e^{a(x,q)W}P(\\Xi(x,q))$ for a unique scalar $a$ and material diffeomorphism $\\Xi$. This local reference is the polar-aligned base graph, or its orbit-equivalent angular normalization; choose the reference material assignment with increasing second coordinate. Write $\\Xi(x,q)=(\\xi(x,q),\\theta(x,q))$. For maps sufficiently near the normalized base, $\\theta_q>0$ and $\\theta(x,0)=0$ by the mirrors. Factor $\\Xi=(\\chi,\\mathrm{id})\\circ(\\mathrm{id},\\theta)$ by $\\chi(x,z)=\\xi(x,\\theta(x,\\cdot)^{-1}(z))$; $\\chi_x=\\det D\\Xi/\\theta_q>0$. Set $u(x,z)=a(x,\\theta(x,\\cdot)^{-1}(z))$. Now $\\widetilde Y=H(x,\\theta(x,q))$. Since $\\widetilde Y$ already has the required speed, the raw length is $L_0$, so the scalar equation returns $s=0$ and the based angular inverse is exactly $\\theta$. Subtracting the angular mean of $u$ simply transfers that mean to $s$ and gives an optional scalar gauge. This statement concerns the smooth local class where the constructed fields have the required regularity. In particular the formula does not discard nearby physical solutions by imposing an independent ansatz on their images.\n\n**Derivative for actual position fits.** At a current angular-normalized map $F$ put $v=|F_q|$, $T=F_q/v$, $J=T\\cdot WF_q\\ge .12v$. A pair of infinitesimal control fields generates the raw Cartesian velocity $Z=\\mu WF+b F_x$. For desired angular tensor variation $H_0$, let\n$$\n k={H_0\\over 2v}-T\\cdot Z_q,\\qquad\n c={\\langle k\\rangle\\over\\langle J\\rangle},\\qquad\n h(q)={1\\over v(q)}\\int_0^q(k-cJ)\\,dq,\\qquad\n D=Z+cWF+hF_q.\n$$\nThese are the derivatives of perimeter balancing and angular reparametrization, with the target varied by $H_0$. Indeed $T\\cdot D_q=T\\cdot Z_q+cJ+(hv)_q=H_0/(2v)$, and periodicity determines $c$. Since $\\langle J\\rangle\\ge .12\\langle v\\rangle$, the scalar denominator is uniformly controlled relative to the circumference. The based primitive and its meridian derivative have the sup-norm bounds of R2156 with $J,J_x$ replacing $v,v_x$ in the perimeter terms. The remaining rows on the physical surface are $2F_x\\cdot D_x$ and $F_x\\cdot D_q+F_q\\cdot D_x$. For a radially separated control $b(x)f(q)$ or $\\mu(x)f(q)$ only the control amplitude and its first derivative occur. A nonlinear candidate is checked by evaluating $H,S,Y$ again, which also gives the true principal curvatures from the image $S$. [Whole-parallel estimates](R2156-an-explicit-right-inverse-for-the-angular-metric-on-complete-physical-parallels.md)\n\nNeither local completeness nor surjectivity of the single angular row proves that the two residual equations admit a solution with the required shape and time variation. No decrease rate for their solutions is asserted.\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
