@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2616（A bounded sixfold nonzero Galois trace of the actual original-kernel source coefficient）**。R2612 归一中心在固定相位为非零 $a_p\in M_p$，次数素于 $p$，普通 $O(p)$、惯性 $O(p^2)$。存在六个真实共轭的积全迹非零，赋值普通 $O(p)$、惯性 $O(p^2/\log p)$；若有阶与三互素或奇阶的支撑，分别二重或三重即够。[完整证明](results/R2616-a-bounded-sixfold-nonzero-galois-trace-of-the-actual-original-kernel-source-coefficient.md)。
+
 - **R2615（A single Tate-module quotient of the exterior unramified Iwasawa module from failure on the original first wild orbit）**。原一次野轨若消失，每个外分裂 $\ell$ 的同一单侧 CM 塔有处处不分歧且指定处全分裂的相容商 $T_\lambda A\otimes I(C_p)$，各层得 $(\mathbf Z/\ell^j)^{p-1}$ 指定商。外特征理想含指定位根因子，几何特征空间维数至少 $p-1$。[完整证明](results/R2615-a-single-tate-module-quotient-of-the-exterior-unramified-iwasawa-module-from-failure-on-the-original-first-wild-orbit.md)。
 
 - **R2614（A nonatomic Euler product forces strict half-length and density-one nonvanishing in moving cyclotomic packets）**。固定阶 $d\ge3$ 与固定二次扭，奇广义 Bernoulli 轨道总 $p$ 长在同余集相对密度一处严格小于 $\varphi(d)/2$，坏素数至 $X$ 为 $O(X/(\log X)^{11/10-\epsilon})$。超过半数移动指标非零，$d=3,4,6$ 全非零，任意固定多二次域与这些圆分子域合成全 $p$ 类群为零。[完整证明](results/R2614-a-nonatomic-euler-product-forces-strict-half-length-and-density-one-nonvanishing-in-moving-cyclotomic-packets.md)。
