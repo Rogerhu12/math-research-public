@@ -1317,6 +1317,9 @@ def main():
     if hashlib.sha256((root/spec['input']).read_bytes()).hexdigest()!=spec['sha']:raise ValueError('changed original surface')
     raw=np.load(root/spec['input']);V,Ks,K,n=arc.controls(cfg,raw);src.waist_k=Ks;scale=src.exact(raw['x'][0]).exp()
     old=json.loads((root/'certified-118-interval-three-arc-correction.json').read_text())
+    if cfg0.get('directed_moments'):
+        import r940_integrate_the_area_and_total_mean_curvature_of_the_actual_calibrated_sphere_with_directed_gauss_remainders as directed
+        return directed.run(cfg0,root,out,cfg,V,K,n,scale,Ks,old)
     if cfg0.get('constrained_moment_archive'):
         with np.load(root/'continued-true-normal-moment-correction-1.npz',allow_pickle=False) as saved:
             parent=(saved['times'].copy(),saved['independent'].copy())
