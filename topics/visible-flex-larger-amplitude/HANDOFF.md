@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: dca51e76ab9f33f17201225eeac7d018943ab363
+Latest README comparison: 111811c319f656c17ed11cd22588bf31c2f7eb1f
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/9a93954af8e6e9855b976856189632382deb0924/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -63,3 +63,5 @@ Latest README comparison: dca51e76ab9f33f17201225eeac7d018943ab363
 [R2674](results/R2674-minimax-cost-at-all-thirty-eight-physical-clocks.md) 全 38 钟共用初面线性二次型最坏价由 2.134723 降到 1.462089 个 1e−11 单位，单独压十三钟会损害其他时刻。
 
 [R2635](results/R2635-directed-whole-time-cauchy-circle-gram-derivatives.md) 全时整圈 x=1/4 三分量 Gram 的 36 个带符号导数包络。
+
+[R2639](results/R2639-periodic-primitive-and-radial-price-on-the-physical-patches.md) 真位置角原函数和径向平移六钟仍高于原肩带峰值。
