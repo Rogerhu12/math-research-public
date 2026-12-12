@@ -27,3 +27,5 @@
 - [R2409](results/R2409-all-periodic-cell-stresses-and-the-cost-of-transverse-amplitude-transport.md) 双幅非零周期波的测度对偶完全分类，单线 Airy 势给出有限波长下小振幅过渡输运的主阶下界。
 
 - [R2413](results/R2413-the-transverse-transport-stress-prices-the-full-cubic-gram-coefficient-exactly.md) 两支 tent 应力精确提取全幅三阶传输误差，含核范数线价与面价、有限步五阶余量和过渡宽度下界。
+
+- [R2374](results/R2374-transverse-transport-and-an-energy-preserving-profile-for-the-entire-cubic-obstruction.md) 完整三阶应力价只有两组单变量函数。借单支 Burgers 相位变形，精确保留目标平方能量并消掉额外二次谐波，零振幅过渡也无除零。仍须付横向输运。
