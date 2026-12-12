@@ -39,3 +39,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.871.** [A fixed Taylor coefficient for the first wild angular component on the modular curve](results/R57-871.md). 惰性 p 的野分歧点在整参数上恰有赋值一。固定展开的线性项为零，p+2 次项在 p 上整。若原 Ш[p] 非零，则该项在 p 上所有素位都被 p 整除。
 
 - **R57.872.** [Small-order tame weights at a split study prime](results/R57-872.md). 选择低阶特征补偿椭圆单位的高阶导数。两行同时在相对密度一的分裂 p 上有 s_p≤(1/2+o(1))φ(p−1)。任意 ε>0 都有固定素数级数使两行最终满足 s_p≤εp。
+
+- **R57.873.** [The first shifted weight and the obligatory local valuations](results/R57-873.md). 绝对收敛边界的角特征非零，乘法群 Parseval 和分歧赋值同时估计，给每个充分大分裂素数的原通常 Selmer 维数上界 (3/4+o(1))φ(p−1)≤(3/8+o(1))p。
