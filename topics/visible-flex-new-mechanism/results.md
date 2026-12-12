@@ -496,3 +496,5 @@
 [六次球真实抛物折点与正曲率质量](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#independent-physical-changes-at-refined-material-maxima-and-parabolic-folds)。另两次真实法图步同时降低闭圈比与冻结初张量误差；独立正负片在次高末足改善其局部应变。
 
 - R940 已证明 [对角镜接转动腰谐](results/R940-turning-the-first-waist-harmonic-through-a-single-diagonal-mirror-and-a-section-test.md) 任紧集镜截面只有有限等形类；中盘可留正弦首谐与非对角极曲率，解实物。
+
+[全圈抛物折点的共同法速](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#a-common-normal-speed-moves-all-ordinary-curvature-folds-in-the-same-direction)使正Gauss质量的一变在每条普通折叠弧同号。紧时间族有统一的小质量调节窗，真实面积与总均曲率可按原双积分恢复。
