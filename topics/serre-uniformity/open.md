@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-first-odd-gluing-term-at-every-true-pole-over-the-actual-cartan-field**](results/R2119-first-odd-gluing-term-at-every-true-pole-over-the-actual-cartan-field.md) 已证明。奇标量粘合的三个典范偶标记归一化乘积与共轭之商 W_r 属于原域 K，范数一且 h(W_r)≪H。任一真极点 q 有 v_q(W_r−1)=b_r(−v_q(j)/p)，其中 b_r=(r+μ²−fμ)/(2f)≈√p，首项系数为显式非零分圆差。无小分裂素数前提。
+
+有限极点深度对每个 p 均够多；整点或实部占主导时需排除三项完整椭圆级数的极小值。 在实处把最短二元项按竖直频率分组，用不共享的单个频率控制解析函数的零点。
+
 [**R2119-an-odd-scalar-gluing-with-even-binary-lattice-at-every-exceptional-prime**](results/R2119-an-odd-scalar-gluing-with-even-binary-lattice-at-every-exceptional-prime.md) 已证明。按 p mod 8 取 f=7,17,3,5 之一，在原域 K 上用 f 处标量及 p 处无迹旋转同时粘合。得到 p^{1/2+o(1)} 个不同偶二元最小值 r≈√p/40 和共轭主极化三维簇。典范三个偶标记的角向上标均为零或纯竖直，并算出共轭周期相位。
 
 改变小粘合层使纯竖直最低项适用于每个实际 p；还需在每个真极点和无穷处排除共轭相位的首次抵消。 由单一最短二元向量计算三个标记乘积与共轭之商的首个非零项。
