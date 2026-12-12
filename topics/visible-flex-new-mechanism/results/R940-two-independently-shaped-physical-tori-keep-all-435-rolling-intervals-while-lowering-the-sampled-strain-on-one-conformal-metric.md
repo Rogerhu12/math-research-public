@@ -108,3 +108,15 @@ For a two-sided quantitative density comparison, let \(m_i^2=e^{2u_i}\), \(H_i=\
  (1+\epsilon){s^2\over r_-^2}(m_0^2(x)+H_0s^2/8)+H_1r_-^2/8 .
 \]
 With uniformly bounded coefficients, injectivity radii bounded below and \(\delta=O(\epsilon)\), a source radius of order \(\epsilon^{1/3}\) gives an \(O(\epsilon^{2/3})\) pointwise comparison. The comparison uses each physical surface’s flat metric and conformal factor and the same original material target \(g\).
+
+## Four anchored density bands applied to the accepted harmonic surface
+
+The physical input is the accepted harmonic half-step with verified, uninterrupted rolling geometry on all 435 segments. Independent review of the original program and its 1,740 focal and two-point output rows confirms the selected Cartesian array. At the other candidate's last two difficult time intervals, 169 and 96 focal rectangles respectively remained unresolved. The accepted candidate's finite squared-stretch range was \([0.6833495749635567,1.3188291164463486]\).
+
+For the new deformation use the marked material origin \(x_*=0\) for both the static tensor and each actual surface. Let \(U=x+p\) be the degree-one marked harmonic map with periodic corrector \(p\), \(D=dU\), \(J=\det D>0\), \(A=\int\rho\), and \(b=\sqrt{\rho J/A}\). Each complex coefficient
+\[
+ c_k=\int b\,e^{-2\pi i k\cdot(U-U(x_*))}\,dx
+\]
+is independent of the additive normalization of either harmonic coordinate. Group the independent integer waves of length at most eight in four disjoint bands: the origin, and the successive ranges of squared length \(1\)–\(4\), \(5\)–\(16\), and \(17\)–\(64\). Each band compares its complete complex coefficient vector with the corresponding vector of the same static metric. In the discrete trigonometric representation, let \(\ell_i\) be the exact interpolation weights for a potential at the material origin. In the two Poisson adjoints for a real band response with phase function \(\phi\), the marked-origin contribution at node \(i\) is \(-N\ell_i\operatorname{mean}(b\,\partial_j\phi)\); here \(N\) is the number of spatial samples. This is the transpose of the same evaluation used in the forward coefficients. The material grid offset may differ between the optimization and independent appraisal. The origin has the same physical material address on both grids.
+
+The normal loads from these four discrepancies are combined with the physical period, area and signed metric loads at 19 actual time knots. The endpoint diameters and signed displacements are evaluated on each candidate's own new Cartesian array. A selected array also requires its complete continuous rolling geometry. The higher-frequency source loads remain finite-band approximation data.
