@@ -27,11 +27,11 @@
       "normal_square_support": {
         "initial_supports": [
           0,
-          0.002,
-          0.004,
-          -0.002
+          0
         ],
-        "initial_diameter_upper": 2.98824
+        "initial_diameter_upper": 2.98824,
+        "free_axis_modes": true,
+        "terminal_angle": 0.0002
       }
     }
   }
