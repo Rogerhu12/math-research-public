@@ -39,3 +39,48 @@ The same argument applies to a compact smooth movie whose reach is uniformly str
 Consequently \(S^2=R^{-2}I\) almost everywhere in spacetime in a dense set of \(C_tC^1\) limits with reach at least \(R\) at every time. Continuity into \(L^2\) of the spatial Hessian at any fixed time is also a residual property by the same smoothing argument, so one may additionally impose the a.e. equality at a prescribed countable set of individual times. To see the contradiction for evaluation at one of these times, use a spatial perturbation at that time and a sufficiently narrow temporal cutoff about it. If the initial map is fixed, support the movable perturbations away from initial time and omit initial time from the extra evaluation constraints. Fixed marks and an original strict tolerance for the material metric or either displacement can be preserved in these approximations. This statement gives no \(C_tC^2\) regularity for the limit movie.
 
 On a doubly saturated surface one has \(K=\pm R^{-2}\) almost everywhere, and the differential of \(RN\) preserves lengths almost everywhere. This Gauss map may fold. An open set on which \(K=-R^{-2}\) almost everywhere would have \(H=0\) there. Local isothermal coordinates turn the weak mean-curvature equation into \(\Delta X=0\), giving a smooth minimal surface with strictly negative constant curvature. This is impossible, for example by the minimal-surface identity \(\Delta_g\log(-K)=4K\) on the nonumbilic region. These observations concern the actual rough surfaces. A variational pressure balance at a particular limiting maximizer is an additional constraint and has not been established for them.
+
+### Quantitative exclusion of a nearly maximally negative intrinsic disk in a rough saturated surface
+
+Consider any \(C^{1,1}\) conformal immersion of the Euclidean unit disk \(D\) with \(g=e^{2u}|dz|^2\), two-sided curvature bound \(1/R\), and at least one principal curvature of absolute value \(1/R\) almost everywhere. Assume \(0<m\le e^u\le M\), \(\|\nabla u\|_\infty\le U\) in this chart. The norm below uses Euclidean area in \(D\). Put
+\[
+ b_*=\frac{m^2}{2R},\qquad L_*=\frac{M^2}{2R},\qquad V_*=M^2(1+2U),\qquad
+ d_*=\min\{1/4,\ b_* /(128\sqrt2 L_*)\}.
+\]
+The actual mean curvature \(H\) obeys
+\[
+ \|H\|_{L^2(D)}\ \ge\
+ B_*=\min\left\{\frac{\sqrt\pi d_* b_*}{4 V_*},
+ \frac{\pi m^2/(6R^2)}{(32V_*/b_*)\sqrt{\pi/3}+(4M^2/R)\sqrt{\pi/20}}\right\}.
+\]
+Thus if \(-R^{-2}\le K\le-R^{-2}+\delta\) almost everywhere throughout this disk, one must have \(\delta\ge2B_*/(\sqrt\pi R)\). In the doubly saturated case the set \(K=+R^{-2}\) in the unit disk has physical area at least \(m^2R^2B_*^2\). The disk may be any smaller material disk rescaled into the displayed chart, with \(m,M,U\) recomputed in those coordinates.
+
+Take \(Q=-N\cdot X_{zz}\) and the outward sign \(H=\operatorname{tr}(dN)/2\). The a.e. Gauss equation, saturation and the weak Codazzi equation give
+\[
+ K=2|H|/R-R^{-2},\qquad
+ |Q|=\frac{e^{2u}}{2R}(1-R|H|),\qquad
+ \bar\partial Q=\tfrac12 e^{2u}\partial H .
+\]
+The last identity is distributional, with \(e^{2u}\partial H=\partial(e^{2u}H)-H\,\partial(e^{2u})\). It follows by using the usual metric connection in the weak Codazzi identities for the \(L^\infty\) second form. Equivalently, mollify the conformal immersion locally in fixed coordinates in the Cartesian Gauss–Codazzi identities, pass in every finite \(W^{2,p}\), and then specialize the limiting Christoffel coefficients to the conformal metric. No derivatives of \(H\) as a function are required.
+
+Let \(\mathcal C\) be the Cauchy transform, \(\bar\partial\mathcal C=I\), and let \(\mathcal S=\partial\mathcal C\) be the Beurling transform on the plane. Extend the two inputs below by zero outside the disk. The function
+\[
+ A=Q-\tfrac12\mathcal S({\bf1}_D e^{2u}H)
+       +\tfrac12\mathcal C({\bf1}_D H\partial e^{2u})
+\]
+is holomorphic in \(D\) by the distributional identity. The Beurling transform is an \(L^2\) isometry by its unit-modulus Fourier multiplier. On pairs of points of \(D\) the Cauchy transform uses a kernel bounded in absolute value by \((\pi|z|)^{-1}{\bf1}_{|z|\le2}\), whose \(L^1\) norm is four. Since \(|\partial e^{2u}|\le M^2U\), it follows that
+\[
+ E=\left\|\,|A|-\frac{e^{2u}}{2R}\right\|_{L^2(D)}
+       \le V_*\|H\|_{L^2(D)}.
+\]
+If \(E\ge\sqrt\pi d_* b_*/4\), the first alternative already yields the claim. Otherwise \(\|A\|_2\le 2\sqrt\pi L_*\). The Taylor series mean-square estimate on every interior disk of radius \(1/4\) gives \(|A'|\le32\sqrt2 L_*\) on \(|z|\le3/4\). A value \(|A(z)|<b_*/2\) on the half disk would give \(|A|\le3b_*/4\) on the disk of radius \(d_*\) about \(z\), contradicting the upper bound for \(E\). Thus \(\log|A|\) is harmonic on the half disk and
+\[
+ \|2u-\log(2R)-\log|A|\|_{L^2(D_{1/2})}\le 2E/b_* .
+\]
+Take \(\psi=(1-4|z|^2)_+^2\). It and its first derivatives vanish on the boundary of its support. Its integral, its \(L^2\) norm and the \(L^2\) norm of its Laplacian are \(\pi/12,\sqrt{\pi/20},16\sqrt{\pi/3}\), respectively. Test \(\Delta u=-Ke^{2u}\) against \(\psi\) and subtract the harmonic logarithm. This gives
+\[
+ \frac{2m^2}{R^2}\int\psi
+ \le \frac{2V_*}{b_*}\|H\|_2\|\Delta\psi\|_2
+      +\frac{4M^2}{R}\|H\|_2\|\psi\|_2,
+\]
+proving the second alternative and the stated consequences. No continuity of the intrinsic curvature or the active principal line enters this disk estimate.
