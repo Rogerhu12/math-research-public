@@ -400,3 +400,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 16:09:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 [短触弦真圆弧化](results/R940-every-short-two-point-contact-is-a-probability-of-focal-variations-on-a-real-circle.md) 任弦<2R的极值法球两足之间整条劣圆弧在真面上，其变分精确等于弧上焦变分的正概率平均。保二阶强校准，余对径纯零阶。
 
 - 2026-12-12 17:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 [JT54加入定宽并逐时精确等面积](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md#the-108-span-sphere-after-a-fixed-insertion-and-exact-area-normalization)，整时同静靶<914.002 ppm，末两签>.3002197D₀、去标>1.86×10⁻⁷；全管>.29869545，余为其真实十分之一初径。另得[两个正镜宽的全时双矩数窗](results/R940-two-positive-mirror-widths-and-a-degree-45-schlafli-primitive-price-both-moments-on-the-whole-degree-eighteen-sphere.md)及T18的45次Schläfli时间原函数，连续余<.000170，55个钟尚待合证。
+
+[出平材纬的真实空间桥](results/R940-true-spatial-Hu-bridge-sections-leave-the-normal-circle-class-while-keeping-the-complete-rolling-and-endpoint-bounds.md)保整管>.26993053、两签>.30732437D₀、去标>.15041819D₀；四足混积>.0001676742。固定新两端均值度量，3265728时材盒、1632960正叶、零余，严证 E≤.412。
