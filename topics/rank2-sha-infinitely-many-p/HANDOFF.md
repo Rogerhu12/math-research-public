@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2712：A globally divided actual companion point whose two residue reductions test the entire original primary
-
-同一正异常 $q$ 有 $\pi_B\equiv1+p^h\bmod p^{h+1}$，$Q$ 生两半约化且通常 $\Sha(B/L_q)[p^\infty]=0$。原分子 $U_q$ 的 $D U_q/p^h$ 是实际全局 $p$ 整点。两半约化差 $y_q$ 满足 $\min(h,2v_p y_q)=\min(h,2v_p\log M(q))$，原通常主部有限当且仅当某 $h,q$ 有 $2v_p y_q<h$，有限时任意 $h>t_p$ 可达到 $v_p y_q=t_p/2$。[完整证明](results/R2712-a-globally-divided-actual-companion-point-whose-two-residue-reductions-test-the-entire-original-primary.md)。
-
 ### R2713：All moving variables and all old translates in the exact CM Hecke series of the angular table
 
 三曲线角表的全部旧平移在每个 $m\equiv1\bmod720$ 有整变量 Hecke 等式。保留二元实参的范数 $m$ 求和除十二恰为 $\sum_{N\mathfrak a=m}\psi_B(\mathfrak a)T_h(\psi_B(\mathfrak a)z)$。正次齐次矩是同一 $\psi_B^{k+1}$ 在固定级别的系数。任一大分裂 $p$ 限制到两坐标均为单位并按比值推前后，整级数为原角测度乘同一普通稳定形式，含所有 $p$ 倍指标。[完整证明](results/R2713-all-moving-variables-and-all-old-translates-in-the-exact-cm-hecke-series-of-the-angular-table.md)。
+
+### R2714：Independent integer values of the original modular symbols at the same rational marks in every minus-one progression
+
+固定模形式的同余周期像稳定为非零整格。每个 $-1$ 进度均能选同一批 $1/(L_*\ell_i)$，对真整模符号独立切换有限菜单，指定幂级 Kummer 指数和 Poincaré Frobenius 可同时固定。原始张量在真圆分单位格有自然整提升，任意多个对角块可统一为 $2C$ 的单位块。任意预先固定的有限有理标记都可被另一个 $-1$ 进度全部杀掉。尚未排除其余项抵消。[完整证明](results/R2714-independent-integer-values-of-the-original-modular-symbols-at-the-same-rational-marks-in-every-minus-one-progression.md)。
