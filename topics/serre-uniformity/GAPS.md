@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-a-conic-count-for-dual-norms-in-two-different-trace-planes**](results/R2119-a-conic-count-for-dual-norms-in-two-different-trace-planes.md) 已证明。比较两个迹平面的对偶理想范数。固定本原连接理想 J 和生成元模 P 的读数后，用 J 的整除性和配重有理逼近把候选数压到 D^{o(1)}(1+√(DL)/P)(1+D/(P^{3/2}L^{1/4}))，L=NJ≤O(√D) 非平方。允许复合 P、迹分母与 P 不互素。
+
+需证明有足够多原迹平面，且同一差类与相同分母的连接生成元只有次幂多种剩余读数。
+
 [**R2119-a-true-pole-only-conductor-at-twice-the-original-depth-with-no-coefficient-prime-exception**](results/R2119-a-true-pole-only-conductor-at-twice-the-original-depth-with-no-coefficient-prime-exception.md) 已证明。二处分歧且符号相消时，任意原深度 n，奇深真极点和深度未达 2n 的真极点并集乘积 C 满足 1≪(DC)^ε h_K√D(p^{-n}+C/p^{2n+k})，k 是最浅 p 深度截到 2n−1。无本位约化和同余例外。若 D≤p^{(1−δ)n} 则 DC≥p^{(2n+k)(1−o(1))}，只含真极点。
 
 当 h_K>1 时已有判别式下界使这一计数未达实际范围。类数一时仍须排除任大单个真极点和任深分母。
