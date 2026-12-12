@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-power-exclusion-for-the-ramified-binary-cubic-product-with-variable-base-order**](results/R2119-a-power-exclusion-for-the-ramified-binary-cubic-product-with-variable-base-order.md) 已证明。在 θ=βψ 于 p 分歧、于 2 未歧且 2 在共同 K 惰性的分支，写 M=Dc² 为去 p 后的导子。证明 MD² log⁸(2D) log²(2M) ≫ p/log⁴ p，即 M≫p^{1/3}/log^{14/3} p，固定域 M≫_K p/log⁶ p。对有序线对的真实尖差用两个小的分裂素数杀挠，每个主系列保留同一尖首频率。
+
+当二挠符号域不同，二挠三次角不能直接同 p 角相乘。仍须覆盖二处分裂与其它局部类型，或从无共同二次域的原点提取有用的扭曲。 考察由二挠标记的符号而非三次角给出的 4p² 新商，并检验高阶旋转字符同整投影兼容性。
+
 [**R2119-integrality-from-all-split-pair-types-on-the-ramified-binary-cubic-branch**](results/R2119-integrality-from-all-split-pair-types-on-the-ramified-binary-cubic-branch.md) 已证明。二挠 S₃ 与 p 旋转三商共用 K，2 在 K 惰性，任一混合三次 θ 在 p 分歧而在 2 未歧。写原始导子 pc，M=Dc²。上篇 N≥3 即迫使原 j 为整数，特别 M≤c₀p/log²p 即可。所有有序 p 线对的轨道使主系列投影不损失，全部 α 在同一真尖首项的乘法反演给出矛盾。
 
 仍须排除该范围内的整点。涉及 X₀(2p²) 的真实极限尖未必有理，必须同时控制尖差和实际除子。 在该支应用分型的短整 Hecke 对应，在复尖处同时杀掉有界次挠点和有理圆分尖差，比较两维周期。
