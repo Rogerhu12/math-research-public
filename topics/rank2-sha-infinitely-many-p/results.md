@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2226（The irreducible projective jet locus, its affine cone and algebraic independence at polynomial weights）**。任意有限组同线 theta 截面的正六倍权射影闭包不可约，真实仿射轨道闭包为权直线乘射影锥。导数线性无关的多项式权抽样使原 $E_{225}$ 导数列代数独立。有限符号关系和射线迹使标准化 $5625$ 参考十六个系数全有理。[完整证明](results/R2226-the-irreducible-projective-jet-locus-its-affine-cone-and-algebraic-independence-at-polynomial-weights.md)。
+
 - **R2225（A height bound for ordinary Artin coverage and a linear multiplier criterion）**。纯原始理想所见 Artin 类在严格对偶商中的比例至多 $O_E((1+\widehat h(W))/(m\log p\cdot|\Sha[p^m]|))$。线性乘数的正比例覆盖即可迫使原残余群为零。给有限窗口的纯端全实现，利用 Streng 证明各深度互异原始支撑存在。[完整证明](results/R2225-a-height-bound-for-ordinary-artin-coverage-and-a-linear-multiplier-criterion.md)。
 
 - **R2224（Integral point saturation, independent abelian conductor relations, and a uniform height threshold）**。普通两步可解塔中，$E(V)$ 的整饱和模去指定除点给整个通常主部。独立阿贝尔导子塔的饱和指数 $I_j=\prod_{i<j}|\Sha[p^i]|$，二阶对数差最终为原可除余秩。全 $K^{\rm ab}$ 任一非零原类的厚度 $n$ 代表去迹后标准高度至少 $(1-p^{-a})\beta_E p^{2n}/2$。[完整证明](results/R2224-integral-point-saturation-independent-abelian-conductor-relations-and-a-uniform-height-threshold.md)。

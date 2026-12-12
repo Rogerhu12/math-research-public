@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5adaa17c7c58ce283680b2cec9d9c9b665e96733
+最近读过的提交：b79ee4ab14512c3ddb8edbf974fa198cc5a772ad
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -41,3 +41,7 @@
 ### R2225：A height bound for ordinary Artin coverage and a linear multiplier criterion
 
 纯原始理想所见 Artin 类在严格对偶商中的比例至多 $O_E((1+\widehat h(W))/(m\log p\cdot|\Sha[p^m]|))$。线性乘数的正比例覆盖即可迫使原残余群为零。给有限窗口的纯端全实现，利用 Streng 证明各深度互异原始支撑存在。[完整证明](results/R2225-a-height-bound-for-ordinary-artin-coverage-and-a-linear-multiplier-criterion.md)。
+
+### R2226：The irreducible projective jet locus, its affine cone and algebraic independence at polynomial weights
+
+任意有限组同线 theta 截面的正六倍权射影闭包不可约，真实仿射轨道闭包为权直线乘射影锥。导数线性无关的多项式权抽样使原 $E_{225}$ 导数列代数独立。有限符号关系和射线迹使标准化 $5625$ 参考十六个系数全有理。[完整证明](results/R2226-the-irreducible-projective-jet-locus-its-affine-cone-and-algebraic-independence-at-polynomial-weights.md)。
