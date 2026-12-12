@@ -11,7 +11,7 @@ import r940_recover_the_canonical_round_directions_of_the_true_eighteenth_degree
 import r940_change_nine_physical_fields_on_the_degree_eighteen_sphere_by_the_mixed_harmonic_area_moment_jacobian as adjoints
 
 
-def physical_jets(cfg, raw, root, nr, na, radial_offsets):
+def physical_jets(cfg, raw, root, nr, na, radial_offsets, second=False):
     """Return (X,d_v X,d_phi X) on the upper quarter-sphere at real quadrature sites."""
     names = {'spline', 'C0', 'waist', 'oval_points', 'waist_angles', 'drift',
              'dot', 'cross', 'gram', 'pencil', 'Nodes', 'Image', 'Joint', 'interpolation'}
@@ -28,15 +28,19 @@ def physical_jets(cfg, raw, root, nr, na, radial_offsets):
     joint = env['Joint'](cfg, stage, rows, float(raw['K']))
     first = []
     for model, packed in zip(joint.ims, joint.unpack(raw['x'])):
-        data = model.map(packed)[:3].transpose(0, 2, 3, 1).copy()
-        data[1] *= joint.N.L
-        data[2] *= (joint.N.C*(1-joint.N.v))[:, None, None]
+        pairs = joint.N.pairs if second else joint.N.pairs[:3]
+        data = model.map(packed)[:len(pairs)].transpose(0, 2, 3, 1).copy()
+        angular_scale = (joint.N.C*(1-joint.N.v))[:, None, None]
+        for index, (i, j) in enumerate(pairs):
+            data[index] *= joint.N.L**i * angular_scale**j
         first.append(data)
     first = first[1:]+first[:1]
     reflected = []
     for data in first[-2::-1]:
         other = data[:, :, ::-1, :][:, :, :, [1, 0, 2]].copy()
         other[2] *= -1
+        if second:
+            other[4] *= -1  # the mixed derivative also reverses under the angular reflection
         reflected.append(other)
     return np.stack(first+reflected), env['interpolation']
 
@@ -76,10 +80,10 @@ def full_hemisphere_positions(jet, material):
     return np.stack((samples, samples*np.array([1., 1., -1.])), axis=1)
 
 
-def evaluate(jet, material, modes, coefficients, derivatives):
+def evaluate(jet, material, modes, coefficients, derivatives, capture_capacity=False):
     upper = full_hemisphere_positions(jet, material)
     pos = upper[:, :, 0]
-    raw = upper[:, :, 1:].transpose(0, 1, 3, 4, 2, 5)
+    raw = upper[:, :, 1:3].transpose(0, 1, 3, 4, 2, 5)
     coeff = np.asarray(coefficients).reshape(3, 3)
     k = np.arange(1, 4)
     diag = 1 + np.sum(k*coeff*np.cos(pos[..., None]*k), axis=-1)
@@ -104,6 +108,17 @@ def evaluate(jet, material, modes, coefficients, derivatives):
     area = float(4*measure.sum())
     moments = 4*(measure.ravel()@phi)
     capacities = (uv*(matrix@uv)).sum(axis=0)
+    if capture_capacity:
+        if len(jet)!=6 or np.any(coeff):
+            raise ValueError('the capacity uses the two jets of the raw physical film')
+        normal = np.cross(tang[..., 1, :], tang[..., 0, :])
+        normal /= np.linalg.norm(normal, axis=-1)[..., None]
+        normal[:, 1] *= -1
+        b = -np.einsum('qhcrai,qhrai->qhrac', upper[:, :, 3:], normal)
+        H = (inverse[..., 0, 0]*b[..., 0]+2*inverse[..., 0, 1]*b[..., 1]
+             +inverse[..., 1, 1]*b[..., 2])/2
+        K = (b[..., 0]*b[..., 2]-b[..., 1]**2)/np.linalg.det(gram)
+        return moments/area, area, capacities, 4*measure.ravel()/area, H.ravel(), K.ravel(), phi
     if not derivatives:
         return moments/area, area, capacities
     m = len(modes)
@@ -167,6 +182,8 @@ def round_check():
 def run(options, root, out, cfg, raw):
     round_check()
     s = options['joint_time_sections']['true_cartesian_area_loads']
+    if s.get('signed_capacity_radius'):
+        return signed_capacity(s, root, out, cfg, raw)
     modes = [(n, m) for n in range(s['degree']+1) for m in range(n+1)]
     def negative_sobolev_weight(n, m):
         if n==0 and m==0:
@@ -228,3 +245,67 @@ def run(options, root, out, cfg, raw):
               json.dumps([{k:row[k] for k in ('clock','area','before','after','transferred','audit')}
                           for row in records]), flush=True)
         coarse = coefficients
+
+
+def signed_capacity(settings, root, out, cfg, raw):
+    """Price the first-order physical normal change with area and total mean curvature fixed."""
+    degrees = settings['capacity_degrees']
+    top = max(degrees)
+    modes = [(n,m) for n in range(top+1) for m in range(n+1)]
+    c = 1/float(settings['signed_capacity_radius'])
+    tables = []
+    for nr, na, order in settings['meshes']:
+        off, wr = np.polynomial.legendre.leggauss(order)
+        off, wr = (off+1)/2, wr/2
+        positions, interpolation = physical_jets(cfg, raw, root, nr, na, off, second=True)
+        mat = material_integration(nr, na, off, wr)
+        records = []
+        for clock in settings['clocks']:
+            t = (1-np.cos(np.pi*clock/36))/2
+            jet = np.einsum('j,jirak->irak', interpolation(19,t)[0], positions)
+            obs, area, energies, w, H, K, modes_at_nodes = evaluate(
+                jet, mat, modes, np.zeros(9), False, capture_capacity=True)
+            if clock==0:
+                initial = obs.copy()
+            P = (1+K/c**2)/2
+            Q = H/c
+            plus = (P+Q)/2
+            minus = (P-Q)/2
+            if min(plus.min(),minus.min())<=0:
+                raise ValueError('true-node principal-radius check or orientation failed')
+            mplus, mminus = w@plus, w@minus
+            V = modes_at_nodes[:,1:]
+            mean_plus = (w*plus)@V/mplus
+            mean_minus = (w*minus)@V/mminus
+            Vp, Vm = V-mean_plus, V-mean_minus
+            gram = (Vp.T*((w*plus)))@Vp + (Vm.T*((w*minus)))@Vm
+            mask_energy = np.sum(w*(P-Q*Q/P))
+            denominator = w@P - (w@Q)**2/(w@P)
+            curvature_area = float(area*(w@K))
+            if abs(curvature_area-4*np.pi)>.12 or abs(area*(w@H)-18.107)>.08:
+                raise ValueError('integrated Gaussian or mean curvature disagrees with the true closed body')
+            row = dict(clock=clock,area=area,mean=float(area*(w@H)),gauss=curvature_area,
+                       willmore=float(area*(w@(H*H))),corner_mass=[mplus,mminus],
+                       mixing=mask_energy,angle_factor=mask_energy/denominator,
+                       min_node=float(P.min()),capacities=energies.tolist(),fits=[])
+            for last in degrees:
+                count = (last+1)*(last+2)//2-1
+                target = (initial-obs)[1:count+1]
+                block = gram[:count,:count]
+                eig = np.linalg.eigvalsh(block)
+                if eig[0]<=0:
+                    raise ValueError('normalized moment block is singular on this grid')
+                coef = np.linalg.solve(block,target)
+                fp = Vp[:,:count]@coef/(2*c)
+                fm = -(Vm[:,:count]@coef)/(2*c)
+                computed = 2*c*(V[:,:count].T@(w*(plus*fp-minus*fm)))
+                residual = np.max(abs(computed-target))
+                row['fits'].append(dict(degree=last,smallest=float(eig[0]),largest=float(eig[-1]),
+                    load_distance=float(np.linalg.norm(target)),rms_normal_speed=float(np.sqrt(w@(plus*fp**2+minus*fm**2))),
+                    maximum_tested_speed=float(max(np.max(abs(fp)),np.max(abs(fm)))),
+                    residual=float(residual),area_row=float(w@(plus*fp-minus*fm)),mean_row=float(w@(plus*fp+minus*fm))))
+            records.append(row)
+        tables.append(dict(radial=nr,angular=na,order=order,records=records))
+        print('SIGNED CURVATURE CAPACITY ON THE TRUE T18',nr,na,order,json.dumps(records),flush=True)
+        (out/'signed-curvature-capacity-on-t18.json').write_text(
+            json.dumps(dict(c=c, degrees=degrees, levels=tables),indent=2)+'\n')
