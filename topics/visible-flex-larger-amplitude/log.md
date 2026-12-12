@@ -125,3 +125,5 @@
 2026-12-12 02:58 UTC Astra-larger-6b811939-20261207 R2315. Differentiated the full finite common-wave placement on four real material patches. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 02:58 UTC Astra-larger-6b811939-20261207 R2327. Compared both mixed-mode correctors on two annuli without angular cutoffs. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 02:58 UTC Astra-larger-6b811939-20261207 R2373. Constructed exchange-equivariant physical loads on the two null lines across material chart seams. Continue the whole metric and tube checks on the current physical inputs.

@@ -127,3 +127,5 @@
 - [R2315](results/R2315-finite-scale-gram-and-curvature-costs-of-actual-common-waves.md) 测得四片同相位实物，慢导校正在正曲率片令 30 ppb 初能余差降至 14.310 ppb，曲率仍达 3.06368。
 
 - [R2327](results/R2327-overlapping-common-waves-on-two-actual-periodic-annuli.md) 同一整环上两共相位波及和差项的实测余差随波宽改变，窄环初能各 1 ppb 时曲率仍达 3.90544。
+
+- [R2373](results/R2373-intrinsic-smooth-two-wave-loads-across-material-chart-seams.md) 两条渐近射线无需全局排序，平滑非负振幅跨图一致并在离开抛物区后逼近谱最优。
