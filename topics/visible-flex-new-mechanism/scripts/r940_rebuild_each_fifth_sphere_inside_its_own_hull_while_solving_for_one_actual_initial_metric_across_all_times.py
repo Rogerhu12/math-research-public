@@ -236,10 +236,13 @@ def run(world,first,middle,axis,affine,nonlinear,initial,last,saved,report,grid,
     return fit_sections(orig,win,grid,contact,r,folder)
 
 
-def fit_sections(orig,win,grid,contact,r,folder,spatial=None,polar=None):
-    center,width,targetq,signs,labels=design(orig,win['rows'],grid)
+def fit_sections(orig,win,grid,contact,r,folder,spatial=None,polar=None,material=None):
+    if material is None:
+        center,width,targetq,signs,labels=design(orig,win['rows'],grid)
+    else:
+        center,width,targetq,signs,labels=material.design(orig,win['rows'],grid,sys.modules[__name__])
     tilt=None
-    if spatial is not None:
+    if spatial is not None and material is None:
         center,width,targetq,signs,tilt=spatial.polarized(orig,center,width,targetq,signs,labels)
     n=len(width)
     knots=np.linspace(0,1,8);parity=np.c_[np.ones((n,2)),signs];targets={}
@@ -252,7 +255,7 @@ def fit_sections(orig,win,grid,contact,r,folder,spatial=None,polar=None):
         for i in range(0,len(zz),80):out[i:i+80]=weights(zz[i:i+80],center,width,tilt)
         return out
     def docfield(q):
-        z=orig(0.,q);return z,W(z)
+        z=orig(0.,q);return z,W(z) if material is None else material.weights(q,center,width)
     def part(t,q):return orig(t,q)
     rim=np.c_[np.zeros(173),np.arange(173)/173]
     def hard(t):return mid.perimeter(orig(t,rim))
@@ -262,9 +265,12 @@ def fit_sections(orig,win,grid,contact,r,folder,spatial=None,polar=None):
     path=folder/('common-variable-initial-fifth-sphere-from-convex-combinations-of-real-material-chords.json' if spatial is None else 'new-fifth-sphere-with-spatially-local-joint-convex-chord-budgets.json')
     if polar is not None:
         path=folder/'fully-separated-paired-variable-fifth-sphere-metric-frames.json'
+    if material is not None:
+        path=folder/'fifth-sphere-true-world-chords-on-the-entire-material-cap-after-the-paired-frame-half-step.json'
     doc=dict(ridge_gain=win['gain'],knots=knots.tolist(),centers=center.tolist(),widths=width.tolist(),
              target_material=targetq.tolist(),target_sign=signs.tolist(),exchange=[],independent=[])
     if tilt is not None:doc['weight_linear_axes']=tilt.tolist()
+    if material is not None:doc['material_circle_weights']=True
     probe=sec.canonical(np.asarray(labels));zt=orig(1.,probe);zi,Wprobe=docfield(probe)
     coeff=np.ones(n)/n;end=real_targets(1.);vel=np.array([.62,-.43]);sq=np.array([vel[0]**2,2*np.prod(vel),vel[1]**2])
     def ray(z,h):return z[:,0]+h*np.einsum('i,pid->pd',vel,z[:,1:3])+h*h/2*np.einsum('i,pid->pd',sq,z[:,3:])
@@ -272,14 +278,19 @@ def fit_sections(orig,win,grid,contact,r,folder,spatial=None,polar=None):
         x=ray(zi,h);y=ray(zt,h);d=(x[:,None,:]-center)/width[None,:,None];w=np.maximum(1-np.sum(d*d,axis=2),0.)**4
         if tilt is not None:w*=np.where(np.any(tilt!=0.,axis=1)[None,:],.5*(1.+np.einsum('pka,ka->pk',d,tilt)),1.)
         return y+np.einsum('k,pk,pkd->pd',coeff,w,end-y[:,None,:])
-    jets=apply(zt,Wprobe,end,coeff);h=8e-6;v=np.einsum('i,pid->pd',vel,jets[:,1:3]);a=np.einsum('i,pid->pd',sq,jets[:,3:])
-    err1=float(np.max(abs((check(h)-check(-h))/(2*h)-v)/(1+abs(v))))
-    err2=float(np.max(abs((check(h)-2*check(0.)+check(-h))/h**2-a)/(1+abs(a))))
-    if max(err1,err2)>1.2e-4:raise ArithmeticError(('actual product six-jet finite difference failed',err1,err2))
+    if material is None:
+        jets=apply(zt,Wprobe,end,coeff);h=8e-6;v=np.einsum('i,pid->pd',vel,jets[:,1:3]);a=np.einsum('i,pid->pd',sq,jets[:,3:])
+        err1=float(np.max(abs((check(h)-check(-h))/(2*h)-v)/(1+abs(v))))
+        err2=float(np.max(abs((check(h)-2*check(0.)+check(-h))/h**2-a)/(1+abs(a))))
+        if max(err1,err2)>1.2e-4:raise ArithmeticError(('actual product six-jet finite difference failed',err1,err2))
+    else:
+        err1,err2=material.audit(orig,probe,center,width,real_targets,coeff,sys.modules[__name__])
+        if err1>3.e-5 or err2>4.e-4:raise ArithmeticError(('material chord six-jet failed',err1,err2))
     doc['world_jet_difference']=[err1,err2]
     if polar is not None:
         doc['unit_circle_oracle_audit']=list(polar.audit())
-    rounded=spatial.octant_rows(center,width) if spatial is not None else None
+    rounded=(material.cover(center,width,spatial.SCALE) if material is not None else
+             spatial.octant_rows(center,width) if spatial is not None else None)
     budget=spatial.temporal_budget(rounded,knots) if spatial is not None else None
     cap=None if spatial is None else .24
     finite=None if spatial is None or polar is not None else (cap,.50)
