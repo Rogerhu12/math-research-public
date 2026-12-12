@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2255（A reciprocal Hankel determinant of the original weights and the exact contribution of a multiple center）**。以同一组 $2D-1$ 个原权 $h^D q_{N/h}$ 作整 Hankel 行列式。在素数带上检出互反初面的首次数，固定素数深处的二阶斜率为 $(d-1)(t_*-d)$，同一归一化有理数在简单处趋于一、多重处趋于零。[完整证明](results/R2255-a-reciprocal-hankel-determinant-of-the-original-weights-and-the-exact-contribution-of-a-multiple-center.md)。
+
 - **R2254（A conductor-weighted height bound for actual original marks at every tame inertia group）**。真实 Kummer 代表的多重惯性差分除去完整模 $M$ 后在各相关导子处落形式群，给出 $M^2(\sum\log(q)/e_q-C_E)$ 型高度下界。本原惯性商的循环限制还迫使独立标记逐个导子支付代价。[完整证明](results/R2254-a-conductor-weighted-height-bound-for-actual-original-marks-at-every-tame-inertia-group.md)。
 
 - **R2253（How many cyclic subfields are needed for the first two old point norms?）**。在一族全谱双循环域中，限定实际点的有理角色支撑在至多 $k$ 条循环方向上，允许整个饱和点格。原两条点范数相对平凡范数的最大长度斜率，在 $k\le\delta$、$k=\delta+1$、$k\ge\delta+2$ 时依次为零、一、二。[完整证明](results/R2253-how-many-cyclic-subfields-are-needed-for-the-first-two-old-point-norms.md)。
