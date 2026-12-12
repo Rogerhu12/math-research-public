@@ -57,7 +57,7 @@
     0.958,
     1
   ],
-  "continuation": "Choose time breakpoints for the actual second nineteen-control native output. Use the same positive tensor weights at all times, additionally check endpoint-preserving Hermite interpolation across a short Chebyshev grid.",
+  "continuation": "Keep all nineteen actual positions and the original positive weights of the second native output. Use exact degree 18 in position, degree 36 in Gram. On the Chebyshev angle localize by root interpolation with a bounded derivative remainder, then subdivide position, reference, and both signs of the relative Gram error by Bernstein subdivision on a shared spatial chart.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -116,7 +116,7 @@
     0.972,
     1
   ],
-  "odd_terms": 5,
+  "odd_terms": 0,
   "chunk": 380,
   "tolerance": 2e-8,
   "center": 0.5,
@@ -263,47 +263,14 @@
   "point_pressure": 32,
   "introduce": false,
   "count": 180,
-  "ng": 6,
-  "den": 8640,
-  "probe": 6,
-  "budgets": [
-    0.000562,
-    0.000612,
-    0.000684
-  ],
-  "trial_jump": 24,
-  "safety": 0.942,
-  "search": {
-    "az": 68,
-    "shift": 0.382,
-    "off": [
-      0,
-      0.04,
-      0.26,
-      0.44,
-      0.75,
-      0.98
-    ]
-  },
-  "validation": {
-    "az": 210,
-    "off": [
-      0,
-      0.003,
-      0.05281818181818181,
-      0.14372727272727273,
-      0.23463636363636364,
-      0.3255454545454545,
-      0.4164545454545454,
-      0.5073636363636363,
-      0.5982727272727272,
-      0.6891818181818181,
-      0.7800909090909091,
-      0.871,
-      0.9619090909090908,
-      0.997
-    ],
-    "shift": 0.849
-  },
-  "fraction": 0.31
+  "order": 17,
+  "depth": 17,
+  "quadrant": 288,
+  "ng": 5,
+  "max_angle": 8,
+  "stop_after": 14,
+  "limit": 0.000632,
+  "fraction": 0.31,
+  "stopspan": 8,
+  "time_count": 36
 }
