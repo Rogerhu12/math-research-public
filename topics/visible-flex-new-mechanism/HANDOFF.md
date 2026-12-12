@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：08749d18f7eaea21e4d75f3114eefea7f79ce5ee。
+最近已读公开根与本题 README 的提交：91760c0235fd6c9247c3f372d099b4771d7e9d31。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -24,7 +24,7 @@
 
 [五姿四向实测](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#the-unrestricted-four-form-price-on-both-registered-physical-pairs) 旧五姿改物尺度与时钟，去静靶形状限制，两网16.474/16.401 ppm。已换更优局部样条实物。
 
-[实带接动极帽](results/R940-the-full-belt-and-two-changing-positive-polar-disks-with-one-common-connection-and-one-scalar-curl.md) 宽.425与两张半径.27实极帽同g，有向法面积、平行相位、切向闭合全域真同。余过渡一标量旋度和成形几何。
+[真极帽材料角逆](results/R940-prescribing-the-material-longitude-and-mixed-trace-on-an-entire-isometric-disk.md) 小任意镜对称材料q−φ或混合边值均有唯一近圆解，极帽管≥.4，p→q各模显式可逆。续控腰至极的整段响应。
 
 [78整弦1970 ppm](results/R940-a-whole-thick-motion-on-78-intervals-and-the-fixed-nineteen-position-average.md) 27685695叶全过，初径<2.9876、管≥.29879，末1/2000腰标>.89636。另条118弦谱更低，保留本支的较大末差。
 
