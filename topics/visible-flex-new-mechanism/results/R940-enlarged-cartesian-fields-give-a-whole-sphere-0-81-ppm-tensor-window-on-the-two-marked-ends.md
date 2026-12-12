@@ -1,5 +1,7 @@
 # A strict 0.81 ppm common tensor interval on both entire marked spheres
 
+> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated.
+
 **Proved.** There exist two $C^2$ embedded marked spheres with $D_0<2.98$, both reaches at least $.299$, marked discrepancy greater than $.89981294492$ for both signs of alignment and strictly positive unmarked distance. With $g$ the arithmetic mean of their full first forms, both are strictly within $8.1\cdot10^{-7}$ relative to $g$ everywhere, including the mirrored seam and poles. This pair has different spatial fields from the [one ppm pair](./R940-two-marked-thick-spheres-have-one-full-tensor-strictly-within-one-ppm-on-the-entire-sphere.md). The interpolation and fixed-solution refinement problems remain.
 
 ## Construction

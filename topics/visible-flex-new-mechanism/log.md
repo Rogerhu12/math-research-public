@@ -447,3 +447,5 @@
 - 2026-12-12 01:21:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十八次保中心双峰再解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#the-fixed-degree-eighteen-middle-disk-after-adding-both-actual-contact-neighborhoods) 325时谱.00195229，另61854材点整时估.00196157、焦.990064；检验正定恢复与离网峰。 实盘入口接两个三变量峰邻域和同一十八次父盘。
 
 - 2026-12-12 01:22:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十八次母盘的正定恢复](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#inverse-autocorrelation-on-the-parent-degree-eighteen-motion) 管改.29887，1152阶修正焦1.00005931。用已修峰的实物复价。 实盘入口改为逆相关算子和真实初盘。
+
+- 2026-12-12 01:34:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 偶阶半周原函数的末项两端须独立包围，已暂撤 7.5、3.25、0.81 ppm 端球及相应桥、6270、4540、2848 ppm 整时证书的严格性，正逐片复核。

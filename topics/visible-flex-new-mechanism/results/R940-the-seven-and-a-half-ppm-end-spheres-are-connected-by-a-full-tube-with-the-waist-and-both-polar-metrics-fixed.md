@@ -1,5 +1,7 @@
 # A complete geometric path through the two 7.5 ppm spheres with the full waist and polar metrics fixed
 
+> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated.
+
 **Proved.** There is a single continuous $C^2$ path of closed embedded spheres with initial diameter below $2.989$, reach at least $.299$ at every time, and at its actual last time $\delta_{\rm mat}>.901894879$ for either alignment sign and $\delta_{\rm E}>0$. One fixed comparison $g=(G_0+G_1)/2$, has relative error below $7.5\cdot10^{-6}$ everywhere at both ends and **zero** on the entire waist and both poles for every time. The full interior estimate throughout the motion is open. In particular this does not give a 1 ppm solution.
 
 ## The physical curves and the whole tube

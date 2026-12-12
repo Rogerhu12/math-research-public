@@ -309,3 +309,5 @@
 [全圈抛物折点的共同法速](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#a-common-normal-speed-moves-all-ordinary-curvature-folds-in-the-same-direction)使正Gauss质量的一变在每条普通折叠弧同号。紧时间族有统一的小质量调节窗，真实面积与总均曲率可按原双积分恢复。
 
 [跨抛物折叠的正向切微分](results/R940-the-oriented-tangent-differential-of-a-prescribed-material-normal-has-a-regular-reconstruction-and-a-finite-winding-test-across-parabolic-folds.md)从给定材法图与g直接恢复位置一形式；其相位绕数和环流对有限误差均有显式界。 [真实球的两次联合物形修正](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#two-further-physical-steps-moving-both-the-intrinsic-mass-and-the-registered-tensor)在独立33钟把正Gauss质量距初最大值1.10820降至1.01327，冻结初张量应变.51917降至.51613，整管与全时共g各待。
+
+- **暂撤严格性** 偶阶半周原函数的末项两端须独立包围，已暂撤 7.5、3.25、0.81 ppm 端球及相应桥、6270、4540、2848 ppm 整时证书的严格性，正逐片复核。

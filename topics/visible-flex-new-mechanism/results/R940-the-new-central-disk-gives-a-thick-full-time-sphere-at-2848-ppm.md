@@ -1,5 +1,7 @@
 # An entire thick motion of a closed sphere with a fixed relative tensor bound of 2848 ppm
 
+> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated.
+
 **Proved.** There is a continuous path in the $C^2$ topology of $C^2$ embeddings of one closed sphere with a single metric $g$ satisfying
 $$
  (1-\varepsilon)g<F_t^*e<(1+\varepsilon)g,\quad

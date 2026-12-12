@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：ff63b4aaca0cd4bcdf3c9949b333c9fd45fd383e。
+最近已读公开根与本题 README 的提交：5f6f119f7704d66c7d75097435c9774774dcde22。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,7 @@
 
 [全参数正三次钟](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-positive-cubic-clock-on-the-parameters-with-nonlinear-reconstruction) 217时谱.00232987，肩v=.180291焦1.043921，须连腰同修。
 
-[联动新中心后的整时球](results/R940-the-new-central-disk-gives-a-thick-full-time-sphere-at-2848-ppm.md) 单一固定g全域谱<.002848，7237636叶0余，D₀<2.98624、整时管≥.29866、临末同刻双签。续同一原中心加密端点。
+偶阶半周原函数的末项两端须独立包围，已暂撤 7.5、3.25、0.81 ppm 端球及相应桥、6270、4540、2848 ppm 整时证书的严格性，正逐片复核。
 
 [对角镜接转动腰谐](results/R940-turning-the-first-waist-harmonic-through-a-single-diagonal-mirror-and-a-section-test.md) 任紧集镜截面只有有限等形类；中盘可留正弦首谐与非对角极曲率，解实物。
 

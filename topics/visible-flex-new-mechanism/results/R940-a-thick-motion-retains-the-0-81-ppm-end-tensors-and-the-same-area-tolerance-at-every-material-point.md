@@ -1,5 +1,7 @@
 # A thick motion retains the 0.81 ppm end tensors and the same area tolerance at every material point
 
+> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated.
+
 **Proved.** The [enlarged two marked spheres](./R940-enlarged-cartesian-fields-give-a-whole-sphere-0-81-ppm-tensor-window-on-the-two-marked-ends.md) are joined, with their prescribed markings, by a continuous motion of $C^2$ embeddings in the $C^2$ topology of a closed sphere. For $g=(G_0+G_1)/2$ set $\epsilon=.81\cdot10^{-6}$. The motion satisfies
 $$
  D_0<2.98,\qquad\inf_t\operatorname{reach}F_t\ge .298,\qquad

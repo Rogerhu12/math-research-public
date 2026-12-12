@@ -1,5 +1,7 @@
 # Two physical spheres with one common tensor within 7.5 ppm
 
+> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated.
+
 **Proved by ball arithmetic.** There are two $C^2$ embeddings $F_0,F_1$ of one marked sphere with
 $$
  D(F_0)<2.989,\qquad

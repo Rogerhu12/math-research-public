@@ -1,5 +1,7 @@
 # A third pair of thick marked spheres with full relative error below 3.25 ppm
 
+> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated.
+
 **Proved.** There are two $C^2$ embeddings of the same marked closed sphere, with a single positive metric $g$ on the entire sphere, satisfying
 $$
  (1-3.25\cdot10^{-6})g\prec G_i\prec (1+3.25\cdot10^{-6})g,\quad i=0,1 .
