@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-exact-original-binary-module-and-an-etale-torsor-on-the-hyperelliptic-model**](results/R2119-exact-original-binary-module-and-an-etale-torsor-on-the-hyperelliptic-model.md) 已证明。有理亏格三模型的八个 Weierstrass 点恰按 Cartan 两点集乘原 E[2] 变换。二挠域等于 K Q(E[2])，二挠模辛分解成平凡双曲平面及交换的两份原二挠模。配套的亏格五曲线又是亏格二曲线上的原 E[2] 主齐性覆盖。
+
 - [**R2119-a-rational-hyperelliptic-jacobian-in-the-exact-cubic-isogeny-class**](results/R2119-a-rational-hyperelliptic-jacobian-in-the-exact-cubic-isogeny-class.md) 已证明。五点完全交取带权坐标后得到有理亏格三超椭圆曲线。其 Jacobian 与原三次域限制标量之间有次数 64 的有理同源，精确分解为两次次数 8 的同源。改变 Cartan 符号只在亏格一商上平移一个二挠点。
 
 - [**R2119-a-sharp-rational-dimension-threshold-for-the-three-tate-towers**](results/R2119-a-sharp-rational-dimension-threshold-for-the-three-tate-towers.md) 已证明。在三对曲线模 ℓ≥5 联合像满的全部 ℓ 上，即使合成所有有理阿贝尔曲面的一切挠点域，仍保留完整联合特殊线性像。对每一实际输入仅有限多个 ℓ 例外，加入有理三维簇则这些挠点全部出现。由共轭迫使一个曲面同一素数层提供三个简单商。
