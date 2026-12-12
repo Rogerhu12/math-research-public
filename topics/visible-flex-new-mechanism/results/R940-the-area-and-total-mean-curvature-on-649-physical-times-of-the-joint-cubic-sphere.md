@@ -84,3 +84,35 @@ Indeed \(G_\eta=G+(k^2-1)dz^2\), the linear part of the spatial map acts by \(\o
 | Largest absolute total mean-curvature residual in this quadrature | \(2.95\,10^{-13}\) | \(2.88\,10^{-13}\) |
 
 For the cubic the new peak is about 2,486 ppm, compared with 7,834 ppm for the global parallel change and 356 ppm for the unmodified sampled position. At both independent spatial levels, the smallest cubic area occurs at fraction \(1/6\) of physical-time interval 47 and the largest at \(4/6\) of interval 39, numbering intervals from zero. The corresponding eighteenth-degree clocks are \(3/6\) of interval 44 and \(2/6\) of interval 29. The positive slope bounds here come from the cosine coefficient sums on all real heights at each tested time. The strict all-time tube of the unmodified original motion is a different geometric statement. Run 48984098966, job 150663466132, artifact 16621801027, ZIP SHA-256 1f1958b962708fa355927918a64742f1cbee064a901d97e6b7be5e3ea89aab47.
+
+## Prescribing both integrals by inserting strips on exchanged mirrors
+
+Consider a continuous family with the two vertical reflection planes \(x=0\) and \(y=0\). The initial and terminal images agree after the quarter turn interchanging these planes. Each mirror cuts the boundary along a single Jordan curve and the two circles meet at the two axis points. Write \(P_x,P_y\) for their perimeters. Use genuine perpendicular cylindrical neighborhoods on the cutting curves and flat neighborhoods of their crossings. These occur on the [prepared closed motion](./R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md). They allow translation and insertion on a fixed material sphere. For positive lower bounds on material strip widths one may prepare it first with the same tiny insert in both mirrors. Additional widths may then reach zero with a nondegenerate parametrization. All input integrals in the following formulas refer to the prepared base. Its initial and terminal preparations can be chosen equivariantly under the quarter turn.
+
+At a given time scale the actual surface by \(d>0\), offset it by \(s\) in the outward normal direction on its regular signed tube, and insert full widths \(2w(1-\lambda)\) and \(2w\lambda\) in the two mirrors, where \(w>0\) and \(0\leq\lambda\leq1\). Set
+\[
+ J=A-\frac{M^2}{4\pi},\qquad P_\lambda=(1-\lambda)P_x+\lambda P_y,\qquad C_\lambda=\pi-8\lambda(1-\lambda)>0 .
+\]
+The new surface satisfies exactly
+\[
+ M'=dM+4\pi s+2\pi w,\qquad
+ J'=d^2J+dw(2P_\lambda-M)-C_\lambda w^2.
+\]
+Indeed before the insertions the area is \(d^2A+2dsM+4\pi s^2\), and the signed planar parallel curves each add \(2\pi s\) to the scaled perimeters. The two cylindrical strips give \(2w(dP_\lambda+2\pi s)\) in area. Their two flat rectangular intersections contribute \(8\lambda(1-\lambda)w^2\). Their integrated half mean curvature is \(2\pi w\) by the turning of the two planar Jordan curves. Subtracting \((M')^2/(4\pi)\) proves the identity. Thus one scalar quadratic determines \(d\) from \(J_*\). On any simple positive root branch the expression \(s=(M_*-dM-2\pi w)/(4\pi)\) enforces constant area and total mean curvature simultaneously. A given numerical branch still requires enclosure at all times to apply this construction quantitatively.
+
+There is a choice of endpoint data that increases both opposed material excursions and gives a nonzero terminal **unmarked** discrepancy. Let \(P=P_x(0)=P_y(1)\), \(B\) be the enclosed area of the initial planar section \(x=0\), and \(G=a-b\) be the initial marked horizontal semiaxis difference, with the longer axis along \(x\). Suppose \(L=(2P-M_0)/(2\pi)>0\). Take any \(0<|\Delta|<L\). Choose \(d_0=d_1=1,\ \lambda_0=0,\ \lambda_1=1,\ s_0-s_1=\Delta\) and \(w_0=L-\Delta,\ w_1=L+\Delta\). The two displayed identities give the same \(M_*,J_*\) at both ends. The change of the marked \(x\) semiaxis is \(G+\Delta+w_0=G+L\). The opposite change of the marked \(y\) semiaxis is \(G-\Delta+w_1=G+L\). Comparing each antipodal pair bounds the registered maximum displacement below by this number even after any endpoint rigid motion.
+
+With \(\mathcal V\) denoting enclosed volume, the exact endpoint difference is
+\[
+ \mathcal V'_0-\mathcal V'_1
+ =\Delta\left(A_0-4B+2LP-\frac{2\pi}{3}\Delta^2\right).
+\]
+The parallel primitive is \(\mathcal V+sA+s^2M+(4\pi/3)s^3\). The one strip present at each endpoint contributes \(2w(B+sP+\pi s^2)\), using the signed parallel area of the planar section. Substitution and \(M_0-2P+2\pi L=0\) give the formula, independent of the mean offset. Distinct volumes ensure distinct images modulo Euclidean isometries. For the eighteenth-degree raw input, the finite integral data give \(L\simeq .03635\), \(G+L\simeq .93346\), and the bracket is approximately \(6.91\) for \(\Delta=.01\). These numbers describe the endpoint design before any fixed-width preparation. The directed value of \(B\) for that input is \(4.32599488191679\) to the digits reported in the linked physical calculation.
+
+The radius test can retain distinct inward and outward budgets. Suppose the old signed normal tube is embedded for \(-I_t<u<O_t\). On the scaled and parallel surface this guarantees radius \(\min(dI_t+s,dO_t-s)\). A mirror insertion keeps each signed ball inequality separately. To see this, fold a new ordered pair of feet back to the old feet \(p,q\). For a coordinate whose cut contributes a nonzero extra chord \(\delta_i\), its sign agrees with \(q_i-p_i\) and is opposite to \(p_i\) when \(p_i\ne0\). Testing the corresponding signed old ball on \(p\) and its mirror gives
+\[
+ \pm r_\pm N_i(p)\delta_i\le(q_i-p_i)\delta_i .
+\]
+For \(p_i=0\) use \(N_i(p)=0\). Summing, adding the old ball inequality and retaining the nonnegative extra squared chord gives the new one in each sign. The prepared cylindrical and flat neighborhoods give embedded joins and carry the folded normal. In particular a lower bound on the new symmetric reach is \(\min_t\min(dI_t+s,dO_t-s)\). The initial diameter is bounded above by \(D_0+2s_0+2w_0\). For \(s_0<0\), any center on the inward parallel has its radius-\(|s_0|\) ball in the old body, and the inward offset of a supporting foot attains the shifted support plane. Thus the parallel diameter shift \(2s_0\) is valid for either sign. Both budgets and the new fixed material metric require their own estimates.
+
+The cylindrical tube criterion admits the same asymmetry. If the only vertical normals are the two oppositely oriented axis poles, assume \(z_+-z_-\ge2I\), \(X_h\cdot N_h\ge I|N_h|^2\), and \(-1/O\le\kappa_j\le1/I\) in the outward-positive convention. On \(-I<u<O\) all parallels are immersed, the two polar heights stay ordered, and \((X+uN)_h\cdot N_h\ge(I+u)|N_h|^2\). At fixed height and azimuth the radius increases strictly with \(u\). The one-sheet proof on the open cylinder therefore supplies exactly the signed tube used above.
