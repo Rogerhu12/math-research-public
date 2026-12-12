@@ -367,3 +367,5 @@
 - 2026-12-12 12:17:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[七层五姿同中面](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#seventh-correction-on-the-same-five-sphere-center) 同一选择网3.225→2.901 ppm、两动姿焦<.995，腰差.8964516174。续第八层和漏峰检查。
 
 - 2026-12-12 12:17:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿固定中面独改](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#a-third-projection-at-seventeen-times-on-the-fixed-sixteen-gap-reference) 原282 ppm的g，八个独立非中面均改，选择网256.194→115.563 ppm，焦<.996，腰差.896540106。续全域及补隙。
+
+- 2026-12-12 12:20:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定近一权消去面积条件](results/R940-a-fixed-arbitrarily-small-weight-on-the-two-annuli-reduces-positive-plateaux-to-loss-of-compactness-or-thickness.md) 同一g、精确腰极与全时，环境微分同胚搜索。加权误与真误任意近等价，若正平台则失几何余或P=dFg⁻¹dFᵀ的预定模，尤须诱导g梯度无界。待控后二项。

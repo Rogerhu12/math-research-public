@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：90d64950e3a120472511ada4d03b6730ec9b42bf。
+最近已读公开根与本题 README 的提交：bd39c74924fce0b629959b80d2c7d8bc5056bbe2。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -20,7 +20,7 @@
 
 [118真极盘整时控制](results/R940-exact-finite-boundary-observations-on-the-two-actual-isometric-caps-of-the-118-interval-motion.md) 原混合靶上取严格单调极两喷；两极盘同g精确，改任意小内片共同g可同时指定任意有限边点及时刻的小法导。整球914 ppm、管≥.29872、双宏保留。待外环精确及统一步长。
 
-[两余环无时紧性检验](results/R940-a-positive-error-plateau-needs-area-concentration-or-unbounded-metric-gradients-with-no-time-compactness-assumption.md) 保精确腰带双极盘和固定g。有限空间方向与连续时权若正误停滞，必失几何余、诱导g梯度无界或单姿近峰面积不消。余控三者与精化。
+[固定近一权消去面积条件](results/R940-a-fixed-arbitrarily-small-weight-on-the-two-annuli-reduces-positive-plateaux-to-loss-of-compactness-or-thickness.md) 同一g、精确腰极与全时，环境微分同胚搜索。加权误与真误任意近等价，若正平台则失几何余或P=dFg⁻¹dFᵀ的预定模，尤须诱导g梯度无界。待控后二项。
 
 [五姿三条定标短枝](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#three-short-physical-branches-with-the-true-mark-increment-imposed) 原中面，四分之一姿腰差−.00075独峰4.358 ppm，中姿+.012为61.5 ppm，初支第二站焦失守。续控支间与行程。
 
