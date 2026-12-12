@@ -50,3 +50,22 @@ For an actual local computation of \(F_t\), in target chart coordinates solve
 \]
 When the nearest branch and \(A>0\) are verified, implicit differentiation gives
 \(DF_t=A^{-1}D\Psi_t(y)^\top D\Psi_0(x)\). A single smooth section satisfying these equations throughout the sphere, continued from the initial identity with everywhere nonsingular derivative, also gives a diffeomorphism by compact covering, even without a nearest-branch selection theorem. Its physical Gram follows directly from this derivative. This gives a second way to price the map on true surfaces before invoking a whole-image Hausdorff bound.
+
+
+## Transport in continuous time uses only an immersion of the coordinate fields
+
+Suppose now that \(t\mapsto\Psi_t\) is smooth and each coordinate map is an immersion. The maps may have coincident image points on different local sheets. At a point of the original parameter sphere put
+\[
+ W_t=-(D\Psi_t^\top D\Psi_t)^{-1}D\Psi_t^\top\partial_t\Psi_t,\qquad
+ \nu_t=\partial_t\Psi_t+D\Psi_tW_t .
+\]
+The first expression is intrinsic: it describes the unique tangent vector whose image is the negative tangential projection of \(\partial_t\Psi_t\). Thus \(W_t\) is a global smooth time-dependent vector field and its flow \(\phi_t\) starting at the identity is a diffeomorphism for every \(t\) by compactness. The coordinate family in the new registration \(Y_t=\Psi_t\circ\phi_t\) satisfies \(\partial_tY_t=\nu_t\circ\phi_t\). If
+\[
+                |d\nu_t(v)|\le h(t)|d\Psi_t(v)|
+\]
+for every tangent vector, differentiating along the initial material sphere and applying Gronwall gives
+\[
+ \|dY_t-d\Psi_0\|_{g_0}
+ \le\|d\Psi_0\|_{g_0}\left(\exp\int_0^t h(s)\,ds-1\right).
+\]
+Here the norms can be taken at each fixed initial site. Indeed the integral for the derivative difference is bounded by \(\int h(s)\|dY_s\|\,ds\). The corresponding value difference is at most \(\int_0^t\sup|\nu_s|\,ds\). These quantities take the places of \(e\) and \(\delta\) in the three-row metric estimate and the marked-displacement allowance. If the coordinate normal velocity vanishes everywhere, this construction keeps all fields exactly fixed along material trajectories. The conclusion again requires three independently oriented regular distance gradients, or the stated true squared-speed check for general fields, to recover the physical metric. This pathwise procedure avoids estimating the reach of the higher-dimensional coordinate images and has no nearest-point branch to choose.
