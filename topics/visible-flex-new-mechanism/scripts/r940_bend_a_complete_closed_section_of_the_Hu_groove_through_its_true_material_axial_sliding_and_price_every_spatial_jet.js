@@ -93,8 +93,8 @@ const huGroove = (() => {
       const z=scale(A,s*s),si=coefficients(z,1),co=coefficients(z,0),cc=coefficients(z,2);
       const pos=[scale(mul(J,si),s),...Y.map((v,i)=>add(v,scale(mul(cc,W[i]),s*s)))];
       const ds=[mul(J,co),...W.map(v=>scale(mul(si,v),s))];
-      const dss=[-s*J[0]*A[0]*si[0],...W.map(v=>co[0]*v[0])];
-      return [pos.map(x=>x[0]),ds.map(x=>x[0]),pos.map(x=>x[1]),dss,ds.map(x=>x[1]),pos.map(x=>x[2])];
+      const dss=[scale(mul(mul(J,A),si),-s),...W.map(v=>mul(co,v))];
+      return [pos.map(x=>x[0]),ds.map(x=>x[0]),pos.map(x=>x[1]),dss.map(x=>x[0]),ds.map(x=>x[1]),pos.map(x=>x[2]),dss.map(x=>x[1])];
     }};
   }
   const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
