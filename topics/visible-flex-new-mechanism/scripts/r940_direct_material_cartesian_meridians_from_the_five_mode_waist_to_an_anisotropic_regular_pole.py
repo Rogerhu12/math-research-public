@@ -846,78 +846,117 @@ def pencil(Y,Z):
     return h+r,h-r,pull
 
 
-def positive_values(d,N,order):
-    # Read ordinary values on order+1 common DCT-I nodes.
-    # Output the N+1 distinct real evaluations of the inverse multiplier.
-    assert N>d and order>=d
-    k=np.arange(d+1,dtype=float)
-    B=np.cos((np.pi/order)*np.outer(k,np.arange(order+1)))*2/order
-    B[0]*=.5;B[:,[0,-1]]*=.5
-    if order==d:B[-1]*=.5
-    m=2*N-1-d
-    h=np.pi/(m+2.)
-    rho=((m+1.-k)*np.cos(k*h)+np.sin((k+1.)*h)/np.sin(h))/(m+2.)
-    assert rho.min()>0.
-    V=np.cos((np.pi/N)*np.outer(np.arange(N+1),k))
-    return (V/rho)@B,V@B
-def audit_cones(cfg,K,rows,design):
-    d=len(rows)-1;order=4*d
-    tt=(1.-np.cos(np.pi*np.arange(order+1)/order))/2
-    T=interpolation(d+1,tt)
+
+def grid(cfg,rows,K,groups):
     h=len(cfg["arclength_modes"])
-    contact=cfg["frozen"][-1]
-    v=np.unique(np.r_[marks(cfg,design["off"]),contact["extra"],0.,.000031,.9997])
-    phi=np.unique(np.r_[0.,np.pi/2,(np.arange(design["angles"])+design["shift"])*np.pi/(2*design["angles"]),contact["angles0"]])
-    e=cfg["trial"]
-    gamma=e*e*(.125+.5*(1+e)/(1-e))
-    R=cfg["R"]
-    setup={n:[positive_values(m*d,n,order) for m in [1,2,3,4]] for n in cfg["sizes"]}
-    result={n:{} for n in setup}
-    def update(S,key,X):
-        amp=float(np.max(X))
-        if key not in S or amp>S[key][0]:
-            i,j=np.unravel_index(np.argmax(X),X.shape)
-            S[key]=[amp,float((1.-np.cos(np.pi*i/(len(X)-1)))/2),float(o.V[j]),float(phi[j%len(phi)])]
-    for radial in np.array_split(v,int(np.ceil(len(v)/6))):
-        o=Surface(cfg,radial,phi,0.)
-        def pose(r):return o.direct(np.r_[K,r[h:]],r[:h]-np.array(cfg["arclength_modes"]),False)
-        P=np.stack([pose(r) for r in rows])
-        W=gram(P[d//2])
-        s=np.sqrt(W[0]*W[2]-W[1]**2)
-        H=np.empty((8,order+1,o.nodes))
-        for i,w in enumerate(T):
-            F,U,V,A,B,D=np.einsum("i,iakn->akn",w,P)
-            M=outer(V,U)
-            a,b,c=dot(U,U),dot(U,V),dot(V,V)
-            H[:3,i]=np.stack([a,b,c])-W
-            H[3:6,i]=np.stack([R*dot(M,Q)/s for Q in (A,B,D)])
-            H[6,i]=U[2]/(1.-o.V)
-            q=M[:2]/(1-o.V);p=F[:2]/(1-o.V)
-            H[7,i]=(1.-e)*s*dot(p,q)-R*dot(q,q)
-        assert np.isfinite(H).all()
-        for n,mat in setup.items():
-            S=result[n]
-            def apply(interval,idx,m):
-                return mat[m-1][idx]@H[interval]
-            # A single degree-3d transformation acts on the entire focal
-            # inequality, including the lower-degree metric correction.
-            for j,name in enumerate(["sharp_","grid_"]):
-                a,b,_=pencil(W,apply(slice(0,3),j,2))
-                update(S,name+"tensor",np.maximum(a,-b))
-                B=apply(slice(0,3),j,3)
-                A=apply(slice(3,6),j,3)
-                u,v0,_=pencil(W,B)
-                q=(u+v0)/2
-                Y=W[:,None,:]*(1.-gamma+q)+B
-                a,b,_=pencil(Y,A)
-                update(S,name+"focal",np.maximum(a,-b))
-                # If positive both signs of Y are paid in the W frame.
-                _,low,_=pencil(W,Y)
-                update(S,name+"poor",-low)
-                update(S,name+"height",-apply(6,j,1))
-                update(S,name+"cylinder",-apply(7,j,4))
-                del Y,A,B,a,b,q
-    return dict(sites=len(phi)*len(v),angles=len(phi),radii=len(v),gamma=gamma,panels=result)
+    f=cfg["frozen"][-1]
+    v=np.unique(np.r_[marks(cfg,groups["off"]),f["extra"],0.,.03425,.03477,.05985,.99983])
+    phi=np.unique(np.r_[0.,np.pi/2,(np.arange(groups["az"])+groups["shift"])*np.pi/(2*groups["az"]),f["angles0"],.03765,.3313])
+    o=Surface(cfg,v,phi,0.)
+    def pose(r):return o.direct(np.r_[K,r[h:]],r[:h]-np.array(cfg["arclength_modes"]),False)
+    P=np.stack([pose(r) for r in rows])
+    return o,P,phi
+
+def lattice(cfg,rows,K,groups):
+    o,P,phi=grid(cfg,rows,K,groups)
+    a,b,c=gram(P[len(rows)//2])
+    D=a*c-b*b
+    E=np.column_stack([a,b,c])
+    u=1./np.sqrt(a);w=np.sqrt(a/D);v=-b/np.sqrt(a*D)
+    # Express all maps in one and the same material orthonormal frame.
+    A=P[:,1]*u
+    B=P[:,1]*v+P[:,2]*w
+    R=np.stack([A,B],axis=1).reshape(len(rows),-1)
+    n=cfg["den"]
+    T=interpolation(len(rows),np.arange(n//2+1)/n)
+    def at(j):return (T[j]@R).reshape(2,3,-1)
+    def quadratic(U):
+        a,b=U
+        return np.stack([dot(a,a),dot(a,b),dot(b,b)])
+    def peak(M):
+        a,b,c=M
+        return .5*(a+c+np.hypot(a-c,2*b))
+    def walk(e):
+        t=0
+        breakpoints=[0]
+        X=at(0)
+        I=np.array([1.,0.,1.])[:,None]
+        L=I-quadratic(X)
+        G=cfg["ng"]
+        record=[]
+        while t<n//2:
+            def test(k):
+                Y=at(k)
+                Q=I-quadratic(Y)
+                GG=quadratic(X-Y)
+                price=-1.
+                for j in range(G):
+                    u=j/G;v=(j+1)/G
+                    Z=peak((1-(u+v)/2)*L+(u+v)/2*Q+((u+v)/2-u*v)*GG)
+                    z=np.max(Z)
+                    if z>price:
+                        price=z
+                        i=Z.argmax()
+                        site=[j,float(o.V[i]),float(phi[i%len(phi)])]
+                return float(price),site
+            left=t
+            right=min(n//2,t+cfg["trial_jump"])
+            while test(right)[0]<e:
+                left=right
+                if left==n//2:break
+                right=min(n//2,t+2*(left-t))
+            while right-left>1:
+                mid=(left+right)//2
+                if test(mid)[0]<e:left=mid
+                else:right=mid
+            if left==t:raise ValueError("no first step")
+            k=left if left==n//2 else t+max(1,int((left-t)*cfg["safety"]))
+            value,site=test(k)
+            record.append([value,t,k,site])
+            t=k
+            X=at(t);L=I-quadratic(X)
+            breakpoints.append(t)
+        return dict(breakpoints=breakpoints,price=max(record),target=e)
+    return [walk(e) for e in cfg["budgets"]]
+def inspect(cfg,rows,K,groups,items):
+    o,P,phi=grid(cfg,rows,K,groups)
+    n=cfg["den"]
+    t=np.arange(n//2+1)/n
+    T=interpolation(len(rows),t)
+    P=P.reshape(len(rows),-1)
+    def at(k):return (T[k]@P).reshape(6,3,-1)
+    G=gram(at(n//2))
+    def check(item):
+        seq=item["breakpoints"]
+        best={}
+        def save(key,Z,time):
+            i=np.argmax(Z);val=float(Z[i])
+            if key not in best or val>best[key][0]:best[key]=[val,time,float(o.V[i]),float(phi[i%len(phi)])]
+        X=at(0)
+        for a,b in zip(seq,seq[1:]):
+            Y=at(b)
+            gx=gram(X);gy=gram(Y);z=gram(Y-X)
+            for j in range(cfg["ng"]):
+                u=j/cfg["ng"];v=(j+1)/cfg["ng"]
+                h=(u+v)/2
+                _,lo,_=pencil(G,(1-h)*gx+h*gy-(h-u*v)*z)
+                save("mixed",1-lo,(a*(1-h)+b*h)/n)
+            for r in range(cfg["probe"]+1):
+                w=r/cfg["probe"];time=(a*(1-w)+b*w)/n
+                Q=(1-w)*X+w*Y
+                F,U,V,A,B,D=Q
+                g=gram(Q)
+                hi,lo,_=pencil(G,g)
+                save("metric",np.maximum(hi-1.,1.-lo),time)
+                normal=outer(V,U)/np.sqrt(g[0]*g[2]-g[1]*g[1])
+                kh,kl,_=pencil(g,[-cfg["R"]*dot(normal,q) for q in [A,B,D]])
+                save("focus",np.maximum(kh,-kl),time)
+                save("height",-U[2]/(1.-o.V),time)
+                save("cylinder",(cfg["R"]*dot(normal[:2],normal[:2])-dot(normal[:2],F[:2]))/(1.-o.V)**2,time)
+                if not a and not r:save("radius",np.sqrt(dot(F,F)),0.)
+            X=Y
+        return dict(n=len(seq)-1,sites=o.nodes,best=best,**item)
+    return [check(d) for d in items]
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
     raw=Path(cfg["sources"][0]["input"])
@@ -927,9 +966,9 @@ def main():
     assert data["chebyshev_xyz"]
     y=data["rows"];K=float(data["K"])
     begin=time.monotonic()
-    for j,design in enumerate(cfg["zones"]):
-        report=audit_cones(cfg,K,y,design)
-        path=out/f"positive-{j}.json"
-        path.write_text(json.dumps(report))
-        log("POSITIVE",stage=j,**report,sha=hashlib.sha256(path.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
+    items=lattice(cfg,y,K,cfg["search"])
+    log("BREAKS",items=items,seconds=time.monotonic()-begin)
+    verify=inspect(cfg,y,K,cfg["validation"],items)
+    dest=out/"limits.json";dest.write_text(json.dumps(verify))
+    log("PROBE",data=verify,sha=hashlib.sha256(dest.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
 if __name__=="__main__":main()
