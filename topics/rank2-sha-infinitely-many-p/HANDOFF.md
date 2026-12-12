@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2702：Three fixed toric readings detect a primitive Tate–Shafarevich direction against rational points of every height
-
-三虚二次反标记配范数一环面，连同两有理标记使各 $q$ 有三处真读数，按分裂型用 $q-1$ 或 $q+1$。前两行可逆时第三偏差在原 $T_p\Sha$ 到环面商的同态上均匀，原始方向有任意高度同一有理点匹配的条件自然密度为 $1/M$。几乎所有 $q$ 的 $\log_3 X\le M\le(\log X)^{1/100}$ 可用因子均无匹配。若仅有限个原主部有限，几乎每个 $q$ 在约 $\log_3 X$ 个增长素数检出此故障。[完整证明](results/R2702-three-fixed-toric-readings-detect-a-primitive-tate-shafarevich-direction-against-rational-points-of-every-height.md)。
-
 ### R2703：One prime Hecke index simultaneously separates any finite set of the actual ordinary projection stages
 
 任意预定的强射线素数、深度有限组，在同一正密度射线大多数单个素数 Hecke 指标 $q$ 上实现真 $J_{p,k}(q)$ 的三角独立。每级含 $\gg q/\log^2q$ 个赋值等于固定非零旧权 $72w$ 的外素。同一 $p$ 上全部实际有限层读数在代数数上线性独立，同时保持模 $p^{k+1}$ 对原一导的逼近。[完整证明](results/R2703-one-prime-hecke-index-simultaneously-separates-any-finite-set-of-the-actual-ordinary-projection-stages.md)。
+
+### R2704：All integral $q$-level translates give one angular ideal despite uniform primitive values on free tangent frames
+
+固定 Brandt 顶点自由选标架，正比例端点令积在 $\mathbf F_q^\times/(\mathbf F_q^\times)^{p^h}$ 均布。固定原三次包后全部 $q$ 主同余深度真整测试向量到 $\Theta_q$ 的像仍为原理想，逐层射影直线增量剩余不可约并在真函数中饱和。[完整证明](results/R2704-all-integral-q-level-translates-give-one-angular-ideal-despite-uniform-primitive-values-on-free-tangent-frames.md)。
