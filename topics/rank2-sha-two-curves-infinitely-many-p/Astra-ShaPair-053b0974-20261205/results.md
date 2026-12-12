@@ -259,3 +259,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.726.** [Full global norms at the very same auxiliary prime, uniformly through the real tower](results/R57-726.md). 一个底层剩余符号非零就给全塔完整平方特征范数理想 (p^b,σ_L−1)，证明导子代价可对全部全局单位最优。任意有限组研究素数同时施加此条件不影响原两行的几何阶分布。
 
 - **R57.727.** [Uniform decimation of the two logarithmic theta series at every split prime](results/R57-727.md). 计入所有秩零矩阵后，U_L 的逐层差在全部 Fourier 指标上精确等于原矩乘同一固定级数及低层校正。野分量一致展开成二周期项、同一普通稳定化的几何项和 O(L^n)，后项前的几何系数赋值恰为原普通导数赋值。
+
+- **R57.728.** [Integral classical realization, an exact distance to the new subspace and a common CM line](results/R57-728.md). 两条原级数的普通极限是层级 288L 的权二尖点形式。二周期部分在 L 处新，几何部分来自同一个层级 288 的本原 CM 形式；至新子空间的整同余精度到任意截断恰为原导数赋值。
