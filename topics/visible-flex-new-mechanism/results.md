@@ -406,3 +406,5 @@
 - [A real compact inner-rolling body with a linked exterior cylinder throughout the revised screw motion](./results/R940-a-continuous-compact-inner-rolling-body-with-a-linked-exterior-cylinder-exists-throughout-the-revised-screw-motion.md) has initial diameter <8.654943 and an all-time linked passage of radius >.8718; 428 pitch intervals, 220 accepted leaves and zero unresolved. Its other exterior contacts and the free boundary metric remain open.
 
 - R940 已证明 [重造两实姿后五姿全域2.418](results/R940-below-every-static-center-of-the-eighth-positions-by-moving-the-two-physical-blocks-at-five-times.md) 4714098叶过，五姿均靶严低于原八层任何靶2.42942802，管≥.298654。改靶另线，仍欠整时。
+
+- R940 已证明 [短螺片去标见证](results/R940-a-short-open-screw-patch-forces-a-quantitative-unmarked-gap-after-arbitrary-closed-completions.md) 同一短片五法定螺距，分离足够的末段任意闭补均有一刻δE≥10⁻¹⁴⁰。可换远端，仍须管与共同g。
