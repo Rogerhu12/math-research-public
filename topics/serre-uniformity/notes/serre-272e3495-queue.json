@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-three-binary-rotations-and-a-marked-frobenius-field-criterion-for-infinite-rank",
+  "summary": "二挠像 S3 且二挠符号域等于奇判别式原 K 时，原点有理 CM 函数反向比的无限秩，等价于无穷多个普通约化的 Frobenius 域为 K 且三个典范二挠旋转至少一个反向分开。任意导子深度通过连通子群商和局部整格计数严格归到这三项。有限多个合格素数的估值像余核由一个固定有限生成群的商控制。",
+  "gap": "若要无条件产生无限秩，仍须证明这种带标记的 Frobenius 域素数无穷多，通常的开像只处理有限多项同余。还没有从该判据推出 p 的绝对界。",
+  "more": "转向不同素数同时出现的必要大小和分解条件，以及反向分离所需的导子条件。",
+  "msg": "reduce all depths to three binary rotations and an exact marked Frobenius field criterion"
+ }
+]
