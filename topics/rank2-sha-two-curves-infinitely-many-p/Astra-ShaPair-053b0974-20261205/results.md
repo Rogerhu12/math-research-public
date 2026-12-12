@@ -515,3 +515,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.854.** [Nonzero localization gives actual Mordell–Weil rank on the primitive horizontal layers](results/R57-854.md). 已刊两变量 CM 行列式、Kato 的类比较和 BDV 定理给出所有非零定位层的系数域秩一及通常主部恰为 s−2 维剩余空间。
 
 - **R57.855.** [Prescribing the exact kernel of restriction on divisible Sha by a single inert conductor](results/R57-855.md). 任意有限循环子群恰好是某一二面体塔上全部原可除 Ш 的限制核。阶 p^m 时所需层在 m 和 m+2f+h₀ 之间，导子可在两行同时选。
+
+- **R57.856.** [Every residual Selmer line is a point line on arbitrarily many primitive factors of a single tower](results/R57-856.md). 包括不来自可除部的类，在两条曲线上可同层实现。此时可在消去指定 Ш[p] 类的同时保持整个可除主部限制单射。
