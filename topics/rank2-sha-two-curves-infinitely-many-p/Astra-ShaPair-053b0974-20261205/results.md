@@ -307,3 +307,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.750.** [The exact simultaneous integral lattice and the sharp cost of one fixed input](results/R57-750.md). 任意固定有限组偶代数行同时求解时，用一个标量微分算子和整逆精确给出公分母与首项理想。对所有固定输入，公分母对数除以长度的上极限再取下确界，值为 3/4，且可由代数源和代数输出达到。
 
 - **R57.751.** [A strict excess for rational sources and the number of moving poles needed by the original rows](results/R57-751.md). 两条原曲线在其他标记上各有非零值。由全局 Cartier 留数，固定有理源在所有大惰性 p 处至迟 Cp 次出现分母，严格超出 3/4 基准；要保留原解的二次长度整性，移动多项式源的次数至少为 p²/n−O(p)，n 为固定覆盖次数。
+
+- **R57.752.** [Removing every supersingular pole and transferring a growing original window to fixed cusp convolutions](results/R57-752.md). 用两个 theta 供体同时消去全部超奇点极部，保留原检验常数。在每个大惰性 p，从同一固定卷积表读出 p−1 项同余，所需系数逐项整。若 G1 失败，两行的整段都必须等于固定特征零序列的约化。
