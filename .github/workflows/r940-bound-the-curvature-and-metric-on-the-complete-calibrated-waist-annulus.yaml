@@ -22,6 +22,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_calibrate_the_three_complete_mirror_arcs_on_every_time_of_the_certified_118_chord_motion.py
             /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_gauss_curvature_through_a_registered_waist_collar_of_the_full_118_chord_motion.py
             /topics/visible-flex-new-mechanism/scripts/r940_integrate_the_area_and_total_mean_curvature_of_the_actual_calibrated_sphere_with_directed_gauss_remainders.py
+            /topics/visible-flex-new-mechanism/scripts/r940_integrate_the_true_vertical_mirror_sections_of_the_eighteenth_degree_and_joint_time_spheres.py
       - name: Install numerical and ball arithmetic
         run: python -m pip install --quiet numpy scipy python-flint
       - name: Recover the fixed position evaluators and the complete original position data
@@ -38,9 +39,15 @@ jobs:
           import hashlib,json,zipfile,subprocess,time
           root=Path('frozen')
           options=json.loads(Path('topics/visible-flex-new-mechanism/computations/20261212-certified-collar-of-the-calibrated-continuous-equatorial-metric.json').read_text())
-          corr=options['calibration_archive']
-          continuation=options.get('continued_moment_archive') or options.get('mirror_moment_archive') or options.get('constrained_moment_archive') or options.get('priced_constrained_archive')
-          for spec in json.loads((root/'controls.json').read_text())['sources']+[corr]+([continuation] if continuation else []):
+          if options.get('joint_time_sections'):
+              for revision,name,relative in (
+                  ('69148cc02bfbdcb6bc6d35a0183bcb8dc946a8d8','controls.json','computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json'),
+                  ('353c95ca5396aaf113f796516dc1baaa2c1b7ca3','joint-time-position-source.py','scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py')):
+                  subprocess.run(['git','fetch','--no-tags','--depth=1','--filter=blob:none','origin',revision],check=True)
+                  (root/name).write_bytes(subprocess.check_output(['git','show',revision+':topics/visible-flex-new-mechanism/'+relative]))
+          corr=options.get('calibration_archive')
+          continuation=options.get('continued_moment_archive') or options.get('mirror_moment_archive') or options.get('constrained_moment_archive') or options.get('priced_constrained_archive') or options.get('joint_time_sections',{}).get('correction')
+          for spec in json.loads((root/'controls.json').read_text())['sources']+([corr] if corr else [])+([continuation] if continuation else []):
               archive=Path(str(spec['id'])+'.zip')
               for hold in (0,75,150,300,600,900,1200,1800):
                   if hold:time.sleep(hold)
@@ -51,7 +58,9 @@ jobs:
               assert hashlib.sha256(archive.read_bytes()).hexdigest()==spec['zip']
               with zipfile.ZipFile(archive) as z:
                   if spec is continuation:
-                      if options.get('priced_constrained_archive'):
+                      if options.get('joint_time_sections'):
+                          members=('tangent-0.npz',)
+                      elif options.get('priced_constrained_archive'):
                           members=('joint-normal-and-tangent-physical-controls-1.npz',)
                       elif options.get('constrained_moment_archive'):
                           members=('continued-true-normal-moment-correction-1.npz',)
@@ -60,7 +69,10 @@ jobs:
                       for member in members:
                           matches=[n for n in z.namelist() if Path(n).name==member]
                           assert len(matches)==1
-                          (root/member).write_bytes(z.read(matches[0]))
+                          member_data=z.read(matches[0])
+                          if options.get('joint_time_sections'):
+                              assert hashlib.sha256(member_data).hexdigest()==continuation['sha']
+                          (root/member).write_bytes(member_data)
                       continue
                   if spec is corr:
                       for name in ('actual-continuous-mirror-calibrations.json','certified-118-interval-three-arc-correction.json'):
