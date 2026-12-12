@@ -404,3 +404,5 @@
 - [同一全管环面的末端物理改形降低固定初靶两侧误差，另件法帽初形保持全部宽度](<results/R940-changing-the-terminal-quintic-and-the-complete-affine-tensor-of-two-certified-tori-lowers-their-fixed-metric-peaks.md>)。
 
 - R940 已证明 [整宽实带穿变号](results/R940-the-full-wide-exact-belt-continues-across-zero-into-a-positive-shoulder-with-varying-curvature.md) 原解析腰保全宽.425，精确过整零圈再入K=.18+.008cos(4s/C)，整管和双签不失。新增宽仅存在，余接极。
+
+- [Hu 沟整圈的轴向滑动门](results/R940-the-full-turn-of-a-closed-section-rules-out-small-axial-motion-in-a-thick-Hu-elbow-even-with-arbitrary-terminal-section-shapes.md)与[真实正宽同度量领](results/R940-a-complete-Hu-groove-section-bends-through-all-angles-with-exact-longitudinal-length-and-a-common-positive-width-metric-collar.md)。旧轴材标迫共同误>.0002014；新出生率在整中央截面全相守三Gram，正宽全管。四阶修正在截面 .004 的独谱为 .66432 ppm，真弧材图在 .4 仍有谱 .907772、焦8.52943。
