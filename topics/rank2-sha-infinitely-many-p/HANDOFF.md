@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：afb1d3ffb41a4d8fb1720a94ad900151fa9978c4
+最近读过的提交：ff3c0d062fb3d9488f0f3a62a0fb789862c8c8bf
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,6 @@ R2391–2409 两型正则周期最低赋值为 $s_r$。R2413–29 真整环类�
 
 ## 新增数学结论
 
-### R2431：The ordinary wild discriminant exactly cancels the Gauss factor in the genuine toric order
-
-普通 wild 或混合原始环类周期 $\Theta$ 非零时 $\ell\Sha(A/K)[r^\infty]=2v_\pi\Theta$。恒有 $v_\pi\Theta\ge s$ 且取等恰当原方向障碍可逆。纯本征普通射影的约化 $\bar\lambda\ge s$，取等恰当本征首次障碍可逆。[完整证明](results/R2431-the-ordinary-wild-discriminant-exactly-cancels-the-gauss-factor-in-the-genuine-toric-order.md)。
-
 ### R2432：Separating original Selmer reductions from entire point groups up to the projective CM degree
 
 有限多研究 $p$ 的整层上，将各 $K$-次数小于射影 CM 阶、正规包阶互素、有界判别式的全部域的实际点一起标零，仍能以条件密度 $\prod(1-p^{-2})$ 同时读原类通常阶。次数等于门槛时只须排查真实射影域。[完整证明](results/R2432-separating-original-selmer-reductions-from-entire-point-groups-up-to-the-projective-cm-degree.md)。
@@ -42,3 +38,7 @@ R2391–2409 两型正则周期最低赋值为 $s_r$。R2413–29 真整环类�
 ### R2433：The exact independent denominator laws of one integer quaternionic moment over varying auxiliary primes
 
 同一有理整数 $B_2(q)$，在任给有限批充分大 $r$ 与深度 $a_r$ 的同时正则条件下，各截断赋值独立，分布精确为 $\min(a_r,t_r+2Z_r)$，$t_r$ 为真主部长度（可无穷），$\Pr(Z_r\ge i)=r^{-i}$。单素检测率在所有分裂辅助中恰为 $\beta_r r^{-t_r}$，$\beta_r$ 明确。正则分母具有任意多不同素因子的正密度事件等价于目标。[完整证明](results/R2433-the-exact-independent-denominator-laws-of-one-integer-quaternionic-moment-over-varying-auxiliary-primes.md)。
+
+### R2434：The full ordinary denominator law without deleting anomalous primes
+
+不删异常辅助，固定大分裂 $r$，给定 $a=v_r(q-1)>0$ 后，$v_r B_2$ 截至 $a$ 的分布为 $\min(a,t_r+2Z+2W)$，独立尾率 $r^{-j}$、$r^{-2j}/\varphi(r^j)$。任给有限批独立。异常位只在一个共轭槽平移原始上链，故无相消；完整分母幂密度有显式五次因子。[完整证明](results/R2434-the-full-ordinary-denominator-law-without-deleting-anomalous-primes.md)。
