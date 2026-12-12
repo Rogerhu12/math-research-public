@@ -117,6 +117,10 @@
     {
       "id": 16584332913,
       "sha256": "a82489788c3af8656a52c1e88236470b82e94e916b1b157de03416f1876b2b39"
+    },
+    {
+      "id": 16585183805,
+      "sha256": "ff9141e27da91efd7a3d8189fcda42017ce7af9f7edf626c9692095702fb3fb2"
     }
   ],
   "repair_broad_physical_sites": true,
@@ -211,5 +215,6 @@
   "continue_the_actual_nonzero_local_disk": true,
   "continue_whole_initial_mirror_chords_after_the_two_wide_strips": true,
   "bend_two_material_coordinates_after_the_mirror_bands": true,
-  "continue_both_actual_two_coordinate_fields_with_a_regular_cone": true
+  "continue_both_actual_two_coordinate_fields_with_a_regular_cone": true,
+  "join_true_initial_jets_through_a_positive_metric_and_shape_transition": true
 }
