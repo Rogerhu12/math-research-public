@@ -36,13 +36,9 @@
 
 ## C exact jet extension
 
-The changed screw family with initial pitch −.245 and final 1.557 has common metric exactly, actual inward hull <8.654943 for budget 8.7 (r=.87), and two signed endpoint bounds >2.73691813/2.95633733. [Input, source and unresolved completion](results/R940-a-new-initial-screw-phase-and-meridian-fit-the-inward-hull-and-marked-displacement-after-the-four-ball-obstruction.md). The earlier .92 full motion is excluded by [four real opposite centers](https://github.com/Rogerhu12/math-research-public/commit/373e05b5e85f943eb6a790ba934f9be8a81115a4). Independent fifth sphere: restore 49023655227 A16641045343 recentered full-gain NPZ, next true principal-curvature exchange 49030654483; Gram/focal/contact sampled at .563024/1.06418/1.04661/1.00256. [Actual parent and recovery](results/R940-a-full-gain-sparse-world-step-reduces-all-four-checked-obstructions-of-the-five-mode-waist-sphere.md).
+The [new screw family](results/R940-both-entire-endpoint-material-circles-of-the-revised-screw-band-pass-the-ordinary-and-opposite-ball-conditions.md) has exact common metric. Actual initial inward-ball hull <8.654943, radius .87, signed marked floors >2.62856/2.84656 even at zero width. Radius .92 covers focal curvature on the complete extension at every time. All ordinary and opposite balls on both whole endpoint circles pass and persist to positive width. Full nonlocal time cover and closure remain open. The [former mother](https://github.com/Rogerhu12/math-research-public/commit/373e05b5e85f943eb6a790ba934f9be8a81115a4) cannot close at full pitch.
 
-[Full focal certificate](results/R940-the-changed-screw-meridian-has-a-two-sided-focal-margin-through-every-pitch-including-the-turning-latitudes.md) at R=.87 on the complete extension, 90926 real material–pitch rectangles, zero unresolved. Nonlocal balls remain.
-
-The complete extension now has strict focal radius >.92 and [both signs of center separation at intrinsic distance ≤.92](results/R940-short-intrinsic-paths-on-the-complete-curvature-controlled-extension-separate-opposite-signed-ball-centers.md).
-
-Any strictly positive width may be retained: [the central curve already pays both marked discrepancies](results/R940-the-central-material-curve-alone-certifies-both-motions-on-an-arbitrarily-narrow-open-screw-band.md) >2.6285638967/2.8465608104.
+Independent fifth sphere restores 49023655227 A16641045343, attained full-gain sampled Gram/focal/contact .563024/1.06418/1.04661/1.00256. Recovery manifest corrected in 3f64a444 after 49030654483 stopped before optimization. [Actual parent and coefficients](results/R940-a-full-gain-sparse-world-step-reduces-all-four-checked-obstructions-of-the-five-mode-waist-sphere.md).
 
 ## D cap　Bour 环面的共同度量
 

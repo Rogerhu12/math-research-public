@@ -1,0 +1,29 @@
+[
+  {
+    "k": -245,
+    "stat": {
+      "visits": 205120,
+      "nearAll": 15568,
+      "byValue": 1172754,
+      "bySlope": 8310
+    },
+    "residue": 0
+  },
+  {
+    "k": 1557,
+    "stat": {
+      "visits": 205120,
+      "nearAll": 15568,
+      "byValue": 1171025,
+      "bySlope": 9955
+    },
+    "residue": 84,
+    "refined": {
+      "visits": 336,
+      "nearAll": 160,
+      "byValue": 176,
+      "bySlope": 0,
+      "unresolved": 0
+    }
+  }
+]

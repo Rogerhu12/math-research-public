@@ -404,3 +404,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - [Central curve alone pays both rigid-motion signs](results/R940-the-central-material-curve-alone-certifies-both-motions-on-an-arbitrarily-narrow-open-screw-band.md) — On the revised screw movie every positive strip width preserves true material end bounds >2.6285638967/2.8465608104 against a complete initial diameter budget of 8.7.
 
 - 2026-12-12 21:26:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 [62短段及两同刻位移](results/R940-sixty-two-joined-segments-including-the-two-simultaneous-displacement-tests-at-161-ppm.md) 除(3,4)/72及反射，整域161 ppm、管≥.298648，1−.032887/72时材>.30000102474D₀且无标>.0000369372585D₀。待接两隙。 首四段带末段替换的原生核验含两个焦余胞，仅用前三段。
+
+- [Both entire initial and terminal circles of the new screw band](./results/R940-both-entire-endpoint-material-circles-of-the-revised-screw-band-pass-the-ordinary-and-opposite-ball-conditions.md) pass all `.87` ordinary and opposite-ball conditions on a common positive width. Of 205120 cell pairs at each endpoint only the terminal 84 needed subdivision, and all 336 children closed.
