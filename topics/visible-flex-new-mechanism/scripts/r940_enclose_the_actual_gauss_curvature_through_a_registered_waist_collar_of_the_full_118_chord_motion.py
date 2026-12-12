@@ -291,6 +291,47 @@ def reference_clock_bounds(cfg0,root,out,cfg,V,K,n,scale):
                     dV=[x.derivative()*(1/cfg['h']) for x in Va]
                     axes.append([U,Va,dU,dV])
                 fields.append(axes)
+            if cfg0.get('correlated_reference'):
+                Wpolys=[]
+                for weight,pose in zip(weights,fields):
+                    uu,vv,ux,vx=[[axis[jj] for axis in pose] for jj in range(4)]
+                    terms=[src.dots(uu,uu),src.dots(uu,vv),src.dots(vv,vv),
+                           [2*f for f in src.dots(uu,ux)],src.zipadd(src.dots(ux,vv),src.dots(uu,vx)),
+                           [2*f for f in src.dots(vv,vx)]]
+                    if not Wpolys:Wpolys=[[s*weight for s in rr] for rr in terms]
+                    else:Wpolys=[src.zipadd(rr,[s*weight for s in yy]) for rr,yy in zip(Wpolys,terms)]
+                def assess_true(H,depth,final):
+                    nonlocal maxc,maxP,seen
+                    a,b,c,d,e,f=[src.hull(row) for row in H]
+                    if a>0 and c>0:
+                        cor=(abs(b).upper()/(a.lower()*c.lower()).sqrt()).upper()
+                        if cor<1:
+                            lo=A(0);up=A(cfg0['reference_log_slope'])
+                            def good(p):
+                                return all(src.pos(p*a+sign*d,p*b+sign*e,p*c+sign*f) for sign in (1,-1))
+                            if final:
+                                while not good(up) and up<A(1e4):up*=2
+                            if good(up) and (cor<A(cfg0['reference_corr']) or final):
+                                for _ in range(10):
+                                    mid=(lo+up)/2
+                                    if good(mid):up=mid
+                                    else:lo=mid
+                                maxc=max(maxc,cor);maxP=max(maxP,up);seen+=1
+                                return True
+                    if depth>=cfg0['reference_radial_depth']:return False
+                    ab=[src.split(row) for row in H]
+                    return assess_true([a for a,b in ab],depth+1,final) and assess_true([b for a,b in ab],depth+1,final)
+                def cover_true(a,b,depth):
+                    angular=a.union(b)
+                    H=[[s(angular) for s in row] for row in Wpolys]
+                    final=depth>=cfg0['reference_angular_depth']
+                    if assess_true(H,0,final):return
+                    if final:remain.append([j,k,str(a),str(b)]);return
+                    mid=(a+b)/2
+                    cover_true(a,mid,depth+1);cover_true(mid,b,depth+1)
+                cover_true(A(-1),A(1),0)
+                if len(remain)>=cfg0['stop_after']:break
+                continue
             def assess(data,depth):
                 nonlocal maxc,maxP,seen
                 G=[A(0) for _ in range(6)]
