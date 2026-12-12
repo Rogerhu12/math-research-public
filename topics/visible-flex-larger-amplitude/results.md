@@ -23,3 +23,5 @@
 - [R2431](results/R2431-uniform-global-geometry-for-four-exactly-affine-ambient-frame-updates.md) 任选四层正交坐标变换，样条系数均在 185 ppb 内时，R2151 同初面全时整球误差小于 .747403 ppm，reach>.33079，两项位移>.6636537、.0653537。逐层实际 Gram 对该层控制仿射。
 
 - [R2442](results/R2442-flat-metric-error-on-a-whole-parabolic-circle-without-resonance-exclusions.md) 简单相切的光滑抛物闭圈上，同时调秩一二型的大小和方向，二阶递推可逆，每阶都能先消除两个相容条件，再闭合六个周期。存在单个光滑实物扰动使整圈全部阶度量误差为零。未证正宽带精确。
+
+- [R2407](results/R2407-the-rational-fast-torus-of-the-physical-gram-and-curvature-at-finite-wave-contacts.md) 真实双波的 Gram 和未归一化二型可消分母成有限三角多项式。在七时刻的指定慢标签算全快角余价，窄带 .51953125 余项上读数 .016121 ppb，末时升到 .219068。
