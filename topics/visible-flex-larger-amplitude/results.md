@@ -59,3 +59,5 @@
 - [R2248](results/R2248-a-uniform-total-mean-curvature-bound-for-the-entire-fixed-physical-motion.md) 有理时间总变差和第一变分把全时总平均曲率改变除以初面积限制在 5.25e−5 内。
 
 - [R2534](results/R2534-physical-development-to-one-fixed-circle-on-three-nested-time-grids.md) 17、29、53 时相直至 x=1.6，后两档最坏采样 .001155 和 .002410 ppb；末时宽接回仍 >5 ppb。
+
+- [R2538](results/R2538-coupling-the-periodic-waist-traces-and-the-outer-position-on-the-closed-sphere.md) 腰线自由模与外侧真实位置同解，最细早钟约 2.5343 ppb，t=.75 接回后 .9081 ppb，未获全局达标。
