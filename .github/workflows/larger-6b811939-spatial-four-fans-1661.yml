@@ -7,232 +7,14 @@ permissions:
   contents: read
   actions: read
 jobs:
-  prepare:
-    runs-on: ubuntu-latest
-    timeout-minutes: 110
-    steps:
-      - name: Pull main and read the governing README differences
-        shell: bash
-        run: |
-          set -euo pipefail
-          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
-          cd "$RUNNER_TEMP/readout-repo"
-          until git pull --rebase origin main; do sleep 10; done
-          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
-          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
-          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
-          git diff "$baseline" origin/main -- "${rules[@]}"
-          echo "READ_HEAD $(git rev-parse origin/main)"
-          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - uses: actions/download-artifact@v4
-        with:
-          name: full-time-selection
-          run-id: 48893427623
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: 16571119148
-          run-id: 48881650974
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/data/witness
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Recover exact space and time coefficients at every registered physical plane
-        run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP/data"
-          old=0e73548f5b84ad27852cb30aba9c541c0dce5ec3
-          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$old"
-          git -C "$RUNNER_TEMP/readout-repo" show "$old":.github/workflows/larger-6b811939-spatial-four-fans-1661.yml > source.yml
-          python - <<'PY'
-          from pathlib import Path
-          import hashlib
-          s=Path('source.yml').read_text()
-          for n,t in [('contactbase.py','LOCKED_CONTACT'),('price.py','EXACT_SPLINE_PRICE')]:
-              a=s.split("          cat > "+n+" <<'"+t+"'\n",1)[1].split("          "+t+"\n",1)[0]
-              Path(n).write_text(''.join(l[10:] if l.startswith(' '*10) else l for l in a.splitlines(keepends=True)))
-          assert hashlib.sha256(Path('witness/convex-hull-witness.json').read_bytes()).hexdigest()=='1eff74d4032a5a4ff01607ac57fc690a09096da64dedd9fc5f7a37e6ffc54ba6'
-          PY
-          cat > timeplanes.py <<'TIMEPLANES'
-          """Verified all-time metric and ambient point separation from rational degree and angular sampling."""
-          from pathlib import Path
-          from fractions import Fraction as Q
-          import json,hashlib,math,sys
-          from itertools import combinations
-          from flint import arb,arb_mat,ctx
-          def ex(x):
-              p,q=float(x).as_integer_ratio();return arb(p)/q
-          def aq(z):return arb(z.numerator)/z.denominator
-          def up(a):return math.nextafter(float(a.upper()),math.inf)
-          def dn(a):return math.nextafter(float(a.lower()),-math.inf)
-          def qa(a):return Q.from_float(float(a))
-          
-          class Card:
-              def __init__(self,nodes):
-                  self.z=list(map(ex,nodes));n=len(nodes)
-                  self.w=[arb(((-1)**i)*(1 if i in (0,n-1) else 2))/2 for i in range(n)]
-                  self.scale=arb(self.w[0])
-                  for a in self.z[1:]:self.scale*=self.z[0]-a
-                  self.w=[a/self.scale for a in self.w]
-              def __call__(self,t):
-                  p=[arb(1)]
-                  for a in self.z:p.append(p[-1]*(t-a))
-                  r=arb(1);out=[]
-                  for k in reversed(range(len(self.z))):
-                      out.append(self.w[k]*p[k]*r);r*=t-self.z[k]
-                  return out[::-1]
-          def weights(bank,s,t,wt,ca,cb):
-              cuts=[arb(0),arb(1)/4,arb(3)/4,arb(1)];z=(t-cuts[s])/(cuts[s+1]-cuts[s])
-              w=[wt[s][k]*math.comb(25,k)*z**k*(1-z)**(25-k) for k in range(26)]
-              u=ca(t);v=cb(t);a,b,c=sum(w),sum(u),sum(v)
-              return [j*(b*c) for j in w]+[j*(a*c) for j in u]+[j*(a*b) for j in v],a*b*c
-          def dot(a,b):return sum(x*y for x,y in zip(a,b))
-          def extrema(l,h,c):
-              a,b=qa(l),qa(h)
-              m=(a+b)/2;w=(b-a)/2/(1-c)
-              return m-w,m+w
-          
-          def main(part):
-              ctx.prec=320;data=json.loads(Path('plane-time.json').read_text());labels=data['labels'];groups=data['groups'];np=len(labels)
-              pairs=list(combinations(range(np),2));wt=[list(map(ex,row)) for row in data['wt']]
-              ca,cb=Card(data['ta']),Card(data['tb'])
-              degree=25+len(ca.z)-1+len(cb.z)-1;n=8*degree;cs=Q(11*degree,7*n);cm=2*cs
-              jets=[arb_mat([[arb(x) for x in v] for v in data['old'][s]+data['a']+data['b']]) for s in range(3)]
-              z,g=weights(None,0,arb(0),wt,ca,cb);p0=arb_mat([z])*jets[0];frames=[]
-              for j in range(np):
-                  x=[p0[0,9*j+3+k]/g for k in range(3)];y=[p0[0,9*j+6+k]/g for k in range(3)]
-                  a,b,c=dot(x,x),dot(x,y),dot(y,y);frames.append((1/a.sqrt(),b/a,1/(c-b*b/a).sqrt()))
-              allrows=[];s=part//2;half=part%2;cuts=[Q(0),Q(1,4),Q(3,4),Q(1)]
-              omega=[(1-(arb.pi()*k/n).cos())/2 if 0<k<n else arb(int(k==n)) for k in range(n+1)]
-              for block in range(4*half,4*half+4):
-                  l=cuts[s]+(cuts[s+1]-cuts[s])*block/8;r=l+(cuts[s+1]-cuts[s])/8
-                  ds=[math.inf,-math.inf];rr=[0.]*np;bounds=[[math.inf,-math.inf] for _ in pairs]
-                  for off in range(0,n+1,32):
-                      ts=[aq(l)+aq(r-l)*a for a in omega[off:off+32]];batch=[weights(None,s,t,wt,ca,cb) for t in ts]
-                      Y=arb_mat([u for u,v in batch])*jets[s]
-                      for row,(u,d) in enumerate(batch):
-                          ds=[min(ds[0],dn(d)),max(ds[1],up(d))];pp=[]
-                          for j,(wi,k,hi) in enumerate(frames):
-                              pp.append([Y[row,9*j+a] for a in range(3)])
-                              dx=[Y[row,9*j+3+a] for a in range(3)];dy=[Y[row,9*j+6+a] for a in range(3)]
-                              u=[wi*a for a in dx];v=[hi*(a-k*b) for a,b in zip(dy,dx)]
-                              x=dot(u,u)-d*d;y=dot(u,v);z=dot(v,v)-d*d
-                              er=abs((x+z)/2)+(((x-z)/2)**2+y*y).sqrt();rr[j]=max(rr[j],up(er))
-                          for k,(i,j) in enumerate(pairs):
-                              d0=[a-b for a,b in zip(pp[i],pp[j])];v=dot(d0,d0)
-                              bounds[k]=[min(bounds[k][0],dn(v)),max(bounds[k][1],up(v))]
-                  dl,du=extrema(*ds,cs);assert dl>0
-                  err=[up(aq(qa(v)/(1-cm)/dl**2)) for v in rr]
-                  dst=[]
-                  for a,b in bounds:
-                      el,eh=extrema(a,b,cm);dst.append(dn(aq(max(Q(0),el)/du**2).sqrt()))
-                  allrows.append(dict(s=s,block=block,degree=degree,n=n,err=err,sep=dst))
-                  print('PLANE_CLOCK',s,block,max(err),min(dst,default=1.),flush=True)
-              p=Path('plane-clock-%d.json'%part);p.write_text(json.dumps(allrows,allow_nan=False,separators=(',',':')))
-          if __name__=='__main__':main(int(sys.argv[1]))
-          
-          TIMEPLANES
-          cat > staticplanes.py <<'STATICPLANES'
-          """Material-plane positions and tangent coefficients of the exact rational R2151 time movie."""
-          from pathlib import Path
-          import hashlib,json
-          import numpy as np
-          from flint import arb,arb_mat,ctx
-          import contactbase as E
-          import price as P
-          import fixed_local as S
-          
-          def raw(s,c,labels):
-              out=[]
-              for x,phi in labels:
-                  j=int(np.clip(np.searchsorted(S.xk,x,side='right')-1,0,len(S.xk)-2))
-                  h=E.ex(S.xk[j+1])-E.ex(S.xk[j]);v=(E.ex(x)-E.ex(S.xk[j]))/h
-                  b1,b2=map(E.ex,S.seam)
-                  def coef(k,d,m,ax):
-                      if k<len(S.xk)-1:return E.ex(S.U0[s,c,k,d,m,ax])
-                      a=[E.ex(S.V0[s,c,-1,i,m,ax]) for i in range(3)]
-                      return (a[0],b1*a[1],b1*b1*a[2]+b2*a[1])[d]
-                  vv=[[arb(0) for ax in range(3)] for k in range(3)]
-                  for ax in range(3):
-                      for m in range(int(ax!=2),26,2):
-                          a,ad,add=[coef(j,i,m,ax) for i in range(3)];z,zd,zdd=[coef(j+1,i,m,ax) for i in range(3)]
-                          y=h*ad;e=h*h*add/2;i=z-a-y-e;k=h*zd-y-2*e;l=h*h*zdd/2-e
-                          w=(a,y,e,10*i-4*k+l,-15*i+7*k-2*l,6*i-3*k+l)
-                          p=sum(g*v**k for k,g in enumerate(w));d=sum(k*g*v**(k-1) for k,g in enumerate(w) if k)/h
-                          arg=E.ex(phi)*m;f=arg.sin() if ax==1 else arg.cos();df=m*(arg.cos() if ax==1 else -arg.sin())
-                          for k,q in enumerate((p*f,d*f,p*df)):vv[k][ax]+=q
-                  out.extend(a for row in vv for a in row)
-              return out
-          
-          def spec(group,base,state,labels):
-              D,M,K=group;U,t,mode=state
-              mats=[E.repaired(l,D,K,m) for m,l in enumerate(base)]
-              pol=[]
-              for x,q in labels:
-                  z=2*E.ex(x)/E.ex(S.X)-1;T=[arb(1),z];dT=[arb(0),arb(1)]
-                  for j in range(2,D+1):T.append(2*z*T[-1]-T[-2]);dT.append(2*T[-2]+2*z*dT[-1]-dT[-2])
-                  pol.append((T,[v*2/E.ex(S.X) for v in dT],E.ex(q)))
-              out=[[arb(0) for j in range(9*len(labels))] for i in range(len(U))];off=0
-              for ax in range(3):
-                  for m in range(int(ax!=2),M+1,2):
-                      A=mats[m];n=A.ncols();basis=[]
-                      for T,dT,q in pol:
-                          v=m*q;f=v.sin() if ax==1 else v.cos();g=m*(v.cos() if ax==1 else -v.sin())
-                          basis.extend([[f*a for a in T],[f*a for a in dT],[g*a for a in T]])
-                      Y=E.amat(U[:,off:off+n])*(A.transpose()*arb_mat(basis).transpose());off+=n
-                      for i in range(len(U)):
-                          for j in range(3*len(labels)):out[i][3*j+ax]+=Y[i,j]
-              assert off==U.shape[1]
-              return out
-          
-          def main():
-              ctx.prec=384
-              doc=json.loads(Path('witness/convex-hull-witness.json').read_text())
-              labels=sorted({tuple(p[:2]) for case in doc for p in case['contacts']})
-              assert len(labels)<=12 and all(0<=x<=S.X for x,q in labels)
-              groups=[sorted({labels.index(tuple(p[:2])) for p in case['contacts']}) for case in doc];cfg,bases,zs=P.model()
-              old=[[raw(s,c,labels) for c in range(26)] for s in range(3)]
-              ad=[spec(g,b,z,labels) for g,b,z in zip(cfg,bases,zs)]
-              assert len(ad[0])==1 and len(ad[0])+len(ad[1])==len(zs[0][1]) and np.array_equal(zs[0][1],zs[1][1])
-              enc=lambda rows:[[str(x) for x in row] for row in rows]
-              data=dict(labels=labels,times=[c['time'] for c in doc],groups=groups,wt=S.wt.tolist(),ta=zs[0][1].tolist(),tb=zs[2][1].tolist(),old=[enc(a) for a in old],a=enc(ad[0]+ad[1]),b=enc(ad[2]))
-              from timeplanes import Card,weights
-              ca,cb=Card(data['ta']),Card(data['tb']);wt=[list(map(E.ex,w)) for w in data['wt']]
-              times=[0.]+data['times'];checks=E.exact_coefficients(times,cfg,bases,zs)
-              for it,t in enumerate(times):
-                  s=0 if t<=.25 else (1 if t<=.75 else 2)
-                  a,den=weights(None,s,E.ex(t),wt,ca,cb)
-                  calc=arb_mat([a])*arb_mat(old[s]+ad[0]+ad[1]+ad[2])
-                  for j,(x,q) in enumerate(labels):
-                      for h,(u,v) in enumerate(((1.,0.),(0.,1.))):
-                          base=E.jet_old(t,x,q,u,v)
-                          vv=[sum(c) for c in zip(base,*[E.jet_series(w,x,q,u,v) for w in checks[it][:3]])]
-                          assert all(abs(calc[0,j*9+(h+1)*3+c]/den-vv[c])<arb('1e-60') for c in range(3)),(t,j,h)
-              p=Path('plane-time.json');p.write_text(json.dumps(data,separators=(',',':'),allow_nan=False))
-              print('PLANE_TIME_DATA',labels,groups,len(data['ta']),len(data['tb']),hashlib.sha256(p.read_bytes()).hexdigest())
-          if __name__=='__main__':main()
-          STATICPLANES
-          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2
-          python -u staticplanes.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: static-plane-time
-          path: |
-            ${{ runner.temp }}/data/timeplanes.py
-            ${{ runner.temp }}/data/staticplanes.py
-            ${{ runner.temp }}/data/plane-time.json
   science:
-    needs: prepare
     runs-on: ubuntu-latest
     timeout-minutes: 150
     strategy:
       fail-fast: false
       matrix:
-        part: [0,1,2,3,4,5]
+        mode: [0,1]
+        section: [0,1]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -249,20 +31,149 @@ jobs:
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
       - uses: actions/download-artifact@v4
         with:
-          name: static-plane-time
+          name: new-fit-input
+          run-id: 48899753979
+          github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          name: new-shape-0-2
+          run-id: 48899753979
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/fixed
+      - uses: actions/download-artifact@v4
+        with:
+          name: new-shape-1-3
+          run-id: 48899753979
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/fixed
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Enclose physical point separations and the fixed metric throughout each time slab
+      - name: Exchange active material metric constraints on existing and enlarged physical spline spaces
         run: |
           cd "$RUNNER_TEMP/data"
-          python -m pip install --disable-pip-version-check python-flint==0.8.0
-          python -u timeplanes.py ${{ matrix.part }}
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > exchange.py <<'EXCHANGE'
+          """Exchange true active material directions using the inverse spatial normal operator and a small dual simplex."""
+          from pathlib import Path
+          import json,hashlib,gc,sys
+          import numpy as np
+          import scipy.sparse as sp
+          from scipy.optimize import minimize
+          import field as U
+          import curved as C
+          import adaptive as A
+          import joined as J
+          import fixed_local as S
+          import three as V
+          from implicit_lib import inverse
+          
+          def adaptive(shape,kn,G,F):
+              x,y,q=G.coords;sh=[(len(x)+len(y)),len(q)]
+              rr=C.residual(C.tangent(G,F));v=np.max(abs(np.linalg.eigvalsh(rr)),axis=1).reshape(sh)
+              charts=[(x/S.X,v[:len(x)].max(1)),(y/S.geom.R,v[len(x):].max(1)),(q/(np.pi/2),v.max(0))]
+              knots=[]
+              for k,(u,e) in zip(kn,charts):
+                  h=k.copy();n=len(k)-1;vmax=max(e.max(),1e-16);power=.02+(e/vmax)**4
+                  while len(h)-1<n+n//2:
+                      costs=[]
+                      for a,b in zip(h,h[1:]):
+                          mask=(u>=a)&(u<=b);w=power[mask].max() if np.any(mask) else np.interp((a+b)*.5,u,power)
+                          costs.append((b-a)*w)
+                      j=int(np.argmax(costs));h=np.insert(h,j+1,(h[j]+h[j+1])*.5)
+                  knots.append(h)
+              return tuple(len(a)-1 for a in knots),knots
+          
+          def unit_rows(at,F,rows):
+              v=[]
+              for i,sign,d in rows:
+                  a=np.zeros(at.n);w=d@F[i]
+                  for h in range(3):
+                      rr=d[0]*at.dr[h][i:i+1]+d[1]*at.dq[h][i:i+1]
+                      a[at.cols[h]]=sign*2*w[h]*np.asarray(rr.toarray()).ravel()
+                  v.append(a)
+              return v
+          
+          def propose(matrix,pool,at,count):
+              e,V=np.linalg.eigh(matrix);take=np.abs(e).argmax(axis=1);idx=np.arange(len(take));val=e[idx,take]
+              picked=[];used=set();nq=len(at.coords[2])
+              for i in np.argsort(-abs(val)):
+                  row,col=divmod(int(i),nq);key=(row//2,col//2)
+                  if key in used:continue
+                  d=V[i,:,take[i]].copy();sign=1 if val[i]>=0 else -1
+                  if any(j==i and ss==sign and abs(float(q@d))>.9999 for j,ss,q in pool):continue
+                  picked.append((int(i),sign,d));used.add(key)
+                  if len(picked)==count:break
+              return picked
+          
+          def dual(r,K,strength):
+              k=len(r);scale=max(abs(r).max(),1.e-16);Kr=K*(strength/scale);f=r/scale
+              def obj(p):return float(.5*p@Kr@p-p@f)
+              def jac(p):return Kr@p-f
+              result=minimize(obj,np.full(k,1./k),jac=jac,bounds=[(0,1)]*k,constraints=[dict(type='eq',fun=lambda p:p.sum()-1,jac=lambda p:np.ones(k))],method='SLSQP',options=dict(maxiter=160,ftol=2.e-11))
+              p=np.clip(result.x,0.,1.);return p/p.sum(),int(result.nit)
+          
+          def fit(at,B,F,G,shape,t):
+              ff=C.tangent(at,F);g=C.tangent(B,G);r0=C.residual(ff);peak=C.size(r0)
+              K,_=at.normal(ff,np.ones(len(ff)))
+              solve=inverse(K+1.e-10*sp.diags(np.maximum(K.diagonal(),1.e-9)));del K
+              mark=C.fixed_mark(at);direct=solve(mark);mv=mark@direct;assert mv>0
+              best=peak;wanted=r0.copy();bestz=np.zeros(at.n);rec=[];pool=[];operator=[];represent=[]
+              for cycle in range(10):
+                  cuts=propose(wanted,pool,at,12);pool.extend(cuts)
+                  for q in unit_rows(at,ff,cuts):
+                      y=solve(q);y-=direct*((mark@y)/mv);operator.append(q);represent.append(y)
+                  A0=np.array(operator);R=np.array(represent);H=A0@R.T;H=.5*(H+H.T)
+                  intercept=np.array([s*(d@r0[j]@d) for j,s,d in pool])
+                  lam=max(H.diagonal().max(),1.e-30);candidates=[]
+                  for factor in (.25,1.,4.,16.):
+                      strength=factor*len(pool)*peak/lam
+                      p,it=dual(intercept,H,strength);z=-strength*(p@R)
+                      v=at.transform(z)*1.e-6
+                      for f in (1.,.5,.25,.125):
+                          res=C.residual(ff+f*v);p0=C.size(res)
+                          candidates.append((p0,z*f,factor,f,it))
+                  val,z,factor,f,it=min(candidates,key=lambda a:a[0])
+                  wanted=C.residual(ff+at.transform(z)*1.e-6)
+                  if val<best:
+                      D=C.physical(shape,at,t,z*1.e-6);k=C.curvature(F+D)
+                      if k<3.015:best=val;bestz=z.copy()
+                  dd=C.physical(shape,B,t,bestz*1.e-6)
+                  line=[cycle,len(pool),1000*val,1000*best,1000*C.size(C.residual(g+C.tangent(B,dd))),C.curvature(G+dd),factor,f,it]
+                  rec.append(line);print('EXCHANGE_STEP',*line,flush=True)
+              return bestz*1.e-6,rec
+          
+          def run(mode,case):
+              level,section=[(0,2),(1,3)][case]
+              p=Path('fixed/new-field-%d-%02d.npz'%(level,section))
+              with np.load(p,allow_pickle=False) as f:
+                  sh=tuple(map(int,f['shape']));kn=[f[k].copy() for k in ('x','y','q')];old=f['coeff'].copy();t=float(f['time']);b=f['b'].copy()
+              L,curve,L4,path=V.geometry()
+              def base(G,O,D):
+                  ff=U.baseline(G,O,D,L,curve,L4,path,t,b);A.install(sh,kn)
+                  return ff+C.physical(sh,G,t,old)
+              P,OP,DP=J.grid(J.coords(237,159,173,.437),L,L4)
+              F0=base(P,OP,DP)
+              shape,knots=adaptive(sh,kn,P,F0) if mode else (sh,kn);del F0,P,OP,DP;gc.collect()
+              A.install(shape,knots)
+              tr=C.ap.Atlas(shape,3,.219);O=C.set_reference(tr,L);x,y,q=tr.coords;D=S.Operator(x,y/S.geom.R,q,L4,74,40)
+              B,OB,DB=J.grid(J.coords(319,213,233,.937),L,L4)
+              F=base(tr,O,D);G=base(B,OB,DB);A.install(shape,knots)
+              prior=[1000*C.size(C.residual(C.tangent(B,G))),C.curvature(G)]
+              z,steps=fit(tr,B,F,G,shape,t)
+              stem='exchange-%d-%d'%(mode,case)
+              np.savez_compressed(stem+'.npz',coeff=z,shape=shape,x=knots[0],y=knots[1],q=knots[2],t=t)
+              p=Path(stem+'.json');p.write_text(json.dumps(dict(mode=mode,case=case,t=t,shape=shape,count=int(tr.n),prior=prior,steps=steps),allow_nan=False))
+              print('EXCHANGE_END',mode,case,t,shape,tr.n,prior,steps[-1],hashlib.sha256(p.read_bytes()).hexdigest())
+          if __name__=='__main__':run(*map(int,sys.argv[1:]))
+          EXCHANGE
+          export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3
+          python -u exchange.py ${{ matrix.mode }} ${{ matrix.section }}
       - uses: actions/upload-artifact@v4
         with:
-          name: plane-time-${{ matrix.part }}
-          path: ${{ runner.temp }}/data/plane-clock-*.json
+          name: active-fit-${{ matrix.mode }}-${{ matrix.section }}
+          path: ${{ runner.temp }}/data/exchange-*
   summary:
     needs: science
     runs-on: ubuntu-latest
@@ -282,44 +193,17 @@ jobs:
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
       - uses: actions/download-artifact@v4
         with:
-          name: static-plane-time
-          path: ${{ runner.temp }}/data
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: plane-time-*
+          pattern: active-fit-*
           merge-multiple: true
           path: ${{ runner.temp }}/data
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Reconcile the whole-time physical correctors for each registered group and the union
+      - name: Measure the physical correction on the common unused material grid
         run: |
           cd "$RUNNER_TEMP/data"
-          python -m pip install --disable-pip-version-check python-flint==0.8.0
-          python - <<'SUMMARY'
+          python - <<'PY'
+          import json,hashlib
           from pathlib import Path
-          import json,hashlib,math
-          from itertools import combinations
-          from flint import arb,ctx
-          ctx.prec=240
-          def ex(x):
-              a,b=float(x).as_integer_ratio();return arb(a)/b
-          p=Path('plane-time.json');doc=json.loads(p.read_text());files=sorted(Path('.').glob('plane-clock-*.json'));assert len(files)==6
-          v=[r for p in files for r in json.loads(p.read_text())]
-          assert len(v)==24 and {(r['s'],r['block']) for r in v}=={(s,b) for s in range(3) for b in range(8)}
-          N=len(doc['labels']);pairs=list(combinations(range(N),2))
-          print('JOINT_CLOCK_NODES',v[0]['n'],v[0]['degree'],N)
-          for group,ix in enumerate(doc['groups']+[list(range(N))]):
-              er=max(r['err'][j] for j in ix for r in v)
-              slope=1/(1-ex(er)).sqrt()-1;m=arb(1)
-              while m/2>slope:m/=2
-              sep=min([1.]+[r['sep'][i] for i,(a,b) in enumerate(pairs) if a in ix and b in ix for r in v])
-              if sep<=0:
-                  print('MOVING_PLANE_UNRESOLVED',group,ix,er);continue
-              rho=arb(1)/32
-              while not 3*rho<ex(sep):rho/=2
-              L=2*m;H=17*m/rho;r=arb('.3308')
-              reach=r*(1-L)**2/(1+L+r*H);eta=((1+arb('.869e-6'))*(1+L)**2-1)*10**6
-              print('MOVING_PLANES',group,ix,er,sep,str(m),str(rho),str(reach),str(eta),flush=True)
-          print('PLANE_TIME_SHA',hashlib.sha256(b''.join(p.read_bytes() for p in files)).hexdigest(),hashlib.sha256(Path('plane-time.json').read_bytes()).hexdigest())
-          SUMMARY
+          p=sorted(Path('.').glob('exchange-*.json'));assert len(p)==4
+          for f in p:
+              z=json.loads(f.read_text());print('ACTIVE_FIELD',z['mode'],z['case'],z['shape'],z['count'],z['t'],z['prior'],z['steps'][-1])
+          print('ACTIVE_SHA',hashlib.sha256(b''.join(f.read_bytes() for f in p)).hexdigest())
+          PY
