@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-quadratic-unit-logarithm-and-the-common-cubic-disk-rule**](results/R2119-the-quadratic-unit-logarithm-and-the-common-cubic-disk-rule.md) 已证明。对所有 p≡1 mod8，h(p)log₂(η_p)/√p≡h(−4p)−(p−1) mod16。故二处三阶惯性且 v₂(ε−1)≤4 时统一有 v₂(b_P)=k−3，原来分开的导子二与四两种判据合一。
+
 - [**R2119-depth-weighted-reflected-ideal-classes-at-every-true-pole**](results/R2119-depth-weighted-reflected-ideal-classes-at-every-true-pole.md) 已证明。在 K(ζ_p) 的 ω ε_K 理想类分量，每个真极点 r 给出按 p^{u_r} 加权的类，u_r=v_p(−v_r(j))−1。所有加权类必须有系数全为单位的关系。精确计算相应根式空间维数；足够深的极点即使位置、数目都未知，也不增大首层域及原点计数。
 
 - [**R2119-the-ordinary-unit-line-through-the-entire-attained-cartan-depth**](results/R2119-the-ordinary-unit-line-through-the-entire-attained-cartan-depth.md) 已证明。若整点实际达到正规化子深度 h，则前 h 个反圆分 p 主层逐层只由 (K,p) 决定。各层 K(μ_{p^n}) 的指定单位格在圆分群环上自由秩一，与本地单位格同构。证明在范数前先在子群上精确除以 p^{n−1}，再算整格行列式。

@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：8188a47eaff72423c471914330bc061b5e8487b5。
+最近读过 README 的提交：6961456b6a154e0c0e216b68ff1bfb4afc922c62。
 
 ## 近期已证明
+
+- [**R2119-the-quadratic-unit-logarithm-and-the-common-cubic-disk-rule**](results/R2119-the-quadratic-unit-logarithm-and-the-common-cubic-disk-rule.md) 已证明。对所有 p≡1 mod8，h(p)log₂(η_p)/√p≡h(−4p)−(p−1) mod16。故二处三阶惯性且 v₂(ε−1)≤4 时统一有 v₂(b_P)=k−3，原来分开的导子二与四两种判据合一。
 
 - [**R2119-depth-weighted-reflected-ideal-classes-at-every-true-pole**](results/R2119-depth-weighted-reflected-ideal-classes-at-every-true-pole.md) 已证明。在 K(ζ_p) 的 ω ε_K 理想类分量，每个真极点 r 给出按 p^{u_r} 加权的类，u_r=v_p(−v_r(j))−1。所有加权类必须有系数全为单位的关系。精确计算相应根式空间维数；足够深的极点即使位置、数目都未知，也不增大首层域及原点计数。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-rational-squareclass-of-the-unit-and-the-exact-dyadic-reflection-test**](results/R2119-the-rational-squareclass-of-the-unit-and-the-exact-dyadic-reflection-test.md) 已证明。二次模单位的有理平方类精确等于有理二挠覆盖乘相应尖点分歧字符。p≡17 mod24、二处三阶惯性、v₂(ε−1)=3 时，同一个单位指数满足 v₂(b_P)=k−3。所有反射分歧素数的共同符号因此由二进盘决定，恰在 v₂(j)=4 且 v₂(j−54000)=7 时反转。
 
-- [**R2119-the-cubic-dyadic-disk-and-the-real-kummer-bit**](results/R2119-the-cubic-dyadic-disk-and-the-real-kummer-bit.md) 已证明。整点 p≡1 mod8、二处超奇异时，若射影惯性平凡则 v₂(j)≥15 且是三的倍数。三阶惯性时只余 4 或 ≥13 且三不整除，分别与判别式 −12、−3 的有理 CM 标记模四、模十六相等，并确定实 Kummer 位。
-
 ## 当前缺口和工作文件
 
-任意浅极点及加权理想类阶大的深极点仍可改变根式。还需控制同一 Tate 方向在更高层和不同系数中的相容性。
+更深的基本单位仍要用高阶插值。同一指数在反射与分裂两处给出严格余数，但尚未强制实际的素因子违反。
 
-追踪加权关系在高阶圆分群环的提升，联合反射标记与实际系数的二次剩余类。
+继续在高层处理非整点反射理想的整格，核对剩余野层的未分歧扭转能否满足全部单位条件。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
