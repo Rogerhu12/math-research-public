@@ -51,3 +51,5 @@
 - [R2938](results/R2938-eleven-replacements.md) R2898 五条路加入 81/256，四次严格全时下降保留。末段 reach 连续证至 [3/4,1]（除 .951 开支撑）；其余未闭合。
 
 - [R2942](results/R2942-open-ruled-contact.md) 冻结初面时，严格下降若失效，某正钟存在双号开片，或单号沿直母线饱和的开片。只要求 C²，无需接触集可分层。
+
+- [R2787](results/R2787-original-B36-entire-sphere-and-time-below-one-ppb.md) B 第 36 段全时空四次 >59.2772 ppb、八次 <.86592，恢复原有理本体后 .78152009<E<.87035。
