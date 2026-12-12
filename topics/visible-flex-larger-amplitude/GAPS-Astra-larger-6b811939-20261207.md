@@ -1,5 +1,7 @@
 # 当前剩余数学命题
 
+**当前缺口**　把同一初面、度量、参数与时段下的全域误差加密到求解容差，保持全时嵌入、厚度及两项位移。原物 [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) 有 7.400849 ppb 全域证书。另选 R2246 第 3 组初面并冻结后，[R2298](results/R2298-three-continuous-time-refinements-on-the-same-frozen-tile-initial-map.md) 的连续位置规则在同一 18 钟最坏值为 .357454、.383351、.346222 ppb，均出现在 .703125，且还缺整域验证。两条序列不能拼接。R2299 的完整鞍环只验了两个钟，R2290 同时移动两个截面的稠密性未给出固定初面或整时控制。现在需要让真实位置在肩部、抛物区和两端盘上同时满足指标，尤其要查独立时刻的反弹。
+
 [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) 已将原 R2151 实物的完整时空相对谱上界收紧至 $7.400849$ ppb。这个证书不增加精化层数。原物和新初面两条线继续分账。新增路线 [R2238](results/R2238-two-interacting-asymptotic-waves-with-a-pointwise-gram-identity.md) 给出双波逐点公式，[R2242](results/R2242-a-finite-scale-metric-and-curvature-test-for-double-waves.md) 给出有限尺度核验条件，[R2250](results/R2250-signed-physical-metric-correction-on-a-closed-saddle-annulus.md) 证明满足横穿条件的负曲率整环可消去任意有号应变的主阶。检验实际整圈的双向横穿，把剩余盘和抛物带同全部时间一起求解，必须核算真实波面、误差常数及全域曲率。
 
 任务未完成。须在同一张连通闭材料曲面上给出对时间在空间 $C^2$ 范数下连续的嵌入 $F_t$ 和一个固定度量 $g$。全时、全材料的三个 Gram 项要满足 $10^{-6}$，全时 reach 至少为真实初始整径 $D_0/10$，全欧氏群配准后材料位移须达到 $.2D_0$，并且确有像变。数值构造须固定原物理数据、度量与时段，加密至约 $10^{-11}$，提供可复算的不足 5 MB 网格，并说明与严格存在证明的差距。

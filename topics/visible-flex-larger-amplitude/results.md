@@ -107,3 +107,5 @@
 - [R2164](results/R2164-embedded-angular-isometry-on-the-entire-physical-sphere-by-a-weighted-flow.md) 按加权流轨平衡每圈长再换角标，得到全时嵌入、精确角向度量及两极三项。材料位移大于 .6635，像差大于 .0653。
 
 - [R2168](results/R2168-two-scalar-fields-parametrize-nearby-embedded-movies-with-the-prescribed-angular-gram-entry.md) 精确固定角向度量后，两个标量场给出局部所有邻近对称嵌入，余下两项的导数含显式周长投影。
+
+- [R2298](results/R2298-three-continuous-time-refinements-on-the-same-frozen-tile-initial-map.md) R2246 第 3 组冻结后的 11、16、21 个正时结点及三层空间加密，18 钟峰 .357454、.383351、.346222 ppb，均在 .703125。终点降到 .098265 ppb。
