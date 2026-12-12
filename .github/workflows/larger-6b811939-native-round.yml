@@ -1,0 +1,210 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-639]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-639
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6"
+          root="aaab1fabd751117ca136844e2163e6442ee15917"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","1773548f1db80c475b917c87154e7b6de662309d","5a4bf131f22638c3dfa5325dd8cbb53ae62e66d8","Balance true latitude length by a meridian relabeling that retains the spatial image"],["larger-6b811939-spatial-four-fans-1661",".github/workflows/larger-6b811939-spatial-four-fans-1661.yml","4f65bec4ddea9e92cbfb198336402939c7dd7948","c6f751578f51acc109c2152c65c0421f511cf46f","Isolate support heights of actual elliptic chambers using full directed surface jets"],["main",".github/workflows/larger-6b811939-free-coupled-shoulder.yml","52fbcd1345acee97b45a8f20562857254a8acae6","e2de380cd5650783939b87a37e746cf539a997ad","Select nonnegative characteristic energies inside the global physical position solve"],["main",".github/workflows/larger-6b811939-free-coupled-shoulder.yml","e2de380cd5650783939b87a37e746cf539a997ad","a40e004ceeaa8524e7d0961ab11ce556a7b58ec0","Solve the unregularized material response with a separate input order and refinement index"],["main",".github/workflows/larger-6b811939-positive-multitime-polars-over-the-whole-projective-circle.yml","","a4fff50624e63f3469bbc2f261fa9c5728a5f981","Certify common energy polar stresses over both the entire and the admissible projective circle"],["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","5a4bf131f22638c3dfa5325dd8cbb53ae62e66d8","99ddf0692ee36309b5f843c0a06fc538f9015b63","Minimize both signs of the physical Gram eigenvalues by alternating direction updates"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              later=research[research.index(spec)+1:]
+              if any(obj[1]==path and obj[3]==was for obj in later):print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              if len(lg.encode())>12000:
+                  lg="# visible-flex-larger-amplitude research log\n\n[Complete log through the preceding record](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+lp+"). All previous records and their earlier log links are preserved there. See [open problems](open.md) and [global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in lg.splitlines() if s.startswith("2026-")][-6:])+"\n"
+              if len(rs.encode())>11000:
+                  rs="# 结论索引\n\n[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+rp+"). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.\n\n"+"\n\n".join([s for s in rs.splitlines() if s.startswith("- [R")][-8:])+"\n"
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2171 and R2257 certify the whole fourth-level convex family at .869 ppm and reach .3308. R2265 measured .001560152 ppm at 519 times. R2178 shows that four clocks are insufficient for a new initial design. Use the full eight-block R2162 matrix when solving all sections. R2238 realizes interacting characteristic waves. R2250 absorbs signed strain on a transverse saddle annulus, with a rigid translation on each side. Test the true annuli and solve the remaining upper and lower regions on their full domains. The immediate goal is whole-interval refinement to around 1e-11 with the reference held fixed. Keep new initial designs separate. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              if "aaab1fab" not in h:h=h.rstrip()+"\n\n2026-12-12 UTC. Terminal reconnected for direct partial git and went offline again. Native git on public Actions continues. At 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 (also f2546c9af726bb328ab2330f975a185e940a6d50) only root rule 16 changed (aaab1fab). Future agents use gpt-6.3-astra with effort chosen for the task.\n"
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          
+          
+          for v in json.loads(r'''[{"num":2314,"message":"Eighteen elliptic neighborhoods with injective curvature pencils throughout time","entry":"[R2314](results/R2314-eighteen-elliptic-neighborhoods-with-injective-curvature-pencils-throughout-time.md) 18 个实物材料点附近存在全时正曲率开片，二次型复根严格单射。320 位逐段包围时间导数。","log":"Proved that a scalar coordinate of the actual upper curvature root is strictly monotone for all times on eighteen fixed neighborhoods.","files":[{"path":"results/R2314-eighteen-elliptic-neighborhoods-with-injective-curvature-pencils-throughout-time.md","body":"# R2314. Eighteen elliptic neighborhoods with injective curvature pencils throughout time\n\n**Computer-assisted theorem on the physical R2151 movie.** At all eighteen labels specified below, and on some open neighborhood of each, the upper-half-plane root of the material second form traces a simple rectifiable arc for the entire time interval. This is a continuum-in-time test for the hypothesis in R2286. There is no claim that these neighborhoods meet every positive component.\n\nIn native meridian and longitude coordinates write the scalar second form as $(L,M,N)$ in the convention $L+2Mz+Nz^2$. Put $u=L/N$ and $v=M/N$. In each row the form is definite and the listed scalar function is strictly **increasing** with positive one-sided time derivatives on every time slab. A list of radii means one label per radius. Use the binary64 parameters of the code, with the disk radius obtained by multiplying the listed fraction by the physical chart radius. The disk derivatives are with respect to physical radius, including its scale.\n\n|Longitude|Chart|Radii|Increasing function|\n|---:|---|---|---|\n|.16|Shoulder|$.92 X,.99 X$|$u$|\n|.16|Disk|$.05,.30,.60,.92$|$u$|\n|.77|Shoulder|$.92 X,.99 X$|$v$|\n|.77|Disk|$.05,.30,.92$|$-v$|\n|1.32|Shoulder|$.92 X,.99 X$|$v$|\n|1.32|Shoulder|$.20$|$v-u$|\n|1.32|Disk|$.05,.30,.60,.92$|$-u$|\n\nIndeed for the upper root $\\zeta=-v+i\\sqrt{u-v^2}$, these coordinates are $|\\zeta|^2$ and $-\\operatorname{Re}\\zeta$. Strict increase rules out a repeated value, including visits on different time slabs. Continuity and piecewise analyticity give rectifiability. At the finitely many radial seams the two second jets agree throughout each clock segment, including their time derivatives. Strict inequalities on the compact slabs persist on small fixed material neighborhoods by continuity. One may shrink and move into an adjacent open cell to have arbitrary spatial smoothness as required for the waves.\n\n### Proof of the clock bounds\n\nUse the exact repaired R2151 basis action. Each coefficient is its stored dyadic value before repair. For the shoulder subtract the degree-five interpolation of all prescribed two-end discrepancies. At the disk edge use the physical radius derivatives and both chain rule coefficients. In the disk the radial polynomial is $y^m P_j^{(0,m)}(2y^2-1)$ with $y=r/R$. The explicit coefficient on $y^{m+2l}$ is $(-1)^{j-l}\\binom jl\\binom{j+m+l}j$. Derivatives at the selected interior labels follow by polynomial differentiation.\n\nOn each of the three original time slabs use the increasing affine coordinate $s\\in[-1,1]$. Clear the common denominator of the degree-25 rational basis and the two cardinal systems. For nodes $t_i$ the numerator weights are $w_i\\prod_{j\\ne i}(t-t_j)$ with alternating half-end weights. The two node counts are 17 and 97. Thus every component of each cleared spatial jet has degree at most $25+16+96=137$. Contract each second derivative with the unnormalized cross product of the first derivatives, using the same clearing factor for the three jets. These three resulting polynomials $a,b,c$ have degree at most 411 and ratios $u=a/c$, $v=b/c$. The common scale used to keep the products finite is immaterial. The physical denominators are the nonvanishing ones of R2151.\n\nInterpolate at the 412 cosine extrema of order 411 by the exact discrete cosine identity, with endpoint factors on both the samples and the extreme modes. Compute $s$-derivatives by the Chebyshev coefficient recurrence. For every resulting series $f(\\cos\\theta)=\\sum c_j\\cos(j\\theta)$ partition $[0,\\pi]$ into 1536 bins. At the centers use its value and angular derivative. For half-width $r=\\pi/3072$ the enlargement\n$$\n r\\left|\\sum j c_j\\sin(j\\theta_{\\rm center})\\right|\n +\\frac{r^2}2\\sum j^2|c_j|\n$$\ncovers every value. This applies also to each $s$-derivative series. Directed Arb operations at 320 bits give $ac-b^2>0$ throughout every reported row and verify the sign of the selected combination of\n$$\n u_s=(a_s c-a c_s)/c^2,\\qquad\n v_s=(b_s c-b c_s)/c^2.\n$$\nThe code uses flags 0 through 3 for positive derivatives of $u,v,u+v,u-v$ and 4 through 7 for their negatives. Only the strict flags common to the entire interval are used here. The other trial labels do not enter the proof.\n\n[pencil.py](../scripts/r2314/pencil.py) prints the program. Run SECTION 0–5 with the R2162 dependencies and python-flint 0.8.0. [Run 48920949473](https://github.com/Rogerhu12/math-research-public/actions/runs/48920949473), ZIP identifiers and SHA-256:\n\n~~~text\nPencil2 0 16594442860 1e2d6aa93c9ae9b3b7bb53839079deaec4c7d5d2d0964cbea969f65f12e4dd56\nPencil2 1 16593868320 ccb4472c7954b534fdf793dff7c424fa0ce2d7b0804ca04497aace16d7383315\nPencil2 2 16593922187 74a4a5b45371303c3133c4cd7d30d761884e910a5d4c76f88022d44eba001f47\nPencil2 3 16594472851 fb19d34fbffa7768e75ed6844fefe50c7bc91609c877a7c0926f393e2bf23ffd\nPencil2 4 16593492952 8636598cae76bfd1ab988d3edd6eac48eb2b9182cf0ff0acccb3df8a3478e51a\nPencil2 5 16593432910 54de68d128ff777756c23bd6345bd46456bdc2780d8fdade6e32ca99440d4e78\n~~~\n"},{"path":"scripts/r2314/pencil.py","body":"from pathlib import Path\nimport subprocess,sys\nbase=Path(__file__).resolve().parents[1]/\"r2222/arc.py\"\nprefix=subprocess.check_output([sys.executable,str(base)]).decode()[:10643]\nprint(prefix+r\u0027\u0027\u0027import sys\nfrom fractions import Fraction\nfrom flint import arb,arb_mat,ctx\nsrc=sys.modules[__name__]\ndef ex(x):\n    p,q=float(x).as_integer_ratio()\n    return arb(p)/q\n\ndef exq(x):return arb(x.numerator)/x.denominator\ndef amat(a):return arb_mat([[ex(x) for x in r] for r in a])\ndef dot(a,b):return sum((x*y for x,y in zip(a,b)),arb(0))\n\ndef repaired(L,D,K,m):\n    X,R=ex(src.X),ex(src.geom.R)\n    rx,rxx=[ex(s) for s in src.seam]\n    def ch(l,s,d):\n        if d==0:return arb(s**l)\n        if d==1:return 2*s**(l+1)*l*l/X\n        return 4*s**l*l*l*(l*l-1)/(3*X*X)\n    J=arb_mat([[ch(l,s,d) for l in range(6)] for s in (-1,1) for d in range(3)]).inv()\n    d1=[(m+2*j*(j+m+1))/R for j in range(K)]\n    d2=[(m*(m-1)+(4*m+2)*j*(j+m+1)+2*j*(j-1)*(j+m+1)*(j+m+2))/(R*R) for j in range(K)]\n    G=[]\n    for side in (-1,1):\n        for d in range(3):\n            active=side==1 or (m%2==0 and d in (0,2)) or (m%2==1 and d==1)\n            target=([arb(1)]*K,[rx*v for v in d1],[rx*rx*e+rxx*v for e,v in zip(d2,d1)])[d] if side==1 else [arb(0)]*K\n            G.append([ch(l,side,d) if active else arb(0) for l in range(D+1)]+[-v for v in target])\n    T=amat(L);H=J*(arb_mat(G)*T)\n    for i in range(6):\n        for j in range(T.ncols()):T[i,j]-=H[i,j]\n    return T\n\ndef loaded():\n    def unpack(n,sha,mem):\n        p=src.get_file(n,sha).read(mem)\n        with np.load(io.BytesIO(p),allow_pickle=False) as z:return {k:z[k] for k in z.files}\n    cs=unpack(16567381659,\"7f31054ada06236aa203c5cd5dbae3db5b5651669caa11344d3593d2e7e98865\",\"geometry-spaces.npz\")\n    fine=unpack(16564689306,\"a47856ee74ce7b3d821fb64fd51acd26f9f6844bb4baee0ed6b137afd264fd9a\",\"coupled-state.npz\")\n    cfg=[(src.d,src.m,src.k),(src.Do,src.Mo,src.Ko),(59,57,32)]\n    bases=[[cs[f\"g{i}_m{m}\"] for m in range(M+1)] for i,(D,M,K) in enumerate(cfg)]\n    zs=[(src.zinit.reshape(1,-1),src.told,\"first\"),(src.zold,src.told,\"later\"),(fine[\"U\"],fine[\"t\"],\"all\")]\n    return cfg,bases,zs\n\ndef times(x,t):\n    q=[Fraction.from_float(float(v)) for v in x];z=Fraction.from_float(float(t))\n    if z in q:return [arb(int(v==z)) for v in q]\n    w=[Fraction((-1)**i,2 if i in (0,len(x)-1) else 1)/(z-v) for i,v in enumerate(q)];a=sum(w)\n    return [exq(v/a) for v in w]\n\ndef exact_coefficients(ts,cfg,bases,zs):\n    store=[[[{} for h in range(3)] for j in range(len(y[0]))] for y in zs]\n    for ig,(L,(D,M,K)) in enumerate(zip(bases,cfg)):\n        gr=[ig] if ig<3 else [3,4,5]\n        reduced=[repaired(l,D,K,m) for m,l in enumerate(L)]\n        for j in gr:\n            U,x,mode=zs[j]\n            off=0\n            for h in range(3):\n                for m in range(int(h!=2),M+1,2):\n                    nr=reduced[m].ncols()\n                    A=amat(U[:,off:off+nr])*reduced[m].transpose()\n                    off+=nr\n                    for it in range(len(U)):\n                        store[j][it][h][m]=[A[it,k] for k in range(A.ncols())]\n            assert off==U.shape[1]\n    return store\n\ndef jet_old(t,x,q,u,v):\n    X=src.yk if u else src.xk\n    j=np.clip(np.searchsorted(X,x,side=\"right\")-1,0,len(X)-2)\n    h=ex(X[j+1])-ex(X[j]);s=(ex(x)-ex(X[j]))/h\n    slab,jcontrol=t\n    ws=[arb(int(jcontrol==i)) for i in range(26)]\n    def value(k,l,n,axis):\n        if u:return ex(src.V0[slab,jcontrol,k,n,l,axis])\n        if k==len(X)-1:\n            b,e=[ex(z) for z in src.seam]\n            vals=[dot(ws,[ex(z) for z in src.V0[slab,:,-1,i,l,axis]]) for i in range(3)]\n            return (vals[0],b*vals[1],b*b*vals[2]+e*vals[1])[n]\n        return ex(src.U0[slab,jcontrol,k,n,l,axis])\n    result=[]\n    for ax in range(3):\n        total=[arb(0)]*5\n        for m in range(int(ax!=2),26,2):\n            a,ad,add=[value(j,m,b,ax) for b in range(3)]\n            z,zd,zdd=[value(j+1,m,b,ax) for b in range(3)]\n            y=h*ad;e=h*h*add/2;i=z-a-y-e;k=h*zd-y-2*e;l=h*h*zdd/2-e\n            co=(a,y,e,10*i-4*k+l,-15*i+7*k-2*l,6*i-3*k+l)\n            p=sum(c*s**j for j,c in enumerate(co))\n            d=sum(j*c*s**(j-1) for j,c in enumerate(co) if j)/h\n            arg=ex(q)*m;ang=arg.sin() if ax==1 else arg.cos();der=m*(arg.cos() if ax==1 else -arg.sin())\n            dd=sum(j*(j-1)*c*s**(j-2) for j,c in enumerate(co) if j>1)/(h*h)\n            terms=[d*ang,p*der,dd*ang,d*der,-m*m*p*ang]\n            total=[a+b for a,b in zip(total,terms)]\n        result.append(total)\n    return result\n\ndef flatten(M):return [q for row in M for q in row]\ndef polynomial_basis(xs,t):\n    prefix=[arb(1)]\n    for x in xs:prefix.append(prefix[-1]*(t-x))\n    right=arb(1);answer=[]\n    for j in range(len(xs)-1,-1,-1):\n        answer.append(right*prefix[j]*(-1)**j/(2 if j==0 or j==len(xs)-1 else 1))\n        right*=t-xs[j]\n    return answer[::-1]\ndef cross(a,b):\n    return [a[j]*b[k]-a[k]*b[j] for j,k in [(1,2),(2,0),(0,1)]]\n\n\ndef radial2(disk,x,q,cfg,cf):\n    X=ex(src.X);R=ex(src.geom.R);r=2*ex(x)/X-1\n    u=ex(x)/R;C=math.comb\n    E=[arb(0),arb(0)];T=[arb(1),r];D=[arb(0),arb(1)]\n    for j in range(2,1+max(g[0] for g in cfg)):\n        E.append(4*D[-1]+2*r*E[-1]-E[-2])\n        T.append(2*r*T[-1]-T[-2]);D.append(2*T[-2]+2*r*D[-1]-D[-2])\n    rows=[]\n    for (d,M,K),group in zip(cfg,cf):\n        fun={}\n        for m in range(M+1):\n            if not disk:\n                fun[m]=[T[:d+1],[a*2/X for a in D[:d+1]],[a*4/X**2 for a in E[:d+1]]]\n                continue\n            fun[m]=[]\n            for b in range(3):\n                A=[u**(m+2*j-b)*math.prod(range(m+2*j-b+1,m+2*j+1))/R**b if m+2*j>=b else arb(0) for j in range(K)]\n                fun[m].append([sum((-1)**(i-j)*C(i,j)*C(i+m+j,i)*A[j] for j in range(i+1)) for i in range(K)])\n        for raw in group:\n            vals=[]\n            for h,modes in enumerate(raw):\n                y=[arb(0)]*5\n                for m,W in modes.items():\n                    w=ex(q)*m;a=w.sin() if h==1 else w.cos();b=m*(w.cos() if h==1 else -w.sin())\n                    p,v,s=[dot(W[d+1:] if disk else W[:d+1],A) for A in fun[m]]\n                    y=[e+f for e,f in zip(y,(v*a,p*b,s*a,v*b,-m*m*p*a))]\n                vals.extend(y)\n            rows.append(vals)\n    return rows\n\ndef cardinals(slab,L,R,n):\n    lower,upper=[0,1,3,4][slab:slab+2]\n    W=[]\n    for j in range(n+1):\n        u=(1+(arb.pi()*j/n).cos())/2\n        t=(lower+u*(upper-lower))/4\n        a=[ex(w)*math.comb(25,k)*u**k*(1-u)**(25-k) for k,w in enumerate(src.wt[slab])]\n        l=polynomial_basis(L,t);r=polynomial_basis(R,t)\n        h,p,q=sum(a),sum(l),sum(r)\n        if not j:scale=h*p*q\n        W.append([s*p*q/scale for s in a]+[s*h*q/scale for s in l]+[s*h*p/scale for s in r])\n    return arb_mat(W)\ndef transform(n):\n    w=[(arb.pi()*k/n).cos()/n for k in range(2*n)]\n    return arb_mat([[w[(i*j)%(2*n)]*(1 if i in (0,n) else 2)/(2 if j in (0,n) else 1) for j in range(n+1)] for i in range(n+1)])\ndef evaluate(n,m):\n    s=[(arb.pi()*k/(2*m)).sin() for k in range(4*m)]\n    return arb_mat([[s[(m+(2*j+1)*k)%(4*m)] for k in range(n+1)] for j in range(m)]+\n                   [[-s[((2*j+1)*k)%(4*m)] for k in range(n+1)] for j in range(m)])\ndef bins(C,V,m):\n    n=C.nrows()-1\n    a=[[C[j,i] for j in range(n+1)] for i in range(C.ncols())]\n    for c in list(a):\n        b=[arb(0)]*(n+2)\n        for j in range(n-1,-1,-1):b[j]=b[j+2]+2*(j+1)*c[j+1]\n        b[0]/=2;a.append(b[:-1])\n    b=[[v*j for j,v in enumerate(c)] for c in a];r=arb.pi()/(2*m)\n    g=[sum(abs(v)*j for j,v in enumerate(c))*r*r/2 for c in b]\n    P=V*arb_mat(list(map(list,zip(*(a+b)))))\n    f=arb(\"0 +/- 1\")\n    for j in range(m-1,-1,-1):\n        p=[P[j,i] for i in range(len(a))]\n        yield p,[v+f*(abs(P[j+m,len(a)+i])*r+g[i]) for i,v in enumerate(p)],r\ndef out(x):\n    # verify the rounding on the enclosure, including Arb radius\n    a=math.floor(float(x.lower())*10**13)-2\n    b=math.ceil(float(x.upper())*10**13)+2\n    assert arb(a)/10**13<x and arb(b)/10**13>x\n    return (a,b)\ndef inspect(loc):\n    disk,x,q=loc\n    if disk:x*=src.geom.R\n    extra=radial2(disk,x,q,cfg,cf)\n    report=[];rows=[]\n    for slab,A in enumerate(weights):\n        T=A*arb_mat([flatten(jet_old((slab,j),x,q,disk,0)) for j in range(26)]+extra)\n        nums=[]\n        for j in range(n+1):\n            a,b,h,k,l=[[T[j,u+5*w] for w in range(3)] for u in range(5)]\n            N=cross(a,b)\n            nums.append([dot(N,d) for d in (h,k,l)])\n        if any(not (a*c-b*b>0) for a,b,c in nums):return [\"sign\",slab]\n        for p,B,r in bins(DCT*arb_mat(nums),V,m):\n            a,b,c,u,v,w=B\n            if not a*c-b*b>0:return [\"unresolved sign\",slab]\n            du=(u*c-a*w)/(c*c);dv=(v*c-b*w)/(c*c)\n            R=[p[0]/p[2]+err*r*abs(du),p[1]/p[2]+err*r*abs(dv)]\n            W=[du,dv,du+dv,du-dv]\n            rows.append(flatten([out(y) for y in R])+[1 if y>0 else -1 if y<0 else 0 for y in W])\n        report.append([out(nums[-1][0]/nums[-1][2]),out(nums[-1][1]/nums[-1][2])])\n    H=np.asarray(rows,dtype=np.int64)\n    H=np.column_stack((H[:,:4],H[:,4:],-H[:,4:]))\n    N=len(H);C=H[:,4:]==1\n    if C.all(axis=0).any():return [\"strict\",np.where(C.all(axis=0))[0].tolist(),report]\n    cut=np.minimum.accumulate(np.where(C,N,np.arange(N)[:,None])[::-1],axis=0)[::-1].max(axis=1)\n    for j in range(N):\n        k=cut[j]\n        if k==N:continue\n        a,b,c,d=H[j,:4]\n        v=H[k:]\n        hit=(v[:,0]<=b)&(v[:,1]>=a)&(v[:,2]<=d)&(v[:,3]>=c)\n        if hit.any():return ['overlap',j,int(k+np.argmax(hit)),report]\n    return ['simple',report]\n\nctx.prec=320\npart=int(os.environ['SECTION'])\ncfg,bases,zs=loaded();cf=exact_coefficients([],cfg,bases,zs)\nL=[ex(x) for x in zs[0][1]];R=[ex(x) for x in zs[2][1]]\nn=3*(25+len(L)+len(R)-2);m=1536\npts=[(disk,x,q) for q in [.16,.77,1.32] for disk,xs in [(0,[.003,.05,.11,.2,src.X*.92,src.X*.99]),(1,[.05,.3,.6,.92])] for x in xs][part::6]\nprint(\"DIM\",n,pts,flush=True)\nweights=[cardinals(i,L,R,n) for i in range(3)]\nerr=arb(\"0 +/- 1\");DCT=transform(n);V=evaluate(n,m)\nans=[]\nfor v in pts:\n    a=inspect(v)\n    ans.append([v,a])\n    print(\"PENCIL\",json.dumps(ans[-1]),flush=True)\nnp.savez(\"coupled-state.npz\",loc=pts,n=n,m=m)\nPath(\"coupled-report.json\").write_text(json.dumps(ans)+'\\n')\nprint(\"FINISHED_COUPLED\",len(ans),hashlib.sha256(Path(\"coupled-state.npz\").read_bytes()).hexdigest(),flush=True)\n\u0027\u0027\u0027,end=\"\")\n"}]},{"num":2397,"message":"One explicit polynomial smoothing preserves the common initial surface and three refinement levels","entry":"[R2397](results/R2397-one-explicit-polynomial-smoothing-preserves-the-common-initial-surface-and-three-refinement-levels.md) 同一球面多项式核平滑前三层，得到共用新解析初面且保留既有独立格下降的三层。","log":"Applied an explicit equivariant polynomial kernel to the three material refinements with one shared smoothed initial map.","files":[{"path":"results/R2397-one-explicit-polynomial-smoothing-preserves-the-common-initial-surface-and-three-refinement-levels.md","body":"# R2397. One explicit polynomial smoothing preserves the common initial surface and three physical refinement levels\n\nLet $F^j_t$, $1\\le j\\le s$, be a finite collection of maps of the same material sphere, continuous in $t\\in[0,1]$ with values in $C^2$. Suppose their initial maps coincide. In round material coordinates define\n$$\n T_nF(p)=\\frac{n+1}{4\\pi}\\int_{S^2}\n       \\left(\\frac{1+p\\cdot q}{2}\\right)^n F(q)\\,dA(q).\n$$\nFor one sufficiently large finite $n$, all the maps $G_t^j=T_n F_t^j$ are spatial polynomials of degree at most $n$ and approximate their respective original maps uniformly in temporal $C^0$ and spatial $C^2$ to any specified positive accuracy. They have *exactly the same* initial map $G_0=T_nF_0$. They preserve the original time range, any finite linear time representation of the input, and its material/ambient orthogonal symmetries. Hence one may fix $n$ and the metric $G_0^*e$ for all the transformed levels.\n\n**Estimate.** The kernel is invariant under simultaneous orthogonal changes of $p,q$. Integration in $p\\cdot q$ gives total mass one and mass $\\cos(\\rho/2)^{2(n+1)}$ outside the geodesic ball of radius $\\rho$ about $p$. Write $X_i(p)=e_i\\times p$, $i=1,2,3$. Differentiating rotation equivariance gives $X_i T_nF=T_n X_iF$, and similarly for every ordered pair of these derivatives. Take $M$ to bound the absolute values of all components of $F^j_t,X_iF^j_t,X_iX_k F^j_t$ and $\\omega$ a common modulus of continuity in the spatial variable. Compactness gives such a modulus uniformly over the finite collection and the entire time interval. For each of these derivative words the uniform error is at most\n$$\n \\omega(\\rho)+2M\\cos(\\rho/2)^{2(n+1)} .\n$$\nThe three rotation fields span each tangent plane; smooth local linear combinations and their first derivatives relate their words of length at most two to an ordinary $C^2$ norm on a finite atlas. Choose first $\\rho>0$ small, then $n$ large. This proves the approximation. Kernel equivariance proves the symmetry assertion even for reflections. Time coefficients are unaffected because the operator is linear and acts only in space.\n\n**A finite evaluation rule.** For fixed $n$ replace the integral by midpoint sums in $z=q_3\\in[-1,1]$ and $\\phi\\in[0,2\\pi]$, using $dA=dz\\,d\\phi$. For $p$ and its rotation derivatives of orders zero through two the integrand is jointly continuous on the corresponding compact parameter set, uniformly over all the input movies. The sums therefore converge uniformly in the same $C^2$ norm. A grid symmetric in $z$ with angular size divisible by four is invariant under the three coordinate reflections. Alternatively average its operator over the finite symmetry group. Use exactly the same fixed quadrature and $n$ on every input. This gives finite polynomial coefficient words and preserves the common initial position exactly. Only the required tolerance influences the one-time choice of their size.\n\n**Application to the fixed stages.** [R2142](R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) stored zero correction at time zero at all three levels. In its common independent-grid experiment the three errors were $.737379353,.005937812,.002607810$ ppm in decreasing order. On a compact set of coercive reference metrics the relative Gram spectral error is continuous in the two first jets. Smooth all three physical stages with the same operator and compute the errors against $G_0^*e$. Taking a sufficiently accurate common approximation retains both strict decreases, with the three values as close to the original values as specified. If a finite precision version of a physical word is used, the assertion applies at every strict inequality whose verified margin exceeds its realization error. The same operation on the R2151 realization preserves its strict all-time Gram, singular-value, curvature and weighted-support margins and the strict two displacement tests. In particular the full-time thickness argument then applies to the polynomial representative. On the material double disk one may use colatitude and the original longitude: use the original radius near each pole, the reflecting transverse coordinate near the waist, and a smooth monotone radial change attaining the given first and second transition derivatives at the rim. This produces compatible smooth round material coordinates with the same finite reflections.\n\nThis construction changes the reference initial position once. Subsequent levels keep that position and its metric fixed. A further spatial-polynomial perturbation with a time factor vanishing at zero, as in R2322, keeps this common $G_0$ exactly. Its smallness in full-time spatial $C^2$ preserves strict margins and the finite strict error ordering. The one-time polynomial approximation does not by itself give a new refinement of the error to solver tolerance.\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
