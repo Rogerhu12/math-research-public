@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2473（Unit cofactors and the full unsieved integer denominator criterion at both types without the strict mu input）**。以 R2469 加一条正则角轴证乘子为单位，去掉 R2426 的二变量 $\mu$ 预印本条件。对两型所有充分大 $r$、任意好分裂 $q$，$v_rB_2(q)\ge\min(v_r(q-1),t_r)$，异常处两点精确式亦无该条件。全分母素支撑恰为成功集，均值对数指数即其势。[完整证明](results/R2473-unit-cofactors-and-the-full-unsieved-integer-denominator-criterion-at-both-types-without-the-strict-mu-input.md)。
+
 - **R2472（Persistent original classes and full-primary local point approximation in one Northcott field with many completely split primes）**。任稀分歧塔可有 Northcott 性质、任给逐层新点高度下界及调和发散的全裂素数。在固定延拓和固定密度一辅助集合上，同一二次生成域可实现任意有限组原/逆曲线完整指定主部约化。原奇主通常类在整个无限塔依然注入。[完整证明](results/R2472-persistent-original-classes-and-full-primary-local-point-approximation-in-one-northcott-field-with-many-completely-split-primes.md)。
 
 - **R2471（Inert auxiliaries prescribe the original ordinary angular row and detect the complete cubic derivatives）**。强分裂研究素数，在惯性辅助可逐一指定全部 $\varphi(r-1)/2$ 条定向忠实行至任给精度。与旧 Selmer 及秩一伴点至多一条剩余关系，能择两枚辅助隔离原单位并给独立旧点行。真实一导二导目标奇异值非零恰等价原 $\Sha[r]=0$。[完整证明](results/R2471-inert-auxiliaries-prescribe-the-original-ordinary-angular-row-and-detect-the-complete-cubic-derivatives.md)。
