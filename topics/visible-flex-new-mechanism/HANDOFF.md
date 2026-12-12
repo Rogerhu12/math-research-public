@@ -42,7 +42,7 @@
 
 ## B global　完整闭球的材料与补面
 
-[四层闭球九个正材料图](results/R940-projecting-finite-landmark-distance-images-recovers-a-single-global-material-clock-and-bounds-its-full-metric.md)同物D₀≤7.127999783、初reach≥.713、末相两号>2.46153834/2.47243470、去标>.19346304。整时管>.02888726，尚欠整时.1D₀。另件五层球D₀<7.270541262、两号>2.46006641/2.47069632、去标>.11121369；332个测地扇细网五姿整谱[.02164,19.25156]，全管另欠。
+[四层闭球九个正材料图](results/R940-projecting-finite-landmark-distance-images-recovers-a-single-global-material-clock-and-bounds-its-full-metric.md)同物D₀≤7.127999783、首末各1/1024时段reach≥.713、末相两号>2.46153834/2.47243470、去标>.19346304。整时管>.02888726，尚欠整时.1D₀。另件五层球D₀<7.270541262、两号>2.46006641/2.47069632、去标>.11121369；332个测地扇细网五姿整谱[.02164,19.25156]，全管另欠。
 
 [真厚两步球的固定二标](results/R940-one-fixed-material-annulus-through-all-the-macro-marks-can-be-made-common-to-arbitrary-precision-at-every-physical-time.md#two-original-marks-suffice-for-both-rigid-signs)迫共同误>.11772；三层物换标后的反向内距迫误>.251838。[全钟测度压力](results/R940-the-polarized-third-variation-of-total-mean-curvature-tests-every-bending-of-a-closed-sphere.md)已控厚带矩，尚须真闭帽响应、全域度量和固定精化。[三边与有号曲率积分](results/R940-three-geodesic-sides-and-the-difference-of-the-actual-radial-curvatures-control-the-whole-spherical-material-triangle.md)给整片三Gram的显式充分窗，待全域验边与径向Jacobi。 [全局缺口](GAPS.md)，[此前摘要](https://github.com/Rogerhu12/math-research-public/blob/f49ebb878d/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
