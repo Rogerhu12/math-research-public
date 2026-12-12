@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2622（The full sextic radical class group and the mixed characters of a rank-two Eisenstein division field）**。密度一素数 $p$ 上，$\mathbf Q(\sqrt{-3},p^{1/6},q^{1/6}:q\le c\log\log p)$ 所有中间域通常 $p$ 类群皆零（$c<1$）。固定 $E_{225}$ 双轴六次商及增长多二次域中每标记至少 $27/35$ 非平凡权为零，整个 $p$ 类群被 $p$ 杀且偶秩每标记至多八。显式射线进展使至少 $23/35$ 权沿全野塔消失，余每权至多一生成元。[完整证明](results/R2622-the-full-sextic-radical-class-group-and-the-mixed-characters-of-a-rank-two-eisenstein-division-field.md)。
+
 - **R2621（The actual odd single inert trace is a unit times the entire Pfaffian vector）**。任一 $q\equiv-1\bmod120p^m$ 检测 $Q$，整范数商上的原单惯性迹恰是最小横截矩阵有符号次大 Pfaffian 向量的单位倍，含所有零分支，不假设原点行或角色非零。加入独立分裂切轴后，通用交替矩阵模剩余的核由 Pfaffian 向量生成，双惯性商在余轴的精确最低次证明乘子为单位。故真迹每个分支非零恰当该处核秩一，任意商上的坐标理想亦相同。[完整证明](results/R2621-the-actual-odd-single-inert-trace-is-a-unit-times-the-entire-pfaffian-vector.md)。
 
 - **R2620（One fixed nonzero quadratic trace of the complete old kernel at both study types）**。同一固定 $M,T,2T$ 和原旧核的完整二次迹 $D\in\sqrt{-3}\mathbf Q^\times$，在普通和惯性各一正密度由真实有理源的素于 $p$ 倍实现。$4D$ 的极化给有限个本处 Frobenius 中心带号积，深度 $e>d$ 阶恰 $p^{e-d}$。仍是非平辅助角色互逆收缩。[完整证明](results/R2620-one-fixed-nonzero-quadratic-trace-of-the-complete-old-kernel-at-both-study-types.md)。
