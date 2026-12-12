@@ -416,3 +416,4 @@
 - R940 已证明 [真极帽材料角逆](results/R940-prescribing-the-material-longitude-and-mixed-trace-on-an-entire-isometric-disk.md) 小任意镜对称材料q−φ或混合边值均有唯一近圆解，极帽管≥.4，p→q各模显式可逆。续控腰至极的整段响应。
 
 - R940 已证明 [五闭球9.6 ppm](results/R940-five-entire-thick-spheres-at-9-6-ppm-by-two-levels-of-physical-position-cubics.md) 两层实三次全材2552256叶全过，初径<2.98625、管≥.298654、腰标>.89643599829，末小段双距。续冻结中姿精化、补隙。
+- [Hu弯肘整宽的两精确扇、两直面与三路宽度下界](results/R940-two-full-width-sectors-of-the-Hu-elbow-bend-with-exactly-the-initial-metric-and-the-transition-has-a-certified-minimum-width.md)。全截42.90768%的材料周长在全部时间和全纵宽字面同度量；任刚复制初圆的三站至末直芯的横过渡必须宽于.13482。
