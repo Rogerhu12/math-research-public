@@ -71,6 +71,8 @@ def run(options, root, out):
     assert hashlib.sha256(member.read_bytes()).hexdigest() == item['sha']
     raw = np.load(member, allow_pickle=False)
     joint=options['joint_time_sections']
+    if joint.get('whole_time_moments'):
+        return enclose_t18_moments_between_controls(options,root,out,cfg,raw)
     if joint.get('equal_moment_extrusion'):
         return exchanged_extrusion_prices(root,out,joint)
     if joint.get('higher_tube'):
@@ -544,6 +546,86 @@ def sampled_integrals(options, root, out, cfg, raw):
     (out/filename).write_text(json.dumps(results,indent=2)+'\n')
 
 
+
+def enclose_t18_moments_between_controls(options,root,out,cfg,raw):
+    """Use the complete certified T18 spectrum and the actual time derivative of both integrals."""
+    import copy
+    from flint import arb as A
+    spec=options['joint_time_sections']['whole_time_moments']
+    trace=[]
+    for pose in range(10):
+        sel=copy.deepcopy(options)
+        loc=dict(spec['disk'])
+        first=min(6*pose,53)
+        loc.update(family='T18',time_interval=first,time_fraction=[6*pose-first,1],mirror_perimeters=True)
+        sel['joint_time_sections']['directed_full_disk']=loc
+        destination=out/f'lobatto-{pose}';destination.mkdir(exist_ok=True)
+        directed_full_disk(sel,root,destination,copy.deepcopy(cfg),raw)
+        node=json.loads((destination/'directed-area-and-integrated-mean-curvature-of-the-true-calibrated-sphere.json').read_text())
+        per=json.loads((destination/'two-true-meridian-perimeters.json').read_text())
+        assert node['angular_range']==[0,options['quadrant']]
+        trace.append([A(node['area']),A(node['integrated_mean_curvature']),A(per['x']),A(per['y'])])
+    e=A('.000610');R=A('.298832')
+    a0,m0,px0,py0=trace[0]
+    ratio=(1+e)/(1-e)
+    area_bound=a0.upper()*ratio
+    step=A.pi()/36
+    # In Chebyshev angle: fixed W, actual G has degree 36 and sup norm error e.
+    mean_modulus=area_bound*18*e*step/(R*(1-e))
+    area_modulus=area_bound*36*e*step/(1-e)
+    area=a0/ratio
+    area=area.union(a0*ratio)
+    mean=trace[0][1]
+    for row in trace[1:]:mean=mean.union(row[1])
+    mean+=A(0,1)*mean_modulus
+    j=area-mean**2/(4*A.pi())
+    # The full-movie lower and upper metric bounds also give this clock-free length comparison.
+    perimeter=px0.union(py0)
+    perimeter=(perimeter/ratio.sqrt()).union(perimeter*ratio.sqrt())
+    L=(2*px0-m0)/(2*A.pi());diff=A('.01')
+    wc=L+ A(0,1)*diff
+    j0=a0-m0**2/(4*A.pi());w0=L-diff
+    target=j0+w0*(2*px0-m0)-A.pi()*w0**2
+    c=(A.pi()-2).union(A.pi())
+    b=wc*(2*perimeter-mean)
+    const=-(target+c*wc**2)
+    assert L>diff and j<0 and const>0 and (b*b-4*j*const)>0
+    d=(-b-(b*b-4*j*const).sqrt())/(2*j)
+    assert d>0
+    rel=(2*px0-d*mean-2*A.pi()*wc)/(4*A.pi())
+    report=dict(reference='18 physical position degrees; certified common metric +/-610 ppm across all time',
+      nodes=[[str(v) for v in row] for row in trace],
+      area=str(area),mean=str(mean),J=str(j),perimeter=str(perimeter),L=str(L),
+      mean_temporal_remainder=str(mean_modulus),area_temporal_remainder=str(area_modulus),
+      exchanged_scale=str(d),exchanged_parallel_before_common_shift=str(rel),quadratic_constant=str(const))
+    (out/'directed-t18-whole-time-integrals-and-positive-scale.json').write_text(json.dumps(report,indent=2)+'\n')
+    print('RIGOROUS WHOLE-TIME T18 INTEGRALS AND SIMPLE POSITIVE REAL ROOT',json.dumps(report),flush=True)
+
+
+def enclose_mirror_perimeters(panel, nt, cells, scale, out):
+    def length_box(line,depth):
+        def euclidean(x,y):return sum((xx-yy)**2 for xx,yy in zip(x,y)).sqrt()
+        if depth==0:
+            low=euclidean(line[0],line[-1]);high=sum(euclidean(a,b) for a,b in zip(line,line[1:]))
+            return low.union(high)
+        left=[];right=[]
+        while line:
+            left.append(line[0]);right.append(line[-1])
+            line=[[(x+y)/2 for x,y in zip(a,b)] for a,b in zip(line,line[1:])]
+        return length_box(left,depth-1)+length_box(right[::-1],depth-1)
+    result={}
+    for name,j,sign in [('x',nt-1,A(1)),('y',0,A(-1))]:
+        raw=panel(j)
+        total=A(0)
+        for k in range(cells):
+            row=raw[18*k:18*k+18]
+            curve=[[scale*sum(coef*sign**i for i,coef in enumerate(row[6*axis+a]))
+                    for axis in range(3)] for a in range(6)]
+            total+=length_box(curve,5)
+        result[name]=str(4*total)
+    (out/'two-true-meridian-perimeters.json').write_text(json.dumps(result,indent=2)+'\n')
+
+
 def directed_full_disk(options,root,out,cfg,raw):
     """Use the published four-point physical controls and the same directed integration as the three-arc sphere."""
     import importlib.util
@@ -598,6 +680,10 @@ def directed_full_disk(options,root,out,cfg,raw):
     if (first==0 and num==0) or (first==53 and num==den):
         pose=0 if first==0 else 9
         weights=[A(int(i==pose)) for i in range(19)]
+    if request['family']=='T18' and (num==0 or num==den):
+        knot=first+int(num==den)
+        if knot%6==0:
+            weights=[A(int(i==knot//6)) for i in range(19)]
     for v,w in zip(V,weights):
         if w==0:continue
         base.append((jt.bernstein(cfg,v[n:],K)*w,jt.angles(A(0),v[:n],cfg['top'],2*nt,order,cfg['C'])[1]))
@@ -615,6 +701,8 @@ def directed_full_disk(options,root,out,cfg,raw):
         return result
     rule=integration.gauss_rule(ng)
     constant=A(4**ng)/((2*ng+1)*comb(2*ng,ng)**2)
+    if request.get('mirror_perimeters'):
+        enclose_mirror_perimeters(panel,nt,len(cfg['mesh'])-1,scale,out)
     print('DIRECTED TRUE FULL-DISK INPUT',request['family'],first,num,den,flush=True)
     integration.integrate_position_panels(request,out,cfg,nt,ng,rule,constant,[scale]*3,first,q,panel)
 
