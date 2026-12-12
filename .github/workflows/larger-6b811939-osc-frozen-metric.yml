@@ -1,4 +1,4 @@
-name: Measure the genuine pole-regular global angular normalization on the R2151 closed film
+name: Fit two physical angular velocity components on closed R2151 rings with the true polar and waist symmetry
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -46,7 +46,7 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
-          cat > whole_angle.py <<'SPHERE'
+          cat > velocity.py <<'SPHERE'
           """Evaluate the complete angular normalization on the R2151 movie through both true poles."""
           import numpy as np,os,json
           from pathlib import Path
@@ -100,34 +100,121 @@ jobs:
               return dict(gram=float(peak.max()),angular=float(np.max(abs(r)/g)),meridional=float(np.max(abs(p)/e)),
                   shear=float(np.max(abs(q)/np.sqrt(e*g))),curvature=float(cur.max()),minimum_area=float(da.min()),
                   location=[int(pos[0]),int(pos[1])])
+
+          from scipy.interpolate import BSpline
+          from scipy.linalg import lstsq
+          def pair(u,v):return np.einsum('xqc,xqck->xqk',u,v)
+          def gram(j,ref):
+              fx,fq=j[:,:,1],j[:,:,2];sx,sq=ref[:,:,1],ref[:,:,2];G=dot(sq,sq);c=dot(sx,sq)/G;d=np.sqrt(dot(sx,sx)-c*c*G);v=np.sqrt(G)
+              U=fq/v[...,None];A=(fx-c[...,None]*fq)/d[...,None]
+              p,b,h=dot(U,U)-1,dot(U,A),dot(A,A)-1
+              e=np.abs((p+h)*.5)+np.sqrt(((p-h)*.5)**2+b*b)
+              return e,p,b,h,U,A,c,d,v
+
+          def radial_basis(x,n):
+              knots=np.r_[[0.]*4,np.linspace(0,S.X,n-2)[1:-1],[S.X]*4];sp=BSpline(knots,np.eye(n),3,axis=0)
+              wd=.15;u=np.clip(x/wd,0.,1.);z=np.clip((S.X-x)/wd,0.,1.)
+              f=lambda s:s**3*(10-15*s+6*s*s)
+              df=lambda s:30*s*s*(1-s)**2
+              ddf=lambda s:60*s*(1-s)*(1-2*s)
+              a=f(u)*f(z);b=(df(u)*f(z)-f(u)*df(z))/wd;d=(ddf(u)*f(z)-2*df(u)*df(z)+f(u)*ddf(z))/wd**2
+              return a[:,None]*sp(x),a[:,None]*sp(x,1)+b[:,None]*sp(x),a[:,None]*sp(x,2)+2*b[:,None]*sp(x,1)+d[:,None]*sp(x)
+          class VelocityFit:
+              def __init__(self,data,x,q,sc,n,m):
+                  ref,old=data;self.ref=ref;self.j=normalize(ref,old,sc);p=old*sc
+                  v,vx,vxx=speed(*jet_vel(None,ref,np.empty(0)));self.v,self.vx,self.vxx=v,vx,vxx
+                  u,ux,uxx=jet_vel(None,p,np.empty(0));w,wx,wxx=speed(u,ux,uxx)
+                  self.T=T=u/w[...,None];self.Tx=Tx=(ux-T*wx[...,None])/w[...,None]
+                  self.Txx=Txx=(uxx-2*Tx*wx[...,None]-T*wxx[...,None])/w[...,None]
+                  W=[]
+                  for h in range(3):
+                      for f in range(2 if h==2 else 1,2*m+1,2):
+                          trig=np.cos(f*q) if h==1 else np.sin(f*q)
+                          W.append(trig[:,None]*np.eye(3)[h])
+                  W.append(np.zeros((len(q),3)));W=np.stack(W,axis=-1)
+                  def project(a,b):return a[:,:,:,None]*np.einsum('xqc,qck->xqk',b,W)[:,:,None,:]
+                  self.Pq=W[None]-project(T,T)
+                  self.Pqx=-project(Tx,T)-project(T,Tx)
+                  self.Pqxx=-project(Txx,T)-2*project(Tx,Tx)-project(T,Txx)
+                  self.P=ang(self.Pq,-1);self.P[:,:,-1,-1]=1.
+                  self.Px=ang(self.Pqx,-1);self.Pxx=ang(self.Pqxx,-1)
+                  self.B,self.Bx,self.Bxx=radial_basis(x,n);self.nb=n;self.h=W.shape[2]
+              def velocity(self,c,second=False):
+                  B,Bx,Bxx=self.B,self.Bx,self.Bxx
+                  a=B@c.T;ax=Bx@c.T
+                  def comb(v,c):return np.einsum('xqck,xk->xqc',v,c)
+                  z=comb(self.Pq,a);zx=comb(self.Pqx,a)+comb(self.Pq,ax)
+                  v,vx=self.v,self.vx;T,Tx=self.T,self.Tx
+                  raw=v[...,None]*T+z;rawx=vx[...,None]*T+v[...,None]*Tx+zx
+                  w=np.linalg.norm(raw,axis=-1);wx=dot(raw,rawx)/w
+                  alpha=-dot(z,z)/(w*(v+w));alpha_x=(vx-wx-alpha*wx)/w
+                  dq=z+alpha[...,None]*raw;dxq=zx+alpha_x[...,None]*raw+alpha[...,None]*rawx
+                  pos=ang(dq,-1);dx=ang(dxq,-1)
+                  pos[:,:,2]+=a[:,-1,None];dx[:,:,2]+=ax[:,-1,None]
+                  if not second:return pos,dx,dq
+                  axx=Bxx@c.T;zxx=comb(self.Pqxx,a)+2*comb(self.Pqx,ax)+comb(self.Pq,axx)
+                  rawxx=self.vxx[...,None]*T+2*vx[...,None]*Tx+v[...,None]*self.Txx+zxx
+                  wxx=(dot(rawx,rawx)+dot(raw,rawxx)-wx*wx)/w
+                  alpha_xx=(self.vxx-wxx-2*alpha_x*wx-alpha*wxx)/w
+                  ddq=zxx+alpha_xx[...,None]*raw+2*alpha_x[...,None]*rawx+alpha[...,None]*rawxx
+                  dxx=ang(ddq,-1);dxx[:,:,2]+=axx[:,-1,None]
+                  return np.stack((pos,dx,dq,dxx,dxq,ang(dq,1)),axis=2)
+              def read(self,c):
+                  _,dx,dq=self.velocity(c);j=self.j.copy();j[:,:,1]+=dx;j[:,:,2]+=dq
+                  return gram(j,self.ref)
+              def fit(self):
+                  scale=1e9;take=slice(0,self.j.shape[1]//4+1);c=np.zeros((self.h,self.nb));rec=[]
+                  for power in (0,1,3,7):
+                      e,g,b,h,U,A,w,d,v=self.read(c);U=U[:,take];A=A[:,take];w=w[:,take];d=d[:,take];v=v[:,take]
+                      P=self.P[:,take];Pq=self.Pq[:,take];Px=self.Px[:,take]
+                      dU=Pq/v[...,None,None];dA=(Px-w[...,None,None]*Pq)/d[...,None,None];dX=P/d[...,None,None]
+                      raw=np.stack((np.sqrt(2)*(pair(U,dA)+pair(A,dU)),2*pair(A,dA)),axis=2)
+                      der=np.stack((np.sqrt(2)*pair(U,dX),2*pair(A,dX)),axis=2)
+                      jac=raw[...,None]*self.B[:,None,None,None,:]+der[...,None]*self.Bx[:,None,None,None,:]
+                      weights=.04+.96*(e[:,take]/max(e.max(),1e-25))**power
+                      mat=(jac*weights[:,:,None,None,None]).reshape(-1,c.size)
+                      r=np.stack((np.sqrt(2)*b[:,take],h[:,take]),axis=2)
+                      rhs=-(scale*r*weights[:,:,None]).ravel()
+                      norms=np.maximum(np.linalg.norm(mat,axis=0),1e-15)
+                      step=lstsq(mat/norms,rhs,cond=5e-9,lapack_driver='gelsy')[0]/norms/scale
+                      dc=step.reshape(c.shape);options=[]
+                      for alpha in (0.,.03125,.125,.25,.5,.75,1.):
+                          ee=self.read(c+alpha*dc)[0];peak=ee.max()
+                          cost=peak*(1+.28*np.mean((ee/max(peak,1e-25))**14)**(1/14))
+                          options.append((cost,alpha))
+                      cost,a=min(options);c+=a*dc;rec.append((power,float(cost),a))
+                  return c,rec
+
           def run():
-              sec=int(os.environ['SECTION']);L,curve,_,_=V.geometry()
-              ts=[[0.,.015225383132953851,5/256,6/256,1/16,1/8],[.19,.25,.2730435313490123,.4,.4509914298352196,.5],[.51953125,.625,.75,.7566990905482439,.875,1.]][sec]
-              book=[]
-              for t in ts:
-                  scale=affine(L,curve,t);checks=[]
-                  for level,(nx,ny,nq) in enumerate(((99,73,160),(189,127,288))):
-                      x=.5*S.X*(1-np.cos(np.linspace(0,np.pi,nx)));y=.5*(1-np.cos(np.linspace(0,np.pi,ny)));q=2*np.pi*np.arange(nq)/nq
-                      ref,raw=fetch(L,curve,x,y,q,t)
-                      Y=np.concatenate((normalize(ref[:nx],raw[:nx],scale),normalize(ref[nx:],raw[nx:],scale,y*S.geom.R)))
-                      z=dict(grid=[nx,ny,nq],raw=stats(raw,ref),global_shape=stats(Y,ref),disk=stats(Y[nx:],ref[nx:]),
-                       position=float(np.linalg.norm(Y[:,:,0]-raw[:,:,0],axis=-1).max()),pole=stats(Y[nx:nx+1],ref[nx:nx+1]),
-                       seam_position=float(np.linalg.norm(Y[nx-1,:,0]-Y[-1,:,0],axis=-1).max()),
-                       seam_first=float(np.linalg.norm(Y[nx-1,:,1]-S.seam[0]*Y[-1,:,1],axis=-1).max()),
-                       seam_second=float(np.linalg.norm(Y[nx-1,:,3]-S.seam[0]**2*Y[-1,:,3]-S.seam[1]*Y[-1,:,1],axis=-1).max()))
-                      checks.append(z)
-                      print('WHOLE_ANGULAR_POLE_FILM',sec,t,json.dumps(z),flush=True)
-                  book.append(dict(time=t,polar_scale=scale.tolist(),checks=checks));Path('whole-normalized-%d.json'%sec).write_text(json.dumps(book))
+              part=int(os.environ['SECTION']);times=[[0.,.015225383132953851,5/256],[.25,.4509914298352196,.5],[.75,.875,1.]][part]
+              L,curve,_,_=V.geometry();book=[]
+              for t in times:
+                  sc=affine(L,curve,t)
+                  for level,(n,m) in enumerate(((11,6),(20,10),(31,15))):
+                      nx=2*n+40;nq=8*m+96;x=np.r_[0,(np.arange(nx)+.373)*S.X/nx,S.X];q=2*np.pi*np.arange(nq)/nq
+                      data=fetch(L,curve,x,np.empty(0),q,t);M=VelocityFit(data,x,q,sc,n,m);c,h=M.fit() if t else (np.zeros((M.h,n)),[])
+                      xx=np.r_[0,(np.arange(160)+.649)*S.X/160,S.X,S.X*(1-np.cos(np.pi*84.621/185))/2];qq=2*np.pi*np.arange(240)/240
+                      held=fetch(L,curve,xx,np.empty(0),qq,t);M=VelocityFit(held,xx,qq,sc,n,m)
+                      custom=M.j+M.velocity(c,True)
+                      yy=np.linspace(0,1,97);cap=fetch(L,curve,np.empty(0),yy,qq,t);P=normalize(*cap,sc,yy*S.geom.R)
+                      old=stats(held[1],held[0]);norm=stats(M.j,held[0]);fit=stats(custom,held[0]);disk=stats(P,cap[0])
+                      row=dict(time=t,level=level,n=n,m=m,fit=h,raw=old,normalized=norm,controlled=fit,disk=disk,
+                          peak=float(max(fit['gram'],disk['gram'])),angular=float(max(fit['angular'],disk['angular'])),
+                          curvature=float(max(fit['curvature'],disk['curvature'])),coefficient_bound=float(np.abs(c).max(axis=1).sum()))
+                      book.append(row);print('FREE_VELOCITY_ACTUAL',json.dumps(row),flush=True)
+                      np.savez_compressed('angular-velocity-%d-%d-%d.npz'%(part,times.index(t),level),time=t,c=c,n=n,m=m)
+                      Path('angular-velocity-summary-%d.json'%part).write_text(json.dumps(book))
           if __name__=='__main__':run()
           SPHERE
-          python -m py_compile whole_angle.py
+          python -m py_compile velocity.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          python -u whole_angle.py
+          python -u velocity.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: global-angular-actual-${{ matrix.section }}
+          name: global-angular-velocity-${{ matrix.section }}
           path: |
-            ${{ runner.temp }}/data/whole-normalized-*.json
-            ${{ runner.temp }}/data/whole_angle.py
+            ${{ runner.temp }}/data/angular-velocity-summary-*.json
+            ${{ runner.temp }}/data/angular-velocity-*.npz
+            ${{ runner.temp }}/data/velocity.py
           retention-days: 30
