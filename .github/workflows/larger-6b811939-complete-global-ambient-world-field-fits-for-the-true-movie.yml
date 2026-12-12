@@ -332,6 +332,11 @@ jobs:
           if __name__=='__main__':main(int(sys.argv[1]))
           
           DIFFEOGRAM
+      - name: Fit and audit the full ambient tensor field
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
           cat > ambient.py <<'PHYSICALAMBIENT'
           """A single global ambient tensor cubic position field. A unit coefficient means 1e-9 of the repository's length unit."""
           import hashlib,json,sys
