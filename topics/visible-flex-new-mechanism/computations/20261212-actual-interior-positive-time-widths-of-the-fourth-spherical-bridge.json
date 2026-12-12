@@ -1,0 +1,27 @@
+{
+  "order": 64,
+  "normalization_order": 59,
+  "windows": [
+    [
+      127,
+      128,
+      512
+    ],
+    [
+      256,
+      257,
+      512
+    ],
+    [
+      384,
+      385,
+      512
+    ]
+  ],
+  "start": 5,
+  "raw_depth": 6,
+  "depth": 8,
+  "threads": 4,
+  "moment_grid": 24,
+  "radius": "0.713"
+}
