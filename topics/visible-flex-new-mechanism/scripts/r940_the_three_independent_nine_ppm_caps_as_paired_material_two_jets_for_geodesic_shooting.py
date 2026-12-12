@@ -75,9 +75,10 @@ def tabulate(model,pose,panels):
 def material_jet(tab,knots,v,phi):
     # Angular quintic Hermite matches both true endpoint jets. The radial polynomial is exactly quintic per span.
     if abs(v)>=1:raise ValueError('geodesic hit a polar chart boundary')
-    sv=1. if v>=0 else -1.;v=abs(v);ph=phi%(2*np.pi)
-    sx=1. if (ph<np.pi/2 or ph>3*np.pi/2) else -1.;sy=1. if ph<np.pi else -1.
-    sp=sx*sy;z=ph%(np.pi/2);theta=z if sp>0 else np.pi/2-z
+    sv=1. if v>=0 else -1.;v=abs(v)
+    cp=np.cos(phi);sn=np.sin(phi)
+    sx=1. if cp>=0 else -1.;sy=1. if sn>=0 else -1.
+    sp=sx*sy;theta=np.arctan2(abs(sn),abs(cp))
     basis=len(tab[0])-1;h=np.pi/(2*basis);j=min(basis-1,max(0,int(theta/h)));t=(theta-j*h)/h
     k=min(len(knots)-2,max(0,np.searchsorted(knots,v)-1));dv=knots[k+1]-knots[k];x=(v-knots[k])/dv
     B=np.empty((3,6));B[:]=0.
