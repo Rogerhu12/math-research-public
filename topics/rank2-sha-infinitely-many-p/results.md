@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2348（One-sided CM division, a square ray modulus, and the exact torsor test at one moving prime）**。非异常分裂 $p$，单侧标记素的单处有理扭存在等价于 $e_\chi[w]=0$ 于 $\mathrm{Cl}_{\mathfrak P^2}(F)/p$。首权射线域就是完整单侧 Selmer 评价域。正号秩二的通常 $\Sha[p]$ 维数恰为 $2\lfloor(h-1)/2\rfloor$，$h$ 是完整普通类群首权维数。[完整证明](results/R2348-one-sided-cm-division-a-square-ray-modulus-and-the-exact-torsor-test-at-one-moving-prime.md)。
+
 - **R2347（Every multiplier class at fixed native precision for almost every moving prime and approximation to the minimum-weight rational value）**。固定 $j$ 在几乎所有移动 $p$ 上同时遍历模 $p^j$ 的每个乘子剩余类，保留有理样本两向对数幂极值。$k\equiv1$ 给到最小主权 $q_{e_p}$ 的 $j+1$ 位近似，$k\equiv p^{j-1}u$ 给真实深度 $j$。[完整证明](results/R2347-every-multiplier-class-at-fixed-native-precision-for-almost-every-moving-prime-and-approximation-to-the-minimum-weight-rational-value.md)。
 
 - **R2346（A power saving for the proper tame overlap of the original numerator gcd and a logarithmic gap before its saturated exterior primes）**。两型各有 $\gg P/\log^2P$ 个实际素数使整条主权分子公因子的真部分重合项对数 $\ll P^{1-\delta+o(1)}$。其余外部饱和素数均大于 $cP\log P$，且前 $c_1\log P$ 个主权均在该特征之前。[完整证明](results/R2346-a-power-saving-for-the-proper-tame-overlap-of-the-original-numerator-gcd-and-a-logarithmic-gap-before-its-saturated-exterior-primes.md)。

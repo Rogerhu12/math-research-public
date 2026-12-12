@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：88a8ceb38a744f6daff9a91b3344733b4b9ad672
+最近读过的提交：78c2a7d1c14fc091d2637e3601c8fa83e58c3aa2
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2342、R2352 须界真类群跳跃。R2349、R2353 约束原公分子全部外�
 
 ## 新增数学结论
 
-### R2346：A power saving for the proper tame overlap of the original numerator gcd and a logarithmic gap before its saturated exterior primes
-
-两型各有 $\gg P/\log^2P$ 个实际素数使整条主权分子公因子的真部分重合项对数 $\ll P^{1-\delta+o(1)}$。其余外部饱和素数均大于 $cP\log P$，且前 $c_1\log P$ 个主权均在该特征之前。[完整证明](results/R2346-a-power-saving-for-the-proper-tame-overlap-of-the-original-numerator-gcd-and-a-logarithmic-gap-before-its-saturated-exterior-primes.md)。
-
 ### R2347：Every multiplier class at fixed native precision for almost every moving prime and approximation to the minimum-weight rational value
 
 固定 $j$ 在几乎所有移动 $p$ 上同时遍历模 $p^j$ 的每个乘子剩余类，保留有理样本两向对数幂极值。$k\equiv1$ 给到最小主权 $q_{e_p}$ 的 $j+1$ 位近似，$k\equiv p^{j-1}u$ 给真实深度 $j$。[完整证明](results/R2347-every-multiplier-class-at-fixed-native-precision-for-almost-every-moving-prime-and-approximation-to-the-minimum-weight-rational-value.md)。
+
+### R2348：One-sided CM division, a square ray modulus, and the exact torsor test at one moving prime
+
+非异常分裂 $p$，单侧标记素的单处有理扭存在等价于 $e_\chi[w]=0$ 于 $\mathrm{Cl}_{\mathfrak P^2}(F)/p$。首权射线域就是完整单侧 Selmer 评价域。正号秩二的通常 $\Sha[p]$ 维数恰为 $2\lfloor(h-1)/2\rfloor$，$h$ 是完整普通类群首权维数。[完整证明](results/R2348-one-sided-cm-division-a-square-ray-modulus-and-the-exact-torsor-test-at-one-moving-prime.md)。
