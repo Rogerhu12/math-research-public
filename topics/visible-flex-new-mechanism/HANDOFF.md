@@ -36,9 +36,9 @@
 
 ## C exact jet extension
 
-[第五球的可变初形与双足](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)。.75、.25 后的八分之一步改变初度量 .084074；独网谱 .57051712、焦 1.05783645、普通足 1.04870951、硬柱 1.00825483。下一修正在该实际初度量上固定初形。
+[第五球真初面与双足](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)，由有序足八分步的全时系数继续，在同一加密网上法向二阶修正四分步把焦、普通足、柱足降至 1.070812、1.042204、1.007984，固定初谱误 .572430。全切向一阶修正承接此物。
 
-[同一固定正宽的整时 Hu 开口](results/R940-an-explicit-terminal-Hu-face-and-two-positive-width-shoulders-meet-one-ppm-and-every-local-and-ordinary-foot.md#the-whole-opening-with-the-true-initial-surface-on-both-fixed-shoulders)从真实凸合初面开直后接实际终肩。整长 .8、平芯 .064 与两肩各 .0589 原材宽的全时三Gram <.997 ppm，半径 .270259 的所有片内有序足和焦 <.872。外肩及其足尚缺。 单独终肩还可扩至 .069。余肩[17姿与完整正材图](results/R940-the-half-opened-Hu-cylinder-forces-a-curvature-excess-on-a-causal-sector-for-every-C2-exact-isometric-ramp.md#a-second-material-coordinate-on-the-corrected-frames)在同一37时独网上把谱从 .29505630 降至 .28380821；物理焦/足仍有超限。
+[整时 Hu 开口](results/R940-an-explicit-terminal-Hu-face-and-two-positive-width-shoulders-meet-one-ppm-and-every-local-and-ordinary-foot.md) 有整长 .8、平芯 .064、两肩各 .0589 的共同初度量误差 <.997 ppm，半径 .270259 的全部片内足及焦 <.872。终肩单独到 .069。120 个外肩世界系数把独网焦比降至 1.26153，整帽仍缺。[闭平截面定理](results/R940-planar-closed-geodesic-sections-of-a-warped-Hu-annulus-force-a-cylinder-or-a-surface-of-revolution.md) 迫严格中时有非平面闭截。
 
 ## D cap　Bour 环面的共同度量
 
