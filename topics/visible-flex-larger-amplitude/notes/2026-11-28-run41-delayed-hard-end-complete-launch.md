@@ -53,16 +53,7 @@ python -u topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_hard
 
 ## 新刊六件与冻结原来源
 
-新文件|bytes|SHA256|Git blob
--|-:|-|-
-topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_hard_end_phase.py|14837|0dc5bab5445f2a0eb0cfe1387c2accd42bdf5a9d99396f4b6421384cf786ab97|1b8d69a94c80aac6a989f942b755e6370aa4d1a2
-topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_hard_end_fields.py|10678|af0422bc6ed3e8823594b955550ef980c665d1b24e5330a46a595c19c5b333ba|125e94b27ac85f964318e0280a84f4d1fd428514
-topics/visible-flex-larger-amplitude/computations/bent-hard-end-phase-design-v1.json|4685|836cb24a757f7d4b494dd65f9358b916713da3e30c9efbc394d9e96f504a8aac|c4e067979b28a6bbbbfec52f38260b3e83fe6c06
-.github/workflows/visible-larger-run41-bent-end-fan.yml|3871|e2acde78f982b781544dfd0627a9f17cbd7d0ff36f9721598b16ead41ed2573d|230b11ab47d4bb29af13e1ca00fbe66b7b2606bc
-topics/visible-flex-larger-amplitude/computations/run41-bent-end-fan-request.json|18364|d57b3512f7ac2d6c58a49409e702ef1fc53eb2e46afb1bc2304697bc996d6549|0012caaefde888f2ce874cc180042f5090cbe792
-topics/visible-flex-larger-amplitude/computations/run41-complete-bent-end-fan-source-and-launch-delivery.json|23064|5f6cf90c2844c36ad4055c50586dd02a5a2d350eedf708d5d4f7c555b45e7281|6bcecea3b894a0c9c2190210d8867e28c202d924
-
-14科学输入的完整身份均在[request](../computations/run41-bent-end-fan-request.json)及[delivery](../computations/run41-complete-bent-end-fan-source-and-launch-delivery.json)，其中新三件和11个完整parent；科学程序核对12 import实际字节SHA。原控制observer14863B/c47dde7a91a32216afdb5f41ef2952fa3cb4b22c、run36控制18649B/67d3e096ab4a6417860d8aa1a413984002bc4523不变。
+[Original launch record, lines 55–66](https://github.com/Rogerhu12/math-research-public/blob/666c18bea0a761b7a1441ef3ac1bafb618c03fb5/topics/visible-flex-larger-amplitude/notes/2026-11-28-run41-delayed-hard-end-complete-launch.md?plain=1#L55-L66).
 
 ## 未付标准
 

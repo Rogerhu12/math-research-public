@@ -25,21 +25,7 @@
 
 ## 2. 当前完整 launch 文件
 
-- topics/visible-flex-larger-amplitude/scripts/resume_20261126/public_actions_controller_parallel33_geometry_locations.py；21888 B；SHA-256 722180ca9d1a39aecdddcddf4b8587c2d2a8f61a97e0f4271216ad4dbe6c8b4b；Git blob f813c474df558b47312902746810f1dba51ea268
-- .github/workflows/visible-larger-20261128-parallel33.yml；2219 B；SHA-256 0f15559744e62da948e4af005391cbb4835cee6ae4789f7c4a170370506bbc0e；Git blob 7fc46e6b79cb1c83ff4e4ec677bb25a9af3f5b32
-- topics/visible-flex-larger-amplitude/computations/resume-20261128-followups-33.json；80264 B；SHA-256 230b6ab4a1c2dbf43edc522d466f4fa30d9571d880a38a3f9287204c5043f480；Git blob 55458eecbdd30c6ad4bfc3ae3f2b425ae5b3154f
-- topics/visible-flex-larger-amplitude/computations/resume-20261128-actions-request-33.json；41482 B；SHA-256 5037da8272a0490f554fd4ca7fad288e95f514e598f248d1d0033be686e0636e；Git blob 4d3d8753a571febbe98f7d95f3717406a1febf27
-- topics/visible-flex-larger-amplitude/scripts/resume_20261126/reproduce_fixed_fejer_halfwave_R729_run33_complete_launch.mjs；47304 B；SHA-256 ec56db0a4b2bd9c8aed6d56f62720eaad5af8d832b4bc3a3850c0353bf3bfd11；Git blob 2539c0f8474da00d98d3147af33a5518bfe3767c
-
-下面的whole父均为完整文字输入，不是片段：
-
-- controller父：topics/visible-flex-larger-amplitude/scripts/resume_20261126/public_actions_controller_parallel32_geometry_locations.py；21888 B；SHA-256 3b64dc1d2a6e517ac06edf230d4647e7d8f9008ce2e7e664d702f40c3cea6290；Git blob cbb8556396d455849430bb642fb25935d270643f
-- workflow父：.github/workflows/visible-larger-20261128-parallel32.yml；2211 B；SHA-256 77525a254c23d2ec0e038e4578b908736dada858ae5435fed70b8ed19fe7bbda；Git blob 925cbdc3edec3db0465c86784d09f55336f504c3
-- queue父：topics/visible-flex-larger-amplitude/computations/resume-20261128-followups-32.json；78678 B；SHA-256 c913ea85839cddfb5cfd5a1fea3ca4cd864c04aff89b29b13f9ed6d4fd4f89b9；Git blob 294e50f0292b52270f33cb344f43f3c6ef14c425
-- request父：topics/visible-flex-larger-amplitude/computations/resume-20261128-actions-request-32.json；40137 B；SHA-256 1d6ca2d776175ea9f5d79008c5a59317b5c68f85d83ffd3ab6aac3cb8ce94e92；Git blob 400edd6988db4ac714710a3091adc75d313ef25b
-- 物理request父28：topics/visible-flex-larger-amplitude/computations/resume-20261128-actions-request-28.json；32737 B；SHA-256 5918c36723307cc50ea72835fb80b3cff9065a168ce3e644a18a486a1efd674f；Git blob 9a741ba69ed987233066cc285e5adca1961a0ad1
-
-上述32父若在某个恢复时尚未main，仍可由其完整Git blob无损取回；本组已经生成完整当前controller/workflow/request，运行时不会把未刊祖先路径当成动态科学依赖。当前138科学源和21runtime的完整记录在新sourcebinding，必须按记录实际存在。
+[Original launch record, lines 27–43](https://github.com/Rogerhu12/math-research-public/blob/666c18bea0a761b7a1441ef3ac1bafb618c03fb5/topics/visible-flex-larger-amplitude/notes/2026-11-28-run33-halfwave-R729-complete-launch-preparation.md?plain=1#L27-L43).
 
 ## 3. 容量等待控制器：只四个文字标识改变
 
@@ -86,41 +72,7 @@
 
 ## 4. Workflow的完整来源
 
-完整workflow仅如下5项文字模式、6处出现变化：
-
-```json
-[
-  {
-    "before": "Visible larger amplitude R728 R729 common slack 20261128 32",
-    "after": "Visible larger amplitude halfwave R729 common slack 20261128 33",
-    "count": 1
-  },
-  {
-    "before": "resume-20261128-actions-request-32.json",
-    "after": "resume-20261128-actions-request-33.json",
-    "count": 2
-  },
-  {
-    "before": "visible-larger-fixed-input-20261128-32",
-    "after": "visible-larger-fixed-input-20261128-33",
-    "count": 1
-  },
-  {
-    "before": "Construct the same fixed target and solve complete R728 with R729 common slack",
-    "after": "Construct the same fixed target and solve original halfwave with R729 common slack",
-    "count": 1
-  },
-  {
-    "before": "public_actions_controller_parallel32_geometry_locations.py",
-    "after": "public_actions_controller_parallel33_geometry_locations.py",
-    "count": 1
-  }
-]
-```
-
-所有其余依赖与权限保持原字：checkout完整action pin、setup-python完整action pin、Python3.12.14、NumPy2.3.5、SciPy1.17.0、Torch2.5.1 CPU，以及原线程环境、blob:none sparse checkout、contents:write、persist-credentials:false、独立concurrency和cancel-in-progress:false。
-
-工作流仅在当前33 request路径的main push或手工workflow_dispatch触发，controller使用当前独立request。准备本文件并不执行其中任何安装命令、Python或科学函数。
+[Original launch record, lines 88–124](https://github.com/Rogerhu12/math-research-public/blob/666c18bea0a761b7a1441ef3ac1bafb618c03fb5/topics/visible-flex-larger-amplitude/notes/2026-11-28-run33-halfwave-R729-complete-launch-preparation.md?plain=1#L88-L124).
 
 ## 5. 必要的完整两步输入
 
@@ -180,46 +132,11 @@
 
 ## 6. 全科学参数、投影与队列容量
 
-完整科学及pure准备文件：
-
-- topics/visible-flex-larger-amplitude/computations/fixed-fejer-halfwave-R729-bhalf-science-complete-ready.json；80928 B；SHA-256 d35579f13e07cf004a333905af411c0a47f2147f42c574b9b0c65af7b02b1798；Git blob 8631722f6367d98f4515adce383f49226f69c3cd
-- topics/visible-flex-larger-amplitude/computations/fixed-fejer-halfwave-R729-bhalf-pure-complete-ready.json；70074 B；SHA-256 19e226f138e2076dc2834f7b3a2449eef633961c4a80159e5933c7f0fa0e290a；Git blob 86116e5b0605b3fc5d24cf8b998695bf65939401
-
-science保持完整157词、所有原数值、5对pending CLI、全部变量和normal32；metric1/16、restoration4/64、line15、两初始阻尼.01、angleblock8等原预算均未改。pure保持完整7词并实际verify-final-bundle。原science458/pure445正式投影全保；新增R729真实方向诊断后为575/564；原64live（6normal+58math）全保。
-
-原QP的Pg、状态、norm等仍表示原尝试；新增R729读数另标实际交给外层的方向和dual计数。没有把内核sweeps冒CG advances，没有把数值gap当严格证书，也没有把重读源/点的pure检查冒连续几何费用已付。
-
-紧凑完整queue实际字节：
-
-内容|bytes
--|-:
-两输入+science，共3step|80264
-science+pure，共2step|136410
-两输入+science+pure，共4step|143009
-pure单step|62838
-原active queue上限|95000
-
-因此初始只排完整三步。完整pure不是省略：它已在单独whole ready中完整保护，science真正自然返回后，按同一个 `visible-larger-resume-20261128-33` 接续完整pure对象。不能为塞入同一queue删掉selector、outputs、cleanup或任何预算。初始与纯读后队列都保 `finish_when_done=false`，给自然后继留原等待机制。
-
-这不是再加一个结果准入阶段：pure本来就是原完整返回的readout。未有science complete/full final时，不能拿active progress或部分packet替代它。
+[Original launch record, lines 182–205](https://github.com/Rogerhu12/math-research-public/blob/666c18bea0a761b7a1441ef3ac1bafb618c03fb5/topics/visible-flex-larger-amplitude/notes/2026-11-28-run33-halfwave-R729-complete-launch-preparation.md?plain=1#L182-L205).
 
 ## 7. Request的全部61键
 
-新request保留原32全部61个顶层键，逐个完整替换当前需要变动的对象；其余完整值原样。原32完整request和原28物理request均由whole身份保留，所以早期scope、误差、未知和历史不会被当前标签覆盖。
-
-当前关键对象都严格新源：
-
-- `complete_scientific_source_package` 与 `complete_current_source_binding` 指新33完整源。
-- `complete_source_role_registry` 指完整138对，`complete_current_runtime_registry` 指完整21文件。
-- `complete_scientific_parameter_plan` 指完整science/pure和共享参数binding。
-- `seed_and_mean_contract` 指原28物理与真实当前source，不携带R728反号或R726 Slerp公式。
-- `queue_capacity_policy` 保全部真实字节和完整纯读后继，不以截断满足95000B。
-- `complete_current_peer_responsibilities` 保原5 CLI、18 external文档责任和全祖先发现史。
-- `complete_initial_input_step_origin` 给全两step的原queue与精确JSON pointers。
-- `complete_current_launch_source_and_inputs` 明写当前必要文件必须实际发布，publication未明时null，不依赖未刊路径去执行。
-- `future_actual_run_id`、输入、reference、field point与当前运行结果全部null。
-
-原request中的29容量失败、只读log-recovery46111548660、真正retry46112781312均保持各自真实身份。它们不成为33的失败或重试。原32/31可能正在或将要执行的物理体亦不是33当前point。
+[Original launch record, lines 207–223](https://github.com/Rogerhu12/math-research-public/blob/666c18bea0a761b7a1441ef3ac1bafb618c03fb5/topics/visible-flex-larger-amplitude/notes/2026-11-28-run33-halfwave-R729-complete-launch-preparation.md?plain=1#L207-L223).
 
 ## 8. 实际28返回只作为完整外部证据
 
@@ -237,23 +154,7 @@ pure单step|62838
 
 ## 9. 完整文本再生与精确恢复
 
-再生命令：
-
-```text
-node reproduce_fixed_fejer_halfwave_R729_run33_complete_launch.mjs --source-directory <complete-launch-and-parameter-parent-directory> --generated-directory <complete-output-directory>
-```
-
-再生器读完整controller、workflow、queue、request父，完整28物理request，新science/pure、参数binding及当前sourcebinding。它只作字符串与JSON构造：
-
-1. 按完整计数patch生成controller/workflow并保可逆整文本关系。
-2. 从原queue复制完整两输入，只改声明的id，再附完整science `steps[0]`。
-3. 从原request复制全部61键，应用明确的当前整对象替换，保原历史whole指针。
-4. 核完整参数/selector数量和实际序列化字节，不执行任何科学模块。
-5. 输出四个完整当前文件，wholeSHA/bytes/Git blob与本交付一致。
-
-这是源/参数的可重建规则，不是科学运行的额外AST、fixture或benchmark步骤。本地没有执行再生器、Python、AST或F/J/root，没有修改任何ref/queue/request活文件，也没有触发workflow。所有附件是独立UTF8完整Git blob，可按记录精确恢复。
-
-后续root普通发布时，可另附实际main、request触发、官方run/job及真正输入返回。准备时的null与已刊共享源的历史身份保持原文；未来partial观察和complete结果必须各有自身point/source，不能由这份准备文推断。
+[Original launch record, lines 239–257](https://github.com/Rogerhu12/math-research-public/blob/666c18bea0a761b7a1441ef3ac1bafb618c03fb5/topics/visible-flex-larger-amplitude/notes/2026-11-28-run33-halfwave-R729-complete-launch-preparation.md?plain=1#L239-L257).
 
 ## 2026-11-28 09:35:18 UTC — 全21件实际发布及官方run33启动
 

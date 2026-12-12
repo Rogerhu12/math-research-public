@@ -14,15 +14,11 @@
 
 ## 必要父输入的公开完整重生与身份
 
-37实际先读取36中04/05两**完整系数场**在109×512网格的新规范读数。两个原始stage在已结束runner，故同一公开job以36原完整科学程序和原参数运行全部八阶段及三相几何，仅作为必要输入重生。原36终态38615B中的完整summary值按原JSON格式逐字还原，核原19068B/SHA256 ee4a781d8fd5a530335acc78543ade26ac6c3ae89edaedb5a044a9fc619063d1，保其原始来源。新replay自己的时钟、八阶段返回、full summary和stdout独立保，不把旧时钟当新实际测量。
-
-必须核04完整NPZ2662B/SHA256 902b45b725e439eae5fc843a500cf7e18eaa0443665850e53a604c1879d9d1f9、266维坐标01f6797f491fe6f0d238902844366e84efcb1aa882b1526f2f2e0c0b1305e949；05完整NPZ3462B/SHA256 f719582f0c12a4f1eca9d7689cd6ddb873520d5ce69ec147883bda46fe055d8e、366维坐标df0c4a3bb6551f659cff9c544cb9e007b0f6e8de3be2adb78916ab9ad8a6eb17。完整container及真实little-endian C序坐标各自核对，若不同就记录真实差异，不把不同点冒同原输入。
+[Original launch record, lines 16–20](https://github.com/Rogerhu12/math-research-public/blob/666c18bea0a761b7a1441ef3ac1bafb618c03fb5/topics/visible-flex-larger-amplitude/notes/2026-11-28-run37-arclength-complete-launch.md?plain=1#L16-L20).
 
 ## 公开运行与仍未支付的完成责任
 
-科学源、六个输入全文均冻结实际触发commit的detached工作树。公共4CPU/16GB，Python3.12.14、NumPy2.3.5、SciPy1.17.0、单线程环境与36一致。360分钟是单job窗口，未加科学子进程墙钟截止；八秒观察、阶段立即发布、180秒完整小进度，至少每2700秒及每次发布前真实pull/rebase核双README，NFF立即重拉重推。原raw、NPZ与全stdout只在runner，公开小终态保完整身份和各实际返回。
-
-三组后期场均按原13×56网格生成整闭像三相点云并作全部有序弦/直径/整云Hausdorff。此几何只量像集；实际按新规范同材料相位的C²逆角实现、全角误差、全径向误差、两端准确SVD规范、真正全时嵌入/reach及含反射欧氏商仍须同场支付。冻结640角函数的准确正性及工作评价误差不能靠有限节点成功代替。全部原README条件与机器/原容差真精化未付前继续求解，RC0和样本比值不作达标结论。
+[Original launch record, lines 22–26](https://github.com/Rogerhu12/math-research-public/blob/666c18bea0a761b7a1441ef3ac1bafb618c03fb5/topics/visible-flex-larger-amplitude/notes/2026-11-28-run37-arclength-complete-launch.md?plain=1#L22-L26).
 
 ## 2026-11-28 12:35:41 UTC — 37 全部八新阶段自然结束与同目标两格实际失败
 

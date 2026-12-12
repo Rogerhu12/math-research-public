@@ -14,34 +14,7 @@
 
 ## 完整源身份
 
-```json
-[
-  {
-    "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r742_tilted_disk_two_jets.py",
-    "bytes": 9706,
-    "git_blob_sha": "eacaa69d88eae15963aee90d948391abfb9c745a",
-    "sha256": "5088d1e5183b91f78d8fd1af056bd774ce6ef54b5c578277c3dc7ef04fe183bd"
-  },
-  {
-    "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/measure_r742_tilted_shoulders.py",
-    "bytes": 7440,
-    "git_blob_sha": "03736131ac81c28b89ddb42ad984d62a714b9983",
-    "sha256": "55766b1185f0f3cb17ef18a59af034555de4baea9ae8a153e6c8fdf354ece53a"
-  },
-  {
-    "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r742_physical_costs.py",
-    "bytes": 5879,
-    "git_blob_sha": "9a4620aadecd01f9994138016a2d5d867179a332",
-    "sha256": "733fda31436096cfbe74f6395a9390706047dc4a5c3d70550aa6ffca8e35afe4"
-  },
-  {
-    "path": ".github/workflows/visible-larger-r742-physical-costs.yml",
-    "bytes": 2881,
-    "git_blob_sha": "5bb6dfb0dd1d7b02f6daa57816358043b1dfaaf2",
-    "sha256": "acc70a48fb4da76093685534bcc2d9e9408d3c1e92a152aec8738ad22851730b"
-  }
-]
-```
+[Original launch record, lines 16–45](https://github.com/Rogerhu12/math-research-public/blob/666c18bea0a761b7a1441ef3ac1bafb618c03fb5/topics/visible-flex-larger-amplitude/notes/2026-11-28-R742-complete-physical-sixjet-launch.md?plain=1#L16-L45).
 
 ## 2026-11-28 — 原run完整科学返回与发布异常恢复
 

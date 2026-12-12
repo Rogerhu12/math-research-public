@@ -10,30 +10,7 @@
 
 ## 三件完整新源身份
 
-```json
-[
-  {
-    "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/r742_right_physical_handle.py",
-    "bytes": 2292,
-    "git_blob_sha": "8245062f582400651523c95a256983bda357a9a1",
-    "sha256": "de2ae963609c1c0212a976fa00bb0c06cdb8606b51120491627151ae029a3ef2"
-  },
-  {
-    "path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/measure_r742_right_handles.py",
-    "bytes": 4225,
-    "git_blob_sha": "152cbdc512fb64e9cb5f27183512ada82c9f9b64",
-    "sha256": "98b11bc8058f69ed321719eda9ea2bc85112fa9932e9ede498ffcd2250e368d3"
-  },
-  {
-    "path": ".github/workflows/visible-larger-r742-right-handles.yml",
-    "bytes": 3084,
-    "git_blob_sha": "fed21db6212519f27534e737a040d1c1351bc24a",
-    "sha256": "3884579844984c356ada73f7e99dde627a27cd4b118c7f0a1427b6e4ebbcec43"
-  }
-]
-```
-
-原依赖R740 generator10834B/b812afa381e2775433710edb9cfa9bd54f0b1b892935c21f2f785675bb4d866f，R742 generator9706B/5088d1e5183b91f78d8fd1af056bd774ce6ef54b5c578277c3dc7ef04fe183bd，原measure7440B/55766b1185f0f3cb17ef18a59af034555de4baea9ae8a153e6c8fdf354ece53a全部现main。三件已逐字读取核身份，随后由本提交实际触发；run/job/PID/数值未返回，不预填。完整全同g/全reach和README精化仍待付。
+[Original launch record, lines 12–37](https://github.com/Rogerhu12/math-research-public/blob/666c18bea0a761b7a1441ef3ac1bafb618c03fb5/topics/visible-flex-larger-amplitude/notes/2026-11-28-R742-right-handles-complete-launch.md?plain=1#L12-L37).
 
 ## 2026-11-28 12:43:43 UTC — R742 右柄八设计三格自然完成及转移的中区峰
 

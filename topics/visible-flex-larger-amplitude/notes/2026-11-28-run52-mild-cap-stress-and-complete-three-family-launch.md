@@ -34,11 +34,7 @@ hard_heads的自由列在这个整领内恒为零。这个正数随空间、频�
 
 ## 4. 原完整预算与最终交付
 
-九个粗候选均为原level0、24×14空间/两时间区间、阶8、五迭代、独立33×19/阶12/七基本相。三族各自选择后，均继续4/8/16时间区间三层；空间28×20、38×28、50×38，七/八/九迭代，独立37×25、49×35、65×47，17/33/65基本相与所加真实相。因此总共18个阶段，不以粗层不好或某个受限族已有障碍缩短预算。
-
-每族最终完整场都测量原65个均匀相加.003、.006、π/3，并与原七个整闭网时相合并；两盘、两卷、中央与全部材料接缝保留。实际去重后的相数、点身份、误差、曲率、法弦、整像位移和网格拓扑只从各自真实返回记录填写。三个最终族的NPZ、真实PLY及完整逐相细节留在定义它们的公开runner，原小报告保存完整身份。有限采样不被写成连续全t证书。
-
-公开标准四核16GB runner、Python3.12.14、numpy2.3.5、scipy1.17.0；数值线程环境均为1。job原360分钟，主管不增子进程墙钟截断。所有科学源按触发GITHUB_SHA冻结；每2700秒真实git pull、核双README差异并记录。普通推送非快进时先合并新主线再重推，不force。
+[Original launch record, lines 36–42](https://github.com/Rogerhu12/math-research-public/blob/666c18bea0a761b7a1441ef3ac1bafb618c03fb5/topics/visible-flex-larger-amplitude/notes/2026-11-28-run52-mild-cap-stress-and-complete-three-family-launch.md?plain=1#L36-L42).
 
 ## 5. ROOT完整源参核验
 

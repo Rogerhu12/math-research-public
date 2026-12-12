@@ -20,16 +20,9 @@ R717 仅给设计图和全像/直径的条件界；改变当前自由 core 后�
 
 ## 完整控制器与发布
 
-控制器 `public_actions_controller_parallel12_compact_metadata.py` 为 19984 B / e818a7c181b245da595d1089baa4bb1169a444c50083f3bdbe84182cc07e05ac，完整 followups 为 32762 B / 046f0d7b8d27df95f5249438fdaf435b00c482b009fa8956f27dbdc662a6b314。控制器来自原11完整体：仅改独立12命名、将 HANDOFF 自有行省去长 stage id（完整 stage 仍保总索引/分卷），以及加入明确 `bootstrap_mode=followups_only` 分支。历史来源 fetch、分离源码 worktree、全部参数、自然返回和原科学调用保持；新分支从真实空 completed 开始，不编造 warm 父。
-
-[完整请求](../computations/resume-20261127-actions-request-12.json) SHA 8998259a1d7991c0101ce93c5a3a21e38cdca1b6da0b1bcb8e15e2f68623902f；[完整初始队列](../computations/resume-20261127-followups-12.json) SHA 6abc9ba8570ef97dbc957955958e4c314632cec33b1f3687a5aad305417e8e1b，`finish_when_done=false`。这保留同一 runner 的真实文件，完整科学/pure 源一旦齐备即追加执行；既有 step 对象不删字段。350 分钟 workflow 和 20000 秒控制器界限只管任务编排，不构成研究停止理由。
-
-每次真正 pull --rebase 都比较根 README 与本题 README，变动时打印完整差异交由研究者读取，已读提交写自有 HANDOFF 块；普通推非快进即拉取后再推直至成功。两规则在基线 c8ffb62b8527f6c1ee587e5ded8c0b9665037da2 的 SHA 分别为 581402c2148ee8c4ee2af741198ab54a56d71de2b5a7b0d0edf65359121cb102 / 3c1c03b358792b6c9937b95fcfea05b80a572a4da2cce615c4c9832fe929057d。Root 云 HEAD 检查不冒真实 pull。完整源码、全参数和实际紧凑返回保留 Git；raw 数组、全日志、证书及网格只在 runner，不上传 artifact 或改名输入。
+[Original launch record, lines 22–28](https://github.com/Rogerhu12/math-research-public/blob/666c18bea0a761b7a1441ef3ac1bafb618c03fb5/topics/visible-flex-larger-amplitude/notes/2026-11-27-run12-predetermined-fejer-complete-input-launch.md?plain=1#L22-L28).
 
 ## 完整交付入口
 
-- [maker 全部源与接口](2026-11-27-fixed-fejer-r690-input-recipe-and-complete-api.md)；[完整总表](../computations/fixed-fejer-r690-input-complete-source-delivery.json)。说明的两处 Euclidean-quotient nonplanarity 已准确改为 noncongruence；不改任何运行体或 ready 身份。
-- [reference/base 完整说明](2026-11-27-fixed-fejer-complete-reference-and-base.md)；[完整四源、46处派生与来源总表](../computations/fixed-fejer-complete-reference-base-source-delivery.json)。所有原文本正逆派生范围如实保留，不称本地科学执行。
-- 新完整 normal 九下层、不可写点完整上层和相应费用正在同一目标接续，不能由“prepared”推成“executed”。
+[Original launch record, lines 30–35](https://github.com/Rogerhu12/math-research-public/blob/666c18bea0a761b7a1441ef3ac1bafb618c03fb5/topics/visible-flex-larger-amplitude/notes/2026-11-27-run12-predetermined-fejer-complete-input-launch.md?plain=1#L30-L35).
 
-原 run10 仍独立监测，其 e711 target 与本新目标不同；原11已证输入守卫失败及后续发布越界，两因见 [实际终态](2026-11-27-run11-fixed-reference-word-mismatch-and-publication-failure.md)。不重试旧失败输入来冒本新目标已重建，也不删除其责任。继续直到本题 README 全部完成条件成立。

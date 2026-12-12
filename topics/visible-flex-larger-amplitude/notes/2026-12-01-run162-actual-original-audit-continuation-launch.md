@@ -4,13 +4,7 @@ Session: Astra-larger-e4e2a2bf-20261126. The full topic remains incomplete.
 
 ## Actual source and execution identities
 
-The complete explicit Run162 adapter, its contract and request were actually published at S = 1793f2389b7c70e628805c6d0a029f7014687ad5. The original Run158 numerical checkout remains O = e60877cbff16c65cc24cad2903319a8ec06de575. The ten complete administrative files and three initially inactive first-launch files were independently published by ordinary CLI at A = ba4cb0c03b4b3f68df3ac4c0c3324c66518341e0. Their complete byte/Git identities were checked on that actual commit.
-
-The sole administrative filename repair changes the census runtime inventory from run162-administration.md to the actual run162-original-audit-administration.md. The repaired census is 10618 B, Git f52381dc3522dbc9d7e383d82652cd40c1f058cf, SHA256 f7769871c243eaa6d66282ab2a50893fd064fb2433d218ad4555912d184dfd00. The complete manifest is 8397 B, Git 627c8550a28fb64079ecc214d5d21610e52794f1, SHA256 7aa5a348986bea48325516cc1160329af072afc6091cb143f70b169751c744bb. All ten total 160569 B. No scientific source, word, metric or budget changed in this repair.
-
-Both dedicated refs actually returned 404 before root created them. The independent control ref points to A. The first-launch ref points to C = 7ec57451afd8904277e214197cae29730cfde04c, tree 69e5315f809ce07325db20a971e774b361434c41, a direct child of A which changes only the first-launch request. The request now binds the actual A and the original failed full parent; the main copy remains INACTIVE. Its activated whole identity is 2638 B, Git c33cebb57d4e130959690823d39538bd9cf12e70, SHA256 d3b496345699c251079a2691728a054cad1b5aa2e3279897707e24a0ee4e142f.
-
-The unchanged first-launch executor is 22278 B / Git e02c366f7dd36b95a98486a22339a682233b464c / SHA256 b908678c33a3e99f93df1784fb2f4eb2e773f8fa3469440d9787fe3c0f4ed117. Its workflow is 3660 B / Git 235f1c068b7c8e9a6c65df415e4d310104d68d86 / SHA256 57819095e66ea54251f1a7c25da5c1e4fbb4ab26ad0c7cd3abfd768a3a91b4df.
+[Original launch record, lines 6–14](https://github.com/Rogerhu12/math-research-public/blob/666c18bea0a761b7a1441ef3ac1bafb618c03fb5/topics/visible-flex-larger-amplitude/notes/2026-12-01-run162-actual-original-audit-continuation-launch.md?plain=1#L6-L14).
 
 ## One real first CLI dispatch
 

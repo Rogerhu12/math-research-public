@@ -40,9 +40,7 @@ Python3.12.14/NumPy2.3.5/SciPy1.17.0，公共4CPU/16GB、原workflow360min、科
 
 ## 真实启动与十八冻结输入绑定
 
-[公共46178008636/1](https://github.com/Rogerhu12/math-research-public/actions/runs/46178008636)，job141080992753，真实触发/冻结源`a1ada65fca2f77740f7021e4337c6a2840f211e7`；科学PID2857于2026-11-28T18:50:50Z启动。ROOT取[固定017762完整运行索引](https://github.com/Rogerhu12/math-research-public/blob/017762358be60c8aa86f41e53c732e4e3c3484f3/topics/visible-flex-larger-amplitude/notes/run51-circular-free-ring-46178008636-1.json)，19693B/SHA256`489b1e7bef87f0e236e78992d9174d19a1e27ccb1bb73d4261bdb6247e6ead81`/Git`d2598b5b02b7daf34131fcb7187dd98a571f40b1`，三身份核同；18 actual_frozen_inputs的bytes/SHA/Git逐项与已刊原request一致。该实际控制器已索引六完整粗阶段，summary9568B/SHA256`4b7983459de95238a93eb6d0b0216c2ef5c2f66aaeb3ea40505b97c05b7e4501`；这里尚未逐份核那六stage的数值，不能只据控制索引写精度或几何结论。terminal=false、child无返回值，原18阶段和三完整终网继续。
-
-本次索引真实双README pull为18:52:41Z、`6bd4b72b95d7ca1dc82c82887b4408f375d8d0c9`。ROOT云核不是该pull。后续实际阶段与源/参数及各真物理点必须对应后独立登记。
+[Original launch record, lines 42–46](https://github.com/Rogerhu12/math-research-public/blob/666c18bea0a761b7a1441ef3ac1bafb618c03fb5/topics/visible-flex-larger-amplitude/notes/2026-11-28-run51-circular-metric-free-rims-and-complete-three-family-launch.md?plain=1#L42-L46).
 
 ## 2026-11-29 00:07:12 UTC 原三族完整自然终态
 

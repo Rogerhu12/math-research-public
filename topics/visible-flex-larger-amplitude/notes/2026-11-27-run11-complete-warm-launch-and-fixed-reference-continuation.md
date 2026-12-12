@@ -28,22 +28,7 @@ The original cancelled run07/08/09 final fields and typed histories remain unkno
 
 ## Complete controller, workflow and queue
 
-Complete file|Bytes|SHA256
--|-:|-
-`scripts/resume_20261126/public_actions_controller_parallel11_compact_metadata.py`|19587|`4b080e95edde613e0ad5639562c73063bac9d78045608c222a234190b28f3a30`
-`computations/resume-20261127-actions-request-11.json`|4180|`93770273d736c91ac1c464d780a8ba487149e9dd78ebc98c7487aa87106f2f91`
-`computations/resume-20261127-followups-11.json` (initial empty queue)|408|`ed99050ecd714f8398a0a13f7bd0287dfa2abe114c563b7fc7b041337754e771`
-`.github/workflows/visible-larger-20261127-parallel11.yml` (repository root)|2234|`5265043a9f7ef51750c05a195ac8c37f9b2ab5233999c950ed734440305bfe5f`
-
-The new full controller is derived from the full 19,587-byte run10 controller, SHA256 `071eb470042a1de469bdef4b7bb651791a19bb2f47565bb5245633dd08cbecf9`. Only four namespace occurrences change: the two HANDOFF start/end identifiers `parallel-10` become `parallel-11`, and the two human-readable labels Actions10 and the run10 rule-check label become 11. Scientific invocation, environment, input selection, full result collection, real pull/rule checks, bounded publication and push/rebase behavior are unchanged.
-
-The existing complete followup module is reused, 32,762 bytes, SHA256 `046f0d7b8d27df95f5249438fdaf435b00c482b009fa8956f27dbdc662a6b314`. Its scientific `run_step` body is unchanged. It accepts complete explicit argv steps in the same runner, using `{repo}` for each step's detached source worktree and `{work}` for the existing RESEARCH directory. The initial queue has no scientific successor and `finish_when_done=false`; it waits for a complete necessary successor without running a probe, partial solver, local fixture or AST replay gate.
-
-The workflow retains the original pinned checkout and Python setup actions, Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0 and CPU Torch 2.5.1. BLAS/OpenMP/MKL/NumExpr remain one thread each. The original 350-minute job and 20,000-second controller admission budgets remain scheduling bounds, not research-completion criteria. Its dependency versions, command lines and environment are fully present in the workflow, not inferred from a moving external default.
-
-Only the new request file triggers this independent workflow. Existing run10 and its complete queue are unchanged. The controller writes its own parallel11 HANDOFF block, actual run index and bounded compact stage volumes. It executes real pulls at its original intervals and compares the two actual README files with the last read commit, retaining the exact unchanged rule commit in HANDOFF. A detected change is emitted as a real diff for the research agent to handle; the controller does not invent a successful rule read.
-
-Publication retains every complete compact scientific result and full command/source/input/output identities while leaving all arrays and complete logs in runner scratch. The existing <100 KB metadata file bounds, HANDOFF <10 KB and complete topic <=200 MB bounds remain enforced.
+[Original launch record, lines 30–47](https://github.com/Rogerhu12/math-research-public/blob/666c18bea0a761b7a1441ef3ac1bafb618c03fb5/topics/visible-flex-larger-amplitude/notes/2026-11-27-run11-complete-warm-launch-and-fixed-reference-continuation.md?plain=1#L30-L47).
 
 ## Successor and evidence status
 

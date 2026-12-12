@@ -4,19 +4,7 @@
 
 ## 实际来源和唯一首启
 
-Run160 科学 S 与行政 A 均为 `ab0349d391b7007facf9c58a3c7d96ca6a8e3343`，原 Run158 科学 O 独立固定为 `e60877cbff16c65cc24cad2903319a8ec06de575`。三种身份的意义不同；S、A 恰好同一实际发布提交不把原 O 改名。
-
-实际 control ref 为 `visible-larger-run160-control`。首启分支 `visible-larger-run160-launch` 的实际提交 C 为 `f80e5726707dbbf0e2fdeb87f07655545ac080bb`，tree 为 `ff86b4d961d91c39f3f8a62cbc855d7816535a30`。两 ref 均先确认真实不存在，再各创建一次。
-
-首启的三个完整行政文件：
-
-完整路径（仓库根相对）|bytes|Git blob|SHA256
--|-:|-|-
-.github/administrative/visible-larger-run160/run160_first_launch.py|20396|952afb05dc0c43967d524356dac90b6a778c89e3|acfd88b0241e0032776b4873b27372160933e146b4757b0e292251d4c0ef6295
-.github/workflows/visible-larger-run160-first-launch.yml|3559|4d245d4f7ee3f97c9922aa829301fde14c63d9ef|20439ee309b90dc71e116a3413211783a1688ff8655b861af36745acb6be5a00
-.github/administrative/visible-larger-run160/run160-first-launch-request.json|2735|6c395df27655ef85ccb8c9b489858c1a63df9d6b|b40b6d354c0a3b691e27277ecd695ec6ef6e9254b3fa69160982e9acf575d36a
-
-这些文件只作实际源身份、真实父与单次 CLI dispatch；未执行数值预试验。它们位于该不可变 C，可整件恢复；全部六科学和十行政正件已在 main 发布。完整源、参数、每256完整盒的账本续算及全原预算见[科学合同](../computations/run158-continuous-certificate-contract.md)与[行政合同](../../../.github/administrative/visible-larger-run160/run160-administration.md)。
+[Original launch record, lines 6–20](https://github.com/Rogerhu12/math-research-public/blob/666c18bea0a761b7a1441ef3ac1bafb618c03fb5/topics/visible-flex-larger-amplitude/notes/2026-12-01-run160-actual-first-certificate-launch.md?plain=1#L6-L20).
 
 ## 原始真实父和实际命令回执
 
