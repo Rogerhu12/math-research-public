@@ -45,3 +45,5 @@
 - [R2682](results/R2682-positive-common-denominators-on-the-two-hard-physical-intervals.md) 保持十七个实际位置不变，证明共同分母整段为正，两段新持出峰降至 1.170 和 3.102 ppb。
 
 - [R2686](results/R2686-verified-phase-nodes-for-positive-rational-time-interpolation.md) 共同分母的有理时钟严格化，两段分别 113、101 个全空间检验即足一 ppm，精验用 177、149 个。
+
+- [R2589](results/R2589-exact-fixed-metric-speed-on-every-complete-physical-meridian.md) 原整球全时各子午弧元严格吻合，竖向方程唯一小解，位置改动小于 1.5 微单位。
