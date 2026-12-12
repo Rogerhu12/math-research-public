@@ -59,3 +59,5 @@
 - [R2231](results/R2231-spatial-corrections-of-the-last-accepted-sphere-using-both-material-charts.md) reaches 1.375630096 ppb on 28 times at the third spatial resolution. The fourth rises to 1.438763365 ppb. For this bounded class the unrestricted advantage over reflection-equivariant fields is at most .000811 ppb.
 
 - [R2124](results/R2124-physical-increment-residuals-at-three-resolutions-of-the-two-waist-marches.md) evaluates both characteristic residuals through the original conservative increments. At 1024 angles their sampled peaks are $2.98\cdot10^{-11}$ and $1.05\cdot10^{-11}$, and the sampled linearized terminal load estimates are below $5.7\cdot10^{-11}$.
+
+- [R2239](results/R2239-six-downloadable-and-exactly-checked-meshes-of-the-r2211-sphere.md) supplies six 725066-byte PLY files of the R2211 continuous mixture, including 5/256. Each is closed, connected and free of self-intersections on CGAL exact readback.
