@@ -157,6 +157,10 @@
     {
       "id": 16601322265,
       "sha256": "b4410afc2c053ffecebc3e828b36902bb2bb04bd58b7ab96a8af753c2a866544"
+    },
+    {
+      "id": 16603137140,
+      "sha256": "3a66e9e0e1d8a0983efc4d84d9ed1eedcbf4adad5795af09ee779735cc9f6868"
     }
   ],
   "repair_broad_physical_sites": true,
@@ -281,6 +285,10 @@
     {
       "id": 16601322265,
       "sha256": "b4410afc2c053ffecebc3e828b36902bb2bb04bd58b7ab96a8af753c2a866544"
+    },
+    {
+      "id": 16603137140,
+      "sha256": "3a66e9e0e1d8a0983efc4d84d9ed1eedcbf4adad5795af09ee779735cc9f6868"
     }
   ],
   "restored_environment_layers": 28,
@@ -305,5 +313,6 @@
   "track_both_fifth_sphere_contact_feet_with_two_spatial_knot_boxes": true,
   "fit_full_world_fields_inside_the_fifth_waist_footprint": true,
   "release_the_common_initial_metric_inside_the_true_hulls_of_all_fifth_sphere_sections": true,
-  "release_local_chord_budgets_and_signed_first_jets_in_the_true_fifth_sphere": true
+  "release_local_chord_budgets_and_signed_first_jets_in_the_true_fifth_sphere": true,
+  "separate_every_direction_of_the_two_independently_moving_true_fifth_sphere_metric_frames": true
 }
