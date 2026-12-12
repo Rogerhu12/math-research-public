@@ -389,3 +389,5 @@
 - R940 已证明 [余两环有限方向真降](results/R940-finite-direction-descent-on-both-remaining-annuli-of-one-thick-motion-with-exact-collars.md) 实腰带及双盘精确保留，自由环单径多项式化后固定g。若正误平台，递增有限搜索必失几何余、空间时间紧性或Gram统一径解析界之一。待证明控制。
 
 - R940 已证明 [全时十六隙764 ppm](results/R940-one-thick-closed-sphere-motion-on-sixteen-cubic-time-intervals-at-764-ppm.md) 整段三次共实际中面，1256107747叶无余。D₀<2.986404、管≥.298648、末邻域双宏。与914 ppm不同g；待真网、同靶1 ppm及精化。
+
+- R940 已证明 [五姿两次真峰下降](results/R940-five-spheres-at-5-38-ppm-by-two-sided-projection-with-a-second-strict-decrease-of-the-supremum.md) 同g同五时，E₅<5.38<6.66786<E₄<7.48<8.47424<E₂<9.6 ppm，4555212叶全过。D₀<2.986228、管≥.298654，近末双宏。续第六七层及短枝。

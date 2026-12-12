@@ -349,3 +349,5 @@
 - 2026-12-12 11:36:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全时十六隙764 ppm](results/R940-one-thick-closed-sphere-motion-on-sixteen-cubic-time-intervals-at-764-ppm.md) 整段三次共实际中面，1256107747叶无余。D₀<2.986404、管≥.298648、末邻域双宏。与914 ppm不同g；待真网、同靶1 ppm及精化。 共享的 arclength-oval-direct-physical-positions.yml 接入全部实弦和中心化转率检验。
 
 - 2026-12-12 11:41:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十九控全联改](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#reoptimizing-all-nineteen-controls-and-their-weighted-tensor) 比较面随控制改变，240时独网814.89→520.32 ppm，最大焦.989638。续固定此靶的实三次、全时界。 共享的 arclength-oval-direct-physical-positions.yml 接入原生梯度及独立时隙试算。
+
+- 2026-12-12 11:47:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五姿两次真峰下降](results/R940-five-spheres-at-5-38-ppm-by-two-sided-projection-with-a-second-strict-decrease-of-the-supremum.md) 同g同五时，E₅<5.38<6.66786<E₄<7.48<8.47424<E₂<9.6 ppm，4555212叶全过。D₀<2.986228、管≥.298654，近末双宏。续第六七层及短枝。
