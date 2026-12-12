@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：c10cbd58ae3520033ea66af46acfd280f4b0a8ec。
+最近读过 README 的提交：9787e48a5f7c566f3fae39103533d9fc10ecf86e。
 
 ## 近期已证明
+
+- [**R2119-all-quadratic-forms-of-the-fixed-base-jacobians-and-uniform-bounds-for-unpolarized-twists**](results/R2119-all-quadratic-forms-of-the-fixed-base-jacobians-and-uniform-bounds-for-unpolarized-twists.md) 已证明。固定两个底域之一和同一个二次扩张，上一分类的每个 n 层恰好是其中任一 Jacobian 在该扩张上平凡的全部非极化扭曲。所有扭曲都仍是底域单的二亏格 Jacobian。Serre 一致性等价于这些二次扩张中扭曲数一致有界，也等价于任意固定维数、底域次数和分裂扩张次数下，对几何同源于有理非 CM 椭圆曲线幂的整个族给出这样的界。
 
 - [**R2119-the-full-unpolarized-isogeny-class-and-a-single-fixed-gaussian-base**](results/R2119-the-full-unpolarized-isogeny-class-and-a-single-fixed-gaussian-base.md) 已证明。完全去掉主极化条件，并只用底域 Q(i)。任一不同虚二次域 K 所定的四次扭曲 W 的大素数同源类，按 n|N_K、m|N_Q(i) 及各自参数精确分类。底域自同态整环导子 n，原始底域极化型 (1,m²)，最小几何椭圆限制次数 nm²，整求值核阶 (nm)²。每个 m 另有 2^{ω(m)} 个独立符号。Serre 一致性等价于只在高斯底域上限制最小椭圆次数的素因子。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-recovering-the-whole-selmer-tower-from-one-class-module-and-the-root-number**](results/R2119-recovering-the-whole-selmer-tower-from-one-class-module-and-the-root-number.md) 已证明。对每个实际异常幂 p^e、任意有理二次扭曲 B，只用最高层 L=Q(B[p^e]) 的一个有限类群模和一个根数，就可逐层恢复所有 i≤e 的 p^i Selmer 群的抽象群结构。整 j 只用普通类群。一般只用真极点上一次射线模和两条明确 Tate 直线。类群模的每个长度增量向上取到根数指定的最近奇偶数，就是相应 Selmer 增量。无需假定 Sha 有限，容许 p 整除挠点域次数。
 
-- [**R2119-selmer-intersection-at-all-true-poles-and-an-every-digit-rank-bound**](results/R2119-selmer-intersection-at-all-true-poles-and-an-every-digit-rank-bound.md) 已证明。对任意共同二次扭曲和同一符号下每个实际 p^e，两个 Selmer 群相交恰为所有真极点处局部为零的严格群。每个匹配点在那里自动局部 p^e 可除。逐层比较两边长度的增量，差的绝对值至多 h 且与 h 同奇偶，h 是乘法约化惰性极点数加两倍分裂极点中分裂乘法处数。根数积为 (−1)^h。仅一个活跃惰性极点时给出全部层的指数路径和两个定位像。
-
 ## 当前缺口和工作文件
 
-全部实际符号在一个固定底域上得到统一刻画，但原曲线和四次扭曲仍会变化。已知单个同源类的有限性仍不足够。
+有限扩张的扭曲数问题缩小到了两个固定底域上的二次扩张。已知固定自同构群的有限性仍容许自同构群的同余指数随原点变化。
 
-研究高斯同源图中同一素数的不同相邻像之间的最小同源次数，检验能否借助固定小次数的长闭链得到全局排除。
+把这些扭曲之间的同源限制到固定的次数 25，并计算每个闭链的精确长度与其在几何同构上的退化。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端曾中断，其间远程稀疏检出逐条推送，现已恢复本地部分克隆。
