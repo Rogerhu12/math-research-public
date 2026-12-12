@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：271a6c68ecb8afd7645e9b7d42466506df7f57dd
+最近读过的提交：5dd8b71a0242a030a8de5c83bea82263ad19e978
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,10 @@
 
 ## 新增数学结论
 
-### R2188：A skew matrix of reductions of true trace points recovers every ordinary truncation using only residual Selmer input
-
-只需原 $\mathrm{Sel}_p$ 基与两个旧点的 $P$-Kummer 即可造全深平面。交叉导子上真 trace 点的约化组成交替矩阵 $M_m$，核同构整个通常 $\Sha[P]$。非零 $2k$ 阶主 Pfaffian 给 $r\le n-2k$，全 Pfaffian 非零即证有限且群阶为 $p^{2v(\mathrm{Pf})}$，有限时终会非零。$n=2$ 仅需一处交叉约化非零。[完整证明](results/R2188-a-skew-matrix-of-reductions-of-true-trace-points-recovers-every-ordinary-truncation-using-only-residual-selmer-input.md)。
-
 ### R2191：One thin sequence of split primes generating the full second lattice at every precision
 
 取任意 $\alpha>1/(2\sqrt e)$，有单个固定的分裂素数列，在 $x$ 以内只含 $O(\log x)$ 项。它在 $N^\alpha$ 内的整旋转差作用于第一格，像之和精确等于第二格，连同外素数无误差。两种剩余代数的短特征和与筛法保证在固定幂区间总有足够多见证素数。[完整证明](results/R2191-one-thin-sequence-of-split-primes-generating-the-full-second-lattice-at-every-precision.md)。
+
+### R2190：One total weight without prime selectors and an ordinary nonzero determinant in every size
+
+加深同一总重 $r$ 后，同一有理互补行 $X_l=B_{r,6Ul}/(r\prod p)$ 在任意多惰性素数和指定精度读取真实矩，无独立素数选择器或互撞限制。$2N_p\mid U$ 时坏处整矩阵逐项消失。19 的普通单位球插值给无对角扰动的实际行列式精确阶 $m+v_{19}(2m-1)$。外部分母仍须控制。[完整证明](results/R2190-one-total-weight-without-prime-selectors-and-an-ordinary-nonzero-determinant-in-every-size.md)。
