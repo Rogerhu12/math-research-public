@@ -118,7 +118,8 @@ def evaluate(jet, material, modes, coefficients, derivatives, capture_capacity=F
         H = (inverse[..., 0, 0]*b[..., 0]+2*inverse[..., 0, 1]*b[..., 1]
              +inverse[..., 1, 1]*b[..., 2])/2
         K = (b[..., 0]*b[..., 2]-b[..., 1]**2)/np.linalg.det(gram)
-        return moments/area, area, capacities, 4*measure.ravel()/area, H.ravel(), K.ravel(), phi
+        result = (moments/area, area, capacities, 4*measure.ravel()/area, H.ravel(), K.ravel(), phi)
+        return (*result,value.reshape(-1,2)) if capture_capacity=='local' else result
     if not derivatives:
         return moments/area, area, capacities
     m = len(modes)
@@ -182,6 +183,8 @@ def round_check():
 def run(options, root, out, cfg, raw):
     round_check()
     s = options['joint_time_sections']['true_cartesian_area_loads']
+    if s.get('local_density_levels'):
+        return local_density_price(s,root,out,cfg,raw)
     if s.get('signed_capacity_radius'):
         return signed_capacity(s, root, out, cfg, raw)
     modes = [(n, m) for n in range(s['degree']+1) for m in range(n+1)]
@@ -309,3 +312,111 @@ def signed_capacity(settings, root, out, cfg, raw):
         print('SIGNED CURVATURE CAPACITY ON THE TRUE T18',nr,na,order,json.dumps(records),flush=True)
         (out/'signed-curvature-capacity-on-t18.json').write_text(
             json.dumps(dict(c=c, degrees=degrees, levels=tables),indent=2)+'\n')
+
+
+def canonical_hat_masses(uv, fields, n):
+    """Distribute material quadrature weights to four adjacent harmonic-square nodes."""
+    scaled = np.clip(uv,0,1)*n
+    cell = np.minimum(np.floor(scaled).astype(int),n-1)
+    local = scaled-cell
+    count = (n+1)**2
+    masses = np.zeros((len(fields),count))
+    for i in (0,1):
+        wr = local[:,0] if i else 1-local[:,0]
+        for j in (0,1):
+            wa = local[:,1] if j else 1-local[:,1]
+            ids = (cell[:,0]+i)*(n+1)+cell[:,1]+j
+            for k,field in enumerate(fields):
+                masses[k] += np.bincount(ids,weights=wr*wa*field,minlength=count)
+    if not np.allclose(masses.sum(axis=1),fields.sum(axis=1),rtol=2e-13,atol=2e-13):
+        raise ArithmeticError('hat masses failed to sum')
+    return masses
+
+
+def optimize_common_density(masses, c, transferred):
+    """Minimize the worst local price over mixtures of actual canonical time densities."""
+    from scipy.optimize import minimize
+    area,P,Q = masses.transpose(1,0,2)
+    if np.any(P<=0):
+        return dict(empty=int(np.count_nonzero(P<=0))),None
+    ratio = Q/P
+    J = P.sum(axis=1)-np.sum(ratio*Q,axis=1)
+    if np.min(J)<=0:
+        raise ArithmeticError('nonpositive local mixing')
+    count = len(area)
+    basis = area-area[0]
+    initial = np.zeros(count)
+    initial[0] = 1.
+    def value_gradient(weights):
+        d = area[0]-area+weights@basis
+        cross = np.sum(d*ratio,axis=1)
+        cost = np.sum(d*d/P,axis=1)+cross**2/J
+        gradient = 2*(d/P+ratio*(cross/J)[:,None])@basis.T
+        return cost,gradient
+    unit = max(max(value_gradient(initial)[0]),1e-19)
+    def constraints(v):
+        return v[-1]-value_gradient(v[:-1])[0]/unit
+    def jac(v):
+        return np.column_stack((-value_gradient(v[:-1])[1]/unit,np.ones(count)))
+    eq = dict(type='eq',fun=lambda v: np.sum(v[:-1])-1,jac=lambda v: np.r_[np.ones(count),0.])
+    ine = dict(type='ineq',fun=constraints,jac=jac)
+    equal = np.full(count,1./count)
+    first = equal if transferred is None else transferred.copy()
+    start = np.r_[first,max(value_gradient(first)[0])/unit]
+    opt = minimize(lambda v:v[-1],start,jac=lambda v:np.r_[np.zeros(count),1.],
+                   method='SLSQP',bounds=[(0.,1.)]*count+[(0.,None)],constraints=(eq,ine),
+                   options=dict(maxiter=400,ftol=2e-12))
+    chosen = first
+    if np.all(np.isfinite(opt.x)) and np.sum(np.maximum(opt.x[:-1],0))>0:
+        trial = np.clip(opt.x[:-1],0,1)
+        trial /= np.sum(trial)
+        if max(value_gradient(trial)[0]) < max(value_gradient(first)[0]):
+            chosen = trial
+    def normal_cost(w):
+        return (np.sqrt(np.maximum(0,value_gradient(w)[0]))/(2*c)).tolist()
+    report = dict(minimum_mixing=float(np.min(J)),initial_costs=normal_cost(initial),
+                  uniform_mixture_costs=normal_cost(equal),selected_costs=normal_cost(chosen),
+                  mixture_weights=chosen.tolist(),optimizer_success=bool(opt.success),
+                  optimizer_message=str(opt.message))
+    if transferred is not None:
+        report['transferred_costs'] = normal_cost(transferred)
+    return report,chosen
+
+
+def local_density_price(settings, root, out, cfg, raw):
+    levels = settings['local_density_levels']
+    c = 1/float(settings['signed_capacity_radius'])
+    transferred,tables = {},[]
+    for nr,na,order in settings['meshes']:
+        off,wr = np.polynomial.legendre.leggauss(order)
+        off,wr = (off+1)/2,wr/2
+        positions,interpolate = physical_jets(cfg,raw,root,nr,na,off,second=True)
+        mat = material_integration(nr,na,off,wr)
+        sampled = {n:[] for n in levels}
+        verification = []
+        for j in settings['clocks']:
+            t = (1-np.cos(np.pi*j/36))/2
+            jet = np.einsum('j,jirak->irak',interpolate(19,t)[0],positions)
+            _,area,capacity,w,H,K,_,uv = evaluate(jet,mat,[(0,0)],np.zeros(9),False,capture_capacity='local')
+            P,Q = (1+K/c**2)/2,H/c
+            gauss,mean = area*(w@K),area*(w@H)
+            if not (np.all(np.isfinite(P)) and np.min(P-abs(Q))>0
+                    and abs(gauss-4*np.pi)<.12 and abs(mean-18.107)<.08):
+                raise ArithmeticError(f'true signed mass audit at {nr,na,j}: {gauss}, {mean}')
+            fields = np.array([w,w*P,w*Q])
+            for n in levels:
+                sampled[n].append(canonical_hat_masses(uv,fields,n))
+            verification.append(dict(clock=j,area=area,gauss=float(gauss),mean=float(mean),
+                                     willmore=float(area*(w@(H*H))),energy=capacity.tolist(),
+                                     chart_clipping=float(max(0,np.max(np.maximum(-uv,uv-1))))))
+        fits,arrays = {},{}
+        for n in levels:
+            arrays[f'local_masses_{n}'] = np.stack(sampled[n])
+            fits[n],weights = optimize_common_density(arrays[f'local_masses_{n}'],c,transferred.get(n))
+            if weights is not None:
+                transferred[n] = weights
+        np.savez_compressed(out/f't18-local-canonical-area-masses-{nr}-{na}.npz',
+                            clocks=np.asarray(settings['clocks']),**arrays)
+        tables.append(dict(grid=(nr,na,order),verification=verification,fits=fits))
+        (out/'t18-local-density-prices.json').write_text(json.dumps(tables,indent=2)+'\n')
+        print('TRUE T18 CANONICAL LOCAL DENSITY PRICES',nr,na,order,json.dumps(fits),flush=True)
