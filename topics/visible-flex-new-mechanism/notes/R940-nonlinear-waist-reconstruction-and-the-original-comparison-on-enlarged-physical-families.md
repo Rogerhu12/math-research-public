@@ -350,3 +350,24 @@ On the half path hold the initial and middle controls from the walked disks and 
 |check 1|337|0.0190482194|0.119047619|1.13047789|0.0510511539|0.0915589295|
 
 The final independent tensor sample is worst at $(v,\phi,t)=(0.154063840, 0.0857594379, 0.119047619)$ and the highest sampled focal ratio occurs at $(0.00589760000, 0.00000000, 0.136904762)$. The initial radius and half-gap are 1.49306216 and 0.897795579. The residual is strongly concentrated in the interior. The result fails both the metric and focal targets on samples. The construction holds the comparison fixed but does not show convergence.
+
+## A direct reference read for the enlarged physical end contacts
+
+**Numerical evidence.** [script](https://github.com/Rogerhu12/math-research-public/blob/e000ee04bb87269b030d9943396045e2d363d314/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/e000ee04bb87269b030d9943396045e2d363d314/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48909514728. Restart from the enlarged disk controls. Use the original central row from a second input annulus/center.npz SHA-256 a433bb77041ca313834fc5ceb8d53c0d099c0a3fa6a27c45c46683f60c797ebf obtained as half-1.npz in archive 16580679748 SHA-256 adb69c4367dbaa7eaa31469b1451b80722b5d97c7fbe331212299050db0937a7. The binary polar product is the same. Keep the lifted middle row unchanged and evaluate its comparison against the original unconsolidated field throughout. The maximum transfer discrepancy reported on the check grid was below $1.71\cdot 10^{-13}$.
+
+Input annulus/half-1.npz SHA-256 2edc37ccef91784f8dcc1552c99ed228d900eda450554e37613c6222bca69c73 from archive 16587807116 SHA-256 854f2aab5b9f79ac66ea6daf752c14333f9b0e19bc44c85b6b08bc6f81ba7c72. archive 16589359048 SHA-256 9e81ff24d1d5bcfc9cfefc564e193d6ce902996b658a416d12c37960aa30483e. half-0.npz SHA-256 770bba202113dab9449cdf77beb6dcfb40f6394856e4e953b5b4df2bcf5faeec. 
+
+The following are finite samples. Here a block is the work between two penalty changes. The radius column is at the initial time only.
+
+|block|steps|peak|focal ratio|cylindrical margin|initial radius|
+|---:|---:|---:|---:|---:|---:|
+|1|336|0.00390673878|0.969661299|0.160825168|1.49341493|
+|2|469|0.00304621559|0.968984910|0.161378523|1.49331376|
+|3|426|0.00250406049|0.971945323|0.161395367|1.49330942|
+
+|saved stage|independent clocks|relative tensor peak|$(t,v,\phi)$|focal ratio|initial radius|end half-chord difference|penultimate difference|
+|---:|---:|---:|---|---:|---:|---:|---:|
+|0|253|0.00250690794|1.00000000, 0.240178280, 0.0400863673|0.994614045|1.49330494|0.898029738|0.894120681|
+
+On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.988200000, 1.03403659, 0.777777778)$. The minimum divided vertical speed is 0.0839955471, the minimum divided area is 0.657394296 and the minimum sampled cylinder margin is 0.162522920. 
+The maximum over the local best relative directional differences is 3.09370e-10. The last finite free-comparison window is 0.00220978298 to 0.00220980298, with active pair sampled at 0.000000 and 1.000000. The final independent focal maximum is below one but the largest relative tensor error on the independent grid moves to the terminal time. Its .00250691 exceeds the parent's .00242448. Retain the earlier maximum as the better one on its own grid. Neither the comparisons on different grids nor this unsuccessful continuation establish a floor.

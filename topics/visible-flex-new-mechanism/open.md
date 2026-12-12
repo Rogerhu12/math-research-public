@@ -10,6 +10,8 @@
 
 ## A root　同一真实闭球上的两向度量
 
+[独读原中心的端点延续](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-direct-reference-read-for-the-enlarged-physical-end-contacts) 253时焦.994615、谱.00250691，终时峰未降。
+
 [固定两边的二次钟联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-quadratic-spline-through-the-two-fixed-boundary-controls-of-the-walked-disks) 337时谱.066955→.019048、焦1.13048未过。转插新独立盘。
 
 [前序构造、障碍和各个真实输入](notes/R940-physical-clocks-through-the-positive-cubics-and-an-independent-waist-curvature.md)。整时直弦、面积族和五姿联解是不同的物形，不拼用证书。

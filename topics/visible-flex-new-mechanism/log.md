@@ -459,3 +459,5 @@
 - 2026-12-12 01:45:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[同一中心的非匀物理弦](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#nonuniform-physical-chords-chosen-in-a-single-orthonormal-frame) 66整弦、48848材点，谱.00198690、中控损失.00200476、焦.989646；已接连续全域验算。 取精确镜像与2160分度数。
 
 - 2026-12-12 01:50:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[固定两边的二次钟联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-quadratic-spline-through-the-two-fixed-boundary-controls-of-the-walked-disks) 337时谱.066955→.019048、焦1.13048未过。转插新独立盘。 留同一真中心，查中间姿态。
+
+- 2026-12-12 01:53:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[独读原中心的端点延续](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-direct-reference-read-for-the-enlarged-physical-end-contacts) 253时焦.994615、谱.00250691，终时峰未降。 保原中心三Gram。
