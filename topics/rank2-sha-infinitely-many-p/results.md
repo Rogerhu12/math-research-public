@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2772（An empty-conductor Heegner class on the original curve and a lossless crossed finite-to-singular reciprocity law）**。无角导子原 Heegner 转移给通常类 $b_\ell$，参考槽全零。任一符号模 $p$ 非零即原主部为零，反向则正密度切换素数使两符号均非零。[完整证明](results/R2772-an-empty-conductor-heegner-class-on-the-original-curve-and-a-lossless-crossed-finite-to-singular-reciprocity-law.md)。
+
 - **R2771（An infinite triangular matrix of actual angular coefficients with every diagonal equal to the original coefficient）**。在正密度研究素数上可同时用无穷多个强素数作行列，使真角系数阵下三角为零、主对角为 $c(t)$、上三角为 $-c(t)$，适用于事先给定的有限精度组。[完整证明](results/R2771-an-infinite-triangular-matrix-of-actual-angular-coefficients-with-every-diagonal-equal-to-the-original-coefficient.md)。
 
 - **R2770（Sharp degrees above one fixed elliptic point through every level of a rational CM Selmer covering）**。精确周期 $n=p^m$ 的原覆盖在每个 $t=p^a$ 低层都有目标点高至多 $(t/4)\log t+O(t)$，度恰 $t$。其上每个高层提升恰度 $n^2/t$。兼容塔可固定该点，所有次数达到源像次数下界，另有每个 $d=kn<n^2$ 的低高度构造。[完整证明](results/R2770-sharp-degrees-above-one-fixed-elliptic-point-through-every-level-of-a-rational-cm-selmer-covering.md)。
