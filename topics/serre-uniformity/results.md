@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-no-degree-system-and-an-exact-factor-count-for-full-normalizer-cohomology**](results/R2119-no-degree-system-and-an-exact-factor-count-for-full-normalizer-cohomology.md) 已证明。非分裂正规化子曲线的普通一阶上同调也没有次数特征系，因而与超奇异点模完全不交。计算模 p 置换系数的全部简单因子，首提升方向的谱只在一次出现的 A₁ 中贡献。
+
 - [**R2119-dyadic-class-separation-and-affine-rank-of-the-actual-bad-height-targets**](results/R2119-dyadic-class-separation-and-affine-rank-of-the-actual-bad-height-targets.md) 已证明。p≡1 mod8 时，将实际坏纤维的超奇异差识别为图 Jacobian 半周期，恢复模二图 Hecke 作用。实际二次 Chabauty 靶区分二类群平方比的逆序对，给 n/4 个仿射独立靶。p≡9 mod16 且 n≥8 时增强为 n/2 个仿射独立靶，其中 n 是 h(−4p) 的二部。
 
 - [**R2119-independent-initial-rows-of-the-first-brackets-by-short-words-and-residues**](results/R2119-independent-initial-rows-of-the-first-brackets-by-short-words-and-residues.md) 已证明。互补一阶 Rankin–Cohen 括号的前 c√(p/log p) 个正 Fourier 系数行模 p 线性独立。用扩张图将有限域两条有理差分升级成有理微分的群上恒等式，再由留数跳点的间距导出矛盾。
