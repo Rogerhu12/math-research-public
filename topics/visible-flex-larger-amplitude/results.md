@@ -23,3 +23,5 @@
 - [R2302](results/R2302-one-exposed-level-per-positive-component-even-with-saddle-holes.md) 由整带分开后，每个正曲率分量只需一个非特征露点即可逐个清除平衡应力，允许内部负曲率孔。给出对测度的解析 Cauchy 唯一性证明。
 
 - [R2184](results/R2184-one-embedded-movie-with-an-exact-waist-band-two-exact-polar-disks-and-the-angular-metric-everywhere.md) 精确腰带与两精确极盘在同一嵌入上全时共存，角项全球精确，尚待两过渡环带的另外两项度量及曲率。
+
+- [R2381](results/R2381-exact-spectral-distance-for-a-physical-normal-displacement-and-two-nonnegative-asymptotic-loads.md) 给定法位移和一对非负渐近载荷时的谱距离有闭式表达，包含抛物退化的例外。
