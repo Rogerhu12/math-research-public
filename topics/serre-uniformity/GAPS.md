@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-automatic-isotropy-of-all-transverse-normalized-coordinate-differences**](results/R2119-automatic-isotropy-of-all-transverse-normalized-coordinate-differences.md) 已证明。任意好超奇异有理局部提升及二次扭，每层 ZP+E[p] 上全部坐标差比值与归一化判别式函数间的 p-Hilbert 符号自动平凡。由精确 θ 常数去平滑，在模 p² 提升上取得次数特征系，再由 CM 互反消去常数。
+
+单本原点带 p 挠偏移的局部互反条件整族消失，不能从这些符号推出非 CM 曲线的矛盾。尚未覆盖双高阶方向或更高阶配对。
+
 [**R2119-a-single-exceptional-prime-with-ramified-binary-sign-and-either-parity**](results/R2119-a-single-exceptional-prime-with-ramified-binary-sign-and-either-parity.md) 已证明。单个大异常素数 p 若在二挠符号 δ 中分歧，δ 或 δε 的导子剥去 p 后不超过 c√p 即迫使 j 整。包括任意二进导子和两种奇偶。关键是 p 处正则主系和尖系经同一二次行列式扭后的根数相反。
 
 导子界仍未覆盖所有实际四次缺陷。整点上要给出同一型的可见重叠和谱重数，并处理 p 在二挠符号未分歧的分支。
