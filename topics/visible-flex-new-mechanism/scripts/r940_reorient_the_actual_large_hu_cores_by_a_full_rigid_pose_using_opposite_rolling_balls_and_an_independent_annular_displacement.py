@@ -1,0 +1,162 @@
+"""Move the actual large Hu cores in all six rigid directions and bend the intervening annulus."""
+from pathlib import Path
+import json
+import sys
+
+import numpy as np
+from scipy.optimize import least_squares
+from scipy.spatial import cKDTree
+from scipy.spatial.transform import Rotation
+
+import r940_rebuild_the_two_hu_caps_with_a_moving_rigid_core_subject_to_the_true_opposite_label_chord_and_two_signed_poses as broad
+
+core,shared=broad.core,broad.shared
+
+
+def apply(z,r,m,radii,p):
+    W,W1,W2=[np.repeat(a,m) for a in broad.cutoff(r,*radii)]
+    B=4*W*(1-W);B1=4*(1-2*W)*W1;B2=4*((1-2*W)*W2-2*W1**2)
+    R=Rotation.from_rotvec(p[:3]).as_matrix()
+    D=z@(R-np.eye(3)).T;D[0]+=p[3:6];v=p[6:9]
+    yy=z+W[None,:,None]*D;yy[0]+=B[:,None]*v
+    yy[1]+=W1[:,None]*D[0]+B1[:,None]*v
+    yy[3]+=W2[:,None]*D[0]+2*W1[:,None]*D[1]+B2[:,None]*v
+    yy[4]+=W1[:,None]*D[2]
+    return yy
+
+
+def normalize(a):return a/np.maximum(np.linalg.norm(a,axis=-1,keepdims=True),1.e-14)
+
+
+def edges(x,xx,r):
+    n=len(x);u=normalize(np.cross(xx[1],xx[2]));h=shared.marks(x,x)[0][n:-32]
+    points=np.r_[x,-x,h,-h]
+    tree=cKDTree(points)
+    near=tree.query(x,k=11)[1][:,1:];anti=cKDTree(-x).query(x,k=6)[1]+n
+    hard=cKDTree(np.r_[h,-h]).query(x,k=3)[1]+2*n
+    rows=np.c_[near,anti,hard];i=np.repeat(np.arange(n),rows.shape[1]);j=rows.ravel()
+    # Nearest material neighbors do not necessarily contain the first contact
+    # of opposite normal balls. Include the two distinct center searches.
+    for sign in (-1.,1.):
+        points_outer=np.r_[x-sign*r*u,-x+sign*r*u]
+        jj=cKDTree(points_outer).query(x+sign*r*u,k=6)[1]
+        i=np.r_[i,np.repeat(np.arange(n),6)];j=np.r_[j,jj.ravel()]
+    return np.unique(np.c_[i,j][i!=j],axis=0),h
+
+
+def shapes(y,T0):
+    N=normalize(np.cross(y[1],y[2]));T=y[1:3].transpose(1,0,2)
+    G=T@T.swapaxes(1,2);W=T0
+    metric=np.linalg.eigvalsh(W@G@W.swapaxes(1,2))
+    # The direct determinant is also recorded. A tiny numerical guard is used
+    # only in the construction objective; independent prices use the old kernel.
+    det=np.maximum(np.linalg.det(G),1.e-20)
+    II=np.einsum('ipd,pd->pi',y[3:],N)
+    tr=(II[:,0]*G[:,1,1]-2*II[:,1]*G[:,0,1]+II[:,2]*G[:,0,0])/det
+    prod=(II[:,0]*II[:,2]-II[:,1]**2)/det;gap=np.sqrt(np.maximum(0.,.25*tr**2-prod))
+    return N,metric,np.c_[tr/2-gap,tr/2+gap]
+
+
+def selected(start,ref,z,r,m,radii,tube,flag,threshold):
+    y=apply(z,r,m,radii,start);x=y[0]
+    T=ref[1:3].transpose(1,0,2);T0=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(1,2)))
+    NN,eg,cur=shapes(y,T0);pair,h=edges(x,y,tube);i,j=pair.T
+    n=len(x);A=np.r_[ref[0],-ref[0],h,-h]
+    actual0=np.linalg.norm(A[i]-A[j],axis=1);kap=np.sqrt(1.000001/.999999)
+    lo=2*tube*np.sin(np.minimum(np.pi/2,actual0/(2*tube*kap)))
+    upper=actual0<2*tube
+    hi=np.full(len(pair),np.inf);hi[upper]=2*tube*kap*np.arcsin(actual0[upper]/(2*tube))
+    def lens(X,N):
+        B=np.r_[X,-X,h,-h];d=B[j]-B[i];ds=np.linalg.norm(d,axis=1);dot=np.einsum('pj,pj->p',d,N[i])
+        chord=(2*tube*abs(dot)-ds**2)/np.maximum(ds**2,.045**2)
+        signed=[]
+        masks=j<2*n
+        for sg in (1.,-1.):
+            N2=np.r_[N,-N];jj=j[masks]
+            gap=np.linalg.norm(d[masks]-sg*tube*(N2[jj]+N[i[masks]]),axis=1)
+            value=np.full(len(pair),-2.);value[masks]=1-gap/(2*tube);signed.append(value)
+        return np.stack([(lo-ds)/tube,(ds-hi)/tube,chord,*signed])
+    def top(v,num):
+        num=min(len(v),num);return np.argpartition(v,len(v)-num)[-num:]
+    loads=lens(x,NN);ix=np.unique(np.concatenate([top(row,62) for row in loads]))
+    ig=top(np.max(abs(eg-1),axis=1),44);ik=top(np.max(abs(cur),axis=1),64)
+    feat=np.unique(np.r_[i[ix],j[ix][j[ix]<n],ig,ik,np.arange(0,n,max(1,n//125))])
+    ax,ay=shared.marks(ref[0,feat],x[feat])
+    weights=[shared.make_weights(ax,ay,sign,25) for sign in (1,-1)]
+    i,j,lo,hi=i[ix],j[ix],lo[ix],hi[ix];pair=pair[ix]
+    def residual(param):
+        yy=apply(z,r,m,radii,param);u,ev,cv=shapes(yy,T0);l=lens(yy[0],u)
+        pos=np.maximum(l,0.);mag=np.maximum(np.abs(ev[ig]-1)-.27,0.)
+        f=np.maximum(tube*np.abs(cv[ik])-.95,0.)
+        dx,dy=shared.marks(ref[0,feat],yy[0,feat])
+        mass=np.array([shared.signed_rms(dx,dy,sign,w) for sign,w in zip((1,-1),weights)])
+        # Distinct penalties on the actual two-sided rolling balls, chord layers
+        # and complete Gram. No arbitrary scale or separate per-foot pose.
+        return np.r_[.39*mag.ravel(),.73*f.ravel(),2.3*pos[:2].ravel(),
+                     .74*pos[2].ravel(),1.35*pos[3:].ravel(),
+                     18*np.maximum(0.,threshold-mass),.045*param[:6],.15*param[6:]]
+    return residual
+
+
+def run(c,parent,make,geometry,saved):
+    actual,orb,disks,_=core.restore(c,parent,make)
+    raw=json.loads(next(parent.rglob('changed-hu-caps-from-the-opposite-label-chord-and-moving-entire-core.json')).read_text())
+    prev={v['choice']:v['sections'] for v in raw['independent'] if v['sections'] and v['sections'][-1]['t']==1}
+    if prev[3][-1]['true_opposite_chord']<.55 or max(s['opposite'] for s in prev[1])<5:
+        raise ArithmeticError('the actual repaired chord and the large-colliding rigid core are both required')
+    path=c['out']/'full-rigid-hu-core-and-independent-annular-displacement-after-the-two-real-opposite-feet.json'
+    tube=c['tube'];flag=c['flag'];S=int(abs(orb[0]))
+    witness=raw['witness'];branches=(3,1)
+    knots=np.array([0.,.25,.5,.75,1.]);result=dict(parent_choices=list(branches),knots=knots.tolist(),fits=[],independent=[])
+    def radius_grid(k):
+        joins=np.asarray([raw['choices'][j]['radii'] for j in branches]).ravel()
+        return np.unique(np.r_[np.linspace(.012,1.056,k),witness['radii'],joins])
+    def frame(data,choice,r,m,t):
+        z,ref=data;return broad.transport(z,ref,r,m,t,choice)
+    for j in branches:
+        choice=raw['choices'][j];rad=choice['radii'];p=np.zeros((len(knots),9));report=[]
+        for k in (4,3,2,1):
+            t=knots[k]
+            if k<4:p[k]=t/knots[k+1]*p[k+1]
+            first=p[k].copy()
+            for rcount,m in ((18,28),(26,39),(33,48)):
+                r=radius_grid(rcount);ref=actual(r,m,119,0.);z=frame((actual(r,m,119,t),ref),choice,r,m,t)
+                f=selected(p[k],ref,z,r,m,rad,tube,flag,.817*t*t*(3-2*t))
+                lo=np.r_[[-1.05]*3,[-.55]*3,[-.22]*3];hi=-lo
+                sol=least_squares(f,p[k],bounds=(lo,hi),max_nfev=14,x_scale=np.r_[[.43]*3,[.21]*3,[.085]*3],ftol=2.e-6,xtol=2.e-6)
+                report.append(dict(t=float(t),samples=[len(r),m],old=float(f(p[k])@f(p[k])),new=float(sol.fun@sol.fun)))
+                p[k]=sol.x
+            print('TRUE SIX-PARAMETER CORE AND THE THREE ANNULUS VARIABLES',j,t,first.tolist(),p[k].tolist(),flush=True)
+        result['fits'].append(dict(choice=j,coefficients=p.tolist(),steps=report));core.reg.save(path,result)
+    def clock(t,values):
+        k=np.clip(np.searchsorted(knots,t)-1,0,len(knots)-2);u=(t-knots[k])/(knots[k+1]-knots[k])
+        return (1-u)*values[k]+u*values[k+1]
+    for j in branches:
+        for gain in (0.,.35,.70,1.):
+            result['independent'].append(dict(choice=j,gain=gain,sections=[]))
+    m=192;r=np.unique(np.r_[radius_grid(81),np.array(c['Plate'].SPANS).ravel(),saved,core.reg.rad])
+    r=r[(r>.001)&(r<1.0599)];ref=actual(r,m,179,0.)
+    for t in np.unique(np.r_[np.linspace(0,1,17),knots]):
+        z=ref if not t else actual(r,m,179,float(t))
+        for out in result['independent']:
+            j=out['choice'];choice=raw['choices'][j];p=np.array(result['fits'][branches.index(j)]['coefficients'])
+            base=frame((z,ref),choice,r,m,t);y=apply(base,r,m,choice['radii'],out['gain']*clock(t,p))
+            row=core.plane.parent_law.ang.aligned.inspect(y,ref,r,m,flag,tube,t==1)
+            row['t']=float(t);idx=[int(core.avg.true_indices(r,np.array([v]))[0])*m+int(round(f*m))%m for v,f in zip(witness['radii'],witness['fractions'])]
+            row['original_forced_opposite_chord']=float(np.linalg.norm(y[0,idx].sum(axis=0)))
+            pick=np.arange(0,len(y[0]),max(1,len(y[0])//1200));ax,ay=shared.marks(ref[0,pick],y[0,pick])
+            row['signed_lower']=[shared.signed_rms(ax,ay,sg,shared.make_weights(ax,ay,sg,30)) for sg in (1,-1)]
+            out['sections'].append(row)
+        core.reg.save(path,result)
+    for out in result['independent']:
+        a=out['sections'];print('INDEPENDENT WHOLE HU FULL RIGID CORE AND ANNULUS',out['choice'],out['gain'],
+              core.plane.parent_law.peaks(a),a[-1]['original_forced_opposite_chord'],
+              max(min(v['signed_lower']) for v in a),'INITIAL',core.plane.parent_law.peaks(a[:1]),flush=True)
+
+
+if __name__=='__main__':
+    folder=Path(sys.argv[-1])
+    def start(c):
+        c['capture_complete_material_jets']=True
+        return core.plane.parent_law.ang.aligned.disks.actual.run(c,folder,continuation=run)
+    core.plane.parent_law.ang.aligned.disks.actual.world.main(sys.argv[1:-1],experiment=start)
