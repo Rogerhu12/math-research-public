@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6838df1c933c10b34982de8bffd142e9d17d1284
+最近读过的提交：6bb8379173f083074d209d831558a0c678a2155d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2342、R2352 须界真类群跳跃。R2349、R2353 约束原公分子全部外�
 
 ## 新增数学结论
 
-### R2342：A single residual unramified detector for every nonzero usual primary and the exact wild class-group cost of delaying it
-
-对完整有限 Selmer，转移模旧点长度至少 $\ell(\Sha[p^k])-k$。任一非零通常主部可用一个未分歧的 $p$ 次标记检出。若在指定 $F_m$ 仍未检出，$s=\dim\Sha[p]>0$ 迫使至少 $s-1$ 个 Jordan 块长于 $p^{m-1}$，给 $d_{m+1}\ge1+s+(s-1)p^{m-1}$ 及 $m\ge2$ 时 $d_m-d_{m-1}\ge(s-1)(p-1)p^{m-2}$。[完整证明](results/R2342-a-single-residual-unramified-detector-for-every-nonzero-usual-primary-and-the-exact-wild-class-group-cost-of-delaying-it.md)。
-
 ### R2343：Extreme rational quotients in more than a subpower fraction of the genuine first-layer directions at almost every moving study prime
 
 两型密度一的移动 $p$ 在真主权 $n=k e_p$、$p\nmid k$、$k\le p^{3+\varepsilon}$ 上，真比两端任意对数幂极值各占 $>p^{1-\eta}$ 个乘子余类，允许三个同时粗数条件。一导非单位时小值的外分母须超过 $p^2\log^A p$。[完整证明](results/R2343-extreme-rational-quotients-in-more-than-a-subpower-fraction-of-the-genuine-first-layer-directions-at-almost-every-moving-study-prime.md)。
+
+### R2344：Unbounded global period removes every finite Selmer error from the one-place torsor density
+
+固定局部周期而放宽全局周期至 $p^{e+c}$，精确障碍改为 $p^c\Sha[p^{e+c}]$，不限时只剩可除部。局部群有唯一长方向或指定本原方向时相对密度恰 $p^{-es}$，$s$ 为通常余秩，单方向首层阈值 $p^{-2}$。[完整证明](results/R2344-unbounded-global-period-removes-every-finite-selmer-error-from-the-one-place-torsor-density.md)。
