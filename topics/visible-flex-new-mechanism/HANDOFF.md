@@ -32,7 +32,7 @@
 
 [定宽末态和三弧校准](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md)：十八次实球沿y镜插.00003，全时全材<610.001 ppm、初径<2.988301、全管≥.2988315，末时材料幅>.3002091D₀、去标>1.1052 ppm D₀。另件三弧118段母全时管≥.298750，沿y插.000349后同末时去标>12.7258 ppm D₀，静靶<1622.160 ppm。四腰标在单段三次上强制误差>2.44 ppm。
 
-[全物两矩](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md)：JT54两完整面积严分，任何配准或静靶误差>9.09648606 ppm。T18面积价约16.06 ppm；单镜半宽10⁻⁶、逐时正相似后面积精确恒定，同末体积差>4.49×10⁻⁶，整时法管待核。双镜交换可联解两矩。
+[全物两矩](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md)：原JT54、T18的两整盘分别排任配准误差≤9.09648606、14.5671159377 ppm。T18单镜半宽10⁻⁶逐时归一后，全时精确等面积，初径<2.988243、整管>.2988265、末材>.3002148D₀、无标>1.86×10⁻⁷。固定靶<1220.002 ppm。
 
 [绝对焦饱和](results/R940-a-closed-sphere-with-one-curvature-saturated-in-absolute-value-almost-everywhere-is-round-under-differentiable-gaussian-curvature.md)的C²闭球若K可微必为圆球；[三镜C¹,¹反例](results/R940-a-three-mirror-sphere-with-dense-changes-of-meridian-curvature-has-a-complete-normal-tube-and-no-smooth-patch.md)可有整管和a.e.饱和且无任何C²开片。正则性与饱和须在同一峰上获得。精确逐材面积、三足定价、三镜图及实算见[全局清单](GAPS.md)。
 
