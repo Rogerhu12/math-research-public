@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：11b102c559b1f39fa489bce0db82eb0e5ec307b2。
+最近读过 README 的提交：b14489d159e70c2630fec86cd9707aa73ba8a4b4。
 
 ## 近期已证明
+
+- [**R2119-protecting-the-leading-graph-from-every-lower-hecke-degree-at-three**](results/R2119-protecting-the-leading-graph-from-every-lower-hecke-degree-at-three.md) 已证明。任意固定的二处不分裂虚二次域 K≠Q(√−3) 中，三处的两边导子多项式可直接放入全类群分离引理。选三进范数赋值恰为最高次数的图，所有低次项均因三处局部整性而不能重合。覆盖三处分裂、惰性和分歧，并容许水平理想造成的额外平移。
 
 - [**R2119-three-fixed-hecke-indices-separate-the-whole-ideal-class-sum**](results/R2119-three-fixed-hecke-indices-separate-the-whole-ideal-class-sum.md) 已证明。对任意固定的虚二次域 K≠Q(√−3)、二处不分裂，在 Hurwitz 序预选三个奇 Hecke 指数。角核大小 O_K(log²p) 时，至少一项经全类群加权后在模三中仍有线性多个不相消的矩阵位置。若三个都失败，则三个有互不相交分裂支撑的独立元素模 p 落入同一个小群，短乘法关系与高度矛盾。含二分歧、二理想类与高斯单位修正。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-removing-the-entire-dyadic-reducible-exception-by-a-radial-difference**](results/R2119-removing-the-entire-dyadic-reducible-exception-by-a-radial-difference.md) 已证明。二处分歧四型在每个充分大惰性 p 上均必须击中 p² exp(−C log₂p log₃p) 个不可约剩余系统对应的复线。故要么有一个在任意可解域条件下相对密度 ≤exp(−p^ε) 的奇异因子，要么有 ≥p^{1−2ε} 个不同奇异因子。用径向差分消去全部可能可约的标号，孤立图项的范数比只能成正负一比例，故秩下界保留。
 
-- [**R2119-a-nearly-linear-number-of-distinct-singular-primes-or-one-exponential-tail-prime**](results/R2119-a-nearly-linear-number-of-distinct-singular-primes-or-one-exponential-tail-prime.md) 已证明。在每个充分大的惰性层，K=Q(√−3) 的两种实际配对若去 6p 全为三次局部因子，则导子或含小阶剩余类 q^{2a}=1（模 p，a≤exp((log₂p)²)），或含一个相对密度 ≤exp(−p^ε) 的奇异素数，或至少有 p^{1−2ε} 个不同的奇异素因子。相对密度对任意可解域条件成立。二处分歧型在除 X^{o(1)} 个层外可删首项。
-
 ## 当前缺口和工作文件
 
-尚须把全部类群的权与三幂反演、主系列抽样及实际有理点比较对接，并处理二处分裂和变化的域。
+需将全类群的真实角相位在三处和各额外导子上同时反演，确保所用的初始矩阵确实来自同一个有理点支撑。
 
-将三算子引理应用于二挠符号及二挠三次方向的原始标记，把异常层的一致重数传到任意固定二处不分裂域。
+完成任意固定二处不分裂域上的有理点比较，核对故障乘法和非紧局部传送，给出相应的不等式。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
