@@ -2,5 +2,6 @@
   "session": "Astra-new-mechanism-4fe8b2c7-20261202",
   "operation": "Continue the physical disk family at fixed initial area density. Solve the full pullback in two directions with an all-time tube and independent fine grids.",
   "every_seconds": 1200,
-  "finite_run_minutes": 320
+  "finite_run_minutes": 320,
+  "continuation": "Continue the physical disk family with a fixed full tensor, simultaneous whole-time tube correction and both marked witnesses. Carry the new diagonal symmetry and corrected degree-eighteen position family into the whole-domain tests."
 }
