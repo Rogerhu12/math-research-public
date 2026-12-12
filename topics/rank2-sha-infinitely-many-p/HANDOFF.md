@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2649：The joint Katz moment law in mixed characteristic and exact recovery of all integral Pfaffian ideals
-
-普通 $p\equiv1\bmod360$，在全部 $\mathbf Z_p[[T]]/(p^h,T^b)$ 上，重叠偶子集的真 Katz 混合一阶矩理想按逐次密度等于同一原野轴矩阵配均匀交替增广的各主行列式理想。由所有精度可实现的平方理想直接恢复原野轴整环上每阶 Pfaffian 理想，不取根基或整闭包。[完整证明](results/R2649-the-joint-katz-moment-law-in-mixed-characteristic-and-exact-recovery-of-all-integral-pfaffian-ideals.md)。
-
 ### R2650：An exact rank-two Fermat cubic has five vanishing sextic translates at the study prime
 
 同一条固定 Fermat 曲线有理秩恰二，与三同源伴侣的通常 $3$ 主部均零。正上密度的 $p$ 同时有五个非平凡原生六次移位整个 $K$ 上研究主 Selmer 零。两纯三次移位的通常 $3$ 主部为 $(\mathbf Z/3)^2$，另三个混合移位全 $\mathrm{Sel}_3$ 零。无穷多参数中任取有限条有共同正上密度集。[完整证明](results/R2650-an-exact-rank-two-fermat-cubic-has-five-vanishing-sextic-translates-at-the-study-prime.md)。
+
+### R2651：Strictly positive rational spectral sums recover the valuation of the actual unshifted ordinary derivative at every precision
+
+所有大普通 $p$，实际 Robert 中心比除以正谱差后逐层取和 $L_i\in\mathbf Z_{(p)}$，$v_p(L_i)\ge i-1$，$i\ge2$ 严格正。以最小正整数替换 R2669 的三次根权，得严格递增正有理 $P_{p,n}\equiv-H(0)\bmod p^n$，$v_pH(0)=2v_p U'_p(0)$。参考范数积一次幂可清分母，无权三次矩另给六倍赋值。[完整证明](results/R2651-strictly-positive-rational-spectral-sums-recover-the-valuation-of-the-actual-unshifted-ordinary-derivative-at-every-precision.md)。
