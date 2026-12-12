@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：c6e54e7d30d22f1ef4ddb60b7ce86297b02633a0
+最近读过的提交：78629b2ae653ce46a91d075fc359ba66e41f3405
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,10 @@
 
 ## 新增数学结论
 
-### R2194：One projective slope for both reduction types and simultaneous linear precision at a fixed step
-
-同一有理 Hermite 比率的两权差商在惰性与普通处都读原一导。普通参考质量赋值为 $0$ 或 $1$，无需二项除数的折叠行只需总重 $O(mW)$，19 行列式精确阶保持。固定步长 $W$ 后平移 $s$ 个正权作整数外推，单个非零有理数在各处同时达 $s v_p(W)+v_p((a+s)!/a!)$ 位，最大权仅 $2sW$。[完整证明](results/R2194-one-projective-slope-for-both-reduction-types-and-simultaneous-linear-precision-at-a-fixed-step.md)。
-
 ### R2196：A uniform exponent bound for visibility in all geometric powers by short integral averages
 
 任意几何上同源于 $E_{225}^g$ 的有理阿贝尔簇和任意嵌入，在两型大素数处使阶 $p^m$ 原类消失都必须满足 $m\ll D^2\log(2D)$，$D=1+\lfloor\log_p g\rfloor$。以有限群的短整平均及两个 CM 槽的整投影构造真回缩。几何同态上的 Sylow 群若阿贝尔，界为 $O(D\log(2D))$，若循环则为 $O(D)$。[完整证明](results/R2196-a-uniform-exponent-bound-for-visibility-in-all-geometric-powers-by-short-integral-averages.md)。
+
+### R2195：Visibility of the original CM curve in variable abelian varieties and its sharp prime-degree threshold
+
+大分裂 $p$，任意有理椭圆积的全部原 $p$ 主可见核为零。几何 $E_{225}^g$ 且 $g\le p-1$ 时核被 $p$ 杀，所有此类可见 $p$ 挠总共至多一线。反槽驯扭号负，真秩一。余秩正时除至多一线外每个非零阶 $p$ 类的最小几何幂可见维数精确为 $p$。[完整证明](results/R2195-visibility-of-the-original-cm-curve-in-variable-abelian-varieties-and-its-sharp-prime-degree-threshold.md)。

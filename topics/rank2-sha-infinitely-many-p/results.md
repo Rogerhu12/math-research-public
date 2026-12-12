@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2195（Visibility of the original CM curve in variable abelian varieties and its sharp prime-degree threshold）**。大分裂 $p$，任意有理椭圆积的全部原 $p$ 主可见核为零。几何 $E_{225}^g$ 且 $g\le p-1$ 时核被 $p$ 杀，所有此类可见 $p$ 挠总共至多一线。反槽驯扭号负，真秩一。余秩正时除至多一线外每个非零阶 $p$ 类的最小几何幂可见维数精确为 $p$。[完整证明](results/R2195-visibility-of-the-original-cm-curve-in-variable-abelian-varieties-and-its-sharp-prime-degree-threshold.md)。
+
 - **R2196（A uniform exponent bound for visibility in all geometric powers by short integral averages）**。任意几何上同源于 $E_{225}^g$ 的有理阿贝尔簇和任意嵌入，在两型大素数处使阶 $p^m$ 原类消失都必须满足 $m\ll D^2\log(2D)$，$D=1+\lfloor\log_p g\rfloor$。以有限群的短整平均及两个 CM 槽的整投影构造真回缩。几何同态上的 Sylow 群若阿贝尔，界为 $O(D\log(2D))$，若循环则为 $O(D)$。[完整证明](results/R2196-a-uniform-exponent-bound-for-visibility-in-all-geometric-powers-by-short-integral-averages.md)。
 
 - **R2194（One projective slope for both reduction types and simultaneous linear precision at a fixed step）**。同一有理 Hermite 比率的两权差商在惰性与普通处都读原一导。普通参考质量赋值为 $0$ 或 $1$，无需二项除数的折叠行只需总重 $O(mW)$，19 行列式精确阶保持。固定步长 $W$ 后平移 $s$ 个正权作整数外推，单个非零有理数在各处同时达 $s v_p(W)+v_p((a+s)!/a!)$ 位，最大权仅 $2sW$。[完整证明](results/R2194-one-projective-slope-for-both-reduction-types-and-simultaneous-linear-precision-at-a-fixed-step.md)。
