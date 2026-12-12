@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：d2cff7ab829381f588102f4ef6e8dc61e5ab579b。
+最近已读公开根与本题 README 的提交：2a5095779d5d958ee31f0043bc2db5c33e84ee1c。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -38,7 +38,7 @@
 
 [十七实姿](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#seventeen-whole-maps-after-the-waist-repair) 末组独谱.00063999、焦.98781。姿间直弦.01715、三次.01181且焦1.177。接全域检。配额已恢复。
 
-[十九控的84整弦](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#physical-chords-after-the-turn-and-scale-fit) 95340点复算峰.00145808，中控.00146425、焦.98827。核全域。
+[冻结g的整时实改](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#a-frozen-central-metric-and-nested-corrections-on-every-time-of-the-nineteen-control-motion) 289时独谱.001337→.001888→.002491、焦1.191；保腰标不足。已另作84弦时检，回母解约束峰。
 
 ## B global　完整闭球的材料与补面
 

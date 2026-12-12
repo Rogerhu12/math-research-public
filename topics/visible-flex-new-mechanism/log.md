@@ -387,3 +387,5 @@
 - 2026-12-12 07:13:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 [实物椭球角逆](results/R940-an-ellipsoidal-level-replaces-the-failed-star-coordinate-on-all-the-real-cylindrical-disk-families.md) 五姿、十七姿及66整弦同取小κ，沿TX角图全局唯一、局部可逆且保管。余把各姿共形类和标量同时拉齐。 共享实盘工作流改用上批十六段三次场和加强的二阶步长控制。
 
 - 2026-12-12 07:17:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 [66整弦同共形类](results/R940-one-common-conformal-class-on-the-entire-66-chord-motion-and-the-optimal-scalar-window.md) 单Poisson重标保t*=8639/8640双签与管。首弦一腰弧迫>21 ppm，已作前33隙长度线性化。余全域时差与实物精化。
+
+- 2026-12-12 07:18:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[冻结g的整时实改](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#a-frozen-central-metric-and-nested-corrections-on-every-time-of-the-nineteen-control-motion) 289时独谱.001337→.001888→.002491、焦1.191；保腰标不足。已另作84弦时检，回母解约束峰。
