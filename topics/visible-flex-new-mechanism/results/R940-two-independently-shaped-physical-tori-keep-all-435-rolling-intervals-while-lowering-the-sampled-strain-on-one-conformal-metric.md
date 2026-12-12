@@ -16,3 +16,18 @@ Reproduction uses the [all-knot physical clock](../scripts/r940_change_the_patch
 ## Scaling the earlier Fourier body without losing its exact difference representation
 
 On the preceding Fourier body, the already selected positive world scale \(1048543/1048576\) gives initial diameter cap \(271252222181517/104857600000000\), and restores the existing frozen target curvature bounds. Two exact rational material directions followed by outward exponential arithmetic give signed errors larger than .31972493104922 and .31875688221077. The unscaled terminal unmarked displacement is larger than .18920034470700 and scales by the same positive factor. Native run 48979589810 stopped before the full metric cover at a binary representability guard. Its endpoint and two directed ray outputs are preserved in artifact 16619891860, SHA-256 ba19ad35c8da0923214a3b6f1f33410ae43554c8829afa705ef6d41606c8ccc1. The [corrected construction](../scripts/r940_retain_the_directed_fourier_rayleigh_witnesses_and_move_the_exact_common_similarity_into_the_frozen_metric_interval.py) evaluates the original dyadic Cartesian grids, rechecks those same two witnesses and compares their Gram to \(g/(1048543/1048576)^2\) using an outward scalar interval. This keeps the exact physical body and target for the pending whole-metric test.
+
+Independent review matched the two parent array identities, all 435 distinct new focal rows, all 435 distinct new two-foot rows, the selected integer world and its frozen reference. The reported .31825464388750 is the finite-grid value.
+
+## A whole-domain comparison using the difference of two physical coframes
+
+Let \(E_X\) denote the supremum of the relative material strain of a motion \(X\) on a fixed positive metric \(g\). Let \(L\le E_X\) come from any directed material witness. To prove \(E_Y\le E_X-\eta\) for \(0<\eta<L\), put \(e=L-\eta\). For each material point, physical time and sign \(s\in\{-1,1\}\), it suffices to prove
+\[
+(1-\theta)\big[e g-s(G_Y-g)\big]
++\theta\big[-\eta g-s(G_Y-G_X)\big]\succeq0
+\]
+for some \(0\le\theta\le1\). Each unit material direction then has new signed strain at most the maximum of \(e\) and its own old signed strain minus \(\eta\). Both are at most \(E_X-\eta\).
+
+At an individual point and time the matrix criterion is equivalent to that directional maximum test. In an orthonormal material basis, evaluating the two quadratic residuals on \((\cos t,\sin t)\) traces an ellipse, segment or point. The directional test says the ellipse avoids the open negative quadrant. If the convex hull met that quadrant, the ray in the direction \((-1,-1)\) from the intersection would meet the boundary within the quadrant. Convex separation therefore gives one nonnegative pair of weights, with positive sum, for all directions. A cellwise certificate may use different weights for the two signs.
+
+The actual physical difference satisfies \(G_Y-G_X=\operatorname{sym}[(dY-dX)(dY+dX)^T]\) in row-coframe convention. The verifier forms the differences of integer control arrays before bounding derivatives and checks positive definiteness by outward interval diagonal and determinant bounds. For the specific scaled new body it adds \((\alpha^2-1)G_Y\) to the unscaled difference. Floating midpoint arithmetic only proposes weights. The [material comparison](../scripts/r940_compare_every_signed_material_strain_of_the_two_new_rolling_tori_through_the_exact_difference_of_their_cartesian_frames.py) uses the accepted rows above and certifies the sampled witness locations by rational cardinal derivatives and an outward exponential factor before starting the continuous cover.
