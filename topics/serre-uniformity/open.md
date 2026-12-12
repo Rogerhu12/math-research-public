@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-full-rank-on-inert-hecke-rows-for-each-actual-cubic-rankin-type**](results/R2119-full-rank-on-inert-hecke-rows-for-each-actual-cubic-rankin-type.md) 已证明。在裸三次与二号补位两种正根数情形，去小处支撑 C≤p^{1/2−δ} 时，每一个容许的 p 主系都至少有 ≫p^{1/4−ε}/√C 个非零四次中心值系统，即使合并 χ₋₃ 扭对。其惰性素特征值向量张成全部选定坐标。
+
+裸三次支已有更强的跨型高度估计。本界新在每一个型的满行秩和二号补位支，仍需处理小支撑范围以外或全局负号的原点。 在补位支使用有界 Artin 对应，合并整数点的真实深度、二次分歧与新高度上界。
+
 [**R2119-the-binary-sign-switch-for-the-wild-ternary-moment-over-varying-cartan-fields**](results/R2119-the-binary-sign-switch-for-the-wild-ternary-moment-over-varying-cartan-fields.md) 已证明。真实 J 在三处不为立方、二处赋值非三倍、二挠符号 δ 在二未歧时，令 x=δ 或 δε_K。若去 6p 后三次号与 x 的分歧并集支撑 C_x≤p^{1/2−η}，则 J 整，且只能 x=δε_K。允许任意大原 Cartan 判别式及 p 处的二次分歧。
 
 补位需要真实二处三次惯性与二号未歧，且 C_x 可以增长。裸三次旧高度在其范围内更强，本支须利用同型多重非零。 以两个惰性素数的乘积作频率，给补位后的每个主系同时提供许多非零复系统，再转为原点高度。
