@@ -32,13 +32,6 @@ jobs:
           path: ${{ runner.temp }}/data
       - uses: actions/download-artifact@v4
         with:
-          pattern: spatial-fourth-195-*
-          run-id: 48881638158
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/data/rootgeom
-      - uses: actions/download-artifact@v4
-        with:
           artifact-ids: 16571119148
           run-id: 48881650974
           github-token: ${{ github.token }}
@@ -47,7 +40,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Bound the material linear normalizations at all three registered contact systems
+      - name: Certify real image modifications at the three exact plane systems
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
@@ -91,37 +84,43 @@ jobs:
               assert change.rad()<arb('1e-22') and dev.rad()<arb('1e-22')
               print('FRAME_AT',t,x,q,u,v,sign,str(lo),str(hi),str(change),flush=True)
               return [x,q,str(lo),str(hi),str(change),float(change.upper())+1e-22]
+          def position(t,p,sets):
+              import inspect
+              if not hasattr(E,'pos_old'):
+                  funcs=[('jet_old','total+=ex(u)*d*ang+ex(v)*p*der','total+=p*ang'),('jet_series','y+=ex(u)*(2/X)*dot(c,D)*a+ex(v)*dot(c,T)*b','y+=dot(c,T)*a')]
+                  for fn,before,after in funcs:
+                      src=inspect.getsource(getattr(E,fn));assert src.count(before)==1
+                      exec(src.replace('def '+fn,'def '+fn.replace('jet_','pos_')).replace(before,after),vars(E))
+              x,q=p
+              old=E.pos_old(t,x,q,0.,0.)
+              return [sum(v) for v in zip(old,*[E.pos_series(w,x,q,0.,0.) for w in sets[:3]])]
           def main():
               ctx.prec=320
               doc=json.loads(Path('witness/convex-hull-witness.json').read_text())
-              ts=[0.]+[c['time'] for c in doc]
-              cfg,bases,zs=P.model();exact=E.exact_coefficients(ts,cfg,bases,zs)
-              rows=[];radius=1.
-              for i,case in enumerate(doc,1):
-                  contacts=case['contacts']
-                  labels=sorted(set(tuple(c[:2]) for c in contacts));assert len(labels)>0
-                  loc=[label(ts[i],p,exact[i],exact[0]) for p in contacts]
-                  rows.append(dict(time=ts[i],labels=loc))
-                  # The whole restored sphere has a signed shoulder meridian across the equator and periodic longitude.
-                  for x,q in labels:
-                      assert 0.<=x<=S.X
-                      if x<S.X:radius=min(radius,(S.X-x)/12.)
-                      if x>0:radius=min(radius,x/12.)
-                      for y,h in labels:
-                          if (x,q)!=(y,h):radius=min(radius,max(abs(x-y),abs(q-h))/12.)
-                      for y,h in [(0.,0.),(0.,3.141592653589793)]:
-                          if (x,q)!=(y,h):radius=min(radius,max(abs(x-y),abs(q-h))/12.)
-              old=[r for p in Path('rootgeom').glob('fourthreach*.json') for r in json.loads(p.read_text())['roots']]
-              assert len(old)==20736
-              K=max(row[13] for row in old if row[0]==0)*(1+2e-12)+1e-10
-              radius=min(radius,1./(40000*(1+K)));r=1.
-              while r>radius:r/=2.
-              allr=[u for a in rows for u in a['labels']]
-              print('PATCH_RADII',S.X,K,r,all(v[0]<S.X for v in allr),flush=True)
-              m=max(v[-1] for v in allr)
-              print('REG_CONTACTS',len(doc),len(allr),m,(.869+5.e6*m*(1+.869e-6))*(1+1e-11)+1e-10,flush=True)
-              p=Path('exact-register.json');p.write_text(json.dumps(dict(records=rows,K=K,radius=r),allow_nan=False))
-              print('REG_SHA',hashlib.sha256(p.read_bytes()).hexdigest())
+              ts=[0.]+[c['time'] for c in doc];cfg,bases,zs=P.model();sets=E.exact_coefficients(ts,cfg,bases,zs)
+              out=[]
+              for it,c in enumerate(doc,1):
+                  t=c['time'];lab=sorted(set(tuple(p[:2]) for p in c['contacts']))
+                  pp=[position(t,p,sets[it]) for p in lab]
+                  rr=[label(t,p,sets[it],sets[0]) for p in c['contacts']]
+                  m=arb(1)
+                  while m/2>max(r[-1] for r in rr):m/=2
+                  sep=arb(1)
+                  for k,p in enumerate(pp):
+                      for q in pp[k+1:]:
+                          z=[a-b for a,b in zip(p,q)];d=E.dot(z,z).sqrt()
+                          assert d>0
+                          if d<sep:sep=d
+                  rho=arb(1)/32
+                  while not 3*rho<sep:rho/=2
+                  b=17*m/rho;L=2*m;Emax=arb('1.01')*m*rho;r=arb('.3308')
+                  reach=r*(1-L)**2/(1+L+r*b)
+                  eta=((1+arb('.869e-6'))*(1+L)**2-1)*int(1e6)
+                  rec=dict(time=t,unique=lab,earliest_gap=str(sep),stage_bound=str(m),radius=str(rho),displacement=str(Emax),L=str(L),H=str(b),tube=str(reach),metric_ppm=str(eta),positions=[[str(x) for x in p] for p in pp])
+                  out.append(rec)
+                  print('PHYSICAL_PATCH',t,len(lab),str(sep),str(m),str(rho),str(Emax),str(b),str(reach),str(eta),flush=True)
+              p=Path('physical-register.json');p.write_text(json.dumps(out,allow_nan=False))
+              print('PHYSICAL_PATCH_SHA',hashlib.sha256(p.read_bytes()).hexdigest())
           if __name__=='__main__':main()
           REGISTER
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
@@ -129,5 +128,5 @@ jobs:
           python -u register.py
       - uses: actions/upload-artifact@v4
         with:
-          name: exact-full-contact-planes
-          path: ${{ runner.temp }}/data/exact-register.json
+          name: physical-full-contact-planes
+          path: ${{ runner.temp }}/data/physical-register.json
