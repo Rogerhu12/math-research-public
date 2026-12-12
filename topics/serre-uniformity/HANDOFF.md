@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：26150bfc41c8b01822243f1300fb5c561f6d92de。
+最近读过 README 的提交：4472af20b610bc4d669e4d083c1c9aaa67830e98。
 
 ## 近期已证明
+
+- [**R2119-near-linear-mixed-conductor-and-the-entire-rational-height-in-the-wild-switch**](results/R2119-near-linear-mixed-conductor-and-the-entire-rational-height-in-the-wild-switch.md) 已证明。在三处非立方、二处非三倍赋值、二号未分歧分支，即使真实 Cartan 判别式任大，只要三次号与 δε_K 的去 6p 联合支撑 C≤p^{1−δ}，全有理高度满足 h(J)≪p^{4/3+ε}C^{2/3}。C≤p^{3/4−δ} 时必整，密度一素数上整个前窗必整。
 
 - [**R2119-the-wild-ternary-hurwitz-moment-with-every-small-local-p-angle**](results/R2119-the-wild-ternary-hurwitz-moment-with-every-small-local-p-angle.md) 已证明。在 Q(√−3) 的三处野环类角色被六杀、去 6p 导子 C≤p^{1−δ} 时，二处根据真实单位角取 Steinberg 或符号。每个阶 p−1 或 (p−1)/2 的主系均有 ≫p^{−ε}(p/C)^{2/3} 个非零系统。p 单位角可以平凡或二次，靠二处固定剩余嵌入排除反向轴。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-short-correspondences-for-a-bounded-artin-component-and-the-original-ternary-height**](results/R2119-short-correspondences-for-a-bounded-artin-component-and-the-original-ternary-height.md) 已证明。短整 Hecke 对应的高度界可用于任意有界阶的实际 Artin 商。在原三挠非平凡划分商上，若此前的 C≤p^{1/6−δ}、J 在三处局部立方且 p 处赋值非三倍，则 h(J)≪_ε p^{2+ε}。不限制 Cartan 域。
 
-- [**R2119-integrality-from-the-actual-ternary-artin-quotient**](results/R2119-integrality-from-the-actual-ternary-artin-quotient.md) 已证明。若大异常 p≡2 mod3，v_p(J) 非三倍、J 在三处为立方，且三与 p 外非三倍赋值支撑之积 C≤p^{1/6−δ}，则 J 整。没有对原 Cartan 二次域的任何大小限制。
-
 ## 当前缺口和工作文件
 
-高阶主系都有秩零，有限处仍须在同一尖上命中，特别是只有一种允许奇偶时。复处与平方根支撑之内已有成功型。
+三处野分支已从平方根推进到近线性实际支撑，但 C 可任大。还要处理二处不匹配或无辅助导子上界时的原像。
 
-用单奇偶的剩余支撑与逐轴坏型计数把补位整性范围扩大，并核实三处野导子的真实指数。
+把原三挠与二挠的三次角色按真实共同域分开，并继续核算无外部小导子假设的局部全精度符号。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。各素数塔在阿贝尔闭包上已完全分离，指数已归为实际非裂深度乘积的欧拉函数公式。须排除该乘积无界，尤其是单个大素数的情形。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本次断线期间的五项结论已逐项远程快进提交，现已恢复部分克隆并同步。

@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-near-linear-mixed-conductor-and-the-entire-rational-height-in-the-wild-switch**](results/R2119-near-linear-mixed-conductor-and-the-entire-rational-height-in-the-wild-switch.md) 已证明。在三处非立方、二处非三倍赋值、二号未分歧分支，即使真实 Cartan 判别式任大，只要三次号与 δε_K 的去 6p 联合支撑 C≤p^{1−δ}，全有理高度满足 h(J)≪p^{4/3+ε}C^{2/3}。C≤p^{3/4−δ} 时必整，密度一素数上整个前窗必整。
+
+三处野分支已从平方根推进到近线性实际支撑，但 C 可任大。还要处理二处不匹配或无辅助导子上界时的原像。 把原三挠与二挠的三次角色按真实共同域分开，并继续核算无外部小导子假设的局部全精度符号。
+
 [**R2119-the-wild-ternary-hurwitz-moment-with-every-small-local-p-angle**](results/R2119-the-wild-ternary-hurwitz-moment-with-every-small-local-p-angle.md) 已证明。在 Q(√−3) 的三处野环类角色被六杀、去 6p 导子 C≤p^{1−δ} 时，二处根据真实单位角取 Steinberg 或符号。每个阶 p−1 或 (p−1)/2 的主系均有 ≫p^{−ε}(p/C)^{2/3} 个非零系统。p 单位角可以平凡或二次，靠二处固定剩余嵌入排除反向轴。
 
 高阶主系都有秩零，有限处仍须在同一尖上命中，特别是只有一种允许奇偶时。复处与平方根支撑之内已有成功型。 用单奇偶的剩余支撑与逐轴坏型计数把补位整性范围扩大，并核实三处野导子的真实指数。
