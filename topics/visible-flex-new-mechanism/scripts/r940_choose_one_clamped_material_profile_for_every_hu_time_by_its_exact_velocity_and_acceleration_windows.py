@@ -8,6 +8,8 @@ from scipy.interpolate import BSpline
 
 import r940_fit_common_intrinsic_hu_disks_with_bounded_variable_cylinder_curvature_to_the_returned_two_caps as rolled
 
+import r940_test_all_global_rigid_poses_on_the_returned_hu_cap_by_true_antipodal_mark_quadratics as poses
+
 plane,avg=rolled.plane,rolled.avg
 REG=rolled.reg
 base=BSpline(np.r_[np.zeros(6),np.ones(6)],np.r_[np.ones(3),np.zeros(3)],5)
@@ -218,6 +220,20 @@ def run(c,parent,make,geom,saved):
             row['t']=float(t);row['chord_debts']=plane.pair.edge_data(refs[k],Y,r,nu,tube,avg.shared)[0]
             if t==0.:row['initial_metric_change_from_rolled_parent']=float(plane.metrics(Y,refs[0],tube)[0].max())
             result['independent'][k]['sections'].append(row)
+            if t==1.:
+                X,Ymarks=avg.shared.marks(refs[k][0],Y[0])
+                fits=[]
+                for sign in (1,-1):
+                    record=poses.evaluate(X,Ymarks,sign)
+                    # The last 32 points have the conservative radius. A true
+                    # common-pose sampled upper uses the opposite radial bound.
+                    upper=X.copy();end=Ymarks.copy()
+                    upper[-32:,:2] *= 1.351295/1.35;end[-32:,:2] *= 1.351295/1.35
+                    pars=poses.coefficients(upper,end,sign)
+                    record['evaluated_pose_with_an_outer_equator_bound']=float(np.sqrt(np.max(poses.at(np.array(record['grid_pose']),pars)[0])))
+                    fits.append(record)
+                result['independent'][k]['joint_rigid_pose_search']=fits
+                print('TRUE HU TERMINAL COMMON POSE INCLUDING THE OUTER EQUATOR WINDOW',k,[(f['sign'],f['evaluated_pose_with_an_outer_equator_bound'],f['decision']) for f in fits],flush=True)
         REG.save(out,result)
     for q in result['independent']:
         print('COMPLETE COMMON HU RADIAL TRANSITION WITH BOTH TRUE DERIVATIVE WINDOWS',q['sections'][0]['initial_metric_change_from_rolled_parent'],plane.parent_law.peaks(q['sections']),q['sections'][-1]['signed'],flush=True)
