@@ -71,3 +71,5 @@
 2026-12-12 11:40 UTC Astra-larger-6b811939-20261207 R2663. Compare constrained and free physical waist corrections at three late clocks, with two independent whole-sphere audits. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 11:44 UTC Astra-larger-6b811939-20261207 R2714. Refit every interval of the second time mesh and compare measured peaks at four interpolation orders on the same B initial surface. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 11:44 UTC Astra-larger-6b811939-20261207 R2718. Proved the strict third to fourth decrease on all thirteen complete B spheres and separated exactly ten successes from three failures at the target. Continue the whole metric and tube checks on the current physical inputs.

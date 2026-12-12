@@ -25,3 +25,5 @@
 - [R2663](results/R2663-one-of-the-three-remaining-fixed-b-spheres-crosses-the-target-on-both-audit-grids.md) 原 B 不改初面，.916 双网峰降至 .008658 ppb，.972、1 仍过线待降。
 
 - [R2714](results/R2714-physical-interior-controls-on-the-complete-second-time-grid.md) 固定 B 第二档 38 段全做段内位置，八次持出峰 .321786 ppm，除两段外低于 .497 ppb。
+
+- [R2718](results/R2718-strict-global-improvement-at-all-thirteen-clocks-of-one-metric.md) 同一初面十三钟从第三到第四层的真整球峰逐钟严格下降，十钟低于 .01 ppb，另三钟严格在目标以上。十三钟最大值从高于 .07949468 降至 .02295347 与 .025 ppb 之间。
