@@ -37,5 +37,6 @@
   "complete_mirror_arc_orders": [
     12,
     24
-  ]
+  ],
+  "actual_endpoint_tolerance": 3e-12
 }
