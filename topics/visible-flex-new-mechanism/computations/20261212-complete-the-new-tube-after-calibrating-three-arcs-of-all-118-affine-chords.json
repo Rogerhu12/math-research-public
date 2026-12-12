@@ -1,0 +1,11 @@
+{
+  "target_reach": ".298721",
+  "original_geometry_blob": "d14e761c7270f36fc123b314b3ce8d33f152d7e2",
+  "radial_depth": 18,
+  "angular_depth": 13,
+  "save_failures": 10,
+  "calibration_archive": {
+    "id": 16610932007,
+    "zip": "71094b26325a609919714232f1d32dcf5f6258e6e84222b7c1aef5b44143c41b"
+  }
+}
