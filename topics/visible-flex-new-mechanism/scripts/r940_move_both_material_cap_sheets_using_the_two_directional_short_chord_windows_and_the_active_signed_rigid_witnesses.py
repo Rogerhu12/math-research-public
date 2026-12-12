@@ -7,6 +7,10 @@ def specimens(ref, z, r, nu, shared):
     aa=np.rint(np.arange(20)*nu/20).astype(int)%nu
     index=(rr[:,None]*nu+aa[None,:]).ravel()
     x,y=shared.marks(ref[0,index],z[0,index])
+    # The second set of 32 equatorial rays uses a conservative radius only
+    # for a rotation residual. Only the first 32 rim sites are literal here.
+    if len(x)!=len(index)+64:raise ArithmeticError('unexpected Hu hard mark schema')
+    x=x[:-32];y=y[:-32]
     if len(x)<len(index) or np.max(abs(x[:len(index)]-ref[0,index]))>1e-13:
         raise ArithmeticError("the true material label order changed before the chord test")
     indices=np.r_[index,np.full(len(x)-len(index),-1,dtype=int)]
