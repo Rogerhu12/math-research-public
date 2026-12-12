@@ -359,3 +359,5 @@
 - [第五球法向二阶修正](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md#固定八分步初面校正实际双足处的法向二阶导数)在固定实际初面和同一加密网上把焦、普通足、柱足由 1.086779、1.057285、1.008621 降至 1.070812、1.042204、1.007984，谱误 .572430 未降。
 
 - [Hu 闭平截面的限制](results/R940-planar-closed-geodesic-sections-of-a-warped-Hu-annulus-force-a-cylinder-or-a-surface-of-revolution.md)。对闭横截逐处近似平面且有共同正下界的整闭法管，半开实际指数芯有严格正的联合谱误/厚度间隙，尚无 1 ppm 数值。新[终肩外接](results/R940-an-explicit-terminal-Hu-face-and-two-positive-width-shoulders-meet-one-ppm-and-every-local-and-ordinary-foot.md#fitting-the-exterior-of-the-protected-terminal-strip)经 120 个世界系数将独网焦比从 2.05464 降到 1.26153。
+
+- R940 已证明 [有限点共形控制无例外](results/R940-a-failure-of-finite-conformal-control-forces-a-planar-disk-which-supplies-the-missing-second-variations.md) 三镜C¹,¹球任意有限独立点因子可动。一变不满则实二极Codazzi迫平盘，盘内二变正锥满。续全时近核与固定靶。
