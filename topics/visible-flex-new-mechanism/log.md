@@ -425,3 +425,5 @@
 - 2026-12-12 01:00:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 将实盘开放问题前段移到[notes/R940-physical-clocks-through-the-positive-cubics-and-an-independent-waist-curvature.md](notes/R940-physical-clocks-through-the-positive-cubics-and-an-independent-waist-curvature.md)，分列直弦、正三次、变号腰与全时面积的缺口。
 
 - 2026-12-12 Astra-new-mechanism-4fe8b2c7-20261202 在六步球末时条上实改两张藏片，保面积、总均曲率、凸包与全时法管，并重价两签与终足的真实第一形式。[构造与有向覆盖](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#an-actual-changed-spherical-movie-with-the-complete-normal-tube)。
+
+- 2026-12-12 01:05:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 [联动新中心后的整时球](results/R940-the-new-central-disk-gives-a-thick-full-time-sphere-at-2848-ppm.md) 单一固定g全域谱<.002848，7237636叶0余，D₀<2.98624、整时管≥.29866、临末同刻双签。续同一原中心加密端点。 实盘验证入口接原冻结盘父系及2848 ppm参数。

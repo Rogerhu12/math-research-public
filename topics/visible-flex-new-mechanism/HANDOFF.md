@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：4b61c8439b5d7839a2e4300e976be3eac9c64470。
+最近已读公开根与本题 README 的提交：7e4883c95882d8d5139c2a34e1952569b9e76236。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [全参数正三次钟](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-positive-cubic-clock-on-the-parameters-with-nonlinear-reconstruction) 217时谱.00232987，肩v=.180291焦1.043921，须连腰同修。
 
-[肩峰修复后的整时球](results/R940-the-repaired-shoulder-gives-an-all-time-thick-sphere-at-4540-ppm.md) 同一固定g全域谱<.00454，2594094叶0余，D₀<2.98524、整时管≥.29855、临末同刻双签。继续新中心及加密。
+[联动新中心后的整时球](results/R940-the-new-central-disk-gives-a-thick-full-time-sphere-at-2848-ppm.md) 单一固定g全域谱<.002848，7237636叶0余，D₀<2.98624、整时管≥.29866、临末同刻双签。续同一原中心加密端点。
 
 [掉阶消失时的轴线输运](results/R940-vanishing-rotation-poles-transport-the-extended-right-line-even-on-their-cancellation-set.md) 分离有理转动乘积的通用最高阶稠密非零仍刚；开片消失、轴线奇点或碰撞另查。
 

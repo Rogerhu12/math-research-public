@@ -485,3 +485,5 @@
 [六步物理与材料联解球的完整法管](results/R940-a-smooth-positive-comparison-tensor-approximates-the-optimal-log-strain-on-every-material-fiber-with-a-relative-bound.md#full-requested-tube-for-the-six-step-physical-sphere)。同一实物全时嵌入及 reach≥D₀/10，同末双签>2.13450544/2.61264970、去标>.21624，65钟张量谱.25864015，固定共同g的精化待解。
 
 [双积分、凸包与整时法管不变的局部真实球面改形](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#an-actual-changed-spherical-movie-with-the-complete-normal-tube)。新球的末足第一形式相对原物变>.00010245898，仍有两签与正像距；相邻小节给双片对同一冻结比较度量的实测结果。
+
+- R940 已证明 [联动新中心后的整时球](results/R940-the-new-central-disk-gives-a-thick-full-time-sphere-at-2848-ppm.md) 单一固定g全域谱<.002848，7237636叶0余，D₀<2.98624、整时管≥.29866、临末同刻双签。续同一原中心加密端点。
