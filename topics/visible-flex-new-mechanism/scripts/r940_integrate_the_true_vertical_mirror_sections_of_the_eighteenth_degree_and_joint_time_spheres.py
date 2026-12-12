@@ -71,6 +71,8 @@ def run(options, root, out):
     assert hashlib.sha256(member.read_bytes()).hexdigest() == item['sha']
     raw = np.load(member, allow_pickle=False)
     joint=options['joint_time_sections']
+    if joint.get('equal_moment_extrusion'):
+        return exchanged_extrusion_prices(root,out,joint)
     if joint.get('higher_tube'):
         return higher_tube_on_certified_movie(root,out,cfg,joint['higher_tube'])
     if joint.get('area_extrema_archive'):
@@ -142,6 +144,78 @@ def run(options, root, out):
     result['extra_width']=joint['extra_width']
     (out/'directed-true-mirror-sections-of-the-physical-parent-and-corrected-sphere.json').write_text(json.dumps(result,indent=2)+'\n')
     print('DIRECTED PHYSICAL INITIAL MIRROR SECTIONS ON THE TWO TIME FAMILIES',json.dumps(result),flush=True)
+
+
+
+def exchanged_extrusion_prices(root, out, joint):
+    """Evaluate the scale and both true mirror widths on the archived physical quadrature."""
+    request = joint['equal_moment_extrusion']
+    report = {}
+    for member in joint['area_extrema_archive']['members']:
+        family = member.split('-')[0]
+        diameter, old_gap, section = request['initial_data'][family]
+        with np.load(root/member, allow_pickle=False) as saved:
+            original = saved['records']
+            clock = saved['time']
+            assert len(original)==325 and np.all(np.diff(clock)>0)
+            assert abs(clock[0])<1e-14 and abs(clock[-1]-.5)<1e-14
+        other = original[-2::-1].copy()
+        other[:,[2,3]] = other[:,[3,2]]
+        table = np.vstack([original,other])
+        time = np.concatenate([clock,1-clock[-2::-1]])
+        A,M,Px,Py = table[:,:4].T
+        assert np.max(np.abs(np.array([A[-1]-A[0],M[-1]-M[0],Py[-1]-Px[0]])))<1e-11
+        J = A-M*M/(4*np.pi)
+        L = (2*Px[0]-M[0])/(2*np.pi)
+        assert L > 0 and np.max(J)<0
+        # Endpoint symmetry gives the stated material displacement even when the two old arcs differ.
+        gap = old_gap+L
+        results = []
+        for path in ('linear', 'cubic'):
+            lam = time if path=='linear' else time*time*(3-2*time)
+            P = (1-lam)*Px+lam*Py
+            C = np.pi-8*(1-lam)*lam
+            for fraction in request['fraction_of_L']:
+                difference = fraction*L
+                assert 0<abs(difference)<L
+                w = L+(2*lam-1)*difference
+                B = w*(2*P-M)
+                target_J = J[0]+B[0]-C[0]*w[0]**2
+                constant = -(target_J+C*w*w)
+                discriminant = B*B-4*J*constant
+                assert np.min(discriminant)>0
+                scale = (-B-np.sqrt(discriminant))/(2*J)
+                assert np.min(scale)>0 and max(abs(scale[[0,-1]]-1))<1e-12
+                M_base = M[0]+2*np.pi*(difference+w[0])
+                shift = (M_base-scale*M-2*np.pi*w)/(4*np.pi)
+                assert abs(shift[0]-.5*difference)<1e-12 and abs(shift[-1]+.5*difference)<1e-12
+                m = scale*M+4*np.pi*shift+2*np.pi*w
+                before_A = scale**2*A+2*scale*shift*M+4*np.pi*shift**2
+                area = before_A+2*w*(scale*P+2*np.pi*shift)+8*lam*(1-lam)*w*w
+                assert np.ptp(m)<1e-10 and np.ptp(area)<1e-10
+                volume_difference = difference*(A[0]-4*section+2*L*Px[0]-2*np.pi*difference**2/3)
+                width_diameter = diameter+difference+2*w[0]
+                for I,O in request['assumed_signed_radii']:
+                    a = np.min(scale*I+shift)
+                    b = np.min(scale*O-shift)
+                    best_center = min((b-a)/2,(gap/.3-width_diameter)/2-request['mark_clearance'])
+                    R = min(a+best_center,b-best_center)
+                    D = width_diameter+2*best_center
+                    assert D>0 and gap>.3*D and R>0
+                    results.append(dict(shape=path,ratio=float(fraction),inner=I,outer=O,mean_shift=float(best_center),
+                        scale=[float(scale.min()),float(scale.max())],width=[float(w.min()),float(w.max())],
+                        two_moment_roundoff=[float(np.ptp(area)),float(np.ptp(m))],
+                        candidate_radius=float(R),initial_diameter_upper=float(D),tube_surplus=float(R-.1*D),
+                        material_surplus=float(gap-.3*D),signed_terminal_volume=float(volume_difference)))
+        best = []
+        for I,O in request['assumed_signed_radii']:
+            rr = [row for row in results if row['inner']==I and row['outer']==O]
+            best.append(max(rr,key=lambda row:row['tube_surplus']))
+        report[member]=dict(clocks=len(time),L=float(L),material_gap=float(gap),best=best)
+        print('EXCHANGED PHYSICAL MIRROR STRIPS AT TWO FIXED MOMENTS',member,
+              json.dumps(dict(L=float(L),material_gap=float(gap),best=best)),flush=True)
+        (out/(member.replace('.npz','-exchanged-strips.json'))).write_text(json.dumps(results,indent=2)+'\n')
+    (out/'physical-two-moment-mirror-exchange-summary.json').write_text(json.dumps(report,indent=2)+'\n')
 
 
 def sampled_integrals(options, root, out, cfg, raw):
