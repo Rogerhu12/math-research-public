@@ -39,3 +39,5 @@
 - [R2723](results/R2723-two-late-original-b-spheres-strict-whole-surface-peak-brackets.md) 原 B 的 R2707 姿态在 .972、1 的全域峰分别严格在 (1/70,1/66)、(1/85,1/82) ppb，均超过 .01 ppb。
 
 - [R2858](results/R2858-positive-mixtures-of-twelve-rational-bridges-on-each-peak.md) B 的 38 段路径在两峰各有 12 种有理位置，正分母混合的全时嵌入、位移和厚度归约均保留。
+
+- [R2747](results/R2747-three-full-grid-tests-of-two-further-position-corrections-with-the-original-b-metric.md) 原 B 在 .972、1 的三套独立网分别降至 .01405、.01186 ppb 以下，仍超标。
