@@ -377,3 +377,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.785.** [One monic irreducible polynomial sequence for both rows, with root and order-index separation](results/R57-785.md). 多项式次数与截止值等价。每个固定大素数处，若任一通常主部有限，全部根差赋值及局部整环指数最终有精确公式。若 G1 失败，所有匹配素数在同一多项式上同时给出整除至次数倍的同余及二次规模的指数损失。
 
 - **R57.786.** [A forced coefficient growth rate for arbitrarily slow infinite arrays](results/R57-786.md). 选择一次足够慢的指数上界 B 后，每个非零正组在无穷多个次数上必须支付至少 (log|2+i|+E log|3+2i|)/2 乘 n/B(n) 的对数代价，按上极限计。此界同时适用于两个原行和全部固定组。
+
+- **R57.787.** [Removing the factor two in simultaneous integral rounding](results/R57-787.md). 把双行整核分为两个短一格的单行核，再按共用的次指数公因子传递普通和。每个固定正组的算术舍入开销在首常数上达到 R786 的下界。
