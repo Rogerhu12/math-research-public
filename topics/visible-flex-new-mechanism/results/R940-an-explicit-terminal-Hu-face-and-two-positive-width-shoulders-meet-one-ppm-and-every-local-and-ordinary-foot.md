@@ -80,3 +80,16 @@ In the curvature integral the numerator before taking its absolute value is
  JJ''+\lambda^2\{\det\nabla^2_g H-JJ''|dH|_g^2\}.
 \]
 Its magnitude is bounded on each full cell by the greater of the two endpoint magnitudes. All denominators are bounded with the whole interval \(\lambda\in[0,1]\). The longitudinal derivatives used for the focal and chord estimates include this same amplitude. The directed test uses 800 transverse cells and 32 trace intervals and covers all amplitudes in one pass. It gives spectral error \(<.997\) ppm and ordered-contact ratio \(<.591\) on the second half of time. Combined with the actual opening, the full movie has spectral error \(<.997\) ppm and every within-strip signed ratio \(<.872\) for the stated \(R\). The wider .069 terminal region has its separate final-time certificate above.
+
+## Fitting the exterior of the protected terminal strip
+
+Install the terminal chart by its true position and six material jets on both shoulders up to .069, preserving the original registration. To attach it to the seventeen attained exterior frames, compress the displacement argument outside the protected region by `x ↦ .069+.085 tanh((x−.069)/.085)`, and multiply by the quintic cutoff which reaches zero with two derivatives at .44. An additional 120 independent Cartesian Bernstein coefficients have zero two-jet at both .069 and .62. The nonlinear search retained 19 successive steps on its working grid after three least-squares updates.
+
+The independent final-time check used the same 191 transverse stations and 19 longitudinal stations for both worlds. It evaluated the complete three-entry relative spectrum, both focal signs and 13,166,012 ordered foot pairs per world.
+
+| Terminal world | Relative spectral error | Focal ratio | Ordinary foot ratio |
+|---|---:|---:|---:|
+| Compressed transition | .5692384567 | 2.054638061 | 2.044145151 |
+| With 120 physical coefficients | .4000185968 | 1.261525940 | 1.214167796 |
+
+The final focal hotspot moved to longitudinal coordinate .355556 and transverse coordinate 2.050571. Its value exceeds the desired unit bound. The correction vanishes on the previously certified terminal strip. [Physical maps and six-jet evaluator](../scripts/r940_attach_the_protected_Hu_terminal_shoulders_to_the_true_exterior_with_full_world_jet_controls.js) · [Full control arrays and independent comparisons](../computations/20261212-hu-terminal-projection-joins-and-physical-responses.json)
