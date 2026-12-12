@@ -1,0 +1,248 @@
+name: Locate the clocks forcing a change of physical response in the full projected system
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/larger-6b811939-which-moving-responses-need-to-change-in-the-complete-sixty-two-clock-system.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spherical:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0]
+      max-parallel: 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      WORD: '0'
+      SECTION: ${{ matrix.part }}
+      PART: waist
+      ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
+      LAST_READ: 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Partial pull, compare all three rules, and restore exact source
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
+          export GIT_CONFIG_VALUE_0
+          git clone --quiet --depth=32 --filter=blob:none --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" source
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess
+          from base64 import b64decode
+          from urllib.request import Request,urlopen
+          def fetch(oid):
+              req=Request("https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,
+                          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              with urlopen(req,timeout=60) as f: obj=json.load(f)
+              assert 0<obj["size"]<100000,(oid,obj["size"])
+              raw=b64decode(obj["content"])
+              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
+              return raw
+          rules={"README.md":"6ca87415936647a893e6ea85735f96498077e27f","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          rules["README.md"]="aaab1fabd751117ca136844e2163e6442ee15917"
+          pathlib.Path("rules.json").write_text(json.dumps(rules))
+          pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
+          PY
+          python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
+          import json
+          for path in json.load(open("rules.json")): print("/"+path)
+          PY
+          git -C source checkout --quiet main
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin "$(cat old-read)"
+          cat > read_rules.py <<'PY'
+          import datetime,json,pathlib,subprocess
+          def git(*a): return subprocess.check_output(["git","-C","source",*a],text=True).strip()
+          old=pathlib.Path("old-read").read_text().strip()
+          git("pull","--quiet","--rebase","origin","main")
+          new=git("rev-parse","HEAD")
+          rules=json.load(open("rules.json"))
+          for path,expected in rules.items():
+              actual=git("rev-parse",new+":"+path)
+              diff=git("diff",old,new,"--",path)
+              if diff: print(diff,flush=True)
+              assert actual==git("rev-parse",old+":"+path) and actual.startswith(expected),(path,actual,expected)
+          print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
+          pathlib.Path("old-read").write_text(new+"\n")
+          PY
+          python read_rules.py
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin a1c4f270894a104e87c19379f30bddcac8bb375f
+          git -C source show a1c4f270894a104e87c19379f30bddcac8bb375f:topics/visible-flex-larger-amplitude/scripts/r1600/directed_geometry.py > directed_geometry.py
+          test "$(git hash-object directed_geometry.py)" = "599883ee447ad5cc1875674d2ee712b32bc98396"
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 535e5befde9951b516aec5aa8d0aaa277bb2fe8c
+          git -C source show 535e5befde9951b516aec5aa8d0aaa277bb2fe8c:topics/visible-flex-larger-amplitude/scripts/r1736/selected-endpoint-certificate.json > selected.json
+          test "$(git hash-object selected.json)" = "955068b2feaae8c500e1cb375d900f0c0fdadb8d"
+          python - <<'PY'
+          import pathlib,json
+          pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
+          PY
+      - name: Prepare the physical solver
+        shell: bash
+        run: |
+          set -eu
+          cat > coupled.py <<'INLINE_PROGRAM'
+          """Price one common actual initial correction across the third B grid positions."""
+          import numpy as np, os,time,hashlib,json,math,io
+          from pathlib import Path
+          from scipy.special import eval_jacobi
+          from scipy.linalg import cho_factor,cho_solve,solve_triangular,null_space
+          from numpy.polynomial import Chebyshev
+          import zipfile,urllib.request
+          from types import SimpleNamespace
+          def get_file(which,sha):
+              req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/%d/zip"%which,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"]})
+              class RemoveAuth(urllib.request.HTTPRedirectHandler):
+                  def redirect_request(self,*a,**k):
+                      r=super().redirect_request(*a,**k)
+                      if r:r.remove_header("Authorization")
+                      return r
+              with urllib.request.build_opener(RemoveAuth()).open(req,timeout=120) as resp:data=resp.read()
+              assert hashlib.sha256(data).hexdigest()==sha
+              return zipfile.ZipFile(io.BytesIO(data))
+          
+          
+          representers=[16610880094,"21b7e876d90b99451773c3936a66c642ed6e79a6dc4fa232e49ec0e11e1f3844",129,"b37d63aa6b9dc9c21693cf8d2927da9211c0e951764eb5183eef6832ac55e5db"]
+          signals=[[16611174304,"c128f3c2796f588dff971d6e8ce4e4b35c860579f3bb6499e51eb923f6509ea7",5,"4cf214f23eb2be374b17bab94b28e7185254fda16875e2e3c63d08cc4dcceefc"],[16611388997,"455fead21cb3b2fa8e0489f5363cadb2c996c6eb01136ce377126fd7594d5781",4,"de0fcb45fb954e058fef1e224ef9802f47336b8cb36a029f2d72e308bc3aa839"],[16611746698,"93af4c3791835302f5a0f277468a72a02f8ae17d05f4362741e0104099619402",4,"63c670a7e2cc30d7e8717a58785c5b9bd20b8394b165b8aecd73615f3b1982c4"],[16612823740,"58c5d44003fbf088e4b02aac790d8794022015b7fc3cfda8310d3740e49a9488",4,"0a298361842afe41b3b60477255a38a44ea630ec965b22a518ddc23e483a0bd3"],[16613243408,"843226d3009ccc31a7598c33d61ea025ca6e9234586106e421c9c958549bc045",4,"68fe42ce255d4c24ad4945102aff945fb0813a462bdda259dd487320f7ae8aad"],[16614311083,"08a33cc0be180b2f1d22e3db052cac7f6566995b65ebc51450ad287e3132b172",4,"302200b1e9b28bcc3bf7d676597590a0b9d54040201457af807c40c190f10f02"],[16613952714,"9925d4a7ff0308bb42817dcb5b6efb0ada07df13d14ad20d2239135411f15dd6",4,"747d9845415f17bb546fbb60e25561810ee2cd49f3484e3b62157a9623ce500a"],[16615031227,"d25d11814634ad215e3cf380e667b64f9f2bb3c07ad81c2cb3e6735bb948bc21",4,"80d7e20d47beea35f37e10290b54fe67e2d3cfac98bb46b2fb2463e86f184720"],[16615282930,"e252aa10a8e285d0a7516de665a7ff6d8012ea36dad7c3f66694943830eff1d2",4,"2ca5a4f3295b05906c803ce7beb33e86418a1208afbe203cd126a1a05017b2e5"],[16615123405,"c202d6736d363395ff96572fcc65a663eb5af7e13376fa364c0203609d5c56d8",4,"c397a79afeaaa1196716dc866a688fb0080540fe089bb492e70152c5b5e009c1"],[16616147658,"d0cffff2f3c42c6f306b5fae875719cded7f2553f5acfbec8018277b4344ac90",4,"746d9fda440f06974d93b6cc47a577c7c09bd585b31910cdb9c901ad81572dc1"],[16616710210,"a43b782ddba3b636ea9208980e6fa1006d5aee6396e139b4812f53d6d3e239f6",4,"ca49bfdc05b5eb36604f24069c8a7f43a191360b4282d7d63de9ade7f4fa41e3"],[16617801043,"12663a51ab14dc42f9d3002b97eab1ddb4d829871bbe13789b5c06f0f725c35a",4,"1ab5d42d4091705571d69f83b779e5388e118ed4ed7648542fc41aedcc9bd4f9"],[16617561329,"886e3a1d080a79e874fa53ad5cda0829a6d39cb380d0719c8fead9bb046b754a",3,"5c6cd0f419f743d33b4fb2b0a288034e8c2557ee3a6017099cc2466553b901f9"],[16617159600,"8e111fcf46ace8272a213304bc521828cfa0930e7afef8633d5cd651d7565cb9",3,"d2b7ba3c5c1945363a9942b92bb7ea51b4306aaa642e4911eab53eb28f80c828"],[16618103417,"adc00472f76d71133e63b80867b3b7af1b8989a1ad952bd1b4e04d641636884b",3,"aea94bf4cfbabe8efd076bbaf02aa115acaa8f88813d188a920d19c2cda5db4d"]]
+          
+          from scipy.optimize import minimize
+          def extract(a):
+              aid,sha,n,inside=a
+              raw=get_file(aid,sha).read("coupled-state.npz")
+              assert hashlib.sha256(raw).hexdigest()==inside
+              with np.load(io.BytesIO(raw),allow_pickle=False) as f:
+                  d={k:f[k] for k in f.files}
+              assert n==len(d['F'] if 'F' in d else d['H'])
+              return d
+          def prices(signals):
+              f=extract(representers)
+              y=[extract(a) for a in signals]
+              t,H,C=[np.concatenate([r[k] for r in y]) for k in ("ts","H","C")]
+              assert len(set(t))==len(t)
+              B=C
+              return t,H,C,B,f['F']
+          def trial(R,mu,pi):
+              n=len(R)
+              def inner(m):
+                  S=np.tensordot(m,R,axes=(0,0))
+                  S[1:,1:]+=mu*np.eye(len(S)-1)
+                  x=-np.linalg.solve(S[1:,1:],S[1:,0])
+                  v=np.r_[1.,x]
+                  return v,float(v@S@v),np.einsum('tij,i,j->t',R,v,v)
+              def fun(m):
+                  v,d,f=inner(m)
+                  return -d,-f
+              cons={'type':'eq','fun':lambda x:x.sum()-1.,'jac':lambda x:np.ones(n)}
+              r=minimize(fun,pi,jac=True,method="SLSQP",bounds=[(0.,1.)]*n,constraints=cons,options=dict(ftol=1.e-13,maxiter=350))
+              m=np.maximum(r.x,0.);m/=m.sum()
+              v,d,f=inner(m)
+              gap=float(max(f)-f@m)
+              return m,v,d,gap,r.success
+          state=[16619007902,"5407164563e20a1db1c90deb6e32fecd015cf0d41ca80f62d4f23768c12d6d34",24,"3d1ee2e8292e8efb5671960c8716b3da72afbdbf37d739d3ee6ea7a59b0cda46"]
+          from flint import ctx,arb,arb_mat
+          def dy(y):
+              a,b=float(y).as_integer_ratio()
+              return arb(a)/b
+          def verify(A,t,m,low):
+              n=A.shape[1]
+              ctx.prec=208
+              den=2**40
+              p=np.rint(np.maximum(m,0.)*den).astype(np.int64)
+              ids=np.flatnonzero(p)
+              L=int(p.sum())
+              assert L>0
+              U=arb_mat(n,n)
+              for i in ids:
+                  h=int(p[i])
+                  M=A[i]
+                  for j in range(n):
+                      for k in range(j+1):
+                          U[j,k]+=h*(dy(M[j,k])+dy(M[k,j]))
+              for i in range(n):
+                  for j in range(i+1):
+                      U[i,j]/=2*L
+                      if j!=i:U[j,i]=U[i,j]
+              B=arb_mat(U)
+              B[0,0]-=dy(low)
+              w,v=np.linalg.eigh(np.array([[float(e) for e in row] for row in B.tolist()]))
+              print("TEST_EIGEN",low,w[0],w[-1],flush=True)
+              if min(w)<=0:return False
+              Q=arb_mat([[dy(x) for x in row] for row in (v/np.sqrt(w)).tolist()])
+              Z=Q.transpose()*B*Q
+              err=max(float(sum(abs(z-int(j==k)) for j,z in enumerate(row)).upper()) for k,row in enumerate(Z.tolist()))
+              assert err<.1
+              print('DYADIC_PROOF',low,err,json.dumps([[int(i),float(t[i]),int(p[i])] for i in ids]),flush=True)
+              return dict(low=low,err=err,p=p.tolist(),times=t.tolist())
+          def run():
+              t,H,C,_,F=prices(signals)
+              aid,sha,n,inside=state
+              raw=get_file(aid,sha).read("coupled-state.npz")
+              assert hashlib.sha256(raw).hexdigest()==inside
+              with np.load(io.BytesIO(raw)) as pack:
+                  assert np.array_equal(pack['ts'],t)
+                  m=pack['pi'][22].copy()
+              q=verify(C,t,m,2.20)
+              keep=(m>1.e-7)
+              def fitted(keep):
+                  I=np.flatnonzero(keep)
+                  pi=m[I].copy();pi/=pi.sum()
+                  a,b,d,g,o=trial(C[I],1.e-11,pi)
+                  w=np.zeros(len(t));w[I]=a
+                  M=np.tensordot(w,C,axes=(0,0))
+                  x=np.linalg.solve(M[1:,1:],M[1:,0])
+                  d0=M[0,0]-x@M[1:,0]
+                  return d0,w
+              best,m=fitted(keep)
+              print("START_SUBSET",best,int(sum(keep)),flush=True)
+              while sum(keep)>2:
+                  options=[]
+                  for k in np.flatnonzero(keep):
+                      next=keep.copy();next[k]=False
+                      a,p=fitted(next)
+                      options.append((a,k,p))
+                  a,k,p=max(options,key=lambda g:g[0])
+                  print("REMOVE",a,int(k),float(t[k]),flush=True)
+                  if a<2.001:break
+                  m=p;keep[k]=False;best=a
+              qq=verify(C,t,m,2.0009)
+              assert qq and q
+              out=Path('coupled-report.json')
+              out.write_text(json.dumps([q,qq])+'\n')
+              print('PROOF_HASH',hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
+              np.savez_compressed('coupled-state.npz',ts=t,p=[q['p'],qq['p']])
+              print('FINISHED_COUPLED',2,hashlib.sha256(Path('coupled-state.npz').read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run()
+          INLINE_PROGRAM
+          python -m py_compile coupled.py directed_geometry.py actual_endpoints.py
+          pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3 jax[cpu]==0.4.38
+      - name: Solve the coupled angular frame equations and reconstruct their physical metric
+        run: |
+          set -eu
+          python -u coupled.py &
+          pid=$!
+          while kill -0 "$pid" 2>/dev/null; do
+            for i in $(seq 1 300); do
+              if ! kill -0 "$pid" 2>/dev/null; then break; fi
+              sleep 8
+            done
+            if kill -0 "$pid" 2>/dev/null; then python read_rules.py; fi
+          done
+          wait "$pid"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: coupled-complete-cap-dualCore-${{ matrix.part }}
+          path: |
+            coupled-state.npz
+            coupled-progress.json
+            coupled-report.json
+          retention-days: 30
