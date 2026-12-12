@@ -14,7 +14,7 @@ jobs:
       fail-fast: false
       max-parallel: 2
       matrix:
-        part: [0,1,2,3,4,5,6,7,8]
+        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -38,7 +38,7 @@ jobs:
           run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - name: Certify the closed Frenet ring equation over both actual material shoulders and every time
+      - name: Certify the polar-tangent scaled physical movie and its regular closed-ring repair on the caps and outer shoulders
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
@@ -118,6 +118,8 @@ jobs:
           def native(j,sl,depth):
               W=S.wt[sl];h=I(*fp(ex(S.xk[j+1])-ex(S.xk[j])))
               U=S.U0[sl,:,j:j+2];y0=I(U[:,0,0]);v0=h*U[:,0,1];a0=h*h*U[:,0,2];y1=I(U[:,1,0]);v1=h*U[:,1,1];a1=h*h*U[:,1,2]
+              if j+2==len(S.xk):
+                  seam=S.V0[sl,:,-1];sa,sb=map(float,S.seam);y1=I(seam[:,0]);v1=h*sa*I(seam[:,1]);a1=h*h*(I(sa)*sa*I(seam[:,2])+I(sb)*I(seam[:,1]))
               vals=[y0,y0+v0/5,y0+2*v0/5+a0/20,y1-2*v1/5+a1/20,y1-v1/5,y1]
               p=I(np.stack([v.a for v in vals],axis=-1),np.stack([v.b for v in vals],axis=-1));p=p*W[:,None,None,None]
               boxes=split_time(p,I(W),depth)
@@ -148,10 +150,11 @@ jobs:
                                   v=M[it,k];x=float(v.mid());C[h,m,it,k]=x;er[h,m,it,k]=fp(abs(v-ex(x)))[1]
                   assert off==V.shape[1];ret.append((C,er,lebs[group]))
               print('ALLTIME_CARDINAL_CONSTANTS',lebs,flush=True);return ret
-          def corrbox(j,src):
-              t0=2*ex(S.xk[j])/ex(S.X)-1;t1=2*ex(S.xk[j+1])/ex(S.X)-1
+          def corrbox(j,src,disk=False):
+              if disk:t0=ex(S.yk[j])/ex(S.geom.R);t1=ex(S.yk[j+1])/ex(S.geom.R)
+              else:t0=2*ex(S.xk[j])/ex(S.X)-1;t1=2*ex(S.xk[j+1])/ex(S.X)-1
               mid=(t0+t1)/2;rad=(t1-t0)/2;z=[arb(1),mid]
-              while len(z)<60:z.append(2*mid*z[-1]-z[-2])
+              while len(z)<max(c[0].shape[-1] for c in src):z.append(2*mid*z[-1]-z[-2])
               vals=np.array([float(v.mid()) for v in z]);near=ex(max(fp(abs(t0))[1],fp(abs(t1))[1]));change=[]
               for k,v in enumerate(z):
                   lip=arb(k*k)
@@ -191,7 +194,7 @@ jobs:
                   ar=[]
                   for h in range(3):
                       a=np.zeros(58);b=np.zeros(58);a[:26]=AA.a[h];b[:26]=AA.b[h]
-                      X=I(lb(a-cc[h]),ub(b+cc[h]));ar.append(ipdot(X,tab[h,d]))
+                      X=I(lb(a-cc[h]),ub(b+cc[h]));jet=ipdot(X,tab[h,d]);ar.append(jet*I(1.-4.e-9,1.+4.e-9) if h<2 else jet)
                   vals.append(ar)
               Q=vals[0];cross=[]
               for k in range(4):
@@ -202,7 +205,7 @@ jobs:
               sizes=[rang(v) for v in vals];cross_sizes=[rang(v) for v in cross]
               speed=sizes[0][0];su=sizes[0][1]
               # Published R2505 gives this second lower bound through the end of the selected native cell.
-              area=np.maximum(cross_sizes[0][0],positive_lower(.16364390*speed**3));assert speed.min()>0 and area.min()>0
+              area=cross_sizes[0][0];assert speed.min()>0 and area.min()>0
               T,sl=normalized([v[1] for v in sizes],speed,3)
               binormal,cl=normalized([v[1] for v in cross_sizes],area,3)
               N=[positive_upper(sum(comb(k,i)*binormal[i]*T[k-i] for i in range(k+1))) for k in range(4)]
@@ -213,7 +216,7 @@ jobs:
               n2=[positive_upper(sum(comb(k,i)*N[i+1]*N[k-i+1] for i in range(k+1))) for k in range(3)]
               b=[positive_upper(sum(comb(k,i)*a[i]*n2[k-i] for i in range(k+1))) for k in range(3)]
               # E(q) is a real trigonometric polynomial of degree at most 114. At each (x,t) use the full angular supremum of G_t.
-              E0=positive_upper(7.400850e-9*float(su.max())**2/(1-7.400850e-9))
+              E0=positive_upper(14.801710e-9*float(su.max())**2/(1-14.801710e-9))
               f=[positive_upper(E0*sum(comb(k,i)*a[i]*114**(k-i) for i in range(k+1))) for k in range(3)]
               return [np.stack(v) for v in (a,b,f)],float(speed.min()),float(area.min())
           crossv=cross
@@ -236,33 +239,76 @@ jobs:
                       z=[float(sat),float(P),float(M),h,uq,C,A,B,up]
                       if last is None or z[0]<last[0]:last=z
               return last
+          
+          def conversion(m,K):
+              if m==0:return arb_mat(1,K)
+              s=max(m+2*(K-1),1);a=[[0]*K for _ in range(s)]
+              for j in range(K):
+                  for u in range(j+1):
+                      g=comb(j,u)*comb(j+m,j-u)
+                      for v in range(j-u+1):
+                          power=m+2*(u+v)-1;A=g*comb(j-u,v)*(-1)**(j-u-v)
+                          for k in range(power//2+1):
+                              l=power-2*k
+                              a[l][j]+=A*comb(power,k)*(1 if not l else 2)*(1<<(s-power))
+              return arb_mat(a)*(arb(1)/(1<<s))/ex(S.geom.R)
+          def cap_corr():
+              with np.load('fine/coupled-state.npz') as f:Z=f['U'].copy();tk=f['t'].copy()
+              lebs=[lebesgue(S.told),lebesgue(tk)];ret=[];tables0={}
+              for L0,D,K,V,group in ((S.L0,S.d,S.k,S.zinit.reshape(1,-1),0),(S.Lo,S.Do,S.Ko,S.zold,0),(L,59,32,Z,1)):
+                  C=np.zeros((3,58,len(V),120));er=np.zeros_like(C);off=0
+                  for h in range(3):
+                      for m in S.modes(L0,h):
+                          A=L0[m];cols=A.shape[1];co=arb_mat([[ex(z) for z in row] for row in V[:,off:off+cols]])*arb_mat([[ex(z) for z in row] for row in A[D+1:]]).transpose()
+                          off+=cols
+                          if m==0:continue
+                          if (m,K) not in tables0:tables0[m,K]=conversion(m,K)
+                          M=co*tables0[m,K].transpose()
+                          for it in range(len(V)):
+                              for k in range(M.ncols()):
+                                  v=M[it,k];x=float(v.mid());C[h,m,it,k]=x;er[h,m,it,k]=fp(abs(v-ex(x)))[1]
+                  assert off==V.shape[1];ret.append((C,er,lebs[group]))
+              return ret
+          def cap_base(j,sl,depth):
+              W=S.wt[sl];left=ex(S.yk[j]);delta=ex(S.yk[j+1])-left;span=I(*fp(delta))
+              U=S.V0[sl,:,j:j+2];y0=I(U[:,0,0]);v0=span*U[:,0,1];a0=span*span*U[:,0,2];y1=I(U[:,1,0]);v1=span*U[:,1,1];a1=span*span*U[:,1,2]
+              vals=[y0,y0+v0/5,y0+2*v0/5+a0/20,y1-2*v1/5+a1/20,y1-v1/5,y1]
+              # Y/r is rational Bernstein. Its radial weights are the elevated linear radius.
+              # m=0 is discarded before every angular derivative. All other position modes vanish at radius zero.
+              if not j:assert (U[:,0,0,1:]==0).all()
+              active=[]
+              for k,v in enumerate(vals):
+                  if not j and not k:continue
+                  z=v/I(*fp(left+k*delta/5));z.a[:,0,:]=0.;z.b[:,0,:]=0.;active.append(z)
+              p=I(np.stack([v.a for v in active],axis=-1),np.stack([v.b for v in active],axis=-1));p=p*W[:,None,None,None]
+              return [I(z.a.min(axis=(0,3)).T,z.b.max(axis=(0,3)).T) for z in split_time(p,I(W),depth)]
           def main(part):
-              src=corrections();sl=part//3;par=part%3;tab=tables(64);tight=None;allrows=[];bad=[]
-              for j in range(par,len(S.xk)-1,3):
-                  if S.xk[j]>=2.14:break
-                  assert S.xk[j]<2.14<2.157076  # Last closed radial cell is intersected with x<=2.14.
-                  cc=corrbox(j,src)
-                  for k,base in enumerate(native(j,sl,2)):
+              disk=part//9;sl=(part//3)%3;par=part%3;src=cap_corr() if disk else corrections()
+              tab=tables(64);tight=None;allrows=[];bad=[];kn=S.yk if disk else S.xk;reader=cap_base if disk else native
+              for j in range(par,len(kn)-1,3):
+                  if not disk and kn[j+1]<2.14:continue
+                  cc=corrbox(j,src,bool(disk))
+                  for k,base in enumerate(reader(j,sl,2)):
                       try:data,s,a=major(base,cc,tab);ans=approve(data)
                       except (FloatingPointError,AssertionError):ans=None;s=a=0.
                       if ans is None or ans[0]>=1:
-                          if tight is None:tight=tables(160)
+                          if tight is None:tight=tables(176)
                           refined=[]
-                          for level,sub in enumerate(native(j,sl,3)[2*k:2*k+2]):
+                          for level,sub in enumerate(reader(j,sl,3)[2*k:2*k+2]):
                               try:da,ss,aa=major(sub,cc,tight);trial=approve(da)
                               except (FloatingPointError,AssertionError):trial=None;ss=aa=0.
                               refined.append([trial,ss,aa])
                           if all(x[0] is not None and x[0][0]<1 for x in refined):allrows.append([j,k,1,refined])
                           else:bad.append([j,k,refined])
                       else:allrows.append([j,k,0,[[ans,s,a]]])
-                  if j%18==par:print('TRUE_FRENET_RANGE',part,j,len(allrows),len(bad),flush=True)
-              p=Path('frenet-speed-proof-%d.json'%part);p.write_text(json.dumps(dict(part=part,good=allrows,bad=bad,n=len(allrows)+len(bad)),allow_nan=False))
-              print('PURE_ANGULAR_CERTIFICATE',part,len(allrows),len(bad),max((v[0][0] for r in allrows for v in r[3]),default=None),max((v[0][3] for r in allrows for v in r[3]),default=None),bad[:1],hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+                  if j%18==par:print('GLOBAL_FRENET_RANGE',part,j,len(allrows),len(bad),flush=True)
+              p=Path('full-ring-proof-%d.json'%part);p.write_text(json.dumps(dict(part=part,disk=disk,slab=sl,par=par,good=allrows,bad=bad,n=len(allrows)+len(bad)),allow_nan=False))
+              print('POLAR_OR_OUTER_FRENET',part,len(allrows),len(bad),max((v[0][0] for r in allrows for v in r[3]),default=None),max((v[0][3] for r in allrows for v in r[3]),default=None),bad[:1],hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':main(int(sys.argv[1]))
           COMPARE
           export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 PYTHONFAULTHANDLER=1
           python -u actual_cauchy.py ${{ matrix.part }}
       - uses: actions/upload-artifact@v4
         with:
-          name: frenet-speed-proof-${{ matrix.part }}
-          path: ${{ runner.temp }}/data/frenet-speed-proof-*
+          name: full-ring-proof-${{ matrix.part }}
+          path: ${{ runner.temp }}/data/full-ring-proof-*
