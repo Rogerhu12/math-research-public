@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-dihedral-residual-support-on-the-rational-supersingular-locus**](results/R2119-dihedral-residual-support-on-the-rational-supersingular-locus.md) 已证明。在模二超奇异模中除去 Frobenius 范数，直接读出每个有理约化点的虚二次类群特征。p≡1 mod4 时原单点轨道至少有 h(−4p)/4−2 个本征形式，p≡3 mod4 且 x≠1728 时至少 2^{v₂(p+1)−2}h(−p)/3 个指定二幂型。由 287496 的二同源把固定 Q(i) 的二部非消失也补上。
+
+这些模二特征可能有多个不同的特征零提升，不能据此认定实际点与 CM 点的投影落在同一提升上。 对非平凡二面体特征查找唯一提升或给出提升数上界，并检验对有理 CM 生成系数的限制。
+
 [**R2119-negative-rational-p-torsion-when-r-is-not-one-modulo-p-squared**](results/R2119-negative-rational-p-torsion-when-r-is-not-one-modulo-p-squared.md) 已证明。单线负号有理 p 挠在 r 非 1 模 p² 时全部为 Z 的 p 部，故该范围内单线有理挠在 6 外两号均已完全确定。用分支范数构造和为零的环面函数代表，经满射影基上的模 p 表示与权过滤迫使额外挠要求 p²∣r−1。
 
 当 p²∣r−1 时权 p−1 的 Eisenstein 差确实可在模 p 两尖点同时消失，上述必要条件不是排除。 研究原有理点投影到指定解析秩一因子的约束，并检验是否可由同一投影处理未分辨的约化点。
