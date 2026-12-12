@@ -23,7 +23,7 @@ function encloseHuFarMouthShortcut(g,steps=2000,numerator=8,denominator=10,edgeP
  const J=[one],cs=[],sn=[];
  for(let i=0;i<steps;i++){const theta=[angleAt(i)[0],angleAt(i+1)[1]];cs.push(trig(theta,true));sn.push(trig(theta,false));J.push(add(J[i],mul(mul(k,du),sn[i])));}
  const C=J[steps/2];
- if(profileOnly)return {C,Jedge:J[edgeCount],B,W,lowAngle,angleAt,trig};
+ if(profileOnly)return {C,Jedge:J[edgeCount],B,W,J,sn,cs,du,lowAngle,angleAt,trig};
  function sign(c,K){const j=sub(K,mul(d,I(c)));return sub(mul(mul(I(c),j),sub(sq(j),p2)),mul(mul(d,p2),sub(one,sq(I(c)))));}
  function bracket(K){if(!numerator)return zero;let l=0,u=.15;
   const j=sub(K,mul(d,I(u)));
