@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：e02d862972d99f0705b53c3a8e23e8679ecf66a4。
+最近已读公开根与本题 README 的提交：3313daf9fbef51dfdd26afda0b731560b236b814。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -20,7 +20,7 @@
 
 [整时跨抛物纬至正帽](results/R940-the-entire-moving-hyperbolic-belt-enters-a-nonconstant-positive-curvature-region-and-can-turn-inwards.md) 半宽.36实带接K=.228+.012cos4φ，两侧含边全管、初滚球<1.49。另一固定负K还严得全圈p<0、Q向内。需续到正则极点。
 
-[整球标量方程](results/R940-two-scalar-fields-and-one-polynomial-gauss-equation-on-the-whole-material-sphere.md) 三镜下给共形因子与各时平均曲率，两次球谐标量逆严解Codazzi，Gauss为一个多项式残差，腰线转角给H线性迹。解实物。
+[整球标量式](results/R940-two-scalar-fields-and-one-polynomial-gauss-equation-on-the-whole-material-sphere.md) 严解Codazzi。[首算](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#whole-sphere-computation-with-a-moving-curvature-trace) 79时标量峰.22411、腰迹误.004825，需硬解主迹。
 
 [加速实支](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#the-actual-interior-focal-contacts-and-the-accelerated-motion) 步.043独查47姿，焦.98140、谱.00055338；远姿.00078149。以中盘为共同靶验十二弦。
 

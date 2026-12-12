@@ -339,3 +339,5 @@
 - 2026-12-12 03:50:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双向实位重建](results/R940-position-reconstruction-from-both-ends-with-integral-gauss-error-and-exact-patches.md) 保真腰与双帽，整球三镜，度量误≤2d+d²+λ(1−λ)B²，可直接用带符号的两重径向积分。管需验实位。
 
 - 2026-12-12 03:52:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[加速实支](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#the-actual-interior-focal-contacts-and-the-accelerated-motion) 步.043独查47姿，焦.98140、谱.00055338；远姿.00078149。以中盘为共同靶验十二弦。
+
+- 2026-12-12 03:52:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[整球标量式](results/R940-two-scalar-fields-and-one-polynomial-gauss-equation-on-the-whole-material-sphere.md) 严解Codazzi。[首算](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#whole-sphere-computation-with-a-moving-curvature-trace) 79时标量峰.22411、腰迹误.004825，需硬解主迹。
