@@ -1,0 +1,181 @@
+name: Reconstruct rigorous continuous-time prices from the already certified material cells
+on:
+  push:
+    branches: [larger-6b811939-physical-1050]
+    paths: ['.github/workflows/larger-6b811939-prove-the-high-pressure-time-core-directly-from-certified-material-prices.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spherical:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0]
+      max-parallel: 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      WORD: '0'
+      SECTION: ${{ matrix.part }}
+      PART: waist
+      ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
+      LAST_READ: 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Partial pull, compare all three rules, and restore exact source
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
+          export GIT_CONFIG_VALUE_0
+          git clone --quiet --depth=32 --filter=blob:none --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" source
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess
+          from base64 import b64decode
+          from urllib.request import Request,urlopen
+          def fetch(oid):
+              req=Request("https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,
+                          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              with urlopen(req,timeout=60) as f: obj=json.load(f)
+              assert 0<obj["size"]<100000,(oid,obj["size"])
+              raw=b64decode(obj["content"])
+              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
+              return raw
+          rules={"README.md":"6ca87415936647a893e6ea85735f96498077e27f","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          rules["README.md"]="aaab1fabd751117ca136844e2163e6442ee15917"
+          pathlib.Path("rules.json").write_text(json.dumps(rules))
+          pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
+          PY
+          python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
+          import json
+          for path in json.load(open("rules.json")): print("/"+path)
+          PY
+          git -C source checkout --quiet main
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin "$(cat old-read)"
+          cat > read_rules.py <<'PY'
+          import datetime,json,pathlib,subprocess
+          def git(*a): return subprocess.check_output(["git","-C","source",*a],text=True).strip()
+          old=pathlib.Path("old-read").read_text().strip()
+          git("pull","--quiet","--rebase","origin","main")
+          new=git("rev-parse","HEAD")
+          rules=json.load(open("rules.json"))
+          for path,expected in rules.items():
+              actual=git("rev-parse",new+":"+path)
+              diff=git("diff",old,new,"--",path)
+              if diff: print(diff,flush=True)
+              assert actual==git("rev-parse",old+":"+path) and actual.startswith(expected),(path,actual,expected)
+          print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
+          pathlib.Path("old-read").write_text(new+"\n")
+          PY
+          python read_rules.py
+      - name: Reconstruct exact time functionals for each material cell
+        run: |
+          pip -q install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > core.py <<'PY'
+          import os,io,json,hashlib,zipfile,math,time,subprocess
+          import urllib.request
+          from pathlib import Path
+          import numpy as np
+          from scipy.linalg import qr
+          from scipy.optimize import linprog
+          from flint import arb,arb_mat,arb_poly,ctx
+          ctx.prec=320
+          src=[[16634158457,"b926ba7a049ebf9d3f060ca7b3650a3edcc9a0bfe852dfb2fd8aa2183420896e","b0c449f6e02f9f60967a46cc5d3fe8dec10a152a121329aa91046e45a7c56161",1500000000],[16634541392,"bc33868d3532b2be5faf7d3a9d9f1832a6064c9730f1427512cd8564148b6241","74e1fdbdddc500847b5fef95fb118a9336b415323facb40d1e9aa940d8516aba",1500000000],[16634560712,"e79b68b32a3c40f6796098f0419f12c4d2939f83fcc84d84caed8691ec69c233","65c9506f03748bd7b192913f380c1d708541505e7c205fe0d6627fdc6727a20a",1500000000],[16635767301,"577abb86b104dcd5d8652a514b4d2e00ed902c8bd093b978b0c3e090f41e178a","3a0e75ec41950e018f0b30421c460b67dbf89e2ae23fcab5af592b4cb1386d3a",1500000000],[16634471668,"ff6045e5a76c5e57196b6fbd690d71bd97d589f8a4d50cc22054ddc50e1ee438","d8f5d5ec39b951fb22f168d5d6c33ea2816329d837dd0bb96a1e2b87d5cb878b",1480000000]]
+          vals={}
+          for aid,sha,inside,mult in src:
+              url='https://api.github.com/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(aid)+'/zip'
+              req=urllib.request.Request(url,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+              with urllib.request.urlopen(req,timeout=120) as f:raw=f.read()
+              assert hashlib.sha256(raw).hexdigest()==sha
+              with zipfile.ZipFile(io.BytesIO(raw)) as box:z=box.read('coupled-report.json')
+              assert hashlib.sha256(z).hexdigest()==inside
+              j=json.loads(z);assert (j['pair'],j['N'],j['d'])==(36,64,8)
+              for i,side,n,M,margin,rows in j['records']:
+                  assert (i,side) not in vals and n==len(rows) and margin>0 and min(x[0] for x in rows)==M and min(x[1] for x in rows)>0
+                  vals[i,side]=[r[0] for r in rows]
+          clock=sorted({i for i,k in vals});assert clock==list(range(41))
+          M=np.array([vals[i,0]+vals[i,1] for i in clock],dtype=np.int64)
+          nmat=len(vals[0,0]),len(vals[0,1]);assert sum(nmat)==M.shape[1] and nmat==(1234,802)
+          cost=np.nextafter(1e9/M,np.inf);N=16
+          def ab(x):
+              n,d=float(x).as_integer_ratio();return arb(n)/d
+          def alpha(n,i):
+              if i==0:return arb(0)
+              if i==n:return arb(1)
+              if 2*i==n:return arb(1)/2
+              return (1-(arb.pi()*i/n).cos())/2
+          us=[alpha(64,i) for i in clock];lo=us[0];span=us[-1]-lo
+          def cheb(z):
+              T=[1+0*z,z]
+              for j in range(2,N+1):T.append(2*z*T[-1]-T[-2])
+              return T
+          V=[cheb((2*(u-lo)/span)-1) for u in us]
+          D=np.array([[float(w) for w in row] for row in V])
+          ix=qr(D.T,mode='economic',pivoting=True)[2][:N+1]
+          inverse=arb_mat([[V[j][k] for j in ix] for k in range(N+1)]).inv()
+          Aeq=np.c_[D.T,-D.T]
+          # Every signed floating candidate is independently made into an exact functional with a directed Arb residual.
+          def feasible_weights(target,c):
+              b=np.array([float(v) for v in target])
+              opt=linprog(np.r_[c,c],A_eq=Aeq,b_eq=b,bounds=(0,None),method='highs')
+              if not opt.success:return None
+              w=opt.x[:len(us)]-opt.x[len(us):];lam=list(map(ab,w))
+              ix0=np.nonzero(w)[0].tolist()
+              rem=arb_mat([[target[k]-sum((lam[j]*V[j][k] for j in ix0),arb(0))] for k in range(N+1)])
+              dz=inverse*rem
+              for k,j in enumerate(ix):lam[j]=lam[j]+dz[k,0]
+              return np.array([np.nextafter(float(abs(v).upper()),np.inf) for v in lam])
+          def output(target):
+              cand=[cost.max(axis=1),np.ones(len(us)),cost[:,np.argmax(cost.sum(axis=0))]]
+              best=np.full(M.shape[1],np.inf)
+              for it in range(4):
+                  if it==3:cand.append(cost[:,np.argmax(best)])
+                  lam=feasible_weights(target,cand[it])
+                  if lam is not None:
+                      x=(lam@cost)*(1.+3e-14)+1e-12
+                      best=np.minimum(best,np.nextafter(x,np.inf))
+              assert np.isfinite(best).all()
+              return [float(best[:nmat[0]].max()),float(best[nmat[0]:].max())]
+          def row_bounds(a,b):
+              x=arb_poly([2*(a-lo)/span-1,2*(b-a)/span]);pol=cheb(x)
+              betas=[]
+              for j in range(N+1):
+                  y=[sum((p[k]*math.comb(j,k)/math.comb(N,k) for k in range(j+1)),arb(0)) for p in pol]
+                  betas.append(output(y))
+              return np.max(betas,axis=0).tolist()
+          witness=alpha(256,143)
+          at=output(cheb(2*(witness-lo)/span-1))
+          print('TRUE_OLD_WITNESS_NEW_PRICE',at,flush=True)
+          out=[];started=time.monotonic()
+          for i in range(len(us)-1):
+              for half in range(2):
+                  a=us[i]+(us[i+1]-us[i])*half/2;b=us[i]+(us[i+1]-us[i])*(1+half)/2
+                  out.append([i,half,row_bounds(a,b)])
+              if i%5==4:print('HALF_NODE_PRICE',i,out[-2:],flush=True)
+              if time.monotonic()-started>2700:
+                  subprocess.run(['python','read_rules.py'],check=True);started=time.monotonic()
+          thresholds={}
+          for t in [.67,.69,.70,.72,.74,.75,.76,.77,.78,.78152]:
+              spans=[]
+              for k,(_,_,p) in enumerate(out):
+                  if max(p)>t:continue
+                  if spans and spans[-1][1]==k:spans[-1][1]=k+1
+                  else:spans.append([k,k+1])
+              thresholds[str(t)]=spans
+          f=Path('spectral-core.json');f.write_text(json.dumps(dict(cells=nmat,clock=clock,witness=at,theta_pi=143/256,bounds=out,thresholds=thresholds),allow_nan=False)+'\n')
+          print('CORE_INTERVALS',thresholds,'SHA256',hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
+          PY
+          python -u core.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2975-high-pressure-exact-time-envelope
+          path: spectral-core.json
+          retention-days: 30
