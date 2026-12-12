@@ -1,12 +1,14 @@
 # Original actions for R1546
 
-These ten original budgets used the dedicated workflow `.github/workflows/larger-6b811939-osc-exact.yml` on the science branch `osc-s4-signed-physical-lengths-20261209`. Each trigger below identifies the exact workflow inputs and environment. Each row preserves the original compact scalar-record Git blob, including the returned rows, actual pull head and read time. Artifact tuples give archive ID, bytes and SHA-256 in that order. The two initial support producers are already tracked under scripts/r1539 and scripts/r1545; the remaining producers are in scripts/r1546. Scripts/r1539 contains their original world, oblique-world and rolling-hull parents, and scripts/r1524 supplies the directed Frenet parent. Resolve files in the same last-writer order as the linked immutable trigger, taking its listed SHA and verified byte length before extracting its `files` entries. The mathematical source, pinning and environment are retained independently of the artifact lifetime.
+[Full original manifest and recovery information](https://github.com/Rogerhu12/math-research-public/blob/bf14a7695cfe196327b5b8e3898a4119c762497a/topics/visible-flex-larger-amplitude/notes/2026-12-10-r1546-actual-signed-cap-budgets.md)
+
+These ten original budgets used the dedicated workflow `.github/workflows/larger-6b811939-osc-exact.yml` on the science branch `osc-s4-signed-physical-lengths-20261209`. Each trigger below identifies the exact workflow inputs and environment. Artifact tuples give archive ID, bytes and SHA-256 in that order. The two initial support producers are already tracked under scripts/r1539 and scripts/r1545; the remaining producers are in scripts/r1546. Scripts/r1539 contains their original world, oblique-world and rolling-hull parents, and scripts/r1524 supplies the directed Frenet parent. Resolve files in the same last-writer order as the linked immutable trigger, taking its listed SHA and verified byte length before extracting its `files` entries. The mathematical source, pinning and environment are retained independently of the artifact lifetime.
 
 ## initial-support
 
-49x8192/32768, eta4e-8/1.2e-7, h0=3/16, unsigned-width .024 after signed .001. Source `2c842a911f5ead700550bec1d80b5b7e97f68050`. [Original run 48453087048](https://github.com/Rogerhu12/math-research-public/actions/runs/48453087048). Trigger `9ed14b8a0fe9510ceb8f31c028ccf0998b2a2fc6`, workflow `a66a303387e916b18e23a77438e2032a0afa9f57`. Scalar record `641f9f344be64a6c623a734049aec96a1c151180` (9050 bytes).
+49x8192/32768, eta4e-8/1.2e-7, h0=3/16, unsigned-width .024 after signed .001. Run 48453087048 at `9ed14b8a0fe9510ceb8f31c028ccf0998b2a2fc6`.
 
-148833987431 (32768, 1.2e-7) / 148833987779 (8192, 1.2e-7) / 148833987801 (8192, 4e-8) / 148833988422 (32768, 4e-8).
+(32768, 1.2e-7) / (8192, 1.2e-7) / (8192, 4e-8) / (32768, 4e-8).
 
 ```
 16358195838 160 63d943950da3ae3a7ba29f37281bd5b4acd36c5150984044b6a0713725116240
@@ -17,9 +19,9 @@ These ten original budgets used the dedicated workflow `.github/workflows/larger
 
 ## initial-support-sym
 
-same four finite cloud words with exact half-turn averaging, modified pole inverse. Source `1507fe6fd32c4eb6dd873a186e5c3472c692a66e`. [Original run 48454119372](https://github.com/Rogerhu12/math-research-public/actions/runs/48454119372). Trigger `7aa4d63353190d32018d12d7b3372a9d3bc36d26`, workflow `05c058e4ee0020cf6d74480d4d40ffd422eeac85`. Scalar record `7cce73b379d1fa2d110907ffe4386a4feadb115f` (11931 bytes).
+same four finite cloud words with exact half-turn averaging, modified pole inverse. Run 48454119372 at `7aa4d63353190d32018d12d7b3372a9d3bc36d26`.
 
-148837557138 (32768, 1.2e-7) / 148837557317 (32768, 4e-8) / 148837557411 (8192, 4e-8) / 148837557513 (8192, 1.2e-7).
+(32768, 1.2e-7) / (32768, 4e-8) / (8192, 4e-8) / (8192, 1.2e-7).
 
 ```
 16358387861 717 1ff0e474014cfda7dc9223774ba750f12d361c6008865e053ac459f45d738453
@@ -30,9 +32,9 @@ same four finite cloud words with exact half-turn averaging, modified pole inver
 
 ## true-polar-ball
 
-B=.26/.31, H=.540/.546, three states, genuine compact maximum. Source `bce9b2179296f4f6c7f5c4677cc29d4295079095`. [Original run 48456424463](https://github.com/Rogerhu12/math-research-public/actions/runs/48456424463). Trigger `e984700fffdaff40a8215a938a63f5aa2adc43a6`, workflow `f4ccb7d146db617b9b3da0676afda67be101cbdb`. Scalar record `ca32464c60fa39e29b260a9b8413a956d08a8ae8` (17516 bytes).
+B=.26/.31, H=.540/.546, three states, genuine compact maximum. Run 48456424463 at `e984700fffdaff40a8215a938a63f5aa2adc43a6`.
 
-148845545488 (0.26, 0.540) / 148845545823 (0.26, 0.546) / 148845545832 (0.31, 0.540) / 148845545932 (0.31, 0.546).
+(0.26, 0.540) / (0.26, 0.546) / (0.31, 0.540) / (0.31, 0.546).
 
 ```
 16359775146 1097 ef371dcc6022fee379547e374b294ed7c39e304bdafd03e9afe515808ab07c36
@@ -43,7 +45,7 @@ B=.26/.31, H=.540/.546, three states, genuine compact maximum. Source `bce9b2179
 
 ## polar-graft-bound
 
-B=.31, H=.54, ro=.00165, L=3.7, lambda2.1..3.1, Arb100, 10x80x72. Source `07f92e61d3951e96f7624db70c018732f0e1b98e`. [Original run 48458304692](https://github.com/Rogerhu12/math-research-public/actions/runs/48458304692). Trigger `74a93b6fa9e08046c1bcd8fd33d01a23c67f8453`, workflow `426c090f07d81d5d46a7b388a5d135c497f638c7`. Scalar record `38fb410d6f33f91a5829687da8325b3adfe73b54` (2122 bytes).
+B=.31, H=.54, ro=.00165, L=3.7, lambda2.1..3.1, Arb100, 10x80x72. Run 48458304692 at `74a93b6fa9e08046c1bcd8fd33d01a23c67f8453`.
 
 148851962343 all 57600 boxes.
 
@@ -55,9 +57,9 @@ Pre-arithmetic loader failure 48457685115, trigger 5e0bbff5b5836fd0c73033fceb93e
 
 ## endpoint-charge
 
-true endpoints (27/32,7/8,1), Q96/192/384 plus independently directed hard word. Source `47e59de007ba2661efa3778b36b6b0b53502982c`. [Original run 48458462150](https://github.com/Rogerhu12/math-research-public/actions/runs/48458462150). Trigger `8cab73b8258c29ef77e4afa147d4a3e6c41b382a`, workflow `69ae1a85dbdd438e0531883d921d6ed66b291037`. Scalar record `39b14f78c77b0b8b5d793930d65a534776fec824` (18081 bytes).
+true endpoints (27/32,7/8,1), Q96/192/384 plus independently directed hard word. Run 48458462150 at `8cab73b8258c29ef77e4afa147d4a3e6c41b382a`.
 
-148852491519 (192) / 148852491917 (96) / 148852492018 (384) / 148852492036 (hard).
+(192) / (96) / (384) / (hard).
 
 ```
 16360880310 1467 45f12404fffb0dcd7a8b851013c8e456cd8495e74f6b46f5c5f521d7959ba862
@@ -68,9 +70,9 @@ true endpoints (27/32,7/8,1), Q96/192/384 plus independently directed hard word.
 
 ## actual-cap-step
 
-56/104 centers, spin/stretch, h0+1/4096,1/1024,1/256, physical seed/reimposed two-jets. Source `fd9fb71ffb829b62df639b686e3e97b5d1c8c4f1`. [Original run 48457485874](https://github.com/Rogerhu12/math-research-public/actions/runs/48457485874). Trigger `03f821363835d8cc964345483ba6481486f53dd4`, workflow `7681585f5e69fc31862973bd3a945a0436ee1946`. Scalar record `573091cd96f9a2339e05813e8221a12484892a1a` (17480 bytes).
+56/104 centers, spin/stretch, h0+1/4096,1/1024,1/256, physical seed/reimposed two-jets. Run 48457485874 at `03f821363835d8cc964345483ba6481486f53dd4`.
 
-148849161250 (104, spin) / 148849161583 (104, stretch) / 148849161624 (56, stretch) / 148849161771 (56, spin).
+(104, spin) / (104, stretch) / (56, stretch) / (56, spin).
 
 ```
 16360530460 13670 7cfd21d72d4923f77ec4ffdb4f4128dce4c859abd0c76c31e2946b67a8583c45
@@ -81,9 +83,9 @@ true endpoints (27/32,7/8,1), Q96/192/384 plus independently directed hard word.
 
 ## broad-signed-pole
 
-a=.032/.055, ro=.014/.022, log width1.4/1.9/2.5, two states. Source `788e8aff44a99e52e8b8e2180d12ea1f1647617b`. [Original run 48458858448](https://github.com/Rogerhu12/math-research-public/actions/runs/48458858448). Trigger `2264ede2bba149fe51d68cb0a5ef32d38082716f`, workflow `33434c638211beb1ca8635517c2389910dc83ff9`. Scalar record `58dbda658b67e16f09e4e4e0920cf836815908a4` (16754 bytes).
+a=.032/.055, ro=.014/.022, log width1.4/1.9/2.5, two states. Run 48458858448 at `2264ede2bba149fe51d68cb0a5ef32d38082716f`.
 
-148853826824 (0.055, 0.014) / 148853827232 (0.032, 0.022) / 148853827275 (0.055, 0.022) / 148853827383 (0.032, 0.014).
+(0.055, 0.014) / (0.032, 0.022) / (0.055, 0.022) / (0.032, 0.014).
 
 ```
 16360985057 660 8c8fafc3040b5b25a125bb052ece0b9d28f2d37a595a5a479831c9e3584eca1d
@@ -94,9 +96,9 @@ a=.032/.055, ro=.014/.022, log width1.4/1.9/2.5, two states. Source `788e8aff44a
 
 ## wide-actual-step
 
-104/176 centers, slow/flux, three finite steps plus independent support-facet directions. Source `94f85d9b5682515d38ea159cb016c6c421c67d7b`. [Original run 48459546474](https://github.com/Rogerhu12/math-research-public/actions/runs/48459546474). Trigger `eb70ca3883859a101d1d02dfdad066d8111ce039`, workflow `ae70048c9375305af90fe19ab1e9b52e93bb1687`. Scalar record `52d5b2a3d4b9876d07d039f1b9b82f0e9b4e23d7` (22532 bytes).
+104/176 centers, slow/flux, three finite steps plus independent support-facet directions. Run 48459546474 at `eb70ca3883859a101d1d02dfdad066d8111ce039`.
 
-148856144982 (104, flux) / 148856145240 (176, slow) / 148856145335 (176, flux) / 148856145348 (104, slow).
+(104, flux) / (176, slow) / (176, flux) / (104, slow).
 
 ```
 16361470328 22594 40f4ea8daee63c1dbd2d83502ec52c6e04db9d08cc7be2e28c54a4cfd45d58b6
@@ -107,9 +109,9 @@ a=.032/.055, ro=.014/.022, log width1.4/1.9/2.5, two states. Source `788e8aff44a
 
 ## translation-strip
 
-apex .535/.545 by transverse curvature 2.5/4, triaxial support and exact finite translation disk. Source `9991aabfa5b32775a81852a1f70e4e544c66b1d2`. [Original run 48461105500](https://github.com/Rogerhu12/math-research-public/actions/runs/48461105500). Trigger `358403eb30f243a201d83ad5f0e498374ca9f9a7`, workflow `0c2e69ebf23a5f6bdf1ba1b105b0c57b9c34f2b2`. Scalar record `8d343eec6af101a1fcd6db71ae9fb67c42c98167` (13370 bytes).
+apex .535/.545 by transverse curvature 2.5/4, triaxial support and exact finite translation disk. Run 48461105500 at `358403eb30f243a201d83ad5f0e498374ca9f9a7`.
 
-148861381528 (0.545, 2.5) / 148861381992 (0.535, 2.5) / 148861382200 (0.545, 4) / 148861382323 (0.535, 4).
+(0.545, 2.5) / (0.535, 2.5) / (0.545, 4) / (0.535, 4).
 
 ```
 16361487739 611 d13d682919b787790eb27615d8f26a82c0064f551dfe8f764f2ef971b83e7f95
@@ -120,9 +122,9 @@ apex .535/.545 by transverse curvature 2.5/4, triaxial support and exact finite 
 
 ## downward-shoulder
 
-apex .5325/.536 by longitudinal axes {.14,.22}/{.29,.36}, curvature-integrated inward shoulder, 4320 joined candidate profiles. Source `1ad354bf768a54d24cde77d50d8ced1cbfde061d`. [Original run 48462191522](https://github.com/Rogerhu12/math-research-public/actions/runs/48462191522). Trigger `14cd32cb37624a15139f741e0657b49f020874e5`, workflow `68279c57621361de078d0a5fdf35af856672cbbf`. Scalar record `430b5e261bb2eb1bd8182c19d2c8a0489eac9799` (17565 bytes).
+apex .5325/.536 by longitudinal axes {.14,.22}/{.29,.36}, curvature-integrated inward shoulder, 4320 joined candidate profiles. Run 48462191522 at `14cd32cb37624a15139f741e0657b49f020874e5`.
 
-148865065236 (0.5325, 2) / 148865065589 (0.5325, 1) / 148865065603 (0.536, 1) / 148865065657 (0.536, 2).
+(0.5325, 2) / (0.5325, 1) / (0.536, 1) / (0.536, 2).
 
 ```
 16362246673 1006 8a1a0132a1832eb7af96e9b29726ea3f95fa786902145995cbf7ade50547c10d

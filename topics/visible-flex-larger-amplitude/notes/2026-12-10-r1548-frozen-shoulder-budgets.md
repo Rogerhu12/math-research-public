@@ -1,5 +1,7 @@
 # R1548 original inputs and directed budget
 
+[Full original manifest and recovery information](https://github.com/Rogerhu12/math-research-public/blob/bf14a7695cfe196327b5b8e3898a4119c762497a/topics/visible-flex-larger-amplitude/notes/2026-12-10-r1548-frozen-shoulder-budgets.md)
+
 This is an inventory of completed original computations, not a request to rerun them. The theorem is [R1548](../results/R1548-a-frozen-s4-strip-pays-initial-space-and-finite-curvature.md). Scientific arrays stay in their original native artifacts; committed source and parameters restore their producers.
 
 ## Original physical-word producer
@@ -46,20 +48,7 @@ Part|Job|Artifact|ZIP bytes|ZIP SHA-256
 
 The scalar log SHA-256 values, in part order, are 4f4045d5162a6adc3c39ad282fb7d65353f518d5ee242be6efb14ecbd083b338, e7458db29243efc4ec5305c2df4ac5d61bb13cc871a14d17d555f160ee9aa3ca, aaaa47545dfeca412728dbdaa007f9004c288d88658bb68d1ed310b202061860, and aae350eb18172cc53a31ea0916c1a3ab4ef6918ce3854d11e4ae9bfd4e62b33e. Their complete scalar records and the accepted spatial cover remain in those artifacts.
 
-## Actual instruction reads
-
-Every following entry is an actual native partial-clone pull of main, followed by all three README comparisons.
-
-Part|UTC|Main commit read
--|-|-
-0|2026-12-10 03:37:54.369849900|fcf7919ee4c45a0dbc592d11447f4a1765eaa764
-1|2026-12-10 03:37:49.894909739|056c9605d03836756d442879da988fae4d66e47a
-2|2026-12-10 03:37:51.473757171|ab0bb295035b0960f52a751f499c35941e47830c
-3|2026-12-10 03:37:51.412631771|ab0bb295035b0960f52a751f499c35941e47830c
-
-All matched root README b9484a599d60e395cafa7258690df32bca330fc2, topic README ae89a2f979b9505f32f3c8fe44a30b97d63e249e and sister README 0fcd0958b4c11d310601a8add083087d6c038b90. The baseline was 399122ec09e684825d76d850988b2650ded6e9c2.
-
-The local native-launch transport stalled before either new branch existed and before any science started; that administrative attempt was interrupted. Only the original trigger above ran this directed budget. The earlier GitHub primary-quota interruption and executor reconnects did not cause a replay of the optimizer or a cancellation of an original scientific budget.
+A transport failure preceded the launch. The original run finished once, with its full scientific budget.
 
 ## The whole metric remains open
 

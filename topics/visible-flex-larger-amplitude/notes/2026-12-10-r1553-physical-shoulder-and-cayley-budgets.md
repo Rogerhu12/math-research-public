@@ -1,5 +1,7 @@
 # Four finite common-metric and initial-cap budgets after R1553
 
+[Full original manifest and recovery information](https://github.com/Rogerhu12/math-research-public/blob/bf14a7695cfe196327b5b8e3898a4119c762497a/topics/visible-flex-larger-amplitude/notes/2026-12-10-r1553-physical-shoulder-and-cayley-budgets.md)
+
 **Status: physical numerical screens.** The R1553 positive scalar extension uses the R1537 initial metric. The following original words instead use their own stated physical initial disk. Every hard edge keeps the R1524 material labels. An observed failure of one finite word imposes no intrinsic lower bound on the complete problem.
 
 Original run|Physical input and result
@@ -13,26 +15,26 @@ On an oriented sphere frame write $Q^T\partial_iQ=[\Omega_i]_\times$ and $v=\nab
 
 ## Reproducibility
 
-Literal Python sources are in scripts/r1553/. Restore the named parent source bundles in their original workflow. Each complete compact return below records all original jobs, full scalar results, actual pull/read times, unchanged governing README identities and native artifact IDs, sizes and SHA-256 digests. All four scientific budgets finished naturally. Their large physical arrays remain in the original native archives.
+Literal Python sources are in scripts/r1553/. Restore the named parent source bundles in their original workflow. Archive entries give ID, byte count and SHA-256. All four scientific budgets finished naturally. Their large physical arrays remain in the original native archives.
 
-- Run 48478763615. Source `inward-shoulder-positive-variable.json` e381fa31cb5dcd26b045e186ac84e1e2c2f4f3ff / 9819 B. Trigger 52dc32fc672728ad32824bdcdff9a1168ab7983e, workflow 8026f0c984745e4b5b3e42be8f368ba9e3868258. Jobs 148920781633, 148920781836, 148920781920, 148920781924, 148920781960, 148920782080. Complete compact return d4ac19ea647c823af05dcda8ca0f569c704a2f96 / 26226 B. Original native archives (ID / bytes / SHA-256):
+- Run 48478763615. Source `inward-shoulder-positive-variable.json` at 52dc32fc672728ad32824bdcdff9a1168ab7983e.
   - 16370730503 / 6373 / 4aae780107d0203a8e685efc7328690f5d08f0cb2a62f9e8c028b99dc738fd26
   - 16370655846 / 345636 / 46ee72b989baa96625e4b641b4568ea4109ac6237b5c8b40fc8d870e5cc6c58a
   - 16370351438 / 343054 / db49983cb33e7dd59c3b540d075b0ae43a41d0ec96cf11245ace6609dc974a72
   - 16369963655 / 343068 / bb5cfd51e6c2b057169ae4ffe8ad24b4d7e59141881d190f027909fe18f3f339
   - 16369660843 / 345628 / 99a5e2722efd5cd9b02c361a839f0c640ffe2e96526c4675967d36de284d83c6
   - 16369169969 / 6394 / 1c6fb4f9a356a16cf258d0c3622d71932523062f3a3715ebf254d9c426b611fd
-- Run 48480410262. Source `joint-initial-world.json` 0266b66c31e152b42cbbf49385799b975a90b8d2 / 11090 B. Trigger e35e0ce3656a3df3181ce75a1a7d1705c44a7bf8, workflow 9784c659012192878d7430a8077701d938e7bc61. Jobs 148926311400, 148926311920, 148926312035, 148926312056. Complete compact return cddb9e2b5a7ae47bba920c1b44039741510a6160 / 42102 B. Original native archives (ID / bytes / SHA-256):
+- Run 48480410262. Source `joint-initial-world.json` at e35e0ce3656a3df3181ce75a1a7d1705c44a7bf8.
   - 16371590275 / 11158 / 03adff9400a77923d0ddb8c1ce817697c19f12831db781910e2705557eacf83b
   - 16370697068 / 14681 / de520abf45a1a177cd320425ba4c62a195a330782a857ce71f90be2e140e1021
   - 16370057685 / 14762 / 0fcec85bb8dd0ac1a8fcbdd576a867d6afa526c03b0043ea8401041652cbafc8
   - 16369613328 / 11192 / 02f1afe0012c4648cc65f8aa5adaee7bf508f09cd523471463d41f2be79812d9
-- Run 48481966698. Source `reciprocal-cartan-cap.json` 80936189710e6cc7aabfa56d1490f75c8e5e8407 / 16983 B. Trigger 79be835388298a1c9bbe538650f0a6cd5f6687d0, workflow ffeff6173db630a4749425b39c9c67ed23ca414d. Jobs 148931491576, 148931491969, 148931492069, 148931492165. Complete compact return 8b5bdc188c5cda6997fe1eaa0e7e72d6dbe2af30 / 35390 B. Original native archives (ID / bytes / SHA-256):
+- Run 48481966698. Source `reciprocal-cartan-cap.json` at 79be835388298a1c9bbe538650f0a6cd5f6687d0.
   - 16371495455 / 24764 / 5fec32a14da8e1b61a463816976b96ae6d88d110781f82878e707b5bc189d27e
   - 16371165580 / 35170 / 952613ec324e7e5f5df94e6ac44d7cc75b131dccae834808a22fc20c586d7b44
   - 16370078920 / 34951 / 7217bbe436e8202d728c329deb7245324b34bca70e1ca09ad5759de408c00cb2
   - 16369454884 / 24801 / 39b0fef3df8d2bc3342a338656d0978502e0132ba3904a768d8a9a0cef6dc5fc
-- Run 48483109268. Source `frozen-cayley-audit.json` 2d490963dc02cf80820e83e0bcd9e6f7861063cd / 4791 B. Trigger 1a6c718d75791a6f6fa80b54d61369bf40e5bbf7, workflow fb9b3f21de1a9616eaefd5b20bafefa2bf8292b0. Jobs 148935305855, 148935306296, 148935306305, 148935306344. Complete compact return 9cea039d0361080702adcc2abd29e0f47b6de66f / 30783 B. Original native archives (ID / bytes / SHA-256):
+- Run 48483109268. Source `frozen-cayley-audit.json` at 1a6c718d75791a6f6fa80b54d61369bf40e5bbf7.
   - 16371755446 / 1402 / 102c1e262d0753f30cb07e4412421989edc647ce185735fbc80499e454381237
   - 16371166419 / 1395 / adb4e1630cda64b5d324e89e97edd1e7e11e8ed822cf751be7af2f80910c0802
   - 16370229673 / 4331 / d4748f137a45fd1764ad6fb46105a6771cee2b13ded096a56c5dce21a54fccde

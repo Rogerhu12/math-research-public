@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 37d38d15edce72866ae21358f516179409c432e7
+Latest README comparison: c2daa728c6ad6ca05337754673e5d9afdbf26676
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -49,3 +49,5 @@ Latest README comparison: 37d38d15edce72866ae21358f516179409c432e7
 [R2890](results/R2890-strict-benefit-of-freeing-the-mark-in-a-two-mesh-response.md) 21 钟两种初面网格计 125 维的离散模型。保留腰点时无移动罚的响应最坏平方费在 (.6274189,.6274291)，释放后在 (.3907284,.3907392)。实际位姿另验。
 
 [R2894](results/R2894-static-convex-jet-problems-with-independent-choices-at-dense-times.md) 给连续法向场后，只对稠密时刻各自解有限凸一喷条件。共用一个空间 Lipschitz 界就可取极限、拼接、光滑化，保整时容差、.33066 厚度与位移；可行性待解。
+
+[双钟数值证据](notes/2026-12-12-joint-initial-surface-fine-stress.md) 共同初面取 R2722 第 13 行加 434 网格联立修正。31/48 和 1/3 两套独网均低于 .01 ppb，须做全材料和全时检验。
