@@ -87,6 +87,7 @@ def design(bank,c,nu):
     a=np.vstack(metrics);b=np.concatenate(bias);l=np.vstack(laws);lb=np.concatenate(lbias)
     er=np.vstack(edges);eb=np.concatenate(ebias)
     keep=pair.signed_loads(bank[1.][2],bank[1.][1],avg.shared);end_D=bank[1.][3]
+    print('SIGNED FINITE HU WORLD LOAD GATES',[pair.signed_step_gate(k,end_D,avg.shared) for k in keep],flush=True)
     def with_slack(rows,index):
         tail=np.zeros((len(rows),4));tail[:,index]=-1.
         return np.c_[rows,tail]
