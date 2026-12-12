@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2763：One absolute Galois element projects every regular tame fold onto its original diagonal across all large study primes
 
 单一绝对 Galois 元在所有大研究素数上对旧伴随曲线作用为三次旋转，在每一正则等级的全部新系统上作用为一。任意有限组可用同一枚好素数使 $(T_s-2)F_q=-3F_q^{\rm old}$ 同时成立。[完整证明](results/R2763-one-absolute-galois-element-projects-every-regular-tame-fold-onto-its-original-diagonal-across-all-large-study-primes.md)。
+
+### R2764：Lossless global Tate-module maps at an inert switch and the original finite and singular Kummer coordinates
+
+惯切换两符号各有无损全局 $G_{\mathbf Q}$ 等变映射 $T_pJ^\pm\to B[p^h]$。每个连通点的环面读数与任一点的分量读数分别给其有限和奇异 Kummer 坐标。[完整证明](results/R2764-lossless-global-tate-module-maps-at-an-inert-switch-and-the-original-finite-and-singular-kummer-coordinates.md)。
