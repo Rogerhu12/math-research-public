@@ -7,14 +7,15 @@ permissions:
   contents: read
   actions: read
 jobs:
-  jets:
+  science:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 290
     strategy:
       fail-fast: false
+      max-parallel: 5
       matrix:
-        level: [0,1,2]
-        side: [0,1]
+        level: [0,2]
+        part: [0,1,2,3,4,5,6,7,8,9]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -34,212 +35,132 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: spline-signed-common
-          run-id: 48887082895
+          name: new-fit-input
+          run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
       - uses: actions/download-artifact@v4
         with:
-          pattern: new-shape-${{ matrix.level }}-*
+          pattern: new-shape-*
           run-id: 48899753979
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/data/fresh
-      - name: Enclose all signed spatial jets of the actual ten material positions
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: continuous-fresh-*
+          run-id: 48907481674
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/data/accepted
+      - name: Solve for a new physical displacement at each actual time on the fixed starting surface
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
-          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cat > freshjets.py <<'PROGRAM'
-          """Signed native material jets of the thirty actual position increments, on their stored nonuniform knots."""
+          old=ebd316c10faefc9e2b960d4251a8a4c2136e8464
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$old"
+          git -C "$RUNNER_TEMP/readout-repo" show "$old":.github/workflows/larger-6b811939-spatial-four-fans-1661.yml > body.yml
+          python - <<'FETCH'
           from pathlib import Path
-          import sys,json,hashlib
+          src=Path('body.yml').read_text()
+          a=src.split("          cat > continuous_fresh.py <<'PHYSICAL'\n",1)[1].split("          PHYSICAL\n",1)[0]
+          Path('continuous_fresh.py').write_text(''.join(l[10:] if l.startswith(' '*10) else l for l in a.splitlines(keepends=True)))
+          FETCH
+          cat > phasewise.py <<'SOLVE'
+          """Whole-time damped physical spline solves computed from the actual current Gram residual."""
+          from pathlib import Path
+          import gc,hashlib,json,sys
           import numpy as np
-          from flint import arb,ctx
-          import spline201 as S
-          import rational201 as R
+          import scipy.sparse as sp
+          import adaptive as A
+          import curved as C
+          import joined as J
+          import three as T
+          import fixed_local as S
+          import field as U
+          import continuous_fresh as M
+          from implicit_lib import adj,inverse
           
-          def run(level,side):
-              ctx.prec=200;s=S.S;files=sorted(Path('fresh').glob('new-field-%d-*.npz'%level));assert len(files)==10
-              alljet=[];times=[];scale=[]
-              for p in files:
-                  with np.load(p,allow_pickle=False) as d:
-                      z=d['coeff'];kn=[d[k] for k in ('x','y','q')];times.append(float(d['time']))
-                  peak=max(float(np.max(abs(z))),1e-240);plans=[R.plan(kn,s.X,s.geom.R,s.seam,h) for h in range(3)]
-                  rr=S.old_ranges([R.q(x)*R.q(s.geom.R if side else s.X) for x in kn[side]],list(map(R.q,s.yk if side else s.xk)))
-                  qq=S.old_ranges([R.qa(R.q(x))*arb.pi()/2 for x in kn[2]],[(arb(j)/12).atan()*2 for j in range(13)])
-                  out=np.empty((2,len(rr),12,5,3));off=0
-                  for h,(zp,em,P,m,nb,ax,mark) in enumerate(plans):
-                      n=zp.shape[1]*P.shape[1]+len(m);c=z[off:off+n];off+=n
-                      cut=slice(nb,None) if side else slice(0,nb)
-                      sc=(zp[cut]@c[:-len(m)].reshape(zp.shape[1],P.shape[1]))@P.T;hm=em[cut]*c[-len(m):]
-                      e=4.2e-12*peak+1.e-230
-                      raw=S.native(sc,hm,e,e,(ax[side],ax[2]),None,m,h,S.trigtable(kn[2],m,h))
-                      b=S.remap(S.jets(raw,side,ax[side]),rr,qq).transpose(1,2,3,0)
-                      pad=5e-13*np.max(abs(b),axis=0)+1.e-220
-                      out[:,:,:,:,h]=b+np.stack((-pad,pad))
-                  assert off==len(z) and np.all(out[0]<=out[1]) and np.isfinite(out).all()
-                  alljet.append(out);scale.append(float(np.max(abs(out))))
-              a=np.array(alljet);assert np.all(np.diff(times)>0)
-              stem='freshjet-%d-%d'%(level,side);np.savez_compressed(stem+'.npz',t=times,bounds=a)
-              p=Path(stem+'.json');mx=np.max(abs(a),axis=(0,1,2,3))
-              p.write_text(json.dumps(dict(level=level,chart=side,t=times,jet=mx.tolist(),sha=hashlib.sha256(Path(stem+'.npz').read_bytes()).hexdigest()),allow_nan=False))
-              print('FRESH_SIGNED',level,side,mx.tolist(),float(np.linalg.norm(mx[:2])),hashlib.sha256(p.read_bytes()).hexdigest())
+          def clipped_direction(G,f):
+              r=C.residual(f);target=.45*C.size(r);H,_=G.normal(f,np.ones(len(f)))
+              solve=inverse(H+8.e-11*sp.diags(np.maximum(H.diagonal(),1.e-9)));del H
+              mark=C.fixed_mark(G);v=solve(mark);p=C.clip(r,target);u=np.zeros_like(r);den=mark@v;assert den>0
+              for it in range(24):
+                  z=solve(adj(G,f,p-u-r));z-=v*((mark@z)/den)
+                  h=r+C.linear(f,G,z);p=C.clip(h+u,target);u+=h-p
+              del solve;gc.collect()
+              return z*1.e-6
+          
+          def maximum(M):
+              a=M[:,0,0];b=M[:,1,1]
+              return float(np.max(.5*(a+b)+np.hypot(.5*(a-b),M[:,0,1])))
+          
+          def select(f,df):
+              r=1000.*C.residual(f);cross=f@C.transpose(df)
+              l=1.e9*(cross+C.transpose(cross));q=1.e9*(df@C.transpose(df))
+              p=.001
+              def objective(x):return max(maximum(r+x*l+x*x*q),maximum(-r-x*l))+p*x*x
+              left=0.;right=1.;gold=(np.sqrt(5.)-1.)/2
+              x=right-gold*(right-left);y=left+gold*(right-left);gx=objective(x);gy=objective(y)
+              for it in range(37):
+                  if gx<gy:
+                      right=y;y=x;gy=gx;x=right-gold*(right-left);gx=objective(x)
+                  else:
+                      left=x;x=y;gx=gy;y=left+gold*(right-left);gy=objective(y)
+              val,a=min((objective(s),s) for s in (0.,x,y,1.))
+              return a,val
+          
+          def run(level,part):
+              sh,kn=U.new_knots(level);A.install(sh,kn)
+              L,curve,L4,path=T.geometry();G=C.ap.Atlas(sh,3,.513);OG=C.set_reference(G,L);xx,yy,pp=G.coords;DG=S.Operator(xx,yy/S.geom.R,pp,L4,74,40)
+              B,OB,DB=J.grid(J.coords(301,201,213,.887),L,L4)
+              H,Z,mapper=J.splines(G,B);fresh=M.new_movies(G,B);A.install(sh,kn)
+              old=sorted(r for p in Path('nodes').glob('direct-*.json') for r in json.loads(p.read_text()))
+              new=sorted((r for p in Path('accepted').glob('continuous-fresh-*.json') for r in json.loads(p.read_text())),key=lambda r:r['i'])
+              assert len(old)==1734 and len(new)==507
+              ts=np.array([r[1] for r in old]);cs=np.array([r['t'] for r in new])
+              b=np.maximum(0.,np.array([r[-1] for r in old]));b/=np.maximum(1.,b.sum(axis=1,keepdims=True))
+              c=np.maximum(0.,np.array([r['s'][-1][-1] for r in new]));c/=np.maximum(1.,c.sum(axis=1,keepdims=True))
+              # Fixed phase set for both resolutions, including the old missed maximum and new times across the interval.
+              times=np.unique(np.r_[[0.,1.,7/512.,5/256.,.0199404296875],(np.arange(56)+.413)/56.,.5*(1.-np.cos(np.pi*np.arange(17)/16.)),(np.arange(9)+.29)/512.])
+              report=[];archive=[]
+              for idx,t in enumerate(times):
+                  if idx%10!=part:continue
+                  bb=M.linear(ts,b,t);cc=M.linear(cs,c,t)
+                  f=C.tangent(G,M.physical(OG,DG,H,mapper,curve,path,t,bb));body=M.physical(OB,DB,Z,mapper,curve,path,t,bb)
+                  for amount,(tt,train,hold) in zip(cc,fresh):
+                      f+=amount*M.linear(tt,train,t);body+=amount*M.linear(tt,hold,t)
+                  def price():return [1000.*C.size(C.residual(f)),1000.*C.size(C.residual(C.tangent(B,body))),C.curvature(body)]
+                  stages=[price()+[0.]]
+                  total=np.zeros(G.n)
+                  for k in range(2):
+                      if t:
+                          dz=clipped_direction(G,f) if k==0 else U.reweighted(G,f,7,8.e-12)
+                          df=G.transform(dz);a,obj=select(f,df);total+=a*dz
+                          f+=a*df;body+=a*C.physical(sh,B,0.,dz)
+                      else:a=0.
+                      stages.append(price()+[float(a)])
+                  fmark=float(C.fixed_mark(G)@total)
+                  assert abs(fmark)<1.e-8
+                  rec=dict(i=int(idx),t=float(t),n=len(times),s=stages,shape=sh,dof=int(G.n),co=float(np.max(abs(total))))
+                  report.append(rec);archive.append(total.copy())
+                  print('PHASE_SOLVE',level,idx,t,stages,flush=True)
+              np.savez_compressed('phase-coeff-%d-%02d.npz'%(level,part),t=[r['t'] for r in report],coeff=archive,shape=sh,x=kn[0],y=kn[1],q=kn[2])
+              p=Path('phasewise-%d-%02d.json'%(level,part));p.write_text(json.dumps(report,allow_nan=False))
+              print('PHASE_WORD',level,part,len(report),hashlib.sha256(p.read_bytes()).hexdigest())
           if __name__=='__main__':run(*map(int,sys.argv[1:]))
-          PROGRAM
-          export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2
-          python -u freshjets.py ${{ matrix.level }} ${{ matrix.side }}
+          SOLVE
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3
+          python -u phasewise.py ${{ matrix.level }} ${{ matrix.part }}
       - uses: actions/upload-artifact@v4
         with:
-          name: fresh-signed-${{ matrix.level }}-${{ matrix.side }}
-          path: ${{ runner.temp }}/data/freshjet-*
-  metric:
-    needs: jets
-    runs-on: ubuntu-latest
-    timeout-minutes: 120
-    strategy:
-      fail-fast: false
-      max-parallel: 7
-      matrix:
-        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]
-    steps:
-      - name: Pull main and read the governing README differences
-        shell: bash
-        run: |
-          set -euo pipefail
-          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
-          cd "$RUNNER_TEMP/readout-repo"
-          until git pull --rebase origin main; do sleep 10; done
-          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
-          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
-          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
-          git diff "$baseline" origin/main -- "${rules[@]}"
-          echo "READ_HEAD $(git rev-parse origin/main)"
-          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - uses: actions/download-artifact@v4
-        with:
-          name: last-native-metric
-          run-id: 48899746795
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: small-metric-*
-          run-id: 48899746795
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/data/last
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: direct-check-*
-          run-id: 48893427623
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/data/nodes
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: fresh-signed-*
-          merge-multiple: true
-          path: ${{ runner.temp }}/data
-      - name: Certify the true time-varying baseline and three added material interpolants on every native root
-        run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP/data"
-          python -m pip install --disable-pip-version-check numpy==2.2.6 python-flint==0.8.0
-          cat > freshroots.py <<'PROGRAM'
-          """Full-time signed bound for additions to the actual interpolated twelve-direction baseline."""
-          from pathlib import Path
-          import hashlib,json,sys
-          import numpy as np
-          import gram12 as G
-          import whole as H
-          
-          def weights(ts,u):
-              z=np.zeros((len(u),len(ts)));j=np.clip(np.searchsorted(ts,u,side='right')-1,0,len(ts)-2)
-              a=np.clip((u-ts[j])/(ts[j+1]-ts[j]),0.,1.)
-              rows=np.arange(len(u));z[rows,j]=1.-a;z[rows,j+1]=a;return z
-          
-          def lookup():
-              d={}
-              for path,pattern in [('oldmetric','gram12-*.json'),('nodeprev','gram-node-*.json'),('last','small-gram-*.json')]:
-                  files=sorted(Path(path).glob(pattern));assert len(files)==24
-                  for p in files:
-                      for row in json.loads(p.read_text()):
-                          k=tuple(row[:4]);v=np.minimum(float(row[4]),np.array(row[6]))
-                          d[k]=np.minimum(d[k],v) if k in d else v
-              assert len(d)==20736 and all(x.shape==(4,9) and x.max()<1 for x in d.values())
-              return d
-          
-          def run(sec):
-              db=lookup()
-              rows=sorted(r for p in Path('nodes').glob('direct-*.json') for r in json.loads(p.read_text()))
-              assert len(rows)==1734 and all(r[0]==i for i,r in enumerate(rows))
-              clocks=np.array([r[1] for r in rows]);raw=np.maximum(0.,np.array([r[-1] for r in rows]))
-              raw/=np.maximum(1.,raw.sum(axis=1,keepdims=True));raw=np.c_[np.maximum(0.,1-raw.sum(axis=1)),raw]
-              x,y,U,V,wt,seam=H.loadbody();aa=H.angles(12);f,g=[np.vstack([a[1][i] for a in aa]) for i in range(2)];out=[]
-              for side,(r,body) in enumerate(((x,U),(y,V))):
-                  Z=[]
-                  for il in range(3):
-                      with np.load('freshjet-%d-%d.npz'%(il,side),allow_pickle=False) as d:
-                          if il==0:ns=np.r_[0.,d['t']]
-                          assert np.array_equal(ns[1:],d['t'])
-                          Z.append(d['bounds'][:,:,:,:,:2,:].copy())
-                  Z=np.array(Z)
-                  with np.load('correction%d.npz'%side,allow_pickle=False) as d:base=d['bounds'][:,:,:,:,:2,:].copy()
-                  source=.03 if side else .38;gmin=.74390 if side else .05187
-                  cuts=np.array([0,1,2,3,4,6,8,10,12,13,14,15,16])/16.
-                  tabs=[]
-                  for a,b in zip(cuts,cuts[1:]):
-                      ts=np.unique(np.r_[a,b,clocks[(a<clocks)&(clocks<b)],ns[(a<ns)&(ns<b)]])
-                      tabs.append((weights(clocks,ts)@raw,weights(ns,ts)))
-                  for j in range(sec,len(r)-1,24):
-                      for t in range(3):
-                          a,wr=H.finite_radial(r,body[t],j,side,V[t],seam);nr=len(wr)
-                          O=np.zeros((12,26,51,nr,2,3))
-                          for h in range(3):
-                              for k in range(2):
-                                  tab=g if (h==1)^(k==1) else f
-                                  O[:,:,:,:,k,h]=(a[:,:,k+1,h]@tab.T).reshape(26,nr,12,51).transpose(2,0,3,1)
-                          assert np.max(abs(O))<100;ww=G.scalar_w(wt[t])
-                          for q in range(12):
-                              mesh=np.stack((O[q].min(axis=(1,2)),O[q].max(axis=(1,2))),axis=1)[:,:,None,:,:]
-                              zones=[v for u,w in zip(G.split_time(mesh,wt[t]),ww) for v in G.split_time(u,w)]
-                              old=db[side,j,t,q];best=1.;peak=0.;peaks=[];starts=[]
-                              B=Z[:,:,:,j,q].reshape(-1,2,2,3)
-                              cross=(2*.00004/gmin)*np.sqrt(np.sum(np.max(abs(B),axis=1)**2,axis=(1,2)))
-                              for h,zone in enumerate(zones):
-                                  n=4*t+h;lo=zone.min(axis=(0,1,2))+base[0,n,j,q]-6.e-8
-                                  hi=zone.max(axis=(0,1,2))+base[1,n,j,q]+6.e-8
-                                  lin,quad=G.bound(lo,hi,B,gmin,1.);v=lin+quad
-                                  if not side:
-                                      l,k=G.bound(lo,hi,B,.575,4.);v=np.minimum(v,l+k)
-                                  mid=.5*(lo+hi);gg=mid@mid.T
-                                  if np.linalg.det(gg)>1.e-9:
-                                      W=np.linalg.inv(np.linalg.cholesky(gg))
-                                      if np.max(abs(W))<50:
-                                          l,k=G.bound(lo,hi,B,None,W);v=np.minimum(v,l+k)
-                                  price=(1.e6*(v+cross)*(1+6.e-11)+.000005).reshape(3,10)
-                                  wo,wn=tabs[n];prior=wo@np.r_[source,np.full(3,.869),old[h]]+.0000002
-                                  inc=wn[:,1:]@price.T+.0000002
-                                  bound=np.max(prior[:,None]+inc);peak=max(peak,float(bound))
-                                  best=min(best,float(np.min((1-prior[:,None]-.000001)/inc)))
-                                  peaks.append(float(bound));starts.append(float(prior.max()))
-                              out.append([side,j,t,q,peak,max(0.,best),peaks,starts])
-              p=Path('fresh-root-%02d.json'%sec);p.write_text(json.dumps(out,allow_nan=False,separators=(',',':')))
-              print('FRESH_DOMAINS',sec,len(out),sum(r[4]<1 for r in out),min(r[5] for r in out),max(r[4] for r in out))
-          if __name__=='__main__':run(int(sys.argv[1]))
-          PROGRAM
-          export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2
-          python -u freshroots.py ${{ matrix.part }}
-      - uses: actions/upload-artifact@v4
-        with:
-          name: fresh-domain-${{ matrix.part }}
-          path: ${{ runner.temp }}/data/fresh-root-*.json
+          name: phase-word-${{ matrix.level }}-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/data/phasewise-*.json
+            ${{ runner.temp }}/data/phase-coeff-*.npz
   summary:
-    needs: metric
+    needs: science
     runs-on: ubuntu-latest
     steps:
       - name: Pull main and read the governing README differences
@@ -257,31 +178,26 @@ jobs:
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
       - uses: actions/download-artifact@v4
         with:
-          pattern: fresh-domain-*
+          pattern: phase-word-*
           merge-multiple: true
           path: ${{ runner.temp }}/data
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: fresh-signed-*
-          merge-multiple: true
-          path: ${{ runner.temp }}/data
-      - name: Reconcile every root and both regular material frames
+      - name: Compare the two continuous position operators on identical independent probes
         run: |
           cd "$RUNNER_TEMP/data"
           python - <<'REPORT'
-          import hashlib,json,math
           from pathlib import Path
-          p=sorted(Path('.').glob('fresh-root-*.json'));v=[r for a in p for r in json.loads(a.read_text())]
-          assert len(p)==24 and len(v)==20736 and len(set(tuple(r[:4]) for r in v))==20736
-          for side in range(2):
-              a=[r for r in v if r[0]==side];step=min(r[5] for r in a);beta=1.
-              while beta>step and beta>2**-80:beta*=.5
-              if step<=0:beta=0.
-              print('FULL_FRESH_DOMAIN',side,len(a),sum(r[4]<1. for r in a),step,beta,max(r[4] for r in a),max(max(r[7]) for r in a))
-              print('FRESH_WORST',side,max(a,key=lambda r:r[4]))
-          print('FRESH_ROOT_HASH',hashlib.sha256(b''.join(f.read_bytes() for f in p)).hexdigest())
-          p=sorted(Path('.').glob('freshjet-*.json'));assert len(p)==6
-          for f in p:
-              w=json.loads(f.read_text());print('FRESH_JET',w['level'],w['chart'],math.sqrt(sum(x*x for q in w['jet'][:2] for x in q)),[max(q) for q in w['jet'][2:]])
-          print('FRESH_DERIVATIVE_HASH',hashlib.sha256(b''.join(f.read_bytes() for f in p)).hexdigest())
+          import json,hashlib
+          allfiles=sorted(Path('.').glob('phasewise-*.json'));assert len(allfiles)==20
+          alltimes=[]
+          for l in (0,2):
+              files=sorted(Path('.').glob('phasewise-%d-*.json'%l));assert len(files)==10
+              v=sorted((r for p in files for r in json.loads(p.read_text())),key=lambda r:r['i'])
+              assert len(v)==v[0]['n'] and all(r['i']==i and r['n']==len(v) for i,r in enumerate(v))
+              alltimes.append([r['t'] for r in v]);print('PHASE_SPACE',l,v[0]['shape'],v[0]['dof'],len(v))
+              for k in range(3):
+                  w=max(v,key=lambda r:r['s'][k][1])
+                  print('PHASE_WORST',l,k,w['t'],w['s'][k],max(r['s'][k][2] for r in v))
+              print('MISSED_TIME',l,next(r for r in v if r['t']==7/512))
+          assert alltimes[0]==alltimes[1]
+          print('PHASE_AUDIT_HASH',hashlib.sha256(b''.join(p.read_bytes() for p in allfiles)).hexdigest())
           REPORT
