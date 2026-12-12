@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 315
     env:
-      OPENBLAS_NUM_THREADS: '3'
+      OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       PYTHONUNBUFFERED: '1'
     steps:
@@ -30,20 +30,20 @@ jobs:
         with:
           python-version: '3.12.14'
       - run: |
-          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
       - name: Restore the actual physical control field
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           for delay in 0 75 150 300 600 900 1200 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16586360028/zip" > parent.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16587564723/zip" > parent.zip; then break; fi
           done
-          echo '901d38a1916471c5334e2ed4c0c51e1440e27cf3ed04ba65f0d60a38cb251e65  parent.zip' | sha256sum -c -
+          echo 'c4c2c45b0ce1954768a1cfad3ce4f6ac37fec9dbef9da679c8b2bd8142b0ee81  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'pivot-1.npz' > 'annulus/pivot-1.npz'
-          echo '735f6a3d2f238b3a062204ec4e6a5f5ac472de3418ef29ed5556bdb2817221ee  annulus/pivot-1.npz' | sha256sum -c -
-      - name: Cover the whole physical time series against the frozen central disk
+          unzip -p parent.zip 'half-0.npz' > 'annulus/half-0.npz'
+          echo 'cfaec9eb745fab83e8235c5968d469f4013e6a941ac4bf03dbea0b625c0bc89c  annulus/half-0.npz' | sha256sum -c -
+      - name: Solve the physical map and common metric on both caps
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
