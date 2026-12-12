@@ -397,3 +397,5 @@
 - 2026-12-12 13:06:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯三维点距重建真实运动](results/R940-constructing-a-thick-C2-motion-from-finite-three-dimensional-distance-inequalities-with-no-derivative-data.md) 固定C¹,¹度量和R，仅h⁶网两两弦距窗，直接得全时谱O(h²)、管≥R−O(h)。多段一阶矩取回锋利1/R。待同靶网连通和数值常数。
 
 - 2026-12-12 13:09:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整时十八次610 ppm](results/R940-one-polynomial-thick-sphere-motion-with-the-whole-material-and-time-error-below-610-ppm.md) 19物新混合g，539939637叶全清，D₀<2.98824、管≥.298832，末腰差>.897115241073，末邻同刻双宏。待真网、同一输入1 ppm与精化。 改本题公共计算 workflow 下载物理父件并运行时间余项和空间区间核。
+
+- 2026-12-12 13:35 UTC C [同一固定正宽的整时 Hu 开口](results/R940-an-explicit-terminal-Hu-face-and-two-positive-width-shoulders-meet-one-ppm-and-every-local-and-ordinary-foot.md#the-whole-opening-with-the-true-initial-surface-on-both-fixed-shoulders)从真实凸合初面开直后接实际终肩。整长 .8、平芯 .064 与两肩各 .0589 原材宽的全时三Gram <.997 ppm，半径 .270259 的所有片内有序足和焦 <.872。外肩及其足尚缺。
