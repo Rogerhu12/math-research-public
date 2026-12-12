@@ -1,0 +1,566 @@
+name: Develop the physical polar coframe using the complete signed Gauss Codazzi connection of the two fitted true forms
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: ['.github/workflows/larger-6b811939-try-global-development-on-early-material-fixtures.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  polar:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        part: [0,1]
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      SECTION: '${{ matrix.part }}'
+      OPENBLAS_CORETYPE: 'Haswell'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: new-fit-input
+          run-id: 48899753979
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          name: complete-weak-codazzi-position-${{ matrix.part }}
+          run-id: 49035287930
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/mixed
+      - name: Project the independent complete second forms and reconstruct actual world positions
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > weak_codazzi.py <<'FORMS'
+          import hashlib
+          import itertools
+          import json
+          import os
+          from pathlib import Path
+          
+          import numpy as np
+          from scipy.linalg import cho_factor, cho_solve
+          from scipy.special import roots_legendre
+          
+          import fixed_local as S
+          import three
+          
+          
+          PPB = 1.e9
+          SIGNS = np.array(list(itertools.product((-1., 1.), repeat=3)))
+          
+          
+          def dot(a, b):
+              return np.einsum('...k,...k->...', a, b)
+          
+          
+          def geometry(grid, time, basis, curve):
+              op = S.operators(grid, basis, 59, 32)
+              x, y, q = grid
+              positions = [np.ascontiguousarray((op.baseline(t)+op.real(curve(t))).reshape(-1, 6, 3)) for t in (0., time)]
+              label = np.column_stack((np.repeat(np.r_[np.zeros(len(x)), np.ones(len(y))], len(q)), np.repeat(np.r_[x, y], len(q)), np.tile(q, len(x)+len(y))))
+              return (*positions, label)
+          
+          
+          def grid(kind):
+              if kind == 0:
+                  def gl(n, cap):
+                      z, w = roots_legendre(n)
+                      return (1+z)*cap/2, w*cap/2
+                  x, wx = gl(97, S.X)
+                  y, wy = gl(71, 1.)
+                  q, wq = gl(61, np.pi/2)
+                  return (x, y, q), np.outer(np.r_[wx, S.geom.R**2*y*wy], wq).ravel()
+              nx, ny, nq, shift = [(141, 95, 89, .341), (173, 121, 103, .723)][kind-1]
+              def nodes(n, end):
+                  return np.r_[0., end*(1-np.cos(np.pi*(np.arange(n)+shift)/n))/2, end]
+              x, y, q = nodes(nx, S.X), nodes(ny, 1.), nodes(nq, np.pi/2)
+              def dw(z):
+                  return np.diff(np.r_[z[0], (z[:-1]+z[1:])/2, z[-1]])
+              return (x,y,q), np.outer(np.r_[dw(x), S.geom.R**2*y*dw(y)], dw(q)).ravel()
+          
+          
+          def centers(basis, curve, t):
+              centers, bandwidths, cuts = [], [], []
+              for nr, nd, nq, scale in ((7, 3, 4, .59), (10, 5, 5, .38)):
+                  x = S.X*(np.arange(nr)+.5)/nr
+                  y = (np.arange(nd)+.5)/nd
+                  q = np.pi*(np.arange(nq)+.5)/(2*nq)
+                  _, p, _ = geometry((x,y,q),t,basis,curve)
+                  centers.extend(p[:,0])
+                  bandwidths.extend(np.full(len(p),scale))
+                  cuts.append(len(centers))
+              return np.array(centers),np.array(bandwidths),cuts
+          
+          
+          def profiles(P, centers, scales):
+              # Each material mode is one ambient vector component with the corresponding
+              # mirror parity. Its two jets extend across both physical seams and poles.
+              n, nc = len(P), len(centers)
+              f = np.zeros((n,6,nc,3))
+              for sign in SIGNS:
+                  d = P[:,0,None,:]-centers[None,:,:]*sign
+                  r = np.linalg.norm(d,axis=-1)
+                  z = np.maximum(0.,1-r/scales)
+                  s = z**4*(5-4*z)
+                  g = -20*z**3/scales**2
+                  h = 60*z**2/(scales**3*np.maximum(r,1e-100))
+                  da, db = [np.einsum('pci,pi->pc',d,P[:,k]) for k in (1,2)]
+                  f[:,0] += s[:,:,None]*sign
+                  f[:,1] += (g*da)[:,:,None]*sign
+                  f[:,2] += (g*db)[:,:,None]*sign
+                  for k,i,j,di,dj in ((3,1,1,da,da),(4,1,2,da,db),(5,2,2,db,db)):
+                      second = g*(dot(P[:,i],P[:,j])[:,None]+np.einsum('pci,pi->pc',d,P[:,k]))+h*di*dj
+                      f[:,k] += second[:,:,None]*sign
+              return f
+          
+          
+          def forms(P, side):
+              d = P[:,1:3]
+              g = d@d.swapaxes(1,2)
+              inv = np.linalg.inv(g)
+              cross = np.cross(d[:,0],d[:,1])
+              area = np.linalg.norm(cross,axis=1)
+              n = cross*((2*side-1)/area)[:,None]
+              H = P[:,3:6]
+              B = np.einsum('nki,ni->nk',H,n)
+              conn = np.einsum('nij,nik,nlk->nlj',inv,d,H)
+              return g,area,n,B,conn
+          
+          
+          def adj(b):
+              return b[:,[2,1,0]]*np.array([1.,-2.,1.])
+          
+          
+          def det(b):
+              return b[:,0]*b[:,2]-b[:,1]**2
+          
+          
+          def whiten(g):
+              z = np.linalg.inv(np.linalg.cholesky(g))
+              a,b,c = z[:,0,0],z[:,1,0],z[:,1,1]
+              zero = np.zeros_like(a)
+              return np.stack((a*a,zero,zero,a*b,a*c,zero,b*b,2*b*c,c*c),axis=1).reshape(-1,3,3)
+          
+          
+          def peak(R):
+              return np.abs((R[:,0]+R[:,2])/2)+np.hypot((R[:,0]-R[:,2])/2,R[:,1])
+          
+          
+          def decompose(I, P, side, f):
+              gi, ji, ni, bi, ci = forms(I, side)
+              gt, jt, nt, bt, ct = forms(P, side)
+              W = whiten(gi)
+              # Subtract the two physical Gram matrices in a compensated factorization.
+              a,b = P[:,1:3].transpose(1,0,2)
+              ai,bb = I[:,1:3].transpose(1,0,2)
+              raw = np.stack((dot(a-ai,a+ai),dot(a-ai,b)+dot(ai,b-bb),dot(b-bb,b+bb)),axis=1)
+              R = np.einsum('nij,nj->ni',W,raw)*PPB
+              fx,fq = f[:,1],f[:,2]
+              M = np.stack((2*a[:,None]*fx,a[:,None]*fq+b[:,None]*fx,2*b[:,None]*fq),axis=1).reshape(len(f),3,-1)
+              M = W@M
+              ch = np.einsum('nki,nicj->nkcj',ct,f[:,1:3])
+              response = ((f[:,3:6]-ch)*nt[:,None,None,:]).reshape(len(f),3,-1)
+              # Gauss prices B relative to the fixed initial metric and curvature.
+              G = (det(bt)-det(bi))/ji**2*PPB
+              L = np.einsum('ni,nik->nk',adj(bt),response)/ji[:,None]**2
+              Ht = P[:,3:6]-np.einsum('nki,nij->nkj',ct,P[:,1:3])
+              deltaH = np.einsum('nki,nij->nkj',ct-ci,P[:,1:3])
+              H0 = Ht+deltaH
+              linear = np.stack((fx*a[:,None],(fx*b[:,None]+fq*a[:,None])/2,fq*b[:,None]),axis=1)
+              test = (linear+f[:,0,None]*H0[:,:,None]).reshape(len(f),3,-1)
+              change = (f[:,0,None]*deltaH[:,:,None]).reshape(len(f),3,-1)
+              rhs = np.einsum('ni,nik->nk',adj(bt),test)*(1/ji-1/jt)[:,None]+np.einsum('ni,nik->nk',adj(bt),change)/jt[:,None]
+              return R,M,bt,response,W,G,L,test,rhs*PPB,ji,jt
+          
+          
+          def training(I, P, labels, w, centers, scales):
+              r, m, b, g, l, wa = [],[],[],[],[],[]
+              nc=3*len(centers)
+              cod=np.zeros((nc,nc))
+              cr=np.zeros(nc)
+              for i in range(0,len(P),256):
+                  u=slice(i,i+256);f=profiles(P[u],centers,scales)
+                  R,M,bt,B,W,G,L,T,C,ji,jt=decompose(I[u],P[u],labels[u,0],f)
+                  r.append(R);m.append(M);b.append(W@B);g.append(G);l.append(L);wa.append(w[u]*ji)
+                  cr += w[u]@C
+                  # In two dimensions sqrt(det g) times (tr_g B g^{-1}-B^{sharp sharp})
+                  # equals adj(B)/sqrt(det g). The common factor eight cancels in each test.
+                  form=B[:,[2,1,0],:]*np.array([1.,-2.,1.])[None,:,None]
+                  wt=w[u]/ji
+                  cod += T.reshape(-1,nc).T@(form*wt[:,None,None]).reshape(-1,nc)
+              r,m,b,g,l,wa=map(np.concatenate,(r,m,b,g,l,wa))
+              wa/=wa.sum()
+              norms=np.maximum(np.linalg.norm(cod,axis=1),1e-10)
+              return r,m,b,g,l,wa,cod/norms[:,None],cr/norms
+          
+          
+          def solve(data,n):
+              r,m,b,g,l,w,W,c = data
+              m,b,l,W,c=m[:,:,:n],b[:,:,:n],l[:,:n],W[:n,:n],c[:n]
+              fr=np.array([1.,np.sqrt(2.),1.])
+              wb=(b*fr[None,:,None]*np.sqrt(w)[:,None,None]).reshape(-1,n)
+              B=wb.T@wb
+              G=l*np.sqrt(w)[:,None];gr=g*np.sqrt(w)
+              A0=(m*fr[None,:,None]*np.sqrt(w)[:,None,None]).reshape(-1,n)
+              metric=np.trace(A0.T@A0)/n
+              rms=np.sqrt(np.dot(w,(r*r*fr[None,:]**2).sum(1)))
+              sb=metric/max(np.trace(B)/n,1e-30)
+              sg=min(rms/max(np.linalg.norm(gr),1e-10), np.sqrt(metric*n/max(np.sum(G*G),1e-30)))**2
+              sw=min(rms/max(np.linalg.norm(c),1e-10), np.sqrt(metric*n/max(np.sum(W*W),1e-30)))**2
+              sol=[]
+              for strength in (0.,.1,1.,10.):
+                  pen=np.zeros((n,n));lin=np.zeros(n)
+                  if strength:
+                      T=sb*B
+                      h=T+sg*(G.T@G)+sw*(W.T@W)+np.eye(n)*(metric*1e-8+1e-12)
+                      fac=cho_factor(h)
+                      pen=strength*(T-T@cho_solve(fac,T))
+                      pen=(pen+pen.T)/2
+                      lin=strength*T@cho_solve(fac,sg*(G.T@gr)+sw*(W.T@c))
+                  ir=np.ones(len(w));best=np.zeros(n);score=np.inf
+                  for loop in range(9):
+                      v=np.sqrt(w*ir)
+                      A=(m*(fr[None,:,None]*v[:,None,None])).reshape(-1,n)
+                      rhs=(r*fr[None,:]*v[:,None]).ravel()
+                      H=A.T@A+pen
+                      H.flat[::n+1]+=metric*2e-8+1e-12
+                      x=cho_solve(cho_factor(H),-(A.T@rhs+lin))
+                      vals=peak(r+np.einsum('nij,j->ni',m,x))
+                      if vals.max()<score:best=x.copy();score=vals.max()
+                      ir=np.clip((vals/max(.1,np.quantile(vals,.965)))**3,.1,75.)
+                      ir/=w@ir
+                  if strength:
+                      fitted=cho_solve(fac,T@best-sg*(G.T@gr)-sw*(W.T@c))
+                  else:fitted=best
+                  sol.append((strength,best,fitted,[float(score),float(np.linalg.norm(W@fitted+c)),float(np.linalg.norm(G@fitted+gr)),float(np.linalg.norm(wb@(best-fitted)))]))
+              return sol
+          
+          
+          def geometric_step(centers,scales,coefficient):
+              mass=np.linalg.norm(coefficient.reshape(-1,3),axis=1)/PPB
+              displacement=8*sum(mass)
+              first=8*sum(2.12*mass/scales)
+              second=8*sum(29.0*mass/(scales*scales))
+              # The Wendland Hessian has norm <=(20+60*4/27)/h² and the gradient
+              # <=20*27/(256h). The same ambient map extends at every time and center.
+              def bound(s):
+                  return ((1+s*first)*3.0229+s*second)/(1-s*first)**2 if s*first<.25 else np.inf
+              def passes(s):
+                  return bound(s)<3.024239 and s*(displacement+2*first*(1.805447+2*.3308))<.11475
+              k=0;h=2**30
+              while k<h:
+                  a=(k+h+1)//2
+                  if passes(a/2**30):k=a
+                  else:h=a-1
+              s=k/2**30
+              return s,[float(displacement*s),float(first*s),float(second*s),float(bound(s))]
+          
+          
+          def audit(I,P,labels,w,centers,scales,candidates):
+              metrics=[dict(peak=-1.,signed=[],location=[],area=0.,metric2=0.,gauss2=0.,maxk=0.,distance=0.,cov2=0.) for c in candidates]
+              weak=np.zeros((len(candidates),3*len(centers)))
+              for i in range(0,len(P),256):
+                  u=slice(i,i+256);base=P[u];initial=I[u];lab=labels[u];f=profiles(base,centers,scales)
+                  R,M,bt,B,W,G,L,T,C,ji,jt=decompose(initial,base,lab[:,0],f)
+                  _,_,_,bi,_=forms(initial,lab[:,0])
+                  J0=initial[:,1:3]
+                  area=w[u]*ji
+                  for k,(_,coef) in enumerate(candidates):
+                      corr=np.einsum('nscj,cj->nsj',f,coef.reshape(-1,3))/PPB
+                      Y=base+corr
+                      gy,jy,ny,by,cy= forms(Y,lab[:,0])
+                      dY=Y[:,1:3]
+                      da,db=(dY-J0).transpose(1,0,2)
+                      xx=dot(da,dY[:,0]+J0[:,0])
+                      xy=dot(da,dY[:,1])+dot(J0[:,0],db)
+                      yy=dot(db,dY[:,1]+J0[:,1])
+                      sig=np.einsum('nij,nj->ni',W,np.stack((xx,xy,yy),axis=1))*PPB
+                      a,b,c=sig.T;hi=.5*(a+c)+np.hypot(.5*(a-c),b);lo=.5*(a+c)-np.hypot(.5*(a-c),b)
+                      price=np.maximum(hi,-lo);j=int(np.argmax(price));info=metrics[k]
+                      if price[j]>info['peak']:
+                          info.update(peak=float(price[j]),location=lab[j].tolist(),signed=[float(lo[j]),float(hi[j])])
+                      gauss=(det(by)-det(bi))/ji**2*PPB
+                      cur=peak(np.einsum('nij,nj->ni',whiten(gy),by))
+                      dt=np.einsum('ni,nik->nk',adj((by-bt)*PPB),T)/ji[:,None]+C
+                      weak[k]+=w[u]@dt
+                      info['metric2']+=float(np.dot(area,a*a+2*b*b+c*c))
+                      info['gauss2']+=float(np.dot(area,gauss*gauss))
+                      info['area']+=float(area.sum())
+                      info['maxk']=max(info['maxk'],float(cur.max()))
+                      info['distance']=max(info['distance'],float(np.linalg.norm(corr[:,0],axis=1).max()))
+              for k,r in enumerate(metrics):
+                  r['metric_rms']=float(np.sqrt(r.pop('metric2')/r['area']));r['gauss_rms']=float(np.sqrt(r.pop('gauss2')/r['area']))
+                  r['weak_codazzi']=float(np.linalg.norm(weak[k])/r['area'])
+                  del r['cov2']
+              return metrics
+          
+          
+          def run():
+              part=int(os.environ['SECTION'])
+              time=(.0147,.0133805901580126)[part]
+              basis,curve,_,_=three.geometry()
+              centers0,scales,cuts=centers(basis,curve,time)
+              xx,ww=grid(0);initial,base,label=geometry(xx,time,basis,curve)
+              data=training(initial,base,label,ww,centers0,scales)
+              n=3*len(centers0)
+              candidates=[('original',np.zeros(n))]
+              details=[dict(stage=0,strength=0.,alpha=0.,geometry=[0.,0.,0.,3.0229])]
+              independent=[]
+              for nc in cuts:
+                  for strength,v,b,training_row in solve(data,3*nc):
+                      x=np.zeros(n);x[:len(v)]=v
+                      q=np.zeros(n);q[:len(b)]=b
+                      independent.append(q)
+                      safe,g=geometric_step(centers0,scales,x)
+                      for scale in (safe/2,safe):
+                          candidates.append(('%d/%g/%.12g'%(nc,strength,scale),scale*x))
+                          details.append(dict(stage=nc,strength=strength,alpha=scale,geometry=g,training=training_row,predicted_second_form=len(independent)-1))
+              del data,initial,base,label
+              audits=[]
+              for level in (1,2):
+                  xx,ww=grid(level);initial,base,label=geometry(xx,time,basis,curve)
+                  rows=audit(initial,base,label,ww,centers0,scales,candidates);audits.append(rows)
+                  best=min(range(len(rows)),key=lambda k:rows[k]['peak'])
+                  imix=min((k for k in range(len(rows)) if details[k]['strength']>0.),key=lambda k:rows[k]['peak'])
+                  print('ACTUAL_WEAK_CODAZZI_INDEPENDENT',part,level,candidates[best][0],rows[best],candidates[imix][0],rows[imix],flush=True)
+              def best(group):
+                  test=[k for k,v in enumerate(details) if group(v)]
+                  j=min(test,key=lambda k:max(row[k]['peak'] for row in audits))
+                  return dict(index=j,parameters=details[j],audits=[v[j] for v in audits])
+              choices=dict(original=best(lambda v:v['stage']==0),metric_only=best(lambda v:v['stage']>0 and v['strength']==0),mixed=best(lambda v:v['strength']>0),overall=best(lambda v:True))
+              file=Path('weak-codazzi-physical-%d.npz'%part)
+              np.savez_compressed(file,time=np.array(time),centers=centers0,scales=scales,weights=np.stack([x for k,x in candidates]),independent_second_forms=np.stack(independent),counts=cuts,unit=PPB)
+              p=Path('weak-codazzi-physical-%d.json'%part)
+              p.write_text(json.dumps(dict(time=time,charts=['shoulder x','polar normalized radius'],choices=choices,controls=details,held=audits,npz_sha256=hashlib.sha256(file.read_bytes()).hexdigest()),separators=(',',':'))+'\n')
+              print('TWO_FORM_FIXED_PHYSICAL_RESULT',part,time,[(key,val['index'],[a['peak'] for a in val['audits']]) for key,val in choices.items()],hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          
+          
+          if __name__=='__main__':
+              run()
+          FORMS
+          cat > cartan_world.py <<'CARTAN'
+          import hashlib,json,os
+          from pathlib import Path
+          
+          import numpy as np
+          from scipy.linalg import cho_factor,cho_solve
+          from weak_codazzi import (PPB,SIGNS,adj,centers,decompose,det,dot,forms,geometry,
+                                   geometric_step,grid,peak,profiles,whiten)
+          import three
+          
+          
+          def jet1(P,centers0,width,axial):
+              rows=np.zeros((len(P),3,len(centers0),3))
+              for signs in SIGNS:
+                  u=P[:,0,None]-centers0[None]*signs
+                  r=np.linalg.norm(u,axis=2)
+                  cut=np.maximum(0.,1-r/width)
+                  parity=signs*np.prod(signs) if axial else signs
+                  rows[:,0]+=(cut**4*(5-4*cut))[:,:,None]*parity
+                  dc=-20*cut**3/width**2
+                  for j in (1,2):
+                      rows[:,j]+=(dc*np.einsum('nki,ni->nk',u,P[:,j]))[:,:,None]*parity
+              return rows
+          
+          
+          def metric_difference(U,V):
+              a,b=U[:,1:3].transpose(1,0,2);c,e=V[:,1:3].transpose(1,0,2)
+              d=np.empty((len(U),2,2))
+              d[:,0,0]=dot(a-c,a+c);d[:,1,1]=dot(b-e,b+e)
+              d[:,0,1]=d[:,1,0]=dot(a-c,b)+dot(c,b-e)
+              return d
+          
+          
+          def packed_matrix(x):
+              return x[:,[0,1,1,2]].reshape(-1,2,2)
+          
+          
+          def connection(I,Y,lab,B):
+              g0,j0,n0,b0,G0=forms(I,lab[:,0])
+              gy,jy,ny,by,Gy=forms(Y,lab[:,0])
+              inv=np.linalg.inv(gy);identity=np.eye(2)[None];DG=metric_difference(I,Y)
+              dC=inv@DG;C=identity+dC
+              # Principal square root of gy^-1*g0, in the true regular material coframe.
+              # Compute T-I directly to avoid replacing a nanostrain by unit-size subtractions.
+              detminus=dC[:,0,0]+dC[:,1,1]+dC[:,0,0]*dC[:,1,1]-dC[:,0,1]*dC[:,1,0]
+              d=np.sqrt(1+detminus);dm=detminus/(1+d)
+              u=np.sqrt(4+np.trace(dC,axis1=1,axis2=2)+2*dm)
+              um=(np.trace(dC,axis1=1,axis2=2)+2*dm)/(u+2)
+              D=(dC+(dm-um)[:,None,None]*identity)/u[:,None,None]
+              T=identity+D
+              Yd=Y[:,1:3];P=Yd.swapaxes(1,2)
+              Psi=(P@T).swapaxes(1,2)
+              assert np.max(np.abs(Psi@Psi.swapaxes(1,2)-g0))<3.e-12
+              basis=np.stack((np.cross(Psi[:,0],ny),np.cross(Psi[:,1],ny),ny),axis=1)
+              vol=dot(ny,np.cross(Psi[:,0],Psi[:,1]))
+              Bmat=packed_matrix(B);bmat=packed_matrix(by);A=[]
+              for i,sl in enumerate(((0,1),(1,2))):
+                  # Flat covariant derivatives in the shoulder Cartesian / disk polar frame.
+                  I2=I[:,np.array(sl)+3];Y2=Y[:,np.array(sl)+3]
+                  a=I2@I[:,1:3].swapaxes(1,2);gd0=a+a.swapaxes(1,2)
+                  a=Y2@Yd.swapaxes(1,2);gdy=a+a.swapaxes(1,2)
+                  CD=inv@(gd0-gdy-gdy@dC)
+                  dd=d*.5*np.trace(np.linalg.solve(C,CD),axis1=1,axis2=2)
+                  du=(np.trace(CD,axis1=1,axis2=2)+2*dd)/(2*u)
+                  Td=(CD+dd[:,None,None]*identity-T*du[:,None,None])/u[:,None,None]
+                  cg0=G0[:,sl,:].swapaxes(1,2);cgy=Gy[:,sl,:].swapaxes(1,2)
+                  tang=(cg0-cgy)+D@cg0-cgy@D-Td
+                  bn=Bmat[:,i,:]-bmat[:,i,:]-np.einsum('nj,njk->nk',bmat[:,i,:],D)
+                  vertical=dot((P@tang)[:,:,0],Psi[:,1])/vol
+                  v=np.linalg.solve(basis,np.column_stack((bn,vertical))[:,:,None])[:,:,0]
+                  target=(P@tang).swapaxes(1,2)+ny[:,None,:]*bn[:,:,None]
+                  assert np.max(np.abs(np.cross(v[:,None,:],Psi)-target))<3.e-10
+                  A.append(v)
+              A=np.stack(A,axis=1)
+              return Psi,(P@D).swapaxes(1,2),A
+          
+          
+          def delta_rotation(U,T):
+              r=np.linalg.norm(U,axis=1)
+              a=np.sinc(r/np.pi);b=.5*np.sinc(r/(2*np.pi))**2
+              u=U[:,None,:]
+              c=np.cross(u,T)
+              return a[:,None,None]*c+b[:,None,None]*np.cross(u,c)
+          
+          
+          def measure_moments(a,f,w):
+              # Both derivatives are material derivatives in the regular flat frames.
+              curl=np.cross(a[:,0],a[:,1])
+              v=f[:,0]*curl[:,None,:]-f[:,1]*a[:,None,1,:]+f[:,2]*a[:,None,0,:]
+              return 8*np.einsum('n,nki->ki',w,v)
+          
+          
+          def read_inputs():
+              p=int(os.environ['SECTION'])
+              npz=next(Path('../mixed').rglob('weak-codazzi-physical-%d.npz'%p))
+              js=next(Path('../mixed').rglob('weak-codazzi-physical-%d.json'%p))
+              doc=json.loads(js.read_text());assert hashlib.sha256(npz.read_bytes()).hexdigest()==doc['npz_sha256']
+              src=np.load(npz)
+              return p,src,doc,hashlib.sha256(js.read_bytes()).hexdigest()
+          
+          
+          def original_basis(I,F,lab,src,idx,doc):
+              d=doc['controls'][idx]
+              ph=profiles(F,src['centers'],src['scales'])
+              c=src['weights'][idx].reshape(-1,3)
+              Y=F+np.einsum('nscj,cj->nsj',ph,c)/PPB
+              _,_,bt,RB,*_=decompose(I,F,lab[:,0],ph)
+              if idx:
+                  b=src['independent_second_forms'][d['predicted_second_form']]*d['alpha']
+                  other=bt+np.einsum('nki,i->nk',RB,b)/PPB
+              else:other=bt
+              return Y,forms(Y,lab[:,0])[3],other
+          
+          
+          def learn(basis,curve,time,src,doc,idx,which):
+              xx,w=grid(0);I,F,lab=geometry(xx,time,basis,curve);ctr=src['centers'];width=src['scales'];NC=len(ctr)
+              M=np.zeros((3,NC,NC));v=np.zeros((3,NC))
+              signed=np.zeros((NC,3));about=np.zeros(3)
+              for k in range(0,len(I),256):
+                  u=slice(k,k+256);Y,BY,BR=original_basis(I[u],F[u],lab[u],src,idx,doc)
+                  g,J,_,b0,_=forms(I[u],lab[u,0])
+                  B=(BY,BR,b0)[which]
+                  P,dP,A=connection(I[u],Y,lab[u],B)
+                  ax=jet1(F[u],ctr,width,True);reg=jet1(F[u],ctr,width,False)
+                  ww=np.sqrt(w[u]*J);L=np.linalg.inv(np.linalg.cholesky(g))
+                  for j in range(3):
+                      X=(L@ax[:,1:,:,j])*ww[:,None,None]
+                      rhs=np.einsum('nab,nb->na',L,A[:,:,j])*ww[:,None]
+                      X=X.reshape(-1,NC);M[j]+=X.T@X;v[j]+=X.T@rhs.ravel()
+                  signed+=measure_moments(A,reg,w[u]*(2*lab[u,0]-1))
+                  about+=8*np.einsum('n,nj->j',w[u]*(2*lab[u,0]-1),np.cross(A[:,0],A[:,1]))
+              rot=np.column_stack([cho_solve(cho_factor(M[i]+np.eye(NC)*max(1e-12,np.trace(M[i])*1e-12/NC)),v[i]) for i in range(3)])
+              # Fit gradients in the actual Euclidean target, preserving all three mirrors.
+              M[:]=0;v[:]=0;err=np.zeros((2,2));sup=np.zeros(3)
+              for k in range(0,len(I),256):
+                  u=slice(k,k+256);Y,BY,BR=original_basis(I[u],F[u],lab[u],src,idx,doc)
+                  g,J,_,b0,_=forms(I[u],lab[u,0]);B=(BY,BR,b0)[which]
+                  P,dP,A=connection(I[u],Y,lab[u],B)
+                  ax=jet1(F[u],ctr,width,True);reg=jet1(F[u],ctr,width,False)
+                  U=np.einsum('nscj,cj->nsj',ax,rot);target=dP+delta_rotation(U[:,0],P)
+                  ww=np.sqrt(w[u]*J);L=np.linalg.inv(np.linalg.cholesky(g))
+                  for j in range(3):
+                      X=(L@reg[:,1:,:,j])*ww[:,None,None]
+                      rhs=np.einsum('nab,nb->na',L,target[:,:,j])*ww[:,None]*PPB
+                      X=X.reshape(-1,NC);M[j]+=X.T@X;v[j]+=X.T@rhs.ravel()
+                  for i,Z in enumerate((A,A-U[:,1:3])):
+                      Z=L@Z;sz=np.linalg.norm(Z.reshape(len(Z),-1),axis=1)
+                      err[i,0]+=float(np.dot(ww**2,sz**2));err[i,1]=max(err[i,1],float(sz.max()))
+                  sup=np.maximum(sup,[np.linalg.norm(U[:,0],axis=1).max(),np.linalg.norm(target.reshape(len(Y),-1),axis=1).max(),np.linalg.norm(dP.reshape(len(Y),-1),axis=1).max()])
+              vf=np.column_stack([cho_solve(cho_factor(M[i]+np.eye(NC)*max(1e-12,np.trace(M[i])*1e-12/NC)),v[i]) for i in range(3)])
+              return rot,vf,dict(moment_l2=float(np.linalg.norm(signed)),moment_max=float(np.max(abs(signed))),octant_constant=about.tolist(),connection_integrals=err.tolist(),bounds=sup.tolist())
+          
+          
+          def run():
+              from weak_codazzi import audit
+              part,src,doc,digest=read_inputs();time=doc['time'];basis,curve,_,_=three.geometry()
+              idx=doc['choices']['mixed']['index']
+              variants=[(0,0),(idx,0),(idx,1),(idx,2)]
+              cand=[('raw',src['weights'][0]),('complete mixed input',src['weights'][idx])]
+              rot=[];inc=[];proof=[];geom=[]
+              for j,(ind,k) in enumerate(variants):
+                  R,W,row=learn(basis,curve,time,src,doc,ind,k)
+                  rot.append(R);inc.append(W);proof.append(row)
+                  if k==2:continue  # The exact initial form is a large-rotation consistency test only.
+                  for s in (.25,.5,1.):
+                      X=src['weights'][ind]+s*W.ravel()
+                      h,details=geometric_step(src['centers'],src['scales'],X)
+                      cand.append(('%d:%d:%.2g'%(ind,k,s),h*X));geom.append(details)
+              held=[]
+              for lev in (1,2):
+                  xx,w=grid(lev);I,F,lab=geometry(xx,time,basis,curve)
+                  h=audit(I,F,lab,w,src['centers'],src['scales'],cand);held.append(h)
+                  print('CARTAN_TRUE_POSITION_CHECK',part,lev,[(nm,t['peak']) for (nm,x),t in zip(cand,h)],flush=True)
+              npz=Path('cartan-world-%d.npz'%part)
+              np.savez_compressed(npz,time=time,centers=src['centers'],scales=src['scales'],rotations=rot,increments=inc,states=[v for k,v in cand],moments=proof[0]['octant_constant'])
+              out=Path('cartan-world-%d.json'%part)
+              out.write_text(json.dumps(dict(time=time,source=digest,archive=hashlib.sha256(npz.read_bytes()).hexdigest(),mixed_index=idx,variants=variants,study=proof,geometry=geom,labels=[k for k,v in cand],held=held),separators=(',',':'))+'\n')
+              print('ACTUAL_GLOBAL_MOVING_CARTAN',part,[min(v['peak'] for v in h) for h in held],proof,hashlib.sha256(out.read_bytes()).hexdigest())
+          
+          
+          if __name__=='__main__':run()
+          CARTAN
+          python -u cartan_world.py &
+          child=$!
+          while kill -0 "$child" 2>/dev/null; do
+            for j in $(seq 1 250); do
+              if ! kill -0 "$child" 2>/dev/null; then break; fi
+              sleep 9
+            done
+            if kill -0 "$child" 2>/dev/null; then
+              (cd "$RUNNER_TEMP/readout-repo" && git pull --rebase origin main && git diff --exit-code 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+            fi
+          done
+          wait "$child"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-two-form-cartan-position-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/data/cartan-world-*.json
+            ${{ runner.temp }}/data/cartan-world-*.npz
+            ${{ runner.temp }}/data/weak_codazzi.py
+            ${{ runner.temp }}/data/cartan_world.py
