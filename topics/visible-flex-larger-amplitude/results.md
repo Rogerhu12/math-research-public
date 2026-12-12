@@ -59,3 +59,5 @@
 - [R2421](results/R2421-one-finite-phase-and-wavelength-test-covers-a-continuum-of-physical-double-waves.md) 固定物理两支根，在反相位和波长上 Gram 次数不超 (6,6,4)，清分母实际二型不超 (11,11,8)。给出整段波长与全部快相的有限控制公式。
 
 - [R2425](results/R2425-a-sharp-curvature-bound-holds-for-arbitrary-two-wave-slope-profiles.md) 任意两波坡形的双向导数预算给出锐 RMS 界，非对称三角坡逼近。联立两支不折叠及曲率约束，得到波长必要下限。
+
+- [R2398](results/R2398-the-least-physical-wavelength-on-an-entire-characteristic.md) 单支波以真实二型的两向余量及剪切原函数 I 定义 L、R。全横段最小波长尺度为 √3(L+R)/π，非对称三角坡逼近，并给出其完整三次余价。
