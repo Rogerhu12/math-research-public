@@ -1,0 +1,207 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-599]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-599
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="d453520866032d09e2fc5b8ef34eb6db1ee01ffb"
+          root="1e181a8a138367316f92707e3a5cd37fff8ce84c"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              if len(lg.encode())>55000:
+                  lg="# visible-flex-larger-amplitude research log\n\n[Complete log through the preceding record](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+lp+"). All previous records and their earlier log links are preserved there. See [open problems](open.md) and [global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in lg.splitlines() if s.startswith("2026-")][-6:])+"\n"
+              if len(rs.encode())>41000:
+                  rs="# 结论索引\n\n[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+rp+"). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.\n\n"+"\n\n".join([s for s in rs.splitlines() if s.startswith("- [R")][-8:])+"\n"
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2171 and R2257 certify the whole fourth-level convex family at .869 ppm and reach .3308. R2265 measured .001560152 ppm at 519 times. R2178 shows that four clocks are insufficient for a new initial design. Use the full eight-block R2162 matrix when solving all sections. R2238 realizes interacting characteristic waves. R2250 absorbs signed strain on a transverse saddle annulus, with a rigid translation on each side. Test the true annuli and solve the remaining upper and lower regions on their full domains. The immediate goal is whole-interval refinement to around 1e-11 with the reference held fixed. Keep new initial designs separate. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          
+          
+          for v in json.loads(r'''[{"num":2258,"message":"Uniform physical realization of the nonnegative wave cone on overlapping saddle charts","entry":"[R2258](results/R2258-uniform-physical-realization-of-the-nonnegative-wave-cone-on-overlapping-saddle-charts.md) 把任意重叠的鞍区正波锥提升为全时全域的实际 C² 物面变分。先取平衡测度无法承载的公共切口，再分离求解，消去所有不同小室间的混波。","log":"An equilibrium measure cannot see the rough graph cuts at any time. This gives disjoint spacetime supports before fitting, so the nonnegative wave cone is now a genuine uniform metric tangent. Determine its finite-scale cost.","files":[{"path":"results/R2258-uniform-physical-realization-of-the-nonnegative-wave-cone-on-overlapping-saddle-charts.md","body":"# R2258. Uniform physical realization of the nonnegative wave cone on overlapping saddle charts\n\n**Theorem (a uniform metric tangent realized by actual closed surfaces).** Let $P_t$ be a movie of immersions of a closed smooth surface $M$, continuous in spatial $C^2$ with uniformly Lipschitz second derivatives in a finite smooth atlas. Use a fixed smooth background norm. Let $\\mathcal C_t$ be the uniform closure of physical first variations $J_{P_t}(V)=2\\operatorname{sym}(dP_t^T dV)$ plus finite nonnegative sums of the two local covector squares annihilating asymptotic lines, with smooth compactly supported coefficients on $K<0$. Suppose $H_t$ is continuous in the uniform norm, $H_0=0$, and $H_t\\in\\mathcal C_t$ at every time.\n\nFor every $\\eta,\\rho>0$, for all sufficiently small $\\epsilon>0$ there is a movie of actual immersions $Y_t$ continuous in spatial $C^2$ such that $Y_0=P_0$ and\n$$\n \\|G(Y)-G(P)-\\epsilon H\\|_\\infty\\le\\eta\\epsilon,\\qquad\n \\|Y-P\\|_{C^2}<\\rho,\\quad\n \\|Y-P\\|_{C^1}\\le C_{\\eta,\\rho}\\sqrt\\epsilon,\\quad\n \\|Y-P\\|_{C^0}\\le C_{\\eta,\\rho}\\epsilon .\n$$\nAll norms include the full time interval. In particular one can have $o(\\epsilon)$ error and $o(1)$ spatial $C^2$ cost by a diagonal choice. If the original movie consists of embeddings, small enough choices keep this property by compactness. No global characteristic coordinates, orientability of the asymptotic lines, or disjointness of the initially proposed positive waves is needed.\n\nThe main point is to **choose disjoint wave supports before separating the cone**. Cutting off already fitted overlapping waves could leave an error of order $\\epsilon$ along every cut. We use cuts invisible to every equilibrium measure, simultaneously at all times.\n\n### A family of cuts\n\nThere is a $C^1$ function $\\beta$ of one real variable, $|\\beta'|<1/10$, whose derivative is not Lipschitz on any set of positive length. Up to a fixed small positive factor take\n$$\n \\beta'(y)=\\sum_{j\\ge1}10^{-j}\\sin(2\\pi\\,10^{j^2}y).\n$$\nAt a density point of such a set use an interval of length $10^{-j^2}$ starting at the point. At least one third of the interval has the $j$th sine differing from its starting value by at least $1/2$, by choosing the opposite sign with magnitude at least $1/2$. The differences of later terms sum to at most $(2/9)10^{-j}$, those of earlier terms to $o(10^{-j})$ by the derivative bound for the finite partial sum. For large $j$ the given set meets this third. The difference quotients there are unbounded, which proves the assertion.\n\nWork in smooth spatial coordinates $(x,y)$. Every graph $x=\\beta(y)+b$ inside the strict saddle set has tangent asymptotic only on a set of $y$-measure zero. At such a tangency the finite slope $\\beta'$ is one of two distinct local line slopes, using the graph convention $dx/dy$. For the line with finite slope its local continuation is Lipschitz since the second form is Lipschitz and its slope root is simple. Compose with the graph and use a countable local cover. A positive-measure coincidence would contradict the construction. The same holds with the variables interchanged and for arbitrary constant shifts at each time.\n\n### Equilibrium cannot charge these cuts in the saddle set\n\nFix one time and let $\\sigma$ be any finite symmetric contravariant measure annihilating $J_P$. The normal tests give $B:\\sigma=0$. On a cut $r=x-\\beta(y)-b=0$, its restriction has zero transverse column. Indeed test by $\\lambda^{-1}\\phi\\,\\zeta(\\lambda r)$ for a compactly supported vector field $\\phi$ and a compact smooth scalar $\\zeta$ with $\\zeta'(0)=1$. These $C^1$ tests are admissible by approximation. Bounded convergence gives $dP\\,\\sigma\\,dr=0$ on the cut and $dP$ is injective. By symmetry the remaining measure there has direction $(\\beta',1)^{\\otimes2}$. The second-form test kills it except at the exceptional slopes above.\n\nFor completeness, those slopes cannot carry the remaining measure. Locally $T^j=P_i\\sigma^{ij}$ satisfies $\\partial_jT^j=0$, so $T^2=\\partial_x Z$ for a locally integrable vector potential $Z$ as in [R2254](R2254-elimination-of-finite-stresses-on-star-shaped-elliptic-caps-with-transverse-parabolic-boundaries.md). For a compact null set $E$ of $y$ values, test against $\\phi(x,y)\\chi_j(y)$ where $0\\le\\chi_j\\le1$ tend pointwise to its indicator. The derivative in $x$ never hits $\\chi_j$, so the integral against $T^2$ tends to zero by local integrability. Thus $T^2$ assigns zero measure to this cylinder, and likewise for all null $y$ sets by regularity. The surviving column on the cut would be $dP(\\beta',1)$ times the scalar measure. This is a nonvanishing vector, completing the exclusion. Interchange coordinates for the other cuts.\n\n### Disjoint open sets in material and time\n\nWrite $\\mathcal U=\\{(p,t):K_t(p)<0\\}$. Around every point of $\\mathcal U$ choose a small spatial rectangle and time interval on which the two null families have separated bounded slopes over a common spatial axis, with strict margins. On a slightly smaller rectangle both characteristic flows can be followed to an initial transverse segment within the larger one. The coordinates can be rotated and the flow interval shortened to ensure this. Inside such a neighborhood use boxes in the three variables\n$$\n x-\\beta(y),\\qquad y-\\beta(x),\\qquad t+x-\\beta(y).\n$$\nThese give a local $C^1$ coordinate system. Intersect with $0\\le t\\le1$ in the relative topology. Take a countable cover by such open boxes $U_j$ with compact closures inside their flow neighborhoods. Define $W_j=U_j\\setminus\\bigcup_{i<j}\\overline{U_i}$. They are disjoint open sets. The uncovered part of $\\mathcal U$ is contained in the countably many box boundaries. At **every** time each of these boundaries consists of subsets of the cuts just considered. There is no full spatial face at a time subdivision.\n\nAt fixed $t$ restrict all positive waves to have compact support in individual slices $W_j(t)$. This restricted cone has the same uniform closure as before. In fact a polar measure annihilates all physical first variations. In each open slice the local nonnegative tests force both covector contractions to be nonpositive as measures, also if only squares of smooth amplitudes are tested. The omitted cuts have zero measure. This gives the same two inequalities on every local saddle chart, hence the same polar as for the original cone. Equality of the closures follows by separation.\n\nChoose a finite approximation at each time within $\\eta/8$. Extend its fields and amplitudes to a short time neighborhood, keeping their compact wave supports in the same $W_j$. The dyads continue by their distinct lines. The approximation then costs at most $\\eta/4$. Take zero fields on an initial neighborhood using $H_0=0$. A finite time partition with compact relative supports now gives a single continuous physical field $V$ smooth in space and finitely many nonnegative dyad coefficients supported on compact subsets of the disjoint $W_j$. Take $V$ and all coefficients zero near time zero. In each box collect the contributions to each of its two families before passing to physical waves.\n\n### Physical realization\n\nUse the phase construction of [R2250](R2250-signed-physical-metric-correction-on-a-closed-saddle-annulus.md) locally in each retained flow rectangle. The two phases $u,v$ are the initial transverse coordinates of the integral curves, here real-valued. For smooth data the two prescribed nonnegative coefficients in the coframe $du,dv$ can be approximated uniformly by squares of smooth amplitudes supported in the same open set. For Lipschitz second form, the following order of choices avoids any dependence on derivatives of the original flow with respect to its initial labels.\n\nWrite the collected wave tensors in **unit** background covector squares with continuous nonnegative coefficients. Approximate the square roots uniformly by smooth functions with compact relative support in the respective $W_j$, zero near the initial time. Spend at most $\\eta/4$ in the metric norm on these approximations. Choose $h=\\sqrt\\epsilon/c$ with $c>0$ small and fixed. Smooth the second form in space at scale $\\delta=\\sqrt h$ on the larger rectangles before constructing the phases. The unit squares of $du,dv$ differ from the prescribed ones by $O(\\delta)$ because the null directions are separated. The phase coframes and their inverses are uniformly bounded, with derivatives of orders one and two bounded by $C\\delta^{-1}, C\\delta^{-2}$ by the scalar flow estimates in R2250. Divide the smooth approximate square roots by $|du|,|dv|$ respectively and multiply by $c$ to get the two R2238 amplitudes. The off-diagonal entry of the smoothed form in this coframe stays away from zero. Choose $c$ to give the strict inverse denominator in all the finitely many boxes.\n\nAdd the [R2238](R2238-two-interacting-asymptotic-waves-with-a-pointwise-gram-identity.md) position increments to $P$, using the R2250 smoothing of normal and dual tangent at scale $h$, with no slow normal height. Extend by zero off each compact support. At every point of space and time at most one box contributes. By R2250 the metric change equals $\\epsilon$ times the fitted wave tensor up to the approximation just allowed and $O_c(h^2\\delta+h^3/\\delta)$. The second-jet change is at most $C c+o_c(1)$. Also add $\\epsilon V$. Its cross term with the waves is $O_c(\\epsilon h)$ and its square is $O(\\epsilon^2)$. Thus the first variation adds exactly the required linear contribution to leading order. First choose $c$ for the $C^2$ cost, then $\\epsilon$ for the remaining errors. The construction preserves the entire initial map exactly and gives the stated bounds.\n\nIn particular under the hypotheses of [R2357](R2357-nonnegative-physical-wave-loads-on-complete-saddle-bands-and-at-convex-projected-ends.md), with the regularity here, every continuous $H$ vanishing initially is physically attainable to first order in the metric norm. For $H=G(P_0)-G(P_t)$ this gives genuine uniform descent whenever the original maximum is positive. No lower bound on the allowable $\\epsilon$ in terms only of that maximum is proved, nor does the construction give compactness of a repeated iteration.\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
