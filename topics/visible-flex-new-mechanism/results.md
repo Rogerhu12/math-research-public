@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [胡氏弯肘两硬面在指定螺距和姿态下不满足 30 ppm](results/R940-a-short-geodesic-in-the-actual-Hu-elbow-rules-out-the-two-terminal-face-poses-even-at-thirty-ppm.md)。两条真测地线和远面中点的相反竖向落差消去任意三维平移。
+
 - [Hu 弯肘两硬面共用刚姿并补全双过渡](results/R940-moving-the-two-Hu-rigid-faces-together-resolves-a-cross-face-contact-before-refitting-the-complete-transverse-section.md)：原固定普通足比 1.4559；新 97% 宽过渡通过五时联窗，完整电影已在同一初度量上检查三 Gram、焦点及跨面足。
 
 - [双坡 Hu 的有向滚珠、两个整厚端面和同纬回程](results/R940-opposite-rolling-balls-rule-out-the-old-horizontal-Hu-core-and-two-new-complete-end-caps-have-room-for-the-required-tube.md)。旧末横芯 reach≤.18375；新高帽与U初壁各≥.270259，实际初壁软标回程<.94772，任展开末姿共同误>.7242。
