@@ -2,13 +2,13 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：b7d01afa27b3cd137f4c7d13324445349bf8d1bf。
+最近已读公开根与本题 README 的提交：ecdf252e9913bc34916d565732f40a23cb3fd743。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　整盘真实共同度量
 
-[五姿607 ppm与子午线见证](results/R940-five-thick-positions-and-a-full-meridian-witness-at-607-ppm.md) 均已证，D₀<2.98682、管≥.298685，末标>.89782970144；可同g接入整时精确腰带且各姿有短时闭族。缺时隙和1 ppm。
+[五闭球116 ppm](results/R940-five-scaled-closed-spheres-with-a-single-full-metric-at-116-ppm.md) 全域严证，D₀<2.98626、管≥.298665，末材>.89779994003。全钟精确腰带且各姿短时闭族，缺跨隙与1 ppm。
 
 [五盘共同定解析度量](results/R940-the-five-physical-disks-determine-one-analytic-metric-by-minimizing-every-successive-position-coefficient.md) 每阶位置改动最小的递推收敛，整时精确厚环，五姿C²回接量O(w)。需跨到正帽。
 
