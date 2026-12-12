@@ -44,12 +44,12 @@ using these letters also for the corresponding coordinate forms. Pair the consta
 $$
  \begin{split}
      \lambda &= vL_l-uR_l,\\
-     Q &=\sum_{i=1}^{l-1} c_i
-                 (vL_i-uL_{i+1})\wedge(vR_{i+1}-uR_i),
-                         \qquad c_i\in k^\times,\quad k=\mathbf F_p .
+     Q &=\sum_{i=1}^{l}(u^2+v^2)L_i\wedge R_i+
+              \sum_{i=1}^{l-1}
+                (v^2 L_i\wedge R_{i+1}+u^2L_{i+1}\wedge R_i).
  \end{split}                                                       \tag{4}
 $$
-The $c_i$ will be specified below. All free pairs have index greater than $h$. For $l=1$ the sum is empty. Modulo $p$ on the full block these paired adjacent rows and the middle row give the complete binary monomial basis in degree $r$, by taking the maximal minors of the consecutive-row matrix.
+Thus the cross block is tridiagonal. All free pairs have index greater than $h$. The same two variables work on every centered subspace obtained by deleting initial pairs.
 
 ## No common zero on the punctured open bidisk
 
@@ -64,19 +64,17 @@ $$
 $$
 Here we use the formal lift, before unit multiplication. The lower bound is the matching bound: a nonconstant positive pair costs at least $t$, the last column costs $t/2$, and a constant pair saves at most $(t-a_i)_+$. The negative Pfaffian costs at least $W(t)+t/2$.
 
-Let $j$ be the number of pairs with $a_i<t$. A term of weight exactly $W(t)$ must use all these $j$ pairs as constants. Delete them and reduce at weight $W(t)$, scaling $u,v$ by a common element of valuation $t/2$. Write $\bar u,\bar v$ for the reduced variables, at least one nonzero. The remaining block is (4) restricted to the indices $j+1,\ldots,l$, with possible **additional diagonal pairings** $L_i\wedge R_i$ for $a_i=t$. Indeed each such constant is divided by the common element of valuation $t$ used to normalize the quadratic block. When $j>0$ the cut pair from (4) also contributes $-c_j\bar u\bar v L_{j+1}\wedge R_{j+1}$. Allow arbitrary diagonal pairings in this calculation.
+Let $j$ be the number of pairs with $a_i<t$. A term of weight exactly $W(t)$ must use all these $j$ pairs as constants. Delete them and reduce at weight $W(t)$, scaling $u,v$ by a common element of valuation $t/2$. Write $\bar u,\bar v$ for the reduced variables, at least one nonzero. The remaining block is (4) restricted to the indices $j+1,\ldots,l$, with possible **additional diagonal pairings** $L_i\wedge R_i$ for $a_i=t$. Indeed each such constant is divided by the common element of valuation $t$ used to normalize the quadratic block. Allow arbitrary diagonal pairings in this calculation.
 
-In the positive Pfaffian omitting $L_{j+1}$ the final row must match $R_l$, since otherwise the two sides cannot balance. The remaining rectangular deletion is the minor of the tridiagonal cross block with rows $j+2,\ldots,l$ and columns $j+1,\ldots,l-1$. It is triangular with diagonal $c_i\bar u^2$, $j+1\le i<l$. Together with the final row this gives a nonzero scalar times $\bar u^{2(l-j)-1}$, regardless of every diagonal entry. Omitting $R_{j+1}$ similarly gives a nonzero scalar times $\bar v^{2(l-j)-1}$. For a single remaining pair these are the two row entries alone. This proves (5) at all radii, including $t=a_i$. In particular all nontrivial finite characters have nonzero Pfaffian: the two odd parameters are $(\zeta-\zeta^{-1})/2$ for their respective $p$-power roots and vanish simultaneously only at the trivial character. This proves existence of full fields.
+In the positive Pfaffian omitting $L_{j+1}$ the final row must match $R_l$, since otherwise the two sides cannot balance. The remaining rectangular deletion is the minor of the tridiagonal cross block with rows $j+2,\ldots,l$ and columns $j+1,\ldots,l-1$. It is triangular with diagonal $\bar u^2$, $j+1\le i<l$. Together with the final row this gives a nonzero scalar times $\bar u^{2(l-j)-1}$, regardless of every diagonal entry. Omitting $R_{j+1}$ similarly gives a nonzero scalar times $\bar v^{2(l-j)-1}$. For a single remaining pair these are the two row entries alone. This proves (5) at all radii, including $t=a_i$. In particular all nontrivial finite characters have nonzero Pfaffian: the two odd parameters are $(\zeta-\zeta^{-1})/2$ for their respective $p$-power roots and vanish simultaneously only at the trivial character. This proves existence of full fields.
 
 ## Removing all but bounded integral error
 
-Choose the $c_i$ so the restricted free block at indices $h+1,\ldots,l$ also has the complete monomial basis. If $h=0$ this was already proved. For $h>0$ let $c_h=1$ and choose $c_{h+1}^{-1},c_{h+2}^{-1},\ldots$ successively $1,-1,1,-1,\ldots$, with earlier coefficients any units. In the restricted tridiagonal block the leading principal minor with indices $h+1,\ldots,i$, $h<i<l$, is
+Delete any initial $j$ pairs, $0\le j\le h$, and take the undeformed residual block (4) on the remaining coordinates. Each initial square minor of the resulting tridiagonal cross block, of size $n$, has determinant
 $$
-          (-uv)^{i-h}
-                 \left(\prod_{j=h}^i c_j\right)
-                 \left(\sum_{j=h}^i c_j^{-1}\right).
+                       P_n=\sum_{a=0}^n u^{2a}v^{2(n-a)} .
 $$
-Indeed the diagonal entries are $-(c_{j-1}+c_j)uv$ and the two neighboring entries are $c_j v^2,c_j u^2$ across the edge $j,j+1$. Expansion along the last row gives the displayed formula inductively, including the boundary term from the cut. All indicated partial sums are $1$ or $2$. For the positive Pfaffian omitting $L_i$ the initial principal factor through $i-1$ is followed by the triangular minor on the remaining path and the row factor $-u$. This gives a nonzero multiple of $(uv)^{i-h-1}u^{2(l-i)+1}$. The other side interchanges $u,v$. These are precisely all monomials of degree $r_0$.
+Indeed expansion along the last row gives $P_n=(u^2+v^2)P_{n-1}-u^2v^2P_{n-2}$, starting with $P_0=1$ and $P_1=u^2+v^2$. For the positive Pfaffian omitting $L_i$, $j<i\le l$, the initial principal factor of size $i-j-1$ is followed by the triangular minor on the remaining path and the row factor $-u$. This gives up to sign $P_{i-j-1}u^{2(l-i)+1}$. The other side gives $P_{i-j-1}v^{2(l-i)+1}$. The first list is triangular with unit leading entries in the monomials with even $v$-exponents in degree $2(l-j)-1$, and the second list is triangular in the monomials with even $u$-exponents. Together they form a basis in this odd degree, also when the degree is at least $p$. Thus **all** intermediate flag conditions in the Smith filtration theorem hold in this very pencil. At the depths specified there the actual full-spectrum orbit simultaneously supplies the representatives of every original positive class, including the finite factors.
 
 We now show
 $$
