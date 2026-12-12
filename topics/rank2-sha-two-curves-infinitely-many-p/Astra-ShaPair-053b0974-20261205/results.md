@@ -493,3 +493,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.843.** [An exact scalar function of the unperturbed congruence action](results/R57-843.md). 未变形作用的每个纤维上，算术迹都是原行列式乘固定标量。商可由一个固定矩阵读出，在固定扭点子群上与方向无关。
 
 - **R57.844.** [Which unramified old blocks cannot carry the trace variation of R840](results/R57-844.md). 整分离的射影直线置换模旧分量在全部群环坐标上一阶迹消失，尖点也消失。固定层与原曲线正交而辅助 Hecke 值为单位的椭圆分量满足条件。
+
+- **R57.845.** [The actual CM quotient reduces to the simultaneous split differences, at ordinary and supersingular study primes](results/R57-845.md). R552 的具体范数核 A 在分裂层有一条本原 Hom 格。模 T 的商映射恰是原模参数化各分裂差的乘积。用有限平坦群微分检验，研究素数普通和超奇异均适用。
