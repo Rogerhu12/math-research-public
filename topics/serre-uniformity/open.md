@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-rank-of-inert-cm-traces-on-supersingular-lifts-at-every-witt-length**](results/R2119-the-rank-of-inert-cm-traces-on-supersingular-lifts-at-every-witt-length.md) 已证明。长度 r 的同一未分歧提升容纳两种不同 CM 作用时，交换子次数被 p^{2r−1} 整除。故模 p² 上有 p^{2−o(1)} 个惰性基本判别式的迹同时线性独立，且几乎每个类都有其独有提升。任意固定 r 的秩下界是 p^{(4r−2)/3−o(1)}。
+
+提升上的原始迹数已接近模 p² 目标上同调维数的数量级，但提升空间自身还有约 p³ 维，须把低次变形或共同 Hecke 特征系纳入计数。 对同一特殊点上不同 CM 提升的参数做局部插值，保留每个判别式独有的提升，控制分次秩。
+
 [**R2119-a-splitting-on-the-first-lift-direction-and-many-independent-inert-cm-traces**](results/R2119-a-splitting-on-the-first-lift-direction-and-many-independent-inert-cm-traces.md) 已证明。Frobenius 对称仿射提升函数精确分裂为特殊纤维函数与权 p−1 尖点形式的显式扭转副本。惰性 CM 迹在该副本上的秩至少 p^{2/3−o(1)}，通过小基本判别式碰撞计数与一阶插值证明。
 
 尚不能排除所有仿射特征系，也未证明真实角度边必为仿射。须处理同一特殊点上的多个提升和更高次数。 利用两个 CM 作用在同一提升上可同时实现对四元数交换子的限制，加强提升迹的独立性。
