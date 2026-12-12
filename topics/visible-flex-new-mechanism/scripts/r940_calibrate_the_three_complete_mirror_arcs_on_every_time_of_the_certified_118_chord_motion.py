@@ -218,6 +218,28 @@ def solve_box(f,w):
     return [q+sym*radius for q in Y]
 
 
+def polar_labels(V,n,scale,K,rows):
+    kx=[v[n+1].exp()/scale for v in V];ky=[(K/v[n+1].exp())/scale for v in V]
+    full=rows+[r[::-1] for r in rows[-2::-1]]
+    value=[(sum(a*b for a,b in zip(r,kx)),sum(a*b for a,b in zip(r,ky))) for r in full]
+    if not all(x>0 and y>0 for x,y in value):return {'positive':False,'nodes':[(str(x),str(y)) for x,y in value]}
+    labels=[(y/x).sqrt() for x,y in value]
+    signs=[];at=[]
+    for i,((x,y),(X,Y)) in enumerate(zip(value,value[1:])):
+        v=Y*x-y*X
+        signs.append(1 if v>0 else -1 if v<0 else 0)
+        if i and signs[-2]!=signs[-1]:at.append(i)
+    cuts=sorted(set(float(y) for y in labels));best=[];level=None
+    for a,b in zip(cuts,cuts[1:]):
+        q=source.exact((a+b)/2);hits=[i for i,(v,w) in enumerate(zip(labels,labels[1:])) if (v<q and q<w) or (w<q and q<v)]
+        if len(hits)>len(best):best=hits;level=str(q)
+    return dict(positive=True,root_height_range=[str(min(x.lower() for x in labels)),str(max(x.upper() for x in labels))],
+                monotone_intervals=[signs.count(v) for v in (-1,0,1)],turns=at,
+                maximum_certified_multiplicity=len(best),level=level,chords=best,
+                simple_axis=bool(all(v>0 for v in signs) or all(v<0 for v in signs)),
+                physical_polar_curvatures=[[str(x),str(y)] for x,y in value])
+
+
 def main():
     c=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[3]);out.mkdir(exist_ok=True,parents=True)
     root=Path(sys.argv[2]);cfg=json.loads((root/'controls.json').read_text());ctx.prec=c['precision']
@@ -226,6 +248,11 @@ def main():
     raw=np.load(root/src['input']);V,shared,K,n=controls(cfg,raw);scale=source.exact(raw['x'][0]).exp()
     cfg['L']=A(str(cfg['length']));cfg['C']=A(str(cfg['perimeter_scale']));cfg['k0']=one
     cfg['top']=max(2*cfg['modes']+1,4*cfg['seam_order'],2*n);cfg['mesh']=[A(str(v)) for v in cfg['knots']]
+    rows=cardinal_rows(cfg)
+    pole=polar_labels(V,n,scale,K,rows)
+    (out/'actual-polar-elliptic-symbol-across-all-118-time-segments.json').write_text(json.dumps(pole,indent=2)+'\n')
+    print('ACTUAL WHOLE POLAR ELLIPTIC SHAPE',json.dumps({k:v for k,v in pole.items() if k!='physical_polar_curvatures'}),flush=True)
+    if c.get('polar_only'):return
     pos=[];intercepts=[]
     for v in V:
         a,xy=make_arcs(cfg,v,shared,K,n,scale,c['panels'],c['degree']);pos.append(a);intercepts.append(xy)
