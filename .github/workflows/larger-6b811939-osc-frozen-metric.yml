@@ -1,4 +1,4 @@
-name: Generate a complete real sphere with the full metric prescribed on its twelve mirror arcs
+name: Fit all eight physical octants with the complete exact mirror metric as boundary data
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -249,15 +249,84 @@ jobs:
                           print('FULL_MIRROR_NET',json.dumps(row),hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':main()
           NET
+          cat > octant_fit.py <<'OCTANT'
+          """Fit the complete physical octant interiors while preserving all registered mirror first jets."""
+          import os,json,hashlib
+          from pathlib import Path
+          import numpy as np
+          from scipy.interpolate import BSpline
+          import minimax as M
+          import mirror_net as R
+          import mirror_lengths as C
+          native_harmonic=M.harmonic
+          def harm(q,m):
+              h,(a,b,c)=native_harmonic(q,m);eps=.7/m
+              s=np.sin(2*q)/eps;ds=2*np.cos(2*q)/eps;dds=-4*s;e=np.exp(-s*s)
+              f=-np.expm1(-s*s);fp=2*s*ds*e;fpp=2*e*((1-2*s*s)*ds**2+s*dds)
+              return h,(f[:,None]*a,f[:,None]*b+fp[:,None]*a,f[:,None]*c+2*fp[:,None]*b+fpp[:,None]*a)
+          def basis(x,n):
+              k=M.knots(n);sp=BSpline(k,np.eye(n),3)
+              a,ax,axx=M.cutoff(x,.86*k[4]);b,bx,bxx=M.cutoff(M.END-x,.86*(M.END-k[-5]))
+              f=(1-a)*(1-b);fx=-ax*(1-b)+(1-a)*bx;fxx=-axx*(1-b)-2*ax*bx-(1-a)*bxx
+              return [sp(x)*f[:,None],sp(x,1)*f[:,None]+sp(x)*fx[:,None],
+                      sp(x,2)*f[:,None]+2*sp(x,1)*fx[:,None]+sp(x)*fxx[:,None]]
+          def paired(x,q,c,n,m):
+              shape=x.shape;x=x.ravel();q=q.ravel();out=np.zeros((len(x),3,3))
+              for i in range(0,len(x),420):
+                  xx=x[i:i+420];qq=q[i:i+420];B=basis(xx,n);coords,H=harm(qq,m)
+                  for k in range(3):
+                      ix=coords==k;v=B[0]@c[ix].T;d=B[1]@c[ix].T
+                      for j,s in enumerate((v*H[0][:,ix],d*H[0][:,ix],v*H[1][:,ix])):out[i:i+len(xx),j,k]=s.sum(axis=1)
+              return out.reshape(*shape,3,3)
+          def base(reg,x,q):
+              y,f,a,b,c,d=reg.chart(x,q,.65);raw=reg.ft(y,f)*reg.scale
+              J=raw.copy();J[:,:,1]=a[:,:,None]*raw[:,:,1]+c[:,:,None]*raw[:,:,2];J[:,:,2]=b[:,:,None]*raw[:,:,1]+d[:,:,None]*raw[:,:,2]
+              return J,(y,f,a,b,c,d)
+          def main():
+              part=int(os.environ['SECTION']);t=[.015225383132953851,5/256,.5,1.][part]
+              root=Path(os.environ['RUNNER_TEMP']);L,g,_,_=M.V.geometry();f0=M.FullSurface(L,g,0.);ft=M.FullSurface(L,g,t)
+              law=C.rules(8,768);sc=np.exp(C.coefficients(C.tangents(f0,law),C.tangents(ft,law))[0])
+              reg=R.Register(f0,ft,sc,4,512);M.harmonic=harm;M.basis=basis;book=[]
+              for level,(n,m) in enumerate(((53,15),(91,23),(153,33),(225,44))):
+                  x=M.nodes(n,3,.419,.00027);q=np.linspace(0,np.pi/2,3*m+27)
+                  J=np.empty((len(x),len(q),3,3*m+1),dtype=np.float32);Jr=np.empty_like(J);E=np.empty(J.shape[:3])
+                  for i in range(0,len(x),9):
+                      xx=x[i:i+9];j,chart=base(reg,xx,q);r=M.row_grid(f0,xx,q);a,b,c=M.matrices(j,r,q,m)
+                      J[i:i+len(xx)]=a;Jr[i:i+len(xx)]=b;E[i:i+len(xx)]=c
+                  B,Br,_=basis(x,n);c,hist=M.fit(J,Jr,E,B,Br);del J,Jr,E
+                  xx=np.unique(np.r_[M.nodes(351,2,.617,.00012),M.nodes(n,2,.749,.00012),.0001,M.S.X])
+                  qq=np.pi/2*np.r_[0.,(np.arange(231)+.431)/231,1.]
+                  rec={a:dict(gram=0.,waist=0.,mirror=0.,shoulder=0.,core=0.,cap=0.,curvature=0.,move=0.,peak=None) for a in (0.,.5,1.)}
+                  for i in range(0,len(xx),10):
+                      xh=xx[i:i+10];r=M.row_grid(f0,xh,qq);j,T=base(reg,xh,qq);y,f,ax,aq,bx,bq=T
+                      D=paired(y,f,c,n,m);Px=ax[:,:,None]*D[:,:,1]+bx[:,:,None]*D[:,:,2];Pq=aq[:,:,None]*D[:,:,1]+bq[:,:,None]*D[:,:,2]
+                      image=M.row_grid(ft,xh,qq)*sc;Di=M.displacement(xh,qq,c,n,m)
+                      for h,row in rec.items():
+                          out=j.copy();out[:,:,1]+=h*Px;out[:,:,2]+=h*Pq;er=M.gram(out,r)[0]
+                          if er.max()>row['gram']:
+                              k,l=np.unravel_index(er.argmax(),er.shape);row['gram']=float(er[k,l]);row['peak']=[float(xh[k]),float(qq[l])]
+                          row['mirror']=max(row['mirror'],float(er[:,[0,-1]].max()))
+                          if xh[0]==0:row['waist']=float(er[0].max())
+                          for tag,ok in [('shoulder',xh<=M.S.X),('core',(xh>=.12)&(xh<=M.S.X-.1)),('cap',xh>=M.S.X)]:
+                              if ok.any():row[tag]=max(row[tag],float(er[ok].max()))
+                          row['curvature']=max(row['curvature'],M.stats(image+h*Di,r)['curvature']);row['move']=max(row['move'],float(np.linalg.norm(h*Di[:,:,0],axis=-1).max()))
+                  row=dict(t=t,level=level,n=n,m=m,calibration=sc.tolist(),edge=reg.debug,history=hist,physical=rec)
+                  book.append(row);name=root/('true-octants-%d.json'%part);name.write_text(json.dumps(book,separators=(',',':'))+'\n')
+                  np.savez_compressed(root/('true-octants-%d-%d.npz'%(part,level)),c=c,n=n,m=m,time=t,calibration=sc,width=.65)
+                  print('TRUE_OCTANT_FIT',json.dumps(row),hashlib.sha256(name.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main()
+          OCTANT
           python -m py_compile mirror_lengths.py minimax.py
           python -m pip install --quiet --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          python -u mirror_net.py
+          python -u octant_fit.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: actual-twelve-mirror-arcs-${{ matrix.section }}
+          name: true-eight-fixed-metric-octants-${{ matrix.section }}
           path: |
-            ${{ runner.temp }}/full-mirror-net-*.json
+            ${{ runner.temp }}/true-octants-*.json
+            ${{ runner.temp }}/true-octants-*.npz
+            ${{ runner.temp }}/data/octant_fit.py
             ${{ runner.temp }}/data/mirror_net.py
             ${{ runner.temp }}/data/mirror_lengths.py
           retention-days: 30
