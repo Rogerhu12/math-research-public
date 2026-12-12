@@ -75,3 +75,5 @@
 - [R2359](results/R2359-strict-multitime-wave-prices-on-the-entire-material-projective-circle.md) 九钟上固定原实物、无限方向共同波的严格剩余下界为 1.69276090 ppb，若要求全时非共振，另一点达到 2.54911003 ppb。
 
 - [R2401](results/R2401-finite-physical-waves-on-six-native-saddle-patches-at-three-sections-of-the-fixed-motion.md) 六个鞍片里五处中心的两独立快相位全环谱峰低于 .01 ppb。离开中心后仍有显著余项。
+
+- [R2192](results/R2192-cartesian-position-corrections-across-the-true-waist-shoulder-seam-and-polar-disk-of-the-fixed-fine-sphere.md) 四时刻真实跨缝闭球五级位置加密，在半时和末时到 .541955、.710881 ppb，两早时末级均回升。
