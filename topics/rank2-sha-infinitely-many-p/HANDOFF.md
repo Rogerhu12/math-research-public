@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：30c36556d6e75e99aaa8535bf22851dc45935319
+最近读过的提交：c6e54e7d30d22f1ef4ddb60b7ce86297b02633a0
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,10 @@
 
 ## 新增数学结论
 
-### R2192：Elliptic Kummer classes in finite unipotent groupoids of punctured curves
-
-任意数域、椭圆曲线及素数，有限族开曲线的有限幂幺群胚中，下降到该算术作用的 $H^1(k,V_pE)$ 均为有理点 Kummer，条件包括亏格至多三、超椭圆、椭圆积 Jacobian 或指定余维二对应。开曲线边界项经广义 Jacobian 与 cusp Kummer 后由外导子关系消去。[完整证明](results/R2192-elliptic-kummer-classes-in-finite-unipotent-groupoids-of-punctured-curves.md)。
-
 ### R2194：One projective slope for both reduction types and simultaneous linear precision at a fixed step
 
 同一有理 Hermite 比率的两权差商在惰性与普通处都读原一导。普通参考质量赋值为 $0$ 或 $1$，无需二项除数的折叠行只需总重 $O(mW)$，19 行列式精确阶保持。固定步长 $W$ 后平移 $s$ 个正权作整数外推，单个非零有理数在各处同时达 $s v_p(W)+v_p((a+s)!/a!)$ 位，最大权仅 $2sW$。[完整证明](results/R2194-one-projective-slope-for-both-reduction-types-and-simultaneous-linear-precision-at-a-fixed-step.md)。
+
+### R2196：A uniform exponent bound for visibility in all geometric powers by short integral averages
+
+任意几何上同源于 $E_{225}^g$ 的有理阿贝尔簇和任意嵌入，在两型大素数处使阶 $p^m$ 原类消失都必须满足 $m\ll D^2\log(2D)$，$D=1+\lfloor\log_p g\rfloor$。以有限群的短整平均及两个 CM 槽的整投影构造真回缩。几何同态上的 Sylow 群若阿贝尔，界为 $O(D\log(2D))$，若循环则为 $O(D)$。[完整证明](results/R2196-a-uniform-exponent-bound-for-visibility-in-all-geometric-powers-by-short-integral-averages.md)。
