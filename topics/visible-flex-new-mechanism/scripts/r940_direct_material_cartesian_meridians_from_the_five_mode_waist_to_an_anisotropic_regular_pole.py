@@ -597,7 +597,7 @@ def four(frame,F):
     def err(q):return float((q-1)/(q+1))
     return dict(pair=err(lo),tensor=err(qhi),central=err(upper),tight=tight,
            four=witness,count=int(np.sum(mask)),all=int(mask.size))
-def select(frame,time,values):
+def select(frame,values,time):
     A=gram(frame.shapes[18])[:,:-3]
     T=pairs([A]+sum(values,[]))
     n=len(time)
