@@ -367,20 +367,78 @@
     "sourceFocus": 0.9079210578558081
   },
   "allOldFocal": {
-    "H": 192,
-    "N": 2048,
-    "pitchRange": [
-      0,
-      192
+    "levels": [
+      {
+        "H": 192,
+        "N": 2048,
+        "pitchRange": [
+          0,
+          192
+        ],
+        "cells": 196608,
+        "acceptedMax": 0.9499989653228796,
+        "minimumQuotient": 949.7806701641341,
+        "maximumFocalFraction": 2.056278761975208,
+        "unresolved": 23821,
+        "worst": [
+          191,
+          750
+        ]
+      },
+      {
+        "H": 384,
+        "N": 4096,
+        "pitchRange": [
+          0,
+          384
+        ],
+        "cells": 95284,
+        "acceptedMax": 0.9499995812395451,
+        "minimumQuotient": 1155.7078772707255,
+        "maximumFocalFraction": 1.3541246662789133,
+        "unresolved": 25026,
+        "worst": [
+          383,
+          1486
+        ]
+      },
+      {
+        "H": 768,
+        "N": 8192,
+        "pitchRange": [
+          0,
+          768
+        ],
+        "cells": 100104,
+        "acceptedMax": 0.949999033086429,
+        "minimumQuotient": 1259.3773217052058,
+        "maximumFocalFraction": 1.0704248448063007,
+        "unresolved": 8953,
+        "worst": [
+          767,
+          2936
+        ]
+      },
+      {
+        "H": 1536,
+        "N": 16384,
+        "pitchRange": [
+          0,
+          1536
+        ],
+        "cells": 35812,
+        "acceptedMax": 0.9498971199893477,
+        "minimumQuotient": 1311.3905410242162,
+        "maximumFocalFraction": 0.9498971199893477,
+        "unresolved": 0,
+        "worst": [
+          1535,
+          5813
+        ]
+      }
     ],
-    "cells": 196608,
-    "minimumQuotient": 949.7806701641341,
-    "maximumFocalFraction": 0.9076081881215936,
-    "unresolved": 0,
-    "worst": [
-      9,
-      164
-    ]
+    "acceptedMaximum": 0.9499995812395451,
+    "unresolved": 0
   },
   "returnControl": {
     "turnSites": [

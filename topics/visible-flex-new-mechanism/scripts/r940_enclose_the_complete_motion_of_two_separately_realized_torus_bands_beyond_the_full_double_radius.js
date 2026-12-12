@@ -118,7 +118,7 @@ let oldSelfLeaves=0,oldNearLeaves=0,oldFail=0,sourceFocus=0;
  if(oldFail||sourceFocus>=1)throw Error('source roll '+oldFail+' '+sourceFocus);
 return {strong,oldSelfLeaves,oldNearLeaves,oldFail,sourceFocus};}
 
-function verifyAllScrewFocal(g,N=1536,H=192,i0=0,i1=H){
+function verifyAllScrewFocal(g,N=1536,H=192,i0=0,i1=H,retain=null){
  const {I,one,zero,Q,pi,neg,add,sub,mul,div,root,sq,scale}=g,pi2=div(pi,I(2)),dt=div(scale(pi,4),I(N));
  function trig(x,cosine){
   const k=Math.round((x[0]+x[1])/Math.PI),u=sub(x,scale(pi2,k));
@@ -128,7 +128,7 @@ function verifyAllScrewFocal(g,N=1536,H=192,i0=0,i1=H){
   const l=18+(co?0:1),dn=div(mul(a,z),I(l*(l-1))),err=add(I(dr),I(Math.max(-dn[0],dn[1])));const v=[Math.max(-1,sub(y,err)[0]),Math.min(1,add(y,err)[1])];return sign>0?v:neg(v);
  }
  const B=Q(8,5),P=Q(7,20),r0=Q(12,5),half=N/2,span=scale(P,2),grid=[];
- const hull=(a,b)=>[Math.min(a[0],b[0]),Math.max(a[1],b[1])],abs=a=>Math.max(a[0],-a[1]),loabs=a=>Math.max(0,a[0],-a[1]);
+ const hull=(a,b)=>[Math.min(a[0],b[0]),Math.max(a[1],b[1])],abs=a=>Math.max(-a[0],a[1]),loabs=a=>Math.max(0,a[0],-a[1]);
  function rootAt(j){
    if(j===0)return {x:zero,om:one};
    const d=2n**40n,J=BigInt(j),H0=BigInt(H);
@@ -145,9 +145,9 @@ function divideByRoot(poly){let out=Array(poly.length-1);out[out.length-1]=poly.
 const Q=divideByRoot(divideByRoot(W));return {Q,evaluate(w){const{sh:s,ch:c,s:sw,c:cw}=w,t=neg(s),n=Q.length-1,S=[one],C=[one];for(let i=1;i<=n;i++){S.push(mul(t,S.at(-1)));C.push(mul(c,C.at(-1)));}let F=zero,Fa=zero,Fb=zero;for(let i=0;i<=n;i++){F=add(F,mul(Q[i],mul(S[i],C[n-i])));if(i>0)Fa=add(Fa,scale(mul(Q[i],mul(S[i-1],C[n-i])),i));if(i<n)Fb=add(Fb,scale(mul(Q[i],mul(S[i],C[n-i-1])),n-i));}
 const P=add(I(12),scale(sw,5)),Dp=sub(sq(P),scale(sq(h),25)),dP=scale(cw,5),factor=div(P,mul(scale(om,5),Dp)),groot=root(F),fd=mul(factor,sub(div(dP,P),div(scale(mul(P,dP),2),Dp))),dF=scale(add(mul(Fa,neg(c)),mul(Fb,neg(s))),.5),B=add(s,mul(peak,c)),dB=scale(sub(c,mul(peak,s)),.5),v=mul(mul(factor,B),groot),vd=add(add(mul(mul(fd,B),groot),mul(mul(factor,dB),groot)),mul(mul(factor,B),div(dF,scale(groot,2))));return{v,vd,F};}}}),R=Q(143,200);
  const rows=[];for(let j=0;j<N/2;j++){const w=[scale(dt,j)[0],scale(dt,j+1)[1]],c=trig(w,true),s=trig(w,false),sh=trig(div(w,I(2)),false),ch=trig(div(w,I(2)),true),r=add(r0,s),E=sq(r),K=add(sq(c),mul(sq(B),sq(sh))),Kp=add(scale(mul(c,s),-2),mul(sq(B),mul(sh,ch))),Gauss=neg(div(sub(mul(neg(s),K),scale(mul(c,Kp),.5)),mul(r,sq(K))));rows.push({c,s,sh,ch,r,E,K,Gauss});}
- let max=0,positive=0,minF=1e100,worst=null;for(let jh=i0;jh<i1;jh++){const ra=rootAt(jh),rb=rootAt(jh+1),h=hull(Q(5*jh,4*H),Q(5*(jh+1),4*H)),om=hull(ra.om,rb.om),x=hull(ra.x,rb.x),P=smooth(g,h,om,x);
- for(let j=0;j<N/2;j++){const w=rows[j],{v,vd,F}=P.evaluate(w),gap=sub(w.E,sq(h)),rr=div(root(gap),om),rp=div(mul(w.r,w.c),mul(om,root(gap))),rpp=div(sub(mul(mul(w.r,neg(w.s)),gap),mul(sq(h),sq(w.c))),mul(mul(om,gap),root(gap))),norm=root(mul(w.E,w.K)),q=mul(om,rr),b00=div(mul(mul(om,sq(q)),v),norm),b01=neg(div(mul(mul(h,om),sq(rp)),norm)),b11=div(mul(q,sub(mul(rp,vd),mul(v,rpp))),norm),G=add(sq(rp),sq(v)),E=w.E,ff=mul(h,v),tr=div(sub(add(mul(E,b11),mul(G,b00)),scale(mul(ff,b01),2)),mul(w.E,w.K)),dis=sub(sq(tr),scale(w.Gauss,4)),mu=mul(scale(R,.5),add(I(abs(tr)),root(I(Math.max(0,dis[0]),Math.max(0,dis[1])))))[1];if(mu>max){max=mu;worst=[jh,j];}minF=Math.min(minF,F[0]);if(mu>=1)positive++;}
- }return{H,N,pitchRange:[i0,i1],cells:(i1-i0)*N/2,minimumQuotient:minF,maximumFocalFraction:max,unresolved:positive,worst};}
+ const failCells=[],failed=new Map();if(retain)for(let [ti,wi] of retain) {for(let a=0;a<2;a++){const k=2*ti+a;let arr=failed.get(k);if(!arr){arr=[];failed.set(k,arr);}arr.push(2*wi,2*wi+1);}}let actual=0,maxAccepted=0;let max=0,positive=0,minF=1e100,worst=null;for(let jh=i0;jh<i1;jh++){const ra=rootAt(jh),rb=rootAt(jh+1),h=hull(Q(5*jh,4*H),Q(5*(jh+1),4*H)),om=hull(ra.om,rb.om),x=hull(ra.x,rb.x),P=smooth(g,h,om,x);
+ for(let j of (retain?(failed.get(jh)||[]):rows.keys())){actual++;const w=rows[j],{v,vd,F}=P.evaluate(w),gap=sub(w.E,sq(h)),rr=div(root(gap),om),rp=div(mul(w.r,w.c),mul(om,root(gap))),rpp=div(sub(mul(mul(w.r,neg(w.s)),gap),mul(sq(h),sq(w.c))),mul(mul(om,gap),root(gap))),norm=root(mul(w.E,w.K)),q=mul(om,rr),b00=div(mul(mul(om,sq(q)),v),norm),b01=neg(div(mul(mul(h,om),sq(rp)),norm)),b11=div(mul(q,sub(mul(rp,vd),mul(v,rpp))),norm),G=add(sq(rp),sq(v)),E=w.E,ff=mul(h,v),tr=div(sub(add(mul(E,b11),mul(G,b00)),scale(mul(ff,b01),2)),mul(w.E,w.K)),dis=sub(sq(tr),scale(w.Gauss,4)),mu=mul(scale(R,.5),add(I(abs(tr)),root(I(Math.max(0,dis[0]),Math.max(0,dis[1])))))[1];if(mu>max){max=mu;worst=[jh,j];}minF=Math.min(minF,F[0]);if(mu>=.95){positive++;failCells.push([jh,j]);}else maxAccepted=Math.max(maxAccepted,mu);}
+ }return{H,N,pitchRange:[i0,i1],cells:actual,acceptedMax:maxAccepted,failCells,minimumQuotient:minF,maximumFocalFraction:max,unresolved:positive,worst};}
 
 function certifyObliqueControlAxes(g,params){
  const {I,Q,one,zero,pi,neg,add,sub,mul,div,root,sq,scale}=g,pi2=div(pi,I(2)),twopi=scale(pi,2),R=Q(...params.requiredRoll),a=Q(...params.radius),q=Q(1,16);
@@ -167,6 +167,7 @@ function certifyObliqueControlAxes(g,params){
  for(let sig of [-1,1]){const d1=add(mu,scale(neg(c),sig)),d2=add(mu,scale(y,sig)),off=scale(d,sig),deter=sub(mul(d1,d2),sq(off)),den=add(add(d2,scale(mul(q,off),2)),mul(sq(q),d1)),width=div(deter,den)[0];if(sig===-1)minPositive=Math.min(minPositive,width);else minNegative=Math.min(minNegative,width);}}
  if(peak>=1||minNegative<=0||minPositive<=0)throw Error('no common focal-control interval');return{turnSites:ids,denominator:192,obliqueRulingSlope:[1,16],sixBySixMomentDeterminant:det,obliqueFocalFractionUpper:peak,uniformNegativeControlMagnitude:minNegative,uniformPositiveControlMagnitude:minPositive,angleCells:16384};
 }
+function completeFocal(g){let parents=null,levels=[];for(let i=0;i<6;i++){const H=192*(2**i),N=2048*(2**i),r=verifyAllScrewFocal(g,N,H,0,H,parents);parents=r.failCells;delete r.failCells;levels.push(r);if(!parents.length)return {levels,unresolved:0};}throw Error('incomplete focal cover');}
 function proof(){
  const g=outwardGeometry(),all=[];
  function price(N,H,start,end){const q=certifyFullDistanceFromReturn(g,params,N,H,start,end);all.push(q);return q;}
@@ -178,7 +179,7 @@ function proof(){
     let p=-1,e=-1;const again=[];for(const j of v.missingPitches){if(j!==e){if(p>=0)again.push([p,e]);p=j;}e=j+1;}if(p>=0)again.push([p,e]);for(const [lo,hi] of again){const x=price(8192,2048,2*lo,2*hi);if(x.unresolved)throw Error('unresolved last pitch block');}
   }
  }
- const strict=verifyNewInitialReturn(g,params,8192),final=certifyWidenedLastCircleChord(g,params,36864),self=checkInitialWidenedScrewSelf(g,params),full=verifyAllScrewFocal(g,2048,192),control=certifyObliqueControlAxes(g,params);if(strict.dhi>=7.14||strict.dlow<=1.43||final.terminalMixedChord[0]<=7.7552||self.oldFail||full.unresolved||control.obliqueFocalFractionUpper>=1)throw Error('incomplete geometry');
+ const strict=verifyNewInitialReturn(g,params,8192),final=certifyWidenedLastCircleChord(g,params,36864),self=checkInitialWidenedScrewSelf(g,params),full=completeFocal(g),control=certifyObliqueControlAxes(g,params);if(strict.dhi>=7.14||strict.dlow<=1.43||final.terminalMixedChord[0]<=7.7552||self.oldFail||full.unresolved||control.obliqueFocalFractionUpper>=1)throw Error('incomplete geometry');
  return {strict,final,self,full,control,all};
 }
 if(require.main===module)console.log(JSON.stringify(proof(),null,2));

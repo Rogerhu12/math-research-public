@@ -38,11 +38,11 @@
 
 ## C exact jet extension
 
-第五球固定初g：35层及1/16真实初改，四个实际峰.570217/1.074450/1.062347/1.011119；3670c807补双原工件，整稀疏复算49008714773。
+第五球固定初g：35层及1/16真实初改，四个实际峰.570217/1.074450/1.062347/1.011119；49008714773/A16637706009实收新定幅1的.56829228/1.06700333/1.05201422/1.00668177。
 
 [双弯椭圆球](results/R940-a-moving-thick-elliptic-tube-sphere-has-an-explicit-optimal-common-metric-even-with-nonplanar-material-latitudes.md)全管≥.26890939411、D₀<2.687369、双签>.30161047D₀、去标>.14470429D₀，整谱精确.1082733157。原8字共g真环带的闭T²薄层可达1ppm和两宏，管≤层厚/2。独立刚回带18a3ad01局部共g和几何成立，原初圈单个点会引入过短内路。
 
-[新宽口真环带与斜直纹回带](results/R940-an-exact-screw-band-can-be-widened-at-its-two-crossing-strands-and-an-oblique-return-ribbon-has-six-independent-rigid-controls-in-each-gap.md)全相恰等、98,616有向胞，初D<6.976110、两签>2.47151/2.37932、去标>.00954。初交股距>3.27186。新回带在每个开角段可独立调六维刚姿，整正宽三Gram恰等。[新两片全h距>1.430](results/R940-a-new-return-annulus-stays-beyond-two-rolling-radii-from-the-entire-exact-screw-strip-for-the-whole-motion.md)，初D<7.15，末弦>7.7552，双签>.3327D、去标>.04232D，原段全时.715|κ|<.907609。两连接区全g/管与原螺段全时普通足尚待。
+[新宽口真环带与斜直纹回带](results/R940-an-exact-screw-band-can-be-widened-at-its-two-crossing-strands-and-an-oblique-return-ribbon-has-six-independent-rigid-controls-in-each-gap.md)全相恰等、98,616有向胞，初D<6.976110、两签>2.47151/2.37932、去标>.00954。初交股距>3.27186。新回带在每个开角段可独立调六维刚姿，整正宽三Gram恰等。[新两片全h距>1.430](results/R940-a-new-return-annulus-stays-beyond-two-rolling-radii-from-the-entire-exact-screw-strip-for-the-whole-motion.md)，初D<7.15，末弦>7.7552，双签>.3327D、去标>.04232D，原段全时.715|κ|<.95。两连接区全g/管与原螺段全时普通足尚待。
 ## D cap　Bour 环面的共同度量
 
 [锚定密度环面的全域严格改进](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-certified-27438192-error-on-the-complete-marked-density-world)已在同一固定9×11共形靶得 .32474994010<E≤2743/8192=.3348388671875，直接形父真下界>.33484460257；435段全管≥.258575411，初径≤2.58575411，双签>.30869280987/.57707921473D₀、去标>.19078187773D₀。靶满足r²|K|<.999964711、全正曲率积分>17.79542737。

@@ -42,14 +42,27 @@ divisible by ((x-x_*)²), including at h=0. The derivative and value vanish exac
 
     ζ′ = [p/(5ω(p²−25h²))] [sin(w/2)+x* cos(w/2)] √Q.
 
-The checker differentiates this expression in w. Every lower bound for Q exceeds 949.78 on 196,608 (pitch, transverse coordinate) cells, with the second half of the transverse circle related by the exact sign symmetry. In the ((\tau=s+U,w)) chart the immersion is ((r\cos\omega\tau,r\sin\omega\tau,\zeta+h\tau)). The metric entries are (E=\omega²r²+h²,F=h\zeta',G=r'²+\zeta'²). For (q=\omega r, D_a=\sqrt{EK}), the three second-form entries are
+The checker differentiates this expression in w. The first 196,608 (pitch, transverse coordinate) cells give Q>949.78. The second half of the transverse circle follows by the exact sign symmetry. In the ((\tau=s+U,w)) chart the immersion is ((r\cos\omega\tau,r\sin\omega\tau,\zeta+h\tau)). The metric entries are (E=\omega²r²+h²,F=h\zeta',G=r'²+\zeta'²). For (q=\omega r, D_a=\sqrt{EK}), the three second-form entries are
 
     ( ω q² ζ′ , −hωr′² , q(r′ζ″−ζ′r″) ) / D_a.
 
-The Gaussian curvature follows directly from (E=(2.4+\sin w)²) and the common transverse K. Enclose the trace and use the two real characteristic roots. Over the complete surface family, both signs at R=.715 obey (R |\kappa|<.90760819). Purely local bounds also apply to the complete continuation in real s. For two material points joined in that continuation by a path of length at most (\pi R/2), take an intrinsic shortest geodesic of length ℓ. Its world curvature is at most 1/R. Schur's chord bound and the initial normal projection bound give
+The Gaussian curvature follows directly from (E=(2.4+\sin w)²) and the common transverse K. Enclose the trace and use the two real characteristic roots. Over the complete surface family, both signs at R=.715 obey R|κ|<.950000. **Correction to the first version.** For an interval [l,u], the absolute upper endpoint of the trace is max(−l,u). The original trace code used the other endpoints. All two-piece distance, diameter and topology tests were independent of that helper. Applying the corrected trace bound to the complete original set of cells, then subdividing only failed cells in both material and pitch, gives the following exact proof of the .95 focal window.
+
+| Pitch resolution | Transverse resolution | Checked cells | Requiring fine subdivision |
+|---:|---:|---:|---:|
+| 192 | 2,048 | 196,608 | 23,821 |
+| 384 | 4,096 | 95,284 | 25,026 |
+| 768 | 8,192 | 100,104 | 8,953 |
+| 1,536 | 16,384 | 35,812 | 0 |
+
+Every failed parent contributes four children. The maximum over all accepted leaves is .949999581240 (rounded up). At the final level the maximum is .949897119990 (rounded up).
+
+Purely local bounds also apply to the complete continuation in real s. For two material points joined in that continuation by a path of length at most (\pi R/2), take an intrinsic shortest geodesic of length ℓ. Its world curvature is at most 1/R. Schur's chord bound and the initial normal projection bound give
 
     |ΔX| ≥ 2R sin(ℓ/(2R)),    |N₀·ΔX| ≤ R(1−cos(ℓ/R)),
 
-so both rolling signs hold for these pairs. All remaining old-old nonlocal pairs still need verification for positive pitches. This construction has not certified reach (D_0/10) or the global fixed metric on the two connecting parts of the closed torus.
+so both rolling signs hold for these pairs. The near-pair gate extends to any ℓ≤πR. Write α=ℓ/(2R). For every unit n orthogonal to the starting tangent T₀, the projection of the unit tangent at τ on sin(α)T₀−cos(α)n is at least sin(α−τ/R), since τ/R≤π/2+α. Integrating gives zero on the right and bounds the transverse chord by sin(α) times its length. Projection on the midpoint tangent gives the required chord lower bound directly. Thus only pairs outside this longer intrinsic window need explicit nonlocal testing.
+
+All remaining old-old nonlocal pairs still need verification for positive pitches. This construction has not certified reach (D_0/10) or the global fixed metric on the two connecting parts of the closed torus.
 
 [Poses and complete interval results](../computations/20261212-tapered-screw-and-independent-return-full-time-distance-and-two-focal-receipts.json) · [Reproducible checker](../scripts/r940_enclose_the_complete_motion_of_two_separately_realized_torus_bands_beyond_the_full_double_radius.js)
