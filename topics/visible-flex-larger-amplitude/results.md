@@ -97,3 +97,5 @@
 - [R2307](results/R2307-curved-waist-translations-on-a-complete-positive-width-annulus.md) 两峰时刻斜边整环 |x−.9−.001cos(2q)|≤.49 上，沿两个单位渐近方向的横穿乘积都严格大于 .01857。
 
 - [R2369](results/R2369-three-cauchy-developments-across-the-fixed-physical-shoulder.md) 七个固定时刻从腰到 x=1.6 的实物 Cauchy 发展，三层独立探针最坏谱误差由 2.710 ppm 降至 .05580 ppm；加密后仍在更远处失去非特征检验。
+
+- [R2294](results/R2294-two-interacting-finite-waves-on-ten-real-shoulder-patches.md) 五时十片直接求真实双波位置和两阶导数。三个中心低于 .01 ppb，最小 .000496 ppb；同片最大误差仍可升至 .836535 ppb。
