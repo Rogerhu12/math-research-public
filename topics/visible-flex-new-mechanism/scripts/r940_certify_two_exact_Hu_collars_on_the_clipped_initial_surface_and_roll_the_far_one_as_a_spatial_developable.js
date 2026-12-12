@@ -96,9 +96,9 @@ function certifyHuNearInitialClipping(g,N=1800){
  const {I,Q,one,zero,k,add,sub,mul,div,sq,root,data}=g,W=Q(18,100),dv=div(W,I(N)),r1=Q(1,1000000),r2=Q(1,10000),M=div(Q(51480,16384),sub(r2,r1));
  let delta=zero,worst=0,nearUpper=0,active=0;
  for(let i=0;i<N;i++){const l=mul(I(i),dv),u=mul(I(i+1),dv),jet=data([Math.max(0,l[0]),u[1]],u[1]<.007),slope=div(jet.Jv,k),next=add(delta,mul(dv,slope)),p=div(jet.jp,k),q=root(sub(one,sq(p)));
-  if(l[0]<=Q(589,10000)[1])nearUpper=Math.max(nearUpper,next[1]);
+  if(l[0]<=Q(72,1000)[1])nearUpper=Math.max(nearUpper,next[1]);
   if(delta[0]<=r2[1]&&next[1]>=r1[0]){const cv=div(jet.jpp,mul(k,q)),out=div(add(cv,mul(M,sq(p))),mul(q,sq(q)));worst=Math.max(worst,out[1]);active++;}
-  delta=next;if(delta[0]>r2[1]&&l[0]>.0589)break;
+  delta=next;if(delta[0]>r2[1]&&l[0]>.072)break;
  }
  if(!(delta[0]>r2[1]&&nearUpper<r1[0]&&worst<3.6))throw Error('the near radial clipping range or curvature was not certified '+[delta,nearUpper,worst]);
  return {worstNearTransitionCurvature:worst,unclippedDistanceAtNearEnd:nearUpper,activeCells:active,verifiedExit:delta[0],maximumExtraRadiusLoss:div(add(r1,r2),I(2))[1]};
@@ -184,7 +184,7 @@ const parameters={angles:[1.520,2.207,.045],shift:-.304,transient:-.26,spherical
 function actual(t,pa=parameters){
  const {base,bal,initial,seed,J}=parent.loadHuTransitionWorld(),clipped=makeHuDoublePlateauInitial(base,initial);
  const u=Math.min(1,t/.8),empty=[0,0,0,0,0,0],old=[{t:0,pose:empty},{t:1,pose:empty}],fresh=[{clock:0,pose:empty},{clock:1,pose:empty}];
- const film=buildHuSeparatedCoreFilm(base,bal,(b,k,p)=>makeHuTorsionBack(b,clipped,u,pa),clipped,{...seed,options:{...seed.options,pitch:0,yaw:0,shift:0,shiftSine:0}},old,fresh,huPoseMatrix,t,{cut:.97,nearCompression:.085,farCompression:.025,ruledNearAtTerminal:true});
+ const film=buildHuSeparatedCoreFilm(base,bal,(b,k,p)=>makeHuTorsionBack(b,clipped,u,pa),clipped,{...seed,options:{...seed.options,pitch:0,yaw:0,shift:0,shiftSine:0}},old,fresh,huPoseMatrix,t,{cut:.97,nearWidth:.072,nearCompression:.085,farCompression:.025,ruledNearAtTerminal:true});
  const gauge=(s,v)=>{const p=clipped(v);return {J:p.J,vs:0,vz:1/p.H,w:v,ws:0,wv:1,wss:0,wsv:0,wvv:0};};
  return {base,seed,clipped,J,film,gauge};
 }
