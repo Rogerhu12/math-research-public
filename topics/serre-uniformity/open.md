@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-isolating-a-determinant-in-characteristic-three-at-the-marked-principal-series**](results/R2119-isolating-a-determinant-in-characteristic-three-at-the-marked-principal-series.md) 已证明。在任意与 p−1 互素的特征，固定非二次角后对主系列特征作差分。若各行的有向极点互异，且 2^{ω(p−1)}k!∏s_i≤p/10，则存在同一原始主系列使 k 行独立，s_i 为行内项数。允许逆向重合和任意非零剩余权。特别在特征三、多对数项数时得到 ≫log p/log log p 行。
+
+这只是标记模三后的独立性。原大导子的角约化到小导子后仍有逐个新素数的 Hecke 因子，且不能在模三前随意除以群阶。 对实际含三次分歧的标记选取整格，在去掉附加三次惯性后用系数素数 p 的惯性同时控制这些 Hecke 因子。
+
 [**R2119-ordered-poles-with-a-wild-ternary-character-and-both-inert-dyadic-types**](results/R2119-ordered-poles-with-a-wild-ternary-character-and-both-inert-dyadic-types.md) 已证明。K=Q(√−3) 时把三处野分歧角放进 Hurwitz 序的完整三标记，在指数一、二两种环导子上同时得到有序极点独立性。标准二型且乘积在二处未歧，或符号二型且乘积在二处温三次时，去 6p 导子 c 都满足 c≫p/(log²p·log log(9p))。容许实际二挠符号域不同的第二行，也无需 p 处三次相消。
 
 在二处射影未歧且二挠三次分歧的情形，三处野分歧的两个低层标记可能同时不满足二进匹配。大导子也未被排除。 把同一曲线的二处匹配还原为具体方向的支撑积，分别核对正接触、非三倍极点及奇阶极点。
