@@ -258,5 +258,6 @@
   "stable_near_material_secant_source": "59270acda4f4b7e74a9b12b0138d0b3853a4e1de",
   "fit_full_fifth_affine_metric_preserving_both_true_terminal_chords": true,
   "apply_nonlinear_beyond_both_endpoint_affines_and_conformal_factors": true,
-  "release_the_initial_fifth_surface_with_nonexpanding_supporting_plane_controls": true
+  "release_the_initial_fifth_surface_with_nonexpanding_supporting_plane_controls": true,
+  "affine_parent_cap_for_spatial_step": "1.06-slack"
 }
