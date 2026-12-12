@@ -1,4 +1,4 @@
-name: Continue the real W13 quartic to either side using its certified full-material clocks
+name: Prove new physical W13 poses after 0.703125 from thirteen already certified whole spheres
 on:
   push:
     branches: [larger-6b811939-spatial-four-fans-1661]
@@ -592,7 +592,7 @@ jobs:
               assert idx==140
               prices=[1600]*len(groups[0][0])+[196]*len(groups[1][0])+[1]*len(groups[2][0])
               assert [len(fs) for fs,D in groups]==[26,17,97]
-              U=[min(arb(8),sum((abs(x).upper()*p for x,p in zip(row,prices)),arb(0)).upper()) if k>4 else arb(8 if k else 4) for k,row in enumerate(rows)]
+              U=[sum((abs(x).upper()*p for x,p in zip(row,prices)),arb(0)).upper() if k>4 else arb(0) for k,row in enumerate(rows)]
               return data,U
           def tang(dtab,s,side):
               out=arb(0);qvar=1+2*rho(s)
@@ -603,93 +603,134 @@ jobs:
                   if not den>0:return arb(1)
                   out+=e*qvar**m/den
               return 1600*out
+          from itertools import combinations
+          def times_from_checks():
+              inputs=[
+                  [16633098138,'a192a614c3b252dc8fd5af00116c522840e0ff2df2f0779ba8efd9c4c603566e','0a15851a67de4671ce2997ca2e81b120d481eac89af6fba936ef9d73bdc6ffb1'],
+                  [16633835890,'ccc2e3050093e4e78165b4b24dd3f76ade9c3cd180965e68d3fbe41103288c1f','26aa57692bd67f0a5b71a45f1d2af3b63e8636a63a45c6c68963eb6e4370388a'],
+                  [16633735667,'5b50c8708becefc61d3842776de7539a9c889f095e117d5189965c100b026f37','46b729cfb4c615ef5d470dfeda0e7424ed9ebf857cc47b4d5bbc79c2f4e5aa85']]
+              got={}
+              for aid,sha,inner in inputs:
+                  raw=get_file(aid,sha).read('coupled-report.json')
+                  assert hashlib.sha256(raw).hexdigest()==inner
+                  for r in json.loads(raw):
+                      j,side=r['j'],r['side']
+                      assert (j,side) not in got and r['open']==0 and r['margin']>0 and not r['bad']
+                      assert r['cells']==(834 if side else 1278)
+                      T=float(q(left)+(q(right)-q(left))*(1-(arb.pi()*j/40).cos())/2)
+                      assert T==r['T'];got[j,side]=T
+              jj=sorted(j for j,s in got if s==0)
+              assert jj==[0,1,2,10,11,12,20,21,22,30,31,32,40] and all(got[j,0]==got[j,1] for j in jj)
+              return jj,[(F(got[j,0])-F(left))/(F(right)-F(left)) for j in jj],inputs
+          def mul_poly(x,y):
+              out=[F(0)]*(len(x)+len(y)-1)
+              for i,a in enumerate(x):
+                  for j,b in enumerate(y):out[i+j]+=a*b
+              return out
+          def omega(nodes):
+              p=[F(1)]
+              for a in nodes:p=mul_poly(p,[a,F(1)])
+              return p
+          def quo(p,monic):
+              r=p.copy();n=len(monic)-1
+              if len(p)<=n:return []
+              y=[F(0)]*(len(p)-n)
+              for i in range(len(y)-1,-1,-1):
+                  a=r[i+n];y[i]=a
+                  for j,v in enumerate(monic):r[i+j]-=a*v
+              assert all(v==0 for v in r[n:])
+              return y
+          def ev(c,x):
+              r=0
+              for a in reversed(c):r=r*x+a
+              return r
+          def cpol(k):
+              a=[[F(1)],[F(1),F(2)]]
+              for j in range(2,k+1):
+                  y=mul_poly(a[-1],[F(2),F(4)])
+                  for i,c in enumerate(a[-2]):y[i]-=c
+                  a.append(y)
+              return a
+          def control(U,ns,eps,inner):
+              D=arb_mat([[rho(ev(c,F(-x))) for c in cpol(4)] for x in ns]).inv().tolist()
+              high=sum(U[5:],arb(0))
+              for i in range(5):U[i]=sum(map(abs,D[i]),arb(0))*((1+eps).sqrt()+inner+high)
+              # Only 5 full-material certified true tangents are needed to bound the five unknown low coefficients.
+              C=[arb(0)]*(2*len(U)-1)
+              for i,a in enumerate(U):
+                  for j,b in enumerate(U):
+                      C[i+j]+=a*b/2;C[abs(i-j)]+=a*b/2
+              return C
+          def select(ns,U,C,side):
+              aa=np.array([float((1-x) if side else x) for x in ns],dtype=np.longdouble)
+              K=len(C)-1;x=2*aa-1
+              def cv(x):
+                  return np.polynomial.chebyshev.chebvander(x,K)
+              tab=cv(1-2*aa)
+              c=np.array([float(z.upper()) for z in C],dtype=np.longdouble)
+              endpoint=int(np.argmin(aa));rest=[j for j in range(len(aa)) if j!=endpoint]
+              probes=np.array([2.**-k for k in (8,11,15,20,26)],dtype=np.longdouble);at=cv(1+2*probes)
+              opts=set()
+              for h in range(4,len(aa)):
+                  best=np.full(len(probes),np.inf);keep=[None]*len(probes)
+                  for ind in combinations(rest,h):
+                      idx=tuple(sorted((*ind,endpoint)));a=aa[list(idx)]
+                      diff=a[:,None]-a[None,:];np.fill_diagonal(diff,1)
+                      de=diff.prod(axis=1);b=probes[:,None]+a[None,:]
+                      weights=b.prod(axis=1)[:,None]/(b*((-1)**h)*de[None,:])
+                      T=at[:,h+1:]-(weights@tab[list(idx),h+1:])
+                      z=6.25e-12*np.abs(weights).sum(axis=1)+np.abs(T)@c[h+1:]
+                      for i,v in enumerate(z):
+                          if v<best[i]:best[i]=v;keep[i]=idx
+                  opts.update(keep)
+              return sorted(opts,key=lambda s:(len(s),s))
+          def proof(ns,ids,d,side,tab,U,C,node,goal):
+              aa=[1-ns[i] if side else ns[i] for i in ids];P=omega(aa);cp=cpol(2*d)
+              h=len(ids)-1;mass=[F(0)]*(h+1)
+              for i,a in enumerate(aa):
+                  p=omega(aa[:i]+aa[i+1:]);den=abs(ev(p,-a));assert den>0
+                  for j,x in enumerate(p):mass[j]+=x/den
+              assert mass[0]==1 and all(x>=0 for x in mass)
+              Q=[arb(0)]*(2*d-h)
+              for k in range(h+1,2*d+1):
+                  for j,a in enumerate(quo(cp[k],P)):Q[j]+=C[k]*rho(abs(a))
+              P=list(map(rho,P));mass=list(map(rho,mass));cf=[[rho(a) for a in row] for row in cp[:d+1]]
+              def fee(s):
+                  y=rho(s)
+                  A=sum((v*ev(c,y) for v,c in zip(U,cf)),arb(0))
+                  ex=tang(tab,s,side);tail=ev(P,y)*ev(Q,y)
+                  price=ev(mass,y)*node+tail+2*A*ex+ex**2
+                  return price,tail,ex,ev(mass,y)
+              n=1<<34;lo,hi=0,n//16
+              while hi-lo>1:
+                  mid=(lo+hi)//2
+                  if fee(F(mid,n))[0]<goal:lo=mid
+                  else:hi=mid
+              s=F(lo,n);ans=fee(s);t=(F(right)+s*(F(right)-F(left))) if side else (F(left)-s*(F(right)-F(left)))
+              return dict(steps=lo,scale=n,side=side,pos_degree=d,degree=h,node_indices=list(ids),new_time=[str(t.numerator),str(t.denominator)],display=float(t),normalized_width=float(s),
+                          upper=[str(v.upper()) for v in ans])
           def seal(part):
               import sys
               if hasattr(sys,'set_int_max_str_digits'):sys.set_int_max_str_digits(100000)
-              xs=[]
-              for j in range(41):
-                  u=(1-(arb.pi()*j/40).cos())/2;t=float(q(left)+(q(right)-q(left))*u)
-                  assert abs((q(t)-q(left))/(q(right)-q(left))-u)<arb('1e-13')
-                  xs.append((F(t)-F(left))/(F(right)-F(left)))
-              assert xs[0]==0 and xs[-1]==1 and list(sorted(set(xs)))==xs
+              jj,ns,archive=times_from_checks()
               eps=arb(1)/160000000000;target=arb(1)/10**11
-              data=source();results=[]
-              for d in (4,5,6,7,8,9,10,11,12,14,16):
-                  tab,U=residual_family(d,data);ids=integer_row(d);nodes=[xs[i] for i in ids]
-                  assert len(set(nodes))==2*d+1 and nodes[0]==0 and nodes[-1]==1
-                  den=[math.prod((x-y for j,y in enumerate(nodes) if j!=i),start=F(1)) for i,x in enumerate(nodes)]
-                  inner=tang(tab,F(0),1)
+              G=source();best=[None,None];logs=[]
+              for d in (10,12,16):
+                  tab,U=residual_family(d,G);inner=tang(tab,F(0),1);C=control(U,[ns[jj.index(j)] for j in (0,10,20,30,40)],eps,inner)
                   node=eps+(2*(1+eps).sqrt()+inner)*inner
-                  directions=[]
                   for side in (0,1):
-                      def fee(s):
-                          x=1+s if side else -s
-                          if not s:L=F(1)
-                          else:
-                              prod=math.prod((x-y for y in nodes),start=F(1))
-                              L=sum(abs(prod/(x-y)/d0) for y,d0 in zip(nodes,den))
-                          # Each absolute cardinal coefficient is nondecreasing with distance from the closest endpoint.
-                          P=rho(L)*node;ex=tang(tab,s,side)
-                          return P+(2*(1+P).sqrt()+ex)*ex,L,ex
-                      n=1<<22;lo,hi=0,n//16
-                      while hi-lo>1:
-                          mid=(lo+hi)//2;value,_,_=fee(F(mid,n))
-                          if value<target:lo=mid
-                          else:hi=mid
-                      s=F(lo,n);value,L,ex=fee(s);nextv=fee(F(hi,n))[0]
-                      t=F(right)+s*(F(right)-F(left)) if side else F(left)-s*(F(right)-F(left))
-                      directions.append(dict(side=side,fraction=[lo,n],end=[str(t.numerator),str(t.denominator)],end_float=float(t),
-                                   max_error=str(value.upper()),weights_total=str(rho(L).upper()),unit_tangent_tail=str(ex.upper()),next_error_upper=str(nextv.upper())))
-                  results.append(dict(pos_degree=d,gram_degree=2*d,nodes=ids,node_error=str(node.upper()),original_unit_tangent_tail=str(inner.upper()),outside=directions))
-                  Path('coupled-report.json').write_text(json.dumps(dict(original=[left,right],cut=160000000000,conditional_on_certified_node_ids=True,rows=results),separators=(',',':'))+'\n')
-                  print('ONE_SIDED_COMPLETE_SPHERE',d,[(r['fraction'][0],r['end_float'],r['max_error']) for r in directions],flush=True)
-              # R2886 controls both reference metrics. On the rounded j=0,5,...,40 snapshots,
-              # |dV|<2.021. The degree-four Bernstein inequality at eight true Lobatto intervals
-              # and the endpoint Markov derivative correction for <1e-13 in normalized time give |dV|<2.86.
-              # Hence |T+dV|<4 once the rational tangent residual is <.01. Preserve individual high modes.
-              product=[]
-              for d in (10,12,14,16):
-                  tab,U=residual_family(d,data)
-                  z=tang(tab,F(0),1)
-                  if not z<arb('.01'):continue
-                  for h in range(8,2*d):
-                      ids=[(80*j+h)//(2*h) for j in range(h+1)];nodes=[xs[i] for i in ids]
-                      assert len(set(nodes))==h+1
-                      den=[math.prod((x-y for j,y in enumerate(nodes) if j!=i),start=F(1)) for i,x in enumerate(nodes)]
-                      cc=[arb(0)]*(2*d+1)
-                      for i,a in enumerate(U):
-                          for j,b in enumerate(U):
-                              if i+j>h:cc[i+j]+=a*b/2
-                              if abs(i-j)>h:cc[abs(i-j)]+=a*b/2
-                      inner=8*z+z*z+sum(cc,arb(0))
-                      if inner+eps>=target:continue
-                      def sample(s,side):
-                          x=1+s if side else -s
-                          if not s:L=F(1)
-                          else:
-                              prod=math.prod((x-y for y in nodes),start=F(1))
-                              L=sum(abs(prod/(x-y)/d0) for y,d0 in zip(nodes,den))
-                          a=1+2*rho(s);T=[arb(1),a]
-                          for j in range(2,2*d+1):T.append(2*a*T[-1]-T[-2])
-                          ex=tang(tab,s,side)
-                          tail=sum((a*b for a,b in zip(cc,T)),arb(0))+8*T[d]*ex+ex**2
-                          return rho(L)*(eps+inner)+tail,L,tail
-                      sides=[]
-                      for side in (0,1):
-                          n=1<<22;lo,hi=0,n//16
-                          while hi-lo>1:
-                              mid=(lo+hi)//2
-                              if sample(F(mid,n),side)[0]<target:lo=mid
-                              else:hi=mid
-                          s=F(lo,n);value,L,tail=sample(s,side)
-                          t=(F(right)+s*(F(right)-F(left))) if side else (F(left)-s*(F(right)-F(left)))
-                          sides.append(dict(side=side,fraction=[lo,n],end=[str(t.numerator),str(t.denominator)],end_float=float(t),max_error=str(value.upper()),weights_total=str(rho(L).upper()),gram_tail=str(tail.upper())))
-                      product.append(dict(tangent_degree=d,gram_degree=h,nodes=sorted(set(ids+list(range(0,41,5)))),outside=sides,original_tail=str(inner.upper())))
-                  if product:
-                      best=[max(product,key=lambda y:y['outside'][side]['fraction'][0]) for side in (0,1)]
-                      print('SMALL_HIGH_PRODUCTS_W13',d,[(r['tangent_degree'],r['gram_degree'],r['outside'][i]['end_float']) for i,r in enumerate(best)],flush=True)
-                      Path('coupled-report.json').write_text(json.dumps(dict(original=[left,right],cut=160000000000,conditional_on_certified_node_ids=True,rows=results,products=product),separators=(',',':'))+'\n')
-              print('W13_EXTERIOR_HASH',hashlib.sha256(Path('coupled-report.json').read_bytes()).hexdigest(),flush=True)
+                      candidates=select(ns,U,C,side);partbest=None
+                      for ids in candidates:
+                          rec=proof(ns,ids,d,side,tab,U,C,node,target)
+                          rec['clock_indices']=[jj[j] for j in ids]
+                          if not partbest or rec['steps']>partbest['steps']:partbest=rec
+                      logs.append(partbest)
+                      if best[side] is None or partbest['steps']>best[side]['steps']:best[side]=partbest
+                      print('VERIFIED_REAL_EXTENSION',d,side,partbest['new_time'],partbest['display'],partbest['normalized_width'],partbest['clock_indices'],flush=True)
+                  payload=dict(original=[left,right],sources=archive,raw_arc_commit='f4676feea5e9f7fef7fd6bd35eb29a543745030b',actual_verified_clock_indices=jj,best=best,trials=logs)
+                  Path('coupled-report.json').write_text(json.dumps(payload,separators=(',',':'))+'\n')
+              assert all(b['steps']>0 for b in best)
+              print('DIRECT_PHYSICAL_RANGE_HASH',hashlib.sha256(Path('coupled-report.json').read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':seal(0)
           INLINE_PROGRAM
           python -m py_compile coupled.py directed_geometry.py actual_endpoints.py
@@ -710,7 +751,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: w13-rigorous-extrapolation-prices-${{ matrix.part }}
+          name: w13-real-thirteen-clock-extension-${{ matrix.part }}
           path: |
             coupled-report.json
           retention-days: 30
