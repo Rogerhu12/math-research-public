@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2286（All elementary divisors and capitulation maps of the finite twist in the minimal cyclic towers）**。三对角域内每座循环塔的负扭整个有限主部为 $(\mathbf Z/p^m)^\delta\oplus\bigoplus_i(\mathbf Z/p^{\min(m,s_i)})^2$。在同一组坐标上给出所有限制与余限制。首层到顶层恰杀 $\#\{i:s_i<B\}$ 维，故有一座这种塔杀掉首层恰一半维数，当且仅当原通常主部有限。[完整证明](results/R2286-all-elementary-divisors-and-capitulation-maps-of-the-finite-twist-in-the-minimal-cyclic-towers.md)。
+
 - **R2285（Saturated adjacent denominators, strong exterior congruences and an optimal-depth filter on original weights）**。饱和真邻分母的外项由有限个真实 $D_d$ 控制，混合增量落到同符号强射线。$\log L\sim m\log m$ 可排除直至 $\exp((\log m)^2)$ 的外部好素数。用渐近最小正权的真三点比可完全滤出目标最大公因数，截断光滑分母的对数极限为二减去单零处权重。[完整证明](results/R2285-saturated-adjacent-denominators-strong-exterior-congruences-and-an-optimal-depth-filter-on-original-weights.md)。
 
 - **R2284（The cubic norm conic bounds every aligned ordinary class layer and controls a fixed power of the square quotient）**。非零锥给出 $e_{2+n}(I^nP/I^{n+1}P)$ 的 $2(n+1)$ 上界，$n\ge2p$ 时压到锥的有理点数（根基矩阵零时加一）。纯平方顶的整类群商 $M$ 的 $p^4M$ 由锥上循环域普通类群控制，仅根基点有理时 $p^3M$ 已由单一 $\mathrm{Cl}(M_a)$ 控制。[完整证明](results/R2284-the-cubic-norm-conic-bounds-every-aligned-ordinary-class-layer-and-controls-a-fixed-power-of-the-square-quotient.md)。
