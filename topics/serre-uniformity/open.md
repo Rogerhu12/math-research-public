@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-burgess-vinogradov-bound-with-negligible-negative-prime-mass**](results/R2119-the-burgess-vinogradov-bound-with-negligible-negative-prime-mass.md) 已证明。短负素数在每个固定正幂内区间倒数质量趋零时，任意二次特征仍有 4√e 倍的导子指数下界，容许所有次幂以下小素数不受控
+
+需把一般二次负号的质量化为多个实际域的混合符号，再由旋转核控制真迹零的素数 在偶字符空间求和导子指数，应用于 VT 的临界假设
+
 [**R2119-an-explicit-crystalline-correction-on-the-dual-gross-lattice**](results/R2119-an-explicit-crystalline-correction-on-the-dual-gross-lattice.md) 已证明。对偶 Gross 格的 Hecke 校正由权 p+3 插值形式的一次导数明确给出，得到不含抽象投影的分歧迹检验
 
 校正项已确定，仍需从分歧与惰性两种 theta 的联立消失恢复 f 比较分歧角向和中两个 Frobenius 方向，检验同时消失的特征子空间
