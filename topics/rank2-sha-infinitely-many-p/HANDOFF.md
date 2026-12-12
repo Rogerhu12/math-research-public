@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：eb96c0f250484934ba9031cf76bf3d5386696534
+最近读过的提交：a87bcb88e0ec15f69acdde0a66541bc91ec9fdec
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,6 @@
 
 ## 新增数学结论
 
-### R2321：Determinants of evaluation and pairwise descent give actual reduced norms at every odd depth
-
-任意奇数 $n$ 的挠子除子给显式约化范数。限制截面的行列式在 $x+ny=R$ 恰一重，余项按除子上有序点对交换后作为分裂域的范数消去。故 R2317 标记循环本身整系数为零，R2320 全部中心斜率的首项归一函数在所有深度均为实际约化范数。[完整证明](results/R2321-determinants-of-evaluation-and-pairwise-descent-give-actual-reduced-norms-at-every-odd-depth.md)。
-
 ### R2322：A square-root range of independent unit logarithms in the single ramified completion of a strict marked field
 
 度 $p$ 标记域任一 $h$ 个独立真单位在唯一分歧完备化的对数秩至少 $\lceil nh/(n+h)\rceil$，$n=p-1$，两侧至少 $\lceil2nh/(2n+h)\rceil$。$h(h-1)<p-1$ 时每组在单处完整独立。[完整证明](results/R2322-a-square-root-range-of-independent-unit-logarithms-in-the-single-ramified-completion-of-a-strict-marked-field.md)。
@@ -42,3 +38,7 @@
 ### R2323：Square-root discrepancy for the original theta energy at moving split-prime cusps and in fixed angular progressions
 
 真 $C$ 的 $b_n=|u_n|^2/(n!a^n)$ 满足强裂射线 $N\pi\le cX$ 上 $\sum_{n\le X} b_n(\pi/\bar\pi)^n=(\lfloor X\rfloor+1)\mu/\pi+O_C(\sqrt X\log^3 X)$，固定六倍进度的前缀误差为 $O_{M,\varepsilon}(X^{1/2+\varepsilon})$。[完整证明](results/R2323-square-root-discrepancy-for-the-original-theta-energy-at-moving-split-prime-cusps-and-in-fixed-angular-progressions.md)。
+
+### R2324：All linear isogeny pullbacks on the elliptic square have exactly the order of their visible residues
+
+一切整非退化同源令 $\ell_i=|\det M|/\gcd(\mathrm{row}_i)$，则 $\operatorname{ord}M^*z=p^{e-\min(e,v_p\ell_1,v_p\ell_2)}$，恰为剩余所见阶，最小消类次数 $n^2$。双标记半阿贝尔群中通常类在 WC 群内任意深可除，固定有限支撑的相容根链恰检测通常可除部。[完整证明](results/R2324-all-linear-isogeny-pullbacks-on-the-elliptic-square-have-exactly-the-order-of-their-visible-residues.md)。

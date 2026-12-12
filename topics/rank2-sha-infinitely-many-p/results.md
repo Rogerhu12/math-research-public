@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2324（All linear isogeny pullbacks on the elliptic square have exactly the order of their visible residues）**。一切整非退化同源令 $\ell_i=|\det M|/\gcd(\mathrm{row}_i)$，则 $\operatorname{ord}M^*z=p^{e-\min(e,v_p\ell_1,v_p\ell_2)}$，恰为剩余所见阶，最小消类次数 $n^2$。双标记半阿贝尔群中通常类在 WC 群内任意深可除，固定有限支撑的相容根链恰检测通常可除部。[完整证明](results/R2324-all-linear-isogeny-pullbacks-on-the-elliptic-square-have-exactly-the-order-of-their-visible-residues.md)。
+
 - **R2323（Square-root discrepancy for the original theta energy at moving split-prime cusps and in fixed angular progressions）**。真 $C$ 的 $b_n=|u_n|^2/(n!a^n)$ 满足强裂射线 $N\pi\le cX$ 上 $\sum_{n\le X} b_n(\pi/\bar\pi)^n=(\lfloor X\rfloor+1)\mu/\pi+O_C(\sqrt X\log^3 X)$，固定六倍进度的前缀误差为 $O_{M,\varepsilon}(X^{1/2+\varepsilon})$。[完整证明](results/R2323-square-root-discrepancy-for-the-original-theta-energy-at-moving-split-prime-cusps-and-in-fixed-angular-progressions.md)。
 
 - **R2322（A square-root range of independent unit logarithms in the single ramified completion of a strict marked field）**。度 $p$ 标记域任一 $h$ 个独立真单位在唯一分歧完备化的对数秩至少 $\lceil nh/(n+h)\rceil$，$n=p-1$，两侧至少 $\lceil2nh/(2n+h)\rceil$。$h(h-1)<p-1$ 时每组在单处完整独立。[完整证明](results/R2322-a-square-root-range-of-independent-unit-logarithms-in-the-single-ramified-completion-of-a-strict-marked-field.md)。
