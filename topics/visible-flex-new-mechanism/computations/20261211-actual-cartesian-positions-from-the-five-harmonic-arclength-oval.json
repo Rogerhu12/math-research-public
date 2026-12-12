@@ -467,7 +467,5 @@
     "d8ce430d54349ddedce8d02b125b01271c03919c5d0e97c34f3e3748b2f783b8"
   ],
   "replace": "fc980d418b92813e61842d3718f63d498f35eb7ea38f984923780a059b90efca",
-  "samples": 320,
-  "latitude": 144,
-  "late_grid": 1000000
+  "restart": "Supply the missing de Casteljau routine in the initial diameter test. No changes to any positions or thresholds."
 }
