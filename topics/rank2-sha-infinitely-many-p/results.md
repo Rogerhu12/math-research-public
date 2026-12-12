@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2365（The exact complex cost of solving the two-type integral rotation equation below the leading coefficient radius）**。在 $R\le\exp(-\sum_{p\notin S,\ {\rm split}}\log p/(p-1)^2)$ 的复圆盘，以多项式大小的旋转、至多对数幂个未知整射流解真截面的旋转方程。最小整倍数恰是两型主分母，最小复范数的对数除以 $N$ 极限精确等于通过素数的正权和。逐阶同时满足所有局部格，且在严格内盘只有对数幂损失。[完整证明](results/R2365-the-exact-complex-cost-of-solving-the-two-type-integral-rotation-equation-below-the-leading-coefficient-radius.md)。
+
 - **R2364（A controlled local period at the study prime removes one moving point mark and the entire ray modulus）**。容许在研究素数处有可控补偿周期，移动旧点标记由 $r$ 个降至 $r-1$ 个，成功密度为 $p^{-e(s+1)+\min(e,(a-u)_+)}$。普通标量理想类最终主化等价于可造只坏两处的真扭子且补偿周期有统一上界。[完整证明](results/R2364-a-controlled-local-period-at-the-study-prime-removes-one-moving-point-mark-and-the-entire-ray-modulus.md)。
 
 - **R2363（The coherent quadratic toric form on all regular split auxiliaries and its exact two-prime test for the original Selmer group）**。所有充分大 $r$，任意正则分裂辅助的实际多元环类元模 $r$ 属于 $I^{\min(\dim\mathrm{Sel}_r,r-1)}$。实际分布关系给协调二次型，任意二次非零都能压至至多两素并推出原 $r$ 主部为零，不预设混合中心非零。[完整证明](results/R2363-the-coherent-quadratic-toric-form-on-all-regular-split-auxiliaries-and-its-exact-two-prime-test-for-the-original-selmer-group.md)。
