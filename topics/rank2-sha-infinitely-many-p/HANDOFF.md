@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2670：A cyclic tower of squarefree degrees with exact primary growth and simultaneous nonvanishing at every nonidentity character
-
-R2 固定非 CM 秩至少二曲线有单一全实阿贝尔塔，各层为不同 $p_j$ 的平方自由循环合成，所有非平凡有限字符中心值真非零。每个新 $p_j$ 阶角色与任意旧非平凡角色乘积的中心代数值在所有 $p_j$ 处为单位，本征轨道赋值 $\le\dim\operatorname{Sel}_{p_j}/(p_j-1)$。同一扩域使有限约化初等因子指数增一，模 $p_j$ Selmer 和真点不变。无限域上原整群单射，最大可除部分恰为原分量，研究素数全裂，域有 Northcott 性且各处局部度有限。[完整证明](results/R2670-a-cyclic-tower-of-squarefree-degrees-with-exact-primary-growth-and-simultaneous-nonvanishing-at-every-nonidentity-character.md)。
-
 ### R2671：A denominator-free rational integer from the unsquared theta sections recovers the full first-derivative valuation
 
 同一原分点群上目标与参考的 sigma 值乘法交叉群环经固定整化下降至 $\mathcal O_K$。取其线性矩 $m_n$ 及单位根 $\gamma$，有理整数 $\operatorname{Tr}(\gamma^n m_n)$ 在模 $p^n$ 精确读 $t=v_p U'(0)$，分离共轭处的单标量高度 $p^{n/2}$ 最优。[完整证明](results/R2671-a-denominator-free-rational-integer-from-the-unsquared-theta-sections-recovers-the-full-first-derivative-valuation.md)。
+
+### R2672：The unsquared Pfaffian in the two unmodified point reductions and a necessary exceptional denominator
+
+两源未修正点在两个半纤维的约化行列式给无平方旧 Pfaffian，余核 $R_h/(\Theta)$，最优旧角轴剩余余维 $d/2$。原分子对交换点轨道的商满射旧 $\Theta$ 理想，任意预设 $h$ 逼整关系分母至少 $p^h$。每个活动旧角色在同一深 $q$ 上都有新非平凡角色使 $A,C$ 中心值及 $B$ 首导同时非零。[完整证明](results/R2672-the-unsquared-pfaffian-in-the-two-unmodified-point-reductions-and-a-necessary-exceptional-denominator.md)。
