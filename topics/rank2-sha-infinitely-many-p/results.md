@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2572（An unconditionally nonzero oriented mixed Artin product of two independent rational points）**。任意两独立真点 $P,Q$ 的定向 Artin 差在全深读同一非零数 $(1-\pi^{-1})(G(H_P)\log Q-G(H_Q)\log P)$。$H$ 为代数扭提升，以范数相容单位及显式互反求原处，椭圆对数独立排除抵消。外项是 $Q$ 除点 Frobenius 和 $P$ 约化的准确阶。尚待与原矩比较。[完整证明](results/R2572-an-unconditionally-nonzero-oriented-mixed-artin-product-of-two-independent-rational-points.md)。
+
 - **R2571（Polynomial excess over half the residual orbit for pure prime-degree traces of the original CM points）**。充分大 $q\equiv-1\bmod120$、$p\mid q+1$、$p\ge q^{2/3+\epsilon}$，原旧双槽纯 $C_p$ 整迹 $T$ 非挠。在 $K^{ab}$ 饱和点群模 $p$ 轨道长 $L$ 有 $2L-p\gg\min(\sqrt p,p^3/(q^2\log q))$，真张量平方对角迹秩恰 $2L-p$。每个 $X$ 有 $\gg X^{.67}/\log X$ 个不同 $p$ 有多源，真秩 $\gg X^{.01}/\log X$。须使其达到 $p-2$。[完整证明](results/R2571-polynomial-excess-over-half-the-residual-orbit-for-pure-prime-degree-traces-of-the-original-cm-points.md)。
 
 - **R2570（The exact half-order of the ordinary Heegner scalar and the entire usual group at two prescribed point localizations）**。原 Heegner 标量赋值为正负两通常主部的总半长，任一无穷时为无穷。负 $\Sha[p]=0$ 且预选两处正行组成基、一条负行本原时，两处横截的正 Selmer 在每层典范同构于整个通常 $\Sha[p^k]$，负侧为一条自由线。若正 $\Sha[p]$ 非零，含这两处的最小真导数给它一组基。[完整证明](results/R2570-the-exact-half-order-of-the-ordinary-heegner-scalar-and-the-entire-usual-group-at-two-prescribed-point-localizations.md)。
