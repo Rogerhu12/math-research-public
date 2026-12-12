@@ -111,17 +111,20 @@ def main():
                 if not passed:
                     if j==0 and start==0 and depth<6:
                         intervals=[(2*start,start+end,depth+1),(start+end,2*end,depth+1)]+intervals
-                    else:fail.append([j,start,end,depth]);break
+                    else:fail.append([j,start,end,depth])
             if j==0:
                 with binary.open('r+b') as f:
                     f.seek(j*width);(K[j:j+2].astype('<f8')/den).tofile(f)
             leaves[str(j)]=kept;D['failures']=fail;save()
-            if fail:break
             if j in hot or len(leaves)%40==0:print('actual corrected radius by physical slab',j,kept,flush=True)
     except (TimeoutError,subprocess.TimeoutExpired):
         D['time_limit']=True;save();return
     finally:binary.unlink(missing_ok=True)
-    if fail:D['finished']=True;save();return
+    if fail:
+        holes={f[0] for f in fail}
+        certified=[j for j in range(len(tk)-1) if str(j) in leaves and j not in holes]
+        D.update(finished=True,continuous=False,fully_covered_original_slabs=certified)
+        save();print('remaining physical contact intervals',fail,'independently covered old slabs',len(certified),flush=True);return
     if len(leaves)!=len(tk)-1:raise ArithmeticError('incomplete radius cover')
     path=[];pieces=[]
     for j in range(len(tk)-1):
