@@ -101,7 +101,10 @@ def run(c,parent,make,geom,saved):
     rad=c['tube'];flag=c['flag'];world,tags,knots,prior=aligned.recover(parent,make,rad)
     result=json.loads(next(parent.rglob('exactly-aligned-material-orbits-and-all-signed-poses-of-the-hu-cap.json')).read_text())
     cases=result['independent'];passing=[u for u in cases if min(u['rows'][-1]['signed'])>.810777]
-    case=min(passing,key=lambda u:max(v['gram'] for v in u['rows'])) if passing else max(cases,key=lambda u:min(u['rows'][-1]['signed']))
+    def score(u):
+        peak=angular.peaks(u['rows']);shortfall=max(0.,.810777-min(u['rows'][-1]['signed']))
+        return peak['gram']+peak['focal']+.5*peak['ordinary']+18*shortfall
+    case=min(passing or cases,key=score)
     k,a,b=case['parameters'];times=np.array([v['t'] for v in case['rows']]);nu=192;steps=abs(k)*3
     common=np.r_[saved,[x[0] for x in tags],np.array(c['Plate'].SPANS).ravel(),np.linspace(.0012,1.059,83)]
     extra=[v for t in times for v in aligned.stations(int(round(t*steps)),a,b)]
