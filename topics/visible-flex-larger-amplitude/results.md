@@ -33,3 +33,5 @@
 - [R2609](results/R2609-exact-meridian-speed-by-a-pointwise-horizontal-image-change-and-arclength-registration.md) R2151 整时实物水平变形和弧长回配精确保持经度线速度。每根半子午线的标量解唯一，回配位移 <1.29e−7。全时管径只需另外两条加权导数界。
 
 - [R2758](results/R2758-two-joint-refinements-strictly-lower-the-continuous-peak-on-the-same-closed-interval.md) 同一 B 初面在 [5/8,31/48] 同时加密空间和时间两次，真最大值依次 >566.448、(321.785,557)、(.78190,10.3) ppb。末层的四次到八次也有真下降。
+
+- [R2691](results/R2691-two-actual-normal-field-corrections-leave-the-late-b-contacts-essentially-stationary-at-first-order.md) 原 B 的 .972、1 两钟逐点优化法向一阶项降幅极小，投回真实位置后全量步增加谱峰。
