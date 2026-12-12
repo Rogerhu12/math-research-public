@@ -69,7 +69,7 @@
     0.958,
     1
   ],
-  "continuation": "Increase physical freedom at all seventeen poses by a 160-sector correction. Pay special attention to each knot of all angular layers. Select mirrored points independently at the actual worst normalized strain and the signed curvature peaks, with reproducible strata over the material. Evaluate the true simultaneous error on all points before accepting.",
+  "continuation": "Increase physical freedom at all seventeen poses by a 160-sector correction. Pay special attention to each knot of all angular layers. Select mirrored points independently at the actual worst normalized strain and the signed curvature peaks, with reproducible strata over the material. Evaluate the true simultaneous error on all points before accepting. Use both coordinates of the selected pairs to transfer the polar radius and the first mirrored pair for the waist intercept constraint.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
