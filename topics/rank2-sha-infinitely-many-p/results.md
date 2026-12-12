@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2332（One genus-one cover identifies independent usual classes with all everywhere locally zero Brauer constants）**。通常群中自由 $d$ 槽可用一条周期和指标均 $n$ 的属一 $n$-cover 忠实辨认成全部处处局部为零的常数 Brauer 类，恰有 $d+1$ 个移动处局部不解，达下界。要检测 $d$ 个独立模 $p$ 类必有至少 $d+1$ 个全周期处。[完整证明](results/R2332-one-genus-one-cover-identifies-independent-usual-classes-with-all-everywhere-locally-zero-brauer-constants.md)。
+
 - **R2331（Finite-order split-prime phases and logarithmic moment bounds for the original theta energy）**。原能量固定射线 Hecke 角色和全部有限处相位范数。每个固定主权及有限赋值进度，$0<s<1$ 分数矩上界 $(\log X)^{-s(1-s)/2}$，有理 $q>1$ 矩下界 $(\log X)^{q(q-1)/2}$。[完整证明](results/R2331-finite-order-split-prime-phases-and-logarithmic-moment-bounds-for-the-original-theta-energy.md)。
 
 - **R2330（An integral conductor bound for ray capitulation in high-order marked fields and descent to the pure root field）**。阶 $p^m$ 标记首权射线主化核前 $h$ 个 Smith 指数和至多 $\sum_k\min(h,b_{m,k})$。$h$ 条自由原类至少留 $\sum_k(h-b_{m,k})_+$ 射线长度。除末端有界层外亏格整格已固定，主化等价于纯度标记域的一次根在指定野标量扩张射线主化。[完整证明](results/R2330-an-integral-conductor-bound-for-ray-capitulation-in-high-order-marked-fields-and-descent-to-the-pure-root-field.md)。
