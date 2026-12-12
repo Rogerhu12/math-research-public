@@ -1,0 +1,208 @@
+name: Locate entire horizontal or material annuli allowing two rigid translations
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-global-height-and-material-ring-gaps.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 280
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          fourier_commit=e16a1c0f873d3a21cd4b42745a579ce096ab440d
+          cubic_commit=b2426d60c870d65419c8aa3a48b858fc502202d8
+          hessian_commit=9d415e4b95ff8f86a4a14a73e57378d25f8ced46
+          directional_commit=c70448686ab6172f1f5917b185a1b3647a2c4884
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$fourier_commit" "$cubic_commit" "$hessian_commit" "$directional_commit"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$fourier_commit:.github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml" > r2195.yml
+          git -C rules-main show "$cubic_commit:.github/workflows/larger-6b811939-continuous-cubic-world-fields.yml" > r2199.yml
+          git -C rules-main show "$hessian_commit:.github/workflows/larger-6b811939-projected-hessian-material-net.yml" > r2211.yml
+          git -C rules-main show "$directional_commit:.github/workflows/larger-6b811939-directional-gram-reweighted-cubic.yml" > r2215.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          s=Path('r2195.yml').read_text().split("<<'WORLD'\n",1)[1].split("\n          WORLD",1)[0]
+          Path('smooth_world_update.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2199.yml').read_text().split("<<'CUBIC'\n",1)[1].split("\n          CUBIC",1)[0]
+          Path('spatial_cubic.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2211.yml').read_text().split("<<'HESS'\n",1)[1].split("\n          HESS",1)[0]
+          Path('projected_hessian.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2215.yml').read_text().split("<<'DIRECTION'\n",1)[1].split("\n          DIRECTION",1)[0]
+          Path('directional.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2195-nonaffine-*
+          run-id: 48892142824
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fourier
+      - uses: actions/download-artifact@v4
+        with:
+          name: r2279-schur-initial
+          run-id: 48911111472
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}
+      - name: Compare three actual refinements with the same new initial metric
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > cone_metric.py <<'CONE'
+          import numpy as np
+          from initial import F
+          
+          def pack(a,b,c):
+              return np.stack([a,F.SQ*b,c],axis=-1)
+          
+          def asymptotic(form,detg):
+              m=np.empty((len(form),2,2));m[:,0,0]=form[:,0];m[:,1,1]=form[:,2]
+              m[:,0,1]=m[:,1,0]=form[:,1]/F.SQ
+              lam,v=np.linalg.eigh(m);a,b=lam.T
+              active=(a*b/detg < -1.e-7)&(a < -1.e-8)&(b > 1.e-8)
+              ua=np.sqrt(np.maximum(0.,-a));ub=np.sqrt(np.maximum(0.,b))
+              den=np.hypot(ua,ub);den[~active]=1.
+              p=ua[:,None]*v[:,:,0]/den[:,None];q=ub[:,None]*v[:,:,1]/den[:,None]
+              def rank(z):return pack(z[:,0]**2,z[:,0]*z[:,1],z[:,1]**2)
+              return active,rank(p+q),rank(p-q)
+          
+          def project(r,cone,subgradient=False):
+              active,P,M=cone
+              # A trace-zero residual is optimal whenever the starting trace is negative.
+              tr=r[:,0]+r[:,2];tau=np.where(active,np.maximum(-tr,0.),0.)
+              D=P-M;norm=np.sum(D*D,axis=1);v=r+tau[:,None]*M
+              a=np.clip(-np.sum(v*D,axis=1)/np.maximum(norm,1.e-300),0.,tau)
+              b=tau-a;out=v+a[:,None]*D
+              size=F.sizes(out)
+              if not subgradient:return out,size,a,b
+              # Positive/negative eigenprojector when the local increments stay zero.
+              delta=r[:,0]-r[:,2];mix=F.SQ*r[:,1];rad=np.hypot(delta,mix)
+              cs=delta/np.maximum(rad,1.e-300);sn=mix/np.maximum(rad,1.e-300)
+              sg=np.where(tr>=0,1.,-1.)
+              Y=pack(.5*(sg+cs),.5*sn,.5*(sg-cs))
+              paid=(tau>0)&(size>0)
+              Z=out[paid]/(2*size[paid,None])
+              C=np.where((a[paid]>=tau[paid])[:,None],P[paid],M[paid])
+              h=np.sum(Z*C,axis=1);Z[:,0]-=h;Z[:,2]-=h
+              Y[paid]=Z;Y[size<1.e-15]=0.
+              return out,size,a,b,Y
+          CONE
+          cat > fitwaves.py <<'WAVES'
+          import hashlib,json,sys
+          from pathlib import Path
+          import numpy as np
+          from initial import F,J,C,S
+          from cone_metric import pack,asymptotic
+          TIMES=(5/256,.015225383132953851,6/256,.125,.2730435313490123,.51953125,.7566990905482439,1.)
+          DIMS=((149,111,131,.681),(261,193,223,.239),(389,279,317,.517))
+          
+          def slices(z,bad):
+              low=np.minimum.reduce([z[:-1,:-1],z[:-1,1:],z[1:,:-1],z[1:,1:]])
+              high=np.maximum.reduce([z[:-1,:-1],z[:-1,1:],z[1:,:-1],z[1:,1:]])
+              flag=np.logical_or.reduce([bad[:-1,:-1],bad[:-1,1:],bad[1:,:-1],bad[1:,1:]])
+              return low[flag],high[flag]
+          def gaps(intervals,upper,pad):
+              lo,hi=[np.concatenate(v) for v in zip(*intervals)]
+              delta=(hi-lo)*pad+1.e-12;aa=lo-delta;bb=hi+delta
+              # Include the waist reflection to cover both physical hemispheres.
+              low=np.r_[aa,-bb];high=np.r_[bb,-aa]
+              order=np.argsort(low);low=low[order];high=high[order]
+              cursor=0.;out=[]
+              for a,b in zip(low,high):
+                  if b<=cursor:continue
+                  if a>upper:break
+                  if a>cursor:out.append((cursor,min(a,upper)))
+                  cursor=max(cursor,b)
+                  if cursor>=upper:break
+              if cursor<upper:out.append((cursor,upper))
+              return sorted(([float(a),float(b)] for a,b in out if b-a>1.e-6),key=lambda q:q[0]-q[1])
+          def ranges(ok,x,margin):
+              edges=np.flatnonzero(np.diff(np.r_[False,ok,False].astype(int)))
+              out=[]
+              for lo,hi in edges.reshape(-1,2):
+                  if hi-lo>=2:out.append([x[lo],x[hi-1],float(margin[lo:hi].min())])
+              return sorted(out,key=lambda z:z[0]-z[1])
+          def level(t,dims,L,Q,curve):
+              nx,ny,nq,_=dims;coords=J.coords(*dims);G,op,_=J.grid(coords,L,Q)
+              j=op.baseline(t)+op.real(curve(t));w=C.tangent(G,j)
+              n=np.cross(w[:,0],w[:,1]);det=np.sum(n*n,axis=1);n/=np.sqrt(det)[:,None]
+              bb=np.einsum('nki,ni->nk',j[:,:,3:6,:].reshape(-1,3,3),n)
+              s,p,h=G.W
+              ii=pack(s*s*bb[:,0],s*h*(bb[:,1]-p*bb[:,0]),h*h*(bb[:,2]-2*p*bb[:,1]+p*p*bb[:,0]))
+              K=(ii[:,0]*ii[:,2]-.5*ii[:,1]**2)/det
+              _,P,M=asymptotic(ii,det);g=F.packed(w);eye=np.array([1.,0.,1.])
+              dz=w[:,:,2];dx=np.stack([s,-p*h],axis=1)
+              gz=pack(dz[:,0]**2,dz[:,0]*dz[:,1],dz[:,1]**2)
+              xz=pack(dx[:,0]*dz[:,0],.5*(dx[:,0]*dz[:,1]+dx[:,1]*dz[:,0]),dx[:,1]*dz[:,1])
+              slope=[];prod=[]
+              for ray in (P,M):
+                  l=eye-ray;den=np.sum(l*g,axis=1);den=np.where(K< -1.e-7,den,1.)
+                  slope.append(np.sqrt(np.maximum(0.,np.sum(l*gz,axis=1)/den)))
+                  prod.append(np.sum(l*xz,axis=1)/den)
+              slope=np.minimum(*slope).reshape(nx+ny,nq);K=K.reshape(nx+ny,nq)
+              low=(np.minimum(*prod).reshape(nx+ny,nq)[:nx]).min(axis=1)
+              neg=(-np.maximum(*prod).reshape(nx+ny,nq)[:nx]).min(axis=1)
+              z=j[:,:,0,2];upper=float(np.max(abs(z)));data=[]
+              for k,s0 in ((.0001,.0001),(.006,.01),(.03,.02),(.05,.05)):
+                  bad=(K>=-k)|(slope<=s0)
+                  intervals=[slices(z[:nx],bad[:nx]),slices(z[nx:],bad[nx:])]
+                  rad=K[:nx].max(axis=1)<-k
+                  data.append(dict(k=k,slope=s0,height=gaps(intervals,upper,0.)[:6],padded_height=gaps(intervals,upper,.3)[:6],
+                                   positive=ranges(rad&(low>s0),coords[0],low)[:5],negative=ranges(rad&(neg>s0),coords[0],neg)[:5]))
+              print('WAIST_BANDS',t,dims,json.dumps(data,separators=(',',':')),flush=True)
+              return data
+          def main(part):
+              t=TIMES[part];L,curve=C.previous();S.L0=J.repaired(S.L0,S.d,S.k);S.Lo=J.repaired(S.Lo,S.Do,S.Ko)
+              L=J.repaired(L,59,32);Q,_=J.spectral()
+              out=Path('bands-%d.json'%part);rows=[level(t,d,L,Q,curve) for d in DIMS]
+              out.write_text(json.dumps(dict(t=t,dims=DIMS,tests=rows),separators=(',',':'))+'\n')
+              print('BANDS_DONE',part,hashlib.sha256(out.read_bytes()).hexdigest())
+          if __name__=='__main__':main(int(sys.argv[1]))
+          WAVES
+          python -u fitwaves.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2303-actual-global-bands-${{ matrix.part }}
+          path: ${{ runner.temp }}/bands-${{ matrix.part }}.json
