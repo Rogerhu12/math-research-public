@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-precision-two-for-all-transverse-hilbert-symbols-at-level-p-squared**](results/R2119-precision-two-for-all-transverse-hilbert-symbols-at-level-p-squared.md) 已证明。好超奇异短式上，p² 阶点加任意 p 挠偏移的所有坐标差比值及相容判别式函数的 p-Hilbert 符号，仅依赖方程模 p²。关键残数由两次 Cartier 化为全级一权二形式，故为零。
+
+这把可能的检测降到提升首位，仍未证明有一个实际符号读得出首位。多素数的不传递结果也允许单个大素数。
+
 [**R2119-an-absolute-bound-for-every-minimal-odd-primitive-failure**](results/R2119-an-absolute-bound-for-every-minimal-odd-primitive-failure.md) 已证明。任意分母的有理非 CM 曲线，每一个按整除关系极小的奇数阶本原点不传递次数都有绝对上界。包括多个大素数与全部奇数辅助层的混合。对三次商另处理了 9 和 11 的射影四次对称群及二层。
 
 这还允许有限个小阶的失败，也未单凭此排除一个大非裂正规化子。需纳入二幂层并检查不传递所遗留的实际小像。
