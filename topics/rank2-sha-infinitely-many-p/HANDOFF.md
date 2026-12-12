@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2735：Independent specialization of the original diagonal and all high-rank starred exterior directions at every tame depth
 
 任意 $t^h$ 深度，杀去全部短方向后，可同时任取外部 Kummer 坐标和独立的原对角 $z c(t)$。[完整证明](results/R2735-independent-specialization-of-the-original-diagonal-and-all-high-rank-starred-exterior-directions-at-every-tame-depth.md)。
+
+### R2736：One fixed anticyclotomic tower and a common orbit parameter for arbitrary simultaneous split angular labels
+
+用同一固定反圆分环类塔和共同外 CM 轨道参数，在任意有限个切换素数独立实现规定的分裂角标记，两个 CM 取向按无序对使用。[完整证明](results/R2736-one-fixed-anticyclotomic-tower-and-a-common-orbit-parameter-for-arbitrary-simultaneous-split-angular-labels.md)。
