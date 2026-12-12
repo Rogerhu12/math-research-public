@@ -363,3 +363,5 @@
 - R940 已证明 [有限点共形控制无例外](results/R940-a-failure-of-finite-conformal-control-forces-a-planar-disk-which-supplies-the-missing-second-variations.md) 三镜C¹,¹球任意有限独立点因子可动。一变不满则实二极Codazzi迫平盘，盘内二变正锥满。续全时近核与固定靶。
 
 - R940 已证明 [T18全时610及六真网](results/R940-six-synchronized-meshes-and-two-simultaneous-witnesses-on-the-degree-eighteen-sphere-motion.md) 同原固定混合g，D₀<2.98824、管≥.298832；t=.99962092材>.3000075180D₀且去标>.00004500522D₀，中时去标>.01458523D₀。续同靶1 ppm和精化。
+
+- R940 [饱和法管上的有限共形扰动](results/R940-one-sided-variations-on-a-planar-disk-keep-the-full-original-reach-and-diameter-of-a-closed-sphere.md)在原闭球的实平片及镜像上严格保整管与直径。[649时实际面积、总平均曲率和三镜周长](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md)给十八次及三次后继的面积价16.0639与9.09652 ppm（数值）；全物平行修正的同靶谱分别增到4691及7835 ppm。
