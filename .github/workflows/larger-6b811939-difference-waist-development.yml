@@ -1,0 +1,252 @@
+name: Develop the baseline difference from the waist across every native radial join at seven real phases
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-difference-waist-development.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  development:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        level: [0,1,2]
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: new-fit-input
+          run-id: 48899753979
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - name: Develop seven physical phases outward from the complete original-metric waist and test the actual interpolated positions
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > develop.py <<'MARCH'
+          """Develop real R2151 waist Cauchy data across the shoulder on its frozen full initial metric."""
+          from pathlib import Path
+          import hashlib,json,sys
+          import numpy as np
+          import fixed_local as S
+          import three as T
+          
+          def dot(a,b):return np.sum(a*b,axis=-1)
+          def normalize(a):return a/np.sqrt(dot(a,a))[...,None]
+          
+          class Target:
+              def __init__(self):
+                  self.geom=T.geometry()
+                  self.co=[]
+                  for h,sl in enumerate(S.sep(S.L0)):
+                      at=0;words=[]
+                      for m in S.modes(S.L0,h):
+                          l=S.L0[m];n=l.shape[1];words.append((m,(l@S.zinit[sl][at:at+n])[:S.d+1]));at+=n
+                      assert at==len(S.zinit[sl]);self.co.append(words)
+              def jet(self,x,q):
+                  x=np.atleast_1d(x)
+                  z=S.basejet(x,np.array([1.]),q,0.)[:len(x)].copy();rad=S.basis_x(x,S.d)
+                  for h,word in enumerate(self.co):
+                      for m,a in word:
+                          cs=np.sin(m*q) if h==1 else np.cos(m*q);sn=m*np.cos(m*q) if h==1 else -m*np.sin(m*q)
+                          vals=rad@a
+                          for i,(k,v) in enumerate(((0,cs),(1,cs),(0,sn),(2,cs),(1,sn),(0,-m*m*cs))):
+                              z[:,:,i,h]+=vals[k,:,None]*v
+                  return z
+              def connection(self,x,q):
+                  F=self.jet(x,q);a,b,c,d,e=[F[:,:,i] for i in range(1,6)]
+                  n=normalize(np.cross(a,b));E=dot(a,a);G=dot(b,b);C=dot(a,b);D=E*G-C*C
+                  h=dot(a,c);k=dot(b,c)
+                  return np.stack(((G*h-C*k)/D,(E*k-C*h)/D,dot(n,c)*dot(n,e)-dot(n,d)**2),axis=-1)
+              def seed(self,t,q):
+                  L,curve,L4,path=self.geom
+                  G=S.operators((np.array([0.]),np.array([1.]),q),L,59,32)
+                  F=(G.baseline(t)+G.real(curve(t)))[0];P=self.jet([0.],q)[0]
+                  v=F[:,2];speed=np.sqrt(dot(P[:,2],P[:,2]));tangent=v*(speed/np.sqrt(dot(v,v)))[:,None]
+                  return tangent,P[:,1],F[:,0]
+          
+          class Fourier:
+              def __init__(self,n):
+                  self.n=n;self.m=np.arange(n//2+1);self.use=self.m<=n//3
+                  self.q=np.arange(n)*(2*np.pi/n)
+              def transform(self,x,power):
+                  c=np.fft.rfft(x,axis=0)
+                  factor=(1j*self.m)**power if power>=0 else np.r_[0.,1./(1j*self.m[1:])]
+                  return np.fft.irfft(c*(factor*self.use)[:,None],n=self.n,axis=0)
+              def at(self,q):
+                  m=np.arange(1,self.n//3+1)
+                  return [2.*np.exp(1j*q[:,None]*m)*(1j*m)**p for p in range(3)]
+              def evaluate(self,c,k,P):
+                  a=np.fft.rfft(c,axis=0)/self.n
+                  return (P[k]@a[1:self.n//3+1]).real+(a[0].real if k==0 else 0.)
+          
+          def orig(P,x,q,t):
+              if not t:return P.jet(x,q)
+              L,curve,L4,path=P.geom
+              A=S.operators((x,np.array([1.]),q),L,59,32)
+              return (A.baseline(t)+A.real(curve(t)))[:len(x)]
+          def rhs(state,g,F,base):
+              y,u=state
+              V=base[:,1]+u
+              Q=base[:,2]+F.transform(y,1)
+              D=base[:,5]+F.transform(y,2)
+              W=base[:,4]+F.transform(u,1)
+              n=normalize(np.cross(V,Q));N=dot(n,D);mix=dot(n,W)
+              if np.min(N)*np.max(N)<=0 or np.min(abs(N))<1.e-6 or not np.isfinite(n).all():raise ArithmeticError('characteristic')
+              L=(g[:,2]+mix*mix)/N
+              a=g[:,0,None]*V+g[:,1,None]*Q+L[:,None]*n-base[:,3]
+              if not np.isfinite(a).all() or abs(a).max()>45.:raise ArithmeticError('large acceleration difference')
+              return np.array((u,F.transform(a,0)))
+          def hermite(s,h,low,high):
+              y,u,a=low;Y,U,A=high;k=h*u;l=.5*h*h*a;v=Y-y-k-l;b=h*U-k-2*l;c=.5*h*h*A-l
+              z=[y,k,l,10*v-4*b+c,-15*v+7*b-2*c,6*v-3*b+c]
+              return [sum(s**j*z[j] for j in range(6)),sum(j*s**(j-1)*z[j] for j in range(1,6))/h,
+                  sum(j*(j-1)*s**(j-2)*z[j] for j in range(2,6))/h**2]
+          
+          def audit(jet,target):
+              y,u,q,a,b,c=jet;pu,pq=target[:,1],target[:,2]
+              E=dot(pu,pu);C=dot(pu,pq);G=dot(pq,pq);den=G-C*C/E
+              f=u/np.sqrt(E)[:,None];g=(q-u*(C/E)[:,None])/np.sqrt(den)[:,None]
+              e=dot(f,f)-1;d=dot(g,g)-1;m=dot(f,g)
+              metric=float(np.max(.5*abs(e+d)+np.hypot(.5*(e-d),m)))
+              n=normalize(np.cross(u,q));E=dot(u,u);C=dot(u,q);G=dot(q,q);det=E*G-C*C
+              l=dot(a,n);m=dot(b,n);r=dot(c,n);tr=.5*(G*l-2*C*m+E*r)/det
+              k=float(np.max(abs(tr)+np.sqrt(np.maximum(0.,tr*tr-(l*r-m*m)/det))))
+              return [metric,k]
+          
+          def main(level):
+              n,sub=[(216,2),(324,4),(480,8)][level]
+              F=Fourier(n);P=Target()
+              sx=np.arange(353)/352
+              native=(sx-.58*np.sin(2*np.pi*sx)/(2*np.pi))*S.X
+              native[0]=0.;native[-1]=S.X
+              xx=np.r_[(native[:-1,None]+np.diff(native)[:,None]*(np.arange(sub)/sub)).ravel(),S.X]
+              steps=len(xx)-1
+              qh=2*np.pi*(np.arange(n+17)+.419)/(n+17);proj=F.at(qh)
+              phases=[0.,7/512.,5/256.,.25,.5,.75,1.];states={};docs={}
+              for t in phases:
+                  v,u,_=P.seed(t,F.q)
+                  b=orig(P,np.array([0.]),F.q,t)[0]
+                  # Zero-mean position difference, and the original reference axial derivative.
+                  y=F.transform(v-b[:,2],-1)
+                  states[t]=np.array((y,F.transform(u-b[:,1],0)))
+                  docs[t]=dict(t=t,initial_position=float(np.max(np.linalg.norm(y,axis=1))),path=[],failed=None)
+              depths=[.0125,.025,.05,.1,.2,.4,.8,1.,1.2,1.4,1.6,1.7,1.8,1.9,1.95,2.,2.05,2.1,2.2,2.3,2.5,3.2]
+              limit=np.minimum(steps,np.searchsorted(xx,depths))
+              peaks={t:[0.,0.,0.,0.,0.,0.] for t in phases}
+              offsets=[.239,.761]
+              for j0 in range(0,steps,10):
+                  if not states:break
+                  count=min(10,steps-j0)
+                  knots=xx[j0:j0+count+1]
+                  hlist=np.diff(knots)
+                  nodes=np.r_[(knots[:-1,None]+hlist[:,None]*np.array([0.,.5])).ravel(),knots[-1]]
+                  audits=(knots[:-1,None]+hlist[:,None]*np.array(offsets)).ravel()
+                  gx=P.connection(nodes,F.q);check=P.jet(audits,qh)
+                  for t in list(states):
+                      source=orig(P,nodes,F.q,t)
+                      test=orig(P,audits,qh,t)
+                      for j,h in enumerate(hlist):
+                          try:
+                              a=states[t];i=2*j
+                              def r(y,k):return rhs(y,gx[i+k],F,source[i+k])
+                              k1=r(a,0);k2=r(a+h*k1/2,1);k3=r(a+h*k2/2,1);k4=r(a+h*k3,2)
+                              b=a+h*(k1+2*k2+2*k3+k4)/6;k5=r(b,2)
+                              for k,s0 in enumerate(offsets):
+                                  vals=hermite(s0,h,(a[0],a[1],k1[1]),(b[0],b[1],k5[1]))
+                                  delta=np.array([F.evaluate(vals[jj],d,proj) for jj,d in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))])
+                                  jet=delta+np.moveaxis(test[i+k],1,0)
+                                  gram,K=audit(jet,check[i+k])
+                                  assert np.isfinite(gram) and np.isfinite(K)
+                                  norms=[float(z) for z in np.max(np.linalg.norm(delta,axis=-1),axis=1)]
+                                  costs=[gram,K,norms[0],max(norms[1:3]),max(norms[3:]),audit(np.moveaxis(test[i+k],1,0),check[i+k])[0]]
+                                  peaks[t]=np.maximum(peaks[t],costs).tolist()
+                          except (ArithmeticError,AssertionError) as err:
+                              docs[t]['failed']=[j0+j,float(xx[j0+j]),str(err),peaks[t]]
+                              del states[t];break
+                          states[t]=b
+                          if j0+j+1 in limit:
+                              row=[j0+j+1,float(xx[j0+j+1]),*peaks[t]]
+                              docs[t]['path'].append(row)
+                              print('DIFFERENCE',level,t,row,flush=True)
+              p=Path('waist-development-%d.json'%level)
+              p.write_text(json.dumps(dict(level=level,n=n,steps=steps,results=list(docs.values())),allow_nan=False))
+              for t in phases:print('DEVELOPED_END',level,t,docs[t]['failed'],docs[t]['path'][-1:],flush=True)
+              print('DEVELOPED_SHA',hashlib.sha256(p.read_bytes()).hexdigest())
+          if __name__=='__main__':main(int(sys.argv[1]))
+          MARCH
+          export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3
+          python -u develop.py ${{ matrix.level }} &
+          pid=$!
+          while kill -0 "$pid" 2>/dev/null; do
+            for i in $(seq 1 260); do
+              if ! kill -0 "$pid" 2>/dev/null; then break; fi
+              sleep 8
+            done
+            if kill -0 "$pid" 2>/dev/null; then
+              (
+                cd "$RUNNER_TEMP/readout-repo"
+                until git pull --rebase origin main; do sleep 10; done
+                git diff --exit-code 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+                echo "READ_HEAD $(git rev-parse origin/main)"
+              )
+            fi
+          done
+          wait "$pid"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: waist-developed-${{ matrix.level }}
+          path: ${{ runner.temp }}/data/waist-development-*.json
+  summary:
+    needs: development
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: waist-developed-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/data
+      - name: Compare independent curved material audit fields at the three resolutions
+        run: |
+          cd "$RUNNER_TEMP/data"
+          python - <<'REPORT'
+          import json,hashlib
+          from pathlib import Path
+          p=sorted(Path('.').glob('waist-development-*.json'));assert len(p)==3
+          for i,f in enumerate(p):
+              v=json.loads(f.read_text());assert v['level']==i and len(v['results'])==7
+              for r in v['results']:print('WAIST_SECTIONS',i,r['t'],r['initial_position'],r['path'],r['failed'])
+          print('WAIST_SECTION_HASH',hashlib.sha256(b''.join(f.read_bytes() for f in p)).hexdigest())
+          REPORT
