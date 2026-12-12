@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2678：One silent prime prescribes the entire symmetric first lifting form and every faithful central valuation
-
-固定秩二非 CM 曲线对每个大 $p$、任意深度 $n$ 与通常 $\operatorname{Sel}_p$ 上任意对称型，在正密度单一静默导子 $q$ 实现各阶迹核的首提升核为所定根基。非退化时全部忠实因子真实通常 $\Sha[p^\infty]=(\mathbf F_p)^s$、点无增长。密度一普通非异常 $p$ 上由 Kato 欧拉系整扭、旧顶点模 $\pi$ 乘数四、显式互反与 Poitou–Tate 给各非平凡 $p^i$ 阶中心值精确赋值 $s/\varphi(p^i)$。零秩 $p$-BSD 指数 $s$ 全在实际 $\Sha$，所有 Tamagawa 项为单位。[完整证明](results/R2678-one-silent-prime-prescribes-the-entire-symmetric-first-lifting-form-and-every-faithful-central-valuation.md)。
-
 ### R2679：Maximal Cartier rank of the two old cubic angles of the coefficient-nine orbit
 
 各充分大分裂 $p$、每个 $s\ge0$，$E_9$ 稳定轨道及其星号的全部 $2p^s$ 个 Cartier 分支联合满秩。两条残余的各 $p$ 条 Euler 导数在 $\overline{\mathbf F}_p(T)$ 上线性无关，任一非零有理组合超越，两种校准正谱皆在各自充分深层严格正。[完整证明](results/R2679-maximal-cartier-rank-of-the-two-old-cubic-angles-of-the-coefficient-nine-orbit.md)。
+
+### R2680：Unbounded exceptional inertia with full companion Sha vanishing and exact denominator at every depth
+
+任意新惯性 $H=C_{p^h}$，由全范数核 $J[\sigma-1]=B[p^h]$ 与真约化差同长，得到整个 $B(F')$ 通常主部为零，整点格分裂。两点有理商精确整胶合障碍等于 $\Theta\bmod p^h$，若模 $p$ 非零则分母恰 $p^h$。深旧轴在全部非平凡新阶读出 $d/2$。[完整证明](results/R2680-unbounded-exceptional-inertia-with-full-companion-sha-vanishing-and-exact-denominator-at-every-depth.md)。
