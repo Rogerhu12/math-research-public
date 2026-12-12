@@ -119,10 +119,14 @@ def endpoint(ep,A0,A1):
         if positive(Q-mid*mid*eye):lo=mid
         else:hi=mid
     b=Fraction(UNIT-lo,UNIT);s=Fraction(int(A1[0,0]),UNIT);D=Fraction(float(ep['D_upper']))
-    delta=abs(s-1)+b
+    # Jung's radius bound in R^3 applies to the whole initial image, hence to every weighted label set as well.
+    rad=Fraction(612373,10**6)
+    if 8*rad**2<3:raise ArithmeticError('invalid rational enclosing radius')
+    delta=rad*max(abs(s-Fraction(lo,UNIT)),abs(s-1))
+    dlow=Fraction(float(np.nextafter(ep['D_lower'],-np.inf)))*lo/UNIT
     signed=[[sig,float(np.nextafter(float(s*Fraction(float(np.nextafter(value,-np.inf)))-delta),-np.inf))] for sig,value in ep['signed']]
     image=float(np.nextafter(float(s*Fraction(float(np.nextafter(ep['image'],-np.inf)))-D*delta),-np.inf))
-    return dict(valid=bool(image>0 and min(v for _,v in signed)>.3),D_upper=ep['D_upper'],old_D_lower=ep['D_lower'],
+    return dict(valid=bool(image>0 and min(v for _,v in signed)>.3),D_upper=ep['D_upper'],D_lower=float(np.nextafter(float(dlow),-np.inf)),old_D_lower=ep['D_lower'],
                 signed=signed,image=image,initial_distortion_upper=[b.numerator,b.denominator],terminal_scale=[s.numerator,s.denominator])
 
 
