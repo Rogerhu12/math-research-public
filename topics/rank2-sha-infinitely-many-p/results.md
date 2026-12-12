@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2543（The full ordinary series on one two-generated Galois group and all angular windows over the same minimal residue field）**。整个普通 Iwasawa 系数在 R2539 的固定二生成群上消去变量扭曲，$H^1$ 自由秩一，真 $z_C$ 在 $z_V$ 基下的坐标是完整原物理比值。模 $(r^N,X^k)$ 只需环类深度 $N+\lfloor\log_r(k-1)\rfloor+1$，剩余域次数仍为 $\operatorname{ord}_{r^N}((-q)^f)$。[完整证明](results/R2543-the-full-ordinary-series-on-one-two-generated-galois-group-and-all-angular-windows-over-the-same-minimal-residue-field.md)。
+
 - **R2542（The full native ring-class orbit lattice and every primitive study-power character from a complete unit Heegner derivative）**。完整单位读数使含全部 Hilbert $p$ 部分的双惯性范数商饱和嵌入实际 Heegner 点群，两惯性均非平凡的每个 $p$ 幂角色皆有非零点与非零 $L'$。读数赋值 $v<m$ 时，两惯性全部消失的阶数层数之和至多 $v$，共同角色核阶至多 $p^v$；可先取任意与惯性乘积交平凡的子群范数。[完整证明](results/R2542-the-full-native-ring-class-orbit-lattice-and-every-primitive-study-power-character-from-a-complete-unit-heegner-derivative.md)。
 
 - **R2541（A natural boundary at the critical radius from finite ordinary tests of increasing length）**。在每个分裂 $p$ 仅取一个有限首格检验长度 $J_p$，可预先一次选定。对全局整的 $A=Uf(X)$，若在开单位盘全纯并通过几乎所有这些有限检验，则只要能穿过圆周任何一小段作解析延拓，就必为原 $C$ 的倍数。用增大共形半径、首非零整系数及代数分支有限迹检验，亦适用于有限 $K$ 线性组合。[完整证明](results/R2541-a-natural-boundary-at-the-critical-radius-from-finite-ordinary-tests-of-increasing-length.md)。
