@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-everywhere-unramified-common-division-fields-and-relative-class-group-quotients**](results/R2119-everywhere-unramified-common-division-fields-and-relative-class-group-quotients.md) 已证明。匹配有理扭曲可同时在任意预选有限地点集上取平凡局部平方类和局部 n 倍点。加入原 n 挠点和两个扭曲符号后，公共 n 除点扩张在所有有限处不分歧、在指定处全分裂，给相对理想类群的满 E[n] 商，两条曲线的同一有理点对实现。对 X^{1/(g+1)}/log²X 量级的独立平方类可一起实现，并在共同合成域上得独立的类群商。
+
 - [**R2119-identical-division-point-fields-over-the-rationals-on-two-different-elliptic-twists**](results/R2119-identical-division-point-fields-over-the-rationals-on-two-different-elliptic-twists.md) 已证明。给出有理数域上的等价命题。每个充分大的实际异常素数 p 都迫使无穷多对同 j、互为非平凡二次扭曲的有理曲线，各有一个有理点，其选定 p 除点在未加任何挠点时已生成同一个 p² 次域；满像时绝不可能。对同一 Cartan 域的所有真水平 n 同时给出 n² 次公共域和全部挠点域上的精确图关系。固定 n 有 ≫X^{1/(g+1)}/log²X 个独立平方类，g 为所构造超椭圆曲线亏格。
 
 - [**R2119-a-rational-hyperelliptic-curve-through-the-full-cartan-graph-at-all-actual-depths**](results/R2119-a-rational-hyperelliptic-curve-through-the-full-cartan-graph-at-all-actual-depths.md) 已证明。对同一实际 Cartan 域 K 的任意充分大真水平 n（含合数及高次幂），在 E 与 E 的 K 扭曲的有理图商上构造几何整的有理除子。其正规化为有有理 Weierstrass 点的超椭圆曲线，亏格 Oε(n^{1/4+ε})，到图商的映射诱导全部 p|n 的模 p 同调满射。取 d=3(2N+1) 在每个 p|n 非剩余，用三平方表示指定二挠点重数，使 Kummer 曲面上严格变换为有理光滑负二曲线。适用于任何高度。

@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：8a744aa26892cea9a8d8607623d428ba331a5fb8。
+最近读过 README 的提交：fe98ca013c72f9326380e27e8e051942e53bafc3。
 
 ## 近期已证明
+
+- [**R2119-everywhere-unramified-common-division-fields-and-relative-class-group-quotients**](results/R2119-everywhere-unramified-common-division-fields-and-relative-class-group-quotients.md) 已证明。匹配有理扭曲可同时在任意预选有限地点集上取平凡局部平方类和局部 n 倍点。加入原 n 挠点和两个扭曲符号后，公共 n 除点扩张在所有有限处不分歧、在指定处全分裂，给相对理想类群的满 E[n] 商，两条曲线的同一有理点对实现。对 X^{1/(g+1)}/log²X 量级的独立平方类可一起实现，并在共同合成域上得独立的类群商。
 
 - [**R2119-identical-division-point-fields-over-the-rationals-on-two-different-elliptic-twists**](results/R2119-identical-division-point-fields-over-the-rationals-on-two-different-elliptic-twists.md) 已证明。给出有理数域上的等价命题。每个充分大的实际异常素数 p 都迫使无穷多对同 j、互为非平凡二次扭曲的有理曲线，各有一个有理点，其选定 p 除点在未加任何挠点时已生成同一个 p² 次域；满像时绝不可能。对同一 Cartan 域的所有真水平 n 同时给出 n² 次公共域和全部挠点域上的精确图关系。固定 n 有 ≫X^{1/(g+1)}/log²X 个独立平方类，g 为所构造超椭圆曲线亏格。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-subpower-multiplicity-of-a-fixed-contact-boundary-across-the-entire-large-minimum-spectrum**](results/R2119-subpower-multiplicity-of-a-fixed-contact-boundary-across-the-entire-large-minimum-spectrum.md) 已证明。固定原 j 分母素因子数上界。r≥c√p 的全部实际极化中，同一扭曲和同一接触边界（允许正负）至多出现 Oε,c(p^ε) 次。故有至少 p^{1/2−o(1)} 个不同的实际匹配类，且在同一三维簇的同一 Kummer 商上，不同极化合计至少这么多个互异非挠点，均在同一个 F 上有理。用模 p 同一直线内的短向量强制秩至多四，再由对偶格取值把各二元型限制到有界多整数的表示。
 
-- [**R2119-simultaneous-mordell-weil-lifts-of-the-quartic-boundaries-at-bounded-pole-count**](results/R2119-simultaneous-mordell-weil-lifts-of-the-quartic-boundaries-at-bounded-pole-count.md) 已证明。固定原 j 分母素因子数的上界，包括全部整 j。对 r≥c√p 的实际四次曲线，每个非挠双切线差在三维同源图上给出非零边界。它和它乘实际 Cartan 元 u 的像在至多 12 次的同一分裂域 F 上、同一个二次扭曲的椭圆曲线中同时由 Mordell–Weil 点实现，且模 p 线性无关。给出这两个类的具体表示和点的高度矩阵界。
-
 ## 当前缺口和工作文件
 
-已把统一性等价为禁止两个不同有理扭曲上单个除点域相等。要证明绝对上界仍需排除这样的公共域，个别曲线的最大次数 p² 与此相容。
+有界分支集和局部整性没有排除随原 n 挠点域变化的二次相对类群。还要同时控制任大 p 和单个实际例外，不能把给定 p 的定性有限性当作绝对限制。
 
-研究公共域的整性、判别式、子域以及全部相应除点的同一置换作用，寻找无需先假定原曲线满像的排除理由。
+继续确定单个除点域的全部公共子域，研究形如 E[n] 的相对类群商必须来自两个不同扭曲有理点的额外后果。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
