@@ -48,7 +48,7 @@
 
 ## C exact jet extension
 
-[第五球两真腰弦与末竖尺度](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#保两条末腰弦的真实轴向调节) 材距1e−12的弦积分消去减法假峰。保原双宏，实际非零末竖平方尺度.990862令全谱.612580→.607771，焦1.06250、普通1.06046。全工作格自由逐足竖尺度仍≥.45254。接完整仿射、三坐标场和不扩初径的新初g。
+[第五球全仿射末态与共形余量](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#完整仿射补帽的实际末态与逐材共形余量) 两腰弦释放真实余量后，整谱 .607771→.595460，焦1.08257、普通1.06124。逐材正共形因子及两端独立GL的有理输入箱界 .005900985。三维软帽接同一实物，释放不扩初径的F₀重新定义共同g。
 
 [双坡Hu 47标的严格冲突](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#47个大振幅标记不能同时留在任何合格补面上) 两刚签均>.3D₀，一对跖标已迫初弦>2.04161、末内距<.472355，至少一端标须动>.0523409。单端允许的reach上界为.233383、.031292，所需.27。缓物13曲率盘谱2.847466，独立正径与经度从已保存盘心接。
 
