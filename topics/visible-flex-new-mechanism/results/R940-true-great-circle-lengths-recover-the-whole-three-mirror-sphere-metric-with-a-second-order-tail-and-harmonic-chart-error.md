@@ -176,3 +176,49 @@ The terminal marked witness exceeds .89711524107 and therefore .30021525 times t
 The corrected film has exactly one total area. Positive spatial scaling preserves the two true mixed harmonic potentials and multiplies each area load, including the constant load, by \(d_t^2\). Thus the dimensionless loads \(F_\Psi/F_1\) of the rescaled film are precisely the ratios for the original control output. The physical approximation of those ratios and the residual over the full continuum of directions still require their own evaluation. The same equalities hold for consistently scaled piecewise flat meshes, where each face area scales by \(d_t^2\) and each face stiffness is invariant.
 
 Finally, if canonical registration is used to represent a physical movie on one fixed smooth material sphere, a family of positive \(C^1\) registration maps continuous in \(C^1\) can be approximated uniformly in \(C^1\) by smooth registrations continuous in time. On the smooth sphere smooth the coordinate representation in a fixed equivariant embedding, average using the reflection actions, and project back to the sphere in a common tubular neighborhood. Positive Jacobian and degree one persist. The isolated two-axis fixed marks stay fixed by equivariance and uniform closeness. Composing the original \(C^2\) physical embeddings with these maps keeps the same images and costs arbitrarily little in a strict Gram window. It supplies admissible finite-accuracy \(C^2\) material maps even when only \(C^1\) control of the computed registration has been established. Regularity of an exact limiting map requires a separate argument.
+
+
+## The square loads give exactly the spherical negative Sobolev norm
+
+Use the true normalized three-mirror charts of two equal-area spheres, \(A\) their common physical area, and \(d\nu_i=\rho_i\,dA_{\rm rd}/A\) on the unit round sphere. Write \(Q=[0,1]^2\) for the canonical square. Its inverse round map \(Z\) has scale \(q=|dZ|\). The probability on one complete lune has square density \(\sigma_i=4q^2(\rho_i\circ Z)/A\). Set
+\[
+ R_{nm,i}=\int_Q\cos(n\pi U)\cos(m\pi V)\sigma_i\,dU\,dV,\qquad
+ \gamma_0=1,\quad\gamma_j=\sqrt2\ (j>0).
+\]
+Use round area, with no division by \(4\pi\), in the Dirichlet seminorm of a test function. The full norm dual to that seminorm on zero-mass measures satisfies the identity
+\[
+ \|\nu_1-\nu_0\|_{\dot H^{-1}(S^2)}^2
+ =
+ \frac14\sum_{n,m\ge0,\ (n,m)\ne(0,0)}
+ \frac{\gamma_n^2\gamma_m^2(R_{nm,1}-R_{nm,0})^2}{\pi^2(n^2+m^2)} .
+\]
+
+Indeed the measures are invariant under both vertical mirrors. Averaging a test by these two reflections preserves its integral difference and contracts its Dirichlet norm. For an invariant test the norm squared on the sphere is four times its flat Dirichlet energy on the square, by two-dimensional conformal invariance. Conversely a square test extends evenly across both sides of the physical lune to a spherical energy test. Conformal changes of chart at the four marked points preserve finite energy and isolated points have zero capacity. One may first take bounded smooth square tests and use density after extension. Thus the spherical dual norm is one half the square dual norm. The Neumann cosine basis gives the identity. The additional horizontal mirror sends \((U,V)\) to \((1-V,1-U)\), hence \(R_{mn}=(-1)^{m+n}R_{nm}\). The actual 21 symmetric modes through \(0\le m\le n\le5\) contain the entire rectangular truncation, including its constant. Off-diagonal terms occur twice in its squared norm. This gives fixed positive weights for fitting the twenty nonconstant physical loads.
+
+Here is a uniform tail for any given \(D\). If \(\|\Delta(\sigma_1-\sigma_0)\|_{L^2(Q)}\le M\) in the domain of the Neumann Laplacian, the part of the *spherical* norm above \(D\) is at most
+\[
+       \frac{M}{2\pi^3(D+1)^3}.
+\]
+Square the bound and add it to the observed squared norm through \(D\). The estimate follows from Parseval since every omitted Neumann eigenvalue is at least \(\pi^2(D+1)^2\). Reflection gives the required weak Neumann trace: the area density extends evenly to the reflected squares. At the branch corners the round inverse is analytic in an ordinary stereographic chart and its squared speed has a quadratic zero. Thus the estimate does not impose a positive lower bound on that speed.
+
+For explicit inputs put \(H=\|\Delta_{\rm rd}(\rho_1-\rho_0)\|_\infty\), \(G=\|\nabla_{\rm rd}(\rho_1-\rho_0)\|_\infty\), \(B_2=\|\rho_1-\rho_0\|_\infty\), or substitute the sums of the corresponding individual bounds from the physical cap estimates above. One may use
+\[
+ M=\frac{4L_0^4}{A}(16H+96G+144B_2).
+\]
+To verify this, choose the stereographic coordinate \(\xi=\zeta\) or its reciprocal so that \(|\xi|\le1\). The inverse square map obeys \(|(\xi')^2|=L_0^2|1-\xi^4|\) and \(|\xi''|=2L_0^2|\xi|^3\). Hence \(q=2|\xi'|/(1+|\xi|^2)\le2L_0\) and \(|\nabla q|\le6L_0^2\) off the finitely many zeros. It follows that \(|\nabla(q^2)|\le24L_0^3\). On the regular locus, \(\Delta(q^2)=4|\nabla q|^2-2q^4\) from unit round curvature, so \(|\Delta(q^2)|\le144L_0^4\), also at the branch points by the smooth expression for \(q^2\). The product rule for \(4q^2[(\rho_1-\rho_0)\circ Z]/A\), together with conformal invariance of the scalar Laplacian, gives the displayed \(M\). Bounded weak Laplacians suffice by approximation or the weak product rule on reflected squares.
+
+The same norm directly bounds the density and thus the complete metric. For the positive round kernel above put \(n=2d-2\) and \(K_x(y)=J_d(x\cdot y)/(4\pi)\), using its even symmetrization if desired. Every harmonic multiplier has absolute value at most one by positivity and normalized mass. The addition formula yields
+\[
+ \|\nabla K_x\|_2^2\le
+ \frac{1}{4\pi}\sum_{j=0}^n(2j+1)j(j+1)
+ =\frac{n(n+1)^2(n+2)}{8\pi}.
+\]
+Consequently, with \(\tau=\|\nu_1-\nu_0\|_{\dot H^{-1}(S^2)}\),
+\[
+ \|\rho_1-\rho_0\|_\infty
+ \le\frac{\pi^2H}{2(d+1)^2}
+     +A\sqrt{\frac{n(n+1)^2(n+2)}{8\pi}}\,\tau .
+\]
+Optimizing the integer \(d\) gives order \(\sqrt{AH\tau}\) at small \(\tau\) for fixed positive \(A,H\). A lower bound for the initial \(\rho_0\) converts this to relative error on one fixed initial metric. A certified finite load test requires temporal and spatial enclosures of the observed moments as well as the tail. Twenty sampled moments alone give only the lower part of the negative Sobolev norm.
+
+The area loads can be evaluated without approximating the world by flat triangles. The [Cartesian-jet evaluator](../scripts/r940_price_the_equal_area_t18_harmonic_loads_from_its_actual_cartesian_first_derivatives.py) integrates the true Gram tensor and area density on a common rectangular material grid, merges the coincident polar nodes, and solves both conforming bilinear mixed problems. It fits directly to the weights in the identity above after dividing by the physical area before taking its derivative. It checks the two-coordinate energy excess against the quadrature of the nonnegative squared Cauchy–Riemann defect. For arbitrary admissible trial coordinates the continuum identity follows from \(\int_Q dU\wedge dV=1\) with positive square orientation. Mixed boundary traces force the oriented boundary integral to one even for a folded trial map. An enclosure of the squared defect on the **true** world therefore bounds the energy error without cancellation between two quantities near two. Floating-point quadrature of that defect is an internal check until enclosed.
