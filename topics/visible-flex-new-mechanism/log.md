@@ -409,3 +409,5 @@
 - 2026-12-12 10:14:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[冻结混合整时44次](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#keeping-the-same-mixture-through-degree-44-with-a-separate-polar-angle-and-time-test-on-the-waist) 515时同格676.70→638.17→629.61 ppm，最大焦1.01534→.99427。续整时高阶、加极点守卫，须精确恢复依赖边系数。
 
 - 2026-12-12 10:19:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 [无镜偏极整时盘](results/R940-exact-hermite-contact-on-an-off-axis-positive-patch-using-the-complete-planar-holonomy.md) 正二型复根为正则单弧即任有限重时喷可全接。边界平面转角与双平移消全部仿射项，余紧支双号。需实外环及整时统一控制。 已把.github/workflows/arclength-oval-direct-physical-positions.yml接上冻结靶极点和腰口两组额外时钟。
+
+- 2026-12-12 10:27:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五闭球7.48 ppm](results/R940-five-whole-spheres-at-7-48-ppm-retaining-the-entire-previous-central-metric.md) 保9.6 ppm原中物及整g，4664980叶全过，D₀<2.986228、管≥.298654、腰差>.89645109378，近末双距。续真峰下降、加密及补隙。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 读取带精确标距约束的单球径规资料。

@@ -2,13 +2,13 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：5d6101d9c7a613609f6d24b9536dec34e4e38c6f。
+最近已读公开根与本题 README 的提交：6a3f02e66e9af690e0f1cef82e46ce10f5da9aed。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　整盘真实共同度量
 
-[五闭球9.6 ppm](results/R940-five-entire-thick-spheres-at-9-6-ppm-by-two-levels-of-physical-position-cubics.md) 两层实三次全材2552256叶全过，初径<2.98625、管≥.298654、腰标>.89643599829，末小段双距。续冻结中姿精化、补隙。
+[五闭球7.48 ppm](results/R940-five-whole-spheres-at-7-48-ppm-retaining-the-entire-previous-central-metric.md) 保9.6 ppm原中物及整g，4664980叶全过，D₀<2.986228、管≥.298654、腰差>.89645109378，近末双距。续真峰下降、加密及补隙。
 
 [全张量四姿定价](results/R940-exact-whole-tensor-pricing-by-a-single-quadratic-for-each-four-physical-forms.md) 同g最优谱只查两两序及异号两对的二阶行列式，消去全部方向和参照张量。接五实球和完整新钟。
 
