@@ -1,0 +1,9 @@
+{
+  "order": 64,
+  "levels": [
+    4,
+    5,
+    6
+  ],
+  "direction_net": 30
+}
