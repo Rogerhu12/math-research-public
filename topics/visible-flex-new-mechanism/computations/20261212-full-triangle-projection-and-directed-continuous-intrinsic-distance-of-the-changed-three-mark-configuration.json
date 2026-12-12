@@ -1,0 +1,12 @@
+{
+  "order": 64,
+  "levels": [
+    4,
+    5,
+    6
+  ],
+  "soc_iterations": 72,
+  "relative_spacing": 0.42,
+  "search_level": 5,
+  "reach_lower": "0.7087"
+}
