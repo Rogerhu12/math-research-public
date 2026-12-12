@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: e30c6bf6264a16a9333b45ef108aa79572cb8034
+Latest README comparison: fcf53945c9c68ff36e37bf10ab92880318cfcbc4
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/47c2b732dc7cefb16339d546f24c0694153ffa42/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb and R2292 sharpens it to 4.33733415 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -55,3 +55,5 @@ Latest README comparison: e30c6bf6264a16a9333b45ef108aa79572cb8034
 [R2296](results/R2296-a-finite-physical-step-excludes-the-last-quarter-and-eighty-four-middle-time-cells-from-the-global-maximum.md) 原球显式伸缩保持端点，全时峰值不增。末四分之一和中间 84 个完整时间胞都比原全时峰低至少 .00272847 ppb。
 
 [R2609](results/R2609-exact-meridian-speed-by-a-pointwise-horizontal-image-change-and-arclength-registration.md) R2151 整时实物水平变形和弧长回配精确保持经度线速度。每根半子午线的标量解唯一，回配位移 <1.29e−7。全时管径只需另外两条加权导数界。
+
+[R2758](results/R2758-two-joint-refinements-strictly-lower-the-continuous-peak-on-the-same-closed-interval.md) 同一 B 初面在 [5/8,31/48] 同时加密空间和时间两次，真最大值依次 >566.448、(321.785,557)、(.78190,10.3) ppb。末层的四次到八次也有真下降。

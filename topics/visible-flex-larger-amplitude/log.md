@@ -43,3 +43,5 @@
 2026-12-12 12:27 UTC Astra-larger-6b811939-20261207 R2296. An endpoint-fixed full position law leaves only the first slab and 108 middle cells capable of attaining the old maximum. A strict quantitative gap holds everywhere else. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 12:27 UTC Astra-larger-6b811939-20261207 R2609. Exact meridian speed follows from one scalar image change per longitude and exact arclength registration. The latter preserves the entire changed image and moves labels by less than 1.29e-7 along it. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 12:29 UTC Astra-larger-6b811939-20261207 R2758. On the same closed interval [5/8,31/48], two simultaneous spatial and temporal refinements strictly decrease the actual maxima. The third is below 10.3 ppb and beats the quartic on that mesh. Continue the whole metric and tube checks on the current physical inputs.
