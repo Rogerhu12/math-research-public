@@ -33,6 +33,24 @@ def contact(z,z0,r,cy,q,t,shape,old):
     values=np.array([max(e),max(f),0.,cz])
     world=np.vstack((X,X*sg));tree=cKDTree(world);n=len(X);peak=np.zeros(n);endpoint=np.zeros(n,dtype=int)
     raw=.86;changed=[];near_count=0;maxdiff=0.;maxratio=0.
+    # Discover all close *material* pairs first and evaluate the physical field in
+    # one quadrature batch per order. The spatial search below still tests every
+    # pair with small world distance and does not discard a distant material foot.
+    material_tree=cKDTree(np.vstack((q,q+np.array([0.,1.]),q-np.array([0.,1.]))))
+    adj=material_tree.query_ball_point(q,3.e-5*(1+1e-12))
+    pairs=sorted({(i,int(j)%n) for i,neighbors in enumerate(adj) for j in neighbors if i!=int(j)%n})
+    indexed={}
+    if pairs:
+        pq=np.array(pairs,dtype=int);ends=q[pq[:,1]]-q[pq[:,0]]
+        ends[:,1]=np.where(ends[:,1]>.5,ends[:,1]-1,np.where(ends[:,1]<-.5,ends[:,1]+1,ends[:,1]))
+        for piece in np.array_split(np.arange(len(pq)),max(1,(len(pq)+239)//240)):
+            a=pq[piece,0];b=pq[piece,1];delta=ends[piece]
+            if np.any(q[a,0]==1.) or np.any(q[b,0]==1.):raise ValueError('a near-pole chord requires its Cartesian chart')
+            A,va=integrated(shape,t,q[a],delta,N[a],r,4)
+            B,vb=integrated(shape,t,q[a],delta,N[a],r,8)
+            diff=np.maximum(abs(A-B)/(1+abs(B)),np.linalg.norm(va-vb,axis=1)/(1+np.linalg.norm(vb,axis=1)))
+            if diff.max()>2e-6:raise ArithmeticError(('nested quadrature discrepancy on true material secants',diff.max()))
+            for i,j,v,err in zip(a,b,B,diff):indexed[int(i),int(j)]=(v,err)
     for lo in range(0,n,96):
         rows=np.arange(lo,min(n,lo+96))
         nb=tree.query_ball_point(X[rows],(2*r/.86)*(1+1e-11),return_sorted=True)
@@ -51,13 +69,8 @@ def contact(z,z0,r,cy,q,t,shape,old):
             raise ArithmeticError('unrelated distinct material points coincide')
         if len(close):
             a=ii[close];b=jj[close];delta=dp[close]
-            if np.any(q[a,0]==1.) or np.any(q[b,0]==1.):
-                raise ValueError('a near-pole chord requires the Cartesian pole chart')
-            A,va=integrated(shape,t,q[a],delta,N[a],r,4)
-            B,vb=integrated(shape,t,q[a],delta,N[a],r,8)
-            diff=np.maximum(abs(A-B)/(1+abs(B)),np.linalg.norm(va-vb,axis=1)/(1+np.linalg.norm(vb,axis=1)))
+            rows=[indexed[int(i),int(j)] for i,j in zip(a,b)];B,diff=np.asarray(rows).T
             maxdiff=max(maxdiff,float(diff.max()));near_count+=len(B);maxratio=max(maxratio,float(max(B)))
-            if diff.max()>2e-6:raise ArithmeticError(('nested quadrature discrepancy on the true secant',diff.max()))
             j=int(np.argmax(out[close]))
             changed.append(dict(p=q[a[j]].tolist(),q=q[b[j]].tolist(),material_distance=float(h[close[j]]),
                                 world_distance=float(np.sqrt(d2[close[j]])),direct=float(out[close[j]]),integral=float(B[j])))
