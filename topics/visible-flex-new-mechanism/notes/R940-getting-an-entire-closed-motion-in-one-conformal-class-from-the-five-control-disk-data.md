@@ -340,3 +340,17 @@ The largest sampled error is on the first span, near $s=.5$, $v=.00231147$, $\ph
 | 16–18 | 958.835 | 0.98672743 | arc-7.npz SHA-256 3046155567a2e198cde345ed25450810ac527f651d11272ea785afe54a4f0a0c |
 
 The focal violations at 0–2 and 4–6 occur near $v=.98195714$. At 14–16 the maximum is near $v=.97856$. The sample at 9–11 is the worst metric discrepancy and has moved to about $v=.19528$. The focal problem is reduced but remains. The later 714.36 ppm test changes these underlying physical endpoint maps before solving for the gap motion.
+
+## Keeping the same mixture through degree 44 with a separate polar-angle and time test on the waist
+
+**Numerical evidence.** Use the preceding degree-36 output as input, without changing the reference controls or the .31 metric weight. See [the whole position and adjoint solve](https://github.com/Rogerhu12/math-research-public/blob/2e5a6fdd8f5788a06f1cfba9a7b477738774fb06/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/2e5a6fdd8f5788a06f1cfba9a7b477738774fb06/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48955426573, archive 16611128640 SHA-256 9d89b151d8fb2d49d8b9676397b04bde4c85dfcec220f496fbd5d0dabeaa867c. At every evaluation the gradient receives contributions from a separate fine study of the first meridian span. Its 213 half-interval time nodes and 248 angular subdivisions supplement the main objective. The marked axis gap stays .897072724489. The outer-radius penalty starts at 1.4934, below $5R=1.49386$.
+
+On the same independent 515-time symmetric grid with 224 angular subdivisions and 14 sites on each of the 57 common radial spans, the values are
+
+| time degree | spatial modes per coordinate | metric peak (ppm) | peak focal ratio | initial radial peak |
+|---:|---:|---:|---:|---:|
+| 36 input | 23 | 676.698063 | 1.01533919 | 1.49330128 |
+| 36 | 23 | 638.171619 | .99779663 | 1.49335386 |
+| 44 | 26 | 629.607967 | .99426671 | 1.49335620 |
+
+The two outputs degree-0.npz and degree-1.npz have SHA-256 0939d82cac86694848859cc6d10ca70406528b65c22a58115a997671819b26ea and 945d8073836f83f2315ddea6fb7e9fbf1ed893b7fc45ba9a2dce83ffd79deee2. At degree 44 the peak is at the initial time with $v=.037593$ and $\phi=.18232457$. The remaining largest focal ratio occurs near the pole at $t=.14536779$, $v=.98706615$, $\phi=.49087385$. The extra waist grid gives 562.618 ppm and .984445 focal ratio. The signs pass on both grids for the vertical and cylinder tests. Continued estimates require all intermediate points and reduction of the actual peak at the same target. The sampled results alone give neither an interval certificate nor convergence. For rigorous use, dependent boundary coefficients in the prolonged B-spline fields must be reconstructed from the free ones using the exact knot ratios to enforce the polar and mirror jets.

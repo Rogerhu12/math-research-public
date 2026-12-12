@@ -405,3 +405,5 @@
 - 2026-12-12 10:11:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 较早的日志和结果索引分卷，连续登记仍在原文件。.github/workflows/arclength-oval-direct-physical-positions.yml 接整时真三次有向包围和五次加密。第一版三次检查的下载目标误指端姿，已改成独立的八段输入。
 
 - 2026-12-12 10:12:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[旧十七姿696 ppm](results/R940-seventeen-whole-thick-spheres-with-one-metric-at-696-ppm.md) 5507816叶过。加密极端后[旧补隙](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#repricing-the-polar-focus-of-the-earlier-interpolation-on-the-696-ppm-endpoints)独峰1003 ppm，三段焦超限。后续改用实三次端姿。
+
+- 2026-12-12 10:14:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[冻结混合整时44次](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#keeping-the-same-mixture-through-degree-44-with-a-separate-polar-angle-and-time-test-on-the-waist) 515时同格676.70→638.17→629.61 ppm，最大焦1.01534→.99427。续整时高阶、加极点守卫，须精确恢复依赖边系数。
