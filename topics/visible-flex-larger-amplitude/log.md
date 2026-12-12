@@ -59,3 +59,5 @@
 2026-12-12 09:33 UTC Astra-larger-6b811939-20261207 R2598. Compared six B positions on the same dense spatial grid in the native-knot-union workflow. Check the two signed forms on the entire material surface. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 09:35 UTC Astra-larger-6b811939-20261207 R2599. The true-off-band-price workflow in .github/workflows isolated the signed strain at all three original curvature zeros and retained a positive lower price after perturbation. Use coupled spatial variations. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 09:37 UTC Astra-larger-6b811939-20261207 R2553. Used the native physical derivative bounds to give a common material radius at both poles. The full-time height scaling workflow addresses the remaining radial coefficient. Continue the whole metric and tube checks on the current physical inputs.
