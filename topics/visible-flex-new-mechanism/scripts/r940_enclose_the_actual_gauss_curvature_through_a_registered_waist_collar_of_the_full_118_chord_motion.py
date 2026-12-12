@@ -20,8 +20,8 @@ def jets_on_spans(data,cfg,parts):
     out=[];width=cfg['mesh'][1];h=cfg['h']
     for axis in range(3):
         f=[Poly(d) for d in data[6*axis:6*axis+6]]
-        v=src.grad(f,width);a=[s.derivative()/h for s in f]
-        fields=[f,v,a,src.grad(v,width),[s.derivative()/h for s in v],[s.derivative()/h for s in a]]
+        v=src.grad(f,width);a=[s.derivative()*(1/h) for s in f]
+        fields=[f,v,a,src.grad(v,width),[s.derivative()*(1/h) for s in v],[s.derivative()*(1/h) for s in a]]
         out.append([divide([s(src.unit) for s in series],parts) for series in fields])
     blocks=[]
     for k in range(2**parts):
