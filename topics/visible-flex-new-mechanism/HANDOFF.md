@@ -52,7 +52,7 @@
 
 [双坡 Hu 的三标](results/R940-two-full-width-sectors-of-the-Hu-elbow-bend-with-exactly-the-initial-metric-and-the-transition-has-a-certified-minimum-width.md)迫远侧直面与初圆各自任取刚姿仍有共谱误>.0428。[新不对称闭截](results/R940-an-asymmetric-closed-Hu-section-keeps-its-opposite-longitudinal-face-curved-while-the-protected-face-opens.md)只展开保护面，以唯一连续补角闭合全截，中央全时正宽1 ppm领；外侧39.1015%整纵宽精确，余两宽坡要匹配。
 
-[变螺距开壳的整法管](results/R940-the-positive-side-of-the-Hu-elbow-has-an-exact-variable-pitch-immersion-and-a-single-normal-tube-across-both-parabolic-meridians.md)跨两条抛物纬，覆盖全部螺距 |p|≤.8。[两硬面与双过渡](results/R940-moving-the-two-Hu-rigid-faces-together-resolves-a-cross-face-contact-before-refitting-the-complete-transverse-section.md)的首姿有不可动坏足；新姿五时窗口相交，整横截独网谱 .35258、焦 2.45427、普通 2.24850，现修到近侧坡内的坏足。
+[变螺距开壳的整法管](results/R940-the-positive-side-of-the-Hu-elbow-has-an-exact-variable-pitch-immersion-and-a-single-normal-tube-across-both-parabolic-meridians.md)跨两抛物纬，|p|≤.8。[实际双过渡与两足](results/R940-moving-the-two-Hu-rigid-faces-together-resolves-a-cross-face-contact-before-refitting-the-complete-transverse-section.md)已完成，但 p=.55、偏航−.3 两硬面即使任移也被[材料短测地 30 ppm 门](results/R940-a-short-geodesic-in-the-actual-Hu-elbow-rules-out-the-two-terminal-face-poses-even-at-thirty-ppm.md)排除；正接另一真实姿。
 
 ## D cap　Bour 环面的共同度量
 
