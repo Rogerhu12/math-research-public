@@ -19,10 +19,12 @@ def score_rows(row):
 
 def recover(world,first,middle,axis,affine_report,nonlinear,score):
     ax,_,_=aff.restore(world,first,middle,axis,score)
-    j=json.loads(Path(affine_report).read_text());w=min((x for x in j['independent'] if x['rows'] and x['rows'][-1]['t']==1.),key=score_rows)
+    j=json.loads(Path(nonlinear).read_text());parent_id=j['parent']
+    affine_rows=json.loads(Path(affine_report).read_text())['independent']
+    w=next(x for x in affine_rows if x['focal_cap']==parent_id and x['rows'] and x['rows'][-1]['t']==1.)
     tk=np.array(w['knots']);P=np.array(w['symmetric_metric'])
     def broad(t,q):return ax(t,q)@np.linalg.cholesky(aff.matrix(aff.interpolate(t,tk,P)))
-    j=json.loads(Path(nonlinear).read_text());a=min((x for x in j['independent'] if x['rows'] and x['rows'][-1]['t']==1.),key=score_rows)
+    a=min((x for x in j['independent'] if x['rows'] and x['rows'][-1]['t']==1.),key=score_rows)
     ck=np.array(j['knots']);co=np.asarray(j['controls']);box=j['box']
     def shape(t,q):
         i=np.clip(np.searchsorted(ck,t,side='right')-1,0,len(ck)-2);u=(t-ck[i])/(ck[i+1]-ck[i])
