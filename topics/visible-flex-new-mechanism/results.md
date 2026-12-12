@@ -415,3 +415,5 @@
 - R940 已证明 [整域99个共形靶胞与435段真正下降](results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md#the-actual-frozen-metric-has-null-positive-spectral-levels-at-every-time)，任时任正谱水平集均为零面积且归一管有严格余，薄峰定理给同靶真物理下降，能否达到1 ppm仍待证。独立6维投影物亦已全域优于原物所有恒相似。
 
 - R940 已证明 [物理面上双侧热重标](results/R940-a-two-sided-parabolic-relabeling-of-thick-spheres-with-error-loss-linear-in-heat-time.md) 光滑任意厚球，正向上墙和逆向上墙同受控。真谱只增Cs，C只需两侧曲率，像与厚度不动，标位移O(√s)。续统一寿命、正热时紧性及控累计损。
+
+- R940 已证明局部并计算整坡。[异向直母的整块平近脸](results/R940-a-developable-Hu-near-face-with-varying-rulings-preserves-its-whole-material-metric-and-supplies-both-shoulder-jets.md) 在凸合初肩上各相精确保 \(ds^2+dz^2\)，允许 \(\mathrm{II}_{sz}\) 随腰位变化。原近脸误 .06358，实际整肩17时仍有焦比 1.19286243、足比 1.16311602，缺口落在过渡环。
