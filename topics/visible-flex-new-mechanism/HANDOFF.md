@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：19d057b0032c685de34c3535b20f78bfc4eeceee。
+最近已读公开根与本题 README 的提交：bb5238be08ce293a6a1e20913b8847f097ce65bd。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [十六隙实五次](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#quintic-time-fields-at-the-same-seventeen-whole-spheres) 原十七姿同g，独网三次717.66→五次255.72 ppm，焦1.03009和1.00130两隙失守。续密时和三次全域。
 
-[双谱投影五姿](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#projecting-both-tensor-eigenvalues-with-the-true-two-level-middle-held-fixed) 同g第五层选点6.673→4.766 ppm，最大焦.997345，另靶五次6.242 ppm。续全域、显式焦约束。
+[五姿第六层焦约束](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#focal-derivatives-in-the-projection-at-the-unchanged-middle-of-the-five-spheres) 同g选择网4.766→3.202 ppm，焦.998455。双号主方向导有用。续第七层和全域。
 
 [118真极盘整时控制](results/R940-exact-finite-boundary-observations-on-the-two-actual-isometric-caps-of-the-118-interval-motion.md) 原混合靶上取严格单调极两喷；两极盘同g精确，改任意小内片共同g可同时指定任意有限边点及时刻的小法导。整球914 ppm、管≥.29872、双宏保留。待外环精确及统一步长。
 
