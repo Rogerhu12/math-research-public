@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2491（Weak ramification at the original ordinary place in one cyclic character field and the strict ray class quotient）**。单字符域第 $j$ 层相对次数 $(r-1)r^{j-1}$，给完整惯性阶和严格理想类群商。未除二级类在原处 $\lambda_r=2$ 恰为弱分歧且导子平方，失败时全裂。唯一可能图关系仅来自原有理严格类。[完整证明](results/R2491-weak-ramification-at-the-original-ordinary-place-in-one-cyclic-character-field-and-the-strict-ray-class-quotient.md)。
+
 - **R2490（Prescribing the Hilbert traces on complete ramified ideal subgroups and boxes of split ideal translates）**。在同一极大 CM 域指定劈裂理想幂盒和全分歧理想子群的真一阶导数相位，完整 $AD$ 迹非零。可令 $[\mathrm{Cl}_F[2]:A]$ 一致有界，但剩余商仍至少 $|\mathrm{disc}F|^{1/2-o(1)}$。[完整证明](results/R2490-prescribing-the-hilbert-traces-on-complete-ramified-ideal-subgroups-and-boxes-of-split-ideal-translates.md)。
 
 - **R2489（The unsquared inert Brandt ideal and the exact order of the two-logarithm integer tensor）**。任意偶数个惯性辅助的真整数表除每处一个增广因子后，在逐处范数商生成横截 Pfaffian 与反向乘积的理想。特别 $a=\min_i v_r(q_i+1)$，两惯性对的 $v_r(\operatorname{ord} W_{EE})=(a-t_r-2d)_+$，$d$ 为两点约化行列式赋值。两型、全深、任意对，完全去掉平方损失。[完整证明](results/R2489-the-unsquared-inert-brandt-ideal-and-the-exact-order-of-the-two-logarithm-integer-tensor.md)。
