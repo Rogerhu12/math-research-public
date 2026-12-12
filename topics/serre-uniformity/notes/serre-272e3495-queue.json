@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-nearly-quadratic-compulsory-singular-multiplicity-at-every-small-three-part-level",
+  "summary": "对两种实际配对，若剩余角指数 g≤exp(c log₃p·log₄p) 且去 6p 局部全为三次，则每个充分大惰性 p 上必须有 p^{2−o(1)} 个带主系列标号的复系统在同一模三约化中被实际素因子击中。只需指数 ≤exp(C log₂p·log₃p) 的主系列。这里 log_j 表示迭代对数。此结论对导子素因子没有预设 Frobenius 限制。",
+  "gap": "必须控制同一原始点能否产生如此多的奇异系统。高三幂、非三次局部因子及变化 Cartan 域仍待处理。",
+  "more": "用投影迹和完整的主系列族估计每个素数平均击中多少系统，处理每个 p 包括小剩余次数的特殊层。",
+  "msg": "force nearly quadratic singular multiplicity at every small three-part level"
+ }
+]
