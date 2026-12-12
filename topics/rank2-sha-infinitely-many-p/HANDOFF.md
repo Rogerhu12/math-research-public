@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5f9406d75d5f91542d8fc0fb4ee32bbd189dfb7f
+最近读过的提交：1313d34c33b043a7b4e897d80d9f3a9d3530c0af
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -29,10 +29,10 @@
 
 ## 新增数学结论
 
-### R2215：Many inert primitive divisors of fixed elliptic points at prime-power indices
-
-有固定原非挠点 $P$，对任意 $H,B\ge1$，正密度分裂素数 $p$ 在每个 $1\le j\le B$ 都给至少 $2H+1$ 个互异惰性好素数，使 $3^H P$ 的约化恰为 $p^j$ 阶。以三挠平移的除法多项式和素数等分布证明。形式分支在两 CM 槽均本原，仍缺与单轴原类的耦合。[完整证明](results/R2215-many-inert-primitive-divisors-of-fixed-elliptic-points-at-prime-power-indices.md)。
-
 ### R2217：Exact horizontal truncation of the usual primary groups in one two-generator anticyclotomic field
 
 任意选定大分裂素数及有限精度 $b(p)$，一个至多双生成反圆分扩张的反射域 $B$ 有整个限制核恰为 $\bigoplus_p\Sha[p^{b(p)}]$，逐素数均有限。精度盖过有限约化指数时原通常像规范等于完全可除部。非正规点域也可同时捕获各型指定截断并界核指数。[完整证明](results/R2217-exact-horizontal-truncation-of-the-usual-primary-groups-in-one-two-generator-anticyclotomic-field.md)。
+
+### R2218：Primitive mixed denominator ideals and the exact loss on return to one division slot
+
+将 R2155 的原始点理想扩到所有双阶 $(\pi^m,\bar\pi^b)$ 完全标记。满双除点域的投影类恰为原 $\pi$ 点类延拓，降回单槽为 $p^{b-1}(p-1)$ 倍，对角至多留阶 $p$。三挠平移给不交支撑的同一点类代表，在正密度素数上每份对角支撑都含惰性奇重因子。[完整证明](results/R2218-primitive-mixed-denominator-ideals-and-the-exact-loss-on-return-to-one-division-slot.md)。
