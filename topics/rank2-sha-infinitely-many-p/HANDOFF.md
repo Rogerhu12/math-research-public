@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：affe96251bcbe22fba734372ea0f163fdb58e3f4
+最近读过的提交：60492dfc2c7239ea5368046f6cd2ac8dc30df075
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2666：Exact growth of every finite primary factor in point-stable cyclic fields and simultaneous divisibility over one Northcott field
-
-R2 固定非 CM 秩至少二曲线对所有大 $p$、任意 $n$ 都有无穷多个循环 $p^n$ 域，真点和整个模 $p$ Selmer 不变。第 $i$ 层原整 $\Sha$ 限制嵌为 $p^i$ 倍、范数满射、可除余秩不变，有限约化的初等因子 $p^e$ 精确变 $p^{e+i}$，给出各 $\operatorname{Sel}_{p^m}$ 精确阶。单 $p$ 无限塔整主部为恰 $\dim\Sha(\mathbf Q)[p]$ 条 Prüfer 线。一个全实、各处局部度有限且具 Northcott 性的可解逐层域上所有大 $p$ 的整个通常主部同时可除，原整群不主化，真点不增。[完整证明](results/R2666-exact-growth-of-every-finite-primary-factor-in-point-stable-cyclic-fields-and-simultaneous-divisibility-over-one-northcott-field.md)。
-
 ### R2667：Two nonnegative integral mixed spectra and their unequal orders at the actual ordinary center
 
 由混合积的整下降得 $r=\sqrt{q_Aq_B}$ 正有理，真谱 $Y_\pm=X_\eta+X_{\eta^{-1}}\pm2r P_A(\eta) P_B(\eta)$ 全部为实圆分非负整数。$D_i^\pm\in p^{i-1}\mathbf Z_{\ge0}$，总和 $4D_i$。两支恰一保持原中心阶和首项赋值，另一支恒零或提高两倍奇数阶。[完整证明](results/R2667-two-nonnegative-integral-mixed-spectra-and-their-unequal-orders-at-the-actual-ordinary-center.md)。
+
+### R2668：The original Selmer dimension as the codimension of two disjoint genuine Heegner reductions at one new prime
+
+新 $B[p^h]$ 全裂、旧环类全裂、三次标记非平凡的正密度 $q$，共轭纤维各同构于完整旧点格模 $p^h$。定向原点真约化分别落在单侧，给旧 $\Theta$ 理想的两份，交换源给全空间。每个充分大 $p$ 可令其真实剩余余维恰为原通常 Selmer 维数。[完整证明](results/R2668-the-original-selmer-dimension-as-the-codimension-of-two-disjoint-genuine-heegner-reductions-at-one-new-prime.md)。
