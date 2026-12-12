@@ -14,7 +14,7 @@ jobs:
       fail-fast: false
       max-parallel: 2
       matrix:
-        part: [0,1,2,3,4,5,6,7]
+        part: [0,1,2,3]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -38,6 +38,14 @@ jobs:
           run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: connected-island-*
+          merge-multiple: true
+          run-id: 48939019362
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/fit
       - name: Solve the full material polar disk and its actual joined shoulder
         run: |
           set -euo pipefail
@@ -216,11 +224,11 @@ jobs:
           if __name__=='__main__':run(int(sys.argv[1]))
           TOPOLOGY
           export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
-      - name: Build the exact rational native polar coefficients and count all angular Gaussian roots
+      - name: Prepare the original 320-bit material expansion
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
-          cat > qcap.py <<'QCAP'
+          cat > cap_read.py <<'CAPPHYSICAL'
           """Directed finite-scale two-wave tests in the actual negative-curvature cap islands of R2151."""
           from pathlib import Path
           from math import comb,factorial
@@ -228,7 +236,7 @@ jobs:
           from functools import lru_cache
           import json,hashlib,sys
           import numpy as np
-          from flint import fmpq as arb,fmpq_mat as arb_mat,acb,ctx
+          from flint import arb,arb_mat,acb,ctx
           import fixed_local as S
           import three as T
           ctx.prec=320
@@ -273,7 +281,7 @@ jobs:
               A=S.V0[sl,:,j:j+2].reshape(26,-1);D=W*arb_mat([[ex(z) for z in row] for row in A]);D=np.array([D[0,i] for i in range(D.ncols())],dtype=object).reshape(2,3,26,3)
               coeff={}
               for h,m in raw:
-                  z=raw[h,m];scaled=[sum((c*comb(p,k)*(rr/R)**(p-k) for p,c in enumerate(z) if p>=k),arb(0))/R**k for k in range(min(4,len(z)))]
+                  z=raw[h,m];scaled=[sum((c*comb(p,k)*(rr/R)**(p-k) for p,c in enumerate(z) if p>=k),arb(0))/R**k for k in range(len(z))]
                   if m<26:
                       a0,ad,add=D[0,:,m,h];z0,zd,zdd=D[1,:,m,h];y=span*ad;e=span**2*add/2
                       i=z0-a0-y-e;k=span*zd-y-2*e;l=span**2*zdd/2-e
@@ -281,7 +289,7 @@ jobs:
                       while len(scaled)<6:scaled.append(arb(0))
                       for k in range(6):scaled[k]+=sum((c*comb(p,k)*s**(p-k) for p,c in enumerate(poly) if p>=k),arb(0))/span**k
                   coeff[h,m]=scaled
-              return coeff,float(min(rr-a,b-rr))
+              return coeff,min(low(rr-a),low(b-rr))
           def horner(poly,t):
               z=arb(0)
               for a in reversed(poly):z=z*t+a
@@ -297,122 +305,407 @@ jobs:
               return out
           def setup_body(ts):
               L,curve,_,_=T.geometry();return model(ts,L),L,curve
-          QCAP
-          cat > circles.py <<'CIRCLES'
-          """Exact rational angular Gaussian polynomial and complete real-root isolation on actual R2151 polar circles."""
-          import sys,json,hashlib
+          CAPPHYSICAL
+      - name: Fit the complement of a fixed negative island and its entire cap and shoulder
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          cat > connected.py <<'CONNECTED'
+          """An exactly reference-isometric whole saddle island with six pose variables, attached to physical cap and shoulder splines."""
           from pathlib import Path
-          from math import comb,factorial,gcd,lcm
-          from fractions import Fraction
+          import json,sys,hashlib
           import numpy as np
-          from flint import fmpq as Q,fmpq_poly as P,arb,ctx
-          import qcap as A
+          from scipy.spatial.transform import Rotation
+          from scipy.optimize import least_squares
           import material as M
-          ctx.prec=320
-          u=P([0,1]);one=P([1]);w=one-u*u
-          def scalar(x):return arb(int(x.p))/int(x.q)
-          def xyz(a,b):return [a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]]
-          def dot(a,b):return sum((v*w for v,w in zip(a,b)),0)
-          def det(a,b,c):return dot(xyz(a,b),c)
-          def quotient(p,q):
-              a,b=divmod(p,q);assert not b;return a
-          def angular(m,h):
-              k=m//2
-              T=[one,u];U=[one,2*u]
-              for n in range(2,k+1):T.append(2*u*T[-1]-T[-2]);U.append(2*u*U[-1]-U[-2])
-              if h==2:assert m%2==0;return T[k]
-              assert m%2==1
-              if k==0:return one
-              return T[k]-(one-u)*U[k-1] if h==0 else T[k]+(one+u)*U[k-1]
-          def op(a):
-              return [2*w*p.derivative()+s*p for p,s in zip(a,(one-u,-one-u,P([])))]
-          def data(co):
-              p=[[P([]) for h in range(3)] for i in range(4)]
-              for (h,m),v in co.items():
-                  base=angular(m,h)
-                  for i in range(min(4,len(v))):p[i][h]+=base*(v[i]*factorial(i))
-              a=p[1];b=op(p[0]);aa=p[2];ab=op(a);bb=op(b);aaa=p[3];aab=op(aa);abb=op(ab)
-              l=det(a,b,aa);m=det(a,b,ab);n=det(a,b,bb)
-              lr=det(a,ab,aa)+det(a,b,aaa)
-              mr=det(aa,b,ab)+det(a,b,aab)
-              nr=det(aa,b,bb)+det(a,ab,bb)+det(a,b,abb)
-              L=-l/2;M0=quotient(m,2*w);N=quotient(-n,2*w);Lr=-lr/2;Mr=quotient(mr,2*w);Nr=quotient(-nr,2*w)
-              D=L*N-w*M0*M0;Dr=Lr*N+L*Nr-2*w*M0*Mr;Du=D.derivative()
-              return [L,M0,N,D,Dr,Du,M0*Dr+2*L*Du,N*Dr+2*w*M0*Du]
-          def direct(co):
-              # A distinct computation directly in native (r,q), exactly at cos(q)=4/5, sin(q)=3/5.
-              c,s=Q(4,5),Q(3,5);cs=[Q(1)];sn=[Q(0)]
-              for k in range(max(m for h,m in co)):
-                  a,b=cs[-1],sn[-1];cs.append(c*a-s*b);sn.append(c*b+s*a)
-              def J(i,j):
-                  vs=[Q(0)]*3
-                  for (h,m),p in co.items():
-                      if i>=len(p):continue
-                      trig=(sn[m],cs[m],-sn[m],-cs[m]) if h==1 else (cs[m],-sn[m],-cs[m],sn[m])
-                      vs[h]+=p[i]*factorial(i)*m**j*trig[j%4]
-                  return vs
-              a,b=J(1,0),J(0,1);h=[J(2,0),J(1,1),J(0,2)];l,m,n=[det(a,b,z) for z in h]
-              ds=[]
-              for i,j in ((1,0),(0,1)):
-                  ai,bi=J(1+i,j),J(i,1+j)
-                  e=[det(ai,b,z)+det(a,bi,z)+det(a,b,J(k+i,v+j)) for z,(k,v) in zip(h,((2,0),(1,1),(0,2)))]
-                  ds.append(e[0]*n+l*e[2]-2*m*e[1])
-              dr,dq=ds;s2=2*c*s
-              return [l,m/s2,n,l*n-m*m,dr,-dq/(2*s2),(m*dr-l*dq)/s2,n*dr-m*dq]
-          def bern(p):
-              # Power expansion at -1+2t. All coefficients are cleared to integers with a common positive factor.
-              n=p.degree();a=[p[i] for i in range(n+1)];d=lcm(*(int(z.q) for z in a));a=[int(z.p)*(d//int(z.q)) for z in a]
-              v=[2**j*sum(z*comb(k,j)*(-1)**(k-j) for k,z in enumerate(a) if k>=j) for j in range(n+1)]
-              nf=factorial(n);b=[sum(v[j]*comb(k,j)*(nf//comb(n,j)) for j in range(k+1)) for k in range(n+1)]
-              g=gcd(*b);return [x//g for x in b]
-          def split(v):
-              n=len(v)-1;a=[v[0]<<n];b=[v[-1]<<n];w=v
-              for j in range(1,n+1):
-                  w=[s+t for s,t in zip(w,w[1:])];a.append(w[0]<<(n-j));b.append(w[-1]<<(n-j))
-              b.reverse();da=gcd(*a);db=gcd(*b)
-              return [s//da for s in a],[s//db for s in b]
-          def polyball(p,a,b):
-              m=(a+b)/2;rad=(b-a)/2;z=scalar(m)+arb(0,scalar(rad));s=arb(0)
-              for i in range(p.degree(),-1,-1):s=s*z+scalar(p[i])
-              return [float(np.nextafter(float(s.lower()),-np.inf)),float(np.nextafter(float(s.upper()),np.inf))]
-          def solve(p):
-              if not p:return None,[],[]
-              g=p.gcd(p.derivative());sf=quotient(p,g);ba=bern(sf);sol=[];open_=[]
-              if ba[0]==0:sol.append((Q(-1),Q(-1)))
-              if ba[-1]==0:sol.append((Q(1),Q(1)))
-              def go(a,b,v,depth):
-                  vv=[k>0 for k in v if k];var=sum(x!=y for x,y in zip(vv,vv[1:]))
-                  if not var:return
-                  if var==1 and depth>=42:sol.append((a,b));return
-                  if depth>74:open_.append((a,b,var));return
-                  l,r=split(v);c=(a+b)/2
-                  if not l[-1]:sol.append((c,c))
-                  go(a,c,l,depth+1);go(c,b,r,depth+1)
-              go(Q(-1),Q(1),ba,0)
-              return g.degree(),sorted(sol,key=lambda z:float(z[0])),open_
-          def main(part):
-              t=(0.,5/256,.703125,1.)[part//2];side=part%2
-              R=M.R;raw,L,_=A.setup_body([t]);out=[]
-              # Exact binary64 marked radii, all positive native interior knots and 47 fixed-radius cross sections.
-              radii=sorted(set(list(map(float,M.S.yk[1:-1]))+[float(R*z/64) for z in range(16,63)]+[1.0521079556982809,.5039288599923764,1.0521267567132493,.5039228341283863]))
-              for ii in range(side,len(radii),2):
-                  r=radii[ii];co,_=A.node_data(t,r,raw[0]);p=data(co);truth=direct(co);assert [v(Q(7,25)) for v in p]==truth
-                  cd,roots,pending=solve(p[3]);one=[]
-                  for a,b in roots:
-                      one.append(dict(interval=[str(a),str(b)],Dr=polyball(p[4],a,b),Du=polyball(p[5],a,b),
-                                 H1=polyball(p[6],a,b),H2=polyball(p[7],a,b)))
-                  row=dict(r=r,over_R=r/R,knot=bool(np.any(M.S.yk==r)),degree=p[3].degree(),gcd_degree=cd,
-                           root_count=len(one),roots=one,pending=[[str(a),str(b),v] for a,b,v in pending],at_axis=[int(p[3](Q(1))>0)-int(p[3](Q(1))<0),int(p[3](Q(-1))>0)-int(p[3](Q(-1))<0)])
-                  out.append(row)
-                  if ii%8 in (0,1):print('RATIONAL_CIRCLE',part,t,ii,r/R,p[3].degree(),cd,len(one),row['at_axis'],flush=True)
-              pth=Path('rational-cap-circles-%d.json'%part);pth.write_text(json.dumps(dict(t=t,part=part,rows=out),allow_nan=False))
-              print('RATIONAL_CIRCLES_END',part,t,len(out),{k:sum(z['root_count']==k for z in out) for k in sorted(set(z['root_count'] for z in out))},
-                    sum(len(z['pending']) for z in out),hashlib.sha256(pth.read_bytes()).hexdigest(),flush=True)
-          if __name__=='__main__':main(int(sys.argv[1]))
-          CIRCLES
+          R,X=M.R,M.X
+          BOXES=(((.37,.92,.166,.334),(.295,.978,.105,.395)),((.34,.94,.15,.35),(.245,.991,.075,.425)))
+          def profile(x,o,l,h,p):
+              a,u,v=M.flat((x-o)/(l-o));b,w,y=M.flat((p-x)/(p-h))
+              u=u/(l-o);v=v/(l-o)**2;w=-w/(p-h);y=y/(p-h)**2
+              return a*b,u*b+a*w,v*b+2*u*w+a*y
+          def weights(r,q,side,box):
+              c,s=BOXES[box];v,vr,vrr=profile(r/R,s[0],c[0],c[1],s[1]);w,wq,wqq=profile(q/np.pi,s[2],c[2],c[3],s[3])
+              rr=np.where(r>0.,r,1.);cap=side==1
+              return [cap*p for p in (v*w,vr*w/R,v*wq/(np.pi*rr),vrr*w/R**2,vr*wq/(R*np.pi*rr)-v*wq/(np.pi*rr**2),v*wqq/(np.pi*rr)**2+vr*w/(R*rr))]
+          def product(a,b):
+              z=[a[0]*b[0],a[1]*b[0]+a[0]*b[1],a[2]*b[0]+a[0]*b[2]]
+              if len(b)==6:z.extend((a[3]*b[0]+2*a[1]*b[1]+a[0]*b[3],a[4]*b[0]+a[1]*b[2]+a[2]*b[1]+a[0]*b[4],a[5]*b[0]+2*a[2]*b[2]+a[0]*b[5]))
+              return z
+          def quaternion(a):
+              x,y,z,w=np.asarray(a);s=x*x+y*y+z*z+w*w
+              return np.array([[1-2*(y*y+z*z)/s,2*(x*y-z*w)/s,2*(x*z+y*w)/s],
+                               [2*(x*y+z*w)/s,1-2*(x*x+z*z)/s,2*(y*z-x*w)/s],
+                               [2*(x*z-y*w)/s,2*(y*z+x*w)/s,1-2*(x*x+y*y)/s]])
+          def guess(D,box):
+              w=weights(D['r'],D['q'],D['side'],box)[0]
+              u=D['G'][:,0];v=D['F'][:,0];w=w*(.06+1.-w)+.09*(w==1.)
+              w=w/w.sum();c=w@u;d=w@v;A,S,B=np.linalg.svd((u-c).T@(w[:,None]*(v-d)));A[:,-1]*=np.linalg.det(A@B)
+              Q=A@B;qt=Rotation.from_matrix(Q).as_quat();return qt,d-c@quaternion(qt),c
+          def pose(orig,delta):
+              q,b,c=orig;P=quaternion(q)@Rotation.from_rotvec(delta[:3]).as_matrix()
+              qq=Rotation.from_matrix(P).as_quat();b=b+c@quaternion(q)-c@quaternion(qq)+delta[3:]
+              return qq,b,c
+          def blend(D,Q,box):
+              q,b,c=Q;W=weights(D['r'],D['q'],D['side'],box);C=D['G']@quaternion(q);C[:,0]+=b;d=(C-D['F']).swapaxes(0,1)
+              mov=np.stack(product([w[:,None] for w in W],d),axis=1);ret=D.copy();ret['F']=D['F']+mov
+              full=W[0]==1.;ret['F'][full]=C[full]
+              return ret
+          def gate_sp(box):
+              original=M.spjets
+              def sp(r,q,side,n,mode,block,second):
+                  ids,sg,z=original(r,q,side,n,mode,block,second);v=weights(r,q,side,box)
+                  a=[1.-v[0]]+[-t for t in v[1:]]
+                  return ids,sg,product([t[:,None] for t in a],z)
+              M.spjets=sp
+          def metric(D,h,Q,box):
+              fit=blend(D,Q,box);F=M.basejet(fit,h,False);e=M.spec(M.true_res(D,F)[0])*1e9;k=M.derivative(F)[1]
+              W=weights(D['r'],D['q'],D['side'],box)[0];cap=D['side']==1
+              def one(mask):
+                  if not mask.any():return None
+                  i=int(np.argmax(np.where(mask,e,-np.inf)))
+                  return [float(e[i]),float(np.max(abs(k[mask]))),float(D['r'][i]),float(D['q'][i]),float(np.max(np.linalg.norm(F[mask,0]-D['F'][mask,0],axis=1)))]
+              return dict(core=one(W==1.),join=one((W>0)&(W<1)),outer_cap=one(cap&(W==0)),shoulder=one(~cap),whole=one(np.ones(len(W),bool)),
+                          seams=M.check(fit,h,1)['seam_max'])
+          def shortlist(D,box,Q,prior):
+              W=weights(D['r'],D['q'],D['side'],box)[0];ids=np.flatnonzero((W>0.)&(W<1.))
+              ids=ids[np.linspace(0,len(ids)-1,min(2100,len(ids))).astype(int)]
+              d={k:(v[ids] if isinstance(v,np.ndarray) and v.shape[0]==len(W) else v) for k,v in D.items()}
+              H=M.basejet(blend(D,Q,box),prior,False)-blend(D,Q,box)['F'];H=H[ids]
+              def resid(x):
+                  F=blend(d,pose(Q,x),box)['F']+H;e=M.true_res(d,F)[0]
+                  return np.stack((e[:,0,0],np.sqrt(2.)*e[:,0,1],e[:,1,1]),axis=1)
+              v=np.zeros(6);choices=[Q]
+              for j in range(3):
+                  rr=resid(v);z=np.linalg.norm(rr,axis=1);m=max(np.quantile(z,.82),1.e-12)
+                  scale=(1+np.minimum(60.,(z/m)**(j+1)))**.5
+                  ans=least_squares(lambda x:(resid(x)*scale[:,None]).ravel(),v,max_nfev=32,gtol=1.e-14,ftol=1.e-13,xtol=1.e-13)
+                  v=ans.x;choices.extend(pose(Q,a*v) for a in (.25,.5,1.))
+              return choices
+          def priority(stats):
+              # Preserve the curvature gate if already reached. When infeasible prioritize its violation.
+              e,k=stats['whole'][:2];return (max(k-3.02295,0.),e)
+          def run(part):
+              t=(5/256,.31640625,.443359375,.703125)[part%4];box=part//4;M.WIDTH=.62;gate_sp(box);history=[];rows=[]
+              train=M.space(.371,t,(84,193,159));check=M.space(.677,t,(111,209,191));Q=guess(train,box)
+              def assess(P):return metric(check,history,P,box)
+              picks=shortlist(train,box,Q,history);Q=min(picks,key=lambda v:priority(assess(v)))
+              orig=assess(Q);print('RIGID_ISLAND_START',part,t,box,Q[0],Q[1],json.dumps(orig),flush=True)
+              bank={};mode=1
+              for j,n in enumerate((7,12,18,26,34)):
+                  D=M.space((.5,.415,.552,.476,.529)[j],t,(max(34,3*n),max(57,3*n),max(51,3*n)))
+                  z=M.fit(blend(D,Q,box),history,n,mode,j);opts=[]
+                  for f in (1.,.65,.35,.15,.06,.025,.01,0.):
+                      h=history+[(n,mode,f*z)];m=metric(check,h,Q,box);opts.append((priority(m),f,m))
+                  _,f,h=min(opts,key=lambda v:v[0]);history.append((n,mode,f*z));bank['coef%d'%n]=f*z
+                  if j in (1,3):
+                      picks=shortlist(train,box,Q,history);Q=min(picks,key=lambda v:priority(assess(v)));h=assess(Q)
+                  rows.append(dict(n=n,scale=f,measure=h));print('RIGID_ISLAND_FIT',part,n,f,json.dumps(h),flush=True)
+              held=M.space(.843,t,(183,263,247));last=metric(held,history,Q,box)
+              p=Path('rigid-negative-island-%d.json'%part);v=Path('rigid-negative-island-%d.npz'%part)
+              np.savez_compressed(v,quaternion=Q[0],translation=Q[1],time=t,box=box,width=M.WIDTH,**bank)
+              p.write_text(json.dumps(dict(time=t,box=box,core_outer=BOXES[box],start=orig,rows=rows,independent=last,sha=hashlib.sha256(v.read_bytes()).hexdigest()),allow_nan=False))
+              print('RIGID_ISLAND_END',part,t,box,json.dumps(last),hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(sys.argv[1]))
+          CONNECTED
           export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 PYTHONFAULTHANDLER=1
-          python -u circles.py ${{ matrix.part }}
+      - name: Match one exact metric component all around an actual cap island
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          cat > meridian.py <<'MERIDIAN'
+          """An actual closed polar collar with one exactly matched metric component and exact inner and outer two-jets."""
+          from pathlib import Path
+          from math import factorial
+          import sys,hashlib,json
+          import numpy as np
+          from scipy.integrate import cumulative_simpson
+          from scipy.interpolate import CubicSpline
+          from scipy.optimize import brentq
+          from scipy.spatial.transform import Rotation
+          import material as M
+          import connected as C
+          import cap_read as A
+          dot=lambda u,v:np.sum(u*v,axis=-1)
+          def norm(a):return np.linalg.norm(a,axis=-1)
+          def scale(x,u):return x[...,None]*u
+          def integ(x,y):
+              return cumulative_simpson(y,x=x,axis=1,initial=0.)
+          def spectral(v,k):
+              m=np.fft.fftfreq(len(v),1./len(v));ft=np.fft.fft(v,axis=0)
+              ft[abs(m)>min(18,len(m)//2-1)]=0.
+              return np.fft.ifft(ft*((1j*m)**k).reshape((-1,)+(1,)*(v.ndim-1)),axis=0).real
+          class Polar:
+              def __init__(self,t,raw):
+                  self.t=t;self.raw=raw;self.bank={}
+              def table(self,j):
+                  if j in self.bank:return self.bank[j]
+                  r=float(.5*(M.S.yk[j]+M.S.yk[j+1]));c,_=A.node_data(self.t,r,self.raw)
+                  mmax=max(m for h,m in c)+1;dmax=max(map(len,c.values()));P=np.zeros((dmax,mmax,3))
+                  for (h,m),z in c.items():P[:len(z),m,h]=[float(a.mid()) for a in z]
+                  tables=[]
+                  for d in range(3):
+                      a=np.array([P[k]*(factorial(k)//factorial(k-d)) for k in range(d,len(P))]);tables.append(a)
+                  self.bank[j]=(r,tables)
+                  return r,tables
+              def jet(self,r,q):
+                  shape=r.shape;ra=r.ravel();qa=q.ravel();J=np.searchsorted(M.S.yk,ra,side='right')-1
+                  out=np.empty((len(ra),6,3));terms=((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))
+                  for j in np.unique(J):
+                      if not 0<=j<len(M.S.yk)-1:raise ValueError(('radial domain',j))
+                      ix=np.flatnonzero(J==j);mid,tb=self.table(j);dr=(ra[ix]-mid)[:,None,None]
+                      modes=np.arange(tb[0].shape[1]);co=np.cos(qa[ix,None]*modes);si=np.sin(qa[ix,None]*modes)
+                      f=[np.stack((co,si,co),axis=2),np.stack((-si,co,-si),axis=2)*modes[None,:,None],-np.stack((co,si,co),axis=2)*modes[None,:,None]**2]
+                      vals=[]
+                      for a in tb:
+                          p=np.zeros_like(f[0])
+                          for z in a[::-1]:p=p*dr+z
+                          vals.append(p)
+                      for k,(d,g) in enumerate(terms):out[ix,k]=np.sum(vals[d]*f[g],axis=1)
+                  return out.reshape(shape+(6,3))
+          def shape(s,th,case):
+              # These regular superellipses contain the earlier fixed island core rectangles strictly.
+              p,a,b,A0,B0=(6,.305,.1213,.347,.170) if case==0 else (12,.320,.124,.349,.178)
+              c=np.cos(th);v=np.sin(th);h=c**p+v**p
+              h1=p*(-v*c**(p-1)+c*v**(p-1))
+              h2=p*((p-1)*(v*v*c**(p-2)+c*c*v**(p-2))-c**p-v**p)
+              k=h**(-1/p);l=-h1/(p*h);dl=-(h2/h-(h1/h)**2)/p
+              rr=[];qq=[]
+              for z,dz,x0,x1,o,m,out in ((c,-v,a,A0,.64,M.R,rr),(v,c,b,B0,.25,np.pi,qq)):
+                  z0=k*z;z1=k*(dz+l*z);z2=k*((l*l+dl-1)*z+2*l*dz)
+                  z0,z1,z2=[z+s*0. for z in (z0,z1,z2)];u=x0+s*(x1-x0)
+                  out.extend([m*(o+u*z0),m*(x1-x0)*z0,m*u*z1,s*0.,m*(x1-x0)*z1,m*u*z2])
+              return rr,qq
+          def chain(P,r,q):
+              a,b,c,d,e,f=[P[...,i,:] for i in range(6)]
+              def first(i):return scale(r[i],b)+scale(q[i],c)
+              res=[a,first(1),first(2)]
+              for i,j,u in ((1,1,3),(1,2,4),(2,2,5)):
+                  res.append(first(u)+scale(r[i]*r[j],d)+scale(r[i]*q[j]+r[j]*q[i],e)+scale(q[i]*q[j],f))
+              return res
+          def spline(r,q,h):
+              D=dict(r=r.ravel(),q=q.ravel(),side=np.ones(r.size,int),F=np.zeros((r.size,6,3)))
+              z=M.basejet(D,h,False).reshape(r.shape+(6,3))
+              out=z.copy();out[...,2,:]=scale(r,z[...,2,:]);out[...,4,:]=scale(r,z[...,4,:])+z[...,2,:]
+              out[...,5,:]=scale(r*r,z[...,5,:])-scale(r,z[...,1,:])
+              return out
+          def body(B,s,th,case,pose,h):
+              r,q=shape(s,th,case);ref=chain(B[0].jet(r[0],q[0]),r,q)
+              base=B[1].jet(r[0],q[0]);base+=spline(r[0],q[0],h) if h else 0.
+              ext=chain(base,r,q);rot,trans=pose
+              rigid=[p@rot for p in ref];rigid[0]+=trans
+              dif=[a-b for a,b in zip(rigid,ext)]
+              f,fs,fss=M.flat(s);w=1.-f;ws=-fs;wss=-fss
+              Y=[a+scale(w,b) for a,b in zip(ext,dif)]
+              Y[1]+=scale(ws,dif[0]);Y[3]+=2*scale(ws,dif[1])+scale(wss,dif[0]);Y[4]+=scale(ws,dif[2])
+              return ref,Y
+          def bumps(s):
+              v=(s-.025)/.95;u=np.clip(v,0.,1.);d=(v>0)&(v<1);w=256.*u**4*(1-u)**4
+              dw=1024.*u**3*(1-u)**3*(1-2*u)*d/.95;dd=(3072*u**2*(1-u)**2*(1-2*u)**2-2048*u**3*(1-u)**3)*d/.95**2
+              P=(1.+0*u,2*u-1.,6*u**2-6*u+1.);P1=(0*u,2+0*u,12*u-6.);P2=(0*u,0*u,12+0*u)
+              return [np.stack([w*v for v in P],axis=-1),np.stack([dw*v+w*f/.95 for v,f in zip(P,P1)],axis=-1),
+                      np.stack([dd*v+2*dw*f/.95+w*g/.95**2 for v,f,g in zip(P,P1,P2)],axis=-1)]
+          def cost(U,V):
+              a=dot(U,V);return a/norm(U)
+          def G(U,V):return np.stack([dot(U,U),dot(U,V),dot(U,V),dot(V,V)],axis=-1).reshape(U.shape[:-1]+(2,2))
+          def metric(R,U,V):
+              gg=G(R[1],R[2]);W=np.linalg.inv(np.linalg.cholesky(gg));E=W@(G(U,V)-gg)@W.swapaxes(-1,-2)
+              return np.max(abs(np.linalg.eigvalsh(E)),axis=-1)*1.e9
+          raw_body=body
+          state={}
+          def fix(case,th,s0,B,pose,h):
+              n=len(th);th=th[:,None];s=np.broadcast_to(s0[None,:],(n,len(s0)))
+              R,Y=body(B,s,th,case,pose,h);ls=norm(Y[1]);lr=norm(R[1]);T=Y[1]/ls[...,None]
+              _,original=raw_body(B,s,th,case,pose,h);old_s=norm(original[1]);Tbase=original[1]/old_s[...,None]
+              w,dw,dd=bumps(s);mom=integ(s0,dw[...,None]*Tbase[:,:,None,:])[:,-1]
+              mid=spectral(mom,0);der=spectral(mom,1)
+              # Each sampled Fourier coefficient defines a smooth periodic field generating an actual material correction.
+              def vec(z,k):return np.einsum('ask,akv->asv',z,k)
+              V=vec(w,mid);Vs=vec(dw,mid);Vq=vec(w,der);Vqs=vec(dw,der)
+              eta=M.flat((s-.025)/.125)[0]*M.flat((.975-s)/.125)[0]
+              err=eta*dot(R[1]-Y[1],R[1]+Y[1])/(lr+ls)+(1-eta)*dot(original[1]-Y[1],original[1]+Y[1])/(old_s+ls)
+              target=ls+err;E=integ(s0,err)[:,-1];D=integ(s0,dot(T,Vs))[:,-1]
+              if not np.all(D>0):raise ValueError(('unpaid rays',float(D.min())))
+              a=E/D
+              for _ in range(6):
+                  u=Y[1]+scale(a[:,None],Vs);l=norm(u)
+                  dl=dot(scale(a[:,None],Vs),u+Y[1])/(l+ls)
+                  a+=(E-integ(s0,dl)[:,-1])/integ(s0,cost(u,Vs))[:,-1]
+              u=Y[1]+scale(a[:,None],Vs);l=norm(u);dlen=dot(scale(a[:,None],Vs),u+Y[1])/(l+ls)
+              # All length residuals are differences before integration.
+              resid=integ(s0,err-dlen)
+              dorig=cost(Y[1],Y[4]);dref=cost(R[1],R[4]);dh=cost(original[1],original[4]);dtarget=dh+eta*(dref-dh)
+              pq=Y[4]+scale(a[:,None],Vqs);dz0=cost(u,pq);La=integ(s0,cost(u,Vs))[:,-1]
+              aq=integ(s0,dtarget-dz0)[:,-1]/La;dq=dz0+scale(aq[:,None],cost(u,Vs)[...,None])[...,0]
+              dqres=integ(s0,dtarget-dq)
+              phi=s.copy();phiq=0*s;integral_err=[]
+              for i in range(n):
+                  S=CubicSpline(s0,l[i]).antiderivative();U=CubicSpline(s0,dq[i]).antiderivative()
+                  for _ in range(4):
+                      z=phi[i];phi[i]-=(S(z)-S(s0)-resid[i])/S(z,1)
+                  integral_err.append(float(np.max(abs(S(phi[i])-S(s0)-resid[i]))))
+                  phiq[i]=(dqres[i]-(U(phi[i])-U(s0)))/S(phi[i],1)
+              # Normalized cumulative quadrature cancels its signed roundoff at both endpoints.
+              phi[:,0]=0.;phi[:,-1]=1.;phiq[:,0]=0.;phiq[:,-1]=0.
+              rr,z=body(B,phi,th,case,pose,h);w1,dw1,_=bumps(phi)
+              zz=z[0]+scale(a[:,None],vec(w1,mid));zu=z[1]+scale(a[:,None],vec(dw1,mid))
+              zq=z[2]+scale(a[:,None],vec(w1,der))+scale(aq[:,None],vec(w1,mid))
+              outu=scale(target/norm(zu),zu);outq=zq+scale(phiq,zu)
+              whole=metric(R,outu,outq);old=metric(R,Y[1],Y[2]);mask=eta>.999999999999
+              # Independent native comparison: numerical differentiation of the actual displacement against the original C2 parametrization.
+              diff=zz-Y[0];du=CubicSpline(s0,diff,axis=1)(s0,1);qgrid=th[:,0]
+              dt=CubicSpline(np.r_[qgrid,qgrid[0]+2*np.pi],np.concatenate((diff,diff[:1])),axis=0,bc_type='periodic')(qgrid,1)
+              du2=CubicSpline(s0,diff,axis=1)(s0,2);t0=CubicSpline(np.r_[qgrid,qgrid[0]+2*np.pi],np.concatenate((diff,diff[:1])),axis=0,bc_type='periodic')
+              dt2=t0(qgrid,2);dut=CubicSpline(s0,dt,axis=1)(s0,1)
+              W=np.linalg.inv(np.linalg.cholesky(G(outu,outq)));jac=np.cross(outu,outq);jac/=norm(jac)[...,None]
+              II=np.stack([dot(jac,Y[z]+h) for z,h in ((3,du2),(4,dut),(4,dut),(5,dt2))],axis=-1).reshape(W.shape)
+              kappa=float(np.max(abs(np.linalg.eigvalsh(W@II@W.swapaxes(-1,-2)))))
+              A0=np.max(abs(a));de=2*A0+1.e-14;mp=ls.min(axis=1);Mv=norm(Vs).max(axis=1);Br=integ(s0,dot(Vs,Vs))[:,-1]/(mp-de*Mv)
+              state.clear();state.update(R=R,Y=Y,T=u/norm(u)[...,None],Vs=Vs,Zu=zu,Z=zz,out=[outu,outq],phi=phi,La=La,Vphi=vec(w1,mid),s=s,th=th)
+              return dict(paid_a=A0,angle_derivative=float(abs(aq).max()),length_difference=float(abs(E).max()),base_speed_min=float(mp.min()),
+                          area_response=float(D.min()),simple_derivative_margin=float(np.min(D-de*Br)),length_margin=float(np.min(de*(D-.5*Br*de)-abs(E))),
+                          nonlinear_scalar_error=float(abs(resid[:,-1]).max()),inverse_error=max(integral_err),phi_motion=float(abs(phi-s).max()),
+                          position=float(norm(diff).max()),base_whole_ppb=float(old.max()),whole_ppb=float(whole.max()),plateau_ppb=float(whole[mask].max()),
+                          base_plateau_ppb=float(old[mask].max()),exact_component_ppb=float(np.max(abs(dot(outu,outu)[mask]/lr[mask]**2-1.))*1.e9),
+                          stencil_metric_ppb=float(metric(R,Y[1]+du,Y[2]+dt).max()),stencil_difference_ppb=float(np.max(abs(metric(R,Y[1]+du,Y[2]+dt)-whole))),
+                          curvature_stencil=kappa,immersion_singular_min=float(np.linalg.svd(np.stack((outu,outq),axis=-2),compute_uv=False)[...,-1].min()),
+                          endpoints_displacement=float(np.max(norm(diff[:,[0,-1]]))),endpoints_relabelling=float(abs(phi[:,[0,-1]]-s[:,[0,-1]]).max()),
+                          material_seam_count=int(np.sum((M.S.yk>.28*M.R)&(M.S.yk<.991*M.R))))
+          def run(part):
+              node=part%4;case=part//4;t=(5/256,.31640625,.443359375,.703125)[node];M.WIDTH=.62
+              raw,_,_=A.setup_body([0.,t]);B=[Polar(v,r) for v,r in zip((0.,t),raw)];file=Path('fit/rigid-negative-island-%d.npz'%part)
+              if file.exists():
+                  with np.load(file,allow_pickle=False) as z:
+                      assert z['time']==t and z['box']==case
+                      pose=C.quaternion(z['quaternion']),z['translation'];h=[(n,1,z['coef%d'%n]) for n in (7,12,18,26,34)]
+              else:
+                  Q=C.guess(M.space(.417,t,(32,49,51)),case);pose=C.quaternion(Q[0]),Q[1];h=[]
+              # Match every value and derivative to the original operator at independent, non-knot physical points.
+              a=np.array([.413,.619,.817,.975]);q=np.pi*np.array([.093,.193,.268,.411])
+              rad=np.unique(np.r_[0.,a,1.]);op=M.S.operators((np.array([0.,M.X]),rad,q),M.L,59,32);rr=a*M.R
+              validation=[]
+              for b,tm in zip(B,(0.,t)):
+                  g=op.baseline(tm)+op.real(M.curve(tm));ref=g[2+np.searchsorted(rad,a),np.arange(len(q))].copy();result=b.jet(rr,q)
+                  truth=ref.copy();truth[:,2]=rr[:,None]*ref[:,2];truth[:,4]=rr[:,None]*ref[:,4]+ref[:,2]
+                  truth[:,5]=rr[:,None]**2*ref[:,5]-rr[:,None]*ref[:,1]
+                  err=np.max(abs(result-truth),axis=(0,2));validation.append(err.tolist());assert np.max(err)<2.e-9,(tm,err)
+              print('MERIDIAN_NATIVE_VALIDATION',t,validation,flush=True)
+              vals=[]
+              for n,m in ((81,64),(145,128),(225,192)):
+                  s=np.linspace(0.,1.,n);th=(np.arange(m)+.371)*2*np.pi/m
+                  z=fix(case,th,s,B,pose,h);vals.append(z);print('REAL_ISLAND_ATTACHMENT',part,n,m,z,flush=True)
+              p=Path('exact-meridian-attachment-%d.json'%part);p.write_text(json.dumps(dict(part=part,t=t,source_pose=file.exists(),native_validation=validation,rows=vals),allow_nan=False))
+              print('EXACT_MERIDIAN_END',part,t,file.exists(),hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(sys.argv[1]))
+          MERIDIAN
+      - name: Optimize the remaining metric components on the same exactly matched material annulus
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          cat > optimized.py <<'OPTIMIZED'
+          """Optimize the two unfixed metric components after exact double-ended meridian matching."""
+          from pathlib import Path
+          import json,sys,hashlib
+          import numpy as np
+          from scipy.special import eval_jacobi
+          from scipy.interpolate import CubicSpline
+          from scipy.linalg import lstsq
+          import meridian as D
+          M,C,A=D.M,D.C,D.A
+          K=9;N=7;size=1.e-7
+          coef=np.zeros((N,2*K+1,3))
+          def factors(s,th):
+              u=np.clip((s-.035)/.93,0.,1.);inside=(s>.035)&(s<.965);v=2*u-1
+              f=256*u**4*(1-u)**4;d=1024*u**3*(1-u)**3*(1-2*u)
+              dd=3072*u**2*(1-u)**2*(1-2*u)**2-2048*u**3*(1-u)**3
+              radial=[[],[],[]]
+              for j in range(N):
+                  a=eval_jacobi(j,0,0,v)
+                  b=(j+1)*eval_jacobi(j-1,1,1,v) if j else 0.*u
+                  c=(j+1)*(j+2)*eval_jacobi(j-2,2,2,v) if j>=2 else 0.*u
+                  radial[0].append(f*a);radial[1].append(inside*(d*a+f*b)/.93);radial[2].append(inside*(dd*a+2*d*b+f*c)/.93**2)
+              z=th[:,0];sines=[np.ones(len(z))];f1=[z*0];f2=[z*0]
+              for k in range(1,K+1):
+                  c,s0=np.cos(k*z),np.sin(k*z);sines.extend((c,s0));f1.extend((-k*s0,k*c));f2.extend((-k*k*c,-k*k*s0))
+              return [np.stack(v,axis=-1)*size for v in radial],[np.stack(v,axis=-1) for v in (sines,f1,f2)]
+          def surface(B,s,th,case,pose,h):
+              R,Y=D.raw_body(B,s,th,case,pose,h);r,f=factors(s,th)
+              for k,(i,j) in enumerate(((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))):
+                  Y[k]+=np.einsum('asj,ak,jkv->asv',r[i],f[j],coef,optimize=True)
+              return R,Y
+          D.body=surface
+          def dtheta(z):
+              k=np.fft.fftfreq(len(z),1./len(z));return np.fft.ifft(np.fft.fft(z,axis=0)*(1j*k).reshape((-1,)+(1,)*(z.ndim-1)),axis=0).real
+          def packed(E):return np.stack((E[...,0,0],np.sqrt(2.)*E[...,0,1],E[...,1,1]),axis=-1)*1.e9
+          def prepare():
+              h=D.state;s=h['s'];th=h['th'];s0=s[0];ph=h['phi'];T=h['T'];Zu=h['Zu'];Vs=h['Vs'];Vh=h['Vphi'];La=h['La']
+              Xs,Xq=h['out'];gr=D.G(h['R'][1],h['R'][2]);W=np.linalg.inv(np.linalg.cholesky(gr))
+              E=packed(W@(D.G(Xs,Xq)-gr)@W.swapaxes(-1,-2));r,f=factors(s,th);rp,fp=factors(ph,th)
+              act=np.flatnonzero((s0>.027)&(s0<.973));J=[];modes=[]
+              # Work in three columns at a time; the radial projection couples sites along a single material ray.
+              tr=lambda a:a.swapaxes(-1,-2)
+              for j in range(N):
+                  for k in range(2*K+1):
+                      v=f[0][:,None,k]*r[1][:,:,j];vv=fp[0][:,None,k]*rp[0][:,:,j]
+                      I=D.integ(s0,v[...,None]*T);da=-I[:,-1]/La[:,None]
+                      I=D.integ(s0,v[...,None]*T+D.dot(T,Vs)[...,None]*da[:,None,:])
+                      ip=np.empty_like(I)
+                      for a in range(len(th)):
+                          for axis in range(3):ip[a,:,axis]=np.interp(ph[a],s0,I[a,:,axis])
+                      psi=-ip/D.norm(Zu)[...,None]
+                      # Final axes are the three physical displacement components and the three trial coefficient indices.
+                      V=vv[...,None,None]*np.eye(3)+Vh[...,None]*da[:,None,None,:]+Zu[...,None]*psi[...,None,:]
+                      us=CubicSpline(s0,V,axis=1)(s0,1);uq=dtheta(V)
+                      cols=[]
+                      for a in range(3):
+                          u,v=us[...,a],uq[...,a]
+                          sm=D.dot(Xs,v)+D.dot(Xq,u)
+                          dg=np.stack((2*D.dot(Xs,u),sm,sm,2*D.dot(Xq,v)),axis=-1).reshape(W.shape)
+                          cols.append(packed(W@dg@tr(W))[:,act])
+                      J.extend(cols);modes.extend([(j,k,v) for v in range(3)])
+              A0=np.stack(J,axis=-1);return A0,E[:,act],modes
+          def step(J,e,modes):
+              lead=J.reshape(-1,J.shape[-1]);right=e.ravel();mag=np.linalg.norm(e,axis=-1)
+              scales=np.sqrt(np.mean(lead*lead,axis=0));scales=np.maximum(scales,1.e-7*scales.max())
+              A=lead/scales;v=np.zeros(A.shape[1]);reg=np.array([1+.045*j*j+.014*((k+1)//2)**2 for j,k,d in modes])
+              for i in range(4):
+                  er=np.linalg.norm((A@v+right).reshape(e.shape),axis=-1)
+                  upper=np.quantile(er,.85);w=np.clip((er+max(upper*.10,1.e-15))/max(upper,1.e-15),.2,9.)**(i*.35)
+                  w=np.repeat(w.ravel(),3);T=A*w[:,None];v=lstsq(np.r_[T,np.diag(.014*np.sqrt(len(T))*reg)],np.r_[-right*w,np.zeros(len(reg))],lapack_driver='gelsy')[0]
+              return (v/scales).reshape(coef.shape)
+          def run(part):
+              global coef
+              t=(5/256,.703125)[part%2];case=part//2;idx=case*4+(0,3)[part%2];M.WIDTH=.62;raw,_,_=A.setup_body([0.,t]);B=[D.Polar(v,r) for v,r in zip((0.,t),raw)]
+              path=Path('fit/rigid-negative-island-%d.npz'%idx)
+              if path.exists():
+                  with np.load(path,allow_pickle=False) as z:
+                      assert z['time']==t and z['box']==case
+                      pose=C.quaternion(z['quaternion']),z['translation'];hist=[(n,1,z['coef%d'%n]) for n in (7,12,18,26,34)]
+              else:
+                  q=C.guess(M.space(.417,t,(32,49,51)),case);pose=C.quaternion(q[0]),q[1];hist=[]
+              saved=[];records=[];co=np.zeros_like(coef)
+              def price(v):return (max(0.,v['curvature_stencil']-3.023),v['whole_ppb'])
+              def test(n,m,offset):
+                  return D.fix(case,(np.arange(m)+offset)*2*np.pi/m,np.linspace(0.,1.,n),B,pose,hist)
+              for it in range(3):
+                  coef=co.copy();old=test(53+8*it,40+8*it,.23+it*.127);J,e,order=prepare()
+                  dc=step(J,e,order);opts=[]
+                  for f in (0.,.125,.35,.65,1.):
+                      coef=co+f*dc;v=test(65,64,.783);opts.append((price(v),f,v))
+                  _,f,v=min(opts,key=lambda r:r[0]);co+=f*dc;records.append(dict(iteration=it,length=f,validation=v));saved.append(co.copy())
+                  print('FREE_MERIDIAN_SOLVE',part,t,it,old['whole_ppb'],f,v['whole_ppb'],v['curvature_stencil'],flush=True)
+              outcomes=[]
+              for ix,c in enumerate([np.zeros_like(co)]+saved):
+                  coef=c;val=test(169,160,.517);outcomes.append(val);print('TRUE_MERIDIAN_COMPARE',part,ix,val,flush=True)
+              best=min(range(len(outcomes)),key=lambda i:price(outcomes[i]));coef=([np.zeros_like(co)]+saved)[best]
+              out=Path('optimized-exact-island-%d.npz'%part);np.savez_compressed(out,coef=coef,pose=pose[0],translation=pose[1],source=path.exists(),time=t,box=case)
+              p=Path('optimized-exact-island-%d.json'%part);p.write_text(json.dumps(dict(time=t,box=case,source=path.exists(),best=best,training=records,independent=outcomes),allow_nan=False))
+              print('OPTIMIZED_ISLAND_END',part,t,best,hashlib.sha256(out.read_bytes()).hexdigest(),hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(sys.argv[1]))
+          OPTIMIZED
+          export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 PYTHONFAULTHANDLER=1
+          python -u optimized.py ${{ matrix.part }}
       - uses: actions/upload-artifact@v4
         with:
-          name: exact-rational-cap-circles-${{ matrix.part }}
-          path: ${{ runner.temp }}/data/rational-cap-circles-*
+          name: optimized-exact-meridian-${{ matrix.part }}
+          path: ${{ runner.temp }}/data/optimized-exact-island-*
