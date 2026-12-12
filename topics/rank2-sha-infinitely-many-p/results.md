@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2465（Full rectangular tame tangents for the global CM complex and the strict fiber at an anomalous place）**。两型研究素数上，以任意深度的单侧正则射线辅助，在指定旧处 Frobenius 为零时张满全局 CM 复形的全部矩形切矩阵。单一异常处加严格条件后，去掉来自局部 $H^0$ 的列，矩形变为可张满的方阵。两个旧位的 Frobenius 线性式可另取独立。[完整证明](results/R2465-full-rectangular-tame-tangents-for-the-global-cm-complex-and-the-strict-fiber-at-an-anomalous-place.md)。
+
 - **R2464（Two independent CM reduction coordinates on fixed genus-two curves and sparse common quadratic point fields）**。固定属二双商给出 $E_{225},E_{1/225}$ 或两高斯曲线。任意有限批 $\ell\gg M^8$ 的两曲线局部余类可由同一真实二次域的反不变量点实现。前一对可令无限多个独立实现域的全部分歧素数并集自然密度零。[完整证明](results/R2464-two-independent-cm-reduction-coordinates-on-fixed-genus-two-curves-and-genuinely-sparse-common-quadratic-point-fields.md)。
 
 - **R2463（One effective auxiliary isolates the genuine unit angular row and attains all original primary minima）**。任意有限批强分裂研究素数，同一异常辅助只留原已除尽 $b=1$ 真角为指定单位，余角清到 $j_r$ 位。两旧点模 $r$ 成基，$\gcd(N,B_2(q))$ 达真实最小截断，$\log q\ll_F (\prod\varphi(r^{j_r})^2)\log(2MN)$。[完整证明](results/R2463-one-effective-auxiliary-isolates-the-genuine-unit-angular-row-and-attains-all-original-primary-minima.md)。
