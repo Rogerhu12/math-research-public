@@ -523,3 +523,21 @@ Indeed the volume difference is \(2w_y(A_y-A_x)\) in absolute value. Each endpoi
 The same physical computation evaluated the changed initial member of the [54-interval correction](https://github.com/Rogerhu12/math-research-public/commit/a9b28aad71be0e52e2cc4b5683ed147c899a9b34). Its true physical control increment is added after scaling the unperturbed position. The initial intercepts are \(1.35870360325031705\) and \(.46159106293042471\), each within \(10^{-16}\). Here \(A_y=6.58288875985738695\pm10^{-16}\), \(A_x=4.32795507764825392\pm10^{-16}\), and \(A_y-A_x>2.2549336822091\). Its own terminal exchange would give a single-width volume gain above .00013529602 before preparation. Full-motion tube and spectral estimates for the 610 ppm parent do not certify the changed trajectories.
 
 The calculation recovers the two true cubic angular endpoint coefficients from the pinned sparse physical packing, includes every old and new radial knot, evaluates the degree-five positions on each of the 53 resulting intervals by directed Bernstein interpolation, and integrates the degree-at-most-nine product \(4x\,z'\) exactly in that representation. Native run 48979816522, job 150649785419, artifact 16620096832, SHA-256 `a8a6318a8642f35ac92451c015fb0a59a23c1299110c767b4db613d63dfcdfa3`.
+
+### A larger normal radius on the entire calibrated three-arc motion
+
+The same complete calibrated 118-chord movie now satisfies
+\[
+ \operatorname{reach}(X_t)\ge .298750,\qquad D_0<2.987208792 .
+\]
+For this increase from .298721, all 59 independent physical chords required a new geometry check. The two pieces cover 192 distinct angular panels apiece before the exact reflection of the remaining movie. Respectively 12,645,487 and 12,819,603 positive leaves, with depths at most ten and nine and resolution at most five, leave no unresolved cell. The total is **25,465,090** accepted leaves.
+
+Take the specified single half-width \(w_y=.000349\). The earlier actual double-width enclosure at .0002 bounds the corresponding single-width initial diameter above by \(2.98720048180105\). The extra .000149 in one width adds at most .000298 in diameter. With sufficiently small symmetric preparation \(D_0<2.987499\) and the new full-time reach is at least .29874995, strictly above \(D_0/10\). The changing \(x\) intercepts and two exchanged vertical sections give at the same terminal time
+\[
+ \delta_{\rm marked}>.3002672D_0,\qquad
+ |\Delta V|>.0015587596,\qquad
+ \delta_E>.0000380185>.0000127258D_0.
+\]
+Indeed \(2(.000349)(2.23318)=.00155875964\). The one-sided volume bound \(41\delta\) follows from the centered endpoint diameter bounds: the terminal unexpanded body is the rotated initial one and this single insertion adds at most .000698 in diameter. Constant-width attachment and regularization give one fixed reference with whole-material, whole-time error below 1622.160 ppm. The 54-field family changes the later surface and requires a separate tube proof.
+
+Native run 48973625184. Job 150629864067, artifact 16618330234, SHA-256 `997d129d84b8b1896b253993cd44e604e5d83fbf162bf1f8af5f8c92db8142a4`. Job 150629864253, artifact 16620410985, SHA-256 `96cb90aef94bff1e7923e28b2bc41a0c06e47d5271ec2c7d75e1642319e8cdc1`.
