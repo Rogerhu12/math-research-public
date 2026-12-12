@@ -176,3 +176,16 @@ On an interior arc the entire radius-\(R\) normal circle about each center belon
  -\frac{\gamma''\cdot n}{1-R\gamma''\cdot n}.
 \]
 The coordinate Jacobian is positive. On a set of angles of positive length near a direction perpendicular to \(\gamma''\), its absolute value is strictly less than \(1/R\). Integrating over a positive-length subarc contradicts double saturation. Therefore in the mean-convex case the core is a singleton and the sphere is round. Equivalently, every nonround doubly saturated thick sphere has a negative-umbilic phase of positive area.
+
+
+For quantitative comparison, let a second actual compact body have reach of its boundary at least \(R_0>R\) and Hausdorff distance at most \(d\) from \(\Omega\) (a boundary Hausdorff bound also bounds the support functions directly). The two support functions differ by at most \(d\). Erosion of the reference shows that its convex support measure, after subtraction of \(R\), dominates \(2(R_0-R)\,d\sigma\), even if that convex hull has singular curvature of its own. On a spherical cap about any \(n_0\), put \(s=1-\cos\alpha\) for its angular radius and \(t=(1-n\cdot n_0)/s\). The function \(\psi=(1-t)_+^2\) has zero normal derivative on the cap boundary, integral \(2\pi s/3\), and on the cap
+\[
+             (\Delta+2)\psi=(-4+8t)/s+2-4t^2 .
+\]
+Its last expression has \(L^1(d\sigma)\) norm at most \(2\pi[2+(4\sqrt2-2)s/3]\). Since \(0\le\psi\le1\), testing the difference of the two curvature measures gives
+\[
+ \mu(\operatorname{cap}_\alpha(n_0))\ge
+  2\pi\left[\tfrac23(R_0-R)s-
+  d\left(2+\tfrac{4\sqrt2-2}{3}s\right)\right].
+\]
+Whenever the right side is positive the cap must carry a genuinely singular portion of the convex-core curvature measure. The actual T18 reference has \(R_0=.29902\); the number \(d\) in this test is an extrinsic approximation error to that reference, not a relative metric error.
