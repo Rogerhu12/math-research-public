@@ -1,0 +1,3 @@
+COVERRUN=48971741687
+COVERHASH='32a902d5e7489317da982b3aae1405a6a5f6e27a8e0b4c05c521294fba5453df'
+PARTIAL='whole_domain_curvature_positive_mass_and_relative_strain_of_the_joint_static_tensor_and_rolling_physical_ellipsoids.json'
