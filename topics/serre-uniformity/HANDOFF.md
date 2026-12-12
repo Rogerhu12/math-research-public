@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：3b48e8bcee2d4a9e0260129999ea51298e9836b0。
+最近读过 README 的提交：6d39a00d55d22124ba9371aed7fb2c7954d9d53b。
 
 ## 近期已证明
+
+- [**R2119-simultaneous-mordell-weil-lifts-of-the-quartic-boundaries-at-bounded-pole-count**](results/R2119-simultaneous-mordell-weil-lifts-of-the-quartic-boundaries-at-bounded-pole-count.md) 已证明。固定原 j 分母素因子数的上界，包括全部整 j。对 r≥c√p 的实际四次曲线，每个非挠双切线差在三维同源图上给出非零边界。它和它乘实际 Cartan 元 u 的像在至多 12 次的同一分裂域 F 上、同一个二次扭曲的椭圆曲线中同时由 Mordell–Weil 点实现，且模 p 线性无关。给出这两个类的具体表示和点的高度矩阵界。
 
 - [**R2119-an-exact-ternary-representation-test-for-three-elliptic-factors-with-the-original-marking**](results/R2119-an-exact-ternary-representation-test-for-three-elliptic-factors-with-the-original-marking.md) 已证明。对 r≥5、q∤2p 普通好约化且二挠 Frobenius 为三轮换，把独立投影的判别式界压至 |Δ|<2p。若 |Δ|≥2p，三椭圆因子分解等价于实际 Cartan 代数来自约化自同态环且 M 是三个原始整线性型平方的正奇数加权和，权两两互素、三个二阶子式非零，权积为 |Δ| 乘平方。充分性在原图核上证明，二处无额外选择。因而全分解必有 |Δ|≤max(2p,(2p/3)^{3/2}/2)。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-exact-genus-three-jacobian-spectrum-from-the-actual-two-p-graph**](results/R2119-the-exact-genus-three-jacobian-spectrum-from-the-actual-two-p-graph.md) 已证明。每个实际异常素数 p>37 给出同一个有理三维簇，其全部有理主极化按有理同构计恰有 h(−8p)/4+(1−(2/p))/4 个，在代数闭包上仍互异，全部是光滑三亏格曲线的几何 Jacobian。各曲线都有有理模型，Jacobian 允许二次扭曲。给出每条曲线到任意椭圆曲线的最小几何次数，除至多两个极化外几何极化自同构群仅正负一。
 
-- [**R2119-a-super-square-threshold-for-the-ramified-prime-selected-by-the-dyadic-unit-test**](results/R2119-a-super-square-threshold-for-the-ramified-prime-selected-by-the-dyadic-unit-test.md) 已证明。对 p≡3 mod 4 的实际退化实标记，若整点超过四次界、所有检出 2 的轨道都有非零半区变换及同一唯一分裂分歧素数 q，且每轨有一个非零原点乘积在二进模四为平方，则 q≥4p²/3−2p+1。包含 q≡3 mod 4，无需普通约化。用平方剩余迫使 μ_p 中任意不同两点的和同属一个平方类，再对稀疏多项式的相邻系数比插值。
-
 ## 当前缺口和工作文件
 
-此判据刻画普通三轮换处的全分解，允许部分判别式和表示同时发生。仍需从这些变化判别式上的实际展开得出对原点不相容的限制。
+二次扭曲可随接触变化。满二维实际提升并未排除原点，且真极点数无界时须另证高度下界。
 
-继续由稳定约化限制 Torelli 特征的分歧，并比较不同极化在同一 CM 标记上能否同时通过上述表示判据。
+用各极化二元型的表示数限制同一边界能在多少个极化中出现，并处理不同扭曲之间的共同信息。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
