@@ -59,6 +59,14 @@ def construction(c,parent,make):
     row=min(mix['independent'],key=lambda x:avg.merit(x['sections']))
     co=np.array(row['coefficients']);orbit=tuple(hist['material_clock'])
     def bank(sites,nu,n,times):
+        if not np.any(co):
+            raw,rs=phys(n,nu,sites,times);points=avg.repair.cartesian(rs,nu)
+            ids=avg.true_indices(rs,sites);sections={}
+            for t,y in raw.items():
+                changed=avg.repair.change(y,points,hist['fields'],t,mix['reference_end'],mix['reference_gain'])
+                z=changed.reshape(6,len(rs),nu,3)[:,ids].reshape(6,-1,3)
+                sections[t]=(z,jackson(z,nu))
+            return sections
         raw=avg.make_bank(c,phys,hist['fields'],mix['reference_gain'],mix['reference_end'],sites,nu,n,times,(0,.3,1.035))
         obj={}
         for t in times:
