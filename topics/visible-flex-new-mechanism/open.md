@@ -35,6 +35,8 @@
 
 ## D cap　Bour 闭环的全局共同度量
 
+[真实末端改形与非共形下界](<results/R940-changing-the-terminal-quintic-and-the-complete-affine-tensor-of-two-certified-tori-lowers-their-fixed-metric-peaks.md>)：保持全381段厚度的新末世界在自身固定初靶降峰至.77415905，正签仅余.00049204D₀；另件波脊/正仿射新端在原材图逐点任共形仍有严下界.24673630，要改实物或材料配准。
+
 第二环非零射影极的局部法球新尺度在1090时同靶峰.55066243→.54814585，完整上下窗仍须收紧；原端物已严证去标≥.3332848057515。
 
 [等面积正仿射物](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md)全时管及双签已证，同伦误差>.03471230。[三轴1/16物](results/R940-three-monotone-spatial-profiles-lower-two-fixed-tensor-errors-on-the-genuinely-changed-quarter-torus.md)全管已证，同伦误差>.04590682。行134的[真实Cholesky(P)物](results/R940-the-complete-five-direction-postaffine-correction-of-the-quarter-torus-returns-to-its-physical-Cholesky-parent.md)任配准>.01128783，同伦>.05161976814。[36向真改形](<results/R940-bounded-rational-world-directions-lower-the-frozen-tensor-and-the-intrinsic-affinity-errors-on-the-physical-quarter-torus.md>)逐时物理面积归一后同靶两侧.31767064/.31727076，双签>.30624382/.57383977D₀，去标>.18366834，任配准>.01157721、同伦>.05091470。其后19号完整空间三次场真改物，1180时6484材点上降同靶两侧至.31763578/.31719072；焦/双足.99865775/.97886776/.99068121，端亲和差.01391255。D₀<2.59444791335，双签>.300306324665/.565959523143D₀、去标>.14645486002。另件[共同Gauss支撑](<results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md>)840时降自身初靶峰.88888151→.88880382，早先冻结靶反升.32213861；另一反号分片支撑只降旧下侧，两个完整峰均未降，保原共同支撑物；这两件新物均须自己的连续管和内蕴审计。

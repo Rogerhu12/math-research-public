@@ -343,3 +343,25 @@ $$
 Indeed for $x=n^TAn$ one has $n^TA^2 n\le (L+l)x-Ll$, with equality on mixtures of the two extreme eigenspaces. This gives a sharp bound on the displacement even for a scalar or an indefinite $A$.
 
 For the physical world $Y=uX+rW(N)$ the two complete tangent-ball support bodies give reach at least $r$ throughout the convex cone $u-1\ge\max(L-l/2,L/2-l)$. In particular the frame varies affinely in all seven coefficients. For a first parallel correction $X_1=u_0X+rv_0N$, the original normal remains $N$. A subsequent scale $s$ and quadratic support $rW_A$ have final displacement from $su_0X$ equal to $rW_{A+2sv_0I}(N)$. Hence the same explicit position budget controls both terminal witness signs and the unmarked diameter witness simultaneously. The full angular range and the complete continuous tube survive time interpolation of the coefficients at each stage. All choices need their actual three-entry spectrum on the fixed tensor.
+
+### Different rolling radii at the two sides of each material foot
+
+Assume the original compact embedded oriented section $X$ has reach at least $r>0$. Let $a_+(p),a_-(p)$ be any proved radii of an outside and an inside rolling ball, respectively, each tangent at $X(p)$, with both at least $r$. For $u>0$, smooth $h$ on the unit sphere and $W(n)=h(n)n+\nabla h(n)$, set $Y=uX+rW(N)$. A sufficient window for $Y$ to remain embedded with reach at least $r$ is, for every foot $p$, $n=N(p)$ and $e\in S^2$,
+$$
+\begin{aligned}
+h(e)-e\cdot W(n)&\le (u a_+(p)/r-1)(1-e\cdot n),\\
+e\cdot W(n)-h(e)&\le (u a_-(p)/r-1)(1-e\cdot n).
+\end{aligned}
+$$
+Take an old exterior ball at $p$ and an interior ball at $q$, with $m=N(q)$. After scaling by $u$, their center difference $D$ has modulus at least $u(a_+(p)+a_-(q))$ because their open balls lie in opposite components. Set $e=D/|D|$ and sum the first window at $p$ and the second at $q$. This lower bounds $e\cdot[(Y(p)+rn)-(Y(q)-rm)]$ by $2r$. In particular every point of $Y$ is outside both open $r$-balls based at every other foot.
+
+For regularity, varying $e$ tangentially at $n$ shows that $C=\nabla^2h+hI$ lies between $(1-u a_-/r)I$ and $(u a_+/r-1)I$. The old shape operator $S=-dN$ in tangent coordinates has spectrum within $[-1/a_-,1/a_+]$. If $(uI-rCS)v=0$, then $w=Sv$ lies in its image and $(uS^\dagger-rP C P)w=0$, where $P$ projects onto $\operatorname{im}S$. On the positive and negative spectral subspaces of $S$ this last symmetric matrix has respectively quadratic forms at least $rI$ and at most $-rI$. The min-max principle accounts for every eigenvalue, so $w=0$ and $v=0$. This proves immersion including flat and parabolic points. The inequalities also hold for $(1+\lambda(u-1),\lambda h)$, $0\le\lambda\le1$. Embedded times are open. Before a hypothetical first self-contact all the sections have reach at least $r$ by the already proved global two-ball test. A chord tending to zero then has intrinsic length bounded by $2r\arcsin(|\Delta X|/(2r))\to0$, whereas the uniform immersion bound on this compact parameter cylinder separates any two distinct fixed labels in intrinsic distance. A limiting double point is therefore impossible. This proves embedding and the tube at the endpoint, with the original oriented normal. Spatial $C^2$ of the given registration requires the Gauss-normal composition in the formula for $Y$ to be $C^2$; the projectively transformed quintic section and its positive $C^2$ clock here satisfy this.
+
+For $h(n)=n^T A n/2$, its support difference divided by $1-e\cdot n$ is exactly $w^TAw-n^TAn/2$ with $w=(e-n)/|e-n|$. Up to sign the attainable $w$ are dense among unit vectors for each fixed $n$. Writing $l,L$ for the extreme eigenvalues of $A$, the full test therefore reduces to
+$$
+L-n^TAn/2\le u a_+(p)/r-1,\qquad
+n^TAn/2-l\le u a_-(p)/r-1 .
+$$
+These constraints are jointly convex in $(u,A)$ when the source section is held. If the source has already been replaced by $u_0X+rv_0N$, each original pair of certified one-sided radii changes to $u_0a_+-rv_0$ and $u_0a_-+rv_0$. At the two centers the signed distance to the scaled original surface is $u_0a_+$ and $-u_0a_-$, respectively. On the regular parallel surface it equals $rv_0$. Its global one-Lipschitz bound gives both stated exclusions. This leaves the asymmetric surplus at each foot available for the next support correction.
+
+The same center calculation with proposed radii $b_+(p),b_-(q)$ in place of the common $r$ shows more. Once embedding is known, a quadratic correction actually gives an outside ball of radius $u a_+(p)-r(L-n^TAn/2)$ and an inside ball of radius $u a_-(p)-r(n^TAn/2-l)$ at every foot where these respective radii are positive and a positive radius is available on the other side everywhere. The old-center projection bounds the new center distance below by $b_+(p)+b_-(q)$ for each pair. This yields new one-sided radii for another physical step. Consecutive supports preserve the oriented normal, so a second correction at scale $s$ can instead apply the formulas directly to the combined symmetric tensor $sA_{\rm old}+A_{\rm new}$ and the product of scales.

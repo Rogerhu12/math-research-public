@@ -375,3 +375,5 @@
 - R940 已证明 [椭球1/32全隙](results/R940-the-ordinary-radius-fold-and-one-explicit-ellipsoid-coordinate-on-the-four-full-gaps.md) 33657叶全过，五实姿四条仿射桥全嵌入，N·TX>.002。普通星形任中心严败。余桥的管与度量。
 
 - R940 [全域三角网距离与初径](results/R940-projecting-a-winding-triangle-sphere-gives-continuous-intrinsic-distance-calibrations-and-diameter-bounds-after-physical-changes.md)：两层(1.25,.35)物的原三标虽过六个必要窗，若守题管，初1–2内距>6.82589090、终有向短路强制共同误>.00249。另一次第三物形层修焦，真D₀<7.19507350、双签>2.166284728、去标>.16015870；整时线性归一桥只证管>.0429077088，另一瞬时Steiner归一桥29时独焦.98091436。需该物自己的全标内距、全管和共同g。
+
+- [两件实环的全时管与同靶下降；末端一材点的非共形严下界](<results/R940-changing-the-terminal-quintic-and-the-complete-affine-tensor-of-two-certified-tori-lowers-their-fixed-metric-peaks.md>)。
