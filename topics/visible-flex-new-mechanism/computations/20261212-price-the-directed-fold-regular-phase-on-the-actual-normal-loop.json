@@ -1,0 +1,10 @@
+{
+  "grids": [
+    512,
+    2048
+  ],
+  "depth": 6,
+  "try_loops": 1,
+  "choice_angles": 151,
+  "stop_floor": 0.01
+}
