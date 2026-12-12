@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8f84c46247bd73eb06d33dbf26a909fee154a670
+最近读过的提交：34f924eb8d5aee6d860d0604a45aeb1b554bdec7
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2311：An exact dyadic denominator from positive original theta derivatives at the minimum two-type weights
-
-一个正的平方和仅用 $O(X)$ 个原截面真导数，最大权至多 $(2X+1)(2X)^j$，每个主角素数恰用最小权。整个约分分母的平方根恰为 $\prod_{X<p\le2X}p^{(j+1-t_p)_+}$，无外因子或筛分数操作。预筛后的共同乘子对数高度 $O(X/\log X)$。[完整证明](results/R2311-an-exact-dyadic-denominator-from-positive-original-theta-derivatives-at-the-minimum-two-type-weights.md)。
-
 ### R2312：The integral zero-cycle obstruction after principalizing the K3 residue and its exact generic division cost
 
 常数域分裂原通常类后，K3 单剩余类的 Bloch–Ogus 二次微分为 $\pm\nu_*([Y]-[O])$ 模 $p^e$。泛点用 Poincaré 交数送至 $-6p^eP$，除深度至多 $e$。提升至 $e+s$ 须常数域次数被 $p^{2s}$ 整除，同时分裂仿射类的最小次数精确为 $p^{2(e+s)}$。[完整证明](results/R2312-the-integral-zero-cycle-obstruction-after-principalizing-the-k3-residue-and-its-exact-generic-division-cost.md)。
@@ -41,3 +37,7 @@
 ### R2313：One binomial normalizes both types and linear forms in the target alone read all depths
 
 用 $\binom{(a-1)/2}{e_a/6}$ 同时归一两型，真线性组合只用原 $C$ 导数，无参考导数输入。普通最大权至多 $(2X+1)(1+O(1/X))M$，惯性改为 $5/4+O(1/X)$，整段分母恰为 $\prod_{X<p\le2X}p^{(M-t_p)_+}$。每项高度 $O(XM\log(2XM))$，精度任意。[完整证明](results/R2313-one-binomial-normalizes-both-types-and-linear-forms-in-the-target-alone-read-all-depths.md)。
+
+### R2314：A degree-p one-sided ray bound for the original corank and the stable and transient unit norm groups
+
+一侧完整 pro-$p$ 群在 $F_\infty$ 上自由。两旧点严格方向的度 $p$ 标记域 $J$ 满足 $2+r\le d_\pi(J)=1+\dim V_\pi(J)$，仅须在选定 $\pi$ 位检验虚单位。单线循环上各权真单位范数指数最终恒定，向下范数像恰为旧 Iwasawa 歧义商。[完整证明](results/R2314-a-degree-p-one-sided-ray-bound-for-the-original-corank-and-the-stable-and-transient-unit-norm-groups.md)。

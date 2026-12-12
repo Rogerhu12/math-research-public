@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2314（A degree-p one-sided ray bound for the original corank and the stable and transient unit norm groups）**。一侧完整 pro-$p$ 群在 $F_\infty$ 上自由。两旧点严格方向的度 $p$ 标记域 $J$ 满足 $2+r\le d_\pi(J)=1+\dim V_\pi(J)$，仅须在选定 $\pi$ 位检验虚单位。单线循环上各权真单位范数指数最终恒定，向下范数像恰为旧 Iwasawa 歧义商。[完整证明](results/R2314-a-degree-p-one-sided-ray-bound-for-the-original-corank-and-the-stable-and-transient-unit-norm-groups.md)。
+
 - **R2313（One binomial normalizes both types and linear forms in the target alone read all depths）**。用 $\binom{(a-1)/2}{e_a/6}$ 同时归一两型，真线性组合只用原 $C$ 导数，无参考导数输入。普通最大权至多 $(2X+1)(1+O(1/X))M$，惯性改为 $5/4+O(1/X)$，整段分母恰为 $\prod_{X<p\le2X}p^{(M-t_p)_+}$。每项高度 $O(XM\log(2XM))$，精度任意。[完整证明](results/R2313-one-binomial-normalizes-both-types-and-linear-forms-in-the-target-alone-read-all-depths.md)。
 
 - **R2312（The integral zero-cycle obstruction after principalizing the K3 residue and its exact generic division cost）**。常数域分裂原通常类后，K3 单剩余类的 Bloch–Ogus 二次微分为 $\pm\nu_*([Y]-[O])$ 模 $p^e$。泛点用 Poincaré 交数送至 $-6p^eP$，除深度至多 $e$。提升至 $e+s$ 须常数域次数被 $p^{2s}$ 整除，同时分裂仿射类的最小次数精确为 $p^{2(e+s)}$。[完整证明](results/R2312-the-integral-zero-cycle-obstruction-after-principalizing-the-k3-residue-and-its-exact-generic-division-cost.md)。
