@@ -33,3 +33,5 @@
 - [R2212](results/R2212-the-original-area-element-on-99-percent-of-the-fixed-material-sphere-with-the-complete-mirror-metric-still-exact.md) 在 R2204 实物上用统一 C² 配准保留十二边完整度量，把全部面积元偏差限制在初始面积合为 1% 的八个固定开盘内。其余 99% 初始面积逐点全时保面积，内部剪切仍待解。
 
 - [R2411](results/R2411-transporting-positive-asymptotic-amplitudes-on-actual-compressed-height-rings.md) 四钟两带真实位置复算，.375 窄环半运输使核心 .378138 降至 .291518 ppb，整带仍 .918942。另一钟 .51953125 全运输使核心由 .118288 升至 .481224。
+
+- [R2422](results/R2422-three-shared-reference-fits-at-thirty-six-to-thirty-eight-actual-times.md) 从 R2246 第三组另求三副共享初面，各 36 至 38 个正时刻。初面各自固定复查，最优一副的实测峰 .554595 ppb 在 .70336832，另两副峰值前移至 .059 和 .063。
