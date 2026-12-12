@@ -1,4 +1,4 @@
-name: Enclose the true physical-time discrepancy of every seven-pose segment of the closed 393-clock sphere
+name: Certify a true same-clock lower contact throughout the continuous early physical refinement
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -7,133 +7,211 @@ permissions:
   contents: read
   actions: read
 jobs:
-  polar:
-    strategy:
-      fail-fast: false
-      matrix:
-        slab: [0,1,2,3,4,5,6,7]
-    runs-on: ubuntu-latest
-    timeout-minutes: 345
+  update:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
     env:
-      SLAB: ${{ matrix.slab }}
-      OPENBLAS_CORETYPE: 'Haswell'
-      OPENBLAS_NUM_THREADS: '2'
-      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
     steps:
-      - name: Pull main and read the governing README differences
+      - name: Pull the public rules and restore the pinned R2265 geometry code
         shell: bash
         run: |
           set -euo pipefail
-          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
-          cd "$RUNNER_TEMP/readout-repo"
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
           until git pull --rebase origin main; do sleep 10; done
           baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
-          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          contacts=0e73548f5b84ad27852cb30aba9c541c0dce5ec3
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$contacts"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
           echo "READ_HEAD $(git rev-parse origin/main)"
-          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$contacts:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2261.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          source=Path('r2261.yml').read_text()
+          for n,t in [('contactbase.py','LOCKED_CONTACT'),('price.py','EXACT_SPLINE_PRICE')]:
+              z=source.split("cat > "+n+" <<'"+t+"'\n",1)[1].split("\n          "+t,1)[0]
+              Path(n).write_text(textwrap.dedent(z)+'\n')
+          RESTORE
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: new-fit-input
-          run-id: 48899753979
+          artifact-ids: 16573371695
+          run-id: 48884905410
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data
+          merge-multiple: true
+          path: ${{ runner.temp }}
       - uses: actions/download-artifact@v4
         with:
-          name: canonical-393-physical-position-movie
-          run-id: 48971977412
+          artifact-ids: 16571119148
+          run-id: 48881650974
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/upper
-      - name: Bound the real radial and Fourier time weights before any spatial sampling
+          path: ${{ runner.temp }}/witness
+      - name: Scan both quadratic forms and certify the strongest shoulder obstructions
         run: |
           set -euo pipefail
-          cd "$RUNNER_TEMP/data"
-          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cat > native_clocks.py <<'CLOCKS'
-          from functools import lru_cache
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > exact_cone.py <<'EXACTCONE'
+          """All angular generators at one clock, followed by a 320-bit price for fixed material contacts."""
+          import hashlib,inspect,json,sys
           from pathlib import Path
-          import hashlib,json,math,os
           import numpy as np
-          from flint import arb,arb_mat,ctx
+          from flint import arb,ctx
+          import contactbase as E
+          import price as P
           import fixed_local as S
-          ctx.prec=384
-          N=256
-          def ex(x):
-              a,b=float(x).as_integer_ratio();return arb(a)/b
-          def up(x):return float(np.nextafter(float(x.upper()),np.inf))
-          def down(x):return float(np.nextafter(float(x.lower()),-np.inf))
-          def co(i,n):return (arb.pi()*i/n).cos()
-          def cas(t,X):
-              n=len(X)-1;p=[arb(1)]
-              for x in X:p.append(p[-1]*(t-x))
-              z=arb(1)
-              for j in range(n,-1,-1):
-                  p[j]*=z*((-1)**j)/(2 if j in (0,n) else 1);z*=t-X[j]
-              return p[:-1]
-          def radial(t,w,a,b):
-              z=(t-a)/(b-a)
-              return [v*math.comb(25,j)*z**j*(1-z)**(25-j) for j,v in enumerate(w)]
-          def cat(s,t,w,X,a,b):
-              return [radial(t,w,a,b),cas(t,X[0]),cas(t,X[1])]
-          def norms(d,n):
-              return 1/co(d,2*n)
-          @lru_cache(None)
-          def interp(d):
-              # Rows of this exact interval matrix take Lobatto values to degree-d interpolation at the 257 verification angles.
-              c=arb_mat([[co(i*k,d)*(1 if i in (0,d) else 2)*(1 if k in (0,d) else 2)/(2*d) for i in range(d+1)] for k in range(d+1)])
-              v=arb_mat([[co(j*k,N) for k in range(d+1)] for j in range(N+1)])
-              return v*c
-          def measure(s,l,r,w,X,a,b):
-              def weighted(t):
-                  groups=cat(s,t,w,X,a,b);return ([sum(g) for g in groups],groups)
-              mid=(ex(l)+ex(r))/2;half=(ex(r)-ex(l))/2
-              center=weighted(mid)[0]
-              nums=[[],[],[]];den=[[],[],[]];sizes=[25,len(X[0])-1,len(X[1])-1]
-              for j in range(N+1):
-                  z=mid+half*co(j,N);dv,rows=weighted(z)
-                  for k in range(3):
-                      nums[k].append([q/center[k] for q in rows[k]]);den[k].append(dv[k]/center[k])
-              dl=[1-norms(n,N)*max(abs(q-1).upper() for q in de) for n,de in zip(sizes,den)]
-              assert all(z>0 for z in dl),(s,l,r,dl)
-              res=[]
-              for degree in (6,):
-                  mu=[float(((1-co(j,6))/2).mid()) for j in range(7)];nodes=[r if j==0 else l if j==6 else (1-mu[6-j])*l+mu[6-j]*r for j in range(7)]
-                  dat=[[],[],[]]
-                  for t in nodes:
-                      dv,rows=weighted(ex(t))
-                      for k in range(3):dat[k].append([q/dv[k] for q in rows[k]])
-                  mat=interp(degree);ee=[]
-                  for k in range(3):
-                      trial=(mat*arb_mat(dat[k])).tolist()
-                      dif=max(sum(abs(x-y*z).upper() for x,y in zip(row,coefs)) for row,coefs,z in zip(nums[k],trial,den[k]))
-                      ee.append(norms(sizes[k]+degree,N)*dif/dl[k])
-                  # The 120 native basis mass and 3 fine mass bound are component sums over radius and angle of each time control, not sums over time. The signed cardinal error above is bounded in l1.
-                  ej=arb('7.23')*ee[0]+arb('.0221')*(ee[1]+ee[2]);op=arb(6).sqrt()*ej/arb('.22777')
-                  # For a common added position D with ||dD||_g0 <= .01:
-                  ge=op*(2*(arb('1.000000004')+arb('.01'))+op)
-                  res.append(dict(degree=degree,clock_nodes=nodes,groups=[up(z) for z in ee],component_error=up(ej),relative_differential=up(op),gram_with_added_field=up(ge)))
-                  if ge<arb('1e-15'):break
-              return dict(interval=[l,r],denominator_lower=[down(z) for z in dl],prices=res)
+          import curved as C
+          from timecurv import repaired
+          
+          def dot(x,y):return np.sum(x*y,axis=-1)
+          def screen(ts):
+              L,curve=C.previous()
+              S.L0=repaired(S.L0,S.d,S.k);S.Lo=repaired(S.Lo,S.Do,S.Ko);L=repaired(L,59,32)
+              x=S.X*(1-np.cos(np.linspace(.001,np.pi-.001,149)))/2
+              q=np.linspace(.0002,np.pi/2-.0002,131)
+              op=S.operators((x,np.array([.64]),q),L,59,32)
+              orient=lambda a:np.stack((a[...,1,1],-a[...,0,1],-a[...,0,1],a[...,0,0]),axis=-1).reshape(a.shape)
+              def calc(t):
+                  j=(op.baseline(t)+op.real(curve(t)))[:-1]
+                  dr=j[:,:,1:3];g=dr@dr.swapaxes(-1,-2);n=np.cross(dr[:,:,0],dr[:,:,1]);n/=np.linalg.norm(n,axis=-1)[...,None]
+                  a,b,c=[dot(n,j[:,:,k]) for k in (3,4,5)]
+                  return g,np.stack((a,b,b,c),axis=-1).reshape(g.shape)
+              g0,b0=calc(0.)
+              W=np.linalg.inv(np.linalg.cholesky(g0))
+              def white(a):return W@a@W.swapaxes(-1,-2)
+              out=[]
+              for it,t in enumerate(ts[1:],1):
+                  gt,bt=calc(t);R=white(gt-g0)*1.e9
+                  forms=[white(b0-bt),white(b0+bt)]
+                  hi=[];lo=[];sign=[]
+                  for Q in forms:
+                      e=np.linalg.eigvalsh(Q);lo.append(e[...,0]);hi.append(e[...,1])
+                      sign.append((e[...,0]>1.e-8).astype(int)-(e[...,1]<-1.e-8).astype(int))
+                  both=sign[0]*sign[1];val=np.zeros(R.shape[:2]);kind=np.full(val.shape,-1)
+                  for j in (0,1):
+                      Y=sign[j][...,None,None]*orient(forms[1-j])
+                      cost=dot(dot(Y,R),np.ones(2))/np.maximum(1.e-14,np.abs(np.linalg.eigvalsh(Y)).sum(axis=-1))
+                      take=cost>val;val[take]=cost[take];kind[take]=j
+                  sr=both[...,None,None]*R;ev,V=np.linalg.eigh(sr);take=(both!=0)&(ev[...,1]>val);val[take]=ev[...,1][take];kind[take]=2
+                  cases=[]
+                  for idx in np.argsort(val.ravel())[::-1]:
+                      i,j=np.unravel_index(idx,val.shape)
+                      if val[i,j]<.00001:break
+                      if any(max(abs(i-a[0]),abs(j-a[1]))<6 for a in cases):continue
+                      cases.append([int(i),int(j),int(kind[i,j]),float(val[i,j]),float(x[i]),float(q[j]),V[i,j,:,1].tolist()])
+                      if len(cases)==3:break
+                  out.append(cases)
+                  print('ONE_CLOCK_SCREEN',t,float(val.max()),int((val>.01).sum()),int((val>.1).sum()),flush=True)
+              return out
+          def old():
+              s=inspect.getsource(E.jet_old)
+              a='total=arb(0)';b='total+=ex(u)*d*ang+ex(v)*p*der';assert s.count(a)==s.count(b)==1
+              s=s.replace(a,'total=[arb(0)]*5')
+              ind=next(l for l in s.splitlines() if b in l).split(b)[0]
+              n=['dd=sum(j*(j-1)*c*s**(j-2) for j,c in enumerate(co) if j>=2)/(h*h)',
+                 'for n,vv in enumerate((d*ang,p*der,dd*ang,d*der,-m*m*p*ang)):total[n]+=vv']
+              s=s.replace(b,('\n'+ind).join(n))
+              env=E.__dict__.copy();exec(s,env)
+              return env['jet_old']
+          def series(raw,x,q):
+              X=E.ex(S.X);r=2*E.ex(x)/X-1;T=[arb(1),r];D=[arb(0),arb(1)];DD=[arb(0),arb(0)]
+              for k in range(2,75):
+                  DD.append(4*D[-1]+2*r*DD[-1]-DD[-2]);D.append(2*T[-1]+2*r*D[-1]-D[-2]);T.append(2*r*T[-1]-T[-2])
+              out=[]
+              for h,fields in enumerate(raw):
+                  sums=[arb(0)]*5
+                  for m,c in fields.items():
+                      arg=E.ex(q)*m
+                      sn,cs=arg.sin(),arg.cos()
+                      a,b=(sn,m*cs) if h==1 else (cs,-m*sn)
+                      p=E.dot(c,T);d=2/X*E.dot(c,D);dd=4/(X*X)*E.dot(c,DD)
+                      for i,z in enumerate((d*a,p*b,dd*a,d*b,-m*m*p*a)):sums[i]+=z
+                  out.append(sums)
+              return out
+          def sumjets(jet,coeff,x,q,t):
+              a=jet(t,x,q,0.,0.)
+              for row in coeff[:3]:
+                  b=series(row,x,q);a=[[x+y for x,y in zip(i,j)] for i,j in zip(a,b)]
+              u,v,uu,uv,vv=map(list,zip(*a))
+              N=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]];l=E.dot(N,N).sqrt();N=[z/l for z in N]
+              return [E.dot(u,u),E.dot(u,v),E.dot(v,v)],[E.dot(N,z) for z in (uu,uv,vv)]
+          def eig(a):
+              p,b,r=a;d=((p-r)**2+4*b*b).sqrt();return [(p+r-d)/2,(p+r+d)/2]
+          def exact_case(t,case,jet,b0,bt):
+              i,j,kind,sample,x,q,wv=case
+              gg,b=sumjets(jet,b0,x,q,0.);g,bb=sumjets(jet,bt,x,q,t)
+              a=1/gg[0].sqrt();c=1/(gg[2]-gg[1]**2/gg[0]).sqrt();u=-gg[1]/gg[0]*c
+              def white(a0):
+                  h,m,l=a0
+                  return [a*a*h,a*(u*h+c*m),u*u*h+2*u*c*m+c*c*l]
+              R=white([i-j for i,j in zip(g,gg)])
+              forms=[white([i+s*j for i,j in zip(b,bb)]) for s in (-1,1)]
+              def sign(z):
+                  e=eig(z)
+                  return 1 if e[0]>0 else (-1 if e[1]<0 else 0)
+              if kind in (0,1):
+                  s=sign(forms[kind]);assert s
+                  d,f,e=forms[1-kind];Y=[s*e,-s*f,s*d];den=sum(abs(v) for v in eig(Y))
+                  val=(Y[0]*R[0]+2*Y[1]*R[1]+Y[2]*R[2])/den
+              else:
+                  s=sign(forms[0])*sign(forms[1]);assert s
+                  u,v=map(E.ex,wv);val=s*(u*u*R[0]+2*u*v*R[1]+v*v*R[2])/(u*u+v*v)
+              bound=val*10**9
+              return dict(t=t,x=x,q=q,kind=kind,lower=float(np.nextafter(float(bound.lower()),-np.inf)),upper=float(np.nextafter(float(bound.upper()),np.inf)),
+                          sample=sample,eig=[[str(e) for e in eig(y)] for y in forms])
           def main():
-              part=int(os.environ['SLAB']);bounds=[0.,.25,.75,1.];fine=Path('fine/coupled-state.npz')
-              assert hashlib.sha256(fine.read_bytes()).hexdigest()=='49345ebbbfde43787fb829a5b826d60bd598e0c3d6b17297b9d8c816c88a93a4'
-              with np.load(fine) as z:X=[list(map(ex,S.told)),list(map(ex,z['t']))]
-              p=Path('../upper/canonical-physical-393.npz');assert hashlib.sha256(p.read_bytes()).hexdigest()=='f8d90c0571abd83b687a54009efb7496c28731dbfc262269b6e1b46d6f056a39'
-              with np.load(p) as z:kn=z['fine_knots'];assert len(kn)==393
-              rr=[]
-              for it in range(part,392,8):
-                  l,r=map(float,kn[it:it+2]);s=min(2,int(np.searchsorted(bounds,(l+r)/2,side='right')-1));a,b=map(ex,bounds[s:s+2]);assert bounds[s]<=l<r<=bounds[s+1]
-                  v=measure(s,l,r,list(map(ex,S.wt[s])),X,a,b);v['i']=it;rr.append(v)
-                  p=v['prices'][0]
-                  print('GENUINE_393_PHASE_ERROR',it,l,r,p['relative_differential'],p['gram_with_added_field'],flush=True)
-              f=Path('native-true393-%d.json'%part);f.write_text(json.dumps(rr,separators=(',',':'))+'\n');print('NATIVE_393_SOURCE_ERROR',part,max(v['prices'][0]['relative_differential'] for v in rr),hashlib.sha256(f.read_bytes()).hexdigest())
+              from scipy.linalg import eigh
+              from flint import arb
+              ctx.prec=320
+              l=.015225383132953851;r=.0166015625;n=32
+              ts=[l if i==0 else r if i==n else l+(r-l)*i/n for i in range(n+1)]
+              more=[.0138,.0142,.0145,.0147,.0149,.0150,.0151,.0153,.0155]
+              allts=sorted(set([0.]+ts+more))
+              cfg,bases,zs=P.model();frozen=E.exact_coefficients(allts,cfg,bases,zs);jet=old()
+              xq=[(1.3491585316451813,.5124903407972664),(1.342876777588298,.5124903407972664),(1.3563,.5139)]
+              cert=[];hard=[]
+              def quadratic(a,w):
+                  u,v=w;return u*u*a[0]+2*u*v*a[1]+v*v*a[2]
+              for x,q in xq:
+                  G=[sumjets(jet,co,x,q,t)[0] for t,co in zip(allts,frozen)];g=G[0]
+                  mat=lambda A:np.array([[float(A[0].mid()),float(A[1].mid())],[float(A[1].mid()),float(A[2].mid())]])
+                  d0=[a-b for a,b in zip(G[allts.index(l)],g)]
+                  lam,V=eigh(mat(d0),mat(g));i=int(np.argmax(abs(lam)));sign=1 if lam[i]>0 else -1
+                  ints=np.rint(V[:,i]*2**29).astype(int).tolist();wv=[arb(v)/2**29 for v in ints];den=quadratic(g,wv);values=[]
+                  for t,gt in zip(allts,G):
+                      H=[a-b for a,b in zip(gt,g)]
+                      det=g[0]*g[2]-g[1]**2;ctr=(g[2]*H[0]-2*g[1]*H[1]+g[0]*H[2])/(2*det)
+                      if t:
+                          peak=abs(ctr)+(ctr*ctr-(H[0]*H[2]-H[1]*H[1])/det).sqrt()
+                          hard.append([float(np.nextafter(float((peak*10**9).lower()),-np.inf)),t,x,q])
+                      if t in ts:values.append(sign*quadratic(H,wv)/den)
+                  assert len(values)==n+1
+                  # The positive flattening factor of R2150 lies between .9899 and 1.0101.
+                  # R2292 bounds each fixed relative quadratic test by 4.33733415e-9; the cleared numerator has cosine degree 322.
+                  # Thus the linear-interpolation remainder in the native time angle uses a global second derivative bound.
+                  dtheta=max(E.ex(b)-E.ex(a) for a,b in zip(ts,ts[1:]))/(E.ex(l)*(arb(1)/4-E.ex(r))).sqrt()
+                  error=(322*dtheta)**2*arb('1.0101')*arb('4.33733415e-9')/8
+                  floor=(arb('.9899')*min(v.lower() for v in values)-error)/arb('1.0101')
+                  cert.append(dict(x=x,q=q,v=ints,sign=sign,lowest=float(np.nextafter(float((floor*10**9).lower()),-np.inf)),node=float(np.nextafter(float((min(v.lower() for v in values)*10**9).lower()),-np.inf)),angle_gap=float(dtheta.upper()),remainder=float((error*10**9).upper())))
+              p=Path('actual-early-common-clock-contact.json');book=dict(interval=[l,r],clocks=ts,best=max(hard),same_clock=max(c['lowest'] for c in cert),contacts=cert,metric='physical exact R2151 initial');p.write_text(json.dumps(book,separators=(',',':'))+'\n');print('ORIGINAL_CONTINUOUS_EARLY_FLOOR',book['best'],book['same_clock'],cert,hashlib.sha256(p.read_bytes()).hexdigest())
           main()
-          CLOCKS
-          python -u native_clocks.py &
+          EXACTCONE
+          python -u exact_cone.py &
           child=$!
           while kill -0 "$child" 2>/dev/null; do
             for j in $(seq 1 250); do
@@ -142,7 +220,7 @@ jobs:
             done
             if kill -0 "$child" 2>/dev/null; then
               (
-                cd "$RUNNER_TEMP/readout-repo"
+                cd "$RUNNER_TEMP/rules-main"
                 until git pull --rebase origin main; do sleep 10; done
                 git diff --exit-code 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
                 echo "READ_HEAD $(git rev-parse origin/main)"
@@ -152,27 +230,7 @@ jobs:
           wait "$child"
       - uses: actions/upload-artifact@v4
         with:
-          name: native-true393-${{ matrix.slab }}
+          name: physical-early-common-contact
           path: |
-            ${{ runner.temp }}/data/native-true393-*.json
-            ${{ runner.temp }}/data/native_clocks.py
-  reduce:
-    needs: polar
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: native-true393-*
-          path: parts
-      - run: |
-          python - <<'SUM'
-          from pathlib import Path
-          import json,hashlib
-          fs=sorted(Path('parts').rglob('native-true393-*.json'));assert len(fs)==8
-          z=sorted((r for f in fs for r in json.loads(f.read_text())),key=lambda a:a['i']);assert [r['i'] for r in z]==list(range(392))
-          rows=[dict(i=r['i'],t=r['interval'],e=r['prices'][0]['relative_differential'],groups=r['prices'][0]['groups']) for r in z];worst=max(rows,key=lambda d:d['e']);p=Path('whole393-true-differential.json');p.write_text(json.dumps(dict(worst=worst,rows=rows,source=[hashlib.sha256(f.read_bytes()).hexdigest() for f in fs]),separators=(',',':'))+'\n');print('WHOLE393_TRUE_DIFFERENTIAL',worst,hashlib.sha256(p.read_bytes()).hexdigest())
-          SUM
-      - uses: actions/upload-artifact@v4
-        with:
-          name: whole393-true-differential
-          path: whole393-true-differential.json
+            ${{ runner.temp }}/actual-early-common-clock-contact.json
+            ${{ runner.temp }}/exact_cone.py
