@@ -210,7 +210,7 @@ jobs:
           cd "$RUNNER_TEMP"
           cat > triple.py <<'THREEROOTS'
           """Certify three simple actual characteristic times, their spatial brackets, and a finite transverse chirp Gram."""
-          import hashlib,json,math
+          import hashlib,json,math,sys
           from fractions import Fraction
           from pathlib import Path
           import numpy as np
