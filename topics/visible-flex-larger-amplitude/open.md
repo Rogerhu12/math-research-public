@@ -4,6 +4,8 @@
 
 [本次精简前的完整open台账](https://github.com/Rogerhu12/math-research-public/blob/4497af2eea1e44770048b3845776b33ebd85bfbf/topics/visible-flex-larger-amplitude/open.md)保留每条旧命题、原始输入、失败预算、未返回任务与此前历史链。本页精简导航，不注销任何责任。
 
+[R2325](results/R2325-one-ppm-on-the-full-twelve-direction-motion-of-the-fixed-sphere.md) 已封完此前余下的 333 根，十二个足幅位置场及零场的整个凸包都满足全域一 ppm 与厚度要求。R2317 的固定三接触下界仍在，须继续解凸包外的新位置场。[R2211](results/R2211-a-second-order-material-net-for-nonlinear-corrections-to-the-complete-fixed-sphere.md) 的同一连续混合运动已有[六帧网格](results/R2239-six-downloadable-and-exactly-checked-meshes-of-the-r2211-sphere.md)。[R2235](results/R2235-bivariate-cubic-corrections-on-three-world-coordinate-planes.md) 用投影到三个坐标平面的三次样条，在 28 钟共同独立格上四层实测 $1.458572278,1.340359187,1.333037473,1.434289467$ ppb；第四层反升，未达 $.01$ ppb。
+
 ## 本次接续的当前主线
 
 当前主线采用 R2142 第三层和 R2151 锁定的物面及参考度量。[整域度量](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md)、[全时法管](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md)、[五帧网格](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) 已具备。R2167 第四层及 R2265 第五层都在这张初面上。R2297 已证全幅十二方向的几何，R2301 在 $1734$ 钟测得 $1.474880$ ppb。集中解决同一初面、度量、参数、时段的整身加密至 $0.01$ ppb，并核实最终层的全域约束。R2186 的改初面设计单独验收，不计为旧序列的一层。R2080 的另一张精确极帽仍需整肩匹配。下列旧入口保留各自的适用范围。

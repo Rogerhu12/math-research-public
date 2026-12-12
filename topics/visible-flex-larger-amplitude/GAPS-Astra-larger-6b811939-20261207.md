@@ -38,6 +38,8 @@ R2163 已从这张锁定的细层球面导出 $t=0,1/4,1/2,3/4,1$ 的五份真�
 
 ## 同一物面上进一步加密
 
+[R2325](results/R2325-one-ppm-on-the-full-twelve-direction-motion-of-the-fixed-sphere.md) 已封完此前余下的 333 根，十二个足幅位置场及零场的整个凸包都满足全域一 ppm 与厚度要求。R2317 的固定三接触下界仍在，须继续解凸包外的新位置场。[R2211](results/R2211-a-second-order-material-net-for-nonlinear-corrections-to-the-complete-fixed-sphere.md) 的同一连续混合运动已有[六帧网格](results/R2239-six-downloadable-and-exactly-checked-meshes-of-the-r2211-sphere.md)。[R2235](results/R2235-bivariate-cubic-corrections-on-three-world-coordinate-planes.md) 用投影到三个坐标平面的三次样条，在 28 钟共同独立格上四层实测 $1.458572278,1.340359187,1.333037473,1.434289467$ ppb；第四层反升，未达 $.01$ ppb。
+
 [R2297](results/R2297-full-strength-normal-tubes-for-all-twelve-fifth-level-position-directions.md) 已将原余下的 $3730$ 个曲率根全部封闭，R2265 的两个真实全幅第五层运动均全时保住 $\operatorname{reach}\ge .3308$ 和两项位移。[R2301](results/R2301-direct-continuous-time-selection-of-twelve-physical-directions.md) 在同度量的十二个物面方向上按当前时刻连续选择，$1734$ 个独立时刻的格点最大值从 $1.679177$ 降至 $1.474880$ ppb，第二次更新略升至 $1.474896$ ppb。该族已通过全域曲率检验。[R2305](results/R2305-signed-metric-tests-for-the-full-twelve-direction-sphere.md) 的全域 1 ppm 证书覆盖三谱足幅与九样条各取 $1/16$ 幅度的凸包，足幅十二方向第一轮通过 $13604/20736$ 根。足幅的区间包围和实际精化是两件事。
 
 固定同一初面改用三维空间形变，[R2195](results/R2195-a-continuous-nonlinear-ambient-correction-on-the-fixed-fourth-level-sphere.md) 的 $263$ 钟独立读数从 $1.681712395$ 降到 $1.635641229$ ppb。[R2199](results/R2199-three-compact-cubic-position-corrections-on-the-fixed-material-sphere.md) 的三级局部三次场在 $38$ 钟降至 $1.539617288$ ppb，严格的整域上界仍为 $.980$ ppm。[R2203](results/R2203-a-material-tangent-net-permits-larger-whole-sphere-cubic-corrections.md) 把护栏放到 $.998$ ppm，独立 $84$ 钟上第三层 $1.501231329$、第四层 $1.502104998$ ppb。不同审计时刻的数值不能拼成一条严格递减序列。
