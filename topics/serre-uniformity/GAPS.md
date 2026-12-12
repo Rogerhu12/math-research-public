@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-a-height-free-count-from-one-rotation-character-on-all-markings**](results/R2119-a-height-free-count-from-one-rotation-character-on-all-markings.md) 已证明。只固定实际旋转的一个可检出商，阶 d。原有理 j 的总数至多 (43/3)d p^{2n−1}(p−1)，同时计入任意高度、整点和所有分母。首个双倍层的纯 p 商在 h_K=o(p³)、无浅极点且 p 不除类数时唯一，故同一实际域合计 O(p³)；极点任意时温和层也给出不依赖分母的计数。
+
+点数界还容许单个曲线。须把变化的实际商一起限制，或从同时相交的圆盘排除最后一个解。
+
 [**R2119-simultaneous-inert-kummer-detection-beyond-the-full-lower-torsion-tower**](results/R2119-simultaneous-inert-kummer-detection-beyond-the-full-lower-torsion-tower.md) 已证明。每个在温和域上绝对不可约、行列式圆分且原迹 Kummer 类非零的二维剩余商，在加入整个低层 Jacobian 的全部 p 幂挠点和 H_p 后仍保留非零 Kummer 同态。指定惰性共轭后，两两不同至剩余共轭的 s 个系统同时检出的相对比例至少 (1−1/p)^s。
 
 要把这些正密度检出条件变成对实际极点的强制条件。仍需证明实际迹的 Kummer 非整除，或避开该输入。

@@ -1,0 +1,43 @@
+# A height-free count using only one rotation quotient
+
+Take either the full level-$p$ marking ($n=k=1$) of [the cubic theorem](R2119-a-cubic-class-number-range-for-actual-rotation-support-on-full-markings.md) or the diagonal quotient of [the doubled-level theorem](R2119-a-quartic-class-number-range-for-the-diagonal-at-twice-the-attained-depth.md) ($n\le k\le 2n,\ k\ge2$). Write $T$ for the projective nonsplit Cartan, $U=1$ in the first case and the antilinear subgroup there in the second. Let $\mathcal B$ be the two-component projective frame curve modulo $U$. The actual $G_K$ action on a basis point in this quotient is by right translation via the diagonal $A:G_K\to T$.
+
+Fix a character $\lambda$ of $T/T[b]$ of order $d>2$, and fix the composite $\theta=\lambda A$. In the doubled case assume $p^{k-1}\mid d$. The field $K$, including the choice of compatible orientation, is fixed. Assume the CM projection for this character on some simple modular factor is nonzero as in the cited theorems. One need not prescribe the kernel part of the marking character $A$. The CM projection in question uses only the field cut out by $\theta$ and the corresponding CM conductor: in the wild case the character is faithful on the last Cartan line and hence detects each nontrivial pole inertia group in the diagonal quotient. In the first case the conductor away from $p$ is one.
+
+**Theorem (proved).** Over all actual sources with this single character identification the number of distinct rational $j$-invariants satisfies
+$$
+                 \#\{j\}\ \le\ \frac{43}3\,d\,p^{2n-1}(p-1).        \tag{1}
+$$
+There is no height bound or denominator support imposed in this count. In the wild case the same assertion holds if instead one assumes just that the corresponding point space has dimension at most one on a matched system. In this alternative the term matched at general $k$ means that the modular differential occurs with the indicated $U$-invariance and $\lambda$-weight.
+
+## 1. A common equation
+
+Normalize the action of complex conjugation on the frame point $P\in\mathcal B$ to $cP=Pw$ for one fixed $w\in T\iota$ of determinant square class $-1$. This works for all sources: within the reversing coset two elements of this determinant square class differ by a square of $T$, and conjugation by $T$ gives precisely these changes. It does not change $A$.
+
+There is one linear combination of the two opposite logarithms whose differential is nonzero on **both** geometric components and which vanishes at every such $P$. Here are details to make the dependence on the single character precise. On the full projective curve take the rational map of a detecting factor, with the coefficient projector at the specified embedding. Translate and project to the $\lambda$-weight by the finite group algebra, as in [the two opposite logarithms](R2119-all-actual-nonquadratic-weights-and-every-logarithm-in-the-cubic-range.md) and the diagonal theorem. This gives a nonzero differential $\omega$ on $\mathcal B$ since the right torus action agrees on the CM orbit with the local units at $p$. Indeed a zero projected map would give zero after the inertia Fourier sum, and then after the whole CM sum. For the point-space alternative use any nonzero differential of the stipulated type, with its rational Hecke maps extended along the embedding. Use a cusp in each component as base, which is equivariant after rationalizing by Manin–Drinfeld.
+
+The evaluation of the projected map at $P$ is a point with coefficient scalars of weight $\theta$ over the field of this character, since every $\gamma\in G_K$ acts by $A(\gamma)$ on $P$. The map for $w\omega$ evaluates to its complex conjugate on points alone. The point spaces have dimension at most one by hypothesis or the rank theorems above. Thus for $d\nmid4$ the pairs of scalar logarithms at seven lie on a common line, taking any line through zero if they all vanish. The resulting nontrivial linear combination of the two differential forms is nonzero on each component. Indeed they are individually nonzero on both since $T$ exchanges the components, and they have distinct weights on $T^2$. When $d=4$ in the first case, choose the projected map nonzero on the detected reference packet and use [the quartic noncancellation argument](R2119-all-actual-nonquadratic-weights-and-every-logarithm-in-the-cubic-range.md). The two reference logarithms of the opposite vectors are independent over algebraic coefficients. Therefore the resulting combination is again nonzero on both components, even if the two restrictions are proportional. The determinant argument uses only the projected action $\theta$ and the fixed $w$, not the entire field of the basis.
+
+For each source there are at least $|\ker\lambda|=|T|/d$ distinct points of $\mathcal B$ satisfying the *same* equation: translate $P$ by elements of that kernel. Both logarithms are unchanged, without needing the new point to have the same $w$. There is no stabilizer since the source is non-CM and $U$ meets $T$ trivially. Distinct invariants give disjoint sets.
+
+## 2. Counting all the relevant disks at seven
+
+Both components have good reduction over an unramified field at seven. The frame cover at prime-to-seven level is smooth, and quotienting on a component by the $p$-group $U$ is tame. The action in the interior is free, since stabilizers of projective markings come from elliptic automorphisms. At the cusps tame invariants give the smooth quotient. On each component the degree to the invariant line is the modular index
+$$
+                   I=\frac12(1-p^{-2})p^{2n+k}.
+$$
+The same degree holds after reduction by the moduli description, or constancy of degree of the pulled-back line bundle. Also $2g-2\le I/6$ by the modular genus formula.
+
+Seven is never a pole since a pole must be $\pm1\bmod p$. Thus only disks above the seven affine rational invariant residues need to be counted, at most $7I$ per component over the geometric residue field. At seven the ramification index of each marked point is at most three: on attaining good reduction inertia acts through automorphisms of an elliptic curve in characteristic seven, of order at most three modulo the scalar sign. This also holds after translation or quotient. A point in a disk with an integral parameter $z$ centered at an unramified lift therefore has $v_7(z)\ge1/3$. There is no requirement on its residue field degree.
+
+On each component separately scale the common logarithmic equation by a nonzero constant so its differential reduces to a nonzero regular differential. This is possible over a finite coefficient extension by the integral differential lattice of the smooth model. In a disk with order of vanishing $r$ of that reduction, write the differential as $\sum_{i\ge1} a_i z^{i-1}dz$. Its primitive on the disk is the abelian logarithm equation up to its constant value at the center. The coefficient $a_{r+1}$ is a unit and all are integral. In valuation radius $1/3$ the normalized valuation at index $r+1$ is at most $(r+1)/3$. For $i>2(r+1)$ it is strictly larger, since
+$$
+                   i/3-v_7(i)\ge i/3-(i-1)/6.
+$$
+Thus there are at most $2(r+1)$ zeros with multiplicity by Strassmann's theorem, independently of the constant. Summing over disks, then over the two components, gives at most $4(7I+I/6)$ zeros under consideration. Divide by $|T|/d=(p+1)p^{k-1}/d$ to obtain (1).
+
+## 3. Two ways to discard the rest of the marking
+
+At level $p$ write $m=(p+1)/b$, $t=b h_K/w_K$. For any $d\mid m$, $d>2$, the condition $6\cdot2^{\omega(d)}(m/d)t<\gamma(Y)$ suffices for (1) by the cubic theorem. In particular for fixed such $d$ the range $h_K=o(p^2)$ suffices and the count per character is $O_d(p^2)$ even with arbitrary true poles. The number of distinct composites with the chosen target and the prescribed inertia is at most $|\operatorname{Cl}(K)[d]|$: their ratios are unramified over $K$, so this follows by the structure theorem for finite abelian groups. This gives the corresponding count at a fixed field without prescribing those composites.
+
+At $n=1,k=2$ and $C=1$, set $d=p$. The sufficient inequality there becomes $12((p+1)/b)(b h_K/w_K)<\Gamma$. In particular it holds along $h_K=o(p^3)$. Again the number of choices of the character with its fixed inertia is at most $|\operatorname{Cl}(K)[p]|$. When $p\nmid h_K$ there is at most one, giving the $O(p^3)$ bound for all such sources at this $K$, including integral invariants. The orientation is normalized by the local character at $p$, by exchanging the two torus identifications if necessary. The argument counts candidates and does not exclude a remaining isolated point.

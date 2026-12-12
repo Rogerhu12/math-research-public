@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：c8062b19659f6bf7ecb74329f736610fe024d479。
+最近读过 README 的提交：42aa0926cbc62a20e65ed93b7c59eba95b6a0596。
 
 ## 近期已证明
+
+- [**R2119-a-height-free-count-from-one-rotation-character-on-all-markings**](results/R2119-a-height-free-count-from-one-rotation-character-on-all-markings.md) 已证明。只固定实际旋转的一个可检出商，阶 d。原有理 j 的总数至多 (43/3)d p^{2n−1}(p−1)，同时计入任意高度、整点和所有分母。首个双倍层的纯 p 商在 h_K=o(p³)、无浅极点且 p 不除类数时唯一，故同一实际域合计 O(p³)；极点任意时温和层也给出不依赖分母的计数。
 
 - [**R2119-simultaneous-inert-kummer-detection-beyond-the-full-lower-torsion-tower**](results/R2119-simultaneous-inert-kummer-detection-beyond-the-full-lower-torsion-tower.md) 已证明。每个在温和域上绝对不可约、行列式圆分且原迹 Kummer 类非零的二维剩余商，在加入整个低层 Jacobian 的全部 p 幂挠点和 H_p 后仍保留非零 Kummer 同态。指定惰性共轭后，两两不同至剩余共轭的 s 个系统同时检出的相对比例至少 (1−1/p)^s。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-all-tame-principal-parts-of-the-wild-difference-at-a-shallow-pole**](results/R2119-all-tame-principal-parts-of-the-wild-difference-at-a-shallow-pole.md) 已证明。在每个浅极点 q，高层野差为主除子会给出 p−1 个指定极部的函数；第 j 个在各父点有纯 j(q−χ_K(q))/p 阶极部，系数保留野方向。模 q 全部检验等价于在分歧整数环模 q 上平凡，特征零有收敛级数的充要判据。含 q=2p−1 和惰性父点相交。
 
-- [**R2119-a-class-number-formula-for-the-unit-of-the-actual-maximal-order-trace**](results/R2119-a-class-number-formula-for-the-unit-of-the-actual-maximal-order-trace.md) 已证明。p≡1 mod4 的二次模单位在每个惰性最大阶迹上的指数由 h(p)h(−pd) 与定标项精确给出，尤其适用于实际符号域。单个点相对平均值的偏差为全局单位，各实对数由部分理想 ζ 和给出。p≡1 mod8 时定标函数本身是范数一函数的平方。
-
 ## 当前缺口和工作文件
 
-要把这些正密度检出条件变成对实际极点的强制条件。仍需证明实际迹的 Kummer 非整除，或避开该输入。
+点数界还容许单个曲线。须把变化的实际商一起限制，或从同时相交的圆盘排除最后一个解。
 
-利用单一匹配权限制同一局部标记的全部可行原点，并考察所有极点均避开检测的情形。
+比较不同阶的商对同一有理不变量及极点深度的约束，研究符号域变化时的联合计数。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
