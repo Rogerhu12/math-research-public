@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2502（All Witt depths of the full Heegner derivative on the same study-prime quaternion lattice）**。任意深 $m$、$p^m\mid q+1$，完整 Hilbert 一阶导数等于同格单一谐 theta 的基本系数除 $2(-d)^{L/2}$，不升 $p$ 水平。$2\le m\le p-2$ 取 $L=p^{m-1}-1$，一般取充分大 $p^M-1$。非零含非单位即原主部有限。[完整证明](results/R2502-all-witt-depths-of-the-full-heegner-derivative-on-the-same-study-prime-quaternion-lattice.md)。
+
 - **R2501（One harmonic lift on the two local dual lattices reads inert and ramified full Heegner traces）**。取 R2498 的物理二阶导数定调和提升，同一权 $7/2$ 整级数在 $p$ 局部对偶格有整伴随 $p^{-1}U_p$。基本指标 $d,pd$ 分别读惰性、分歧辅助域的实际完整 Hilbert 导数，分歧公式为 $[T^{pd}]\Theta/p=(d/2)S_{pd}$，保第二位且不除类数。任一读数非零即原主部为零。[完整证明](results/R2501-one-harmonic-lift-on-the-two-local-dual-lattices-reads-inert-and-ramified-full-heegner-traces.md)。
 
 - **R2500（One-place Gaussian point realization and the necessary reduction index and height of any common obstruction）**。单个高斯地方可给两条曲线全深度检验。任何局部失败的研究素数集强制 $T=\prod p^{t_p}$ 整除约化指数，真点秩四给 $\ell\gg T\log^2(2T)$。指定共同槽的八个独立点给 $\ell\gg T\log^4(2T)$。[完整证明](results/R2500-one-place-gaussian-point-realization-and-the-necessary-reduction-index-and-height-of-any-common-obstruction.md)。
