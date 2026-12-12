@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：cecf969573389a80cd50691b09df792620a519d2。
+最近已读公开根与本题 README 的提交：2e01661fdabbcd67abacf4061488ca633d0ac0a8。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [联解改用腰内标记](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-moving-marked-point-from-the-best-sampled-interior-sign-orbit) 末标v=.008207增.000131，独谱.00045209劣于父.00039133；续放共同尺度。
 
-[0.81ppm与整时开腰带](results/R940-the-thick-area-motion-has-an-open-strip-with-exact-full-metric-for-the-entire-time-interval.md) 同一闭球D₀<2.98、全程管≥.298，两末材签>.89981294492且异像，双端全谱和全时面积误<.81ppm，腰带开集整时全谱精确。也可在中途用非平面腰，两帽剪切待解。
+[同刻体积差和三份真网格](results/R940-a-specified-common-witness-time-and-three-material-meshes-on-the-linked-disk-path.md) t=431/432标差>.8960395135、代数体积增>.0117691382；若初管.29866且嵌入则异像差>.0004764096。整时证在复查。
 
 [正三次参数钟原样插结](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#knot-insertion-at-fixed-time-and-fixed-central-metric-for-the-positive-parameter-spline) 18→36段控列中心不动，289时谱.00231971、肩焦1.002344仍过，瓶颈转至终前。
 

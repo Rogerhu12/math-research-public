@@ -451,3 +451,5 @@
 - 2026-12-12 01:34:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 偶阶半周原函数的末项两端须独立包围，已暂撤 7.5、3.25、0.81 ppm 端球及相应桥、6270、4540、2848 ppm 整时证书的严格性，正逐片复核。
 
 - 2026-12-12 01:38:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[正三次参数钟原样插结](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#knot-insertion-at-fixed-time-and-fixed-central-metric-for-the-positive-parameter-spline) 18→36段控列中心不动，289时谱.00231971、肩焦1.002344仍过，瓶颈转至终前。 原始曲线保留，追两端实钟。
+
+- 2026-12-12 01:40:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 [同刻体积差和三份真网格](results/R940-a-specified-common-witness-time-and-three-material-meshes-on-the-linked-disk-path.md) t=431/432标差>.8960395135、代数体积增>.0117691382；若初管.29866且嵌入则异像差>.0004764096。整时证在复查。 体积由15阶奇次独立积分，管半径推论已明确前提。
