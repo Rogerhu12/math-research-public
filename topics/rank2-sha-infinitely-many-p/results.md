@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2579（A real Selmer line gives the exact alternative between point norms and capitulation of the entire original primary group）**。固定反射与 Hilbert 90 从原整迹得到在 $q$ 严格的有理 Selmer 线 $\ell_q$。实 $r$ 次域点范数模 $r$ 若为 $\ell_q$ 则整个通常主群限制核零，若为零则限制核恰为 $\ell_q$ 的阶 $r$ 像。先并入固定点分域，多源分域次数指数的余项等于这些限制核张成维数的二倍。[完整证明](results/R2579-a-real-selmer-line-gives-the-exact-alternative-between-point-norms-and-capitulation-of-the-entire-original-primary-group.md)。
+
 - **R2578（A simultaneous zero genus component over growing tame fields for a density-one set of study primes）**。密度一 $p$，取 $q\asymp p^{2+\eta}$、$q\equiv1\bmod p$，任意预定多星图属扭解析秩零且归一中心值为 $p$ 单位。$E_{34}$ 在全 $q$ 导子 $p$ 环类塔与可增长多二次底域添 $\sqrt q$ 后通常 Selmer 及主部均不增长。另以 Jaswal 解析恒等式为条件得整偶角色环 $Q^2=qAA^\iota$ 及全 $2p^j$ 分支单位。[完整证明](results/R2578-a-simultaneous-zero-genus-component-over-growing-tame-fields-for-a-density-one-set-of-study-primes.md)。
 
 - **R2577（Exact full primary division on general ray extensions using one short sided character）**。密度一原 $r$ 上 R2573 的每个单侧短射线均能叠加任一互素正则驯 $r^m$ 级射线，无需反圆分性。至多 $u\le(r-1)/2+O_\eta(r^{31/102+\eta})$ 个斜率例外，顶层通常 Selmer 和 Sha 均限制等于乘 $r$ 的像，余限制满射。若每 CM 槽初阶 $d$，顶层剩余维数 $2d$，有限商原每个正长度恰多一，再补初等群。以矩阵及范数理想直接证明。[完整证明](results/R2577-exact-full-primary-division-on-general-ray-extensions-using-one-short-sided-character.md)。
