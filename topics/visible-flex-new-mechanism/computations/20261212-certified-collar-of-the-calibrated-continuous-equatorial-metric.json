@@ -1,30 +1,32 @@
 {
-  "precision": 168,
-  "angular_order": 15,
-  "quadrant": 120,
+  "precision": 184,
+  "angular_order": 17,
+  "quadrant": 60,
   "joint_time_sections": {
-    "radial_add": [],
     "angular": 60,
-    "extra_width": ".00003",
+    "radial_add": [],
     "correction": {
       "id": 16619300918,
       "zip": "73169a0869d3c8b98e3771e91173f4b835d9a3672795b30a060a23adea910fb1",
       "sha": "90a4a9579dbff823814138fed2141abf775858b41328a910ca4a2da1c47032ef"
     },
-    "physical_integrals": {
-      "spatial": [
+    "joint_area_energy": {
+      "quadrant": 60,
+      "order": 17,
+      "parts": [
         [
-          5,
-          120
+          0,
+          18
         ],
         [
-          9,
-          240
+          18,
+          36
+        ],
+        [
+          36,
+          54
         ]
-      ],
-      "temporal_subdivisions": 3,
-      "gauge_radius": ".298832",
-      "bending_energy": true
+      ]
     }
   }
 }
