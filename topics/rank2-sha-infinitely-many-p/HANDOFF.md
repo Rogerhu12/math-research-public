@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：decef0bb5a04a2536411623d58b04c0abec9d4a2
+最近读过的提交：9dd6ee844721d3d8f6ec20ed66ea32438471e284
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2546：Square-root many independent complete Heegner witnesses with private ramified primes and all three local splitting types
-
-从任一赋值 $v<m$ 的完整非零种子，可保有限旧局部分歧与单位平方类，得到判别式 $\le X$ 的 $\gg\sqrt X/\log X$ 个线性不交见证，各有私有分歧素 $L\asymp\sqrt X$ 且赋值 $\le v$。由半整权系数下界、导子范数排有限平方类，再用 $U(L)-(a_L-1)V(L)$ 与 Sturm 界。亦有同一无限列上所有有限三值分裂表。[完整证明](results/R2546-square-root-many-independent-complete-heegner-witnesses-with-private-ramified-primes-and-all-three-local-splitting-types.md)。
-
 ### R2547：One unweighted tame CM orbit realizes all genuine division digits with height independent of the study prime apart from its logarithm
 
 固定非分歧态射的每个原始未加权 CM 点同时给两个单位，tame 共轭读数为 Teich 双曲线。六项覆盖第一位，长度至多九的真群环算子同时给两分量同一一阶进位。任意精度 $N$ 可由高度 $O_f(81^N\log r)$ 的真实点实现，固定 $q$ 进图与全部 $r$ 进目标有稠密乘积闭包。[完整证明](results/R2547-one-unweighted-tame-cm-orbit-realizes-all-genuine-division-digits-with-height-independent-of-the-study-prime-apart-from-its-logarithm.md)。
+
+### R2548：A fixed-Jacobian local-global theorem for twisted elliptic normal curves with one extra place
+
+任意固定 $E/\mathbf Q$ 含 CM，$n$ 仅含充分大素因子，度 $n$ 的中心单代数中有指定 Jac 的扭椭圆正规曲线当且仅当每处 $\operatorname{ord}[A]_v\mid\exp(E(\mathbf Q_v)/n)$。给一个共同辅助素的逼近及完整常数核、指数。[完整证明](results/R2548-a-fixed-jacobian-local-global-theorem-for-twisted-elliptic-normal-curves-with-one-extra-place.md)。
