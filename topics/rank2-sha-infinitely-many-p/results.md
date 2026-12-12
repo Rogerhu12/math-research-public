@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2359（The actual toric augmentation order gives the cardinality of the entire auxiliary primary group）**。密度一 $r$ 的众多辅助 $p$ 上，定四元函数下推 $A$ 给 $w=\mathrm{ord}_{X=1}(A\bmod r)=v_r\#\Sha(B/\mathbf Q)$。整个辅助 $r$ 主部为维 $w$ 的初等群。$\dim\mathrm{Sel}_r\le w\le r-2-(1-o(1))\sqrt r$。实际二阶二项式和非零即原通常 $r$ 主部为零。[完整证明](results/R2359-the-actual-toric-augmentation-order-gives-the-cardinality-of-the-entire-auxiliary-primary-group.md)。
+
 - **R2358（The full original prime Selmer group as the polarization kernel on a finite usual Tate–Shafarevich group at density-one primes）**。密度一的原研究素数 $r$ 有众多普通辅助 $p$，反射域范数核 $B$ 解析秩零且整个通常 Sha 有限。原 $\mathrm{Sel}_r(E_{225}/\mathbf Q)$ 恰为 $\Sha(B)\to\Sha(B^\vee)$ 自然极化的核。若核仅 $r^2$ 即原通常 $r$ 主部为零。另得全普通反圆分野塔点群等式。[完整证明](results/R2358-the-full-original-prime-selmer-group-as-the-polarization-kernel-on-a-finite-usual-tate-shafarevich-group-at-density-one-primes.md)。
 
 - **R2357（Polynomial rotations with exact native gcd and pairwise disjoint quadratic exterior denominators）**。用 $O(\log N\log\log N)$ 个多项式大小的旋转，所有前缀同时保留第一格两型精确公分母、普通二次逆与惯性一次逆。各方向在 $N^8$ 以上的分母两两互素，且几乎达到全部圆分因子的总高度 $\sim B N^2\log N/(2\pi^2)$。显示单个巨大分母可完全落在互不相交的外素数上。[完整证明](results/R2357-polynomial-rotations-with-exact-native-gcd-and-pairwise-disjoint-quadratic-exterior-denominators.md)。
