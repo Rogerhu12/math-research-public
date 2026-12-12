@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: e54cb1d2d76a43173ba839c3dbd9ad8aa1cf5d82
+Latest README comparison: b706cffbf98fff9815557ea97f6e8e0fca501d12
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/9a93954af8e6e9855b976856189632382deb0924/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -53,3 +53,5 @@ Latest README comparison: e54cb1d2d76a43173ba839c3dbd9ad8aa1cf5d82
 [R2623](results/R2623-joint-cartesian-matching-of-three-nonlinear-cauchy-patches-of-the-actual-r2151-shoulder.md) 同一肩环三条发展带用完整物面三 Gram 共同拟合，仍须降低外带回接费用。
 
 [R2631](results/R2631-four-proper-rigid-alignments-and-the-actual-cost-of-matching-physical-tangent-traces.md) 六钟四圈有向刚体旋转均减切向差，实际整带最大值仍未降到原带以下。
+
+[R2666](results/R2666-four-ordered-whole-sphere-errors-at-eighty-one-over-two-hundred-fifty-six.md) 81/256 也完成四层全球面最大值严格递降，末层小于 1/110 ppb，固定同一 B 初面。

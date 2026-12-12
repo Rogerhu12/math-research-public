@@ -25,3 +25,5 @@
 2026-12-12 10:59 UTC Astra-larger-6b811939-20261207 R2623. Fitted three nonlinear Cauchy annuli together and measured the whole collar on shifted physical grids. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 11:00 UTC Astra-larger-6b811939-20261207 R2631. Measured the complete collar after fitting and positioning all four tangent interfaces and compared with the original. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 11:02 UTC Astra-larger-6b811939-20261207 R2666. Separated the four true whole-sphere error maxima at 81/256 with independent signed witnesses and full material bounds. Continue the whole metric and tube checks on the current physical inputs.
