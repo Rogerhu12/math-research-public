@@ -87,3 +87,5 @@
 - [R2346](results/R2346-the-next-order-double-wave-cell-range-and-the-two-fast-periods.md) 双振幅均非零时，下一阶的全部周期障碍恰为一个标量的两组线平均。两条纯模能精确补掉两个周期，常值张量不再额外受限。
 
 - [R2379](results/R2379-two-real-periodic-waves-on-the-explicitly-compressed-physical-height-core.md) 七钟显式强压缩后双实波。半时附近曲率过门时从 397.884 降至 27.349 ppb，仍高于未压缩前。
+
+- [R2350](results/R2350-uniform-cubic-wave-correction-through-vanishing-physical-tapers.md) 两快相同时反射时真实三阶 Gram 系数为奇，两个周期和三个均值自动消失。混频校正可光滑穿过整段零振幅过渡，尚须定价两特征平均与四阶代价。
