@@ -419,3 +419,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.806.** [The full split slope on all three preimages and joint lower bounds at the same degrees](results/R57-806.md). 对 U、A 和 W、A 两对，逐阶先取真实分母的较小者，其极限上斜率与 1/(p−1) 之差仍按素数可求和。用两个同时具有不同矩表示的强制超越序列消除了额外直线。
 
 - **R57.807.** [Almost every degree requires high transverse order in the whole-plane lift](results/R57-807.md). 对角元 3 版本中，每组固定高斯方向的次线性阶展开仅在密度零的次数可能成立。两行可同时取任意接近一的覆盖密度和固定正线性下界，证明用两条核线的 Fourier 对偶、共轭赋值和联合插值。
+
+- **R57.808.** [Exact common representatives for edge constraints and their two natural boundaries](results/R57-808.md). 任一固定偶宽在整核下可变动的理想恰由一个二项式公因数给出。两行的强制余数可按固定有理比例在所有次数同时对齐，规范代表和还原后的级数各有显式自然边界。
