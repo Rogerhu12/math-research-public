@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-dyadic-saving-in-the-joint-angular-defect**](results/R2119-the-dyadic-saving-in-the-joint-angular-defect.md) 已证明。在前一联合计数中剥离两个伯努利族强制的 2 幂，局部及全局饱和奇角的统一下界提高为 1.49p/log p。
+
+这给出非零角的下界，仍需检查它们对偶权上的同时相容条件。 先检验好约化的整个双权区间内，互反律产生的约束是否为形式恒等式。
+
 [**R2119-many-saturated-odd-angles-in-the-two-cm-comparison-rows**](results/R2119-many-saturated-odd-angles-in-the-two-cm-comparison-rows.md) 已证明。在两个 CM 比较行，至少 (½ log(π²/√D₀)−o(1))p/log p 个奇角同时局部及全局饱和，两行都可取常数 0.79。无需伯努利正则性。
 
 有许多饱和角仍允许全部必要的类数增长。须把非零局部化同其它必要同余联立。 以全部坐标差比间的局部 Hilbert 符号检测随提升变化的剩余限制。
