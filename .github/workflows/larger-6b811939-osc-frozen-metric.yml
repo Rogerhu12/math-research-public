@@ -1,4 +1,4 @@
-name: Develop one physical polar disk across the fixed shoulder seam and curvature transition
+name: Differentiate the true height development and fit the physical cap and shoulder Gram entries
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -13,7 +13,7 @@ jobs:
       matrix:
         section: [0,1,2]
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 240
     env:
       SECTION: ${{ matrix.section }}
       OPENBLAS_NUM_THREADS: '2'
@@ -210,6 +210,91 @@ jobs:
               return dict(grid=[nr,nq],input=before,corrected=after,darboux=float(np.max(abs(residuals))),min_gauss=float((KD/D).min()),
                           max_gauss=float((KD/D).max()),min_vertical_normal_sq=float(gap.min()),rim_changes=jets,
                           position_change=float(np.linalg.norm(field,axis=-1).max())),diff
+          class ActualFit:
+              def __init__(self,L,curve,t,degree,freq,nr,nq):
+                  self.y=np.linspace(0,1,nr+1);self.q=2*np.pi*np.arange(nq)/nq;self.r=chart.limit*self.y
+                  self.zero,self.u=physical_jets(L,curve,self.y,self.q,t);self.metric,self.ch,self.KD=intrinsic(self.zero)
+                  self.degree,self.freq=degree,freq;self.basis=dictionary(self.y,self.q,degree,freq)
+              def state(self,coeff,jac=False):
+                  u=self.u;b=self.basis;r=self.r;E,F,G,D=self.metric;ch=self.ch
+                  z=u[:,:,:,2]+b@coeff
+                  hu,hv,gap,H=geometry(z,self.metric,ch)
+                  if np.min(gap)<1.e-7:raise ValueError('graph')
+                  U,V=z[...,1],z[...,2]
+                  a=np.sqrt(E-U*U);bb=(F-U*V)/a;cc=np.sqrt(G-V*V-bb*bb)
+                  old=u[:,:,1,:2];oi=np.linalg.norm(old,axis=-1);unit=old/oi[...,None]
+                  sign=np.sign(np.median(cross(old,u[:,:,2,:2])))
+                  rate=sign*cc/a*(ch[...,0,1]-hv*H[...,0]/gap)
+                  drate=rate-cross(old,u[:,:,3,:2])/oi**2
+                  x0=unit[0,0];y0=quarter(x0)*sign;q=self.q
+                  want=(a[0,0]*np.cos(q)+bb[0,0]*np.sin(q))[:,None]*x0+(cc[0,0]*np.sin(q))[:,None]*y0
+                  want/=np.linalg.norm(want,axis=1)[:,None]
+                  dtheta=np.arctan2(cross(unit[0],want),dot(unit[0],want))[None]+cumulative_simpson(drate,x=r,axis=0,initial=0.)
+                  cs=-2*np.sin(dtheta/2)**2;sn=np.sin(dtheta)
+                  direct=unit+(cs[...,None]*unit+sn[...,None]*quarter(unit))
+                  ds=(E-(U*U+oi*oi))/(a+oi)
+                  du=ds[...,None]*unit+a[...,None]*(cs[...,None]*unit+sn[...,None]*quarter(unit))
+                  dx=cumulative_simpson(du,x=r,axis=0,initial=0.)
+                  ds2=dq(dx)/np.where(r>0,r,1.)[:,None,None];ds2[0]=dq(du)[0]
+                  X=np.concatenate((old+du,U[...,None]),axis=-1)
+                  Y=np.concatenate((u[:,:,2,:2]+ds2,V[...,None]),axis=-1)
+                  rt=np.sqrt(E);rt2=np.sqrt(G-F*F/E);ratio=F/E
+                  T=X/rt[...,None];P=(Y-ratio[...,None]*X)/rt2[...,None]
+                  f=dot(T,P);g=(dot(P,P)-1)/2;ee=(dot(T,T)-1)/2
+                  spec=abs(ee+g)+np.hypot(ee-g,f)
+                  out=np.stack((f,g),axis=-1)
+                  if not jac:return out,spec
+                  J=[]
+                  for first in range(0,len(coeff),8):
+                      B=b[...,first:first+8];dU=B[...,1,:];dV=B[...,2,:]
+                      dH=B[...,3,:]-ch[...,0,0,None]*dU-ch[...,0,1,None]*dV
+                      da=-U[...,None]*dU/a[...,None]
+                      db=(-V[...,None]*dU-U[...,None]*dV-bb[...,None]*da)/a[...,None]
+                      dc=(-V[...,None]*dV-bb[...,None]*db)/cc[...,None]
+                      dg=-2*(hu[...,None]*dU+hv[...,None]*dV)
+                      dhv=(E[...,None]*dV-F[...,None]*dU)/D[...,None]
+                      dw=rate[...,None]*(dc/cc[...,None]-da/a[...,None])-sign*(cc/a)[...,None]*(
+                          H[...,0,None]*dhv/gap[...,None]+hv[...,None]*dH/gap[...,None]-
+                          (hv*H[...,0]/gap**2)[...,None]*dg)
+                      dt=cumulative_simpson(dw,x=r,axis=0,initial=0.)
+                      # All varying heights are even in both Cartesian directions, including at the pole.
+                      dxy=direct[...,None]*da[:,:,None,:]+(a[...,None]*quarter(direct))[...,None]*dt[:,:,None,:]
+                      dpos=cumulative_simpson(dxy,x=r,axis=0,initial=0.)
+                      dangle=dq(dpos)/np.where(r>0,r,1.)[:,None,None,None];dangle[0]=dq(dxy)[0]
+                      dX=np.concatenate((dxy,dU[:,:,None,:]),axis=2)
+                      dY=np.concatenate((dangle,dV[:,:,None,:]),axis=2)
+                      dT=dX/rt[:,:,None,None];dP=(dY-ratio[:,:,None,None]*dX)/rt2[:,:,None,None]
+                      jf=np.sum(dT*P[...,None]+dP*T[...,None],axis=2)
+                      jg=np.sum(dP*P[...,None],axis=2)
+                      J.append(np.stack((jf,jg),axis=2))
+                  return out,spec,np.concatenate(J,axis=3)
+
+          def by_actual(L,curve,t,degree,freq,c):
+              nr=4*degree+40;nq=4*freq+56;model=ActualFit(L,curve,t,degree,freq,nr,nq)
+              init=np.zeros_like(c)
+              def loss(factor):
+                  return (factor,model.state(factor*c)[1].max())
+              f0=min([loss(0.),loss(.5),loss(1.)],key=lambda x:x[1])[0];c=c*f0;rec=[]
+              for j,power in enumerate((0,1,2,5)):
+                  r,sp,J=model.state(c,True)
+                  if j==0:
+                      rng=np.random.default_rng(97);v=rng.normal(size=len(c));v/=np.linalg.norm(v)
+                      dv=np.einsum('...i,i->...',J,v);ep=2e-7/(1+np.max(abs(dv)))
+                      fd=(model.state(c+ep*v)[0]-model.state(c-ep*v)[0])/(2*ep)
+                      err=float(np.max(abs(fd-dv))/max(1.,np.max(abs(dv))))
+                      print('POSITION_JACOBIAN_TEST',t,degree,err,flush=True)
+                      if err>1e-3:raise ArithmeticError('projected metric derivative')
+                  weights=.08+.92*(sp/max(1e-20,sp.max()))**power
+                  # Reflections make the five quadrant copies redundant in the least-squares system.
+                  take=slice(0,nq//4+1);A=(J[:,take]*weights[:,take,None,None]).reshape(-1,len(c))
+                  y=(r[:,take]*weights[:,take,None]).ravel()
+                  col=np.maximum(np.linalg.norm(A,axis=0),1e-20)
+                  step,_,rank,_=lstsq(A/col,-y,cond=1.e-10,lapack_driver='gelsy');step/=col
+                  def score(f):
+                      rr,ss=model.state(c+f*step);return float(ss.max()+.15*np.sqrt(np.mean(ss*ss)))
+                  val,f=min((score(f),f) for f in (0.,.125,.25,.5,.75,1.))
+                  c=c+f*step;rec.append([j,int(rank),f,float(sp.max()),val])
+              return c,rec
           def extend(L,curve,t,delta,nq,collar,cappk):
               x0=chart.cut;q=2*np.pi*np.arange(nq)/nq;x=np.linspace(0.,x0,145)
               left=np.maximum(0,x0-collar);w=x0-left
@@ -236,17 +321,17 @@ jobs:
           def run():
               global chart
               sec=int(os.environ['SECTION']);L,curve,L4,path=V.geometry();t=[.015225383132953851,5/256,.5][sec]
-              points,screen=cuts(L,curve,t);out=[]
+              points,screen=cuts(L,curve,t);points=[S.X]+points;out=[]
               Path('radial-screen-%d.json'%sec).write_text(json.dumps(screen))
               print('SHOULDER_CHARTS',sec,t,points,'inner and outer Gaussian & graph samples',screen[0],screen[-1],flush=True)
               for k,x0 in enumerate(points):
                   chart=Radius(x0)
-                  for j,(degree,freq) in enumerate(((12,8),(22,14),(32,20))):
-                      c,fit=solve(L,curve,t,degree,freq);levels=[]
+                  for j,(degree,freq) in enumerate(((8,5),(15,9),(22,14))):
+                      c,fit=solve(L,curve,t,degree,freq);oldc=c.copy();c,physical_fit=by_actual(L,curve,t,degree,freq,c);levels=[]
                       for nr,nq in ((128,192),(256,256)):
                           data,delta=develop(L,curve,t,degree,freq,c,nr,nq);levels.append(data)
                       whole=[extend(L,curve,t,delta,nq,w,data['corrected'][0]) for w in (.35,.8,x0)]
-                      report=dict(index=sec,time=t,inner=x0,outer_radius=chart.limit,degree=degree,frequency=freq,fit=fit,readback=levels,movie=whole)
+                      report=dict(index=sec,time=t,inner=x0,outer_radius=chart.limit,degree=degree,frequency=freq,fit=fit,physical_fit=physical_fit,readback=levels,movie=whole)
                       out.append(report);print('DEVELOPED_MIXED_SHOULDER',json.dumps(report),flush=True)
                       np.savez_compressed('mixed-cap-%d-%d-%d.npz'%(sec,k,j),time=t,cut=x0,degree=degree,frequency=freq,coeff=c,rim_delta=delta)
                       Path('fixed-polar-mixed-%d.json'%sec).write_text(json.dumps(out))
@@ -258,7 +343,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: fixed-mixed-polar-physical-${{ matrix.section }}
+          name: fixed-actual-darboux-${{ matrix.section }}
           path: |
             ${{ runner.temp }}/data/fixed-polar-*.json
             ${{ runner.temp }}/data/mixed-cap-*.npz
