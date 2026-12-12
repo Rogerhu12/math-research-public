@@ -165,3 +165,19 @@ The [outward-rounded calculation](../scripts/r940_enclose_the_two_different_char
                        R|l(0,v)|>1.01630961.
 \]
 The strict excess rules out an exact isometry with the specified thickness for the original metric and this specific moving near face. It supplies a directed conclusion at a different phase from the earlier numerical integration at time one half. Changing the initial meridian or physically releasing the middle-time near face changes the data in this statement.
+
+## The changed initial shoulder with its original exponential face
+
+For the recorded convex average of initial meridians with parameters \((.4,.065,.65)\), let \(P(v)\) be its true plane profile at transverse coordinate \(v\) from the near seam. Its induced metric is \(J^2ds^2+d\rho^2\), with \(d\rho=|P_v|\,dv\) and \(J=1-kP_x\). Keep the exponential face above and its zero initial mixed curvature. With \(L=.335\) set the phase by \(\kappa(L,t)=.76k\). The two material stations are \(v=.12\pi\) and \(u=.42v\). The actual time is \(t=.24/(.24+.76e^{6L})\).
+
+Set \(T=P_v,A=P_{vv},B=P_{vvv}\), \(D=T\cdot T\) and \(K=\det(T,A)\). Direct differentiation gives \(J_{\rho\rho}=k T_z K/D^2\). The sign of \((J^3J_{\rho\rho})_v\) is the sign of
+\[
+ (-3kT_xT_z+JA_z)KD+JT_z\det(T,B)D-4JT_zK(T\cdot A).
+\]
+The [directed profile calculation](../scripts/r940_enclose_the_causal_curvature_of_the_genuinely_changed_initial_Hu_meridian.js) evaluates the actual meridian \(.35P_0(v)+.325[P_0(v+d)+P_0(v-d)]\), with \(d=.065W\sin^2(\pi v/W),\ W=.16\pi\). It uses the exact polynomial curvature profile up to its endpoint and its constant continuation. At the seam it factors \(v^9,v^8,v^7\) from the three successive horizontal derivatives. The divided sign polynomial has a strictly positive lower endpoint throughout that first interval. Every subsequent closed cell also passes its sign test, so the cooperative comparison applies across the entire prefix. The speed is positive since each \((v\pm d)'\) is positive and the original vertical tangent component stays positive. All quoted travels include the factor \(d\rho/dv\).
+
+With 3,200 cells the full and earlier travels are below .328655646 and .035558064. The two separate comparisons therefore use the initial curvatures at \(-.335\) and \(-.039\). They give \(P>.4822890709\), \(Q>.4894836636\) and \(R|\mathrm{II}_{\rho\rho}|>1.0087397606\). This excludes an exact thick continuation with that uncoupled exponential mid-time face even after the change of initial metric. The physical fields that already change the face at middle times admit a different boundary condition.
+
+## Independent pricing of compact position controls
+
+Fourteen fitting steps used 192 compact quadratic spatial functions at the measured metric and curvature locations on the nine-pose movie. Each has separate middle and terminal coefficients in all three world coordinates. The largest discrepancy in nine finite-difference derivative checks was below \(4.82\times10^{-9}\). On the 17-time independent sample with 101,584,860 ordered foot pairs, the registered relative spectral error was .2853755061, the focal ratio 1.1900481559, and the ordered-contact ratio 1.1647343724. At \(t=.875,s=-.4,v=.8435632074\) the curvature exceeded the peak used in the fit. All three quantities rose relative to the nine-pose parent. The nine-pose movie supplies the parent for the next field selection. [Compact controls](../scripts/r940_fit_the_actual_Hu_contact_locations_with_compact_quadratic_spatial_fields_in_both_ramps.js) · [The actual coefficients and independent contacts](../computations/20261212-hu-actual-two-shoulder-quadratic-jet-controls.json)
