@@ -419,3 +419,5 @@
 - 2026-12-12 08:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 [六标严格位移与九树全物理改形](results/R940-projecting-finite-landmark-distance-images-recovers-a-single-global-material-clock-and-bounds-its-full-metric.md#five-physical-updates-using-every-branch-of-nine-distance-trees)。第四层九层正材钟的六标在同一真实末相严得两号>2.46153834/2.47243470、D₀<7.363550、去标>.07568825；固定线性归一桥保全时管>.02888726。25钟的第五层另加27个世界场、受理五步，独立完整谱[.15192,3.63715]、九场最大距差4.438093，焦.999840仅为采样。
 
 - 2026-12-12 08:11:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 [法场回实物](results/R940-constructing-a-common-closed-motion-from-normal-fields-by-a-linear-coframe-and-one-integral.md) 有向法面积相同后共架线性，秩三稠密时只余一条线及一形式积分。真实行波腰三时行列式离腰一阶恢复，续帽。
+
+- 2026-12-12 08:14:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿实样条8.40 ppm](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#local-physical-cubics-at-all-five-spheres) 腰和帽同改，独谱26.44→16.65→8.4011，焦.98764内，腰标.896436。中盘同动，续加密、锁靶及过隙。 .github/workflows/actual-dual-partial-pull-continuation.yml 随私库条款变化更新双仓部分拉取。共用物形工作流接整钟升阶和四姿实算参数次序修正。

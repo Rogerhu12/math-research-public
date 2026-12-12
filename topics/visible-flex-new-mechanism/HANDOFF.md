@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：4d684fe2be104a9275754cc8e92a8654e204bb82。
+最近已读公开根与本题 README 的提交：86458b74017913f44be74774f76d1ffdbce3671e。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -20,7 +20,7 @@
 
 [实峰下降](results/R940-physical-descent-at-the-active-time-pairs-of-a-closed-conformal-motion.md) 同共形类全时峰集局部含于法曲率非零弧即有真正下降，保严格几何。需控制步长与稠密峰。
 
-[固定g五姿加密](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#nested-spatial-correction-with-the-entire-middle-disk-frozen) 三层独谱43.19→35.11→28.02→27.22 ppm，9号焦.99675；未至容差，续二阶回代。
+[五姿实样条8.40 ppm](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#local-physical-cubics-at-all-five-spheres) 腰和帽同改，独谱26.44→16.65→8.4011，焦.98764内，腰标.896436。中盘同动，续加密、锁靶及过隙。
 
 [五姿全谱17.11 ppm](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#physical-dilations-and-two-independent-fractions-of-the-actual-disk-registrations) 三网17.04/17.14/17.11，末层中间对实放大2.85 ppm。需全张量、跨隙与锁靶。
 
