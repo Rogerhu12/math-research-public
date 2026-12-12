@@ -57,7 +57,7 @@
     0.958,
     1
   ],
-  "continuation": "Keep the exact 610 ppm polynomial and evaluate its physical meshes, actual initial area upper bound and rigorous volume gains at two specified simultaneous witness times, quarter and middle.",
+  "continuation": "On the identical weighted tensor and original degree eighteen control fields take the physical cubic time offsets from 54 to 81 first-half intervals. Measure the exact-in-time cubic surrogate of the input separately on 12 substeps. Use smooth common ray exposure and damp only the inner core near the fixed middle.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -72,7 +72,7 @@
   "first_motion": 0,
   "start_eta": 0,
   "modes": 20,
-  "outer": 1.49412,
+  "outer": 1.4935,
   "speed_knots": [
     0,
     0.032,
@@ -97,6 +97,12 @@
       "input": "annulus/arrow-1.npz",
       "sha": "9f21c3441e6174a1c6d46c9ae5f32be4f1de24abe23c791445a54b2edb08e0b8",
       "zip": "f9c3331cb5892810df7c8d9144b4904f874ade4984d375e2532122bedc94eb9c"
+    },
+    {
+      "id": 16619300918,
+      "input": "annulus/tangent-0.npz",
+      "sha": "90a4a9579dbff823814138fed2141abf775858b41328a910ca4a2da1c47032ef",
+      "zip": "73169a0869d3c8b98e3771e91173f4b835d9a3672795b30a060a23adea910fb1"
     }
   ],
   "gap": 0.89704,
@@ -116,7 +122,7 @@
     0.972,
     1
   ],
-  "odd_terms": 0,
+  "odd_terms": 5,
   "chunk": 380,
   "tolerance": 2e-8,
   "center": 0.5,
@@ -132,19 +138,16 @@
     "shift": 0.537,
     "off": [
       0,
-      0.04561538461538461,
-      0.12253846153846154,
-      0.19946153846153847,
-      0.2763846153846154,
-      0.3533076923076923,
-      0.43023076923076925,
-      0.5071538461538462,
-      0.584076923076923,
-      0.661,
-      0.7379230769230769,
-      0.8148461538461539,
-      0.8917692307692308,
-      0.9686923076923077
+      0.014,
+      0.073,
+      0.159,
+      0.297,
+      0.436,
+      0.556,
+      0.684,
+      0.808,
+      0.92,
+      0.99996
     ]
   },
   "seam_order": 6,
@@ -160,120 +163,98 @@
     7,
     8
   ],
-  "fit": [
-    {
-      "nt": 38,
-      "az": 70,
-      "shift": 0.372,
-      "off": [
-        0,
-        0.069,
-        0.259,
-        0.447,
-        0.692,
-        0.842,
-        0.976
-      ],
-      "spec": 2.1,
-      "metric": 0.00125,
-      "guard": 0.946,
-      "guard_w": 0.117,
-      "mu": 0.00001,
-      "scale": 0.001,
-      "times": [
-        0.00017,
-        0.047,
-        0.154,
-        0.208,
-        0.281,
-        0.348,
-        0.414,
-        0.4535,
-        0.495
-      ],
-      "prices": [
-        [
-          172,
-          4,
-          0.00057,
-          0.962,
-          0.16
-        ],
-        [
-          234,
-          6,
-          0.00076,
-          0.969,
-          0.209
-        ]
-      ]
-    },
-    {
-      "nt": 52,
-      "az": 106,
-      "shift": 0.757,
-      "off": [
-        0,
-        0.031,
-        0.148,
-        0.294,
-        0.381,
-        0.5,
-        0.64,
-        0.813,
-        0.93,
-        0.998
-      ],
-      "spec": 2.1,
-      "metric": 0.00118,
-      "guard": 0.952,
-      "guard_w": 0.18,
-      "mu": 0.000002,
-      "scale": 0.001,
-      "times": [
-        0.00017,
-        0.047,
-        0.154,
-        0.208,
-        0.281,
-        0.348,
-        0.414,
-        0.4535,
-        0.495
-      ],
-      "prices": [
-        [
-          196,
-          4,
-          0.00056,
-          0.968,
-          0.198
-        ],
-        [
-          286,
-          7,
-          0.00086,
-          0.969,
-          0.24
-        ]
-      ]
-    }
-  ],
   "waist": 8,
   "point_pressure": 32,
   "introduce": false,
   "count": 180,
-  "order": 17,
-  "depth": 17,
-  "quadrant": 240,
-  "ng": 5,
-  "max_angle": 8,
-  "stop_after": 14,
-  "limit": 0.00061,
+  "ng": 6,
+  "probe": 3,
   "fraction": 0.31,
-  "stopspan": 8,
-  "time_count": 48,
-  "samples": 320,
-  "latitude": 144,
-  "denom": 100000000
+  "nt": 81,
+  "full": 266,
+  "spatial": {
+    "angular": 60,
+    "az": 212,
+    "off": [
+      0,
+      0.097,
+      0.277,
+      0.512,
+      0.752,
+      0.915,
+      0.9996
+    ],
+    "add": [
+      0.004,
+      0.014,
+      0.025,
+      0.033,
+      0.044,
+      0.051,
+      0.063,
+      0.071,
+      0.082,
+      0.087,
+      0.096,
+      0.104,
+      0.116,
+      0.125,
+      0.144,
+      0.169,
+      0.192,
+      0.222,
+      0.297,
+      0.356,
+      0.62,
+      0.936,
+      0.991
+    ],
+    "mu": 0.00016,
+    "guard": 0.9935,
+    "steps": 10,
+    "ratio": 0.68,
+    "dual": 54
+  },
+  "simultaneous": [
+    [
+      0.0024,
+      0.72,
+      37
+    ],
+    [
+      0.0012,
+      0.755,
+      48
+    ],
+    [
+      0.0006,
+      0.783,
+      64
+    ],
+    [
+      0.000265,
+      0.82,
+      89
+    ],
+    [
+      0.00013,
+      0.846,
+      90
+    ],
+    [
+      0.00008,
+      0.91,
+      107
+    ],
+    [
+      0.0032,
+      0.81,
+      70
+    ],
+    [
+      0.00042,
+      0.877,
+      90
+    ]
+  ]
 }
