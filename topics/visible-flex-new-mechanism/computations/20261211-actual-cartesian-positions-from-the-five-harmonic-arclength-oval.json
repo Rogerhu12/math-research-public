@@ -123,7 +123,7 @@
       ]
     }
   ],
-  "continuation": "Choose the physical time chords from the corrected degree-eighteen interpolant by the mixed Bernstein coefficients of the lower tensor bound. Validate all selected chords on a second material grid with the original signed shape constraints.",
+  "continuation": "Use a degree 26 physical polynomial with a centered difference of full nonlinear disk maps at each new node. This prolongs the previous degree 18 polynomial exactly at zero change before any optimization. Keep the actual central map fixed throughout.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -299,7 +299,7 @@
         0.8755454545454545,
         0.9664545454545455
       ],
-      "clocks": 325
+      "clocks": 365
     }
   ],
   "tolerance": 2e-8,
@@ -312,10 +312,10 @@
   ],
   "frozen": [
     {
-      "half": 9,
-      "multiple": 5,
+      "half": 13,
+      "multiple": 4,
       "angles": 48,
-      "shift": 0.389,
+      "shift": 0.56,
       "angles0": [
         0.19453,
         0.204814973,
@@ -348,7 +348,15 @@
         0.47540419,
         0.4384759,
         0.15523161,
-        0.26605353
+        0.26605353,
+        0.33132,
+        0.037615,
+        0.04215,
+        0.03228,
+        0.33233,
+        0.27842,
+        0.27654,
+        0.34168
       ],
       "off": [
         0.024,
@@ -398,30 +406,38 @@
         0.31245163,
         0.30837746,
         0.98516,
-        0.98395
+        0.98395,
+        0.034262,
+        0.034586,
+        0.03397,
+        0.03514,
+        0.059339,
+        0.05974,
+        0.06014,
+        0.31093
       ],
       "reg": 0.0011,
       "prices": [
         [
-          336,
+          427,
           4,
-          0.00065,
-          0.18,
-          0.959
+          0.00066,
+          0.175,
+          0.96
         ],
         [
-          425,
+          481,
           6,
-          0.00074,
-          0.214,
-          0.965
+          0.00078,
+          0.212,
+          0.969
         ],
         [
-          320,
+          397,
           8,
-          0.00092,
-          0.255,
-          0.97
+          0.0009,
+          0.248,
+          0.971
         ]
       ],
       "regularization": 0.000008,
@@ -446,7 +462,12 @@
         0.38727655,
         0.26200188,
         0.25829329,
-        0.075731
+        0.075731,
+        0.382716,
+        0.38705,
+        0.38623,
+        0.38755,
+        0.38466
       ]
     }
   ],
@@ -544,73 +565,5 @@
       "samples": 7
     }
   ],
-  "dense": 36,
-  "trial": 0.0022,
-  "sizes": [
-    85,
-    144,
-    288,
-    576,
-    1152
-  ],
-  "zones": [
-    {
-      "angles": 53,
-      "shift": 0.537,
-      "off": [
-        0.038,
-        0.311,
-        0.628,
-        0.889
-      ]
-    },
-    {
-      "angles": 137,
-      "shift": 0.817,
-      "off": [
-        0.013,
-        0.143,
-        0.287,
-        0.451,
-        0.58,
-        0.712,
-        0.881,
-        0.975
-      ]
-    }
-  ],
-  "search": {
-    "az": 52,
-    "off": [
-      0.064,
-      0.314,
-      0.651,
-      0.882
-    ],
-    "shift": 0.44
-  },
-  "validation": {
-    "az": 136,
-    "off": [
-      0.10475,
-      0.22975,
-      0.35475,
-      0.47975,
-      0.60475,
-      0.72975,
-      0.85475,
-      0.97975
-    ],
-    "shift": 0.869
-  },
-  "budgets": [
-    0.002045,
-    0.0022,
-    0.00235
-  ],
-  "den": 2160,
-  "probe": 6,
-  "trial_jump": 32,
-  "safety": 0.946,
-  "ng": 5
+  "dense": 28
 }
