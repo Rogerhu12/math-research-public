@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2537（Residual orientations fix every actual Brandt moment and the split scalar at full depth）**。对每个偶子集 $S$，添加足够多的正则分裂角变量。两边各除自身欧拉常数后，模 $r$ 的最低齐次式之比乘 $(-1)^{m_S/2}$ 唯一指定 $C_r$ 的平方根 $\chi_S$，不依赖辅助组。即使两个原矩均非单位或为零，仍在全深有 $A_S=\chi_S H_S$ 和 $\gamma_r=-\chi_\varnothing\Lambda_r/j^2$。用模 $r$ 图行列式及真实整数首项即可定各相对号。[完整证明](results/R2537-residual-orientations-fix-every-actual-brandt-moment-and-the-split-scalar-at-full-depth.md)。
+
 - **R2536（The study place compensates a genuine anti-invariant Brauer value with exact density at both prime types）**。固定两条高斯曲线，以研究 $p$ 的旧点对数原始核逐层标记。支撑限于 $\{p,\ell\}$，在 $p$ 边界为零、在 $\ell$ 取 $1/p^e$ 的真实有理扭子密度恰 $p^{-e(2+\delta_p)}$，两型相同。乘积分布二阶矩无穷恰当窗口中某通常主部有限。[完整证明](results/R2536-the-study-place-compensates-a-genuine-anti-invariant-brauer-value-with-exact-density-at-both-prime-types.md)。
 
 - **R2535（One fixed supersingular fiber, two canonical division sections and the optimal residue degree for every ordinary tangent）**。固定惰性 $q$，所有研究处及层数的准典范点归约在同一有限集。两绝对处给唯一 Frobenius 固定的相容除法截面，其差读真实原导。精度 $r^N$ 所需除法点、原导和混合高度的共同剩余扩张次数精确为 $\operatorname{ord}_{r^N}((-q)^f)$。[完整证明](results/R2535-one-fixed-supersingular-fiber-two-canonical-division-sections-and-the-optimal-residue-degree-for-every-ordinary-tangent.md)。

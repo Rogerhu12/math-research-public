@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5834bf9a9e3605ca43d664bd94a037fb5923b8fd
+最近读过的提交：08d85a014f1c51948f8ae4ab6f149d4e4c6bef75
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2535：One fixed supersingular fiber, two canonical division sections and the optimal residue degree for every ordinary tangent
-
-固定惰性 $q$，所有研究处及层数的准典范点归约在同一有限集。两绝对处给唯一 Frobenius 固定的相容除法截面，其差读真实原导。精度 $r^N$ 所需除法点、原导和混合高度的共同剩余扩张次数精确为 $\operatorname{ord}_{r^N}((-q)^f)$。[完整证明](results/R2535-one-fixed-supersingular-fiber-two-canonical-division-sections-and-the-optimal-residue-degree-for-every-ordinary-tangent.md)。
-
 ### R2536：The study place compensates a genuine anti-invariant Brauer value with exact density at both prime types
 
 固定两条高斯曲线，以研究 $p$ 的旧点对数原始核逐层标记。支撑限于 $\{p,\ell\}$，在 $p$ 边界为零、在 $\ell$ 取 $1/p^e$ 的真实有理扭子密度恰 $p^{-e(2+\delta_p)}$，两型相同。乘积分布二阶矩无穷恰当窗口中某通常主部有限。[完整证明](results/R2536-the-study-place-compensates-a-genuine-anti-invariant-brauer-value-with-exact-density-at-both-prime-types.md)。
+
+### R2537：Residual orientations fix every actual Brandt moment and the split scalar at full depth
+
+对每个偶子集 $S$，添加足够多的正则分裂角变量。两边各除自身欧拉常数后，模 $r$ 的最低齐次式之比乘 $(-1)^{m_S/2}$ 唯一指定 $C_r$ 的平方根 $\chi_S$，不依赖辅助组。即使两个原矩均非单位或为零，仍在全深有 $A_S=\chi_S H_S$ 和 $\gamma_r=-\chi_\varnothing\Lambda_r/j^2$。用模 $r$ 图行列式及真实整数首项即可定各相对号。[完整证明](results/R2537-residual-orientations-fix-every-actual-brandt-moment-and-the-split-scalar-at-full-depth.md)。
