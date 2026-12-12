@@ -1,0 +1,3 @@
+LAST_RUN=48969819380
+LAST_ARCHIVE='1553957f1c9cb537f993c9d624f773f9477e338ac3a71e92f0a8b6f05c6dbc91'
+LAST_REPORT='restricted_certificate_of_the_146_strict_material_time_rectangles_against_the_protected_period_predecessor.json'
