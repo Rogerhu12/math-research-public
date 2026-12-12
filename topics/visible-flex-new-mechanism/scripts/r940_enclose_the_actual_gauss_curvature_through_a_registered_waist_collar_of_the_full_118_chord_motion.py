@@ -530,12 +530,111 @@ def moment_fit(cfg0,cfg,V,K,n,scale,old,report,weights,shared):
         print('CALIBRATED WHOLE 118-CHORD WORLD AREA AND TOTAL MEAN CURVATURE',json.dumps(summary),flush=True)
         (report/f'actual-moment-covered-clocks-{iq}.json').write_text(json.dumps(dict(summary=summary,full=quant))+'\n')
 
+
+def parallel_data(J,model):
+    dot=lambda a,b:np.sum(a*b,axis=-1)
+    x,v,a,p,q,d=J;cross=np.cross(a,v);da=np.sqrt(dot(cross,cross));N=cross/da[:,:,None]
+    g=dot(v,v);b=dot(v,a);h=dot(a,a);det=da**2
+    l=-dot(N,p);m=-dot(N,q);n=-dot(N,d)
+    S00=(h*l-b*m)/det;S01=(g*m-b*l)/det
+    S10=(h*m-b*n)/det;S11=(g*n-b*m)/det
+    Nv=S00[:,:,None]*v+S01[:,:,None]*a;Na=S10[:,:,None]*v+S11[:,:,None]*a
+    wz0=(h*v[:,:,2]-b*a[:,:,2])/det;wz1=(g*a[:,:,2]-b*v[:,:,2])/det
+    nzh=l*wz0**2+2*m*wz0*wz1+n*wz1**2
+    return dict(J=J,N=N,Nv=Nv,Na=Na,b=(l,m,n),H2=S00+S11,K=(l*n-m**2)/det,
+                nz_tangent=1-N[:,:,2]**2,nzh=nzh,dA=da*model['area_weights'])
+
+
+def parallel_moments(world,c,P):
+    s,logk=c;k=np.exp(logk);a=P/(P+2*np.pi*s);t=k*k-1
+    q=world['nz_tangent'];h=world['H2'];K=world['K'];measure=world['dA']
+    w=1+t*q
+    area=a*a*np.sum(np.sqrt(w)*(1+s*h+s*s*K)*measure)
+    mean=.5*a*k*np.sum((h-t*world['nzh']/w+s*K*(2-t*q/w))*measure)
+    return np.array([area,mean])
+
+
+def parallel_price(world,c,P,model):
+    dot=lambda a,b:np.sum(a*b,axis=-1)
+    s,logk=c;k=np.exp(logk);fac=P/(P+2*np.pi*s)
+    A=fac*np.array([1,1,k]);N=world['N'];J=world['J'];Nv=world['Nv'];Na=world['Na']
+    x=A*(J[0]+s*N);v=A*(J[1]+s*Nv);a=A*(J[2]+s*Na)
+    wn=N/A;size=np.sqrt(dot(wn,wn));normal=wn/size[:,:,None]
+    g=dot(v,v);h=dot(v,a);j=dot(a,a);det=g*j-h*h
+    l0,m0,n0=world['b']
+    l=(l0+s*dot(Nv,Nv))/size;m=(m0+s*dot(Nv,Na))/size;n=(n0+s*dot(Na,Na))/size
+    H2=(j*l+g*n-2*h*m)/det;K=(l*n-m*m)/det
+    abs_k=(abs(H2)+np.sqrt(np.maximum(0,H2**2-4*K)))/2
+    w,z,b=model['reference_tensor'];reference=w*b-z*z
+    trace=(b*g+w*j-2*z*h)/reference
+    disc=np.sqrt(np.maximum(0,trace**2-4*det/reference))
+    support=dot(x[:,:,:2],normal[:,:,:2])-.298721*dot(normal[:,:,:2],normal[:,:,:2])
+    return [float(np.min((trace-disc)/2)),float(np.max((trace+disc)/2)),float(np.max(abs_k)),
+        float(np.min(support)),float(np.min(v[:,:,2])),float(np.max(np.sqrt(dot(x,x)))),
+        float(np.min(1+s*world['H2']+s*s*world['K']))]
+
+
+def parallel_movie(cfg0,cfg,V,K,n,scale,report,weights,shared):
+    from scipy.optimize import root
+    cfg.update(L=A(str(cfg['length'])),C=A(str(cfg['perimeter_scale'])),k0=A(1),
+       top=max(2*cfg['modes']+1,4*cfg['seam_order'],2*n),mesh=[A(str(q)) for q in cfg['knots']])
+    Q=np.asarray(weights.tolist(),dtype=float)
+    targets=np.array([2.286170309431882,2.286170309431882,1.5932973804618084]);P=4*targets[2]
+    roots=[];saved_times=[]
+    for iq,(ng,na) in enumerate(cfg0['moment_quadratures']):
+        model=sampled_area_model(cfg,V,K,n,scale,shared,cfg0,ng,na)
+        del model['donors']
+        T=np.einsum('ij,jab->iab',Q,model['waists'])
+        mu=float(cfg['fraction']);m=(len(V)-1)//2
+        w=np.full(len(V),mu/(2*m));w[[0,-1]]*=.5;w[m]+=1-mu
+        dv=model['data'][:,1];da=model['data'][:,2]
+        model['reference_tensor']=[np.tensordot(w,np.sum(U*W,axis=-1),axes=(0,0))
+                                   for U,W in ((dv,dv),(dv,da),(da,da))]
+        del dv,da
+        field=(Q@model['data'].reshape(len(V),-1)).reshape((len(Q),)+model['data'].shape[1:])
+        del model['data']
+        def world(t,b):
+            F,_=actual_calibration((1-b)*field[t]+b*field[t+1],(1-b)*T[t]+b*T[t+1],model['rv'],model['wa'],targets)
+            return parallel_data(F,model)
+        aim=parallel_moments(world(0,0),np.zeros(2),P);grid=cfg0['moment_steps_per_chord']*(2 if iq else 1)
+        old=[];new=[];geom=[];jacs=[];exact=[];times=[];stored=[];fresh=[]
+        for t in range(len(Q)-1):
+            for ix in range(grid+int(t==len(Q)-2)):
+                h=ix/grid;stamp=t+h;W=world(t,h)
+                def residual(q):return (parallel_moments(W,q,P)-aim)/aim
+                def jac(q):
+                    return np.column_stack([np.imag(residual(q+1e-20j*e))/1e-20 for e in np.eye(2)])
+                guess=exact[-1] if exact else np.zeros(2)
+                ans=root(residual,guess,jac=jac,tol=1e-11)
+                if np.max(abs(residual(ans.x)))>1e-10 or np.max(abs(ans.x))>.1:
+                    raise ArithmeticError(('finite two-moment root',t,h,ans.x.tolist(),residual(ans.x).tolist()))
+                exact.append(ans.x);jacs.append(float(np.linalg.svd(jac(ans.x),compute_uv=False)[-1]))
+                c=ans.x if not iq else np.array([np.interp(stamp,saved_times,v) for v in np.array(roots).T])
+                old.append(parallel_moments(W,np.zeros(2),P));new.append(parallel_moments(W,c,P))
+                times.append(stamp);stored.append(c.tolist());geom.append(parallel_price(W,c,P,model));fresh.append(parallel_price(W,ans.x,P,model))
+        if not iq:roots=stored;saved_times=times
+        G=np.array(geom);D=np.array(fresh);R=np.array(exact);M=np.array(new)
+        out=dict(level=iq,grid=[ng,na],clocks=len(times),target=aim.tolist(),
+            minima=R.min(axis=0).tolist(),maxima=R.max(axis=0).tolist(),min_singular=min(jacs),
+            original_range=np.array([np.min(old,axis=0),np.max(old,axis=0)]).tolist(),
+            fixed_interpolant_relative=np.max(abs((M-aim)/aim),axis=0).tolist(),
+            fixed_interpolant_spectrum=[float(G[:,0].min()),float(G[:,1].max())],
+            signed_focal=float(.298721*max(G[:,2])),positive_flow=float(min(G[:,3])),
+            min_vertical=float(min(G[:,4])),initial_radius=float(G[0,5]),min_parallel_area=float(min(G[:,6])),
+            independent_root_spectrum=[float(D[:,0].min()),float(D[:,1].max())],independent_root_focal=float(.298721*max(D[:,2])))
+        np.savez_compressed(report/f'actual-parallel-and-axial-movie-{iq}.npz',times=times,coefficients=stored,
+                independent_roots=R,base_moments=np.array(old),physical_moments=M,geometry=G)
+        (report/f'true-parallel-and-axial-moments-{iq}.json').write_text(json.dumps(out,indent=2)+'\n')
+        print('ACTUAL EQUATOR-PRESERVING PARALLEL AND AXIAL TWO-MOMENT MOVIE',json.dumps(out),flush=True)
+
 def main():
     cfg0=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(parents=True,exist_ok=True);ctx.prec=cfg0['precision']
     cfg=json.loads((root/'controls.json').read_text());spec=cfg['sources'][0]
     if hashlib.sha256((root/spec['input']).read_bytes()).hexdigest()!=spec['sha']:raise ValueError('changed original surface')
     raw=np.load(root/spec['input']);V,Ks,K,n=arc.controls(cfg,raw);src.waist_k=Ks;scale=src.exact(raw['x'][0]).exp()
     old=json.loads((root/'certified-118-interval-three-arc-correction.json').read_text())
+    if cfg0.get('parallel_moments'):
+        return parallel_movie(cfg0,cfg,V,K,n,scale,out,Matrix(arc.cardinal_rows(cfg)),np.asarray(Ks,dtype=float))
     if cfg0.get('physical_moments'):
         return moment_fit(cfg0,cfg,V,K,n,scale,old,out,Matrix(arc.cardinal_rows(cfg)),np.asarray(Ks,dtype=float))
     if cfg0.get('reference_clock'):
