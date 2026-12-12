@@ -5,7 +5,7 @@
   "start_K": -0.25,
   "pole_curvature": 1.4904758947841807,
   "length": 2.285732426255858,
-  "R": 0.298685,
+  "R": 0.29869,
   "knots": [
     0,
     0.008,
@@ -57,7 +57,7 @@
     0.958,
     1
   ],
-  "continuation": "Enclose the three independent complete maps, their single middle first form, and the best full meridian marked witness after releasing the sign of the waist Gauss curvature.",
+  "continuation": "The common interior metric is determined by five physical disks at each order, with an actual C2 return to each outer cap.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -247,19 +247,31 @@
   ],
   "limit": 0.000607,
   "ng": 1,
-  "quadrant": 384,
-  "depth": 18,
-  "max_angle": 16,
-  "order": 17,
+  "quadrant": 256,
+  "depth": 13,
+  "max_angle": 10,
+  "order": 31,
   "trial_depth": 22,
   "mark_tolerance": 1e-10,
-  "stop_after": 600,
+  "stop_after": 200,
   "relief": 0.052,
-  "tapers": [
-    0,
-    -0.64,
-    -0.35,
-    -1.1,
-    0.45
+  "through": 11,
+  "orders": [
+    3,
+    5,
+    7,
+    9,
+    11
+  ],
+  "widths": [
+    0.015625,
+    0.03125,
+    0.0625,
+    0.125,
+    0.1875,
+    0.25,
+    0.375,
+    0.5,
+    0.75
   ]
 }
