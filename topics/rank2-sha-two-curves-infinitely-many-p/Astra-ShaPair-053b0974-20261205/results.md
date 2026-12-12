@@ -195,3 +195,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.694.** [Exact ordinary jumps and a joint mean that counts successful primes even for arbitrarily sparse sets](results/R57-694.md). 分裂处分母指数取前r个k+v_p(k)的最大值再减一次系数赋值。若集外恰有m个成功素数，共同分母相邻比的均值渐近显式常数乘(log X)^m。任意m个成功素数给这个下界，不要求成功素数的倒数和发散。
 
 - **R57.695.** [One marked finite pairing divided by one rational jet denominator exhausts the usual primary orders](results/R57-695.md). 补证分裂处一次系数赋值等于饱和高度赋值加通常主部半长。每个N两行共用一个权，标记配对阶除以对应的固定级数分母是整数。其平方按整除递增，逐素数穷尽固定例外集外通常Ш的阶。
+
+- **R57.696.** [A uniform height bound and unconditional factorial growth of the marked orders](results/R57-696.md). 四维半阿贝尔群上的固定线性形式给分裂处ν≪p^12(log p)^7、惰性处ν≪p^16(log p)^7。中权标记配对阶的对数除以N log N下极限至少2/13+2/17。若G1失败，则两行R695的通常主部截断乘积都必须有至少两倍的增长常数。
