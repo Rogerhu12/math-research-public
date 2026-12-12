@@ -4,7 +4,7 @@
   "C": 1.0477,
   "R": 0.29869,
   "frames": 7,
-  "audit": 11,
+  "audit": 9,
   "waist_data": {
     "A": [
       1.269946286792688,
@@ -48,105 +48,87 @@
   "stages": [
     {
       "size": [
-        13,
-        19,
-        15
-      ],
-      "angular": 3,
-      "split": 2,
-      "loss": [
-        [
-          820,
-          [
-            39,
-            0.28,
-            0.61,
-            4e-14,
-            2
-          ]
-        ],
-        [
-          1083,
-          [
-            70,
-            1.41,
-            0.65,
-            1e-14,
-            5
-          ]
-        ]
-      ]
-    },
-    {
-      "size": [
-        16,
-        24,
-        18
-      ],
-      "angular": 6,
-      "split": 3,
-      "loss": [
-        [
-          936,
-          [
-            54,
-            0.8,
-            0.57,
-            1e-14,
-            3
-          ]
-        ],
-        [
-          1459,
-          [
-            86,
-            5.6,
-            0.64,
-            8e-15,
-            8
-          ]
-        ]
-      ]
-    },
-    {
-      "size": [
         20,
         28,
         21
       ],
       "angular": 8,
-      "split": 3,
+      "split": 2,
       "loss": [
         [
-          1234,
+          537,
           [
-            71,
-            0.85,
-            0.5,
-            4e-15,
-            5
+            40,
+            0.4,
+            0.57,
+            1e-15,
+            1,
+            0.32,
+            1.8,
+            3
           ]
         ],
         [
-          1708,
+          841,
           [
-            93,
-            7.6,
-            0.6,
+            31,
+            0.7,
+            0.56,
             1e-15,
+            0.8,
+            0.075,
+            4,
+            6
+          ]
+        ]
+      ]
+    },
+    {
+      "size": [
+        22,
+        31,
+        23
+      ],
+      "angular": 9,
+      "split": 3,
+      "loss": [
+        [
+          899,
+          [
+            34,
+            0.33,
+            0.47,
+            1e-15,
+            0.4,
+            0.025,
+            3.8,
             9
+          ]
+        ],
+        [
+          1403,
+          [
+            32,
+            0.31,
+            0.42,
+            1e-15,
+            0.24,
+            0.0075,
+            5,
+            17
           ]
         ]
       ]
     }
   ],
-  "purpose": "Allow longitude dependence of the metric, solve the turn moments through the mixed-entry cutoff including the period, then compute the higher residual in the actual waist and actual marked chord.",
+  "purpose": "Price the physical metric on both half meridians and all six signed terminal defects, including the inverse-frame two-sided transport and exact discrete adjoint. Keep the period and actual near-waist trace in the same solve.",
   "sources": [
     {
-      "id": 16596879967,
+      "id": 16597683424,
       "input": "annulus/moment-2.npz",
-      "sha": "fc5aa8bd742f4378590c92588946a02967b40dfe060b66808174d2c614f473fb",
-      "zip": "c3dd3ebb58755a62cbc29fc95878b2aa29ae23ca4dbf7a11604941e2f80b8ece"
+      "sha": "4fa5340eb999326875070112e125029e33a98886461c081c58e2d862838633ea",
+      "zip": "920f078e07e6e83a220da2b5245e674f048a2ee43b1438ff22782a0cb18454be"
     }
-  ]
+  ],
+  "steps": 56
 }
