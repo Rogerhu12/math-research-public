@@ -735,7 +735,10 @@ def compact(P):
 def sampled(check,Y,i,j):
     import copy
     z=copy.copy(check)
+    z.N=copy.copy(check.N)
+    z.N.radial=check.N.radial[i,0]
     z.shape=i.shape
+    assert z.N.radial.shape==i.shape and j[0,0]==0 and j[0,1]==check.shape[1]-1 and i[0,0]==0
     z.maps=[]
     for jets in check.maps:
         U,V,_=jets[0]
@@ -756,11 +759,12 @@ def sampled(check,Y,i,j):
     z.reg=R
     P=z.maps[0]
     mark=P[0][0]-P[1][1]
-    z.Hmark=100*(mark.T@mark)
+    z.mark=mark
+    z.Hmark=mark.T@mark
     T=[F[:,:,i,j] for F in Y]
     v0=np.random.default_rng(54).normal(size=check.n)*1.e-7
     diff=float(np.max(np.abs(z.apply(v0)-check.apply(v0)[:,:,i,j])))
-    assert diff<1.e-10
+    assert diff<1.e-10 and abs((mark@v0)[0]-(z.apply(v0)[0,0,0,0]-z.apply(v0)[0,1,0,1]))<1.e-14
     log("MAP_TEST",error=diff,memory=memory(),seconds=time.monotonic()-started)
     return z,T
 
