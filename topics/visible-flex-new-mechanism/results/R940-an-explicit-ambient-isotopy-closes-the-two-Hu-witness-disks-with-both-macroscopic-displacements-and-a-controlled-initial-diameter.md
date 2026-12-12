@@ -134,3 +134,6 @@
 因为 \(\|S'\|_\infty=15/8\)。圆外恒等，故全图是平面微分同胚。在本站微分正是 \(L\)，遂有 \(L^\top G_t L=G_0\)；初时整张材图恒等。此步骤保持此前真世界像与主曲率。两个局部物理和材料变换在 \(C^2\) 中随 \(t\) 连续。用有限站间的正距离和时间的紧性，可取每站一个与时间无关的正宽邻域，使新相对三Gram不超过 1 ppm 且双签焦比小于1。该邻域未覆盖的外环、普通足、硬侧足仍须付清。
 
 以 \(r=.815\) 的坏子午足及旧场独查的谱、焦、普通足和硬足共五个材料站实施。各站重算后的双精度 Gram 分量相对差在七个展示时间内小于 \(8.2\cdot10^{-16}\)。程序还在全部站内外的几何宽度、对数材料过渡宽度、细空间网及中时重算其余真实三Gram和法弦。[完整闭物和实际坏点交换](../scripts/r940_correct_the_complete_initial_metric_and_both_curvature_signs_at_the_true_contacts_of_an_embedded_Hu_isotopy.js)
+
+
+最后按新坏足交换至18个材料站，独立网三Gram峰282847.34、焦峰2272614.64、普通与硬弦峰21188.67、6.51570。机器双精度在这些病态中心的相对三Gram差达2.915e−5，焦比至.8999991。理论上完全相同的中心第一形尚需处理机器误差。更根本的是[末横芯与硬盖的有向滚珠](R940-opposite-rolling-balls-rule-out-the-old-horizontal-Hu-core-and-two-new-complete-end-caps-have-room-for-the-required-tube.md)已排除保持这组末足的整管。
