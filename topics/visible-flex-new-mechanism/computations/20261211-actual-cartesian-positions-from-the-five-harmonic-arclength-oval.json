@@ -5,7 +5,7 @@
   "start_K": -0.25,
   "pole_curvature": 1.4904758947841807,
   "length": 2.285732426255858,
-  "R": 0.298648,
+  "R": 0.29869,
   "knots": [
     0,
     0.008,
@@ -69,7 +69,7 @@
     0.958,
     1
   ],
-  "continuation": "Cover every point and every true time of the indicated block of corrected short cubics using the same fixed middle. Reconstruct the actual old bridge, quarter fields, and dedicated short-position lifts in that order. Use all seven time Bernstein residual coefficients for the spectrum.",
+  "continuation": "Move all physical poses including the central sphere in one coupled solve using the induced metric of that new center. Retain the genuine old spatial fields at four scales, and check every step on a denser independent grid. Recover the new central metric after each update.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -84,7 +84,7 @@
   "first_motion": 0,
   "start_eta": 0,
   "modes": 27,
-  "outer": 1.493224,
+  "outer": 1.493968,
   "speed_knots": [
     0,
     0.032,
@@ -111,13 +111,13 @@
       "zip": "fad7e5d01e0619bb986432f6276e5362b39d607fcd2115370d8d4a848a382ea7"
     },
     {
-      "id": 16616091789,
+      "id": 16620128550,
       "input": "annulus/local-0.npz",
-      "sha": "614038f44aca8fe6b670021bbe94e1c11a74f5561c396517e326ef49c28d8d1e",
-      "zip": "4e5a6bb9ca6f85038411001d005dc68c71f598bb5b65568240f4bea10342eecb"
+      "sha": "9fc656368ca501aac102a496956fbac899ac980b30d701db7304a7bba2089a77",
+      "zip": "132c44cc279ee8ffecd83669fb6b069736f2e7ea57d98bac9105504a8fed0d5d"
     }
   ],
-  "gap": 0.896736,
+  "gap": 0.89645,
   "tensor_terms": 4,
   "tensor_knots": [
     0,
@@ -134,7 +134,7 @@
     0.972,
     1
   ],
-  "odd_terms": 0,
+  "odd_terms": 5,
   "chunk": 380,
   "tolerance": 2e-8,
   "center": 0.5,
@@ -150,24 +150,14 @@
     "shift": 0.331,
     "off": [
       0,
-      0.00008,
-      0.022266666666666667,
-      0.08893333333333334,
-      0.15560000000000002,
-      0.22226666666666667,
-      0.2889333333333333,
-      0.35559999999999997,
-      0.4222666666666666,
-      0.48893333333333333,
-      0.5556,
-      0.6222666666666666,
-      0.6889333333333333,
-      0.7555999999999999,
-      0.8222666666666666,
-      0.8889333333333334,
-      0.9556,
-      0.994,
-      0.9995
+      0.048,
+      0.16,
+      0.326,
+      0.49,
+      0.651,
+      0.812,
+      0.953,
+      0.99996
     ]
   },
   "seam_order": 7,
@@ -183,19 +173,74 @@
     16
   ],
   "fit": [],
-  "limit": 0.000161,
-  "ng": 1,
-  "quadrant": 240,
-  "depth": 17,
-  "max_angle": 12,
-  "order": 17,
-  "trial_depth": 22,
-  "mark_tolerance": 1e-10,
-  "stop_after": 32,
   "waist": 12,
   "point_pressure": 112,
   "introduce": false,
-  "corrections": [
+  "split": true,
+  "insert": [
+    [
+      4,
+      2
+    ],
+    [
+      9,
+      6
+    ],
+    [
+      14,
+      11
+    ],
+    [
+      18,
+      16
+    ]
+  ],
+  "old": [
+    18,
+    0,
+    9,
+    14,
+    4
+  ],
+  "repair": true,
+  "probe": {
+    "az": 112,
+    "shift": 0.5,
+    "off": [
+      0,
+      0.012,
+      0.095,
+      0.265,
+      0.434,
+      0.568,
+      0.741,
+      0.872,
+      0.986
+    ]
+  },
+  "full": 480,
+  "patch": [
+    {
+      "angular": 40,
+      "add": [
+        0.0521185,
+        0.11699999999999999,
+        0.15644999999999998,
+        0.19807,
+        0.26033300000000004,
+        0.42105000000000004
+      ],
+      "az": 160,
+      "off": [
+        0,
+        0.235,
+        0.55,
+        0.86
+      ],
+      "guard": 0.9924
+    }
+  ],
+  "past": [
     {
       "angular": 24,
       "az": 117,
@@ -311,160 +356,139 @@
       "ratio": 0.71,
       "guard": 0.993,
       "dual": 86
+    },
+    {
+      "angular": 120,
+      "az": 360,
+      "off": [
+        0,
+        0.113,
+        0.336,
+        0.525,
+        0.745,
+        0.934,
+        0.999
+      ],
+      "add": [
+        0.0521185,
+        0.11699999999999999,
+        0.15644999999999998,
+        0.19807,
+        0.26033300000000004,
+        0.42105000000000004,
+        0.002,
+        0.0045,
+        0.0105,
+        0.0145,
+        0.023,
+        0.027,
+        0.031,
+        0.036,
+        0.044,
+        0.073,
+        0.104,
+        0.139,
+        0.177,
+        0.203,
+        0.214,
+        0.22,
+        0.23,
+        0.246,
+        0.292,
+        0.354,
+        0.515,
+        0.69,
+        0.001,
+        0.003,
+        0.006,
+        0.0074,
+        0.0093,
+        0.0116,
+        0.013,
+        0.0153,
+        0.017,
+        0.0198,
+        0.021,
+        0.025,
+        0.028,
+        0.033,
+        0.038,
+        0.0395,
+        0.047,
+        0.061,
+        0.081,
+        0.0856,
+        0.097,
+        0.12,
+        0.1446,
+        0.164,
+        0.191,
+        0.2073,
+        0.225,
+        0.309,
+        0.42,
+        0.574,
+        0.78,
+        0.95
+      ],
+      "mu": 0.000016,
+      "steps": 18,
+      "ratio": 0.703,
+      "guard": 0.9934,
+      "dual": 101
     }
   ],
-  "split": true,
-  "insert": [
+  "frozen": true,
+  "schedule": [
     [
-      4,
-      2
+      0.000015,
+      0.52,
+      80
     ],
     [
-      9,
-      6
+      0.0000035,
+      0.56,
+      105
     ],
     [
-      14,
-      11
+      0.0000012,
+      0.6,
+      124
     ],
     [
-      18,
-      16
+      0.00003,
+      0.66,
+      84
+    ],
+    [
+      0.000006,
+      0.715,
+      86
+    ],
+    [
+      0.0000025,
+      0.757,
+      115
+    ],
+    [
+      6.5e-7,
+      0.8,
+      133
+    ],
+    [
+      0.000043,
+      0.824,
+      103
+    ],
+    [
+      0.000084,
+      0.885,
+      78
+    ],
+    [
+      0.00031,
+      0.9,
+      98
     ]
-  ],
-  "old": [
-    18,
-    0,
-    9,
-    14,
-    4
-  ],
-  "repair": true,
-  "probe": {
-    "az": 112,
-    "shift": 0.5,
-    "off": [
-      0,
-      0.012,
-      0.095,
-      0.265,
-      0.434,
-      0.568,
-      0.741,
-      0.872,
-      0.986
-    ]
-  },
-  "full": 241,
-  "witnesses": [
-    [
-      0.028228,
-      0.336953155274615
-    ],
-    [
-      0.000956,
-      0.19325254493691155
-    ]
-  ],
-  "arcfiles": [
-    "b2dbf6b9b7adf49a39dcec1b4282ba0cd063fa64c277c3f73879ee52abb23e3e",
-    "d741d8dfb1d561742d87c298a0255749028043b776d5fb0f5eb1b1233adb0d53",
-    "7546832f679b5057a8b44d5e64fbbe216e7fa6e0ac65da0f32d95c8650331a57",
-    "d61e849e9ae67b3f44b22da2c6c12e002c62ec40dc65204a12f1267390290ba8",
-    "c35e222f9528057654f22ac1a987b547ea74539a843797c9504a51cb8c2420af",
-    "306ef463834d81799759ea5456bbd79db43dbc152266440597cf2522295f0592",
-    "23955dfc8737495537cfe2edcfd89a72d5606392692cc09817a198183f78bb5e",
-    "ab3f2d5cc20eb3d1acb6f75851ef9f18735cce3d6a1b3a7e6a4d330f9104efee"
-  ],
-  "pairs": [
-    [
-      0,
-      2
-    ],
-    [
-      2,
-      4
-    ],
-    [
-      11,
-      14
-    ],
-    [
-      9,
-      11
-    ],
-    [
-      4,
-      6
-    ],
-    [
-      16,
-      18
-    ],
-    [
-      14,
-      16
-    ],
-    [
-      6,
-      9
-    ]
-  ],
-  "original": [
-    [
-      9,
-      11
-    ],
-    [
-      16,
-      18
-    ],
-    [
-      0,
-      2
-    ],
-    [
-      6,
-      9
-    ],
-    [
-      2,
-      4
-    ],
-    [
-      4,
-      6
-    ],
-    [
-      11,
-      14
-    ],
-    [
-      14,
-      16
-    ]
-  ],
-  "subfiles": [
-    "a54c2818b11197238313824407440bedd3324844db1cda410ea3cfc391859df0",
-    "12b21254c8e24654426e112e8e432bd7f4bb55a8b0890a9feb71767adf87bd12",
-    "53cdef1c9cb86579a165a4f637aba967335670c15157bbb46408b9c08e068556",
-    "7db425c1f8625efb19758da6abbe609a5282a9750c0175d9f19d2dc5fdca6639",
-    "af36922be839e3a5dcad12b6ef3b5406bcb390d22fed90d3aa7305670fb492e6",
-    "a9588453e3ec2da0505ba3c407edb54dabf1945bfa513d3b74fe408fcffa4a3a",
-    "3e42d13ba465d005be5b801ee274235c549ed76c6976a87135a104274cba566e",
-    "b267f2f710553a2118739bcce065a6173c1775d01611a84f36763178bfb938b4"
-  ],
-  "first": 0,
-  "last": 1,
-  "shortfiles": [
-    "cc7c7497f6efa73a1d60fb4bcd813ace03d8018bcac810f506b497d2ee1c2671",
-    "b86b8136a31ca3d41fcfab2bcc3a29a43cd829bf589c1668d070dd8cab6d9198",
-    "04cc06985a3ba2fefe47960d39698267b65e276fc1dc51cabff0360a1289c366",
-    "bfd48acf256ef7029094021a4eef89e4b2113bf9683769f7c8df1ba6b6258709",
-    "9f808954aa5eec513ed175086b4391f262c0234a85591507fcf06268b61d7868",
-    "e793d564a4d727f71a64c5f33b2edd878f2dede602a25c25a496a112859b4c5d",
-    "eee063d58283b567ebfc15e76181987bf804d0d4fd12c26a0aa24f63c362b0f4",
-    "d8ce430d54349ddedce8d02b125b01271c03919c5d0e97c34f3e3748b2f783b8"
-  ],
-  "replace": "fc980d418b92813e61842d3718f63d498f35eb7ea38f984923780a059b90efca"
+  ]
 }
