@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d443b9649fec826f9fbf6a9ea961dfdcd23903ec
+最近读过的提交：5e423d5cd108799a914e1bacc2f68841c267e624
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2287：The universal half-order bound for capitulation of the rank-one twist and its exact defect
-
-任意全谱循环塔及 $1\le m<j$，负扭有限主部 $Z_m$ 的长度减去向上限制核长度的两倍至少为 $\delta m$，固定 $m$ 的全体塔上最小值恰为 $\delta m$。另有 $(\mathbf Z/p^m)^\delta$ 子商。无须指定三对角域，某层限制核阶平方等于全群阶，或某层指数小于 $p^m$，均等价于原主部有限。[完整证明](results/R2287-the-universal-half-order-bound-for-capitulation-of-the-rank-one-twist-and-its-exact-defect.md)。
-
 ### R2288：A degree-five divisor from the quartic unit and ordinary class number growth on a smooth conic
 
 真四次单位的二阶关系在光滑锥上是次数五线丛截面，非零即高层及 $p^4$ 倍整平方商最多五个循环方向。无须假设非零，每个顶层普通类数比至少 $p^4$，至多十条外至少 $p^5$。最小等号迫全联合四次单位指数恰 $p$，并给整个 $p^2$ 次中间域的真整单位范数。[完整证明](results/R2288-a-degree-five-divisor-from-the-quartic-unit-and-ordinary-class-number-growth-on-a-smooth-conic.md)。
@@ -41,3 +37,7 @@
 ### R2289：Integral transverse Selmer transitions and simultaneous optimal Kurihara components on one conductor
 
 单 Jordan 处按全部 $\operatorname{Hom}_R(M,R)$ 均匀评估，横截 Selmer 的整 Smith 型逐步推进。奇偶匹配时给定有限批 $p^e$ 的 $t$ 阶最优 Fitting 指数在同一条实际 $t$ 素因子导子达到。首个能使全体原多线性矩为单位的 $t$ 恰是最大模 $p$ Selmer 维数。高阶非消失概率有正极限，仍须控制最初秩。[完整证明](results/R2289-integral-transverse-selmer-transitions-and-simultaneous-optimal-kurihara-components-on-one-conductor.md)。
+
+### R2290：An iterated-logarithmic height gain on fixed windows of the genuine theta ratios
+
+原正权相邻比除 $O_\varepsilon(X^\varepsilon)$ 个外有高度至少 $c_\varepsilon 2^{\log^*X/8}\log X$。用普通去 Euler 的批次回复给满秩有理见证，固定惯性扩盘给一致零点界。即使删去固定有限好素集，分子与分母分别在比例区间贡献 $\gg X\log X\cdot 2^{\log^*X/8}$。[完整证明](results/R2290-an-iterated-logarithmic-height-gain-on-fixed-windows-of-the-genuine-theta-ratios.md)。
