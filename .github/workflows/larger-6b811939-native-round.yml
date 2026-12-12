@@ -1,0 +1,212 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-688]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-688
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6"
+          root="aaab1fabd751117ca136844e2163e6442ee15917"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              assert git("remote","get-url","--push","origin",cwd=repo)==url
+              assert git("rev-parse","HEAD^",cwd=repo)==git("rev-parse","origin/"+branch,cwd=repo)
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s in [topic+k for k in ["log.md","results.md","HANDOFF.md"]] or re.fullmatch(topic+r"results/R[0-9a-zA-Z_.-]+\.md",s) or s in [spec[1] for spec in research if spec[0]==branch] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              later=research[research.index(spec)+1:]
+              if any(obj[1]==path and obj[3]==was for obj in later):print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              if len(lg.encode())>12000:
+                  lg="# visible-flex-larger-amplitude research log\n\n[Complete log through the preceding record](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+lp+"). All previous records and their earlier log links are preserved there. See [open problems](open.md) and [global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in lg.splitlines() if s.startswith("2026-")][-6:])+"\n"
+              if len(rs.encode())>11000:
+                  rs="# 结论索引\n\n[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+rp+"). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.\n\n"+"\n\n".join([s for s in rs.splitlines() if s.startswith("- [R")][-8:])+"\n"
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680 or n=="R2378":
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2263 sharpened the fourth convex-family bound to 43.458869 ppb. R2301 measured 1.474880 ppb with twelve directions, but R2317 rules out the required tolerance in that simplex. [R2389](results/R2389-a-complete-thick-physical-sphere-containing-an-exact-fixed-metric-waist-band-for-all-times.md) inserts an exact waist band into a thick closed sphere with a separate 61 ppb bound. R2184 has both rigid polar disks and exactly the angular metric everywhere but lacks the full annular error and curvature estimate. [R2319](results/R2319-a-physical-horizontal-strip-transverse-to-both-asymptotic-lines-for-all-time.md) proves all-time transverse height bands, and R2339 gives actual physical shortening on them. R2322 and R2342 give first-order signed corrections without a finite step size. R2351 controls the nonflat curvature signs, R2338 separates the polar and saddle Gauss images. R2391 excludes common nonresonant waves even with independent normal heights on that reference. R2387 reduces the narrow central peak at .51953125 to .118288 ppb with a real physical wave but the tapers then cost 2.841673 ppb. R2350 and R2374 give the cubic profile correction and its residual, R2378 gives the intrinsic transport law. Fit the carrier and tapered loads together. Separately R2246 Tile 3 peaks near 45/64 even with matched radial knots. R2354 varies a second shared initial field, check also the polar rim at t=1. Do not mix the resulting metrics. Preserve the same metric, physical parameters and whole time interval to about 1e-11. Use the complete eight-block R2162 solve. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              h=re.sub(r'\n2026-12-12 UTC\. Terminal reconnected[^\n]*', '', h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          
+          
+          for v in json.loads(r'''[{"num":2478,"message":"Scalar cell energy and total area suffice for fixed input recovery on the whole sphere","entry":"[R2478](results/R2478-scalar-cell-energy-and-total-area-suffice-for-fixed-input-recovery-on-the-whole-sphere.md) 固定初面只需单侧分胞半迹超额趋零和总面积下界，配合曲率、位置及无标号像时间连续模即得 C¹,¹ 真等距与保初面 O(1/n) 的 C² 整球逼近。 终端断线时转由公开作业执行逐条 Git 推送。","log":"Recover an exact isometric limit from scalar inequalities and the modulus of the unmarked images. Construct actual polynomial corrections of the original initial position with a quantitative full Gram rate.","files":[{"path":"results/R2478-scalar-cell-energy-and-total-area-suffice-for-fixed-input-recovery-on-the-whole-sphere.md","body":"# R2478. Scalar cell energy and total area suffice for fixed input recovery on the whole sphere\n\n**Fixed-input reduction on the whole sphere.** Let $P$ be R2151 and $g=P_0^*e$, $A=\\int dA_g$. One may also take $g=F^*e$ from a single fixed three-mirror $C^{2,1}$ initial immersion $F$ satisfying the tests at zero below. Use R2397's smooth round material coordinates. Take time grids including both endpoints and partitions of the material sphere, of vanishing maximum spacings and diameters respectively. Suppose that for each level $j$ and each grid time $t$ there is a three-mirror $C^2$ immersion $Z=Z_{jt}$ satisfying\n$$\n Z_{j0}=F,\\quad |Z-P_t|\\le .00031\\ \\text{at the same labels},\\quad\n |\\kappa_i(Z)|\\le K=3.0235 .\n$$\nHere $F=P_0$ in the first case. For a common modulus $\\omega$ tending to zero at zero, require only\n$$\n d_H(Z_{jt}(M),Z_{js}(M))\\le \\omega(|t-s|)+\\epsilon_j,\\qquad \\epsilon_j\\downarrow0 .\n$$\nThe sets in this test use fixed world axes. For the entire metric test on these sections it suffices to impose\n$$\n \\sum_{C}\\left[\\int_C\\left(\\tfrac12\\operatorname{tr}_g(Z^*e)-1\\right)dA_g\\right]_+\n \\le\\epsilon_j,\\qquad\n \\operatorname{Area}(Z)\\ge A-\\epsilon_j .\n$$\nThus only scalar upper tests on cells and one lower area test are needed. There is no input bound on derivatives of the material maps other than the integrated test and geometric curvature. In particular no bound on their tangential second derivatives is assumed.\n\nThen there is a spatially $C^{1,1}$ exact isometric movie continuous in $C^1$, with the given initial map. Moreover there are actual three-mirror movies continuous in $C^2$, keeping **exactly** $F$ and $g$, with full relative spectral errors $O(1/n)$, all satisfying the R2474 geometric conclusions for sufficiently large $n$. The corrections to $F$ can be spatial polynomials of degree $n$ with piecewise linear coefficients in time. This conclusion concerns the full interval. The exact limit need not be $C^2$.\n\n### One section of any converging sequence of times\n\nR2474 makes all the images embedded with reach at least $1/K$. Pass first to a subsequence of images converging uniformly in time in Hausdorff distance, assigning a nearest grid time to every time. This is the finite-net compactness argument on the dense times followed by the stated modulus, using compactness of closed subsets in a common closed ball.\n\nTake any sequence of its grid times tending to $t$. The images are normal graphs over $P_s$ at their respective times $s$. Their limit $S$ is a $C^1$ normal graph over $P_t$ and their areas converge to its area. Here are details. Write $Y=P_s+u n_s$ in this parametrization. The normal angle bound of R2474 gives $m\\cdot n_s>.99$ with consistent normals. The equation $m\\cdot dY=0$ gives a uniform first derivative bound on $u$. Hence $Y$ has bounded first derivatives and $m$ has bounded derivatives by the curvature bound. Along a subsequence the heights and normals converge uniformly. The same equation then gives uniform convergence of $du$ because $P_s\\to P_t$ in $C^2$. The limiting graph is regular since $|u|\\max|\\kappa(P_t)|<1$ and has image $S$. This proves area convergence. The tangent-ball inequality\n$$\n |m(x)\\cdot(y-x)|\\le K|y-x|^2/2\n$$\npasses to all pairs on $S$.\n\nIn the **original material labels** the energy gives a weakly convergent subsequence in $W^{1,2}$, strongly convergent in $L^2$. Write $U$ for its limit. Against any nonnegative continuous weight the upper tests imply the limiting upper energy inequality, by using cell suprema of the weight and its modulus of continuity. Weak lower semicontinuity then gives $\\tfrac12\\operatorname{tr}_g(U^*e)\\le1$ almost everywhere. In particular $U$ has a Lipschitz representative, lies on $S$, and remains within .00031 of $P_t$. Projection to $P_t$ has degree one under its material identification, by projecting the straight homotopy. Consequently $U$ covers $S$. Now\n$$\n A\\le |S|\\le\\int J_g U\\,dA_g\\le\\int\\tfrac12\\operatorname{tr}_g(U^*e)\\,dA_g\\le A .\n$$\nThe area formula and equality of the two singular values imply $U^*e=g$ almost everywhere and multiplicity one almost everywhere.\n\n### No folds or time-dependent changes of marking\n\nThe map is distance nonincreasing in intrinsic distances. This follows from the a.e. differential bound by taking arbitrarily short coordinate charts with metric distortion tending to one, applying the Euclidean Lipschitz bound there by mollification, and subdividing paths. Every compact set has its area preserved by the area formula. Two distinct preimages of one point would send disjoint small closed balls of radius $r$ into one such ball, impossible since the areas are $\\pi r^2(1+o(1))$. Thus $U$ is a homeomorphism. Its inverse is also distance nonincreasing. Otherwise, if arbitrarily close pairs were shortened by a fixed fractional amount, two material balls of half the original separation would have disjoint interiors but their image containers of the same radius would overlap by a fixed fraction of a ball, by the midpoint of a minimizing path. Uniform small-ball area asymptotics again contradict area preservation. Subdivide target paths to turn the resulting infinitesimal statement into the assertion.\n\nThis distance isometry has a uniform spatial $C^{1,1}$ bound. For small intrinsic distance $s$, the chord on $S$ lies between $2\\sin(Ks/2)/K$ and $s$. Indeed intrinsic distances converge in the graph parametrizations by uniform metric convergence, so the R2194 geodesic estimate passes to the limit. Thus squared chords of $U$ and $F$ differ by $O(s^4)$. Apply\n$$\n |a+b|^2=2|a|^2+2|b|^2-|a-b|^2\n$$\nto the two increments from a chart point to its translates by $\\pm h$. The squared second difference of $U$ is that of $F$ plus $O(|h|^4)$. The resulting second-difference bound gives bounded distributional second derivatives by testing against smooth compactly supported functions and polarizing. The tangent-ball inequality gives $|\\mathrm{II}_U(v,v)|\\le K g(v,v)$ almost everywhere by second-order expansion.\n\nTwo possible markings of $S$ differ by a material isometry commuting with all three reflections. After possibly composing with the first reflection, it fixes the positive first-axis mark, since this pair is the joint fixed set of the other two. The derivative there commutes with both tangent reflections, so consists of independent signs on their two axes. Compose with these reflections to get identity first jet. Such an isometry is the identity by geodesic uniqueness and connectedness ($g$ is $C^{1,1}$). Thus the only ambiguity was a coordinate reflection product. A nontrivial one would put all of $S$ in a slab of width .00062, by closeness of both maps to the same $P_t$. This is impossible since the enclosed region contains a ball of radius .3 by the tangent-ball inequality and the inward normal. Hence the marking is unique. Compactness in $C^1$ now gives continuous dependence on time, including the prescribed initial map, and uniform $L^2$ convergence of the original nodal maps along the selected image subsequence.\n\n### Recovery with unchanged initial metric\n\nTake $V_n=F+T_n(U-F)$ with the positive polynomial kernel of R2397. The correction vanishes identically at zero. For any fixed unit rotation generator $X$ its first derivatives commute with $T_n$. The kernel has mean squared angular distance $O(1/n)$ by its explicit tail. For the uniformly Lipschitz vector field $a=XU_t$,\n$$\n |T_n a|^2=T_n|a|^2-\\operatorname{Var}_{T_n}(a)=|XF|^2+O(1/n) .\n$$\nIndeed the variance is $O(1/n)$ and the scalar $|XF|^2$ is $C^{1,1}$, so the linear Taylor term integrates to zero. The same Taylor argument gives $XF-T_nXF=O(1/n)$. The rotation fields supply all round unit directions with unit generators. Coercivity proves the claimed spectral rate.\n\nFirst jets converge uniformly, and the second rotation derivatives of $T_n F$ converge uniformly to those of $F$. In the averaged bounded second derivatives of $U$ replace the output normal by the input normals at cost $o(1)$ using uniform continuity and kernel concentration. The normal part on $X,X$ is bounded by $K|XF|^2$ a.e., since the acceleration of $X$ contributes only tangential terms. Thus the curvature bound is $K+o(1)$. All the R2474 gates have slack.\n\nAt fixed $n$ one may instead apply the same formula at the original time nodes to $Z_{jt}$ and interpolate the corrections linearly. The smoothing operator is bounded from $L^2$ to $C^2$ for each fixed $n$, so these movies tend uniformly in $C^2$ to $V_n$ along the subsequence. Require error below $n^{-2}$ in that approximation. Finite quadrature with common weights on the differences and reflection averaging is allowed as in R2397. This establishes recovery. It remains to achieve the two scalar tests with vanishing tolerances under the geometric and temporal bounds. Local openness for a fixed finite list in R2226 alone does not supply this.\n"}]},{"num":2457,"message":"Whole-time transport of a reference saddle island and exclusion of other characteristic contacts","entry":"[R2457](results/R2457-whole-time-transport-of-a-reference-saddle-island-and-exclusion-of-other-characteristic-contacts.md) 覆盖整个负曲率岛的刚性内片只须固定边界正性，另给移动原岛的双标量排除及全时根盒判据。","log":"Prove whole-time transport of a component under a rigid inner patch with a positive boundary. Give an independent exhaustive tangency test for an unmodified moving patch.","files":[{"path":"results/R2457-whole-time-transport-of-a-reference-saddle-island-and-exclusion-of-other-characteristic-contacts.md","body":"# R2457. Whole-time transport of a complete reference saddle island and a finite certificate for moving characteristic tangencies\n\nFix a compact material disk $C$ and an initial immersion $F_0$. Assume $K_0>0$ on the entire boundary and $K_0(p_*)<0$ inside. Choose a cutoff $\\chi$ equal to one on $C$, and let $Q_t,b_t$ be any continuous path of orientation-preserving rigid poses. If the actual full-sphere position is\n$$\n Y_t=(1-\\chi)(F_t+Z_t)+\\chi(Q_tF_0+b_t)\n$$\nwith $C^2$ spatial data and $Y_0=F_0$, the connected negative-curvature component of $p_*$ for $Y_t$ is **exactly the original material component for every $t$**. Its closure has positive distance from $\\partial C$. Its parabolic boundary, second form up to ambient rigid transport, principal curvatures, asymptotic line, characteristic tangencies, and distances in parameter space to every native knot are fixed throughout the movie. In particular an isolated simple native tangency with a certified knot clearance for the reference needs only one time-independent geometric certificate on this core.\n\nTo prove this, continuity and compactness give a full inner collar of $\\partial C$ with $K_0>0$. The original connected component cannot cross that collar. On all of $C$, the equality $Y_t=Q_tF_0+b_t$ identifies both fundamental forms and the signs of $K$. Any path from the component to the complementary material region must cross the same positive collar. Negative components are path-connected since the negative set is open in a surface. The argument makes no assertion about the sign of curvature elsewhere in the joining annulus.\n\n**A concrete material family.** The two splices at public commit $\\texttt{609c0fde1b3b6b757af0f4ffca24c261ddfa89f0}$ take $C$ to be a polar rectangle in $r/R,q/\\pi$, repeated by the eight original reflections. The two core rectangles are $[.37,.92]\\times[.166,.334]$ and $[.34,.94]\\times[.15,.35]$. Both contain the rigorously negative R2172 point $(13/16,1/4)$. Each implementation uses a pose acting on all position jets in the core. Its exterior spline vanishes there to order two. Strict positivity on all four material sides is the remaining explicit boundary check for the component assertion on each rectangle. In the all-clock extension take the identity pose and zero spline at time zero, then interpolate successive stored translations and spline controls with quintic step weights. Interpolate the corresponding same-hemisphere quaternion representatives with those weights and normalize. The norm has a strictly positive lower bound on each segment. Holding the final pose and controls after the last anchor completes the family while the old exterior continues to move. This gives one physical family with the same initial map. Any asserted full-body Gram, reach or embedding result still needs the corresponding uniform enclosure.\n\n**An independent complete test when the original island itself moves.** In an analytic material cell let $n_{\\rm raw}=F_1\\times F_2$ and $A,B,H$ be its contractions with $F_{11},F_{12},F_{22}$. Put $D=AH-B^2$, $v_1=(-B,A)$, $v_2=(H,-B)$, $P_i=d_xD(v_i)$. At a nonflat parabolic point at least one $v_i$ spans the null line. Hence all characteristic parabolic points in a spatial-time box are excluded if $0\\notin D$, $0\\notin P_1$, or $0\\notin P_2$, using valid interval enclosures. This last alternative remains valid when the other candidate vector vanishes. The formulas apply separately to each one-sided smooth extension at a native seam.\n\nFor retained boxes use a candidate $v_i$ bounded away from zero, spatial coordinates $x$ and $f=(D,P_i)$. Let $I$ be a compact time interval, $B=x_c+[-w_1,w_1]\\times[-w_2,w_2]$ an interior material box, and $P$ a fixed invertible preconditioner. For both rows $a$, require\n$$\n \\sup_I|(P f(x_c,t))_a|\n +\\sum_b w_b\\sup_{B\\times I}|(I_2-P\\,d_x f)_{ab}|<w_a.\n$$\nThe displayed strict inequalities imply a **single contraction constant below one** in the norm $\\max_a |x_a|/w_a$. They give a unique actual root in $B$ at every time, as well as continuity in time. The same derivative bound ensures that $d_xf$ is invertible at the roots. At a regular parabolic point this means that the derivative of $P_i$ along $D=0$ is nonzero, hence the characteristic contact is simple. Disjoint boxes or certified common endpoint roots match the labels across adjacent times, and positive clearance places each protected root away from a native radial seam. An exhaustive cover outside those boxes by the scalar exclusions above is needed to conclude that the resulting branches are all the characteristic points. A finite collection of strict bounds yields a uniform margin for the whole compact interval. If $D=0$ must cross a native circle transversely, also check $D_q\\ne0$ wherever that circle's box contains zero.\n\nThese two tests address different objects. On the exact rigid core all material facts transfer immediately from the fixed reference after the boundary check. On an unmodified moving surface, or on the newly fitted external join, continuity of a few sampled roots gives no substitute for the exhaustive spatial-time exclusion. The strict local contractions and the signed all-clock annulus enclosures can be retained independently if either global cover has unresolved cells.\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
