@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-unsmoothed-angular-edge-on-supersingular-lifts-and-the-normalizer-curve**](results/R2119-the-unsmoothed-angular-edge-on-supersingular-lifts-and-the-normalizer-curve.md) 已证明。自配对完全恢复模 p² 超奇异提升上的 Manin 边，包括两个缺失标量权。去平滑后边的尖点上同调类交织 Brandt 与原非分裂正规化子曲线的 Hecke 作用，杀全部惰性 CM 迹以及真实有理来源的整条同源轨之和。
+
+尚未证明此类映射非零或能排除给定的提升。二位提升空间已含与浅层不同的剩余 Hecke 系，特殊纤维上的互斥证明不能直接沿用。 比较变形坐标的次数和共同特征系，检验 CM 迹与局部变形的相容性，并继续全局高度约束。
+
 [**R2119-the-mixed-angular-test-on-every-supersingular-lift-modulo-p-squared**](results/R2119-the-mixed-angular-test-on-every-supersingular-lift-modulo-p-squared.md) 已证明。在未分歧二次环上、特殊纤维 q 次 Frobenius 为 [−p] 时，两条共轭曲线的加权自配对之和除以 2pβ 后只取决于模 p² 同构类。逐项确定了 Witt 变形中各次 Frobenius，允许特殊自同构。
 
 这给出了几何同源轨上的函数。它的共同零点与真实曲线的关系还需借助整条同源轨或额外的局部限制。 从自配对恢复 Manin 边，推导其无平滑 Hecke 关系及 CM 迹。
