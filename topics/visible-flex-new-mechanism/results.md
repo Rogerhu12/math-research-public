@@ -333,3 +333,5 @@
 - R940 已证明 [五盘共同定解析度量](results/R940-the-five-physical-disks-determine-one-analytic-metric-by-minimizing-every-successive-position-coefficient.md) 每阶位置改动最小的递推收敛，整时精确厚环，五姿C²回接量O(w)。需跨到正帽。
 
 - [第五球完整仿射末态及逐材共形因子的下界](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#完整仿射补帽的实际末态与逐材共形余量)。真实建设场谱 .595460294、焦比1.08256953。两端自由仿射并可逐材共形伸缩时，36列有理输入箱的谱误差仍大于 .005900985。
+
+[十阶闭球四次物形与材图修正](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#signed-material-motion-and-the-unmarked-gap-on-the-four-step-sphere)在同一末相严得双标>2.13495863/2.61463232、去标>.19923633；全时独立焦搜索.993609，初径<7.10337419。[原联合六次终球的横跨材剪](results/R940-the-oriented-tangent-differential-of-a-prescribed-material-normal-has-a-regular-reconstruction-and-a-finite-winding-test-across-parabolic-folds.md#a-certified-material-passage-on-the-joint-terminal-sphere)保指定标点，显式可积幅<.198598546；同环有向下限>.08009628。
