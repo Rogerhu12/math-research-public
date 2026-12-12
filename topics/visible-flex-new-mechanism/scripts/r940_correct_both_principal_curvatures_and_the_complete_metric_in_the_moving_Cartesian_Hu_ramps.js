@@ -70,7 +70,7 @@ function correctHuRampNormals(base, balanced, oldFit, weights={}) {
     for(const row of rows)for(let j=0;j<row.grad.length;j++){
       const i=row.ids[j],x=row.grad[j];diag[i]+=x*x;b[i]-=x*row.r;
     }
-    const sq=Array.from(diag,x=>1/Math.sqrt(x+.000001));
+    const sq=Array.from(diag,x=>1/Math.sqrt(x+(weights.diagonalFloor??.000001)));
     for(const row of rows)for(let j=0;j<row.grad.length;j++)row.grad[j]*=sq[row.ids[j]];
     for(let i=0;i<m;i++)b[i]*=sq[i];
     const sum=(u,v)=>u.reduce((a,x,i)=>a+x*v[i],0);
