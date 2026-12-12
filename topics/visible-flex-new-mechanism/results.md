@@ -354,3 +354,5 @@
 - R940 已证明 [应力矩固定损失](results/R940-the-translated-hyperbolic-moment-is-onto-with-a-fixed-loss-of-ten-derivatives-away-from-the-waist.md) 真行波第十导原子沿两族传播，固定离腰条带 H^k 映满时间 H^(k+10)，速度矩失九阶。待真帽支及非线性余界。
 
 - R940 已证明 [实带增广解](results/R940-an-actual-full-width-augmented-annulus-and-a-pressure-potential-at-fixed-waist-time.md) 半宽.425全钟解G₀+H+pQ且原腰不动，管≥.29869。两区独立，定腰时势导=−∫A_t。待接真帽并允许边值响应。
+
+- R940 已证明 [五闭球31.2 ppm](results/R940-five-whole-thick-spheres-sharing-the-middle-metric-at-31-2-ppm.md) 2549488叶全清，初径<2.98624、管≥0.298654、末标>.89643597268。精确带贯穿全钟，仍缺外盘跨隙。

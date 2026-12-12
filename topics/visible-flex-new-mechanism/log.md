@@ -369,3 +369,5 @@
 - 2026-12-12 06:48:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 [实带增广解](results/R940-an-actual-full-width-augmented-annulus-and-a-pressure-potential-at-fixed-waist-time.md) 半宽.425全钟解G₀+H+pQ且原腰不动，管≥.29869。两区独立，定腰时势导=−∫A_t。待接真帽并允许边值响应。
 
 - 2026-12-12 06:49:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 将旧索引、开口、日志的较早连续段保留在 notes，调整相对路径。继续全时改形与增广解。
+
+- 2026-12-12 06:51:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五闭球31.2 ppm](results/R940-five-whole-thick-spheres-sharing-the-middle-metric-at-31-2-ppm.md) 2549488叶全清，初径<2.98624、管≥0.298654、末标>.89643597268。精确带贯穿全钟，仍缺外盘跨隙。
