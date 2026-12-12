@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2404（The minimum common point field of all permanent CM paths and an exact horizontal root-discriminant ratio）**。同一 $p$ 全部永久最小判别式节点的最小非正规公域次数为 $p^{m(1+s_p)}$。固定基变换后混合所有大分裂 $p\le X$，永久公域与旧公域根判别式比的对数为 $\tfrac12\sum\frac{p-2}{p-1}(p^{-1}-p^{-1-s_p})\log p$，任一无界子序列比为 $o(X^{1/4})$ 即足够。[完整证明](results/R2404-the-minimum-common-point-field-of-all-permanent-cm-paths-and-an-exact-horizontal-root-discriminant-ratio.md)。
+
 - **R2403（Every finite-height elliptic Selmer obstruction is the orthogonal of an actual finite tame difference image）**。$(\tau S_m[r^n])^\perp=S_m[r^m]\cap r^n S_m$，$n\ge m$ 时对应原群 $r^{n-m}$ 可提升部分。$B_m(\tau y,\mathrm{res}\,z)=\operatorname{CT}_E(\mathrm{cor}\, y,z)$，深度一用 $D_u$ 的逆读通常 Cassels 障碍矩阵的像。[完整证明](results/R2403-every-finite-height-elliptic-selmer-obstruction-is-the-orthogonal-of-an-actual-finite-tame-difference-image.md)。
 
 - **R2402（The optimal simultaneous unramified local degree of one small point representing classes at many study primes）**。同一实际小点表示混合 $n$ 全部通常 lift，所有研究处的正规闭包同时无分歧。对窄区间中 $t$ 个不同素数之积及 $d=n^j$，每个研究处的正规剩余次数同时达 $jt$，多地差异下界迫使此值最优，保留全对称群、高度及判别式界。[完整证明](results/R2402-the-optimal-simultaneous-unramified-local-degree-of-one-small-point-representing-classes-at-many-study-primes.md)。
