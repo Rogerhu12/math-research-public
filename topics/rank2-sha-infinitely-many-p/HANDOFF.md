@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2673：The bare rank-two Robert spectrum and one common denominator in every entry of a rational circulant
-
-只用 $A=E_{225}$ 的真 Robert 系数。第 $i$ 野层把两逆角乘积除 $p^{i+1}$ 和正谱差的平方，用 Frobenius 迹 $a_{p^{2(n-i)}}$ 加权。所得有理对称循环矩阵所有元素之差都是整数，每项精确分母都是 $p^{(n-4v_p U'_p(0))_+}$。还可按整数矩阵修正为半正定，精确得到积分增广格及其有限判据。[完整证明](results/R2673-the-bare-rank-two-robert-spectrum-and-one-common-denominator-in-every-entry-of-a-rational-circulant.md)。
-
 ### R2674：Exact central valuations at every depth and the full trace kernel in a deeply ramified cyclic block
 
 任意长度循环 $p^n$ 真扩域，各全支撑满阶选择及每条阶 $p^i$ 分支精确 $v_p(L_{\rm alg})=s/\varphi(p^i)$，$s=\dim\operatorname{Sel}_p$。逐项算 Néron、整格对偶、双边扭点、分歧惯性分支及同源，证明所有忠实迹簇和全迹簇零秩 $p$-BSD 及全 $\Sha[p^\infty]=0$。整个循环群在 $E(L_i)$ 的原主部与各模 Selmer 上平凡。可嵌进 R2670 共同塔。非平凡因子总阶 $is$，有限约化增长 $if$，差 $i(R+d)$ 中的 $d$ 由额外临界处 Tamagawa 补足。[完整证明](results/R2674-exact-central-valuations-at-every-depth-and-the-full-trace-kernel-in-a-deeply-ramified-cyclic-block.md)。
+
+### R2675：A single cubed-conductor sign selects the positive mixed branch that retains the original first derivative
+
+共同 $[90]$ 相消后 $F=c_p Z^2$，$Z=U_C U_V^*$。任一导子 $p^3$ 真角即定所有层的校准符号。正谱 $c_p(Z\pm Z^*)^2$ 除谱差后，一支恒零质量，一支保留 $-4c_p Z'(0)^2$。剩余和特征零首阶取向相异恰当 $\lambda-\operatorname{ord}_0 U_C$ 奇。[完整证明](results/R2675-a-single-cubed-conductor-sign-selects-the-positive-mixed-branch-that-retains-the-original-first-derivative.md)。
