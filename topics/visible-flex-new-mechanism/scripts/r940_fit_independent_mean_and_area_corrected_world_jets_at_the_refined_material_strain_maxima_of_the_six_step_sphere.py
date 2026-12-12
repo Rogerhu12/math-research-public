@@ -16,7 +16,7 @@ def refined_extrema(nmat,gridlog,t,material_jets,fixed_tensor,starts):
         return np.log(np.linalg.eigvalsh(W@(transpose(J)@J)@transpose(W)))
     for ix in indices:
         initial=nmat[ix]
-        if any(abs(np.dot(initial,old))>.992 for old in taken):continue
+        if any(np.dot(initial,old)>.992 for old in taken):continue
         taken.append(initial)
         eig=int(np.argmax(abs(gridlog[ix])));sign=np.sign(gridlog[ix,eig]);E=normal_frame(initial[None])[0]
         def value_and_grad(x):
@@ -169,7 +169,7 @@ def main():
                     alt=dual_coeffs(work,z);tr=q.reshape(2,3)
                     info=dict(t=t,active=active_price,normal=n0.tolist(),material=matray.tolist(),gradient=grad,roots=[x.tolist() for x in starts],
                             delta=delta,hessians=z.reshape(2,3).tolist(),max_difference_of_the_two_hessians=float(np.max(abs(z[:3]-z[3:]))),
-                            positive_negative_coefficients=co.tolist(),independent_compensator_difference=float(np.max(abs(alt-co))),
+                            negative_then_positive_coefficients=co.tolist(),independent_compensator_difference=float(np.max(abs(alt-co))),
                             before=float(v0),after=float(v1),at_center_before=b0[[0,n]].tolist(),at_center_after=vals[[0,n]].tolist(),
                             original_boundary_peak=float(edge),original_central_peak=float(cb),debit=debit,radius=radius,hull=room,
                             area=area,mean=mean,worked=len(hist),accepted_scale=alpha)
