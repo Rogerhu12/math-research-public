@@ -270,3 +270,53 @@ Two computations compared the same 21 normalized cosine area tests through degre
 The triangle cotangent calculation on \(96\times64\) material sites gave a maximum over these seven clocks of \(0.000081251552821\) before and \(0.000080583852181\) after applying the fitted physical fields. This maximum occurred at clock 30. Transferring the coarser grid's controls to the fine grid there gave \(0.000081094312785\). On \(48\times32\) sites the original maximum was \(0.00032324296557\). The two directional centered-difference checks of the moment derivatives gave discrepancies \(1.51\,10^{-9}\) and \(2.58\,10^{-9}\). [Physical run 49013897335](https://github.com/Rogerhu12/math-research-public/actions/runs/49013897335)
 
 A separate computation assembled the finite-element energy from actual Cartesian spatial derivatives of the T18 film. It used radial Gauss integration, the actual angular derivatives on each panel, and independent harmonic-coordinate solves on each changed geometry. On its \(40\times28\) grid with four radial nodes per cell, clock 6 changed from \(0.0000078577748645\) to \(0.0000078275770049\). The \(24\times16\) control reevaluated there gave \(0.0000078294640894\). At clock 12 the corresponding values were \(0.0000089464357066\), \(0.0000089443752222\) and \(0.0000089444744404\). The fine-grid directional derivative discrepancy was \(9.44\,10^{-10}\). On this seven-clock test the largest value was at the frozen terminal world, \(0.000011920195277\), so the physical changes reduced several interior residuals while the maximum stayed fixed. The coarser independent assembly gave \(0.000012392469716\) there. The finite-element and integration errors still require directed bounds to infer a continuum value. The Cartesian moment subtask returned both complete grids before a separate JT54 area integration in the same job stopped at its conductivity subdivision limit. [Physical run 49016968093](https://github.com/Rogerhu12/math-research-public/actions/runs/49016968093)
+
+
+### Direct Neumann reconstruction from physical Gaussian curvature
+
+Use the actual normalized harmonic square \(Q=[0,1]^2\) of the lune cut out by the first two material mirrors. Write its physical metric as \(e^{2u_t}(dx^2+dy^2)\) and \(k_t=K_t e^{2u_t}\). The factors at certain corners can vanish or be singular in these square coordinates. All surfaces use the same inverse square-to-round conformal map. The difference \(v=u_t-u_s\) is the pullback of the difference of their regular round log factors. The two fixed straight edges at each corner have identical angle data at the two times. Reflection across their geodesic edges gives homogeneous Neumann data for \(v\), and no corner mass remains in the difference. Equivalently, subtract the two curvature equations on the round sphere before conformally mapping to the square. In weak form
+\[
+                -\Delta_Q v=k_t-k_s,\qquad \partial_\nu v=0 .
+\]
+The square covers one quarter of the sphere. For \(\phi_{nm}(x,y)=\cos(\pi n x)\cos(\pi m y)\), extend the test across the two bounding material mirrors. For \(n+m>0\),
+\[
+ \int_Q v\phi_{nm}
+ =\frac{\int_{M_t}K_t\phi_{nm,t}\,dA_t-\int_{M_s}K_s\phi_{nm,s}\,dA_s}
+        {4\pi^2(n^2+m^2)} .
+\]
+The tests are evaluated in **each physical sphere's own harmonic chart**. Orientation at the reflected lower half must be included when obtaining square area directly from the determinant of the two harmonic gradients. The third mirror relates different coefficients. No third factor of two belongs in the formula. The integrals of \(k_t\) over the square are all \(\pi\).
+
+Let \(v_0=v-\int_Q v\) for this paragraph. With \(d\mu_s\) the physical area probability of the reference lune,
+\[
+ v=v_0+\tfrac12\log(A_t/A_s)-\tfrac12\log\int_Q e^{2v_0}\,d\mu_s .
+\]
+After positive similarity to equal total areas the middle term vanishes. This reconstructs the full relative conformal metric from curvature measurements and one area value.
+
+A finite estimate follows directly from the positive Neumann heat semigroup. Let \(B=\|k_t-k_s\|_\infty\), \(M=\|k_t-k_s\|_1\), \(\lambda_{nm}=\pi^2(n^2+m^2)\), and \(\gamma_{nm}=(1+\mathbf1_{n>0})(1+\mathbf1_{m>0})\). From the measured scalar products of \(k_t-k_s\) form
+\[
+ P_{\tau,D}=\sum_{0<\max(n,m)\le D}
+     \frac{\gamma_{nm} e^{-\tau\lambda_{nm}}}{\lambda_{nm}}\,
+           \langle k_t-k_s,\phi_{nm}\rangle\,\phi_{nm}.
+\]
+For \(D\ge1,\tau>0\),
+\[
+ \|v_0-P_{\tau,D}\|_\infty
+ \le \tau B+
+       \frac{6M e^{-\pi^2\tau D^2}}{\pi^4\tau D^2}.
+\]
+Indeed the heat smoothing error is at most \(\tau B\) by integrating its time derivative. The square shell of index \(j\ge1\) has \(2j+1\le3j\) elements. Use \(\gamma_{nm}\le4\), then
+\(\sum_{j>D}e^{-a j^2}/j\le\int_D^\infty e^{-a x^2}dx/x\le e^{-aD^2}/(2aD^2)\).
+Directed errors in individual curvature coefficients add with their displayed absolute weights. The log normalizing integral is Lipschitz with constant one for perturbations of \(v_0\) in the uniform norm after its factor \(1/2\). Thus an error \(b\) on the centered log factor costs at most \(2b\) on \(v\), or \(4b\) on the full log area ratio. For T18, \(B\) is finite since the squared derivative of the fixed inverse square map is bounded and the true round density is bounded. A practical high-frequency enclosure still requires a numerical bound on \(B\) in the actual charts, globally or by smaller patches.
+
+### One common conformal metric and physical similarities
+
+The logarithm to use for optimization is \(f_t=2(u_t-u_0)\), continuous even at the marked square corners. Suppose first that every positive physical similarity and every positive common conformal comparator in this fixed chart are allowed. Put \(d_{ts}=\max_x[f_t(x)-f_s(x)]\). For an error \(0\le e<1\), a continuous scale at every time and a continuous comparator achieve the non-strict two-sided metric bound if and only if every finite cycle of times satisfies
+\[
+ \sum_{i=1}^{m}d_{t_{i+1}t_i}\ \le\
+        m\log\frac{1+e}{1-e},\qquad t_{m+1}=t_1 .
+\]
+The supremum of the mean cycle weights is consequently \(D_*\), with optimal error \(\tanh(D_*/2)\). To prove it, write \(D=\log[(1+e)/(1-e)]\) and take the physical similarity \(e^{-a_t/2}\). At each material point the interval of legal log-metrics is nonempty exactly when \(a_t\ge a_s+d_{ts}-D\) for all \(t,s\). These inequalities imply the cycle conditions. Conversely take \(a_t\) to be the supremum of the weights of all finite paths ending at \(t\), allowing the empty path of weight zero and using edge weights \(d_{ts}-D\). Closing each path by one edge bounds these suprema uniformly. Extending any path proves all of the inequalities. Uniform continuity in \(t\) follows by changing only the last endpoint of a positive-length path, with a time modulus uniform in its penultimate endpoint, then taking the maximum with zero. Subtract \(a_0\) to preserve initial scale. The common log-metric can be taken midway between the continuous upper and lower endpoints of its interval. At a strictly larger tolerance it can be uniformly smoothed.
+
+A prescribed closed interval \(l_t\le a_t\le h_t\) of allowed scales also fits this test. Add a vertex of fixed value zero, an edge from it to \(t\) of weight \(l_t\), and an edge back of weight \(-h_t\). Check the ordinary nonpositive cycle condition for these weights and \(d_{ts}-D\). Normalizing the value at the new vertex yields the requisite potentials. For continuous \(l,h\) the same last-edge argument gives continuity, including a prescribed initial scale by a singleton interval. The scale intervals may incorporate an independently required lower reach, initial diameter or marked-motion estimate when these truly follow from those bounds. If area alone has already fixed each scale, directly evaluate the range of \(f_t-a_t\) at every point. A cycle-price bound by itself does not certify the geometry of a chosen scale.
+
+On finitely many sampled times the maximum mean cycle can be computed from their pairwise directional maxima and checked by substituting the resulting potentials back into the original range inequalities. The [Cartesian implementation](../scripts/r940_price_the_equal_area_t18_harmonic_loads_from_its_actual_cartesian_first_derivatives.py) computes \(K\,dA\) from the two true physical derivatives and the second form of the original or changed world, and compares the Neumann inversion with independently assembled coefficients of the direct log density from \(\det D(U,V)\). It records any quadrature area of reversed harmonic-coordinate triangles. A sampled cycle price still needs material quadrature, time interpolation and a directed high-mode bound to establish a continuum error.
