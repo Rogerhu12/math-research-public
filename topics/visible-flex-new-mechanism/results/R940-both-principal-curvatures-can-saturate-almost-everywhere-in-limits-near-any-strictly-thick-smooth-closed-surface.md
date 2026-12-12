@@ -189,3 +189,24 @@ Its last expression has \(L^1(d\sigma)\) norm at most \(2\pi[2+(4\sqrt2-2)s/3]\)
   d\left(2+\tfrac{4\sqrt2-2}{3}s\right)\right].
 \]
 Whenever the right side is positive the cap must carry a genuinely singular portion of the convex-core curvature measure. The actual T18 reference has \(R_0=.29902\); the number \(d\) in this test is an extrinsic approximation error to that reference, not a relative metric error.
+
+
+### The local phase fractions and saddle directions have fixed weak limits
+
+Let \(X_j\to X\) in \(C^1\) on the same material surface, with uniform full reach at least \(R\), uniformly bounded coordinate second derivatives (as in the graph-space construction), and \(S_j^2=R^{-2}I\) almost everywhere. The limit \(X\) need not be saturated. Use outward normals and identify orthonormal material frames by Gram–Schmidt on the same local coordinate axes. If \(\chi_{j,+},\chi_{j,-},\chi_{j,s}\) are the positive-umbilic, negative-umbilic and saddle phase indicators, then their weak-star limits relative to the surface area of \(X\) are
+\[
+ \rho_\pm=\tfrac14\det(I\pm R S_X),\qquad
+ \rho_s=\tfrac12(1-R^2K_X).
+\]
+Indeed the two real maps \(Z_{j,\pm}=X_j\pm R N_j\) converge uniformly to \(Z_\pm=X\pm RN\), and their first derivatives are uniformly bounded. The vector Jacobians converge weak-star to the actual limit vector Jacobians. For example, if \(D=Z_j-Z\), the difference of the oriented area vectors is the distribution
+\[
+ \tfrac12\partial_1\bigl[D\times\partial_2(Z_j+Z)\bigr]
+ -\tfrac12\partial_2\bigl[D\times\partial_1(Z_j+Z)\bigr].
+\]
+After testing against smooth compactly supported functions the uniform norm of \(D\) makes it vanish. Uniform Jacobian bounds extend this to \(L^1\) tests. Dotting the area vectors with the strongly convergent normals turns the two densities on \(X_j\) into exactly \(4\chi_{j,\pm}\,dA_j\), and on \(X\) into \(\det(I\pm R S_X)\,dA\). The sum of the three indicators is one.
+
+On the saddle phase let \(v_j\) be an unoriented unit eigenvector with eigenvalue \(+1/R\). Its projector is well-defined. The weak-star limit of \(\chi_{j,s}v_j\otimes v_j\,dA_j\), in the same frames, equals \(T\,dA\), where
+\[
+ T=\tfrac14(1-R^2K_X)I+\tfrac R2(S_X-H_XI).
+\]
+This follows by decomposing \(RS_j\) as \((\chi_{j,+}-\chi_{j,-})I+\chi_{j,s}(2v_j\otimes v_j-I)\) and using weak-star convergence of \(S_j\) from the fixed graph coordinates. In a principal frame of \(X\) the eigenvalue of \(T\) on direction \(i\) is \((1+R\kappa_i)(1-R\kappa_{3-i})/4\). On a material set where \(\kappa_1=1/R>\kappa_2\), the negative-umbilic phase tends to zero in area and the integral of \(\chi_{j,s}|v_j\cdot e_2|^2\) tends to zero there. On regions of strict curvature slack, both same-sign phases instead have strictly positive limiting densities. The identities are local and apply to approximations of every smooth strict reference in the six-constraint construction.
