@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：bf8651db4a1b7f9d1679df305316e3436f2606ce。
+最近已读公开根与本题 README 的提交：82e0e14cdbd54e3f52a7d6b24752d16626b30a51。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -10,7 +10,7 @@
 
 [五姿两次真峰下降](results/R940-five-spheres-at-5-38-ppm-by-two-sided-projection-with-a-second-strict-decrease-of-the-supremum.md) 同g同五时，E₅<5.38<6.66786<E₄<7.48<8.47424<E₂<9.6 ppm，4555212叶全过。D₀<2.986228、管≥.298654，近末双宏。续第六七层及短枝。
 
-[物理面上双侧热重标](results/R940-a-two-sided-parabolic-relabeling-of-thick-spheres-with-error-loss-linear-in-heat-time.md) 光滑任意厚球，正向上墙和逆向上墙同受控。真谱只增Cs，C只需两侧曲率，像与厚度不动，标位移O(√s)。续统一寿命、正热时紧性及控累计损。
+[双侧热至1800 ppm统一寿命](results/R940-positive-heat-time-compactness-and-uniform-lifespan-for-both-sides-of-the-real-metric.md) 光滑物理厚球，正热时C¹,¹⁄³²界独立于原应变导和物理二型连续模，像不动、谱损Cs。续C²原物与固定g累计。
 
 [实球双极与曲腰同接](results/R940-one-actual-thick-sphere-motion-exact-on-a-curved-waist-belt-and-both-polar-disks.md) 118段整时单g在原腰邻改曲率为1/7，开腰带及两极盘精确，闭面1460 ppm、管>.29872、双宏。余两环。
 
