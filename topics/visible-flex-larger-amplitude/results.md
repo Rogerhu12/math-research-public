@@ -35,3 +35,5 @@
 - [R2411](results/R2411-transporting-positive-asymptotic-amplitudes-on-actual-compressed-height-rings.md) 四钟两带真实位置复算，.375 窄环半运输使核心 .378138 降至 .291518 ppb，整带仍 .918942。另一钟 .51953125 全运输使核心由 .118288 升至 .481224。
 
 - [R2422](results/R2422-three-shared-reference-fits-at-thirty-six-to-thirty-eight-actual-times.md) 从 R2246 第三组另求三副共享初面，各 36 至 38 个正时刻。初面各自固定复查，最优一副的实测峰 .554595 ppb 在 .70336832，另两副峰值前移至 .059 和 .063。
+
+- [R2450](results/R2450-exact-isometry-on-the-entire-saddle-side-of-a-closed-parabolic-collar.md) 在 R2446 的解析整圈上若 K 横穿零，取 τ=√n、w=√(−K)/E 得对称双曲系统，唯一奇项耗散。正宽负曲率一侧沿整圈精确等距，含全部相切点及接缝。另侧仍有指数小楔。
