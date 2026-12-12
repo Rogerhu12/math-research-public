@@ -47,3 +47,5 @@
 - [R2469](results/R2469-two-isolated-simple-cap-contacts-at-two-clocks.md) 初时和 5/256 的四个盘内特征相切点均经 320 位区间收缩证为单根，得到非零斜率差导数。
 
 - [R2439](results/R2439-complete-ambient-position-refinement-on-the-actual-closed-movie.md) 真实整球三维样条在去重 148 钟峰 2.562352、2.472486、2.267588 ppb，24 nm 控制盒保全时几何。
+
+- [R2459](results/R2459-one-fixed-material-characteristic-belongs-to-three-actual-times.md) 原球 x=.25 的同一材料方向在四钟二型严格正负正负，故至少三次渐近，R940 的至多双重前提不成立。
