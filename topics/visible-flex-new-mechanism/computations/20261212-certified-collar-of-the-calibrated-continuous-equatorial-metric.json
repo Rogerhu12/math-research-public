@@ -36,19 +36,19 @@
       "sha": "90a4a9579dbff823814138fed2141abf775858b41328a910ca4a2da1c47032ef"
     },
     "physical_integrals": {
-      "temporal_subdivisions": 6,
+      "temporal_subdivisions": 9,
       "spatial": [
         [
           4,
           120
         ],
         [
-          7,
-          240
+          9,
+          300
         ]
       ],
       "gauge_radius": ".298832",
-      "physical_chord_prices": true
+      "geometry_prices": true
     }
   }
 }
