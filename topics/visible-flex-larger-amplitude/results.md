@@ -51,3 +51,5 @@
 - [R2690](results/R2690-lowering-the-physical-penalty-and-refitting-the-native-knot-fields.md) 31/48 真位置放松正则后加原生三重结点，峰 .30834→.11519 ppb，后一步均方根反升。
 
 - [R2655](results/R2655-integrating-orthonormal-cartesian-frames-in-two-nested-whole-sphere-position-spaces.md) 四钟全物面正交切框投回位置，.972 降至 .829585 ppb，实测环流仍非零。
+
+- [R2694](results/R2694-full-time-embedding-and-focal-reduction-for-the-three-time-grids-and-interior-polynomials.md) 证明三档时网、十三钟加层及 R2642 整时多项式运动全时嵌入和两位移，厚度只余局部曲率。
