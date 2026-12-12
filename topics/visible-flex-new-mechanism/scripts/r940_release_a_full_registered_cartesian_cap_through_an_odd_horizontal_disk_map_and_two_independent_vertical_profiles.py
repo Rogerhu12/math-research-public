@@ -161,7 +161,7 @@ def run(c,parent_path,continuation=None):
                     registered_ii[1].append(Med.at_angle(speed_ratio[:,None]*(Y[4]+drift[:,None]*Y[5]),ang))
                     registered_ii[2].append(Med.at_angle(speed_ratio[:,None]**2*Y[5],ang))
                     if c.get('capture_complete_material_jets',False):
-                        raw=W.ring_base(dep);sr,srr,su=raw[2:5]
+                        base_ring=W.ring_base(dep);sr,srr,su=base_ring[2:5]
                         mean_r=np.mean(sr);mean_rr=np.mean(srr)
                         D,Dr,Drr=[Med.spec(v,-1) for v in (speed,sr,srr)]
                         D,Dr,Drr=D-D[0],Dr-Dr[0],Drr-Drr[0]
