@@ -132,3 +132,36 @@ For every common positive definite metric and every independent orientation-pres
 This needs only two actual time values. The denser sweep was used to choose them. A physical change of the joint cubic is therefore necessary for one ppm; changing its clock, material registration or common tensor alone cannot attain the target. Both areas refer to the position cubic interpolated at \(0,1/3,2/3,1\) **in physical time** on each interval, plus the saved physical not-a-knot correction including its nonzero initial increment. The original eighteenth-degree motion and all further physical refinements have their own area profiles.
 
 Run 48985420910, job 150667645985, artifact 16622902657, ZIP SHA-256 a7391794d5c196f3f8a1109454221dd9701e1ddc025bb627b302ae209bb9d805. The two directed full-disk records are in `minimum/` and `maximum/` in that archive.
+
+
+## A 28-node all-time certificate for the physically area-normalized eighteenth-degree sphere
+
+Fix the actual reference \(W\) from the 610 ppm proof and \(e=.000610\). The Dirichlet energy of the Cartesian position,
+\[
+ E(t)=\tfrac12\int\operatorname{tr}_W(G_t)\,dA_W ,
+\]
+is a scalar polynomial of degree at most **36** in physical time. If \(\lambda_1,\lambda_2\in[1-e,1+e]\) are the relative metric eigenvalues, its nonnegative difference from area has density
+\[
+ \tfrac12(\sqrt{\lambda_1}-\sqrt{\lambda_2})^2
+ \le \frac{e^2}{2(1-e)} .
+\]
+Write \(B=A_W e^2/[2(1-e)]\). The quarter-turn symmetry of \(W\) and the time-reflected quarter-turn of the position imply \(E(t)=E(1-t)\). In \(\theta=\arccos(1-2t)\) it has only the even cosines through order 36. The 28 angles \(j\pi/54,\ 0\le j\le27\), cover the symmetry half interval. Reflection supplies the rest of the circle with the same values.
+
+Let \([a,b]\) enclose the 28 complete **true physical areas**. For \(p=E-(a+b+B)/2\) its nodal absolute values are at most \((b-a+B)/2\). At an absolute extremum of a real trigonometric polynomial of degree \(n\), any point at angular distance \(\ell\le\pi/(2n)\) has absolute value at least \(\|p\|_\infty\cos(n\ell)\). This follows by integrating the sharp trigonometric Bernstein inequality \(|p'|^2+n^2p^2\le n^2\|p\|_\infty^2\). Here \(n=36,\ \ell\le\pi/108\), giving the **factor two**. Consequently
+\[
+ \frac{a+b+B}{2}-(b-a+B)-B\ \le A_t\le\
+ \frac{a+b+B}{2}+(b-a+B)
+\]
+at every physical time. The complete integrals used to evaluate the 28 entries must themselves be enclosed. For the total half-mean curvature there is a second, lower-order interpolation budget. On a smooth piece the Schläfli variation is \(M_\theta=\tfrac14\int\langle\operatorname{cof}S,\partial_\theta G\rangle_G\,dA\), by the usual normal variation and divergence-free Codazzi cofactor. For each fixed material vector Bernstein gives \(\|W^{-1/2}\partial_\theta G\,W^{-1/2}\|\le36e\). Hence \(|M_\theta|\le 18eA_t/[r(1-e)]\). The spatial spline joins have matching \(C^2\) traces, so the interior contributions at such joins cancel. No derivative of an unknown material registration enters.
+
+To exhibit a changed closed motion, first prepare the mirror neighborhoods and insert one **fixed** halfwidth \(w=10^{-6}\) in the \(y\) mirror. Then multiply each actual Cartesian position by \(d_t=\sqrt{A'_0/A'_t}\), using the area of the already inserted surface. The new area is exactly constant, its initial world stays fixed, and its reach is at least \(d_t r'\) if \(r'\) is the established radius of the prepared and inserted movie. The insertion adds \(2wP_y(t)\) to area. Its mean-curvature or area correction is independent of how its material coordinates are smoothed. The preparation can be chosen to change the area and three mirror lengths by arbitrarily small amounts uniformly, as it acts on strips of vanishing area with uniformly bounded second derivatives. For a static metric window \(1-e'\le G_t'/W'\le1+e'\), any common bounds \(l\le d_t^2\le h\) give a static rescaled target with full error
+\[
+ \frac{h-l+e'(h+l)}{h+l+e'(h-l)} .
+\]
+Use the positive scalar \(((1-e')l+(1+e')h)/2\) on \(W'\). The registered metric, the self-normalized initial diameter and the radius have to be checked with the same \(w,l,h\).
+
+The terminal discrepancy persists for all sufficiently small fixed positive widths, even after the physical area normalization. The raw initial and terminal bodies are interchanged by a quarter turn. For one mirror write \(B_i,P_i\) for the planar section area and perimeter at the two endpoints. The term linear in \(2w\) in terminal-minus-initial normalized volume is
+\[
+ (B_1-B_0)-\frac{3\mathcal V_0}{2A_0}(P_1-P_0).
+\]
+The directed planar section difference has magnitude \(>2.2569\). About the symmetry center the divergence theorem gives \(3\mathcal V_0/(2A_0)\le D_0/4\). The endpoint perimeter difference is at most \((\sqrt{(1+e)/(1-e)}-1)\max_iP_i\). The initial mirror curve has its own planar tube of radius \(r\) by symmetry and the surface tube. Its planar strip lies in a disk of radius \(D_0/2+r\), giving \(\max_iP_i\le\pi(D_0/2+r)^2/(2r)\) for the congruent endpoints. The correction to the planar section difference is therefore less than .008. Exact finite widths can also be checked from \((\mathcal V_0+2wB_1)[(A_0+2wP_0)/(A_0+2wP_1)]^{3/2}-(\mathcal V_0+2wB_0)\). The stricter original endpoint material bound persists by continuity of the positions, scale and initial diameter. The 28-node enclosure is needed to settle the remaining all-time radius budget for this construction.
