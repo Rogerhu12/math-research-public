@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：20c98bc9c33b586b1b475576255fa1f9028466f4
+最近读过的提交：71d8ca6898c76c485e29d884ab8bd20889c5c779
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2409 两型正则周期最低赋值为 $s_r$。R2413–29 真整环类�
 
 ## 新增数学结论
 
-### R2455：The global division depth of the actual faithful tame component and a half-primitive bound
-
-在非零强分裂射线上，两向忠实分量至少 $(1/2-o(1))\varphi(r-1)$ 枚在全阿贝尔域原始。真 Teich 指定分量除深至多 $(1+O(\log\log r/\log r))\varphi(r-1)/2$。除尽后在原轨道域上可加任意有限阿贝尔分裂条件检出。[完整证明](results/R2455-the-global-division-depth-of-the-actual-faithful-tame-component-and-a-half-primitive-bound.md)。
-
 ### R2456：Exact simultaneous minimum point-field degrees for mixed periods at arbitrarily many study primes
 
 任意多两型通常阶乘积 $N$ 在奇数次逐处模拟域上给精确最低次数与真分裂等价。无平方因子 $N$ 或同一二倍区间内各阶至多 $p^2$ 时，对任意非正规域最低次数亦为 $N$。[完整证明](results/R2456-exact-simultaneous-minimum-point-field-degrees-for-mixed-periods-at-arbitrarily-many-study-primes.md)。
+
+### R2457：A power-saving energy bound and a large entry of the same integral one-sided self-correlation
+
+单侧秩二真标记的整自相关 $S$，在 $q\asymp X$、$r=P^+(q-1)>X^\beta$、$2/3<\beta<0.6759$ 上除幂次节省的例外，两处分裂位置同时有 $\max|S_i|\gg\sqrt q$ 及 $\sum|S_i|^2\ll_\epsilon q^{1+\epsilon}(q/r)^{1/3}$。证明在全部单侧导子用八次矩大筛，再在原素阶子群内与二次矩插值。[完整证明](results/R2457-a-power-saving-energy-bound-and-a-large-entry-of-the-same-integral-one-sided-self-correlation.md)。
