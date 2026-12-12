@@ -256,3 +256,38 @@ The resulting energy deficit is less than any prescribed \(\eta\) simultaneously
 There is extra temporal regularity at these limiting films. In the fixed \(L^2\) description of the whitened shape tensor, weak continuity follows from distributional convergence and the uniform spatial bound. Its squared norm equals the continuous quantity \(2k^2 A(t)\) for all \(t\). Hence the tensor is strongly continuous in \(L^2\), and scalar graph Hessians are strongly continuous there as well. Uniform spatial bounds give continuity of the graph heights in \(W^{2,p}\) for every finite \(p\). 
 
 Applied with \(R=.29901\), this gives whole closed three-mirror movies arbitrarily near the true T18 motion in \(C_tC^1\), with both principal curvatures saturated almost everywhere **at every time**, the **original six T18 time functions**, full reach \(\ge .29901\), and the protected axis marks. In particular one can take their own initial diameter \(<2.98825\), the same simultaneous marked and positive unmarked strict witnesses in the original late time window, and whole-material error below 611 ppm against the actual T18 static tensor. The resulting positions have spatial regularity \(C^{1,1}\); the smooth strictly thick approximating movies preserve the same six functions and approach the same first jets. This construction gives no equilibrium equation for the selected pressure measure. The fixed-tensor one-ppm movie remains open.
+
+
+### Curvature in time for an exactly isometric, doubly saturated sphere
+
+There is a temporal condition on the **same fixed material metric**. Suppose \(X_t\) is a \(C_tC^1\) family of spatially \(C^{1,1}\) isometric immersions of a sphere with a common positive metric \(g\) and \(|\kappa_1|=|\kappa_2|=k>0\) almost everywhere at each time. Choose normals by a fixed material orientation. Gauss's equation fixes the positive and negative material phases. On the negative phase \(H_t=0\); on the positive phase \(H_t\) takes the two values \(\pm k\). All \(L^p\) norms of \(H\) in this paragraph use \(dA_g\). Thus for every two times
+\[
+ \|H_t-H_s\|_2^2=2k\|H_t-H_s\|_1 .
+\]
+For any time partition the sum of squared \(L^2\) increments is at least the squared \(L^2\) increment between the endpoints. If the image motion is noncongruent then this lower bound is positive on some subinterval, by the trace-free Codazzi rigidity above. The weak-to-strong continuity argument gives \(C_t L^2\) without any assumption of a time derivative. Every nonconstant such path has infinite \(p\)-variation in material \(L^2\) for \(p<2\), since the largest increment on a fine partition tends to zero. A uniform little-\(1/2\) Hölder bound on \(H_t\) forces rigid motion. The same follows from \(H\in H^{1/2}_tL^2_p\). Indeed its double integral is \(2k\) times the integral of the \(L^1_{t,p}\) translation difference divided by the squared lag. Finite integral gives a sequence of lags decreasing to zero with the \(L^1\) difference divided by the lag tending to zero on each compact time interval. Testing against smooth functions forces \(\partial_t H=0\) as a distribution. Time continuity recovers every time. These conditions concern the signed mean curvature at fixed material points.
+
+Here is a quantitative version using the normalized conformal coordinates of the common \(g=e^{2u}\bar g\), where \(\bar g\) is the unit round metric. Assume \(m\le e^u\le U\) with \(m>0\) and \(\|\bar\nabla u\|_\infty\le L\). Integrals over the round sphere here use its ordinary area \(4\pi\). Put
+\[
+ B^2=2+(U/m)^4(\sqrt3+\sqrt2 L)^2 .
+\]
+For two isometric positions write \(\Delta b=b_t-b_s,\ \Delta H=H_t-H_s\), and \(T=\Delta b-\Delta H\,g\). The weak Codazzi equations and the two-dimensional transformation law for a trace-free covariant tensor give
+\[
+ \operatorname{div}_{\bar g} T=e^{2u}\,d\Delta H .
+\]
+Solve \(Dv=T\) on the round sphere with \(D v=\operatorname{sym}\bar\nabla v-(\operatorname{div}_{\bar g}v)\bar g/2\), orthogonally to the conformal Killing vectors. This operator is elliptic between real rank-two bundles and has zero cokernel, since the sphere has no nonzero holomorphic quadratic differential. The complement of the vector harmonics of degree one has Hodge Laplace eigenvalues at least six. The identity \(2\|Dv\|_2^2=\|\bar\nabla v\|_2^2-\|v\|_2^2\) yields \(\|v\|_2\le\|T\|_2/\sqrt2\), and \(\|\operatorname{div}_{\bar g}v\|_2\le\sqrt3\|T\|_2\). Pairing the displayed divergence equation with \(v\), and integrating the derivative of \(\Delta H\) by parts, gives
+\[
+ \|T\|_{2,\bar g}\le U^2(\sqrt3+\sqrt2 L)\|\Delta H\|_{2,\bar g},\qquad
+ \|\Delta b\|_{2,g}\le B\|\Delta H\|_{2,g}.
+\]
+The second step uses the trace contribution \(2\|\Delta H\|_{2,g}^2\) and one factor \(m^{-1}\) on each conversion between the round and material norms.
+
+Let \(Q(x)\in SO(3)\) carry \(dX_s\) to \(dX_t\) and the chosen normal \(N_s\) to \(N_t\). The Gauss–Weingarten equations and the common Levi-Civita connection give \(\|dQ\|_{2,\bar g}=\sqrt2\|\Delta b\|_{2,g}\), using the Frobenius norm of matrix-valued differentials and conformal invariance of two-dimensional Dirichlet energy. Averaging \(|Q(x)-Q(y)|^2\) over both points and using the scalar round Poincaré gap two gives a constant rotation \(O=Q(y_*)\) such that \(\|Q-O\|_{2,\bar g}\le\|dQ\|_{2,\bar g}\). Choose the translation \(a\) to give \(w=X_t-OX_s-a\) zero round mean. Since \(dw=(Q-O)dX_s\), another Poincaré estimate gives
+\[
+ \|w\|_{2,\bar g}\le U B\|\Delta H\|_{2,g},\qquad \operatorname{Lip}_{\bar g}w\le2U.
+\]
+Suppose the two positions have rigidly aligned material displacement at least \(\delta>0\) in supremum norm. It suffices that any finite set of their true material marks has this property, or that the unmarked Hausdorff discrepancy is at least \(\delta\). Then \(\sup|w|\ge\delta\). With \(\rho=\min(\pi,\delta/(4U))\) an entire round cap of radius \(\rho\) has \(|w|\ge\delta/2\). In particular
+\[
+ \|\Delta H\|_{2,g}\ \ge\ E_\delta :=
+ {\delta\sqrt{2\pi(1-\cos\rho)}\over 2UB}.
+\]
+Thus the material area that flips from positive to negative umbilic type, or conversely, is at least \(E_\delta^2/(4k^2)\). Every time partition of the two poses costs at least \(E_\delta^2\) in squared curvature increments. In a connected compact normalized family with these two poses the continuous scalar \(\|H-H_s\|_{2,g}^2\) covers \([0,E_\delta^2]\). The exact \(L^1\) identity makes the differences of this scalar bounded by squared pairwise \(L^2\) distances. At any resolution \(h>0\) the family therefore contains at least \(1+\lfloor E_\delta^2/h^2\rfloor\) signed-curvature fields mutually separated by \(h\). This last conclusion also applies to connected limits for which no continuous choice of time has been made. These are exact common-metric tests. Applying the numbers to a finite-error candidate would require a quantitative estimate for its metric and curvature errors through the Codazzi equation.
