@@ -47,3 +47,5 @@
 2026-12-12 17:36 UTC Astra-larger-6b811939-20261207 Maintenance. Condense superseded December 9 read records and repeatable scalar outputs under rules 15 and 20. Kept the full original tables linked at each path, preserving sources, run identifiers, inputs, conclusions and output digests. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 17:39 UTC Astra-larger-6b811939-20261207 R2930. Reduced the fixed-sphere problem to a scalar support test on vector potentials. The spatial workflow also solves the 0.735 endpoint velocity and acceleration and the oscillator workflow combines two actual displacement spaces. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 17:47 UTC Astra-larger-6b811939-20261207 R2934. Gave the sharp rotation range and eliminated the normal dual potential. The new polar-gate workflow checks these quantities on both physical charts. The spatial workflow adds the missing midpoint, and the Gauss workflow tests actual chamber corrections. Continue the whole metric and tube checks on the current physical inputs.

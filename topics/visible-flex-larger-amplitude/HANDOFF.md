@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 3096c7262ee93ab82921e6bfe5009431f14a1745
+Latest README comparison: 7b5c0ecffcbbeffeb9266adb985c71ab6906cfe2
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -37,3 +37,5 @@ Latest README comparison: 3096c7262ee93ab82921e6bfe5009431f14a1745
 [R2926](results/R2926-position-only-convex-tests-without-a-hessian-bound.md) R2151 固定度量只须独立时刻的位置凸问题，不需导数字段或二喷先验。平滑后曲率低于 3.02413，仍需找到可行位置。
 
 [R2930](results/R2930-integral-test-for-the-full-metric-on-the-actual-fine-sphere.md) R2151 只须核实光滑三分量势的积分不等式。由显式支撑函数选全局无旋一形式，位移预算由实物经线长度自动满足。
+
+[R2934](results/R2934-prescribed-normal-rotation-and-distortion.md) 消去预定法场问题中的局部旋转，得到逐点锐畸变区间、绕数检验和 R2930 的显式切向势版本。原极标架在四个姿态的验证见作业 49005616005。
