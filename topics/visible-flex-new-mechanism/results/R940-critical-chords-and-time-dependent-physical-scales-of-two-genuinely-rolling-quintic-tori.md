@@ -140,3 +140,30 @@ An anisotropic initial trial that fails the uniform estimate at time zero can st
 Choose the inverse matrices at all subsequent nodes so that the ordinary already proved base radius $R$ transfers to $D'/10$. On the first edge both endpoint inverse matrices then satisfy the transfer condition for $\max(R,R_+)$, and the convexity of the inverse-matrix condition proves the whole edge. Only original Cartesian intervals that intersect this first edge need the stronger old radius. The material chart is positive and onto throughout, so these geometry checks use the original three-dimensional image.
 
 The implementation explicitly stores every rejected initial inverse array and the actual cap it needs. It sends only promising retained arrays to this stricter initial geometry check, reuses a proved radius for all subsequent trials requiring less, and accounts separately for the original intervals covered at the stronger radius and the rest of the movie at the ordinary radius. A timeout or a remaining box supplies no stronger radius.
+
+## Seven true material directions and a finite change of the surfaces
+
+Use the actual selected G119 ellipsoids and positive material charts, with their original Cartesian and material clocks. At any one interior time the seven rational raw tangents \(y_i\) and their six-component outer products admit an exact dependence \(\sum w_i y_i y_i^T=0\). We use nonzero weights, a nonzero target charge \(b=\sum w_i g(v_i,v_i)\), and seven distinct image points. Then every single affine change of that section, including any external similarity, has relative metric error at least
+\[
+  |b|\big/\sum |w_i|g(v_i,v_i).
+\]
+A linear program chooses sites. Integer minors, rational cardinal derivatives and directed exponentials establish the resulting bound independently of that choice. This lower bound concerns affine changes at that material registration.
+
+Let \(P=A^TA\) be the actual squared ellipsoid at the chosen time, \(c_i\) the seven actual world points, and \(h\) less than one third of their closest separation. Use the compact ambient field
+\[
+ V(x)=\sum_i {\rm sign}(w_i)(1-|x-c_i|^2/h^2)_+^4(x-c_i).
+\]
+It has \(DV(c_i)={\rm sign}(w_i)I\), \(\|DV\|\le1,\ \|D^2V\|\le72/h\). The radial eigenvalue on each ball is \((1-u)^3(1-9u)\), \(0\le u\le1\). Apply \(x\mapsto\alpha\gamma (x+\delta V(x))\) with a continuous pulse supported in the interior of the physical movie. Here \(\alpha=262137/262144\). Write \(R=D_{\rm cap}/10\), let \(b_t\) denote the sum of the original positive G119 ellipsoid coefficients at time \(t\), and set
+\[
+ S_t=1+\frac{b_t^2}{2(1+b_t)^2},\qquad
+ \gamma(t)=\max\!\left(1,\frac{(1+|\delta|)/S_t+72R|\delta|/h}{(1-|\delta|)^2}\right).
+\]
+The actual reach before applying the pulse is at least \(RS_t\) by the affine singular-value bound. Taylor's formula at an ordered foot, followed by the global chord lower bound \(1-|\delta|\), proves reach at least \(\alpha R\) throughout. The endpoints receive the same fixed similarity, so both normalized signed witnesses and the unmarked normalized witness are retained. Pulses at different interior times can have disjoint time supports.
+
+Set \(a=\sum_{w_i>0}w_i y_i^TPy_i>0\). At the central time the new signed sum of the seven squared lengths is exactly \(4\alpha^2\gamma^2\delta a\). The odd continuous function on the right is strictly increasing onto the real line for \(-1<\delta<1\). Its unique root against \(b\) removes this entire affine obstruction by an actual nonaffine deformation while retaining the full normal tube. A global fixed-metric upper bound still requires checking every material point and every time. The accompanying implementation records an outward interval for the root, the actual retained trials, and their finite-grid prices separately.
+
+## The refined metric and the remaining late curvature cells
+
+The nine saved integer-control candidates from the joint Cartesian and static-metric fit gave four candidates to its original geometric screening. Candidate 2 recovered the same initial diameter cap \(129292423/50000000\) and sampled spectral error \(0.333864381855147\) on its own frozen tensor. Its directed static curvature tests passed before the tube computation. The 435 ordinary two-point tests all closed. The focal tests closed on 433 intervals and left exactly 1,516 original addresses on interval 430 and 1,372 on interval 431. The search selected no candidate. This coverage was independently checked against the original job log.
+
+The continuation restores only these 2,888 original focal addresses with their slab ledger. It keeps the recovered body, the original signed endpoint tests, the actual refined tensor, and the 433 previously closed intervals. If the stronger late focal and ordinary two-foot checks succeed at a smaller radius, a positive dilation on intervals 430 and 431 restores the original physical radius. The dilation ramps on 429 and 432 and fixes both endpoints. Its spectral price must be evaluated on the changed world and its own static tensor. The saved input comes from run 48997276046, artifact 16630149374, ZIP SHA-256 `590ccdbe17c6e4444b5de1f8bd38c907d69ce30b47e385ad017b35b258e71299`.
