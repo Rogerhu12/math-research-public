@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：c69de0436ecb23e3f619f28f16f4b58f481a998c。
+最近读过 README 的提交：37fd3f28ad21a7325244423e62032454355eb772。
 
 ## 近期已证明
+
+- [**R2119-the-exact-legendre-disk-factorization-and-a-common-vertical-bound**](results/R2119-the-exact-legendre-disk-factorization-and-a-common-vertical-bound.md) 已证明。在每个 q∤2p 的潜在好位置，按有序二挠 Legendre 坐标把单个归一化 theta 值的赋值精确分解为竖直重数与同圆盘各水平零点距离之和。最大竖直重数的总对数质量 O(p² log p)，用避开水平零点的二幂阶单位根控制。除去总 log q 为 O(p² log p) 的固定集合，乘积处任意两个正赋值相差至多绝对倍数。
 
 - [**R2119-a-small-total-height-and-a-uniform-collision-set-for-all-horizontal-theta-targets**](results/R2119-a-small-total-height-and-a-uniform-collision-set-for-all-horizontal-theta-targets.md) 已证明。固定 p 与任一保留极化，全部三十六标记在定向模曲线上的内部水平零点，按重数计的椭圆 j 总高度只有 O(p² log p)。对所有水平零点，若某个原本非零的标记约化后新消失，所有这类 q∤2p 的 log q 之和也仅 O(p² log p)，不依赖原曲线。特别包括光滑超椭圆目标约化到乘积的所有素数。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-free-valuation-matrix-at-a-supersingular-product**](results/R2119-the-free-valuation-matrix-at-a-supersingular-product.md) 已证明。惰性超奇异乘积的六个自由赋值由换位反对称性确定为三个数 P,Q,H。椭圆乘曲面时仅 P 或 Q 一项非零。三因子全固定时仅 Q 非零。交换两因子时 Q=0，P 非零，H 非零等价于 q≡1 mod4。故 q≡3 mod4 时只有同一行或同一列非零。
 
-- [**R2119-uniform-small-height-of-every-horizontal-elliptic-parameter**](results/R2119-uniform-small-height-of-every-horizontal-elliptic-parameter.md) 已证明。所有水平 theta 零点的椭圆 j 值在 p 外整，每个 p 进赋值至少 −8p/(p−1)。高度一致为 O(p/log p)，对密度一的极化为 O_ε(p^{3/4+ε})，包括全部光滑超椭圆零点。其高度相对于原异常点均趋于零。
-
 ## 当前缺口和工作文件
 
-这只控制新增消失的素数及水平点处的交数总和。实际有理原点可能在例外素数处任意接近一个水平超椭圆目标。须把实际点的局部超额限制到这些已指定目标。
+固定例外集合内仍可能有单个超椭圆分支过深。Legendre 坐标在每个圆盘内分离所有目标，因而能用全体目标的两两距离限制次近项。
 
-在素于 2p 的光滑模曲线形式邻域中分解每个 theta 零值，将乘积分支的超额与超椭圆水平目标的逼近分开。
+控制所有非最近水平根的总贡献，证明完全分裂处真正突出的最近目标也定义在 Q_q 中。再与高高度的自由比值总质量比较。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
