@@ -815,6 +815,11 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
                                     import r940_continue_the_actual_axial_fifth_sphere_with_all_affine_metric_components_compatible_with_its_two_required_waist_chords as chord_affine
                                     applied=list(directory.rglob('positive-horizontal-and-free-terminal-vertical-scales-of-the-fifth-sphere.json'))
                                     if len(applied)!=1:raise ValueError('the actual free-terminal axial movie is required')
+                                    if config.get('apply_nonlinear_beyond_both_endpoint_affines_and_conformal_factors'):
+                                        import r940_repair_the_fifth_sphere_affine_metric_witnesses_by_a_three_coordinate_world_field_that_fixes_its_whole_hard_cylinder as nonlinear_world
+                                        aff=list(directory.rglob('terminal-chord-preserving-complete-affine-metrics-of-the-actual-fifth-sphere.json'))
+                                        if len(aff)!=1:raise ValueError('the actually attained complete affine fifth movie is required')
+                                        return nonlinear_world.run(parent,trials[0],runs[0],applied[0],aff[0],grid,cylinder,contact,r,out/'nonlinear-world-with-fixed-waist',times,merit)
                                     return chord_affine.run(parent,trials[0],runs[0],applied[0],grid,cylinder,contact,r,out/'full-affine-with-protected-chords',times,merit)
                                 return axial.run(parent,trials[0],runs[0],grid,cylinder,contact,r,out/'free-terminal-axial-scale',times,merit)
                             return scaling.run(parent,trials[0],grid,cylinder,contact,r,out/'physical-middle-scale',times,merit)
