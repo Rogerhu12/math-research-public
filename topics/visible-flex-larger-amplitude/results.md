@@ -77,3 +77,5 @@
 - [R2132](results/R2132-two-nonconstant-heading-controls-on-actual-closed-waist-curves.md) 两条新解析闭腰的转率全角严格为正。与原转率差的平方积分分别 >.73523、.90370。
 
 - [R2136](results/R2136-a-strict-waist-load-excess-on-the-continuous-terminal-trial.md) 64 段连续径向试函数的两条终迹与任意极迹搭配，3.014 预算仍严格超出 .0556、.0727。
+
+- [R2243](results/R2243-three-spatial-refinements-of-one-redesigned-physical-initial-sphere.md) 另行冻结一个共同初面。三层空间精化在 88 钟测得 1.571575453、1.567866320、1.565512427 ppb，整段全域 <.997 ppm，reach >.3307958。
