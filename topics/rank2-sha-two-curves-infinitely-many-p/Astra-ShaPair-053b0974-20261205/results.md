@@ -45,3 +45,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.874.** [A primitive angular first moment at every large Gaussian-inert prime](results/R57-874.md). 高斯方向的乘法秩和八重积给本原角特征的中心值平均，椭圆和的共轭保证指定轨道上全部非零。共轭剩余线上的 Coleman 取值和剩余次数二给所有充分大惰性 p 同时有 s_p≤(1/4+o(1))φ(p+1)。
 
 - **R57.875.** [Split angular orbits, with an actual point for the derivative and a conjugate central value](results/R57-875.md). 对每个充分大分裂 p，正向导数与反向中心值在整组共轭下非零。固定模曲线点给原始系数格上的实际点，其轨道指数至多 p^((1+o(1))k) 乘反向中心值之积，k=φ(p−1)/2。
+
+- **R57.876.** [Integral control at all coefficient primes of the two split angular twists](results/R57-876.md). 两辅助簇的整个 Ш 有限，阶的乘积至多为整点指数乘 C^k，涵盖 p−1 是二次幂时的二进损失。原 Ш[p] 的维数至多为正向辅助簇 Ш 阶的 p 进赋值。
