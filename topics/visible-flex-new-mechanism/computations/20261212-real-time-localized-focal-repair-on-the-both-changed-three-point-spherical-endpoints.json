@@ -1,0 +1,22 @@
+{
+  "order": 64,
+  "work_times": 17,
+  "work_order": 49,
+  "normalization_order": 57,
+  "contacts_per_time": 22,
+  "fields": 10,
+  "time_separation": 0.26,
+  "spatial_separation": 0.48,
+  "width": 0.69,
+  "time_width": 0.26,
+  "diameter_level": 5,
+  "steps": 5,
+  "active": 95,
+  "trust": 0.013,
+  "total": 0.027,
+  "goal": 0.9915,
+  "slack": 0.009,
+  "difference": 0.000011,
+  "audit_times": 29,
+  "audit_order": 65
+}
