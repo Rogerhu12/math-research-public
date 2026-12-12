@@ -1,0 +1,72 @@
+# Three side lengths and one radial curvature function control the whole metric of a physical geodesic triangle
+
+Let two smooth embedded metric spheres have marked, nondegenerate, strongly convex geodesic triangles with corresponding vertices \(A,B,C\). Use the fractional arc length \(s\in[0,1]\) on the opposite side \(e(s)=BC\). For each \(s\) join \(A\) to \(e(s)\) by its unique minimizing geodesic and use the fractional arc length \(x\in[0,1]\) on that segment. Assume these fans give homeomorphisms of the closed triangular sectors, with regular charts for \(x>0\). Small strongly convex triangles of uniformly positive shape are a practical regime for this test. The construction can also be verified by the actual exponential map, signed angular sweep and injectivity radius on each patch.
+
+Write \(L=|BC|\), \(\ell(s)=d(A,e(s))\), and \(k(x,s)=\ell(s)^2K(x,s)\), with \(K\) evaluated on that surface's own geodesic fan. Solve
+\[
+  j_{xx}+kj=0,\qquad j(0,s)=0,\quad j_x(0,s)=1.
+\]
+Polar geodesic coordinates have metric \(dR^2+J(R,\theta)^2d\theta^2\). Here \(R=x\ell(s)\) and \(J(x\ell,\theta)=\ell j(x,s)\). At \(x=1\) the speed of the opposite side is exactly \(L\). Consequently the metric on the entire triangle, including the mixed entry, is
+\[
+ G=d(x\ell)^2+
+     (L^2-\ell'^2)\left({j(x,s)\over j(1,s)}\right)^2ds^2. \tag{1}
+\]
+The Hessian of distance in the angular direction is \(J_R/J\). Because \(e\) itself is geodesic, its radial distance therefore obeys a scalar boundary value equation
+\[
+ (\ell^2/2)''=L^2+
+       \left({j_x(1,s)\over j(1,s)}-1\right)(L^2-\ell'^2),
+ \qquad \ell(0)=|AB|,\quad \ell(1)=|AC|. \tag{2}
+\]
+In particular, there is no angular derivative of curvature in (1) or (2).
+
+## Explicit comparison
+
+Choose the same positive length scale \(H\) for both triangles, with \(aH\le\ell_i\le H\), \(L_i\le H\), and put
+\[
+  Y_i={\ell_i^2\over2H^2},\quad v_i={\ell_i'\over H},\quad
+  \lambda_i={L_i\over H},\quad
+  b\le\sqrt{\lambda_i^2-v_i^2}.
+\]
+The shape lower bounds \(a,b>0\) are required only on this local comparison. Suppose \(|k_i|\le k\le1/4\), \(|k_1-k_0|\le d\) throughout the two matched fans. Define
+\[
+ C=(1-k/6)^{-1},\quad m=1-kC/6,\quad
+ D={d C\over6(1-k/20)},\quad
+ E={kC\over3m},\quad
+ F={d C/3+kD/5\over m}+{kCD\over3m^2}.
+\]
+The Volterra equation for \(j\) gives \(mx\le j_i(x)\le Cx\) and \(|j_1-j_0|\le Dx^3\). The last estimate follows by inserting the unknown upper coefficient of \(x^3\) for the difference in the Volterra equation and using \(\int_0^x(x-z)z^3\,dz=x^5/20\). Also \(j_x(1)-j(1)=-\int_0^1 z k(z)j(z)\,dz\). Thus \(|j_x(1)/j(1)-1|\le E\) and the difference of these coefficients is at most \(F\). For \(Q_i=j_i(x)/j_i(1)\) and \(x>0\), the same bounds give \(|\log(Q_1/Q_0)|\le 2D/m\) and \(x/Q_0\le C/m\).
+
+Let \(b_0=\max_{s=0,1}|\Delta Y(s)|,\ b_1=|\Delta Y(1)-\Delta Y(0)|,\ t=|\lambda_1^2-\lambda_0^2|\), where \(\Delta\) means surface 1 minus surface 0. All three are computed from the three side lengths. Require \(P=1-2E(1/(2a)+1/(8a^2))>0\). Set
+\[
+ B=\{(1+E)t+F+2E(b_1/a+b_0/a^2)\}/P,\qquad
+ Y=b_0+B/8,\qquad U=b_1+B/2,\qquad V=U/a+Y/a^2.
+\]
+These bound \(\|\Delta Y''\|_\infty,\|\Delta Y\|_\infty,\|\Delta Y'\|_\infty,\|\Delta v\|_\infty\), respectively. In fact the Dirichlet Green kernel on \([0,1]\) and its first derivative have \(L^1\) norms at most \(1/8\) and \(1/2\). Also \(|v_i|\le1\) by the first variation of distance, and
+\[
+ |\Delta v|\le |\Delta Y'|/a+|\Delta Y|/a^2.
+\]
+Subtract (2) after division by \(H^2\), use \(\lambda_i^2-v_i^2\le1\), and collect the unknown second derivative with the positive coefficient \(P\).
+
+From (1) an oriented orthonormal coframe in the chart is obtained by multiplying \((dx,ds)\) by \(H P_i\), where
+\[
+ P_i=\begin{pmatrix}\ell_i/H & xv_i\\ 0 & Q_i\sqrt{\lambda_i^2-v_i^2}\end{pmatrix}.
+\]
+For the diagonal entries of \(P_1P_0^{-1}\), the first differs from one by at most \(e_1=Y/a^2\); the logarithm of the second has absolute value at most \(z=(t+2V)/(2b^2)+2D/m\). The absolute off-diagonal entry is at most \(e_{12}=C(V+e_1)/(mb)\). With
+\[
+ \eta=\sqrt{e_1^2+(e^z-1)^2+e_{12}^2}<1
+\]
+both relative metric eigenvalues on the whole fan belong to \([(1-\eta)^2,(1+\eta)^2]\). Limits at the tip can be taken sectorwise. Identical side lengths and identical functions \(k(x,s)\) give exact equality, including triangles with nonzero curvature. The finite bound contains the difference of the sampled or certified scaled curvatures. A common curved reference does not leave an additive \(h^2\) error when the physical triangles agree.
+
+## Attaching triangles and smoothing the material registration
+
+Use one marked triangulation of the sphere and continuously varying realizations of its vertices and short geodesic edges on all physical frames. On each closed triangle use the chart above with the same abstract choice of apex at each time. Both definitions restrict to fractional arc length on every shared edge. If all fans have a consistent orientation and degree one and the open triangles form a genuine triangulation at every time, these maps give one global piecewise registration. The triad of side lengths alone does not check those hypotheses. Uniform injectivity, shape and fan bounds over the closed time interval are needed for a continuous construction.
+
+For smooth nondegenerate fans the vertex limits of the maps are positively homogeneous of degree one in physical normal charts, with piecewise smooth angular profile and one-sided limiting derivatives. This follows by expanding the source and target exponential maps at a fan apex. At either end of the opposite edge the local sector maps have ordinary one-sided first derivatives. Suppose the piecewise relative metric on both sides of every edge satisfies \((1-e)I\preceq G\preceq(1+e)I\) in orthonormal frames, with \(0<e\le1/10\). At a vertex the sectorwise tangent map in polar variables is \(r A(\theta)\), where \(A(\theta)=m(\theta)e_{\theta+\psi(\theta)}\). The hodograph is continuous and has degree one around the vertex. The two columns \(A,A'\) have the same spectral bound. Hence \(\sqrt{1-e}\le m\le\sqrt{1+e}\), \(|m'|\le e/\sqrt{1-e}\), and
+\[
+ (1-e)/(1+e)\le 1+\psi'=\det(A,A')/m^2\le (1+e)/(1-e).
+\]
+It follows on the full angular star that the differential is within \(30e\) in operator norm of a single rotation relative to the fixed orthonormal tangent planes. For instance measure \(\psi\) from one reference ray on an arc of length at most \(\pi\), and write the two derivative columns in the radial and angular bases. At an open edge the same argument uses the two half-plane tangent maps. The constants here are deliberately conservative.
+
+Smooth the resulting map on a fixed material sphere by positive averaging at small scale in smooth charts, then use a smooth target projection. In a sufficiently small chart the averaged derivatives differ by an arbitrarily small uniform amount from averages of the one-sided derivatives in fixed orthonormal frames. Partition derivatives and the target projection give a uniformly vanishing error as the smoothing radius tends to zero. For a convex average \(\bar A\), its Gram is the mean Gram minus the matrix variance. Where smoothing meets an edge or vertex the variance is at most \((30e)^2 I+o(1)\), using the single rotation above. On compact subsets of open cells it tends uniformly to zero. Uniformity in time follows from the continuous smooth physical charts and compactness, including their nondegenerate sector data at the finitely many vertices. Thus for arbitrary positive \(\zeta\) the space-smooth, time-continuous family can be taken in the relative metric window \([1-e-900e^2-\zeta,1+e+\zeta]\). For \(e\) small enough that its lower bound is positive and \(30e<\sqrt{1-e}\), orientation and degree one give a diffeomorphism. Finitely many prescribed vertices can be sent to their original images by smooth local corrections with vanishing \(C^1\) cost, using disjoint target neighborhoods. An exact isometry given by the equalities above is a distance isometry of the whole smooth metrics and hence smooth.
+
+This conditional criterion applies to free material registration on complete physical spheres. It still requires verified triangles, their true side lengths, the full scaled curvature comparisons, a common reference, and the separate reach and displacement certificates on the same movie. The numerical graph distances of the sixth-degree sphere do not supply these continuous comparisons. Dyer, Vegter and Wintraecken give a different curvature-size bound for individual Karcher triangulations in their Theorems 11 and 14. [Riemannian Simplices and Triangulations, SoCG 2015](https://doi.org/10.4230/LIPIcs.SOCG.2015.255).
