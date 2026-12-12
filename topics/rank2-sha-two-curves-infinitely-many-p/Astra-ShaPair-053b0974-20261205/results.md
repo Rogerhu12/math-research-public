@@ -441,3 +441,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.817.** [Finite height obstructions on both marked factors at every positive weight](results/R57-817.md). 对 R816 任意解的每个正权，单看左标记或右标记各自的三坐标矩，联合对数高度均至少为常数乘 L log L。若固定例外处按次数仅指数增长，复处每阶均为低于阶乘的统一增长也不可能。证明直接用有限秩插值及两端均衡的二项式。
 
 - **R57.818.** [A simultaneous all-orders lift with separate factorial bounds on the two matrix degrees](results/R57-818.md). 每份群添加同一个固定对角元，整格混合差分像不变。若 G1 失败，两行各有跨所有长度相容的九个原像，复处增长至多为两个矩阵次数各自的阶乘之积乘指数，固定例外处仅指数。升权按超线性次序排，只对须保护的额外系数清分母。
+
+- **R57.819.** [A simultaneous lower bound away from both axes of the marked moment array](results/R57-819.md). 对任意比例的长矩形，两个指标都至少为相应边长除以对数的常数倍时，仍有同一个矩承担两边的阶乘量级下界。轴边低阶矩无须任何复处控制，证明用两份可任取重根的单变量理想。
