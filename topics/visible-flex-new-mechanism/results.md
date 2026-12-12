@@ -469,3 +469,5 @@
 
 - [同法正负两张内藏物片](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md)。任有负曲率的光滑嵌入球，在任意给定有限标之外，有非零局部物形方向精确保整个原凸包、总面积、总均曲率及逐材有号Gauss量；面积只留一个线性矩。
 - [八步相对中心闭球全时法管](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md#the-full-tube-on-the-eight-step-relative-center-sphere)已达本物D₀/10，同时过双签及去标；固定登记65钟独峰.27345608。[六步后继](results/R940-a-smooth-positive-comparison-tensor-approximates-the-optimal-log-strain-on-every-material-fiber-with-a-relative-bound.md#further-physical-changes-with-all-fifth--and-sixth-degree-material-harmonics)独峰.25864015、整管≥.099D₀。
+
+- R940 已证明 [肩峰修复后的整时球](results/R940-the-repaired-shoulder-gives-an-all-time-thick-sphere-at-4540-ppm.md) 同一固定g全域谱<.00454，2594094叶0余，D₀<2.98524、整时管≥.29855、临末同刻双签。继续新中心及加密。
