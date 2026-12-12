@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-an-exact-criterion-for-every-ordinary-product-in-the-marked-threefold**](results/R2119-an-exact-criterion-for-every-ordinary-product-in-the-marked-threefold.md) 已证明。任意普通潜在好约化 q∤2p，极化可分解当且仅当 CM 阶模 p 等于实际标记 Cartan 代数，且有原始表示 L 和正奇数 d 满足 d(2p−dL)=|Δ|t²。CM 共轭与第三坐标变号合成的对合保持整端环并固定至少一个椭圆因子，消去独立行例外。无二挠 Frobenius 条件。
+
+充要条件仍容许实际普通约化在许多不同的 CM 阶上分解。匹配中的两个交换标记还须有不同赋值，单是分解不够。
+
 [**R2119-a-dependent-elliptic-projection-at-any-good-fibre-and-the-odd-degree-condition**](results/R2119-a-dependent-elliptic-projection-at-any-good-fibre-and-the-odd-degree-condition.md) 已证明。在任意几何潜在好纤维 q∤2p，只要主极化椭圆投影的前两映射有理相关，其原始公因子次数 d 必为奇数，且存在迹零自同态 β，β²=−dm，m=2p−dL。其二进合同迫使判别式恰为 −dm 的阶嵌入原纤维，dm≤p²/r，模 p 作用给出实际 Cartan。反过来这样的带标记迹零自同态足以构造投影。无需普通或 Frobenius 假设。
 
 超奇异的独立行尚可存在。普通时尚需证明每个分解均有一个相关行，才可得到不含其他分支的充要判据。
