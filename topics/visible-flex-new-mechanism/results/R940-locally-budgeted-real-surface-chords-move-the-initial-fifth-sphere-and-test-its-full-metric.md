@@ -117,3 +117,18 @@
 | 1 | .5737588671 | 1.2939804882 | 1.2831425953 | 1.0158857683 |
 
 取焦比最低的四分之一步，保持其完整初面及全时控制。固定初谱峰仍在 .5724301580，三类几何量仍越界。下一空间控制同时覆盖三Gram活点的两个切向和两个材料一阶方向。复算需现有真实系数档案及验证过的 ZIP SHA-256 `86452a578a68175ab7ac620d73ccfe4ca1d8f359122709c0abb61e93cf45bfb2`。[真实六组候选与全部材料脚](https://github.com/Rogerhu12/math-research-public/actions/runs/48975534201/artifacts/16619269210)
+
+## Actual tangent first jets on the focal-corrected quarter
+
+The compact corrections are centered at the returned metric and contact sites. The two material covectors are independently paired with both tangent world directions at each selected metric site. The earlier normal Hessian columns remain available. The eight time coefficients of each column vanish at the initial time, so the reference metric is still the first form of the same attained initial surface. Comparing the parent again on this independent grid is important because the new angular points expose larger contacts.
+
+| Additional gain | Metric error | Focal ratio | Ordinary foot ratio | Cylinder foot ratio |
+|---:|---:|---:|---:|---:|
+| 0 | .5724301580 | 1.0827351453 | 1.0544585746 | 1.0105935016 |
+| 1/16 | .5704840008 | 1.0811598395 | 1.0538317965 | 1.0111746940 |
+| 1/8 | .5697690723 | 1.0795856910 | 1.0531951367 | 1.0117570231 |
+| 1/4 | .5795044104 | 1.1064143915 | 1.0612602750 | 1.0129251435 |
+
+The eighth is a complete world field, with every old layer, every new coefficient, the time coordinates and both material/world direction tables retained. Its first three entries improve simultaneously while its cylinder contact grows. The stored full controls are in the [attained physical archive](https://github.com/Rogerhu12/math-research-public/actions/runs/48982171890/artifacts/16622510897), SHA256 `76ec6c596e371f99380bdc49da8cf9323c1a358046d4b62f154c3656f4ab67b8`. The independent evaluation used the 31-by-67 offset grid enlarged by the exchanged addresses and the intervening time stations. All four columns give finite evaluations on this one physical movie.
+
+The continuation restores the actual eighth and preserves its initial reference. At each new cylinder hotspot it releases all three position components and both first derivatives in all three directions. Each exchange includes the differential at the actual nonzero world reached within the fit. The complete two-foot and focal evaluations are charged again on a separate grid.
