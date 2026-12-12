@@ -118,3 +118,31 @@ The common center remains exact by construction. All eight corrected selection p
 | res-7.npz | 6–9 | 234.847 | 0.9883875 | da162fd0dcdcf0ab0a6032e28b2d85c6734c8d7ae72d0fcb2337ed3c05215483 |
 
 On the first gap the dense check of the starting fields gave 256.279 ppm and 1.031719. The updated fields gave 390.165 ppm and 1.036149, with both violations concentrated at the waist. Even on the final training phases the latter focal peak was about 1.02930. A denser incidence of time points does not repair this soft-penalty fit. The actual three-level quarter-node trial instead carries its own curvature constraints. Its initial unoptimized affine interpolation of just the new endpoint increments is itself far from adequate. At one quarter of the first gap its measured strain was about .002189 with focal ratio 1.04744 in the initialization of run 48973063748, which then stopped on a missing test-grid threshold before completing a fit. The rerun applies the same threshold to both grids.
+
+## Independent updates of the actual polynomial at 37 times
+
+**Numerical evidence.** Use [the material correction and in-gap repricing](https://github.com/Rogerhu12/math-research-public/blob/b9fbe79749a5de0b9af6181e48bb41e9a5d32ae4/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/b9fbe79749a5de0b9af6181e48bb41e9a5d32ae4/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48972694052, archive 16617235713 SHA-256 6242606d1f421bdbb3b0bf0e2aab167599ddb8ebf6bfcf11e177aa21c01f4504, adjust-0.npz SHA-256 c3f31f4b7d27fc2cdec14257aa10511d9375ed68701625557343efbd507d663c. The parent is the second optimized arrow-1.npz, SHA-256 9f21c3441e6174a1c6d46c9ae5f32be4f1de24abe23c791445a54b2edb08e0b8. Its polynomial $X(t)$ and tensor $g=.69G_9+(.31/18)\sum_j w_jG_j$ stay fixed, with $w_0=w_{18}=1/2$ and the other $w_j=1$. The full polynomial, including the angular and meridional jets, is evaluated before adding the new corrections. At $t_i=(1-\cos(i\pi/36))/2$, $0\le i\le18$, use 60 angular cubic spans, 9,351 coefficients for every ordinary pose and 4,701 for the symmetric middle. Project the positive and negative strain peaks and the signed focal constraints. Extend the other half by quarter exchange. The chosen grid for acceptance includes a 169,494-site test in the fundamental piece. Here are the peaks in ppm rounded to the nearest unit.
+
+| $i$ | before | after | selected focal ratio after |
+|--:|--:|--:|--:|
+| 0 | 521 | 380 | 0.995155 |
+| 1 | 473 | 281 | 0.994412 |
+| 2 | 461 | 266 | 0.996379 |
+| 3 | 463 | 264 | 0.999441 |
+| 4 | 474 | 257 | 0.998205 |
+| 5 | 458 | 249 | 0.998820 |
+| 6 | 467 | 250 | 0.995107 |
+| 7 | 481 | 306 | 0.994902 |
+| 8 | 485 | 295 | 0.997475 |
+| 9 | 486 | 304 | 0.996826 |
+| 10 | 494 | 291 | 0.993514 |
+| 11 | 484 | 269 | 0.995429 |
+| 12 | 492 | 220 | 0.995800 |
+| 13 | 488 | 271 | 0.994819 |
+| 14 | 490 | 280 | 0.996263 |
+| 15 | 491 | 217 | 0.995407 |
+| 16 | 470 | 231 | 0.992724 |
+| 17 | 469 | 175 | 0.992870 |
+| 18 | 120 | 44 | 0.979593 |
+
+The first pose on this grid has outer radius about 1.49343552 and axial gap .89670030 after the update. For the entire path take $X(t)+(1-s)D_i+sD_{i+1}$, $s=(t-t_i)/(t_{i+1}-t_i)$, and test all the same sites with nine subintervals per gap. On the unperturbed path the largest strain and focal ratio are .000521083 and .988786 rounded up. On the corrected path the strain rises to .00276244 in the interval starting at index 13, at $s=4/9,v=.128328,\phi=.50650167$. The focal ratio reaches 1.01897 in the interval starting at index 14 at $s=4/9,v=.114536,\phi=0$. Thus every one of the node peak improvements is compatible with an actual deterioration of the interpolated path. In particular the intervening error cannot be assigned to chord interpolation of the parent polynomial. The two physical alternatives under test are further midpoint corrections and a common line search for the entire time spline.
