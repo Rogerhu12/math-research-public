@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 26c2187c02819d8345ef83d10821f437e5442622
+Latest README comparison: dd0f60b721753a2d46ef52894596349d18e776c3
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/82766989d057a51eed7ba7739e440af3a1db9584/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb and R2292 sharpens it to 4.33733415 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -56,3 +56,5 @@ Latest README comparison: 26c2187c02819d8345ef83d10821f437e5442622
 [R2794](results/R2794-strict-joint-refinement-through-the-entire-late-peak-on-three-embedded-paths.md) [5/8,2/3] 的三次网格真峰依次 >566.448、(321.785,520)、(.78190,8.90) ppb。38 段路径的全时嵌入及位移也通过。
 
 [R2798](results/R2798-one-full-time-embedded-sphere-through-all-new-common-reference-positions.md) 固定 R2698 新初面，所有十三个重算姿态已组成同一全时嵌入路径，位移满足要求，厚度只待局部曲率。
+
+[R2621](results/R2621-an-explicit-maximum-for-the-normalized-physical-area-density-and-a-material-coordinate-curvature-test.md) R2617 三标记保角尺度可用显式内蕴常数控制，曲率余项化为原材料积分。

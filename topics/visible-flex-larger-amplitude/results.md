@@ -35,3 +35,5 @@
 - [R2794](results/R2794-strict-joint-refinement-through-the-entire-late-peak-on-three-embedded-paths.md) [5/8,2/3] 的三次网格真峰依次 >566.448、(321.785,520)、(.78190,8.90) ppb。38 段路径的全时嵌入及位移也通过。
 
 - [R2798](results/R2798-one-full-time-embedded-sphere-through-all-new-common-reference-positions.md) 固定 R2698 新初面，所有十三个重算姿态已组成同一全时嵌入路径，位移满足要求，厚度只待局部曲率。
+
+- [R2621](results/R2621-an-explicit-maximum-for-the-normalized-physical-area-density-and-a-material-coordinate-curvature-test.md) R2617 三标记保角尺度可用显式内蕴常数控制，曲率余项化为原材料积分。
