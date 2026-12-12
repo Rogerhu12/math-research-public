@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-an-odd-scalar-gluing-with-even-binary-lattice-at-every-exceptional-prime**](results/R2119-an-odd-scalar-gluing-with-even-binary-lattice-at-every-exceptional-prime.md) 已证明。按 p mod 8 取 f=7,17,3,5 之一，在原域 K 上用 f 处标量及 p 处无迹旋转同时粘合。得到 p^{1/2+o(1)} 个不同偶二元最小值 r≈√p/40 和共轭主极化三维簇。典范三个偶标记的角向上标均为零或纯竖直，并算出共轭周期相位。
+
+改变小粘合层使纯竖直最低项适用于每个实际 p；还需在每个真极点和无穷处排除共轭相位的首次抵消。
+
 [**R2119-all-height-rank-over-the-cartan-field-from-one-small-split-prime-of-the-polarization-discriminant**](results/R2119-all-height-rank-over-the-cartan-field-from-one-small-split-prime-of-the-polarization-discriminant.md) 已证明。若 −8p 有奇分裂素数 ℓ≤p^{1/4−ε}，原 K 中 U₂ 的乘法秩在一切高度和任意极点集下均 ≥(√p/ℓ)p^{−o(1)}，且给出同规模的分裂素数匹配。故每个 [X^c,X] 内除 O_{c,η}(1) 个 p 外秩至少 p^{1/2−η}。
 
 小分裂素数条件来自实际极化判别式 −8p；极稀疏的 p 仍可能皆无 p^{1/4−ε} 以下的奇分裂素数。支撑只知在原 K 分裂，仍需与导子或分解约束矛盾。
