@@ -399,3 +399,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.796.** [A superfactorial cost for arbitrary sparse sums of short angles in the actual primitives](results/R57-796.md). 不要求连续标签或正权，在两种短角集内证明原 G、W 的大分裂分母对数至少为常数乘 N log N loglog N，处理了多个标签在同一素数消去的情形。
 
 - **R57.797.** [Transferring the rotation obstruction to entire theta functions of order at most two](results/R57-797.md). 原多项式的固定旋转解在 theta 框下是阶至多二的整函数，四次商后阶至多二分之一。两行、多方向、所有横向移位与导数仍联合代数独立，证明用有限覆盖上的去极点投影和热核。
+
+- **R57.798.** [A factorial-square lower bound for the actual common denominator, up to a logarithmic loss per degree](results/R57-798.md). 对任意固定正移位和，删去任意有限素集后，仍有无界 N 使前 N 项公分母的对数至少 2N log N−2N loglog N−O(N)。用了消去一阶联络项的整线性微分式及首批独立行。
