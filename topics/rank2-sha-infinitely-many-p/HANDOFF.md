@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d3047e5b4f8fe0793507d0b94b7fc1c907b5ba38
+最近读过的提交：2f66748690292fb9eb5bd4c821cac628ce37d5eb
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2532：Global lifting of locally admissible anti-invariant Brauer classes with one invisible inert compensating prime
-
-两条原曲线固定半阿贝尔边界局部整体抬起保预定 WC 值及全局阶，只添一枚在 $\mathrm{Br}(K)$ 不可见的惰性补偿素。模式族最小补偿素数为配对函数模最小生成元数。[完整证明](results/R2532-global-lifting-of-locally-admissible-anti-invariant-brauer-classes-with-one-invisible-inert-compensating-prime.md)。
-
 ### R2533：One split and inert calibration and the factor three in the actual toric pair up to sign
 
 同一整本征向量、环类取共同单位轨道一次，R2429 的 $\gamma_r$ 同时校准惰性 Brandt 对。实际二元矩为 $\pm3\gamma_r\rho_i\rho_j\det(f_i,f_j)^2\bmod r^a$。先证真 CM 分裂二次系数用 R2529 的 $\Lambda_r/(-3)$，再在多角轴未平方恒等式里跟踪单位平方根，保满精度。[完整证明](results/R2533-one-split-and-inert-calibration-and-the-factor-three-in-the-actual-toric-pair-up-to-sign.md)。
+
+### R2534：Dyadic ideal classes of a full Heegner witness at every prime splitting a fixed finite extension
+
+从一个完整非零种子造固定 $h,K$，种子分歧处不加标架，合并环导子并调节幂次。每个充分大全裂 $L$ 有 $\Lambda(U_2^hT_L)=2S_{\rm seed}$，给判别式至多 $4\cdot2^hL$ 且赋值不增的新完整见证，$L$ 真分裂且 $[\mathfrak l]=[\mathfrak p_2]^{-h}$。可使 $L$ 同时惰于已有有限串见证。[完整证明](results/R2534-dyadic-ideal-classes-of-a-full-heegner-witness-at-every-prime-splitting-a-fixed-finite-extension.md)。
