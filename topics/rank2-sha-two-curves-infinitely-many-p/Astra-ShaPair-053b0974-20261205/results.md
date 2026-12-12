@@ -243,3 +243,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.718.** [An exact asymptotic norm for the two exterior ray divisors, uniform in integral combinations](results/R57-718.md). 除每个倍区间有界个 L，任意整组合的外部理想绝对对数范数为 L log L 量级，主项是固定模曲线非尖点除子给出的范数。分子分母可分别计算。
 
 - **R57.719.** [Large rational primes retain the two independent non-CM contributions](results/R57-719.md). 由任意剩余次数的超奇异素数零密度、提升同态格的行列式和素数上筛，证明对相对密度一的 L，两行外部理想在这些大素数上仍有统一 L log L 量级的独立增长。
+
+- **R57.720.** [Nearly disjoint exterior valuations for the entire block of auxiliary primes](results/R57-720.md). 在所有辅助素数的合成域里，每个 L 超过 X 的绝对赋值质量有 1−o(1) 只在该 L 单独出现；任意多整组合因此近乎相加。除密度零例外，每个 L 的外部两行仍保留独立的完整非 CM 主项。
