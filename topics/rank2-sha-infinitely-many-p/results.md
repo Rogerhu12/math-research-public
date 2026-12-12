@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2307（The common translation ideal of the genuine Bernoulli table and its exact local periods）**。普通 Bernoulli 表的平移消去理想恰为所有普通简单素数的 $(X^{(p-1)\operatorname{ord}_p(a_p)/6}-1)$ 之交。双 Bernoulli 迹的两型标记全表则取 $(X^{e_p/\gcd(e_p,H)}-1)$ 之交。两型全表无非零共同整系数平移关系等价于原曲线有无穷多个不同通常有限素数。[完整证明](results/R2307-the-common-translation-ideal-of-the-genuine-bernoulli-table-and-its-exact-local-periods.md)。
+
 - **R2306（Unbounded derived length at one fixed prime from three integral strict classes）**。固定大分裂研究 $p$，三条整严格类使 $F_\infty$ 上有处处未分歧、研究素位分裂且导出长度无穷的 pro-$p$ 扩张。普通 Hilbert $p$ 类域塔的导长随除点深度趋于无穷。以一条固定高秩 Mordell 曲线，得到原除点塔经固定至多三次基变后的无条件对照。[完整证明](results/R2306-unbounded-derived-length-at-one-fixed-prime-from-three-integral-strict-classes.md)。
 
 - **R2305（A short integral polynomial for the complete two-type denominator at all depths）**。用一个次数 $O(n\log\log(3n))$、平均线性的整系数多项式及双 Bernoulli 评价给两型全深度标尺。除以 $n$ 后分母去根基恰为 $\prod_{e_p\mid n}p^{1+v_p n}$，连非主角的 $p\mid n$ 也至多一次极点。将原两型真导数及平移表所用巨大指标降至近线性，首层必要次数至少 $2n-4$。[完整证明](results/R2305-a-short-integral-polynomial-for-the-complete-two-type-denominator-at-all-depths.md)。
