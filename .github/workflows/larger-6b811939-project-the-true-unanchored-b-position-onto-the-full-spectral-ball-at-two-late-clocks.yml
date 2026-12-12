@@ -1067,12 +1067,12 @@ jobs:
                   for it in range(16):
                       M=proj(actual+y,tau)
                       step=inv((M-y-actual)*1e-9);du=D.real(step)
-                      previous=D.real(coeff)
+                      current_delta=D.real(coeff)
                       # Rebuild the exact quadratic metric at the new position, including the full existing deformation.
                       vs=(1.,.5,.25) if it in (3,7,11,15) else (1.,)
                       samples=[]
                       for a in vs:
-                          rr=O.residual(F+previous+a*du)*1e9
+                          rr=O.residual(F+current_delta+a*du)*1e9
                           av=sig(rr);samples.append((float(np.mean(np.maximum(av-tau,0)**2))+.00001*float(av.max())**2,rr,a))
                       _,an,alpha=min(samples,key=lambda s:s[0])
                       coeff+=alpha*step;actual=an;y+=.85*(actual-M)
@@ -1082,7 +1082,7 @@ jobs:
                       if it in (3,7,15):print('SPECTRAL_PROX_TRAIN',target,Lnew,hist[-1],flush=True)
                   ret.extend([bestv,coeff.copy()]);labels.extend(['best-'+str(stage),'end-'+str(stage)])
                   coeff=bestv.copy();actual=O.residual(F+D.real(coeff))*1e9
-              del chol,J,D,F,O,actual,y,M,r0,previous,samples,du
+              del chol,J,D,F,O,actual,y,M,r0,current_delta,samples,du
               gc.collect();audit=[]
               for shift in (.317,.863):
                   O,D,F=get(9,shift);x,y,q=D.grid;rows=[]
