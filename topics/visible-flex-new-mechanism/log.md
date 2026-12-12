@@ -407,3 +407,5 @@
 - 2026-12-12 07:42:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 [同时峰平衡](results/R940-time-balanced-physical-descent-with-countably-many-peak-curves.md) 无下降则有同边缘时刻概率，几乎每时两端条件分布均避一切法曲率非零曲线。否则整时同类真降，余定量与面峰。
 
 - 2026-12-12 07:50:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 [实带非线性功](results/R940-nonlinear-work-on-the-real-belt-in-two-moving-characteristic-feet.md) 逐层向内，双特征足固定，n阶功余在C^54≤C(1+n)^98|cₙ|²，含导数界。续完整消压与接帽。 本轮 .github/workflows/arclength-oval-direct-physical-positions.yml 接入十九控物形核、118弦双区整验、双调和、保护峰和局部样条五姿输入。
+
+- 2026-12-12 07:52:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿双调和复算](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#two-independent-harmonic-fields-at-each-actual-physical-disk) 末层标量21.016 ppm，实对中盘29.766 ppm。续全张量静靶和真物。共享配额中断已恢复。

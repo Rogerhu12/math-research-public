@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：90731a8639a0713c516131c77d42f3080c5d5601。
+最近已读公开根与本题 README 的提交：5921960119554c634feb884e63872e833b2ecb67。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [固定g五姿加密](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#nested-spatial-correction-with-the-entire-middle-disk-frozen) 三层独谱43.19→35.11→28.02→27.22 ppm，9号焦.99675；未至容差，续二阶回代。
 
-[五姿首轮共形坐标](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#the-actual-three-level-pole-solve-and-the-tensor-discrepancy) 72波标量21.02 ppm，实对中盘592.5 ppm；共轭角径导须实解。共享配额中断后退避续推。
+[五姿双调和复算](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#two-independent-harmonic-fields-at-each-actual-physical-disk) 末层标量21.016 ppm，实对中盘29.766 ppm。续全张量静靶和真物。共享配额中断已恢复。
 
 [实物椭球角逆](results/R940-an-ellipsoidal-level-replaces-the-failed-star-coordinate-on-all-the-real-cylindrical-disk-families.md) 五姿、十七姿及66整弦同取小κ，沿TX角图全局唯一、局部可逆且保管。余把各姿共形类和标量同时拉齐。
 
