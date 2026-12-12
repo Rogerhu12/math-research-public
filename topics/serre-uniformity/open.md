@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-entire-mixed-class-module-and-its-mandatory-growth**](results/R2119-the-entire-mixed-class-module-and-its-mandatory-growth.md) 已证明。中间域的温和 ω 类群在全部子群上，取不变元与取余不变元都精确给出下层类群。设底层该分量 p 秩为 r，则整个类群分量有 r 阶方阵呈示，每个特征特化都恰需 r 个生成元，类数的 p 赋值至少 r(1+(p+1)(p^{h−1}−1)/(p−1))。
+
+当 p 不除底层相应类数时该分量全程为零。非零时有强制增长但仍需与该域实际类数、反射配对或原退出方向不相容。 在圆分子塔上比较两个不同特化的整反射配对，检验可变 K 的类群及其射线条件。
+
 [**R2119-two-explicit-ratios-present-the-whole-middle-unit-module**](results/R2119-two-explicit-ratios-present-the-whole-middle-unit-module.md) 已证明。在 K(μ_{p^h}) 与反圆分中间域的合成域，整个温和 ω 单位分量由同一个根式的两个比值生成，恰有一条群环关系。任意两层之间相应单位范数满射且理想类不主化。同样的上同调消失不能再容纳独立的第三条交换方向。
 
 首个非 Cartan 出口给两个非平凡的旋转权，并不自动给出第三条交换方向。还要将单位格的精确呈示转成对原曲线的额外限制。 核对本地单位格与全局单位格在所有中间层的嵌入，寻找首个非 Cartan 出口必须满足的第二份同权条件。
