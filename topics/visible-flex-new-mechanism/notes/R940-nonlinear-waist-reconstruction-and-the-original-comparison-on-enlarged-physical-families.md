@@ -187,3 +187,27 @@ The following are finite samples. Here a block is the work between two penalty c
 On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.180291040, 1.11744034, 0.708333333)$. The minimum divided vertical speed is 0.0817252694, the minimum divided area is 0.381871348 and the minimum sampled cylinder margin is 0.110846950. 
 The maximum over the local best relative directional differences is 8.69565e-9. The last finite free-comparison window is 0.00215827570 to 0.00215829570, with active pair sampled at 0.000000 and 1.000000. 
 On the independent grid both saved stages exceed the curvature budget even though neither work grid displays this. The second peak is near the shoulder rather than at the first near-waist contact. The finite error decrease includes changes of the reference. No all-time bound follows from these tests.
+
+## Keeping the linked middle disk through ten further radial insertions and seven new waves
+
+**Numerical evidence.** [script](https://github.com/Rogerhu12/math-research-public/blob/243193e057de274c7c084969ed50b502e17bb81f/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/243193e057de274c7c084969ed50b502e17bb81f/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48900681391. Keep the original linked middle disk, K and all 36 physical time spans. The reference is evaluated from its input coefficients before any insertion. Insert .047, .059855, .062563, .08267, .15693, .18786, .26214, .269673114, .28139, .449 and add seven Cartesian harmonics per axis by zero padding. The two work grids give maximum observed six-jet-array transfer differences 1.670e-13 and 2.203e-13. The focal check uses .298743.
+
+Input annulus/half-1.npz SHA-256 a433bb77041ca313834fc5ceb8d53c0d099c0a3fa6a27c45c46683f60c797ebf from archive 16580679748 SHA-256 adb69c4367dbaa7eaa31469b1451b80722b5d97c7fbe331212299050db0937a7. archive 16587807116 SHA-256 854f2aab5b9f79ac66ea6daf752c14333f9b0e19bc44c85b6b08bc6f81ba7c72. half-0.npz SHA-256 cc13295aee44eb4c93151e31124982da19142b75aa4302ad989246ef21003cf7, half-1.npz SHA-256 2edc37ccef91784f8dcc1552c99ed228d900eda450554e37613c6222bca69c73. 
+
+The following are finite samples. Here a block is the work between two penalty changes. The radius column is at the initial time only.
+
+|block|steps|peak|focal ratio|cylindrical margin|initial radius|
+|---:|---:|---:|---:|---:|---:|
+|1|469|0.00393091042|0.989870017|0.158169005|1.49333525|
+|2|440|0.00291390746|0.980251800|0.158080189|1.49334182|
+|3|518|0.00322305642|0.976424214|0.158190148|1.49340727|
+|4|564|0.00242852923|0.977947828|0.158130284|1.49338098|
+
+|saved stage|independent clocks|relative tensor peak|$(t,v,\phi)$|focal ratio|initial radius|end half-chord difference|penultimate difference|
+|---:|---:|---:|---|---:|---:|---:|---:|
+|0|217|0.00293211643|1.00000000, 0.0315400000, 1.57079633|1.12205429|1.49334243|0.897862098|0.893627310|
+|1|217|0.00242447824|1.00000000, 0.0315400000, 1.55516216|1.03656294|1.49338198|0.897962674|0.893756251|
+
+On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.0374580000, 1.27052121, 1.00000000)$. The minimum divided vertical speed is 0.0834437360, the minimum divided area is 0.657471511 and the minimum sampled cylinder margin is 0.158844094. 
+The maximum over the local best relative directional differences is 1.94970e-9. The last finite free-comparison window is 0.00233745813 to 0.00233747813, with active pair sampled at 0.000000 and 1.000000. 
+The parent gave .002723573 on a different 145-time grid with focal ratio .991312. The new tensor sample decreases but the curvature violation is already on the terminal surface, hence also on the initial surface by symmetry. To train on the first half, reflect the terminal peak through $\phi\mapsto\pi/2-\phi$ while keeping its material radius. The same-metric comparison gives no admissible refinement claim with this failure.

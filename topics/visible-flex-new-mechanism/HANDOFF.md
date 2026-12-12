@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：cc50cf5594034aab1999a48a2f2ca284d97e59d0。
+最近已读公开根与本题 README 的提交：2126d17514148fb00f253a0969c0023c8cab5876。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -20,7 +20,7 @@
 
 [掉阶消失时的轴线输运](results/R940-vanishing-rotation-poles-transport-the-extended-right-line-even-on-their-cancellation-set.md) 分离有理转动乘积的通用最高阶稠密非零仍刚；开片消失、轴线奇点或碰撞另查。
 
-[三面镜的精确对齐与异像](results/R940-three-material-reflections-give-the-exact-marked-optimum-and-allow-a-sign-changing-waist.md) 变号腰同样可用。五姿末件轴向弦差二阶>16.8，腰内标点严格增强。限流与环境重置后恢复双仓工作。
+[固定联动中心再升七模](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#keeping-the-linked-middle-disk-through-ten-further-radial-insertions-and-seven-new-waves) 217时谱.00242448，末焦1.036563，按首姿φ=.300275修v=.037458。
 
 ## B global　完整闭球的材料与补面
 
