@@ -235,3 +235,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.714.** [Moving the weight divisors off every fixed finite set by two fixed modular functions](results/R57-714.md). 在所有水平商上令函数严格等于一，取范数后在三处得到原权，在 L 两处保持射线条件。外部支撑的剩余次数一致有界，因而在所有充分大的研究素数子层都完全分裂。
 
 - **R57.715.** [Bounded valuation formulas on the marked curve necessarily use horizontal support outside the Gaussian CM isogeny class](results/R57-715.md). 在三阶点圆环里，变号读数迫使某个留数盘含零极点。每个这样的高斯 CM 点都能被同一射线上实际非轴商任意逼近，排除了只用高斯 CM 除子的固定公式。
+
+- **R57.716.** [Every bounded valuation formula for a nonzero row combination must use a non-CM point](results/R57-716.md). 三进圆盘中所有可能的 CM 点均有非分歧极大局部阶。用局部四元数共轭和提升自同源的唯一性证明，即使容许所有虚二次域的 CM 点，仍不足以给两原权中任何非零组合的固定有界公式。
