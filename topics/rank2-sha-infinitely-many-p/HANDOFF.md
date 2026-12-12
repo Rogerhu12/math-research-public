@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5c0470e5bff6dd8e3c8e5beabe7df44e2a8f6eb5
+最近读过的提交：568a383b0731a578fbdf074a7dd574f5bbe468fd
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391、R2409 所有大素数 $r$ 正则周期的最小赋值为 $s_r$，等价�
 
 ## 新增数学结论
 
-### R2427：A normal integral basis of ordinary local points gives the exact wild mixed primary length
-
-普通局部点正规整基使同源公式中研究处与复处指数抵消。真混合顶通常主部在 $K$ 上长度恒 $2s r^j$。$i>j$ 时全残余群在横向循环子群上自由，$i=j$ 时其余全部线性因子之积仍满射到原残余群。[完整证明](results/R2427-a-normal-integral-basis-of-ordinary-local-points-gives-the-exact-wild-mixed-primary-length.md)。
-
 ### R2428：A single reduction separates an original Selmer class from all points over quadratic fields of bounded discriminant
 
 任给 $B$ 及混合原 Selmer 有限层类，在所有判别式不超过 $B$ 的二次数域及其点的分裂相位中，每个通常像同时保持确切阶的密度为 $\prod(1-p^{-2})\ge1/\zeta(2)$。所有单处均能用判别式一致有界的二次点模拟当且仅当通常像为零。有限多局部点总可由同一真虚二次点模拟。[完整证明](results/R2428-a-single-reduction-separates-an-original-selmer-class-from-all-points-over-quadratic-fields-of-bounded-discriminant.md)。
+
+### R2429：One integral point-pairing scalar for every quadratic coefficient of the true quaternionic sums
+
+每个充分大 $r$ 和一对固定独立有理点有唯一 $\gamma_r\in\mathbf Z_r$，赋值恰为原通常主部总长度，允许无穷。任意精度和所有正则支撑的归一真环类元二次项精确为 $\gamma_r$ 乘真正点提升泛函的平方。对所有正则 $q$，$B_2(q)/(a_q-2)$ 模 $r^{v_r(q-1)}$ 由同一式给出。[完整证明](results/R2429-one-integral-point-pairing-scalar-for-every-quadratic-coefficient-of-the-true-quaternionic-sums.md)。
