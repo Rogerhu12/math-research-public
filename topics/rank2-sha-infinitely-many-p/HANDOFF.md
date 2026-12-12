@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2643：The totally positive cyclotomic integer of the cubed conductor and three integral correlation moments deciding first wild nonvanishing
-
-$x=-J^2 c_\eta c_{\eta^{-1}}/p^3$ 为全正实圆分整数，唯一 $p$ 素整数赋值 $2\lambda_p$，第一层消失等价于 $(2-\zeta_p-\zeta_p^{-1})^2\mid x$。真有理相关 $z_j$ 同一模 $p$ 行内差全被 $p^3$ 除。所得整坐标前三个二项式矩中有非零模 $p$ 恰判原第一层非零。[完整证明](results/R2643-the-totally-positive-cyclotomic-integer-of-the-cubed-conductor-and-three-integral-correlation-moments-deciding-first-wild-nonvanishing.md)。
-
 ### R2644：A nonzero anticyclotomic height of two independent rational CM points in every large ordinary characteristic
 
 旧稿已有原反圆混合高度非零。这里以明确 Ribet 对数吸收单位根连接修正，证明 $H_{\rm ac}(P,JQ)$ 不在代数点通常阿贝尔对数、代数乘法对数和常数的代数线性包。[完整证明](results/R2644-a-nonzero-anticyclotomic-height-of-two-independent-rational-cm-points-in-every-large-ordinary-characteristic.md)。
+
+### R2645：Successive exact minima of divided inert Katz degrees recover the original residual anticyclotomic module
+
+充分大 $p\equiv1\bmod360$，原反圆分模 $p$ 通常复形的 Smith 指数 $b_1\ge\cdots\ge b_s$ 成对。任意偶数 $t$ 惯性处的全动 Katz 公共剩余次数 $d_S$ 最小值恰 $\sum_{i>t} b_i$，可用同一有序列表在每个偶前缀同时实现。故从真实解析次数恢复整个原剩余反圆分模。另证全有限驯群环及野轴上的整 Katz 横截行列式恒等式。[完整证明](results/R2645-successive-exact-minima-of-divided-inert-katz-degrees-recover-the-original-residual-anticyclotomic-module.md)。
