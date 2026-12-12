@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: a1da7f46e141a360d81e1908cf705f7d8d4cef08
+Latest README comparison: a3712dcc13aa23091d328de88ef89d35bfbc0381
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/6bcb2d5ebcf5c00266fd4e4d9b1c2df3a097d480/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -35,3 +35,5 @@ Latest README comparison: a1da7f46e141a360d81e1908cf705f7d8d4cef08
 [R2978](results/R2978-reach-first-half.md) B 的连续 reach >.3307 已全盖 [0,1/2]、[.622,2/3] 与 [.735,1]。
 
 [R2931](results/R2931-all-world-heights-on-two-fixed-initial-metrics.md) A 十钟和 B 两末钟，保持正 reach 并趋于等距时，任意转动后都不能保留一个世界高度。
+
+[R2982](results/R2982-necessary-change-of-the-normal-field.md) R2151 四钟在原位置 .000137 邻域内要达 .01 ppb，法向值或一阶导数须真正改变，任意切平面内转角也不能避开。
