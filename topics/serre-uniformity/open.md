@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-no-true-pole-torsion-in-a-wild-supercuspidal-quotient-over-the-original-marking-field**](results/R2119-no-true-pole-torsion-in-a-wild-supercuspidal-quotient-over-the-original-marking-field.md) 已证明。对任意实际 Cartan 深度 n、任意真极点 q，原 2p^{2n} 分点域不含 q 次单位根域。由 p 处野超尖点惯性在模 q 下保持绝对不可约，所有匹配深度新形式的有理商在该分点域上均无 q 阶挠。包括 q=2p^n+1 且极点深度恰为 p^n 的边界。
+
+还要把单个联合嵌入的零秩扩展为有理最优商上的实际消失，不能默认 Hecke 幂等元在 q 处整。 用有限层诱导型的互异性分离其余共轭，在有理最优商的切空间比较原标记及尖点。
+
 [**R2119-the-matched-character-at-twice-the-cartan-depth-and-every-primitive-cusp-digit**](results/R2119-the-matched-character-at-twice-the-cartan-depth-and-every-primitive-cusp-digit.md) 已证明。任意实际 Cartan 深度 n，在模 p^{2n} 的 Cartan 线性部分上有匹配特征。其导出超尖点型在每一条有序尖点的幺幂作用下各原始加法频率重数一，匹配直线恰占模 p^n 的一个可逆剩余类。归一化投影的首项系数为 1/p^n，其余非零系数之比为单位根。真极点处野角阶也精确确定。
 
 须将该局部直线与同一实际标记、同一特征零新形式和真实有理点的 Mordell–Weil 投影连接，在原点的分点域排除极点剩余特征的挠。 证明所有这种深度新形式的最优商在原标记域上都没有真极点特征的挠，并以好约化处的饱和微分处理对数首末同阶。
