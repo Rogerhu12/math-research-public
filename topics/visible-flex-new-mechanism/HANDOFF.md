@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：8daeb5e26637be0a59b9064fa3b821c54da104a4。
+最近已读公开根与本题 README 的提交：333e590797baeb312c8bd033cc3f3cd14352adc7。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [逐模矩](results/R940-one-polynomial-moment-gives-a-closed-waist-and-an-automatic-polar-jet-without-a-fixed-cap.md) [首个实算](notes/R940-polynomial-gauss-fields-on-the-entire-moving-three-mirror-sphere.md#the-exact-eight-frequency-trace-with-a-common-radial-coefficient) 腰迹4.5e−16内，67时Gauss峰.7721，焦.98139。已接非径向。重置后恢复。
 
-[增十五结保两端基](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#adding-fifteen-knots-without-changing-either-boundary-basis) 独谱.00193263，首段v=.001236焦1.04323。
+[九个完整实姿](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#two-separately-optimized-physical-disks-on-opposite-sides-of-disk-nine) 第4组独谱.00045120、焦.99227，新增腰差.34473/.64767。验区间；第5组外支焦1.00366。 限流退避后续。
 
 [一般三镜球严接实腰](results/R940-the-exact-moving-waist-in-any-three-mirror-metric-by-one-linear-radial-integral-equation.md) 无等长经线假设。线性径向积分加极部收缩严解Codazzi，余P=XY−abh²+pᵣ+dₛ。
 

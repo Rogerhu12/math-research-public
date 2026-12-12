@@ -361,3 +361,5 @@
 - 2026-12-12 04:41:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 将逐模矩之前的实腰计算移入独立记录，保留未覆盖区间和实位管检。
 
 - 2026-12-12 04:19:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 [实位六积分](results/R940-six-signed-integrals-test-the-pole-frame-and-the-actual-transported-metric.md) ∫Pn及∫PZ×n零等价单向同极且架合，度量谱有精确式；法误仅二次。可价二重原函数并验实位管。
+
+- 2026-12-12 04:27:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[九个完整实姿](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#two-separately-optimized-physical-disks-on-opposite-sides-of-disk-nine) 第4组独谱.00045120、焦.99227，新增腰差.34473/.64767。验区间；第5组外支焦1.00366。

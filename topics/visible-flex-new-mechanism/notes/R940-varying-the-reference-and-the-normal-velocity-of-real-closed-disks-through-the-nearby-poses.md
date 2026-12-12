@@ -294,3 +294,22 @@ The largest best relative derivative difference over both directions and all sta
 |24, 32|37.675724|0.18456381|0.023100638|0.096580352|6.8833828e-15|0.0000016570550|0.97505562|
 
 Here $E=\det S-K_g$. The worst best relative directional derivative discrepancy is 3.013e−8. The largest last $|E|$ occurs at $t=.25$ on the equator at longitude zero. The weighted peak near $(.485294,.794784,.774785)$ remains large and rose on the last refinement. The small rim discrepancy is only a condition on a curvature trace. These runs change the metric, so they cannot establish fixed-metric convergence. The increasing total area also needs testing against the available initial diameter and reach before using these fields for a reconstruction.
+
+## Two separately optimized physical disks on opposite sides of disk nine
+
+**Numerical evidence.** Start from the [five scaled physical spheres](../results/R940-five-scaled-closed-spheres-with-a-single-full-metric-at-116-ppm.md). Introduce two extra copies of the inner disk in separate position blocks, supplying their first turn coefficients as new unknowns. Price the complete fields with distinct target first turns, changing their separation at each stage. Free the other pose fields and the common scale, pole determinant and waist Gaussian curvature in the same joint solve. Each output uses one full tensor induced by that output's actual middle surface. The packed length is 15570. The two reflected copies of the new disks give nine positions in total. They do not supply the interpolating motions automatically.
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/a046a9aa1dfd3c1018f20656a0311591f7bb85b5/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/a046a9aa1dfd3c1018f20656a0311591f7bb85b5/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48923701320. Input annulus/pivot-1.npz SHA-256 8559010450def5b7131a7cc39d0963eb1c315e3675a1effb920adb5bdf9761cb, archive 16593348102 SHA-256 938cbfa22588e1da84eaf00f0fabbae519f0f3ce92e03f538530816aa1f28509. Output archive 16597482992 SHA-256 ba7284d771701f643829c8dfe27190f310b0ea989d9562824705db894afaba87. pivot-0.npz SHA-256 a66d32b2df352665305a4ef4d1f12639efac0e403176e1042c4116c913b4479a, pivot-1.npz SHA-256 469d730cdfe506b243afb25ad1173087aec99053f16b55fa4f7dda951a072e72, pivot-2.npz SHA-256 b49dccd927f5e3b64eafb1277590270c47b0978ccb9463fbeea7a1e12f49eb73, pivot-3.npz SHA-256 aa29e34ca32b6e2b19851818390ee48db5504eb0cee137742ba3e32bc528fffb, pivot-4.npz SHA-256 0c6abc4ad551e2c1bd25681901cd5465aa415f6798281731481a9661becf136c, pivot-5.npz SHA-256 1f5382fba640b4a80c59955efec905ee288f44d7e016827b37665f4d37d28388. 
+
+Use the separate angular check with azimuth parameter 247 and the 23 offsets per radial interval. Report the achieved first turns, the greatest directional error and greatest focal ratio across all disks and the initial radius and opposite-pair difference on the initial waist.
+
+|output|lower turn|upper turn|max relative error|max focal|initial radius|waist difference|
+|---:|---:|---:|---:|---:|---:|---:|
+|0|0.887390624|0.907857373|0.000195195207|0.993829197|1.49295954|0.897359220|
+|1|0.863645266|0.924383828|0.000363745186|0.995710232|1.49301121|0.897901355|
+|2|0.821837441|0.958217769|0.000459924448|1.07076278|1.49305074|0.898266778|
+|3|0.745883331|1.01116476|0.000454893844|1.12228445|1.49308247|0.896824812|
+|4|0.614593704|1.06490683|0.000451198011|0.992262553|1.49307979|0.896834269|
+|5|0.463447421|1.12154842|0.000460649604|1.00365548|1.49308413|0.896832603|
+
+Worst best relative derivative discrepancy 6.65220228e-8. The fourth and fifth columns select output 4 as a wider successful sample after two focal excursions. Its scale is .952793394541. The waist differences at first turns .61459370 and 1.06490683 are .34473228 and .64767470, straddling .52855267 at the original inner turn. Check this object in intervals. Output 5 has a further useful separation but the outer additional disk violates the focal test on the audit. Retain that object for a joint repair with more intermediate physical fields.
