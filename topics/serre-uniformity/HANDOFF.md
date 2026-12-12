@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：78ee90bf00e130472c39c2f13896a04dc53d567e。
+最近读过 README 的提交：ecbb23f91d19aa529030b4ba0c61e3f2c8759121。
 
 ## 近期已证明
+
+- [**R2119-full-joint-odd-level-images-for-the-actual-two-root-elliptic-curves**](results/R2119-full-joint-odd-level-images-for-the-actual-two-root-elliptic-curves.md) 已证明。由原始三次标记中固定两根 z_i,z_j 及零组成的椭圆曲线，对任意固定互异正幂 d 同时有固定奇级满特殊线性群。在全部阿贝尔域上任意固定有限组 ℓ≥5 的完整 Tate 模亦是直积。尽管端点分歧，x^{48d} 在 1 上的新分支足以通过亏格检验。
 
 - [**R2119-no-shifted-pair-power-on-any-elliptic-torsion-level-by-two-poisson-limits**](results/R2119-no-shifted-pair-power-on-any-elliptic-torsion-level-by-two-poisson-limits.md) 已证明。全部原平衡剖面的有序对商作为模函数，同时对每个非零复数 a 都有 R_i/R_j−a 的内部单零点。选旋转的下左元同时控制两个约化方向，再由 Poisson 极限、第二次缩放及全分歧值上界得出。任何更深的原椭圆挠点级都不能使移位成为幂。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-independent-cubic-radicals-of-one-raw-profile-over-all-abelian-fields**](results/R2119-independent-cubic-radicals-of-one-raw-profile-over-all-abelian-fields.md) 已证明。单个原始剖面的 z_i 同一标签上，任意预先固定的互异正整数 d 给出 W(z_i^d) 在标记域合成全部阿贝尔数域及固定 M 后仍模立方独立。利用十六次根和 ≥32 个分支点，再以 Cartan 负号排除中心扩张；真极点却全部局部分裂。
 
-- [**R2119-independent-odd-power-classes-for-every-fixed-list-of-shifts-of-a-raw-pair**](results/R2119-independent-odd-power-classes-for-every-fixed-list-of-shifts-of-a-raw-pair.md) 已证明。固定任一奇素数 l、固定数域及有限个互异非零常数 a，原始同一有序对 r 的全部 r−a 在标记域合成固定域上模 l 次幂独立，还可除去固定有限生成子群。十六次根次数至多六，任两移位给出至少 32 个分支点；单移位用取逆和再开根处理。
-
 ## 当前缺口和工作文件
 
-由固定小次数同源和共同标记直接强迫函数域幂的办法已排除。若有提升必须使用特殊点的算术，或改用分支不同的对应。
+固定一对已得全群和非同源，三对间的相关性仍需检查。尚无让这些曲线传递原异常表示的构造。
 
-把固定覆盖满群定理用于未经改动的两根 Legendre 曲线，控制三个不同有序对的几何同源关系。
+利用真极点三个碰撞深度的比排除三对间几何同源，并研究无极点时可否用无穷展开替代。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
