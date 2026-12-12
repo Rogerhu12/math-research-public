@@ -340,6 +340,7 @@
 - [双坡缓帽实际正径与经度两重注册](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#完整正径与经度重标的独立复价)。倍率 .4 令独网谱2.54930819降到2.48952234，另付焦、普通足、两签。
 - [双坡缓帽的真实世界改形及近中心反射的去标窗口](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#端标可以移动的物形及其强曲率代价)。改形后全谱2.34869、焦3.95376；两对软硬足还给任何合格厚末补面的去标条件下界 .0081645。
 - [双坡帽真实软标、边口与改变初形的开芯](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#真实边口与软标的双端复核以及初面平盘的实际代价)。强物两端严格管上界 .233382328、.031291985；任合格厚末补面保两对指定软硬足时去标距>.0113856。缓物非零共同开芯的整面焦比4.21967。
+- [变初面的完整径向接合窗](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#一张公共径向接合函数的精确速度与加速度窗)。共同速度的两号谱窗由二次不等式给出，曲率对共同加速度给秩一区间。双坡帽固定过渡的弯芯附加倍率零收。
 
 - R940 已证明 [整时焦区间及自动闭极](results/R940-a-common-curvature-interval-for-the-entire-motion-and-automatic-closure-of-the-cartesian-pole-jet.md) 两个材函数驱动连续时间族。正横曲率下全时焦检为一个开区间；终端K正常数及标量正则限、竖速正等推出单绕与笛卡尔二喷。求贯通的控制。
 
