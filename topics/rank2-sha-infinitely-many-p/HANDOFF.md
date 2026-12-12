@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5dd8b71a0242a030a8de5c83bea82263ad19e978
+最近读过的提交：ec44bf55c648a259249a4ff7e3d70adb09323d1f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -27,3 +27,7 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
+
+### R2193：Moving one named conductor while retaining a genuine trace axis
+
+保持真实轴不动，任换其遗漏导子时可独立指定真 trace 点整个 $R/P$ 约化数组的任一单位多项式，以及让零 $P$-Kummer 的旧点仍有精确 $P$ 阶约化。互反固定另一端真正交叉值的阶。标准 Euler 系混合迹的约化是下层总迹，一处零惰性范数就使之零。[完整证明](results/R2193-moving-one-named-conductor-while-retaining-a-genuine-trace-axis.md)。
