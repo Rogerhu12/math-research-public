@@ -69,3 +69,5 @@
 - [R2235](results/R2235-bivariate-cubic-corrections-on-three-world-coordinate-planes.md) lowers the peak to 1.333037473 ppb on 28 independent phases at the third spacing and rebounds to 1.434289467 at the fourth.
 
 - [R2325](results/R2325-one-ppm-on-the-full-twelve-direction-motion-of-the-fixed-sphere.md) proves the complete one-ppm bound on the full convex hull of twelve position fields, including the R2301 selections. R2317 still excludes solver tolerance in this hull.
+
+- [R2210](results/R2210-one-contact-eliminates-every-common-normal-height-on-the-locked-movie.md) excludes all common normal heights within .00008 on R2151 with thick initial image. Three exact rows at one point force an error above 2.066 ppb.
