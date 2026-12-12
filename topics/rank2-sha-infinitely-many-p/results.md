@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2349（A characteristic-ell jet bound for saturated split primes of the original numerator gcd）**。若分裂 $\ell\equiv1\bmod 6m$ 整除原真比整条步长 $6m$ 的约分子公因子，则 $\log\ell\ll\varphi(6m)\log(2m)$。用短 CM 提升和关于一个准周期变量的 Wronskian，直接排除特征前整段零。两型各有无穷实际主权使每个饱和分裂外素的对数至多 $O(p\log p/\log\log p)$。[完整证明](results/R2349-a-characteristic-ell-jet-bound-for-saturated-split-primes-of-the-original-numerator-gcd.md)。
+
 - **R2348（One-sided CM division, a square ray modulus, and the exact torsor test at one moving prime）**。非异常分裂 $p$，单侧标记素的单处有理扭存在等价于 $e_\chi[w]=0$ 于 $\mathrm{Cl}_{\mathfrak P^2}(F)/p$。首权射线域就是完整单侧 Selmer 评价域。正号秩二的通常 $\Sha[p]$ 维数恰为 $2\lfloor(h-1)/2\rfloor$，$h$ 是完整普通类群首权维数。[完整证明](results/R2348-one-sided-cm-division-a-square-ray-modulus-and-the-exact-torsor-test-at-one-moving-prime.md)。
 
 - **R2347（Every multiplier class at fixed native precision for almost every moving prime and approximation to the minimum-weight rational value）**。固定 $j$ 在几乎所有移动 $p$ 上同时遍历模 $p^j$ 的每个乘子剩余类，保留有理样本两向对数幂极值。$k\equiv1$ 给到最小主权 $q_{e_p}$ 的 $j+1$ 位近似，$k\equiv p^{j-1}u$ 给真实深度 $j$。[完整证明](results/R2347-every-multiplier-class-at-fixed-native-precision-for-almost-every-moving-prime-and-approximation-to-the-minimum-weight-rational-value.md)。
