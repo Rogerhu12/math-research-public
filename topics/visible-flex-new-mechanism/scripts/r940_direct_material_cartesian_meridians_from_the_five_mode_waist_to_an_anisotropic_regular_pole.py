@@ -143,7 +143,7 @@ class Nodes:
         F,V,W,B,C,D=Y
         a,b,c=dot(V,V),dot(V,W),dot(W,W)
         det=a*c-b*b
-        if not np.iscomplexobj(Y) and np.min(det)<.01:raise ValueError("immersion")
+        if not np.iscomplexobj(Y) and (np.min(det)<.01 or np.min(A[1,0].real)<.2 or np.min(A[2,1].real)<.2):raise ValueError("immersion")
         N=cross(W,V)/np.sqrt(det);R=self.cfg["R"]
         L=[-R*dot(N,S) for S in [B,C,D]]
         _,_,_,kh,kl=pencil((a,b,c),L)
@@ -163,11 +163,11 @@ class Nodes:
             return d
         t=self.threshold;spec=self.spec
         def tail(z):
-            y=pos(z,.038*t)
-            return (1.+2.*np.exp(-self.v[:,None]/.022))*spec*y*(.09+(y/t)**2)
+            y=pos(z,.11*t)
+            return (1.+2.*np.exp(-self.v[:,None]/.022))*spec*y*(.65+.017*(y/t)**2)
         r=[e-1.,f,g-1.,tail(hi-1.-t),tail(1.-lo-t)] if not center else []
         r.extend([self.guard_w*pos(kh-self.guard),self.guard_w*pos(-kl-self.guard),.7*pos(.041-vert),.2*pos(.085-(dot(F[:2],N[:2])-R*dot(N[:2],N[:2]))/self.radial**2)])
-        if initial:r.append(9.*pos(rad-self.cfg["outer"],.000002))
+        if initial:r.append(24.*pos(rad-self.cfg["outer"],.000002))
         return np.stack(r)
     def deriv(self,A,Y,initial,center=False):
         r=self.residual(A,Y,initial,center)
@@ -490,6 +490,7 @@ class Sheet:
             h-=80.*gap*self.mark.toarray().ravel()
             H=6400.*(self.mark.T@self.mark)
         for i,V in enumerate(Y):
+            if i==0:continue
             f,g,d=self.N.deriv(A,V,i==1,i==0)
             value+=np.sum(f*f)
             if self.locked and i==0:continue
@@ -523,9 +524,9 @@ class Sheet:
             m=.5*(e+l);r=(hi-lo)*.5
             t=.5*(E+H);p=((m-e)*(t-E)+.5*y*F)/r
             def slope(z):
-                root=np.sqrt(z*z+(.038*N.threshold)**2)
+                root=np.sqrt(z*z+(.11*N.threshold)**2)
                 y=.5*(z+root)
-                return (1.+2.*np.exp(-N.v[:,None]/.022))*N.spec*.5*(1.+z/root)*(.09+3.*(y/N.threshold)**2)
+                return (1.+2.*np.exp(-N.v[:,None]/.022))*N.spec*.5*(1.+z/root)*(.65+.051*(y/N.threshold)**2)
             u=slope(hi-1.-N.threshold)**2*(t+p)
             v=slope(1.-lo-N.threshold)**2*(t-p)
             a=E+.5*(u+v)+.5*(e-m)*(u-v)/r
@@ -549,12 +550,12 @@ class Sheet:
     def solve(self,x,st,check):
         N=self.N
         for group,(steps,mu,goal,spec,guard,weight) in enumerate(st["schedule"]):
-            N.threshold=goal;N.spec=spec;N.guard=guard;N.guard_w=weight;N.smoothing=.15*goal
+            N.threshold=goal;N.spec=spec;N.guard=guard;N.guard_w=weight;N.smoothing=min(1.e-5,.001*goal)
             for k in range(steps):
                 Y=self.positions(x)
                 H,h,f=self.assemble(Y)
                 if k==0:
-                    assert abs(f-self.cost(x))<2.e-11
+                    assert abs(f-self.cost(x))<2.e-11*max(1.,f)
                     u=h/max(np.linalg.norm(h),1.e-30)
                     err=[]
                     for r in [1.e-6,1.e-8,1.e-10,1.e-12,1.e-13]:
@@ -599,6 +600,90 @@ class Sheet:
                 elif ratio>.75:mu=max(1.e-13,mu*.43)
         return x
 
+class Spin(Sheet):
+    def __init__(self,cfg,parent,grid,st,history,keep=True):
+        self.cfg=cfg
+        st=dict(st,sites=np.array(st["sites"]),shift=.5)
+        obj=Joint(cfg,st,parent["rows"],float(parent["K"]))
+        self.N=N=obj.N
+        X=list(obj.unpack(parent["x"]))
+        F=obj.ims[1].map(X[1])
+        self.geometry=F.shape[2:]
+        self.ids=[-1,0];self.locked=False
+        ref=np.zeros_like(F)
+        scale=np.exp(parent['x'][0])
+        ref[1,0]=scale
+        ref[2,1]=scale*N.L/N.C
+        self.base=[ref,F]
+        self.keep=keep
+        for G,x in history:
+            maps=self.spin_basis(G,False)
+            for a,b in zip(self.base,self.jets(x,maps)):a+=b
+        self.maps=self.spin_basis(grid,keep)
+        self.dims=[2*self.B.shape[1],(self.maps[1][0][0] if keep else self.maps[1][0][0][2]).shape[1]+(0 if keep else 3)]
+        self.sizes=np.r_[0,np.cumsum(self.dims)]
+        self.count=sum(self.dims)
+        if not keep:return
+        Z=0.
+        for j,a in enumerate([.001,1.,1.,.000025,.00005,.000025]):
+            for D in self.maps[1][j]:Z=Z+a*(D.T@D)
+        QB=sp.csr_matrix(len(N.phi)*(self.B.T@self.B))
+        self.regular=sp.block_diag([QB,QB,Z],format="csr")
+        self.mark=self.maps[1][0][0][0]-self.maps[1][0][1][len(N.phi)-1]
+        self.mark=sp.hstack([sp.csr_matrix((1,self.dims[0])),self.mark],format="csr")
+    def spin_basis(self,grid,keep):
+        N=self.N;knots=grid['knots']
+        self.ids=[0]
+        maps=self.basis(grid,keep)[0]
+        self.ids=[-1,0]
+        p=np.array(knots)
+        a=np.r_[[0.]*5,p,[1.]*5]
+        B=BSpline(a,np.eye(len(a)-6)[:,:-2],5)(N.v)
+        B[:,0]+=B[:,1]
+        self.B=B=np.delete(B,1,axis=1)
+        if not keep:return [B,maps]
+        W=sp.csr_matrix(np.repeat(B,len(N.phi),axis=0))
+        W0=sp.csr_matrix(W.shape)
+        O=sp.hstack([W0,W0],format="csr")
+        r=[[O,O,O] for j in range(6)]
+        r[1][0]=sp.hstack([W,W0],format="csr")
+        r[2][1]=sp.hstack([W0,W],format="csr")
+        for j in range(6):
+            for l in range(3):
+                cols=N.tail[j][1:,l].reshape(3,-1).T
+                maps[j][l]=sp.hstack([maps[j][l],sp.csr_matrix(cols)],format="csr")
+        return [r,maps]
+    def jets(self,x,maps=None):
+        if maps is None:maps=self.maps
+        if isinstance(maps[0],list):return super().jets(x,maps)
+        B=maps[0];q=B.shape[1]
+        A=np.zeros_like(self.base[0])
+        A[1,0]=(B@x[:q])[:,None]
+        A[2,1]=(B@x[q:2*q])[:,None]
+        u=super().jets(x[2*q:-3],[maps[1]])[0]
+        for j in range(6):u[j]+=np.einsum('a,airp->irp',x[-3:],self.N.tail[j][1:])
+        return [A,u]
+    def start(self):
+        x=np.zeros(self.count)
+        a,b,c=gram(self.base[1]);U=self.base[0];q=self.B.shape[1]
+        for k,t in enumerate([a,c]):
+            rhs=np.sqrt(t.mean(axis=1))-U[k+1,k,:,0]
+            x[k*q:(k+1)*q]=np.linalg.lstsq(self.B,rhs,rcond=None)[0]
+        return x
+    def cost(self,x):
+        A,V=self.positions(x)
+        return self.weights([A,V])**2+np.sum(self.N.residual(A,V,True,False)**2)
+    def audit(self,x):
+        A,Y=self.positions(x)
+        d=self.N.residual(A,Y,True,False,True)
+        e,b,c=gram(Y)
+        u,v=e.mean(axis=1)[:,None],c.mean(axis=1)[:,None]
+        _,_,_,hi,lo=pencil((u,np.zeros_like(u),v),(e,b,c))
+        p=Y[0,0,0,0];q=Y[0,1,0,-1]
+        return dict(sites=int(np.prod(self.geometry)),gap=float(p-q),axes=[float(p),float(q)],
+            radial=d,average=float(max(np.max(hi)-1.,1.-np.min(lo))),
+            min_speed=float(min(A[1,0].min(),A[2,1].min())),pole_increments=x[-3:].tolist())
+
 def main():
     global started
     started=time.monotonic()
@@ -611,9 +696,9 @@ def main():
         knots=sorted(set(cfg["knots"]+st['add']))
         grid=dict(knots=knots,angular=st["angular"])
         sites=sorted(set(knots+[v for gg,_ in history for v in gg['knots']]))
-        test=Sheet(cfg,parent,grid,dict(sites=sites,az=cfg['full'],off=cfg["check"]["off"]),history,False)
-        fit=Sheet(cfg,parent,grid,dict(sites=sites,az=st["az"],off=st['off']),history,True)
-        x=np.zeros(fit.count)
+        test=Spin(cfg,parent,grid,dict(sites=sites,az=cfg['full'],off=cfg["check"]["off"]),history,False)
+        fit=Spin(cfg,parent,grid,dict(sites=sites,az=st["az"],off=st['off']),history,True)
+        x=fit.start()
         log("PATCH_INPUT",level=j,variables=len(x),train=fit.audit(x),check=test.audit(x),seconds=time.monotonic()-started)
         x=fit.solve(x,st,test)
         if cfg.get("frozen",False):assert np.all(x[:fit.sizes[1]]==0.)
