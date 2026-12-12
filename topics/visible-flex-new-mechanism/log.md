@@ -406,3 +406,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 16:10:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 [峰物a.e.必有真主率绝对值1/R](results/R940-actual-principal-curvature-saturation-almost-everywhere-with-no-exception-for-other-contacts.md) 固定初g和六标；a.e.R正下确界则同一C¹,¹峰物满足，含全体远足区域。焦测度满支撑且强校准。续排混号饱和或新物真精化。
 
 - 2026-12-12 C [两真肘与初直腿共弯](results/R940-opening-the-two-actual-elbows-and-bending-both-straight-legs-retains-the-full-tube-and-both-macroscopic-witnesses.md)给同一闭球 E<.136116、D₀<2.687369、全管≥.270259、两签>.30056296D₀、去标>.14365677D₀；A、V、总平均曲率历时不变。[两臂不变时的24个真口标](results/R940-two-complete-rim-circles-restrict-arbitrary-rigid-arm-poses-even-when-the-entire-middle-surface-is-replaced.md)排六自由度末姿仅靠两极标达到 .30D₀。
+
+- 2026-12-12 16:13:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 [同中面17姿再降至108](results/R940-one-repaired-fourth-field-gives-seventeen-whole-spheres-at-108-ppm-on-the-same-center.md) 唯14及其反相第四层乘19/20，96.15644537<E₄<108<115.56282072<E₃，管≥.2988，D₀<2.98768，腰差>.89648556132。续实隙。
