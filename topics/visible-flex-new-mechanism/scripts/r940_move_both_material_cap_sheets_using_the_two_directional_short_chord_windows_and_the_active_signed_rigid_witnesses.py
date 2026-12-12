@@ -61,6 +61,19 @@ def rigid_cut(row, direction, step):
     return f0,g,rot
 
 
+def signed_step_gate(row,D,shared):
+    sign,ids,w,x,y,_=row
+    step=.003*np.cos(1.736*np.arange(len(D)))
+    f,g,_=rigid_cut(row,D,step)
+    dy=np.zeros_like(y);good=ids<D.shape[2]
+    dy[good]=np.einsum('j,jik->ik',step,D[:,0,ids[good]])
+    literal=shared.signed_rms(x,y+dy,int(sign),w)**2
+    predicted=f+g@step+w@np.sum(dy*dy,axis=1)
+    error=abs(literal-predicted)
+    if error>1e-8*max(1.,abs(literal)):raise ArithmeticError(('two-signed finite physical load',sign,error))
+    return float(error)
+
+
 def adaptive_fields(ref,z,r,nu,tube,avg):
     _,pairs=edge_data(ref,z,r,nu,tube,avg.shared,count=28)
     offered=[]
