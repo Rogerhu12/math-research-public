@@ -163,16 +163,21 @@ def select(banks,seed,tube):
         g,f,lo,_=price(banks,v,tube)
         return max(g/2.4,f/ratio,.12/max(lo,1e-8))+.012*(g/2.4+f/ratio)
     candidates=[]
-    for ratio in (3.,4.2):
-        v=old.copy();best=cost(v,ratio)
-        for step in (.12,.05,.018):
-            for k in range(len(v)):
-                q=v.copy()
-                options=[(best,v[k])]
-                for d in (-step,step):
-                    q[k]=np.clip(v[k]+d,0.,1.)
-                    if q[k]!=v[k]:options.append((cost(q,ratio),q[k]))
-                best,v[k]=min(options)
+    # Overlapping broad coefficient changes can move the active circle when
+    # a single compact basis column leaves the current worst value unchanged.
+    m=len(free);u=np.linspace(0,1,m);directions=[np.ones(m),1-u,u,
+        np.maximum(0.,1-2*abs(u-.35)),np.maximum(0.,1-2*abs(u-.7)),*np.eye(m)]
+    for ratio,full in ((3.,False),(4.2,False),(3.,True)):
+        v=base.c[free].copy() if full else old.copy();best=cost(v,ratio)
+        for step in (.16,.075,.035,.012):
+            for direction in directions:
+                moves=[v]
+                for sign in (-1.,1.):
+                    q=np.clip(v+sign*step*direction,0.,1.)
+                    if full:q[0]=1.
+                    if not np.array_equal(q,v):moves.append(q)
+                prices=[best]+[cost(q,ratio) for q in moves[1:]]
+                winner=int(np.argmin(prices));v=moves[winner];best=prices[winner]
         candidates.append(v)
     return old,candidates
 
@@ -195,7 +200,7 @@ def run(c,parent,make,geom,saved):
         return q[(q>.001)&(q<1.05995)]
     times=np.unique(np.rint((steps/3)*np.r_[hot,np.linspace(0.,1.,7)]).astype(int))/(steps/3)
     r=radii(61);nu=64;cart=avg.repair.cartesian(r,nu)
-    work=[position(r,nu,113,float(t)) for t in times];gains=[[],[],[]];diagnostic=[]
+    work=[position(r,nu,113,float(t)) for t in times];gains=[[],[],[],[]];diagnostic=[]
     for j,(s,m) in enumerate(zip(disks,models)):
         banks=[prepare(z,r,nu,cart,s,m,t) for t,z in zip(times,work)]
         orig,changed=select(banks,actual['coefficients'][j],tube)
