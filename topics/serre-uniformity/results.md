@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-extending-the-translated-ideal-rows-on-one-lattice-and-the-projective-minor-height**](results/R2119-extending-the-translated-ideal-rows-on-one-lattice-and-the-projective-minor-height.md) 已证明。对近临界增强乘积的公共平移理想，构造同一有理列格及 K 行空间 V，使 D^{1/2−o(1)} 个不同类的行各自在稠密子集上延拓到 V。用子格指数和最大子式的同步稳定，把可变类的理想范数下界转入 V 的加权射影高度，额外节省 D^{1/4}。
+
 - [**R2119-nonproportional-rows-and-bounded-rank-for-the-translated-dual-ideals**](results/R2119-nonproportional-rows-and-bounded-rank-for-the-translated-dual-ideals.md) 已证明。若增强乘积 P≥D^{2/5}，把公共读数理想乘以范数 D^β 的原始小理想，可取任意固定多行、D^{β−o(1)} 列共同标记。任意两行在 K 上不成比例，即使删到任一同指数列子集。整数列秩 t 和 K 秩 s 满足显式上下界，统一排除 t≤2 和 s=t。
 
 - [**R2119-two-short-linear-forms-on-the-full-connecting-ideal-and-seven-sixteenths**](results/R2119-two-short-linear-forms-on-the-full-connecting-ideal-and-seven-sixteenths.md) 已证明。同时处理连接理想的两个坐标。借助两条短线性形式和三维不定二次型，证明同一非主实际域全部增强层乘积 P≪_ε D^{7/16+ε}，整 j 时 P₀≪_ε D^{7/32+ε}。仅排除少量能用小平方范数代表的差类，保留任意复合模数和公因子。
