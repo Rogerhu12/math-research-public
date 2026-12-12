@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：c3f71f4194eabfdd1e1dd0fa25522d9077e09f8a。
+最近读过 README 的提交：867cc207e9fc0388ebb9af981be15939fd6d9c75。
 
 ## 近期已证明
+
+- [**R2119-moving-angular-moments-and-a-nearly-cubic-discriminant-product-at-integral-points**](results/R2119-moving-angular-moments-and-a-nearly-cubic-discriminant-product-at-integral-points.md) 已证明。把角均方推广到两个变化 Hecke 指标。对任一可用行和 D≤p^{3−ε}，一个最大阶型内有至少 p^{1−o(1)}D^{−1/3} 个有挠投影系统，原无穷高度至多 p^{1+o(1)}D^{1/3}。故整点必有 D|disc K|^{3/2}≥p^{3−o(1)}。全有理点在固定 K 上导子至少 p^{7/3−o(1)}，密度一时至少 p^{3−o(1)}。
 
 - [**R2119-all-rational-heights-in-the-nearly-cubic-binary-conductor-window**](results/R2119-all-rational-heights-in-the-nearly-cubic-binary-conductor-window.md) 已证明。对任意 p 在两条适用二次行且去 p 导子 D≤p^{3−ε} 时，证明全部有理 j 的高度 O(p² log p)，包含所有真分母。原始最大阶共轭中必有秩零系统。同一尖点的整微分把每个真极点深度除以 2p 转化为首槽整除，将所有素数一次合入同一个圆分范数。由此排除该窗口全部非整双零原点。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-cubic-ring-conductor-and-quadratic-separation-of-successive-prime-supports**](results/R2119-the-cubic-ring-conductor-and-quadratic-separation-of-successive-prime-supports.md) 已证明。原二挠符号域等于奇判别式 K 时，合格素数 q 的 Frobenius 在三次环类角色的奇导子 m 对应的阶中，故 4q≥|D_K|m²。除 p 外整个 m 必整除约化自同态环的导子，p 处若不足则由 Frobenius 标量补足。任一正深度 a 的同一轨道再碰另一分裂素数 r，必有 4r≥|D_K|m²q^{2a}，并给出 r 的严格同余和二挠分裂条件。
 
-- [**R2119-three-binary-rotations-and-a-marked-frobenius-field-criterion-for-infinite-rank**](results/R2119-three-binary-rotations-and-a-marked-frobenius-field-criterion-for-infinite-rank.md) 已证明。二挠像 S3 且二挠符号域等于奇判别式原 K 时，原点有理 CM 函数反向比的无限秩，等价于无穷多个普通约化的 Frobenius 域为 K 且三个典范二挠旋转至少一个反向分开。任意导子深度通过连通子群商和局部整格计数严格归到这三项。有限多个合格素数的估值像余核由一个固定有限生成群的商控制。
-
 ## 当前缺口和工作文件
 
-仍须排除有检测的剩余非整点和高度在 p 与 p² log p 之间的整点，以及不可用行和任意大导子。
+变化 K 时新的整点判据允许两个判别式同时增长。固定 K 时仍须排除任意大导子及根号错误的分支。
 
-研究剩余特征的支撑能否迫使每个 p 上整性，及完整二挠层的非一维扭曲。
+考察非交换二挠标准表示对普通二次行失效时的限制，同时扩充其余辅助层的角均方。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
