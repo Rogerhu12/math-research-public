@@ -45,3 +45,5 @@
 - [R2810](results/R2810-eleven-true-spheres-on-the-modified-common-input.md) R2798 同一运动中 .856 和 .916 也严格低于 .01 ppb。共十一张整球过关，十三钟中尚余 .735 和 .951。
 
 - [R2814](results/R2814-two-further-full-sphere-time-slabs-with-the-required-thickness.md) R2742 同伦全时厚度的已证集合扩至 [0,.01953125] 及 [.951,.972]，覆盖四个整段。
+
+- [R2818](results/R2818-actual-end-slabs-after-transferring-the-initial-and-two-terminal-positions.md) 新初面、.972 和 1 三点已嵌进同一全时路径，首末两整段全域误差 <.184 ppm。插值恒等式可同时接入其他时刻。
