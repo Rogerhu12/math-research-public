@@ -391,3 +391,5 @@
 - 2026-12-12 12:59:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 [有号距真插管≥R−d/2](results/R940-interpolating-the-real-images-by-signed-distance-costs-at-most-half-the-position-gap-in-reach.md) 两个厚R的闭嵌入仅需对应位差d≤R/4，全零集连续C²，真双足及焦同界。续同时回接材料误与真实端像。
 
 - 2026-12-12 13:00:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 [保原像与轴标的真连隙](results/R940-real-time-linking-with-the-original-knot-images-and-only-quadratic-loss-in-both-reach-and-strain.md) 同g误E且对应位差d≤E²，管≥R−d/2、全时误≤E+O(E²)，各原像及有限轴标不变，可全定中面。待有效常数与同g细链。
+
+- 2026-12-12 13:24 UTC C [实际终平脸与两条正宽肩](results/R940-an-explicit-terminal-Hu-face-and-two-positive-width-shoulders-meet-one-ppm-and-every-local-and-ordinary-foot.md)在同一凸合初度量上给整长 .8、平芯 .064、两肩各 .069 原材宽，三Gram全域 <.786 ppm，半径 .270259 的全部片内双号焦和有序弦足均 <.881。相邻整帽尚未接齐。 [17真框并独核两足](results/R940-the-half-opened-Hu-cylinder-forces-a-curvature-excess-on-a-causal-sector-for-every-C2-exact-isometric-ramp.md#physical-frame-corrections-checked-on-33-times)在 33 时同格 4.34 亿有序对把焦/足降至 1.14759/1.14177，谱 .29410；安装整块精确可展中脸后[两肩局部再接](computations/20261212-hu-seventeen-fitted-true-shoulder-joins-of-the-exact-ruled-face.json)为 .29410、1.16572、1.14582。
