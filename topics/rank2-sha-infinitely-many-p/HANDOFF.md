@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b73a77b2b99dbd2fe6e381c0ccdae269067aa447
+最近读过的提交：b37a26a3adca5021696a991eb381017cb05fce34
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2600：The full two-dimensional lattice of balanced Frobenius readings at both study types
-
-两种研究型均由实际支撑的至多两个辅助素数生成含 $p^{w_p(S)-1}$ 的完整二维格。取 $S=R$ 后可控制迹与反实投影，特别 $0\le v_p(q-1)-2e=v_p(a_q-2)-2e\le w_p(R)-1-v_p(w_q(R))$。[完整证明](results/R2600-the-full-two-dimensional-lattice-of-balanced-frobenius-readings-at-both-study-types.md)。
-
 ### R2601：The exact index of the original inert trace and the whole primary of the real norm kernel
 
 任一惯性 $q$ 检测 $B$ 的固定 $Q$，令 $V$ 为实 $p$ 次反射域上 $E_{225}$ 的范数核。原单迹 $T_A$ 非挠当且仅当 $V$ 的通常主 Selmer 余秩为 $p-1$。此时点秩 $p-1$，整个通常 $\Sha(V/\mathbf Q)[p^\infty]$ 有限，长度精确为 $2\nu_A$，$\nu_A$ 是原迹在饱和格的旋转整除次数，不截断。若 $q$ 又检测正点，$\dim\Sha(E_{225}/\mathbf Q)[p]\le2\nu_A$。[完整证明](results/R2601-the-exact-index-of-the-original-inert-trace-and-the-whole-primary-of-the-real-norm-kernel.md)。
+
+### R2602：The whole study-primary ideal class group vanishes in a growing quartic radical field for density-one primes
+
+密度一的 $p$，$\mathbf Q(i,p^{1/4},q^{1/4}:q\le c\log\log p)$ 及每个子域的整个 $p$ 类群全零。用非实四次反射域、相对类数公式及全导子零密度。分裂研究素数合并野分域塔后，四次标记块中 $15/16$ 的分量每层整零，其余全局非平凡分量至多两生成元。[完整证明](results/R2602-the-whole-study-primary-ideal-class-group-vanishes-in-a-growing-quartic-radical-field-for-density-one-primes.md)。
