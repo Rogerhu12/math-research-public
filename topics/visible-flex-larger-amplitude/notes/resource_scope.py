@@ -1,0 +1,23 @@
+"""Shared resource monitor descriptions for historical JSON logs.
+
+Every command, budget and result remains inline. To recover a complete
+original log including its boilerplate, pass that log's path as the only
+argument. The original JSON layout is retained byte for byte.
+"""
+import json
+import sys
+from pathlib import Path
+
+SCOPES = [
+    "Run one owned numerical command and record wait4 resource/exit status.\n\nThis is a small replacement for /usr/bin/time, absent in this environment.\nUsage: strong_resource_run.py --out resource.json -- python ...\nThe child inherits ordinary stdin/stdout/stderr; no solver behavior changes.\n"
+]
+
+def restore(b):
+    ref = json.loads(b)['scope']
+    if not ref.startswith("Resource command monitor, see resource_scope.py#"):
+        return b
+    description = SCOPES[int(ref.rsplit('#',1)[-1])]
+    return b.replace(json.dumps(ref).encode(), json.dumps(description,ensure_ascii=False).encode(),1)
+
+if __name__ == '__main__':
+    sys.stdout.buffer.write(restore(Path(sys.argv[1]).read_bytes()))
