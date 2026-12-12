@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2665（A finite rank-zero Cassels–Tate model for the original Selmer tower and its lift pairings）**。充分大普通 $p\equiv1\bmod360$，第一野层上跨 $h$ 步的实范数核秩零，整个通常主部 $Y_h$ 自由于 $\mathbf Z/p^h$，秩 $2\lambda_p$。自伴有理旋转的不变群 $Z_h$ 就是原 $\operatorname{Sel}_{p^h}$，迹给真实过渡。在 $Y_{2h}$ 的完美 Cassels–Tate 配对中对提升作一次旋转差，得 $Z_h$ 上的交替型，根基恰为 $Z_{2h}$ 的迹像，非退化商与原通常配对去根基后等距。[完整证明](results/R2665-a-finite-rank-zero-cassels-tate-model-for-the-original-selmer-tower-and-its-lift-pairings.md)。
+
 - **R2664（Oriented Euler norms of actual companion points and the exact ideal of the two opposite traces）**。真低层点定向容斥并去掉 $B$ 共同可逆根，得两套整真点，其逐处范数分别乘原 $A$、参考 $C$ 所择 Euler 根，交换源仍自由生成。容许 $A[p]$ 局部全裂，真点商和共轭的乘积仍生成整标记阵列。所有定向回投生成旧点商乘 $\prod(1-f_q\rho_q,q-1)$，有精确余商。[完整证明](results/R2664-oriented-euler-norms-of-actual-companion-points-and-the-exact-ideal-of-the-two-opposite-traces.md)。
 
 - **R2663（One unstabilized integer CM orbit recovers every native ordinary Taylor coefficient with logarithmic precision loss）**。研究 $p$ 自身导子 $p^{n+1}$ 的固定整 Brandt 原轨道 $A_n$，截断至 $T^k$ 的系数模 $p^{n-b_p(k)}$ 等于同一 Frobenius 单位乘整稳定 theta 射流，$b_p(k)=\#\{d:\varphi(p^d)\le k\}$。二次矩无损恢复 $\min(n,2v_p U'_p(0))$，$A_n\in I^2$ 且某一层不属 $I^3$ 当且仅当原通常主部有限。[完整证明](results/R2663-one-unstabilized-integer-cm-orbit-recovers-every-native-ordinary-taylor-coefficient-with-logarithmic-precision-loss.md)。
