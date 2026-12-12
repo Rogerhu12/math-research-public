@@ -450,3 +450,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - [Changed screw meridian and inward-ball hull](results/R940-a-changed-screw-meridian-fits-its-initial-inward-rolling-balls-below-the-closed-diameter-budget.md) — Real new strip, common metric exact throughout, inward hull diameter <9.111183 at r=.92 and endpoint SO(3)/reversed discrepancies >2.86771522/2.92508282. All-time closed filling remains open.
 
 - [Two genuinely nonhelical common-metric collars](results/R940-two-exact-boundary-collars-of-the-new-screw-meridian-can-leave-its-screw-symmetry.md) — All 12288 material-time boxes on the new meridian have negative Gauss curvature and a noncharacteristic boundary. The resulting two exterior collars admit independent changes with no local one-parameter symmetry.
+
+- 2026-12-12 19:52:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[17姿共靶和实形同动](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#joint-comparison-tensor-and-nine-real-displacements-at-seventeen-times) 284784脚96.41降至59.253–59.281 ppm，R=.2988焦.99763。续全域中心及真实时隙。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 读取面积投影四层母。
