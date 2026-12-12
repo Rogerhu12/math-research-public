@@ -57,3 +57,5 @@
 - [R2410](results/R2410-two-physical-cell-potentials-and-full-linear-recovery-at-the-moving-contacts.md) 两逆标号势与混合项上界在 .375 窄环奇部达 .524706 ppb，.0625 两环奇部均过 .01，但加回偶部均超标。
 
 - [R2438](results/R2438-full-shared-normal-projection-and-the-repeated-late-cap-contact.md) 1260 个共同初面控制在十八时钟实物峰值 .337747 ppb，.735 起十钟的峰值同在盘半径 .99486193 和 π/2。
+
+- [R2462](results/R2462-symmetry-breaking-second-variations-of-the-physical-gram-on-the-closed-sphere.md) 放开全部七个非平凡镜像扇区的实物方向，最强抵消在 .776 约 12.13%，返回方向沿整条射线的平方误差都在零步最小。
