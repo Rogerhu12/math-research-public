@@ -396,123 +396,110 @@ jobs:
           if __name__=='__main__':run(int(sys.argv[1]))
           OVERLAP
           export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 PYTHONFAULTHANDLER=1
-      - name: Integrate the pointwise null or principal defect and fit its physical overlapping fields
+      - name: Solve four complete physical caps with one fixed initial common metric and inspect interpolated clocks
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
-          cat > integrate.py <<'INTEGRATE'
-          """Enrich overlapping actual cap patches by integrating the exact source-specific directional metric defect."""
+          cat > shared_cap.py <<'SHAREDCAP'
+          """Four simultaneous cap/shoulder times with physical overlapping fields against one once-frozen actual initial metric."""
           from pathlib import Path
-          import sys,json,hashlib
+          import hashlib,json,sys
           import numpy as np
-          from scipy.interpolate import RectBivariateSpline
-          from scipy.integrate import cumulative_simpson
+          import scipy.sparse as sp
           import material as M
           import overlap as O
-          from scipy.spatial import cKDTree
-          O.mon=[(0,0)]
-          def par(D,F):
-              r,q,side=D['r'],D['q'],D['side'];cap=side==1;ro,dr,dd,w,wr,wrr=M.factors(r,side,1,0)
-              c=np.cos(q);s=np.sin(q);d=np.divide(1.,dr);b=np.where(cap,M.R,1./np.maximum(ro,1.e-15))
-              T=np.stack((c*d,-s*b,s*d,c*b),axis=-1).reshape(-1,2,2)
-              U=T@F[:,1:3];V=T@D['G'][:,1:3];G=V@M.tr(V);E=(G-U@M.tr(U))*1.e9
-              B,_=M.derivative(F);B=T@B@M.tr(T);W=np.linalg.inv(np.linalg.cholesky(G))
-              h,Q=np.linalg.eigh(W@B@M.tr(W));k,P=np.linalg.eigh(W@E@M.tr(W));n=np.arange(len(Q))
-              a=np.einsum('nji,nj->ni',W,Q[n,:,np.argmin(abs(h),axis=1)]);j=np.einsum('nji,nj->ni',W,P[n,:,np.argmax(abs(k),axis=1)])
-              return U,E,a/np.linalg.norm(a,axis=1)[:,None],j/np.linalg.norm(j,axis=1)[:,None]
-          class Fields:
-              def __init__(self,D,F):
-                  U,E,self.null,self.strain=par(D,F);self.D=D;self.X=O.domain(D)[0];self.tree=cKDTree(self.X)
-                  nq=D['nq'];rho=np.linalg.norm(self.X,axis=1).reshape(-1,nq)[:,0]
-                  rid=np.r_[np.arange(D['nx'],len(rho)),np.arange(D['nx']-2,-1,-1)];x=rho[rid];y=D['q'][:nq]
-                  assert (np.diff(x)>0).all();self.x=x;self.y=y;z=np.concatenate((U.reshape(-1,6),E.reshape(-1,4)),axis=1).reshape(-1,nq,10)[rid]
-                  self.b=[RectBivariateSpline(x,y,z[:,:,i],kx=5,ky=5,s=0) for i in range(10)]
-              def get(self,Z):
-                  ss=np.where(Z>=0.,1.,-1.);r=np.linalg.norm(Z,axis=-1);q=np.arctan2(abs(Z[...,1]),abs(Z[...,0]))
-                  a=np.clip(r,self.x[0],self.x[-1]);bb=np.stack([f.ev(a.ravel(),q.ravel()).reshape(r.shape) for f in self.b],axis=-1)
-                  ca=np.concatenate((ss,np.ones(ss.shape[:-1]+(1,))),axis=-1)
-                  U=bb[...,:6].reshape(r.shape+(2,3))*ss[...,None]*ca[...,None,:]
-                  E=bb[...,6:].reshape(r.shape+(2,2))*ss[...,None]*ss[...,None,:]
-                  return U,E,r
-          def enrich(g,base,stage):
-              s=np.linspace(-1,1,65);y=np.linspace(-1,1,55);X,Y=np.meshgrid(s,y,indexing='ij');out=[]
-              for ci,old in enumerate(base):
-                  center=old[:2];ii=g.tree.query(center)[1]
-                  if np.linalg.norm(center)<.18:continue
-                  for j,d0 in enumerate((g.null[ii],g.strain[ii])):
-                      d=d0.copy()
-                      if d[1]<0:d=-d
-                      v=np.array([-d[1],d[0]]);a=old[3]*(1.10 if j else 1.26);b=old[4]*(.68 if j else .77)
-                      XY=center+a*X[...,None]*d+b*Y[...,None]*v;U,E,r=g.get(XY)
-                      u=np.einsum('i,...ij->...j',d,U);uc=u[len(s)//2,len(y)//2];world=uc/np.linalg.norm(uc)
-                      beta=a*np.einsum('...j,j->...',u,world);delta=a*a*np.einsum('i,...ij,j->...',d,E,d)*1.e-9
-                      guard=beta[len(s)//2,len(y)//2];z=np.maximum(beta,.10*guard)
-                      gate=M.flat((beta/guard-.10)/.25)[0]
-                      ds=1.e9*gate*delta/(np.sqrt(np.maximum(z*z+delta,.005*guard**2))+z)
-                      mask=M.flat((.955-abs(X))/.225)[0]*M.flat((.955-abs(Y))/.225)[0]
-                      dy=ds*mask;mom=cumulative_simpson(dy,x=s,axis=0,initial=0.)[-1]
-                      for asym in ((0.,.75) if j==0 else (0.,)):
-                          h0=np.maximum(0.,1.-((abs(s)-.811)/.143)**2)**4*(1.+asym*np.sign(s));H=cumulative_simpson(h0,x=s,initial=0.)
-                          Z=cumulative_simpson(dy,x=s,axis=0,initial=0.)-H[:,None]/H[-1]*mom[None,:]
-                          Z[[0,-1],:]=0.;Z[:,[0,-1]]=0.;sp=RectBivariateSpline(s,y,Z,kx=5,ky=5,s=0.)
-                          out.append(dict(center=center.copy(),R=np.array([d/a,v/b]),spl=sp,Z=Z,world=world,s=s,y=y,
-                                          native_min=float(np.min(beta[mask>.999]/guard)),nr=int(j),moment=float(np.max(abs(mom))),asym=asym))
-              return out
-          def edge(u):
-              v=abs(u);w,d,h=M.flat((1-v)/.037)
-              return w,-np.sign(u)*d/.037,h/.037**2
-          def patch(D,data,p,second):
-              X,dirs,gate=data;w,wr,wrr=gate
-              for sx,sy in ((1,1),(-1,1),(1,-1),(-1,-1)):
-                  rf=np.array([sx,sy]);R=p['R']*rf;P=(X*rf-p['center'])@p['R'].T
-                  ix=np.flatnonzero((abs(P).max(axis=1)<1.)&(w>0))
-                  if not len(ix):continue
-                  s,y=P[ix].T;sm=p['spl'];a,ad,add=edge(s);b,bd,bdd=edge(y)
-                  u=sm.ev(s,y);us=sm.ev(s,y,1,0);uy=sm.ev(s,y,0,1)
-                  V=np.stack((ad*b*u+a*b*us,a*bd*u+a*b*uy),axis=1)
-                  Z=a*b*u;der=[v[ix]@R.T for v in dirs];v0=np.sum(V*der[0],axis=1);v1=np.sum(V*der[1],axis=1)
-                  ret=[w[ix]*Z,w[ix]*v0+wr[ix]*Z,w[ix]*v1]
-                  if second:
-                      uu=add*b*u+2*ad*b*us+a*b*sm.ev(s,y,2,0);vv=a*bdd*u+2*a*bd*uy+a*b*sm.ev(s,y,0,2)
-                      uv=ad*bd*u+ad*b*uy+a*bd*us+a*b*sm.ev(s,y,1,1)
-                      H=np.stack((uu,uv,uv,vv),axis=1).reshape(-1,2,2)
-                      for i,j,k in ((0,0,2),(0,1,3),(1,1,4)):
-                          e=np.einsum('ij,ijk,ik->i',der[i],H,der[j])+np.sum(V*der[k],axis=1)
-                          z=2*wr[ix]*v0+wrr[ix]*Z if k==2 else (wr[ix]*v1 if k==3 else 0.*Z)
-                          ret.append(w[ix]*e+z)
-                  yield ix,[v[:,None] for v in ret],np.array([sx,sy,1])
-          O.patch=patch
+          T=np.array([0.,5/256,.0199404296875,.31640625,.443359375,1.])
+          levels=(8,14,22,31);group=(0,0,1,2)
+          def rest(d,hist):
+              g=d['G'].copy()
+              for p,c in hist:g+=O.movement(d,p,c[0])[0]
+              return g
+          def measure(data,coeff,hist):
+              results=[]
+              for i,d in enumerate(data):
+                  dd=d.copy();dd['G']=rest(d,hist)
+                  results.append(O.physical(dd,coeff[i+1],[(p,c[i+1]) for p,c in hist]))
+              return results
+          def price(rows):
+              return max(max(0.,r['max_curvature']-3.023) for r in rows),max(r['whole'][0] for r in rows)
+          def patches(data,old,hist,st,v):
+              candidates=[];scores=[]
+              for i,d in enumerate(data):
+                  dd=d.copy();dd['G']=rest(d,hist);f=O.baseline(d,old[i+1],[(p,c[i+1]) for p,c in hist]);p=O.choose(dd,f,st,v)
+                  a=O.domain(d)[0];E,_=M.true_res(dd,f);s=M.spec(E)*1.e9
+                  for row in p:
+                      ix=np.argmin(np.sum((a-row[:2])**2,axis=1));candidates.append(row);scores.append(s[ix])
+              ids=np.argsort(scores)[::-1];keep=[];target=(15,20,25,30)[st]
+              for minsep in (.62,.52,.39,.26,.13,.03):
+                  for ix in ids:
+                      if ix in keep:continue
+                      a=candidates[ix]
+                      if all(np.linalg.norm(a[:2]-candidates[i][:2])>=minsep*min(a[3:]) for i in keep):keep.append(ix)
+                      if len(keep)>=target:break
+                  if len(keep)>=target:break
+              return np.array([candidates[i] for i in keep])
+          def model(data,old,hist,p,free):
+              jac=[];es=[];d0=data[0].copy();g=rest(d0,hist);d0['G']=g;J0,_=O.jac(d0,g,p)
+              for i,d in enumerate(data):
+                  dd=d.copy();dd['G']=g;f=O.baseline(d,old[i+1],[(p,c[i+1]) for p,c in hist]);j,e=O.jac(dd,f,p);jac.append(j);es.append(e)
+              J=[]
+              for component in range(3):
+                  rows=[];z=sp.csr_matrix(J0[component].shape)
+                  for i in range(4):
+                      blocks=[-J0[component]] if free else []
+                      blocks.extend(jac[i][component] if k==group[i] else z for k in range(3))
+                      rows.append(sp.hstack(blocks,format='csr'))
+                  J.append(sp.vstack(rows,format='csr'))
+              d=dict(nx=data[0]['nx'],nq=data[0]['nq'],side=np.concatenate([v['side'] for v in data]))
+              return J,np.concatenate(es),d
+          def getold():
+              files=[];a=[]
+              for i,t in enumerate(T[1:5]):
+                  p=Path('fit/material-disk-%02d.npz'%i);q=json.loads(p.with_suffix('.json').read_text());assert q['t']==t and hashlib.sha256(p.read_bytes()).hexdigest()==q['coef_sha'];files.append(q['coef_sha'])
+                  with np.load(p,allow_pickle=False) as z:a.append([(n,0,z['coef%d'%j].copy()) for j,n in enumerate(levels)])
+              a=[[(n,m,0.*c) for n,m,c in a[0]]]+a+[a[-1]];return a,files
+          def mix(t,coef,hist):
+              j=max(0,min(np.searchsorted(T,t,side='right')-1,len(T)-2));x=M.flat((t-T[j])/(T[j+1]-T[j]))[0]
+              old=[(n,m,(1.-x)*a+x*b) for (n,m,a),(_,_,b) in zip(coef[j],coef[j+1])]
+              ids=(0,1,2,3,4,4);h=[(p,(1.-x)*c[ids[j]]+x*c[ids[j+1]]) for p,c in hist];return old,h
           def run(part):
-              src=(0,1,2,3)[part];t=(5/256,.0199404296875,.31640625,.443359375)[part]
-              pin=M.plan;source_shapes={n:pin(n,0) for n in (8,14,22,31)};M.plan=lambda n,m:source_shapes[n] if m==0 and n in source_shapes else pin(n,m)
-              M.WIDTH=.36;p=Path('fit/material-disk-%02d.npz'%src)
-              with np.load(p,allow_pickle=False) as z:old=[(n,0,z['coef%d'%j].copy()) for j,n in enumerate((8,14,22,31))]
-              rec=json.loads(Path('fit/material-disk-%02d.json'%src).read_text());assert rec['t']==t and hashlib.sha256(p.read_bytes()).hexdigest()==rec['coef_sha']
-              h=[];out=[];bank={};check=M.space(.673,t,(60,145,121));start=O.physical(check,old,h)
-              for st in range(4):
-                  train=M.space((.317,.43,.56,.71)[st],t,(42+5*st,91+8*st,75+9*st));F=O.baseline(train,old,h)
-                  data=M.space(.193+st*.103,t,(63,173,159));FF=O.baseline(data,old,h)
-                  ps=enrich(Fields(data,FF),O.choose(train,F,st,st%2),st);J,e=O.jac(train,F,ps)
-                  coef,rates=O.exchange(J,e,train,st);opts=[]
-                  native=np.stack([p['world'] for p in ps])[:,None,:]
-                  for test in (0.,.16,.42,.72,1.):
-                      hh=h+[(ps,test*coef)];z=O.physical(check,old,hh);opts.append(((max(z['max_curvature']-3.023,0.),z['whole'][0]),test,z))
-                  _,a,z=min(opts,key=lambda x:x[0]);h.append((ps,a*coef))
-                  out.append(dict(stage=st,scale=a,validation=z,exchange=rates,unweighted_native_single=O.physical(check,old,h[:-1]+[(ps,native/3)]),
-                                  orientation_margin=min(p['native_min'] for p in ps)))
-                  bank['data%d'%st]=np.stack([p['Z'] for p in ps]);bank['centers%d'%st]=np.stack([p['center'] for p in ps]);bank['map%d'%st]=np.stack([p['R'] for p in ps]);bank['coef%d'%st]=a*coef
-                  print('INTEGRATED_OVERLAP_STAGE',part,st,a,z['cap'],z['overlap'],z['whole'],flush=True)
+              free_initial=bool(part%2);style=part//2
+              pin=M.plan;source_shapes={n:pin(n,0) for n in levels};M.plan=lambda n,m:source_shapes[n] if m==0 and n in source_shapes else pin(n,m);M.WIDTH=.36
+              olds,files=getold();hist=[];bank={};logs=[];check=[M.space(.691,t,(48,101,93)) for t in T[1:5]]
+              original=measure(check,olds,hist);print('SHARED_CAP_BASE',part,[z['whole'][0] for z in original],flush=True)
+              for stage in range(4):
+                  free=(stage==0 and free_initial);grid=(33+6*stage,64+10*stage,59+9*stage)
+                  data=[M.space((.321,.437,.563,.704)[stage],t,grid) for t in T[1:5]];p=patches(data,olds,hist,stage,style)
+                  J,e,d=model(data,olds,hist,p,free);v,dual=O.exchange(J,e,d,stage);step=v.reshape(3+int(free),len(p),len(O.mon),3)
+                  anchor=[step[0] if free else np.zeros_like(step[0])]+[step[group[i]+int(free)] for i in range(4)]
+                  amp=np.stack(anchor);opts=[]
+                  for f in (0.,.15,.40,.70,1.):
+                      rows=measure(check,olds,hist+[(p,f*amp)]);opts.append((price(rows),f,rows))
+                  _,f,rows=min(opts,key=lambda r:r[0]);hist.append((p,f*amp));bank['p%d'%stage]=p;bank['c%d'%stage]=f*amp
+                  logs.append(dict(stage=stage,scale=f,initial_is_free=free,exchange=dual,validation=rows))
+                  print('SHARED_CAP_STAGE',part,stage,free,f,[v['whole'][0] for v in rows],[v['max_curvature'] for v in rows],flush=True)
               held=[]
-              for sh,n in ((.263,167),(.819,217)):
-                  D=M.space(sh,t,(n//2,n,n+17));z=O.physical(D,old,h);held.append(z);print('INTEGRATED_TRUE_HELD',part,t,sh,z,flush=True)
-              bank['s']=ps[0]['s'];bank['y']=ps[0]['y'];p=Path('integrated-overlap-%d.npz'%part);np.savez_compressed(p,**bank)
-              f=Path('integrated-overlap-%d.json'%part);f.write_text(json.dumps(dict(start=start,source=rec['coef_sha'],time=t,rows=out,held=held,sha=hashlib.sha256(p.read_bytes()).hexdigest()),allow_nan=False))
-              print('TRUE_DIRECTIONAL_OVERLAP_END',part,t,hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
+              for sh,n in ((.263,146),(.821,179)):
+                  data=[M.space(sh,t,(n//2,n,n+17)) for t in T[1:5]]
+                  rows=measure(data,olds,hist);held.append(rows);print('SHARED_CAP_HELD',part,sh,[(v['whole'],v['cross_gram_ppb']) for v in rows],flush=True)
+              scan=[];clocks=np.unique(np.r_[T,np.arange(33)/32,.0166015625,.015225383132953851])
+              for t in clocks:
+                  d=M.space(.613,float(t),(31,75,81));base,hs=mix(t,olds,hist);dd=d.copy();dd['G']=rest(d,hist);v=O.physical(dd,base,hs)
+                  initial=M.spec(M.true_res(d,dd['G'])[0]).max()*1.e9
+                  scan.append([float(t),v['whole'][0],v['cap'][0],v['shoulder'][0],v['max_curvature'],float(initial)])
+              # Numerical coefficient bytes fully identify the fixed initial reference for every later stage.
+              dg=hashlib.sha256()
+              dg.update(b"R2151-original-initial-sphere")
+              for p,c in hist:
+                  if np.any(c[0]):dg.update(p.tobytes());dg.update(c[0].tobytes())
+              v=Path('shared-physical-cap-%d.npz'%part);np.savez_compressed(v,**bank)
+              p=Path('shared-physical-cap-%d.json'%part);p.write_text(json.dumps(dict(time=T.tolist(),source=files,initial_free=free_initial,baseline=original,rows=logs,held=held,scan=scan,initial_sha=dg.hexdigest(),coefficient_sha=hashlib.sha256(v.read_bytes()).hexdigest()),allow_nan=False))
+              print('SHARED_CAP_END',part,free_initial,max(q[1] for q in scan),dg.hexdigest(),hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':run(int(sys.argv[1]))
-          INTEGRATE
+          SHAREDCAP
           export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 PYTHONFAULTHANDLER=1
-          python -u integrate.py ${{ matrix.part }}
+          python -u shared_cap.py ${{ matrix.part }}
       - uses: actions/upload-artifact@v4
         with:
-          name: transported-physical-overlap-${{ matrix.part }}
-          path: ${{ runner.temp }}/data/integrated-overlap-*
+          name: shared-four-real-caps-${{ matrix.part }}
+          path: ${{ runner.temp }}/data/shared-physical-cap-*
