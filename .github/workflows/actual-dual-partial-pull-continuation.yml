@@ -20,7 +20,7 @@ jobs:
           from pathlib import Path
           TOPIC='topics/visible-flex-new-mechanism'
           EXPECTED={'README.md':'aaab1fabd751117ca136844e2163e6442ee15917',TOPIC+'/README.md':'aeb3e498c9d8ae4bd7da8367ee214a3831c67de8'}
-          PRIVATE='fb6b23f5118d251b695dcb26c98323628f49dec9'
+          PRIVATE='1ff514f564e9404e2642aa3d86ced60c2c9d9462'
           def utc():return datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')
           base=Path(os.environ['RUNNER_TEMP'])/('visible-publish-'+os.environ['GITHUB_RUN_ID']);base.mkdir()
           stage=os.environ['STAGED_BRANCH']
@@ -53,6 +53,7 @@ jobs:
            p=run(folder,'pull','--rebase','--no-autostash','origin','main',check=False)
            if {s:git(folder,'rev-parse','FETCH_HEAD:'+s) for s in pins}!=pins:
             raise ValueError('README changed; inspect its diff')
+           for s in pins:git(folder,'show','FETCH_HEAD:'+s)
            return p.returncode
           def cycle(work):
            public=work/'public';private=work/'private';handoff=TOPIC+'/HANDOFF.md'
