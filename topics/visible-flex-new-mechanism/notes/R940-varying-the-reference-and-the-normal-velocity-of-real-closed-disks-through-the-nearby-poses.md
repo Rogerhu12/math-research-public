@@ -224,3 +224,25 @@ Use [script](https://github.com/Rogerhu12/math-research-public/blob/f944f7424b4d
 |0.1875|0.00000747120|0.00000309583|0.00000124549|5.55008e-7|2.77375e-7|0.981425|
 
 At width $3/16$ the worst metric sample at order thirteen is at the original inner position on the right edge at $\phi=.07772169$. The divided vertical speed exceeds .9609, the unscaled cylinder margin .19504 and the focal ratio peaks on the waist. The ratio between successive truncations need not stay below one at higher orders or larger widths. This verifies the observed improvement through the missing intermediate waists on a fixed positive strip. The new cap data and the return have yet to be solved.
+
+## Adding fifteen knots without changing either boundary basis
+
+**Numerical evidence.** [script](https://github.com/Rogerhu12/math-research-public/blob/1ec5c225704fa8c75d0f98e2905786e4f7b2ce20/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/1ec5c225704fa8c75d0f98e2905786e4f7b2ce20/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48913230701. Transfer the degree-eighteen Cartesian family to 44 body rows and angular index 26. Keep the old endpoint B-splines for the second derivative terms at both ends so the change of the new first and last interior knots does not itself alter these terms. Insert the new knots into the body exactly, pad harmonics by zero, and keep reading the old central metric directly. The rows grow from 2273 to 4235 coefficients. Independent transfer discrepancies for the six spatial jets in order are bounded by $6.67\cdot10^{-16},4.33\cdot10^{-15},1.34\cdot10^{-15},2.39\cdot10^{-13},5.69\cdot10^{-14},1.14\cdot10^{-13}$.
+
+Input annulus/half-0.npz SHA-256 cfaec9eb745fab83e8235c5968d469f4013e6a941ac4bf03dbea0b625c0bc89c from archive 16587564723 SHA-256 c4c2c45b0ce1954768a1cfad3ce4f6ac37fec9dbef9da679c8b2bd8142b0ee81. archive 16594768904 SHA-256 ff9a33fa854551057c64367a76e8fd4e04d58b9aff56b3d4deb5e54a0cfa06e8. half-0.npz SHA-256 e122563819afa409bb2628ea0c98611081238742f6e21153f380af9f40afa564. 
+
+The following are finite samples. Here a block is the work between two penalty changes. The radius column is at the initial time only.
+
+|block|steps|peak|focal ratio|cylindrical margin|initial radius|
+|---:|---:|---:|---:|---:|---:|
+|1|405|0.00261116822|0.972384064|0.120728822|1.49378963|
+|2|491|0.00209899088|0.973331461|0.120201016|1.49358688|
+|3|424|0.00192265849|0.973364068|0.119455602|1.49354118|
+
+|saved stage|independent clocks|relative tensor peak|$(t,v,\phi)$|focal ratio|initial radius|end half-chord difference|penultimate difference|
+|---:|---:|---:|---|---:|---:|---:|---:|
+|0|289|0.00193262755|0.00000000, 0.229306069, 0.177395265|1.04322962|1.49353507|0.898076270|0.884534205|
+
+On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.00123605600, 0.0843110384, 0.420138889)$. The minimum divided vertical speed is 0.0540218159, the minimum divided area is 0.473079287 and the minimum sampled cylinder margin is 0.117689537. 
+The maximum over the local best relative directional differences is 6.76394e-8. The last finite free-comparison window is 0.00176490066 to 0.00176492066, with active pair sampled at 0.8680556 and 1.000000. 
+On the second grid of 96114 sites with time subdivision parameter 558 the degree-eighteen check found peak .001933861 and focal ratio 1.04120 at $(t,v,\phi)=(.58127414,.001356432,1.490970355)$. This is an actual interior first-span problem for the candidate. The two grids both expose it even though the optimizer saw a focal margin. Rescue requires the narrow angular and radial contact together.
