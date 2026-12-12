@@ -21,3 +21,5 @@
 - [R2950](results/R2950-continuous-first-five-twelfths.md) B 的真实初段 [0,5/12] 已全时 reach>.3307；十二钟改初面的末两路在这一段只余 81/256 的开支撑。
 
 - [R2954](results/R2954-free-normals-by-dual-inequalities.md) 原 R2151 不必冻结新法向。全时存在性的一个充分条件仅需核范数积分；反例在归一化后曲率乘数总量 <4×10⁻⁶，且与原极标架配对的亏损 <8.68×10⁻⁹。
+
+- [R2958](results/R2958-joint-initial-strict-at-31-over-48.md) 以同一 w,M 联立初面为准，31/48 整球从 >1/35 ppb 降至 (1/110,.01) ppb。可接上保持幅度的全时嵌入，其他钟、整时误差及厚度仍待。
