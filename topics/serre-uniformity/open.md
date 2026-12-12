@@ -1,64 +1,8 @@
 # 尚未完成的 Serre 一致性问题
 
-[**R2119-component-pairings-force-common-support-at-every-inertia-label**](results/R2119-component-pairings-force-common-support-at-every-inertia-label.md) 已证明。两组原有理除子的超奇异列施加次数理想一次和三次后，模 s 加权配对秩 r 迫使每个允许 s 幂惯性阶的每个标号上都有至少 r 个共同的特征零系统。由 Grothendieck 配对与正交商消挠，包含全部二部及 s=3。
+[**R2119-the-gaussian-period-meets-every-nongaussian-residual-block-of-a-rational-source**](results/R2119-the-gaussian-period-meets-every-nongaussian-residual-block-of-a-rational-source.md) 已证明。p≡3 mod4 且约化非 1728 时，原有理点的每个奇类群可见模二二面体标号均与固定高斯 CM 点共享至少 2^{v₂(p+1)−2} 个几何单零系统。用高斯单位配对后再专化，在两个有理阶上同时产生所需列。p≡7 mod8 时几乎所有相关角色还可加倍。
 
-共同支撑现可由具体加权 Brandt 配对检测；任意两列的配对秩仍可能为零。须对实际有理点和选定 CM 迹给出下界。 在高斯与 8000 分量上用精确导子列计算该配对，并研究在其它分量上选取同一个 CM 域。
-
-[**R2119-the-full-principal-row-of-an-old-steinberg-times-a-cuspidal-type**](results/R2119-the-full-principal-row-of-an-old-steinberg-times-a-cuspidal-type.md) 已证明。原八面体权一乘积在 p 处由旧 Steinberg 与深度零尖点型投到主系时，所有非零频率且和非零的系数都是平移范数圆和。若角色阶大于 p−1，则有同一 p 上素位使它们全为单位，模 p 化为一个纯幂。包括所有本原中心角色的延拓。
-
-p 处第一行不会在任何本原中心角色上单独消失，但共同坏素处的投影及实际标记的非零仍须同时保证。 应用于实际三标记与 p 标记的乘积，研究小水平投影能否保留同一非零行。
-
-[**R2119-exact-pure-power-hecke-modules-on-all-supersingular-lifts**](results/R2119-exact-pure-power-hecke-modules-on-all-supersingular-lifts.md) 已证明。模 p² 提升的纯单坐标次数 ≤d 函数恰为特殊纤维函数直和权 d(p−1) 的尖点空间，1≤d<p，作用为 lT_l。用扩充 Serre 导子的 d 阶算子实现，两个部分同谱不交，每个新系统在纯方向只出现在唯一的本征线上。
-
-已将全部纯方向化为一级模形式；还需消去混合本征方向并分析实际 CM 迹的非消失。 将 Hu–Wang 的混合首项消去与纯幂本征线唯一性结合，确定更高角向权的实际次数。
-
-[**R2119-regular-angular-tests-and-the-derivative-cost-of-two-centre-height-collisions**](results/R2119-regular-angular-tests-and-the-derivative-cost-of-two-centre-height-collisions.md) 已证明。p≡1 mod4 时全部有理超奇异点的实际坏靶仿射秩缺 k，迫使每个本原惯性标号至少 k/2 个导数消失，所有正规奇标号合计至少 (p−1)k/8 个。全谱仅本原标号加主系补迹即仿射独立。
-
-两种半稳定图都已把高度秩缺转为逐惯性标号上的高阶零点下界；未证明这些缺失量足够小。两中心情形另有独立二面体环面限制。 检验角标号的等式能否借其他合同素数转移到任一给定的单零系统。
-
-[**R2119-drinfeld-angular-traces-and-the-derivative-cost-of-compact-height-collisions**](results/R2119-drinfeld-angular-traces-and-the-derivative-cost-of-compact-height-collisions.md) 已证明。p≡3 mod4 时 Drinfeld 部分迹等于按除环剩余角加权的自同源和。非特殊有理分量相对高斯靶的秩缺 k，强迫每个本原惯性标号至少 k/2 个导数消失，共至少 (p+1)k/8 个。任意碰撞使每个本原标号和至少半数奇标号有三阶以上中心零。
-
-实际坏靶未分离将迫使在整批惯性标号上有高阶中心零；尚无能排除这种同时消失的上界。全谱的分离并不保证 Heegner 商分离。 核对有图环路时的 Drinfeld 对角，再将每个惯性标号的遗漏量同环面同余联立。
-
-[**R2119-one-cm-trace-with-large-common-support-for-every-rational-source**](results/R2119-one-cm-trace-with-large-common-support-for-every-rational-source.md) 已证明。每个充分大 p 可先固定一个奇类数惰性域，使其 CM 迹与任意原有理点共同支撑至少 h(−4p)/6 个环面单零系统（p≡1 mod4）；p≡3 mod4 除约化 1728 外共同支撑至少 (4/27)h(−4p)·2^{v₂(p+1)−2} 个二幂型单零系统。两者在每个共同因子上张同一系数域直线。
-
-已对几乎所有有理分量实现同一 CM 迹的大量共同秩一因子，仍需从共同支撑推出点的刚性，并处理高斯分量。 研究共同因子的整格指数和 p 处的相对位置，寻找实际非 CM 点不能满足的同余。
-
-[**R2119-three-simultaneous-toric-multiplicities-for-a-height-collision**](results/R2119-three-simultaneous-toric-multiplicities-for-a-height-collision.md) 已证明。p≡1 mod4 时若两个坏靶相同，每个能区分其奇类群坐标逆序对的剩余二面体系上至少有 5n 个环面系统。F 正号内坐标相等与相反的单零各至少 n 个，导数为零也至少 n 个，n 是 h(−4p) 的二部。另给出全部碰撞的幂零阶版本。
-
-高度碰撞若改变奇类群投影的逆序对，则至少 h(−4p)/6 个 F 正号环面系统中心导数消失。尚缺足够强的反向重数界。 研究二面体同余代数中三种互不相交的配对支撑是否能由同一惯性条件控制。
-
-[**R2119-hu-wang-rigidity-for-the-first-lift-systems-on-the-entire-lift-set**](results/R2119-hu-wang-rigidity-for-the-first-lift-systems-on-the-entire-lift-set.md) 已证明。无须仿射假设，权 p−1 扭转系统在全部模 p² 超奇异提升函数中的共同本征空间恰是显式的两个一阶方向，Frobenius 固定仅一条。用标架提升的四元数解释和 Hu–Wang 的分次定理排除混合首项。
-
-实际角边的任一首提升特征系必须满足惰性迹全消失和奇周期障碍，已去掉仿射假设。其他权及首提升迹是否总非零仍待证。 研究其余权的分次首项，并检验首提升的周期障碍能否由模 p 局部性质排除。
-
-[**R2119-simultaneous-rational-drinfeld-projections-and-a-strict-gaussian-height-test**](results/R2119-simultaneous-rational-drinfeld-projections-and-a-strict-gaussian-height-test.md) 已证明。p≡3 mod4 时，CM 迹支撑在二幂惯性部分的 Tate 格同时满射到各有理非 1728 的 Drinfeld 尾格。充分大 p 有一个实际 Heegner 高度方向在全部这些顶点严格小于 1728 的值，故高斯靶为暴露点。
-
-已对所有 p≡3 mod4 分离高斯坏靶，尚需用实际辅助高度判定非 CM 点能否与其同靶，且未分开其余各对。 研究 CM 迹支撑的正交补及角向角色，在实际有限靶上增加相互独立的约束。
-
-[**R2119-all-rational-supersingular-differences-in-the-simple-zero-toric-lattice**](results/R2119-all-rational-supersingular-differences-in-the-simple-zero-toric-lattice.md) 已证明。p≡1 mod4 时 Heegner 商的 Frobenius 固定环路整格模二满射到全部有理超奇异点的增广核。删任一有理坐标后其余坐标在 Z₂ 上任意指定，故该符号的环面单零系统至少 h(−4p)/2−1 个。
-
-p≡1 mod4 已在整格上恢复全部有理坐标差，坏高度读到的是逐系统的平方，须处理不同系统各取不同符号的可能。 用固定环路格的判别群限制谱上逐点变号，并检查 p≡3 mod4 的尾分量。
-
-[**R2119-the-integral-hecke-action-on-the-two-centre-graph-by-moving-target-divisors**](results/R2119-the-integral-hecke-action-on-the-two-centre-graph-by-moving-target-divisors.md) 已证明。对所有 p≡1 mod4，在两中心半稳定图上用 Weil 配对和普通 étale 商定向，沿超奇异路径移动整条 Hecke 除子，得到图循环格上的整数等式 T_l=(l/p)B_l，确定全部符号和单条路径坐标。
-
-环面谱坏项现可精确用 Brandt 矩阵计算。要分离有理分量仍需限制在真实 Heegner 谱，或证明足够多其他特征系有非零导数。 结合图作用和真实扭转后的简单零点，检验能否读出有理超奇异点的奇类群分量，及完整图上的高度等价类。
-
-[**R2119-rank-zero-for-joint-dihedral-markings-by-real-quadratic-base-change**](results/R2119-rank-zero-for-joint-dihedral-markings-by-real-quadratic-base-change.md) 已证明。对两个不同虚二次域的实际二面体标记，用实二次基变换及 Nekovář 定理证明四维张量的中心非零推出相应 Mordell–Weil 重数为零，允许共同分歧和非平凡中心。两个权一 theta 形式的乘积给充分检验。
-
-四维项可无条件从中心非零降到秩零；尚需证明权一乘积在与原几何兼容的低层类型有非零投影。共同符号域的负号不能这样绕过。 分析固定四阶标记与原 Cartan 标记在同时分歧处的局部张量投影，尝试构造低层乘积。
-
-[**R2119-no-degree-system-and-an-exact-factor-count-for-full-normalizer-cohomology**](results/R2119-no-degree-system-and-an-exact-factor-count-for-full-normalizer-cohomology.md) 已证明。非分裂正规化子曲线的普通一阶上同调也没有次数特征系，因而与超奇异点模完全不交。计算模 p 置换系数的全部简单因子，首提升方向的谱只在一次出现的 A₁ 中贡献。
-
-首提升方向的谱来源已唯一确定，但更高次形变能否进入同一上同调、以及真实点的非平凡消失条件仍需解决。 结合第一提升谱的唯一来源和 CM 迹的有限核，判断非仿射形变中能否单独提取新的 Hecke 障碍。
-
-[**R2119-dyadic-class-separation-and-affine-rank-of-the-actual-bad-height-targets**](results/R2119-dyadic-class-separation-and-affine-rank-of-the-actual-bad-height-targets.md) 已证明。p≡1 mod8 时，将实际坏纤维的超奇异差识别为图 Jacobian 半周期，恢复模二图 Hecke 作用。实际二次 Chabauty 靶区分二类群平方比的逆序对，给 n/4 个仿射独立靶。p≡9 mod16 且 n≥8 时增强为 n/2 个仿射独立靶，其中 n 是 h(−4p) 的二部。
-
-坏纤维谱靶已能分辨二进类群信息；仍须将辅助处的真实解析缺陷与这些独立靶逐一比较。该秩可能随二类群而小。 检验完整整数图 Hecke 作用，并考察紧型约化时用 CM 迹的二挠特化读取各尾部分量。
-
-[**R2119-independent-initial-rows-of-the-first-brackets-by-short-words-and-residues**](results/R2119-independent-initial-rows-of-the-first-brackets-by-short-words-and-residues.md) 已证明。互补一阶 Rankin–Cohen 括号的前 c√(p/log p) 个正 Fourier 系数行模 p 线性独立。用扩张图将有限域两条有理差分升级成有理微分的群上恒等式，再由留数跳点的间距导出矛盾。
-
-周期判据中的 Bernoulli 向量有初段独立的 Hecke 平移，尚无全长循环性。原角边的高阶变形也未消去。 考察是否能用原始周期系的特征条件控制长支撑关系，继续研究对有理点有效的二进局部高度方程。
+原先按 p 选择的 CM 域已在 p≡3 mod4 的非高斯分量上固定为 Q(i)。同分量的模二配对为零，还需奇素数的逐阶检验。 利用分量配对在高斯精确导子列上取奇素数秩，补齐高斯约化的共同支撑。
 
 ## 1. 对全部实际曲线给出全局排除
 
@@ -205,3 +149,5 @@ B2 已有[判别式下界](results/R2119-a-uniform-four-cycle-prime-and-discrimi
 [此前逐条记录和开放项索引](open-before-a-nearly-linear-bound-for-the-cardano-direction-ramified-at--20261212.md)。
 
 [此前逐条记录和开放项索引](open-before-independent-initial-rows-of-the-first-brackets-by-short-word-20261212.md)。
+
+[此前逐条记录和开放项索引](open-before-the-gaussian-period-meets-every-nongaussian-residual-block-o-20261212.md)。
