@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：06e1d8a748a4674fba01771af51a5f2b1558f63c
+最近读过的提交：f038e09f32ace4fa92f7185fa1b8680ce3ae6f8b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2231：Full ordinary measures with the original Euler trace at the critical split density
-
-构造非 theta 的整数射流，在相对密度一的普通处由完整有界整加性测度给出，满足原 $C$ 的精确连通迹，各六整除温和分支 $\mu=0$，平凡分支恰二重零。保留 19 的实际单位测度、两型曲率及全体射线指标。扰动满足 $\log M_G(R)=o(R^2)$。[完整证明](results/R2231-full-ordinary-measures-with-the-original-euler-trace-at-the-critical-split-density.md)。
-
 ### R2232：One fixed point removes the old line from the ordinary class-group quotient at every split study prime
 
 固定 $P=(-6,3)$，于每个大分裂处构造范数相容的真理想，其在 $X/ZX$ 中的像与选择无关。各层商 $Q_m=B_m/\langle w_m(P)\rangle$ 的阶介于 $|\Sha[p^m]|$ 与其 $p^{s_p+h_p}$ 倍，旧点指标及非零反圆分高度均为单位时对偶自然同构。[完整证明](results/R2232-one-fixed-point-removes-the-old-line-from-the-ordinary-class-group-quotient-at-every-split-study-prime.md)。
@@ -45,3 +41,7 @@
 ### R2234：The sharp factorial scale of a full Amice set by the addition kernel
 
 由 $D(z+w)$ 的双向整坐标变换和惯性曲率，任何非零扰动的导数大小必在无穷多阶达到所保留普通素数的阶乘部分乘固定指数。绝对密度 $\Delta$ 给锐阶 $1/(1-\Delta)$，加权遗漏和有限时排除二阶最小型。放宽惯性至原曲率时，上界与下界仅差指数因子且可保留全部普通处原迹及二重零。[完整证明](results/R2234-the-sharp-factorial-scale-of-a-full-amice-set-by-the-addition-kernel.md)。
+
+### R2235：Additive-shift independence of the actual theta ratios and many distinct unit tame centers
+
+任意多个不同固定六倍平移的原 theta 比与权在两型素数权进度代数独立。两型密度一的 $p$ 各有 $\gg\sqrt p/\log p$ 个真实两分支皆单位且中心比模 $p$ 互异的非平温和角。内区中心不存在任意固定次数和固定多移位的代数递推。[完整证明](results/R2235-additive-shift-independence-of-the-actual-theta-ratios-and-many-distinct-unit-tame-centers.md)。

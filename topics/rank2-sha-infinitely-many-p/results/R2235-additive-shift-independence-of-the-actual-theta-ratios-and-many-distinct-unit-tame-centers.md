@@ -1,0 +1,92 @@
+# R2235 — Additive-shift independence of the actual theta ratios and many distinct unit tame centers
+
+**状态：已证明（本文明确陈述的中间结论）；主目标尚未完成。**
+
+完整原稿见 [来源笔记](../notes/2026-12-12-additive-shift-independence-of-the-actual-theta-ratios-and-many-distinct-unit-tame-centers.md)。以下保留全部证明正文。
+
+# Additive-shift independence of the actual theta ratios and many distinct unit tame centers
+
+Let $C=s_{225}$ and $V=a_{5625}/a_{5625}(0)$ be the actual degree-$90$ sections on $E_1$. In the common reduced frame set $c_j=C^{(j)}(0)$, $v_j=V^{(j)}(0)$ and $q_j=c_j/v_j$ where defined. The full derivatives are rational and one fixed integer clears their denominators at every weight. This is the fixed Hurwitz denominator argument of [the rational moment lattice](../notes/2026-12-10-one-rational-ordinary-lattice-with-an-exact-global-logarithmic-denominator.md), applied to both rational sections using [descent of $V$](../notes/2026-12-12-the-irreducible-projective-jet-locus-its-affine-cone-and-algebraic-independence-at-polynomial-weights.md). Each $c_j$ is nonzero for $j>0$ divisible by six.
+
+**Theorem.** Fix distinct $h_1,\ldots,h_d\in6\mathbf Z$, of either sign. On every admissible fixed prime progression of $n=p-\varepsilon$, ordinary for $\varepsilon=1$ and inert for $\varepsilon=-1$, the points
+$$
+               (n,q_{n+h_1},\ldots,q_{n+h_d})                         \tag{1}
+$$
+are Zariski dense in $\mathbf A^{d+1}$. Indices with a missing denominator or a nonpositive weight are discarded. Every nonzero polynomial is nonzero at these points for a set of positive lower relative prime density. The independence also holds on every arithmetic progression of positive six-divisible integers. In particular the original one-step test $q_{p-\varepsilon}/p$ is jointly algebraically independent, as an arithmetic sequence over $\overline{\mathbf Q}(p)$, of arbitrarily many complementary positive-weight readings $q_{p-\varepsilon-h_j}$ with distinct fixed $h_j>0$.
+
+At each sufficiently large study prime, distinct integral weight translates, in the same tame branch, of the actual trivial-tame analytic ratio are algebraically independent over $\mathbf C_p(X,\log X)$ in the multiplicative parameter $X$. Finally, for a set of relative prime density one of each type, there are $\gg\sqrt p/\log p$ genuine nontrivial tame branches of the target and reference which are units on their entire open disks and whose central ratios have pairwise distinct nonzero residues. We give the quantitative statement below.
+
+## The auxiliary Euler factors separate additive shifts
+
+Write $K=\mathbf Q(\sqrt{-3})$. The [ordinary Euler separation](../notes/2026-12-10-ordinary-euler-separation-algebraic-independence-and-full-support-of-the-physical-inert-ratio.md), equations (2) and (5) and the old ray preceding (5), provides a fixed invertible generator class modulo $180$ on which the unraised sections $C,V$ have respective distinct trace eigenvalues $A,B\in\mu_\infty$. For split prime generators $a$ in that class, put $\ell=a\bar a$, $\lambda=\bar a/a$, marking the completion over $\bar a$. In particular $v_\ell(\lambda)=1$. On positive indices $m$ in each fixed class modulo $\ell-1$,
+$$
+       q_m=\frac{Z_C(m)}{Z_V(m)}
+               \frac{1-B\lambda^m/a}{1-A\lambda^m/a}.              \tag{2}
+$$
+Here both unit moments $Z$ are continuous functions of the full $\ell$-adic exponent on their indicated tame class. The common ordinary period cancels. The quotient is used only at nonzero denominators, and we can always clear them before taking any limits.
+
+We may first refine the prescribed progression so every $v_{n+h_j}$ is nonzero on its tail. Write it as $n\equiv b\bmod M$, with $6\mid M,b$ and $(b+\varepsilon,M)=1$ in the prime case. Choose separate sufficiently large split primes $l_j$ with $(l_j-1,M)=(l_j-1,l_i-1)=6$ for $i<j$ and $(l_j-1,h_j-\varepsilon)=1$. Use $l_j\equiv7\bmod36$ and residue $2$ at the other primes $>3$ dividing the specified moduli. The last gcd is possible since $h_j-\varepsilon$ is prime to six. Impose $n\equiv-h_j\bmod(l_j-1)$ for each $j$. The refined prime class is still reduced after adding $\varepsilon$. At $l_j$ the positive full moment of $V$ at $n+h_j$ is a unit by its unit mass on the units and the ordinary Euler formula in [the preceding interpolation](../notes/2026-12-12-full-ordinary-measures-with-the-original-euler-trace-at-the-critical-split-density.md). We denote the new fixed modulus again by $M$.
+
+Consider a polynomial relation in (1) holding throughout this refined set. More generally allow finitely many prescribed extra coordinates $b_i^n$, $b_i\in K^\times$. These will be needed for the analytic conclusion. Take one sample $n$ and for each $a$ put $v_*=\lambda^n/a$, $m(v)=(1-Bv)/(1-Av)$. Freeing $v_*$ in (2) simultaneously at all shifted weights gives the rational identity
+$$
+ P\left(n,(b_i^n)_i,
+       \left(q_{n+h_j}
+          \frac{m(\lambda^{h_j}v)}{m(\lambda^{h_j}v_*)}\right)_j\right)
+                        =0\quad\hbox{in }\overline{\mathbf Q}(v).     \tag{3}
+$$
+When $n+\varepsilon=p_*$ is prime, take $\ell\ne p_*$ and require $\ell\not\equiv1\bmod p_*$. This can be done in an entire further invertible generator class, for example $a\equiv2\bmod p_*$ when $p_*>3$ and prime to the fixed old modulus. Exclude finitely many small samples and auxiliaries including $\ell\mid M$ and the denominators and numerators of the extra bases.
+
+To verify (3), fix $n\bmod M(\ell-1)$ and vary the $\ell$-adic weight $s$ in $n+\ell\mathbf Z_\ell$. Each $b_i^s$ with the fixed residual power is continuous since $b_i$ is a unit in the split completion. Replace (2) for $n+h_j$ by its continuous moment ratio at $s+h_j$ times $m(\lambda^{h_j}v)$, then clear the continuous and rational denominators to obtain a polynomial $\sum f_k(s)v^k$ with continuous coefficients in the ball. Every $s$ there is approached by arbitrarily large permissible integral weights $N$, with $N+\varepsilon$ prime in the prime version: the fixed class of $N+\varepsilon$ is a unit modulo $M(\ell-1)$ and the extra $\ell$-power class is a unit. Dirichlet applies to each required modulus. At these weights $v=\lambda^N/a$ is nonzero and tends to zero. This forces $f_0(s)=0$ throughout the ball. Division by $v$ and repetition forces every coefficient to vanish. Specialization at $s=n$ gives (3). For ordinary integer progressions one uses CRT alone and drops the prime-class exclusions.
+
+Differentiate (3) at $v=v_*$. Writing $P_j=\partial P/\partial U_j$ for the shifted-ratio variables gives, at the fixed global sample,
+$$
+ \sum_j q_{n+h_j}P_j
+  \left(\frac{A\lambda^{h_j}}{1-A\lambda^{h_j}v_*}
+       -\frac{B\lambda^{h_j}}{1-B\lambda^{h_j}v_*}\right)=0.        \tag{4}
+$$
+The pair $(\lambda,v_*)$ is Zariski dense in $\mathbf G_m^2$ as $a$ varies through the permitted prime generators for this fixed $n$. Indeed $(a,\bar a)$ is Zariski dense even with all the fixed ray conditions just imposed. To see this for a polynomial with algebraic coefficients, use arbitrarily large rational primes $l$ splitting completely in the coefficient field enlarged by $K$. Modulo $l$ the two split coordinates of $a$ can be set independently to any nonzero residues by CRT. The prime ideal theorem in ray classes supplies prime generators in each resulting invertible residue class; degree-two prime ideals have density zero in the count by norm. Since $K$ has class number one, membership of the prime ideal in the specified ray class gives a generator congruent to the prescribed one. Conjugation interchanges the two split coordinates of $a$. On reduction at a place above $l$, any polynomial vanishing on all such pairs would vanish on the whole nonzero square in $\mathbf F_l^2$. For $l$ exceeding its partial degrees by more than one all its coefficients vanish modulo that place. Infinitely many $l$ force the polynomial to be zero. Finally $(a,\bar a)\mapsto(\lambda,v_*)$ is birational on the torus, since $a=\lambda^n/v_*$ and $\bar a=\lambda a$.
+
+Thus (4) is a rational function identity in two independent variables. Over $\overline{\mathbf Q}(\lambda)$ the poles in $v$ at $(A\lambda^{h_j})^{-1}$ are distinct for the different $j$, and are distinct from every $(B\lambda^{h_i})^{-1}$. The latter uses $A\ne B$ and the distinct powers of the indeterminate $\lambda$. Taking residues gives $q_{n+h_j}P_j=0$ for every $j$, and these actual ratios are nonzero. The $P_j$ therefore vanish on the same sample set. Repeating this derivative argument shows that every coefficient polynomial in the base variables of the original relation vanishes there: for a maximal multi-index of the remaining monomials, differentiate with its multi-index and then remove that monomial. With base variable $n$ alone a polynomial cannot vanish at infinitely many distinct integers unless zero. This proves the independence, including arbitrary additive shifts with identical derivatives as index polynomials. With extra exponential bases the same proof gives independence from the base coordinates modulo their own relations.
+
+For positive lower density choose a sample $n_*$ where the specified polynomial is nonzero. Choose a large split auxiliary $l$ avoiding its nonzero value and all used nonzero denominators, with $(l-1,n_*+\varepsilon)=1$ and $l\nmid n_*+\varepsilon$. Such primes exist by the same elementary split residue choices. Impose $N\equiv n_*\bmod M l(l-1)$. The common positive Hasse recurrence $h_{m+l-1}(S)\equiv A_l h_m(S)\bmod l$ has $A_l$ a unit for both sections. Thus all the ratios at the shifted weights are unchanged modulo the chosen place over $l$, as is the polynomial in the weight. The prime progression for $N+\varepsilon$ is reduced. Its positive relative density proves the assertion. Replacing $q_{p-\varepsilon}$ by $q_{p-\varepsilon}/p$ is a birational coordinate change over $\overline{\mathbf Q}(p)$.
+
+## Weight translates on one actual study disk
+
+Fix a sufficiently large study prime $p$, put $e=p-\chi_K(p)$ and write $F_p(X-1)$ for its native trivial-tame ratio in a multiplicative weight parameter. Use $u=1+p$ in the split case and $u=(1+p\delta)/(1-p\delta)$, $\delta^2=-3$, in the inert case, choosing the corresponding wild generator. For any distinct integers $k_j$,
+$$
+            F_p(u^{e k_j}X-1)\quad(1\le j\le d)                    \tag{5}
+$$
+are algebraically independent over $\mathbf C_p(X,\log X)$. To check this, sample at $X=u^n$ for large positive $e\mid n$. In the inert case the true samples are $q_{n+e k_j}$ by the norm-one action in the Lie frame. Equivalently the chosen integral generator of the trivial component cancels on dividing the two sections. In the ordinary case each sample is $q_{n+e k_j}$ times
+$$
+   \frac{1-\beta_{C,p}\lambda_p^{n+e k_j}}
+        {1-\beta_{V,p}\lambda_p^{n+e k_j}},
+$$
+by (2) at the study prime; this factor is a nonzero rational function of the extra base coordinate $\lambda_p^n$. All fixed bases $u,\lambda_p$ used here are algebraic and belong to $K$. The positivity of the sampled indices can be enforced for negative shifts by taking a tail.
+
+First take algebraic coefficients, replacing $\log(u^n)$ by $n$ after a constant rescaling. Clear the fixed rational factors in the extra coordinates. Section (4) shows that every coefficient of the distinct shifted-ratio monomials must vanish along the base graph. At a coefficient corresponding to any original monomial in the shifted functions this removes just its own nonzero Euler factors. The original polynomial coefficient in $u^n,n$ must consequently vanish on the tail. The sequences $n^i(u^j)^n$ are independent on this progression, by the ordinary shift acting with distinct eigenvalues $u^{je}$ on the polynomial blocks and lowering their degrees after subtraction of the respective eigenvalue. Thus every coefficient was zero. The algebraic samples for any finite list of the resulting monomials in $u^n,n$ and the actual ratios have full column rank, certified by a finite nonzero minor. This same minor works over $\mathbf C_p$, and rescaling the $n$ variable by $\log u\ne0$ preserves rank. This proves (5) after clearing rational functions in $X,\log X$. This uses nontorsion weight translates on the *same* original disk.
+
+## Quantitative distinctness of genuine unit centers
+
+Use a fixed ordinary witness $l$ at which the rank-zero reference has unit mass and the target's native ratio is nonconstant; every sufficiently large good split $l$ qualifies, by its zero augmentation and its nonzero positive moments. On the zero-tame progression at $l$ write the true ratio of unit moments as $f(n)$. It is an analytic function of $n\in\mathbf Z_l$ by the bounded Mellin formula, with its reference a unit. Choose a small ball $a+l^t\mathbf Z_l$ on which
+$$
+       v_l(f(i)-f(j))=s+v_l(i-j)\qquad(i\ne j) .                    \tag{6}
+$$
+In fact its derivative is nonzero at some point since it is nonconstant in characteristic zero; on a small enough ball the linear term of its power expansion strictly dominates the divided differences of all higher terms. Choose an integral residue $a$ for this ball. On the progression $\mathcal A$ given by $i\equiv a\bmod l^t$ and $i\equiv0\bmod(l-1)$, $q_i=f(i)+O(l^i)$ in the sense of $l$-adic divisibility: the two unramified Euler factors differ from one by elements of $l^i\mathbf Z_l$ and the reference is a unit. For $i,j\in\mathcal A\cap[B/2,B]$, $s+v_l(i-j)\le s+\log_l B<B/2$ for large $B$. All of these $\gg B$ actual rational ratios are therefore pairwise distinct. No large-prime hypothesis about the original central derivative is used in (6).
+
+Fix a common integer $D$ with $Dc_i,Dv_i\in\mathbf Z$. The Gaussian bound of the genuine theta frames and Cauchy's formula imply
+$$
+ \log^+\max(|Dc_i|,|Dv_i|)\le\tfrac12 i\log(i+1)+O(i+1).
+$$
+Over the indicated interval form the nonzero integer product of all $Dc_i,Dv_i$ and all cross determinants $D^2(c_i v_j-c_j v_i)$ for $i<j$. All individual logarithmic sizes are $O(B\log(2B))$. For $X<p\le2X$, count each individual vanishing entry or vanishing determinant at $p$ once, irrespective of its valuation. The sum of these counts over primes in that interval is
+$$
+                          O(B^3\log(2B)/\log X) .                   \tag{7}
+$$
+Take dyadic $X$ and $B=\lfloor\sqrt X/\log X\rfloor$. There are $\asymp X/\log X$ primes of each type in the interval. Their mean count is $O(B/\log X)$ by (7). Outside a relative $O((\log X)^{-1/2})$ of each type, deleting the bad entries and both endpoints of every collision removes $O(B/\sqrt{\log X})=o(B)$ indices. Summing the dyadic exceptions yields relative natural density zero. Consequently the surviving $\gg B$ indices give distinct unit residues $q_i\bmod p$. If one requires **no** deletion of indices on the same fixed progression, $B=\lfloor X^{1/3-\epsilon}\rfloor$ for fixed $0<\epsilon<1/3$ makes the mean count $o(1)$, giving that stronger conclusion at relative density one.
+
+At the native place $p$ all indices here satisfy $0<i<p-1$. In the ordinary case the constant of the $\omega^i$-Mellin component is congruent to the full $i$th moment, namely $\Omega_p^i c_i$ or $\Omega_p^i v_i$, since $x^i$ vanishes on the nonunit ball modulo $p$ and reduces to $\omega(x)^i$ on the units. In the inert case use the actual integral cyclic generator $E_i=w^i e_*$ in [the complementary angular determinants](../notes/2026-12-12-every-nontrivial-tame-moment-of-the-full-inert-derivative-as-one-complementary-central-determinant.md). Its leading coefficient in the Lie frame is a unit, so $h_i(E_i)$ is a unit for $i<p$. Taking the $i$th Lie derivative in $\Pi_i S=d_{i,S}(T-1)E_i$ gives $h_i(S)=d_{i,S}(u^i-1)h_i(E_i)$, up to the common inversion of the generator. The tame projection retains precisely that weight in the Lie frame. Reduction gives $d_{i,S}(0)\equiv h_i(S)/h_i(E_i)\bmod p$. Thus in both types the target and reference series at every surviving $i$ are units. At any principal wild character their ratios have the same indicated distinct reductions in the residue field, since a $p$-power root reduces to one.
+
+There is an arithmetic consequence at primitive wild characters. The ratios of actual primitive Katz values at ordinary finite wild characters in [the angular convolution square](../notes/2026-12-12-the-exact-global-weight-scale-and-the-full-ordinary-angular-convolution-square.md), and the primitive Hecke value ratios at each positive even inert conductor in [the signed quotient](../notes/2026-12-12-the-same-global-scalar-in-the-inert-rubin-quotient-and-every-primitive-wild-tame-angle.md), have $\gg\sqrt p/\log p$ distinct nonzero reductions after the common marked normalization in those formulas. Indeed the same fixed unit scalar multiplies the squares of the physical ratios, and squaring identifies at most two nonzero residues. The two curves have the same conductor generator, so the ordinary group translation cancels. In the common degree-$360$ marking for the inert square the change from degree $90$ is the same dilation $z\mapsto2z$ in both slots and fixed nonzero scalar factors. These common-coordinate changes preserve distinctness outside fixed primes.
+
+For every fixed degree bound $D_0$ and every fixed list of distinct six-divisible shifts, at **every** sufficiently large prime of either type the graph of the defined, unit, interior tame-center ratios satisfies no nonzero polynomial relation of total degree $\le D_0$ over $\overline{\mathbf F}_p$ in the integer label and the listed shifted ratios. Indeed use (1) on a progression of ordinary integer indices to choose one finite full-rank minor of the monomial evaluation matrix in these variables. At all sufficiently large $p$ its denominators, all chosen $c_{n+h_j},v_{n+h_j}$ and its determinant are units, and all sample labels lie strictly between $0$ and $p-1$. The reductions just proved identify the matrix with actual interior tame centers. Hence the result even allows coefficients chosen separately at each $p$.
+
+These statements distinguish the many genuine unshifted and complementary positive-weight readings as arithmetic sequences and prove nonvanishing on growing sets of nontrivial tames. The last finite-minor test uses interior tame labels. Neither an auxiliary-prime residue of (1) nor a nontrivial native tame residue computes the characteristic-zero slope at the native trivial character. Infinitely many simple zeros there are still required for the usual primary groups of the fixed curve.
