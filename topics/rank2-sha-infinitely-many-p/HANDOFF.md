@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3306a3eb77cb4df1349abddf6003a2b7b837296c
+最近读过的提交：4cbd9c4048713f99595173e88abc3cf3f48f9b3f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2358–89 对密度一研究素数证明实际联合环类元最低次数恰为
 
 ## 新增数学结论
 
-### R2379：Arbitrarily deep integral vanishing on an infinite angular subspace alongside a fixed nonzero toric slice
-
-任给 $m$ 的整提升塔上，每条纯角线真周期满足 $d(w)\ge(r-1)\log_r|\operatorname{Sel}_{r^m}(E/\mathbf Q)|+\operatorname{rank}E(\mathbf Q)$，相邻 $av+w$ 仍恰 $\kappa$。由整联合投影逐项赋值公式给全部真矩与整数余类的整除。[完整证明](results/R2379-arbitrarily-deep-integral-vanishing-on-an-infinite-angular-subspace-alongside-a-fixed-nonzero-toric-slice.md)。
-
 ### R2380：One mixed ray unit and one mixed class group for all study primes, with a sharp obstruction to linear transfer
 
 单一全导子 Robert 单位范数的新增 Euler 因子全可逆。混合二次域对至少半数对数权的 $p$ 整个通常 $p$ 类群为零。整 Artin 表示承载所有原 $\psi_p$ 的最低秩为 $\sum\varphi(p-1)$。[完整证明](results/R2380-one-mixed-ray-unit-and-one-mixed-class-group-for-all-study-primes-with-a-sharp-obstruction-to-linear-transfer.md)。
+
+### R2381：One finite primary group calculates the entire Selmer filtration of a dihedral tame extension
+
+R2377 的每个成功顶层 $L_m$ 都有 $\operatorname{Sel}_r(E/L_m)\simeq\Sha(B/\mathbf Q)[r^\infty]$，维数恰 $d$。一个有理自伴算子有成双的 Jordan 块，全部下层 $L_j$ 的通常 Selmer 群同时为其 $r^j$ 次幂的核。原维数恰为块数。特别地 R2359 在密度一研究素数给出许多已知维数 $w$ 的真顶层 Selmer 群。[完整证明](results/R2381-one-finite-primary-group-calculates-the-entire-selmer-filtration-of-a-dihedral-tame-extension.md)。

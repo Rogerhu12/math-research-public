@@ -465,3 +465,5 @@
 2026-12-12 07:43:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2379。任给 $m$ 的整提升塔上，每条纯角线真周期满足 $d(w)\ge(r-1)\log_r|\operatorname{Sel}_{r^m}(E/\mathbf Q)|+\operatorname{rank}E(\mathbf Q)$，相邻 $av+w$ 仍恰 $\kappa$。由整联合投影逐项赋值公式给全部真矩与整数余类的整除。
 
 2026-12-12 07:43:24 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2380。单一全导子 Robert 单位范数的新增 Euler 因子全可逆。混合二次域对至少半数对数权的 $p$ 整个通常 $p$ 类群为零。整 Artin 表示承载所有原 $\psi_p$ 的最低秩为 $\sum\varphi(p-1)$。
+
+2026-12-12 07:43:26 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2381。R2377 的每个成功顶层 $L_m$ 都有 $\operatorname{Sel}_r(E/L_m)\simeq\Sha(B/\mathbf Q)[r^\infty]$，维数恰 $d$。一个有理自伴算子有成双的 Jordan 块，全部下层 $L_j$ 的通常 Selmer 群同时为其 $r^j$ 次幂的核。原维数恰为块数。特别地 R2359 在密度一研究素数给出许多已知维数 $w$ 的真顶层 Selmer 群。
