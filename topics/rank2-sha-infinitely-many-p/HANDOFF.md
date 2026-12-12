@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2628：One fixed Galois evaluation for the fine diagonal class and the trace-free CM adjoint
-
-无迹伴随积剥出一次原曲线，另两个迹的大 $p$ 有理 Selmer 为零。同一普通 Chebotarev 集上固定 Castella 三重形式，两个区别条件相对比例 $(1-1/d_1)(1-1/d_2)$。固定 $h\in G_{K^{ab}}$ 使 $\kappa_p(h)$ 非零等价原通常主群有限，二次交换子在全部此类上消失。[完整证明](results/R2628-one-fixed-galois-evaluation-for-the-fine-diagonal-class-and-the-trace-free-cm-adjoint.md)。
-
 ### R2629：Exact rational Weil–Châtelet kernels of period degree and simultaneous classes in one CM orbit
 
 两型任意充分大 $p$，每个通常阶 $p^m$ 的类都在次数恰 $p^m$ 的实反射域上消失，整个有理 Weil–Châtelet 限制核恰为所给循环群，真点范数亦精确。同一惯性处和分裂处支撑可为任意独立组取线性独立投影，次数为各阶之积，在同一饱和 CM 轨道实现。两个类时也达到单个普通点有理轨道的次数下界。[完整证明](results/R2629-exact-rational-weil-chatelet-kernels-of-period-degree-and-simultaneous-classes-in-one-cm-orbit.md)。
+
+### R2630：Quadratic and cubic study-prime shifts vanish together for the rank-two Fermat curve of parameter sixty-five
+
+手证 $\mathbf Q(\sqrt[3]{260})$ 类数奇，原 $C_{65}$ 全 $\operatorname{Sel}_2$ 维数二且整个 $2$ 主部零。密度 $1/10368$ 类的相对密度一处可取 R2626 同批老素，所有 $d=p\prod q_i^{e_i}$ 的二次扭全 $\operatorname{Sel}_2$、解析秩和研究 $\operatorname{Sel}_{p^\infty}/K$ 都零。六次根域剩平凡及两原始六次项。[完整证明](results/R2630-quadratic-and-cubic-study-prime-shifts-vanish-together-for-the-rank-two-fermat-curve-of-parameter-sixty-five.md)。
