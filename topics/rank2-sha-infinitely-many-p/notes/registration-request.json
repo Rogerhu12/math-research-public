@@ -2,60 +2,32 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2566,
-      "source": "notes/2026-12-12-residual-primitivity-of-the-complete-ordinary-heegner-system-and-the-minimum-support-through-a-prescribed-short-conductor.md",
-      "result": "results/R2566-residual-primitivity-of-the-complete-ordinary-heegner-system-and-the-minimum-support-through-a-prescribed-short-conductor.md",
-      "title": "Residual primitivity of the complete ordinary Heegner system and the minimum support through a prescribed short conductor",
-      "summary": "$E_{17}$ 在所有充分大且分裂于 $F,\\mathbf Q(i)$ 的 $p$，得积分 BDP 主猜想和完整 Heegner Kolyvagin 族模 $p$ 本原性，可预设辅助深度和有限排除。反号扭曲解析秩一时，令 $s=\\dim\\Sha(\\mathbf Q)[p]$，最小残余非零支撑为 $1+s$，相应原导数给有理通常 Selmer 基。可从任一两侧点行本原的短 $q$ 再添 $s$ 处给 $q$ 严格核的基。"
+      "number": 2574,
+      "source": "notes/2026-12-12-integral-tame-katz-moments-bound-the-corank-and-the-elementary-divisors-of-the-entire-usual-primary-group.md",
+      "result": "results/R2574-integral-tame-katz-moments-bound-the-corank-and-the-elementary-divisors-of-the-entire-usual-primary-group.md",
+      "title": "Integral tame Katz moments bound the corank and the elementary divisors of the entire usual primary group",
+      "summary": "固定 CM 秩二曲线普通 $p$、任意多个驯循环导子，Kataoka 的积分 Fitting 定理给 Katz 元属于 $I^{2+r}\\prod(p^{b_i},I)$。精度 $p^a$ 的 $d$ 次矩赋值 $g<a$ 则可除余秩 $r\\le d-2$ 且删去 $d-2-r$ 个最大有限因子后的长度至多 $g$。另以 Jaswal 预印本的解析恒等式为条件，得 $E_{34}$ 四元数整表全斜率、全精度二阶界。"
     },
     {
-      "number": 2567,
-      "source": "notes/2026-12-12-uncalibrated-division-at-two-distinct-fixed-supersingular-primes-recovers-the-original-success-set-almost-surely.md",
-      "result": "results/R2567-uncalibrated-division-at-two-distinct-fixed-supersingular-primes-recovers-the-original-success-set-almost-surely.md",
-      "title": "Uncalibrated division at two distinct fixed supersingular primes recovers the original success set almost surely",
-      "summary": "两个固定不同外惯性素的 Frobenius 唯一除点作差得真全局扭点。对 Haar 几乎每一固定第二标记，同时恢复所有成功素数。$b$ 个独立标记全部源逐项精确概率为成功素数上 $(1-p^{-2b})(1-p^{1-2b})$ 的乘积。未校准点阶联合平均密度 $p^{-j-v_pc(p)}(1-p^{-2})/(1-p^{-3})^2$。"
+      "number": 2575,
+      "source": "notes/2026-12-12-the-original-selmer-classes-account-for-the-entire-overlap-of-the-division-fields-of-many-pure-cm-traces.md",
+      "result": "results/R2575-the-original-selmer-classes-account-for-the-entire-overlap-of-the-division-fields-of-many-pure-cm-traces.md",
+      "title": "The original Selmer classes account for the entire overlap of the division fields of many pure CM traces",
+      "summary": "同一 $p$ 各真 CM 点纯迹的每个活槽末差分唯一下降原 Selmer，长至少二则在源处严格。分域交叠完全由原类关系决定，高交换子层为内部直积，给合成域次数、指数 $p$ 和幂零类。无穷多个 $p$ 上幂零类超过 $p/2$ 一个幂次，达到 $p-1$ 即原导非零。"
     },
     {
-      "number": 2568,
-      "source": "notes/2026-12-12-finite-logarithmic-derivative-tests-preserve-arbitrary-abelian-splitting-in-the-rectangular-cm-construction.md",
-      "result": "results/R2568-finite-logarithmic-derivative-tests-preserve-arbitrary-abelian-splitting-in-the-rectangular-cm-construction.md",
-      "title": "Finite logarithmic derivative tests preserve arbitrary abelian splitting in the rectangular CM construction",
-      "summary": "任固定有限阿贝尔 $L/K$ 和个数 $s$，对正密度普通 $p$ 及任 $k\\ge1$ 有 $s$ 个相异 $q$ 同时全裂 $L,E[p^k]$，保持 R2564 的全部界。用商椭圆曲线上的自同构及 Noetherian 性给任一非恒定亚纯函数的有限个倍乘比例检验。"
+      "number": 2576,
+      "source": "notes/2026-12-12-a-same-prime-two-slot-artin-determinant-for-two-real-points-at-arbitrarily-large-fully-split-levels.md",
+      "result": "results/R2576-a-same-prime-two-slot-artin-determinant-for-two-real-points-at-arbitrarily-large-fully-split-levels.md",
+      "title": "A same-prime two-slot Artin determinant for two rational points at arbitrarily large fully split levels",
+      "summary": "正密度普通 $p$，任意 $e>C_p$ 在同一全裂 $q$ 处，两真点之一的两槽扭化约化 $A=[\\pi^N\\bar\\pi^M]P$ 的 $p$ 部分与另一点通常 $p^e$-Kummer 行 $B$ 满足 $v_p(\\det(A,B))+v_p(w_q)\\le C_p$，$e\\le M<N\\le e+2s_p$。由全除域双 Artin 及有向差的对数独立性得证，$A$ 回到原点行仍缺 Frobenius 因子。"
     },
     {
-      "number": 2569,
-      "source": "notes/2026-12-12-a-density-one-bound-of-seventy-seven-over-one-hundred-thirty-six-for-the-original-residual-selmer-dimension.md",
-      "result": "results/R2569-a-density-one-bound-of-seventy-seven-over-one-hundred-thirty-six-for-the-original-residual-selmer-dimension.md",
-      "title": "A density-one bound of seventy-seven over one hundred thirty-six for the original residual Selmer dimension",
-      "summary": "对密度一的两型原研究素数 $r$，$\\dim_{\\mathbf F_r}\\mathrm{Sel}_r(E_{225}/\\mathbf Q)\\le(77/136+o(1))(r-1)$。任取 $32/17<A<2$，几乎每个 $r\\asymp R$ 的 $\\gg R^{A-1}/\\log R$ 枚 $q\\asymp R^A$ 两侧真实一侧角首阶均 $\\le((4A-3)/8+o(1))(r-1)$。用原有理函数连通核小指数非零、两类互素理想方向至三重的乘积估计及真实自相关整范数。 分裂原维数已有更强 R2376。"
-    },
-    {
-      "number": 2570,
-      "source": "notes/2026-12-12-the-exact-half-order-of-the-ordinary-heegner-scalar-and-the-entire-usual-group-at-two-prescribed-point-localizations.md",
-      "result": "results/R2570-the-exact-half-order-of-the-ordinary-heegner-scalar-and-the-entire-usual-group-at-two-prescribed-point-localizations.md",
-      "title": "The exact half-order of the ordinary Heegner scalar and the entire usual group at two prescribed point localizations",
-      "summary": "原 Heegner 标量赋值为正负两通常主部的总半长，任一无穷时为无穷。负 $\\Sha[p]=0$ 且预选两处正行组成基、一条负行本原时，两处横截的正 Selmer 在每层典范同构于整个通常 $\\Sha[p^k]$，负侧为一条自由线。若正 $\\Sha[p]$ 非零，含这两处的最小真导数给它一组基。"
-    },
-    {
-      "number": 2571,
-      "source": "notes/2026-12-12-polynomial-excess-over-half-the-residual-orbit-for-pure-prime-degree-traces-of-the-original-cm-points.md",
-      "result": "results/R2571-polynomial-excess-over-half-the-residual-orbit-for-pure-prime-degree-traces-of-the-original-cm-points.md",
-      "title": "Polynomial excess over half the residual orbit for pure prime-degree traces of the original CM points",
-      "summary": "充分大 $q\\equiv-1\\bmod120$、$p\\mid q+1$、$p\\ge q^{2/3+\\epsilon}$，原旧双槽纯 $C_p$ 整迹 $T$ 非挠。在 $K^{ab}$ 饱和点群模 $p$ 轨道长 $L$ 有 $2L-p\\gg\\min(\\sqrt p,p^3/(q^2\\log q))$，真张量平方对角迹秩恰 $2L-p$。每个 $X$ 有 $\\gg X^{.67}/\\log X$ 个不同 $p$ 有多源，真秩 $\\gg X^{.01}/\\log X$。须使其达到 $p-2$。"
-    },
-    {
-      "number": 2572,
-      "source": "notes/2026-12-12-an-unconditionally-nonzero-oriented-mixed-artin-product-of-two-independent-rational-points.md",
-      "result": "results/R2572-an-unconditionally-nonzero-oriented-mixed-artin-product-of-two-independent-rational-points.md",
-      "title": "An unconditionally nonzero oriented mixed Artin product of two independent rational points",
-      "summary": "任意两独立真点 $P,Q$ 的定向 Artin 差在全深读同一非零数 $(1-\\pi^{-1})(G(H_P)\\log Q-G(H_Q)\\log P)$。$H$ 为代数扭提升，以范数相容单位及显式互反求原处，椭圆对数独立排除抵消。外项是 $Q$ 除点 Frobenius 和 $P$ 约化的准确阶。尚待与原矩比较。"
-    },
-    {
-      "number": 2573,
-      "source": "notes/2026-12-12-a-density-one-half-bound-with-a-square-root-gap-or-an-integral-sparse-excess-for-the-original-selmer-dimension.md",
-      "result": "results/R2573-a-density-one-half-bound-with-a-square-root-gap-or-an-integral-sparse-excess-for-the-original-selmer-dimension.md",
-      "title": "A density-one half bound with a square-root gap or an integral sparse excess for the original Selmer dimension",
-      "summary": "两型密度一原 $r$ 均有 $s_r\\le(r-1)/2+O_\\eta(r^{31/102+\\eta})$。众多 $q$ 两侧首阶若低于一半则低至少 $\\sqrt r/2+O(1)$；否则同一整自相关必为 $r b_i-\\sum b_j$，$\\sum b_i^2\\ll r^{31/102+\\eta}$，严格超过一半则 $b$ 总和为零、超额受正部质量控制。由 R2569 二次矩和 R2457 八次矩在密度一范围内联合给出。 分裂原维数已有更强 R2376。"
+      "number": 2577,
+      "source": "notes/2026-12-12-exact-full-primary-division-on-general-ray-extensions-using-one-short-sided-character.md",
+      "result": "results/R2577-exact-full-primary-division-on-general-ray-extensions-using-one-short-sided-character.md",
+      "title": "Exact full primary division on general ray extensions using one short sided character",
+      "summary": "密度一原 $r$ 上 R2573 的每个单侧短射线均能叠加任一互素正则驯 $r^m$ 级射线，无需反圆分性。至多 $u\\le(r-1)/2+O_\\eta(r^{31/102+\\eta})$ 个斜率例外，顶层通常 Selmer 和 Sha 均限制等于乘 $r$ 的像，余限制满射。若每 CM 槽初阶 $d$，顶层剩余维数 $2d$，有限商原每个正长度恰多一，再补初等群。以矩阵及范数理想直接证明。"
     }
   ],
   "read_results": []
