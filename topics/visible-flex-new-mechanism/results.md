@@ -377,3 +377,5 @@
 - R940 已证明 [焦测度方向均方率](results/R940-more-than-half-a-derivative-of-mean-square-directional-control-at-charged-focal-points.md) 同峰物受力点的实际法导邻域均方偏差积分为O(h⁵ᐟ⁴)，a.e.受力方向有任意β<5/8的分数积分控制；含双饱和。
 
 - [双肘独立变材料速度与转率，注册纬圈为非平面曲线](results/R940-independent-speed-and-bending-on-both-arms-gives-a-thick-closed-sphere-with-nonplanar-material-rings.md) 同一实际球全时管≥.270259、两签>.30156962D₀、去标>.14466344D₀，保面积/体积/总均曲，完整固定度量误差<.124098。
+
+- R940 已证明 [八层真靶下界](results/R940-two-distinct-obstructions-to-recentering-the-eight-layer-sphere-on-the-given-labels.md) 任靶>2.42942802 ppm。另一脚成对只需1.72213239，四姿真需>1.95811001。续更改真位置。
