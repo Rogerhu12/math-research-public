@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-linear-family-of-simultaneous-cm-traces-from-prime-level-theta-series**](results/R2119-a-linear-family-of-simultaneous-cm-traces-from-prime-level-theta-series.md) 已证明。Gross 三元 theta 提升和 Kowalski–Michel 的自然计数给出 ≫p 个不同基本判别式的独立 CM 列，皆可配到互异素级中心值非零形式。原非分裂正规化子曲线获得维数 ≫p(log p)²/loglog p 的单个 CM 类生成的有理 Hecke 商，秩等于维数。
+
+已获线性多个独立最大阶 CM 列和同标签的线性投影秩。大商上任意新有理点坐标的高度、分母及相互制约仍无统一控制。 寻找从同一 CM 家族的多组生成元中消去新点有理系数的方法，或将局部提升限制与可测量的 CM 周期相联系。
+
 [**R2119-complementary-rankin-brackets-detected-by-first-lift-cm-traces**](results/R2119-complementary-rankin-brackets-detected-by-first-lift-cm-traces.md) 已证明。首个提升方向若杀全部惰性 CM 迹，则其所有 Hecke 平移都在超奇异完美配对下正交于所有互补偶权的一阶 Rankin–Cohen 括号。利用两组三角 Hecke 作用的孤立分量，即使两权同时非正则也成立。
 
 第一提升方向的迹核受权 p+3 括号控制。该括号族的 Hecke 张成空间仍待确定，且高次提升方向需另行处理。 检验互补括号的 Hecke 投影是否能检测全部特征系，与半整数权迹形式的核比较。
