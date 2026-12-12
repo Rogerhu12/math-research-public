@@ -10,9 +10,9 @@ permissions:
 jobs:
   rolling_disk:
     runs-on: ubuntu-latest
-    timeout-minutes: 315
+    timeout-minutes: 350
     env:
-      OPENBLAS_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
       PYTHONUNBUFFERED: '1'
     steps:
@@ -30,20 +30,20 @@ jobs:
         with:
           python-version: '3.12.14'
       - run: |
-          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
       - name: Restore the actual physical control field
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           for delay in 0 75 150 300 600 900 1200 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16585753769/zip" > parent.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16587564723/zip" > parent.zip; then break; fi
           done
-          echo '65a1ea8357e8bb1d5be41e62be8f2a6f83c0385cb58d6e4ee44c67c51fc80579  parent.zip' | sha256sum -c -
+          echo 'c4c2c45b0ce1954768a1cfad3ce4f6ac37fec9dbef9da679c8b2bd8142b0ee81  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'pivot-1.npz' > 'annulus/pivot-1.npz'
-          echo '6ebe3cdcfa7e8220de7d129c98285f0291a9f98ad93318ba449b001d2e20b427  annulus/pivot-1.npz' | sha256sum -c -
-      - name: Solve the physical map and common metric on both caps
+          unzip -p parent.zip 'half-0.npz' > 'annulus/half-0.npz'
+          echo 'cfaec9eb745fab83e8235c5968d469f4013e6a941ac4bf03dbea0b625c0bc89c  annulus/half-0.npz' | sha256sum -c -
+      - name: Cover the whole physical time series against the frozen central disk
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
