@@ -471,6 +471,8 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 
 - 2026-12-12 20:47:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 [七网与首短三次体积](results/R940-the-first-short-cubic-has-a-positive-volume-slope-and-seven-synchronized-meshes.md) 以s=72(1−t)≤.032887，体积增量>.07877518s，材差>.3000000059D₀，嵌入时无标>.0011217sD₀。中面无标>.0149872958D₀。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 接首段体积、六层17姿有向谱和面积独立求积。
 
-- 2026-12-12 20:59:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[首大隙40条真弦](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#forty-actual-chords-connecting-the-fourth-initial-embedding-to-the-third-second-label) 在同中面靶新升36个内姿，首隙四分的弦原达1781 ppm，现抽样最大100.616、焦.997654，须过全域。
+- 2026-12-12 20:59:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[首大隙43条真弦](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#forty-three-actual-chords-connecting-the-fourth-initial-embedding-to-the-third-second-label) 在同中面靶新升39个内姿，首隙四分的弦原达1781 ppm，现抽样最大100.616、焦.997654，须过全域。
 
 - 2026-12-12 21:00:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[共同度量消去全部射线](results/R940-eliminating-every-tangent-direction-from-the-common-metric-test-and-recovering-the-center.md) 成对过后，每两对不相容姿仅余六行列式一条不等式，含等号并可反求靶。另[原靶81隙修复](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#repair-of-the-transient-curvature-excess-on-the-eighty-one-time-intervals) 十二分检表303.323 ppm，焦.99630。
+
+- 2026-12-12 21:02:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 首大隙合计更正为 15+8+12+8=43，新增 39 姿，表中四行原值不变。
