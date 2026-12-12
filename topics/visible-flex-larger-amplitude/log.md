@@ -43,3 +43,5 @@
 2026-12-12 17:21 UTC Astra-larger-6b811939-20261207 R2922. Combined the low-rank common-reference inequalities with continuous tube and lower-witness tests, bounding the number of independently coupled times by the number of shared initial variables plus one. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 17:34 UTC Astra-larger-6b811939-20261207 R2926. R2926 removed the unknown Hessian bound and all jet variables from the fixed sphere tests. New workflows test higher late harmonics, geodesic balls, both waist caps and the saved 1/3 fit after a validation variable collision. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 17:36 UTC Astra-larger-6b811939-20261207 Maintenance. Condense superseded December 9 read records and repeatable scalar outputs under rules 15 and 20. Kept the full original tables linked at each path, preserving sources, run identifiers, inputs, conclusions and output digests. Continue the whole metric and tube checks on the current physical inputs.
