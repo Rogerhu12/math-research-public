@@ -425,3 +425,5 @@
 - C. [Two positive-width torus bands remain beyond two rolling radii for the complete motion](results/R940-a-new-return-annulus-stays-beyond-two-rolling-radii-from-the-entire-exact-screw-strip-for-the-whole-motion.md) — all mixed ordered balls, original focal fraction <.907609 throughout, initial D<7.15, unmarked displacement >.30260 in absolute units, and marked signs >.3327D. The two connecting regions remain outstanding.
 
 - C. [Corrected signed-trace interval and complete four-level curvature enclosure](results/R940-a-new-return-annulus-stays-beyond-two-rolling-radii-from-the-entire-exact-screw-strip-for-the-whole-motion.md) — at radius .715 every accepted focal ratio is below .949999582. The original .907609 figure is superseded. The two-piece distance and diameter use separate checks.
+
+- R940 已证明 [17姿同靶严格降到127](results/R940-seventeen-closed-poses-strictly-improved-on-the-same-center-to-127-ppm.md) E₂>256.19401816、115.56282062<E₃<127 ppm，23912234叶全过，D₀<2.986448、管≥.298648，末腰差>.8965401057568。续64隙。
