@@ -8,6 +8,8 @@
 
 ## A root　整盘真实共同度量
 
+**校正中。下列7.5、3.25、.81 ppm端球、相应全管与面积、6270/4540/2848 ppm整时球的严格性暂撤，含后续依赖。** 偶阶角原函数不能直接抵消两端余项。新算法以19阶重包常数，不能包含的片重算。独立五姿首形腰上焦约1.028，真修首跨二喷乘.948；固定修后中盘给整时精确厚环，尚未闭合。另在独立十八次全程运动上取66非匀物理弦验整球谱。
+
 [九段邻时联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-single-moving-central-metric-and-a-coupled-clock-across-both-shoulders) 289时谱.00341760，焦1.371降至1.0571仍越界，初半径过。按全函数细分加内点。
 
 [联解改用腰内标记](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-moving-marked-point-from-the-best-sampled-interior-sign-orbit) 末标v=.008207增.000131，独谱.00045209劣于父.00039133；续放共同尺度。
