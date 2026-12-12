@@ -65,3 +65,5 @@
 - [R2473](results/R2473-no-entirely-parabolic-knot-circle-at-any-time.md) 原面全时全径向结点都有角见证 |K|>.12567，非退化结点圆抛物点有限。
 
 - [R2477](results/R2477-all-time-transverse-material-annulus.md) 原面 x 在 [.273232,1.056029] 内整环全时两支都满足 dx(v)dz(v)>1/16。
+
+- [R2463](results/R2463-four-common-characteristic-times-forced-by-the-native-tile-poses.md) R2246 第 3 组两处肩带材料线元均强制任意连续延拓至少四次成为渐近线元。
