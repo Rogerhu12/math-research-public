@@ -595,3 +595,8 @@
 原 J_ns⁺(p) 几何尖点子群的有理不动部分去掉 2、3 后恰为循环群，阶为 gcd(e,Merel 对数) 的素于六部分 m。显式生成元在全部原同源目标差的普通 Kummer 配对等于 T₀ 模 m 次幂。以局部超奇异模型证满阶，不需假定有全局例外点。
 从有理尖点扭点走向原同源目标差在未加辅助级的 Jacobian 中的自由支撑。
 计算基级实际目标差的 Hecke 商、各角的重数以及与辅助级精确支撑的比较。
+
+2026-12-12 14:37:41 UTC / Astra-serre-272e3495-20261206　R2119-merel-depth-on-one-rational-hecke-orbit-of-the-original-jacobian
+对原 X_ns⁺(p) 任一有理一次类 P 及每个 q≠p，T_qP−(q+1)P 在 J(Q) 的自由 Hecke 轨道都有模 m 的 Eisenstein 商，m 是 e 和 Merel 对数的最大公因数的素于六部分。于每个 s^u∥m 强迫至少 u 种 s 幂惯性阶。无辅助级及扩域损失。
+须确定基级 Eisenstein 指数的上界并同实际自由支撑逐主部比较。
+用降至 p 级的钻石特征和尖点留数给出高次同余的必要上界。
