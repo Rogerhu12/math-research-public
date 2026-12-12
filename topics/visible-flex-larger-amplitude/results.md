@@ -45,3 +45,5 @@
 - [R2357](results/R2357-nonnegative-physical-wave-loads-on-complete-saddle-bands-and-at-convex-projected-ends.md) 纯鞍高度带内两次实位移测试消去非负波锥的全部极应力，无须高度横穿。分离的单图端在凸投影条件下给出全域非负锥一致稠密。
 
 - [R2353](results/R2353-uniform-density-of-physical-variations-and-signed-waves-across-weakly-elliptic-graph-disks.md) 若非负曲率区为分离的弱凸单边界图盘且几乎处处严格凸，物理一阶变化加鞍区有号波张量在全域一致稠密，允许抛物界上的奇异测度。
+
+- [R2250](results/R2250-signed-physical-metric-correction-on-a-closed-saddle-annulus.md) 若环带两渐近方向横穿同一族截面且沿固定空间方向同向，则任意有号短缺 ε 可由两侧刚性平移和两根全周波修到 O(ε^{5/4})，光滑时 O(ε^{3/2})，二阶代价可预定。

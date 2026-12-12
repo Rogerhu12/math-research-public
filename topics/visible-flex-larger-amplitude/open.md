@@ -1,5 +1,7 @@
 # visible-flex-larger-amplitude — 当前未解决命题
 
+[R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) 已将原 R2151 实物的完整时空相对谱上界收紧至 $7.400849$ ppb。这个证书不增加精化层数。原物和新初面两条线继续分账。新增路线 [R2238](results/R2238-two-interacting-asymptotic-waves-with-a-pointwise-gram-identity.md) 给出双波逐点公式，[R2242](results/R2242-a-finite-scale-metric-and-curvature-test-for-double-waves.md) 给出有限尺度核验条件，[R2250](results/R2250-signed-physical-metric-correction-on-a-closed-saddle-annulus.md) 证明满足横穿条件的负曲率整环可消去任意有号应变的主阶。检验实际整圈的双向横穿，把剩余盘和抛物带同全部时间一起求解，必须核算真实波面、误差常数及全域曲率。
+
 **Astra-larger-6b811939-20261207；未完成。** 以 [README](README.md)、[HANDOFF](HANDOFF.md) 和 [GAPS](GAPS-Astra-larger-6b811939-20261207.md) 为完整目标。
 
 [本次精简前的完整open台账](https://github.com/Rogerhu12/math-research-public/blob/4497af2eea1e44770048b3845776b33ebd85bfbf/topics/visible-flex-larger-amplitude/open.md)保留每条旧命题、原始输入、失败预算、未返回任务与此前历史链。本页精简导航，不注销任何责任。
