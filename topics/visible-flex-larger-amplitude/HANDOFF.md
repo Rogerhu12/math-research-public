@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: c2daa728c6ad6ca05337754673e5d9afdbf26676
+Latest README comparison: aad234f8c19832d232f675551df3c4a4c0460e74
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -51,3 +51,5 @@ Latest README comparison: c2daa728c6ad6ca05337754673e5d9afdbf26676
 [R2894](results/R2894-static-convex-jet-problems-with-independent-choices-at-dense-times.md) 给连续法向场后，只对稠密时刻各自解有限凸一喷条件。共用一个空间 Lipschitz 界就可取极限、拼接、光滑化，保整时容差、.33066 厚度与位移；可行性待解。
 
 [双钟数值证据](notes/2026-12-12-joint-initial-surface-fine-stress.md) 共同初面取 R2722 第 13 行加 434 网格联立修正。31/48 和 1/3 两套独网均低于 .01 ppb，须做全材料和全时检验。
+
+[R2898](results/R2898-ten-changed-positions-and-both-longer-outer-tubes.md) 改后初面五条运动通过十个达标整球，保住四次真峰下降。两外侧厚度扩至 [0,81/256]、[.776,1]，后者除 .951 附近。

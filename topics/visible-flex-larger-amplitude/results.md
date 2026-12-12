@@ -23,3 +23,5 @@
 - [R2890](results/R2890-strict-benefit-of-freeing-the-mark-in-a-two-mesh-response.md) 21 钟两种初面网格计 125 维的离散模型。保留腰点时无移动罚的响应最坏平方费在 (.6274189,.6274291)，释放后在 (.3907284,.3907392)。实际位姿另验。
 
 - [R2894](results/R2894-static-convex-jet-problems-with-independent-choices-at-dense-times.md) 给连续法向场后，只对稠密时刻各自解有限凸一喷条件。共用一个空间 Lipschitz 界就可取极限、拼接、光滑化，保整时容差、.33066 厚度与位移；可行性待解。
+
+- [R2898](results/R2898-ten-changed-positions-and-both-longer-outer-tubes.md) 改后初面五条运动通过十个达标整球，保住四次真峰下降。两外侧厚度扩至 [0,81/256]、[.776,1]，后者除 .951 附近。
