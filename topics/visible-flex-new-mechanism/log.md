@@ -393,3 +393,5 @@
 - 2026-12-12 13:00:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 [保原像与轴标的真连隙](results/R940-real-time-linking-with-the-original-knot-images-and-only-quadratic-loss-in-both-reach-and-strain.md) 同g误E且对应位差d≤E²，管≥R−d/2、全时误≤E+O(E²)，各原像及有限轴标不变，可全定中面。待有效常数与同g细链。
 
 - 2026-12-12 13:24 UTC C [实际终平脸与两条正宽肩](results/R940-an-explicit-terminal-Hu-face-and-two-positive-width-shoulders-meet-one-ppm-and-every-local-and-ordinary-foot.md)在同一凸合初度量上给整长 .8、平芯 .064、两肩各 .069 原材宽，三Gram全域 <.786 ppm，半径 .270259 的全部片内双号焦和有序弦足均 <.881。相邻整帽尚未接齐。 [17真框并独核两足](results/R940-the-half-opened-Hu-cylinder-forces-a-curvature-excess-on-a-causal-sector-for-every-C2-exact-isometric-ramp.md#physical-frame-corrections-checked-on-33-times)在 33 时同格 4.34 亿有序对把焦/足降至 1.14759/1.14177，谱 .29410；安装整块精确可展中脸后[两肩局部再接](computations/20261212-hu-seventeen-fitted-true-shoulder-joins-of-the-exact-ruled-face.json)为 .29410、1.16572、1.14582。
+
+- 2026-12-12 13:06:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯三维点距重建真实运动](results/R940-constructing-a-thick-C2-motion-from-finite-three-dimensional-distance-inequalities-with-no-derivative-data.md) 固定C¹,¹度量和R，仅h⁶网两两弦距窗，直接得全时谱O(h²)、管≥R−O(h)。多段一阶矩取回锋利1/R。待同靶网连通和数值常数。

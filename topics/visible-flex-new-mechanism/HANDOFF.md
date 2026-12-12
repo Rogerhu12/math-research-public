@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：eda16e8fea07c26f64c87c3727a7ad9b1f1cc33a。
+最近已读公开根与本题 README 的提交：db6cc82a77d75f704b474b18f8ae2e7e07189175。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -26,7 +26,7 @@
 
 [保原像与轴标的真连隙](results/R940-real-time-linking-with-the-original-knot-images-and-only-quadratic-loss-in-both-reach-and-strain.md) 同g误E且对应位差d≤E²，管≥R−d/2、全时误≤E+O(E²)，各原像及有限轴标不变，可全定中面。待有效常数与同g细链。
 
-[应力势有向面积](results/R940-a-signed-area-identity-excludes-balanced-peak-measures-even-with-open-saturation-on-a-thick-sphere.md) 单姿C¹,¹，正误不降须同号双极值落在非严格椭圆处或异号双峰的(F·n,n)围零。适用于两自由环正平台，容许开峰和奇异应力，仍需控几何余、梯度与二择。
+[纯三维点距重建真实运动](results/R940-constructing-a-thick-C2-motion-from-finite-three-dimensional-distance-inequalities-with-no-derivative-data.md) 固定C¹,¹度量和R，仅h⁶网两两弦距窗，直接得全时谱O(h²)、管≥R−O(h)。多段一阶矩取回锋利1/R。待同靶网连通和数值常数。
 
 [764整时五网和同一时刻](results/R940-a-whole-late-interval-and-five-synchronized-meshes-for-the-sixteen-cubic-time-spans.md) 十六段共中面，管≥.298648、D₀<2.986404，0<18(1−t)≤.012316同刻双宏，右端去标>.0000520705D₀，五网各4464229字节。待同靶1 ppm及精化。
 
