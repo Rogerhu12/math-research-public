@@ -782,6 +782,97 @@ def chord_interpolant(times,coefficients,index,h):
     return answer
 
 
+def coupled_mirror_moments(options,cfg,V,K,n,scale,report,weights,shared):
+    from scipy.optimize import linprog,root
+    from math import pi
+    cfg.update(L=A(str(cfg['length'])),C=A(str(cfg['perimeter_scale'])),k0=A(1),
+        top=max(2*cfg['modes']+1,4*cfg['seam_order'],2*n),mesh=[A(str(k)) for k in cfg['knots']])
+    Q=np.asarray(weights.tolist(),dtype=float);half=len(Q)-1
+    ng,na=options['coupled_quadrature'];model=sampled_area_model(cfg,V,K,n,scale,shared,options,ng,na)
+    T=np.einsum('ij,jab->iab',Q,model['waists']);P=(Q@model['data'].reshape(len(V),-1)).reshape((len(Q),)+model['data'].shape[1:])
+    del model['data'],model['donors']
+    targets=np.array([2.286170309431882,2.286170309431882,1.5932973804618084]);per=4*targets
+    E=4*(np.ones((3,3))-np.eye(3));stamps=np.linspace(0,half,half*options['clocks_per_chord']+1)
+    def actual(stamp):
+        i=min(half-1,int(stamp));b=stamp-i
+        Ft,x=actual_calibration((1-b)*P[i]+b*P[i+1],(1-b)*T[i]+b*T[i+1],model['rv'],model['wa'],targets)
+        # Rows below are in order x=0, y=0, z=0.
+        curves=[Ft[1,:,-1],Ft[1,:,0],((1-b)*T[i]+b*T[i+1])*np.exp(x)]
+        q=[4*model['rv'],4*model['rv'],4*model['wa']]
+        return parallel_data(Ft[:6],model),[(U,w) for U,w in zip(curves,q)]
+    def evaluate(W,data,z):
+        D=np.exp(z);prod=np.prod(D);N=W['N'];J=W['J'];A=W['dA']
+        length=np.array([np.sum(w*np.sqrt(np.sum((U*D)**2,axis=-1))) for U,w in data])
+        L=np.sqrt(np.sum((N/D)**2,axis=-1))
+        v=J[1]*D;a=J[2]*D;g=np.sum(v*v,axis=-1);h=np.sum(v*a,axis=-1);j=np.sum(a*a,axis=-1)
+        l,m,n=W['b']
+        # No absolute values or complex conjugates: the smooth positive real branch permits complex-step.
+        return length,np.array([prod*np.sum(A*L),prod*np.sum(A*(j*l-2*h*m+g*n)/(g*j-h*h))/2])
+    eye=np.eye(3);part=[];null=[];stretch=[];sv=[];vals=[]
+    for stamp in stamps:
+        W,data=actual(stamp);pp,am=evaluate(W,data,np.zeros(3));vals.append(am)
+        deriv=[evaluate(W,data,1e-20j*e) for e in eye]
+        JJ=np.column_stack([np.imag(z[0])/1e-20 for z in deriv])
+        Jm=np.column_stack([np.imag(z[1])/1e-20 for z in deriv])
+        G=-np.linalg.solve(JJ,E)
+        H=np.stack([2*pp,np.full(3,2*pi)])+Jm@G
+        U,s,Vh=np.linalg.svd(H,full_matrices=True)
+        sv.append(s[-1]);part.append(np.linalg.lstsq(H,vals[0]-am,rcond=1e-12)[0]*1000)
+        nv=Vh[-1]
+        if null and np.dot(null[-1],nv)<0:nv=-nv
+        null.append(nv);stretch.append(G)
+    part=np.asarray(part);null=np.asarray(null);ng=len(stamps)
+    # Variables are a common initial horizontal/vertical width, one free null coordinate per
+    # active clock, and the loss in 2 min log D - max log D, in milliunits.
+    rows=[];rhs=[];Vn=ng+3;C0=np.array([[1.,0.],[1.,0.],[0.,1.]])
+    for k in range(ng):
+        def line(a,base,b,slack=0.):
+            r=np.zeros(Vn);r[:2]=base;r[2+k]=a;r[-1]=slack
+            rows.append(r);rhs.append(b)
+        for i in range(3):line(-null[k,i],-C0[i],part[k,i]-.015)
+        G=stretch[k]
+        for i in range(3):
+            for j in range(3):
+                a=G[j]-2*G[i]
+                line(a@null[k],np.zeros(2),-a@part[k],-1.)
+    Bnd=[(0,30),(0,30)]+[(-30,30)]*ng+[(0,50)]
+    Bnd[2]=(0,0)
+    eq=np.zeros((1,Vn));eq[0,2+ng-1]=null[-1,0]-null[-1,1]
+    lp=linprog(np.r_[.35,.3,np.zeros(ng),1],A_ub=rows,b_ub=rhs,
+               A_eq=eq,b_eq=[part[-1,1]-part[-1,0]],bounds=Bnd,method='highs')
+    if not lp.success:raise ArithmeticError(('positive width linear program',lp.message,min(sv)))
+    base=np.array([lp.x[0],lp.x[0],lp.x[1]])*.001;arcs=per+E@base
+    area=vals[0][0]+2*per@base+8*(base[0]*base[1]+base[0]*base[2]+base[1]*base[2])
+    mean=vals[0][1]+2*pi*sum(base);world=[];worst=0.
+    for k,stamp in enumerate(stamps):
+        W,data=actual(stamp)
+        nv=null[k];v=np.eye(3)[np.argmin(abs(nv))].copy();v-=nv*np.dot(v,nv);v/=np.linalg.norm(v)
+        B=np.stack([v,np.cross(nv,v)],axis=1)
+        anch=base+.001*(part[k]+lp.x[2+k]*nv)
+        def residual(z):
+            width=anch+B@z[3:];pp,am=evaluate(W,data,z[:3])
+            A=am[0]+2*pp@width+8*(width[0]*width[1]+width[0]*width[2]+width[1]*width[2])
+            M=am[1]+2*pi*np.sum(width)
+            return np.r_[pp+E@width-arcs,A-area,M-mean]
+        start=np.r_[stretch[k]@(anch-base),0.,0.]
+        def jac(z):return np.column_stack([np.imag(residual(z+1e-20j*d))/1e-20 for d in np.eye(5)])
+        ans=root(residual,start,jac=jac,tol=1e-11)
+        actual_err=np.max(abs(residual(ans.x)));worst=max(worst,actual_err)
+        if actual_err>1e-8:raise ArithmeticError(('coupled physical root',stamp,actual_err))
+        width=anch+B@ans.x[3:];z=ans.x[:3]
+        world.append([*z,*width,2*min(z)-max(z)])
+    table=np.asarray(world);out=dict(clocks=ng,grid=[options['coupled_quadrature']],initial_widths=base.tolist(),
+        arc_targets=arcs.tolist(),moment_targets=[area,mean],min_projected_singular=min(sv),max_projected_singular=max(sv),
+        minimum_width=table[:,3:6].min(axis=0).tolist(),maximum_width=table[:,3:6].max(axis=0).tolist(),
+        largest_log_axis=float(np.max(abs(table[:,:3]))),minimum_reach_factor=float(np.exp(min(table[:,-1]))),
+        reachable_radius=float(.29872095*np.exp(min(table[:,-1]))),maximum_five_residual=worst,
+        center_widths=world[-1][3:6],initial_diameter_triangle_bound=2.987209+2*np.linalg.norm(base))
+    print('FIVE COMMON INTEGRALS OF THE JOINT MIRROR AND DIAGONAL MOVIE',json.dumps(out),flush=True)
+    np.savez_compressed(report/'five-joint-quantity-physical-scales-and-mirror-widths.npz',clock=stamps,fields=table,
+                        base=base,unperturbed_moments=vals)
+    (report/'positive-mirror-and-diagonal-five-quantity-fit.json').write_text(json.dumps(out,indent=2)+'\n')
+
+
 def mirror_expansion(options,root,cfg,V,K,n,scale,report,shared):
     from scipy.optimize import minimize,brentq
     from math import comb,pi
@@ -1123,6 +1214,8 @@ def main():
     if hashlib.sha256((root/spec['input']).read_bytes()).hexdigest()!=spec['sha']:raise ValueError('changed original surface')
     raw=np.load(root/spec['input']);V,Ks,K,n=arc.controls(cfg,raw);src.waist_k=Ks;scale=src.exact(raw['x'][0]).exp()
     old=json.loads((root/'certified-118-interval-three-arc-correction.json').read_text())
+    if cfg0.get('coupled_quadrature'):
+        return coupled_mirror_moments(cfg0,cfg,V,K,n,scale,out,Matrix(arc.cardinal_rows(cfg)),np.asarray(Ks,dtype=float))
     if cfg0.get('mirror_moment_archive'):
         return mirror_expansion(cfg0,root,cfg,V,K,n,scale,out,np.asarray(Ks,dtype=float))
     if cfg0.get('continued_moment_archive'):
