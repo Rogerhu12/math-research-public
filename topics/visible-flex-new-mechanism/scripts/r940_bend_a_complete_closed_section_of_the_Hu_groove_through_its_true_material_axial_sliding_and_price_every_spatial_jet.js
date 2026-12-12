@@ -40,21 +40,25 @@ const huGroove = (() => {
       for(let i=1;i<=nn;i++)x.push(i===nn?b[j+1]:b[j]+(b[j+1]-b[j])*i/nn);}
     return x;
   }
-  function makeArc(t,n){
-    const x=subdivisions(n),k=Array.from({length:x.length-1},(_,i)=>quad(u=>raw(u,t),x[i],x[i+1]));
-    const C=Math.PI/k.reduce((a,b)=>a+b),angle=[0],px=[0],pz=[0];
+  function makeArc(t,n,profile=null){
+    const x=profile?Array.from(new Set([...subdivisions(n),...profile.cuts])).sort((a,b)=>a-b):subdivisions(n);
+    const rate=profile?u=>profile.rate(u,t):u=>raw(u,t);
+    const k=Array.from({length:x.length-1},(_,i)=>quad(rate,x[i],x[i+1]));
+    const C=profile?1:Math.PI/k.reduce((a,b)=>a+b),angle=[0],px=[0],pz=[0];
     for(let i=0;i<k.length;i++){
-      const th=u=>angle[i]+C*quad(v=>raw(v,t),x[i],u);
+      const th=u=>angle[i]+C*quad(rate,x[i],u);
       px.push(px[i]-quad(u=>Math.sin(th(u)),x[i],x[i+1]));
       pz.push(pz[i]+quad(u=>Math.cos(th(u)),x[i],x[i+1]));
       angle.push(angle[i]+C*k[i]);
     }
     function at(v){
       let i=0,j=x.length-1;while(j-i>1){const m=(i+j)>>1;if(x[m]<=v)i=m;else j=m;}
-      const th=u=>angle[i]+C*quad(y=>raw(y,t),x[i],u);
-      const [old,last,ratio]=ramps(v),ratioJet=scale(add(val(1-t),scale(ratio,t)),1/C);
-      const kk=t===1?scale(last,C/a):scale(div(old,add(val(1-t),scale(ratio,t))),C/a);
-      const az=angle[i]+C*quad(y=>raw(y,t),x[i],v);
+      const th=u=>angle[i]+C*quad(rate,x[i],u);
+      let kk,ratioJet;
+      if(profile){[kk,ratioJet]=profile.values(v,t);}
+      else {const [old,last,ratio]=ramps(v);ratioJet=scale(add(val(1-t),scale(ratio,t)),1/C);
+        kk=t===1?scale(last,C/a):scale(div(old,add(val(1-t),scale(ratio,t))),C/a);}
+      const az=angle[i]+C*quad(rate,x[i],v);
       return {x:px[i]-quad(u=>Math.sin(th(u)),x[i],v),z:pz[i]+quad(u=>Math.cos(th(u)),x[i],v),
         c:-Math.sin(az),s:Math.cos(az),curvature:kk,ratio:ratioJet};
     }
