@@ -1,33 +1,9 @@
 {
-  "precision": 184,
-  "angular_order": 17,
-  "quadrant": 240,
+  "precision": 160,
+  "angular_order": 13,
+  "quadrant": 120,
   "joint_time_sections": {
-    "radial_add": [
-      0.004,
-      0.014,
-      0.025,
-      0.033,
-      0.044,
-      0.051,
-      0.063,
-      0.071,
-      0.082,
-      0.087,
-      0.096,
-      0.104,
-      0.116,
-      0.125,
-      0.144,
-      0.169,
-      0.192,
-      0.222,
-      0.297,
-      0.356,
-      0.62,
-      0.936,
-      0.991
-    ],
+    "radial_add": [],
     "angular": 60,
     "extra_width": ".00003",
     "correction": {
@@ -35,77 +11,15 @@
       "zip": "73169a0869d3c8b98e3771e91173f4b835d9a3672795b30a060a23adea910fb1",
       "sha": "90a4a9579dbff823814138fed2141abf775858b41328a910ca4a2da1c47032ef"
     },
-    "area_extrema_archive": {
-      "id": 16620757427,
-      "zip": "83bf1a74bcda3b858c572d53b4334ac548dbd7c7133f1a327c5cc7664666bd18",
-      "temporal_subdivisions": 6,
-      "members": [
-        "T18-0-true-moment-and-metric-prices.npz",
-        "T18-1-true-moment-and-metric-prices.npz",
-        "JT54-0-true-moment-and-metric-prices.npz",
-        "JT54-1-true-moment-and-metric-prices.npz"
-      ]
-    },
-    "equal_moment_extrusion": {
-      "initial_data": {
-        "T18": [
-          2.98824,
-          0.897115241073,
-          4.32599488191679
+    "whole_time_moments": {
+      "disk": {
+        "gauss_order": 4,
+        "max_depth": [
+          12,
+          10
         ],
-        "JT54": [
-          2.99,
-          0.89711254031989,
-          4.32795507764825
-        ]
-      },
-      "fraction_of_L": [
-        -0.94,
-        -0.75,
-        -0.5,
-        -0.3,
-        -0.1,
-        0.1,
-        0.3,
-        0.5,
-        0.75,
-        0.94
-      ],
-      "mark_clearance": 0.0001,
-      "assumed_signed_radii": [
-        [
-          0.298832,
-          0.298832
-        ],
-        [
-          0.298832,
-          0.34
-        ],
-        [
-          0.298832,
-          0.4
-        ],
-        [
-          0.298832,
-          0.5
-        ],
-        [
-          0.325,
-          0.298832
-        ],
-        [
-          0.34,
-          0.298832
-        ],
-        [
-          0.36,
-          0.298832
-        ],
-        [
-          0.34,
-          0.34
-        ]
-      ]
+        "density_tolerance": "0.00001"
+      }
     }
   }
 }
