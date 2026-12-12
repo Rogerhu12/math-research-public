@@ -1,0 +1,210 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-650]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-650
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6"
+          root="aaab1fabd751117ca136844e2163e6442ee15917"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["main",".github/workflows/larger-6b811939-free-coupled-shoulder.yml","9ff3f44fc8cc0523a3eae842bdbaba1af84da810","eb210534a66f2893b6e1f3ddd32fc5342d9bf576","Test multiplicity two and three at the native rim on two frozen physical surfaces"],["main",".github/workflows/larger-6b811939-minimum-physical-compression-for-a-prescribed-core-spectral-tolerance.yml","","14f214a2fab08209bbd5db23eb817060e8557c7a","Pay minimum compression for a prescribed signed physical tolerance"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              later=research[research.index(spec)+1:]
+              if any(obj[1]==path and obj[3]==was for obj in later):print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              if len(lg.encode())>12000:
+                  lg="# visible-flex-larger-amplitude research log\n\n[Complete log through the preceding record](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+lp+"). All previous records and their earlier log links are preserved there. See [open problems](open.md) and [global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in lg.splitlines() if s.startswith("2026-")][-6:])+"\n"
+              if len(rs.encode())>11000:
+                  rs="# 结论索引\n\n[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+rp+"). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.\n\n"+"\n\n".join([s for s in rs.splitlines() if s.startswith("- [R")][-8:])+"\n"
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680 or n=="R2318":
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2263 sharpened the fourth convex-family bound to 43.458869 ppb. R2301 measured 1.474880 ppb with twelve directions, but R2317 rules out the required tolerance in that simplex. [R2389](results/R2389-a-complete-thick-physical-sphere-containing-an-exact-fixed-metric-waist-band-for-all-times.md) inserts an exact waist band into a thick closed sphere with a separate 61 ppb bound. R2184 has both rigid polar disks and exactly the angular metric everywhere but lacks the full annular error and curvature estimate. [R2319](results/R2319-a-physical-horizontal-strip-transverse-to-both-asymptotic-lines-for-all-time.md) proves all-time transverse height bands, and R2339 gives actual physical shortening on them. R2302 and R2322 address the existence of first-order signed corrections. They do not give a finite size. Keep the fixed R2246 section 3 reference in R2298 separate. Fit positive characteristic energies jointly with integrable positions, and audit the true finite-frequency correction across both ends of every ring. Preserve the same metric, physical parameters and whole time interval to about 1e-11. Use the complete eight-block R2162 solve. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              if "aaab1fab" not in h:h=h.rstrip()+"\n\n2026-12-12 UTC. Terminal reconnected for direct partial git and went offline again. Native git on public Actions continues. At 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 (also f2546c9af726bb328ab2330f975a185e940a6d50) only root rule 16 changed (aaab1fab). Future agents use gpt-6.3-astra with effort chosen for the task.\n"
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          
+          
+          for v in json.loads(r'''[{"num":2383,"message":"Separate slow coefficient mismatch from physical common-wave cost","entry":"[R2383](results/R2383-refining-common-wave-coefficients-with-a-single-physical-initial-surface.md) 固定同一高精初面，窄带慢网加密后 .05 ppb 预期效应的全快相实现余量 .001368 ppb，合并原误差后仍为 3.289 ppb。","log":"Refine physical slow coefficients against one shared material initial wave. The narrow strip meets the sampled curvature gate but the original metric discrepancy remains.","files":[{"path":"results/R2383-refining-common-wave-coefficients-with-a-single-physical-initial-surface.md","body":"# R2383 — 固定一个实际初面并加密后时慢系数的双共同波\n\n沿用 R2335 的两个非特征相位、绕数及规定增量，在每档波长和能量上把同一个 $129\\times385$ 周期五次样条初面固定，然后仅把后时实际三维慢系数的网格从 $33\\times97$ 加至 $65\\times193$、$129\\times385$。在 $51\\times67$ 独立材料点和九个相同材料时刻计算 Gram。每个快相的三角次数至多四；在 $24^2$ 个快相点上实算，乘 $\\sec^2(4\\pi/24)$ 并付新初度量归一化的分母，得到下表全快相谱余量，单位 ppb。每项从 200、400、800、1600、3200 圈中选该档余量最低的一次。规定增量以 R2335 同一参考标度计。\n\n| 肩带 $x$ | 慢网格 | .05 ppb 规定增量 | .25 ppb 规定增量 |\n|---|---|---:|---:|\n| [.34,1.42] | 33×97 | .048033 | .107405 |\n| 同上 | 65×193 | .001182 | .008438 |\n| 同上 | 129×385 | .001108 | .008403 |\n| [1.04,1.42] | 33×97 | .224557 | .506180 |\n| 同上 | 65×193 | .001735 | .010195 |\n| 同上 | 129×385 | .001368 | .010020 |\n\n窄带最细 .05 档为 3200 圈，实际绕行余量 .00077484，计入原残差后的全相峰 3.288944，主曲率全相上读数 2.919505。.25 档为 1600 圈，相应 .00730913、3.288985、2.919505。宽带最细的两档主曲率上读数为 3.190201 与 3.211902。慢法向和真实切平面的最大非正交量，宽带从 $1.375\\,10^{-5}$ 降至 $6.400\\,10^{-10}$，窄带从 $4.902\\,10^{-5}$ 降至 $1.812\\,10^{-9}$。全相估算在独立慢网处进行，浮点系数仍待外向包围；材料点间、时刻间、帽与腰未在此加密。\n\n复算用公共提交 `9608f4029b24b01bb0ce1a8fa36501ab37e6cd24` 的 `.github/workflows/larger-6b811939-refined-slow-wave-coefficients-with-one-physical-initial-wave.yml`，run `48927690674`。输入 `target-ring-{0,1}.json` 从 run `48923282186` 恢复；真实初面和后时几何、相位、全部 Fourier 系数与曲率界由脚本重新构成。`slow-cost-i.json` 的 SHA-256（i=0 至 5）依次为\n\n```\n4e6e727bb9e041918889fdcc348a8449d1e991f0d762b86e2d598617ed662c3d\n9e22ec3e3687c2aae70f38e3fd51ba2292988d86ec05b597f98371c427aac3c1\ne6f2ad324735f9af4a7dfa09651b5d65e7ce4578c845a3c4bb1084aaa3d5c266\nd7ce1b6ee7309150d11867e552ef0089a382f5901459160b52ed2d2c7929a290\n9afbab080ab73a925209bf3b0f761ba2f61c866fd76a4febacfa1d22ff8a3188\nae7f0dfde28e3f26574664e44b2a0a33162b685b7358b7f1c4ffd9a39e4145bd\n```\n"}]},{"num":2391,"message":"Certify multitime obstructions independent of normal height at every selected clock","entry":"[R2391](results/R2391-common-wave-prices-survive-every-signed-normal-height-at-the-actual-moving-clocks.md) 允许初面和每一正时刻独立有号法高，并允许不限方向数的连续非共振共同波，仍有 >2.39623572 ppb 的一阶价格。","log":"Eliminate all signed second-form multiples algebraically before the projective-circle certificate. A true tangential or nonlinear change is still required.","files":[{"path":"results/R2391-common-wave-prices-survive-every-signed-normal-height-at-the-actual-moving-clocks.md","body":"# R2391 — 实物多时刻共同波和任意有号法高仍留下正的谱价格\n\n取真实 R2151 的三个固定材料标签。在其同一个初始 Cholesky 正交标架中，记 $R_j=g_j-g_0$、$B_j$ 为各时刻的真实第二基本形式。允许加入任意单独的 $f_jB_j$，另可选共同初面项 $f_0B_0$。对非零材料余向 $\\xi$，取垂直向 $v=J\\xi$，$h_j=B_j(v,v)$，采用共同波增量 $[(h_0/h_j)^2-1]\\xi\\otimes\\xi$。只要求能量非负、可随方向任意分布。\n\n| 标签 $(x,q)$ | A 组，共同初面法高固定 / 自由 | B 组，共同初面法高固定 / 自由 |\n|---|---:|---:|\n| (1.3378870485397238,.5118640030393017) | 2.42204600 / 2.39063346 | 2.37104095 / 2.33386590 |\n| (1.3563,.5139) | 2.43709115 / 2.39623572 | 2.37030454 / 2.32489648 |\n| (1.3865615430676865,.056964168728478155) | 1.79401664 / 1.78854259 | 1.75347622 / 1.74499432 |\n\n每个数都是所列时钟中至少一个白化谱峰的严格下界，单位 ppb，适用于 $h_0 h_j>0$ 对所有所选 $j$ 成立的整方向集，从而适用于全时连续非共振的材料方向。A 组的正时刻为 .015225383132953851、5/256、6/256、.0625、.125、.2730435313490123、.51953125、.7566990905482439、1；B 组为 .0078125、.017578125、.03125、.09375、.1875、.375、.5、.625、.75、.875、1。\n\n从整数初值产生精确张量 $Y_j$：以真实 $B_j$ 作 Frobenius 正交投影。若初面法高也自由，在一个枢轴时刻再沿 $B_0$ 投影到 $B_j^\\perp$ 的向量作一次秩一修正，使 $\\sum_j Y_j:B_0=0$。所有 $Y_j:B_j=0$ 仍成立。以 320 位 Arb 直接围住五个原生位置导数、单位法向、度量和二次型。在射影线两个 $[-1,1]$ 图上，以有向二分验证\n$$\\sum_j [(h_0/h_j)^2-1]Y_j(\\xi,\\xi)\\ge0.$$\n含分母零点的盒乘全部活动分母的平方。用 $\\sum_j Y_j:R_j/\\sum_j\\|Y_j\\|_*$ 定价。两组均另尝试所有跨中间时刻奇点的割线方向，所得应力未认证正下界。本结论针对线性法高和所列共同波增量；真实切向位移或法高产生的二次度量变化仍可改变价格。\n\n公共提交 `3413436c0de887c1409005338fb1ca2286867fc7`，工作流 `.github/workflows/larger-6b811939-exact-multitime-polars-annihilating-all-normal-heights.yml`，run `48928370370`。工件 `normal-polar-{0..5}.json` 含整数初值、枢轴、原生标签及逐图节点数，由脚本重建区间张量。六个 SHA-256 依序为\n\n```\necdac5132f541c241c66f67607f1e4b7d75aab323d7fb280d2e39b428f1b5355\ne490a4be36d9d88aee0eb17a9c3b27b2121f5e7bd553a84dc2ac0403d46ef83e\n3bf11f912730a72e1b1c6acd095fa3c10123fde4b5e89fb250fe234268a6d88a\n70570736ba71626ec630d6b3f81dda2a764facf05c696581149944f6332facb4\n433213bf5bbe1dbbaddbf251eef162ede734c71710ceaa8c6a5c6533cee5f1a4\n93eefd0a07006f9dfdd3fe1f8923a09873eb892dd526d9c5aee7db565b72a0dd\n```\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
