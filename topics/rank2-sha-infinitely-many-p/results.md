@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2774（A short rational basis of CM covering sections and small symmetric splitting fields with prescribed Frobenius）**。固定度良约化基变换以迹降回原有理域保留最小点高度首项。普通 CM 素幂的循环核 theta 截面给完整短有理基，指定局部约化仍有 $O(n\log(2nh))$ 高度。三处约化即得原有理域恰度 $n$ 且正规群为 $S_n$ 的小点域。[完整证明](results/R2774-a-short-rational-basis-of-cm-covering-sections-and-small-symmetric-splitting-fields-with-prescribed-frobenius.md)。
+
 - **R2773（One minimal-degree point of logarithmic height in the largest factor for many simultaneous split CM lifts）**。任意多分裂素幂 $d_i=p_i^{a_i}$ 的单侧 CM 通常 lift，若各挠子阶恰 $d_i$，则同一非挠零迹点在恰 $\prod d_i$ 次域实现全部类，每对共轭差非挠。高度至多 $\frac12\log(\sum d_i^{1/2+1/(p_i-1)})+O_E(1)$，平方自由时和内可用 $\sum\sqrt{p_i}$。[完整证明](results/R2773-one-minimal-degree-point-of-logarithmic-height-in-the-largest-factor-for-many-simultaneous-split-cm-lifts.md)。
 
 - **R2772（An empty-conductor Heegner class on the original curve and a lossless crossed finite-to-singular reciprocity law）**。无角导子原 Heegner 转移给通常类 $b_\ell$，参考槽全零。任一符号模 $p$ 非零即原主部为零，反向则正密度切换素数使两符号均非零。[完整证明](results/R2772-an-empty-conductor-heegner-class-on-the-original-curve-and-a-lossless-crossed-finite-to-singular-reciprocity-law.md)。
