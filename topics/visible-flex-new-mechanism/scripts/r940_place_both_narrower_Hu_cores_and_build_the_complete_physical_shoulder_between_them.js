@@ -139,7 +139,7 @@ function buildHuSeparatedCoreFilm(base,balanced,open,initial,seed,oldPoses,newPo
  const t=turn?turn.opening:Math.min(1,phase/.8),amp=turn?turn.amplitude:Math.max(0,(phase-.8)/.2), edge=(cfg.cut??.86)*B, near=.0589;
  const leftLimit=cfg.nearCompression??.09,rightLimit=cfg.farCompression??.19;
  if(leftLimit<=0||rightLimit<=0||rightLimit>=edge-.46*B)throw Error('invalid extension span');
- const sweep=huMovingSectionChart(base,initial,t),nchart=t===1?makeHuExplicitTerminalChart(base,initial,{amplitude:amp,width:near+leftLimit+.005,steps:100}):sweep.chart;
+ const sweep=huMovingSectionChart(base,initial,t),nchart=t===1&&!cfg.ruledNearAtTerminal?makeHuExplicitTerminalChart(base,initial,{amplitude:amp,width:near+leftLimit+.005,steps:100}):sweep.chart;
  const far=open(base,balanced,t*seed.options.pitch,.46),positive=cfg.ambientTurning&&turn;
  const oldFar=positive&&(sync?phase>0:phase>.2)?open(base,balanced,0,.46):null;
  const baseline=(s,v)=>positive?(sync?huRigidExtensionAtBothCores(start(s,v),sync,k):huInitialTurningMap(start(s,v),.2,k)):start(s,v);
