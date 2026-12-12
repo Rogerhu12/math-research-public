@@ -51,9 +51,10 @@ jobs:
           echo 'cd98991594eeb0597c9bf93d48eae07b8e82724702c4b29f35e30a19f49c7f57  previous.zip' | sha256sum -c -
           unzip -p previous.zip 'local-1.npz' > 'annulus/local-1.npz'
           printf '%s  %s\n' '9e97df2535f6577bbedd729837e633694c552fa68d3fa6bb88d858153ae5dbb1' 'annulus/local-1.npz' | sha256sum -c -
+          ports_id=16611555276
           for delay in 0 75 180 450 960 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16600086573/zip" > bridges.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$ports_id/zip" > bridges.zip; then break; fi
           done
           echo '5d7100df2503b853b3180d8feacbe20504fc678f218cc7e4b1054c09da853fb6  bridges.zip' | sha256sum -c -
           unzip bridges.zip 'port-*.npz'
