@@ -1,0 +1,288 @@
+name: Eliminate two asymptotic metric controls in a large Cartesian spline normal system
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-asymptotic-cone-world-spline-normal-system.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 280
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          fourier_commit=e16a1c0f873d3a21cd4b42745a579ce096ab440d
+          cubic_commit=b2426d60c870d65419c8aa3a48b858fc502202d8
+          hessian_commit=9d415e4b95ff8f86a4a14a73e57378d25f8ced46
+          directional_commit=c70448686ab6172f1f5917b185a1b3647a2c4884
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$fourier_commit" "$cubic_commit" "$hessian_commit" "$directional_commit"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$fourier_commit:.github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml" > r2195.yml
+          git -C rules-main show "$cubic_commit:.github/workflows/larger-6b811939-continuous-cubic-world-fields.yml" > r2199.yml
+          git -C rules-main show "$hessian_commit:.github/workflows/larger-6b811939-projected-hessian-material-net.yml" > r2211.yml
+          git -C rules-main show "$directional_commit:.github/workflows/larger-6b811939-directional-gram-reweighted-cubic.yml" > r2215.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          s=Path('r2195.yml').read_text().split("<<'WORLD'\n",1)[1].split("\n          WORLD",1)[0]
+          Path('smooth_world_update.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2199.yml').read_text().split("<<'CUBIC'\n",1)[1].split("\n          CUBIC",1)[0]
+          Path('spatial_cubic.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2211.yml').read_text().split("<<'HESS'\n",1)[1].split("\n          HESS",1)[0]
+          Path('projected_hessian.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2215.yml').read_text().split("<<'DIRECTION'\n",1)[1].split("\n          DIRECTION",1)[0]
+          Path('directional.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2195-nonaffine-*
+          run-id: 48892142824
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fourier
+      - uses: actions/download-artifact@v4
+        with:
+          name: r2279-schur-initial
+          run-id: 48911111472
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}
+      - name: Compare three actual refinements with the same new initial metric
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > cone_metric.py <<'CONE'
+          import numpy as np
+          from initial import F
+          
+          def pack(a,b,c):
+              return np.stack([a,F.SQ*b,c],axis=-1)
+          
+          def asymptotic(form,detg):
+              m=np.empty((len(form),2,2));m[:,0,0]=form[:,0];m[:,1,1]=form[:,2]
+              m[:,0,1]=m[:,1,0]=form[:,1]/F.SQ
+              lam,v=np.linalg.eigh(m);a,b=lam.T
+              active=(a*b/detg < -1.e-7)&(a < -1.e-8)&(b > 1.e-8)
+              ua=np.sqrt(np.maximum(0.,-a));ub=np.sqrt(np.maximum(0.,b))
+              den=np.hypot(ua,ub);den[~active]=1.
+              p=ua[:,None]*v[:,:,0]/den[:,None];q=ub[:,None]*v[:,:,1]/den[:,None]
+              def rank(z):return pack(z[:,0]**2,z[:,0]*z[:,1],z[:,1]**2)
+              return active,rank(p+q),rank(p-q)
+          
+          def project(r,cone,subgradient=False):
+              active,P,M=cone
+              # A trace-zero residual is optimal whenever the starting trace is negative.
+              tr=r[:,0]+r[:,2];tau=np.where(active,np.maximum(-tr,0.),0.)
+              D=P-M;norm=np.sum(D*D,axis=1);v=r+tau[:,None]*M
+              a=np.clip(-np.sum(v*D,axis=1)/np.maximum(norm,1.e-300),0.,tau)
+              b=tau-a;out=v+a[:,None]*D
+              size=F.sizes(out)
+              if not subgradient:return out,size,a,b
+              # Positive/negative eigenprojector when the local increments stay zero.
+              delta=r[:,0]-r[:,2];mix=F.SQ*r[:,1];rad=np.hypot(delta,mix)
+              cs=delta/np.maximum(rad,1.e-300);sn=mix/np.maximum(rad,1.e-300)
+              sg=np.where(tr>=0,1.,-1.)
+              Y=pack(.5*(sg+cs),.5*sn,.5*(sg-cs))
+              paid=(tau>0)&(size>0)
+              Z=out[paid]/(2*size[paid,None])
+              C=np.where((a[paid]>=tau[paid])[:,None],P[paid],M[paid])
+              h=np.sum(Z*C,axis=1);Z[:,0]-=h;Z[:,2]-=h
+              Y[paid]=Z;Y[size<1.e-15]=0.
+              return out,size,a,b,Y
+          CONE
+          cat > fitwaves.py <<'WAVES'
+          import ctypes,hashlib,json,subprocess,sys
+          from pathlib import Path
+          import numpy as np
+          from initial import H,B,F,J,C,S,D
+          from cone_metric import pack,asymptotic,project
+          CAP=np.array([60000.,20000.,800000.])
+          TIMES=(5/256,.015225383132953851,6/256,1/8,.2730435313490123,.51953125,.7566990905482439,1.)
+          def geom(grids):
+              L,curve=C.previous();S.L0=J.repaired(S.L0,S.d,S.k);S.Lo=J.repaired(S.Lo,S.Do,S.Ko)
+              L=J.repaired(L,59,32);Q,_=J.spectral()
+              model=[]
+              for dims in grids:
+                  G,op,dp=J.grid(J.coords(*dims),L,Q)
+                  ref=C.tangent(G,op.baseline(0.)+op.real(curve(0.)))
+                  model.append((G,op,ref))
+              def at(t):
+                  out=[]
+                  for G,op,ref in model:
+                      j=op.baseline(t)+op.real(curve(t));w=C.tangent(G,j)
+                      x=j[:,:,0,:].reshape(-1,3)
+                      n=np.cross(w[:,0],w[:,1]);length=np.linalg.norm(n,axis=1);n/=length[:,None]
+                      b=np.einsum('nki,ni->nk',j[:,:,3:6,:].reshape(-1,3,3),n)
+                      f,p,h=G.W
+                      ii=pack(f*f*b[:,0],f*h*(b[:,1]-p*b[:,0]),h*h*(b[:,2]-2*p*b[:,1]+p*p*b[:,0]))
+                      out.append((x,w,n,ii,F.residual(w,ref),asymptotic(ii,length*length)))
+                  return out
+              return at
+          
+          
+          CODE=r"""
+          #include <math.h>
+          static void basis(double x,double h,int *start,double *v,double *d,double *dd){
+              double y=x/h,f=floor(y),u=y-f,a=1-u;*start=(int)f-1;
+              v[0]=a*a*a/6;v[1]=(3*u*u*u-6*u*u+4)/6;v[2]=(-3*u*u*u+3*u*u+3*u+1)/6;v[3]=u*u*u/6;
+              d[0]=-.5*a*a/h;d[1]=(.5*(3*u*u-4*u))/h;d[2]=(-1.5*u*u+u+.5)/h;d[3]=.5*u*u/h;
+              dd[0]=a/(h*h);dd[1]=(3*u-2)/(h*h);dd[2]=(1-3*u)/(h*h);dd[3]=u/(h*h);
+          }
+          int field(const double *x,const double *w,const double *normal,const double *coef,int n,long N,double h,double*out){
+              long cube=(long)n*n*n;
+              for(long p=0;p<N;p++){
+                  int lo[3];double v[3][4],d[3][4],dd[3][4];
+                  for(int k=0;k<3;k++)basis(x[3*p+k],h,&lo[k],v[k],d[k],dd[k]);
+                  for(int i=0;i<4;i++)for(int j=0;j<4;j++)for(int k=0;k<4;k++){
+                      int id[3]={lo[0]+i,lo[1]+j,lo[2]+k},at[3]={i,j,k};
+                      for(int a=0;a<3;a++)if(id[a]<=-n||id[a]>=n)return 1;
+                      long q=(labs(id[0])*n+labs(id[1]))*n+labs(id[2]);double grad[3],hh[3][3];
+                      for(int a=0;a<3;a++){
+                          int b=(a+1)%3,c=(a+2)%3;
+                          grad[a]=d[a][at[a]]*v[b][at[b]]*v[c][at[c]];
+                          hh[a][a]=dd[a][at[a]]*v[b][at[b]]*v[c][at[c]];
+                          hh[b][c]=hh[c][b]=d[b][at[b]]*d[c][at[c]]*v[a][at[a]];
+                      }
+                      double J[6]={0,0,0,0,0,0};
+                      for(int a=0;a<3;a++){
+                          double u=w[6*p+a],v0=w[6*p+3+a];
+                          J[0]+=u*grad[a];J[1]+=v0*grad[a];J[2]+=normal[3*p+a]*grad[a];
+                          for(int b=0;b<3;b++){
+                              double H=hh[a][b];J[3]+=u*H*w[6*p+b];
+                              J[4]+=u*H*w[6*p+3+b];J[5]+=v0*H*w[6*p+3+b];
+                          }
+                      }
+                      for(int a=0;a<3;a++){
+                          double cc=coef[a*cube+q]*((id[a]>0)-(id[a]<0));
+                          for(int b=0;b<6;b++)out[(p*6+b)*3+a]+=cc*J[b];
+                      }
+                  }
+              }
+              return 0;
+          }
+          """
+          def machine():
+              Path('jets.c').write_text('#include <stdlib.h>\n'+CODE)
+              subprocess.run(['cc','-O3','-march=native','-std=c11','-fPIC','-shared','jets.c','-lm','-o','jets.so'],check=True)
+              op=ctypes.CDLL('./jets.so').field
+              op.argtypes=[ctypes.c_void_p]*4+[ctypes.c_int,ctypes.c_long,ctypes.c_double,ctypes.c_void_p];op.restype=ctypes.c_int
+              return op
+          def field(op,x,w,n,c,k,h):
+              xx,ww,nn,cc=map(np.ascontiguousarray,(x,w,n,c));z=np.zeros((len(x),6,3))
+              code=op(xx.ctypes.data,ww.ctypes.data,nn.ctypes.data,cc.ctypes.data,k,len(x),h,z.ctypes.data)
+              assert code==0;return z
+          def read(w,n,ii,r,jet):
+              du=jet[:,:2];wt=w+du/1.e9;N=np.cross(wt[:,0],wt[:,1]);det=np.sum(N*N,axis=1);N/=np.sqrt(det)[:,None]
+              vec=ii*np.sum(N*(n+jet[:,2]/1.e9),axis=1)[:,None]
+              cur=np.einsum('ni,nai->na',N,jet[:,3:])/1.e9;cur[:,1]*=F.SQ
+              cone=asymptotic(vec+cur,det);R=r+B.lin(w,du)+F.packed(du)/1.e9
+              eff,size,a,b,dual=project(R,cone,True)
+              return R,cone,eff,size,a,b,dual
+          def reduced_matrices(R,cone,eff,size,a,b,dual,power):
+              on,P,M=cone;paid=on&(a+b>0)
+              T=np.array([1.,0.,1.]);I=np.eye(3)
+              E=np.broadcast_to(I,(len(R),3,3)).copy()
+              cp=np.where((b<=0.)[:,None],P,M)
+              E[paid]-=cp[paid,:,None]*T[None,None,:]
+              mid=paid&(a>0.)&(b>0.);v=(P-M)[mid]
+              if mid.any():
+                  v/=np.linalg.norm(v,axis=1)[:,None]
+                  E[mid]-=v[:,:,None]*np.einsum('ni,nij->nj',v,E[mid])[:,None,:]
+              weights=.0003+(size/(size.max()+.003))**power
+              return weights[:,None,None]*(.22*(E.transpose(0,2,1)@E)+.78*dual[:,:,None]*dual[:,None,:])
+          def solve_step(A,w,jet,R,M,power):
+              G,active,ncol=D.jac(A,w+jet[:,:2]/1.e9);T=G.T.tocsr()
+              sq=G.copy();sq.data**=2
+              diag=sq.T@np.diagonal(M,axis1=1,axis2=2).T.ravel()
+              ridge=3.e-6+1.e-6*diag;inv=1./(diag+ridge)
+              def wt(z):
+                  return np.einsum('nij,nj->ni',M,z.reshape(3,-1).T).T.ravel()
+              def normal(z):return T@wt(G@z)+ridge*z
+              rhs=-T@wt(R.T.ravel());x=np.zeros_like(rhs);r=rhs.copy()
+              z=inv*r;p=z.copy();energy=r@z
+              for it in range(106):
+                  hp=normal(p);alpha=energy/(p@hp+1.e-27)
+                  x+=alpha*p;r-=alpha*hp;z=inv*r
+                  new=r@z;p=z+new/(energy+1.e-27)*p;energy=new
+              out=np.zeros(ncol);out[active]=x
+              return out.reshape(3,-1)
+          def summary(data):
+              R,cone,eff,v,a,b,_=data;i=int(np.argmax(v))
+              return dict(peak=float(v[i]),physical=F.all_size(R),negative=int(cone[0].sum()),nodes=len(v),
+                          worst=i,worst_negative=bool(cone[0][i]),max_trace=float(np.max(a+b)))
+          def run(it):
+              at=geom([(113,83,107,.317),(187,137,157,.621)]);t=TIMES[it];train,held=at(t)
+              x,w,n,ii,r,_=train;xx,ww,nn,II,rr,_=held
+              op=machine();base=np.zeros((len(x),6,3));other=np.zeros((len(xx),6,3))
+              initial=summary(read(ww,nn,II,rr,other));stages=[];spent=np.zeros(3);archive={}
+              for lev,(h,share) in enumerate(((.24,.28),(.135,.48),(.08,.63),(.048,.78),(.031,1.))):
+                  k,A=B.operators(x,w,h);c=np.zeros((3,k**3));curr=base.copy();rem=share*(CAP-spent);hist=[]
+                  for p in (2,5,10,20,36):
+                      R,cone,eff,val,a,b,Y=read(w,n,ii,r,curr)
+                      M=reduced_matrices(R,cone,eff,val,a,b,Y,p)
+                      dc=solve_step(A,w,curr,R,M,p)
+                      old=B.budget(c,k,h);top=B.budget(c+dc,k,h);margin=np.maximum(0.,rem-old)
+                      limit=min(1.,float(np.min((margin+1.e-26)/(np.maximum(margin,top-old)+1.e-26))))
+                      step=field(op,x,w,n,dc,k,h);best=val.max();alpha=0.
+                      for s in (1/512,1/128,1/32,.125,.25,.5,.75,1.):
+                          z=curr+(limit*s)*step
+                          value=read(w,n,ii,r,z)[3].max()
+                          if value<best:alpha=s*limit;best=value
+                      c+=alpha*dc;curr+=alpha*step;hist.append([float(best),float(alpha)])
+                  del A
+                  spent+=B.budget(c,k,h);assert np.all(spent<=CAP*1.00000002)
+                  base=curr;other+=field(op,xx,ww,nn,c,k,h)
+                  measured=summary(read(ww,nn,II,rr,other));archive['c%d'%lev]=c
+                  stages.append(dict(h=h,fit=hist,held=measured,spent=spent.tolist()))
+                  print('WAVE_SPLINE_LEVEL',t,h,json.dumps(stages[-1]),flush=True)
+              out=Path('spline-%d.json'%it);out.write_text(json.dumps(dict(t=t,initial=initial,levels=stages),separators=(',',':'))+'\n')
+              words=Path('spline-%d.npz'%it);np.savez_compressed(words,t=t,**archive)
+              print('WAVE_SPLINE_DONE',it,hashlib.sha256(out.read_bytes()).hexdigest(),hashlib.sha256(words.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(sys.argv[1]))
+          WAVES
+          python -u fitwaves.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2291-asymptotic-spline-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/spline-${{ matrix.part }}.json
+            ${{ runner.temp }}/spline-${{ matrix.part }}.npz
