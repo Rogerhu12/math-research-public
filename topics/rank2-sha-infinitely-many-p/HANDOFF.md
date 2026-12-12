@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d577670b46ab262d7a89af4129c765e1bff77ced
+最近读过的提交：5d2a373adb5f13dfc395d0fc0f7a94eeb22a5d85
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2409 两型正则周期最低赋值为 $s_r$。R2413–29 真整环类�
 
 ## 新增数学结论
 
-### R2443：The native wild period paired with its inverse and a fixed-weight test for ordinary degree two
-
-普通真 $\Theta\Theta^*=c_rK_0K_0^*$ 在单位圆盘恒等。用 BHKO 的 $\mu$ 消失可得 $\lambda_\Theta=\lambda_{\rm Katz}=2\lambda_{\rm unary}$。任一固定正 $k$ 的 Teich 修正临界 Katz 值赋值恰为 $2(1+v_r k)$ 等价于 $\lambda=2$。[完整证明](results/R2443-the-native-wild-period-paired-with-its-inverse-and-a-fixed-weight-test-for-ordinary-degree-two.md)。
-
 ### R2444：The ordinary original period is the exact minimum degree of a placewise point realization
 
 任意 $L/K$ 的普通单槽，单侧实际点标零后原评价为通常主部的全对偶，局部模实际点阶的最大值恰为受限通常阶。几乎所有度一位可由逐处任择 $L$ 点实现等价于在 $L$ 主化，原阶 $p^a$ 类所需最低相对次数正好 $p^a$。[完整证明](results/R2444-the-ordinary-original-period-is-the-exact-minimum-degree-of-a-placewise-point-realization.md)。
+
+### R2445：A strict and a relaxed place give an integral Pfaffian modulo the full tame norm even at anomalous conductors
+
+对充分大的分裂研究素数 $r$，允许 $r\mid\#E(\mathbf F_q)$ 的分裂辅助 $q$。一侧严格、共轭侧放宽给真正交替方阵，增广核秩为原余秩，残余阶至少原 Selmer 维数。商去 $q$ 的整范数元后，原标记 CM 元为此 Pfaffian 平方乘单位。用分裂处等变主猜想及局部锥行列式，未除异常欧拉因子。[完整证明](results/R2445-a-strict-and-a-relaxed-place-give-an-integral-pfaffian-modulo-the-full-tame-norm-even-at-anomalous-conductors.md)。

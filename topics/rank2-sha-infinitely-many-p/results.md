@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2445（A strict and a relaxed place give an integral Pfaffian modulo the full tame norm even at anomalous conductors）**。对充分大的分裂研究素数 $r$，允许 $r\mid\#E(\mathbf F_q)$ 的分裂辅助 $q$。一侧严格、共轭侧放宽给真正交替方阵，增广核秩为原余秩，残余阶至少原 Selmer 维数。商去 $q$ 的整范数元后，原标记 CM 元为此 Pfaffian 平方乘单位。用分裂处等变主猜想及局部锥行列式，未除异常欧拉因子。[完整证明](results/R2445-a-strict-and-a-relaxed-place-give-an-integral-pfaffian-modulo-the-full-tame-norm-even-at-anomalous-conductors.md)。
+
 - **R2444（The ordinary original period is the exact minimum degree of a placewise point realization）**。任意 $L/K$ 的普通单槽，单侧实际点标零后原评价为通常主部的全对偶，局部模实际点阶的最大值恰为受限通常阶。几乎所有度一位可由逐处任择 $L$ 点实现等价于在 $L$ 主化，原阶 $p^a$ 类所需最低相对次数正好 $p^a$。[完整证明](results/R2444-the-ordinary-original-period-is-the-exact-minimum-degree-of-a-placewise-point-realization.md)。
 
 - **R2443（The native wild period paired with its inverse and a fixed-weight test for ordinary degree two）**。普通真 $\Theta\Theta^*=c_rK_0K_0^*$ 在单位圆盘恒等。用 BHKO 的 $\mu$ 消失可得 $\lambda_\Theta=\lambda_{\rm Katz}=2\lambda_{\rm unary}$。任一固定正 $k$ 的 Teich 修正临界 Katz 值赋值恰为 $2(1+v_r k)$ 等价于 $\lambda=2$。[完整证明](results/R2443-the-native-wild-period-paired-with-its-inverse-and-a-fixed-weight-test-for-ordinary-degree-two.md)。
