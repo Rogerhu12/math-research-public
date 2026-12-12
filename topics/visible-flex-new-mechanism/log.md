@@ -421,3 +421,5 @@
 - 2026-12-12 10:47:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整时接缝真下降](results/R940-strict-decrease-of-any-small-whole-time-cauchy-mismatch-with-the-exterior-held-fixed.md) 实外环固定，三闭合余为二阶；整边全时小非零法导差都可用单一g内改的精确盘族真降。缺统一步长、真实远端接入。
 
 - 2026-12-12 10:50:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 [118真极盘整时控制](results/R940-exact-finite-boundary-observations-on-the-two-actual-isometric-caps-of-the-118-interval-motion.md) 原混合靶上取严格单调极两喷；两极盘同g精确，改任意小内片共同g可同时指定任意有限边点及时刻的小法导。整球914 ppm、管≥.29872、双宏保留。待外环精确及统一步长。
+
+- 2026-12-12 10:52:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[双谱投影五姿](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#projecting-both-tensor-eigenvalues-with-the-true-two-level-middle-held-fixed) 同g第五层选点6.673→4.766 ppm，最大焦.997345，另靶五次6.242 ppm。续全域、显式焦约束。 工作流接入140角字段的5.38 ppm全域检验。
