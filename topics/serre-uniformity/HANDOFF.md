@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：08f3fb4af3daf6b68c6933d178f781e555230046。
+最近读过 README 的提交：46ba4ee382445e807b00302774728d1c5f693257。
 
 ## 近期已证明
+
+- [**R2119-the-binary-sign-at-ring-exponent-two-with-the-ternary-division-marking**](results/R2119-the-binary-sign-at-ring-exponent-two-with-the-ternary-division-marking.md) 已证明。K=Q(√−3) 的符号分划乘积在三处未歧、二处为 χ₋₄ 的限制乘任意温三次时，也得到每个惰性层的不可约奇异重数和素数二择一。用二处基导子二的最后幺幂字符实现符号，恒等配对中两个非正规化子双陪集的系数为四，无需范数七算子。
 
 - [**R2119-the-actual-three-adic-rank-of-the-rotation-and-partition-inertias**](results/R2119-the-actual-three-adic-rank-of-the-rotation-and-partition-inertias.md) 已证明。K=Q(√−3) 时完全确定三处旋转与分划两个惯性特征的秩。二者非零且成比例恰在 v₃(J)=4 且 J/81≡−1 模三，或 v₃(J)≥6 被三整除且单位部分 ≡±7 模九。还给出各自消失及独立的全部行，从而在许多真实赋值条件下直接选出必须有奇异素因子的正接触方向。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-high-three-part-obstruction-in-each-individual-principal-series**](results/R2119-a-high-three-part-obstruction-in-each-individual-principal-series.md) 已证明。三幂部分 P=3^{v₃(p+1)} 超过 C·4^{ω(d)}log⁷p 时，每一个指数 ≤p^{1/3} 的主系列单独就必须有 ≫p/(4^{ω(d)}log⁴p) 个系统被导子击中。包括 d=1,2。取两组三进余类后各自在特征零反演，正规化子项因每个纤维除三后仍被三整除而消失。
 
-- [**R2119-retaining-three-power-angular-fibres-at-the-entire-actual-conductor**](results/R2119-retaining-three-power-angular-fibres-at-the-entire-actual-conductor.md) 已证明。对两种实际配对，固定角指数模 B=3^b 的一个单位余类，把该余类的全部三幂共轭列先反演为 H 个整示性列。保留 dH 个角坐标，N/(dH)≤108B，不再因高三幂而坍缩。完整导子上的分解水平项变为两个加权平移。坏剩余分量的总秩损失仍只计一次，允许两边余类不同。
-
 ## 当前缺口和工作文件
 
-局部秩不能决定两处相对取向的全局符号。极点深度不全为偶数和二处不匹配时仍有额外二次项。
+三处野分歧与二处深符号同时出现时，现有低型未给出这一配对。奇深真极点还会贡献其他二次局部字符。
 
-分析二进三次惯性与二挠符号的精确关系，进一步去掉正接触定理中的附加二进假设。
+确定原曲线何时产生这一个二进修正，结合三进秩表写出不依赖抽象局部字符的结论。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
