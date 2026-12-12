@@ -39,3 +39,5 @@
 - [R2730](results/R2730-separate-strict-decreases-on-each-of-the-two-interior-slabs.md) 第 8 和第 13 时段各自的全时真峰值均连续两次严格下降。第 13 段的十六次实物在一个肩点超过 25.18 ppb，改钟后全段低于 20。
 
 - [R2288](results/R2288-a-strict-full-sphere-metric-improvement-at-every-clock-of-an-early-physical-interval.md) 原初面七姿态六次运动在 .01522538 至 5/256 的每个时刻，整球误差均从高于 2.41775 降至低于 2.38010 ppb。
+
+- [R2601](results/R2601-two-fixed-reference-meridian-steps-give-full-time-radial-gram-error-below-double-precision.md) 原整球同初面两次三维位置积分，全时径向相对误差低于 2.5e−18，另两项有有限时间检验法。
