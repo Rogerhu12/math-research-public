@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-exact-cancellation-at-each-pole-in-the-full-precision-angular-condition**](results/R2119-exact-cancellation-at-each-pole-in-the-full-precision-angular-condition.md) 已证明。好超奇异二扭分支的全精度 Hilbert 测度条件不需要 j 整。每个真极点上方所有素位的 tame 符号和逐个为零，含任意接近有理轴的成对方向。非水平项对本原行的斜率乘积在整数上抵消，水平项用实际局部反射配对。
+
+局部条件已对任意分母成立，尚需判断是否在一般局部提升上非平凡。缺陷三、四、六仍需其他输入。 检验角积分中可能存活的高阶分量，并确定各素数塔实际局部指数。
+
 [**R2119-a-single-integral-generator-for-the-entire-scalar-hilbert-measure-test**](results/R2119-a-single-integral-generator-for-the-entire-scalar-hilbert-measure-test.md) 已证明。每个好超奇异有理局部提升上，所有倍点归一化差在标量 Iwasawa 代数上有同一个显式整生成元。由二至 p−2 倍的二阶差生成整个权二消没理想。全精度加权积分的所有检验等价于单个函数 f₂² f₃ 的自配对，任意逼近有理轴也成立。
 
 已消去检验中的两个自由倍点参数。仍需决定这个单一函数的所有加权积分能否识别原曲线，特别是与实际极点的关系。 按同一 Weil 标架计算全部极点处的 tame 总和，研究消去后局部测度还给出什么限制。
