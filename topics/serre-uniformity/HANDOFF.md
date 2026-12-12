@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：d00c3dd219c774d905832078850cf947c228346e。
+最近读过 README 的提交：03787d846eb4c81e17429498e3b92c048295b460。
 
 ## 近期已证明
+
+- [**R2119-the-two-possible-common-characters-with-the-full-small-division-towers**](results/R2119-the-two-possible-common-characters-with-the-full-small-division-towers.md) 已证明。大异常素数诸塔与全部小素数塔在阿贝尔闭包上的公共商，非平凡时必给同一个高斯或判别式 −8 二次域上的二次配对，或判别式 −3 域上涉及实际三挠射影 S₃ 商的三次关系。后一种大支撑已迫使 j 整。
 
 - [**R2119-a-short-integral-correspondence-for-many-matched-regular-types-at-a-composite-level**](results/R2119-a-short-integral-correspondence-for-many-matched-regular-types-at-a-composite-level.md) 已证明。在任意无平方复合标记 n 的全部行列式分支上，对单个有限型内 t 个实际秩零系统，证明原实尖高度至多 n^{2+o(1)}/t 加上首系数代价。允许任意实际标记子群及其二次角色、二处旧 Steinberg，辅助尖系的中心投影直接消去每个尖点。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-simultaneous-transitivity-on-all-primitive-torsion-with-one-large-exceptional-prime**](results/R2119-simultaneous-transitivity-on-all-primitive-torsion-with-one-large-exceptional-prime.md) 已证明。存在绝对常数 B。若有理非 CM 曲线有一枚超过 B 的非满素数，则在每一个正整数 n 的所有本原挠点上同时传递，不论 j 是否有分母。每个单点域、横坐标域和循环子群域均达到最大次数。证明在同一真实尖以投影交项的精确平均排除所有辅助层失败。
 
-- [**R2119-no-primitive-auxiliary-frequency-at-a-true-pole-with-any-even-central-character**](results/R2119-no-primitive-auxiliary-frequency-at-a-true-pole-with-any-even-central-character.md) 已证明。固定 m>1，非整 j 的大异常素数迫使原 Galois 像在每个真实 Tate 标架下所有偶中心的 m 阶本原协向量不变函数，其仿射本原加法 Fourier 系数精确为零。采用对偶标记，使中心与模曲线上的钻石算子相符。
-
 ## 当前缺口和工作文件
 
-需要把二次及三次共同商分别落实为首系数不小的局部型，并在同一实际原点取得足够多的秩零系统。
+仍须同时处理支撑无界的二商和三商，尤其要在整点上得到严格小于共同域周期下界的高度上界。
 
-先用二处符号及同时主系处理共同二次商，再在三处用有限尖系消除反射项抵消。
+在三处固定一个尖系计数中心非零系统，对唯一存活的旋转方向定量下界。再与二商一起交给复合标记的短整对应。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
