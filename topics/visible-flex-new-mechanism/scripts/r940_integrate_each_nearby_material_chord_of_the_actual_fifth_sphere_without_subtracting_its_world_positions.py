@@ -69,7 +69,7 @@ def contact(z,z0,r,cy,q,t,shape,old):
             raise ArithmeticError('unrelated distinct material points coincide')
         if len(close):
             a=ii[close];b=jj[close];delta=dp[close]
-            rows=[indexed[int(i),int(j)] for i,j in zip(a,b)];B,diff=np.asarray(rows).T
+            near_values=[indexed[int(i),int(j)] for i,j in zip(a,b)];B,diff=np.asarray(near_values).T
             maxdiff=max(maxdiff,float(diff.max()));near_count+=len(B);maxratio=max(maxratio,float(max(B)))
             j=int(np.argmax(out[close]))
             changed.append(dict(p=q[a[j]].tolist(),q=q[b[j]].tolist(),material_distance=float(h[close[j]]),
@@ -84,3 +84,17 @@ def contact(z,z0,r,cy,q,t,shape,old):
                           worst_raw_pair=max(changed,key=lambda a:a['direct']) if changed else None)
     values=values.copy();values[2]=max(.86,float(peak.max()))
     return values,before
+
+
+def check_on_unit_sphere():
+    """Keep ordinary row indices independent of the integrated nearby pairs in each spatial block."""
+    tau=2*np.pi
+    def sphere(t,q):
+        y,u=q.T;a=tau*u;c=np.cos(a);s=np.sin(a);cy=np.cos(y);sy=np.sin(y);zero=np.zeros_like(y)
+        return np.stack((np.c_[sy*c,sy*s,cy],np.c_[cy*c,cy*s,-sy],tau*np.c_[-sy*s,sy*c,zero],
+                         np.c_[-sy*c,-sy*s,-cy],tau*np.c_[-cy*s,cy*c,zero],
+                         tau*tau*np.c_[-sy*c,-sy*s,zero]),axis=1)
+    q=np.array([[.46,.2],[.46+1e-12,.2],[.37,.27],[.49,.208]])
+    z=sphere(0.,q);v,a=contact(z,z,.91,lambda zz:(0.,{}),q,0.,sphere,None)
+    if a['secants']['near_orders']!=2 or abs(v[2]-.91)>1e-10 or max(abs(a['dscore']-.91))>1e-10:
+        raise ArithmeticError(('near and ordinary unit-sphere contacts',v,a['dscore']))
