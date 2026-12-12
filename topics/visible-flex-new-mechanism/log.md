@@ -365,3 +365,5 @@
 - 2026-12-12 04:27:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[九个完整实姿](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#two-separately-optimized-physical-disks-on-opposite-sides-of-disk-nine) 第4组独谱.00045120、焦.99227，新增腰差.34473/.64767。验区间；第5组外支焦1.00366。
 
 - 2026-12-12 04:28:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[非径向整球实算](notes/R940-polynomial-gauss-fields-on-the-entire-moving-three-mirror-sphere.md#turning-the-metric-with-longitude-in-the-full-polynomial-fit) Gauss峰.28006、RMS .026684，腰高频误.000334、末标.8977956。接六分量。
+
+- 2026-12-12 04:24:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[共形球双经线](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#reconstructing-both-actual-planar-traces-in-the-whole-sphere-fit) 原极高2.38，实改后滚球需1.50319、焦1.0259。须全经度计实位。

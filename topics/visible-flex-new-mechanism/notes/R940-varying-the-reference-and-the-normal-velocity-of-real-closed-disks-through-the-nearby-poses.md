@@ -313,3 +313,22 @@ Use the separate angular check with azimuth parameter 247 and the 23 offsets per
 |5|0.463447421|1.12154842|0.000460649604|1.00365548|1.49308413|0.896832603|
 
 Worst best relative derivative discrepancy 6.65220228e-8. The fourth and fifth columns select output 4 as a wider successful sample after two focal excursions. Its scale is .952793394541. The waist differences at first turns .61459370 and 1.06490683 are .34473228 and .64767470, straddling .52855267 at the original inner turn. Check this object in intervals. Output 5 has a further useful separation but the outer additional disk violates the focal test on the audit. Retain that object for a joint repair with more intermediate physical fields.
+
+## Reconstructing both actual planar traces in the whole sphere fit
+
+**Numerical evidence.** Return to the degree $(24,32)$ output of the hard turn fit. On a geodesic fixed by either material mirror the transverse connection and mixed normal entry vanish. Use increasing latitude $v$, density $b=\sqrt f$, radial curvature $l=H+B_{11}/f$ in the round orthonormal convention and $\theta(v)=\int_0^v b l$. The two position coordinates are
+$$
+       x=x_0-\int_0^v b\sin\theta,\qquad z=\int_0^v b\cos\theta.
+$$
+Compute the two $x_0$ from the actual waist turn. The end $x$ must vanish, the two heights must agree and the angle should be $\pi/2$ on the increasing branch. The tangent ball budget at the initial position is the maximum of $R+|(x-R\cos\theta,z-R\sin\theta)|$. Charge these quantities, $\cos\theta$, $x-R\cos\theta$ and an area target simultaneously with the old terms. The last area targets 30 and 29.5 are steering choices. They are not necessary cutoffs. Differentiate the angular and radial integrals in the same objective.
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/be5541fc9a922a8e36e6a07803a5ac3966c580ac/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/be5541fc9a922a8e36e6a07803a5ac3966c580ac/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48928693394. Input annulus/scalar-2.npz SHA-256 793f9303fdd3a5a2083aac1920f114e16a2630fd3be4ac0104403a3f55d0b749 from archive 16597115478 SHA-256 e8c57b1adf582037241981b9de5366385310af6c6bf79d83d39959d6cd2c8af1. Output archive 16597802284 SHA-256 0cdf275fae92f765cceb3e87421e940d415a50d05a33f9e8e4784deb0f01655d. scalar-0.npz SHA-256 06d7b932e5bf31406abb7a4e939b5528c65dd4a04497340f97a8e7dd1563a0f1, scalar-1.npz SHA-256 78395f105ddcd293924d2a937ecc4b0781a8fb1ef69e1948411f0ae513aae97e. 
+
+The original proposed meridian length was 3.2724560. At time zero its two integrations give heights 2.3816495 and 2.3802701. This misses the initial radius budget badly despite the small rim errors. Here are the independent values for 79 half-clock samples (and the listed time-zero ball test) after changing the metric and the fields.
+
+|degrees|area|meridian length|ball budget|pole horizontal error|height mismatch|turn error|peak absolute Gauss error|focal ratio|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+|24, 32|25.704041|2.2656010|1.5295951|0.030771437|0.017546295|0.030170505|0.59028972|1.0353776|
+|28, 36|26.374769|2.2767423|1.5031814|0.027409120|0.012306471|0.033665835|0.58948033|1.0258988|
+
+The worst best relative derivative discrepancy is 1.407e−7. The last waist trace error is below 7.969e−7 but the initial ball still exceeds 1.49345 and the proposed form exceeds the focal threshold. The minimum cosine was about −.0335914 and the sampled signed cylinder margin reached −.017010. The spatial $|E|$ peak is at time zero near latitude coordinate $z=.0879491$ and longitude zero. Reducing the radius excess here substantially worsened Gauss. These are two actual transported plane curves per time. No intervening surface or pole closure is inferred from them. Continue with the integral position defects for the full range of longitudes.
