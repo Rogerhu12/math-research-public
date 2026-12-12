@@ -1,4 +1,4 @@
-name: Correct the actual residual peaks of the fixed B sphere at .972 and 1 using compact mirror-symmetric Cartesian position fields
+name: Solve the fixed B sphere at the two remaining clocks with local tensor-product material splines and nodal frame preconditioning
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -987,127 +987,144 @@ jobs:
               fit=z[d>.037*(a[ix]-a[ix-1])]
               return np.sort(np.r_[0.,np.repeat(knots[1:-1],3),fit*h,h])
           Q=np.pi/2
-          def poly(s,k):
-              a=np.zeros(k+7);a[k::2]=[1.,-3.,3.,-1.]
-              B=[]
-              for i in range(3):
-                  B.append(np.where(abs(s)<1,np.polynomial.polynomial.polyval(np.clip(s,-1,1),a),0.))
-                  a=np.polynomial.polynomial.polyder(a)
-              return B
-          def angular(v,c,h,k,axis):
-              p0=-1 if axis==1 else 1;p1=-1 if axis==0 else 1
-              out=np.zeros((3,len(v)))
-              for shift in (-1,0,1):
-                  phase=float(p0*p1)**shift
-                  for center,scale in ((2*shift+c,phase),(2*shift-c,phase*p0*(-1)**k)):
-                      if center+h<0 or center-h>1:continue
-                      out+=scale*np.asarray(poly((v-center)/h,k))
-              out[1]/=Q*h;out[2]/=(Q*h)**2
-              return out
-          def patch_radial(s,c,h,k,scale):
-              a,ar,arr=poly((s-c)/h,k);return a,ar/(scale*h),arr/(scale*h)**2
-          def gram3(F,O):
-              a=O.a[:,:,None]*F[:,:,1];b=O.d[:,:,None]*(F[:,:,2]-O.c[:,:,None]*F[:,:,1])
-              dg=togram(F)-O.ref
-              E,M,G=np.moveaxis(dg,-1,0);H=np.stack((O.a**2*E,O.a*O.d*(M-O.c*E),O.d**2*(G-2*O.c*M+O.c**2*E)),axis=-1)*1e9
-              return H,a,b
-          def spectral(H):
-              return abs(.5*(H[...,0]+H[...,2]))+np.hypot(.5*(H[...,0]-H[...,2]),H[...,1])
-          class Local:
-              def __init__(self,grid,terms):
-                  x,y,q=grid;self.ns=len(x);self.r=np.r_[x/X,y];self.q=q/Q;self.grid=grid;self.terms=terms
-              def factors(self,t,axis,s,v):
-                  side,c,e,h,k,m,n=t;scale=X if side==0 else geom.R
-                  a,ar,arr=patch_radial(s,c,h,m,scale);b,bq,bqq=angular(v,e,k,n,axis)
-                  return a,ar,arr,b,bq,bqq,scale
-              def add(self,vec):
-                  N=len(self.r);V=np.zeros((N,len(self.q),6,3))
-                  for term,ctrl in zip(self.terms,np.asarray(vec).reshape(-1,3)):
-                      side,c,e,h,k,m,n=term
-                      ix=np.flatnonzero((abs(self.r-c)<h)&((np.arange(N)>=self.ns)==bool(side)))
-                      if not len(ix):continue
-                      iy=np.flatnonzero((abs(self.q-e)<k)|(self.q+e<k)|(2-self.q-e<k))
-                      if not len(iy):continue
-                      s=self.r[ix];v=self.q[iy];r=np.maximum(s*geom.R,1e-300)[:,None]
-                      for axis,w in enumerate(ctrl):
-                          if w==0.:continue
-                          a,ar,arr,b,bq,bqq,scale=self.factors(term,axis,s,v)
-                          a=a[:,None];ar=ar[:,None];arr=arr[:,None]
-                          z=a*b;dq=a*bq;dr=ar*b;rr=arr*b;rq=ar*bq;qq=a*bqq
-                          if side:dq/=r;rq=(rq-dq)/r;qq=qq/r**2+dr/r
-                          h0=np.stack((z,dr,dq,rr,rq,qq),axis=2)
-                          V[ix[:,None],iy,:,axis]+=h0*(w*1e-11*h*scale)
-                  return V
-              def matrix(self,ri,qi,w1,w2,sg,O,U,V):
-                  S=self.r[ri];v=self.q[qi];side0=ri>=self.ns;n=len(ri)
-                  vals=np.zeros((n,len(self.terms)*3));v0=w1[:,None]*U[ri,qi]+w2[:,None]*V[ri,qi]
-                  fr=w1*O.a[ri,qi]-w2*O.d[ri,qi]*O.c[ri,qi];fq=w2*O.d[ri,qi]
-                  for i,term in enumerate(self.terms):
-                      side,c,e,h,k,m,n0=term
-                      valid=(side0==bool(side))&(abs(S-c)<h)&((abs(v-e)<k)|(v+e<k)|(2-v-e<k))
-                      ii=np.flatnonzero(valid)
-                      if not len(ii):continue
-                      ss=S[ii];vv=v[ii]
-                      for axis in range(3):
-                          a,ar,_,b,bq,_,scale=self.factors(term,axis,ss,vv)
-                          dq=a*bq
-                          if side:dq/=ss*geom.R
-                          vals[ii,3*i+axis]=.02*h*scale*sg[ii]*v0[ii,axis]*(fr[ii]*ar*b+fq[ii]*dq)
-                  return vals
-          def maxima(E,grid):
-              x,y,q=grid;out=[]
-              for l,r in ((0,len(x)),(len(x),len(x)+len(y))):
-                  for zz in np.array_split(np.arange(l,r),18):
-                      for aq in np.array_split(np.arange(len(q)),13):
-                          ii,jj=np.unravel_index(E[np.ix_(zz,aq)].argmax(),(len(zz),len(aq)))
-                          out.append((int(zz[ii]),int(aq[jj])))
-              return np.array(out,dtype='i8')
-          def choose(T,E,stage,target):
-              x,y,q=T.grid;s=np.r_[x/X,y];v=q/Q
-              labs=maxima(E,T.grid)
-              candidate=sorted((E[i,j],int(i>=len(x)),s[i],v[j]) for i,j in labs)
-              centers=[]
-              forced=[(0,.8655349699471457/X,1.3804549777313122/Q),(1,.7659756427843369,.0244285911511896/Q)] if target==.972 else [(1,.8868,.763/Q)]
-              for side,c,e in forced+[(si,c,e) for val,si,c,e in reversed(candidate)]:
-                  if not .001<c<.999 or any(si==side and abs(c-r)<(.013 if stage else .024) and abs(e-t)<(.052 if stage else .11) for si,r,t in centers):continue
-                  centers.append((side,float(c),float(e)))
-                  if len(centers)==(22 if stage else 16):break
-              pars=((.0045,.029),(.013,.069)) if stage else ((.014,.062),(.032,.13))
-              terms=[]
-              for side,c,e in centers:
-                  for h,k in pars:
-                      h=min(h,.9*min(c,1-c))
-                      for m,n in ((0,0),(1,0),(0,1)):
-                          terms.append((side,c,e,h,k,m,n))
-              return terms
-          def runfit(T,F,stage,target):
+          from scipy import sparse
+          from scipy.sparse.linalg import splu
+          def cardinal(z):
+              a=np.abs(z);v=np.maximum(2-a,0);sg=np.sign(z)
+              return (np.where(a<1,2/3-a*a+.5*a**3,v**3/6),
+                      np.where(a<1,-2*z+1.5*z*a,-.5*sg*v**2),
+                      np.where(a<1,-2+3*a,v))
+          def table(s,n,angular,axis,scale):
+              u=s*n;l=np.floor(u).astype('i8')[:,None]+np.arange(-1,3)
+              val=cardinal(u[:,None]-l);mask=np.ones(l.shape)
+              if angular:
+                  p0=-1 if axis==1 else 1;p1=-1 if axis==0 else 1
+                  mask=np.where(l<0,p0,np.where(l>n,p1,1));l=np.where(l<0,-l,np.where(l>n,2*n-l,l))
+                  if p0<0:mask=np.where(l==0,0,mask)
+                  if p1<0:mask=np.where(l==n,0,mask)
+              else:
+                  mask=(l>=2)&(l<=n-2);l=np.clip(l,0,n)
+              return l,[a*mask*(n/scale)**k for k,a in enumerate(val)]
+          def material_basis(s,n,angular,axis,scale):
+              l,V=table(s,n,angular,axis,scale)
+              row=np.broadcast_to(np.arange(len(s))[:,None],l.shape).ravel()
+              return [sparse.csr_matrix((v.ravel(),(row,l.ravel())),shape=(len(s),n+1)) for v in V]
+          def defect(F,O):
+              g=togram(F)-O.ref;e,f,h=np.moveaxis(g,-1,0);w=O.c
+              return 1e9*np.stack((O.a**2*e,np.sqrt(2.)*O.a*O.d*(f-w*e),O.d**2*(h-2*w*f+w*w*e)),axis=-1)
+          def radius(H):
+              a,b,d=H.T;return abs((a+d)/2)+np.hypot((a-d)/2,b/np.sqrt(2.))
+          def active(x,y,q,sig,n,m,limit):
+              ix=[];full=[]
+              for side,s in enumerate((x/X,y)):
+                  P=np.zeros((n+1,m+1));offset=0 if not side else len(x);v=sig[offset:offset+len(s)]
+                  ir=np.clip(np.rint(s*n).astype(int),0,n);ia=np.clip(np.rint(q*m/Q).astype(int),0,m)
+                  np.maximum.at(P,(ir[:,None],ia[None,:]),v)
+                  from scipy.ndimage import maximum_filter
+                  # Every chosen control has ell-infinity support two grid steps, including the mirrored edge.
+                  score=maximum_filter(P,size=(3,3));score[:2]=0;score[-2:]=0
+                  sel=np.argpartition(score.ravel(),-limit)[-limit:];sel=sel[score.ravel()[sel]>.002]
+                  chosen=np.zeros(P.shape,dtype=bool);chosen.flat[sel]=True
+                  u=np.full(P.shape,-1,dtype='i4');u[chosen]=np.arange(chosen.sum())+sum(len(z) for z in ix)
+                  ix.append(np.flatnonzero(chosen));full.append(u)
+              return ix,full
+          def labels(x,y,q,sig,n,m,keys):
+              out=[]
+              for side,s in enumerate((x/X,y)):
+                  off=0 if not side else len(x);P=sig[off:off+len(s)];N,L=P.shape
+                  ir=np.minimum(np.rint(s*n).astype(int),n);ia=np.minimum(np.rint(q*m/Q).astype(int),m)
+                  from scipy.ndimage import maximum_filter
+                  support=maximum_filter((keys[side]>=0).astype('i1'),size=(5,5))[ir[:,None],ia[None,:]]
+                  idx=np.flatnonzero(support)
+                  if not len(idx):continue
+                  r,c=np.unravel_index(idx,(N,L));g=(np.minimum(np.floor(s[r]*2*n),2*n).astype(int)*(2*m+1)+np.minimum(np.floor(q[c]*2*m/Q),2*m).astype(int))
+                  z=np.lexsort((-P[r,c],g));gg=g[z];sel=z[np.r_[True,gg[1:]!=gg[:-1]]]
+                  # Preserve an independent ordinary-density sampling in every active radial strip.
+                  ix=np.unique(np.r_[sel,np.arange(0,len(idx),17)])
+                  out.append(np.column_stack((r[ix]+off,c[ix])))
+              return np.concatenate(out).T
+          def tangent(s,v,side,axis,n,m,ids,N):
+              scale=geom.R if side else X;rr,rv=table(s,n,False,axis,scale);qq,qv=table(v,m,True,axis,Q)
+              j=ids[rr[:,:,None],qq[:,None,:]];keep=j>=0
+              ii=np.broadcast_to(np.arange(len(s))[:,None,None],j.shape)[keep];jj=j[keep]
+              a=rv[1][:,:,None]*qv[0][:,None,:];b=rv[0][:,:,None]*qv[1][:,None,:]
+              if side:b=b/np.maximum(s*geom.R,1e-100)[:,None,None]
+              return [sparse.csr_matrix((z[keep],(ii,jj)),shape=(len(s),N)) for z in (a,b)]
+          def jet(grid,coef):
+              x,y,q=grid;_,nr,mm,ax=coef.shape;n=nr-1;m=mm-1;ret=[]
+              for side,s in enumerate((x/X,y)):
+                  scale=X if not side else geom.R;R=material_basis(s,n,False,0,scale);out=np.empty((len(s),len(q),6,3))
+                  r=np.where(s>0,s*geom.R,1.)[:,None]
+                  for h in range(3):
+                      A=material_basis(q/Q,m,True,h,Q);C=coef[side,:,:,h]*1e-11
+                      def at(j,k):return (A[k]@(R[j]@C).T).T
+                      pos,dr,dq,rr,rq,qq=(at(j,k) for j,k in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2)))
+                      if side:
+                          dq=dq/r;rq=(rq-dq)/r;qq=qq/r**2+dr/r
+                      out[:,:,:,h]=np.stack((pos,dr,dq,rr,rq,qq),axis=-1)
+                  ret.append(out)
+              return np.concatenate(ret)
+          def proximal(E,mass):
+              p,b,h=E.T;t=(p+h)*.5;d=np.hypot((p-h)*.5,b/np.sqrt(2.));hi,lo=t+d,t-d;u,v=abs(hi),abs(lo)
+              l=0.;r=max(u.max(),v.max())
+              for j in range(25):
+                  c=.5*(l+r)
+                  if np.maximum(u-c,0).sum()+np.maximum(v-c,0).sum()>mass:l=c
+                  else:r=c
+              a,b0=np.clip(hi,-r,r),np.clip(lo,-r,r);c=(a+b0)/2;g=(a-b0)/(2*np.maximum(d,1e-50))
+              return np.stack((c+g*(p-t),g*b,c+g*(h-t)),axis=-1)
+          def runfit(T,F,lev,target):
               import gc
-              from scipy.optimize import linprog
-              H,U,V=gram3(F,T.O);base=spectral(H);terms=choose(T,base,stage,target);B=Local(T.grid,terms)
-              n=3*len(terms);v=np.zeros(n);best=v.copy();opt=base.max();seen=set();blocks=[];rhs=[];history=[]
-              for it in range(11):
-                  if it==0:sig=base;G=H
-                  else:
-                      delta=B.add(v);G,_,_=gram3(F+delta,T.O);sig=spectral(G);del delta
-                  cost=float(sig.max());history.append(cost)
-                  if cost<opt:best=v.copy();opt=cost
-                  if it==10:break
-                  labs=maxima(sig,T.grid);ri,qi=labs.T;hh=G[ri,qi];vx=np.array([[hh[:,0],hh[:,1]],[hh[:,1],hh[:,2]]]).transpose(2,0,1)
-                  ev,vec=np.linalg.eigh(vx);j=np.argmax(abs(ev),axis=1);w=vec[np.arange(len(ri)),:,j];sg=np.sign(ev[np.arange(len(ri)),j])
-                  take=[]
-                  for i,key in enumerate(zip(ri,qi,np.round(np.arctan2(w[:,1],w[:,0])%np.pi,5),sg)):
-                      if key not in seen:seen.add(key);take.append(i)
-                  if not take:break
-                  ix=np.array(take);ri,qi,w,sg=ri[ix],qi[ix],w[ix],sg[ix];aa,bb=w.T
-                  mat=B.matrix(ri,qi,aa,bb,sg,T.O,U,V);h0=H[ri,qi];old=sg*(aa*aa*h0[:,0]+2*aa*bb*h0[:,1]+bb*bb*h0[:,2])
-                  blocks.append(mat);rhs.append(-old)
-                  K=np.concatenate(blocks);b=np.concatenate(rhs)
-                  cons=np.column_stack((K,-K,-np.ones(len(K))))
-                  res=linprog(np.r_[np.full(2*n,2e-6),1.],A_ub=cons,b_ub=b,bounds=[(0,28.)]*(2*n)+[(0,None)],method='highs',options={'dual_feasibility_tolerance':1e-9,'primal_feasibility_tolerance':1e-9})
-                  assert res.success,res.message
-                  v=res.x[:n]-res.x[n:2*n]
-              print('LOCAL_ACTUAL_B_TRAIN',target,stage,history,opt,len(terms),flush=True)
-              return terms,best,history
+              x,y,q=T.grid;O=T.O;full=defect(F,O);sig=radius(full.reshape(-1,3)).reshape(full.shape[:2])
+              n,m,lim=((112,70,1250),(205,119,1650))[lev]
+              ix,keys=active(x,y,q,sig,n,m,lim);N=sum(len(z) for z in ix)
+              ri,qi=labels(x,y,q,sig,n,m,keys);sort=np.lexsort((qi,ri));ri,qi=ri[sort],qi[sort]
+              u=O.a[ri,qi,None]*F[ri,qi,1];v=O.d[ri,qi,None]*(F[ri,qi,2]-O.c[ri,qi,None]*F[ri,qi,1]);axes=[]
+              for h in range(3):
+                  aa=[];bb=[]
+                  for side,s in enumerate((x/X,y)):
+                      mask=ri>=len(x) if side else ri<len(x);ind=ri[mask]-int(side)*len(x)
+                      a,b=tangent(s[ind],q[qi[mask]]/Q,side,h,n,m,keys[side],N);aa.append(a);bb.append(b)
+                  a=sparse.vstack(aa).tocsr();b=sparse.vstack(bb).tocsr()
+                  ar=a.multiply(O.a[ri,qi,None]);br=(b-a.multiply(O.c[ri,qi,None])).multiply(O.d[ri,qi,None])
+                  M=sparse.vstack((ar.multiply(.02*u[:,h,None]),(ar.multiply(v[:,h,None])+br.multiply(u[:,h,None]))*(.01*np.sqrt(2)),br.multiply(.02*v[:,h,None]))).tocsr()
+                  M.eliminate_zeros();axes.append(M)
+              g=np.zeros((N,3,3))
+              for i in range(3):
+                  for j in range(i+1):g[:,i,j]=g[:,j,i]=np.asarray(axes[i].multiply(axes[j]).sum(0)).ravel()
+              ev,U=np.linalg.eigh(g);L=np.maximum(ev,np.maximum(ev[:,-1:]*1e-11,1e-14));P=(U/np.sqrt(L)[:,None,:])@U.swapaxes(-1,-2)
+              row=np.broadcast_to(np.arange(N)[:,None,None]+N*np.arange(3)[None,:,None],P.shape).ravel()
+              col=np.broadcast_to(np.arange(N)[:,None,None]+N*np.arange(3)[None,None,:],P.shape).ravel()
+              W=sparse.csr_matrix((P.ravel(),(row,col)),shape=(3*N,3*N))
+              J=(sparse.hstack(axes,format='csr')@W).tocsr();J.eliminate_zeros();del axes,P,W
+              # Keep the nodal square-root for mapping fitted coordinates back to three real world coefficients.
+              left=(U/np.sqrt(L)[:,None,:])@U.swapaxes(-1,-2)
+              del U,L,g;gc.collect()
+              b=full[ri,qi];R=b.T.ravel()
+              solve=splu((J.T@J+sparse.eye(3*N)*2e-9).tocsc(),permc_spec='MMD_AT_PLUS_A',diag_pivot_thresh=0)
+              JJ=J.T.tocsr();nd=len(b)
+              def apply(z):return (J@z).reshape(3,nd).T
+              def normal(z):return solve.solve(JJ@z.T.ravel())
+              c=normal(-b);E=b+apply(c);best=(float(radius(E).max()),c.copy());history=[];base=float(radius(b).max())
+              for mass,steps in ((.008,28),(.0016,35),(.00032,40)):
+                  Z=E.copy();U=np.zeros_like(E)
+                  for step in range(steps):
+                      c=normal(Z-b-U);E=b+apply(c);e=1.58*E-.58*Z
+                      Z=proximal(e+U,max(.001,base)*nd*mass);U+=e-Z
+                      if not step%4 or step==steps-1:
+                          peak=float(radius(E).max())
+                          if peak<best[0]:best=(peak,c.copy())
+                  history.append(best[0]);c=best[1].copy();E=b+apply(c)
+              state=np.einsum('nij,nj->ni',left,best[1].reshape(3,N).T)
+              coef=np.zeros((2,n+1,m+1,3))
+              for side,idx in enumerate(ix):
+                  k=sum(len(z) for z in ix[:side]);coef[side].reshape(-1,3)[idx]=state[k:k+len(idx)]
+              D=jet(T.grid,coef);cost=[]
+              for step in (0.,.2,.45,.7,.9,1.,1.1):
+                  out=F+step*D;price=float(physical(togram(out),O.ref).max()*1e9);cost.append((price,step))
+              val,step=min(cost);coef*=step
+              print('TENSOR_B_ACTUAL_REFINEMENT',target,lev,N,nd,J.nnz,base,history,cost,flush=True)
+              return coef,[N,nd,base,history,cost]
           def record(T,F):
               G=togram(F);e=physical(G,T.O.ref);i,j=np.unravel_index(e.argmax(),e.shape);x,y,q=T.grid
               return [float(e.max()*1e9),int(i>=len(x)),float(np.r_[x,y][i]),float(q[j]),float(np.sqrt(np.mean(np.square(e)))*1e9),fullk(T,F,None)]
@@ -1146,21 +1163,21 @@ jobs:
                   R=Band(native_cfg,T.grid);z=vectors.T@ctrl[:5];out=FI+R.real(z,True)+FI*(ctrl[-3:]*1e-11)
                   del R,FI;gc.collect()
                   return T,out
-              T,F=buildb(5,.441);old=record(T,F);z=[];history=[]
+              T,F=buildb(5,.459);old=record(T,F);z=[];history=[]
               for lev in range(2):
-                  terms,v,perf=runfit(T,F,lev,target);z.append((terms,v));history.append(perf);F+=Local(T.grid,terms).add(v)
+                  coef,perf=runfit(T,F,lev,target);z.append(coef);history.append(perf);F+=jet(T.grid,coef)
               del T,F;gc.collect()
               audits=[]
               for shift in (.317,.863,.571):
                   T,F=buildb(9,shift);row=[record(T,F)]
-                  for terms,v in z:
-                      F+=Local(T.grid,terms).add(v);row.append(record(T,F))
-                  audits.append(row);print('FULL_B_JOINT_LOCAL_HELD',target,shift,row,flush=True)
+                  for coef in z:
+                      F+=jet(T.grid,coef);row.append(record(T,F))
+                  audits.append(row);print('FULL_B_LOCAL_TENSOR_HELD',target,shift,row,flush=True)
                   del F,T;gc.collect()
-              np.savez_compressed('b-local-positions.npz',t=target,terms0=z[0][0],terms1=z[1][0],c0=z[0][1],c1=z[1][1],prior=ctrl)
-              out=dict(t=target,train=old,history=history,shifts=[.317,.863,.571],held=audits,definitions=hashlib.sha256(Path('b-local-positions.npz').read_bytes()).hexdigest(),prior_zip_sha256=sha)
-              f=Path('b-local-positions.json');f.write_text(json.dumps(out,separators=(',',':'))+'\n')
-              print('B_PHYSICAL_LOCAL_PRICE',target,[[x[0] for x in r] for r in audits],hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
+              np.savez_compressed('b-tensor-positions.npz',t=target,coeff0=z[0],coeff1=z[1],prior=ctrl)
+              out=dict(t=target,train=old,history=history,shifts=[.317,.863,.571],held=audits,definitions=hashlib.sha256(Path('b-tensor-positions.npz').read_bytes()).hexdigest(),prior_zip_sha256=sha)
+              f=Path('b-tensor-positions.json');f.write_text(json.dumps(out,separators=(',',':'))+'\n')
+              print('B_REAL_TENSOR_SPLINE_PRICE',target,[[x[0] for x in r] for r in audits],hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':run([0,5,5][int(os.environ['SECTION'])])
           INLINE_PROGRAM
           python -m py_compile coupled.py directed_geometry.py actual_endpoints.py
@@ -1181,9 +1198,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: compact-b-two-clock-${{ matrix.part }}
+          name: tensor-b-two-clock-${{ matrix.part }}
           path: |
-            b-local-positions.npz
-            b-local-positions.json
+            b-tensor-positions.npz
+            b-tensor-positions.json
             coupled.py
           retention-days: 30
