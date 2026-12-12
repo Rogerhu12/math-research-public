@@ -32,14 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2743：The original tame self-pairing as a good-prime Hecke coefficient of a weight-two form at every depth
-
-真单点去因子权二形式 $F_q$ 有 $a_q(F)=d_q$、$a_1(WF)=0$。每个 $t^h$ 深度有正密度好素数 $s$ 使 $a_s(F)=d_q$。[完整证明](results/R2743-the-original-tame-self-pairing-as-a-good-prime-hecke-coefficient-of-a-weight-two-form-at-every-depth.md)。
-
-### R2744：Twice the single Steinberg congruence depth is supported on actual high-conductor CM point constituents
-
-每个经典 $q$ 新系统对旧伴随曲线同余深度至多 $h$，高相对导子上的真迹零 CM 差所支持各系统的归一化深度总和至少 $2h$，按嵌入计重。[完整证明](results/R2744-twice-the-single-steinberg-congruence-depth-is-supported-on-actual-high-conductor-cm-point-constituents.md)。
-
 ### R2745：A four by four Frobenius determinant for the entire integral tame regulator and its exact square on split division fields
 
 $389\mathrm a1$ 真约化指数修正调节子由四阶 Frobenius 行列式 $\det[[F-I,V],[V^tJF,C]]$ 读取，$C-C^t=V^tJV$。在 $E[m]$ 全裂处恰为两条点 Kummer 列的 $\det(V)^2$，同一枚导子可将任意有限组大素数与预订深度的几何读数同时调成一。[完整证明](results/R2745-a-four-by-four-frobenius-determinant-for-the-entire-integral-tame-regulator-and-its-exact-square-on-split-division-fields.md)。
+
+### R2746：A uniform quadratic height gap for every nonzero usual Sha class on one fixed totally split field
+
+任意固定 $E$ 及一个良处 $\ell$，在同一 $\ell$ 全裂域中，每个通常非零 $\Sha[p^m]$ 类都有次数恰为其阶 $t$ 的点代表。避开 $\ell N_\ell$ 后任一代表离共轭重心的规范高度至少 $c_{E,\ell}(1-1/t)p^{2m}/2$。[完整证明](results/R2746-a-uniform-quadratic-height-gap-for-every-nonzero-usual-sha-class-on-one-fixed-totally-split-field.md)。

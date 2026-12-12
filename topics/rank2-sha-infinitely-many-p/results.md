@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2746（A uniform quadratic height gap for every nonzero usual Sha class on one fixed totally split field）**。任意固定 $E$ 及一个良处 $\ell$，在同一 $\ell$ 全裂域中，每个通常非零 $\Sha[p^m]$ 类都有次数恰为其阶 $t$ 的点代表。避开 $\ell N_\ell$ 后任一代表离共轭重心的规范高度至少 $c_{E,\ell}(1-1/t)p^{2m}/2$。[完整证明](results/R2746-a-uniform-quadratic-height-gap-for-every-nonzero-usual-sha-class-on-one-fixed-totally-split-field.md)。
+
 - **R2745（A four by four Frobenius determinant for the entire integral tame regulator and its exact square on split division fields）**。$389\mathrm a1$ 真约化指数修正调节子由四阶 Frobenius 行列式 $\det[[F-I,V],[V^tJF,C]]$ 读取，$C-C^t=V^tJV$。在 $E[m]$ 全裂处恰为两条点 Kummer 列的 $\det(V)^2$，同一枚导子可将任意有限组大素数与预订深度的几何读数同时调成一。[完整证明](results/R2745-a-four-by-four-frobenius-determinant-for-the-entire-integral-tame-regulator-and-its-exact-square-on-split-division-fields.md)。
 
 - **R2744（Twice the single Steinberg congruence depth is supported on actual high-conductor CM point constituents）**。每个经典 $q$ 新系统对旧伴随曲线同余深度至多 $h$，高相对导子上的真迹零 CM 差所支持各系统的归一化深度总和至少 $2h$，按嵌入计重。[完整证明](results/R2744-twice-the-single-steinberg-congruence-depth-is-supported-on-actual-high-conductor-cm-point-constituents.md)。
