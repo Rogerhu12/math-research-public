@@ -1,6 +1,7 @@
 """Give both actual Hu caps shared curved disks with freely moving principal directions."""
 import json
 from pathlib import Path
+from fractions import Fraction as Fr
 import sys
 
 import numpy as np
@@ -152,6 +153,26 @@ def fit(s,bank,r,nu,times,tube):
     return min(result,key=lambda x:x[0])[1]
 
 
+def untouched_exterior(Y,ref,r,nu,cart,disks,t,tube):
+    p=cart[0];mask=np.ones(len(p),dtype=bool)
+    for d in disks:mask&=(np.sum((p-d['center'])**2,axis=1)>(d['width']+2.e-8)**2)
+    ii=np.flatnonzero(mask);g,f=plane.metrics(Y[:,ii],ref[:,ii],tube)
+    j=int(ii[np.argmax(g)]);T=Y[1:3,j];A=ref[1:3,j]
+    W=np.linalg.inv(np.linalg.cholesky(A@A.T));lam,V=np.linalg.eigh(W@(T@T.T)@W.T)
+    v=W.T@V[:,np.argmax(abs(lam-1))];v=np.rint(1e6*v/np.max(abs(v))).astype(int)
+    delta=Fr(1,10**10)*sum(abs(int(q)) for q in v)
+    def forms(T):
+        x=[sum(int(q)*Fr(float(y)) for q,y in zip(v,col)) for col in T.T]
+        return sum(max(0,abs(q)-delta)**2 for q in x),sum((abs(q)+delta)**2 for q in x)
+    gl,gh=forms(T);rl,rh=forms(A)
+    lower=max(Fr(0),gl/rh-1,1-gh/rl) if rl>0 else max(Fr(0),gl/rh-1)
+    peak=int(ii[np.argmax(f)])
+    def material(j):return [float(r[j//nu]),float((j%nu)/nu)]
+    return dict(t=float(t),sites=len(ii),gram_material=material(j),focal_material=material(peak),
+                gram=float(np.max(g)),focal=float(np.max(f)),initial_tangents=A.tolist(),real_tangents=T.tolist(),
+                integer_direction=v.tolist(),input_radius=1.e-10,rational_finite_lower=str(lower),
+                focal_neighbor_materials=[material(int(ii[k])) for k in np.argsort(-f)[:8]])
+
 def run(c,parent,make,geom,saved):
     actual,orbit,disks,old=restore(c,parent,make);steps=3*abs(orbit[0]);tube=c['tube']
     hot=[max(old['sections'],key=lambda x:x[k])['t'] for k in ('gram','focal','ordinary','rim','opposite')]
@@ -169,7 +190,7 @@ def run(c,parent,make,geom,saved):
         diag.append([trans.price(vals,q,tube,True) for q in [orig,*choices]])
     del bank
     outfile=c['out']/'complete-nonzero-K-hu-cores-with-actual-moving-principal-axes-and-shared-metric.json'
-    obj=dict(actual_transition_parent=old['controls'],models=models,diagnostic=diag,
+    obj=dict(actual_transition_parent=old['controls'],models=models,diagnostic=diag,untouched_exterior=[],
              independent=[dict(controls=g,sections=[]) for g in gains])
     reg.save(outfile,obj)
     print('SIGNED MATERIAL GAUSS CURVATURES OF THE ACTUAL HU DISKS',[round(s['K'],7) for s in models],flush=True)
@@ -182,12 +203,16 @@ def run(c,parent,make,geom,saved):
         return ys
     refs=sections(0.)
     for t in np.unique(np.rint(steps*np.r_[times,hot,np.linspace(0,1,17)]).astype(int))/steps:
-        for k,Y in enumerate(sections(t)):
+        Ys=sections(t)
+        obj['untouched_exterior'].append(untouched_exterior(Ys[0],refs[0],r,nu,cart,disks,t,tube))
+        for k,Y in enumerate(Ys):
             row=plane.parent_law.ang.aligned.inspect(Y,refs[k],r,nu,c['flag'],tube,t==1.)
             row['t']=float(t);row['chord_debts']=plane.pair.edge_data(refs[k],Y,r,nu,tube,avg.shared)[0]
             if t==0.:row['initial_change']=float(plane.metrics(Y,refs[0],tube)[0].max())
             obj['independent'][k]['sections'].append(row)
         reg.save(outfile,obj)
+    worst=max(obj['untouched_exterior'],key=lambda x:Fr(x['rational_finite_lower']))
+    print('UNTOUCHED MATERIAL EXTERIOR OF EVERY HU DISK',worst,flush=True)
     for q in obj['independent']:
         print('BOTH REAL HU CAPS AFTER INSERTING NONZERO COMMON GAUSS CURVATURE DISKS',q['sections'][0]['initial_change'],plane.parent_law.peaks(q['sections']),q['sections'][-1]['signed'],flush=True)
 
