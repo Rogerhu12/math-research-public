@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2685：A single rational scale for the entire physical cross correlation and its exact opposite content
-
-原度九十截面单位对交叉整群环 $B_n$，所有 $p,n$ 有同一正有理标度 $d$，仅一依赖 $p$ 的符号，$B_n=\pm d\alpha^n(\alpha T_n-\operatorname{Ver}T_{n-1})$。共轭素处全表含量至少 $n$，$n\ge3$ 恰 $n$，原线性矩至少 $2n$。除 $\alpha^{2n}$ 即得无外分母整逼近。[完整证明](results/R2685-a-single-rational-scale-for-the-entire-physical-cross-correlation-and-its-exact-opposite-content.md)。
-
 ### R2686：The exact natural density of every symmetric first lifting form at unrestricted silent prime conductors
 
 充分大 $p$ 和深度 $n$，全部 $q\equiv1\bmod p^n$ 中静默且各忠实 $\Sha=(\mathbf F_p)^s$ 和点群稳定的精确相对自然密度为 $(1-p/(p^2-1))\prod_{j\le\lceil s/2\rceil}(1-p^{1-2j})$，一致趋一。定向静默处的首提升在全部对称型上严格等分布，无旧处分裂限制。精确密度 $P_RP_dP_f$ 同族上点、逆极限 Selmer 与自由增广核分层非退化，得真正正交整分解。[完整证明](results/R2686-the-exact-natural-density-of-every-symmetric-first-lifting-form-at-unrestricted-silent-prime-conductors.md)。
+
+### R2687：Sublinear mean logarithmic height relative to the full angular budget by two level large sieves
+
+完整原 $Z_q^2$ 与 $E_9$ 范一提升在分裂 $q\in[X,2X]$ 的平均高度 $o(X\log X)$。固定导子 CM 包上 Waldspurger、Rankin 二次矩和对偶水平大筛将首档平均误差界至 $O(X^{1/2+\epsilon}/\sqrt\ell)$。固定正密度回避族亦成立。[完整证明](results/R2687-sublinear-mean-logarithmic-height-relative-to-the-full-angular-budget-by-two-level-large-sieves.md)。
