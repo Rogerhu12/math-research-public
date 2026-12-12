@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：aa6aad924e26bf11216295a91f3c3dbf42d2b8ef
+最近读过的提交：fb1c6c591afe527243e65d2b7242da90ad117b2b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2358、R2359、R2363 在密度一处将原 Selmer 群嵌进有限 Sha，须在�
 
 ## 新增数学结论
 
-### R2366：Small arithmetic representatives for every virtual radical and a quadratic height cost for replacing them by points
-
-混合单侧标量域每个 $N$ 次虚单位类有高度 $\ll N\sqrt d\log(2N)$ 的实整代表。归一 Weil 函数在所有扭点给一致高度误差，非零原类的阿贝尔点代表与小算术代表相差的 $N$ 次幂因子高度至少 $\beta(1-1/e)N^2/2-O(\sqrt d\log N)$。[完整证明](results/R2366-small-arithmetic-representatives-for-every-virtual-radical-and-a-quadratic-height-cost-for-replacing-them-by-points.md)。
-
 ### R2367：An infinite elementary ring class tower with one fixed rank-zero norm kernel, exact primary lengths and cohomologically trivial descent
 
 对密度一 $r$，以真联合初形最小次数 $\kappa$ 选一固定循环范数核 $A/K$ 和无限初等反圆分塔。每层 $D$ 上点群及整个通常 Sha 有限且 $v_r\#\Sha(A/D)=2\kappa[D:K]$。限制得所有子群不变量，核限制满射，主群上同调平凡。[完整证明](results/R2367-an-infinite-elementary-ring-class-tower-with-one-fixed-rank-zero-norm-kernel-exact-primary-lengths-and-cohomologically-trivial-descent.md)。
+
+### R2368：One small-height division point marks every study prime and the affine fields have an exact common discriminant
+
+全体 $p\mid N$ 一起只需一枚高度 $O(p_{\min}^{-1/2})$ 的真除点作标记。仿射域给处处未分歧的循环 $N$ 次覆盖及相同判别式，$E_{225}$ 同倍区间在全部相关分歧处有同局部代数。若所有原余秩均至少二，同一判别式的域数大于 $N^2$。[完整证明](results/R2368-one-small-height-division-point-marks-every-study-prime-and-the-affine-fields-have-an-exact-common-discriminant.md)。
