@@ -1,4 +1,4 @@
-name: Fit three full-shoulder resolutions with a genuine waist conormal reserve
+name: Solve and develop the fixed fine sphere polar Darboux problem
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -7,1244 +7,186 @@ permissions:
   contents: read
   actions: read
 jobs:
-  spherical:
+  polar:
     strategy:
       fail-fast: false
       matrix:
-        part: [30, 32]
+        section: [0,1,2]
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 180
     env:
-      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      PHYSICAL_SHA: 7c1a6e89ea71e968785f77f6037b421e261f02ac978c691e7471488c80d1e390
-      WORD: '0'
-      SECTION: ${{ matrix.part }}
-      PART: waist
-      LAST_READ: 25312e49c69b02c046c18b6d880963ce55140d6f
-      OPENBLAS_NUM_THREADS: '1'
-      OMP_NUM_THREADS: '1'
-      MKL_NUM_THREADS: '1'
+      SECTION: ${{ matrix.section }}
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
     steps:
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Partial pull, compare all three rules, and restore exact source
+      - name: Pull main and read the governing README differences
         shell: bash
         run: |
           set -euo pipefail
-          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
-          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
-          export GIT_CONFIG_VALUE_0
-          git clone --quiet --depth=32 --filter=blob:none --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" source
-          python - <<'PY'
-          import pathlib,json,os
-          rules={"README.md":"1e181a8a138367316f92707e3a5cd37fff8ce84c","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
-          pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
-          pathlib.Path("rules.json").write_text(json.dumps(rules))
-          PY
-          python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
-          import json
-          for path in json.load(open("rules.json")): print("/"+path)
-          PY
-          git -C source checkout --quiet main
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin "$(cat old-read)"
-          cat > read_rules.py <<'PY'
-          import datetime,json,pathlib,subprocess
-          def git(*a): return subprocess.check_output(["git","-C","source",*a],text=True).strip()
-          old=pathlib.Path("old-read").read_text().strip()
-          git("pull","--quiet","--rebase","origin","main")
-          new=git("rev-parse","HEAD")
-          rules=json.load(open("rules.json"))
-          for path in rules:
-              diff=git("diff",old,new,"--",path)
-              if diff: print(diff,flush=True)
-          print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
-          pathlib.Path("old-read").write_text(new+"\n")
-          PY
-          python read_rules.py
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin 8e54c5990d04dda10d8efb5e13924c14ec6f0fe9
-          git -C source show 8e54c5990d04dda10d8efb5e13924c14ec6f0fe9:.github/workflows/larger-6b811939-osc-frozen-metric.yml > parent.yml
-          python - <<'PY'
-          import pathlib,textwrap
-          y=pathlib.Path("parent.yml").read_text()
-          src=textwrap.dedent(y.split("          cat > geodesic_clocks.py <<'GEODESIC'\n",1)[1].split("          GEODESIC\n",1)[0])
-          assert src.count("from dyadic_shoulder import jets\n")==1
-          pathlib.Path("geodesic_clocks.py").write_text(src.replace("from dyadic_shoulder import jets\n",""))
-          PY
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin 72780e4cbafcc47e540d7750cdd86358a3ca9386
-          git -C source show 72780e4cbafcc47e540d7750cdd86358a3ca9386:.github/workflows/larger-6b811939-osc-frozen-metric.yml > ray-parent.yml
-          python - <<'PY'
-          import textwrap,pathlib
-          y=pathlib.Path('ray-parent.yml').read_text()
-          s=textwrap.dedent(y.split("          cat > common_ray.py <<'RAY'\n",1)[1].split("          RAY\n",1)[0])
-          pathlib.Path('common_ray.py').write_text(s)
-          PY
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin dd0ee58149a683c563f405e83ea7c2bdb30b670f
-          python - <<'PY'
-          import pathlib,json,subprocess
-          cs='dd0ee58149a683c563f405e83ea7c2bdb30b670f:topics/visible-flex-larger-amplitude/scripts/'
-          def get(p):return subprocess.check_output(['git','-C','source','show',cs+p])
-          pathlib.Path('directed_geometry.py').write_bytes(get('r1600/directed_geometry.py'))
-          for path in ('r1736/selected-endpoint-certificate.json','r1856/fixed-dirichlet-cap-source.json','r1872/whole-radial-cap-source.json'):
-              for name,body in json.loads(get(path)).items():
-                  if name=='fixed_dirichlet_cap.py':
-                      old='d=2.9430145053315812e-6;';assert body.count(old)==1
-                      body=body.replace(old,'d=float(os.environ.get("BALANCED_D","2.9430145053315812e-6"));')
-                  pathlib.Path(name).write_text(body)
-          PY
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin 9c8f005407fb0d9dd371d00d6471ac3eac77072d
-          git -C source show 9c8f005407fb0d9dd371d00d6471ac3eac77072d:.github/workflows/larger-6b811939-osc-frozen-metric.yml > balanced-parent.yml
-          python - <<'PY'
-          import pathlib,textwrap
-          src=pathlib.Path("balanced-parent.yml").read_text()
-          for name,tag in (("one_field","HELPERS"),("coupled","COUPLE")):
-              head="          cat > "+name+".py <<'"+tag+"'\n";tail="          "+tag+"\n"
-              assert src.count(head)==1
-              pathlib.Path(name+".py").write_text(textwrap.dedent(src.split(head)[1].split(tail)[0]))
-          PY
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin 85683fde60b60a67196160d1d68ec614ca0fcf3a
-          git -C source show 85683fde60b60a67196160d1d68ec614ca0fcf3a:.github/workflows/larger-6b811939-osc-frozen-metric.yml > conjugate-parent.yml
-          python - <<'PY'
-          import pathlib,textwrap
-          ys=pathlib.Path('conjugate-parent.yml').read_text()
-          h="          cat > gauss_exact.py <<'SURFACE'\n"
-          assert ys.count(h)==1
-          pathlib.Path('char_parent.py').write_text(textwrap.dedent(ys.split(h)[1].split('          SURFACE\n')[0]))
-          PY
-          cat > threshold.py <<'RATES'
-          """Fixed-metric balanced outer annulus with both true material boundary rows."""
-          import json,os
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: new-fit-input
+          run-id: 48899753979
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - name: Fit the actual Dirichlet cap and independently develop its three Cartesian coordinates
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          cat > physical_polar.py <<'POLAR'
+          """Solve the fixed fine sphere's polar height equation and develop the actual horizontal coordinates."""
+          import os,json,sys
           from pathlib import Path
           import numpy as np
-          from scipy.interpolate import BarycentricInterpolator, CubicSpline
-          from scipy.sparse import diags, eye, kron, vstack, hstack, bmat, csr_matrix
-          from scipy.sparse.linalg import spsolve
-          from scipy.signal import resample
-          from coupled import Actual, Polar, cap
-
-          INNER=1.6875
-          OUTER=3.2
-
-          def dot(a,b):
-              return np.sum(a*b,axis=-1)
-
-          def rows(P,M,x,q,t):
-              p=P(x,q);m=M(x,q)
-              _,U,V,H,W,Q=p
-              E,F,G=dot(U,U),dot(U,V),dot(V,V)
-              D=E*G-F**2
-              norm=np.cross(V,U)/np.sqrt(D)[:,None]
-              neg=np.cross(m[2],m[1])/np.sqrt(D)[:,None]
-              h0,m0,n0=[dot(norm,u) for u in p[3:]]
-              h1,m1,n1=[dot(neg,u) for u in m[3:]]
-              def christ(a):
-                  u,v=dot(U,a),dot(V,a)
-                  return (G*u-F*v)/D,(E*v-F*u)/D
-              xx,qxx=christ(H);xq,qqx=christ(W);xqq,qqq=christ(Q)
-              v=np.sqrt(G);a=F/v;b=np.sqrt(E-a*a)
-              data=((1-t)*h0+t*h1,(1-t)*m0+t*m1,(1-t)*n0+t*n1,
-                    t*(1-t)*((h1-h0)*(n1-n0)-(m1-m0)**2),
-                    xq-qqq,qqx,xqq,xx-qqx,qxx,xq,
-                    b,a,v,-b*xq/v)
-              return np.stack(data)
-
-          def cap_rows(t,q,hi):
-              disk=Polar(np.array([1.]),q,4,6)
-              z=disk.origin(t,hi)
-              _,U,V,_,m,n=z[:,0]
-              E,F,G,D=[u[0] for u in (disk.E,disk.F,disk.G,disk.D)]
-              gap=1-(G*U**2-2*F*U*V+E*V**2)/D
-              if np.min(gap)<=0:raise ValueError(("invalid polar graph",t,np.min(gap)))
-              nz=np.sqrt(gap)
-              radial=cap.R;ux=cap.sol.sol(OUTER)[0];rx=-ux*radial
-              return np.stack((radial**2*n/nz,radial*rx*m/nz)),float(gap.min())
-
-          def dtheta(n):
-              indices=np.arange(n); rr=np.repeat(indices,4)
-              cc=np.stack(((indices-2)%n,(indices-1)%n,(indices+1)%n,(indices+2)%n),axis=1).ravel()
-              vals=np.tile(np.array((1.,-8.,8.,-1.))*n/(24*np.pi),n)
-              return csr_matrix((vals,(rr,cc)),shape=(n,n))
-
-          class Bridge:
-              def __init__(self,P,M,t,hi,source,phase,nr,nq):
-                  self.nr=nr;self.nq=nq
-                  self.q=q=2*np.pi*np.arange(nq)/nq
-                  self.x=x=np.linspace(INNER,OUTER,nr+1)
-                  self.dx=dx=x[1]-x[0]
-                  self.nodes=np.stack([rows(P,M,s,q,t) for s in x],axis=1)
-                  self.mid=np.stack([rows(P,M,s,q,t) for s in (x[1:]+x[:-1])/2],axis=1)
-                  capII,self.gap=cap_rows(t,q,hi)
-                  last=np.stack((self.nodes[2,-1],self.nodes[1,-1]))
-                  left=resample(source["tensor"][:,phase],nq,axis=1)
-                  right=capII-last
-                  if t in (0.,1.):
-                      if max(np.max(abs(left)),np.max(abs(right)))>2.e-6:raise ValueError(("endpoint trace",t,np.max(abs(right))))
-                      right=np.zeros_like(right)
-                  frac=np.linspace(0,1,nr+1)[:,None]
-                  self.lift=np.stack([(1-frac)*a+frac*b for a,b in zip(left,right)])
-                  n0,n1=self.nodes[2,0],self.nodes[2,-1]
-                  ratio0=(n0+left[0])/n0;ratio1=(n1+right[0])/n1
-                  if np.min(ratio0)<=0 or np.min(ratio1)<=0:raise ValueError("boundary angular chart")
-                  self.lift[0]=self.nodes[2]*np.expm1((1-frac)*np.log(ratio0)+frac*np.log(ratio1))
-                  self.frame=resample(source["position_frame"][phase],nq,axis=0)
-                  self.angular=dtheta(nq)
-                  S=eye(nr,nr+1,format="csr");T=eye(nr,nr+1,k=1,format="csr")
-                  Id=eye(nq,format="csr")
-                  self.avg=kron((S+T)/2,Id,format="csr")
-                  self.dxop=kron((T-S)/dx,Id,format="csr")
-                  self.qop=kron(eye(nr,format="csr"),self.angular,format="csr")
-                  self.keep=np.arange(nq,nr*nq)
-                  self.n=(nr-1)*nq
-              def values(self,controls):
-                  vv=self.lift.copy()
-                  vv[:,1:-1]+=controls.reshape(2,self.nr-1,self.nq)
-                  return vv
-              def evaluate(self,controls,jac):
-                  dn,dm=self.values(controls)
-                  dn=dn.ravel();dm=dm.ravel()
-                  an=self.avg@dn;am=self.avg@dm
-                  hb,mb,nb,miss,A,B,C,J,F,G=self.mid[:10].reshape(10,-1)
-                  n=nb+an;m=mb+am
-                  if np.max(n)>=-1.e-5 or np.max(self.nodes[2]+dn.reshape(self.nr+1,self.nq))>=-1.e-5: raise ValueError("angular chart")
-                  dh=(miss+2*mb*am+am**2-hb*an)/n
-                  r1=self.dxop@dn-self.qop@am-A*am-B*an+C*dh
-                  r2=self.dxop@dm-self.qop@dh-J*am-F*an+G*dh
-                  r=np.r_[r1,r2]; mat=None
-                  if jac:
-                      def diag(a):return diags(a,format='csr')
-                      V=self.avg[:,self.keep]
-                      X=self.dxop[:,self.keep]
-                      hn=diag(-(hb+dh)/n)@V
-                      hm=diag(2*m/n)@V
-                      op=diag(G)-self.qop
-                      mat=bmat([[X-diag(B)@V+diag(C)@hn,-self.qop@V-diag(A)@V+diag(C)@hm],
-                                [op@hn-diag(F)@V,X-diag(J)@V+op@hm]],format="csr")
-                  return r,mat
-              def develop(self,controls):
-                  dn,dm=self.values(controls)
-                  xs=self.x
-                  DN=CubicSpline(xs,dn);DM=CubicSpline(xs,dm)
-                  nr,nq=self.nr,self.nq
-                  pose=self.frame.copy()
-                  def rate(fields,N,M,pose):
-                      hb,mb,nb,miss=fields[:4];b,a,v,gamma=fields[10:]
-                      n=nb+N;m=mb+M
-                      h=hb+(miss+2*mb*M+M*M-hb*N)/n
-                      w=m/v;k=(h-a*w)/b
-                      X,T,V,NN=np.moveaxis(pose,1,0)
-                      def scale(w,u):return w[:,None]*u
-                      return np.stack((scale(b,T)+scale(a,V),scale(gamma,V)+scale(k,NN),
-                                      -scale(gamma,T)+scale(w,NN),-scale(k,T)-scale(w,V)),axis=1)
-                  worst=0.;fourth=0.;small=np.inf
-                  for j in range(nr+1):
-                      b,a,v,_=self.nodes[10:,j]
-                      X,T,V,NN=np.moveaxis(pose,1,0)
-                      Xx=b[:,None]*T+a[:,None]*V
-                      mer=Xx/np.hypot(a,b)[:,None]
-                      def peak(Xq):
-                          trans=(np.hypot(a,b)/(b*v))[:,None]*Xq-(a/b)[:,None]*mer
-                          e=dot(mer,mer)-1;g=dot(trans,trans)-1;f=dot(mer,trans)
-                          return float(np.max(abs(e+g)/2+np.hypot((e-g)/2,f)))
-                      freq=np.fft.fftfreq(nq,1./nq)
-                      worst=max(worst,peak(np.fft.ifft(1j*freq[:,None]*np.fft.fft(X,axis=0),axis=0).real))
-                      fourth=max(fourth,peak(self.angular@X))
-                      small=min(small,float(np.min(-(self.nodes[2,j]+dn[j]))))
-                      if j==nr:break
-                      mid=(xs[j]+xs[j+1])/2;N=DN(mid);M=DM(mid);h=self.dx
-                      k=rate(self.nodes[:,j],dn[j],dm[j],pose)
-                      l=rate(self.mid[:,j],N,M,pose+h*k/2)
-                      z=rate(self.mid[:,j],N,M,pose+h*l/2)
-                      w=rate(self.nodes[:,j+1],dn[j+1],dm[j+1],pose+h*z)
-                      pose+=h*(k+2*l+2*z+w)/6
-                  return [worst,fourth,small],pose
-
-          def run():
-              part=int(os.environ['SECTION'])
-              source=np.load('spectral-'+str(part)+'/physical-768-1.6875.npz')
-              old=np.load('previous-1/coupled-cap-shoulder.npz')
-              d=float(old['balanced']);os.environ['BALANCED_D']=str(d)
-              P,M=Actual(d,0),Actual(d,1)
-              bank=np.load('hi/holonomy-cap.npz')
-              ts=bank['time'];weights=(-1.)**np.arange(len(ts));weights[[0,-1]]*=.5
-              interp=BarycentricInterpolator(ts,bank['coeff'].reshape(len(ts),37,23),axis=0,wi=weights)
-              phases=source['t']; reports=[]
-              for nr,nq,its,stride in ((14,96,12,8),(24,192,16,4)):
-                  for phase in range(0,len(phases),stride):
-                      t=float(phases[phase]);hi=interp(t)
-                      if t in (0.,1.):hi=np.zeros_like(hi)
-                      s=Bridge(P,M,t,hi,source,phase,nr,nq)
-                      c=np.zeros(2*s.n);r,J=s.evaluate(c,True);initial=float(abs(r).max());lm=.00003
-                      for k in range(its if t not in (0.,1.) else 0):
-                          r,J=s.evaluate(c,True);G=J.T@J;dg=np.maximum(G.diagonal(),1.e-8)
-                          step=spsolve((G+lm*diags(dg)+1.e-9*eye(len(c))).tocsc(),-J.T@r)
-                          gain=0.
-                          for frac in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125):
-                              try:rr,_=s.evaluate(c+frac*step,False)
-                              except ValueError:continue
-                              if rr@rr<r@r:c+=frac*step;gain=frac;break
-                          lm=max(1.e-9,.55*lm) if gain>=.25 else min(.1,3*lm)
-                      final=float(abs(s.evaluate(c,False)[0]).max())
-                      fine=Bridge(P,M,t,hi,source,phase,2*nr,2*nq)
-                      corr=s.values(c)-s.lift
-                      cc=resample(CubicSpline(s.x,corr,axis=1)(fine.x),2*nq,axis=2)
-                      coeff=cc[:,1:-1].ravel()
-                      error=float(abs(fine.evaluate(coeff,False)[0]).max())
-                      dev,pose=fine.develop(coeff)
-                      print('OUTER_TWO_BOUNDARIES',part,nr,nq,t,initial,final,error,dev,s.gap,flush=True)
-                      reports.append([part,nr,nq,t,initial,final,error,dev,s.gap])
-                      np.savez_compressed('controls-'+str(nr)+'-'+str(phase)+'.npz',c=c,x=s.x,q=s.q,t=t,terminal=pose)
-                      Path('outer-bridge.json').write_text(json.dumps(reports,allow_nan=False))
-          if __name__=='__main__':run()
-          RATES
-          mv threshold.py bridge_cache.py
-          cat > threshold.py <<'FLUX'
-          from numpy.polynomial.legendre import Legendre
-          from scipy.linalg import eigh
-          from bridge_cache import INNER,OUTER,Actual,Polar,cap,BarycentricInterpolator,cap_rows,resample,dot
-          import numpy as np
-          import os,json
-          from pathlib import Path
-
-          class Flux:
-              def __init__(self,P,nx,nq,c=3.014):
-                  x0,wt=np.polynomial.legendre.leggauss(nx)
-                  z=np.r_[-1.,x0,1.];x=(OUTER+INNER+(OUTER-INNER)*z)/2
-                  self.q=q=np.arange(nq)*(2*np.pi/nq)
-                  p=np.moveaxis(np.stack([P(i,q) for i in x]),0,1)
-                  _,U,V,H,M,Q=p;E,F,G=dot(U,U),dot(U,V),dot(V,V)
-                  D=E*G-F*F;N=np.cross(V,U)/np.sqrt(D)[...,None]
-                  K=(dot(N,H)*dot(N,Q)-dot(N,M)**2)/D
-                  if abs(K).max()>c*c:raise ValueError("metric itself exceeds chosen curvature bound")
-                  Ex=2*dot(H,U);Eq=2*dot(M,U)
-                  Fx=dot(H,V)+dot(U,M);Fq=dot(M,V)+dot(U,Q)
-                  Gx=2*dot(M,V);Gq=2*dot(Q,V)
-                  a=F/np.sqrt(G);b=np.sqrt(D/G)
-                  area=(OUTER-INNER)*wt[:,None]/2*(2*np.pi/nq)*np.sqrt(D[1:-1])
-                  k=K[1:-1];p0=-np.sqrt(np.maximum(k,0.))
-                  R=np.sqrt(np.where(k>0,(c+p0)**2+(k/c+p0)**2,c*c+(k/c)**2))
-                  rows=[];edge=[];l0=[]
-                  for j in range(4):
-                      Pj=Legendre.basis(j);r=Pj(z)[:,None];rx=Pj.deriv()(z)[:,None]*2/(OUTER-INNER)
-                      for m in range(7):
-                          for shift in ([0.] if m==0 else [0.,-np.pi/2]):
-                              ang=np.cos(m*q+shift);angq=-m*np.sin(m*q+shift)
-                              for dim in (0,1):
-                                  u,v=(r*ang,0.) if dim==0 else (0.,r*ang)
-                                  ux,vx=(rx*ang,0.) if dim==0 else (0.,rx*ang)
-                                  uq,vq=(r*angq,0.) if dim==0 else (0.,r*angq)
-                                  e=(u*Ex+v*Eq)/2+E*ux+F*vx
-                                  f=(u*Fx+v*Fq+E*uq+F*vq+F*ux+G*vx)/2
-                                  g=(u*Gx+v*Gq)/2+F*uq+G*vq
-                                  qg=F/G
-                                  aa=((e-2*qg*f+qg*qg*g)/(b*b))[1:-1]
-                                  bb=((f-qg*g)/np.sqrt(D))[1:-1]
-                                  cc=(g/G)[1:-1]
-                                  rows.append(np.stack((aa,bb,cc)))
-                                  l0.append(np.sum(area*p0*(aa+cc)))
-                                  wd=b*u;wl=a*u+np.sqrt(G)*v
-                                  edge.append(np.stack([np.stack((wd[i]/G[i]+(F[i]/G[i])*wl[i]/np.sqrt(D[i]),
-                                                                  -wl[i]/np.sqrt(D[i])))*
-                                                               np.sqrt(G[i])*(2*np.pi/nq)*sign
-                                                        for i,sign in ((0,-1),(-1,1))]))
-                  self.edge=np.array(edge);self.l0=np.array(l0)
-                  self.E=np.array(rows);self.area=area;self.k=k;self.p0=p0;self.c=c
-                  self.M=float(np.sum(area*R))
-                  weighed=self.E*np.sqrt(area*R)[None,None]
-                  weighed[:,1]*=np.sqrt(2)
-                  B=weighed.reshape(len(rows),-1);self.gram=B@B.T
-                  eig,vec=eigh(self.gram)
-                  active=eig>max(eig)*1.e-12
-                  self.inv=(vec[:,active]/eig[active])@vec[:,active].T
-
-              def test(self,edges,v=None):
-                  load=np.einsum("jeiq,eiq->j",self.edge,edges)-self.l0
-                  if v is None:
-                      v=self.inv@load
-                      v/=max(np.linalg.norm(v),1.e-30)
-                  A,B,C=np.einsum('j,jkxy->kxy',v,self.E)
-                  top=(A+C)/2+np.hypot((A-C)/2,B);low=(A+C)-top
-                  ell=float(v@load)
-                  def capacity(top,low):
-                      k=self.k;c=self.c;kh=np.maximum(k,0.);root=np.sqrt(kh)
-                      hyp=np.maximum(top*c+low*k/c,top*abs(k)/c-low*c)
-                      pos=np.maximum(-(top+low)*root,-top*k/c-low*c)
-                      ratio=np.divide(top*kh,low,out=np.zeros_like(k),where=low>0)
-                      crit=np.sqrt(np.maximum(ratio,0.))
-                      valid=(low>0)&(crit>=root)&(crit<=c)&(crit>0)
-                      val=-np.divide(top*kh,crit,out=np.zeros_like(k),where=crit>0)-low*crit
-                      pos=np.where(valid,np.maximum(pos,val),pos)
-                      hull=np.where(k>0,pos,hyp)-self.p0*(top+low)
-                      return float(np.sum(self.area*hull))
-                  bound=capacity(top,low) if ell>=0 else capacity(-low,-top)
-                  quadratic=np.sqrt(max(0.,self.M*(v@self.gram@v)))
-                  return [float(abs(ell)/max(1.e-30,bound)),float(abs(ell)/max(1.e-30,quadratic)),ell,bound],v
-
-          def run():
-              section=int(os.environ['SECTION'])
-              old=np.load('previous-1/coupled-cap-shoulder.npz')
-              d=float(old['balanced']);os.environ['BALANCED_D']=str(d)
-              P,M=Actual(d,0),Actual(d,1);source=np.load('spectral-'+str(section)+'/physical-768-1.6875.npz')
-              bank=np.load('hi/holonomy-cap.npz');w=(-1.)**np.arange(len(bank['time']));w[[0,-1]]*=.5
-              interp=BarycentricInterpolator(bank['time'],bank['coeff'].reshape(len(w),37,23),axis=0,wi=w)
-              C=Flux(P,27,144);D=Flux(P,49,288)
-              def edge(f,t,i,hi):
-                  q=f.q
-                  def extract(z):
-                      normal=np.cross(z[2],z[1]);normal/=np.sqrt(dot(normal,normal))[:,None]
-                      return np.stack((dot(normal,z[5]),dot(normal,z[4])))
-                  left=(1-t)*extract(P(INNER,q))+t*extract(M(INNER,q))+resample(source['tensor'][:,i],len(q),axis=1)
-                  right,_=cap_rows(t,q,hi)
-                  return np.stack((left,right))
-              records=[]
-              for i,t in enumerate(source['t']):
-                  hi=interp(t)
-                  if t in (0.,1.):hi=np.zeros_like(hi)
-                  c,v=C.test(edge(C,t,i,hi))
-                  check=D.test(edge(D,t,i,hi),v)[0]
-                  best,_=D.test(edge(D,t,i,hi))
-                  records.append([float(t),c,check,best])
-                  print("BOUNDARY_SHAPE_CAPACITY",section,float(t),c,check,best,flush=True)
-              Path("boundary-flux.json").write_text(json.dumps(records,allow_nan=False))
-          if __name__=="__main__":run()
-          FLUX
-          mv threshold.py flux_module.py
-          cat > threshold.py <<'REPAIR'
-          """Change the complete physical polar height to repair the measured balanced boundary flux."""
-          from pathlib import Path
-          import os,json
-          import numpy as np
-          from scipy.linalg import cho_factor,cho_solve
-          from scipy.interpolate import BarycentricInterpolator
-          from flux_module import Flux
-          from bridge_cache import INNER,OUTER,Actual,Polar,cap,dot,resample
-
-          class CapFit:
-              def __init__(self,P,M,source,index,hi,flux,radial,degree,modes):
-                  self.flux=flux
-                  self.t=t=float(source['t'][index]);q=flux.q
-                  self.rim=Polar(np.array([1.]),q,degree,modes)
-                  y=(1+np.polynomial.legendre.leggauss(radial)[0])/2
-                  self.disk=Polar(y,q,degree,modes)
-                  self.cap0=self.disk.origin(t,hi);self.rim0=self.rim.origin(t,hi)
-                  def trace(endpoint):
-                      z=endpoint(INNER,q)
-                      normal=np.cross(z[2],z[1]);normal/=np.sqrt(dot(normal,normal))[:,None]
-                      return np.stack((dot(normal,z[5]),dot(normal,z[4])))
-                  self.inner=(1-t)*trace(P)+t*trace(M)+resample(source['tensor'][:,index],len(q),axis=1)
-                  self.cuts=[]
-              def edge(self,controls,jac=False):
-                  z=self.rim.state(self.rim0,controls)[:,0]
-                  E,F,G,D=[s[0] for s in (self.rim.E,self.rim.F,self.rim.G,self.rim.D)]
-                  U,V,m,n=z[1],z[2],z[4],z[5]
-                  hu=(G*U-F*V)/D;hv=(E*V-F*U)/D
-                  gap=1-hu*U-hv*V
-                  if gap.min()<=1.e-7:raise ValueError('cap rim gradient')
-                  r=cap.R;rx=-cap.sol.sol(OUTER)[0]*r
-                  ratio=np.array([r*r,r*rx]);nz=np.sqrt(gap)
-                  edge=np.stack((self.inner,ratio[:,None]*np.stack((n,m))/nz))
-                  if not jac:return edge,None
-                  H=self.rim.H[:,0]
-                  factor=(hu[:,None]*H[1]+hv[:,None]*H[2])/gap[:,None]
-                  A=np.stack((H[5]+n[:,None]*factor,H[4]+m[:,None]*factor))
-                  A*=ratio[:,None,None]/nz[None,:,None]
-                  return edge,A
-              def add(self,controls):
-                  edge,_=self.edge(controls)
-                  score,v=self.flux.test(edge)
-                  if score[0]>.976:
-                      signed=v*(1 if score[2]>=0 else -1)
-                      if not self.cuts or min(np.linalg.norm(z[0]-signed) for z in self.cuts)>1.e-6:
-                          self.cuts.append((signed,score[3]))
-                  return score[0]
-              def evaluate(self,c,jac=False):
-                  z=self.disk.state(self.cap0,c);p,J,phys=self.disk.res(z,jac)
-                  edge,A=self.edge(c,jac)
-                  load=np.einsum('jeiq,eiq->j',self.flux.edge,edge)-self.flux.l0
-                  rim=[];jr=[]
-                  for v,scale in self.cuts:
-                      deficit=float(v@load)/scale-.975
-                      rim.append(max(0.,deficit))
-                      if jac:
-                          if deficit>0:
-                              test=np.einsum('j,jiq->iq',v,self.flux.edge[:,1])
-                              jr.append(np.einsum('iq,iqk->k',test,A)/scale)
-                          else:jr.append(np.zeros_like(c))
-                  norm=np.sqrt(p.size);rr=np.r_[p.ravel()/norm,rim]
-                  JJ=None
-                  if jac:JJ=np.vstack([J.reshape(-1,len(c))/norm]+jr)
-                  return rr,JJ,[float(abs(p).max()),float(np.sqrt(np.mean(p*p))),*phys]
-              def solve(self,nsteps):
-                  c=np.zeros(self.disk.H.shape[-1]);initial=self.add(c)
-                  before=self.evaluate(c)[2];hist=[];lm=1.e-5
-                  if initial>.985:
-                      for k in range(nsteps):
-                          if k%3==0:self.add(c)
-                          r,A,st=self.evaluate(c,True)
-                          B=A.T@A
-                          step=cho_solve(cho_factor(B+lm*np.diag(np.maximum(np.diag(B),1.e-8))+1.e-10*np.eye(len(c))),-A.T@r)
-                          accepted=0.
-                          for frac in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125,.00390625):
-                              try:trial,_,p=self.evaluate(c+frac*step)
-                              except ValueError:continue
-                              if min(p[2:])>1.e-6 and trial@trial<r@r:
-                                  c+=frac*step;accepted=frac;break
-                          lm=max(1.e-9,.6*lm) if accepted>=.25 else min(1.e4,2.5*lm)
-                          hist.append([accepted,self.flux.test(self.edge(c)[0])[0][0],p[:2] if accepted else st[:2]])
-                  score=self.flux.test(self.edge(c)[0])[0][0]
-                  return c,[initial,before,score,self.evaluate(c)[2],hist],self.cuts
-
-          def run():
-              part=int(os.environ['SECTION'])
-              d=float(np.load('previous-1/coupled-cap-shoulder.npz')['balanced']);os.environ['BALANCED_D']=str(d)
-              P,M=Actual(d,0),Actual(d,1)
-              source=np.load('spectral-'+str(part)+'/physical-768-1.6875.npz')
-              bank=np.load('hi/holonomy-cap.npz');ww=(-1.)**np.arange(len(bank['time']));ww[[0,-1]]*=.5
-              ip=BarycentricInterpolator(bank['time'],bank['coeff'].reshape(len(ww),37,23),axis=0,wi=ww)
-              train=Flux(P,27,144);fine=Flux(P,49,288);out=[]
-              for degree,modes,ny,stride,steps in ((5,7,19,4,18),(8,10,29,2,24)):
-                  for i in range(0,len(source['t']),stride):
-                      t=float(source['t'][i]);hi=ip(t)
-                      if t in (0.,1.):hi=np.zeros_like(hi)
-                      prob=CapFit(P,M,source,i,hi,train,ny,degree,modes)
-                      c,rec,cuts=prob.solve(steps)
-                      ver=CapFit(P,M,source,i,hi,fine,2*ny+1,degree,modes)
-                      original=fine.test(ver.edge(np.zeros_like(c))[0])[0]
-                      ed,_=ver.edge(c)
-                      measured,v=fine.test(ed)
-                      # Re-run the complete finite-difference cap-independent capacity for every retained test.
-                      fixed=[fine.test(ed,vv)[0][0] for vv,scale in cuts]
-                      cap_gram=ver.evaluate(c)[2]
-                      print("CAP_REPAIR",degree,modes,t,original[0],measured[0],max(fixed,default=0.),cap_gram,flush=True)
-                      np.savez_compressed('changed-cap-'+str(degree)+'-'+str(i)+'.npz',c=c,t=t,
-                                          tests=np.array([vv for vv,sc in cuts]),objective_directions=v)
-                      out.append([degree,modes,t,rec,original,measured,fixed,cap_gram])
-                      Path('changed-cap-results.json').write_text(json.dumps(out,allow_nan=False))
-          if __name__=='__main__':run()
-          REPAIR
-          mv threshold.py cap_repair.py
-          cat > threshold.py <<'DIRICHLET'
-          """Preserve the recovered changed Dirichlet height exactly, solve its disk, and develop its true planar metric."""
-          import json,os
-          from pathlib import Path
-          import numpy as np
-          from scipy.linalg import cho_factor,cho_solve
-          from scipy.interpolate import BarycentricInterpolator
           from scipy.integrate import cumulative_simpson
-          from cap_repair import CapFit
-          from flux_module import Flux
-          from bridge_cache import Polar,Actual,cap,dot
+          from scipy.linalg import lstsq
+          import fixed_local as S
+          import three as V
 
-          def labels(degree,modes):
-              return [(m,phase,j) for m in range(modes+1) for phase in range(1 if m==0 else 2)
-                      for j in range(-1,degree)]
-
-          def transfer(c,degree,modes,degree2,modes2):
-              lookup=dict(zip(labels(degree,modes),c))
-              return np.array([lookup.get(k,0.) for k in labels(degree2,modes2)])
-
-          def fit(disk,origin,c,degree,modes,iters):
-              active=np.array([i for i,tag in enumerate(labels(degree,modes)) if tag[-1]>=0])
-              lm=1.e-9; hist=[]
-              for it in range(iters):
-                  r,J,stat=disk.res(disk.state(origin,c),True)
-                  rr=r.ravel();A=J.reshape(len(rr),-1)[:,active];B=A.T@A
-                  diag=np.maximum(B.diagonal(),1.e-14)
-                  step=cho_solve(cho_factor(B+lm*np.diag(diag)), -A.T@rr)
-                  old=rr@rr;accepted=0.
-                  for g in (1.,.5,.25,.125,.0625,.03125,.015625):
-                      w=c.copy();w[active]+=g*step
-                      rn,_,sg=disk.res(disk.state(origin,w),False)
-                      if min(sg)>1.e-7 and np.sum(rn*rn)<old:
-                          c=w;accepted=g;break
-                  lm=max(2.e-13,lm*.3) if accepted>=.25 else min(1.,lm*6.)
-                  hist.append([float(abs(r).max()),accepted,lm])
-              return c,hist
-
-          def realize(t,hi,c,degree,modes,nr,nq):
-              q=2*np.pi*np.arange(nq)/nq
-              y=np.linspace(0.,1.,nr+1);r=cap.R*y
-              store=[[] for _ in range(8)]
-              for j in range(0,len(y),5):
-                  ys=y[j:j+5];g=Polar(ys,q,degree,modes)
-                  z=g.state(g.origin(t,hi),c)
-                  _,U,V,hh,_,_=z;E,F,G,D=g.E,g.F,g.G,g.D
-                  gap=1-(G*U*U-2*F*U*V+E*V*V)/D
-                  ep,fp,gp=E-U*U,F-U*V,G-V*V
-                  aa=np.sqrt(ep);bb=fp/aa;cc=np.sqrt(gp-bb*bb)
-                  rate=cc/aa*(g.ch2[0]-(E*V-F*U)/D*hh/gap)
-                  for arr,val in zip(store,(E,F,G,U,V,aa,bb,rate)):arr.append(val)
-              E,F,G,U,V,aa,bb,rate=[np.concatenate(z,axis=0) for z in store]
-              a=aa[0,0];b=bb[0,0];h=np.sqrt(G[0,0]-V[0,0]**2-b*b)
-              angle0=np.arctan2(h*np.sin(q),a*np.cos(q)+b*np.sin(q))
-              angle=angle0[None]+cumulative_simpson(rate,x=r,axis=0,initial=0.)
-              dr=np.stack((aa*np.cos(angle),aa*np.sin(angle)),axis=-1)
-              xy=cumulative_simpson(dr,x=r,axis=0,initial=0.)
-              freq=np.fft.fftfreq(nq,1./nq)
-              radial=np.concatenate((dr,U[...,None]),axis=-1)
-              def audit(xyq):
-                  angular=np.concatenate((xyq[1:]/r[1:,None,None],V[1:,...,None]),axis=-1)
-                  A=radial[1:]/np.sqrt(E[1:])[...,None]
-                  B=(angular-(F[1:]/E[1:])[...,None]*radial[1:])/np.sqrt(G[1:]-F[1:]**2/E[1:])[...,None]
-                  a=dot(A,A)-1;b=dot(A,B);c=dot(B,B)-1
-                  return float(np.max(abs((a+c)/2)+np.hypot((a-c)/2,b)))
-              spec=np.fft.ifft(1j*freq[None,:,None]*np.fft.fft(xy,axis=1),axis=1).real
-              diff=(np.roll(xy,2,axis=1)-8*np.roll(xy,1,axis=1)+8*np.roll(xy,-1,axis=1)-np.roll(xy,-2,axis=1))*(nq/(24*np.pi))
-              return [audit(spec),audit(diff)]
-
+          def dot(a,b):return np.sum(a*b,axis=-1)
+          def cross(a,b):return a[...,0]*b[...,1]-a[...,1]*b[...,0]
+          def quarter(a):return np.stack((-a[...,1],a[...,0]),axis=-1)
+          def dq(a,num=1):
+              n=a.shape[1];k=np.fft.fftfreq(n,1./n).reshape((1,n)+(1,)*(a.ndim-2))
+              return np.fft.ifft((1j*k)**num*np.fft.fft(a,axis=1),axis=1).real
+          def physical_jets(L,curve,y,q,t):
+              initial=[];physical=[]
+              for start in range(0,len(y),24):
+                  yy=y[start:start+24]
+                  O=S.operators((np.array([0.]),yy,q),L,59,32)
+                  initial.append((O.baseline(0.)+O.real(curve(0.)))[1:])
+                  physical.append((O.baseline(t)+O.real(curve(t)))[1:])
+              return np.concatenate(initial),np.concatenate(physical)
+          def intrinsic(U):
+              A,B=U[:,:,1],U[:,:,2];N=np.cross(A,B)
+              E,F,G=dot(A,A),dot(A,B),dot(B,B);det=E*G-F*F
+              N/=np.sqrt(det)[...,None]
+              second=U[:,:,3:]
+              pa=np.sum(second*A[:,:,None],axis=-1);pb=np.sum(second*B[:,:,None],axis=-1)
+              ch=np.stack(((G[...,None]*pa-F[...,None]*pb)/det[...,None],(E[...,None]*pb-F[...,None]*pa)/det[...,None]),axis=-1)
+              ii=np.sum(second*N[:,:,None],axis=-1)
+              KD=ii[...,0]*ii[...,2]-ii[...,1]**2
+              return (E,F,G,det),ch,KD
+          def dictionary(y,q,degree,freq,coeff=None):
+              coll=[];value=np.zeros((len(y),len(q),6))
+              for j,m in enumerate(range(0,2*freq+1,2)):
+                  table=S.radial(np.array([0.]),y,m,0,degree+1)[:,1:,1:]
+                  table=table[:,:,:-1]-table[:,:,1:]
+                  f=np.cos(m*q);g=-m*np.sin(m*q);Q=np.stack((f,f,g,f,g,f))
+                  if coeff is None:coll.append(np.einsum('hyi,hq->yqhi',table,Q))
+                  else:value+=np.einsum('hyi,i,hq->yqh',table,coeff[j*degree:(j+1)*degree],Q)
+              return np.concatenate(coll,axis=-1) if coeff is None else value
+          def geometry(z,metric,ch):
+              E,F,G,D=metric;u=z[...,1];v=z[...,2]
+              hu=(G*u-F*v)/D;hv=(E*v-F*u)/D
+              h=z[...,3:]-np.einsum('...ik,...k->...i',ch,z[...,1:3])
+              return hu,hv,1-hu*u-hv*v,h
+          def residual(z,metric,ch,KD,scale):
+              hu,hv,gap,H=geometry(z,metric,ch)
+              return (H[...,0]*H[...,2]-H[...,1]**2-KD*gap)/scale,H,gap,hu,hv
+          def solve(L,curve,t,degree,freq):
+              y=(1-np.cos(np.pi*np.arange(2*degree+16)/(2*degree+15)))/2
+              q=np.pi/2*np.arange(2*freq+16)/(2*freq+15)
+              init,u=physical_jets(L,curve,y,q,t);metric,ch,KD=intrinsic(init)
+              scale=np.maximum(abs(KD),.005*np.median(abs(KD)))
+              basis=dictionary(y,q,degree,freq);hB=basis[:,:,3:]-np.einsum('...ik,...kj->...ij',ch,basis[:,:,1:3])
+              c=np.zeros(basis.shape[-1]);history=[]
+              for i in range(2):
+                  z=u[:,:,:,2]+basis@c;r,H,gap,hu,hv=residual(z,metric,ch,KD,scale)
+                  hist=[float(np.max(abs(r))),float(np.min(gap))]
+                  A=(H[...,2,None]*hB[...,0,:]+H[...,0,None]*hB[...,2,:]-2*H[...,1,None]*hB[...,1,:]+
+                      2*KD[...,None]*(hu[...,None]*basis[...,1,:]+hv[...,None]*basis[...,2,:]))/scale[...,None]
+                  A=A.reshape(r.size,len(c))
+                  weights=np.ones(r.size) if i==0 else .45+.55*(abs(r.ravel())/max(1.e-30,np.max(abs(r))))
+                  A=A*weights[:,None];col=np.maximum(np.linalg.norm(A,axis=0),1e-16)
+                  step,_,rank,_=lstsq(A/col,-r.ravel()*weights,cond=1.e-11,lapack_driver='gelsy')
+                  c+=step/col;history.append([*hist,int(rank)])
+              return c,history
+          def measured(U,metric):
+              E,F,G,D=metric;A,B=U[:,:,1],U[:,:,2];e,f,g=dot(A,A),dot(A,B),dot(B,B)
+              a,b,c=e-E,f-F,g-G;h=(G*a+E*c-2*F*b)/(2*D)
+              eps=abs(h)+np.sqrt(np.maximum(0,h*h-(a*c-b*b)/D))
+              cr=np.cross(A,B);det=dot(cr,cr);N=cr/np.sqrt(det)[...,None]
+              II=np.sum(U[:,:,3:]*N[:,:,None],axis=-1)
+              l,m,w=np.moveaxis(II,-1,0);hh=(g*l+e*w-2*f*m)/(2*det)
+              curvature=abs(hh)+np.sqrt(np.maximum(0,hh**2-(l*w-m*m)/det))
+              return float(eps.max()),float(eps[-1].max()),float(curvature.max())
+          def develop(L,curve,t,degree,freq,c,nr,nq):
+              y=np.linspace(0,1,nr+1);q=2*np.pi*np.arange(nq)/nq;r=S.geom.R*y
+              zero,u=physical_jets(L,curve,y,q,t);metric,ch,KD=intrinsic(zero);E,F,G,D=metric
+              z=u[:,:,:,2]+dictionary(y,q,degree,freq,c)
+              scale=np.maximum(abs(KD),.005*np.median(abs(KD)))
+              residuals,H,gap,hu,hv=residual(z,metric,ch,KD,scale)
+              if np.min(gap)<1.e-5:raise ValueError(('vertical cap chart',gap.min()))
+              uu,vv=z[...,1],z[...,2];aa=np.sqrt(E-uu**2);bb=(F-uu*vv)/aa;cc=np.sqrt(G-vv**2-bb**2)
+              old=u[:,:,1,:2];old2=u[:,:,3,:2];ao=np.linalg.norm(old,axis=-1);unit=old/ao[...,None]
+              sign=np.sign(np.median(cross(old,u[:,:,2,:2])));assert abs(sign)==1
+              rate=sign*cc/aa*(ch[...,0,1]-hv*H[...,0]/gap)
+              delta_rate=rate-cross(old,old2)/ao**2
+              x0=unit[0,0];y0=quarter(x0)*sign
+              wanted=(aa[0,0]*np.cos(q)+bb[0,0]*np.sin(q))[:,None]*x0+(cc[0,0]*np.sin(q))[:,None]*y0
+              want=wanted/np.linalg.norm(wanted,axis=1)[:,None]
+              da0=np.arctan2(cross(unit[0],want),dot(unit[0],want))
+              da=da0[None]+cumulative_simpson(delta_rate,x=r,axis=0,initial=0.)
+              # Evaluate only the correction to the existing physical map.
+              dcos=-2*np.sin(da/2)**2;dsin=np.sin(da)
+              dspeed=(E-(uu**2+ao**2))/(aa+ao)
+              du=dspeed[...,None]*unit+aa[...,None]*(dcos[...,None]*unit+dsin[...,None]*quarter(unit))
+              dx=cumulative_simpson(du,x=r,axis=0,initial=0.)
+              dv=dq(dx)/np.where(r>0,r,1.)[:,None,None]
+              dv[0]=dq(du)[0]
+              newu=u.copy();newu[:,:,:,2]=z
+              newu[:,:,0,:2]+=dx;newu[:,:,1,:2]+=du;newu[:,:,2,:2]+=dv
+              direction=(old+du)/aa[...,None]
+              arr=(dot(zero[:,:,1],zero[:,:,3])-uu*z[...,3])/aa
+              newu[:,:,3,:2]=arr[...,None]*direction+(aa*rate)[...,None]*quarter(direction)
+              qr=np.where(r>0,r,1.)[:,None,None]
+              newu[:,:,4,:2]+=(dq(du)-dv)/qr
+              newu[:,:,5,:2]+=(dq(dx,2)/qr+du)/qr
+              newu[0,:,4,:2]=.5*dq(newu[:,:,3,:2])[0]
+              newu[0,:,5,:2]=np.roll(newu[0,:,3,:2],-nq//4,axis=0)
+              before=measured(u,metric);after=measured(newu,metric)
+              diff=newu[-1][:,[0,1,3]]-u[-1][:,[0,1,3]]
+              field=(newu[:,:,0]-u[:,:,0]);jets=[float(np.linalg.norm(v,axis=-1).max()) for v in np.moveaxis(diff,1,0)]
+              return dict(grid=[nr,nq],input=before,corrected=after,darboux=float(np.max(abs(residuals))),min_gauss=float((KD/D).min()),
+                          max_gauss=float((KD/D).max()),min_vertical_normal_sq=float(gap.min()),rim_changes=jets,
+                          position_change=float(np.linalg.norm(field,axis=-1).max())),diff
           def run():
-              section=int(os.environ['SECTION'])
-              Pdata=np.load('previous-1/coupled-cap-shoulder.npz');d=float(Pdata['balanced'])
-              os.environ['BALANCED_D']=str(d);P,M=Actual(d,0),Actual(d,1)
-              src=np.load('spectral-'+str(section)+'/physical-768-1.6875.npz')
-              bank=np.load('hi/holonomy-cap.npz');ww=(-1.)**np.arange(len(bank['time']));ww[[0,-1]]*=.5
-              interp=BarycentricInterpolator(bank['time'],bank['coeff'].reshape(len(ww),37,23),axis=0,wi=ww)
-              flux=Flux(P,49,288);record=[]
-              for phase in range(0,len(src['t']),2):
-                  old=np.load('changed-'+str(section)+'/changed-cap-8-'+str(phase)+'.npz')
-                  t=float(src['t'][phase]);assert float(old['t'])==t
-                  c=old['c'];deg,mo=8,10
-                  if not np.any(c):continue
-                  trace={tag:float(cc) for tag,cc in zip(labels(deg,mo),c) if tag[-1]==-1}
-                  hi=interp(t)
-                  for d2,m2,ny,nq,iters in ((10,14,25,144,7),(14,20,35,192,9)):
-                      c=transfer(c,deg,mo,d2,m2);deg,mo=d2,m2
-                      y=(1+np.polynomial.legendre.leggauss(ny)[0])/2;q=2*np.pi*np.arange(nq)/nq
-                      disk=Polar(y,q,deg,mo);z0=disk.origin(t,hi)
-                      c,hist=fit(disk,z0,c,deg,mo,iters);del disk,z0
-                      for tag,cc in zip(labels(deg,mo),c):
-                          if tag[-1]==-1:assert cc==trace.get(tag,0.)
-                      ver=CapFit(P,M,src,phase,hi,flux,2*ny+1,deg,mo)
-                      ed,_=ver.edge(c);score,v=flux.test(ed)
-                      oldcuts=[flux.test(ed,w)[0][0] for w in old['tests']]
-                      stat=ver.evaluate(c)[2];del ver
-                      direct=[realize(t,hi,c,deg,mo,nr,qnum) for nr,qnum in ((48,160),(96,320))]
-                      print("FROZEN_CHANGED_DIRICHLET",phase,t,deg,mo,stat,score[0],max(oldcuts,default=0.),direct,flush=True)
-                      record.append([phase,t,deg,mo,hist,stat,score[0],oldcuts,direct])
-                      np.savez_compressed('solved-cap-'+str(deg)+'-'+str(phase)+'.npz',t=t,c=c,
-                                          tests=old['tests'],objective_direction=v)
-                      Path('dirichlet-repair-results.json').write_text(json.dumps(record,allow_nan=False))
+              sec=int(os.environ['SECTION']);L,curve,L4,path=V.geometry()
+              ts=[[.015225383132953851,.4509914298352196],[5/256,.5],[.25,.75]][sec];out=[]
+              for t in ts:
+                  for j,(degree,freq) in enumerate(((8,6),(14,10),(22,16))):
+                      c,fit=solve(L,curve,t,degree,freq)
+                      audit=[]
+                      for nr,nq in ((96,160),(192,256)):
+                          check,delta=develop(L,curve,t,degree,freq,c,nr,nq)
+                          audit.append(check);print('FIXED_CAP_DEVELOPMENT',sec,t,degree,freq,json.dumps(check),flush=True)
+                      out.append(dict(time=t,degree=degree,frequency=freq,iterations=fit,independent=audit))
+                      np.savez_compressed('cap-data-%d-%02d-%d.npz'%(sec,ts.index(t),j),time=t,degree=degree,frequency=freq,coeff=c,rim_delta=delta)
+                      Path('fixed-polar-%d.json'%sec).write_text(json.dumps(out))
           if __name__=='__main__':run()
-          DIRICHLET
-          mv threshold.py dirichlet.py
-          cat > base_march.py <<'BASEMARCH'
-          import os,numpy as np
-          from coupled import Actual, waist
-
-
-          def dot(a,b):
-              return np.sum(a*b,axis=-1)
-
-
-          class DomainExit(Exception):
-              pass
-
-
-          class Cauchy:
-              def __init__(self,d,angles,phases):
-                  self.q=np.arange(angles)*(2*np.pi/angles)
-                  self.dq=2*np.pi/angles
-                  part=int(os.environ["SECTION"])
-                  self.t=((1-np.cos(np.linspace(0,np.pi,phases)))/2)[part*(phases-1)//4:(part+1)*(phases-1)//4+1,None]
-                  self.modes=np.fft.rfftfreq(angles,1./angles)
-                  self.total_phases=phases
-                  self.P,self.M=Actual(d,0),Actual(d,1)
-                  self.maxstep=1.6/angles
-                  self.cache={}
-
-              def geometry(self,x):
-                  if x in self.cache:
-                      return self.cache[x]
-                  p=self.P(x,self.q)
-                  m=self.M(x,self.q)
-                  _,U,V,H,M,Q=p
-                  E,F,G=dot(U,U),dot(U,V),dot(V,V)
-                  D=E*G-F**2
-                  n0=np.cross(V,U)/np.sqrt(D)[:,None]
-                  n1=np.cross(m[2],m[1])/np.sqrt(D)[:,None]
-                  h0,m0,k0=[dot(z,n0) for z in p[3:]]
-                  h1,m1,k1=[dot(z,n1) for z in m[3:]]
-                  delta=h0*k0-m0**2
-                  if np.max(delta)>=0:
-                      raise DomainExit("Gaussian curvature reached zero on the sampled material circle")
-                  def christoffel(D2):
-                      u,v=dot(U,D2),dot(V,D2)
-                      return (G*u-F*v)/D,(E*v-F*u)/D
-                  xx,qxx=christoffel(H)
-                  xq,qqx=christoffel(M)
-                  xqq,qqq=christoffel(Q)
-                  v=np.sqrt(G)
-                  a=F/v
-                  b=np.sqrt(E-a*a)
-                  t=self.t
-                  base=((1-t)*h0+t*h1,(1-t)*m0+t*m1,(1-t)*k0+t*k1)
-                  discrepancy=t*(1-t)*((h1-h0)*(k1-k0)-(m1-m0)**2)
-                  coeff=(xq-qqq,qqx,xqq,xx-qqx,qxx,xq)
-                  vx=dot(V,M)/v
-                  ax=(dot(V,H)+dot(U,M)-a*vx)/v
-                  bx=(dot(U,H)-a*ax)/b
-                  ans=base,discrepancy,coeff,(b,a,v,-b*xq/v),delta,bx,ax
-                  self.cache[x]=ans
-                  return ans
-
-              def diff(self,y):
-                  ft=np.fft.rfft(y,axis=1)
-                  ft[:,len(self.q)//3+1:]=0
-                  mult=self.modes.reshape((1,-1)+(1,)*(y.ndim-2))
-                  return np.fft.irfft(1j*mult*ft,n=len(self.q),axis=1)
-
-              def damping(self,y):
-                  ft=np.fft.rfft(y,axis=1)
-                  return np.fft.irfft((self.modes/(len(self.q)/3))**12 / (1+(self.modes/(len(self.q)/3))**12)*ft,n=len(self.q),axis=1)/self.dq
-
-              def fields(self,x,tensor):
-                  (hb,mb,nb),miss,ch,frame,delta=self.geometry(x)[:5]
-                  dn,dm=tensor
-                  n=nb+dn
-                  if np.max(n)>=-1.e-8:
-                      raise DomainExit("negative angular second-form chart approached zero")
-                  m=mb+dm
-                  dh=(miss+2*mb*dm+dm**2-hb*dn)/n
-                  speed=(abs(m)+np.sqrt(-delta))/(-n)
-                  return n,m,hb+dh,dh,speed,ch,frame
-
-          BASEMARCH
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin 34a54d8dd1eccc6e19d64c72233a678c8f770b4b
-          git -C source show 34a54d8dd1eccc6e19d64c72233a678c8f770b4b:.github/workflows/larger-6b811939-osc-frozen-metric.yml > bridge-origin.yml
-          python - <<'PY'
-          import pathlib,textwrap
-          src=pathlib.Path('bridge-origin.yml').read_text()
-          program=src.split("          cat > threshold.py <<'RATES'\n",1)[1].split("          RATES\n",1)[0]
-          pathlib.Path('bridge_base.py').write_text(textwrap.dedent(program))
-          PY
-          cat > threshold.py <<'MOVIE'
-          """Construct two Darboux comparison heights with the exact repaired rim and measure the weak flux uncertainty."""
-          import json,os
-          from pathlib import Path
-          import numpy as np
-          from scipy.linalg import cho_factor,cho_solve
-          from dirichlet import labels,Polar,fit,Flux,Actual,CapFit,transfer
-          from bridge_cache import cap,OUTER,dot
-          def base(d,t):return ((1-t)*d.left+t*d.right)/np.sqrt(1-.24*t*(1-t))
-          def response(d,z,w):
-              E,F,G,D=d.E,d.F,d.G,d.D
-              def inn(u,v,a,b):
-                  return (G*u*a-F*(u*b+v*a)+E*v*b)/D
-              linear=(z[5]*w[3]+z[3]*w[5]-2*z[4]*w[4])/d.KD+2*inn(z[1],z[2],w[1],w[2])
-              quad=(w[3]*w[5]-w[4]**2)/d.KD+inn(w[1],w[2],w[1],w[2])
-              return linear,quad
-          def grid(t,c,v,deg,mode,n,m,delta):
-              y=np.r_[0.,(1+np.polynomial.legendre.leggauss(n)[0])/2,1.];q=2*np.pi*np.arange(m)/m
-              rmax=0.;lmin=np.inf;qmax=0.;pos=np.inf;neg=np.inf;sg=np.full(3,np.inf)
-              for j in range(0,len(y),4):
-                  d=Polar(y[j:j+4],q,deg,mode);z=d.state(base(d,t),c);w=d.state(np.zeros_like(z),v)
-                  r=d.res(z,False)[0];l,k=response(d,z,w)
-                  rmax=max(rmax,abs(r).max());lmin=min(lmin,l.min());qmax=max(qmax,abs(k).max())
-                  if delta:
-                      p,_,s=d.res(z+delta*w,False);n0,_,s0=d.res(z-delta*w,False)
-                      pos=min(pos,p.min());neg=min(neg,-n0.max());sg=np.minimum(sg,np.minimum(s,s0))
-              return [float(rmax),float(lmin),float(qmax)]+([float(pos),float(neg),*sg.tolist()] if delta else [])
-          def dq(v):
-              freq=np.fft.fftfreq(len(v),1./len(v))
-              return np.fft.ifft(1j*freq*np.fft.fft(v)).real
-          def flux_check(P,M,src,phase,t,c,v,delta,d,m,chosen=None,grid=(49,288)):
-              flux=Flux(P,*grid);q=flux.q;step=2*np.pi/len(q);zero=np.zeros((37,23))
-              prob=CapFit(P,M,src,phase,zero,flux,2,d,m);edges,_=prob.edge(c)
-              (ratio,_,signed_load,capacity),test=flux.test(edges,chosen)
-              pol=prob.rim;z=pol.state(base(pol,t),c);w=pol.state(np.zeros_like(z),v)
-              phi,b0=pol.rim(z).T;db=delta*pol.rim(w)[:,1]
-              assert np.max(abs(pol.rim(w)[:,0]))<1e-12
-              _,U,V,_,_,QQ=P(OUTER,q);G=dot(V,V);speed=np.sqrt(G);F=dot(U,V);Dt=dot(U,U)*G-F*F
-              T=V/speed[:,None];n=U-T*dot(U,T)[:,None];n/=np.linalg.norm(n,axis=1)[:,None]
-              k=dot(QQ,n)/G;a=dq(phi)/speed;zz=dq(a)/speed;Q=1-a*a
-              low=b0-abs(db);high=b0+abs(db)
-              if np.any(np.maximum(low*low,high*high)>=Q):return [ratio,float(np.max(abs(db))),None]
-              eta=np.arcsin(b0/np.sqrt(Q));etalo=np.arcsin(low/np.sqrt(Q));etahi=np.arcsin(high/np.sqrt(Q))
-              W=np.einsum('j,jiq->iq',test,flux.edge[:,1])
-              wt=-W[1]*np.sqrt(Dt)/(speed*step);wn=G*W[0]/(speed*step)-F*wt/np.sqrt(Dt);wt_s=dq(wt)/speed
-              A=(wn*zz-wt*k*a)/np.sqrt(Q);B=-wn*k+wt*a*zz/Q
-              E=np.maximum(abs(etalo),abs(etahi));sec=1/np.cos(E);tang=np.tan(E)
-              bound=(abs(A)*sec*tang+abs(B)*sec**2+abs(wt_s))*np.maximum(etahi-eta,eta-etalo)
-              error=float(np.sum(bound*speed*step))
-              read=float(np.sum((A/np.cos(eta)+B*np.tan(eta)+wt_s*eta)*speed*step))
-              direct=float(np.sum(W*edges[1]))
-              return [ratio,float(np.max(abs(db))),float(error/capacity),float(abs(read-direct)),float(capacity),float(signed_load),float(np.min(db))]
-          def optimize(flux,edges,initial):
-              from scipy.linalg import null_space
-              from scipy.optimize import minimize
-              vals,Z=np.linalg.eigh(flux.gram)
-              keep=vals>vals.max()*1.e-12
-              basis=Z[:,keep]/np.sqrt(vals[keep])[None,:]
-              E=flux.E.reshape(len(flux.E),-1)
-              load=np.einsum('jeiq,eiq->j',flux.edge,edges)-flux.l0
-              a=basis.T@load;xp=a/(a@a);Q=null_space(a[None,:]);off=basis@xp;L=basis@Q
-              if initial is None:y0=np.zeros(Q.shape[1])
-              else:
-                  v=initial/max(1.e-20,abs(load@initial))*np.sign(load@initial)
-                  y0=Q.T@(np.linalg.lstsq(basis,v,rcond=None)[0]-xp)
-              k=flux.k;cap=flux.c;root=np.sqrt(np.maximum(k,0.))
-              def f(y):
-                  v=off+L@y
-                  A,B,C=(v@E).reshape((3,)+k.shape);half=(A-C)/2.;eig=np.hypot(half,B)
-                  alpha=(A+C)/2.+eig;beta=(A+C)/2.-eig
-                  # Two endpoint spectra for each curvature sign.
-                  u=np.where(k>0.,-root,cap);w=np.where(k>0.,-root,k/cap)
-                  u2=np.where(k>0.,-k/cap,abs(k)/cap);w2=-cap
-                  pick=alpha*u2+beta*w2>alpha*u+beta*w
-                  u=np.where(pick,u2,u);w=np.where(pick,w2,w)
-                  ystar=np.sqrt(np.maximum(0.,np.divide(alpha*np.maximum(k,0.),beta,out=np.zeros_like(k),where=beta>0)))
-                  ok=(k>0)&(beta>0)&(ystar>=root)&(ystar<=cap)&(ystar>0)
-                  ui=np.divide(-k,ystar,out=np.zeros_like(k),where=ok)
-                  ok&=alpha*ui-beta*ystar>alpha*u+beta*w
-                  u=np.where(ok,ui,u);w=np.where(ok,-ystar,w)
-                  val=float(np.sum(flux.area*((u-flux.p0)*alpha+(w-flux.p0)*beta)))
-                  trace=(u+w)/2.-flux.p0
-                  stretch=np.divide((u-w)/2.,eig,out=np.zeros_like(eig),where=eig>1e-20)
-                  g=np.stack((trace+stretch*half,2*stretch*B,trace-stretch*half))*flux.area
-                  d=L.T@(E@g.ravel())
-                  return val,d
-              rng=np.random.default_rng(810);direction=rng.normal(size=len(y0));direction/=np.linalg.norm(direction)
-              aa=f(y0);step=1.e-6
-              fd=(f(y0+step*direction)[0]-f(y0-step*direction)[0])/(2*step)
-              discrepancy=float(abs(fd-aa[1]@direction))
-              opt=minimize(f,y0,jac=True,method='L-BFGS-B',options={'maxiter':160,'maxls':32,'ftol':1e-12,'gtol':2e-7,'maxcor':15})
-              v=off+L@opt.x
-              direct=flux.test(edges,v)[0]
-              assert abs((load@v)-1.)<1e-7 and abs(1/direct[0]-f(opt.x)[0])<1.e-7
-              return v/np.linalg.norm(v),[int(opt.nit),int(opt.nfev),float(1/aa[0]),float(direct[0]),discrepancy,str(opt.message)]
-          """Propagate genuine closed-waist heading controls through the original hyperbolic strip."""
-          from scipy.optimize import linprog
-          from scipy.signal import resample
-          from base_march import Cauchy,DomainExit
-          
-          def launch(P,M,C,normalizers=None):
-              def edge(X):
-                  s=X(0.,C.q);N=np.cross(s[2],s[1]);N/=np.sqrt(dot(N,N))[:,None]
-                  return dot(N,s[5]),np.linalg.norm(s[2][:,:2],axis=1)
-              n0,v0=edge(P);n1,v1=edge(M)
-              assert np.max(abs(v0-v1))<1e-10
-              delta=(n0-n1)/v0;s2=np.mean(delta**2);s3=np.mean(delta**3)
-              assert s2>1e-10 and abs(np.mean(delta))<1e-9
-              shapes=[]
-              for k in range(1,5):
-                  for v in (np.cos(2*k*C.q),np.sin(2*k*C.q)):
-                      beta=np.mean(delta*v)/s2
-                      alpha=(np.mean(delta**2*v)-beta*s3)/s2
-                      shapes.append(v-alpha-beta*delta)
-              shapes=np.asarray(shapes)
-              if normalizers is None:normalizers=np.maximum(1,1.03*np.max(abs(shapes),axis=1))
-              shapes/=normalizers[:,None]
-              assert np.max(abs(np.mean(delta*shapes,axis=1)))<1e-8
-              assert np.max(abs(np.mean(delta**2*shapes,axis=1)))<1e-8
-              return (n1-n0)*shapes,shapes,normalizers
-          def spatial_waist(C,P,M,t,a,scl,pose=False):
-              """Realize a closed space curve, then recover its material conormal and mixed curvature."""
-              from coupled import waist, primitiveq
-              q=C.q
-              directions,shapes,_=launch(P,M,C,scl)
-              base=waist(P,M,q,t)[0][:,2]
-              _,U,V,_,_,QQ=P(0.,q)
-              (hb,mb,nb),_,_,(b,aa,v,_),*_=C.geometry(0.)
-              hspeed=np.linalg.norm(V[:,:2],axis=1)
-              angle=primitiveq(-(a[:8]@directions)/hspeed)
-              angle-=angle[0]
-              horizontal=base[:,:2]/np.linalg.norm(base[:,:2],axis=1)[:,None]
-              cs,sn=np.cos(angle),np.sin(angle)
-              e=np.stack((cs*horizontal[:,0]-sn*horizontal[:,1],sn*horizontal[:,0]+cs*horizontal[:,1]),axis=1)
-              perp=np.stack((-e[:,1],e[:,0]),axis=1)
-              freq=np.arange(1,8,2)
-              modes=np.stack([fn(k*q)/k**2 for k in freq for fn in (np.cos,np.sin)])
-              w=V[:,2]+a[8:]@modes
-              square=v*v-w*w
-              if min(square)<1.e-6:raise DomainExit('horizontal speed degenerates')
-              vh=np.sqrt(square)
-              corr=np.zeros(2)
-              for iteration in range(10):
-                  angle=perp@corr;cs,sn=np.cos(angle),np.sin(angle)
-                  direction=cs[:,None]*e+sn[:,None]*perp
-                  nd=-sn[:,None]*e+cs[:,None]*perp
-                  vel=vh[:,None]*direction
-                  residual=np.mean(vel,axis=0)
-                  if np.linalg.norm(residual)<3.e-14:break
-                  jac=(nd*vh[:,None]).T@perp/len(q)
-                  if np.linalg.cond(jac)>1.e7:raise DomainExit('horizontal closure matrix ill-conditioned')
-                  corr-=np.linalg.solve(jac,residual)
-                  if np.linalg.norm(corr)>.6:raise DomainExit('outside local horizontal closure chart')
-              else:raise DomainExit('horizontal closure corrector failed')
-              if abs(np.mean(w))>5e-13:raise DomainExit('vertical displacement')
-              T=np.column_stack((vel,w))/v[:,None]
-              def angular_derivative(field):
-                  k=np.fft.fftfreq(len(q),1./len(q)).reshape(-1,1)
-                  return np.fft.ifft(1j*k*np.fft.fft(field,axis=0),axis=0).real
-              K=angular_derivative(T)/v[:,None]
-              original_T=V/v[:,None]
-              original_D=(U-aa[:,None]*original_T)/b[:,None]
-              kg=dot(QQ,original_D)/v**2
-              ks=dot(K,K);gap=ks-kg**2
-              if np.min(gap)<1.e-7:raise DomainExit('Frenet conormal branch')
-              D=(kg[:,None]*K+np.sqrt(gap)[:,None]*np.cross(T,K))/ks[:,None]
-              N=np.cross(T,D)
-              n=v*v*dot(N,K)
-              m=dot(N,angular_derivative(b[:,None]*D+aa[:,None]*T))
-              out=np.stack((n-nb[0],m-mb[0]))
-              if np.max(abs(a[8:]))==0:
-                  discrepancy=max(np.max(abs(out[0]-a[:8]@directions)),np.max(abs(out[1])))
-                  if discrepancy>2.e-5:raise DomainExit(('original heading control mismatch',discrepancy))
-              if pose:return np.stack((primitiveq(v[:,None]*T),D,T,N),axis=1),None
-              return out,dict(horizontal_closure=float(np.linalg.norm(residual)*2*np.pi),vertical_closure=float(abs(np.mean(w))*2*np.pi),
-                              normal_branch=float(np.min(gap)),mixed_change=float(np.max(abs(out[1]))),
-                              central_tangent=float(np.max(abs(T+np.roll(T,len(q)//2,axis=0)))),
-                              central_conormal=float(np.max(abs(D-np.roll(D,len(q)//2,axis=0)))),
-                              conormal_error=float(np.max(abs(dot(K,D)-kg))),closure_correction=corr.tolist())
-          def propagate(dstar,P,M,t,nq,a,normalizers,deriv):
-              C=Cauchy(dstar,nq,65);C.t=np.array([[t]])
-              dirs,shapes,normalizers=launch(P,M,C,normalizers)
-              weights=t+a[:8]@shapes;bounds=[float(weights.min()),float(weights.max())]
-              if bounds[0]<=0 or bounds[1]>=1:raise DomainExit('heading interpolation')
-              Y=np.zeros((2,1+(len(a) if deriv else 0),nq));Y[:,0],_=spatial_waist(C,P,M,t,a,normalizers)
-              if deriv:
-                  for j in range(len(a)):
-                      dp=np.zeros_like(a);dp[j]=3.e-6
-                      plus=spatial_waist(C,P,M,t,a+dp,normalizers)[0]
-                      minus=spatial_waist(C,P,M,t,a-dp,normalizers)[0]
-                      Y[:,j+1]=(plus-minus)/(2*dp[j])
-              def rhs(x,U):
-                  n,m,h,dh,sp,ch,_=C.fields(x,U[:,:1]);A,B,K,D,E,G=ch
-                  change=np.concatenate((dh,(2*m*U[1,1:]-h*U[0,1:])/n),axis=0)
-                  diss=float(sp.max())
-                  return np.stack((C.diff(U[1])+A*U[1]+B*U[0]-K*change-diss*C.damping(U[0]),
-                                   C.diff(change)+D*U[1]+E*U[0]-G*change-diss*C.damping(U[1])))
-              x=0.;target=1.6875;count=0
-              while x<target-1e-15:
-                  n,m,h,dh,sp,ch,fr=C.fields(x,Y[:,:1]);step=min(1.6/nq,.35*C.dq/max(1.,float(sp.max())),target-x)
-                  for tries in range(14):
-                      try:
-                          f=rhs(x,Y);g=rhs(x+step/2,Y+step*f/2);k=rhs(x+step/2,Y+step*g/2);r=rhs(x+step,Y+step*k)
-                          nxt=Y+step*(f+2*g+2*k+r)/6;C.fields(x+step,nxt[:,:1]);break
-                      except DomainExit:step/=2
-                  else:raise DomainExit('controlled march lost its negative-angular chart')
-                  if (step<1e-11 and target-x>1e-10) or count>=35000:
-                      raise DomainExit(('controlled march needed a shorter radial step',x,target-x,step,count))
-                  Y=nxt;x=min(target,x+step);C.cache={x:C.geometry(x)};count+=1
-              return Y,normalizers,bounds,count
-          def base_edge(P,M,q,t):
-              def e(X):
-                  z=X(1.6875,q);n=np.cross(z[2],z[1]);n/=np.sqrt(dot(n,n))[:,None]
-                  return np.stack((dot(n,z[5]),dot(n,z[4])))
-              return (1-t)*e(P)+t*e(M)
-          def constraint_row(f,edges,W,dY):
-              info,_=f.test(edges,W);ell=info[2]
-              if ell<0:W=-W;info,_=f.test(edges,W);ell=info[2]
-              cap0=info[3];weight=np.einsum('i,iaq->aq',W,f.edge[:,0])
-              row=np.einsum('iq,ijq->j',weight,dY)/cap0
-              return info[0],row
-          def proposal(f,edges,tests,dY,a,radius):
-              lines=[constraint_row(f,edges,W,dY) for W in tests];n=len(a)
-              values=np.array([r for r,j in lines]);J=np.stack([j for r,j in lines])
-              # Variables are the positive and negative parts of the new absolute coefficient vector.
-              mat=np.c_[J,-J,-np.ones(len(J))];budget=np.r_[np.ones(2*n),0.]
-              bound=np.r_[J@a-values,radius]
-              resp=linprog(np.r_[np.zeros(2*n),1.],A_ub=np.vstack((mat,budget)),b_ub=bound,
-                           bounds=[(0,None)]*(2*n)+[(None,None)],method='highs')
-              if not resp.success:raise RuntimeError(resp.message)
-              return resp.x[:n]-resp.x[n:2*n],float(resp.x[-1])
-          def optimize_cut(flux,edges,initial):
-              from scipy.linalg import null_space
-              from scipy.optimize import minimize
-              D=np.zeros((104,78));D[26:]=np.eye(78)
-              D[:26,:]=np.tile(-np.eye(26),(1,3))
-              vals,Z=np.linalg.eigh(D.T@flux.gram@D)
-              keep=vals>vals.max()*1.e-12
-              basis=(D@Z[:,keep])/np.sqrt(vals[keep])[None,:]
-              E=flux.E.reshape(len(flux.E),-1)
-              load=np.einsum('jeiq,eiq->j',flux.edge,edges)-flux.l0
-              a=basis.T@load;xp=a/(a@a);Q=null_space(a[None,:]);off=basis@xp;L=basis@Q
-              if initial is None:y0=np.zeros(Q.shape[1])
-              else:
-                  v=initial/max(1.e-20,abs(load@initial))*np.sign(load@initial)
-                  y0=Q.T@(np.linalg.lstsq(basis,v,rcond=None)[0]-xp)
-              k=flux.k;cap=flux.c;root=np.sqrt(np.maximum(k,0.))
-              def f(y):
-                  v=off+L@y
-                  A,B,C=(v@E).reshape((3,)+k.shape);half=(A-C)/2.;eig=np.hypot(half,B)
-                  alpha=(A+C)/2.+eig;beta=(A+C)/2.-eig
-                  # Two endpoint spectra for each curvature sign.
-                  u=np.where(k>0.,-root,cap);w=np.where(k>0.,-root,k/cap)
-                  u2=np.where(k>0.,-k/cap,abs(k)/cap);w2=-cap
-                  pick=alpha*u2+beta*w2>alpha*u+beta*w
-                  u=np.where(pick,u2,u);w=np.where(pick,w2,w)
-                  ystar=np.sqrt(np.maximum(0.,np.divide(alpha*np.maximum(k,0.),beta,out=np.zeros_like(k),where=beta>0)))
-                  ok=(k>0)&(beta>0)&(ystar>=root)&(ystar<=cap)&(ystar>0)
-                  ui=np.divide(-k,ystar,out=np.zeros_like(k),where=ok)
-                  ok&=alpha*ui-beta*ystar>alpha*u+beta*w
-                  u=np.where(ok,ui,u);w=np.where(ok,-ystar,w)
-                  val=float(np.sum(flux.area*((u-flux.p0)*alpha+(w-flux.p0)*beta)))
-                  trace=(u+w)/2.-flux.p0
-                  stretch=np.divide((u-w)/2.,eig,out=np.zeros_like(eig),where=eig>1e-20)
-                  g=np.stack((trace+stretch*half,2*stretch*B,trace-stretch*half))*flux.area
-                  d=L.T@(E@g.ravel())
-                  return val,d
-              rng=np.random.default_rng(810);direction=rng.normal(size=len(y0));direction/=np.linalg.norm(direction)
-              aa=f(y0);step=1.e-6
-              fd=(f(y0+step*direction)[0]-f(y0-step*direction)[0])/(2*step)
-              discrepancy=float(abs(fd-aa[1]@direction))
-              opt=minimize(f,y0,jac=True,method='L-BFGS-B',options={'maxiter':160,'maxls':32,'ftol':1e-12,'gtol':2e-7,'maxcor':15})
-              v=off+L@opt.x
-              direct=flux.test(edges,v)[0]
-              assert abs((load@v)-1.)<1e-7 and abs(1/direct[0]-f(opt.x)[0])<1.e-7
-              return v/np.linalg.norm(v),[int(opt.nit),int(opt.nfev),float(1/aa[0]),float(direct[0]),discrepancy,str(opt.message)]
-          """Propagate genuine closed-waist heading controls through the original hyperbolic strip."""
-          def joint_cap(P,M,t,f,c,d,m,incoming):
-              out=CapFit.__new__(CapFit);out.rim=Polar(np.array([1.]),f.q,d,m);out.rim0=base(out.rim,t);out.inner=incoming
-              return out
-          def guard(P,t,cap,c):
-              q=cap.rim.q if hasattr(cap.rim,'q') else None
-              z=cap.rim.state(cap.rim0,c);trace=cap.rim.rim(z)[:,0]
-              if q is None or np.ndim(q)!=1:q=2*np.pi*np.arange(len(trace))/len(trace)
-              _,U,V,_,_,QQ=P(OUTER,q);G=dot(V,V);sp=np.sqrt(G);T=V/sp[:,None]
-              n=U-T*dot(U,T)[:,None];n/=np.linalg.norm(n,axis=1)[:,None]
-              k=dot(QQ,n)/G;aa=dq(trace)/sp;zz=dq(aa)/sp
-              return float(np.min(k*(1-aa*aa)-abs(zz)))
-          def cap_jacobian(disk,origin,c,degree,modes):
-              tags=labels(degree,modes);sel=[i for i,(m,p,j) in enumerate(tags) if j==-1 and 1<=m<=6]
-              interior=[i for i,k in enumerate(tags) if k[2]>=0];r,J,_=disk.res(disk.state(origin,c),True)
-              A=J.reshape(r.size,-1);S=A[:,interior];G=S.T@S;B=A[:,sel]
-              X=np.zeros((len(c),len(sel)));X[sel,:]=np.eye(len(sel))
-              X[interior,:]=-cho_solve(cho_factor(G+2.e-12*np.diag(np.maximum(np.diag(G),1e-12))),S.T@B)
-              return X,np.asarray(sel),np.array([tags[i][0]**2 for i in sel],float)
-          from bridge_base import Bridge, rows, dtheta
-          from scipy.sparse import eye, kron, diags, hstack, vstack, csr_matrix, bmat
-          from scipy.sparse.linalg import spsolve
-          from scipy.interpolate import CubicSpline
-          from types import SimpleNamespace
-
-          class WholeShoulder(Bridge):
-              def __init__(self,P,M,t,dstar,nr,nq,degree,modes):
-                  self.nr,self.nq,self.t=nr,nq,t
-                  self.x=np.linspace(0,OUTER,nr+1)
-                  self.q=2*np.pi*np.arange(nq)/nq
-                  self.dx=OUTER/nr
-                  self.mid=np.stack([rows(P,M,x,self.q,t) for x in .5*(self.x[:-1]+self.x[1:])],axis=1)
-                  self.nodes=np.stack([rows(P,M,x,self.q,t) for x in self.x],axis=1)
-                  self.angular=dtheta(nq)
-                  Id=eye(nq,format='csr');S=eye(nr,nr+1,format='csr');T=eye(nr,nr+1,k=1,format='csr')
-                  self.avg=kron((S+T)/2,Id,format='csr');self.dxop=kron((T-S)/self.dx,Id,format='csr')
-                  self.qop=kron(eye(nr,format='csr'),self.angular,format='csr')
-                  L=(nr+1)*nq;self.keep=np.arange(L)
-                  self.ins=np.r_[np.arange(nq,L-nq),L+np.arange(nq,L-nq)]
-                  self.start=np.r_[np.arange(nq),L+np.arange(nq)]
-                  self.end=np.r_[np.arange(L-nq,L),np.arange(2*L-nq,2*L)]
-                  self.launcher=Cauchy(dstar,384,65);self.launcher.t=np.array([[t]])
-                  self.P,self.M=P,M;self.degree,self.modes=degree,modes
-                  self.rim=joint_cap(P,M,t,self,None,degree,modes,np.zeros((2,nq)))
-                  ys=(1+np.polynomial.legendre.leggauss(32)[0])/2
-                  self.disk=Polar(ys,2*np.pi*np.arange(144)/144,degree,modes)
-                  self.origin=base(self.disk,t)
-              def values(self,controls):
-                  return controls.reshape(2,self.nr+1,self.nq)
-              def waist(self,a,scl,pose=False):
-                  raw,diag=spatial_waist(self.launcher,self.P,self.M,self.t,a,scl,pose)
-                  if not pose and diag['normal_branch']<.003:raise DomainExit('launch conormal reserve')
-                  return resample(raw,self.nq,axis=(0 if pose else 1))
-              def right(self,c,jac=False):
-                  edges,A=self.rim.edge(c,jac)
-                  return edges[1]-self.nodes[[2,1],-1],A
-              def extra_curvature(self,u,weight,jac):
-                  dn,dm=self.values(u)
-                  an=self.avg@dn.ravel();am=self.avg@dm.ravel()
-                  hb,mb,nb,miss=self.mid[:4].reshape(4,-1)
-                  b,a,v,_=self.mid[10:].reshape(4,-1);n=nb+an;m=mb+am
-                  h=hb+(miss+2*mb*am+am*am-hb*an)/n
-                  H=(h-2*a*m/v+(a/v)**2*n)/b**2;M=(m/v-a*n/v**2)/b;N=n/v**2
-                  mid=(H+N)/2;half=(H-N)/2;spread=np.hypot(half,M)
-                  high,low=mid+spread,mid-spread
-                  vals=np.r_[np.maximum(high-3.014,0),np.maximum(-3.014-low,0)]*weight
-                  J=None
-                  if jac:
-                      pk=np.divide(half,spread,out=np.zeros_like(half),where=spread>1e-15)
-                      pm=np.divide(M,spread,out=np.zeros_like(M),where=spread>1e-15)
-                      blocks=[]
-                      for highside in (1,-1):
-                          active=(high>3.014) if highside==1 else (low< -3.014)
-                          AH=(1+highside*pk)/2;AN=1-AH;AM=highside*pm
-                          dN=(AH*(-h/n+(a/v)**2)/b**2-AM*a/(b*v*v)+AN/v**2)*weight*active*highside
-                          dM=(AH*(2*m/n-2*a/v)/b**2+AM/(v*b))*weight*active*highside
-                          blocks.append(hstack((diags(dN)@self.avg,diags(dM)@self.avg)))
-                      J=vstack(blocks,format='csr')
-                  return vals,J,float(np.maximum(high,-low).max())
-              def evaluate_all(self,u,weight,jac):
-                  r,J=super().evaluate(u,jac)
-                  extra,JJ,pk=self.extra_curvature(u,weight,jac)
-                  return np.r_[r,extra],vstack((J,JJ),format='csr') if jac else None,pk
-
-          def run():
-              index=int(os.environ['SECTION']);dstar=float(np.load('previous-1/coupled-cap-shoulder.npz')['balanced'])
-              os.environ['BALANCED_D']=str(dstar);P,M=Actual(dstar,0),Actual(dstar,1)
-              row=next(r for r in json.loads(Path('flux-coefficients.json').read_text()) if r['index']==index)
-              t=float.fromhex(row['time']);degree=row['degree'];modes=row['modes']
-              c=np.array(list(map(float.fromhex,row['centre'])))
-              repaired=next(r for r in json.loads(Path('physical-waist-repair.json').read_text()) if r.get('nq')==768)
-              a=np.r_[list(map(float.fromhex,repaired['waist'])),np.zeros(8)];scl=np.array(list(map(float.fromhex,repaired['normalizers'])))
-              records=[];prev=None
-              for nr,nq,iters in ((20,64,24),(36,96,31),(48,128,22)):
-                  model=WholeShoulder(P,M,t,dstar,nr,nq,degree,modes)
-                  c,_=fit(model.disk,model.origin,c,degree,modes,4)
-                  l=model.waist(a,scl);right=model.right(c)[0];frac=model.x[:,None]/OUTER
-                  if prev is None:
-                      shape=l[:,None,:]*(1-frac)+right[:,None,:]*frac
-                      n0=model.nodes[2];shape[0]=n0*np.expm1((1-frac)*np.log1p(l[0]/n0[0])+frac*np.log1p(right[0]/n0[-1]))
-                  else:
-                      old,oldx=prev
-                      shape=resample(CubicSpline(oldx,old,axis=1)(model.x),nq,axis=2)
-                  shape[:,0]=l;shape[:,-1]=right
-                  lm=.003
-                  for it in range(iters):
-                      weight=.12 if it<iters//2 else .5
-                      u=shape.ravel();r,J,pk=model.evaluate_all(u,weight,True)
-                      X,sel,pen=cap_jacobian(model.disk,model.origin,c,degree,modes)
-                      A=model.right(c,True)[1]@X
-                      dw=[]
-                      for k in range(len(a)):
-                          off=np.zeros_like(a);off[k]=2e-5
-                          # The actual branch is tested asymmetrically when a centered trial crosses the reserve.
-                          origin_left=shape[:,0]
-                          for shrink in range(12):
-                              plus=minus=None
-                              try:plus=model.waist(a+off,scl)
-                              except DomainExit:pass
-                              try:minus=model.waist(a-off,scl)
-                              except DomainExit:pass
-                              eps=off[k]
-                              if plus is not None and minus is not None:col=(plus-minus)/(2*eps);break
-                              if plus is not None:col=(plus-origin_left)/eps;break
-                              if minus is not None:col=(origin_left-minus)/eps;break
-                              off*=.5
-                          else:col=np.zeros_like(origin_left)
-                          dw.append(col.ravel())
-                      wl=np.stack(dw,axis=1)
-                      S=hstack((J[:,model.ins],csr_matrix(J[:,model.start]@wl),csr_matrix(J[:,model.end]@A.reshape(2*nq,-1))),format='csr')
-                      count=len(model.ins);ww=1+.12*r*r/np.sqrt(np.mean(r**4)+1e-25)
-                      G=S.T@S.multiply(ww[:,None]);diag=np.maximum(G.diagonal(),1e-7)
-                      trust=np.r_[np.zeros(count),np.full(len(a),22.),80.*pen]
-                      step=spsolve((G+diags(lm*diag+trust)+1e-8*eye(G.shape[0])).tocsc(),-(S.T@(ww*r)))
-                      di=step[:count].reshape(2,nr-1,nq);da=step[count:count+len(a)];dc=step[count+len(a):]
-                      # Limit the local response extrapolation before backtracking with the actual geometry.
-                      scale=min(1.,.18/(1.e-14+max(abs(da))),.030/(1.e-14+max(abs(dc)*np.sqrt(pen))))
-                      gain=0
-                      for f0 in (1.,.5,.25,.125,.0625,.03125,.015625):
-                          f=f0*scale
-                          try:
-                              aw=a+f*da;newleft=model.waist(aw,scl)
-                              cc=c+X@(f*dc);cc,_=fit(model.disk,model.origin,cc,degree,modes,3)
-                              newright,_=model.right(cc)
-                              trial=shape.copy();trial[:,0]=newleft;trial[:,-1]=newright;trial[:,1:-1]+=f*di
-                              newr,_,newpk=model.evaluate_all(trial.ravel(),weight,False)
-                              capres,_,signs=model.disk.res(model.disk.state(model.origin,cc),False)
-                              if min(signs)<=1e-6 or abs(capres).max()>.015:continue
-                              if np.mean(newr**2)+.12*np.sqrt(np.mean(newr**4))<np.mean(r**2)+.12*np.sqrt(np.mean(r**4)):
-                                  a,c,shape=aw,cc,trial;gain=f0;break
-                          except (ValueError,AssertionError,DomainExit,FloatingPointError,np.linalg.LinAlgError):continue
-                      lm=max(1.e-8,.6*lm) if gain>=.25 and scale>.05 else min(1.,2.5*lm)
-                      if it%3==0:
-                          print('FULL_SHOULDER_ITERATION',index,nr,nq,it,float(np.max(abs(r[:2*nr*nq]))),pk,gain,scale,flush=True)
-                  prev=shape.copy(),model.x.copy()
-                  fine=WholeShoulder(P,M,t,dstar,2*nr,2*nq,degree,modes)
-                  ff=resample(CubicSpline(model.x,shape,axis=1)(fine.x),2*nq,axis=2)
-                  ff[:,0]=fine.waist(a,scl);ff[:,-1]=fine.right(c)[0]
-                  fine.frame=fine.waist(a,scl,True);rf,_,curv=fine.evaluate_all(ff.ravel(),1,False)
-                  dev,pose=fine.develop(ff.ravel())
-                  z,_,sign=fine.disk.res(fine.disk.state(fine.origin,c),False)
-                  report=dict(index=index,nr=nr,nq=nq,codazzi=float(np.max(abs(rf[:2*2*nr*2*nq]))),
-                              assumed_metric_curvature=curv,physical_gram=dev,cap_residual=float(np.max(abs(z))),
-                              cap_signs=list(map(float,sign)),waist_controls=list(map(float.hex,a)))
-                  records.append(report);print('FULL_SHOULDER_INDEPENDENT',json.dumps(report),flush=True)
-                  Path('full-shoulder.json').write_text(json.dumps(records))
-                  np.savez_compressed('full-shoulder-'+str(nr)+'.npz',increments=shape,radii=model.x,a=a,c=c,terminal_pose=pose)
-          if __name__=='__main__':run()
-          MOVIE
-          python -m py_compile *.py
+          POLAR
+          python -m py_compile physical_polar.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-      - name: Restore the original high elliptic-cap starting height
-        run: |
-          python - <<'PY'
-          import os,hashlib,zipfile,pathlib,subprocess,json
-          items=[[16550786233,18054,"7f8e1d2bebecca89d0063c9da94b5c9327449c84e3dab1b9d7809a0454b89ca3","previous-1","coupled-cap-shoulder"],[16568459585,48988,"3ab3d48eaf91fc3c09931956c96b4b9fcddb088085a1280380bcb683faddac1c","changed-1","changed-cap-8-0"],[16566560870,3163808,"9df0adeea09e6c5651372fb23a5453241c83ae5d282a6e0b6c48a01ee18a7cde","spectral-1","physical-768-1.6875"]]
-          for item,size,sha,d,pre in items:
-              url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
-              z=pathlib.Path(str(item)+".zip")
-              import re,time,random,xml.etree.ElementTree as ET
-              for attempt in range(4):
-                  headers=pathlib.Path('artifact-headers-'+str(item)+'.txt')
-                  args=['curl','--silent','--show-error','--location','--retry','2','--max-time','240',
-                        '--dump-header',str(headers),'--header','Authorization: Bearer '+os.environ['GH_TOKEN'],
-                        '--header','Cache-Control: no-cache','--output',str(z),'--write-out','%{http_code}',url]
-                  ans=subprocess.run(args,stdout=subprocess.PIPE,text=True)
-                  head=headers.read_text(errors='replace') if headers.exists() else ''
-                  status=ans.stdout.strip()
-                  if ans.returncode==0 and status=='200':break
-                  error=z.read_text(errors='replace')[:5000] if z.exists() and z.stat().st_size<100000 else ''
-                  try:message=json.loads(error).get('message','')
-                  except (TypeError,ValueError,AttributeError):message=''
-                  try:xmlcode=ET.fromstring(error).findtext('Code','')
-                  except ET.ParseError:xmlcode=''
-                  def numbers(field):
-                      return [int(x) for x in re.findall('(?im)^'+field+r':\s*([0-9]+)\s*$',head)]
-                  remaining=numbers('x-ratelimit-remaining');reset=numbers('x-ratelimit-reset');retry=numbers('retry-after')
-                  quota=('rate limit' in message.lower() or (remaining and remaining[-1]==0))
-                  stale=(xmlcode in ('AuthenticationFailed','ExpiredAuthenticationToken','RequestTimeTooSkewed') and
-                         any(s in error.lower() for s in ('expired','not valid in the specified time frame','time range','skew')))
-                  print('archive status',item,status,'remaining',remaining[-1:],'reset',reset[-1:],'retry',retry[-1:],
-                        'quota',bool(quota),'stale redirect',bool(stale),'response type',xmlcode[:60],flush=True)
-                  if attempt==3:raise RuntimeError(('archive failed',item,status))
-                  if quota or retry:
-                      wait=retry[-1] if retry else (max(0,reset[-1]-time.time()) if reset else 150.)
-                      if wait>3800:raise RuntimeError(('quota window too long for this retrieval',item,wait))
-                      time.sleep(max(2.,wait)+random.uniform(3.,10.))
-                  elif stale or (status in ('429','500','502','503','504','000') or ans.returncode):
-                      time.sleep(15*2**attempt+random.uniform(1.,5.))
-                  else:
-                      reason='integration permission' if 'accessible' in message.lower() else 'unspecified service rejection'
-                      raise RuntimeError(('archive HTTP refusal',item,status,reason))
-              assert z.stat().st_size==size and hashlib.sha256(z.read_bytes()).hexdigest()==sha
-              out=pathlib.Path(d);out.mkdir()
-              with zipfile.ZipFile(z) as f:
-                  assert pre+".npz" in f.namelist() and all("/" not in p for p in f.namelist())
-                  for p in f.namelist():(out/p).write_bytes(f.read(p))
-          PY
-      - name: Restore the physical central Dirichlet comparisons
-        run: |
-          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16577930847/zip > physical-brackets.zip
-          echo '08d069af1b7b60e080d10849f6e8f485e3c7a71b5b5cc70f19b8971bd4ad7dbc  physical-brackets.zip' | sha256sum -c -
-          unzip -p physical-brackets.zip flux-coefficients.json > flux-coefficients.json
-      - name: Restore the fixed original two-boundary and waist-only witnesses
-        run: |
-          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16578589303/zip > both.zip
-          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16581375347/zip > one.zip
-          echo '6f085b434e59a2717ae0b96e3d9208b1a3ad11ccce60444ca836ab2e3f7944e7  both.zip' | sha256sum -c -
-          echo '76dee3f0d7d131b97c4b9cc3629974fbc85351b3cfb47e509b17fdf0f7d5d957  one.zip' | sha256sum -c -
-          unzip -p both.zip signed-descent-fields.json > signed-descent-fields.json
-          unzip -p one.zip one-rim-fields.json > one-rim-fields.json
-      - name: Restore the actual corrected waist controls
-        run: |
-          if [ "$SECTION" = 30 ]; then id=16584839414; digest=17b6045b4f88af25dad65c9a2ba9bfe65e54581e269680484f031829f6fb443d; else id=16585336481; digest=e4e2a6e3b985d60bad0548059df7ff4d6524bac4ff78ddee7b585ad3577f1ae0; fi
-          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip > controlled.zip
-          echo "$digest  controlled.zip" | sha256sum -c -
-          unzip -p controlled.zip physical-waist-repair.json > physical-waist-repair.json
-      - name: Optimize the signed pointwise capacity and test an independent grid
-        run: |
-          python - <<'PY'
-          import subprocess
-          p=subprocess.Popen(["python","threshold.py"])
-          while True:
-              try: rc=p.wait(timeout=3000);break
-              except subprocess.TimeoutExpired: subprocess.run(["python","read_rules.py"],check=True)
-          raise SystemExit(rc)
-          PY
+          python -u physical_polar.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: full-shoulder-resolved-waist-${{ matrix.part }}
+          name: fixed-polar-physical-${{ matrix.section }}
           path: |
-            full-shoulder.json
-            full-shoulder-*.npz
+            ${{ runner.temp }}/data/fixed-polar-*.json
+            ${{ runner.temp }}/data/cap-data-*.npz
           retention-days: 30
-
