@@ -150,3 +150,29 @@ A different repair applies to a whole simple rank-loss curve. Suppose the rank i
  T\cdot V_u=R_{su}-X_u\cdot V_s,\qquad X_u\cdot V_u=R_{uu}/2.
 \]
 The two vectors \(T,X_u\) are independent. The trace and this transverse derivative extend by a first-order normal polynomial and a cutoff. The remaining residual therefore vanishes on the curve. Where \(d_j=u\,h_j\) with \(h_j\) nonzero, take \(z_j=(\int_0^1\partial_u r(s,\lambda u)\,d\lambda)/h_j\) and the other free entry zero. Finite collar patches and ordinary full-rank patches finish the solve. The displayed elementary extension gives the safe estimates \(C^k\) physical displacement from \(C^{k+2}\) loads and \(C^k\) static tensor from \(C^{k+3}\) loads: for the initial curve repair its transverse coefficient depends on one tangential derivative of the trace, and the second scalar division differentiates the residual once. Support can be confined to a chosen collar of the entire closed component and to ordinary patches meeting the data. The length correction can propagate along that component. These bounds do not address higher-order tangency to the rank stratum or a whole continuum of temporal loads against one fixed comparison.
+
+
+## A shared covector cancels the leading tangential quadratic difference
+
+Write \(b_{ij}=-N\cdot X_{ij}\), and let the columns of \(dX\) be the material derivatives. Take the same material one-form \(\alpha\) on each of several surfaces \(X_i\), with its own real normal displacement \(f_i\). Put
+\[
+ V_i=dX_i g_i^{-1}\alpha+f_iN_i,\qquad
+ (A_i)_{jk}=\nabla^i_k\alpha_j+f_i(b_i)_{jk},\qquad
+ (c_i)_k=\partial_k f_i-b_i(g_i^{-1}\alpha,\partial_k).
+\]
+Differentiating gives \(d(X_i+V_i)=dX_i(I+g_i^{-1}A_i)+N_i c_i^\top\). Its exact Gram is
+\[
+   G_i'=(g_i+A_i)^\top g_i^{-1}(g_i+A_i)+c_i c_i^\top .
+\]
+The skew part of \(A_i\) is independent of \(i\), since the difference of the two Levi-Civita connections is symmetric in its lower indices. If the linearized updates give one common tensor, then \(2(A_i-A_j)=g_j-g_i\). With the common matrix \(K=(g_i+2A_i)/2\), subtraction gives
+\[
+ G_i'-G_j'=(g_i-g_j)/4+
+ K^\top(g_i^{-1}-g_j^{-1})K+c_i c_i^\top-c_j c_j^\top.
+\]
+On a uniformly elliptic compact set of relative metrics, if \(\|g_i-g_j\|\le e\) and \(\max(\|A_i\|,\|A_j\|)\le a\), the tangential quadratic difference is bounded by \(C e(a+a^2)\). Indeed replace each factor of \(A_i^\top g_i^{-1}A_i\) successively by the matching factor for \(j\), using the exact difference \(A_i-A_j\). This keeps the actual normal covectors and their quadratic difference visible.
+
+For two positive metrics the choice \(2K=g_i\# g_j\) cancels the first two terms exactly, by the defining congruence identities for the positive geometric mean. More generally, suppose all \(\det g_i=\det M\) in the given coordinates for a positive common candidate \(M\). If the real displacements can achieve \(2K=M\), the actual new Gram becomes
+\[
+          G_i'=\frac{2+\operatorname{tr}(M^{-1}g_i)}4\,M+c_i c_i^\top.
+\]
+The identity follows by applying Cayley–Hamilton in dimension two to \(M^{-1/2}g_iM^{-1/2}\). Its excess scalar is \((\lambda-1)^2/(4\lambda)\), where \(\lambda\) is either eigenvalue of this determinant-one matrix. Realizing this choice with a shared covector requires \(d\alpha=0\) and \(\nabla^i\alpha+f_i b_i=(M-g_i)/2\) in every pose. Even after this system is solved, the indicated normal squares must be controlled. These identities quantify the possible gain in a single physical step on a closed surface.
