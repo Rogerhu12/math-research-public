@@ -23,6 +23,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_gauss_curvature_through_a_registered_waist_collar_of_the_full_118_chord_motion.py
             /topics/visible-flex-new-mechanism/scripts/r940_integrate_the_area_and_total_mean_curvature_of_the_actual_calibrated_sphere_with_directed_gauss_remainders.py
             /topics/visible-flex-new-mechanism/scripts/r940_integrate_the_true_vertical_mirror_sections_of_the_eighteenth_degree_and_joint_time_spheres.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_actual_normal_and_two_tangential_fields_on_the_calibrated_quartic_time_sphere.py
       - name: Install numerical and ball arithmetic
         run: python -m pip install --quiet numpy scipy python-flint
       - name: Recover the fixed position evaluators and the complete original position data
