@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：45fe390e12ba091d91cdf1fc0be132ed717d6800。
+最近读过 README 的提交：9b4a7da49bd4faeb00f60fd200b8f731d4ee757a。
 
 ## 近期已证明
+
+- [**R2119-unimodular-initial-fourier-coefficients-for-the-actual-small-inertia-cubic-period**](results/R2119-unimodular-initial-fourier-coefficients-for-the-actual-small-inertia-cubic-period.md) 已证明。小惯性三次商的实际 Artin 导子 M<p 时，所有对应秩零系统张成的空间中，前 R=floor(sqrt((p−1)/M)) 个 Fourier 系数可同时任意指定为整数，所得形式及 Fricke 变换在 p 外整。使用每个导子 fn 的主类作为第 n 个坐标，允许 n 含 2、3、导子素数及重复素因子。
 
 - [**R2119-large-prime-divisors-of-the-moving-sign-field-from-iterated-character-differences**](results/R2119-large-prime-divisors-of-the-moving-sign-field-from-iterated-character-differences.md) 已证明。在 log 总根基≤(log X)²/(log log X)³ 内，允许实际域判别式到 X^{cδ log log X}。除 O_{ε,δ}(X^ε) 个素数外，原判别式要么有一个大于 X^{4√e−δ} 的素因子，要么至少有两个大于 X^{2√e−δ} 的素因子。结合总量界，判别式还要超过 X^{8√e−δ}。用随 X 增长的差分次数控制坏移位。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-simultaneous-residual-sturm-at-all-cusps-of-common-local-type**](results/R2119-simultaneous-residual-sturm-at-all-cusps-of-common-local-type.md) 已证明。对同一组指定素数局部表示相同的权二新形式和其余各处升层的线性组合，给出剩余 Sturm 界。每个公用二次导子素数 q 贡献 q+1 个尖点，恰好把 q(q+1) 缩至 q。系数素数可以整除其余水平，包含全部降层特征和非平凡整系数组合。
 
-- [**R2119-three-distinct-poles-force-the-cyclotomic-tower-in-every-minimal-analytic-base**](results/R2119-three-distinct-poles-force-the-cyclotomic-tower-in-every-minimal-analytic-base.md) 已证明。若有至少三个不同真极点，任何使相对射影塔有无限未分歧且 p 全分裂商的最小三维可解解析底均含圆分 Z_p 塔。其 Lie 导出线按圆分特征乘有限特征作用，阿贝尔化另一方向来自在 p 惰性且复共轭为负的循环域。无圆分时只能有至多两个真极点，由 p 进六指数定理限制。
-
 ## 当前缺口和工作文件
 
-稀疏的例外表示和带有超大素因子的实际域仍然可能存在。每一枚这些大素因子都整除 j−1728 的奇正接触部分。
+需要把该整格同时施于一枚实际真极点的同一完整标记，并验证所有低次项在全部共轭素理想上可合并。
 
-进一步检验这些素因子与阶四局部型及原高度的强制关系，并研究能否用不同方向逼出真正的一致界。
+借助三色线和同一圆分理想，给所有真极点的总深度一个随 M 变化的上界。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
