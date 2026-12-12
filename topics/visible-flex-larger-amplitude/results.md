@@ -109,3 +109,5 @@
 - [R2168](results/R2168-two-scalar-fields-parametrize-nearby-embedded-movies-with-the-prescribed-angular-gram-entry.md) 精确固定角向度量后，两个标量场给出局部所有邻近对称嵌入，余下两项的导数含显式周长投影。
 
 - [R2298](results/R2298-three-continuous-time-refinements-on-the-same-frozen-tile-initial-map.md) R2246 第 3 组冻结后的 11、16、21 个正时结点及三层空间加密，18 钟峰 .357454、.383351、.346222 ppb，均在 .703125。终点降到 .098265 ppb。
+
+- [R2377](results/R2377-a-common-exact-isometric-collar-on-the-entire-physical-waist-for-the-full-fixed-motion.md) R2151 固定初面、完整时段及整周腰线存在同一正宽双侧精确等距领，主曲率绝对值小于 3.0229，中心圈偏差小于 1.924e−8。
