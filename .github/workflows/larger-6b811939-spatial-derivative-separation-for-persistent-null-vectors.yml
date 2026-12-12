@@ -1,0 +1,454 @@
+name: Jointly exclude time-persistent null vectors with certified spatial first derivatives
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-spatial-derivative-separation-for-persistent-null-vectors.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3]
+      max-parallel: 4
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          contacts=0e73548f5b84ad27852cb30aba9c541c0dce5ec3
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$contacts"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$contacts:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2261.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          source=Path('r2261.yml').read_text()
+          for n,t in [('contactbase.py','LOCKED_CONTACT'),('price.py','EXACT_SPLINE_PRICE')]:
+              z=source.split("cat > "+n+" <<'"+t+"'\n",1)[1].split("\n          "+t,1)[0]
+              Path(n).write_text(textwrap.dedent(z)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16571119148
+          run-id: 48881650974
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/witness
+      - uses: actions/download-artifact@v4
+        with:
+          name: r2567-material-nonparabolic-clock
+          run-id: 48951875617
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2607-deep-common-null-cells-*
+          run-id: 48957520823
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/kernel-previous
+      - name: Scan both quadratic forms and certify the strongest shoulder obstructions
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > exact_cone.py <<'EXACTCONE'
+          """All angular generators at one clock, followed by a 320-bit price for fixed material contacts."""
+          import hashlib,inspect,json,sys
+          from pathlib import Path
+          import numpy as np
+          from flint import arb,ctx
+          import contactbase as E
+          import price as P
+          import fixed_local as S
+          import curved as C
+          from timecurv import repaired
+          
+          def dot(x,y):return np.sum(x*y,axis=-1)
+          def screen(ts):
+              L,curve=C.previous()
+              S.L0=repaired(S.L0,S.d,S.k);S.Lo=repaired(S.Lo,S.Do,S.Ko);L=repaired(L,59,32)
+              x=S.X*(1-np.cos(np.linspace(.001,np.pi-.001,149)))/2
+              q=np.linspace(.0002,np.pi/2-.0002,131)
+              op=S.operators((x,np.array([.64]),q),L,59,32)
+              orient=lambda a:np.stack((a[...,1,1],-a[...,0,1],-a[...,0,1],a[...,0,0]),axis=-1).reshape(a.shape)
+              def calc(t):
+                  j=(op.baseline(t)+op.real(curve(t)))[:-1]
+                  dr=j[:,:,1:3];g=dr@dr.swapaxes(-1,-2);n=np.cross(dr[:,:,0],dr[:,:,1]);n/=np.linalg.norm(n,axis=-1)[...,None]
+                  a,b,c=[dot(n,j[:,:,k]) for k in (3,4,5)]
+                  return g,np.stack((a,b,b,c),axis=-1).reshape(g.shape)
+              g0,b0=calc(0.)
+              W=np.linalg.inv(np.linalg.cholesky(g0))
+              def white(a):return W@a@W.swapaxes(-1,-2)
+              out=[]
+              for it,t in enumerate(ts[1:],1):
+                  gt,bt=calc(t);R=white(gt-g0)*1.e9
+                  forms=[white(b0-bt),white(b0+bt)]
+                  hi=[];lo=[];sign=[]
+                  for Q in forms:
+                      e=np.linalg.eigvalsh(Q);lo.append(e[...,0]);hi.append(e[...,1])
+                      sign.append((e[...,0]>1.e-8).astype(int)-(e[...,1]<-1.e-8).astype(int))
+                  both=sign[0]*sign[1];val=np.zeros(R.shape[:2]);kind=np.full(val.shape,-1)
+                  for j in (0,1):
+                      Y=sign[j][...,None,None]*orient(forms[1-j])
+                      cost=dot(dot(Y,R),np.ones(2))/np.maximum(1.e-14,np.abs(np.linalg.eigvalsh(Y)).sum(axis=-1))
+                      take=cost>val;val[take]=cost[take];kind[take]=j
+                  sr=both[...,None,None]*R;ev,V=np.linalg.eigh(sr);take=(both!=0)&(ev[...,1]>val);val[take]=ev[...,1][take];kind[take]=2
+                  cases=[]
+                  for idx in np.argsort(val.ravel())[::-1]:
+                      i,j=np.unravel_index(idx,val.shape)
+                      if val[i,j]<.00001:break
+                      if any(max(abs(i-a[0]),abs(j-a[1]))<6 for a in cases):continue
+                      cases.append([int(i),int(j),int(kind[i,j]),float(val[i,j]),float(x[i]),float(q[j]),V[i,j,:,1].tolist()])
+                      if len(cases)==3:break
+                  out.append(cases)
+                  print('ONE_CLOCK_SCREEN',t,float(val.max()),int((val>.01).sum()),int((val>.1).sum()),flush=True)
+              return out
+          def old():
+              s=inspect.getsource(E.jet_old)
+              a='total=arb(0)';b='total+=ex(u)*d*ang+ex(v)*p*der';assert s.count(a)==s.count(b)==1
+              s=s.replace(a,'total=[arb(0)]*5')
+              ind=next(l for l in s.splitlines() if b in l).split(b)[0]
+              n=['dd=sum(j*(j-1)*c*s**(j-2) for j,c in enumerate(co) if j>=2)/(h*h)',
+                 'for n,vv in enumerate((d*ang,p*der,dd*ang,d*der,-m*m*p*ang)):total[n]+=vv']
+              s=s.replace(b,('\n'+ind).join(n))
+              env=E.__dict__.copy();exec(s,env)
+              return env['jet_old']
+          def series(raw,x,q):
+              X=E.ex(S.X);r=2*E.ex(x)/X-1;T=[arb(1),r];D=[arb(0),arb(1)];DD=[arb(0),arb(0)]
+              for k in range(2,75):
+                  DD.append(4*D[-1]+2*r*DD[-1]-DD[-2]);D.append(2*T[-1]+2*r*D[-1]-D[-2]);T.append(2*r*T[-1]-T[-2])
+              out=[]
+              for h,fields in enumerate(raw):
+                  sums=[arb(0)]*5
+                  for m,c in fields.items():
+                      arg=E.ex(q)*m
+                      sn,cs=arg.sin(),arg.cos()
+                      a,b=(sn,m*cs) if h==1 else (cs,-m*sn)
+                      p=E.dot(c,T);d=2/X*E.dot(c,D);dd=4/(X*X)*E.dot(c,DD)
+                      for i,z in enumerate((d*a,p*b,dd*a,d*b,-m*m*p*a)):sums[i]+=z
+                  out.append(sums)
+              return out
+          def sumjets(jet,coeff,x,q,t):
+              a=jet(t,x,q,0.,0.)
+              for row in coeff[:3]:
+                  b=series(row,x,q);a=[[x+y for x,y in zip(i,j)] for i,j in zip(a,b)]
+              u,v,uu,uv,vv=map(list,zip(*a))
+              N=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]];l=E.dot(N,N).sqrt();N=[z/l for z in N]
+              return [E.dot(u,u),E.dot(u,v),E.dot(v,v)],[E.dot(N,z) for z in (uu,uv,vv)]
+          def eig(a):
+              p,b,r=a;d=((p-r)**2+4*b*b).sqrt();return [(p+r-d)/2,(p+r+d)/2]
+          def exact_case(t,case,jet,b0,bt):
+              i,j,kind,sample,x,q,wv=case
+              gg,b=sumjets(jet,b0,x,q,0.);g,bb=sumjets(jet,bt,x,q,t)
+              a=1/gg[0].sqrt();c=1/(gg[2]-gg[1]**2/gg[0]).sqrt();u=-gg[1]/gg[0]*c
+              def white(a0):
+                  h,m,l=a0
+                  return [a*a*h,a*(u*h+c*m),u*u*h+2*u*c*m+c*c*l]
+              R=white([i-j for i,j in zip(g,gg)])
+              forms=[white([i+s*j for i,j in zip(b,bb)]) for s in (-1,1)]
+              def sign(z):
+                  e=eig(z)
+                  return 1 if e[0]>0 else (-1 if e[1]<0 else 0)
+              if kind in (0,1):
+                  s=sign(forms[kind]);assert s
+                  d,f,e=forms[1-kind];Y=[s*e,-s*f,s*d];den=sum(abs(v) for v in eig(Y))
+                  val=(Y[0]*R[0]+2*Y[1]*R[1]+Y[2]*R[2])/den
+              else:
+                  s=sign(forms[0])*sign(forms[1]);assert s
+                  u,v=map(E.ex,wv);val=s*(u*u*R[0]+2*u*v*R[1]+v*v*R[2])/(u*u+v*v)
+              bound=val*10**9
+              return dict(t=t,x=x,q=q,kind=kind,lower=float(np.nextafter(float(bound.lower()),-np.inf)),upper=float(np.nextafter(float(bound.upper()),np.inf)),
+                          sample=sample,eig=[[str(e) for e in eig(y)] for y in forms])
+          def main(part):
+              sets=[[0.,.015225383132953851,5/256,6/256,.03125,.0625,.09375],
+                    [0.,.125,.1875,.25,.2730435313490123,.375,.4375],
+                    [0.,.5,.51953125,.625,.75,.7566990905482439,.875,1.]]
+              ts=sets[part];ctx.prec=320
+              # Assemble exact dyadic maps before the floating point routine repairs
+              # its own copy of the maps for candidate selection.
+              cfg,bases,zs=P.model();frozen=E.exact_coefficients(ts,cfg,bases,zs)
+              rows=screen(ts);jet=old();out=[]
+              for i,cases in enumerate(rows,1):
+                  for p in cases:
+                      d=exact_case(ts[i],p,jet,frozen[0],frozen[i]);out.append(d)
+                      assert abs(d['lower']-p[3])<.002
+                      print('ONE_CLOCK_EXACT',part,ts[i],p[4],p[5],d['lower'],d['upper'],p[2],flush=True)
+              path=Path('one-clock-%d.json'%part);path.write_text(json.dumps(dict(times=ts,claims=out),separators=(',',':'))+'\n')
+              print('ONE_CLOCK_DONE',part,hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          EXACTCONE
+          cat > actual_price.py <<'GLOBALPRICE'
+          import inspect,json,hashlib,sys,math
+          from pathlib import Path
+          from functools import lru_cache
+          import numpy as np
+          from flint import arb,arb_mat,ctx
+          import exact_cone as X
+          E=X.E;P=X.P;S=X.S;C=X.C
+          def exact_models(ts,cfg,bases,zs):
+              def both(L,D,K,m):
+                  sh=E.repaired(L,D,K,m);full=E.amat(L)
+                  for i in range(sh.nrows()):
+                      for j in range(sh.ncols()):full[i,j]=sh[i,j]
+                  return full
+              env=E.__dict__.copy();env['repaired']=both
+              exec(inspect.getsource(E.exact_coefficients),env)
+              return env['exact_coefficients'](ts,cfg,bases,zs)
+          
+          
+          from flint import arb_poly
+          from fractions import Fraction
+          ex=E.ex
+          clocks=[0.,1/16,1/8,3/16,1/4,3/8,1/2,5/8,3/4,13/16,7/8,15/16,1.]
+          def poly(x):return arb_poly(x)
+          def compose(a,b):
+              z=poly([])
+              for j in range(a.degree(),-1,-1):z=z*b+a[j]
+              return z
+          def scalar_weights(t):
+              bounds=(0.,.25,.75,1.);sl=0 if t<=.25 else (1 if t<=.75 else 2);x=ex(t-bounds[sl])/ex(bounds[sl+1]-bounds[sl])
+              a=[ex(v)*math.comb(25,j)*x**j*(1-x)**(25-j) for j,v in enumerate(S.wt[sl])];d=sum(a)
+              return sl,[k/d for k in a]
+          def radial_basis(side,D,m,K):
+              u=poly([0,1]);one=poly([1])
+              if side==0:
+                  v=u*(2/ex(S.X))-1;z=[one,v]
+                  for i in range(2,D+1):z.append(2*v*z[-1]-z[-2])
+                  return z
+              y=u*(1/ex(S.geom.R));v=2*y*y-1;z=[one,((m+2)*v-m)*(arb(1)/2)]
+              for n in range(2,K):
+                  a=2*n+m;d=2*n*(n+m)*(a-2)
+                  z.append(((a-1)*(a*(a-2)*v-m*m)*z[-1]-2*(n-1)*(n+m-1)*a*z[-2])*(arb(1)/d))
+              return [y**m*s for s in z[:K]]
+          def global_modes(side,cfg,words):
+              degree=59 if side==0 else max(M+2*(K-1) for D,M,K in cfg)
+              modes={(ax,m):[poly([]) for _ in clocks] for ax in range(3) for m in range(int(ax!=2),58,2)}
+              cache={}
+              for g,(D,M,K) in enumerate(cfg):
+                  for ax in range(3):
+                      for m in range(int(ax!=2),M+1,2):
+                          tag=(D,m if side else 0,K)
+                          if tag not in cache:
+                              z=radial_basis(side,D,m,K)
+                              cache[tag]=arb_mat([[o[k] for k in range(degree+1)] for o in z])
+                          ks=range(D+1) if side==0 else range(D+1,D+1+K)
+                          W=arb_mat([[ws[g][ax][m][k] for k in ks] for ws in words])
+                          for i,row in enumerate((W*cache[tag]).tolist()):modes[ax,m][i]+=poly(row)
+              return modes
+          def down(x):return np.nextafter(x,-np.inf)
+          def up(x):return np.nextafter(x,np.inf)
+          def ball_float(c):
+              if c==0:return 0.,0.
+              a=down(float(c.lower()));b=up(float(c.upper()));v=(a+b)*.5
+              return v,up(max(v-a,b-v))
+          def div_power(o,k):
+              assert all(o[i].contains(0) for i in range(k))
+              return poly([o[i] for i in range(k,o.degree()+1)])
+          def table(side,j,kn,modes):
+              mid=ex(kn[j]);h=ex(kn[j+1])-mid;aff=poly([mid,h]);local=poly([0,1]);ibase=(S.U0,S.V0)[side]
+              weights=[scalar_weights(t) for t in clocks]
+              def vals(ti,ax,m,i):
+                  sl,w=weights[ti]
+                  if side==0 and i==len(kn)-1:
+                      c,d=map(ex,S.seam);u,v,z=[E.dot(w,[ex(k) for k in S.V0[sl,:,-1,n,m,ax]]) for n in range(3)]
+                      return u,c*v,c*c*z+d*v
+                  return [E.dot(w,[ex(k) for k in ibase[sl,:,i,n,m,ax]]) for n in range(3)]
+              d=max(6,1+max(v.degree() for rows in modes.values() for v in rows))
+              co=np.zeros((d,len(clocks),5,3,58));er=np.zeros_like(co)
+              for (ax,m),coarse in modes.items():
+                  for ti,C in enumerate(coarse):
+                      z=compose(C,aff)
+                      if m<=25:
+                          a,ad,aa=vals(ti,ax,m,j);b,bd,bb=vals(ti,ax,m,j+1)
+                          y=h*ad;e=h*h*aa/2;o=b-a-y-e;v=h*bd-y-2*e;k=h*h*bb/2-e
+                          z+=poly([a,y,e,10*o-4*v+k,-15*o+7*v-2*k,6*o-3*v+k])
+                      dz=z.derivative();P=dz*(1/h);PP=P.derivative()*(1/h)
+                      if side==1 and j==0:
+                          Q=div_power(z,1)*(arb(m)/h) if m else poly([])
+                          PQ=div_power(local*dz-z,2)*(arb(m)/(h*h)) if m else poly([])
+                          QQ=div_power(local*dz-z*(m*m),2)*(1/(h*h))
+                      else:Q=z*m;PQ=P*m;QQ=z*(-m*m)
+                      for s,o in enumerate((P,Q,PP,PQ,QQ)):
+                          for k in range(o.degree()+1):co[k,ti,s,ax,m],er[k,ti,s,ax,m]=ball_float(o[k])
+              guard=3e-13;absum=(np.abs(co)+er).sum(axis=0)*(1+guard)
+              cr=er.sum(axis=0)*(1+guard);slope=np.einsum('k,k...->...',np.arange(d,dtype=float),np.abs(co)+er)*(1+guard)
+              return co,er,absum,slope
+          def minus(a,b):return down(a[0]-b[1]),up(a[1]-b[0])
+          def times(a,b):
+              terms=np.array([u*v for u in a for v in b])
+              return down(terms.min(axis=0)),up(terms.max(axis=0))
+          def add(a,b):return down(a[0]+b[0]),up(a[1]+b[1])
+          def component(a,i):return a[0][...,i],a[1][...,i]
+          def dot2(a,b):
+              c=times(a,b);return add(add(component(c,0),component(c,1)),component(c,2))
+          def cross(a,b):
+              w=[minus(times(component(a,(i+1)%3),component(b,(i+2)%3)),times(component(a,(i+2)%3),component(b,(i+1)%3))) for i in range(3)]
+              return np.stack([v[0] for v in w],axis=-1),np.stack([v[1] for v in w],axis=-1)
+          def interval_dot(w,v):
+              lo,hi=v
+              a=np.where(w>=0.,w*lo,w*hi);b=np.where(w>=0.,w*hi,w*lo)
+              e=(np.maximum(abs(a),abs(b)).sum()*1.e-13+1.e-295)*(1+1.e-13)
+              return down(a.sum()-e),up(b.sum()+e)
+          def magnitude(a):return np.maximum(abs(a[0]),abs(a[1]))
+          def central(a):return .5*(a[0]+a[1])
+          def stacked(v):return tuple(np.stack(x) for x in zip(*v))
+          def rowmat(aa,bb,cc):
+              A=np.stack((aa,bb,bb,cc),axis=-1).reshape(-1,2)
+              return A
+          def row_minors(y,d=None):
+              i,j=np.tril_indices(10,-1)
+              def entry(A,row,col):return (A[0][row,col],A[1][row,col])
+              def wedge(A,B):return minus(times(entry(A,i,0),entry(B,j,1)),times(entry(A,i,1),entry(B,j,0)))
+              return wedge(y,y) if d is None else add(wedge(y,d),wedge(d,y))
+          def forms(z,zp=None):
+              X,Q,U,V,W=z;N=cross(X,Q)
+              if zp is None:return [dot2(N,j) for j in (U,V,W)]
+              Xp,Qp,*rest=zp;Np=add(cross(Xp,Q),cross(X,Qp))
+              return [add(dot2(N,jp),dot2(Np,j)) for j,jp in zip((U,V,W),rest)]
+          @lru_cache(2048)
+          def angular(k,d,point):
+              a=arb(k)/(12*2**d);b=arb(k+1)/(12*2**d);c=(a+b)/2
+              t=2*(c if point else arb(c,(b-a)/2)).atan()
+              mode=np.arange(58,dtype=float)
+              g=np.empty((2,5,3,58));e=np.empty_like(g)
+              for m in range(58):
+                  C=(m*t).cos();Sine=(m*t).sin()
+                  for h in range(5):
+                      for ax in range(3):
+                          if h in (1,3):pair=(C,-Sine) if ax==1 else (-Sine,-C)
+                          else:pair=(Sine,C) if ax==1 else (C,-Sine)
+                          for i,w in enumerate(pair):g[i,h,ax,m],e[i,h,ax,m]=ball_float(w*(m if i else 1))
+              return g,e
+          def spatial(cell):
+              co,er,_,_=cell
+              def prepare(c,e):
+                  total=np.sum(np.abs(c)+e,axis=0)*(1+4.e-13)
+                  eps=e.sum(axis=0)*(1+4.e-13)
+                  slope=np.einsum('k,k...->...',np.arange(len(c),dtype=float),np.abs(c)+e)*(1+4.e-13)
+                  return c,eps,total,slope
+              ks=np.arange(1,len(co),dtype=float).reshape((-1,1,1,1,1))
+              deriv=co[1:]*ks
+              derr=up(ks*er[1:]+2.e-15*abs(deriv)+1.e-297)
+              cs=[prepare(co,er),prepare(deriv,derr)]
+              @lru_cache(256)
+              def radial(k,d,point):
+                  w=2.**(-d-1);c=(2*k+1)*w
+                  out=[]
+                  for a,eps,total,slope in cs:
+                      z=a[-1].copy()
+                      for v in a[-2::-1]:z=z*c+v
+                      rad=up((eps+(0 if point else w)*slope+4.e-13*total+1.e-295)*(1+1.e-13))
+                      out.append((z,rad))
+                  return out
+              def jet(rr,dr,qq,dq,point,slab):
+                  r=radial(rr,dr,point);gg,ge=angular(qq,dq,point)
+                  ans=[]
+                  want=[(0,0)] if point else [(0,0),(1,0),(0,1)]
+                  for i,j in want:
+                      f,fr=(z[4*slab:4*slab+5] for z in r[i]);g,gr=gg[j],ge[j]
+                      w=(f*g).sum(axis=-1)
+                      e=up(((np.abs(f)*gr+fr*(np.abs(g)+gr)).sum(axis=-1)+4.e-13*((np.abs(f)+fr)*(np.abs(g)+gr)).sum(axis=-1)+1.e-290)*(1+4.e-13))
+                      lo=down(w-e);hi=up(w+e)
+                      ans.append([(lo[:,v],hi[:,v]) for v in range(5)])
+                  return ans
+              def rows(fs):
+                  return tuple(rowmat(*(z[i] for z in fs)) for i in (0,1))
+              def price(rr,dr,qq,dq,slab):
+                  c=jet(rr,dr,qq,dq,True,slab)[0];z,zr,zq=jet(rr,dr,qq,dq,False,slab)
+                  y=rows(forms(z));box=row_minors(y);lower=np.maximum(box[0],-box[1])
+                  if lower.max()>0:return 0,float(lower.max()),None
+                  F=row_minors(rows(forms(c)));Fr=row_minors(y,rows(forms(z,zr)));Fq=row_minors(y,rows(forms(z,zq)))
+                  hr=2.**(-dr-1);hq=up(1/(12*2**dq))
+                  loss=up(up(magnitude(Fr)*hr)+up(magnitude(Fq)*hq));score=np.maximum(F[0],-F[1])-loss
+                  j=int(np.argmax(score))
+                  if score[j]>0:return 1,float(down(score[j])),None
+                  # The proof below is valid for any binary64 vector. SVD only proposes such a vector.
+                  mid=central(F);jr=central(Fr);jq=central(Fq)
+                  a=np.column_stack((jr*hr,jq*hq))
+                  radii=(F[1]-F[0])+(Fr[1]-Fr[0])*hr+(Fq[1]-Fq[0])*hq
+                  for kind,scale in enumerate((np.ones_like(mid),np.maximum(1.e-30,radii),np.maximum(1.e-30,np.maximum(abs(mid),radii)))):
+                      design=a/scale[:,None];vec=mid/scale
+                      v=vec-design@np.linalg.lstsq(design,vec,rcond=1.e-13)[0]
+                      w=v/scale;den=np.max(abs(w))
+                      if den==0 or not np.isfinite(den):continue
+                      w=w/den
+                      center=interval_dot(w,F);rrange=interval_dot(w,Fr);qrange=interval_dot(w,Fq)
+                      lower=down(max(center[0],-center[1])-up(up(hr*magnitude(rrange))+up(hq*magnitude(qrange))))
+                      if lower>0:return 2+kind,float(lower),w
+                  return -1,0.,None
+              return price
+          def run(part):
+              ctx.prec=1100;cfg,bs,zs=P.model();words=exact_models(clocks,cfg,bs,zs)
+              src=Path('material-clock-k.npz');assert hashlib.sha256(src.read_bytes()).hexdigest()=='fc7b3fcb67529cd7bc63b29c5837813898962d171f26c1b39cfe8463a6abe068'
+              with np.load(src,allow_pickle=False) as z:tag=z['key']
+              shards=sorted(Path('kernel-previous').glob('deep-kernel-*.npz'));assert len(shards)==12
+              pending=[]
+              for path in shards:
+                  print('INPUT',path.name,hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)
+                  with np.load(path,allow_pickle=False) as z:pending.extend(z['missing'].tolist())
+              assert all(len(p)==6 for p in pending)
+              cells=sorted(set(tuple(map(int,tag[v[0],:2])) for v in pending))[part::4]
+              modes={side:global_modes(side,cfg,words) for side in set(i for i,j in cells)}
+              out=[];unknown=[];checks=0;roots=set();source=0;dual=[]
+              for side,j in cells:
+                  price=spatial(table(side,j,(S.xk,S.yk)[side],modes[side]))
+                  for row,sl,ir,orig_dr,ia,orig_dq in pending:
+                      if int(tag[row,0])!=side or int(tag[row,1])!=j:continue
+                      source+=1;roots.add((row,sl));area=0;steps=0;stack=[(ir,orig_dr,ia,orig_dq)]
+                      while stack:
+                          rr,dr,qq,dq=stack.pop();steps+=1;checks+=1;portion=1<<(70-dr-dq)
+                          which,margin,w=price(rr,dr,qq,dq,sl)
+                          if margin>0:
+                              index=-1
+                              if w is not None:index=len(dual);dual.append(w)
+                              out.append([row,sl,rr,dr,qq,dq,which,margin,index]);area+=portion;continue
+                          if dr+dq>=60 or steps>=1024:
+                              unknown.append([row,sl,rr,dr,qq,dq]);area+=portion;continue
+                          radial=(dr+3<=dq)
+                          for h in (0,1):stack.append((2*rr+h,dr+1,qq,dq) if radial else (rr,dr,2*qq+h,dq+1))
+                      assert area==1<<(70-orig_dr-orig_dq)
+                  print('MORE_KERNEL_PROGRESS',part,side,j,source,checks,len(out),len(unknown),flush=True)
+              dest=Path('joint-minors-%02d.npz'%part);np.savez_compressed(dest,proved=np.array(out,dtype=float).reshape(-1,9),missing=np.array(unknown,dtype=np.int64).reshape(-1,6),dual=np.array(dual).reshape(-1,45))
+              report=dict(part=part,combination=len(dual),native=len(cells),inputs=source,roots=len(roots),tests=checks,proved_boxes=len(out),incomplete_roots=len({(v[0],v[1]) for v in unknown}),unresolved_boxes=len(unknown))
+              print('JOINT_NULL_MINOR',json.dumps(report,separators=(',',':')),hashlib.sha256(dest.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(sys.argv[1]))
+          GLOBALPRICE
+          python -u actual_price.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2615-certified-joint-minors-${{ matrix.part }}
+          path: ${{ runner.temp }}/joint-minors-*.npz
