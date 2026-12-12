@@ -11,3 +11,5 @@
 2026-12-12 08:45:37 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2406。混合通常 lift 的同一 $S_d$ 点域可在全部 $p\mid n$ 全分裂。令 $W=\sum \log p/(\#E(\mathbf F_p)(1-1/p))$，$H=\hat h(Q)/\deg\pi$，则最小 $H$ 在 $W/2$ 与 $W$ 间，误差 $O((t+1)\log d/d)$。所造原域另有 $\log\mathrm{rd}(D)\le dH+O((t+1)\log d)$。
 
 2026-12-12 08:45:40 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2407。合成域 $I^2$ 湮灭的残余 Selmer 模去原群后为 $\ker(\sum D_i:S^b\to S^*)$。两最优方向上任意原类 $x$ 都能同时实现 $\tau_1 y=x,\ \tau_2y=-D_2^{-1}D_1x$，另给各有限高度及离散极限的全体一阶差分张量。
+
+2026-12-12 08:45:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2408。永久点域的单位在指定未分歧地方残域范数恰为同一 $\mu_6$ 的各约化。射线核满射至 $(\prod\mathbf F_p^\times)/\mu_6$。乘入真实纯射线域的相对根判别式对数为 $\tfrac12\sum(1-1/(p-1))\log(p)/p^{1+s_p}$。
