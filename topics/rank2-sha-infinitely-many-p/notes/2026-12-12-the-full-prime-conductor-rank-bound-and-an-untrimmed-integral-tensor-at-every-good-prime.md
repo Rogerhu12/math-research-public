@@ -9,7 +9,7 @@ For **every** good prime $q\equiv1\bmod p$ let $\Theta_q$ be the real-period Maz
 $$
                               \Theta_q\in I^c .                    \tag{1}
 $$
-There is no condition on $E(\mathbf F_q)[p]$ and no cutoff of the exponent at $p$. One can use the full cyclotomic group, its even quotient or its $p$-group quotient. Compare [Ota, Theorem 5.17](https://arxiv.org/pdf/1509.00682) for the cyclic local condition and the exponent $\min(p,c)$, including squarefree levels in that theorem. Here we consider a single conductor prime.
+There is no condition on $E(\mathbf F_q)[p]$ and no cutoff of the exponent at $p$. One can use the full cyclotomic group, its even quotient or its $p$-group quotient. Compare [Ota, Theorem 5.17](https://arxiv.org/pdf/1509.00682) for the cyclic local condition and the exponent $\min(p,c)$, including squarefree levels in that theorem. Here we consider a single conductor prime. **Prior result.** The stronger general order theorem in [Bullach–Honnor, (1.2), (1.4)(a)](https://dominikbullach.github.io/MazurTate.pdf) also implies (1), including at anomalous good primes for the real quotient. The argument below is an independent proof via the local two-parameter calculation of R2729. The last section uses a fixed curve and one complete integer tensor with no conductor-dependent exclusions.
 
 ## Global divisibility in all three local cases
 
