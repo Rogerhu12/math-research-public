@@ -545,3 +545,16 @@ Let \(D_i\) be a closed material disk inside a copied open core, \(p_i\) an inte
 Every \(v/|v|\) in this region occurs as an oriented normal at an interior minimum of \(v\cdot Z\). At a regular value of the Gauss map the second form there is positive definite. Sard's theorem and the area formula therefore bound the positive-definite material Gauss mass from below by the spherical area of the region. The argument requires positive normal orientation throughout the disk and a strict boundary support gap. It allows saddle points elsewhere in that disk. Each core is a rigid copy at every time. Its certified contribution is time independent, and contributions on disjoint material disks add even if their spherical normal regions overlap.
 
 For example, if the \(n_0\) boundary gap is \(b>0\), its perpendicular chords have norm at most \(R\), and \(n_0\cdot N_Z\ge\gamma>0\) throughout the disk, every spherical cap of radius \(\alpha<\min\{\arctan(b/R),\arcsin\gamma\}\) centered at \(n_0\) contributes \(2\pi(1-\cos\alpha)\). Individual boundary directions can give a larger polygon. On a bounded direction set \(|v|\le B\), a bound \(M\) for the second coordinate derivative of the boundary position gives a between-endpoint support loss at most \(BM\Delta^2/8\) on a coordinate interval of length \(\Delta\). A bound for the normal derivatives similarly covers the interior orientation tests. The exploratory implementation reports its sampled polygons separately from these continuous inequalities.
+
+### Full-cap price of the three copied material worlds
+
+All three actual parameter sets contain sixteen disjoint material cores. In the construction grid the maximum absolute core Gram differences over the retained times were \(1.78\,10^{-15},1.78\,10^{-15},2.67\,10^{-15}\). The complete position two-jets were evaluated after fixing one finite radial longitude clock and passing its radial and mixed finite-difference test. Each candidate has its own induced initial metric. The independent 191-by-192 angular reconstruction includes all saved material centers, more radial stations, old time knots and intervening times.
+
+| Material radius | Whole relative Gram peak | Focal ratio | Ordinary normal-foot ratio | Initial positive-definite Gauss area, quadrature |
+| --- | ---: | ---: | ---: | ---: |
+| Original material | 2.69223 | 3.99148 | 3.95107 | .158074 |
+| .035 | 2450.03 | 4555957.27 | 7082.12 | 23.76562 |
+| .062 | 246.272 | 93760.18 | 3452.75 | 1.73151 |
+| .091 | 5776.24 | 45426.42 | 1483.11 | 21.36324 |
+
+The actual initial maximal sampled Euclidean norm stays 1.104856 in all four cases. The proper signed material witness is .762764 and the improper witness ranges from 1.05543 to 1.05630. The new positive-curvature integrals include the transition rings where the physical geometry fails; they cannot be used to infer a thick solution. The successor uses the saved .091 material centers, its real source world, and the fixed longitude coefficients. It tests true rotations and transition profiles, as well as finite fractions chosen from the measured relative tangent change. A fractional copy has a separately repriced initial metric and requires a separate check of the previously exact cores. Actual open-disk data are in the numerical archive with SHA-256 6a3bd311a7793ab467919fe12db3b56013d9bd5d0a7f6a35e234eeba4825a734.
