@@ -1,0 +1,2 @@
+NULLPROOF='exact_nonconstant_log_cells_and_strict_geometric_margin_of_the_selected_conformal_torus.json'
+POSPROOF='positive_material_minors_and_directed_violations_on_the_last_conformal_crossover_rectangles.json'

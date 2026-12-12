@@ -412,3 +412,19 @@ With the fixed crossover target, [exact rational ninth moments](../computations/
 These limits apply even to a single time and arbitrary real control values. All three lower bounds lie below one part per million, but above the binary64 spacing at one. Subdivision changes the admissible polynomial space. The distributed arithmetic check used run 48974050624, artifact 16617931048, SHA256 `432bfe95ad015f5e137f742297c41b030c97fc69a407abb4a325f7b042605cff`.
 
 One possible change of physical representation uses the very same frozen factor. On writing \(g=e^f H\), set \(Y_t=C_t+e^{f/2}(Z_t-C_t)\) with a spatially constant center \(C_t\). Its comparison with \(g\) is exactly the polynomial comparison of \(H\) against the three products of the two rows of \(dZ_t+(Z_t-C_t)\,df/2\). This representation permits new material dependence already on a fixed grid. Its normalized principal curvatures, diameter and two-point constraints must be evaluated on \(Y\) itself.
+
+### A genuinely different thick physical image arbitrarily close to the two torus movies
+
+Let \(c(t)\) be the uniform material mean of the actual closed Cartesian torus \(X_t\), and set \(P_m(z)=\sum_{j=0}^{m}(-z/2)^j/j!\), with odd \(m\ge3\). For \(|f|\le2\), Taylor's remainder gives \(0<\gamma_m=e^{f/2}P_m(f)\le1\), strictly below one wherever \(f\ne0\). Hence \(Y_t=c(t)+\gamma_m(X_t-c(t))\) lies in the old convex hull and its initial diameter cannot increase. The material mean is strictly inside that three-dimensional convex hull. The set where the actual log factor vanishes has area zero and its image under the original Gauss map has spherical area zero. For almost every supporting direction every old support foot moves strictly inward. Compactness makes the new support value strictly smaller in these directions. The new convex hull therefore has smaller volume, so its surface cannot be a rigid copy of the old one.
+
+On each common material cell the exact normalized frame is
+\[
+ e^{-f/2}dY_t=P_m(f)dX_t+\frac{(-f/2)^m}{2m!}(X_t-c(t))\,df.
+\]
+Its three Gram entries are polynomials with rational coefficients at rational clock values. The target for those entries is the original product tensor \(H\), and both sides retain their exact spatial polynomial representations. For a free additional physical displacement \(e^{f/2}V_t\), the frame gains \(dV_t+V_t\,df/2\).
+
+For the initial placement, the first two derivatives with respect to \(f\) of \(\gamma_m\) have bounds \(2/m!\) and \((m+1)/m!\); also \(|1-\gamma_m|\le8/(m+1)!\). The [directed control calculation](../computations/r940_put_the_two_attained_thick_tori_in_a_true_conformal_world_representation_with_polynomial_normalized_metric_and_full_rolling_control.py) bounds the first two material derivatives of the displacement by \(v_1,v_2\), and its magnitude by \(v_0\). With \(\sigma\) a true lower singular value of the mother, \(a=v_1/\sigma\), \(b=(v_2+v_1\|D^2X\|/\sigma)/\sigma^2\) bound its intrinsic first and second derivatives. The chord near/far reach estimate gives
+\[
+ \operatorname{reach}(Y)\ge \min\{r-v_0,(1-2a)^2/(r^{-1}+4(b+a/r))\}\qquad(2a<1).
+\]
+The existing strict initial diameter margin makes a finite odd degree sufficient for the normalized tube. Both signed material distances and the unmarked distance lose at most \(2v_0\) before normalization. The fixed-target error increases by at most \((2a+a^2)(1+E_X)\). These estimates allow curvature and metric arithmetic to be chosen independently of rounding the new exponential world coordinates.
