@@ -36,3 +36,5 @@
 - [R2280](results/R2280-the-true-full-sphere-maximum-metric-error-drops-at-four-physical-clocks.md) R2151 固定原度量四个时刻完整球面实际最大值各降至少 38%，5/256 的帽峰却上升。
 
 - [R2642](results/R2642-nested-physical-corrections-at-the-two-interior-peaks.md) 保持 26 段端点不变，仅替换第 8 和 13 段为十六次嵌套位置，合并实测峰降至 .125587 ppm。
+
+- [R2638](results/R2638-a-twelvefold-drop-at-the-entry-to-the-second-high-interval.md) 固定 B 的 .622 全球最大谱差从大于 .07949468 ppb 降到小于 1/160 ppb，严格降逾十二倍。
