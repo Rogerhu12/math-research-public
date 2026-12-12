@@ -16,7 +16,7 @@
 
 [0.81ppm与整时开腰带](results/R940-the-thick-area-motion-has-an-open-strip-with-exact-full-metric-for-the-entire-time-interval.md) 同一闭球D₀<2.98、全程管≥.298，两末材签>.89981294492且异像，双端全谱和全时面积误<.81ppm，腰带开集整时全谱精确。也可在中途用非平面腰，两帽剪切待解。
 
-[固定联动中心再升七模](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#keeping-the-linked-middle-disk-through-ten-further-radial-insertions-and-seven-new-waves) 217时谱.00242448，末焦1.036563，按首姿φ=.300275修v=.037458。
+[固定联动中心再升七模](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#keeping-the-linked-middle-disk-through-ten-further-radial-insertions-and-seven-new-waves) 217时谱.00242448，末焦1.036563，按首姿φ=.300275修v=.037458。 [十八次母盘的正定恢复](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#inverse-autocorrelation-on-the-parent-degree-eighteen-motion) 管改.29887，1152阶修正焦1.00005931。用已修峰的实物复价。
 
 [全参数正三次钟](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-positive-cubic-clock-on-the-parameters-with-nonlinear-reconstruction) 217时谱.00232987，肩v=.180291焦1.043921，须连腰同修。
 

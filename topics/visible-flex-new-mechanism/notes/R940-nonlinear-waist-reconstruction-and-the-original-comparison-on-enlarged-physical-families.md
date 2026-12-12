@@ -253,3 +253,24 @@ The maximum over the local best relative directional differences is 1.01722e-8. 
 On a separate set of 61854 material points, 649 cosine nodes gave maximum tensor sample .001954104451 at $(t,v,\phi)=(1,.034774,1.533139384)$ and maximum focal sample .990063319 near $(.387052138,.059855,.331322060)$. Applying the scalar trigonometric norm estimate to the directional relative errors gives a floating time estimate .001961568813. The separate cubic Hermite test of the four polynomial constraints (focal Schur complement after clearing denominators, divided height velocity, cylinder dot and squared cylinder inequality) gave lower estimates .000930635233, .0655304492, .1309777609 and .00380395705. The fourth-derivative allowance uses absolute cosine coefficients weighted by the fourth power of their frequency and a factor $(\pi/648)^4/384$.
 
 The new tests are below .002 for the tensor and one for the focal ratio. The old continuous optimizer and these sampled estimates use different searches. No claim is made on the untested spatial regions or rounding. Apply the separate positive reconstruction to the physical controls and recover new candidate extremizers.
+
+## Inverse autocorrelation on the parent degree eighteen motion
+
+**Numerical evidence.** Before applying the contact correction, evaluate the parent with the new requested radius .29887, increased from the earlier .29885. Use [script](https://github.com/Rogerhu12/math-research-public/blob/13e70b150c4b7807170303160b66b6369654ab03/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/13e70b150c4b7807170303160b66b6369654ab03/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48911341052. Input annulus/half-0.npz SHA-256 dc6ad07b9a48451d4f3923ba12dfe0569e757722b62a33497d9fa3ad63f0f273 from archive 16585313106 SHA-256 bf0813f665e4d74e4439cbac96be123d7178a9f51e805f2df076095b995e497c. Output archive 16588179977 SHA-256 772518e2c4bbe45f349398b691192b691c1db2bd09af9b315c568753f5d28baa. positive-0.json SHA-256 fabd2c648eec527308a9f0897d9cbaaba182b634a62f452c52524e7ac68ab03f. positive-1.json SHA-256 e9ce5da6c8831e79611202dff099c442da3b851b68f6fc69490f6090ab47ef3f.
+
+Apply [positive reconstruction](../results/R940-a-positive-reconstruction-of-all-time-tensor-and-normal-tube-inequalities-for-polynomial-positions.md) to physical degree 18. Use degrees 18, 36, 54 and 72 for height velocity, metric, sufficient focal test and sufficient cylindrical test. Interpolate each polynomial from the same 73 cosine nodes. The modified focal pencil applies the degree-54 multiplier to **both** the metric part and the signed curvature part. The ordinary column uses the same sufficient focal test with no modification. It is a comparison with the sufficient matrix bound, not the principal-curvature ratio itself. The test parameters are $R=0.29887$, $\epsilon=0.0022$, $\gamma=0.00000303567147724995$.
+
+|material sites|N|ordinary tensor|modified tensor|ordinary focal|modified focal|min height velocity|min cylinder margin|min modified focal reference|
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|14007|85|0.00216175462|0.00220499733|0.998738913|1.02553437|0.0717586699|0.0550900178|0.995870751|
+|14007|144|0.00216210982|0.00217451801|0.999948923|1.00372955|0.0740371871|0.0553361568|0.995972212|
+|14007|288|0.00216447522|0.00216718609|1.00002808|1.00060207|0.0741535094|0.0553887096|0.995992394|
+|14007|576|0.00216536981|0.00216601119|1.00002808|1.00015873|0.0743812830|0.0553981139|0.995995734|
+|14007|1152|0.00216544076|0.00216559643|1.00002808|1.00005931|0.0743945981|0.0554001379|0.995996194|
+|48051|85|0.00216175462|0.00220499733|0.998726926|1.02854239|0.0717586250|0.0548007678|0.995868336|
+|48051|144|0.00216210982|0.00217451801|0.999948923|1.00373892|0.0740356743|0.0550515222|0.995959199|
+|48051|288|0.00216447522|0.00216718609|1.00002808|1.00060207|0.0741535094|0.0551050459|0.995989410|
+|48051|576|0.00216536981|0.00216601119|1.00002808|1.00015873|0.0743812830|0.0551146241|0.995992503|
+|48051|1152|0.00216544076|0.00216559643|1.00002808|1.00005931|0.0743945981|0.0551166856|0.995993058|
+
+On the last grid at the largest N the modified tensor and focal maximum samples are at $(t,v,\phi)=(0.181750509, 0.127954830, 0.120937710)$ and $(0.375866380, 0.0475999600, 0.372443220)$. The modified focal ratio remains above one. The smaller ordinary grid on 85 intervals would miss the issue. In particular the new test does not certify the parent. These calculations use floating point and finite spatial grids.
