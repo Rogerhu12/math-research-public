@@ -307,3 +307,5 @@
 - R940 已证明 [对角镜接转动腰谐](results/R940-turning-the-first-waist-harmonic-through-a-single-diagonal-mirror-and-a-section-test.md) 任紧集镜截面只有有限等形类；中盘可留正弦首谐与非对角极曲率，解实物。
 
 [全圈抛物折点的共同法速](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#a-common-normal-speed-moves-all-ordinary-curvature-folds-in-the-same-direction)使正Gauss质量的一变在每条普通折叠弧同号。紧时间族有统一的小质量调节窗，真实面积与总均曲率可按原双积分恢复。
+
+[跨抛物折叠的正向切微分](results/R940-the-oriented-tangent-differential-of-a-prescribed-material-normal-has-a-regular-reconstruction-and-a-finite-winding-test-across-parabolic-folds.md)从给定材法图与g直接恢复位置一形式；其相位绕数和环流对有限误差均有显式界。 [真实球的两次联合物形修正](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#two-further-physical-steps-moving-both-the-intrinsic-mass-and-the-registered-tensor)在独立33钟把正Gauss质量距初最大值1.10820降至1.01327，冻结初张量应变.51917降至.51613，整管与全时共g各待。
