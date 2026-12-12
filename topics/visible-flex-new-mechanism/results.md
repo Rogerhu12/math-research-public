@@ -426,3 +426,5 @@
 - [有限Hu弯肘的闭横截与1 ppm螺距](results/R940-a-closed-material-section-in-the-finite-Hu-elbow-bounds-the-pitch-of-every-continuous-one-ppm-screw-realization.md)。同一纵向空间螺旋的轴、高和角速可逐时变；真半平面截和.1滚盘仍迫轴向速度全时<.000113，展开直芯须另放开各材纵轨。
 
 - R940 已证明 [84弦以真中球为g](results/R940-eighty-four-whole-chords-sharing-the-actual-middle-sphere-metric-at-1499-ppm.md) 18993797叶全过，初径<2.98774、管≥.29885、1499 ppm，末轴差>.89807877。留作诱导靶和混合靶对照。
+
+- [六层物的真测地扇与有号曲率](results/R940-three-geodesic-sides-and-the-difference-of-the-actual-radial-curvatures-control-the-whole-spherical-material-triangle.md#a-joint-physical-and-geodesic-change-with-a-frozen-initial-target)。8次联合改真实位置及所有未钉顶点，完整边、三Gram、有号曲率矩和径向原函数同时重算。六标原样，固定初形的有限谱仍距1 ppm很远。
