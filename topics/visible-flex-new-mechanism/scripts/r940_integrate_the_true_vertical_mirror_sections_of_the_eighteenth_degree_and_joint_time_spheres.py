@@ -98,6 +98,9 @@ def run(options, root, out):
     if joint.get('joint_area_energy'):
         import r940_integrate_all_time_gram_energies_on_the_108_joint_cubic_sphere_spans as energy
         return energy.run(options,root,out)
+    if joint.get('true_cartesian_area_loads'):
+        import r940_price_the_equal_area_t18_harmonic_loads_from_its_actual_cartesian_first_derivatives as integrals
+        return integrals.run(options,root,out,cfg,raw)
     if joint.get('canonical_area_shape'):
         import r940_change_nine_physical_fields_on_the_degree_eighteen_sphere_by_the_mixed_harmonic_area_moment_jacobian as areas
         return areas.run(options,root,out,cfg,raw)
