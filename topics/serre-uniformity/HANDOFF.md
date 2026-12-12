@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：6630cd72f67675e7474137dc0f3f7ab66da8a17f。
+最近读过 README 的提交：a3c3d8621c24b0ff78a32063bff0753b75fc233a。
 
 ## 近期已证明
+
+- [**R2119-an-invertible-four-angle-system-for-all-distinct-marks-at-arbitrary-height**](results/R2119-an-invertible-four-angle-system-for-all-distinct-marks-at-arbitrary-height.md) 已证明。在六个全异标记上得到全高度的 M p^{−o(1)} 赋值秩与匹配。用一条剩余频率隔离四阶行列式中的正号项，以近对角矩阵证明逐纤维非零。无穷处仅须剔除有界个剖面，即使 H 与 p 同阶也成立。
 
 - [**R2119-all-distinct-theta-marks-and-exact-head-cancellation-with-five-scalar-signs**](results/R2119-all-distinct-theta-marks-and-exact-head-cancellation-with-five-scalar-signs.md) 已证明。六个三坐标全异的偶标记能同时消去三个最短向量的全部竖直和。在固定五素数乘积的标量图上用四个符号乘积，得到任一真极点处精确首阶 b_s d，b_s 为互异的正整数且与 √p 同阶。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-marked-odd-binary-minima-with-prescribed-radical-lines-at-all-small-primes**](results/R2119-marked-odd-binary-minima-with-prescribed-radical-lines-at-all-small-primes.md) 已证明。在任意固定奇平方自由 f 且 fp≡3 mod4 时，可在每个 ℓ|f 预先指定秩一剩余 Gram 形式，并要求约化基形状在固定开集内。仍得 p^{1/2+o(1)} 个不同最小值，可同时分离混合项及两条对角范数。用单环面的 Duke 等分布并显式验算全部行列式分量。
 
-- [**R2119-counting-connected-ordinary-triples-over-the-two-odd-scalar-gluings**](results/R2119-counting-connected-ordinary-triples-over-the-two-odd-scalar-gluings.md) 已证明。两符号间有界次数同源在三个椭圆因子间连通时，普通三椭圆积的参数和判别式对总数至多 p^{1/2+o(1)}。用三个可逆理想的小代表把半线性作用有理化，再按二列式计数。去掉这些项后仍有半次幂规模匹配。
-
 ## 当前缺口和工作文件
 
-整源尚需同时消除无穷处两个角的影响，并在全异轨道中处理剩余二挠作用。
+实际标记能取得足够多的消失素数，仍须控制不全分裂的乘积约化，以及何时消失强迫原曲线的异常素数有界。
 
-利用第四个符号方向隔离四阶行列式的一组频率，再在非平凡二挠表示内消掉三循环。
+分出同一标量图中按二挠标签变化的系数，保留深度下界同时排除普通非全分裂素数。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。

@@ -1,0 +1,44 @@
+# Half-power rank for the all-distinct marks at arbitrary height
+
+Use the notation, rows and profiles of [the five-sign pole formula](R2119-all-distinct-theta-marks-and-exact-head-cancellation-with-five-scalar-signs.md) and [the two-gluing rank theorem](R2119-all-height-free-theta-product-rank-by-eliminating-one-angle.md).
+
+**Theorem (proved).** There are $p^{1/2+o(1)}$ profiles with scalar gluings at a fixed odd squarefree level $f$ and with the following six even marks. In any binary dot-product basis their labels are the six permutations of the three distinct nonzero elements of $E[2]$. Form $W_\sigma\in K^\times$ from the product of the six normalized evaluations on the plus graph divided by its product on the minus graph, for each choice of scalar signs $\sigma$ in §1 of the pole formula. On any subfamily of $M\ge p^\nu$ profiles for fixed $\nu>0$, the valuation rank of these values, at primes above $q>7$, $q\nmid fp$ split in $K$ and of potentially good reduction, is at least $M p^{-o(1)}$. The matching has the same lower bound. If $H_\infty\ge H/2$, all evaluations are nonzero, and the exact logarithmic estimate (9) below is available outside a bounded number of profiles. The section and equation numbering continues that of the pole formula.
+
+## 4. Eliminating the denominator angle
+
+Assume $H_\infty\ge H/2$ and take the real chart. Then $\alpha=0$ by the conjugation of the rotation and $|T|=e^{-L}\le e^{-c_0}$. Use compatible fractional powers, for example a single variable $T^{1/(8f)}$. On the unit circle each individual vertical head has size comparable in terms of $f,c_0$ to the absolute value of its extracted monomial. In fact after removing the nearest odd lift the closest competitor is smaller by a factor at most $e^{-c_0}$ since $f-|d|\ge2$. All other terms together are $O(e^{-c_0 f/2})$ for sufficiently large $f$, directly from the squares. This proves the lower bound by our freedom to take $f$ large. All six evaluations are nonzero for large $p$ by the binary gaps. The errors from the remaining slots are uniform: the vertical Gaussian sum with any real shift is bounded in terms of $f,c_0$, and the binary form $r(y-sx/r)^2+(n/r)x^2$ dominates a fixed multiple of $\sqrt p(x^2+y^2)$. Outside a fixed box this absorbs all the extracted leading exponents, and in the box we use the gaps in §2.
+
+Let $\mathcal M$ have rows $(a,b)$ and columns $(i,j)$, with entries
+$$
+       \mathcal M_{ab,ij}(Z)=
+             P_{t_{i,j,+,a,b}}(Z)-P_{t_{i,j,-,-a,-b}}(Z).
+$$
+Equations (4) and (5) and the preceding estimates give, for an absolute $c_1>0$ depending only on the fixed choices,
+$$
+ U_{ab}-1=-16 T^{s/f}\left(\sum_{i,j=\pm1}
+                 \mathcal M_{ab,ij}(Z)\frac{ij}{P_{d_{ij}}(Y)}
+                   +O_f(e^{-c_1 L\sqrt p})\right).                 \tag{8}
+$$
+Indeed quadratic errors in taking the products and reciprocals have a further gap as well.
+
+For each row put $m_{ab}=|t_{-a,-b,+,a,b}|$. It is the least absolute lift in the positive part of that row, and also in the negative part since $t_{i,j,-,-a,-b}=-t_{-i,-j,+,a,b}$. Divide the row by $T^{m_{ab}^2/(4f)}$ to get a matrix $\widetilde{\mathcal M}$ continuous at $T=0$ and holomorphic in $Z$ in a fixed annulus about the circle. Its determinant is not identically zero as a function of $Z$ on any fibre, including $T=0$.
+
+To prove this, expand the determinant by rows using either the first or second term in every entry. Each frequency in $P_{t_\sigma}$ is $2\sigma_3u_3$ modulo $\ell_3$, by the definition of $t_\sigma$. Thus the whole contribution using only first terms is isolated modulo $\ell_3$ from all other choices, since $\ell_3>8$ and $u_3\ne0$. This contribution is the determinant of the normalized matrix of first terms. On the circle its entry in the matching column $(-a,-b)$ has absolute value $1+O(e^{-c_2 f})$, and every other entry is $O(e^{-c_2 f})$ for a constant $c_2>0$ depending only on $c_0$. Indeed in the matching column the nearest lift has size $\le .01 f$ while in each other column all lifts have size $\ge .49 f$, by (1). These estimates follow by summing the squares in $P$ and hold at $T=0$ by continuity. The matching is a permutation, proving the claim by taking the fixed primes sufficiently large.
+
+For $c_0\le L\le C\log p$ with any fixed $C$, apply the compact-annulus zero argument of the two-gluing rank theorem to $\det\widetilde{\mathcal M}$. For clarity, the parameter $T^{1/(8f)}$ ranges in a compact disk including zero, and every member is nonzero as a holomorphic function by the preceding argument, which used only the modulus of the parameter. Choose two circles around the unit circle free of zeros of a given member and small disks enclosing its finitely many intervening zeros. Rouché preserves the zero counts on a parameter neighborhood. On dividing out their monic linear factors the minimum modulus principle gives uniform lower bounds on those disks, and on the remaining compact annulus the original functions have a positive lower bound. A finite cover therefore gives $|\det\widetilde{\mathcal M}(Z)|\gg p^{-C'}$ outside $O(1)$ disks of radius $1/p$ on the circle.
+
+For a fixed source and Tate basis, the square of the exponent of $Z$ modulo $p$ is a fixed nonzero multiple of $N_-$ since $c'/\gamma^2$ is constant for all nonzero scalar multiples of the fixed rotation. The $N_-$ are distinct integers between zero and $p$ for large $p$. Spacing of $p$-th roots therefore discards only $O(1)$ profiles. On the others the inverse normalized matrix is polynomially bounded by its cofactors, so one component of the sum in (8) has absolute value at least a fixed negative power of $p$. Here the denominator vector has norm bounded below, and all row powers are at least a fixed negative power of $p$ in this range for $L$. The upper bounds are polynomial as well. The gap error in (8) is negligible.
+
+If $L>C\log p$ take the row $(+,+)$ directly. As at the finite poles its first term is (6) times $T^{b_s}$ with $\alpha=0$. After removing this power the error is $O_f(e^{-c_3 L})$ for some fixed $c_3>0$, by the strict gaps among the four exponents, the vertical estimates and §2. The coefficient (6) is $\gg1/p$ in absolute value by the spacing of distinct $p$-th roots of unity. Choose the fixed $C$ sufficiently large. We have proved in both ranges that outside $O(1)$ profiles at least one row satisfies
+$$
+                      \log|U_{ab}-1|=-b_s L+O_f(\log p).             \tag{9}
+$$
+In the bounded logarithmic range we used $b_s-s/f=O_f(1)$.
+
+## 5. Rank and local support
+
+Select one row per profile by (9) if $H_\infty\ge H/2$, dropping the bounded exceptional set, and the row $(+,+)$ otherwise, using (7). The integer depths $b_s$ are distinct since the $s$ are. Retain one largest class modulo $\lceil(\log p)^2\rceil$, so that the retained depths are separated by at least this modulus. The digit packing argument for the two small gluings gives the claimed rank. Here are details using binary digits. For two different subsets of the retained profiles, divide their products to obtain $V$. In the first case the small logarithms in (9) decrease by factors tending to infinity in increasing depth order. Their first active term dominates, so $0<|V-1|\le\exp(-c H/\sqrt p)$ at the chosen embedding. In the second case (7) gives exactly the first active depth times $d_q$ for $v_q(V-1)$ at every true pole, since the coefficients are $\pm1$. Thus $h(V)\gg H/\sqrt p$ in either case by applying the height to $1/(V-1)$ and using $h(V-1)\le h(V)+\log 2$.
+
+All absolute values at infinity of a norm-one element of this imaginary quadratic field are one. Its opposite valuations at the primes over a split rational prime give the weighted absolute valuation norm equal to twice its height, using one place over each split prime. The true poles are units by the head calculation in §3. The $2^m$ subset vectors from $m$ retained profiles are therefore separated by $\gg H/\sqrt p$ in a ball of radius $O_f(mH)$. Translating disjoint balls of half the separation gives dimension $\gg m/\log p$. Dropping the bounded number of small exclusions costs bounded rank. Each column of a selected $U_{ab}$ is an integral combination of columns for the corresponding $W_\sigma$, proving the assertion also for the original values. As before a nonzero maximal minor supplies a matching at distinct primes from distinct profiles when using the selected columns.
+
+At a matched prime an original all-distinct mark vanishes on at least one geometric reduction. Indeed at $q\nmid 2fp$ there are unit normalizations in the good frame as in the two-gluing theorem. If that reduction is indecomposable, uniqueness of a vanishing even theta constant forces the decomposition group to stabilize the mark, hence the prime splits completely in $F$ by (2) of the pole formula.
