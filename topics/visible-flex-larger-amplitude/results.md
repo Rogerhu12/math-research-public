@@ -69,3 +69,5 @@
 - [R2375](results/R2375-an-explicit-clock-gives-strict-two-wave-loads-at-every-positive-time.md) 用分段三次钟替代求全域上确界，得到全正时刻均严格的两支能量，初面不动。
 
 - [R2343](results/R2343-angular-and-temporal-refinement-of-the-common-waves-on-the-actual-world-controls.md) 24 至 768 个方向、281 钟的共能量方案实测由 2.53673 降至 2.53238 随后略反弹。
+
+- [R2355](results/R2355-strict-physical-shoulder-prices-against-every-common-wave-direction.md) 固定 R2151 位置的理想共相位波在 19 个正时刻均有严格正谱价格，最强 1.39464985 ppb，不限方向数及能量。
