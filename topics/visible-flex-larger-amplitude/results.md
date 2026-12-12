@@ -23,3 +23,5 @@
 - [R2546](results/R2546-all-time-embedding-and-amplitudes-of-the-solved-two-resolution-position-fields.md) R2530 两套实物的两层节点和三次控制凸包全时嵌入且两项位移通过，曲率上界 3.0238 足以通过厚度。
 
 - [R2513](results/R2513-exact-cauchy-residuals-relative-to-the-moving-physical-second-form.md) 按二型增量演化，无需曲率径向导数，真入圈和位置旋转代价均有显式公式。
+
+- [R2563](results/R2563-nonlinear-world-jet-selector-and-its-intrinsic-error-cost.md) 双曲片两喷目标直接选三次真实位置，代价按度量两喷差计，拼合仍需统一边值。
