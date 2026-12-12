@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-exact-rational-adelic-image-and-the-intersections-of-any-two-division-levels**](results/R2119-exact-rational-adelic-image-and-the-intersections-of-any-two-division-levels.md) 已证明。一枚充分大异常素数下，整个有理 adelic 像相对于实际各局部像直积，仅受二挠符号与每个奇非裂外号的行列式关系限制。给出任意两层分点域的精确交。大异常 p 的整塔与全部补塔恰交于 K_p，缺陷四时恰交于 K_p(√−p)。二次扭的整个像不变。
+
 - [**R2119-all-division-towers-are-simultaneously-independent-over-the-abelian-closure**](results/R2119-all-division-towers-are-simultaneously-independent-over-the-abelian-closure.md) 已证明。存在绝对 B。只要非 CM 有理曲线有一个超过 B 的非满素数，它在阿贝尔闭包上的全部分点像就是各个素数塔像的直积，二、三及所有小素数均无例外。最后用三处局部分歧区别二挠三次域和九挠切线三次域。
 
 - [**R2119-simultaneous-separation-of-the-complete-dyadic-tower-and-every-odd-residual-level**](results/R2119-simultaneous-separation-of-the-complete-dyadic-tower-and-every-odd-residual-level.md) 已证明。存在一枚充分大异常素数时，在阿贝尔闭包上，完整二进塔、各奇素数剩余层以及大于 37 的全部完整塔同时独立。通过实际配对及小级曲线的亏格，去掉共同二商和剩余的三次关系。
