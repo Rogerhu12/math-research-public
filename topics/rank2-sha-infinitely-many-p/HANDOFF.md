@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2741：The same rank-two scalar at every good prime conductor with the exact reduction index
-
-$389\mathrm a1$ 的全部好素导子，在普通非异常大素数处真张量 $T_q=-2D_E\gamma_p R_q$。严格侧取同时约化核，以另一枚高精度静默素数消去约化指数，不损失任何原深度，包括完全分裂。[完整证明](results/R2741-the-same-rank-two-scalar-at-every-good-prime-conductor-with-the-exact-reduction-index.md)。
-
 ### R2742：Torsion-translated divisors at arbitrary level and their odd Kummer classes
 
 $389\mathrm a1$ 的绝对交换子含同时反转全部挠点的 $-I$，故任意维数与挠阶、绝对阿贝尔域上挠平移除子函数的奇 Kummer 部恒零。固定秩三六挠曲线在 $p\equiv5\bmod6$ 的有理挠标记给两份完整一次主级数，联合根域与通常 Selmer 域相对除域不交。[完整证明](results/R2742-torsion-translated-divisors-at-arbitrary-level-and-their-odd-kummer-classes.md)。
@@ -43,3 +39,7 @@ $389\mathrm a1$ 的绝对交换子含同时反转全部挠点的 $-I$，故任�
 ### R2743：The original tame self-pairing as a good-prime Hecke coefficient of a weight-two form at every depth
 
 真单点去因子权二形式 $F_q$ 有 $a_q(F)=d_q$、$a_1(WF)=0$。每个 $t^h$ 深度有正密度好素数 $s$ 使 $a_s(F)=d_q$。[完整证明](results/R2743-the-original-tame-self-pairing-as-a-good-prime-hecke-coefficient-of-a-weight-two-form-at-every-depth.md)。
+
+### R2744：Twice the single Steinberg congruence depth is supported on actual high-conductor CM point constituents
+
+每个经典 $q$ 新系统对旧伴随曲线同余深度至多 $h$，高相对导子上的真迹零 CM 差所支持各系统的归一化深度总和至少 $2h$，按嵌入计重。[完整证明](results/R2744-twice-the-single-steinberg-congruence-depth-is-supported-on-actual-high-conductor-cm-point-constituents.md)。
