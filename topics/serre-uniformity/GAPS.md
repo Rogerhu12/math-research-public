@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-an-exact-cubic-model-and-a-simple-rational-threefold-for-two-root-torsion**](results/R2119-an-exact-cubic-model-and-a-simple-rational-threefold-for-two-root-torsion.md) 已证明。由原二挠三次域上的 v 得到 s=P_{24d}(v)，曲线 y²=x(x²−sx+1) 在标记域上精确实现两根曲线；其 −1 扭有有理四阶点。限制标量给出有理单三维簇，End_Q=Z，三组完整 Tate 模都在其中实现。
+
+三维实现与原曲线的椭圆幂不是同一同源类。需要判断任何更小的有理目标能否同时供应三个射影剩余核。
+
 [**R2119-uniform-geometric-monodromy-for-moving-covers-on-the-full-elliptic-tower**](results/R2119-uniform-geometric-monodromy-for-moving-covers-on-the-full-elliptic-tower.md) 已证明。允许覆盖次数任意大、分支集随 p 移动且基数有界。对原三标记任意固定零和指数 a，其商单项式在全部椭圆挠点级有提升的连通覆盖只能是次数整除 16 gcd(a) 的幂。利用椭圆 theta 极限的竖直弧和中点的局部逆支，构造含全部给定分支值的开圆盘截面。
 
 几何结果已统一覆盖任意级三分支模曲线，特殊点的算术仍可能有更小的像。须找出让实际单点额外提升的障碍。

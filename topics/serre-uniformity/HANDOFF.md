@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：b546a7acc2fb311c10aa13a09b8f4fdb36d80ad9。
+最近读过 README 的提交：55561eb709d37c81db653bbafaaae3ba8836e9a1。
 
 ## 近期已证明
+
+- [**R2119-an-exact-cubic-model-and-a-simple-rational-threefold-for-two-root-torsion**](results/R2119-an-exact-cubic-model-and-a-simple-rational-threefold-for-two-root-torsion.md) 已证明。由原二挠三次域上的 v 得到 s=P_{24d}(v)，曲线 y²=x(x²−sx+1) 在标记域上精确实现两根曲线；其 −1 扭有有理四阶点。限制标量给出有理单三维簇，End_Q=Z，三组完整 Tate 模都在其中实现。
 
 - [**R2119-uniform-geometric-monodromy-for-moving-covers-on-the-full-elliptic-tower**](results/R2119-uniform-geometric-monodromy-for-moving-covers-on-the-full-elliptic-tower.md) 已证明。允许覆盖次数任意大、分支集随 p 移动且基数有界。对原三标记任意固定零和指数 a，其商单项式在全部椭圆挠点级有提升的连通覆盖只能是次数整除 16 gcd(a) 的幂。利用椭圆 theta 极限的竖直弧和中点的局部逆支，构造含全部给定分支值的开圆盘截面。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-three-conjugate-two-root-curves-are-never-geometrically-isogenous**](results/R2119-the-three-conjugate-two-root-curves-are-never-geometrically-isogenous.md) 已证明。三个共轭的两根曲线在所有高度两两几何不同源，也不与任何有理椭圆曲线同源。若同源，每棵素数同源树的等距中心给出有理曲线。奇方向由固定奇级满群排除，二方向只剩边次数 4 或 16，三个尖点参数的比不可能同时是本原二次或四次单位根。
 
-- [**R2119-full-joint-odd-level-images-for-the-actual-two-root-elliptic-curves**](results/R2119-full-joint-odd-level-images-for-the-actual-two-root-elliptic-curves.md) 已证明。由原始三次标记中固定两根 z_i,z_j 及零组成的椭圆曲线，对任意固定互异正幂 d 同时有固定奇级满特殊线性群。在全部阿贝尔域上任意固定有限组 ℓ≥5 的完整 Tate 模亦是直积。尽管端点分歧，x^{48d} 在 1 上的新分支足以通过亏格检验。
-
 ## 当前缺口和工作文件
 
-几何结果已统一覆盖任意级三分支模曲线，特殊点的算术仍可能有更小的像。须找出让实际单点额外提升的障碍。
+三维实现与原曲线的椭圆幂不是同一同源类。需要判断任何更小的有理目标能否同时供应三个射影剩余核。
 
-研究变分支数增长及多元对应，判断实际正规化子图还会迫使哪些不属于一般三标记的特殊关系。
+证明在足够大的剩余像下维数三是精确下界，并确定五点分歧几何中的三维因子。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
