@@ -47,3 +47,20 @@ Cauchy–Schwarz gives $|N(u)-e_I|\le R_I$ throughout $I$. Multiply the spherica
 On the returned equal-area quarter torus the solver found 200 regular pairs of inverse Gauss sheets over its time controls. The accepted nonzero field is trial 4 in the saved bank. On 840 times its two relative spectral deviations for the fixed initial induced metric move from $(.4666511813,.8888815051)$ to $(.4663685858,.8888038156)$. For the earlier frozen target its pair moves from $(.3176709781,.3170894640)$ to $(.3200295891,.3221386112)$. Thus the initial-metric objective attained a small decrease and the older fixed metric had no accepted field. At the same selected field the finite focal and two nearest-center ratios are $.9993000113,.9822894145,.9913420450$ as upper rounded display values. The sampled first marked harmonic range grows from $.10112588$ to $.10118109$. These are numerical prices. The scalar area projection uses the integrated spherical basis, and its finite quadrature and the normal windows have separate verification obligations. The exact endpoint constraints in the definition use the unchanged initial shape and the protected terminal directions.
 
 The selected coefficients and spherical sheets are recoverable from run 48909364613, artifact 16589985878, ZIP SHA-256 `0f05173a7973e846ffc45cd507d80bad2acf9128f7b5bfb52c31da40996ba971`. The following material-cut fit starts from trial 4.
+
+## A free support with physical area normalization
+
+Let $A$ be the pre-update area at the chosen time and $A_*$ the required area. Write $\ell(h)=-\int\sigma h(N)\operatorname{tr}S\,dA$, $c=\ell(h)/A$, $s_0=\sqrt{A_*/A}$. On the branch $1+c>0$ and with preserved tangent orientation, the required new position is exactly $s_0(X+\sigma W_h)/\sqrt{1+c}$. This frees the linear area direction while maintaining the area. If $A_*$ is the pre-update area at each time, the original initial shape is preserved by taking $h_0=0$. To protect terminal witness positions as well, impose $\ell(h_1)=0$ and $W_{h_1}=0$ at their normals. The terminal surface may change away from them. In the area-constant original family this sets a single $A_*$ for the entire normalized family.
+
+Use row tangents $T$ and let $U=d(\sigma W_h)$ in the same coordinates. For a fixed tensor $g$ and tolerance $\epsilon$, a sufficient pair of finite inequalities is
+$$
+s_0^2(T+U)(T+U)^T\preceq(1+\epsilon)(1+c)g,\qquad
+s_0^2(TT^T+TU^T+UT^T)\succeq(1-\epsilon)(1+c)g.
+$$
+The upper bound is exact and the lower bound uses $UU^T\succeq0$. The former is convex, the latter affine in the coefficients at fixed $\epsilon$.
+
+The same scalar controls both signs of the focal and chord conditions. For a material direction $v$ put $z=T_v$, $u=U_v$, $a=-z\cdot dN_v$, $b=-u\cdot dN_v$, $\gamma=r/s_0$. For a two-foot chord put $z=X(q)-X(p)$, $u=(\sigma W_h)(q)-(\sigma W_h)(p)$, $a=N(p)\cdot z$, $b=N(p)\cdot u$, $\gamma=2r/s_0$. In both cases the exact condition is $\gamma |a+b|\sqrt{1+c}\le|z+u|^2$. For any fixed $\eta>0$ it follows from the convex quadratic inequality
+$$
+\frac{\gamma}{2}\left(\frac{(a+b)^2}{\eta}+\eta(1+c)\right)\le |z|^2+2z\cdot u.
+$$
+Young's inequality bounds its left-hand target and $|u|^2\ge0$ bounds its right-hand target. At a foot with $a\ne0$ the choice $\eta=|a|$ makes both sides of this sufficient test agree in value and differential with the corresponding exact sides at zero coefficients. When $a=0$ and $z\ne0$, choose a positive $\eta$ within the strict origin slack. These implications apply in the whole spatial domain when quantified over it. The implemented finite exchange checks its selected material tests, then recomputes the complete tensors and contacts on independent time and material grids. It still needs a continuous certificate for the resulting field.
