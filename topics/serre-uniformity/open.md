@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-every-dyadic-inertia-system-in-each-deep-primitive-layer**](results/R2119-every-dyadic-inertia-system-in-each-deep-primitive-layer.md) 已证明。实际充分深原除法层亦强制所有二幂惯性系统。p≡1 mod4 时含全部素级二次扭及阶 4 至 2^{v₂(p−1)−1} 的全部主系列，p≡3 mod4 时含阶 2^{v₂(p+1)} 的全部超尖点系统；计数与惯性迹行列式长度恰相等。
+
+这些点定义在随 p 加深的除法域中；要从有理点条件直接强制原有理秩或二次扭支撑须对较小分量子群应用同一方法。 从独立有理 Hecke 迹逐个惯性阶恢复秩下界，避免仅以分量商的剩余维数计数。
+
 [**R2119-every-odd-prime-power-principal-system-in-each-deep-primitive-layer**](results/R2119-every-odd-prime-power-principal-system-in-each-deep-primitive-layer.md) 已证明。对每个奇 s^v∥p−1，实际满辅助除法塔每一深层必出现全部惯性阶 s^j（1≤j≤v）的主系列特征零本征形式，无一遗漏。惯性迹减二的行列式长度与菱形覆盖给出的维数恰相等，含 s=3 顶层分歧。
 
 这是实际的大扩域自由秩约束，原有理点轨道一般只给出分量商的一部分。还需将原有理输入与指定因子联系或证明扩域秩障碍。 处理二幂惯性特征并对原有理点和任意多个有理约化点量化各个惯性阶必需的维数。
