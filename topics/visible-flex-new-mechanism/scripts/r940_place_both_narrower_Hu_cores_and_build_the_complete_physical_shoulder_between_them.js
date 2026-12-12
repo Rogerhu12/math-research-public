@@ -108,21 +108,46 @@ function huInitialTurningMap(rows,phase,k){
   xx=sum(product(cs,x),product(sn,z));zz=sub(product(cs,z),product(sn,x));}
  return rows.map((r,i)=>[xx[i],y1[i],zz[i]]);
 }
+function huInterpolateOpeningAxis(knots,phase,k){
+ const j=knots.findIndex(r=>r[0]/100>=phase);if(j<0||phase<0)throw Error('outside synchronized clock');
+ const a=knots[Math.max(0,j-1)],b=knots[j],t=a===b?0:(phase-a[0]/100)/(b[0]/100-a[0]/100);
+ const params=a[1].map((x,i)=>(1-t)*(a[0]===0&&i===1?1/k:x/100000)+t*(b[0]===0&&i===1?1/k:b[1][i]/100000));
+ return {opening:Math.min(1,phase/.8),amplitude:Math.max(0,(phase-.8)/.2),angle:params[0],centerY:params[1],roll:params[2],axial:params[3]};
+}
+function huRigidExtensionAtBothCores(rows,par,k){
+ const coord=[0,1,2].map(k=>rows.map(r=>r[k]));
+ const K=x=>[x,0,0,0,0,0],sum=(a,b)=>a.map((v,i)=>v+b[i]),sub=(a,b)=>a.map((v,i)=>v-b[i]),sc=(a,k)=>a.map(v=>v*k);
+ function product(a,b){return [a[0]*b[0],a[1]*b[0]+a[0]*b[1],a[2]*b[0]+a[0]*b[2],a[3]*b[0]+2*a[1]*b[1]+a[0]*b[3],a[4]*b[0]+a[1]*b[2]+a[2]*b[1]+a[0]*b[4],a[5]*b[0]+2*a[2]*b[2]+a[0]*b[5]];}
+ function unary(a,f,d,dd){return [f,d*a[1],d*a[2],d*a[3]+dd*a[1]*a[1],d*a[4]+dd*a[1]*a[2],d*a[5]+dd*a[2]*a[2]];}
+ function cutoff(square,lo,hi){if(square[0]<=lo*lo)return K(0);if(square[0]>=hi*hi)return K(1);
+  const r=Math.sqrt(square[0]),z=unary(square,r,.5/r,-.25/(r**3)),u=(r-lo)/(hi-lo),f=u*(1-u);return unary(z,u*u*u*(10-15*u+6*u*u),30*f*f/(hi-lo),60*f*(1-2*u)/(hi-lo)**2);}
+ 
+ const [x,y,z]=coord,oy=sub(y,K(1/k)),turn=par.angle,roll=par.roll,ay=par.centerY;
+ const y1=sub(y,sc(cutoff(sum(product(x,x),product(oy,oy)),.312,.875),1/k-ay)),yy=sub(y1,K(ay));
+ const rr=sum(sum(product(x,x),product(yy,yy)),product(z,z)),clock=cutoff(rr,.36,.875);
+ function cs(v){return [unary(v,Math.cos(v[0]),-Math.sin(v[0]),-Math.cos(v[0])),unary(v,Math.sin(v[0]),Math.cos(v[0]),-Math.sin(v[0]))];}
+ const [C,S]=cs(sc(clock,roll)),[A,B]=cs(sc(clock,turn)),x1=sub(product(C,x),product(S,yy)),y2=sum(product(S,x),product(C,yy));
+ const x2=sum(product(A,x1),product(B,z)),z2=sub(product(A,z),product(B,x1)),co=Math.cos(turn),si=Math.sin(turn);
+ const transverse=sub(sc(x2,co),sc(z2,si)),rad=sum(product(transverse,transverse),product(y2,y2)),slide=sc(cutoff(rad,.36,.875),par.axial);
+ const xx=sum(x2,sc(slide,si)),zz=sum(z2,sc(slide,co)),outY=sum(y2,K(ay));
+ return rows.map((r,i)=>[xx[i],outY[i],zz[i]]);
+}
 function buildHuSeparatedCoreFilm(base,balanced,open,initial,seed,oldPoses,newPoses,matrix,phase,cfg={}){
  const ll=base.straight,B=base.bend,P=base.period,k=base.elbow;
- const turn=cfg.turningAxis?huScrewAxisSchedule(phase,k):null;
+ const sync=cfg.synchronizedKnots?huInterpolateOpeningAxis(cfg.synchronizedKnots,phase,k):null;
+ const turn=sync??(cfg.turningAxis?huScrewAxisSchedule(phase,k):null);
  const t=turn?turn.opening:Math.min(1,phase/.8),amp=turn?turn.amplitude:Math.max(0,(phase-.8)/.2), edge=(cfg.cut??.86)*B, near=.0589;
  const leftLimit=cfg.nearCompression??.09,rightLimit=cfg.farCompression??.19;
  if(leftLimit<=0||rightLimit<=0||rightLimit>=edge-.46*B)throw Error('invalid extension span');
  const sweep=huMovingSectionChart(base,initial,t),nchart=t===1?makeHuExplicitTerminalChart(base,initial,{amplitude:amp,width:near+leftLimit+.005,steps:100}):sweep.chart;
  const far=open(base,balanced,t*seed.options.pitch,.46),positive=cfg.ambientTurning&&turn;
- const oldFar=positive&&phase>.2?open(base,balanced,0,.46):null;
- const baseline=(s,v)=>positive?huInitialTurningMap(start(s,v),.2,k):start(s,v);
+ const oldFar=positive&&(sync?phase>0:phase>.2)?open(base,balanced,0,.46):null;
+ const baseline=(s,v)=>positive?(sync?huRigidExtensionAtBothCores(start(s,v),sync,k):huInitialTurningMap(start(s,v),.2,k)):start(s,v);
  const sample=(rows,u,key)=>{const j=rows.findIndex(r=>r[key]>=u),a=rows[Math.max(0,j-1)],b=rows[j],q=a===b?0:(u-a[key])/(b[key]-a[key]);return a.pose.map((v,i)=>v+q*(b.pose[i]-v));};
  const old=sample(oldPoses,t,'t'),fresh=sample(newPoses,phase,'clock'),U=matrix(old.slice(0,3)),V=matrix(fresh.slice(0,3)),center=[0,-.45,0];
  const yaw=t*seed.options.yaw,cy=Math.cos(yaw),sy=Math.sin(yaw),shift=t*seed.options.shift+(seed.options.shiftSine??0)*Math.sin(Math.PI*t);
  function rigid(a,isPoint){const h=isPoint?1:0;
-  if(turn){const c=Math.cos(turn.angle),s=Math.sin(turn.angle);return [c*a[0]+s*a[2],a[1]+h*(turn.centerY-1/k),-s*a[0]+c*a[2]];}
+  if(turn){const c=Math.cos(turn.angle),s=Math.sin(turn.angle),r=turn.roll??0,cc=Math.cos(r),ss=Math.sin(r),u=cc*a[0]-ss*(a[1]-h/k),v=ss*a[0]+cc*(a[1]-h/k),z=a[2]+h*(turn.axial??0);return [c*u+s*z,v+h*turn.centerY,-s*u+c*z];}
   const y=[cy*a[0]+sy*a[2],a[1]+h*shift,-sy*a[0]+cy*a[2]];
   const z=U.map((r,i)=>r[0]*y[0]+r[1]*y[1]+r[2]*y[2]+h*(old[3+i]-center[i]));
   return V.map((r,i)=>r[0]*z[0]+r[1]*z[1]+r[2]*z[2]+h*(fresh[3+i]+center[i]));
@@ -139,7 +164,7 @@ function buildHuSeparatedCoreFilm(base,balanced,open,initial,seed,oldPoses,newPo
  function coordinate(u,c,delta){const h=Math.tanh((u-c)/delta),p=1-h*h;return [c+delta*h,p,-2*h*p/delta];}
  return {at(vv){
   const v=vv===P?0:vv;
-  if(positive&&phase<=.2)return {at:s=>huInitialTurningMap(start(s,v),phase,k)};
+  if(positive&&!sync&&phase<=.2)return {at:s=>huInitialTurningMap(start(s,v),phase,k)};
   if((!turn&&t===0)||phase===0)return {at:s=>start(s,v)};
   if(v<=ll)return {at(s){const a=sweep.curve(s);return [[a.x,a.y,v-ll/2],[a.c,a.sn,0],[0,0,1],[-a.h*a.sn,a.h*a.c,0],[0,0,0],[0,0,0]];}};
   const side=v<=ll+B+ll/2?1:-1, u=side===1?v-ll:P-v;
@@ -150,7 +175,7 @@ function buildHuSeparatedCoreFilm(base,balanced,open,initial,seed,oldPoses,newPo
   const x=(u-near)/(edge-near),xx=x*x,x1=1-x, chi=xx*x*(10-15*x+6*xx),
       cp=side*30*xx*x1*x1/(edge-near),cpp=60*x*x1*(1-2*x)/((edge-near)*(edge-near));
   return {at(s){const n=remap(diff(nearJet(s,A[0],side),start(s,vn)),A[1],side*A[2]);
-   const before=fo?fo.at(s).map((a,i)=>[a[2],a[1]+(i===0?.112-1/k:0),-a[0]]):start(s,vf);
+   const before=fo?fo.at(s).map((a,i)=>sync?rigid(a,i===0):[a[2],a[1]+(i===0?.112-1/k:0),-a[0]]):start(s,vf);
    const b=remap(diff(f.at(s).map((a,i)=>rigid(a,i===0)),before),F[1],side*F[2]);
    const d=diff(b,n),z=baseline(s,v).map((r,i)=>r.map((a,j)=>a+n[i][j]+chi*d[i][j]));
    for(let j=0;j<3;j++){z[2][j]+=cp*d[0][j];z[4][j]+=cp*d[1][j];z[5][j]+=2*cp*d[2][j]+cpp*d[0][j];}
@@ -247,8 +272,8 @@ function fitHuTwoCoreWorld(t,where,partials,K,params={}){
 }
 
 
-function openHuTwoCoreMovie(data,turningAxis=false,ambientTurning=false){
- const {base,bal,open,initial,seed,J}=world.loadHuTransitionWorld(),cfg={cut:data.cut,turningAxis,ambientTurning};
+function openHuTwoCoreMovie(data,turningAxis=false,ambientTurning=false,synchronized=false){
+ const {base,bal,open,initial,seed,J}=world.loadHuTransitionWorld(),cfg={cut:data.cut,turningAxis,ambientTurning,synchronizedKnots:synchronized?data.synchronizedKnots:null};
  const gauge=(s,v)=>{const p=initial(v);return {J:p.J,vs:0,vz:1/p.H,w:v,ws:0,wv:1,wss:0,wsv:0,wvv:0};};
  const field=t=>buildHuSeparatedCoreFilm(base,bal,open,initial,seed,old,data.poses,huPoseMatrix,t,cfg);
  const select=(t,radial=173,longitude=19)=>priceHuSectionAt(base,seed,field(t),gauge,t,radial,longitude);
@@ -259,9 +284,10 @@ function openHuTwoCoreMovie(data,turningAxis=false,ambientTurning=false){
 }
 module.exports={makeHuVerifiedRegions,fitHuTwoRegionPose,buildHuSeparatedCoreFilm,openHuTwoCoreMovie,huResponseFrame,huShapeGradient,fitHuTwoCoreWorld};
 if(require.main===module){
- const cfg=require('../computations/20261212-hu-narrow-screw-poses-cross-feet-and-physical-annuli.json'),model=openHuTwoCoreMovie(cfg,process.argv.includes("--turning-axis"),process.argv.includes("--ambient-turning")),t=Number(process.argv[2]||1);
+ const cfg=require('../computations/20261212-hu-narrow-screw-poses-cross-feet-and-physical-annuli.json'),model=openHuTwoCoreMovie(cfg,process.argv.includes("--turning-axis"),process.argv.includes("--ambient-turning"),process.argv.includes("--synchronized")),t=Number(process.argv[2]||1);
  if(process.argv[3]==='cross'){const r=model.cross(t);console.log(JSON.stringify({t,ratios:r.final,pairs:r.pairs,paths:r.seams}));}
- else {const F=model.field(t),{base,seed,J}=model.world,g=model.gauge,layer=process.argv.includes("--turning-axis")?cfg.turningTerminalXYZ:cfg.terminalXYZ;
-  const fitted=t===1&&layer?applyHuTransitionWorld(base,F,g,J.bernsteinJets,layer.options,layer.result.c):F;
+ else {const F=model.field(t),{base,seed,J}=model.world,g=model.gauge,layer=process.argv.includes("--turning-axis")||process.argv.includes("--synchronized")?null:cfg.terminalXYZ;
+  let fitted=t===1&&layer?applyHuTransitionWorld(base,F,g,J.bernsteinJets,layer.options,layer.result.c):F;
+  if(layer&&t===1&&cfg.secondWorld)fitted=applyHuTransitionWorld(base,fitted,g,J.bernsteinJets,cfg.secondWorld.options,cfg.secondWorld.result.c);
   console.log(JSON.stringify(priceHuSectionAt(base,seed,fitted,g,t,173,19)));}
 }
