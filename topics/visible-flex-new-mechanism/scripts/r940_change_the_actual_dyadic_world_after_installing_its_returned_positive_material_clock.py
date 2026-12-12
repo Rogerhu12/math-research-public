@@ -79,7 +79,7 @@ def main():
            signed=guards,registered_fd=fd,wave_fd=wfd,selected=None,computed=[])
     save=lambda:(out/OUT).write_text(json.dumps(D));save()
     unit=2**32;core.DEN=unit
-    proposed=core.coupled_dual(K,tk,work,ties,origin,right,mask,(25,27),.0012,True,affine_weight=2.,world_den=den)
+    proposed=core.coupled_dual(K,tk,work,ties,origin,right,mask,(25,27),.0012,True,affine_weight=2.,world_den=den,smooth_fine=True)
     core.DEN=den;del work,ties,origin,right
     fields=[];keys=[[-1,0]];D['directions']=[];D['selection_tables']=[]
     for i,(field,meta) in enumerate(proposed):

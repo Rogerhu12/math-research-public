@@ -106,3 +106,9 @@ At an actual foot of a retained registered world let $G$ be the current and $G_0
 \phi_t(p+v)=p+v+a(t)(1-|v|^2/R^2)_+^4 Mv,\qquad 0\le a\le1.
 \]
 The two eigenvalues of the derivative of the radial vector cutoff are $(1-s)^4$ and $(1-s)^3(1-9s)$ for $s=|v|^2/R^2\le1$. Their absolute values are at most one; the interior minimum of the second is $-16/27$. Thus $\|M\|_F<1$ ensures a positive global diffeomorphism on the torus, independent of the support width. A time cutoff vanishing at zero keeps the original initial metric. Each terminal signed landmark is fixed if it is the exact center or lies outside the open disk, which is checked by rational squared distances. Any finite composition of these maps preserves the certified images, reach, initial diameter and both signed movements for the incoming positive chart. Only the newly measured registered tensor can decide whether a nonzero correction is accepted. [Disk map and exact support test](../scripts/r940_assemble_compact_periodic_material_jet_patches_at_the_actual_spacetime_tensor_peaks.py) and [whole-grid physical repricing](../scripts/r940_apply_actual_peak_centered_material_disk_corrections_to_the_certified_quintic_and_reprice_every_site.py).
+
+For the next physical correction the fine lattice uses a separable periodic five-point binomial filter $P$ on both material axes. If $S$ is the coarse cubic prolongation, $A$ the affine columns and $\gamma>0$ the fine weight, the physical covariance is
+\[
+SS^T+AA^T+\gamma(63PP^T+I)/64.
+\]
+The final identity term retains all fine Cartesian coordinate directions. Oscillating fine controls without a coarse or affine component receive less weight as their frequencies approach the two Nyquist rates. Every geometric and tensor derivative is applied to the resulting integrable three-coordinate world field. The same stencil appears on both sides of the tested adjoint, including on the spatially shared initial control block.

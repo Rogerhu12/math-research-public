@@ -157,10 +157,23 @@ def covariance(R,S,fine):
     return (coarse@coarse.T+fine*(R@R.T)).tocsr()
 
 
-def coupled_dual(K,tk,work,ties,origin,b,endpoint_mask,coarse,fine,free_marks,affine_weight=0.,world_den=None):
+def smooth_fine_lattice(shape):
+    def axis(n):
+        j=np.arange(n);shifts=(-2,-1,0,1,2);a=(1,4,6,4,1)
+        return coo_matrix((np.repeat(np.array(a)/16.,n),
+                           (np.tile(j,len(a)),np.concatenate([(j+d)%n for d in shifts]))),shape=(n,n)).tocsr()
+    return kron(eye(3,format='csr'),kron(axis(shape[0]),axis(shape[1]),format='csr'),format='csr')
+
+
+def coupled_dual(K,tk,work,ties,origin,b,endpoint_mask,coarse,fine,free_marks,affine_weight=0.,world_den=None,smooth_fine=False):
     # Riesz covariance S S^T + fine I has all physical Cartesian coefficient directions.
     spatial=parent.geom.Basis(parent.points(SH),*coarse,0).b[0].tocsr()
     S=kron(eye(3,format='csr'),spatial,format='csr')
+    fine_before=fine
+    if smooth_fine:
+        from scipy.sparse import hstack
+        S=hstack((S,np.sqrt(fine*(63./64))*smooth_fine_lattice(SH)),format='csr')
+        fine/=64.
     mask=np.tile(endpoint_mask.ravel(),3)
     def ambient(j):
         if not affine_weight:return None
@@ -253,7 +266,7 @@ def coupled_dual(K,tk,work,ties,origin,b,endpoint_mask,coarse,fine,free_marks,af
         data.append((field,dict(released=release,all_endpoint_coordinates=entire,rows=nr,physical_dimension=N*len(tk),coarse=list(coarse),fine=fine,
                          active=int(np.count_nonzero(opt.x>1e-12)),iterations=int(opt.nit),optimizer_status=int(opt.status),
                          projected_gradient=float(np.max(abs(projected))),largest_unscaled=maxsize,gain=gain,
-                         band_adjoint_discrepancy=float(err),symmetric_world_affine_weight=float(affine_weight))))
+                         band_adjoint_discrepancy=float(err),symmetric_world_affine_weight=float(affine_weight),fine_before_filter=float(fine_before),smooth_fine=bool(smooth_fine))))
     return data
 
 
