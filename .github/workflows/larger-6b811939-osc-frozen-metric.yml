@@ -1,4 +1,4 @@
-name: Freeze a single 393-clock physical movie and re-evaluate both sides of every shared clock
+name: Price every endpoint-fixed material clock after every differentiable rigid observation of the original trajectories
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -8,10 +8,14 @@ permissions:
   actions: read
 jobs:
   polar:
+    strategy:
+      fail-fast: false
+      matrix:
+        section: [0,1,2]
     runs-on: ubuntu-latest
-    timeout-minutes: 345
+    timeout-minutes: 70
     env:
-      OPENBLAS_CORETYPE: 'Haswell'
+      SECTION: ${{ matrix.section }}
       OPENBLAS_NUM_THREADS: '2'
       OMP_NUM_THREADS: '2'
     steps:
@@ -37,19 +41,7 @@ jobs:
           run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - uses: actions/download-artifact@v4
-        with:
-          name: actual-secant-movie-3
-          run-id: 48946298906
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data/seed
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: refined-real-clock-*
-          run-id: 48955085346
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/upper
-      - name: Restore the immutable whole-sphere evaluator for physical time stepping
+      - name: Restore the fixed native time and material derivatives
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
@@ -63,68 +55,180 @@ jobs:
           s=Path('native.yml').read_text().split("cat > minimax.py <<'SPHERE'\n",1)[1].split('\n          SPHERE\n',1)[0]
           Path('minimax.py').write_text(textwrap.dedent(s)+'\n')
           RESTORE
-          cat > canonical.py <<'PAIR'
+          cap=45931f2b2ad2fda92aee04bfc60ac44c14eafd2f
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$cap"
+          git -C "$RUNNER_TEMP/readout-repo" show "$cap:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > cap.yml
+          python - <<'CAPSOURCE'
+          import textwrap
           from pathlib import Path
-          import numpy as np,json,hashlib
+          s=Path('cap.yml').read_text().split("cat > cap_physical.py <<'CAPPHYSICAL'\n",1)[1].split('\n          CAPPHYSICAL\n',1)[0]
+          Path('cap_physical.py').write_text(textwrap.dedent(s)+'\n')
+          CAPSOURCE
+          python -m pip install --quiet --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          rev=702e1858b50e553a901a881e54a36f879e05b930
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/readout-repo" show "$rev:.github/workflows/larger-6b811939-osc-frozen-metric.yml" > signed.yml
+          python - <<'NATIVE'
+          import textwrap
+          from pathlib import Path
+          s=Path('signed.yml').read_text().split("cat > signed_integral.py <<'SIGNED'\n",1)[1].split('\n          SIGNED\n',1)[0]
+          s=textwrap.dedent(s)
+          a=s.index('# Q is the exactly specified');b=s.index('def norm(');c=s.index('def integrate(',b)
+          s=(s[:a]+s[b:c]).replace('NR=768;NQ=384','NR=320;NQ=224').replace('assert nm<=60','assert nm<=130')
+          Path('originaljets.py').write_text(s)
+          NATIVE
+          cat > clockprice.py <<'CLOCKPRICE'
+          from pathlib import Path
+          from fractions import Fraction as Q
+          from functools import lru_cache
+          from math import comb
+          import json,hashlib,importlib,math,os
+          import numpy as np
+          from flint import arb,ctx
+          import originaljets as X
+          import cap_physical as A
           import minimax as M
-          def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
-          def interp(t,kn,co):
-              j=min(len(kn)-2,max(0,int(np.searchsorted(kn,t,side='right')-1)));a=0 if t==kn[j] else 1 if t==kn[j+1] else (t-kn[j])/(kn[j+1]-kn[j])
-              return (1-a)*co[j]+a*co[j+1]
+          ctx.prec=384;S=X.S;ex=X.ex;Z=arb(0)
+          def rational(q):return arb(q.numerator)/q.denominator
+          def cardinal(t0,t):
+              x=list(map(lambda x:Q.from_float(float(x)),t0));v=Q.from_float(float(t));w=[Q((-1)**j,2 if j in (0,len(x)-1) else 1) for j in range(len(x))]
+              if v in x:
+                  i=x.index(v);d=[w[k]/(w[i]*(x[i]-x[k])) if k!=i else Q(0) for k in range(len(x))];d[i]=-sum(d)
+              else:
+                  b=[wi/(v-xi) for wi,xi in zip(w,x)];d0=[c/sum(b) for c in b];q=sum(c/(v-xi) for c,xi in zip(d0,x));d=[c*(q-1/(v-xi)) for c,xi in zip(d0,x)]
+              assert sum(d)==0
+              return list(map(rational,d))
+          def olddot(t,side):
+              edges=S.yk if side else S.xk;s=min(2,np.searchsorted([0.,.25,.75,1.],t,side='right')-1)
+              a,b=map(lambda x:Q.from_float(float(x)),[0.,.25,.75,1.][s:s+2]);u=(Q.from_float(float(t))-a)/(b-a)
+              def bern(m,j):return Q(0) if j<0 or j>m else comb(m,j)*u**j*(1-u)**(m-j)
+              raw=[Q.from_float(float(v))*bern(25,k) for k,v in enumerate(S.wt[s])]
+              draw=[Q.from_float(float(v))*25*(bern(24,k-1)-bern(24,k))/(b-a) for k,v in enumerate(S.wt[s])]
+              total=sum(raw);ds=sum(draw);w=[rational((d*total-r*ds)/total**2) for r,d in zip(raw,draw)];assert abs(sum(w))<arb('1e-60')
+              def face(j):
+                  seam=not side and j==len(edges)-1;C=S.V0[s,:,-1] if seam else (S.V0 if side else S.U0)[s,:,j]
+                  out={}
+                  for i in range(3):
+                      for m in range(int(i!=2),26,2):
+                          z=[sum((wi*ex(C[k,h,m,i]) for k,wi in enumerate(w)),Z) for h in range(3)]
+                          if seam:
+                              f,sr=map(ex,S.seam);z=[z[0],f*z[1],f*f*z[2]+sr*z[1]]
+                          out[i,m]=z
+                  return out
+              @lru_cache(maxsize=5)
+              def local(j):
+                  a,b=face(j),face(j+1);h=ex(edges[j+1])-ex(edges[j]);return {i:X.p5(y,b[i],h) for i,y in a.items()}
+              return local
+          def native(t,side,d=0):
+              L=S.position_space(59,57,32);w=A.weights
+              if d:A.weights=cardinal
+              try:glob=A.model([t],L)[0] if side else X.shoulder(t,L)
+              finally:A.weights=w
+              return glob,olddot(t,side) if d else X.old(t,side)
+          def series(z,u,scale,cheb):
+              if not cheb:
+                  p=Z;dp=Z
+                  for v in reversed(z):dp=dp*u+p;p=p*u+v
+                  return p,dp/scale
+              pp=[arb(1),u];dd=[Z,arb(1)]
+              for k in range(2,len(z)):
+                  dd.append(2*pp[-1]+2*u*dd[-1]-dd[-2]);pp.append(2*u*pp[-1]-pp[-2])
+              return sum((a*b for a,b in zip(z,pp)),Z),sum((a*b for a,b in zip(z,dd)),Z)*2/scale
+          def jets(data,r,q,side):
+              g,fn=data;edges=S.yk if side else S.xk;j=min(len(edges)-2,np.searchsorted(edges,r,side='right')-1)
+              rr=ex(r);s=ex(edges[-1]);a=ex(edges[j]);h=ex(edges[j+1])-a;z=(rr-a)/h;v=rr/s if side else 2*rr/s-1
+              out=[[Z]*3 for i in range(3)]
+              for o,b,unit,ch in ((g,v,s,not side),(fn(j),z,h,False)):
+                  for (i,m),p in o.items():
+                      angle=ex(q)*m;cs=angle.cos();sn=angle.sin();f,d=(sn,m*cs) if i==1 else (cs,-m*sn)
+                      val,dr=series(p,b,unit,ch)
+                      for j,a in enumerate((f*val,f*dr,d*val)):out[j][i]+=a
+              return out
+          def dot(a,b):return sum((p*q for p,q in zip(a,b)),Z)
+          def ig(j):
+              u,v=j[1:];return [dot(u,u),dot(u,v),dot(v,v)]
+          def report(D,t,side,x,q):
+              init,raw,vel=D;i=jets(init,x,q,side);j=jets(raw,x,q,side);V=jets(vel,x,q,side)[0]
+              g=ig(i);h=ig(j);aa=1/g[0].sqrt();cc=1/(g[2]-g[1]**2/g[0]).sqrt();bb=-g[1]/g[0]*cc
+              def wh(a):
+                  x,y,z=a;return [aa*aa*x,aa*(bb*x+cc*y),bb*bb*x+2*bb*cc*y+cc*cc*z]
+              p,b,r=wh([a-b for a,b in zip(h,g)]);av=dot(j[1],V);bv=dot(j[2],V);u=aa*av;v=bb*av+cc*bv;s=dot(V,V);assert s>0
+              # R=s(g0-B); trace/determinant evaluation in Arb retains the small eigenvalue.
+              A0=u*u-s*p;B0=u*v-s*b;C0=v*v-s*r
+              eig=(A0+C0-((A0-C0)**2+4*B0**2).sqrt())/(2*s);dist=abs(eig)*1e9
+              return dict(t=t,side=side,native=x,q=q,speed_sq=[X.A.low(s),X.A.hi(s)],signed_min=[X.A.low(eig*1e9),X.A.hi(eig*1e9)],distance_ppb=[X.A.low(dist),X.A.hi(dist)])
+          def ortho(j,g):
+              a=1/g[0].sqrt();c=1/(g[2]-g[1]**2/g[0]).sqrt();b=-g[1]/g[0]*c
+              return [[a*v for v in j[1]],[b*u+c*v for u,v in zip(j[1],j[2])]]
+          def query(D,side,x,q):
+              ini,raw,vel=D;g=ig(jets(ini,x,q,side));f=jets(raw,x,q,side);v=jets(vel,x,q,side)[0];a,b=ortho(f,g);P=f[0]
+              A=dot(a,a)-1;C=dot(b,b)-1;B=dot(a,b);det=A*C-B*B
+              exs=[[v],[ [arb(int(i==j)) for j in range(3)] for i in range(3)],[[Z,-P[2],P[1]],[P[2],Z,-P[0]],[-P[1],P[0],Z]]]
+              n=[];d=[]
+              for vec in exs[0]+exs[1]+exs[2]:
+                  y=dot(vec,a);z=dot(vec,b);dv=dot(vec,vec)
+                  n.append((det*dv-C*y*y+2*B*y*z-A*z*z)*10**9);d.append(dv)
+              return n,d
+          def pick(t):
+              from scipy.optimize import linprog
+              x=np.unique(np.r_[M.nodes(144,2,.291,.00017),.01359562408834485,1.3969001680482642,2.035668422552843]);q=np.unique(np.r_[0.,.0002,(np.arange(93)+.381)*np.pi/(2*93),np.pi/2])
+              L,cv,_,_=M.V.geometry();h=2**-19
+              def pose(s):return M.row_grid(M.FullSurface(L,cv,s),x,q)
+              f=pose(t);ref=pose(0.);vel=((pose(t+h)[:,:,0]-pose(t-h)[:,:,0])/(2*h)).reshape(-1,3)
+              J0=ref[:,:,1:3].reshape(-1,2,3);W=np.linalg.inv(np.linalg.cholesky(J0@J0.swapaxes(-1,-2)));J=W@f[:,:,1:3].reshape(-1,2,3)
+              X0=W@J0;R=J@J.swapaxes(-1,-2)-X0@X0.swapaxes(-1,-2)
+              P=f[:,:,0].reshape(-1,3);N=len(P);basis=np.broadcast_to(np.eye(3),(N,3,3));vec=np.concatenate((vel[:,None],basis,np.cross(basis,P[:,None])),axis=1)
+              uv=np.einsum('nkj,nij->nki',vec,J);y,z=uv.transpose(2,0,1);a,b,c=R[:,0,0,None],R[:,0,1,None],R[:,1,1,None]
+              den=(vec*vec).sum(-1);num=((a*c-b*b)*den-c*y*y+2*b*y*z-a*z*z)*1e9
+              scale=1/np.maximum(1,den.max(axis=1));N=len(num)
+              # A small active set is refined by the largest inequality violations on the complete spatial screening grid.
+              def test(price,active):
+                  U=np.r_[(num-price*1.00000002*den)*scale[:,None],(-num-price*1.00000002*den)*scale[:,None]]
+                  ids=set(active)
+                  for count in range(32):
+                      ix=np.array(sorted(ids));H=U[ix]
+                      lp=linprog(np.r_[np.zeros(7),1],A_ub=np.c_[H,-np.ones(len(H))],b_ub=np.zeros(len(H)),A_eq=[np.r_[np.ones(7),0]],b_eq=[1],bounds=[(0.,1.)]*7+[(None,None)],method='highs',options={'dual_feasibility_tolerance':1e-9,'primal_feasibility_tolerance':1e-9})
+                      assert lp.success
+                      vv=U@lp.x[:7];mx=vv.max()
+                      if mx<lp.fun+2e-8:break
+                      ids.update(np.argpartition(vv,-12)[-12:].tolist())
+                  return lp,ix,ids
+              ids=set(np.unique(np.arange(0,2*N,max(1,N//24))).tolist());lo,hi=0.,4.
+              for _ in range(17):
+                  m=(lo+hi)/2;lp,ix,ids=test(m,ids)
+                  if lp.fun>5e-8:lo=m
+                  else:hi=m
+              target=float(np.floor(.98*lo*2**22)/2**22);lp,ix,ids=test(target,ids);marg=-lp.ineqlin.marginals;result=[]
+              for i,fv in zip(ix,marg):
+                  if fv<1e-12:continue
+                  k=int(i%N);nr,nq=np.unravel_index(k,(len(x),len(q)));side=int(x[nr]>S.X)
+                  point=float(M.meridian_radius(np.array([x[nr]]))[0][0]) if side else float(x[nr])
+                  result.append([side,point,float(q[nq]),1 if i<N else -1,int(np.rint(fv*scale[k]*2**46))])
+              return dict(t=t,target=target,screen=lo,slack=float(lp.fun),rows=result)
+          def certify(p):
+              t=p['t'];ds=[(native(0.,side),native(t,side),native(t,side,1)) for side in (0,1)]
+              margins=[Z]*7;rows=[];price=ex(p['target']);normalize=sum(v[-1] for v in p['rows']);assert normalize>0
+              for side,x,q,sign,w in p['rows']:
+                  n,d=query(ds[side],side,x,q);rat=arb(w)/normalize;row=[sign*a-price*arb('1.00000002')*b for a,b in zip(n,d)]
+                  margins=[a+rat*b for a,b in zip(margins,row)]
+                  rows.append(dict(side=side,coordinate=x,q=q,sign=sign,integer_weight=w,numerator_ppb=[[X.A.low(v),X.A.hi(v)] for v in n],denominator=[[X.A.low(v),X.A.hi(v)] for v in d]))
+              vals=[[X.A.low(v),X.A.hi(v)] for v in margins];passed=all(v>0 for v in margins)
+              return dict(t=t,passed=passed,lower_ppb=p['target'] if passed else 0.,screen=p['screen'],dual_columns=vals,rows=rows)
           def main():
-              root=Path('../upper');files=sorted(root.rglob('refined-movie-part-*.npz'));assert len(files)==12
-              first={};second={};cost={};seams=[];source=[];deltas=[]
-              for i,f in enumerate(files):
-                  z=np.load(f);report=json.loads(f.with_suffix('.json').read_text());assert report['controls']==sha(f) and report['part']==i and list(z['spaces'])==[165,40,209,47]
-                  t1=z['old_knots'];t2=z['fine_knots'];c=z['stage1'];v=z['stage2'];assert np.array_equal(t2[::2],t1)
-                  if i:
-                      t=float(t1[0]);assert t in first and t in second;seams.append(t);deltas.append([t,float(abs(first[t]-c[0]).max()),float(abs(second[t]-v[0]).max())])
-                  for t,cc in zip(t1,c):first.setdefault(float(t),cc)
-                  for t,cc in zip(t2,v):second.setdefault(float(t),cc)
-                  for row in report['knots']:
-                      if row['stage']==2:cost.setdefault(row['t'],row['untouched_grid'])
-                  for r in report['off']:cost.setdefault(r['t'],r['methods'])
-                  source.append([sha(f),sha(f.with_suffix('.json'))])
-              k=np.array(sorted(first));t=np.array(sorted(second));assert len(k)==197 and len(t)==393 and np.array_equal(t[::2],k)
-              C=np.array([first[a] for a in k]);V=np.array([second[a] for a in t]);del first,second
-              s=np.load('seed/secant-movie-3.npz');n,m=int(s['n']),int(s['m']);assert np.array_equal(k,s['knots']);G=s['feedback'].swapaxes(1,2)
-              f=Path('canonical-physical-393.npz');np.savez_compressed(f,old_knots=k,fine_knots=t,stage1=C,stage2=V,spaces=[165,40,209,47])
-              L,cv,_,_=M.V.geometry();F0=M.FullSurface(L,cv,0.);Q=np.pi/2
-              xx=np.unique(np.r_[M.nodes(307,2,.713,.000119),M.nodes(479,1,.293,.000137),np.geomspace(.000019,.098,39),M.S.X])
-              qq=np.r_[0.,.00020,(np.arange(171)+.647)*Q/171,Q];ref=M.row_grid(F0,xx,qq)
-              def audit(y):
-                  e=M.gram(y,ref)[0]*1e9;i,j=np.unravel_index(e.argmax(),e.shape)
-                  return [float(e[i,j]),float(xx[i]),float(qq[j]),float(M.stats(y,ref)['curvature'])]
-              check=set()
-              for v in seams:
-                  n1=int(np.searchsorted(t,v));assert t[n1]==v
-                  for j in range(n1-2,n1+2):
-                      l,h=t[j:j+2];check.update(float(z) for z in (l,h,l+.323*(h-l),l+.784*(h-l)))
-              for it,now in enumerate(sorted(check)):
-                  assert now in cost
-                  ft=M.FullSurface(L,cv,now);b=M.Anchored(F0,ft,M.affine(L,cv,now))
-                  for j,row in enumerate(b.coeff):
-                      for h in range(3):
-                          if j>128 or j%2!=int(h!=2):row[:,h]=0
-                          elif h==1:row[:,h]=1j*row[:,h].imag
-                          else:row[:,h]=row[:,h].real
-                  b.coeff[:,0,2]=0;b.coeff[:,1,:2]=0
-                  y=b.grid(xx,qq)+M.displacement(xx,qq,interp(now,k,G),n,m);a=audit(y)
-                  y+=M.displacement(xx,qq,interp(now,k,C),165,40);v=audit(y)
-                  y+=M.displacement(xx,qq,interp(now,t,V),209,47);cost[now]=[a,v,audit(y)]
-                  if not it%20:print('CANONICALTRUECHECK',it,len(check),now,cost[now],flush=True)
-              assert len(cost)==1177
-              p=Path('canonical-fixed-refinements.json');mx=[max((v[i][0],k,v[i]) for k,v in cost.items()) for i in range(3)]
-              d=dict(maximum=mx,knots=len(t),off=len(cost)-len(t),rechecked=len(check),resolution=[len(xx),len(qq)],seams=deltas,control_sha256=sha(f),sources=source)
-              p.write_text(json.dumps(d,separators=(',',':'))+'\n');print('CANONICAL_FULL_FIXED_METRIC',d,sha(p),flush=True)
-          main()
-          PAIR
-          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          python -u canonical.py
+              import sys
+              part=int(os.environ['SECTION']);t=(.015225383132953851,.5,.7566990905482439)[part]
+              if sys.argv[1]=='pick':
+                  p=pick(t);Path('rigid-clock-picks.json').write_text(json.dumps(p));print('MIRROR_CLOCK_SCREEN',p,flush=True);return
+              p=certify(json.loads(Path('rigid-clock-picks.json').read_text()))
+              f=Path('rigid-clock-%d.json'%part);f.write_text(json.dumps(p,separators=(',',':'))+'\n')
+              print('DIRECTED_ALL_RIGID_CLOCK_PRICE',part,t,p['passed'],p['lower_ppb'],len(p['rows']),p['dual_columns'],hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main()
+          CLOCKPRICE
+          python -u clockprice.py pick
+          python -u clockprice.py certify
       - uses: actions/upload-artifact@v4
         with:
-          name: canonical-393-physical-position-movie
+          name: true-rigid-observer-clock-${{ matrix.section }}
           path: |
-            ${{ runner.temp }}/data/canonical-fixed-refinements.json
-            ${{ runner.temp }}/data/canonical-physical-393.npz
-            ${{ runner.temp }}/data/canonical.py
+            ${{ runner.temp }}/data/rigid-clock-*.json
+            ${{ runner.temp }}/data/clockprice.py
