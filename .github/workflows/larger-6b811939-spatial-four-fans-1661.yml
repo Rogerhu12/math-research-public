@@ -14,7 +14,7 @@ jobs:
       fail-fast: false
       max-parallel: 2
       matrix:
-        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]
+        part: [0,1,2,3,4,5]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -34,253 +34,116 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: new-fit-input
-          run-id: 48899753979
+          name: twelve-joint-source
+          run-id: 48892791780
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - name: Enclose the signed angular Gram and its first two radial derivatives on every original chart
+      - name: Certify the actual complete-angle stereographic chart from the fixed initial tangent
         env:
           PART: ${{ matrix.part }}
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cat > angular_jet.py <<'SIGNED_ANGULAR'
-          """True R2151 native Fourier/Cartesian enclosures for a complete finite-distance Cauchy comparison."""
+          cat > rational_ring.py <<'RATIONAL'
+          """Sign and position enclosures on the R2151 material sphere, including every original time and spatial root."""
           from pathlib import Path
-          from fractions import Fraction
-          from math import comb,factorial
-          import sys,hashlib,json
+          import json,hashlib,sys
           import numpy as np
-          from flint import arb,arb_mat,ctx
-          import fixed_local as S
-          import three as T
-          L,curve,_,_=T.geometry()
-          ctx.prec=440
-          def ex(x):
-              if isinstance(x,arb):return x
-              a,b=float(x).as_integer_ratio();return arb(a)/b
-          def fp(a):return (float(np.nextafter(float(a.lower()),-np.inf)),float(np.nextafter(float(a.upper()),np.inf)))
+          import whole as H
+          def halve(w,M):
+              w=np.asarray(w,dtype=float);p=M.copy();l=[];r=[];wl=[];wr=[]
+              while len(w):
+                  l.append(p[0]);r.append(p[-1]);wl.append(w[0]);wr.append(w[-1])
+                  d=w[1:]+w[:-1]
+                  p=(w[:-1,None]*p[:-1]+w[1:,None]*p[1:])/d[:,None];w=.5*d
+              return [(np.array(wl),np.array(l)),(np.array(wr[::-1]),np.array(r[::-1]))]
+          def matrices(w,depth):
+              w=np.array(w,dtype=float);ms=[(w,np.eye(len(w)))]
+              for i in range(depth):ms=[a for v,m in ms for a in halve(v,m)]
+              for v,m in ms:assert np.all(m>=0.) and max(abs(m.sum(axis=1)-1.))<3.e-12
+              return [m for v,m in ms]
+          def lo(x):return np.nextafter(x,-np.inf)
+          def hi(x):return np.nextafter(x,np.inf)
+          def add(a,b):return (lo(a[0]+b[0]),hi(a[1]+b[1]))
+          def sub(a,b):return (lo(a[0]-b[1]),hi(a[1]-b[0]))
+          def prod(a,b):
+              c=np.array([a[i]*b[j] for i in range(2) for j in range(2)])
+              return (lo(c.min(axis=0)),hi(c.max(axis=0)))
+          def sq(a):
+              l,h=a;return (np.maximum(0.,lo(np.where((l<=0.)&(h>=0.),0.,np.minimum(l*l,h*h)))),hi(np.maximum(l*l,h*h)))
+          def dot(a,b):
+              c=prod(a,b);return add(add((c[0][...,0],c[1][...,0]),(c[0][...,1],c[1][...,1])),(c[0][...,2],c[1][...,2]))
+          def cross(a,b):
+              l=[];h=[]
+              for i,j in ((1,2),(2,0),(0,1)):
+                  v=sub(prod((a[0][...,i],a[1][...,i]),(b[0][...,j],b[1][...,j])),prod((a[0][...,j],a[1][...,j]),(b[0][...,i],b[1][...,i])))
+                  l.append(v[0]);h.append(v[1])
+              return np.stack(l,-1),np.stack(h,-1)
           
-          def ur(x):return np.nextafter(np.asarray(x,dtype=float)*(1+1.e-12)+1.e-250,np.inf)
-          def midpoint(x):
-              y=float(x.mid());return y,fp(abs(x-ex(y)))[1]
-          def lebesgue(kn):
-              X=[ex(z) for z in kn];ws=[arb((-1)**i)/(2 if i in (0,len(kn)-1) else 1) for i in range(len(kn))]
-              lam=0.
-              for j in range(len(X)-1):
-                  h=X[j+1]-X[j]
-                  for k in range(32):
-                      z=(arb(2*k+1)+arb(0,1))/64;t=X[j]+h*z
-                      coeff=[(1-z)*ws[i] if i==j else -z*ws[i] if i==j+1 else ws[i]*h*z*(1-z)/(t-x) for i,x in enumerate(X)]
-                      bound=sum(map(abs,coeff))/abs(sum(coeff))
-                      assert bound.is_finite() and bound<20
-                      lam=max(lam,fp(bound)[1])
-              return lam
-          def card(t,x):
-              a=[arb(1)]
-              for y in x:a.append(a[-1]*(t-y))
-              pre=arb(1)
-              for k in range(len(x)-1,-1,-1):
-                  a[k]=a[k]*pre*((-1)**k)/(2 if k in (0,len(x)-1) else 1);pre*=t-x[k]
-              den=sum(a[:-1]);p=[v/den for v in a[:-1]];assert sum(map(abs,p))<10
-              return p
-          def timetab(sl,tts):
-              nt=768;old=list(map(ex,S.told));fine=list(map(ex,tts));w=list(map(ex,S.wt[sl]));a,b=map(ex,(0.,.25,.75,1.)[sl:sl+2])
-              t=np.zeros((nt+2,141));t[0,[26,27,44]]=1.;err=0.
-              for j in range(nt+1):
-                  u=(1-(j*arb.pi()/nt).cos())/2;p=[ww*comb(25,k)*u**k*(1-u)**(25-k) for k,ww in enumerate(w)];z=a+(b-a)*u
-                  v=[h/sum(p) for h in p]+[arb(0)]+card(z,old)+card(z,fine)
-                  for k,x in enumerate(v):
-                      t[j+1,k],e=midpoint(x);err=max(err,e)
-              assert err<3.e-16
-              return t
-          def angles(n):
-              tab=np.empty((2,58,n+1));mx=0.
-              for m in range(58):
-                  for j in range(n+1):
-                      q=arb(int(m*j))*arb.pi()/(2*n)
-                      for h,y in enumerate((q.cos(),q.sin())):
-                          tab[h,m,j],e=midpoint(y);mx=max(mx,e)
-              assert mx<2.e-16;return tab
-          def radialvals(K,n):
-              out=np.empty((n+1,K+1));err=0.
-              for j in range(n+1):
-                  z=(arb(j)*arb.pi()/n).cos()
-                  for k in range(K+1):
-                      out[j,k],e=midpoint(z**k);err=max(err,e)
-              assert err<2.e-16;return out
-          def sumtimebound(v):
-              # Each scalar time dependence is convex-native plus two rational cardinal families with l1 norm <10.
-              return ur(v[:27].max(axis=0)+10*v[27:44].max(axis=0)+10*v[44:].max(axis=0))
-          def convert(D,M,K,disk):
-              # columns of the T-coefficient maps for each radial/angular derivative
-              if not disk:
-                  a=[[int(i<l and (l-i)%2==1)*(1 if not i else 2)*l for l in range(D+1)] for i in range(D+1)]
-                  b=[[M*int(i==l) for l in range(D+1)] for i in range(D+1)]
-                  return arb_mat(a)*(2/ex(S.X)),arb_mat(b)
-              s=max(M+2*(K-1),1)
-              a=[[0]*K for i in range(s)]
-              b=[[0]*K for i in range(s)]
-              for j in range(K):
-                  # p(z)= sum_{u=0}^j binom(j,u) binom(j+m,j-u) (z-1)^(j-u) z^u
-                  for u in range(j+1):
-                      g=comb(j,u)*comb(j+M,j-u)
-                      for v in range(j-u+1):
-                          h=M+2*(u+v)
-                          if not h:continue
-                          A=g*comb(j-u,v)*(-1)**(j-u-v)
-                          L=h-1
-                          for w in range(L//2+1):
-                              l=L-2*w
-                              U=A*comb(L,w)*(1 if not l else 2)*(1<<(s-L))
-                              a[l][j]+=h*U;b[l][j]+=M*U
-              c=(arb(1)/(1<<s))/ex(S.geom.R)
-              return arb_mat(a)*c,arb_mat(b)*c
-          def corrections(disk):
-              with np.load('fine/coupled-state.npz') as f:
-                  fine=f['U'].copy();ticks=f['t'].copy()
-              value=np.zeros((114,3,58,120));error=np.zeros_like(value)
-              for B,D,Z,off in ((S.L0,S.d,S.zinit.reshape(1,-1),0),(S.Lo,S.Do,S.zold,1),(L,59,fine,17)):
-                  st=0
-                  for h in range(3):
-                      for m in S.modes(B,h):
-                          M=B[m];k=M.shape[0]-D-1;n=M.shape[1]
-                          if m!=0:
-                              sub=M[D+1:] if disk else M[:D+1]
-                              zz=arb_mat([[ex(y) for y in row] for row in Z[:,st:st+n]])
-                              base=arb_mat([[ex(y) for y in row] for row in sub])
-                              conv=convert(D,m,k,disk)[1]
-                              dense=zz*base.transpose()*conv.transpose()
-                              for i,row in enumerate(dense.tolist()):
-                                  for s,y in enumerate(row):
-                                      value[off+i,h,m,s],error[off+i,h,m,s]=midpoint(y)
-                          st+=n
-                  assert st==Z.shape[1]
-              return value,error,ticks
+          def controls(a,qtab):
+              nr=a.shape[1];A=np.empty((12,26,51,nr,3))
+              for c in range(3):
+                  H=qtab[int(c!=1)]
+                  A[:,:,:,:,c]=(a[:,:,2,c]@H.T).reshape(26,nr,12,51).transpose(2,0,3,1)
+              assert np.max(np.abs(A))<100.
+              return A
           
-          def native_coefficients(slab,disk,j,kn):
-              # For noncentral disk cells P_d / D^(d+1) is the dth physical radial derivative
-              # of the native Q=Fq/r; both its numerator and its small difference are formed in Arb.
-              left,right=map(ex,kn[j:j+2]);span=right-left;hp=span/2;mid=(left+right)/2
-              den1=hp/mid if disk and j else arb(0)
-              b=np.zeros((3,27,3,58,6));er=np.zeros_like(b)
-              body=S.V0 if disk else S.U0;sa,sb=map(ex,S.seam)
-              for ti in range(27):
-                  s,k=(slab,ti) if ti<26 else (0,0)
-                  for m in range(1,26):
-                      for a in ([0,1] if m%2 else [2]):
-                          y,d,dd=map(ex,body[s,k,j,:,m,a])
-                          if not disk and j+2==len(S.xk):
-                              Y,vr,vrr=map(ex,S.V0[s,k,-1,:,m,a]);d1=sa*vr;dd1=sa*sa*vrr+sb*vr
-                          else:Y,d1,dd1=map(ex,body[s,k,j+1,:,m,a])
-                          B=d*span;C=dd*span**2/2;v=Y-y-B-C;w=d1*span-B-2*C;z=dd1*span**2/2-C
-                          word=[m*x for x in (y,B,C,10*v-4*w+z,-15*v+7*w-2*z,6*v-3*w+z)]
-                          if disk and j==0:
-                              assert y==0
-                              word=[a0/span for a0 in word[1:]]
-                          elif disk:word=[a0/mid for a0 in word]
-                          p=[sum(word[i]*comb(i,l)/2**i for i in range(l,len(word))) for l in range(len(word))]
-                          for d in range(3):
-                              for l,val in enumerate(p):b[d,ti,a,m,l],er[d,ti,a,m,l]=midpoint(val)
-                              dp=[(l+1)*p[l+1]/hp for l in range(len(p)-1)]+[arb(0)]
-                              p=[dp[l]+(den1*dp[l-1] if l else arb(0))-(d+1)*den1/hp*p[l] for l in range(len(p))]
-              return b,er,den1
+          def rect(v,M,R):
+              u=np.einsum('ij,tjrs->tirs',M,v,optimize=True)
+              return np.einsum('ij,tqjs->tqis',R,u,optimize=True)
           
-          def translated(left,right,edge,disk):
-              hp=(right-left)/2;mid=(left+right)/2
-              c=mid/edge if disk else 2*mid/edge-1
-              w=hp/edge if disk else 2*hp/edge
-              prev=[arb(1)];cur=[c,w];words=[prev,cur]
-              for n in range(2,120):
-                  p=[arb(0)]*(n+1)
-                  for l,z in enumerate(cur):p[l]+=2*c*z;p[l+1]+=2*w*z
-                  for l,z in enumerate(prev):p[l]-=z
-                  prev,cur=cur,p;words.append(cur)
-              A=np.zeros((3,120,120));E=np.zeros_like(A)
-              for n,p in enumerate(words):
-                  for d in range(3):
-                      for i in range(d,n+1):
-                          coeff=p[i]*(factorial(i)//factorial(i-d))/hp**d
-                          A[d,n,i-d],E[d,n,i-d]=midpoint(coeff)
-              return A,E
+          def mag_upper(l,h):
+              return float(hi(np.sqrt(np.sum(np.maximum(abs(l),abs(h))**2))+1.e-12))
           
-          def bound(vnative,vc):
-              return ur(vnative.max(axis=0)+10*vc[:17].max(axis=0)+10*vc[17:].max(axis=0))
+          def mag_lower(l,h):
+              return max(0.,float(lo(np.sqrt(np.sum(np.maximum(0.,np.maximum(l,-h))**2)))-1.e-12))
           
-          def one(j,sl,disk,kn,V,E,T,Q):
-              left,right=map(ex,kn[j:j+2])
-              base,be,delta=native_coefficients(sl,disk,j,kn)
-              A,ae=translated(left,right,ex(kn[-1]),disk)
-              C=V@A[:,None,None];ce=ur((abs(V)+E)@ae[:,None,None]+E@abs(A[:,None,None])+2.e-13*(abs(V)@abs(A[:,None,None])))
-              # numpy broadcasting gives (d,time,h,m,radial power). Each radial denominator is positive.
-              assert C.shape==(3,114,3,58,120)
-              lo=fp(1-abs(delta))[0];hi=fp(1+abs(delta))[1];assert lo>0
-              mag=[];coeff=[];tail=[]
-              for d in range(3):
-                  factor=(1./lo)**(d+1)*(1+2.e-14)
-                  mag.append(float(bound((abs(base[d])+be[d]).sum(axis=(2,3))*factor,(abs(C[d])+ce[d]).sum(axis=(2,3))).max()))
-                  coeff.append(float(bound(be[d].sum(axis=(2,3))*factor,ce[d].sum(axis=(2,3))).max()))
-              for K in (7,9,12,16,22):
-                  tail=[float(bound(np.zeros((27,3)),(abs(c[:,:,:,K+1:])+e[:,:,:,K+1:]).sum(axis=(2,3))).max()) for c,e in zip(C,ce)]
-                  if max(tail)<2.e-11:break
-              nr=4*(K+2);X=radialvals(K,nr);nd=len(X)
-              # Arb at each radial node also certifies all rational table roundoffs.
-              den=np.zeros((3,nd));dt=0.
-              for ir in range(nd):
-                  u=(arb(ir)*arb.pi()/nr).cos()
-                  for d in range(3):
-                      den[d,ir],er=midpoint(1/(1+delta*u)**(d+1));dt=max(dt,er/max(1.,abs(den[d,ir])))
-              assert dt<4.e-16
-              # Angular modes are the actual three Cartesian derivatives, with their mirror parities.
-              trig=np.array([-Q[1],Q[0],-Q[1]])
-              H=[]
-              for d in range(3):
-                  ww=np.empty((141,3,58,nd))
-                  ww[:27]=(base[d]@X[:,:6].T)*den[d]
-                  ww[27:]=C[d,:,:,:,:K+1]@X.T
-                  M=np.ascontiguousarray(ww.transpose(1,3,2,0)).reshape(-1,141)
-                  H.append((M@T.T).reshape(3,nd,58,len(T)))
-              H=np.stack(H);steps=len(T);R=None;peak=np.zeros(3);raw=np.zeros(3);loc=np.zeros((3,3),int)
-              def dot(a,b):return (a*b).sum(axis=0)
-              for it in range(0,steps,12):
-                  block=H[:,:,:,:,it:it+12].transpose(0,1,4,2,3)
-                  z=np.stack([np.stack([block[d,h]@trig[h] for h in range(3)]) for d in range(3)])
-                  q,p,pp=z
-                  Y=np.stack([dot(q,q),2*dot(q,p),2*(dot(p,p)+dot(q,pp))])
-                  if R is None:R=Y[:,0].copy()
-                  resid=abs(Y-R[:,None]);worst=resid.max(axis=(1,2,3));ii=np.flatnonzero(worst>peak)
-                  for k in ii:
-                      o,ir,iq=np.unravel_index(resid[k].argmax(),resid[k].shape);loc[k]=[it+o,ir,iq]
-                  peak=np.maximum(peak,worst);raw=np.maximum(raw,abs(Y).max(axis=(1,2,3)))
-              # Dot product forward error, radial rational tables, all old/time/angular contractions
-              # (inner lengths at most 141), and all three independently rounded coordinate products.
-              core=[float(ur(e+3.e-12*max(m,1.e-40))) for m,e in zip(mag,coeff)]
-              def costs(err):
-                  def prod(i,j):return 3*(mag[i]*err[j]+mag[j]*err[i]+err[i]*err[j])
-                  return ur(2*np.array([prod(0,0),2*prod(0,1),2*(prod(1,1)+prod(0,2))]))
-              machine=ur(costs(core)+4.e-14*raw+1.e-230);rest=costs(tail)
-              # Multiply jth Gram derivative by D^(j+2). Polynomial degree <=2K+4.
-              # The R2259 rational-time norm factor is 1.30, angular is sec(114*pi/512),
-              # and radial is sec(pi/4). Product <2.43. Convert back through min/max positive D.
-              fac=ur(2.43*(hi/lo)**np.arange(2,5))
-              upper=ur(fac*(peak+machine)+rest)
-              return dict(j=j,r=list(map(float,(left,right))),degree=K,node=peak.tolist(),upper=upper.tolist(),mass=mag,arithmetic=machine.tolist(),remainder=rest.tolist(),location=loc.tolist())
-          
-          def main(part):
-              side=(part//4)%2;sl=part//8;k=part%4
-              V,E,ticks=corrections(bool(side));assert max(lebesgue(S.told),lebesgue(ticks))<10.
-              T=timetab(sl,ticks);Q=angles(128);kn=S.yk if side else S.xk;rows=[]
-              for j in range(k,len(kn)-1,4):
-                  rows.append(one(j,sl,side,kn,V,E,T,Q))
-                  if len(rows)%16==0:print('SIGNED_ANGULAR_JET_PROGRESS',part,j,np.max([u['upper'] for u in rows],axis=0).tolist(),flush=True)
-              path=Path('global-angular-jet-%d.json'%part);path.write_text(json.dumps(dict(part=part,slab=sl,disk=side,rows=rows),allow_nan=False)+'\n')
-              print('SIGNED_ANGULAR_JET_COMPLETE',part,len(rows),np.max([u['upper'] for u in rows],axis=0).tolist(),hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)
-          if __name__=='__main__':main(int(sys.argv[1]))
-          SIGNED_ANGULAR
+          def run(part):
+              x,y,U,V,wt,seam=H.loadbody();ang=H.angles(12)
+              wa=np.array([a[0] for a in ang]);tab=[np.vstack([a[1][i] for a in ang]) for i in range(2)]
+              am=[matrices(v,1) for v in wa];tm=[matrices(v,2) for v in wt]
+              # Slots match whole.py's angular cos/sin parity: c==1 chooses f, c!=1 chooses g.
+              summary=[]
+              for side,(r,body) in enumerate(((x,U),(y,V))):
+                  with np.load('correction%d.npz'%side,allow_pickle=False) as ff:cor=ff['bounds']
+                  sigma=(.22777,.86250)[side];maxq=(1.554,3.084)[side]
+                  for j in range(part,len(r)-1,6):
+                      results=[];a0,wr0=H.finite_radial(r,body[0],j,side,V[0],seam);A0=controls(a0,tab)[:,0:1]
+                      for t in range(3):
+                          a,wr=H.finite_radial(r,body[t],j,side,V[t],seam)
+                          assert np.array_equal(wr,wr0);A=controls(a,tab);rm=matrices(wr,1)
+                          assert np.min(wt[t])*np.min(wa)*min(wr)>1.e-12
+                          for q in range(12):
+                              # Subtract the matching old initial Bernstein vector before taking the hull.
+                              diff=A[q]-A0[q];plus=A[q]+A0[q]
+                              for ia,M in enumerate(am[q]):
+                                  for ir,R in enumerate(rm):
+                                      origin=rect(A0[q],M,R)[0]
+                                      l0=lo(origin.min(axis=(0,1))-.8e-7+cor[0,0,j,q,1]);h0=hi(origin.max(axis=(0,1))+.8e-7+cor[1,0,j,q,1])
+                                      low=max(sigma,mag_lower(l0,h0));high=min(maxq,mag_upper(l0,h0));assert high>=low
+                                      d=rect(diff,M,R);p=rect(plus,M,R);dl=d.min(axis=(1,2));dh=d.max(axis=(1,2));pl=p.min(axis=(1,2));ph=p.max(axis=(1,2))
+                                      for i,P in enumerate(tm[t]):
+                                          s=4*t+i;allow=1.61e-7+1.2e-8
+                                          l=lo((P@dl).min(axis=0)-allow+cor[0,s,j,q,1]-cor[1,0,j,q,1]);u=hi((P@dh).max(axis=0)+allow+cor[1,s,j,q,1]-cor[0,0,j,q,1])
+                                          vl=lo((P@pl).min(axis=0)-allow+cor[0,s,j,q,1]+cor[0,0,j,q,1]);vu=hi((P@ph).max(axis=0)+allow+cor[1,s,j,q,1]+cor[1,0,j,q,1])
+                                          norm=mag_upper(l,u);sumlo=mag_lower(vl,vu);su=mag_upper(vl,vu)
+                                          e=1.481e-8
+                                          dmin=max(0.,float(lo(sumlo**2/(4*high**2)-1.e-12)),float(lo(1-e/2-norm**2/(4*low**2)-1.e-12)))
+                                          dmax=min(float(hi(su**2/(4*low**2)+1.e-12)),1.+.5*e+1.e-12)
+                                          assert dmax>=dmin
+                                          results.append([s,ir,q,ia,norm,sumlo,dmin,dmax,low,high])
+                      data=np.array(results);worst=data[data[:,6].argmin()].tolist()
+                      summary.append(dict(side=side,j=j,r=list(map(float,r[j:j+2])),worst=worst,min_sum=float(data[:,5].min()),max_den=float(data[:,7].max()),count=len(results)))
+                      if len(summary)%18==0:print('POSITIVE_POLE_OF_STEREOGRAPHIC_RING',part,side,j,min(h['worst'][6] for h in summary),flush=True)
+              p=Path('rational-tangent-atlas-%d.json'%part);p.write_text(json.dumps(dict(part=part,rows=summary),allow_nan=False)+'\n')
+              ww=min(summary,key=lambda r:r['worst'][6])
+              print('GLOBAL_STEREOGRAPHIC_TRUE_TANGENT',part,len(summary),ww,min(z['min_sum'] for z in summary),max(z['max_den'] for z in summary),hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(sys.argv[1]))
+          RATIONAL
           export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 PYTHONFAULTHANDLER=1
-          python -u angular_jet.py "$PART"
+          python -u rational_ring.py "$PART"
       - uses: actions/upload-artifact@v4
         with:
-          name: global-angular-jet-${{ matrix.part }}
-          path: ${{ runner.temp }}/data/global-angular-jet-*
+          name: rational-tangent-atlas-${{ matrix.part }}
+          path: ${{ runner.temp }}/data/rational-tangent-atlas-*
