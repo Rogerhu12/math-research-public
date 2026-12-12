@@ -52,7 +52,7 @@
 
 [第五球的局部凸弦与共同初张量](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)。从硬柱内外四分之一步继续，同时改全时物像和一张实际初面；新四分之一步初张量变化 .00481049，独立三Gram .57159546，焦／普通／硬柱 1.079475／1.065699／1.015483。硬柱点及初直径上界保持。下一步在该物上按空间盒求非负弦的一阶方向与两侧有限谱。
 
-[双坡 Hu 帽的整网能量证](results/R940-eight-actual-Hu-core-poses-fail-even-with-every-annular-vertex-free.md)。八组真实芯锚在过渡环全部三维坐标自由时仍冲突，最小能量比 1.09872241；旧初焦 2.530020、普通 2.510768。另改两端可弯整盘，芯上全时精确同g，过渡与整帽需实价。原强物47标、缓物全材末时界及必要移足见[实际端标](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#双坡缓帽的整球材料位移上界与必须改变的具体两足)。
+[双坡 Hu 整弯盘和双宏](results/R940-two-completely-isometric-bending-disks-force-both-macro-distances-and-separate-from-the-whole-fixed-Hu-side.md)。当前两芯全时同g，两标材移>.89564499、直径差给δE≥.13673221；芯内焦／普通≤.5675439，芯芯和芯硬全弦>2R。仅含软环的三Gram与管待解。早先[八芯姿整环图排除](results/R940-eight-actual-Hu-core-poses-fail-even-with-every-annular-vertex-free.md)，已换初末实物与环的36个三维空间控制。
 
 ## D cap　Bour 环面的共同度量
 
