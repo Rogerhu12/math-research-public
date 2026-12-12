@@ -110,7 +110,11 @@ def run(c,parent,make,geometry,saved):
     knots=np.array([0.,.25,.5,.75,1.]);result=dict(parent_choices=list(branches),knots=knots.tolist(),fits=[],independent=[])
     def radius_grid(k):
         joins=np.asarray([raw['choices'][j]['radii'] for j in branches]).ravel()
-        return np.unique(np.r_[np.linspace(.012,1.056,k),witness['radii'],joins])
+        # Every restored ancestor reads some of its true stored radii directly.
+        # Keep its exact material center rows on construction and audit grids.
+        r=np.unique(np.r_[np.linspace(.012,1.056,k),witness['radii'],joins,saved,core.reg.rad,
+                          [site['radius'] for site in disks],np.asarray(c['Plate'].SPANS).ravel()])
+        return r[(r>.001)&(r<1.0599)]
     def frame(data,choice,r,m,t):
         z,ref=data;return broad.transport(z,ref,r,m,t,choice)
     for j in branches:
