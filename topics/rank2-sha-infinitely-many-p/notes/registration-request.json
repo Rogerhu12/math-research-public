@@ -1,65 +1,89 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "literal_repairs": [
-    {
-      "paths": [
-        "notes/2026-12-12-three-integral-strict-marks-force-exponentially-many-central-ideal-classes-in-each-small-weight.md",
-        "results/R2302-three-integral-strict-marks-force-exponentially-many-central-ideal-classes-in-each-small-weight.md"
-      ],
-      "changes": [
-        {
-          "before": "Keep $K,E,\\pi,\\psi$ and the study primes of R2299. Write $F=K(E[\\pi])$, $F[m]=K(E[\\pi^m])$ for $m\\ge1$, and $F_\\infty=\\bigcup_m F[m]$. Fix $a>1/2$.",
-          "after": "The rational tower and its asymptotic growth were proved in [R2132](../results/R2132-a-single-fixed-ramification-tower-in-every-nilpotence-class-forced-by-excess-usual-selmer-rank.md). Here we require simultaneous integral realizations modulo every $p^m$ over the matching finite division field in a growing weight range. We also give an individual lower bound in each degree and the unit norm calculation on a cyclic field.\n\nUse $K,E,\\pi,\\psi$ and the study primes of R2299. Write $F=K(E[\\pi])$, $F[m]=K(E[\\pi^m])$ for $m\\ge1$, and $F_\\infty=\\bigcup_m F[m]$. Fix $a>1/2$.",
-          "count": 1
-        }
-      ],
-      "message": "Identify the tower theorem of R2132 and isolate the new claims of R2302",
-      "summary": "R2302 补明 R2132 的有理塔前提，新结论为整系数匹配层、逐次下界及单位范数。"
-    },
-    {
-      "paths": [
-        "notes/2026-12-12-unbounded-derived-length-at-one-fixed-prime-from-three-integral-strict-classes.md",
-        "results/R2306-unbounded-derived-length-at-one-fixed-prime-from-three-integral-strict-classes.md"
-      ],
-      "changes": [
-        {
-          "before": "Let $K=\\mathbf Q(\\sqrt{-3})$, $E:y^2=x^3+225$, and choose either orientation $\\pi\\mid p$ at a sufficiently large study prime, split completely in $K(E[20])$. Write $\\psi$ for the corresponding $p$-adic CM character, $F[m]=K(E[\\pi^m])$, $F_\\infty=\\bigcup_m F[m]$. Suppose the original integral strict group in this CM slot has rank at least three. Fix three independent integral strict marks. Their classes are locally zero at the places over $2,3,5,p$ and unramified elsewhere. A basis for a saturated triple may be used as in R2302. Its rational span is what matters in the following argument.",
-          "after": "[R2132](../results/R2132-a-single-fixed-ramification-tower-in-every-nilpotence-class-forced-by-excess-usual-selmer-rank.md) already proves infinite derived length and its descent to all sufficiently deep division fields, for both reduction types. Here the new conclusions are the **unconditional comparison after one fixed cubic base change** in the last section and the degree-by-degree bound (1) from the dimension argument of R2302 in all rational weights. The rational lifting argument below gives an alternative proof in a split CM slot and explains the additional application to a high-rank Mordell curve.\n\nPut $K=\\mathbf Q(\\sqrt{-3})$, $E:y^2=x^3+225$, and choose either orientation $\\pi\\mid p$ at a sufficiently large study prime, split completely in $K(E[20])$. Write $\\psi$ for the corresponding $p$-adic CM character, $F[m]=K(E[\\pi^m])$, $F_\\infty=\\bigcup_m F[m]$. Suppose the original integral strict group in this CM slot has rank at least three. Fix three independent integral strict marks. Their classes are locally zero at the places over $2,3,5,p$ and unramified elsewhere. A basis for a saturated triple may be used as in R2302. Its rational span is what matters in the following argument.",
-          "count": 1
-        }
-      ],
-      "message": "Identify the tower theorem of R2132 and isolate the new claims of R2306",
-      "summary": "R2132 已含导长及深层下降。R2306 新增固定三次基变后的无条件对照和逐次 Witt 界的全权应用，另给分裂处替代证明。"
-    }
-  ],
   "entries": [
     {
-      "number": 2313,
-      "source": "notes/2026-12-12-one-binomial-normalizes-both-types-and-linear-forms-in-the-target-alone-read-all-depths.md",
-      "result": "results/R2313-one-binomial-normalizes-both-types-and-linear-forms-in-the-target-alone-read-all-depths.md",
-      "title": "One binomial normalizes both types and linear forms in the target alone read all depths",
-      "summary": "用 $\\binom{(a-1)/2}{e_a/6}$ 同时归一两型，真线性组合只用原 $C$ 导数，无参考导数输入。普通最大权至多 $(2X+1)(1+O(1/X))M$，惯性改为 $5/4+O(1/X)$，整段分母恰为 $\\prod_{X<p\\le2X}p^{(M-t_p)_+}$。每项高度 $O(XM\\log(2XM))$，精度任意。"
+      "number": 2317,
+      "source": "notes/2026-12-12-the-integral-relative-zero-cycle-of-a-sha-torsor-its-norm-kernel-and-universal-incidence.md",
+      "result": "results/R2317-the-integral-relative-zero-cycle-of-a-sha-torsor-its-norm-kernel-and-universal-incidence.md",
+      "title": "The integral relative zero-cycle of a Sha torsor, its norm kernel and universal incidence",
+      "summary": "周期 $p^e$ 的通常类在对称幂 Abel 泛纤维上给相对零循环。对任意带点光滑射影曲线，首项归一的范数商嵌入描述实循环，至 Rost 杯的核被 $p^{e-1}$ 杀死。标记循环在挠子万有除子对应下整系数恒零，未假定高指数约化范数猜想。"
     },
     {
-      "number": 2314,
-      "source": "notes/2026-12-12-a-degree-p-one-sided-ray-bound-for-the-original-corank-and-the-stable-and-transient-unit-norm-groups.md",
-      "result": "results/R2314-a-degree-p-one-sided-ray-bound-for-the-original-corank-and-the-stable-and-transient-unit-norm-groups.md",
-      "title": "A degree-p one-sided ray bound for the original corank and the stable and transient unit norm groups",
-      "summary": "一侧完整 pro-$p$ 群在 $F_\\infty$ 上自由。两旧点严格方向的度 $p$ 标记域 $J$ 满足 $2+r\\le d_\\pi(J)=1+\\dim V_\\pi(J)$，仅须在选定 $\\pi$ 位检验虚单位。单线循环上各权真单位范数指数最终恒定，向下范数像恰为旧 Iwasawa 歧义商。"
+      "number": 2318,
+      "source": "notes/2026-12-12-low-translation-degrees-recover-the-residual-selmer-group-up-to-one-scalar-in-a-strict-marked-field.md",
+      "result": "results/R2318-low-translation-degrees-recover-the-residual-selmer-group-up-to-one-scalar-in-a-strict-marked-field.md",
+      "title": "Low translation degrees recover the residual Selmer group up to one scalar in a strict marked field",
+      "summary": "严格标记度 $p$ 域的一次平移分量为完整剩余 Selmer 对一个局部单位标量的核，维 $2+\\dim\\Sha[p]-\\operatorname{rk}\\lambda$，维至多二则整个通常主部为零。到 $B=\\sqrt p/(\\log p)^a$ 的中间次数无新分量，各次真单位商由范数亏损及主化核计数。"
     },
     {
-      "number": 2315,
-      "source": "notes/2026-12-12-a-factorial-correction-below-the-gaussian-threshold-and-an-order-two-entire-test-with-only-genuine-first-digit-denominator-primes.md",
-      "result": "results/R2315-a-factorial-correction-below-the-gaussian-threshold-and-an-order-two-entire-test-with-only-genuine-first-digit-denominator-primes.md",
-      "title": "A factorial correction below the Gaussian threshold and an order-two entire test with only genuine first-digit denominator primes",
-      "summary": "固定 Euler 原函数乘 $\\lfloor(n+1)/5\\rfloor!^2$ 得十阶双 Laplace 整函数。用二分中央二项递推则保留二阶、型 $2^{16/5}\\kappa$。两者约分分母精确给 $n\\pm1$ 中原一导为单位的素数乘积，消去全部非主背景，无固定素数转嫁。"
+      "number": 2319,
+      "source": "notes/2026-12-12-the-norm-one-torus-factorial-all-inert-reference-factors-and-the-exact-gaussian-types-in-every-weight-progression.md",
+      "result": "results/R2319-the-norm-one-torus-factorial-all-inert-reference-factors-and-the-exact-gaussian-types-in-every-weight-progression.md",
+      "title": "The norm-one torus factorial, all inert reference factors, and the exact Gaussian types in every weight progression",
+      "summary": "范数一环面阶乘结合惯性修正给出两个二阶整函数，权 $n$ 约分分母恰为 $\\prod_{e_p\\mid n}p^{(1+v_p n-t_p)_+}$。前缀公分母的幂增长指数等于通过的素数总数，算出各固定进度的精确型。"
     },
     {
-      "number": 2316,
-      "source": "notes/2026-12-12-dividing-the-generic-k3-cycle-on-curve-covers-forces-a-prym-congruence-with-an-explicit-height-bound.md",
-      "result": "results/R2316-dividing-the-generic-k3-cycle-on-curve-covers-forces-a-prym-congruence-with-an-explicit-height-bound.md",
-      "title": "Dividing the generic K3 cycle on curve covers forces a Prym congruence with an explicit height bound",
-      "summary": "任意常数不变盖 $C\\to T$ 上若实际 K3 循环可 $p^{e+s}$ 除，$f^*$ 与整个有理 Hom 格的 Rosati 配对可 $p^s$ 除。格内容不足时强迫 $E[p^{s-t}]$ 嵌入同源部与正交余因子之交，联合受同一 Jacobian 显式高度约束。属一盖必有 $p^{2s}\\mid\\deg f$。"
+      "number": 2320,
+      "source": "notes/2026-12-12-every-centered-rank-one-isogeny-test-on-the-fixed-elliptic-square-vanishes-by-a-semiabelian-norm-identity.md",
+      "result": "results/R2320-every-centered-rank-one-isogeny-test-on-the-fixed-elliptic-square-vanishes-by-a-semiabelian-norm-identity.md",
+      "title": "Every centered rank-one isogeny test on the fixed elliptic square vanishes by a semiabelian norm identity",
+      "summary": "K3 类在中心秩一同源下的拉回恰为 $\\pm\\beta(x)\\cup h$。借半阿贝尔扩张 $G_P$ 上的真上同调类，$(g,h)\\mapsto g+nh$ 与第一投影拉回相同。故所有中心斜率和全部精度的杯积皆零，素数层函数确为约化范数。"
+    },
+    {
+      "number": 2321,
+      "source": "notes/2026-12-12-determinants-of-evaluation-and-pairwise-descent-give-actual-reduced-norms-at-every-odd-depth.md",
+      "result": "results/R2321-determinants-of-evaluation-and-pairwise-descent-give-actual-reduced-norms-at-every-odd-depth.md",
+      "title": "Determinants of evaluation and pairwise descent give actual reduced norms at every odd depth",
+      "summary": "任意奇数 $n$ 的挠子除子给显式约化范数。限制截面的行列式在 $x+ny=R$ 恰一重，余项按除子上有序点对交换后作为分裂域的范数消去。故 R2317 标记循环本身整系数为零，R2320 全部中心斜率的首项归一函数在所有深度均为实际约化范数。"
+    },
+    {
+      "number": 2322,
+      "source": "notes/2026-12-12-a-square-root-range-of-independent-unit-logarithms-in-the-single-ramified-completion-of-a-strict-marked-field.md",
+      "result": "results/R2322-a-square-root-range-of-independent-unit-logarithms-in-the-single-ramified-completion-of-a-strict-marked-field.md",
+      "title": "A square-root range of independent unit logarithms in the single ramified completion of a strict marked field",
+      "summary": "度 $p$ 标记域任一 $h$ 个独立真单位在唯一分歧完备化的对数秩至少 $\\lceil nh/(n+h)\\rceil$，$n=p-1$，两侧至少 $\\lceil2nh/(2n+h)\\rceil$。$h(h-1)<p-1$ 时每组在单处完整独立。"
+    },
+    {
+      "number": 2323,
+      "source": "notes/2026-12-12-square-root-discrepancy-for-the-original-theta-energy-at-moving-split-prime-cusps-and-in-fixed-angular-progressions.md",
+      "result": "results/R2323-square-root-discrepancy-for-the-original-theta-energy-at-moving-split-prime-cusps-and-in-fixed-angular-progressions.md",
+      "title": "Square-root discrepancy for the original theta energy at moving split-prime cusps and in fixed angular progressions",
+      "summary": "真 $C$ 的 $b_n=|u_n|^2/(n!a^n)$ 满足强裂射线 $N\\pi\\le cX$ 上 $\\sum_{n\\le X} b_n(\\pi/\\bar\\pi)^n=(\\lfloor X\\rfloor+1)\\mu/\\pi+O_C(\\sqrt X\\log^3 X)$，固定六倍进度的前缀误差为 $O_{M,\\varepsilon}(X^{1/2+\\varepsilon})$。"
+    },
+    {
+      "number": 2324,
+      "source": "notes/2026-12-12-all-linear-isogeny-pullbacks-on-the-elliptic-square-have-exactly-the-order-of-their-visible-residues.md",
+      "result": "results/R2324-all-linear-isogeny-pullbacks-on-the-elliptic-square-have-exactly-the-order-of-their-visible-residues.md",
+      "title": "All linear isogeny pullbacks on the elliptic square have exactly the order of their visible residues",
+      "summary": "一切整非退化同源令 $\\ell_i=|\\det M|/\\gcd(\\mathrm{row}_i)$，则 $\\operatorname{ord}M^*z=p^{e-\\min(e,v_p\\ell_1,v_p\\ell_2)}$，恰为剩余所见阶，最小消类次数 $n^2$。双标记半阿贝尔群中通常类在 WC 群内任意深可除，固定有限支撑的相容根链恰检测通常可除部。"
+    },
+    {
+      "number": 2325,
+      "source": "notes/2026-12-12-the-full-reduced-norm-group-of-a-genus-one-brauer-class-and-the-exact-local-order-in-quadratic-fibers.md",
+      "result": "results/R2325-the-full-reduced-norm-group-of-a-genus-one-brauer-class-and-the-exact-local-order-in-quadratic-fibers.md",
+      "title": "The full reduced norm group of a genus-one Brauer class and the exact local order in quadratic fibers",
+      "summary": "扭 Fourier–Mukai 与局部化给出属一 Brauer 类的约化范数模常数恰由逐点指标整除刻画。数域上通常 Sha 等价于函数域全部元素都是约化范数。模常数的范数商指数恰为通常 Sha 外的阶，非平凡时一族互异二次纤维各给一个满阶独立直和因子。"
+    },
+    {
+      "number": 2326,
+      "source": "notes/2026-12-12-exact-ray-capitulation-of-the-reflected-selmer-classes-and-its-stabilization-through-the-wild-tower.md",
+      "result": "results/R2326-exact-ray-capitulation-of-the-reflected-selmer-classes-and-its-stabilization-through-the-wild-tower.md",
+      "title": "Exact ray capitulation of the reflected Selmer classes and its stabilization through the wild tower",
+      "summary": "射线主化核正是上域单侧调节子亏格模 $p$ 的 $C$ 不变量，一次局部虚单位能在同一 $J$ 全精度提升当且仅当射线类主化。野层主化核最终由固定旧层扩张且范数为零，原整 Selmer 的相容射线类无非零方向在无界层反复主化。"
+    },
+    {
+      "number": 2327,
+      "source": "notes/2026-12-12-the-exact-second-moment-of-the-original-theta-energy-and-separation-of-its-weighted-and-unweighted-distributions.md",
+      "result": "results/R2327-the-exact-second-moment-of-the-original-theta-energy-and-separation-of-its-weighted-and-unweighted-distributions.md",
+      "title": "The exact second moment of the original theta energy and separation of its weighted and unweighted distributions",
+      "summary": "原能量 $\\sum_{n\\le X} b_n^2\\sim (D_C/2)X\\log X$，显式尖点常数。无权分布与能量加权质量在对数幂精度相互分离。"
+    },
+    {
+      "number": 2328,
+      "source": "notes/2026-12-12-abelian-and-nonlinear-covers-of-the-four-boundary-curves-and-an-exact-two-prime-detection-of-every-residue.md",
+      "result": "results/R2328-abelian-and-nonlinear-covers-of-the-four-boundary-curves-and-an-exact-two-prime-detection-of-every-residue.md",
+      "title": "Abelian and nonlinear covers of the four boundary curves and an exact two-prime detection of every residue",
+      "summary": "四边界在开集上 étale 的几何阿贝尔覆盖中，一边惯性含 $n$ 即 $n^3$ 整除次数，四边同时取等且消整类。非阿贝尔有 $1296n$ 次例，次数 $n$ 不可能。每个原类可用仅在两个移动素数分歧的扭使单变量分量的 Brauer 剩余具 $\\pm1/n$ 两个不变量。"
     }
   ],
   "read_results": []
