@@ -37,21 +37,47 @@ jobs:
         run: |
           for delay in 0 75 150 300 600 900 1200 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16614777247/zip" > parent.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16600086573/zip" > parent.zip; then break; fi
           done
-          echo 'f9c3331cb5892810df7c8d9144b4904f874ade4984d375e2532122bedc94eb9c  parent.zip' | sha256sum -c -
+          echo 'fad7e5d01e0619bb986432f6276e5362b39d607fcd2115370d8d4a848a382ea7  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'arrow-1.npz' > 'annulus/arrow-1.npz'
-          echo '9f21c3441e6174a1c6d46c9ae5f32be4f1de24abe23c791445a54b2edb08e0b8  annulus/arrow-1.npz' | sha256sum -c -
-          id=16619300918
+          unzip -p parent.zip 'pivot-3.npz' > 'annulus/pivot-3.npz'
+          echo '3ad625aa350f0408b60da92c38245fff10f91a4bc0d835a37107c69ffc2c0f6a  annulus/pivot-3.npz' | sha256sum -c -
+          id=16616091789
           for delay in 0 60 180 420 960 1800; do
             sleep "$delay"
             if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > previous.zip; then break; fi
           done
-          echo '73169a0869d3c8b98e3771e91173f4b835d9a3672795b30a060a23adea910fb1  previous.zip' | sha256sum -c -
-          unzip -p previous.zip 'tangent-0.npz' > 'annulus/tangent-0.npz'
-          printf '%s  %s\n' '90a4a9579dbff823814138fed2141abf775858b41328a910ca4a2da1c47032ef' 'annulus/tangent-0.npz' | sha256sum -c -
-      - name: Produce six JT54 views and certify the actual volume separation at simultaneous times
+          echo '4e5a6bb9ca6f85038411001d005dc68c71f598bb5b65568240f4bea10342eecb  previous.zip' | sha256sum -c -
+          unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
+          printf '%s  %s\n' '614038f44aca8fe6b670021bbe94e1c11a74f5561c396517e326ef49c28d8d1e' 'annulus/local-0.npz' | sha256sum -c -
+          ports_id=16611555276
+          for delay in 0 75 180 450 960 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$ports_id/zip" > bridges.zip; then break; fi
+          done
+          echo '5d7100df2503b853b3180d8feacbe20504fc678f218cc7e4b1054c09da853fb6  bridges.zip' | sha256sum -c -
+          unzip bridges.zip 'port-*.npz'
+          quarter_id=16619333440
+          for delay in 0 75 180 450 960 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$quarter_id/zip" > quarters.zip; then break; fi
+          done
+          echo '3333b3aa54d91bd271804064e4bac09fb368306274a1f5eb7440bd337c95a633  quarters.zip' | sha256sum -c -
+          unzip quarters.zip 'quarters-*.npz'
+          for delay in 0 75 180 450 960 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16622131412/zip" > shorts.zip; then break; fi
+          done
+          echo 'a8d11ffbabd1fce24ea5c53b3ce4e3d02ffb09e4345b115c36d2f8d4c8ef148c  shorts.zip' | sha256sum -c -
+          unzip shorts.zip 'short-*.npz'
+          for delay in 0 75 180 450 960 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16625376524/zip" > fourth.zip; then break; fi
+          done
+          echo 'dfc0f84c18e3a6e951dfb3823d8284a60f0b8eb317fe396e05bbc170c277c64f  fourth.zip' | sha256sum -c -
+          unzip fourth.zip 'fourth-0.npz'
+      - name: Enclose the real physical cubics on the corrected quarter positions
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
