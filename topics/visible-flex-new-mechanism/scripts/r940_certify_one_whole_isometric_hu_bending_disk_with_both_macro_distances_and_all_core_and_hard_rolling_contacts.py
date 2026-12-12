@@ -42,5 +42,68 @@ def proof():
         unmarked_diameter_half_difference=str(end-HARD),true_straight_end_half_chord=str(LAM*A))
 
 
+
+def simultaneous_clock():
+    """Bounds on hard-side clearance and core height for the simultaneous motion."""
+    tick = 10**12
+    def ceiling(a, b):
+        return (a+b-1)//b
+    def lower(a, b):
+        return a*b//tick
+    def upper(a, b):
+        return ceiling(a*b,tick)
+    def sqrt_upper(a):
+        x = isqrt(a*tick)
+        return x + (x*x < a*tick)
+    def sinc(x, upper_end):
+        x2lo, x2hi = lower(x,x), upper(x,x)
+        term_lo = term_hi = sum_lo = sum_hi = tick
+        for j in range(1,8):
+            den = 2*j*(2*j+1)
+            term_lo = lower(term_lo,x2lo)//den
+            term_hi = ceiling(upper(term_hi,x2hi),den)
+            if j%2:
+                sum_lo -= term_hi
+                sum_hi -= term_lo
+            else:
+                sum_lo += term_lo
+                sum_hi += term_hi
+            if j == 6 and upper_end:
+                return sum_hi
+        return sum_lo
+
+    ma, mx, my, dz = [int(x*tick) for x in (K,LAM*A,MU*A,Z1-Z0)]
+    base, hard = int(Z0*tick), int(RE*tick)
+    pending = [(0,tick,0,tick,0)]
+    least, highest, leaves, depth = 10*tick, 0, 0, 0
+    while pending:
+        a,b,c,d,n = pending.pop()
+        kl,kh,pl,ph = lower(a,ma),upper(b,ma),lower(c,mx),upper(d,mx)
+        ql,qh = lower(kl,pl),upper(kh,ph)
+        xhi = upper(ph,sinc(ql,True))
+        y2hi = upper(upper(my,my),tick-lower(c,c))
+        radial_gap = max(0,hard-sqrt_upper(upper(xhi,xhi)+y2hi))
+        sh = sinc(ceiling(qh,2),False)
+        zlo = lower(dz,lower(tick-b,tick-b)) + lower(lower(lower(kl,pl),pl)//2,lower(sh,sh))
+        sl = sinc(ql//2,True)
+        zhi = base + upper(dz,upper(tick-a,tick-a)) + ceiling(upper(upper(kh,ph),upper(ph,upper(sl,sl))),2)
+        distance = isqrt((lower(radial_gap,radial_gap)+lower(zlo,zlo))*tick)
+        if distance > 548000000000 and zhi < 1200000000000:
+            least,highest,depth = min(least,distance),max(highest,zhi),max(depth,n)
+            leaves += 1
+            continue
+        if n > 27:
+            raise ArithmeticError("unresolved simultaneous core cell")
+        if b-a > d-c:
+            m = (a+b)//2
+            pending.extend(((a,m,c,d,n+1),(m,b,c,d,n+1)))
+        else:
+            m = (c+d)//2
+            pending.extend(((a,b,c,m,n+1),(a,b,m,d,n+1)))
+    assert least > int(2*R*tick)
+    return dict(clearance_lower_ticks=least, height_upper_ticks=highest,
+                tick_denominator=tick, boxes=leaves, deepest=depth)
+
+
 if __name__=='__main__':
-    for key,value in proof().items():print(key,value)
+    for key,value in {**proof(),**simultaneous_clock()}.items():print(key,value)
