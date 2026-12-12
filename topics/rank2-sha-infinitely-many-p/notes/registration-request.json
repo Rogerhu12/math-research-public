@@ -56,6 +56,118 @@
       "result": "results/R2585-free-selmer-torsion-and-exact-division-over-an-arbitrary-regular-abelian-base.md",
       "title": "Free Selmer torsion and exact division over an arbitrary regular abelian base",
       "summary": "正则分裂处分歧的任意有限阿贝尔 $r$ 底域群 $G$ 指数 $r^m$，另加单素最优角度。$s_r\\le r-2$ 时从第 $m$ 层起每加 $j$ 层，通常 Selmer 的 $r^j$ 挠为 $(\\mathbf Z/r^j)[G]$ 自由模秩 $2s_r$，恰是核限制的核。点格不增，限制像为 $r^j$ 倍，约化主部全部长度显式。所有充分大 $r$ 从第 $m+\\lceil\\log_r s_r\\rceil$ 层起亦成立。"
+    },
+    {
+      "number": 2586,
+      "source": "notes/2026-12-12-exact-growth-of-the-usual-two-primary-group-over-locally-cyclic-multiquadratic-fields-with-every-rational-twist-clean.md",
+      "result": "results/R2586-exact-growth-of-the-usual-two-primary-group-over-locally-cyclic-multiquadratic-fields-with-every-rational-twist-clean.md",
+      "title": "Exact growth of the usual two-primary group over locally cyclic multiquadratic fields with every rational twist clean",
+      "summary": "构造每处局部次数至多二的无限多二次 $H_\\infty$，$E(H_\\infty)=E(\\mathbf Q)$，原曲线及一切对应有理二次扭的通常二主部都零，六素数块前缀 $H_t$ 上 $v_2|\\Sha|=(6t-3)2^t+4-2t$，层间限制单，显式不变二阶子空间维数 $2(5t-1)$，首层已是全群。"
+    },
+    {
+      "number": 2587,
+      "source": "notes/2026-12-12-a-centered-residue-of-one-original-hermite-square-recovers-the-exact-quadratic-central-value.md",
+      "result": "results/R2587-a-centered-residue-of-one-original-hermite-square-recovers-the-exact-quadratic-central-value.md",
+      "title": "A centered residue of one original Hermite square recovers the exact quadratic central value",
+      "summary": "各大 $q\\equiv1\\bmod12$，真实二次扭中央数 $|b_q|$ 恰为 $k(\\mathrm{Frob}_q\\lambda/\\lambda)u_{(q-1)/2}(C)^2$ 模 $q$ 的居中剩余绝对值。Hasse 与单位根抵消，破凸给 $|b_q|<q/2$。任意深度 $h$ 用至多 $(2h-1)(q-1)/2$ 权的实际导数消普通周期，深度二无需破凸。"
+    },
+    {
+      "number": 2588,
+      "source": "notes/2026-12-12-two-fixed-tests-attain-the-exact-common-local-divisibility-loss-for-two-rational-points.md",
+      "result": "results/R2588-two-fixed-tests-attain-the-exact-common-local-divisibility-loss-for-two-rational-points.md",
+      "title": "Two fixed tests attain the exact common local divisibility loss for two rational points",
+      "summary": "两枚特征零选定的椭圆函数伸缩，在所有大惰性 $p$ 使同处双点混合行列式损失至多 $a_p=\\min(w_p(P),w_p(Q))-1$，原处总和最小赋值恰等于此，同一函数对每个 $e>a_p$ 有效。普通正密度单槽同样成立。横向界分别 $O(p^2/\\log p)$、$O(p/\\log p)$。"
+    },
+    {
+      "number": 2589,
+      "source": "notes/2026-12-12-at-most-the-original-selmer-dimension-many-exceptional-twists-in-a-full-prime-power-ray-family.md",
+      "result": "results/R2589-at-most-the-original-selmer-dimension-many-exceptional-twists-in-a-full-prime-power-ray-family.md",
+      "title": "At most the original Selmer dimension many exceptional twists in a full prime power ray family",
+      "summary": "固定任意正则 $r^m$ 阶射线 $\\rho$，同阶最优角 $\\chi$。遍历全部 $r^m$ 个不同域 $\\rho\\chi^a$，范数核通常 Selmer 对偶长于 $sr^{m-1}$ 的 Smith 因子（含自由）总数至多原剩余维数 $s$，每条残余方向由初始矩阵束根重数分别限制。$s\\le r-2$ 时至多 $s$ 个域除外，末步整主部精确增长，允许行列式总长超过分歧指数。"
+    },
+    {
+      "number": 2590,
+      "source": "notes/2026-12-12-a-quadratic-shift-vanishes-in-the-original-wild-division-tower-at-a-positive-density-of-study-primes.md",
+      "result": "results/R2590-a-quadratic-shift-vanishes-in-the-original-wild-division-tower-at-a-positive-density-of-study-primes.md",
+      "title": "A quadratic shift vanishes in the original wild division tower at a positive density of study primes",
+      "summary": "密度 $1/8$ 的 $p\\equiv5\\bmod8,(p/17)=-1$，$E_{34}$ 的 $F_m=K(E[p^m])$ 上两移位 $\\lambda\\nu,\\bar\\lambda\\nu$ 的真类群与单侧无限射线皆零，$\\nu=\\omega^{(p-1)/2}$。全局单位至选侧主单位、反侧主单位至双分歧群均整同构且野群环自由秩一。反侧射线指数 $e$ 长度为 $p^{m-1}\\#\\{1\\le j<e:j\\equiv(p-1)/2\\bmod p-1\\}$。"
+    },
+    {
+      "number": 2591,
+      "source": "notes/2026-12-12-the-exact-opposite-ramification-of-the-genuine-tame-masses-and-the-depth-two-test-for-the-original-ordinary-derivative.md",
+      "result": "results/R2591-the-exact-opposite-ramification-of-the-genuine-tame-masses-and-the-depth-two-test-for-the-original-ordinary-derivative.md",
+      "title": "The exact opposite ramification of the genuine tame masses and the depth-two test for the original ordinary derivative",
+      "summary": "$E_{225}$ 普通 theta 全有限单位角的真圆柱在共轭连通处赋值恰 $(\\lambda+\\lceil\\lambda/(p-1)\\rceil)/p^{h-1}$（分子小于分母），$\\lambda$ 为平凡支 Mellin 模 $p$ 首单位阶。固定 $h=2$ 赋值 $2/p$ 当且仅当原导为单位，否则至少 $3/p$。得 Lucas 数字公式和六 sigma 无相位二阶比。"
+    },
+    {
+      "number": 2592,
+      "source": "notes/2026-12-12-fixed-adjacent-depths-and-sharp-local-loss-in-an-ordinary-two-point-determinant.md",
+      "result": "results/R2592-fixed-adjacent-depths-and-sharp-local-loss-in-an-ordinary-two-point-determinant.md",
+      "title": "Fixed adjacent depths and sharp local loss in an ordinary two-point determinant",
+      "summary": "有限个伸缩使亚纯函数的多点评价列满秩，例外只有有限条单、双坐标 CM 关系及有限残特征。固定辅助 Kummer 商保证正密度普通 $p$ 的全部连续六列独立，故对每个 $e>a_p$ 可直接取 $M=e,N=e+1$。同一 $q$ 的两主阶精确为 $2e+1,2e$，损失至多 $a_p$。"
+    },
+    {
+      "number": 2593,
+      "source": "notes/2026-12-12-a-free-two-inert-companion-module-and-the-specialization-of-its-actual-quotient-on-one-primitive-axis.md",
+      "result": "results/R2593-a-free-two-inert-companion-module-and-the-specialization-of-its-actual-quotient-on-one-primitive-axis.md",
+      "title": "A free two-inert companion module and the specialization of its actual quotient on one primitive axis",
+      "summary": "惯性 $q$ 检测伴曲线固定点 $Q$ 后，取另一惯性 $\\ell$ 检测交换系的 $q$ 首类，任意可用 $\\ell$ 深度下，两范数核上的 $B$ 完成点群由交换系真双源迹自由生成，系数环为两个范数元的整商。原系商在 $\\ell$ 增广、$q$ 本原处逐位等于 $A$ 原迹有限定位与 $C$ 参考迹定位之比（经实际传递），无精度损失。"
+    },
+    {
+      "number": 2594,
+      "source": "notes/2026-12-12-all-three-nontrivial-quartic-shifts-vanish-integrally-in-one-rank-two-curves-own-division-fields.md",
+      "result": "results/R2594-all-three-nontrivial-quartic-shifts-vanish-integrally-in-one-rank-two-curves-own-division-fields.md",
+      "title": "All three nontrivial quartic shifts vanish integrally in one rank-two curve's own division fields",
+      "summary": "固定秩二 $y^2=x^3+39x$，密度 $1/32$ 的 $p$ 上三条四次扭 $E_{39p^j}$ 的整个通常 $p$ 主 Selmer 都零。三扭与原曲线的 $p^m$ 除点域相同，三非平凡角移位及共轭六槽的真类群与单侧射线每层皆零，双侧截断可精确算。在 $K(p^{1/4})$ 与实四次域通常群和点群的 $p$ 部分恰为原群。"
+    },
+    {
+      "number": 2595,
+      "source": "notes/2026-12-12-multiplicative-correlations-on-the-original-ordinary-ray-and-a-global-upper-bound-for-its-trivial-tame-weierstrass-degree.md",
+      "result": "results/R2595-multiplicative-correlations-on-the-original-ordinary-ray-and-a-global-upper-bound-for-its-trivial-tame-weierstrass-degree.md",
+      "title": "Multiplicative correlations on the original ordinary ray and a global upper bound for its trivial-tame Weierstrass degree",
+      "summary": "用两共轭格短向量与范一旋转乘法计数控制真 theta 圆柱相关，再在两处做顶层阶 $p$ Fourier。若第 $h$ 层有非零原始周期，$h=2$ 时 $\\lambda\\le(5/8+o(1))(p-1)$，$h\\ge3$ 时 $\\lambda\\le(1/2+o(1))\\varphi(p^{h-1})$。第四层无条件真非零，故全体大普通 $p$ 得 $(1/2+o(1))p^2(p-1)$ 上界。"
+    },
+    {
+      "number": 2596,
+      "source": "notes/2026-12-12-balanced-two-point-determinants-with-sharp-loss-at-every-sufficiently-large-study-prime.md",
+      "result": "results/R2596-balanced-two-point-determinants-with-sharp-loss-at-every-sufficiently-large-study-prime.md",
+      "title": "Balanced two-point determinants with sharp loss at every sufficiently large study prime",
+      "summary": "两型所有大 $p$，任预定点序 $(R,S)$ 及 $e>w_p(S)-1$，有好分裂 $q$ 使 $R$ 两槽主阶精确 $p^{2e}$。用有理倍数 $A=([p^e]R)_p$ 和 $S$ 的通常 Kummer 行 $B$，权重赋值加行列式赋值至多 $w_p(S)-1$。留数刚性去除密度例外。待消通常行与第一行间的 $\\gamma=(\\psi-1)/p^{2e}$。"
+    },
+    {
+      "number": 2597,
+      "source": "notes/2026-12-12-the-divided-central-value-identity-for-the-two-inert-companion-points-in-the-entire-norm-quotient.md",
+      "result": "results/R2597-the-divided-central-value-identity-for-the-two-inert-companion-points-in-the-entire-norm-quotient.md",
+      "title": "The divided central value identity for the two inert companion points in the entire norm quotient",
+      "summary": "在 R2593 的整双范数商环，真实伴曲点商 $\\Theta$ 满足 $(\\Theta\\Theta^\\dagger)=(\\det C_{\\rm tr}(A;q,\\ell))$。两处同时分歧的 Gross–Zagier 比消共同 $B$ 导数，$A,C$ 两份 Robert 元各除去 $XY$ 后，参考 $C$ 端为单位。交换探针允许任意深度，向 $\\ell$ 增广保留完整整理想。"
+    },
+    {
+      "number": 2598,
+      "source": "notes/2026-12-12-half-the-unramified-quartic-genus-characters-of-degree-eight-fields-have-zero-whole-study-primary-selmer-group.md",
+      "result": "results/R2598-half-the-unramified-quartic-genus-characters-of-degree-eight-fields-have-zero-whole-study-primary-selmer-group.md",
+      "title": "Half the unramified quartic genus characters of degree-eight fields have zero whole study-primary Selmer group",
+      "summary": "$E:y^2=x^3+39x$，R2594 素数中相对密度一的 $p$，绝对次数八的纯四次底域上有处处不分歧 $(\\mathbf Z/4)^{n-1}$ 扩张。非平凡于对角对合的半数特征，任意 $c<1/3$ 时多于 $(\\log p)^c$ 个，整个通常 $p$ 主 Selmer 与 Sha 同时零，每野层相应类群与单侧射线亦零。并得无限四次根塔反部可除群消失。"
+    },
+    {
+      "number": 2599,
+      "source": "notes/2026-12-12-nonvanishing-at-conductor-p-cubed-on-the-original-pure-wild-orbit-by-sieving-the-critical-angular-shell.md",
+      "result": "results/R2599-nonvanishing-at-conductor-p-cubed-on-the-original-pure-wild-orbit-by-sieving-the-critical-angular-shell.md",
+      "title": "Nonvanishing at conductor p cubed on the original pure wild orbit by sieving the critical angular shell",
+      "summary": "所有充分大普通 $p$，导子 $p^3$ 任意合格驯部分正号自对偶 Hecke 族，所有恰阶 $p^2$ 野角色中心非零。原 $E_{225}$ 平凡驯支 $\\lambda_p\\le(1/2+o(1))p(p-1)$。双截断角逆后，临界壳用格线 Bonferroni 筛、初等短除数上界和四次矩。"
+    },
+    {
+      "number": 2600,
+      "source": "notes/2026-12-12-the-full-two-dimensional-lattice-of-balanced-frobenius-readings-at-both-study-types.md",
+      "result": "results/R2600-the-full-two-dimensional-lattice-of-balanced-frobenius-readings-at-both-study-types.md",
+      "title": "The full two-dimensional lattice of balanced Frobenius readings at both study types",
+      "summary": "两种研究型均由实际支撑的至多两个辅助素数生成含 $p^{w_p(S)-1}$ 的完整二维格。取 $S=R$ 后可控制迹与反实投影，特别 $0\\le v_p(q-1)-2e=v_p(a_q-2)-2e\\le w_p(R)-1-v_p(w_q(R))$。"
+    },
+    {
+      "number": 2601,
+      "source": "notes/2026-12-12-the-exact-index-of-the-original-inert-trace-and-the-whole-primary-of-the-real-norm-kernel.md",
+      "result": "results/R2601-the-exact-index-of-the-original-inert-trace-and-the-whole-primary-of-the-real-norm-kernel.md",
+      "title": "The exact index of the original inert trace and the whole primary of the real norm kernel",
+      "summary": "任一惯性 $q$ 检测 $B$ 的固定 $Q$，令 $V$ 为实 $p$ 次反射域上 $E_{225}$ 的范数核。原单迹 $T_A$ 非挠当且仅当 $V$ 的通常主 Selmer 余秩为 $p-1$。此时点秩 $p-1$，整个通常 $\\Sha(V/\\mathbf Q)[p^\\infty]$ 有限，长度精确为 $2\\nu_A$，$\\nu_A$ 是原迹在饱和格的旋转整除次数，不截断。若 $q$ 又检测正点，$\\dim\\Sha(E_{225}/\\mathbf Q)[p]\\le2\\nu_A$。"
     }
   ],
   "read_results": []
