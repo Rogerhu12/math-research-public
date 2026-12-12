@@ -383,3 +383,5 @@
 - 2026-12-11 23:55:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 [一次四元数场刚性](results/R940-one-moving-conjugate-pole-pair-in-a-material-rotation-field-cannot-bend-a-closed-immersion.md) 时极点随材料变也只给刚动，含切轴与零轴。改用多极点或直接物理插值。限流后已恢复双仓工作。 继续多极点或直接实物全时求解。
 
 - 2026-12-12 00:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 证明与数值。[十步球整时管](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md#the-complete-requested-tube-on-the-ten-step-physical-sphere)在自身D₀/10处全域闭合，49钟独峰.30408004。[对两组端点标权施至多20个齐次行](results/R940-an-odd-gauss-support-can-move-a-closed-spherical-world-on-its-exact-area-and-total-mean-curvature-level-while-keeping-every-width.md#two-endpoint-displacement-witnesses-survive-a-finite-dimensional-physical-change)，每个空间位姿的加权最小平移平方距离增加同一非负方差。此前七个未保护支撑步使训练峰下降而独立峰升为.26852352。
+
+- 2026-12-12 00:04:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任意次单极点刚性](results/R940-no-flex-of-a-closed-immersion-has-separated-simple-rational-rotation-poles-in-any-degree.md) 闭面真位置的相对转场若时极点简单、全材不碰不消失，则只给刚动。研究重极点、变阶与直接物理插值。限流后已恢复双仓工作。 全程直盘仍并行，继续研究重极点。
