@@ -1,76 +1,8 @@
 # 尚未完成的 Serre 一致性问题
 
-[**R2119-tame-hecke-insertions-in-the-ordinary-cm-moment-trace**](results/R2119-tame-hecke-insertions-in-the-ordinary-cm-moment-trace.md) 已证明。对任意 n 素于 p、Q=p^a 及偶 k≥4，Tr(U_Q(f·)T_n|S_k)=−(1/2)∑_{p∤s}s^(k−2)t_{4nQ−s²}(f/H)。普通迹全零则权乘后 U_p 对包括 T_p 的整个 Hecke 代数迹正交。
+[**R2119-all-split-cm-traces-vanish-under-the-inert-first-lift-hypothesis**](results/R2119-all-split-cm-traces-vanish-under-the-inert-first-lift-hypothesis.md) 已证明。对充分大 p，U_f 的惰性 CM 迹全零迫使 R=f/H 的全部普通 CM 迹全零，不限判别式。四对权的组合消去任意阶相切，以二进同源在首个非零位置导出矛盾，遂得所有权全部 Hecke 算子的迹正交。
 
-迹正交只控制算子的对角信息，不自动给出算子或 f 消失。 分离各权模 p Hecke 系的秩一测试，检查是否可由有限系数恢复 f。
-
-[**R2119-ordinary-class-sums-as-traces-of-a-fourier-coefficient-operator**](results/R2119-ordinary-class-sums-as-traces-of-a-fourier-coefficient-operator.md) 已证明。所有 Q=p^a、偶 d≥2，S_{d+2} 上 g↦U_Q(fg) 的迹恰为 −(1/2)∑s^d t_{4Q−s²}(f/H)，亦为 fH^{d(Q−1)/(p−1)−1} 的显式系数和。
-
-算子迹形式尚不能恢复 f，需进一步引入任意素于 p 的同源对应以分出各个本征方向。 计算 Hecke 对应和 Frobenius 复合的加权迹，分析普通投影中的秩一检验。
-
-[**R2119-ordinary-cm-traces-from-the-inert-first-lift-kernel**](results/R2119-ordinary-cm-traces-from-the-inert-first-lift-kernel.md) 已证明。若 U_f 的惰性 CM 迹全零，则 R=f/H 的普通 CM 迹在全部 D<p 的分裂判别式均为零。用两对权的投影、同源对应留数和互逆不动点抵消，所有好 Hecke 平移同样成立。
-
-小判别式惰性与分裂迹同时为零尚未证明 f 为零，尤其需处理非平凡理想类的相消。 考察分裂 CM 迹与惰性一阶提升的合并插值及权变形关系。
-
-[**R2119-the-first-lift-trace-kernel-vanishes-at-both-elliptic-invariants**](results/R2119-the-first-lift-trace-kernel-vanishes-at-both-elliptic-invariants.md) 已证明。若第一提升 U_f 的惰性 CM 迹全零，则 f/H 及其来源的所有好 Hecke 平移在 0 与 1728 均为零，无论在该素数是普通还是超奇异。
-
-这只限制了有理函数分子的两个零点，仍可能有正维核。 对投影后的一般次数算子沿模曲线取留数，考察普通 CM 点处的闭合同源。
-
-[**R2119-quantitative-rank-of-all-rotation-signs-from-any-class-number-one-level**](results/R2119-quantitative-rank-of-all-rotation-signs-from-any-class-number-one-level.md) 已证明。任意类数一实际商域 F 给出全部符号秩 ≪A log(2A)，A=1+log(10+V)/log(2P_F)。非立方且全部类数一层合占固定正幂就有 VT≫P^(2+b)。
-
-首要剩余情形为全部类数一乘积只有 P 的任意小幂，特别是唯一异常素数给出变化的大类数域。 尝试用非主理想幂的真实迹或独立于类数一域的低导子正系数检验。
-
-[**R2119-boundedly-many-actual-fields-from-one-large-gaussian-or-eisenstein-level**](results/R2119-boundedly-many-actual-fields-from-one-large-gaussian-or-eisenstein-level.md) 已证明。高斯或爱森斯坦子积 ≥(10+V)^κ 即迫使同曲线全部实际商域个数有界（可取并其余各素数），包含任意分母及立方情形。非立方且该子积 ≥P^κ 时无条件 VT≫P^(2+b)。
-
-条件仍需指定两个域之一承载相当的深度。两者都小或均不出现时须找到同样可用的正迹来源。 推广短迹稀少性到任意小判别式商域，或用独立正级数绕过固定比较曲线。
-
-[**R2119-a-uniform-short-split-sieve-for-the-actual-negative-signs**](results/R2119-a-uniform-short-split-sieve-for-the-actual-negative-signs.md) 已证明。短分裂范围内，任意 W 的各层同为负号的素数倒数和至多常数倍 loglog(3Y)(W/φ(W))²/W。对 W≥(loglog(3Y))² 一致趋零，含任意分母及立方情形。
-
-这还只控制小素数上带负号的频率，须把局部稀少性转为商域总个数或总层数的限制。 用固定整环范数级数的小素因子子集与长区间符号等分布控制所有大子积的商域。
-
-[**R2119-continuity-at-the-joint-octahedral-transition-for-bounded-sign-rank**](results/R2119-continuity-at-the-joint-octahedral-transition-for-bounded-sign-rank.md) 已证明。非立方、商域符号秩有界，若爱森斯坦或高斯子积占固定正幂，则无条件 VT≫P^(2+b)，无需限制 V 大小。恰两域且含爱森斯坦者无需子积占比。
-
-固定秩的连续性尚不能直接用于趋于无穷的符号群。 利用固定整环的真实短迹与格点界，逼迫承载正比例深度的商域只有有界多个，再处理分散权重。
-
-[**R2119-short-split-primes-correct-arbitrarily-many-rotation-signs**](results/R2119-short-split-primes-correct-arbitrarily-many-rotation-signs.md) 已证明。非立方且爱森斯坦子积 P_M≥P^κ，若四次分歧根基 V 的 1/2+ε 次幂小于常数倍 P_M^(1/6)，则 P²≪(10+VT)^(1−δ)(10+V)^(1/2+2ε)，不限制商域个数。
-
-符号纠正的短分裂范围仍不足以覆盖任意大的 V。 在有限符号秩下用带标号的对数卷积处理转折点，消去 V 的额外上界。
-
-[**R2119-common-support-with-every-small-inert-cm-trace-without-class-number-loss**](results/R2119-common-support-with-every-small-inert-cm-trace-without-class-number-loss.md) 已证明。任意有理来源与每一个惰性极大阶 CM 迹在总权至少 log(p−1)−log Y−o(log p) 的阶上逐标签共享 Y p^(−o(1)) 个单零系统，Y=p^(1/8)D^(−1/4)≥p^δ。短纯元同时计入所有理想类。
-
-共同特征系蕴含的秩一直线关系仍未直接约束 j 的大小，需利用不同惰性域的关系联立。 利用有理顶点的纯四元数同余同时比较若干 CM 迹及其 Hecke 轨道的独立性。
-
-[**R2119-finite-inert-trace-test-for-all-pure-lift-polynomials**](results/R2119-finite-inert-trace-test-for-all-pure-lift-polynomials.md) 已证明。任意 d≤p−1 的纯提升多项式的惰性 CM 迹组成显式半整数权尖点形式，判别式界为 ⌊(3+(2d+1)(p+1)²)/4⌋。真本征线只需基本判别式，给出形式 Shimura 像。
-
-有限系数测试不等于所有大素数上都非零，还须找一致非消失机制。 把互补权上的 Hecke 投影与 CM 迹的导数配对，检测核在普通及椭圆点的取值。
-
-[**R2119-two-pure-lines-exhaust-the-full-lift-eigenspace-in-the-generic-range**](results/R2119-two-pure-lines-exhaust-the-full-lift-eigenspace-in-the-generic-range.md) 已证明。以完备群代数中的双交换子和两个非零斜率排除高次真本征向量。正规化子中一般局部范围内的系统在全提升上恰有两条互换的纯线，每个符号各一维。
-
-此结论尚未覆盖普通分裂、整体可约及端点标签，也没有证明惰性 CM 迹在纯线上非零。 将所有纯线的 CM 正交化为有界权半整数形式及有限系数测试。
-
-[**R2119-improved-common-support-by-homogeneous-interpolation**](results/R2119-improved-common-support-by-homogeneous-interpolation.md) 已证明。齐次行列式和对偶格将任意两有理点的共同特征系下界提升到 p^(1/16−ε)，保留逐惯性标签及全体阶的加权结论。
-
-仍须控制共享系上 Abel–Jacobi 像的线性关系，或从多个不同来源构造足够多独立的约束。 在一端用惰性极大整环 CM 迹，以短纯四元数检测所有理想类上的同源。
-
-[**R2119-all-normalizer-system-coincidences-and-the-two-possible-lift-degrees**](results/R2119-all-normalizer-system-coincidences-and-the-two-possible-lift-degrees.md) 已证明。刻画正规化子全部权标的同系可能和纯本征线的最小次数。Hu–Wang 范围内全提升的真本征向量仅余两种次数，每个 Frobenius 符号维数至多二。
-
-高次混合项仍可能下降到纯线，另有分裂和边界系统未定。 用四元数群的深层交换子排除高次向量，并把惰性 CM 迹测试推广到所有纯线。
-
-[**R2119-common-hecke-support-for-every-pair-of-rational-sources-at-every-large-prime**](results/R2119-common-hecke-support-for-every-pair-of-rational-sources-at-every-large-prime.md) 已证明。任意两个原有理点在每个充分大 p 共有至少 p^{1/40−ε} 个特征零系统，无剩余类、p−1 光滑性和约化分量条件。在按 log s 加权至少 39/40−ε 的惯性阶上每个标号均有该共同下界。对任意充分大 s|p−1 另有逐阶下界。
-
-任意两原点均有大量共同特征系统，去掉了按分量选择 CM 伙伴的需要。但在所有小类数域分裂的 p 上未必有有理 CM 点；共同因子的整格性和实际约化仍待利用。 提高短范数倍数计数的有效范围，并推广到真正的 CM 迹列。
-
-[**R2119-strict-second-and-eighth-powers-for-the-entire-eisenstein-product**](results/R2119-strict-second-and-eighth-powers-for-the-entire-eisenstein-product.md) 已证明。对全部商域为 Q(√−3) 的实际正规化深度积 P，无共同 CM 比较假设。非立方 J 满足 AB≫P^{2+c}，立方 J 满足 B≫D_F≫P^{8+c}，绝对有效。A 是去六非三倍赋值根，B 是 J−1728 去六正奇赋值根，F 是三线旋转域。用短段十二次迹和长段四循环同时比较。
-
-已把非立方严格二次及立方严格八次幂推进至整个爱森斯坦商域积。A、B 仍可变化，非爱森斯坦商域仍需额外机制。 推广到任意小虚二次商域，检查分裂短段能否用类群与 Frobenius 迹共同控制。
-
-[**R2119-common-principal-support-on-a-class-number-one-component-and-two-fixed-partners**](results/R2119-common-principal-support-on-a-class-number-one-component-and-two-fixed-partners.md) 已证明。同一类数一 CM 分量上，每个奇素幂主系惯性标号至少有 ≫√p/log p 个共同单零系统。p≡3 mod4 所有来源可统一配固定高斯点，p≡5 mod8 全部配 8000 点，各得至少 p^{1/2−o(1)} 个共同系统。
-
-两组剩余类已有与 p 无关的单个 CM 伙伴。p≡1 mod8 可取随 p 变化的奇类数域，但仍需把共同支撑转成对非 CM 点的限制。 研究固定 CM 支撑在辅助素数的 Kummer 约化及其相对整格。
-
-[**R2119-the-gaussian-period-meets-every-nongaussian-residual-block-of-a-rational-source**](results/R2119-the-gaussian-period-meets-every-nongaussian-residual-block-of-a-rational-source.md) 已证明。p≡3 mod4 且约化非 1728 时，原有理点的每个奇类群可见模二二面体标号均与固定高斯 CM 点共享至少 2^{v₂(p+1)−2} 个几何单零系统。用高斯单位配对后再专化，在两个有理阶上同时产生所需列。p≡7 mod8 时几乎所有相关角色还可加倍。
-
-原先按 p 选择的 CM 域已在 p≡3 mod4 的非高斯分量上固定为 Q(i)。同分量的模二配对为零，还需奇素数的逐阶检验。 利用分量配对在高斯精确导子列上取奇素数秩，补齐高斯约化的共同支撑。
+尚须从普通迹和惰性一阶迹全零恢复 f，特别是本征线上普通投影的对角配对。 将迹正交写成各 Hecke 本征方向的显式系数式，寻求非退化性。
 
 ## 1. 对全部实际曲线给出全局排除
 
@@ -219,3 +151,5 @@ B2 已有[判别式下界](results/R2119-a-uniform-four-cycle-prime-and-discrimi
 [此前逐条记录和开放项索引](open-before-independent-initial-rows-of-the-first-brackets-by-short-word-20261212.md)。
 
 [此前逐条记录和开放项索引](open-before-the-gaussian-period-meets-every-nongaussian-residual-block-o-20261212.md)。
+
+[此前逐条记录和开放项索引](open-before-all-split-cm-traces-vanish-under-the-inert-first-lift-hypoth-20261212.md)。
