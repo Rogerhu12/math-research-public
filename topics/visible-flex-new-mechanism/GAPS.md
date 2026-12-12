@@ -2,7 +2,7 @@
 
 完成门要求同一条闭嵌入运动、同一个静态正定度量和同一个实际时刻的两项宏观运动。对该运动本身须证明每时每点的双侧法管至少为真实初径的十分之一，并将全体材料方向的相对度量误差压到一百万分之一。固定输入继续加密的结论还须给出误差和几何的统一控制。下表分别列出已证的整时门、完整空间域及仍缺的联立条件。原逐项记录、参数、失败输入和所有旧链接完整分存于[第一卷](GAPS-20261212-part-1.md)和[第二卷](GAPS-20261212-part-2.md)。
 
-[固定粗度量的双主率饱和刚性](results/R940-a-critical-curvature-density-point-locks-its-sign-through-every-exact-thick-sphere-motion.md)已补上任意空间 \(C^{1,1}\)、材料 \(C^1\) 连通等距族的时间缺口。若其中任一相两条主率的绝对值皆为共同管半径的倒数，则同一粗度量的全部运动都是刚动。证明在正极端 Gauss 曲率集的密度一点将法向高度二次放大，用 Hessian 行列式弱连续锁定每时的凹凸号，再用球上的无迹 Codazzi 刚性闭合。此结论适用于共享度量的连通族；单个应力峰所属度量和整条候选电影仍须核为同一。
+[固定度量下所有闭嵌入拓扑的双饱和刚性](results/R940-a-critical-curvature-density-point-locks-its-sign-through-every-exact-thick-sphere-motion.md)。一张厚等距姿两条主率 a.e. 均达管半径倒数，即迫同一 C¹ 连通族全为刚动。正曲率材料集即使没有内部，凹凸号也按材料保留；正则支撑足给正面积共同二型，消去任亏格的全纯差。若固定靶的加密序列含双饱和极限，且同一连通极限保正材宏，二者相矛盾。单个应力峰是否进入该固定靶的同一极限仍需证明。[球值映射的联合旋转图](results/R940-a-continuous-family-of-spherical-maps-with-the-same-gram-and-orientation-has-countably-many-material-rotation-paths.md)另给出一般亏格上的有号球像和 a.e. 材料轨迹。
 
 ## 目前最接近的闭球
 
