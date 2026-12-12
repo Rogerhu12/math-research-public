@@ -1,0 +1,50 @@
+{
+  "ellipticFamily": {
+    "src": "scripts/r940_carry_closed_elliptic_sections_in_parallel_normal_frames_and_enclose_the_exact_registered_metric_radius.js",
+    "paper": "results/R940-a-moving-thick-elliptic-tube-sphere-has-an-explicit-optimal-common-metric-even-with-nonplanar-material-latitudes.md",
+    "data": "computations/20261212-closed-bishop-ellipse-tube-sphere-and-its-optimal-static-metric.json"
+  },
+  "travellingFamily": {
+    "src": "scripts/r940_transport_two_torsion_profiles_inside_constant_curvature_parts_of_the_closed_spatial_Hu_tube.js",
+    "paper": "results/R940-one-thick-moving-sphere-keeps-both-pointwise-principal-curvatures-and-all-small-pointed-intrinsic-and-embedded-ball-laws.md",
+    "data": "computations/20261212-two-travelling-torsion-profiles-with-pointwise-curvatures-and-all-local-ball-laws.json"
+  },
+  "unmarkedBall": {
+    "radialSteps": 512,
+    "directionalSectorsPerQuadrant": 64,
+    "curvatureStepsUsingZero": 2863,
+    "sourceRadius": [
+      0.28999999999999987,
+      0.29000000000000015
+    ],
+    "terminalAbsNegativeCurvatureUpper": 9.458584741822524,
+    "initialAreaOverPiLower": 0.09111869734089426,
+    "twoMetricDistortedFinalAreaOverPiUpper": 0.09109546080995087,
+    "areaOverPiMargin": 0.000023236530943382402,
+    "excludedCommonErrorPpm": 3400
+  },
+  "intrinsicClock": {
+    "J": [
+      0.5009041591320066,
+      0.5009041591320079
+    ],
+    "b": [
+      0.8387949999999992,
+      0.838795000000001
+    ],
+    "distalToFlatUpper": 0.0010000000000000005,
+    "proximalToFlatLower": 0.41965499999999895,
+    "initialDistalMinArcDistance": [
+      0.0060108499095830855,
+      0.006010849909585124
+    ],
+    "terminalDistalMinArcDistance": [
+      0.39911792947558655,
+      0.39911792947558894
+    ],
+    "strictClockChange": [
+      0.3931070795660014,
+      0.39310707956600593
+    ]
+  }
+}

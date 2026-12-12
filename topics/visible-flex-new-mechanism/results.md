@@ -381,3 +381,5 @@
 - R940 已证明 [八层真靶下界](results/R940-two-distinct-obstructions-to-recentering-the-eight-layer-sphere-on-the-given-labels.md) 任靶>2.42942802 ppm。另一脚成对只需1.72213239，四姿真需>1.95811001。续更改真位置。
 
 - [空间纯平行架输运真实椭圆截面；全时最优静靶由一条材向取到](results/R940-a-moving-thick-elliptic-tube-sphere-has-an-explicit-optimal-common-metric-even-with-nonplanar-material-latitudes.md) 全管≥.26890939411、两签>.30161047D₀、去标>.14470429D₀、三个物理积分恒定，非平面整材纬的完整固定注册谱误精确为.10827331571548…。
+
+- [椭圆真球任两端重标仍须误差>3400 ppm；移动扭率球的未标内蕴时间钟](results/R940-unmarked-intrinsic-separations-for-the-elliptic-bridge-and-the-travelling-torsion-sphere.md) 初.29真测球面积/π>.09111869734而全可容末球<.09109546081；另一真球沿K极小弧的可识别长度从.00601084增至.39911792，任两不同相不等距。
