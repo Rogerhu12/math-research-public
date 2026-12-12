@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：00d6958cc9389a2b8b12878109cbd1afb113e1e3。
+最近已读公开根与本题 README 的提交：b8d180bab9fb4a2503d2ce294bb1610afece865a。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -10,7 +10,7 @@
 
 [五闭球49.5 ppm](results/R940-five-full-thick-spheres-with-one-center-metric-at-49-5-ppm.md) 3038668叶全清，初径<2.98622、管≥0.298654、末标>.89643603312。精确带贯穿全钟，仍缺外盘跨隙。
 
-[对角共同渐近的局部右逆](results/R940-a-local-half-derivative-right-inverse-at-the-actual-crossing-waist-directions.md) 五／九／十七姿精确腰胚同特征有非零Poisson括号，联解线性式失半阶。余整球、时间与非线性。
+[全局线性解](results/R940-escaping-shared-asymptotic-rays-give-a-global-inverse-modulo-smooth-stresses.md) 任意重共渐近若各自流不能沿共根集停留，则整闭面仅余有限维光滑应力，法向失一阶。实腰对角允许，余判整球和密时常数。
 
 [全经线硬闭合](results/R940-one-meridian-coefficient-and-both-end-patches-exact-by-an-interior-direction-flow.md) 保.36整带、变号圈和圆极片，H=2.24、极高1.35；全钟同一径向度量。余两项与整管。
 

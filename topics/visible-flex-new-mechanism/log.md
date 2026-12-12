@@ -415,3 +415,5 @@
 - 2026-12-12 06:04:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[实盘经速投影](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#hard-radial-projection-on-the-nineteen-real-controls) 径向离散误<3e−15，谱.002189，粗焦.982漏独检1.076，近v=.000074。改含腰求积。
 
 - 2026-12-12 06:05:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 旧实盘问题归入 notes/R940-moving-full-disks-before-the-continuum-time-bridges.md，续查整时和固定参照。
+
+- 2026-12-12 06:15:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全局线性解](results/R940-escaping-shared-asymptotic-rays-give-a-global-inverse-modulo-smooth-stresses.md) 任意重共渐近若各自流不能沿共根集停留，则整闭面仅余有限维光滑应力，法向失一阶。实腰对角允许，余判整球和密时常数。

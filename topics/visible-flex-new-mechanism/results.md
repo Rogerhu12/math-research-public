@@ -410,3 +410,5 @@
 - R940 已证明 [66弦全时2095 ppm](results/R940-the-full-thick-sphere-at-2095-ppm-on-sixty-six-physical-time-intervals.md) 23075331叶无余，D₀<2.98804、整管≥.29887。末1/8640两签>.8976613且除有限时去标正。续全域压谱和固定g精化。
 
 - R940 [两张精确等距弯盘的双宏和全芯硬足](results/R940-two-completely-isometric-bending-disks-force-both-macro-distances-and-separate-from-the-whole-fixed-Hu-side.md)。同一真实两标迫两签材移>.8956449909，直径差迫去标距离≥.136732217493。全时芯、硬侧域之间全部足均通过，共度量和法管的剩余区域是两张软环。
+
+- R940 已证明 [全局线性解](results/R940-escaping-shared-asymptotic-rays-give-a-global-inverse-modulo-smooth-stresses.md) 任意重共渐近若各自流不能沿共根集停留，则整闭面仅余有限维光滑应力，法向失一阶。实腰对角允许，余判整球和密时常数。
