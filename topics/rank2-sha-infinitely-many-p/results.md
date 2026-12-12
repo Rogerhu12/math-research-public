@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2494（Reading a complete optimal Hilbert derivative from Frobenius counts without a class-number or orbit-degree denominator）**。大劈裂 $p$ 处 $E_{225}$ 完整 Hilbert 导数非零即 $\mathrm{Sel}_p$ 维二，去掉 $p\nmid h_F$。用射影 Frobenius 分离任意适格 $F$ 的整包，AS 扭覆盖计数给 $\sum a M_a(d)/d$，先作整数整除，亦容 $p\mid d$。[完整证明](results/R2494-reading-a-complete-optimal-hilbert-derivative-from-frobenius-counts-without-a-class-number-or-orbit-degree-denominator.md)。
+
 - **R2493（The joint distribution on every inert Brandt subproduct with independent borders at both types）**。两型及任意有限研究窗，同批惰性辅助的所有偶子积真整数矩理想按逐次密度服从同一随机交替矩阵的主子式分布。固定旧块 Smith 长度为原群，新增右上块和右下交替块独立均匀。给任意偶阶整矩为单位的精确概率。[完整证明](results/R2493-the-joint-distribution-on-every-inert-brandt-subproduct-with-independent-borders-at-both-types.md)。
 
 - **R2492（A deterministic height cutoff for all original finite Selmer depths from one Gaussian ray character）**。两高斯曲线共同的有限辅助集合，$d=p-1$（普通）或 $p^2-1$（惰性），至多 $Cd$ 个分裂素数 $\ell\le\exp(Cd\log p)$ 使全 $\mathrm{Sel}_p$ 同时单射，确定性检验全部真实下降层。假设 ERH 高度界可降至 $Cd^2\log^2p$。[完整证明](results/R2492-a-deterministic-height-cutoff-for-all-original-finite-selmer-depths-from-one-gaussian-ray-character.md)。
