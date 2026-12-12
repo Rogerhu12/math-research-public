@@ -303,3 +303,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.748.** [An input of minimum height for both equations, without a factorial term](results/R57-748.md). 两行共用一个高斯整多项式清除输出分母，保持初次障碍。在系数最大模的最小值对数中，分裂素数贡献两个显式素数和，成功惰性素数另计，误差 O(√N)，无阶乘项。
 
 - **R57.749.** [The correction to the original inert trace under a second Hecke operator](results/R57-749.md). 精确列出所有约化后回到中心的同源，证明两条原检验在另一惰性素数的 Hecke 和下的全精度修正公式。原导数阶和极点阶处的首位仅用固定有限组标记的函数值和一阶导数。
+
+- **R57.750.** [The exact simultaneous integral lattice and the sharp cost of one fixed input](results/R57-750.md). 任意固定有限组偶代数行同时求解时，用一个标量微分算子和整逆精确给出公分母与首项理想。对所有固定输入，公分母对数除以长度的上极限再取下确界，值为 3/4，且可由代数源和代数输出达到。
