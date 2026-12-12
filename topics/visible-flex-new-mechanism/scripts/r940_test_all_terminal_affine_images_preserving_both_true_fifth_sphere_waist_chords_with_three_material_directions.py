@@ -1,6 +1,6 @@
 """Eliminate every spatial affine metric on the two mirror-related caps under both true terminal chord constraints."""
 from fractions import Fraction as Q
-from itertools import combinations
+from itertools import combinations, permutations
 
 import numpy as np
 from scipy.optimize import linprog
@@ -66,4 +66,69 @@ def run(z,ref,q,waist):
         out.update(certified=True,uniform_error_floor=str(floor),three_signed_directions=[
             dict(material=q[(j%n)//len(directions)].tolist(),direction=directions[(j%n)%len(directions)].tolist(),
                  sign=1 if j<n else -1,normalized_coefficients=[str(u) for u in row]) for j,row in zip(take,rows)])
+    out['all_affines_without_macro_constraints']=free_affine(z,ref,q,directions,x,y)
+    return out
+
+
+def exact_det4(a):
+    v=Q(0)
+    for p in permutations(range(4)):
+        term=Q(1)
+        for i in range(4):term*=a[i][p[i]]
+        inv=sum(p[i]>p[j] for i in range(4) for j in range(i+1,4))
+        v+=(-1)**inv*term
+    return v
+
+
+def det4_error(a,h):
+    v=Q(0)
+    for p in permutations(range(4)):
+        old=Q(1);new=Q(1)
+        for i in range(4):old*=abs(a[i][p[i]]);new*=abs(a[i][p[i]])+h
+        v+=new-old
+    return v
+
+
+def free_affine(z,ref,q,directions,x,y):
+    den=np.sum(y*y,axis=2);u,v,w=x.transpose(2,0,1)
+    B=np.stack((u*u,2*u*v,v*v,w*w),axis=2)/den[:,:,None];E=np.sum(x*x,axis=2)/den-1
+    base=np.column_stack((E.ravel(),B.reshape(-1,4)));s=np.vstack((base,-base));n=len(base);nr=len(directions)
+    lp=linprog([0.,0.,0.,0.,1.],A_ub=np.c_[s[:,1:],-np.ones(len(s))],b_ub=-s[:,0],
+               bounds=[(None,None)]*4+[(0.,None)],method='highs')
+    if not lp.success:raise ArithmeticError(lp.message)
+    ids=np.flatnonzero(-lp.ineqlin.marginals>1e-9)
+    gap=lp.x[-1]-s[:,0]-s[:,1:]@lp.x[:4]
+    pool=list(dict.fromkeys([*ids,*np.argsort(abs(gap))[:12]]))
+    candidates=[];eta=Q(1,10**8)
+    for take in combinations(pool,5):
+        A=s[list(take),1:]
+        co=np.array([(-1)**j*np.linalg.det(np.delete(A,j,axis=0)) for j in range(5)])
+        if np.max(abs(co))==0:continue
+        co*=np.sign(co.sum())
+        if co.min()<=1e-10*co.max():continue
+        cost=(co@s[list(take),0])/co.sum()
+        candidates.append((cost,take))
+    out=dict(unconstrained_relaxed_metric=lp.x.tolist(),certified=False)
+    for _,take in sorted(candidates,reverse=True)[:6]:
+        rows=[];details=[]
+        for j in take:
+            i,k=divmod(j%n,nr);sg=1 if j<n else -1;ij=tuple(map(int,directions[k]))
+            def T(a):
+                return tuple(sum(Q.from_float(float(a[i,h+1,d]))*ij[h] for h in range(2)) for d in range(3))
+            x0=T(z);y0=T(ref);d=sum(v*v for v in y0);u,v,w=x0
+            rows.append(tuple(sg*c/d for c in (sum(v*v for v in x0)-d,u*u,2*u*v,v*v,w*w)))
+            details.append(dict(material=q[i].tolist(),direction=list(ij),sign=sg))
+        ds=[];err=[]
+        for i in range(5):
+            a=[r[1:] for j,r in enumerate(rows) if j!=i]
+            ds.append((-1)**i*exact_det4(a));err.append(det4_error(a,eta))
+        sig=1 if sum(ds)>0 else -1
+        lo=[sig*d-e for d,e in zip(ds,err)];hi=[sig*d+e for d,e in zip(ds,err)]
+        if min(lo)<=0:continue
+        bound=sum(min(a*(s[0]-eta),b*(s[0]-eta)) for s,a,b in zip(rows,lo,hi))/sum(hi)
+        if bound<=0:continue
+        for it,ex in zip(details,rows):it['normalized_coefficients']=[str(v) for v in ex]
+        out.update(certified=True,uniform_error_floor=str(Q(int(bound*10**8),10**8)),
+                   coefficient_radius=str(eta),five_signed_directions=details)
+        break
     return out
