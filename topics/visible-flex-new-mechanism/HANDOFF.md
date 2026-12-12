@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：40f0ae841770fd72f74f49a4b1d940f9941e2da2。
+最近已读公开根与本题 README 的提交：3a9c31bb1a1d10748a8c3e55d13c1571e7a2dc5d。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,7 @@
 
 前十行87波在实腰仍越焦。
 
-[全点态可行的腰线钟](results/R940-unconstrained-analytic-coordinates-on-the-whole-pointwise-admissible-section-of-the-five-waists.md) 实速度圆整走.003严过四式，旧32分检却拒；全域解析逆有1-Lipschitz界，梯度可由多项式取余求。
+[整时跨抛物纬至正帽](results/R940-the-entire-moving-hyperbolic-belt-enters-a-nonconstant-positive-curvature-region-and-can-turn-inwards.md) 半宽.36实带接K=.228+.012cos4φ，两侧含边全管、初滚球<1.49。另一固定负K还严得全圈p<0、Q向内。需续到正则极点。
 
 [原度量下十八到二十六次](<notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#raising-the-actual-cartesian-motion-from-degree-eighteen-to-degree-twenty-six>) 365时谱.00191622、焦1.00824；另729时谱.00192165、焦1.010082，需修肩。
 
