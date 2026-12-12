@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2518（Quadratically many saturated Heegner translates from two absolute split primes and one growing cyclic norm）**。固定两辅助导子和 Witt 精度，可全研究窗用七、十一两水平素数。七类模分歧群阶 $2p^a$，十一类前 $c p^a$ 次幂的完整 $p^a$ 范数给单位矩阵，同一极大域得 $\gg p^{2a}$ 个饱和独立点，额外分歧个数仍绝对有界。[完整证明](results/R2518-quadratically-many-saturated-heegner-translates-from-two-absolute-split-primes-and-one-growing-cyclic-norm.md)。
+
 - **R2517（The full translation rank of the Hilbert measure from one physical coefficient）**。取固定 $a=120$ 及匹配旧 Atkin–Lehner 的任一奇特征。一个极大域完整读数非零即 Katz 测度在每个驯分量都有有限维核（先除共同幂）。模 $p$ 的球像秩精确为 $\sum_\chi (p^{s-1}-h_\chi)_+$。任意深保有限长核；给明示界后每一球都可检测，且单条原系数的平移已给余有限秩。[完整证明](results/R2517-the-full-translation-rank-of-the-hilbert-measure-from-one-physical-coefficient.md)。
 
 - **R2516（One rational auxiliary prime and the Gaussian saturation index of the original integral Selmer image）**。单个有理素数的高斯饱和指数 $J=[\mathbf Z_p[i]W:W]$ 有两型全部深度的精确分布。各 $p>Y$ 的乘积整除高斯 Frobenius 第一不变量。所有 $Y$ 上三阶矩发散当且仅当同一原曲线目标成立。[完整证明](results/R2516-one-rational-auxiliary-prime-and-the-gaussian-saturation-index-of-the-original-integral-selmer-image.md)。
