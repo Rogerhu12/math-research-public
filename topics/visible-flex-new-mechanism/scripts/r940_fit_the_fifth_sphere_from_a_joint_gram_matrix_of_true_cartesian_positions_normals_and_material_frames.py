@@ -856,7 +856,13 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
                                                                     if len(candidates)!=1:raise ValueError(f'expected one {name} in {directory}, found {candidates}')
                                                                     signed_report=candidates[0]
                                                                     signed_gain=config['signed_material_chord_parent_gain']
-                                                                return local_hulls.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],moved[0],layers[0],restored[0],grid,contact,r,out/'paired-speed-local-hull',merit,local_report=latest[0],paired_report=paired,signed_report=signed_report,signed_parent_gain=signed_gain)
+                                                                ordinary_report=None
+                                                                if config.get('expose_the_two_ordered_feet_of_the_attained_signed_quarter'):
+                                                                    name=config['attained_ordinary_parent_member']
+                                                                    files=list(directory.rglob(name))
+                                                                    if len(files)!=1:raise ValueError(f'expected one {name} in the verified input archive, found {files}')
+                                                                    ordinary_report=files[0]
+                                                                return local_hulls.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],moved[0],layers[0],restored[0],grid,contact,r,out/'paired-speed-local-hull',merit,local_report=latest[0],paired_report=paired,signed_report=signed_report,signed_parent_gain=signed_gain,ordinary_report=ordinary_report)
                                                             return local_hulls.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],moved[0],layers[0],restored[0],grid,contact,r,out/'new-local-hull-chord-budgets',merit)
                                                         return hull_fields.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],moved[0],layers[0],grid,contact,r,out/'convex-hull-sections-and-common-initial-metric',merit)
                                                     return rim_fields.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],moved[0],grid,contact,r,out/'interior-exterior-waist-fields',merit)
