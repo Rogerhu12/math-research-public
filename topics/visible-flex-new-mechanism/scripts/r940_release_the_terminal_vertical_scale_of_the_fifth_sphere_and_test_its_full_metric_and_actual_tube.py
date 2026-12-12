@@ -7,6 +7,8 @@ from scipy.optimize import linprog
 
 import r940_choose_a_positive_middle_scale_for_the_actual_fifth_sphere_using_all_material_eigenvalues_and_cylinder_heights as middle
 
+import r940_test_every_spatial_layer_axis_on_the_attained_fifth_sphere_by_the_unchanged_lengths_of_all_level_tangents as layers
+
 secants=middle.secants
 
 
@@ -141,7 +143,9 @@ def run(world,first,scale,grid,cylinder,contact,r,folder,times,score):
         pk,aux=secants.contact(z,ref,r,cylinder(float(t),q),q,t,shape,contact)
         H,V,B,N=normalized_load(z,G0)
         if t==1.:
-            info['terminal_vertical_profile_floor']=vertical_floor(H,V,q);save()
+            info['terminal_vertical_profile_floor']=vertical_floor(H,V,q)
+            info['all_terminal_layer_axes']=layers.run(z,ref,q);save()
+            print('EVERY FIFTH LAYER AXIS ON THE TRUE TERMINAL WORLD',[(u['epsilon'],u.get('margin'),u['certified_margin']) for u in info['all_terminal_layer_axes']['thresholds']],flush=True)
             print('FULL-REGISTERED FIFTH TERMINAL VERTICAL PROFILE FLOOR',info['terminal_vertical_profile_floor'],flush=True)
         for c,limit in enumerate(caps):
             co=aim(H,V,B,N,q,z,r,pk,aux,t,shape,limit,t==1.)
