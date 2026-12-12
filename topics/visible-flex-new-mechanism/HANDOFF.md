@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：6424e752b96fef81d7d8713e6cc83f0d3a5c8f50。
+最近已读公开根与本题 README 的提交：06d4380e5606446211395e1658b8ceb95781b87e。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,7 @@
 
 [真极限几乎处处饱和](results/R940-almost-every-point-of-a-critical-limit-must-saturate-curvature-or-have-an-actual-distinct-contact.md) 固定初靶和六标、双宏有余；几乎处处R∈(.298826,.298830)若正下确界，则某极限峰物a.e.真主率绝对值1/R或有实远足。待排饱和或实解。
 
-[六十五实姿逐短弦重接](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#independent-short-cubic-corrections-between-actual-quarter-positions) 32短三次全时采样峰128.458 ppm，唯0–2第四短隙焦达1.000210，保65实姿续修。
+[65姿64短三次](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#an-independent-repair-strictly-inside-the-fourth-subinterval) 保全部65姿及靶，采样峰128.473 ppm，原越焦子段1.000427降至.999136；整时空161严核中。
 
 [整带逼峰物C²紧及六轴均真自由](results/R940-a-whole-band-of-near-maximal-poses-has-C2-compactness-and-six-free-axis-neighborhoods.md) 新有界权、同初g和双宏。a.e.R若下确界正，降管O(s)后误距最优O(s)的所有姿态可取C²极限，六轴邻有真管余。需控热项变分；不能混用另一权饱和。
 

@@ -300,3 +300,18 @@ All sampled height and cylinder tests have margins above .009 and .019 respectiv
 For the fourth layer, run the physical cubic panel test with all four time data equal, and all seven residual Bernstein coefficients equal. At target 108 ppm and radius .2988 the check covers all 480 quadrant panels, all 102 radial intervals and the nine independent poses **except** the two parent domains $(j,p,k)=(173,2,39),(174,2,39)$ in zero-based stored order. All 48960 initial radius panels passed at 1.49384. There were 31529068 reported successful leaves. The two first nondecisions were focal tests at normalized angular intervals $[.912109375,.9140625]$ and $[-1,-.998046875]$ respectively. Recursion stops on the first failed descendant in a parent, so both **whole** parent panels require further work. These nondecisions by themselves prove no violation.
 
 [Full four-layer test](https://github.com/Rogerhu12/math-research-public/blob/2a716f936c4f67cd755e2da186cb9499bf69ae97/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/2a716f936c4f67cd755e2da186cb9499bf69ae97/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48983418876. The output disks.json has SHA-256 39459e7c74f4c476437481589a41bf899e5f84dd78b5c15f126dec75e51b28ea, archive 16622284140 SHA-256 c528f93c0ffcc6b342bdccea4768f7cc897d396726afed65d96c922e9330475e.
+
+## An independent repair strictly inside the fourth subinterval
+
+**Numerical evidence.** Keep all 65 physical quarter poses, their time abscissas, all other short cubics, the fixed central embedding metric, and $R=.298648$. On the fourth subinterval between old labels 0 and 2, let the offset from the new chord again be $4s(1-s)(S+(2s-1)T)$. Start at the preceding short-0.npz fourth row, price both spectral signs and the signed focal forms at $1/3,2/3$ independently, apply the two signed projection solves there, then recover $S=9(A+B)/16,\ T=27(B-A)/16$ from the new physical offsets. Reprice a common step on both fields against 37 time samples and 420 angles in a quadrant on the check grid. Only the last two blocks of this row change. The independent check has the following successive records, keeping the previous iterate when the score does not improve.
+
+| admitted step | sampled peak in ppm | maximum absolute focal ratio |
+|---|---:|---:|
+| old | 128.473 | 1.000426202 |
+| 1 | 128.473 | .999734274 |
+| .7 | 128.473 | .999430767 |
+| 1 | 128.473 | .999135297 |
+
+The final worst spectral sample is still at the left knot. The worst focal test moves to $s=1/9$, radius $.159901$ and angle near $.198220$. Height and cylinder violations are below $-.02872$ and $-.06292$. There is no remaining sampled focal failure on the combined short motion on the respective grids. These bounds do not include the variation between samples.
+
+[Fourth subinterval solve](https://github.com/Rogerhu12/math-research-public/blob/8123e388a5a720ef9ad8255cf2a64d70005bb862/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/8123e388a5a720ef9ad8255cf2a64d70005bb862/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48987260771, archive 16625376524 SHA-256 dfc0f84c18e3a6e951dfb3823d8284a60f0b8eb317fe396e05bbc170c277c64f, fourth-0.npz SHA-256 fc980d418b92813e61842d3718f63d498f35eb7ea38f984923780a059b90efca.

@@ -386,3 +386,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 17:07:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 [T18的全时精确等面积厚球](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md#a-complete-exactly-equal-area-thick-sphere-movie-from-one-sided-time-interpolation)以最高能量谐波非负性和18个全盘有向积分封全时面积增长。沿y镜铺10⁻⁶宽后逐时归一，真初径<2.988243、整管>.2988265，末态材料幅>.3002148D₀、无标距>1.86×10⁻⁷长度。单静靶<1220.002 ppm；原T18任重标则>14.5671159377 ppm。 231136个正叶，整数复价源码06ff19e4，证明47e5cbd0。
 
 完整主率联合分布可精确保。将 Hu 截面的中性线曲率在同长的压缩正弯和十六段镜配弯中重排，截面中心对称给逐片真面积积分恒等。新闭球全程 reach ≥.270259，材标 >.30676596D₀、去标 >.08012652D₀，还缺全局 1 ppm 静谱。
+
+- 2026-12-12 15:57:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[65姿64短三次](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#an-independent-repair-strictly-inside-the-fourth-subinterval) 保全部65姿及靶，采样峰128.473 ppm，原越焦子段1.000427降至.999136；整时空161严核中。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 恢复短隙文件和独立修补作分段有向核验。
