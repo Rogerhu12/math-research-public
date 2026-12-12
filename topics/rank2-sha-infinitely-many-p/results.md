@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2392（Exact rational prime support and reduction-order cost for detecting every strict CM class）**。检测各深度单侧严格群的最少有理素数为 $\max\lceil d_p/2\rceil$，约化点数乘积各 $p$ 赋值同时最小为 $m_p d_p$，$d_p=1+s_p+h_p$。单侧线性域的 Minkowski 界内的全裂地方已足够。[完整证明](results/R2392-exact-rational-prime-support-and-reduction-order-cost-for-detecting-every-strict-cm-class.md)。
+
 - **R2391（A rank-zero converse produces single-prime toric periods of exact Selmer order without a prior successful direction）**。对所有充分大 $r$ 及任意正则原始方向，$D$ 可逆当且仅当真周期赋值为 $s_r$。用 Burungale–Tian 秩零逆定理，无需先验非零。正密度单素导子取到最小值。$s_r<r-1$ 时任意正则支撑均有 $H=c_r\det D$。[完整证明](results/R2391-a-rank-zero-converse-produces-single-prime-toric-periods-of-exact-selmer-order-without-a-prior-successful-direction.md)。
 
 - **R2390（Full symmetric point fields of prescribed degree and polynomial root discriminant for every usual Selmer lift）**。固定原 $\mathbf Q/K$ 上每个通常升或单同源类均有全 $S_d$ 非挠点代表，恰度 $d=n$ 或 $n^2$，$\log\mathrm{rd}(D)\le(5/2)\log d+O_E(1)$。多标记可共取线性无交正规闭包。继续取全除点后中心与两份通常类群对偶。[完整证明](results/R2390-full-symmetric-point-fields-of-prescribed-degree-and-polynomial-root-discriminant-for-every-usual-selmer-lift.md)。
