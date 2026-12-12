@@ -25,7 +25,7 @@ def enclose():
     def at(s,k):
         if s.count(k)!=1:raise ValueError('missing unique actual source '+k)
         return s.index(k)
-    start=at(held,'bool pass(');ref=held[start:];a=at(ref,'    I lo=');b=at(ref,'    for(int z=0;z<2;z++){');b1=at(ref,'    for(int k=0;k<3;k++){L[k]=mv[k]-lo*ref[k]');d=at(ref,'    // Contract');e=at(ref,'    for(int k=0;k<3;k++){\n        L[k]=both')
+    start=at(held,'bool pass(');ref=held[start:];a=at(ref,'    I lo=');b=at(ref,'    for(int z=0;z<2;z++){\n        base[z]=');b1=at(ref,'    for(int k=0;k<3;k++){L[k]=mv[k]-lo*ref[k]');d=at(ref,'    // Contract');e=at(ref,'    for(int k=0;k<3;k++){\n        L[k]=both')
     code=held[:start]+'''
 constexpr double requested[3]={.375,.390625,.40625};
 int classify(int i,int j,const Tile&t,int floor,int prior,bool*adverse=nullptr){
