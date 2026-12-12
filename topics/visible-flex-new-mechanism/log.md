@@ -311,3 +311,5 @@
 - 2026-12-12 03:18:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整时焦区间及自动闭极](results/R940-a-common-curvature-interval-for-the-entire-motion-and-automatic-closure-of-the-cartesian-pole-jet.md) 两个材函数驱动连续时间族。正横曲率下全时焦检为一个开区间；终端K正常数及标量正则限、竖速正等推出单绕与笛卡尔二喷。求贯通的控制。
 
 - 2026-12-12 03:21:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五实盘继续](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#releasing-the-spare-radius-and-turn-bounds-at-the-scaled-five-positions) 余量内独谱.00009976，焦.98458。首姿转速贴.047，双侧试探中止，已分开域界与软惩罚续。
+
+- 2026-12-12 03:22:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[中盘奇速度与偶加速度](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#coupling-even-acceleration-to-the-physical-odd-velocity-of-the-middle-disk) 归一一阶谱.011995，走.038875全步谱.00043666，末焦.99903、内点1.01777。加八分之三及.72两姿同解。

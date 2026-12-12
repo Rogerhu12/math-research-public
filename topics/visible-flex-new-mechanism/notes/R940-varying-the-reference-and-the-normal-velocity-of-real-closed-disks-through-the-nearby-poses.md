@@ -151,3 +151,25 @@ The stages below use one reference disk each. The reference and its tensor can m
 Maximum of the best relative directional gradient discrepancies 2.856483e-9. Final shared data, in the order of the common log scale, the waist coefficients followed by the log square root of the polar determinant, are $(-0.0338608113,-0.0888577359,0.149182860,-0.129659496,0.337283671,0.00655311096,-0.237426426,0.0514506440,0.0414413143,-0.876986413)$. The smallest sampled divided area is 0.44082302. Finite stages give neither an all-time path nor a reach bound.
 
 The waist was also checked on the 20001-angle grid as above. The maximum transverse ratio there was 0.98388059 and the planar ratio 0.98021954. The slot-zero minimum work turn on the fixed guard grid came to .047000000373854545. At the next stage a centered directional test crossed the .047 domain threshold and terminated the run. The turn penalty also started at precisely .047, so the code was rejecting the whole penalized side. Restart at the achieved disk with a smaller hard positivity threshold and unchanged penalty. Only pivot-0.npz from this run is used.
+
+## Coupling even acceleration to the physical odd velocity of the middle disk
+
+**Numerical evidence.** Write the middle coefficient vector at first turn harmonic $\alpha$ as $x_M+\alpha v+\alpha^2 w$. Under the quarter-shift conjugacy $v$ is odd and $w$ even. In particular the logarithmic pole anisotropy is odd and the pole height correction even. Recompute the actual angles, waist positions and second derivatives and pole curvatures at each argument. The metric objective includes the first variation, the physical positions at the full and half step, and the two far positions with their quarter-shift partners. Optimize the middle disk simultaneously. Scale the stored coefficients back to unit powers of $\alpha$ after each solve. A change of the requested step preserves both physical coefficient functions before solving again.
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/b64d5ad1a00633e48b3b16a140665375c12fba21/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/b64d5ad1a00633e48b3b16a140665375c12fba21/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48922289595. Input annulus/bend-2.npz SHA-256 e005a41dd989ee748b66c45aa2170526e25301ec06d5f5a38982c8437cb537e3 from archive 16594416172 SHA-256 31181a3e560703a630d54eb47c5f29383cdd1ca24be4e65ee4eafab9589e79fe. Output archive 16594704561 SHA-256 f863ab3edfab0df0036c4b9e375372a236a29f17e199fe517ecbc0a9096d6c5f. accelerated-0.npz SHA-256 523bee7d24e0d40c457972aee26b9c05d07a8bd52b4d5225a170a4957ce06a43, accelerated-1.npz SHA-256 d65b62ed16a108f17807519b8839b0fdf894ece71e87ff0586eb9e411339ba09, accelerated-2.npz SHA-256 f646536b407735c055090e29eaaecda7467b1a562802d045bf8d83fb7cccc3f1. 
+
+The common tensor in each line is induced by the corresponding middle position. Use the checking offsets, 175 angular sites and radius 0.29869. The final two columns check the entire sampled excursion including its last point.
+
+|requested|achieved|checked steps|largest remote metric|largest focal on original three|normalized linear|metric over steps|focal over steps|
+|---:|---:|---:|---:|---:|---:|---:|---:|
+|0.020000000|0.020000000|41|0.00067872124|1.0098618|0.024891269|0.00049266431|1.0260665|
+|0.035000000|0.027500000|46|0.00068967849|1.0081508|0.019887336|0.00053929197|1.0197554|
+|0.060000000|0.038875000|46|0.00059109408|1.0167561|0.011994655|0.00043665414|1.0177623|
+
+Individual reports.
+
+- audits-0.json SHA-256 e9e2b59b209d9629373d8f758010176a603cd71833994e4afcc5729aa7d8eb58, invalid checked amplitudes 0.
+- audits-1.json SHA-256 9045f9425a0f37ba625df4f0aeb4e919669fcc4c17b2ef18488fadcce23185ce, invalid checked amplitudes 0.
+- audits-2.json SHA-256 91ee2caceca73077297a8f4b31ba58d83d1d949ffbad7765920dbeb25ae3e7d2, invalid checked amplitudes 0.
+
+Worst of the minimum relative directional discrepancies 3.1409027e-8. The final full step has focal ratio .99902333, but the middle position itself reaches 1.01675614 and the excursion reaches 1.01776228 at $\alpha=.014578125$, $v=.0159695$, $\phi=.139119892$. This is three eighths of the realized excursion. The opposite waist pair is separated by a half-chord change .8977957 and the sampled initial radius is 1.493114. Retain both parity fields, include that intermediate amplitude and another at .72, and introduce the missed spatial sites. A decrease in the linear residual alone does not suffice for the tube.
