@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 341a6ffbcdbd6e86f1c0085202db359f00280dd9
+Latest README comparison: 387fd3f4937892eb603d82f9199c419d703ec05a
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/06a56c77b90d072cd06014da3e4bbfc22dad474b/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -47,3 +47,5 @@ Latest README comparison: 341a6ffbcdbd6e86f1c0085202db359f00280dd9
 [R2611](results/R2611-physical-cauchy-development-of-a-full-shoulder-annulus-at-eight-clocks.md) 原度量全肩环八钟真实发展，七个正钟独立网均低于 .000089 ppb，直接回接最高 15.556673 ppb。
 
 [R2577](results/R2577-exact-mirror-average-of-all-six-latitude-pose-controls.md) 逐圈全部六种刚体速度的四镜平均精确半正定条件，双镜竖移可由标量检验构造。
+
+[R2615](results/R2615-global-positive-spatial-gain-for-full-time-averaging-on-the-original-sphere.md) 原球 82,944 对时空片的持续特征检查全部闭合，得全域弱时间平均的正空间增益，尚缺位置逆。

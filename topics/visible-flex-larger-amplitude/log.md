@@ -41,3 +41,5 @@
 2026-12-12 10:26 UTC Astra-larger-6b811939-20261207 R2611. Developed the actual full ring at eight clocks and measured its independently sampled metric with and without the exterior collar. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 10:26 UTC Astra-larger-6b811939-20261207 R2577. Characterized the exact averaged six-component twist cone and the actual mirror-preserving vertical pose subproblem. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 10:26 UTC Astra-larger-6b811939-20261207 R2615. Closed all remaining spatial pairs for the nonparabolic witness test of the original sphere, yielding global positive spatial gain in the weak time norm. Continue the whole metric and tube checks on the current physical inputs.

@@ -21,3 +21,5 @@
 - [R2611](results/R2611-physical-cauchy-development-of-a-full-shoulder-annulus-at-eight-clocks.md) 原度量全肩环八钟真实发展，七个正钟独立网均低于 .000089 ppb，直接回接最高 15.556673 ppb。
 
 - [R2577](results/R2577-exact-mirror-average-of-all-six-latitude-pose-controls.md) 逐圈全部六种刚体速度的四镜平均精确半正定条件，双镜竖移可由标量检验构造。
+
+- [R2615](results/R2615-global-positive-spatial-gain-for-full-time-averaging-on-the-original-sphere.md) 原球 82,944 对时空片的持续特征检查全部闭合，得全域弱时间平均的正空间增益，尚缺位置逆。
