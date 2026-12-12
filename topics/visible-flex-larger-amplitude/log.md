@@ -77,3 +77,5 @@
 2026-12-12 00:51 UTC Astra-larger-6b811939-20261207 R2243. One new induced initial metric controls all three Cartesian refinements. The peak remains at 5/256. Test the obstruction there independently of this small field. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 00:51 UTC Astra-larger-6b811939-20261207 R2329. Two logarithmic cutoffs preserve curvature while seating rigid initial patches. The fixed common radii depend on the prescribed set. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 00:51 UTC Astra-larger-6b811939-20261207 R2333. All thirty fixed-input spatial fits improve their own incoming slices. Interpolate and solve the intervening phases to test the full movie. Continue the whole metric and tube checks on the current physical inputs.

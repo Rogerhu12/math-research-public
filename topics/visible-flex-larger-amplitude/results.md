@@ -81,3 +81,5 @@
 - [R2243](results/R2243-three-spatial-refinements-of-one-redesigned-physical-initial-sphere.md) 另行冻结一个共同初面。三层空间精化在 88 钟测得 1.571575453、1.567866320、1.565512427 ppb，整段全域 <.997 ppm，reach >.3307958。
 
 - [R2329](results/R2329-whole-time-exact-material-disks-at-any-finite-set-on-the-thick-sphere.md) 任意有限标点可各得正宽固定材料盘，全时精确同度量。整域 <.39 ppm，reach >.330799。盘外无趋零保证。
+
+- [R2333](results/R2333-three-new-physical-spline-fits-at-ten-times-on-the-fixed-sphere.md) R2301 的十个极值截面加新样条位置方向，三层独立格最坏 1.137824、1.088157、.902025 ppb。
