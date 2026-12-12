@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-linear-rank-from-sampling-the-principal-series-exponent-on-two-angular-sets**](results/R2119-linear-rank-from-sampling-the-principal-series-exponent-on-two-angular-sets.md) 已证明。在特征三将若干主系列配对按指数和排成一个矩阵。若有一个孤立的非正规化子双陪集，两边角集合各容纳正比例短等差数列，则用与角密度倒数及角指数成正比的主系列抽样即可得线性秩。不要求角集合由小模数余类构成，且容许舍弃稀少的主系列指数。
+
 - [**R2119-preserving-the-two-pairing-exclusions-through-nearly-linearly-many-cubic-primes-at-every-level**](results/R2119-preserving-the-two-pairing-exclusions-through-nearly-linearly-many-cubic-primes-at-every-level.md) 已证明。在全部惰性 p 上，对两种配对排除构造共同素数集，漏掉的密度小于 p 的任意负幂，九倍层另去掉 ±1。允许其中 φ(p−1)/(4 log²p) 个不同三次素因子，并可另加任意多个全可逆素因子，仍得 2^{v₂(p+1)}≪3^{2v₃(p+1)}4^{ω(p+1)}log⁷p。用初始配对子式的单项式指数分配损失，不要求各剩余系统可逆。
 
 - [**R2119-an-all-level-concentration-bound-for-weighted-singular-principal-series**](results/R2119-an-all-level-concentration-bound-for-weighted-singular-principal-series.md) 已证明。对每个惰性 p 给各原始主系列内的剩余系统分配总量至多一的任意非负权。模三奇异系统的跨主系列总权超过 y 时，素数相对密度至多 exp(−c y log y/log p)，其中 log²p≤y≤p。可加任意可解域条件，九倍层的可约系统另去掉 ±1。证明合并惯性比的 Frobenius 轨道，轨道间由有限单群的独立性给出指数尾界。
