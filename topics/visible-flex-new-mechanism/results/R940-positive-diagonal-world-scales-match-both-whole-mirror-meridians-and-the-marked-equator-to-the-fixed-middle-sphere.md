@@ -172,3 +172,16 @@ The best of fifteen width pairs on the 111-by-143 working grid was frozen before
 | with 84-angle correction, 9 | 1 / .5 | 14.878 / 13.089 | .002587 |
 
 Localizing the edge-normal fluctuations substantially reduced the full-face cost of imposing the three clocks. Each independent full-face maximum still exceeds the original fixed-label peak. The [evaluator](../scripts/r940_extend_the_clamped_high_frequency_mirror_clocks_only_over_the_distance_of_each_band.py) used the existing saved clocks and their original physical inputs; run 48963292038 produced archive 16611834815 with SHA-256 110b91310b76f95b66e70138c48c6618a0e35d31b42dfcc99f346cadfd914329.
+
+## Fine held-out contacts on the four open-face material changes
+
+The next material layer has cubic zero traces along every mirror, preserves the graph jets and allows two-coordinate changes on a nonuniform grid concentrated near the mirrors. Nine accepted updates on each physical input kept previously selected contacts in the constrained solve. A separate denser offset grid exposed additional peaks. The entries below are the largest lower and upper departures from the same whole middle-sphere metric, in ppm. Each pair compares the preceding frequency-clamped map with the new map on this last grid.
+
+| physical input and pose | preceding map | new map |
+|---|---:|---:|
+| original, 0 | 12.264 / 16.722 | 29.466 / 18.706 |
+| original, 9 | 18.132 / 23.007 | 13.664 / 39.421 |
+| center-locked update, 0 | 9.646 / 13.707 | 27.563 / 17.000 |
+| center-locked update, 9 | 14.878 / 13.696 | 19.006 / 39.161 |
+
+The largest retained-grid peaks for the new maps were 10.048, 9.507, 9.650 and 10.388 ppm, respectively. All four new maps remain orientation preserving by their clamped coefficients and global derivative bounds (the added spherical derivative is below .002026). These finite prices show why retaining previously known peaks failed to establish a whole-face improvement. The physical images and exact mirror clocks were unchanged. The [source](../scripts/r940_refit_both_open_face_coordinates_with_clamped_nonuniform_knots_and_permanent_real_contacts.py) and run 48964208023 archive 16612891860, SHA-256 4f79e8faa25a0a29d4142805adbac1830979c127636f4aabec3f2e3691fcc9a1, retain all four complete maps and their accepted steps.
