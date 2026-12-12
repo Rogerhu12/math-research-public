@@ -18,6 +18,10 @@ function fitHuTrueFrame(base, t, evaluate, patchWorld, gauge, sites, params={}) 
    for(let k=0;k<3;k++){const p=new Float64Array(18);for(let i=0;i<6;i++)for(let j1=0;j1<3;j1++)p[i*3+j1]=B[k*6+i]*normals[j][j1];cols.push(p);id.push(6+3*j+k);}}
   partials.push({z:Float64Array.from(z.flat()),cols,id,g:gauge(s,v,t)});
  }
+ const out=fitHuSampledWorldCoefficients(t,where,partials,K,params);return {...out,normals};
+}
+function fitHuSampledWorldCoefficients(t,where,partials,K,params={}){
+ const ell=.270259,bankSize=14,zero=Array(K).fill(0);
  const n=where.length;function evaluateAt(i,coeff){const {z,cols,id,g}=partials[i],a=z.slice();for(let k=0;k<id.length;k++){const h=coeff[id[k]];if(!h)continue;const v=cols[k];for(let j=0;j<18;j++)a[j]+=h*v[j];}
   const x=a[4]*a[8]-a[5]*a[7],y=a[5]*a[6]-a[3]*a[8],z1=a[3]*a[7]-a[4]*a[6],D=x*x+y*y+z1*z1,r=1/Math.sqrt(D),nx=x*r,ny=y*r,nz=z1*r;
   const E=a[3]*a[3]+a[4]*a[4]+a[5]*a[5],F=a[3]*a[6]+a[4]*a[7]+a[5]*a[8],G=a[6]*a[6]+a[7]*a[7]+a[8]*a[8];
@@ -42,17 +46,17 @@ function fitHuTrueFrame(base, t, evaluate, patchWorld, gauge, sites, params={}) 
  function signedRow(k,i,j,c){const a=evaluateAt(i,c);if(k<2)return a[6+2*k+j];const b=evaluateAt(j,c);const u=b[0]-a[0],v=b[1]-a[1],w=b[2]-a[2],D=u*u+v*v+w*w;return D<1.e-21?0:2*ell*(a[3]*u+a[4]*v+a[5]*w)/D;}
  function solve(A,r){for(let i=0;i<K;i++){let p=i;for(let j=i+1;j<K;j++)if(Math.abs(A[j][i])>Math.abs(A[p][i]))p=j;[A[p],A[i]]=[A[i],A[p]];[r[p],r[i]]=[r[i],r[p]];const x=A[i][i];if(Math.abs(x)<1.e-13)throw Error('singular frame normal matrix');for(let j=i;j<K;j++)A[i][j]/=x;r[i]/=x;for(let j=0;j<K;j++)if(j!==i){const v=A[j][i];for(let k=i;k<K;k++)A[j][k]-=v*A[i][k];r[j]-=v*r[i];}}return r;}
  let c=zero.slice(),v=price(c),init=v.max.slice(),log=[];const steps=params.steps??5;
- if(t>0)for(let z=0;z<steps;z++){const rhs=zero.slice(),A=Array.from({length:K},(_,i)=>Array.from({length:K},(_,j)=>i===j?(i<6?.0006:.035):0));
+ if(t>0)for(let z=0;z<steps;z++){const rhs=zero.slice(),A=Array.from({length:K},(_,i)=>Array.from({length:K},(_,j)=>i===j?(params.ridge??(i<6?.0006:.035)):0));
   for(let k=0;k<3;k++)for(const [i,j,w,sign] of v.banks[k]){const grad=[],ee=1.e-5;
     for(let p=0;p<K;p++){const a=c.slice(),b=c.slice();a[p]+=ee;b[p]-=ee;grad[p]=mult[k]*sign*(signedRow(k,i,j,a)-signedRow(k,i,j,b))/(2*ee);}
     const target=k===0?.974*mult[k]*v.max[k]:.94*(v.max[k]-1)+1,loss=Math.max(0,mult[k]*w-target);
     for(let h=0;h<K;h++){rhs[h]-=loss*grad[h];for(let j2=0;j2<K;j2++)A[h][j2]+=grad[h]*grad[j2];}}
-  const dir=solve(A,rhs),scale=Math.min(1,...dir.map((n,k)=>(k<6?.8:.24)/(1.e-20+Math.abs(n))));let next=null;
+  const dir=solve(A,rhs),scale=Math.min(1,...dir.map((n,k)=>(params.cap??(k<6?.8:.24))/(1.e-20+Math.abs(n))));let next=null;
   for(const step of [1,.5,.25,.125,.0625]){const p=c.map((v,i)=>v+scale*step*dir[i]),o=price(p);
    if(o.value<v.value-1.e-7 && o.max.every((x,i)=>x<=init[i]+1.e-7)){next={p,o};break;}}
   if(!next)break;c=next.p;v=next.o;log.push(v.max.slice());
  }
- return {t,c,normals,init,last:v.max,log,sites:n};
+ return {t,c,init,last:v.max,log,sites:n};
 }
 function evaluateHuPhysicalKnotCorrections(base,t,parent,full,clock,design,centers,jetFactory){
  const hi=clock.findIndex(e=>e.t>=t),lo=Math.max(0,hi-1);if(hi<0)throw Error('time outside the saved motion');
@@ -65,7 +69,7 @@ function evaluateHuPhysicalKnotCorrections(base,t,parent,full,clock,design,cente
  return {at(v){const f=parent.at(v),q=full.at(v),side=v<=base.straight+base.bend+base.straight/2?0:3;return {...f,at(s){const z=f.at(s),y=q.at(s),b=jetFactory(shapes,s,v);
   for(let i=0;i<6;i++)for(let a=0;a<3;a++){z[i][a]+=amp[side+a]*(y[i][a]-z[i][a]);if(b)for(let j=0;j<coeff.length;j++)z[i][a]+=b[6*j+i]*coeff[j][a];}return z;}};}};
 }
-module.exports={fitHuTrueFrame,evaluateHuPhysicalKnotCorrections};
+module.exports={fitHuTrueFrame,evaluateHuPhysicalKnotCorrections,fitHuSampledWorldCoefficients};
 if(require.main===module){
  const fs=require('fs'),base=require('./r940_bend_a_complete_closed_section_of_the_Hu_groove_through_its_true_material_axial_sliding_and_price_every_spatial_jet.js');
  const bal=require('./r940_balance_each_Hu_groove_curvature_birth_inside_its_own_ramp_and_keep_two_complete_width_sectors_exact.js')(base);
