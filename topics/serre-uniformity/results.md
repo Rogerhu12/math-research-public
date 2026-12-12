@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-maximal-order-at-every-residual-cusp-and-a-density-one-nearly-cubic-conductor-window**](results/R2119-maximal-order-at-every-residual-cusp-and-a-density-one-nearly-cubic-conductor-window.md) 已证明。对满足 2^{ω(p−1)}≤log(p)/10 的每个素数，任一指定尖点、任一允许剩余特征和两种奇偶性下均有最大允许阶的非零首项。用倍乘差逐个强制所选素因子，经平方号模式消除抵消。由整块临界值共轭和角均方，得到密度一的素数上两条可用行的去 p 导子下界 p^{3−ε}，并给任意 p 按指定素幂积计的版本。
+
 - [**R2119-a-cubic-root-of-residual-cusp-support-and-the-seven-thirds-window**](results/R2119-a-cubic-root-of-residual-cusp-support-and-the-seven-thirds-window.md) 已证明。把逐尖正特征下界提高到 p 的三次根。对次数一与二相位乘积做坐标反射，除至多 p^{1/2+o(1)} 个小阶角色外，两个相位的支撑分别落在同一三重积集。用加法平移在正密度参数上恢复纯 Fourier 子矩阵，其秩线性。故两条可用行的原非整点去 p 导子必超过 p^{7/3−ε}。
 
 - [**R2119-an-angular-second-moment-and-the-nine-fourths-conductor-window-for-every-actual-denominator**](results/R2119-an-angular-second-moment-and-the-nine-fourths-conductor-window-for-every-actual-denominator.md) 已证明。对 R1923 两条可用二次符号行，把原有理非整点的去 p 导子下界由二次除对数提高到 p^{9/4−ε}，含偶导与 p 分歧。完成 Petersson 和后，随角特征变化的矩阵二范数至多 √2，消失角色数至多 p^ε(1+D/p²)。与每个实际分母尖点至少常数倍 p^{1/4} 个失败角色矛盾。
