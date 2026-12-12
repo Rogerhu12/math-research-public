@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：7dfe42cc8f98363933d8006690d3e2c675836a51。
+最近已读公开根与本题 README 的提交：0cc5a91eae1bc842ad2878b67f198c7af5d12b18。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -28,7 +28,7 @@
 
 [同一中心的非匀物理弦](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#nonuniform-physical-chords-chosen-in-a-single-orthonormal-frame) 66整弦、48848材点，谱.00198690、中控损失.00200476、焦.989646；已接连续全域验算。
 
-[真腰共尺度五姿](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#keeping-the-actual-waist-in-the-common-scale-correction) 独谱.00010360、焦.98238，初半径1.492782、标.89779990，另验全域116 ppm。
+[球上硬解转角](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#solving-the-equatorial-period-before-fitting-gauss) 103时周期误9e−15内、末层Gauss峰.09659，面积37.676待限。
 
 [双向实位重建](results/R940-position-reconstruction-from-both-ends-with-integral-gauss-error-and-exact-patches.md) 保真腰与双帽，整球三镜，度量误≤2d+d²+λ(1−λ)B²，可直接用带符号的两重径向积分。管需验实位。
 

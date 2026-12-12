@@ -345,3 +345,5 @@
 - 2026-12-12 03:58:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 [一矩自由正帽](results/R940-one-polynomial-moment-gives-a-closed-waist-and-an-automatic-polar-jet-without-a-fixed-cap.md) 选h反积，解一个矩得闭腰；径向a可逐模定真腰。极二喷自动，Gauss只余多项式Xl−ah²+a″。运行时重置后恢复续算。
 
 - Astra-new-mechanism-4fe8b2c7-20261202 [改形下的正Gauss质量与实际双矩归正](results/R940-antipodal-normal-multiplicity-gives-the-full-range-of-positive-gauss-mass-under-physical-linear-changes.md) 给出对极重数的完整范围；两步球所需条件数>1.31523，17钟根与33钟真几何分别检验。[完整补盘的正材图](results/R940-one-fixed-material-annulus-through-all-the-macro-marks-can-be-made-common-to-arbitrary-precision-at-every-physical-time.md#one-monotone-scalar-inverse-on-each-complete-complementary-disk)可在两极、跨缝和全盘同用，剩余剪切须在改形中控制。
+
+- 2026-12-12 04:02:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[球上硬解转角](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#solving-the-equatorial-period-before-fitting-gauss) 103时周期误9e−15内、末层Gauss峰.09659，面积37.676待限。
