@@ -566,6 +566,19 @@ def higher_tube_on_certified_movie(root,out,cfg,spec):
 '''
     source=original[:start]+fixed+original[end:]
     assert source[source.index(' I B[ncol];',start):]==original[end:]
+    # For outward-positive curvature the old dot(N,Yij) has the opposite sign.
+    # The + term therefore tests the inward radius and the - term the outward radius.
+    from fractions import Fraction
+    outer=spec.get('outward_radius',spec['radius'])
+    ratio=Fraction(outer)/Fraction(spec['radius'])
+    if max(ratio.numerator,ratio.denominator)>2**52:
+        raise ValueError('ratio integers must be exact binary64 values')
+    old='for(double s:{-1.,1.})if(!pos(area*a[0]+s*p,area*a[1]+s*q,area*a[2]+s*r))return 5;'
+    new=('I gain=I('+str(ratio.numerator)+'.)*reciprocal(I('+str(ratio.denominator)+'.));'
+         'for(double s:{-1.,1.}){I k=s>0?I(1.):gain;'
+         'if(!pos(area*a[0]+s*k*p,area*a[1]+s*k*q,area*a[2]+s*k*r))return 5;}')
+    assert source.count(old)==1
+    source=source.replace(old,new)
     cfg['R']=float(spec['radius'])
     if str(cfg['R'])!=spec['radius']:
         raise ValueError('store the requested physical radius as the exact decimal read by Arb')
@@ -578,7 +591,7 @@ def higher_tube_on_certified_movie(root,out,cfg,spec):
                    cwd=root,check=True)
     result=json.loads((out/'disks.json').read_text())
     assert result['bad']==[] and result['stats']['angles']==cfg['quadrant'],result
-    result.update(radius=spec['radius'],physical_time_slices=cfg['time_count'],
+    result.update(inward_radius=spec['radius'],outward_radius=outer,physical_time_slices=cfg['time_count'],
                   original_whole_metric_error=cfg['limit'],
                   original_source=hashlib.sha256(original.encode()).hexdigest(),
                   checked_source=hashlib.sha256(source.encode()).hexdigest())
