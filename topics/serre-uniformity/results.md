@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-all-pairs-of-rotation-and-inertia-characters-at-prescribed-levels**](results/R2119-all-pairs-of-rotation-and-inertia-characters-at-prescribed-levels.md) 已证明。在上述 r 及每个 s≥5 整除 p−1，m 和 b 分别为 p−1 与 r+1 的 s 主部，实际精确级 Eisenstein 局部化同时出现每个非平凡 m 次根的惯性迹与每个非平凡 b 次根的旋转特征的全部配对。各 s 的秩下界 (m−1)(b−1)/2 相加。包括 r 自身为异常的情形。
+
 - [**R2119-prescribing-the-full-prime-to-six-depth-on-polynomially-many-levels**](results/R2119-prescribing-the-full-prime-to-six-depth-on-polynomially-many-levels.md) 已证明。每个 r≡−1 mod p−1 且模 p 为原根的辅助素数，实际精确级自由商都满足 p−1|55296 n_r。每个 s≥5 整除 p−1 的全部 s 幂惯性阶在实际支撑同时出现，无辅助满像条件。任给 A 可在 p 的固定幂以内同时取至少 p^A 级。
 
 - [**R2119-merel-lifting-and-exact-kummer-valuations-on-the-original-thirteen-lines**](results/R2119-merel-lifting-and-exact-kummer-valuations-on-the-original-thirteen-lines.md) 已证明。若 Merel 数不是模 p 的 ℓ 次幂，ℓ≥5 整除 e，则有理尖点扭点升到 13 新对偶商。在原直线差上普通 Kummer 类于 13 的赋值等于判别式单位赋值乘 h⁻¹，在 p 的赋值由其角分量和 Merel 对数显式给出，别处赋值全零模 e 的 ℓ 主部。得到实际直线域的理想类关系。
