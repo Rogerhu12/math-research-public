@@ -78,12 +78,16 @@ def main():
     assert len(F)==9 and np.max(np.abs(F))<4
     (A0,M0),_,_=initial.price.true_moments(S[:,:,-1]);ref=M0*M0-4*arb.pi()*A0
     R=arb(ep['radius']);base=dy(float(bal['offset']))+M0/(4*arb.pi())
+    cover(F,R,base,ref,cfg,out,'nine-profile-physical-time-subdivision.npz')
+
+def cover(F,R,base,ref,cfg,out,retained_member):
+    """Cover a real physical field expressed in the fixed degree-eight Bernstein basis."""
     steps=cfg['pieces'];cache={};rules={};done=[];runs=[];attempted=0
     def ends(t):
         if t not in cache:cache[t]=true_time_moments(F,t)
         return cache[t]
     def save():
-        np.savez_compressed(out/'nine-profile-physical-time-subdivision.npz',history=done,remaining=runs)
+        np.savez_compressed(out/retained_member,history=done,remaining=runs)
     for j in range(steps):
         l,h=j/steps,(j+1)/steps
         second,_=moments.real_bounds(F,l,h,cfg['moment_grid'],controls)
