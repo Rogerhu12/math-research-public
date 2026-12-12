@@ -229,3 +229,29 @@ is zero at the initial time and at a congruent quarter-turned terminal time. Thi
          |s-b/2|=\tfrac12\sqrt{|b|^2+4\delta}.
 \]
 At the terminal time write \(V_i=\int_X q_i(N)\,dA\). The directional derivative of enclosed volume in the support coefficients equals \(V\), since the normal velocity is the actual sphere function. If \(P_{b^\perp}V\ne0\), moving from zero along this sphere in the projected direction has nonzero first variation of volume. A sufficiently small turn supported on the final half of the movie preserves regularity and all **strict** pre-existing geometric margins. It leaves all four waist marks and their world positions exactly as before, while the changed endpoint is distinguished by its volume. If derivatives of a chosen unit direction are inconvenient, rotate \(b/|b|\) toward the unnormalized \(P_{b^\perp}V\) through angle proportional to its norm. The expression \(\sin(x)/x\) makes this choice continuous through its zeros. For an actual finite turn the new volume is evaluated by \(\tfrac13\int (X\cdot N+h)\det(I+C_h S)\,dA\). The inequalities on \(b,\delta\), the volume response, the registered strain and the signed tube each have to be evaluated on the same physical sphere family.
+
+
+## Three mirror perimeters, area and total mean curvature with all six axis marks fixed
+
+For a smooth embedded three-mirror sphere, suppose each mirror cuts it in one regular Jordan curve, oriented so that its planar outer normal is the outward surface normal. Write \(P_i\) for its length. Choose a normal-sphere support \(h\) even in each of the three Cartesian coordinates and remain on its regular branch. Along the \(i\)-th mirror circle \(G_i=\{n_i=0\}\), spherical symmetry makes \(\nabla h\) tangent to that great circle. If \(\alpha\) is its oriented normal angle, the planar support displacement changes the line element by \((h+h_{\alpha\alpha})\,d\alpha\). The turning number is \(+1\) even if the planar curve is not convex. Integration therefore gives the third linear law
+\[
+                  P_i(Y)=P_i(X)+\int_{G_i}h(n)\,d\alpha .
+\]
+When the regular branch is embedded, its mirror fixed set is exactly the corresponding old mirror curve mapped by the support displacement, by equivariance and injectivity.
+
+Use \(f_i=n_j^2n_k^2\) with \(\{i,j,k\}=\{x,y,z\}\), and \(f_0=n_x^2n_y^2n_z^2\). Each has value and first jet zero at the six coordinate-axis normals, so all six corresponding world positions remain unchanged. On \(G_i\), the integral of \(f_i\) is \(\pi/4\). All other great-circle integrals in that column vanish. The spherical integrals of \(f_i\) and \(f_0\) are \(4\pi/15\) and \(4\pi/105\), respectively. Given desired perimeters \(P_i^*\) and mean integral \(M^*\), the support \(h_0=\sum_i a_i f_i+a_0f_0\) attains all four by taking
+\[
+ a_i=\frac{4(P_i^*-P_i)}{\pi},\qquad
+ a_0=\frac{105}{4\pi}\left(M^*-M-\frac{4\pi}{15}\sum_i a_i\right).
+\]
+These coefficients have either sign. No positive inserted width or plane flattening is involved.
+
+For the area use the three independent zero-average functions
+\[
+ f_0(n_x^2-n_y^2),\quad
+ f_0(n_x^2+n_y^2-2n_z^2),\quad
+ f_0(n_z^4-5/33).
+\]
+They vanish along all three great circles with their first jets, so the further correction on these functions leaves the four prescribed integrals unchanged. The constant \(5/33\) follows by integrating \(n_z^4\) against \(f_0\,d\sigma\). All three are orthogonal to translations. After normalization in \(-Q\), the exact area is again \(A_{h_0}+b\cdot s-|s|^2\). The preceding branches and terminal volume choices therefore extend to **five** prescribed functionals. In particular, taking the actual initial functionals as targets and using the small root along \(b\) keeps the initial physical body exactly fixed wherever the stated nondegeneracy holds. If the vertical target perimeters differ, the reversed half must use their exchanged numerical values *in the reflected coordinates*. The derivative of volume at a nonzero base support is evaluated against the area of that supported surface. The finite volume formula remains valid for either choice. Embeddedness, signed reach and the registered tensor of each complete corrected movie remain to be checked.
+
+For comparison, the previously defined positive-width, two-moment exchange was applied to all 649 clocks of **each** physical movie. The finer quadrature gave \(L=.0363464914146\) on T18 and \(L=.0362912956524\) on JT54. Using the available radius .298832 on both signs, the best sampled strip parameters in that grid had \(\Delta=.1L\). They retained both moments to numerical roundoff below \(2.5\,10^{-14}\) and gave terminal volume differences +.02511928 and +.02504966 respectively. Their sufficient tube budgets, including the changed initial diameters, fell short by .00903671 for T18 and .00924944 for the JT54 input diameter upper bound 2.99000 used by that run. Using the subsequently reported JT54 bound 2.98818 changes the latter deficit to .00906744 at the same parameters. These are deficits of the inherited-tube estimate. The physical normal support above bypasses the positive-width requirement and is being tested from the separate original positions. [Run 48987681584](https://github.com/Rogerhu12/math-research-public/actions/runs/48987681584), job 150674830967, artifact 16625525898, SHA-256 94432025ea494739502402c47192a0fb77f6722d90d7d4dea561b8c4d85d38d4.
