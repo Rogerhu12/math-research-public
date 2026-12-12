@@ -1,7 +1,7 @@
 // Alternating coframe projection and integration on the four physical curvature-birth ramps.
 function fitHuGrooveCartesianPatches(base,balanced){
-  const width=.30*base.bend,extent=.4;
-  const starts=[base.straight,base.straight+base.bend-width,2*base.straight+base.bend,2*base.straight+2*base.bend-width];
+  const extent=.4,width=balanced.transitions?.width??(.30*base.bend);
+  const starts=balanced.transitions?.starts??[base.straight,base.straight+base.bend-width,2*base.straight+base.bend,2*base.straight+2*base.bend-width];
   const dot=(u,v)=>u[0]*v[0]+u[1]*v[1]+u[2]*v[2];
   function cubic(q){
     const x=Math.abs(q),sg=Math.sign(q);if(x>=2)return [0,0,0];
