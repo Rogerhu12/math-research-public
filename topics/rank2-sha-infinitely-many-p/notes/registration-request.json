@@ -2,32 +2,32 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2382,
-      "source": "notes/2026-12-12-everywhere-unramified-alternating-extensions-carrying-the-small-points-and-local-splitting-over-the-fixed-old-division-field.md",
-      "result": "results/R2382-everywhere-unramified-alternating-extensions-carrying-the-small-points-and-local-splitting-over-the-fixed-old-division-field.md",
-      "title": "Everywhere unramified alternating extensions carrying the small points and local splitting over the fixed old-division field",
-      "summary": "小除点联合正规闭包在有限二次符号底上处处未分歧，群恰 $Z^*\\times\\prod A_{n_i}$，指定有限处全分裂。正余秩时用严格提升在有限 $K$-阿贝尔底上得到至少 $r_p$ 个 $p^m$ 阶中心因子。"
+      "number": 2386,
+      "source": "notes/2026-12-12-small-point-representatives-over-the-original-ground-field-from-the-arakelov-slopes-of-the-actual-selmer-coverings.md",
+      "result": "results/R2386-small-point-representatives-over-the-original-ground-field-from-the-arakelov-slopes-of-the-actual-selmer-coverings.md",
+      "title": "Small point representatives over the original ground field from the Arakelov slopes of the actual Selmer coverings",
+      "summary": "每个通常 $n$-Selmer 升由自身域上的实际非挠点代表全 $[n]$-Kummer，域度至多 $n^2$，高度 $O_E(\\log n)$。原类恰阶 $n$ 时可取度 $n$、高度 $O_E(n\\log n)$。单 CM 同源在 $K$ 上可取度至多 $n$ 与对数高度。加权 Minkowski 给虚根高度 $n\\log(\\mathrm{rd}\\,L)/2+O(n)$。"
     },
     {
-      "number": 2383,
-      "source": "notes/2026-12-12-ring-class-selmer-lifts-and-a-fixed-nonzero-toric-slice-at-arbitrarily-large-cyclic-character-orders.md",
-      "result": "results/R2383-ring-class-selmer-lifts-and-a-fixed-nonzero-toric-slice-at-arbitrarily-large-cyclic-character-orders.md",
-      "title": "Ring class Selmer lifts and a fixed nonzero toric slice at arbitrarily large cyclic character orders",
-      "summary": "任给 $h,m$，可取无限独立的 $r^h$ 阶方向，所有混合 $av+w$ 的真周期 $r$ 赋值恰为 $\\kappa/(r-1)$。各子域上 $\\operatorname{Sel}_{r^j}$（$j\\le m$）及固定范数核主部均为群环诱导。纯方向有随原 Selmer 长度增长的整除。"
+      "number": 2387,
+      "source": "notes/2026-12-12-a-countably-atomic-genuine-toric-measure-on-a-quotient-of-unbounded-exponent-with-arbitrarily-precise-integral-selmer-tails.md",
+      "result": "results/R2387-a-countably-atomic-genuine-toric-measure-on-a-quotient-of-unbounded-exponent-with-arbitrarily-precise-integral-selmer-tails.md",
+      "title": "A countably atomic genuine toric measure on a quotient of unbounded exponent with arbitrarily precise integral Selmer tails",
+      "summary": "$s_r<r-1$ 时构造无界指数辅助商，归一化真周期测度在有限支撑坐标子群上可数原子，系数 $r$ 进趋零。任给递增精度 $P_n,m_n$ 实现全群环逐次同余模 $r^{P_n}$，第 $N$ 项起的尾塔到精度 $m_N$ 为整 Selmer 诱导。"
     },
     {
-      "number": 2384,
-      "source": "notes/2026-12-12-the-exact-dimension-of-a-torus-carrying-original-cm-torsion-at-many-primes-and-arbitrary-depths.md",
-      "result": "results/R2384-the-exact-dimension-of-a-torus-carrying-original-cm-torsion-at-many-primes-and-arbitrary-depths.md",
-      "title": "The exact dimension of a torus carrying original CM torsion at many primes and arbitrary depths",
-      "summary": "同倍区间多素数、多独立不同深度的原 CM 扭点整子商所需环面最小维数，$K$ 上单侧恰 $D=\\sum_p\\varphi(p-1)\\sum_i p^{b_{pi}-1}$，$\\mathbf Q$ 上全曲线恰 $2D$。覆盖任意非交换有限像，并有逐野惯性区间的 Artin 导子下界。"
+      "number": 2388,
+      "source": "notes/2026-12-12-smallest-simply-connected-centers-realizing-the-original-cm-strict-groups-by-congruence-points.md",
+      "result": "results/R2388-smallest-simply-connected-centers-realizing-the-original-cm-strict-groups-by-congruence-points.md",
+      "title": "Smallest simply connected centers realizing the original CM strict groups by congruence points",
+      "summary": "原 CM 槽进入单连通半单中心的最小维数为各 $\\varphi(p^b)(p^{2b}-1)/2$ 之和。原严格群是算术同余点群的商，容许任意加深同余。最小环面的自同源以原槽为整个主核，严格类由有理点实现并给环面类群真下界。"
     },
     {
-      "number": 2385,
-      "source": "notes/2026-12-12-exact-division-of-the-full-usual-primary-selmer-group-across-every-successful-tame-step.md",
-      "result": "results/R2385-exact-division-of-the-full-usual-primary-selmer-group-across-every-successful-tame-step.md",
-      "title": "Exact division of the full usual primary Selmer group across every successful tame step",
-      "summary": "成功循环层上通常 $r^\\infty$ Selmer 与整个 $r$ 主 Sha 的限制均单射，像恰为上层的 $r$ 倍，核限制满射。上层有限商将下层每个非零初等因子长度加一，再补一阶因子，总数恰为 $d-c$，$c$ 为下层 Selmer 余秩。密度一原素数处可从任一短辅助域的约化有限商的 $r$ 秩精确读原余秩。"
+      "number": 2389,
+      "source": "notes/2026-12-12-the-minimum-degree-of-the-genuine-joint-toric-period-equals-the-full-original-selmer-dimension.md",
+      "result": "results/R2389-the-minimum-degree-of-the-genuine-joint-toric-period-equals-the-full-original-selmer-dimension.md",
+      "title": "The minimum degree of the genuine joint toric period equals the full original Selmer dimension",
+      "summary": "密度一研究素数处，全部正则辅助的真环类元最小增广次数 $\\kappa$ 恰等于固定原曲线的通常 Selmer 维数 $s_r$。对任一短辅助加至多 $s_r/2$ 个正则分裂素，在保留原周期非零的同时使整个一阶提升障碍可逆。所得顶层点和通常 Selmer 均无残余新增，整个有限范数核主群恰为原 Selmer 群。"
     }
   ],
   "read_results": []
