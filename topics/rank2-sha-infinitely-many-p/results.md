@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2447（A first-derivative Fourier test at formal $r$-torsion with small Eisenstein coefficients）**。普通未移位分支的固定一阶形式导数在实际 $r$ 阶扭点的 Fourier 和之 $\pi$ 赋值为 $2(r-1)-1$ 当且仅当 $\lambda=2$。权可替以绝对值不超过 $r/\sqrt3$ 的 Eisenstein 整数，所有平移同时通过该判据。[完整证明](results/R2447-a-first-derivative-fourier-test-at-formal-r-torsion-with-small-eisenstein-coefficients.md)。
+
 - **R2446（Joint fractional moments of opposite tame central values and logarithmic decay of the true toric mean）**。正比例大素阶辅助上，原 CM 角及逆角中心值的联合分数矩 $\mathbb E L_\chi^u L_{\chi^{-1}}^v\ll(\log q)^{-(u+v-u^2-v^2)/2}$，$u,v\ge0,\ u+v\le1$。实际未平均四元数周期的平均绝对值 $\ll\sqrt q(\log q)^{-1/4}$，中心值几何平均 $\ll(\log q)^{-1/2}$。用正多项式同时控制两个相反转角。[完整证明](results/R2446-joint-fractional-moments-of-opposite-tame-central-values-and-logarithmic-decay-of-the-true-toric-mean.md)。
 
 - **R2445（A strict and a relaxed place give an integral Pfaffian modulo the full tame norm even at anomalous conductors）**。对充分大的分裂研究素数 $r$，允许 $r\mid\#E(\mathbf F_q)$ 的分裂辅助 $q$。一侧严格、共轭侧放宽给真正交替方阵，增广核秩为原余秩，残余阶至少原 Selmer 维数。商去 $q$ 的整范数元后，原标记 CM 元为此 Pfaffian 平方乘单位。用分裂处等变主猜想及局部锥行列式，未除异常欧拉因子。[完整证明](results/R2445-a-strict-and-a-relaxed-place-give-an-integral-pfaffian-modulo-the-full-tame-norm-even-at-anomalous-conductors.md)。
