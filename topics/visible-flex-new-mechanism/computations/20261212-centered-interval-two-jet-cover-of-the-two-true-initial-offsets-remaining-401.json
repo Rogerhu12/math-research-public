@@ -1,0 +1,9 @@
+{
+  "faces": [
+    1,
+    2
+  ],
+  "depth": 10,
+  "threads": 4,
+  "refine_centered": true
+}
