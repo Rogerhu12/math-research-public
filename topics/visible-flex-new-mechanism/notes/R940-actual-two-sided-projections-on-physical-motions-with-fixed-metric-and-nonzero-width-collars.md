@@ -420,3 +420,23 @@ archive 16635770485 SHA-256 5f3b2795f32aa0d2776aa2837d79e0e61a3b3076016629717b16
 |16|21.160684|-0.00008741|0.9938986|
 
 The maximum sampled spectrum is 93.167968 ppm. The largest absolute area discrepancy now occurs at label 11 and is about .012634 ppm. The initial radial maximum is 1.493217729 and the waist difference .896459782. The dominating area change at label 2 in the parent no longer limits the check. The limiting spectrum remains on the initial sphere, unlike the free comparison tensor experiment. archive 16636498906 SHA-256 505d41c87df8c1f04d9e76fa1518cbf1c4781ac003cb25cf7f75c3af45b141cd, local-0.npz SHA-256 0b64864a0596a0ba5acae18f226fccb25362360aafadc9d610c6b91d3c316b0d.
+
+## Moving the middle for seventeen shapes under eight area equalities
+
+**Numerical evidence.** [Coupled area and physical update](https://github.com/Rogerhu12/math-research-public/blob/8b5d698ade1e66caa598bc8592d55a82ddfe6cca/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/8b5d698ade1e66caa598bc8592d55a82ddfe6cca/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49006695844. Start from the 40-angle common-position continuation (archive 16629124148), distinct from the preceding static-middle branch. Add a sixth level with 60 angular subdivisions and solve for 84,126 new position coefficients. Here the comparison tensor is exactly the Gram of the current physical middle at each step. All eight other area residuals are computed relative to the same middle, including its derivative.
+
+For the linearized step $d$ let $A$ be the vector of signed area residuals and $J$ its eight-row variation with the normalizing area kept fixed at the current value. For the regularized normal matrix $H$ put $Z=H^{-1}J^T(JH^{-1}J^T)^{-1}$. Within the projected solve replace every proposal by $d-Z(Jd+A)$. For the quadratic Gram lift $b$, use $b-Z(Jb+Q_A(d))$ where $Q_A$ is the true second coefficient of the area differences, with no extra factor of two. Step selection uses a composite score including the spectrum, geometry, RMS and area, hence the spectrum can increase while area improves.
+
+|accepted step|sampled spectrum in ppm|largest absolute area difference in ppm|
+|---:|---:|---:|
+|1|70.39440610|0.433211933|
+|2|67.65898511|0.308827640|
+|3|64.69636334|0.297623112|
+|4|64.61531774|0.287581334|
+|5|65.47021017|0.159277099|
+|6|65.55250902|0.015788467|
+|7|65.55249998|0.015788461|
+|8|65.55249995|0.015788461|
+|9|65.55249995|0.015788461|
+
+On the check with 480,168 feet per representative, the final spectra for labels 0,9,14,4,2,6,11,16 in ppm are 63.200590, 55.075155, 54.886870, 62.785872, 65.552500, 59.665389, 57.092071, 51.939153. The initial radial maximum is 1.493363466, the difference of waist intercepts .896209948 and the largest focal ratio .994120498 at radius .29869. The two negative tests for height and cylinder have maxima −.01455659 and −.03172593. The reduction of the area discrepancy after step five costs under 1 ppm against the best sampled spectral step. The full-area residual and the spectral error still need an entire-domain enclosure. archive 16636607032 SHA-256 3f2f6a47eb155cf0334c742cf2ccb61e8f5eefbd419a551a77f4025e52b9951f, local-0.npz SHA-256 26e3edce00de500c7a6c47f5ae05843496fc3d7f45376748a7a4d597f8c9c2c6.
