@@ -1,29 +1,77 @@
 {
- "title": "Check five time resolutions of the sufficient matrices at the larger physical tube radius",
+ "title": "Suspend the even-order half-turn certificates pending a rigorous remainder check",
  "edits": [
   {
-   "path": "notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md",
-   "op": "append",
-   "old": null,
-   "text": "\n## Inverse autocorrelation on the parent degree eighteen motion\n\n**Numerical evidence.** Before applying the contact correction, evaluate the parent with the new requested radius .29887, increased from the earlier .29885. Use [script](https://github.com/Rogerhu12/math-research-public/blob/13e70b150c4b7807170303160b66b6369654ab03/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/13e70b150c4b7807170303160b66b6369654ab03/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48911341052. Input annulus/half-0.npz SHA-256 dc6ad07b9a48451d4f3923ba12dfe0569e757722b62a33497d9fa3ad63f0f273 from archive 16585313106 SHA-256 bf0813f665e4d74e4439cbac96be123d7178a9f51e805f2df076095b995e497c. Output archive 16588179977 SHA-256 772518e2c4bbe45f349398b691192b691c1db2bd09af9b315c568753f5d28baa. positive-0.json SHA-256 fabd2c648eec527308a9f0897d9cbaaba182b634a62f452c52524e7ac68ab03f. positive-1.json SHA-256 e9ce5da6c8831e79611202dff099c442da3b851b68f6fc69490f6090ab47ef3f.\n\nApply [positive reconstruction](../results/R940-a-positive-reconstruction-of-all-time-tensor-and-normal-tube-inequalities-for-polynomial-positions.md) to physical degree 18. Use degrees 18, 36, 54 and 72 for height velocity, metric, sufficient focal test and sufficient cylindrical test. Interpolate each polynomial from the same 73 cosine nodes. The modified focal pencil applies the degree-54 multiplier to **both** the metric part and the signed curvature part. The ordinary column uses the same sufficient focal test with no modification. It is a comparison with the sufficient matrix bound, not the principal-curvature ratio itself. The test parameters are $R=0.29887$, $\\epsilon=0.0022$, $\\gamma=0.00000303567147724995$.\n\n|material sites|N|ordinary tensor|modified tensor|ordinary focal|modified focal|min height velocity|min cylinder margin|min modified focal reference|\n|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n|14007|85|0.00216175462|0.00220499733|0.998738913|1.02553437|0.0717586699|0.0550900178|0.995870751|\n|14007|144|0.00216210982|0.00217451801|0.999948923|1.00372955|0.0740371871|0.0553361568|0.995972212|\n|14007|288|0.00216447522|0.00216718609|1.00002808|1.00060207|0.0741535094|0.0553887096|0.995992394|\n|14007|576|0.00216536981|0.00216601119|1.00002808|1.00015873|0.0743812830|0.0553981139|0.995995734|\n|14007|1152|0.00216544076|0.00216559643|1.00002808|1.00005931|0.0743945981|0.0554001379|0.995996194|\n|48051|85|0.00216175462|0.00220499733|0.998726926|1.02854239|0.0717586250|0.0548007678|0.995868336|\n|48051|144|0.00216210982|0.00217451801|0.999948923|1.00373892|0.0740356743|0.0550515222|0.995959199|\n|48051|288|0.00216447522|0.00216718609|1.00002808|1.00060207|0.0741535094|0.0551050459|0.995989410|\n|48051|576|0.00216536981|0.00216601119|1.00002808|1.00015873|0.0743812830|0.0551146241|0.995992503|\n|48051|1152|0.00216544076|0.00216559643|1.00002808|1.00005931|0.0743945981|0.0551166856|0.995993058|\n\nOn the last grid at the largest N the modified tensor and focal maximum samples are at $(t,v,\\phi)=(0.181750509, 0.127954830, 0.120937710)$ and $(0.375866380, 0.0475999600, 0.372443220)$. The modified focal ratio remains above one. The smaller ordinary grid on 85 intervals would miss the issue. In particular the new test does not certify the parent. These calculations use floating point and finite spatial grids.\n"
+   "path": "results/R940-two-higher-frequency-material-spheres-have-a-common-complete-gram-tensor-within-seven-and-a-half-ppm.md",
+   "op": "replace",
+   "old": "# Two physical spheres with one common tensor within 7.5 ppm",
+   "text": "# Two physical spheres with one common tensor within 7.5 ppm\n\n> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated."
+  },
+  {
+   "path": "results/R940-the-seven-and-a-half-ppm-end-spheres-are-connected-by-a-full-tube-with-the-waist-and-both-polar-metrics-fixed.md",
+   "op": "replace",
+   "old": "# A complete geometric path through the two 7.5 ppm spheres with the full waist and polar metrics fixed",
+   "text": "# A complete geometric path through the two 7.5 ppm spheres with the full waist and polar metrics fixed\n\n> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated."
+  },
+  {
+   "path": "results/R940-a-third-pair-of-thick-marked-spheres-has-a-complete-common-tensor-within-three-and-a-quarter-ppm.md",
+   "op": "replace",
+   "old": "# A third pair of thick marked spheres with full relative error below 3.25 ppm",
+   "text": "# A third pair of thick marked spheres with full relative error below 3.25 ppm\n\n> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated."
+  },
+  {
+   "path": "results/R940-enlarged-cartesian-fields-give-a-whole-sphere-0-81-ppm-tensor-window-on-the-two-marked-ends.md",
+   "op": "replace",
+   "old": "# A strict 0.81 ppm common tensor interval on both entire marked spheres",
+   "text": "# A strict 0.81 ppm common tensor interval on both entire marked spheres\n\n> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated."
+  },
+  {
+   "path": "results/R940-a-single-fixed-full-tensor-on-an-entire-thick-motion-by-physical-chords.md",
+   "op": "replace",
+   "old": "# A single fixed full tensor on an entire thick motion by physical chords",
+   "text": "# A single fixed full tensor on an entire thick motion by physical chords\n\n> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated."
+  },
+  {
+   "path": "results/R940-a-thick-motion-retains-the-0-81-ppm-end-tensors-and-the-same-area-tolerance-at-every-material-point.md",
+   "op": "replace",
+   "old": "# A thick motion retains the 0.81 ppm end tensors and the same area tolerance at every material point",
+   "text": "# A thick motion retains the 0.81 ppm end tensors and the same area tolerance at every material point\n\n> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated."
+  },
+  {
+   "path": "results/R940-the-repaired-shoulder-gives-an-all-time-thick-sphere-at-4540-ppm.md",
+   "op": "replace",
+   "old": "# An all-time thick sphere after resolving the shoulder with the fixed central disk",
+   "text": "# An all-time thick sphere after resolving the shoulder with the fixed central disk\n\n> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated."
+  },
+  {
+   "path": "results/R940-the-new-central-disk-gives-a-thick-full-time-sphere-at-2848-ppm.md",
+   "op": "replace",
+   "old": "# An entire thick motion of a closed sphere with a fixed relative tensor bound of 2848 ppm",
+   "text": "# An entire thick motion of a closed sphere with a fixed relative tensor bound of 2848 ppm\n\n> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated."
   },
   {
    "path": "HANDOFF.md",
    "op": "replace",
-   "old": "[固定联动中心再升七模](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#keeping-the-linked-middle-disk-through-ten-further-radial-insertions-and-seven-new-waves) 217时谱.00242448，末焦1.036563，按首姿φ=.300275修v=.037458。",
-   "text": "[十八次母盘的正定恢复](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#inverse-autocorrelation-on-the-parent-degree-eighteen-motion) 管改.29887，1152阶修正焦1.00005931。用已修峰的实物复价。"
+   "old": "[联动新中心后的整时球](results/R940-the-new-central-disk-gives-a-thick-full-time-sphere-at-2848-ppm.md) 单一固定g全域谱<.002848，7237636叶0余，D₀<2.98624、整时管≥.29866、临末同刻双签。续同一原中心加密端点。",
+   "text": "偶阶半周原函数的末项两端须独立包围，已暂撤 7.5、3.25、0.81 ppm 端球及相应桥、6270、4540、2848 ppm 整时证书的严格性，正逐片复核。"
   },
   {
    "path": "open.md",
    "op": "replace",
-   "old": "[固定联动中心再升七模](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#keeping-the-linked-middle-disk-through-ten-further-radial-insertions-and-seven-new-waves) 217时谱.00242448，末焦1.036563，按首姿φ=.300275修v=.037458。",
-   "text": "[固定联动中心再升七模](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#keeping-the-linked-middle-disk-through-ten-further-radial-insertions-and-seven-new-waves) 217时谱.00242448，末焦1.036563，按首姿φ=.300275修v=.037458。 [十八次母盘的正定恢复](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#inverse-autocorrelation-on-the-parent-degree-eighteen-motion) 管改.29887，1152阶修正焦1.00005931。用已修峰的实物复价。"
+   "old": "[联动新中心后的整时球](results/R940-the-new-central-disk-gives-a-thick-full-time-sphere-at-2848-ppm.md) 单一固定g全域谱<.002848，7237636叶0余，D₀<2.98624、整时管≥.29866、临末同刻双签。续同一原中心加密端点。",
+   "text": "[联动新中心后的整时球](results/R940-the-new-central-disk-gives-a-thick-full-time-sphere-at-2848-ppm.md) 单一固定g全域谱<.002848，7237636叶0余，D₀<2.98624、整时管≥.29866、临末同刻双签。续同一原中心加密端点。 偶阶半周原函数的末项两端须独立包围，已暂撤 7.5、3.25、0.81 ppm 端球及相应桥、6270、4540、2848 ppm 整时证书的严格性，正逐片复核。"
+  },
+  {
+   "path": "results.md",
+   "op": "append",
+   "old": null,
+   "text": "- **暂撤严格性** 偶阶半周原函数的末项两端须独立包围，已暂撤 7.5、3.25、0.81 ppm 端球及相应桥、6270、4540、2848 ppm 整时证书的严格性，正逐片复核。"
   },
   {
    "path": "log.md",
    "op": "append",
    "old": null,
-   "text": "- 2026-12-12 01:22:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十八次母盘的正定恢复](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#inverse-autocorrelation-on-the-parent-degree-eighteen-motion) 管改.29887，1152阶修正焦1.00005931。用已修峰的实物复价。 实盘入口改为逆相关算子和真实初盘。"
+   "text": "- 2026-12-12 01:34:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 偶阶半周原函数的末项两端须独立包围，已暂撤 7.5、3.25、0.81 ppm 端球及相应桥、6270、4540、2848 ppm 整时证书的严格性，正逐片复核。"
   }
  ]
 }
