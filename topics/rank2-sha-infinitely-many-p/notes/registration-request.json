@@ -2,32 +2,25 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2259,
-      "source": "notes/2026-12-12-almost-periodic-support-of-the-original-taylor-moments-and-an-effective-upper-bound-on-a-missing-interval.md",
-      "result": "results/R2259-almost-periodic-support-of-the-original-taylor-moments-and-an-effective-upper-bound-on-a-missing-interval.md",
-      "title": "Almost periodic support of the original Taylor moments and an effective upper bound on a missing interval",
-      "summary": "真主测度矩的正支撑是模 $p-1$ 的非空余类并，截至 $X$ 只遗漏 $O_p(1+\\log^*X)$ 项。倒数 Hankel 每单位大小的深度斜率趋于 $d_p-1$。用首样本及分层整值多项式给出无未知局部常数的后继矩界。"
+      "number": 2263,
+      "source": "notes/2026-12-12-one-simultaneous-norm-and-the-split-prime-formula-for-the-cubic-class-conic.md",
+      "result": "results/R2263-one-simultaneous-norm-and-the-split-prime-formula-for-the-cubic-class-conic.md",
+      "title": "One simultaneous norm and the split-prime formula for the cubic class conic",
+      "summary": "全部严格线的联合域上 Hasse 范数障碍只有平方特征。一个三次椭圆单位是联合范数，解可移至至多 $d$ 个完全分裂素位，除子第一矩与平方 Artin 类给出 R2260 的二次式。"
     },
     {
-      "number": 2260,
-      "source": "notes/2026-12-12-one-plane-conic-counts-cubic-class-fields-and-simultaneous-elliptic-unit-norm-failures.md",
-      "result": "results/R2260-one-plane-conic-counts-cubic-class-fields-and-simultaneous-elliptic-unit-norm-failures.md",
-      "title": "One plane conic counts cubic class fields and simultaneous elliptic-unit norm failures",
-      "summary": "以三阶提升识别新三次普通类。在严格维数三的临界情形，一条射影二次曲线同时控制所有轴。非零 $\\Sha[p]$ 迫使每条线都有新三次类，或同一椭圆单位在至少 $p^2-p$ 个域都不是单位范数。"
+      "number": 2264,
+      "source": "notes/2026-12-12-simultaneous-near-minimum-valuations-at-every-taylor-order-in-a-small-primitive-window.md",
+      "result": "results/R2264-simultaneous-near-minimum-valuations-at-every-taylor-order-in-a-small-primitive-window.md",
+      "title": "Simultaneous near-minimum valuations at every Taylor order in a small primitive window",
+      "summary": "同一质量一有理乘子保留原一导，在各保留素数及所有 $d_p\\le t\\le T$ 同时把可达最小估值误差压到 $\\lceil\\log_p(2T)\\rceil$。与小整数窗合用只多 $O(m+\\pi(m)\\log T)$ 高度，仍缺主常数节省。"
     },
     {
-      "number": 2261,
-      "source": "notes/2026-12-12-the-field-of-one-original-mark-and-the-height-on-the-high-conductor-characters-detected-by-its-binary-derivatives.md",
-      "result": "results/R2261-the-field-of-one-original-mark-and-the-height-on-the-high-conductor-characters-detected-by-its-binary-derivatives.md",
-      "title": "The field of one original mark and the height on the high-conductor characters detected by its binary derivatives",
-      "summary": "单点代表的稳定子受一阶催化矩阵控制，避开有理正规曲线即迫使域次至少 $p^{2b-O_p(1)}$。各阶混合收缩强制真实高层角色同时检测指定惯性，并在这些角色上承载导子高度下界。"
-    },
-    {
-      "number": 2262,
-      "source": "notes/2026-12-12-the-entire-saturated-kummer-lattice-on-close-cyclic-directions-and-unequal-orders.md",
-      "result": "results/R2262-the-entire-saturated-kummer-lattice-on-close-cyclic-directions-and-unequal-orders.md",
-      "title": "The entire saturated Kummer lattice on close cyclic directions and unequal orders",
-      "summary": "从一组循环方向逐层分开的数目读其饱和迹零点格中全部原可除 Selmer 标记。约化部分为零时第 $i$ 条的长度恰为 $B-c_i$，$c_i+1$ 是首次能区别 $i$ 条方向的层数。两条不同阶的可除类可用同一轨道同时达到阶数乘积的次数下界。"
+      "number": 2265,
+      "source": "notes/2026-12-12-a-full-cyclic-heegner-field-of-the-exact-order-for-every-divisible-usual-class.md",
+      "result": "results/R2265-a-full-cyclic-heegner-field-of-the-exact-order-for-every-divisible-usual-class.md",
+      "title": "A full cyclic Heegner field of the exact order for every divisible usual class",
+      "summary": "任意原可除群的阶 $p^B$ 类都可在一个次数恰 $p^B$ 的全谱驯循环域上消失，整个 Weil–Châtelet 限制核就是它生成的线，无须约化部分为零。任两条独立可除类由同一真实轨道在次数恰为两阶之积的域上同时消去。"
     }
   ],
   "read_results": []
