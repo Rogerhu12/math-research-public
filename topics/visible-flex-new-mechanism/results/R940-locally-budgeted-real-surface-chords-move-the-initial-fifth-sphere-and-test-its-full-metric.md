@@ -26,3 +26,20 @@
  |\Delta v|^2\le B\sum_j u_j\,|D_jv|^2/\psi_j .
 \]
 权为零处其一喷也为零，相应项延取零。于是 \((T+\Delta)^*(T+\Delta)\) 在仿射下界 \(L=T^*T+2\operatorname{sym}(T^*\Delta)\) 与仿射上界 \(U=L+B\sum_j u_jD_j^*D_j/\psi_j\) 之间。对同一人为选择的有限 \(\epsilon\)，\(U_t\preceq(1+\epsilon)L_0,\ (1-\epsilon)U_0\preceq L_t\) 连同所有空间预算都是物理系数的凸充分条件。在新实物上交换最坏方向和足，并另测直接相对初 \(Y_0^*e\) 的完整谱；抽取有限足仍只构成有限验证。[正权盒和双向一喷](../scripts/r940_fit_independent_true_contact_regions_of_the_fifth_sphere_with_spatially_certified_convex_chord_budgets.py) · [上下两张完整矩阵的交换与真实位置](../scripts/r940_rebuild_each_fifth_sphere_inside_its_own_hull_while_solving_for_one_actual_initial_metric_across_all_times.py)。
+
+## 同时改变两张实际第一形时，每号的全方向支撑恰是一张实矩阵
+
+给定任意两张正在建设的真实切架，将作为方向下界的一侧按它自己的**旧**第一形白化。记其旧架为 \(U\in\mathbb R^{2\times3},\ UU^\top=I\)，新架为 \(A\)。另一侧的新架按同一个白化并除以允许长度比后记为 \(B\)。设 \(C=\operatorname{sym}(AU^\top)\)。每个单位材向 \(v\) 都有 \(v^\top Cv=(A^\top v)\cdot(U^\top v)\le |A^\top v|\)。因此全部方向满足 \(|B^\top v|\le v^\top Cv\) 就足以取得真两侧中的这一号。与旧架重合时，每个方向的支撑都取等且保其一阶导。对另一号，交换两侧、按新的受撑旧架重新白化。原材料和拟合世界的变量在两个窗中完全相同。对应固定 \(\epsilon\) 的两次长度比分别为 \(\sqrt{1+\epsilon}\) 和 \(1/\sqrt{1-\epsilon}\)。
+
+上述全部单位材向的支撑不等式恰等价于存在一个 \(\tau\ge0\) 使
+\[
+ \begin{pmatrix}2C-\tau I_2&B\\B^\top&\tau I_3\end{pmatrix}\succeq0 .
+\]
+整个矩阵对两张新世界切架以及 \(\tau\) 仿射。令 \(G=BB^\top\)。实际上
+\[
+ \max_{|v|=1}\big[\sqrt{v^\top Gv}-v^\top Cv\big]
+ =\inf_{\tau>0}{1\over2}\lambda_{\max}(\tau I+G/\tau-2C).
+\]
+算术几何均值给出“\(\le\)”。若 \(G\ne0\)，右边的凸函数在两端趋于无穷，故有内点极小 \(\tau_*\)。顶特征空间内单位向量的 \(v^\top Gv\) 取满其 Rayleigh 值域闭区间（实一维时是单点）。左右方向导数夹零，故 \(\tau_*^2\) 属于此区间。取使它等于 \(v^\top Gv\) 的顶特征向，前式取等。最后用 Schur 补；\(B=0\) 的情形直接取 \(\tau=0\)。该等价针对线性极支撑窗。旧短侧参考足处选取的方向，仍可能在大幅变形后与新短侧切架失配，因此还须重新定支撑并独立量真 \(G_t,G_0\)。
+
+二维材料上可将 \(\tau\) 压在 \([\sqrt{\lambda_{\min}G},\sqrt{\lambda_{\max}G}]\) 内二分，每步只需一个二阶对称矩阵的顶特征方向。顶根重合时直接从 \(G\) 的两特征向混成使 Rayleigh 值等于 \(\tau^2\) 的两种候选。真方向的最大残差给下界，任正 \(\tau\) 给上界。用于物理交换时，还须对双侧使用同一材料足、同一初始系数；数值测试与严格向外界分开。[完整双向移动架的分离与有限真实控制荷](../scripts/r940_separate_the_complete_metric_windows_of_two_independently_moving_fifth_sphere_tangent_frames.py)。
