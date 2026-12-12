@@ -292,12 +292,190 @@ def reference_clock_bounds(cfg0,root,out,cfg,V,K,n,scale):
     print('ACTUAL FULL REFERENCE FOR ONE COMMON CYLINDRICAL CLOCK',json.dumps(report),flush=True)
     (out/'global-reference-prices-for-the-exact-cylindrical-clock.json').write_text(json.dumps(report,indent=2)+'\n')
 
+
+def trig_jets(v,shared,fmax,C,fft_count,num_angle):
+    """Numerical periodic reconstruction; the endpoint and basin data use separate finer grids."""
+    k=np.fft.fftfreq(fft_count,1/fft_count)
+    a=np.arange(fft_count)*(2*np.pi/fft_count)
+    alpha=a.copy();turn=np.ones_like(a)
+    for j,w in enumerate(v,1):
+        alpha+=w*np.sin(2*j*a)/(2*j);turn+=w*np.cos(2*j*a)
+    if np.min(turn)<=0:raise ValueError('nonpositive waist turning')
+    nx=np.cos(alpha);ny=np.sin(alpha)
+    turnK=sum(q*np.cos(4*j*a) for j,q in enumerate(shared))
+    tangent=np.stack([-C*ny,C*nx]);velocity=np.fft.fft(tangent,axis=1)
+    position=velocity.copy();position[:,0]=0
+    position[:,1:]/=1j*k[None,1:];curve=np.fft.ifft(position,axis=1).real
+    values=[*curve,C*turnK*nx/turn,C*turnK*ny/turn,np.ones_like(a)]
+    for m in range(1,fmax+1):values.extend([np.cos(m*a),np.sin(m*a)])
+    fourier=np.fft.fft(np.array(values),axis=1)
+    if fft_count%(4*num_angle):raise ValueError('quadrature angles must be an FFT subgrid')
+    idx=np.arange(num_angle+1)*(fft_count//(4*num_angle))
+    return np.stack([np.fft.ifft(fourier*(1j*k[None,:])**der,axis=1).real[:,idx] for der in range(3)])
+
+
+def donor_jet(v,a):
+    def bump(x,c,w):
+        t=(x-c)/w;z=np.maximum(0,1-t*t)
+        return z**4,-8*t*z**3/w,(-8*z**3+48*t*t*z**2)/w**2
+    fields=[];meta=[]
+    for vc,vw in ((.22,.18),(.54,.23),(.80,.14)):
+        u,du,ddu=bump(v[:,None],vc,vw)
+        for ac,aw in ((np.pi/8,.295),(3*np.pi/8,.295)):
+            t,dt,ddt=bump(a[None,:],ac,aw)
+            f=[u*t,du*t,u*dt,ddu*t,du*dt,u*ddt]
+            for axis in ('horizontal','vertical'):
+                if axis=='vertical':
+                    W=np.zeros((len(a),3));W[:,2]=1;Wa=np.zeros_like(W);Waa=Wa
+                else:
+                    W=np.column_stack([np.cos(a),np.sin(a),np.zeros_like(a)])
+                    Wa=np.column_stack([-np.sin(a),np.cos(a),np.zeros_like(a)])
+                    Waa=-W
+                g=np.stack([x[:,:,None]*W[None,:,:] for x in f])
+                g[2]+=f[0][:,:,None]*Wa;g[4]+=f[1][:,:,None]*Wa
+                g[5]+=2*f[2][:,:,None]*Wa+f[0][:,:,None]*Waa
+                fields.append(g);meta.append([vc,vw,ac,aw,axis])
+    return np.stack(fields),meta
+
+
+def sampled_area_model(cfg,V,K,n,scale,shared,control,nrad,nang):
+    from math import comb
+    nodes,gw=np.polynomial.legendre.leggauss(nrad)
+    nodes=(nodes+1)/2;gw=gw/2
+    def B(deg):
+        return np.array([[comb(deg,k)*x**k*(1-x)**(deg-k) for k in range(deg+1)] for x in nodes])
+    basis=[B(5),B(4),B(3)]
+    mesh=np.array([float(v) for v in cfg['mesh']]);sp=np.diff(mesh)
+    v=(mesh[:-1,None]+sp[:,None]*nodes[None,:]).ravel()
+    rv=(sp[:,None]*gw[None,:]).ravel()
+    a=np.arange(nang+1)*np.pi/(2*nang)
+    wa=np.full(len(a),np.pi/(2*nang));wa[[0,-1]]*=.5
+    ang=cfg['top']
+    allposes=[];waists=[]
+    for pose in V:
+        harmonic=trig_jets(np.array([float(x) for x in pose[:n]]),shared,ang,
+                           float(cfg['C']),control['fft_count'],nang)
+        coeff=np.array(src.bernstein(cfg,pose[n:],K).tolist(),dtype=float).reshape(len(sp),3,6,-1)*float(scale)
+        fields=[]
+        radial=[coeff,5*np.diff(coeff,axis=2)/sp[:,None,None,None],
+                20*np.diff(coeff,n=2,axis=2)/sp[:,None,None,None]**2]
+        for vd,ad in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2)):
+            controls=np.einsum('kicm,ma->kica',radial[vd],harmonic[ad],optimize=True)
+            z=np.einsum('qc,kica->kqai',basis[vd],controls,optimize=True)
+            fields.append(z.reshape(len(v),len(a),3))
+        waist=np.einsum('im,ma->ai',coeff[0,:,0,:],harmonic[1])
+        allposes.append(np.stack(fields));waists.append(waist)
+    fields,meta=donor_jet(v,a)
+    return dict(data=np.stack(allposes),waists=np.stack(waists),rv=rv,wa=wa,
+                area_weights=8*rv[:,None]*wa[None,:],donors=fields,meta=meta)
+
+
+def actual_calibration(J,T,rv,wa,targets):
+    curves=[J[1,:,0],J[1,:,-1],T];quadratures=[rv,rv,wa]
+    x=np.zeros(3)
+    for _ in range(8):
+        vals=[];jac=[]
+        for V,q in zip(curves,quadratures):
+            p=(V*np.exp(x))**2
+            speed=np.sqrt(np.sum(p,axis=1));vals.append(np.dot(q,speed))
+            jac.append(np.sum((q/speed)[:,None]*p,axis=0))
+        residual=np.array(vals)-targets
+        if np.max(abs(residual))<=2e-14:break
+        x-=np.linalg.solve(jac,residual)
+    if np.max(abs(residual))>1e-11:raise ValueError('three-arc solve')
+    return J*np.exp(x),x
+
+
+def integral_rows(jets,model,gradient=True):
+    dot=lambda a,b:np.sum(a*b,axis=-1)
+    x,v,a,p,q,d=jets
+    n=np.cross(a,v);area=np.sqrt(dot(n,n));normal=n/area[:,:,None]
+    g=dot(v,v);h=dot(v,a);j=dot(a,a)
+    b=-dot(normal,p);m=-dot(normal,q);e=-dot(normal,d)
+    twoH=(b*j+e*g-2*m*h)/area**2;K=(b*e-m*m)/area**2
+    measure=area*model['area_weights']
+    vals=np.array([np.sum(measure),.5*np.sum(twoH*measure)])
+    cf=np.sqrt(np.maximum(0,(twoH/2)**2-K))
+    world=np.sqrt(dot(x,x))
+    geom=[float(np.max(abs(twoH/2)+cf)),float(np.max(world)),float(np.min(v[:,:,2]))]
+    if not gradient:return vals,None,geom
+    F=dot(model['donors'][:,0],normal[None,:,:,:])
+    return vals,np.stack([np.sum(F*z[None,:,:],axis=(1,2)) for z in (measure*twoH,measure*K)]),geom
+
+
+def moment_fit(cfg0,cfg,V,K,n,scale,old,report,weights,shared):
+    cfg.update(L=A(str(cfg['length'])),C=A(str(cfg['perimeter_scale'])),k0=A(1),
+               top=max(2*cfg['modes']+1,4*cfg['seam_order'],2*n),mesh=[A(str(q)) for q in cfg['knots']])
+    Q=np.asarray(weights.tolist(),dtype=float)
+    targets=np.array([2.286170309431882,2.286170309431882,1.5932973804618084])
+    results=[]
+    for iq,(ng,na) in enumerate(cfg0['moment_quadratures']):
+        model=sampled_area_model(cfg,V,K,n,scale,shared,cfg0,ng,na)
+        T=np.einsum('ij,jab->iab',Q,model['waists'])
+        # Keep the physical nodal tables once; process a continuous chord at a time.
+        P=(Q@model['data'].reshape(len(V),-1)).reshape((len(Q),)+model['data'].shape[1:])
+        del model['data']
+        def exact_at(t,b):
+            return actual_calibration((1-b)*P[t]+b*P[t+1],(1-b)*T[t]+b*T[t+1],
+                                      model['rv'],model['wa'],targets)
+        first,_=exact_at(0,0);aim=integral_rows(first,model,False)[0]
+        poses=[];times=[];rates=[];raw=[];changed=[];peaks=[];scales=[]
+        grid=cfg0['moment_steps_per_chord']*(2 if iq else 1)
+        for t in range(len(Q)-1):
+            for kclock in range(grid+int(t==len(Q)-2)):
+                h=kclock/grid
+                F,x=exact_at(t,h);stamp=t+h
+                vals,J,geometry=integral_rows(F,model);raw.append(vals.tolist())
+                if iq:
+                    c=np.array([np.interp(stamp,np.asarray(results[0]['chord_time']),v)
+                                for v in np.array(results[0]['coefficients']).T])
+                else:
+                    c=np.zeros(len(model['meta']))
+                    for _ in range(7):
+                        residual=(vals-aim)/aim
+                        if np.max(abs(residual))<3e-11:break
+                        jac=J/aim[:,None]
+                        dc=np.linalg.lstsq(jac,-residual,rcond=1e-12)[0]
+                        oldsize=np.max(abs(residual));accepted=False
+                        for f in (1,.5,.25,.125,.0625,.03125):
+                            v=c+f*dc
+                            if np.max(abs(v))>cfg0['maximum_world_coefficient']:continue
+                            new=F+np.tensordot(v,model['donors'],axes=(0,0))
+                            vv,_,_=integral_rows(new,model,False)
+                            if np.max(abs((vv-aim)/aim))<oldsize:
+                                c=v;vals,J,geometry=integral_rows(new,model);accepted=True;break
+                        if not accepted:break
+                    if t==len(Q)-2 and kclock==grid:
+                        # Preserve the material and spatial quarter exchange at the middle time.
+                        shaped=c.reshape(3,2,2);c=((shaped+shaped[:,::-1,:])/2).ravel()
+                new=F+np.tensordot(c,model['donors'],axes=(0,0))
+                vv,JJ,gg=integral_rows(new,model)
+                rates.append(float(np.linalg.svd(JJ/aim[:,None],compute_uv=False)[-1]))
+                times.append(stamp);poses.append(c.tolist());changed.append(vv.tolist());peaks.append(gg);scales.append(x.tolist())
+        quant=dict(physical_grid=[ng,na],target=aim.tolist(),raw=raw,corrected=changed,
+                   coefficients=poses,chord_time=times,minimum_Jacobian_singular=float(min(rates)),
+                   geometry=peaks,actual_scale_roots=scales,donors=model['meta'])
+        results.append(quant);np.savez_compressed(report/f'calibrated-moment-physical-{iq}.npz',
+                    coefficients=np.array(poses),chord_time=times,actual_scale_roots=scales)
+        summary=dict(level=iq,physical_grid=quant['physical_grid'],target=aim.tolist(),
+            old_range=np.array([np.min(raw,axis=0),np.max(raw,axis=0)]).tolist(),
+            new_range=np.array([np.min(changed,axis=0),np.max(changed,axis=0)]).tolist(),
+            max_relative=np.max(abs((np.array(changed)-aim)/aim),axis=0).tolist(),
+            minimum_Jacobian_singular=quant['minimum_Jacobian_singular'],
+            maximum_displacement_coefficient=float(np.max(abs(np.array(poses)))),
+            old_initial_maximum_radius=float(np.max(np.linalg.norm(first[0],axis=-1))),
+            sampled_shape_bounds=[float(max(z[0] for z in peaks)),float(max(z[1] for z in peaks)),float(min(z[2] for z in peaks))])
+        print('CALIBRATED WHOLE 118-CHORD WORLD AREA AND TOTAL MEAN CURVATURE',json.dumps(summary),flush=True)
+        (report/f'actual-moment-covered-clocks-{iq}.json').write_text(json.dumps(dict(summary=summary,full=quant))+'\n')
+
 def main():
     cfg0=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(parents=True,exist_ok=True);ctx.prec=cfg0['precision']
     cfg=json.loads((root/'controls.json').read_text());spec=cfg['sources'][0]
     if hashlib.sha256((root/spec['input']).read_bytes()).hexdigest()!=spec['sha']:raise ValueError('changed original surface')
     raw=np.load(root/spec['input']);V,Ks,K,n=arc.controls(cfg,raw);src.waist_k=Ks;scale=src.exact(raw['x'][0]).exp()
     old=json.loads((root/'certified-118-interval-three-arc-correction.json').read_text())
+    if cfg0.get('physical_moments'):
+        return moment_fit(cfg0,cfg,V,K,n,scale,old,out,Matrix(arc.cardinal_rows(cfg)),np.asarray(Ks,dtype=float))
     if cfg0.get('reference_clock'):
         return reference_clock_bounds(cfg0,root,out,cfg,V,K,n,scale)
     if cfg0.get('literal_cylinder'):
