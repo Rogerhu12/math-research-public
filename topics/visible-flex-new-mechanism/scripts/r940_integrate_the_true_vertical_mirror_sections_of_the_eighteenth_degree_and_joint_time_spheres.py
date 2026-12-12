@@ -164,6 +164,79 @@ def sampled_integrals(options, root, out, cfg, raw):
         mid=(p+r)/2
         rad=np.hypot((p-r)/2,h)
         return float(np.min(mid-rad)),float(np.max(mid+rad))
+    def vertical_change(position, normal, gram, form, curvature, signed_trace, weight, target, A0, M0):
+        """Choose a smooth vertical response from six global odd profiles, then solve both moments."""
+        X,U,V=position
+        g00,g01,g11=gram
+        b00,b01,b11=form
+        determinant=g00*g11-g01*g01
+        z=X[2]
+        nz=normal[2]
+        u=U[2]
+        v=V[2]
+        vu=(g11*u-g01*v)/determinant
+        vv=(g00*v-g01*u)/determinant
+        tangent_sq=vu*u+vv*v
+        beta=b00*vu**2+2*b01*vu*vv+b11*vv**2
+        area=float(np.sum(weight))
+        mean=float(np.sum(weight*signed_trace)/2)
+        d0=np.sqrt(A0/area)
+        length=float(spec['vertical_response']['length'])
+        harmonics=int(spec['vertical_response']['harmonics'])
+        derivatives=[]
+        # Gradient of M sqrt(A0/A); squared coefficient norm penalizes high derivatives.
+        for j in range(harmonics+1):
+            k=j/length
+            penalty=1/(1+k*k)
+            first=penalty*np.cos(k*z)
+            second=-penalty*k*np.sin(k*z)
+            change_area=np.sum(weight*tangent_sq*first)
+            change_mean=np.sum(weight*((signed_trace-2*beta)*first-nz*tangent_sq*second))/2
+            derivatives.append(d0*(change_mean-mean*change_area/(2*area)))
+        gradient=np.array(derivatives)
+        norm=float(np.linalg.norm(gradient))
+        if norm<1.e-7:raise ValueError('vertical correction loses first-order rank')
+        coefs=gradient/norm**2
+        first=np.zeros_like(z)
+        second=np.zeros_like(z)
+        amp1=amp2=0.
+        for j,cj in enumerate(coefs):
+            k=j/length
+            value=cj/(1+k*k)
+            first+=value*np.cos(k*z)
+            second-=k*value*np.sin(k*z)
+            amp1+=abs(value)
+            amp2+=abs(value)*k
+        h=0.
+        for i in range(7):
+            k=1+h*first
+            delta=1+(k*k-1)*tangent_sq
+            if np.min(k)<=0:raise ValueError('vertical map lost monotonicity')
+            Dp=2*k*first*tangent_sq
+            root=np.sqrt(delta)
+            area_new=np.sum(weight*root)
+            d=np.sqrt(A0/area_new)
+            factor=k*(k*k-1)/delta
+            mean_new=np.sum(weight*(k*signed_trace-factor*beta-h*second*nz*tangent_sq/delta))/2
+            resid=d*mean_new-M0
+            if abs(resid)<3.e-13:break
+            derivative_factor=(3*k*k-1)*first/delta-factor*Dp/delta
+            ma=np.sum(weight*Dp/(2*root))
+            mm=np.sum(weight*(first*signed_trace-derivative_factor*beta
+                       -second*nz*tangent_sq*(1-h*Dp/delta)/delta))/2
+            derivative=d*(mm-mean_new*ma/(2*area_new))
+            if derivative<.25:raise ValueError('vertical response root lost transversality')
+            h-=resid/derivative
+        else:raise ValueError('vertical two-integral solve did not converge')
+        gain=k*k-1
+        adjusted=eig((d*d*(g00+gain*u*u),d*d*(g01+gain*u*v),d*d*(g11+gain*v*v)),target)
+        lo=d*(1-abs(h)*amp1)
+        hi=d*(1+abs(h)*amp1)
+        lip=d*abs(h)*amp2
+        rb=float(spec['gauge_radius'])
+        if lo<=0:raise ValueError('global axis map not certified monotone for this real parameter tuple')
+        inherited=lo*lo/(hi/rb+lip)
+        return [*adjusted,d,h,resid,lo,hi,lip,inherited,norm,*list(h*coefs)]
     def state(Y,target,radial_weight,angular_weight,area_weight,mesh,reference_integrals):
         F,U,V,P,Q,D=Y
         dot=env['dot']
@@ -187,7 +260,11 @@ def sampled_integrals(options, root, out, cfg, raw):
         # Cayley-Hamilton gives II I^-1 II = tr(S) II - K I.
         t=d*d-z*z*K;v=2*d*z+z*z*tr
         second=eig((t*a+v*l,t*b+v*m,t*c+v*n),target)
-        return [*moments,*first,d,z,*second,np.max(kmax),F[0,0,0]-F[1,0,-1]]
+        record=[*moments,*first,d,z,*second,np.max(kmax),F[0,0,0]-F[1,0,-1]]
+        if spec.get('vertical_response'):
+            record.extend(vertical_change((F,U,V),N,(a,b,c),(l,m,n),K,tr,
+                          8*area*area_weight,target,A0,M0))
+        return record
     for level,(order,az) in enumerate(spec['spatial']):
         # Uniform angle grid contains all correction knots and uses composite Simpson weights.
         assert az%2==0 and az%grid['angular']==0
@@ -246,6 +323,15 @@ def sampled_integrals(options, root, out, cfg, raw):
                 five_minimum_initial_width=np.maximum(0,-np.min(full_shift[:,1:],axis=0)).tolist(),
                 five_best_parallel=(m1-m2)/2,five_allowable_expanded_diameter=10*(.4*m1+.6*m2),
                 finite_time_and_material_quadrature=True)
+            imin,imax=int(np.argmin(a[:,0])),int(np.argmax(a[:,0]))
+            result['area_extreme_locations']=[(int(schedule[k][0]),int(round(schedule[k][1]*count)),count,float(clocks[k])) for k in (imin,imax)]
+            if spec.get('vertical_response'):
+                result['physical_vertical_two_moment']=dict(
+                    metric=[float(np.min(a[:,13])),float(np.max(a[:,14]))],scale=extrema(a[:,15]),
+                    scalar_root=extrema(a[:,16]),max_M_residual=float(np.max(abs(a[:,17]))),
+                    minimum_monotone_slope=float(np.min(a[:,18])),maximum_lipschitz=float(np.max(a[:,19])),
+                    maximum_derivative_lipschitz=float(np.max(a[:,20])),inherited_radius=float(np.min(a[:,21])),
+                    response_norm=extrema(a[:,22]))
             key=f'{name}-{level}';results[key]=result
             np.savez_compressed(out/(key+'-true-moment-and-metric-prices.npz'),
                                 time=clocks,records=a,full_scale=df,full_parallel_and_width=full_shift)
