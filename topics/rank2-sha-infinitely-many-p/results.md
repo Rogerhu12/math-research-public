@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2217（Exact horizontal truncation of the usual primary groups in one two-generator anticyclotomic field）**。任意选定大分裂素数及有限精度 $b(p)$，一个至多双生成反圆分扩张的反射域 $B$ 有整个限制核恰为 $\bigoplus_p\Sha[p^{b(p)}]$，逐素数均有限。精度盖过有限约化指数时原通常像规范等于完全可除部。非正规点域也可同时捕获各型指定截断并界核指数。[完整证明](results/R2217-exact-horizontal-truncation-of-the-usual-primary-groups-in-one-two-generator-anticyclotomic-field.md)。
+
 - **R2215（Many inert primitive divisors of fixed elliptic points at prime-power indices）**。有固定原非挠点 $P$，对任意 $H,B\ge1$，正密度分裂素数 $p$ 在每个 $1\le j\le B$ 都给至少 $2H+1$ 个互异惰性好素数，使 $3^H P$ 的约化恰为 $p^j$ 阶。以三挠平移的除法多项式和素数等分布证明。形式分支在两 CM 槽均本原，仍缺与单轴原类的耦合。[完整证明](results/R2215-many-inert-primitive-divisors-of-fixed-elliptic-points-at-prime-power-indices.md)。
 
 - **R2213（One fixed rotation and exact index jumps without primitive root conditions）**。只除一次固定旋转 $g=(2+\sqrt{-3})/(2-\sqrt{-3})$，每窗至多 $7N+1$ 列整缩放取轨道阶。相邻阶商在 $p-\chi_K(p)\mid N$ 时最终等于野层常数加 $(1+v_pN)$ 乘原有限性指标（取赋值）。两次整数 gcd 给无假阳性、逐素数最终准确的检测，完全容许异常提升。[完整证明](results/R2213-one-fixed-rotation-and-exact-index-jumps-without-primitive-root-conditions.md)。

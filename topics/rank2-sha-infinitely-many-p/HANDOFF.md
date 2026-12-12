@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e7110b5d9a48ae79969c2aa9974908f604acd28c
+最近读过的提交：5f9406d75d5f91542d8fc0fb4ee32bbd189dfb7f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -29,14 +29,10 @@
 
 ## 新增数学结论
 
-### R2216：The exact global weight scale and the full ordinary angular convolution square
-
-算清四条原 Hermite 行的权标量 $B_{c,D}=\tau_c^2(f_c/\bar f_c)/D$。匹配 Igusa 周期后全普通角群上原 Katz 测度等于真实一元测度卷积平方乘标量与平移 $[N(f_c)/D]$。原 $E_{225}$ 度 90 得固定有理平移 $[90]$，与 $5625$ 比较后的交叉平方只差固定代数常数。[完整证明](results/R2216-the-exact-global-weight-scale-and-the-full-ordinary-angular-convolution-square.md)。
-
-### R2213：One fixed rotation and exact index jumps without primitive root conditions
-
-只除一次固定旋转 $g=(2+\sqrt{-3})/(2-\sqrt{-3})$，每窗至多 $7N+1$ 列整缩放取轨道阶。相邻阶商在 $p-\chi_K(p)\mid N$ 时最终等于野层常数加 $(1+v_pN)$ 乘原有限性指标（取赋值）。两次整数 gcd 给无假阳性、逐素数最终准确的检测，完全容许异常提升。[完整证明](results/R2213-one-fixed-rotation-and-exact-index-jumps-without-primitive-root-conditions.md)。
-
 ### R2215：Many inert primitive divisors of fixed elliptic points at prime-power indices
 
 有固定原非挠点 $P$，对任意 $H,B\ge1$，正密度分裂素数 $p$ 在每个 $1\le j\le B$ 都给至少 $2H+1$ 个互异惰性好素数，使 $3^H P$ 的约化恰为 $p^j$ 阶。以三挠平移的除法多项式和素数等分布证明。形式分支在两 CM 槽均本原，仍缺与单轴原类的耦合。[完整证明](results/R2215-many-inert-primitive-divisors-of-fixed-elliptic-points-at-prime-power-indices.md)。
+
+### R2217：Exact horizontal truncation of the usual primary groups in one two-generator anticyclotomic field
+
+任意选定大分裂素数及有限精度 $b(p)$，一个至多双生成反圆分扩张的反射域 $B$ 有整个限制核恰为 $\bigoplus_p\Sha[p^{b(p)}]$，逐素数均有限。精度盖过有限约化指数时原通常像规范等于完全可除部。非正规点域也可同时捕获各型指定截断并界核指数。[完整证明](results/R2217-exact-horizontal-truncation-of-the-usual-primary-groups-in-one-two-generator-anticyclotomic-field.md)。
