@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：71286ac4709f5aa81c35b6cbb1c3fcc99f6bd62d
+最近读过的提交：0d00db34797696f38ec04d92189a04692f0f71b0
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2305：A short integral polynomial for the complete two-type denominator at all depths
-
-用一个次数 $O(n\log\log(3n))$、平均线性的整系数多项式及双 Bernoulli 评价给两型全深度标尺。除以 $n$ 后分母去根基恰为 $\prod_{e_p\mid n}p^{1+v_p n}$，连非主角的 $p\mid n$ 也至多一次极点。将原两型真导数及平移表所用巨大指标降至近线性，首层必要次数至少 $2n-4$。[完整证明](results/R2305-a-short-integral-polynomial-for-the-complete-two-type-denominator-at-all-depths.md)。
-
 ### R2306：Unbounded derived length at one fixed prime from three integral strict classes
 
 固定大分裂研究 $p$，三条整严格类使 $F_\infty$ 上有处处未分歧、研究素位分裂且导出长度无穷的 pro-$p$ 扩张。普通 Hilbert $p$ 类域塔的导长随除点深度趋于无穷。以一条固定高秩 Mordell 曲线，得到原除点塔经固定至多三次基变后的无条件对照。[完整证明](results/R2306-unbounded-derived-length-at-one-fixed-prime-from-three-integral-strict-classes.md)。
@@ -41,3 +37,7 @@
 ### R2307：The common translation ideal of the genuine Bernoulli table and its exact local periods
 
 普通 Bernoulli 表的平移消去理想恰为所有普通简单素数的 $(X^{(p-1)\operatorname{ord}_p(a_p)/6}-1)$ 之交。双 Bernoulli 迹的两型标记全表则取 $(X^{e_p/\gcd(e_p,H)}-1)$ 之交。两型全表无非零共同整系数平移关系等价于原曲线有无穷多个不同通常有限素数。[完整证明](results/R2307-the-common-translation-ideal-of-the-genuine-bernoulli-table-and-its-exact-local-periods.md)。
+
+### R2308：Minimal simultaneous removal of the K3 residue and two-dimensional coefficients in the top Hasse principle
+
+唯一剩余见证在每个闭点的 hensel 局部函数域为零。任意有限多剩余同时主化的最小泛有限度恰为各阶最小公倍数，固定函数开根达到。单类另有次数为周期的常数域，大周期时点域与两点的 adelic 除点域无交。Kato–Jannsen 和循环范数剩余给二维模 $p$ 系数顶次 Hasse 注入，故原残余与所有这类一阶元素的杯积恒零。[完整证明](results/R2308-minimal-simultaneous-removal-of-the-k3-residue-and-two-dimensional-coefficients-in-the-top-hasse-principle.md)。

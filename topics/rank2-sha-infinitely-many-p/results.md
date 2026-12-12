@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2308（Minimal simultaneous removal of the K3 residue and two-dimensional coefficients in the top Hasse principle）**。唯一剩余见证在每个闭点的 hensel 局部函数域为零。任意有限多剩余同时主化的最小泛有限度恰为各阶最小公倍数，固定函数开根达到。单类另有次数为周期的常数域，大周期时点域与两点的 adelic 除点域无交。Kato–Jannsen 和循环范数剩余给二维模 $p$ 系数顶次 Hasse 注入，故原残余与所有这类一阶元素的杯积恒零。[完整证明](results/R2308-minimal-simultaneous-removal-of-the-k3-residue-and-two-dimensional-coefficients-in-the-top-hasse-principle.md)。
+
 - **R2307（The common translation ideal of the genuine Bernoulli table and its exact local periods）**。普通 Bernoulli 表的平移消去理想恰为所有普通简单素数的 $(X^{(p-1)\operatorname{ord}_p(a_p)/6}-1)$ 之交。双 Bernoulli 迹的两型标记全表则取 $(X^{e_p/\gcd(e_p,H)}-1)$ 之交。两型全表无非零共同整系数平移关系等价于原曲线有无穷多个不同通常有限素数。[完整证明](results/R2307-the-common-translation-ideal-of-the-genuine-bernoulli-table-and-its-exact-local-periods.md)。
 
 - **R2306（Unbounded derived length at one fixed prime from three integral strict classes）**。固定大分裂研究 $p$，三条整严格类使 $F_\infty$ 上有处处未分歧、研究素位分裂且导出长度无穷的 pro-$p$ 扩张。普通 Hilbert $p$ 类域塔的导长随除点深度趋于无穷。以一条固定高秩 Mordell 曲线，得到原除点塔经固定至多三次基变后的无条件对照。[完整证明](results/R2306-unbounded-derived-length-at-one-fixed-prime-from-three-integral-strict-classes.md)。
