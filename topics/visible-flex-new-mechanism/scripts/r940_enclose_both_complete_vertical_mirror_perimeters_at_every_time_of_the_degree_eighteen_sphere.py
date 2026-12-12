@@ -171,27 +171,39 @@ def run(options, root, out, cfg, raw):
     assert 4 <= depth <= 10
     poses, shared, curvature, waist_variables = arc.controls(cfg, raw)
     assert len(poses) == 19
-    position.waist_k = shared
+
+    # Use the same Cartesian radial and angular jets as the independently
+    # certified complete T18 disk quadrature, including both mirror endpoints.
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('t18_mirror_cartesian_source', root/'joint-time-certified-source.py')
+    disk = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(disk)
+    disk.waist_k = shared
     scale = position.exact(raw['x'][0]).exp()
     cfg.update(L=A(str(cfg['length'])), C=A(str(cfg['perimeter_scale'])), k0=A(1),
                mesh=[A(str(x)) for x in cfg['knots']],
                top=max(2*cfg['modes']+1,4*cfg['seam_order'],2*waist_variables))
+    cfg['fine'] = list(cfg['knots'])
     cells = len(cfg['mesh'])-1
+    nt, order = options['quadrant'], options['angular_order']
+    assert order % 2 == 1
     material = []
     for pose in poses:
         turn = pose[:waist_variables]
-        _, dx, dy = arc.angle_data(turn, options['quadrant'], options['angular_order'], cfg['C'])
-        basis = position.bernstein(cfg, pose[waist_variables:], curvature)
+        _, panels = disk.angles(A(0), turn, cfg['top'], 2*nt, order, cfg['C'])
+        basis = disk.bernstein(cfg, pose[waist_variables:], curvature)
         row = []
         for side in (0,1):
-            angular = arc.boundary_vector(turn, shared, dx, dy, cfg['C'], cfg['top'], side)
+            angle = panels[nt-1 if side else 0]
+            sign = 1 if side else -1
+            angular = [sum(coef*sign**j for j,coef in enumerate(vec)) for vec in angle.tolist()]
             cart = basis * Matrix([[a] for a in angular])
             for j in range(cells):
                 for b in range(6):
                     for coordinate in (side,2):
                         row.append(scale*cart[18*j+6*coordinate+b,0])
         if not all(v.is_finite() for v in row):
-            raise ArithmeticError(f"nonfinite spatial controls at pose {len(material)}, dx={dx}, dy={dy}, K={curvature}, scale={scale}")
+            raise ArithmeticError(f"nonfinite spatial controls at pose {len(material)}, side={side}, K={curvature}, scale={scale}")
         material.append(row)
     weights = []
     for j in range(55):
