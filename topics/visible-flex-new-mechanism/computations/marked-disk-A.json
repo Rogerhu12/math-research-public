@@ -1,29 +1,173 @@
 {
- "title": "Test the two new independent cap positions with a frozen and then a moving reference",
+ "title": "Restore the end and motion theorems by odd-order inclusion and complete panel recomputation",
  "edits": [
   {
-   "path": "notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md",
-   "op": "append",
+   "path": "results/R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md",
+   "op": "create",
    "old": null,
-   "text": "\n## Inserting two physical disks on the near side of the five position clock\n\n**Numerical evidence.** Start with the three independent positions of the lower dimensional five-pose fit. Form the two conjugates by reflecting the turn and polar signs and interchanging the two Cartesian coefficient arrays with the Fourier signs. Use the Lobatto index clock on these five full parameter rows. Insert slots 4 and 13 at the new abscissae $\\cos(\\pi/8)$ and $\\cos(3\\pi/8)$ between successive positive-half nodes, respectively. The largest safe tested fraction of the degree-four prediction relative to the local chord was .25 and 0, respectively. Their first harmonics are 1.173613665 and .486613701. Keep every existing control exactly at insertion. On this new nine-position object first keep all 941 center parameters fixed and only then admit common shape changes. The maximum parameter changes on that center in the two free solves were .68912 and .17047 respectively.\n\nUse [script](https://github.com/Rogerhu12/math-research-public/blob/1af804d10b81bc509d1ef1d3a48b08539a6ad55a/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/1af804d10b81bc509d1ef1d3a48b08539a6ad55a/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48914481125. Input annulus/pivot-1.npz SHA-256 735f6a3d2f238b3a062204ec4e6a5f5ac472de3418ef29ed5556bdb2817221ee from archive 16586360028 SHA-256 901d38a1916471c5334e2ed4c0c51e1440e27cf3ed04ba65f0d60a38cb251e65. Output archive 16592494298 SHA-256 7850986b4a3724908ed3ad4df0f3037268b7c88f9871c9340f787f090240217a. pivot-0.npz SHA-256 8e44728f22d892817f906ccecc96e15ecc2e17ef85df5a3fa1bd3ae3075f7ad3, pivot-1.npz SHA-256 671813940db90f26a945253191c2e01d9c9a7dd65ae485be845b27268db6d2d5, pivot-2.npz SHA-256 88656f2cad6b81c2836b69e395184f111f0062fd2bf432bedf912cb08a22ac06. \n\nThe stages below use one reference disk each. The reference and its tensor can move between stages. The first line uses the input. These are independent checks at 209 angles and 16 radial sites per span. Focal checks use 0.29872. The last two columns apply only to position zero.\n\n|stage|worst index|peak relative Gram|$v$|$\\phi$|focal index|focal ratio|$v$|$\\phi$|radius|orbit bound|\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n|input|13|0.13348463|0.17128000|0.56719583|4|1.123222|0.0002000000|1.570796|1.493072200|0.8978305114|\n|0|13|0.0060083824|0.18025600|0.58347352|13|1.093798|0.1526800|0.8032222|1.493151601|0.8977973553|\n|1|4|0.0025909011|0.031925000|0.16839262|13|1.008225|0.01446250|0.000000|1.493418144|0.8976297468|\n|2|0|0.0023945235|0.029175000|0.16025378|4|1.003763|0.1619800|0.2416422|1.493573718|0.8972833864|\n\nMaximum of the best relative directional gradient discrepancies 2.584696e-8. Final shared data, in the order of the common log scale, the waist coefficients followed by the log square root of the polar determinant, are $(-0.0199666894,0.280686434,-0.609513855,0.537806040,-0.154078789,0.120712852,-0.0531025406,-0.507690606)$. The smallest sampled divided area is 0.40914254. Finite stages give neither an all-time path nor a reach bound.\n\nAfter the last stage the interior focal peak is in the newly inserted slot 4. On the boundary, a direct evaluation of $R C |\\sum k_j\\cos(4j\\phi)|/(\\exp(s) q(\\phi))$ at $\\phi=12638\\pi/40000$ in the same slot gives approximately $1.07458$. Here $s$ is the shared log scale. Inserting both new physical shapes exposes the importance of fitting their true seam curvature along with the whole shoulder."
+   "text": "# Half-turn integration on the actual material disks\n\n**Proved after correction.** The original order-12 starting-point enclosures by themselves do not justify the bounds. The interval argument below replaces them. It proves the stated geometric and metric bounds in the linked constructions, with corrected tight intervals for the marked witnesses. In particular on the **same** 2848 ppm path,\n$$\n D_0<2.98624,\\quad \\inf_t {\\rm reach}(F_t)\\ge .29866,\\quad\n \\delta_{\\rm mat}(0,431/432)>.8960395135,\\quad\n \\delta_{\\rm E}(0,431/432)>.0004764096.\n$$\nHere the metric stays equal to the induced center metric as a reference, with tolerance $.002848$ on the full tensor. The result at $.81$ ppm for a different sphere concerns both complete ends and all intermediate **area forms** only.\n\n## The endpoint remainder\n\nWrite a coordinate of the primitive increment from one panel center in a normalized variable $-1\\le z\\le1$ as\n$$\n U(z)=\\sum_{k=1}^{d-1}a_kz^k+r(z)z^d,\\qquad r(z)\\in I.\n$$\nThe tangent Taylor expansion through its interval term of order $d-1$, integrated from zero, gives this enclosure. In particular both signs give a weighted average in the same interval after factoring out $z^d$. Central antisymmetry gives the starting position as minus the sum of the panel half increments. The last term of $(U(1)-U(-1))/2$ is\n$$\n \\tfrac12(r(1)-(-1)^d r(-1)).\n$$\nFor odd $d$ it lies in $I$. For even $d$ it needs $(I-I)/2$ unless more is proved. The old odd-power sum at $d=12$ deleted this contribution. For example $U(z)=z^{13}$ already gives a nonzero half increment with zero coefficients below degree 12.\n\n## Retaining exactly the valid bounds\n\nUse [script](https://github.com/Rogerhu12/math-research-public/blob/152d217e7864c80232ad98540942701a5b0925d6/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/152d217e7864c80232ad98540942701a5b0925d6/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48914036537 with 154-bit Arb and the original exact disk inputs from the individual rows of the parameter file. Use the same panels, offsets, angular recurrences and coefficient interpretation as in each original run. On each pose form a second, independent primitive of order **19**. Its starting position is valid by the odd case. From the left edge of each panel compute the center by subtracting its increment to $-1$ and then compute the next edge by adding its increment to $1$. Both operations are interval operations, so variations in dependence do not weaken the conclusion. All marked comparisons use only this new starting position, including a new integration starting at $\\pi/2$ when needed.\n\nFor the other tests the only affected inputs to the local angular models are the two constant coefficients of the planar primitive. In particular the tangent, reciprocal turn, harmonics and nonconstant increment coefficients use no starting point. Rebuild the original balls in the same precision and order. For each selected panel test containment of each new constant ball by the corresponding old constant ball using Arb, separately in both coordinates and at every pose used there. Containment certifies the old constant as a valid enclosure, regardless of how it was obtained. A failed inclusion replaces that entry by the new ball and triggers recomputation for the **union** of offending panels. Thus no smaller interval is inferred from an old downstream test. Either its actual inputs were valid, or the test is carried out again.\n\nThe retest runs over every radial span. For the linked motions it also runs over all 18 first-half chords against the fixed middle disk, including the initial size test. For the two-pose bridges it covers their entire interpolation. Reflection and the unchanged polar and waist identities extend these covers as in the original proofs. The area sum in case 12 is recomputed in full. The original aggregate leaf counts remain descriptions of those runs only.\n\n|case|certificate|angular panels used|retained|recomputed|new accepted leaves|\n|---:|---|---:|---:|---:|---:|\n|6|[7.5 ppm ends](./R940-two-higher-frequency-material-spheres-have-a-common-complete-gram-tensor-within-seven-and-a-half-ppm.md)|2048|2040|8|1501|\n|7|[7.5 ppm bridge](./R940-the-seven-and-a-half-ppm-end-spheres-are-connected-by-a-full-tube-with-the-waist-and-both-polar-metrics-fixed.md)|2048|2042|6|4168|\n|8|[3.25 ppm ends](./R940-a-third-pair-of-thick-marked-spheres-has-a-complete-common-tensor-within-three-and-a-quarter-ppm.md)|2560|2550|10|2053|\n|10|[0.81 ppm ends](./R940-enlarged-cartesian-fields-give-a-whole-sphere-0-81-ppm-tensor-window-on-the-two-marked-ends.md)|4096|4079|17|3643|\n|11|[6270 ppm motion](./R940-a-single-fixed-full-tensor-on-an-entire-thick-motion-by-physical-chords.md)|480|477|3|11537|\n|12|[0.81 ppm area](./R940-a-thick-motion-retains-the-0-81-ppm-end-tensors-and-the-same-area-tolerance-at-every-material-point.md)|1280|0|1280|1126400|\n|13|[4540 ppm motion](./R940-the-repaired-shoulder-gives-an-all-time-thick-sphere-at-4540-ppm.md)|480|477|3|13890|\n|14|[2848 ppm motion](./R940-the-new-central-disk-gives-a-thick-full-time-sphere-at-2848-ppm.md)|480|477|3|27405|\n|15|[0.81 ppm tube I](./R940-a-thick-motion-retains-the-0-81-ppm-end-tensors-and-the-same-area-tolerance-at-every-material-point.md)|3952|3941|11|9055|\n|16|[0.81 ppm tube II](./R940-a-thick-motion-retains-the-0-81-ppm-end-tensors-and-the-same-area-tolerance-at-every-material-point.md)|144|144|0|0|\n|17|[3.25 ppm tube I](./R940-one-initial-area-form-through-a-complete-thick-motion-of-the-third-pair-of-mirrored-spheres.md)|3584|3573|11|7106|\n|18|[3.25 ppm tube II](./R940-one-initial-area-form-through-a-complete-thick-motion-of-the-third-pair-of-mirrored-spheres.md)|1024|1024|0|0|\n\nIn every row with $r$ recomputed panels their indices are exactly $[0,r)$ in the original numbering, with no outstanding leaf on them. Cases 15 and 16 partition 4096 panels by removing and then taking the 144 panels in the second test, using radii $.30329$ and $.30276$ respectively. Cases 17 and 18 remove $[256,512)\\cup[3584,3840)$ from 4096 and take $[512,1024)\\cup[7168,7680)$ of 8192 instead, using $.3045$ and $.30436$. The original order-13 area integral for that pair already used the odd case.\n\nFor case 12, five time slabs and the full spatial integration give outward bounds\n$$\n .54308<F<.86394,\\quad B>13.96290,\\quad V<26.051,\\quad A_0<25.429,\n \\quad |\\Delta|<.023803,\\quad 1\\le k<1.000071.\n$$\nHere $V$ denotes the raw area in that calculation. Use these numbers directly with the narrower scales $.993$ and $1.0156$ in the area proof and the established radius $.30276$. No reliance on the preliminary larger radius in the script's scale check is necessary.\n\n## Half-chord differences\n\n|case|new enclosure|\n|---:|---|\n|6|`[0.901894879048782003420417493709322458801033 +/- 1.95e-43]`|\n|8|`[0.899921112753600705888908035017805867957717 +/- 6.65e-43]`|\n|10|`[0.899812944925384775122497485277634344482842 +/- 6.33e-43]`|\n|11|`[0.8988140595752464666240218257275166659513488 +/- 7.88e-44]`|\n|13|`[0.897893182402063144742599335773091569829191 +/- 4.18e-43]`|\n|14|`[0.898165011367937161992613694572992126549315 +/- 2.15e-43]`|\n\nThese intervals replace even the last digits of any earlier marked estimates. In case 14 the reach and embedding hypotheses of the [signed-volume and mesh calculation](./R940-a-specified-common-witness-time-and-three-material-meshes-on-the-linked-disk-path.md) now follow on the entire path. There the odd-order integrations give the material lower bound and a signed volume increase $>.0117691382$ at the specified late time. The outer tube volume estimate in that calculation gives the displayed unmarked lower bound at this same time and $>.03914378$ at the midpoint.\n\n## Reproduction\n\nUse archive 16592117849 SHA-256 e6a3aff9593a319d5213e977b35a6707fe03005359a026162b42018c78466fb9. The parameter file supplies the full original version, input filename, archive and input digests per case. Each numbered output directory contains the selection and a main report, named line.json for the paths, area-1280.json for the area integral and corrected.json otherwise.\n\n|case|original version|main report SHA-256|\n|---:|---|---|\n|6|4eef8cb8acaa|eeba122a03cc9b192b6ea4256eae89552597b8a786a9763576d205cf03d70a3a|\n|7|3b36953035f6|e439af9c69ffad9b04a2b7ec9418b4900983327e9dc8d18e8fcc2def886f5d2e|\n|8|83a6153245e6|4ce2e29702a917e9aca6f4e0211d385c4e4a45d9e55a1932cbc664b1b80c7b78|\n|10|2c6907242479|5ecb1612babc78c344a30ff3b473265584b9ebb47a19552a18f64c6cdc573472|\n|11|99a2793fae26|baf39395fc390a6ecbaa151560ace086a2b6f2e1a7b30db3711118c3b2521efa|\n|12|92afc1ffb912|9e889df5e1a907f6ea1f59f0d177fd65faa36695140ebbe98d764102ba33cbd7|\n|13|0a7bc7f899f6|bdfddfdcd196c45b485245655f616be6c6c2dcd7fabe37c40b044213737816e5|\n|14|0ff6477a24b8|cbb453c3a4ded363f2e0603bcdbbb58026554938c6085802e5c0351280922aa9|\n|15|b6a4bdade250|d5d5ecb54d8c0e714b008efb8dc662627be9bbf7cd7c4f3233cbb6314b0d689c|\n|16|34a5c5c8aaa2|b62ed61511fec18a2924c1d9d7cff18182d29f6b7ded6fbdb1da01b991a54209|\n|17|b0dd8a4488fb|06bbe4de704ad99861911e3bac297930a44c4927dd9a838d7d48a90127b69d37|\n|18|c7f158a9a9f7|d7c9a582a3136981c810303816de93932efdc798aa9fabad349fef0700469f2f|\n"
+  },
+  {
+   "path": "results/R940-two-higher-frequency-material-spheres-have-a-common-complete-gram-tensor-within-seven-and-a-half-ppm.md",
+   "op": "replace",
+   "old": "> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated.",
+   "text": "> **Corrected certificate.** The [order-19 primitive and affected-panel retest](./R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) completes the interval proof below. Use its angular constants and retested panels in place of the original even-order half-turn step."
+  },
+  {
+   "path": "results/R940-two-higher-frequency-material-spheres-have-a-common-complete-gram-tensor-within-seven-and-a-half-ppm.md",
+   "op": "replace",
+   "old": "The half-chord difference is enclosed by $.901894879048782003420417493709322459341537\\pm2.18\\cdot10^{-43}$. Thus even the upper bound $2(1.4945)$ on the initial diameter leaves margin greater than .00519487 for either sign of the alignment. As in the first pair, vertical monotonicity and the saddle waist identify the equator up to a rigid motion, and the positive first curvature harmonics differ by $.004/C$. Hence the two images are noncongruent.",
+   "text": "The half-chord difference is enclosed by $.901894879048782003420417493709322458801033\\pm1.95\\cdot10^{-43}$. Thus even the upper bound $2(1.4945)$ on the initial diameter leaves margin greater than .00519487 for either sign of the alignment. As in the first pair, vertical monotonicity and the saddle waist identify the equator up to a rigid motion, and the positive first curvature harmonics differ by $.004/C$. Hence the two images are noncongruent."
+  },
+  {
+   "path": "results/R940-the-seven-and-a-half-ppm-end-spheres-are-connected-by-a-full-tube-with-the-waist-and-both-polar-metrics-fixed.md",
+   "op": "replace",
+   "old": "> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated.",
+   "text": "> **Corrected certificate.** The [order-19 primitive and affected-panel retest](./R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) completes the interval proof below. Use its angular constants and retested panels in place of the original even-order half-turn step."
+  },
+  {
+   "path": "results/R940-a-third-pair-of-thick-marked-spheres-has-a-complete-common-tensor-within-three-and-a-quarter-ppm.md",
+   "op": "replace",
+   "old": "> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated.",
+   "text": "> **Corrected certificate.** The [order-19 primitive and affected-panel retest](./R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) completes the interval proof below. Use its angular constants and retested panels in place of the original even-order half-turn step."
+  },
+  {
+   "path": "results/R940-a-third-pair-of-thick-marked-spheres-has-a-complete-common-tensor-within-three-and-a-quarter-ppm.md",
+   "op": "replace",
+   "old": " .899921112753600705888908035017805867994483\\ \\pm\\ 5.88\\cdot10^{-43}.",
+   "text": " .899921112753600705888908035017805867957717\\ \\pm\\ 6.65\\cdot10^{-43}."
+  },
+  {
+   "path": "results/R940-enlarged-cartesian-fields-give-a-whole-sphere-0-81-ppm-tensor-window-on-the-two-marked-ends.md",
+   "op": "replace",
+   "old": "> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated.",
+   "text": "> **Corrected certificate.** The [order-19 primitive and affected-panel retest](./R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) completes the interval proof below. Use its angular constants and retested panels in place of the original even-order half-turn step."
+  },
+  {
+   "path": "results/R940-enlarged-cartesian-fields-give-a-whole-sphere-0-81-ppm-tensor-window-on-the-two-marked-ends.md",
+   "op": "replace",
+   "old": "The moving marks are the same waist antipodes as in the linked proof. The new enclosure of the half-chord difference is $.899812944925384775122497485277634344482972$ with radius less than $6.78\\cdot10^{-43}$. This exceeds $.3(2.98)$ and gives the stated marked lower bound. Both waists have positive turn and strict saddle sign on the doubled surface, so [recovery of the mirror oval](./R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md) applies. Its first nonconstant arclength curvature amplitude differs by $.004/1.0477$, excluding congruence on the same pair.",
+   "text": "The moving marks are the same waist antipodes as in the linked proof. The new enclosure of the half-chord difference is $.899812944925384775122497485277634344482842$ with radius less than $6.33\\cdot10^{-43}$. This exceeds $.3(2.98)$ and gives the stated marked lower bound. Both waists have positive turn and strict saddle sign on the doubled surface, so [recovery of the mirror oval](./R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md) applies. Its first nonconstant arclength curvature amplitude differs by $.004/1.0477$, excluding congruence on the same pair."
+  },
+  {
+   "path": "results/R940-a-single-fixed-full-tensor-on-an-entire-thick-motion-by-physical-chords.md",
+   "op": "replace",
+   "old": "> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated.",
+   "text": "> **Corrected certificate.** The [order-19 primitive and affected-panel retest](./R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) completes the interval proof below. Use its angular constants and retested panels in place of the original even-order half-turn step."
+  },
+  {
+   "path": "results/R940-a-single-fixed-full-tensor-on-an-entire-thick-motion-by-physical-chords.md",
+   "op": "replace",
+   "old": "The terminal image is congruent to the initial one. For the two opposite material points on the waist at angles $0,\\pi$, the difference of the initial and terminal half-chord lengths lies in $[0.898814059575246466624021825727527840781356 +/- 4.03e-43]$. This strictly exceeds $.3D_0$ and lower bounds the aligned uniform error even allowing reflections. The strict inequality persists at all sufficiently late times.",
+   "text": "The terminal image is congruent to the initial one. For the two opposite material points on the waist at angles $0,\\pi$, the difference of the initial and terminal half-chord lengths lies in $[0.8988140595752464666240218257275166659513488 +/- 7.88e-44]$. This strictly exceeds $.3D_0$ and lower bounds the aligned uniform error even allowing reflections. The strict inequality persists at all sufficiently late times."
+  },
+  {
+   "path": "results/R940-a-thick-motion-retains-the-0-81-ppm-end-tensors-and-the-same-area-tolerance-at-every-material-point.md",
+   "op": "replace",
+   "old": "> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated.",
+   "text": "> **Corrected certificate.** The [order-19 primitive and affected-panel retest](./R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) completes the interval proof below. Use its angular constants and retested panels in place of the original even-order half-turn step."
+  },
+  {
+   "path": "results/R940-the-repaired-shoulder-gives-an-all-time-thick-sphere-at-4540-ppm.md",
+   "op": "replace",
+   "old": "> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated.",
+   "text": "> **Corrected certificate.** The [order-19 primitive and affected-panel retest](./R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) completes the interval proof below. Use its angular constants and retested panels in place of the original even-order half-turn step."
+  },
+  {
+   "path": "results/R940-the-repaired-shoulder-gives-an-all-time-thick-sphere-at-4540-ppm.md",
+   "op": "replace",
+   "old": "For the opposite marked pair $0,\\pi$ at the waist the half-chord change at the end lies in $[0.897893182402063144742599335773078067942747 +/- 3.19e-43]$. This exceeds $.6\\cdot1.49262$, so the triangle inequality gives the strict marked bound even for arbitrary orthogonal alignments, and continuity retains it near the end. The verifier also checks distinct first angle coefficients in the first two poses. As in the linked proof, in the interior of the reflected last chord this strictly shortens the perimeter of the waist relative to the initial one. The terminal waist has positive planar curvature and negative Gaussian curvature, persisting for sufficiently late times. Apply [mirror waist recovery](./R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md) there. This gives the strict image change at the same late interior time. The endpoint itself is congruent as an unmarked set.",
+   "text": "For the opposite marked pair $0,\\pi$ at the waist the half-chord change at the end lies in $[0.897893182402063144742599335773091569829191 +/- 4.18e-43]$. This exceeds $.6\\cdot1.49262$, so the triangle inequality gives the strict marked bound even for arbitrary orthogonal alignments, and continuity retains it near the end. The verifier also checks distinct first angle coefficients in the first two poses. As in the linked proof, in the interior of the reflected last chord this strictly shortens the perimeter of the waist relative to the initial one. The terminal waist has positive planar curvature and negative Gaussian curvature, persisting for sufficiently late times. Apply [mirror waist recovery](./R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md) there. This gives the strict image change at the same late interior time. The endpoint itself is congruent as an unmarked set."
+  },
+  {
+   "path": "results/R940-the-new-central-disk-gives-a-thick-full-time-sphere-at-2848-ppm.md",
+   "op": "replace",
+   "old": "> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated.",
+   "text": "> **Corrected certificate.** The [order-19 primitive and affected-panel retest](./R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) completes the interval proof below. Use its angular constants and retested panels in place of the original even-order half-turn step."
+  },
+  {
+   "path": "results/R940-the-new-central-disk-gives-a-thick-full-time-sphere-at-2848-ppm.md",
+   "op": "replace",
+   "old": "For the opposite marked pair $0,\\pi$ at the waist the half-chord change at the end lies in $[0.898165011367937161992613694573006905233598 +/- 4.30e-43]$. This exceeds $.6\\cdot1.49312$, so the triangle inequality gives the strict marked bound even for arbitrary orthogonal alignments, and continuity retains it near the end. The verifier also checks distinct first angle coefficients in the first two poses. As in the linked proof, in the interior of the reflected last chord this strictly shortens the perimeter of the waist relative to the initial one. The terminal waist has positive planar curvature and negative Gaussian curvature, persisting for sufficiently late times. Apply [mirror waist recovery](./R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md) there. This gives the strict image change at the same late interior time. The endpoint itself is congruent as an unmarked set.",
+   "text": "For the opposite marked pair $0,\\pi$ at the waist the half-chord change at the end lies in $[0.898165011367937161992613694572992126549315 +/- 2.15e-43]$. This exceeds $.6\\cdot1.49312$, so the triangle inequality gives the strict marked bound even for arbitrary orthogonal alignments, and continuity retains it near the end. The verifier also checks distinct first angle coefficients in the first two poses. As in the linked proof, in the interior of the reflected last chord this strictly shortens the perimeter of the waist relative to the initial one. The terminal waist has positive planar curvature and negative Gaussian curvature, persisting for sufficiently late times. Apply [mirror waist recovery](./R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md) there. This gives the strict image change at the same late interior time. The endpoint itself is congruent as an unmarked set."
+  },
+  {
+   "path": "results/R940-one-initial-area-form-through-a-complete-thick-motion-of-the-third-pair-of-mirrored-spheres.md",
+   "op": "replace",
+   "old": "# One initial area form through a complete thick motion of the third pair of mirrored spheres",
+   "text": "# One initial area form through a complete thick motion of the third pair of mirrored spheres\n\n> **Corrected certificate.** The [order-19 primitive and affected-panel retest](./R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) completes the interval proof below. Use its angular constants and retested panels in place of the original even-order half-turn step."
   },
   {
    "path": "HANDOFF.md",
    "op": "replace",
-   "old": "[固定两边的二次钟联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-quadratic-spline-through-the-two-fixed-boundary-controls-of-the-walked-disks) 337时谱.066955→.019048、焦1.13048未过。转插新独立盘。",
-   "text": "[五姿加两独立实盘](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#inserting-two-physical-disks-on-the-near-side-of-the-five-position-clock) 九姿先锁中心谱.006008再放开到.002395，新4号腰焦1.07458。"
+   "old": "**校正中。下列7.5、3.25、.81 ppm端球、相应全管与面积、6270/4540/2848 ppm整时球的严格性暂撤，含后续依赖。** 偶阶角原函数不能直接抵消两端余项。新算法以19阶重包常数，不能包含的片重算。独立五姿首形腰上焦约1.028，真修首跨二喷乘.948；固定修后中盘给整时精确厚环，尚未闭合。另在独立十八次全程运动上取66非匀物理弦验整球谱。",
+   "text": "[半周校正](results/R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) 重算12组，端球7.5/3.25/.81及对应管、面积与整时6270/4540/2848 ppm均已证。2848同球D₀<2.98624、管≥.29866，t=431/432标>.8960395135、去标>.0004764096。"
+  },
+  {
+   "path": "HANDOFF.md",
+   "op": "replace",
+   "old": "偶阶半周原函数的末项两端须独立包围，已暂撤 7.5、3.25、0.81 ppm 端球及相应桥、6270、4540、2848 ppm 整时证书的严格性，正逐片复核。",
+   "text": "五姿腰二喷改.948。十八次时间插值改取66弦查整时谱。 配额中断后按退避恢复。"
   },
   {
    "path": "open.md",
    "op": "replace",
-   "old": "[固定两边的二次钟联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-quadratic-spline-through-the-two-fixed-boundary-controls-of-the-walked-disks) 337时谱.066955→.019048、焦1.13048未过。转插新独立盘。",
-   "text": "[固定两边的二次钟联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-quadratic-spline-through-the-two-fixed-boundary-controls-of-the-walked-disks) 337时谱.066955→.019048、焦1.13048未过。转插新独立盘。 [五姿加两独立实盘](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#inserting-two-physical-disks-on-the-near-side-of-the-five-position-clock) 九姿先锁中心谱.006008再放开到.002395，新4号腰焦1.07458。"
+   "old": "偶阶半周原函数的末项两端须独立包围，已暂撤 7.5、3.25、0.81 ppm 端球及相应桥、6270、4540、2848 ppm 整时证书的严格性，正逐片复核。",
+   "text": "[半周校正](results/R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) 重算12组，端球7.5/3.25/.81及对应管、面积与整时6270/4540/2848 ppm均已证。2848同球D₀<2.98624、管≥.29866，t=431/432标>.8960395135、去标>.0004764096。"
+  },
+  {
+   "path": "results.md",
+   "op": "replace",
+   "old": "- **暂撤严格性** 偶阶半周原函数的末项两端须独立包围，已暂撤 7.5、3.25、0.81 ppm 端球及相应桥、6270、4540、2848 ppm 整时证书的严格性，正逐片复核。",
+   "text": "- R940 已证明 [半周校正](results/R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) 重算12组，端球7.5/3.25/.81及对应管、面积与整时6270/4540/2848 ppm均已证。2848同球D₀<2.98624、管≥.29866，t=431/432标>.8960395135、去标>.0004764096。"
   },
   {
    "path": "log.md",
    "op": "append",
    "old": null,
-   "text": "- 2026-12-12 02:43:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿加两独立实盘](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#inserting-two-physical-disks-on-the-near-side-of-the-five-position-clock) 九姿先锁中心谱.006008再放开到.002395，新4号腰焦1.07458。 "
+   "text": "- 2026-12-12 02:18:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 [半周校正](results/R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) 重算12组，端球7.5/3.25/.81及对应管、面积与整时6270/4540/2848 ppm均已证。2848同球D₀<2.98624、管≥.29866，t=431/432标>.8960395135、去标>.0004764096。 19阶重包，不能包含者全径时重验，面积全积分。新紧数替代旧末位。 同步调整 .github/workflows/actual-dual-partial-pull-continuation.yml 和分支 actual-visible-material-result.yml 的规则检查。"
+  },
+  {
+   "path": "HANDOFF.md",
+   "op": "replace",
+   "old": "[三次实插值加极峰](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#correcting-the-interior-polar-contact-of-the-thirty-seven-position-cubic) 217时谱.002240、焦1.00752转至v=.18937。\n\n",
+   "text": ""
+  },
+  {
+   "path": "HANDOFF.md",
+   "op": "replace",
+   "old": "[联动钟原样细分](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#exact-insertion-into-the-coupled-piecewise-affine-time-correction) 九段到十八段，397时谱.003419→.004428、内焦.99636，初径球笼仍过。\n\n",
+   "text": ""
+  },
+  {
+   "path": "HANDOFF.md",
+   "op": "replace",
+   "old": "[正三次参数钟原样插结](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#knot-insertion-at-fixed-time-and-fixed-central-metric-for-the-positive-parameter-spline) 18→36段控列中心不动，289时谱.00231971、肩焦1.002344仍过，瓶颈转至终前。\n\n",
+   "text": ""
+  },
+  {
+   "path": "HANDOFF.md",
+   "op": "replace",
+   "old": "[双峰修复后的正定恢复](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#all-four-positive-reconstruction-tests-on-the-corrected-degree-eighteen-motion) 48051材点，N=1152时谱.00195418、充分焦.990808，四检都过；尚缺空间包围。\n\n",
+   "text": ""
+  },
+  {
+   "path": "HANDOFF.md",
+   "op": "replace",
+   "old": "[同刻体积差和三份真网格](results/R940-a-specified-common-witness-time-and-three-material-meshes-on-the-linked-disk-path.md) t=431/432标差>.8960395135、代数体积增>.0117691382；若初管.29866且嵌入则异像差>.0004764096。整时证在复查。",
+   "text": "[同刻体积差和三份真网格](results/R940-a-specified-common-witness-time-and-three-material-meshes-on-the-linked-disk-path.md) t=431/432标差>.8960395135、代数体积增>.0117691382，已由半周重验得到异像差>.0004764096。"
+  },
+  {
+   "path": "open.md",
+   "op": "replace",
+   "old": "[同刻体积差和三份真网格](results/R940-a-specified-common-witness-time-and-three-material-meshes-on-the-linked-disk-path.md) t=431/432标差>.8960395135、代数体积增>.0117691382；若初管.29866且嵌入则异像差>.0004764096。整时证在复查。",
+   "text": "[同刻体积差和三份真网格](results/R940-a-specified-common-witness-time-and-three-material-meshes-on-the-linked-disk-path.md) t=431/432标差>.8960395135、代数体积增>.0117691382，已由半周重验得到异像差>.0004764096。"
+  },
+  {
+   "path": "results.md",
+   "op": "replace",
+   "old": "[同刻体积差和三份真网格](results/R940-a-specified-common-witness-time-and-three-material-meshes-on-the-linked-disk-path.md) t=431/432标差>.8960395135、代数体积增>.0117691382；若初管.29866且嵌入则异像差>.0004764096。整时证在复查。",
+   "text": "[同刻体积差和三份真网格](results/R940-a-specified-common-witness-time-and-three-material-meshes-on-the-linked-disk-path.md) t=431/432标差>.8960395135、代数体积增>.0117691382，已由半周重验得到异像差>.0004764096。"
   }
  ]
 }
