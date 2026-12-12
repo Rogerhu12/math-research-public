@@ -479,6 +479,8 @@ def sampled_integrals(options, root, out, cfg, raw):
             continue
         rows=[[],[]]
         normal_support_rows=[]
+        mirror_rows={'T18':[],'JT54':[]}
+        mirror_seeds={'T18':None,'JT54':None}
         previous=[None,None];links=[[],[]]
         active=-1
         for (i,q),t in zip(schedule,clocks):
@@ -493,6 +495,15 @@ def sampled_integrals(options, root, out, cfg, raw):
                 Y=fit.at(t)
                 weights=[np.prod([(q-h)/(four[k]-h) for j,h in enumerate(four) if j!=k]) for k in range(4)]
                 cubic=sum(w*y for w,y in zip(weights,samples))
+            if spec.get('three_mirror_support'):
+                from r940_price_the_complete_two_moment_normal_square_support_on_the_degree_eighteen_sphere import support_prices
+                settings=dict(spec['three_mirror_support'],mirror_goals=True,physical_time=float(t),
+                              mesh=N,radial_weights=radial_weight,angular_weights=angular_weight)
+                changed=cubic+env['one_apply'](fit.maps[1],correction(t),fit.geometry)
+                for label,field in [('T18',Y),('JT54',changed)]:
+                    result,mirror_seeds[label]=support_prices(field,fit.ref,area_weight,N,settings,mirror_seeds[label])
+                    mirror_rows[label].append(result)
+                continue
             if spec.get('normal_square_support'):
                 from r940_price_the_complete_two_moment_normal_square_support_on_the_degree_eighteen_sphere import support_prices
                 previous_support = normal_support_rows[-1] if normal_support_rows else None
@@ -515,6 +526,12 @@ def sampled_integrals(options, root, out, cfg, raw):
                 record=state(field,fit.ref,radial_weight,angular_weight,area_weight,N,
                              rows[name][0] if rows[name] else None)
                 rows[name].append(record)
+        if spec.get('three_mirror_support'):
+            from r940_fit_three_mirror_lengths_area_and_integrated_mean_curvature_on_each_physical_sphere import report
+            report(mirror_rows,clocks,out,level)
+            del fit,N
+            gc.collect()
+            continue
         if spec.get('normal_square_support'):
             from r940_price_the_complete_two_moment_normal_square_support_on_the_degree_eighteen_sphere import summarize
             settings=spec['normal_square_support']
