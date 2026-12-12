@@ -1,0 +1,57 @@
+# Focal curvature, a second foot and an intrinsic test on a thick sphere
+
+Let \(X\) be a \(C^{1,1}\) embedded closed connected sphere with outward unit normal \(N\) and reach at least \(r>0\). Take \(S=dN\), so outward-positive principal curvatures belong to \([-1/r,1/r]\) almost everywhere. Call a foot saturated at this chosen radius if either a principal curvature has modulus \(1/r\), or one of its radius-\(r\) tangent spheres has a distinct second foot. Almost-everywhere saturation is an additional hypothesis on the surface. Merely knowing its global reach gives no such condition at an individual foot.
+
+## What a positive-area set of distinct contacts entails
+
+Fix \(\sigma=\pm1\) and use the center map \(c_\sigma=X+\sigma rN\). At almost every foot where \(I+\sigma r S\) is invertible and the signed tangent sphere has another foot, the partner has
+\[
+ q=p+2\sigma rN(p),\qquad N(q)=-N(p).
+\]
+Here \(p,q\) denote world points. Indeed the nondifferentiability set of the Lipschitz map has zero area and its image has zero two-dimensional Hausdorff measure. The area formula gives the same conclusion for the image of its rank-deficient differentiability points. The rest is covered up to area zero by countably many bi-Lipschitz pieces. At almost every point of any two coincident images their approximate tangent planes agree. Removing the exceptional values and pulling back to a rank-two sheet again loses zero source area. The tangent plane to each image sheet is the actual tangent plane at its foot, since \(I+\sigma r S\) acts within that plane. The normals at two feet must therefore be parallel. Both radii have the same sign, since the center is in the interior or exterior of the original body. Equal normals would give the identical foot. Opposite normals give the displayed partner.
+
+The two oppositely signed open tangent balls based at any two feet are disjoint. Squaring the two center separations and adding them gives
+\[
+                          r|N(a)-N(b)|\le |a-b|.
+\]
+Apply this to pairs of partners at a density point of the contact set and take difference quotients in every tangent direction. The density theorem supplies sequences with any prescribed limiting direction. This yields
+\[
+           r|Sv|\le |(I+2\sigma rS)v|,\qquad
+           (1+\sigma r\kappa)(1+3\sigma r\kappa)\ge0 .
+\]
+The first factor is strictly positive on the signed nonfocal sheet. Therefore **ordinary inward contact requires \(\kappa_{\max}\le1/(3r)\)** there, and **ordinary outward contact requires \(\kappa_{\min}\ge-1/(3r)\)**. These are almost-everywhere statements on sets of contacts. At a globally supporting foot the closed outer tangent ball has just that foot in the supporting half-space, so only the inner sign can have a second foot.
+
+## How much exposed focal curvature a saturated sphere needs
+
+Set \(\mathcal N=\int_\Sigma \max(-K,0)\,dA\), using the signed Jacobian of the outward Gauss map. At almost every spherical direction \(n\) the support point is unique by differentiability of the convex support function. The area formula allows us to discard all directions coming from exceptional material points, parabolic feet, or points of nondifferentiability of \(N\). At a remaining supporting foot the second form is positive definite, by the supporting plane and the nonvanishing of \(K\). For almost-everywhere saturation, such a foot either has a positive focal principal curvature \(1/r\) or it belongs to the inward paired set.
+
+On the paired set the partner map has differential \(I-2rS\) tangentially at its density points. Its two eigenvalues lie in \([1/3,3]\) by the preceding bound. Thus this map on the measurable paired set also has a countable bi-Lipschitz decomposition up to a null set. At almost every partner the shape operator, using the same tangent plane, is
+\[
+                 S_q=-S_p(I-2rS_p)^{-1}.
+\]
+Indeed one differentiates \(N(q)=-N(p)\) on this density set. Consequently the partner is a positive-\(K\) foot with negative definite outward second form. At its direction \(-n\) there is a different positive-\(K\) supporting foot. The outward Gauss map has degree one, so that direction also has a negative-\(K\) foot. The signed counting formula for Lipschitz maps applies at almost every direction. Integrating the count and using invariance of the spherical area under the antipodal map shows that the image of inward-paired supporting feet has measure at most \(\mathcal N\). Thus the spherical area of the normals of **focal supporting feet** is at least \((4\pi-\mathcal N)_+\).
+
+## A test using only the actual intrinsic metric
+
+Suppose now the induced metric is smooth on the interiors being tested. On \(0<K<r^{-2}\) set
+\[
+ F=(1-r^2K)^{-1},\qquad
+ H=(1-r^2K)^3(\nabla^2 F+KFg)
+ =r^2(1-r^2K)\nabla^2K+2r^4\,dK\otimes dK+
+        K(1-r^2K)^2g .
+\]
+At almost every nonumbilic positive focal supporting foot there is a nonzero real \(v\) satisfying **both**
+\[
+               H(v,v)=0,\qquad (\nabla_v H)(v,v)=0 .
+\]
+Here is the density argument. Write the distinct eigenvalues \(k_1,k_2\) in a smooth local orthonormal principal frame \(e_1,e_2\). At a density point of \(k_1=1/r\), its successive derivatives through order three vanish for almost every point in this level set. This follows by iterating the differentiability and density lemma on the preceding vanishing jets. Take \(v=e_1\) and let \(a=\langle\nabla_1 e_1,e_2\rangle,\ b=\langle\nabla_2 e_1,e_2\rangle\). Codazzi gives \(a=e_2k_1/(k_1-k_2),\ b=e_1k_2/(k_1-k_2)\); the Gauss equation is \(K=-e_1b+e_2a-a^2-b^2\). At the stated vanishing jets we have \(a=e_2a=0\), \(k_2=rK\) to the required order, and \(b=e_1\log F\) to first order. Hence \(\nabla^2 F(e_1,e_1)+KF=0\). This equality holds on a full-measure subset of the level set. At its density points its derivative also vanishes. Since \(\nabla_1e_1=0\), this gives the cubic equation above. Umbilic exposed focal points have \(K=r^{-2}\).
+
+The positive-curvature regularity needed here is local. In a compact subdisk with smooth intrinsic metric and \(K>0\), a \(C^{1,1}\) isometric immersion is locally uniformly convex up to choice of the normal, and its material position is locally \(C^{2,\alpha}\). In a height direction sufficiently close to this normal the Darboux equation has uniformly definite Hessian and smooth coefficients. Local Schauder bootstrapping gives the higher derivatives used above. Three linearly independent directions in the same open normal cone give this for all components of \(X\). This argument uses local positive curvature only. See [Conti, De Lellis and Székelyhidi, Corollary 4](https://www.math.ias.edu/delellis/sites/math.ias.edu.delellis/files/iso60.pdf), and [Schulz, Theorem 1](https://doi.org/10.1017/S0004972700028653).
+
+Let \(U\) denote the measurable region \(0<K<r^{-2}\) where \(H\) is definite. The preceding lower bound on focal directions and \(\int K_+\,dA=4\pi+\mathcal N\) imply the intrinsic necessary inequality
+\[
+                      \int_U K\,dA\le2\mathcal N .
+\]
+A test requiring fewer point evaluations is available on connected **real analytic metric cells**. Form the binary quadratic \(P(v)=H(v,v)\) and binary cubic \(Q(v)=(\nabla_vH)(v,v)\). A common nonzero real root forces their homogeneous resultant to vanish. Its zero set is intrinsic, since invertible frame changes multiply the resultant by a nonzero factor. In an analytic frame the resultant is analytic even across \(K=0\) and \(K=r^{-2}\), using the polynomial expression for \(H\). A single rigorous nonzero value anywhere in a connected analytic metric cell proves the nonumbilic focal set in that entire cell has zero positive Gauss mass. It also rules out identically \(K=r^{-2}\) on that cell, so its umbilic focal set has zero mass as well. If such witnesses cover the cells up to area zero and \(\mathcal N<4\pi\), **no realization of that metric with reach at least \(r\) can be saturated almost everywhere at \(r\)**. The Gauss-map count itself started at \(C^{1,1}\); smoothness of \(X\) is never required across a parabolic curve or a spline seam.
+
+For a positive-error conformal realization \(e^{2f}g\), these tests use its own intrinsic curvature. A small uniform bound on \(f\) by itself does not transport the curvature mass or the Hessian test from the frozen reference \(g\). A fixed-input refinement converging exactly to \(g\) does permit the test on its exact limiting realizations. The existence of a complete one-ppm motion still needs all the other requirements in the topic.
