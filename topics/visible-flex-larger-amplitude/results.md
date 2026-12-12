@@ -49,3 +49,5 @@
 - [R2339](results/R2339-finite-belt-shortening-preserves-the-fixed-initial-metric-and-the-global-budgets.md) 实物微压缩可在全时竖带同时缩短两条渐近线，保持原初面、全域 .332973 ppm 与 .33078705 法管。
 
 - [R2314](results/R2314-eighteen-elliptic-neighborhoods-with-injective-curvature-pencils-throughout-time.md) 18 个实物材料点附近存在全时正曲率开片，二次型复根严格单射。320 位逐段包围时间导数。
+
+- [R2397](results/R2397-one-explicit-polynomial-smoothing-preserves-the-common-initial-surface-and-three-refinement-levels.md) 同一球面多项式核平滑前三层，得到共用新解析初面且保留既有独立格下降的三层。
