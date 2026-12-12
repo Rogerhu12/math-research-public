@@ -279,3 +279,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.736.** [Uniform split units for both original exponent rows, and simultaneous Gram control at every matching weight](results/R57-736.md). 两条实际整数指数行各自的平方和在每个充分大分裂 p 处为单位，两行 Gram 同时在密度一处分裂素数可逆；在短族大研究素数上对角也全为单位。给出匹配权三行矩阵的完整原目标块和分母逐层同余。
 
 - **R57.737.** [A single weight-one Hecke form at a fixed CM point for each original row](results/R57-737.md). 每行的原始截面与匹配参考截面配对后，得到导子为单个高斯素理想的二次特征及显式旧形式组合。它在指定 CM 点恰四阶消失，所有匹配权的展开系数经显式阶乘校正读出通常主部，无进位限制。
+
+- **R57.738.** [Carry cancellation in the apolar norm and a simultaneous lower bound averaged over weights](results/R57-738.md). 给出有进位时原投影分母的精确赋值，扣除的权例外落在总成本可求和的同余类中。若 G1 失败，前 X 个权的两行既约分子对数公因数之和至少为 8X log X−O(X)。
