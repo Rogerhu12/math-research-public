@@ -1,0 +1,32 @@
+# Two physical sheets over one Gauss disk admit area-preserving changes inside the original convex hull
+
+Let \(X:S^2\to\mathbb R^3\) be a smooth embedded sphere with outward unit normal \(N\). Suppose its Gaussian curvature is negative at some point. Fix any finite collection of marked material points. There exist two disjoint patches of the actual surface and an infinite-dimensional real vector space of smooth changes supported there. Each sufficiently small change preserves the original convex hull, the positions and derivatives at the marks, the total area, the total mean curvature and the signed Gauss measure \(K\,dA\) at every material point. The changes are affine in the chosen functions. They apply also to centrally symmetric spheres with negative curvature.
+
+### Two interior patches with the same Gauss coordinates
+
+A negative-curvature neighborhood maps onto an open subset of the unit sphere. Choose a direction \(n_0\) in that subset which is a regular value of the whole Gauss map and where the convex hull has a unique support point. Sard's theorem gives the first property almost everywhere. For the second, the support function of the compact convex hull is Lipschitz. Differentiability in a direction makes the tangential projection of its entire support face unique; its normal coordinate there is already fixed. The finitely many normals of the protected marks can also be avoided.
+
+The Gauss map has degree one since its Jacobian is \(K\) and the integral of \(K\) is \(4\pi\). At the regular value all inverse points are isolated, hence finite. The signed count is one and a negative inverse is present. There are therefore at least two positive inverses. A point of the embedded surface on the boundary of its convex hull must have its own tangent plane as a supporting plane. Its supporting normal is its outward surface normal: the entire bounded body lies inside the same convex hull and its interior approaches the tangent plane from the inward side. At a regular Gauss point this forces nonnegative principal curvatures and both are strictly positive there. Thus the unique exposed point consumes at most one of the positive inverses. Another positive inverse and a negative inverse both lie in the interior of the convex hull.
+
+Restrict to a common small open round disk \(\Omega\) about \(n_0\). The inverse branches are smooth disjoint material disks, and their compact restrictions have positive distance from the boundary of the old convex hull. All protected marks can be avoided. Write the two positions as functions \(x_\pm(n)\), use their support heights \(b_\pm=x_\pm\cdot n\), and set \(R_\pm=\nabla^2 b_\pm+b_\pm I\) in the round tangent planes. Then \(x_\pm=b_\pm n+\nabla b_\pm\) and \(dx_\pm=R_\pm\). The subscripts are the respective signs of \(\det R_\pm\).
+
+### A physical modification with one linear condition
+
+For \(h\in C_c^\infty(\Omega)\), change both inverse branches by precisely the same vector
+\[
+ x_\pm\longmapsto x_\pm+h(n)n+\nabla h(n).
+\]
+All other material points stay fixed. Write \(Q=\nabla^2h+hI\). For small \(h\) the two Gauss parametrizations have unchanged orientation signs and radii matrices \(R_\pm+Q\). Their outward normals are exactly the old normals. The pullback \(N^*d\sigma=K\,dA\) is unchanged on the complete material sphere. The same statement holds separately for the positive and negative material parts. The original embedding is stable under sufficiently small \(C^1\) perturbations of its position; compact support in the two disks gives a globally smooth embedded surface. Uniform smallness in \(C^2\) of \(h\) suffices here for embedded position and unchanged determinant signs. The support of \(h\) may be restricted to a fixed compact subdisk.
+
+All moved points stay in the old convex hull's interior if \(\|h\|_{C^1}\) is small enough. Every previously extreme world point remains fixed since it was outside both supports. The new image consequently has exactly the old convex hull. Its widths and diameter are identical. Specific witness values formed from the finite marked positions survive as well.
+
+With \(M=\frac12\int\operatorname{tr}S\,dA\), \(S=dN\), the densities of \(A,M\) on a Gauss branch of sign \(\eta\) are \(\eta\det R\) and \(\eta\operatorname{tr}R/2\). On adding \(Q\), the two mean-curvature changes cancel pointwise in \(n\). The quadratic changes \(\det Q\) in area also cancel pointwise. On the two patches together the material area change is exactly
+\[
+ \Delta A=\int_\Omega(\operatorname{cof}R_+-\operatorname{cof}R_-):Q\,d\sigma
+          =\int_\Omega h\,(\operatorname{tr}R_+-\operatorname{tr}R_-)\,d\sigma .
+\]
+Indeed \(R_\pm\) are Codazzi tensors for the round connection, so their two-dimensional cofactors are divergence free. Compact support eliminates boundary terms in pairing a cofactor with \(\nabla^2h\). The remaining cofactor trace is \(\operatorname{tr}R_\pm\). The displayed single homogeneous condition on \(h\) has an infinite-dimensional kernel and enforces unchanged area for every sufficiently small real multiple. The same \(h\) changes the true spatial derivative by \(Q\,dN\) on each sheet. For nonzero \(h\) the changed position differs at some material point, since the normal component of the change is \(h\).
+
+For a smoothly varying original movie one can use such a common compact disk on any time interval where its two disjoint inverse branches persist. The area row may depend on time. On an interval where its rank on a chosen finite trial basis is constant, project the coefficient functions onto its kernel and multiply by a smooth time cutoff. This produces a smooth change supported inside that interval. The full closed movie still requires its own normal-tube and comparison-metric estimates. In particular, the equal-area construction alone does not prove a common metric. A strict tube margin on a given compact family is stable for sufficiently small \(C^2\) world changes. A quantitative check can instead apply the two signed local radius inequalities and a positive support criterion to each changed patch at the requested radius.
+
+This construction uses distinct physical branches of a noninjective Gauss map. For the formulas for a single augmentation on the complete Gauss sphere and the finite signed endpoint tests, see [the global support deformation](R940-an-odd-gauss-support-can-move-a-closed-spherical-world-on-its-exact-area-and-total-mean-curvature-level-while-keeping-every-width.md).
