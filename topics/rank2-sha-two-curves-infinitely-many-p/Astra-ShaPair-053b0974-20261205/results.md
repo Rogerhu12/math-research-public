@@ -275,3 +275,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.734.** [Simultaneous prime powers in one fixed divisor transform, with independent new prime divisors](results/R57-734.md). 两个固定高斯乘积的同一除数变换，在任意有限组分裂素数同时保留有界损失的野主部信息。任意指定深度积 M 上，每个可逆商类有多项式大小的指标，两个原行的 2φ(M) 个有理范数模每个奇素数次幂都独立。
 
 - **R57.735.** [Identification and individual two-sided bounds of the common apolar denominator](results/R57-735.md). 共同有理分母 N_m 恰为 (m+1)!κ^m 乘 ψ^{2m+2} 在 m+2 的 L 值与固定底值之比。逐项正规化值在 log^{−7} 和 log 之间，给出两原有理投影的指数界。
+
+- **R57.736.** [Uniform split units for both original exponent rows, and simultaneous Gram control at every matching weight](results/R57-736.md). 两条实际整数指数行各自的平方和在每个充分大分裂 p 处为单位，两行 Gram 同时在密度一处分裂素数可逆；在短族大研究素数上对角也全为单位。给出匹配权三行矩阵的完整原目标块和分母逐层同余。
