@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-simultaneous-mordell-weil-lifts-of-the-quartic-boundaries-at-bounded-pole-count",
+  "summary": "固定原 j 分母素因子数的上界，包括全部整 j。对 r≥c√p 的实际四次曲线，每个非挠双切线差在三维同源图上给出非零边界。它和它乘实际 Cartan 元 u 的像在至多 12 次的同一分裂域 F 上、同一个二次扭曲的椭圆曲线中同时由 Mordell–Weil 点实现，且模 p 线性无关。给出这两个类的具体表示和点的高度矩阵界。",
+  "gap": "二次扭曲可随接触变化。满二维实际提升并未排除原点，且真极点数无界时须另证高度下界。",
+  "more": "用各极化二元型的表示数限制同一边界能在多少个极化中出现，并处理不同扭曲之间的共同信息。",
+  "msg": "force two simultaneous Mordell-Weil lifts from every nontorsion contact at bounded pole count"
+ }
+]
