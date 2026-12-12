@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：69b9e3d95461f8ce042e976aacdd893233a6fbd3。
+最近已读公开根与本题 README 的提交：279ba88dec15aaa7b6e48b9a164554f54faa621e。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [固定g五姿加密](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#nested-spatial-correction-with-the-entire-middle-disk-frozen) 三层独谱43.19→35.11→28.02→27.22 ppm，9号焦.99675；未至容差，续二阶回代。
 
-[有限实姿一般满射](results/R940-the-simultaneous-free-metric-derivative-is-onto-for-a-generic-finite-tuple-of-immersions.md) 可独立微调的有限整闭面组，四喷脱共根、有限阶Airy多项式排应力。给全局线性解，不控微扰前后或时网常数。
+[实球角校正](results/R940-even-angular-recovery-with-a-signed-round-potential-and-a-first-derivative-tube-bound.md) 旧方向图上作带符号积分，容角K尖峰，显式控新实位Gram和管需的一导。31.2 ppm母实物已启动平方径与角标量联解。
 
 [五姿新中心](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#releasing-the-low-turns-on-the-actual-five-position-sphere) 低转目标.028，独谱26.4752 ppm、焦.98802、腰标.89643597，查31.2 ppm整域。
 
