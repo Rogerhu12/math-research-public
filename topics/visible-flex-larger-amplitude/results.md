@@ -25,3 +25,5 @@
 - [R2631](results/R2631-four-proper-rigid-alignments-and-the-actual-cost-of-matching-physical-tangent-traces.md) 六钟四圈有向刚体旋转均减切向差，实际整带最大值仍未降到原带以下。
 
 - [R2666](results/R2666-four-ordered-whole-sphere-errors-at-eighty-one-over-two-hundred-fifty-six.md) 81/256 也完成四层全球面最大值严格递降，末层小于 1/110 ppb，固定同一 B 初面。
+
+- [R2651](results/R2651-closed-curve-prices-for-integrating-a-corrected-frame-on-the-whole-sphere.md) 有向正交切框的闭曲线积分比控制全域实际位置修正，给出图上有号差分约束与二喷误差代价。
