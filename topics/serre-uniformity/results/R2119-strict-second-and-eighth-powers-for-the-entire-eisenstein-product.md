@@ -77,7 +77,7 @@ Use a fixed nonnegative smooth weight $w$ supported in $(1/2,1)$ of integral one
 $$
                 S_+(X)-S_-(X)=RX+O(H\log^4 H).
 $$
-For $s_u=1+1/\log u$ one has $L_+(s_X)\ll R\log X$ effectively with an absolute implied constant. Indeed $L_+=\zeta^*L^*(\rho)$, and the near-one bound for the logarithmic derivative of the monomial rotation factor is $O(\log H)$ as in [the strict fourth-power theorem, §3](R2119-strict-fourth-power-growth-of-the-original-positive-cubic-support-or-the-first-escaping-dyadic-pole-layer.md). Its proof applies directly by $|\operatorname{disc}N|\ll H^{16}$ for the projective field $N$ and multiplicity three of $L(\rho)$ in $\zeta_N$, both from R2040. The comparison may use the larger logarithm $\log H$ even if the actual conductor is smaller. Deleting the two fixed primes costs bounded factors.
+For $s_u=1+1/\log u$ one has $L_+(s_X)\ll R\log X$ effectively with an absolute implied constant. Indeed $L_+=\zeta^*L^*(\rho)$, and the near-one bound for the logarithmic derivative of the monomial rotation factor is $O(\log H)$ as in [the strict fourth-power theorem, §3](R2119-strict-fourth-power-growth-of-the-positive-cubic-support-or-first-dyadic-pole-layer.md). Its proof applies directly by $|\operatorname{disc}N|\ll H^{16}$ for the projective field $N$ and multiplicity three of $L(\rho)$ in $\zeta_N$, both from R2040. The comparison may use the larger logarithm $\log H$ even if the actual conductor is smaller. Deleting the two fixed primes costs bounded factors.
 
 For fixed $0<\lambda<\delta/2$, let $z=X^\lambda$. Then
 $$
