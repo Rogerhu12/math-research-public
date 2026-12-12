@@ -15,6 +15,85 @@ function certifyHuClosedInitialCaps(g,profile,old){
  if(!(upperK>0&&roundingLoss[1]<reachOldMeridian[0]&&r[1]<radius[0]&&maxTurn[1]<div(pi,I(2))[0]&&cosUpper[1]<.29&&diameter[1]<scale(r,10)[0]))throw Error('closed initial cap geometry failed');
  return {workingRadiusLower:r[0],centerlineHalfTurnUpper:maxTurn[1],meridianCurvatureUpper:upperK,meridianRadiusLower:reachOldMeridian[0],maximumInwardRoundingDistance:roundingLoss[1],normalTubeMinimumJacobianFactor:sub(one,mul(k,r))[0],horizontalHalfWidth:xHalf[1],horizontalOtherWidth:yWidth[1],verticalWidth:zWidth[1],ownDiameterUpper:diameter[1],diameterRelativeReachLower:div(r,diameter)[0]};
 }
+function makeClosedHuReference(base,initial,N=1536){
+ const P=base.period,k=base.elbow,r=.2704,h=.0002,ext=.008,L=r*Math.PI/2+h,end=ext+L,C0=2*Math.PI;
+ const mul=(a,s)=>a.map(q=>q*s),add=(a,b)=>a.map((q,i)=>q+b[i]),z3=[0,0,0],nodes=[.1834346424956498,.525532409916329,.7966664774136267,.9602898564975363],weights=[.362683783378362,.3137066458778873,.2223810344533745,.1012285362903763];
+ function integral(f,a,b){let z=0;const d=(b-a)/2,m=(b+a)/2;if(!d)return 0;for(let j=0;j<4;j++)z+=weights[j]*(f(m-d*nodes[j])+f(m+d*nodes[j]));return d*z;}
+ const ps=Array.from({length:N+1},(_,i)=>initial(i*P/N)),ls=[0],angs=[0];
+ for(let i=0;i<N;i++){ls.push(ls[i]+integral(v=>initial(v).H,P*i/N,P*(i+1)/N));const a=ps[i],b=ps[i+1];angs.push(angs[i]+Math.atan2(a.x1*b.z1-a.z1*b.x1,a.x1*b.x1+a.z1*b.z1));}
+ const g=2*Math.PI/ls[N],cache=new Map();function mer(v){if(v>=P)return {...ps[N],arc:ls[N],alpha:C0};if(v<=0)return {...ps[0],arc:0,alpha:0};const i=Math.min(N-1,Math.floor(v*N/P)),v0=i*P/N,a=ps[i],b=initial(v),arc=ls[i]+integral(x=>initial(x).H,v0,v),alpha=angs[i]+Math.atan2(a.x1*b.z1-a.z1*b.x1,a.x1*b.x1+a.z1*b.z1);
+ return {...b,alpha,arc};}
+ function slope(q){if(q<=0)return [0,0];if(q>=L)return [Math.PI/2,0];if(q<h)return [q*q/(2*h*r),q/(h*r)];if(q>L-h){const x=L-q;return [Math.PI/2-x*x/(2*h*r),x/(h*r)];}return [(q-h/2)/r,1/r];}
+ function rounded(q){if(cache.has(q))return cache.get(q);const q0=Math.min(L,Math.max(0,q)),cut=[0,Math.min(h,q0),Math.min(L-h,q0),q0];let A=0,B=0;for(let j=1;j<cut.length;j++){A+=integral(x=>Math.sin(slope(x)[0]),cut[j-1],cut[j]);B+=integral(x=>Math.cos(slope(x)[0]),cut[j-1],cut[j]);}const [theta,kap]=slope(q0),a=Math.sin(theta),b=Math.cos(theta);const data={A,B,a,b,ap:b*kap,bp:-a*kap};cache.set(q,data);return data;}
+ function profile(v,A){const p=mer(v),tar=(1-g*A)*p.arc;let lo=0,hi=P,w=v;
+  for(let j=0;j<55;j++){const z=mer(w),a=z.arc-A*z.alpha-tar;if(Math.abs(a)<2e-14)break;if(a>0)hi=w;else lo=w;const curv=(z.x1*z.z2-z.z1*z.x2)/z.H**3,n=w-a/(z.H*(1-A*curv));w=(n>lo&&n<hi)?n:(lo+hi)/2;}
+  const z=mer(w);if(Math.abs(z.arc-A*z.alpha-tar)>4.e-11)throw Error("parallel arclength inversion did not converge");const kap=(z.x1*z.z2-z.z1*z.x2)/z.H**3,kp=kap/(1-A*kap),T=[z.x1/z.H,z.z1/z.H],n=[T[1],-T[0]],d=z.alpha-g*p.arc,e=(1-g*A)*p.H;
+  return {w,x:add([z.x,z.z],mul(n,-A)),v:mul(T,e),A:add(mul(n,-1),mul(T,d)),vv:add(mul(T,(1-g*A)*p.H1),mul(n,-kp*e*e)),Av:add(mul(T,-g*p.H),mul(n,-kp*e*d)),AA:mul(n,-kp*d*d)};}
+ function frame(side,q){
+  const u=Math.min(1,Math.max(0,q/ext)),turn=x=>k*(.4+ext*(x-x**3+x**4/2)),a=turn(u),T=[Math.cos(a),side*Math.sin(a),0],n=[-side*Math.sin(a),Math.cos(a),0];
+  const X=[side*(Math.sin(.4*k)/k+ext*integral(x=>Math.cos(turn(x)),0,u)),(1-Math.cos(.4*k))/k+ext*integral(x=>Math.sin(turn(x)),0,u),0];return {X,T,n,k:k*(1-3*u*u+2*u**3),kp:side*k*(-6*u+6*u*u)/ext};}
+ function cap(side,q,v){v=((v%P)+P)%P;const f=frame(side,q),n=f.n,T=f.T,hv=(x)=>[n[0]*x[0],n[1]*x[0],x[1]];
+  if(q<=ext){const p=initial(v),J=1-f.k*p.x;return [add(f.X,hv([p.x,p.z])),mul(T,side*J),hv([p.x1,p.z1]),add(mul(T,-f.kp*p.x),mul(n,f.k*J)),mul(T,-side*f.k*p.x1),hv([p.x2,p.z2])];}
+  const u=rounded(q-ext),b=profile(v,u.A),x=add(add(f.X,mul(T,side*u.B)),hv(b.x));
+  return [x,add(mul(T,side*u.b),hv(mul(b.A,u.a))),hv(b.v),add(mul(T,side*u.bp),hv(add(mul(b.AA,u.a*u.a),mul(b.A,u.ap)))),hv(mul(b.Av,u.a)),hv(b.vv)];}
+ function disk(side,z,v){const b=cap(side,end,v),o=cap(side,end,0),f=frame(side,ext);const ctr=add(o[0],mul(f.n,-(.27105-rounded(L).A))),rel=b[0].map((x,i)=>x-ctr[i]);return add(ctr,mul(rel,z));}
+ return {end,ext,L,r,h,cap,disk,mer,profile,frame,rounded};}
+function transportClosedHuEnds(base,ref,initial,current,settings={}){
+ const add=(a,b)=>a.map((x,i)=>x+b[i]),sub=(a,b)=>a.map((x,i)=>x-b[i]),mul=(a,c)=>a.map(x=>x*c),zero=()=>[0,0,0],width=settings.reflectionWidth??.145,cut=settings.cut??.425,factors=[[1,6],[2,-8],[3,3]];
+ if(!(width>0&&width<.8/3&&cut<ref.end&&cut>0))throw Error('transition must fit inside the genuine cylindrical and rounded domain');
+ return [-1,1].map(side=>{const s0=.4*side,midFront=base.straight/2,midBack=base.bend+1.5*base.straight;
+  const endpoints=field=>[field.at(midFront).at(s0)[0],field.at(midBack).at(s0)[0]],a=endpoints(initial),b=endpoints(current);
+  const angle=z=>Math.atan2(z[1][1]-z[0][1],z[1][0]-z[0][0]),d=angle(b)-angle(a),cs=Math.cos(d),sn=Math.sin(d),Rot=x=>[cs*x[0]-sn*x[1],sn*x[0]+cs*x[1],x[2]],m0=mul(add(a[0],a[1]),.5),m1=mul(add(b[0],b[1]),.5),tr=sub(m1,Rot(m0));
+  const tf=x=>add(Rot(x),tr);
+  return {side,rot:d,translation:tr,at(v){const old=initial.at(v),now=current.at(v);
+   return {at(q){const j=ref.cap(side,q,v).map((v,i)=>i?Rot(v):tf(v));if(q>=cut)return j;
+    const y=q/cut,chi=1-y**3*(10-15*y+6*y*y),cp=-30*y*y*(1-y)**2/cut,cpp=-60*y*(1-y)*(1-2*y)/(cut*cut),z=Math.tanh(q/width),w=width*z,wp=1-z*z,wpp=-2*z*wp/width,D=Array.from({length:6},zero);
+    for(const [a,b] of factors){const s=s0-side*a*w,sq=-side*a*wp,sqq=-side*a*wpp,x=old.at(s),y=now.at(s),p=y.map((r,i)=>sub(r,i?Rot(x[i]):tf(x[i])));const u=[p[0],mul(p[1],sq),p[2],add(mul(p[3],sq*sq),mul(p[1],sqq)),mul(p[4],sq),p[5]];
+     for(let i=0;i<6;i++)D[i]=add(D[i],mul(u[i],b));}
+    for(let i=0;i<6;i++)j[i]=add(j[i],mul(D[i],chi));j[1]=add(j[1],mul(D[0],cp));j[3]=add(j[3],add(mul(D[1],2*cp),mul(D[0],cpp)));j[4]=add(j[4],mul(D[2],cp));return j;
+   }};
+  },disk(z,v){return tf(ref.disk(side,z,v));},rotate:Rot,axis:Rot(ref.frame(side,ref.ext).T).map(x=>side*x)};
+ });
+}
+function priceHuCompleteClosedSkin(base,old,newer,p0,p1,settings={}){
+ const P=base.period,R=settings.radius??.270259,nv=settings.radial??64,ns=settings.longitudinal??11,nq=settings.capRings??13,nth=settings.capAngles??48;
+ const groups=['annulus','left','right'],feet=[],stats=Object.fromEntries(groups.map(g=>[g,{metric:[0],regular:[0],areaElement:[Infinity]}])),chords={},dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+ function foot(tag,label,a,b){const G=z=>[dot(z[1],z[1]),dot(z[1],z[2]),dot(z[2],z[2])],u=G(a),w=G(b),A=u[0]*u[2]-u[1]**2,B=w[0]*w[2]-w[1]**2;
+ if(!(A>0&&B>0))throw Error('singular inspected foot '+tag+JSON.stringify(label));
+ const tr=(u[2]*w[0]+u[0]*w[2]-2*u[1]*w[1])/A,disc=Math.sqrt(Math.max(0,tr*tr-4*B/A)),e=(Math.abs(tr-2)+disc)/2,N=cross(b[1],b[2]).map(x=>x/Math.sqrt(B));
+ const H=b.slice(3).map(x=>dot(N,x)),trS=(w[0]*H[2]+w[2]*H[0]-2*w[1]*H[1])/B,reg=R*(Math.abs(trS)+Math.sqrt(Math.max(0,trS*trS-4*(H[0]*H[2]-H[1]**2)/B)))/2;
+ const t=stats[tag];if(e>t.metric[0])t.metric=[e,...label];if(reg>t.regular[0])t.regular=[reg,...label];if(B/A<t.areaElement[0])t.areaElement=[B/A,...label];feet.push({tag,id:feet.length,label,X:b[0],N,initial:a[0]});}
+ const rows=Array.from({length:nv},(_,i)=>P*(i+.29)/nv);
+ rows.push(0,base.straight,base.straight+.072,P-.072,base.straight+.97*base.bend,P-.97*base.bend);
+ for(const v of rows){const a=old.at(v),b=newer.at(v);for(let i=0;i<ns;i++){const s=-.4+.8*i/(ns-1);foot('annulus',[s,v],a.at(s),b.at(s));}}
+ for(let side=0;side<2;side++){const a=p0[side],b=p1[side],tag=groups[side+1];for(let j=0;j<nth;j++){const v=P*(j+.13)/nth,z=a.at(v),y=b.at(v);
+  for(let k=0;k<nq;k++){const q=settings.end*(k+.17)/nq;foot(tag,[q,v],z.at(q),y.at(q));}}
+  for(const frac of [0,.35,.72,1])for(let iv=0;iv<(frac?24:1);iv++){const v=P*iv/24;function flat(o){const n=o.axis,t=[-n[1],n[0],0],e=[0,0,1],z=[0,0,0];return [o.disk(frac,v),t,e,z,z,z];}foot(tag,['disk',frac,v],flat(a),flat(b));}}
+ let pairs=0,diameter=[0];
+ for(let i=0;i<feet.length;i++){const a=feet[i];for(let j=0;j<i;j++){const b=feet[j],d0=a.initial[0]-b.initial[0],d1=a.initial[1]-b.initial[1],d2=a.initial[2]-b.initial[2],ds=d0*d0+d1*d1+d2*d2;if(ds>diameter[0])diameter=[ds,i,j];
+ const x=a.X[0]-b.X[0],y=a.X[1]-b.X[1],z=a.X[2]-b.X[2],d=x*x+y*y+z*z;if(d<1.e-22)continue;
+ const u=2*R*Math.abs(x*a.N[0]+y*a.N[1]+z*a.N[2])/d,v=2*R*Math.abs(x*b.N[0]+y*b.N[1]+z*b.N[2])/d,k=[a.tag,b.tag].sort().join('/'),m=Math.max(u,v);
+ if(m>(chords[k]?.[0]??0))chords[k]=u>v?[u,i,j]:[v,j,i];pairs+=2;}}
+ const decode=i=>[feet[i].tag,...feet[i].label];
+ return {stats,pairs,materialSites:feet.length,initialDiameterLowerSample:[Math.sqrt(diameter[0]),decode(diameter[1]),decode(diameter[2])],ordinary:Object.fromEntries(Object.entries(chords).map(([k,a])=>[k,[a[0],decode(a[1]),decode(a[2])]]))};
+}
 function proveClosedInitial(){return certifyHuClosedInitialCaps(geometry(100,0,true),profile,parent.certify());}
-module.exports={certifyHuClosedInitialCaps,proveClosedInitial};
-if(require.main===module)console.log(JSON.stringify(proveClosedInitial()));
+module.exports={certifyHuClosedInitialCaps,proveClosedInitial,makeClosedHuReference,transportClosedHuEnds,priceHuCompleteClosedSkin};
+function actualClosed(t,data,capSettings){
+ const P=parent.actual(0,data.parameters),Q=parent.actual(t,data.parameters),apply=require('./r940_attach_the_protected_Hu_terminal_shoulders_to_the_true_exterior_with_full_world_jet_controls.js').applyHuTransitionWorld;
+ let old=P.film,now=Q.film;
+ for(const l of [...data.physicalLayers,data.nextAnnulus].filter(Boolean)){
+  const i=l.weights.findIndex(z=>z[0]>=t);if(i<0)throw Error('material clock exceeded');const a=l.weights[Math.max(0,i-1)],b=l.weights[i],w=i? a[1]+(b[1]-a[1])*(t-a[0])/(b[0]-a[0]):b[1];
+  if(w)now=apply(Q.base,now,Q.gauge,Q.J.bernsteinJets,l.options,l.controls.map(x=>w*x));
+ }
+ const ref=makeClosedHuReference(P.base,P.clipped,capSettings.meridianNodes??768);
+ const initialCaps=transportClosedHuEnds(P.base,ref,old,old,capSettings),movingCaps=transportClosedHuEnds(Q.base,ref,old,now,capSettings);
+ return {ref,old,now,initialCaps,movingCaps,base:P.base};
+}
+module.exports.actualClosed=actualClosed;
+if(require.main===module){
+ if(process.argv[2]==='--world'){
+  const data=require('../computations/20261212-the-repositioned-Hu-shoulders-and-both-rounded-polar-disks.json'),t=Number(process.argv[3]??.8),settings={reflectionWidth:Number(process.argv[4]??.145),cut:.42};
+  const s=actualClosed(t,data,settings);console.log(JSON.stringify(priceHuCompleteClosedSkin(s.base,s.old,s.now,s.initialCaps,s.movingCaps,{end:s.ref.end,radial:71,longitudinal:11,capRings:14,capAngles:43})));
+ }else console.log(JSON.stringify(proveClosedInitial()));
+}
