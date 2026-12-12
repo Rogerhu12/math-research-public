@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-norms-and-transfer-on-the-maximal-split-quotients-at-all-point-levels**](results/R2119-norms-and-transfer-on-the-maximal-split-quotients-at-all-point-levels.md) 已证明。在原曲线无限分点塔内，相邻单点域最大 p 全分裂未分歧商的范数均为自然约化，理想延拓为乘 p²。逆极限保留一个 Z_p 因子和一个由极点最小深度决定的有限因子，延拓正极限为零，含任意分母。
+
+这些映射只计算完整分点塔内的商，不能把正极限为零误作原类群主化。须把未取范数的单位或其它额外关系接入。 核查实际超奇异剩余配对与权 p−1 的模符号对应，结合固定次数与 p 次角单位的共同子域。
+
 [**R2119-an-absolute-polynomial-bound-for-all-nontrivial-reflection-indices**](results/R2119-an-absolute-polynomial-bound-for-all-nontrivial-reflection-indices.md) 已证明。每个 d∣N、d∤p−1 的原始角单位指数几何均值至多常数乘 p²d⁵ log(2d)log(2p)，无需限制高度和导子。任一该纯分量的非扭单位高度至少为常数乘 H/(p d⁴ log(2d)log(2p))。得到全部这些类数因子的双边界。
 
 上界消去了单位指数中原本任意的高度因子，但实际域判别式仍可很大，需从其余限制或独立的短单位构造获得冲突。 用所有角的指数控制整体单位格及非交换部分的高度，并追踪无限点域范数。
