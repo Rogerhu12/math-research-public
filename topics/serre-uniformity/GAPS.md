@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-full-positive-sign-detection-at-the-prescribed-auxiliary-primes**](results/R2119-full-positive-sign-detection-at-the-prescribed-auxiliary-primes.md) 已证明。实际原直线差在 r 新正号精确 rp² 级也有 Eisenstein 商，阶至少 h/gcd(h,log_a r)，h 是 gcd(e,r+1) 的素于六部分。规定原根同余级同时检测两种符号的全部惯性与旋转配对，两符号总秩至少 ∑(m_s−1)(b_s−1)。用特征 s 的权二障碍去掉正号旧形式。
+
+如何比较两符号的实际独立支撑与强制根数，分离非 CM 原点和普适的有理迹现象。
+
 [**R2119-a-cm-divisor-of-degree-one-and-nonvanishing-in-the-original-rational-support**](results/R2119-a-cm-divisor-of-degree-one-and-nonvanishing-in-the-original-rational-support.md) 已证明。每个 p>37 的原曲线有支撑于 p 惰性极大序 CM 点的有理整系数一次除子。任意该域类数 h 的 CM 迹在基级有模 m/gcd(m,h) 的自由 Eisenstein 支撑。每个检出的主系列满足 L′(f,1)L(f⊗χ_K,1)≠0。因此基级秩下界在没有非 CM 有理点时也成立。
 
 要比较非 CM 点和 CM 一次除子之差，不能仅依赖有理一次类的普适 Hecke 商。
