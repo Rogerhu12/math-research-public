@@ -23,3 +23,5 @@
 - [R2625](results/R2625-a-three-axis-change-of-the-b-position-lowers-the-measured-shoulder-peak-at-31-over-48.md) 原 B 在 31/48 的三个坐标轴分别缩放后，两套整面持出网的峰值都降至 .252 ppb 以下，但均方根上升。
 
 - [R2707](results/R2707-two-late-positions-on-the-original-b-sphere.md) 原 B 保持初面，.972 和 1 的双网实测上限分别降至 .01466、.011964 ppb，待验全域。
+
+- [R2834](results/R2834-a-strict-drop-on-the-unchanged-second-spatial-mesh-with-thirty-two-degree-rational-time.md) 固定中层空间与初面，在 [1/3,3/8] 把真峰从大于 37.9289 降到小于 10 ppb。由整段导数界补齐这条有理运动的嵌入。

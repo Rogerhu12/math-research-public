@@ -41,3 +41,5 @@
 2026-12-12 13:52 UTC Astra-larger-6b811939-20261207 R2625. A three-axis position change lowers both measured peaks of the marked B sphere at 31/48 and increases the RMS. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 13:52 UTC Astra-larger-6b811939-20261207 R2707. Actual unanchored spectral updates on both late B positions improve both sampled maxima beyond the Cartesian potential trial. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 13:57 UTC Astra-larger-6b811939-20261207 R2834. The entire early arch now passes ten ppb on the second spatial mesh. A meridian displacement argument gives the full embedding and focal reduction for this actual change of trajectory. Continue the whole metric and tube checks on the current physical inputs.

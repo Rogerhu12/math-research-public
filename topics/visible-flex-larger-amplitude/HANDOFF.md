@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 7986ca23ca558d3e2378c9e792d2c104f6d5dc79
+Latest README comparison: 4d6e4998e0f1b01e5aa7953b7c17d1c5b4657372
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/1e81f83064ecae2cdbda11cab4eafd5c23d596a7/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb and R2292 sharpens it to 4.33733415 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -45,3 +45,5 @@ Latest README comparison: 7986ca23ca558d3e2378c9e792d2c104f6d5dc79
 [R2625](results/R2625-a-three-axis-change-of-the-b-position-lowers-the-measured-shoulder-peak-at-31-over-48.md) 原 B 在 31/48 的三个坐标轴分别缩放后，两套整面持出网的峰值都降至 .252 ppb 以下，但均方根上升。
 
 [R2707](results/R2707-two-late-positions-on-the-original-b-sphere.md) 原 B 保持初面，.972 和 1 的双网实测上限分别降至 .01466、.011964 ppb，待验全域。
+
+[R2834](results/R2834-a-strict-drop-on-the-unchanged-second-spatial-mesh-with-thirty-two-degree-rational-time.md) 固定中层空间与初面，在 [1/3,3/8] 把真峰从大于 37.9289 降到小于 10 ppb。由整段导数界补齐这条有理运动的嵌入。
