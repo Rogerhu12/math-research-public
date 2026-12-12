@@ -345,3 +345,5 @@
 - 2026-12-12 15:12 UTC C [自由螺旋频率的真双肩](results/R940-a-free-screw-frequency-preserves-the-metric-and-both-rolling-balls-on-two-separated-moving-Hu-patches.md)同一初形、p到.4、ω到2.4，远片三Gram精确，两有序足/焦<.628510，全部时间两片净距>.54355156。实体补环168系数后终态独网谱/焦/普通足 .334813/1.200847/1.178077，仍缺全环及两端帽。
 
 - 2026-12-12 15:13 UTC B [正面积接触、内蕴焦曲率及中央内球](results/R940-an-intrinsic-focal-test-and-negative-gauss-mass-obstruct-almost-everywhere-saturation-of-a-thick-sphere.md)给闭球几乎处处法管饱和的必要条件。对径普通内足须 κmax≤1/(3r)，含半径r的中央内球且 r<H<5r 时必有正立体角的暴露焦足。实际度量的每个解析胞若有一个有向非零的二次、三次齐次结式，即可排此种饱和。
+
+- 2026-12-12 14:29:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真极限几乎处处饱和](results/R940-almost-every-point-of-a-critical-limit-must-saturate-curvature-or-have-an-actual-distinct-contact.md) 固定初靶和六标、双宏有余；几乎处处R∈(.298826,.298830)若正下确界，则某极限峰物a.e.真主率绝对值1/R或有实远足。待排饱和或实解。
