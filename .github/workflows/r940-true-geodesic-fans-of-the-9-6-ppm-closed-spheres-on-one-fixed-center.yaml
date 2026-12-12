@@ -22,7 +22,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_shoot_actual_shared_material_geodesics_and_price_the_fixed_nine_ppm_middle_disk.py
             /topics/visible-flex-new-mechanism/scripts/r940_the_three_independent_nine_ppm_caps_as_paired_material_two_jets_for_geodesic_shooting.py
       - name: Install numerical and ball arithmetic
-        run: python -m pip install --quiet numpy scipy numba python-flint
+        run: python -m pip install --quiet numpy scipy numba python-flint cvxopt
       - name: Recover the fixed position evaluators and both exact coefficient members
         shell: bash
         run: |
