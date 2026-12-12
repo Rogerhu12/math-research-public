@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：bc84a039f3419217d89ca75f397ef3c36f6bc602。
+最近已读公开根与本题 README 的提交：d45d1fc1e9ae199b1a91d933246b807cc60cefbf。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -20,7 +20,7 @@
 
 [118真极盘整时控制](results/R940-exact-finite-boundary-observations-on-the-two-actual-isometric-caps-of-the-118-interval-motion.md) 原混合靶上取严格单调极两喷；两极盘同g精确，改任意小内片共同g可同时指定任意有限边点及时刻的小法导。整球914 ppm、管≥.29872、双宏保留。待外环精确及统一步长。
 
-[实弦整腰精确速](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#two-exact-speed-corrections-leaving-the-physical-meridian-acceleration-alone) 491时独谱1048 ppm、焦.99077，消去6.29焦失败。续用时间二阶余做连续界、接整带。
+[118实转角全域](results/R940-the-118-interval-sphere-with-exact-angular-arclength-at-every-time-and-two-exact-polar-disks.md) 冻结原混合g，真腰整时速度和三Gram完全相同，5789998叶证1460 ppm、D₀<2.98712、管≥.298725、双距；双极盘亦可精确同g保管.29872。续腰带。
 
 [五姿同g插时](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#inserting-two-times-in-the-frozen-five-pose-problem-with-free-pole-curvatures) 四次预测后两隙独网误.00253/.00291，焦和极端高度失守。改从邻姿短预测且锁实际进度。
 
