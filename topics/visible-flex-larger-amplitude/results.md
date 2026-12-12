@@ -31,3 +31,5 @@
 - [R2842](results/R2842-twelve-clocks-force-a-change-of-response-in-the-sixty-two-clock-model.md) 62 钟有限模型中，已验证仅 12 个时刻就迫使改动响应或增添初面方向。限制只适用于所存二次型。
 
 - [R2846](results/R2846-all-thirteen-complete-moving-spheres-pass-the-fixed-common-metric-test.md) R2798 同一嵌入运动的 .735 和 .951 两张整球均已证通过，十三个指定正时刻全部低于 10⁻¹¹。时刻之间仍未全达标。
+
+- [R2850](results/R2850-reach-on-both-rational-arcs-and-the-terminal-motion.md) 同一 B 的两条有理弧及同伦、[0,1/12] 和 [.856,1] 的整面 reach 均 >.3307。

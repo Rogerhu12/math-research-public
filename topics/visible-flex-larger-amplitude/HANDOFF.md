@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 7c9944a42d0d6c15b42404c0e93ffff3d47aaf33
+Latest README comparison: 7a97dc919cf84fae18777b4034ce3785d8a2a9e0
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/1e81f83064ecae2cdbda11cab4eafd5c23d596a7/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb and R2292 sharpens it to 4.33733415 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -55,3 +55,5 @@ Latest README comparison: 7c9944a42d0d6c15b42404c0e93ffff3d47aaf33
 [R2842](results/R2842-twelve-clocks-force-a-change-of-response-in-the-sixty-two-clock-model.md) 62 钟有限模型中，已验证仅 12 个时刻就迫使改动响应或增添初面方向。限制只适用于所存二次型。
 
 [R2846](results/R2846-all-thirteen-complete-moving-spheres-pass-the-fixed-common-metric-test.md) R2798 同一嵌入运动的 .735 和 .951 两张整球均已证通过，十三个指定正时刻全部低于 10⁻¹¹。时刻之间仍未全达标。
+
+[R2850](results/R2850-reach-on-both-rational-arcs-and-the-terminal-motion.md) 同一 B 的两条有理弧及同伦、[0,1/12] 和 [.856,1] 的整面 reach 均 >.3307。
