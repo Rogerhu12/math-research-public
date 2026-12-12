@@ -407,3 +407,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.800.** [The full factorial-square cost survives erasing the central obstruction and every bounded local index](results/R57-800.md). 固定任意多个横向角和阶界，只保留它们在局部商中同时超过阶界的素数，公分母仍达到 R798 下界。非平凡角色与主对数深度已可承担全部下界，且有大素数尾下界。
 
 - **R57.801.** [Two fixed integral substitutions with no large-prime obstruction, retaining both usual primary tests](results/R57-801.md). 用二元除幂格及标记向量 (1,i)，同一对整代换的余核在两类素数检出原指数。超过次数加一的素数不参与，且不依赖任何原根或主对数深度假设。
+
+- **R57.802.** [An exact three-term decomposition on the whole plane with corrections of exponential type](results/R57-802.md). 若仅有有限个成功素数，则原 theta 源可用三张固定矩阵在二元整函数上分解，满足统一除幂整除。用三个短关系证明任意指定复解可修正到整解，修正只需指数型。逆向也成立。
