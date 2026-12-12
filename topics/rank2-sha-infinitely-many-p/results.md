@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2709（One divided polynomial on the prime shell and linear-weight recovery of the ordinary angular logarithm at all depths）**。每个强射线研究 $p$、任意 $h$ 位，只取范数 $p$ 一壳和固定级别两列的第 $p$ 项。两轴齐次幂差先整除范数后取原截面矩，得权 $2n$ 的拟模形式，与权 $n+2$ 的尖形式合用，无须数值周期。连续 $K=\max\{j:j-v_p(j)\le h\}\le h+\lfloor\log_p(2h)\rfloor$ 个 $n=r(p-1)\le pK$ 的整插值给通常一导全精度。首位修正即 R2705 真括号第 $p$ 项。[完整证明](results/R2709-one-divided-polynomial-on-the-prime-shell-and-linear-weight-recovery-of-the-ordinary-angular-logarithm-at-all-depths.md)。
+
 - **R2708（The exact angular vanishing frequency after any finite pro-$p$ Frobenius test and an obstruction to fixed unit symbols）**。任给定域 $F$ 及 $F(\mu_p)$ 上有限 $p$ 扩张的兼容 Frobenius 柱，成功 $p$ 的真 Brandt 阶达最大指数的条件密度 $1-1/p$，失败则恒无 $p$ 部。每一固定非挠代数数都有正密度 $q$ 使其非 $p$ 次幂而 $M(q)$ 为 $p$ 次幂。[完整证明](results/R2708-the-exact-angular-vanishing-frequency-after-any-finite-pro-p-frobenius-test-and-an-obstruction-to-fixed-unit-symbols.md)。
 
 - **R2707（A logarithmic power saving in the mean height of the original angular product from both five-adic characters）**。原强射线 $h(W_q)=h(Q_q)/3$，均值 $\ll X(\log\log X)^\beta/(\log X)^{1-\beta}$，$\beta=(2+\sqrt3)/6$。二面角 $\chi/\chi^c$ 两槽阶皆为二或六，大外素两槽同时按真射线系数分组，大互补范数多出对数幂节省，高素幂部分亦有幂次节省。[完整证明](results/R2707-a-logarithmic-power-saving-in-the-mean-height-of-the-original-angular-product-from-both-five-adic-characters.md)。
