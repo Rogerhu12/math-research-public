@@ -33,3 +33,5 @@
 - [R2846](results/R2846-all-thirteen-complete-moving-spheres-pass-the-fixed-common-metric-test.md) R2798 同一嵌入运动的 .735 和 .951 两张整球均已证通过，十三个指定正时刻全部低于 10⁻¹¹。时刻之间仍未全达标。
 
 - [R2850](results/R2850-reach-on-both-rational-arcs-and-the-terminal-motion.md) 同一 B 的两条有理弧及同伦、[0,1/12] 和 [.856,1] 的整面 reach 均 >.3307。
+
+- [R2854](results/R2854-both-end-slabs-on-the-new-metric.md) R2698 共同初面在 [0,7/512] 及 [.972,1] 同时满足全域误差 <.184 ppm、reach >.3307。

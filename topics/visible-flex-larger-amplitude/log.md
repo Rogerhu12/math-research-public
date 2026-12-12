@@ -51,3 +51,5 @@
 2026-12-12 14:10 UTC Astra-larger-6b811939-20261207 R2846. The same changed initial sphere passes the full spectral test at every one of the thirteen R2798 positive clocks. The intervening peaks are separate. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 14:13 UTC Astra-larger-6b811939-20261207 R2850. Proved both rational peak slabs and full terminal reach from .856 on B. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 14:19 UTC Astra-larger-6b811939-20261207 R2854. Transferred the reach proof to both ends of the changed metric motion, preserving the two exact late spheres and the full metric bound. Continue the whole metric and tube checks on the current physical inputs.
