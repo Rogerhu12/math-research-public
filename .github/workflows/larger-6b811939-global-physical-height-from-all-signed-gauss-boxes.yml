@@ -18,62 +18,91 @@ jobs:
           git -C rules pull --rebase origin main
           rev=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
           git -C rules fetch --quiet --depth=1 --filter=blob:none origin "$rev"
-          git -C rules diff "$rev" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md
+          git -C rules diff --exit-code "$rev" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          git -C rules rev-parse origin/main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          run-id: 48916814913
+          name: twelve-joint-source
+          run-id: 48892791780
           github-token: ${{ github.token }}
           path: packets
-      - name: Take directed physical height and radial bounds without geometric refinement
+      - name: Bound the original height of all 20736 native roots directly
+        env:
+          OPENBLAS_NUM_THREADS: '1'
         run: |
           set -euo pipefail
-          python -m pip install --disable-pip-version-check numpy==2.2.6
-          python - <<'HEIGHT'
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cd packets
+          cat > direct_height.py <<'DIRECT'
+          """Enclose the physical R2118 quintic positions themselves, then transfer to the R2151 movie."""
           import hashlib,json
           from pathlib import Path
           import numpy as np
-          up=lambda v:np.nextafter(v,np.inf)
-          down=lambda v:np.nextafter(v,-np.inf)
-          packets=sorted(Path('packets').rglob('signed-gauss-??.npz'))
-          assert len(packets)==8,[(str(f),f.stat().st_size) for f in Path('packets').rglob('*.npz')]
-          n=0;roots=set();best=[(0.,None)]*2;bytime={};stock=[];axis=[]
-          for f in packets:
-              with np.load(f,allow_pickle=False) as z:k=z['key'];a=z['val']
-              real=(k[:,5]>=0)&(k[:,5]<12);k=k[real];a=a[real]
-              assert np.isfinite(a).all() and a.shape==(len(k),14)
-              n+=len(k);roots.update(map(tuple,np.stack((k[:,0],k[:,1],k[:,5]//4,k[:,3]),axis=1)))
-              l=a[:,2:5];h=a[:,5:8];v=np.maximum(abs(l),abs(h));s=up(v*v)
-              radius=up(np.sqrt(up(up(s[:,0]+s[:,1])+s[:,2])))
-              for j,col in enumerate((v[:,2],radius)):
-                  i=int(col.argmax());z=float(col[i])
-                  if z>best[j][0]:best[j]=(z,k[i].tolist())
-              for t in range(12):
-                  o=k[:,5]==t;bytime[t]=max(bytime.get(t,0.),float(np.max(v[o,2])))
-              # A preliminary support readback keeps both possible north-half
-              # signs under the already proved equatorial reflection.
-              w=np.where(k[:,0]>0,1.,-1.)[:,None];n0=np.minimum(w*a[:,8:11],w*a[:,11:14]);n1=np.maximum(w*a[:,8:11],w*a[:,11:14])
-              for side in (-1.,1.):
-                  zl=np.minimum(side*l[:,2],side*h[:,2]);zh=np.maximum(side*l[:,2],side*h[:,2])
-                  hit=(zh>=down(.2799))&(a[:,1]>=0.)
-                  if not hit.any():continue
-                  nzlo=np.minimum(side*n0[:,2],side*n1[:,2]);nzhi=np.maximum(side*n0[:,2],side*n1[:,2])
-                  p0=l.copy();p1=h.copy();p0[:,2]=down(zl-up(.2799));p1[:,2]=up(zh-down(.2799))
-                  nn0=n0.copy();nn1=n1.copy();nn0[:,2]=nzlo;nn1[:,2]=nzhi
-                  pp=np.stack([u*v for u in (nn0,nn1) for v in (p0,p1)])
-                  dotlo=down(down(down(pp.min(0)[:,0])+down(pp.min(0)[:,1]))+down(pp.min(0)[:,2]))
-                  dothi=up(up(up(pp.max(0)[:,0])+up(pp.max(0)[:,1]))+up(pp.max(0)[:,2]))
-                  yes=hit&(a[:,0]>0.)&(zl>up(.2799))
-                  axis.append([float(nzlo[hit].min()),float(dotlo[hit].min()),int((yes&(nzhi<0.)).sum()),int((yes&(dothi<0.)).sum())])
-              stock.append([f.name,len(k),hashlib.sha256(f.read_bytes()).hexdigest()])
-          assert n==331776 and len(roots)==20736
-          out=dict(boxes=n,roots=len(roots),height=best[0],radius=best[1],height_by_time=bytime,
-                   support=[min(r[0] for r in axis),min(r[1] for r in axis),sum(r[2] for r in axis),sum(r[3] for r in axis)],packets=stock)
-          path=Path('whole-physical-height.json');path.write_text(json.dumps(out,separators=(',',':'))+'\n')
-          print('PHYSICAL_HEIGHT_RESULT',json.dumps({k:v for k,v in out.items() if k!='packets'},separators=(',',':')),hashlib.sha256(path.read_bytes()).hexdigest())
-          HEIGHT
+          import whole as H
+          lo=lambda x:np.nextafter(x,-np.inf)
+          hi=lambda x:np.nextafter(x,np.inf)
+          def add(a,b):return lo(a[0]+b[0]),hi(a[1]+b[1])
+          def neg(a):return -a[1],-a[0]
+          def mul(a,b):
+              v=np.stack([p*q for p in a for q in b])
+              return lo(v.min(axis=0)),hi(v.max(axis=0))
+          def exact(a):return a,a
+          def main():
+              x,y,U,V,w,seam=H.loadbody()
+              ang=H.angles(12);assert len(ang)==12 and np.min(w)>.8
+              tabs=[np.vstack([v[1][i] for v in ang]) for i in (0,1)]
+              assert max(np.max(abs(a)) for a in tabs)<2.
+              assert max(v[0].max() for v in ang)>0 and all(np.min(v[0])>0 for v in ang)
+              best=[(0.,None)]*2;rows=[];roots=0
+              for side,(grid,body) in enumerate(((x,U),(y,V))):
+                  for j in range(len(grid)-1):
+                      width=add(exact(grid[j+1]),neg(exact(grid[j])))
+                      fifth=mul(width,(lo(.2),hi(.2)));twentieth=mul(mul(width,width),(lo(.05),hi(.05)))
+                      for t in range(3):
+                          u=[exact(body[t,:,j,i]) for i in range(3)]
+                          z=[exact(body[t,:,j+1,i]) for i in range(3)]
+                          if side==0 and j==len(grid)-2:
+                              rx,rxx=map(exact,seam)
+                              vv=[exact(V[t,:,-1,i]) for i in range(3)]
+                              z=[vv[0],mul(rx,vv[1]),add(mul(mul(rx,rx),vv[2]),mul(rxx,vv[1]))]
+                          p=mul(u[1],fifth);q=mul(z[1],fifth)
+                          S=[u[0],add(u[0],p),add(add(u[0],add(p,p)),mul(u[2],twentieth)),
+                             add(add(z[0],neg(add(q,q))),mul(z[2],twentieth)),add(z[0],neg(q)),z[0]]
+                          L=np.stack([v[0] for v in S],axis=1);R=np.stack([v[1] for v in S],axis=1)
+                          mg=np.maximum(abs(L),abs(R)).sum(axis=2)
+                          assert mg.max()<100.
+                          ends=[]
+                          for d in range(3):
+                              A=tabs[int(d==1)]
+                              fl=L[...,d].reshape(-1,26);fu=R[...,d].reshape(-1,26)
+                              # Convert each exact trigonometric rational Bernstein control
+                              # to its stored nearest binary64. The protected sum has 26
+                              # terms, absolute coefficient mass below 100 and |tab|<2.
+                              left=fl@np.maximum(A,0).T+fu@np.minimum(A,0).T
+                              right=fu@np.maximum(A,0).T+fl@np.minimum(A,0).T
+                              lower=lo(left.reshape(26,6,12,51).min(axis=(0,1,3))-1.e-9)
+                              upper=hi(right.reshape(26,6,12,51).max(axis=(0,1,3))+1.e-9)
+                              ends.append(np.maximum(abs(lower),abs(upper)))
+                          coords=np.stack(ends)
+                          zz=hi(coords[2]+.000670496)
+                          squares=hi(coords*coords)
+                          rad=hi(np.sqrt(hi(hi(squares[0]+squares[1])+squares[2])))
+                          rad=hi(rad+.000670496)
+                          for k,val in enumerate((zz,rad)):
+                              i=int(val.argmax());v=float(val[i])
+                              if v>best[k][0]:best[k]=(v,[side,j,t,i])
+                          rows.append([side,j,t,float(zz.max()),float(rad.max())]);roots+=len(zz)
+              assert roots==20736
+              out=dict(roots=roots,height=best[0],radius=best[1],slab_height=[max(z[3] for z in rows if z[2]==t) for t in range(3)],rows=rows)
+              path=Path('whole-physical-height.json');path.write_text(json.dumps(out,separators=(',',':'))+'\n')
+              print('PHYSICAL_HEIGHT_RESULT',json.dumps({k:v for k,v in out.items() if k!='rows'},separators=(',',':')),hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main()
+          DIRECT
+          python -u direct_height.py
+          cp whole-physical-height.json ..
       - uses: actions/upload-artifact@v4
         with:
           name: r2371-whole-physical-height
