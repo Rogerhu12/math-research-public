@@ -50,6 +50,10 @@ def initial_price(X,d,C,coef):
     if not 0<=coef[0]<UNIT:raise ArithmeticError('initial contraction exceeds the geometric allowance')
     cap=(1-F(int(coef[0]),UNIT))*C+amount+F(2,d)
     if cap>C:raise ArithmeticError('the rational initial cap increased')
+    # The interval executable reads its two integer cap parameters through binary64.
+    # This rounded upper cap stays below the independently known donor cap.
+    cap=min(C,F(-((-cap.numerator*10**9)//cap.denominator),10**9))
+    if max(cap.numerator,cap.denominator)>=2**53:raise ArithmeticError('cap parameters exceed exact binary64 integers')
     return cap,oscill,amount
 
 def tangent_columns(K,d,q,W,nodes):

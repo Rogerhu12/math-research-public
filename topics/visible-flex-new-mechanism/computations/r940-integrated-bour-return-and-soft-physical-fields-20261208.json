@@ -1,5 +1,5 @@
 {
-  "entry": "r940_release_volume_preserving_physical_shears_using_a_coupled_covariance_bound_for_the_actual_initial_shift_average_torus.py",
+  "entry": "r940_recombine_the_two_rolling_late_repaired_tori_and_the_smaller_shift_torus_by_centered_world_chord_matrices.py",
   "programs": {
     "continue_from_the_accepted_three_sixteenths.py": [
       "@/r940_continue_the_third_accepted_physical_and_material_torus_step_using_its_recorded_direction_and_fixed_gram_tensor.py",
@@ -1939,7 +1939,7 @@
     ],
     "localized_focal_scale_repairs.py": [
       "@/r940_repair_the_two_actual_late_focal_slabs_of_the_harmonic_and_anisotropic_world_candidates_by_a_positive_local_spatial_scale.py",
-      "1409bc2f3aeeef2c9652d499b0f205cc3c986b4b"
+      "21e293501cb0a5293a9fb5d7b72ddb1f841a5a5d"
     ],
     "prior_conformal_metric_rays.py": [
       "@/r940_enclose_the_static_conformal_curvature_measure_and_full_physical_torus_strain_against_the_one_returned_spatial_log_factor.py",
@@ -1973,16 +1973,24 @@
       "@/r940_bound_the_full_fixed_metric_of_the_changed_integer_shift_torus_and_inherit_only_the_exactly_unmodified_time_intervals.py",
       "4f4bfbd1dbab7c22e08dd108ecc35090e5cc2562"
     ],
-    "r940_release_volume_preserving_physical_shears_using_a_coupled_covariance_bound_for_the_actual_initial_shift_average_torus.py": [
-      "@/r940_release_volume_preserving_physical_shears_using_a_coupled_covariance_bound_for_the_actual_initial_shift_average_torus.py",
-      "f47172e200248c2951a1962f51094e0cffe60675"
+    "r940_recombine_the_two_rolling_late_repaired_tori_and_the_smaller_shift_torus_by_centered_world_chord_matrices.py": [
+      "@/r940_recombine_the_two_rolling_late_repaired_tori_and_the_smaller_shift_torus_by_centered_world_chord_matrices.py",
+      "fa1c4ef1ab75364514cf8ee9b3af9f01df74f084"
+    ],
+    "physical_matrix_chords.py": [
+      "@/r940_mix_the_true_translated_cartesian_chords_by_independent_spatial_matrices_on_the_selected_smaller_diameter_torus.py",
+      "21b70343495ec3335fe05ef96e56a7c826431ddc"
+    ],
+    "recovered_two_rolling_cores.py": [
+      "@/r940_bind_the_reconstructed_late_focal_matrix_and_harmonic_tori_and_their_attained_scaling_parameters.py",
+      "3814e20f6eb8e598bab0f329451a165b92ea1eb4"
     ]
   },
   "previous": [
     16608483279,
     "c75d3f28135f43fcd478dcdb51ff431db07835d9b5ceff8f788ccf3a0818ec13"
   ],
-  "subject": "Use the witnessed initial covariance to release nonaffine ambient shears on the actual rolling integer-shift torus",
+  "subject": "Change the three rolling Cartesian tori by independent matrices on actual neighboring world sections",
   "additional_previous": [
     [
       16614810046,
@@ -1999,6 +2007,10 @@
     [
       16628120575,
       "eb36f2dedfcb3d28923570ed42bb0db45083930b3e1834928ff508aa6624f291"
+    ],
+    [
+      16628152532,
+      "dc3eafa81224a8b3aa445a4202decee1db403a483211df06cac267e3975fa6ec"
     ]
   ],
   "restore_members": [],
@@ -2020,6 +2032,11 @@
     "16628120575": [
       "integral_cartesian_shift_updates_at_the_true_peak_times_of_the_certified_conformal_torus.json",
       "selected_cartesian_torus_with_a_strict_initial_variance_diameter_reduction_and_its_physical_knot_controls.npz"
+    ],
+    "16628152532": [
+      "localized_physical_scales_for_the_two_late_curvature_slabs_of_two_actual_proved_endpoint_repairs.json",
+      "matrix-all_space_dilation_on_two_interior_slabs_of_a_retained_harmonic_or_matrix_torus.npz",
+      "harmonic-all_space_dilation_on_two_interior_slabs_of_a_retained_harmonic_or_matrix_torus.npz"
     ]
   },
   "common_source_directory": "topics/visible-flex-new-mechanism/scripts"
