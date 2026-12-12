@@ -40,7 +40,7 @@
 
 [第五球固定初度量](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)保35层及获选1/16，原网谱 .570217、焦1.074450、普通足1.062347、柱足1.011119。补全旧、新两份真实工件及哈希的续点3670c807，稀疏复算49008714773。
 
-[8字真螺旋环带](results/R940-an-exactly-isometric-screw-annulus-with-a-closed-figure-eight-quotient-attains-both-macroscopic-signs.md)全时共g恰等，初D<6.959686、两签>2.38717896/2.14281069、去标>.12865703。有限h整管、两闭口补盘待证。
+[8字真螺旋环带](results/R940-an-exactly-isometric-screw-annulus-with-a-closed-figure-eight-quotient-attains-both-macroscopic-signs.md)全时共g恰等，初D<6.959686、两签>2.38717896/2.14281069、去标>.12865703。[全时嵌入和闭T²薄壳](results/R940-the-embedded-exact-screw-annulus-closes-to-a-torus-with-arbitrarily-small-metric-error-and-both-macroscopic-witnesses.md)已证：任何正谱误（含1ppm）兼两宏与去标，整闭物reach≤壳厚/2。两边界链数±1，排S²补盘；改厚回片待解。
 
 [椭圆截面与Bishop架](results/R940-a-moving-thick-elliptic-tube-sphere-has-an-explicit-optimal-common-metric-even-with-nonplanar-material-latitudes.md)全管≥.26890939411，初D₀<2.687369、两签>.30161047D₀、去标>.14470429D₀；A、V、总均曲恒定，整材纬真非平面。所有固定静g的最小整域谱误精确为.10827331571548…。[扭率搬移](results/R940-one-thick-moving-sphere-keeps-both-pointwise-principal-curvatures-and-all-small-pointed-intrinsic-and-embedded-ball-laws.md)另逐材保两主率、面积及半径≤.0009指点嵌入测球律；[任法圆与任意盖](results/R940-a-closed-tube-with-two-free-caps-cannot-move-macroscopically-at-one-ppm-while-all-its-material-rings-remain-normal-circles.md)对该初物排除1ppm同时达材料宏。[任重注册的整球面积窗与内蕴时钟](results/R940-unmarked-intrinsic-separations-for-the-elliptic-bridge-and-the-travelling-torsion-sphere.md)分别排该椭圆物3400ppm、扭率物两不同相恰等距。[整圆管领的Bonnet刚性](results/R940-one-complete-circular-tube-collar-determines-a-connected-immersion-with-the-same-metric-and-signed-mean-curvature.md)也排任闭圆管T²在任重标下非刚等距。
 

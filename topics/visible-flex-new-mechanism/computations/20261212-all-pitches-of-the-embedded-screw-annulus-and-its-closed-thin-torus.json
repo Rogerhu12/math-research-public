@@ -1,0 +1,16 @@
+{
+  "previousCommit": "6e114df2f2778d0d0043770fdafb7db62fe6c610",
+  "method": "all equal radii and unwrapped phase, interval primitives and signed height monotonicity",
+  "cover": {
+    "maxTurns": 0.8716811123095904,
+    "minSeparation": 0.6421348378717718,
+    "unresolved": 0,
+    "first": [],
+    "angles": 0,
+    "xCells": 98616,
+    "strict": 98616,
+    "local": 48840,
+    "N": 1024,
+    "H": 48
+  }
+}

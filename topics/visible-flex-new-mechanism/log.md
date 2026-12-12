@@ -368,3 +368,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 17:23:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 [非负K开片必为球片](results/R940-every-nonnegative-curvature-open-patch-of-the-selected-peak-is-spherical-including-arbitrary-zero-sets.md) 斜率纤维在球片边界a.e.为直线，三角形恒等式排角，扫出平坦开带矛盾。故任非球开片负K占正面积。
 
 - [螺旋商为8字的真等距整环带](results/R940-an-exactly-isometric-screw-annulus-with-a-closed-figure-eight-quotient-attains-both-macroscopic-signs.md) 全h∈[0,5/4]由64有理胞锁唯一签平方根，全两端圆周闭合。初D<6.959686，双向刚体位移>2.38717896/2.14281069、去标>.12865703。全时法管与两张口盘待证。
+
+- [C 的真螺环闭T²与两签](results/R940-the-embedded-exact-screw-annulus-closes-to-a-torus-with-arbitrarily-small-metric-error-and-both-macroscopic-witnesses.md) 全h嵌入经48×1024有向覆盖，原环边界链数绝对值1。独立光滑闭T²对同一静g任意小误差兼两记号宏和去标，薄壳法管上界d/2；完整厚闭物另待。源与回件见正文。
