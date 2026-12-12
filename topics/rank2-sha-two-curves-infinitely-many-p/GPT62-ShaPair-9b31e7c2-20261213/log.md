@@ -1,0 +1,1 @@
+2026-12-13 — GPT62-ShaPair-9b31e7c2-20261213：读取现行规则和原固定 Bernoulli 深度/非线性原稿；证明 R1 的原 native Euler 导子完整去 Euler 分母，保留非线性独立。两库克隆 DNS 失败，未 actual pull，授权小文本提交（遇并发 409 后重试成功）。下一步同一非零 minor 的正赋值及净预算；G1/G2 开放。
