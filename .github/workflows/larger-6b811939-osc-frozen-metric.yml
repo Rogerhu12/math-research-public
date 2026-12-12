@@ -1,20 +1,23 @@
-name: Enclose the full rational control polygon of the physical Newton stress and its fixed-metric work
+name: Certify the local curvature slack of the same closed metric knees by positive polynomial matrices
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
-    paths: [.github/workflows/larger-6b811939-osc-frozen-metric.yml]
+    paths: ['.github/workflows/larger-6b811939-osc-frozen-metric.yml']
 permissions:
   contents: read
   actions: read
 jobs:
-  science:
-    runs-on: ubuntu-latest
-    timeout-minutes: 290
+  polar:
     strategy:
       fail-fast: false
-      max-parallel: 3
       matrix:
-        part: [0,1,2,3]
+        section: [0,1,2,3]
+    runs-on: ubuntu-latest
+    timeout-minutes: 280
+    env:
+      SECTION: ${{ matrix.section }}
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -34,167 +37,153 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: twelve-joint-source
-          run-id: 48892791780
+          name: new-fit-input
+          run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - name: Test the full angular length variation on native physical cells
+      - uses: actions/download-artifact@v4
+        with:
+          name: minimax-whole-sphere-${{ matrix.section }}
+          run-id: 48925013981
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/minstate
+      - uses: actions/download-artifact@v4
+        with:
+          name: compiled-actual-cap-${{ matrix.section }}
+          run-id: 48949303512
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/capinput
+      - uses: actions/download-artifact@v4
+        with:
+          name: curvature-of-closed-correction-${{ matrix.section }}
+          run-id: 48952751997
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/budgets
+      - name: Restore the fixed native base and exact new cap definition
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
-          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cat > parallel.py <<'GAUSS'
-          """Directed physical first variation of closed parallels through the entire material and time domain."""
+          rev=91818e69d566ef0311d66fa72cbace7b492cd2b4
+          path=.github/workflows/larger-6b811939-osc-frozen-metric.yml
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/readout-repo" show "$rev:$path" > native.yml
+          python - <<'RESTORE'
+          import textwrap
           from pathlib import Path
-          import json,hashlib,sys
+          s=Path('native.yml').read_text().split("cat > minimax.py <<'SPHERE'\n",1)[1].split('\n          SPHERE\n',1)[0]
+          Path('minimax.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+          cap=45931f2b2ad2fda92aee04bfc60ac44c14eafd2f
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$cap"
+          git -C "$RUNNER_TEMP/readout-repo" show "$cap:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > cap.yml
+          python - <<'CAPSOURCE'
+          import textwrap
+          from pathlib import Path
+          s=Path('cap.yml').read_text().split("cat > cap_physical.py <<'CAPPHYSICAL'\n",1)[1].split('\n          CAPPHYSICAL\n',1)[0]
+          Path('cap_physical.py').write_text(textwrap.dedent(s)+'\n')
+          CAPSOURCE
+          python -m pip install --quiet --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cp capinput/compile_cap.py .
+          rev=702e1858b50e553a901a881e54a36f879e05b930
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/readout-repo" show "$rev:.github/workflows/larger-6b811939-osc-frozen-metric.yml" > signed.yml
+          python - <<'NATIVE'
+          import textwrap
+          from pathlib import Path
+          s=Path('signed.yml').read_text().split("cat > signed_integral.py <<'SIGNED'\n",1)[1].split('\n          SIGNED\n',1)[0]
+          s=textwrap.dedent(s)
+          a=s.index('# Q is the exactly specified');b=s.index('def norm(');c=s.index('def integrate(',b)
+          s=(s[:a]+s[b:c]).replace('NR=768;NQ=384','NR=1536;NQ=512').replace('assert nm<=60','assert nm<=130')
+          Path('originaljets.py').write_text(s)
+          NATIVE
+          cat > local_curvature.py <<'LOCAL'
+          from pathlib import Path
+          import math,json,hashlib,os
           import numpy as np
-          import whole as H
-          def halve(w,M):
-              w=np.asarray(w,dtype=float);p=M.copy();l=[];r=[];wl=[];wr=[]
-              while len(w):
-                  l.append(p[0]);r.append(p[-1]);wl.append(w[0]);wr.append(w[-1])
-                  d=w[1:]+w[:-1]
-                  p=(w[:-1,None]*p[:-1]+w[1:,None]*p[1:])/d[:,None];w=.5*d
-              return [(np.array(wl),np.array(l)),(np.array(wr[::-1]),np.array(r[::-1]))]
-          def matrices(w,depth):
-              w=np.array(w,dtype=float);ms=[(w,np.eye(len(w)))]
-              for i in range(depth):ms=[a for v,m in ms for a in halve(v,m)]
-              for v,m in ms:assert np.all(m>=0.) and max(abs(m.sum(axis=1)-1.))<3.e-12
-              return [m for v,m in ms]
-          def lo(x):return np.nextafter(x,-np.inf)
-          def hi(x):return np.nextafter(x,np.inf)
-          def add(a,b):return (lo(a[0]+b[0]),hi(a[1]+b[1]))
-          def sub(a,b):return (lo(a[0]-b[1]),hi(a[1]-b[0]))
-          def prod(a,b):
-              c=np.array([a[i]*b[j] for i in range(2) for j in range(2)])
-              return (lo(c.min(axis=0)),hi(c.max(axis=0)))
-          def sq(a):
-              l,h=a;return (np.maximum(0.,lo(np.where((l<=0.)&(h>=0.),0.,np.minimum(l*l,h*h)))),hi(np.maximum(l*l,h*h)))
-          def dot(a,b):
-              c=prod(a,b);return add(add((c[0][...,0],c[1][...,0]),(c[0][...,1],c[1][...,1])),(c[0][...,2],c[1][...,2]))
-          def cross(a,b):
-              l=[];h=[]
-              for i,j in ((1,2),(2,0),(0,1)):
-                  v=sub(prod((a[0][...,i],a[1][...,i]),(b[0][...,j],b[1][...,j])),prod((a[0][...,j],a[1][...,j]),(b[0][...,i],b[1][...,i])))
-                  l.append(v[0]);h.append(v[1])
-              return np.stack(l,-1),np.stack(h,-1)
-          widths=[.18,.29,.44,.65]
-          def inv(a):return lo(1/a[1]),hi(1/a[0])
-          def total(a):
-              return add(add((a[0][...,0],a[1][...,0]),(a[0][...,1],a[1][...,1])),(a[0][...,2],a[1][...,2]))
-          def component(a,i):return a[0][:,i],a[1][:,i]
-          def view(a,angles,rmat,amat):
-              # a[time,radial,jet,coordinate,harmonic] has common time-independent spatial denominators.
-              nt,nr=a.shape[:2];nq=amat.shape[1];g=np.empty((nt,nr,nq,5,3))
-              for j in range(5):
-                  for h in range(3):
-                      v=angles[int((h==1)^(j in (1,3)))]
-                      g[:,:,:,j,h]=a[:,:,1+j,h]@v.T
-              assert np.max(abs(g))<160
-              tar=np.einsum('vj,tjkab->tvkab',rmat,g,optimize=True)
-              return np.einsum('zk,tvkab->tvzab',amat,tar,optimize=True).reshape(nt,-1,5,3)
-          def cell(initial,control,c0,boxes,side,slab):
-              sig=.86250 if side else .22777
-              e=1.7e-7
-              l=initial.min(0)-e+c0[0];h=initial.max(0)+e+c0[1];center=(l+h)/2;rad=np.maximum(h-center,center-l)+1.e-13
-              u,v=center[:2];ru,rv=np.linalg.norm(rad[:2],axis=1)
-              w=1/np.maximum(np.linalg.norm(center[:2],axis=1),.21)
-              T=center[:2]*w[:,None];ert=np.linalg.norm(rad[:2]*w[:,None])
-              small=np.linalg.svd(T,compute_uv=False)[-1]
-              lam=max((sig*min(w))**2,max(0.,small-ert-3e-13)**2)*(1-1.e-12)-1e-14
-              assert lam>0
-              ar=np.linalg.norm(np.cross(u,v));arerr=ru*np.linalg.norm(v)+rv*np.linalg.norm(u)+ru*rv+2e-12
-              area=(max(sig**2*(1-1e-12),ar-arerr),ar+arerr)
-              sc=np.r_[w,w[0]**2,np.sqrt(2)*w.prod(),w[1]**2]
-              # Any control vertex of a fixed position/material derivative word has absolute error below e.
-              dd=np.diff(control,axis=0)
-              tv=[]
-              heights=np.maximum(abs(control.min((0,1)))+0.,abs(control.max((0,1))))
-              corr=np.maximum(abs(boxes[0]),abs(boxes[1])).max(0)
-              widths=(boxes[1]-boxes[0]+2e-12)*(1+1e-12)
-              incr=223*widths.max(0)+widths.sum(0)
-              for ix in (slice(0,2),slice(2,5)):
-                  unit=sc[ix,None]
-                  # Full old polygon length at each material point is bounded by the sum of the hull maxima for its individual differences.
-                  ao=(abs(dd[:,:,ix])+2*e)*unit;old=np.linalg.norm(ao.reshape(25,ao.shape[1],-1),axis=2).max(1).sum()
-                  fine=np.sum(unit*incr[ix]);tv.append((old+fine)*(1+2e-12)+1e-12)
-              M=np.linalg.norm((heights[2:]+e+corr[2:]+1e-12)*sc[2:,None])*(1+2e-12)+1e-12
-              d=(7.400849e-9,4.484277e-9,3.943056e-9)[slab]
-              k=3.0229;vj=2192*d/(1-d);vb=(tv[1]+M*tv[0]/np.sqrt(lam*(1-d)))/lam
-              stress_var=(vb/(1-d)+np.sqrt(2)*k*(1+d)*vj/(1-d))*(1+2e-12)+1e-12
-              # Pairing by operator-nuclear duality at the endpoint, Frobenius duality inside.
-              endpoint=d/4*min(2*k*(1+d),np.sqrt(2)*M/lam)/(1-d)
-              path=d*np.sqrt(2)/4*stress_var
-              return area,float(endpoint),float(path),[M,lam,*tv]
-          def run(shard):
-              import math
-              from flint import arb,ctx
-              ctx.prec=192
-              def ex(v):
-                  i,j=float(v).as_integer_ratio();return arb(i)/j
-              x,y,U,V,wt,seam=H.loadbody();angles=H.angles(12);sums=[[],[],[],[],[],[]];worst=[]
-              for side,(edges,body) in enumerate(((x,U),(y,V))):
-                  with np.load('correction%d.npz'%side) as z:C=z['bounds'].copy()
-                  assert C.shape==(2,12,len(edges)-1,12,5,3)
-                  for j in range(shard,len(edges)-1,4):
-                      aa=[H.finite_radial(edges,body[sl],j,side,V[sl],seam) for sl in range(3)]
-                      wr=aa[0][1];assert all(np.array_equal(wr,v[1]) for v in aa)
-                      rparts=matrices(wr,1);lo=ex(edges[j]);dr=(ex(edges[j+1])-lo)/2
-                      records=[]
-                      for k,ang in enumerate(angles):
-                          aw,af=ang[:2]
-                          for a,amat in enumerate(matrices(aw,2)):
-                              q0=arb(4*k+a)/48;q1=arb(4*k+a+1)/48
-                              dq=16*(q1.atan()-q0.atan())
-                              for b,rm in enumerate(rparts):
-                                  r0=lo+b*dr;r1=r0+dr;measure=((r1**2-r0**2)/2 if side else dr)*dq
-                                  wu=float(np.nextafter(float(measure.upper()),np.inf))*(1+2e-13)
-                                  wl=float(np.nextafter(float(measure.lower()),-np.inf))*(1-2e-13)
-                                  # Split the low-degree native tensor in angular and radial material coordinates. Corrections retain their own 12-bin signed boxes.
-                                  ctrl=[view(t[0],af,rm,amat) for t in aa]
-                                  ini=ctrl[0][0];c0=C[:,0,j,k]
-                                  rows=[cell(ini,ctrl[sl],c0,C[:,4*sl:4*sl+4,j,k],side,sl) for sl in range(3)]
-                                  al,ah=rows[0][0];end=max(r[1] for r in rows)
-                                  val=[wl*al,wu*ah,wu*ah*end]+[wu*ah*r[2] for r in rows]
-                                  for t,v in zip(sums,val):t.append(float(v))
-                                  records.append([end+sum(r[2] for r in rows),j,k,a,b,*rows[-1][3]])
-                      worst.append(max(records))
-                      if not (j-shard)%32:print('NATIVE_STRESS_VARIATION',shard,side,j,max(records),flush=True)
-              total=[math.fsum(x)*(1+(1 if i else -1)*1e-11)+(1 if i else -1)*1e-13 for i,x in enumerate(sums)]
-              p=Path('physical-stress-variation-%d.json'%shard);p.write_text(json.dumps(dict(total=total,worst=max(worst),shard=shard),separators=(',',':'))+'\n')
-              print('STRESS_POLYGON_END',shard,total,max(worst),hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
-          if __name__=='__main__':run(int(sys.argv[1]))
-          GAUSS
-          export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
-          python -u parallel.py ${{ matrix.part }}
+          import originaljets as X
+          from flint import arb
+          from scipy.fft import dct,dst
+          S=X.S;ex=X.ex
+          def scale(a,c):return X.mul(a,(c,0.))
+          def triple(a,b,c):return X.mul(X.mul(a,b),c)
+          def poly(J,k):
+              # Matrices are congruently preconditioned using exact binary constants. k bounds the true signed principal curvatures exactly when this polynomial matrix is nonnegative.
+              R=[1/np.sqrt(np.mean(np.sum(j[0]**2,-1))) for j in J[:2]]
+              weights=[R[0],R[1],R[0]**2,R[0]*R[1],R[1]**2]
+              # Products of two stored binary64 weights are computed with their own outward allowance.
+              Z=[X.mul(j,(c,4e-15*abs(c))) for j,c in zip(J,weights)]
+              u,v,a,b,c=Z;n=X.cross(u,v);D=X.dot(n,n);E=X.dot(u,u);F=X.dot(u,v);G=X.dot(v,v)
+              A=X.dot(n,a);B=X.dot(n,b);C=X.dot(n,c);K=X.mul((k,0.),(k,0.));T=triple(D,D,K)
+              P=X.add(X.add(triple(A,A,G),scale(triple(A,B,F),-2)),triple(B,B,E))
+              Q=X.add(X.add(triple(B,B,G),scale(triple(B,C,F),-2)),triple(C,C,E))
+              U=X.add(X.add(triple(A,B,G),triple(B,C,E)),X.mul(F,X.add(X.mul(A,C),X.mul(B,B))),-1)
+              return [X.add(X.mul(T,g),p,-1) for g,p in ((E,P),(F,U),(G,Q))]
+          def bound(rr,qq):
+              return X.norm(rr,qq)*(1+1e-12)
+          def fit(v,odd,ar,aq):
+              small=v[::X.NR//ar,::X.NQ//aq]
+              c=dct(small,axis=0,type=1)/ar;c[[0,-1]]*=.5
+              idx=np.arange(aq+1)
+              if odd:
+                  cc=dst(c[:,1:-1],axis=1,type=1)/aq;idx=idx[1:-1]
+                  L=X.SS[(2*idx[:,None])*np.arange(X.NQ+1)[None]%(4*X.NQ)]
+              else:
+                  cc=dct(c,axis=1,type=1)/aq;cc[:,[0,-1]]*=.5
+                  L=X.CS[(2*idx[:,None])*np.arange(X.NQ+1)[None]%(4*X.NQ)]
+              vals=(X.tab(X.RR,ar+1)@cc)@L
+              e=float(abs(cc).sum())*2e-13+1e-27
+              return vals,e
+          def audit(J,degree,mode,k):
+              P=poly(J,k);a,b,c=[v[0] for v in P];R=(a+c)/2
+              gap=float(np.min(R-np.hypot(.5*(a-c),b)))
+              if gap<=0:return False,gap,None
+              margin=.45*gap;p=a-margin;q=c-margin
+              # A numerical square root only selects the coefficients of three real polynomials.
+              root=np.sqrt(np.maximum(p*q-b*b,0.));den=np.sqrt(np.maximum(p+q+2*root,1e-180))
+              U=(p+root)/den;V=b/den;W=(q+root)/den
+              best=math.inf
+              for ar,aq in ((12,64),(24,128),(48,128)):
+                  u=fit(U,False,ar,aq);v=fit(V,True,ar,aq);w=fit(W,False,ar,aq)
+                  squares=[X.add(X.mul(u,u),X.mul(v,v)),X.mul(v,X.add(u,w)),X.add(X.mul(w,w),X.mul(v,v))]
+                  rem=[X.add(g,s,-1) for g,s in zip(P,squares)]
+                  rem[0]=X.add(rem[0],(margin,0.),-1);rem[2]=X.add(rem[2],(margin,0.),-1)
+                  h,l,r=[t[0] for t in rem];nrm=np.abs((h+r)/2)+np.hypot((h-r)/2,l)
+                  er=rem[0][1]+2*rem[1][1]+rem[2][1]
+                  upper=bound(max(10*degree,2*ar),max(10*mode,4*aq))*(float(np.max(nrm+er))*(1+3e-13)+1e-14)
+                  best=min(best,upper)
+                  if upper<margin:return True,gap,best
+              return False,gap,best
+          def run(part):
+              file=Path('budgets/closed-correction-budget-%d.json'%part);z=json.loads(file.read_text());t=z['t'];L=S.position_space(59,57,32)
+              target=3.02423;rows=[];pending=[]
+              for side,edges in enumerate((S.xk,S.yk)):
+                  raw=X.A.model([t],L)[0] if side else X.shoulder(t,L)
+                  span=ex(edges[-1]);ordinary=X.spectral(raw,span,'power' if side else 'cheb');regular=X.spectral(raw,span,'regular') if side else None
+                  orig=X.old(t,side);seen=None
+                  for item in (i for i in z['rows'] if i['side']==side):
+                      left,right=item['range'];db,dc=item['first'],item['covariant_second']
+                      if item['curvature']<target:continue
+                      k=(target*(1-db)**2-dc)*(1-1e-12)-1e-12
+                      lo,hi=ex(left),ex(right);first=bool(side and left==0);s=(lo+hi)/2 if side and not first else arb(1)
+                      j=min(len(edges)-2,np.searchsorted(edges,(left+right)/2,side='right')-1);start,end=map(ex,edges[j:j+2]);dh=end-start
+                      G=regular if first else ordinary;rad=[hi if idx==0 else lo if idx==X.NR else (lo+hi+(hi-lo)*u)/2 for idx,u in enumerate(X.RR)]
+                      if seen!=(j,first):O=X.spectral(orig(j),dh,'regular' if first else 'power');seen=(j,first)
+                      ct=X.tab([2*r/span-1 for r in rad],len(G));ot=X.tab([2*(r-start)/dh-1 for r in rad],len(O))
+                      a,b=X.contract(ct,G);c,d=X.contract(ot,O);J=X.jets(a,b,c,d,X.fl(1/s))
+                      yes,gap,err=audit(J,max(len(G),len(O))-1,max(G.shape[-1],O.shape[-1])-1,k)
+                      row=dict(side=side,x=[left,right],base_requested=k,passed=bool(yes),sample_gap=gap,remainder=err,old=item['curvature'])
+                      rows.append(row)
+                      if not yes:pending.append(row)
+                      if len(rows)%8==1:print('LOCAL_CURVATURE_MARGIN',part,len(rows),row,flush=True)
+              upper=max([target]+[r['old'] for r in pending]);out=dict(t=t,upper=upper,target=target,coarse_cells=len(z['rows']),refined=len(rows),pending=len(pending),rows=rows,input_sha256=hashlib.sha256(file.read_bytes()).hexdigest())
+              f=Path('closed-positive-curvature-%d.json'%part);f.write_text(json.dumps(out,separators=(',',':'))+'\n')
+              print('NATIVE_LOCAL_CURVATURE_PRICE',part,t,upper,len(rows),len(pending),hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(os.environ['SECTION']))
+          LOCAL
+          python -u local_curvature.py
       - uses: actions/upload-artifact@v4
         with:
-          name: physical-stress-variation-${{ matrix.part }}
+          name: positive-curvature-of-four-closed-${{ matrix.section }}
           path: |
-            ${{ runner.temp }}/data/physical-stress-variation-*.json
-            ${{ runner.temp }}/data/parallel.py
-  reduce:
-    needs: science
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: physical-stress-variation-*
-          path: results
-      - name: Price the complete-time gap using the rational variation theorem
-        run: |
-          python - <<'REDUCE'
-          import json,math,hashlib
-          from pathlib import Path
-          paths=sorted(Path('results').rglob('physical-stress-variation-*.json'));assert len(paths)==4
-          j=[json.loads(p.read_text()) for p in paths];out=[]
-          cols=[math.fsum(r['total'][k] for r in j)*(1+(-1 if k==0 else 1)*1e-12)+(-1 if k==0 else 1)*1e-13 for k in range(6)]
-          bound=math.fsum(cols[2:])/cols[0]*(1+1e-12)+1e-15
-          out=dict(area=cols[:2],endpoint=cols[2]/cols[0],variations=[v/cols[0] for v in cols[3:]],total_mean_per_initial_area=bound)
-          p=Path('physical-closed-stress-variation.json');p.write_text(json.dumps(out,separators=(',',':'))+'\n')
-          print('FIXED_METRIC_STRESS_VARIATION',json.dumps(out),hashlib.sha256(p.read_bytes()).hexdigest())
-          REDUCE
-      - uses: actions/upload-artifact@v4
-        with:
-          name: complete-physical-stress-variation
-          path: physical-closed-stress-variation.json
+            ${{ runner.temp }}/data/closed-positive-curvature-*.json
+            ${{ runner.temp }}/data/local_curvature.py
