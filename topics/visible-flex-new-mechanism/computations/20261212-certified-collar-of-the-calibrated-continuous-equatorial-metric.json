@@ -7,27 +7,11 @@
     "id": 16610932007,
     "zip": "71094b26325a609919714232f1d32dcf5f6258e6e84222b7c1aef5b44143c41b"
   },
-  "joint_moments": true,
-  "normal_moments": true,
-  "fft_count": 8192,
-  "moment_quadratures": [
-    [
-      5,
-      48
-    ],
-    [
-      8,
-      112
-    ]
-  ],
-  "moment_steps_per_chord": 2,
-  "maximum_world_coefficient": 0.005,
-  "objective_normalization": [
-    0.0013,
-    0.00004,
-    0.00008
-  ],
-  "physical_steps": 3,
-  "step_scale": 0.0001,
-  "trust_units": 6
+  "mirror_moment_archive": {
+    "id": 16615058477,
+    "zip": "a77c013d94dfe77e4a310b81c4a5c774299ac40c6e18edf3667bb1a655e3f7ab"
+  },
+  "fft_count": 16384,
+  "diameter_angle": 512,
+  "diameter_radial": 24
 }
