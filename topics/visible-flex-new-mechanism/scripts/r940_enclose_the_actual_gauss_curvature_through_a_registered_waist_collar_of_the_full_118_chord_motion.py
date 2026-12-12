@@ -397,7 +397,7 @@ def trig_jets(v,shared,fmax,C,fft_count,num_angle):
     fourier=np.fft.fft(np.array(values),axis=1)
     if fft_count%(4*num_angle):raise ValueError('quadrature angles must be an FFT subgrid')
     idx=np.arange(num_angle+1)*(fft_count//(4*num_angle))
-    return np.stack([np.fft.ifft(fourier*(1j*k[None,:])**der,axis=1).real[:,idx] for der in range(3)])
+    return np.stack([np.fft.ifft(fourier*(1j*k[None,:])**der,axis=1).real[:,idx] for der in range(4)])
 
 
 def donor_jet(v,a):
@@ -430,7 +430,7 @@ def sampled_area_model(cfg,V,K,n,scale,shared,control,nrad,nang):
     nodes=(nodes+1)/2;gw=gw/2
     def B(deg):
         return np.array([[comb(deg,k)*x**k*(1-x)**(deg-k) for k in range(deg+1)] for x in nodes])
-    basis=[B(5),B(4),B(3)]
+    basis=[B(5),B(4),B(3),B(2)]
     mesh=np.array([float(v) for v in cfg['mesh']]);sp=np.diff(mesh)
     v=(mesh[:-1,None]+sp[:,None]*nodes[None,:]).ravel()
     rv=(sp[:,None]*gw[None,:]).ravel()
@@ -444,15 +444,18 @@ def sampled_area_model(cfg,V,K,n,scale,shared,control,nrad,nang):
         coeff=np.array(src.bernstein(cfg,pose[n:],K).tolist(),dtype=float).reshape(len(sp),3,6,-1)*float(scale)
         fields=[]
         radial=[coeff,5*np.diff(coeff,axis=2)/sp[:,None,None,None],
-                20*np.diff(coeff,n=2,axis=2)/sp[:,None,None,None]**2]
-        for vd,ad in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2)):
+                20*np.diff(coeff,n=2,axis=2)/sp[:,None,None,None]**2,
+                60*np.diff(coeff,n=3,axis=2)/sp[:,None,None,None]**3]
+        orders=[(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)]
+        if control.get('normal_moments'):orders.extend([(3,0),(2,1),(1,2),(0,3)])
+        for vd,ad in orders:
             controls=np.einsum('kicm,ma->kica',radial[vd],harmonic[ad],optimize=True)
             z=np.einsum('qc,kica->kqai',basis[vd],controls,optimize=True)
             fields.append(z.reshape(len(v),len(a),3))
         waist=np.einsum('im,ma->ai',coeff[0,:,0,:],harmonic[1])
         allposes.append(np.stack(fields));waists.append(waist)
     fields,meta=donor_jet(v,a)
-    return dict(data=np.stack(allposes),waists=np.stack(waists),rv=rv,wa=wa,
+    return dict(vcoords=v,angles=a,data=np.stack(allposes),waists=np.stack(waists),rv=rv,wa=wa,
                 area_weights=8*rv[:,None]*wa[None,:],donors=fields,meta=meta)
 
 
@@ -496,6 +499,56 @@ def integral_rows(jets,model,gradient=True):
     return vals,np.stack([np.sum(F*z[None,:,:],axis=(1,2)) for z in (measure*twoH,measure*K)]),geom
 
 
+
+def true_normal_controls(J,model):
+    dot=lambda x,y:np.sum(x*y,axis=-1)
+    x,v,a,p,q,d,vvv,vva,vaa,aaa=J
+    C=np.cross(a,v);length=np.sqrt(dot(C,C));N=C/length[:,:,None]
+    Cv=np.cross(q,v)+np.cross(a,p);Ca=np.cross(d,v)+np.cross(a,q)
+    def first(D):return (D-N*dot(N,D)[:,:,None])/length[:,:,None]
+    Nv=first(Cv);Na=first(Ca)
+    def second(DD,I,H,Ni,Nh):
+        return first(DD)-(dot(N,I)[:,:,None]*Nh+dot(N,H)[:,:,None]*Ni)/length[:,:,None]-N*dot(Ni,Nh)[:,:,None]
+    Nvv=second(np.cross(vva,v)+2*np.cross(q,p)+np.cross(a,vvv),Cv,Cv,Nv,Nv)
+    Nva=second(np.cross(vaa,v)+np.cross(d,p)+np.cross(a,vva),Cv,Ca,Nv,Na)
+    Naa=second(np.cross(aaa,v)+2*np.cross(d,q)+np.cross(a,vaa),Ca,Ca,Na,Na)
+    def bump(x,c,w):
+        u=(x-c)/w;z=np.maximum(0,1-u*u)
+        return z**4,-8*u*z**3/w,(-8*z**3+48*u*u*z**2)/w**2
+    fields=[];meta=[]
+    for vc,vw in ((.22,.18),(.54,.23),(.80,.14),(.50,.48),(.34,.32),(.68,.29)):
+        u,du,ddu=bump(model['vcoords'][:,None],vc,vw)
+        for ac,aw in ((np.pi/8,.295),(3*np.pi/8,.295),(np.pi/4,.73)):
+            w,dw,ddw=bump(model['angles'][None,:],ac,aw)
+            b,bu,ba,buu,bua,baa=[t[:,:,None] for t in (u*w,du*w,u*dw,ddu*w,du*dw,u*ddw)]
+            fields.append(np.stack([b*N,bu*N+b*Nv,ba*N+b*Na,
+                buu*N+2*bu*Nv+b*Nvv,bua*N+bu*Na+ba*Nv+b*Nva,baa*N+2*ba*Na+b*Naa]))
+            meta.append([vc,vw,ac,aw])
+    return np.stack(fields),meta
+
+
+def weighted_metric_step(Y,model,response,residual):
+    dot=lambda x,y:np.sum(x*y,axis=-1)
+    dv,da=Y[1:3];V=model['donors'][:,1];W=model['donors'][:,2]
+    aa,ab,bb=model['reference_tensor']
+    ch=ab/np.sqrt(aa);cz=np.sqrt(bb-ch*ch)
+    def whiten(a,b,c):
+        a=a/aa;b=(b/np.sqrt(aa)-ch*a)/cz;c=(c-2*ch*cz*b-ch*ch*a)/(cz*cz)
+        return np.stack([a,np.sqrt(2)*b,c],axis=-3)
+    E=whiten(dot(dv,dv)-aa,dot(dv,da)-ab,dot(da,da)-bb)
+    T=whiten(2*dot(dv,V),dot(dv,W)+dot(da,V),2*dot(da,W))
+    size=np.sqrt(np.sum(E**2,axis=0))
+    # Increased weights on the current genuine tensor contacts.
+    level=max(np.quantile(size,.94),.00015)
+    weight=np.sqrt(model['area_weights']*np.sqrt(aa*bb-ab*ab)*(1+np.minimum(25,(size/level)**4)))
+    B=(T*weight).reshape(len(V),-1);d=(E*weight).ravel()
+    P=B@B.T
+    # Mixed independent broad supports occasionally correlate. Scale the ridge by their mean energy.
+    P+=np.eye(len(P))*max(1e-11,2e-6*np.trace(P)/len(P))
+    K=np.block([[P,response.T],[response,np.zeros((2,2))]])
+    answer=np.linalg.solve(K,np.r_[-B@d,-residual])
+    return answer[:len(P)]
+
 def moment_fit(cfg0,cfg,V,K,n,scale,old,report,weights,shared):
     cfg.update(L=A(str(cfg['length'])),C=A(str(cfg['perimeter_scale'])),k0=A(1),
                top=max(2*cfg['modes']+1,4*cfg['seam_order'],2*n),mesh=[A(str(q)) for q in cfg['knots']])
@@ -517,13 +570,16 @@ def moment_fit(cfg0,cfg,V,K,n,scale,old,report,weights,shared):
         def exact_at(t,b):
             return actual_calibration((1-b)*P[t]+b*P[t+1],(1-b)*T[t]+b*T[t+1],
                                       model['rv'],model['wa'],targets)
-        first,_=exact_at(0,0);aim=integral_rows(first,model,False)[0]
+        first,_=exact_at(0,0);aim=integral_rows(first[:6],model,False)[0]
         poses=[];times=[];rates=[];raw=[];changed=[];peaks=[];scales=[]
         grid=cfg0['moment_steps_per_chord']*(2 if iq else 1)
         for t in range(len(Q)-1):
             for kclock in range(grid+int(t==len(Q)-2)):
                 h=kclock/grid
                 F,x=exact_at(t,h);stamp=t+h
+                if cfg0.get('normal_moments'):
+                    model['donors'],model['meta']=true_normal_controls(F,model)
+                    F=F[:6]
                 vals,J,geometry=integral_rows(F,model);raw.append(vals.tolist())
                 if iq:
                     c=np.array([np.interp(stamp,np.asarray(results[0]['chord_time']),v)
@@ -534,7 +590,10 @@ def moment_fit(cfg0,cfg,V,K,n,scale,old,report,weights,shared):
                         residual=(vals-aim)/aim
                         if np.max(abs(residual))<3e-11:break
                         jac=J/aim[:,None]
-                        dc=np.linalg.lstsq(jac,-residual,rcond=1e-12)[0]
+                        if cfg0.get('normal_moments'):
+                            current=F+np.tensordot(c,model['donors'],axes=(0,0))
+                            dc=weighted_metric_step(current,model,jac,residual)
+                        else:dc=np.linalg.lstsq(jac,-residual,rcond=1e-12)[0]
                         oldsize=np.max(abs(residual));accepted=False
                         for f in (1,.5,.25,.125,.0625,.03125):
                             v=c+f*dc
@@ -549,7 +608,10 @@ def moment_fit(cfg0,cfg,V,K,n,scale,old,report,weights,shared):
                         if not accepted:break
                     if t==len(Q)-2 and kclock==grid:
                         # Preserve the material and spatial quarter exchange at the middle time.
-                        shaped=c.reshape(3,2,2);c=((shaped+shaped[:,::-1,:])/2).ravel()
+                        if cfg0.get('normal_moments'):
+                            cc=c.reshape(6,3);c=((cc+cc[:,[1,0,2]])/2).ravel()
+                        else:
+                            shaped=c.reshape(3,2,2);c=((shaped+shaped[:,::-1,:])/2).ravel()
                 new=F+np.tensordot(c,model['donors'],axes=(0,0))
                 vv,JJ,gg=integral_rows(new,model)
                 rates.append(float(np.linalg.svd(JJ/aim[:,None],compute_uv=False)[-1]))
@@ -676,7 +738,7 @@ def main():
     old=json.loads((root/'certified-118-interval-three-arc-correction.json').read_text())
     if cfg0.get('parallel_moments'):
         return parallel_movie(cfg0,cfg,V,K,n,scale,out,Matrix(arc.cardinal_rows(cfg)),np.asarray(Ks,dtype=float))
-    if cfg0.get('physical_moments'):
+    if cfg0.get('physical_moments') or cfg0.get('normal_moments'):
         return moment_fit(cfg0,cfg,V,K,n,scale,old,out,Matrix(arc.cardinal_rows(cfg)),np.asarray(Ks,dtype=float))
     if cfg0.get('reference_clock'):
         return reference_clock_bounds(cfg0,root,out,cfg,V,K,n,scale)
