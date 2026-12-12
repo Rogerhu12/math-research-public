@@ -34,8 +34,8 @@ function advanceHuPhysicalMovie(physics,train,check,seed,iterations,limits,midSe
   const jet=site.orig.map(v=>v.slice()),b=site.b;
   if(b)for(let k=0;k<3;k++){const d=k===1?1:site.side;
    for(let i=0;i<n;i++){
-    const f=d*(alpha[0]*x[k*n+i]+alpha[1]*(x[(k+3)*n+i]+(split?site.side*x[(k+6)*n+i]:0)));
-    for(let j=0;j<6;j++)jet[j][k]+=f*b[i*6+j];
+    const end=site.bEnd||b,mid=x[(k+3)*n+i]+(split?site.side*x[(k+6)*n+i]:0);
+    for(let j=0;j<6;j++)jet[j][k]+=d*(alpha[0]*x[k*n+i]*end[i*6+j]+alpha[1]*mid*b[i*6+j]);
    }
   }
   const [p,u,v,xx,xy,yy]=jet, E=dot(u,u),F=dot(u,v),G=dot(v,v),C=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]],area=Math.hypot(...C),nn=multiply(C,1/area);
@@ -75,7 +75,8 @@ function advanceHuPhysicalMovie(physics,train,check,seed,iterations,limits,midSe
   if(!site.b)return;
   for(let c=0;c<3;c++){const sg=c===1?1:site.side;
    for(let i=0;i<n;i++){let v=0;for(const [j,z] of parts)v+=site.b[i*6+j]*z[c];
-    buf[c*n+i]+=sg*alpha[0]*v;buf[(3+c)*n+i]+=sg*alpha[1]*v;
+    let v0=v;if(site.bEnd){v0=0;for(const [j,z] of parts)v0+=site.bEnd[i*6+j]*z[c];}
+    buf[c*n+i]+=sg*alpha[0]*v0;buf[(3+c)*n+i]+=sg*alpha[1]*v;
     if(split)buf[(6+c)*n+i]+=site.side*sg*alpha[1]*v;}
   }
  }
