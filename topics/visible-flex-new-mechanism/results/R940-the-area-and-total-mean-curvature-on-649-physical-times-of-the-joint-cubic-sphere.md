@@ -329,3 +329,16 @@ The two antipodal endpoint pairs before normalization have the previously proved
  |\Delta\mathcal V|\le 24(d+d^2/r+d^3/(3r^2))<4.465\cdot10^{-6}.
 \]
 The strict volume margin persists for displacements in a neighborhood of that threshold. Thus the unmarked displacement has the asserted lower bound at the very same terminal time.
+
+## The stronger original tube is certified and transfers to the exactly equal-area movie
+
+For the original T18 physical movie both normal signs are now certified through radius \(.29902\) on every material point and physical time. [Run 48991502824](https://github.com/Rogerhu12/math-research-public/actions/runs/48991502824) at [499f1941](https://github.com/Rogerhu12/math-research-public/commit/499f194118cee2595861635208288d111f54a6e4), job 150686891028, returned 666,662,940 positive leaves and zero unresolved boxes over 288 angular panels and 48 initial time subintervals. All 8,640 initial diameter boxes were retained. The archived original evaluator SHA-256 is `77faa51a987f899722018336b92c9f62f3e7e0267361dfc8d039eed6862d29f2`, the checked evaluator is `903baa143fdf404dabfeead4668f2ded7d6c089e734ecac1c40e165160601d4e`, and artifact 16628511699 has archive SHA-256 `112b11734b62ec59dd54e1ad9e33a1ac78337ab000e493ed8b0aacec11c9dc30`.
+
+The check preserves the original signed support, height, polar limits and time variation tests. In the local focal matrix it uses the already certified bound \(\sqrt{\det G}\,G\ge(1-.000610)^2\sqrt{\det W}\,W\), derived on the very same physical position from the original whole-tensor theorem. The positive and negative normal-radius multipliers are identical in this execution. The checker read all physical data through the original nineteen node positions and their original polynomial in physical time.
+
+For the fixed-width, exactly equal-area movie of the preceding section use its same preparation and registration, taking the preparation close enough to leave radius \(.29901999\). Since
+\[
+  (.29901999)^2\,23.51
+       >(.2990148)^2(23.51+.000808997480),
+\]
+**the complete equal-area movie has reach greater than \(.2990148\)** and initial diameter below \(2.988243\). Its same terminal marked and unmarked witnesses and its registered static metric bound are preserved. This improves the certified excess of the radius over one tenth of the initial diameter to more than \(0.0001905\) in world length units.
