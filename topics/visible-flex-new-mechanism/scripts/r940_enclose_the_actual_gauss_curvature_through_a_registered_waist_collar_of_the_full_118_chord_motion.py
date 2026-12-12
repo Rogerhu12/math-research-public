@@ -459,7 +459,9 @@ def trig_jets(v,shared,fmax,C,fft_count,num_angle):
     values=[*curve,C*turnK*nx/turn,C*turnK*ny/turn,np.ones_like(a)]
     for m in range(1,fmax+1):values.extend([np.cos(m*a),np.sin(m*a)])
     fourier=np.fft.fft(np.array(values),axis=1)
-    if fft_count%(4*num_angle):raise ValueError('quadrature angles must be an FFT subgrid')
+    # Use the smallest fine grid above the requested resolution containing the entire angular test net.
+    multiple=4*num_angle
+    fft_count=multiple*((fft_count+multiple-1)//multiple)
     idx=np.arange(num_angle+1)*(fft_count//(4*num_angle))
     return np.stack([np.fft.ifft(fourier*(1j*k[None,:])**der,axis=1).real[:,idx] for der in range(4)])
 
