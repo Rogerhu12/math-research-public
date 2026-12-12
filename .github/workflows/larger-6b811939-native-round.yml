@@ -1,0 +1,207 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-597]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-597
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="d453520866032d09e2fc5b8ef34eb6db1ee01ffb"
+          root="1e181a8a138367316f92707e3a5cd37fff8ce84c"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["main",".github/workflows/larger-6b811939-curved-rigid-translation-belts.yml","","102eb617361cc409470f0e884688926044ebcddd","Select curved translation collars through the saddle by a periodic path solve"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              if len(lg.encode())>55000:
+                  lg="# visible-flex-larger-amplitude research log\n\n[Complete log through the preceding record](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+lp+"). All previous records and their earlier log links are preserved there. See [open problems](open.md) and [global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in lg.splitlines() if s.startswith("2026-")][-6:])+"\n"
+              if len(rs.encode())>41000:
+                  rs="# 结论索引\n\n[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+rp+"). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.\n\n"+"\n\n".join([s for s in rs.splitlines() if s.startswith("- [R")][-8:])+"\n"
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2171 and R2257 certify the whole fourth-level convex family at .869 ppm and reach .3308. R2265 measured .001560152 ppm at 519 times. R2178 shows that four clocks are insufficient for a new initial design. Use the full eight-block R2162 matrix when solving all sections. R2238 realizes interacting characteristic waves. R2250 absorbs signed strain on a transverse saddle annulus, with a rigid translation on each side. Test the true annuli and solve the remaining upper and lower regions on their full domains. The immediate goal is whole-interval refinement to around 1e-11 with the reference held fixed. Keep new initial designs separate. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          
+          
+          for v in json.loads(r'''[{"num":2254,"message":"Elimination of finite stresses on star-shaped elliptic caps with transverse parabolic boundaries","entry":"[R2254](results/R2254-elimination-of-finite-stresses-on-star-shaped-elliptic-caps-with-transverse-parabolic-boundaries.md) 不要求整帽是单图。正支撑、内部 K>0、边界 K 简零且零方向横穿时，含抛物边界集中在内的任意有限平衡应力消失。","log":"Tangential difference quotients and a weighted rotation-potential determinant identity remove the single-graph constraint on the caps. Test the transversality of the actual parabolic set.","files":[{"path":"results/R2254-elimination-of-finite-stresses-on-star-shaped-elliptic-caps-with-transverse-parabolic-boundaries.md","body":"# R2254. Elimination of finite stresses on star-shaped elliptic caps with transverse parabolic boundaries\n\n**Theorem.** Let $P$ be a smooth immersion of a sphere, with a choice of unit normal and origin such that $P\\cdot n>0$. Let $D$ be a smooth closed material disk with $K>0$ in its interior. On its boundary suppose $K=0$, $dK\\ne0$, and the unique null direction of the second form is transverse to the boundary. A finite symmetric contravariant tensor measure $\\sigma$ supported on $D$ satisfying\n$$\n \\int dP^T dV:\\sigma=0\\quad\\text{for every smooth vector field }V\n$$\nis zero. There is **no single graph requirement**, convex projection hypothesis or restriction on the spherical area of the Gauss image. Boundary stresses are allowed from the start.\n\nThus if the complement of $K<0$ is a finite union of disjoint such disks, physical first variations $J_P(V)$ plus arbitrary signed smooth tensors compactly supported in $K<0$ are uniformly dense in all continuous symmetric metric variations. Indeed a separating measure is supported on the disks. Localize to each using a cutoff identically one near that disk and zero near the others. Apply the theorem and then Hahn–Banach. For a compact movie satisfying these conditions at each time the same time partition as in [R2353](R2353-uniform-density-of-physical-variations-and-signed-waves-across-weakly-elliptic-graph-disks.md) works.\n\n### A stress potential and the boundary estimate\n\nIn positive local coordinates write $S^{ij}$ for the components of the measure including coordinate density. Put $T^j=\\sum_i P_i S^{ij}$. Equilibrium is $\\partial_j T^j=0$. On the sphere there is an ambient vector potential $Y$ with\n$$\n Y_x=-T^2,\\qquad Y_y=T^1\n$$\nas distributions in every positive chart. Indeed these right sides form a closed vector-valued one-form. Local primitives follow by convolution on smaller disks and integration, subtracting the mean and using the $L^1$ Poincaré inequality to pass to distributions. On overlaps they differ by constants, and continuation along paths is single valued by simple connectivity. Choose the constant so $Y=0$ outside $D$. Locally $Y$ has measure derivatives and belongs to $L^2$, by the planar compact support inequality of R2353 applied to localized smoothings. Testing $V=\\phi n$ gives $B:S=0$ as a measure.\n\nUse local planar graph coordinates with height $z$ near any point of the disk. As in R2353, on a smaller simply connected neighborhood the two horizontal equations give a scalar Airy potential $w$ with $D^2w=\\operatorname{cof} S$. Its gradient is locally $L^2$ by the same measure derivative estimate. At a boundary point we can subtract an affine function so $w=0$ on the exterior side. The vertical equation gives\n$$\n \\operatorname{div}((\\operatorname{cof}D^2 z)\\nabla w)=0 .\n$$\nThis holds across the boundary. In the interior, smooth ellipticity up to sign gives smoothness.\n\nFlatten the boundary with $x$ an inward defining coordinate and $y$ along the boundary, taking $\\partial_x$ on the boundary along the null direction. Choose these coordinates in a collar by extending a smooth inward null vector along the boundary to a transverse field and using its flow. In such coordinates $B_{yy}$ stays nonzero, $B_{xy}=O(x)$ and $B_{xx}=O(x)$. The transformed divergence-form coefficient $A$ for $w$, up to sign, is a smooth positive scalar times $\\operatorname{cof} B$ in these coordinates. This follows from the graph relation $B=\\pm D^2 z/\\sqrt{1+|\\nabla z|^2}$ before the coordinate change and the transformation law for the cofactor. On the inside, after shrinking the collar,\n$$\n c(\\xi_x^2+x\\xi_y^2)\\le \\xi^TA\\xi\\le C(\\xi_x^2+x\\xi_y^2),\n \\qquad\n A_{11}=O(1),\\quad A_{12},A_{22}=O(x).\n$$\nThe determinant has a simple zero, giving the lower bound. The entrywise upper orders hold also after a $y$ derivative.\n\nHere is the needed boundary regularity argument. Take tangential difference quotients $v_h=(w(x,y+h)-w(x,y))/h$. They are locally $H^1$, zero on $x<0$, and locally bounded in $L^2$ uniformly in $h$. With $A_h$ the translate, their weak equation is\n$$\n \\operatorname{div}(A_h\\nabla v_h)=-\\operatorname{div}\\big(((A_h-A)/h)\\nabla w\\big).\n$$\nTest on the full chart by $\\eta^2 v_h$ with a compact smooth cutoff. Only $x>0$ contributes. For $|u|_x^2=u_1^2+xu_2^2$ the bilinear forms of $A_h$ and of its difference quotient are bounded by $C|u|_x|v|_x$. Absorb half of the coercive integral by Cauchy's inequality. This bounds $\\int_{x>0}\\eta^2|\\nabla v_h|_x^2$ by a constant times the integral of $|\\nabla w|^2+|v_h|^2$ on a slightly larger chart. Weak compactness yields $w_{xy}\\in L^2$ across the boundary and $\\sqrt x\\, w_{yy}\\in L^2$ inside. The tangential derivative $w_{yy}$ has no boundary measure, by testing against cutoffs depending only on $x$ in its first-derivative representation. Indeed all Hessian entries are locally measures by smooth coordinate change. The equation solved for $w_{xx}$ now gives $w_{xx}\\in L^2$ across the boundary, since $A_{11}$ stays nonzero and $A_{22}=O(x)$.\n\nUnder a change of coordinates the stress is a smooth nonzero scalar times the cofactor of the transformed flat covariant Hessian of $w$, with the connection of the graph projection coordinates. The difference from the coordinate Hessian uses only smooth factors times $\\nabla w$. Consequently there is no boundary mass, and in the interior collar\n$$\n \\sqrt x\\,S^{11},\\ S^{12}\\in L^2,\\qquad S^{22}/\\sqrt x\\in L^2.\n$$\nFor the last bound use $B:S=0$ and the indicated orders of $B_{xx},B_{xy},B_{yy}$.\n\n### The signed determinant integral\n\nIt follows that $Y_x\\in L^2$ across the collar. For a strip $0<x<2r$ write $\\|\\cdot\\|_r$ for its $L^2$ norm, using finitely many collar charts. Integration from the zero exterior trace gives $\\|Y\\|_r\\le 2r\\|Y_x\\|_r=o(r)$. Let $\\Pi$ denote orthogonal projection perpendicular to $P_x$. Because $\\Pi Y_x=-S^{22}\\Pi P_y$,\n$$\n \\|\\Pi Y\\|_r\\le 2r(C\\|S^{22}\\|_r+C\\|Y\\|_r)=o(r^{3/2}).\n$$\nThis last gain controls the potentially singular component of $Y_y$.\n\nIn the open disk consider the one-form $\\omega=P\\cdot(Y\\times dY)$. The mixed terms in its derivative cancel since $P_x\\times Y_y-P_y\\times Y_x=0$ by symmetry of $S$. Hence\n$$\n d\\omega=2P\\cdot(Y_x\\times Y_y)\\,dx\\wedge dy\n        =2(P\\cdot n)\\,|P_x\\times P_y|\\,\\det S\\,dx\\wedge dy .\n$$\nThe density is integrable by the weighted bounds. Cut off the form at $x=r$, using a function of $x$ equal to one for $x\\ge2r$, with derivative bounded by $C/r$. The Stokes error is bounded by\n$$\n \\frac C r\\bigl(\\|\\Pi Y\\|_r\\, r^{-1/2}\\|\\sqrt{x} S^{11}\\|_r+\n                   \\|Y\\|_r\\,\\|S^{12}\\|_r\\bigr)=o(1).\n$$\nIndeed $Y_y=P_x S^{11}+P_y S^{12}$ and only the part of $Y$ perpendicular to $P_x$ contributes to the first product in the cross product. Thus the integral of the displayed density over the disk is zero. In the interior $B$ is definite and $B:S=0$, so $\\det S\\le0$ with equality only for $S=0$, by conjugating by the square root of either $B$ or $-B$. Positive support forces vanishing throughout the interior. There is no boundary mass, proving the theorem.\n\nThe assumptions here must be checked on any proposed physical input. In particular, allowing large Gauss image does not remove the boundary transversality and simple-zero requirements. This is an exact uniform-density test, with no quantitative inverse estimate.\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
