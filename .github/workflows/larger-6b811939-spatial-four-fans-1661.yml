@@ -14,7 +14,7 @@ jobs:
       fail-fast: false
       max-parallel: 2
       matrix:
-        part: [0,1,2,3,4,5]
+        part: [0,1,2,3]
         level: [0,1,2]
     steps:
       - name: Pull main and read the governing README differences
@@ -39,7 +39,7 @@ jobs:
           run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - name: Jointly fit the radial and mixed forms on the entire closed sphere inside its physical speed-preserving ring family
+      - name: Eliminate the true mixed tensor on two-mirror material rings and fit its remaining radial homogeneous response
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
@@ -178,10 +178,13 @@ jobs:
               val,k=signed_gram(F0,F,js);old,k0=signed_gram(F0,F,np.zeros_like(js))
               qerr=F[:,:,2]-F0[:,:,2]+js[:,:,2];angular=abs(dot(qerr,F[:,:,2]+F0[:,:,2]+js[:,:,2]))/dot(F0[:,:,2],F0[:,:,2])*1.e9
               masks=((xh>=0,xh<=.05*S.geom.R,(xh>.05*S.geom.R)&(xh<.9*S.geom.R),xh>=.9*S.geom.R) if disk else (xh>=0,xh<.266872,(xh>=.266872)&(xh<=1.521047),(xh>1.521047)&(xh<2.14),xh>=2.14))
+              xx=F[:,:,1];qq=F[:,:,2];x0=F0[:,:,1];q0=F0[:,:,2];dx=xx-x0+js[:,:,1];dq=qq-q0+js[:,:,2]
+              rg=abs(dot(dx,xx+x0+js[:,:,1]))/dot(x0,x0)*1.e9
+              mg=abs(dot(dx,q0)+dot(x0,dq)+dot(dx,dq))/np.sqrt(dot(x0,x0)*dot(q0,q0))*1.e9
               out=[]
               for ids in masks:
                   i,j=np.unravel_index(np.where(ids[:,None],val,-1).argmax(),val.shape)
-                  out.append([float(val[i,j]),float(old[ids].max()),float(angular[ids].max()),float(xh[i]),float(qh[j])])
+                  out.append([float(val[i,j]),float(old[ids].max()),float(angular[ids].max()),float(xh[i]),float(qh[j]),float(rg[ids].max()),float(mg[ids].max())])
               return dict(shift=shift,frac=frac,rows=out,curvature=k,original_curvature=k0)
           def obj_mesh(path,sh,cap):
               import gzip
@@ -277,76 +280,100 @@ jobs:
                   if typ:z+=mul(H,k['B'])
                   else:z+=mul(H,k['T'])+mul(((R@C)@Qp.T)[...,None],k['K'])
               assert at==len(co);return z
-          def mapcols(k,basis,idx):
-              # At the native ring the displayed fields satisfy the full linearized speed equation exactly.
-              r=k['r'];F=k['F'];F0=k['F0'];X=F[:,idx,1]+k['shift'][1][:,idx]
-              Y=(k['Q']+k['dsq'])[0][:,idx];W=np.linalg.inv(np.linalg.cholesky(F0[:,idx,1:3]@transpose(F0[:,idx,1:3])))
-              ang=np.arange(10)*np.pi/10;uv=np.stack((np.cos(ang),np.sin(ang)),axis=1);wf=np.einsum('...ij,dj->...di',transpose(W),uv);p=wf[...,0]**2;h=2*wf[...,0]*wf[...,1]
-              scale=1/r[:,None] if k['disk'] else np.ones((len(r),1))
-              def products(P):
-                  a,ax=P[0][:,idx],P[1][:,idx];aq0=fourier_shift(P[0],k['m'],0.,1)[:,idx]
-                  return [2*dot(X,a),2*dot(X,ax),dot(Y,a),dot(Y,ax)+scale*dot(X,aq0),scale*dot(X,a)]
-              packed=[products(P) for P in (k['T'],k['K'],k['B'])];cols=[]
-              for typ,(R,Q,Qp,Qpp) in enumerate(basis):
-                  a=packed[2 if typ else 0];b=packed[1]
-                  for ir in range(R.shape[-1]):
-                      v=R[0,:,ir,None];vx=R[1,:,ir,None]
-                      for iq in range(Q.shape[-1]):
-                          g=Q[idx,iq];gq=Qp[idx,iq];gqq=Qpp[idx,iq]
-                          E=a[0]*vx*g+a[1]*v*g;Fq=a[2]*vx*g+a[3]*v*g+a[4]*v*gq
-                          if not typ:
-                              E+=b[0]*vx*gq+b[1]*v*gq;Fq+=b[2]*vx*gq+b[3]*v*gq+b[4]*v*gqq
-                          cols.append((E[...,None]*p+Fq[...,None]*h).ravel())
-              return np.stack(cols,axis=1),W,uv
-          def phys_err(k,w,u,idx,z):
-              a=k['F'][:,idx,1:3];v=k['F0'][:,idx,1:3];b=np.stack((z[1][:,idx],qnormalized(z,k)[0][:,idx]),axis=-2)
-              d=a-v;E=d@transpose(v)+v@transpose(d)+d@transpose(d)+a@transpose(b)+b@transpose(a)+b@transpose(b)
-              E=w@E@transpose(w);return 1.e9*np.einsum('di,...ij,dj->...d',u,E,u).ravel()
-          def solve_all(t,lev,ds):
-              from scipy.linalg import cho_factor,cho_solve
-              n=(120,136,152)[lev];q=np.arange(n)*2*np.pi/n;idx=np.arange(0,n//4+1,2);ks=[];mats=[];bases=[];frames=[]
-              for d in (0,1):
-                  count=((50,37),(83,61),(121,87))[lev][d];R=float(S.geom.R)
-                  r=(np.unique(np.r_[0.,2.14,2.87,np.linspace(0,S.X,count)]) if not d else R*(np.arange(count)+.371)/count)
-                  F,F0=mixed_geom(r,q,t,bool(d));k=physical_frame(r,q,F,F0,ds,bool(d));basis=global_basis(r,q,bool(d),lev)
-                  mat,w,u=mapcols(k,basis,idx);mats.append(mat);ks.append(k);bases.append(basis);frames.append((w,u))
-              A=np.concatenate(mats);scale=np.sqrt(np.mean(A*A,axis=0)+.03);co=np.zeros(A.shape[1]);scores=[]
-              for update in range(2):
-                  residual=np.concatenate([phys_err(k,w,u,idx,projection(lift(k,b,co*1.e-9),k)) for k,b,(w,u) in zip(ks,bases,frames)]);inc=np.zeros_like(co)
-                  for it in range(3):
-                      e=residual+A@inc;norm=np.sqrt(np.mean(e**2)+.006**2);weights=(.2+np.sqrt(.06+(e/norm)**2))**1.4
-                      M=A*weights[:,None];G=M.T@M;G.flat[::len(G)+1]+=(4.e-4)**2*len(M)*scale**2
-                      h=cho_solve(cho_factor(G,lower=True,check_finite=False),-M.T@(residual*weights),check_finite=False)
-                      inc=h if not it else .62*h+.38*inc
-                  co+=inc/np.sqrt(1+np.mean(inc**2)/(38.**2))
-                  scores.append([float(abs(residual).max()),float(abs(residual+A@inc).max()),float(abs(co).max())])
-              return co*1.e-9,dict(n=len(co),rows=len(A),stages=scores)
-          def main_movie(part,lev):
-              t=(0.,5/256,.0199404296875,.31640625,.703125,1.)[part];n=(160,224,304)[lev];q=np.arange(n)*2*np.pi/n;ds,delta,ref,actual=tangent_scaling(q,t)
-              assert max(abs(ds))<4.e-9
-              co,fit=solve_all(t,lev,ds);rr=[radial_input(lev,d) for d in (0,1)];data=[];bases=[]
+          
+          def antiderivative(a,m):
+              A=np.fft.fft(a,axis=1);v=np.zeros(len(m),complex);nz=m!=0;v[nz]=1/(1j*m[nz]);v[len(v)//2]=0.
+              u=np.fft.ifft(A*v[None,:],axis=1).real;return u-u[:,:1]
+          def step01(v,a,b):
+              s=np.clip((v-a)/(b-a),0.,1.);return s**3*(10-15*s+6*s*s)
+          def spline_world(s,z):
+              from scipy.interpolate import make_interp_spline
+              x=np.r_[-s[:0:-1],s];assert np.all(np.diff(x)>0)
+              a=np.concatenate((z[:0:-1]*np.array([1.,1.,-1.]),z));zero=np.zeros(z.shape[1:])
+              return make_interp_spline(x,a,k=5,bc_type=([(1,zero),(2,zero)],[(1,zero),(2,zero)]),axis=0)
+          def get_sum(stages,k):
+              r=k['r'];s,sr,srr=material_coordinate(r,k['disk']);z=np.zeros_like(k['T'])
+              for spline,step in stages:
+                  a=spline(s);b=spline(s,nu=1);c=spline(s,nu=2)
+                  z+=step*np.stack((a,b*sr[:,None,None],c*sr[:,None,None]**2+b*srr[:,None,None]))
+              return z
+          def aux_material(lev):
+              from scipy.optimize import brentq
+              end=material_coordinate(np.array([0.]),True)[0,0];full=np.unique(np.r_[np.linspace(0,end,(151,269,389)[lev]),S.X,2.14,2.87,end])
+              shoulder=full<=S.X;rv=[]
+              for v in full[~shoulder]:
+                  if v==end:rv.append(0.);continue
+                  rv.append(brentq(lambda r:material_coordinate(np.array([r]),True)[0,0]-v,0.,float(S.geom.R)))
+              return full,[full[shoulder],np.asarray(rv)]
+          def project_on(k,stages):
+              add=get_sum(stages,k);return projection(add,k)
+          def reconstruct_terms(k,stages):
+              r=k['r'];n=len(k['q']);sr=material_coordinate(r,k['disk'])[1];m=k['m'];F,F0=k['F'],k['F0']
+              z=project_on(k,stages);dq=qnormalized(z,k);Q=k['Q']+dq;T,N,B,D=frenet(Q,aq(Q,m))
+              ds=sr[:,None,None];sig=(r if k['disk'] else np.ones_like(r))[:,None]
+              V=(F[:,:,1]+z[1])/ds;V0=F0[:,:,1]/ds
+              # This source is the signed mixed Gram, after the actual present physical ring correction.
+              dv=(F[:,:,1]-F0[:,:,1]+z[1])/ds;dd=F[:,:,2]-F0[:,:,2]+dq[0]
+              mixed=(dot(dv,F0[:,:,2])+dot(V,dd))*sig
+              radial=dot(dv,V+V0);G=dot(V0,V0)
+              C=dot(fourier_shift(V,m,0.,1),B[0]);den=dot(V,B[0])
+              return [mixed,radial,G,V,B[0],C,den]
+          def one_stage(s,charts,stages,lev,delta):
+              # cap material radii in this combined list run from its rim down to its pole; there is only one shared collar.
+              vals=[reconstruct_terms(k,stages) for k in charts];R,E,G,V,B,C,d=[np.concatenate((a,b)) for a,b in zip(*vals)]
+              m=charts[0]['m'];q=charts[0]['q'];n=len(q);center=np.maximum(d.min(axis=1),-d.max(axis=1))
+              act=step01(center,.007,.025);usable=act>0.;dd=d.copy();dd[~usable]=1.
+              I=antiderivative(2*C/dd,m);size=abs(I).max(axis=1);act*=1-step01(size,5.,10.)
+              I=np.clip(I,-10.,10.);W=np.exp(I)
+              # The active equations have no clipping. Both primitives come from odd angular integrands.
+              p=W*antiderivative(-R/W,m)/dd*act[:,None];h=W*dd[:,:1]/dd*act[:,None]
+              W0=p[...,None]*B;H=h[...,None]*B
+              W0[0]=0.;W0[-1]=0.;H[-1]=0.
+              sp=spline_world(s,W0);dW=sp(s,nu=1);R0=E+2*dot(V,dW)
+              from scipy.interpolate import CubicSpline
+              dH=CubicSpline(s,H,axis=0)(s,nu=1)
+              knots=(9,17,25)[lev];phi=[];phi1=[]
+              for k in range(knots):
+                  nu=(k+.5)*np.pi/s[-1];phi.append(np.sin(nu*s));phi1.append(nu*np.cos(nu*s))
+              phi=np.asarray(phi).T;phi1=np.asarray(phi1).T;vd=2*dot(V,H);vr=2*dot(V,dH)
+              A=(vd[...,None]*phi1[:,None,:]+vr[...,None]*phi[:,None,:])/G[...,None];R0=(R0/G*1.e9).ravel();A=A.reshape(-1,knots)
+              v=np.zeros(knots);score=[]
+              for _ in range(4):
+                  e=R0+A@v;wt=(.3+np.sqrt(.1+(e/np.sqrt(np.mean(e*e)+.006**2))**2))**1.3
+                  M=A*wt[:,None];Gram=M.T@M;Gram.flat[::len(Gram)+1]+=len(M)*2.e-7*(np.mean(A*A,axis=0)+.005)
+                  trial=np.linalg.solve(Gram,-M.T@(R0*wt));v=.65*trial+.35*v;score.append(float(abs(R0+A@v).max()))
+              beta=(phi@v)*1.e-9;world=W0+H*beta[:,None,None];world[0]=0.;world[-1]=0.
+              peak=float(np.linalg.norm(world,axis=-1).max());factor=1./np.sqrt(1+(peak/1.5e-6)**2)
+              return (spline_world(s,world),factor),dict(active=int((act>.999).sum()),total=len(act),min_den=float(center[usable].min()) if usable.any() else None,log_size=float(size[usable].max()) if usable.any() else None,price=float(abs(R*1.e9).max()),beta=float(np.max(abs(beta))),position=peak,factor=float(factor),radial_fit=score)
+          def main_transport(part,lev):
+              t=(5/256,.31640625,.703125,1.)[part];n=(160,216,272)[lev];q=np.arange(n)*2*np.pi/n;ds,delta,ref,original=tangent_scaling(q,t);s,rr=aux_material(lev);charts=[]
               for d,r in enumerate(rr):
-                  F,F0=mixed_geom(r,q,t,bool(d));data.append(physical_frame(r,q,F,F0,ds,bool(d)));bases.append(global_basis(r,q,bool(d),lev))
-              reports=[];obj=None;files=None
-              for factor in (0.,.6,1.):
-                  out=[post_full(k,projection(lift(k,b,co*factor),k),ds,delta) for k,b in zip(data,bases)]
-                  a,b=S.seam;target=np.stack((out[1][0,-1],a*out[1][1,-1],a*a*out[1][2,-1]+b*out[1][1,-1]))
-                  seam=[float(abs(out[0][j,-1]-target[j]).max()) for j in range(3)];out[0][:,-1]=target
-                  held=[[checks_full(r,q,t,z,s,f,bool(d)) for s,f in ((.331,.229),(.677,.779))] for d,(r,z) in enumerate(zip(rr,out))]
-                  print('CLOSED_SPHERE_MIXED_RADIAL',part,lev,factor,[[[v['rows'][0][0],v['rows'][0][2],v['curvature']] for v in h] for h in held],seam,flush=True)
-                  reports.append(dict(factor=factor,held=held,seam=seam))
-                  if factor==1:
-                      mesh=Path('closed-bvp-%d-%d.obj.gz'%(part,lev));pos=[k['F'][:,:,0]+z[0] for k,z in zip(data,out)];pos[0][-1]=pos[1][-1];obj=obj_mesh(mesh,*pos);files=[]
-                      for d,(r,z) in enumerate(zip(rr,out)):
-                          p=Path('closed-bvp-%d-%d-%d.npz'%(part,lev,d));np.savez_compressed(p,x=r,nq=n,t=t,scale=ds,controls=co,quarter=np.moveaxis(z,0,2)[:,:n//4+1])
-                          files.append(hashlib.sha256(p.read_bytes()).hexdigest())
-              j=Path('closed-bvp-%d-%d.json'%(part,lev));j.write_text(json.dumps(dict(t=t,level=lev,fit=fit,scale=ds.tolist(),held=reports,fields=files,mesh=obj),allow_nan=False))
-              print('CLOSED_MIXED_BVP_SHA',part,lev,fit,obj,hashlib.sha256(j.read_bytes()).hexdigest(),flush=True)
-          if __name__=='__main__':main_movie(int(sys.argv[1]),int(sys.argv[2]))
+                  F,F0=mixed_geom(r,q,t,bool(d));charts.append(physical_frame(r,q,F,F0,ds,bool(d)))
+              stages=[];steps=[]
+              for _ in range(3):
+                  st,rec=one_stage(s,charts,stages,lev,delta);stages.append(st);steps.append(rec)
+              del charts;allr=[radial_input(lev,d) for d in (0,1)];data=[]
+              for d,r in enumerate(allr):
+                  F,F0=mixed_geom(r,q,t,bool(d));data.append(physical_frame(r,q,F,F0,ds,bool(d)))
+              report=[];files=[];obj=None
+              for nstage in (0,1,3):
+                  out=[post_full(k,project_on(k,stages[:nstage]),ds,delta) for k in data]
+                  a,b=S.seam;end=np.stack((out[1][0,-1],a*out[1][1,-1],a*a*out[1][2,-1]+b*out[1][1,-1]));seam=[float(abs(out[0][j,-1]-end[j]).max()) for j in range(3)];out[0][:,-1]=end
+                  held=[]
+                  for d,(r,z) in enumerate(zip(allr,out)):
+                      held.append([checks_full(r,q,t,z,shift,frac,bool(d)) for shift,frac in ((.287,.363),(.739,.823))])
+                  print('REAL_SIGNED_BINORMAL_HOMOTOPY',part,lev,nstage,[[[v['rows'][0][i] for i in (0,2,5,6)] for v in h] for h in held],seam,flush=True)
+                  report.append(dict(n=nstage,held=held,seam=seam))
+                  if nstage==3:
+                      pos=[k['F'][:,:,0]+z[0] for k,z in zip(data,out)];pos[0][-1]=pos[1][-1];obj=obj_mesh(Path('binormal-mixed-%d-%d.obj.gz'%(part,lev)),*pos)
+                      for d,(r,z) in enumerate(zip(allr,out)):
+                          p=Path('binormal-mixed-%d-%d-%d.npz'%(part,lev,d));np.savez_compressed(p,x=r,time=t,nq=n,quarter=np.moveaxis(z,0,2)[:,:n//4+1],scale=ds);files.append(hashlib.sha256(p.read_bytes()).hexdigest())
+              j=Path('binormal-mixed-%d-%d.json'%(part,lev));j.write_text(json.dumps(dict(t=t,level=lev,steps=steps,held=report,fields=files,mesh=obj),allow_nan=False));print('SIGNED_BINORMAL_SHA',part,lev,steps,hashlib.sha256(j.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main_transport(int(sys.argv[1]),int(sys.argv[2]))
           COMPARE
           export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 PYTHONFAULTHANDLER=1
           python -u actual_cauchy.py ${{ matrix.part }} ${{ matrix.level }}
       - uses: actions/upload-artifact@v4
         with:
-          name: closed-bvp-${{ matrix.part }}-${{ matrix.level }}
-          path: ${{ runner.temp }}/data/closed-bvp-*
+          name: binormal-mixed-${{ matrix.part }}-${{ matrix.level }}
+          path: ${{ runner.temp }}/data/binormal-mixed-*
