@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：b9ee7bb4c4d680132d5e5b991a15e9fb7475504f。
+最近已读公开根与本题 README 的提交：294b1bddc6fcdde2293dede315e50c052fe5bca3。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -30,7 +30,7 @@
 
 [764整时五网和同一时刻](results/R940-a-whole-late-interval-and-five-synchronized-meshes-for-the-sixteen-cubic-time-spans.md) 十六段共中面，管≥.298648、D₀<2.986404，0<18(1−t)≤.012316同刻双宏，右端去标>.0000520705D₀，五网各4464229字节。待同靶1 ppm及精化。
 
-[十九控改物后真插隙](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#independent-updates-of-the-actual-polynomial-at-37-times) 固定混合g，37姿独改521→380 ppm但仿射插增量使隙峰2763 ppm、焦1.019。续整时共步及真中点。
+[整时十八次610 ppm](results/R940-one-polynomial-thick-sphere-motion-with-the-whole-material-and-time-error-below-610-ppm.md) 19物新混合g，539939637叶全清，D₀<2.98824、管≥.298832，末腰差>.897115241073，末邻同刻双宏。待真网、同一输入1 ppm与精化。
 
 ## B global　完整闭球的材料与补面
 

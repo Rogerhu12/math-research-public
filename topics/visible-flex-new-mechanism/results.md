@@ -436,3 +436,5 @@
 - R940 已证明 [实际终平脸与两条正宽肩](results/R940-an-explicit-terminal-Hu-face-and-two-positive-width-shoulders-meet-one-ppm-and-every-local-and-ordinary-foot.md)在同一凸合初度量上给整长 .8、平芯 .064、两肩各 .069 原材宽，三Gram全域 <.786 ppm，半径 .270259 的全部片内双号焦和有序弦足均 <.881。相邻整帽尚未接齐。
 
 - R940 已证明 [纯三维点距重建真实运动](results/R940-constructing-a-thick-C2-motion-from-finite-three-dimensional-distance-inequalities-with-no-derivative-data.md) 固定C¹,¹度量和R，仅h⁶网两两弦距窗，直接得全时谱O(h²)、管≥R−O(h)。多段一阶矩取回锋利1/R。待同靶网连通和数值常数。
+
+- R940 已证明 [整时十八次610 ppm](results/R940-one-polynomial-thick-sphere-motion-with-the-whole-material-and-time-error-below-610-ppm.md) 19物新混合g，539939637叶全清，D₀<2.98824、管≥.298832，末腰差>.897115241073，末邻同刻双宏。待真网、同一输入1 ppm与精化。
