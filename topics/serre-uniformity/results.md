@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-power-bound-for-the-total-ordinary-exception-in-the-odd-free-matching**](results/R2119-a-power-bound-for-the-total-ordinary-exception-in-the-odd-free-matching.md) 已证明。普通非全分裂例外在六标记族上的总赋值质量 ≤p^{5/6+o(1)}。单边两计数式分别得 p^{7/10+o(1)} 与 p^{5/6+o(1)}，后者用固定实二次域的范数分解。去除全部非全分裂普通项后，保留至少 p^{−o(1)}min(√p,H/p^{5/6}) 个匹配，任意高度至少 p^{1/6−o(1)}。
+
 - [**R2119-the-one-edge-ordinary-products-and-two-variable-binary-forms**](results/R2119-the-one-edge-ordinary-products-and-two-variable-binary-forms.md) 已证明。非全分裂普通三椭圆积去掉连通情形后，无边时赋值为零；单边时由可逆理想上的整自伴随算子得到两个计数式。算子平方为平方数时是 Cp=Arx²+Bsy²+Ersz²，否则是 Cp=A(rx²+2bxy+cry²)+B(cr²−b²)z²，系数有界且有界重数。
 
 - [**R2119-marked-odd-binary-minima-with-prescribed-radical-lines-at-all-small-primes**](results/R2119-marked-odd-binary-minima-with-prescribed-radical-lines-at-all-small-primes.md) 已证明。在任意固定奇平方自由 f 且 fp≡3 mod4 时，可在每个 ℓ|f 预先指定秩一剩余 Gram 形式，并要求约化基形状在固定开集内。仍得 p^{1/2+o(1)} 个不同最小值，可同时分离混合项及两条对角范数。用单环面的 Duke 等分布并显式验算全部行列式分量。
