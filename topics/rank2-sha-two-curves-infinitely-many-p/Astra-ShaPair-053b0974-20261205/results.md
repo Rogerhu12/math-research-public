@@ -223,3 +223,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.708.** [The exact norm obstruction for the singular-modulus products in a dihedral field](results/R57-708.md). 在三处反射的固定域内，解出σ(v)/σ⁻¹(v)=U。其范数模g次幂的阶等于原乘积的阶，能用每个合格惰性素数单独读出。原乘积取一等价于存在范数一解，即便放宽到整个循环域，解仍唯一。
 
 - **R57.709.** [The integer weights in the singular-modulus product are valuations of two fixed functions at three](results/R57-709.md). 在带固定满级结构与微分的椭圆曲线上构造两个固定函数。特征三的同源约化确定全部整数权，特征零在三处的赋值逐项等于原权。共同奇异模数提升由这一处和分裂位置的两种读数精确给出。
+
+- **R57.710.** [One marked point of order three replaces the differential, while all fixed prime-to-three levels lose the signs](results/R57-710.md). 在固定模曲线上用一个三阶点的横坐标恢复所需缩放。相反只留任意固定素于三的级并模3ⁿ，逐个同构类内两行权同时变号的计数差为O(√L)，任意预测均须错正比例。
