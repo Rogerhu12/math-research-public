@@ -301,3 +301,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.747.** [The denominator of all minors of the two period equations](results/R57-747.md). 对全部阶数的子式给出统一分母估计。两行合用时全部子式的最小公分母对数为 N²/3+o(N²)，主项和单行一样，大分裂处还能精确算出首系数的最小赋值。
 
 - **R57.748.** [An input of minimum height for both equations, without a factorial term](results/R57-748.md). 两行共用一个高斯整多项式清除输出分母，保持初次障碍。在系数最大模的最小值对数中，分裂素数贡献两个显式素数和，成功惰性素数另计，误差 O(√N)，无阶乘项。
+
+- **R57.749.** [The correction to the original inert trace under a second Hecke operator](results/R57-749.md). 精确列出所有约化后回到中心的同源，证明两条原检验在另一惰性素数的 Hecke 和下的全精度修正公式。原导数阶和极点阶处的首位仅用固定有限组标记的函数值和一阶导数。
