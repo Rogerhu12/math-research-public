@@ -115,4 +115,15 @@ def run(world,first,middle,axis,affine,nonlinear,initial,last,saved,ridge,report
     if paired_report is not None:
         import r940_fit_material_supported_world_chords_up_to_both_protected_ends_of_the_actual_fifth_sphere as material
         shape,win=returned(shape,paired_report)
-    return hull.fit_sections(shape,win,grid,contact,r,folder,spatial=sys.modules[__name__],polar=polar,material=material)
+    # This continuation has a different initial-vs-later feasible cone and
+    # therefore requires the exact saved preceding field, including its gains.
+    opts=Path('responses/free_axes-input-parameters.json')
+    signed_later=opts.is_file() and json.loads(opts.read_text()).get('release_later_signed_chords_after_the_returned_material_cover',False)
+    if signed_later:
+        if material is None:raise ValueError('the preceding material-chord stage is required')
+        reports=list(Path('auxiliary').rglob('fifth-sphere-true-world-chords-on-the-entire-material-cap-after-the-paired-frame-half-step.json'))
+        if len(reports)!=1:raise ValueError('expected exactly one returned full material-chord world')
+        shape,win=returned(shape,reports[0])
+        print('RESTORED FULL MATERIAL CHORD WORLD FOR SIGNED LATER SECTIONS',win['gain'],flush=True)
+        if win['gain']!=.75:raise ValueError('the selected physical three-quarter world was not recovered')
+    return hull.fit_sections(shape,win,grid,contact,r,folder,spatial=sys.modules[__name__],polar=polar,material=material,signed_later=signed_later)
