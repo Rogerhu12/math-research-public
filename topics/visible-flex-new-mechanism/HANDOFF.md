@@ -30,9 +30,9 @@
 
 ## C exact jet extension
 
-[第五球真实末场](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#第五球新帽的两条宽带比较)保初径<2.065，材幅余>.00252292，去标见证>.30944491。第一关联盘步独网谱差.616681717、焦1.05265747、普通足1.05193811，精查柱圈暴露足超额≤.000006400。两宽带的线性提议为零。[两坐标全帽改形](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#同一完整第五球上母线方向可变的二坐标改形)保硬腰及初凸包。
+[第五球真实末场](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#第五球两种整帽材料载荷的实际非零比较)保D₀<2.065、材幅余>.00252292、去标见证>.30944491。已恢复的关联盘第一步独网谱差.616681717、焦1.05265747、普通足1.05193811。镜带非零物步谱差.61669851，两坐标柱弯探步焦>1.65；保留关联盘末场，续用非平行圆锥母线。
 
-[双坡Hu的真支持通量](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#the-fixed-distribution-of-positive-gaussian-curvature-gives-a-support-flux-test)约束初正定材料，闭帽最低高>.073845。5386395胞证K≥4的正定Gauss量<.003607446；强迫法面.14时支持曲率迹≥.17763601371342。[整帽竖剪](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#the-complete-vertical-shear-and-the-material-curvature-horizontal-correction)第三真步正/反签.763192/1.062268，谱差2.69067、焦3.73080、最低.070602；第一步最低.081360。所需正签.810777及全帽同g、整管待补。
+[双坡Hu实体](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#copying-whole-terminal-support-disks-into-the-initial-hu-surface)的水平弦改形把所需法向面积.414119降至.369033，独网正/反签.762784/1.06附近、谱差2.690740、焦3.98036。原初正定材料量仅<.216463；新路线以真实末面暴露材料盘同时替换初帽，取变化后的初拉回为共同靶，冻结全圈材料钟再核过渡环。目标正签>.810777以及全帽共度量与全管均待补。
 
 ## D cap　Bour 环面的共同度量
 
