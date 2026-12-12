@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-short-joint-correspondences-on-linear-markings-with-unbounded-artin-fields**](results/R2119-short-joint-correspondences-on-linear-markings-with-unbounded-artin-fields.md) 已证明。在全线性标记上对有限类型、实际 Artin 表示及新形式的联合共轭轨做整数插值。用真实 Frobenius 矩阵消挠，允许任意分歧和非平凡中心特征。所得短对应的高度界不含 Artin 域次数与导子损失。
+
+消挠与整数插值已适用于奇中心角色，但秩零和首系数仍须在同一对标记上成立，局部符号仍可能阻断应用。 检查四阶标记与奇中心 Cartan 角色的联合局部符号，及其在真极点和整数情形的差别。
+
 [**R2119-a-linear-family-of-simultaneous-cm-traces-from-prime-level-theta-series**](results/R2119-a-linear-family-of-simultaneous-cm-traces-from-prime-level-theta-series.md) 已证明。Gross 三元 theta 提升和 Kowalski–Michel 的自然计数给出 ≫p 个不同基本判别式的独立 CM 列，皆可配到互异素级中心值非零形式。原非分裂正规化子曲线获得维数 ≫p(log p)²/loglog p 的单个 CM 类生成的有理 Hecke 商，秩等于维数。
 
 已获线性多个独立最大阶 CM 列和同标签的线性投影秩。大商上任意新有理点坐标的高度、分母及相互制约仍无统一控制。 寻找从同一 CM 家族的多组生成元中消去新点有理系数的方法，或将局部提升限制与可测量的 CM 周期相联系。
