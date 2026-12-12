@@ -398,3 +398,17 @@ The [centered principal-minor verifier](../computations/r940_test_the_remaining_
 ## A Cartesian perturbation improves the independent spectrum and certifies its own full tube
 
 The [compact Cartesian perturbation](../computations/r940_move_the_true_cartesian_torus_in_compact_eigenvector_patches_around_both_active_spectral_signs_of_its_fixed_conformal_metric.py) selected trial 2. At 871 times the lower squared stretch rose to .68202118309 and the upper fell to 1.32006531096. Thus the same frozen conformal tensor's sampled peak decreased from .32202767187 to .32006531096. Of the 435 intervals, 280 had genuinely different Cartesian controls and received fresh full focal and two-foot coverage. The other 155 retained both physical endpoint nets and the same radius requirement. The new initial diameter was priced at most 2.58686377, its reach is at least .258686377, and its two signed marked bounds exceed .30892529359 and .57703131782 times that initial diameter. The [continuum comparison](../computations/r940_certify_the_new_cartesian_eigenvector_patch_world_against_the_same_frozen_conformal_metric_as_its_complete_crossover_parent.py) reuses the original target coefficients and tests the new physical array against the directed lower bound on the crossover itself. Physical controls are available from run 48973209671, artifact 16617373122, SHA256 `d86f9bedd39dab4c7abd6692c589a728aae04f4717e22773d6e5fb3323b8b0db`.
+
+## The actual frozen target has three outward finite-resolution lower bounds
+
+With the fixed crossover target, [exact rational ninth moments](../computations/r940_annihilate_every_admissible_quintic_tangent_square_with_exact_ninth_moments_of_the_frozen_conformal_torus.py) give the following lower bounds on the complete error of every physical Cartesian biquintic net on the indicated mesh. Each row uses a single true vertical material interval. All coordinates in the transverse direction use the indicated seventh of a cell.
+
+| Control mesh | Cell | Transverse offset | Proved error lower bound |
+| --- | --- | --- | --- |
+| 97 × 101 | (34,65) | 6/7 | \(4.99364442903\times10^{-10}\) |
+| 194 × 202 | (69,131) | 5/7 | \(1.06567170953\times10^{-12}\) |
+| 388 × 404 | (340,24) | 4/7 | \(2.36811571392\times10^{-15}\) |
+
+These limits apply even to a single time and arbitrary real control values. All three lower bounds lie below one part per million, but above the binary64 spacing at one. Subdivision changes the admissible polynomial space. The distributed arithmetic check used run 48974050624, artifact 16617931048, SHA256 `432bfe95ad015f5e137f742297c41b030c97fc69a407abb4a325f7b042605cff`.
+
+One possible change of physical representation uses the very same frozen factor. On writing \(g=e^f H\), set \(Y_t=C_t+e^{f/2}(Z_t-C_t)\) with a spatially constant center \(C_t\). Its comparison with \(g\) is exactly the polynomial comparison of \(H\) against the three products of the two rows of \(dZ_t+(Z_t-C_t)\,df/2\). This representation permits new material dependence already on a fixed grid. Its normalized principal curvatures, diameter and two-point constraints must be evaluated on \(Y\) itself.
