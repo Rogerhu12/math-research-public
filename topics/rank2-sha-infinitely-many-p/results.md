@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2414（A local two-point determinant evaluates the mixed angular derivative through the full invariant depth）**。令 $b$ 为 $q$ 两个 CM 根减一的最小赋值，$e$ 为严格侧原紧核像长，$a=v_r(q-1)$。若原主部有限，混合核上真一阶配对的非对角元 $D$ 满足 $\min(b-e+v_rD,b,a)=\min(v_r\det(\operatorname{red}_q(P,Q)),b,a)$。两型研究素数的障碍都由两固定点的实际局部坐标读出。[完整证明](results/R2414-a-local-two-point-determinant-evaluates-the-mixed-angular-derivative-through-the-full-invariant-depth.md)。
+
 - **R2413（One rational integer moment at a split prime for the entire usual primary at arbitrary depth）**。任给有限批充分大 $r$ 和精度 $a_r$，可取正密度同一分裂素 $q$，在同一整四元环类和上读全部原群。$c_r$ 为通常 Selmer 余秩，$t_r$ 为约化有限群长度。高精度时首个有界赋值的整数矩为第 $c_r$ 矩，赋值 $t_r$。若主部无限则二阶整数矩赋值至少 $a_r-\lfloor\log_r(2c_r)\rfloor-t_r$，若有限则恰 $t_r$。[完整证明](results/R2413-one-rational-integer-moment-at-a-split-prime-for-the-entire-usual-primary-at-arbitrary-depth.md)。
 
 - **R2412（One actual quadratic relative different sees even arbitrarily sparse finiteness primes of the original CM curve）**。反槽旧域给正槽二次不同理想提供权 $p$。固定二进基变换后由单个实际二次 $Y/H$ 实现 $4D\log(\mathrm{rd}(Y)/\mathrm{rd}(H))=\sum\log p/p^{s_p}$，其中 $D=\max P$ 最小。该幂次根判别式比无界等价于无穷多个分裂处通常主群有限。[完整证明](results/R2412-one-actual-quadratic-relative-different-sees-even-arbitrarily-sparse-finiteness-primes-of-the-original-cm-curve.md)。
