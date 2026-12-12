@@ -466,3 +466,5 @@
 - R940 已证明[锚定密度的实环面逐材逐时严格改进](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-certified-27438192-error-on-the-complete-marked-density-world)。435段同一固定靶的全域谱误差≤2743/8192，直接父的有向下界>.33484460257。全9,797格、556,984,500次访问，粗于329/1024的两档无余；新管、双宏和去标同物成立。
 
 - R940 已证明 [全部材料纬圈仍为法圆时任两帽都无法补足宏变](results/R940-a-closed-tube-with-two-free-caps-cannot-move-macroscopically-at-one-ppm-while-all-its-material-rings-remain-normal-circles.md)：容全轴姿速、曲率、半径和任角钟，1ppm推出同一刚姿下全管误<.002992、双帽乃至全材<.736992；原初D₀>2.54904478，所需>.76471。
+
+- R940 已证明 [焦压力按异侧球心分签](results/R940-directional-first-jets-on-singular-focal-stress-and-separation-by-the-opposite-center.md) 强校准给奇异压力下定向法导均方极限。以X+sRN作探针，同号只余零阶，异号正二阶投影有BV密度；焦压力局部≤Cr。含双率全饱和。

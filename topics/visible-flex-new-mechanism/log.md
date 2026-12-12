@@ -426,3 +426,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 B 实证 [T18全时共同面积及55个有宽度的双矩时窗](results/R940-two-positive-mirror-widths-and-a-degree-45-schlafli-primitive-price-both-moments-on-the-whole-degree-eighteen-sphere.md#a-complete-exactly-equal-area-sphere-with-a-second-exact-moment-on-55-certified-time-neighborhoods)。28个完整时钟给连续面积差∈(−.000156829,.000634128)。新电影的整管>.29901999、初径<2.989938、终双签>.30004D₀、去标距>.000111、静靶误差<.00730。55处|Δφ|≤.00070均再有精确总均曲。八个开面仍须全域1 ppm。
 
 - 2026-12-12 C [全部材料纬圈仍为法圆时任两帽都无法补足宏变](results/R940-a-closed-tube-with-two-free-caps-cannot-move-macroscopically-at-one-ppm-while-all-its-material-rings-remain-normal-circles.md)：容全轴姿速、曲率、半径和任角钟，1ppm推出同一刚姿下全管误<.002992、双帽乃至全材<.736992；原初D₀>2.54904478，所需>.76471。
+
+- 2026-12-12 16:36:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 [焦压力按异侧球心分签](results/R940-directional-first-jets-on-singular-focal-stress-and-separation-by-the-opposite-center.md) 强校准给奇异压力下定向法导均方极限。以X+sRN作探针，同号只余零阶，异号正二阶投影有BV密度；焦压力局部≤Cr。含双率全饱和。
