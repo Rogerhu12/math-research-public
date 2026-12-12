@@ -31,19 +31,7 @@ jobs:
           python-version: '3.12.14'
       - run: |
           python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
-      - name: Restore the actual physical control field
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          for delay in 0 75 150 300 600 900 1200 1800; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16596058097/zip" > parent.zip; then break; fi
-          done
-          echo '52d875e55159e57754b44209473f0cb531fb7cd2c1c5eed870810efddb5db140  parent.zip' | sha256sum -c -
-          mkdir -p annulus
-          unzip -p parent.zip 'scalar-2.npz' > 'annulus/scalar-2.npz'
-          echo 'baa4555fa6e24998180dba4da2205914e42b9d21b63a6f65324149aac4fbe90f  annulus/scalar-2.npz' | sha256sum -c -
-      - name: Eliminate the physical equatorial moments in the Codazzi inversion
+      - name: Fit the polynomial radial moment with actual turns
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
