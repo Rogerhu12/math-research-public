@@ -427,3 +427,5 @@
 - R940 已证明 [材料位置网接成真路径](results/R940-linking-position-nets-of-thick-spheres-with-only-quadratic-added-metric-error.md) 固定真实中面g，单姿误E、相邻C⁰差≤E²即可接成E+O(E²)，全域管损O(E)、二导统一有界、可定住中面。尚需同输入实链与有效常数。
 
 - R940 [三维周期傅里叶改形后的全时法管](results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md)　完整435段、两号无余，双材料见证>.3088610/.5771388D，固定共形靶独网峰.31948443。
+
+- R940 已证明 [有号距真插管≥R−d/2](results/R940-interpolating-the-real-images-by-signed-distance-costs-at-most-half-the-position-gap-in-reach.md) 两个厚R的闭嵌入仅需对应位差d≤R/4，全零集连续C²，真双足及焦同界。续同时回接材料误与真实端像。

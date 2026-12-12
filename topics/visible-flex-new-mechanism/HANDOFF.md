@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：848a76ef044966984e1e99078afba129213876fa。
+最近已读公开根与本题 README 的提交：c9ce388cfdbd5311bc911d6a9dd4b1f83d6d9242。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -24,7 +24,7 @@
 
 [十七姿换中面和密时复试](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#changing-the-middle-or-increasing-the-phase-grid-does-not-by-itself-keep-the-tube) 换中面186 ppm焦1.00055，原中面五次首隙密训焦仍1.03615。保留固定中面三层，补隙需双号焦。
 
-[材料位置网接成真路径](results/R940-linking-position-nets-of-thick-spheres-with-only-quadratic-added-metric-error.md) 固定真实中面g，单姿误E、相邻C⁰差≤E²即可接成E+O(E²)，全域管损O(E)、二导统一有界、可定住中面。尚需同输入实链与有效常数。
+[有号距真插管≥R−d/2](results/R940-interpolating-the-real-images-by-signed-distance-costs-at-most-half-the-position-gap-in-reach.md) 两个厚R的闭嵌入仅需对应位差d≤R/4，全零集连续C²，真双足及焦同界。续同时回接材料误与真实端像。
 
 [应力势有向面积](results/R940-a-signed-area-identity-excludes-balanced-peak-measures-even-with-open-saturation-on-a-thick-sphere.md) 单姿C¹,¹，正误不降须同号双极值落在非严格椭圆处或异号双峰的(F·n,n)围零。适用于两自由环正平台，容许开峰和奇异应力，仍需控几何余、梯度与二择。
 

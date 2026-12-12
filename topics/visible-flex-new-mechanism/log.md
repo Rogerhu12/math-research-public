@@ -387,3 +387,5 @@
 - 2026-12-12 12:45:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十九控改物后真插隙](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#independent-updates-of-the-actual-polynomial-at-37-times) 固定混合g，37姿独改521→380 ppm但仿射插增量使隙峰2763 ppm、焦1.019。续整时共步及真中点。
 
 - 2026-12-12 12:53:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 [材料位置网接成真路径](results/R940-linking-position-nets-of-thick-spheres-with-only-quadratic-added-metric-error.md) 固定真实中面g，单姿误E、相邻C⁰差≤E²即可接成E+O(E²)，全域管损O(E)、二导统一有界、可定住中面。尚需同输入实链与有效常数。
+
+- 2026-12-12 12:59:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 [有号距真插管≥R−d/2](results/R940-interpolating-the-real-images-by-signed-distance-costs-at-most-half-the-position-gap-in-reach.md) 两个厚R的闭嵌入仅需对应位差d≤R/4，全零集连续C²，真双足及焦同界。续同时回接材料误与真实端像。
