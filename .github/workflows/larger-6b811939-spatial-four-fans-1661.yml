@@ -317,7 +317,7 @@ jobs:
                       results.append(row)
                   records.append(dict(level=lev,centers=cs.tolist(),training=training,results=results))
               p=Path('multiple-cauchy-%d.json'%part);p.write_text(json.dumps(dict(t=t,levels=records),allow_nan=False));print('MANY_CLOSED_CAUCHY_SHA256',part,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
-          if __name__=='__main__':main(int(sys.argv[1:]))
+          if __name__=='__main__':main(int(sys.argv[1]))
           COMPARE
           export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 PYTHONFAULTHANDLER=1
           python -u actual_cauchy.py ${{ matrix.part }}
