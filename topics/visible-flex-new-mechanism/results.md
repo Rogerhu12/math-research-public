@@ -448,3 +448,5 @@
 - R940 已证明 [同中面17姿再降至108](results/R940-one-repaired-fourth-field-gives-seventeen-whole-spheres-at-108-ppm-on-the-same-center.md) 唯14及其反相第四层乘19/20，96.15644537<E₄<108<115.56282072<E₃，管≥.2988，D₀<2.98768，腰差>.89648556132。续实隙。
 
 - R940 已证明 [同饱和物的稠向高频权](results/R940-one-saturated-equilibrium-testing-superlacunary-directions-in-the-physical-octant.md) 热权和有限频截断同取极限，保真校准、a.e.焦饱和，焦质量小球下界沿列升至ch¹³ᐟ⁴。续排圆弧族。
+
+- R940 已证明 [同号焦饱和片含双向真圆弧带](results/R940-a-lipschitz-strip-of-actual-circles-on-a-one-sign-focally-saturated-patch.md) C¹,¹真管、实际G为C¹；固定一主率σ/R几乎处处，非球片则有双Lipschitz圆带，切向Lipschitz。用横向变分。
