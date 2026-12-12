@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：b82608f1a592bb1237e582048b37fef028b90a67。
+最近已读公开根与本题 README 的提交：08749d18f7eaea21e4d75f3114eefea7f79ce5ee。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -36,7 +36,7 @@
 
 [66整弦同共形类](results/R940-one-common-conformal-class-on-the-entire-66-chord-motion-and-the-optimal-scalar-window.md) 单Poisson重标保t*=8639/8640双签与管。首弦一腰弧迫>21 ppm，已作前33隙长度线性化。余全域时差与实物精化。
 
-[118弦全域914 ppm](results/R940-a-complete-thick-sphere-motion-on-118-affine-intervals-at-914-ppm.md) 24996542叶全过，D₀<2.98712、全管≥.298725、末1/2250腰标>.89624，除有限时去标正。续三次体积和固定g整钟。
+[118弦914 ppm及三网](results/R940-the-full-cubic-volume-and-three-synchronized-meshes-for-the-118-interval-motion.md) 初径<2.98712、全管≥.298725、末0<1−t≤.0911/180双签，左端两距>.30000027/.00006652 D₀。缺1 ppm与固定精化。
 
 [冻结中央g整时再改](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#returning-to-the-unmodified-middle-sphere-with-smaller-position-steps) 289时峰1351→1322→1272 ppm、焦.99527，弦功减十三倍，余功仍326 ppm。应改初物与整段共靶。
 

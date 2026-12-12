@@ -410,3 +410,5 @@
 - R940 已证明 [78整弦1970 ppm](results/R940-a-whole-thick-motion-on-78-intervals-and-the-fixed-nineteen-position-average.md) 27685695叶全过，初径<2.9876、管≥.29879，末1/2000腰标>.89636。另条118弦谱更低，保留本支的较大末差。
 
 - R940 已证明 [真极帽边值解](results/R940-actual-isometric-polar-disks-with-a-prescribed-boundary-curve-of-the-Gauss-image.md) 小任意镜对称等面积法边界给整张正帽，含极点。逆经度势P在正支有全幅比较，P_v唯一。余接腰的材料边界响应。
+
+- R940 已证明 [118弦914 ppm及三网](results/R940-the-full-cubic-volume-and-three-synchronized-meshes-for-the-118-interval-motion.md) 初径<2.98712、全管≥.298725、末0<1−t≤.0911/180双签，左端两距>.30000027/.00006652 D₀。缺1 ppm与固定精化。
