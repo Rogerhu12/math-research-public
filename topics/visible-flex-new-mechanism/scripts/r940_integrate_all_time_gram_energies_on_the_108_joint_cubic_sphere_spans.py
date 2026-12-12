@@ -20,7 +20,7 @@ def bisect_bernstein(row):
     while current:
         left.append(current[0])
         right.append(current[-1])
-        current = [(x+y)/2 for x,y in zip(current,current[1:])]
+        current = [(x+y)*A(0.5) for x,y in zip(current,current[1:])]
     return left, right[::-1]
 
 
