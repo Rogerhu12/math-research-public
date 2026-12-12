@@ -1,0 +1,49 @@
+{
+  "order": 64,
+  "normalization_order": 47,
+  "work_order": 27,
+  "max_centers": 9,
+  "width": 1.15,
+  "trust": 0.018,
+  "steps": 12,
+  "contacts": 75,
+  "focal_margin": 0.001,
+  "path_reserve": 0.045,
+  "level": 5,
+  "audit_times": 13,
+  "material_order": 17,
+  "wavelength_fit_rows": [
+    1,
+    3,
+    4
+  ],
+  "initial_scales": [
+    0.5,
+    0.72,
+    0.9,
+    1,
+    1.12,
+    1.25
+  ],
+  "terminal_scales": [
+    0.35,
+    0.5,
+    0.65,
+    0.78,
+    0.9,
+    1,
+    1.1
+  ],
+  "work_times": 13,
+  "order_work": 37,
+  "order_verify": 57,
+  "verify_times": 25,
+  "audit_level": 5,
+  "macro_margin": 0.008,
+  "route_margin": 0.008,
+  "new_pairs": 8,
+  "path_rounds": 2,
+  "path_iters": 25,
+  "path_box": 0.12,
+  "spacing": 0.025
+}
