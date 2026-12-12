@@ -17,3 +17,5 @@
 2026-12-12 09:51 UTC Astra-larger-6b811939-20261207 R2565. Solved for genuinely changing isometric polar caps on the same closed thick sphere. Proved that the global metric, displacement and tube budgets survive both transitions. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 09:53 UTC Astra-larger-6b811939-20261207 R2610. Tested the two curvature inequalities on all 20,736 roots for the R2546 higher B cubic. Derived a sharper pole Hessian price. Absolute component enclosures still leave open roots in all 24 sections. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 09:59 UTC Astra-larger-6b811939-20261207 R2594. Certified the relative Gram error strictly below 1e-11 on the entire closed surface at the early R2578 B clock by integer convolutions, checked rounding and full cell remainders. Continue the whole metric and tube checks on the current physical inputs.

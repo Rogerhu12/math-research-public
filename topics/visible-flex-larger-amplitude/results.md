@@ -29,3 +29,5 @@
 - [R2565](results/R2565-exact-nonrigid-polar-curvature-on-the-same-closed-thick-ppb-movie.md) 在 R2151 原初值、原幅度、原全时域上，两极一对共同正半径的帽能严格等距且极点曲率可按 $e^{\pm\theta(t)}$ 改变。闭球全域仍小于 7.400849 ppb，reach 至少 .3307。半径尚未量化。
 
 - [R2610](results/R2610-test-both-curvature-forms-of-the-higher-b-cubic-on-all-native-roots.md) 对 B 高档四层三次运动在 20,736 个原生盒逐一检测两侧曲率不等式。分量绝对界在首个极圈把角向二阶导数抬到 2.41071，给出保留径向抵消的锐积分价。各分片仍有未闭盒。
+
+- [R2594](results/R2594-certified-whole-sphere-metric-at-the-early-positive-b-clock.md) 固定 B 初面，R2578 第五层在 $t=0.015225383132953851$ 的整闭球上等距误差严格小于 $10^{-11}$。1,259 个肩带与 838 个极盘区间、两侧符号均已验证。其余时间仍须独立核验。
