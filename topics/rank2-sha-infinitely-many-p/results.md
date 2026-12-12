@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2294（Short simultaneous directions for genuine adjacent denominators on an infinite depth tower）**。每个非中心 Weierstrass 根全深度至多破坏一个单位剩余类。存在一条方向 $a\le P$ 或 $(1+\epsilon)\log_2 m+2$ 条至多 $m^2$ 的方向在全塔同时精确。取固定 $r+1$ 条短方向时全部未达 Gauss 最低的 $(p,j)$ 累计 $\log p$ 质量至多 $(2^{-r}+o(1))\theta(S)$，故 $T$ 层平均假阳性至多该量除以 $T$。[完整证明](results/R2294-short-simultaneous-directions-for-genuine-adjacent-denominators-on-an-infinite-depth-tower.md)。
+
 - **R2293（Prescribed alternating matrices multiply the genuine modular-symbol moments on every face of an old auxiliary conductor）**。对有限批 $p^e$ 的任意交替矩阵 $B$ 同时实现全部旧新子集的 $S(c\ell_J)=S(c)\oplus\ker B_J$，真整矩 $M(c\ell_J)=M(c)(\prod w_i)\det(-B_J)$。还得四槽消元式和混合网格的二阶子式关系。高阶非消失且原群局部行张成至多二维可证通常有限。[完整证明](results/R2293-prescribed-alternating-matrices-multiply-the-genuine-modular-symbol-moments-on-every-face-of-an-old-auxiliary-conductor.md)。
 
 - **R2292（A quartic dichotomy inside the derived group of the actual unramified tower）**。光滑锥上四次关系若为零，全部 $p+1$ 原轴各有真四阶差分四次类域。若非零，实际类四未分歧域度 $p^{15}$，第二导群恰一条四次标记，原平方二维类域在 $Y$ 上有非交换 Heisenberg 提升。另给低次关系反例说明仅亚交换上界不足。[完整证明](results/R2292-a-quartic-dichotomy-inside-the-derived-group-of-the-actual-unramified-tower.md)。
