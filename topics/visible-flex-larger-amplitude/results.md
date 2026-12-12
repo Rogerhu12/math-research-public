@@ -81,3 +81,5 @@
 - [R2351](results/R2351-all-nonnegative-curvature-points-of-the-entire-physical-movie-share-one-outward-sign.md) 20,736 根全时覆盖。外法向约定下 K>0 严格负定，K=0 负半定且秩一；不依赖外室曲率积分达标。
 
 - [R2338](results/R2338-all-fixed-initial-metric-directions-near-the-actual-thick-movie.md) 上、中、下各室有半径 .06 的漏向帽。原初面固定，任意邻近可取一个物理中心实现全时所有连续应变的一阶增量，厚度和两位移有余量。
+
+- [R2371](results/R2371-unweighted-height-and-euclidean-radius-of-the-entire-physical-fine-movie.md) 20,736 个实物原根的普通高度小于 1.479151，真实欧氏半径小于 1.805447。亦满足 R2330 的独立几何条件。
