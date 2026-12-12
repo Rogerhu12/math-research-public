@@ -1,7 +1,7 @@
 {
   "common_source_directory": "topics/visible-flex-new-mechanism/scripts",
-  "entry": "r940_certify_the_full_fixed_metric_on_the_changed_controls_and_inherited_complement_of_the_protected_period_torus.py",
-  "subject": "Bound all three components on the genuinely changed period field using its exact cardinal support and the preceding directed cover",
+  "entry": "r940_reduce_the_whole_world_upper_and_lower_strains_by_spatial_stresses_that_protect_every_material_witness_on_the_period_corrected_torus.py",
+  "subject": "Protect the actual terminal feet throughout an independent physical upper and lower metric strain step from the returned harmonic world",
   "programs": {
     "core.hpp": [
       "scripts/r940_enclose_the_spatial_curvature_of_the_complete_case_two_bour_spine_on_every_pitch_and_angle_rectangle.cpp",
@@ -201,51 +201,19 @@
     ],
     "attained_joint_world_stresses.py": [
       "@/r940_move_the_complete_joined_torus_at_its_actual_physical_time_knots_by_world_fields_from_the_full_metric_harmonic_and_area_wave_stresses.py",
-      "b7633ff167825db5690eed34027565c67a1a06c5"
+      "be51e86742d6d062c1d370ef52b6675bbdb7830d"
+    ],
+    "r940_adjust_the_two_real_harmonic_periods_on_spectrally_slack_material_regions_without_moving_the_actual_diameter_chord_or_any_signed_landmark.py": [
+      "@/r940_adjust_the_two_real_harmonic_periods_on_spectrally_slack_material_regions_without_moving_the_actual_diameter_chord_or_any_signed_landmark.py",
+      "5a785c415a16f68c0870aa073fba7ad8a4adf92c"
     ],
     "released_stress_identity.py": [
       "topics/visible-flex-new-mechanism/computations/r940-identify-the-complete-world-stress-step-on-the-joined-initial-gauss-torus.py",
       "fe1f13d2025d119bdd85c0d41674d432f8bf4116"
     ],
-    "sharper_supported_initial_cover.py": [
-      "@/r940_enclose_the_actual_initial_gauss_jets_and_test_the_terminal_relative_eigenvalue_on_the_joined_closed_torus.py",
-      "83fc50e8515d99e880c9d10ef812d199aad0d324"
-    ],
-    "complete_joined_tensor_cover.py": [
-      "@/r940_bound_the_complete_tensor_of_the_joined_true_gauss_initial_and_terminal_world_by_its_exact_raw_cardinal_nets.py",
-      "bcd1654bde0d19a7af252e67d2b82908520ad01f"
-    ],
-    "original_registered_tensor.cpp": [
-      "@/r940_enclose_the_full_registered_tensor_on_dyadic_material_and_time_boxes_of_the_actual_quintic_world.cpp",
-      "ff225b5416262b8f88e75d9bfd218c6d157641b5"
-    ],
-    "true_initial_gauss_reference.hpp": [
-      "@/r940_evaluate_the_true_initial_normal_and_its_two_derivatives_inside_each_cardinal_cell_of_the_joined_torus.hpp",
-      "28f50a2487fa82d8c2ba3107b2ee28ce1a396b57"
-    ],
-    "joined_metric.cpp": [
-      "@/r940_cover_every_material_cell_and_time_of_the_coupled_initial_gauss_caps_and_late_cartesian_torus_against_its_true_initial_metric.cpp",
-      "54431944886f33577505f80e8a6c096840d3f1a7"
-    ],
-    "certified_cardinal_power_and_affine_law.hpp": [
-      "@/r940_enclose_the_cardinal_power_nets_and_the_actual_affine_physical_time_law.hpp",
-      "7b9d2c18914bf4e40da2b02c9aecfef9c21688fd"
-    ],
-    "attained_stress_window.py": [
-      "@/r940_test_a_uniform_metric_window_on_the_entire_new_stress_torus_strictly_below_a_directed_rayleigh_ratio_on_its_predecessor.py",
-      "35b8455694ec3211ef8788d4c6e2e91c83b0403b"
-    ],
-    "directed_remaining_rectangles.py": [
-      "@/r940_resume_a_pinned_list_of_dyadic_rectangles_in_the_complete_true_gauss_support_metric.py",
-      "3deb27e8c882c58dba8d17226f90b2a609cb3247"
-    ],
-    "r940_finish_the_ten_remaining_boxes_in_the_true_whole_world_metric_decrease_on_the_harmonic_stress_torus.py": [
-      "@/r940_finish_the_ten_remaining_boxes_in_the_true_whole_world_metric_decrease_on_the_harmonic_stress_torus.py",
-      "bf2afebf744ed4c802b9daf4e7bc1c669182e182"
-    ],
-    "r940_certify_the_full_fixed_metric_on_the_changed_controls_and_inherited_complement_of_the_protected_period_torus.py": [
-      "@/r940_certify_the_full_fixed_metric_on_the_changed_controls_and_inherited_complement_of_the_protected_period_torus.py",
-      "38cac3bf49093c598c39c76bb85e8d7780609bd1"
+    "r940_reduce_the_whole_world_upper_and_lower_strains_by_spatial_stresses_that_protect_every_material_witness_on_the_period_corrected_torus.py": [
+      "@/r940_reduce_the_whole_world_upper_and_lower_strains_by_spatial_stresses_that_protect_every_material_witness_on_the_period_corrected_torus.py",
+      "44cd1d1b8e2c43a5e8aa589d37755baef8efdb4a"
     ]
   },
   "actual_finished_parent": {
@@ -296,14 +264,6 @@
       "89c97752abf29b8372168dff08fb67629b1c9471446067e522c675a4eef6c72c"
     ],
     [
-      16609390204,
-      "388927b7e5e75b49812b5b71f74d46da2c2b929e8486960c777e61beca35e303"
-    ],
-    [
-      16610345804,
-      "03cbcd5457f85856449f5e557e11f2d6062ecae57dd0d38aa52d06ed3e49e9a1"
-    ],
-    [
       16610417806,
       "2562994477d88b2a2d0c70012b9b83d2db6b21262d9b9f87d516ef3915a75794"
     ]
@@ -350,14 +310,6 @@
     "16609123032": {
       "time_dependent_whole_world_stresses_after_joining_the_attained_initial_gauss_caps_and_terminal_net.json": "time_dependent_whole_world_stresses_after_joining_the_attained_initial_gauss_caps_and_terminal_net.json",
       "selected_quintic_world_with_real_fixed_initial_normal_caps_after_whole_movie_harmonic_stress_fit.npz": "selected_quintic_world_with_real_fixed_initial_normal_caps_after_whole_movie_harmonic_stress_fit.npz"
-    },
-    "16609390204": [
-      "stronger_true_initial_supported_metric_cover_and_directed_two_net_terminal_witnesses.json"
-    ],
-    "16610345804": {
-      "universal_fixed_initial_metric_after_the_harmonic_and_rolling_radius_world_stress_step.json": "universal_fixed_initial_metric_after_the_harmonic_and_rolling_radius_world_stress_step.json",
-      "continuous-joined-material-boxes-remaining.txt": "ten_pending_physical_rectangles.txt",
-      "continuous-joined-material-tile-counts.txt": "tile_counts_before_the_last_ten.txt"
     },
     "16610417806": {
       "two_independent_harmonic_period_responses_on_slack_parts_of_the_complete_attained_world.json": "two_independent_harmonic_period_responses_on_slack_parts_of_the_complete_attained_world.json",

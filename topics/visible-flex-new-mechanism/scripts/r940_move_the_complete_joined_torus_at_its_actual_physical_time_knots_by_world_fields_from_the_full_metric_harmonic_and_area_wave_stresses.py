@@ -29,9 +29,9 @@ def recover(p):
     return data,rec,a0,end,axes,cut,a,Y,report,j
 
 
-def main():
+def main(recover_world=recover, physical_parent=(RUN,HASH), field_mask=None, objective_weights=None, stress_sites=None):
     p=Path('previous');o=Path('world');o.mkdir(exist_ok=True);ctx.prec=190
-    data,rec,a0,end,axes,cut,a,K,report,j0=recover(p)
+    data,rec,a0,end,axes,cut,a,K,report,j0=recover_world(p)
     _,tk,den,ep,R,cap,guards,cells,nodes,scales,_=data;r=float(cap/10);nx,ny=K.shape[1:3]
     site=old.parent.core.parent.points
     def basis(q,d):return old.parent.core.parent.geom.Basis(q,nx,ny,d)
@@ -53,6 +53,7 @@ def main():
     W=np.linalg.inv(np.linalg.cholesky(Ti@Ti.swapaxes(1,2)));modes=old.wave.half_lattice(5)
     h0=old.wave.Section(Ti.reshape(*shape,2,3),q,modes);hw=np.linalg.inv(np.linalg.cholesky(h0.h.H))
     coords=np.stack(np.meshgrid(np.arange(nx)/nx,np.arange(ny)/ny,indexing='ij'),axis=-1).reshape(-1,2)
+    mask=field_mask(coords.reshape(nx,ny,2),ep,guards) if field_mask is not None else None
     bc=basis(coords,1)
     freq=(2*np.sin(np.pi*np.fft.fftfreq(nx))*nx)[:,None]**2+(2*np.sin(np.pi*np.fft.fftfreq(ny))*ny)[None,:]**2
     ids=np.unique(np.r_[0,np.searchsorted(tk,np.r_[.10,.19,.30,.42,.55,.65,.73,.8,.85,.9,.94,.965,.98,.991]),len(tk)-1]);knots=tk[ids]
@@ -85,6 +86,7 @@ def main():
             grad=adjoint(f);full=-smooth(grad,.040);full-=full.mean(axis=(0,1))
             normal=-smooth((smooth(grad,.034)*N).sum(axis=2)[:,:,None]*N,.024);normal-=normal.mean(axis=(0,1))
             for u0 in (full,normal):
+                if mask is not None:u0=u0*mask[:,:,None]
                 speed=max(nx*np.max(np.linalg.norm(u0-np.roll(u0,1,axis=0),axis=2)),ny*np.max(np.linalg.norm(u0-np.roll(u0,1,axis=1),axis=2)),1.e-15)
                 fields.append(u0/speed*min(1.,max(0.,(t-.1)/.16)))
         bank.append(np.asarray(fields,dtype=np.float32))
@@ -94,6 +96,7 @@ def main():
         scale_rows.append(np.einsum('kpij,mpij->km',intrinsic,dT))
     bank=np.asarray(bank)
     q0=np.unique(np.vstack([site((53,61),.343),site((47,53),.749),np.array(report['worst'])[1,j0,:,1:],np.array(report['worst'])[0,j0,:,1:]]),axis=0)
+    if stress_sites is not None:q0=np.unique(np.vstack([q0,stress_sites(p)]),axis=0)
     B=basis(q0,1);G=basis(q0,2);w0=np.linalg.inv(np.linalg.cholesky((lambda z:z@z.swapaxes(1,2))(initial(q0,G))))
     def bank_at(t):
         k,z=old.parent.at(t,knots);return (1-z)*bank[k].astype(float)+z*bank[k+1].astype(float)
@@ -112,7 +115,8 @@ def main():
         for k in range(3):
             tail=np.zeros(4);tail[k+1]=-1.;rows.append(np.r_[der[k],tail]);rhs.append(-values[k+1])
     plans=[];history=[]
-    for trust,w in ((.10,(0.,0.,0.)),(.12,(.6,.9,.4)),(.24,(1.2,1.8,.4)),(.30,(.3,1.2,.25))):
+    weights=((.10,(0.,0.,0.)),(.12,(.6,.9,.4)),(.24,(1.2,1.8,.4)),(.30,(.3,1.2,.25))) if objective_weights is None else objective_weights
+    for trust,w in weights:
         opt=linprog(np.r_[np.zeros(10),1.,w],A_ub=rows,b_ub=rhs,bounds=[(-trust,trust)]*10+[(0.,3.)]*4,method='highs')
         if not opt.success:raise ArithmeticError(opt.message)
         plans.append(opt.x[:10]);history.append(opt.x.tolist())
@@ -122,6 +126,7 @@ def main():
             if t<=.1:continue
             k,z=old.parent.at(t,knots);Y[i]+=np.rint((amp*den)*((1-z)*V[k]+z*V[k+1])).astype(np.int64)
         if not np.array_equal(Y[:2],K[:2]) or int(np.max(abs(Y)))>=2**53:raise ArithmeticError('invalid unchanged supported collar')
+        if mask is not None:early.stored.assert_anchors(K,Y,den,ep,guards)
         return Y
     pretime=np.unique(np.r_[knots,tk[::11],tk[-14:],(np.arange(57)+.253)/57]);ht0=np.unique(np.r_[knots[::2],1.])
     def pre(Y):
@@ -140,7 +145,7 @@ def main():
             if f[0]>=prior[0]-1.e-9:continue
             sg=endpoint(Y);row['endpoint']=sg
             if sg['valid']:queue.append((f[0]+.18*(f[1]-prior[1])+.20*(f[2]-prior[2]),idx))
-    D=dict(finished=False,parent=RUN,parent_zip=HASH,initial_choice=j0,true_radius=report['radius'],true_D0=report['diameter'],exact_target='same complete tensor induced by the retained supported initial surface',pre=prior,modes=modes.tolist(),times=knots.tolist(),training=history,trial=candidates)
+    D=dict(finished=False,parent=physical_parent[0],parent_zip=physical_parent[1],initial_choice=j0,true_radius=report['radius'],true_D0=report['diameter'],exact_target='same complete tensor induced by the retained supported initial surface',pre=prior,modes=modes.tolist(),times=knots.tolist(),training=history,trial=candidates)
     def save():(o/OUT).write_text(json.dumps(D))
     save();np.savez_compressed(o/'transported_harmonic_and_two_sided_metric_stress_mode_parameters.npz',times=knots,bank=bank,plans=plans,denominator=den)
     stop=int(os.environ['BOUR_SCIENCE_START'])+306*60;accepted={}
@@ -173,7 +178,7 @@ def main():
         print('whole physical harmonic stress world',idx,l,u,np.max(np.asarray(intrinsic)[:,1:4],axis=0),flush=True)
     allowed=[i for i in accepted if prices[i]['peak']<prices[-1]['peak']-1.e-9]
     pick=min(allowed,key=lambda i:prices[i]['peak'],default=None)
-    if pick is not None:np.savez_compressed(o/PAR,parent=RUN,zip=HASH,choice=pick,denominator=den,net=accepted[pick],knots=tk,scale_knots=nodes,scales=scales,initial_cap_coefficients=a,initial_cubic=a0)
+    if pick is not None:np.savez_compressed(o/PAR,parent=physical_parent[0],zip=physical_parent[1],choice=pick,denominator=den,net=accepted[pick],knots=tk,scale_knots=nodes,scales=scales,initial_cap_coefficients=a,initial_cubic=a0)
     D.update(finished=True,selected=pick,grid=[len(ts),len(qf)],actual=prices);save()
     if pick is not None:print('retained new physical world on exactly the same supported initial tensor',pick,candidates[pick]['endpoint'],flush=True)
 
