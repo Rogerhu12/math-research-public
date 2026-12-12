@@ -361,3 +361,5 @@
 - [Hu 闭平截面的限制](results/R940-planar-closed-geodesic-sections-of-a-warped-Hu-annulus-force-a-cylinder-or-a-surface-of-revolution.md)。对闭横截逐处近似平面且有共同正下界的整闭法管，半开实际指数芯有严格正的联合谱误/厚度间隙，尚无 1 ppm 数值。新[终肩外接](results/R940-an-explicit-terminal-Hu-face-and-two-positive-width-shoulders-meet-one-ppm-and-every-local-and-ordinary-foot.md#fitting-the-exterior-of-the-protected-terminal-strip)经 120 个世界系数将独网焦比从 2.05464 降到 1.26153。
 
 - R940 已证明 [有限点共形控制无例外](results/R940-a-failure-of-finite-conformal-control-forces-a-planar-disk-which-supplies-the-missing-second-variations.md) 三镜C¹,¹球任意有限独立点因子可动。一变不满则实二极Codazzi迫平盘，盘内二变正锥满。续全时近核与固定靶。
+
+- R940 已证明 [T18全时610及六真网](results/R940-six-synchronized-meshes-and-two-simultaneous-witnesses-on-the-degree-eighteen-sphere-motion.md) 同原固定混合g，D₀<2.98824、管≥.298832；t=.99962092材>.3000075180D₀且去标>.00004500522D₀，中时去标>.01458523D₀。续同靶1 ppm和精化。
