@@ -52,8 +52,7 @@
 
 [第五球的局部凸弦与共同初张量](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)。局部非负弦半步的实际初张量变化 .20131820，独立三Gram .57032053，焦／普通／硬柱 1.07274958／1.05890784／1.01473131，角亏 .00260927。硬柱标与初直径上界保持。全方向两活切架法从该实物还原初面及全时系数。
 
-[双坡 Hu 整弯盘和双宏](results/R940-two-completely-isometric-bending-disks-force-both-macro-distances-and-separate-from-the-whole-fixed-Hu-side.md)。当前两芯全时同g，两标材移>.89564499、直径差给δE≥.13673221；芯内焦／普通≤.5675439，同步展开时芯硬全弦≥.548000274924>2R，整芯高度≤1.199744830149。仅含软环的三Gram与管待解。早先[八芯姿整环图排除](results/R940-eight-actual-Hu-core-poses-fail-even-with-every-annular-vertex-free.md)，已换初末实物与环的36个三维空间控制。
-
+[双坡 Hu 新平行腿](results/R940-two-parallel-legged-Hu-cores-unroll-through-complete-isometric-planes-of-uniform-positive-reach-and-force-both-macro-distances.md)。整张材料平面沿全时严格共g、reach≥.31；升高后两刚签>.87476、像差>.231969，芯与硬侧的全部双测地延长检验已覆盖。旧圆芯的两标初切排共误≤.82093，原低腿摆位的软硬足排≤.34807。沿当前真环改初首态；仍缺含软环三Gram与全管。
 
 ## D cap　Bour 环面的共同度量
 
