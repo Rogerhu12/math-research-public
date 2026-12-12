@@ -87,3 +87,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.895.** [Vanishing of the common power on both original anticyclotomic determinants and the exact residual order at every odd level](results/R57-895.md). 固定定四元数代数的整函数同时约化，推出 μ=0。每个奇 n 的投影和模 p 的阶为 min(pⁿ,d_n+λ)，λ 是最终通常维数的额外常数。
 
 - **R57.896.** [A translated derivative moment and a simple zero on every even anticyclotomic layer from level four](results/R57-896.md). 选一个不出现在短核里的小分裂素数，平移后相减消掉全部短方向对数项。两原曲线、所有大惰性 p 和全部偶 n≥4 的本原反分圆扭曲恰有一阶零。
+
+- **R57.897.** [Exact coranks above the second layer, including the moving bad prime](results/R57-897.md). 奇层秩零，偶层在系数环上秩一，同一 p 的主部全有限。原 Ш[p] 非零强迫每个偶 n≥4 的有限主部非零。整塔通常余秩的常数项精确为 r+(p−1)c₁+p(p−1)(c₂−1)≤λ。
