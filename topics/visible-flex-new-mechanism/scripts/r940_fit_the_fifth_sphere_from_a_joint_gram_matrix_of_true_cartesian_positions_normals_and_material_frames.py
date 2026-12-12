@@ -824,6 +824,11 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
                                             physical=list(directory.rglob('nonlinear-fifth-world-beyond-both-affine-and-conformal-endpoint-windows.json'))
                                             induced=list(directory.rglob('true-nonexpanding-initial-fifth-sphere-and-its-full-time-supporting-plane-physical-metrics.json'))
                                             if len(physical)!=1 or len(induced)!=1:raise ValueError('the completed nonlinear scene and changed initial metric are both required')
+                                            if config.get('track_both_fifth_sphere_contact_feet_with_two_spatial_knot_boxes'):
+                                                import r940_follow_the_returned_fifth_sphere_contact_feet_with_two_moving_spatial_knot_grids_and_its_fixed_changed_initial_metric as moving_boxes
+                                                attained=list(directory.rglob('separated-focal-and-hard-contact-correctors-on-the-changed-fifth-initial-metric.json'))
+                                                if len(attained)!=1:raise ValueError('the attained fixed-initial-metric correction is required')
+                                                return moving_boxes.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],grid,contact,r,out/'two-moving-spatial-knot-boxes',merit)
                                             return geometry_fix.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],grid,contact,r,out/'separated-geometry-on-the-new-initial-metric',merit)
                                         resolved=nonlinear_world.run(parent,trials[0],runs[0],applied[0],aff[0],grid,cylinder,contact,r,out/'nonlinear-world-with-fixed-waist',times,merit,config.get('affine_parent_cap_for_spatial_step','1.06-slack'))
                                         if config.get('release_the_initial_fifth_surface_with_nonexpanding_supporting_plane_controls'):
