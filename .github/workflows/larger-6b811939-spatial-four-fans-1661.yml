@@ -14,7 +14,7 @@ jobs:
       fail-fast: false
       max-parallel: 2
       matrix:
-        part: [0,1,2,3,4]
+        part: [0,1,2,3,4,5,6,7,8,9,10,11]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -221,386 +221,86 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
           cat > island.py <<'ISLAND'
-          """Physical all-arc Gram correction on the closed boundary of an actual polar hyperbolic island."""
+          """A truly rigid entire native polar chart, joined in C2 to a free physical shoulder on the same R2151 input."""
           from pathlib import Path
-          import hashlib,json,sys
+          from scipy.optimize import minimize_scalar
+          import sys,json,hashlib
           import numpy as np
-          from scipy.interpolate import CubicSpline,RectBivariateSpline
-          from scipy.optimize import brentq
           import material as M
-          R,X,L,curve,S=M.R,M.X,M.L,M.curve,M.S
-          def periodic(s,vals):
-              return CubicSpline(np.r_[s,2*np.pi],np.concatenate((vals,vals[:1])),axis=0,bc_type='periodic')
-          def dot(a,b):return np.sum(a*b,axis=-1)
-          def rotate(s):return np.stack((np.cos(s),np.sin(s)),axis=-1)
-          def perp(v):return np.stack((-v[:,1],v[:,0]),axis=1)
-          def cart(F,q):
-              C=np.cos(q);s=np.sin(q);rot=np.stack((C,-s,s,C),axis=-1).reshape(-1,2,2)*R
-              H=F[:,[3,4,4,5]].reshape(-1,2,2,3);return rot@F[:,1:3],np.einsum('nai,nijk,nbj->nabk',rot,H,rot)
-          def paired_points(p,t):
-              r=np.linalg.norm(p,axis=1);q=np.arctan2(p[:,1],p[:,0]);rows=[[],[]]
-              for k in range(0,len(p),23):
-                  r0=r[k:k+23];q0=q[k:k+23];a=np.unique(np.r_[0.,r0,1.]);b=np.unique(q0)
-                  op=S.operators((np.array([0.,X]),a,b),L,59,32)
-                  for j,s in enumerate((0.,t)):
-                      z=op.baseline(s)+op.real(curve(s));rows[j].append(z[2+np.searchsorted(a,r0),np.searchsorted(b,q0)].copy())
-              return [(np.concatenate(z),*cart(np.concatenate(z),q)) for z in rows]
-          def vector(u,x):return np.einsum('na,nak->nk',x,u)
-          def form(H,x,y):return np.einsum('na,nabk,nb->nk',x,H,y)
-          def nel(u,H):
-              no=np.cross(u[:,0],u[:,1]);no/=np.linalg.norm(no,axis=1,keepdims=True);B=np.einsum('nk,nabk->nab',no,H)
-              return B,np.linalg.det(B)/np.linalg.det(u@M.tr(u))
-          def island(t,N):
-              D=M.space(.463,t,(6,294,216));nk,na=D['nr'],D['nq'];F=D['F'][-nk*na:]
-              qr=D['q'][-nk*na:].reshape(nk,na)[0];rr=D['rad']/R
-              B,k=M.derivative(F);K=k.prod(axis=1).reshape(nk,na);rad,ang=np.meshgrid(rr,qr,indexing='ij')
-              ok=(K<-.001)&(rad>.32)&(rad<.96)&(ang>.16*np.pi)&(ang<.34*np.pi)
-              assert ok.any();ww=rad[ok]*(-K[ok]);ctr=np.array([np.average(rad[ok]*np.cos(ang[ok]),weights=ww),np.average(rad[ok]*np.sin(ang[ok]),weights=ww)])
-              kd=RectBivariateSpline(rr,qr,K);s=2*np.pi*np.arange(N)/N;ro=[];extra=0
-              for ee in rotate(s):
-                  def kv(x):
-                      z=ctr+np.asarray(x)[...,None]*ee;return kd.ev(np.linalg.norm(z,axis=-1),np.arctan2(z[...,1],z[...,0]))
-                  v=np.linspace(0,.58,203);z=ctr+v[:,None]*ee;inside=(np.linalg.norm(z,axis=1)<.988)&(z[:,0]>.003)&(z[:,1]>.003)
-                  v=v[inside];g=kv(v);ix=np.flatnonzero(g[:-1]*g[1:]<0);assert len(ix) and g[0]<0
-                  i=ix[0];ro.append(brentq(kv,v[i],v[i+1]));extra+=int(len(ix)>1)
-              ro=np.asarray(ro);e=rotate(s)
-              for it in range(3):
-                  f,u,H=paired_points(ctr+ro[:,None]*e,t)[1];B,val=nel(u,H)
-                  ds=2.e-5
-                  p1=ctr+(ro+ds)[:,None]*e;p0=ctr+(ro-ds)[:,None]*e
-                  grad=(kd.ev(np.linalg.norm(p1,axis=1),np.arctan2(p1[:,1],p1[:,0]))-kd.ev(np.linalg.norm(p0,axis=1),np.arctan2(p0[:,1],p0[:,0])))/(2*ds)
-                  assert min(abs(grad))>1.e-5;ro-=np.clip(val/grad,-.002,.002)
-              return ctr,s,ro,extra
-          def jets_on_curve(z,s,ro,rs,ss):
-              F,u,H=z;e=rotate(s);ep=perp(e);p=ro[:,None]*e
-              pp=rs[:,None]*e+ro[:,None]*ep;ppp=(ss-ro)[:,None]*e+2*rs[:,None]*ep
-              T=vector(u,pp);Q=vector(u,e);TT=form(H,pp,pp)+vector(u,ppp);TQ=form(H,pp,e)+vector(u,ep);QQ=form(H,e,e)
-              return F[:,0],T,Q,TT,TQ,QQ,pp,e
-          def fields(t,N):
-              ctr,s,rr,extra=island(t,N);ro=periodic(s,rr);e=rotate(s);p=ctr+rr[:,None]*e
-              data=paired_points(p,t);ii,tt=[jets_on_curve(z,s,rr,ro(s,1),ro(s,2)) for z in data]
-              p0,T0,Q0,TT0,TQ0,QQ0,_,_=ii;pt,T,Q,TT,TQ,QQ,P,E=tt
-              v=np.linalg.norm(T,axis=1);v0=np.linalg.norm(T0,axis=1)
-              # Integrate a small difference instead of subtracting large arclengths.
-              sv=periodic(s,v);d0=periodic(s,v0-v);dv=d0.integrate(0,2*np.pi)/sv.integrate(0,2*np.pi)
-              a=1.+dv;diff=periodic(s,(v0-v)-dv*v).antiderivative();ds=(diff(s)-diff(0))/(a*v)
-              ds-=((a*(v*ds+.5*sv(s,1)*ds**2))-(diff(s)-diff(0)))/(a*(v+sv(s,1)*ds))
-              base=pt.mean(axis=0)
-              A=dv*(pt-base)+a*(T*ds[:,None]+.5*TT*ds[:,None]**2)
-              wa=periodic(s,A);newT=T+wa(s,1);tp=newT/np.linalg.norm(newT,axis=1,keepdims=True)
-              m=dot(T0,Q0)/v0;len2=np.maximum(0.,dot(Q0,Q0)-m*m)
-              side=Q-dot(Q,tp)[:,None]*tp;side/=np.linalg.norm(side,axis=1,keepdims=True)
-              newQ=m[:,None]*tp+np.sqrt(len2)[:,None]*side
-              wb=periodic(s,newQ-Q);newTQ=TQ+wb(s,1);newG=np.stack((newT,newQ),axis=1)
-              basis=np.stack((P,E),axis=1);H,K=nel(data[1][1],data[1][2]);Bt=basis@H@M.tr(basis)
-              ev,V=np.linalg.eigh(Bt);nu=V[np.arange(N),:,np.argmin(abs(ev),axis=1)]
-              tran=abs(nu[:,1]);fade=M.flat((tran-.12)/.22)[0]
-              rat=fade*nu[:,0]/np.where(tran>.1,nu[:,1],1.)
-              a1=2*(dot(newT,newTQ)-dot(T0,TQ0));saved=[]
-              for use in (0,1):
-                  k=use*rat;d1=-a1*k;d2=a1*k*k
-                  rhs=np.stack((dot(TQ0,Q0)+dot(T0,QQ0)-dot(newTQ,newQ)-dot(newT,QQ)+d1,
-                                dot(Q0,QQ0)-dot(newQ,QQ)+.5*d2),axis=1)
-                  C=(M.tr(newG)@np.linalg.solve(newG@M.tr(newG),rhs[:,:,None]))[:,:,0]
-                  saved.append(periodic(s,C))
-              dkap=max(abs(K));gaps=min(rr.min(),np.min(1-np.linalg.norm(p,axis=1)),np.min(p))
-              # Direct native evaluation at an independent off-angle to check the fitted closed curve and its metric.
-              sq=(s+.371*2*np.pi/N)%(2*np.pi);rq=ro(sq);eq=rotate(sq)
-              fresh=paired_points(ctr+rq[:,None]*eq,t)
-              f0,ft=[jets_on_curve(z,sq,rq,ro(sq,1),ro(sq,2)) for z in fresh]
-              D0=np.stack(f0[1:3],axis=1);Dt=np.stack((ft[1]+wa(sq,1),ft[2]+wb(sq)),axis=1)
-              W=np.linalg.inv(np.linalg.cholesky(D0@M.tr(D0)))
-              defect=M.spec(W@(Dt@M.tr(Dt)-D0@M.tr(D0))@M.tr(W)).max()*1e9
-              vq=nel(fresh[1][1],fresh[1][2])[1]
-              return ctr,ro,wa,wb,saved,gaps,dict(K_at_control=float(dkap),K_between=float(np.max(abs(vq))),arc_error_ppb=float(defect),
-                                                     extra_crossings=extra,radial_transverse_min=float(tran.min()),active_fraction=float(np.mean(tran>.34)),arc_scale=float(dv))
-          def evalpos(p,c,R,A,B,C,w):
-              off=p-c;dist=np.linalg.norm(off,axis=1);s=np.arctan2(off[:,1],off[:,0])%(2*np.pi)
-              n=dist-R(s);good=abs(n)<w;out=np.zeros((len(n),3))
-              if good.any():
-                  s=s[good];n=n[good];g=M.flat((w-abs(n))/(.8*w))[0]
-                  out[good]=(A(s)+n[:,None]*B(s)+.5*n[:,None]**2*C(s))*g[:,None]
-              return out
-          def add(D,vals,C,w,d):
-              c,ro,A,B=vals[:4];mask=D['side']==1;rr=D['r'][mask]/R;ang=D['q'][mask]
-              er=rotate(ang);ea=perp(er);p=rr[:,None]*er
-              def f(i,j):return evalpos(p+d*np.array([i,j])[None,:],c,ro,A,B,C,w)
-              u=f(0,0);V=np.stack([(-f(2,0)+8*f(1,0)-8*f(-1,0)+f(-2,0))/(12*d),(-f(0,2)+8*f(0,1)-8*f(0,-1)+f(0,-2))/(12*d)],axis=1)
-              xx=(-f(2,0)+16*f(1,0)-30*u+16*f(-1,0)-f(-2,0))/(12*d*d)
-              yy=(-f(0,2)+16*f(0,1)-30*u+16*f(0,-1)-f(0,-2))/(12*d*d)
-              xy=(f(1,1)-f(-1,1)-f(1,-1)+f(-1,-1))/(4*d*d)
-              H=np.stack((xx,xy,xy,yy),axis=1).reshape(-1,2,2,3)
-              Z=np.stack((u,vector(V,er)/R,vector(V,ea)/R,form(H,er,er)/R**2,form(H,er,ea)/R**2,form(H,ea,ea)/R**2),axis=1)
-              E=D.copy();E['F']=D['F'].copy();E['F'][mask]+=Z
-              return E
-          def run(part):
-              t=(5/256,.31640625,.443359375,.703125)[part%4];N=(192,336)[part//4]
-              z=fields(t,N);c,ro,A,B,cc,gap,pro=z;D=M.space(.39,t,(28,201,171));before=M.check(D,[],0)
-              results=[];bank={};s=2*np.pi*np.arange(N)/N
-              for j,C in enumerate(cc):
-                  for x in (.28,.52,.79):
-                      w=float(gap*x);v=add(D,z,C,w,1.e-5);vv=add(D,z,C,w,2.e-5)
-                      out=M.check(v,[],0);probe=M.check(vv,[],0)
-                      x0=D['r'][D['side']==1]/R;qa=D['q'][D['side']==1];o=x0[:,None]*rotate(qa)-c;dist=np.linalg.norm(o,axis=1);th=np.arctan2(o[:,1],o[:,0])%(2*np.pi)
-                      left=abs(dist-ro(th));pe=M.spec(M.true_res(v,v['F'])[0])[D['side']==1]*1e9
-                      vals=[float(pe[left<factor*w].max()) for factor in (.025,.15,.6,1.) if np.any(left<factor*w)]
-                      row=dict(mode=j,w=w,full=out,edge_neighborhood=vals,derivative_spacing=abs(out['cap'][0]-probe['cap'][0]))
-                      results.append(row);print('CLOSED_EDGE_POSITION',part,t,N,json.dumps(pro),json.dumps(row),flush=True)
-              bank.update(c=c,s=s,ro=ro(s),A=A(s),B=B(s),C0=cc[0](s),C1=cc[1](s))
-              stem='island-position-'+str(part);np.savez_compressed(stem+'.npz',**bank)
-              p=Path(stem+'.json');p.write_text(json.dumps(dict(t=t,N=N,proof=pro,base=before,rows=results,sha=hashlib.sha256(Path(stem+'.npz').read_bytes()).hexdigest()),allow_nan=False))
-              print('ISLAND_POSITION_END',part,t,N,json.dumps(pro),hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          R,X,S,L,curve=M.R,M.X,M.S,M.L,M.curve
+          oldfactor=M.factors
+          def fund(rl,side,mode,block):
+              if mode==3:return oldfactor(rl,side,1,1)
+              return oldfactor(rl,side,mode,block)
+          oldplan=M.plan
+          def pl(n,mode):
+              return [int(np.ceil(1.71*n))+4] if mode==3 else oldplan(n,mode)
+          M.factors=fund;M.plan=pl
+          def carrier(t):
+              q=2*np.pi*np.arange(256)/256
+              op=S.operators((np.array([0.,X]),np.array([0.,1.]),q),L,59,32)
+              ff=[op.baseline(v)+op.real(curve(v)) for v in (0.,t)]
+              base=(ff[0][1][:,[0,1,3],:]-ff[1][1][:,[0,1,3],:]).swapaxes(0,1)
+              # Advanced indexing places the three jet rows first.
+              assert base.shape==(3,len(q),3),base.shape
+              modes=np.arange(58);coeff=np.fft.rfft(base,axis=1)[:,:58]/len(q)
+              pole=float(ff[1][2,0,0,2]-ff[0][2,0,0,2]);rim=float(-coeff[0,0,2].real)
+              hgap=np.linalg.norm(ff[0][1,:,0]-ff[1][1,:,0],axis=1)
+              return modes,coeff,pole,rim,float(hgap.max())
+          def basis(v,d):
+              P=np.array([[0,0,0,10,-15,6],[0,0,0,-4,7,-3],[0,0,0,.5,-1,.5]])
+              for j in range(d):P=P[:,1:]*np.arange(1,P.shape[1])[None,:]
+              return np.stack([np.polynomial.polynomial.polyval(v,c) for c in P],axis=1)
+          def assemble(D,cap,h,W):
+              k,z,pole,rim,old=cap;side=D['side']==1;F=D['F'].copy();F[side]=D['G'][side];F[side,0,2]+=h
+              hi=np.flatnonzero(~side);x=D['r'][hi];theta=D['q'][hi];v=np.clip((x-X+W)/W,0.,1.)
+              # Interpolate only the 58 physical harmonics of each endpoint jet, then differentiate it analytically.
+              uq,jj=np.unique(theta,return_inverse=True);exp=np.exp(1j*uq[:,None]*k[None,:])
+              rows=[]
+              for j in (0,1,2):
+                  zz=z*((1j*k)**j)[None,:,None];a=2*np.einsum('qm,imk->qik',exp,zz).real-zz[:,0,:].real[None,:,:]
+                  if j==0:a[:,0,2]+=h
+                  rows.append(a[jj])
+              wt=np.array([1.,W,W**2])
+              for pos,i,j in ((0,0,0),(1,1,0),(2,0,1),(3,2,0),(4,1,1),(5,0,2)):
+                  b=basis(v,i)*wt/W**i;F[hi,pos]+=np.einsum('ni,nik->nk',b,rows[j])
+              ret=D.copy();ret['F']=F;return ret
+          def trim(D,t,h,W,goal):
+              c=carrier(t);z=assemble(D,c,h,W);e=M.true_res(z,z['F'])[0]
+              return float(M.spec(e[D['side']==0]).max()*1e9)
+          def run(case):
+              t=(5/256,.31640625,.443359375,.703125)[case%4];W=(.25,.48,.76)[case//4];M.WIDTH=W;c=carrier(t);mode=3
+              audit=M.space(.37,t,(73,111,115));v=M.space(.673,t,(127,163,187));base=M.check(v,[],0);rows=[];bank={}
+              def loss(a):
+                  D=assemble(audit,c,a,W);R0,W0=M.true_res(D,D['F'])
+                  return float(M.spec(R0[D['side']==0]).max()*1e9)
+              pole,rim=c[2:4];lz=max(abs(pole-rim)*1.8,.0001,W*.025)
+              cand=np.linspace(rim-lz,rim+lz,25);rr=[loss(i) for i in cand];i=int(np.argmin(rr))
+              a=cand[max(i-1,0)];b=cand[min(i+1,len(cand)-1)];res=minimize_scalar(loss,bounds=(a,b),method='bounded',options={'xatol':1.e-13})
+              h=min([pole,rim,float(res.x),*cand],key=loss);trial=assemble(v,c,h,W);start=M.check(trial,[],mode)
+              start['whole_surgery_move']=float(np.linalg.norm(trial['F'][:,0]-v['F'][:,0],axis=1).max())
+              print('RIGID_DISK_START',case,t,W,h,pole,rim,json.dumps(base),json.dumps(start),flush=True)
+              history=[]
+              for level,n in enumerate((6,10,16,24,32)):
+                  D=assemble(M.space((.5,.41,.56,.48,.54)[level],t,(max(34,3*n),15,max(51,4*n))),c,h,W)
+                  z=M.fit(D,history,n,mode,level);options=[]
+                  for a in (1.,.65,.35,.15,.05,0.):
+                      move=history+[(n,mode,a*z)];metric=M.check(trial,move,mode)
+                      options.append((metric['shoulder'][0],a,metric))
+                  peak,a,met=min(options,key=lambda v:v[0]);history.append((n,mode,a*z));bank['c%d'%n]=a*z
+                  row=dict(n=n,weight=a,metric=met);rows.append(row);print('RIGID_DISK_FIT',case,t,W,n,a,json.dumps(met),flush=True)
+              original=M.space(.719,t,(188,196,251));indep=assemble(original,c,h,W);last=M.check(indep,history,mode)
+              last['whole_physical_move']=float(np.linalg.norm(M.basejet(indep,history,False)[:,0]-original['F'][:,0],axis=1).max())
+              # A full cap is now exactly the fixed initial cap plus this one axial translation.
+              p=Path('rigid-whole-'+str(case)+'.json');ar=Path('rigid-whole-'+str(case)+'.npz')
+              np.savez_compressed(ar,h=h,W=W,**bank)
+              p.write_text(json.dumps(dict(t=t,W=W,h=h,pole=pole,rim=rim,base=base,joined=start,refinement=rows,independent=last,sha=hashlib.sha256(ar.read_bytes()).hexdigest()),allow_nan=False))
+              print('RIGID_WHOLE_CAP_END',case,t,W,last['cap'],last['shoulder'],last['curvature'],hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':run(int(sys.argv[1]))
           ISLAND
           export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2
-      - name: Prepare the original 320-bit material expansion
-        run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP/data"
-          cat > cap_read.py <<'CAPPHYSICAL'
-          """Directed finite-scale two-wave tests in the actual negative-curvature cap islands of R2151."""
-          from pathlib import Path
-          from math import comb,factorial
-          from fractions import Fraction
-          from functools import lru_cache
-          import json,hashlib,sys
-          import numpy as np
-          from flint import arb,arb_mat,acb,ctx
-          import fixed_local as S
-          import three as T
-          ctx.prec=320
-          def ex(x):
-              if isinstance(x,(arb,acb)):return x
-              a,b=float(x).as_integer_ratio();return arb(a)/b
-          def abssup(x):return abs(x).upper()
-          def hi(x):return float(np.nextafter(float(arb(x).upper()),np.inf))
-          def low(x):return float(np.nextafter(float(arb(x).lower()),-np.inf))
-          def dot(a,b):return sum((x*y for x,y in zip(a,b)),0)
-          def cross(a,b):return [a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]]
-          def weights(nodes,t):
-              ts=[Fraction.from_float(float(z)) for z in nodes];v=Fraction.from_float(float(t))
-              if v in ts:return [arb(int(w==v)) for w in ts]
-              q=[Fraction((-1)**j,2 if j in (0,len(ts)-1) else 1)/(v-z) for j,z in enumerate(ts)];m=sum(q)
-              return [arb((v/m).numerator)/(v/m).denominator for v in q]
-          def model(ts,L):
-              with np.load('fine/coupled-state.npz',allow_pickle=False) as f:zz=f['U'].copy();tt=f['t'].copy()
-              sets=[(S.L0,S.d,S.k,S.zinit.reshape(1,-1),S.told,'first'),(S.Lo,S.Do,S.Ko,S.zold,S.told,'later'),(L,59,32,zz,tt,'all')]
-              out=[dict() for t in ts]
-              for basis,D,K,Z,kn,mode in sets:
-                  w=[weights(kn,t) for t in ts]
-                  w=[v[:1] if mode=='first' else v[1:] if mode=='later' else v for v in w];W=arb_mat(w);off=0
-                  for h in range(3):
-                      for m in S.modes(basis,h):
-                          L0=basis[m];n=L0.shape[1]
-                          M=arb_mat([[ex(z) for z in row] for row in Z[:,off:off+n]]);off+=n
-                          A=(W*M)*arb_mat([[ex(z) for z in row] for row in L0[D+1:]]).transpose()
-                          for it in range(len(ts)):
-                              z=out[it].setdefault((h,m),[arb(0)]*(m+2*K+1))
-                              z+=([arb(0)]*(m+2*K+1-len(z)))
-                              for j in range(K):
-                                  for k in range(j+1):
-                                      z[m+2*k]+=A[it,j]*((-1)**(j-k)*comb(j,k)*comb(j+m+k,j))
-                  assert off==Z.shape[1]
-              return out
-          def node_data(t,r,raw):
-              R=ex(S.geom.R);rr=ex(r);j=int(np.searchsorted(S.yk,r,side='right')-1);assert 0<=j<len(S.yk)-1
-              a,b=map(ex,S.yk[j:j+2]);span=b-a;s=(rr-a)/span
-              bounds=[0.,.25,.75,1.];sl=min(2,np.searchsorted(bounds,t,side='right')-1);v=(ex(t)-ex(bounds[sl]))/(ex(bounds[sl+1])-ex(bounds[sl]))
-              wt=[ex(w)*comb(25,k)*v**k*(1-v)**(25-k) for k,w in enumerate(S.wt[sl])];W=arb_mat([[z/sum(wt) for z in wt]])
-              A=S.V0[sl,:,j:j+2].reshape(26,-1);D=W*arb_mat([[ex(z) for z in row] for row in A]);D=np.array([D[0,i] for i in range(D.ncols())],dtype=object).reshape(2,3,26,3)
-              coeff={}
-              for h,m in raw:
-                  z=raw[h,m];scaled=[sum((c*comb(p,k)*(rr/R)**(p-k) for p,c in enumerate(z) if p>=k),arb(0))/R**k for k in range(len(z))]
-                  if m<26:
-                      a0,ad,add=D[0,:,m,h];z0,zd,zdd=D[1,:,m,h];y=span*ad;e=span**2*add/2
-                      i=z0-a0-y-e;k=span*zd-y-2*e;l=span**2*zdd/2-e
-                      poly=[a0,y,e,10*i-4*k+l,-15*i+7*k-2*l,6*i-3*k+l]
-                      while len(scaled)<6:scaled.append(arb(0))
-                      for k in range(6):scaled[k]+=sum((c*comb(p,k)*s**(p-k) for p,c in enumerate(poly) if p>=k),arb(0))/span**k
-                  coeff[h,m]=scaled
-              return coeff,min(low(rr-a),low(b-rr))
-          def horner(poly,t):
-              z=arb(0)
-              for a in reversed(poly):z=z*t+a
-              return z
-          def jets(coeff,rad,q,radius):
-              dx=arb(0,radius) if radius else arb(0);a=ex(q)+dx
-              out={ij:[arb(0)]*3 for ij in [(i,j) for i in range(4) for j in range(4-i)]}
-              for (h,m),poly in coeff.items():
-                  cs=(a*m).cos();sn=(a*m).sin();f=(cs,-sn,-cs,sn) if h!=1 else (sn,cs,-sn,-cs)
-                  for i in range(4):
-                      r=horner([z*(factorial(k)//factorial(k-i)) for k,z in enumerate(poly) if k>=i],dx)
-                      for j in range(4-i):out[i,j][h]+=r*(m**j)*f[j]
-              return out
-          def setup_body(ts):
-              L,curve,_,_=T.geometry();return model(ts,L),L,curve
-          CAPPHYSICAL
-      - name: Enclose simultaneous parabolic and null-tangency equations
-        run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP/data"
-          cat > godron.py <<'GODRON'
-          """Certified isolated characteristic tangencies on the true analytic cap material."""
-          from pathlib import Path
-          import hashlib,json,sys
-          import numpy as np
-          from scipy.optimize import brentq
-          from flint import arb
-          import cap_read as A
-          import island as I
-          def jets(c,rr,qq):
-              from math import factorial
-              out={ij:[arb(0)]*3 for ij in [(i,j) for i in range(5) for j in range(5-i)]}
-              for (h,m),poly in c.items():
-                  cs=(qq*m).cos();sn=(qq*m).sin();f=(cs,-sn,-cs,sn,cs) if h!=1 else (sn,cs,-sn,-cs,sn)
-                  for i in range(5):
-                      x=A.horner([v*(factorial(k)//factorial(k-i)) for k,v in enumerate(poly) if k>=i],rr)
-                      for j in range(5-i):out[i,j][h]+=x*m**j*f[j]
-              return out
-          def plus(*vecs):return [sum(a,arb(0)) for a in zip(*vecs)]
-          def geo(j,idx,full=False):
-              dot,cross=A.dot,A.cross;u,v=j[1,0],j[0,1];N=cross(u,v);ii=[(1,0),(0,1)];nt=[]
-              for a,b in ii:nt.append(plus(cross(j[1+a,b],v),cross(u,j[a,1+b])))
-              H,first,second=[],[],[]
-              for a,b in ((2,0),(1,1),(0,2)):
-                  d=j[a,b];H.append(dot(N,d));first.append([dot(nt[l],d)+dot(N,j[a+c,b+e]) for l,(c,e) in enumerate(ii)])
-                  row=[]
-                  for k,(c,e) in enumerate(ii):
-                      vv=[]
-                      for l,(f,g) in enumerate(ii):
-                          nt2=plus(cross(j[1+c+f,e+g],v),cross(j[1+c,e],j[f,1+g]),cross(j[1+f,g],j[c,1+e]),cross(u,j[c+f,1+e+g]))
-                          vv.append(dot(nt2,d)+dot(nt[k],j[a+f,b+g])+dot(nt[l],j[a+c,b+e])+dot(N,j[a+c+f,b+e+g]))
-                      row.append(vv)
-                  second.append(row)
-              e,f,g=H;ei,fi,gi=first;eij,fij,gij=second
-              D=e*g-f*f;d=[ei[k]*g+e*gi[k]-2*f*fi[k] for k in (0,1)]
-              d2=[[eij[k][l]*g+ei[k]*gi[l]+ei[l]*gi[k]+e*gij[k][l]-2*fi[k]*fi[l]-2*f*fij[k][l] for l in (0,1)] for k in (0,1)]
-              if idx is None:idx=int(A.abssup(g)>A.abssup(e))
-              vec=(g,-f) if idx else (-f,e);ve=[(gi[k],-fi[k]) if idx else (-fi[k],ei[k]) for k in (0,1)]
-              H=dot(vec,d);dj=[dot(ve[k],d)+dot(vec,d2[k]) for k in (0,1)]
-              base=([D,H],[d,dj],idx,vec,d,dot(N,N))
-              return base+(d2,[e,f,g],first) if full else base
-          def inv(j):
-              (a,b),(c,d)=j;e=a*d-b*c
-              if not abs(e)>0:return None
-              return [[d/e,-b/e],[-c/e,a/e]]
-          def candidates(t,N):
-              from scipy.interpolate import CubicSpline
-              c,s,ro,extra=I.island(t,N);curve=I.periodic(s,ro);e=I.rotate(s)
-              x=c+ro[:,None]*e;pp=curve(s,1)[:,None]*e+ro[:,None]*I.perp(e)
-              _,u,h=I.paired_points(x,t)[1];B,K=I.nel(u,h);ev,V=np.linalg.eigh(B);v=V[np.arange(N),:,np.argmin(abs(ev),axis=1)]
-              for k in range(1,N):
-                  if v[k]@v[k-1]<0:v[k]*=-1
-              orient=float(v[-1]@v[0]);H=pp[:,0]*v[:,1]-pp[:,1]*v[:,0];se=np.r_[s,2*np.pi];he=np.r_[H,H[0]*(1 if orient>=0 else -1)]
-              fn=CubicSpline(se,he,bc_type='periodic' if orient>=0 else 'not-a-knot');cand=[]
-              for k in np.flatnonzero(he[:-1]*he[1:]<=0):
-                  a=brentq(fn,se[k],se[k+1]);x=c+curve(a)*I.rotate(np.array([a]))[0]
-                  cand.append((I.R*np.linalg.norm(x),np.arctan2(x[1],x[0]),a))
-              return cand,dict(original_angular_nodes=N,extra_ray_crossings=extra,boundary_line_closure=orient)
-          def price(t,raw,r,q):
-              # Repeat a native expansion if a numerical seed straddles a Hermite seam.
-              for outer in range(2):
-                  coeff,margin=A.node_data(t,r,raw);qx=A.ex(q);dr=arb(0);dq=arb(0);idx=None
-                  for m in range(8):
-                      y,J,idx,_,_,_=geo(jets(coeff,dr,qx+dq),idx);P=inv(J)
-                      if P is None:return dict(seed=[r,q],reason='singular midpoint')
-                      dd=[A.dot(row,y) for row in P];dr=(dr-dd[0]).mid();dq=(dq-dd[1]).mid()
-                      if A.abssup(dr)>margin*.8:break
-                  if A.abssup(dr)<margin*.8:break
-                  r+=float(dr);q+=float(dq)
-              if not A.abssup(dr)<margin*.8:return dict(seed=[r,q],reason='native seam')
-              y,J,idx,_,_,_=geo(jets(coeff,dr,qx+dq),idx);P=inv(J)
-              if P is None:return dict(seed=[r,q],reason='singular')
-              P=[[v.mid() for v in row] for row in P];v=[A.dot(x,y) for x in P]
-              for m in (26,34,42,50,58,67):
-                  rad=arb(2)**-m
-                  if A.abssup(dr)+rad>margin:continue
-                  st=dr+arb(0,rad);sb=qx+dq+arb(0,rad)
-                  Y,D,_,vec,d,w=geo(jets(coeff,st,sb),idx)
-                  B=[[arb(int(i==j))-A.dot(P[i],[D[k][j] for k in (0,1)]) for j in (0,1)] for i in (0,1)]
-                  L=max([sum(map(A.abssup,row)) for row in B],key=float)
-                  gap=rad*(1-L)-max(map(A.abssup,v),key=float);det=D[0][0]*D[1][1]-D[1][0]*D[0][1]
-                  if not L<1 or not gap>0 or not abs(det)>0:continue
-                  return dict(seed=[r,q],r=str(A.ex(r)+st),q=str(sb),r_mid=float(A.ex(r)+dr),q_mid=float(qx+dq),box_radius=A.hi(rad),
-                              contraction=A.hi(L),self_margin=A.low(gap),jac_det=[A.low(det),A.hi(det)],native_margin=margin,
-                              null_vector=[[A.low(k),A.hi(k)] for k in vec],gradK=[[A.low(k/w**2),A.hi(k/w**2)] for k in d],choice=idx)
-              return dict(seed=[r,q],reason='contraction unresolved',zero_residual=[str(z) for z in y])
-          def germ(ref,r0,q0,rad):
-              coeff,edge=A.node_data(ref[0],r0,ref[1]);wd=A.ex(rad);q=A.ex(q0);j=jets(coeff,arb(0,wd),q+arb(0,wd))
-              out=geo(j,None,True);d=out[4];D2,bb,bd=out[6:9]
-              # Choose a graph over one of the original two material coordinates.
-              k=max([i for i in (0,1) if abs(d[i])>0],key=lambda i:float(A.abssup(d[i])));a=1-k
-              p=-d[a]/d[k];pp=-(D2[a][a]+2*D2[a][k]*p+D2[k][k]*p*p)/d[k]
-              tau=[arb(int(i==a))+p*int(i==k) for i in (0,1)];eta=[int(i==k) for i in (0,1)]
-              ii=lambda i,j:i+j;Lraw=bb[k+k]
-              if not abs(Lraw)>0:return dict(axis=k,unresolved_L=True)
-              delta=lambda i:sum((tau[m]*bd[i][m] for m in (0,1)),arb(0))
-              num=bb[k+a]+p*Lraw
-              b=(delta(k+a)+p*delta(k+k)+pp*Lraw)/Lraw-num*delta(k+k)/(Lraw*Lraw)
-              mt=[j[1,0],j[0,1]];h=[[j[2,0],j[1,1]],[j[1,1],j[0,2]]]
-              def dotc(x,tmp):return [sum((x[i]*tmp[i][j] for i in (0,1)),arb(0)) for j in range(3)]
-              ds=dotc(tau,mt);dn=mt[k];Q=[ds,dn];g=[[A.dot(x,y) for y in Q] for x in Q];gi=inv(g)
-              def hh(u,v):return [sum((u[i]*v[l]*h[i][l][j] for i in (0,1) for l in (0,1)),arb(0)) for j in range(3)]
-              ss=[v+pp*f for v,f in zip(hh(tau,tau),dn)];sn=hh(tau,eta);nn=h[k][k];gamma=[]
-              for r in (ss,sn,nn):
-                  cv=[A.dot(x,r) for x in Q];gamma.append([A.dot(row,cv) for row in gi])
-              f=lambda x:[A.low(x),A.hi(x)]
-              return dict(transverse_axis=k,s_axis=a,graph_slope=f(p),graph_second=f(pp),r_ratio=f(num/Lraw),
-                          simple_r_prime=f(b),L_oriented=f(Lraw/out[5].sqrt()),K_normal=f(d[k]/out[5]**2),
-                          tangent_speed=f(g[0][0].sqrt()),r_prime_per_arclength=f(b/g[0][0].sqrt()),
-                          gamma_upper_by_lower=[[f(v) for v in l] for l in gamma],radial_seam_clearance=A.low(A.ex(edge)-wd))
-          def compare(t,other,reference,rguess,qguess,wid):
-              # The first material point is an interval-isolated original double root at this clock.
-              rad,q=map(A.ex,(rguess,qguess));wd=A.ex(wid);coeff,margin=A.node_data(other[0],rguess,other[1])
-              def DH(d,w):return geo(jets(coeff,d,q+w),None)
-              y,J,idx,nu,grad,W=DH(arb(0,wd),arb(0,wd));K=y[0]/(W*W)
-              axes=sorted((0,1),key=lambda i:-float(A.abssup(grad[i])))
-              for ax in axes:
-                  root=arb(0);ok=True
-                  for i in range(9):
-                      aa=(root,arb(0)) if ax==0 else (arb(0),root)
-                      vv=DH(*aa);fk,ds=vv[0][0],vv[4][ax]
-                      if not abs(ds)>0:ok=False;break
-                      root=(root-fk/ds).mid()
-                  if not ok:continue
-                  if ax==0 and A.abssup(root)>margin*.7:continue
-                  # Quantify the projected displacement from every possible original root at its other true coordinate.
-                  for m in (25,30,35,40,45,51,57,64):
-                      qr=arb(2)**-m+4*wd
-                      if ax==0 and A.abssup(root)+qr>margin*.8:continue
-                      fixed=arb(0,wd);lo=root-qr;hi=root+qr;st=root+arb(0,qr)
-                      args=((lo,fixed),(hi,fixed),(st,fixed)) if ax==0 else ((fixed,lo),(fixed,hi),(fixed,st))
-                      l,h,j=[DH(*zz) for zz in args]
-                      if not l[0][0]*h[0][0]<0 or not abs(j[4][ax])>0:continue
-                      dis=st+arb(0,wd);d=A.abssup(dis);distance=d if ax==0 else d*(rad+wd)
-                      zero,_=A.node_data(0.,rguess,reference)
-                      path=arb(root/2,A.abssup(root)/2+qr+2*wd);pa=(path,fixed) if ax==0 else (fixed,path)
-                      J0=jets(zero,pa[0],q+pa[1]);vel=J0[(1,0) if ax==0 else (0,1)]
-                      ilength=d*A.dot(vel,vel).sqrt().upper()
-                      return dict(other_K=[A.low(K),A.hi(K)],axis=ax,material_distance_upper=A.hi(distance),fixed_intrinsic_length_upper=A.hi(ilength),
-                                  signed_native_shift=[A.low(dis),A.hi(dis)],signed_Kder=[A.low(j[4][ax]/j[5]**2),A.hi(j[4][ax]/j[5]**2)],
-                                  native_seam_clearance=A.low(A.ex(margin)-A.abssup(st)) if ax==0 else margin)
-              return dict(other_K=[A.low(K),A.hi(K)],unresolved_projection=True)
-          def run(part):
-              t=(5/256,.31640625,.443359375,.703125,1.)[part];times=(0.,t);raw,L,v=A.setup_body(list(times));all=[]
-              for i,tt in enumerate(times):
-                  c,summary=candidates(tt,236);out=[]
-                  for r,q,z in c:
-                      v=price(tt,raw[i],r,q);v['theta']=z
-                      if 'contraction' in v:
-                          # Recentring at a binary64 midpoint introduces at most two ulps.
-                          w=v['box_radius']+2*abs(np.spacing(v['r_mid']))+2*abs(np.spacing(v['q_mid']))
-                          v['material_germ']=germ((tt,raw[i]),v['r_mid'],v['q_mid'],w)
-                          v['other_zero']=compare(tt,(times[1-i],raw[1-i]),raw[0],v['r_mid'],v['q_mid'],w)
-                      out.append(v);print('MATCHED_GODRON',part,tt,times[1-i],json.dumps(v),flush=True)
-                  all.append(dict(t=tt,summary=summary,rows=out))
-              p=Path('paired-godron-'+str(part)+'.json');p.write_text(json.dumps(dict(t=t,data=all),allow_nan=False))
-              print('PAIRED_GODRON_END',part,t,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
-          if __name__=='__main__':run(int(sys.argv[1]))
-          GODRON
-          export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2
-          python -u godron.py ${{ matrix.part }}
+          python -u island.py ${{ matrix.part }}
       - uses: actions/upload-artifact@v4
         with:
-          name: paired-native-tangencies-${{ matrix.part }}
-          path: ${{ runner.temp }}/data/paired-godron-*
+          name: rigid-entire-chart-${{ matrix.part }}
+          path: ${{ runner.temp }}/data/rigid-whole-*
