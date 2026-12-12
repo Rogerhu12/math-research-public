@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：2cc6dabaa7058be65faba1f8f05363396f5ddab8。
+最近已读公开根与本题 README 的提交：e4c2d89f6dfcce4eb432a07b39ed72f927d018c8。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [由单线两时到全靶的尖锐界](results/R940-the-sharp-price-of-using-only-two-time-tangent-tests-for-a-whole-registered-motion.md) 只要全物全时任线两时≤.773459 ppm即有光滑共同靶<1 ppm。近临界可用六行列式消方向，续改物。
 
-[焦压力按异侧球心分签](results/R940-directional-first-jets-on-singular-focal-stress-and-separation-by-the-opposite-center.md) 强校准给奇异压力下定向法导均方极限。以X+sRN作探针，同号只余零阶，异号正二阶投影有BV密度；焦压力局部≤Cr。含双率全饱和。
+[焦测度方向均方率](results/R940-more-than-half-a-derivative-of-mean-square-directional-control-at-charged-focal-points.md) 同峰物受力点的实际法导邻域均方偏差积分为O(h⁵ᐟ⁴)，a.e.受力方向有任意β<5/8的分数积分控制；含双饱和。
 
 [65姿64短三次](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#an-independent-repair-strictly-inside-the-fourth-subinterval) 保全部65姿及靶，采样峰128.473 ppm，原越焦子段1.000427降至.999136；整时空161严核中。
 

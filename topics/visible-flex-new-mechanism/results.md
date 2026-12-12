@@ -468,3 +468,5 @@
 - R940 已证明 [全部材料纬圈仍为法圆时任两帽都无法补足宏变](results/R940-a-closed-tube-with-two-free-caps-cannot-move-macroscopically-at-one-ppm-while-all-its-material-rings-remain-normal-circles.md)：容全轴姿速、曲率、半径和任角钟，1ppm推出同一刚姿下全管误<.002992、双帽乃至全材<.736992；原初D₀>2.54904478，所需>.76471。
 
 - R940 已证明 [焦压力按异侧球心分签](results/R940-directional-first-jets-on-singular-focal-stress-and-separation-by-the-opposite-center.md) 强校准给奇异压力下定向法导均方极限。以X+sRN作探针，同号只余零阶，异号正二阶投影有BV密度；焦压力局部≤Cr。含双率全饱和。
+
+- R940 已证明 [焦测度方向均方率](results/R940-more-than-half-a-derivative-of-mean-square-directional-control-at-charged-focal-points.md) 同峰物受力点的实际法导邻域均方偏差积分为O(h⁵ᐟ⁴)，a.e.受力方向有任意β<5/8的分数积分控制；含双饱和。
