@@ -1,0 +1,127 @@
+name: Certify the continuous joined physical position field directly from its finite integer derivative controls
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-integer-world-derivative-enclosures-of-the-joined-ambient-motion.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2]
+      max-parallel: 3
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    env:
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          contacts=0e73548f5b84ad27852cb30aba9c541c0dce5ec3
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$contacts"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2439-whole-ambient-field-*
+          run-id: 48937813675
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/ambient
+      - name: Enclose the serialized ambient derivative controls on every relevant world cell
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6
+          cat > enclose.py <<'GLOBALAMBIENT'
+          """Integer B-spline derivative enclosures on every control cell intersecting the physical chord ball."""
+          from fractions import Fraction as F
+          from pathlib import Path
+          import hashlib,json,sys
+          import numpy as np
+          DIGESTS=[["0b28ac4c83c221df5942611c04214d36f1cdc4929f6ea2d99a2c5f77c6f8daca","8d166e0f7207c2e3e4f5c2d5e8b9185349d4da2063068ffc1816e1d1b347d02d"],["7073b5f0f44cd7716831c820adbd3a1d1424b0e05c74042c23a8fb12c0fee4f6","295c3ef8e710d13be718ff2ee54adeba4b6e4892966473cd2f64d05a68db4f6c"],["386f7f639f135e49dae9f14557fa66d495aa66973ee743efe14d7fc6e262124a","bb0a5fbea5b8c1b50a149e5ebf75a57cf662f2079b76d66821c507782326bb61"],["558127c19bb026ae04ed0ad13850fc5e7e3581e0c8231af68ebd986aada85d11","b021f3e24cb2bc1f7b3a08d41ce0c6d06fe92cce11e273cf3643cf23a0c455f4"],["6093c0b97e3bf21b0bc4e75f4a33a7bae2063978a7277894eb6ae32cf9561f81","b11909ce1e3e4d08cb7835e995d448d4d51266a6d4a295ddf17768e770d72430"],["14adf76b5045f09ab83b19e33baec9daee413ed2e1d72b3d151da3ab6a8feff8","46f5ef37830922c63ece1bf90eef5f83bb1316fe815b85747b9216de5ef7606d"],["57ba195a514457d7b09415fce29eabb3890abc96bc8557da94022c0cded04dbb","befa529ac37841491f4646082ca90be0023fbf3f145b7e5915fd3d97fca20141"],["77f4d28c2eb451bf548b0f3f63401161984ee342eefddd73dffbf1f30497bc66","b0ca08a9bc81ea98cb404a675f869d588b59b157607168800f327544d2b49a48"],["e0ba98aeecd9811c4879c674a6e86ad3078b5ae05a513bdcd4736910504ca33a","67c28b06c2c6a725ad406428eb71f559e05773c07100065f58616deeae5c1974"],["ab324000ccd7d273e689d619be665d039693e374fb63497dc046cfdc3973ba27","40fbe9bcb5a684b77d453f8def17f2c8509869a7bbd4aeccc6efe76623ce6b10"],["5e1c7bdde2768043b536ee9442f4b6aa574761b4955e553bd8b96bad9a1e08b9","fd2864b6f9039ac638e7bce94a862f09329d074ad7f96b97bd9a159498e992ad"],["6aeca8a6f0a64aa4feb98b77197ddb347d0924e1e273dfbdfdf88179a5ae4f49","39905a495e6d1a9495d8e093bb63a391821b989072f25ebb382201704db9c0ef"]]
+          S=2**32
+          def slope(box,c,axis):
+              n=2*c+3;kn=np.r_[np.full(3,-c,dtype=np.int64),np.arange(-c,c+1),np.full(3,c,dtype=np.int64)]
+              d=kn[4:n+3]-kn[1:n];assert len(d)==n-1 and set(d)=={1,2,3}
+              sh=[1,1,1,1];sh[axis]=len(d)
+              # Common denominator 126*S. Expand the signed coefficient rounding radius.
+              arr=np.diff(box,axis=axis)*(30*c*(6//d)).reshape(sh)
+              widths=[4,4,4];widths[axis]=3
+              lo=hi=arr[tuple(slice(c,2*c+w-1) for w in widths)]
+              for a,w in enumerate(widths):
+                  lo=np.lib.stride_tricks.sliding_window_view(lo,w,axis=a).min(axis=-1)
+                  hi=np.lib.stride_tricks.sliding_window_view(hi,w,axis=a).max(axis=-1)
+              return lo-180*c,hi+180*c
+          def bounds(word,c):
+              n=2*c+3;idx=np.arange(n);fold=np.minimum(idx,n-1-idx);sg=np.sign(idx-(n-1)//2)
+              rounded=np.rint(word*S).astype('int64').reshape(3,c+2,c+2,c+2)
+              assert np.max(abs(rounded))<=24*S
+              box=rounded[:,fold[:,None,None],fold[None,:,None],fold[None,None,:]].transpose(1,2,3,0).copy()
+              for a in range(3):
+                  sh=[1,1,1];sh[a]=n;box[...,a]*=sg.reshape(sh)
+              lows=[];highs=[]
+              for i in range(3):
+                  lo,hi=slope(box,c,i);lows.append(lo);highs.append(hi)
+              l=np.stack(lows,axis=-1);h=np.stack(highs,axis=-1)
+              mag=np.maximum(-l,h);sym=np.maximum(-(l+l.swapaxes(-1,-2)),h+h.swapaxes(-1,-2))
+              ax=np.indices((c,c,c),dtype=np.int64)
+              # Integer comparison r_min^2 <= 1.805447^2; axes sign reflections do not change these bounds.
+              # Use Python-size integers for the constants, int64 for each product (max 3*24^2*2.1^2*10^12 < 2^63).
+              ok=2100000**2*(ax*ax).sum(axis=0)<=1805447**2*c*c
+              ds=np.maximum(mag.sum(axis=-1).max(axis=-1),mag.sum(axis=-2).max(axis=-1))
+              ss=sym.sum(axis=-1).max(axis=-1)
+              return int(ds[ok].max()),int(ss[ok].max()),int(ok.sum())
+          def up(q,n=10**6):return int(-(-q*n//1))/n
+          def main(level):
+              c=[6,12,24][level];A=[];rec=[];seams=[];unique={};prior=None;worst=[0,0]
+              for k in range(level*4,level*4+4):
+                  path=next(Path('ambient').rglob('ambient-%d.npz'%k));assert hashlib.sha256(path.read_bytes()).hexdigest()==DIGESTS[k][0]
+                  doc=next(Path('ambient').rglob('ambient-%d.json'%k));assert hashlib.sha256(doc.read_bytes()).hexdigest()==DIGESTS[k][1]
+                  held=json.loads(doc.read_text())['held']
+                  with np.load(path,allow_pickle=False) as z:t=z['t'];words=z['coeff'];assert int(z['cells'])==c
+                  if prior is not None:
+                      seam=float(abs(words[0]-prior).max());seams.append(seam)
+                  prior=words[-1].copy()
+                  for ti,word in zip(t,words):
+                      d,s,n=bounds(word,c);worst=[max(worst[0],d),max(worst[1],s)]
+                      rec.append([float(ti),d,s]);print('NATIVE_DERIVATIVE',k,float(ti),d,s,flush=True)
+                  for row in held:
+                      tt=row['t'];i=min(np.searchsorted(t,tt,side='right')-1,len(t)-2)
+                      a=(tt-t[i])/(t[i+1]-t[i]);u=(1-a)*words[i]+a*words[i+1]
+                      if tt not in unique:unique[tt]=u
+              times=sorted(unique);D=F(worst[0],126*S);sym=F(worst[1],126*S);one=F(1);switch=F(10**9)
+              # Published movie uses exact real interpolation of each stored training word; an optional saved held-time
+              # floating packet differs by <=1e-13 nm per coefficient and is covered by the next rounding reserve.
+              res=F('7.400849')+(one+F('7.400849')/switch)*(sym+D*D/switch)+F(1,10**8)
+              pack=Path('joined-ambient-%d.npz'%level);np.savez_compressed(pack,t=times,coeff=np.stack([unique[t] for t in times]),cells=c)
+              out=dict(level=level,world_cells=n,scheduled=len(times),dmax=worst[0],symmax=worst[1],den=126*S,
+                  gradient_nm_up=up(D),symmetric_nm_up=up(sym),metric_ppb_up=up(res),seam_coefficient_nm=seams,
+                  held_word_sha=hashlib.sha256(pack.read_bytes()).hexdigest(),per_knot=rec)
+              doc=Path('joined-%d.json'%level);doc.write_text(json.dumps(out,separators=(',',':'))+'\n')
+              print('JOINED_GLOBAL',level,json.dumps({k:v for k,v in out.items() if k!='per_knot'},separators=(',',':')),hashlib.sha256(doc.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          GLOBALAMBIENT
+          python -u enclose.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2479-joined-physical-field-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/joined-ambient-${{ matrix.part }}.npz
+            ${{ runner.temp }}/joined-${{ matrix.part }}.json
