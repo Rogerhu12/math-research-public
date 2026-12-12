@@ -1,5 +1,5 @@
 {
-  "entry": "r940_enclose_the_uniformizing_density_and_bound_the_marked_harmonic_registration_of_the_actual_two_section_conformal_reference.py",
+  "entry": "r940_move_the_actual_period_pressure_torus_with_the_two_complementary_rolling_ellipsoids_and_a_true_normal_correction.py",
   "programs": {
     "continue_from_the_accepted_three_sixteenths.py": [
       "@/r940_continue_the_third_accepted_physical_and_material_torus_step_using_its_recorded_direction_and_fixed_gram_tensor.py",
@@ -1933,20 +1933,16 @@
       "@/r940_change_the_selected_fully_rolling_harmonic_torus_by_resolving_four_anchored_flat_density_bands_on_its_actual_material_chart.py",
       "a74edf2c9fb30a5666f22e6c186529f1637c47d9"
     ],
-    "flat_potential_main.cpp": [
-      "@/r940_bound_the_material_conductivity_and_flat_potential_residual_on_every_cell_of_the_actual_static_conformal_metric.cpp",
-      "17c197091f99c0dc9639195918823ddd6c18a77e"
-    ],
-    "r940_enclose_the_uniformizing_density_and_bound_the_marked_harmonic_registration_of_the_actual_two_section_conformal_reference.py": [
-      "@/r940_enclose_the_uniformizing_density_and_bound_the_marked_harmonic_registration_of_the_actual_two_section_conformal_reference.py",
-      "9d69859e50899401719729a10aa39867327ce9e7"
+    "r940_move_the_actual_period_pressure_torus_with_the_two_complementary_rolling_ellipsoids_and_a_true_normal_correction.py": [
+      "@/r940_move_the_actual_period_pressure_torus_with_the_two_complementary_rolling_ellipsoids_and_a_true_normal_correction.py",
+      "218965735f976bb1b828524bac4d4dee09227d85"
     ]
   },
   "previous": [
     16608483279,
     "c75d3f28135f43fcd478dcdb51ff431db07835d9b5ceff8f788ccf3a0818ec13"
   ],
-  "subject": "Actual frozen two-section static metric and marked endpoint amplitude cost of the area-one harmonic registration",
+  "subject": "Apply a signed part of each rolling ellipsoid to the actual complete harmonic torus and fit its held full tensor",
   "additional_previous": [
     [
       16621292180,
