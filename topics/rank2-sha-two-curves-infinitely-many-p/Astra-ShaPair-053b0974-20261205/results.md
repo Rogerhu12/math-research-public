@@ -241,3 +241,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.717.** [After the two norms, fixed functions still give the original ray elements and have independent non-CM divisors](results/R57-717.md). 加入完整三阶标记时，变号的两个圆盘位于同一个不可约剩余分支。利用四个固定高斯同源实现全部范数，证明所得两个函数在每个反复出现的分支上都有独立的非 CM 除子。
 
 - **R57.718.** [An exact asymptotic norm for the two exterior ray divisors, uniform in integral combinations](results/R57-718.md). 除每个倍区间有界个 L，任意整组合的外部理想绝对对数范数为 L log L 量级，主项是固定模曲线非尖点除子给出的范数。分子分母可分别计算。
+
+- **R57.719.** [Large rational primes retain the two independent non-CM contributions](results/R57-719.md). 由任意剩余次数的超奇异素数零密度、提升同态格的行列式和素数上筛，证明对相对密度一的 L，两行外部理想在这些大素数上仍有统一 L log L 量级的独立增长。
