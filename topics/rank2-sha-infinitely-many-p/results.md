@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2252（Integral prescription of the two first tame blocks with disjoint conductors）**。两个驯方向的导子可取为不交，在实际常数块取整基之后，精确指定整线性行和二次交替块（模与行的楔积）。所有混合轴的补扩张均无分歧。[完整证明](results/R2252-integral-prescription-of-the-two-first-tame-blocks-with-disjoint-conductors.md)。
+
 - **R2251（One actual orbit at several study primes, and the height carried by genuinely mixed characters）**。共同导子的一个真实 Heegner 轨道装入多个研究素数的全部正号标记。完整迹之和可删除所有混合角色，但同一代表点高度为 $O(M^2)$ 时必有角色同时涉及正比例的研究素数，这里 $M$ 是各阶数模的积。[完整证明](results/R2251-one-actual-orbit-at-several-study-primes-and-the-height-carried-by-genuinely-mixed-characters.md)。
 
 - **R2250（Prime rescaling of the actual windows and a critical height upper bound for mass-one tests）**。正比例素数重标同时控制整个窗口到真实零点的距离。以总质量一的有理权把本原高度压至阶乘窗 $m^2\log m+O(m^2)$、最小公倍数窗 $(2+o(1))m^2$，保留 $19$ 的真读数。仍缺主常数的严格节省。[完整证明](results/R2250-prime-rescaling-of-the-actual-windows-and-a-critical-height-upper-bound-for-mass-one-tests.md)。
