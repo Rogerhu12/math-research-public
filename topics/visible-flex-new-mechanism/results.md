@@ -450,3 +450,5 @@
 - R940 已证明 [同饱和物的稠向高频权](results/R940-one-saturated-equilibrium-testing-superlacunary-directions-in-the-physical-octant.md) 热权和有限频截断同取极限，保真校准、a.e.焦饱和，焦质量小球下界沿列升至ch¹³ᐟ⁴。续排圆弧族。
 
 - R940 已证明 [同号焦饱和片含双向真圆弧带](results/R940-a-lipschitz-strip-of-actual-circles-on-a-one-sign-focally-saturated-patch.md) C¹,¹真管、实际G为C¹；固定一主率σ/R几乎处处，非球片则有双Lipschitz圆带，切向Lipschitz。用横向变分。
+
+- R940 已证明 [同一峰物排单号管带](results/R940-the-saturated-equilibrium-has-no-patch-with-one-fixed-active-sign-and-a-uniform-gap-in-the-other-curvature.md) 同权a.e.焦饱和，不能有开片一主率固定±1/R且另一有统一双号余量，即使仅C¹,¹；所有C²开片必半径R球片。续排混号。
