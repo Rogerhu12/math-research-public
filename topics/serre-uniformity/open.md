@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-split-primes-just-above-the-square-root-when-the-first-eighth-is-sparse**](results/R2119-split-primes-just-above-the-square-root-when-the-first-eighth-is-sparse.md) 已证明。若 D 的 1/8 次方以下每个固定正指数处原始理想数均有幂节省，则 √D 上方任意固定小指数区间都有满指数分裂素数，实际增强乘积 ≤D^{1/4+o(1)}。对超过四分之一次方的实际反序列，每个极限素数测度在归一化 (0,1/2) 都有正质量。用卷积对数在 2 的精确公式和加权三重交叠下界证明。
+
+低端分裂素数供应密集时，仍需证明 √D 上方有足够多的分裂素数或构造同等强度的其他短迹。四分之一次方界本身仍允许 D 无界。 利用早期分裂素数的不同配对同时限制复合范数的迹。并从有理双切的复退化寻找整 j 上的实际短点与秩限制。
+
 [**R2119-a-three-halves-pole-threshold-for-the-residual-rank-of-the-actual-contacts**](results/R2119-a-three-halves-pole-threshold-for-the-residual-rank-of-the-actual-contacts.md) 已证明。非整 j 的指定有理接触点中取 m=p^{1/2+o(1)} 个整数独立点，若模 p 秩 d=o(m)，则任何承载固定正比例高度的极点集至少含 p^{2−o(1)}/(d+1) 个素数。惰性极点总质量和无穷处质量分别至多 H(d+1)p^{−1+o(1)}。因而真极点数 ≤p^{3/2−ε} 时模 p 秩至少 p^{1/2−o(1)}。用 Bernoulli 正傅里叶级数的相邻奇偶次矩比较，允许任意多扭曲。
 
 残余秩小时仍能有很多分裂极点，秩大时缺少实际扭曲上的统一上界。整 j 没有有限极点供上述证明选取不同深度。 把同一个矩估计用于整点的复退化，先求有理接触第三投影的复解析首项及对 p 一致的余项。继续检查实际可变 Cartan 域的分裂素数供应。
