@@ -371,3 +371,5 @@
 - 2026-12-12 06:49:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 将旧索引、开口、日志的较早连续段保留在 notes，调整相对路径。继续全时改形与增广解。
 
 - 2026-12-12 06:51:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五闭球31.2 ppm](results/R940-five-whole-thick-spheres-sharing-the-middle-metric-at-31-2-ppm.md) 2549488叶全清，初径<2.98624、管≥0.298654、末标>.89643597268。精确带贯穿全钟，仍缺外盘跨隙。
+
+- 2026-12-12 06:53:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [平方径整球恢复](results/R940-a-squared-radius-equation-with-an-explicit-even-inverse-returning-the-physical-closed-spheres.md) 固定g每时一标量。角K误≤3e−7且偶对称则实Gram<1 ppm；更强用一次椭圆逆，管和两签亦归到标量。接真物。
