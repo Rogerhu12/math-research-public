@@ -47,3 +47,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.875.** [Split angular orbits, with an actual point for the derivative and a conjugate central value](results/R57-875.md). 对每个充分大分裂 p，正向导数与反向中心值在整组共轭下非零。固定模曲线点给原始系数格上的实际点，其轨道指数至多 p^((1+o(1))k) 乘反向中心值之积，k=φ(p−1)/2。
 
 - **R57.876.** [Integral control at all coefficient primes of the two split angular twists](results/R57-876.md). 两辅助簇的整个 Ш 有限，阶的乘积至多为整点指数乘 C^k，涵盖 p−1 是二次幂时的二进损失。原 Ш[p] 的维数至多为正向辅助簇 Ш 阶的 p 进赋值。
+
+- **R57.877.** [The reciprocal tame period and a uniform totient bound on both original Selmer dimensions](results/R57-877.md). 所有充分大的 p 同时有 s_{p,d}≤(1/4+o(1))φ(p−χ₋₄(p))≤(1/8+o(1))p。分裂处正向辅助簇整个 Ш 的阶至多 p^((1/4+o(1))φ(p−1))。两种分解型各有两行同时次线性的子列。
