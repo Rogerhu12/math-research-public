@@ -84,3 +84,20 @@ At 1,050 times and 20,535 material sites the upper relative eigenvalue changed f
 ## Full transition collars on the independent stationary comparison surface
 
 A separate movie used the previously fixed comparison tensor of the stationary three-layer torus. All 15 proposed time-dependent physical and material laws were evaluated at 1,216 times and 19,951 sites. The original spectrum on that grid was [.47120143,1.52889730]. The first change of the material coordinates gave [.43567498,1.52803407], and a combined physical and material trial gave [.44653560,2.00855860]. None lowered the larger of the two deviations from one. The previously attained physical movie was retained. [The tested fields and full comparison](https://github.com/Rogerhu12/math-research-public/actions/runs/48950937552/artifacts/16606794298), SHA-256 `7b80a0e48f6d5f2233dc203c8bc0accc4b0aec1469dc5a4dbd183ba88b051621`.
+
+## A continuum tensor test for the moving Gauss cap and its own initial metric
+
+Write the underlying cardinal world as $X_t=s_tY_t$ with positive scalar $s_t$ and let $g_t$ denote the metric of the actual supported surface. The support is zero away from its first collar. On that collar let $r$ be the certified rolling radius of $X_t$, and write the support radius tensor as $r C_t$. Since $dN=-S_t dX$ and $r\|S_t\|\le1$,
+$$
+ (1-\rho_t)^2s_t^2 dY_t^T dY_t\preceq g_t\preceq (1+\rho_t)^2s_t^2 dY_t^T dY_t,
+ \qquad \rho_t\ge\|C_t\|,\quad\rho_t<1.
+$$
+The actual initial tensor obeys these same estimates with $s_0=1$. For the cubic coefficient vector $a_0$ and the twelve normalized caps $a$, the proved spherical Hessian estimates give $\rho_0=2\sum |a_{0,i}|+\sum |a_i|$ with the coefficients expressed in physical units. The old cubic and added cap radii share the same original Gauss normal. One can take $\rho_t=\rho_0$ on the first raw knot interval and zero on the rest.
+
+On a covered interval write $s_-\le s_t\le s_+$. It suffices to prove positivity of the following two $2\times2$ matrices throughout that interval and each entire material cell:
+$$
+ s_-^2(1-\rho_t)^2 dY_t^TdY_t-(1-\epsilon)(1+\rho_0)^2dY_0^TdY_0,
+ \qquad
+ (1+\epsilon)(1-\rho_0)^2dY_0^TdY_0-s_+^2(1+\rho_t)^2dY_t^TdY_t .
+$$
+Here the nonconstant $g_0$ is the tensor of the supported initial immersion. The calibrated fixed material chart and the exact dyadic cardinal controls define both raw tangents. Directed power coefficients over each cardinal patch enclose these tangents on spatial subrectangles; convex interpolation of coefficients encloses every intermediate time. The Cholesky preconditioning at a box midpoint only selects an invertible comparison frame. Positivity in that frame is checked with outward intervals for all three entries. A successful complete cover gives the asserted uniform error; any unresolved box keeps that error unproved. The estimate permits improvements by changing either physical endpoint and then recomputing its associated $g_0$.
