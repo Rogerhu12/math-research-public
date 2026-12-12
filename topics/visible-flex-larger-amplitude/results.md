@@ -51,3 +51,5 @@
 - [R2459](results/R2459-one-fixed-material-characteristic-belongs-to-three-actual-times.md) 原球 x=.25 的同一材料方向在四钟二型严格正负正负，故至少三次渐近，R940 的至多双重前提不成立。
 
 - [R2502](results/R2502-ordered-chains-of-unmarked-images-suffice-for-full-time-fixed-input-refinement.md) 分胞半迹判据只须相邻无标号像单向距趋零，毋须统一时间连续模或同标号近基面。原时钟上恢复保初面的 C² 运动，谱误差 O(n⁻²)。
+
+- [R2447](results/R2447-spacetime-whitney-extension-of-physical-isometric-jets.md) 12,218 站位处切向喷精确等距，连续时空 Whitney 插值的独立测量峰 2.715039 ppb，短时尺度加重 Hessian 预算。
