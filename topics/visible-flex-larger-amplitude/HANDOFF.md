@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 5003f7732a6d0ce9e4bc549e1692d0179d21c09d
+Latest README comparison: 60492dfc2c7239ea5368046f6cd2ac8dc30df075
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -45,3 +45,5 @@ Latest README comparison: 5003f7732a6d0ce9e4bc549e1692d0179d21c09d
 [R2942](results/R2942-open-ruled-contact.md) 冻结初面时，严格下降若失效，某正钟存在双号开片，或单号沿直母线饱和的开片。只要求 C²，无需接触集可分层。
 
 [R2787](results/R2787-original-B36-entire-sphere-and-time-below-one-ppb.md) B 第 36 段全时空四次 >59.2772 ppb、八次 <.86592，恢复原有理本体后 .78152009<E<.87035。
+
+[R2946](results/R2946-twelve-poses-and-degree-sixteen.md) R2698 的同一度量上，十二个整球合格钟不动，全时真实最大值按 1、2、4、8、16 次连续严格下降。第 8 档另换有理插值可达全时 <183 ppb。
