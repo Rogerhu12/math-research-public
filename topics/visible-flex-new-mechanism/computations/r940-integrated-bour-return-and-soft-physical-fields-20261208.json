@@ -1,5 +1,5 @@
 {
-  "entry": "r940_complete_the_residual_material_time_cells_of_the_real_six_dimensional_projection_below_all_constant_original_scales.py",
+  "entry": "r940_change_the_real_rolling_spatial_matrices_in_both_directions_on_one_saved_full_static_material_tensor.py",
   "programs": {
     "continue_from_the_accepted_three_sixteenths.py": [
       "@/r940_continue_the_third_accepted_physical_and_material_torus_step_using_its_recorded_direction_and_fixed_gram_tensor.py",
@@ -1769,40 +1769,64 @@
       "topics/visible-flex-new-mechanism/computations/r940-identify-the-priced-product-reference-and-its-physical-coframe-step.py",
       "86eeecf56018939ab75f48a88e96a32ff59746e3"
     ],
-    "r940_solve_the_true_positive_scale_at_every_quarter_of_each_material_time_slab_on_the_complete_product_metric_torus.py": [
-      "@/r940_solve_the_true_positive_scale_at_every_quarter_of_each_material_time_slab_on_the_complete_product_metric_torus.py",
-      "624a858c5995bf15bb45438483ab4af5ae491e54"
+    "r940_enclose_the_entire_changed_product_metric_world_below_a_directed_global_peak_witness_on_its_real_predecessor.py": [
+      "@/r940_enclose_the_entire_changed_product_metric_world_below_a_directed_global_peak_witness_on_its_real_predecessor.py",
+      "211ee167ad3c4799ddaadbe3ec8ba819797ba4fc"
     ],
     "exact_product_metric_window.py": [
-      "@/r940_cover_a_physical_quintic_movie_against_two_fixed_integer_reference_sections.py",
-      "467861fcddf90483c318b4f767a65371e107230a"
+      "@/r940_enclose_the_true_spatial_matrix_and_reciprocal_scale_together_on_every_registered_quintic_material_cell.py",
+      "d68a455278baf014ef547ec05e809cd647611775"
+    ],
+    "actual_peak_world_identity.py": [
+      "topics/visible-flex-new-mechanism/computations/r940-identify-the-third-stress-half-step-with-a-complete-435-slab-rolling-radius.py",
+      "89663cdc1907f04df0f33befdd00161dd54ebebb"
+    ],
+    "rolling_spatial_ellipsoid.py": [
+      "@/r940_fit_a_time_dependent_full_spatial_metric_to_the_rescaled_product_torus_with_its_exact_global_rolling_radius_cone.py",
+      "f5d55bb857d479c3fa03705f622b3b5a3fdf55a3"
     ],
     "fixed_metric_rayleigh_witnesses.py": [
       "@/r940_enclose_the_entire_changed_product_metric_world_below_a_directed_global_peak_witness_on_its_real_predecessor.py",
       "e24ff59986176c749ca835232abb795015ea0ef6"
     ],
-    "r940_price_the_true_rational_projection_and_the_original_physical_torus_against_their_single_unchanged_tensor.py": [
-      "@/r940_price_the_true_rational_projection_and_the_original_physical_torus_against_their_single_unchanged_tensor.py",
-      "5219c935e243d392b528d72e9a4da5a682ad4836"
+    "r940_free_the_terminal_spatial_ellipsoid_on_the_fully_certified_third_stress_half_step_of_the_quintic_product_torus.py": [
+      "@/r940_free_the_terminal_spatial_ellipsoid_on_the_fully_certified_third_stress_half_step_of_the_quintic_product_torus.py",
+      "1aa6de2ecfdc757540aabc093a16259eb2bc8959"
     ],
-    "actual_peak_world_identity.py": [
-      "topics/visible-flex-new-mechanism/computations/r940-identify-the-returned-projected-quintic-world-with-both-original-material-reference-sections.py",
-      "914c1de5cc75a10776de8969f151616de5d203c1"
+    "r940_complete_only_the_1079_unresolved_true_torus_tensor_cells_after_releasing_the_terminal_spatial_ellipsoid.py": [
+      "@/r940_complete_only_the_1079_unresolved_true_torus_tensor_cells_after_releasing_the_terminal_spatial_ellipsoid.py",
+      "3de0352a4f5b1f4601e532db8f1b29067736fea4"
     ],
-    "r940_complete_the_residual_material_time_cells_of_the_real_six_dimensional_projection_below_all_constant_original_scales.py": [
-      "@/r940_complete_the_residual_material_time_cells_of_the_real_six_dimensional_projection_below_all_constant_original_scales.py",
-      "0a68eddc71f7cfc77c5cb5a44f446536cffd48cf"
+    "completed_free_terminal_matrix.py": [
+      "@/r940_identify_the_true_world_and_remaining_addresses_after_releasing_the_terminal_spatial_form.py",
+      "bb87c9cc52c2f37be11d25b4e837a82d4a3a69e4"
     ],
-    "completed_projected_body_window.py": [
-      "@/r940_identify_the_true_six_dimensional_projection_tensor_and_its_original_remaining_cells.py",
-      "204da646e2dec556f9508342130325c604883893"
+    "r940_fit_the_three_components_of_one_fixed_torus_metric_and_real_spatial_ellipsoids_of_the_certified_terminal_release.py": [
+      "@/r940_fit_the_three_components_of_one_fixed_torus_metric_and_real_spatial_ellipsoids_of_the_certified_terminal_release.py",
+      "b62dcb52150db664d568ce415d9f5be52b8abe63"
+    ],
+    "actual_free_terminal_driver.py": [
+      "@/r940_free_the_terminal_spatial_ellipsoid_on_the_fully_certified_third_stress_half_step_of_the_quintic_product_torus.py",
+      "1aa6de2ecfdc757540aabc093a16259eb2bc8959"
+    ],
+    "joint_spatial_and_material_tensor.py": [
+      "@/r940_fit_the_three_components_of_one_fixed_torus_metric_and_real_spatial_ellipsoids_of_the_certified_terminal_release.py",
+      "b62dcb52150db664d568ce415d9f5be52b8abe63"
+    ],
+    "r940_change_the_real_rolling_spatial_matrices_in_both_directions_on_one_saved_full_static_material_tensor.py": [
+      "@/r940_change_the_real_rolling_spatial_matrices_in_both_directions_on_one_saved_full_static_material_tensor.py",
+      "1ad59e8ad5eb0e108e2ac818cd85188fd794a677"
+    ],
+    "completed_three_component_metrics.py": [
+      "@/r940_bind_the_six_actual_static_metric_trials_without_changing_the_terminal_release_world.py",
+      "961ef444e24245a394bdadff332a90957e4afb56"
     ]
   },
   "previous": [
     16502885774,
     "bcc53ab880cd584a65b54abcb1a10d85c355dda8f0f3a1d2e9c38eb123e576ee"
   ],
-  "subject": "Compare an actual projected rolling torus with its fixed reference including the exact original-to-projected denominator conversion",
+  "subject": "Change the actual third stress half-step by a free terminal ellipsoid with its own rigorous signed witnesses and global rolling bound",
   "additional_previous": [
     [
       16510219091,
@@ -1861,12 +1885,16 @@
       "2ee72bb855324e511714bb9d9aa17bfcaf747291c870e10482cef14b6ba49d34"
     ],
     [
-      16612181861,
-      "0644546fcc1c7a5dc2b52df4dbe4076fa795649998901163f2f52755d9cf65a7"
+      16611738839,
+      "c06b7314b42c22a00e591ba912f977360e0727e74bcbe048c5c807cb4df1bc20"
     ],
     [
-      16614750063,
-      "f62e87b294ef10fc4c0292accfb1aef688fc15351d3ef21883ed9c36c5bdee87"
+      16613935435,
+      "2dec302dc40e18f433a9ddab0d52615c7dc088f4d69ff3dc6b7b343cc96a3775"
+    ],
+    [
+      16614733278,
+      "30816f76906ad3390d1a99d56667c553f6aa972aa43b20d4b24c93a138bdd15b"
     ]
   ],
   "restore_members": [],
@@ -1931,15 +1959,19 @@
     "16608359433": [
       "physical_coframe_and_stress_updates_on_a_fixed_two_section_metric_of_the_verified_quintic_torus.json"
     ],
-    "16612181861": [
-      "paired_physical_world_rotations_on_the_genuine_six_dimensional_product_metric_movie.json",
-      "accepted_exact_paired_world_rotations_and_their_original_frozen_endpoint_product_metric.npz"
+    "16611738839": [
+      "complete_separate_physical_tube_checks_for_the_retained_product_reference_stress_fields.json",
+      "accepted_full_contact_product_metric_and_quintic_spacetime_controls.npz"
     ],
-    "16614750063": {
-      "directed_point_comparison_and_complete_relative_metric_of_the_genuine_product_reference_physical_update.json": "directed_point_comparison_and_complete_relative_metric_of_the_genuine_product_reference_physical_update.json",
-      "continuous-joined-material-boxes-remaining.txt": "old-projection-boxes.txt",
-      "continuous-joined-material-tile-counts.txt": "old-projection-ledger.txt"
-    }
+    "16613935435": {
+      "free_terminal_spatial_form_on_the_changed_and_certified_third_stress_half_step.json": "free_terminal_spatial_form_on_the_changed_and_certified_third_stress_half_step.json",
+      "free_terminal_positive_spatial_forms_and_frozen_two_actual_original_torus_sections.npz": "free_terminal_positive_spatial_forms_and_frozen_two_actual_original_torus_sections.npz",
+      "continuous-joined-material-boxes-remaining.txt": "old-affine-boxes.txt",
+      "continuous-joined-material-tile-counts.txt": "old-affine-ledger.txt"
+    },
+    "16614733278": [
+      "three_component_static_material_metric_and_more_physical_world_ellipsoids_on_the_rolling_terminal_release.json"
+    ]
   },
   "actual_finished_parent": {
     "workflow_id": 445098604,

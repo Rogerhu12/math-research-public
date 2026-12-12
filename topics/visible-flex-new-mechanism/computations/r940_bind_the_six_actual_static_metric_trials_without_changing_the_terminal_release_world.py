@@ -1,0 +1,3 @@
+STATIC_RUN=48968504257
+STATIC_HASH='30816f76906ad3390d1a99d56667c553f6aa972aa43b20d4b24c93a138bdd15b'
+STATIC_REPORT='three_component_static_material_metric_and_more_physical_world_ellipsoids_on_the_rolling_terminal_release.json'
