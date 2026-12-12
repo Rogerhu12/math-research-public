@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2496（One height-bounded rational prime classifies every original finite depth throughout any finite study window）**。任意有限研究窗，同一枚高斯分裂有理素数无误标出两个固定原曲线全部真实有限深度平台。共同单坐标系数域度 $\le8D$，一次射线类取 $\log\ell\ll D\log(2Q)$。存在性允许最小正旗未知，逐深度可扫遍有限有界素数。[完整证明](results/R2496-one-height-bounded-rational-prime-classifies-every-original-finite-depth-throughout-any-finite-study-window.md)。
+
 - **R2495（One point-independent split ray prime gives the calibrated original ordinary digit in an exact finite group）**。在单字符域模 $r^3$ 预定射线类可取 $q\le\exp(O_F(r^2\log r))$，$E_1(\mathbf F_q)[r^\infty]=(\mathbf Z/r^2)^2$。原参考投影为阶 $r^2$ 生成元，原分子投影为它的 $rs$ 倍，$I_C'(0)/I_V(0)\equiv-(r-1)s\bmod r$。[完整证明](results/R2495-one-point-independent-split-ray-prime-gives-the-calibrated-original-ordinary-digit-in-an-exact-finite-group.md)。
 
 - **R2494（Reading a complete optimal Hilbert derivative from Frobenius counts without a class-number or orbit-degree denominator）**。大劈裂 $p$ 处 $E_{225}$ 完整 Hilbert 导数非零即 $\mathrm{Sel}_p$ 维二，去掉 $p\nmid h_F$。用射影 Frobenius 分离任意适格 $F$ 的整包，AS 扭覆盖计数给 $\sum a M_a(d)/d$，先作整数整除，亦容 $p\mid d$。[完整证明](results/R2494-reading-a-complete-optimal-hilbert-derivative-from-frobenius-counts-without-a-class-number-or-orbit-degree-denominator.md)。
