@@ -316,3 +316,21 @@ Apply [positive reconstruction](../results/R940-a-positive-reconstruction-of-all
 |48051|1152|0.00195401631|0.00195417269|0.990782215|0.990807247|0.0815962825|0.0553874835|0.996359406|
 
 On the last grid at the largest N the modified tensor and focal maximum samples are at $(t,v,\phi)=(1.00000000, 0.0347740000, 1.53430111)$ and $(0.386461868, 0.0598550000, 0.330406115)$. The last grid has positive margins in all four sufficient tests for every N from 144 in the table. In particular inverse reconstruction works on this spatial sample while the preceding physical disk still missed the sufficient focal bound. At N=85 the sufficient focal test fails here as well. No interval spatial enclosure is implied. These calculations use floating point and finite spatial grids.
+
+## Nonuniform physical chords chosen in a single orthonormal frame
+
+**Numerical evidence.** Sample the degree-18 physical position interpolant on the lattice $i/2160$. In the frame of the same central disk let $X,Y$ be the two $3\times 2$ endpoint differentials of a proposed physical chord, $L=I-X^TX$, $P=I-Y^TY$, $B=(X-Y)^T(X-Y)$. On each fifth $[u,v]$ of that chord, the middle Bernstein coefficient for the loss of metric is
+$$
+ (1-h)L+hP+(h-uv)B,\qquad h=(u+v)/2.
+$$
+Use the maximum eigenvalue on the search grid to select the next node by expansion and bisection with safety factor 0.946. This is a greedy heuristic with no claim of monotonicity or minimality. For each chosen chord, independently check all five middle coefficients and seven equally spaced positions including both ends on a shifted material grid. Reflect the first half in time with the usual quarter shift in material and inverse spatial rotation. The interpolation is of Cartesian positions, including the polar and waist terms.
+
+Use [script](https://github.com/Rogerhu12/math-research-public/blob/0a6f201a01c5a5b5d5cb8cfc82c3d4660233a164/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/0a6f201a01c5a5b5d5cb8cfc82c3d4660233a164/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48912640464. Input annulus/half-0.npz SHA-256 cfaec9eb745fab83e8235c5968d469f4013e6a941ac4bf03dbea0b625c0bc89c from archive 16587564723 SHA-256 c4c2c45b0ce1954768a1cfad3ce4f6ac37fec9dbef9da679c8b2bd8142b0ee81. Output archive 16590187303 SHA-256 ce1cf64cb683308af737987694d250cb39ab1081235ede95cfa7c5b1b0229a98, limits.json SHA-256 69e64eedc5900369693af6e1544e6932267fd384f4a60f7d498040f1337f054b. The last column uses $R=0.29887$.
+
+|nominal loss budget|half chords|sites|peak relative tensor|middle loss|focal ratio|
+|---:|---:|---:|---:|---:|---:|
+|0.002045|33|48848|0.00198688909|0.00200475380|0.989645116|
+|0.0022|30|48848|0.00212112777|0.00214252165|0.989824790|
+|0.00235|28|48848|0.00224910882|0.00228014124|0.990235888|
+
+For the first choice the lattice numerators are 0, 10, 41, 101, 147, 190, 220, 250, 285, 318, 351, 383, 414, 443, 471, 498, 526, 555, 583, 612, 641, 670, 700, 732, 763, 794, 827, 862, 897, 932, 967, 1007, 1052, 1080. The smallest sampled divided vertical and cylindrical margins exceed .07261 and .12050, respectively. The maximum initial radius on that grid is below 1.493553. The grid maximum of the five middle loss tests occurs on the short first-shoulder portion at time .08199074. A full interval enclosure is needed to use this as a whole-sphere result. This changes the time path without changing the central tensor.

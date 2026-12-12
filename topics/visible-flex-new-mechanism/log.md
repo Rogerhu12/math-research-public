@@ -455,3 +455,5 @@
 - 2026-12-12 01:40:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 [同刻体积差和三份真网格](results/R940-a-specified-common-witness-time-and-three-material-meshes-on-the-linked-disk-path.md) t=431/432标差>.8960395135、代数体积增>.0117691382；若初管.29866且嵌入则异像差>.0004764096。整时证在复查。 体积由15阶奇次独立积分，管半径推论已明确前提。
 
 - 2026-12-12 01:45:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[双峰修复后的正定恢复](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#all-four-positive-reconstruction-tests-on-the-corrected-degree-eighteen-motion) 48051材点，N=1152时谱.00195418、充分焦.990808，四检都过；尚缺空间包围。 调N筛最短可证时列。
+
+- 2026-12-12 01:45:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[同一中心的非匀物理弦](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#nonuniform-physical-chords-chosen-in-a-single-orthonormal-frame) 66整弦、48848材点，谱.00198690、中控损失.00200476、焦.989646；已接连续全域验算。 取精确镜像与2160分度数。
