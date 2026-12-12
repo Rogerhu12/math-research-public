@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-dyadic-class-separation-and-affine-rank-of-the-actual-bad-height-targets**](results/R2119-dyadic-class-separation-and-affine-rank-of-the-actual-bad-height-targets.md) 已证明。p≡1 mod8 时，将实际坏纤维的超奇异差识别为图 Jacobian 半周期，恢复模二图 Hecke 作用。实际二次 Chabauty 靶区分二类群平方比的逆序对，给 n/4 个仿射独立靶。p≡9 mod16 且 n≥8 时增强为 n/2 个仿射独立靶，其中 n 是 h(−4p) 的二部。
+
 - [**R2119-independent-initial-rows-of-the-first-brackets-by-short-words-and-residues**](results/R2119-independent-initial-rows-of-the-first-brackets-by-short-words-and-residues.md) 已证明。互补一阶 Rankin–Cohen 括号的前 c√(p/log p) 个正 Fourier 系数行模 p 线性独立。用扩张图将有限域两条有理差分升级成有理微分的群上恒等式，再由留数跳点的间距导出矛盾。
 
 - [**R2119-the-signed-denominator-character-and-the-odd-four-frame-parity-at-all-eisenstein-levels**](results/R2119-the-signed-denominator-character-and-the-odd-four-frame-parity-at-all-eisenstein-levels.md) 已证明。两符号域均为 Q(√−3) 时，规范化后所有已达层的线性比较角色之三次方恰为同一带符号的极点乘积的二次角色，只取阶为 2 模 4 的极点。由此无额外三次因子的四阶奇中心联合标记对任意分母、任意这些层均为负号。

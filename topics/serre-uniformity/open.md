@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-dyadic-class-separation-and-affine-rank-of-the-actual-bad-height-targets**](results/R2119-dyadic-class-separation-and-affine-rank-of-the-actual-bad-height-targets.md) 已证明。p≡1 mod8 时，将实际坏纤维的超奇异差识别为图 Jacobian 半周期，恢复模二图 Hecke 作用。实际二次 Chabauty 靶区分二类群平方比的逆序对，给 n/4 个仿射独立靶。p≡9 mod16 且 n≥8 时增强为 n/2 个仿射独立靶，其中 n 是 h(−4p) 的二部。
+
+坏纤维谱靶已能分辨二进类群信息；仍须将辅助处的真实解析缺陷与这些独立靶逐一比较。该秩可能随二类群而小。 检验完整整数图 Hecke 作用，并考察紧型约化时用 CM 迹的二挠特化读取各尾部分量。
+
 [**R2119-independent-initial-rows-of-the-first-brackets-by-short-words-and-residues**](results/R2119-independent-initial-rows-of-the-first-brackets-by-short-words-and-residues.md) 已证明。互补一阶 Rankin–Cohen 括号的前 c√(p/log p) 个正 Fourier 系数行模 p 线性独立。用扩张图将有限域两条有理差分升级成有理微分的群上恒等式，再由留数跳点的间距导出矛盾。
 
 周期判据中的 Bernoulli 向量有初段独立的 Hecke 平移，尚无全长循环性。原角边的高阶变形也未消去。 考察是否能用原始周期系的特征条件控制长支撑关系，继续研究对有理点有效的二进局部高度方程。
