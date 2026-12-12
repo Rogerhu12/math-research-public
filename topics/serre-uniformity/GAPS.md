@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-the-eisenstein-sign-is-forced-with-polynomial-separation-from-every-other-sign**](results/R2119-the-eisenstein-sign-is-forced-with-polynomial-separation-from-every-other-sign.md) 已证明。非立方二次过渡时删去所有 M=Q(√−3) 层后，M 必为其余至少三个实际商域的奇乘积，其他非平凡组合导子≥T^(5/7+a)，非恒等负层积≥T^(3/7+a)。前三组之外仍有 P^a 总权。
+
+M 的负号需要三挠四循环或其他检验，三循环乘积全在其核内，须弥补这一个符号。
+
 [**R2119-a-small-conductor-relation-among-actual-rotation-signs-at-transition**](results/R2119-a-small-conductor-relation-among-actual-rotation-signs-at-transition.md) 已证明。非立方 VT=P^(2+o(1)) 迫所有实际商域生成的群中有非平凡二次字符的导子 P^o(1)，允许无界秩。用三循环乘积作正下界，仅对非主项求和。
 
 该字符可能是多个实际符号的乘积或爱森斯坦符号。需控制其支撑中的小权字段。

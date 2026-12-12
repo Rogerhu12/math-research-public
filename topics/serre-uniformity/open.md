@@ -1,80 +1,8 @@
 # 尚未完成的 Serre 一致性问题
 
-[**R2119-a-small-conductor-relation-among-actual-rotation-signs-at-transition**](results/R2119-a-small-conductor-relation-among-actual-rotation-signs-at-transition.md) 已证明。非立方 VT=P^(2+o(1)) 迫所有实际商域生成的群中有非平凡二次字符的导子 P^o(1)，允许无界秩。用三循环乘积作正下界，仅对非主项求和。
+[**R2119-the-eisenstein-sign-is-forced-with-polynomial-separation-from-every-other-sign**](results/R2119-the-eisenstein-sign-is-forced-with-polynomial-separation-from-every-other-sign.md) 已证明。非立方二次过渡时删去所有 M=Q(√−3) 层后，M 必为其余至少三个实际商域的奇乘积，其他非平凡组合导子≥T^(5/7+a)，非恒等负层积≥T^(3/7+a)。前三组之外仍有 P^a 总权。
 
-该字符可能是多个实际符号的乘积或爱森斯坦符号。需控制其支撑中的小权字段。 排除全部质量集中在三个字段及小导子单字段，继续压缩允许的符号分布。
-
-[**R2119-products-of-three-cycle-primes-in-every-logarithmic-interval-above-the-cubic-threshold**](results/R2119-products-of-three-cycle-primes-in-every-logarithmic-interval-above-the-cubic-threshold.md) 已证明。任意非立方 j 的三循环素数平方自由乘积，在 T²≤H^u 的每个固定窗 (H^u,H^v) 都有固定正倒数质量，可删多项式支撑。用极限支撑最小元上的圆周加法。
-
-未控制这些乘积的所有商域符号。大导子频率可用 Burgess，小导子频率仍可能改变目标符号。 对八面体正级数剔除全部大导子扭，强迫小导子二次关系。
-
-[**R2119-one-weight-and-the-exact-supersingular-value-of-the-split-trace-form**](results/R2119-one-weight-and-the-exact-supersingular-value-of-the-split-trace-form.md) 已证明。全部普通迹只需权 p+1 的单个 Z_h^*。两种符号的半整权尖点形式在超奇异集上的限制各自单射，并求出普通迹形式的精确取值。
-
-要证明权 p+1 的 Hecke 迹对 Cauchy 矩阵检测充分，仍需排除非零共核。 比较惰性与普通限制，继续三循环素数乘积的对数区间覆盖。
-
-[**R2119-octahedral-power-saving-with-a-small-cubic-resolvent-conductor**](results/R2119-octahedral-power-saving-with-a-small-cubic-resolvent-conductor.md) 已证明。由三次域上 Hecke 次凸性和所有二次扭的导子互补，非立方任意分母及任意多商域 P²≪(10+VT)^(1−c)(2T)^C，故 VT≤P^(2+b) 迫 T≥P^a。
-
-基域判别式的多项式损失仍留下 P^a≤T≤P^(1−c)，还须处理任意大导子及单个大素数。 继续研究变动商域和普通、惰性两张半整权迹映射的核。 终端断线已恢复，回到部分克隆推送。
-
-[**R2119-a-split-trace-form-and-a-linear-ordinary-discriminant-test**](results/R2119-a-split-trace-form-and-a-linear-ordinary-discriminant-test.md) 已证明。普通 CM 迹的导数为权 2p+3/2 的四级加空间尖点形式，判别式只需 D≤p。故惰性一阶核强迫所有普通迹消失对每个 p>37 成立。
-
-惰性与普通迹都已是同权线性范围的有限检测，尚需证明二者共同消失迫使 f 为零。 在同一半整权空间比较两张迹映射的 Hecke 特征子空间与核。
-
-[**R2119-strict-separation-of-the-ternary-and-quartic-radicals-at-transition**](results/R2119-strict-separation-of-the-ternary-and-quartic-radicals-at-transition.md) 已证明。非立方任意分母，VT≤P^(2+b) 迫 T≤P^(1−c)、V≥P^(1+c)。每个非 M 系数 r 均有 T≤r^(4/3)P^(2/3−c)，只有三个非 M 域则 T≤P^(7/9−c)。
-
-纯三次分歧根基 T 仍可能在 P 的两个正幂之间，V 主导时如何防止多场并存未知。 用二面体诱导的次凸界与小导子符号的同时控制缩小过渡区间。
-
-[**R2119-fixed-cm-reduction-test-for-all-poles-and-rational-cm-contacts**](results/R2119-fixed-cm-reduction-test-for-all-poles-and-rational-cm-contacts.md) 已证明。固定 CM 秩一商的共同约化检验不需要未知 Mordell–Weil 格指数。所有极点或与有理 CM 点碰撞的好素数须共享足够多 Hecke 因子，两种情形的必要秩分别至少 p^(1/8−1/(16√e)−o(1))、p^(3/8−o(1))，后者要求 p 顶点不同。
-
-在指定 Frobenius 集内有指数相对密度上界，仍需迫使实际极点或 CM 接触包含不能通过检验的素数。 研究如何把普通小素数、Hecke 轨道与 CM 接触检验联结，并继续处理三模四旋转域。
-
-[**R2119-one-common-field-for-all-one-mod-four-coefficients-at-the-quadratic-transition**](results/R2119-one-common-field-for-all-one-mod-four-coefficients-at-the-quadratic-transition.md) 已证明。对 r≡1 mod 4，W(g)≪(rV)^(1/4+ε) 对一切固定 K_r 的符号成立。非立方 VT≤P^(2+b) 时每个该类 r≥TP^c 且共享唯一商域。
-
-余下至少两个宏观字段只含 3 mod 4 系数，其二次 Hecke 因子的判别式损失需进一步消去。 结合三模四的二面体正级数与补符号探针，并推导多场限制。
-
-[**R2119-dihedral-positive-series-for-all-signs-over-a-three-mod-four-field**](results/R2119-dihedral-positive-series-for-all-signs-over-a-three-mod-four-field.md) 已证明。任意 j、r≡3 mod 4、K 为该实际商域时，任意固定 K 的符号 g 的负层积满足 W(g)²≪rV D_K^(−1/4)(rV)^ε。取射影旋转满二部角与两个有理因子。
-
-仍需校正 K 本身的负号，或消除辅助系数成本，并说明导子增长如何给出绝对异常素界。 将同一不等式和原三次探针合用，并利用小导子负号及共同 CM 约化。
-
-[**R2119-three-distinct-moving-fields-at-a-quadratic-transition**](results/R2119-three-distinct-moving-fields-at-a-quadratic-transition.md) 已证明。非立方任意分母，VT<P^(2+b) 时至少三个不同的实际商域各有 P^a 的层，类数均大于一。以最大组作负号筛种子，尾项二矩强迫第三组。
-
-三块并不自动给出足够多独立符号，需统一控制其余符号的总量及分布。 研究有理二次扭因子节省与所有小导子符号的同时校正。
-
-[**R2119-legendre-polynomial-and-residue-matrices-for-split-traces**](results/R2119-legendre-polynomial-and-residue-matrices-for-split-traces.md) 已证明。全部普通 CM 消失等价于有限组 Legendre 多项式系数矩阵的迹消失，最高权可化为超奇异参数差与商映射计数的显式线性式。
-
-需证明这些矩阵的迹约束对 f/H 的所有极点留数分离，或识别共核并结合惰性投影。 用计数矩阵与 Frobenius 的对称分解分析留数共核。
-
-[**R2119-one-gaussian-test-and-the-odd-triple-width-radical**](results/R2119-one-gaussian-test-and-the-odd-triple-width-radical.md) 已证明。奇阶极点令二挠符号独立，单个 Gaussian 素数检验给 dT^(1−2η)≫P^(4−ε)，任意非立方 VT·O₃^δ 严格超二次。
-
-近二次过渡迫使 3 mod 6 阶极点根基 O₃≥P^(4η−o(1))V^(1−2η)，尚需去掉这类分母的贡献。 以真实大商域作质量筛种子并研究角向矩阵的非退化性。
-
-[**R2119-strict-quadratic-growth-of-the-binary-discriminant-times-the-ternary-radical**](results/R2119-strict-quadratic-growth-of-the-binary-discriminant-times-the-ternary-radical.md) 已证明。对任意非立方 j，一切实际异常素数完整层数之积 P 均满足 d₂T≍VOT≫P^(2+b)，b 绝对正。整 j 时即 VT，无商域数目、深度占比或类数限制。用两个三循环素数补齐二挠符号。
-
-该根基仍随 j 无界；非整还计入所有奇极点。立方时实际三次分割角色退化。 有奇极点时利用实际商域在该处全部不分歧来省去第二个素数，并考察立方的独立替代输入。
-
-[**R2119-a-positive-proportion-at-one-moving-field-at-the-octahedral-transition**](results/R2119-a-positive-proportion-at-one-moving-field-at-the-octahedral-transition.md) 已证明。非立方任意分母，VT≥P^(2+b) 或必有类数大于一的实际商域承载 P^a。整 j 或奇极点根基≤P^a 时可指定为二挠号域与高斯域的合成中唯一可能的非高斯虚二次域。
-
-在临界指数上还不能排除某个变化商域承载固定比例和其余分散层并存。 比较诸层能否在短真迹正素数上同时有偏，特别是二挠号域给出的非高斯虚二次域。
-
-[**R2119-strict-fourth-power-for-every-nontrivial-sign-over-the-eisenstein-field**](results/R2119-strict-fourth-power-for-every-nontrivial-sign-over-the-eisenstein-field.md) 已证明。任意商域符号乘积 λ 在爱森斯坦域非平凡，则 D_λ T≫W_λ^(4+b)，W_λ 是该域上 λ 为负时其余负号完整层的最小乘积，b 绝对正。可按任意符号子空间取几何平均。
-
-该下界仍以商域导子及非立方接触为输入，很多独立小层可能只各自付出很少。 把有正倒数质量的三循环素数与有理整数二矩结合，处理所有层都分散的情形。
-
-[**R2119-two-level-four-moment-forms-test-all-ordinary-cm-traces**](results/R2119-two-level-four-moment-forms-test-all-ordinary-cm-traces.md) 已证明。普通 CM 迹的奇偶 Frobenius 矩各自形成 Γ₀(4) 尖点形式，和为一级。f/H 在两椭圆点为零时，全分裂判别式的普通迹消失等价于 D<2p(p+1) 的本原迹消失。
-
-这一有限测试仍未证明对每个充分大的 p 都能恢复来源 f。 研究低权及 Γ(2) 上 Cartier 迹的特殊值，对照第一提升惰性迹的核。
-
-[**R2119-recover-all-ordinary-cm-traces-by-level-two-markings**](results/R2119-recover-all-ordinary-cm-traces-by-level-two-markings.md) 已证明。在完整二挠标记上以同源模二迹区分奇偶，任意 n（包括偶数）的算子迹给出分开的 Frobenius 矩。权仅需 4,6,…,p+1，按判别式三角反演即等价于全部普通 CM 迹消失。
-
-仍需让这些标记上的迹约束作用到单个 f，并给出一致的非消失机制。 在 Γ(2) 区分奇偶两类对应的级数上证明固定权模性，给出反向检验的有限界。
-
-[**R2119-real-product-character-of-two-moving-noneisenstein-rotation-fields**](results/R2119-real-product-character-of-two-moving-noneisenstein-rotation-fields.md) 已证明。非立方且任意两个不同的非爱森斯坦实际域，VT 比两组全部层数乘积的 5/2 次幂多固定正幂。整 j 或两组极点全双深时超过 14/5。实乘积角色只付自身导子。
-
-两域结论不要求前导域固定，但不能将每对的约束直接乘出任意多域的同一指数。 对所有合成符号同时应用实角色方法，计入公共分歧在不同乘积中的消除。
-
-[**R2119-all-split-cm-traces-vanish-under-the-inert-first-lift-hypothesis**](results/R2119-all-split-cm-traces-vanish-under-the-inert-first-lift-hypothesis.md) 已证明。对充分大 p，U_f 的惰性 CM 迹全零迫使 R=f/H 的全部普通 CM 迹全零，不限判别式。四对权的组合消去任意阶相切，以二进同源在首个非零位置导出矛盾，遂得所有权全部 Hecke 算子的迹正交。
-
-尚须从普通迹和惰性一阶迹全零恢复 f，特别是本征线上普通投影的对角配对。 将迹正交写成各 Hecke 本征方向的显式系数式，寻求非退化性。
+M 的负号需要三挠四循环或其他检验，三循环乘积全在其核内，须弥补这一个符号。 以低代价三循环乘积限制符号秩，并检测四循环在临界窗的质量。
 
 ## 1. 对全部实际曲线给出全局排除
 
@@ -225,3 +153,5 @@ B2 已有[判别式下界](results/R2119-a-uniform-four-cycle-prime-and-discrimi
 [此前逐条记录和开放项索引](open-before-the-gaussian-period-meets-every-nongaussian-residual-block-o-20261212.md)。
 
 [此前逐条记录和开放项索引](open-before-all-split-cm-traces-vanish-under-the-inert-first-lift-hypoth-20261212.md)。
+
+[此前逐条记录和开放项索引](open-before-the-eisenstein-sign-is-forced-with-polynomial-separation-fro-20261212.md)。
