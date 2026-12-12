@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：308d333cb993310105e840c0d843476fbfc63925
+最近读过的提交：c1818d90aa04cd4e262223dfcd134f8193a8de4f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2358–89 对密度一研究素数证明实际联合环类元最低次数恰为
 
 ## 新增数学结论
 
-### R2373：Critical Hankel rigidity and a boundary energy obstruction for the compatible rotation equation
-
-代数坐标有固定公分母的源若满足 $\sum_{j\le m}j|[z^{6j}]A|^2=o(m)$，则 $A/U$ 有理。相容旋转方程仍可令各源分别仅一个代数系数有分母，且除有限源外首项整。将有限回缩推广至亚纯截面，证明这些解的总加权边界能量不为 $o(m)$，尤其不可能在单位圆上总平方可和。[完整证明](results/R2373-critical-hankel-rigidity-and-a-boundary-energy-obstruction-for-the-compatible-rotation-equation.md)。
-
 ### R2374：The center and the degree of the normal closure of small divided points recover the subgroup of usual classes
 
 固定底域 $F_0=K^{ab}$ 添加全部旧点的全部除点。实际独立小纤维点再取除点的合成域相对次数恰为 $(\prod n_i)|\langle z_i\rangle|$，正规闭包的中心与所选通常类子群对偶。全层次数除去纤维次数读出整个 $\Sha[p^m]$ 的阶。[完整证明](results/R2374-the-center-and-the-degree-of-the-normal-closure-of-small-divided-points-recover-the-subgroup-of-usual-classes.md)。
+
+### R2375：Integral corestriction lifts of the full elliptic Selmer group to every prescribed finite precision in a ring class tower
+
+任给精度 $m$，可选无限初等环类塔使全体 $a\le m$ 的通常 $\operatorname{Sel}_{r^a}$ 在各层为底层整系数诱导，保留全部有限因子、反射有理部分和固定范数核精确长度。群环过滤及有限平移差分给齐次选取。[完整证明](results/R2375-integral-corestriction-lifts-of-the-full-elliptic-selmer-group-to-every-prescribed-finite-precision-in-a-ring-class-tower.md)。
