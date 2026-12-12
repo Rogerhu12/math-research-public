@@ -25,3 +25,5 @@
 - [R2754](results/R2754-seven-continuous-material-spheres-on-the-common-initial-perturbation.md) R2698 同一初面和同一诱导度量通过七个整球，包括首个正钟、.622、.697、.703125、.972。四个达到 .0066 ppb 的单钟余量。
 
 - [R2679](results/R2679-opposite-initial-perturbations-reduce-the-old-b-contact-but-create-a-larger-negative-contact-at-time-0972.md) 在原 B 的 .972 钟，反向初面求解后配平初面能改善旧接触，但出现更大的新负接触，三张峰值均超过 .022 ppb。
+
+- [R2292](results/R2292-the-fixed-original-movie-has-full-time-relative-metric-error-below-4337335-ppb.md) R2151 原球全时上界 4.33733415 ppb，端点不动的实伸缩全时上界 4.32862769 ppb。两个上界不判定实降。末四分之一仅剩负肩部十一盒。
