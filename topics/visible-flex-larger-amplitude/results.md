@@ -77,3 +77,5 @@
 - [R2433](results/R2433-a-physical-collar-can-pay-the-parabolic-metric-residual-in-its-own-asymptotic-coordinates.md) 整条材料圈上恢复三项度量。在非特征弧上可让新实物的自身 K 为零，指定横导，并让一阶残差湮灭新核线。
 
 - [R2414](results/R2414-full-parabolic-circle-closure-with-all-six-rigid-periods-and-second-metric-jets.md) 负曲率圆盘有秩一边界时，边上零线至少两次切向。对相近的同零圈度量，用任意一个非特征短弧的六个控制闭合曲线与标架，整圈三项度量误差同时为 O(n³)，容许全部切向点。
+
+- [R2418](results/R2418-the-first-transverse-curvature-equation-through-all-simple-null-tangencies.md) 在 R2414 的整圈闭合中，核线简单相切时逐点匹配斜率与二阶导，消除两次除法相容条件。整圈连同相切点精确匹配法向曲率导数，三项度量误差为 O(n⁴)。
