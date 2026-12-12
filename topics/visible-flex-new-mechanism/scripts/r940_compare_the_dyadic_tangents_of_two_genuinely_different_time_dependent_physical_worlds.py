@@ -30,11 +30,13 @@ def comparison(Y,X,yd,xd,ref,rd,w,c,f,fd,L,eta,cpp_file,scale=F(1)):
     if min(scale.numerator,scale.denominator)<=0 or max(scale.numerator,scale.denominator)>=2**52:raise ValueError('scale must be a pair of exactly representable positive integers')
     native=native.replace('SCALE_NUM',str(scale.numerator)+'.0').replace('SCALE_DEN',str(scale.denominator)+'.0')
     addition=r'''
-    read_logfactor();
+    if(shears.size()!=4)return 14;
     ifstream diff("new-minus-old-exact-world.f64",ios::binary);Grid dd{5,nx,ny,3,nt,{}};
     read_values(diff,dd.c,size_t(nt)*nx*ny*3);
-    if(diff.peek()!=ifstream::traits_type::eof()||shears.size()!=4)return 14;
+    if(diff.peek()!=ifstream::traits_type::eof())return 15;
     shears.push_back(std::move(dd));
+    read_logfactor();
+    if(shears.size()!=6||shears[4].dim!=3||shears[4].nt!=nt||shears.back().dim!=1||shears.back().nt!=1)return 16;
 '''
     try:
         h.write_text(native);cpp.write_text(cs.replace(key,key+addition))
