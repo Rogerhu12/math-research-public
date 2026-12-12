@@ -1,0 +1,97 @@
+{
+  "fullBounds": {
+    "initialDiameterUpper": 2.650501133618715,
+    "initialHalfChord": [
+      0.8961562754351641,
+      0.8964964768618519
+    ],
+    "finalHalfChord": [
+      1.7259627651130143,
+      1.7266999446739324
+    ],
+    "reach": 0.27025899999999986,
+    "totalAbsoluteCenterTurn": [
+      3.119999999999998,
+      3.120000000000002
+    ],
+    "globalNormalDiskJacobianLower": 0.012189873417720263,
+    "registeredTwoSignedLower": 0.3129469660398508,
+    "unmarkedLower": 0.15118356042978406,
+    "centerShear": 0.48766122857647776,
+    "armShear": 0.4732851985559579,
+    "metricErrorUpper": 0.23689031734385402,
+    "quadratureIntervalsPerCurvatureBlock": 4000
+  },
+  "physicalSections": [
+    {
+      "t": 0,
+      "relativeInitial": 0,
+      "focus": 0.9994785502958775,
+      "ordinary": 0.9994785502958757,
+      "staticMetric": 0.23686667602326258,
+      "fixedTensor": 0,
+      "areaDensityRelative": 0,
+      "traceDifference": 0,
+      "gaussDifference": 0,
+      "endpointHalfChord": 0.8963270480087779,
+      "middleCenterTetrahedronSixVolume": 0,
+      "orderedPairs": 3332450
+    },
+    {
+      "t": 0.135,
+      "relativeInitial": 0.06802956817377956,
+      "focus": 0.9994785502958776,
+      "ordinary": 0.9994785502958811,
+      "staticMetric": 0.18651197695652086,
+      "fixedTensor": 1.3633250073568498e-13,
+      "areaDensityRelative": 8.881784197001252e-16,
+      "traceDifference": 2.1316282072803006e-13,
+      "gaussDifference": 7.762679388179095e-13,
+      "endpointHalfChord": 0.9266498826296393,
+      "middleCenterTetrahedronSixVolume": 1.0309688271305433e-9,
+      "orderedPairs": 3332450
+    },
+    {
+      "t": 0.47,
+      "relativeInitial": 0.25693717915760045,
+      "focus": 0.9994785502958774,
+      "ordinary": 0.9994785502958842,
+      "staticMetric": 0.059309389059243565,
+      "fixedTensor": 2.546556715499193e-13,
+      "areaDensityRelative": 8.881784197001252e-16,
+      "traceDifference": 3.5571545708990016e-13,
+      "gaussDifference": 1.2954082251326327e-12,
+      "endpointHalfChord": 1.1956997438380272,
+      "middleCenterTetrahedronSixVolume": 3.584669026367114e-9,
+      "orderedPairs": 3332450
+    },
+    {
+      "t": 0.81,
+      "relativeInitial": 0.4805900033591838,
+      "focus": 0.9994785502958841,
+      "ordinary": 0.9994785502958824,
+      "staticMetric": 0.16513860237646694,
+      "fixedTensor": 2.180894353998042e-13,
+      "areaDensityRelative": 8.881784197001252e-16,
+      "traceDifference": 6.137312880127865e-13,
+      "gaussDifference": 2.234656903965515e-12,
+      "endpointHalfChord": 1.5523703902560262,
+      "middleCenterTetrahedronSixVolume": 6.16073062265069e-9,
+      "orderedPairs": 3332450
+    },
+    {
+      "t": 1,
+      "relativeInitial": 0.6207740340545854,
+      "focus": 0.999478550295884,
+      "ordinary": 0.9994785502958844,
+      "staticMetric": 0.23686667602326306,
+      "fixedTensor": 3.0982161280945775e-13,
+      "areaDensityRelative": 6.661338147750939e-16,
+      "traceDifference": 5.990763440877345e-13,
+      "gaussDifference": 2.177813485104707e-12,
+      "endpointHalfChord": 1.7263321209494384,
+      "middleCenterTetrahedronSixVolume": 7.589190750356399e-9,
+      "orderedPairs": 3332450
+    }
+  ]
+}
