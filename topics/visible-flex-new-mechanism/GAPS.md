@@ -8,7 +8,7 @@
 
 [六层物的真测地扇与有号曲率](results/R940-three-geodesic-sides-and-the-difference-of-the-actual-radial-curvatures-control-the-whole-spherical-material-triangle.md#a-joint-physical-and-geodesic-change-with-a-frozen-initial-target)在固定初形下8个联合物步，独立9姿全扇谱由[.02164,19.25156]变为[.04004,17.26109]，有号曲率矩峰.9081131→.7918784。保守初径所给半径的采样焦达1.036645，尚欠自身全时管。
 
-[五闭姿9.6 ppm](results/R940-five-entire-thick-spheres-at-9-6-ppm-by-two-levels-of-physical-position-cubics.md)已在同一中心度量和2552256叶胞上全域严证；真闭时间隙、1 ppm和固定输入精化仍待。
+[五闭姿9.6 ppm](results/R940-five-entire-thick-spheres-at-9-6-ppm-by-two-levels-of-physical-position-cubics.md)已在同一中心度量和2552256叶胞上全域严证；真闭时间隙、1 ppm和固定输入精化仍待。 [固定中姿的三整弧与三镜网](results/R940-positive-diagonal-world-scales-match-both-whole-mirror-meridians-and-the-marked-equator-to-the-fixed-middle-sphere.md)同时解两经线和四分之一腰线的三个正世界尺度；反射交点的相容二喷产生固定六标的全局正材图，在整镜网上精确匹配三个度量分量。五姿9.6 ppm原物的640扇独算，单靠移材顶点未改善盘内峰；各八分球内仍须修正。
 
 [118段闭球全时914 ppm](results/R940-a-complete-thick-sphere-motion-on-118-affine-intervals-at-914-ppm.md)已在同一物全时严证D₀<2.98712、管≥.298725。当前仍须到1 ppm及冻结输入精化。
 
