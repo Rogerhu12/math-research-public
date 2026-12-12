@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1f296fe20b52255cc745fdfabdde922eb64332ad
+最近读过的提交：92edccf0ecc38ccea2cb0ebcf94477003a128641
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2301：A compatible regulator scalar and exact horizontal Fourier tests for the whole usual primary group
-
-局部有限—奇异映射与 Weil 配对给出 $c_p\in\mathbf Z_p$，$v_pc_p=h_p$，各深度同一原根对归一真矩取回其投影。得到所有 $p^e$ 相位的共同截点精确乘积 Fourier 公式和两点行列式分布。用两有理点模 $q$ 的轨道频率决定的可终止 $X(B)$，将任意稀疏、长度无界的通常有限素数无穷性化为各尾段真相位偏离一。[完整证明](results/R2301-a-compatible-regulator-scalar-and-exact-horizontal-fourier-tests-for-the-whole-usual-primary-group.md)。
-
 ### R2302：Three integral strict marks force exponentially many central ideal classes in each small weight
 
 若有三条独立整严格类，在相对密度一的普通研究处，所有 $m$ 在原 $F[m]$ 上构造处处未分歧、连通处全裂的相容整 Lie 商。直到 $\sqrt p/(\log p)^a$，第 $j-1$ 层普通类群在 $j$ 权的真商含至少 $2\,\mathrm{Witt}_j(2)$ 条满阶线，原底层同权类群为零。[完整证明](results/R2302-three-integral-strict-marks-force-exponentially-many-central-ideal-classes-in-each-small-weight.md)。
@@ -41,3 +37,7 @@
 ### R2303：A Bernoulli difference for all ordinary centers and the separated dilations of the original theta section
 
 三进剥离 $B_n-B_{n_0}$ 在全部惯性处逐位消去，得到所有普通处原导分母的精确阶、完整前缀跳点和有限主部素数计数极限。复变换完整热型为 $\kappa/l^2$、修正项阶至多 $6/7$。另有双 Bernoulli 单矩的平方分母层同时标出两型主角。[完整证明](results/R2303-a-bernoulli-difference-for-all-ordinary-centers-and-the-separated-dilations-of-the-original-theta-section.md)。
+
+### R2304：Every usual primary class is the sole residue of a degree-three class on one explicit K3 double plane
+
+固定 $389\mathrm a1$ 的显式 K3 双平面有无穷单节点除子，正规化是原曲线。充分大且无局部 $p$ 挠时，每个通常类的归一 Brauer 像恰为一个三次函数域类的唯一素除子剩余，核迹为零，除固定坏处和 $p$ 外竖直不分歧，整 Tate 塔兼容。所有数域闭点都漏掉这些剩余。[完整证明](results/R2304-every-usual-primary-class-is-the-sole-residue-of-a-degree-three-class-on-one-explicit-k3-double-plane.md)。

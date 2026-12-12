@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2304（Every usual primary class is the sole residue of a degree-three class on one explicit K3 double plane）**。固定 $389\mathrm a1$ 的显式 K3 双平面有无穷单节点除子，正规化是原曲线。充分大且无局部 $p$ 挠时，每个通常类的归一 Brauer 像恰为一个三次函数域类的唯一素除子剩余，核迹为零，除固定坏处和 $p$ 外竖直不分歧，整 Tate 塔兼容。所有数域闭点都漏掉这些剩余。[完整证明](results/R2304-every-usual-primary-class-is-the-sole-residue-of-a-degree-three-class-on-one-explicit-k3-double-plane.md)。
+
 - **R2303（A Bernoulli difference for all ordinary centers and the separated dilations of the original theta section）**。三进剥离 $B_n-B_{n_0}$ 在全部惯性处逐位消去，得到所有普通处原导分母的精确阶、完整前缀跳点和有限主部素数计数极限。复变换完整热型为 $\kappa/l^2$、修正项阶至多 $6/7$。另有双 Bernoulli 单矩的平方分母层同时标出两型主角。[完整证明](results/R2303-a-bernoulli-difference-for-all-ordinary-centers-and-the-separated-dilations-of-the-original-theta-section.md)。
 
 - **R2302（Three integral strict marks force exponentially many central ideal classes in each small weight）**。若有三条独立整严格类，在相对密度一的普通研究处，所有 $m$ 在原 $F[m]$ 上构造处处未分歧、连通处全裂的相容整 Lie 商。直到 $\sqrt p/(\log p)^a$，第 $j-1$ 层普通类群在 $j$ 权的真商含至少 $2\,\mathrm{Witt}_j(2)$ 条满阶线，原底层同权类群为零。[完整证明](results/R2302-three-integral-strict-marks-force-exponentially-many-central-ideal-classes-in-each-small-weight.md)。
