@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2437（A uniform single-auxiliary size bound for the truncated orders of arbitrarily many original primary groups）**。任给有限批 $r$ 和深度 $a_r$，令 $N=\prod r^{a_r}$。有同一正则 $q$ 满足 $\log q\ll_E\prod r^4(r-1)\log(2N)$，使同一真整数 $\gcd(N,B_2(q))$ 恰为各原主部长度截到 $a_r$ 后的素幂积。只用固定点的模 $r$ 交换子，不含未知 Selmer 维数。所用 Frobenius 类相交的交换子群最低指数恰 $\prod r^4(r-1)$。[完整证明](results/R2437-a-uniform-single-auxiliary-size-bound-for-the-truncated-orders-of-arbitrarily-many-original-primary-groups.md)。
+
 - **R2436（One projective CM field at the first layer controls the ambiguity from all prime-to-p point fields）**。对任意次数与 $p$ 互素的正规标记域 $L$，标零全部实际点后的全整层原通常不可检测核，若不含射影域 $T$ 则为零，否则每一层严格等于 $T$ 第一层的同一群。大惰性处此群为零，大分裂处至多同一条 $\mathbf F_p$ 线。[完整证明](results/R2436-one-projective-cm-field-at-the-first-layer-controls-the-ambiguity-from-all-prime-to-p-point-fields.md)。
 
 - **R2435（One pure wild sample determines the entire native residual tower below the cyclotomic threshold）**。普通 $\bar\lambda$ 等于整个本征塔单槽残余 Selmer 维数，可同时无穷。单层 $v_n<\varphi(r^n)+s-1$ 即使整塔残余停止增长且 $\bar\lambda=v_n$。[完整证明](results/R2435-one-pure-wild-sample-determines-the-entire-native-residual-tower-below-the-cyclotomic-threshold.md)。

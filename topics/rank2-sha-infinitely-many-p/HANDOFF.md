@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0f7df7e808513bf500a7f6a335f5cc5954a4fbd9
+最近读过的提交：d4c8d94e8a85d439fcd7e21bc6921463006c336f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,6 @@ R2391–2409 两型正则周期最低赋值为 $s_r$。R2413–29 真整环类�
 
 ## 新增数学结论
 
-### R2434：The full ordinary denominator law without deleting anomalous primes
-
-不删异常辅助，固定大分裂 $r$，给定 $a=v_r(q-1)>0$ 后，$v_r B_2$ 截至 $a$ 的分布为 $\min(a,t_r+2Z+2W)$，独立尾率 $r^{-j}$、$r^{-2j}/\varphi(r^j)$。任给有限批独立。异常位只在一个共轭槽平移原始上链，故无相消；完整分母幂密度有显式五次因子。[完整证明](results/R2434-the-full-ordinary-denominator-law-without-deleting-anomalous-primes.md)。
-
 ### R2435：One pure wild sample determines the entire native residual tower below the cyclotomic threshold
 
 普通 $\bar\lambda$ 等于整个本征塔单槽残余 Selmer 维数，可同时无穷。单层 $v_n<\varphi(r^n)+s-1$ 即使整塔残余停止增长且 $\bar\lambda=v_n$。[完整证明](results/R2435-one-pure-wild-sample-determines-the-entire-native-residual-tower-below-the-cyclotomic-threshold.md)。
@@ -42,3 +38,7 @@ R2391–2409 两型正则周期最低赋值为 $s_r$。R2413–29 真整环类�
 ### R2436：One projective CM field at the first layer controls the ambiguity from all prime-to-p point fields
 
 对任意次数与 $p$ 互素的正规标记域 $L$，标零全部实际点后的全整层原通常不可检测核，若不含射影域 $T$ 则为零，否则每一层严格等于 $T$ 第一层的同一群。大惰性处此群为零，大分裂处至多同一条 $\mathbf F_p$ 线。[完整证明](results/R2436-one-projective-cm-field-at-the-first-layer-controls-the-ambiguity-from-all-prime-to-p-point-fields.md)。
+
+### R2437：A uniform single-auxiliary size bound for the truncated orders of arbitrarily many original primary groups
+
+任给有限批 $r$ 和深度 $a_r$，令 $N=\prod r^{a_r}$。有同一正则 $q$ 满足 $\log q\ll_E\prod r^4(r-1)\log(2N)$，使同一真整数 $\gcd(N,B_2(q))$ 恰为各原主部长度截到 $a_r$ 后的素幂积。只用固定点的模 $r$ 交换子，不含未知 Selmer 维数。所用 Frobenius 类相交的交换子群最低指数恰 $\prod r^4(r-1)$。[完整证明](results/R2437-a-uniform-single-auxiliary-size-bound-for-the-truncated-orders-of-arbitrarily-many-original-primary-groups.md)。
