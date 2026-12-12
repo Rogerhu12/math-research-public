@@ -37,3 +37,5 @@
 - [R2228](results/R2228-the-second-order-cost-of-redistributing-signed-cell-energy-on-the-fixed-physical-sphere.md) 正则二阶配准能将所有有限胞的半迹二阶项均衡至全局剪切费，极限为固定散度 Stokes 问题，初面 Newton 应力给下界。
 
 - [R2465](results/R2465-exact-metric-on-a-complete-island-attachment.md) 整岛接合环用双端保二喷的长度修正与弧长反演可精确满足径向分量，原生 C² 足够，另两分量待付。
+
+- [R2475](results/R2475-finite-multiple-crossings-and-the-cost-of-a-continuous-common-metric-clock.md) 冻结模型任意有限个斜率分离重根仍有半阶估计；给连续斜率族失效例及孤立简单时间根的无网格常数。
