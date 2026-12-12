@@ -1,5 +1,6 @@
 """Build initial positive Gauss area on the attained Hu world without moving its two signed material witnesses."""
 from pathlib import Path
+from fractions import Fraction
 import json
 import sys
 
@@ -48,7 +49,7 @@ def propose(z,r,nu,rad,flag,marks):
         A=np.stack((np.cos(th)*z[1,i]-np.sin(th)*z[2,i]/rr,np.sin(th)*z[1,i]+np.cos(th)*z[2,i]/rr))
         C=A@A.T;mn=np.linalg.eigvalsh(C)[0]
         for physical_radius in (.085,.14,.20,.255):
-            h=physical_radius/np.sqrt(mn);center=P[0,i]
+            h=physical_radius/np.sqrt(mn)*(1+1e-8)+1e-10;center=P[0,i]
             if h>=min(rr-.015,1.042-rr) or (len(marks) and min(np.linalg.norm(marks-center,axis=1))<=h*1.025):continue
             M=C/physical_radius**2;ix,V=quadratic(P,center,M)
             if len(ix)<12:continue
@@ -67,6 +68,24 @@ def propose(z,r,nu,rad,flag,marks):
             chosen.append(p)
         if len(chosen)>=22:break
     return chosen
+
+
+def certify_disks(fields,protected):
+    Q=lambda v:Fraction.from_float(float(v))
+    inner=Fraction(15,1000);outer=Fraction(1042,1000);amp=Fraction(22,1000)
+    checked=[]
+    for f in fields:
+        c=list(map(Q,f['center']));h=Q(f['h']);m=[[Q(a) for a in row] for row in f['M']]
+        tr0=m[0][0]-1/(h*h);tr1=m[1][1]-1/(h*h);off=(m[0][1]+m[1][0])/2
+        if tr0<=0 or tr0*tr1<=off*off:raise ArithmeticError('material ellipse has no verified containing disk')
+        if sum(a*a for a in c)<=(h+inner)**2 or sum(a*a for a in c)>=(outer-h)**2:raise ArithmeticError('material disk reaches a fixed collar')
+        if Q(f['amplitude'])**2*sum(Q(a)**2 for a in f['normal'])>=amp**2:raise ArithmeticError('initial physical norm allowance')
+        for p,k in checked:
+            if sum((a-b)**2 for a,b in zip(c,p))<=(h+k)**2:raise ArithmeticError('overlapping material disks')
+        for p in protected:
+            if sum((c[i]-Q(p[i]))**2 for i in range(2))<=(h+Fraction(1,10**10))**2:raise ArithmeticError('protected material coordinate within disk')
+        checked.append((c,h))
+    return len(checked)
 
 
 def change(Z,P,fields,t,end,gain):
@@ -92,8 +111,9 @@ def run(c,parent,make,geom,saved):
     x,y=shared.marks(ref[0],Y[0]);weights=[shared.make_weights(x,y,sg,96) for sg in (1,-1)]
     active=np.unique(np.concatenate([np.flatnonzero(w[:len(Y[0])]>0) for w in weights]))
     protect=cartesian(rr,nu)[0,active];fields=propose(Z[0.],r,nu,rad,flag,protect)
+    verified=certify_disks(fields,protect)
     record=dict(material_clock=[k,a,b],original_signed=[shared.signed_rms(x,y,sg,w) for sg,w in zip((1,-1),weights)],
-                protected_points=protect.tolist(),fields=fields,independent=[])
+                protected_points=protect.tolist(),fields=fields,verified_disjoint_closed_disks=verified,independent=[])
     out=c['out']/'true-early-curvature-disks-and-protected-signed-hu-material-marks.json'
     def save():
         tmp=out.with_suffix('.partial');tmp.write_text(json.dumps(record,separators=(',',':')));tmp.replace(out)
