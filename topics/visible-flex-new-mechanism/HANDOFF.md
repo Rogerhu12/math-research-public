@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：00f96d600b5a01514c4e90804096937acb1b69a5。
+最近已读公开根与本题 README 的提交：462d841d23092a2eff0ff1ba0e27169c68263036。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -26,7 +26,7 @@
 
 [真极帽材料角逆](results/R940-prescribing-the-material-longitude-and-mixed-trace-on-an-entire-isometric-disk.md) 小任意镜对称材料q−φ或混合边值均有唯一近圆解，极帽管≥.4，p→q各模显式可逆。续控腰至极的整段响应。
 
-[78整弦1970 ppm](results/R940-a-whole-thick-motion-on-78-intervals-and-the-fixed-nineteen-position-average.md) 27685695叶全过，初径<2.9876、管≥.29879，末1/2000腰标>.89636。另条118弦谱更低，保留本支的较大末差。
+[十九控真腰回代](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#enforcing-both-the-full-seam-acceleration-and-the-pole-product-throughout-time) 527时整腰速度精确，t=107/480转率仅.007704，沿旧K回代焦6.29269。改独立修一喷再接平带。
 
 [实带非线性功](results/R940-nonlinear-work-on-the-real-belt-in-two-moving-characteristic-feet.md) 逐层向内，双特征足固定，n阶功余在C^54≤C(1+n)^98|cₙ|²，含导数界。续完整消压与接帽。
 

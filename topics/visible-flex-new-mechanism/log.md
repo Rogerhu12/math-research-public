@@ -449,3 +449,5 @@
 - 2026-12-12 08:59:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[锁中盘局部加密](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#holding-the-middle-of-the-96-ppm-solution-fixed-while-changing-all-four-neighbors) 413角峰8.474→7.387→8.335 ppm，初物降至6.722，中间姿腰口反升。续从首层独控腰峰。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 接入两条十九控运动的精确腰速/极点乘积时插值。
 
 - 2026-12-12 09:00:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[冻结混合整时加密](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#a-fixed-positive-mixture-through-three-successive-space-and-time-degrees) 367时峰815→718→756→677 ppm，度26/36实腰焦1.0042/1.0136，拟合网漏峰。续末层加独立整腰时钟。 归档 A 早期共形钟、应力和分离姿势未决条目。
+
+- 2026-12-12 09:03:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十九控真腰回代](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#enforcing-both-the-full-seam-acceleration-and-the-pole-product-throughout-time) 527时整腰速度精确，t=107/480转率仅.007704，沿旧K回代焦6.29269。改独立修一喷再接平带。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 接入度36与44两张时间和角网的物形导数。
