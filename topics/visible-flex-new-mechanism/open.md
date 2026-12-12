@@ -10,6 +10,8 @@
 
 ## A root　同一真实闭球上的两向度量
 
+[真实变号腰与原定二元度量](results/R940-the-sign-changing-waist-has-a-uniform-exact-annulus-for-the-prescribed-central-disk-metric.md) 横向二喷乘.948，指定修后中盘g，整时同宽精确厚环、D₀<2.98、材差>.897且异像。要接闭帽。
+
 [独读原中心的端点延续](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-direct-reference-read-for-the-enlarged-physical-end-contacts) 253时焦.994615、谱.00250691，终时峰未降。
 
 [固定两边的二次钟联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-quadratic-spline-through-the-two-fixed-boundary-controls-of-the-walked-disks) 337时谱.066955→.019048、焦1.13048未过。转插新独立盘。
