@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：c712b7fb0347170be259b46eb6a04d2457c80d7f。
+最近读过 README 的提交：b61b3aaeedc1bc3187904df30008deca15cbc861。
 
 ## 近期已证明
+
+- [**R2119-a-nearly-linear-bound-for-the-cardano-direction-ramified-at-two-three-and-p**](results/R2119-a-nearly-linear-bound-for-the-cardano-direction-ramified-at-two-three-and-p.md) 已证明。在二挠符号为 −3 的分支，若固定方向 [u±1] 在 2、3、p 均分歧，去 6p 导子 C≤p^{1−δ} 则 log⁺|J|≪p^{3/2+ε}√C。故整 J 的每个这种方向均有 C≥p^{1−o(1)}。
 
 - [**R2119-toric-nonvanishing-at-a-division-prime-with-nearly-linear-conductor**](results/R2119-toric-nonvanishing-at-a-division-prime-with-nearly-linear-conductor.md) 已证明。在 p、无穷分歧的四元数代数上，真实三次方向在 2、3、p 均分歧且 p 处为正则剩余标号时，去 6p 导子 C≤p^{1−δ} 即有 ≫p^{−ε}√(p/C) 个非零系统。共同导子处通过共同核邻格递归和迹的平均计数控制重叠。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-mixed-angular-test-on-every-supersingular-lift-modulo-p-squared**](results/R2119-the-mixed-angular-test-on-every-supersingular-lift-modulo-p-squared.md) 已证明。在未分歧二次环上、特殊纤维 q 次 Frobenius 为 [−p] 时，两条共轭曲线的加权自配对之和除以 2pβ 后只取决于模 p² 同构类。逐项确定了 Witt 变形中各次 Frobenius，允许特殊自同构。
 
-- [**R2119-two-digits-of-the-short-equation-suffice-for-the-mixed-angular-test**](results/R2119-two-digits-of-the-short-equation-suffice-for-the-mixed-angular-test.md) 已证明。在有理好超奇异短模型上，任意 f_m 整指数乘积的加权自配对模 p² 已由模型模 p² 确定。变形的内部项由双重 Kronecker 关系消去，边界项由 Coleman 范数、首层 Miller 轨道与 Cartier 系数恒等式消去。
-
 ## 当前缺口和工作文件
 
-该数目界尚需与原曲线的同一标号匹配，且剩余特征的尖点首频命中问题仍在。
+此分支在 p 不分歧时几何权正好是尖点表示缺失的两条线之一。非整 J 尚需让同一耦合标号的首频在真极点上也能用。
 
-用耦合投影和单一循环移位匹配原曲线的二、三、p 标记，导出高度与导子下界。
+建立小导子 Hecke 作用在剩余特征中的三角系数，并继续推进变动域下的全局排除。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。各素数塔在阿贝尔闭包上已完全分离，指数已归为实际非裂深度乘积的欧拉函数公式。须排除该乘积无界，尤其是单个大素数的情形。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。最近一次断线时仿射提升分裂与迹秩定理已远程快进提交，部分克隆恢复后已同步。

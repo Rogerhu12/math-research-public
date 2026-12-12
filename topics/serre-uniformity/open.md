@@ -1,68 +1,8 @@
 # 尚未完成的 Serre 一致性问题
 
-[**R2119-toric-nonvanishing-at-a-division-prime-with-nearly-linear-conductor**](results/R2119-toric-nonvanishing-at-a-division-prime-with-nearly-linear-conductor.md) 已证明。在 p、无穷分歧的四元数代数上，真实三次方向在 2、3、p 均分歧且 p 处为正则剩余标号时，去 6p 导子 C≤p^{1−δ} 即有 ≫p^{−ε}√(p/C) 个非零系统。共同导子处通过共同核邻格递归和迹的平均计数控制重叠。
+[**R2119-a-nearly-linear-bound-for-the-cardano-direction-ramified-at-two-three-and-p**](results/R2119-a-nearly-linear-bound-for-the-cardano-direction-ramified-at-two-three-and-p.md) 已证明。在二挠符号为 −3 的分支，若固定方向 [u±1] 在 2、3、p 均分歧，去 6p 导子 C≤p^{1−δ} 则 log⁺|J|≪p^{3/2+ε}√C。故整 J 的每个这种方向均有 C≥p^{1−o(1)}。
 
-该数目界尚需与原曲线的同一标号匹配，且剩余特征的尖点首频命中问题仍在。 用耦合投影和单一循环移位匹配原曲线的二、三、p 标记，导出高度与导子下界。
-
-[**R2119-a-coupled-cuspidal-and-toric-first-frequency-at-the-original-prime**](results/R2119-a-coupled-cuspidal-and-toric-first-frequency-at-the-original-prime.md) 已证明。在 PGL₂(F_p) 尖点表示中使诱导标号为非平凡三次 η 乘几何环面权 λ 或其逆，遍历任一有界指数幂子群时，首频重叠平方和为 1/gcd(k,p+1)+O_k(p^{−1/2})。去掉小阶仍有对应的一对达到 ≫1/p。
-
-此估计同时固定了复尖点频率和诱导标号的耦合。它不保证在给定真极点的剩余特征下非零。 在 p 与无穷分歧的四元数代数上按平均碰撞数估计同一耦合标号下的非零系统数。
-
-[**R2119-the-rank-of-inert-cm-traces-on-supersingular-lifts-at-every-witt-length**](results/R2119-the-rank-of-inert-cm-traces-on-supersingular-lifts-at-every-witt-length.md) 已证明。长度 r 的同一未分歧提升容纳两种不同 CM 作用时，交换子次数被 p^{2r−1} 整除。故模 p² 上有 p^{2−o(1)} 个惰性基本判别式的迹同时线性独立，且几乎每个类都有其独有提升。任意固定 r 的秩下界是 p^{(4r−2)/3−o(1)}。
-
-提升上的原始迹数已接近模 p² 目标上同调维数的数量级，但提升空间自身还有约 p³ 维，须把低次变形或共同 Hecke 特征系纳入计数。 对同一特殊点上不同 CM 提升的参数做局部插值，保留每个判别式独有的提升，控制分次秩。
-
-[**R2119-a-splitting-on-the-first-lift-direction-and-many-independent-inert-cm-traces**](results/R2119-a-splitting-on-the-first-lift-direction-and-many-independent-inert-cm-traces.md) 已证明。Frobenius 对称仿射提升函数精确分裂为特殊纤维函数与权 p−1 尖点形式的显式扭转副本。惰性 CM 迹在该副本上的秩至少 p^{2/3−o(1)}，通过小基本判别式碰撞计数与一阶插值证明。
-
-尚不能排除所有仿射特征系，也未证明真实角度边必为仿射。须处理同一特殊点上的多个提升和更高次数。 利用两个 CM 作用在同一提升上可同时实现对四元数交换子的限制，加强提升迹的独立性。
-
-[**R2119-the-class-number-cost-of-a-mixed-period-after-restriction-of-scalars**](results/R2119-the-class-number-cost-of-a-mixed-period-after-restriction-of-scalars.md) 已证明。若数域 F 上阿贝尔簇含虚二次域 K 的椭圆 CM 因子且几何重数为 m，则 [FK:K]m²≥h_K，类群像指数整除 m。单个周期生成的最小子簇只要碰到该 CM 部分就有 m=1，其定义域与 K 合成后包含 Hilbert 类域。
-
-把 R2065 的单周期放进任意 Weil 限制，无法借大维数消掉类数损失。多周期估计或绕过该比较的下界仍开放。 研究多周期与实际 Cartan 旋转的联合约束，继续检验角度边消失的范围。
-
-[**R2119-the-unsmoothed-angular-edge-on-supersingular-lifts-and-the-normalizer-curve**](results/R2119-the-unsmoothed-angular-edge-on-supersingular-lifts-and-the-normalizer-curve.md) 已证明。自配对完全恢复模 p² 超奇异提升上的 Manin 边，包括两个缺失标量权。去平滑后边的尖点上同调类交织 Brandt 与原非分裂正规化子曲线的 Hecke 作用，杀全部惰性 CM 迹以及真实有理来源的整条同源轨之和。
-
-尚未证明此类映射非零或能排除给定的提升。二位提升空间已含与浅层不同的剩余 Hecke 系，特殊纤维上的互斥证明不能直接沿用。 比较变形坐标的次数和共同特征系，检验 CM 迹与局部变形的相容性，并继续全局高度约束。
-
-[**R2119-the-mixed-angular-test-on-every-supersingular-lift-modulo-p-squared**](results/R2119-the-mixed-angular-test-on-every-supersingular-lift-modulo-p-squared.md) 已证明。在未分歧二次环上、特殊纤维 q 次 Frobenius 为 [−p] 时，两条共轭曲线的加权自配对之和除以 2pβ 后只取决于模 p² 同构类。逐项确定了 Witt 变形中各次 Frobenius，允许特殊自同构。
-
-这给出了几何同源轨上的函数。它的共同零点与真实曲线的关系还需借助整条同源轨或额外的局部限制。 从自配对恢复 Manin 边，推导其无平滑 Hecke 关系及 CM 迹。
-
-[**R2119-two-digits-of-the-short-equation-suffice-for-the-mixed-angular-test**](results/R2119-two-digits-of-the-short-equation-suffice-for-the-mixed-angular-test.md) 已证明。在有理好超奇异短模型上，任意 f_m 整指数乘积的加权自配对模 p² 已由模型模 p² 确定。变形的内部项由双重 Kronecker 关系消去，边界项由 Coleman 范数、首层 Miller 轨道与 Cartier 系数恒等式消去。
-
-二位精度结论尚未排除全部有理变形盘上的共同零点，仍需处理旋转方向与非好约化。 把二位精度推广到未分歧二次底域的 Frobenius 和，检验剩余角函数的 Hecke 交织。
-
-[**R2119-three-lifting-digits-suffice-for-the-mixed-angular-test**](results/R2119-three-lifting-digits-suffice-for-the-mixed-angular-test.md) 已证明。两个输入允许取不同的归一化乘积。短模型模 p³ 相同时，在相同严格 Lubin–Tate 坐标下首层加权 Hilbert 和模 p² 不变。模 p 分母只有一项负次，模型变化的最后两项由 Cartier 与短式的二次项消失共同消去。
-
-由三位降到两位会出现低单项、边缘混合卷积和除幂导数变化，三位证明的截断不能直接再少一位。 核算自配对在 p² 级短模型变化下的边缘抵消，随后转到整个非分歧二次系数环。
-
-[**R2119-two-divided-derivatives-for-the-first-full-precision-angular-test**](results/R2119-two-divided-derivatives-for-the-first-full-precision-angular-test.md) 已证明。在好超奇异局部模型上，真实加权 Hilbert 互反式的模 p² 值等于一个有限常数项。混合层项和两个除幂导数均已显式化；给出所需截断与精度。它的模 p 消失是自动的。
-
-还不清楚模 p² 的第二位对哪些超奇异提升不是自动零，必须分清曲线提升与标记、单位根选择。 先逐项降低短模型所需精度，追踪 Lubin–Tate 严格同构的变化及边缘项，再接入超奇异同源转移。
-
-[**R2119-the-two-fixed-cardano-directions-and-their-individual-conductor-bounds**](results/R2119-the-two-fixed-cardano-directions-and-their-individual-conductor-bounds.md) 已证明。二挠符号为 −3、J 非立方且写成 1728(1−u²) 时，两个固定方向 u±1 的三次支撑各自满足 D_K T± ≫ P_K^{4−ε}（K≠Q(√−3)）。同域时除二与三同时分歧的方向外，每一方向去 6p 后均至少 p/(log²p log log p)，允许任意真极点。
-
-同域尚有二、三同时分歧的方向，异域两份支撑虽大仍不能限制总高度。需要联合控制二者的共同真极点及正赋值。 核对二三同时分歧在整数参数上的可能性，寻找互不相交的必要三次支撑或不依赖小支撑的排除输入。
-
-[**R2119-near-linear-mixed-conductor-and-the-entire-rational-height-in-the-wild-switch**](results/R2119-near-linear-mixed-conductor-and-the-entire-rational-height-in-the-wild-switch.md) 已证明。在三处非立方、二处非三倍赋值、二号未分歧分支，即使真实 Cartan 判别式任大，只要三次号与 δε_K 的去 6p 联合支撑 C≤p^{1−δ}，全有理高度满足 h(J)≪p^{4/3+ε}C^{2/3}。C≤p^{3/4−δ} 时必整，密度一素数上整个前窗必整。
-
-三处野分支已从平方根推进到近线性实际支撑，但 C 可任大。还要处理二处不匹配或无辅助导子上界时的原像。 把原三挠与二挠的三次角色按真实共同域分开，并继续核算无外部小导子假设的局部全精度符号。
-
-[**R2119-the-wild-ternary-hurwitz-moment-with-every-small-local-p-angle**](results/R2119-the-wild-ternary-hurwitz-moment-with-every-small-local-p-angle.md) 已证明。在 Q(√−3) 的三处野环类角色被六杀、去 6p 导子 C≤p^{1−δ} 时，二处根据真实单位角取 Steinberg 或符号。每个阶 p−1 或 (p−1)/2 的主系均有 ≫p^{−ε}(p/C)^{2/3} 个非零系统。p 单位角可以平凡或二次，靠二处固定剩余嵌入排除反向轴。
-
-高阶主系都有秩零，有限处仍须在同一尖上命中，特别是只有一种允许奇偶时。复处与平方根支撑之内已有成功型。 用单奇偶的剩余支撑与逐轴坏型计数把补位整性范围扩大，并核实三处野导子的真实指数。
-
-[**R2119-height-and-quadratic-discriminants-in-the-wild-binary-switch**](results/R2119-height-and-quadratic-discriminants-in-the-wild-binary-switch.md) 已证明。三处非立方、二处非三倍赋值、二挠符号 δ 在二未歧时，若三次号与 δε_K 的去 6p 联合支撑 C≤p^{1/2−η}，则 h(J)≪_ε p^{7/4+ε}√C。全部大异常深度积同阶有界，p 必为唯一最大且深度一。Cartan 判别式与二号判别式都至少 p^{16/3+c}。
-
-本支允许 δ 与 ε_K 在巨大共同分歧上完全抵消。当前谱估计对 C 过大时无效，独立的裸三次整性旧界也要求三处局部立方。 转到二处分歧的定四元数代数，核对真实三处野角色的标记和轴重数，扩大补位支而非逐一枚举二次域。
-
-[**R2119-full-rank-on-inert-hecke-rows-for-each-actual-cubic-rankin-type**](results/R2119-full-rank-on-inert-hecke-rows-for-each-actual-cubic-rankin-type.md) 已证明。在裸三次与二号补位两种正根数情形，去小处支撑 C≤p^{1/2−δ} 时，每一个容许的 p 主系都至少有 ≫p^{1/4−ε}/√C 个非零四次中心值系统，即使合并 χ₋₃ 扭对。其惰性素特征值向量张成全部选定坐标。
-
-裸三次支已有更强的跨型高度估计。本界新在每一个型的满行秩和二号补位支，仍需处理小支撑范围以外或全局负号的原点。 在补位支使用有界 Artin 对应，合并整数点的真实深度、二次分歧与新高度上界。
-
-[**R2119-the-binary-sign-switch-for-the-wild-ternary-moment-over-varying-cartan-fields**](results/R2119-the-binary-sign-switch-for-the-wild-ternary-moment-over-varying-cartan-fields.md) 已证明。真实 J 在三处不为立方、二处赋值非三倍、二挠符号 δ 在二未歧时，令 x=δ 或 δε_K。若去 6p 后三次号与 x 的分歧并集支撑 C_x≤p^{1/2−η}，则 J 整，且只能 x=δε_K。允许任意大原 Cartan 判别式及 p 处的二次分歧。
-
-补位需要真实二处三次惯性与二号未歧，且 C_x 可以增长。裸三次旧高度在其范围内更强，本支须利用同型多重非零。 以两个惰性素数的乘积作频率，给补位后的每个主系同时提供许多非零复系统，再转为原点高度。
+此分支在 p 不分歧时几何权正好是尖点表示缺失的两条线之一。非整 J 尚需让同一耦合标号的首频在真极点上也能用。 建立小导子 Hecke 作用在剩余特征中的三角系数，并继续推进变动域下的全局排除。
 
 ## 1. 对全部实际曲线给出全局排除
 
@@ -205,3 +145,5 @@ B2 已有[判别式下界](results/R2119-a-uniform-four-cycle-prime-and-discrimi
 [此前逐条记录和开放项索引](open-before-a-full-precision-hilbert-measure-condition-already-at-cartan-20261212.md)。
 
 [此前逐条记录和开放项索引](open-before-the-binary-sign-switch-for-the-wild-ternary-moment-over-vary-20261212.md)。
+
+[此前逐条记录和开放项索引](open-before-a-nearly-linear-bound-for-the-cardano-direction-ramified-at--20261212.md)。
