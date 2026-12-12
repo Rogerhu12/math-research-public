@@ -840,6 +840,10 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
                                                             import r940_fit_independent_true_contact_regions_of_the_fifth_sphere_with_spatially_certified_convex_chord_budgets as local_hulls
                                                             restored=list(directory.rglob('common-variable-initial-fifth-sphere-from-convex-combinations-of-real-material-chords.json'))
                                                             if len(restored)!=1:raise ArithmeticError('expected one completed eight-clock common initial physical candidate')
+                                                            if config.get('separate_every_direction_of_the_two_independently_moving_true_fifth_sphere_metric_frames'):
+                                                                latest=list(directory.rglob('new-fifth-sphere-with-spatially-local-joint-convex-chord-budgets.json'))
+                                                                if len(latest)!=1:raise ValueError('a unique returned local fifth-sphere movie is required')
+                                                                return local_hulls.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],moved[0],layers[0],restored[0],grid,contact,r,out/'paired-speed-local-hull',merit,local_report=latest[0])
                                                             return local_hulls.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],moved[0],layers[0],restored[0],grid,contact,r,out/'new-local-hull-chord-budgets',merit)
                                                         return hull_fields.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],moved[0],layers[0],grid,contact,r,out/'convex-hull-sections-and-common-initial-metric',merit)
                                                     return rim_fields.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],moved[0],grid,contact,r,out/'interior-exterior-waist-fields',merit)
