@@ -104,7 +104,7 @@ def returned(orig,report):
     return actual,best
 
 
-def run(world,first,middle,axis,affine,nonlinear,initial,last,saved,ridge,report,grid,contact,r,folder,merit,local_report=None,paired_report=None):
+def run(world,first,middle,axis,affine,nonlinear,initial,last,saved,ridge,report,grid,contact,r,folder,merit,local_report=None,paired_report=None,signed_report=None,signed_parent_gain=None):
     orig,_=hull.restore(world,first,middle,axis,affine,nonlinear,initial,last,saved,ridge,merit)
     shape,win=returned(orig,report)
     polar=None
@@ -117,21 +117,12 @@ def run(world,first,middle,axis,affine,nonlinear,initial,last,saved,ridge,report
         shape,win=returned(shape,paired_report)
     # This continuation has a different initial-vs-later feasible cone and
     # therefore requires the exact saved preceding field, including its gains.
-    output=Path(folder).resolve()
-    opts=output/'free_axes-input-parameters.json'
-    if not opts.is_file():
-        # Push jobs read the repository input directly. Pinned resumes save
-        # their reconstructed input in the absolute responses directory.
-        opts=Path(__file__).resolve().parents[1]/'computations/2026-12-11-fifth-sphere-actual-axes-and-induced-initial-ball.json'
-    cfg=json.loads(opts.read_text())
-    if cfg['stage']!='free_axes':raise ValueError('incorrect fifth-sphere input')
-    signed_later=cfg.get('release_later_signed_chords_after_the_returned_material_cover',False)
+    signed_later=signed_report is not None
     if signed_later:
-        if material is None:raise ValueError('the preceding material-chord stage is required')
-        auxiliary=output.parent/'auxiliary'
-        reports=list(auxiliary.rglob('fifth-sphere-true-world-chords-on-the-entire-material-cap-after-the-paired-frame-half-step.json'))
-        if len(reports)!=1:raise ValueError('expected exactly one returned full material-chord world')
-        shape,win=returned(shape,reports[0])
-        print('RESTORED FULL MATERIAL CHORD WORLD FOR SIGNED LATER SECTIONS',win['gain'],flush=True)
-        if win['gain']!=cfg['signed_material_chord_parent_gain']:raise ValueError('the selected physical parent gain was not recovered')
+        if material is None or signed_parent_gain is None:
+            raise ValueError('signed later sections need the prior material world and its selected gain')
+        shape,win=returned(shape,signed_report)
+        if win['gain']!=signed_parent_gain:
+            raise ValueError('the selected physical parent gain was not recovered')
+        print('RESTORED FULL MATERIAL CHORD WORLD FOR SIGNED LATER SECTIONS',win['gain'],Path(signed_report).name,flush=True)
     return hull.fit_sections(shape,win,grid,contact,r,folder,spatial=sys.modules[__name__],polar=polar,material=material,signed_later=signed_later)
