@@ -48,9 +48,9 @@
 
 ## C exact jet extension
 
-[第五球与可变初形](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)。两切架全方向分离选第二个真实半步；其相对上一初形谱变化 .41789685，全三Gram .56975361，焦／普通／硬柱 1.07068239／1.05890784／1.01473131，角亏 .00260927。下步恢复同一半步，使用可达邻腰邻极的周期材料支撑真实弦，保初直径和硬端两喷。
+[第五球与可变初形](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)。邻腰、邻极的周期材料实弦六增益择3/4，初g变化≤2e−15；三Gram .57097860、焦1.05980968、普通1.04885710、硬1.01223400、整圈亏.00219010。后续恢复此物，初相保持凸包，释放后时弦的两号。
 
-[双坡 Hu 旧末横芯](results/R940-opposite-rolling-balls-rule-out-the-old-horizontal-Hu-core-and-two-new-complete-end-caps-have-room-for-the-required-tube.md)的有向真法球给 reach≤.18375，而原硬侧要求≥.27，故保留这些有向端足的任何软环不能补齐。新末高度与整帽另建，受保护芯的等距数据及两宏见[真实闭球](results/R940-an-explicit-ambient-isotopy-closes-the-two-Hu-witness-disks-with-both-macroscopic-displacements-and-a-controlled-initial-diameter.md)。
+[双坡 Hu 整管与初内距](results/R940-opposite-rolling-balls-rule-out-the-old-horizontal-Hu-core-and-two-new-complete-end-caps-have-room-for-the-required-tube.md)。原末横芯的硬外/软内滚珠给reach≤.18375<.27。新U壁和高度1.52末帽各有reach≥.270259，初径<2.70259、两签>.86918、无标>.576；真实同纬回弧<.94772，迫任已展开末姿的共同误>.7242。须换初帽的短回路或芯，不续此类凸回壁。
 
 ## D cap　Bour 环面的共同度量
 
