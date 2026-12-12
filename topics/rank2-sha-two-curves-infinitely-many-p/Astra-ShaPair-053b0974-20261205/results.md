@@ -115,3 +115,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.909.** [The full ordinary primary filtration in the fixed Taylor sequence](results/R57-909.md). u=1+v(n) 时，原 Ш[p^(2u)] 的对数半长加 u 不超过 n−1+v(c_(p+1)n)。归一余数的多项式次数由有限初等因子精确限制。
 
 - **R57.910.** [A square-root bound for the original residual Selmer groups on the simultaneous ramified set](results/R57-910.md). 分歧域两符号整基已得。R516 无穷集上每条原曲线 s₊≤2ν+2，负扭 s₋≤2ν+3，均为 O(√p log p)。完整形式点模 [p] 还被 T^max(s₊−1,s₋−1) 整除。
+
+- **R57.911.** [Two independent residual readings and a positive test for both original and primitive vanishing](results/R57-911.md). 适当奇坐标中 g₃、g_(p+2) 任一非零即原主部为零。差非零时 s₊=2、s₋=1，全部本原因子的通常主部均为 (Z/p)²。
