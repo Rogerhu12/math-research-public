@@ -440,3 +440,5 @@
 - [五闭姿的真实三镜标定](results/R940-positive-diagonal-world-scales-match-both-whole-mirror-meridians-and-the-marked-equator-to-the-fixed-middle-sphere.md#five-genuinely-changed-thick-spheres-with-three-exactly-common-arc-lengths)使两极经及四分之一腰的长度精确共同，中姿固定。新初径<2.986251560、五姿管>.2986535321、同末两签>.8964344390，真末邻域另有去标运动。旧材图全域误<10.644291 ppm；另一正图在整个三镜网精确同度量，八面全域误与连续时隙另欠。
 
 - R940 已证明 [多姿共靶接帽](results/R940-simultaneous-positive-disks-with-full-height-and-all-but-finitely-many-normal-data.md) 同正曲率异二喷附近可给全高及除有限维外的法导。投影闭合消常数，余(N−1)(N−2)/2标量。续扰动内部消余项、接实外环。
+
+- [远侧 Hu 开壳跨两条抛物纬的精确变螺距解和整法管](results/R940-the-positive-side-of-the-Hu-elbow-has-an-exact-variable-pitch-immersion-and-a-single-normal-tube-across-both-parabolic-meridians.md)。全 |螺距|≤.8、全纵宽 .8 内保持同一初三 Gram；±.270259 法偏无焦且两足全分离。与保护芯之间的两个开口仍需补面。
