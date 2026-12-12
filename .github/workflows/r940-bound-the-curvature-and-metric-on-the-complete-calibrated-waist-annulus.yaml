@@ -40,12 +40,12 @@ jobs:
           import hashlib,json,zipfile,subprocess,time
           root=Path('frozen')
           options=json.loads(Path('topics/visible-flex-new-mechanism/computations/20261212-certified-collar-of-the-calibrated-continuous-equatorial-metric.json').read_text())
+          if options.get('constrained_focal_boxes') or options.get('joint_time_sections',{}).get('directed_full_disk'):
+              revision='a9b28aad71be0e52e2cc4b5683ed147c899a9b34'
+              relative='topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py'
+              subprocess.run(['git','fetch','--no-tags','--depth=1','--filter=blob:none','origin',revision],check=True)
+              (root/'joint-time-certified-source.py').write_bytes(subprocess.check_output(['git','show',revision+':'+relative]))
           if options.get('joint_time_sections'):
-              if options['joint_time_sections'].get('directed_full_disk'):
-                  revision='a9b28aad71be0e52e2cc4b5683ed147c899a9b34'
-                  relative='topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py'
-                  subprocess.run(['git','fetch','--no-tags','--depth=1','--filter=blob:none','origin',revision],check=True)
-                  (root/'joint-time-certified-source.py').write_bytes(subprocess.check_output(['git','show',revision+':'+relative]))
               for revision,name,relative in (
                   ('69148cc02bfbdcb6bc6d35a0183bcb8dc946a8d8','controls.json','computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json'),
                   ('353c95ca5396aaf113f796516dc1baaa2c1b7ca3','joint-time-position-source.py','scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py')):
