@@ -193,3 +193,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.693.** [The factorial scale of the common diagonal lift is unavoidable](results/R57-693.md). 允许任意改变整插值部分和局部单位归一化。消去极点后的矩满足全素数行列式下界，且不满足任何最终线性递推。故共同乘子无穷多次至少为(4j)!乘指数下界，两条原输出在z坐标都不能成为整函数。
 
 - **R57.694.** [Exact ordinary jumps and a joint mean that counts successful primes even for arbitrarily sparse sets](results/R57-694.md). 分裂处分母指数取前r个k+v_p(k)的最大值再减一次系数赋值。若集外恰有m个成功素数，共同分母相邻比的均值渐近显式常数乘(log X)^m。任意m个成功素数给这个下界，不要求成功素数的倒数和发散。
+
+- **R57.695.** [One marked finite pairing divided by one rational jet denominator exhausts the usual primary orders](results/R57-695.md). 补证分裂处一次系数赋值等于饱和高度赋值加通常主部半长。每个N两行共用一个权，标记配对阶除以对应的固定级数分母是整数。其平方按整除递增，逐素数穷尽固定例外集外通常Ш的阶。
