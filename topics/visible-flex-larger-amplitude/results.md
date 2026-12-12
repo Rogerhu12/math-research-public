@@ -51,3 +51,5 @@
 - [R2399](results/R2399-characteristic-stress-prices-of-the-even-and-odd-parts-of-the-physical-wave-remainder.md) 七时刻两环的真实余项分奇偶检验。.375 窄环三个标签的最高全价读数约 .4632 至 .6593 ppb，偶部可行读数小于 .000476 ppb。
 
 - [R2417](results/R2417-curvature-and-a-transverse-transition-impose-opposite-finite-wavelength-constraints.md) 固定两支实际能量，曲率给波长下界。沿真特征的多点根区间给加权 Lipschitz 代价和波长上界，保留二型及五阶余项。
+
+- [R2196](results/R2196-the-marked-conformal-reduction-on-the-complete-fixed-sphere-preserves-both-displacements-and-the-physical-tube.md) R2151 全时整球的三标保角配准固定六个轴标，配平面积后 reach>.33079999，材料位移>.66365449，像位移>.06535448。剩一个均值为 1 的正密度待控制。
