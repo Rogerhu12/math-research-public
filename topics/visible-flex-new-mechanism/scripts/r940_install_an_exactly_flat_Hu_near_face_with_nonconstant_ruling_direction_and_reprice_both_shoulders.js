@@ -14,7 +14,7 @@ function huDevelopableInputs(base,clock,pose,field,waistBasis,bernstein){
  }
  return clock.map(at);
 }
-function constructHuFlatFace(base,clock,t,old,field,waistBasis,bernstein,width,gain=1){
+function constructHuFlatFace(base,clock,t,old,field,waistBasis,bernstein,width,gain=1,raw=false){
  const h=clock.findIndex(p=>p.t>=t);if(h<0)throw Error('time outside regular face');const lo=Math.max(0,h-1),c0=clock[lo],c1=clock[h],q=c0.t===c1.t?0:(t-c0.t)/(c1.t-c0.t);
  const mix=(a,b)=>a.map((v,i)=>v*(1-q)+q*b[i]),A=mix(c0.a,c1.a).map(z=>z*gain),C=mix(c0.n,c1.n).map(z=>z*gain);
  const center=base.straight/2,F=old.at(center),origin=F.at(0),dot=(x,y)=>x.reduce((v,z,i)=>v+z*y[i],0),cross=(u,v)=>[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]],unit=u=>u.map(x=>x/Math.hypot(...u));
@@ -29,9 +29,10 @@ function constructHuFlatFace(base,clock,t,old,field,waistBasis,bernstein,width,g
  function mid(s,v){const basis=waistBasis(base,s,v,field.nd,field.md,field.span,bernstein),p=Array.from({length:6},()=>[0,0,0]);if(!basis)return p;const n=field.mid.length/3;
   for(let a=0;a<3;a++)for(let i=0;i<n;i++){const c=4*t*(1-t)*field.mid[a*n+i];for(let j=0;j<6;j++)p[j][a]+=c*basis.mid[6*i+j];}return p;}
  function baseline(s){if(!arcCache.has(s)){const a=F.at(s),m=mid(s,center);arcCache.set(s,[0,1,3].map(i=>a[i].map((x,j)=>x-m[i][j])));}return arcCache.get(s);}
- return {at(v){const row=old.at(v),side=v<=base.straight+base.bend+center?1:-1,z=side===1?v-center:v-base.period-center,remaining=Math.abs(z)-center;if(remaining>=width)return row;
+ return {at(v){const row=old.at(v),side=v<=base.straight+base.bend+center?1:-1,z=side===1?v-center:v-base.period-center,remaining=Math.abs(z)-center;if(remaining>=width)return raw?{at(){return null;}}:row;
   const x=Math.max(0,remaining/width),e=x*(1-x),h=1-x**3*(10-15*x+6*x*x),hv=-Math.sign(z)*30*e*e/width,hvv=-60*e*(1-2*x)/(width*width);
-  return {...row,at(s){if(t===0||t===1)return row.at(s);const y=row.at(s),r=ruled(s,z),m=mid(s,v),[cp,ct,cpp]=baseline(s),ref=[cp.map((p,j)=>p+(j===2?z:0)),ct,[0,0,1],cpp,[0,0,0],[0,0,0]],d=r.map((u,i)=>u.map((x,j)=>x-ref[i][j]-m[i][j]));
+  return {...row,at(s){if(t===0||t===1)return raw?null:row.at(s);const y=raw?null:row.at(s),r=ruled(s,z),m=mid(s,v),[cp,ct,cpp]=baseline(s),ref=[cp.map((p,j)=>p+(j===2?z:0)),ct,[0,0,1],cpp,[0,0,0],[0,0,0]],d=r.map((u,i)=>u.map((x,j)=>x-ref[i][j]-m[i][j]));
+   if(raw)return d;
    const out=y.map((a,i)=>a.map((x,j)=>x+h*d[i][j]));for(let j=0;j<3;j++){out[2][j]+=hv*d[0][j];out[4][j]+=hv*d[1][j];out[5][j]+=2*hv*d[2][j]+hvv*d[0][j];}return out;}};}};
 }
 module.exports={huDevelopableInputs,constructHuFlatFace};
