@@ -35,3 +35,28 @@ At a ray \(v\) shared by the asymptotic lines of two poses, the wave in a phase 
 ## The elementary iteration does not close
 
 If the previous residual has carrier scale \(\lambda_{j-1}\), differentiating a new envelope at this scale costs a factor \(\lambda_{j-1}\); the displayed first linear residual can therefore cost \(\delta_j\lambda_{j-1}/\lambda_j^2\), even before phase derivatives or overlap losses are counted. With the power choices \(\delta_{j+1}=\delta_j^q,\ \lambda_j=\delta_j^{-\gamma}\), \(q>1\), a bound of this generic size by \(O(\delta_{j+1}^2)\) would require \(1+2\gamma-\gamma/q\ge2q\), or \(\gamma\ge q\). Vanishing physical curvature expenditure requires \(\gamma<1\). Thus feeding the entire new residual back into the same unrestricted envelope estimate does not prove convergence. Frequency-separated linear transport, extra cancellations or suitable controlled envelopes would be additional mathematical input. This one step proves no complete all-time fixed-metric refinement.
+
+## The leading resonant component has an explicit characteristic derivative
+
+In the same flow box choose a unit tangent \(v\) to the leaves and \(e=Jv\) so \(d\phi=h e^\flat\), \(h>0\). Put \(m=b(v,e)=\pm\sqrt{-K}\), \(n=b(e,e)\), \(k_g=\langle\nabla_v v,e\rangle\). The tangential field used above is
+\[
+                   W=(2m v+n e)/h .
+\]
+At the carrier frequency the order-\(\delta/\lambda^2\) linear metric remainder is the cosine times \({\cal L}_{A W}g/\lambda^2\). Only its \((v,v)\) entry lies outside the range of the two leading tangential columns. Half of that entry, omitting the common oscillatory factor, equals
+\[
+ v(2m A/h)-k_g n A/h
+ =\frac{2m}{h\sqrt{|m|}}\,v(\sqrt{|m|}A).
+\]
+Indeed \(d(d\phi)=0\) gives \(v(\log h)=-\operatorname{div}v\), and Codazzi in the moving \((v,e)\) frame gives \(k_g n=v(m)+2m\operatorname{div}v\). When \(\sqrt{|m|}A\) is constant on each leaf, the whole carrier remainder is in the tangential symbol range. Add \(\lambda^{-3}\sin(\lambda\phi)dX(Z)\), with \(d\phi\otimes Z^\flat+Z^\flat\otimes d\phi=-{\cal L}_{A W}g\), to remove this order. With all input derivatives fixed this improves that linear term to \(O(\delta/\lambda^3)\); the other quadratic remainders and the doubled-frequency perturbation must still be accounted separately. An envelope abruptly or smoothly cut across a leaf need not satisfy this transport. Its actual derivative above measures that cost.
+
+For a separate, scalar transport problem, an explicit finite-length right inverse is available on a compact invariant set of smooth oriented unit asymptotic leaves. Let \(\Phi_u\) be the unit flow. If the whole image has diameter \(D\), every complete segment of length \(L>D\) has
+\[
+ \int_{-L}^0 k_g(\Phi_u p)^2\,du
+ \ge \frac{\pi^2}{L}(1-D^2/L^2).
+\]
+Along this spatial unit curve the acceleration norm is \(|k_g|\). Apply the interval mean-zero Wirtinger inequality to its three-component unit tangent: its mean has norm at most \(D/L\). Choose \(c\) strictly between zero and the lower bound and a smooth cutoff \(\chi\) with \(\chi(0)=1\), zero for arguments at least \(c\). Define \(I_u(p)=\int_u^0 k_g(\Phi_\tau p)^2d\tau\) and
+\[
+ h_0(p)=\int_{-L}^0 f(\Phi_up)\chi(I_u(p))du,\qquad
+ b_0(p)=k_g(p)\int_{-L}^0 f(\Phi_up)\chi'(I_u(p))du.
+\]
+Differentiating with respect to the moving upper endpoint shows \(v(h_0)-k_g b_0=f\) exactly. Thus \(V=h_0v+b_0e\) satisfies \(({\cal L}_Vg)(v,v)=2f\). Finite flow time gives smooth estimates when the leaf field is smooth on a neighborhood of the entire flow segment. Patches with shorter characteristics require their genuine boundary values. This acts on one scalar row, with the other metric components free. In the full spherical system those other rows and their derivatives must be solved simultaneously.
