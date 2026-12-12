@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-simultaneous-transitivity-on-all-primitive-torsion-with-one-large-exceptional-prime**](results/R2119-simultaneous-transitivity-on-all-primitive-torsion-with-one-large-exceptional-prime.md) 已证明。存在绝对常数 B。若有理非 CM 曲线有一枚超过 B 的非满素数，则在每一个正整数 n 的所有本原挠点上同时传递，不论 j 是否有分母。每个单点域、横坐标域和循环子群域均达到最大次数。证明在同一真实尖以投影交项的精确平均排除所有辅助层失败。
+
 - [**R2119-no-primitive-auxiliary-frequency-at-a-true-pole-with-any-even-central-character**](results/R2119-no-primitive-auxiliary-frequency-at-a-true-pole-with-any-even-central-character.md) 已证明。固定 m>1，非整 j 的大异常素数迫使原 Galois 像在每个真实 Tate 标架下所有偶中心的 m 阶本原协向量不变函数，其仿射本原加法 Fourier 系数精确为零。采用对偶标记，使中心与模曲线上的钻石算子相符。
 
 - [**R2119-every-fixed-auxiliary-nebentypus-with-a-prescribed-even-principal-pair**](results/R2119-every-fixed-auxiliary-nebentypus-with-a-prescribed-even-principal-pair.md) 已证明。对任意固定 m>1、任意模 m 的偶角色 χ（可非本原），每个充分大素数 p 的每个正则偶主系都在某个精确级 t p²、t|m、中心为 χ 的解析秩零新形式上出现。全 m 标记的首频因此能带非平凡标量角色。证明只用两个尖的 Mellin 积分。
