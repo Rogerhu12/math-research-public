@@ -1,4 +1,4 @@
-name: Resolve all fixed-metric regions outside the separated saddle core
+name: Test undamped material strain using band solves as preconditioners
 on:
   push:
     branches: [main]
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 421bef4ae3a81bf3522f6c2912ae794fb2e3f9ca
+      NEW_SOURCE: 2b42d9f5b6eddf02b48df64ba7a3e7b2168fc6e7
       LAST_READ: d453520866032d09e2fc5b8ef34eb6db1ee01ffb
       OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-release-${{ matrix.part }}
+          name: coupled-complete-cap-krylov-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
