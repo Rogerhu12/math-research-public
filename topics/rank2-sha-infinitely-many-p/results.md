@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2626（Eight ninths of growing cubic radical packets vanish at the actual study prime of a fixed rank-two Fermat curve）**。固定秩二费马曲线 $C_{65}$，密度 $1/81$ 类中相对密度一处可取无界多三次根，$N=65p^b\prod q_i^{a_i},A=\sum a_i$，所有 $(A,b)\ne0$ 标记全 $\mathrm{Sel}_3=0$、解析秩零、研究 $\mathrm{Sel}_{p^\infty}/K=0$。其余全 $\mathrm{Sel}_3$ 维数恰二。整研究群与通常主部由三次根域精确下降至度九下域，单辅助时与原 $K$ 同且点群不增。[完整证明](results/R2626-eight-ninths-of-growing-cubic-radical-packets-vanish-at-the-actual-study-prime-of-a-fixed-rank-two-fermat-curve.md)。
+
 - **R2625（One inert conductor with split variables realizes every primitive finite Selmer vector at both study types）**。两型充分大 $p$、任意 $m$，同一惯性 $q$ 加 $s_p(s_p+1)/2$ 个正则分裂处，一条实际单惯性点轨道的不同 $p^m$ 次循环投影在饱和核逐个实现原 $\operatorname{Sel}_{p^m}$ 全部原始向量。每条所选轴全谱，实范数核主部恰 $(\mathbf Z/p^m)^{s_p}$，单槽指数长度 $ms_p/2$，同一轴所有下层相容。也可预先固定检测一条原行的 $q$，在严格子群得到指数 $m(s_p-2)/2$。[完整证明](results/R2625-one-inert-conductor-with-split-variables-realizes-every-primitive-finite-selmer-vector-at-both-study-types.md)。
 
 - **R2624（A pure anticyclotomic fixed quadratic trace and the two copies in the dual Artin product）**。在 R2620 以范数一元素把固定迹限于单一纯反圆分角色轨道，非零有理标量在正密度普通处由 Frobenius 中心实现。对偶二面体乘积两个 CM 补因子非零，但含原 $L(E)$ 两份。保持同一诱导而改用别域去掉一份受行列式阻碍。[完整证明](results/R2624-a-pure-anticyclotomic-fixed-quadratic-trace-and-the-two-copies-in-the-dual-artin-product.md)。
