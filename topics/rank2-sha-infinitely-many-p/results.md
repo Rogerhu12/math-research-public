@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2549（Two ordinary Hermite moments force new independent rotation primes and infinitely many natural boundaries）**。在密度 $1/32$ 的正二次扭种子 $p$，真普通二次矩 $Z_p$ 满足 $0\le v_p Z_p\le1$。用连通阶 $p$ 扭点的等度传输、共用纤维及全分歧得上界。$s=(p-1)/2$ 时 $(3\Omega^s h_s-\Omega^{3s}h_{3s})/2$ 模 $p^2$ 即此非零矩。故前缀至 $3s$ 必有一枚方向在 $p$ 收缩或为非平方。单个相容解的活动角范数平方类秩无穷，并有无限线性独立输入的每个非零有限组合都以单位圆为自然边界。[完整证明](results/R2549-two-ordinary-hermite-moments-force-new-independent-rotation-primes-and-infinitely-many-natural-boundaries.md)。
+
 - **R2548（A fixed-Jacobian local-global theorem for twisted elliptic normal curves with one extra place）**。任意固定 $E/\mathbf Q$ 含 CM，$n$ 仅含充分大素因子，度 $n$ 的中心单代数中有指定 Jac 的扭椭圆正规曲线当且仅当每处 $\operatorname{ord}[A]_v\mid\exp(E(\mathbf Q_v)/n)$。给一个共同辅助素的逼近及完整常数核、指数。[完整证明](results/R2548-a-fixed-jacobian-local-global-theorem-for-twisted-elliptic-normal-curves-with-one-extra-place.md)。
 
 - **R2547（One unweighted tame CM orbit realizes all genuine division digits with height independent of the study prime apart from its logarithm）**。固定非分歧态射的每个原始未加权 CM 点同时给两个单位，tame 共轭读数为 Teich 双曲线。六项覆盖第一位，长度至多九的真群环算子同时给两分量同一一阶进位。任意精度 $N$ 可由高度 $O_f(81^N\log r)$ 的真实点实现，固定 $q$ 进图与全部 $r$ 进目标有稠密乘积闭包。[完整证明](results/R2547-one-unweighted-tame-cm-orbit-realizes-all-genuine-division-digits-with-height-independent-of-the-study-prime-apart-from-its-logarithm.md)。
