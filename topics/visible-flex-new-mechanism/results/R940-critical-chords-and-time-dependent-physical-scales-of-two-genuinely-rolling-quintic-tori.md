@@ -232,3 +232,28 @@ The same \(z\) at the two endpoints is essential. Once this supporting vector ha
 of degree at most five.
 
 For the actual construction take \(A_j=sI-\sum b_{jh}(3I-e_he_h^T)/2\), with fixed unit directions \(e_h\), \(b_{jh}\ge0\), total \(b_j\le s/2\), and zero coefficients at both endpoints of the movie. Between knots the same constraints hold. The eigenvalues are in \([s-3b/2,s-b]\); the inequality \(s(s-3b/2)\ge(s-b)^2\) follows from \(b\le s/2\). The full affine rolling transfer therefore gives a radius at least the original radius divided by \(\sqrt{s}\), exactly the factor applied to the initial diameter and to both endpoint images. The source checks the curvature condition on the unchanged material target at the new diameter. It records all trial inverse coefficients and an independent finite spectral evaluation; a new whole-domain metric conclusion requires a directed check on the retained array.
+
+## An explicit family with a continuous whole-surface spectral bound
+
+Let \(X\) be the anchored-density torus certified above, with direct predecessor of error strictly greater than \(0.33484460257380\). For any fixed spatial unit vector \(e\), take a continuous \(b(t)\in[0,2^{-19}]\) vanishing at both endpoints. Use
+\[
+ Y_t=A_t^{-1/2}X_t,\qquad A_t=I-\tfrac12 b(t)(3I-ee^T).
+\]
+The rolling-radius transfer factor is at least \(\sqrt{1-3b/2}/(1-b)\ge1\). Both endpoint images, the marked endpoints, and the unmarked image witness retain their proved values. At every material point and every real time the induced forms satisfy \(G_X\preceq G_Y\preceq G_X/(1-3/2^{20})\). Consequently the same frozen conformal tensor gives
+\[
+ E_Y\le(1+2743/8192)/(1-3/2^{20})-1
+       =351107/1048573<0.334842687.
+\]
+This is strictly below the directed lower bound on the anchored body's direct predecessor. At any time with \(b>0\), this change genuinely increases the enclosed volume relative to \(X_t\), by the factor \(1/[(1-3b/2)\sqrt{1-b}]\).
+
+There is a strict geometric margin on this entire family. The initial squared diameter verifier compared a binary64 upper endpoint to \(c^2\), where \(c=258575411/100000000\). Its spacing near \(c^2\in[4,8)\) is \(2^{-50}\), and \(\lfloor 2^{50}c^2\rfloor=7527906746078475\). Thus the actual reach minus the actual initial diameter divided by ten is at least
+\[
+ (c^2-2^{-50}\lfloor 2^{50}c^2\rfloor)/(20c)>5.12317\,10^{-18}.
+\]
+The 99 cells of the frozen log factor \(f\) have individually verified nonconstant polynomial restrictions. At each fixed time the entries of \(G_Y\) and of \(g_b\) in \(g=e^f g_b\) are polynomials on the common material refinement. For each \(\lambda>0\), the determinant of \(G_Y-\lambda e^f g_b\) has zero set of area zero. On any open cell where this determinant vanished identically, restrict to a line on which \(f\) varies. Analytic continuation on that line contradicts the dominant nonzero term \(\lambda^2\det(g_b)e^{2f}\) along a complex ray where \(\mathrm{Re}(f)\to+\infty\). The finite cell boundaries have zero area as well. This applies to both extremal signs and excludes exact equality on the whole surface. Together with the strict reach and macro margins, the zero-area peak theorem gives a further strict decrease of the actual complete error from each such movie. The bound on the decrease is qualitative.
+
+## Three terminal-ellipsoid steps and twenty-one matrix-chord candidates
+
+On the harmonic half-density torus, a free initial scale and terminal ellipsoid produced three successive accepted finite steps. The first, third and fourth optimization rounds gave sampled errors \(0.32225580,0.32039541,0.31994671\) on the acceptance grid. The larger independent material and time grid selected the first accepted body, with squared scale \(266292608/2^{28}\). It improved on the best uniform scale of its parent on that independent grid. Both signed lower bounds exceed \(339687599200/2^{40}\) and \(452176920743/2^{40}\), respectively, with the spatial normalization used in the endpoint test. Before multiplying the world by its positive common end scale, the unmarked lower bound is \(2609731510307208089/13743895347200000000\). The accepted positive spatial matrices give the same normalized rolling bound on all 435 intervals. Run 49000567051, job 150716053345, artifact 16632184271, ZIP SHA-256 `05c035dbf4e151f5a0a22afe0e1341e5b406e302ec2daa30059512895d32a1a2`.
+
+On the smaller-diameter integer-shift torus, all 21 new matrix-valued chord trials passed their endpoint tests. Candidate 9 gave the smallest observed spectral price, \(0.3198296995016361\). Its proved initial diameter bound was \(355529353430180300428357/137438953472000000000000\). The compiled curvature and two-point program accepted only signed 64-bit numerator and denominator arguments. Converting this fraction to those arguments failed before the first geometric box was tested. The 55 integer coefficients at each changed knot, candidate-wise endpoint tests and sampled spectra were already saved for direct geometric continuation. Run 49001380294, job 150718700368, artifact 16634205438, ZIP SHA-256 `91e25bfd4099cb6f717e9b2094e60d258ec0372517ffd3db9d977c6e9b4ef5c7`.

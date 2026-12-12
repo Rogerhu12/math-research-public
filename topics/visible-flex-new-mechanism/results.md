@@ -397,3 +397,5 @@
 - R940 已证明 [固定一号即整球片](results/R940-one-fixed-signed-principal-curvature-forces-an-open-patch-of-the-charged-peak-to-be-round.md) 去掉余率间隙，含稠密球片、双向同时饱和及奇异异号压力。非球开区只剩两号均在每开处不可少。
 
 - R940 已证明 [零K无开片](results/R940-zero-Gaussian-curvature-has-no-interior-and-nonnegative-open-sets-have-dense-round-pieces.md) 非负K开区每子盘曲率积分正，半径R球片稠密，余处K=0 a.e.；正K a.e.连通开区已是整球片。
+
+- R940 [435 段真环面的显式非恒椭球族](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#an-explicit-family-with-a-continuous-whole-surface-spectral-bound) 在同一静靶的全域误差均小于 .334842687，仍低于直接形父的下界。已证真管余使零面积峰下降定理可用于每个新物。
