@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-at-least-nine-nontorsion-contact-pairs-on-every-actual-plane-quartic**](results/R2119-at-least-nine-nontorsion-contact-pairs-on-every-actual-plane-quartic.md) 已证明。对充分大的实际 p，每条四次曲线的双切线接触点之差给同一个三维簇的 Kummer 商上至少九个互异的非挠点，均在原二挠域与 Cartan 域的同一合成域上有理。除 K=Q(i) 且四分点模正负号的域恰为该合成域外，所有真正双切线都给非挠差，至少十六个。唯一有理双切线若非超拐切线，给有理非挠 Kummer 点。证明用射影挠点的共同域、二倍典范线系的分歧和轨道长度。
+
 - [**R2119-an-inert-cm-test-for-every-ordinary-product-reduction-of-the-actual-quartics**](results/R2119-an-inert-cm-test-for-every-ordinary-product-reduction-of-the-actual-quartics.md) 已证明。最小次数 r≥5 的四次曲线若在原曲线的普通好素数 q∤2p 上有可分解的极化约化，则 q 在实际 Cartan 域分裂，原来的整个非分裂 Cartan 代数恰为约化自同态环模 p，p 在相应虚二次域惰性且不除环导子。写 Δ 为约化自同态环判别式，或 |Δ|≤32p/3，或存在二元型表示的 L≥r 与正整数 d,k 使 |Δ|k²=4d(2p−dL)≤4p²/r。特别在所有普通不分裂素数上稳定约化光滑。
 
 - [**R2119-the-stable-graph-a-primitive-cross-ratio-and-the-common-sign-at-every-true-pole**](results/R2119-the-stable-graph-a-primitive-cross-ratio-and-the-common-sign-at-every-true-pole.md) 已证明。对约化二次型最小值 r≥5 且非对角元绝对值至少二的每条有理四次曲线，在每个真极点都给出同一个局部下降特征，恰是使原曲线成为分裂乘法约化的特征。稳定图有三个有理几何分量，双边、双边、单边，四价分量的指定交比恰有 p 阶。以精确乘法周期区分同度量回路格的两种图。条件只丢弃 Oε(p^ε) 个极化。
