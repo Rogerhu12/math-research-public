@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2202（One explicit gluing represents all small geometric-power visibility）**。分裂 $p$ 的所有几何幂在维数 $g\le p-1$ 的可见核皆零或等于唯一显式 $J=(E\times B_p)/E[p]$ 的核，其由真 Kummer 线判别。有例外时最小维数恰 $1+\varphi(p-1)/2$。充分大惰性 $p$ 无例外，任一非零阶 $p$ 通常类的最小几何幂维数恰为 $p$。[完整证明](results/R2202-one-explicit-gluing-represents-all-small-geometric-power-visibility.md)。
+
 - **R2199（The exact cost of an integral CM second difference and minimal integer representatives for both native slopes）**。平移外推在奇数序列上由真实 Mellin 的阶乘系数得到 $b_{p,s}=s(1+v_pW)+1+v_p(\mathrm{Cat}_s)$ 位，步长仅需 tame 整除。单个 CM 对称二差在每处恰取该阶。有理形式参考可处理所有普通处。单位倍校准后真外推的最小正整数是 $\prod_p p^{\min(v_p\lambda_p,b_{p,s})}$，原外推和校正系数高度仍须控制。[完整证明](results/R2199-the-exact-cost-of-an-integral-cm-second-difference-and-minimal-integer-representatives-for-both-native-slopes.md)。
 
 - **R2200（The sharp sum of all elementary-divisor costs by mixed orbit polytopes）**。任意有限群整格的一阶上同调中，独立初等因子 $p^{m_i}$ 总共强迫非固定秩至少 $\sum_i(p^{m_i}-1)$，由轨道多面体的混合格点计数证明。原两型任意无新 $p$ 挠的 Galois 反射域均有同一下界，去掉群结构和生成元数限制。中心 CM 整时惰性处最小可见维数也恰为 $p^m$。[完整证明](results/R2200-the-sharp-sum-of-all-elementary-divisor-costs-by-mixed-orbit-polytopes.md)。
