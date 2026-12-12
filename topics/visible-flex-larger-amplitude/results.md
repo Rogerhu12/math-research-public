@@ -51,3 +51,5 @@
 - [R2746](results/R2746-the-original-eighth-degree-crossing-through-the-later-interior-peak.md) 原第 13 整段的四次时间误差实点高于 1.37657 ppm，八次真整球全时已低于 .931 ppm。连同十六次与有理时间律，真峰三次严格下降。
 
 - [R2605](results/R2605-a-common-time-denominator-for-spatially-closed-meridian-and-latitude-corrections.md) 原初面两次子午积分可保全球共同时间分母，端点仍精确闭合，再接纬向积分后全度量可用 61686 次多项式检验。
+
+- [R2671](results/R2671-eleven-prescribed-positive-times-of-the-same-b-reference-sphere-pass-the-full-material-target.md) 同一原 B 初面 .916 的真整球峰低于目标。末三钟均严格下降，含达标十一钟在内的十三钟整球最大误差低于 1/52 ppb。
