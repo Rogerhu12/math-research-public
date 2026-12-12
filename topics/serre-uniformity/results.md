@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-nearly-quadratic-compulsory-singular-multiplicity-at-every-small-three-part-level**](results/R2119-nearly-quadratic-compulsory-singular-multiplicity-at-every-small-three-part-level.md) 已证明。对两种实际配对，若剩余角指数 g≤exp(c log₃p·log₄p) 且去 6p 局部全为三次，则每个充分大惰性 p 上必须有 p^{2−o(1)} 个带主系列标号的复系统在同一模三约化中被实际素因子击中。只需指数 ≤exp(C log₂p·log₃p) 的主系列。这里 log_j 表示迭代对数。此结论对导子素因子没有预设 Frobenius 限制。
+
 - [**R2119-a-sparse-level-exception-and-uniform-solvable-fibre-density-for-the-stacked-test**](results/R2119-a-sparse-level-exception-and-uniform-solvable-fibre-density-for-the-stacked-test.md) 已证明。K=Q(√−3) 的两种配对中，除至多 X exp(−c√(log X log log X)) 个 p≤X 外，实际去 6p 导子若全是三次素因子，必含一个扩大检验奇异素数。奇异集在二处分歧四型的任一可解 Frobenius 条件下密度均 ≪_A p^{−A}，九倍层另有密度 ≤p^{−2/3+o(1)} 的剩余类。结论包含整点和任意大导子。
 
 - [**R2119-a-carmichael-bound-for-unbounded-conductors-by-stacking-principal-series**](results/R2119-a-carmichael-bound-for-unbounded-conductors-by-stacking-principal-series.md) 已证明。实际 K=Q(√−3) 的两种配对中，若去 6p 导子全是扩大的模三检验可逆的三次素数，则剩余角阶 d 满足 λ(d)≤(g·τ(p−1)log p)^C，其中 λ 为 Carmichael 函数，g=(p+1)/d。可有任意多个分解和惰性素数。证明用循环商的逐位子集同时隔离所有小稳定子，再将不同主系列排成同一个矩阵。无需 p+1 有大二幂。

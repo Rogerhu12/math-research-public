@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：855fde555fd4426140eb09e6aaea99ece6940a2e。
+最近读过 README 的提交：9e56c6d3e6cd80d98e2d095ad0011f96995f21b7。
 
 ## 近期已证明
+
+- [**R2119-nearly-quadratic-compulsory-singular-multiplicity-at-every-small-three-part-level**](results/R2119-nearly-quadratic-compulsory-singular-multiplicity-at-every-small-three-part-level.md) 已证明。对两种实际配对，若剩余角指数 g≤exp(c log₃p·log₄p) 且去 6p 局部全为三次，则每个充分大惰性 p 上必须有 p^{2−o(1)} 个带主系列标号的复系统在同一模三约化中被实际素因子击中。只需指数 ≤exp(C log₂p·log₃p) 的主系列。这里 log_j 表示迭代对数。此结论对导子素因子没有预设 Frobenius 限制。
 
 - [**R2119-a-sparse-level-exception-and-uniform-solvable-fibre-density-for-the-stacked-test**](results/R2119-a-sparse-level-exception-and-uniform-solvable-fibre-density-for-the-stacked-test.md) 已证明。K=Q(√−3) 的两种配对中，除至多 X exp(−c√(log X log log X)) 个 p≤X 外，实际去 6p 导子若全是三次素因子，必含一个扩大检验奇异素数。奇异集在二处分歧四型的任一可解 Frobenius 条件下密度均 ≪_A p^{−A}，九倍层另有密度 ≤p^{−2/3+o(1)} 的剩余类。结论包含整点和任意大导子。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-unbounded-products-in-the-hurwitz-pairing-including-the-wild-ternary-lattice**](results/R2119-unbounded-products-in-the-hurwitz-pairing-including-the-wild-ternary-lattice.md) 已证明。实际 K=Q(√−3) 时，二处未歧的二挠三次乘积和二处温三次的二挠符号乘积，均可带任意三处环导子深度；还可插入三处野分歧的三挠分划角。若去 6p 导子全为指定同一惯性类的三次素数，必要有 2^{v₂(p+1)}≪3^{2v₃(p+1)}4^{ω(p+1)}log⁷p。三处用两条特征线的整格保持配对非退化。
 
-- [**R2119-three-isolated-hurwitz-double-cosets-at-the-ramified-cubic-prime**](results/R2119-three-isolated-hurwitz-double-cosets-at-the-ramified-cubic-prime.md) 已证明。在 Hurwitz 序上，以范数 1、9、81 算子的三个指定双陪集分别隔离三处的零、一、二层。配对先除自由三阶单位轨道，余下的目标系数为 4，模三非零。任一带单位首项的四次以内偶数最高次数多项式作用后，跨指定角余类的剩余配对仍有高秩。
-
 ## 当前缺口和工作文件
 
-固定 p 下任意可解条件中的密度上界不决定实际素因子。仍须消除个别奇异素数、例外层和变化的原始二次域。
+必须控制同一原始点能否产生如此多的奇异系统。高三幂、非三次局部因子及变化 Cartan 域仍待处理。
 
-缩小抽样中需要的主系列指数集合，用不同的删行代价控制偶发的奇异对，争取对每个有界三幂层成立。
+用投影迹和完整的主系列族估计每个素数平均击中多少系统，处理每个 p 包括小剩余次数的特殊层。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地执行环境中断，暂以远程方式逐条提交，恢复后接回部分克隆。
