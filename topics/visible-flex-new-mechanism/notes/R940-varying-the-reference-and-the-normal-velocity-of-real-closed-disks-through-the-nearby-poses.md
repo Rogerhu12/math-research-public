@@ -376,3 +376,34 @@ The last peak is near $(t,v,\phi)=(.22768048,.15094305,.50242616)$ and the large
 |0.00157|74|0.00154243769|0.00155888077|0.991062324|
 
 Take the second row. Its largest mixed loss occurs around $(t,v,\phi)=(.22476852,.15329211,.50750933)$. Its initial radius sample is 1.49360357 rounded up and its least divided vertical and cylinder margins exceed .06681 and .14738. The first-half grid is $(0,26,119,202,270,342,403,455,513,565,618,678,739,794,849,900,949,993,1034,1075,1116,1155,1192,1229,1270,1312,1355,1398,1444,1493,1543,1591,1637,1684,1726,1770,1820,1871,1925,1981,2039,2105,2160)/4320$. The ensuing enclosure uses this grid unchanged, the central disk as the metric, physical scale included and tube radius .29885. No claim on whole cells follows from this table.
+
+## Seventeen whole maps after the waist repair
+
+**Numerical evidence.** Apply the [degree fourteen repair](../results/R940-all-nine-turns-admit-a-single-degree-fourteen-waist-repair-through-the-full-clock.md) to output 5 of the previous nine-position calculation. Release the shared waist curvature again in the fit. Add four new physical maps, initially at the positions 4,9,14,18. Give these independent parameters including their first turn harmonics and separate them by continuation. Penalize the second principal curvature at 401 points of the equator including the ends, as well as the focal constraints on both caps.
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/eb0f8d5d9d1c2079766b7ba762477e2dd6704178/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/eb0f8d5d9d1c2079766b7ba762477e2dd6704178/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48932042987. Input annulus/pivot-5.npz SHA-256 1f5382fba640b4a80c59955efec905ee288f44d7e016827b37665f4d37d28388, archive 16597482992 SHA-256 ba7284d771701f643829c8dfe27190f310b0ea989d9562824705db894afaba87. Output archive 16600086573 SHA-256 fad7e5d01e0619bb986432f6276e5362b39d607fcd2115370d8d4a848a382ea7. pivot-0.npz SHA-256 5352de18a8e5981cb7695ca0aac72372bfe3682e594ccdc8418ecf61192cdd37, pivot-1.npz SHA-256 1d7aec3ae76015ad6b416694e9e05d175a41e206af492d07471ebe2d42379023, pivot-2.npz SHA-256 1388323d76e3cb3203f8f2855ca7c27efa2916aa1fb7f794fbce820b4aa6940b, pivot-3.npz SHA-256 3ad625aa350f0408b60da92c38245fff10f91a4bc0d835a37107c69ffc2c0f6a. 
+
+On the separate spatial check use angular parameter 247 with extra witnesses, 23 offsets in each of the 42 spans and $R=.298648$. Every row uses its own moving central disk metric.
+
+|output|scale|peak relative Gram|max focal|initial radius|waist change|least turn|
+|---:|---:|---:|---:|---:|---:|---:|
+|0|0.9422192182|0.0005863642570|0.9866213599|1.493098784|0.8968332138|0.06377864300|
+|1|0.9392463634|0.0006476910781|1.000674510|1.493099991|0.8968331363|0.06380962475|
+|2|0.9369198191|0.0007512514899|0.9833209860|1.493096953|0.8968323772|0.06371763874|
+|3|0.9323334139|0.0006399808500|0.9878004224|1.493079664|0.8968304699|0.06365641228|
+
+Final first harmonics in order $(0,2,4,6,9,11,14,16,18)$ are approximately $(1.38825819,1.23825200,1.12113460,1.01039932,.89914488,.68126983,.46354220,.23167771,0)$. Maximum of the best directional gradient discrepancies below $5.06\cdot10^{-8}$. The small peak at the nodes leaves a substantial interpolation problem.
+
+On a separate symmetric angular grid with nine offsets per span, take time intervals proportional to the root mean square change in the two first derivatives in the divided coordinates, followed by the reflected sequence. Check the straight position chords and a natural cubic spline of **positions**, at fractions .167,.37,.5,.683,.849 in each interval. For the last output the half-clock knots are approximately
+$$
+ (0,0.0722366414,0.124250117,0.169910283,0.212555651,0.288732469,0.35926477,0.431685755,0.5).
+$$
+
+|output|peak chord error|peak cubic error|peak cubic focal|
+|---:|---:|---:|---:|
+|0|0.0493202989|0.0269789508|2.40912500|
+|1|0.0320951421|0.0204044751|1.26747547|
+|2|0.0183954580|0.0130429293|1.12903212|
+|3|0.0171426464|0.0118022349|1.17667164|
+
+The last cubic has its largest sampled error between positions 0 and 2, at fraction .37 near $(v,\phi)=(.050006,.105187)$. Its worst focal value is between 9 and 11 at the equator and the second mirror. These are failures of the tested interpolations. The spatial enclosure is being run separately for the actual seventeen maps with no assumption about a connecting spline.
