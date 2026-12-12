@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-full-precision-hilbert-identities-arbitrarily-close-to-the-scalar-directions**](results/R2119-full-precision-hilbert-identities-arbitrarily-close-to-the-scalar-directions.md) 已证明。在原 j 整、好超奇异二扭分支，所有非有理单位 α 都满足全精度加权互反式，积分圆盘深度为 h+v_p(α−ᾱ)。先取极限再消去非单位重数，因此可任意逼近有理方向。
+
 - [**R2119-a-full-precision-hilbert-measure-condition-already-at-cartan-depth-one**](results/R2119-a-full-precision-hilbert-measure-condition-already-at-cartan-depth-one.md) 已证明。原曲线在 p 二次扭后好超奇异时，归一化坐标差函数的 p^d 阶 Hilbert 符号组成整数值测度。整 j 在每个非实剩余方向上的加权积分精确为零，即使原非裂深度仅一也有无限精度。给出单条同源商及任意分母的真实修正。
 
 - [**R2119-exact-rational-adelic-image-and-the-intersections-of-any-two-division-levels**](results/R2119-exact-rational-adelic-image-and-the-intersections-of-any-two-division-levels.md) 已证明。一枚充分大异常素数下，整个有理 adelic 像相对于实际各局部像直积，仅受二挠符号与每个奇非裂外号的行列式关系限制。给出任意两层分点域的精确交。大异常 p 的整塔与全部补塔恰交于 K_p，缺陷四时恰交于 K_p(√−p)。二次扭的整个像不变。

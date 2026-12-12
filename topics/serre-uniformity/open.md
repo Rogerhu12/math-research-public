@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-full-precision-hilbert-identities-arbitrarily-close-to-the-scalar-directions**](results/R2119-full-precision-hilbert-identities-arbitrarily-close-to-the-scalar-directions.md) 已证明。在原 j 整、好超奇异二扭分支，所有非有理单位 α 都满足全精度加权互反式，积分圆盘深度为 h+v_p(α−ᾱ)。先取极限再消去非单位重数，因此可任意逼近有理方向。
+
+这些积分随角深度而增加。是否能用一个明确函数统一所有倍点参数，是否存在自动消失以外的局部限制，均须解决。 将倍点参数改写为标量平移，在每个有限角轨道上消去共同因子。
+
 [**R2119-a-full-precision-hilbert-measure-condition-already-at-cartan-depth-one**](results/R2119-a-full-precision-hilbert-measure-condition-already-at-cartan-depth-one.md) 已证明。原曲线在 p 二次扭后好超奇异时，归一化坐标差函数的 p^d 阶 Hilbert 符号组成整数值测度。整 j 在每个非实剩余方向上的加权积分精确为零，即使原非裂深度仅一也有无限精度。给出单条同源商及任意分母的真实修正。
 
 需确定权重后的高阶和是否仍自动为零。首层和仅沿一个本原方向带 p 挠偏移的模 p 符号已知自动消失，但这并未计算双高阶方向的 p^d 值。 扩大到任意接近有理方向的圆盘，并在 Iwasawa 代数中分析约束。
