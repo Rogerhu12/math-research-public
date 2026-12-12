@@ -91,3 +91,5 @@
 - [R2350](results/R2350-uniform-cubic-wave-correction-through-vanishing-physical-tapers.md) 两快相同时反射时真实三阶 Gram 系数为奇，两个周期和三个均值自动消失。混频校正可光滑穿过整段零振幅过渡，尚须定价两特征平均与四阶代价。
 
 - [R2405](results/R2405-an-exact-periodic-scalar-inverse-for-the-linearized-metric-of-an-interacting-double-wave-cell.md) 余子式法独立解出全部混频变分，三常量可精确补齐。一般余项可只留一个各向同性谱误差场。
+
+- [R2342](results/R2342-exact-finite-observations-and-uniform-descent-in-a-single-physical-movie.md) 同一原初面上，可将任意有限组独立观测的残差准确乘上同一小步因子，同时严格降低全域谱峰。半径依赖观测和精度。
