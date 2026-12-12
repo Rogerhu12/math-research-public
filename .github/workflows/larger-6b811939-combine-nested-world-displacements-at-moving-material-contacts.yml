@@ -1,0 +1,347 @@
+name: Optimize nested real-world metric and curvature corrections with common coefficients and a thickness budget
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-physical-1050]
+    paths: [.github/workflows/larger-6b811939-combine-nested-world-displacements-at-moving-material-contacts.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          contacts=0e73548f5b84ad27852cb30aba9c541c0dce5ec3
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$contacts"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$contacts:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2261.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          source=Path('r2261.yml').read_text()
+          for n,t in [('contactbase.py','LOCKED_CONTACT'),('price.py','EXACT_SPLINE_PRICE')]:
+              z=source.split("cat > "+n+" <<'"+t+"'\n",1)[1].split("\n          "+t,1)[0]
+              Path(n).write_text(textwrap.dedent(z)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16571119148
+          run-id: 48881650974
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/witness
+      - name: Scan both quadratic forms and certify the strongest shoulder obstructions
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > exact_cone.py <<'EXACTCONE'
+          """All angular generators at one clock, followed by a 320-bit price for fixed material contacts."""
+          import hashlib,inspect,json,sys
+          from pathlib import Path
+          import numpy as np
+          from flint import arb,ctx
+          import contactbase as E
+          import price as P
+          import fixed_local as S
+          import curved as C
+          from timecurv import repaired
+          
+          def dot(x,y):return np.sum(x*y,axis=-1)
+          from itertools import product
+          def grid(n,m,shift):
+              def rim(anchors,lim,N):
+                  return np.unique(np.r_[anchors,0.,lim*(1-np.cos(np.pi*(np.arange(N)+shift)/N))/2,lim])
+              return rim(S.xk,S.X,n),rim(S.yk,S.geom.R,(2*n)//3)/S.geom.R,np.r_[0.,(np.arange(m)+shift)/m,1.]*np.pi/2
+          def jet(grid,t,L,curve):
+              op=S.operators(grid,L,59,32)
+              return op.baseline(t)+op.real(curve(t)),op.baseline(0.)+op.real(curve(0.))
+          def shape(J):
+              T=J[...,1:3,:];g=T@T.swapaxes(-1,-2);n=np.cross(T[...,0,:],T[...,1,:]);n/=np.linalg.norm(n,axis=-1)[...,None]
+              a,b,c=np.moveaxis(np.einsum('...h,...kh->...k',n,J[...,3:,:]),-1,0)
+              B=np.stack((a,b,b,c),axis=-1).reshape(g.shape)
+              L=np.linalg.inv(np.linalg.cholesky(g));K=L@B@L.swapaxes(-1,-2)
+              return g,n,B,K,L
+          def fee(Y,I):
+              R=(Y[...,1:3,:].astype(np.longdouble)@Y[...,1:3,:].astype(np.longdouble).swapaxes(-1,-2)-I[...,1:3,:].astype(np.longdouble)@I[...,1:3,:].astype(np.longdouble).swapaxes(-1,-2)).astype(float)
+              G=I[...,1:3,:]@I[...,1:3,:].swapaxes(-1,-2);L=np.linalg.inv(np.linalg.cholesky(G));V=L@R@L.swapaxes(-1,-2)
+              ev=np.linalg.eigvalsh(V);return np.max(abs(ev),axis=-1)*1e9
+          def makecell(J,I,rho,setting):
+              g,n,b,K,L=shape(J);g0,n0,b0,_,_=shape(I);U=J[1:3];c=J[0];orto=L@U
+              w,V=np.linalg.eigh(orto@orto.T);assert np.min(w)>.99
+              vv=np.linalg.inv(np.linalg.cholesky(g0))@U;e,Sv=np.linalg.eigh(vv@vv.T)
+              dest=np.linalg.cholesky(g0)@(Sv@np.diag(1/np.sqrt(e))@Sv.T)@vv
+              A=((np.linalg.pinv(U)@(dest-U)).T if setting in ('one','two') else np.zeros((3,3)))
+              if setting=='one':H=np.zeros((3,3))
+              else:
+                  G1=(U@(np.eye(3)+A).T);G1=G1@G1.T
+                  target=np.linalg.det(b0)*np.sqrt(np.linalg.det(G1)/np.linalg.det(g0))/np.linalg.det(g)
+                  old=np.linalg.det(K);delta=target-old;k,P=np.linalg.eigh(K);s2=k@k
+                  disc=s2*s2+4*old*delta
+                  if s2<1e-14 or disc<=0:return None
+                  gain=2*delta/(s2+np.sqrt(disc));H=orto.T@(P@np.diag(gain*k[::-1])@P.T)@orto
+              return c.copy(),n.copy(),A,H,rho
+          def orbit(c):
+              xyz,n,A,H,r=c;out=[]
+              for sign in product((1,-1),repeat=3):
+                  s=np.asarray(sign);x=s*xyz
+                  if any(np.linalg.norm(x-old[0])<1e-10 for old in out):continue
+                  out.append((x,n*s,s[:,None]*A*s[None,:],s[:,None]*H*s[None,:],r))
+              return out
+          def apply(J,cells):
+              Y=J.copy();flat=Y.reshape(-1,6,3);old=J.reshape(-1,6,3)
+              for c,n,A,H,r in cells:
+                  dd=old[:,0]-c;indices=np.nonzero(np.einsum('ij,ij->i',dd,dd)<r*r)[0]
+                  if len(indices)==0:continue
+                  P=old[indices];z=dd[indices];grad=z@H
+                  s=np.einsum('ij,ij->i',z,z)/r**2;v=1-s;b=v**3
+                  gb=-6*v[:,None]**2*z/r**2
+                  hb=24*v[:,None,None]*z[:,:,None]*z[:,None,:]/r**4-6*v[:,None,None]**2*np.eye(3)/r**2
+                  F=z@A.T+.5*np.einsum('ij,ij->i',z,grad)[:,None]*n
+                  D=A+n[None,:,None]*grad[:,None,:]
+                  DB=b[:,None,None]*D+F[:,:,None]*gb[:,None,:]
+                  W=np.empty_like(P);W[:,0]=b[:,None]*F
+                  W[:,1:]=np.einsum('niy,nxy->nix',P[:,1:],DB)
+                  for k,(i,j) in enumerate(((1,1),(1,2),(2,2)),3):
+                      a=P[:,i];e=P[:,j];W[:,k]+=b[:,None]*np.einsum('ni,ij,nj->n',a,H,e)[:,None]*n
+                      W[:,k]+=np.einsum('ni,ni->n',a,gb)[:,None]*np.einsum('nij,nj->ni',D,e)
+                      W[:,k]+=np.einsum('ni,ni->n',e,gb)[:,None]*np.einsum('nij,nj->ni',D,a)
+                      W[:,k]+=np.einsum('ni,nij,nj->n',a,hb,e)[:,None]*F
+                  flat[indices]+=W
+              return Y
+          def detail(Y,I,J):
+              b=fee(Y,I);g,n,B,C,L=shape(Y);_,_,B0,_,_=shape(I)
+              mu=np.linalg.det(B)/np.sqrt(np.linalg.det(g));g0=I[...,1:3,:]@I[...,1:3,:].swapaxes(-1,-2);mu0=np.linalg.det(B0)/np.sqrt(np.linalg.det(g0))
+              dw=Y[...,1:3,:]-J[...,1:3,:];w=np.linalg.inv(np.linalg.cholesky(g0))@dw;quad=np.linalg.eigvalsh(w@w.swapaxes(-1,-2))[...,-1]*1e9
+              return dict(peak=float(b.max()),rms=float(np.sqrt(np.mean(b*b))),curvature=float(abs(np.linalg.eigvalsh(C)).max()),displacement=float(np.linalg.norm(Y[...,0,:]-J[...,0,:],axis=-1).max()),quadratic_ppb=float(quad.max()),density=float(np.max(abs(mu-mu0))),ix=list(map(int,np.unravel_index(b.argmax(),b.shape))))
+          def fit(grid,J,I,rho,limit):
+              x,y,q=grid;n=len(x);r=np.r_[x,y*S.geom.R];raw=fee(J,I);centers=[];tags=[];cells=[[],[],[]]
+              ranked=np.argsort(raw.ravel())[::-1]
+              for flat in ranked:
+                  i,j=np.unravel_index(flat,raw.shape);p=J[i,j,0];loc=[]
+                  # Disjoint reflected physical balls include true symmetry-plane centers.
+                  near=np.abs(p);near=near[near>1e-10];rr=min(rho,.45*near.min()) if near.size else rho
+                  for old,rad in centers:rr=min(rr,(np.linalg.norm(abs(p)-abs(old))-rad)*.95)
+                  if rr<rho/5:continue
+                  for name in ('density','one','two'):
+                      cell=makecell(J[i,j],I[i,j],rr,name)
+                      if cell is None:break
+                      loc.append(orbit(cell))
+                  if len(loc)!=3:continue
+                  for k,v in enumerate(loc):cells[k].extend(v)
+                  centers.append((p,rr));tags.append([int(i>=n),float(r[i]),float(q[j]),float(raw[i,j]),float(rr),float(np.linalg.norm(J[i,j,0])),[np.asarray(z).tolist() for z in loc[-1][0][:-1]]])
+                  if len(tags)==limit:break
+              return tags,cells
+          from scipy.spatial import cKDTree
+          from scipy.sparse import coo_matrix,csr_matrix,hstack,vstack,eye
+          from scipy.optimize import linprog,minimize_scalar
+          RCH=.3308;GA=4.34e-9;RA=np.array([.006,.020,.055])
+          LA=4e-9;LH=7e-6
+          def framefun(g,L,curve):
+              op=S.operators(g,L,59,32);I=op.baseline(0.)+op.real(curve(0.))
+              return I,lambda t:op.baseline(t)+op.real(curve(t))
+          def tagged_grid(n,m,shift,tags):
+              x,y,q=grid(n,m,shift)
+              return (np.unique(np.r_[x,[v[1] for v in tags if v[0]==0]]),
+                      np.unique(np.r_[y,[v[1]/S.geom.R for v in tags if v[0]==1]]),
+                      np.unique(np.r_[q,[v[2] for v in tags]]))
+          def indices(g,tags):
+              x,y,q=g
+              return [(int(np.argmin(abs((x if side==0 else y*S.geom.R)-r)))+(len(x) if side else 0),int(np.argmin(abs(q-z)))) for side,r,z in tags]
+          def pattern(g,I,tags):
+              out=[];owners=[]
+              for k,ij in enumerate(indices(g,tags)):
+                  p=I[ij][0];points=[]
+                  for signs in product((1,-1),repeat=3):
+                      s=np.array(signs);x=p*s
+                      if any(np.linalg.norm(x-v)<1e-12 for v in points):continue
+                      points.append(x);out.append((k,s));owners.append(x)
+              return out,np.array(owners)
+          def budget(rows,locations,num):
+              # A floating candidate for the finite initial chord table, with an outward 1e-6 reserve.
+              # Each query is a fixed material label. The analytic chord propagation is independent of t.
+              at=[];ijk=[]
+              for k,s in rows:
+                  for ir,r in enumerate(RA):
+                      for mode in (0,1):ijk.append((k*6+2*ir+mode,r,mode))
+              pts=np.repeat(locations,6,axis=0);r=np.array([b for _,b,_ in ijk])
+              for i in range(len(ijk)):
+                  dist=np.linalg.norm(pts-pts[i],axis=1)
+                  near=dist<2*RCH*np.arcsin(np.minimum(1,(r+r[i])/(2*RCH)))/np.sqrt(1-GA)+1e-6
+                  line=np.zeros(num)
+                  for j in np.flatnonzero(near):
+                      c,w,h=ijk[j];a=LA if not h else 0;u=LH if h else 0
+                      lip=7*a+4*u*w;hes=42*a/w+28*u
+                      line[c]+=3*lip+RCH*hes
+                  at.append(line)
+              return np.unique(np.round(np.array(at)*1e13+1.)/1e13,axis=0)
+          def true_models(J,I,g,tags,reflect):
+              n=len(tags)*6;shape0=J.shape[:2];J=J.reshape(-1,6,3);I=I.reshape(-1,6,3)
+              g0=I[:,1:3]@I[:,1:3].swapaxes(1,2)
+              L=np.linalg.inv(np.linalg.cholesky(g0));U=L@J[:,1:3];DW=(J[:,1:3]-I[:,1:3]).astype(np.longdouble);B=I[:,1:3].astype(np.longdouble)
+              delta=B@DW.swapaxes(1,2)+DW@B.swapaxes(1,2)+DW@DW.swapaxes(1,2)
+              D=L@delta.astype(float)@L.swapaxes(1,2);R=np.stack((D[:,0,0],D[:,0,1],D[:,1,1]),axis=1)*1e9
+              tree=cKDTree(J[:,0]);ir=[];ic=[];sv=[];lr=[];lc=[];lv=[]
+              mats=[]
+              for ij in indices(g,tags):
+                  z=int(np.ravel_multi_index(ij,shape0));p=J[z];w=I[z]
+                  mat,norm,_,K,Lt=shape(p);mat0,_,_,K0,_=shape(w)
+                  L0=np.linalg.inv(np.linalg.cholesky(mat0));v=L0@p[1:3]
+                  R0=D[z];ev,V=np.linalg.eigh(R0);rt=np.sqrt(1+ev)
+                  V0=(V*(-ev/(rt*(1+rt))))@V.T
+                  goal=np.linalg.solve(L0,V0@v);initial=(np.linalg.pinv(p[1:3])@goal).T
+                  initial/=np.sqrt(1+(np.linalg.norm(initial)/LA)**2)
+                  det=np.linalg.det(K0)*np.sqrt(np.linalg.det(mat0)/np.linalg.det(mat))-np.linalg.det(K)
+                  co=np.array([[K[1,1],-K[0,1]],[-K[1,0],K[0,0]]]);E=Lt@p[1:3]
+                  H=E.T@(det*co/(np.sum(K*K)+1e-4))@E
+                  H/=np.sqrt(1+(np.linalg.norm(H)/LH)**2)
+                  if np.array_equal(p,w):initial.fill(0);H.fill(0)
+                  mats.append((p[0],norm,initial,H))
+              for k,s in reflect:
+                  c,norm,A,H=mats[k];c=c*s;norm=norm*s;A=s[:,None]*A*s[None,:];H=s[:,None]*H*s[None,:]
+                  outer=np.asarray(tree.query_ball_point(c,RA[-1]),dtype=int)
+                  for irad,r in enumerate(RA):
+                      delta=J[outer,0]-c;ids=outer[np.einsum('ij,ij->i',delta,delta)<r*r]
+                      if len(ids)==0:continue
+                      dz=J[ids,0]-c;v=1-np.einsum('ij,ij->i',dz,dz)/r**2
+                      b=v**3;gb=-6*v[:,None]**2*dz/r**2;grad=dz@H
+                      for mode in (0,1):
+                          if mode:pos=.5*dot(dz,grad)[:,None]*norm;der=norm[None,:,None]*grad[:,None,:]
+                          else:pos=dz@A.T;der=np.broadcast_to(A,(len(ids),3,3))
+                          vel=U[ids]@(b[:,None,None]*der+pos[:,:,None]*gb[:,None,:]).swapaxes(1,2)*1e9
+                          jac=U[ids]@vel.swapaxes(1,2);jac+=jac.swapaxes(1,2).copy()
+                          packed=np.stack((jac[:,0,0],jac[:,0,1],jac[:,1,1]),axis=1)
+                          col=k*6+2*irad+mode
+                          ir.append((6*ids[:,None]+np.arange(6)).ravel());ic.append(np.full(6*len(ids),col));sv.append(vel.ravel())
+                          lr.append((3*ids[:,None]+np.arange(3)).ravel());lc.append(np.full(3*len(ids),col));lv.append(packed.ravel())
+              def sparse(a,b,c,dim):
+                  return coo_matrix((np.concatenate(c),(np.concatenate(a),np.concatenate(b))),shape=(dim*len(J),n)).tocsr()
+              return R,sparse(lr,lc,lv,3),sparse(ir,ic,sv,6),shape0
+          def price(data,w,full=False):
+              R,M,G,shape0=data
+              Z=(G@w).reshape(-1,2,3);L=R+(M@w).reshape(-1,3);K=1e-9*(Z@Z.swapaxes(1,2))
+              Q=np.stack((K[:,0,0],K[:,0,1],K[:,1,1]),axis=1);Rnew=L+Q
+              def ev(X):
+                  a,b,c=X.T;v=(a+c)/2;d=np.hypot((a-c)/2,b);return v-d,v+d
+              lower,upper=ev(Rnew);lor,_=ev(L);peak=np.maximum(upper,-lower);cover=np.maximum(upper,-lor)
+              if full:return L,Rnew,Z,cover,upper,-lor
+              j=int(np.argmax(peak));return [float(peak[j]),int(j//shape0[1]),int(j%shape0[1]),float(cover.max()),float(ev(Q)[1].max())]
+          def solveall(models,B,mode):
+              n=B.shape[1];w=np.zeros(n);best=w.copy();rows=[];rhs=[];steps=[]
+              bound=[((-2,2) if mode or j%2==1 else (0,0)) for j in range(n)]+[(0,2)]*n+[(0,None)]
+              scales=np.array([price(d,w)[0] for d in models])
+              def score(z):return max(price(d,z)[3]/scale for d,scale in zip(models,scales))
+              cur=score(best)
+              for it in range(15):
+                  for data,scale in zip(models,scales):
+                      R,M,G,sh=data;L,RN,Z,cover,hi,lo=price(data,w,True)
+                      ix=list(np.argpartition(cover,-min(48,len(cover)))[-min(48,len(cover)):])
+                      for rr in np.array_split(np.arange(sh[0]),8):
+                          for qq in np.array_split(np.arange(sh[1]),4):
+                              val=cover.reshape(sh)[np.ix_(rr,qq)];a,b=np.unravel_index(val.argmax(),val.shape);ix.append(rr[a]*sh[1]+qq[b])
+                      for j in np.unique(ix):
+                          for sign,X in ((1,RN),(-1,L)):
+                              a,b,c=X[j];e,V=np.linalg.eigh([[a,b],[b,c]]);k=1 if sign==1 else 0;p,q=V[:,k];h=sign*np.array([p*p,2*p*q,q*q])
+                              jac=np.asarray(h@M[3*j:3*j+3]).ravel()
+                              if sign==1:
+                                  v=p*Z[j,0]+q*Z[j,1]
+                                  jac+=np.asarray((2e-9*np.r_[p*v,q*v])@G[6*j:6*j+6]).ravel()
+                              rows.append(jac/scale);rhs.append(float((jac@w-sign*e[k])/scale))
+                  m0=len(rows);P=csr_matrix(np.stack(rows));A=hstack((P,csr_matrix((m0,n)),-np.ones((m0,1))))
+                  Abs=hstack((vstack((eye(n),-eye(n))),vstack((-eye(n),-eye(n))),csr_matrix((2*n,1))))
+                  Bud=hstack((csr_matrix(B.shape),csr_matrix(B),csr_matrix((len(B),1))))
+                  fit=linprog(np.r_[np.zeros(2*n),1.],A_ub=vstack((A,Abs,Bud),format='csr'),b_ub=np.r_[rhs,np.zeros(2*n),np.full(len(B),.000270)],bounds=bound,method='highs')
+                  assert fit.success,fit.message
+                  trial=fit.x[:n];direction=trial-best
+                  def line(s):return score(best+s*direction)
+                  opt=minimize_scalar(line,bounds=(0,1),method='bounded',options={'xatol':1e-7});v,s=min((cur,0.),(line(1.),1.),(float(opt.fun),float(opt.x)))
+                  if v<cur:best+=s*direction;cur=v
+                  w=trial;steps.append([it,fit.x[-1],cur,s]);print('NESTED_WORLD_TRAIN',mode,steps[-1],flush=True)
+              assert np.max(B@abs(best))<.000280
+              return best,steps
+          def run_nested():
+              L,curve=C.previous();S.L0=repaired(S.L0,S.d,S.k);S.Lo=repaired(S.Lo,S.Do,S.Ko);L=repaired(L,59,32)
+              ts=(.015225383132953851,.637884375,.650625,1.)
+              g=grid(318,192,.449);I,movie=framefun(g,L,curve);pool=[]
+              for t in ts:
+                  J=movie(t);z,_=fit(g,J,I,.037,14);pool.append(z)
+              tags=[];seen=[]
+              for r in range(14):
+                  for rows0 in pool:
+                      if len(rows0)<=r:continue
+                      side,x,q=rows0[r][:3];ij=indices(g,[(side,x,q)])[0];p=I[ij][0]
+                      if any(np.linalg.norm(abs(p)-abs(old))<.017 for old in seen):continue
+                      seen.append(p);tags.append((side,x,q))
+                      if len(tags)>=32:break
+                  if len(tags)>=32:break
+              assert len(tags)>0
+              pattern0,p0=pattern(g,I,tags);B=budget(pattern0,p0,6*len(tags))
+              del movie,I,J
+              g=tagged_grid(278,158,.459,tags);I,movie=framefun(g,L,curve);tr=[true_models(movie(t),I,g,tags,pattern0) for t in ts]
+              w1,h1=solveall(tr,B,0);w2,h2=solveall(tr,B,1);weights=[np.zeros(len(w1)),w1,w2];del movie,tr,I
+              reports=[]
+              for n,m,sh,times in ((426,241,.317,ts),(492,279,.863,ts),(258,151,.731,np.unique(np.r_[0.,1.,(np.arange(24)+.43)/24,np.linspace(.001,.049,14),.5,ts]))):
+                  g=tagged_grid(n,m,sh,tags);I,movie=framefun(g,L,curve);lines=[]
+                  for t in times:
+                      data=true_models(movie(t),I,g,tags,pattern0);rec=[]
+                      for w in weights:
+                          f,i,j,bound,var=price(data,w);rec.append([f,int(i>=len(g[0])),float(np.r_[g[0],g[1]*S.geom.R][i]),float(g[2][j]),bound,var])
+                      lines.append([float(t),rec])
+                  reports.append(lines);print('NESTED_WORLD_HELD',sh,[[max((r[1][k][0],r[0]) for r in lines),np.max(B@abs(w))] for k,w in enumerate(weights)],flush=True)
+              # independently resolve overlapping collars around the fixed material labels at four native clocks
+              collars=[]
+              for t in ts:
+                  result=np.zeros((3,2))
+                  for side,r,q in tags:
+                      rr=np.unique(np.clip(r+np.linspace(-.11,.11,25),0,S.geom.R if side else S.X));qq=np.unique(np.clip(q+np.linspace(-.20,.20,33),0,np.pi/2))
+                      xs=[.5*S.X] if side else rr;ys=rr/S.geom.R if side else [.5]
+                      g=(np.unique(np.r_[xs,[x for c,x,z in tags if c==0]]),np.unique(np.r_[ys,[x/S.geom.R for c,x,z in tags if c==1]]),np.unique(np.r_[qq,[z for c,x,z in tags]]))
+                      I,movie=framefun(g,L,curve);data=true_models(movie(t),I,g,tags,pattern0)
+                      for k,w in enumerate(weights):
+                          p=price(data,w);result[k]=np.maximum(result[k],[p[0],p[4]])
+                  collars.append([t,result.tolist()]);print('NESTED_WORLD_COLLAR',t,result.tolist(),flush=True)
+              f=Path('nested-world.json');f.write_text(json.dumps(dict(times=ts,tags=tags,radii=RA.tolist(),weights=[w.tolist() for w in weights],budget=[float(np.max(B@abs(w))) for w in weights],train=[h1,h2],held=reports,collars=collars),separators=(',',':'))+'\n')
+              print('NESTED_WORLD_HASH',hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run_nested()
+          EXACTCONE
+          python -u exact_cone.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2923-whole-time-nested-world-${{ matrix.part }}
+          path: ${{ runner.temp }}/nested-world.json
