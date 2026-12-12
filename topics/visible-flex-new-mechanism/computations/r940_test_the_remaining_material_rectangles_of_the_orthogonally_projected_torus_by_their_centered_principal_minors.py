@@ -78,7 +78,7 @@ def main():
     old=F(*map(int,h['all_constant_scale_lower']))
     original=F(53,128);wider=F((old.numerator*4096-1)//old.denominator,4096)
     if not original<wider<old:raise ValueError('actual parent points do not bracket the two numerical thresholds')
-    result=dict(finished=False,source=COVERRUN,archive=COVERHASH,accumulated=176941998,original_accepted=h['leaf_count'],old_rays=h['old_points'],endpoints=ep,old_lower=[str(old.numerator),str(old.denominator)],tests=[])
+    result=dict(finished=False,source=COVERRUN,archive=COVERHASH,accumulated=176941998,original_accepted=h['leaves'],old_rays=h['old_points'],endpoints=ep,old_lower=[str(old.numerator),str(old.denominator)],tests=[])
     def save():(o/OUT).write_text(json.dumps(result))
     print('six-dimensional-projection selected actual endpoint and parent comparison',ep,float(old),original,wider,flush=True);save()
     try:
