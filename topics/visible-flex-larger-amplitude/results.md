@@ -63,3 +63,5 @@
 - [R2423](results/R2423-certified-full-time-spectral-peaks-and-world-heights-at-eight-fixed-material-labels.md) 固定八点的有向整时真谱峰，七点整时在高度带外，两点峰值下界超过 2.60 ppb；盘上两点亦严格超 .01。
 
 - [R2449](results/R2449-finite-parabolic-core-ratios.md) 中心度量一喷匹配时精确计算定比例过渡的极限曲率；同核二型只需二次多项式检验，并有核心宽度的必要不等式。
+
+- [R2434](results/R2434-jointly-moving-the-initial-rim-and-the-whole-sphere-at-eighteen-times.md) 显式保留 124 个接缝控制，三种初面十八钟最高谱误差 .484879、.345761、.234731 ppb，第三种峰在 .697 肩部，最后七钟峰在盘缘。
