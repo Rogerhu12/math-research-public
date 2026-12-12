@@ -388,3 +388,9 @@
 - R940 已证明 [五闭球49.5 ppm](results/R940-five-full-thick-spheres-with-one-center-metric-at-49-5-ppm.md) 3038668叶全清，初径<2.98622、管≥0.298654、末标>.89643603312。精确带贯穿全钟，仍缺外盘跨隙。
 
 - R940 已证明 [三维经速投影](results/R940-an-exact-radial-metric-projection-for-the-cartesian-disks-preserving-both-jets.md) 保真盘两端二喷，全钟原地解径向系数。余|A|+B²/ε≤ε与整管，已接实控联解。
+
+- R940 [两端物理弦及内距窗的全查](results/R940-the-entire-two-mark-material-condition-can-be-searched-by-overlapping-intrinsic-windows-on-both-physical-endpoints.md)。3288330对/端细网最大2.02790088（门2.12992937），24改物粗格最高2.12407369且焦1.17135。
+
+- R940 [两姿球面应力、共渐近方向与时间重根](results/R940-simultaneous-asymptotic-directions-locate-the-loss-of-ellipticity-for-a-common-spherical-metric.md)。无共同渐近给两姿全局满射；精确同g混号球每对必有共渐近，每个光滑时刻至少一个方向兼零法率时间导。
+
+- R940 [保同一极开片跨有限阶负曲率的唯一性](results/R940-two-coincident-polar-caps-cannot-separate-across-an-ordinary-finite-order-negative-curvature-birth.md)。完整纬圈法率不零、阶p≤2(j−2)时Cʲ等距解不能在过渡后分离。
