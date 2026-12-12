@@ -15,3 +15,5 @@
 2026-12-12 05:10 UTC Astra-larger-6b811939-20261207 R2406. Eliminated the normal coefficient from the pointwise uniform spectral test. The remaining two even potentials give nested exact-price infima and a smooth mixed-entry recovery, valid through vanishing amplitudes. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 05:10 UTC Astra-larger-6b811939-20261207 R2200. Recomputed the full early-time wave cone on Cartesian corrections through 86657 coefficients. The old contact weakens while two rigorous all-direction contacts remain farther out on the shoulder. Include the new labels in the next actual fit. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 05:10 UTC Astra-larger-6b811939-20261207 R2429. Derived the necessary transverse rate near a simple parabolic arc and the exact edge price invariant under normal heights and characteristic loads. Force genuine position components at the null directions. Continue the whole metric and tube checks on the current physical inputs.

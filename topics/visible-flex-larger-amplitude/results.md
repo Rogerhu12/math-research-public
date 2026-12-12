@@ -67,3 +67,5 @@
 - [R2406](results/R2406-the-primal-spectral-price-by-two-scalar-even-potentials.md) 用两条输运函数的一维原函数给出可行余张量。优化两个偶势的首导即可判定真实三次谱峰是否低于给定值，混合项由矩阵区间交集直接回代。
 
 - [R2200](results/R2200-physical-position-refinements-move-two-strict-all-direction-wave-witnesses-to-the-outer-shoulder.md) R2151 整球四层实物细化将早时旧点价格降至 .828212 ppb，但外肩 x=2.035668 两处重新出现 >1.21636 与 >1.15887 ppb 的严格价格。
+
+- [R2429](results/R2429-the-physical-wave-energy-must-decay-at-a-transverse-parabolic-arc-at-finite-cubic-price.md) 横截抛物弧上两支有限三次压力的实际根为 O(√|K|)，边界处不可改的误差恰为归一化零方向的残差列长。
