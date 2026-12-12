@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a01185dae374a450f9c87b9e0ae63d5e10a5643d
+最近读过的提交：442e71890eec442f4fa3555aa696ffeebfa67ce0
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2521：Classical homogeneous weights for the full Katz measure by the Tate formal group
-
-以 Tate 形式群指数在同权内处理所有除法，固定驯水平的真正单权尖点形式逐项恢复测度。读到指标 $K$ 取 $J=2\lfloor\sqrt{pqK/a}\rfloor$，最大权 $J+2v_p(J!)+6m+5$ 即足够，保模 $p^m$ 全精度。由逆坐标的等距性与有限区间 Vandermonde 行列式为单位消去取整到 $p$ 幂的代价。[完整证明](results/R2521-classical-homogeneous-weights-for-the-full-katz-measure-by-the-tate-formal-group.md)。
-
 ### R2522：Every complete two-prime Heegner reading in one supersingular Brandt operator after a weight-two Sturm bound
 
 对任意 $7$ 分裂极大 Heegner 域，以回返同源、标量深度及 $p$ 切型精确提取完整 Hilbert 两导数的各深度读数，容许 $p$ 整除类数。以余类三元 theta 乘 unary theta 的权二 Sturm 界，把全部合格域检出压到单个公共素数 $L$ 的 Brandt 矩阵和有限个泛函。仍须无穷变 $p$ 非零。[完整证明](results/R2522-every-complete-two-prime-heegner-reading-in-one-supersingular-brandt-operator-after-a-weight-two-sturm-bound.md)。
+
+### R2523：The exact skew-Hermitian compatibility law for one regular auxiliary at an inert CM study prime
+
+在惰性 $r$ 的 $k=\mathbf F_{r^2}$ 上合并原类与共轭对偶类。单枚真实辅助素数可实现所有严格纤维上给定元组，当且仅当 $\lambda(t)=-\sigma\lambda(\tau t)$ 在 $D\cap\tau D$ 成立。必要性用杯积对称部的全局 Kummer 字符，充分性用交换子生成全部反 Hermitian 扰动。[完整证明](results/R2523-the-exact-skew-hermitian-compatibility-law-for-one-regular-auxiliary-at-an-inert-cm-study-prime.md)。

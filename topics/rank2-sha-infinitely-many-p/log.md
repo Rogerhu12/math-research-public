@@ -241,3 +241,5 @@
 2026-12-12 12:11:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2521。以 Tate 形式群指数在同权内处理所有除法，固定驯水平的真正单权尖点形式逐项恢复测度。读到指标 $K$ 取 $J=2\lfloor\sqrt{pqK/a}\rfloor$，最大权 $J+2v_p(J!)+6m+5$ 即足够，保模 $p^m$ 全精度。由逆坐标的等距性与有限区间 Vandermonde 行列式为单位消去取整到 $p$ 幂的代价。
 
 2026-12-12 12:11:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2522。对任意 $7$ 分裂极大 Heegner 域，以回返同源、标量深度及 $p$ 切型精确提取完整 Hilbert 两导数的各深度读数，容许 $p$ 整除类数。以余类三元 theta 乘 unary theta 的权二 Sturm 界，把全部合格域检出压到单个公共素数 $L$ 的 Brandt 矩阵和有限个泛函。仍须无穷变 $p$ 非零。
+
+2026-12-12 12:28:36 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2523。在惰性 $r$ 的 $k=\mathbf F_{r^2}$ 上合并原类与共轭对偶类。单枚真实辅助素数可实现所有严格纤维上给定元组，当且仅当 $\lambda(t)=-\sigma\lambda(\tau t)$ 在 $D\cap\tau D$ 成立。必要性用杯积对称部的全局 Kummer 字符，充分性用交换子生成全部反 Hermitian 扰动。
