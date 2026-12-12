@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：7b4f15cfde6889690d9baef0d4462bd2516f8bd8。
+最近读过 README 的提交：6bbdb963ded69997e693da7da56e56b5c370a799。
 
 ## 近期已证明
+
+- [**R2119-half-power-valuation-rank-modulo-p-at-good-primes-without-a-class-group-loss**](results/R2119-half-power-valuation-rank-modulo-p-at-good-primes-without-a-class-group-loss.md) 已证明。若 H≤(2/3−ε)p log p，奇粘合范数一值在同一有理扭的好素数上模 p 赋值秩 ≥p^{1/2−o(1)}，完全无类群损失。关键是逐标记的射影高度使 h(W_r)≤6H+O(log p)，好素数上除去十六次幂后用行列式控制剩余秩。另得任意高度的辅助模数界。
 
 - [**R2119-removing-all-nonscalar-inertia-from-the-odd-gluing-matching**](results/R2119-removing-all-nonscalar-inertia-from-the-odd-gluing-matching.md) 已证明。新原域匹配可全部落在同一有理二次扭的好素数上。对每个参数，分裂且四阶惯性处三标记全不消失，三或六阶惯性处绝对赋值的总对数代价 ≤96 log(fp)。用高斯格模二的特征向量及 Eisenstein 三椭圆积的联合形变理想证明，秩下界不变。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-all-height-rank-over-the-cartan-field-from-one-small-split-prime-of-the-polarization-discriminant**](results/R2119-all-height-rank-over-the-cartan-field-from-one-small-split-prime-of-the-polarization-discriminant.md) 已证明。若 −8p 有奇分裂素数 ℓ≤p^{1/4−ε}，原 K 中 U₂ 的乘法秩在一切高度和任意极点集下均 ≥(√p/ℓ)p^{−o(1)}，且给出同规模的分裂素数匹配。故每个 [X^c,X] 内除 O_{c,η}(1) 个 p 外秩至少 p^{1/2−η}。
 
-- [**R2119-a-common-odd-minimum-cancels-the-entire-elliptic-factor-over-the-cartan-field**](results/R2119-a-common-odd-minimum-cancels-the-entire-elliptic-factor-over-the-cartan-field.md) 已证明。若两个保留极化有相同的奇最小值 N≤√p 且 N≡3 mod4，适当定向后 U₂ 在所有真极点和实尖点有完全相同的椭圆因子。商减一在每个真极点的精确赋值是 min(⌈n/2⌉,⌈n′/2⌉)·(−v_q(j)/p)，两深度不同，实处有相同对数主项。
-
 ## 当前缺口和工作文件
 
-支撑可避开全部非标量惯性，不能直接由原曲线坏素数数目限制。须在好约化下利用赋值可除性和更精细的分裂信息。
+好素数上已产生许多独立分歧类，仍需证明它们受原椭圆曲线的额外全局约束；大高度下行列式估计本身不控制模 p 秩。
 
-在好约化匹配行上利用十六次幂及高度常数，把实秩转为无类群损失的模 p 赋值秩。
+检验这些范数一类的根式扩张与原椭圆曲线全部除法域的交，并推进要求全分裂的自由标记构造。
 
-全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地执行环境中断，暂以远程方式逐条提交，恢复后接回部分克隆。
+全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。

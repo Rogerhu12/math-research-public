@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-half-power-valuation-rank-modulo-p-at-good-primes-without-a-class-group-loss**](results/R2119-half-power-valuation-rank-modulo-p-at-good-primes-without-a-class-group-loss.md) 已证明。若 H≤(2/3−ε)p log p，奇粘合范数一值在同一有理扭的好素数上模 p 赋值秩 ≥p^{1/2−o(1)}，完全无类群损失。关键是逐标记的射影高度使 h(W_r)≤6H+O(log p)，好素数上除去十六次幂后用行列式控制剩余秩。另得任意高度的辅助模数界。
+
+好素数上已产生许多独立分歧类，仍需证明它们受原椭圆曲线的额外全局约束；大高度下行列式估计本身不控制模 p 秩。 检验这些范数一类的根式扩张与原椭圆曲线全部除法域的交，并推进要求全分裂的自由标记构造。
+
 [**R2119-removing-all-nonscalar-inertia-from-the-odd-gluing-matching**](results/R2119-removing-all-nonscalar-inertia-from-the-odd-gluing-matching.md) 已证明。新原域匹配可全部落在同一有理二次扭的好素数上。对每个参数，分裂且四阶惯性处三标记全不消失，三或六阶惯性处绝对赋值的总对数代价 ≤96 log(fp)。用高斯格模二的特征向量及 Eisenstein 三椭圆积的联合形变理想证明，秩下界不变。
 
 支撑可避开全部非标量惯性，不能直接由原曲线坏素数数目限制。须在好约化下利用赋值可除性和更精细的分裂信息。 在好约化匹配行上利用十六次幂及高度常数，把实秩转为无类群损失的模 p 赋值秩。
