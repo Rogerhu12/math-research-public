@@ -82,7 +82,9 @@ def main():
                 hh=np.r_[base.model.core.spectrum(wh@z),base.model.core.spectrum(wo@z)]
                 raw=pair.surface(y);gg=pair.geometry(*raw,radius)
                 h[i]=np.maximum(h[i],hh);g[i]=np.maximum(g[i],gg)
-                if do_law:laws[i].append(old.physical_laws(y[:,1:3],None,ash).tolist())
+                if do_law:
+                    ar=np.linalg.norm(np.cross(y[:,1],y[:,2]),axis=1).mean()
+                    laws[i].append(np.r_[old.physical_laws(y[:,1:3],None,ash),np.log(ar)].tolist())
             if len(times)>530 and (s+1)%60==0:S.update(priced=s+1,total=len(times),spectra=h.tolist(),geometry=g.tolist());save()
         return h,g,laws,diag
     ts=W.M.ts
