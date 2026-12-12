@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-carmichael-bound-for-unbounded-conductors-by-stacking-principal-series**](results/R2119-a-carmichael-bound-for-unbounded-conductors-by-stacking-principal-series.md) 已证明。实际 K=Q(√−3) 的两种配对中，若去 6p 导子全是扩大的模三检验可逆的三次素数，则剩余角阶 d 满足 λ(d)≤(g·τ(p−1)log p)^C，其中 λ 为 Carmichael 函数，g=(p+1)/d。可有任意多个分解和惰性素数。证明用循环商的逐位子集同时隔离所有小稳定子，再将不同主系列排成同一个矩阵。无需 p+1 有大二幂。
+
 - [**R2119-linear-rank-from-sampling-the-principal-series-exponent-on-two-angular-sets**](results/R2119-linear-rank-from-sampling-the-principal-series-exponent-on-two-angular-sets.md) 已证明。在特征三将若干主系列配对按指数和排成一个矩阵。若有一个孤立的非正规化子双陪集，两边角集合各容纳正比例短等差数列，则用与角密度倒数及角指数成正比的主系列抽样即可得线性秩。不要求角集合由小模数余类构成，且容许舍弃稀少的主系列指数。
 
 - [**R2119-preserving-the-two-pairing-exclusions-through-nearly-linearly-many-cubic-primes-at-every-level**](results/R2119-preserving-the-two-pairing-exclusions-through-nearly-linearly-many-cubic-primes-at-every-level.md) 已证明。在全部惰性 p 上，对两种配对排除构造共同素数集，漏掉的密度小于 p 的任意负幂，九倍层另去掉 ±1。允许其中 φ(p−1)/(4 log²p) 个不同三次素因子，并可另加任意多个全可逆素因子，仍得 2^{v₂(p+1)}≪3^{2v₃(p+1)}4^{ω(p+1)}log⁷p。用初始配对子式的单项式指数分配损失，不要求各剩余系统可逆。
