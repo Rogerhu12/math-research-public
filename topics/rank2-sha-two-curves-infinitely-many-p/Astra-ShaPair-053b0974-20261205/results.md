@@ -77,3 +77,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.890.** [A linear-degree extraction for the mixed wild moments and a congruence at the moving Hecke index $p^2+p-2$](results/R57-890.md). 把 K/(−p) 的读数化成 2H/p² 加一个有限域中的 p 次幂。混合二、三次项只需 4p+O(1) 阶展开和极部总次数至多 p+O(1) 的插值，未知的换参数常数完全消去。
 
 - **R57.891.** [Exact separation of the odd and even residual Kummer lines and a uniform lower bound in every Gaussian direction](results/R57-891.md). 第一层取反分圆方向时偶层给互补剩余线，其余方向两线的行列式恰一阶。每个 n≥2 的通常 Selmer 维数至少为 pⁿ−1 减同奇偶性本原次数和再加原维数 s。
+
+- **R57.892.** [One tame angular length bounds the total excess of all primitive anticyclotomic coranks](results/R57-892.md). 第一角长度 e₁ 至少为原余秩 r、反分圆行列式 μ 及各本原层超出奇偶下界的余秩之和。e₁≤(1/4+o(1))φ(p+1)。
