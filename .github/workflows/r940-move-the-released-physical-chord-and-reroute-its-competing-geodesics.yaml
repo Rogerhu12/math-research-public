@@ -1,0 +1,75 @@
+name: Change the released endpoint chord and its competing physical shortcuts
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261212-two-protected-endpoint-chords-and-recomputed-shortcuts-on-the-moving-thick-sphere.json
+permissions:
+  actions: read
+  contents: read
+jobs:
+  geometry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/r940-targeted-continuous-contact-cell-refinement-for-the-seven-step-sphere.yaml
+            /topics/visible-flex-new-mechanism/computations/20261212-two-protected-endpoint-chords-and-recomputed-shortcuts-on-the-moving-thick-sphere.json
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_positive_common_parallel_of_the_changed_full_tensor_sphere_at_all_material_and_physical_times.py
+      - name: Restore the recorded scientific dependency paths
+        shell: bash
+        run: |
+          python - <<'PY' | git sparse-checkout set --no-cone --stdin
+          from pathlib import Path
+          manifest = '.github/workflows/r940-targeted-continuous-contact-cell-refinement-for-the-seven-step-sphere.yaml'
+          paths = {line.strip() for line in Path(manifest).read_text().splitlines() if line.strip().startswith('/topics/visible-flex-new-mechanism/')}
+          paths.update(["/topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_spherical_chord_and_its_competing_intrinsic_shortcuts_by_smooth_ambient_fields.py","/topics/visible-flex-new-mechanism/scripts/r940_match_all_endpoint_pairs_by_their_intrinsic_intervals_and_move_the_endpoint_conformally.py","/topics/visible-flex-new-mechanism/scripts/r940_tabulate_both_actual_complementary_disk_area_coordinates_and_smooth_the_protected_arc_clocks.py","/topics/visible-flex-new-mechanism/scripts/r940_recover_the_actual_material_shear_on_both_complete_marked_spherical_disks.py","/topics/visible-flex-new-mechanism/scripts/r940_construct_an_arclength_registered_material_circle_through_all_actual_marks_of_the_certified_two_step_sphere.py","/topics/visible-flex-new-mechanism/scripts/r940_repair_the_true_space_time_focal_contacts_on_the_sphere_with_coupled_physical_folds_and_positive_latitude_changes.py","/topics/visible-flex-new-mechanism/scripts/r940_couple_positive_axial_latitude_changes_to_true_fold_motion_of_the_released_two_endpoint_sphere.py","/topics/visible-flex-new-mechanism/scripts/r940_jointly_release_the_initial_diameter_and_both_ends_of_the_high_degree_fold_corrected_spherical_movie.py","/topics/visible-flex-new-mechanism/scripts/r940_move_the_entire_sphere_by_a_spectrally_resolved_normal_speed_at_every_parabolic_fold.py","/topics/visible-flex-new-mechanism/scripts/r940_jointly_move_the_normal_loop_sphere_using_its_positive_gauss_mass_the_frozen_full_tensor_and_both_true_marked_witnesses.py","/topics/visible-flex-new-mechanism/scripts/r940_certify_the_marked_endpoints_and_actual_normal_tube_after_two_global_normal_circulation_steps.py","/topics/visible-flex-new-mechanism/scripts/r940_vary_the_actual_spherical_normal_field_against_closed_polar_metric_circulations_and_the_initial_registered_tensor.py","/topics/visible-flex-new-mechanism/scripts/r940_move_the_actual_registered_strain_of_both_opposite_gauss_sheets_with_an_area_neutral_prescribed_second_jet.py","/topics/visible-flex-new-mechanism/scripts/r940_make_a_continuous_area_neutral_two_sheet_physical_change_on_the_certified_six_step_spherical_movie.py","/topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_normal_tube_of_the_nine_profile_hersch_world_with_exact_degree_eight_time_controls.py","/topics/visible-flex-new-mechanism/scripts/r940_enclose_the_real_first_variation_integrals_and_second_time_derivatives_of_the_quartic_spherical_steiner_offsets.py","/topics/visible-flex-new-mechanism/scripts/r940_certify_the_remaining_spherical_tube_cells_with_correlated_second_order_physical_parallel_offsets.py","/topics/visible-flex-new-mechanism/scripts/r940_enclose_explicit_stereographic_gauss_inverses_and_the_finite_area_capacity_of_two_true_physical_sheets.py","/topics/visible-flex-new-mechanism/scripts/r940_move_the_physical_sixth_degree_sphere_on_an_exact_gauss_support_area_level_and_reprice_the_entire_material_metric.py","/topics/visible-flex-new-mechanism/scripts/r940_locate_two_unexposed_physical_gauss_sheets_on_the_sixth_degree_sphere_and_move_them_on_the_same_linear_area_level.py","/topics/visible-flex-new-mechanism/scripts/r940_certify_actual_opposite_interior_gauss_inverses_and_a_nonzero_area_correction_on_the_terminal_sphere.py","/topics/visible-flex-new-mechanism/scripts/r940_certify_the_true_inverse_material_witnesses_and_the_physical_tube_of_the_joined_five_hersch_spheres.py","/topics/visible-flex-new-mechanism/scripts/r940_solve_the_covariant_relative_power_center_and_its_actual_material_metric_loads_on_the_sphere.py","/topics/visible-flex-new-mechanism/scripts/r940_change_a_thick_spherical_movie_and_one_global_positive_tensor_built_from_its_actual_pullback_metrics.py","/.github/workflows/r940-targeted-continuous-contact-cell-refinement-for-the-seven-step-sphere.yaml","/topics/visible-flex-new-mechanism/computations/20261212-two-protected-endpoint-chords-and-recomputed-shortcuts-on-the-moving-thick-sphere.json","/topics/visible-flex-new-mechanism/scripts/r940_certify_the_positive_common_parallel_of_the_changed_full_tensor_sphere_at_all_material_and_physical_times.py"])
+          for path in sorted(paths):
+              print(path)
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install scientific and directed arithmetic
+        run: |
+          python -m pip install --only-binary=:all: numpy scipy numba python-flint
+      - name: Restore the four fixed physical inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          restore() {
+            id="$1"
+            expected="$2"
+            target="$3"
+            temp="$(mktemp)"
+            mkdir -p "$target"
+            for delay in 0 75 150 300 600 900 1200 1800; do
+              sleep "$delay"
+              if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/$id/zip" > "$temp"; then
+                echo "$expected  $temp" | sha256sum -c -
+                unzip -q "$temp" -d "$target"
+                rm -f "$temp"
+                return 0
+              fi
+            done
+            rm -f "$temp"
+            return 1
+          }
+          restore 16511705355 d752eed45fc44d6cb89f8c891364c83f0b47aa60eab28a5b7f4947c4172a325a parent/raw
+          restore 16513111265 81ea23dc816e7a93e85fc47385816f5371c1a766f1f2b9e7573cf12b39a94e7d parent/balanced
+          restore 16570061301 f22a1a9e1d4adfaa94e8d5ad342054cdd64472a833e7bb28a63c2d1821335154 parent/physical-offset
+          restore 16580731103 7036c706f70c1fe833510e72617991909d10180186989810ca146bbdd569a52f parent/six-more-steps
+          restore 16584049866 e5e467f22a5da3572574c88d2d1c928fd931ef532a1eb7cb6d087c436ad4e310 parent/two-gauss-sheets
+          restore 16582677104 138f70d7d320ae6776c20a694b5459f54a2b048ac96506e164e666ff3abde61d parent/original-six-step-geometry
+          restore 16589516055 2b9a07011ccd83402a7c1836f96d085a04b24a67e5e14df0f5920652d209bc3b parent/changed-normal-world
+          restore 16596992455 09c5a19409a3d6b6324a6ed06846b47ce811dac35a7e0382e879fd47e77e25f7 parent/three-real-marks
+          restore 16600230875 57aa7c8f56296d8341146d995cd07b5127b5174a3421f91650c5b71ae781c942 parent/exhaustive-chords
+      - name: Fit the physical chord and re-solve the true shortcut graph
+        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_spherical_chord_and_its_competing_intrinsic_shortcuts_by_smooth_ambient_fields.py topics/visible-flex-new-mechanism/computations/20261212-two-protected-endpoint-chords-and-recomputed-shortcuts-on-the-moving-thick-sphere.json parent report
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-endpoint-chord-and-rerouted-physical-shortcuts
+          path: report/
