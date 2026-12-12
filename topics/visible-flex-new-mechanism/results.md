@@ -381,3 +381,5 @@
 - R940 已证明 [真面松区重建](results/R940-recovering-a-free-region-of-the-actual-limit-despite-curvature-peaks-in-the-approximants.md) 固定初靶，几乎处处R∈(.298826,.29883)若正下确界，则有真极限峰每邻域真管紧区正面积或球平片。混光滑极限消高频伪饱和，球平片二阶仍待。
 
 - R940 已证明 [正平台须真极限全无松区](results/R940-one-free-open-patch-anywhere-on-the-actual-limiting-sphere-suffices-for-descent.md) 固定初靶、六标与统一双宏，几乎处处R∈(.298826,.298830)若正下确界，有极限峰物每开片本质焦饱和或含真远足。消平球例外。待排全饱和或真精化。
+
+- R940 [Hu 真实同材径线两端切向](results/R940-two-moving-Hu-patches-keep-all-cross-patch-feet-while-the-true-screw-axis-turns-through-a-right-angle.md#recovering-both-registered-endpoint-tangents-at-finite-strain)排同步转轴的一 ppm 补面，终相需要长 >1.10949413，初形给 <1.07084169；同一摆位的全时片间净距 >.54560619。
