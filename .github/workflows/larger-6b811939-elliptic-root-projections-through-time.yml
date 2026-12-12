@@ -1,0 +1,259 @@
+name: Check monotone projections of elliptic second-form roots on the true caps and waist
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-elliptic-root-projections-through-time.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 280
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          fourier_commit=e16a1c0f873d3a21cd4b42745a579ce096ab440d
+          cubic_commit=b2426d60c870d65419c8aa3a48b858fc502202d8
+          hessian_commit=9d415e4b95ff8f86a4a14a73e57378d25f8ced46
+          directional_commit=c70448686ab6172f1f5917b185a1b3647a2c4884
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$fourier_commit" "$cubic_commit" "$hessian_commit" "$directional_commit"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$fourier_commit:.github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml" > r2195.yml
+          git -C rules-main show "$cubic_commit:.github/workflows/larger-6b811939-continuous-cubic-world-fields.yml" > r2199.yml
+          git -C rules-main show "$hessian_commit:.github/workflows/larger-6b811939-projected-hessian-material-net.yml" > r2211.yml
+          git -C rules-main show "$directional_commit:.github/workflows/larger-6b811939-directional-gram-reweighted-cubic.yml" > r2215.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          s=Path('r2195.yml').read_text().split("<<'WORLD'\n",1)[1].split("\n          WORLD",1)[0]
+          Path('smooth_world_update.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2199.yml').read_text().split("<<'CUBIC'\n",1)[1].split("\n          CUBIC",1)[0]
+          Path('spatial_cubic.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2211.yml').read_text().split("<<'HESS'\n",1)[1].split("\n          HESS",1)[0]
+          Path('projected_hessian.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2215.yml').read_text().split("<<'DIRECTION'\n",1)[1].split("\n          DIRECTION",1)[0]
+          Path('directional.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2195-nonaffine-*
+          run-id: 48892142824
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fourier
+      - uses: actions/download-artifact@v4
+        with:
+          name: r2279-schur-initial
+          run-id: 48911111472
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}
+      - name: Compare three actual refinements with the same new initial metric
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > cone_metric.py <<'CONE'
+          import numpy as np
+          from initial import F
+          
+          def pack(a,b,c):
+              return np.stack([a,F.SQ*b,c],axis=-1)
+          
+          def asymptotic(form,detg):
+              m=np.empty((len(form),2,2));m[:,0,0]=form[:,0];m[:,1,1]=form[:,2]
+              m[:,0,1]=m[:,1,0]=form[:,1]/F.SQ
+              lam,v=np.linalg.eigh(m);a,b=lam.T
+              active=(a*b/detg < -1.e-7)&(a < -1.e-8)&(b > 1.e-8)
+              ua=np.sqrt(np.maximum(0.,-a));ub=np.sqrt(np.maximum(0.,b))
+              den=np.hypot(ua,ub);den[~active]=1.
+              p=ua[:,None]*v[:,:,0]/den[:,None];q=ub[:,None]*v[:,:,1]/den[:,None]
+              def rank(z):return pack(z[:,0]**2,z[:,0]*z[:,1],z[:,1]**2)
+              return active,rank(p+q),rank(p-q)
+          
+          def project(r,cone,subgradient=False):
+              active,P,M=cone
+              # A trace-zero residual is optimal whenever the starting trace is negative.
+              tr=r[:,0]+r[:,2];tau=np.where(active,np.maximum(-tr,0.),0.)
+              D=P-M;norm=np.sum(D*D,axis=1);v=r+tau[:,None]*M
+              a=np.clip(-np.sum(v*D,axis=1)/np.maximum(norm,1.e-300),0.,tau)
+              b=tau-a;out=v+a[:,None]*D
+              size=F.sizes(out)
+              if not subgradient:return out,size,a,b
+              # Positive/negative eigenprojector when the local increments stay zero.
+              delta=r[:,0]-r[:,2];mix=F.SQ*r[:,1];rad=np.hypot(delta,mix)
+              cs=delta/np.maximum(rad,1.e-300);sn=mix/np.maximum(rad,1.e-300)
+              sg=np.where(tr>=0,1.,-1.)
+              Y=pack(.5*(sg+cs),.5*sn,.5*(sg-cs))
+              paid=(tau>0)&(size>0)
+              Z=out[paid]/(2*size[paid,None])
+              C=np.where((a[paid]>=tau[paid])[:,None],P[paid],M[paid])
+              h=np.sum(Z*C,axis=1);Z[:,0]-=h;Z[:,2]-=h
+              Y[paid]=Z;Y[size<1.e-15]=0.
+              return out,size,a,b,Y
+          CONE
+          cat > fitwaves.py <<'WAVES'
+          """Search fixed real projections of the complex elliptic root over the unchanged whole time interval."""
+          import hashlib,json,sys
+          from pathlib import Path
+          import numpy as np
+          from scipy.ndimage import minimum_filter
+          from initial import C,J,S
+          ANGLES=np.arange(24)*np.pi/12
+          LABEL=[('complex',float(a)) for a in ANGLES]+[('angle',1.),('angle',-1.),('A/C',1.),('A/C',-1.),('B/C',1.),('B/C',-1.)]
+          def evaluate(op,t,curve,chart,nr):
+              j=op.baseline(t)+op.real(curve(t))
+              j=j[:nr] if chart==0 else j[-nr:]
+              dr=j[:,:,[1,2],:];n=np.cross(dr[:,:,0],dr[:,:,1]);det=np.sum(n*n,axis=-1);n/=np.sqrt(det)[...,None]
+              b=np.einsum('...ki,...i->...k',j[:,:,3:6],n);A,B,C=np.moveaxis(b,-1,0)
+              detb=A*C-B*B;K=detb/det
+              cmin=abs(C)/np.sum(dr[:,:,1]*dr[:,:,1],axis=-1)
+              ok=(K>.003)&(cmin>.012)
+              den=np.where(ok,C,1.);re=-B/den;im=np.sqrt(np.maximum(0.,detb))/abs(den)
+              arg=np.arctan2(im,re);ratio=A/den
+              return K,cmin,re,im,arg,ratio,ok
+          def scalar(re,im,arg,ratio,idx):
+              name,p=LABEL[idx]
+              if name=='complex':return re*np.cos(p)+im*np.sin(p)
+              if name=='angle':return p*arg
+              if name=='A/C':return p*ratio
+              return -p*re
+          def setup(rad,q,chart,L):
+              xx=rad if not chart else np.array([.5]);y=rad if chart else np.array([.64])
+              return S.operators((xx,y,q),L,59,32)
+          def screen(chart,rad,q,L,curve):
+              op=setup(rad,q,chart,L);dims=(len(rad),len(q))
+              worst=np.full((*dims,len(LABEL)),1.e8);km=np.full(dims,1.e8);cm=km.copy();valid=np.ones(dims,dtype=bool)
+              nodes=np.unique(np.r_[.5*(1-np.cos(np.linspace(0,np.pi,289))),np.arange(1,65)/1024,.25,.75])
+              prev=None;velocities=[]
+              for t in nodes:
+                  K,c,re,im,arg,rat,ok=evaluate(op,t,curve,chart,len(rad));valid&=ok;km=np.minimum(km,K);cm=np.minimum(cm,c)
+                  z=np.stack([scalar(re,im,arg,rat,k) for k in range(len(LABEL))],axis=-1)
+                  if prev is not None:
+                      worst=np.minimum(worst,(z-prev)/(t-old));velocities.append(np.stack(((re-last_re)/(t-old),(im-last_im)/(t-old)),axis=-1))
+                  last_re=re;last_im=im
+                  old=t;prev=z
+              worst[~valid]=-1.e8
+              region=np.ones(dims,dtype=bool)
+              if chart==0:region&=(rad[:,None]>.014)&(rad[:,None]<.28)
+              else:region&=(rad[:,None]>.025)&(rad[:,None]<.85)
+              region&=(q[None,:]>.018)&(q[None,:]<np.pi/2-.018)
+              worst[~region]=-1.e8;rows=[]
+              for half in (1,3,5):
+                  wide=minimum_filter(worst,size=(2*half+1,2*half+1,1),mode='constant',cval=-1.e8)
+                  by=wide.max(axis=(0,1))
+                  for k in sorted(range(len(LABEL)),key=lambda f:-by[f])[:5]:
+                      i,j=np.unravel_index(np.argmax(wide[:,:,k]),dims)
+                      if by[k]<=-1.e7:continue
+                      rows.append(dict(half=half,idx=int(k),proj=LABEL[k],gridmin=float(by[k]),minK=float(km[i-half:i+half+1,j-half:j+half+1].min()),
+                                  rect=[rad[i-half],rad[i+half],q[j-half],q[j+half]],center=[rad[i],q[j]]))
+              # Derivative directions fit a strictly positive real projection iff they
+              # lie in an open semicircle. The largest circular gap tests every angle.
+              V=np.stack(velocities)
+              arg=np.sort(np.arctan2(V[...,1],V[...,0]),axis=0)
+              gaps=np.diff(np.concatenate((arg,arg[:1]+2*np.pi),axis=0),axis=0)
+              gap=gaps.max(axis=0);rad=np.min(np.linalg.norm(V,axis=-1),axis=0)
+              local=rad*np.cos(.5*(2*np.pi-gap));local[~(valid&region)]=-1.e8
+              for half in (1,3,5):
+                  broad=minimum_filter(local,size=2*half+1,mode='constant',cval=-1.e8)
+                  ids=np.argpartition(broad.ravel(),-min(24,broad.size))[-min(24,broad.size):]
+                  best=None
+                  for ix in ids:
+                      i,j=np.unravel_index(ix,dims)
+                      if broad[i,j]<=-1.e7:continue
+                      v=V[:,i-half:i+half+1,j-half:j+half+1,:].reshape(-1,2)
+                      a=np.sort(np.arctan2(v[:,1],v[:,0]));g=np.diff(np.r_[a,a[0]+2*np.pi]);k=int(g.argmax())
+                      phi=float(a[k]+g[k]+.5*(2*np.pi-g[k]))
+                      score=float(np.min(v@np.array([np.cos(phi),np.sin(phi)])))
+                      if best is None or score>best['gridmin']:
+                          best=dict(half=half,idx=-1,proj=('unrestricted',phi),gridmin=score,minK=float(km[i-half:i+half+1,j-half:j+half+1].min()),
+                                    rect=[rad[i-half],rad[i+half],q[j-half],q[j+half]],center=[rad[i],q[j]])
+                  if best:rows.append(best)
+              return rows
+          def validate(row,chart,L,curve):
+              r0,r1,q0,q1=row['rect'];rad=np.linspace(r0,r1,9);q=np.linspace(q0,q1,9)
+              op=setup(rad,q,chart,L);idx=row['idx'];ts=np.linspace(0,1,769);zs=[];ks=[];cs=[];xy=[]
+              for t in ts:
+                  K,c,re,im,arg,rat,ok=evaluate(op,t,curve,chart,len(rad))
+                  datum=scalar(re,im,arg,rat,idx) if idx>=0 else re*np.cos(row['proj'][1])+im*np.sin(row['proj'][1])
+                  zs.append(datum);ks.append(float(K.min()));cs.append(float(c.min()))
+                  xy.append(np.stack((re,im),axis=-1))
+              z=np.stack(zs);h=ts[1]-ts[0];d=np.empty_like(z)
+              d[2:-2]=(z[:-4]-8*z[1:-3]+8*z[3:-1]-z[4:])/(12*h)
+              d[0]=(-25*z[0]+48*z[1]-36*z[2]+16*z[3]-3*z[4])/(12*h)
+              d[1]=(-3*z[0]-10*z[1]+18*z[2]-6*z[3]+z[4])/(12*h)
+              d[-1]=-(-25*z[-1]+48*z[-2]-36*z[-3]+16*z[-4]-3*z[-5])/(12*h)
+              d[-2]=-(-3*z[-1]-10*z[-2]+18*z[-3]-6*z[-4]+z[-5])/(12*h)
+              ii=np.unravel_index(d.argmin(),d.shape)
+              xy=np.stack(xy);v=np.diff(xy,axis=0)/h;mins=[];angles=[];boxes=[]
+              for k in range(12):
+                  segment=xy[64*k:64*k+65]
+                  boxes.append((segment.min(axis=0),segment.max(axis=0)))
+                  if k==11:continue
+                  arr=v[64*k:64*k+128].reshape(-1,2);aa=np.sort(np.arctan2(arr[:,1],arr[:,0]))
+                  gg=np.diff(np.r_[aa,aa[0]+2*np.pi]);cut=int(gg.argmax())
+                  angle=float(aa[cut]+gg[cut]+.5*(2*np.pi-gg[cut]))
+                  mins.append(float((arr@np.array([np.cos(angle),np.sin(angle)])).min()));angles.append(angle)
+              sep=np.inf
+              for k,(a,b) in enumerate(boxes):
+                  for c,e in boxes[k+2:]:
+                      distance=np.maximum(0.,np.maximum(a-e,c-b))
+                      sep=min(sep,float(np.linalg.norm(distance,axis=-1).min()))
+              return dict(adjacent_projection_secant=min(mins),adjacent_angles=angles,nonadjacent_box_gap=sep,minK=min(ks),minCC=min(cs),finest_secant=float(np.min(np.diff(z,axis=0))/h),derivative4=float(d.min()),derivative_max=float(d.max()),
+                          at=[ts[ii[0]],rad[ii[1]],q[ii[2]]],initial_root=xy[0,4,4].tolist(),final_root=xy[-1,4,4].tolist(),swing=float(np.min(z[-1]-z[0])))
+          def main(chart):
+              L,curve=C.previous();S.L0=J.repaired(S.L0,S.d,S.k);S.Lo=J.repaired(S.Lo,S.Do,S.Ko);L=J.repaired(L,59,32)
+              rad=np.linspace(.005,.29,83) if chart==0 else np.linspace(.01,.88,91)
+              q=np.linspace(0,np.pi/2,95)
+              rows=screen(chart,rad,q,L,curve);chosen=[]
+              for h in (1,3,5):
+                  al=[r for r in rows if r['half']==h]
+                  if al:chosen.append(max(al,key=lambda r:r['gridmin']))
+              for row in chosen:
+                  row['held']=validate(row,chart,L,curve);print('ELLIPTIC_PATCH',chart,json.dumps(row,separators=(',',':')),flush=True)
+              out=Path('elliptic-root-%d.json'%chart);out.write_text(json.dumps(dict(chart=chart,all=rows,checks=chosen),separators=(',',':'))+'\n')
+              print('ELLIPTIC_DONE',chart,hashlib.sha256(out.read_bytes()).hexdigest())
+          if __name__=='__main__':main(int(sys.argv[1]))
+          WAVES
+          python -u fitwaves.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2323-elliptic-roots-${{ matrix.part }}
+          path: ${{ runner.temp }}/elliptic-root-${{ matrix.part }}.json
