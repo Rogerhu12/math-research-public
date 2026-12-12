@@ -53,6 +53,9 @@ I exponential(double d){
 }
 I ex(I x){return I(exponential(x.l).l,exponential(std::min(x.h,0.)).h);}
 
+#ifdef R940_CENTERED_SECOND_JET
+#include "r940_centered_angular_second_derivatives_for_the_geometric_ray_cover.hpp"
+#else
 struct J {
     I p,u,v;
     J(double x=0):p(x),u(0),v(0){}
@@ -68,6 +71,7 @@ J operator/(J x,J y){return x*inverse(y);}
 J square(J x){I f=I(2)*x.p;return J(sq(x.p),f*x.u,f*x.v);}
 J square_root(J x){I y=root(x.p),d=I(.5)/y;return J(y,d*x.u,d*x.v);}
 J expneg(J x){I y=ex(x.p);return J(y,y*x.u,y*x.v);}
+#endif
 template<class T>using V=array<T,3>;
 template<class T>V<T> plus(V<T> x,V<T> y){for(int k=0;k<3;k++)x[k]=x[k]+y[k];return x;}
 template<class T>V<T> minusv(V<T> x,V<T> y){for(int k=0;k<3;k++)x[k]=x[k]-y[k];return x;}
@@ -85,6 +89,9 @@ struct Box{int face,level,u,v;};
 
 std::pair<V<J>,V<J>> position_normal(const Data& d,const Box& box,bool point){
     int m=1<<box.level;double a=2.*box.u/m-1,b=2.*box.v/m-1,h=2./m;
+    #ifdef R940_CENTERED_SECOND_JET
+    coordinate_radius=point?0.:h/2;
+    #endif
     I U=point?I(a+h/2):I(a,a+h),V0=point?I(b+h/2):I(b,b+h);
     int perm=box.face/2,sg=box.face%2?1:-1;
     V<J> n;n[perm]=J(sg);n[(perm+1)%3]=J(U,1,0);n[(perm+2)%3]=J(V0,0,1);n=normalized(n);
