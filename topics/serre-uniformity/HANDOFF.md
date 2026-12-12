@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：8835c1162ea3edc3756f76ae4b3f51013754cc02。
+最近读过 README 的提交：01d8dcdbe82fbd62b82e2be43bbe1f31a97a197c。
 
 ## 近期已证明
+
+- [**R2119-the-exact-rank-function-across-both-sides-of-the-tame-tower**](results/R2119-the-exact-rank-function-across-both-sides-of-the-tame-tower.md) 已证明。设 ℓ≥5、ℓ^a∣p+1、r 为原 K 的 ℓ 秩。各层反射固定子域与另一侧的 ℓ 秩由同一列 r 个整数在 (ℓ^j−1)/2 和 (ℓ^j+1)/2 截断求和，且两侧间有以原类群为核的正合列。每一新层的类数赋值增量又有两个量中较小者给出的下界。
 
 - [**R2119-squares-in-the-actual-dihedral-class-numbers-and-angular-unit-indices**](results/R2119-squares-in-the-actual-dihedral-class-numbers-and-angular-unit-indices.md) 已证明。所有精确阶类数商均为整数，唯一可能分母是未分歧三次层的 3。D>4 且奇 d>3 整除 p+1 时，精确阶类数商和单位指数商都是完全平方，给出反射子域中的平方根及三次层的精确修正。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-dyadic-saving-in-the-joint-angular-defect**](results/R2119-the-dyadic-saving-in-the-joint-angular-defect.md) 已证明。在前一联合计数中剥离两个伯努利族强制的 2 幂，局部及全局饱和奇角的统一下界提高为 1.49p/log p。
 
-- [**R2119-many-saturated-odd-angles-in-the-two-cm-comparison-rows**](results/R2119-many-saturated-odd-angles-in-the-two-cm-comparison-rows.md) 已证明。在两个 CM 比较行，至少 (½ log(π²/√D₀)−o(1))p/log p 个奇角同时局部及全局饱和，两行都可取常数 0.79。无需伯努利正则性。
-
 ## 当前缺口和工作文件
 
-反射公式仍允许大小相容的整数平方。还需从同一个旋转群的整表示中提取层间限制和实际全局上界。
+精确秩并不控制无关素数支撑的相对类数。仍要从实际坐标单位或同一曲线的全部层中得到额外限制。
 
-求出反射子域在所有 ℓ 幂层的类群秩函数，并继续联立坐标差的两个局部读数。
+研究零数字分量的互补深斜率是否有内在的非自动值，并转向所有深度的单点域。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。

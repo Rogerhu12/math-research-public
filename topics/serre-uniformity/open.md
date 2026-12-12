@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-exact-rank-function-across-both-sides-of-the-tame-tower**](results/R2119-the-exact-rank-function-across-both-sides-of-the-tame-tower.md) 已证明。设 ℓ≥5、ℓ^a∣p+1、r 为原 K 的 ℓ 秩。各层反射固定子域与另一侧的 ℓ 秩由同一列 r 个整数在 (ℓ^j−1)/2 和 (ℓ^j+1)/2 截断求和，且两侧间有以原类群为核的正合列。每一新层的类数赋值增量又有两个量中较小者给出的下界。
+
+精确秩并不控制无关素数支撑的相对类数。仍要从实际坐标单位或同一曲线的全部层中得到额外限制。 研究零数字分量的互补深斜率是否有内在的非自动值，并转向所有深度的单点域。
+
 [**R2119-squares-in-the-actual-dihedral-class-numbers-and-angular-unit-indices**](results/R2119-squares-in-the-actual-dihedral-class-numbers-and-angular-unit-indices.md) 已证明。所有精确阶类数商均为整数，唯一可能分母是未分歧三次层的 3。D>4 且奇 d>3 整除 p+1 时，精确阶类数商和单位指数商都是完全平方，给出反射子域中的平方根及三次层的精确修正。
 
 反射公式仍允许大小相容的整数平方。还需从同一个旋转群的整表示中提取层间限制和实际全局上界。 求出反射子域在所有 ℓ 幂层的类群秩函数，并继续联立坐标差的两个局部读数。
