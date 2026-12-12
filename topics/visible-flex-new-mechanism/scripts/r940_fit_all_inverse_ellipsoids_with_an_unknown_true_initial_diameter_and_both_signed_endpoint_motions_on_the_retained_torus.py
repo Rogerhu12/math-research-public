@@ -303,8 +303,8 @@ def main():
             ic,A,upper=bank[j];alpha=gains[j];report['selected']=ic
             ep=report['candidates'][ic]['endpoint'];image=F(*ep['image_lower'])*alpha
             report['selected_geometry']=dict(diameter_upper=str(upper*alpha),reach_lower=str(upper*alpha/10),
-                signed=ep['signed'],unnormalized_image_lower=str(image),beats_feasible_common=(values[j]['scaled_peak']<feasible-1.e-9),
-                beats_all_common_on_fine=(values[j]['scaled_peak']<oldbest-1.e-9))
+                signed=ep['signed'],unnormalized_image_lower=str(image),beats_feasible_common=bool(values[j]['scaled_peak']<feasible-1.e-9),
+                beats_all_common_on_fine=bool(values[j]['scaled_peak']<oldbest-1.e-9))
             numer=np.array([[str(t.numerator) for t in flatten(Q)] for Q in A])
             denom=np.array([[str(t.denominator) for t in flatten(Q)] for Q in A])
             np.savez_compressed(o/PAR,spatial_inverse_numerators=numer,spatial_inverse_denominators=denom,nodes_in_quarters=nodes,

@@ -483,3 +483,5 @@
 - [A changed initial screw pitch after the four-center obstruction](results/R940-a-new-initial-screw-phase-and-meridian-fit-the-inward-hull-and-marked-displacement-after-the-four-ball-obstruction.md) — Independent rational meridian, signed nonzero starting pitch, directed initial inward hull <8.654943 for budget 8.7 and actual endpoint discrepancies >2.73691813/2.95633733. Complete closure remains open.
 
 - R940 已证明 [七网与首短三次体积](results/R940-the-first-short-cubic-has-a-positive-volume-slope-and-seven-synchronized-meshes.md) 以s=72(1−t)≤.032887，体积增量>.07877518s，材差>.3000000059D₀，嵌入时无标>.0011217sD₀。中面无标>.0149872958D₀。
+
+- The rolling integer-shift torus now has the complete fixed-metric window \(165/512<E\le171/512\). A distinct Cartesian jet correction kept the full rolling tube on the three-world projection. [Bounds and physical update](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-complete-fixed-metric-window-for-the-integer-shift-world).
