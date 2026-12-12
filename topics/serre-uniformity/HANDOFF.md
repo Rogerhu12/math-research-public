@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：82a74ea4406222a1cc4d05103353f15622dbf6f2。
+最近读过 README 的提交：ed0313caf75a0c89ffeae7018ecb3e93c762b0b4。
 
 ## 近期已证明
+
+- [**R2119-integrality-from-all-split-pair-types-on-the-ramified-binary-cubic-branch**](results/R2119-integrality-from-all-split-pair-types-on-the-ramified-binary-cubic-branch.md) 已证明。二挠 S₃ 与 p 旋转三商共用 K，2 在 K 惰性，任一混合三次 θ 在 p 分歧而在 2 未歧。写原始导子 pc，M=Dc²。上篇 N≥3 即迫使原 j 为整数，特别 M≤c₀p/log²p 即可。所有有序 p 线对的轨道使主系列投影不损失，全部 α 在同一真尖首项的乘法反演给出矛盾。
 
 - [**R2119-many-nonzero-periods-in-every-regular-principal-series-at-the-ramified-prime**](results/R2119-many-nonzero-periods-in-every-regular-principal-series-at-the-ramified-prime.md) 已证明。K 在 2、p 惰性，三次环类字符原始导子 pc，(c,2p)=1。M=Dc²。在每个正则主系列 α、每个二处符号中，中心值非零的准确层 2p² 复系统数在 (p/M)^{1/4}/√log(2M) 趋于无穷时至少为其绝对常数倍。二处分歧四元数全 p 标记上，四次多项式模的 Weil 界给任意两条不同取向环面投影的相关界。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-archimedean-elimination-with-many-cubic-frequencies-and-the-integral-discriminant-product**](results/R2119-archimedean-elimination-with-many-cubic-frequencies-and-the-integral-discriminant-product.md) 已证明。小惯性实际导子 M<p 时，原有理点复高度 O(p^{3/2}√M log p)。整点满足 M·|disc K|·log⁴(2|disc K|) ≫ p/log² p，特别 M≫√p/log³ p。不是挑选另一个复尖，而是保留同一尖上一半独立 Fourier 系数，逐个投掉较早行，在同一圆分范数中合计损失。
 
-- [**R2119-a-polynomial-denominator-bound-from-all-cubic-cusp-coefficients-at-once**](results/R2119-a-polynomial-denominator-bound-from-all-cubic-cusp-coefficients-at-once.md) 已证明。在严格小惯性分支，M 为实际三次 Artin 导子，R=floor(sqrt((p−1)/M))≥1，则 log den(j)^{1/p}≤(p−1) log((p−2)(2p+2)/(9(p−1)))/(2R(R+1))≤M log p。全部真极点同时计入。类数一原非整点因此必须有 M≥(1/d−o(1)) log p/log log p，真实 CM 比较时可取 d=1。
-
 ## 当前缺口和工作文件
 
-这是特征零的谱数，尚须在有理原点处提取整性及高度。不可以把定四元数模里的向量独立直接当成尖点系数模任意素数独立。
+仍须排除该范围内的整点。涉及 X₀(2p²) 的真实极限尖未必有理，必须同时控制尖差和实际除子。
 
-对每个 α 使用二线及有序 p 线对在 X₀(2p²) 上的轨道除子，以全体 α 反演同一尖的首项。
+在该支应用分型的短整 Hecke 对应，在复尖处同时杀掉有界次挠点和有理圆分尖差，比较两维周期。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
