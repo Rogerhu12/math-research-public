@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6e03d60db1b55ffd732e0a188ed09c1125a76b58
+最近读过的提交：df41622ee1358670097f3639117dd60e2fc3fa75
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,6 @@
 
 ## 新增数学结论
 
-### R2243：All positive finite marks in one bicyclic Heegner orbit by the Smith filtration
-
-按原 Selmer 提升滤过同时取二元 Veronese 笔。给两个变量半整数之间的正权，逐层分离原有限 Smith 因子，证明一条真实双循环 Heegner 迹的饱和轨道表示整个 $\operatorname{Sel}_{p^b}(E/\mathbf Q)$，包括全部有限约化类。大 $b$ 时各轴深 $b+w+\lfloor\log_p(d-1)\rfloor$，读数为固定总次至多 $d-1$ 的矩除以 $p^w$。[完整证明](results/R2243-all-positive-finite-marks-in-one-bicyclic-heegner-orbit-by-the-smith-filtration.md)。
-
 ### R2244：A full bicyclic Heegner spectrum and the triangular growth of the actual point index
 
 同一双循环域中可使 R2243 的点轨道同时有全部非平凡角色。各轴深 $B$ 时，轨道在全部迹零点格中的指数赋值为 $B((\delta+1)(\delta+2)/2-1)+O_p(1)$，该主项也是全谱域的普遍下界。原通常主部有限恰当最小指数赋值有界，正余秩时至少 $5B-O_p(1)$。[完整证明](results/R2244-a-full-bicyclic-heegner-spectrum-and-the-triangular-growth-of-the-actual-point-index.md)。
@@ -42,3 +38,7 @@
 ### R2245：An exterior-denominator-free logarithmic projector and the projective height cost of multiple native zeros
 
 以本原化的正权比和截断对数消去外分母。固定 $19$ 保证非零，余有限处有中心多重零将迫使阶乘窗的本原高度至少 $m^2\log m-O(m^2)$。算出真乘子格行列式及有理旗标代价。[完整证明](results/R2245-an-exterior-denominator-free-logarithmic-projector-and-the-projective-height-cost-of-multiple-native-zeros.md)。
+
+### R2246：Two genuine local Heegner logarithms and the precision of every strict Newton moment
+
+同一实际点的两处半局部对数保留全部严格标记。互素初始式次数为 $e,f$ 且 $e+f-1\le p-1$ 时，双对数商为 $\mathbf Z_p\oplus(\mathbf Z/p^B)^{ef-1}$，并得逐坐标 Newton 矩整除式。[完整证明](results/R2246-two-genuine-local-heegner-logarithms-and-the-precision-of-every-strict-newton-moment.md)。

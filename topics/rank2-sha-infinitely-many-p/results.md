@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2246（Two genuine local Heegner logarithms and the precision of every strict Newton moment）**。同一实际点的两处半局部对数保留全部严格标记。互素初始式次数为 $e,f$ 且 $e+f-1\le p-1$ 时，双对数商为 $\mathbf Z_p\oplus(\mathbf Z/p^B)^{ef-1}$，并得逐坐标 Newton 矩整除式。[完整证明](results/R2246-two-genuine-local-heegner-logarithms-and-the-precision-of-every-strict-newton-moment.md)。
+
 - **R2245（An exterior-denominator-free logarithmic projector and the projective height cost of multiple native zeros）**。以本原化的正权比和截断对数消去外分母。固定 $19$ 保证非零，余有限处有中心多重零将迫使阶乘窗的本原高度至少 $m^2\log m-O(m^2)$。算出真乘子格行列式及有理旗标代价。[完整证明](results/R2245-an-exterior-denominator-free-logarithmic-projector-and-the-projective-height-cost-of-multiple-native-zeros.md)。
 
 - **R2244（A full bicyclic Heegner spectrum and the triangular growth of the actual point index）**。同一双循环域中可使 R2243 的点轨道同时有全部非平凡角色。各轴深 $B$ 时，轨道在全部迹零点格中的指数赋值为 $B((\delta+1)(\delta+2)/2-1)+O_p(1)$，该主项也是全谱域的普遍下界。原通常主部有限恰当最小指数赋值有界，正余秩时至少 $5B-O_p(1)$。[完整证明](results/R2244-a-full-bicyclic-heegner-spectrum-and-the-triangular-growth-of-the-actual-point-index.md)。
