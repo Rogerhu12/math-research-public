@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 7b5c0ecffcbbeffeb9266adb985c71ab6906cfe2
+Latest README comparison: b0f61eb7ca68904b1d5ce83b10c8e0cc270e2731
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -39,3 +39,5 @@ Latest README comparison: 7b5c0ecffcbbeffeb9266adb985c71ab6906cfe2
 [R2930](results/R2930-integral-test-for-the-full-metric-on-the-actual-fine-sphere.md) R2151 只须核实光滑三分量势的积分不等式。由显式支撑函数选全局无旋一形式，位移预算由实物经线长度自动满足。
 
 [R2934](results/R2934-prescribed-normal-rotation-and-distortion.md) 消去预定法场问题中的局部旋转，得到逐点锐畸变区间、绕数检验和 R2930 的显式切向势版本。原极标架在四个姿态的验证见作业 49005616005。
+
+[R2938](results/R2938-eleven-replacements.md) R2898 五条路加入 81/256，四次严格全时下降保留。末段 reach 连续证至 [3/4,1]（除 .951 开支撑）；其余未闭合。
