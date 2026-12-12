@@ -499,3 +499,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.846.** [The integral CM quotient on the nonsplit Cartan curve realizes the actual multi-derivative torsor](results/R57-846.md). 每一组非零 Gaussian 指数所给 A 都有有理同态 u，从定向环面商的 Jacobian 映至 A，且 (p/T)u 在 p 扭点上恰为多重导数映射乘单位。商次数含 p 时仍无损。
 
 - **R57.847.** [Exact Kummer identification of the classical derivatives with points on the Gaussian norm kernels](results/R57-847.md). 从完整类轨道减去一处反向轨道，再取符号和，其像的 T-Kummer 类恰等于原多重导数乘单位。奇数因子给 A 上有理点，偶数因子给二次扭有理点。
+
+- **R57.848.** [Simultaneous nontorsion of the actual CM points on a positive logarithmic density family](results/R57-848.md). R550 短辅助素数族上，两条曲线的 R847 有理点都非扭。每个研究素数的许多辅助处有相同的 T 不可除判据，恰为 R542 的 b=0。
