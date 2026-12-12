@@ -103,7 +103,8 @@ function certifyMomentKernel(samples) {
   const output={kernelNorm,firstMoment};
 
   if(samples) {
-    if(samples.length!==55||samples.some((s,j)=>s[0]!==j))throw Error("physical clock set");
+    const evenOnly=samples.length===28&&samples.every((s,j)=>s[0]===2*j);
+    if(!evenOnly&&(samples.length!==55||samples.some((s,j)=>s[0]!==j)))throw Error("physical clock set");
     function parseBall(x) {
       const m=x.match(/^\[([+\-\d.e]+) \+\/- ([+\-\d.e]+)\]$/i);
       if(!m)throw Error("expected complete directed ball");
@@ -140,20 +141,24 @@ function certifyMomentKernel(samples) {
       const round=ceilDiv(lip*pi[1],2n*BigInt(grid)*scale);
       return [low-round-error,high+round+error,radius];
     }
-    const mean=samples.map(s=>parseBall(s[2]));
-    const L=decimal(".000530");
-    [output.meanChangeLow,output.meanChangeHigh,output.largestMeanInputRadius]=
-      reconstruct(mean,45,kernelNorm,ceilDiv(L*firstMoment,scale));
     // Area is a degree-18 trace energy plus a nonpositive remainder of magnitude below 0.00000439.
     // Center this remainder in its allowed interval. For V=(54F54-18F18)/36 the uniform
     // discrete absolute kernel bound is (54+18)/36=2, since both Fejer kernels are positive.
     const area=samples.map(s=>parseBall(s[1]));
+    const areaNorm=evenOnly?5n:2n;
     [output.areaChangeLow,output.areaChangeHigh,output.largestAreaInputRadius]=
-      reconstruct(area,18,2n*scale,ceilDiv(3n*decimal(".00000439"),2n));
+      reconstruct(area,18,areaNorm*scale,ceilDiv((areaNorm+1n)*decimal(".00000439"),2n));
     output.initialAreaLow=area[0][0]-area[0][1];
     output.initialAreaHigh=area[0][0]+area[0][1];
-    output.initialMeanLow=mean[0][0]-mean[0][1];
-    output.initialMeanHigh=mean[0][0]+mean[0][1];
+    const firstMean=parseBall(samples[0][2]);
+    output.initialMeanLow=firstMean[0]-firstMean[1];
+    output.initialMeanHigh=firstMean[0]+firstMean[1];
+    if(!evenOnly) {
+      const mean=samples.map(s=>parseBall(s[2]));
+      const L=decimal(".000530");
+      [output.meanChangeLow,output.meanChangeHigh,output.largestMeanInputRadius]=
+        reconstruct(mean,45,kernelNorm,ceilDiv(L*firstMoment,scale));
+    }
   }
   return Object.fromEntries(Object.entries(output).map(([k,v])=>[k,String(v)]));
 }
