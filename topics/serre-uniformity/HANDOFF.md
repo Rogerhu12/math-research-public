@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：1d90593872635f0997ae11bfbf4ea3589c2b5ccb。
+最近读过 README 的提交：a1314106ff48d1aa84264cfc3ebe23ce3b5121b3。
 
 ## 近期已证明
+
+- [**R2119-one-cyclotomic-coefficient-for-the-norm-one-product-and-totally-split-rank-over-the-cartan-field**](results/R2119-one-cyclotomic-coefficient-for-the-norm-one-product-and-totally-split-rank-over-the-cartan-field.md) 已证明。若 H≥C p² log p，任意至少 p^ν 个保留极化中，六个交换比值之积 U₅ 在原虚二次域 K 内，仅取在整个双切域 F 全分裂的素数赋值，秩至少为极化数乘 p^{−o(1)}，整非整均可。分离奇范数后，所有极点及实尖点的第一系数来自同一个非零分圆整数，其范数控制一切短乘法关系。
 
 - [**R2119-the-first-two-coefficients-of-the-norm-one-free-product-recover-the-polarization**](results/R2119-the-first-two-coefficients-of-the-norm-one-free-product-recover-the-polarization.md) 已证明。每个真极点上，六个自由交换比值之积 U₅ 的剩余值有精确阶 p，且 v_q(U₅^p−1)=−v_q(j)/p。U₅+U₅⁻¹ 的剩余值与下一系数可恢复极化的两个奇范数，从而分离全部保留极化。故非整原点有 p^{1/2+o(1)} 个不同的有理迹，均来自同一实际 K 的非挠范数一元素。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-transporting-a-deep-elliptic-projector-to-a-complex-graph-at-the-degree-primes**](results/R2119-transporting-a-deep-elliptic-projector-to-a-complex-graph-at-the-degree-primes.md) 已证明。在 q=2 或 p 处，原图主极化若在绝对深度 N>200(1+log_q(2p)) 上有椭圆投影，则它在原几何二挠上读出的平面必在同型复图中出现，标架和 p 算子均保留。先通过形式群把截断同态读到原 q 幂挠点，再用判别式校正二次代数在该处的格。特别该平面不能让不同行且不同列的两个自由标记同时为奇。
 
-- [**R2119-a-linear-common-mass-bound-for-free-marks-with-different-repeated-and-singleton-labels**](results/R2119-a-linear-common-mass-bound-for-free-marks-with-different-repeated-and-singleton-labels.md) 已证明。两个自由标记的重复标签不同且单独标签也不同，则在全部奇素数 q≠p 上共同正赋值总质量 O(p)，与 H 无关。共同消失只能在 q<2p 的超奇异乘积处，逐处乘 log q 至多 32 log(64p⁴)。深共同消失迫使一个椭圆投影的拉回矩阵各项在四元数代数内交换，从而两个标记不可能同时在该平面为奇。
-
 ## 当前缺口和工作文件
 
-不同迹不能直接保证乘法独立。首项只需一条模 p 线性关系就会消去，次项关系还可能在给定的 q 上碰撞。整原点须用真正的椭圆级数。
+仍需把统一范数损失从 p 倍降到常数尺度，或改用一族直接消去短方向的关系。一次系数的范数在 H 只和 p 同阶时可以承受全部极点。
 
-把次项关系转为共同二项根和的稀疏同余。利用所有真极点作相位计数，并考察整原点的实解析对应。
+研究两个奇范数作为图边时能否整组消去短级数。对中等实模长，直接分析 Jacobi 乘积。另推进辅助层五的统一参数限制。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
