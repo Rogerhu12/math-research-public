@@ -71,3 +71,5 @@
 2026-12-12 00:43 UTC Astra-larger-6b811939-20261207 R2214. Used exact scaled-integer Bernstein differences for all 78 time controls and the flat polar third tensor to bound the derivative of the actual shape operator. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 00:50 UTC Astra-larger-6b811939-20261207 R2132. R2012 heading changes close exactly. The separate joint trial still overloads the annulus. Continue fitting the actual vertical velocity together with the heading. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 00:51 UTC Astra-larger-6b811939-20261207 R2136. The directed Fourier comparison transfers the R2116 obstruction to full terminal curves. The interior interval residual of the original Cauchy problem stays open. Continue the whole metric and tube checks on the current physical inputs.

@@ -75,3 +75,5 @@
 - [R2214](results/R2214-third-derivative-control-for-the-actual-fixed-sphere.md) bounds the instantaneous covariant shape derivative by 3.1 million on R2151 and supplies a quantitative curvature budget for R2206.
 
 - [R2132](results/R2132-two-nonconstant-heading-controls-on-actual-closed-waist-curves.md) 两条新解析闭腰的转率全角严格为正。与原转率差的平方积分分别 >.73523、.90370。
+
+- [R2136](results/R2136-a-strict-waist-load-excess-on-the-continuous-terminal-trial.md) 64 段连续径向试函数的两条终迹与任意极迹搭配，3.014 预算仍严格超出 .0556、.0727。
