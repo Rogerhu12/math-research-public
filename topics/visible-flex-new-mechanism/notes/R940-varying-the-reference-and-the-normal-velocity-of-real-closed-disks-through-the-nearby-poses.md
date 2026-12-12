@@ -345,3 +345,19 @@ The worst best relative derivative discrepancy is 1.407e−7. The last waist tra
 |1|0.9634653049|0.00004303274227|0.9891750440|1.492944585|0.8964345790|
 
 Independent check with angular parameter 294 and 23 offsets per span. Worst best derivative discrepancy below 1.627e−7. The peak in both rows is on the inner disk near $(v,\phi)=(.03120476,.09504386)$. In the second row the initial disk has maximum .00003599123 and its best sampled orbit has lower estimate .8964360177. The first turn profile has minimum sample .04697490. The full interval calculation uses this second output. The decreased discrepancy applies to five positions with changed metric. It does not bound the time gaps or imply convergence at fixed parameters.
+
+## Moving all turn laws with the common scale and nineteen actual positions
+
+**Numerical evidence.** Use the same input as the 66-chord physical construction but return to the nineteen physical controls. Fit the common scale, pole curvature parameter, the shared angular waist acceleration law and the individual turn laws as well as the heights, pole anisotropies and complete body controls. Use the Cholesky factorization at the controls as preconditioner, then price actual position interpolation at intermediate times as well. The 17475 unknowns include the middle surface. At each evaluation use the tensor induced by that same new middle. The position of the interpolant is the degree-eighteen polynomial at the cosine-spaced nodes. Clock and space derivatives are not substituted for the metric at any time.
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/85388fdf2d33349af0dad64de1f9f13469abf15e/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/85388fdf2d33349af0dad64de1f9f13469abf15e/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48922065840. Input annulus/half-0.npz SHA-256 cfaec9eb745fab83e8235c5968d469f4013e6a941ac4bf03dbea0b625c0bc89c, archive 16587564723 SHA-256 c4c2c45b0ce1954768a1cfad3ce4f6ac37fec9dbef9da679c8b2bd8142b0ee81. Output archive 16597358741 SHA-256 4e03847040e1dafb10e12476b5b2f5bf006406f782acb86ef4031ab3cee4fb50. arrow-0.npz SHA-256 b3a3f8f606dc4bd6ad3b39da82978c3feff87a270d210ffe30f0daf12a2b9efb, arrow-1.npz SHA-256 4fd589b749721cd9946b02ea73830fa95011a58011364a0a6be2f33c584fe8f4. 
+
+An independent grid uses 181 half-clock values, 175 angular values and 420 radii.
+
+|object|maximum relative error|focal ratio|initial radius|marked sample|scale|
+|---|---:|---:|---:|---:|---:|
+|input|0.00195143580|0.989235250|1.49354231|0.898091732|1.00000000|
+|0|0.00143301350|0.998531709|1.49361974|0.898049396|0.987508892|
+|1|0.00133759710|0.985632216|1.49359723|0.898078776|0.984072370|
+
+The last peak is near $(t,v,\phi)=(.22768048,.15094305,.50242616)$ and the largest focal ratio near $(.18874268,.98,.59190190)$. Minimum divided vertical speed and cylinder margin were .07683065 and .14816033. The best relative derivative check at each stage differed by at most 8.40295e−8. This improves on the actual input trajectory on the same audit. It changes the metric and maps, and neither the full time and spatial cover nor fixed-metric convergence follows. Use the second field to select a new affine chain with the same middle reference.
