@@ -88,6 +88,10 @@ $
 $
 Thus the single anticyclotomic CM height pairing between the opposite Tate summands is already nonzero on the corresponding two rational point directions. This computation concerns a bilinear height on actual points. It gives no bound on the number of additional usual Selmer directions. In particular a nondegenerate rank-two block is compatible with an ambient Selmer space of dimension four or larger. In the sign-$+1$ case the anticyclotomic Katz branch is not identically zero, but a nonzero leading coefficient in precisely degree two at the original character needs control of the **whole** Selmer space, or an independent leading-term identity that already excludes the additional directions. The sign-$-1$ first cyclotomic derivative nonvanishing of Agboola–Howard and Rubin has a different root-sign hypothesis. Thus (1) supplies an arithmetic two-point height nonvanishing; finiteness of the usual $\Sha[p^\infty]$ for infinitely many $p$ remains open here.
 
+## Relation to the earlier result for this curve
+
+The [earlier E225 mixed-height and Hamilton calculation](2026-12-09-the-mixed-height-of-two-rational-points-and-the-ordinary-hamilton-derivative-of-the-coefficient-225-curve.md) already proves the nonzero mixed height for this same curve, using a cube-function realization, and obtains the equivalence with the Hamilton first derivative. The additional conclusions here are the explicit normalized Ribet logarithm for the correction from an algebraic connection to the unit-root splitting, the use of a common pair of dual frames, and the strengthened linear independence modulo the algebraic span of ordinary abelian and multiplicative logarithms.
+
 ## Sources
 
 * C. Rivera Arredondo, *Height pairings of 1-motives*, Theorem 4.4 and Corollary 4.7, for the logarithmic splitting on a fixed Poincaré fiber and equality for dual splittings. [Paper](https://ems.press/content/serial-article-files/44113).
