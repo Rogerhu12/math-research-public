@@ -8,10 +8,14 @@ from scipy.optimize import linprog
 import r940_replace_the_measured_fifth_sphere_metric_and_focal_hotspots_by_slow_positive_initial_surface_germs as patch
 
 
-def restore(world,report,score):
+import r940_integrate_each_nearby_material_chord_of_the_actual_fifth_sphere_without_subtracting_its_world_positions as secants
+
+
+def restore(world,report,score,case=None):
     report=json.loads(Path(report).read_text());rows=[v for v in report['independent'] if v['status']=='regular finite sample']
     if not rows:raise ValueError('actual independent complete fifth-sphere fields are required')
-    row=min(rows,key=lambda v:(score(np.asarray(v['peak'])),v['case'][0]>=0));k,L,strength=row['case']
+    row=min(rows,key=lambda v:(score(np.asarray(v['peak'])),v['case'][0]>=0)) if case is None else next(v for v in rows if v['case']==case)
+    k,L,strength=row['case']
     if k<0:return world,row
     tags=[]
     for a in report['sets'][k]:
@@ -104,7 +108,23 @@ def clock(t,m,M,g,knots):
 
 
 def run(world,report,grid,cylinder,contact,r,out,times,score):
-    shape,old=restore(world,report,score);out=Path(out);out.mkdir(parents=True,exist_ok=True)
+    out=Path(out);out.mkdir(parents=True,exist_ok=True)
+    folders=json.loads(Path(report).read_text());cases=[v for v in folders['independent'] if v.get('status')=='regular finite sample']
+    testq=secants.canonical(grid(17,35,.421,[p for v in cases for row in v['feet'] for p in row]))
+    tt=np.unique(np.r_[0.,.27,.53,.79,1.,np.concatenate([np.asarray(v['times'])[np.argmax(np.asarray(v['rows']),axis=0)] for v in cases])])
+    ranked=[]
+    for member in cases:
+        shape,old=restore(world,report,score,member['case']);ref=shape(0.,testq);sections=[]
+        for t in tt:
+            z=ref if t==0. else shape(float(t),testq)
+            pk,aux=secants.contact(z,ref,r,cylinder(float(t),testq),testq,t,shape,contact)
+            sections.append(dict(t=float(t),values=pk.tolist(),secants=aux['secants']))
+        peak=np.max([a['values'] for a in sections],axis=0)
+        ranked.append(dict(case=old['case'],peak=peak.tolist(),rows=sections,score=float(score(peak))))
+        print('RESOLVED FIFTH GERMS ALL ORDERED FEET',old['case'],peak.tolist(),max(sections,key=lambda a:a['secants']['raw'])['secants'],flush=True)
+        f=out/'stable-secants-on-real-fifth-sphere-germ-candidates.json';f.write_text(json.dumps(ranked,separators=(',',':')))
+    chosen=min(ranked,key=lambda v:(v['score'],v['case'][0]>=0))
+    shape,old=restore(world,report,score,chosen['case'])
     dest=out/'true-positive-middle-scales-of-the-fifth-sphere-and-all-cylinder-heights.json'
     rec=dict(parent_case=old['case'],parent_peak=old['peak'],r=r,work=[],clock=[],independent=[])
     def save():
@@ -113,16 +133,16 @@ def run(world,report,grid,cylinder,contact,r,out,times,score):
     knots=np.unique(np.r_[times,oldt[np.argmax(np.asarray(old['rows']),axis=0)]])
     if knots[0]!=0. or knots[-1]!=1.:raise ValueError('both exact endpoint sections are required')
     def price(n,m,frac,tt,angular,more,auditing):
-        q=grid(n,m,frac,hot+list(more));ref=shape(0.,q)
+        q=secants.canonical(grid(n,m,frac,hot+list(more)));ref=shape(0.,q)
         T=ref[:,1:3];W=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(1,2)))
         rim_q=np.c_[np.zeros(angular),np.arange(angular)/angular]
         for t in tt:
-            z=ref if t==0. else shape(float(t),q);pk,aux=contact(z,ref,r,cylinder(float(t),q))
+            z=ref if t==0. else shape(float(t),q);pk,aux=secants.contact(z,ref,r,cylinder(float(t),q),q,t,shape,contact)
             A=W@z[:,1:3];e=np.linalg.eigvalsh(A@A.swapaxes(1,2))
             waist=perimeter(shape(float(t),rim_q));kg,i=cylinder_ratio(z[:,0],aux['N'],waist,r)
             mi=float(e[:,0].min());ma=float(e[:,1].max());geo=float(max(kg,pk[1],pk[2]))
             where=[q[j].tolist() for j in [i,np.argmax(aux['gram_error']),np.argmax(aux['focal']),np.argmax(aux['dscore'])]]
-            row=dict(t=float(t),m=mi,M=ma,focal=float(pk[1]),ordinary=float(pk[2]),full_cylinder=kg,geometry=geo,sites=where)
+            row=dict(t=float(t),m=mi,M=ma,focal=float(pk[1]),ordinary=float(pk[2]),full_cylinder=kg,geometry=geo,sites=where,secants=aux['secants'])
             if not auditing:
                 rec['work'].append(row);save();continue
             all_rows=[]
