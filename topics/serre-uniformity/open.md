@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-excluding-every-dihedral-residue-in-characteristic-two-by-the-tame-cubic-good-reduction-field**](results/R2119-excluding-every-dihedral-residue-in-characteristic-two-by-the-tame-cubic-good-reduction-field.md) 已证明。p≡3 模四的二挠符号型主系列中，大奇阶惯性的模二不可约表示均为大像。用三次温扩张上的好约化及 Fontaine 上分歧界排除 Q(√±2)，用 p 惰性排除 Q(i)。故奇二次导子必须含小阶同余因子、相对密度 ≤exp(−p^ε) 的因子或 ≥p^{1−2ε} 个不同奇异因子。
+
+可约系统仍可能使全部真极点通过小阶同余例外，需去掉该例外或控制 Eisenstein 主分量的维数。 在固定菱形特征的模二超奇异空间定位可约部分，研究两支 Eisenstein 级数的常数项和重数。
+
 [**R2119-a-quadratic-conductor-obstruction-in-characteristic-two-at-every-inert-level-three-modulo-four**](results/R2119-a-quadratic-conductor-obstruction-in-characteristic-two-at-every-inert-level-three-modulo-four.md) 已证明。二处分歧的固定 Cartan 域、p≡3 模四，在二处与二挠符号匹配并消去全部三次惯性时，任意实际奇二次导子必须使模二 Hecke 检验在 p^{2−o(1)} 条主系列标号特征线上失效。奇导子允许三及任意多个大素因子。第四次接触相消的分支只需考察三和奇深真极点。
 
 重数包括模二可约及二面体系统，尚不能由此断言所有奇深极点都在非可解小密度集合中。 分析模二的可约与二面体主分量，先分离所需的同余条件和可能的额外二次域。
