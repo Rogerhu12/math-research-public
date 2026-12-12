@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 315
     env:
-      OPENBLAS_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
       PYTHONUNBUFFERED: '1'
     steps:
@@ -30,20 +30,65 @@ jobs:
         with:
           python-version: '3.12.14'
       - run: |
-          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
       - name: Restore the actual physical control field
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           for delay in 0 75 150 300 600 900 1200 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16587564723/zip" > parent.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16580679748/zip" > parent.zip; then break; fi
           done
-          echo 'c4c2c45b0ce1954768a1cfad3ce4f6ac37fec9dbef9da679c8b2bd8142b0ee81  parent.zip' | sha256sum -c -
+          echo 'adb69c4367dbaa7eaa31469b1451b80722b5d97c7fbe331212299050db0937a7  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'half-0.npz' > 'annulus/half-0.npz'
-          echo 'cfaec9eb745fab83e8235c5968d469f4013e6a941ac4bf03dbea0b625c0bc89c  annulus/half-0.npz' | sha256sum -c -
-      - name: Solve the physical map and common metric on both caps
+          unzip -p parent.zip 'half-1.npz' > 'annulus/half-1.npz'
+          echo 'a433bb77041ca313834fc5ceb8d53c0d099c0a3fa6a27c45c46683f60c797ebf  annulus/half-1.npz' | sha256sum -c -
+          base_id=16582027071
+          for delay in 0 75 150 300 600 900 1200 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$base_id/zip" > other.zip; then break; fi
+          done
+          echo '8a853fe0c0e3e4e256ac17155d8cf5e5fc59a7afc5308dfcc7f470fffa058ee5  other.zip' | sha256sum -c -
+          unzip -p other.zip 'half-1.npz' > 'annulus/disk-13.npz'
+          expected_ref=ed7ab9b16eedb07c0d9806b5058a95b0d89615d233874f3e6e2ccc7220bb347a
+          echo "$expected_ref  annulus/disk-13.npz" | sha256sum -c -
+          base_id=16573706414
+          for delay in 0 75 150 300 600 900 1200 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$base_id/zip" > other.zip; then break; fi
+          done
+          echo 'fbc39fba492499f8bc633e49913ee0488f942fdebbf482255698902af13a2aa1  other.zip' | sha256sum -c -
+          unzip -p other.zip 'half-1.npz' > 'annulus/disk-11.npz'
+          expected_ref=df785c2ca8347dd805369d9bdc535fc63919d32936eb0d10131c2c38964468c0
+          echo "$expected_ref  annulus/disk-11.npz" | sha256sum -c -
+          base_id=16554000457
+          for delay in 0 75 150 300 600 900 1200 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$base_id/zip" > other.zip; then break; fi
+          done
+          echo 'ef8d6e1cbb6f8d371f8b03587f112f7229304c1b840d94e747c4de518089376f  other.zip' | sha256sum -c -
+          unzip -p other.zip 'pair-1.npz' > 'annulus/disk-6.npz'
+          expected_ref=bb83622c6c4da25f8b43f4084983b01cb5c1fa36fb1ded679b4c5f9674c45dd7
+          echo "$expected_ref  annulus/disk-6.npz" | sha256sum -c -
+          base_id=16563660775
+          for delay in 0 75 150 300 600 900 1200 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$base_id/zip" > other.zip; then break; fi
+          done
+          echo 'e500413c29082c71a2c2090689841f2eccbd3e8b779f1e346e0e241e3224aa92  other.zip' | sha256sum -c -
+          unzip -p other.zip 'pair-1.npz' > 'annulus/disk-8.npz'
+          expected_ref=03de00cd2c5aed06e6543e6dc45bd4336b0507ef395e44fa61c2e9965a3ad4b0
+          echo "$expected_ref  annulus/disk-8.npz" | sha256sum -c -
+          base_id=16572431370
+          for delay in 0 75 150 300 600 900 1200 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$base_id/zip" > other.zip; then break; fi
+          done
+          echo '9cb1f9900be88b2ba33ca8c9f3538c9902fe57ed43cf66b33e0a9ca9f4723ae0  other.zip' | sha256sum -c -
+          unzip -p other.zip 'pair-1.npz' > 'annulus/disk-10.npz'
+          expected_ref=c31d4cbb9e51caf374215abe98deb959ba3e5ec664656f1b8b78e95fce5d7fbe
+          echo "$expected_ref  annulus/disk-10.npz" | sha256sum -c -
+      - name: Cover the whole physical time series against the frozen central disk
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
