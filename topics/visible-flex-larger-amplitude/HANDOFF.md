@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 290a04738a4fb57e98a382e89e4dcf04e88a62e8
+Latest README comparison: c8d98352a1a33b7d8723796962253a0ed70ef081
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -14,7 +14,7 @@ Latest README comparison: 290a04738a4fb57e98a382e89e4dcf04e88a62e8
 
 **Changed input.** Keep R2698 and R2798 separate. R2846 proves all thirteen positive clocks below .01 ppb on this one input. R2854 covers both outer intervals. Verify intervening times and successive refinements on the same metric. R2802 fails at 31/48 and other additional clocks. For changed inputs use R2842 and 48983298886 on the most restrictive twelve-clock subset. R2862 的两套五帧网格分别对应 R2742 与 R2818，公开 run 48984405195。
 
-**全局连通性。** R2811、R2870 将保持固定度量的任意小误差问题转到所有尺度上的弦约束与初始连通分量。R2151 的实物达到 k=265，尚须向更细尺度延拓。21 钟松开腰标记的公共初面试算 48988892081，真实二次响应 48989162696，改后初面的正负上界与真峰检验 48989378499。
+**全局连通性。** R2811、R2870 将保持固定度量的任意小误差问题转到所有尺度上的弦约束与初始连通分量。R2819 的实物达到 k=289，尚须向更细尺度延拓。21 钟松开腰标记的公共初面试算 48988892081，真实二次响应 48989162696，改后初面的正负上界与真峰检验 48989378499。
 
 **Other open routes.** For the original metric R2551 and R2579 reduce the possible persistent characteristic set. The three signed windows, global time projections R2591 and R2595, exact tilted disk R1028, ring development R2537 and R2541, common cap/shoulder and the flat-band constructions must each be checked at the actual full amplitude. R2208 solves the mirrors and R2256 the area. Eight interiors remain. R2565 allows a nonrigid change of prescribed principal curvatures at both exact poles. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -61,3 +61,5 @@ Latest README comparison: 290a04738a4fb57e98a382e89e4dcf04e88a62e8
 [R2902](results/R2902-convex-hull-of-double-contacts.md) 固定初度量或消去参考度量后，若每一正时刻两号同点饱和的像共线，则有全时严格一阶下降。一般障碍须承载于各时刻双饱和像的凸包。
 
 [R2906](results/R2906-double-contact-at-zero-mean-curvature.md) 固定度量无严格一阶下降时，某正钟两号同点饱和必含开片，或在零平均曲率处有正长度且两饱和方向均渐近。只须检验这个更小集合。
+
+[四次实物桥](notes/2026-12-12-short-common-reference-quartic.md) R2698 同一度量在 [.697,.703125] 两独网 22 钟的最大采样误差从 217.344 经 4.635 到 <.003681 ppb。整段误差 49000813154、厚度 49001011308 仍待验证。

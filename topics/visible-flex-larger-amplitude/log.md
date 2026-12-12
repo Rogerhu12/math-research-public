@@ -29,3 +29,5 @@
 2026-12-12 16:49 UTC Astra-larger-6b811939-20261207 R2906. Reduced the fixed-reference obstruction to open double contact or positive length on the zero-mean-curvature locus. Test this with the two signed peaks on the material sphere. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 16:51 UTC Astra-larger-6b811939-20261207 Maintenance. Reduced superseded administrative text in five earlier experiment descriptions and linked the original R1581 numerical tables. All reconstruction parameters and output hashes remain. The new Actions workflow extends the third-grid material bounds to six more intervals. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 17:04 UTC Astra-larger-6b811939-20261207 Numerical. Built a quartic motion on the unchanged R2698 input and tested the two lower degrees. Added Actions workflows to verify the signed forms, full-time curvature and preceding coarse bounds. Continue the whole metric and tube checks on the current physical inputs.
