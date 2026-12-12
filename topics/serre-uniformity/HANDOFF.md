@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：2c4789a5539b7bf0808c44726d2a2c961767de52。
+最近读过 README 的提交：f70ce94965daed0cbaa441c85fb814efdfc1f3bd。
 
 ## 近期已证明
+
+- [**R2119-inactive-signed-colors-split-the-real-cusp-on-the-actual-oriented-twist**](results/R2119-inactive-signed-colors-split-the-real-cusp-on-the-actual-oriented-twist.md) 已证明。对 p≡3 mod 4、B 平方、U 变换非零且 ψ(a₀)=1 的轨道，若实际 Cartan 判别式的素因子没有在 ψ 子域全分裂者，则实际定向扭曲上整个 f 维轨道给出分裂方向，无阶损失，整点有 H≪p⁴。只取两实轴都不出现的带符号颜色，尖点领先项为一，原点值通过实际二次扩张上的平方范数下降。
 
 - [**R2119-a-fourth-power-bound-for-all-integral-points-in-explicit-prime-progressions**](results/R2119-a-fourth-power-bound-for-all-integral-points-in-explicit-prime-progressions.md) 已证明。写 (p−1)/2=Nm，N 为二部且 N≥2。若 m 有因子 k>1 满足 p>(2Nk)^{Nk}，则不论实标记和二进约化，所有整点都有 H≪p⁴，包括充分大的 p≡13 mod 24 及每个固定 N、固定 k 的相应素数。平方分母有至少 b(k)−1 个同时分裂方向和质量限制，b(k) 是 k 阶循环群的全部二进特征轨道数。由加法 Fourier 变换与同时缩小频率证明小支撑平移独立。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-fifth-power-height-bound-and-simultaneous-balance-of-the-masses-on-the-split-lifts**](results/R2119-a-fifth-power-height-bound-and-simultaneous-balance-of-the-masses-on-the-split-lifts.md) 已证明。分裂检验通过的奇整点满足 h(J)≪p⁵ log p。更一般地，p≡3 mod 4、J 为二进单位且分母为平方时，匹配空间先取实际半除子类的核，设维数 r。则 H≪δ^{−2}p⁵ log p 或实处和所有真极点的每个非零线性标记的有符号质量 ≤δH。特别 ω(B)+1≥(2^{−r}+δ²)^{−1}。用单支高阶消失和辅助函数范数控制零点。
 
-- [**R2119-a-basis-of-small-cusp-order-over-the-j-line-and-a-sixth-power-runge-bound**](results/R2119-a-basis-of-small-cusp-order-over-the-j-line-and-a-sixth-power-runge-bound.md) 已证明。在相同分裂检验下把奇整点的高度上界改进为 h(J)≪p⁶ log p。按直线构造相对 j 的完整函数域基，所有尖点极阶 ≤p²。用二次特征平移的平方和选择同一平方类的代表，使尖点绝对阶总和 ≪p³，再缩小 Runge 线性系统。
-
 ## 当前缺口和工作文件
 
-高度界仍允许线性到四次的窗口，分母平方时仍可能同时均衡。奇商无小因子、二部过大及 p≡3 mod 4 的情况尚未由此覆盖。
+若要在此类实标记上保留超四次高度，实际 Cartan 判别式须有指定全分裂素因子。要控制这些素数对平方类的贡献，并处理所有尚未被消去的高度。
 
-继续处理不依赖小因子的轨道保证，以及从整点多重消失得到进一步限制。
+继续把无分裂时不同特征所需的分歧条件合并到同一个实际判别式上。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
