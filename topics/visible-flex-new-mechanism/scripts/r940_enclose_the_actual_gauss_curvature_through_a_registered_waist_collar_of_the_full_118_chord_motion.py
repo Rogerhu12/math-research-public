@@ -1421,6 +1421,45 @@ def enclose_expanded_initial(options,root,out,cfg,V,K,n,scale,old):
     (out/'directed-initial-diameter-and-physical-mark-after-positive-mirror-insertion.json').write_text(json.dumps(ret,indent=2)+'\n')
 
 
+
+def five_quantities_after_the_constrained_world(options,root,out,cfg,V,K,n,scale,old):
+    """Recover the unchanged first pose and the accepted mixed fields at the independent clocks."""
+    with np.load(root/'joint-normal-and-tangent-physical-controls-1.npz',allow_pickle=False) as f:
+        times,controls,values=(f[k].copy() for k in ('chord','coefficients','changed'))
+    if controls.shape!=(237,54) or not np.array_equal(times,np.arange(237)/4):
+        raise ValueError('wrong independent 54-field movie')
+    if np.any(controls[0]!=0) or values.shape!=(237,8):
+        raise ValueError('unexpected first pose or physical two-jet price')
+    B=np.full((4,4),4.);np.fill_diagonal(B,0.)
+    B[0,:]=2*np.pi;B[:,0]=2*np.pi;B[0,0]=4*np.pi
+    periods=4*np.array([2.286170309431882,2.286170309431882,1.5932973804618084])
+    a=np.column_stack((values[:,1],np.tile(periods,(len(times),1))))
+    dual=np.linalg.solve(B,a.T).T
+    invariant=values[:,0]-np.einsum('ij,ij->i',a,dual)
+    if min(invariant)<=0:raise ArithmeticError('the measured invariant changes sign')
+    d=np.sqrt(invariant[0]/invariant)
+    u=np.linalg.solve(B,(a[0]-d[:,None]*a).T).T
+    u[:,1:]+=np.array([float(v) for v in options['expanded_initial']['width']])
+    if np.min(u[:,1:])<=0:raise ArithmeticError('the actual widths exhaust the chosen slack')
+    restore=d[:,None]*a+u@B
+    area=d*d*values[:,0]+2*d*np.einsum('ij,ij->i',a,u)+np.einsum('ij,ij->i',u@B,u)
+    radius=options['priced_world_radius']
+    eig=abs(u[:,0])*values[:,2]
+    if min(d-eig)<=0:raise ArithmeticError('parallel focal crossing')
+    result=dict(clocks=len(times),parent_spectrum=[min(values[:,6]),max(values[:,7])],
+        parent_normalized_focal=max(values[:,2])*radius,first_integrals=values[0,:2].tolist(),
+        first_invariant=invariant[0],absolute_moment_errors=np.max(abs(values[:,:2]-values[0,:2]),axis=0).tolist(),
+        largest_five_defect=max(max(abs(area-area[0])),np.max(abs(restore-restore[0]))),
+        scale=[min(d),max(d)],parallel=[min(u[:,0]),max(u[:,0])],
+        smallest_widths=u[:,1:].min(axis=0).tolist(),largest_widths=u[:,1:].max(axis=0).tolist(),
+        conditional_transferred_radius=min(d*radius-abs(u[:,0])),assumed_original_reach=radius,
+        octant_metric_before_insertions=[min(values[:,6]*(d-eig)**2),max(values[:,7]*(d+eig)**2)])
+    np.savez_compressed(out/'five-integral-correction-of-the-constrained-world.npz',times=times,
+                        scale=d,offsets_and_widths=u,physical_integrals=values[:,:2])
+    (out/'five-integral-prices-of-the-constrained-world.json').write_text(json.dumps(result,indent=2)+'\n')
+    print('FIVE QUANTITIES OF THE CHANGED CONSTRAINED WORLD',json.dumps(result),flush=True)
+    enclose_expanded_initial(options,root,out,cfg,V,K,n,scale,old)
+
 def initial_mirror_sections(options,cfg,V,K,n,scale,shared,old,out):
     cfg.update(L=A(str(cfg['length'])),C=A(str(cfg['perimeter_scale'])),k0=A(1),
                top=max(2*cfg['modes']+1,4*cfg['seam_order'],2*n),mesh=[A(str(x)) for x in cfg['knots']])
@@ -1453,6 +1492,8 @@ def main():
     if hashlib.sha256((root/spec['input']).read_bytes()).hexdigest()!=spec['sha']:raise ValueError('changed original surface')
     raw=np.load(root/spec['input']);V,Ks,K,n=arc.controls(cfg,raw);src.waist_k=Ks;scale=src.exact(raw['x'][0]).exp()
     old=json.loads((root/'certified-118-interval-three-arc-correction.json').read_text())
+    if cfg0.get('priced_constrained_archive'):
+        return five_quantities_after_the_constrained_world(cfg0,root,out,cfg,V,K,n,scale,old)
     if cfg0.get('initial_mirror_sections'):
         return initial_mirror_sections(cfg0,cfg,V,K,n,scale,Ks,old,out)
     if cfg0.get('directed_moments'):
