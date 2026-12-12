@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-one-weight-and-the-exact-supersingular-value-of-the-split-trace-form**](results/R2119-one-weight-and-the-exact-supersingular-value-of-the-split-trace-form.md) 已证明。全部普通迹只需权 p+1 的单个 Z_h^*。两种符号的半整权尖点形式在超奇异集上的限制各自单射，并求出普通迹形式的精确取值。
+
 - [**R2119-octahedral-power-saving-with-a-small-cubic-resolvent-conductor**](results/R2119-octahedral-power-saving-with-a-small-cubic-resolvent-conductor.md) 已证明。由三次域上 Hecke 次凸性和所有二次扭的导子互补，非立方任意分母及任意多商域 P²≪(10+VT)^(1−c)(2T)^C，故 VT≤P^(2+b) 迫 T≥P^a。
 
 - [**R2119-a-split-trace-form-and-a-linear-ordinary-discriminant-test**](results/R2119-a-split-trace-form-and-a-linear-ordinary-discriminant-test.md) 已证明。普通 CM 迹的导数为权 2p+3/2 的四级加空间尖点形式，判别式只需 D≤p。故惰性一阶核强迫所有普通迹消失对每个 p>37 成立。
