@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2751（The original coefficient in an integrally split old summand avoiding level raising for every old eigenform）**。每个充分大 $t$ 和深度 $h$，有正密度强分裂素数 $q$ 同时避开全部旧本征形式升层，且原值 $d_q$ 可指定为 $c(t)$ 模 $t^h$ 的任意倍。原角形式的旧分量在此整直和中精确可读。[完整证明](results/R2751-the-original-coefficient-in-an-integrally-split-old-summand-avoiding-level-raising-for-every-old-eigenform.md)。
+
 - **R2750（Hriljac sections of small canonical height and the local splitting of their minimal-degree fields）**。处处良好固定基域上，指标 $n$ 的局部可解挠子在指定度 $n$ 线性系内有一恰度 $n$ 闭点，共轭差规范高度和至多 $(n/2)\log n+O(n)$。用覆盖线丛得零迹 Kummer 代表的绝对高度至多 $(n/4)\log n+O(n)$。给出固定局部扩张中嵌入数及多处碰撞总界。[完整证明](results/R2750-hriljac-sections-of-small-canonical-height-and-the-local-splitting-of-their-minimal-degree-fields.md)。
 
 - **R2749（The ternary Gram matrix of all mixed symbols without a local reduction condition）**。在 $389\mathrm a1$ 的普通非异常大素 $p$，任意相异好素数 $q,r$ 的真混合二阶符号在全公深度恰为 $D_E\gamma_p$ 乘两处 $[N_t]U$ 矩阵的极化行列式。全裂处亦无除法，所有四阶子式为零，三阶矩形可同时达到三个截断指数 $h_p$。[完整证明](results/R2749-the-ternary-gram-matrix-of-all-mixed-symbols-without-a-local-reduction-condition.md)。
