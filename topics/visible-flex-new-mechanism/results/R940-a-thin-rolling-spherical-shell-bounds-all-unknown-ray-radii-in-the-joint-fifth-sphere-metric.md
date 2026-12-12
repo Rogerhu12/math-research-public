@@ -847,3 +847,15 @@ s=(F_{0,z}-H-.002)\bigl(.67+.24\sin(2.7\,e\cdot F_{0,h})\bigr).
 独立时空网在原物上给全谱 .612579845、焦比1.05311531、普通支持比1.04069941。非零候选的末竖平方尺度 .9908619062 给全谱 .607771306、焦比1.06249793、普通支持1.06045626、柱足1.02201312，连续角充分窗欠 .00327420。允许更多几何余债时，全谱达到 .599912735，焦比1.17994243。另一端取竖平方尺度1.23831281把焦比压至1.01535951，谱升到 .969366512。完整仿射后继从 .607771306 的非零实际物出发。[真实轴向尺度与完整度量、法足](../scripts/r940_release_the_terminal_vertical_scale_of_the_fifth_sphere_and_test_its_full_metric_and_actual_tube.py)。
 
 超出全局仿射时，还允许三分量的真实环境三次样条。取每相当前硬柱的顶高 \(H_t\)，以上半部真空间的 \(x,y,|z|-H_t\) 为自变量。水平分量偶延拓，竖分量奇延拓；整个 \(|z|\le H_t\) 上增量及其一二喷恒为零。有限样条系数逐时连续，初时全零。等距结点三次基的导数是相邻系数差与二次非负分割的和，计及零外系数后全空间有 \(\|DV_t\|_2\le .76\)。故 \(x\mapsto x+V_t(x)\) 对每相是全局微分同胚，保持原初材料张量、完整硬柱及末腰两条宏标。完整帽的厚度与共度量精度须在变化后的实际两喷上重算。[非线性三坐标场与法足的实际微分](../scripts/r940_repair_the_fifth_sphere_affine_metric_witnesses_by_a_three_coordinate_world_field_that_fixes_its_whole_hard_cylinder.py)。
+
+### 初形的完整度量可变而初径不增
+
+设硬柱凸腰在某时刻的平面外支持多边形为 \(P_t\)，由96个真实腰点的外切线取得，顶高为 \(H_t\)。对单位斜方向 \(n=(m,c)\), \(c>0\)，取
+\(h_t=\max_{v\in P_t} m\cdot v+cH_t+\delta\)，\(\delta>0\)。上、下镜向 \(n^\pm=(m,\pm c)\) 分别使用 \(\varphi'(n^\pm\cdot x-h_t)n^\pm\)，其中 \(\varphi'\) 在参数非正时为零，且 \(0\le\varphi''\le1\)。实算的 \(\varphi''\) 是在宽度区间上伸缩的 \([4s(1-s)]^3\)，在外恒零。每项的位置、一阶和二阶材料导数由旧位置二喷和该一元函数直接得到。各项在整硬柱的一个邻域均为零。
+
+以这些项作环境变换
+\[
+ \Psi_t(x)=x-\sum_i a_i(t)\sum_{\pm}\varphi'_i(n_i^\pm\cdot x-h_{it})n_i^\pm,
+ \qquad 2\sum_i|a_i(t)|\le.72 .
+\]
+全空间位移导数范数至多 .72，故每个 \(\Psi_t\) 是正的全局微分同胚。在初时另取 \(a_i(0)\ge0\)，则 \(0.28I\preceq D\Psi_0\preceq I\)，所以整张新初面的直径至多是原初径。新初面可在硬柱以外改变；完整固定比较张量取 \((\Psi_0\circ F_0)^*e\)。原初、末腰的两条标记弦和末端直径见证均保持。三个时间系数用非负二次 Bernstein 权组合，使系数窗在整个时间区间成立。一般的厚度仍须由新法线、主曲率及全部法弦重新支付。若某一广义本征向量按旧初张量归一，则真实相对本征值一变分为 \(\xi^\top(\dot G_t-\lambda\dot G_0)\xi\)。实现对分子和变化中的初分母共同做中心差分，并比较新旧初第一形本身。[硬柱外的支持平面势与真正变化的初张量](../scripts/r940_release_the_true_initial_fifth_sphere_without_enlarging_its_diameter_by_supporting_plane_contractions_and_fit_every_time_against_its_induced_metric.py)。
