@@ -285,6 +285,49 @@ def sampled_integrals(options, root, out, cfg, raw):
             record.extend(vertical_change((F,U,V),N,(a,b,c),(l,m,n),K,tr,
                           8*area*area_weight,target,A0,M0))
         return record
+    def round_jets(Y,mesh):
+        # g = ds^2 + cos(s)^2 da^2 with s=pi*v/2 is the fixed unit round sphere.
+        _,U,V,P,Q,D=Y
+        rate=np.pi/2
+        latitude=rate*mesh.v[:,None]
+        if np.any(mesh.v>=1):raise ValueError('use interior radial quadrature or the analytic pole limit')
+        linear=mesh.L/rate
+        angular=mesh.C*(1-mesh.v[:,None])/np.cos(latitude)
+        tangent=np.tan(latitude)
+        S=linear*U
+        T=angular*V
+        H=linear**2*P
+        J=linear*angular*Q+tangent*T
+        K=angular**2*D-tangent*S
+        return S,T,H,J,K
+
+    def jet_norm(jets):
+        S,T,H,J,K=jets
+        dot=env['dot']
+        a,b,c=dot(S,S),dot(S,T),dot(T,T)
+        mid=(a+c)/2
+        radius=np.hypot((a-c)/2,b)
+        smallest=np.sqrt(max(0,float(np.min(mid-radius))))
+        largest=np.sqrt(max(0,float(np.max(mid+radius))))
+        hess=np.sqrt(float(np.max(dot(H,H)+2*dot(J,J)+dot(K,K))))
+        return smallest,largest,hess
+
+    def chord_prices(old,current):
+        previous,alpha0,beta0,h0=old
+        now,alpha1,beta1,h1=current
+        _,delta,delta2=jet_norm([b-a for a,b in zip(previous,now)])
+        alpha=min(alpha0,alpha1)
+        beta=max(beta0,beta1)
+        h=max(h0,h1)
+        radius=float(spec['gauge_radius'])
+        c=min(2*alpha/np.pi,2*radius/np.pi)
+        m=alpha-delta/2
+        if delta>=min(alpha,2*c):raise ValueError('full chord lacks a common oriented frame or chord gap')
+        curvature=1/m**2+6*beta**2/m**4
+        cost=(delta**2/radius+curvature*h*delta**2+np.sqrt(2)*delta*delta2/alpha)/(c-delta/2)**2
+        bound=1/(1/radius+cost/4)
+        # Relative to the physical endpoint tensors, additionally report the Gram Jensen loss in round units.
+        return [delta,delta2,alpha,beta,h,c,delta**2/4,bound]
     for level,(order,az) in enumerate(spec['spatial']):
         # Uniform angle grid contains all correction knots and uses composite Simpson weights.
         assert az%2==0 and az%grid['angular']==0
@@ -297,6 +340,7 @@ def sampled_integrals(options, root, out, cfg, raw):
         N=fit.N
         area_weight=radial_weight[:,None]*angular_weight[None,:]*(N.L*N.C*(1-N.v[:,None]))
         rows=[[],[]]
+        previous=[None,None];links=[[],[]]
         active=-1
         for (i,q),t in zip(schedule,clocks):
             if active!=i:
@@ -313,9 +357,30 @@ def sampled_integrals(options, root, out, cfg, raw):
             # The corrected physical motion is the four-value cubic of the complete T18
             # position on each physical-time interval, plus its saved not-a-knot cubic.
             for name,field in enumerate((Y,cubic+env['one_apply'](fit.maps[1],correction(t),fit.geometry))):
+                if spec.get('physical_chord_prices'):
+                    jets=round_jets(field,N)
+                    current=(jets,*jet_norm(jets))
+                    if previous[name] is not None:
+                        links[name].append(chord_prices(previous[name],current))
+                    previous[name]=current
+                    continue
                 record=state(field,fit.ref,radial_weight,angular_weight,area_weight,N,
                              rows[name][0] if rows[name] else None)
                 rows[name].append(record)
+        if spec.get('physical_chord_prices'):
+            for name,data in zip(('T18','JT54'),links):
+                q=np.asarray(data)
+                answer=dict(half_links=len(q),spatial=[order,az],largest_d=float(q[:,0].max()),
+                    largest_second_difference=float(q[:,1].max()),minimum_round_singular=float(q[:,2].min()),
+                    maximum_round_singular=float(q[:,3].max()),maximum_round_hessian=float(q[:,4].max()),
+                    maximum_round_jensen_loss=float(q[:,6].max()),assumed_radius=spec['gauge_radius'],
+                    minimum_inherited_radius_price=float(q[:,7].min()),finite_material_sampling=True)
+                key=f'{name}-{level}';results[key]=answer
+                np.savez_compressed(out/(key+'-cartesian-chord-jet-prices.npz'),times=clocks,rows=q)
+                print('FULL PHYSICAL CHORD TWO-JET PRICES',key,json.dumps(answer),flush=True)
+            del fit,N
+            gc.collect()
+            continue
         for name,table in zip(('T18','JT54'),rows):
             a=np.asarray(table)
             moments=a[:,1:5];duals=np.linalg.solve(B,moments.T).T
@@ -358,7 +423,8 @@ def sampled_integrals(options, root, out, cfg, raw):
             print('PHYSICAL FIVE INTEGRALS AND TWO-MOMENT PARALLEL METRIC',key,json.dumps(result),flush=True)
         del fit,N
         gc.collect()
-    (out/'two-integral-parallel-and-five-quantity-prices-on-both-time-families.json').write_text(json.dumps(results,indent=2)+'\n')
+    filename='full-chord-two-jet-prices.json' if spec.get('physical_chord_prices') else 'two-integral-parallel-and-five-quantity-prices-on-both-time-families.json'
+    (out/filename).write_text(json.dumps(results,indent=2)+'\n')
 
 
 def directed_full_disk(options,root,out,cfg,raw):
