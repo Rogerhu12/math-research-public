@@ -380,3 +380,23 @@ componentwise and uniformly over the complete physical movie. Then \(|J_t-J_0|\l
 Choose \(z_0=0\) and initial half widths \((.000011,.000011,.000025)\). The three widths stay strictly positive throughout. If the actual input has two-sided reach at least .298721, the new two-sided radius from parallel displacement, scale and positive insertions is strictly greater than .29870029. An independent initial expanded diameter at most 2.987 suffices for the new normalized reach requirement. If the initial and terminal placements exchange horizontal axes and have the same five inputs at the endpoints, the terminal signed horizontal chord gap is retained since the two initial horizontal widths agree. A further arbitrarily small constant insertion can, under strict physical margins, give a simultaneous unmarked witness as above while retaining all five common values.
 
 The 54-field constrained physical motion has small sampled area and integrated-curvature residuals. A complete application requires its own all-time reach, the stated integral bounds on the true surface, and any necessary preparatory cylindrical neighborhoods while preserving their strict slack. Those obligations do not transfer from its unchanged starting pose. The all-directions metric on the faces and the material registration across time-dependent widths are also separate from this five-quantity result.
+
+
+### The actual initial mirror sections select a single terminal witness
+
+In the calibrated physical initial pose, each vertical mirror cuts out one Jordan domain. With \(x\) the positive horizontal coordinate on the mirror plane and \(z\) the height, its full area is \(4\int x\,dz\) over the upper material radius. This follows from planar Green's theorem and the two spatial reflections and does not require monotonicity of \(x\). The true position evaluator and the certified initial diagonal give degree-five Bernstein polynomials \(x,z\) on each radial knot interval. In its local unit parameter, \(z'\) has the five coefficients \(5(z_{j+1}-z_j)\). The integral of the exact degree-nine Bernstein product is the arithmetic mean of its ten coefficients. Interval evaluation of the two actual angular endpoint jets and all radial knots gives
+\[
+ A_y\in[6.5622\mathbin{\pm}0.0000358],\qquad
+ A_x\in[4.3290\mathbin{\pm}0.0000132],\qquad
+ A_y-A_x>2.23318521458.
+\]
+Here \(A_y\) is the \(y=0\) plane containing the longer \(x\) intercept. Independently subtracting the printed roundings is unnecessary; the final difference comes directly from the interval run.
+
+Take the equivariant preparation sufficiently small to retain \(A_y-A_x>2.23318\); continuity follows from the physical mirror curves in \(C^1\). The prepared endpoints still exchange the horizontal axes. For the one specified constant insertion \(w=(0,10^{-7},0)\) the absolute terminal volume difference therefore exceeds \(4.46636\,10^{-7}\). Its diameter has increased by at most \(2\,10^{-7}\). On this same physical family the inherited tube and metric estimates above apply. The one-sided parallel-volume comparison, with coefficient strictly below 41 for distances up to \(10^{-6}\), gives
+\[
+ \delta_E>1.089\,10^{-8}
+\]
+at the terminal time. The two original marked axis vertices can still realize a material displacement above .89704820 there. Native run 48976487765, job 150639029467, artifact 16618084175, SHA-256 `d61e61b19f85af3265487a17b0c62e2105450498b06e62e5f78514b8596a3457`.
+
+
+For comparison the uncalibrated original 118-piece world has measured initial mirror periods \(9.14500496138,9.14482793025,6.37318952185\). Applying the positive five-quantity root directly to this different physical input at 237 clocks gives \(0.31551885118\le J\le0.31836418155\), and \(0.99607894317\le d\le1.00056015357\). With width guard \(10^{-6}\) the sampled initial diameter is 2.9863461552 and the five discrepancies are below \(1.43\,10^{-14}\). The transferred radius test still requires a two-sided original radius of 0.29995424368. Native run 48976208098, job 150638151304, artifact 16618620271, SHA-256 `6dd1f4751a2acfbd5493457eed1cb1f8d70062041c61ab00535d29d18fc3a380`.
