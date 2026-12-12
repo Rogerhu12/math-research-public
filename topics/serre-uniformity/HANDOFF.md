@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：e6d2f17f03ed0087e4f626475096bfcb0eb27468。
+最近读过 README 的提交：3af13b194b456e63c651d98f512f20093b741307。
 
 ## 近期已证明
+
+- [**R2119-exact-quadratic-dichotomy-and-split-integral-evaluation-of-cm-divisors**](results/R2119-exact-quadratic-dichotomy-and-split-integral-evaluation-of-cm-divisors.md) 已证明。在原点的同时反向扭曲上，完全判定任意二次系数域的反不变 CM 取值。虚且在级别处全部不分歧时恒为一。其余各域都有一个固定的有理一次比较除子，使原点的范数一取值包含可由分裂素点估值整分裂的无穷秩自由群。以普通约化的导子乘 q 提升得到精确交数一，用 Hilbert 不可约与独立 Frobenius 保证比较除子不相交。
 
 - [**R2119-infinitely-many-independent-actual-anti-invariant-cm-unit-values-with-positive-odd-binary-sign**](results/R2119-infinitely-many-independent-actual-anti-invariant-cm-unit-values-with-positive-odd-binary-sign.md) 已证明。当原二挠符号域为奇判别式实二次域或符号平凡时，在带原完整二挠标记的有向模曲线上构造无穷多有理 CM 支撑函数，其反向比在原始 K 点处给出乘法独立的范数一元素。逐个选取完全分裂的普通约化素数，把原标记提升到典范 CM 点，并用环类域上的二挠奇偶性证明正反闭轨道不同。由交数矩阵保证每一个主关系在原点上都被检出。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-full-unpolarized-isogeny-class-and-a-single-fixed-gaussian-base**](results/R2119-the-full-unpolarized-isogeny-class-and-a-single-fixed-gaussian-base.md) 已证明。完全去掉主极化条件，并只用底域 Q(i)。任一不同虚二次域 K 所定的四次扭曲 W 的大素数同源类，按 n|N_K、m|N_Q(i) 及各自参数精确分类。底域自同态整环导子 n，原始底域极化型 (1,m²)，最小几何椭圆限制次数 nm²，整求值核阶 (nm)²。每个 m 另有 2^{ω(m)} 个独立符号。Serre 一致性等价于只在高斯底域上限制最小椭圆次数的素因子。
 
-- [**R2119-the-entire-large-prime-principally-polarized-isogeny-class-over-two-fixed-fields**](results/R2119-the-entire-large-prime-principally-polarized-isogeny-class-over-two-fixed-fields.md) 已证明。在两个固定底域之一对原平方簇作循环四次扭曲 W。完整分类所有与 W 由仅含大于 37 的素数的同源相连的主极化底域簇。除 W 外，按同一符号的真实导子乘积的每个非平凡因子 n 分层，恰为高斯整数环导子 n 的理想类群的主齐性空间。每一项都是底域单的二亏格 Jacobian，底域自同态环恰为 Z+niZ，底域主极化唯一。给出不使用高度的双向等价命题。
-
 ## 当前缺口和工作文件
 
-这证明了真实取值的无限秩，但新素数有意选在 K 的分裂处，允许出现新估值。还须控制主关系的指标，处理负符号和二进分歧。
+主除子关系的指数和二次系数域的可行性已解决，但新取值允许在分裂素数有任意支撑。要导出绝对界还缺小高度或受控支撑的同时限制。
 
-比较同一构造所得秩与取值的整饱和，用更精确的局部符号和标记解决未覆盖支。
+继续在辅助二挠层上处理原符号域 K 的取值，并检验取值大小与局部支撑能否同时限制。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
