@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：af6cb495cb61dc34e77c629b63152afd26493b89。
+最近读过 README 的提交：66b3f0063ccb5c974cb62a7ca0803368b755289d。
 
 ## 近期已证明
+
+- [**R2119-three-simultaneous-toric-multiplicities-for-a-height-collision**](results/R2119-three-simultaneous-toric-multiplicities-for-a-height-collision.md) 已证明。p≡1 mod4 时若两个坏靶相同，每个能区分其奇类群坐标逆序对的剩余二面体系上至少有 5n 个环面系统。F 正号内坐标相等与相反的单零各至少 n 个，导数为零也至少 n 个，n 是 h(−4p) 的二部。另给出全部碰撞的幂零阶版本。
 
 - [**R2119-hu-wang-rigidity-for-the-first-lift-systems-on-the-entire-lift-set**](results/R2119-hu-wang-rigidity-for-the-first-lift-systems-on-the-entire-lift-set.md) 已证明。无须仿射假设，权 p−1 扭转系统在全部模 p² 超奇异提升函数中的共同本征空间恰是显式的两个一阶方向，Frobenius 固定仅一条。用标架提升的四元数解释和 Hu–Wang 的分次定理排除混合首项。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-dyadic-class-separation-and-affine-rank-of-the-actual-bad-height-targets**](results/R2119-dyadic-class-separation-and-affine-rank-of-the-actual-bad-height-targets.md) 已证明。p≡1 mod8 时，将实际坏纤维的超奇异差识别为图 Jacobian 半周期，恢复模二图 Hecke 作用。实际二次 Chabauty 靶区分二类群平方比的逆序对，给 n/4 个仿射独立靶。p≡9 mod16 且 n≥8 时增强为 n/2 个仿射独立靶，其中 n 是 h(−4p) 的二部。
 
-- [**R2119-independent-initial-rows-of-the-first-brackets-by-short-words-and-residues**](results/R2119-independent-initial-rows-of-the-first-brackets-by-short-words-and-residues.md) 已证明。互补一阶 Rankin–Cohen 括号的前 c√(p/log p) 个正 Fourier 系数行模 p 线性独立。用扩张图将有限域两条有理差分升级成有理微分的群上恒等式，再由留数跳点的间距导出矛盾。
-
 ## 当前缺口和工作文件
 
-实际角边的任一首提升特征系必须满足惰性迹全消失和奇周期障碍，已去掉仿射假设。其他权及首提升迹是否总非零仍待证。
+高度碰撞若改变奇类群投影的逆序对，则至少 h(−4p)/6 个 F 正号环面系统中心导数消失。尚缺足够强的反向重数界。
 
-研究其余权的分次首项，并检验首提升的周期障碍能否由模 p 局部性质排除。
+研究二面体同余代数中三种互不相交的配对支撑是否能由同一惯性条件控制。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。各素数塔在阿贝尔闭包上已完全分离，指数已归为实际非裂深度乘积的欧拉函数公式。须排除该乘积无界，尤其是单个大素数的情形。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。最近一次断线时仿射提升分裂与迹秩定理已远程快进提交，部分克隆恢复后已同步。
