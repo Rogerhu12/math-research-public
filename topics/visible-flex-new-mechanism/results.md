@@ -379,3 +379,5 @@
 - R940 [紧等距集的实际光顺和整弦法管](results/R940-a-material-smoothing-of-movies-near-a-compact-family-of-thick-embedded-spheres-loses-vanishing-reach.md)给出同g两图微分差δ的整管损失O(δ³ᐟ²)，任意两图有一二喷差证时为O(Δt²)。紧连通同g集合且几何有余时，每给正容差都可取得同靶的完整光滑电影；精确时间路径仍要额外论证。
 
 - R940 已证明 [真面松区重建](results/R940-recovering-a-free-region-of-the-actual-limit-despite-curvature-peaks-in-the-approximants.md) 固定初靶，几乎处处R∈(.298826,.29883)若正下确界，则有真极限峰每邻域真管紧区正面积或球平片。混光滑极限消高频伪饱和，球平片二阶仍待。
+
+- R940 已证明 [正平台须真极限全无松区](results/R940-one-free-open-patch-anywhere-on-the-actual-limiting-sphere-suffices-for-descent.md) 固定初靶、六标与统一双宏，几乎处处R∈(.298826,.298830)若正下确界，有极限峰物每开片本质焦饱和或含真远足。消平球例外。待排全饱和或真精化。

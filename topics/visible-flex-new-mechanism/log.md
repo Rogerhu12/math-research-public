@@ -333,3 +333,5 @@
 - 2026-12-12 14:07:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿同中面四层](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#fourth-projection-at-seventeen-times-on-the-unaltered-center) 同网115.236→96.157 ppm，焦<.99639，腰差.8964855613。查108全域及补隙。 已接 arclength-oval-direct-physical-positions.yml 的全域有向计算。
 
 - 2026-12-12 14:14:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真面松区重建](results/R940-recovering-a-free-region-of-the-actual-limit-despite-curvature-peaks-in-the-approximants.md) 固定初靶，几乎处处R∈(.298826,.29883)若正下确界，则有真极限峰每邻域真管紧区正面积或球平片。混光滑极限消高频伪饱和，球平片二阶仍待。
+
+- 2026-12-12 14:21:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 [正平台须真极限全无松区](results/R940-one-free-open-patch-anywhere-on-the-actual-limiting-sphere-suffices-for-descent.md) 固定初靶、六标与统一双宏，几乎处处R∈(.298826,.298830)若正下确界，有极限峰物每开片本质焦饱和或含真远足。消平球例外。待排全饱和或真精化。

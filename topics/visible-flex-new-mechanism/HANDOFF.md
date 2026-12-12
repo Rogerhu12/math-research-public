@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：1f63012321e21b23f9a5789be5a4437e239d2afc。
+最近已读公开根与本题 README 的提交：17d6d53713fb946088961981715ed7533805e20a。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [八层五姿同中面](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#eighth-projection-on-the-fixed-five-position-target) 同网2.905→2.659 ppm，双号焦<.99607、腰差.896451699。查2.898全域。
 
-[真面松区重建](results/R940-recovering-a-free-region-of-the-actual-limit-despite-curvature-peaks-in-the-approximants.md) 固定初靶，几乎处处R∈(.298826,.29883)若正下确界，则有真极限峰每邻域真管紧区正面积或球平片。混光滑极限消高频伪饱和，球平片二阶仍待。
+[正平台须真极限全无松区](results/R940-one-free-open-patch-anywhere-on-the-actual-limiting-sphere-suffices-for-descent.md) 固定初靶、六标与统一双宏，几乎处处R∈(.298826,.298830)若正下确界，有极限峰物每开片本质焦饱和或含真远足。消平球例外。待排全饱和或真精化。
 
 [同靶六十五实姿](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#sixty-five-sampled-whole-positions-with-the-seventeen-position-metric) 新24内姿选网峰≤128.458 ppm，4–6、6–9两隙三次<109 ppm焦<.997，余隙仍有失败。续真实短弦。
 
