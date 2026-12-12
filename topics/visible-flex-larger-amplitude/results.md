@@ -95,3 +95,5 @@
 - [R2290](results/R2290-the-two-connection-difference-and-uniform-linear-density-on-a-material-pair.md) 两个可动截面可用同一切向协向量消去导数，在秩三处逐点求解。各胞一处秩三、无共同平点时，线性度量差在全闭面上一致稠密。
 
 - [R2307](results/R2307-curved-waist-translations-on-a-complete-positive-width-annulus.md) 两峰时刻斜边整环 |x−.9−.001cos(2q)|≤.49 上，沿两个单位渐近方向的横穿乘积都严格大于 .01857。
+
+- [R2369](results/R2369-three-cauchy-developments-across-the-fixed-physical-shoulder.md) 七个固定时刻从腰到 x=1.6 的实物 Cauchy 发展，三层独立探针最坏谱误差由 2.710 ppm 降至 .05580 ppm；加密后仍在更远处失去非特征检验。
