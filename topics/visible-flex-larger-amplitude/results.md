@@ -53,3 +53,5 @@
 - [R2417](results/R2417-curvature-and-a-transverse-transition-impose-opposite-finite-wavelength-constraints.md) 固定两支实际能量，曲率给波长下界。沿真特征的多点根区间给加权 Lipschitz 代价和波长上界，保留二型及五阶余项。
 
 - [R2196](results/R2196-the-marked-conformal-reduction-on-the-complete-fixed-sphere-preserves-both-displacements-and-the-physical-tube.md) R2151 全时整球的三标保角配准固定六个轴标，配平面积后 reach>.33079999，材料位移>.66365449，像位移>.06535448。剩一个均值为 1 的正密度待控制。
+
+- [R2370](results/R2370-the-polar-price-left-by-an-ideal-paid-annulus.md) R2246 第三组上，即使允许整个环的理想载荷，早期余峰最低 .0123461 ppb，后四时刻余峰 .080662 至 .307545 ppb 都落在极盘半径 .995013 处。
