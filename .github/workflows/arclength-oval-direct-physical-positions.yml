@@ -51,33 +51,23 @@ jobs:
           echo '132c44cc279ee8ffecd83669fb6b069736f2e7ea57d98bac9105504a8fed0d5d  previous.zip' | sha256sum -c -
           unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
           printf '%s  %s\n' '9fc656368ca501aac102a496956fbac899ac980b30d701db7304a7bba2089a77' 'annulus/local-0.npz' | sha256sum -c -
-          ports_id=16611555276
-          for delay in 0 75 180 450 960 1800; do
+          id=16602995023
+          for delay in 0 75 170 300 720 1440; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$ports_id/zip" > bridges.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > five.zip; then break; fi
           done
-          echo '5d7100df2503b853b3180d8feacbe20504fc678f218cc7e4b1054c09da853fb6  bridges.zip' | sha256sum -c -
-          unzip bridges.zip 'port-*.npz'
-          quarter_id=16619333440
-          for delay in 0 75 180 450 960 1800; do
+          echo '9c3c7c1691024be582eb9a39143ac84eeab883ac36e9ce1fde05c12c5165da55  five.zip' | sha256sum -c -
+          unzip -p five.zip 'pivot-1.npz' > 'annulus/five-pivot-1.npz'
+          echo '3ad625aa350f0408b60da92c38245fff10f91a4bc0d835a37107c69ffc2c0f6a  annulus/pivot-3.npz' | sha256sum -c -
+          id=16620390349
+          for delay in 0 75 170 300 720 1440; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$quarter_id/zip" > quarters.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > five.zip; then break; fi
           done
-          echo '3333b3aa54d91bd271804064e4bac09fb368306274a1f5eb7440bd337c95a633  quarters.zip' | sha256sum -c -
-          unzip quarters.zip 'quarters-*.npz'
-          for delay in 0 75 180 450 960 1800; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16622131412/zip" > shorts.zip; then break; fi
-          done
-          echo 'a8d11ffbabd1fce24ea5c53b3ce4e3d02ffb09e4345b115c36d2f8d4c8ef148c  shorts.zip' | sha256sum -c -
-          unzip shorts.zip 'short-*.npz'
-          for delay in 0 75 180 450 960 1800; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16625376524/zip" > fourth.zip; then break; fi
-          done
-          echo 'dfc0f84c18e3a6e951dfb3823d8284a60f0b8eb317fe396e05bbc170c277c64f  fourth.zip' | sha256sum -c -
-          unzip fourth.zip 'fourth-0.npz'
-      - name: Solve the first eight true short spans again on the finer physical grid
+          echo '9560631988b61bbb7722407ebdf0d03299f2236c56da1a2d3c03b4080dcc57fe  five.zip' | sha256sum -c -
+          unzip -p five.zip 'local-0.npz' > 'annulus/five-local-0.npz'
+          echo '3ad625aa350f0408b60da92c38245fff10f91a4bc0d835a37107c69ffc2c0f6a  annulus/pivot-3.npz' | sha256sum -c -
+      - name: Transport the six missing labels to the actual five-position center at the real equator and both disks
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
