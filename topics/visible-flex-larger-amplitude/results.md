@@ -35,3 +35,5 @@
 - [R2306](results/R2306-moving-saddle-releases-in-the-full-physical-position-space.md) 放松活动鞍区后，细层 5/256 钟补集误差降至 .236034 ppb，但终时补集仍 .859833 ppb，鞍区还有 3.020332 ppb 正伸长。
 
 - [R2389](results/R2389-a-complete-thick-physical-sphere-containing-an-exact-fixed-metric-waist-band-for-all-times.md) 冻结 R2151 初面，整时闭球插入精确腰带后全域误差低于 61 ppb，reach 至少 .3308，两位移同时保留。
+
+- [R2188](results/R2188-four-physical-refinements-of-the-two-remaining-gram-entries-on-the-fixed-angular-isometric-shoulders.md) 三时刻角度量精确的实物肩上四次加密均有改进，早段两钟至 2.425832、2.296895 ppb，半时仍为 30.417341 ppb。
