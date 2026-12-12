@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：5ab12d3701e26f1870467de2dd6cb266c7654c18。
+最近已读公开根与本题 README 的提交：b30b3277635736ba7dc295a6ff421adb0d39ba56。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -20,7 +20,7 @@
 
 [半数短三次全域161](results/R940-thirty-two-of-the-new-short-cubics-certified-at-161-ppm-on-the-seventeen-pose-metric.md) 36t∈[4,9]∪[14,22]∪[27,32]，同靶32段、490170199叶零余，管≥.298648。续其余32段。
 
-[变径图平均](results/R940-a-necessary-quadratic-scale-budget-for-focal-defects-using-a-moving-graph-average.md) 同峰物焦亏的h³ᐟ²项消去，任两个连续超疏频间整块可取C K_l^.75 h²。续在双向受力处以Codazzi与曲率对易检验。
+[异号面积部分互斥](results/R940-opposite-signs-cannot-both-carry-area-density-at-a-focal-pressure-point.md) 用更疏频选择同峰，若双号密度在正面积重合，长尺度块上Codazzi给整方格小协变导，与非零曲率对易矛盾。奇异双号另论。
 
 [共同度量消去全部射线](results/R940-eliminating-every-tangent-direction-from-the-common-metric-test-and-recovering-the-center.md) 成对过后，每两对不相容姿仅余六行列式一条不等式，含等号并可反求靶。续五姿实场和64段。另有[精确C²路径有限判据](results/R940-exact-motions-and-exact-connected-sets-from-two-different-finite-position-tests.md)，仍欠各阶真链。
 

@@ -437,3 +437,5 @@
 - [Parabolic latitude gives the exact screw band a genuine planar outlet](results/R940-the-exact-moving-screw-strip-has-a-flat-outlet-and-six-independent-rigid-controls-with-strict-rolling.md). A short material slot, its affine meridional continuation and a tapered ruling control preserve all ordered balls at .715 and the same fixed metric for every pitch. A positive-width Euclidean strip with six rounded oblique hinges has a certified full-rank terminal rigid-pose derivative. The attained control is local to one attached outlet.
 
 - R940 已证明 [变径图平均](results/R940-a-necessary-quadratic-scale-budget-for-focal-defects-using-a-moving-graph-average.md) 同峰物焦亏的h³ᐟ²项消去，任两个连续超疏频间整块可取C K_l^.75 h²。续在双向受力处以Codazzi与曲率对易检验。
+
+- R940 已证明 [异号面积部分互斥](results/R940-opposite-signs-cannot-both-carry-area-density-at-a-focal-pressure-point.md) 用更疏频选择同峰，若双号密度在正面积重合，长尺度块上Codazzi给整方格小协变导，与非零曲率对易矛盾。奇异双号另论。
