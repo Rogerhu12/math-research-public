@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-all-large-division-towers-are-independent-of-the-complete-complement-over-the-abelian-closure**](results/R2119-all-large-division-towers-are-independent-of-the-complete-complement-over-the-abelian-closure.md) 已证明。存在绝对 B。任一非 CM 有理曲线只要有一枚超过 B 的非满素数，其所有大于 37 的完整分点塔在阿贝尔闭包上同时独立，并且独立于全部小素数完整分点塔的合成。无整性或共同域假设。关键是两个固定域支撑上的复合层高度矛盾。
+
 - [**R2119-many-central-values-and-a-large-first-coefficient-at-the-actual-ternary-rotation-cusp**](results/R2119-many-central-values-and-a-large-first-coefficient-at-the-actual-ternary-rotation-cusp.md) 已证明。在 3 处取经 S₄/V₄ 的标准表示，任意多正则主系乘积为奇时至少有 ≫√M/log²M 个不同中心非零系统。实际三次商的两个方向恰有一个在尖点首频存活，能同时选择指定奇偶的局部型使重叠平方至少 M^{−1−o(1)}。
 
 - [**R2119-the-two-possible-common-characters-with-the-full-small-division-towers**](results/R2119-the-two-possible-common-characters-with-the-full-small-division-towers.md) 已证明。大异常素数诸塔与全部小素数塔在阿贝尔闭包上的公共商，非平凡时必给同一个高斯或判别式 −8 二次域上的二次配对，或判别式 −3 域上涉及实际三挠射影 S₃ 商的三次关系。后一种大支撑已迫使 j 整。

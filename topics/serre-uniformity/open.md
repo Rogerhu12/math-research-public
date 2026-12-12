@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-all-large-division-towers-are-independent-of-the-complete-complement-over-the-abelian-closure**](results/R2119-all-large-division-towers-are-independent-of-the-complete-complement-over-the-abelian-closure.md) 已证明。存在绝对 B。任一非 CM 有理曲线只要有一枚超过 B 的非满素数，其所有大于 37 的完整分点塔在阿贝尔闭包上同时独立，并且独立于全部小素数完整分点塔的合成。无整性或共同域假设。关键是两个固定域支撑上的复合层高度矛盾。
+
+所得是完整塔间的限制，单个大非裂素数与其余各素数只经阿贝尔信息相连的可能仍然存在。须处理该单支的实际算术。 求原始有理底上的交域及非整点的极点惯性所给的整条独立同余核，并研究即使所有非阿贝尔交域消失仍能实现的单素数标记。
+
 [**R2119-many-central-values-and-a-large-first-coefficient-at-the-actual-ternary-rotation-cusp**](results/R2119-many-central-values-and-a-large-first-coefficient-at-the-actual-ternary-rotation-cusp.md) 已证明。在 3 处取经 S₄/V₄ 的标准表示，任意多正则主系乘积为奇时至少有 ≫√M/log²M 个不同中心非零系统。实际三次商的两个方向恰有一个在尖点首频存活，能同时选择指定奇偶的局部型使重叠平方至少 M^{−1−o(1)}。
 
 要将真实旋转张量交给复合标记的有理对应，确保保留指数下界和所有旧向量。该估计不适用于没有关系的孤立素数。 把共同二商和三商的高度上界与同一个固定域周期下界比较，排除整个小塔乘大塔上的共同商。
