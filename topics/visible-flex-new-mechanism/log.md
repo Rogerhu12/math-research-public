@@ -423,3 +423,5 @@
 - 2026-12-12 06:21:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 [非线性局部开](results/R940-nonlinear-local-solvability-for-simultaneous-metric-errors-at-finitely-many-immersions.md) 逃逸且无应力的光滑有限组可严格解附近误差，给H¹⁴初误、H¹¹⁴上界的截断迭代。余实物半径与跨钟同g。
 
 - 2026-12-12 06:22:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿新中心](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#releasing-the-low-turns-on-the-actual-five-position-sphere) 低转目标.028，独谱26.4752 ppm、焦.98802、腰标.89643597，查31.2 ppm整域。
+
+- 2026-12-12 06:25:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 [密时的中点应力](results/R940-midpoint-stresses-constrain-every-doubling-and-force-large-inverses-on-smooth-isometric-motions.md) 真弯一般右侧逆必超时频各幂。实际二分有独立应力行，真运动三次载降到五次。按真实弦解这一行与校正平均曲率。
