@@ -1,0 +1,234 @@
+name: Prove short chords on the original marked movie using native curvature and signed strain
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/larger-6b811939-signed-strain-and-local-curvature-for-chord-shells.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spherical:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0]
+      max-parallel: 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      WORD: '0'
+      SECTION: ${{ matrix.part }}
+      PART: waist
+      ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
+      LAST_READ: 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Partial pull, compare all three rules, and restore exact source
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
+          export GIT_CONFIG_VALUE_0
+          git clone --quiet --depth=32 --filter=blob:none --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" source
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess
+          from base64 import b64decode
+          from urllib.request import Request,urlopen
+          def fetch(oid):
+              req=Request("https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,
+                          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              with urlopen(req,timeout=60) as f: obj=json.load(f)
+              assert 0<obj["size"]<100000,(oid,obj["size"])
+              raw=b64decode(obj["content"])
+              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
+              return raw
+          rules={"README.md":"6ca87415936647a893e6ea85735f96498077e27f","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          rules["README.md"]="aaab1fabd751117ca136844e2163e6442ee15917"
+          pathlib.Path("rules.json").write_text(json.dumps(rules))
+          pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
+          PY
+          python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
+          import json
+          for path in json.load(open("rules.json")): print("/"+path)
+          PY
+          git -C source checkout --quiet main
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin "$(cat old-read)"
+          cat > read_rules.py <<'PY'
+          import datetime,json,pathlib,subprocess
+          def git(*a): return subprocess.check_output(["git","-C","source",*a],text=True).strip()
+          old=pathlib.Path("old-read").read_text().strip()
+          git("pull","--quiet","--rebase","origin","main")
+          new=git("rev-parse","HEAD")
+          rules=json.load(open("rules.json"))
+          for path,expected in rules.items():
+              actual=git("rev-parse",new+":"+path)
+              diff=git("diff",old,new,"--",path)
+              if diff: print(diff,flush=True)
+              assert actual==git("rev-parse",old+":"+path) and actual.startswith(expected),(path,actual,expected)
+          print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
+          pathlib.Path("old-read").write_text(new+"\n")
+          PY
+          python read_rules.py
+      - name: Combine full-time signed strain with local principal curvature on the same sphere
+        run: |
+          set -eu
+          cat > chord.py <<'CHORD'
+          """Short lower chord certificates for the single scaled R2151 sphere of R2811."""
+          import hashlib,io,json,os,zipfile,urllib.request
+          from pathlib import Path
+          import numpy as np
+          from flint import arb,ctx
+          ctx.prec=200
+          def get_file(which,sha):
+              req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/%d/zip"%which,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"]})
+              class RemoveAuth(urllib.request.HTTPRedirectHandler):
+                  def redirect_request(self,*a,**k):
+                      r=super().redirect_request(*a,**k)
+                      if r:r.remove_header("Authorization")
+                      return r
+              with urllib.request.build_opener(RemoveAuth()).open(req,timeout=120) as resp:data=resp.read()
+              assert hashlib.sha256(data).hexdigest()==sha
+              return zipfile.ZipFile(io.BytesIO(data))
+          
+          
+          manifest={"curv":[[0,16570729607,"d21fcadf73c92173b4c79720115bf25f7494d027dc8d4358222439dfff61d21e"],[1,16572407887,"5b3fdd57d80255ba728c695b1d043dec74433a65ebc0f3d756fa6840eec47372"],[2,16571084169,"793962104ae11986042aa2b1f15533b787476e256d602aabd1070eab270e01f6"],[3,16572830589,"314624fab96f43932f8404963d9e054f4918b25fa1a3e349ffcad1f38b477eb8"],[4,16570429476,"486f187888c7a4fbaa70b866386ffdd406f2ea8b9cea274732e353a0ac0c6d86"],[5,16570529112,"6a2781768b67a4067cefe07b8ed96401efbbc8aef4c4a5d44a610a6188fa4ec1"],[6,16571164096,"89f1e759127383859c5c85fe9748c615691352255da6346ca69cdc3e4bfffab1"],[7,16570939533,"9dd87f6e3928b8f31323c53c86dbdf221be6bae20d99864d8af180f4f43987ba"],[8,16571922812,"0491bd361c57e73f749a812ab0869e6224df59d0ba209730562e7d207989083e"],[9,16570284860,"ea47ccaa066e51d9af41b734676b88fe0b2a32b3069b51aa048e8c1784a11cc5"],[10,16571848379,"ea36e3b8184f412f4441efec9f35db7f5be1b4d1067e50aff634c0c7e65e801f"],[11,16572482685,"1d36f3b681702a8c9bb43a6bb647bbf0b9f2813570ecbe72aec20bfa676bf97d"],[12,16571408734,"d37c57f25ff17b9bfb07392a859487a4a675e8eda6424dec0852bb0b106cfb35"],[13,16570279920,"31c2098917103a6caef091df74fc68bdb46e1d7338f6739ed7c58df2555ad491"],[14,16571643450,"9bcba126b5173844023f2686b9f1e91b905e4d90d0de6fa94d3d23a17f1b48cb"],[15,16572058272,"5941f7a817850541ab9cb2099bde24ddbcda0ff4467517496f6971e14c6b9f4d"],[16,16571034169,"993a453416a291764c74fd3a99b3900897b43ab236ea51abb13be6949bacd3bb"],[17,16572652407,"36464aafd0c21e58ba6a2af0cb0daf4139e7f8c9ed203f2b196653966e47b637"],[18,16571648433,"e7c1fccb3dc1164213db030cb5d0dabe2e4dcfa8d5d854cbf1d5599331256c14"],[19,16572313285,"0fc34d1532320824fb668d33436581130cec5cad061bb5e9370247678f24e754"],[20,16572787483,"3a96132744393ccba3de3dd0e190d6c3509b5442fff4949c513c11eb3ee6eb7b"],[21,16572602649,"f50fecc0cb90893ab78ae643a561f0cb22771177ef7f6dbe6acd99a92f502b3f"],[22,16571887775,"09a59a17b86d09ee7e50ecdf3c2e8f447348c364687d51bcc687d85cec4975b9"],[23,16572088175,"970b452eaa61307c570a419752bf2496981da482e0cdf054815962613fd0a873"]],"native":[[0,16588450981,"1123322c577241ba7205348bebe5d9ebb13aa1b28a597081238d54d50c3f8811"],[1,16587461680,"ccad14899bbe576d46494f275cdaa6ea0cf87586fcb80f3c16b60bb54f36ebe9"],[2,16587322457,"ccd4fd11938b209fd692a67a14c2c328b69ce55e174efc6fa72047a510ee164e"],[3,16588636978,"6eac404605c9455c37670427682bd5fc16d18660ffc03f3c6af3259260033e56"],[4,16587767611,"88d45b247ab91ff9a75619fb953e28be66cfe1fcd13fe345ba3de31bcb415565"],[5,16587786429,"17d7840a596693b956dfb20888410034a21f41596c00bf5e829f07b33ec3095d"],[6,16587262734,"1e2fa9ea0211b25a02625f48672c202cb4e574b3187985df37dfdc69ca70b73c"],[7,16588047907,"31299abfd22dafaea3014dda6da7fa994070ee16e0971825d323ab3902571b78"],[8,16587909217,"68bd2711bcef827f09e6cad25fc62153bc7516228cfe24dbb635760e92a05555"],[9,16587589098,"5a258a17c6d48e9469a2990b041cef4d102bdb37beb123758205021341a8d3b8"],[10,16587399279,"1fdbc754363b72d3daeb99ad05aa6b5f1ecd5fa4a7b05948fcc63a245d0df178"],[11,16589160745,"8c61ed01431e91941b779d90f5afd2e0be1669c9344acb4ffe55bcbb9b671d7d"]],"signed":[[0,16613497594,"abf3cb01c7b53cd0f599387ddffbfc285992138ae8b8ca121c6180e92a0c1c37"],[1,16613601267,"a7768835a9ef87d58c0993f4a2a071f5747de6c00703f6ce271fae9566559ec7"],[2,16613204686,"af0b966cda1c6301c29314a508e2b9bac7c4d90b728a1c90e455a0ffe1068e80"],[3,16613347891,"f371483370962caa8af8319d27a9f2101d7d65c61ecf1a0feb888b6fab24d94e"],[4,16613701186,"d51fc9c35191eb60bb6076d2c622c9397d05db7828a8fa1e6d8e8f2c3feec250"],[5,16612918499,"0d33c68d3f5339c52790bdb88577a743b94f9134cda665666c2aad17ecb947d4"],[6,16613994840,"49a88e05b91295d0be8048e2e41b1e94785fb597ad5ff92a804474df5728f409"],[7,16614353214,"3890bd7fbac021170757663761422c965319d4fd0624d0c96f820e86a069692c"],[8,16614991975,"c1a9f4344be9eda6bfb84e51f3024299c769c610ae2aacf8f80e81221cee72cd"],[9,16614523750,"ebd8a5579afdc18b31145f267d4114e0c378491799a60a54e51bbc5acdaae5b6"],[10,16614372829,"8a8dc17f5a2257f3f01f56a24fe6683a2504ca8a5bfaca5f9492b3a5b6fbe858"],[11,16614239264,"59615e4ac4a157bc4ec95e5f93ab025953e8ca811a3dd4d791a223ba7c0edfe2"]],"white_sha":["9a891c42ee360c43aff74563f695f834cb0504fd52da444cb0cda7e9a6a70c3f","31f8c5e8e7953bf4be5ae7bc00efbe3c859224386a0842249e09191292fed13f","d07505498793cf15b659eca27ae1d5296ef176058c2ae828a5963ca1b050b414","d08ec576a4b781870115f7ac47b2f111b57ad3ab51c52032bd3de101608bb96a","a37839d1007c9644969a301b3031af413c62df7c4eb5829b7727a7670cd3162e","3f2dc9601b21cbf55c8ba339edd6fe5943983d3429178f20e3bdba2edb7cb388","2a5addb7423a7c3c76aac2f36f226a0565fa7446fb812a1e463090dcfe7b0d52","43e89d8d9daaaf68e13715466455d8dd82452f6e3d3b9094acc3c732976fc3e6","d5416e1c21ae00d2a6f09d1746dae164447fa1e8c1e02b9bece5ea24dbe31d79","8293391f42c9f692cfc9ccffc70b94ba0fdb4afa1403fa13999402fb48ec23f0","cec18a57a87bc50e2b0338b092c842416642a71c116e88af3d85b6be71c70f83","6a7fd1e1d8fa2b089dac68d1cdf2fbb279f5050bd797a8fffa770c4b74895933"]}
+          inputs={}
+          def read(a,sha,name,inner=None):
+              with get_file(a,sha) as archive:
+                  matches=[n for n in archive.namelist() if n.split('/')[-1]==name]
+                  assert len(matches)==1,(name,matches)
+                  b=archive.read(matches[0])
+              digest=hashlib.sha256(b).hexdigest()
+              if inner is not None: assert digest==inner,(name,digest,inner)
+              inputs[name]=digest
+              return b
+          def document(a,sha,name,inner=None):
+              return json.loads(read(a,sha,name,inner))
+          body=read(16543322183,'ebbae2b69afa2132ad617b2dc6773b6df560281108322727570ef6e013d74f60','coupled-state.npz','99623fed03fa4cb0b78a59c644280d4961e297b03cecf613bbe167d6c8cd65e6')
+          with np.load(io.BytesIO(body),allow_pickle=False) as ar:
+              knots=[ar[k].copy() for k in ('x','y')]
+          del body
+          slots=[(0,j) for j in range(len(knots[0])-1)]+[(1,j) for j in reversed(range(len(knots[1])-1))]
+          indices={z:j for j,z in enumerate(slots)}
+          nr=len(slots)
+          assert nr*12*3==20736
+          rawk=np.full((3,nr,12),np.nan);speed=rawk.copy()
+          for sec,a,s in manifest['curv']:
+              doc=document(a,s,'fourthreach%02d.json'%sec); assert doc['section']==sec and doc['columns'][11:]==['sigma_min','sigma_max','hess','connection','base_k']
+              for side,j,sl,q,*values in doc['roots']:
+                  ix=indices[side,j]
+                  assert np.isnan(rawk[sl,ix,q])
+                  rawk[sl,ix,q]=values[11]+1e-11
+                  speed[sl,ix,q]=values[7]*(1-1e-11)
+          assert np.isfinite(rawk).all() and rawk.max()<3.023 and speed.min()>.22
+          curvature=rawk.max(axis=2);speed=speed.min(axis=2)
+          native=np.zeros((3,nr))
+          for part,a,s in manifest['native']:
+              doc=document(a,s,'white-%d.json'%part,manifest['white_sha'][part])
+              sl=part//4;side=(part//2)%2
+              assert doc['part']==part
+              for j,u,v,*values in doc['cells']:
+                  ix=indices[side,j]
+                  assert j%2==part%2 and 0<=u<v
+                  native[sl,ix]=max(native[sl,ix],values[-1]*(1+2e-12)+1e-16)
+          assert native.min()>0 and native.max()<7.41e-9
+          g=document(16615836945,'fcecc6aadacb74e1be2d5adabdef756382021363f04a7930b290f0be08620b4f','global-signed-scale.json','bf0a03c17a8158060fce338ee1b17936f56a5475ca6ac6af8639ea9fcb4ace84')
+          parts=[]
+          for part,a,s in manifest['signed']:
+              filename='signed-time-scale-%d.json'%part
+              doc=document(a,s,filename,g['parts_sha256'][filename])
+              data=np.array(doc['signed']);N=doc['N'];sl=part//4
+              assert doc['part']==part and data.shape==(1281,4) and N==1280
+              d=(7.400849,4.484277,3.943056)[sl]*1e-9
+              e=float((arb.pi()*322/N)**2/8)*1.0101*d*(1+2e-12)+1e-16
+              v=np.minimum(data[:-1,0],data[1:,0])
+              parts.append(np.minimum(0,np.maximum(-d,np.minimum(v*.9899,v*1.0101)/.9899-e/.9899-1.1e-15))-1e-19)
+          def cells(sl):
+              row=g['rows'][sl]
+              p=np.minimum(np.maximum(0.,row['hi']),4.33733415e-9)+1e-18
+              lower=np.maximum(np.array(row['lo'])[:,None]-1e-18,-native[sl])
+              lower=np.maximum(lower,np.column_stack([parts[4*sl+2*side+j%2] for side,j in slots]))
+              deficit=(p[:,None]-lower)/(1+lower)*(1+2e-12)+1e-18
+              curv2=(1+p[:,None])*curvature[sl]**2*(1+1e-12)+1e-12
+              assert deficit.min()>=0 and np.isfinite(deficit).all()
+              return deficit,curv2
+          def hats(m):
+              weights=[arb(0) for i in range(m+1)]
+              for i in range(m):
+                  a=(1-(1-arb(i)/m).sqrt())/2
+                  b=(1-(1-arb(i+1)/m).sqrt())/2
+                  it=2*(b*b-a*a)-arb(4)/3*(b**3-a**3)
+                  weights[i]+=2*((i+1)*(b-a)-m*it)
+                  weights[i+1]+=2*(m*it-i*(b-a))
+              assert abs(sum(weights)-1)<arb('1e-40')
+              return np.array([float(v)+1e-15 for v in weights])
+          def minimum_budget(hmax):
+              r=arb(33066)/100000
+              # hmax is a dyadic wheel bound; include conversion error on both sides.
+              return float(1/(12*r**2)-arb(float(hmax*(1+1e-12)))**2/(360*r**4))-1e-11
+          def radial_cut(sl,D,K,hmax):
+              # The folded radial coordinate integrates the smallest scaled material speed over each shell.
+              # Its oscillation along either half of the shortest geodesic is at most hmax/2.
+              widths=[(knots[side][j+1]-knots[side][j])*speed[sl,i]*(1-1e-8) for i,(side,j) in enumerate(slots)]
+              assert min(widths)>0 and max(widths)<1 and sum(widths)<20
+              ends=np.r_[0.,np.cumsum(widths)]
+              best=0.;witness=None
+              for i in range(nr):
+                  mask=(ends[:-1] <= ends[i+1]+hmax/2+1e-10)&(ends[1:]>=ends[i]-hmax/2-1e-10)
+                  deficit=D[:,mask].max(axis=1)
+                  bend=K[:,mask].max(axis=1)
+                  den=minimum_budget(hmax)-bend/12-1e-11
+                  assert np.min(den)>0
+                  vals=np.sqrt(deficit/den)*(1+1e-11)+1e-12
+                  ii=int(np.argmax(vals))
+                  if vals[ii]>best:
+                      best=float(vals[ii]);witness=[slots[i],ii,float(deficit[ii]),float(bend[ii]),int(mask.sum())]
+              return best,witness
+          def whole(sl,D,K,hmax):
+              w=hats(16)
+              def price(h):
+                  B=D/(h*h)
+                  upper=np.zeros(len(B))
+                  for l,weight in enumerate(w):
+                      upper+=weight*np.max(B+l/(8*16)*K,axis=1)
+                  return float(np.max(upper))+2e-11
+              if price(hmax)>=minimum_budget(hmax):return None
+              lo,hi=1e-6,hmax
+              for i in range(14):
+                  mid=(lo+hi)/2
+                  if price(mid)<minimum_budget(hmax):hi=mid
+                  else:lo=mid
+              return hi+1e-12
+          rows=[]
+          for sl in range(3):
+              D,K=cells(sl);start=.00375+1e-14;history=[]
+              global_cut=whole(sl,D,K,start)
+              for iteration in range(5):
+                  end,seen=radial_cut(sl,D,K,start)
+                  history.append([start,end,seen])
+                  if global_cut is not None:end=min(end,global_cut)
+                  if end>=start:break
+                  if start-end<1e-11:
+                      start=end;break
+                  start=end
+              rows.append(dict(slab=sl,cut=start,global_hat=global_cut,radial=history,peak_deficit=D.max(),peak_curv_square=K.max()))
+              print('SHORT_CHORD_CUTOFF',rows[-1],flush=True)
+          dest=Path('chord-shells.json')
+          dest.write_text(json.dumps(dict(rows=rows,hashes=inputs),separators=(',',':'),allow_nan=False)+'\n')
+          print('WHOLE_TIME_SHORT_CHORDS',max(v['cut'] for v in rows),hashlib.sha256(dest.read_bytes()).hexdigest(),flush=True)
+          CHORD
+          python -m py_compile chord.py
+          pip --quiet --disable-pip-version-check install numpy==2.2.6 python-flint==0.8.0
+          python -u chord.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2819-short-chord-shells
+          path: chord-shells.json
+          retention-days: 30
