@@ -357,3 +357,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.775.** [Vanishing on the full local additive group and support at the moving primes](results/R57-775.md). 对任意慢增长的双基分解，逐块推前到整个局部域的测度和为零，有统一周期测试误差界。一个列表中每个变动辅助素数处，通常主部的原对数导数恰等于单组一侧的导数，另一侧测度支撑缩入真子群。
 
 - **R57.776.** [Exact interpolation on two boundary strips of the homogeneous array](results/R57-776.md). 证明同时固定任意多条初始行列的完整延拓定理，余下的条件只有 5 与 13 正处的支撑限制。任意有限个完整输入均可自由指定，保留整性、首圈零迹和单位盘正规可和性。
+
+- **R57.777.** [The full ordinary distribution law with exactly two defects per effective auxiliary prime](results/R57-777.md). 若 G1 失败，全部输入可在所有分裂环层零质量。对预定的任意小半径损失，可令每个普通组和保留原测度完整递推。在各有效辅助素数上只有两个输入例外、缺陷相反，且不能再少。
