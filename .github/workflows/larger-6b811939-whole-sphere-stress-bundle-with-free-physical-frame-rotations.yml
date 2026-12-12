@@ -1,0 +1,208 @@
+name: Minimize the uniform physical frame residual over genuine full-sphere positions and all infinitesimal rotations
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-whole-sphere-stress-bundle-with-free-physical-frame-rotations.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3]
+      max-parallel: 3
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          contacts=0e73548f5b84ad27852cb30aba9c541c0dce5ec3
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$contacts"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$contacts:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2261.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          source=Path('r2261.yml').read_text()
+          for n,t in [('contactbase.py','LOCKED_CONTACT'),('price.py','EXACT_SPLINE_PRICE')]:
+              z=source.split("cat > "+n+" <<'"+t+"'\n",1)[1].split("\n          "+t,1)[0]
+              Path(n).write_text(textwrap.dedent(z)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16571119148
+          run-id: 48881650974
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/witness
+      - name: Develop closed Cartesian rings and audit quintic interpolants on shifted material grids
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > physical_ring.py <<'RING'
+          import hashlib,json,sys
+          from pathlib import Path
+          import numpy as np
+          import scipy.linalg as la
+          from flint import ctx
+          import fixed_local as S
+          import curved as C
+          from timecurv import repaired
+          
+          def grid(nx,ny,nq,shift):
+              def nodes(n,z):
+                  u=np.linspace(0.,1.,n) if not shift else np.r_[0.,(np.arange(n-2)+z)/(n-2),1.]
+                  return .5*(1-np.cos(np.pi*u))
+              return nodes(nx,.317)*S.X,nodes(ny,.439)[::-1],(np.linspace(0.,1.,nq) if not shift else np.r_[0.,(np.arange(nq-2)+.673)/(nq-2),1.])*np.pi/2
+          def tr(a):return a.swapaxes(-1,-2)
+          def root(g):
+              j=g[...,1:3,:]
+              return np.linalg.inv(np.linalg.cholesky(j@tr(j)))
+          def prices(f,w):
+              u=w@f[...,1:3,:];a=u@tr(u)-np.eye(2)
+              return np.max(abs(np.linalg.eigvalsh(a)),axis=-1)*1e9
+          def frame(f,w):
+              u=w@f[...,1:3,:];a=u@tr(u)-np.eye(2)
+              e,v=np.linalg.eigh(a)
+              s=np.sqrt(1+e);k=-e/(s*(1+s));l=(v*k[...,None,:])@tr(v)
+              return l@u
+          def full(grid,L,D,K,curve,t):
+              orig=S.operators(grid,L,59,32)
+              f=orig.baseline(t)+orig.real(curve(t));r=orig.baseline(0.)+orig.real(curve(0.))
+              return f,r,S.Operator(*grid,D[0],D[1],K)
+          def blocks(op,W,sample_weight):
+              out=[]
+              for h in range(3):
+                  a,b=op.B[h],op.Q[h];cols=op.col[h].stop-op.col[h].start
+                  x=np.einsum('mrc,mq->rqmc',a[1],b[1],optimize=True).reshape(W.shape[:2]+(cols,))
+                  q=np.einsum('mrc,mq->rqmc',a[2],b[2],optimize=True).reshape(x.shape)
+                  x0=x*W[:,:,0,0,None]
+                  x1=q*W[:,:,1,1,None]+x*W[:,:,1,0,None]
+                  A=np.stack((x0,x1),axis=2).reshape(-1,cols)
+                  A*=sample_weight[:,None]
+                  scale=np.maximum(np.linalg.norm(A,axis=0),.001)
+                  A/=scale
+                  H=A.T@A;H.flat[::cols+1]+=1e-9
+                  out.append((A,la.cho_factor(H,lower=True,check_finite=False),scale))
+              return out
+          def setup(t,lv,L,curve):
+              use=[(S.L0,S.d,S.k),(S.Lo,S.Do,S.Ko)][lv];shape=[(45,29,33),(69,43,47)][lv]
+              g=grid(*shape,False);h=grid(117,75,83,True)
+              f,r,op=full(g,L,use[:2],use[2],curve,t);kf,kr,ko=full(h,L,use[:2],use[2],curve,t)
+              W,kw=root(r),root(kr);u=W@f[:,:,1:3];a=u+frame(f,W)
+              # Small stable polar displacement in ppb units.
+              off=-frame(f,W)*1e9
+              H=(off@tr(a)+a@tr(off))/2
+              n=H.shape[0]*H.shape[1];cols=blocks(op,W,np.ones(2*n))
+              return (g,h,f,r,kf,kr,op,ko,W,kw,a.reshape(n,2,3),H.reshape(n,2,2),cols)
+          def fields(xx,cols,shape):
+              rows=[]
+              for x,(A,F,scale) in zip(xx,cols):
+                  rows.append((A@x).reshape(-1,2))
+              return np.stack(rows,axis=2)
+          def physical(x,op,cols):
+              p=np.zeros(op.N)
+              for a,(z,(_,_,sc)) in enumerate(zip(x,cols)):p[op.col[a]]=z/sc*1e-9
+              return p
+          def measure(f,w,jet):
+              A=w@f[:,:,1:3]+frame(f,w);D=w@jet[:,:,1:3]-frame(f,w)
+              n=np.cross(A[:,:,0],A[:,:,1]);dt=D@tr(A);sk=.5*(dt[:,:,0,1]-dt[:,:,1,0])
+              om=np.sqrt(np.sum(np.sum(D*n[:,:,None],axis=-1)**2,axis=-1)+sk*sk)
+              sym=.5*(dt+tr(dt));e=np.max(abs(np.linalg.eigvalsh(sym)),axis=-1)
+              return float(np.max(om)),float(np.max(e)*1e9),float(np.max((om*om+2*np.sqrt(1+om*om)*e+e*e)*1e9))
+          def candidates(H,nr,nq):
+              ev,V=np.linalg.eigh(H);i=np.arange(len(ev));k=np.argmax(abs(ev),axis=1)
+              e=ev[i,k];v=V[i,:,k];EE=abs(e).reshape(nr,nq)
+              picks=[]
+              for xx in np.array_split(np.arange(nr),5):
+                  for qq in np.array_split(np.arange(nq),4):
+                      i,j=np.unravel_index(np.argmax(EE[np.ix_(xx,qq)]),(len(xx),len(qq)))
+                      picks.append(int(xx[i]*nq+qq[j]))
+              picks.append(int(np.argmax(abs(e))))
+              return [(i,(1. if e[i]>=0 else -1.),v[i]) for i in set(picks)]
+          def solve(t,lv,L,curve):
+              g,h,f,r,kf,kr,op,ko,W,kw,a,H0,cols=setup(t,lv,L,curve)
+              n=len(H0);shape=f.shape[:2]
+              def test(x):
+                  p=physical(x,op,cols);j=ko.real(p);k=kf+j;fee=prices(k,kw)
+                  wh=np.unravel_index(np.argmax(fee),fee.shape)
+                  return dict(co=p.tolist(),peak=float(fee[wh]),shoulder=float(fee[:len(h[0])].max()),disk=float(fee[len(h[0]):].max()),where=[int(i) for i in wh],gauge=measure(kf,kw,j),move=float(np.max(np.linalg.norm(j[:,:,0],axis=-1))))
+              zeros=[np.zeros(A.shape[1]) for A,F,s in cols];out=[dict(phase='native',step=0,**test(zeros))]
+              for lam in (.2,.015):
+                  x=[v.copy() for v in zeros];Q=[[] for z in cols];B=[];seen=set();p=None;gap=0.
+                  for step in range(9):
+                      d=fields(x,cols,shape);dt=d@tr(a);H=H0+(dt+tr(dt))/2
+                      peak=float(np.max(abs(np.linalg.eigvalsh(H))))
+                      if step in (1,3,6,8):
+                          out.append(dict(phase=str(lam),step=step,active=len(B),train=peak,**test(x)))
+                      if step==8:break
+                      for ix,sign,v in candidates(H,*shape):
+                          ang=np.arctan2(v[1],v[0])%np.pi;key=(ix,sign,round(float(ang),5))
+                          if key in seen:continue
+                          seen.add(key);B.append(float(sign*v@H0[ix]@v))
+                          for axis,(A,F,scale) in enumerate(cols):
+                              direction=sign*float(v@a[ix,:,axis])
+                              Q[axis].append(direction*(v@A[2*ix:2*ix+2]))
+                      b=np.array(B);G=np.zeros((len(b),len(b)));solutions=[]
+                      for rows,(A,F,scale) in zip(Q,cols):
+                          M=np.asarray(rows);K=la.cho_solve(F,M.T,check_finite=False)*n
+                          solutions.append(K);G+=M@K
+                      Hdual=(G+G.T)/2/lam;start=np.zeros(len(b))
+                      if p is None:start[np.argmax(b)]=1.
+                      else:start[:len(p)]=p
+                      # Strictly convex physical penalty gives a small dual simplex QP.
+                      import scipy.optimize as optim
+                      fun=lambda z:(.5*z@(Hdual@z)-b@z,Hdual@z-b)
+                      sol=optim.minimize(fun,start,jac=True,method='SLSQP',bounds=[(0.,1.)]*len(b),
+                          constraints=[dict(type='eq',fun=lambda z:z.sum()-1.,jac=lambda z:np.ones_like(z))],
+                          options=dict(ftol=1e-11,maxiter=300,disp=False))
+                      p=np.maximum(sol.x,0.);p=p/p.sum();x=[-(K@p)/lam for K in solutions]
+              return out
+          def main(case):
+              ctx.prec=320;L,curve=C.previous();S.L0=repaired(S.L0,S.d,S.k);S.Lo=repaired(S.Lo,S.Do,S.Ko);L=repaired(L,59,32)
+              t=(.015225380246798,.5,.972,.9857955337261094)[case];results=[]
+              for lv in (0,1):
+                  rows=solve(t,lv,L,curve);results.append(rows)
+                  print('BUNDLE_FRAME',case,t,lv,json.dumps([[v['phase'],v['step'],v['peak'],v['shoulder'],v['disk'],v['gauge'],v['move']] for v in rows],separators=(',',':')),flush=True)
+              f=Path('global-bundle-%d.json'%case);f.write_text(json.dumps(dict(t=t,results=results),separators=(',',':'))+'\n')
+              print('BUNDLE_DONE',case,hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          RING
+          python -u physical_ring.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2659-rotational-global-stress-bundle-${{ matrix.part }}
+          path: ${{ runner.temp }}/global-bundle-*.json
