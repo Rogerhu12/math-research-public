@@ -69,7 +69,7 @@
     0.958,
     1
   ],
-  "continuation": "Enclose the seventeen physical spheres with six displacement fields on the same actual central metric after projecting the eight areas. Keep every layer of the coupled solve, including its moving center. Test all signed tube inequalities and the full Gram cone.",
+  "continuation": "Integrate true smooth areas for all seventeen physical positions of the moving center area solve. Use ball-valued normal cross products with an explicit complex ellipse proof of the product Gauss rule; retain the true Taylor remainder independently of the quadrature.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -185,7 +185,7 @@
   "fit": [],
   "limit": 0.000072,
   "ng": 1,
-  "quadrant": 480,
+  "quadrant": 240,
   "depth": 19,
   "max_angle": 13,
   "order": 17,
@@ -490,5 +490,6 @@
       0.239743997,
       0.6381360007
     ]
-  ]
+  ],
+  "method": 12
 }
