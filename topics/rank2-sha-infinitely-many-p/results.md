@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2641（The entire original truncation in the group cohomology of one finite orbit quotient）**。三生成域的真轨道有限余群 $J$，回收原 $T_m=\Sha[p^m]$。置 $a=\min(m,t_p/2)$，单槽 $J^G=O/p^a$，$H^1(G,J)\simeq O/p^a\oplus (T_m\otimes O)$，兼给各高次同调。真实惯性范数恰为原点严格线，且由实际轨道的第一导数生成其指数 $p^a$ 子线。[完整证明](results/R2641-the-entire-original-truncation-in-the-group-cohomology-of-one-finite-orbit-quotient.md)。
+
 - **R2640（A nonzero Ribet logarithm and the de Rham determinant of two independent rational points）**。对任意两 End-独立点及固定代数普适向量扩张提升，各充分大 $p$ 的二维 de Rham 对数行列式非零，且不在代数点一类阿贝尔对数、乘法对数及代数常数的代数线性包。反对称 Poincaré 同框架差就是行列式，用 $E^2$ 上 Ribet 点的稠密性和解析子群定理排零。R2636 原细类的代数提升有非零垂直坐标，同一 Ribet 对象的 Frobenius 二交换子恒零。[完整证明](results/R2640-a-nonzero-ribet-logarithm-and-the-de-rham-determinant-of-two-independent-rational-points.md)。
 
 - **R2639（A nonzero conductor-p-cubed central norm with exact study valuation four times the original ordinary Weierstrass degree）**。两研究处每非零原始层 $v_p(c_\eta)=h/2+2\lambda_p/\varphi(p^{h-1})$，故 $v_p(N_{p,h})=4\lambda_p$，尤其 $h=3$ 永不零。第一层消失恰当 $v_p(N_{p,3})\ge4(p-1)$，其时实际至少 $4p$。非零侧的外部原根类群例外还从 $\lambda_p/(p-1)$ 的上界中按半权扣除。[完整证明](results/R2639-a-nonzero-conductor-p-cubed-central-norm-with-exact-study-valuation-four-times-the-original-ordinary-weierstrass-degree.md)。
