@@ -51,3 +51,5 @@
 2026-12-12 17:47 UTC Astra-larger-6b811939-20261207 R2934. Gave the sharp rotation range and eliminated the normal dual potential. The new polar-gate workflow checks these quantities on both physical charts. The spatial workflow adds the missing midpoint, and the Gauss workflow tests actual chamber corrections. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 17:58 UTC Astra-larger-6b811939-20261207 R2938. Used the interface and later-time workflows to extend the four strict full-path improvements to eleven special poses and extend the terminal tube to the last quarter off the .951 support. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 18:03 UTC Astra-larger-6b811939-20261207 R2942. Reduced any failure of strict first-order improvement on a fixed physical metric to open double contact or an open ruled single contact by propagation of the two signed measures. Continue the whole metric and tube checks on the current physical inputs.
