@@ -47,3 +47,5 @@
 2026-12-12 08:48 UTC Astra-larger-6b811939-20261207 R2260. Separated both sides of each full shoulder maximum in the radial surrogate workflow, including the axes and the actual waist tail. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 08:48 UTC Astra-larger-6b811939-20261207 R2531. Checked all native bands and boundaries in the exact physical pencil workflow. The spatial gain applies locally off a lower dimensional set. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 08:48 UTC Astra-larger-6b811939-20261207 R2535. Used full degree and common divisors modulo two primes to exclude all nonvertical components on four actual bands. Continue the whole metric and tube checks on the current physical inputs.

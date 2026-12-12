@@ -35,3 +35,5 @@
 - [R2260](results/R2260-a-certified-reduction-in-the-worst-full-shoulder-metric-error-at-four-physical-times.md) 四个时刻整肩最大谱误差均严格下降至少 25%，两个早时刻至少 38%。 终端断连时已转由公开作业继续 Git 推送。
 
 - [R2531](results/R2531-the-entire-sphere-outside-a-finite-semialgebraic-curve-set.md) 原面全部 576 径片、577 边圈和两条子午线通过结式筛，持续特征点至多占有限条半代数曲线和孤点。
+
+- [R2535](results/R2535-exact-elimination-of-nonvertical-persistent-characteristic-curves-on-four-native-bands.md) 肩盘各两条径带三个时间段均严格排除随半径变化的持续特征曲线。
