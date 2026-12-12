@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2201（Optimal capitulation for paired mixed elementary divisors by frozen tame axes）**。固定曲线的独立通常类每阶成对时，在一个双生成元、$p$ 处分裂的反圆分驯分歧平面中达到最低新增秩 $\sum_i(p^{m_i}-1)$。所有共同截断及各条真循环轴的整个限制核恰是指定截断，旧点与各轴真迹整格直和。涵盖完整 $\Sha[p^M]$。[完整证明](results/R2201-optimal-capitulation-for-paired-mixed-elementary-divisors-by-frozen-tame-axes.md)。
+
 - **R2205（Torsion witnesses for arbitrary Weil–Châtelet classes in geometric powers of the fixed curve）**。固定 $E_{225}$ 的任意 $\mathrm{WC}[p]$ 子空间由一个几何幂中的有理挠点同时见证。分裂 $p$、$2d\le p$ 时精确最小维数 $1+2d(p-1)$。惰性单类 $p^2-p+1\le g_{\min}\le p^2$，相对 Sylow 阿贝尔时精确 $p^2$。次数 $p$ 的通常分裂域给每一独立类一个本原的迹零新点。[完整证明](results/R2205-torsion-witnesses-for-arbitrary-weil-chatelet-classes-in-geometric-powers-of-the-fixed-curve.md)。
 
 - **R2203（Geometric weight interpolation for the native slopes and removal of exterior poles before calibration）**。用范一 CM 相位的幂作全局插值节点，两型真精度在所有阶提升至 $s(1+v_pW)+v_p((2s)!/s!)$。固定节点后可扩充 $W$ 使所有良的几何外极被原比率逐项吸收。未校准有理数的高度至多原比率行射影高度加 $O_Q(s)$，旧坏处的几何分母仅多项式。[完整证明](results/R2203-geometric-weight-interpolation-for-the-native-slopes-and-removal-of-exterior-poles-before-calibration.md)。
