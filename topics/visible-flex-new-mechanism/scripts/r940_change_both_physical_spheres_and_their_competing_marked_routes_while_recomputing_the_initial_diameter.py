@@ -208,9 +208,44 @@ def registered_metric(model,prior,t,sq,c,centers,width,new_sq,d,weights,A):
     return Bmap.transpose(0,2,1)@metric@Bmap
 
 
+
+def frozen_wavelengths(root,cfg):
+    tensors=np.load(next(root.rglob('actual-slow-normal-and-two-wave-gains-on-the-changed-spatial-movie.npz')))
+    G=tensors['grams'];B=tensors['forms'];coef=tensors['solutions'];w=tensors['weights']
+    radius=.70997645
+    logs=[]
+    for hidx in cfg['wavelength_fit_rows']:
+        entries=[]
+        for p in range(len(w)):
+            z=coef[p,hidx,4:].reshape(len(G),3)
+            for i in range(len(G)):
+                val,e=np.linalg.eigh(B[i,p]);g=G[i,p]
+                if min(-val[0],val[1])<=.01:continue
+                qup=g/radius-B[i,p];qdn=g/radius+B[i,p]
+                if min(np.linalg.eigvalsh(qup)[0],np.linalg.eigvalsh(qdn)[0])<=0:continue
+                for j,sg in enumerate([-1,1]):
+                    c=z[i,j]
+                    if c<=1e-6:continue
+                    xi=e[:,1]*np.sqrt(val[1])+sg*e[:,0]*np.sqrt(-val[0])
+                    xi/=np.linalg.norm(xi)
+                    norm=np.sqrt(xi@np.linalg.solve(g,xi));unit=xi/norm
+                    invup=unit@np.linalg.solve(qup,unit);invdn=unit@np.linalg.solve(qdn,unit)
+                    mean=c*norm**2
+                    entries.append([p,i,j,w[p],mean,1/invdn,1/invup,np.sqrt(12*mean)*(invup+invdn)])
+        E=np.asarray(entries);logs.append(E)
+        if len(E):
+            print('TRUE FROZEN ASYMMETRIC FOCAL WAVELENGTHS',hidx,len(E),
+                  'active minimum/median/90%/maximum period',np.quantile(E[:,-1],[0,.5,.9,1]),
+                  'weighted active share longer than 1 and 7',np.average(E[:,-1]>1,weights=E[:,3]),
+                  np.average(E[:,-1]>7,weights=E[:,3]),'extremal row',E[np.argmax(E[:,-1])],flush=True)
+    return logs
+
+
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text())
     root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(exist_ok=True,parents=True)
+    budget=frozen_wavelengths(root,cfg)
+    np.savez_compressed(out/'actual-asymmetric-focal-periods-on-the-previous-changed-sphere.npz',**{'fit_'+str(i):v for i,v in zip(cfg['wavelength_fit_rows'],budget)})
     prior=np.load(next(root.rglob('physical-shortcut-and-chord-correction.npz')))
     cloud=np.load(next(root.rglob('exhaustive-newly-matched-physical-sphere-chords.npz')))
     third=list(root.rglob('actual-three-independent-physical-labels-after-the-rerouted-chord.npz'))
