@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4836e34f58668bb826eaad984de6cb5558e0eb6d
+最近读过的提交：cf37f81d7be108793ce0c406abeb0bdaec3bdf1d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391、R2409 所有大素数 $r$ 正则周期的最小赋值为 $s_r$，等价�
 
 ## 新增数学结论
 
-### R2410：The exact change of the original compact torsion length at a complementary pair of CM places
-
-两型研究素数均可。好分裂 $q$ 一侧严格、另一侧放宽后，增广整 Selmer 核在原核中指数长度为严格侧局部像长度 $e$，二次群挠长精确为 $t+2(b-e)$，$b$ 为该侧局部群长度。残余维数为 $s$ 或 $s+2$，由真实残余局部化判断。[完整证明](results/R2410-the-exact-change-of-the-original-compact-torsion-length-at-a-complementary-pair-of-cm-places.md)。
-
 ### R2411：The exact reduced primary group and full residual norm lifting on a bicyclic optimal composite
 
 双循环全部 $r+1$ 条线最优时，限制原离散群恰为顶层 $r^2$ 倍，约化 Sha 把旧长度增二再添 $s(r-1)$ 个一次因子。残余 Selmer 在每条有理循环子群上自由，每个原类均为真残余全范数。[完整证明](results/R2411-the-exact-reduced-primary-group-and-full-residual-norm-lifting-on-a-bicyclic-optimal-composite.md)。
+
+### R2412：One actual quadratic relative different sees even arbitrarily sparse finiteness primes of the original CM curve
+
+反槽旧域给正槽二次不同理想提供权 $p$。固定二进基变换后由单个实际二次 $Y/H$ 实现 $4D\log(\mathrm{rd}(Y)/\mathrm{rd}(H))=\sum\log p/p^{s_p}$，其中 $D=\max P$ 最小。该幂次根判别式比无界等价于无穷多个分裂处通常主群有限。[完整证明](results/R2412-one-actual-quadratic-relative-different-sees-even-arbitrarily-sparse-finiteness-primes-of-the-original-cm-curve.md)。
