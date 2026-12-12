@@ -49,3 +49,5 @@
 - [R2818](results/R2818-actual-end-slabs-after-transferring-the-initial-and-two-terminal-positions.md) 新初面、.972 和 1 三点已嵌进同一全时路径，首末两整段全域误差 <.184 ppm。插值恒等式可同时接入其他时刻。
 
 - [R2822](results/R2822-four-genuine-consecutive-decreases-at-each-interior-peak.md) 固定 B、同一时域和全部材料方向，两个难段各自及并集已从二次到有理插值证明连续四次真下降。
+
+- [R2683](results/R2683-original-b-signed-and-positive-homotopy.md) 原 B 在 .972 的正负同伦中，直接拟合十二个实际位置方向的两网峰值降到 .01675 ppb 以下。
