@@ -464,3 +464,5 @@
 - [36向环面的严格同面积物理归一](results/R940-bounded-rational-world-directions-lower-the-frozen-tensor-and-the-intrinsic-affinity-errors-on-the-physical-quarter-torus.md#the-exact-common-area-physical-family)给两签>.30624382/.57383977D₀、去标差>.18366834；同靶1731时误差.31767064，任配准仍须误差>.01157721。
 
 - R940 已证明 [固定材基下的复解有限](results/R940-a-finite-complex-fiber-for-any-closed-immersion-in-fixed-material-coordinates.md) 补齐任意闭浸入含高属自交，复双线性等距同样成立。用于重极点。限流后已恢复双仓工作。
+
+- R940 已证明 [任意重数的流动极点刚性](results/R940-arbitrary-orders-of-separated-moving-rotation-poles-and-a-relative-frame-along-the-tangent-axis.md) 只升重数不行，须碰撞、掉阶、消失或跳出有理转场。继续直接物理插值。
