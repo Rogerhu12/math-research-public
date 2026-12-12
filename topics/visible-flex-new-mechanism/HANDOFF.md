@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：ebded34ed141eb69e166702a7e8384843a8bfa94。
+最近已读公开根与本题 README 的提交：95e189cf87886bf95b8cc5cc35fcbdad6bbdefc7。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [整宽实带穿变号](results/R940-the-full-wide-exact-belt-continues-across-zero-into-a-positive-shoulder-with-varying-curvature.md) 原解析腰保全宽.425，精确过整零圈再入K=.18+.008cos(4s/C)，整管和双签不失。新增宽仅存在，余接极。
 
-[十七姿局部联改](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#applying-physical-cubic-corrections-to-all-seventeen-closed-spheres) 独谱640→343→256 ppm、焦1.0057→.99366，腰标.896733。需全材、固定靶和十六隙。
+[十六隙实三次](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#all-sixteen-gaps-of-the-seventeen-corrected-spheres-with-unchanged-endpoints) 同一十七姿中心靶，独谱整时网18299→714.36 ppm，最大焦.99484，除首隙及对称隙外均<420。续全材全时、首隙精化。
 
 [十七闭球696 ppm](results/R940-seventeen-whole-thick-spheres-with-one-metric-at-696-ppm.md) 5507816叶全清，D₀<2.98638、管≥.298648、腰标>.89683046990。整时开腰精确，十六隙补盘中。
 

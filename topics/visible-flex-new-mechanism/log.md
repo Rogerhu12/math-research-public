@@ -479,3 +479,5 @@
 - 2026-12-12 09:56:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任意时喷共靶接帽](results/R940-one-exact-positive-cap-motion-with-arbitrary-finite-hermite-contact-at-the-exterior.md) 任意固定总阶N，时钟可合并，邻域与最小时距无关。整时盘同g精确，接缝误含时间节点乘积。缺随N估计和外环。 调整 .github/workflows/arclength-oval-direct-physical-positions.yml 以联算五次真实位置的五姿与另一非圆单物两个径向速度。
 
 - 2026-12-12 09:58:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整时补缝的二次尺度](results/R940-a-quadratic-scale-error-for-the-entire-closed-join-from-the-normal-trace-and-uniform-analytic-time-decay.md) 实外环给全闭误≤Cδ²‖e‖。固定解析边值和近模度量，N个接触含重数即≤Cδ²qᴺ，q<1。余固定外环和无界阶同一小球。
+
+- 2026-12-12 10:00:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十六隙实三次](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#all-sixteen-gaps-of-the-seventeen-corrected-spheres-with-unchanged-endpoints) 同一十七姿中心靶，独谱整时网18299→714.36 ppm，最大焦.99484，除首隙及对称隙外均<420。续全材全时、首隙精化。

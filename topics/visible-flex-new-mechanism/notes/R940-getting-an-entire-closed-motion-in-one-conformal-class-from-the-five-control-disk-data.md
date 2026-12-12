@@ -302,3 +302,24 @@ The normal equations use the derivative of this same residual. All central incre
 The last peaks are at $(v,\phi)=(.01727508,1.54176724)$ and $(.012352,.03225454)$, both off the waist. The largest sampled focal ratio is .99176514, the initial radius peak is 1.49301817 rounded up and the marked waist difference is .89645109 rounded down. Only the last row is saved as a new file. The improvement between input and output remains limited and the peak does not decrease at every iteration.
 
 A comparison with a moving reference used [one 108-sector field after the original two fields](https://github.com/Rogerhu12/math-research-public/blob/51d41141f3775662b706be982f463f5091466451/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/51d41141f3775662b706be982f463f5091466451/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48951353437, archive 16609429753 SHA-256 c37287e3718ecc47fa2a3940ba6556ada148c7abf3b868b9caec0a2e7d583aeb, local-0.npz SHA-256 efecdc0f8861cb28d692527a7303d20e571719f4778bab3b61f2e10d2ab5f917. With 589536 sites the initial/intermediate peaks go from 8.478282/7.795663 to 6.145882/7.612951 ppm. The intermediate maximum is at the waist at angle .019017. The largest focal ratio is .988108, and the waist mark difference is .89643948. This calculation has its own center. Neither calculation establishes the continuous material bounds by sampling or deals with all intervening times.
+
+## All sixteen gaps of the seventeen corrected spheres with unchanged endpoints
+
+**Numerical evidence.** Keep the preceding two spatial fields and their complete central metric, the entire physical endpoint data including both pole jets, and the same material coordinates. In each of eight spans use
+$$
+    (1-s)X+sZ+4s(1-s)\big(A+(2s-1)B\big).
+$$
+Each of the two new spatial fields uses the complete last tensor cubic space of the endpoints with the noncentral symmetry. The other eight gaps follow by the same quarter action and reversal. There are 11292 coefficients per independent span. See [the actual solve](https://github.com/Rogerhu12/math-research-public/blob/4640f5d6a0723798ef12f444a604c40a6523f8f6/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/4640f5d6a0723798ef12f444a604c40a6523f8f6/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48957842705, archive 16611555276 SHA-256 5d7100df2503b853b3180d8feacbe20504fc678f218cc7e4b1054c09da853fb6. The independent grid uses 29 times on every span and 207936 sites per octant. Each row reports peaks on this grid with the tensor errors in ppm and rounded for display.
+
+| controls | chord | cubic | maximum focal ratio | output |
+|:--|--:|--:|--:|:--|
+| 9–11 | 17229.69 | 371.111 | 0.99483221 | port-0.npz SHA-256 b2dbf6b9b7adf49a39dcec1b4282ba0cd063fa64c277c3f73879ee52abb23e3e |
+| 16–18 | 14961.23 | 373.254 | 0.98754164 | port-1.npz SHA-256 d741d8dfb1d561742d87c298a0255749028043b776d5fb0f5eb1b1233adb0d53 |
+| 0–2 | 18299.09 | 714.354 | 0.99480332 | port-2.npz SHA-256 7546832f679b5057a8b44d5e64fbbe216e7fa6e0ac65da0f32d95c8650331a57 |
+| 6–9 | 5284.43 | 338.052 | 0.98801413 | port-3.npz SHA-256 d61e849e9ae67b3f44b22da2c6c12e002c62ec40dc65204a12f1267390290ba8 |
+| 2–4 | 7826.36 | 358.657 | 0.99387618 | port-4.npz SHA-256 c35e222f9528057654f22ac1a987b547ea74539a843797c9504a51cb8c2420af |
+| 4–6 | 6047.91 | 354.115 | 0.99428522 | port-5.npz SHA-256 306ef463834d81799759ea5456bbd79db43dbc152266440597cf2522295f0592 |
+| 11–14 | 14403.44 | 382.303 | 0.99295317 | port-6.npz SHA-256 23955dfc8737495537cfe2edcfd89a72d5606392692cc09817a198183f78bb5e |
+| 14–16 | 15522.02 | 419.409 | 0.98998670 | port-7.npz SHA-256 ab3f2d5cc20eb3d1acb6f75851ef9f18735cce3d6a1b3a7e6a4d330f9104efee |
+
+The largest sampled error is on the first span, near $s=.5$, $v=.00231147$, $\phi=.12455654$, with work-grid peak 696.300 ppm. In each gap the sampled height and inner-cylinder conditions also retain the required signs. The waist mark difference remains .8967329454. All other independent spans are below 420 ppm on this check. The central comparison metric stays exactly fixed during the eight solves. The largest sampled cubic error, 714.355 ppm rounded up, still exceeds the target. For a continuous bound one needs all material and time points of these actual cubics including the pole limits.
