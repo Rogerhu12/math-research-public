@@ -116,3 +116,16 @@ For \(0<l\le u\), both relative eigenvalues lie in \([l,u]\) precisely when \(l^
 In the actual disk code, a radial graph keeps only edges whose slope satisfies both endpoint windows for the complete sampled circles. The critical lattice error and a least-squared-slope path are retained. A clamped quintic through the path has zero first and second derivatives at its joins. Its true metric is independently measured over the interpolated radii and times; the finite graph value estimates the discrete problem alone.
 
 To evaluate arbitrary phases without assuming off-grid angular input values, the physical world has a new explicit angular part. On its active annulus choose 64 original source longitudes and reconstruct their positions with the normalized square of a degree-15 Fejér kernel. This degree-30 trigonometric polynomial uses nonnegative weights that sum to one for each target angle, and therefore preserves the soft initial enclosure. Its radial blend leaves the original pole and joining collars intact. The original shift is constant or zero where that blend changes; tested times align it with the true angular stations. Differentiating the finite series supplies all six jets at every phase, and the comparison is made with the corresponding initial metric of this very world. [Complete-circle phase windows and true clamped disk registrations](../scripts/r940_propagate_the_full_circle_metric_slope_windows_and_lift_one_smooth_registration_on_the_changed_hu_caps.py).
+
+### 双坡帽的两种刚体误差都有有理下界
+
+同一上帽的47个互不相交材料盒按上述公式安装字面首末标。下帽使用同一材料对应的对跖点，故任意平移不能降低每组对跖误差的最大值。另取外参考圈和接圈的64个固定标记。两组非负有理权重各自归一。对正、负行列式分别用单位四元数表示正交矩阵，再对加权平方误差做有理四阶对称消元。64个硬点的三角坐标用 Machin 公式及余项包在欧氏半径 \(10^{-12}\) 内。扣掉初末合计 \(2\times10^{-12}\) 后，所得下界为
+
+\[
+ \delta_+\ge 406807849999/500000000000,\qquad
+ \delta_-\ge 531732849999/500000000000 .
+\]
+
+两者均大于 \(0.810777=0.3\times 2.70259\)。初软片的中心球和原硬片仍给 \(D_0\le2.70259\)。因此该具体材料运动的两端确有 \(\delta_{\rm mat}>0.3D_0\)。在独立时空网格上，有限盒安装的最大位置改量为 \(7.22\times10^{-12}\) 以下，所得全谱误差2.51500611、焦比18.35723930、普通法弦比17.90035632。这些超限值保留在同一几何上。[字面标记与两组有理四元数矩阵](../scripts/r940_enforce_exact_dyadic_marks_on_the_two_true_hu_caps_and_certify_both_rigid_components_with_rational_matrices.py)
+
+在另一张曲率较缓的帽上，13个初片保持受保护材料标记。未加片、半幅和全幅时初截面的正曲率量数值分别为 .17235317、.24376078 和 .57265815，全幅的边界法向支持比升至1.01615210。全谱误差由2.84774376降到2.84746632，而焦峰3.22942656及普通法弦峰3.14334488仍在。随后的正权径角位置平均只保留原系数；独立重定价得到全谱2.84746629，两种标记下界的数值为 .73061257 和 1.07393426。此前的严格标记证书属于上段的47盒帽。[初片和受保护标记](../scripts/r940_add_gentle_initial_hu_cap_curvature_on_disjoint_true_material_disks_avoiding_the_measured_signed_marks.py)。[径角正权实物平均](../scripts/r940_change_the_two_returned_hu_images_by_positive_radial_and_angular_material_averages_and_price_their_shared_metric.py)。
