@@ -67,10 +67,10 @@ $$
 $$
 At level $r$, the relation $a_{pn}(f)\equiv a_p(f)a_n(f)\bmod\mathfrak p$ gives instead
 $$
-        24\big(H^{p+2}\bar f-\overline{a_p(f)}H^p\bar f^{\,p}\big)
+        24\big(H^{p+2}\bar f-\overline{a_p(f)}H^p(\bar f^{\sigma^{-1}})^p\big)
                                   =H^{p+1}G-G^p .                  \tag{4}
 $$
-No knowledge of $a_p(f)$ is needed. Both equalities use the integral expansion principle at tame level $r$.
+Here $\sigma$ acts on coefficients by the $p$-power automorphism of the residue field. The inverse twist exists over this perfect field, since the level-$r$ curve and the expansion at infinity are defined over $\mathbf F_p$. Thus $(\bar f^{\sigma^{-1}})^p$ has expansion $\bar f(q^p)$ and weight $2p$. This accounts for the deletion of the $p$-divisible indices even when the residue field is larger than $\mathbf F_p$. No knowledge of $a_p(f)$ is needed. Both equalities use the integral expansion principle at tame level $r$.
 
 At every supersingular point either identity makes $G$ vanish, since $H$ vanishes. The zeros of $H$ are simple on the elliptic stack and remain so with the auxiliary line at $r$, étale in the interior. There are no cusp zeros of $H$. Thus $G/H$ is holomorphic of weight two on $\Gamma_0(r)$ with expansion $E_2(rz)-E_2(z)$ modulo $p$. As in §2 of the [positive-sign detection theorem](R2119-full-positive-sign-detection-at-the-prescribed-auxiliary-primes.md),
 $$
