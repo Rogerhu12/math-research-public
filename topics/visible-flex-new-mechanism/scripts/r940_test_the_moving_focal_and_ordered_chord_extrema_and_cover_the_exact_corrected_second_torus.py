@@ -208,13 +208,17 @@ def main():
         K=z['controls'];tk=z['times'];sel=z['choice'].tolist()
         if int(z['source'])!=48905054328 or int(z['denominator'])!=DEN or sel!=prior['selected'] or str(z['ref'])!=prior['reference']:
             raise ValueError('wrong actual coefficient definition')
+    verify(K,tk,prior['branches']['0']['endpoint'],SOURCE,ZIP,sel)
+
+
+def verify(K,tk,endpoint,identifier,zip_hash,selection):
     if K.shape!=(len(tk),*SHAPE,3) or len(tk)!=382 or tk[0]!=0 or tk[-1]!=1 or not np.all(np.diff(tk)>0) or np.abs(K.astype(np.int64)).max()>=2**53:
         raise ValueError('unsupported actual time or space controls')
-    endpoint=prior['branches']['0']['endpoint'];cap=Fraction(*endpoint['D_rational'])/10;lower=Fraction(*endpoint['D_lower_rational'])/10
+    cap=Fraction(*endpoint['D_rational'])/10;lower=Fraction(*endpoint['D_lower_rational'])/10
     # Verify that the exact rational lower diameter witness is attained by this same initial control array.
     a,b=[exact_jet(K[0],q,0,0) for q in endpoint['D_lower_witness']]
     if sum((x-y)**2 for x,y in zip(a,b))<(10*lower)**2:raise ArithmeticError('initial diameter witness disagrees')
-    report=dict(source=SOURCE,zip=ZIP,selected=sel,knots=len(tk),radius_upper=[cap.numerator,cap.denominator],
+    report=dict(source=identifier,zip=zip_hash,selected=selection,denominator=DEN,knots=len(tk),radius_upper=[cap.numerator,cap.denominator],
                 radius_necessary=[lower.numerator,lower.denominator],completed_slabs=[],certified_slabs=[],witnesses=[])
     save=lambda:(OUT/RESULT).write_text(json.dumps(report))
     save();deadline=int(os.environ['BOUR_SCIENCE_START'])+321*60
@@ -250,6 +254,7 @@ def main():
     report['finished']=bool(strict or report['all_continuous'] or len(report['completed_slabs'])==len(K)-1);save()
     print('actual attained quintic tube verdict',report['strict_failures'],len(report['certified_slabs']),
           len(report['completed_slabs']),report.get('remaining_box_counts'),flush=True)
+
 
 
 if __name__=='__main__':main()
