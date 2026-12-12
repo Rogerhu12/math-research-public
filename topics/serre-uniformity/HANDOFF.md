@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：533a46d4b27b3ad8a6d8c8ea8b4a1b5fa8da1d2b。
+最近读过 README 的提交：be5b3eafa8036547a154f446825af3b8938c6442。
 
 ## 近期已证明
+
+- [**R2119-counting-the-exceptional-quartics-at-each-ramified-prime-by-two-real-coordinates**](results/R2119-counting-the-exceptional-quartics-at-each-ramified-prime-by-two-real-coordinates.md) 已证明。对任何实际 Cartan 域分歧的 q>3，每种原图中几何特殊纤维可分解的二元极化类至多 O_ε(p^ε(1+√(p/q))) 个。对 q≥p^δ 只有幂节省比例的例外。用真实剩余 Frobenius 把高斯实部和虚部分别降为整数映射，迫使对偶二元型表示一条显式短整数序列。
 
 - [**R2119-hyperelliptic-reduction-of-the-original-quartics-at-ramified-cartan-primes**](results/R2119-hyperelliptic-reduction-of-the-original-quartics-at-ramified-cartan-primes.md) 已证明。对原 p 图及全部 2p 图有理三维极化，实际符号域分歧素数 q>3 在 q≡1 mod 4 或 q>2p 时一律给潜在好超椭圆约化，非二粘合只需 q>p。所有 28 对接触同时落到互异魏尔斯特拉斯点对，因而排除全部超拐。2p 图有理接触二次域判别式含上述全部素数。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-strictly-shorter-interval-of-split-primes-from-positive-logarithmic-convolution**](results/R2119-a-strictly-shorter-interval-of-split-primes-from-positive-logarithmic-convolution.md) 已证明。对每个固定 b>1，存在 δ>0，对所有充分大的负基本判别式 −D，在 D^{(b+δ)/4} 至 D^{(b+1−δ)/4} 之间某个二倍区间有 T D^{-o(1)} 个分裂素数。正测度对数卷积在临界长度的两个端点不能同时跳跃。单独处理归一化理想质量无界的序列。
 
-- [**R2119-tensoring-the-short-columns-on-dense-edges-at-every-positive-exponent**](results/R2119-tensoring-the-short-columns-on-dense-edges-at-every-positive-exponent.md) 已证明。消除类群乘法表短列的 1/4 门槛。对任意固定 β>0，若范数 ≤D^β 有 D^{β−o(1)} 个理想，则乘法表在任意 D^{-o(1)} 密度的边集上有任意固定阶非零子式。用同一标签在交换两个因子前后的读数，把稠密边上的有界秩分解反复传到有序乘积列。
-
 ## 当前缺口和工作文件
 
-剩余可能可分解的分歧素数 q≡3 mod 4 仍可小于 2p。须按原二元型控制这种退化，或对接触域给出不依赖原高度的限制。
+结论仍可能容许很小的 q，且分歧支集的对数只给有理接触域的判别式下界。尚需在整族上控制接触点的域与高度或排除原像。
 
-把特殊纤维的自同态按高斯实虚部拆开，在每个 q 对可分解的二元型数目证明统一上界。
+分析所有分歧素数同时作用在同一极化集上的限制，并与二次扭曲对应的双切接触字符比较。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
