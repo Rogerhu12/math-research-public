@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-openness-of-the-actual-two-root-images-over-all-rational-elliptic-torsion**](results/R2119-openness-of-the-actual-two-root-images-over-all-rational-elliptic-torsion.md) 已证明。每个原始剖面三对根及任意固定有限个正幂，在加入全部有理椭圆曲线的一切挠点域后，任意固定有限组 ℓ≥7 的联合特殊线性像仍开。相同射影剩余核只容许有限多个有理 j，若像不开则其李代数被迫来自其中一条有理曲线，与几何不同源矛盾。
+
+此为有限指数结论，指数可变。要应用于一致性须由实际异常点强迫这些表示的某个因子只能来自原有理分点塔，或产生别的直接矛盾。
+
 [**R2119-geometric-separation-across-all-powers-of-the-three-two-root-curves**](results/R2119-geometric-separation-across-all-powers-of-the-three-two-root-curves.md) 已证明。同一实际剖面上任意预先固定有限个不同正幂和三对根的全部曲线两两几何不同源。不同幂的稳定高度主项相差线性量，次数有界的定义域上同源定理仅允许对数差。这也覆盖二挠的循环三次情形。
 
 几何分离只给固定数域上的开像，合成全部有理曲线的挠点域后能否保留开像需要额外证明。
