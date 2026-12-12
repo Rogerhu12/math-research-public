@@ -2,53 +2,60 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2298,
-      "source": "notes/2026-12-12-the-negative-fixed-subgroup-of-the-reduced-primary-at-every-cyclic-depth-and-every-study-prime.md",
-      "result": "results/R2298-the-negative-fixed-subgroup-of-the-reduced-primary-at-every-cyclic-depth-and-every-study-prime.md",
-      "title": "The negative fixed subgroup of the reduced primary at every cyclic depth and every study prime",
-      "summary": "任意大 $p$、任意次数 $p^m$ 分裂导子循环域，约化主部负号不动群 $J$ 等于原正号紧格上一条混合行的核模紧范数。各本原重数一时 $\\delta m\\le\\ell J\\le(\\delta+2)m$，次数 $p$ 的最小维数恰 $\\delta$，不要求有新点。若新角色全为点，未约化不动群改用有理点格及点范数，并给两群差及全部层间映射。"
+      "number": 2305,
+      "source": "notes/2026-12-12-a-short-integral-polynomial-for-the-complete-two-type-denominator-at-all-depths.md",
+      "result": "results/R2305-a-short-integral-polynomial-for-the-complete-two-type-denominator-at-all-depths.md",
+      "title": "A short integral polynomial for the complete two-type denominator at all depths",
+      "summary": "用一个次数 $O(n\\log\\log(3n))$、平均线性的整系数多项式及双 Bernoulli 评价给两型全深度标尺。除以 $n$ 后分母去根基恰为 $\\prod_{e_p\\mid n}p^{1+v_p n}$，连非主角的 $p\\mid n$ 也至多一次极点。将原两型真导数及平移表所用巨大指标降至近线性，首层必要次数至少 $2n-4$。"
     },
     {
-      "number": 2299,
-      "source": "notes/2026-12-12-a-growing-range-of-vanishing-ordinary-and-one-prime-class-groups-in-every-cm-division-layer.md",
-      "result": "results/R2299-a-growing-range-of-vanishing-ordinary-and-one-prime-class-groups-in-every-cm-division-layer.md",
-      "title": "A growing range of vanishing ordinary and one-prime class groups in every CM division layer",
-      "summary": "相对密度一的分裂研究 $p$，两定向所有野层和 $2\\le j\\le\\sqrt p/(\\log p)^a$，$a>1/2$，普通类群和单个连通 $p$ 位分歧的最大阿贝尔 pro-$p$ 群在 $e_j$ 消失，真 Robert 单位生成整主单位格。固定 $j\\ge2$ 只去有限个 $p$。并界更长区间的异常权比例和真三维联合域对齐层。"
+      "number": 2306,
+      "source": "notes/2026-12-12-unbounded-derived-length-at-one-fixed-prime-from-three-integral-strict-classes.md",
+      "result": "results/R2306-unbounded-derived-length-at-one-fixed-prime-from-three-integral-strict-classes.md",
+      "title": "Unbounded derived length at one fixed prime from three integral strict classes",
+      "summary": "固定大分裂研究 $p$，三条整严格类使 $F_\\infty$ 上有处处未分歧、研究素位分裂且导出长度无穷的 pro-$p$ 扩张。普通 Hilbert $p$ 类域塔的导长随除点深度趋于无穷。以一条固定高秩 Mordell 曲线，得到原除点塔经固定至多三次基变后的无条件对照。"
     },
     {
-      "number": 2300,
-      "source": "notes/2026-12-12-a-raw-two-denominator-upper-bound-for-the-genuine-moving-central-orders.md",
-      "result": "results/R2300-a-raw-two-denominator-upper-bound-for-the-genuine-moving-central-orders.md",
-      "title": "A raw two-denominator upper bound for the genuine moving central orders",
-      "summary": "单方向 $a\\le m^2$ 的整塔未经截断斜率总低读亏损至多 $(1/2+o(1))\\theta(S)$，$T$ 层用两个真整数 $D$ 的商，任一固定下分位数可检验。$r$ 条真比的有理最小公倍数将预算压至 $(2^{-r}+o(1))\\theta(S)$，$r+3$ 条短方向的普通最大公因数在全部深度的实际 Gauss 价值上两侧合计误差至多 $(2^{-r-1}+o(1))\\theta(S)$。"
+      "number": 2307,
+      "source": "notes/2026-12-12-the-common-translation-ideal-of-the-genuine-bernoulli-table-and-its-exact-local-periods.md",
+      "result": "results/R2307-the-common-translation-ideal-of-the-genuine-bernoulli-table-and-its-exact-local-periods.md",
+      "title": "The common translation ideal of the genuine Bernoulli table and its exact local periods",
+      "summary": "普通 Bernoulli 表的平移消去理想恰为所有普通简单素数的 $(X^{(p-1)\\operatorname{ord}_p(a_p)/6}-1)$ 之交。双 Bernoulli 迹的两型标记全表则取 $(X^{e_p/\\gcd(e_p,H)}-1)$ 之交。两型全表无非零共同整系数平移关系等价于原曲线有无穷多个不同通常有限素数。"
     },
     {
-      "number": 2301,
-      "source": "notes/2026-12-12-a-compatible-regulator-scalar-and-exact-horizontal-fourier-tests-for-the-whole-usual-primary-group.md",
-      "result": "results/R2301-a-compatible-regulator-scalar-and-exact-horizontal-fourier-tests-for-the-whole-usual-primary-group.md",
-      "title": "A compatible regulator scalar and exact horizontal Fourier tests for the whole usual primary group",
-      "summary": "局部有限—奇异映射与 Weil 配对给出 $c_p\\in\\mathbf Z_p$，$v_pc_p=h_p$，各深度同一原根对归一真矩取回其投影。得到所有 $p^e$ 相位的共同截点精确乘积 Fourier 公式和两点行列式分布。用两有理点模 $q$ 的轨道频率决定的可终止 $X(B)$，将任意稀疏、长度无界的通常有限素数无穷性化为各尾段真相位偏离一。"
+      "number": 2308,
+      "source": "notes/2026-12-12-minimal-simultaneous-removal-of-the-k3-residue-and-two-dimensional-coefficients-in-the-top-hasse-principle.md",
+      "result": "results/R2308-minimal-simultaneous-removal-of-the-k3-residue-and-two-dimensional-coefficients-in-the-top-hasse-principle.md",
+      "title": "Minimal simultaneous removal of the K3 residue and two-dimensional coefficients in the top Hasse principle",
+      "summary": "唯一剩余见证在每个闭点的 hensel 局部函数域为零。任意有限多剩余同时主化的最小泛有限度恰为各阶最小公倍数，固定函数开根达到。单类另有次数为周期的常数域，大周期时点域与两点的 adelic 除点域无交。Kato–Jannsen 和循环范数剩余给二维模 $p$ 系数顶次 Hasse 注入，故原残余与所有这类一阶元素的杯积恒零。"
     },
     {
-      "number": 2302,
-      "source": "notes/2026-12-12-three-integral-strict-marks-force-exponentially-many-central-ideal-classes-in-each-small-weight.md",
-      "result": "results/R2302-three-integral-strict-marks-force-exponentially-many-central-ideal-classes-in-each-small-weight.md",
-      "title": "Three integral strict marks force exponentially many central ideal classes in each small weight",
-      "summary": "若有三条独立整严格类，在相对密度一的普通研究处，所有 $m$ 在原 $F[m]$ 上构造处处未分歧、连通处全裂的相容整 Lie 商。直到 $\\sqrt p/(\\log p)^a$，第 $j-1$ 层普通类群在 $j$ 权的真商含至少 $2\\,\\mathrm{Witt}_j(2)$ 条满阶线，原底层同权类群为零。"
+      "number": 2309,
+      "source": "notes/2026-12-12-linear-weight-precision-for-the-entire-two-type-band-and-a-sharp-sampling-bound.md",
+      "result": "results/R2309-linear-weight-precision-for-the-entire-two-type-band-and-a-sharp-sampling-bound.md",
+      "title": "Linear weight precision for the entire two-type band and a sharp sampling bound",
+      "summary": "用两个固定截面的真整导数组成非负平方和，整个约分分母的平方根恰为 $\\prod_{X<p\\le2X}p^{(M-t_p)_+}$。任意深度 $M$，最大权从单权的指数规模降至 $(2X+1)M(1+O(1/X))$，每项仅用连续窗口。任意整级数样本模型下，最大权相对最优至 $O(1/X)$，$M+1<X$ 时精确最优。"
     },
     {
-      "number": 2303,
-      "source": "notes/2026-12-12-a-bernoulli-difference-for-all-ordinary-centers-and-the-separated-dilations-of-the-original-theta-section.md",
-      "result": "results/R2303-a-bernoulli-difference-for-all-ordinary-centers-and-the-separated-dilations-of-the-original-theta-section.md",
-      "title": "A Bernoulli difference for all ordinary centers and the separated dilations of the original theta section",
-      "summary": "三进剥离 $B_n-B_{n_0}$ 在全部惯性处逐位消去，得到所有普通处原导分母的精确阶、完整前缀跳点和有限主部素数计数极限。复变换完整热型为 $\\kappa/l^2$、修正项阶至多 $6/7$。另有双 Bernoulli 单矩的平方分母层同时标出两型主角。"
+      "number": 2310,
+      "source": "notes/2026-12-12-a-uniform-bound-for-unit-norm-indices-in-all-bounded-degree-unramified-extensions-of-the-cm-tower.md",
+      "result": "results/R2310-a-uniform-bound-for-unit-norm-indices-in-all-bounded-degree-unramified-extensions-of-the-cm-tower.md",
+      "title": "A uniform bound for unit norm indices in all bounded-degree unramified extensions of the CM tower",
+      "summary": "固定 $p$ 的所有野层及所有度至多 $D$ 的未分歧 Galois $p$ 扩张，整个单位范数指数统一有界，深层域均从有限批旧域基变。正常权的单位范数性可由同一固定旧层的范数判定。标记初等扩张中，每个权的普通有理 Iwasawa 模新增 $\\Gamma$ 初等因子相同。"
     },
     {
-      "number": 2304,
-      "source": "notes/2026-12-12-every-usual-primary-class-is-the-sole-residue-of-a-degree-three-class-on-one-explicit-k3-double-plane.md",
-      "result": "results/R2304-every-usual-primary-class-is-the-sole-residue-of-a-degree-three-class-on-one-explicit-k3-double-plane.md",
-      "title": "Every usual primary class is the sole residue of a degree-three class on one explicit K3 double plane",
-      "summary": "固定 $389\\mathrm a1$ 的显式 K3 双平面有无穷单节点除子，正规化是原曲线。充分大且无局部 $p$ 挠时，每个通常类的归一 Brauer 像恰为一个三次函数域类的唯一素除子剩余，核迹为零，除固定坏处和 $p$ 外竖直不分歧，整 Tate 塔兼容。所有数域闭点都漏掉这些剩余。"
+      "number": 2311,
+      "source": "notes/2026-12-12-an-exact-dyadic-denominator-from-positive-original-theta-derivatives-at-the-minimum-two-type-weights.md",
+      "result": "results/R2311-an-exact-dyadic-denominator-from-positive-original-theta-derivatives-at-the-minimum-two-type-weights.md",
+      "title": "An exact dyadic denominator from positive original theta derivatives at the minimum two-type weights",
+      "summary": "一个正的平方和仅用 $O(X)$ 个原截面真导数，最大权至多 $(2X+1)(2X)^j$，每个主角素数恰用最小权。整个约分分母的平方根恰为 $\\prod_{X<p\\le2X}p^{(j+1-t_p)_+}$，无外因子或筛分数操作。预筛后的共同乘子对数高度 $O(X/\\log X)$。"
+    },
+    {
+      "number": 2312,
+      "source": "notes/2026-12-12-the-integral-zero-cycle-obstruction-after-principalizing-the-k3-residue-and-its-exact-generic-division-cost.md",
+      "result": "results/R2312-the-integral-zero-cycle-obstruction-after-principalizing-the-k3-residue-and-its-exact-generic-division-cost.md",
+      "title": "The integral zero-cycle obstruction after principalizing the K3 residue and its exact generic division cost",
+      "summary": "常数域分裂原通常类后，K3 单剩余类的 Bloch–Ogus 二次微分为 $\\pm\\nu_*([Y]-[O])$ 模 $p^e$。泛点用 Poincaré 交数送至 $-6p^eP$，除深度至多 $e$。提升至 $e+s$ 须常数域次数被 $p^{2s}$ 整除，同时分裂仿射类的最小次数精确为 $p^{2(e+s)}$。"
     }
   ],
   "read_results": []
