@@ -56,3 +56,15 @@ Tangential derivatives through order two are obtained from the trace and the mix
 These are \(C^2\) Whitney data on the union of the edges. Along one axis the remainder estimates follow by integrating the continuous specified derivatives. For points on distinct incident axes the sum of their distances to the vertex is at most a fixed multiple of their mutual distance; compare each Taylor jet first to the common vertex jet. A fixed linear Whitney extension in a finite atlas and a partition of unity now give a \(C^2\) field on the sphere. Average under the finite reflection group to preserve equivariance. This construction acts continuously on the indicated jets, also for an additional compact family parameter. The flow exists on the entire compact sphere. On each edge its restriction solves the prescribed scalar flow \(f_t\). Its normal derivative solves the scalar variational equation with coefficient \(\dot\lambda_t/\lambda_t\), hence equals \(\lambda_t\). The time-one diffeomorphism realizes the required jets.
 
 The world image and the marked vertex positions survive this change of material labels. For a finite set of registered poses, or for any such compact continuous family, continuity gives an open positive-width neighborhood of this fixed mirror graph on which the relative metric error is below any prescribed positive tolerance. The width may shrink with tolerance. The interior of each complementary spherical octant still needs its own estimate. The \(9.6\) ppm bound on the original global comparison, or its affine transfer above, describes the registration before this graph adjustment.
+
+### Directed lengths before correction
+
+Run 48957738821 gives the three lengths of the reference, in the order \(xz,yz,xy\), as \(2.2846855862104989\pm6.33\cdot10^{-17}\), the same value on the other mirror by symmetry, and \(1.5822285586253860\pm2.37\cdot10^{-17}\). The interval evaluator used 192-bit ball arithmetic, 720 waist panels and ten angular Taylor coefficients. It used the full 59-span radial union on each meridian. The following entries are \(10^6((L_i/L_{18})^2-1)\); each displayed number is within \(0.000000002\) of the exact value.
+
+| Physical index | First pole meridian | Second pole meridian | Quarter waist |
+|---:|---:|---:|---:|
+| 0 | −0.190591340 | +0.068004549 | −0.943604965 |
+| 9 | −0.040093486 | +0.006179242 | +0.104876893 |
+| 18 | 0 | 0 | 0 |
+
+Under a registration carrying each of these complete labeled arcs to its corresponding arc, any upper and lower comparison with \(F_{18}^*e\) must contain the squared length ratio of that arc. This gives a \(0.9436049647\) ppm strict lower bound for the original physical pose 0 on this restricted class of registrations. It leaves \(0.0563950353\) ppm below the one-ppm limit. This particular obstruction disappears after the simultaneous physical changes proved above whenever their input cube closes.
