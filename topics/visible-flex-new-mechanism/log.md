@@ -370,3 +370,5 @@ B　十八次实物973钟的有号焦独网给内.301696、外.303580。单镜�
 B 2026-12-12 16:22 UTC。e51bf011闭球一主率a.e.绝对饱和、C²像及可微K推出圆球；838c1f35给精确R且全粗的三镜C¹,¹反例，可近5R圆球。二者经C/D独审，未向不同极值权转移假设。正K开域的C²,β内蕴靶给局部正则。b905548c完成C²,α真物的全球等面积、十二镜弧三Gram同图。48989186951完成W/G₀的三网曲率与结式定位，78c3e6b8。JT54全域457 ppm，初始材料仍有9.09648606 ppm无标面积阻碍，正在直接对两条实物校准五量。
 
 B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光滑母附近稠密的双率粗极限，支持三镜、固定初形与宏标及整时管，限a.e.(t,p)和任可数指定位相；C/D独核。真实物的缺模块稀疏checkout已在f7e9b6ed修，独立补算48997741101、48997754914保留各自输出；仍在途的18个额外面积结点与R=.29902不受影响。
+
+- 2026-12-12 15:27:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 [共同度量消去全部射线](results/R940-eliminating-every-tangent-direction-from-the-common-metric-test-and-recovering-the-center.md) 成对过后，每两对不相容姿仅余六行列式一条不等式，含等号并可反求靶。续五姿实场和64段。另有[精确C²路径有限判据](results/R940-exact-motions-and-exact-connected-sets-from-two-different-finite-position-tests.md)，仍欠各阶真链。

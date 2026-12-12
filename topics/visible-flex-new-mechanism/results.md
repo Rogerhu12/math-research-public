@@ -404,3 +404,5 @@
 - R940 已证明 [整带逼峰物C²紧及六轴均真自由](results/R940-a-whole-band-of-near-maximal-poses-has-C2-compactness-and-six-free-axis-neighborhoods.md) 新有界权、同初g和双宏。a.e.R若下确界正，降管O(s)后误距最优O(s)的所有姿态可取C²极限，六轴邻有真管余。需控热项变分；不能混用另一权饱和。
 
 [闭 Hu 初体的两端圆盖与全部滚珠](results/R940-both-ends-of-the-warped-Hu-annulus-admit-a-closed-initial-sphere-with-the-required-diameter-relative-reach.md)给同一整闭球的初径 <2.60848984 和双侧 reach ≥.270259。原变直纹背位在此绝对半径下迫固定初谱误 >.04956759。改后近远分离 >.54816560，第三层 240 个实体坐标把末环的独网谱误降至 .26674956，焦 1.16023926、普通足 1.14088802。整电影仍需修复。
+
+- R940 已证明 [共同度量消去全部射线](results/R940-eliminating-every-tangent-direction-from-the-common-metric-test-and-recovering-the-center.md) 成对过后，每两对不相容姿仅余六行列式一条不等式，含等号并可反求靶。续五姿实场和64段。另有[精确C²路径有限判据](results/R940-exact-motions-and-exact-connected-sets-from-two-different-finite-position-tests.md)，仍欠各阶真链。
