@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：99b0e9728b27aab8b81c7070250da64b7726969d
+最近读过的提交：09c7992a4fdf2611b44c357e4b889856632b7a65
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2409 两型正则周期最低赋值为 $s_r$。R2413–29 真整环类�
 
 ## 新增数学结论
 
-### R2464：Two independent CM reduction coordinates on fixed genus-two curves and sparse common quadratic point fields
-
-固定属二双商给出 $E_{225},E_{1/225}$ 或两高斯曲线。任意有限批 $\ell\gg M^8$ 的两曲线局部余类可由同一真实二次域的反不变量点实现。前一对可令无限多个独立实现域的全部分歧素数并集自然密度零。[完整证明](results/R2464-two-independent-cm-reduction-coordinates-on-fixed-genus-two-curves-and-genuinely-sparse-common-quadratic-point-fields.md)。
-
 ### R2465：Full rectangular tame tangents for the global CM complex and the strict fiber at an anomalous place
 
 两型研究素数上，以任意深度的单侧正则射线辅助，在指定旧处 Frobenius 为零时张满全局 CM 复形的全部矩形切矩阵。单一异常处加严格条件后，去掉来自局部 $H^0$ 的列，矩形变为可张满的方阵。两个旧位的 Frobenius 线性式可另取独立。[完整证明](results/R2465-full-rectangular-tame-tangents-for-the-global-cm-complex-and-the-strict-fiber-at-an-anomalous-place.md)。
+
+### R2466：A strict Selmer rank bound from the initial length of an actual Heegner trace and growth along its new prime factors
+
+真实惯性 Heegner 多导子迹，新轴全取首导数。令 $b_s$ 为第一轴亏维、$k$ 为在旧处严格的原正 Selmer 维数。真惯性读数和互反律迫使 $k\le b_s$ 或 $b_s+1$，后一等号时真末向量在原严格群。单导子迹给 $d\le p+1-m$。[完整证明](results/R2466-a-strict-selmer-rank-bound-from-the-initial-length-of-an-actual-heegner-trace-and-growth-along-its-new-prime-factors.md)。
