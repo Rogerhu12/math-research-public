@@ -1,5 +1,7 @@
 # Complete original S4 arclength-section and transverse shooting budgets
 
+[Full original manifest and recovery information](https://github.com/Rogerhu12/math-research-public/blob/c1e0f027f81f51fcbcbc3bf307176b01637a9085/topics/visible-flex-larger-amplitude/notes/2026-12-10-r1579-actual-section-and-fixed-meridian-film-budgets.md)
+
 The initial section models and the finite shooting film use different physical inputs. R1579's exact short-time positive-collar construction uses the actual R1537 closed body and derivatives in a smooth positive subannulus. Its proof does not assume the numerical bodies below satisfy a tube bound.
 
 ## Physical section integrals
@@ -26,28 +28,24 @@ Both new scientific source bundles are preserved in scripts/r1579. Shared parent
 
 ### Arclength section input
 
-Producer 4df659a87804726ed4e0583307e3154e84074843 (10214 bytes), trigger 6379338abe9adaebef288de008844c74c18579b6, workflow 5bfcfae805d3cb1da2c57947c0fa08431d03de54, run 48519986778. Original complete scalar receipt e57950b0ec3b29f3083fb8a32b1e8af810d58bd7 (16307 bytes). All following pulls checked three unchanged rule blobs against baseline 399122ec09e684825d76d850988b2650ded6e9c2.
+Producer 4df659a87804726ed4e0583307e3154e84074843 (10214 bytes), trigger 6379338abe9adaebef288de008844c74c18579b6, workflow 5bfcfae805d3cb1da2c57947c0fa08431d03de54, run 48519986778.
 
-- 149059905159 | 2026-12-10T09:57:55.683331534Z | 64d11b330956eaff79fea549f175d317242f5353
-- 149059905863 | 2026-12-10T09:57:58.906942198Z | b0a03f86685b41b9ca8515d50898238cf7662531
+Jobs 149059905159, 149059905863.
 
-- 16392295552 | osc-s4-arclength-finite-wall-steeperWall-48519986778-48519986778 | 21741 | sha256:3bbea3d69fdd99c4efa9e43c3e86c1646c50619d9bf20813376ed3838f3d8ee0
-- 16390373948 | osc-s4-arclength-finite-wall-intermediateWall-48519986778-48519986778 | 37410 | sha256:e5388b8418adf3d4953f9f2fa217929e253ef4a5ef2e7610764df0d0edb707f9
+- 16392295552 | 21741 B | SHA256 3bbea3d69fdd99c4efa9e43c3e86c1646c50619d9bf20813376ed3838f3d8ee0
+- 16390373948 | 37410 B | SHA256 e5388b8418adf3d4953f9f2fa217929e253ef4a5ef2e7610764df0d0edb707f9
 
 ### Fixed-speed finite film
 
-Producer 45560f8b138c69c50a0d07fe56893fad81d39e61 (9940 bytes), trigger f8b0f4776de0208a7029b97c66c5f05bc5912bd9, workflow c4548ebc14e920f02ed8793e5e905679469bf682, run 48521407835. Original complete scalar receipt f81806f0bcb3ed425001221954fcaa399ff1d0cd (30028 bytes). All following pulls checked three unchanged rule blobs against baseline 399122ec09e684825d76d850988b2650ded6e9c2.
+Producer 45560f8b138c69c50a0d07fe56893fad81d39e61 (9940 bytes), trigger f8b0f4776de0208a7029b97c66c5f05bc5912bd9, workflow c4548ebc14e920f02ed8793e5e905679469bf682, run 48521407835.
 
-- 149064791076 | 2026-12-10T10:05:59.358376888Z | 366456976edb70f9148dd6e572131eeb338ce231
-- 149064791680 | 2026-12-10T10:06:00.187165561Z | 366456976edb70f9148dd6e572131eeb338ce231
+Jobs 149064791076, 149064791680.
 
-- 16392910653 | osc-s4-same-speed-rim-moments-speed40-48521407835-48521407835 | 5396 | sha256:9fc29a54ea10b288e10d36e8f32125fd027e58f1aa190ec48a2ac2035692b53c
-- 16392212509 | osc-s4-same-speed-rim-moments-speed18-48521407835-48521407835 | 4250 | sha256:97abda4cfc65d407d90d034a7caadf6fe18b9b730cd6f53fae31e5328807ef6b
+- 16392910653 | 5396 B | SHA256 9fc29a54ea10b288e10d36e8f32125fd027e58f1aa190ec48a2ac2035692b53c
+- 16392212509 | 4250 B | SHA256 97abda4cfc65d407d90d034a7caadf6fe18b9b730cd6f53fae31e5328807ef6b
 
 ## Newly registered shared-radius constraints
 
 Source f707e73e71004f17796f9553fd1f7fd78a147fcf (11936 bytes) changes to a genuine scalar-radius initial graph with exact hard and planar inner jets on one fixed direction chart. It couples principal curvature, all-body diameter, positive support and affine lower bounds on true material path lengths. The two words use (Q,nr,steps,word)=(32,21,16,0) and (40,25,22,1). Source 7aca6ac055d494c08aadfdd2ec88c7c09fccf78e (8328 bytes) uses the first source plus independent three-dimensional auxiliary maps agreeing with actual hard material boundary targets. Its words (28,19,12,0) and (32,23,14,1) impose the full final target or both 5/8 and 7/8 targets on one initial physical graph. At every outer step five separations share the same affine lower metric. Both sources consume the two original R1575 frozen archives identified above. Each final evaluation includes the independent real-route oracle.
 
-The four original words are one native run 48526356245, trigger ca686cedb6caa5d4690298fddeaf7f896f56ba7c and workflow e9fe8b44efbcee337a99b77eec8af2a7f0f0fc86. Jobs 149081998688, 149081999069, 149081999148 and 149081999233. The full scalar receipts and four original artifact identities remain to be appended after their natural returns. The original local science commit c35f4908ab7d241aba5635e34bc8482e34da009e hit a noninteractive credential failure. Its remote branch was checked before the single native trigger was issued. No calculation was replayed.
-
-The R1578 publisher reached main 73703e344f926aaf746a6bb3ff9bd745ca21e561, job 149066532417 in run 48521904796, and reported 199765701 topic bytes. Its pull was 10:09:25.568608Z at b6e2f3a481be1059d750d8d31314e10a866ac869. Following independent partial-clone pulls checked all three governing documents at 10:14:54.045097031Z (73703e344f926aaf746a6bb3ff9bd745ca21e561), 10:16:49.496078083Z (329d2e61c10048f8bae3a181bfeadf1b193a8f9d) and 10:30:28.058774481Z (4cd66daa5d06f756b93ad330779d67f9477e0369). All three rule blobs matched the rule baseline at each read.
+The four original words are one native run 48526356245, trigger ca686cedb6caa5d4690298fddeaf7f896f56ba7c and workflow e9fe8b44efbcee337a99b77eec8af2a7f0f0fc86. Jobs 149081998688, 149081999069, 149081999148 and 149081999233. The completed experiment is recorded in R1583. The original local science commit c35f4908ab7d241aba5635e34bc8482e34da009e hit a noninteractive credential failure. Its remote branch was checked before the single native trigger was issued. No calculation was replayed.
