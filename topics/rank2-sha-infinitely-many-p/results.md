@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2422（The anomalous transverse Selmer group and the exact unit test for the integer moment at both types of study primes）**。任一型大 $r$，异常好分裂 $q$ 上 $r\nmid B_2(q)$ 当且仅当原通常 $r$ 主部为零且两有理点生成 $E(\mathbf F_q)/r$。任一本原角的顶范数核有 $2v_\pi\Theta=4+\ell\Sha(A/K)[r^\infty]$（值非零时），四来自两处 Tamagawa 数。改横截条件的残余 Selmer 群给 $v_\pi\Theta\ge s+2-d$，$d$ 是原残余局部秩。无需惰性 $\mu$ 消失输入。[完整证明](results/R2422-the-anomalous-transverse-selmer-group-and-the-exact-unit-test-for-the-integer-moment-at-both-types-of-study-primes.md)。
+
 - **R2421（An integral alternating presentation of the actual angular Selmer complex over every regular group ring）**。对任意正则有限反圆分环类 $r$ 群商，真实单 CM 槽通常 Selmer 复形在整个整群环上有 $s_r$ 阶交替极小方阵。由复共轭与 Poitou–Tate 对偶得转置链同构，再用一枚临时可逆一阶障碍保证交替化为单位行变换，最后投影删去该素数。真实标记行列式因此为单位乘 Pfaffian 平方，增广的非零块 Pfaffian 赋值为约化长度一半。[完整证明](results/R2421-an-integral-alternating-presentation-of-the-actual-angular-selmer-complex-over-every-regular-group-ring.md)。
 
 - **R2420（Both study-prime types and the forced single inert rational auxiliary in an optimal permanent CM test）**。普通及超奇研究处同测时，超奇处由分裂辅助成对给两条 $\mathbf F_p$ 行，惰性辅助给单行。极小支撑与极小点数成本只在最大 $d$ 偶且某超奇 $d_p$ 奇时差一处。永久群全奇秩，有超奇处时必恰一个惰性辅助，其余全分裂。[完整证明](results/R2420-both-study-prime-types-and-the-forced-single-inert-rational-auxiliary-in-an-optimal-permanent-cm-test.md)。
