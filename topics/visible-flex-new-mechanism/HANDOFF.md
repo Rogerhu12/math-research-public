@@ -40,7 +40,7 @@
 
 [第五球固定初度量](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)保原35层。从真实柱足三坐标系数取1/16，同网谱误 .570753→.570217、焦 1.079586→1.074450、普通足 1.063427→1.062347、柱足 1.011757→1.011119。1/8 焦 1.235019；继续用该拒足修形。
 
-[Hu 闭球四个积分](results/R940-one-closed-rolling-Hu-motion-with-both-endpoint-displacements-preserves-area-and-integrated-mean-curvature-on-every-longitudinal-slice.md)以中性线与成对正负弯腿，使面积、总平均曲率和正负 Gauss 质量各自全时精确守恒。自身 D₀<2.641370409，整管 ≥.270259，两签 >.30098526D₀、无标 >.07751552D₀，固定整谱误 <.348546。另一[缩放物](results/R940-both-ends-of-the-warped-Hu-annulus-admit-a-closed-initial-sphere-with-the-required-diameter-relative-reach.md)整谱误 <.155300，但其两端真实总面积已迫任配准误差 >.07681343。
+[Hu 滑移双弯肘](results/R940-a-macroscopically-moving-thick-Hu-sphere-keeps-the-law-of-all-pointed-embedded-balls-up-to-a-fixed-positive-radius.md)精确保所有半径≤.002的指点嵌入测球面积律，D₀<2.679026、整管≥.270259、两签>.30570120D₀、去标>.19535831D₀；两负区连通链排端像任意重标 E≤16.66 ppm。[另一中性线物](results/R940-a-thick-closed-Hu-sphere-moves-by-more-than-thirty-percent-with-an-identical-area-weighted-distribution-of-both-principal-curvatures.md)保完整主率联合分布、两签>.30676596D₀。
 
 ## D cap　Bour 环面的共同度量
 
