@@ -1,0 +1,14 @@
+{
+  "diameter_grid": 768,
+  "spatial": [
+    96,
+    192,
+    384,
+    768,
+    1536,
+    3072
+  ],
+  "focal_times": 65,
+  "focal_grid": 80,
+  "focal_witness_count": 4
+}
