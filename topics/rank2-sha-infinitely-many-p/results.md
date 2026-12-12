@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2563（Residue-degree normalization on one fixed supersingular fiber detects exactly infinitely many finite usual primaries）**。固定外惯性处的两条归约，真 $D_q W_{A,q}$ 规范除点差 $U_q$ 完整记录 $c(p)$，相对次数为 $\operatorname{ord}(U_q)^2$。全部除点在 $F^{ab}$ 上恰生成两固定点在所有成功素数处的全除点域。每一倍点乘自身剩余次数压掉单处可除塔，原题等价于所得点集无限，亦有有限域交点数相对 $d^2$ 的分界。[完整证明](results/R2563-residue-degree-normalization-on-one-fixed-supersingular-fiber-detects-exactly-infinitely-many-finite-usual-primaries.md)。
+
 - **R2562（Primitive Weil pairings of fixed points at large prime factors of Heegner conductors）**。在 $y^2=x^3-17x$ 上，两固定秩一负扭点落入同一负线，配合正秩二高度碰撞筛与 Fouvry 引理，$32/17<L<2$ 时除 $O(P/\log^2 P)$ 个 $p\asymp P$，各有 $\gg P^{L-1}/\log P$ 枚 $q\asymp P^L$ 满足 $p\parallel q+1$、至少一对实际正负点 Weil 配对本原。多固定方向可使固定一对在趋一的上密度见证，仍缺全局标量。[完整证明](results/R2562-primitive-weil-pairings-of-fixed-points-at-large-prime-factors-of-heegner-conductors.md)。
 
 - **R2561（Three quarters of the split angular modulus with trivial entire quadratic Selmer components）**。在密度 $1/32$ 的 $\mathcal P_+$ 内相对几乎所有 $q$，$q-1$ 有平方自由正则因子 $D\ge q^{3/4-o(1)}$，素因子均大于任意预定对数幂。每个 $r\mid D$ 上同一整数环类轨道的二次特征平移为全 $r$ 群环单位，全部阶 $2r^j$ 角中心值非零，扭曲在整个环类 $r$ 子域的通常 $r^\infty$ Selmer 群为零。[完整证明](results/R2561-three-quarters-of-the-split-angular-modulus-with-trivial-entire-quadratic-selmer-components.md)。
