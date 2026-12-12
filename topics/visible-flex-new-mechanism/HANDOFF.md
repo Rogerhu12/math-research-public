@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：236df50483a70e10c72cb945da10a0ddab48f0fc。
+最近已读公开根与本题 README 的提交：aad2ae009bc0e2f04d5461f84584588fb09c5b74。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -10,7 +10,7 @@
 
 [五闭球31.2 ppm](results/R940-five-whole-thick-spheres-sharing-the-middle-metric-at-31-2-ppm.md) 2549488叶全清，初径<2.98624、管≥0.298654、末标>.89643597268。精确带贯穿全钟，仍缺外盘跨隙。
 
-[同时峰平衡](results/R940-time-balanced-physical-descent-with-countably-many-peak-curves.md) 无下降则有同边缘时刻概率，几乎每时两端条件分布均避一切法曲率非零曲线。否则整时同类真降，余定量与面峰。
+[全张量四姿定价](results/R940-exact-whole-tensor-pricing-by-a-single-quadratic-for-each-four-physical-forms.md) 同g最优谱只查两两序及异号两对的二阶行列式，消去全部方向和参照张量。接五实球和完整新钟。
 
 [实带增广解](results/R940-an-actual-full-width-augmented-annulus-and-a-pressure-potential-at-fixed-waist-time.md) 半宽.425全钟解G₀+H+pQ且原腰不动，管≥.29869。两区独立，定腰时势导=−∫A_t。待接真帽并允许边值响应。
 

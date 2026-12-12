@@ -411,3 +411,5 @@
 - 2026-12-12 07:52:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿双调和复算](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#two-independent-harmonic-fields-at-each-actual-physical-disk) 末层标量21.016 ppm，实对中盘29.766 ppm。续全张量静靶和真物。共享配额中断已恢复。
 
 - 2026-12-12 07:52:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 [实带非线性逆](results/R940-one-explicit-nonlinear-belt-control-for-exact-removal-of-the-phase-residual.md) 小H⁵⁴功精确可给，C⁸静张量。给初闭增广支后仅需按已算单条序列接帽，仍须构成初支与可接性。
+
+- 2026-12-12 07:57:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全张量四姿定价](results/R940-exact-whole-tensor-pricing-by-a-single-quadratic-for-each-four-physical-forms.md) 同g最优谱只查两两序及异号两对的二阶行列式，消去全部方向和参照张量。接五实球和完整新钟。
