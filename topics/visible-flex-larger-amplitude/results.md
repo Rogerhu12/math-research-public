@@ -55,3 +55,5 @@
 - [R2318](results/R2318-two-physical-characteristic-waves-on-a-complete-shoulder-annulus.md) 两实际渐近波闭绕整环。六组四分之一度量修正均改善核心，过渡区却使整环峰值超过 10 ppb。
 
 - [R2326](results/R2326-both-complements-of-a-full-shoulder-annulus-on-three-fixed-initial-spheres.md) 同一环带外的两补集在 R2246 第 3 初面早期两钟测得 .015324 和 .012262 ppb，扣除理想有号修正才成立。
+
+- [R2330](results/R2330-ordering-all-positive-components-by-a-shifted-support-plane-and-an-interior-ball.md) 只用加权支撑、厚度和 |z|<2.27，便可为任意剩余正曲率分量并找非临界支撑方向，允许不同凹凸符号。
