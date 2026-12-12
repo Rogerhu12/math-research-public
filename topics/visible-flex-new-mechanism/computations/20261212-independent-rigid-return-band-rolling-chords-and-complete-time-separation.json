@@ -1,0 +1,700 @@
+{
+  "parameters": {
+    "radius": [
+      110712,
+      50000
+    ],
+    "requiredRoll": [
+      357,
+      500
+    ],
+    "anchor": [
+      197,
+      256
+    ],
+    "poseColumns": [
+      "dx",
+      "dy",
+      "dz",
+      "ax",
+      "ay"
+    ],
+    "poseDenominator": 100000,
+    "poses": [
+      [
+        -42929,
+        -8872,
+        -53897,
+        -39567,
+        -47963
+      ],
+      [
+        -22991,
+        -9583,
+        -25046,
+        -21353,
+        -59968
+      ],
+      [
+        -9590,
+        -19808,
+        -23372,
+        -11923,
+        -65152
+      ],
+      [
+        -547,
+        -19700,
+        -13326,
+        458,
+        -63136
+      ],
+      [
+        4934,
+        -10753,
+        -43465,
+        -1693,
+        -43051
+      ],
+      [
+        173,
+        -32017,
+        -44917,
+        -7189,
+        -51373
+      ],
+      [
+        -1620,
+        -29204,
+        -46784,
+        -9946,
+        -45866
+      ],
+      [
+        -2548,
+        -9631,
+        -6734,
+        3645,
+        -41567
+      ],
+      [
+        -2548,
+        12045,
+        30317,
+        7594,
+        -34404
+      ],
+      [
+        -3999,
+        15043,
+        39951,
+        -1299,
+        -16359
+      ],
+      [
+        -4669,
+        13911,
+        67366,
+        16613,
+        -17974
+      ],
+      [
+        -3550,
+        18347,
+        86574,
+        13409,
+        -27258
+      ],
+      [
+        -1910,
+        28588,
+        70813,
+        260,
+        -40759
+      ]
+    ],
+    "frameDenominator": 100000,
+    "frame": [
+      [
+        199540,
+        0
+      ],
+      [
+        19195,
+        -41385
+      ],
+      [
+        -11182,
+        -35600
+      ],
+      [
+        -9457,
+        -10713
+      ],
+      [
+        -6742,
+        -2219
+      ],
+      [
+        -836,
+        -2103
+      ]
+    ]
+  },
+  "sourceAnnulus": "6e114df2f2778d0d0043770fdafb7db62fe6c610",
+  "embeddedAnnulus": "b806c31c0b2dde47812b50df39632a214348f805",
+  "initial": {
+    "diskRoots": [
+      {
+        "cell": 1521,
+        "positive": true,
+        "normalizedBounds": [
+          0.74267578125,
+          0.7431640625
+        ]
+      }
+    ],
+    "outsideDisk": 3,
+    "awayPlane": 2043,
+    "oldSelfLeaves": 24702,
+    "oldNearLeaves": 1472,
+    "oldFail": 0,
+    "sourceFocus": 0.8929963469548257,
+    "oldToRigidCircleLeaves": 1141,
+    "rigidCircleToOldLeaves": 13828,
+    "unresolved": 0,
+    "totalTurnDerivativeBound": 3.0282588779846225,
+    "newCoreFractionOfFocalLimit": 0.7936698122617449,
+    "allMixedInitialDiameterBelow": 7.1149999999999975,
+    "checkedPairRoll": [
+      0.7179999999999997,
+      0.7180000000000003
+    ],
+    "nominalRoll": [
+      0.7139999999999997,
+      0.7140000000000003
+    ]
+  },
+  "terminal": {
+    "witnessPitch": [
+      1.2499999999999996,
+      1.2500000000000004
+    ],
+    "angularCells": 36864,
+    "farStation": [
+      90,
+      256
+    ],
+    "arcCoordinate": [
+      7,
+      20
+    ],
+    "terminalMixedChord": [
+      7.795583157508202,
+      7.872061586778081
+    ]
+  },
+  "continuousSeparation": [
+    {
+      "pitchRanges": [
+        0,
+        16,
+        192
+      ],
+      "stations": 1024,
+      "proven": 131072,
+      "unresolved": 0,
+      "first": [],
+      "separationFloor": 0.21657862143185727,
+      "bestCellLower": 100
+    },
+    {
+      "pitchRanges": [
+        16,
+        32,
+        192
+      ],
+      "stations": 1024,
+      "proven": 131072,
+      "unresolved": 0,
+      "first": [],
+      "separationFloor": 0.36600140396080816,
+      "bestCellLower": 100
+    },
+    {
+      "pitchRanges": [
+        32,
+        48,
+        192
+      ],
+      "stations": 1024,
+      "proven": 131072,
+      "unresolved": 0,
+      "first": [],
+      "separationFloor": 0.4530850170033774,
+      "bestCellLower": 100
+    },
+    {
+      "pitchRanges": [
+        48,
+        64,
+        192
+      ],
+      "stations": 1024,
+      "proven": 131072,
+      "unresolved": 0,
+      "first": [],
+      "separationFloor": 0.4742499350396749,
+      "bestCellLower": 100
+    },
+    {
+      "pitchRanges": [
+        64,
+        80,
+        192
+      ],
+      "stations": 1024,
+      "proven": 131072,
+      "unresolved": 0,
+      "first": [],
+      "separationFloor": 0.5489267857115088,
+      "bestCellLower": 100
+    },
+    {
+      "pitchRanges": [
+        80,
+        96,
+        192
+      ],
+      "stations": 1024,
+      "proven": 131072,
+      "unresolved": 0,
+      "first": [],
+      "separationFloor": 0.5670498448071318,
+      "bestCellLower": 100
+    },
+    {
+      "pitchRanges": [
+        96,
+        112,
+        192
+      ],
+      "stations": 1024,
+      "proven": 131072,
+      "unresolved": 0,
+      "first": [],
+      "separationFloor": 0.6037635178009295,
+      "bestCellLower": 100
+    },
+    {
+      "pitchRanges": [
+        112,
+        128,
+        192
+      ],
+      "stations": 1024,
+      "proven": 131072,
+      "unresolved": 0,
+      "first": [],
+      "separationFloor": 0.7419659852928077,
+      "bestCellLower": 100
+    },
+    {
+      "pitchRanges": [
+        128,
+        144,
+        192
+      ],
+      "stations": 1024,
+      "proven": 131072,
+      "unresolved": 0,
+      "first": [],
+      "separationFloor": 0.787322697794217,
+      "bestCellLower": 100
+    },
+    {
+      "pitchRanges": [
+        144,
+        160,
+        192
+      ],
+      "stations": 1024,
+      "proven": 131072,
+      "unresolved": 0,
+      "first": [],
+      "separationFloor": 0.8073166433566792,
+      "bestCellLower": 100
+    },
+    {
+      "pitchRanges": [
+        160,
+        176,
+        192
+      ],
+      "stations": 1024,
+      "proven": 131072,
+      "unresolved": 0,
+      "first": [],
+      "separationFloor": 0.7703958159914926,
+      "bestCellLower": 100
+    },
+    {
+      "pitchRanges": [
+        352,
+        384,
+        384
+      ],
+      "stations": 2048,
+      "proven": 524288,
+      "unresolved": 0,
+      "first": [],
+      "separationFloor": 0.43618165216159127,
+      "bestCellLower": 100
+    }
+  ],
+  "finitePrices": [
+    {
+      "h": 0,
+      "oldRadialMargin": 0.04895894641551235,
+      "returnPowerMargin": 0.08910758084222703,
+      "farthestMixed": 7.071135163445821,
+      "distanceBetween": 0.5147117681197204
+    },
+    {
+      "h": 0.026041666666666664,
+      "oldRadialMargin": 0.06365659794661438,
+      "returnPowerMargin": 0.12827203557291655,
+      "farthestMixed": 7.008470424583301,
+      "distanceBetween": 0.541540808541202
+    },
+    {
+      "h": 0.05208333333333333,
+      "oldRadialMargin": 0.07982218458058232,
+      "returnPowerMargin": 0.15519751197715576,
+      "farthestMixed": 6.937560912350929,
+      "distanceBetween": 0.5674449360192988
+    },
+    {
+      "h": 0.078125,
+      "oldRadialMargin": 0.09138446288666435,
+      "returnPowerMargin": 0.12346733112460673,
+      "farthestMixed": 6.858573069540904,
+      "distanceBetween": 0.5910805438472359
+    },
+    {
+      "h": 0.10416666666666666,
+      "oldRadialMargin": 0.10274944413776699,
+      "returnPowerMargin": 0.0893889180760119,
+      "farthestMixed": 6.7718009238858645,
+      "distanceBetween": 0.6134228085320248
+    },
+    {
+      "h": 0.13020833333333334,
+      "oldRadialMargin": 0.11328390825737678,
+      "returnPowerMargin": 0.08533881336841687,
+      "farthestMixed": 6.73958152212467,
+      "distanceBetween": 0.6400860221184881
+    },
+    {
+      "h": 0.15625,
+      "oldRadialMargin": 0.12213643662360707,
+      "returnPowerMargin": 0.09055639855804198,
+      "farthestMixed": 6.705434687362148,
+      "distanceBetween": 0.6660895540885414
+    },
+    {
+      "h": 0.18229166666666669,
+      "oldRadialMargin": 0.12977913089546567,
+      "returnPowerMargin": 0.10451938872881605,
+      "farthestMixed": 6.669277819133612,
+      "distanceBetween": 0.6913268262185267
+    },
+    {
+      "h": 0.20833333333333331,
+      "oldRadialMargin": 0.1355505118925101,
+      "returnPowerMargin": 0.09034493471859073,
+      "farthestMixed": 6.631242710298501,
+      "distanceBetween": 0.7157202196029424
+    },
+    {
+      "h": 0.234375,
+      "oldRadialMargin": 0.14511137957989428,
+      "returnPowerMargin": 0.09863804089088068,
+      "farthestMixed": 6.573381777791023,
+      "distanceBetween": 0.7314546350821347
+    },
+    {
+      "h": 0.2604166666666667,
+      "oldRadialMargin": 0.15400106999293872,
+      "returnPowerMargin": 0.10556864459900461,
+      "farthestMixed": 6.510721564743286,
+      "distanceBetween": 0.7476933494132294
+    },
+    {
+      "h": 0.2864583333333333,
+      "oldRadialMargin": 0.1620029116023748,
+      "returnPowerMargin": 0.11032384977223364,
+      "farthestMixed": 6.443289416943952,
+      "distanceBetween": 0.7646628427362696
+    },
+    {
+      "h": 0.3125,
+      "oldRadialMargin": 0.16934468054558793,
+      "returnPowerMargin": 0.11468620758938441,
+      "farthestMixed": 6.445361281093381,
+      "distanceBetween": 0.7812340658903634
+    },
+    {
+      "h": 0.33854166666666663,
+      "oldRadialMargin": 0.16882741089445608,
+      "returnPowerMargin": 0.18342840246546277,
+      "farthestMixed": 6.4561979731416965,
+      "distanceBetween": 0.807985981629712
+    },
+    {
+      "h": 0.36458333333333337,
+      "oldRadialMargin": 0.17177514288028528,
+      "returnPowerMargin": 0.2543788889449745,
+      "farthestMixed": 6.463533769176891,
+      "distanceBetween": 0.8317159670506544
+    },
+    {
+      "h": 0.390625,
+      "oldRadialMargin": 0.1778700208613545,
+      "returnPowerMargin": 0.325781741850406,
+      "farthestMixed": 6.4670313212844555,
+      "distanceBetween": 0.8523816516433438
+    },
+    {
+      "h": 0.41666666666666663,
+      "oldRadialMargin": 0.18763550290946174,
+      "returnPowerMargin": 0.3582933722869366,
+      "farthestMixed": 6.489450209786804,
+      "distanceBetween": 0.8699872606649366
+    },
+    {
+      "h": 0.44270833333333337,
+      "oldRadialMargin": 0.20344573924486598,
+      "returnPowerMargin": 0.3213421784460675,
+      "farthestMixed": 6.5011540218338535,
+      "distanceBetween": 0.876113954303808
+    },
+    {
+      "h": 0.46875,
+      "oldRadialMargin": 0.21822219367766071,
+      "returnPowerMargin": 0.27832512385801467,
+      "farthestMixed": 6.51263078766246,
+      "distanceBetween": 0.8813766977327304
+    },
+    {
+      "h": 0.49479166666666663,
+      "oldRadialMargin": 0.2317984960850893,
+      "returnPowerMargin": 0.22999354375050363,
+      "farthestMixed": 6.523066731070577,
+      "distanceBetween": 0.8865988162781577
+    },
+    {
+      "h": 0.5208333333333334,
+      "oldRadialMargin": 0.2442664338881384,
+      "returnPowerMargin": 0.17847033238532806,
+      "farthestMixed": 6.532751335538525,
+      "distanceBetween": 0.8918270731537021
+    },
+    {
+      "h": 0.546875,
+      "oldRadialMargin": 0.2484627359643239,
+      "returnPowerMargin": 0.17844149269799803,
+      "farthestMixed": 6.532050801920123,
+      "distanceBetween": 0.9112473603895315
+    },
+    {
+      "h": 0.5729166666666666,
+      "oldRadialMargin": 0.2507310749319117,
+      "returnPowerMargin": 0.1761846512154197,
+      "farthestMixed": 6.533259356889251,
+      "distanceBetween": 0.9317447387001184
+    },
+    {
+      "h": 0.5989583333333334,
+      "oldRadialMargin": 0.2530793831483166,
+      "returnPowerMargin": 0.17596441349188074,
+      "farthestMixed": 6.536748409417739,
+      "distanceBetween": 0.9541795028633753
+    },
+    {
+      "h": 0.625,
+      "oldRadialMargin": 0.2545130314222983,
+      "returnPowerMargin": 0.1724727135287636,
+      "farthestMixed": 6.542761523078472,
+      "distanceBetween": 0.9785190990906446
+    },
+    {
+      "h": 0.6510416666666667,
+      "oldRadialMargin": 0.265595842172231,
+      "returnPowerMargin": 0.24965593014118914,
+      "farthestMixed": 6.54379854774052,
+      "distanceBetween": 1.0331860959078407
+    },
+    {
+      "h": 0.6770833333333333,
+      "oldRadialMargin": 0.2801672569104443,
+      "returnPowerMargin": 0.32534915651044005,
+      "farthestMixed": 6.61936902698883,
+      "distanceBetween": 1.089135659739283
+    },
+    {
+      "h": 0.703125,
+      "oldRadialMargin": 0.2914978374304993,
+      "returnPowerMargin": 0.4123075116549306,
+      "farthestMixed": 6.695078730731259,
+      "distanceBetween": 1.1459751020974815
+    },
+    {
+      "h": 0.7291666666666667,
+      "oldRadialMargin": 0.3016583947252649,
+      "returnPowerMargin": 0.5039479200230212,
+      "farthestMixed": 6.7706965067899025,
+      "distanceBetween": 1.2032175127857003
+    },
+    {
+      "h": 0.7552083333333333,
+      "oldRadialMargin": 0.3103179430174876,
+      "returnPowerMargin": 0.5748627257774443,
+      "farthestMixed": 6.842389189979436,
+      "distanceBetween": 1.254915749459864
+    },
+    {
+      "h": 0.78125,
+      "oldRadialMargin": 0.32198652429457164,
+      "returnPowerMargin": 0.6598648048990585,
+      "farthestMixed": 6.916213279608985,
+      "distanceBetween": 1.3101327252016473
+    },
+    {
+      "h": 0.8072916666666667,
+      "oldRadialMargin": 0.3403172901374796,
+      "returnPowerMargin": 0.7587211220720762,
+      "farthestMixed": 6.991641091538743,
+      "distanceBetween": 1.3682269963239528
+    },
+    {
+      "h": 0.8333333333333333,
+      "oldRadialMargin": 0.3611112654797912,
+      "returnPowerMargin": 0.8061682499257663,
+      "farthestMixed": 7.068988804341564,
+      "distanceBetween": 1.397647591273398
+    },
+    {
+      "h": 0.859375,
+      "oldRadialMargin": 0.36947474290969184,
+      "returnPowerMargin": 0.8134658799229881,
+      "farthestMixed": 7.096489779707382,
+      "distanceBetween": 1.4127878281147084
+    },
+    {
+      "h": 0.8854166666666667,
+      "oldRadialMargin": 0.3835778696329355,
+      "returnPowerMargin": 0.7774139098144595,
+      "farthestMixed": 7.123521851088025,
+      "distanceBetween": 1.4231430811473746
+    },
+    {
+      "h": 0.9114583333333333,
+      "oldRadialMargin": 0.40609265366864933,
+      "returnPowerMargin": 0.7066135991992561,
+      "farthestMixed": 7.150078828168849,
+      "distanceBetween": 1.428673234709593
+    },
+    {
+      "h": 0.9375,
+      "oldRadialMargin": 0.4368707524587334,
+      "returnPowerMargin": 0.6230487227198966,
+      "farthestMixed": 7.176230453395526,
+      "distanceBetween": 1.4292245916448183
+    },
+    {
+      "h": 0.9635416666666667,
+      "oldRadialMargin": 0.45660784019831224,
+      "returnPowerMargin": 0.6996089428281838,
+      "farthestMixed": 7.229316301941727,
+      "distanceBetween": 1.4414097630716747
+    },
+    {
+      "h": 0.9895833333333333,
+      "oldRadialMargin": 0.4748714659015185,
+      "returnPowerMargin": 0.7830713472611519,
+      "farthestMixed": 7.279629188357907,
+      "distanceBetween": 1.4557933127839995
+    },
+    {
+      "h": 1.015625,
+      "oldRadialMargin": 0.4953235253554995,
+      "returnPowerMargin": 0.8749490417158303,
+      "farthestMixed": 7.3270053866407565,
+      "distanceBetween": 1.4714861429371056
+    },
+    {
+      "h": 1.0416666666666667,
+      "oldRadialMargin": 0.5141737009324181,
+      "returnPowerMargin": 0.9753001382241002,
+      "farthestMixed": 7.371363047910429,
+      "distanceBetween": 1.4883851587361476
+    },
+    {
+      "h": 1.0677083333333333,
+      "oldRadialMargin": 0.5271441583767247,
+      "returnPowerMargin": 0.9967579123861752,
+      "farthestMixed": 7.419409926517459,
+      "distanceBetween": 1.5058316498689992
+    },
+    {
+      "h": 1.09375,
+      "oldRadialMargin": 0.5365793263595828,
+      "returnPowerMargin": 1.016760479330062,
+      "farthestMixed": 7.468791275415828,
+      "distanceBetween": 1.5222238896227607
+    },
+    {
+      "h": 1.1197916666666667,
+      "oldRadialMargin": 0.5472595994931533,
+      "returnPowerMargin": 1.0380831554498944,
+      "farthestMixed": 7.51990271794572,
+      "distanceBetween": 1.5375199842590543
+    },
+    {
+      "h": 1.1458333333333333,
+      "oldRadialMargin": 0.558228694064441,
+      "returnPowerMargin": 1.0565416763124234,
+      "farthestMixed": 7.573390861046267,
+      "distanceBetween": 1.5524521528088995
+    },
+    {
+      "h": 1.171875,
+      "oldRadialMargin": 0.5260964939326458,
+      "returnPowerMargin": 0.9751184627604672,
+      "farthestMixed": 7.625462938509676,
+      "distanceBetween": 1.5333734741038547
+    },
+    {
+      "h": 1.1979166666666667,
+      "oldRadialMargin": 0.4934274170394677,
+      "returnPowerMargin": 0.8513250537063115,
+      "farthestMixed": 7.686456842978217,
+      "distanceBetween": 1.5148140295055652
+    },
+    {
+      "h": 1.2239583333333333,
+      "oldRadialMargin": 0.45975034161116746,
+      "returnPowerMargin": 0.4834235794323041,
+      "farthestMixed": 7.756442170802133,
+      "distanceBetween": 1.4491101264623347
+    },
+    {
+      "h": 1.25,
+      "oldRadialMargin": 0.4045554858392031,
+      "returnPowerMargin": 0.09039421328278796,
+      "farthestMixed": 7.83380267538099,
+      "distanceBetween": 1.2454174583692197
+    }
+  ]
+}

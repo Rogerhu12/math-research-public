@@ -415,3 +415,5 @@
 - R940 已证明 [半数短三次全域161](results/R940-thirty-two-of-the-new-short-cubics-certified-at-161-ppm-on-the-seventeen-pose-metric.md) 36t∈[4,9]∪[14,22]∪[27,32]，同靶32段、490170199叶零余，管≥.298648。续其余32段。
 
 - R940 已证明 [双分支无隙版](results/R940-two-Lipschitz-choices-force-roundness-even-at-double-curvature-and-fat-switch-sets.md) 两个局部Lipschitz候选形算子即迫整开片同球，含双饱和、重合和无内点正面积切换。续一般可测压力。
+
+- [C 的独立相链刚性回环](results/R940-a-rigid-twisted-return-band-links-the-exact-screw-strip-and-keeps-one-common-metric-on-two-positive-width-parts-of-a-closed-torus.md) 13个真姿位的刚回环与原共g螺带全时严格分开，初原带与回环双序R=.718有向封，初整D<7.12、两签与末跨弦>7.79558。两个正宽片均保真固定三Gram，两连接区仍需整谱/全时厚度。
