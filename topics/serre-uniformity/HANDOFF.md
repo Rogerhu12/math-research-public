@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：6e8be4fb9787182fc0bb3af00d4222203c604923。
+最近读过 README 的提交：c69de0436ecb23e3f619f28f16f4b58f481a998c。
 
 ## 近期已证明
+
+- [**R2119-a-small-total-height-and-a-uniform-collision-set-for-all-horizontal-theta-targets**](results/R2119-a-small-total-height-and-a-uniform-collision-set-for-all-horizontal-theta-targets.md) 已证明。固定 p 与任一保留极化，全部三十六标记在定向模曲线上的内部水平零点，按重数计的椭圆 j 总高度只有 O(p² log p)。对所有水平零点，若某个原本非零的标记约化后新消失，所有这类 q∤2p 的 log q 之和也仅 O(p² log p)，不依赖原曲线。特别包括光滑超椭圆目标约化到乘积的所有素数。
 
 - [**R2119-pairwise-gcd-heights-and-completely-split-finite-mass-for-all-free-marks**](results/R2119-pairwise-gcd-heights-and-completely-split-finite-mass-for-all-free-marks.md) 已证明。任意两不同偶标记的共同正赋值与共同无穷小量之和至多 δ_p H+O(p²√(H log p))，δ_p 一致趋零。若 H/(p⁴ log p)→∞，每个自由交换比值在整个双切域全分裂素数上的正质量为 (2+o(1))H，允许非整 j。对标记线性组合沿 j 取范数，再在单位根上作有限傅里叶反演得到平面方程高度界。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-uniform-small-height-of-every-horizontal-elliptic-parameter**](results/R2119-uniform-small-height-of-every-horizontal-elliptic-parameter.md) 已证明。所有水平 theta 零点的椭圆 j 值在 p 外整，每个 p 进赋值至少 −8p/(p−1)。高度一致为 O(p/log p)，对密度一的极化为 O_ε(p^{3/4+ε})，包括全部光滑超椭圆零点。其高度相对于原异常点均趋于零。
 
-- [**R2119-half-power-matching-after-removing-all-nonsplit-ordinary-products**](results/R2119-half-power-matching-after-removing-all-nonsplit-ordinary-products.md) 已证明。原双切域中至少 p^{1/2−o(1)} 个不同极化的新商匹配同样多不同素数，非全分裂处只有一个换位乘交换的分解群，完全没有非全分裂普通可分解纤维。非全分裂普通匹配必须超椭圆且 q≥p²/4。无穷处占固定高度比例时模 p 次幂秩亦保留。整与非整、极点任意多均有整数秩及素数匹配。
-
 ## 当前缺口和工作文件
 
-共同部分已计入特殊纤维的分支碰撞，但单个零值的超大额外重数仍可落在完全分裂的乘积素数上。低高度时误差也可大于主项。
+这只控制新增消失的素数及水平点处的交数总和。实际有理原点可能在例外素数处任意接近一个水平超椭圆目标。须把实际点的局部超额限制到这些已指定目标。
 
-利用同一范数给出各标记目标 j 值的总高度和碰撞素数去重界，再考查这些目标对固定标记评价的约束。继续从不同标记之间的符号关系降低低高度误差。
+在素于 2p 的光滑模曲线形式邻域中分解每个 theta 零值，将乘积分支的超额与超椭圆水平目标的逼近分开。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
