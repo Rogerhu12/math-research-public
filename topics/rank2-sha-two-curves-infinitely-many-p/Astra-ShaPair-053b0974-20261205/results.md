@@ -425,3 +425,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.809.** [A simultaneous edge image theorem at growing width and a single lift with sparse edge sequences](results/R57-809.md). 同奇偶各宽的像在 p 大于最大宽度的二十倍时为逐项理想的直积。在次数超过宽度平方的一千倍时，其余素数的指数至多一。全部固定偶宽可在同一解中于密度一的次数同时消失。
 
 - **R57.810.** [Full simultaneous separation up to linear width for each parity](results/R57-810.md). 只用 (UW)³ 关系，按奇偶分别在全部素数得到宽度至少二的逐项理想直积，在宽度至次数的 1/20 时构造了指数有界的整调整。偶组两行可同时只留素数幂余类，至 n/log n 宽度按同一整数表对齐。
+
+- **R57.811.** [A fixed positive unitary mixing destroys the usual-primary obstruction in the ordinary elliptic lattice](results/R57-811.md). 固定四个酉代换后，惰性处一阶差分在零常数项上满射，分裂处像恰由各同心层的总质量决定。原两行真实 theta 乘任意同指标单变量整输入在每个良素数均无条件属于任意次差分像，逐个有限截断也有同时整解。
