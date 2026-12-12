@@ -28,12 +28,12 @@ Run 48768247723, WORD=0, PART=waist, SECTION 0–3. Use `python scripts/r1942/so
 
 Independent initial checks use $(93,52,228)$ and final checks $(155,85,384)$ for the two radial counts and full-circle angular count. Waist and full two-jet seam errors were below $1.5\cdot10^{-12}$ at the final checks. The maximum position spread at the pole was zero. The following are sampled absolute maxima.
 
-| Section | Phase | Half chord | Shoulder radial | Mixed | Angular | Shoulder curvature | Worst disk Gram | Disk curvature |
+|Section|Phase|Half chord|Shoulder radial|Mixed|Angular|Shoulder curvature|Worst disk Gram|Disk curvature|
 |---|---|---|---|---|---|---|---|---|
-| 0 | 1/2 | .99999974 | .00152160 | .00154423 | .00146733 | 2.97197 | .00050971 | 2.20262 |
-| 1 | 1/8 | 1.24925077 | .00395682 | .00396145 | .00309336 | 3.15496 | .00161159 | 2.32538 |
-| 2 | 1/24 | 1.30443396 | .00176472 | .00160602 | .00149160 | 3.11210 | .00077096 | 2.36255 |
-| 3 | 1/2 | 1.00001041 | .00121306 | .00134818 | .00111821 | 3.11737 | .00039717 | 2.85241 |
+|0|1/2|.99999974|.00152160|.00154423|.00146733|2.97197|.00050971|2.20262|
+|1|1/8|1.24925077|.00395682|.00396145|.00309336|3.15496|.00161159|2.32538|
+|2|1/24|1.30443396|.00176472|.00160602|.00149160|3.11210|.00077096|2.36255|
+|3|1/2|1.00001041|.00121306|.00134818|.00111821|3.11737|.00039717|2.85241|
 
 The high-order half-phase fit has its mixed error peak at $(x,q)\simeq(1.14923,5.59596)$, well away from either join. It has also lost the desired curvature bound near the waist. Releasing the traces improves the largest metric discrepancy in each section relative to R1938, but even the smallest of these maxima exceeds .001. Independent time nodes of a fixed metric have not supplied an isometric path. The complete fields can also initialize a different problem in which one varies the common initial metric while keeping the same spatial joining constraints.
 

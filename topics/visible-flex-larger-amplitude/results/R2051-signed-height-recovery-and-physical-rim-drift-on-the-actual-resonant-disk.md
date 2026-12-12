@@ -18,12 +18,12 @@ On each prescribed material circle develop the horizontal angle derivative from 
 
 The mask is one on $.105\le r/R\le .86$ and zero for $r/R\le .035$ and at $r/R=1$. At each transition use the quintic smoothstep with zero first and second derivatives at its ends. Add the masked change from the original disk after subtracting its initial development discrepancy, which passed the $10^{-7}$ initial position guard. This preserves the complete original two-jet at both ends. Use the same true shoulder and reflected southern surface. The degree-three natural time spline interpolates all fitted control rows. Every readback differentiates the resulting Cartesian position, including the mask. The independent radial derivative uses a five-point stencil and the angular derivative uses the periodic FFT. The pole neighborhood itself retains the original position.
 
-| Boundary choice | Time knots | Readback radii disk/shoulder, angles | Readback times | Peak whole sphere, ppm | Peak interior disk, ppm | Peak shoulder, ppm |
+|Boundary choice|Time knots|Readback radii disk/shoulder, angles|Readback times|Peak whole sphere, ppm|Peak interior disk, ppm|Peak shoulder, ppm|
 |---|---:|---|---:|---:|---:|---:|
-| Fixed | 9 | 42/62, 120 | 17 | 674.889 | 619.571 | 10.672 |
-| Fixed | 9 | 67/96, 184 | 25 | 783.617 | 631.613 | 22.717 |
-| Variable | 17 | 42/62, 120 | 33 | 258541.316 | 656.849 | 25.869 |
-| Variable | 17 | 67/96, 184 | 49 | 257690.854 | 653.809 | 24.337 |
+|Fixed|9|42/62, 120|17|674.889|619.571|10.672|
+|Fixed|9|67/96, 184|25|783.617|631.613|22.717|
+|Variable|17|42/62, 120|33|258541.316|656.849|25.869|
+|Variable|17|67/96, 184|49|257690.854|653.809|24.337|
 
 Here interior means $.11<r/R<.85$. On the denser grids the starting cap peaks were 14.278 and 14.873 ppm on the corresponding time sets. The fixed-boundary reconstruction's whole peak occurs at $t=1/8$. The variable-boundary peak occurs at $t=13/48$. Both are on the measured ring $r/R=.939652$ within the outer connection. The largest unblended perimeter position changes are $.00007398$ and $.04987495$, while the largest uncorrected horizontal velocity periods are below $3.2\cdot10^{-15}$. A nearly zero positional period on every ring therefore coexists with a large radial strain. The free-boundary dense check has maximum absolute principal curvature 3.96353 and minimum upward disk normal component $.27455$. No new all-time reach bound follows from these samples.
 
@@ -33,12 +33,12 @@ The original nine-knot case produced eight stationary positive-time returns. The
 
 Run 48816981185 restores the incoming R2043 fine physical state, the R2047 parent producer and all fixed source coefficients. The 4121-byte additional producer `signed_disk.py` has SHA-256 `92330d3f2f1c9197a9f8dd12c9cab24bc0447b79556b9337f207f579446f9bee`. Extract the `SIGNED_SOURCE` here-document in the [tracked workflow](https://github.com/Rogerhu12/math-research-public/blob/ecf711297f607910a10f3e150ae0b156a728c3fa/.github/workflows/larger-6b811939-signed-darboux-on-the-woven-whole-sphere.yml). It uses both saved input state and literal sources checked by SHA-256.
 
-| Level | Job | Archive | Bytes | ZIP SHA-256 |
+|Level|Job|Archive|Bytes|ZIP SHA-256|
 |---|---:|---:|---:|---|
 | 0 | 150095192053 | 16538498049 | 16359 | `42a9213bc715f33b9aacc713dfdab285350a121415ce6934ba0aee5d372e0e4d` |
 | 1 | 150095192431 | 16538919434 | 41615 | `4c5d11f4796daaec4755a702b3bb0d8ef00d9da656d7e48474fe46c7e27aea55` |
 
-| Level | State bytes and SHA-256 | Report bytes and SHA-256 |
+|Level|State bytes and SHA-256|Report bytes and SHA-256|
 |---|---|---|
 | 0 | 4761, `8c5684c8cdb177e3727a3c1e5b6135fe735a7f45a9d2d24f72e864381bc6a8e1` | 43482, `57f89a73ccb5ba215bd457877358b8902ac86dadd7d5d515f1a0f79d021c3d71` |
 | 1 | 19889, `ca8d3f2900e38cb0aa26338002e153eca220a97da7b31980c27c0cc1528d9c73` | 91006, `746a9de3103ce7c18439efe809c0d56638bfccb36a33d4daeb228715a2ff2bb9` |

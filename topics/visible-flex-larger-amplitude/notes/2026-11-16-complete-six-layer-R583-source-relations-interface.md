@@ -6,11 +6,11 @@
 
 ## 1　完整交付身份
 
-| 角色 | topic内路径 | 字节数 | SHA-256 |
+|角色|topic内路径|字节数|SHA-256|
 |---|---|---:|---|
-| 新helper | computations/root_20261116_complete_six_layer_R583_source_relations.py | 17338 | 2a7c44446089d2136c096ffca73b8870a5b062f49f725515f5bafcb3fd40a77f |
-| 完整条件证明 | results/R600-complete-six-layer-R583-source-relations-and-exact-inverse.md | 18376 | 3613c2ae9255c6a4b2eae0a43e57387caa2c1a399957e07fc799ccc5dfe6d693 |
-| 本接口 | notes/2026-11-16-complete-six-layer-R583-source-relations-interface.md | 以发表实际字节为准 | 以发表manifest为准 |
+|新helper|computations/root_20261116_complete_six_layer_R583_source_relations.py|17338|2a7c44446089d2136c096ffca73b8870a5b062f49f725515f5bafcb3fd40a77f|
+|完整条件证明|results/R600-complete-six-layer-R583-source-relations-and-exact-inverse.md|18376|3613c2ae9255c6a4b2eae0a43e57387caa2c1a399957e07fc799ccc5dfe6d693|
+|本接口|notes/2026-11-16-complete-six-layer-R583-source-relations-interface.md|以发表实际字节为准|以发表manifest为准|
 
 原唯一模块依赖是 root_20261116_complete_named_source_and_root_statistics_relations.py，19120 B / 6f7cb8049e8b77b26964deb675e5868d6b374ac2e07c49b6517c8e51d7db0dad。新模块要求它位于新helper同一实际目录，普通非symlink，并核完整字节。原文件不修改，不通过改全局白名单或猴补把旧SHA冒新语义。
 
@@ -50,13 +50,13 @@ selected, relation = source_necessary_relation(
 
 参数合同：
 
-| 参数 | 类型／实际含义 |
+|参数|类型／实际含义|
 |---|---|
-| value | 调用者已按原来源reader选取的完整未编码scope；可以是该原对象中明确的完整子scope |
-| source_hashes | dict；调用者已核的实际basename→SHA映射，所有原公开及实际生成来源责任仍属于原caller |
-| computations | str；实际绝对源码目录，不用伪造旧路径替代本次HERE |
-| selected | 同一scope的原值或具名引用表示，不新增科学选择 |
-| relation | 新schema、完整同对象named tables、明确逆范围与原元数据声明 |
+|value|调用者已按原来源reader选取的完整未编码scope；可以是该原对象中明确的完整子scope|
+|source_hashes|dict；调用者已核的实际basename→SHA映射，所有原公开及实际生成来源责任仍属于原caller|
+|computations|str；实际绝对源码目录，不用伪造旧路径替代本次HERE|
+|selected|同一scope的原值或具名引用表示，不新增科学选择|
+|relation|新schema、完整同对象named tables、明确逆范围与原元数据声明|
 
 函数要求 GITHUB_ACTIONS=true、仓库为 Rogerhu12/math-research-public，核原R588完整代码后才处理元数据。其源身份核对不是新增数值gate；没有调用科学模块或运行器。
 
@@ -78,16 +78,16 @@ selected_catalogues, relation = root_catalogue_relation(
 
 original_catalogues必须为dict；其八个已声明角色仍为：
 
-| catalogue | 原责任／本件处理 |
+|catalogue|原责任／本件处理|
 |---|---|
-| root_statistics | 原R550/R561/R564/R572 section/path/last，全部仍原方法 |
-| root_finite_word_cache | 原有限词缓存统计保原值 |
-| owner_compilation | 原外层编译记录，内部真实R583 compile binding可进入新明确分支 |
-| root_cache_compile_binding | 实际binding按真实schema处理 |
-| root_finite_word_cache_source_preparation | 实际来源准备binding按真实schema处理 |
-| root_finite_word_cache_source_binding | 仅此角色额外识别actual_file/actual_binding完整包装 |
-| root_finite_word_cache_compiler_installation | 实际installed binding按真实schema处理 |
-| physical_source_input_binding | 原物理来源记录方法不变 |
+|root_statistics|原R550/R561/R564/R572 section/path/last，全部仍原方法|
+|root_finite_word_cache|原有限词缓存统计保原值|
+|owner_compilation|原外层编译记录，内部真实R583 compile binding可进入新明确分支|
+|root_cache_compile_binding|实际binding按真实schema处理|
+|root_finite_word_cache_source_preparation|实际来源准备binding按真实schema处理|
+|root_finite_word_cache_source_binding|仅此角色额外识别actual_file/actual_binding完整包装|
+|root_finite_word_cache_compiler_installation|实际installed binding按真实schema处理|
+|physical_source_input_binding|原物理来源记录方法不变|
 
 当前调用点应仍在原八catalogue收全后、其原外层column table形成前。不能只传入一个被挑选的“成功子catalogue”，然后把该结果标完整。
 
@@ -99,14 +99,14 @@ original_catalogues必须为dict；其八个已声明角色仍为：
 
 六族名称固定，不由任意数据动态创建：
 
-| 族 | 精确触发成员 |
+|族|精确触发成员|
 |---|---|
-| R583_complete_source_binding | 两个明确R583 schema之一 |
-| R583_complete_loop_mode_contract | 该binding内actual_loop_mode_source_contract为dict |
-| R583_complete_original_and_derived_kernel_identity | complete_R564_kernel_original_and_derived为dict |
-| R583_complete_compiler_function_identity | actual_compiler_function_source或original_compiler_function_source为dict |
-| R583_complete_component_plan_identity | source_plan为dict |
-| R583_complete_owner_source_binding_wrapper | 上节指定catalogue内的真实R583 actual_binding包装 |
+|R583_complete_source_binding|两个明确R583 schema之一|
+|R583_complete_loop_mode_contract|该binding内actual_loop_mode_source_contract为dict|
+|R583_complete_original_and_derived_kernel_identity|complete_R564_kernel_original_and_derived为dict|
+|R583_complete_compiler_function_identity|actual_compiler_function_source或original_compiler_function_source为dict|
+|R583_complete_component_plan_identity|source_plan为dict|
+|R583_complete_owner_source_binding_wrapper|上节指定catalogue内的真实R583 actual_binding包装|
 
 每个族保存**完整原字典**，不只保存SHA或已知几列。显示行中的子引用也均能从同正文完整表还原。原key不存在与key值为null严格区分，键序和列表序保留。某个已命名值类型不合时原样保留，不补默认值。
 

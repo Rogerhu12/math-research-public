@@ -26,7 +26,7 @@ R580 已发布于 `e7cc70fcb8bf6a4f5f6950c18bff203407bc7a2c`。本次 R576 祖�
 
 关键保持的原公开源如下。表内 SHA 均是完整文件 SHA-256，不是 Git blob ID 或科学结果身份。
 
-| 来源 | 文件 | bytes | SHA-256 |
+|来源|文件|bytes|SHA-256|
 |---|---|---:|---|
 | R580 | `geometry_20261116_same_evaluation_analytic_angle_projection.py` | 35149 | `0abe4629415a0e9219a50cf248f30bdceb9819b4338189b811101bdadf3d543f` |
 | R575 | `geometry_20261116_same_evaluation_full_angle_projection_defect.py` | 24673 | `d2cfc1e35509486dd77f5f2ae4aecba3c0527b2e16b910be69540a73f3c2d6b7` |
@@ -37,7 +37,7 @@ R580 已发布于 `e7cc70fcb8bf6a4f5f6950c18bff203407bc7a2c`。本次 R576 祖�
 
 新的公开执行／入口五件：
 
-| 角色 | 仓库路径或 basename | bytes | SHA-256 |
+|角色|仓库路径或 basename|bytes|SHA-256|
 |---|---|---:|---|
 | 题 computations 内公开 composer | `root_20261116_request243_sampling_refinement_composition.py` | 80370 | `63df678f3866da6ab72b22a24312d0e632451905121766a736297f43be49d547` |
 | 题 computations 内公开 entry | `root_20261116_request243_actual_source_entry.py` | 38245 | `a551b0db301a3d3503833a9bcc068da79087a0f3cae3373d34c373961ea71a5b` |
@@ -51,7 +51,7 @@ R580 已发布于 `e7cc70fcb8bf6a4f5f6950c18bff203407bc7a2c`。本次 R576 祖�
 
 七个输出均有独立新名和真实 SHA。对应的七个 R576 基线全文、每个 replacement 的 before／after／精确次数及输出全文 SHA 都在新 plan 内。plan 使用 54 个具名 literal patch；各 view 按其 applications 的原顺序应用。没有执行动态 Python patch，也没有同名覆盖旧科学文件。
 
-| 角色 | 实际 Actions 生成文件 | bytes | SHA-256 |
+|角色|实际 Actions 生成文件|bytes|SHA-256|
 |---|---|---:|---|
 | same-C evidence | `geometry_20261116_request243_same_C_analytic_projection_metric_evidence.py` | 89475 | `fbf1746c5b5f66d9c49a6b6ed512cc9f2cae4ac5fb9870ec1f3d5249a161d057` |
 | 联合 owned roles | `geometry_20261116_request243_owned_roles.py` | 25776 | `b60c072ddce6eff41fa9df503d3a06bb79190e7ab79238a538a4d1f0e1ad39a9` |
@@ -313,18 +313,18 @@ same-C 原八阶段的每个原必要body仍独立完整读取；合并摘要保
 
 same-C 具体资源对象逐结构未改，供实际调用复核如下：
 
-| 范围 | 原明确值 |
+|范围|原明确值|
 |---|---|
-| head精度与积分 | precision_bits384；absolute_bits128；relative_bits112；guard_bits8；evaluation_limit100000 |
-| head cover | value_width_bits32；max_depth48；query_depth16；max_panels400000；max_query_nodes400000；budget1650s |
-| head owned | complete_phase1800s；cut_readout120s；shutdown30s；free2147483648B |
-| 最后测量与close | 原900s reserve；每child shutdown30s；free2147483648B |
-| 单 metric／comparison | metric240s；comparison120s；metadata reader cap300s |
-| 单 measurement | 300s；interval_bits256；sqrt_bits128；angular initial depth2；max_depth20；max_cells100000 |
-| measurement政策 | width_goal1/100000000；metric_reference_eta1/1000000；max_inverse_steps80；max_phase_query_cells100000 |
-| same-C live query | precision256；absolute128；relative128；guard8；evaluation_limit200000；value_width80；integral_depth40；inverse_depth40；max_panels100000；max_nodes200000；budget900s |
-| 实际有限 t 网格 | 原三个level subdivisions4／8／16；原四prefix witness，coordinate1/2，q为0、1/4及两反射 |
-| 本次唯一新增诊断政策 | 物理角 half-width cap1/256；完整Taylor阶数24；其余M/N/precision/budget从实际R575继承 |
+|head精度与积分|precision_bits384；absolute_bits128；relative_bits112；guard_bits8；evaluation_limit100000|
+|head cover|value_width_bits32；max_depth48；query_depth16；max_panels400000；max_query_nodes400000；budget1650s|
+|head owned|complete_phase1800s；cut_readout120s；shutdown30s；free2147483648B|
+|最后测量与close|原900s reserve；每child shutdown30s；free2147483648B|
+|单 metric／comparison|metric240s；comparison120s；metadata reader cap300s|
+|单 measurement|300s；interval_bits256；sqrt_bits128；angular initial depth2；max_depth20；max_cells100000|
+|measurement政策|width_goal1/100000000；metric_reference_eta1/1000000；max_inverse_steps80；max_phase_query_cells100000|
+|same-C live query|precision256；absolute128；relative128；guard8；evaluation_limit200000；value_width80；integral_depth40；inverse_depth40；max_panels100000；max_nodes200000；budget900s|
+|实际有限 t 网格|原三个level subdivisions4／8／16；原四prefix witness，coordinate1/2，q为0、1/4及两反射|
+|本次唯一新增诊断政策|物理角 half-width cap1/256；完整Taylor阶数24；其余M/N/precision/budget从实际R575继承|
 
 same-C runner的 `invoke` 取实际剩余原钟和声明cap的较小值；非measurementrole保原900s余量，measurementrole按原可用时间。每role只启动一次；没有内部失败重开原clock或自动重试科学。前一ownedtree不quiet、missingactualfield、head不完整、firstB缺失、资源余量不足或未知来源都使用原准确not-started/partial原因。没有因为新增R580诊断可选而绕过必要来源，也没有因R580未付截断其他原合法场。
 

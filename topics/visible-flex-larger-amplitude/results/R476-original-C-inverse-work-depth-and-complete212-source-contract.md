@@ -11,7 +11,7 @@
 
 request212沿完整已发布205链，唯一科学控制差异是：
 
-| 字段 | 完整原205值 | 本次212值 | 性质 |
+|字段|完整原205值|本次212值|性质|
 |---|---:|---:|---|
 | `native_sampling.parameters.sample_inverse_depth` | 24 | 2 | 每个原候选闭panel的逆像工作深度 |
 | `sample_value_bits` | 32 | 32 | 原相对全宽工作目标，不是接受条件 |
@@ -64,7 +64,7 @@ $$
 
 为避免重复刊出近97KB的完整合同，212刊一个小outer及标准库composition源。两个原件必须逐字绑定：
 
-| 原件 | bytes | SHA256 |
+|原件|bytes|SHA256|
 |---|---:|---|
 | `notes/current-C-actual202-accurate-ten-closed-geometry205-request.json` | 97406 | `06ae0670329d38b77448ef43f54021da3c5eb2575e9e7a290cec6b2968c1f6c4` |
 | `.github/workflows/visible-current-C-actual202-accurate-ten-closed-geometry205.yml` | 95760 | `726d97e1aada5d34ddfa949753ce59c6909122d3de8c39bd5a2160fdb8712c36` |
@@ -138,19 +138,19 @@ python root_20261116_actual202_sampling_scope_two_phase_necessary_readout.py
 
 ## 476.7 一份原钟、七个原必要scope与清理
 
-| 项目 | 原样合同 |
+|项目|原样合同|
 |---|---|
-| job硬上限 | 360分钟 |
-| namespace科学资源计划 | 18900秒 |
-| 原读回预留 | 2700秒 |
-| sampler linear声明预算 | 14400秒、25,000,000 panels |
-| sampler point声明预算 | 1800秒、1,000,000 attempts |
-| sampling后未来BVP预留 | 3600秒 |
-| 原BVP最大进程预算 | 7200秒，再按真实剩余裁剪 |
-| precision / Taylor / defect | 256bit / 24 / 12 |
-| linear depth / norm | 32 / 1/4 |
-| cache / free disk reserve | 65536 / 2GiB |
-| representative最高精度 | 4096bit |
+|job硬上限|360分钟|
+|namespace科学资源计划|18900秒|
+|原读回预留|2700秒|
+|sampler linear声明预算|14400秒、25,000,000 panels|
+|sampler point声明预算|1800秒、1,000,000 attempts|
+|sampling后未来BVP预留|3600秒|
+|原BVP最大进程预算|7200秒，再按真实剩余裁剪|
+|precision / Taylor / defect|256bit / 24 / 12|
+|linear depth / norm|32 / 1/4|
+|cache / free disk reserve|65536 / 2GiB|
+|representative最高精度|4096bit|
 
 原阶段资源会受真实namespace剩余裁剪。sampling内部phase计时仍不包含其输入绑定/runtime setup；原namespace资源计划不是此前所有stage的新增绝对kill钟。真正BVP/闭面owner的原绝对期限、TERM→KILL、wait/reap和quiet语义保留。composition不重开科学钟，也不把残余预算不足变成数学域拒绝。
 
@@ -164,7 +164,7 @@ python root_20261116_actual202_sampling_scope_two_phase_necessary_readout.py
 
 ## 476.8 最终发表文件及复核范围
 
-| 文件 | bytes | SHA256 |
+|文件|bytes|SHA256|
 |---|---:|---|
 | `computations/root_20261116_request212_sampling_work_composition.py` | 14847 | `d98e01cab681471a532194e6a02622bc3cdd3ee655bcbec22caa8df77b790d67` |
 | `computations/root_20261116_current_C_sampling_scope_necessary_readout.py` | 55606 | `47d7ec771331f417dffb783a79e02d1ae9720e9ad0a699a72c37cf3031718cb2` |

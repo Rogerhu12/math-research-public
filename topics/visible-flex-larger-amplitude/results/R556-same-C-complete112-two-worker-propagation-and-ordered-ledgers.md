@@ -20,13 +20,13 @@ geometry_20261116_current_C_two_worker_joint_gzip_radial_sampling.py，73294 B /
 
 没有修改的实际数学核如下。
 
-| 对象 | 完整来源 SHA256 | 本次用途 |
+|对象|完整来源 SHA256|本次用途|
 |---|---|---|
-| 原同C全源与 scalar runtime f12f | f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df | 同一原 C、全部原分支、Piece.range、原 Journal |
-| 正端点实角传播 c2f | c2f515aa276890da63871fe0e9e1440775950d4985465457e9d6025976d914c8 | initial_column、GeometryCache、advance_candidate、原完整 pending |
-| 正端点运算 | 91dd207bc20a87a36e2d4bc13e1b88a14333b67cf47ec048f85e8d46500822ff | 原正性条件和完整 log、sqrt、倒数外包 |
-| 联合数值代表形成 | 24c7681c75d5615bcfbfa7b14cdf0155a858bf09578f856433313408b6a16e97 | 全112合法后原 momentum_rows 调用 |
-| 完整 JSONL gzip 核 | d07d1844aaf54b5aaea550a1c0d8aea63b9306f9ce44f66bd0b1e18aa3e40089 | 每完整原行一个 gzip member；stored/decoded分账 |
+|原同C全源与 scalar runtime f12f|f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df|同一原 C、全部原分支、Piece.range、原 Journal|
+|正端点实角传播 c2f|c2f515aa276890da63871fe0e9e1440775950d4985465457e9d6025976d914c8|initial_column、GeometryCache、advance_candidate、原完整 pending|
+|正端点运算|91dd207bc20a87a36e2d4bc13e1b88a14333b67cf47ec048f85e8d46500822ff|原正性条件和完整 log、sqrt、倒数外包|
+|联合数值代表形成|24c7681c75d5615bcfbfa7b14cdf0155a858bf09578f856433313408b6a16e97|全112合法后原 momentum_rows 调用|
+|完整 JSONL gzip 核|d07d1844aaf54b5aaea550a1c0d8aea63b9306f9ce44f66bd0b1e18aa3e40089|每完整原行一个 gzip member；stored/decoded分账|
 
 R380证明仍按原 kernel 的8a51036fd130c80365284c2e4678c3aa765d177471b4d16df0f4c85add016fa9绑定；R312深端族及R357原取向单位行证明仍由原 load_runtime/bind_inputs 核对。本文只证明新的有限调度、输入传递和账本重定位，不重证这些原方程。
 
@@ -132,15 +132,15 @@ $$
 
 源码只重定位明确具名的地址，不对任意整数做猜测：
 
-| 字段 | 加的流偏移 |
+|字段|加的流偏移|
 |---|---|
-| coefficient_row，包括seed内同名地址 | coefficient-boxes |
-| prepared_panel_row | far-accepted-panels |
-| panel_commit_row | far-panel-commits |
-| complete_step_rows、uncommitted_written_step_span | far-accepted-panels |
-| complete_far_tube_rows、committed_far_tube_rows、uncommitted_written_far_span、prepared_far_rows、far_contribution_span | far-complete-tubes |
-| complete_panel_commit_rows | far-panel-commits |
-| complete_far_leaf_coverage_rows、complete_original_leaf_coverage_rows | far-inverse-leaf-coverage |
+|coefficient_row，包括seed内同名地址|coefficient-boxes|
+|prepared_panel_row|far-accepted-panels|
+|panel_commit_row|far-panel-commits|
+|complete_step_rows、uncommitted_written_step_span|far-accepted-panels|
+|complete_far_tube_rows、committed_far_tube_rows、uncommitted_written_far_span、prepared_far_rows、far_contribution_span|far-complete-tubes|
+|complete_panel_commit_rows|far-panel-commits|
+|complete_far_leaf_coverage_rows、complete_original_leaf_coverage_rows|far-inverse-leaf-coverage|
 
 原source panel row、source piece、possible leaf row、transaction_index、mode index、准确有理端点、完整角/幅度值以及因子数学链hash均不平移。它们不是此本地账本的地址。
 

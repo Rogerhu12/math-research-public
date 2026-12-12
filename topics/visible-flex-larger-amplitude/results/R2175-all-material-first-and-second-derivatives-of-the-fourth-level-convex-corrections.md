@@ -10,12 +10,12 @@ The table gives upper bounds for the largest absolute Cartesian component of eac
 
 | R2146 candidate | Chart | $rr$ | $rq$ | $qq$ |
 |---|---|---:|---:|---:|
-| Step 1 | Shoulder | .00004286 | .00009795 | .00077056 |
-| Step 2 | Shoulder | .00004659 | .00010701 | .00084078 |
-| Step 4 | Shoulder | .00005111 | .00010364 | .00081348 |
-| Step 1 | Disk | .00053957 | .00004439 | .00001472 |
-| Step 2 | Disk | .00060587 | .00004210 | .00001747 |
-| Step 4 | Disk | .00152462 | .00005377 | .00002163 |
+|Step 1|Shoulder|.00004286|.00009795|.00077056|
+|Step 2|Shoulder|.00004659|.00010701|.00084078|
+|Step 4|Shoulder|.00005111|.00010364|.00081348|
+|Step 1|Disk|.00053957|.00004439|.00001472|
+|Step 2|Disk|.00060587|.00004210|.00001747|
+|Step 4|Disk|.00152462|.00005377|.00002163|
 
 ## Certified positions and signed material boxes
 
@@ -42,7 +42,7 @@ The initial correction vanishes, so both quotient displacement bounds of R2151 l
 
 [Public run 48880293674](https://github.com/Rogerhu12/math-research-public/actions/runs/48880293674) · [pinned workflow with all derivative formulas](https://github.com/Rogerhu12/math-research-public/blob/c3dc18d2b46e1adb463b90cc393e62f88e387499/.github/workflows/larger-6b811939-enclose-fourth-corrections-for-the-full-normal-tube.yml)
 
-| Section | Saved step | Chart | Artifact ID | SHA-256 of the NPZ inside |
+|Section|Saved step|Chart|Artifact ID|SHA-256 of the NPZ inside|
 |---:|---:|---|---:|---|
 | 0 | 1 | Shoulder | 16571807263 | `2a2c96be4c47de50cbc7dd1717fdc10b3bf351230db40fc58cf01fccd6ff440b` |
 | 1 | 1 | Disk | 16570448853 | `80e2c9aedf965b644b4b4439c536e556a500293b6d831f5e68d6ed3edf644806` |

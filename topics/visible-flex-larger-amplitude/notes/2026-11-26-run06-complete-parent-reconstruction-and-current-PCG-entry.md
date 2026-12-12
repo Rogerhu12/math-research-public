@@ -18,20 +18,20 @@
 
 [全对象对应元数据](../computations/resume-20261126-run06-bootstrap-twelve-object-correspondence.json)给准确原queue blob939929d、93272B及SHA86c0bfbf、每个完整原/新对象SHA与上游02来源。根独立读取已知小于100KB的该blob，逐JSON值比较全部十二对象：仅`id`、`scope`与新增`reconstruction_source`有变化，`script`、全部args、父输入、output、summary、cleanup和原`reconstruction_origin`全部相同。没有只比较数量或参数子集。
 
-| 新queue索引 | 原04实际阶段 | 完整步骤 |
+|新queue索引|原04实际阶段|完整步骤|
 |---|---:|---|
-| 0 | 29 | 全witness manifest整理 |
-| 1 | 30 | R671完整角目标与实际μ |
-| 2 | 31 | 原v3完整角续算 |
-| 3 | 32 | R684完整新physical mean目标 |
-| 4 | 33 | R688原face PCG |
-| 5 | 34 | 完整幅度观察 |
-| 6 | 35 | 原幅度保护首入口及其实际失败责任 |
-| 7 | 36 | 完整v2幅度保护 |
-| 8 | 37 | 原固定deep scalar准备 |
-| 9 | 38 | 完整deep scalar首方向 |
-| 10 | 39 | 完整原SO3 actual profile |
-| 11 | 40 | 完整SO3内部可行父恢复 |
+|0|29|全witness manifest整理|
+|1|30|R671完整角目标与实际μ|
+|2|31|原v3完整角续算|
+|3|32|R684完整新physical mean目标|
+|4|33|R688原face PCG|
+|5|34|完整幅度观察|
+|6|35|原幅度保护首入口及其实际失败责任|
+|7|36|完整v2幅度保护|
+|8|37|原固定deep scalar准备|
+|9|38|完整deep scalar首方向|
+|10|39|完整原SO3 actual profile|
+|11|40|完整SO3内部可行父恢复|
 
 第35阶段的既有失败路径没有因结果已知而被删；其恢复依赖及原continue策略完整保留。本次重建是获得当前runner可实际读的输入，不重复登记旧结论，不预称逐字与旧run相同。
 
@@ -49,7 +49,7 @@
 
 ## 6. 完整提交文件
 
-| 文件 | UTF8字节 | SHA256 |
+|文件|UTF8字节|SHA256|
 |---|---:|---|
 | `scripts/resume_20261126/public_actions_controller_parallel06_compact_metadata.py` | 19006 | `acff1a861a5e080fc014627b8021ff40c4fa9848e36ebfec91c4e5b49e1b256f` |
 | `computations/resume-20261126-actions-request-06.json` | 2860 | `7c3772c745bd1349d735aef42b344fe42f48a00b5a41ffdc3d47be68a3189700` |

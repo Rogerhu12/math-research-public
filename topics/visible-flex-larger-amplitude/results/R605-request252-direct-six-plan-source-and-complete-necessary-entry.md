@@ -42,15 +42,15 @@ $$
 
 生成顺序是 owner、system、qr、pipeline、call、worker、client、fulldn、runner、reader。上游来源改变向下游 source table、basename、schema、固定SHA、实际import/argv及准备receipt一并传递。owner本身核当前252准备目录、request_number、真实complete record和同run/commit，不能只换最终reader却继续读244目录。
 
-| 角色 | 实际职责 | 本次变化 |
+|角色|实际职责|本次变化|
 |---|---|---|
-| owner | 当前 H 的真实128 owner、编译安装与后续完整组件 | 当前来源tuple、252准备目录及原R583完整绑定 |
-| system / qr | 原current576系统与QR链 | 当前真实owner依赖；数学正文保持 |
-| pipeline | 同call组件、投影模型与receipt组合 | 当前来源tuple/schema和桥接来源 |
-| call / worker / client | 原协议、当前H、完整调用与返回 | 当前模块basename及真实来源闭包 |
-| fulldn | 原full112 prefix、J/R273、FD、fullDN及末审计 | 当前真实client/模块来源；原门保持 |
-| runner | 原恢复、19200钟、ownership、quiet、cleanup | 当前来源/请求/namespace |
-| reader | 原科学必要选择、全部统计目录 | R600具名关系；整正文严格变小才选 |
+|owner|当前 H 的真实128 owner、编译安装与后续完整组件|当前来源tuple、252准备目录及原R583完整绑定|
+|system / qr|原current576系统与QR链|当前真实owner依赖；数学正文保持|
+|pipeline|同call组件、投影模型与receipt组合|当前来源tuple/schema和桥接来源|
+|call / worker / client|原协议、当前H、完整调用与返回|当前模块basename及真实来源闭包|
+|fulldn|原full112 prefix、J/R273、FD、fullDN及末审计|当前真实client/模块来源；原门保持|
+|runner|原恢复、19200钟、ownership、quiet、cleanup|当前来源/请求/namespace|
+|reader|原科学必要选择、全部统计目录|R600具名关系；整正文严格变小才选|
 
 两个R583 CPP输出保持已刊原字节：primal28149B/dc8a2394…，trace36388B/37e54b04…。原compiler来自真实R583绑定。完整24编译依赖、kernel identity、五祖先绑定、八路径全部17计数/full last与unknown字段保留。完整public/generated map及每个实际输出均由本job形成；未形成项保留原not_generated后缀。
 
@@ -124,18 +124,18 @@ R583只在四个原完整内循环入口观察实际线程rounding mode。原五
 
 本条沿原248已声明策略，不再改任何资源整数：
 
-| 范围 | 原合同 |
+|范围|原合同|
 |---|---|
-| 全科学钟 | 19200秒，一个绝对deadline |
-| job / science step | 350分钟 / 320分钟 |
-| owner | 12000秒cap，裁真实剩余 |
-| replay | owner内预留1200秒 |
-| 后继stage | 8000秒cap，属于owner后续阶段 |
-| boundary / endpoint | 各600秒cap |
-| audit | 1800秒cap |
-| 读回/清理预留 | 120秒 |
-| factor cap | 19200秒，仍裁同一剩余 |
-| 启动空间 / resource stop | 64GiB / 2GiB |
+|全科学钟|19200秒，一个绝对deadline|
+|job / science step|350分钟 / 320分钟|
+|owner|12000秒cap，裁真实剩余|
+|replay|owner内预留1200秒|
+|后继stage|8000秒cap，属于owner后续阶段|
+|boundary / endpoint|各600秒cap|
+|audit|1800秒cap|
+|读回/清理预留|120秒|
+|factor cap|19200秒，仍裁同一剩余|
+|启动空间 / resource stop|64GiB / 2GiB|
 
 初始输入恢复位于原科学钟前；clock在原rule sync及首native工厂前建立。source-only准备不创建或重启科学钟，job上限仍计其实际耗时。新H不重新取得19200秒；局部cap不是可相加的独立额度或完成承诺。原最多18未缓存protocol calls的容量声明也不证明全部raw必fit。
 

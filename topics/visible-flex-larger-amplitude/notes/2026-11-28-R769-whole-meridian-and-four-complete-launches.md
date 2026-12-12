@@ -16,11 +16,11 @@
 
 原四独立进程为normalized-.5、normalized-1、shoot-.30、shoot-.42，均用同R764零相完整11图g。每一层先读取完整参考几何13相并独立留报告，再在7正/零主相做原whole-free三Cartesian物理求解与6个中相独查；中央/两预带/两完整标准roll/两帽三图全覆盖，固定握mask保留。三层全部执行，不因第一层参考已不等距而删层。
 
-| 原层 | 拟合角/径 | 积分阶 | 修正角/径 | nfev/LSMR | 独查角/径 |
+|原层|拟合角/径|积分阶|修正角/径|nfev/LSMR|独查角/径|
 |---:|---|---:|---|---|---|
-| 0 | 24/6 | 16 | 6/3 | 12/12 | 64/12 |
-| 1 | 40/9 | 24 | 12/6 | 20/16 | 96/18 |
-| 2 | 64/12 | 32 | 24/12 | 30/20 | 144/26 |
+|0|24/6|16|6/3|12/12|64/12|
+|1|40/9|24|12/6|20/16|96/18|
+|2|64/12|32|24/12|30/20|144/26|
 
 真正整圈根控96/192/384，加原真实转角断点和反射，全圈midpoint独查；S²原控界±18，每根原72nfev及两个144nfev候选完整保留。所有控制数组/逐根记录完整runner留存并给全words哈希，原全场最终会受whole-free修正，不能继续假定其gvv或参考held准确。严格的强C²全时间、整g收敛、正相嵌入/全reach、刚体商及mesh交付仍独立欠账，本任务返回有限报告不等于完成课题。
 
@@ -28,15 +28,15 @@
 
 完整[15源及原参数清单](../computations/r769-complete-normalized-and-shot-meridian-launch-inventory.json)保每件path/bytes/SHA256/Git、三层/四支/全部原相与未来actual空项，父版本43914b1da832b13ffc65f9f3074446217fc065b9。ROOT全文读完新proof及所有物理/求解/控制源；旧父按完整当前身份保留。新文件身份如下。
 
-| 路径 | bytes | SHA256 | Git blob |
+|路径|bytes|SHA256|Git blob|
 |---|---:|---|---|
-| scripts/resume_20261126/r769_closed_turn_redistribution_and_complete_rolls.py | 9715 | 5cce0c30754b3d7be84fb4f99c4c099c56c1a869b653686f02d74939bbe5ddb2 | c0129e5322cdb3f462f11173a607da1d6e0fefaa |
-| scripts/resume_20261126/r769_full_unit_meridian_shooting.py | 8423 | 2d79955e1d45819e3d20f9a377f88a5404dd5cf3a125bd53e81bcb1e9211a017 | 0a3c50cb136bd13ab3d16a7361bccef3d3d4beb2 |
-| scripts/resume_20261126/solve_r769_complete_meridian_spheres.py | 10502 | a37c0d937de63290392eb753f3d9094c0c32449e8cbf808ee55abc6fe36ca1eb | 31b164c4df23ef1cd6e74d032278f290a782a6a0 |
-| scripts/resume_20261126/run_r769_all_complete_meridian_fits.py | 12659 | a165f813bd27b93124bf1b0507722ca3b17fa1c5f9a823365e49de59acc2fec1 | 56105cea9bc89f6b8db9830f60cef76a7f818fd7 |
-| .github/workflows/visible-larger-r769-whole-sphere-unit-meridians.yml | 4148 | 067b74c3855cddd1663dfa599fa502f935e19a60e7d24d49bae5593bd6952402 | b96ff974fbaa08cd0d28da8382acb9343eea7641 |
-| results/R769-closed-curvature-redistribution-and-complete-unit-meridians.md | 21062 | 6e6a6830258aa98d300a84106361272d31a294803526ece90cd309cfe81dc74e | faf4e53983632e45cd9eaa1df3d065f4adc24531 |
-| computations/r769-complete-normalized-and-shot-meridian-launch-inventory.json | 7964 | a05544bf4a1911f4c00a6a47dfb001d664a13df94b8b2477845be7fba8cdc45b | cfb5da1cacd121d7ca64e34c7fe38899875f342d |
+|scripts/resume_20261126/r769_closed_turn_redistribution_and_complete_rolls.py|9715|5cce0c30754b3d7be84fb4f99c4c099c56c1a869b653686f02d74939bbe5ddb2|c0129e5322cdb3f462f11173a607da1d6e0fefaa|
+|scripts/resume_20261126/r769_full_unit_meridian_shooting.py|8423|2d79955e1d45819e3d20f9a377f88a5404dd5cf3a125bd53e81bcb1e9211a017|0a3c50cb136bd13ab3d16a7361bccef3d3d4beb2|
+|scripts/resume_20261126/solve_r769_complete_meridian_spheres.py|10502|a37c0d937de63290392eb753f3d9094c0c32449e8cbf808ee55abc6fe36ca1eb|31b164c4df23ef1cd6e74d032278f290a782a6a0|
+|scripts/resume_20261126/run_r769_all_complete_meridian_fits.py|12659|a165f813bd27b93124bf1b0507722ca3b17fa1c5f9a823365e49de59acc2fec1|56105cea9bc89f6b8db9830f60cef76a7f818fd7|
+|.github/workflows/visible-larger-r769-whole-sphere-unit-meridians.yml|4148|067b74c3855cddd1663dfa599fa502f935e19a60e7d24d49bae5593bd6952402|b96ff974fbaa08cd0d28da8382acb9343eea7641|
+|results/R769-closed-curvature-redistribution-and-complete-unit-meridians.md|21062|6e6a6830258aa98d300a84106361272d31a294803526ece90cd309cfe81dc74e|faf4e53983632e45cd9eaa1df3d065f4adc24531|
+|computations/r769-complete-normalized-and-shot-meridian-launch-inventory.json|7964|a05544bf4a1911f4c00a6a47dfb001d664a13df94b8b2477845be7fba8cdc45b|cfb5da1cacd121d7ca64e34c7fe38899875f342d|
 
 公开ubuntu-latest4CPU/16GB，每进程一数值线程；Python3.12、numpy2.2.6、scipy1.15.3，355min公共原资源上限。工作流触发时固定15科学/控制源；规则工作树另以2700s真实pull推进，双README有变立即遵守。原所有自然返回后输出24独立完整逻辑报告和index，普通push遇NFF立即真实rebase直到成功。仅严格完整源/参数/逻辑报告/整身份入Git，原raw不上传。实际run、冻结身份、退出与读数待真实返回，未把本发布写成已测成功。
 

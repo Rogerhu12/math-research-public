@@ -25,13 +25,13 @@ The finite Cartesian surface uses the trigonometric interpolants in \(q\) of \(F
 
 **Actual Cartesian return.** The node audit differentiates the finite Cartesian surface in \(q\). The second grid evaluates the quintic and its first two radial derivatives at every cell midpoint, with its angular grid shifted by half a mesh interval. Both use the principal curvatures of the actual Cartesian first and second forms. The reported metric error is the spectral norm after whitening by \(\mathrm{diag}(1,r^{-1})\).
 
-| Angular nodes | Shoulder cells | Node Gram maximum | Shifted midpoint Gram maximum |
+|Angular nodes|Shoulder cells|Node Gram maximum|Shifted midpoint Gram maximum|
 |---:|---:|---:|---:|
-| 256 | 512 | \(5.037\,10^{-4}\) | \(1.759\,10^{-4}\) |
-| 512 | 1024 | \(2.786\,10^{-5}\) | \(2.907\,10^{-5}\) |
-| 1024 | 2048 | \(1.500\,10^{-6}\) | \(1.664\,10^{-6}\) |
-| 2048 | 4096 | \(3.240\,10^{-8}\) | \(3.206\,10^{-8}\) |
-| 4096 | 8192 | \(2.016\,10^{-9}\) | \(2.012\,10^{-9}\) |
+|256|512|\(5.037\,10^{-4}\)|\(1.759\,10^{-4}\)|
+|512|1024|\(2.786\,10^{-5}\)|\(2.907\,10^{-5}\)|
+|1024|2048|\(1.500\,10^{-6}\)|\(1.664\,10^{-6}\)|
+|2048|4096|\(3.240\,10^{-8}\)|\(3.206\,10^{-8}\)|
+|4096|8192|\(2.016\,10^{-9}\)|\(2.012\,10^{-9}\)|
 
 At 4096 the combined grids found \(\max |\kappa_i|<3.25204\), \(\min F\cdot\nu>.32278\) and \(\max |F|<1.39267\). These are sampled quantities. The observed width of the containing ball is below 2.78534. A future closed body preserving this curvature scale needs \(D\lesssim 10/3.25204\approx3.075\) for the local thickness budget.
 
@@ -47,12 +47,12 @@ Run `python computations/199e704e_north_shoulder.py 2048 4096 OUT` from the topi
 
 The push of `2db6d99559b546e7b7c1467bff613ef4767f67b0` started [run 47596297645](https://github.com/Rogerhu12/math-research-public/actions/runs/47596297645). All five scientific jobs and their artifact uploads completed successfully. The final scientific JSON in each actual job log was read; the same fixed design above was retained throughout.
 
-| Angular nodes | Actual job | Artifact | Node Gram maximum | Shifted midpoint maximum |
+|Angular nodes|Actual job|Artifact|Node Gram maximum|Shifted midpoint maximum|
 |---:|---:|---:|---:|---:|
-| 256 | 145913952831 | 15965018686 | 5.03630198e-4 | 1.75880548e-4 |
-| 512 | 145913953165 | 15965615473 | 2.78518726e-5 | 2.90604122e-5 |
-| 1024 | 145913953071 | 15965345959 | 1.49996944e-6 | 1.66391678e-6 |
-| 2048 | 145913952988 | 15965201713 | 3.23900537e-8 | 3.20559379e-8 |
-| 4096 | 145913953171 | 15964854676 | 2.01590570e-9 | 2.01156807e-9 |
+|256|145913952831|15965018686|5.03630198e-4|1.75880548e-4|
+|512|145913953165|15965615473|2.78518726e-5|2.90604122e-5|
+|1024|145913953071|15965345959|1.49996944e-6|1.66391678e-6|
+|2048|145913952988|15965201713|3.23900537e-8|3.20559379e-8|
+|4096|145913953171|15964854676|2.01590570e-9|2.01156807e-9|
 
 The final public rim has SHA-256 `c4b0184d7f02f8e6fc2750cd9a5363715af107175575593a319a9c2db60a1047`. Its numerical closure root is `2.3681410938327927`, and its frame closure diagnostic is `7.925084200000043e-15`. This is the actual public recomputation, distinct from the local rim archive quoted above. Its two-grid principal curvature, support and radius extrema retain the displayed final bounds. The public four-label and eight-label values are 0.8060864878823668 and 1.0174850955163546, respectively. The [last artifact](https://github.com/Rogerhu12/math-research-public/actions/runs/47596297645/artifacts/15964854676) is 279,970 bytes with ZIP SHA-256 `17ed94d26b02b24d44f56b676a78d0e6805f10187c4e1b6689e0d298f0d7f472`. These receipts concern the same two-ended annulus; they do not supply missing caps or a continuous-domain certificate.

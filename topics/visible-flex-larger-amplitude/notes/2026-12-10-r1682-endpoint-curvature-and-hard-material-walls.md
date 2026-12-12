@@ -4,8 +4,8 @@ The [complete endpoint theorem](../results/R1682-the-broad-endpoint-images-remai
 
 Each word covers 1024 of the quarter's 4096 longitude panels. Every longitude panel encloses both complete half-meridians using 8192 dyadic radial panels each. The terminal speed classes are $[.094+.0105j/4,.094+.0105(j+1)/4]$, $0\le j<4$, with outward machine inflation from R1644. Words 0–3 use $h=u=0$. Words 4–19 have $h=1$, part $(w-4)\bmod4$ and speed class $\lfloor(w-4)/4\rfloor$. The original physical parameters are the exact binary values in R1644. Each archive includes its program's return and, in every successful run, its complete radial averages per longitude panel. The final reference is scale independent. Python 3.12, python-flint 0.8.0, NumPy 2.2.6, SciPy 1.15.3 and Numba 0.61.2 are pinned in the historical workflow at the trigger.
 
-| Word | First job | First archive, bytes and SHA-256 | Corrected job | Corrected archive, bytes and SHA-256 | Shard Willmore display |
-| ---: | ---: | --- | ---: | --- | ---: |
+|Word|First job|First archive, bytes and SHA-256|Corrected job|Corrected archive, bytes and SHA-256|Shard Willmore display|
+|---:|---:|---|---:|---|---:|
 | 0 | 149607998169 | 16469645436, 160, `534e433cdd4b7c9f28af1661a7748c410f01f898fc769e4122b07acfa9dff464` | 149609397460 | 16466964845, 47479, `d2561407ff8b3d39d6c669e14f4f46f8c58d2f06b2871ef69aecfd4cf41658cc` | 12.2006232–12.5650454 |
 | 1 | 149607998123 | 16468973534, 160, `80e910d6019e9171a405f04f0f8d1e7b46f354c27512b827ee03d9fa8428e192` | 149609397458 | 16467783680, 47032, `311bfec04390697b4f90ad2424e594bbc28bbe02a258588ddd41178178da80b1` | 10.3858359–10.7020546 |
 | 2 | 149607997930 | 16467453717, 160, `66fdab642880df6a4dd0e0ef653bf63389663ac953f89ff019bc08856121d3ef` | 149609397419 | 16469421363, 46849, `20ca14c7f22708a8493c7206302a14397bdc1758f8ec91e8af714a008c5398a1` | 14.0152719–14.3708149 |
@@ -33,8 +33,8 @@ The last column is display-rounded. The proof uses the full outward binary endpo
 
 The three inputs change the R1607 transverse profile and its ramp before simultaneously fitting the three time-dependent physical position coefficient fields. The curvature and both normal signs use the initial diameter of the changed mother. The training walls in this budget are penalty terms. The independent dense development uses 17 times and an $80\times100$ material grid. The normal-chord screen includes 40 neighboring sampled points for each retained point and the sampled maximum principal curvature. Each reported sample places an upper bound on the true reach of that numerical realization when its position and normal are evaluated exactly. These finite evaluations have no directed rounding enclosure.
 
-| Word | Transverse scale | Ramp | Sampled initial diameter | Maximum Gram operator error | Least sampled tube / initial diameter | Final material chord witness / initial diameter | Job | Archive, bytes and SHA-256 |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+|Word|Transverse scale|Ramp|Sampled initial diameter|Maximum Gram operator error|Least sampled tube / initial diameter|Final material chord witness / initial diameter|Job|Archive, bytes and SHA-256|
+|---:|---:|---:|---:|---:|---:|---:|---:|---|
 | 0 | 1.07 | 0.018 | 2.85601621 | 0.69780729 | 0.07850380 | 0.20930889 | 149577405476 | 16464956427, 1150787, `09834c8bb2bb369a75d0937ac22d6a4bb727c573d2c7da10da2b4325f4cd396a` |
 | 1 | 1.14 | 0.044 | 3.00532064 | 0.43528084 | 0.08743066 | 0.20957335 | 149577405656 | 16464093533, 1150008, `abe593bfee6bcb610f02882e26e28d454b6de5381b14f16928555dbb22f69364` |
 | 2 | 1.22 | 0.075 | 3.11810340 | 0.46985044 | 0.08060627 | 0.20943767 | 149577404853 | 16465216250, 1146779, `1fcebf66cc5262c729fb7bc6e59d91d46c84c99caf994f6411f62301e6cec435` |
@@ -45,8 +45,8 @@ The original [three physical runs](https://github.com/Rogerhu12/math-research-pu
 
 The three new physical words read the archived middle mother by its original ZIP hash. The position is changed by two prescribed material smoothing widths, separate centerline and sectional scales and smooth global or localized normal fields before taking any position derivatives. Each physical test uses the same fitted initial position and its own new diameter in the target inequalities. The [native run](https://github.com/Rogerhu12/math-research-public/actions/runs/48673580336) and trigger are shared with the R1681 numerical note. The literal new source is `9e34888e9ee8173febc3b510c55f62ae4ae52bf6`, 17291 bytes. Local finite shape and chart derivatives are all from this continuous fixed position basis. The hard design grids use 9, 11 and 13 times, $64\times80$ physical samples, both ordered normal signs on the half-resolution grid, a positive material-map Jacobian and a positive surface-area lower wall. The physical labels are fixed in a common developed chart. The phase-one SLSQP problem minimizes the worst normalized constraint slack. The second stage keeps the attained ceiling while fitting all three actual material Gram entries. All six optimization stages reached their original iteration bounds. The independent read uses 17 times and $80\times100$ physical samples.
 
-| Word | Job | Remaining slack | New initial diameter | Maximum Gram operator error | Minimum sampled tube / diameter | Final material-pair ratio | Archive, bytes, SHA-256 |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+|Word|Job|Remaining slack|New initial diameter|Maximum Gram operator error|Minimum sampled tube / diameter|Final material-pair ratio|Archive, bytes, SHA-256|
+|---:|---:|---:|---:|---:|---:|---:|---|
 | 0 | 149605677596 | 0.07145528 | 3.37850574 | 0.78476779 | 0.09291486 | 0.20636012 | 16469290977, 10663, `b95954786ee1523f9705878b1a8cb90bf41e509c7985d2993281b3c27d3a9206` |
 | 1 | 149605677812 | 0.06183951 | 3.33790284 | 0.65626768 | 0.09367660 | 0.20778538 | 16466934497, 11159, `461c1b93c0de0c6284d047710cf419a145a1a13b29fc60872a1cf357f04ee66f` |
 | 2 | 149605677581 | 0.07021209 | 3.27103661 | 0.62306009 | 0.09341967 | 0.20510225 | 16469575697, 11816, `ef8f3ceabfd0493ec71c5ec45fa03dc0f172441708493d67b948e1e8c7f6093b` |

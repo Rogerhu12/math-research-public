@@ -24,10 +24,10 @@ Run 48762209601 with WORD=0 and PART=waist. From the topic directory, `python sc
 
 | Section | Phase | Regularization | Updates | Actual half chord | Mixed error | Angular error | Peak magnitude | Peak $(x,q)$ |
 |---|---|---|---|---|---|---|---|---|
-| 0 | 1/2 | .03 | 21 | 1.00001911 | .00111618 | .00088432 | 3.08295 | .43940, 3.14159 |
-| 1 | 1/8 | .018 | 21 | 1.24901425 | .00091224 | .00046291 | 3.02084 | .43940, 4.56959 |
-| 2 | 1/24 | .01 | 21 | 1.30434663 | .00047906 | .00021446 | 2.95438 | .46863, 4.71239 |
-| 3 | 1/2 | .004 | 25 | 1.00001893 | .00064955 | .00049753 | 3.05779 | .25947, 4.77280 |
+|0|1/2|.03|21|1.00001911|.00111618|.00088432|3.08295|.43940, 3.14159|
+|1|1/8|.018|21|1.24901425|.00091224|.00046291|3.02084|.43940, 4.56959|
+|2|1/24|.01|21|1.30434663|.00047906|.00021446|2.95438|.46863, 4.71239|
+|3|1/2|.004|25|1.00001893|.00064955|.00049753|3.05779|.25947, 4.77280|
 
 The two intermediate Gram maxima decrease in every section compared with the parent. Both halfway surfaces and the one-eighth surface still violate 3.014 on this independent development. In particular the section 0 curvature maximum occurs on the mirror at $\pi$, omitted by the half-shift samples. In section 3 the mixed, angular and curvature maxima are at three distinct positions, respectively near $(.82143,5.90559)$, $(1.19780,0)$ and $(.25947,4.77280)$. The independent disk equation error there reaches .18512 in magnitude. None of the four sections passes a complete metric check. These are separate intermediate returns with a representative material half chord, without a uniform time claim.
 

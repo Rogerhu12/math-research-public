@@ -52,23 +52,23 @@ The least squares objective centres all three first-form rows about their simult
 
 Damped Gauss–Newton steps use the exact spline variation of the normal and of both forms, differentiating the active nearest-centre and projection choices at the current iterate. Up to eight damping trials per step are allowed. The triples below give curvature weight, rolling weight and number of steps.
 
-| Trial | Interior controls | Fit grid | Stages | Shifted grid |
+|Trial|Interior controls|Fit grid|Stages|Shifted grid|
 |---|---:|---:|---|---:|
-| coarse | \(6\times5\) | \(19\times17\) | \((.12,0,12),(.28,.20,20),(.65,.70,18)\) | \(39\times35\) |
-| wide | \(9\times7\) | \(25\times21\) | \((.15,.03,20),(.35,.45,25),(.80,.90,25)\) | \(51\times43\) |
+|coarse|\(6\times5\)|\(19\times17\)|\((.12,0,12),(.28,.20,20),(.65,.70,18)\)|\(39\times35\)|
+|wide|\(9\times7\)|\(25\times21\)|\((.15,.03,20),(.35,.45,25),(.80,.90,25)\)|\(51\times43\)|
 
 Both schedules finished, through steps 50 and 70 respectively. The shifted grids move the within-cell parameter from .5 to .419 and reduce the first base difference step to \(6\cdot10^{-5}\). They score the original fitted coefficients with no further solve.
 
 Let E denote the largest absolute generalized eigenvalue of \(I_k-\bar I\) relative to the mean \(\bar I\), and RMS the root mean square of the two eigenvalues over phases and nodes. The curvature column is the largest sampled absolute principal curvature. The deficit is \(1.998\) minus the smallest sampled opposite centre distance.
 
-| Trial and evaluation | E | RMS | Curvature | Deficit | Initial diameter |
+|Trial and evaluation|E|RMS|Curvature|Deficit|Initial diameter|
 |---|---:|---:|---:|---:|---:|
-| coarse start | .938655 | .178465 | 11.1161 | 1.18281 | 10.43679 |
-| coarse fit | .578915 | .102122 | 1.97333 | .62308 | 10.14549 |
-| coarse shifted | .575093 | .102280 | 2.36401 | .66209 | 10.14997 |
-| wide start | .944094 | .178561 | 11.4371 | 1.17041 | 10.43850 |
-| wide fit | .597390 | .104754 | 2.28247 | .53334 | 10.19871 |
-| wide shifted | .632346 | .104764 | 2.33051 | .56031 | 10.20489 |
+|coarse start|.938655|.178465|11.1161|1.18281|10.43679|
+|coarse fit|.578915|.102122|1.97333|.62308|10.14549|
+|coarse shifted|.575093|.102280|2.36401|.66209|10.14997|
+|wide start|.944094|.178561|11.4371|1.17041|10.43850|
+|wide fit|.597390|.104754|2.28247|.53334|10.19871|
+|wide shifted|.632346|.104764|2.33051|.56031|10.20489|
 
 The shifted wide quadrature gives sector areas between 23.0913 and 24.7177, Gaussian integrals between 1.5736 and 1.6213 and a least Gram eigenvalue near .2431. The principal curvatures exceed the desired limit on the sampling scale and the opposing balls overlap appreciably. The largest sampled error relative to the mean increases on changing the basis and weights. Neither schedule is evidence of a converging sequence to a single g. This leaves open both the smooth interior and the distinct area-registered construction of R1909.
 

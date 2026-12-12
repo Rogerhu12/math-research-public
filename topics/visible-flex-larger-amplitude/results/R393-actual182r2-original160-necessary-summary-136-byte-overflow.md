@@ -4,17 +4,17 @@
 
 ## 1. 唯一实际来源
 
-| 对象 | 实际身份 |
+|对象|实际身份|
 |---|---|
-| request182r2 run | 43756253033 |
-| source | 3b9877749db9212f937cd79cb464554887004078 |
-| compute job | 132940880237 |
-| 完整本次job日志 | 33724 B / c6bc73ebbf3ab95108219a1b665a73f0a1a6a8dbe59f5a221a134ba9bbb8503d |
-| reader | 75754 B / c4728fbb2be01d3cf6648e18f3c8421daa71ee6ceceb99f9b6ece247e8e4ca74 |
-| request | 10686 B / bdeebd5d68fbe241018eacdacfdfb3dc056edeb0cece4fc3adb1c11f31927748 |
-| workflow | 8336 B / b84e300fd1d97a7ae994d840666690425435fd1a5db41585e3013df5b085ef0c |
-| 原160 run / job | 43729874541 / 132859748674 |
-| 原160 source | b34692d09c8d5ecdd7b859e43489da4413f1468e |
+|request182r2 run|43756253033|
+|source|3b9877749db9212f937cd79cb464554887004078|
+|compute job|132940880237|
+|完整本次job日志|33724 B / c6bc73ebbf3ab95108219a1b665a73f0a1a6a8dbe59f5a221a134ba9bbb8503d|
+|reader|75754 B / c4728fbb2be01d3cf6648e18f3c8421daa71ee6ceceb99f9b6ece247e8e4ca74|
+|request|10686 B / bdeebd5d68fbe241018eacdacfdfb3dc056edeb0cece4fc3adb1c11f31927748|
+|workflow|8336 B / b84e300fd1d97a7ae994d840666690425435fd1a5db41585e3013df5b085ef0c|
+|原160 run / job|43729874541 / 132859748674|
+|原160 source|b34692d09c8d5ecdd7b859e43489da4413f1468e|
 
 root仅在本次job终止后读其日志一次；没有在本地取原160大科学日志。原160流的完整解析、必要字段选择及大小检查只由公开Actions中的182r2执行。既有八个来源的bytes/SHA及双README绑定通过；仅reader做AST，原科学模块未导入或编译。完整源接口见[182](../notes/2026-11-15-request182-original160-native128-necessary-readback-interface.md)，首182事实见[R388](R388-actual182-complete-original160-log-and-necessary-summary-overflow.md)。
 
@@ -30,16 +30,16 @@ root仅在本次job终止后读其日志一次；没有在本地取原160大科�
 
 Actions在上限检查前输出必要摘要各顶层section的字节数。主要部分如下；这些只用于传输诊断，不能替代各部分科学正文。
 
-| 已选择的section | Bytes |
+|已选择的section|Bytes|
 |---|---:|
-| components | 37914 |
-| original_QR_resource_error_and_lifecycle_events | 14492 |
-| original_terminal_events | 13195 |
-| owner | 10114 |
-| verified_original_diagnostic_byte_streams | 6521 |
-| original_event_counts | 1580 |
-| selected_original_diagnostic_matching_text | 1154 |
-| necessary_metadata_representation | 685 |
+|components|37914|
+|original_QR_resource_error_and_lifecycle_events|14492|
+|original_terminal_events|13195|
+|owner|10114|
+|verified_original_diagnostic_byte_streams|6521|
+|original_event_counts|1580|
+|selected_original_diagnostic_matching_text|1154|
+|necessary_metadata_representation|685|
 
 首182的92966 B已降至90136 B，但仍不能把未传出的科学内容写成已审读。全日志事件计数仍只支持“有一条trial、一条final、一条owner_final、两次component_start/return及一次all_components_return”等元数据存在性；不由这些计数推断某组件成功、原trial接受、数值误差、全部stage/column付清，或独立audit实际范围。
 

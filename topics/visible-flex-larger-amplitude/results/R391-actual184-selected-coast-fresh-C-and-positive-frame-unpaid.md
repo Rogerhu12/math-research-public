@@ -10,14 +10,14 @@ actual184 已终态。它确实恢复了 actual180 的真实选点，逐原字�
 
 官方身份：
 
-| 项目 | 原值 |
+|项目|原值|
 |---|---|
-| run | 43756949463 |
+|run|43756949463|
 | source | `cd4598157eaeae933a3c04cbef986c146c902908` |
 | workflow | `.github/workflows/visible-larger-public-selected-coast-current-C-full453.yml` |
-| compute job | 132943014084，failure |
-| report job | 132961435880，failure |
-| 创建 / 更新 | 2026-11-15 20:14:37Z / 21:18:04Z |
+|compute job|132943014084，failure|
+|report job|132961435880，failure|
+|创建 / 更新|2026-11-15 20:14:37Z / 21:18:04Z|
 | request | 59,665 B / `867fbe70943feb4fb6208849abe2ca84d4f8e88baa45c28f14ee27c0ee9ae17f` |
 
 [官方运行](https://github.com/Rogerhu12/math-research-public/actions/runs/43756949463)。compute 的 source/input 绑定、选点恢复、C、cut、factory、deep 均成功；step17 物理 far 传播和依赖它的 step18 BVP 步骤 failure。后续四个必要结果读回步骤及临时清理均 success。report 保留 compute 的失败状态，不把读回成功改成科学成功。
@@ -26,14 +26,14 @@ actual184 已终态。它确实恢复了 actual180 的真实选点，逐原字�
 
 本读者各取一次官方 connector 返回的完整 compute/report 文本；以下日志身份是该返回文本重新按 UTF-8 编码的字节身份，不冒称未解码 HTTP 原响应身份：
 
-| 原日志 | UTF-8 bytes | SHA256 |
+|原日志|UTF-8 bytes|SHA256|
 |---|---:|---|
 | compute132943014084 | 502493 | `ffa6904707466673e65494d7bbc20dc0f9cd6a58edf2a8c4f8180aa71616c528` |
 | report132961435880 | 230121 | `de6542bb40828ea9e748c5c6176238d4ca44c26a92263462bd5519feb5fcf993` |
 
 解析只在物理行起点剥离一个可证运输 BOM 与时间戳；原日志字符串未改。以下五帧均来自唯一真实非 ANSI 的 BEGIN/END 标记，不使用 report 的环境变量回显。每帧正文与 compute 中对应原 JSON 行逐字相等；只做原文本、JSON 字段、计数和 SHA 工作。
 
-| 必要帧 | 正文 bytes，不含分隔 LF | SHA256 |
+|必要帧|正文 bytes，不含分隔 LF|SHA256|
 |---|---:|---|
 | SCALAR_SUMMARY | 30402 | `8cf025dc1bf45750b896413ab115b5a71a39ba887cb5a8e2234362e377d7db72` |
 | CUT_TWOJET_SUMMARY | 5829 | `ae86b7ffb42c81f9ebd0ac48081244213ba087f383d07bcbc4b976cb4c857004` |
@@ -49,7 +49,7 @@ actual184 已终态。它确实恢复了 actual180 的真实选点，逐原字�
 
 作业 source 绑定实际列出并核对74份源。关键运行身份：
 
-| 源 | SHA256 |
+|源|SHA256|
 |---|---|
 | selected coast pipeline，41412 B | `9feed8bac1dea852d3f41e379367f2221c90640d09832754ea7b110a49f27fe9` |
 | selected reconstruction，16759 B | `ba8fb7f317550018511d60b8103a1ddef030573876e9da2fa45d2f8830db9162` |
@@ -122,16 +122,16 @@ cut 二阶读者完整消费所选唯一原 point leaf，`point_twojet_enclosure
 
 本次原记录：
 
-| 范围 | processed nodes | passed leaves | unresolved / unvisited | elapsed seconds |
+|范围|processed nodes|passed leaves|unresolved / unvisited|elapsed seconds|
 |---|---:|---:|---|---:|
-| base domain | 485 | 452 | 0 / 0 | 0.26308446700022614 |
-| 当前九参数 domain | 3273 | 1846 | 0 / 0 | 27.843178126999646 |
+|base domain|485|452|0 / 0|0.26308446700022614|
+|当前九参数 domain|3273|1846|0 / 0|27.843178126999646|
 
 两组闭覆盖均 `complete=true`；全套 construction strict conditions、`nonempty_family_conditions_paid`、`full_current_nine_domain_certificate_complete` 均 true，error null。当前参数原充分域证书不是完整 BVP 成功，也没有变为新的 BVP 前置接受阈值。
 
 语义 adapter 另按已付 R383 合同，核准确 C 定义、原根族、准确 core、cut、DAG、支撑与九有理点相同；旧/新 enclosure 与运行来源分别保留。没有要求两次证据盒逐字相等，也没有把旧域结论借给以后更改的 active p。实际生成：
 
-| 新文件 | bytes | SHA256 |
+|新文件|bytes|SHA256|
 |---|---:|---|
 | 当前 selected BVP recipe | 22644 | `cad1bc7a98159aa87cd77153f9cbe6d9208ea38c831a289c8c14838f2d10ffce` |
 | 当前 Prüfer provider recipe | 24262 | `a40e2dc61735de393a9b916dd08002f9716cc23af15fa632ccfa23fce4cd697c` |

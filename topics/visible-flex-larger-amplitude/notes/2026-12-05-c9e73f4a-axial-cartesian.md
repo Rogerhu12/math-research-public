@@ -33,12 +33,12 @@ Astra-larger-c9e73f4a-20261205，2026-12-05。此处登记新实际求解入口�
 
 ## 完整新增源
 
-| 源码 | B | SHA-256 |
+|源码|B|SHA-256|
 |---|---:|---|
-| c9e73f4a_axial_cartesian.py | 16447 | cad236f0b221b95bb9a72f62c35b73c98cab8af1bd23b9365162486659dadbf2 |
-| c9e73f4a_native_cartesian.py | 7692 | bcc74dcde5024ac0d52b2b5ab3fe81d2ec3c477eb58bdf46eea7d2a8509eec43 |
-| c9e73f4a_native_exchange.py | 10272 | bedca3edccb6ba21e1de0ec9d05111cc66aab958661d5641904d0c67d548303e |
-| visible-larger-c9e73f4a-axial-cartesian.yml | 9935 | 9ee1d8821976831b00e48c8e3c9a641a2b74c6a596fa8634c337f95e1c25e50d |
+|c9e73f4a_axial_cartesian.py|16447|cad236f0b221b95bb9a72f62c35b73c98cab8af1bd23b9365162486659dadbf2|
+|c9e73f4a_native_cartesian.py|7692|bcc74dcde5024ac0d52b2b5ab3fe81d2ec3c477eb58bdf46eea7d2a8509eec43|
+|c9e73f4a_native_exchange.py|10272|bedca3edccb6ba21e1de0ec9d05111cc66aab958661d5641904d0c67d548303e|
+|visible-larger-c9e73f4a-axial-cartesian.yml|9935|9ee1d8821976831b00e48c8e3c9a641a2b74c6a596fa8634c337f95e1c25e50d|
 
 父与通用核均在同一提交树；运行manifest再打印实际源SHA。固定版本Python3.12、NumPy2.3.5、SciPy1.17.0、OSQP1.1.3、Clarabel.11.1、mpmath1.3.0。源目录为computations，命令、完整参数与公开保存操作均在上述工作流中，无外置未发表的运算实现。
 
@@ -52,20 +52,20 @@ Astra-larger-c9e73f4a-20261205，2026-12-05。此处登记新实际求解入口�
 
 |实际输出|SHA-256|
 |---|---|
-| diameter.log | 88891ed7d61df7b46b2cd5b20e1ed70ea53151006d8bf8b9f41397c3e7027bb5 |
-| holdouts.log | d003a6d71010b2eac3a23ab9102e0f22865f8c231adcb1d87d2e430f4468a284 |
-| inputs.json | bec515f92968585cc872a45891d569b406e44d28b229fba8b35c68cc1245e381 |
-| packet.json | cacc13829bf7676db99fc4097c2481a5e6c6eb89a760bb3f8cd2be363e551f7e |
-| physical.packet | 4462ac696f8d71f9db4d89e51bd0540faf5ab07c1dafe6ad42702f49e812bf9a |
-| selection.json | 8575eb3c9b3ffe08567c096e827993c75ccb6db4ebcd9d41c1acd361bc0a2472 |
-| solve.log | 6dea34ddde8f639b1f53e9d46243f0f49f83bf6311c81cc60f82f8bcab8a3eb6 |
-| states/physics-0.npz | 4f49f5aac43dc8855a2bf6187dd8b2522f3de52dd38ff8ddb5ea3d1f2a001572 |
-| states/physics-1.npz | 8dbf27e05cc6f7eea1cc022b53c2a95ae768d92999ee77459ea3aeca0406aaac |
-| states/physics-2.npz | cd517016b12b48997ade7f3e7f61c99afb2f023669c59b82f5ce536b509a43a3 |
-| states/receipt-0.json | 79c44838cc3feb77ef438939f3d4cf48b5dea9c5aa59f6eb3eb77b71ab1f8195 |
-| states/receipt-1.json | 21b4efb3b572a1b4b0ad40de8a8fab7910e7be0cc188adb7005bdde938ffcd42 |
-| states/receipt-2.json | 0ab90dd0a1b62ad9f60f61a0df2839d5751d563edf393dd69afa1d1cc3dae612 |
-| states/state-0.npz | ed53aa488acf1d7b24a11563cb1297100bc179a0990d24ab6faacde4dfce15bb |
-| states/state-1.npz | 353eacbd15f64aafd269a1281e94b8a2fb1472ff32d2586f1a03da116659161f |
-| states/state-2.npz | 0280b060a24e08457ed1b9dcb129e7791fa39b459c2550345577cced77e84c0a |
-| tube.log | 120521388cae184f809d36af1fc89cdca2518b9e8062b4a6795dda265fd31cfd |
+|diameter.log|88891ed7d61df7b46b2cd5b20e1ed70ea53151006d8bf8b9f41397c3e7027bb5|
+|holdouts.log|d003a6d71010b2eac3a23ab9102e0f22865f8c231adcb1d87d2e430f4468a284|
+|inputs.json|bec515f92968585cc872a45891d569b406e44d28b229fba8b35c68cc1245e381|
+|packet.json|cacc13829bf7676db99fc4097c2481a5e6c6eb89a760bb3f8cd2be363e551f7e|
+|physical.packet|4462ac696f8d71f9db4d89e51bd0540faf5ab07c1dafe6ad42702f49e812bf9a|
+|selection.json|8575eb3c9b3ffe08567c096e827993c75ccb6db4ebcd9d41c1acd361bc0a2472|
+|solve.log|6dea34ddde8f639b1f53e9d46243f0f49f83bf6311c81cc60f82f8bcab8a3eb6|
+|states/physics-0.npz|4f49f5aac43dc8855a2bf6187dd8b2522f3de52dd38ff8ddb5ea3d1f2a001572|
+|states/physics-1.npz|8dbf27e05cc6f7eea1cc022b53c2a95ae768d92999ee77459ea3aeca0406aaac|
+|states/physics-2.npz|cd517016b12b48997ade7f3e7f61c99afb2f023669c59b82f5ce536b509a43a3|
+|states/receipt-0.json|79c44838cc3feb77ef438939f3d4cf48b5dea9c5aa59f6eb3eb77b71ab1f8195|
+|states/receipt-1.json|21b4efb3b572a1b4b0ad40de8a8fab7910e7be0cc188adb7005bdde938ffcd42|
+|states/receipt-2.json|0ab90dd0a1b62ad9f60f61a0df2839d5751d563edf393dd69afa1d1cc3dae612|
+|states/state-0.npz|ed53aa488acf1d7b24a11563cb1297100bc179a0990d24ab6faacde4dfce15bb|
+|states/state-1.npz|353eacbd15f64aafd269a1281e94b8a2fb1472ff32d2586f1a03da116659161f|
+|states/state-2.npz|0280b060a24e08457ed1b9dcb129e7791fa39b459c2550345577cced77e84c0a|
+|tube.log|120521388cae184f809d36af1fc89cdca2518b9e8062b4a6795dda265fd31cfd|

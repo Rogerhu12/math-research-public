@@ -6,7 +6,7 @@
 
 完整公开原记录见[第4卷](2026-11-26-public-actions-45904402595-1-part-004.md)。本次亲读版本 Git blob 为 `a0ae3c7d63b04518f8fa74685cbdf9ce8ab0794f`，完整 **10,455 B**、SHA256 `841ceac277b94974cb15e07b57708dbe9501088172a8bc6e565a98039ba55dd5`。该小卷完整保存本项全部 argv、输入路径、源码、输出与 cleanup 元数据；未读取或转存大科学报告、数组、逐点值或完整日志。
 
-| 项目 | 本次实际身份 |
+|项目|本次实际身份|
 |---|---|
 | 完整 driver | `7e9095b3a765f064baae9a36e9593667d5c469686232b6095065e0c3cf22c55b` |
 | launcher | `b5342ef4558d1e4da58618e308e5382eee50f9e4fab2a9dd95dc1acea8c8d826` |
@@ -36,23 +36,23 @@
 
 ## 3. 实际四次恢复与未满足的几何门
 
-| 读数 | 本项新初场 | 本项末场 |
+|读数|本项新初场|本项末场|
 |---|---:|---:|
-| 工作网格最大 relative Gram defect | 0.03692722298506464 | 0.036927383701020465 |
-| 本项同一 Phi | 0.006860331032992438 | 0.006860332542218574 |
-| 最大真实物理约束 g | 0.032836283485021545 | 2.432468670932053e-10 |
+|工作网格最大 relative Gram defect|0.03692722298506464|0.036927383701020465|
+|本项同一 Phi|0.006860331032992438|0.006860332542218574|
+|最大真实物理约束 g|0.032836283485021545|2.432468670932053e-10|
 
 实际 `restoration_directions=4`、`accepted_restoration=4`；`metric_directions=0`、`accepted_metric=0`。恢复接受标准对应真实违约下降，不能由“四次接受”推成四次 metric 改善。本项初末 Phi 与最大 relative Gram defect 均略有增加，应如实保留。
 
 末态 reach 产品为 **0.9920000002432469**，仍严格超过原 `.992` 门槛；最大物理 g 为 **2.432468670932053e-10 > 0**。报告明确 `final_geometry_feasible=false`，停止原因是 `declared_restoration_budget; actual_violation_remains_and_is_not_accepted`。因此末场是可继续真实恢复的 checkpoint，不是已可行零步或可继承的 reach 证书。
 
-| 末态幅度约束族 | 实际 g |
+|末态幅度约束族|实际 g|
 |---|---:|
-| body | -0.04779494868743872 |
-| plus witness | -0.09059103030889948 |
-| minus witness | -3.3090767674832593 |
-| cap | -0.1267469839800892 |
-| height | -0.9649089301951751 |
+|body|-0.04779494868743872|
+|plus witness|-0.09059103030889948|
+|minus witness|-3.3090767674832593|
+|cap|-0.1267469839800892|
+|height|-0.9649089301951751|
 
 这些幅度族均为负；本次末态几何门未过来自记录中的 reach 产品。但紧凑卷未保存每个恢复 trial 的完整族/地址、alpha、末活动面、Pg/tol或各QP状态，不能据本条自行填充。声明的64 advance上限不是已经迭代64次，更不是收敛证明。
 
@@ -62,22 +62,22 @@
 
 ## 4. 实际成本与输出保全
 
-| 范围 | 实际值 |
+|范围|实际值|
 |---|---:|
-| 科学 child 秒数 | 2255.5253493299997 |
-| 驱动总秒数 | 2246.619742481 |
-| 初始 setup 与完整首次读取秒数 | 1783.0140031360006 |
-| peak RSS，KiB | 2145844 |
-| residual calls | 6 |
-| J calls / Jtranspose calls | 0 / 0 |
-| point covectors | 784 |
-| parent jet evaluations / points | 16374 / 22946658 |
-| evaluated field points | 41642572 |
-| inverse chart solves | 19804 |
+|科学 child 秒数|2255.5253493299997|
+|驱动总秒数|2246.619742481|
+|初始 setup 与完整首次读取秒数|1783.0140031360006|
+|peak RSS，KiB|2145844|
+|residual calls|6|
+|J calls / Jtranspose calls|0 / 0|
+|point covectors|784|
+|parent jet evaluations / points|16374 / 22946658|
+|evaluated field points|41642572|
+|inverse chart solves|19804|
 
 首次 setup/full read 与总执行范围严格分开，不把全部初始时间称为缓存构建成本。0个 J/J* 与实际 metric0相符；恢复所用完整几何协向量仍实际支付，不能因此说本项没有求导。
 
-| runner 输出 | 字节 | SHA256 |
+|runner 输出|字节|SHA256|
 |---|---:|---|
 | so3-closed-actual-profile-first/report.json | 38760255 | `8c1003524b5c0922ab69160a086d2a4e9305aaf24f275388433e0aaafaa78b4d` |
 | so3-closed-actual-profile-first/initial-new-field.npz | 10720258 | `8c57683ba8eef0d6b92c09464321d022bd43cf5916a2a71e2544b1b0dac346c1` |

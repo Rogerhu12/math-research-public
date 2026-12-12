@@ -4,23 +4,23 @@
 
 ## 1. 冻结文件与身份
 
-| 文件 | 字节数 | SHA256 | Git blob |
+|文件|字节数|SHA256|Git blob|
 |---|---:|---|---|
-| [geometry_20261114_native_gauge_trial_replay.py](../computations/geometry_20261114_native_gauge_trial_replay.py) | 39181 | 10b3689a3dfa453082bae370f8f63e5f0ef1932a3a59e69930ed01949d24dd66 | 9a0aecdf0dc3751b6f79695e1e0c16d1b67cf932 |
-| [geometry_20261114_native_gauge_trial_replay_hook.mjs](../computations/geometry_20261114_native_gauge_trial_replay_hook.mjs) | 62615 | 6d40cc9c14abb5c8dbcc85d66aff51ef1d4535dadd09e60d8f01d9f6c3f8c4ab | de0299f031b337aea4fadbf582e10eeb9c1b3d5f |
+|[geometry_20261114_native_gauge_trial_replay.py](../computations/geometry_20261114_native_gauge_trial_replay.py)|39181|10b3689a3dfa453082bae370f8f63e5f0ef1932a3a59e69930ed01949d24dd66|9a0aecdf0dc3751b6f79695e1e0c16d1b67cf932|
+|[geometry_20261114_native_gauge_trial_replay_hook.mjs](../computations/geometry_20261114_native_gauge_trial_replay_hook.mjs)|62615|6d40cc9c14abb5c8dbcc85d66aff51ef1d4535dadd09e60d8f01d9f6c3f8c4ab|de0299f031b337aea4fadbf582e10eeb9c1b3d5f|
 
 执行环境断连期间，依据根 README 第 8 条，仅从已保存及公开的冻结源码文本生成小于 100 KB 的独立 Git blobs，没有自行更新分支。上述是这两份实际交付文本的身份，没有捏造不可访问的本地检查或文件 SHA。原 step-trial、generic trial、原 worker、原 engine、G producer 与原动态 step-system 源均未改动。
 
 本入口固定绑定以下新旧来源：
 
-| 来源 | SHA256 |
+|来源|SHA256|
 |---|---|
-| 新 G system exact_20261114_rawcell0_gauge_system.py | 24a51a4e804859bcdbed78b133599a073c6a0a890039e5fe5500281ef7e90b92 |
-| 新 G producer exact_20261114_rawcell0_gauge_equilibrated_correction.py | 16fca40ec0ff21a119ce1563241692248005ec6587af000efb968c5158ad9a00 |
-| 原动态 RawCell0StepSystem | fde0e03918814c9400a37eeb7719ecd0894c204490ee830fa128a3a49797cc81 |
-| 原 actual 41 result | 6e9485dcc8bc512481d714d794f87e76f785b577fd6f714ae12fd9d8e9468adf |
-| 原 1372 段矩阵身份 | e929e642a9738c98d97dc06129c396b8fdff09aac32430892a412701d5dd4521 |
-| 原 actual 28 result | ff53d954de378571eac8d4b22e55c1b0a4595c0a0ab567d0760e1f3d427fded7 |
+|新 G system exact_20261114_rawcell0_gauge_system.py|24a51a4e804859bcdbed78b133599a073c6a0a890039e5fe5500281ef7e90b92|
+|新 G producer exact_20261114_rawcell0_gauge_equilibrated_correction.py|16fca40ec0ff21a119ce1563241692248005ec6587af000efb968c5158ad9a00|
+|原动态 RawCell0StepSystem|fde0e03918814c9400a37eeb7719ecd0894c204490ee830fa128a3a49797cc81|
+|原 actual 41 result|6e9485dcc8bc512481d714d794f87e76f785b577fd6f714ae12fd9d8e9468adf|
+|原 1372 段矩阵身份|e929e642a9738c98d97dc06129c396b8fdff09aac32430892a412701d5dd4521|
+|原 actual 28 result|ff53d954de378571eac8d4b22e55c1b0a4595c0a0ab567d0760e1f3d427fded7|
 
 原 actual 28/41 数值与审计范围分别见已有实际结论及 [actual 41 原步捕获](2026-11-14-actual-request41-rawcell0-step-capture.md)。新方向 producer 的结果身份必须通过 CLI 提供，不能由文件名、Actions success 或摘要的有限性旗代替。
 
@@ -127,12 +127,12 @@ ecbfd55d5f1dde8f8918818a257f9f2b7638344395d253d7c0844ff407abfecc
 
 本次纯源码核得到：
 
-| 源码对象 | SHA256 |
+|源码对象|SHA256|
 |---|---|
-| 原处理后的 runtime core | f29dc9c7f992fd773f96ca57ec1822f3e28365f653473ee424743801f1e6a96f |
-| 本 G hook 的 instrumented runtime core | a606d998ed529599d54520e639f243a97cd459de26d1299c9b1ba5447719fad3 |
-| 本 G hook 的 instrumented 内部 solve 切片 | be7e34aac88f27c693e18a144607b49cbc4a2c985bbd2b4caac164c4ad728828 |
-| 精确反向还原的原内部 solve 切片 | d7d063fe2fca25c1742c68ec8056902a583952b61cdda98e1d9eaab7c09f3615 |
+|原处理后的 runtime core|f29dc9c7f992fd773f96ca57ec1822f3e28365f653473ee424743801f1e6a96f|
+|本 G hook 的 instrumented runtime core|a606d998ed529599d54520e639f243a97cd459de26d1299c9b1ba5447719fad3|
+|本 G hook 的 instrumented 内部 solve 切片|be7e34aac88f27c693e18a144607b49cbc4a2c985bbd2b4caac164c4ad728828|
+|精确反向还原的原内部 solve 切片|d7d063fe2fca25c1742c68ec8056902a583952b61cdda98e1d9eaab7c09f3615|
 
 恢复核对覆盖原 runtime 全文；原十试步正文逐字不变。切片 SHA 没有冒称另一个公开函数的运行时 Function.toString 身份。
 

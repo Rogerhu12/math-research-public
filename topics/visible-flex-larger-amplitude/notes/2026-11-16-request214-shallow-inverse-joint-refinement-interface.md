@@ -20,16 +20,16 @@ depth2**确实传播到三层采样**，因为原209 `solve_input` 两分支都�
 
 composer逐件核这六份完整字节，并检查原209的全部执行参数、数学role、原witness、实际family、proof和15view映射相等。旧source归属保留：
 
-| 集合 | 实际件数 | 语义 |
+|集合|实际件数|语义|
 |---|---:|---|
-| 原205 | 154 | 全部原source pin保留 |
-| 原209在205之外 | 91 | 包括旧metadata祖先，不重标成214 |
-| 原209 published并集 | 245 | 逐成员保持原SHA |
-| 本次新增composer+两R477reader | 3 | 首级派生合同154→157 |
-| 本次新增owner+runner+reader | 3 | 加到外层原91件map，故该map94件 |
-| 本次全部published并集 | 251 | 相对最初154净增97件 |
-| 原R464实际生成views | 15 | 不预先下载，不覆盖旧名 |
-| 本次运行闭包 | 266 | 251+15，无集合重叠 |
+|原205|154|全部原source pin保留|
+|原209在205之外|91|包括旧metadata祖先，不重标成214|
+|原209 published并集|245|逐成员保持原SHA|
+|本次新增composer+两R477reader|3|首级派生合同154→157|
+|本次新增owner+runner+reader|3|加到外层原91件map，故该map94件|
+|本次全部published并集|251|相对最初154净增97件|
+|原R464实际生成views|15|不预先下载，不覆盖旧名|
+|本次运行闭包|266|251+15，无集合重叠|
 
 当前源/入口identity表见末节，完整集合逐键保存在小外层请求。`additional_source_count=97`是相对原154的全并集净增加；`additional_source_map_count=94`是外层map本身的长度。三件首级metadata已在157内层中，不能再重复计数。
 
@@ -37,7 +37,7 @@ composer逐件核这六份完整字节，并检查原209的全部执行参数、
 
 ## 3. 四新源与真实schema
 
-| 职责 | 实际basename | schema |
+|职责|实际basename|schema|
 |---|---|---|
 | composition/初始化 | `root_20261116_request214_sampling_refinement_composition.py` | `request214-original205-and209-explicit-shallow-refinement-composition-v1` |
 | 来源+拥有进程 | `geometry_20261116_request214_owned_roles.py` | `R482-request214-owned-nested-role-v1` |
@@ -136,17 +136,17 @@ level2接真实level1接受父，M128、其余四因子均1。实际新分辨率
 
 ## 7. 全部原资源计划
 
-| 项目 | 原显式计划 |
+|项目|原显式计划|
 |---|---|
-| job / 原namespace | 360分钟 / science18900秒+readback2700秒 |
-| 首级C / far-sampling | 原C3600；linear14400、sampling1800 |
-| 首级预留 / BVP最大 | 未来BVP reserve3600；实际BVP cap7200且服从剩余 |
-| level1 | sample900，refinement7200 |
-| level2 | 全M deep300，sample12000，refinement7200 |
-| 各场几何 | radial600、cuff120、shared300、metric600、reach600 |
-| 各场其他 | witness120、held300、measure300、display120；compare120 |
-| 末端与停止 | terminal measurement reserve900；child shutdown30；启动8GiB、运行free2GiB |
-| measurement | 256bit、sqrt128、起始角深2、maxdepth20、100000 cells、逆映射80、phase cells100000 |
+|job / 原namespace|360分钟 / science18900秒+readback2700秒|
+|首级C / far-sampling|原C3600；linear14400、sampling1800|
+|首级预留 / BVP最大|未来BVP reserve3600；实际BVP cap7200且服从剩余|
+|level1|sample900，refinement7200|
+|level2|全M deep300，sample12000，refinement7200|
+|各场几何|radial600、cuff120、shared300、metric600、reach600|
+|各场其他|witness120、held300、measure300、display120；compare120|
+|末端与停止|terminal measurement reserve900；child shutdown30；启动8GiB、运行free2GiB|
+|measurement|256bit、sqrt128、起始角深2、maxdepth20、100000 cells、逆映射80、phase cells100000|
 | measurement标量 | width goal `1/100000000`；原reference eta `1/1000000`，均不是本次新增接受阈值 |
 
 上限全部按真正原剩余时间clip，并不意味着和小于18900或所有阶段均会执行。display调用仍保末900，measurement与compare才能使用终测余额。原prior阶段binding/setup计时边界、原namespace计划非统一绝对杀钟、各step/job硬限区别照旧，不能扩大宣称。
@@ -195,7 +195,7 @@ composition frame为 `BEGIN_REQUEST214_SOURCE_COMPOSITION_NECESSARY`/对应END�
 
 ## 12. 最终完整字节身份
 
-| 文件 | bytes | SHA256 |
+|文件|bytes|SHA256|
 |---|---:|---|
 | `root_20261116_request214_sampling_refinement_composition.py` | 25592 | `7ca365978dfa491c64dd94554b0e7470d2785e1d99fa249d847f2e76bf4c8949` |
 | `geometry_20261116_request214_owned_roles.py` | 25558 | `5b9e90394a363b1a93e07a167676be8b764a049e08a07057f9f877bd9dd3ebb7` |

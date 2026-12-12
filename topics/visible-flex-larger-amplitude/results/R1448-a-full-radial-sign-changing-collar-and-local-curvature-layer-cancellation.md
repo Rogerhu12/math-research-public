@@ -93,12 +93,12 @@ node fan_angular_curvature_fold.js .0005 80 128
 
 Every budget uses the displayed rational fan and all nine original times. The radial solve uses RK4 on B and its differentiated ODE. X_x is a separate second-order difference of reconstructed X; perturbative rate comparisons use the native edge. The nine-time data below are diagnostics. They do not certify any one of these finite widths. The preceding compact smooth-dependence proof justifies some positive width and the fixed rational full-time cost.
 
-| delta; nx/nq | min abs(det dX) | min support | sampled C | X_q change | relative g change | shape-norm change | max K positive | min K negative |
+|delta; nx/nq|min abs(det dX)|min support|sampled C|X_q change|relative g change|shape-norm change|max K positive|min K negative|
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 0.004; 24/48 | 81.6801578100 | 0.827745179469 | 1.68178952182 | 0.0412978513787 | 0.0383528143795 | 0.0171908399437 | 0.268277577248 | -0.267747469204 |
-| 0.002; 40/64 | 81.6924919231 | 0.831038385139 | 1.68077004093 | 0.0206379657144 | 0.0191816578028 | 0.00842860733732 | 0.267879929956 | -0.267747515773 |
-| 0.001; 56/96 | 81.6955750034 | 0.831859117688 | 1.68051542286 | 0.0103176110483 | 0.00959148630658 | 0.00413045989368 | 0.267780644130 | -0.267747528594 |
-| 0.0005; 80/128 | 81.6963446995 | 0.832064141120 | 1.68045180384 | 0.00515863303275 | 0.00479582673931 | 0.00174162306048 | 0.267755823413 | -0.267747535403 |
+|0.004; 24/48|81.6801578100|0.827745179469|1.68178952182|0.0412978513787|0.0383528143795|0.0171908399437|0.268277577248|-0.267747469204|
+|0.002; 40/64|81.6924919231|0.831038385139|1.68077004093|0.0206379657144|0.0191816578028|0.00842860733732|0.267879929956|-0.267747515773|
+|0.001; 56/96|81.6955750034|0.831859117688|1.68051542286|0.0103176110483|0.00959148630658|0.00413045989368|0.267780644130|-0.267747528594|
+|0.0005; 80/128|81.6963446995|0.832064141120|1.68045180384|0.00515863303275|0.00479582673931|0.00174162306048|0.267755823413|-0.267747535403|
 
 Root independently completed all four original budgets without changing any parameter or grid. Every returned scalar agrees with the original pack. It also independently derived the full frozen B_q equation, the constant solution c=-1/(4mu), both rows for b_q, the nonzero limiting X_q, and the two exact rational full-time curvature comparisons.
 

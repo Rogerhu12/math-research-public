@@ -24,32 +24,32 @@
 
 实际17记录：
 
-| 项 | 实际值 |
+|项|实际值|
 |---|---|
-| failure reason | A declared fixed normal plane did not return every original stage equation |
-| failure_stage / completed_stages | 30 / 29 |
-| requested angular order | 1 |
-| final_original_endpoint_reread | false |
-| final_original_endpoint_passed | null |
-| 当前已完成root | 0 |
-| root failure / jet upgrades | 1 / 0 |
-| current grid roots / second jets | false / false |
-| closure jet角求值 | 4832 |
-| frame reverse角积 | 1440 |
-| stage equation角求值 | 4352 |
-| stage matrix角求值 | 1040 |
-| stage angular matrix角求值 | 0 |
-| 3×3solve attempts | 1026 |
-| 隐式solve attempts / matrix角行 | 0 / 3120 |
-| stage root attempts / successes | 240 / 232 |
-| stage Newton updates | 786 |
-| stage backtrack evaluations | 1560 |
+|failure reason|A declared fixed normal plane did not return every original stage equation|
+|failure_stage / completed_stages|30 / 29|
+|requested angular order|1|
+|final_original_endpoint_reread|false|
+|final_original_endpoint_passed|null|
+|当前已完成root|0|
+|root failure / jet upgrades|1 / 0|
+|current grid roots / second jets|false / false|
+|closure jet角求值|4832|
+|frame reverse角积|1440|
+|stage equation角求值|4352|
+|stage matrix角求值|1040|
+|stage angular matrix角求值|0|
+|3×3solve attempts|1026|
+|隐式solve attempts / matrix角行|0 / 3120|
+|stage root attempts / successes|240 / 232|
+|stage Newton updates|786|
+|stage backtrack evaluations|1560|
 
 不能将已完成root=0误写成没有尝试Newton；完整阶段与逐角成功数也不是同一计数口径。18 bound_snapshots=1、cross_point_backfill=false，current residual/controls及所有场统计null。现有公开compact没有第30阶段逐角残差/矩阵/具体触球归因，不能猜其数值失败种类。
 
 ## 4. 完整实际来源、输出与耗时
 
-| 角色 | 完整SHA256 / 提交 |
+|角色|完整SHA256 / 提交|
 |---|---|
 | 科学17 source commit | `429b7a0cc9f73ff88971cd87ee7591927d0cfcdb` |
 | launcher | `b7e56936ba3746fe44c5322464d9c391670df2ea529448132b5c4fbf0018e9f2` |

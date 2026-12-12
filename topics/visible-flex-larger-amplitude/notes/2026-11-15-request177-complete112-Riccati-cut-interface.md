@@ -8,7 +8,7 @@
 
 ## 1. 冻结运行文件与来源
 
-| 文件 | bytes | SHA-256 |
+|文件|bytes|SHA-256|
 |---|---:|---|
 | `computations/geometry_20261115_stored_C_finite_head_riccati.py` | 84732 | `34606e3fea2093f78cc3cb88fa6e5f7bcc32112c8f9053484628ad1a16e11124` |
 | `computations/root_20261115_riccati_head_scalar_readout.py` | 28810 | `13cf5b44d3da7d8aa9fdf48a1bb735e450c30e6c6db4f7d038a183e1ba56e88f` |
@@ -25,7 +25,7 @@
 
 本次是 17 个 direct pins：保原 162 的连续 C、深端、旧通量/射影与 rules/恢复来源，去掉旧读回入口，新增本 Riccati 科学源和必要摘要 reader。全部原公式的更深恢复来源另由 `source-dependencies.json` 和原 public resume 验证。
 
-| 源文件 | SHA-256 |
+|源文件|SHA-256|
 |---|---|
 | `geometry_20261115_stored_continuous_E_cover_v3.py` | `f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df` |
 | `geometry_20261115_stored_continuous_E_cover_v2.py` | `004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea` |
@@ -51,7 +51,7 @@
 
 三原件均由真实历史 `8bd267107cc8710d371f3b62c02986655ac965b0` 恢复，目标路径、原 bytes/SHA 和两个 ready 的 Git blob 都在 request 中，不依赖当前 main 常驻 raw。
 
-| 原件角色 | runtime basename | bytes | SHA-256 |
+|原件角色|runtime basename|bytes|SHA-256|
 |---|---|---:|---|
 | config | `tail-config.json` | 2161 | `01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5` |
 | calibration_ledger | `ledger-ready.json` | 109004 | `563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6` |
@@ -186,7 +186,7 @@ full-cut 与168/169所需的指定物理 far 单位取向行是不同目标。�
 
 完整 payload 仍保每个已访问 panel 的同 C 系数、两个 barrier 的全初值/系数/矩阵误差/闭分母、整比值管、幅度、frame/change、实际 cut 交集和未付条件。表中的 scope 不等于把大阵全部传回聊天。
 
-| 原 ledger 名 | 数学/运行责任 | 新 reader 返回范围 |
+|原 ledger 名|数学/运行责任|新 reader 返回范围|
 |---|---|---|
 | `coefficient_boxes` | 原整闭面板几何与系数包围 | 完整流 SHA/bytes/行数，未逐值独核 |
 | `accepted_panels` | 准备的完整 panel/barrier/状态记录 | 完整流 SHA/bytes/行数；prepared 不自动是 paid |
@@ -260,15 +260,15 @@ python geometry_20261115_stored_C_finite_head_riccati.py
 
 两个 result SHA 由本次真实文件产生；缺任一不能借历史结果补填。运行 require_actions 约束仓库 `Rogerhu12/math-research-public`，原科学子进程无 GitHub token。
 
-| 阶段 | 保留/明确工作参数 | Actions 硬 timeout |
+|阶段|保留/明确工作参数|Actions 硬 timeout|
 |---|---|---:|
-| 原 v3 连续 C | 256 bits、六 primitive、1440片、3600 s、200000 integral panels、200000 inverse nodes；原96/80/24 bit目标、100000 eval、depth48、query12、guard8全保 | 75 min |
-| 原 cut 两 jet 读回 | 所有点叶原 dyadic hull，不添加宽度门 | 10 min |
-| R312 全112深端 | port159、256 bits、原完整根族 | 5 min |
-| 本 R375 有限头 | 14400 s 内部计时、25M面板 attempts、2GiB实际可用储备、原32/1/2/24/12策略 | 250 min |
-| 必要线性/规则读回 | 单份90KB，实际错误/未付范围 | 30 min |
-| compute job | 全链 | 360 min |
-| report job | 原必要小块复读与 scope | 5 min |
+|原 v3 连续 C|256 bits、六 primitive、1440片、3600 s、200000 integral panels、200000 inverse nodes；原96/80/24 bit目标、100000 eval、depth48、query12、guard8全保|75 min|
+|原 cut 两 jet 读回|所有点叶原 dyadic hull，不添加宽度门|10 min|
+|R312 全112深端|port159、256 bits、原完整根族|5 min|
+|本 R375 有限头|14400 s 内部计时、25M面板 attempts、2GiB实际可用储备、原32/1/2/24/12策略|250 min|
+|必要线性/规则读回|单份90KB，实际错误/未付范围|30 min|
+|compute job|全链|360 min|
+|report job|原必要小块复读与 scope|5 min|
 
 namespace 18,900 s 是**启动时预算裁剪计划**：原 rules startup 之后，按本次实际剩余给 linear 的 budget；它不是 namespace 绝对 kill timer。科学源内部线性时钟始于输入 binding/runtime setup 后，setup 不计入该 14,400 s。真正外层硬限为各 step/job timeout。2700 s 读回余量也是资源计划，不是无条件保证；延迟或外层超时必须如实保为 partial。
 

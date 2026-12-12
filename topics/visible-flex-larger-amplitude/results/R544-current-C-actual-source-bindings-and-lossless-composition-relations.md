@@ -57,14 +57,14 @@ actual217 的闭面入口实际文件为：
 
 本计划对这些真实依赖作拓扑级联。分组如下：
 
-| 来源角色 | 新视图数 | 具体责任 |
-| --- | ---: | --- |
-| 首轮 launcher、必要 reader、构造 policy、postsolve/reader/held、独立 closed 入口 | 7 | 当前 client argv、真实父 launcher 与闭面入口自身份 |
-| 同 far 的 worker、client、sampler、driver、owner、必要 reader、postsolve/reader/held | 9 | 保原完整112 far复用及新网格、真实 native 和全450求解 |
-| union-M 的 worker、client、sampler、checkpoint、driver、owner、phase reader、必要 reader | 8 | 原112与新增模态的真实来源及新M父、状态、全部返回责任 |
-| union-M Saved/radial/prefix/shared/cut/atlas/caps/material/reach/metric/held，以及 evidence/display/postsolve链 | 17 | 当前完整M场到闭面和所有原消费者的实际来源 |
-| 同 C 的 head、leaf、bridge、tail、三层 metric、evidence | 8 | 原R489/R492/R495/R500/R504同C语义与新实际来源共存 |
-| 合计 | 49 | 每个视图均有独立实际名称和完整输出身份 |
+|来源角色|新视图数|具体责任|
+|---|---:|---|
+|首轮 launcher、必要 reader、构造 policy、postsolve/reader/held、独立 closed 入口|7|当前 client argv、真实父 launcher 与闭面入口自身份|
+|同 far 的 worker、client、sampler、driver、owner、必要 reader、postsolve/reader/held|9|保原完整112 far复用及新网格、真实 native 和全450求解|
+|union-M 的 worker、client、sampler、checkpoint、driver、owner、phase reader、必要 reader|8|原112与新增模态的真实来源及新M父、状态、全部返回责任|
+|union-M Saved/radial/prefix/shared/cut/atlas/caps/material/reach/metric/held，以及 evidence/display/postsolve链|17|当前完整M场到闭面和所有原消费者的实际来源|
+|同 C 的 head、leaf、bridge、tail、三层 metric、evidence|8|原R489/R492/R495/R500/R504同C语义与新实际来源共存|
+|合计|49|每个视图均有独立实际名称和完整输出身份|
 
 41 个核心视图保留原科学 API 的语义 schema，来源变化由新文件名及完整身份明示；不能据仍兼容的 API schema 声称旧源码被执行。8 个同 C 视图另将独立 request217 schema/frame 显式变为 request230。closed 入口也有独立新 schema/frame。
 
@@ -97,8 +97,8 @@ basename 只接受 `[A-Za-z0-9_.-]+`，排除空名、`.`、`..`、斜杠及 JSO
 
 被识别的行改写为明确三列：
 
-| 列 | 含义 |
-| --- | --- |
+|列|含义|
+|---|---|
 | `original_change_index` | 该行在原完整 change 列表的零基地址 |
 | `source_basename` | 完整原 source 名称 |
 | `after_sha256` | 完整原64字符SHA |
@@ -167,8 +167,8 @@ R545 需要把本实现接到真实新 request230，至少保持以下关系：
 
 本次三个运行来源的完整身份为：
 
-| 文件 | bytes | SHA-256 |
-| --- | ---: | --- |
+|文件|bytes|SHA-256|
+|---|---:|---|
 | `root_20261116_complete_source_composition_relations.py` | 8567 | `7bc351fe46ce6c8bf94ba067b106a0a21bd89950277910fe46006c502815b163` |
 | `root_20261116_current_C_bound_source_views.py` | 16140 | `78ac0c9624beaa1ea2dd660f761b8c49ef56c49794d3928233625d86faff5104` |
 | `r544-current-C-actual-binding-source-plan.json` | 76039 | `10002d1bacbf88792750884537ae16b0c1993049be8bb2306502339032a98a2b` |

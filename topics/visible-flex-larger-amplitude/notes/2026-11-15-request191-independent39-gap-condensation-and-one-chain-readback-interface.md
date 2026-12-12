@@ -14,7 +14,7 @@ R361 已记录 actual171 最后六个38阶段的最近拒绝均指向未选 RIGH
 
 下表文件除workflow外均放 `topics/visible-flex-larger-amplitude/computations/`；workflow放 `.github/workflows/`。本接口放 `notes/2026-11-15-request191-independent39-gap-condensation-and-one-chain-readback-interface.md`。
 
-| 文件 | bytes | SHA256 |
+|文件|bytes|SHA256|
 |---|---:|---|
 | `geometry_20261115_thirty_nine_query_domain_operator.py` | 38705 | `0dc60f8a43da0eed700e9e70235759b42890c038121c1f5a973fc6a417bf038d` |
 | `geometry_20261115_thirty_nine_query_condensed_warm.py` | 50914 | `568d1f22ef9de4fe31d1a9e570ed66b3b91fb51525fc5dd5eb27f99c4901d3a9` |
@@ -44,10 +44,10 @@ R407 adapter 已单独发表在 `94c9eac2461e2b7285413b56639104a4765ea540`，本
 
 初始父场必须来自官方完整已完成的 actual98 artifact：
 
-| 字段 | 固定值 |
+|字段|固定值|
 |---|---|
-| run / artifact | 43677587785 / 14147700690 |
-| artifact name | visible-followup-condensedqp-43677587785-1 |
+|run / artifact|43677587785 / 14147700690|
+|artifact name|visible-followup-condensedqp-43677587785-1|
 | source | `918fdb11dbb7a424b6149b405e2c7fab3cc0c737` |
 | 完整ZIP | 809042943 B / `9917774d965e86b0a8d46677a1f54c0fb23fc8fa61a67cbab998e7493d33151a` |
 | 原 warm-001.json.gz | 4927052 B / `b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67` |
@@ -57,7 +57,7 @@ R407 adapter 已单独发表在 `94c9eac2461e2b7285413b56639104a4765ea540`，本
 
 原四数学输入从同固定历史source恢复：
 
-| 文件 | SHA256 |
+|文件|SHA256|
 |---|---|
 | accepted.json.gz | `b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff` |
 | prepared.json.gz | `0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714` |
@@ -83,16 +83,16 @@ R407 adapter 已单独发表在 `94c9eac2461e2b7285413b56639104a4765ea540`，本
 全部真实physical endpoint是
 `[459,460,462,463,...,491]`，共32节点。**节点461不是保留的B列**，也不补零B列；它仍是完整H中的真实自由变量。
 
-| 范围 | 维数 / 责任 |
+|范围|维数 / 责任|
 |---|---|
-| 完整原外变量坐标 | 236036 |
-| B的真实physical节点 | 32×338 |
-| 全3 scalar controls | 保留 |
-| 真实local B维数 | 10819 |
-| 原C选择 | 节点471..482与原全3 controls，共4059 |
-| 自由core | 原109 |
-| B在C外节点 | 459,460,462..470,483..491 |
-| 真实gap | node461的338物理坐标在完整H内被消元 |
+|完整原外变量坐标|236036|
+|B的真实physical节点|32×338|
+|全3 scalar controls|保留|
+|真实local B维数|10819|
+|原C选择|节点471..482与原全3 controls，共4059|
+|自由core|原109|
+|B在C外节点|459,460,462..470,483..491|
+|真实gap|node461的338物理坐标在完整H内被消元|
 
 当前query的端点集合不再连续，因而不能直接调用8479原仅支持连续保留窗口的binder。这是本次必须实作的数学适配，而不是一般审计项目。
 
@@ -241,20 +241,20 @@ workflow随后只读原rules `runner-result.json`。最终cleanup同时要求：
 
 资源是原155八批合同，不因39查询或gap461自动声称可在原时间内完成：
 
-| 层 | 原值及范围 |
+|层|原值及范围|
 |---|---|
-| 每model |1200秒；原内部check和原判据|
-| condensation |600秒|
-| trial/recovery reserve |90 /30秒|
-| working rows /dual sweeps |512 /200|
-| line-search limit |17档|
-| damping /LSMR /projection |270 /200 /200|
-| fresh FD |原完整方向/steps/Richardson，原流程|
-| 批次数 |最多8|
-| between-batches loop |10500秒，从初始恢复/public-source完成后计时，不中断已进入的原call|
-| Actions science step |175分钟，包含该step内的恢复、模型及FD|
-| always必要读回 |10分钟|
-| job |195分钟，包含setup、science、读回、cleanup|
+|每model|1200秒；原内部check和原判据|
+|condensation|600秒|
+|trial/recovery reserve|90 /30秒|
+|working rows /dual sweeps|512 /200|
+|line-search limit|17档|
+|damping /LSMR /projection|270 /200 /200|
+|fresh FD|原完整方向/steps/Richardson，原流程|
+|批次数|最多8|
+|between-batches loop|10500秒，从初始恢复/public-source完成后计时，不中断已进入的原call|
+|Actions science step|175分钟，包含该step内的恢复、模型及FD|
+|always必要读回|10分钟|
+|job|195分钟，包含setup、science、读回、cleanup|
 
 外层175分钟可能先于内部between-batches检查终止一个原call；这是可复现资源partial，不能称原模型拒绝或所有8批完成。LAPACK/QR原不可抢占调用仍可能越过内部deadline后才返回；没有新性能保证。已刊R407只支付其数学消元，不支付本次运行速度、内存或实际QP可用性。
 

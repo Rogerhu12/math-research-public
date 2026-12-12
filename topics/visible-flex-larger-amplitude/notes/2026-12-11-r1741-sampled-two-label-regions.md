@@ -20,13 +20,13 @@ An interior minimum of $\theta+2\arcsin(c/2)$ satisfies $c^2=(s^2-1)/2$ by diffe
 
 ## Results and limits
 
-| Clock count | Mesh | Padding | Phase | Forbidden samples | Outside sampled tangent balls after padding | Components hitting inner balls | Components hitting exterior balls |
+|Clock count|Mesh|Padding|Phase|Forbidden samples|Outside sampled tangent balls after padding|Components hitting inner balls|Components hitting exterior balls|
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 17 | .035 | .017505 | 0 | 15691 | 4067 | 3 | 0 |
-| 17 | .035 | .017505 | .39 | 17913 | 3691 | 1 | 0 |
-| 17 | .035 | .017505 | .78 | 13046 | 81 | 2 | 0 |
-| 9 | .03 | .003 | 0 | 30327 | 8182 | 1 | 0 |
-| 9 | .03 | .003 | .39 | 33226 | 6870 | 1 | 0 |
-| 9 | .03 | .003 | .78 | 24291 | 229 | 2 | 0 |
+|17|.035|.017505|0|15691|4067|3|0|
+|17|.035|.017505|.39|17913|3691|1|0|
+|17|.035|.017505|.78|13046|81|2|0|
+|9|.03|.003|0|30327|8182|1|0|
+|9|.03|.003|.39|33226|6870|1|0|
+|9|.03|.003|.78|24291|229|2|0|
 
 No sampled component met both classes in any of these $26$ grids. At time zero the largest component on the first grid already reached second coordinate $-1.43$ and height $.875$ in its bounding box. The direct four-centre argument uses an **exterior witness from diameter**, which the sampled test never included. The absence of a two-colour sample therefore does not indicate that the gaps can close. No part of the analytic contradiction depends on voxel connectivity.

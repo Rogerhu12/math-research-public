@@ -69,20 +69,20 @@ R(s,\eta)\ge \underline{R_0}-\sum_{j=1}^{20}\overline{|R_j|}=:R_*.
 
 下表为包络下界的小数显示，正式有向值在 JSON 的 mantissa/exponent 中。
 
-| 段 | 背景类型 | 水平半径下界 |
+|段|背景类型|水平半径下界|
 |---:|---|---:|
-| 0 | Hermite | 0.9084860642 |
-| 1 | angle boost | 1.0145730584 |
-| 2 | first descending turn | 1.0513565313 |
-| 3 | coast | 0.3526623595 |
-| 4 | speed sync | 0.3391661691 |
-| 5 | loop outward turn | 0.2181733770 |
-| 6 | loop coast | 0.3481450804 |
-| 7 | loop inward turn | 0.3832712554 |
-| 8 | coast | 0.3499972285 |
-| 9 | terminal turn | 0.3353957780 |
-| 10 | terminal coast | 0.3086110240 |
-| 11 | terminal brake | 0.2999989384 |
+|0|Hermite|0.9084860642|
+|1|angle boost|1.0145730584|
+|2|first descending turn|1.0513565313|
+|3|coast|0.3526623595|
+|4|speed sync|0.3391661691|
+|5|loop outward turn|0.2181733770|
+|6|loop coast|0.3481450804|
+|7|loop inward turn|0.3832712554|
+|8|coast|0.3499972285|
+|9|terminal turn|0.3353957780|
+|10|terminal coast|0.3086110240|
+|11|terminal brake|0.2999989384|
 
 完整重跑在2.3–6.5秒内完成，峰RSS不超过44148KiB，exit0；不构造 BVP 或 Jacobian。补充输入守卫要求base mode为2且blend范围恰为整个径向区间，不改变当前包络。
 

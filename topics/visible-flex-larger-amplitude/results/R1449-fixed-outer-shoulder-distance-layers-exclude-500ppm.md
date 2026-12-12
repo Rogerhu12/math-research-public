@@ -32,29 +32,29 @@ The continuous physical word consists of the finite endpoint-system outputs, bot
 
 Complete immutable pure sources, each below 100 KB:
 
-| Role | Git blob | Bytes |
+|Role|Git blob|Bytes|
 |---|---|---:|
-| Corrected interval, volume and cold entry, with full proof | c8d6d4ea3431414c6f6d91c21387226feb6b60ae | 20918 |
-| Distance-potential construction and original cold wrapper | ec3912dff10ad042fe15332d4cdaa4a765ab08a5 | 5773 |
-| Actual physical collar, endpoint and metric implementations | 4200807dffc90e30b322e697ba928d40cc8a91b2 | 29842 |
-| Complete earlier cold physical sources and failed budgets | 5d8316982896ff9c9d744280242951d5c0235a01 | 98776 |
-| Original-descent alias source | 43993e89d1c71ee8527d3b1b39b51e2d613fd8c2 | 23564 |
-| Complete selected module manifest | 809ff4aab72312fb2c0abffa21dc7e920d57ede9 | 8077 |
-| Independent native source/identity/closure reviewer | ef44925757d21aa419a82ab444e604b584c766a9 | 7584 |
+|Corrected interval, volume and cold entry, with full proof|c8d6d4ea3431414c6f6d91c21387226feb6b60ae|20918|
+|Distance-potential construction and original cold wrapper|ec3912dff10ad042fe15332d4cdaa4a765ab08a5|5773|
+|Actual physical collar, endpoint and metric implementations|4200807dffc90e30b322e697ba928d40cc8a91b2|29842|
+|Complete earlier cold physical sources and failed budgets|5d8316982896ff9c9d744280242951d5c0235a01|98776|
+|Original-descent alias source|43993e89d1c71ee8527d3b1b39b51e2d613fd8c2|23564|
+|Complete selected module manifest|809ff4aab72312fb2c0abffa21dc7e920d57ede9|8077|
+|Independent native source/identity/closure reviewer|ef44925757d21aa419a82ab444e604b584c766a9|7584|
 
 The manifest fixes every selected filename, whole-source length, Git object and parent. Thirteen main sources are fixed at commit60616f33b254cdebed0acd774b07dd2e56e25f91, under computations/reverse_6b811939/circle_front and its stated parent. Restore the complete source packs by their manifest entries and run `node weak_strip_tube_verified_cold.js`. The native reviewer actually verified all52 selected modules,150 literal relative-require edges and166246 source bytes before this exact entry. The original nested physical input fit and both entire certificates ran together.
 
 [Native workflow](https://github.com/Rogerhu12/math-research-public/blob/570197e39b04b86db8c1515510c5a3ee73c81d79/.github/workflows/larger-6b811939-fixed-certificate-audits.yml), [run48159798611/job147809418054](https://github.com/Rogerhu12/math-research-public/actions/runs/48159798611/job/147809418054), Node v24.22.3, completed2026-12-08T20:59:53.769Z. It returned exit0 and no stderr. Its full609-byte result has SHA25637afd9dd05f1838e2c5b24661799440bb9e6b643b27d36dc8e69152ec29be766.
 
-| Native continuous certificate item | Full return |
+|Native continuous certificate item|Full return|
 |---|---:|
-| First eikonal / area squared residual bounds | 9.58519951387208e-8 / 9.36539638577148e-8 |
-| Second eikonal / area squared residual bounds | 1.0132024103697939e-7 / 9.912125535122951e-8 |
-| Points per complete state cover | 1966080, both states |
-| Continuous squared residual R | 2.7356465080084486e-6 |
-| Lower V0(.26) after all prices | .4006611006698408 |
-| Upper Vminus at the enlarged level after all prices | .3999834008569455 |
-| Positive half-area comparison gap after kappa | .0002775163202903272 |
+|First eikonal / area squared residual bounds|9.58519951387208e-8 / 9.36539638577148e-8|
+|Second eikonal / area squared residual bounds|1.0132024103697939e-7 / 9.912125535122951e-8|
+|Points per complete state cover|1966080, both states|
+|Continuous squared residual R|2.7356465080084486e-6|
+|Lower V0(.26) after all prices|.4006611006698408|
+|Upper Vminus at the enlarged level after all prices|.3999834008569455|
+|Positive half-area comparison gap after kappa|.0002775163202903272|
 
 These are the outputs of one complete native invocation; earlier V8 values above are a separate executed word. That older invocation did not emit a physical-word hash, so a later reconstructed hash cannot retrospectively identify it. The proof and all checks were evaluated on the same in-memory physical constants within each invocation. The pure fingerprint helper4b5967826377801c93c0bbde14872318120015af exists for later reconstructions; it hashes the physical coefficients only and does not certify equality with an unrecorded earlier digest.
 

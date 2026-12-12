@@ -32,12 +32,12 @@ equal the matrices or weights of request63.
 
 All four old eighteen-query files remain unchanged. The new files are:
 
-| File in computations | Bytes | SHA256 |
+|File in computations|Bytes|SHA256|
 |---|---:|---|
-| geometry_20261114_nineteen_query_domain_operator.py | 29481 | 945114799a2cf564c59b463e1429b55119d4ad421bc5f3414c7143333e43d35e |
-| geometry_20261114_nineteen_query_condensed_warm.py | 40216 | 63ec6bd0da782933ad01628c686499d6325fa10df2c624f97c6f131a233e8d39 |
-| geometry_20261114_nineteen_query_condensed_response.py | 2613 | 6b497ddec4dbf9a307f5501b352fc520d115f08a9eb7d5e8b6cb8dd03cf965bb |
-| geometry_20261114_nineteen_query_collocation_observer_warm.py | 16720 | 7fee2874557ca6681743bc5607a2ea59a72c2b3f474bc9fc701898569bb62282 |
+|geometry_20261114_nineteen_query_domain_operator.py|29481|945114799a2cf564c59b463e1429b55119d4ad421bc5f3414c7143333e43d35e|
+|geometry_20261114_nineteen_query_condensed_warm.py|40216|63ec6bd0da782933ad01628c686499d6325fa10df2c624f97c6f131a233e8d39|
+|geometry_20261114_nineteen_query_condensed_response.py|2613|6b497ddec4dbf9a307f5501b352fc520d115f08a9eb7d5e8b6cb8dd03cf965bb|
+|geometry_20261114_nineteen_query_collocation_observer_warm.py|16720|7fee2874557ca6681743bc5607a2ea59a72c2b3f474bc9fc701898569bb62282|
 
 The domain source pins its implementation origin to the original
 eighteen-query domain SHA
@@ -157,10 +157,10 @@ the declared query set does not relabel the old eighteen-query output.
 The initial parent is the completed public request63 run43646179305,
 source db6d728f30ee2d0c9ea62c96c622d8d85d2354b2:
 
-| Original file | Bytes | SHA256 |
+|Original file|Bytes|SHA256|
 |---|---:|---|
-| eighteen-condensed-warm/warm-001.json.gz | 4799943 | 6934054f06c42ab20bc0401133d91bffe9cf90ca4b8f42c14524091d15f82b0a |
-| eighteen-condensed-warm/driver-status.json, original decoded bytes | 1810333 | 8785231faf9785c29dffc37bf4415d235d4dbb78d249a06f7cdbe658aef76f46 |
+|eighteen-condensed-warm/warm-001.json.gz|4799943|6934054f06c42ab20bc0401133d91bffe9cf90ca4b8f42c14524091d15f82b0a|
+|eighteen-condensed-warm/driver-status.json, original decoded bytes|1810333|8785231faf9785c29dffc37bf4415d235d4dbb78d249a06f7cdbe658aef76f46|
 
 The published directory is
 `notes/public-actions-43646179305-1-condensedqp/`.
@@ -187,21 +187,21 @@ a future parent that has not yet been produced.
 
 The intended request64 budgets are unchanged from request63:
 
-| Parameter | Value |
+|Parameter|Value|
 |---|---:|
-| damping lambda | 270 |
-| original LSMR iterations | 200 |
-| baseline C projection sweeps | 200 |
-| maximum local working rows | 512 |
-| local dual sweeps | 200 |
-| complete model calls | 1 |
-| overall budget seconds | 1200 |
-| complete-H candidate seconds | 600 |
-| original-trial reserve seconds | 90 |
-| final recovery reserve seconds | 30 |
-| original backtracking trials | 17 |
-| material-angle check count | 4096 |
-| original physical domain angles per selected query | 2048 |
+|damping lambda|270|
+|original LSMR iterations|200|
+|baseline C projection sweeps|200|
+|maximum local working rows|512|
+|local dual sweeps|200|
+|complete model calls|1|
+|overall budget seconds|1200|
+|complete-H candidate seconds|600|
+|original-trial reserve seconds|90|
+|final recovery reserve seconds|30|
+|original backtracking trials|17|
+|material-angle check count|4096|
+|original physical domain angles per selected query|2048|
 
 The original complete A, A-transpose, B and B-transpose readbacks,
 same-fixed-objective C/H comparison, original feasible-ray backup,

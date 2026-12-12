@@ -60,7 +60,7 @@ schema 为 `a04-historical-location-parameters-v1`，完整有序名称为：
 
 当准备器生成 `supplied-location-provenance.json` 时，它保存的是完整 `original_payload`、完整 `ordered_records` 和准确节点/scalar 绑定；不是只保存十一份文件名或计数。新消费者从该完整来源重新按原规则读十一份，并在真实旧 dc5 上解析 indexed 点，最后核三套准确字集合的既有实际指纹：
 
-| 集合 | 实际条数 | 完整有序化字集合 SHA256 |
+|集合|实际条数|完整有序化字集合 SHA256|
 |---|---:|---|
 | curvature | 1250 | `0d18c105c0899f463979a1a99b28c7c74cc26dd3f3132ad58bae8803374ba9a8` |
 | radius | 208 | `1758d6f5c7376dacf573d8495f576e62d06277f0b3be158e7b7b444def79d471` |
@@ -72,7 +72,7 @@ schema 为 `a04-historical-location-parameters-v1`，完整有序名称为：
 
 实际记录在 `notes/2026-11-26-public-actions-45870334713-1-part-001.md` 至 `part-005.md`；各条保留实际 launcher/source、CLI、输入与输出身份。下表的序号是本 run 的真实执行顺序，不是历史编号 3/17/21/26/30。
 
-| Run 05 步 | 实际作用与科学主体 | 物理地址来源 |
+|Run 05 步|实际作用与科学主体|物理地址来源|
 |---:|---|---|
 | 1 | 067b warm 再生；实际未传完整求解 `--implementation` | 产生 warm、节点、scalar 输入；不运行本轮 SO3 几何选点或永久点更新 |
 | 2 | 4e 独立轴对称参考准备 | 完整十一份参数，按 §2 真实绑定成 $P_0$ |
@@ -80,18 +80,18 @@ schema 为 `a04-historical-location-parameters-v1`，完整有序名称为：
 | 4 | 359 direct-SOC，02875 完整分离 helper | `locations.json`、真实第 3 步 restart report；同 $G_{05}$ |
 | 5 | 7b7 / d2 R696 角向表示首方向 | `locations.json`、真实第 3 步 report；同 $G_{05}$ |
 | 6 | 606 原 integral 范数首方向 | `locations.json` 与第 3、4、5 步完整报告；同 $G_{05}$ |
-| 7 | e54 纯来源/初点/地址指纹读取 | 只消费既有第 2–6 步输入和报告，不生成场或新地址 |
+|7|e54 纯来源/初点/地址指纹读取|只消费既有第 2–6 步输入和报告，不生成场或新地址|
 | 8 | 606 integral 真实 restart | `locations.json` 与第 3、4、5、6 步完整报告，第 6 步真实父；同 $G_{05}$ |
-| 9 | 6d54 纯读取第 8 步 | 只转录和核已有报告字段 |
-| 10 | e54 全历史指纹读取至第 8 步 | 完整既有报告与真实 carrier，不生成新场地址 |
-| 11 | 6253 所有实际 trial 家族读取 | 只从第 8 步实际记录复制已有地址，不作连续位置搜索 |
+|9|6d54 纯读取第 8 步|只转录和核已有报告字段|
+|10|e54 全历史指纹读取至第 8 步|完整既有报告与真实 carrier，不生成新场地址|
+|11|6253 所有实际 trial 家族读取|只从第 8 步实际记录复制已有地址，不作连续位置搜索|
 | 12 | 8f37 / b712 gamma-KKT 显式 H 初读，实际失败 | `locations.json` 与第 3、4、5、6、8 步报告；根状态不是额外物理地址 |
-| 13 | c3fd 纯读取第 12 步 | 来源、原点、根与已有几何字段归因 |
-| 14 | b3d 实际保存 KKT 矩阵归因 | 读取已保存矩阵/状态，计算诊断；不读新场或生成物理位置 |
+|13|c3fd 纯读取第 12 步|来源、原点、根与已有几何字段归因|
+|14|b3d 实际保存 KKT 矩阵归因|读取已保存矩阵/状态，计算诊断；不读新场或生成物理位置|
 | 15 | 68a6 / 42ea fixed-normal 初读，实际失败 | 上述完整输入再加第 12 步；同 $G_{05}$ |
-| 16 | 8381 纯读取第 15 步 | 只核完整来源及已记录 normal 状态 |
+|16|8381 纯读取第 15 步|只核完整来源及已记录 normal 状态|
 | 17 | e8e0 / 42ea 显式 H fixed-normal 初读，实际失败 | 上述输入再加第 15 步完整报告；同 $G_{05}$ |
-| 18 | f826 纯读取第 17 步 | 只核完整来源及已记录状态 |
+|18|f826 纯读取第 17 步|只核完整来源及已记录状态|
 
 第 1 步 `reproduce_and_solve.py` 的真实无 `--implementation` 分支顺序调用 `rebuild_fullclosed.py`、`rebuild_closed_warm.py`，然后返回 warm 输入；它不会进入该脚本可选的完整非线性求解分支。warm 再生含节点积分和既有桥接，不能称为无科学计算，但这不是新的 SO3 几何选点过程。其报告、节点和 scalar 输入也不是下列完整 driver 的新增位置 manifest。新增位置的初始来源严格由第 2 步的十一份包决定。
 
@@ -173,7 +173,7 @@ b3d 对来源已绑定的真实 saved 9×9 KKT 矩阵、同矩阵点 state 和 r
 
 Run 07 首参考实际载体与旧 Run 05 全文件不同，不能由同 CLI 推出地址字相同：
 
-| 角色 | SHA256 | bytes |
+|角色|SHA256|bytes|
 |---|---|---:|
 | 旧 Run 05 carrier | `dc5ffc55ecc4478d265bbad6e8f2abcf672709d99365e14ead01478a4042e7d0` | 227202 |
 | 当前 Run 07 carrier | `7c8b3cbffd66a360b01341db8e1179f211da3c264de85812020a5e48ad5637c3` | 227211 |
@@ -195,7 +195,7 @@ Run 07 首参考实际载体与旧 Run 05 全文件不同，不能由同 CLI 推
 
 实际旧/新共同的三个数组摘要为：
 
-| 数组 | 实际摘要 |
+|数组|实际摘要|
 |---|---|
 | observation cells | `3ecef008e7512aa30ef85790e6a0e9bf0414adfed8698249be4fd5df7b19f31b` |
 | observation u | `ab35773d7256855fcca1355c933ebb2affd8f2e6a1544ea3c6cabf5950152c69` |
@@ -235,7 +235,7 @@ Run 07 首参考实际载体与旧 Run 05 全文件不同，不能由同 CLI 推
 
 下表是本次地址闭包直接核读的完整小源；不以简称代替实际来源身份。
 
-| 源码 | SHA256 |
+|源码|SHA256|
 |---|---|
 | `scripts/resume_20261120/reproduce_and_solve.py` | `067b3f2e14145a6f88b2d171c555f1174f0505b45a5aaf670c3ec2610f7c286d` |
 | `scripts/resume_20261120/rebuild_closed_warm.py` | `63950b72e75e8b6497ad2119ca16076c2c8749f9615166beb6d52adcab86708e` |

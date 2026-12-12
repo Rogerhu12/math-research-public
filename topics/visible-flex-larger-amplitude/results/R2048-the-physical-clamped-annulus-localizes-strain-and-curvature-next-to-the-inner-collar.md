@@ -4,15 +4,15 @@ Use the same balanced endpoint metric as R2016. For each of the seven repaired h
 
 Each trial represents a physical immersion on the entire outer annulus. Add quintic Hermite end corrections to the two-endpoint affine-position seed. The corrections impose both positions, tangents and second meridian derivatives. Subsequent angular periodic cubic splines multiplied by $u^3(1-u)^3$ times radial Legendre polynomials preserve these six end conditions. All six Euclidean pose parameters of the cap are free. The inner frame stays fixed. Fit the three Gram entries in a fixed-metric orthonormal frame, and reread independent finer grids. Differentiate the same physical interpolant twice to measure the maximum absolute principal curvature in its **own** first fundamental form.
 
-| Physical time | Peak fixed-metric Gram error | RMS Gram error | Peak actual curvature | Smallest area ratio |
+|Physical time|Peak fixed-metric Gram error|RMS Gram error|Peak actual curvature|Smallest area ratio|
 |---:|---:|---:|---:|---:|
-| .3548576614 | .0572323 | .0155003 | 23.1078 | .96413 |
-| .4024548390 | .0606850 | .0162916 | 25.3174 | .96076 |
-| .4509914298 | .0627484 | .0157204 | 24.9357 | .95757 |
-| .5000000000 | .0615459 | .0154154 | 23.8093 | .96056 |
-| .5490085702 | .0624250 | .0175200 | 26.7618 | .95889 |
-| .5975451610 | .0612994 | .0163668 | 25.4061 | .96075 |
-| .6451423386 | .0574893 | .0155014 | 23.1884 | .96450 |
+|.3548576614|.0572323|.0155003|23.1078|.96413|
+|.4024548390|.0606850|.0162916|25.3174|.96076|
+|.4509914298|.0627484|.0157204|24.9357|.95757|
+|.5000000000|.0615459|.0154154|23.8093|.96056|
+|.5490085702|.0624250|.0175200|26.7618|.95889|
+|.5975451610|.0612994|.0163668|25.4061|.96075|
+|.6451423386|.0574893|.0155014|23.1884|.96450|
 
 The table uses degree count 10 and 48 angular controls fitted on 42 meridian panels and 192 angles, with independent 84-panel, 384-angle readback. In all seven cases the worst strain lies at $x=1.7235119$, two fine panels after the inner edge; the maximum curvature also lies on that latitude in all seven, sometimes at a different longitude. At midpoint the inner and outer boundary Gram errors are below $1.0\cdot10^{-12}$ and $1.21\cdot10^{-6}$ respectively. The unconstrained fit reduced the midpoint error from .27578 in its uncorrected seed. The lower 7 by 32 basis gives midpoint errors .07713 peak, .02289 RMS and curvature 19.03, with maxima on the $x=1.7415179$ latitude. The midpoint finer trial gains metric accuracy while increasing actual curvature. Both trials are far outside the $3.014$ curvature budget.
 

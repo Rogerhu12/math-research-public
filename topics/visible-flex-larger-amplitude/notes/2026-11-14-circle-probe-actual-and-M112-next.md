@@ -14,13 +14,13 @@ preflight or a continuous domain bound.  Replaying the saved original RHS
 gave maximum difference exactly `0.0`; its saved Hermite curve had 25 bad
 queries and minimum beta squared `-0.14619094124759857` on this selection.
 
-| Field M | Angle N | Bad / 48 original-RHS Hermite queries | Minimum beta squared | Maximum endpoint nonmean height RHS | Maximum unit-circle curvature error |
-| ---: | ---: | ---: | ---: | ---: | ---: |
-| 96 | 1024 | 25 | -0.146190944924 | 1.10770567130e-2 | 2.33129221090e-3 |
-| 96 | 2048 | 26 | -0.211658175307 | 1.10770811576e-2 | 2.33129218729e-3 |
-| 112 | 2048 | 0 | 5.08594680423e-3 | 1.06863335181e-7 | 2.64286835572e-6 |
-| 128 | 2048 | 0 | 4.91991266345e-3 | 3.82904335756e-7 | 2.15049472230e-6 |
-| 160 | 4096 | 0 | 4.98154031063e-3 | 1.56837922317e-7 | 4.39718568335e-7 |
+|Field M|Angle N|Bad / 48 original-RHS Hermite queries|Minimum beta squared|Maximum endpoint nonmean height RHS|Maximum unit-circle curvature error|
+|---:|---:|---:|---:|---:|---:|
+|96|1024|25|-0.146190944924|1.10770567130e-2|2.33129221090e-3|
+|96|2048|26|-0.211658175307|1.10770811576e-2|2.33129218729e-3|
+|112|2048|0|5.08594680423e-3|1.06863335181e-7|2.64286835572e-6|
+|128|2048|0|4.91991266345e-3|3.82904335756e-7|2.15049472230e-6|
+|160|4096|0|4.98154031063e-3|1.56837922317e-7|4.39718568335e-7|
 
 At fixed `M=96`, changing the projection quadrature from 1024 to 2048
 changed its circle coefficients by at most `4.1700341892003014e-17`.

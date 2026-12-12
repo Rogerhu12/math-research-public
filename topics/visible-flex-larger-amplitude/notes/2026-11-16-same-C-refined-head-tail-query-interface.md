@@ -8,9 +8,9 @@
 
 ## 1. 唯一新科学 API 源
 
-| 路径 | bytes | SHA-256 |
+|路径|bytes|SHA-256|
 |---|---:|---|
-| computations/geometry_20261116_same_C_refined_head_tail_queries.py | 29687 | 2ab6b97fc77c520ed8b888d31a766d9e4e744fb40dc8af46dfd4d287f015b580 |
+|computations/geometry_20261116_same_C_refined_head_tail_queries.py|29687|2ab6b97fc77c520ed8b888d31a766d9e4e744fb40dc8af46dfd4d287f015b580|
 
 schema：
 
@@ -22,13 +22,13 @@ R500-same-semantic-C-refined-head-complete-tail-queries-v1
 
 直接依赖为以下完整原件；它们的原传递闭包也必须保留，不能只下载本表就省原loader责任。
 
-| 名称 | SHA-256 |
+|名称|SHA-256|
 |---|---|
-| geometry_20261116_same_C_refined_leaf_target_and_cut.py | a7b1bd9d64db43986b5718d664dc6209227cd89a0cd9fb490e8dc6f9f4482aa7 |
-| geometry_20261116_same_C_full_head_refinement.py | 0ce2f7ab8d1cfc95097ac8089c41ecc1f888343c8432255bd91b1d6cc5d3f8f8 |
-| geometry_20261115_current_C_ten_live_query_complete_metric.py | 77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892 |
-| geometry_20261115_same_job_C_live_query_provider.py | 07fc4e41a6318c43a6e03313356df4df7538ccd5ea110406434b2e420c09bcd9 |
-| geometry_20261115_stored_continuous_E_cover_v3.py | f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df |
+|geometry_20261116_same_C_refined_leaf_target_and_cut.py|a7b1bd9d64db43986b5718d664dc6209227cd89a0cd9fb490e8dc6f9f4482aa7|
+|geometry_20261116_same_C_full_head_refinement.py|0ce2f7ab8d1cfc95097ac8089c41ecc1f888343c8432255bd91b1d6cc5d3f8f8|
+|geometry_20261115_current_C_ten_live_query_complete_metric.py|77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892|
+|geometry_20261115_same_job_C_live_query_provider.py|07fc4e41a6318c43a6e03313356df4df7538ccd5ea110406434b2e420c09bcd9|
+|geometry_20261115_stored_continuous_E_cover_v3.py|f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df|
 
 R495四族已实际注册所用桥仍为 geometry_20261116_same_C_refined_metric_family_bridge.py /06656a5ed8bd020d7ab476ed9790f8fc9e4e75d3e7f61ef9c9cc1fb765ddfc74。本组件不复制它，也不扩它的family集合。
 
@@ -65,23 +65,23 @@ output必须属于R489已绑定的同一namespace和RUNNER_TEMP；large-arrays�
 
 必需args：
 
-| 字段 | 来源/含义 |
+|字段|来源/含义|
 |---|---|
-| computations | 实际原完整计算源目录，也是本helper HERE |
-| continuous_e_result | **旧**准确场definition所绑的真实原 C result |
-| continuous_e_result_sha256 | 上一字段真实SHA |
-| budget_seconds | 原完整metric/measurement阶段allowance |
-| c_query_precision_bits | 原R426 query算术精度 |
-| c_query_integral_absolute_bits | 原子积分绝对工作目标 |
-| c_query_integral_relative_bits | 原子积分相对工作目标 |
-| c_query_analytic_guard_bits | 原解析分支工作guard |
-| c_query_integral_evaluation_limit | 原积分evaluation工作预算 |
-| c_query_value_width_bits | 原值宽工作目标 |
-| c_query_integral_max_depth | 原积分最大细分深度 |
-| c_query_inverse_max_depth | 原逆像最大细分深度 |
-| c_query_max_panels | 原实际panel预算 |
-| c_query_max_nodes | 原实际query node预算 |
-| c_query_budget_seconds | 原累计active query秒数 |
+|computations|实际原完整计算源目录，也是本helper HERE|
+|continuous_e_result|**旧**准确场definition所绑的真实原 C result|
+|continuous_e_result_sha256|上一字段真实SHA|
+|budget_seconds|原完整metric/measurement阶段allowance|
+|c_query_precision_bits|原R426 query算术精度|
+|c_query_integral_absolute_bits|原子积分绝对工作目标|
+|c_query_integral_relative_bits|原子积分相对工作目标|
+|c_query_analytic_guard_bits|原解析分支工作guard|
+|c_query_integral_evaluation_limit|原积分evaluation工作预算|
+|c_query_value_width_bits|原值宽工作目标|
+|c_query_integral_max_depth|原积分最大细分深度|
+|c_query_inverse_max_depth|原逆像最大细分深度|
+|c_query_max_panels|原实际panel预算|
+|c_query_max_nodes|原实际query node预算|
+|c_query_budget_seconds|原累计active query秒数|
 
 这11个c_query字段直接由原R426.parameter_record读取和原范围检查，不创建新的取值、容差或科学门。value-width等仍是工作目标，不能改变原完整粗界合法性。
 

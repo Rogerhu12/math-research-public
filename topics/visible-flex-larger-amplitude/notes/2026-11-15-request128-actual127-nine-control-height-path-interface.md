@@ -25,7 +25,7 @@
 
 原参数来源的三个身份完整保留在recipe和request中：
 
-| 原对象 | 字节数 | SHA-256 |
+|原对象|字节数|SHA-256|
 |---|---:|---|
 | 第8批原 `nine-control-curved-status.json` | 1812905 | `1c4e24d005620ec08e87bf4450cd69e8d5d2f1203922a73cf122b1c9c859ab74` |
 | 第8批compact primary | 62531 | `bc100938dfdc657560e84d52b49f5432cfb94c7b4e2d251bd1147ced09033bd5` |
@@ -41,7 +41,7 @@ recipe以 `initial_parameter_origin` 保存以上来源，供冻结reader直接�
 
 ## 2. 四个发布文件及独立触发
 
-| 发布位置 | 字节数 | SHA-256 |
+|发布位置|字节数|SHA-256|
 |---|---:|---|
 | `computations/actual127-batch8-nine-height-path128-lambda0p001-recipe.json` | 4868 | `739a2a00be77cdcc0c4596393da55335c16a07a361cf0a635b5b2f9228fdcff8` |
 | `computations/public-nine-control-height-path-request.json` | 24859 | `2ef24cc239f609131dc1692557bd20be02a1236bb765a4df0e3c8c480537c0e5` |
@@ -56,7 +56,7 @@ request schema为 `public-nine-control-height-path-request-v1`，request number�
 
 实际执行的三份九H源原字节不变：
 
-| 角色 | 文件 | SHA-256 |
+|角色|文件|SHA-256|
 |---|---|---|
 | 完整九控制设计场及H(s)入口 | `geometry_20261115_nine_control_height_continuation_full112.py` | `0433e1014a4d55ca52554ec5b17e9afa1d01a3b8e376d2afda890b26c35aa924` |
 | 总预算／进程组外壳 | `root_20261115_nine_control_height_path_run.py` | `d075af46b0dc57aafa4b484eee292e309fcd83adcd95e7c0a30a2a534e770d5e` |
@@ -80,7 +80,7 @@ request schema为 `public-nine-control-height-path-request-v1`，request number�
 
 四输入均从原公开历史commit `8bd267107cc8710d371f3b62c02986655ac965b0` 精确Git blob恢复到本请求RUNNER_TEMP。源文件路径、字节数及SHA逐项写在request；不依赖清理后main仍有旧data，不修改当前科学checkout。
 
-| 原输入角色 | 字节数 | SHA-256 |
+|原输入角色|字节数|SHA-256|
 |---|---:|---|
 | accepted，原free3 `stage-00/actual.json.gz` | 2614352 | `b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff` |
 | 原M112 prepared | 4220043 | `0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714` |
@@ -91,7 +91,7 @@ request schema为 `public-nine-control-height-path-request-v1`，request number�
 
 两个原几何ready输入沿113已修正机制恢复到原client现有环境槽：
 
-| 环境槽 | Git blob | 字节数 | SHA-256 |
+|环境槽|Git blob|字节数|SHA-256|
 |---|---|---:|---|
 | `VISIBLE_FLEX_FROZEN_LEDGER_READY` | `4fa8a8a7ae5d482cd0eaf35790db85201bbac4a3` | 109004 | `563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6` |
 | `VISIBLE_FLEX_FROZEN_STORED_READY` | `b6c44fe237750f13c8b10366f15525b481a74e09` | 29774 | `c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d` |
@@ -102,19 +102,19 @@ request schema为 `public-nine-control-height-path-request-v1`，request number�
 
 本recipe和request同时保留原helper的全部policy字段，按原数值逐项一致：
 
-| 项目 | 本请求显式值 |
+|项目|本请求显式值|
 |---|---|
 | schema | `explicit-original-complete112-height-path-policy-v1` |
 | 首个正增量 | `0.015625`，即1/64 |
-| 接受后增量倍数／最大增量 | 2／0.25 |
+|接受后增量倍数／最大增量|2／0.25|
 | 明确原数学拒绝后的倍数／最小增量 | 0.5／`9.5367431640625e-7` |
-| bootstrap请求总上限 | 64，包含零H和最终J请求 |
-| 零H／中间出口J | false／false |
-| 端点出口完整J | true |
-| bootstrap audit | false；最终原audit仍须真实完成 |
+|bootstrap请求总上限|64，包含零H和最终J请求|
+|零H／中间出口J|false／false|
+|端点出口完整J|true|
+|bootstrap audit|false；最终原audit仍须真实完成|
 | 端点全H词 | 直接使用原 `H_star` 全部浮点词 |
-| 整体科学预算 | 18000秒 |
-| 资源限制的解释 | partial，不宣称数学不存在 |
+|整体科学预算|18000秒|
+|资源限制的解释|partial，不宣称数学不存在|
 
 路径参数s缩放当前新初猜得到的**全112个H分量**。它不改变lambda，不是表面族相位，也不能只对低三分量续接。先在真正的新worker、空client缓存且无initialCheckpoint下求全零H；之后只有原native真实收敛才推进 `last_converged_s`。中间设置 `jacobian=false` 仅是不要求出口完整J，原内部Newton的withJ未取消。
 
@@ -124,19 +124,19 @@ request schema为 `public-nine-control-height-path-request-v1`，request number�
 
 ## 6. 科学预算和原门
 
-| 责任 | 原值／本次值 |
+|责任|原值／本次值|
 |---|---|
-| 完整设计场外迭代 | 8 |
-| 每轮原内回溯 | 17 |
-| 每次原native Newton／line-search | 32／10 |
+|完整设计场外迭代|8|
+|每轮原内回溯|17|
+|每次原native Newton／line-search|32／10|
 | 原collocation及冻结RMS容差 | `1e-6` |
 | 原BC容差 | `1e-11` |
 | 原native容差 | `2e-9` |
 | 原完整边界FD阈值 | `5e-5` |
-| jac workers／max nodes | 2／1200 |
-| material／physical angles | 4096／4096 |
-| node heap | 1536 |
-| 总科学墙钟／science step／compute job | 300／330／350分钟 |
+|jac workers／max nodes|2／1200|
+|material／physical angles|4096／4096|
+|node heap|1536|
+|总科学墙钟／science step／compute job|300／330／350分钟|
 
 d075在启动科学子进程前建立同一monotonic截止，覆盖bootstrap、FD及完整DN。e830在请求间检查；外壳同时控制单个请求内部的墙钟及独立进程组，按原TERM／等待／KILL职责收尾。不会给每个高度重新发300分钟，也不把step／job的额外调度余量当作科学预算。预算中断保存partial，不把未达到阶段伪写成科学拒绝或完成。
 

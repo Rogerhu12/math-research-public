@@ -186,10 +186,10 @@ Original source/inputs and [Run145/146 scientific conclusions and recovery](2026
 
 Public run 46402887409, attempt 1, used joint-cartesian job 141793635164 and signed-sheets job 141793635476. Each original scientific child exited zero and returned 274 scalar lines. Each full six-stage table records accepted/attempted iterations 5/5, 5/5, 5/5, 6/6, 8/8, 10/10; each returned complete frozen-word checks at 17/33/65 phases with empty errors. The three fixed-metric refits accepted 6/8/10 steps. Each terminal index has all 69 phases, all 69 detailed entries, no phase errors, and seven meshes matching its index. No stage or terminal audit remains unread or pending in either of these two observations. This repaired Run145 really executed the scientific optimization; it is different from Run143's callback failure before its first iteration.
 
-| Family | Final family-return bytes / SHA-256 | Doubled maximum Gram | Sampled maximum curvature | Inverse normal-chord maximum | Held-ratio lower maximum | Maximum .865-ball shortfall |
+|Family|Final family-return bytes / SHA-256|Doubled maximum Gram|Sampled maximum curvature|Inverse normal-chord maximum|Held-ratio lower maximum|Maximum .865-ball shortfall|
 |---|---|---:|---:|---:|---:|---:|
-| joint-cartesian | 23178 / 3cfa3b1fef1e670e68d6551d3e92f89b542b97e2ecd648af9a78d570f52bfba2 | .43578750024610224 | 18.899661492001798 | 6.229235876278731 | .22858603426749274 | .24733214850003704 |
-| signed-sheets | 23155 / e82aac24cf95d87b0c1a4ad912cf03d3544c1acd024d9bab2d24fef4677419bf | .4899819608053032 | 5.829598962966984 | 3.6505652406962 | .23087070832034573 | .0665115678339474 |
+|joint-cartesian|23178 / 3cfa3b1fef1e670e68d6551d3e92f89b542b97e2ecd648af9a78d570f52bfba2|.43578750024610224|18.899661492001798|6.229235876278731|.22858603426749274|.24733214850003704|
+|signed-sheets|23155 / e82aac24cf95d87b0c1a4ad912cf03d3544c1acd024d9bab2d24fef4677419bf|.4899819608053032|5.829598962966984|3.6505652406962|.23087070832034573|.0665115678339474|
 
 The initial sampled diameter was 8.610517091852683. Both inputs failed the metric target and sampled curvature/thickness requirements.
 
@@ -224,7 +224,7 @@ Run146 retains computations/run146-r1155-neutral-rail-request.json(18298B) and s
 
 Official run 46414563513/1 used jobs 141833825709 and 141833825294 respectively. Scientific PID3554 returned zero at 2026-11-30T12:58:34Z; PID2618 returned zero at 2026-11-30T13:11:07Z. Each six-stage table is complete with empty errors. Accepted/attempted counts are cap-and-rim **3/5,5/5,4/5,6/6,3/8,2/10** and joint-cartesian **5/5,5/5,5/5,5/6,2/8,3/10**. Both full frozen-word sequences returned 17/33/65 phases. Their fixed-metric refit counts are respectively **2/6,0/8,0/10** and **0/6,0/8,0/10**. Zero acceptance does not mean an unexecuted budget. Each final terminal returns 69/69 phases, all 69 detail identities, all seven whole meshes matching the index, and empty phase errors.
 
-| Family | Terminal doubled Gram | Sampled maximum curvature | Ordered inverse maximum | Held lower ratio | Maximum .865-ball shortfall | Family-return bytes / SHA-256 |
+|Family|Terminal doubled Gram|Sampled maximum curvature|Ordered inverse maximum|Held lower ratio|Maximum .865-ball shortfall|Family-return bytes / SHA-256|
 |---|---:|---:|---:|---:|---:|---|
 |cap-and-rim|0.389841314457528|5.79442102123641|1.3005552104207714|0.17751119182029793|0.00009426764405229271|23822 / 227e88837ef607f5d31c7c62060432df4477336c780e02e5d77b3c06a83b09b7|
 |joint-cartesian|0.38958736756507883|4.7812627961829905|3.0491078245377405|0.1774969423886577|0.00014411059351071565|23831 / d477409af2e2391b15215e588d62918eb13f613c0ca43811487fa4605bda0195|
@@ -250,14 +250,14 @@ Use the full Run146 cold-source instructions above with family `signed-sheets`; 
 
 The original Actions run is 46414563513, attempt 1, signed-sheets matrix job. PID 3459 started at 2026-11-30 12:01:33 UTC and returned code 0 at 13:33:52 UTC. All six requested stages returned complete with empty errors:
 
-| Stage | Accepted / attempted | Requested phases | Doubled-grid Gram |
+|Stage|Accepted / attempted|Requested phases|Doubled-grid Gram|
 |---:|---:|---:|---:|
-| 0 | 5/5 | 11 | 0.3913480676445774 |
-| 1 | 5/5 | 11 | 0.39107724806844557 |
-| 2 | 5/5 | 11 | 0.3910862017211776 |
-| 3 | 0/6 | 17 | 0.3911000165818044 |
-| 4 | 0/8 | 33 | 0.3910862017211776 |
-| 5 | 0/10 | 65 | 0.3911059350477755 |
+|0|5/5|11|0.3913480676445774|
+|1|5/5|11|0.39107724806844557|
+|2|5/5|11|0.3910862017211776|
+|3|0/6|17|0.3911000165818044|
+|4|0/8|33|0.3910862017211776|
+|5|0/10|65|0.3911059350477755|
 
 The last three zero-acceptance stages still executed their full 6/8/10 budgets. The unchanged original target is SHA256 `ff1fa8175c068f00dfe5570b3c41be1f77e1dc4e61a1fee08e6f052c240f8b8d`, with original field word `90a4828f678baf8f381464a19609f5624a73c0447938c1c4863b50eaa0a05d78`. The three complete frozen checks have 17/33/65 phases in both actual grids and doubled Gram .3910862017211776, .39110464192856254 and .3911042830908593. The three fixed-target refits execute 6/8/10 steps, accept 2/2/2, and return doubled Gram .3908321948231115, .3905822246996166 and .39063287756852866. Every error list is empty.
 

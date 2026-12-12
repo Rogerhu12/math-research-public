@@ -18,43 +18,43 @@ report={'schema':'request99-root-independent-original-byte-static-v1','scientifi
 def sha(b):return hashlib.sha256(b).hexdigest()
 def git(ref,path):return subprocess.check_output(['git','show',ref+':'+path],cwd=REPO)
 def same(a,b):
-    report['literal_nodes_checked']+=1
-    assert type(a) is type(b),(type(a),type(b))
-    if isinstance(a,dict):
-        assert a.keys()==b.keys()
-        for k in a:same(a[k],b[k])
-    elif isinstance(a,list):
-        assert len(a)==len(b)
-        for x,y in zip(a,b):same(x,y)
-    elif isinstance(a,float):
-        assert struct.pack('<d',a)==struct.pack('<d',b)
-        report['IEEE_words_checked']+=1
-    else:assert a==b
+	report['literal_nodes_checked']+=1
+	assert type(a) is type(b),(type(a),type(b))
+	if isinstance(a,dict):
+		assert a.keys()==b.keys()
+		for k in a:same(a[k],b[k])
+	elif isinstance(a,list):
+		assert len(a)==len(b)
+		for x,y in zip(a,b):same(x,y)
+	elif isinstance(a,float):
+		assert struct.pack('<d',a)==struct.pack('<d',b)
+		report['IEEE_words_checked']+=1
+	else:assert a==b
 
 manifest=json.loads((NEW/'frozen-files.json').read_bytes())
 for row in manifest['files']:
-    b=(NEW/row['file']).read_bytes();assert len(b)==row['bytes'] and sha(b)==row['sha256']
-    report['frozen_files'].append(row)
+	b=(NEW/row['file']).read_bytes();assert len(b)==row['bytes'] and sha(b)==row['sha256']
+	report['frozen_files'].append(row)
 request=json.loads((NEW/'public-small-core-resonance-request.json').read_bytes())
 oldrequest=json.loads((BASE/'public-small-core-resonance-request.json').read_bytes())
 for name,want in request['source_sha256'].items():
-    if name==ENTRY:b=(NEW/name).read_bytes();scope='new distinct producer'
-    else:
-        b=git(SOURCE,TOP+'/computations/'+name)
-        assert b==git('HEAD',TOP+'/computations/'+name)
-        assert oldrequest['source_sha256'][name]==want;scope='actual97 and current HEAD Git payloads'
-    assert sha(b)==want
-    report['source_payloads'].append({'file':name,'bytes':len(b),'sha256':want,'scope':scope})
+	if name==ENTRY:b=(NEW/name).read_bytes();scope='new distinct producer'
+	else:
+		b=git(SOURCE,TOP+'/computations/'+name)
+		assert b==git('HEAD',TOP+'/computations/'+name)
+		assert oldrequest['source_sha256'][name]==want;scope='actual97 and current HEAD Git payloads'
+	assert sha(b)==want
+	report['source_payloads'].append({'file':name,'bytes':len(b),'sha256':want,'scope':scope})
 oldsource=git(SOURCE,TOP+'/computations/'+OLDENTRY)
 assert sha(oldsource)=='ce93a364f8423c89e9e696e1e2c96662b61c6daaf225bd51c44fcd572e05654e'
 rows=[(oldsource,(NEW/ENTRY).read_bytes(),'frozen-ce93/'+OLDENTRY,'request99/'+ENTRY,'producer-from-ce93.diff')]
 for name,path,diff in [('visible-larger-public-small-core-resonance.yml','.github/workflows/visible-larger-public-small-core-resonance.yml','workflow-from-actual97.diff'),
  ('public-small-core-resonance-request.json',TOP+'/computations/public-small-core-resonance-request.json','request-from-actual97.diff')]:
-    b=git(SOURCE,path);assert b==(BASE/name).read_bytes()==git('HEAD',path)
-    rows.append((b,(NEW/name).read_bytes(),'actual97/'+name,'request99/'+name,diff))
+	b=git(SOURCE,path);assert b==(BASE/name).read_bytes()==git('HEAD',path)
+	rows.append((b,(NEW/name).read_bytes(),'actual97/'+name,'request99/'+name,diff))
 for old,new,oldlabel,newlabel,name in rows:
-    d=''.join(difflib.unified_diff(old.decode().splitlines(True),new.decode().splitlines(True),fromfile=oldlabel,tofile=newlabel))
-    assert d==(NEW/name).read_text(),name
+	d=''.join(difflib.unified_diff(old.decode().splitlines(True),new.decode().splitlines(True),fromfile=oldlabel,tofile=newlabel))
+	assert d==(NEW/name).read_text(),name
 report['three_full_diffs_match_actual_Git_bytes']=True
 prior=request['prior_candidate']['original_status']
 raw=(ACTUAL/'small-core-inexact-p3-restoration/inexact-p3-restoration-status.json').read_bytes()

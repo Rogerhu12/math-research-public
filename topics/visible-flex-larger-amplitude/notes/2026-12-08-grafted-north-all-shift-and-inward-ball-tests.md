@@ -13,10 +13,10 @@ with constant extensions of $\sigma$ outside $[0,1]$. The graft is C². The enti
 
 Two new complete sources are in computations/reverse_6b811939 at fixed commit 6bae91d98c0131b6903d426615ecf96e34609967:
 
-| File | UTF-8 bytes | SHA-256 |
+|File|UTF-8 bytes|SHA-256|
 |---|---:|---|
-| north_grafted_port.js | 4457 | 682d74288e5c2673bba28876435f867e572976c7453b6495dd7fd8ff2fe48fcb |
-| north_grafted_ball_grid.js | 4592 | 81c9291adfb700d008df75aae7d87c74341b8adc61e142de042e9fda45ca9762 |
+|north_grafted_port.js|4457|682d74288e5c2673bba28876435f867e572976c7453b6495dd7fd8ff2fe48fcb|
+|north_grafted_ball_grid.js|4592|81c9291adfb700d008df75aae7d87c74341b8adc61e142de042e9fda45ca9762|
 
 They import north_all_shift_case.js and the complete r389_two_cap_tail_cold.js closure, all present at that pin. The [original all-shift note](2026-12-07-all-shift-finite-north-word-certificate.md) declares every donor parameter, all seven north direction coefficients, the thirteen cosine controls and the exact 721-sample Hermite curvature rule. The [two-cap manifest](2026-12-07-two-cap-full-angular-tail-and-cartesian-audit.md) identifies all twelve common sources. The donor uses 3500 radial steps; the fixed reference shoulder uses J=7, 80 angles and 720 steps. Those values are part of this entire numerical metric definition and remain unchanged during refinement.
 
@@ -41,21 +41,21 @@ The physical-world CLI uses lowercase q; the independent cloud reader uses upper
 
 Both complete world commands and the independent cloud command actually finished with exit 0 after recovery. Their physical first-form and curvature audits were:
 
-| Order | North disk J / radial nodes | Physical rays / steps per piece | Actual Gram | Actual sampled C |
+|Order|North disk J / radial nodes|Physical rays / steps per piece|Actual Gram|Actual sampled C|
 |---|---|---|---:|---:|
-| 35 | 17 / 21 | 256 / 320 | 8.311453028449688e-7 | 3.312361023349993 |
-| 43 | 19 / 23 | 256 / 400 | 3.682582990829197e-7 | 3.3149456619281628 |
+|35|17 / 21|256 / 320|8.311453028449688e-7|3.312361023349993|
+|43|19 / 23|256 / 400|3.682582990829197e-7|3.3149456619281628|
 
 At the fine port $(R,p,K)=(1.1755687059890885,-.5300203659386243,.28)$. These values agree with the earlier actual observation up to its stated floating solver/integration differences; the two full words are not described as byte-identical. Each certified word has its own literal finite certificate.
 
 The actual root-native output identities are:
 
-| Runtime output | Bytes | SHA-256 |
+|Runtime output|Bytes|SHA-256|
 |---|---:|---|
-| J35 whole north word | 6047 | df1ffbe917f5352b0a3131ec5429703b9490c5bd3138114df30f68359570a514 |
-| J43 whole north word | 6437 | c46b3930b32907ff13973511288c7243196b1cc77bc6cb62feb76434641975a3 |
-| J43 finite all-shift certificate | 591 | 9f72c98dfc2a4a1e7e4d3d338313b47cbaec8771b6fcf60f45da411924ce583c |
-| J43 independent inward-ball cloud | 522 | 3ebf5af9628b94cf088fdb8120acfc438214be8b8faaa9e78612927ebc7a17f9 |
+|J35 whole north word|6047|df1ffbe917f5352b0a3131ec5429703b9490c5bd3138114df30f68359570a514|
+|J43 whole north word|6437|c46b3930b32907ff13973511288c7243196b1cc77bc6cb62feb76434641975a3|
+|J43 finite all-shift certificate|591|9f72c98dfc2a4a1e7e4d3d338313b47cbaec8771b6fcf60f45da411924ce583c|
+|J43 independent inward-ball cloud|522|3ebf5af9628b94cf088fdb8120acfc438214be8b8faaa9e78612927ebc7a17f9|
 
 Certificate JSON includes elapsedMs, so a new run need not have the same whole-file hash. Its mathematical outputs must be checked directly. Arrays and receipts remain regenerable runtime output.
 
@@ -163,11 +163,11 @@ z=1.3925103578402764.
 $$
 The finite price is therefore 9.852241288469703. The direct axis lower estimate for any closed completion's D is 2.98553438519621, while the same sampled north curvature alone would require D at most approximately 10/3.29837. These are necessary finite diagnostics, not a proof of a continuous normal tube or of a viable completion.
 
-| Actual runtime output | Bytes | SHA-256 |
+|Actual runtime output|Bytes|SHA-256|
 |---|---:|---|
-| B J43 full physical word | 6427 | 3fd468644a1403ef617fb655994573d59e244481995fe0dfd87047c42222e5bc |
-| B finite .035 certificate | 590 | 60cf056e2bd8ee84aa7f9522abf47352fdd608bcb72aa15c58f2d151abb2fb37 |
-| B independent complete finite cloud | 525 | eb43f676f7ffb48c0e43636424c02367b955f51744fde24c43ca0fc263eb8190 |
+|B J43 full physical word|6427|3fd468644a1403ef617fb655994573d59e244481995fe0dfd87047c42222e5bc|
+|B finite .035 certificate|590|60cf056e2bd8ee84aa7f9522abf47352fdd608bcb72aa15c58f2d151abb2fb37|
+|B independent complete finite cloud|525|eb43f676f7ffb48c0e43636424c02367b955f51744fde24c43ca0fc263eb8190|
 
 The words were also preserved during execution as Git blobs 162295257c4a122f7da87814c2140581e3c87a05, fde9ea840b72a954394932cc4b16713af75a4e7c, and 91bee9a7d5bdfde2698fa02c667f1c6a1b86411d. They are runtime observations, not current tracked inputs; the published parameterized source is the independent reproducible input.
 

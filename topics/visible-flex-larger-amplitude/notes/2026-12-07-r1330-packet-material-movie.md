@@ -58,12 +58,12 @@ The actual native run used
 `--smoke --static-steps 1 --movie-steps 1 --cut 12 --time-phases 5`
 and exited zero. Its four grids had 40 by 17, 57 by 33, 61 by 49 and 73 by 65 points; the largest material inversion residual was 3.15e−13. The selected static factor was 1. The table gives the subsequent 17-phase dynamic audit. The initial column already includes that chosen static correction.
 
-| Grid | Initial peak relative Gram | Final peak relative Gram | Final sampled curvature × centered diameter |
+|Grid|Initial peak relative Gram|Final peak relative Gram|Final sampled curvature × centered diameter|
 |---|---:|---:|---:|
-| Training A | .00380418740 | .00380228715 | 9.994693060 |
-| Training B | .00380639303 | .00380538710 | 9.999048178 |
-| Validation | .00380255609 | .00380567803 | 9.996717083 |
-| Independent | .00380429878 | .00380738149 | 9.998064547 |
+|Training A|.00380418740|.00380228715|9.994693060|
+|Training B|.00380639303|.00380538710|9.999048178|
+|Validation|.00380255609|.00380567803|9.996717083|
+|Independent|.00380429878|.00380738149|9.998064547|
 
 The independent error increased. This is a successful source replay, not a successful metric improvement. The static output SHA256 was
 `2de7a317ebba525d6dda2bf8832cc30a9c6a91b6c998ab5420c125a7e8ff1159`
@@ -86,12 +86,12 @@ The four grids were 124 by 49, 195 by 97, 251 by 145 and 297 by 193. The largest
 
 Nine dynamic iterations then used the specified nine training phases; two selected a zero step. The independent final 49-phase audit returned:
 
-| Grid | Peak before dynamic correction | Final peak | Final sampled C D |
+|Grid|Peak before dynamic correction|Final peak|Final sampled C D|
 |---|---:|---:|---:|
-| Training A | .003765961727336365 | .003765026753071708 | 9.998267315709702 |
-| Training B | .003768749796830946 | .0037659766378254243 | 9.998446399201280 |
-| Validation | .003790222401716476 | .0038167806402761065 | 9.998537426778654 |
-| Independent | .0037892307417968876 | .0038212456086239165 | 9.999737926649704 |
+|Training A|.003765961727336365|.003765026753071708|9.998267315709702|
+|Training B|.003768749796830946|.0037659766378254243|9.998446399201280|
+|Validation|.003790222401716476|.0038167806402761065|9.998537426778654|
+|Independent|.0037892307417968876|.0038212456086239165|9.999737926649704|
 
 The final independent samples had $C=3.8920589022097527$ and centered $D=2.569266852814653$. The printed global multiplier coefficient diagnostic was .9997071436792737. These finite numerical values do not certify a new whole-body tube. The dynamic training improvement failed to carry to the independent grids, so this returned candidate is not a successful common-metric improvement.
 

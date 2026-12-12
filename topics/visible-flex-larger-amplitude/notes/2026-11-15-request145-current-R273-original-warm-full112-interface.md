@@ -26,12 +26,12 @@ $$
 
 四数学输入从公开历史提交 8bd267107cc8710d371f3b62c02986655ac965b0 的原 blob 恢复到 RUNNER_TEMP，逐 size/SHA 绑定：
 
-| 输入 | 完整字节数 | SHA256 |
+|输入|完整字节数|SHA256|
 |---|---:|---|
-| accepted / 原 free3 stage00 | 2614352 | b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff |
-| prepared / 原 prepare112 | 4220043 | 0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714 |
-| tail anchor / 原零响应初猜资料 | 6815 | e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51 |
-| 原 T112 config | 2161 | 01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5 |
+|accepted / 原 free3 stage00|2614352|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff|
+|prepared / 原 prepare112|4220043|0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714|
+|tail anchor / 原零响应初猜资料|6815|e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51|
+|原 T112 config|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
 
 完整公开相对路径写在 request.inputs；没有通过已删 raw 的 SHA 伪造恢复。旧零响应 J 只承担原初猜职责。新 H_star 必须由新的完整 preflight、实际物理场及原 true_height 形成，不能从R315引用的几个 H 分量拼成目标。
 
@@ -48,7 +48,7 @@ $$
 
 新 system、QR、hook 的基线是先前公开的 current576 live 实现。旧 live 的“completed61 literal seed”前提被移除，替换为**未导入状态的实际 worker session**；没有把旧成功锚条件放宽成假通过。
 
-| 新源 | 准确文本基线 | 基线 SHA256 | 基线 Git blob |
+|新源|准确文本基线|基线 SHA256|基线 Git blob|
 |---|---|---|---|
 | `exact_20261115_original_r273_current576_system.py` | `exact_20261114_live_current576_damped_system.py` | `9346c0a7e7c7f562d20b02126b82c8819c687a7575aea38258e9796cabb8db4a` | `1758fe3199fc0430884a51e7af037d39370f9dfb` |
 | `exact_20261115_original_r273_current576_chain_qr.py` | `exact_20261114_live_current576_damped_chain_qr.py` | `ee174e8283f3b5454a8b3dbe751dbd4f41f4f0dba1bd9d240b627bd2748f889f` | `975c04053ef4e6dfc3208315bc98a6dca5841405` |
@@ -118,15 +118,15 @@ snapshot 三个 schema 分别为：
 
 十个原 Float64 little-endian/C-order 数组保完整 bytes、每chunk SHA、总 raw SHA 和 shape：
 
-| 数组 | shape |
+|数组|shape|
 |---|---|
-| base-states | 577×224 |
-| stage-residuals | 576×224 |
-| stage-out | 576×224 |
-| original-scales | 1×577 |
-| cut-residual、end-residual | 各1×112 |
-| original-far-graph、physical-height、cut-target | 各1×112 |
-| stage-jacobians | 576×224×224 |
+|base-states|577×224|
+|stage-residuals|576×224|
+|stage-out|576×224|
+|original-scales|1×577|
+|cut-residual、end-residual|各1×112|
+|original-far-graph、physical-height、cut-target|各1×112|
+|stage-jacobians|576×224×224|
 
 J 保原每4 stage一chunk。rawNode 是实际九项 [0,72,144,216,288,360,432,504,576]，不能混同577状态节点。完整原 cells、profile breakpoints、portRatio/mu、graphs/gains/far、config/source都绑定；每段已返回的 meanHeight/minA/minD另作原值 metadata，允许原 nonfinite 分类元数据，不给 minA/minD增加 finite 门。
 
@@ -230,7 +230,7 @@ reader还按实际iteration目录补充被外层信号中断、尚未写journal�
 
 下列 runtime、recipe、request 位于本topic computations；workflow位于 .github/workflows/。每件都是一个完整小文本Git blob，不是文件分片；blob创建不移动任何branch/ref。
 
-| 文件 | 字节数 | SHA256 | Git blob |
+|文件|字节数|SHA256|Git blob|
 |---|---:|---|---|
 | `exact_20261115_original_r273_current576_system.py` | 28284 | `3557608524becae2bbf1c2100af12c865082329efccbd5078008cb2c8591c101` | `201df7ef56490681985ea825172ffaeb2e7ac15d` |
 | `exact_20261115_original_r273_current576_chain_qr.py` | 21836 | `d5d9874242499df7a79fe4411a420de0cfe8464c64c80dd9c18ec501d226a296` | `3c83010c02930241539f3a225bd5af8f9732dc3b` |

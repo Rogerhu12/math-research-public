@@ -10,17 +10,17 @@
 
 基线为公开提交 f18f47408f097b6d417cd2a77651ed9a76fc8beb：
 
-| 原件 | 字节数 | 完整SHA256 | Git blob |
+|原件|字节数|完整SHA256|Git blob|
 |---|---:|---|---|
-| geometry_20261115_nine_control_full112.py |43641|00e4d2c3413cfa6c1df915b9d85050bf375ab88c04e8756149d4ea0533ef3bd8|ab8a983d21c90d1deaf1c17e80c2fd537a42482c|
-| geometry_20261115_small_core_nine_control_family.py |44390|086572f9a9fc172d671f050e9b343b66c4a57c5c88867537a1e8a3daa5ab9629|1a4e146d15608bed5097a7a0891f896687e45c66|
+|geometry_20261115_nine_control_full112.py|43641|00e4d2c3413cfa6c1df915b9d85050bf375ab88c04e8756149d4ea0533ef3bd8|ab8a983d21c90d1deaf1c17e80c2fd537a42482c|
+|geometry_20261115_small_core_nine_control_family.py|44390|086572f9a9fc172d671f050e9b343b66c4a57c5c88867537a1e8a3daa5ab9629|1a4e146d15608bed5097a7a0891f896687e45c66|
 
 两个新源的目标目录均为本课题 computations：
 
-| 新源 | 字节数 | 完整SHA256 | Git blob |
+|新源|字节数|完整SHA256|Git blob|
 |---|---:|---|---|
-| geometry_20261115_nine_control_same_metric_profile.py |22140|070b9b35c3d31c5073cd7da5b7afbdaa1150a38a94861c70eea60a39f0c85647|e8293e7e253f06cdbbf97b7f27642c4403706a7f|
-| geometry_20261115_nine_control_same_metric_full112.py |40951|1610d6fb4b8bbc953585b91d86e235a524ec25551de0df3c633552312cdab00d|9cd1a2bc9011b529d35d7f64298a7db059808375|
+|geometry_20261115_nine_control_same_metric_profile.py|22140|070b9b35c3d31c5073cd7da5b7afbdaa1150a38a94861c70eea60a39f0c85647|e8293e7e253f06cdbbf97b7f27642c4403706a7f|
+|geometry_20261115_nine_control_same_metric_full112.py|40951|1610d6fb4b8bbc953585b91d86e235a524ec25551de0df3c633552312cdab00d|9cd1a2bc9011b529d35d7f64298a7db059808375|
 
 原00e4、0865和124源都不改。两新源各自小于100KB；这里只创建普通UTF-8 blob，没有创建tree、commit、ref或调度。入口由真实00e4文本的12项唯一替换形成，并已作逐字重放相等检查；重构helper是独立完整新源。
 
@@ -61,10 +61,10 @@ canonical_scalar_identity_sha256绑定完整原九scalar specification、九个b
 
 本实现明确保留00e4的两个实际路径：
 
-| 使用处 | 新实现 |
+|使用处|新实现|
 |---|---|
-| 点profile、原q.profile、最终统计及物理cut | 直接调用原00e4的ThreeActiveView.profile(s,固定p1/p2/p3) |
-| 原批量Frenet RHS、node/mid/RMS、完整state Jacobian | 调用原AugmentedFlow.scalar_jets，给定当前x和真实冻结p的完整逐节点repeat矩阵 |
+|点profile、原q.profile、最终统计及物理cut|直接调用原00e4的ThreeActiveView.profile(s,固定p1/p2/p3)|
+|原批量Frenet RHS、node/mid/RMS、完整state Jacobian|调用原AugmentedFlow.scalar_jets，给定当前x和真实冻结p的完整逐节点repeat矩阵|
 
 固定base仍按theta2、theta1、theta3，再eta1、eta2、eta3加入；原系数为零时跳过该加法的分支保持。点路径的control_jets @ p与批路径的einsum均保原表达式，没有自行展开成另一条循环。
 
@@ -118,15 +118,15 @@ $$
 M=T=112,\quad K=k=0,\quad n=3M+2=338,\quad n+M+k=450.
 $$
 
-| 部分 | 行数/未知数 | 责任 |
+|部分|行数/未知数|责任|
 |---|---:|---|
-| 全物理r/t/z，包括mean z |338|原完整Frenet方程 |
-| 全core常数状态 |112|所有core都自由，不只高109 |
-| active标量状态 |0|九系数在scalar对象内冻结 |
-| 左端原物理条件 |226|r0=1、112个切向关系、113个完整z入口值 |
-| 左端core识别 |112|原constant core与真实入口r非均值系数相等 |
-| 左端总数 |338|没有三条固定低core目标 |
-| 右端 |112|原完整physical-phi DN条件 |
+|全物理r/t/z，包括mean z|338|原完整Frenet方程|
+|全core常数状态|112|所有core都自由，不只高109|
+|active标量状态|0|九系数在scalar对象内冻结|
+|左端原物理条件|226|r0=1、112个切向关系、113个完整z入口值|
+|左端core识别|112|原constant core与真实入口r非均值系数相等|
+|左端总数|338|没有三条固定低core目标|
+|右端|112|原完整physical-phi DN条件|
 
 原PhysicalTestBoundary、FullDNBoundary及SeparatedBoundary已明确支持空target。入口在原core.main的旧coefficients[:3]调用处先核真实accepted96来源，再明确改传空向量；不是继续保留三条目标却仅把维数标签改成450。
 
@@ -167,26 +167,26 @@ FD通过后，同一live owner交给原complete-band/full-DN main。原17档inne
 
 当前直接消费原accepted96、原T112配置、实际完整parent以及新recipe。重构所需base、port、支撑和九spec全在真实parent内，故不重复加载未使用的旧prepared699或零H anchor。它们的原SHA在祖先原四输入映射中保留，不冒成本次已读payload。
 
-| 当前原输入 | SHA256 |
+|当前原输入|SHA256|
 |---|---|
-| accepted96，2614352字节 |b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff|
-| T112配置，2161字节 |01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
-| complete parent |调用者提供真正未来完整文件及其实际SHA；本稿没有值 |
+|accepted96，2614352字节|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff|
+|T112配置，2161字节|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
+|complete parent|调用者提供真正未来完整文件及其实际SHA；本稿没有值|
 
 原accepted96历史路径为notes/public-actions-43580643038-1-free3/stage-00/actual.json.gz；原配置为notes/public-actions-43588155190-1-prepare112/T112-config.json。需要时可从原已知历史8bd267107cc8710d371f3b62c02986655ac965b0恢复到runner临时目录。原78个native source及两ready由真正选定client的原接口恢复；本源没有传输函数。
 
 新recipe schema为explicit-nine-control-frozen-same-metric450-recipe-v1，必需字段：
 
-| 字段 | 精确合同 |
+|字段|精确合同|
 |---|---|
-| parameter_order |原九名次序 |
-| active_parameter_indices |空列表 |
-| frozen_parameter_indices |[0,1,2,3,4,5,6,7,8] |
-| field_modes / field_angular_quadrature |112 / 2048 |
-| initial_guess_kind |complete-accepted-parent-physical338-core112 |
-| mesh_refinement |all-parent-nodes-plus-one-bisection-and-all-scalar-knots |
-| parent_sha256 |真正完整输入文件SHA256 |
-| source_input_sha256 |仅accepted、tail_config两项及上表真实SHA |
+|parameter_order|原九名次序|
+|active_parameter_indices|空列表|
+|frozen_parameter_indices|[0,1,2,3,4,5,6,7,8]|
+|field_modes / field_angular_quadrature|112 / 2048|
+|initial_guess_kind|complete-accepted-parent-physical338-core112|
+|mesh_refinement|all-parent-nodes-plus-one-bisection-and-all-scalar-knots|
+|parent_sha256|真正完整输入文件SHA256|
+|source_input_sha256|仅accepted、tail_config两项及上表真实SHA|
 
 不提供带虚构未来参数或accepted SHA的recipe样例。调用合同：
 

@@ -27,10 +27,10 @@ $$
 
 ## 318.2 真实公开运行与完整小摘要
 
-| 项目 | 实际值 |
-| --- | --- |
-| 仓库 | Rogerhu12/math-research-public |
-| Run | [43714438444](https://github.com/Rogerhu12/math-research-public/actions/runs/43714438444) |
+|项目|实际值|
+|---|---|
+|仓库|Rogerhu12/math-research-public|
+|Run|[43714438444](https://github.com/Rogerhu12/math-research-public/actions/runs/43714438444)|
 | 实际 source commit | `a809a7ebb9883f6c5cdbc49f401b2ea0c2fc7a77` |
 | Compute job | `132812800337`，success |
 | Report job | `132812935598`，success |
@@ -45,8 +45,8 @@ Compute 与 report 两份原日志中的 compact JSON 摘要正文完全同字�
 
 本次直接读到的 GitHub 日志工具返回文本身份如下。它们是带原时间戳的工具解码 UTF-8 日志文本身份，不是某个日志 ZIP 的哈希：
 
-| 日志 | UTF-8 字节 | SHA-256 |
-| --- | ---: | --- |
+|日志|UTF-8 字节|SHA-256|
+|---|---:|---|
 | Compute | 73923 | `8457abee7003233bb088fb956855ab35e807bf8a1abc2b23e418c69fb8191a92` |
 | Report | 20553 | `c0e0d8dad3fca91e228fc840d21a4d4efe9ec5f7f147f7831a39ccc7f1786fe6` |
 
@@ -58,8 +58,8 @@ Compute 与 report 两份原日志中的 compact JSON 摘要正文完全同字�
 `8bd267107cc8710d371f3b62c02986655ac965b0`。
 Actions 从该历史对象恢复 config 与两件 ready，逐原 bytes/SHA 核实后写入本次自有临时目录；没有重序列化替代原输入。
 
-| 输入 | 原字节 | SHA-256 | 原 Git blob |
-| --- | ---: | --- | --- |
+|输入|原字节|SHA-256|原 Git blob|
+|---|---:|---|---|
 | config | 2161 | `01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5` | `543d8364593985305438dda6a0c89b4b1a9c7ec5` |
 | calibration_ledger | 109004 | `563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6` | `4fa8a8a7ae5d482cd0eaf35790db85201bbac4a3` |
 | stored_reference | 29774 | `c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d` | `b6c44fe237750f13c8b10366f15525b481a74e09` |
@@ -78,8 +78,8 @@ Actions 从该历史对象恢复 config 与两件 ready，逐原 bytes/SHA 核�
 
 ## 318.4 实际源和运行精度
 
-| 当前绑定文件 | 字节 | SHA-256 |
-| --- | ---: | --- |
+|当前绑定文件|字节|SHA-256|
+|---|---:|---|
 | geometry_20261115_stored_continuous_C_far_graph.py | 16333 | `fe66789e7d94ab014662250e90642ab7fda3084b39c00b93836459220b33bb2a` |
 | geometry_20261115_stored_continuous_E_cover_v3.py | 89307 | `f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df` |
 | geometry_20261115_stored_continuous_E_cover_v2.py | 77697 | `004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea` |
@@ -110,7 +110,7 @@ Producer 原 `elapsed_seconds = 0.009745848000001445`。按已绑定源码，计
 下面逐字列出 producer 已生成的区间显示；没有在本地从中再求值或将十进制文本当作精确端点。完整精确界以原摘要中的 `lower/upper` 整数乘二幂记录为准。
 
 | 原字段 | 原 `display` |
-| --- | --- |
+|---|---|
 | delta | `[8.210733189403225195863947450765729786238645667797938376116456981075754018149e-51 +/- 4.96e-127]` |
 | log_length | `[2.463219956820967558759184392824156209349084151679323533030580887213389724300e-50 +/- 1.96e-126]` |
 | mu | `[2.3807773268722240680500676435776351117913475656327019615330117147800201365e-143 +/- 3.90e-217]` |
@@ -127,8 +127,8 @@ Producer 原 `elapsed_seconds = 0.009745848000001445`。按已绑定源码，计
 
 ## 318.6 完整 112 行原件与 Actions 读回范围
 
-| 原 job 内原件 | 字节/行数 | SHA-256 |
-| --- | --- | --- |
+|原 job 内原件|字节/行数|SHA-256|
+|---|---|---|
 | `continuous-C-deep-far/result.json` | 5857 B | `cad937a1ae6a688324650eea2c352f43eb7f9dc0f01236fe4250702b63086c1a` |
 | `continuous-C-deep-far/input-binding.json` | 27039 B | `b02fcdbad6a14bb2ad23161451ca2046f0b3ae0bea0e7ae93b915519b2cf3f5b` |
 | `continuous-C-deep-far/large-arrays/complete112-deep-far-rows.jsonl` | 494612 B；112 行 | `d68c5547b0323dd2a2bff3fa4087ed5aad831646cabff7c7804519025aa528b9` |
@@ -148,20 +148,20 @@ Producer 原 `elapsed_seconds = 0.009745848000001445`。按已绑定源码，计
 
 ## 318.7 已付深端与尚未付 cut DN 的准确边界
 
-| 责任 | Request 143 实际状态 |
-| --- | --- |
-| 声明 C，原固定参数及原 exact mode-2 根族 | 明确绑定 |
-| 无限来源 cell 160 起的深端族 | 所有原允许根选择统一包含 |
-| 完整 112 个深端二坐标 Robin 行 | 全部已包围 |
+|责任|Request 143 实际状态|
+|---|---|
+|声明 C，原固定参数及原 exact mode-2 根族|明确绑定|
+|无限来源 cell 160 起的深端族|所有原允许根选择统一包含|
+|完整 112 个深端二坐标 Robin 行|全部已包围|
 | 选定某一条可计算的深根序列 | 未执行；`root_choice_resolved = false` |
-| 原保护端有限头 two-jet 接口 | 本 producer 未验证 |
+|原保护端有限头 two-jet 接口|本 producer 未验证|
 | 同 C 的有限头 $R_*,w$ 系数与 112 条传播 | 未执行 |
 | natural $R_{\rm out}$ 及 cut 所在域 | 本 producer 未计算/验证 |
-| 所有 cut 高度分母非零 | 未验证 |
-| cut DN 矩阵 | null |
-| 非零非线性尾存在性/可微性 | 未证明 |
-| 原 full prefix/native/final audit | 未执行 |
-| 闭面、相对 metric、embedding、reach | 未付 |
+|所有 cut 高度分母非零|未验证|
+|cut DN 矩阵|null|
+|非零非线性尾存在性/可微性|未证明|
+|原 full prefix/native/final audit|未执行|
+|闭面、相对 metric、embedding、reach|未付|
 
 这里 `finite_head_C_source_only_bound = true` 只说明来源与数学定义已绑定，不表示其系数已经区间算出或已传播。`protected_head_join_verified_by_this_producer = false` 是这个请求的计算范围，不取消其他独立结论已完成的范围；也不能把别次原件未读回的责任自动合入本请求。
 

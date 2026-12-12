@@ -35,10 +35,10 @@ The actual strict interval coefficient is [-5.7086818422e-8 +/- 5.65e-19]. The d
 
 The longitudinal position fit used the original training times [0,0.16666666666666666,0.3333333333333333,0.5,0.6666666666666666,0.8333333333333333,1], independent inspection times [0,0.047125,0.172125,0.297125,0.422125,0.5,0.547125,0.672125,0.797125,0.922125,1] and both grids [[96,41],[160,83]]. At every trained interior time it used 7 steps on each half. After implicit three-coordinate end displacement clamping, the angular and mixed rows remained measurable. Independent maxima across all inspection times were
 
-| Signed half | Longitudinal row | Mixed row | Angular row | Largest absolute curvature | End displacement clamp |
+|Signed half|Longitudinal row|Mixed row|Angular row|Largest absolute curvature|End displacement clamp|
 |---:|---:|---:|---:|---:|---:|
-| -1 | 8.881784197e-16 | 1.776842292e-2 | 2.089002553e-2 | 3.368515916e+0 | 1.073313501e-13 |
-| 1 | 8.881784197e-16 | 1.713857593e-2 | 2.078404594e-2 | 3.364332817e+0 | 6.732549695e-14 |
+|-1|8.881784197e-16|1.776842292e-2|2.089002553e-2|3.368515916e+0|1.073313501e-13|
+|1|8.881784197e-16|1.713857593e-2|2.078404594e-2|3.364332817e+0|6.732549695e-14|
 
 ## Physical word 2
 
@@ -52,9 +52,9 @@ The actual strict interval coefficient is [-5.670753440723e-8 +/- 4.18e-21]. The
 
 The longitudinal position fit used the original training times [0,0.125,0.25,0.375,0.5,0.625,0.75,0.875,1], independent inspection times [0,0.0377,0.1377,0.23769999999999997,0.3377,0.4377,0.5,0.5377,0.6376999999999999,0.7377,0.8377000000000001,0.9377000000000001,1] and both grids [[96,53],[160,107]]. At every trained interior time it used 10 steps on each half. After implicit three-coordinate end displacement clamping, the angular and mixed rows remained measurable. Independent maxima across all inspection times were
 
-| Signed half | Longitudinal row | Mixed row | Angular row | Largest absolute curvature | End displacement clamp |
+|Signed half|Longitudinal row|Mixed row|Angular row|Largest absolute curvature|End displacement clamp|
 |---:|---:|---:|---:|---:|---:|
-| -1 | 9.992007222e-16 | 1.780697820e-2 | 2.264562318e-2 | 3.555014883e+0 | 1.680967489e-13 |
-| 1 | 8.881784197e-16 | 1.684099053e-2 | 2.261336032e-2 | 3.570105979e+0 | 8.728599438e-14 |
+|-1|9.992007222e-16|1.780697820e-2|2.264562318e-2|3.555014883e+0|1.680967489e-13|
+|1|8.881784197e-16|1.684099053e-2|2.261336032e-2|3.570105979e+0|8.728599438e-14|
 
 These are discrete diagnostics of the actual reconstructed positions. Spatial quadrature and differentiation enter the numerical clamping, and the two intermediate Gram defects exceed one part per million. The signed endpoint bounds of R1832 use direct evaluation of the generating surfaces. Independent signed 24-meridian-tail quadrature in run 48744531685 gave $V_--V_+\approx1.2711567721\,10^{-7}$ and $1.2671792740\,10^{-7}$, with terminal total mean-curvature differences below $8\,10^{-16}$ at its finest quadrature. The sign is consistent with the exact formula. The finite total-mean-curvature check is a numerical observation.

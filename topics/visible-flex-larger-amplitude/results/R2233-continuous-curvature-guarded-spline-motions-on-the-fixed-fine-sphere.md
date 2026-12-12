@@ -18,14 +18,14 @@ For $K=3.015$ impose $\alpha(H+2Kd)\le K-k$ and $\alpha d\le1/2$ at all labels, 
 
 Restore [the selection program](../notes/r2233-189.json), the four programs of R2225 and that run's nine spline archives. Run continuous.py for level and slot each in 0, 1, 2. The full time list is the union of 384 shifted uniform labels, the 129 cosine labels and the twenty fitted times, including the initial time. Run 48876633504 completed all nine reports and coefficient files. Each slot covers 172 times. The archives store the selected combinations as well as the complete per-time Gram and curvature readings.
 
-| Level | Slot | Artifact | Report SHA-256 |
+|Level|Slot|Artifact|Report SHA-256|
 |---|---|---:|---|
-| 0 | 0 | 16570330851 | 0e76f06c73bcca6f4d22b944a8ea5fbfebcbf0c2097b862c1ef40480c89ff106 |
-| 0 | 1 | 16570126412 | 5801970af9cbb39bc047d632d1bdb49376d120b19214482df51b712428b1071f |
-| 0 | 2 | 16570420632 | 4333a8acf41d257d863d41584d239c0a558faf305151bc4c508632097ffe5041 |
-| 1 | 0 | 16568519466 | 64bb74646f89d5210f90631e95f964c01c1391b606548ea0d02ea4272be46670 |
-| 1 | 1 | 16569563391 | 9e4f9a7b1bd108c62bd5d28860bf8db9e22b9b419a185c872abbe2e9d3c0ff4b |
-| 1 | 2 | 16571005152 | 9e1802a97f1804e48eec80eb9f98ed5dd9f68341516caa2b58865327ff298a1c |
-| 2 | 0 | 16569383216 | c6f86f9ca93a9fd6b2ea8728fda32c534ccd7ae7de684ad70f8fdb862add1bd2 |
-| 2 | 1 | 16570596226 | 1304ffa7f6287740f31fef44c33f3a95347412607ed98f73dcc6416ef8602ad3 |
-| 2 | 2 | 16571140175 | 1dd2ad06f3d9979c555cb130db8673190de58c158b75768839890186ab0e77a4 |
+|0|0|16570330851|0e76f06c73bcca6f4d22b944a8ea5fbfebcbf0c2097b862c1ef40480c89ff106|
+|0|1|16570126412|5801970af9cbb39bc047d632d1bdb49376d120b19214482df51b712428b1071f|
+|0|2|16570420632|4333a8acf41d257d863d41584d239c0a558faf305151bc4c508632097ffe5041|
+|1|0|16568519466|64bb74646f89d5210f90631e95f964c01c1391b606548ea0d02ea4272be46670|
+|1|1|16569563391|9e4f9a7b1bd108c62bd5d28860bf8db9e22b9b419a185c872abbe2e9d3c0ff4b|
+|1|2|16571005152|9e1802a97f1804e48eec80eb9f98ed5dd9f68341516caa2b58865327ff298a1c|
+|2|0|16569383216|c6f86f9ca93a9fd6b2ea8728fda32c534ccd7ae7de684ad70f8fdb862add1bd2|
+|2|1|16570596226|1304ffa7f6287740f31fef44c33f3a95347412607ed98f73dcc6416ef8602ad3|
+|2|2|16571140175|1dd2ad06f3d9979c555cb130db8673190de58c158b75768839890186ab0e77a4|

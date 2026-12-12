@@ -67,21 +67,21 @@ The independent coordinate audit uses per-step rigid-frame rotations and differe
 
 Root ran the literal wide command with exit 0. The sampled hard-belt curvature was 3.6000004044, a numerical value near its independently proved bound 3.60.
 
-| Quantity | Returned value |
+|Quantity|Returned value|
 |---|---:|
-| Floating entire-cell radius lower margin | .6117417009770076 |
-| Gauss maximum after radial refinement | 3.099425095252468 |
-| 75-ray derivative Gram maximum | 3.344236988018589 |
-| Independent coordinate Gram maximum | 3.344860648347394 |
-| 75-ray actual curvature maximum | 3.6787598335645706 |
-| Independent coordinate curvature maximum | 3.678759833564569 |
-| Complete cap actual curvature maximum | 1.4054129364333843 |
-| Complete cap Gram maximum | 4.9765969385197454e-11 |
-| Rim position discrepancy | 1.0122253674838573 |
-| Rim frame discrepancy | .869482003365431 |
-| Twice sampled center extent | 3.951902784794479 |
-| Endpoint radius difference | 0 |
-| Endpoint K residual | 2.220446049250313e-16 |
+|Floating entire-cell radius lower margin|.6117417009770076|
+|Gauss maximum after radial refinement|3.099425095252468|
+|75-ray derivative Gram maximum|3.344236988018589|
+|Independent coordinate Gram maximum|3.344860648347394|
+|75-ray actual curvature maximum|3.6787598335645706|
+|Independent coordinate curvature maximum|3.678759833564569|
+|Complete cap actual curvature maximum|1.4054129364333843|
+|Complete cap Gram maximum|4.9765969385197454e-11|
+|Rim position discrepancy|1.0122253674838573|
+|Rim frame discrepancy|.869482003365431|
+|Twice sampled center extent|3.951902784794479|
+|Endpoint radius difference|0|
+|Endpoint K residual|2.220446049250313e-16|
 
 The two derivative methods agree on the curvature peak while exposing large metric and closure errors. The sampled extent and local curvature samples do not certify the global reach.
 
@@ -107,14 +107,14 @@ At the hard/shoulder weld the source compares the actual unprojected Gauss value
 
 Root independently executed both literal cold inputs and the analytic-cylinder audit with this exact complete source; all exited zero. The actual returned discrepancies were:
 
-| Physical derivative gap | Narrow, H=129 | Wide, H=385 |
+|Physical derivative gap|Narrow, H=129|Wide, H=385|
 |---|---:|---:|
-| Hard/shoulder ss | .9728147854001026 | .3510255350637474 |
-| Cap/shoulder s | .9083119100202051 | .869482003365431 |
-| Cap/shoulder q | 1.11357462530334 | .9454009875686102 |
-| Cap/shoulder ss | .7793303868564632 | .7500397891387826 |
-| Cap/shoulder sq | 1.2284256734311405 | 1.170921481688626 |
-| Cap/shoulder qq | 35.75622700945204 | 2.304336994723378 |
+|Hard/shoulder ss|.9728147854001026|.3510255350637474|
+|Cap/shoulder s|.9083119100202051|.869482003365431|
+|Cap/shoulder q|1.11357462530334|.9454009875686102|
+|Cap/shoulder ss|.7793303868564632|.7500397891387826|
+|Cap/shoulder sq|1.2284256734311405|1.170921481688626|
+|Cap/shoulder qq|35.75622700945204|2.304336994723378|
 
 The actual-coordinate Gram maxima remained 4.371280737390008 and 3.344860648347394 respectively. The cylinder test again approached 7.5 through 7.500005330915908, 7.500000083778827, 7.500000001310388 and 7.500000000019969. These cold inputs fail physical C² closure as well as the metric condition. Retained Fourier endpoint coefficients alone do not settle either requirement. The earlier 47796188747 receipt is specifically for the historical 9e95 source; public execution of this successor must have its own receipt.
 
@@ -124,13 +124,13 @@ The actual-coordinate Gram maxima remained 4.371280737390008 and 3.3448606483473
 
 The same literal 20-step wide design returned actual-coordinate Gram .4282013403112229, curvature 3.678759833564569 and twice center extent 3.2532132071652806, with product 11.967790076541405. Position/frame discrepancies remained .1054592187855222/.11190251739065217. The complete physical derivative discrepancies were:
 
-| Physical derivative gap | Actual 20-step return |
+|Physical derivative gap|Actual 20-step return|
 |---|---:|
-| Hard/shoulder ss | .3510255350637474 |
-| Cap/shoulder s | .09102670106577886 |
-| Cap/shoulder q | .19386303425916046 |
-| Cap/shoulder ss | .07836163105382361 |
-| Cap/shoulder sq | .2363507748476004 |
-| Cap/shoulder qq | 2.384565203121796 |
+|Hard/shoulder ss|.3510255350637474|
+|Cap/shoulder s|.09102670106577886|
+|Cap/shoulder q|.19386303425916046|
+|Cap/shoulder ss|.07836163105382361|
+|Cap/shoulder sq|.2363507748476004|
+|Cap/shoulder qq|2.384565203121796|
 
 The complete cap alone had sampled Gram 8.416156416525273e-10 and Gauss 8.267285028784599e-8. The shoulder and weld still fail; the cap's small residual does not repair their actual metric and second-jet gaps. Artifact 16050815834 contains nine complete runtime files, 5,138 ZIP bytes, with uploader SHA-256 5445fe67e1f78fd0cae8f966481c1a83b794a1a47b3a0b320d71360663d239d5. The full generated 30-parameter return remains in this runtime artifact. This receipt is for source 291379 and relies on actual logs/metadata, without claiming a separate local ZIP download.

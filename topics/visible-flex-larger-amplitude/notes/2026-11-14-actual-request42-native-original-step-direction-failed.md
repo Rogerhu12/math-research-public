@@ -20,21 +20,21 @@
 
 [完整factorization报告](public-actions-43623850723-1-rawcell0band/rawcell0-step-equilibrated-correction/factorization.json)和[equilibration报告](public-actions-43623850723-1-rawcell0band/rawcell0-step-equilibrated-correction/equilibration.json)保存：
 
-| 项目 | 已保存实际值 |
+|项目|已保存实际值|
 |---|---:|
-| 带宽 | kl112、ku335 |
-| LAPACK AB | 560×307552 |
-| 单份AB/LU字节 | 1377832960 |
-| 形成的原矩阵条目位置 | 69149136 |
-| 非有限形成项 | 0 |
-| 非零舍为零的形成项 | 0 |
-| 不可逆binary64幂二尺度操作 | 0 |
-| 最终行/列最大条目范围 | [1,1.9999999999847768] |
-| 零行、零列 | 0、0 |
-| LAPACK factor info | 0 |
-| 分解耗时 | 1.1959580149999738秒 |
-| LU复用原AB存储/原pointer | 两者true |
-| factor后最大RSS | 1486088 KiB |
+|带宽|kl112、ku335|
+|LAPACK AB|560×307552|
+|单份AB/LU字节|1377832960|
+|形成的原矩阵条目位置|69149136|
+|非有限形成项|0|
+|非零舍为零的形成项|0|
+|不可逆binary64幂二尺度操作|0|
+|最终行/列最大条目范围|[1,1.9999999999847768]|
+|零行、零列|0、0|
+|LAPACK factor info|0|
+|分解耗时|1.1959580149999738秒|
+|LU复用原AB存储/原pointer|两者true|
+|factor后最大RSS|1486088 KiB|
 
 三轮是所申请的均衡上限；实际第0轮改变尺度，第1轮已达整数指数固定点。初始rhs单舍入的rounded_rows与underflow_to_zero_rows均为0。这些统计说明所声明的幂二表示操作无所报损失，**不说明求解方向准确**。
 
@@ -44,10 +44,10 @@ unfactored AB的Fortran字节SHA为 `b309d60ca32e732574b800eba592c0df636f8ba94a2
 
 [iteration00](public-actions-43623850723-1-rawcell0band/rawcell0-step-equilibrated-correction/step-iteration-00.json)和[iteration01](public-actions-43623850723-1-rawcell0band/rawcell0-step-equilibrated-correction/step-iteration-01.json)分别报告全部307552行、1372个stage以及68841584个原乘积位置。读取的是保存binary64数组所定义的精确实数缺陷，显示小数不用于比较。
 
-| 实际方向 | 完整原sigma最大缺陷 | 是否比既有最佳新方向严格改善 |
+|实际方向|完整原sigma最大缺陷|是否比既有最佳新方向严格改善|
 |---|---:|---|
-| 初次LU恢复方向 | 1.220667068366455745400027170381442499984279435694246877103584908e22 | 首个候选，作为当前最佳保存 |
-| 第一次exact残差修正后 | 1.256277541531653060615717986282373193150355889148965796672509614e22 | false；保留初方向 |
+|初次LU恢复方向|1.220667068366455745400027170381442499984279435694246877103584908e22|首个候选，作为当前最佳保存|
+|第一次exact残差修正后|1.256277541531653060615717986282373193150355889148965796672509614e22|false；保留初方向|
 
 两次最坏位置相同：**新stage518＝旧stage42、原step0、Pi模式112，完整行116367**。该原步是ordinary分支、x=0、h=0.08333333333333333，不应用原出口port。其原sigma bits是 `4e3c472c8ac1a53c`。本次最坏位置来自真实全行报告，不能与此前old43/44或最大J条目位置混为一谈。
 
@@ -65,7 +65,7 @@ unfactored AB的Fortran字节SHA为 `b309d60ca32e732574b800eba592c0df636f8ba94a2
 
 ## 4. 已保存结果及读取范围
 
-| 保存物 | SHA256 |
+|保存物|SHA256|
 |---|---|
 | 初次完整1373×224 delta | `ed6a80275b2ce2b75690b0ce555da68d6d0e5f396fc7888d38c02d734be0f94a` |
 | 修正后完整delta | `2b25b25da88086542b1a62459e1e89f8272bdd9f9a76207aee2eaf33cae90120` |

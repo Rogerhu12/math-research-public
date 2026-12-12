@@ -16,12 +16,12 @@ At the selected iterations test five damping fractions against the actual quadra
 
 All strain columns below are in **parts per billion** relative to the one fixed R2138 initial form. The curvature column belongs to the fine corrected snapshot at the same time.
 
-| Physical time | R2142 before the local step | Coarse | Middle | Fine | Fine max. absolute curvature |
+|Physical time|R2142 before the local step|Coarse|Middle|Fine|Fine max. absolute curvature|
 |---:|---:|---:|---:|---:|---:|
-| .015225383132953851 | 2.602071 | 2.450430 | 2.126454 | 1.777855 | 3.000262 |
-| .2730435313490123 | 1.446571 | 1.203008 | 1.015232 | .825757 | 2.889201 |
-| .7566990905482439 | 1.115787 | .763089 | .584553 | .523657 | 2.892334 |
-| 1 | 1.061744 | 1.055560 | .779472 | .715679 | 3.009740 |
+|.015225383132953851|2.602071|2.450430|2.126454|1.777855|3.000262|
+|.2730435313490123|1.446571|1.203008|1.015232|.825757|2.889201|
+|.7566990905482439|1.115787|.763089|.584553|.523657|2.892334|
+|1|1.061744|1.055560|.779472|.715679|3.009740|
 
 The three levels reduce each independent reading. The full four-phase variation remains more than two orders above $10^{-11}$. The stored local updates are four physical snapshots at each level. Their intermediate times, full continuous-space error and full normal tube still require separate verification. The numerical evaluation uses the R2142 basis implementation and its floating seam ties; applying the exact Hermite interpretation and its rounding enclosure is an additional step for a continuous certificate. The pointwise curvature constraint protects local bending on the training grid only.
 
@@ -29,7 +29,7 @@ The three levels reduce each independent reading. The full four-phase variation 
 
 Restore [the two scripts](../notes/r2205-181.json), the R2161 local spatial basis, R2118 original state, section 0 of R2138 and the fine R2142 time polynomial. The fresh input SHA-256 for that last file is `49345ebbbfde43787fb829a5b826d60bd598e0c3d6b17297b9d8c816c88a93a4`. [Run 48869710470](https://github.com/Rogerhu12/math-research-public/actions/runs/48869710470) verified all three levels. Each output archive contains its coefficients, full trial history, independent strain, and curvature readings.
 
-| Level | Job | Artifact | ZIP SHA-256 |
+|Level|Job|Artifact|ZIP SHA-256|
 |---:|---:|---:|---|
 | 0 | 150282567515 | 16567096800 | `8f645039ce82c7d79325eef008550f30ac7adc303b0d5db52fafb222546e37a5` |
 | 1 | 150282566911 | 16567171712 | `8be71820d0bb3062a74b86c4731195139ca9e89c5a5aef6a62c800e72f9aad28` |

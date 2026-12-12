@@ -12,26 +12,26 @@
 
 ## 2. 四件可直接发布的文件
 
-| 路径 | UTF-8字节 | SHA256 |
+|路径|UTF-8字节|SHA256|
 |---|---:|---|
-| computations/root_20261115_existing151_157_log_readback.py | 77301 | ecb77c7e4aae0b7888c58c753ca74d49f0528db3f743443582c3bc4503853250 |
-| computations/public-existing151-157-log-readback-request.json | 17848 | 4ae311d844e7f25adf6fe65e0d246ad26d2deb7e236dfe6a3599a7672c40ec63 |
-| .github/workflows/visible-larger-public-existing151-157-log-readback.yml | 13974 | 1413450a6c0c8263c276c863dbbb6a4da9e7b3f88b7486a48f8166e33bc49893 |
-| notes/2026-11-15-request163-original151-157-log-readback-interface.md | 本文最终身份在交付清单中 | 不在正文自引用 |
+|computations/root_20261115_existing151_157_log_readback.py|77301|ecb77c7e4aae0b7888c58c753ca74d49f0528db3f743443582c3bc4503853250|
+|computations/public-existing151-157-log-readback-request.json|17848|4ae311d844e7f25adf6fe65e0d246ad26d2deb7e236dfe6a3599a7672c40ec63|
+|.github/workflows/visible-larger-public-existing151-157-log-readback.yml|13974|1413450a6c0c8263c276c863dbbb6a4da9e7b3f88b7486a48f8166e33bc49893|
+|notes/2026-11-15-request163-original151-157-log-readback-interface.md|本文最终身份在交付清单中|不在正文自引用|
 
 除workflow外，路径均相对本课题目录。本次只新增四份小文本。原151/157科学源、规则runner及原workflow均不修改；没有源码身份重标。请求中的两组protocol_sources只负责这次原日志协议，不声称其小文件数量等于科学闭包数量。
 
 ## 3. 固定的两条原来源
 
-| 原项 | 151 | 157 |
+|原项|151|157|
 |---|---|---|
-| run | 43724306509 | 43729310294 |
-| source commit | 618a9369d2bd45210767e294726cec10be1cd2df | c71cbeac7fd13c65cf50c7eb39842e9949737b25 |
-| attempt | 1 | 1 |
-| compute job | 132842781513，failure | 132858021333，success |
-| 已读report job | 132859348081，success | 132861152631，success |
-| 新的原compute日志下载次数 | 1 | 1 |
-| 本次重新下载原report | 否 | 否 |
+|run|43724306509|43729310294|
+|source commit|618a9369d2bd45210767e294726cec10be1cd2df|c71cbeac7fd13c65cf50c7eb39842e9949737b25|
+|attempt|1|1|
+|compute job|132842781513，failure|132858021333，success|
+|已读report job|132859348081，success|132861152631，success|
+|新的原compute日志下载次数|1|1|
+|本次重新下载原report|否|否|
 
 新helper先从官方REST读取原run、compute job和report job元数据，逐项核run ID、source commit、attempt、终态和实际conclusion；随后从明确原commit的Contents API读取协议小源码，对请求硬锁的size/SHA做字节核对。151核原consumer及原workflow；157核原search、producer、reader、wrapper、request及workflow六件。原完整科学闭包的其余源由保存报告中的SHA声明保持，不冒成163又独立下载审完。
 
@@ -53,11 +53,11 @@
 
 请求锁定原三组：
 
-| label | 原字节 | 原SHA256 | 原段数 |
+|label|原字节|原SHA256|原段数|
 |---|---:|---|---:|
-| complete-target-result | 101961 | 95fa1e1104cf5dcfbf154bbba1b55e27bd1afb685dd82a51cec255d67ba08f94 | 9 |
-| complete-input-and-rebuilt-definition-binding | 62020 | 6ed65011f5235f923123ccbcc529b8011bb0389aa3a6c155388ee7373d21c4cb | 6 |
-| complete-original-Q-node-outward-conversions | 1533021 | 12794fb7e461a421b20c29e1383f26c867242feecf2b2dc599872f71eb13c9fc | 128 |
+|complete-target-result|101961|95fa1e1104cf5dcfbf154bbba1b55e27bd1afb685dd82a51cec255d67ba08f94|9|
+|complete-input-and-rebuilt-definition-binding|62020|6ed65011f5235f923123ccbcc529b8011bb0389aa3a6c155388ee7373d21c4cb|6|
+|complete-original-Q-node-outward-conversions|1533021|12794fb7e461a421b20c29e1383f26c867242feecf2b2dc599872f71eb13c9fc|128|
 
 三组都先按原段数/顺序/内容SHA重建，包含原final LF。前两组完整原字段输出；grid只保存完整身份、列表长度及范围，不另打印其全部可重算数值。原摘要5137B/7319fbe3dbbd5d11d9e802a285ba53f649bc49603805ab84a0427e0966bd6eb2也逐字核。
 

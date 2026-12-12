@@ -15,7 +15,7 @@ Actual200的八次原模型和八次新warm FD都返回0，八次原父交接为
 
 ## 2. 七件发布映射和冻结身份
 
-| 角色 | basename | bytes | SHA256 |
+|角色|basename|bytes|SHA256|
 |---|---|---:|---|
 | helper | `root_20261116_thirty_nine_tabular_chain_readout.py` | 75482 | `9840e9ae7c1219b9b3bbef45d4bacb7110f639e980f76a6d592eb9f96c9bb68f` |
 | worker | `geometry_20261116_thirty_nine_tabular_batches.py` | 29658 | `59276c9eae96071211d8990a1b260faf0cc534e7efea3c4e9fd49a59213d7643` |
@@ -42,7 +42,7 @@ Actual200的八次原模型和八次新warm FD都返回0，八次原父交接为
 
 原39四数学源保持：
 
-| 角色 | 文件 | SHA256 |
+|角色|文件|SHA256|
 |---|---|---|
 | 全39域/响应 | `geometry_20261115_thirty_nine_query_domain_operator.py` | `0dc60f8a43da0eed700e9e70235759b42890c038121c1f5a973fc6a417bf038d` |
 | 原condensed warm | `geometry_20261115_thirty_nine_query_condensed_warm.py` | `568d1f22ef9de4fe31d1a9e570ed66b3b91fb51525fc5dd5eb27f99c4901d3a9` |
@@ -71,23 +71,23 @@ Actual200的八次原模型和八次新warm FD都返回0，八次原父交接为
 
 ## 5. 不变的资源和原接受门
 
-| 项 | 206仍用原值 |
+|项|206仍用原值|
 |---|---|
-| 最大model/FD pairs | 8 |
-| 批间clock预算 | 10,500秒，仍从原输入/public source恢复之后起 |
-| 每原model | iterations1、1200秒 |
-| 原damping/LSMR/projection | 270 /200 /200 |
-| 原回溯档数 | 17 |
-| Condensed factor/optimization | 600秒 |
-| 原trial/recovery reserve | 90秒/30秒 |
-| 原max working / dual sweeps | 512/200 |
-| FD角网格 | 4096 |
-| 原模型jac_workers / BLAS | 2 /1 |
-| science步骤 | 175分钟，覆盖恢复和逐批FD |
-| 整job | 195分钟 |
-| always必要读回 | 10分钟 |
-| 单份必要JSON | 90,000字节，含末LF |
-| 超限传输退出 | 70 |
+|最大model/FD pairs|8|
+|批间clock预算|10,500秒，仍从原输入/public source恢复之后起|
+|每原model|iterations1、1200秒|
+|原damping/LSMR/projection|270 /200 /200|
+|原回溯档数|17|
+|Condensed factor/optimization|600秒|
+|原trial/recovery reserve|90秒/30秒|
+|原max working / dual sweeps|512/200|
+|FD角网格|4096|
+|原模型jac_workers / BLAS|2 /1|
+|science步骤|175分钟，覆盖恢复和逐批FD|
+|整job|195分钟|
+|always必要读回|10分钟|
+|单份必要JSON|90,000字节，含末LF|
+|超限传输退出|70|
 
 原完整域、RMS、rho、merit、实际下降/预测ratio及FD全部原判定不改。原 `64*eps*max(1,base_merit)` floor由原producer计算，reader不重新算一个数作为门。原5e−5 FD阈值、所有centered/Richardson层及原contraction规则保持。不同model有不同固定weights，reader不跨model相减merit。
 

@@ -59,12 +59,12 @@ The executable represents b and h by Chebyshev interpolants in t. The Gauss equa
 
 ### Whole sources and literal reproduction
 
-| Entire source | Bytes | Git blob | SHA-256 |
+|Entire source|Bytes|Git blob|SHA-256|
 |---|---:|---|---|
-| 6b811939_wide_positive_polar_metric.py | 5599 | 3d62c0507c0b7f733b08778c6bb824baa473d5a9 | 15fd2c7c9e3d912eeab4e508bbc4a19d4f43176d32288b1c155f764d151c04a1 |
-| larger_positive_spin.py | 8740 | ceaa3ac38e805fb92f91ef2d0aa2ac036a8423d3 | 010677e64bc6a88f98e63ee0ba857b54093677d7ce37819a71efc0088851b7e5 |
-| larger_positive_spin_linear_audit.py | 2334 | 33250b0446021182ba256b57d8266c545ed414fa | 73a1f9e666a89a7bbe83363c60ae29c5954ab5d60b484997c59895c09ad399f6 |
-| r1381_sphere_mixed.js, independent reference | 8356 | d430031dcdd1614f21db819d7e774a791b27ba7e | d99b271d9c1160768c05210d1b6e1ff68d3b5e7af25c5eb96660466453b5b964 |
+|6b811939_wide_positive_polar_metric.py|5599|3d62c0507c0b7f733b08778c6bb824baa473d5a9|15fd2c7c9e3d912eeab4e508bbc4a19d4f43176d32288b1c155f764d151c04a1|
+|larger_positive_spin.py|8740|ceaa3ac38e805fb92f91ef2d0aa2ac036a8423d3|010677e64bc6a88f98e63ee0ba857b54093677d7ce37819a71efc0088851b7e5|
+|larger_positive_spin_linear_audit.py|2334|33250b0446021182ba256b57d8266c545ed414fa|73a1f9e666a89a7bbe83363c60ae29c5954ab5d60b484997c59895c09ad399f6|
+|r1381_sphere_mixed.js, independent reference|8356|d430031dcdd1614f21db819d7e774a791b27ba7e|d99b271d9c1160768c05210d1b6e1ff68d3b5e7af25c5eb96660466453b5b964|
 
 The first program supplies the metric proved above. The spin program's literal tests use its separately specified round or polynomial metrics; its base version does not silently substitute the compact metric above. A caller must provide that same complete metric to its `SpinDisk` interface. NumPy 2.3.5 and SciPy 1.17.0 were used in root's actual runs.
 
@@ -94,11 +94,11 @@ This result supplies an entire admissible positive metric, a genuine positive-di
 
 [Public run 47802341193](https://github.com/Rogerhu12/math-research-public/actions/runs/47802341193), job 146571353718, completed successfully on 2026-12-07 at 10:40:02 UTC. Its actual pull/read 2235f12524160415f5d23e0f4cba29d0c40c940d produced empty differences for the root, topic and definition README files. Root read the full scientific stdout, all four source checks and artifact metadata. The actual environment was Python 3.13.18, Node 22.23.5, NumPy 2.3.5 and SciPy 1.17.0.
 
-| Reference disk order J / nr | Actual-coordinate Gram | Full-angle Gauss | Full reference-II difference |
+|Reference disk order J / nr|Actual-coordinate Gram|Full-angle Gauss|Full reference-II difference|
 |---|---:|---:|---:|
-| 5 / 12 | 6.001463871491034e-10 | 1.2118861647536505e-7 | 1.11046728479e-7 |
-| 8 / 18 | 2.8232312057921364e-11 | 2.2909008023930255e-11 | 1.06241548892e-9 |
-| 11 / 22 | 2.8207655462575873e-11 | 2.4424906541753444e-15 | 1.04568864678e-9 |
+|5 / 12|6.001463871491034e-10|1.2118861647536505e-7|1.11046728479e-7|
+|8 / 18|2.8232312057921364e-11|2.2909008023930255e-11|1.06241548892e-9|
+|11 / 22|2.8207655462575873e-11|2.4424906541753444e-15|1.04568864678e-9|
 
 The unchanged reference input is fixed throughout these three discretizations. The final actual maximum and minimum principal curvatures were 1.4082460981276497 and .90712955350186. The reference comparison levels off near its independent older solver's error. The separate fixed nonround overhanging input returned Gram 3.6111669091684905e-11 and full-angle Gauss 1.8292192205393576e-9. Metric evaluation, the round overhang and both analytic linearization cases reproduced the independently executed findings above.
 

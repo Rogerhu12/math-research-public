@@ -15,13 +15,13 @@ not been accepted, and no closed-surface or completion claim follows.
 
 ## 1. Actual execution and preserved parent
 
-| Identity | Actual value |
-| --- | --- |
+|Identity|Actual value|
+|---|---|
 | Public run | `43616658549` |
 | Job | `132513122964`, `Mainline tenquery` |
 | Source commit | `65fdfd019da295f42c4510a2f3081f3b4a2c59f4` |
 | Artifact | `14122008066`, `visible-mainline-tenquery-43616658549-1` |
-| ZIP size | 192,883,292 bytes |
+|ZIP size|192,883,292 bytes|
 | ZIP SHA256 | `8a21da7d488905bf1cb5afc35ad5f9bccc96e00f6ac7ff287ec4c0367d1b42af` |
 | Actual request32 parent warm | `7f5e8d5f888b79c4ce0c0db91c9bc4e27bb9ef0c7554c0f578431ddbbecb578e` |
 | Paired actual request32 status | `a6224f936f261168ef05a3b51fa3b1318b6d25eacf6653c412d2c33a8731d56e` |
@@ -79,8 +79,8 @@ it is not represented as the previous base's seven-query model.
 
 The actual implementation checks report:
 
-| Check | Actual result |
-| --- | --- |
+|Check|Actual result|
+|---|---|
 | Maximum normwise B/B-transpose adjoint error | `2.031011484241313e-18` |
 | Maximum local/full action discrepancy | `0` |
 | Original complex chain, actual complete LSMR direction | `5.608182293534991e-13` relative |
@@ -122,8 +122,8 @@ recorded after the first still left two tiny negative slacks; the final
 all-row minimum is `1.1796119636642288e-16`. The same-model feasible
 segment minimization selected parameter1 with no further repair.
 
-| Selected direction quantity | Actual result |
-| --- | --- |
+|Selected direction quantity|Actual result|
+|---|---|
 | Actual complete-model directional derivative | `-0.652258821004469` |
 | Damped-model decrease | `0.41493569167282296` |
 | Squared weighted A-action | `0.2122222444366802` |
@@ -146,8 +146,8 @@ Every trial had valid original nodal RHS values, valid boundary values,
 the unchanged positive rho guard, exact inlet relations, and exactly
 constant core and control states. The original midpoint outcomes are:
 
-| Alpha | Original bad midpoint RHS intervals | Outcome |
-| --- | --- | --- |
+|Alpha|Original bad midpoint RHS intervals|Outcome|
+|---|---|---|
 | `1` | `475,476,477,482` | Rejected |
 | `1/2` | `475,477` | Rejected |
 | `1/4` | `472,473` | Rejected |
@@ -162,14 +162,14 @@ residual bytes or acceptance decision.
 
 At the nearest rejected step `1/8`, the only bad midpoint is:
 
-| Quantity | Actual value |
-| --- | --- |
+|Quantity|Actual value|
+|---|---|
 | Interval and kind | `475`, original collocation midpoint |
 | Station | `1.2072539807467981` |
 | Endpoint stations | `1.2051920955041622`, `1.209315865989434` |
 | Original beta-squared minimum | `-0.09677364082856954` |
-| Reported angle | index0, phi0 |
-| Negative sampled angles | 6 of 2048 |
+|Reported angle|index0, phi0|
+|Negative sampled angles|6 of 2048|
 | Scalar a/ap/app | `1.1888761711331595`, `-0.16602747765333536`, `-2.4653028169274553` |
 | Curvature at reported minimum | `0.1333474899866362` |
 
@@ -199,8 +199,8 @@ from the preceding model's final merit because its weights were fixed
 at an earlier base. The following decrease is measured within this
 one model, not by subtracting merits from different rounds:
 
-| Accepted-step quantity | Actual result |
-| --- | --- |
+|Accepted-step quantity|Actual result|
+|---|---|
 | Alpha | `0.0625` |
 | Initial fixed-weight merit | `44.36981782700075` |
 | Actual final merit | `44.32940101648062` |
@@ -215,8 +215,8 @@ one model, not by subtracting merits from different rounds:
 
 The selected original angular minima at this accepted step are:
 
-| Kind | Interval | Minimum beta-squared | Angle index |
-| --- | --- | --- | --- |
+|Kind|Interval|Minimum beta-squared|Angle index|
+|---|---|---|---|
 | Left RMS | `471` | `0.022234411943400034` | `0` |
 | Left RMS | `472` | `0.20403469654241613` | `0` |
 | Left RMS | `473` | `0.6078231588131409` | `948` |
@@ -287,8 +287,8 @@ verification.
 
 The principal artifact-relative records are:
 
-| File | SHA256 |
-| --- | --- |
+|File|SHA256|
+|---|---|
 | `ten-query-warm/model-000.json` | `ac08cdc980c2b8d6b3c0f1bfb48c59ae93d0841179b6b5264fca236ba5997b6d` |
 | `ten-query-warm/optimization-intent.json` | `080f8d2de61e4bc66b67649e7bdb3b9d89cb7eaf7501e3797c86e0b54656ec0e` |
 | `ten-query-warm/direction-00.json.gz` | `247fbf8bd3c44c34244df3daf2f8790421e4573eb898fcf17483a9e2c5432223` |

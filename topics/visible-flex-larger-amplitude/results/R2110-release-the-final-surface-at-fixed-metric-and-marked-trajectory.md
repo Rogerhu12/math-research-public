@@ -11,17 +11,17 @@ Use [the source expansion](../scripts/r2110/source.py) in run 48819902914 at b74
 
 | Section | $D,M,K$ | Shoulder, disk, quadrant | $k$ | $\eta$ ppm |
 |---|---|---|---|---|
-| 0 | 31,29,16 | 65,44,48 | 6 | .28 |
-| 1 | 35,31,19 | 72,49,52 | 5 | .14 |
-| 2 | 30,27,15 | 64,45,46 | 10 | .18 |
+|0|31,29,16|65,44,48|6|.28|
+|1|35,31,19|72,49,52|5|.14|
+|2|30,27,15|64,45,46|10|.18|
 
 Check on 171 shoulder and 87 disk radii at 408 angles with 673 cosine and 169 uniform times. The first and third peaks occur near time .976 and .980, on the shoulder. The third final error alone is .80002 ppm or less. All three sampled support minima exceed .1315. These are three separate corrections of one initial input. Their order in this table does not define a refinement sequence, and these measurements alone give neither a whole-domain estimate nor convergence to an exact deformation.
 
-| Section | Operator ppm, cosine grid | Operator ppm, uniform grid | Initial diameter | First and last half-chord | Largest curvature |
+|Section|Operator ppm, cosine grid|Operator ppm, uniform grid|Initial diameter|First and last half-chord|Largest curvature|
 |---|---|---|---|---|---|
-| 0 | 0.94045 | 0.94048 | 3.3050816 | 1.37513239, 0.71013241 | 3.015146 |
-| 1 | 0.91798 | 0.91798 | 3.3050816 | 1.37513239, 0.71013241 | 3.015146 |
-| 2 | 0.89990 | 0.88878 | 3.3050816 | 1.37513239, 0.71013241 | 3.015146 |
+|0|0.94045|0.94048|3.3050816|1.37513239, 0.71013241|3.015146|
+|1|0.91798|0.91798|3.3050816|1.37513239, 0.71013241|3.015146|
+|2|0.89990|0.88878|3.3050816|1.37513239, 0.71013241|3.015146|
 
 Uncommitted output archives in table order. Each line gives the Actions artifact, accepted updates and ZIP SHA256.
 

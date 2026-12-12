@@ -6,7 +6,7 @@ The fixed pair uses R1808 word zero with the first R1736 nonzero-waist mother. T
 
 The original partition has 512 elementary boxes per unit meridian length and an analytical infinite polar tail. The lower bounds below divide both determinants by the positive square of the original radius. Each pair covers both complete physical endpoint poses for $1.76\cdot10^{-6}\le d\le6.68\cdot10^{-6}$.
 
-| Material absolute latitude | Projected star lower bound | Projected turn lower bound |
+|Material absolute latitude|Projected star lower bound|Projected turn lower bound|
 |---|---:|---:|
 | $[0,1]$ | .58246 | −.001733 |
 | $[1,4]$ | .63126 | .09738 |
@@ -27,12 +27,12 @@ Write $S_0,S_1$ for the two true endpoint shape endomorphisms of one fixed metri
 
 For fixed latitude coordinate $z=\tanh(.5704 x)$, the auxiliary sphere metric is $dz^2/(1-z^2)+(1-z^2)dq^2$. The negative gradient part of the one-form on the left determines the nonconstant potential $c$ on the sphere. In the native computation $a,b$ use real spherical harmonics and $c$ uses the projected potential. The remaining two physical one-form components were both retained in the objective and evaluated using the actual first form. The shape correction is projected orthogonally off the endpoint difference as a field to fix its scalar phase. The smooth time coefficients vanish exactly at both ends. The independent grid reuses the training potential coefficients, phase coefficients and time controls. The determinant defect and the full Codazzi defect are shape-system diagnostics. A global Gauss–Weingarten development and checks on actual embeddings would still be needed for any successful shape solution.
 
-| True physical pair | Scalar / potential degrees | Initial peak Gauss | Final peak Gauss | Final peak Codazzi | Final peak shape norm |
+|True physical pair|Scalar / potential degrees|Initial peak Gauss|Final peak Gauss|Final peak Codazzi|Final peak shape norm|
 |---|---|---:|---:|---:|---:|
-| R1808 fixed tilt | 4 / 11 | 1.295261 | 0.557186 | 0.462055 | 2.670257 |
-| R1808 fixed tilt | 7 / 17 | 1.299021 | 0.571335 | 0.168053 | 2.665362 |
-| R1816 fitted word zero | 4 / 11 | 1.379592 | 0.532646 | 0.434399 | 2.824714 |
-| R1816 fitted word zero | 7 / 17 | 1.378781 | 0.637367 | 0.168748 | 2.822614 |
+|R1808 fixed tilt|4 / 11|1.295261|0.557186|0.462055|2.670257|
+|R1808 fixed tilt|7 / 17|1.299021|0.571335|0.168053|2.665362|
+|R1816 fitted word zero|4 / 11|1.379592|0.532646|0.434399|2.824714|
+|R1816 fitted word zero|7 / 17|1.378781|0.637367|0.168748|2.822614|
 
 Each of the four budgets completed all 14 steps. The degree 4/11 inputs used 32×52 fit and 47×73 independent nodes. Their 7/17 counterparts used 48×76 and 63×97. The two-jet endpoint metric and Gaussian curvatures agreed on the independent grids to $2.7\cdot10^{-15}$. All four intermediate shape budgets leave a macroscopic residual.
 

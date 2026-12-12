@@ -21,10 +21,10 @@ At 361 shoulder, 191 disk and 768 angular samples, the two operator peaks compar
 
 | Section | Prior | $r,h,f$ | Accepted | Height difference | Ratio | North | South | Curvature |
 |---|---|---|---|---|---|---|---|---|
-| 0 | 0 | .88,.275,1.75 | 209 | .03757 | .201138 | .006004 | .006197 | 3.1630 |
-| 1 | 0 | .49,.557,.92 | 233 | .01408 | .201590 | .006192 | .005866 | 3.3020 |
-| 2 | 2 | .73,.45,1.36 | 108+108 | .15679 | .200602 | .008169 | .013642 | 3.2061 |
-| 3 | 1 | .71,.452,.68 | 201 | .06483 | .201707 | .006452 | .009031 | 3.3682 |
+|0|0|.88,.275,1.75|209|.03757|.201138|.006004|.006197|3.1630|
+|1|0|.49,.557,.92|233|.01408|.201590|.006192|.005866|3.3020|
+|2|2|.73,.45,1.36|108+108|.15679|.200602|.008169|.013642|3.2061|
+|3|1|.71,.452,.68|201|.06483|.201707|.006452|.009031|3.3682|
 
 All measured waist jet jumps are below $7\cdot10^{-10}$. The apparent ratio above .2 does not certify the continuum bound. The largest height variation here comes with the largest full operator defect. No exact rotational action or full normal tube is inferred.
 

@@ -72,16 +72,16 @@ Run 48747703316, trigger `0671a8f68c62c2e4be0a77f88f3fb6797a899249`, workflow bl
 
 The exploratory 197/349-angle, 31/55-phase circle networks tested 20 actual meridian stations and the pole. The coarser and finer tests each selected the center at $16/5$ when both sides needed a .01 sampled chord margin and curvature below 3.017. The independent directed computations then tested all continuous angles and times on that physical latitude. Here are the returned slabs, with rounded-down safe surplus figures. All comparison counts were zero for unresolved cells.
 
-| Eighth of the time interval | Accepted independent shape leaves | Lower normal-curvature square | Lower waist-to-ring surplus | Lower ring-to-pole surplus |
+|Eighth of the time interval|Accepted independent shape leaves|Lower normal-curvature square|Lower waist-to-ring surplus|Lower ring-to-pole surplus|
 |---:|---:|---:|---:|---:|
-| 1 | 59655 | 0.4224061 | 0.0169443 | 0.0417459 |
-| 2 | 62671 | 0.4412382 | 0.0310153 | 0.0440434 |
-| 3 | 65901 | 0.4649025 | 0.0376278 | 0.0456975 |
-| 4 | 69787 | 0.4969016 | 0.0412981 | 0.0459104 |
-| 5 | 73311 | 0.4981010 | 0.0405482 | 0.0446445 |
-| 6 | 130299 | 0.4650280 | 0.0362982 | 0.0428990 |
-| 7 | 182995 | 0.4383584 | 0.0295406 | 0.0411626 |
-| 8 | 216183 | 0.4152931 | 0.0163246 | 0.0399070 |
+|1|59655|0.4224061|0.0169443|0.0417459|
+|2|62671|0.4412382|0.0310153|0.0440434|
+|3|65901|0.4649025|0.0376278|0.0456975|
+|4|69787|0.4969016|0.0412981|0.0459104|
+|5|73311|0.4981010|0.0405482|0.0446445|
+|6|130299|0.4650280|0.0362982|0.0428990|
+|7|182995|0.4383584|0.0295406|0.0411626|
+|8|216183|0.4152931|0.0163246|0.0399070|
 
 ## Finite differential development
 
@@ -91,11 +91,11 @@ $$
 $$
 It gives the prescribed longitudinal and mixed rows whenever $F_q=vT$. Taking $T\cdot\partial_q$ preserves the prescribed $v_x$ up to the initial angular row, as long as the same real branch stays regular. The sign was taken from the actual plus-end framing of the incidence circle and verified uniform there. The numerical code evolves the deviation from the true affine endpoint field. It computes the latter's angular and spatial jets from the true base geometry and projects the new longitudinal velocity onto the retained angular modes. That Fourier projection produces an actual metric defect. All seven clocks $0,.2,.4,.5,.6,.8,1$ were started separately and all four fixed budgets ran to their stated first loss of real branch, first metric excursion exceeding one, or prescribed boundary. Both actual endpoints were integrated through the same code path. The following table lists the terminal material station for each clock in order.
 
-| Real angular modes | Direction and target | Terminal stations |
+|Real angular modes|Direction and target|Terminal stations|
 |---:|---|---|
-| 12 | inward to 0 | 0.00000, 1.77431, 1.89919, 1.90959, 1.90439, 1.77431, 0.00000 |
-| 12 | outward to 14 | 4.54349, 3.76239, 3.77281, 3.78843, 3.77281, 3.75718, 4.53308 |
-| 20 | inward to 0 | 1.59063, 2.03125, 2.04375, 2.02813, 1.98125, 2.01563, 1.65313 |
-| 20 | outward to 14 | 3.81875, 3.72500, 3.68125, 3.68125, 3.68438, 3.69063, 3.83750 |
+|12|inward to 0|0.00000, 1.77431, 1.89919, 1.90959, 1.90439, 1.77431, 0.00000|
+|12|outward to 14|4.54349, 3.76239, 3.77281, 3.78843, 3.77281, 3.75718, 4.53308|
+|20|inward to 0|1.59063, 2.03125, 2.04375, 2.02813, 1.98125, 2.01563, 1.65313|
+|20|outward to 14|3.81875, 3.72500, 3.68125, 3.68125, 3.68438, 3.69063, 3.83750|
 
 The 12-mode inward solve attained the waist only at the two known true endpoints. Their terminal angular errors were about $.000154$ and $.000460$. The 20-mode run lost its real branch even for these known exact solutions. At the midpoint clock the 12-mode fronts stopped at $1.90959$ and $3.78843$, while the 20-mode fronts stopped at $2.02813$ and $3.68125$. The finite front therefore gives no exclusion of exact continuation through those locations. The full interval Cauchy collar proof uses first-order Gauss–Codazzi equations.

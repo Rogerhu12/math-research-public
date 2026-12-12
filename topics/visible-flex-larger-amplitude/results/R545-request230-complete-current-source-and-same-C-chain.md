@@ -16,13 +16,13 @@ R544 的49个独立源视图已经处理这两处字面差异及受完整 SHA �
 
 本入口新增两个普通 Python 源、一个完整六视图 literal plan、小 outer request 和完整 workflow。六个展开后的调用文件是 Actions 的真实生成源，不加入 Git；它们不是科学 payload，也不从旧 raw 身份恢复。
 
-| 发表件 | bytes | SHA256 |
+|发表件|bytes|SHA256|
 |---|---:|---|
-| root_20261116_request230_sampling_refinement_composition.py | 60360 | 8366daf6f6773526385a4530c844d0a6d51ed3fd7229f84c1c8c26bdbeb88c19 |
-| root_20261116_request230_actual_source_entry.py | 32822 | 12cb094f0b91039efd54eaf56426da4e0ba5ec6d046eeb2b9a3f69768a7f1cb4 |
-| request230-complete-binding-metadata-source-plan.json | 85503 | b35d109844eee3e0d185da6a9267178fc16816fabdcf19c7d010ad0ef3f4226b |
-| current-C-actual-source-bound-complete-refinement230-request.json | 35731 | f96cff4dce95c5b7fb744ab6b3d4049fc0b432c2edef14c53c29b6ef5fc3793e |
-| visible-current-C-actual-source-bound-refinement230.yml | 86918 | 3cae42ef9f7137b9b555068ed9ddd8cf705850dafe5faeb8185bf70d0c915b12 |
+|root_20261116_request230_sampling_refinement_composition.py|60360|8366daf6f6773526385a4530c844d0a6d51ed3fd7229f84c1c8c26bdbeb88c19|
+|root_20261116_request230_actual_source_entry.py|32822|12cb094f0b91039efd54eaf56426da4e0ba5ec6d046eeb2b9a3f69768a7f1cb4|
+|request230-complete-binding-metadata-source-plan.json|85503|b35d109844eee3e0d185da6a9267178fc16816fabdcf19c7d010ad0ef3f4226b|
+|current-C-actual-source-bound-complete-refinement230-request.json|35731|f96cff4dce95c5b7fb744ab6b3d4049fc0b432c2edef14c53c29b6ef5fc3793e|
+|visible-current-C-actual-source-bound-refinement230.yml|86918|3cae42ef9f7137b9b555068ed9ddd8cf705850dafe5faeb8185bf70d0c915b12|
 
 前两件在 computations，两个 JSON/接口在 notes，workflow 在仓库 .github/workflows。计划使用原已刊 R496 literal engine 11895字节、4d4c507edd571b67655fd2e66fb4bcfa173b1239928443831a81a925c4869ec4。它逐原文本应用带准确 occurrence count 的替换，并核最终全文件 bytes/SHA；没有猴补已导入模块或修改原文件。
 
@@ -40,16 +40,16 @@ $$
 
 生成次序和数量为：
 
-| 顺序 | 来源层 | 实际目标数 |
+|顺序|来源层|实际目标数|
 |---:|---|---:|
-| 0 | 原 R464 | 15 |
-| 1 | 原 R483 | 5 |
-| 2 | 原 R487 | 13 |
-| 3 | 原 R496 native | 49 |
-| 4 | 原 gzip/rules 层 | 51 |
-| 5 | 原 R503 coast-base 层，沿222 source-only 修复计划 | 46 |
-| 6 | R544：完整历史217八件，再真实当前49件 | 57 |
-| 7 | 本文完整 metadata caller 计划 | 6 |
+|0|原 R464|15|
+|1|原 R483|5|
+|2|原 R487|13|
+|3|原 R496 native|49|
+|4|原 gzip/rules 层|51|
+|5|原 R503 coast-base 层，沿222 source-only 修复计划|46|
+|6|R544：完整历史217八件，再真实当前49件|57|
+|7|本文完整 metadata caller 计划|6|
 
 前六层共179件。第六层中的历史八件保原217字节；其当前八个后继包含在49件之内，两者名字不同。全生成集合为 $179+8+49+6=242$。R544 wrapper 的历史阶段、未写角色、当前未确认后缀与其内部 engine 的真实返回分别保留，不以一个计数代替完成。
 

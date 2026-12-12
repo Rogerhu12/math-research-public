@@ -8,15 +8,15 @@
 
 以下七个运行/参数/接线文本全部为新basename。旧154、149及其全部祖先源码保留。此接口和R336另作为正式文档；完整相对154差异为纯源文本比较，不是删除旧文件的patch。
 
-| 文件 | 字节 | SHA256 | Git blob |
+|文件|字节|SHA256|Git blob|
 |---|---:|---|---|
-| geometry_20261115_nine_control_decimal_residual_quadratic_trust.py | 31941 | ef61c5f19370a302b198901a7691fda31ed0a6619d9f9dcafc147f6b1bdc3180 | b87263d33fa2230b770b26c23e936ae872c0e7a4 |
-| geometry_20261115_small_core_nine_control_decimal_residual_quadratic_recipe.py | 28570 | 54167dff0ce67e9f8fe0fa5d2899c35f0f99534077f2530d90b296eee7537100 | fc5f76e3ec7ed1163d167cfb4a631535330cad39 |
-| root_20261115_nine_control_decimal_residual_quadratic_scalar_readout.py | 17532 | a49ebce03156e8ee620ea7cab62e51c32f2a924458ad6d2320e85cf91398897d | 4c985ef65567c31162afbf643a266bf96c82c2f9 |
-| geometry_20261115_nine_control_decimal_residual_quadratic_temporary_batch.py | 22398 | c992f30af23a94535a6dff70342172f5a066498c77e53a15e60e0e2222ac90f8 | b766bb9631ca47f41dff9f2af847d1daeb8fe80e |
-| public-nine-control-decimal-residual-quadratic-parameter-recipe.json | 3184 | 2dba85467fd34435efc0a4f44ed0335c787c049a6095735b955ad365aa62f49f | f0fdb094aded81faae239cd5da7e91c94bda134b |
-| public-nine-control-decimal-residual-quadratic-request.json | 55526 | 94e01eeb04f24f93463d0d59602b228c7ea061186edb54f5d99bb35168199dd6 | c4d084d13298d8a352b5a86011753c79ffc5aeb3 |
-| visible-larger-public-nine-control-decimal-residual-quadratic.yml | 22302 | 905e137e0d4724f9aa2a7d60aadb265e1643e73afa543a17ff4527aa883aceaf | def050c07731df85359836dd991d02238bdb3515 |
+|geometry_20261115_nine_control_decimal_residual_quadratic_trust.py|31941|ef61c5f19370a302b198901a7691fda31ed0a6619d9f9dcafc147f6b1bdc3180|b87263d33fa2230b770b26c23e936ae872c0e7a4|
+|geometry_20261115_small_core_nine_control_decimal_residual_quadratic_recipe.py|28570|54167dff0ce67e9f8fe0fa5d2899c35f0f99534077f2530d90b296eee7537100|fc5f76e3ec7ed1163d167cfb4a631535330cad39|
+|root_20261115_nine_control_decimal_residual_quadratic_scalar_readout.py|17532|a49ebce03156e8ee620ea7cab62e51c32f2a924458ad6d2320e85cf91398897d|4c985ef65567c31162afbf643a266bf96c82c2f9|
+|geometry_20261115_nine_control_decimal_residual_quadratic_temporary_batch.py|22398|c992f30af23a94535a6dff70342172f5a066498c77e53a15e60e0e2222ac90f8|b766bb9631ca47f41dff9f2af847d1daeb8fe80e|
+|public-nine-control-decimal-residual-quadratic-parameter-recipe.json|3184|2dba85467fd34435efc0a4f44ed0335c787c049a6095735b955ad365aa62f49f|f0fdb094aded81faae239cd5da7e91c94bda134b|
+|public-nine-control-decimal-residual-quadratic-request.json|55526|94e01eeb04f24f93463d0d59602b228c7ea061186edb54f5d99bb35168199dd6|c4d084d13298d8a352b5a86011753c79ffc5aeb3|
+|visible-larger-public-nine-control-decimal-residual-quadratic.yml|22302|905e137e0d4724f9aa2a7d60aadb265e1643e73afa543a17ff4527aa883aceaf|def050c07731df85359836dd991d02238bdb3515|
 
 同一组完整比较由七份 `request157-{search,producer,reader,wrapper,recipe,request,workflow}-relative-to-frozen154.diff` 提供。正式发布位置：Python与JSON在本课题computations；workflow在仓库根.github/workflows；本文在notes。差异对象只供审读，不要求作为额外科学检查或附加发表门。
 
@@ -50,12 +50,12 @@
 
 原4数学输入不变：
 
-| 原输入 | 字节 | SHA256 |
+|原输入|字节|SHA256|
 |---|---:|---|
-| accepted actual.json.gz | 2,614,352 | b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff |
-| prepared.json.gz | 4,220,043 | 0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714 |
-| outer-00-anchor-tail.json.gz | 6,815 | e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51 |
-| T112-config.json | 2,161 | 01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5 |
+|accepted actual.json.gz|2,614,352|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff|
+|prepared.json.gz|4,220,043|0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714|
+|outer-00-anchor-tail.json.gz|6,815|e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51|
+|T112-config.json|2,161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
 
 它们只按历史8bd267107cc8710d371f3b62c02986655ac965b0原path恢复到RUNNER_TEMP，检查完整size/SHA。原78 public numerical sources沿冻结restore入口恢复一次；源缓存与输入在本请求owned目录消费后清理，不新增raw artifact或Release。
 

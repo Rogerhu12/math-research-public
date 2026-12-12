@@ -17,13 +17,13 @@ surface.
 
 ## 1. Actual run, complete package and preserved parent
 
-| Item | Actual value |
+|Item|Actual value|
 |---|---|
 | Public run | `43620111146` |
 | Twelve-query job | `132523707261` |
 | Source commit | `56e8912844b6d7fafa268a9da8f184d6d055756f` |
 | Artifact | `14123527874`, `visible-mainline-twelvequery-43620111146-1` |
-| Complete ZIP size | 226302799 bytes |
+|Complete ZIP size|226302799 bytes|
 | Complete ZIP SHA256 | `214021572e32bdfef98293e25039b1ecd9af23c6a078ea98fc1906d6e1b312ed` |
 | Warm elapsed time | `247.74261838` seconds |
 | Fresh FD elapsed time | `20.685872421` seconds |
@@ -36,7 +36,7 @@ warm lane.
 The exact incoming field was request37's newly saved eleven-query
 warm, together with its actual paired status:
 
-| Parent file | SHA256 |
+|Parent file|SHA256|
 |---|---|
 | `eleven-query-warm/warm-001.json.gz` | `dd83748341c8d6172096fc644361018be7b29d856de621a0b333104d20aafdb8` |
 | `eleven-query-warm/driver-status.json` | `37e70ad5a3c9ef828d93bcbf371b3a107e3890026731d7944d98e370987d29e0` |
@@ -89,7 +89,7 @@ with the preserved endpoint pool. No second full Jacobian was built.
 
 The actual B implementation checks report:
 
-| Check | Original Actions value |
+|Check|Original Actions value|
 |---|---:|
 | Maximum normwise adjoint error | `5.338229723239566e-18` |
 | Maximum local/full action discrepancy | `0.0` |
@@ -118,7 +118,7 @@ The original lambda270 LSMR stopped at80 iterations with `istop=2`,
 below its200-iteration cap. Its original `atol=btol=1e-7` and complete
 regularized operator were retained. The actual readouts were:
 
-| Raw LSMR quantity | Value |
+|Raw LSMR quantity|Value|
 |---|---:|
 | LSMR `normr` | `9.354656637941503` |
 | LSMR `normar` | `2.7173987141625236e-5` |
@@ -144,7 +144,7 @@ The actual restricted C projection used all200 allowed Hildreth
 sweeps and stopped by `maximum-sweeps`. It did not take a numerical
 fallback. The final recorded values were:
 
-| Restricted projection quantity | Value |
+|Restricted projection quantity|Value|
 |---|---:|
 | Normalized primal violation | `0.0674319533199593` |
 | Largest final dual coordinate update | `0.048493511480076634` |
@@ -153,8 +153,8 @@ fallback. The final recorded values were:
 | Signed complementarity sum | `-1.304489781900462` |
 | Maximum absolute complementary product | `0.46521517133777845` |
 | Original full slack minimum before repair | `-22.56837039044266` |
-| Negative original full slacks before repair | 272 |
-| Computed zero local rows | 0 |
+|Negative original full slacks before repair|272|
+|Computed zero local rows|0|
 
 Small stationarity here is not sufficient for projection optimality:
 the actual primal violations and complementary products remain large.
@@ -175,7 +175,7 @@ were not reused as multipliers for the complete damped model.
 The original same-model selector retained both its raw-ray backup and
 the corrected local candidate. Their complete repairs were:
 
-| Candidate | Before-repair full slack minimum | Negative rows | Actual global radial factor |
+|Candidate|Before-repair full slack minimum|Negative rows|Actual global radial factor|
 |---|---:|---:|---:|
 | Original raw-ray backup | `-86.17165488972205` | 1988 | `0.00010571139027051392` |
 | Fixed-support local projection candidate | `-22.56837039044266` | 272 | `0.002645002409295411` |
@@ -192,7 +192,7 @@ actual selection label was `feasible-segment-minimum`, with no
 raw-backup fallback and no additional repair of the rounded composed
 vector. The reported model decreases were:
 
-| Actual feasible direction | Damped-model decrease |
+|Actual feasible direction|Damped-model decrease|
 |---|---:|
 | Original-ray backup | `0.00011365894169858557` |
 | Final selected direction | `0.0022250095859531705` |
@@ -209,7 +209,7 @@ evaluation orders is assumed.
 
 The final original full-model quantities were:
 
-| Quantity | Value |
+|Quantity|Value|
 |---|---:|
 | Actual merit derivative | `-0.002228217210437996` |
 | Squared weighted-J action | `2.655116310605183e-6` |
@@ -218,7 +218,7 @@ The final original full-model quantities were:
 | Maximum coefficient-direction component | `4.7256058504475404e-7` |
 | Original complete damped-model gradient norm | `1007609.8218067184` |
 | Final full linear slack minimum | `8.604228440844963e-16` |
-| Final negative or zero linear slack count | 0 |
+|Final negative or zero linear slack count|0|
 | Stored zero-dual posterior E | `6963494.876552584` |
 
 The large zero-dual posterior value is a loose fixed-model diagnostic,
@@ -234,7 +234,7 @@ Only one trial was needed. The original limit remained17 trials, but
 the first actual alpha1 trial passed its merit test and the complete
 original domain checks:
 
-| Actual trial quantity | Value |
+|Actual trial quantity|Value|
 |---|---:|
 | Alpha | `1.0` |
 | Fixed-weight merit before | `44.292419650985686` |
@@ -258,7 +258,7 @@ actual nonlinear merit, as in the frozen original method.
 
 The complete actual query minima at that same accepted trial were:
 
-| Kind | Interval | Base beta squared minimum | Trial beta squared minimum | Trial minimum angle index |
+|Kind|Interval|Base beta squared minimum|Trial beta squared minimum|Trial minimum angle index|
 |---|---:|---:|---:|---:|
 | left RMS | 470 | `0.11970340390491518` | `0.05951122083952942` | 0 |
 | left RMS | 471 | `0.021770130579212732` | `0.13522336911564592` | 0 |
@@ -392,7 +392,7 @@ old FD input or flattened parent chain.
 The following files are original request39 records under
 `notes/public-actions-43620111146-1-twelvequery/`:
 
-| File below that prefix | SHA256 |
+|File below that prefix|SHA256|
 |---|---|
 | `twelve-query-warm/model-000.json` | `cad2a68334d026226975b1aac262811183895657bd2806ee2f765542afebaa74` |
 | `twelve-query-warm/optimization-intent.json` | `b4f83a44925cea8e4141eedf56048c2124b4a144e3b0a2abc9f4ed623f0855c2` |

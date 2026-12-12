@@ -14,17 +14,17 @@
 
 ## 2. 实际数组支持及完整数学责任
 
-| 项 | 原37 | 新38 |
+|项|原37|新38|
 |---|---|---|
-| LEFT interval顺序 | 463,464,465,466,467,468,469,470,471,472,473,475,477,479,480,481,482,484,485,486,487 | 在原顺序最前加入462 |
-| MID interval顺序 | 471,472,473,475,477,479,480,481,482,483,484,485,486,487,489,490 | 全部原样 |
-| query数/原角行数 | 37 / 75776 | 38 / 77824 |
-| unique capture cells | 24 | 25，新增462 |
-| 实际query端点并集 | 463…491，共29 | 462…491，共30 |
-| complete B local | 9805 | 10143 |
-| zero layout | 空 | 空 |
-| 原 C 支持 | nodes471…482及三个全局控制，4059 | 原样 |
-| 全变量 | 236036 | 原样 |
+|LEFT interval顺序|463,464,465,466,467,468,469,470,471,472,473,475,477,479,480,481,482,484,485,486,487|在原顺序最前加入462|
+|MID interval顺序|471,472,473,475,477,479,480,481,482,483,484,485,486,487,489,490|全部原样|
+|query数/原角行数|37 / 75776|38 / 77824|
+|unique capture cells|24|25，新增462|
+|实际query端点并集|463…491，共29|462…491，共30|
+|complete B local|9805|10143|
+|zero layout|空|空|
+|原 C 支持|nodes471…482及三个全局控制，4059|原样|
+|全变量|236036|原样|
 
 LEFT fraction 保留字面 binary64 `0.17267316464601146`；MID fraction 保留 `.5`。不是用后者替代新 LEFT462。LEFT仍在原 CubicHermiteSpline 站读取原完整端点值/RHS；MID仍直接读取原 `state.middle[j]` 与 `problem.mid[j]`，并保其原 nodal RHS Jacobian/P 链与显式 scalar control jets。
 
@@ -65,7 +65,7 @@ LEFT fraction 保留字面 binary64 `0.17267316464601146`；MID fraction 保留 
 
 四数学输入保持原155字节及历史恢复路径：
 
-| 临时名 | SHA256 |
+|临时名|SHA256|
 |---|---|
 | accepted.json.gz | `b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff` |
 | prepared.json.gz | `0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714` |
@@ -175,7 +175,7 @@ python -u geometry_20261115_thirty_eight_same_job_batches.py \
 
 除workflow在 `.github/workflows/` 外，新源与两JSON在本课题 `computations/`。全部对象是小UTF8源码/参数，不含raw科学数据。正式基线是原155发布commit `0aa9dca2d8029721cd1e820948699206a7da4388`；四数学source各对应同suffix的 `geometry_20261115_thirty_seven_query_*.py`，newhelper对应原 `root_20261115_thirty_seven_temporary_readout.py`，newworker对应原 `geometry_20261115_thirty_seven_temporary_batches.py`，workflow对应原 `visible-larger-public-thirty-seven-batches.yml`。新recipe和request显式是新的完整协议。
 
-| 路径 | bytes | SHA256 | Git blob |
+|路径|bytes|SHA256|Git blob|
 |---|---:|---|---|
 | `topics/visible-flex-larger-amplitude/computations/geometry_20261115_thirty_eight_query_domain_operator.py` | 35653 | `f1684f4b23d1b50d97779ae79bb90554307a524c0a8932de6af824ca1fa98e17` | `a26f5462fa97bae4b22bc019c9a066ed6c4fda09` |
 | `topics/visible-flex-larger-amplitude/computations/geometry_20261115_thirty_eight_query_condensed_warm.py` | 49683 | `4e93c558c09fcf9e86525834fc09fe206cd36e2df88af4b968f64ae6aaeccc50` | `f5710b23fdb2b5aedab87f07feb9fd45e474d70d` |
@@ -193,7 +193,7 @@ python -u geometry_20261115_thirty_eight_same_job_batches.py \
 
 以下七份完整diff供源码阅读，可由上述原、新source重新得到；不要求发布可重算静态回执。数学新支持、动态父绑定及两个阶段控制流在这些diff中全部显式出现。
 
-| 对应新文件 | diff bytes | diff SHA256 | 临时diff blob |
+|对应新文件|diff bytes|diff SHA256|临时diff blob|
 |---|---:|---|---|
 | `geometry_20261115_thirty_eight_query_domain_operator.py` | 13280 | `95180378b75b8ca0429b88684ca66f190d8de2f2c44dd8a151afe1ec9b620f7c` | `a80c8c87046f6e059918c58ccf09ef0ad50636d1` |
 | `geometry_20261115_thirty_eight_query_condensed_warm.py` | 20860 | `975362fd17d8cc28e6430c3d2b50a1413edd71df8df30f95ef45d615c205f7bd` | `2a4fb86146b44961a4c165c1de8d0af251fa01c4` |

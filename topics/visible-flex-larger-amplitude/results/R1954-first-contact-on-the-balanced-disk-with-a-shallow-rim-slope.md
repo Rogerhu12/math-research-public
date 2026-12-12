@@ -49,11 +49,11 @@ Run 48770163910 uses the complete shear bracket of R1808, WORD=0, PART=waist, SE
 
 | Section | $a$ | Rim value | Rim slope | Boxes | $K$ lower | $\Delta$ lower | $\mathcal B_{xx}$ lower | Determinant lower |
 |---|---|---|---|---|---|---|---|---|
-| 1 | .4 | 3.0135 | .02 | 11337 | 1.444 | 7.475 | .0172 | .000288 |
-| 2 | 1.6 | 3.012 | .08 | 4798 | 1.421 | 7.444 | .2078 | .00897 |
-| 3 | 4.8 | 3.008 | .24 | 2594 | 1.376 | 7.373 | .7474 | .01197 |
-| 4 | 11.2 | 3.000 | .56 | 1472 | 1.351 | 7.271 | 2.370 | 11.817 |
-| 5 | 27.2 | 2.980 | 1.36 | 896 | 1.276 | 7.078 | 6.677 | 239.65 |
+|1|.4|3.0135|.02|11337|1.444|7.475|.0172|.000288|
+|2|1.6|3.012|.08|4798|1.421|7.444|.2078|.00897|
+|3|4.8|3.008|.24|2594|1.376|7.373|.7474|.01197|
+|4|11.2|3.000|.56|1472|1.351|7.271|2.370|11.817|
+|5|27.2|2.980|1.36|896|1.276|7.078|6.677|239.65|
 
 Section 0 with $a=0$ was unresolved on a subbox of the first slab. It contributes no certificate. The positive rows are independent tests, not a claim for every intervening parameter. In particular section 4 leaves only a boundary first-contact test with derivative ratio $.56$. Neither this calculation alone nor any shoulder position sample supplies the necessary lower bound for that boundary derivative.
 

@@ -88,13 +88,13 @@ The first [source](../scripts/r1721-proportional-reach.cpp) uses the full gap pr
 
 | Ball radius $R$ | Upper $D$ | Method | Multiplier | Average upper | Longest link upper |
 |---:|---:|:---|---:|---:|---:|
-| .27499 | 2.796 | full gap | 0 | 3.227 | .170 |
-| .2796 | 2.830 | full gap | 0 | 3.326 | .178 |
-| .2830 | 2.856 | full gap | 0 | 3.402 | .186 |
-| .2856 | 2.870 | six supports | 1.20 | 3.348 | .186 |
-| .2870 | 2.883 | six supports | 1.20 | 3.379 | .191 |
-| .2883 | 2.893 | six supports | 1.25 | 3.398 | .194 |
-| .2893 | 2.89856 | six supports | 1.25 | 3.406 | .195 |
+|.27499|2.796|full gap|0|3.227|.170|
+|.2796|2.830|full gap|0|3.326|.178|
+|.2830|2.856|full gap|0|3.402|.186|
+|.2856|2.870|six supports|1.20|3.348|.186|
+|.2870|2.883|six supports|1.20|3.379|.191|
+|.2883|2.893|six supports|1.25|3.398|.194|
+|.2893|2.89856|six supports|1.25|3.406|.195|
 
 The smallest radius already gives $c>.500$ by the alternating sine series through degree seven. Using just $a=.4999,b=.456$ in the lower estimate gives more than $3.414$. This contradicts the table in every interval.
 
@@ -106,7 +106,7 @@ The binary64 precautions in R1713 apply with the following details.
 
 Both native runs used the Ubuntu runner and the same compilation and output commands as R1713. The full inputs and all parameter sweeps are in the two sources. The raw output fingerprints are below.
 
-| Source | Run and job | SHA-256 of four.txt |
+|Source|Run and job|SHA-256 of four.txt|
 |---|---|---|
 | Proportional reach | [48693752526 / 149675506863](https://github.com/Rogerhu12/math-research-public/actions/runs/48693752526/job/149675506863) | `3bb1db58ec1dc3f121cefba2ff3bfd2cfea790ad12a5f509224aabad0739151a` |
 | Six supports | [48694403818 / 149677740162](https://github.com/Rogerhu12/math-research-public/actions/runs/48694403818/job/149677740162) | `701b06c73062ab616b500336ac1a93a762d66b50ec2a8832c5224bbebd448086` |

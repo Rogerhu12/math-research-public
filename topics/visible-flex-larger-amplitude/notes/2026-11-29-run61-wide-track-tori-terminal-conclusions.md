@@ -4,11 +4,11 @@
 
 The first three numerical columns below use the returned 4-, 8- and 16-interval stage diagnostics. The remaining columns use the independent physical closure measurement over 69 phases. Held distances are unaligned finite mesh lower bounds in the source's world units.
 
-| Family | 4-interval Gram | 8-interval Gram | 16-interval Gram | Closure Gram | Closure absolute curvature | Ordered inverse normal chord | Held lower | Possible extra contacts |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| cartesian | 0.5200639583151532 | 0.9931951732648169 | 1.0469342895575977 | 1.0250990161591482 | 27.258737012077084 | 30.755270289723132 | 0.4650128456638313 | 0 |
-| length-locked | 0.5029663166266203 | 0.6299524800774576 | 0.6120017658525457 | 1.0238144851320035 | 41584.74905821513 | 221.43422014941606 | 0.4650875216500062 | 0 |
-| mirror | 0.5258247443441568 | 0.7068881498052779 | 0.6593676862373117 | 0.6229378425366627 | 22.351143422392273 | 28.673743729178433 | 0.4642513192866675 | 0 |
+|Family|4-interval Gram|8-interval Gram|16-interval Gram|Closure Gram|Closure absolute curvature|Ordered inverse normal chord|Held lower|Possible extra contacts|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+|cartesian|0.5200639583151532|0.9931951732648169|1.0469342895575977|1.0250990161591482|27.258737012077084|30.755270289723132|0.4650128456638313|0|
+|length-locked|0.5029663166266203|0.6299524800774576|0.6120017658525457|1.0238144851320035|41584.74905821513|221.43422014941606|0.4650875216500062|0|
+|mirror|0.5258247443441568|0.7068881498052779|0.6593676862373117|0.6229378425366627|22.351143422392273|28.673743729178433|0.4642513192866675|0|
 
 The mirror family had the smallest terminal physical Gram defect, 0.6229378425366627, more than 620,000 times the allowed $10^{-6}$. Every family's 8-interval stage defect exceeded its 4-interval defect. The independent 69-phase results and the observed refinements supply no convergent metric candidate. The length-locked space also developed a very large sampled curvature, 41584.74905821513, despite its moderate stage Gram score. The motion and finite contact counts alone do not satisfy the simultaneous metric and thickness conditions.
 
@@ -16,8 +16,8 @@ The mirror family had the smallest terminal physical Gram defect, 0.622937842536
 
 The terminal note is `notes/run61-wide-track-torus-46199049676-1.json`, 12152 bytes, SHA-256 `bd602bcc8520a7a912d0e2b47dc7267d5ad19e7137949f55f0302476626815ad`, Git `20e51c8308dcaee5c67a0e6bd637211073203a56`. The request and immutable numerical source identities are recorded in this note. The 271-file inventory covers all original stage states, phase geometry files, three indices and 21 meshes.
 
-| Complete object | Bytes | SHA-256 |
-| --- | ---: | --- |
+|Complete object|Bytes|SHA-256|
+|---|---:|---|
 | Scientific program stdout and stderr | 188977 | `eab428419dd969a7d9fc4a05c49fbaa5188fa42efd9a1c2d27bc0075ab6df79f` |
 | Decoded complete workflow job transcript (UTF-8) | 375134 | `eb12a91f5bca352a0d8e2877250ea7aee884a343a603e1a6b028e6c31585b0e4` |
 | Scientific summary | 29202 | `75e73b40467e72d90ef47f058cc5e55b189e0019e43211056a00dfb11f754311` |

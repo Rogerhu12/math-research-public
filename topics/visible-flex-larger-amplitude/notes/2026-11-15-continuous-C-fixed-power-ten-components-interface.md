@@ -4,7 +4,7 @@
 
 ## 1. 三件具体实现
 
-| 独立源 | bytes | SHA256 |
+|独立源|bytes|SHA256|
 |---|---:|---|
 | `geometry_20261115_continuous_ten_fixed_power_scalar_factory_v3.py` | 46691 | `72c4635e9fe89a88ea5c899369d3fc1cd87c3556e25e1023b7e6066141697682` |
 | `geometry_20261115_continuous_ten_fixed_power_scalar_numeric_v3.py` | 24933 | `7dedb7134cd2efc43f136c4a87795f06c6f3824c12a25261b6886c624f6e4ddd` |
@@ -20,18 +20,18 @@
 $(p_1,p_2,p_3,\theta_1,\theta_2,\theta_3,\eta_1,\eta_2,\eta_3,\xi)$。
 完整控制表恰有十条：
 
-| parameter_index | support_index | power |
+|parameter_index|support_index|power|
 |---:|---:|---:|
-| 0 | 0 | 0 |
-| 1 | 1 | 0 |
-| 2 | 2 | 0 |
-| 3 | 0 | 1 |
-| 4 | 1 | 1 |
-| 5 | 2 | 1 |
-| 6 | 0 | 2 |
-| 7 | 1 | 2 |
-| 8 | 2 | 2 |
-| 9 | 1 | 4 |
+|0|0|0|
+|1|1|0|
+|2|2|0|
+|3|0|1|
+|4|1|1|
+|5|2|1|
+|6|0|2|
+|7|1|2|
+|8|2|2|
+|9|1|4|
 
 没有把所有三支撑粗暴增加至五个powers。旧九项的准确参数与控制项全部保留，只增加零基support1的power4项。
 
@@ -120,7 +120,7 @@ recipe_from_actual_nine(
 
 ## 6. 七冻结453与全冻450的可调用视图
 
-| 类或函数 | 活动系数 | 当前112模维度 | 来源责任 |
+|类或函数|活动系数|当前112模维度|来源责任|
 |---|---|---:|---|
 | `NumericContinuousTenProfile` | 全10 | 460设计对象 | 十项全部参加当前值/响应；不能直接当原453方阵 |
 | `profile.frozen_seven_shapes(p10[3:10])` | $p_1,p_2,p_3$ | 453 | 原六shape与ξ七项固定，原前三控制真实活动 |

@@ -14,17 +14,17 @@ Run 48760465050, WORD=0, PART=waist, used [the full program](../scripts/r1910/ma
 
 | Section | Phase | Weight | Steps | Original $m$ | Target $m$ | Returned $m$ |
 |---|---|---|---|---|---|---|
-| 0 | 1/2 | .08 | 30 | .96042790 | 1.00001889 | 1.00001899 |
-| 1 | 1/8 | .12 | 30 | 1.33196685 | 1.24901419 | 1.24903253 |
-| 2 | 1/24 | .12 | 30 | 1.33199738 | 1.30434648 | 1.30434772 |
-| 3 | 1/2 | .025 | 28 | .95853906 | 1.00001889 | 1.00002128 |
+|0|1/2|.08|30|.96042790|1.00001889|1.00001899|
+|1|1/8|.12|30|1.33196685|1.24901419|1.24903253|
+|2|1/24|.12|30|1.33199738|1.30434648|1.30434772|
+|3|1/2|.025|28|.95853906|1.00001889|1.00002128|
 
-| Section | Physical mixed | Physical angular | Physical maximum principal magnitude | Disk equation error |
+|Section|Physical mixed|Physical angular|Physical maximum principal magnitude|Disk equation error|
 |---|---:|---:|---:|---:|
-| 0 | .00140801 | .00097928 | 3.11559 | .009143 |
-| 1 | .00132835 | .00062762 | 2.63303 | .017252 |
-| 2 | .00088802 | .00054175 | 2.79860 | .007682 |
-| 3 | .00073904 | .00054862 | 3.09962 | .013591 |
+|0|.00140801|.00097928|3.11559|.009143|
+|1|.00132835|.00062762|2.63303|.017252|
+|2|.00088802|.00054175|2.79860|.007682|
+|3|.00073904|.00054862|3.09962|.013591|
 
 In section 3 the sampled **formal** principal bound would appear satisfactory (both magnitudes below 2.976 on the independent grid), while the actual differentiated shoulder has magnitude above 3.099. Even a correct radial derivative with vanishing longitudinal error does not transfer a formal curvature constraint to the reconstructed field. The two half-time returns exceed the working ceiling 3.014. The two earlier sections pass no disk or whole-surface test. These data support moving curvature control to the derivatives of the reconstructed positions. They are not a lower bound on all exact solutions for this metric.
 

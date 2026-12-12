@@ -20,26 +20,26 @@
 
 ## 2. 完整源码身份
 
-| 文件 | 字节 | SHA256 | Git blob |
+|文件|字节|SHA256|Git blob|
 |---|---:|---|---|
-| geometry_20261115_native_shared_trace128.hpp | 13605 | bcca73719ffb98d5d0aed5bc4c88c789343be048475aae22a3b495097f345c6b | 9f06915b4e53ed480b6ded8a0119e35f914a1029 |
-| geometry_20261115_native_batched_stage128.cpp | 8642 | 7c59da157746292d89c0857e7a0fa44bb590de1ae1a2e1b9cbea8ff18e006eab | 7f1e7c6183168ccc4974b1d9a8874346a8835be5 |
-| geometry_20261115_native_boundary128.cpp | 12493 | c218f12850e513cc58151e679c26de038f37b105dd187696e6f785ec4667fe96 | ec983b2b64c31a436cc084b41ff4fd56b397ac21 |
-| geometry_20261115_native_final128_packet.mjs | 9051 | 824b7440d2604e828df4326b1cef1b1bf332d203eeb7e81968704d2febdcd7c2 | 23007b420e45e519122267d9010e4fd08814fd47 |
-| geometry_20261115_native_physical128.hpp | 12683 | 4b0569a245147e346149d462d974a80cac853bcf9d5abf13700b743acd33af35 | 4aee233af0fe614941a13641f6994ca3398b6800 |
-| geometry_20261115_native_physical_final128.cpp | 18055 | a0904ea0ea632da9e9c58f7b75b5ce2440a89e7b54916f44bfc84a27905b8415 | 2ce5368fa6d6ee5aacfcc08218a844dd0d87e5c5 |
-| geometry_20261115_native_final128_components.py | 25877 | ddbe1a49cb18cf363c5e1144d3b49484225b0cc8756154a1cfbdec8a18443045 | c61bbead086a77175b9610ea0efeda4ced50ba7f |
+|geometry_20261115_native_shared_trace128.hpp|13605|bcca73719ffb98d5d0aed5bc4c88c789343be048475aae22a3b495097f345c6b|9f06915b4e53ed480b6ded8a0119e35f914a1029|
+|geometry_20261115_native_batched_stage128.cpp|8642|7c59da157746292d89c0857e7a0fa44bb590de1ae1a2e1b9cbea8ff18e006eab|7f1e7c6183168ccc4974b1d9a8874346a8835be5|
+|geometry_20261115_native_boundary128.cpp|12493|c218f12850e513cc58151e679c26de038f37b105dd187696e6f785ec4667fe96|ec983b2b64c31a436cc084b41ff4fd56b397ac21|
+|geometry_20261115_native_final128_packet.mjs|9051|824b7440d2604e828df4326b1cef1b1bf332d203eeb7e81968704d2febdcd7c2|23007b420e45e519122267d9010e4fd08814fd47|
+|geometry_20261115_native_physical128.hpp|12683|4b0569a245147e346149d462d974a80cac853bcf9d5abf13700b743acd33af35|4aee233af0fe614941a13641f6994ca3398b6800|
+|geometry_20261115_native_physical_final128.cpp|18055|a0904ea0ea632da9e9c58f7b75b5ce2440a89e7b54916f44bfc84a27905b8415|2ce5368fa6d6ee5aacfcc08218a844dd0d87e5c5|
+|geometry_20261115_native_final128_components.py|25877|ddbe1a49cb18cf363c5e1144d3b49484225b0cc8756154a1cfbdec8a18443045|c61bbead086a77175b9610ea0efeda4ced50ba7f|
 
 组件launcher还逐字锁定以下既有源：
 
-| 既有文件 | SHA256 |
+|既有文件|SHA256|
 |---|---|
-| geometry_20261115_native_trace_variation128.cpp | 8c40b4c7ed214a16afd06cd0157bf861822cb217a72bd0117bbed7f2c954204d |
-| geometry_20261115_native_trace_variation128.py | 8229212bb6804db7eee99ea661a490d3cced756e8a98471c09e22ad74cdb8b76 |
-| geometry_20261115_native_trace_variation128_bridge.mjs | 61e21ded03f1569c7d05742d3059553d1f3830c52a62643fd64883bc821c83a7 |
-| geometry_20261115_native_primal128.cpp | 1b59cd1059c147f3fedf28a663fed25049c80a42d782838506aba4a7b7df591d |
-| geometry_20261115_native_primal128_bridge.mjs | 3655c81a5771deaa26a0d22b8fc4bbbead0302cd06983ddd4f5d12eded44ebe8 |
-| geometry_20261115_native_persistent128.cpp | 7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd |
+|geometry_20261115_native_trace_variation128.cpp|8c40b4c7ed214a16afd06cd0157bf861822cb217a72bd0117bbed7f2c954204d|
+|geometry_20261115_native_trace_variation128.py|8229212bb6804db7eee99ea661a490d3cced756e8a98471c09e22ad74cdb8b76|
+|geometry_20261115_native_trace_variation128_bridge.mjs|61e21ded03f1569c7d05742d3059553d1f3830c52a62643fd64883bc821c83a7|
+|geometry_20261115_native_primal128.cpp|1b59cd1059c147f3fedf28a663fed25049c80a42d782838506aba4a7b7df591d|
+|geometry_20261115_native_primal128_bridge.mjs|3655c81a5771deaa26a0d22b8fc4bbbead0302cd06983ddd4f5d12eded44ebe8|
+|geometry_20261115_native_persistent128.cpp|7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd|
 
 R283 C++的唯一换行加main锚之前全文作为生成include，31738B，SHA256 fd676b38fbc83abeccf85ca6956b325d15b26425f9147e3d52d2283cd1ae4956。只去掉独立main；F_direction、C_direction、spd_solve_taped、spd_solve_direction、rhs_from_root等定义原样保留。生成include不是另外一份数值源，也不把它标成完整R283可执行文件。
 
@@ -51,13 +51,13 @@ R283 C++的唯一换行加main锚之前全文作为生成include，31738B，SHA2
 
 原338行顺序严格为：
 
-| 行 | 数量 | 原作用 |
+|行|数量|原作用|
 |---|---:|---|
-| slope |112|物理cut高度的一阶径向Fourier响应 |
-| second |112|物理cut二阶径向Fourier响应 |
-| meanSlopeCorrection |1|mean的一阶修正 |
-| meanSecondCorrection |1|mean的二阶修正 |
-| height |112|完整物理cut高度 |
+|slope|112|物理cut高度的一阶径向Fourier响应|
+|second|112|物理cut二阶径向Fourier响应|
+|meanSlopeCorrection|1|mean的一阶修正|
+|meanSecondCorrection|1|mean的二阶修正|
+|height|112|完整物理cut高度|
 
 原worker的numerical-tail-slope-jacobian只替换first112行及meanSlope行，保留原second/meanSecond对称差分。这意味着即使原338×112数组完整，也不是所有338行均为解析自动微分。
 

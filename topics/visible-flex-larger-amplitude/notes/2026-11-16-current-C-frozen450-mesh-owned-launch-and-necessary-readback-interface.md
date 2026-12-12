@@ -4,8 +4,8 @@
 
 ## 1. 可发布文件与不变科学入口
 
-| 新文件 | bytes | SHA-256 |
-| --- | ---: | --- |
+|新文件|bytes|SHA-256|
+|---|---:|---|
 | `computations/geometry_20261116_current_C_frozen450_mesh_owned_launch.py` | 33598 | `4375375b343bc2e3b359a2e1ca566bb6648e08b691d7208cced348f185272868` |
 | `computations/root_20261116_current_C_frozen450_mesh_necessary_readout.py` | 25196 | `3949b61a4d7c5d96b5751f33ca1fd20288a176b73a9df97dd087ae828e65428c` |
 | `results/R431-same-clock-frozen450-mesh-owned-execution-and-necessary-readback.md` | 12813 | `61f6a1a499c248e317c316e81988faf5d543f18197adaa7cd53113d9bf36149a` |
@@ -20,8 +20,8 @@
 
 以下八个旧源是两个新增入口明确使用的直接身份。它们不是完整 native／full-DN closure 的替代品。
 
-| 旧源 basename | 真实作用 | 固定 SHA-256 |
-| --- | --- | --- |
+|旧源 basename|真实作用|固定 SHA-256|
+|---|---|---|
 | `geometry_20261115_continuous_ten_frozen450_mesh_refinement.py` | 原科学 child／原 adapter schema | `70a5709d6bca4bf124a029ebcc33fae31407c3214c5164a867a8de9f37d53928` |
 | `geometry_20261115_continuous_ten_full453_frozen450_launch.py` | 原同 job 起点及 deadline／输入 receipts | `6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66` |
 | `geometry_20261115_continuous_ten_full453_frozen450_physical_dn.py` | 原两阶段实际 producer，R427 runtime 的来源 | `11dd72f42ce955d341852dcc3637e1164e488810eff98c9204843109ba7c3db8` |
@@ -46,8 +46,8 @@ python -u "$COMPUTATIONS/geometry_20261116_current_C_frozen450_mesh_owned_launch
 
 这些变量只表示未来实际路径与真实 SHA；本稿没有赋予其参数值或假定存在 accepted 父。输入是单个 UTF-8 JSON 原字节，SHA 在读取前核对。根对象必需字段如下；`resources` 必须恰含四键。
 
-| 字段 | 类型和来源 |
-| --- | --- |
+|字段|类型和来源|
+|---|---|
 | `schema` | `current-C-continuous-ten-frozen450-mesh-owned-launch-v1-input-v1` |
 | `namespace` | 本次真实 `RUNNER_TEMP` 内的原 request-owned 目录 |
 | `origin_launch_directory` | 原 193 launcher 的真实输出目录，内含其 `result.json` |
@@ -120,8 +120,8 @@ R427 用 shellFalse、新 session 启动；child 环境移除 token 项。stdout
 
 ## 7. 原输出路径与返回含义
 
-| 本次 owned 路径 | 来源与含义 |
-| --- | --- |
+|本次 owned 路径|来源与含义|
+|---|---|
 | `result.json` | 新 launcher 独立 schema；原 source／run／deadline／parent／child／quiet／resource receipts |
 | `actual-mesh-recipe.json` | 本次实际父生成的小 recipe，非预填参数 |
 | `mesh.stdout.log`、`mesh.stderr.log` | 原 child 完整临时文本，必要 reader 只选明确错误范围 |
@@ -150,14 +150,14 @@ python -u "$COMPUTATIONS/root_20261116_current_C_frozen450_mesh_necessary_readou
 
 reader完整读取存在的原 JSON／gzip／native trace／trial／linear child 流，使用原622f `phase_documents`、`fd_view`、checkpoint读回与 `native_view`，再选择必要scope。主要返回如下：
 
-| 类别 | 必要正文 | 只保 identity／count 或不返回的范围 |
-| --- | --- | --- |
-| 来源／钟／owner | 实际source/run、deadline、input/parent/newcheckpoint receipts、quiet、resource、未起阶段 | 大source closure按完整identity，不重传每项 |
-| mesh／seed | 原节点计数、容量、原words保留flag、fresh RHS／preflight状态 | literal knots和collapsed midpoint全集身份；后者只另返首末记录 |
+|类别|必要正文|只保 identity／count 或不返回的范围|
+|---|---|---|
+|来源／钟／owner|实际source/run、deadline、input/parent/newcheckpoint receipts、quiet、resource、未起阶段|大source closure按完整identity，不重传每项|
+|mesh／seed|原节点计数、容量、原words保留flag、fresh RHS／preflight状态|literal knots和collapsed midpoint全集身份；后者只另返首末记录|
 | FD | 原 `fd_view` 显式逐方向／逐层误差、flags、原key-set含义 | 大扰动原数组按原reader身份范围 |
-| 原门 | full-DN／RMS／BC／final-J／audit／cut／checkpoint原值若实际存在 | 未发生阶段不补数据，不由缺字段推出通过 |
-| native | 每call原norm／converged／audit／history与trial count／error等15列；最后实际call detail；所有失败／未完成call scopes | 早期trial细节、大states/J、成功factor全RHS及完整stream正文只身份 |
-| 错误日志 | 实际匹配错误行数、首2和末1行的选段与原line identity | 整日志不返回；没有匹配错误不代表科学成功 |
+|原门|full-DN／RMS／BC／final-J／audit／cut／checkpoint原值若实际存在|未发生阶段不补数据，不由缺字段推出通过|
+|native|每call原norm／converged／audit／history与trial count／error等15列；最后实际call detail；所有失败／未完成call scopes|早期trial细节、大states/J、成功factor全RHS及完整stream正文只身份|
+|错误日志|实际匹配错误行数、首2和末1行的选段与原line identity|整日志不返回；没有匹配错误不代表科学成功|
 
 原34b通用 `small/short` 继续适用：一般长字符串最多1800原字节前缀并附完整UTF-8或surrogate映射身份；匹配日志行最多1200字节前缀；一般列表长度大于16时仅保identity／count。异常、traceback因此不是完整原文运输。FD显式选中的逐方向／逐层列表来自原 `fd_view`，没有借通用列表规则删掉这些已选层。缺键仍由原选择器区分于null，完整metadata原文件保留至清理。
 

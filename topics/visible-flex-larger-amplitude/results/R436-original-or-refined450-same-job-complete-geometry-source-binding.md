@@ -17,37 +17,37 @@
 
 三个新运行文件均放在 computations，旧文件保持原样：
 
-| 文件 | bytes | SHA256 |
+|文件|bytes|SHA256|
 |---|---:|---|
-| geometry_20261116_current_C_ten450_original_or_refined_postsolve.py | 65905 | 43565f7caf8e4de76b4d842a6a8cc8af94b38e3649c8c852f39c87fa3696a8e1 |
-| root_20261116_current_C_ten450_original_or_refined_postsolve_necessary.py | 24739 | a565bc881fc3909ba4a4bb7769dce59202611b00c0d15597fabef28f6a5f4235 |
-| geometry_20261116_current_C_ten450_original_or_refined_postsolve_held.py | 44160 | ad492e5766f71377367f7e143749a1bab1cbafd58617ac7bbaff6063acba0039 |
+|geometry_20261116_current_C_ten450_original_or_refined_postsolve.py|65905|43565f7caf8e4de76b4d842a6a8cc8af94b38e3649c8c852f39c87fa3696a8e1|
+|root_20261116_current_C_ten450_original_or_refined_postsolve_necessary.py|24739|a565bc881fc3909ba4a4bb7769dce59202611b00c0d15597fabef28f6a5f4235|
+|geometry_20261116_current_C_ten450_original_or_refined_postsolve_held.py|44160|ad492e5766f71377367f7e143749a1bab1cbafd58617ac7bbaff6063acba0039|
 
 它们分别来自已刊 R434 producer 47084 B / 88996287da8df21b997cd55835dbf40315766bfb4533e949e7091d7f642c32f8、R434 reader 24444 B / ebed189dfcc879a1d357b5595a2cf29d697d4cc92620f11b8cf0e5ed721e6fa0，以及 R433 held 43538 B / dfd9eedd587f5c464142fa2b199137706483385242af17930ae7625dcc3a01df。R434 发布于 f9b34188f009d60e2c04cbe7844246828925b292，R433 发布于 e2da1847c9865f3309e2c56fe0ea3b41883b0d98。
 
 R431 发布于 ae9f17e6a114d6e19d35b8129e88b4bb7b6ce47c：
 
-| 实际来源 | bytes | SHA256 |
+|实际来源|bytes|SHA256|
 |---|---:|---|
-| geometry_20261116_current_C_frozen450_mesh_owned_launch.py | 33598 | 4375375b343bc2e3b359a2e1ca566bb6648e08b691d7208cced348f185272868 |
-| root_20261116_current_C_frozen450_mesh_necessary_readout.py | 25196 | 3949b61a4d7c5d96b5751f33ca1fd20288a176b73a9df97dd087ae828e65428c |
-| geometry_20261115_continuous_ten_frozen450_mesh_refinement.py（原 R427） | 33251 | 70a5709d6bca4bf124a029ebcc33fae31407c3214c5164a867a8de9f37d53928 |
+|geometry_20261116_current_C_frozen450_mesh_owned_launch.py|33598|4375375b343bc2e3b359a2e1ca566bb6648e08b691d7208cced348f185272868|
+|root_20261116_current_C_frozen450_mesh_necessary_readout.py|25196|3949b61a4d7c5d96b5751f33ca1fd20288a176b73a9df97dd087ae828e65428c|
+|geometry_20261115_continuous_ten_frozen450_mesh_refinement.py（原 R427）|33251|70a5709d6bca4bf124a029ebcc33fae31407c3214c5164a867a8de9f37d53928|
 
 完整相对差异以三份正式冻结基线生成，35074 B / 86b8cbdbb8b8ede197137ac15a10ff283eda8b98952d766c9556b086779e19e6。差异和 publication manifest 是可由源码重得的临时审核材料，不包含科学 raw，也不要求长期存储。
 
 以下原科学文件均逐字保留：
 
-| 作用 | 原 basename / SHA256 |
+|作用|原 basename / SHA256|
 |---|---|
-| 完整 checkpoint writer/reader | geometry_20261115_continuous_ten_frozen450_checkpoint.py / 43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae |
-| 新场的 SavedPrefix | geometry_20261115_continuous_ten_frozen450_saved_prefix.py / 1c7a2e1c39b0066ae7149ef2e35ff6936a70601f0545369848f04716ad8b4520 |
-| 全径向 Cartesian/native 读出 | geometry_20261115_current_C_ten450_radial_readout.mjs / 5cc3134ed58aed45efea012219aa2e889624c47b41d5ee9f558da231806ab568 |
-| 原帽口 target atlas | geometry_20261115_current_C_original_cuff_target_atlas.py / 02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2 |
-| 完整 shared field | geometry_20261115_current_C_ten450_shared_field.py / 6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3 |
-| R426 live-query metric | geometry_20261115_current_C_ten_live_query_complete_metric.py / 77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892 |
-| 同现场 C 查询 provider | geometry_20261115_same_job_C_live_query_provider.py / 07fc4e41a6318c43a6e03313356df4df7538ccd5ea110406434b2e420c09bcd9 |
-| 完整 reach | geometry_20261115_current_C_ten_complete_reach_cover.py / 3ea1ef9fb56ec10301defa18d832681d6061d8646e78893957ca160279b71834 |
-| 完整 held/rigidity 科学 | geometry_20261115_current_C_ten_held_and_rigidity_inputs.py / c87b3a9b9d17f74d8c4f4066f65318e50fed5a56143f620628049a86dcf77ef2 |
+|完整 checkpoint writer/reader|geometry_20261115_continuous_ten_frozen450_checkpoint.py / 43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae|
+|新场的 SavedPrefix|geometry_20261115_continuous_ten_frozen450_saved_prefix.py / 1c7a2e1c39b0066ae7149ef2e35ff6936a70601f0545369848f04716ad8b4520|
+|全径向 Cartesian/native 读出|geometry_20261115_current_C_ten450_radial_readout.mjs / 5cc3134ed58aed45efea012219aa2e889624c47b41d5ee9f558da231806ab568|
+|原帽口 target atlas|geometry_20261115_current_C_original_cuff_target_atlas.py / 02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2|
+|完整 shared field|geometry_20261115_current_C_ten450_shared_field.py / 6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3|
+|R426 live-query metric|geometry_20261115_current_C_ten_live_query_complete_metric.py / 77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892|
+|同现场 C 查询 provider|geometry_20261115_same_job_C_live_query_provider.py / 07fc4e41a6318c43a6e03313356df4df7538ccd5ea110406434b2e420c09bcd9|
+|完整 reach|geometry_20261115_current_C_ten_complete_reach_cover.py / 3ea1ef9fb56ec10301defa18d832681d6061d8646e78893957ca160279b71834|
+|完整 held/rigidity 科学|geometry_20261115_current_C_ten_held_and_rigidity_inputs.py / c87b3a9b9d17f74d8c4f4066f65318e50fed5a56143f620628049a86dcf77ef2|
 
 R436 producer 的直接 pin 从 R434 的 13 件增为 15 件，只增加 R431 launcher 与 R427 driver；原 13 项逐值不变。其余科学依赖继续由原消费者读取自己的完整 closure，15 不是整个数学系统的总源数。R431 reader 只用于本说明定位原读回合同，不是新的科学入口 pin。R429/R434/R433 的旧源码身份保留为来源，未将它们重标成本实现。
 
@@ -102,10 +102,10 @@ writer 的新接受责任不因来源分支放松：全450/338/112布局、完�
 
 producer schema 为 current-C-ten450-original-or-refined-same-job-live-query-geometry-v1，input schema 追加 -input-v1。必须显式给 upstream_kind，只有以下两个值：
 
-| upstream_kind | 实际消费 |
+|upstream_kind|实际消费|
 |---|---|
-| original193-frozen450 | 原 6ff launcher、11dd full453→frozen450 driver、43f checkpoint；原 R434 bind 正文完整保留，仅方法名改为 bind_original193 |
-| R431-refined450 | 固定 4375 launcher、70a refinement driver、43f 新 checkpoint；同时显式给 origin_launch_directory |
+|original193-frozen450|原 6ff launcher、11dd full453→frozen450 driver、43f checkpoint；原 R434 bind 正文完整保留，仅方法名改为 bind_original193|
+|R431-refined450|固定 4375 launcher、70a refinement driver、43f 新 checkpoint；同时显式给 origin_launch_directory|
 
 refined 分支按真实字段做如下来源绑定：
 

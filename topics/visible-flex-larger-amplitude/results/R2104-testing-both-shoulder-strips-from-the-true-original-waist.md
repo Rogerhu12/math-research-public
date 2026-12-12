@@ -4,12 +4,12 @@
 
 **Numerical evidence.** On this larger domain the new attained ratios are below .70 for both critical clocks. The values greater than one in R2092 and R2100 concerned the shorter domain with the separate R2016 incoming trace. The full-domain readings supply no upper bound for the optimum over all fields and no existence result for a filling.
 
-| Clock | Restriction on the polar rim | Independent ratio after coarse training | Independent ratio after fine training | Fine field's independent centered load | Fine field's independent capacity |
-| --- | --- | ---: | ---: | ---: | ---: |
-| 30 | free | .690749 | .697231 | 2.123577 | 3.045729 |
-| 32 | free | .675636 | .684716 | 2.188183 | 3.195755 |
-| 30 | identically zero | .458864 | .459010 | 3.095127 | 6.743043 |
-| 32 | identically zero | .457034 | .457272 | 3.065744 | 6.704413 |
+|Clock|Restriction on the polar rim|Independent ratio after coarse training|Independent ratio after fine training|Fine field's independent centered load|Fine field's independent capacity|
+|---|---|---:|---:|---:|---:|
+|30|free|.690749|.697231|2.123577|3.045729|
+|32|free|.675636|.684716|2.188183|3.195755|
+|30|identically zero|.458864|.459010|3.095127|6.743043|
+|32|identically zero|.457034|.457272|3.065744|6.704413|
 
 Use a local Legendre coordinate $\zeta\in[-1,1]$ separately on $[0,27/16]$ and $[27/16,16/5]$. For each of the 26 vector/angular labels prescribe an arbitrary cubic on the first interval, then its ending value plus three terms $b_j(P_j(\zeta)-(-1)^j)$ on the second. This represents every continuous piecewise cubic with these angular labels, a space of dimension 182. Impose zero value on the outer edge to obtain dimension 156. The weak identity follows by testing on each strip and adding, so a jump in the radial derivative of a test field is allowed. Compute each strip's exact pointwise signed support using its own strain, Gaussian curvature and area element before adding its quadrature. For the free tests the polar part uses the R2076 centre, with sampled absolute conormal allowances .022976 and .019658 at fine training. For the polar-zero cases that boundary contribution vanishes identically in the constrained basis.
 

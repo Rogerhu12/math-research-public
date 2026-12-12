@@ -4,12 +4,12 @@
 
 **Numerical evidence.** With the R2016 input at the waist and ceiling 3.014, the first space gives two independently tested ratios above 1.0996. This is a different constraint from the two-boundary ratios in R2092. Changing the polar data cannot alter this particular inequality. The following are attained ratios in selected directions, evaluated at 65 independent Gauss radii and 512 angular points.
 
-| Vanishing rim | Clock | Ratio after 27 × 144 training | Ratio after 49 × 288 training | Fine field's independent centered load | Fine field's independent signed capacity |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Polar | 30 | 1.099636 | 1.099918 | 2.508062 | 2.280226 |
-| Polar | 32 | 1.099626 | 1.099658 | 2.658193 | 2.417290 |
-| Waist | 30 | .716231 | .717926 | 1.481746 | 2.063927 |
-| Waist | 32 | .696631 | .698688 | 1.166333 | 1.669319 |
+|Vanishing rim|Clock|Ratio after 27 × 144 training|Ratio after 49 × 288 training|Fine field's independent centered load|Fine field's independent signed capacity|
+|---|---:|---:|---:|---:|---:|
+|Polar|30|1.099636|1.099918|2.508062|2.280226|
+|Polar|32|1.099626|1.099658|2.658193|2.417290|
+|Waist|30|.716231|.717926|1.481746|2.063927|
+|Waist|32|.696631|.698688|1.166333|1.669319|
 
 Each 78-coordinate vector specifies its field by the displayed radial factors. For the numerical optimization the restriction is applied before whitening its quadratic Gram matrix. The two fine polar-zero solves terminated by relative function tolerance after 82 and 134 iterations. The fine waist-zero solves stopped at the 160-iteration cap. In the full basis floating-point evaluations of the vanishing values were within $3.5\cdot10^{-16}$ in all eight solves. The exact constrained representation fixes those values identically even after the 78 independent coefficients are rounded to binary64.
 

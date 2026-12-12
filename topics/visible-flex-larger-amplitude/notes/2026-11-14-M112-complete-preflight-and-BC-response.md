@@ -32,11 +32,11 @@ The original 690 full-interval mesh nodes were all retained.  Adding the
 six new scalar-support endpoints gave 696 nodes.  On that full mesh,
 three lower-fraction RMS queries inside the taper were invalid:
 
-| Position s | Original minimum beta squared |
-| ---: | ---: |
-| 1.2051920955041622 | -0.06720988865082234 |
-| 1.210176547003922 | -0.0943839700700635 |
-| 1.215160998503682 | -0.05956920735163784 |
+|Position s|Original minimum beta squared|
+|---:|---:|
+|1.2051920955041622|-0.06720988865082234|
+|1.210176547003922|-0.0943839700700635|
+|1.215160998503682|-0.05956920735163784|
 
 These points precede the circular portion inspected by the short probe.
 Inserting these actual positions and evaluating the new analytic initial
@@ -44,12 +44,12 @@ guess there produced **699 nodes**.  Every node, every midpoint, and both
 original Lobatto RMS fractions then remained in the real finite Frenet
 domain on all N2048 angular nodes.  The minimum reported margins were:
 
-| Query set | Minimum beta squared |
-| --- | ---: |
-| Nodes | 0.005147953719069731 |
-| Midpoints | 0.005147953702687613 |
-| Lower RMS fraction | 0.005083788608082562 |
-| Upper RMS fraction | 0.005082723249235643 |
+|Query set|Minimum beta squared|
+|---|---:|
+|Nodes|0.005147953719069731|
+|Midpoints|0.005147953702687613|
+|Lower RMS fraction|0.005083788608082562|
+|Upper RMS fraction|0.005082723249235643|
 
 Preparation took `8.525029988` seconds.  The initial collocation defect
 was still `0.0071105950777444905`.  The preflight guarantees only that
@@ -80,13 +80,13 @@ two Richardson values.  The complete new dimensions, last field mode,
 last core mode and all three scalar controls were included.  The report
 returned:
 
-| Quantity | Actual value |
-| --- | ---: |
-| Largest fourth-order relative directional error | 9.517693336564078e-10 |
-| Largest original centered-FD relative error | 8.849219733664494e-6 |
-| Unchanged verification threshold | 5e-5 |
-| Significant second-order errors contract | true |
-| Complete implementation check passed | true |
+|Quantity|Actual value|
+|---|---:|
+|Largest fourth-order relative directional error|9.517693336564078e-10|
+|Largest original centered-FD relative error|8.849219733664494e-6|
+|Unchanged verification threshold|5e-5|
+|Significant second-order errors contract|true|
+|Complete implementation check passed|true|
 
 This response check uses the actual public worker's `ready.linearD`
 matrix as a **labeled original linear-graph reference**.  It does not
@@ -94,8 +94,8 @@ claim that this matrix is the newly computed nonlinear finite DN Jacobian.
 The final coupled solve must use the independently completed true
 T112/N2048 response/J and a fresh actual final audit.
 
-| Actual file | SHA-256 |
-| --- | --- |
+|Actual file|SHA-256|
+|---|---|
 | `preparation112/driver-status.json` | `6ddba15ee29868bf8ed26bde840aec7eb9ab210869163092b7733d5257d072c6` |
 | `preparation112/RMS-domain-preflight.json` | `a7a8c8ea96781e79d8c9ba4c6c3882b9b6432ccecda0cf58d7a3529d5851ede8` |
 | `scalar112-RHS-response.json` | `9e2af20dabdab8e7902be7e76b9c23d97463daff145f211e5f55b07ac1e30eb0` |

@@ -6,12 +6,12 @@ Write $S=\operatorname{cof} B$ for the shape cofactor and $E(W)=\operatorname{sy
 
 The search uses all 104 material directions already in the R2032 test. It uses the two coordinate vector components, Legendre radial degrees 0 through 3 and real angular Fourier harmonics 0 through 6. For each quadrature, whiten the quadratic Gram matrix on eigenvalues above $10^{-12}\lambda_{\max}$. Fix $L(W)=1$ and minimize the signed capacity on this affine space. For projection of a strain to its two eigendirections the maximizing cofactor gives a subgradient of the support. This supplies the search derivative. A centered finite difference along one fixed pseudorandom direction at each start gave discrepancies below $6.3\cdot10^{-9}$. The search made 160 L-BFGS iterations at each of two training resolutions. It reached its iteration cap. Each stored field alone is a witness at the indicated quadrature.
 
-| Clock | Training quadrature | Training ratio | Independent ratio | Independent centered load | Independent capacity | Sampled conormal allowance in ratio units |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
-| 30 | 27 × 144 | 1.890813 | 1.877608 | .397675 | .211799 | .039898 |
-| 30 | 49 × 288 | 1.884269 | 1.877901 | .394718 | .210191 | .040321 |
-| 32 | 27 × 144 | 1.795603 | 1.782097 | .518651 | .291034 | .032891 |
-| 32 | 49 × 288 | 1.790111 | 1.782282 | .523140 | .293522 | .032881 |
+|Clock|Training quadrature|Training ratio|Independent ratio|Independent centered load|Independent capacity|Sampled conormal allowance in ratio units|
+|---|---|---:|---:|---:|---:|---:|
+|30|27 × 144|1.890813|1.877608|.397675|.211799|.039898|
+|30|49 × 288|1.884269|1.877901|.394718|.210191|.040321|
+|32|27 × 144|1.795603|1.782097|.518651|.291034|.032891|
+|32|49 × 288|1.790111|1.782282|.523140|.293522|.032881|
 
 Every independent column uses 65 Gauss radii and 512 uniform material angles. It reconstructs the original boundary geometry and test field on that grid. The pointwise conormal half-widths sampled there are .000672023 and .000616183 or less. The integrated R2076 formula at the centre agrees with evaluation of the centre traction through both boundary shape coefficients within $4.5\cdot10^{-16}$. Both fine-trained fields retain a wide overload after the sampled correction.
 

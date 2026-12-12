@@ -20,22 +20,22 @@ e60da64312819a87388cfa96c209fc9188dca02c0ab055cbcc934f3507888ac6
 
 Its summary `direct-ld-summary.json` is 13698 bytes, SHA256 `98be7804c09c150de4faee22ed91dc68d5a330ecab2dca7febd1d52fe5100a1c`. Its complete array manifest is 609264 bytes, SHA256 `06004e6d6d526efd10e5ac29747585af163c0dfb23f64398eb226f58744de384`.
 
-| Actual recorded quantity | Value |
-| --- | ---: |
-| Completed original rawCell0 stages |72, exactly indices 0–71 |
-| Original scheduled steps |868 |
-| Original local RHS/J field calls |3472, four per step |
-| Complete new original-coordinate maps |868 of shape 226×224 |
-| Shape-J arrays |72, with each stage's actual number of 224×224 blocks |
-| Two-mean-row arrays |72, with each stage's actual number of 2×224 blocks |
-| Binary array chunks |1736 |
-| Saved target array bytes |351533056 |
-| Saved binary64 words |43941632 |
-| Original protocol requests in capture |1 |
-| Additional ODE steps |0 |
-| Recomputed original long-J blocks |0 |
-| Whole-tail J, endpoint J, final audit or original solve |Not called by this capture |
-| Nonlinear trial evaluations |0 |
+|Actual recorded quantity|Value|
+|---|---:|
+|Completed original rawCell0 stages|72, exactly indices 0–71|
+|Original scheduled steps|868|
+|Original local RHS/J field calls|3472, four per step|
+|Complete new original-coordinate maps|868 of shape 226×224|
+|Shape-J arrays|72, with each stage's actual number of 224×224 blocks|
+|Two-mean-row arrays|72, with each stage's actual number of 2×224 blocks|
+|Binary array chunks|1736|
+|Saved target array bytes|351533056|
+|Saved binary64 words|43941632|
+|Original protocol requests in capture|1|
+|Additional ODE steps|0|
+|Recomputed original long-J blocks|0|
+|Whole-tail J, endpoint J, final audit or original solve|Not called by this capture|
+|Nonlinear trial evaluations|0|
 
 The 868 count follows the original actual41 profile schedules, including its cusp subdivision, rather than assuming 12 steps in every stage. Each step starts from its original saved complete 226-component input. The original four field stages reproduce the saved state/geometry/root records, original full 226-component output, and original post-port shape output. The direct-LD worker then recomposes the variational map from the four newly returned complete 226×224 local matrices, using the unchanged actual50 `direct_rk` function and a single final cast to binary64.
 
@@ -51,8 +51,8 @@ The completed capture records this exact planned stop, one protocol request and 
 
 ## Actual source and precision identity
 
-| Source role | Actual SHA256 |
-| --- | --- |
+|Source role|Actual SHA256|
+|---|---|
 | Complete capture launcher | `a63ffda643044787cb0ad5fb0d7c2aa4e4b34090fefa4b9053f4f2550bf85dbf` |
 | Native observation hook | `3499f7abb96a4f25c4c3a986d97dc8aea3b21742770aabe7abe2822ad8b3caf4` |
 | Original selected-step window | `1ba3f30702b26aa78b4aceb0b2d3d5d71ea8fa858b114d982ead185330faa5d9` |
@@ -84,8 +84,8 @@ The complete source A matrices are represented here by 3472 full-matrix hashes, 
 
 The two following stream hashes use ascending original stage index and, within each original stage, inner-to-outer flow-step order:
 
-| Saved stream | SHA256 |
-| --- | --- |
+|Saved stream|SHA256|
+|---|---|
 | 868 shape maps (224×224 each) | `722a11fc8e010cbd7cb89c0ccacbd017bcc4b2c18a1747b335c44fbe62f58f6c` |
 | 868 mean maps (2×224 each) | `ea7eae82a14031400030700b7d5c88cd64aead29f29f101ff1cf1d7c369a8a61` |
 

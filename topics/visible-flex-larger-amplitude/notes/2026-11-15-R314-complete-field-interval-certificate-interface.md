@@ -10,11 +10,11 @@
 
 ## 2. 三运行源冻结表
 
-| 文件 | bytes | SHA-256 |
+|文件|bytes|SHA-256|
 |---|---:|---|
-| geometry_20261115_literal_root_field_tape128.cpp | 13437 | 2aa2ad6737ca16854350967bddf49846e345ba5195d799d21dcc40a870c925bb |
-| exact_20261115_literal_root_field_certificate.py | 40570 | 659ecdc003eb54a4fc22b8b42828a2b33f576690559de14b7cde54d7efe11849 |
-| geometry_20261115_literal_root_field_certificate.py | 18294 | cd73cb044e72052b38c6fc9d6517a7e436517f15777a4ace74333bb8a92af596 |
+|geometry_20261115_literal_root_field_tape128.cpp|13437|2aa2ad6737ca16854350967bddf49846e345ba5195d799d21dcc40a870c925bb|
+|exact_20261115_literal_root_field_certificate.py|40570|659ecdc003eb54a4fc22b8b42828a2b33f576690559de14b7cde54d7efe11849|
+|geometry_20261115_literal_root_field_certificate.py|18294|cd73cb044e72052b38c6fc9d6517a7e436517f15777a4ace74333bb8a92af596|
 
 上述三件均为独立新文件。旧数学文件原 bytes 不改。
 
@@ -29,13 +29,13 @@
 
 核心数学来源如下：
 
-| 文件 | SHA-256 |
+|文件|SHA-256|
 |---|---|
-| geometry_20261115_native_primal128.cpp | 1b59cd1059c147f3fedf28a663fed25049c80a42d782838506aba4a7b7df591d |
-| geometry_20261115_native_trace_variation128.cpp | 8c40b4c7ed214a16afd06cd0157bf861822cb217a72bd0117bbed7f2c954204d |
-| geometry_20261115_native_shared_trace128.hpp | bcca73719ffb98d5d0aed5bc4c88c789343be048475aae22a3b495097f345c6b |
-| geometry_20261115_native_operator_trace128.hpp | 950e1810106f2d268dd87da89be9c042ad3d3a014ea25e7c688701d731a3ddb0 |
-| geometry_20261115_native_final128_components.py | ddbe1a49cb18cf363c5e1144d3b49484225b0cc8756154a1cfbdec8a18443045 |
+|geometry_20261115_native_primal128.cpp|1b59cd1059c147f3fedf28a663fed25049c80a42d782838506aba4a7b7df591d|
+|geometry_20261115_native_trace_variation128.cpp|8c40b4c7ed214a16afd06cd0157bf861822cb217a72bd0117bbed7f2c954204d|
+|geometry_20261115_native_shared_trace128.hpp|bcca73719ffb98d5d0aed5bc4c88c789343be048475aae22a3b495097f345c6b|
+|geometry_20261115_native_operator_trace128.hpp|950e1810106f2d268dd87da89be9c042ad3d3a014ea25e7c688701d731a3ddb0|
+|geometry_20261115_native_final128_components.py|ddbe1a49cb18cf363c5e1144d3b49484225b0cc8756154a1cfbdec8a18443045|
 
 前四完整文本分别来自公开 d70e89b2 与 ea24ec16；原 input binder 为 d70e89b2 的最后一件。launcher 复用其 bind_inputs(component=stages) 与已读 descendant process stopper。因该 binder 原本核十二源，实际闭包必须完整提供其 PINS，再加入 R305 header 与三新源。某旧组件仅作来源核而未执行，不因此称其科学已支付；实际 command 列出本次编译/调用的文件。
 
@@ -75,15 +75,15 @@ POLICY 为 original 或 refined。COLUMNS 为 state224 或 state224-plus-environ
 
 六个可选列固定为：
 
-| 列 | 独立方向 |
+|列|独立方向|
 |---|---|
-| 0–223 | 当前field的224 shape坐标 |
-| 224 | r |
-| 225 | r' |
-| 226 | w |
-| 227 | w2 |
-| 228 | E |
-| 229 | mu |
+|0–223|当前field的224 shape坐标|
+|224|r|
+|225|r'|
+|226|w|
+|227|w2|
+|228|E|
+|229|mu|
 
 这些几何变量独立，绝不令 w2=w*w 或代入未付的连续E导数。真实 profile 参数、采样位置、dh/ratio及拓扑方向另有其责任。
 
@@ -143,17 +143,17 @@ consumer 使用stdlib整数定点闭区间。端点是整数乘2的负bits次幂
 
 下列字段互不代替：
 
-| 字段 | 含义 |
+|字段|含义|
 |---|---|
-| tape_ready | 实际选定field的成功finite-root原记录存在 |
-| fixed_trace_primal_field_certified | 所有记录更新与全部226 RHS的准确实盒已证 |
-| requested_columns_certified | 所请求列全完成 |
-| complete_224_shape_columns_certified | 完整0–223 shape列已证 |
-| complete_6_independent_environment_columns_certified | 实际完整230列中六几何列也已证 |
-| unresolved | 域/SPD/inverse比较或原列缺失未能支付 |
-| budget_exhausted | 真实资源停止，不能补未访问后缀 |
-| summary_complete | 紧凑传输是否完整；overflow须exit70 |
-| native_accepted | 本消费者始终false，不覆写原owner结果 |
+|tape_ready|实际选定field的成功finite-root原记录存在|
+|fixed_trace_primal_field_certified|所有记录更新与全部226 RHS的准确实盒已证|
+|requested_columns_certified|所请求列全完成|
+|complete_224_shape_columns_certified|完整0–223 shape列已证|
+|complete_6_independent_environment_columns_certified|实际完整230列中六几何列也已证|
+|unresolved|域/SPD/inverse比较或原列缺失未能支付|
+|budget_exhausted|真实资源停止，不能补未访问后缀|
+|summary_complete|紧凑传输是否完整；overflow须exit70|
+|native_accepted|本消费者始终false，不覆写原owner结果|
 
 dynamic_branch_stability_proved、actual_equation_root_enclosure_proved、complete_RK_stage_certified、complete_576_stage_columns_certified、complete_cut_stage_far_129248_certified、complete_112_boundary_response_certified、original_physical_audit_completed 均保持false。
 

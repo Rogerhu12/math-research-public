@@ -16,14 +16,14 @@ R282 现在给了可以支付这种近邻的准确充分条件。尚需的最薄
 
 ## 2. 直接复用的源边界
 
-| 已冻源 | 已读的实际边界 | 使用范围 |
+|已冻源|已读的实际边界|使用范围|
 |---|---|---|
-| geometry_20261115_shared_active_interval_balls.py | ExactFiniteField、tail_coefficients(-1)、material_angle、cell_specs | 同一准确有限场、完整 collar 系数及物理角 cell |
-| geometry_20261115_fixed_cap_rational_balls.py | bind_geometry、disk_partition、cap_cells | 同一实际两帽、marker 支撑和 Cartesian 闭域 |
-| geometry_20261115_complete_mixed_phase_component.py | bind_inputs、active_rows、rank 规则 | 全部场身份和完整活动—固定 universe |
-| geometry_20261115_rational_phase_cover.py | catalog_for、strict_interval、原两图 phase_cover | 非局部叶的原四门，不能只重新测一个中心 |
-| root_mixed_phase_normal_balls.py | sqrt_upper 与有理多项式原内核 | 有理平方根上界；非局部相位门原算术 |
-| geometry_20261114_continuous_cover_budget_v3.py | 原短路径/法向锥/平帽/距离责任 | 旧路径保留；不把截短展示列表导入为全覆盖 |
+|geometry_20261115_shared_active_interval_balls.py|ExactFiniteField、tail_coefficients(-1)、material_angle、cell_specs|同一准确有限场、完整 collar 系数及物理角 cell|
+|geometry_20261115_fixed_cap_rational_balls.py|bind_geometry、disk_partition、cap_cells|同一实际两帽、marker 支撑和 Cartesian 闭域|
+|geometry_20261115_complete_mixed_phase_component.py|bind_inputs、active_rows、rank 规则|全部场身份和完整活动—固定 universe|
+|geometry_20261115_rational_phase_cover.py|catalog_for、strict_interval、原两图 phase_cover|非局部叶的原四门，不能只重新测一个中心|
+|root_mixed_phase_normal_balls.py|sqrt_upper 与有理多项式原内核|有理平方根上界；非局部相位门原算术|
+|geometry_20261114_continuous_cover_budget_v3.py|原短路径/法向锥/平帽/距离责任|旧路径保留；不把截短展示列表导入为全覆盖|
 
 前两个球 producer 必须来自同一个真实原 closed/shared loader。原 loader 要求的真实接受、完整 native response/J/audit、H、mean、SE2、配置、来源等都不变。没有这些真实输入时只保本 source-only 合同，不用失败场伪造它们。
 
@@ -33,15 +33,15 @@ R282 现在给了可以支付这种近邻的准确充分条件。尚需的最薄
 
 以下数值在实际 Actions 中从已绑定对象形成，当前没有预编数值或未来输出 SHA。
 
-| 项 | 已有实际对象/字段 | 必须保的范围 |
+|项|已有实际对象/字段|必须保的范围|
 |---|---|---|
-| 场身份 | active input_binding.complete_field_binding、shared_background_geometry；同场 cap/cover binding | 与已有 binder 逐项同一，不重新配准或换 B |
+|场身份|active input_binding.complete_field_binding、shared_background_geometry；同场 cap/cover binding|与已有 binder 逐项同一，不重新配准或换 B|
 | cuff/宽度 | field.cuff、field.inner、field.B.radii 的首两个值 | 精确 stored scalar 的有理解释，$R>0,h>0,h_B>0$ |
-| collar 系数 | field.tail_coefficients(-1) | 全部 k、三坐标、实虚部分、六个幂系数；左端 0/1/2 恒为零 |
-| 原 native 节点 | field.node(0)、field.node_records[0] | 原第一个 FFT 节点全部 0/1/2、全部均值与 Nyquist，原 readout/原文件 SHA |
+|collar 系数|field.tail_coefficients(-1)|全部 k、三坐标、实虚部分、六个幂系数；左端 0/1/2 恒为零|
+|原 native 节点|field.node(0)、field.node_records[0]|原第一个 FFT 节点全部 0/1/2、全部均值与 Nyquist，原 readout/原文件 SHA|
 | 共享背景 | field.B.coefficients[0]、field.B.nodal[0] | 同一个精确实多项式，$B(R)=H,B'=B''=0$ |
 | 材料图 | field.core、field.density、field.rho_lower | 全部 core；$\Phi$ 及原完整密度下界，不能用 $\phi$ 直接作帽角 |
-| 帽支撑 | cap input_binding.marker_definitions 及原 plan 的对应 marker | 按同一 side 取完整中心、半径；严格支撑半径上界 |
+|帽支撑|cap input_binding.marker_definitions 及原 plan 的对应 marker|按同一 side 取完整中心、半径；严格支撑半径上界|
 | 原全局责任 | old cover 的 marker_budget.target_reach、supplied_envelopes 等原字段 | 仅承接原 $\tau,K$ 与范围；不预设新预算 |
 
 完整 collar 系数当前不是活动球输出中的另一个 raw payload；其全节点身份有保存，但 hash 不提供系数。最薄生产方式是复用同一进程内已经构造的 ExactFiniteField 对象。若另进程消费，须通过同一 loader 与真实完整节点输入重建相同准确有限表达式，并绑定实际系数的完整身份；不能从位置/法向球反求，也不能把单点 jets 当作全域导数。
@@ -73,17 +73,17 @@ e_{\theta_{\rm cap}}=(x,y)/\sqrt{x^2+y^2}.$$
 
 一个后继实现至少保以下数学输入/输出：
 
-| 类别 | 最小内容 |
+|类别|最小内容|
 |---|---|
-| 局部表达式 | 原场/bundle、全 collar 系数身份、原 B descriptor、完整 core、原 marker 支撑身份 |
+|局部表达式|原场/bundle、全 collar 系数身份、原 B descriptor、完整 core、原 marker 支撑身份|
 | 图参数 | 同侧 cuff、$R,\delta,\omega$，有理单位中心 $e$ 与严格扇区参数 $\eta$ |
 | 系数界 | 全部 $\nu_{jk}$ 的形成规则及完整系数身份，$L_j,T_j,b_j,h,h_B$ |
 | 实际余量 | $M_r,M_\theta,E_u,E_v,\varepsilon$ 的准确有理上界，$m=1-2\varepsilon-\varepsilon^2>0$ |
-| 图域归属 | 两侧全域半径下界/上界，材料方向的三个扇区严格下界，所用精度 |
+|图域归属|两侧全域半径下界/上界，材料方向的三个扇区严格下界，所用精度|
 | 原 rank | active ordinal、cap index、rank=$iN_C+j$、两个原 cell 的完整身份 |
-| 叶域 | 原 r/q/帽 XY 的闭子域、相位图和闭子区间、完整父子细分路径 |
-| owner | local-cross-Gram，或原 R241/R281 owner 的真实完整 receipt；不同点与商关系范围 |
-| 未决 | 具体未付的表达式/membership/余量/资源原因，不写成几何反例 |
+|叶域|原 r/q/帽 XY 的闭子域、相位图和闭子区间、完整父子细分路径|
+|owner|local-cross-Gram，或原 R241/R281 owner 的真实完整 receipt；不同点与商关系范围|
+|未决|具体未付的表达式/membership/余量/资源原因，不写成几何反例|
 
 local 分支本身不需要先有单位法向球：真实全域导数满足 R282 的正 Gram 下界已给该图正则性和非零切向分量。若原活动法向球尚未支付，只能在独立 local 证明确实覆盖该叶时使用此分支；不能把旧 normal_ball_certified flag 改成 true。进入 R281 的其它叶仍必须有各自正确连续球。
 

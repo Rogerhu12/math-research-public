@@ -10,7 +10,7 @@
 
 真实源码父是 R589 正式主线 `f70acbf1886f0f363c3c1d6b60760438f59e545c` 的 request246 完整合同。其必要表示修复不改变 R573 数学。本请求只消费该冻结源码与参数，不消费246的运行结果、native、J、必要正文或临时场；也不需要246先数值成功才执行。原R573/R572数学来源仍按父完整合同保留。
 
-| 实际父对象 | bytes | SHA-256 |
+|实际父对象|bytes|SHA-256|
 |---|---:|---|
 | `computations/public-live128-named-necessary-original-full112-FD-fullDN-request.json` | 98952 | `5c48bf2add2def97a6f1d86dc85d6159822e035ce50d61ca42e2179dc3a924b0` |
 | `root_20261116_live128_named_necessary_source_views.py` | 26794 | `80e74595d24b0aa8d1de2a95ec77cfe0d37e25288d36f277718c66149edbed0a` |
@@ -25,7 +25,7 @@
 
 以下路径除workflow外均相对于 `topics/visible-flex-larger-amplitude/`；helper/generator真实文件放 `computations/`。文件名、字节数与SHA均以含实际末LF的完整文件计算。
 
-| 作用 | 正式路径 | bytes | SHA-256 |
+|作用|正式路径|bytes|SHA-256|
 |---|---|---:|---|
 | 原98输入与新初猜helper | `computations/geometry_20261116_actual98_three_scalar_initial_guess.py` | 19843 | `71047ad5513594449011ab708da76fff51acd29577d373032bef6086ecce1ef9` |
 | 实际 source generator | `computations/root_20261116_actual98_three_scalar_live128_source_views.py` | 25191 | `f6575d9b113224d839c1d49acd8e12b748622e2372159aacbcb1f2ba0cbd7790` |
@@ -41,7 +41,7 @@
 
 R589先在同一真实checkout生成原451项，随后本生成器按逐项literal补丁生成：
 
-| 角色 | 实际basename | bytes | SHA-256 |
+|角色|实际basename|bytes|SHA-256|
 |---|---|---:|---|
 | fullDN入口 | `geometry_20261116_actual98_three_scalar_live128_original_full_dn.py` | 47779 | `bd509a2c157948525f9665ade0fc0332eb2a5f5b20c2afa5193de2b1afcc3335` |
 | owned procedure | `geometry_20261116_actual98_three_scalar_live128_owned_run.py` | 40009 | `34a6e4da2c00319ad50008148f3db7d6b559cdba4b39e86a4d1153a98da3e958` |
@@ -71,7 +71,7 @@ fullDN基线为上表R573原721a源；runner/reader分别以R589的457a/e210为�
 
 原98 source918fdb11dbb7a424b6149b405e2c7fab3cc0c737，run43677587785，artifact14147700690，名 `visible-followup-condensedqp-43677587785-1`。
 
-| 输入 | 完整字节身份 |
+|输入|完整字节身份|
 |---|---|
 | 完整ZIP | 809042943 B／`9917774d965e86b0a8d46677a1f54c0fb23fc8fa61a67cbab998e7493d33151a` |
 | `thirty-one-condensed-warm/warm-001.json.gz` | 4927052 B／`b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67` |
@@ -116,18 +116,18 @@ helper保留原全部mesh与每节点前450列，将最后三列设为新参数�
 
 原同liveclient正常链和所有数量保留：
 
-| 范围 | 当前原责任 |
+|范围|当前原责任|
 |---|---|
-| native未知量 | 112 even modes，224 shooting variables |
-| 局部RK | 226态，两个mean均保 |
-| stage | 全576段、全部224方向 |
-| radial state | 全577节点×224 shooting state，不能混成226局部态 |
-| J | 全338×112，原mixed derivative合同 |
-| 338正常响应行序 | slope112，second112，meanSlopeCorrection1，meanSecondCorrection1，height112 |
-| native | 原32 iteration、10 trial、solveTolerance2e-9 |
-| FD | direct/separated两组，各10方向、原3层step、2层Richardson、全部适用contraction、原5e-5阈值 |
-| prefix/fullDN | 原453未知、原17档、所有nodes/midpoints/RMS/domain；原RMS1e-6、BC1e-11 |
-| 最后返回 | 原当前H fresh native/final audit及完整J，不能只靠component exit0 |
+|native未知量|112 even modes，224 shooting variables|
+|局部RK|226态，两个mean均保|
+|stage|全576段、全部224方向|
+|radial state|全577节点×224 shooting state，不能混成226局部态|
+|J|全338×112，原mixed derivative合同|
+|338正常响应行序|slope112，second112，meanSlopeCorrection1，meanSecondCorrection1，height112|
+|native|原32 iteration、10 trial、solveTolerance2e-9|
+|FD|direct/separated两组，各10方向、原3层step、2层Richardson、全部适用contraction、原5e-5阈值|
+|prefix/fullDN|原453未知、原17档、所有nodes/midpoints/RMS/domain；原RMS1e-6、BC1e-11|
+|最后返回|原当前H fresh native/final audit及完整J，不能只靠component exit0|
 
 原338physical state columns与338响应jet rows是不同布局，不相互换名。这里的输入修改没有重排任何正常native响应。
 

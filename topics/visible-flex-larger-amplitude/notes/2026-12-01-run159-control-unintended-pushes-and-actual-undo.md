@@ -8,21 +8,21 @@ The exact public administrative undo ran at [46643827144](https://github.com/Rog
 
 Its whole evidence finished at 2026-12-01T12:34:56.254276+00:00. Seven still-pending runs each received one actual cancellation POST, all with CLI returncode0, and later all were actually observed completed/cancelled. Six already-completed runs received no mutation; five had success and one failure. All original logs and artifacts were preserved. All thirteen targets are now terminal; there is no remaining cancellation to issue.
 
-| Exact unintended run | Workflow | Actual action | Actual final conclusion |
-| --- | --- | --- | --- |
-| 46643025986 | .github/workflows/visible-r940c-read-the-saved-timed-position-stage.yml | already completed; no mutation | success |
-| 46643026042 | .github/workflows/3f95-r262-frozen-initial-rank.yml | already completed; no mutation | success |
-| 46643026125 | .github/workflows/3f95-root-r447-own-branch.yml | one actual cancellation POST | cancelled |
-| 46643026580 | .github/workflows/3f95-root-r447-discovery-fixed.yml | one actual cancellation POST | cancelled |
-| 46643026589 | .github/workflows/3f95-r262-r447-three-step-own-normal-tube.yml | already completed; no mutation | success |
-| 46643026665 | .github/workflows/3f95-root-r447-initial-release.yml | one actual cancellation POST | cancelled |
-| 46643026918 | .github/workflows/3f95-short-d2-complete-prefix-proof.yml | one actual cancellation POST | cancelled |
-| 46643027311 | .github/workflows/3f95-r262-r453-fixed-complete.yml | one actual cancellation POST | cancelled |
-| 46643027356 | .github/workflows/3f95-r262-r447-fitted-native-geometry.yml | already completed; no mutation | success |
-| 46643027508 | .github/workflows/3f95-root-r447-early-freeze.yml | one actual cancellation POST | cancelled |
-| 46643027525 | .github/workflows/3f95-r262-r453-own-frozen-gram.yml | already completed; no mutation | success |
-| 46643027631 | .github/workflows/3f95-r262-r447-three-step-own-diameter.yml | already completed; no mutation | failure |
-| 46643027740 | .github/workflows/3f95-root-r447-initial-release-higher.yml | one actual cancellation POST | cancelled |
+|Exact unintended run|Workflow|Actual action|Actual final conclusion|
+|---|---|---|---|
+|46643025986|.github/workflows/visible-r940c-read-the-saved-timed-position-stage.yml|already completed; no mutation|success|
+|46643026042|.github/workflows/3f95-r262-frozen-initial-rank.yml|already completed; no mutation|success|
+|46643026125|.github/workflows/3f95-root-r447-own-branch.yml|one actual cancellation POST|cancelled|
+|46643026580|.github/workflows/3f95-root-r447-discovery-fixed.yml|one actual cancellation POST|cancelled|
+|46643026589|.github/workflows/3f95-r262-r447-three-step-own-normal-tube.yml|already completed; no mutation|success|
+|46643026665|.github/workflows/3f95-root-r447-initial-release.yml|one actual cancellation POST|cancelled|
+|46643026918|.github/workflows/3f95-short-d2-complete-prefix-proof.yml|one actual cancellation POST|cancelled|
+|46643027311|.github/workflows/3f95-r262-r453-fixed-complete.yml|one actual cancellation POST|cancelled|
+|46643027356|.github/workflows/3f95-r262-r447-fitted-native-geometry.yml|already completed; no mutation|success|
+|46643027508|.github/workflows/3f95-root-r447-early-freeze.yml|one actual cancellation POST|cancelled|
+|46643027525|.github/workflows/3f95-r262-r453-own-frozen-gram.yml|already completed; no mutation|success|
+|46643027631|.github/workflows/3f95-r262-r447-three-step-own-diameter.yml|already completed; no mutation|failure|
+|46643027740|.github/workflows/3f95-root-r447-initial-release-higher.yml|one actual cancellation POST|cancelled|
 
 The full public evidence artifact is15488441437, name visible-larger-control-cleanup-46643827144-1, complete ZIP19554 B, SHA256 d6fd9584af754d4197c90c9e9d237b66b431b05796719af0c65effb00e3766d9. Its original source script is4994 B/Git31c76c3c18c863ff551c846141feb120a7d74c1e/SHA256 bc6f8ccf58eb74e9de5a35ebd74c7b49f679209124c41080c1ae76e1a3b6e1cd; the dedicated workflow is1991 B/Git705d7c3556f709e0032bfa5b86ce043f5b1bf2e8/SHA25639c7097305e87af5aa8a4d922bb4ab69ef6ed1c117fcbe4589e070f0fd2b67d3.
 

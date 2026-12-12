@@ -22,8 +22,8 @@ These formulas are tangent and inward conormal matching in the actual metric. Th
 
 | Shoulder orders | Disk orders | Time coefficients | Fit grid $(x,q,\rho,t)$ | Accepted steps | Final squared objective |
 |---|---|---|---|---|---|
-| 8,8 | 8,4 | 1 | 16,23,10,3 | 14 of 20 | .00139943708 |
-| 12,11 | 10,5 | 3 | 23,35,13,6 | 22 of 28 | .00024960032 |
+|8,8|8,4|1|16,23,10,3|14 of 20|.00139943708|
+|12,11|10,5|3|23,35,13,6|22 of 28|.00024960032|
 
 The squared objectives use different grids and phase counts. In both jobs the next 18 damped trials gave no strict floating point decrease. The jobs exited with ArithmeticError and uploaded the last accepted states. No remaining step was counted as paid. The independent return restored those exact archives by SHA256, verified their accepted counts and executed **only** the post-fit diagnostics, with no minimization.
 
@@ -33,13 +33,13 @@ The independent field grids are $(37,65,20,11)$ and $(49,83,23,15)$ with shifted
 
 To test the spatial positions, integrate $vT$ at the waist by periodic Fourier antidifferentiation, fixing the center. At each material angle integrate $aT+hD$ in $x$ by a Chebyshev antiderivative, then differentiate those **positions** by Fourier differentiation in $q$. Use the actual $F_x$, and compare the mixed and angular products to the fixed metric, scaled by $\sqrt{g_{xx}g_{qq}}$ and $g_{qq}$ respectively. The longitudinal metric is built in. On the $65\times256$ and $89\times320$ grids the two physical endpoints were recovered within $5.1\cdot10^{-15}$ in position. Their angular errors are below $1.8\cdot10^{-13}$.
 
-| Order | Phase | Mixed error | Angular error |
+|Order|Phase|Mixed error|Angular error|
 |---|---|---|---|
-| First | 1/4 | .0253354 | .0819256 |
-| First | 1/2 | .0165036 | .0327850 |
-| Second | 1/8 | .0103243 | .0304641 |
-| Second | 1/4 | .0079335 | .0096747 |
-| Second | 1/2 | .0055750 | .0068735 |
+|First|1/4|.0253354|.0819256|
+|First|1/2|.0165036|.0327850|
+|Second|1/8|.0103243|.0304641|
+|Second|1/4|.0079335|.0096747|
+|Second|1/2|.0055750|.0068735|
 
 Even on the second grid the early phases are worse than the middle. These are direct sampled obstructions for these fitted fields. They do not rule out a different phase law or different coefficients for this metric.
 

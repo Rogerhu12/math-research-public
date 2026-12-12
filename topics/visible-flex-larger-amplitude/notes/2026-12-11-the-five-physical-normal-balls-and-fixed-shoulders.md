@@ -60,16 +60,16 @@ Native run 48749632529, trigger `0344165f05188091c3b667a2eed2d94ad173b5d3`, work
 
 In the first budget the cross-component counts for unresolved ordered pairs were zero in all eight slabs. The table also records the unresolved candidate leaf counts from the first same-circle method. The second budget independently certified thickness of the actual space curve against all normal directions in all slabs. Displayed curvature bounds are rounded upward and chord bounds downward.
 
-| Time eighth | Initial same-circle undecided leaf count | Upper space curvature | Lower double-normal chord bound |
+|Time eighth|Initial same-circle undecided leaf count|Upper space curvature|Lower double-normal chord bound|
 |---:|---:|---:|---:|
-| 1 | 306 | 0.9842476 | 2.2490649 |
-| 2 | 32510 | 0.9491271 | 2.2770900 |
-| 3 | 156990 | 0.9201976 | 2.3035703 |
-| 4 | 318458 | 0.9073117 | 2.3273876 |
-| 5 | 478386 | 0.9191226 | 2.3230281 |
-| 6 | 657531 | 0.9389886 | 2.2930186 |
-| 7 | 837827 | 0.9683995 | 2.2587334 |
-| 8 | 1017314 | 1.0027328 | 2.2215893 |
+|1|306|0.9842476|2.2490649|
+|2|32510|0.9491271|2.2770900|
+|3|156990|0.9201976|2.3035703|
+|4|318458|0.9073117|2.3273876|
+|5|478386|0.9191226|2.3230281|
+|6|657531|0.9389886|2.2930186|
+|7|837827|0.9683995|2.2587334|
+|8|1017314|1.0027328|2.2215893|
 
 The first scheme uses 128 closed time cells and 1024 angular cells per time; it tests actual centered primitives and both possible signed support balls. The second uses 256 closed time cells and 1536 angular cells, the exact integral of the closing velocity enclosed from both sides, and the Fenchel comparison in the proof. The inward and outward sides of each ribbon are supplied by a single smooth Cauchy continuation. The direct contact test considers the surface-normal directions, whereas the independent space-curve thickness comparison permits any unit normal to its centerline.
 

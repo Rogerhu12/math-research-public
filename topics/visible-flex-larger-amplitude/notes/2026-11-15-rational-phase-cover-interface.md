@@ -4,12 +4,12 @@
 
 ## 文件与依赖
 
-| 文件 | 字节数 | SHA-256 |
+|文件|字节数|SHA-256|
 |---|---:|---|
-| geometry_20261115_rational_phase_cover.py | 14474 | f6214d1dc66f9890e99f5d9bbbc93fa0e6524acd6ac879f0058ea023ebc17537 |
-| R281-exact-rational-phase-disjunction-and-finite-cover.md | 13934 | 112d49e942c4a6728baf7f683d53dedf04a63f5efc4786c9e2b02a111cc0d6ee |
-| 冻结 R280 源 geometry_20261115_joint_phase_normal_balls.py | 8454 | c5548f28bfe56a283403a7d16e1879c1c1243d0a0bc80761586fe50e1aec1466 |
-| 冻结 R62 源 root_mixed_phase_normal_balls.py | 9012 | ecea0ef58aa5755270807596da5512552ac52fab27e90492fcf85fab095716c6 |
+|geometry_20261115_rational_phase_cover.py|14474|f6214d1dc66f9890e99f5d9bbbc93fa0e6524acd6ac879f0058ea023ebc17537|
+|R281-exact-rational-phase-disjunction-and-finite-cover.md|13934|112d49e942c4a6728baf7f683d53dedf04a63f5efc4786c9e2b02a111cc0d6ee|
+|冻结 R280 源 geometry_20261115_joint_phase_normal_balls.py|8454|c5548f28bfe56a283403a7d16e1879c1c1243d0a0bc80761586fe50e1aec1466|
+|冻结 R62 源 root_mixed_phase_normal_balls.py|9012|ecea0ef58aa5755270807596da5512552ac52fab27e90492fcf85fab095716c6|
 
 三件 Python 源位于同一 computations 目录，只需 Python 标准库。加载原 R280 之前逐字核两依赖；原 R280 再按其既定函数加载原 R62。没有复制或重写原 Sturm/余式/平方根内核。
 
@@ -50,16 +50,16 @@ schema 为 R281-exact-rational-two-chart-phase-cover-v1。
 
 主要字段：
 
-| 字段 | 范围 |
+|字段|范围|
 |---|---|
-| legacy_full_circle_certificate_pass | 原冻结全圆门实际结果 |
-| polynomial_catalog | 只有执行新分区时形成；两个图各四项完整系数和Sturm链 |
-| phase_cover.performed | 是否实际执行新分区 |
-| phase_cover.complete_strict_phase_cover | 两张图的全部终止叶是否都严格支付 |
-| phase_cover.complete_terminal_partition | 所有成功、未付及因预算未测的叶 |
-| phase_cover.complete_split_records | 已二分单元、准确中点及两个孩子路径 |
-| all_phase_distance_or_no_double_normal_pass | 原证书 OR 新完整覆盖 |
-| unresolved_means_geometric_failure | 恒为false，不把预算不足当几何否定 |
+|legacy_full_circle_certificate_pass|原冻结全圆门实际结果|
+|polynomial_catalog|只有执行新分区时形成；两个图各四项完整系数和Sturm链|
+|phase_cover.performed|是否实际执行新分区|
+|phase_cover.complete_strict_phase_cover|两张图的全部终止叶是否都严格支付|
+|phase_cover.complete_terminal_partition|所有成功、未付及因预算未测的叶|
+|phase_cover.complete_split_records|已二分单元、准确中点及两个孩子路径|
+|all_phase_distance_or_no_double_normal_pass|原证书 OR 新完整覆盖|
+|unresolved_means_geometric_failure|恒为false，不把预算不足当几何否定|
 
 源码始终不宣称连续球本身、完整空间块覆盖、实际曲率、嵌入或整面reach已经认证。原法向弦不等式诊断不会被混入排除零弦的门。没有任何native/fullDN/RHS/J/ODE调用。
 

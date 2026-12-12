@@ -18,21 +18,21 @@ Q采用新reference完整绑定，当前definition身份`976f9ad62cb67e36a7aa9c8
 
 12控制器返回failed/1，用时111.89344418400015秒。13绑定完整初点snapshot，cross_point_backfill=false，归因：
 
-| 项 | 实际值 |
+|项|实际值|
 |---|---|
-| stop | actual_initial_zero_closure_field_read_failed |
-| failure reason | Continuation step exhausted before the original endpoint equation was reached |
-| 最后已接受延拓参数min/max | 0.964003324508667 / 0.9640998840332031 |
-| continuation rejections | 129 |
-| 所有参数到1 | false |
-| 最终无offset原KKT复读 | false |
-| 已完成当前根/angles solved | 0 / 0 |
-| root failure | 1 |
-| KKT角求值 | 34312 |
-| KKT matrix角求值 | 3176 |
-| 9×9求解角尝试 | 2828 |
-| 隐式矩阵角行 | 28584 |
-| metric/restoration/各自accepted | 全0 |
+|stop|actual_initial_zero_closure_field_read_failed|
+|failure reason|Continuation step exhausted before the original endpoint equation was reached|
+|最后已接受延拓参数min/max|0.964003324508667 / 0.9640998840332031|
+|continuation rejections|129|
+|所有参数到1|false|
+|最终无offset原KKT复读|false|
+|已完成当前根/angles solved|0 / 0|
+|root failure|1|
+|KKT角求值|34312|
+|KKT matrix角求值|3176|
+|9×9求解角尝试|2828|
+|隐式矩阵角行|28584|
+|metric/restoration/各自accepted|全0|
 
 初/末Phi、metric max、真几何g、末mu及初/末bundle均null。不能把当前root_count=0说成没有做Newton；上表记录了完整实际工作。也不能将本次未达1的shiftedKKT残差与其他初点/另一控制族残差相减作为metric改善。
 
@@ -40,18 +40,18 @@ Q采用新reference完整绑定，当前definition身份`976f9ad62cb67e36a7aa9c8
 
 14的完整b3d纯入口读取原report已有矩阵和同点状态，不重新F/J/端点求解。report_validated、all_saved_processed、all_diagnostics_available均true；8角，saved_matrices=129、failed_stages=129、failed_stages_without_matrix=0。每矩阵先核同当前完整点、角、当次延拓参数、own state和shifted残差；不得用另一accepted状态的J冒同点矩阵。
 
-| 实际诊断 | 值 |
+|实际诊断|值|
 |---|---|
-| A数值满行秩样本 | 129 |
-| A数值秩亏样本 | 0 |
-| K数值秩亏样本 | 0 |
-| A满秩而K数值奇异样本 | 0 |
-| reduced L存在负值样本 | 0 |
-| 全样本最小A奇异值 | 0.0025739319291210355 |
-| 全样本最小K奇异值 | 2.2749536871283423e−7 |
-| 全样本最大A条件数 | 426.37913026222094 |
-| 全样本最大K条件数 | 2745832936.7208977 |
-| reduced L最小特征值及最小绝对值 | 0.9814656626131569 |
+|A数值满行秩样本|129|
+|A数值秩亏样本|0|
+|K数值秩亏样本|0|
+|A满秩而K数值奇异样本|0|
+|reduced L存在负值样本|0|
+|全样本最小A奇异值|0.0025739319291210355|
+|全样本最小K奇异值|2.2749536871283423e−7|
+|全样本最大A条件数|426.37913026222094|
+|全样本最大K条件数|2745832936.7208977|
+|reduced L最小特征值及最小绝对值|0.9814656626131569|
 
 完整数值行摘要`941c29ec607978173cd76014ca60b969b6137315f216a70d46fb2eb56f388c5e`。这是明确SVD阈值惯例下的数值诊断，不是精确rank证书。A与K、以及ker(A)上的对称化L须分开讨论；大K条件数不等于已证端点Jacobian秩亏，也没有从上述样本证明全域或连续可达性。
 
@@ -61,7 +61,7 @@ Q采用新reference完整绑定，当前definition身份`976f9ad62cb67e36a7aa9c8
 
 ## 4. 全部实际来源和输出
 
-| 角色 | 完整身份 |
+|角色|完整身份|
 |---|---|
 | 科学12 source commit | `4775dd9a8e8d351ea94be0e39d2c683dfb572829` |
 | launcher | `da41136c61e333cf4835e7209565b5502deac8d2a6bcc91d6cc4a863c2228953` |

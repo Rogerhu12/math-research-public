@@ -23,12 +23,12 @@
 
 新schema如下：
 
-| 记录 | schema |
+|记录|schema|
 |---|---|
-| operator launcher | native-persistent128-qualified-JSON-and-statistics-contracted-trace-components-launch-v2 |
-| strict launcher | literal-root-field-certificate-qualified-JSON-and-statistics-launch-v2 |
-| 资格化生命周期事件 | native128-explicit-JSON-and-statistics-qualification-v2 |
-| compiler input binding | native128-explicit-JSON-and-statistics-compiler-input-v2 |
+|operator launcher|native-persistent128-qualified-JSON-and-statistics-contracted-trace-components-launch-v2|
+|strict launcher|literal-root-field-certificate-qualified-JSON-and-statistics-launch-v2|
+|资格化生命周期事件|native128-explicit-JSON-and-statistics-qualification-v2|
+|compiler input binding|native128-explicit-JSON-and-statistics-compiler-input-v2|
 
 编排需把实际执行的文件名、SHA及所读schema诚实更新，不能以旧e609身份解释新执行。父150/152仍是原运行证据，不被重标为v2运行。root预留160为完整152责任继任，161为所选字段230列严格消费继任；当前源本身不选择未来run、状态、参数或接受锚。
 
@@ -36,13 +36,13 @@
 
 下表原源均从公开提交d1d4c01a283d20a1d20131ece43cdcfb05ce757d逐字取得，完整路径前缀为topics/visible-flex-larger-amplitude/computations/。v2从这些原始未资格化源生成临时副本；不是从失败的::quoted副本再修补。
 
-| 文件 | 原完整SHA256 | quoted调用计数 | v2临时文件字节数 / 完整SHA256 |
+|文件|原完整SHA256|quoted调用计数|v2临时文件字节数 / 完整SHA256|
 |---|---|---:|---|
-| geometry_20261115_native_operator_trace128.hpp | 950e1810106f2d268dd87da89be9c042ad3d3a014ea25e7c688701d731a3ddb0 | 12 | 24653 / 4610e1e851a1f3b51f829355f08ef4555d1dc212b61f193db2edce5bb2a13435 |
-| geometry_20261115_native_operator_stage128.cpp | 86782f8038e57bd87f578ca8a4b48640514ce36e8b11de4df172b20bd10d2926 | 9 | 10747 / 2f45f84a462e0ee9f9613344994ca3117ffac0bab664c141b24e02b44ea753f8 |
-| geometry_20261115_native_boundary128.cpp | c218f12850e513cc58151e679c26de038f37b105dd187696e6f785ec4667fe96 | 4 | 12505 / 37f6aab4604d6c39069486527eacda8c599c69ab496dadbbc74e92175fcd17ff |
-| geometry_20261115_native_physical_final128.cpp | a0904ea0ea632da9e9c58f7b75b5ce2440a89e7b54916f44bfc84a27905b8415 | 49 | 18202 / ecf14bf4d5cfd7a9f7796d0fa513822a05ca6cdc5a3ecc291859cff58a91b265 |
-| geometry_20261115_literal_root_field_tape128.cpp | 2aa2ad6737ca16854350967bddf49846e345ba5195d799d21dcc40a870c925bb | 2 | 13519 / af2f46fd754ab4282e0e79500c5a19122c30e6a352145b9bef2f686ef2d10a34 |
+|geometry_20261115_native_operator_trace128.hpp|950e1810106f2d268dd87da89be9c042ad3d3a014ea25e7c688701d731a3ddb0|12|24653 / 4610e1e851a1f3b51f829355f08ef4555d1dc212b61f193db2edce5bb2a13435|
+|geometry_20261115_native_operator_stage128.cpp|86782f8038e57bd87f578ca8a4b48640514ce36e8b11de4df172b20bd10d2926|9|10747 / 2f45f84a462e0ee9f9613344994ca3117ffac0bab664c141b24e02b44ea753f8|
+|geometry_20261115_native_boundary128.cpp|c218f12850e513cc58151e679c26de038f37b105dd187696e6f785ec4667fe96|4|12505 / 37f6aab4604d6c39069486527eacda8c599c69ab496dadbbc74e92175fcd17ff|
+|geometry_20261115_native_physical_final128.cpp|a0904ea0ea632da9e9c58f7b75b5ce2440a89e7b54916f44bfc84a27905b8415|49|18202 / ecf14bf4d5cfd7a9f7796d0fa513822a05ca6cdc5a3ecc291859cff58a91b265|
+|geometry_20261115_literal_root_field_tape128.cpp|2aa2ad6737ca16854350967bddf49846e345ba5195d799d21dcc40a870c925bb|2|13519 / af2f46fd754ab4282e0e79500c5a19122c30e6a352145b9bef2f686ef2d10a34|
 
 所有quoted调用先执行同一精确替换，原次数必须等于表中计数，原文不得已有新token。然后只执行以下显式变换：
 

@@ -117,13 +117,13 @@ $$\sigma_{\rm new799}\ge0.3520579500410698.$$
 
 连同复用123胞和两帽，完整共同结果为
 
-| 全体量 | 向外结果 |
+|全体量|向外结果|
 |---|---:|
-| 正支撑 | 0.0013451648852334343 |
-| 带面法线长度 | 0.08090829883612119 |
-| 核心rho | 0.16574514795307824 |
-| 两帽支撑 | 0.46956242842248536 |
-| 未付胞 | 0 |
+|正支撑|0.0013451648852334343|
+|带面法线长度|0.08090829883612119|
+|核心rho|0.16574514795307824|
+|两帽支撑|0.46956242842248536|
+|未付胞|0|
 
 这个首次合并报告明确 complete_scope=true、all_covered_cells_paid=true、embedding_certified=true，同时 curvature_or_reach_certified=false、metric_certified=false。它已经完成正性，但其很小的支撑数尚不足后续reach预算。
 
@@ -195,19 +195,19 @@ $$D_{\rm marked}\le4.125843488,\qquad
 新小源 scripts/resume_20261120/fullclosed_C1_support_transfer_angles.py，11156字节，SHA256
 2df727509871b604e8c359fb78484f88eb513372c8ca78eb7da8e9cd174b058b。
 
-| 依赖/新报告 | SHA256 |
+|依赖/新报告|SHA256|
 |---|---|
-| R665原C1源 | ec21d8575ad2d121d04beaa2b7ebc1902c0b7604c0dfaf8777610ad27f616200 |
-| R662原差界reader | f3b5acf135589c2ad6f10c80bebf7dfdf919350d4b06e9dbb764ba2a2ca0ade0 |
-| R656完整几何源 | 2a8d09fd1c85e96a9167b705c0fe77a9107bfe935928ceb914c271ffc5c17377 |
-| 严格区间/三角核 | f512c96cbc1fb3896fc144c5e9d8d29aaa80e321d08d9cdbf1745beb54a5c57d |
-| 同Hold准确节点报告 | fc52830031f1fa6ba7e00788d164cefdb88188fc35a56f8dcbab1b1b94012692 |
-| 旧0241完整第一jet证书 | 2bfe3a6e4371473e5b54e6b229a28facb2d9fba88e855d518287a5b780637125 |
-| 新833角补界报告 | a9df760af482a12abaa744de5a44b3b0e6ddda70e49d73701e3e5ba91cdc8a84 |
-| 新完整799补界合并报告 | 871484e7e64e2fb9e24c4d0796227f2c06f40969a7490aa418f096da15d54859 |
-| 新50胞预算补界报告 | 611d1088c4a973ca4935b6c9becc4d26f43c039124155aaa80ae2588fc556738 |
-| 077全非平面系数报告 | e3dbd25f0d0ca3ce9b1b2a2db563a74b3a6291f0fa0ef4b09cb0bbd7649ab2f6 |
-| 已刊非平面完整Fraction源 | 43d1ac2351def55be984113726d5a22b9d483baa715fb4f5a653b2b83173f268 |
+|R665原C1源|ec21d8575ad2d121d04beaa2b7ebc1902c0b7604c0dfaf8777610ad27f616200|
+|R662原差界reader|f3b5acf135589c2ad6f10c80bebf7dfdf919350d4b06e9dbb764ba2a2ca0ade0|
+|R656完整几何源|2a8d09fd1c85e96a9167b705c0fe77a9107bfe935928ceb914c271ffc5c17377|
+|严格区间/三角核|f512c96cbc1fb3896fc144c5e9d8d29aaa80e321d08d9cdbf1745beb54a5c57d|
+|同Hold准确节点报告|fc52830031f1fa6ba7e00788d164cefdb88188fc35a56f8dcbab1b1b94012692|
+|旧0241完整第一jet证书|2bfe3a6e4371473e5b54e6b229a28facb2d9fba88e855d518287a5b780637125|
+|新833角补界报告|a9df760af482a12abaa744de5a44b3b0e6ddda70e49d73701e3e5ba91cdc8a84|
+|新完整799补界合并报告|871484e7e64e2fb9e24c4d0796227f2c06f40969a7490aa418f096da15d54859|
+|新50胞预算补界报告|611d1088c4a973ca4935b6c9becc4d26f43c039124155aaa80ae2588fc556738|
+|077全非平面系数报告|e3dbd25f0d0ca3ce9b1b2a2db563a74b3a6291f0fa0ef4b09cb0bbd7649ab2f6|
+|已刊非平面完整Fraction源|43d1ac2351def55be984113726d5a22b9d483baa715fb4f5a653b2b83173f268|
 
 全部向外运算模型和准确字段身份沿R665。逐胞raw只留scratch；完整小源、全部参数和父链足以复算。令topic为本课题、work为仓库外重建目录：
 

@@ -123,22 +123,22 @@ helper 从正常模型完成后的原斜率判别开始，整个20档实回溯�
 
 ## 5. 明确预算与单批语义
 
-| 项目 | 本次值/责任 |
+|项目|本次值/责任|
 |---|---|
-| 科学 child | 最多1个，每个原8方向 |
+|科学 child|最多1个，每个原8方向|
 | 外回溯 | 每方向20档，原 $2^{-j}$ 顺序 |
-| normal | 每外候选12次，每次20档 |
+|normal|每外候选12次，每次20档|
 | normal 目标 | 原绝对 $10^{-8}$，不是外门 |
 | 原 full3 candidate 阈值 | $10^{-8}$，不替原 BVP 接受 |
 | 初半径 | 实际142末值 `1.9073486328125e-7` |
-| 原外层新增complex上界 | 8×(9基底+1实际方向)=80 |
-| 本次normal新增complex上界 | 8×20×12×2=3840 |
-| 原fresh normal9J上界 | 1920次，原J自身complex调用不计入新增2P计数 |
-| 原seed/normal实候选上界 | 38560，未删减 |
-| 其它原工作 | 初末FD/description/域/圆/112等另按原程序 |
-| wrapper资源预算 | 3600秒，只在完整批之间检查；不截一批的原科学预算 |
-| Actions science / compute job | 原75 / 90分钟 |
-| report job | 原10分钟 |
+|原外层新增complex上界|8×(9基底+1实际方向)=80|
+|本次normal新增complex上界|8×20×12×2=3840|
+|原fresh normal9J上界|1920次，原J自身complex调用不计入新增2P计数|
+|原seed/normal实候选上界|38560，未删减|
+|其它原工作|初末FD/description/域/圆/112等另按原程序|
+|wrapper资源预算|3600秒，只在完整批之间检查；不截一批的原科学预算|
+|Actions science / compute job|原75 / 90分钟|
+|report job|原10分钟|
 
 probe失败可能只完成第一列；实际调用数和未返回记录照实保存，不以预算上界代替实际。资源中断、规则变化、未完成readout、零接受、非budget数学停止各按原 wrapper 记录。原 `original_stop`、`science_argv` 与 `genuine_next_recipe` 源码逐字保留。单批上限不强迫其完成8方向，也不会把零接受改成成功继续。
 
@@ -146,7 +146,7 @@ probe失败可能只完成第一列；实际调用数和未返回记录照实保
 
 四数学输入仍是第142轮的原字节：
 
-| 输入 | bytes | SHA256 |
+|输入|bytes|SHA256|
 |---|---:|---|
 | accepted | 2614352 | `b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff` |
 | prepared | 4220043 | `0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714` |
@@ -194,7 +194,7 @@ wrapper再调用新producer的原四输入、显式recipe及其SHA、实际半�
 
 ## 8. 冻结文件与完整差异
 
-| role | 文件 | bytes | SHA256 |
+|role|文件|bytes|SHA256|
 |---|---|---:|---|
 | helper | `geometry_20261115_nine_control_direct_normal_full_merit_candidate.py` | 24043 | `485e5fd8b71bce6365084cca518a2b42e2e58d302933bd868c38995b59ad6a55` |
 | producer | `geometry_20261115_small_core_nine_control_direct_normal_response_recipe.py` | 51746 | `c717bafb95854bef7b60048a8194b9949a30fbff29bc5e1eee8a0dbb25cf233b` |
@@ -208,7 +208,7 @@ wrapper再调用新producer的原四输入、显式recipe及其SHA、实际半�
 
 以下差异是每个新文件相对真实基线的**完整文本差异**：helper对R29919265B/d4c9，其他对第142轮冻结文件。既有93+5pins及全部4inputs的相等检查只比较原字符串/JSON身份。
 
-| 差异 | bytes | SHA256 | 未引用Git blob |
+|差异|bytes|SHA256|未引用Git blob|
 |---|---:|---|---|
 | helper | 9322 | `aa726b9093e73536e8dc795e3309b6003e0225a859a90ae46e88e8ec31e0fe39` | `f296d8f5f91b6b915a8498fc410548a54ab5ad9f` |
 | producer | 14850 | `85e2cf1d1df2d04ce82d4389d47e70f9b842f45ee57df54fff569e058d25d661` | `dc8dc85901895022a013baf0b739531331dd9365` |

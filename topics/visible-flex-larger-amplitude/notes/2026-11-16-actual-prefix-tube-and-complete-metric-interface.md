@@ -6,12 +6,12 @@
 
 ## 1. 正式三个运行件与一件生成输出
 
-| 类别 | topic 内相对路径 | bytes | SHA256 |
+|类别|topic 内相对路径|bytes|SHA256|
 |---|---|---:|---|
-| 实际 tube helper | computations/geometry_20261116_actual_prefix_coefficient_tube_majorants.py | 24412 | 81d33e7135eeba50b7d0b372d82cbcd656f0da34cf3f2691792f865e2dada96b |
-| 单 view metadata generator | computations/root_20261116_prefix_tube_metric_source_view.py | 8288 | a75c5d6028aa1899ce73ad887f7248b19f1024dad9555073118c8d2724b9fc4c |
-| 完整15替换计划 | computations/r553-prefix-tube-metric-source-plan.json | 11374 | 9003076a7ab95e6f9c5c2c059697d9bfbe475555b00253b3086ce852d3c3a32d |
-| Actions 生成，不另刊完整副本 | computations/geometry_20261116_prefix_tube_complete_metric_evidence.py | 68077 | a077da3833ce0f7844631441c235e123fcceab2a3a8e6a4638f6776a9ba4442f |
+|实际 tube helper|computations/geometry_20261116_actual_prefix_coefficient_tube_majorants.py|24412|81d33e7135eeba50b7d0b372d82cbcd656f0da34cf3f2691792f865e2dada96b|
+|单 view metadata generator|computations/root_20261116_prefix_tube_metric_source_view.py|8288|a75c5d6028aa1899ce73ad887f7248b19f1024dad9555073118c8d2724b9fc4c|
+|完整15替换计划|computations/r553-prefix-tube-metric-source-plan.json|11374|9003076a7ab95e6f9c5c2c059697d9bfbe475555b00253b3086ce852d3c3a32d|
+|Actions 生成，不另刊完整副本|computations/geometry_20261116_prefix_tube_complete_metric_evidence.py|68077|a077da3833ce0f7844631441c235e123fcceab2a3a8e6a4638f6776a9ba4442f|
 
 完整基线是已经真实生成的 geometry_20261116_recomputed_C_fixed_target_metric_evidence.py，
 65229B / 18a96d962da2fc3010e0b52144030a72e506bb6860fed7a953d94ac65b8e4a32。
@@ -23,21 +23,21 @@
 
 本次新 helper 直接消费两个已有来源：
 
-| 文件 | bytes | SHA256 | 真实作用 |
+|文件|bytes|SHA256|真实作用|
 |---|---:|---|---|
-| geometry_20261116_finite_frenet_tube_residual_majorants.py | 18782 | 4217bf9a30ade1934c473146131067de2ff778ea62bc0b7811b55356a7cd71ad | 原全频 synthesis 与四块 finite_rhs_majorants |
-| geometry_20261115_shared_active_interval_balls.py | 33310 | 675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b | 当前 bound method 的完整准确 prefix coefficient 实现 |
+|geometry_20261116_finite_frenet_tube_residual_majorants.py|18782|4217bf9a30ade1934c473146131067de2ff778ea62bc0b7811b55356a7cd71ad|原全频 synthesis 与四块 finite_rhs_majorants|
+|geometry_20261115_shared_active_interval_balls.py|33310|675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b|当前 bound method 的完整准确 prefix coefficient 实现|
 
 这两原源不改。实际 coefficient 方法必须由其真正 defining module 提供，文件在实际 computations，完整 SHA 等于原675。此处不用“第一个同路径 module”猜类身份，也不通过修改 __module__ 或 source label 接另一实现。
 
 原 R504 evidence 的所有依赖及四个 family 登记保持原值：
 
-| family | 实际 metric loader | SHA256 |
+|family|实际 metric loader|SHA256|
 |---|---|---|
-| original112 | geometry_20261115_current_C_ten_live_query_complete_metric.py | 77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892 |
-| resolution112 | geometry_20261116_current_C_resolution_live_query_complete_metric.py | fd263af28a7d55a7246a49283d367e420786f48f16556dd5a7d61406b1c8459b |
-| completeM | geometry_20261116_current_C_M_live_query_complete_metric.py | fc35c6408aacbf2131a89fbac37ca4ae98c1665d9fbdc4ba78a50a43ca7f3a47 |
-| incrementalM | geometry_20261116_current_C_incremental_M_live_query_complete_metric.py | 2592d09e9dc471679d4e6d8588a409c3a180132b3b478fc47fbeb1a9d91886f8 |
+|original112|geometry_20261115_current_C_ten_live_query_complete_metric.py|77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892|
+|resolution112|geometry_20261116_current_C_resolution_live_query_complete_metric.py|fd263af28a7d55a7246a49283d367e420786f48f16556dd5a7d61406b1c8459b|
+|completeM|geometry_20261116_current_C_M_live_query_complete_metric.py|fc35c6408aacbf2131a89fbac37ca4ae98c1665d9fbdc4ba78a50a43ca7f3a47|
+|incrementalM|geometry_20261116_current_C_incremental_M_live_query_complete_metric.py|2592d09e9dc471679d4e6d8588a409c3a180132b3b478fc47fbeb1a9d91886f8|
 
 同一 C 的 prefix range 仍用 R492 bridge06656a5e、R483 coast3730c62b；tail live provider仍为 R5002ab6b97f，材料为 R46450bf2d04。原实际 checkpoint、DAG、十词、全C/root、第一材料 A/B、完整帽和 cuff/patch来源照原 loader 支付。
 
@@ -94,15 +94,15 @@ python -u "$COMP/geometry_20261116_prefix_tube_complete_metric_evidence.py" \
 
 schema分别为：
 
-| 用途 | 字面 schema |
+|用途|字面 schema|
 |---|---|
-| measure结果 | R553-same-target-prefix-tube-and-complete-metric-evidence-v1 |
-| measure输入 | R553-same-target-prefix-tube-and-complete-metric-evidence-v1-measure-input-v1 |
-| compare结果 | R553-same-target-prefix-tube-and-complete-metric-evidence-v1-actual-series-v1 |
-| compare输入 | R553-same-target-prefix-tube-and-complete-metric-evidence-v1-compare-input-v1 |
-| helper | R553-actual-complete-prefix-coefficient-tube-majorants-v1 |
-| helper逐cell | R553-actual-complete-prefix-coefficient-tube-majorants-v1-cell |
-| helper必要摘要 | R553-actual-complete-prefix-coefficient-tube-majorants-v1-necessary |
+|measure结果|R553-same-target-prefix-tube-and-complete-metric-evidence-v1|
+|measure输入|R553-same-target-prefix-tube-and-complete-metric-evidence-v1-measure-input-v1|
+|compare结果|R553-same-target-prefix-tube-and-complete-metric-evidence-v1-actual-series-v1|
+|compare输入|R553-same-target-prefix-tube-and-complete-metric-evidence-v1-compare-input-v1|
+|helper|R553-actual-complete-prefix-coefficient-tube-majorants-v1|
+|helper逐cell|R553-actual-complete-prefix-coefficient-tube-majorants-v1-cell|
+|helper必要摘要|R553-actual-complete-prefix-coefficient-tube-majorants-v1-necessary|
 
 measure/compare/readback 的正文 frame统一为：
 

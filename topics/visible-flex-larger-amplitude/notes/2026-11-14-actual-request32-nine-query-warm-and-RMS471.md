@@ -15,13 +15,13 @@ new nonzero height was not evaluated.
 
 ## 1. Actual identity and same-parent comparison
 
-| Identity | Actual value |
-| --- | --- |
+|Identity|Actual value|
+|---|---|
 | Public run | `43614990381` |
 | Job | `132508019098`, `Mainline mixedquery` |
 | Source commit | `4dce418073cf3152a0c33337e103bb746f485c76` |
 | Artifact | `14122645137`, `visible-mainline-mixedquery-43614990381-1` |
-| ZIP | 175,987,792 bytes |
+|ZIP|175,987,792 bytes|
 | ZIP SHA256 | `bfd165666b043107bda597d5e31f4cf6122716a16ac3d8a2a20cc3fe3a80c0e1` |
 | Actual request29 parent warm SHA256 | `f2e999e7c61d28683dc09adf387e0867b2dd36d271ebe0433fafbec68466fbd9` |
 | New warm | `mixed-query-warm/warm-001.json.gz`, 4,723,774 bytes |
@@ -68,8 +68,8 @@ The midpoint bases are the original `state.middle[j]` and
 collocation midpoint formula have maximum difference exactly zero.
 The original midpoint stations and base beta-squared minima are
 
-| Interval | Actual midpoint station | Base minimum beta-squared |
-| --- | --- | --- |
+|Interval|Actual midpoint station|Base minimum beta-squared|
+|---|---|---|
 | `473` | `1.2018391887397941` | `0.3950944947261622` |
 | `477` | `1.212238432246558` | `0.8971438792786968` |
 
@@ -120,8 +120,8 @@ endpoint, with parameter1 and no further repair. Its selected
 diagnostics, alongside the actually selected seven-query C direction,
 are:
 
-| Quantity on the common initial model | Request30 seven-query C | Request32 nine-query C |
-| --- | --- | --- |
+|Quantity on the common initial model|Request30 seven-query C|Request32 nine-query C|
+|---|---|---|
 | Actual model derivative | `-0.7397834189900147` | `-0.6739924145916285` |
 | Damped model decrease | `0.4673643909042686` | `0.4211797011629792` |
 | Squared weighted A-action | `0.2573680916004568` | `0.2261859872894287` |
@@ -142,8 +142,8 @@ complete-QP optimum or small full-model KKT residual is claimed.
 All nine trial states had finite original nodal RHS values. The
 original midpoint and complete RMS outcomes were:
 
-| Alpha | Original bad midpoint RHS indices | Later original check |
-| --- | --- | --- |
+|Alpha|Original bad midpoint RHS indices|Later original check|
+|---|---|---|
 | `1` | `475,476,477` | Rejected |
 | `1/2` | `471,472,475,477` | Rejected |
 | `1/4` | `472,473` | Rejected |
@@ -173,8 +173,8 @@ collocation midpoints, positive margins on all nine selected grids and
 actual decreasing merit. All four fail the actual original left RMS
 query at interval471:
 
-| Alpha | Actual merit decrease | Actual-to-predicted ratio | RMS471 minimum beta-squared | Reported phi |
-| --- | --- | --- | --- | --- |
+|Alpha|Actual merit decrease|Actual-to-predicted ratio|RMS471 minimum beta-squared|Reported phi|
+|---|---|---|---|---|
 | `1/16` | `0.041747337491436554` | `1.0015493477747992` | `-0.20291673070373073` | `3.074097498922825` |
 | `1/32` | `0.02096084071710891` | `1.0004305180875575` | `-0.199633162385783` | `0` |
 | `1/64` | `0.01050512132824366` | `1.0001523721825` | `-0.09908776024422572` | `0` |
@@ -296,8 +296,8 @@ geometry_20261114_mixed_query_projection_response.py
 
 Under the artifact root, key actual files are:
 
-| Relative path | SHA256 |
-| --- | --- |
+|Relative path|SHA256|
+|---|---|
 | `mixed-query-warm/driver-status.json` | `a6224f936f261168ef05a3b51fa3b1318b6d25eacf6653c412d2c33a8731d56e` |
 | `mixed-query-warm/optimization-intent.json` | `53ea9a59bf2a5206d540281654164e63dbcdb850c0a8e0077d80ffcb68ef5621` |
 | `mixed-query-warm/model-000.json` | `96f1ba51b894724d4f82c7b0815a56b0fbfd8cba4866b2e5596323de9d3ff7a6` |

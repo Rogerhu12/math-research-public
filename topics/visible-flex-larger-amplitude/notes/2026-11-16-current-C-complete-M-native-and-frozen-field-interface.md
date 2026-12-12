@@ -24,20 +24,20 @@ The old original193 and joint203 source families remain identifiable. Genuine R4
 
 For declared finite M, physical coefficients are ordered as complete r_0,...,r_M, t_1,...,t_M, z_0,...,z_M. The physical size is n=3M+2. The next M augmented rows carry the complete constant core. With k active design variables the dimension is 4M+2+k.
 
-| Object | Actual dimension |
-| --- | --- |
-| Frozen ten-parameter BVP | 4M+2, k=K=0, T=M |
-| Complete physical trace | 3M+2 |
-| Complete constant core | M |
-| Separated left/right frozen boundary | 3M+2 / M |
-| Native shape at each shooting node | 2M |
-| Native RK state with both means | 2M+2 |
-| Root multipliers and Gram side | 2M+1 |
-| Native nodes and stages | 577 nodes / 576 stages |
-| General physical-far boundary matrix | M by 2M |
-| Full native cut/stage/far system | 1154M rows and 1154M unknowns |
-| Complete endpoint response | (3M+2) by M |
-| Complete sensitivity right-hand sides | M |
+|Object|Actual dimension|
+|---|---|
+|Frozen ten-parameter BVP|4M+2, k=K=0, T=M|
+|Complete physical trace|3M+2|
+|Complete constant core|M|
+|Separated left/right frozen boundary|3M+2 / M|
+|Native shape at each shooting node|2M|
+|Native RK state with both means|2M+2|
+|Root multipliers and Gram side|2M+1|
+|Native nodes and stages|577 nodes / 576 stages|
+|General physical-far boundary matrix|M by 2M|
+|Full native cut/stage/far system|1154M rows and 1154M unknowns|
+|Complete endpoint response|(3M+2) by M|
+|Complete sensitivity right-hand sides|M|
 
 The independent profile supports the original zero-active or three-active views, but this implemented successor driver chooses the actual all-ten-frozen view. It does not obtain a square problem by relabelling a rectangular design search.
 
@@ -190,8 +190,8 @@ The first eight runtime sources derive from the actual fixed112 current-C joint 
 
 The direct native source dictionary includes every retained old native pin plus the explicit new complete-M sources. The full driver additionally uses the original193 runtime closure and every actual new profile/utility/checkpoint/hook dependency. These are real filename/SHA bindings; the original worker is an ancestor, not a current new-M result.
 
-| Role | New basename | Bytes | SHA256 |
-| --- | --- | ---: | --- |
+|Role|New basename|Bytes|SHA256|
+|---|---|---:|---|
 | native | `geometry_20261116_current_C_M_general_robin_native.mjs` | 24496 | `fb951f3688673a01b698bb7c606d6a854c061816e139bae55e51a176b4439f8c` |
 | bridge | `geometry_20261116_current_C_M_synchronous_linear_bridge.mjs` | 20453 | `8f189c095ec5bfbc3c323e2421cd98f931931334603ec902a94a75a60a3854de` |
 | linear | `exact_20261116_current_C_M_general_robin_chain.py` | 29831 | `d4f6d4ffa7f54c38fb251ed72ef7d5bcdd8c5371c99506b0b8d98095506c3737` |

@@ -56,16 +56,16 @@ There is no division by its curvature on any flat panel or other straight arc. T
 
 Run 48774044040 used the two separate parameter words below. Each word starts from the genuine raised mouths. The real radial and angular parameters of the preliminary shoulder are deformed on tensor-product splines and real Fourier modes. The radius is measured from the same origin on all pieces. The corrected angle is recomputed from each actual latitude length. Quadrature and finite differencing of an independently inverted, positive angular clock additionally test the actual three Cartesian dot products at 25 locations. Those readbacks can have a nonzero third defect even though the analytical clock enforces that row exactly. The frozen executable and its matched library versions are contained in the tracked workflow [raised folded clock](../../../.github/workflows/larger-6b811939-raised-folded-disk-and-latitude-clock.yml). Its reconstruction step extracts the upstream functions from the named immutable revisions, verifies the source bytes, and writes the literal 10,891-byte file $\mathtt{raised\_clock.py}$ before execution.
 
-| Parameter word and job | Iterations in the two stages | Maximum true collar jet discrepancy | Independent three-row readback, final stage | Fine curvature maximum, final stage | Fine support minimum, final stage |
-| --- | ---: | ---: | --- | ---: | ---: |
+|Parameter word and job|Iterations in the two stages|Maximum true collar jet discrepancy|Independent three-row readback, final stage|Fine curvature maximum, final stage|Fine support minimum, final stage|
+|---|---:|---:|---|---:|---:|
 | broad, 149945204676 | 70 and 70 | $3.13\cdot10^{-13}$ | $.24551,\ .23935,\ .09563$ | $50.97$ | $-2.0463$ |
 | resolved, 149945205003 | 85 and 85 | $7.11\cdot10^{-13}$ | $.49333,\ .16422,\ .03740$ | $56.07$ | $-1.3796$ |
 
 Both words exhausted both original iteration limits. The first stages already returned independent three-row maxima of $.31025$ and $.35594$. In the last stages the near-interface and micro-angular fine-grid formula gave meridional/mixed defects above $3.15/.464$ and $3.11/.357$, respectively. In each case the finite arc-length clock stayed locally monotone on the audit grid. Neither fit supplied a complete target. The controls also lost the positive support present in the initial seed, whose two fine-grid curvature maxima were already above $13.52$.
 
-| Job | Output | Bytes | SHA-256 |
-| --- | --- | ---: | --- |
-| 149945204676 | raised-clock.json | 1451 | 2aa7085ec8b2a04020b04332f27050b9886b0ea9bc25447b52ba51aadfd62ff0 |
-| 149945204676 | raised-clock.npz | 1783 | 8b612fa586ec11eaf9db8cd62c3c1cd9ef93e7f97ad7c9d13bc941896636e1a9 |
-| 149945205003 | raised-clock.json | 1455 | 557fa710fd5de1d6369f96dc47aae3ec1f6b59e4fb6928adf5927259fc0f45c8 |
-| 149945205003 | raised-clock.npz | 3643 | 2ab0a3927b3e9b1e2ef629f77332c65f9e2d024ae1167a4394c241a071e5ff86 |
+|Job|Output|Bytes|SHA-256|
+|---|---|---:|---|
+|149945204676|raised-clock.json|1451|2aa7085ec8b2a04020b04332f27050b9886b0ea9bc25447b52ba51aadfd62ff0|
+|149945204676|raised-clock.npz|1783|8b612fa586ec11eaf9db8cd62c3c1cd9ef93e7f97ad7c9d13bc941896636e1a9|
+|149945205003|raised-clock.json|1455|557fa710fd5de1d6369f96dc47aae3ec1f6b59e4fb6928adf5927259fc0f45c8|
+|149945205003|raised-clock.npz|3643|2ab0a3927b3e9b1e2ef629f77332c65f9e2d024ae1167a4394c241a071e5ff86|

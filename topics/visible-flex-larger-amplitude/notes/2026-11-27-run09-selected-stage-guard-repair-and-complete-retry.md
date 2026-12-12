@@ -54,12 +54,12 @@ The other adjacent-policy guard, requiring retention of the original active resi
 
 The following complete files have new basenames. The original files are not edited.
 
-| Role and new basename | Bytes | SHA256 | Unreferenced Git blob |
+|Role and new basename|Bytes|SHA256|Unreferenced Git blob|
 |---|---:|---|---|
-| geometry: so3_run09_public_reference_analytic_frame_geometry_v2.py | 68903 | e89dcfa368da67d6522a9df7dd5b49e58915db89bbc8152e15bc0a7a7c557a13 | 6d3ddb2f52fc19b60566a567a3b5e2e747887b8a |
-| driver: fullclosed_run09_public_reference_analytic_frame_so3_qp_v2.py | 80726 | ff5444af4c31869a1a4d7b87cb4912f2d025b8da5ee90922924c3542ff6f0dd5 | eab240470226ff883e618281c3d23be6ccc3b686 |
-| launcher: launch_run09_public_reference_analytic_frame_actions_v2.py | 21359 | c1888457b67c85185aebe6c91d2bd4942ccc2d2074407e17f7f54a2825927d23 | 029e86780126fdbfb19daf42bc63f6191465e432 |
-| reader: read_run09_public_reference_analytic_frame_so3_report_v2.py | 97351 | aee22caf8dc3e544cd0d7a5e80e6475608dc397a4c2aa1095c0adb72238f0b32 | ee2e71bddb759a659c683cdb4871d06cbb39aa4b |
+|geometry: so3_run09_public_reference_analytic_frame_geometry_v2.py|68903|e89dcfa368da67d6522a9df7dd5b49e58915db89bbc8152e15bc0a7a7c557a13|6d3ddb2f52fc19b60566a567a3b5e2e747887b8a|
+|driver: fullclosed_run09_public_reference_analytic_frame_so3_qp_v2.py|80726|ff5444af4c31869a1a4d7b87cb4912f2d025b8da5ee90922924c3542ff6f0dd5|eab240470226ff883e618281c3d23be6ccc3b686|
+|launcher: launch_run09_public_reference_analytic_frame_actions_v2.py|21359|c1888457b67c85185aebe6c91d2bd4942ccc2d2074407e17f7f54a2825927d23|029e86780126fdbfb19daf42bc63f6191465e432|
+|reader: read_run09_public_reference_analytic_frame_so3_report_v2.py|97351|aee22caf8dc3e544cd0d7a5e80e6475608dc397a4c2aa1095c0adb72238f0b32|ee2e71bddb759a659c683cdb4871d06cbb39aa4b|
 
 All four files are below 100,000 bytes and are available as complete text.
 
@@ -67,19 +67,19 @@ The geometry body changes exactly one literal string. The driver changes exactly
 
 The complete selected-stage source repair does not change any mathematical operator. In particular, these actual bound sources remain unchanged:
 
-| Role | SHA256 |
+|Role|SHA256|
 |---|---|
-| Complete normal operator | 3d8d3ed8f2a21db5731fec87115546502a49b701f7344328e8e36396cba52dbc |
-| Analytic six-control frame | 4ed6dfb93bb15b864d79c227b852421bc69b888a32923b98a21fe816da5be3d8 |
-| Analytic local J3 | 894efd3b277b8a8c1fbd4abcd68b573fb09ee10a706a90ded7b2e1894fe3b866 |
-| C1 reuse | f1c74928089b60fb8f5350084ace0805fa956f4b06ac0de3f6a11357dd1aa2fb |
-| Detached stage matrices | fa06705ebe19153edf455151a19c4217e42b8ab81ae3ffa4c1815701ec135255 |
-| Adjacent angular matrices | 3788b809c986668042e1c02f927afb85bf45434c4ff69607f9aaa2e2bf142695 |
-| Reference calibration | fe422dbf2eac68bbc4f54e8fe290ba0e5d1b7a080f12f1d148cffe834957dba0 |
-| Immutable existing root packets | 094ca6a87213a8677b46aa9b0ad4c5a4b12f8c4c80437d7b640c47f7793b40f0 |
-| Actual run09 memory | 2518133305275c070b5b0d46774baf92ce28634c7d71486c1a6c22c0e296e7fb |
-| Actual run09 input binding | 15f6393acb1f069e3c5dee62708f9350b3e329b877b19fc8a69868365a45a592 |
-| Actual run09 memory transfer | 6deeeaa1dcbbb0fbfd968d0b31443798909536a55a7ea498f661e08496a27707 |
+|Complete normal operator|3d8d3ed8f2a21db5731fec87115546502a49b701f7344328e8e36396cba52dbc|
+|Analytic six-control frame|4ed6dfb93bb15b864d79c227b852421bc69b888a32923b98a21fe816da5be3d8|
+|Analytic local J3|894efd3b277b8a8c1fbd4abcd68b573fb09ee10a706a90ded7b2e1894fe3b866|
+|C1 reuse|f1c74928089b60fb8f5350084ace0805fa956f4b06ac0de3f6a11357dd1aa2fb|
+|Detached stage matrices|fa06705ebe19153edf455151a19c4217e42b8ab81ae3ffa4c1815701ec135255|
+|Adjacent angular matrices|3788b809c986668042e1c02f927afb85bf45434c4ff69607f9aaa2e2bf142695|
+|Reference calibration|fe422dbf2eac68bbc4f54e8fe290ba0e5d1b7a080f12f1d148cffe834957dba0|
+|Immutable existing root packets|094ca6a87213a8677b46aa9b0ad4c5a4b12f8c4c80437d7b640c47f7793b40f0|
+|Actual run09 memory|2518133305275c070b5b0d46774baf92ce28634c7d71486c1a6c22c0e296e7fb|
+|Actual run09 input binding|15f6393acb1f069e3c5dee62708f9350b3e329b877b19fc8a69868365a45a592|
+|Actual run09 memory transfer|6deeeaa1dcbbb0fbfd968d0b31443798909536a55a7ea498f661e08496a27707|
 
 The new driver still has all 58 complete source roles. Only its geometry role changes. The complete role-to-path/SHA table is retained in the ready file.
 

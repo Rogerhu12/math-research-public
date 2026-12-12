@@ -6,11 +6,11 @@ Public Actions run [46200027573, attempt 1](https://github.com/Rogerhu12/math-re
 
 In the table, the two stage Gram columns use the original stage diagnostics. The closure columns use the independent physical-coordinate measurements on the 69 terminal phases. All entries in the last five columns are maxima over the respective returned family. The finite Hausdorff lower entry is expressed in world length units. The contact column counts possible extra contacts from the finite triangle test.
 
-| Family | Level 2 stage Gram | Level 3 stage Gram | Closure Gram | Absolute principal curvature | Ordered inverse normal chord | Finite mesh Hausdorff lower | Possible extra contacts |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| derived-frame | 0.9782004301760945 | 1.2484414069220726 | 1.9873690742528916 | 1039.7350130564441 | 731.5107325912309 | 0.463008255252055 | 0 |
-| free-connection | 0.9958301359080708 | 1.2472350092627895 | 1.9864856054891087 | 1043.2053624941618 | 733.709127507724 | 0.46307885887762246 | 0 |
-| localized-connection | 1.3119246357122938 | 1.770738928476018 | 2.0527011043786216 | 2450.538296262923 | 2587.903529959661 | 0.4692352095553486 | 416 |
+|Family|Level 2 stage Gram|Level 3 stage Gram|Closure Gram|Absolute principal curvature|Ordered inverse normal chord|Finite mesh Hausdorff lower|Possible extra contacts|
+|---|---:|---:|---:|---:|---:|---:|---:|
+|derived-frame|0.9782004301760945|1.2484414069220726|1.9873690742528916|1039.7350130564441|731.5107325912309|0.463008255252055|0|
+|free-connection|0.9958301359080708|1.2472350092627895|1.9864856054891087|1043.2053624941618|733.709127507724|0.46307885887762246|0|
+|localized-connection|1.3119246357122938|1.770738928476018|2.0527011043786216|2450.538296262923|2587.903529959661|0.4692352095553486|416|
 
 For each family, the finest stage increased the Gram defect relative to level 2. The independent closure measurements exceeded the allowed relative Gram error of $10^{-6}$ in all three cases. Releasing the connection independently changed the closure error from 1.98737 to 1.98649. Localization produced 2.05270 and 416 possible extra contacts. The held-motion samples therefore do not give a solution of the simultaneous metric, reach and embedding problem. In particular, even the initial cross-section diameter $2A=0.18$ requires reach of at least $0.0054$. Each sampled maximum absolute curvature exceeds 1000, corresponding to a local reciprocal-curvature scale below $0.001$. These are numerical evaluations of the returned surfaces.
 
@@ -18,8 +18,8 @@ For each family, the finest stage increased the Gram defect relative to level 2.
 
 The terminal public note at commit `2d2ae64377182516628fe25e7c60bb93da1a76d2` is `notes/run66-halfturn-darboux-46200027573-1.json` (Git blob `a0c7e00f77de716a7702f13108fb08c4571301ad`). The executable request has 19812 bytes, SHA-256 `3390088417102353a44f6b5b5bebfb923cb613a0495a81c79efe3c9e7af6c5ac`. The command identity is `864375d1e389d70a78cf00fc690159371ac54731d8cef3b38de4efe27568491e`.
 
-| Original complete object | Bytes | SHA-256 |
-| --- | ---: | --- |
+|Original complete object|Bytes|SHA-256|
+|---|---:|---|
 | Scientific stdout and stderr | 189266 | `10708366fc74cd71699f5ba228caf8b1bd5257db6779d7c1eaa75022be12dbe6` |
 | Scientific summary | 32147 | `b8155e8f974b8f36b54a622ddacc30b2e055270252850493a3f4772255e27206` |
 | Terminal inventory of all 271 original files | 40158 | `edb44150f32df59f1d68be83ad4c7e9c3e7928ff4798fe1470fbb4a7003e58d4` |

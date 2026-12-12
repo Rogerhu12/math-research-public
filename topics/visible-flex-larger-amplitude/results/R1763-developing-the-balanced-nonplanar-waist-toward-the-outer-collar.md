@@ -31,18 +31,18 @@ The program develops $P,U=P_y,V=P_q,N$ simultaneously in $y$. It checks all thre
 
 | Distortion | Angles | Last $y$ at $\beta=1$ | Last $y$ at $\beta=0$ | Range of last $y$ for all seven interior poses |
 |---|---:|---:|---:|---|
-| .001 | 48 | 1.7925 | 1.0225 | .8525–1.0225 |
-| .001 | 80 | 1.605 | 1.02125 | .8625–1.02125 |
-| .001 | 112 | 1.412 | .9952 | .9144–.9952 |
-| .00025 | 48 | 1.795 | 1.0225 | .85–1.0225 |
-| .00025 | 80 | 1.6075 | 1.02125 | .86125–1.02125 |
-| .00025 | 112 | 1.4112 | .9952 | .9136–.9952 |
+|.001|48|1.7925|1.0225|.8525–1.0225|
+|.001|80|1.605|1.02125|.8625–1.02125|
+|.001|112|1.412|.9952|.9144–.9952|
+|.00025|48|1.795|1.0225|.85–1.0225|
+|.00025|80|1.6075|1.02125|.86125–1.02125|
+|.00025|112|1.4112|.9952|.9136–.9952|
 
 For the larger distortion at $\beta=0$, the final printed fine-grid checkpoint is $y=.992$, with $K$ ranging from $.6695$ to $.8980$ and actual relative Gram errors $(8.13\,10^{-9},2.65\,10^{-5},6.65\,10^{-5})$. The next guard stops the march. In the larger positive endpoint case the last printed checkpoint is $y=1.3888$, with known-position discrepancy $.000162$ and positive $K$ throughout the latitude. The true endpoint itself extends over the entire sphere by R1759. The loss in this initial-value scheme therefore cannot be used to exclude an exact extension. The missing connection includes a full elliptic annulus as well as the singular polar behavior.
 
 Reproduce with [balanced_nonplanar_waist.py](../scripts/r1763/balanced_nonplanar_waist.py) and the common [deformed_two_eight_geometry.py](../scripts/r1739/deformed_two_eight_geometry.py) on the import path. Model(eps).jets(y,q,psi) returns the Cartesian midpoint and field jets, each in the order position, $y,q,yy,yq,qq$. The material meridian in this note is $y$. The original run is 48708527927. Each BALANCED_WAIST word writes balanced_waist.json with its three root evaluations, all 27 developments, checkpoint rows and termination reasons.
 
-| Word | Job | SHA-256 of balanced_waist.json |
+|Word|Job|SHA-256 of balanced_waist.json|
 |---|---:|---|
-| large | 149725706515 | 22e176db57814a60f80699534448a41260750af8554d74f8a526169a962f109e |
-| small | 149725706279 | ab13bb3ad27a1ae434a3675d771ec21f371e483b949bc139f15ea31d07cc206d |
+|large|149725706515|22e176db57814a60f80699534448a41260750af8554d74f8a526169a962f109e|
+|small|149725706279|ab13bb3ad27a1ae434a3675d771ec21f371e483b949bc139f15ea31d07cc206d|

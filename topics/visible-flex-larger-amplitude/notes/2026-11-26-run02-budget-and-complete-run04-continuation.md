@@ -28,16 +28,16 @@
 
 新 request 先执行完整已刊 rebuild_a04_chain.py --stop-after continue，保留它的原28阶段、每一原命令、准确位置迁移与必要 warm/pulse 来源。再采用原参数档中以下依赖闭包：
 
-| 新队列段 | 原完整参数位置 | 必要结果 |
+|新队列段|原完整参数位置|必要结果|
 |---|---|---|
-| 1–5 | archive001索引0–4 | 完整位置压缩、R671首步和v3父、mean首步与face PCG父 |
-| 6 | archive001索引5 | 同一face父的真实完整first几何；幅度入口显式消费它作预算依据 |
-| 7 | archive001索引6 | 原v1失败入口产生的完整报告及其新发现位置 |
-| 8 | archive001索引7 | v2幅度保护入口；显式消费上一失败报告作为位置manifest |
-| 9 | archive001索引8 | 固定deep标量准备、准确载体/节点/seed/全位置 |
-| 10 | archive001索引9 | 固定deep完整父及其完整报告 |
-| 11 | archive001索引14 | 真实actual-profile 7e完整SO3场与新runner T0缓存 |
-| 12 | 原活动队列索引1 | 0f完整严格内点恢复和metric方向，产生本run真实restart父 |
+|1–5|archive001索引0–4|完整位置压缩、R671首步和v3父、mean首步与face PCG父|
+|6|archive001索引5|同一face父的真实完整first几何；幅度入口显式消费它作预算依据|
+|7|archive001索引6|原v1失败入口产生的完整报告及其新发现位置|
+|8|archive001索引7|v2幅度保护入口；显式消费上一失败报告作为位置manifest|
+|9|archive001索引8|固定deep标量准备、准确载体/节点/seed/全位置|
+|10|archive001索引9|固定deep完整父及其完整报告|
+|11|archive001索引14|真实actual-profile 7e完整SO3场与新runner T0缓存|
+|12|原活动队列索引1|0f完整严格内点恢复和metric方向，产生本run真实restart父|
 
 这里的“最小”是**保持当前已刊源和科学参数不变时的现成文件依赖闭包**，不是一个声称其他数学构造不存在的最小性定理。
 
@@ -96,14 +96,14 @@ SOC只在已经真正找到可行原ray后，以紧邻它的较大、实际Phi/�
 
 ## 6. 完整文件及实际纯核查
 
-| 文件 | bytes | SHA256 |
+|文件|bytes|SHA256|
 |---|---:|---|
-| public_actions_controller_parallel04_compact_metadata.py | 19006 | a0a3d4fd3cee0d43bf35a357ee9f0b891eea4905f0badcf9a27444958fe36646 |
-| resume-20261126-actions-request-04.json | 2482 | 9503eebf6ea3a449525d0047c34b823c0d79cc888c44835a7f4320e19101300b |
-| resume-20261126-followups-04.json | 81723 | 0252d89ae0d7cbb1bb8c535e03588ce10e07568d7eebff220dbb6192bf0523e4 |
-| visible-larger-normalized-parent-20261126-04.yml | 2221 | c7fa3212d20ff08b19d2f9ebb6e716d12f806befa741ec70a06713cc9cd46955 |
-| run04-reconstruction-source-ledger.json | 11654 | 7c483a12e67f35f8fe0415d256e2c4d195c62f96a5e3489acef697a8cfb71fce |
-| controller03-to04.diff | 1747 | 2dc297e8f2e788c0a3cf82db73264ec61fdb254782f58895f425d2d5c46662dc |
+|public_actions_controller_parallel04_compact_metadata.py|19006|a0a3d4fd3cee0d43bf35a357ee9f0b891eea4905f0badcf9a27444958fe36646|
+|resume-20261126-actions-request-04.json|2482|9503eebf6ea3a449525d0047c34b823c0d79cc888c44835a7f4320e19101300b|
+|resume-20261126-followups-04.json|81723|0252d89ae0d7cbb1bb8c535e03588ce10e07568d7eebff220dbb6192bf0523e4|
+|visible-larger-normalized-parent-20261126-04.yml|2221|c7fa3212d20ff08b19d2f9ebb6e716d12f806befa741ec70a06713cc9cd46955|
+|run04-reconstruction-source-ledger.json|11654|7c483a12e67f35f8fe0415d256e2c4d195c62f96a5e3489acef697a8cfb71fce|
+|controller03-to04.diff|1747|2dc297e8f2e788c0a3cf82db73264ec61fdb254782f58895f425d2d5c46662dc|
 
 实际完成的核查：controller AST/compile；原3cb1模块的纯_validate_queue；14步所有科学参数对象逐值比较；全部输出小于源码/参数上限；无尾空白；独立workflow path、concurrency及时间窗文字检查。编排核查没有本地科学计算或dispatch；仅有未引用小文本blob备份，未改refs。
 

@@ -18,14 +18,14 @@
 
 ## 2. 已固定源与运行入口
 
-| 角色 | 文件 | 字节 | SHA256 |
+|角色|文件|字节|SHA256|
 |---|---|---:|---|
-| 新同现场构造wrapper | geometry_20261115_continuous_nine_v3_actual_construction.py | 20377 | 738dd352cf62fbd47eb80e867ac441b7d0c179074cbee93fb8dd6528ba0d4cb0 |
-| request | public-continuous-nine-v3-construction-request.json | 17398 | 4b6f78bb25e0d87354e2ad786637fc9e4db5c7c34774d3cad4716638552ba707 |
-| 独立workflow | visible-larger-public-continuous-nine-construction.yml | 38452 | f539e75219d2c7c85fbf335c5e1d17ccc9a2fae3e3af56b631c5d4a0516a034a |
-| 原准确v3 factory | geometry_20261115_continuous_nine_scalar_factory_v3.py | 42270 | 0d89370df95c6063cb336182d87137705d5e4ddb87625a3fb1b58b35695a621e |
-| 原v3 numeric | geometry_20261115_continuous_nine_scalar_numeric_v3.py | 22469 | 7cfab12ebb8bf4a948336e7c605ea096a9597be43a4582f166f9067850ea4b60 |
-| 原v3 physical薄层 | geometry_20261115_continuous_nine_augmented_v3.py | 6138 | d86f6fdf3cf59df3d45c907c655fe54ab830180facd27b7402e649b2e14d151b |
+|新同现场构造wrapper|geometry_20261115_continuous_nine_v3_actual_construction.py|20377|738dd352cf62fbd47eb80e867ac441b7d0c179074cbee93fb8dd6528ba0d4cb0|
+|request|public-continuous-nine-v3-construction-request.json|17398|4b6f78bb25e0d87354e2ad786637fc9e4db5c7c34774d3cad4716638552ba707|
+|独立workflow|visible-larger-public-continuous-nine-construction.yml|38452|f539e75219d2c7c85fbf335c5e1d17ccc9a2fae3e3af56b631c5d4a0516a034a|
+|原准确v3 factory|geometry_20261115_continuous_nine_scalar_factory_v3.py|42270|0d89370df95c6063cb336182d87137705d5e4ddb87625a3fb1b58b35695a621e|
+|原v3 numeric|geometry_20261115_continuous_nine_scalar_numeric_v3.py|22469|7cfab12ebb8bf4a948336e7c605ea096a9597be43a4582f166f9067850ea4b60|
+|原v3 physical薄层|geometry_20261115_continuous_nine_augmented_v3.py|6138|d86f6fdf3cf59df3d45c907c655fe54ab830180facd27b7402e649b2e14d151b|
 
 除workflow在根.github/workflows外，前三个运行文件都在本题computations。v3 physical保来源且编译，但本轮不在缺当前C尾端口时实例化完整物理BVP。
 
@@ -37,12 +37,12 @@ Request共19 source pins：144原11项逐项不变，加准确core kernel a9a25d
 
 原C三输入从公开历史提交8bd267107cc8710d371f3b62c02986655ac965b0恢复：
 
-| 输入 | 字节 | SHA256 |
+|输入|字节|SHA256|
 |---|---:|---|
-| 原T112 config | 2161 | 01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5 |
-| ledger ready | 109004 | 563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6 |
-| stored ready | 29774 | c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d |
-| accepted M96前缀 | 2614352 | b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff |
+|原T112 config|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
+|ledger ready|109004|563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6|
+|stored ready|29774|c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d|
+|accepted M96前缀|2614352|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff|
 
 accepted原公开路径是notes/public-actions-43580643038-1-free3/stage-00/actual.json.gz。只读真实解压JSON的：
 

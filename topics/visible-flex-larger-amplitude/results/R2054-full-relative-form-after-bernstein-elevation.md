@@ -22,19 +22,19 @@ Use [the producer](../scripts/r2054/source.py) with R2042's environment and inpu
 
 | Section | $D,M,K$ | Radial and angular counts | $n,k$ | $\eta$ in ppm | Steps |
 |---|---|---|---|---|---|
-| 0 | 21,19,10 | 47,29,31 | 12,10 | 4 | 185 |
-| 1 | 25,21,12 | 53,32,33 | 12,9 | 5 | 126 |
-| 2 | 23,20,11 | 49,31,31 | 15,12 | 4 | 131 |
-| 3 | 23,25,10 | 49,29,37 | 12,11 | 6 | 125 |
+|0|21,19,10|47,29,31|12,10|4|185|
+|1|25,21,12|53,32,33|12,9|5|126|
+|2|23,20,11|49,31,31|15,12|4|131|
+|3|23,25,10|49,29,37|12,11|6|125|
 
 All returned in full. Check 119 shoulder radii, 62 disk radii and 288 angles on the entire circle with $32n+1$ cosine times and $8n+1$ equally spaced times. Curvature and chords use the latter grid. On the cosine grid section 1 peaks on the shoulder at $(t,x,q)=(.9693782,1.6851555,5.0178216)$. The three individual maxima are 4.936, 3.279 and 4.354 ppm. Its uniform grid peak occurs near the same time. The end curvature reaches 3.025469. A weighted support sample above .131 cannot by itself certify the required curvature. Different sections have different metrics and no convergence assertion follows.
 
-| Section | Operator ppm, cosine grid | Operator ppm, uniform grid | Initial diameter | First and last half-chord | Largest curvature |
+|Section|Operator ppm, cosine grid|Operator ppm, uniform grid|Initial diameter|First and last half-chord|Largest curvature|
 |---|---|---|---|---|---|
-| 0 | 10.36986 | 10.36986 | 3.3058166 | 1.37513239, 0.71013241 | 3.000781 |
-| 1 | 4.94082 | 4.94305 | 3.3054593 | 1.37203688, 0.70703688 | 3.025469 |
-| 2 | 7.20194 | 7.20196 | 3.3056157 | 1.37803085, 0.71303086 | 3.040432 |
-| 3 | 9.06223 | 9.06186 | 3.3061519 | 1.37087348, 0.70587348 | 3.001638 |
+|0|10.36986|10.36986|3.3058166|1.37513239, 0.71013241|3.000781|
+|1|4.94082|4.94305|3.3054593|1.37203688, 0.70703688|3.025469|
+|2|7.20194|7.20196|3.3056157|1.37803085, 0.71303086|3.040432|
+|3|9.06223|9.06186|3.3061519|1.37087348, 0.70587348|3.001638|
 
 Uncommitted output archives in table order. Each line gives the Actions artifact, accepted updates and ZIP SHA256.
 

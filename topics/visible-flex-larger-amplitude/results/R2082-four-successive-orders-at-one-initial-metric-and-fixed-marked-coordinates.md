@@ -20,19 +20,19 @@ Use [first.py](../scripts/r2082/first.py) and [higher.py](../scripts/r2082/highe
 
 | $D,M,K$ | Fitted counts | $\eta$ in ppm | Update limit | Independent counts |
 |---|---|---|---|---|
-| 26,23,12 | 55,36,37 | 2 | 44 | 192,94,384 |
-| 33,31,16 | 70,42,47 | .4 | 32 | 192,94,384 |
-| 41,39,21 | 87,55,61 | .2 | 33 | 206,111,448 |
-| 49,49,25 | 101,65,75 | .1 | 28 | 206,111,448 |
+|26,23,12|55,36,37|2|44|192,94,384|
+|33,31,16|70,42,47|.4|32|192,94,384|
+|41,39,21|87,55,61|.2|33|206,111,448|
+|49,49,25|101,65,75|.1|28|206,111,448|
 
 The first level at $.75$ stopped after 31 accepted steps on failure to decrease. All other levels used their full limits. All measured maxima below are in ppm except the first two columns and the final curvature.
 
-| Time | Mark | Original | 23 | 31 | 39 | 49 | Final absolute curvature |
+|Time|Mark|Original|23|31|39|49|Final absolute curvature|
 |---|---|---|---|---|---|---|---|
-| .25 | 1.205323 | 18.605 | 5.926 | 3.817 | 3.269 | 2.893 | 2.9655 |
-| .50 | 1.036016 | 21.612 | 6.394 | 2.849 | 2.393 | 2.273 | 2.9372 |
-| .75 | .864998 | 11.980 | 4.511 | 1.493 | .664 | .540 | 2.9499 |
-| 1 | .704993 | 17.267 | 7.628 | 2.024 | 1.383 | 1.035 | 3.0148 |
+|.25|1.205323|18.605|5.926|3.817|3.269|2.893|2.9655|
+|.50|1.036016|21.612|6.394|2.849|2.393|2.273|2.9372|
+|.75|.864998|11.980|4.511|1.493|.664|.540|2.9499|
+|1|.704993|17.267|7.628|2.024|1.383|1.035|3.0148|
 
 At order 49 the worst point in each section lies on the disk. The respective normalized radii are .83205, .80605, .79252 and .73523. At time one the three individual normalized peaks are .62521, .50298 and .98543 ppm while the full operator exceeds one ppm. At $.75$ the individual peaks are .26040, .19530 and .49335 ppm. Separate section fits do not produce a continuous solution, and neither level-to-level decreases nor the single low peak establish convergence to the solver tolerance.
 

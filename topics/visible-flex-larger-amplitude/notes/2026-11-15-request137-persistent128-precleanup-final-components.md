@@ -15,10 +15,10 @@ owner仍用已发表133的原stop root、持久128状态、固定fresh64 chord/�
 
 ## 2. 新两源和明确的原基线
 
-| 文件 | 字节 | SHA256 |
+|文件|字节|SHA256|
 |---|---:|---|
-| geometry_20261115_native_final128_same_job.py | 26366 | 470803fadada94b94d5a6b4359894d4f043aeea0f13bae833b30ed2014618841 |
-| geometry_20261115_native_final128_bridge.mjs | 14400 | f5641d7fc28773d76244103a89e1d3d76304c562faa4a25cbc8fe6c81c26af29 |
+|geometry_20261115_native_final128_same_job.py|26366|470803fadada94b94d5a6b4359894d4f043aeea0f13bae833b30ed2014618841|
+|geometry_20261115_native_final128_bridge.mjs|14400|f5641d7fc28773d76244103a89e1d3d76304c562faa4a25cbc8fe6c81c26af29|
 
 原基线均为当前公开完整文本：
 
@@ -57,18 +57,18 @@ owner仍用已发表133的原stop root、持久128状态、固定fresh64 chord/�
 
 本请求显式参数：
 
-| 项 | 请求上限 |
+|项|请求上限|
 |---|---:|
-| 从fresh入口开始的整个科学子树 | 19200秒 |
-| 末尾清理/短读回保留 | 120秒 |
-| 原persistent128 owner（含原fresh replay） | 6000秒 |
-| owner内部独立fresh replay预留 | 1200秒 |
-| 新全576×224段列 | 8000秒 |
-| 完整112列边界QR | 600秒 |
-| 完整338×112混合端点读数 | 600秒 |
-| 独立原C-based物理程序audit | 1800秒 |
-| threads | 4 |
-| science step / 整job | 330 / 350分钟 |
+|从fresh入口开始的整个科学子树|19200秒|
+|末尾清理/短读回保留|120秒|
+|原persistent128 owner（含原fresh replay）|6000秒|
+|owner内部独立fresh replay预留|1200秒|
+|新全576×224段列|8000秒|
+|完整112列边界QR|600秒|
+|完整338×112混合端点读数|600秒|
+|独立原C-based物理程序audit|1800秒|
+|threads|4|
+|science step / 整job|330 / 350分钟|
 
 这些是各阶段请求上限，**不是保证能同时支付的时间承诺**。fresh64 J/R273、原literal packet及物理packet导出、全部编译、source/data绑定和读回均消耗同一总期限。不能把19200秒在bridge启动时重新起算。
 
@@ -107,12 +107,12 @@ physical binding逐原字段连到同一次原primal packet/binding和完整actu
 
 ## 7. 后继数据依赖和flag
 
-| 组件 | 真输入 | 真完成字段 | 仍不支付 |
+|组件|真输入|真完成字段|仍不支付|
 |---|---|---|---|
-| stages | 同次实际128末态及原packet | complete_224_stage_columns、complete_576_stage_primal | 全112边界逆、338读数、audit/native |
-| boundary | 全576×224当前段矩阵及声明cut forcing | complete、all_112_modes_retained | 严格实非共振、native/fullDN |
-| endpoint | 同态完整boundary图及物理packet | complete、112列计数 | 338全解析导数、径向有限trace等价、native/fullDN |
-| audit | 同态128节点、独立全audit查询 | complete、stages/queries_completed | 连续ODE/无限尾/同场全局metric证书 |
+|stages|同次实际128末态及原packet|complete_224_stage_columns、complete_576_stage_primal|全112边界逆、338读数、audit/native|
+|boundary|全576×224当前段矩阵及声明cut forcing|complete、all_112_modes_retained|严格实非共振、native/fullDN|
+|endpoint|同态完整boundary图及物理packet|complete、112列计数|338全解析导数、径向有限trace等价、native/fullDN|
+|audit|同态128节点、独立全audit查询|complete、stages/queries_completed|连续ODE/无限尾/同场全局metric证书|
 
 全部577节点响应、全部129248×112原行读回、两个mean和原sigma保留，不截高109。QR非零pivot只表示所用浮点程序能够继续，非严格非共振；原行读回也不新增非线性门。
 

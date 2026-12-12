@@ -16,13 +16,13 @@ closed surface is accepted by this execution.
 
 ## 1. Execution, parent and saved output identities
 
-| Identity | Actual value |
-| --- | --- |
+|Identity|Actual value|
+|---|---|
 | Public run | `43618014985` |
 | Job | `132517259808`, `Mainline elevenquery` |
 | Source commit | `6e9af38927c58e173c7922052ab58ca594af4bc7` |
 | Artifact | `14122829001`, `visible-mainline-elevenquery-43618014985-1` |
-| ZIP size | 209,109,318 bytes |
+|ZIP size|209,109,318 bytes|
 | ZIP SHA256 | `606a69a8d4b417e51b763a29a222fbdcc2b3a97f61965fc462e4bc3b518d3301` |
 | Actual35 parent warm SHA256 | `24ca673e64fb60d1d5206ec742ce08c653b390bafd5ecd3ffbe54f0b1c1cd25a` |
 | Paired actual35 status SHA256 | `214d4eed229c8b63af29bda765dca4506de1646a3addcbd02d0b626068ebf1ff` |
@@ -75,8 +75,8 @@ All three midpoint inputs are the original returned `state.middle`
 rows at `problem.mid`. Their reported reconstruction differences from
 the original midpoint formula are zero. Their base minima are:
 
-| Original midpoint | Station | Base minimum beta-squared |
-| --- | --- | --- |
+|Original midpoint|Station|Base minimum beta-squared|
+|---|---|---|
 | `473` | `1.2018391887397941` | `0.3864762681003041` |
 | `475` | `1.2072539807467981` | `0.7761387099092815` |
 | `477` | `1.212238432246558` | `0.8729004506058384` |
@@ -120,8 +120,8 @@ minimum `-0.0012580906123994956`. The actual radial factor
 `5.551115123125783e-17`. The same-model feasible-segment minimization
 selected the repaired endpoint at parameter1 with no further repair.
 
-| Selected complete-model diagnostic | Actual value |
-| --- | --- |
+|Selected complete-model diagnostic|Actual value|
+|---|---|
 | Directional derivative | `-0.608596910318609` |
 | Damped-model decrease | `0.3946333646992678` |
 | Squared weighted A-action | `0.1902665941640983` |
@@ -142,8 +142,8 @@ is excluded from their nonlinear merit.
 All five original nodal RHS evaluations were finite and retained
 exact inlet and constant-variable relations. The outcomes are:
 
-| Alpha | Original bad collocation midpoints | Complete RMS outcome |
-| --- | --- | --- |
+|Alpha|Original bad collocation midpoints|Complete RMS outcome|
+|---|---|---|
 | `1` | `473,475,477` | Not reached after original midpoint rejection |
 | `1/2` | `472,473,475,477,482` | Not reached after original midpoint rejection |
 | `1/4` | None | Only left RMS470 invalid; complete right RMS valid |
@@ -170,8 +170,8 @@ midpoint473/477 minima are `0.3716759297799376` and
 
 These two trials also decrease the actual fixed-weight merit:
 
-| Alpha | Actual merit | Actual decrease | Actual/predicted ratio |
-| --- | --- | --- | --- |
+|Alpha|Actual merit|Actual decrease|Actual/predicted ratio|
+|---|---|---|---|
 | `1/4` | `44.18566447711165` | `0.14420798226760212` | `0.9863517928309009` |
 | `1/8` | `44.25508326048422` | `0.07478919889503288` | `1.0026953726011407` |
 
@@ -179,7 +179,7 @@ Both are correctly rejected by the complete original left RMS rule at
 the previously unmodeled interval470:
 
 | Quantity | Alpha `1/4` | Alpha `1/8` |
-| --- | --- | --- |
+|---|---|---|
 | Actual station | `1.1852542895051228` | Same station |
 | Interval endpoints | `1.1843936084906348`, `1.1893780599903945` | Same endpoints |
 | Minimum beta-squared | `-0.24713929103386545` | `-0.2501880308616917` |
@@ -207,8 +207,8 @@ them fixed. Its starting merit is `44.32987245937925`, not the preceding
 model's final `44.32940101648062`. Those two different-weight values
 must not be subtracted to infer progress or deterioration.
 
-| Accepted-step quantity | Actual value |
-| --- | --- |
+|Accepted-step quantity|Actual value|
+|---|---|
 | Alpha | `0.0625` |
 | Fixed-weight initial merit | `44.32987245937925` |
 | Actual final merit | `44.292172704126806` |
@@ -223,8 +223,8 @@ must not be subtracted to infer progress or deterioration.
 
 The accepted selected-grid minima are:
 
-| Kind | Interval | Minimum beta-squared | Angle index |
-| --- | --- | --- | --- |
+|Kind|Interval|Minimum beta-squared|Angle index|
+|---|---|---|---|
 | Left RMS | `471` | `0.021770130579212732` | `0` |
 | Left RMS | `472` | `0.19983054908853914` | `0` |
 | Left RMS | `473` | `0.6465538855873549` | `76` |
@@ -307,8 +307,8 @@ Only file reading, byte comparisons, hashing and metadata reassembly
 were done locally. No solver, matrix action or new scientific
 diagnostic was executed locally.
 
-| Artifact-relative file | SHA256 |
-| --- | --- |
+|Artifact-relative file|SHA256|
+|---|---|
 | `eleven-query-warm/model-000.json` | `2d0ea022f312756ab2278e230999c4b15504556ac2c42c5fe8129feaf76c1839` |
 | `eleven-query-warm/optimization-intent.json` | `1f05052687012c70c0619f2e3a8294c51879d426d33c1408d90c4616aee2333c` |
 | `eleven-query-warm/direction-00.json.gz` | `d233fc46d5714fcb1ff646f43c5a6b645bd0961595772d99a6fa0562ff6f5ffd` |

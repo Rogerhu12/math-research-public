@@ -28,12 +28,12 @@
 
 ### 2.1 四个本题Python来源
 
-| 文件 | SHA256 | 本次用途 |
+|文件|SHA256|本次用途|
 |---|---|---|
-| geometry_20261115_stored_continuous_C_far_graph.py | fe66789e7d94ab014662250e90642ab7fda3084b39c00b93836459220b33bb2a | 新112模态深端包围 |
-| geometry_20261115_stored_continuous_E_cover_v3.py | f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df | 原输入binder、Arb初始化/准确常数/输出字典 |
-| geometry_20261115_stored_continuous_E_cover_v2.py | 004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea | v3 binder绑定的实际136原来源 |
-| geometry_20261115_stored_continuous_E_cover.py | 9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed | v3 binder绑定的原连续C来源 |
+|geometry_20261115_stored_continuous_C_far_graph.py|fe66789e7d94ab014662250e90642ab7fda3084b39c00b93836459220b33bb2a|新112模态深端包围|
+|geometry_20261115_stored_continuous_E_cover_v3.py|f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df|原输入binder、Arb初始化/准确常数/输出字典|
+|geometry_20261115_stored_continuous_E_cover_v2.py|004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea|v3 binder绑定的实际136原来源|
+|geometry_20261115_stored_continuous_E_cover.py|9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed|v3 binder绑定的原连续C来源|
 
 新源不调用三个E生产器的main、ContinuousHead、SixPrimitiveIntegrator、inverse或query流程。保留其来源不代表本次重复跑过积分，更不代表139已经有任何结果。
 
@@ -41,27 +41,27 @@
 
 runtime-computations下的四件：
 
-| 文件 | SHA256 |
+|文件|SHA256|
 |---|---|
-| tail_frozen_geometry.mjs | db6664fcd7be618d2b684c39c01c53d97833d11e14af206b12c71e4b058713e3 |
-| strong_frozen_calibration_factory.mjs | 77e9d2fc0e277ef69c9a4300ceba2d3d6b03056fc6a4868fab049a1a1c290247 |
-| closure_bounded_point_cache.mjs | 35289a4de44ec409bc211f82c7a1bee81a10c6bc1c5fb31e4ca9a8634cc09043 |
-| exact_20261114_closed_background.mjs | be358bf780c88ebd85cdf07d9e8d2cc3b37ca20a4d8ea3a1ba69e7c40c2c4e1b |
+|tail_frozen_geometry.mjs|db6664fcd7be618d2b684c39c01c53d97833d11e14af206b12c71e4b058713e3|
+|strong_frozen_calibration_factory.mjs|77e9d2fc0e277ef69c9a4300ceba2d3d6b03056fc6a4868fab049a1a1c290247|
+|closure_bounded_point_cache.mjs|35289a4de44ec409bc211f82c7a1bee81a10c6bc1c5fb31e4ca9a8634cc09043|
+|exact_20261114_closed_background.mjs|be358bf780c88ebd85cdf07d9e8d2cc3b37ca20a4d8ea3a1ba69e7c40c2c4e1b|
 
 source-topic/scripts下两件：
 
-| 文件 | SHA256 |
+|文件|SHA256|
 |---|---|
-| closing_weighted_tail.mjs | 740e672edee58cff7a15f89d75e181577dd439c1c62777c57d0d0ab1af32141e |
-| closing_recalibrated_tail.mjs | 4a109f26b0e6c9741dfff678c0fe42da4935bfda9c605e55688e97848aef0dd6 |
+|closing_weighted_tail.mjs|740e672edee58cff7a15f89d75e181577dd439c1c62777c57d0d0ab1af32141e|
+|closing_recalibrated_tail.mjs|4a109f26b0e6c9741dfff678c0fe42da4935bfda9c605e55688e97848aef0dd6|
 
 source-topic/repro/source-root/topics/large-amplitude-twist-flex/scripts下三件：
 
-| 文件 | SHA256 |
+|文件|SHA256|
 |---|---|
-| tailnext_balanced_tail.mjs | 928567418f411b70c4040be9ee08be2a78b65e147b8d0c5728f4cf6766a28888 |
-| general_root_smooth_tail_cells.cjs | d074799099e27401456449343c8f490ec60cdec7eb0d02758f024f541d409575 |
-| f6tail_cusp_grid.mjs | b12f3626413262daf1eef6be87bf7ad27813295bd2b84e166dcb9ed6c612736f |
+|tailnext_balanced_tail.mjs|928567418f411b70c4040be9ee08be2a78b65e147b8d0c5728f4cf6766a28888|
+|general_root_smooth_tail_cells.cjs|d074799099e27401456449343c8f490ec60cdec7eb0d02758f024f541d409575|
+|f6tail_cusp_grid.mjs|b12f3626413262daf1eef6be87bf7ad27813295bd2b84e166dcb9ed6c612736f|
 
 共十三个源码文件。另绑定原source-origin.json、config、ledger-ready、stored-ready及两篇证明，不将它们混计为源码。
 
@@ -157,11 +157,11 @@ $$
 
 输出共三项：
 
-| 路径 | 内容 |
+|路径|内容|
 |---|---|
-| input-binding.json | 实际原三输入、原source-origin、十三源关系、两proof、模型/根族/端口定义和实际运行时 |
-| large-arrays/complete112-deep-far-rows.jsonl | 按m=2到224递增的全部完整行；若异常保已经写出的行 |
-| result.json | 完整范围、行流receipt、完成前缀、未付suffix、错误与明确未付事项 |
+|input-binding.json|实际原三输入、原source-origin、十三源关系、两proof、模型/根族/端口定义和实际运行时|
+|large-arrays/complete112-deep-far-rows.jsonl|按m=2到224递增的全部完整行；若异常保已经写出的行|
+|result.json|完整范围、行流receipt、完成前缀、未付suffix、错误与明确未付事项|
 
 input-binding的schema为R312-original-C-root-family-deep-far-input-binding-v1。原R286 binder的完整字典放在original_C_input_binding中，不把它的integral_strategy字段误写成本次已执行积分。
 
