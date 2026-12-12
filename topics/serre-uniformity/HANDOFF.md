@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：d8f3e6c1700fd5d7bf7e89919000ade48a0f2c01。
+最近读过 README 的提交：9d51e0e1db6b871aa59af1fd321355f15ee52e5e。
 
 ## 近期已证明
+
+- [**R2119-subpower-exceptional-level-count-through-the-eight-root-e-discriminant-range**](results/R2119-subpower-exceptional-level-count-through-the-eight-root-e-discriminant-range.md) 已证明。若 log 总根基≤(log X)²/(log log X)³ 且实际符号域判别式≤X^{8√e−δ}，则区间 [X,2X] 中有这类原反例的素数对每个 ε>0 只有 O_{δ,ε}(X^ε) 个。用 Burgess 消去所有小素数后的二次特征，直接得到接近 Hasse 阈值的惰性调和质量。域和曲线同时可变。
 
 - [**R2119-an-unconditional-sparse-set-of-levels-for-moving-curves-of-superpolynomial-radical**](results/R2119-an-unconditional-sparse-set-of-levels-for-moving-curves-of-superpolynomial-radical.md) 已证明。令 L=log X，L≤B≤L^{3/2}/log L。对 X 至 2X 的实际异常素数，允许逐个重新选择原曲线、Cartan 域和全部极点，若正接触素数与真极点的总根基≤exp B，则这样的素数只有 O(X exp(−c L²/B)) 个。特别每个固定幂次界都有幂节省。用三次与一次 L 函数两种不同宽度的零点密度界。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-three-quarter-cubic-conductor-window-over-every-actual-cartan-field**](results/R2119-the-three-quarter-cubic-conductor-window-over-every-actual-cartan-field.md) 已证明。对任意实际 Cartan 二次域，若原 j 在三处是立方而在有理数中不是立方，去 3p 的真实三次环类导子 f≤p^{3/4−ε} 强制原点整。故所有此类有理点均满足 f·|disc K|^{3/4}≥p^{3/4−o(1)}。在近线性导子窗内还得到非整点的支撑量限制。
 
-- [**R2119-the-minimum-analytic-base-and-uniform-obstructions-over-every-inert-quadratic-direction**](results/R2119-the-minimum-analytic-base-and-uniform-obstructions-over-every-inert-quadratic-direction.md) 已证明。在所有有可解 Lie 代数的有理 Galois 解析底上，原分点塔存在无限未分歧且 p 全分裂商要求 p 处至多二次扭后好约化。此时底的最小维数在整点为一，在非整点为三。每个 p 惰性的不同虚二次域都能替代原反圆分方向，原射影相对群恰为 U(a,1)，由此得到不损失轴向层数的同时类群商。
-
 ## 当前缺口和工作文件
 
-这是异常素数的稀疏估计，仍然允许一列任意稀疏的反例，也没有覆盖根基过大者。
+稀疏的坏对称平方表示仍未排除。若根基足够大或符号域判别式更大，还要克服不同的误差。
 
-对小于固定幂的原二次域判别式，用 Burgess 及筛法给惰性素数的调和质量下界，消除稀疏二次域的例外。
+研究是否可利用两条不同居中零点密度界和实际分母、类群条件限制单个异常层。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
