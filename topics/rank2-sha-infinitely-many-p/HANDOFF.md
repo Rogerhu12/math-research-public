@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：034db66200e5a6a566ec65a6e8ef46f21b5998c4
+最近读过的提交：37f0877737c3acb594a8f30b2d4381c7119e402c
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2296：All but one independent bracket of the ordinary square classes survive in an unramified extension
-
-对任一 $d\ge3$ 严格子空间的真平方类 $W$，在 $Y$ 上同时给两步未分歧群，$\bigwedge^2 W$ 到四次中心至多损失一维。每个平方循环域 $N_\varphi/Y$ 产生至少 $w-2$ 条独立一次差分四次特征，普通类数比至少 $p^{w-3}$。[完整证明](results/R2296-all-but-one-independent-bracket-of-the-ordinary-square-classes-survive-in-an-unramified-extension.md)。
-
 ### R2297：Changing the auxiliary pivot gives all quadratic modular-symbol moments one common point-regulator scalar
 
 换单位枢轴后所有真矩由同一交替矩阵主 Pfaffian 平方给出。每个二槽 $M(ij)=c_{p,e}\gamma_i\gamma_j\det(U_{ij})^2$，不再限制两实际 Kummer 行的剩余秩，$v_e(c)$ 为原通常长度截到 $e$。任意四槽得整多项式，固定端点在补图唯一单位匹配或唯一最低权低于 $e$ 等情形由高阶强制二槽非零。[完整证明](results/R2297-changing-the-auxiliary-pivot-gives-all-quadratic-modular-symbol-moments-one-common-point-regulator-scalar.md)。
@@ -41,3 +37,7 @@
 ### R2298：The negative fixed subgroup of the reduced primary at every cyclic depth and every study prime
 
 任意大 $p$、任意次数 $p^m$ 分裂导子循环域，约化主部负号不动群 $J$ 等于原正号紧格上一条混合行的核模紧范数。各本原重数一时 $\delta m\le\ell J\le(\delta+2)m$，次数 $p$ 的最小维数恰 $\delta$，不要求有新点。若新角色全为点，未约化不动群改用有理点格及点范数，并给两群差及全部层间映射。[完整证明](results/R2298-the-negative-fixed-subgroup-of-the-reduced-primary-at-every-cyclic-depth-and-every-study-prime.md)。
+
+### R2299：A growing range of vanishing ordinary and one-prime class groups in every CM division layer
+
+相对密度一的分裂研究 $p$，两定向所有野层和 $2\le j\le\sqrt p/(\log p)^a$，$a>1/2$，普通类群和单个连通 $p$ 位分歧的最大阿贝尔 pro-$p$ 群在 $e_j$ 消失，真 Robert 单位生成整主单位格。固定 $j\ge2$ 只去有限个 $p$。并界更长区间的异常权比例和真三维联合域对齐层。[完整证明](results/R2299-a-growing-range-of-vanishing-ordinary-and-one-prime-class-groups-in-every-cm-division-layer.md)。
