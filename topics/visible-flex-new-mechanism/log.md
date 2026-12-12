@@ -349,3 +349,5 @@
 - 2026-12-12 14:29:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真极限几乎处处饱和](results/R940-almost-every-point-of-a-critical-limit-must-saturate-curvature-or-have-an-actual-distinct-contact.md) 固定初靶和六标、双宏有余；几乎处处R∈(.298826,.298830)若正下确界，则某极限峰物a.e.真主率绝对值1/R或有实远足。待排饱和或实解。
 
 - 2026-12-12 14:31:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 [此前三次时弦、真盘共同靶和有限点控制](notes/2026-12-12-finite-control-and-whole-time-cubics-before-the-tube-variation.md) 移出开口，保留当前管约束和继续同靶推进。
+
+- 2026-12-12 14:32:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[同靶81隙共步](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#a-second-temporal-grid-with-eighty-one-first-half-spans) T18原610靶，54隙三次采样369.850，81隙730时347.166 ppm，焦.997645、初腰差.897110298。续保焦降谱和54严核。
