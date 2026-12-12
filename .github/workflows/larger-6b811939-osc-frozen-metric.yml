@@ -1,4 +1,4 @@
-name: Carry three whole-sphere physical template spaces continuously through the complete fixed motion
+name: Enclose the critical parallels of the initial true sphere and both second derivatives of their lengths
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -10,10 +10,11 @@ jobs:
   polar:
     strategy:
       fail-fast: false
+      max-parallel: 8
       matrix:
-        section: [0,1,2,3,4,5,6,7]
+        section: [0,1,2,3,4,5,6,7,8,9,10,11]
     runs-on: ubuntu-latest
-    timeout-minutes: 280
+    timeout-minutes: 230
     env:
       SECTION: ${{ matrix.section }}
       OPENBLAS_NUM_THREADS: '2'
@@ -35,171 +36,144 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - uses: actions/download-artifact@v4
-        with:
-          name: new-fit-input
-          run-id: 48899753979
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: direct-whole-sphere-*
-          run-id: 48922983973
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/data/source
-      - name: Rebuild the entire typed physical first and second jets and solve a local spline system
-        shell: bash
+      - name: Rebuild the immutable native coefficient reader
         run: |
           set -euo pipefail
-          cd "$RUNNER_TEMP/data"
-          cp source/direct.py direct.py
-          cat > timed.py <<'SPHERE'
-          """Continuous time coefficients for actual saved full-sphere Cartesian position fields."""
-          import json,os,sys
+          cd "$RUNNER_TEMP"
+          rev=58cb89055d4b3db6a0f0e52c40f9cc21cc1ee06c
+          topic=topics/visible-flex-larger-amplitude
+          git -C readout-repo fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          for f in r2150/enclose.py r2142/fit.py r2122/fixed.py; do
+            mkdir -p "scripts/$(dirname "$f")"
+            git -C readout-repo show "$rev:$topic/scripts/$f" > "scripts/$f"
+          done
+          python scripts/r2150/enclose.py > frozen.py
+          python -m pip install --quiet --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+      - name: Enclose the initial length profile of every physical parallel
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cat > profile.py <<'PROFILE'
+          from fractions import Fraction as Fr
+          from math import comb,prod
+          from functools import lru_cache
+          import hashlib,json,os
           from pathlib import Path
-          import numpy as np
-          from scipy.interpolate import BSpline
-          from scipy.linalg import LinAlgError,cholesky_banded,cho_solve_banded
-          import direct as D
-          def assemble(A,Ar,B,Br):
-              N,H=B.shape[1],A.shape[-1];blocks=np.zeros((4,N,H,H))
-              for i in range(len(A)):
-                  ii=np.flatnonzero((B[i]!=0)|(Br[i]!=0))
-                  U=A[i].reshape(-1,H).astype(float);V=Ar[i].reshape(-1,H).astype(float)
-                  UU=U.T@U;UV=U.T@V;VV=V.T@V
-                  for a in ii:
-                      for b in ii[ii<=a]:
-                          blocks[a-b,b]+=B[i,a]*B[i,b]*UU+B[i,a]*Br[i,b]*UV+Br[i,a]*B[i,b]*UV.T+Br[i,a]*Br[i,b]*VV
-              sc=1/np.sqrt(np.maximum(np.diagonal(blocks[0],axis1=1,axis2=2),1e-18))
-              width=4*H-1;band=np.zeros((width+1,N*H));ii,jj=np.indices((H,H))
-              for d in range(4):
-                  jj0,ii0=(jj,ii) if d else (jj[ii>=jj],ii[ii>=jj]);ww=d*H+ii0-jj0
-                  for j in range(N-d):
-                      K=blocks[d,j]*sc[j+d,:,None]*sc[j,None,:];band[ww,j*H+jj0]=K[ii0,jj0]
-              del blocks
-              for ridge in (2e-10,):
-                  trial=band.copy();trial[0]+=ridge
-                  try:return cholesky_banded(trial,lower=True,overwrite_ab=True,check_finite=False),sc,ridge
-                  except LinAlgError:continue
-              raise ValueError('regularized position system')
-          
-          def adjoint(E,A,Ar,B,Br):
-              # The sparse matrix uses only four neighboring radial splines.
-              a=np.einsum('xqij,xqi->xj',A,E,dtype=np.float64,optimize=False)
-              b=np.einsum('xqij,xqi->xj',Ar,E,dtype=np.float64,optimize=False)
-              return B.T@a+Br.T@b
-          
-          def apply(C,A,Ar,B,Br):
-              return np.einsum('xqij,xj->xqi',A,B@C,dtype=np.float64,optimize=False)+np.einsum('xqij,xj->xqi',Ar,Br@C,dtype=np.float64,optimize=False)
-          
-          def prox(E,mass):
-              p,b,h=np.moveaxis(E,2,0);t=(p+h)*.5;d=np.hypot((p-h)*.5,b/np.sqrt(2))
-              hi,lo=t+d,t-d;u=np.abs(hi);v=np.abs(lo)
-              l=0.;r=max(u.max(),v.max())
-              for k in range(26):
-                  w=.5*(l+r)
-                  if np.maximum(u-w,0).sum()+np.maximum(v-w,0).sum()>mass:l=w
-                  else:r=w
-              a=np.clip(hi,-r,r);z=np.clip(lo,-r,r);c=(a+z)*.5;g=(a-z)/(2*np.maximum(d,1e-40))
-              return np.stack((c+g*(p-t),g*b,c+g*(h-t)),axis=-1),r
-          
-          def peak(E):
-              p,b,h=np.moveaxis(E,2,0);return .5*np.max(abs(p+h)+np.hypot(p-h,np.sqrt(2)*b))
-          
-          def fit(A,Ar,R,B,Br):
-              chol,sc,ridge=assemble(A,Ar,B,Br)
-              def solve(y):
-                  rhs=adjoint(y,A,Ar,B,Br)*sc
-                  return cho_solve_banded((chol,True),rhs.ravel(),check_finite=False).reshape(sc.shape)*sc
-              c=solve(-R);E=R+apply(c,A,Ar,B,Br)
-              size=float(peak(R));base=max(size,.002);total=np.exp(-72*size/base);mix=np.zeros_like(c);history=[]
-              for epochs,k in ((20,.014),(24,.003),(28,.0007)):
-                  mass=base*R.shape[0]*R.shape[1]*k;Z=E.copy();U=np.zeros_like(Z)
-                  for epoch in range(epochs):
-                      c=solve(Z-R-U);E=R+apply(c,A,Ar,B,Br);e=1.6*E-.6*Z
-                      Z,tau=prox(e+U,mass);U+=e-Z
-                      if not epoch%4 or epoch==epochs-1:
-                          val=float(peak(E));w=np.exp(-72*val/base);mix+=w*c;total+=w
-                  c=mix/total;E=R+apply(c,A,Ar,B,Br);history.append(float(peak(E)))
-              return c,history
-          def partition(x,n):
-              knots=np.r_[[0.]*4,np.linspace(0,D.END,n-2)[1:-1],[D.END]*4]
-              sp=BSpline(knots,np.eye(n),3);return [sp(x,j) for j in range(3)]
-          def templates(x,q):
-              word=[]
-              for t in range(4):
-                  for l in (2,3,4):
-                      pp=next(Path('source').rglob('direct-whole-%d-%d.npz'%(t,l)))
-                      with np.load(pp,allow_pickle=False) as z:
-                          word.append(D.displacement(x,q,z['c'],int(z['n']),int(z['m'])))
-              return np.stack(word,axis=-1)
-          def angular(templates,q,m):
-              k=2*np.arange(m+1);z=q[:,None]*k
-              phase=(np.cos(z),-k*np.sin(z),-k*k*np.cos(z))
-              T=np.moveaxis(templates,2,0)
-              def mul(j,d):
-                  a=T[j][:,:,:,:,None]*phase[d][None,:,None,None,:]
-                  return a.reshape(a.shape[:3]+(-1,))
-              return np.stack((mul(0,0),mul(1,0),mul(2,0)+mul(0,1),mul(3,0),
-                  mul(4,0)+mul(1,1),mul(5,0)+2*mul(2,1)+mul(0,2)),axis=2)
-          def matrices(j,r,T):
-              _,p,b,h,U,A,c,d,v=D.gram(j,r);N,X,Q=[T[:,:,i]*1e9 for i in range(3)]
-              def pair(a,z):return np.einsum('xqc,xqck->xqk',a,z,optimize=True)
-              def row(a):
-                  uv=pair(a,Q)/v[:,:,None];dv=(pair(a,X)-c[:,:,None]*pair(a,Q))/d[:,:,None]
-                  return uv,dv,pair(a,N)/d[:,:,None]
-              uq,ux,ur=row(U);aq,ax,ar=row(A)
-              return np.stack((2*uq,np.sqrt(2)*(ux+aq),2*ax),axis=2),np.stack((np.zeros_like(ur),np.sqrt(2)*ur,2*ar),axis=2),np.stack((p,np.sqrt(2)*b,h),axis=2)*1e9
-          def add(T,B,C):
-              z=[a@C for a in B]
-              def prod(j,i):return np.einsum('xqck,xk->xqc',T[:,:,j],z[i],optimize=True)
-              return np.stack((prod(0,0),prod(1,0)+prod(0,1),prod(2,0),prod(3,0)+2*prod(1,1)+prod(0,2),
-                  prod(4,0)+prod(2,1),prod(5,0)),axis=2)
-          def spaces(n,nq,offset,edge):
-              sizes=[int(n*.58),n-int(n*.58)];x=[]
-              for i,(a,b) in enumerate(((0.,D.S.X),(D.S.X,D.END-edge))):
-                  k=sizes[i];x.extend((a+(b-a)*.5*(1-np.cos(np.pi*np.r_[0,(np.arange(k)+offset)/k,1]))).tolist())
-              q=np.pi/2*np.r_[0,(np.arange(nq)+offset)/nq,1.]
-              return np.unique(x),q
-          def run():
-              part=int(os.environ['SECTION'])
-              clocks=np.unique(np.r_[np.linspace(0,1,65),.015225383132953851,5/256,.2730435313490123,.7566990905482439])
-              L,curve,_,_=D.V.geometry();init=D.FullSurface(L,curve,0.)
-              x,q=spaces(150,67,.389,.0007);xx,qq=spaces(318,141,.713,.00018)
-              # Avoid concurrent high-memory angular expansions on the audit domain.
-              T=templates(x,q);U=templates(xx,qq);ref=D.row_grid(init,x,q);hold=D.row_grid(init,xx,qq)
-              book=[]
-              for t in clocks[part::8]:
-                  ft=D.FullSurface(L,curve,t);model=D.Anchored(init,ft,D.affine(L,curve,t))
-                  f=model.grid(x,q);g=model.grid(xx,qq);old=D.stats(g,hold)
-                  row=dict(time=float(t),base=old['gram'],levels=[])
-                  for n,m in ((4,0),(9,1),(17,2)):
-                      W=angular(T,q,m);B=partition(x,n);J,Jr,R=matrices(f,ref,W);C,hist=fit(J,Jr,R,B[0],B[1])
-                      del W,J,Jr,R
-                      out=dict(gram=0.,curvature=0.,position=0.,where=None,training=hist,max_coefficient=float(np.max(abs(C))))
-                      for i in range(0,len(xx),19):
-                          ux=xx[i:i+19];w=angular(U[i:i+19],qq,m);di=add(w,partition(ux,n),C);moved=g[i:i+19]+di
-                          metric=D.stats(moved,hold[i:i+19]);cur=metric['gram']
-                          if cur>out['gram']:
-                              a,b=metric['location'];out['gram']=cur;out['where']=[float(ux[a]),float(qq[b])]
-                          out['curvature']=max(out['curvature'],metric['curvature'])
-                          out['position']=max(out['position'],float(np.linalg.norm(di[:,:,0],axis=2).max()))
-                      row['levels'].append(out)
-                      np.savez_compressed('whole-clock-%d-%d-%d.npz'%(part,len(book),n),c=C,n=n,m=m,t=t)
-                  book.append(row);print('CONTINUOUS_PHYSICAL_CLOCK',json.dumps(row),flush=True)
-                  Path('whole-clock-%d.json'%part).write_text(json.dumps(book))
-          if __name__=='__main__':run()
-          SPHERE
-          python -m py_compile timed.py
-          pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          python -u timed.py
+          from flint import arb,arb_mat,ctx
+          from frozen import bases,U0,V0,X,geom,seam,xk,yk,d,m,k,zinit
+          ctx.prec=192
+          maxmode=max(25,m)
+          F=lambda x:Fr.from_float(float(x))
+          def ball(x):return arb(x.numerator)/x.denominator
+          def ar(lo,hi):return ball(lo).union(ball(hi))
+          def low(v):return float(v.lower())-1e-11*(1+abs(float(v.lower())))
+          def high(v):return float(v.upper())+1e-11*(1+abs(float(v.upper())))
+          def shift(p,a,h):
+              return [sum(p[n]*comb(n,j)*a**(n-j) for n in range(j,len(p)))*h**j for j in range(len(p))]
+          def diff(p,n):
+              return [v*prod(range(i-n+1,i+1)) for i,v in enumerate(p) if i>=n] or [Fr(0)]
+          def poly(p,x):
+              a=0
+              for b in reversed(p):a=a*x+b
+              return a
+          def herm(a,b,c,A,B,C,h):
+              b=b*h;c=c*h*h/2
+              I=A-a-b-c;J=B*h-b-2*c;H=C*h*h/2-c
+              return [a,b,c,10*I-4*J+H,-15*I+7*J-2*H,6*I-3*J+H]
+          def combine(a,b):
+              return [(a[j] if j<len(a) else 0)+(b[j] if j<len(b) else 0) for j in range(max(len(a),len(b)))]
+          def corrections():
+              R=F(geom.R);Xh=F(X);s,S=map(F,seam)
+              T=[[Fr(1)],[Fr(-1),Fr(2)]]
+              for n in range(2,d+1):T.append(combine(combine([-2*x for x in T[-1]],[0]+[4*x for x in T[-1]]),[-x for x in T[-2]]))
+              C={};i=0
+              for c in range(3):
+                  for mu in range(int(c!=2),m+1,2):
+                      L=bases[f'g0_m{mu}'];N=L.shape[1];block=list(map(F,zinit[i:i+N]));i+=N
+                      if mu==0:continue
+                      A=[sum(b*F(v) for b,v in zip(block,row)) for row in L]
+                      p=[Fr(0)]*(d+1);q=[Fr(0)]*(mu+2*(k-1)+1)
+                      for j,u in enumerate(A[:d+1]):
+                          for h,v in enumerate(T[j]):p[h]+=u*v
+                      for j,u in enumerate(A[d+1:]):
+                          for b in range(j+1):
+                              w=comb(j,b)*comb(j+mu,j-b)
+                              for h in range(j-b+1):q[mu+2*(b+h)]+=u*w*comb(j-b,h)*(-1)**(j-b-h)
+                      P=[poly(diff(p,h),Fr(1))/Xh**h for h in range(3)]
+                      Q=[poly(diff(q,h),Fr(1))/R**h for h in range(3)]
+                      H=herm(-p[0] if c==2 else 0,-p[1]/Xh if c!=2 else 0,-2*p[2]/Xh**2 if c==2 else 0,
+                             Q[0]-P[0],s*Q[1]-P[1],s*s*Q[2]+S*Q[1]-P[2],Xh)
+                      C[c,mu,0]=combine(p,H);C[c,mu,1]=q
+              assert i==zinit.size
+              return C
+          def segment(side,j,C):
+              arr=V0 if side else U0;knots=yk if side else xk
+              left=F(knots[j]);h=F(knots[j+1])-left;scale=F(knots[-1]);s,S=map(F,seam)
+              rows=[[[] for _ in range(3)] for _ in range(3)]
+              for c in range(3):
+                  for mu in range(1,maxmode+1):
+                      if (mu%2==0)!=(c==2):
+                          for o in range(3):rows[o][c].append([arb(0)])
+                          continue
+                      u=shift(C.get((c,mu,side),[Fr(0)]),left/scale,h/scale)
+                      if mu<26:
+                          a,b,k0=map(F,arr[0,0,j,:,mu,c])
+                          if not side and j+2==len(xk):
+                              A,B,K=map(F,V0[0,0,-1,:,mu,c]);K=s*s*K+S*B;B=s*B
+                          else:A,B,K=map(F,arr[0,0,j+1,:,mu,c])
+                          u=combine(u,herm(a,b,k0,A,B,K,h))
+                      if side and not j:
+                          assert u[0]==0;u=[v/h for v in u[1:]]
+                      mu_sign=mu if c==1 else -mu
+                      for o in range(3):rows[o][c].append([ball(mu_sign*v/h**o) for v in diff(u,o)])
+              return rows,left,h
+          @lru_cache(None)
+          def angle(n):
+              qm=[arb.pi()*j/(2*n) for j in range(n+1)]
+              q=[a.union(b) for a,b in zip(qm,qm[1:])]
+              return [arb_mat([[(z*mu).cos() if c==1 else (z*mu).sin() for z in q] for mu in range(1,maxmode+1)]) for c in range(3)]
+          def enclosure(side,j,seg,lo,hi,n):
+              rows,left,h=seg;u=ar(lo,hi);R=ball(left)+ball(h)*u;Q=angle(n)
+              V=[(arb_mat([[poly(p,u) for p in rows[o][c]] for o in range(3)])*Q[c]).tolist() for c in range(3)]
+              v1=[];v2=[]
+              for i in range(n):
+                  Y=[[V[c][o][i] for c in range(3)] for o in range(3)]
+                  A,B,C=Y;g=sum(a**2 for a in A)
+                  floor=Fr(7439,10000) if side else Fr(5187,100000)
+                  if side and j:floor*=left**2
+                  lower=max(float(g.lower())-1e-12*(1+abs(float(g.lower()))),float(floor)*(1-1e-10))
+                  v=arb(lower).union(g.upper()).sqrt()
+                  T=sum(a*b for a,b in zip(A,B))/v
+                  U=(sum(b**2+a*c for a,b,c in zip(A,B,C))-T**2)/v
+                  if side and not j:T,U=v+R*T,2*T+R*U
+                  v1.append(T);v2.append(U)
+              l=sum(v1)/n;ll=sum(v2)/n
+              return [low(l),high(l),low(ll),high(ll)]
+          def main():
+              part=int(os.environ['SECTION']);side=part//6;rem=part%6
+              C=corrections();rows=[]
+              for j in range(rem,len(yk if side else xk)-1,6):
+                  s=segment(side,j,C)
+                  def visit(a,b,D):
+                      v=enclosure(side,j,s,a,b,72 if D==0 else 192)
+                      if v[0]<=0<=v[1] and v[2]<=0<=v[3] and D<5:
+                          mid=(a+b)/2;visit(a,mid,D+1);visit(mid,b,D+1);return
+                      x,h=s[1:]
+                      rows.append(dict(j=j,depth=D,radial=[float(x+a*h),float(x+b*h)],v=v))
+                  visit(Fr(0),Fr(1),0)
+              path=Path('profile-%d.json'%part);path.write_text(json.dumps(rows,separators=(',',':'))+'\n')
+              print('PROFILE',part,len(rows),'candidates',[(x['radial'],x['v']) for x in rows if x['v'][0]<=0<=x['v'][1]],'sha256',hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)
+          main()
+          PROFILE
+          python -m py_compile profile.py
+          python -u profile.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: continuous-physical-clock-${{ matrix.section }}
+          name: physical-initial-parallel-profile-${{ matrix.section }}
           path: |
-            ${{ runner.temp }}/data/whole-clock-*.json
-            ${{ runner.temp }}/data/whole-clock-*.npz
-            ${{ runner.temp }}/data/timed.py
+            ${{ runner.temp }}/profile-*.json
+            ${{ runner.temp }}/profile.py
           retention-days: 30
