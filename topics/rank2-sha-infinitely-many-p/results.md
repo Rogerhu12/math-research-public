@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2637（The whole relative primary and the actual three-generator orbit quotient are free at the prescribed exponent）**。R2633 三生成域，$n=p^m,\ s_p=2k+2\le p+1$，$b=\sum_{j=1}^k j^2$。惯性范数核上的实际单轨道单槽余群恰 $(O/n)^b$，实相对范数核整个通常主部恰 $(\mathbf Z/n)^{2b}$。更精确地，后者的单槽模型是前者两份，保留完整群环作用。由交替三变量初项的几何余维三和两种自由分解直接得到。[完整证明](results/R2637-the-whole-relative-primary-and-the-actual-three-generator-orbit-quotient-are-free-at-the-prescribed-exponent.md)。
+
 - **R2636（One toric center reconstructs the original fine point class and the sharp cost of usual norm lifts）**。一个秩二环面的 Poincaré 1-motive 以两真中心坐标重建 $z_Q/z_P$ 和非零 fine 类。正号反圆塔整 usual Selmer 格自某层 $N$ 后稳定，深层余限制为乘 $p^{n-N}$，给定底类最小分母为 $(n-N-v(x))_+$；非零底值大类必须最终离开 usual 局部条件。[完整证明](results/R2636-one-toric-center-reconstructs-the-original-fine-point-class-and-the-sharp-cost-of-usual-norm-lifts.md)。
 
 - **R2635（An exterior-independent Robert derivative and a polynomial threshold for deciding the original first wild orbit）**。构造与外 $\ell$ 无关的 $A_j\in D_p$，Fourier 系数 $c_\eta$ 为原中心值固定常数乘 $p^2$。两处连通整角色迹给 $J c_\eta/p$ 为代数整数，范数积 $N_p$ 判原野一层。$|N_p|^{1/[2(p-1)]}\le p^{5/4+o(1)}$。每个 $\ell>p^{5/4+\epsilon}$ 且 $\operatorname{ord}_p(\ell)=p-1$ 的指定类群角精确判决原野一层；非零时全部原根例外外素之积亦有同一上界。[完整证明](results/R2635-an-exterior-independent-robert-derivative-and-a-polynomial-threshold-for-deciding-the-original-first-wild-orbit.md)。
