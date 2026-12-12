@@ -479,3 +479,5 @@
 [六次球内藏曲面片的有向法向逆像与非零面积修复荷](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#certified-inverse-sheets-on-the-terminal-physical-sphere)。两对终球内藏异号逆片均有凸包内余与主率余。另[六步球](results/R940-a-smooth-positive-comparison-tensor-approximates-the-optimal-log-strain-on-every-material-fiber-with-a-relative-bound.md)全时法管达 .0999D₀；[九剖面球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md)三层材料图与同末双签已严过，整管待证。
 
 - R940 已证明 [掉阶消失时的轴线输运](results/R940-vanishing-rotation-poles-transport-the-extended-right-line-even-on-their-cancellation-set.md) 分离有理转动乘积的通用最高阶稠密非零仍刚；开片消失、轴线奇点或碰撞另查。
+
+- [Shared and oppositely signed support changes on Gauss sheets of a torus](results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md). The full tensor difference restricts the common metric scale to at most two candidates on a regular pair with invertible Sylvester operator. A signed change across protected material cuts keeps the area condition linear.
