@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：f8a0f5f3d22570526a72b1de292766f445bb130e。
+最近读过 README 的提交：efb698b1abda3df93324400346620a1f05980dd8。
 
 ## 近期已证明
+
+- [**R2119-joint-three-pair-images-from-the-original-denominator-depth**](results/R2119-joint-three-pair-images-from-the-original-denominator-depth.md) 已证明。任何固定有限组 ℓ≥5，在半次幂个实际剖面上，三对曲线在 L 合成全部阿贝尔扩张上同时包含深度 h_ℓ=min_q v_ℓ(d_q) 的三个主同余核。若各 h_ℓ=0，满直积在加入全部有理椭圆挠点后仍保持。用同一真极点的三种惯性位置及共轭简单商的非稳定性。
 
 - [**R2119-separate-simple-collisions-of-all-three-cyclic-ratios-on-the-elliptic-tower**](results/R2119-separate-simple-collisions-of-all-three-cyclic-ratios-on-the-elliptic-tower.md) 已证明。任意平衡剖面在原椭圆模曲线的所有更深挠点级上，三个 W(r_i) 的函数域幂类逐一独立。Poisson 次项把第三标记分开，再比较十六个目标的简单原像数和次项零点数。特别地原始三分点的旋转范数在这些函数域中不能成为立方。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-successive-rotation-coincidences-force-unramified-cubic-rank-in-the-original-field**](results/R2119-successive-rotation-coincidences-force-unramified-cubic-rank-in-the-original-field.md) 已证明。原始 r,z,r³,z³,… 相邻两组三次旋转都退化为单一立方类时，后一组在 L 中三以外全部不分歧。固定长度下所有这样的 z 列、r 列分别独立，二挠符号非平凡时两列直和。扣除三上局部维数后均进入真极点全分裂的无分歧类群商。
 
-- [**R2119-a-second-cubic-field-in-each-dimension-of-the-raw-rotation-module**](results/R2119-a-second-cubic-field-in-each-dimension-of-the-raw-rotation-module.md) 已证明。三种旋转模维数全部给出第二个独立三次域，在每个真极点有局部一次因子。维数一和三的二次符号为 εδ，维数二为 ε。维数一时判别式随 p 一致趋于无穷；一和二的新增三次分歧强迫三个比值同时约化为三次单位根。
-
 ## 当前缺口和工作文件
 
-这排除了用整个模曲线上的根式恒等式迫使范数为零，仍需专属于实际点及其有理性的约束。
+深度可能任大，更未处理整源上的有限层三对独立性。满像已表明这些二根曲线不可能由有理椭圆挠点统一供应。
 
-比较同一组标记的完整轨道与分点域上的同源图，寻找原点被迫落在特殊子簇的条件。
+研究无极点时在全部有理挠点域上余下的李代数，并检验固定覆盖提升的几何必要条件。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
