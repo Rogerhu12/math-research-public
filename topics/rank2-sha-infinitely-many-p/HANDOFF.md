@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2618：A square-root logarithmic saving and whole cyclotomic class groups over growing multiquadratic fields
-
-固定阶 $d$、二次导子 $f\le(\log X)^A$，整 Bernoulli 轨道坏素数 $O(X f^{\varphi(d)/2}(\log\log X)^{O_d(1)}/\log^{3/2}X)$。相对密度一处对任意 $c<1/2$，全部 $q\le c\log\log p$ 平方根与原生三、四、六次圆分子域的合成全 $p$ 类群皆零。[完整证明](results/R2618-a-square-root-logarithmic-saving-and-whole-cyclotomic-class-groups-over-growing-multiquadratic-fields.md)。
-
 ### R2619：Seventh powers of Robert units and independent supersingular reduction tests for the original first wild orbits
 
 原第一野中心消失迫使所有指定角向 Robert 单位差在真单位群为 $\ell$ 次幂，可取 $\ell=7$。对惯性 $t\equiv-1\bmod\ell$，同一二次剩余域检验全零精确相对密度 $\ell^{-r_p}$，各固定有限研究窗独立。$r_p$ 为无类群角分量剩余度总和，正即原第一层非零。[完整证明](results/R2619-seventh-powers-of-robert-units-and-independent-supersingular-reduction-tests-for-the-original-first-wild-orbits.md)。
+
+### R2620：One fixed nonzero quadratic trace of the complete old kernel at both study types
+
+同一固定 $M,T,2T$ 和原旧核的完整二次迹 $D\in\sqrt{-3}\mathbf Q^\times$，在普通和惯性各一正密度由真实有理源的素于 $p$ 倍实现。$4D$ 的极化给有限个本处 Frobenius 中心带号积，深度 $e>d$ 阶恰 $p^{e-d}$。仍是非平辅助角色互逆收缩。[完整证明](results/R2620-one-fixed-nonzero-quadratic-trace-of-the-complete-old-kernel-at-both-study-types.md)。
