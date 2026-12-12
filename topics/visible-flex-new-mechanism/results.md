@@ -477,3 +477,5 @@
 - [Changed screw meridian and inward-ball hull](results/R940-a-changed-screw-meridian-fits-its-initial-inward-rolling-balls-below-the-closed-diameter-budget.md) — Real new strip, common metric exact throughout, inward hull diameter <9.111183 at r=.92 and endpoint SO(3)/reversed discrepancies >2.86771522/2.92508282. All-time closed filling remains open.
 
 - [Two genuinely nonhelical common-metric collars](results/R940-two-exact-boundary-collars-of-the-new-screw-meridian-can-leave-its-screw-symmetry.md) — All 12288 material-time boxes on the new meridian have negative Gauss curvature and a noncharacteristic boundary. The resulting two exterior collars admit independent changes with no local one-parameter symmetry.
+
+- R940 已证明 [鞍相两号压力全尺度乘积下界](results/R940-the-product-of-the-two-focal-pressures-has-a-lower-bound-at-every-small-scale-on-the-saddle-phase.md) 另选仍双饱和的峰物，在a.e.鞍点对任δ>0，所有小r均有m₊m₋≥r^(6+δ)，各≥r^(4+δ)。长块版另论。
