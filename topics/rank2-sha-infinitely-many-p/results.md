@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2230（A height bound for marked Kummer subgroups and the cost of generation by abelian CM points）**。在 $K^{\rm ab}$ 的任意秩 $k$ 点格 $L$，Kummer 标记子群满足 $|A|\le(\gamma_k/c_p)^{k/2}\sqrt{\det L}$，与厚度无关。独立混合阶原类给去迹 regulator 下界。用 Pazuki 同源高度界限制低成本 CM 点可生成的原标记数。[完整证明](results/R2230-a-height-bound-for-marked-kummer-subgroups-and-the-cost-of-generation-by-abelian-cm-points.md)。
+
 - **R2229（Density at the actual study primes and exact local double zeros in an order-one perturbation）**。R2226 的几何稠密性推广到真正普通 $p-1$、惯性 $p+1$。非零多项式测试在每个可行素数级数上以正下密度非零。另有整系数导数列在保留曲率、19 极限、有限中心数据和原二阶增长指标时，在其余每处零温和角正权恰由单位乘 $T^2$ 插值。它与原 $C$ 相差阶至多一的整函数。[完整证明](results/R2229-density-at-the-actual-study-primes-and-exact-local-double-zeros-in-an-order-one-perturbation.md)。
 
 - **R2228（The primitive base denominator reads the strict old-point height to double precision）**。严格实际点的无标记原始分母商 $d_m$ 满足 $\psi(d_m)\equiv1+p^m u^2 H_p\bmod p^{2m}$，高度消失等价于无界层序列上的双精度同余。高度非零时每层有阶至少 $p^{m-h}$ 的原始标记。首层大分裂处和固定素数无界层均有独立短代表对。[完整证明](results/R2228-the-primitive-base-denominator-reads-the-strict-old-point-height-to-double-precision.md)。
