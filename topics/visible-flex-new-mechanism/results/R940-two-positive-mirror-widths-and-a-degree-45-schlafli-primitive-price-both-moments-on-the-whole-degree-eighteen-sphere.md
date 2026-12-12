@@ -105,3 +105,61 @@ For the unmarked terminal witness write \(B_i\) for the planar areas of the boun
 by the [directed physical section calculation](R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md#one-specified-terminal-volume-witness-on-the-whole-610-ppm-motion), the quarter exchange and \(\Delta B_z=0\). Changing the terminal pair to \(b+\delta,b-\delta\) costs at most \(2|\delta|(B_y+B_z)+4\delta^2 L_{yz}\) in volume. The endpoint surfaces fit in the same ball of radius \(<1.495\), so \(B_i<7.03,\ L_{yz}<3\). The prepared movie therefore has terminal volume separation \(>.00263\). With \(A_*<23.570,\ M_*<18.118\), the one-sided parallel volume bound for Hausdorff distance .000111 gives \(23.570(.000111)+18.118(.000111)^2+4\pi(.000111)^3/3<.00263\). Hence \(\delta_E>.000111\) in physical length, at the same endpoint as the two marked estimates.
 
 Thus the remaining original sphere integral windows would simultaneously produce exact constancy of both moments, all-time reach greater than a tenth of the changed initial diameter, the indicated terminal witnesses and a global .00730 tensor bound. The two directed time quadratures still in progress are needed to turn this numerical conditional into an unconditional T18 statement. Neither the two moments nor this fixed tensor bound supplies uniform one ppm.
+
+
+## Holding one whole meridian as well as the two surface integrals
+
+Three positive insertions can retain a specified vertical mirror length without any change of scale. All three initial widths can be chosen below the certified diameter budget. In the order \(x,y,z\), take
+\[
+ (a,b,c)=(.00035,.00072,.00046),\qquad P_x^*=P_{x,0}+4(b+c).
+\]
+Set \(m=-\Delta M/(2\pi),\ p=\Delta P_x/4,\ w_x=a+m+p,\ T=b+c-p\). Insert \(w_y+w_z=T\) first. This produces the exact mirror length \(P_x^*\). Inserting \(w_x\) on that mirror then adds \(2P_x^*w_x\) to the actual area, and the three widths together set the total mean curvature to \(M_0+2\pi(a+b+c)\). At zero time the target area is
+\[
+ A_*=A_0+2P_x^*a+2P_{y,0}b+2P_{z,0}c+8bc .
+\]
+It remains to solve the strictly increasing scalar equation
+\[
+ A_t+2P_x^*w_x+2P_zT+2(P_y-P_z)w_y+8w_y(T-w_y)=A_* .
+\]
+
+The following tighter whole-time input windows suffice on the actual degree-eighteen motion:
+\[
+\begin{split}
+ -.00016<\Delta A<.00064,&\qquad -.00093<\Delta M<.00079,\\
+ -.00076<\Delta P_x<.00041,&\qquad -.00066<\Delta P_y<.00051,\qquad
+ |P_{x,0}-P_{y,0}|<.00020 .
+\end{split}
+\]
+Use the same absolute perimeter and initial moment windows as in the two-width calculation. The certified 610 ppm metric gives \(|\Delta P_z|<.00390\). Write \(D=P_{y,0}-P_{z,0}>2.84\). The gaps below and above target at \(w_y=0,T\) are exactly
+\[
+\begin{aligned}
+  L&=2bD+8bc-\Delta A-2P_x^*m-2p(P_x^*-P_z)-2(b+c)\Delta P_z,\\
+  U&=2cD-8bc+\Delta A+2P_x^*m+2p(P_x^*-P_y)+2(b+c)\Delta P_y .
+\end{aligned}
+\]
+The input windows give \(L>.000121,\ U>.000119,\ w_x>.0000342\). Here \(P_x^*<9.195,\ 0<P_x^*-P_z<2.925,\ |P_x^*-P_y|<.045\). Both residual widths are strictly positive uniformly in time. All three complete integral quantities are exactly constant by construction. The initial diameter is below \(2.98824+2\sqrt{a^2+b^2+c^2}+10^{-8}<2.990087\); the transferred signed tube is greater than .29901999. The three-step material Fermi map has extra length factor at most \((1+S/(3h))^3\), where \(S=a+b+c+m<.001679,\ h=.46\). The complete tensor error is below .00857 against one fixed metric after an arbitrarily small equivariant preparation and smoothing.
+
+The terminal widths equal \(a+p,b-p,c\) exactly, with \(p=(P_{y,0}-P_{x,0})/4\). The first and second vertical periods are exchanged on the underlying sphere and the horizontal period is unchanged. Substitution in the area equation gives zero residual for these three widths, and monotonicity gives uniqueness. In fact **all five** quantities agree between the two ends. The initial horizontal half-chord gap loses at most \(|p|<.00005\); it still gives terminal marked displacement \(>.300012D_0^{\rm new}\) for either sign of a rigid alignment. With all \(B_i,L_{ij}\) referring to the original initial body, the exact signed terminal volume difference factors as
+\[
+  (a+p-b)
+   \bigl[2(B_y-B_x)-4p L_{xy}+4c(L_{yz}-L_{xz})-8cp\bigr].
+\]
+This follows by the mirror exchange in the three-width volume formula, including its triple term. The true section separation \(B_y-B_x>2.2569\), the length bound \(L_{ij}<3\) and the width margin \(|a+p-b|>.00032\) give \(|\Delta V|>.00144\) after a sufficiently small preparation. The one-sided parallel volume estimate gives \(\delta_E>.000060\) at this same terminal time. Continuous spatial and time interval coverage for the tighter input remains necessary.
+
+For these two new meridian input windows use each individual true mirror curve \(C_t\) with the original material parameter \(u\). With \(k=\sqrt{1.000610/.999390}\), the degree-36 cosine polynomial
+\[
+        Q_t=\tfrac12\int\left(|C_t'|^2/|C_0'|+|C_0'|\right)\,du
+\]
+lies in \([P_t,P_t+\tfrac12(k-1)^2P_0]\). Reconstruct from 55 directed arclengths on each mirror at angles \(j\pi/108,\ j=0,\ldots,54\). Exchange the two **physical lengths** on the second half of the movie and make the full even extension to 216 nodes. The kernel \((108F_{108}-36F_{36})/72\) reproduces the energy polynomial without aliasing and has discrete absolute mean at most two. Centering the one-sided energy difference leaves at most \(3(k-1)^2P_0/4\), in addition to twice the directed node radius and the initial node error. The [position-based checker](../scripts/r940_enclose_both_complete_vertical_mirror_perimeters_at_every_time_of_the_degree_eighteen_sphere.py) prices each true quintic radial curve between its subdivided chords and control polygon. It then encloses the continuous trigonometric reconstruction and its derivative remainder. This argument does not require the energy polynomial for one mirror to coincide with the reflected polynomial for the other mirror.
+
+## Four quantities under three positive widths and a homothety
+
+On either input movie write \(P=(P_x,P_y,P_z)\), \(B=4(\mathbf1\mathbf1^T-I)\), and form
+\[
+ \eta=(M/(2\pi)-P_x/4,\ M/(2\pi)-P_y/4,\ (P_x+P_y)/4-M/(2\pi)).
+\]
+The change in \((M,P_x,P_y)\) from inserting widths \(w\) is the invertible linear map sending \(\eta\) to \((M,P_x,P_y)\). If \(b\) is the initial triple of widths and \(h=b+\eta_0\), first scaling by \(d>0\) and then inserting \(w=h-d\eta\) sets these three quantities to their respective initial targets. Because \(P-B\eta=(0,0,Z)\), \(Z=\sum P_i-4M/\pi\), the area requirement reduces to
+\[
+ d^2 C_t+2d h_z Z_t=C_0+2h_z Z_0,\qquad C=A-2P\cdot\eta+\eta^TB\eta .
+\]
+The coefficients are true functionals of the physical input. A positive simple root near one gives the fourth complete quantity. The horizontal initial widths do not affect the root and may be raised afterwards to make their minima strictly positive. Each candidate requires a positive third width, its own initial diameter and the time-scaled tube. The terminal transfer and volume factor above also apply if the simple scale branch returns to \(d=1\) at the exchanged endpoint. The unmeasured fifth quantity on the interior is the horizontal mirror perimeter. Finite evaluations alone do not certify the continuum root or the continuous geometric budgets.
