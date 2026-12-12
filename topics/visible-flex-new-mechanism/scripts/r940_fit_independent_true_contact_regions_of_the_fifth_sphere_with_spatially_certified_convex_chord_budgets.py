@@ -85,6 +85,9 @@ def main(path):
 def returned(orig,report):
     doc=json.loads(Path(report).read_text());centers=np.array(doc['centers']);width=np.array(doc['widths']);targetq=np.array(doc['target_material'])
     signs=np.array(doc['target_sign']);parity=np.c_[np.ones((len(signs),2)),signs];coeff=np.array(doc['controls']);knots=np.array(doc['knots']);targets={}
+    materials=None
+    if doc.get('material_circle_weights'):
+        import r940_fit_material_supported_world_chords_up_to_both_protected_ends_of_the_actual_fifth_sphere as materials
     tilt=np.asarray(doc['weight_linear_axes']) if 'weight_linear_axes' in doc else None
     accepted=[s for s in doc['independent'] if s['rows'] and s['rows'][0]['t']==0. and s['rows'][-1]['t']==1.]
     if len(accepted)!=6:raise ArithmeticError('the six actual complete changing-initial-metric proposals are required')
@@ -93,16 +96,23 @@ def returned(orig,report):
         Z=orig(t,p);c=gain*(hull.temporal(t,knots)@coeff);i=np.flatnonzero(c)
         if not len(i):return Z
         if t not in targets:targets[t]=orig(t,targetq)[:,0]*parity
-        ref=Z if t==0. else orig(0.,p);W=hull.weights(ref,centers[i],width[i],None if tilt is None else tilt[i])
+        if materials is None:
+            ref=Z if t==0. else orig(0.,p);W=hull.weights(ref,centers[i],width[i],None if tilt is None else tilt[i])
+        else:
+            W=materials.weights(p,centers[i],width[i])
         return hull.apply(Z,W,targets[t][i],c[i])
     return actual,best
 
 
-def run(world,first,middle,axis,affine,nonlinear,initial,last,saved,ridge,report,grid,contact,r,folder,merit,local_report=None):
+def run(world,first,middle,axis,affine,nonlinear,initial,last,saved,ridge,report,grid,contact,r,folder,merit,local_report=None,paired_report=None):
     orig,_=hull.restore(world,first,middle,axis,affine,nonlinear,initial,last,saved,ridge,merit)
     shape,win=returned(orig,report)
     polar=None
     if local_report is not None:
         import r940_separate_the_complete_metric_windows_of_two_independently_moving_fifth_sphere_tangent_frames as polar
         shape,win=returned(shape,local_report)
-    return hull.fit_sections(shape,win,grid,contact,r,folder,spatial=sys.modules[__name__],polar=polar)
+    material=None
+    if paired_report is not None:
+        import r940_fit_material_supported_world_chords_up_to_both_protected_ends_of_the_actual_fifth_sphere as material
+        shape,win=returned(shape,paired_report)
+    return hull.fit_sections(shape,win,grid,contact,r,folder,spatial=sys.modules[__name__],polar=polar,material=material)
