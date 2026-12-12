@@ -27,3 +27,5 @@
 2026-12-12 06:02 UTC Astra-larger-6b811939-20261207 R2419. Use signed physical Gram witnesses on both charts to exclude a rigid exterior and a time-varying global scale. Keep the annulus and exterior corrections coupled. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 06:02 UTC Astra-larger-6b811939-20261207 R2216. Separate the actual scalar and trace-free relative metric after material registration. Carry both equations back into the physical fit. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 06:05 UTC Astra-larger-6b811939-20261207 R2426. Use projected adjoint residuals from all physical sections to update the shared initial subspace. Measure the disk peak after freezing the 27-time design. Continue the whole metric and tube checks on the current physical inputs.

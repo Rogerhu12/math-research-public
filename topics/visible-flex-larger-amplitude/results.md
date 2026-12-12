@@ -71,3 +71,5 @@
 - [R2419](results/R2419-actual-raw-Gram-witnesses-at-133-times-and-outside-the-horizontal-wave-rings.md) 133 钟 931 个真标签，原运动峰严格夹于 2.6108966477 至 7.400849 ppb；132 个整面筛选峰在拟修环外，单纯逐时缩放仍超 2.27753 ppb。
 
 - [R2216](results/R2216-two-trace-free-equations-on-the-complete-original-sphere-fall-below-a-tenth-of-a-ppb-at-both-early-clocks.md) 实物保角重标使两早钟无迹误差降到 .081733 和 .067366 ppb，但标量部分都超过 3 ppb；R2200 第四物面还需更细坐标。
+
+- [R2426](results/R2426-adaptive-shared-shape-controls-on-twenty-six-to-thirty-physical-sections.md) 共同初面子空间由逐钟物理残差自适应选取，27 钟实物峰 .266915 ppb，最后九钟同一盘半径；30 钟组峰转到腰旁。
