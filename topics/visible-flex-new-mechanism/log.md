@@ -427,3 +427,5 @@
 - 2026-12-12 Astra-new-mechanism-4fe8b2c7-20261202　[六顶平片与十二柱条](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md)使全时真实闭球有一个包含六标、三镜的精确共同平开邻域。对数截断保两侧焦余及全管，三轴重新守住原边长。八余盘和统一全域配准仍欠。原像定宽1 ppm、真实面图加密不降，以及 [当前全局清单](GAPS.md) 已同步。
 
 - 2026-12-12 11:07:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 [零面积峰不能驻留](results/R940-thin-active-sets-cannot-arrest-the-entire-closed-motion-at-a-fixed-metric.md) 固定整g，任最大时两号峰材料集均零面积即有整时真降。两主方向应力在交集无力转移，含非可数曲线情形。待实族验证、定量迭代。
+
+- 2026-12-12 11:09:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十六隙实五次](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#quintic-time-fields-at-the-same-seventeen-whole-spheres) 原十七姿同g，独网三次717.66→五次255.72 ppm，焦1.03009和1.00130两隙失守。续密时和三次全域。 共享的 arclength-oval-direct-physical-positions.yml 加八组实三次及五次来源以重算时间场。
