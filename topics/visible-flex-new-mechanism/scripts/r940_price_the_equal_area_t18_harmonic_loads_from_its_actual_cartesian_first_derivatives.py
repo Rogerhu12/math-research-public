@@ -129,7 +129,8 @@ def evaluate(jet, material, modes, coefficients, derivatives, capture_capacity=F
             return dict(uv=value.reshape(-1,2),mass=(measure*K).ravel(),
                         physical=4*measure.ravel()/area,area=area,
                         square=square_weight.ravel(),log_area=log_area.ravel(),
-                        inverted_area=float(-np.minimum(square_weight,0).sum()))
+                        inverted_area=float(-np.minimum(square_weight,0).sum()),
+                        dirichlet=np.asarray(capacities))
         if capture_capacity!='fixed':
             result = (moments/area, area, capacities, 4*measure.ravel()/area, H.ravel(), K.ravel(), phi)
             return (*result,value.reshape(-1,2)) if capture_capacity=='local' else result
@@ -584,11 +585,18 @@ def fixed_normal_worlds(settings,root,out,cfg,raw):
                 return float(np.linalg.norm(weights*(obs-target)))
             if inherited is not None:
                 transport=measured(inherited[index])
-            if j not in (0,36):
+            axes=settings.get('release_terminal_axes',False)
+            available=budget if j!=36 else min(budget,1.e-4)
+            if j!=0 and (j!=36 or axes):
                 # Frank-Wolfe on the fixed first-order area and mean-curvature
                 # constraints, with a certified global ambient derivative bound.
-                operator=weights[:,None]*J*(budget/limits)
+                operator=weights[:,None]*J*(available/limits)
                 Aeq=moment_cols/limits
+                if axes:
+                    pairs=sorted({(axis,wave[axis]) for axis,wave in bank})
+                    axis_rows=np.array([[float((axis,wave[axis])==pair)
+                                         for axis,wave in bank] for pair in pairs])
+                    Aeq=np.vstack([Aeq,axis_rows/limits])
                 Aeq=Aeq/np.maximum(np.linalg.norm(Aeq,axis=1)[:,None],1.e-20)
                 x=np.zeros(len(bank))
                 for _ in range(15):
@@ -597,7 +605,7 @@ def fixed_normal_worlds(settings,root,out,cfg,raw):
                     if np.max(abs(obj))<1.e-30:
                         break
                     result=linprog(obj/np.max(abs(obj)),A_ub=np.ones((1,len(obj))),b_ub=[1],
-                                   A_eq=np.c_[Aeq,-Aeq],b_eq=[0,0],bounds=(0,None),method='highs')
+                                   A_eq=np.c_[Aeq,-Aeq],b_eq=np.zeros(len(Aeq)),bounds=(0,None),method='highs')
                     if not result.success:
                         raise RuntimeError(result.message)
                     direction=result.x[:len(x)]-result.x[len(x):]-x
@@ -606,8 +614,15 @@ def fixed_normal_worlds(settings,root,out,cfg,raw):
                     x+=scale*direction
                     if scale<1.e-10:
                         break
-                trial=budget*x/limits
-                trial/=max(1.,float(np.abs(trial)@limits/budget))
+                trial=available*x/limits
+                if axes:
+                    # Enforce the constraints in the returned coefficients as well.
+                    for axis,k in pairs:
+                        ids=[j for j,(i,wv) in enumerate(bank) if (i,wv[i])==(axis,k)]
+                        trial[ids[0]]=-sum(trial[j] for j in ids[1:])
+                trial/=max(1.,float(np.abs(trial)@limits/available))
+                if axes:
+                    trial*=1.-1.e-9
                 for gain in (1.,.5,.25,.125):
                     price=measured(gain*trial)
                     if price<best:
@@ -645,6 +660,8 @@ def fixed_normal_worlds(settings,root,out,cfg,raw):
         if green_raw:
             for label,values in (('raw',green_raw),('changed',green_changed)):
                 green[label]=compare_neumann_movies(values,settings['neumann_degrees'])
+                for grid,alpha in settings.get('green_cutoffs',[]):
+                    green[label][f'direct_green_{grid}_{alpha}']=cutoff_neumann_movie(values,grid,alpha)
                 np.savez_compressed(out/f't18-neumann-{label}-{nr}-{na}.npz',
                     clocks=np.asarray(settings['clocks']),
                     curvature=np.stack([item['curvature'] for item in values]),
@@ -653,7 +670,10 @@ def fixed_normal_worlds(settings,root,out,cfg,raw):
             print('TRUE NEUMANN CURVATURE AND DIRECT LOG AREA',nr,na,order,json.dumps(green),flush=True)
         levels.append(dict(mesh=(nr,na,order),records=records,neumann=green))
         (out/'t18-fixed-world-normal-response-and-feasible-harmonic-loads.json').write_text(
-            json.dumps(dict(modes=modes,world=bank,levels=levels),indent=2)+'\n')
+            json.dumps(dict(modes=modes,world=bank,levels=levels,
+                exact_axis_convention=('For each (axis, own frequency), replace the first coefficient '
+                    'by the exact negative sum of the other stored coefficients.'
+                    if settings.get('release_terminal_axes',False) else None)),indent=2)+'\n')
 
 
 def neumann_measurements(data,degrees):
@@ -669,6 +689,8 @@ def neumann_measurements(data,degrees):
                 direct=moments(data['square']*data['log_area']),
                 constant=moments(data['square']),
                 uv=data['uv'],physical=data['physical'],area=data['area'],
+                absolute_curvature=float(np.abs(data['mass']).sum()),
+                signed_weights=data['mass'],dirichlet=data['dirichlet'],
                 inverted_area=data['inverted_area'])
 
 
@@ -726,3 +748,81 @@ def compare_neumann_movies(values,degrees):
                 signed_square_area=[float(v['constant'][0,0]) for v in values],
                 inverted_area=[v['inverted_area'] for v in values])
     return result
+
+
+def cutoff_neumann_movie(values, grid, alpha):
+    """Period-two reflected heat kernel with its logarithmic singularity capped."""
+    from scipy.special import exp1
+
+    if grid%2 or not 0<alpha<=.5:
+        raise ValueError('expected an even reflected grid and 0<alpha<=1/2')
+    z=2*np.fft.fftfreq(grid)
+    xx,yy=np.meshgrid(z,z,indexing='ij')
+    kernel=np.full((grid,grid),-.25)
+    for i in range(-6,7):
+        for j in range(-6,7):
+            r2=(xx-2*i)**2+(yy-2*j)**2
+            if i or j:
+                kernel+=exp1(r2/4)/(4*np.pi)
+            else:
+                good=r2>0
+                kernel[good]+=exp1(r2[good]/4)/(4*np.pi)
+                inner=good&(r2<alpha**2)
+                kernel[inner]-=np.log(alpha/np.sqrt(r2[inner]))/(2*np.pi)
+                kernel[0,0]+=(np.log(4.)-np.euler_gamma-2*np.log(alpha))/(4*np.pi)
+    for i in range(-3,4):
+        for j in range(-3,4):
+            lam=np.pi**2*(i*i+j*j)
+            if lam:
+                kernel+=np.exp(-lam)*np.cos(np.pi*(i*xx+j*yy))/(4*lam)
+    transform=np.fft.rfft2(kernel)
+
+    def splat(uv,weights):
+        cloud=np.zeros((grid,grid))
+        for su in (-1.,1.):
+            for sv in (-1.,1.):
+                pos=(uv*np.array([su,sv]))*(grid/2)
+                ix=np.floor(pos).astype(np.int64)
+                frac=pos-ix
+                for i in range(2):
+                    for j in range(2):
+                        w=(frac[:,0] if i else 1-frac[:,0])*(frac[:,1] if j else 1-frac[:,1])
+                        np.add.at(cloud,((ix[:,0]+i)%grid,(ix[:,1]+j)%grid),w*weights)
+        return cloud
+
+    def sample(field,uv):
+        pos=uv*(grid/2)
+        ix=np.floor(pos).astype(np.int64)
+        frac=pos-ix
+        ans=np.zeros(len(uv))
+        for i in range(2):
+            for j in range(2):
+                w=(frac[:,0] if i else 1-frac[:,0])*(frac[:,1] if j else 1-frac[:,1])
+                ans+=w*field[(ix[:,0]+i)%grid,(ix[:,1]+j)%grid]
+        return ans
+
+    raw0=np.clip(values[0]['uv'],0,1)
+    fields=[]
+    diagnostics=[]
+    for q,v in enumerate(values):
+        mapped=np.clip(v['uv'],0,1)
+        cloud=splat(mapped,v['signed_weights'])
+        if abs(cloud.sum()-4*v['signed_weights'].sum())>1.e-9:
+            raise ArithmeticError('the four reflected signed mass totals changed')
+        potential=np.fft.irfft2(transform*np.fft.rfft2(cloud),s=(grid,grid))
+        if q==0:
+            reference=potential.copy()
+        diff=2*(potential-reference)
+        log_norm=float(np.log(values[0]['physical']@np.exp(sample(diff,raw0))))
+        fields.append(diff[:grid//2+1,:grid//2+1]-log_norm)
+        diagnostics.append(dict(inverted_area=v['inverted_area'],
+                                clipped=float(np.max(abs(mapped-v['uv']))),
+                                square_energy=v['dirichlet'].tolist(),
+                                absolute_quarter_curvature=v['absolute_curvature']))
+    fields=np.asarray(fields)
+    width=float(np.max(np.ptp(fields,axis=0)))
+    return dict(grid=grid,alpha=alpha,
+                discrete_equal_area_metric=float(np.tanh(width/2)),
+                discrete_free_similarity=cycle_price(fields),
+                reference_relative_extrema=[[float(f.min()),float(f.max())] for f in fields],
+                charts=diagnostics)
