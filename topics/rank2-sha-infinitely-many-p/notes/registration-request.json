@@ -2,67 +2,60 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2329,
-      "source": "notes/2026-12-12-minimum-degree-hyperelliptic-splitting-of-a-usual-class-with-prescribed-fiber-and-visibility-in-the-jacobian.md",
-      "result": "results/R2329-minimum-degree-hyperelliptic-splitting-of-a-usual-class-with-prescribed-fiber-and-visibility-in-the-jacobian.md",
-      "title": "Minimum-degree hyperelliptic splitting of a usual class with prescribed fiber and visibility in the Jacobian",
-      "summary": "阶 $n=p^e$ 的通常类可在次数恰 $n$ 的几何连通超椭圆盖 $C\\to E$ 消去，属至多 $2n-2$。可指定任一非分支二次纤维有原剩余域的提升，或指定原点上有两个有理点。特征方程由扭秩 $n$ 丛的秩二极部给出。$E[p]$ 不可约时 $E$ 真嵌入 $J_C$，原类在该 Jacobian 中可见。"
+      "number": 2338,
+      "source": "notes/2026-12-12-two-everywhere-unramified-marked-towers-with-the-same-old-point-layers-detect-positive-usual-corank-beyond-both-old-points.md",
+      "result": "results/R2338-two-everywhere-unramified-marked-towers-with-the-same-old-point-layers-detect-positive-usual-corank-beyond-both-old-points.md",
+      "title": "Two everywhere unramified marked towers with the same old point layers detect positive usual corank beyond both old points",
+      "summary": "一侧射线经整坐标和转移保有精确标记读数。连接分解群单权为循环，未分歧标记至多漏一线。若通常余秩正，则两条在任意指定深度前同旧点的处处未分歧标记塔联合转移模两旧点仍有阶至少 $p^{k-O(1)}$ 的新类。"
     },
     {
-      "number": 2330,
-      "source": "notes/2026-12-12-an-integral-conductor-bound-for-ray-capitulation-in-high-order-marked-fields-and-descent-to-the-pure-root-field.md",
-      "result": "results/R2330-an-integral-conductor-bound-for-ray-capitulation-in-high-order-marked-fields-and-descent-to-the-pure-root-field.md",
-      "title": "An integral conductor bound for ray capitulation in high-order marked fields and descent to the pure root field",
-      "summary": "阶 $p^m$ 标记首权射线主化核前 $h$ 个 Smith 指数和至多 $\\sum_k\\min(h,b_{m,k})$。$h$ 条自由原类至少留 $\\sum_k(h-b_{m,k})_+$ 射线长度。除末端有界层外亏格整格已固定，主化等价于纯度标记域的一次根在指定野标量扩张射线主化。"
+      "number": 2339,
+      "source": "notes/2026-12-12-a-quarter-level-progression-estimate-for-the-physical-theta-tests-and-two-almost-prime-neighbours-of-the-extreme-rational-weights.md",
+      "result": "results/R2339-a-quarter-level-progression-estimate-for-the-physical-theta-tests-and-two-almost-prime-neighbours-of-the-extreme-rational-weights.md",
+      "title": "A quarter-level progression estimate for the physical theta tests and two almost-prime neighbours of the extreme rational weights",
+      "summary": "原能量乘 CM 小频率测试在任意 $\\theta<1/4$ 有 $\\tau(d)^2$ 加权的全剩余类平均误差 $O(X\\exp(-\\gamma\\sqrt{\\log X}))$。双维正筛使每个大二进窗内真有理比仍有两向极值，且两邻数均仅有有界多个大素因子。"
     },
     {
-      "number": 2331,
-      "source": "notes/2026-12-12-finite-order-split-prime-phases-and-logarithmic-moment-bounds-for-the-original-theta-energy.md",
-      "result": "results/R2331-finite-order-split-prime-phases-and-logarithmic-moment-bounds-for-the-original-theta-energy.md",
-      "title": "Finite-order split-prime phases and logarithmic moment bounds for the original theta energy",
-      "summary": "原能量固定射线 Hecke 角色和全部有限处相位范数。每个固定主权及有限赋值进度，$0<s<1$ 分数矩上界 $(\\log X)^{-s(1-s)/2}$，有理 $q>1$ 矩下界 $(\\log X)^{q(q-1)/2}$。"
+      "number": 2340,
+      "source": "notes/2026-12-12-the-exact-density-of-one-place-genus-one-torsors-gives-a-sharp-finite-level-test-for-usual-primary-finiteness.md",
+      "result": "results/R2340-the-exact-density-of-one-place-genus-one-torsors-gives-a-sharp-finite-level-test-for-usual-primary-finiteness.md",
+      "title": "The exact density of one-place genus-one torsors gives a sharp finite-level test for usual primary finiteness",
+      "summary": "标记分裂素中有单处局部全周期扭子的密度等于通常 $\\Sha[n]$ 对偶随机两元生成循环群的概率。通常主部有限等价于某层超过 $C_p/n+(1-C_p)/n^4$，首层阈值 $1/p+1/p^2-1/p^3$。若度小于 $n^2$ 的辅助域使每个一次标记素均有单处扭也足够。"
     },
     {
-      "number": 2332,
-      "source": "notes/2026-12-12-one-genus-one-cover-identifies-independent-usual-classes-with-all-everywhere-locally-zero-brauer-constants.md",
-      "result": "results/R2332-one-genus-one-cover-identifies-independent-usual-classes-with-all-everywhere-locally-zero-brauer-constants.md",
-      "title": "One genus-one cover identifies independent usual classes with all everywhere locally zero Brauer constants",
-      "summary": "通常群中自由 $d$ 槽可用一条周期和指标均 $n$ 的属一 $n$-cover 忠实辨认成全部处处局部为零的常数 Brauer 类，恰有 $d+1$ 个移动处局部不解，达下界。要检测 $d$ 个独立模 $p$ 类必有至少 $d+1$ 个全周期处。"
+      "number": 2341,
+      "source": "notes/2026-12-12-one-new-prime-divides-a-prescribed-usual-class-and-realizes-the-largest-index-defect-on-its-own-base.md",
+      "result": "results/R2341-one-new-prime-divides-a-prescribed-usual-class-and-realizes-the-largest-index-defect-on-its-own-base.md",
+      "title": "One new prime divides a prescribed usual class and realizes the largest index defect on its own base",
+      "summary": "指定任意通常类 $\\xi$ 可构造 $p^e\\eta=\\xi$，仅在一枚新标记素局部阶 $p^e$，算出素数相对密度及除根障碍像。取 $\\operatorname{ord}\\xi=p^e$，则在 $k(T_\\xi)$ 上新曲线周期 $p^e$、指标 $p^{2e}$，尽管只一处局部不解。指定各槽可用不同新素或在同素给两个方向。"
     },
     {
-      "number": 2333,
-      "source": "notes/2026-12-12-a-birational-hyperelliptic-pencil-with-exact-visible-kernel-and-no-index-drop-for-any-higher-root.md",
-      "result": "results/R2333-a-birational-hyperelliptic-pencil-with-exact-visible-kernel-and-no-index-drop-for-any-higher-root.md",
-      "title": "A birational hyperelliptic pencil with exact visible kernel and no index drop for any higher root",
-      "summary": "秩一极部加一个固定数域给 $n-1$ 参数超椭圆族，总函数域正是 Abel 泛纤维的分裂函数域。常数 WC 的奇主核恰为指定循环子群。高一层根剩周期 $p$ 而指标仍为 $pn$。同时对通常群整层取积，每个新增槽均有这个精确周期指标差。"
+      "number": 2342,
+      "source": "notes/2026-12-12-a-single-residual-unramified-detector-for-every-nonzero-usual-primary-and-the-exact-wild-class-group-cost-of-delaying-it.md",
+      "result": "results/R2342-a-single-residual-unramified-detector-for-every-nonzero-usual-primary-and-the-exact-wild-class-group-cost-of-delaying-it.md",
+      "title": "A single residual unramified detector for every nonzero usual primary and the exact wild class-group cost of delaying it",
+      "summary": "对完整有限 Selmer，转移模旧点长度至少 $\\ell(\\Sha[p^k])-k$。任一非零通常主部可用一个未分歧的 $p$ 次标记检出。若在指定 $F_m$ 仍未检出，$s=\\dim\\Sha[p]>0$ 迫使至少 $s-1$ 个 Jordan 块长于 $p^{m-1}$，给 $d_{m+1}\\ge1+s+(s-1)p^{m-1}$ 及 $m\\ge2$ 时 $d_m-d_{m-1}\\ge(s-1)(p-1)p^{m-2}$。"
     },
     {
-      "number": 2334,
-      "source": "notes/2026-12-12-one-of-two-specified-genuine-selmer-ray-classes-survives-full-order-marking-at-every-split-study-prime.md",
-      "result": "results/R2334-one-of-two-specified-genuine-selmer-ray-classes-survives-full-order-marking-at-every-split-study-prime.md",
-      "title": "One of two specified genuine Selmer ray classes survives full-order marking at every split study prime",
-      "summary": "严格旧方向和固定点的两条反向射线在满阶标记塔由整除字符保留评价。两个 Bockstein 读出的单素分量之差处处非零，故每个研究素数有一型保留 $p^{m-O_p(1)}$ 阶的真实 Selmer 点射线，同型在无穷多处成立。"
+      "number": 2343,
+      "source": "notes/2026-12-12-extreme-rational-quotients-in-more-than-a-subpower-fraction-of-the-genuine-first-layer-directions-at-almost-every-moving-study-prime.md",
+      "result": "results/R2343-extreme-rational-quotients-in-more-than-a-subpower-fraction-of-the-genuine-first-layer-directions-at-almost-every-moving-study-prime.md",
+      "title": "Extreme rational quotients in more than a subpower fraction of the genuine first-layer directions at almost every moving study prime",
+      "summary": "两型密度一的移动 $p$ 在真主权 $n=k e_p$、$p\\nmid k$、$k\\le p^{3+\\varepsilon}$ 上，真比两端任意对数幂极值各占 $>p^{1-\\eta}$ 个乘子余类，允许三个同时粗数条件。一导非单位时小值的外分母须超过 $p^2\\log^A p$。"
     },
     {
-      "number": 2335,
-      "source": "notes/2026-12-12-the-physical-split-prime-eigencharacters-and-two-sided-growth-of-the-original-rational-weight-quotient-on-each-fixed-native-row.md",
-      "result": "results/R2335-the-physical-split-prime-eigencharacters-and-two-sided-growth-of-the-original-rational-weight-quotient-on-each-fixed-native-row.md",
-      "title": "The physical split-prime eigencharacters and two-sided growth of the original rational weight quotient on each fixed native row",
-      "summary": "实际 $C,V$ 的分裂本征值是 $1/\\phi_c((\\pi))$。真有理比每个固定六倍进度和有限赋值单元、每个大二进窗均有大于 $\\log^A X$ 和小于 $\\log^{-A}X$ 的绝对值，混合矩 $\\ll(\\log X)^{-s(1-s)}$。"
+      "number": 2344,
+      "source": "notes/2026-12-12-unbounded-global-period-removes-every-finite-selmer-error-from-the-one-place-torsor-density.md",
+      "result": "results/R2344-unbounded-global-period-removes-every-finite-selmer-error-from-the-one-place-torsor-density.md",
+      "title": "Unbounded global period removes every finite Selmer error from the one-place torsor density",
+      "summary": "固定局部周期而放宽全局周期至 $p^{e+c}$，精确障碍改为 $p^c\\Sha[p^{e+c}]$，不限时只剩可除部。局部群有唯一长方向或指定本原方向时相对密度恰 $p^{-es}$，$s$ 为通常余秩，单方向首层阈值 $p^{-2}$。"
     },
     {
-      "number": 2336,
-      "source": "notes/2026-12-12-the-same-exceptional-primes-and-local-periods-realize-every-detection-thickness-including-zero.md",
-      "result": "results/R2336-the-same-exceptional-primes-and-local-periods-realize-every-detection-thickness-including-zero.md",
-      "title": "The same exceptional primes and local periods realize every detection thickness including zero",
-      "summary": "同样的 $d+1$ 个外素、局部全周期、全局周期指标 $n$ 和全部局部零常数群，可用 $e+1$ 条属一盖把整个通常 $\\Sha[n]$ 的拉回逐档乘 $p^h$，从指定自由槽全忠实到全零。"
-    },
-    {
-      "number": 2337,
-      "source": "notes/2026-12-12-an-exact-index-formula-on-two-locally-soluble-genus-one-curves-and-counting-the-maximal-defects.md",
-      "result": "results/R2337-an-exact-index-formula-on-two-locally-soluble-genus-one-curves-and-counting-the-maximal-defects.md",
-      "title": "An exact index formula on two locally soluble genus-one curves and counting the maximal defects",
-      "summary": "两条处处局部可解的属一曲线 $T_\\xi,T_\\eta$，令 $d=\\operatorname{ord}\\xi$，$m=\\operatorname{ord}(\\eta\\bmod\\xi)$，$m\\eta=a\\xi$。在 $k(T_\\xi)$ 上第二条的周期为 $m$，指标恰 $m\\gcd(m,d)/\\gcd(m,d,a)$。最大 $p$ 进缺口为原指数赋值的一半下整，分层计数精确恢复通常可除余秩。"
+      "number": 2345,
+      "source": "notes/2026-12-12-the-least-genus-of-an-everywhere-locally-soluble-curve-in-a-product-of-two-usual-torsors.md",
+      "result": "results/R2345-the-least-genus-of-an-everywhere-locally-soluble-curve-in-a-product-of-two-usual-torsors.md",
+      "title": "The least genus of an everywhere locally soluble curve in a product of two usual torsors",
+      "summary": "两条奇阶处处局部可解挠子的乘积中，光滑几何整嵌入曲线的最小亏格在生成群循环时为一，否则恰为一加群阶。要求曲线处处局部可解、两投影非常数不改变答案。通常余秩为偶数时只须在某层对每一对将 $n^2+1$ 降到 $n^2$，并给出达到临界亏格的精确比例。"
     }
   ],
   "read_results": []
