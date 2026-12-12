@@ -32,3 +32,21 @@ All matrices in the last inequality are written in the reference unit frame. Thi
 At \(\delta=0\) the nearest projection is the identity on the common coordinate image. Three distinct distance-gradient lines give \(a_0>0\) locally because their symmetric squares span all symmetric two-tensors in dimension two. Thus equality of the complete coordinate images gives an exact material isometry. Such finite coordinates are available on any one compact smooth sphere. At each point choose three sources a common small normal distance away in directions separated by \(120^\circ\), ensure the unit-slope annuli contain the point, and retain a finite cover of the resulting regular neighborhoods. Two of the three functions already supply local injective coordinates. A Lebesgue number supplies a uniform separation scale for this local claim. Add a sufficiently fine finite spatial net of further source functions, positive off their source and constant past a radius smaller than that separation scale. These functions distinguish all remaining widely separated pairs. Compactness then gives a global embedding. To apply the quantitative result to a prescribed family, the same corresponding marks must serve all its positions and the image bounds must actually be verified.
 
 At positive \(\delta\), the terminal image of material mark \(a_{0j}\) is within true intrinsic distance \(\chi^{-1}(\delta)\) of its prescribed terminal position when \(\delta\) is below the plateau. This follows by evaluating its own coordinate, zero at the initial mark. Euclidean displacement is bounded by the same quantity on an isometrically immersed sphere. Thus an already paid strict marked-motion margin may pay this error, with no pointwise modification of the clock. The reparametrization preserves the physical image, its tube, and separation modulo rigid motions. A finite shortest-path cloud using a few marks provides a numerical test of part of the coordinate image. Certification of the cutoffs, the complete images and tangent bounds is needed for the stated uniform conclusion.
+
+
+## Smooth numerical potentials suffice when their actual first derivatives are checked
+
+The projection uses the coordinate fields and their derivatives. They may instead be arbitrary smooth potentials on the actual surfaces. Keep the embedding and projection checks. At every material point, suppose three selected potentials have squared intrinsic gradient norms in \([1-k,1+k]\) at both sites. With the same derivative error \(e\), the three right hand sides now equal \(|d\psi_{tj}|_{g_t}^2-|v_j|^2\). Each has magnitude at most
+\[
+                   2k+2\sqrt{1+k}\,e+e^2 .
+\]
+Replacing \(2e+e^2\) by this quantity in the three-row estimate proves the uniform metric bound. More accurately, the three actual squared speeds on the target may be used separately, with no unit-speed assumption on any potential. Thus a smooth fit to finite distances can be tested using the true derivatives on the surfaces without a claim that the fitted values solve an eikonal boundary problem. Adding a small fixed multiple of the three raw material-sphere coordinates makes a smooth coordinate embedding injective and immersive; the added coordinates enter the nearest-projection bounds.
+
+For an actual local computation of \(F_t\), in target chart coordinates solve
+\[
+  D\Psi_t(y)^\top(\Psi_t(y)-\Psi_0(x))=0,\quad
+  A_{ab}=\partial_a\Psi_t\cdot\partial_b\Psi_t+
+                   (\Psi_t-\Psi_0)\cdot\partial_{ab}\Psi_t .
+\]
+When the nearest branch and \(A>0\) are verified, implicit differentiation gives
+\(DF_t=A^{-1}D\Psi_t(y)^\top D\Psi_0(x)\). A single smooth section satisfying these equations throughout the sphere, continued from the initial identity with everywhere nonsingular derivative, also gives a diffeomorphism by compact covering, even without a nearest-branch selection theorem. Its physical Gram follows directly from this derivative. This gives a second way to price the map on true surfaces before invoking a whole-image Hausdorff bound.
