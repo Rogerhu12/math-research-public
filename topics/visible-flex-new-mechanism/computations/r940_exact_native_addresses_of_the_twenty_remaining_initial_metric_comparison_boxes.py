@@ -1,0 +1,3 @@
+PROOF_RUN=48963888598
+PROOF_HASH='0a82c69d4f6233abaeae211ecc661cccb69c7ca2b9347b0d916f6715cab494d1'
+RECEIPT='complete_fixed_initial_tensor_of_the_new_anchored_stresses_below_a_real_directed_period_field_witness.json'
