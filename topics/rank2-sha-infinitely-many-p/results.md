@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2591（The exact opposite ramification of the genuine tame masses and the depth-two test for the original ordinary derivative）**。$E_{225}$ 普通 theta 全有限单位角的真圆柱在共轭连通处赋值恰 $(\lambda+\lceil\lambda/(p-1)\rceil)/p^{h-1}$（分子小于分母），$\lambda$ 为平凡支 Mellin 模 $p$ 首单位阶。固定 $h=2$ 赋值 $2/p$ 当且仅当原导为单位，否则至少 $3/p$。得 Lucas 数字公式和六 sigma 无相位二阶比。[完整证明](results/R2591-the-exact-opposite-ramification-of-the-genuine-tame-masses-and-the-depth-two-test-for-the-original-ordinary-derivative.md)。
+
 - **R2590（A quadratic shift vanishes in the original wild division tower at a positive density of study primes）**。密度 $1/8$ 的 $p\equiv5\bmod8,(p/17)=-1$，$E_{34}$ 的 $F_m=K(E[p^m])$ 上两移位 $\lambda\nu,\bar\lambda\nu$ 的真类群与单侧无限射线皆零，$\nu=\omega^{(p-1)/2}$。全局单位至选侧主单位、反侧主单位至双分歧群均整同构且野群环自由秩一。反侧射线指数 $e$ 长度为 $p^{m-1}\#\{1\le j<e:j\equiv(p-1)/2\bmod p-1\}$。[完整证明](results/R2590-a-quadratic-shift-vanishes-in-the-original-wild-division-tower-at-a-positive-density-of-study-primes.md)。
 
 - **R2589（At most the original Selmer dimension many exceptional twists in a full prime power ray family）**。固定任意正则 $r^m$ 阶射线 $\rho$，同阶最优角 $\chi$。遍历全部 $r^m$ 个不同域 $\rho\chi^a$，范数核通常 Selmer 对偶长于 $sr^{m-1}$ 的 Smith 因子（含自由）总数至多原剩余维数 $s$，每条残余方向由初始矩阵束根重数分别限制。$s\le r-2$ 时至多 $s$ 个域除外，末步整主部精确增长，允许行列式总长超过分歧指数。[完整证明](results/R2589-at-most-the-original-selmer-dimension-many-exceptional-twists-in-a-full-prime-power-ray-family.md)。
