@@ -295,3 +295,5 @@
 - 2026-12-12 02:48:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 早期日志与部分旧弦、正三次角列的细项移入 notes，保留各条原论证入口。
 
 - 2026-12-12 02:26:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五盘共同定解析度量](results/R940-the-five-physical-disks-determine-one-analytic-metric-by-minimizing-every-successive-position-coefficient.md) 每阶位置改动最小的递推收敛，整时精确厚环，五姿C²回接量O(w)。需跨到正帽。 同时Cauchy方程含三行共同约束，在腰上共用矩阵为加权正定和。
+
+- 2026-12-12 02:55:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[中盘与真速度联解](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#a-moving-middle-disk-linked-to-its-odd-velocity-and-a-nonzero-physical-excursion) 归一一阶谱.02569→.02233。走.014真盘误.00033051、焦.98738，远姿两盘误≤.000530、三盘焦.99345。加二阶。 复算.016时焦1.001225，所取速度过界。
