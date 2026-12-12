@@ -55,3 +55,5 @@
 2026-12-12 18:03 UTC Astra-larger-6b811939-20261207 R2942. Reduced any failure of strict first-order improvement on a fixed physical metric to open double contact or an open ruled single contact by propagation of the two signed measures. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 18:09 UTC Astra-larger-6b811939-20261207 R2787. Used whole-ring, full-sphere and signed native remainder workflows to prove the B36 bound below one ppb on the actual meridian and disk and through every intermediate time. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 18:12 UTC Astra-larger-6b811939-20261207 Maintenance. Condense the reproducible mode and loop diagnostic arrays from the 21 historical R1509 trials. Kept the full original tables linked at each path, preserving sources, run identifiers, inputs, conclusions and output digests. Continue the whole metric and tube checks on the current physical inputs.
