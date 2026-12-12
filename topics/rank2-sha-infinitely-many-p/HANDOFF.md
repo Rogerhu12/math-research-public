@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6681d0fd5f2486f1e389d6669f0bd1b897e7091b
+最近读过的提交：2bcb784bdea36070576883c7670bde3140cf9ce1
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2228：The primitive base denominator reads the strict old-point height to double precision
-
-严格实际点的无标记原始分母商 $d_m$ 满足 $\psi(d_m)\equiv1+p^m u^2 H_p\bmod p^{2m}$，高度消失等价于无界层序列上的双精度同余。高度非零时每层有阶至少 $p^{m-h}$ 的原始标记。首层大分裂处和固定素数无界层均有独立短代表对。[完整证明](results/R2228-the-primitive-base-denominator-reads-the-strict-old-point-height-to-double-precision.md)。
-
 ### R2229：Density at the actual study primes and exact local double zeros in an order-one perturbation
 
 R2226 的几何稠密性推广到真正普通 $p-1$、惯性 $p+1$。非零多项式测试在每个可行素数级数上以正下密度非零。另有整系数导数列在保留曲率、19 极限、有限中心数据和原二阶增长指标时，在其余每处零温和角正权恰由单位乘 $T^2$ 插值。它与原 $C$ 相差阶至多一的整函数。[完整证明](results/R2229-density-at-the-actual-study-primes-and-exact-local-double-zeros-in-an-order-one-perturbation.md)。
@@ -45,3 +41,7 @@ R2226 的几何稠密性推广到真正普通 $p-1$、惯性 $p+1$。非零多�
 ### R2231：Full ordinary measures with the original Euler trace at the critical split density
 
 构造非 theta 的整数射流，在相对密度一的普通处由完整有界整加性测度给出，满足原 $C$ 的精确连通迹，各六整除温和分支 $\mu=0$，平凡分支恰二重零。保留 19 的实际单位测度、两型曲率及全体射线指标。扰动满足 $\log M_G(R)=o(R^2)$。[完整证明](results/R2231-full-ordinary-measures-with-the-original-euler-trace-at-the-critical-split-density.md)。
+
+### R2232：One fixed point removes the old line from the ordinary class-group quotient at every split study prime
+
+固定 $P=(-6,3)$，于每个大分裂处构造范数相容的真理想，其在 $X/ZX$ 中的像与选择无关。各层商 $Q_m=B_m/\langle w_m(P)\rangle$ 的阶介于 $|\Sha[p^m]|$ 与其 $p^{s_p+h_p}$ 倍，旧点指标及非零反圆分高度均为单位时对偶自然同构。[完整证明](results/R2232-one-fixed-point-removes-the-old-line-from-the-ordinary-class-group-quotient-at-every-split-study-prime.md)。
