@@ -3,46 +3,62 @@
   "angular_order": 15,
   "quadrant": 120,
   "joint_time_sections": {
-    "true_cartesian_area_loads": {
-      "signed_capacity_radius": 0.29896,
-      "capacity_degrees": [
-        3,
-        5,
-        8,
-        12
-      ],
-      "clocks": [
-        0,
-        3,
-        6,
-        9,
-        12,
-        15,
-        18,
-        21,
-        24,
-        27,
-        30,
-        33,
-        36
-      ],
-      "meshes": [
-        [
-          26,
-          20,
-          3
-        ],
-        [
-          40,
-          30,
-          4
-        ],
-        [
-          54,
-          42,
-          4
-        ]
-      ]
-    }
+    "diagnostic_cases": [
+      {
+        "name": "complete_meridians",
+        "tasks": {
+          "all_time_mirror_perimeters": {
+            "curve_subdivisions": 5
+          }
+        }
+      },
+      {
+        "name": "true_local_density",
+        "tasks": {
+          "true_cartesian_area_loads": {
+            "signed_capacity_radius": 0.29896,
+            "local_density_levels": [
+              4,
+              8,
+              16,
+              24,
+              32
+            ],
+            "clocks": [
+              0,
+              3,
+              6,
+              9,
+              12,
+              15,
+              18,
+              21,
+              24,
+              27,
+              30,
+              33,
+              36
+            ],
+            "meshes": [
+              [
+                40,
+                30,
+                4
+              ],
+              [
+                64,
+                48,
+                4
+              ],
+              [
+                88,
+                64,
+                4
+              ]
+            ]
+          }
+        }
+      }
+    ]
   }
 }
