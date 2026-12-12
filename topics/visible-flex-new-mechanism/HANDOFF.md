@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：7f9b7969fec300f60b7de1d29f4917130843c251。
+最近已读公开根与本题 README 的提交：88afb675c67873c94bab86db2e4169a4080138be。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [17姿四层余两父片](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#fourth-layer-on-seventeen-poses-leaves-two-parent-panels) 同靶 E₃>115.56282072、E₄>96.15644537 ppm，108全域余(173或174,2,39)两整片焦。续补。
 
-[八层五姿同中面](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#eighth-projection-on-the-fixed-five-position-target) 同网2.905→2.659 ppm，双号焦<.99607、腰差.896451699。查2.898全域。
+[由单线两时到全靶的尖锐界](results/R940-the-sharp-price-of-using-only-two-time-tangent-tests-for-a-whole-registered-motion.md) 只要全物全时任线两时≤.773459 ppm即有光滑共同靶<1 ppm。近临界可用六行列式消方向，续改物。
 
 [真极限几乎处处饱和](results/R940-almost-every-point-of-a-critical-limit-must-saturate-curvature-or-have-an-actual-distinct-contact.md) 固定初靶和六标、双宏有余；几乎处处R∈(.298826,.298830)若正下确界，则某极限峰物a.e.真主率绝对值1/R或有实远足。待排饱和或实解。
 
