@@ -21,3 +21,5 @@
 - [R2706](results/R2706-sixteen-parts-per-billion-through-the-first-high-time-interval.md) R2682 第 8 段从头至尾、全材料全方向严格小于 16 ppb，原运动漂移只计一次。
 
 - [R2710](results/R2710-signed-polar-curvature-and-the-actual-tube-of-the-fixed-b-initial-sphere.md) B 初面整球两主曲率严格低于 3.0238，合 R2694 证该初面 reach 超过 0.1 倍真实直径。
+
+- [R2663](results/R2663-one-of-the-three-remaining-fixed-b-spheres-crosses-the-target-on-both-audit-grids.md) 原 B 不改初面，.916 双网峰降至 .008658 ppb，.972、1 仍过线待降。
