@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：b7a8bda17591fcef27fc81d413fb9d132dcc884f。
+最近读过 README 的提交：2f8dba51f1e8a6bf78e36835cd1c778ccedfb761。
 
 ## 近期已证明
+
+- [**R2119-no-primitive-auxiliary-frequency-at-a-true-pole-with-any-even-central-character**](results/R2119-no-primitive-auxiliary-frequency-at-a-true-pole-with-any-even-central-character.md) 已证明。固定 m>1，非整 j 的大异常素数迫使原 Galois 像在每个真实 Tate 标架下所有偶中心的 m 阶本原协向量不变函数，其仿射本原加法 Fourier 系数精确为零。采用对偶标记，使中心与模曲线上的钻石算子相符。
 
 - [**R2119-every-fixed-auxiliary-nebentypus-with-a-prescribed-even-principal-pair**](results/R2119-every-fixed-auxiliary-nebentypus-with-a-prescribed-even-principal-pair.md) 已证明。对任意固定 m>1、任意模 m 的偶角色 χ（可非本原），每个充分大素数 p 的每个正则偶主系都在某个精确级 t p²、t|m、中心为 χ 的解析秩零新形式上出现。全 m 标记的首频因此能带非平凡标量角色。证明只用两个尖的 Mellin 积分。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-rank-zero-with-any-prescribed-regular-types-at-squarefree-level**](results/R2119-rank-zero-with-any-prescribed-regular-types-at-squarefree-level.md) 已证明。奇无平方 n 上逐个指定任意正则主系和深度零尖系。对与 n 互素且导子至多 n^{1/2−δ} 的二次扭，只要扭后总根数为正，就有恰为所选全部局部型且扭后解析秩零的权二新形式（n 充分大）。用局部矩阵系数的平方和同时处理任意多个尖系。
 
-- [**R2119-an-absolute-bound-for-the-support-of-all-real-nonsplit-quadratic-relations**](results/R2119-an-absolute-bound-for-the-support-of-all-real-nonsplit-quadratic-relations.md) 已证明。同一有理非 CM 曲线上，任意多个奇素数的非裂正规化子所给实二次角色若乘积平凡，参与素数的乘积有绝对上界。允许任意分母和变化二次域。证明用一个指定有限尖系和其余偶主系的中央非消失及实际真极点首系数。
-
 ## 当前缺口和工作文件
 
-还须把原像不传递的某个向量投进这一指定中心的顶层，在真实尖的剩余特征中保持非零。
+还要排除一个不传递轨道指示函数在某个图表下所有本原频率都为零。必须顾及不同辅助素数间的相关性。
 
-对固定 m 区分线失传递及仅生成元失传递。用标量角的齐次诱导空间和满标记上的有理映射做下降。
+对线函数用删除非本原频率的正交投影，按极小性求出交项。全线传递后再用上三角群和原像覆盖整个标记群。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。

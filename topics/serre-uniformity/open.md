@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-no-primitive-auxiliary-frequency-at-a-true-pole-with-any-even-central-character**](results/R2119-no-primitive-auxiliary-frequency-at-a-true-pole-with-any-even-central-character.md) 已证明。固定 m>1，非整 j 的大异常素数迫使原 Galois 像在每个真实 Tate 标架下所有偶中心的 m 阶本原协向量不变函数，其仿射本原加法 Fourier 系数精确为零。采用对偶标记，使中心与模曲线上的钻石算子相符。
+
+还要排除一个不传递轨道指示函数在某个图表下所有本原频率都为零。必须顾及不同辅助素数间的相关性。 对线函数用删除非本原频率的正交投影，按极小性求出交项。全线传递后再用上三角群和原像覆盖整个标记群。
+
 [**R2119-every-fixed-auxiliary-nebentypus-with-a-prescribed-even-principal-pair**](results/R2119-every-fixed-auxiliary-nebentypus-with-a-prescribed-even-principal-pair.md) 已证明。对任意固定 m>1、任意模 m 的偶角色 χ（可非本原），每个充分大素数 p 的每个正则偶主系都在某个精确级 t p²、t|m、中心为 χ 的解析秩零新形式上出现。全 m 标记的首频因此能带非平凡标量角色。证明只用两个尖的 Mellin 积分。
 
 还须把原像不传递的某个向量投进这一指定中心的顶层，在真实尖的剩余特征中保持非零。 对固定 m 区分线失传递及仅生成元失传递。用标量角的齐次诱导空间和满标记上的有理映射做下降。
