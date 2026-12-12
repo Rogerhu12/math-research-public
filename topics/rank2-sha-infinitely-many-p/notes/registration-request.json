@@ -2,60 +2,39 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2346,
-      "source": "notes/2026-12-12-a-power-saving-for-the-proper-tame-overlap-of-the-original-numerator-gcd-and-a-logarithmic-gap-before-its-saturated-exterior-primes.md",
-      "result": "results/R2346-a-power-saving-for-the-proper-tame-overlap-of-the-original-numerator-gcd-and-a-logarithmic-gap-before-its-saturated-exterior-primes.md",
-      "title": "A power saving for the proper tame overlap of the original numerator gcd and a logarithmic gap before its saturated exterior primes",
-      "summary": "两型各有 $\\gg P/\\log^2P$ 个实际素数使整条主权分子公因子的真部分重合项对数 $\\ll P^{1-\\delta+o(1)}$。其余外部饱和素数均大于 $cP\\log P$，且前 $c_1\\log P$ 个主权均在该特征之前。"
+      "number": 2354,
+      "source": "notes/2026-12-12-large-order-tame-nonvanishing-at-almost-every-study-prime-and-unmasked-descent-of-the-native-numerator-order.md",
+      "result": "results/R2354-large-order-tame-nonvanishing-at-almost-every-study-prime-and-unmasked-descent-of-the-native-numerator-order.md",
+      "title": "Large-order tame nonvanishing at almost every study prime and unmasked descent of the native numerator order",
+      "summary": "密度一普通 $p$ 两条真曲线除 $p^{1/2+o(1)}$ 枚外全部驯角色临界值非零，含所有有限野扭。惯性给同范围正偶导子值。每型至少 $1/2-o(1)$ 比例可去掉 $M$ 的大素因子 $r$，全深公分子商无损保留 $\\nu_{p,k+1}$，其外素 $t\\ne r$ 必有 $6r\\mid e_t$。"
     },
     {
-      "number": 2347,
-      "source": "notes/2026-12-12-every-multiplier-class-at-fixed-native-precision-for-almost-every-moving-prime-and-approximation-to-the-minimum-weight-rational-value.md",
-      "result": "results/R2347-every-multiplier-class-at-fixed-native-precision-for-almost-every-moving-prime-and-approximation-to-the-minimum-weight-rational-value.md",
-      "title": "Every multiplier class at fixed native precision for almost every moving prime and approximation to the minimum-weight rational value",
-      "summary": "固定 $j$ 在几乎所有移动 $p$ 上同时遍历模 $p^j$ 的每个乘子剩余类，保留有理样本两向对数幂极值。$k\\equiv1$ 给到最小主权 $q_{e_p}$ 的 $j+1$ 位近似，$k\\equiv p^{j-1}u$ 给真实深度 $j$。"
+      "number": 2355,
+      "source": "notes/2026-12-12-a-three-row-smith-lattice-for-the-actual-native-slopes-with-every-exterior-common-divisor-removed.md",
+      "result": "results/R2355-a-three-row-smith-lattice-for-the-actual-native-slopes-with-every-exterior-common-divisor-removed.md",
+      "title": "A three-row Smith lattice for the actual native slopes with every exterior common divisor removed",
+      "summary": "三个真实比的既约行给精确格 $R\\times G_hR$，$G_h$ 是所选各素数的有限阶段斜率积。两个实际子式的公因子排完全部外素数，任意阶段目标素因子恰一次即可判通常有限。六个权的实极端可选。"
     },
     {
-      "number": 2348,
-      "source": "notes/2026-12-12-one-sided-cm-division-a-square-ray-modulus-and-the-exact-torsor-test-at-one-moving-prime.md",
-      "result": "results/R2348-one-sided-cm-division-a-square-ray-modulus-and-the-exact-torsor-test-at-one-moving-prime.md",
-      "title": "One-sided CM division, a square ray modulus, and the exact torsor test at one moving prime",
-      "summary": "非异常分裂 $p$，单侧标记素的单处有理扭存在等价于 $e_\\chi[w]=0$ 于 $\\mathrm{Cl}_{\\mathfrak P^2}(F)/p$。首权射线域就是完整单侧 Selmer 评价域。正号秩二的通常 $\\Sha[p]$ 维数恰为 $2\\lfloor(h-1)/2\\rfloor$，$h$ 是完整普通类群首权维数。"
+      "number": 2356,
+      "source": "notes/2026-12-12-one-place-torsors-of-unbounded-period-are-exactly-eventual-principal-relations-in-the-single-cm-ray-tower.md",
+      "result": "results/R2356-one-place-torsors-of-unbounded-period-are-exactly-eventual-principal-relations-in-the-single-cm-ray-tower.md",
+      "title": "One-place torsors of unbounded period are exactly eventual principal relations in the single CM ray tower",
+      "summary": "精确导子上塔恰乘 $p$，理想延伸满足 $jN=p$。标记单侧分裂素的周期 $p^e$ 可由全局周期至多 $p^{e+c}$ 的单处 torsor 实现，等价于延伸理想在第 $e+c$ 层满足显式射线主关系，不需标记继续分裂。完全松弛的相对主化率为 $p^{-es}$，相邻等待深度比例恢复有限 Sha 初等因子重数。"
     },
     {
-      "number": 2349,
-      "source": "notes/2026-12-12-a-characteristic-ell-jet-bound-for-saturated-split-primes-of-the-original-numerator-gcd.md",
-      "result": "results/R2349-a-characteristic-ell-jet-bound-for-saturated-split-primes-of-the-original-numerator-gcd.md",
-      "title": "A characteristic-ell jet bound for saturated split primes of the original numerator gcd",
-      "summary": "若分裂 $\\ell\\equiv1\\bmod 6m$ 整除原真比整条步长 $6m$ 的约分子公因子，则 $\\log\\ell\\ll\\varphi(6m)\\log(2m)$。用短 CM 提升和关于一个准周期变量的 Wronskian，直接排除特征前整段零。两型各有无穷实际主权使每个饱和分裂外素的对数至多 $O(p\\log p/\\log\\log p)$。"
+      "number": 2357,
+      "source": "notes/2026-12-12-polynomial-rotations-with-exact-native-gcd-and-pairwise-disjoint-quadratic-exterior-denominators.md",
+      "result": "results/R2357-polynomial-rotations-with-exact-native-gcd-and-pairwise-disjoint-quadratic-exterior-denominators.md",
+      "title": "Polynomial rotations with exact native gcd and pairwise disjoint quadratic exterior denominators",
+      "summary": "用 $O(\\log N\\log\\log N)$ 个多项式大小的旋转，所有前缀同时保留第一格两型精确公分母、普通二次逆与惯性一次逆。各方向在 $N^8$ 以上的分母两两互素，且几乎达到全部圆分因子的总高度 $\\sim B N^2\\log N/(2\\pi^2)$。显示单个巨大分母可完全落在互不相交的外素数上。"
     },
     {
-      "number": 2350,
-      "source": "notes/2026-12-12-isolating-the-native-prime-power-in-the-true-numerator-gcd-with-small-eisenstein-rotations-and-the-exact-cost-of-the-filter.md",
-      "result": "results/R2350-isolating-the-native-prime-power-in-the-true-numerator-gcd-with-small-eisenstein-rotations-and-the-exact-cost-of-the-filter.md",
-      "title": "Isolating the native prime power in the true numerator gcd with small Eisenstein rotations and the exact cost of the filter",
-      "summary": "以范数至多 $\\exp(C\\log P\\log\\log\\log P/\\log\\log P)$ 的 Eisenstein 小角整数列，在每型 $\\gg P/\\log^2P$ 个主素处，真分子联合公因子的原始部分恰为 $p^{\\min(B,\\nu_{p,1})}$。模 $p^2$ 格点无碰撞给出筛列本身恰贡献 $p^B$，外素与真因数层全消。"
-    },
-    {
-      "number": 2351,
-      "source": "notes/2026-12-12-growing-native-precision-uniform-confluent-wronskians-and-the-exact-ordinary-limit-of-the-minimum-weight-samples.md",
-      "result": "results/R2351-growing-native-precision-uniform-confluent-wronskians-and-the-exact-ordinary-limit-of-the-minimum-weight-samples.md",
-      "title": "Growing native precision, uniform confluent Wronskians, and the exact ordinary limit of the minimum-weight samples",
-      "summary": "$J\\le c(\\log P/\\log\\log P)^{1/4}$ 时几乎所有 $p$ 的全部乘子类在 $X=P^{C(J+1)^4}$ 保留真极值。对每个 $p$、任意 $J$ 取 $X=\\exp(C((J+1)\\log p)^2)$。普通未校正最小权逼近的精确 Euler 上限为 $b_p+e_p+v_p(\\beta_C-\\beta_V)$。"
-    },
-    {
-      "number": 2352,
-      "source": "notes/2026-12-12-exact-local-conductors-at-every-cm-division-depth-and-a-single-jump-test-on-ordinary-ideal-class-groups.md",
-      "result": "results/R2352-exact-local-conductors-at-every-cm-division-depth-and-a-single-jump-test-on-ordinary-ideal-class-groups.md",
-      "title": "Exact local conductors at every CM division depth and a single-jump test on ordinary ideal class groups",
-      "summary": "单侧 CM 除点域 $F_e$ 中阶 $p^j$ 的局部 Kummer 类 Artin 导子恰为 $2p^{j-1}$，扩底不降。严格类群与通常 Selmer 间真实射线过滤只在这些点跳，每步至多 $p$，另给旧普通增长判据的单步推论。"
-    },
-    {
-      "number": 2353,
-      "source": "notes/2026-12-12-a-uniform-jet-bound-for-every-exterior-prime-via-products-of-the-vector-extension.md",
-      "result": "results/R2353-a-uniform-jet-bound-for-every-exterior-prime-via-products-of-the-vector-extension.md",
-      "title": "A uniform jet bound for every exterior prime via products of the vector extension",
-      "summary": "对原真截面，只要 $6m\\mid j,\\ 0<j<\\ell$ 的导数全消，就有 $\\log\\ell\\ll\\varphi(6m)\\log(2m)$，含惯性外素数，无同余限制。用通用向量扩张的幂、归一化交数及短复乘关系作正特征零估计。两型各有无穷多 $p$ 使原公分子的每个素因子均满足 $\\log\\ell\\ll p\\log p/\\log\\log p$。"
+      "number": 2358,
+      "source": "notes/2026-12-12-the-full-original-prime-selmer-group-as-the-polarization-kernel-on-a-finite-usual-tate-shafarevich-group-at-density-one-primes.md",
+      "result": "results/R2358-the-full-original-prime-selmer-group-as-the-polarization-kernel-on-a-finite-usual-tate-shafarevich-group-at-density-one-primes.md",
+      "title": "The full original prime Selmer group as the polarization kernel on a finite usual Tate–Shafarevich group at density-one primes",
+      "summary": "密度一的原研究素数 $r$ 有众多普通辅助 $p$，反射域范数核 $B$ 解析秩零且整个通常 Sha 有限。原 $\\mathrm{Sel}_r(E_{225}/\\mathbf Q)$ 恰为 $\\Sha(B)\\to\\Sha(B^\\vee)$ 自然极化的核。若核仅 $r^2$ 即原通常 $r$ 主部为零。另得全普通反圆分野塔点群等式。"
     }
   ],
   "read_results": []
