@@ -85,3 +85,5 @@
 - [R2333](results/R2333-three-new-physical-spline-fits-at-ten-times-on-the-fixed-sphere.md) R2301 的十个极值截面加新样条位置方向，三层独立格最坏 1.137824、1.088157、.902025 ppb。
 
 - [R2337](results/R2337-an-explicit-ambient-motion-normalizes-six-material-planes-at-every-time.md) 六个旧接触点全时真实缺陷 <3.829774 ppb，全时两两距离 >.05980471。显式外场同时配准六个完整切平面。
+
+- [R2140](results/R2140-independent-angular-and-mixed-curvatures-on-closed-physical-waists.md) 两条新闭腰可在任意有限标点同时独立小改角向、混合第二形式，并维持解析等距领。
