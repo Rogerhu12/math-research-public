@@ -431,3 +431,5 @@
 - 2026-12-12 06:32:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 [66弦全域2095 ppm及三网格](results/R940-simultaneous-displacements-on-an-entire-final-interval-and-three-meshes-for-the-66-chord-motion.md) D₀<2.98804、整管≥.29887；0<1−t≤.0975/216全段双签，107957/108000两距>.3000666/.00006194 D₀。续整时定g加密。
 
 - 2026-12-12 06:32:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 三次实桥两次梯度误.07257，第二次误触空闲阻尼，续用实体系数雅可比。修正全局逆交换式的显示与固定五姿输入生成位置。
+
+- 2026-12-12 06:37:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整时应力矩全可控](results/R940-one-static-tensor-can-prescribe-the-entire-stress-moment-on-an-exact-thick-hyperbolic-motion.md) 半宽.425精确双曲实带仍有管.29869和两签。实张量给任意光滑矩，H^(14+3k)→C^k。余含帽补方程与非线性。配额恢复。

@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：85ab7a3149fdeb4e095786052110a49b069bea83。
+最近已读公开根与本题 README 的提交：f68334f4f5782e0b9851427c91cc0340dcf6b14b。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -34,7 +34,7 @@
 
 [三维经速投影](results/R940-an-exact-radial-metric-projection-for-the-cartesian-disks-preserving-both-jets.md) 保真盘两端二喷，全钟原地解径向系数。余|A|+B²/ε≤ε与整管，已接实控联解。
 
-[双曲实带含边界reach](results/R940-a-fixed-wide-hyperbolic-belt-with-reach-including-the-edges-and-an-initial-rolling-ball-budget.md) 同五腰换K=−.064²，半宽.425精确全时、管.29869、D₀<2.978、同刻双签。半宽.36初内切球全入1.49，接变号帽。 配额中断后按退避恢复。
+[整时应力矩全可控](results/R940-one-static-tensor-can-prescribe-the-entire-stress-moment-on-an-exact-thick-hyperbolic-motion.md) 半宽.425精确双曲实带仍有管.29869和两签。实张量给任意光滑矩，H^(14+3k)→C^k。余含帽补方程与非线性。配额恢复。
 
 [十七实姿](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#seventeen-whole-maps-after-the-waist-repair) 末组独谱.00063999、焦.98781。姿间直弦.01715、三次.01181且焦1.177。接全域检。配额已恢复。
 
