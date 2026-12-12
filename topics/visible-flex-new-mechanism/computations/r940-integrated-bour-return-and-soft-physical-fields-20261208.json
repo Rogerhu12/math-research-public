@@ -1,5 +1,5 @@
 {
-  "entry": "r940_enclose_the_whole_fixed_metric_and_reprice_both_physical_spectra_of_the_new_anchored_density_torus.py",
+  "entry": "r940_change_the_anchored_torus_using_independent_period_and_area_loads_supported_away_from_its_active_material_strain.py",
   "programs": {
     "continue_from_the_accepted_three_sixteenths.py": [
       "@/r940_continue_the_third_accepted_physical_and_material_torus_step_using_its_recorded_direction_and_fixed_gram_tensor.py",
@@ -1956,13 +1956,21 @@
     "r940_enclose_the_whole_fixed_metric_and_reprice_both_physical_spectra_of_the_new_anchored_density_torus.py": [
       "@/r940_enclose_the_whole_fixed_metric_and_reprice_both_physical_spectra_of_the_new_anchored_density_torus.py",
       "a41b036046b7c6d76dfb40c41302a732558e0413"
+    ],
+    "r940_change_the_anchored_torus_using_independent_period_and_area_loads_supported_away_from_its_active_material_strain.py": [
+      "@/r940_change_the_anchored_torus_using_independent_period_and_area_loads_supported_away_from_its_active_material_strain.py",
+      "41c2cea599fae0b4705ff934ab9c1419b9599b15"
+    ],
+    "marked_period_rank_on_a_real_torus.py": [
+      "@/r940_certify_two_independent_marked_period_changes_and_the_area_response_at_every_time_of_the_actual_rolling_torus.py",
+      "c4552a2df0394bba98f2f28a17b16887fc922d53"
     ]
   },
   "previous": [
     16608483279,
     "c75d3f28135f43fcd478dcdb51ff431db07835d9b5ceff8f788ccf3a0818ec13"
   ],
-  "subject": "Enclose the unchanged conformal target over the accepted anchored-density torus and compare both physical worlds at true material Rayleigh sites",
+  "subject": "Measure the independent area and marked-period loads over both complete tori, and change the actually retained anchored world inside its low-strain material regions",
   "additional_previous": [
     [
       16621292180,
