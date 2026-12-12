@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：4d0c540399a20994f26204ebc30def24d049f9b7。
+最近已读公开根与本题 README 的提交：086f794a72ccc3c3d58b2f7004ba864a9a761381。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -32,7 +32,7 @@
 
 [实位六积分](results/R940-six-signed-integrals-test-the-pole-frame-and-the-actual-transported-metric.md) ∫Pn及∫PZ×n零等价单向同极且架合，度量谱有精确式；法误仅二次。可价二重原函数并验实位管。
 
-[五实盘继续](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#releasing-the-spare-radius-and-turn-bounds-at-the-scaled-five-positions) 余量内独谱.00009976，焦.98458。首姿转速贴.047，双侧试探中止，已分开域界与软惩罚续。
+[五实盘续解](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#separating-the-turn-domain-in-the-scaled-physical-solve) 独谱43.04 ppm、焦.98918、末标.896436，验49.5 ppm。
 
 [双曲实带含边界reach](results/R940-a-fixed-wide-hyperbolic-belt-with-reach-including-the-edges-and-an-initial-rolling-ball-budget.md) 同五腰换K=−.064²，半宽.425精确全时、管.29869、D₀<2.978、同刻双签。半宽.36初内切球全入1.49，接变号帽。 配额中断后按退避恢复。
 

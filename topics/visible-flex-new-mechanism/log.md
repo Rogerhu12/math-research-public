@@ -369,3 +369,5 @@
 - 2026-12-12 04:24:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[共形球双经线](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#reconstructing-both-actual-planar-traces-in-the-whole-sphere-fit) 原极高2.38，实改后滚球需1.50319、焦1.0259。须全经度计实位。
 
 - 2026-12-12 04:47:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续中段十二弦](results/R940-twelve-full-moving-chords-about-the-middle-sphere-and-four-remote-positions-at-868-ppm.md) 同四远姿共868 ppm，管≥.29869，中心至半段尾标>.01302661，远端标>.89778909，缺连接。
+
+- 2026-12-12 04:49:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五实盘续解](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#separating-the-turn-domain-in-the-scaled-physical-solve) 独谱43.04 ppm、焦.98918、末标.896436，验49.5 ppm。

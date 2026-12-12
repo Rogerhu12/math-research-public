@@ -332,3 +332,16 @@ The original proposed meridian length was 3.2724560. At time zero its two integr
 |28, 36|26.374769|2.2767423|1.5031814|0.027409120|0.012306471|0.033665835|0.58948033|1.0258988|
 
 The worst best relative derivative discrepancy is 1.407e−7. The last waist trace error is below 7.969e−7 but the initial ball still exceeds 1.49345 and the proposed form exceeds the focal threshold. The minimum cosine was about −.0335914 and the sampled signed cylinder margin reached −.017010. The spatial $|E|$ peak is at time zero near latitude coordinate $z=.0879491$ and longitude zero. Reducing the radius excess here substantially worsened Gauss. These are two actual transported plane curves per time. No intervening surface or pole closure is inferred from them. Continue with the integral position defects for the full range of longitudes.
+
+## Separating the turn domain in the scaled physical solve
+
+**Numerical evidence.** Continue the previous five disks after opening the domain for transient turn trials. Keep the lower turn penalty at .047, requiring .022 for trial evaluation. Fit the actual five positions and their common scale and use the metric of the new middle position. The derivative checks use the full objective before curvature corrections.
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/f1519b64f508e3e3afaa2184675f8a6c90ae713e/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/f1519b64f508e3e3afaa2184675f8a6c90ae713e/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48924537590. Input annulus/pivot-0.npz SHA-256 3280b8a0f529c31af6c141fcc121c8592d22137414169dee6eceda155f13c1da from archive 16594689709 SHA-256 a49099a84de99c2d705d8c909104ac6bd9f2fe33ec99577334f80e2e812e251b. Output archive 16597598153 SHA-256 a3ebb4fb0a46a86af667f82e0815cf944d053fb2e5a916adfabdd909cf167c8d. pivot-0.npz SHA-256 09739b4db0a7b45cf57c40aee798e5d34f68b3c753e806f7bfb98d72c7d01129, pivot-1.npz SHA-256 7442f440f3364199756dea97867fc3c75685aedf8080d0a3b83676fd350e55ac. 
+
+|output|scale|max directional discrepancy|max focal|initial radius|waist difference|
+|---:|---:|---:|---:|---:|---:|
+|0|0.9649516477|0.00006767253138|0.9864655566|1.492949717|0.8964362298|
+|1|0.9634653049|0.00004303274227|0.9891750440|1.492944585|0.8964345790|
+
+Independent check with angular parameter 294 and 23 offsets per span. Worst best derivative discrepancy below 1.627e−7. The peak in both rows is on the inner disk near $(v,\phi)=(.03120476,.09504386)$. In the second row the initial disk has maximum .00003599123 and its best sampled orbit has lower estimate .8964360177. The first turn profile has minimum sample .04697490. The full interval calculation uses this second output. The decreased discrepancy applies to five positions with changed metric. It does not bound the time gaps or imply convergence at fixed parameters.
