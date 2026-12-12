@@ -11,10 +11,28 @@
       "zip": "73169a0869d3c8b98e3771e91173f4b835d9a3672795b30a060a23adea910fb1",
       "sha": "90a4a9579dbff823814138fed2141abf775858b41328a910ca4a2da1c47032ef"
     },
-    "higher_tube": {
-      "radius": "0.29902",
-      "outward_radius": "0.29902",
-      "time_count": 48
+    "physical_integrals": {
+      "spatial": [
+        [
+          4,
+          120
+        ],
+        [
+          9,
+          300
+        ]
+      ],
+      "temporal_subdivisions": 9,
+      "gauge_radius": ".298832",
+      "normal_square_support": {
+        "initial_supports": [
+          0,
+          0.002,
+          0.004,
+          -0.002
+        ],
+        "initial_diameter_upper": 2.98824
+      }
     }
   }
 }
