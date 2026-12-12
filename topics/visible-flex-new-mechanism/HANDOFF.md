@@ -52,6 +52,8 @@
 
 [双坡 Hu 的三标](results/R940-two-full-width-sectors-of-the-Hu-elbow-bend-with-exactly-the-initial-metric-and-the-transition-has-a-certified-minimum-width.md)迫远侧直面与初圆各自任取刚姿仍有共谱误>.0428。[新不对称闭截](results/R940-an-asymmetric-closed-Hu-section-keeps-its-opposite-longitudinal-face-curved-while-the-protected-face-opens.md)只展开保护面，以唯一连续补角闭合全截，中央全时正宽1 ppm领；外侧39.1015%整纵宽精确，余两宽坡要匹配。
 
+[变螺距开壳的整法管](results/R940-the-positive-side-of-the-Hu-elbow-has-an-exact-variable-pitch-immersion-and-a-single-normal-tube-across-both-parabolic-meridians.md)跨两条抛物纬，覆盖全部螺距 |p|≤.8。[两硬面与双过渡](results/R940-moving-the-two-Hu-rigid-faces-together-resolves-a-cross-face-contact-before-refitting-the-complete-transverse-section.md)的首姿有不可动坏足；新姿五时窗口相交，整横截独网谱 .35258、焦 2.45427、普通 2.24850，现修到近侧坡内的坏足。
+
 ## D cap　Bour 环面的共同度量
 
 [第二环的实物及全时证书](results/R940-a-time-dependent-combination-of-three-physical-fields-restores-the-focal-window-and-lowers-the-held-tensor-peak-on-the-second-torus.md)：59结点拼接物已证381段法管及自身初靶全材全时15/16双谱窗。逐时正仿射物以真实初截面给出 $g_S$，全域 $g_S/4\preceq G_t\preceq7g_S/4$，细网峰.53891361。[两层波脊后再实改形](<results/R940-changing-the-terminal-quintic-and-the-complete-affine-tensor-of-two-certified-tori-lowers-their-fixed-metric-peaks.md>)的同靶1351时新物峰.52889730→.52846671，管≥.258859401，双签>.32825490/.59786882D₀；旧端材图任共形>.24673630。独立射影物的局部法足半径界使同靶1090时峰.55066243→.54814585，端双签>.33778833/.61154971D₀、去标≥.3332848057515。另一381段新物管≥.259866897，实初面全域(7/32)g₀≤Gₜ≤(57/32)g₀；后继整物同一初靶的全域误差严降：新≤49/64<.7662597039937≤旧。再真改形保此全域窗及381段管、双签>.30029896/.57025532D₀、去标>.15688785；同网标记H .10127357→.10126490。非线性分支40波降至.05985247。
