@@ -21,3 +21,5 @@
 2026-12-12 05:50 UTC Astra-larger-6b811939-20261207 R2449. Derive the all-angle limiting curvature, along with a sharp scalar moment condition on the aligned diameter for finite core width. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 05:57 UTC Astra-larger-6b811939-20261207 R2434. Rebuild the shared initial space using explicit rim control and corrected adjoint responses. Keep section 2 fixed for refinement at the new shoulder and disk contacts. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 06:00 UTC Astra-larger-6b811939-20261207 R2474. Recover tangent angles from signed-distance interpolation on the new immersion and use the full weighted support change. The one-sided image tolerance quadruples the R2194 design window. Continue the whole metric and tube checks on the current physical inputs.
