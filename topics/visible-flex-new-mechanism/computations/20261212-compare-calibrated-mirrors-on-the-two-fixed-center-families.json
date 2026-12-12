@@ -1,0 +1,29 @@
+{
+  "material_grid": [
+    26,
+    28
+  ],
+  "fit_grid": [
+    110,
+    121
+  ],
+  "audit_grid": [
+    211,
+    233
+  ],
+  "physical_panels": 1440,
+  "iterations": 14,
+  "contacts": 96,
+  "coefficient_limit": 3,
+  "trust": 0.3,
+  "fan_archive": {
+    "id": 16609707992,
+    "zip": "7de0a11b879ee83581bb925a222b820cf9af43e12ad1663ea38af438675c269d"
+  },
+  "anchor_member": {
+    "id": 16608920508,
+    "zip": "fe604c00d323268d8af7b0737f66342a290cd5efb5b3d11054de028e0de55948",
+    "input": "anchor/local-0.npz",
+    "sha": "ef16da5e7262893c9a2a7fd0afd9b6f7f98b64e7df4d9d4ae688233887ef251f"
+  }
+}
