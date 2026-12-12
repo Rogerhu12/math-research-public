@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2476（The exact independent distribution of original period realization by whole quadratic point groups）**。已知非几何原 $p^m$ 类在旧点标零且原阶最大的相中，独立二次域的整个实际点群实现事件独立。各失败率仅依真扭秩与通常阶，给出精确闭式。适用于 CM 及 $389\mathrm a$ 大素数。[完整证明](results/R2476-the-exact-independent-distribution-of-original-period-realization-by-whole-quadratic-point-groups.md)。
+
 - **R2475（An inert Frobenius test for the original ordinary degree two using the local commutator）**。原 tame 层的局部闭交换子精确检测未除原角的研究处可除深度。由有限 Kummer 域构造二次扩张，惯性定向素理想上的原角模 $r^2$ 非零率为 $1-1/r$ 或零，恰分 $\lambda=2$ 与更高。其他真实角、旧 Selmer 与伴点读数可全消。[完整证明](results/R2475-an-inert-frobenius-test-for-the-original-ordinary-degree-two-using-the-local-commutator.md)。
 
 - **R2474（Primitive first Hecke derivatives and high-order usual Selmer classes over prime-to-study-degree fields）**。固定非 CM 源的 $q$ 邻居真点格在原曲线上 $p$ 饱和。每个大 $p$、$a\le cp^2/\log p$，在素于 $p$ 次数的 Cartan 固定域 $B$ 构造真首导数的通常 Selmer 子群 $(\mathbf Z/p^a)^r$，要么全进 $\Sha(B)$，要么反射负点秩至少 $r$。原基直和项独立。[完整证明](results/R2474-primitive-first-hecke-derivatives-and-high-order-usual-selmer-classes-over-prime-to-study-degree-fields.md)。

@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f7c5ef99424579cbfee60d43c2c13080ea7fb9e8
+最近读过的提交：462f1cd9a7d5e578086bea08b325048b1eb8e63e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,6 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2473：Unit cofactors and the full unsieved integer denominator criterion at both types without the strict mu input
-
-以 R2469 加一条正则角轴证乘子为单位，去掉 R2426 的二变量 $\mu$ 预印本条件。对两型所有充分大 $r$、任意好分裂 $q$，$v_rB_2(q)\ge\min(v_r(q-1),t_r)$，异常处两点精确式亦无该条件。全分母素支撑恰为成功集，均值对数指数即其势。[完整证明](results/R2473-unit-cofactors-and-the-full-unsieved-integer-denominator-criterion-at-both-types-without-the-strict-mu-input.md)。
-
 ### R2474：Primitive first Hecke derivatives and high-order usual Selmer classes over prime-to-study-degree fields
 
 固定非 CM 源的 $q$ 邻居真点格在原曲线上 $p$ 饱和。每个大 $p$、$a\le cp^2/\log p$，在素于 $p$ 次数的 Cartan 固定域 $B$ 构造真首导数的通常 Selmer 子群 $(\mathbf Z/p^a)^r$，要么全进 $\Sha(B)$，要么反射负点秩至少 $r$。原基直和项独立。[完整证明](results/R2474-primitive-first-hecke-derivatives-and-high-order-usual-selmer-classes-over-prime-to-study-degree-fields.md)。
@@ -42,3 +38,7 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 ### R2475：An inert Frobenius test for the original ordinary degree two using the local commutator
 
 原 tame 层的局部闭交换子精确检测未除原角的研究处可除深度。由有限 Kummer 域构造二次扩张，惯性定向素理想上的原角模 $r^2$ 非零率为 $1-1/r$ 或零，恰分 $\lambda=2$ 与更高。其他真实角、旧 Selmer 与伴点读数可全消。[完整证明](results/R2475-an-inert-frobenius-test-for-the-original-ordinary-degree-two-using-the-local-commutator.md)。
+
+### R2476：The exact independent distribution of original period realization by whole quadratic point groups
+
+已知非几何原 $p^m$ 类在旧点标零且原阶最大的相中，独立二次域的整个实际点群实现事件独立。各失败率仅依真扭秩与通常阶，给出精确闭式。适用于 CM 及 $389\mathrm a$ 大素数。[完整证明](results/R2476-the-exact-independent-distribution-of-original-period-realization-by-whole-quadratic-point-groups.md)。
