@@ -1,0 +1,5 @@
+"""Physical torus with all 435 rolling slabs and its separately refined static metric."""
+RUN=49010981727
+ZIP='15cb4258cb08722bfd8302ca45da44ee0bb702bdeb207e2152d318e7298891df'
+REPORT='actual_refined_metric_torus_after_directed_completion_of_its_2888_late_focal_rectangles.json'
+PARAMETERS='complete_late_ramp_refined_metric_torus_and_its_actual_static_log_metric.npz'
