@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2672：The unsquared Pfaffian in the two unmodified point reductions and a necessary exceptional denominator
-
-两源未修正点在两个半纤维的约化行列式给无平方旧 Pfaffian，余核 $R_h/(\Theta)$，最优旧角轴剩余余维 $d/2$。原分子对交换点轨道的商满射旧 $\Theta$ 理想，任意预设 $h$ 逼整关系分母至少 $p^h$。每个活动旧角色在同一深 $q$ 上都有新非平凡角色使 $A,C$ 中心值及 $B$ 首导同时非零。[完整证明](results/R2672-the-unsquared-pfaffian-in-the-two-unmodified-point-reductions-and-a-necessary-exceptional-denominator.md)。
-
 ### R2673：The bare rank-two Robert spectrum and one common denominator in every entry of a rational circulant
 
 只用 $A=E_{225}$ 的真 Robert 系数。第 $i$ 野层把两逆角乘积除 $p^{i+1}$ 和正谱差的平方，用 Frobenius 迹 $a_{p^{2(n-i)}}$ 加权。所得有理对称循环矩阵所有元素之差都是整数，每项精确分母都是 $p^{(n-4v_p U'_p(0))_+}$。还可按整数矩阵修正为半正定，精确得到积分增广格及其有限判据。[完整证明](results/R2673-the-bare-rank-two-robert-spectrum-and-one-common-denominator-in-every-entry-of-a-rational-circulant.md)。
+
+### R2674：Exact central valuations at every depth and the full trace kernel in a deeply ramified cyclic block
+
+任意长度循环 $p^n$ 真扩域，各全支撑满阶选择及每条阶 $p^i$ 分支精确 $v_p(L_{\rm alg})=s/\varphi(p^i)$，$s=\dim\operatorname{Sel}_p$。逐项算 Néron、整格对偶、双边扭点、分歧惯性分支及同源，证明所有忠实迹簇和全迹簇零秩 $p$-BSD 及全 $\Sha[p^\infty]=0$。整个循环群在 $E(L_i)$ 的原主部与各模 Selmer 上平凡。可嵌进 R2670 共同塔。非平凡因子总阶 $is$，有限约化增长 $if$，差 $i(R+d)$ 中的 $d$ 由额外临界处 Tamagawa 补足。[完整证明](results/R2674-exact-central-valuations-at-every-depth-and-the-full-trace-kernel-in-a-deeply-ramified-cyclic-block.md)。
