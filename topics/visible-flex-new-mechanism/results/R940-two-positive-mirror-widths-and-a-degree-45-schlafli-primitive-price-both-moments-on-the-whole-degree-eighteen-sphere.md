@@ -31,7 +31,7 @@ The following raw bounds suffice. They refer to the actual unmodified 610 ppm fi
  -.00120<M_t-M_0<.000930.
 \end{gathered}
 \]
-The upper raw area-growth bound is already [strict on the entire interval](R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md#the-complete-equal-area-film-retains-its-own-tenth-diameter-tube). The separate fine 649-clock quadrature gave \(M_0=18.1068826323457,\ M_t\in[18.10615438908,18.10746800909]\), and \(A_t-A_0\in[-.000139752,.000616824]\). Those samples fall inside the displayed windows. They do not enclose the unsampled times or the continuous spatial quadrature error.
+The upper raw area-growth bound is already [strict on the entire interval](R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md#a-complete-exactly-equal-area-thick-sphere-movie-from-one-sided-time-interpolation). The separate fine 649-clock quadrature gave \(M_0=18.1068826323457,\ M_t\in[18.10615438908,18.10746800909]\), and \(A_t-A_0\in[-.000139752,.000616824]\). Those samples fall inside the displayed windows. They do not enclose the unsampled times or the continuous spatial quadrature error.
 
 For the implication choose the preparation small enough that the two base increments obey \(-.0005011<\Delta A_b<.000812,\ -.001202<\Delta M_b<.000932\). For \(0\le w\le.00154\) differentiating \(Q_j\) gives \(Q_y'<-.738,\ Q_z'>1.42\). In \(\sqrt{A_b(t)}-\sqrt{A_b(0)}\) the multiplier after difference of squares is at most .386 once multiplied by \(m_*\). Consequently the \(y\) root has \(w<(.000932+.386\cdot.0005011)/.738<.00154\), and the \(z\) root has \(w<(.001202+.386\cdot.000812)/1.42<.00108\). The active widths extend continuously through zero. The extra pre-scaling area growth, including the change of \(A_b\) itself, is below \(.000812+2(9.20)(.00154)<.02915\).
 
@@ -62,3 +62,21 @@ Use the 108 equally spaced points on the full \(\varphi\)-circle. There are 55 d
 It evaluates 4,097 shifts in the fundamental half-grid interval. Discrete Parseval bounds the two off-grid Lipschitz constants by 273 and 869. In particular the temporal nonpolynomial remainder costs less than .000170. The same script accepts the three extracted directories of directed physical clocks, checks unique indices and full angular coverage, and evaluates the fitted trigonometric polynomial on the complete interval with a derivative remainder.
 
 The 18 existing complete directed clocks come from run 48990536191. The other ten even clocks are requested by run 48997741101, and the 27 odd clocks by run 49005741169. Only the kernel constants and the conditional physical bounds above are claimed here until the complete returned spatial integrals and the global interval pricing have been checked.
+
+## Transfer of a fixed smooth metric refinement
+
+There is also a fixed-input implication. Suppose a sequence of smooth three-mirror movies has a single fixed smooth comparison \(W\), errors \(e\to0\), and a uniform positive lower reach, bounded initial diameter and area, and strict room in the reach-to-diameter and marked-motion tests. Assume the two perimeter slopes have opposite signs with uniform strict bounds, the corresponding perimeters and means stay bounded, and the areas have a positive lower bound. Let
+\[
+ T_t=\sqrt{\det G_t/\det W}\,[(\operatorname{tr}S_t)G_t^{-1}-b_t^\sharp]
+\]
+be the contravariant Newton tensor density relative to \(dA_W\); raise both indices of \(b\) with \(G_t\). For a smooth time path put \(B=\operatorname{Var}_{t}(T;L^1(dA_W,\|\cdot\|_{*,W}))\), with the nuclear norm in a \(W\)-orthonormal frame. Schläfli and integration by parts in time against the static \(W\) give
+\[
+ |M_t-M_0|\le\frac e4\left(\|T_t\|_{L^1}+\|T_0\|_{L^1}+B\right).
+\]
+The endpoint norms are uniformly bounded by the reach, area and relative metric bounds. Indeed \(4(M_t-M_0)=\int_0^t\int T_s:\partial_s(G_s-W)\,dA_W\,ds\). Move the time derivative onto \(T_s\), retain both endpoints, and use the primal operator bound \(e\) on \(G_s-W\). Piecewise smooth time paths satisfy the same argument with one-sided traces.
+
+With uniform \(B\), all variations of \(A,M,P_i\) are \(O(e)\). The two signed slopes of \(Q_j\) now give extra physical widths \(O(e)\) and the final common-area scale is \(1+O(e)\). For a degree-\(d\) trigonometric physical position in a common time circle satisfying the same metric bound there, Bernstein's inequality directly gives \(|M_t-M_0|=O(de)\) instead. This yields refinement whenever \(de\to0\), with no uniform Newton-stress variation assumption in that case.
+
+For a *fixed smooth* target set the two positive preparatory widths to \(O(e)\) (or \(O(de)\) in the latter case). Apply the Fermi registration successively to those two widths and then to the extra active mirror, comparing each step with its actual initial metric on the same labeled sphere. Its signed reach gives the same lower Fermi radius. Each new initial metric and each registered movie is within a factor \(1+O(e)\), respectively \(1+O(de)\), of the **original** \(W\). Choose the smooth cylindrical preparations, positional registrations and their integral costs smaller than the stated order, using strict slack for each member. Both integrals are then exactly constant in time and the entire motion still refines on the one fixed smooth \(W\). If the original volume or other unmarked witness has uniform positive room, its persistence follows from uniform positional closeness. A witness produced only by a width tending to zero has no such guaranteed uniform lower bound. Keeping a fixed positive base width generally gives a natural \(C^{1,1}\) glued metric at the ends of the strips; a single fixed *smooth* glued target is justified directly when \(W\) has a genuine flat mirror collar.
+
+This implication requires a refining family to start with. The measured T18 movie uses the finite bounds in the preceding sections.
