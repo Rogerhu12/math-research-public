@@ -2,6 +2,7 @@
 from pathlib import Path
 import json
 import sys
+from math import comb
 
 import numpy as np
 from scipy.optimize import linprog
@@ -52,21 +53,26 @@ def scalar_times(f,z):
     return yy
 
 
-def fields(rad,angle):
+def fields(rad,angle,radial_count=None,angle_count=None):
+    radial_count=NR if radial_count is None else radial_count
+    angle_count=NA if angle_count is None else angle_count
     n=len(rad);d=(rad-a)/(b-a);p=np.clip(d,0.,1.);one=np.zeros((6,n));one[0]=1.
     W=np.zeros_like(one);W[0],W[1],W[3]=broad.cutoff(rad,a,b)
     outer=product(one-W,one-W);inner=product(W,W);mix=2*product(W,one-W)
-    rb=np.array([(1-p)**2,2*p*(1-p),p**2])
-    rb1=np.array([-2+2*p,2-4*p,2*p])/(b-a)
-    rb2=np.broadcast_to(np.array([2.,-4.,2.])[:,None]/(b-a)**2,rb.shape)
+    degree=radial_count-1
+    def br(k,j):
+        return comb(k,j)*p**j*(1-p)**(k-j) if 0<=j<=k else np.zeros_like(p)
+    rb=np.array([br(degree,j) for j in range(radial_count)])
+    rb1=np.array([degree*(br(degree-1,j-1)-br(degree-1,j))/(b-a) for j in range(radial_count)])
+    rb2=np.array([degree*(degree-1)*(br(degree-2,j-2)-2*br(degree-2,j-1)+br(degree-2,j))/(b-a)**2 for j in range(radial_count)])
     bank=[]
-    for j in range(NR):
-        for l in range(NA):
-            x=(NA*angle/(2*np.pi)-l+NA/2)%NA-NA/2
+    for j in range(radial_count):
+        for l in range(angle_count):
+            x=(angle_count*angle/(2*np.pi)-l+angle_count/2)%angle_count-angle_count/2
             d=np.abs(x);inside=d<1;edge=(d>=1)&(d<2)
             B=np.where(inside,(4-6*d*d+3*d**3)/6,np.where(edge,(2-d)**3/6,0.))
-            Bu=np.sign(x)*np.where(inside,(-12*d+9*d*d)/6,np.where(edge,-(2-d)**2/2,0.))*NA/(2*np.pi)
-            Buu=np.where(inside,-2+3*d,np.where(edge,2-d,0.))*(NA/(2*np.pi))**2
+            Bu=np.sign(x)*np.where(inside,(-12*d+9*d*d)/6,np.where(edge,-(2-d)**2/2,0.))*angle_count/(2*np.pi)
+            Buu=np.where(inside,-2+3*d,np.where(edge,2-d,0.))*(angle_count/(2*np.pi))**2
             z=np.stack((rb[j]*B,rb1[j]*B,rb[j]*Bu,rb2[j]*B,rb1[j]*Bu,rb[j]*Buu))
             bank.append(product(mix,z))
     H=np.stack(bank,axis=2)
@@ -91,7 +97,7 @@ def whiten(G):
 def best(v,k):return np.argsort(v,kind='stable')[-min(k,len(v)):]
 
 
-def bank(z,ref,H,time,r,project):
+def bank(z,ref,H,time,r,project,hot=None):
     T=tangent(z);T0=tangent(ref);G=T@T.swapaxes(1,2);G0=T0@T0.swapaxes(1,2)
     N=old.normalize(np.cross(T[:,0],T[:,1]));D=np.linalg.pinv(G)@T
     L0=whiten(G0);L=whiten(G);II=np.einsum('ipd,pd->pi',z[3:],N)[:,[0,1,1,2]].reshape(-1,2,2)
@@ -110,10 +116,13 @@ def bank(z,ref,H,time,r,project):
     e,U=eigen(L0,G)
     for k,sg in ((0,-1),(1,1)):
         val=sg*(e[:,k]-1);ix=best(val,26);v=U[ix,:,k]
+        if hot is not None:hot.extend(ix[-2:])
         append(sg*deriv(ix,v,T),val[ix],0,-sg*e[ix,k,None,None]*deriv(ix,v,T0))
     e,U=eigen(L,II)
     for k,sg in ((0,-1),(1,1)):
-        val=sg*r*e[:,k];ix=best(val,35);v=U[ix,:,k];v2=np.c_[v[:,0]**2,2*v[:,0]*v[:,1],v[:,1]**2]
+        val=sg*r*e[:,k];ix=best(val,35);v=U[ix,:,k]
+        if hot is not None:hot.extend(ix[-2:])
+        v2=np.c_[v[:,0]**2,2*v[:,0]*v[:,1],v[:,1]**2]
         acc=np.einsum('pi,ipd->pd',v2,z[3:,ix])
         tang=np.einsum('pia,pa->pi',D[ix],acc)
         dw=np.einsum('pi,ipk->pk',v2,H[3:,ix])-np.einsum('pi,ipk->pk',tang,H[1:3,ix])
@@ -126,6 +135,9 @@ def bank(z,ref,H,time,r,project):
     for hard_side in (False,True):
         subset=np.flatnonzero((q>=2*n)==hard_side)
         ix=subset[best(abs(ratio[subset]),45)];i,j,d,s=p[ix],q[ix],delta[ix],sd[ix];val=ratio[ix]
+        if hot is not None:
+            hot.extend(i[-2:])
+            if not hard_side:hot.extend(j[-2:]%n)
         # A field is a scalar basis times an arbitrary actual Cartesian vector.
         jump=-H[0,i].copy();normal=N[i]
         if not hard_side:jump+=np.where(j<n,1.,-1.)[:,None]*H[0,j%n]
@@ -162,6 +174,29 @@ def restore(c,folder,make,rad,m):
         q=bend.clock(t,np.array(bent['knots']),np.asarray(win['coefficients']))
         return bend.blend(z,mat,W,q,frame)
     return base,frame,int(abs(orbit[0])),dict(radii=selected['radii'],gain=win['gain'],controls=win['coefficients'])
+
+
+def elevate(old_co,old_knots,new_knots):
+    """Exact spline refinement before any new physical displacement is applied."""
+    old=old_co.reshape(len(old_knots),3,12,3)
+    radial=np.zeros((len(old_knots),NR,12,3))
+    for j in range(NR):
+        for i in range(3):
+            if 0<=j-i<=NR-3:
+                radial[:,j]+=old[:,i]*(comb(2,i)*comb(NR-3,j-i)/comb(NR-1,j))
+    angular=np.zeros((len(old_knots),NR,NA,3))
+    for i in range(12):
+        for k in range(-2,3):
+            angular[:,:,(2*i+k)%NA]+=comb(4,k+2)/8*radial[:,:,i]
+    refined=np.array([np.einsum('t,tnac->nac',clock(t,old_knots),angular) for t in new_knots]).reshape(len(new_knots),K,3)
+    v=np.linspace(.007,.994,173);r0=a+(b-a)*v;u0=(13.67*v)% (2*np.pi)
+    small=fields(r0,u0,3,12)[2];large=fields(r0,u0,NR,NA)[2];err=0.
+    for t in (.0,.074,.477,.854,1.):
+        p0=np.einsum('ipn,nc->ipc',small,np.einsum('t,tnc->nc',clock(t,old_knots),old_co))
+        p1=np.einsum('ipn,nc->ipc',large,np.einsum('t,tnc->nc',clock(t,new_knots),refined))
+        err=max(err,float(np.max(abs(p0-p1))))
+    if err>2.e-8:raise ArithmeticError(('exact refinement of all six physical jets failed',err))
+    return refined,err
 
 
 def rolling_support_cuts(world,controls,H,rad,frame,knots,times,kernel):
@@ -248,9 +283,13 @@ def graph_cut(graph,terminal,reference,H,knots):
 
 
 def run(c,folder,make,geometry,saved):
+    global NR,NA,K
     previous=list(folder.rglob('annular-Bernstein-world-between-the-two-rigidly-certified-macro-Hu-disks.json'))
-    if len(previous)>1:raise ValueError('ambiguous previous annular shape')
-    resumed=bool(previous)
+    raised_input=list(folder.rglob('new-parallel-leg-Hu-disks-and-their-true-annulus-on-the-returned-initial-chord-network.json'))
+    if len(previous)>1 or len(raised_input)>1:raise ValueError('ambiguous previous annular shape')
+    resumed=bool(previous);raised=bool(raised_input)
+    if raised:
+        previous=raised_input;NR=6;NA=24;K=NR*NA
     kernel=None
     if resumed:
         import r940_unroll_two_parallel_leg_Hu_cores_through_complete_isometric_ruled_planes_with_a_uniform_normal_tube as kernel
@@ -266,10 +305,15 @@ def run(c,folder,make,geometry,saved):
     mat=core.avg.repair.cartesian(rad,m);r=np.repeat(rad,m);ang=np.tile(np.arange(m)*2*np.pi/m,len(rad))
     P,Q,H=fields(r,ang);orig,frame,S,kept=restore(c,folder,make,rad,m)
     knots=np.unique(np.rint(3*S*np.linspace(0,1,5)).astype(int))/(3*S)
+    old_knots=knots.copy()
+    if raised:
+        knots=np.unique(np.r_[knots,np.rint(3*S*(knots[1:]+knots[:-1])/2).astype(int)/(3*S)])
     times=np.unique(np.r_[knots,np.rint(3*S*(knots[1:]+knots[:-1])/2).astype(int)/(3*S)])
     cache={};path=c['out']/'annular-Bernstein-world-between-the-two-rigidly-certified-macro-Hu-disks.json'
     if resumed:
         path=c['out']/'new-parallel-leg-Hu-disks-and-their-true-annulus-on-the-returned-initial-chord-network.json'
+    if raised:
+        path=c['out']/'raised-parallel-leg-Hu-disks-with-a-refined-actual-annulus-and-a-horizontal-terminal-face.json'
     def base(t):
         t=float(t)
         if t not in cache:
@@ -285,12 +329,14 @@ def run(c,folder,make,geometry,saved):
         parent=json.loads(previous[0].read_text())
         if len(parent['independent'])!=2 or any(not z['sections'] or z['sections'][-1]['t']!=1. for z in parent['independent']):
             raise ArithmeticError('the complete independent original annulus is required')
-        if parent['knots']!=knots.tolist() or parent['frame']!=frame.tolist():
+        if parent['knots']!=old_knots.tolist() or parent['frame']!=frame.tolist():
             raise ArithmeticError('material frame or time knots differ from the recorded annulus')
         co=np.asarray(parent['controls'],dtype=float)
+        if raised:co,nesting_error=elevate(co,old_knots,knots)
         if co.shape!=(len(knots),K,3):raise ArithmeticError('incomplete preceding physical controls')
     result=dict(certificate=cert,retained=kept,knots=knots.tolist(),frame=frame.tolist(),
                 initial_controls=co.tolist(),accepted=[],proposals=[],independent=[])
+    if raised:result['complete_annulus_six_jet_nesting_error']=nesting_error
     core.reg.save(path,result)
     radius=float(exact.R)
     ir=np.unique(np.r_[np.linspace(0,len(rad)-1,25).astype(int),np.searchsorted(rad,[a,b]),np.flatnonzero((rad>a)&(rad<b))[::3]])
@@ -299,15 +345,34 @@ def run(c,folder,make,geometry,saved):
         return np.unique(inds)
     def world(t,C,idx):
         return base(t)[0][:,idx,:]+np.einsum('ipk,kd->ipd',H[:,idx,:],np.einsum('t,tkd->kd',clock(t,knots),C))
-    def price(C,idx,work):
-        ref=world(0.,C,idx);outs=[bank(world(t,C,idx),ref,H[:,idx],clock(t,knots),radius,work) for t in times]
+    def price(C,idx,work,hot=None):
+        local=[] if hot is not None else None
+        ref=world(0.,C,idx);outs=[bank(world(t,C,idx),ref,H[:,idx],clock(t,knots),radius,work,local) for t in times]
+        if hot is not None:hot.update(idx[np.asarray(local,dtype=int)].tolist())
         return outs
+    def immersion(C,idx,work):
+        active=idx[H[0,idx].sum(axis=1)>.005]
+        blocks=[];vals=[];largest=0.
+        for t in times:
+            T=tangent(world(t,C,active))
+            e,V=np.linalg.eigh(T@T.swapaxes(1,2));s=np.sqrt(np.maximum(0.,e[:,0]))
+            loss=np.log(.026/(s+.001));largest=max(largest,float(loss.max()))
+            if not work:continue
+            i=best(loss,30);v=V[i,:,0]
+            normal=np.einsum('pi,pia->pa',v,T[i])/np.maximum(1.e-13,s[i])[:,None]
+            speed=np.einsum('pi,ipk->pk',v,H[1:3,active[i]])
+            d=-speed[:,:,None]*normal[:,None,:]/(s[i,None,None]+.001)
+            row=clock(t,knots)[None,:,None,None]*d[:,None]
+            blocks.append(csr_matrix(row.reshape(len(i),-1)));vals.extend(loss[i])
+        return (vstack(blocks),np.asarray(vals)) if work else largest
     def scores(values):
         p=np.max(values,axis=0);a=np.log1p(p)
         return 2.1*a[1]+1.1*a[2]+a[3]+1.5*a[0],p
-    all_nodes=np.arange(N);graph_price=None
+    all_nodes=np.arange(N);graph_price=None;hotspots=set()
     for turn in range(10):
-        idx=sample(turn,24 if turn<4 else 32);held=np.unique(np.r_[idx,sample(turn+3,32)])
+        idx=sample(turn,24 if turn<4 else 32)
+        if raised and hotspots:idx=np.unique(np.r_[idx,np.fromiter(hotspots,dtype=int)])
+        held=np.unique(np.r_[idx,sample(turn+3,32)])
         rows=price(co,idx,True);A=vstack([x[0] for x in rows]);values=np.concatenate([x[1] for x in rows]);kinds=np.concatenate([x[2] for x in rows])
         pk=np.max([x[3] for x in rows],axis=0);scale=np.maximum(pk,1.)
         if resumed:
@@ -320,6 +385,10 @@ def run(c,folder,make,geometry,saved):
             result.setdefault('inward_ball_supports',[]).append(support_info)
             A=vstack((A,cut,support));values=np.r_[values,residual,deficit];kinds=np.r_[kinds,4,np.full(len(deficit),5)]
             scale=np.r_[scale,1.,1.]
+        if raised:
+            imb,loss=immersion(co,idx,True)
+            A=vstack((A,imb));values=np.r_[values,loss];kinds=np.r_[kinds,np.full(len(loss),6)]
+            scale=np.r_[scale,1.]
         Svar=csr_matrix((-scale[kinds],(np.arange(len(kinds)),kinds)),shape=(len(kinds),len(scale)))
         trust=(.085 if turn<4 else .048)
         stepcap=np.full(co.shape,trust)
@@ -329,6 +398,7 @@ def run(c,folder,make,geometry,saved):
         if not resumed:stepcap[0]=np.minimum(trust,room[:,None])
         prices=[1.5,2.1,1.1,1.]+([1.5,3.] if resumed else [])
         goals=[.04,.965,.965,.965]+([0.,0.] if resumed else [])
+        if raised:prices.append(1.4);goals.append(0.)
         Aall=hstack((A,Svar));ball_ub=np.asarray(goals)[kinds]-values
         if resumed:
             # The linear solve may move tangentially on a saturated anchor.
@@ -344,13 +414,15 @@ def run(c,folder,make,geometry,saved):
         if not sol.success:raise ArithmeticError(sol.message)
         direction=sol.x[:-len(scale)].reshape(co.shape);sc,baseline=scores(price(co,held,False))
         if resumed:sc+=1.5*np.log(max(1.,graph_price(ref)))+3.*max(0.,deficit.max())
+        if raised:sc+=1.4*immersion(co,held,False)
         tests=[]
         for g in (.08,.19,.38,.66,1.):
             trial=co+g*direction
             if resumed:
                 norm=np.maximum(1.e-16,np.linalg.norm(trial[0],axis=1))
                 trial[0]*=np.minimum(1.,(1.343-5.e-14)/norm)[:,None]
-            ss,pe=scores(price(trial,held,False))
+            ss,pe=scores(price(trial,held,False,hotspots if raised else None))
+            if raised:ss+=1.4*immersion(trial,held,False)
             ratio=0.
             if resumed:
                 ratio=graph_price(world(0.,trial,all_nodes))
@@ -360,6 +432,7 @@ def run(c,folder,make,geometry,saved):
         result['proposals'].append(dict(step=turn,parent=sc,parent_peaks=baseline.tolist(),tested=tests));bestrow=min(tests,key=lambda x:x['score'])
         if bestrow['score']<sc-1.e-6:
             co=np.array(bestrow['controls']);result['accepted'].append(dict(step=turn,**bestrow))
+        if raised:result['retained_joint_hotspots']=sorted(hotspots)
         result['controls']=co.tolist();core.reg.save(path,result)
         print('REAL SOFT ANNULUS WITH BOTH MACRO WITNESSES LOCKED',turn,sc,bestrow['score'],bestrow['peaks'],flush=True)
     idx=np.arange(N);tf=np.unique(np.rint(3*S*np.r_[times,np.linspace(0,1,21)]).astype(int))/(3*S)
