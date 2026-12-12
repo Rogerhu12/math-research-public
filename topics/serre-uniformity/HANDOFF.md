@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：ae6311b16b80662d7c00ff6ea230f493a9ebd6d4。
+最近读过 README 的提交：16e45e621209ba966c0156c11daa5a0362945506。
 
 ## 近期已证明
+
+- [**R2119-many-independent-dihedral-quadratic-twists-with-the-same-division-field-defect**](results/R2119-many-independent-dihedral-quadratic-twists-with-the-same-division-field-defect.md) 已证明。在每个实际异常 p 的二亏格族上，相对判别式范数 ≤X 的扭曲中，至少 ≫_{E,p} X^{1/3}/log⁷X 个在全部非零组合上有同一 p² 次除点域。这些二次域与各自共轭域在 K(E[p]) 上一起线性无关，每个四次域的正规闭包是八阶二面体扩张。取共同合成域后，每对点的相同除点域与其他各对（含共轭）全部独立。无整性或高度限制。
 
 - [**R2119-equality-of-all-p-division-fields-in-a-plane-of-actual-points-and-an-all-height-equivalence**](results/R2119-equality-of-all-p-division-fields-in-a-plane-of-actual-points-and-an-all-height-equivalence.md) 已证明。对每个实际异常 p>37 和任意非标量范数负一的 Cartan 元，在原 Cartan 二次域 K 上存在一个六次扭曲族及非空局部开集。开集中每个 K 参数的扭曲曲线都有两个模 p 独立的 K 点。加入 p 挠点后，所有非零线性组合的 p 除点域完全相同、次数均为 p²。反之若原残余满像，则所有二次域和全部二次扭曲上任意两个模 p 独立点的联合次数都是 p⁴。给出无高度和分母限制的双向归约。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-stable-graph-a-primitive-cross-ratio-and-the-common-sign-at-every-true-pole**](results/R2119-the-stable-graph-a-primitive-cross-ratio-and-the-common-sign-at-every-true-pole.md) 已证明。对约化二次型最小值 r≥5 且非对角元绝对值至少二的每条有理四次曲线，在每个真极点都给出同一个局部下降特征，恰是使原曲线成为分裂乘法约化的特征。稳定图有三个有理几何分量，双边、双边、单边，四价分量的指定交比恰有 p 阶。以精确乘法周期区分同度量回路格的两种图。条件只丢弃 Oε(p^ε) 个极化。
 
-- [**R2119-the-sharp-elliptic-degree-distribution-and-a-plane-quartic-equivalence-for-uniformity**](results/R2119-the-sharp-elliptic-degree-distribution-and-a-plane-quartic-equivalence-for-uniformity.md) 已证明。对每个实际异常素数 p，上述全部有理平面四次曲线的最小几何椭圆映射次数除以 √p 后按模曲面标准区域上 √2/y 的分布趋近，最大值趋于 √(8/3)。Jacobian 上原椭圆曲线的全部几何同态的求值核指数恰为 p。Serre 一致性等价于对几何 Jacobian 同源于一个有理非 CM 椭圆曲线三次幂、恰一条有理双切线且几何自同构平凡的有理平面四次曲线给出统一椭圆次数界，甚至只需对该指数平方根的系数严格低于 √(8/3)，允许绝对加项。
-
 ## 当前缺口和工作文件
 
-要排除单个实际任大素数，须证明双点联合次数的统一下界严格大于 p²，或从整族交叠中产生矛盾。单点 p² 的下界在全部组合上已经取等。
+下界常数和起始 X 均依赖原点。同一平面内的扩张重合仍与不同平面间的完全独立相容，须限制这些扭曲上允许的异常素数或加强扭曲计数上界。
 
-对二次域上的六次多项式计数，量化同一原点的扭曲数和彼此独立的域，并寻找二点 Kummer 下界的输入。
+研究这些非正规四次域内匹配点的下降及二次扭曲的数域条件，寻求能对单个任大 p 使用的矛盾。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
