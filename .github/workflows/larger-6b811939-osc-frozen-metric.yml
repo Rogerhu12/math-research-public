@@ -1,4 +1,4 @@
-name: Develop physical fixed-metric waist jets and rejoin each complete fourth shoulder
+name: Enclose the intrinsic Hessian of the complete mirror-exact physical correction on four full closed spheres
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -46,8 +46,14 @@ jobs:
           name: minimax-whole-sphere-${{ matrix.section }}
           run-id: 48925013981
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data
-      - name: Reproduce the original stress test and solve constrained physical shapes
+          path: ${{ runner.temp }}/data/minstate
+      - uses: actions/download-artifact@v4
+        with:
+          name: compiled-actual-cap-${{ matrix.section }}
+          run-id: 48949303512
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/capinput
+      - name: Restore the fixed native base and exact new cap definition
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
@@ -61,136 +67,167 @@ jobs:
           s=Path('native.yml').read_text().split("cat > minimax.py <<'SPHERE'\n",1)[1].split('\n          SPHERE\n',1)[0]
           Path('minimax.py').write_text(textwrap.dedent(s)+'\n')
           RESTORE
-          cat > waist_words.py <<'CAUCHYWORD'
-          """Physical jet extension of the fixed-metric waist with independent checks of every blend circle."""
-          import os,math,json,hashlib
+          cap=45931f2b2ad2fda92aee04bfc60ac44c14eafd2f
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$cap"
+          git -C "$RUNNER_TEMP/readout-repo" show "$cap:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > cap.yml
+          python - <<'CAPSOURCE'
+          import textwrap
           from pathlib import Path
-          import numpy as np
-          from scipy.fft import rfft,irfft
-          from numpy.polynomial.chebyshev import chebval,chebder
-          import minimax as M
-          S=M.S
-          N=1536;H=19/1024;K=6;ORDER=176
-          q0=2*np.pi*np.arange(N)/N
-          def coeff(x):
-              y=rfft(x,axis=0)/N;y=y[:ORDER+1].copy();y[1:]*=2
-              return y
-          def dq(x):
-              xx=rfft(x,axis=0);xx[ORDER+1:]=0;k=np.arange(len(xx))
-              return irfft(xx*(1j*k).reshape((len(k),)+(1,)*(x.ndim-1)),n=N,axis=0)
-          def ev(c,q,d=0):
-              k=np.arange(len(c));return (np.exp(1j*q[:,None]*k)*(1j*k)**d)@c
-          def words(F):
-              sh=F.shoulder;h=S.xk[1];a=np.asarray(sh.base[0],np.longdouble);b=np.asarray(sh.base[1],np.longdouble)
-              f,u,v=a[0],h*a[1],h*h*a[2]/2;e=b[0]-f-u-v;k=h*b[1]-u-2*v;l=h*h*b[2]/2-v
-              local=[f,u,v,10*e-4*k+l,-15*e+7*k-2*l,6*e-3*k+l]
-              out=[];m=np.arange(58);angle=q0[:,None]*m
-              for k in range(K+1):
-                  d=chebval(-1.,chebder(np.asarray(sh.co,np.longdouble),k,axis=0),tensor=False)*(2*H/S.X)**k/math.factorial(k)
-                  if k<len(local):d[:26]+=local[k]*(H/h)**k
-                  v=np.stack([(np.sin(angle) if j==1 else np.cos(angle))@np.asarray(d[:,j],float) for j in range(3)],axis=-1)
-                  out.append(v)
-              return out
-          def dot(a,b):return np.einsum('ij,ij->i',a,b)
-          def difference(a,b,c,d):return .5*(dot(a-c,b+d)+dot(a+c,b-d))
-          def metrics(v):
-              return [((k+1)*v[k+1]) for k in range(len(v)-1)],[dq(z) for z in v]
-          def gramword(t,g,k,x,y):
-              a,b=t[x],t[y];c,d=g[x],g[y]
-              return sum(difference(a[j],b[k-j],c[j],d[k-j]) for j in range(k+1))
-          def waist(init,ft):
-              R=words(init);F=words(ft);V=dq(F[0]);U=dq(R[0]);v=np.linalg.norm(V,axis=1)
-              dr=dot(U-V,U+V)/((np.linalg.norm(U,axis=1)+v)*v)
-              k=np.arange(N//2+1);a=rfft(dr[:,None]*V,axis=0);a[0]=0;a[1:]/=(1j*k[1:,None]);a[ORDER+1:]=0
-              da=irfft(a,n=N,axis=0);da[:,2]=0
-              Y=[F[0]+da,R[1].copy()];Y[0][:,2]=0;Y[1][:,:2]=0
-              u=Y[1];v=dq(Y[0]);vv=dq(v)
-              J=np.stack((u,v,vv),axis=1);rows=np.linalg.norm(J,axis=2);det=np.linalg.det(J/rows[:,:,None])
-              assert np.min(abs(det))>.05
-              base=metrics(R)
-              for n in range(2,K+1):
-                  trial=Y+[F[n]];b=metrics(trial)
-                  e=gramword(base,b,n-1,0,0)/(2*n);f=gramword(base,b,n-1,0,1)/n;g=gramword(base,b,n,1,1)/2
-                  dx=np.linalg.solve(J/rows[:,:,None],(np.stack((e,f,dq(f)-g),axis=1)/rows)[:,:,None])[:,:,0]
-                  Y.append(F[n]+dx)
-              cc=np.stack([coeff(y-f) for y,f in zip(Y,F)])
-              # Reinstate the exact three material reflections on the retained finite position polynomial.
-              for j in range(3):
-                  for m in range(ORDER+1):
-                      if m%2!=int(j!=2):cc[:,m,j]=0
-                      elif j==1:cc[:,m,j]=1j*cc[:,m,j].imag
-                      else:cc[:,m,j]=cc[:,m,j].real
-              return cc,np.min(abs(det)),[float(np.linalg.norm(y-f,axis=1).max()) for y,f in zip(Y,F)]
-          def physical_word(cc,x,q,d):
-              z=np.zeros((len(x),len(q),6,3))
-              for k,c in enumerate(cc[:d+1]):
-                  for ix,iq,slot in ((0,0,0),(1,0,1),(0,1,2),(2,0,3),(1,1,4),(0,2,5)):
-                      if ix>k:continue
-                      f=math.prod(range(k-ix+1,k+1))*(x/H)**(k-ix)/H**ix
-                      z[:,:,slot]+=f[:,None,None]*ev(c,q,iq).real[None]
-              return z
-          def gate(x,w,a):
-              f,fx,fxx=M.cutoff(x-a,w-a)
-              # M.cutoff returns its derivative formulas with u clipped to 0 or 1; both derivatives vanish outside.
-              return f,fx,fxx
-          def trial(g,cc,order,w,a):
-              x,q,ref,raw,fourth=g
-              word=physical_word(cc,x,q,order);diff=word+(raw-fourth)
-              return fourth+M.product(diff,*gate(x,w,a))
-          def report(y,ref,x,q):
-              e=M.gram(y,ref)[0]*1e9;ii,jj=np.unravel_index(e.argmax(),e.shape)
-              return [float(e[ii,jj]),float(x[ii]),float(q[jj]),float(M.stats(y,ref)['curvature'])]
-          def run(part):
-              t=(.015225383132953851,5/256,.5,1.)[part];L,curve,_,_=M.V.geometry()
-              init=M.FullSurface(L,curve,0.);ft=M.FullSurface(L,curve,t);anc=M.Anchored(init,ft,M.affine(L,curve,t))
-              z=np.load('minimax-whole-%d-3.npz'%part);n,m,c=int(z['n']),int(z['m']),z['c']
-              cc,det,am=waist(init,ft)
-              def grid(x,q):
-                  r=M.row_grid(init,x,q);f=M.row_grid(ft,x,q)
-                  return x,q,r,f,anc.grid(x,q)+M.displacement(x,q,c,n,m)
-              def mk(nr,nq,shift):
-                  x=np.unique(np.r_[0.,np.geomspace(.000001,.14,nr),np.arange(1,nr+1)*.14/nr,S.xk[(S.xk>0)&(S.xk<.14)]])
-                  q=np.r_[0.,(np.arange(nq)+shift)*np.pi/(2*nq),np.pi/2];return grid(x,q)
-              train=mk(103,157,.37);hold=mk(157,229,.613)
-              data=[];modes={}
-              for d in range(1,K+1):
-                  word=physical_word(cc,train[0],train[1],d);rr=train[3]-train[4]+word
-                  rows=[]
-                  for w in (.0035,.005,.0075,.011,.016,.023,.033,.047,.067,.095,.135):
-                      for f in (0.,.4,.7):
-                          y=train[4]+M.product(rr,*gate(train[0],w,f*w))
-                          e=M.gram(y,train[2])[0];inner=float(e[train[0]<=w*.5].max()*1e9)
-                          peak=float(e.max()*1e9);rows.append([peak,inner,w,f])
-                  best=min(rows);best2=min((p for p in rows if p[2]>=.016),key=lambda p:(p[0],p[1]));checks=[]
-                  for cand in (best,best2):
-                      p,inner,w,f=cand;y=trial(hold,cc,d,w,f*w);e=M.gram(y,hold[2])[0]*1e9
-                      checks.append(dict(choice=cand,whole=report(y,hold[2],hold[0],hold[1]),inner=float(e[hold[0]<=w*.5].max()),rings=[[float(x),float(e[j].max())] for j,x in enumerate(hold[0]) if x in (0.,) or j%23==0]))
-                  modes[d]=min(checks,key=lambda a:a['whole'][0]);data.append(dict(order=d,train=rows,check=checks))
-                  print('CAUCHY_WAIST_PATCH',part,d,det,am[d],[(a['choice'],a['whole'][:3],a['inner']) for a in checks],flush=True)
-              win=min(modes,key=lambda i:modes[i]['whole'][0]);sel=modes[win]['choice'];full=[]
-              for nr,nq,shift in ((521,213,.387),(617,241,.733)):
-                  q=np.r_[0.,(np.arange(nq)+shift)*np.pi/(2*nq),np.pi/2]
-                  x=np.unique(np.r_[M.nodes(nr,2,shift,.00012),np.geomspace(1e-6,.14,135),0.,S.X]);rows=[]
-                  for k in range(0,len(x),21):
-                      g=grid(x[k:k+21],q);ii=g[0]<sel[2]
-                      y=g[4].copy()
-                      if ii.any():y[ii]=trial(tuple([v[ii] if j!=1 else v for j,v in enumerate(g)]),cc,win,sel[2],sel[2]*sel[3])
-                      rows.append([report(u,g[2],g[0],q) for u in (g[4],y)])
-                  full.append([max([z[j] for z in rows],key=lambda v:v[0]) for j in range(2)])
-              p=Path('waist-cauchy-word-%d.json'%part);s=Path('waist-cauchy-word-%d.npz'%part)
-              np.savez_compressed(s,coeff=cc,scale=H,time=t,order=win,width=sel[2],flat_fraction=sel[3])
-              doc=dict(t=t,radial_scale=H,first_native=float(S.xk[1]),minimum_det=det,jet_corrections=am,base=report(hold[4],hold[2],hold[0],hold[1]),layers=data,selected=win,independent=full)
-              p.write_text(json.dumps(doc,separators=(',',':'))+'\n');print('ACTUAL_WAIST_WORD',part,full,hashlib.sha256(p.read_bytes()).hexdigest(),hashlib.sha256(s.read_bytes()).hexdigest(),flush=True)
-          if __name__=='__main__':run(int(os.environ['SECTION']))
-          CAUCHYWORD
-          python -m py_compile waist_words.py minimax.py
+          s=Path('cap.yml').read_text().split("cat > cap_physical.py <<'CAPPHYSICAL'\n",1)[1].split('\n          CAPPHYSICAL\n',1)[0]
+          Path('cap_physical.py').write_text(textwrap.dedent(s)+'\n')
+          CAPSOURCE
           python -m pip install --quiet --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          python -u waist_words.py
+          cp capinput/compile_cap.py .
+          rev=702e1858b50e553a901a881e54a36f879e05b930
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/readout-repo" show "$rev:.github/workflows/larger-6b811939-osc-frozen-metric.yml" > signed.yml
+          python - <<'NATIVE'
+          import textwrap
+          from pathlib import Path
+          s=Path('signed.yml').read_text().split("cat > signed_integral.py <<'SIGNED'\n",1)[1].split('\n          SIGNED\n',1)[0]
+          s=textwrap.dedent(s)
+          a=s.index('# Q is the exactly specified');b=s.index('def norm(');c=s.index('def integrate(',b)
+          s=(s[:a]+s[b:c]).replace('NR=768;NQ=384','NR=320;NQ=224').replace('assert nm<=60','assert nm<=130')
+          Path('originaljets.py').write_text(s)
+          NATIVE
+          cat > closed_curvature.py <<'CLOSEDCURV'
+          """Bound physical curvature and reach after a mirror-exact waist and C2 cap reconstruction."""
+          from pathlib import Path
+          import math,json,os,hashlib
+          import numpy as np
+          from flint import arb,ctx
+          import originaljets as X
+          import compile_cap as P
+          S=X.S;ex=X.ex;Z=arb(0);ctx.prec=448
+          def up(x):return X.A.hi(x)
+          def poly(a,b):
+              z=[Z]*(len(a)+len(b)-1)
+              for i,u in enumerate(a):
+                  for j,v in enumerate(b):z[i+j]+=u*v
+              return z
+          def plus(a,b):
+              return [(a[i] if i<len(a) else Z)+(b[i] if i<len(b) else Z) for i in range(max(len(a),len(b)))]
+          def sc(a,b):return [v*b for v in a]
+          def taper(l,h,w):
+              if l>=ex(w):return [Z]
+              u=[l/ex(w),h/ex(w)];return plus([arb(1)],poly(poly(poly(u,u),u),plus([-arb(10)],poly(u,plus([arb(15)],sc(u,-6)))))) 
+          def cubics(l,h,ks,j):
+              old={j:[arb(1)]}
+              for d in (1,2,3):
+                  now={}
+                  for i in range(j-d,j+1):
+                      a=[Z];b=[Z]
+                      if i in old and ks[i+d]>ks[i]:
+                          a=poly(sc([l-ks[i],h],1/(ks[i+d]-ks[i])),old[i])
+                      if i+1 in old and ks[i+d+1]>ks[i+1]:
+                          b=poly(sc([ks[i+d+1]-l,-h],1/(ks[i+d+1]-ks[i+1])),old[i+1])
+                      now[i]=plus(a,b)
+                  old=now
+              return old
+          def bern(v):
+              if not len(v):return 0.
+              n=len(v)-1
+              return max(up(abs(sum((v[j]*math.comb(k,j)/math.comb(n,j) for j in range(k+1)),Z))) for k in range(n+1))
+          def shwords(z,k,l,h,j):
+              m=int(z['m']);W=z['waist'];rows=cubics(l,h,k,j);cut=plus([arb(1)],sc(taper(l,h,.12),-1));wa=taper(l,h,.24)
+              bf={ii:poly(v,cut) for ii,v in rows.items()};out={};b=0;loss=np.zeros((2,3))
+              for a in range(3):
+                  for mode in range(int(a!=2),2*m+1,2):
+                      vals=[sum((word[ix]*ex(z['c'][b,ii]) for ii,word in bf.items() if ix<len(word)),Z) for ix in range(max(map(len,bf.values())))]
+                      v=(-W[mode,:,a].imag if a==1 else W[mode,:,a].real)
+                      A=ex(v[0]) if a!=2 else Z;B=ex(v[1]) if a==2 else Z
+                      d=poly(wa,[A+B*l,B*h]);out[a,mode]=plus(vals,d);b+=1
+              assert b==len(z['c'])
+              for k0,row in enumerate(W):
+                  for a in range(3):
+                      inc=(k0<=2*m and k0%2==int(a!=2))
+                      terms=row[:,a].copy()
+                      for j0 in range(2):
+                          if inc and (j0==0)==(a!=2):terms[j0]=terms[j0].real if a==1 else 1j*terms[j0].imag
+                      aa,bb=np.abs(terms.real)+np.abs(terms.imag)
+                      loss[:,a]+=[1.876/.24*(aa+.24*bb)+bb,k0*(aa+.24*bb)]
+              return out,float(abs(loss).max())*(1+1e-12)
+          def hats(z,k,d,adv,rim,i):
+              h=ex(k[i+1])-ex(k[i]);a=d[i];b=rim if i==len(k)-2 else d[i+1]
+              out={(j,m):X.p5(list(map(ex,a[:,j,m])),list(map(ex,b[:,j,m])),h) for j in range(3) for m in range(int(j!=2),2*int(z['m'])+1,2)}
+              scalar=X.p5(list(map(ex,adv[i])),list(map(ex,adv[i+1])),h)
+              return out,scalar
+          def measure(J,w):
+              y=[np.abs(j)+e for j,e in J]
+              D=np.sqrt(sum(np.sum(t*t,axis=-1)*w[i]**2 for i,t in enumerate(y[:2]))).max()
+              H=np.sqrt(sum(np.sum(y[p]*y[p],axis=-1)*a for p,a in ((2,w[0]**4),(3,2*w[0]**2*w[1]**2),(4,w[1]**4)))).max()
+              return float(D)*(1+2e-13)+1e-15,float(H)*(1+2e-13)+1e-15
+          def frame(J,degree,m,rawsigma):
+              a,b=J[:2];u,v=a[0],b[0];eu,ev=a[1],b[1]
+              E=np.sum(u*u,axis=-1);G=np.sum(v*v,axis=-1);F=np.sum(u*v,axis=-1)
+              w=np.array([1/np.sqrt((E.max()+E.min())/2),1/np.sqrt((G.max()+G.min())/2)])
+              ee=np.max(np.sum(eu*(2*abs(u)+eu),axis=-1));eg=np.max(np.sum(ev*(2*abs(v)+ev),axis=-1));ef=np.max(np.sum(eu*(abs(v)+ev)+ev*abs(u),axis=-1))
+              E=E*w[0]**2;G=G*w[1]**2;F=F*w.prod()
+              c=((E+G)*.5+np.hypot(.5*(E-G),F)).max();b=((E+G)*.5-np.hypot(.5*(E-G),F)).min();center=(c+b)/2
+              price=(np.abs(.5*(E+G)-center)+np.hypot(.5*(E-G),F)).max()
+              er=(ee*w[0]**2+eg*w[1]**2+2*ef*w.prod())*(1+2e-12)+2e-13*(1+max(c,abs(b)))
+              low=max((rawsigma*min(w))**2*(1-5e-13)-1e-14,center-X.norm(2*degree,2*m)*(price+er)*(1+2e-13)-1e-14)
+              assert low>0
+              return w,low
+          def run(part):
+              t=(.015225383132953851,5/256,.5,1.)[part];z=dict(np.load('minstate/minimax-whole-%d-3.npz'%part))
+              rk=P.F.knots(int(z['n']));aks=list(map(ex,rk));k,d,adv,rim=P.physical(z,rk)
+              saved=np.load('capinput/cap-polynomial-definition-%d.npz'%part)
+              assert np.array_equal(k,saved['radial'])
+              k=saved['radial'];d=saved['correction'];adv=saved['scalar'];alpha=float(np.max(abs(saved['aff'])))
+              L=S.position_space(59,57,32);allrows=[]
+              for side,edges in enumerate((S.xk,S.yk)):
+                  raw=X.A.model([t],L)[0] if side else X.shoulder(t,L)
+                  span=ex(edges[-1]);G=X.spectral(raw,span,'power' if side else 'cheb');near=X.spectral(raw,span,'regular') if side else None;orig=X.old(t,side)
+                  cuts=k if side else np.unique(np.r_[S.xk,rk[(rk>=0)&(rk<=S.X)],.12,.24,S.X])
+                  last=-1
+                  for ind,(left,right) in enumerate(zip(cuts,cuts[1:])):
+                      mid=(left+right)/2;lo,hi=ex(left),ex(right);h=hi-lo;first=bool(side and left==0)
+                      j=min(len(edges)-2,np.searchsorted(edges,mid,side='right')-1);start,end=map(ex,edges[j:j+2]);dh=end-start
+                      s=(lo+hi)/2 if side and not first else arb(1);rr=[(lo+hi+h*u)/2 for u in X.RR]
+                      C=near if first else G
+                      if (j,first)!=last:O=X.spectral(orig(j),dh,'regular' if first else 'power');last=(j,first)
+                      ct=X.tab([2*v/span-1 for v in rr],len(C));ot=X.tab([2*(v-start)/dh-1 for v in rr],len(O))
+                      u,v=X.contract(ct,C);o,e=X.contract(ot,O);J=X.jets(u,v,o,e,X.fl(1/s))
+                      if side:D,B=hats(z,k,d,adv,rim,ind);tailloss=0.
+                      else:
+                          ii=min(len(rk)-5,np.searchsorted(rk,mid,side='right')-1)
+                          D,tailloss=shwords(z,aks,lo,h,ii);B=[Z]
+                      pos=math.sqrt(sum(sum(bern(row) for (b,m),row in D.items() if b==a)**2 for a in range(3)))*(1+2e-12)+1e-14
+                      delta=X.spectral(D,h,'regular' if first else 'power');T=X.tab(X.RR,len(delta));y,e=X.contract(T,delta);zero=np.zeros_like(y)
+                      JD=X.jets(y,e,zero,zero,X.fl(1/s));deg=len(G)-1;mo=G.shape[-1]-1;m=delta.shape[-1]-1
+                      sigma=(.86250*min(1.,X.A.low(lo/s)) if side and not first else (.86250 if side else .22777))
+                      w,gmin=frame(J,deg,mo,sigma)
+                      L1,M2=measure(J,w);M2*=X.norm(deg,mo)
+                      D1,D2=measure(JD,w);db=X.norm(len(delta)-1,m)*D1/math.sqrt(gmin)
+                      cov=(X.norm(len(delta)-1,m)*D2+db*M2)/gmin
+                      b0=bern(B);B1=[j*p/h for j,p in enumerate(B) if j];B2=[j*p/h for j,p in enumerate(B1) if j]
+                      b1=bern(B1)*w[0]/math.sqrt(gmin)
+                      # On the pole piece the regular angular Hessian of a radial scalar is b_r/r.
+                      bc=0.
+                      if first and B1:
+                          assert B1[0]==0;bc=bern([a/h for a in B1[1:]])*w[1]**2
+                      b2=(bern(B2)*w[0]**2+bc+b1*M2)/gmin
+                      eps1=(db+alpha*(b0+1.805447*b1))*(1+2e-12)+1e-14
+                      eps2=(cov+alpha*(3.0229*b0+2*b1+1.805447*b2))*(1+2e-12)+1e-14
+                      dist=(pos+1.805447*alpha*b0)*(1+2e-12)+1e-14
+                      total=(3.0229+eps2)/(1-eps1)**2*(1+2e-13)
+                      assert eps1<.01
+                      row=dict(side=side,range=[left,right],base_hess=M2,base_min=gmin,displacement=dist,first=eps1,covariant_second=eps2,curvature=total,waist_projection_derivative=tailloss)
+                      allrows.append(row)
+                      if not ind%96:print('CLOSED_PERTURBATION',part,side,ind,row,flush=True)
+              summary={key:max(r[key] for r in allrows) for key in ('displacement','first','covariant_second','curvature','waist_projection_derivative')}
+              worst=max(allrows,key=lambda r:r['curvature']);p=Path('closed-correction-budget-%d.json'%part)
+              p.write_text(json.dumps(dict(t=t,summary=summary,worst=worst,rows=allrows),separators=(',',':'))+'\n')
+              print('ACTUAL_CLOSED_CURVATURE',part,summary,worst,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(os.environ['SECTION']))
+          CLOSEDCURV
+          python -m py_compile closed_curvature.py originaljets.py compile_cap.py
+          python -u closed_curvature.py
       - uses: actions/upload-artifact@v4
-        if: always()
         with:
-          name: cauchy-waist-word-${{ matrix.section }}
+          name: curvature-of-closed-correction-${{ matrix.section }}
           path: |
-            ${{ runner.temp }}/data/waist-cauchy-word-*.json
-            ${{ runner.temp }}/data/waist-cauchy-word-*.npz
-            ${{ runner.temp }}/data/waist_words.py
+            ${{ runner.temp }}/data/closed-correction-budget-*.json
+            ${{ runner.temp }}/data/closed_curvature.py
+          retention-days: 30
