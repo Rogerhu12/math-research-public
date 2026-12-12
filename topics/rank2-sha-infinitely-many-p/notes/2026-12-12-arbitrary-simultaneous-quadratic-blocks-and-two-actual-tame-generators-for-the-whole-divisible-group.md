@@ -27,6 +27,8 @@ are divisible in $E(L)$ by $p^s$ for $i+j<r_\infty$. At $i+j=r_\infty$ they are 
 
 The [three-generator theorem](2026-12-12-three-tame-generators-at-bounded-extra-depth-and-polynomial-multipliers-for-all-original-marks.md) keeps the full finite group as well. Here the smaller field serves precisely the divisible group relevant to the original finiteness question. In (1) the degree is independent of $b$, and the required extra depth is determined solely by the indicated original invariants.
 
+The scalar infinite-rank argument and the construction through a given minimal direction occur already in [the rational normal curve theorem](2026-12-10-a-rational-normal-curve-of-actual-split-kummer-directions-in-one-bicyclic-field.md). We use its zero-row argument on the mutually split deep conductors. The added assertions here prescribe the full tensor on any number of directions, use the same adapted pencil on the divisible block in all dimensions, and obtain (1) at the stated depth from the actual unit theorem.
+
 ## Large simultaneous ranks at zero row
 
 Use the first row $l_\chi\in S^\vee$ and the [intrinsic quadratic obstruction](2026-12-10-the-alternating-quadratic-obstruction-on-every-split-hyperplane-and-its-full-normal-variation.md) $C_\chi$ on $\ker l_\chi$. Use the deep acyclic split prime choices with mutual splitting and with the primes inert in $K$ as justified in [the actual tame orbit](2026-12-12-one-actual-tame-heegner-orbit-for-all-original-marks-and-conductor-independent-complete-trace-operators.md). At any required depth each further prime can avoid a specified finite set. For each nonzero zero-row direction $\chi$, the mixed forms $(dC)_\chi(\epsilon)$ as $\epsilon$ varies through fresh zero-row directions span
