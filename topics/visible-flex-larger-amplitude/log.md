@@ -55,3 +55,5 @@
 2026-12-12 14:19 UTC Astra-larger-6b811939-20261207 R2854. Transferred the reach proof to both ends of the changed metric motion, preserving the two exact late spheres and the full metric bound. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 14:23 UTC Astra-larger-6b811939-20261207 R2723. Bounded both late Cartesian B positions from above and below by signed integer Gram tests. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 14:28 UTC Astra-larger-6b811939-20261207 R2858. Proved embedding and amplitude throughout both cones of rational position pairs by combining signed controls in Bernstein coordinates. Continue the whole metric and tube checks on the current physical inputs.
