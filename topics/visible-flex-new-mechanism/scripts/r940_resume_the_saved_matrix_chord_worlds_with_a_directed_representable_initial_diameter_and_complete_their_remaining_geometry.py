@@ -47,8 +47,13 @@ def main():
         if int(z['choice']) != 2 or hashlib.sha256(K.tobytes()).hexdigest() != str(z['world_sha256'].item()) or not np.array_equal(K,donor.new_array(parent_arrays['controls'],z['nodes'],z['coefficients'])):
             raise ValueError('integer donor mismatch')
         meta = {key:z[key] for key in ('clock','spatial_denominator','reference_controls','reference_spatial_denominator','log_metric','log_metric_denominator','initial_product')}
-        if any(not np.array_equal(v,parent_arrays[k]) for k,v in meta.items()):
-            raise ValueError('inconsistent denominator, material target or clock')
+        if int(z['unit']) != donor.UNIT or not np.array_equal(z['shifts'],donor.SHIFTS):
+            raise ValueError('different integral shift reconstruction')
+        if int(meta['spatial_denominator']) != int(parent_arrays['spatial_denominator'])*donor.UNIT:
+            raise ValueError('integer-shift numerator and physical unit do not agree')
+        for key in ('clock','reference_controls','reference_spatial_denominator','log_metric','log_metric_denominator','initial_product'):
+            if not np.array_equal(meta[key],parent_arrays[key]):
+                raise ValueError('different frozen material data: '+key)
     d = int(meta['spatial_denominator'])
     nodes = src['nodes']
     if nodes[0]!=0 or sorted(set(nodes))!=nodes or src['shifts'] != model.SHIFTS.tolist():
