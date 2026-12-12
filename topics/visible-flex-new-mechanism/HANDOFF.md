@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：cdfc8654145e3bf9e3ca8f06351fd64081e4d379。
+最近已读公开根与本题 README 的提交：e9f33816670ec0d3019271a9c432e6d0e1264814。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -30,7 +30,7 @@
 
 [时间二分校正](results/R940-one-linear-correction-per-clock-doubling-and-a-frozen-limiting-metric.md) 一阶修正费可损近一阶时网，二阶只须可和；给固定g尾价及极限整管。待实证逐层预算。
 
-[实位六积分](results/R940-six-signed-integrals-test-the-pole-frame-and-the-actual-transported-metric.md) ∫Pn及∫PZ×n零等价单向同极且架合，度量谱有精确式；法误仅二次。可价二重原函数并验实位管。
+[实盘经速投影](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#hard-radial-projection-on-the-nineteen-real-controls) 径向离散误<3e−15，谱.002189，粗焦.982漏独检1.076，近v=.000074。改含腰求积。
 
 [三维经速投影](results/R940-an-exact-radial-metric-projection-for-the-cartesian-disks-preserving-both-jets.md) 保真盘两端二喷，全钟原地解径向系数。余|A|+B²/ε≤ε与整管，已接实控联解。
 
