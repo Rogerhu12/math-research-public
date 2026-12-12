@@ -65,25 +65,43 @@ function certifyMomentKernel(samples) {
   const stations=Array.from({length:108},(_,j)=>
     [1,45,54].map(m=>trig(m*j,54)));
   const steps=4096, denominator=108*steps;
-  let maxNorm=0n,maxWeighted=0n;
+  let maxNorm=0n,maxWeighted=0n,maxPrimitive=0n,maxSparse=0n;
+  const absUpper = z => absolute(z[0])>absolute(z[1])?absolute(z[0]):absolute(z[1]);
   for(let i=0;i<=steps;i++) {
     const shift=[1,45,54].map(m=>trig(m*i,denominator));
     let norm=0n,weighted=0n;
+    const samplesV=[], classes=Array(6).fill(0n);
     for(let j=0;j<108;j++) {
       const q=Math.abs(i-2*j*steps);
       const distanceUnit=Math.min(q,2*denominator-q);
-      let bound;
+      let value;
       if(distanceUnit===0) {
-        bound=99n*scale;
+        value=point(99n*scale);
       } else {
         const c=shift.map((s,k)=>plus(product(s[0],stations[j][k][0]),
                                        product(s[1],stations[j][k][1])));
-        const v=divide(minus(c[1],c[2]),ratio(minus(point(scale),c[0]),9n,1n));
-        bound=absolute(v[0])>absolute(v[1])?absolute(v[0]):absolute(v[1]);
+        value=divide(minus(c[1],c[2]),ratio(minus(point(scale),c[0]),9n,1n));
       }
+      const bound=absUpper(value);
+      samplesV.push(value);
+      classes[j%6]+=bound;
       norm+=bound;
       weighted+=ceilDiv(bound*pi[1]*BigInt(distanceUnit),scale*BigInt(denominator));
     }
+    // The Lipschitz remainder pairs with cumulative signed weights on each side.
+    let left=point(0n),right=point(0n),units=0n;
+    for(let j=-53;j<=0;j++) {
+      left=plus(left,samplesV[(j+108)%108]);
+      units+=absUpper(left)*BigInt(j===0?i:2*steps);
+    }
+    for(let j=54;j>=1;j--) {
+      right=plus(right,samplesV[j]);
+      units+=absUpper(right)*BigInt(j===1?2*steps-i:2*steps);
+    }
+    const primitive=ceilDiv(units*pi[1],108n*BigInt(denominator)*scale);
+    if(primitive>maxPrimitive)maxPrimitive=primitive;
+    const sparse=ceilDiv(classes.reduce((m,v)=>v>m?v:m,0n),108n);
+    if(sparse>maxSparse)maxSparse=sparse;
     const a=ceilDiv(norm,108n), b=ceilDiv(weighted,108n);
     if(a>maxNorm) maxNorm=a;
     if(b>maxWeighted) maxWeighted=b;
@@ -100,7 +118,12 @@ function certifyMomentKernel(samples) {
   const kernelNorm=maxNorm+273n*stepRadius;
   const firstMoment=maxWeighted+869n*stepRadius; // 10+273*pi < 869
   if(kernelNorm>=decimal("2.11")||firstMoment>=decimal(".32"))throw Error("kernel envelope");
-  const output={kernelNorm,firstMoment};
+  // Translation of the evaluation delta has Lipschitz cost one. The mass of
+  // the differentiated kernel vanishes, so its action costs at most pi*273.
+  const signedPrimitive=maxPrimitive+859n*stepRadius;
+  const sparseNorm=maxSparse+273n*stepRadius;
+  if(signedPrimitive>=decimal(".065")||sparseNorm>=decimal("1.002"))throw Error("signed time kernel");
+  const output={kernelNorm,firstMoment,signedPrimitive,sparseNorm};
 
   if(samples) {
     const evenOnly=samples.length===28&&samples.every((s,j)=>s[0]===2*j);
@@ -112,7 +135,7 @@ function certifyMomentKernel(samples) {
     }
     const grid=8192;
     const cosines=Array.from({length:grid+1},(_,j)=>cosine(j,grid));
-    function reconstruct(data,lowDegree,norm,remainder) {
+    function reconstruct(data,lowDegree,norm,remainder,coarseClass=false) {
       const top=data.length-1;
       const values=data.map(s=>s[0]-data[0][0]);
       const DCT=Array.from({length:top},(_,k)=>{
@@ -123,7 +146,13 @@ function certifyMomentKernel(samples) {
         return ratio(sum,BigInt((k?2:1)*weight),BigInt(2*top*(top-lowDegree)));
       });
       const radius=data.reduce((p,z)=>z[1]>p?z[1]:p,0n);
-      const error=ceilDiv(radius*norm,scale)+remainder+data[0][1];
+      let nodeError=ceilDiv(radius*norm,scale);
+      if(coarseClass) {
+        const fine=data.reduce((p,z,j)=>j%6!==0&&z[1]>p?z[1]:p,0n);
+        const mixed=ceilDiv(fine*norm+(radius-fine)*sparseNorm,scale);
+        if(mixed<nodeError)nodeError=mixed;
+      }
+      const error=nodeError+remainder+data[0][1];
       let low=0n,high=0n,lip=0n;
       for(let k=1;k<DCT.length;k++) {
         const p=absolute(DCT[k][0])>absolute(DCT[k][1])?absolute(DCT[k][0]):absolute(DCT[k][1]);
@@ -157,7 +186,7 @@ function certifyMomentKernel(samples) {
       const mean=samples.map(s=>parseBall(s[2]));
       const L=decimal(".000530");
       [output.meanChangeLow,output.meanChangeHigh,output.largestMeanInputRadius]=
-        reconstruct(mean,45,kernelNorm,ceilDiv(L*firstMoment,scale));
+        reconstruct(mean,45,kernelNorm,ceilDiv(L*signedPrimitive,scale),true);
     }
   }
   return Object.fromEntries(Object.entries(output).map(([k,v])=>[k,String(v)]));
