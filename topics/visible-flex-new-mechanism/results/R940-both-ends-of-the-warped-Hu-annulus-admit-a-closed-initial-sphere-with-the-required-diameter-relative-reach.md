@@ -31,3 +31,32 @@ The outward enclosure of the actual meridian bounds the horizontal half-width of
 The two protected moving annular patches retain their exact metrics on this initial sphere. How the complete moving end caps and the two complementary shoulders change the spectrum and reach must be priced on each actual motion.
 
 [Initial annulus and the moving patches](R940-one-nonexpanding-initial-Hu-surface-admits-exact-common-metrics-on-both-moving-patches-with-a-noncylindrical-far-developable.md) · [Directed cap and diameter calculation](../scripts/r940_close_the_initial_Hu_annulus_by_rounding_its_true_convex_meridian_beyond_both_bends.js)
+
+## Two lengthened legs give both macroscopic endpoint witnesses
+
+Insert a straight length $a=.94$ after each short centerline bend and before each rounding cap. The previous normal-tube proof applies on this complete longer initial sphere. The numerical diameter bound must be recomputed on the longer surface. About the fixed center $(0,.690,0)$, the initial circular-bend part is maximized at $s=0$ for a fixed meridian point, since $.690>1/k$. Adding $.008(1-kx)$ bounds the extra short bend. On each final straight extension the squared radius at fixed section point is convex in axial position. It suffices to use its ends, including the whole extended plane at distance $a+.2706$. Every inset section belongs to the original convex section. The initial alteration before radial clipping takes pointwise convex combinations of three old meridian positions. The subsequent radial alteration has size less than $.000062$. The directed calculation integrates both coordinates of the original upper meridian on 4000 cells; reflection covers the lower one. It checks every longitudinal part as well as both rounded and plane end disks, giving
+\[
+ D_0<2.641370409,\qquad \operatorname{reach}(F_0)/D_0>.10231772.
+\]
+
+Move the distal part of each leg and its whole cap by a horizontal rigid motion. At its proximal near mark $v=.032$ this motion takes the old near-rim center at $s=\pm .4$ to its true current near mark. Its angle takes the initial end-leg tangent to the current near tangent with the original additional bend angle multiplied by $1-u$, where $u=\min(t/.8,1)$. Thus the initial motion is the identity and the two terminal outward leg axes are the two horizontal directions $\pm e_x$. The endpoint of the preliminary $.008$ bend has final directed coordinate at least $.4$, since the little arc projects positively onto its own end tangent after the stated rotation.
+
+Write $\phi=k(.4+.004)$ for the original right-leg tangent angle and $c_x$ for the positive end coordinate of the preliminary bend. Choose the original near straight part of each meridian, where $x=0$ and the outward transverse normal points towards increasing $x$. On each final rounding take the material mark at $\theta=\phi/2$ belonging to that straight normal. The initial half chord is $c_x+(a+B)\cos\phi+A\sin\phi$. The terminal half chord is at least $.4+a+B$. The change is bounded below by
+\[
+ .4-c_x+a(1-\cos\phi)+r_*(2\sin(\phi/2)-\sin\phi)-h\sin\phi
+ >.85368831.
+\]
+Here $B\ge r_*\sin\theta$ and $A\le r_*(1-\cos\theta)+h$ on the actual cap. The separation of the two terminal marks itself exceeds **3.00713757**. Half the change of the marked chord bounds the maximum material displacement under every rigid motion of either sign. Half the excess of the terminal chord over the *whole initial diameter* bounds the unmarked Hausdorff distance under every rigid motion. Consequently
+\[
+ \delta_{\rm mat}>.32319901D_0,\qquad
+ \delta_E>.18288358>.06923814D_0 .
+\]
+
+The two protected patches inside the annulus retain their full-time metric and reach certificates. To specify one actual closed material movie, use the saved three physical shoulder corrections. In each added proximal leg collar let $I$ be the initial closed cap parametrization, $M_t$ its prescribed rigid motion and $D_t=X_t-M_t X_0$ on the annulus. From its end $s_0=\pm.4$ put
+\[
+ Y_t=M_t I+\chi(q)\{6D_t(s_0-\sigma w,v)-8D_t(s_0-2\sigma w,v)+3D_t(s_0-3\sigma w,v)\},
+\quad w=.039\tanh(q/.039),\quad \sigma=\operatorname{sign}(s_0).
+\]
+Here $\chi=1-(10y^3-15y^4+6y^5)$ up to $y=q/.42=1$ and vanishes afterwards. All three evaluations lie in the original annulus. The three weights reproduce the value and outward derivatives of order one and two because their moments at $-1,-2,-3$ are $1,1,1$. Together with $w'(0)=1,w''(0)=0$, this gives a spatial $C^2$ map across both seams using only point evaluations of the source surface. The remaining straight length and the entire cap move rigidly, including the marked points. On the initial time the correction vanishes identically. Local regularity and two-sided reach of the moving proximal collars still need repair. The global signed and unmarked inequalities persist for any completion keeping the initial image and these two terminal marks.
+
+Use `--long-legs` for the directed diameter and endpoint calculations and `--long-world` for the actual sampled joins and global two-foot tests. The shorter capsule above uses its own initial diameter. Neither numerical endpoint witness supplies the missing all-time metric and reach on the moving joins.
