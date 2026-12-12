@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-saturated-norm-one-values-on-the-original-pair-alone-in-every-allowed-quadratic-field**](results/R2119-saturated-norm-one-values-on-the-original-pair-alone-in-every-allowed-quadratic-field.md) 已证明。完全去掉一次比较除子。对每个可行二次域 R，在原有向曲线上取系数域为 RK 的第三个二次域的函数，除子只含单边 CM 轨道，原点和反向点的比值直接落在 R 并有范数一，分裂位估值矩阵为整单位阵。包括模二在内全部幂次同时独立。只需两个固定虚二次系数域之一即可无条件得到实二次取值。
+
+这一实现仍然允许变化判别式和新的分裂素因子，不能直接把取值当成固定支撑的单位。原虚二次域 K 在无辅助层上仍受反向恒等式阻止。 考察完整二挠标记的局部符号和辅助层，区分哪些取值真正落在原 K，哪些只能出现在相对扩域。
+
 [**R2119-exact-quadratic-dichotomy-and-split-integral-evaluation-of-cm-divisors**](results/R2119-exact-quadratic-dichotomy-and-split-integral-evaluation-of-cm-divisors.md) 已证明。在原点的同时反向扭曲上，完全判定任意二次系数域的反不变 CM 取值。虚且在级别处全部不分歧时恒为一。其余各域都有一个固定的有理一次比较除子，使原点的范数一取值包含可由分裂素点估值整分裂的无穷秩自由群。以普通约化的导子乘 q 提升得到精确交数一，用 Hilbert 不可约与独立 Frobenius 保证比较除子不相交。
 
 主除子关系的指数和二次系数域的可行性已解决，但新取值允许在分裂素数有任意支撑。要导出绝对界还缺小高度或受控支撑的同时限制。 继续在辅助二挠层上处理原符号域 K 的取值，并检验取值大小与局部支撑能否同时限制。
