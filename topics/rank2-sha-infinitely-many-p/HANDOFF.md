@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2cf597fa1b60d3243b2bdbca70710e3085537cdb
+最近读过的提交：f2e3183618eb50691f248f977deed51bb18eb4d6
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2478：Unbounded depth and simultaneous sign components of actual Hecke first derivatives over fields of degree prime to the study primes
-
-任给有限研究素数集选同一 Tate 普通形源。任意深度 $a_p$ 及 $s$ 条辅助轴，在同一素于各 $p$ 次数的域 $B$ 有 $2^s-1$ 个独立阶 $p^{a_p}$ 真首导数的通常 Selmer 类。向通常群降阶的支撑 $S$ 迫使指定符号新秩并在总域增至少 $\prod_{i\in S}(q_i-1)$ 维。[完整证明](results/R2478-unbounded-depth-and-simultaneous-sign-components-of-actual-hecke-first-derivatives-over-fields-of-degree-prime-to-the-study-primes.md)。
-
 ### R2479：The exact root discriminant of the second division field of the undivided original ordinary angular point
 
 二级挠域上原未除真角的二级分点域，近侧各旧嵌入处全局根判别式对数比贡献 $(\log r)/[F:\mathbf Q]$ 乘 $1+r^{-2},r^{-1},0$，分别读局部深度零、一、至少二。原标记处正贡献恰 $\lambda_r=2$，全局标量尚未指明该处。[完整证明](results/R2479-the-exact-root-discriminant-of-the-second-division-field-of-the-undivided-original-ordinary-angular-point.md)。
+
+### R2480：One fixed rank-one point tests both original Gaussian curves at every study prime in a finite set with summable error
+
+同一个 $G_5$ 的秩一点 $(-4,6)$ 可在同一辅助素数检验 $G_{137},G_{219}$ 于任意有限研究素数集的全紧 Selmer 像，双正余秩时误报率至多 $2/p^2$，原有一个成功则必检出。[完整证明](results/R2480-one-fixed-rank-one-point-tests-both-original-gaussian-curves-at-every-study-prime-in-a-finite-set-with-summable-error.md)。
