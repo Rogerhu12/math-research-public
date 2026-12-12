@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-simultaneous-positive-even-analytic-ranks-on-the-matched-rational-twists**](results/R2119-simultaneous-positive-even-analytic-ranks-on-the-matched-rational-twists.md) 已证明。所有实际充分大图水平 n 的有理扭曲族可强制两侧根数同时为 +1，解析秩同时至少二，各素数的无穷层 Selmer 余秩也同时至少二，保留公共 n² 次除点域、任意预选有限处的局部 n 可除性及处处不分歧商。对固定原数据仍有 ≫X^{1/(g+1)}/log²X 个独立平方类。整 j 时两曲线对所有共同二次扭曲的 p^a Selmer 条件在每个实际图层完全相同。
+
+解析秩和 Selmer 余秩的下界未直接给两侧有理秩均至少二，也未排除这类扭曲数。非整 j 时需保留真极点上的有限局部条件。 继续研究匹配点的另一独立方向、每个除点域的子域和这些局部条件下的有理提升。
+
 [**R2119-everywhere-unramified-common-division-fields-and-relative-class-group-quotients**](results/R2119-everywhere-unramified-common-division-fields-and-relative-class-group-quotients.md) 已证明。匹配有理扭曲可同时在任意预选有限地点集上取平凡局部平方类和局部 n 倍点。加入原 n 挠点和两个扭曲符号后，公共 n 除点扩张在所有有限处不分歧、在指定处全分裂，给相对理想类群的满 E[n] 商，两条曲线的同一有理点对实现。对 X^{1/(g+1)}/log²X 量级的独立平方类可一起实现，并在共同合成域上得独立的类群商。
 
 有界分支集和局部整性没有排除随原 n 挠点域变化的二次相对类群。还要同时控制任大 p 和单个实际例外，不能把给定 p 的定性有限性当作绝对限制。 继续确定单个除点域的全部公共子域，研究形如 E[n] 的相对类群商必须来自两个不同扭曲有理点的额外后果。
