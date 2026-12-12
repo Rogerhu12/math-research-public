@@ -1,5 +1,5 @@
 {
-  "entry": "r940_solve_the_true_positive_scale_at_every_quarter_of_each_material_time_slab_on_the_complete_product_metric_torus.py",
+  "entry": "r940_mix_the_actual_opposite_time_worlds_after_exchanging_both_spectral_extrema_on_the_large_independent_material_grid.py",
   "programs": {
     "continue_from_the_accepted_three_sixteenths.py": [
       "@/r940_continue_the_third_accepted_physical_and_material_torus_step_using_its_recorded_direction_and_fixed_gram_tensor.py",
@@ -1745,48 +1745,36 @@
       "@/r940_change_the_cartesian_quintic_movie_against_a_frozen_metric_of_two_actual_sections_and_recertify_all_slabs.py",
       "b08132f3c1384930aff2efc5d8a5f43e1e4cc8aa"
     ],
-    "r940_enclose_the_full_dyadic_quintic_torus_against_the_same_frozen_metric_after_the_physical_coframe_step.py": [
-      "@/r940_enclose_the_full_dyadic_quintic_torus_against_the_same_frozen_metric_after_the_physical_coframe_step.py",
-      "f663b3d16d4ac9ba98a01db4b0cd1443f8b0a60c"
-    ],
-    "frozen_product_tile.hpp": [
-      "@/r940_use_correlated_world_and_two_section_cardinal_jets_in_both_diagonal_and_mixed_metric_entries.hpp",
-      "353cd351f82cbf57104d2b803967644665109b1a"
-    ],
-    "joined_metric.cpp": [
-      "@/r940_cover_every_material_cell_and_time_of_the_coupled_initial_gauss_caps_and_late_cartesian_torus_against_its_true_initial_metric.cpp",
-      "54431944886f33577505f80e8a6c096840d3f1a7"
-    ],
-    "original_registered_tensor.cpp": [
-      "@/r940_enclose_the_full_registered_tensor_on_dyadic_material_and_time_boxes_of_the_actual_quintic_world.cpp",
-      "ff225b5416262b8f88e75d9bfd218c6d157641b5"
-    ],
-    "certified_cardinal_power_and_affine_law.hpp": [
-      "@/r940_enclose_the_cardinal_power_nets_and_the_actual_affine_physical_time_law.hpp",
-      "7b9d2c18914bf4e40da2b02c9aecfef9c21688fd"
-    ],
     "actual_product_metric_receipt.py": [
       "topics/visible-flex-new-mechanism/computations/r940-identify-the-priced-product-reference-and-its-physical-coframe-step.py",
       "86eeecf56018939ab75f48a88e96a32ff59746e3"
     ],
-    "r940_solve_the_true_positive_scale_at_every_quarter_of_each_material_time_slab_on_the_complete_product_metric_torus.py": [
-      "@/r940_solve_the_true_positive_scale_at_every_quarter_of_each_material_time_slab_on_the_complete_product_metric_torus.py",
-      "624a858c5995bf15bb45438483ab4af5ae491e54"
+    "r940_complete_the_true_tube_of_the_actual_frozen_product_metric_stress_fields_across_all_435_physical_slabs.py": [
+      "@/r940_complete_the_true_tube_of_the_actual_frozen_product_metric_stress_fields_across_all_435_physical_slabs.py",
+      "45a8bc38e47079dbcf21e5df7968f77d7bdd8e0b"
     ],
-    "exact_product_metric_window.py": [
-      "@/r940_cover_a_physical_quintic_movie_against_two_fixed_integer_reference_sections.py",
-      "467861fcddf90483c318b4f767a65371e107230a"
+    "independent_complete_contact_ledger.py": [
+      "@/r940_cover_all_slabs_of_each_actual_physical_candidate_in_its_own_directed_contact_ledger.py",
+      "450b2b4bb35779a53e226fb455050d85357f7668"
     ],
-    "fixed_metric_rayleigh_witnesses.py": [
-      "@/r940_enclose_the_entire_changed_product_metric_world_below_a_directed_global_peak_witness_on_its_real_predecessor.py",
-      "e24ff59986176c749ca835232abb795015ea0ef6"
+    "r940_mix_the_two_real_euclidean_components_of_each_opposite_time_pair_by_an_exact_scaled_orthogonal_transformation_and_check_the_whole_movie.py": [
+      "@/r940_mix_the_two_real_euclidean_components_of_each_opposite_time_pair_by_an_exact_scaled_orthogonal_transformation_and_check_the_whole_movie.py",
+      "27813d3adad97e0fc778b3a9ec1b46033c78e177"
+    ],
+    "paired_world_family.py": [
+      "@/r940_mix_the_two_real_euclidean_components_of_each_opposite_time_pair_by_an_exact_scaled_orthogonal_transformation_and_check_the_whole_movie.py",
+      "d430f8b9e364f547026caa5da7a5d9382527a685"
+    ],
+    "r940_mix_the_actual_opposite_time_worlds_after_exchanging_both_spectral_extrema_on_the_large_independent_material_grid.py": [
+      "@/r940_mix_the_actual_opposite_time_worlds_after_exchanging_both_spectral_extrema_on_the_large_independent_material_grid.py",
+      "363236a3e8e06ce2b24cfaf9fbf62c808477cfbb"
     ]
   },
   "previous": [
     16502885774,
     "bcc53ab880cd584a65b54abcb1a10d85c355dda8f0f3a1d2e9c38eb123e576ee"
   ],
-  "subject": "Turn the actual 435-slab family into a physically rescaled movie, keep the marked amplitudes and rolling radius ratio, and test the same complete frozen tensor",
+  "subject": "Exchange the independently measured maximum and minimum metric directions before choosing new physical paired-world rotations",
   "additional_previous": [
     [
       16510219091,
@@ -1843,6 +1831,10 @@
     [
       16608359433,
       "2ee72bb855324e511714bb9d9aa17bfcaf747291c870e10482cef14b6ba49d34"
+    ],
+    [
+      16611681237,
+      "73b1b43d7e57c5234ffa6febfd4cc8821355d122c213a2cd4ee9f0ce4e06393c"
     ]
   ],
   "restore_members": [],
@@ -1906,6 +1898,9 @@
     },
     "16608359433": [
       "physical_coframe_and_stress_updates_on_a_fixed_two_section_metric_of_the_verified_quintic_torus.json"
+    ],
+    "16611681237": [
+      "paired_physical_world_rotations_on_the_genuine_six_dimensional_product_metric_movie.json"
     ]
   },
   "actual_finished_parent": {
