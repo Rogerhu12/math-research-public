@@ -75,3 +75,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.889.** [All odd cyclic layers of the full Gaussian tower and recovery of the usual residual Selmer dimensions](results/R57-889.md). 所有奇层的本原扭曲都有恰好 s_p 个非单位因子。一条极限直线恢复全部奇层的通常局部条件。若 R886 的 t<p，至少 p+1−t 个方向的所有提升从奇数第三层起，本原长度恒为 t，整层剩余维数等于显式短块长度加 t。
 
 - **R57.890.** [A linear-degree extraction for the mixed wild moments and a congruence at the moving Hecke index $p^2+p-2$](results/R57-890.md). 把 K/(−p) 的读数化成 2H/p² 加一个有限域中的 p 次幂。混合二、三次项只需 4p+O(1) 阶展开和极部总次数至多 p+O(1) 的插值，未知的换参数常数完全消去。
+
+- **R57.891.** [Exact separation of the odd and even residual Kummer lines and a uniform lower bound in every Gaussian direction](results/R57-891.md). 第一层取反分圆方向时偶层给互补剩余线，其余方向两线的行列式恰一阶。每个 n≥2 的通常 Selmer 维数至少为 pⁿ−1 减同奇偶性本原次数和再加原维数 s。
