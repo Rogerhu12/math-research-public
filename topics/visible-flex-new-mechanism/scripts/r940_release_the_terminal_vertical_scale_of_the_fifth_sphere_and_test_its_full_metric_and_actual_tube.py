@@ -83,6 +83,37 @@ def aim(H,V,B,N,q,z,r,pk,aux,t,shape,cap,axend):
     return co.tolist()
 
 
+def vertical_floor(H,V,q):
+    """The pointwise floor and uniform scalar window when the horizontal projection is fixed."""
+    val,vec=np.linalg.eigh(V)
+    u=vec[:,:,0];w=vec[:,:,1];R=H-np.eye(2)
+    x=np.einsum('pi,pij,pj->p',u,R,u);y=np.einsum('pi,pij,pj->p',u,R,w);z=np.einsum('pi,pij,pj->p',w,R,w)
+    k=val[:,1];trace_gain=np.zeros(len(q));good=k>1e-18
+    trace_gain[good]=np.maximum(0.,(-x[good]-z[good])/k[good])
+    adjusted=R+trace_gain[:,None,None]*V
+    bounds=np.max(abs(np.linalg.eigvalsh(adjusted)),axis=1)
+    bounds[~good]=np.linalg.norm(R[~good]@u[~good,:,None],axis=(1,2))
+    def interval(e):
+        if np.any(abs(x)>e):return None
+        lower=0.;upper=np.inf
+        for sig in (-1.,1.):
+            d=e-sig*x
+            if np.any((d<=0)&(y!=0)):return None
+            corr=np.divide(y*y,d,out=np.zeros_like(d),where=d>0.)
+            if sig==1:
+                if good.any():upper=min(upper,float(np.min(((e-z-corr)/np.maximum(k,1e-300))[good])))
+            elif good.any():lower=max(lower,float(np.max(((-e-z+corr)/np.maximum(k,1e-300))[good])))
+        return [lower,upper] if lower<=upper else None
+    lo=float(bounds.max());hi=max(lo,float(np.max(abs(np.linalg.eigvalsh(R+V)))))+1e-6
+    for _ in range(44):
+        m=(hi+lo)/2
+        if interval(m) is None:lo=m
+        else:hi=m
+    i=int(np.argmax(bounds))
+    return dict(free_pointwise_profile=float(bounds[i]),worst_material=q[i].tolist(),attaining_scale_square=float(trace_gain[i]),
+                uniform_vertical_floor=[lo,hi],uniform_squared_scale_window=interval(hi+1e-8))
+
+
 def waist_verified(shape):
     # Verify which material feet use the terminal short and long axes. The witness
     # lengths are wholly horizontal on their own time slice and hence remain literal.
@@ -109,6 +140,9 @@ def run(world,first,scale,grid,cylinder,contact,r,folder,times,score):
         z=ref if t==0. else shape(t,q)
         pk,aux=secants.contact(z,ref,r,cylinder(float(t),q),q,t,shape,contact)
         H,V,B,N=normalized_load(z,G0)
+        if t==1.:
+            info['terminal_vertical_profile_floor']=vertical_floor(H,V,q);save()
+            print('FULL-REGISTERED FIFTH TERMINAL VERTICAL PROFILE FLOOR',info['terminal_vertical_profile_floor'],flush=True)
         for c,limit in enumerate(caps):
             co=aim(H,V,B,N,q,z,r,pk,aux,t,shape,limit,t==1.)
             states[c].append(co)
