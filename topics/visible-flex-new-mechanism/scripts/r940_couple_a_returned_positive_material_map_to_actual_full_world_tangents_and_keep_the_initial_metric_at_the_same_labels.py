@@ -5,11 +5,12 @@ from scipy.sparse import csr_matrix,vstack
 import attained_two_direction_solver as core
 import attained_both_positive_material_layers as chart
 import certified_changed_label_positions as exact_marks
+import combined_positive_material_clock as combined
 from stable_quintic_world_linearisations import LinearizedChords,full_cuts
 
 
 def moved_basis(q,t,layers,nodes):
-    z=chart.material_jet(q,t,layers,nodes,1)
+    z=combined.material(q,t,layers,nodes)
     B=core.parent.geom.Basis(z[:,0]%1,*core.SH,1)
     du,dv=B.b[1:3]
     B.b[1:3]=[(du.multiply(z[:,k,:1])+dv.multiply(z[:,k,1:2])).tocsr() for k in (1,2)]
@@ -26,7 +27,7 @@ def actual_packet(K,tk,t,B,den):
 def endpoint_rows(K,den,ep,guards,layers,nodes):
     qcap=float(Fraction(*ep['D_rational']));result=[]
     for item in guards:
-        q=np.array(item['q']);end_q,_=exact_marks.enclosed_labels(q,layers,chart.DEN)
+        q=np.array(item['q']);end_q,_=combined.endpoint(q,layers,chart.DEN)
         initial=core.parent.geom.Basis(q,*core.SH,0)
         terminal=core.parent.geom.Basis(np.asarray(end_q),*core.SH,0)
         x=initial.jets(K[0].astype(float)/den)[:,0];y=terminal.jets(K[-1].astype(float)/den)[:,0]
@@ -147,7 +148,7 @@ def choose_gains(K,tk,field,den,q,g,ep,guards,layers,nodes,trial_gains):
     spread=np.linalg.norm(np.ptp(field[0].astype(float)/den,axis=(0,1)))
     markdata=[]
     for item in guards:
-        x=np.array(item['q']);y,_=exact_marks.enclosed_labels(x,layers,chart.DEN)
+        x=np.array(item['q']);y,_=combined.endpoint(x,layers,chart.DEN)
         a=core.parent.geom.Basis(x,*core.SH,0)
         b=core.parent.geom.Basis(np.array(y),*core.SH,0)
         w=np.array(item['weights'],dtype=float);w/=w.sum()
@@ -199,7 +200,7 @@ def exact_endpoint(K,den,ep,guards,layers,nodes,chart_den):
     from math import isqrt
     cert=core.parent.cert;cert.DEN=den
     cap=cert.diameter(K[0]);lo,q=cert.diameter_lower(K[0])
-    signs=exact_marks.end_prices(K,den,layers,chart_den,guards,cap)
+    signs=combined.endpoint_prices(K,den,layers,chart_den,guards,cap)
     X=[cert.exact_point(K[-1],v) for v in ep['terminal_pair']];sq=sum((x-y)**2 for x,y in zip(*X))
     unit=10**12;ch=Fraction(isqrt(sq.numerator*unit**2//sq.denominator),unit)
     image=(ch-cap)/2

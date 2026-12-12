@@ -9,6 +9,7 @@ import handed_physical_world_with_harmonic_loads as physical
 import registered_world_tangents as tangent
 import attained_both_positive_material_layers as chart
 import certified_changed_label_positions as exact
+import combined_positive_material_clock as combined
 from bound_actual_positive_clock_and_physical_world import CHART_RUN,CHART_SHA,CHART_DATA,CHART_MEM,CHART_TYPE
 
 OUT='joint_world_and_positive_clock_with_new_reference_and_harmonic_pressures.json'
@@ -18,32 +19,42 @@ PAR='doubly_reconstructed_quintic_world_lowering_the_own_registered_tensor.npz'
 def main():
     previous=Path('previous');out=Path('world');out.mkdir(exist_ok=True);core.ctx.prec=180
     K,tk,den,ep,old_guards,mask,physical_return=physical.restore(previous)
-    incoming=json.loads((previous/CHART_DATA).read_text());nodes=np.asarray(incoming['nodes'])
+    incoming=json.loads((previous/CHART_DATA).read_text());nodes=np.asarray(incoming['nodes'] if CHART_TYPE!='patches' else incoming['knots'])
+    patches=[]
+    if CHART_TYPE=='patches':
+        disk=incoming;patches=disk['patches']
+        if not patches or not disk['finished'] or disk['physical']!=chart.ID or disk['reference']!=physical_return['reference']:raise ValueError('different disk map or comparison frame')
+        incoming=json.loads((previous/'released_terminal_material_labels_on_the_certified_two_end_physical_torus.json').read_text())
+        nodes=np.asarray(incoming['nodes'])
     if CHART_TYPE=='fixed':
         guards=incoming['signed']
     else:
         guards=incoming['guards']
-    with np.load(previous/CHART_MEM,allow_pickle=False) as c:
-        layers=list(c['layers'].copy())
-        origin=int(c['world_source']) if 'world_source' in c else int(c['source'])
-        if origin!=chart.ID or int(c['denominator'])!=chart.DEN or not np.array_equal(c['nodes'],nodes):
-            raise ValueError('incorrect returned registration')
-    if not layers or len(layers)!=incoming['retained_layers']:raise ArithmeticError('no nonidentity incoming material map')
+    pieces=[]
+    if incoming['retained_layers']:
+        with np.load(previous/CHART_MEM,allow_pickle=False) as c:
+            pieces=list(c['layers'].copy())
+            origin=int(c['world_source']) if 'world_source' in c else int(c['source'])
+            if origin!=chart.ID or int(c['denominator'])!=chart.DEN or not np.array_equal(c['nodes'],nodes):
+                raise ValueError('incorrect returned registration')
+    if len(pieces)!=incoming['retained_layers'] or not (pieces or patches):raise ArithmeticError('no resolved material change')
+    if any(not combined.valid(a,guards) for a in patches):raise ArithmeticError('disk map does not preserve the returned endpoint witnesses')
+    layers=combined.Clock(pieces,patches)
     if len(nodes)<2 or nodes[0]!=0 or nodes[-1]!=1 or np.any(np.diff(nodes)<=0):raise ValueError('invalid material times')
     shape=(25,29);sh2=(35,39);point=core.parent.points;basis=core.parent.geom.Basis
     def union(*x):return np.unique(np.vstack(x),axis=0)
     cap=Fraction(*ep['D_rational']);Kcap=np.nextafter(float(cap/10),np.inf)
     guards=[dict(q=g['q'],weights=g['weights'],sign=g['sign']) for g in guards]
-    prices=exact.end_prices(K,den,layers,chart.DEN,guards,cap)
+    prices=combined.endpoint_prices(K,den,layers,chart.DEN,guards,cap)
     # Both inputs are genuine but may have different physical endpoints. Do not assume a transferred motion proof.
     for k,(g,z) in enumerate(zip(guards,prices)):
         if Fraction(*z['ratio'])>Fraction(3,10):continue
         q=union(point((49,53),.231),point((47,59),.529),np.vstack([x['q'] for x in guards+old_guards]))
-        x=chart.physical_jet(K,tk,den,q,0.,layers,nodes,1)[:,0]
-        y=chart.physical_jet(K,tk,den,q,1.,layers,nodes,1)[:,0]
+        x=combined.physical(K,tk,den,q,0.,layers,nodes)[:,0]
+        y=combined.physical(K,tk,den,q,1.,layers,nodes)[:,0]
         indexes,w=core.macros.search(x,y,g['sign'],float(cap))
         candidate=dict(q=q[indexes].tolist(),sign=g['sign'],weights=list(map(int,w)))
-        fresh=exact.end_prices(K,den,layers,chart.DEN,[candidate],cap)[0]
+        fresh=combined.endpoint_prices(K,den,layers,chart.DEN,[candidate],cap)[0]
         if Fraction(*fresh['ratio'])>Fraction(*z['ratio']):guards[k],prices[k]=candidate,fresh
     if any(Fraction(*z['ratio'])<=Fraction(3,10) for z in prices):
         (out/OUT).write_text(json.dumps(dict(physical=physical.RUN,material=CHART_RUN,initial_pair_prices=prices,
@@ -69,13 +80,13 @@ def main():
     eps=max(.01,max(states)-.024)
     mask=np.ones(core.SH,bool)
     for g in guards:
-        original=np.asarray(g['q']);terminal,_=exact.enclosed_labels(original,layers,chart.DEN)
+        original=np.asarray(g['q']);terminal,_=combined.endpoint(original,layers,chart.DEN)
         pts=union(original,terminal,ep['terminal_pair'])
         mask.ravel()[np.unique(basis(pts,*core.SH,0).b[0].indices)]=False
     work,ties,origin,right,fd=tangent.collect(K,tk,den,material,C,A,shape,Kcap,eps,layers,nodes,guards,ep)
     origin,right,wfd,initial_wave=physical.extra_rows(K,tk,den,work,ties,origin,right,A,shape,carried,Kcap)
     D=dict(physical=physical.RUN,physical_sha=physical.HASH,chart_run=CHART_RUN,chart_sha=CHART_SHA,
-           physical_choice=physical.CHOICE,chart_layers=len(layers),rational_initial_endpoint=prices,
+           physical_choice=physical.CHOICE,chart_layers=len(layers),compact_disks=len(patches),rational_initial_endpoint=prices,
            signed=guards,registered_fd=fd,wave_fd=wfd,selected=None,computed=[])
     save=lambda:(out/OUT).write_text(json.dumps(D));save()
     unit=2**32;core.DEN=unit
