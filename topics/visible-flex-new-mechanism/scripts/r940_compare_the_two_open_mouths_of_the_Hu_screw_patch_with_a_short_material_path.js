@@ -1,8 +1,8 @@
 'use strict';
 const source=require('./r940_enclose_the_causal_curvature_of_the_genuinely_changed_initial_Hu_meridian.js');
-function encloseHuFarMouthShortcut(g,steps=2000,numerator=8,denominator=10,edgePercent=46){
+function encloseHuFarMouthShortcut(g,steps=2000,numerator=8,denominator=10,edgePercent=46,profileOnly=false){
  const {I,Q,one,zero,pi,k,add,sub,mul,div,scale,neg,sq,root}=g;
- if(!Number.isSafeInteger(steps)||!Number.isSafeInteger(edgePercent)||steps<100||steps%100||edgePercent<30||edgePercent>70||!Number.isSafeInteger(numerator)||!Number.isSafeInteger(denominator)||denominator<=0)throw Error('align the mouth, plateau and midpoint with the integration edges');
+ if(!Number.isSafeInteger(steps)||!Number.isSafeInteger(edgePercent)||steps<100||steps%100||edgePercent<30||edgePercent>(profileOnly?100:70)||!Number.isSafeInteger(numerator)||!Number.isSafeInteger(denominator)||denominator<=0)throw Error('align the mouth, plateau and midpoint with the integration edges');
  const B=mul(Q(2,5),pi),W=mul(Q(3,10),B),a=Q(7,25),d=mul(k,a),p=Q(numerator,denominator),p2=sq(p),du=div(B,I(steps));
  const edgeCount=steps*edgePercent/100,edge=mul(I(edgeCount),du),turn=div(W,scale(a,2));
  const loose=x=>I(Math.max(0,x[0]),Math.min(1,x[1]));
@@ -23,6 +23,7 @@ function encloseHuFarMouthShortcut(g,steps=2000,numerator=8,denominator=10,edgeP
  const J=[one],cs=[],sn=[];
  for(let i=0;i<steps;i++){const theta=[angleAt(i)[0],angleAt(i+1)[1]];cs.push(trig(theta,true));sn.push(trig(theta,false));J.push(add(J[i],mul(mul(k,du),sn[i])));}
  const C=J[steps/2];
+ if(profileOnly)return {C,Jedge:J[edgeCount],B,W,lowAngle,angleAt,trig};
  function sign(c,K){const j=sub(K,mul(d,I(c)));return sub(mul(mul(I(c),j),sub(sq(j),p2)),mul(mul(d,p2),sub(one,sq(I(c)))));}
  function bracket(K){if(!numerator)return zero;let l=0,u=.15;
   const j=sub(K,mul(d,I(u)));
