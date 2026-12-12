@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：7a19ea35333d91769e4f515f738cc72ade06084c
+最近读过的提交：2593b4343be06fd68b2a355bc2e8810e28680a4d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2495：One point-independent split ray prime gives the calibrated original ordinary digit in an exact finite group
-
-在单字符域模 $r^3$ 预定射线类可取 $q\le\exp(O_F(r^2\log r))$，$E_1(\mathbf F_q)[r^\infty]=(\mathbf Z/r^2)^2$。原参考投影为阶 $r^2$ 生成元，原分子投影为它的 $rs$ 倍，$I_C'(0)/I_V(0)\equiv-(r-1)s\bmod r$。[完整证明](results/R2495-one-point-independent-split-ray-prime-gives-the-calibrated-original-ordinary-digit-in-an-exact-finite-group.md)。
-
 ### R2496：One height-bounded rational prime classifies every original finite depth throughout any finite study window
 
 任意有限研究窗，同一枚高斯分裂有理素数无误标出两个固定原曲线全部真实有限深度平台。共同单坐标系数域度 $\le8D$，一次射线类取 $\log\ell\ll D\log(2Q)$。存在性允许最小正旗未知，逐深度可扫遍有限有界素数。[完整证明](results/R2496-one-height-bounded-rational-prime-classifies-every-original-finite-depth-throughout-any-finite-study-window.md)。
+
+### R2497：The whole usual primary from the scalar distribution at one arbitrarily high fixed order
+
+固定任意一个偶阶 $n\ge d=\dim\mathrm{Sel}_r$，只用全 $n$ 元 Brandt 整数矩的标量赋值逐次分布，无需子集或单位参考，即唯一恢复原通常主部。精度 $2j+1$ 反求长度至少 $j+1$ 的个数。给每步频率差闭式，只有旧块内的二维剩余核贡献。[完整证明](results/R2497-the-whole-usual-primary-from-the-scalar-distribution-at-one-arbitrarily-high-fixed-order.md)。
