@@ -105,3 +105,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.904.** [Integral ramified Kummer planes and a bound for the local order by the angular weight zero](results/R57-904.md). 两种奇偶列各有自正交整平面，在底层和所有对应本原层均为完整通常 Kummer 像。完整迹的局部类非零，其 T 阶至多为权变量原点阶 m。
 
 - **R57.905.** [A corank bound by the exact ramified angular zero at the trivial character](results/R57-905.md). 全局 Heegner 导数在趋于平凡的无限阶特化上下降。复共轭使第一次变分换号，故两符号通常余秩最大值减一≤局部 T 阶≤m。m=2 即证原 Ш[p∞] 有限，允许 ν>0。
+
+- **R57.906.** [Integral factorization of the ramified Heegner class and the common loss at all classical precisions](results/R57-906.md). 整乘子 F 把全局类分解为 F 乘 Pfaffian 列。F 的本原特化精确给点指数与通常群半长之差，常数项给各深度经典导数最大阶，两列同值。m≥max(r₊,r₋)−1+ord_T F。
