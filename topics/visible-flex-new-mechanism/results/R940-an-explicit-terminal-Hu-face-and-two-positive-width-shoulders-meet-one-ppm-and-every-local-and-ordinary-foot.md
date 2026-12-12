@@ -44,3 +44,29 @@ Indeed \(C\le1\) and the comparison changes only the first column of the full th
 The directed calculation bounds \(\|DP-I\|_{\rm op}\) by \(b_0<.001962964\) and \(\sup_{|u|=1}|D^2X[u,u]|\) by \(M<3.245794\) in the common Cartesian material coordinates. For any ordered pair \(p,q\) in the entire convex rectangle, project the world chord horizontally to get \(|X(q)-X(p)|\ge(1-b_0)|q-p|\). At \(p\) the first-order Taylor term is tangent. Its remainder has length at most \(M|q-p|^2/2\), so both signed foot ratios are at most \(RM/(1-b_0)^2\). The same argument applied to the first and second derivatives bounds both focal signs. The estimate also applies across the two \(C^2\) joins by integrating along the same material segment.
 
 The [outward-rounded calculation](../scripts/r940_certify_the_full_terminal_flat_Hu_face_and_both_adjacent_shoulders_from_a_prescribed_height.js) takes 1,800 original transverse intervals and 160 intervals of \(x=\sqrt{f/F}\in[0,1]\). The identities \(f=Fx^2,\ f'^2=\alpha^2(1-x^5),\ f''=-5\alpha^2x^3/(4F)\) and their derivative enclose all longitudinal locations. The sign of \(f'\) reverses under \(s\mapsto -s\). All scalar defect bounds and all derivative norms are invariant under that reflection. The true initial planar profile, its speed and \(J,J',J''\) use the [convex meridian enclosures](../scripts/r940_enclose_the_causal_curvature_of_the_genuinely_changed_initial_Hu_meridian.js). The normalized metric bound is \(7.8575849145\,10^{-7}\), and the bound for every within-rectangle ordinary ratio is \(0.880658989\). For comparison the planar continuation alone already has terminal metric error above four ppm at the outer material station .069.
+
+## The whole opening with the true initial surface on both fixed shoulders
+
+There is also a single continuous opening that begins at the actual convex-average initial surface. It meets the one-ppm requirement on the entire central rectangle and on both adjacent shoulders up to the fixed original transverse coordinate .0589. The common shoulder arclength on each side exceeds .0588984. Both sides of every normal-ball test on this entire moving material set hold with radius .31, giving a ratio below .872 for \(R=.270259\). This all-time result has its own explicitly defined terminal position.
+
+Let \(y\) increase across the full central strip and both shoulders in initial transverse arclength. In this coordinate write the initial plane section as \((x_0(y),z_0(y))\), with \(x_0\le0,\ z_0'>0,\ J=1-kx_0\) and \(k=997/310\). On the central strip \(x_0=0,\ z'_0=1\). Let \(C_t(s)\) be the actual opening directrix, with unit-speed tangent \(T_t\), inward unit normal \(n_t\), and
+\[
+ \kappa_t(s)=k(1-t)/(1-t+t e^{6s}),\qquad -.4\le s\le.4.
+\]
+Use its original initial frame. Put \(x_t=(1-t)x_0\), choose \(z_t'=\sqrt{1-x_t'^2}>0\) with the original height at the center, and set
+\[
+ X_t(s,y)=C_t(s)+x_t(y)n_t(s)+z_t(y)e_z.
+\]
+At \(t=0\) this gives the actual initial surface. At \(t=1\) it gives a plane. The actual metric is diagonal, with \(G_{yy}=1\) and \(1\le\sqrt{G_{ss}}=1-\kappa_t x_t\le J\). Thus throughout space and time the spectral cost is at most \(\sup(1-J^{-2})<.992\) ppm. The position and both spatial derivatives agree across the two seams.
+
+For the full ordinary tests use the following planar inequality. If a unit-speed arc \(C\) has \(0\le\kappa\le k\) and turns through less than \(\pi\), then for all \(a_1,a_2\le1/k\)
+\[
+ |C(s_2)+a_2n(s_2)-C(s_1)-a_1n(s_1)|\ge|a_2-a_1|.
+\]
+To verify this, put \(Q=C+n/k\). For \(s_2>s_1\) its derivative is \((1-\kappa/k)T\), so its chord has nonnegative projection on \(n(s_1)\) and nonpositive projection on \(n(s_2)\). The signs follow directly from the sines of the tangent turning angles. Expanding the squared chord for the two nonnegative offsets \(1/k-a_i\) gives the inequality, including a circular arc where \(Q\) is constant.
+
+Every \(C_t\) has total turn at most \(.8k<\pi\). The meridian \(\beta_t=(x_t,z_t)\) is also a unit-speed arc with nonnegative curvature in one orientation, since \(x_0''=-J''/k\le0\) on both shoulders and \(x_0''=0\) on the flat strip. The sign \(J''\ge0\) follows from the [full-width directed meridian calculation](./R940-the-half-opened-Hu-cylinder-forces-a-curvature-excess-on-a-causal-sector-for-every-C2-exact-isometric-ramp.md#the-changed-initial-shoulder-with-its-original-exponential-face). Its vertical derivative is positive throughout; hence its monotone turning interval has length less than \(\pi\). The same directed computation bounds \(|x_0'|<.000024296\) and \(\kappa_{\beta_t}\le (J''/k)/\sqrt{1-(J'/k)^2}<.003393\) everywhere. Here \(J'\) is the outward arclength derivative on each shoulder, and all absolute bounds are unchanged after reflection.
+
+With \(R_*=.31<1/k\), the center of either tangent ball at \((s_1,y_1)\) has horizontal offset \(a_1=x_t(y_1)\pm R_* z_t'(y_1)\) and height \(z_t(y_1)\mp R_*x_t'(y_1)\). At a second arbitrary point put \(a_2=x_t(y_2)\). Both offsets satisfy the planar inequality. It bounds the world distance from the ball center to that second point below by the planar distance from \(\beta_t(y_1)\pm R_*(z_t',-x_t')(y_1)\) to \(\beta_t(y_2)\). Apply the inequality on the meridian itself with offsets \(\pm R_*,0\), choosing the orientation of the inward normal consistently. The result is at least \(R_*\) for both signs. It includes all pairs across the two shoulders and across the central face. Infinitesimal limits give both focal signs.
+
+The [same certificate](../scripts/r940_certify_the_full_terminal_flat_Hu_face_and_both_adjacent_shoulders_from_a_prescribed_height.js) encloses the actual initial section on 1,800 transverse cells. Its 1-ppm bound is \(9.9172428792\,10^{-7}\), and \(R/R_*<0.871803226\). The test concerns the displayed moving domain. Its contact with the exterior of that domain is still required in any closed completion.
