@@ -1,0 +1,43 @@
+{
+  "order": 50,
+  "audit_order": 72,
+  "level": 4,
+  "audit_level": 4,
+  "times": 17,
+  "audit_times": 41,
+  "contacts": [
+    6,
+    5,
+    2
+  ],
+  "mesh_contacts": [
+    16,
+    13,
+    4
+  ],
+  "audit_contacts": [
+    10,
+    10,
+    3
+  ],
+  "oracle_iterations": 16,
+  "steps": 3,
+  "fd": 0.0000012,
+  "diameter_upper": 7.1058,
+  "levels": [
+    2,
+    3,
+    2,
+    3,
+    4,
+    4
+  ],
+  "physical_trust": 0.00028,
+  "material_trust": 0.022,
+  "focal_goal": 0.996,
+  "sign_guard": 0.0006,
+  "centers": 6,
+  "physical_extra": 5,
+  "physical_gradient_step": 0.0000012,
+  "focal_guard": 0.995
+}
