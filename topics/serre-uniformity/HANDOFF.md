@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：6febf467bc9e2920645f1decc4eb0d1340010a19。
+最近读过 README 的提交：15227e2c0c8dcd1174ffac726b3f9d556cf3dcf9。
 
 ## 近期已证明
+
+- [**R2119-all-rational-torsion-is-cuspidal-including-the-dyadic-part**](results/R2119-all-rational-torsion-is-cuspidal-including-the-dyadic-part.md) 已证明。对每个 p>73 证明 J_ns⁺(p)(Q) 的全部有理挠点均来自尖点，包括二主部，且群循环、阶等于 gcd(e/d,dθ′(1))。有理二挠在分量群的 Mazur 生成元核中，尖点余不变量反向控制同一生成元余核。
 
 - [**R2119-no-missing-dyadic-eisenstein-lift-for-any-rational-source**](results/R2119-no-missing-dyadic-eisenstein-lift-for-any-rational-source.md) 已证明。任意 p≡1 mod8，每个实际有理点和每个奇类数惰性 CM 迹的自由 Hecke 轨道都含全部模二 Eisenstein 提升，二次扭和允许的高次主系列一个不漏。所有这些形式在每一这样的虚二次扭上同时非消失。尖点 Frobenius 恒等式完全去除挠损。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-entire-prime-to-p-hecke-orbit-of-a-good-lift-modulo-frobenius-norms**](results/R2119-the-entire-prime-to-p-hecke-orbit-of-a-good-lift-modulo-frobenius-norms.md) 已证明。每个有理超奇异顶点都由无穷多不同域的奇类数 CM 有理迹在模二 Frobenius 商中精确实现。良好 Z_p 提升时，每一固定精度上全体素于 p 的 Hecke 对应同时成立，并可沿逼近序列固定一批解析秩一形式在所有二次扭上非消失。
 
-- [**R2119-odd-class-cm-points-approximate-every-good-supersingular-lift**](results/R2119-odd-class-cm-points-approximate-every-good-supersingular-lift.md) 已证明。每个 Z_p 上的良好超奇异提升，在任意 p 进精度都由无穷多不同域的奇类数 CM 提升逼近，所取奇异模数在 Q_p 中。模二 Frobenius 非标量时判别式为 −q，标量时为 −4q，q 素且 p 惰性。由 Lubin–Tate、反交换格和同源唯一固定点给出。
-
 ## 当前缺口和工作文件
 
-有了所有指定因子的秩一结论，还需在同一整 Hecke 环上比较点的系数并约束实际曲线。
+现在实际点与有理 CM 迹的挠歧义已完全计算。仍须把自由部分的秩一比例转成原曲线的限制。
 
-由分量群整长度与秩一结论确定局部化 Mordell–Weil 格和有理点系数的整性。
+推导完整局部化 Mordell–Weil 格、次数商和同一模二系统上全体有理点的系数同余。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
