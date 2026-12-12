@@ -613,6 +613,158 @@ def weighted_metric_step(Y,model,response,residual):
     answer=np.linalg.solve(K,np.r_[-B@d,-residual])
     return answer[:len(P)]
 
+def mixed_shape_controls(jets,model):
+    normal,meta=true_normal_controls(jets,model)
+    x,v,a,p,q,d,vvv,vva,vaa,aaa=jets
+    def bump(t,c,h):
+        u=(t-c)/h;z=np.maximum(0,1-u*u)
+        return z**4,-8*u*z**3/h,(-8*z**3+48*u*u*z*z)/(h*h)
+    result=[];labels=[]
+    for k,(vc,vw,ac,aw) in enumerate(meta):
+        f,fv,fvv=bump(model['vcoords'][:,None],vc,vw)
+        g,ga,gaa=bump(model['angles'][None,:],ac,aw)
+        F,Fv,Fa,Fvv,Fva,Faa=[s[:,:,None] for s in (f*g,fv*g,f*ga,fvv*g,fv*ga,f*gaa)]
+        result.append(normal[k]);labels.append([vc,vw,ac,aw,'normal'])
+        for role,(U,Uv,Ua,Uvv,Uva,Uaa) in [
+                ('meridional',(v,p,q,vvv,vva,vaa)),
+                ('angular',(a,q,d,vva,vaa,aaa))]:
+            result.append(np.stack([F*U,Fv*U+F*Uv,Fa*U+F*Ua,Fvv*U+2*Fv*Uv+F*Uvv,
+                       Fva*U+Fv*Ua+Fa*Uv+F*Uva,Faa*U+2*Fa*Ua+F*Uaa]))
+            labels.append([vc,vw,ac,aw,role])
+    return np.stack(result),labels
+
+
+def mixed_diagonal_changes(jets,model):
+    # Exact derivatives of the two finite quadratures, including their discrete boundary terms.
+    dot=lambda x,y:np.sum(x*y,axis=-1)
+    x,v,a,p,q,d=jets
+    C=np.cross(a,v);density=np.sqrt(dot(C,C));N=C/density[:,:,None]
+    g=dot(v,v);h=dot(v,a);j=dot(a,a);inverse=1/density**2
+    iv=j*inverse;im=-h*inverse;ia=g*inverse
+    l=-dot(N,p);m=-dot(N,q);n=-dot(N,d)
+    tr=iv*l+2*im*m+ia*n
+    at=iv*iv*l+2*iv*im*m+im*im*n
+    bt=iv*im*l+(iv*ia+im*im)*m+im*ia*n
+    ct=im*im*l+2*im*ia*m+ia*ia*n
+    Dv=iv[:,:,None]*v+im[:,:,None]*a
+    Da=im[:,:,None]*v+ia[:,:,None]*a
+    Lap=iv[:,:,None]*p+2*im[:,:,None]*q+ia[:,:,None]*d
+    coeffv=dot(Dv,Lap)[:,:,None]*N-2*(at[:,:,None]*v+bt[:,:,None]*a)+tr[:,:,None]*Dv
+    coeffa=dot(Da,Lap)[:,:,None]*N-2*(bt[:,:,None]*v+ct[:,:,None]*a)+tr[:,:,None]*Da
+    measure=density*model['area_weights']
+    out=[]
+    for U in model['donors']:
+        av=np.sum((dot(Dv,U[1])+dot(Da,U[2]))*measure)
+        mv=np.sum((dot(coeffv,U[1])+dot(coeffa,U[2])-iv*dot(N,U[3])
+                   -2*im*dot(N,U[4])-ia*dot(N,U[5]))*measure)/2
+        out.append([av,mv])
+    return np.asarray(out).T
+
+
+def joint_contact_step(jets,model,errors,jac,c,options):
+    from scipy.optimize import linprog
+    dot=lambda x,y:np.sum(x*y,axis=-1)
+    aa,ab,bb=model['reference_tensor'];first=np.sqrt(aa);ch=ab/first;last=np.sqrt(bb-ch*ch)
+    v=jets[1]/first[:,:,None];a=(jets[2]-ch[:,:,None]*v)/last[:,:,None]
+    g=dot(v,v);h=dot(v,a);j=dot(a,a)
+    alpha=.5*np.arctan2(2*h,g-j);sn=np.sin(alpha);cs=np.cos(alpha)
+    donors=model['donors'];size=options['step_scale'];tol=options['objective_normalization']
+    rows=[];rhs=[]
+    def constraints(direction1,direction2,sign):
+        direction=direction1[:,:,None]*v+direction2[:,:,None]*a
+        violation=sign*(dot(direction,direction)-1)
+        best=np.argpartition(violation.ravel(),-30)[-30:]
+        locations=set(zip(*np.unravel_index(best,violation.shape)))
+        for ib in np.array_split(np.arange(len(v)),6):
+            for jb in np.array_split(np.arange(v.shape[1]),6):
+                z=violation[np.ix_(ib,jb)];ii,jj=np.unravel_index(np.argmax(z),z.shape)
+                locations.add((ib[ii],jb[jj]))
+        ix,iy=np.array(sorted(locations)).T
+        f=direction1[ix,iy]/first[ix,iy]-direction2[ix,iy]*ch[ix,iy]/(last[ix,iy]*first[ix,iy])
+        t=direction2[ix,iy]/last[ix,iy]
+        deriv=2*dot(direction[ix,iy],donors[:,1,ix,iy]*f[None,:,None]+donors[:,2,ix,iy]*t[None,:,None])
+        rows.extend(sign*size*deriv.T/tol[0]);rhs.extend(-violation[ix,iy]/tol[0])
+    constraints(cs,sn,1);constraints(-sn,cs,-1)
+    for s in (-1,1):
+        rows.extend(s*size*jac/np.asarray(tol[1:])[:,None]);rhs.extend(-s*errors/np.asarray(tol[1:]))
+    rows=np.asarray(rows);n=len(c);m=len(rows)
+    # The last variable penalizes a large change in one coefficient.
+    lp=np.zeros((m+2*n,n+2));lp[:m,:n]=rows;lp[:m,n]=-1
+    lp[m:m+n,:n]=np.eye(n);lp[m+n:,:n]=-np.eye(n);lp[m:,n+1]=-1
+    maximum=options['maximum_world_coefficient'];limits=options['trust_units']
+    bounds=[(max(-limits,(-maximum-x)/size),min(limits,(maximum-x)/size)) for x in c]+[(0,None),(0,None)]
+    z=linprog(np.r_[np.zeros(n),1,.012],A_ub=lp,b_ub=np.r_[rhs,np.zeros(2*n)],
+              bounds=bounds,method='highs')
+    if not z.success:return np.zeros(n)
+    return size*z.x[:n]
+
+
+def joint_movie(options,cfg,V,K,n,scale,report,weights,shared):
+    cfg.update(L=A(str(cfg['length'])),C=A(str(cfg['perimeter_scale'])),k0=A(1),
+       top=max(2*cfg['modes']+1,4*cfg['seam_order'],2*n),mesh=[A(str(q)) for q in cfg['knots']])
+    Q=np.asarray(weights.tolist(),dtype=float)
+    targets=np.array([2.286170309431882,2.286170309431882,1.5932973804618084])
+    saved_times=[];coeffs=[];unit=np.array(options['objective_normalization'])
+    for level,(ng,na) in enumerate(options['moment_quadratures']):
+        model=sampled_area_model(cfg,V,K,n,scale,shared,options,ng,na)
+        T=np.einsum('ij,jab->iab',Q,model['waists']);mu=float(cfg['fraction']);m=(len(V)-1)//2
+        w=np.full(len(V),mu/(2*m));w[[0,-1]]*=.5;w[m]+=1-mu
+        dv=model['data'][:,1];da=model['data'][:,2]
+        model['reference_tensor']=[np.tensordot(w,np.sum(U*W,axis=-1),axes=(0,0))
+                                   for U,W in ((dv,dv),(dv,da),(da,da))]
+        del dv,da
+        P=(Q@model['data'].reshape(len(V),-1)).reshape((len(Q),)+model['data'].shape[1:])
+        del model['data']
+        def at(t,h):return actual_calibration((1-h)*P[t]+h*P[t+1],(1-h)*T[t]+h*T[t+1],
+                                     model['rv'],model['wa'],targets)[0]
+        first=at(0,0);target=integral_rows(first[:6],model,False)[0];before=[];after=[]
+        time=[];accepted=[];chosen=[];half=len(Q)-1;depth=options['moment_steps_per_chord']*(2 if level else 1)
+        peak=lambda V,G:max(max(1-G[4],G[5]-1)/unit[0],*list(abs(V/target-1)/unit[1:]))
+        checkdiff=None
+        for i in range(half):
+            for k in range(depth+int(i==half-1)):
+                h=k/depth;stamp=i+h;J=at(i,h)
+                model['donors'],model['meta']=mixed_shape_controls(J,model);F=J[:6]
+                v,_,g=integral_rows(F,model,False);before.append([*v,*g]);steps=0
+                if level:c=np.array([np.interp(stamp,saved_times,z) for z in np.asarray(coeffs).T])
+                else:
+                    c=np.zeros(len(model['donors']))
+                    for it in range(options['physical_steps'] if stamp else 0):
+                        Y=F+np.tensordot(c,model['donors'],axes=(0,0));jac=mixed_diagonal_changes(Y,model)
+                        if checkdiff is None:
+                            z=np.sin(np.arange(1,len(c)+1));z/=np.linalg.norm(z);U=np.tensordot(z,model['donors'],axes=(0,0))
+                            ep=1e-6
+                            vp=integral_rows(Y+ep*U,model,False)[0];vm=integral_rows(Y-ep*U,model,False)[0]
+                            checkdiff=float(np.max(abs((vp-vm)/(2*ep)-jac@z)/target))
+                        dc=joint_contact_step(Y,model,v/target-1,jac/target[:,None],c,options)
+                        best=peak(v,g)
+                        for frac in (1,.5,.25,.125,.0625):
+                            z=c+frac*dc
+                            if stamp==half:
+                                z=z.reshape(6,3,3);z=((z+z[:,[1,0,2]]*np.array([1,1,-1]))/2).ravel()
+                            candidate=F+np.tensordot(z,model['donors'],axes=(0,0))
+                            nw,_,gg=integral_rows(candidate,model,False)
+                            if (.298721*gg[0]<1 and min(gg[2:4])>0 and peak(nw,gg)<best-1e-9):
+                                c=z;v=nw;g=gg;steps+=1;break
+                        else:break
+                changed=F+np.tensordot(c,model['donors'],axes=(0,0))
+                v,_,g=integral_rows(changed,model,False)
+                after.append([*v,*g]);time.append(stamp);chosen.append(c.tolist());accepted.append(steps)
+        if not level:saved_times=time;coeffs=chosen
+        def prices(rows):
+            a=np.asarray(rows)
+            return dict(moment=np.max(abs(a[:,:2]/target-1),axis=0).tolist(),
+                        focal=.298721*max(a[:,2]),support=min(a[:,5]),height=min(a[:,4]),
+                        low=min(a[:,6]),high=max(a[:,7]),objective=max(peak(z[:2],z[2:]) for z in a))
+        result=dict(level=level,material=[ng,na],clocks=len(time),steps=sum(accepted),
+                    maximum_coefficient=float(np.max(np.abs(chosen))),finite_jacobian_error=checkdiff,
+                    target=target.tolist(),before=prices(before),after=prices(after))
+        (report/f'actual-joint-full-tensor-and-moment-correction-{level}.json').write_text(json.dumps(result,indent=2)+'\n')
+        np.savez_compressed(report/f'joint-normal-and-tangent-physical-controls-{level}.npz',
+                            chord=time,coefficients=chosen,original=before,changed=after)
+        print('ACTUAL JOINT FULL GRAM AND TWO MOMENTS',json.dumps(result),flush=True)
+
+
 def moment_fit(cfg0,cfg,V,K,n,scale,old,report,weights,shared):
     cfg.update(L=A(str(cfg['length'])),C=A(str(cfg['perimeter_scale'])),k0=A(1),
                top=max(2*cfg['modes']+1,4*cfg['seam_order'],2*n),mesh=[A(str(q)) for q in cfg['knots']])
@@ -800,6 +952,8 @@ def main():
     if hashlib.sha256((root/spec['input']).read_bytes()).hexdigest()!=spec['sha']:raise ValueError('changed original surface')
     raw=np.load(root/spec['input']);V,Ks,K,n=arc.controls(cfg,raw);src.waist_k=Ks;scale=src.exact(raw['x'][0]).exp()
     old=json.loads((root/'certified-118-interval-three-arc-correction.json').read_text())
+    if cfg0.get('joint_moments'):
+        return joint_movie(cfg0,cfg,V,K,n,scale,out,Matrix(arc.cardinal_rows(cfg)),np.asarray(Ks,dtype=float))
     if cfg0.get('parallel_moments'):
         return parallel_movie(cfg0,cfg,V,K,n,scale,out,Matrix(arc.cardinal_rows(cfg)),np.asarray(Ks,dtype=float))
     if cfg0.get('physical_moments') or cfg0.get('normal_moments'):
