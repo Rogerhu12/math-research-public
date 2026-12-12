@@ -61,12 +61,167 @@ def certified_width(lo,hi,barrier,r,eps,free):
     return a.lower()
 
 
+
+def power_rows(mat):
+    """Take radial differences before evaluating angular intervals shared by the rows."""
+    from math import comb
+    rows=[]
+    for axis in range(3):
+        b=mat[6*axis:6*axis+6]
+        for k in range(6):
+            rows.append([comb(5,k)*q for q in b[0]])
+            b=[[v-u for u,v in zip(x,y)] for x,y in zip(b,b[1:])]
+    return Matrix(rows)
+
+
+def cutoff_jet(v,small,large,zone):
+    if zone=='core':
+        return A(0),A(0),A(0)
+    span=(large/small).log()
+    s=(v/small).log()/span
+    # The remaining two quantities are v*l' and v^2*l''.
+    f=s**3*(10+s*(-15+6*s))
+    first=30*s**2*(1-s)**2
+    second=60*s*(1-s)*(1-2*s)
+    return f,first/span,second/(span**2)-first/span
+
+
+def radial_factors(v,span,small,large,zone):
+    y=v/span
+    f,df,ddf=cutoff_jet(v,small,large,zone)
+    result=[]
+    for k in range(6):
+        plain=[y**k,k*y**(k-1)/span if k else A(0),
+               k*(k-1)*y**(k-2)/span**2 if k>=2 else A(0)]
+        if k>=2:
+            mod=[f*plain[0],(k*f+df)*y**(k-1)/span,
+                 (k*(k-1)*f+2*k*df+ddf)*y**(k-2)/span**2]
+        else:
+            mod=plain
+        delta=[m-q for m,q in zip(mod,plain)]
+        result.append((plain,mod,delta))
+    return result
+
+
+def angular_box(row,angle,h):
+    return [[(s(angle),s.derivative()(angle)/h,s.derivative().derivative()(angle)/h**2)
+             for s in row[6*j:6*j+6]] for j in range(3)]
+
+
+def world_box(a,factors):
+    fields=[[] for _ in range(8)]
+    for j,rows in enumerate(a):
+        f=[A(0) for _ in range(8)]
+        for k,rr in enumerate(rows):
+            base,mod,delta=factors[k]
+            if j<2 and k==1:
+                # Every horizontal radial velocity at the reflective equator vanishes exactly.
+                continue
+            m=mod if j<2 else base
+            x,xt,xtt=rr
+            for i,q in enumerate([m[0]*x,m[1]*x,m[0]*xt,m[2]*x,m[1]*xt,m[0]*xtt]):
+                f[i]+=q
+            if j<2 and k>=2:
+                f[6]+=delta[1]*x
+                f[7]+=delta[0]*xt
+        for i,q in enumerate(f):
+            fields[i].append(q)
+    return fields
+
+
+def merged(x,y):
+    return [[a.union(b) for a,b in zip(u,v)] for u,v in zip(x,y)]
+
+
+def checked_patch(fields,R,metric_limit):
+    x,v,a,p,q,d,dv,da=fields
+    if not v[2]>0:return 'height'
+    n=src.cross(a,v)
+    area=src.dot(n,n)
+    if not area>0:return 'area'
+    root=area.sqrt();nh=src.dot(n[:2],n[:2])
+    if not root*src.dot(n[:2],x[:2])>R*nh:return 'positive horizontal flow'
+    g=[src.dot(v,v),src.dot(v,a),src.dot(a,a)]
+    b=[R*src.dot(n,jet) for jet in (p,q,d)]
+    for sign in (-1,1):
+        if not src.pos(*[root*t+sign*s for t,s in zip(g,b)]):return 'focal'
+    oldv=[t-s for t,s in zip(v,dv)];olda=[t-s for t,s in zip(a,da)]
+    og=[src.dot(oldv,oldv),src.dot(oldv,olda),src.dot(olda,olda)]
+    dg=[2*src.dot(oldv,dv)+src.dot(dv,dv),
+        src.dot(oldv,da)+src.dot(olda,dv)+src.dot(dv,da),
+        2*src.dot(olda,da)+src.dot(da,da)]
+    for sign in (-1,1):
+        if not src.pos(*[metric_limit*t+sign*s for t,s in zip(og,dg)]):return 'metric change'
+    return None
+
+
+def cylinder_certificate(cfg0,root,out,cfg,V,K,n,scale,old):
+    nt=cfg0['quadrant'];d=cfg0['angular_order']
+    cfg.update(L=A(str(cfg['length'])),C=A(str(cfg['perimeter_scale'])),k0=A(1),
+               top=max(2*cfg['modes']+1,4*cfg['seam_order'],2*n),
+               mesh=[A(str(k)) for k in cfg['knots']],h=src.pi/(4*nt))
+    weights=Matrix(arc.cardinal_rows(cfg))
+    coeff=[power_rows(src.bernstein(cfg,v[n:],K).tolist()[:18])*scale for v in V]
+    az=[src.angles(A(0),v[:n],cfg['top'],2*nt,d,cfg['C'])[1] for v in V]
+    small=A(cfg0['cylinder_core']);large=A(cfg0['cylinder_outer']);span=cfg['mesh'][1]
+    assert 0<small<large<span
+    ratio=(large/small).log();slices=cfg0['logarithmic_slices']
+    bounds=[small]*(slices+1);bounds[-1]=large
+    for i in range(1,slices):bounds[i]=small*(ratio*i/slices).exp()
+    intervals=[(A(0).union(small),'core')]+[(a.union(b),'transition') for a,b in zip(bounds,bounds[1:])]
+    factors=[radial_factors(v,span,small,large,name) for v,name in intervals]
+    height_factor=radial_factors(small,span,small,large,'core')
+    R=A(cfg0['local_original_radius']);eps=A(cfg0['local_relative_metric'])
+    f=A(old['absolute_log_scale_bound']).upper().exp()
+    radius0=A(cfg0['initial_diameter_budget'])/(2*f)
+    stats={'passed':0,'failures':0,'maximum_angular_depth':0}
+    failed=[];minimum_height=None
+    for j in range(nt):
+        base=[(c*m[j]).tolist() for c,m in zip(coeff,az)]
+        raw=(weights*Matrix([[v for row in a for v in row] for a in base])).tolist()
+        rows=[[Poly(x[k:k+d+1]) for k in range(0,len(x),d+1)] for x in raw]
+        def cover(t,a,b,depth):
+            nonlocal minimum_height
+            angle=a.union(b)
+            left=angular_box(rows[t],angle,cfg['h']);right=angular_box(rows[t+1],angle,cfg['h'])
+            for k,F in enumerate(factors):
+                w0=world_box(left,F);w1=world_box(right,F)
+                failure=checked_patch(merged(w0,w1),R,eps)
+                if not failure and t==0 and not src.dot(w0[0],w0[0])<radius0**2:
+                    failure='initial diameter'
+                if failure:
+                    if depth<cfg0['angle_depth']:
+                        m=(a+b)/2
+                        cover(t,a,m,depth+1)
+                        cover(t,m,b,depth+1)
+                    else:
+                        stats['failures']+=1
+                        if len(failed)<20:failed.append([j,t,k,str(a),str(b),failure])
+                    return
+            z=min(world_box(left,height_factor)[0][2].lower(),world_box(right,height_factor)[0][2].lower())/f
+            minimum_height=z if minimum_height is None else min(z,minimum_height)
+            stats['passed']+=len(factors)
+            stats['maximum_angular_depth']=max(stats['maximum_angular_depth'],depth)
+        for t in range(len(rows)-1):
+            cover(t,A(-1),A(1),0)
+            if stats['failures']>=cfg0['stop_after']:break
+        if stats['failures']>=cfg0['stop_after']:break
+    complete=(stats['failures']==0 and minimum_height is not None and minimum_height>0)
+    report=dict(complete=bool(complete),stats=stats,first_remaining=failed,
+                tested_angles=j+1,material_core=str(small),outer_span=str(large),
+                complete_height_lower=str(minimum_height) if complete else None,
+                geometric_radius=str(R),local_relative_metric=str(eps),initial_diameter_budget=str(2*f*radius0))
+    print('ACTUAL CHANGED FLAT CYLINDER',json.dumps(report),flush=True)
+    (out/'complete-literal-cylinder-and-compact-join.json').write_text(json.dumps(report,indent=2)+'\n')
+
 def main():
     cfg0=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(parents=True,exist_ok=True);ctx.prec=cfg0['precision']
     cfg=json.loads((root/'controls.json').read_text());spec=cfg['sources'][0]
     if hashlib.sha256((root/spec['input']).read_bytes()).hexdigest()!=spec['sha']:raise ValueError('changed original surface')
     raw=np.load(root/spec['input']);V,Ks,K,n=arc.controls(cfg,raw);src.waist_k=Ks;scale=src.exact(raw['x'][0]).exp()
     old=json.loads((root/'certified-118-interval-three-arc-correction.json').read_text())
+    if cfg0.get('literal_cylinder'):
+        return cylinder_certificate(cfg0,root,out,cfg,V,K,n,scale,old)
     bound=A(old['absolute_log_scale_bound']).upper();r=A(old['reach_lower']).lower()
     nt=cfg0['quadrant'];d=cfg0['angular_order'];parts=cfg0['radial_splits']
     if d%2!=1:raise ValueError('half-turn Taylor quadrature requires an odd last remainder order')
