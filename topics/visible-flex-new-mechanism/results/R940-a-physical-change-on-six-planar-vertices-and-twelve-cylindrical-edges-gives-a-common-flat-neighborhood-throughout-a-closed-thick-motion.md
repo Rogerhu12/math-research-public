@@ -212,3 +212,16 @@ For \(0\le\mu<(P_L-P_S)/2\), the right hand side is strictly increasing. A presc
  2P_S\mu\le A_*-A\le 2P_L\mu+2\mu^2 .
 \]
 Strict inequalities can absorb sufficiently small changes of the physical spheres during collar preparation. This construction gives exactly both integrals and preserves the old global tube. The new initial diameter is \(2\max_{p\in S_0}\sqrt{\sum_i(|p_i|+s_i(0))^2}\). Its relation to \(10r\), the late marked displacements, and the cost of re-registering the longer mirror arcs have to be priced on the resulting motion. The initial diameter bound for the unexpanded family does not certify them.
+
+
+### The initial diameter required by the positive moment correction
+
+The ratio of the two long-axis widths can be prescribed at the initial time. Write \(w=s_x+s_y\), \(\lambda=s_x/w\), and \(s_z=\mu-w\). The range of the area increment for this ratio is
+\[
+ [2P_S\mu,\ 2P_L\mu+8\lambda(1-\lambda)\mu^2].
+\]
+Indeed the increment is \(2P_S\mu+2(P_L-P_S)w+8w(\mu-w)+8\lambda(1-\lambda)w^2\); its derivative is positive for \(\mu<(P_L-P_S)/4\). If the initial allocation has \(0<w(0)<\mu(0)\), continuity gives a time neighborhood where its original ratio works. Move that ratio smoothly to \(1/2\) within this neighborhood. The upper endpoint only increases, while the lower endpoint stays fixed. Use the symmetric ratio thereafter and exchange the long axes on the reversed half. Thus strict feasibility of the two symmetric inequalities over the full first half and a strictly interior initial \(w(0)\) suffice for the entire allocation, even if \(s_x(0)=0\).
+
+On 237 sampled times of the actual three-arc family, the fine-quadrature unexpanded integrals permit initial widths \((0,.00072248505,.00038473359)\). The two sampled symmetric area slacks are both \(1.00\,10^{-5}\) up to rounding, and the minimum required total width is .00094325. At the initial time the length of the full meridian is 9.14468124 and the waist perimeter is 6.37318952. The sampled initial diameter grows from 2.98655835 to 2.98743474. The signed marked displacement still exceeds three tenths of this sampled diameter by .00009542. Its tenth exceeds the currently certified radius .29872095 by .00002252. These measurements use the full polar and angular range including the true mirror vertices. The diameter is a sampled lower estimate; the geometric proof requires an upper estimate and a larger certified radius. The continuous moment inequalities also need verification.
+
+For comparison the unconstrained minimum-diameter trial had a zero upper area slack. Making the ratio vary linearly over that entire half left an absolute area residual of .000001705. The short initial transition in the proof above uses the strict initial allocation and avoids that artifact. Both the positive-slack trial and the zero-slack trace are retained in [the calculation](https://github.com/Rogerhu12/math-research-public/actions/runs/48971916362). Archive 16615954144 has SHA-256 889ae8d56da677a0a3e9cbd4a94eb9503bb504e8738f3d00eb1b67fab529cad1.
