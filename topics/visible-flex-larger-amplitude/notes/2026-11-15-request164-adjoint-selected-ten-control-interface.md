@@ -14,29 +14,7 @@
 
 ## 2. 真实父来源；不恢复已删除的科学 raw
 
-父为 actual157：
-
-- run 43729310294，source commit c71cbeac7fd13c65cf50c7eb39842e9949737b25；
-- 原 producer 为 geometry_20261115_small_core_nine_control_decimal_residual_quadratic_recipe.py，SHA256 54167dff0ce67e9f8fe0fa5d2899c35f0f99534077f2530d90b296eee7537100；
-- 原 status 51,842,612 B / 931b013b6cfaba4215065e0734c129ba2089662273427f7ebecc5df4f35ee2b0；
-- 原 bounded summary 89,063 B / 7411fd01db054215e5d22293f6a4c239aa482302bf75b4da123f35d500d0cad2；
-- 原 chain 29,684 B / 9d8bf161d9b88c0c411d326b1717fd2d32332a49534041ebd495b673a35652bd；
-- 参数取原 final.parameters 的九个完整十进制字符串；父 final_relative_trust_radius 为 0.0000390625，仅作来源记录。
-
-这九个旧数值输入和完整 literal binding 已写入 7,483 B 的新 recipe。它们不是重新求得的精确实根，也不是高于原 Decimal50 的有效位承诺。原 status / J / Hessian / merit / FD / 中间 state 不被恢复或冒作当前场。
-
-原四输入从公开历史 commit 8bd267107cc8710d371f3b62c02986655ac965b0 逐 size/SHA 恢复到 RUNNER_TEMP：
-
-输入|原字节数|SHA256
--|-:|-
-accepted|2614352|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff
-prepared|4220043|0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714
-tail_anchor|6815|e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51
-tail_config|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5
-
-输入相对路径完整保留于 request.inputs；恢复不把数据重新提交 main。另按原 exact_20261114_public_resume.prepare_public_source 恢复 original78 源到独占临时 cache。所有 source pins 在执行前逐字核对。
-
-旧模型 fresh evaluate / first forward 必须重新形成 actual157 的完整 literal binding cc10a080eafa19e282ca22cefa62af57dadaf0ab19e54b0a4e6f7e7188ec32d3。这个比较是有限模型/输入身份合同，不是响应精度或额外秩验收门。旧 second-variation module 在这里用于保留原 binding/source 能力声明；本次不调用旧 Hessian 或 polynomial search。
+[Original interface specification, lines 16–40](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request164-adjoint-selected-ten-control-interface.md?plain=1#L16-L40).
 
 ## 3. 六个新形状与独立十坐标族
 
@@ -216,28 +194,5 @@ required key/shape 检查只定义“当前读回 complete”含义，不改变�
 
 ## 10. 冻结八件与发布路径
 
-除 .github/workflows 一项外，下表路径相对 topics/visible-flex-larger-amplitude/。每份均小于 100 KB；这里只保源码/参数/接口对象，未改变任何 ref。
+[Original interface specification, lines 218–243](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request164-adjoint-selected-ten-control-interface.md?plain=1#L218-L243).
 
-文件|B|SHA256|Git blob
--|-:|-|-
-computations/geometry_20261115_adjoint_selected_ten_control_family.py|18392|09240b33b82be3f595e82df05d93b309baefd6eeb74f1c34ba3a095cb2548016|8f567085c2ffa94718c0095b3da57d2f14ba5980
-computations/geometry_20261115_adjoint_selected_ten_decimal_model.py|10479|8cb8352b76be0770ab565de3b24907faa302a86a75660b9f5ffaa9a23cc6a9b7|9dbe4849f8b01b8c89790e4e903e8432c7593a40
-computations/geometry_20261115_adjoint_selected_ten_control_recipe.py|35469|9da7ebacbf40ff65733d518169c028a82f9060770c62ab89562b29f87793a782|c98e69d4d1c124faeede187e44ebe9122281b9e8
-computations/root_20261115_adjoint_selected_ten_control_scalar_readout.py|28130|fd01706a6f2c7aa8559ebfdce11a94a60e9c1382648c7c6b152e0dbff85f6fe2|597c6a071739fac88195c96c2ea932dff8fd830d
-computations/geometry_20261115_adjoint_selected_ten_control_temporary.py|19031|573d323a6a22be4735e08d8eb9a956eb844b46f7f7408b6323941eefe878cff5|f4cc69a953508cd62c2bcead3f2e44b0891d5f1d
-computations/adjoint-selected-ten-control-actual157-parameters.json|7483|76a93aa076d0a55781fdb3228a895b25583591b269fa5a866ea8068392946820|c7e101c1fecca01b4a91d81aef3d688a79c57601
-computations/public-adjoint-selected-ten-control-request.json|40956|9c9d27d1c52caaed9f863dad12a5e5db38a3d26e749e7133dc562d469f6e3d5f|04fc84123973a3a93b7b938a0d9eef9655010333
-.github/workflows/visible-larger-public-adjoint-selected-ten-control.yml|20752|4bf554950117ac67b4a9abfae90b1a9fe7a035cdecc0f8138ddb7df406a71abb|276f85e795baba01a7d2b84bde924b4bc2ba0e11
-
-R351 helper 仍为已发布的 35,419 B / 12a95d40929cc7799761e56c33eadc9e5fbe16fa3eacf0d0be94c56ea3452b0f，不修改。
-
-完整文本差异可由下列固定基线重建：
-
-- family 相对冻结 086572f9 的九族，新增独立 class / shape / 维数 view，原源不动；
-- Decimal model 相对冻结 2422be0c，原有限链 body 通过准确 source-bound view 引用，仅额外 affine 项和维数；
-- producer / reader / wrapper / recipe / request 相对 actual157 同名角色；
-- workflow 的基线已从 c71cbeac7fd13c65cf50c7eb39842e9949737b25 实取，22,302 B / 905e137e0d4724f9aa2a7d60aadb265e1643e73afa543a17ff4527aa883aceaf，不使用未发布旧草稿身份。
-
-当前 source-level 工作只包括原文读取、明确替换/JSON合同核对、完整差异与 SHA。终端不可用期间未声称本地 AST/编译或运行；未 import 科学模块、未执行任何 fixture/科学数值。工作流执行前的 AST 检查属于公开 Actions 中的 source 工程检查，不增加数学门。
-
-本接口没有未来 run ID、未来 selected shape、未来 accepted 参数或未来 FD 数值。实际完成后依据原 compact conclusion 写 R364，再据真实新增响应/真实 line-search 结果决定后继。

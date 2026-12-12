@@ -14,67 +14,15 @@ stage 数学实现使用已发表 [R305](../results/R305-literal-gram-root-contr
 
 ## 2. 文件、身份和发表范围
 
-三个科学组件已发表在 `ea24ec16dae1dbcc59da299a329227fc5fa3369c`，本次原字节使用：
-
-basename|bytes|SHA256
--|-:|-
-`geometry_20261115_native_operator_trace128.hpp`|24617|`950e1810106f2d268dd87da89be9c042ad3d3a014ea25e7c688701d731a3ddb0`
-`geometry_20261115_native_operator_stage128.cpp`|10682|`86782f8038e57bd87f578ca8a4b48640514ce36e8b11de4df172b20bd10d2926`
-`geometry_20261115_native_operator_final128.py`|21548|`a2ee773ccc553f8e77567efc1e4f43f7f6aae3ebea6d06833e1f4a4554306fef`
-
-本次新接线五件，分别发表到 computations、`.github/workflows` 与 notes 的同名路径：
-
-文件|bytes|SHA256
--|-:|-
-`geometry_20261115_native_operator_final128_same_job.py`|30043|`f0ca0d4300252a7db2cb95da4ea6991605b59cea2132fa2526faafb58e120141`
-`geometry_20261115_native_operator_final128_bridge.mjs`|16367|`00f1a43b95295cb29bec930b06a6418e7b5245cfb06d122fd9c1314cfa68dfd1`
-`public-native-operator-final128-request.json`|28483|`1eb108e7834b4e3c8644dc346ae1965d376fb0c93cc662f63d28a2b9ec9f3d40`
-`visible-larger-public-native-operator-final128.yml`|24807|`bd511de4fc1e578641aa4a4e2d2a8e49d847b5ea595740f98c50b2054d56aca8`
-本接口|另列冻结表|不自嵌自身 SHA
-
-完整相对137 diff 随交接暂存，可从两份完整源重得；不要求永久保存重复 diff／static receipt。全部新源码和参数单件小于100KB，没有 raw 分块或数据重上传。
-
-请求保留原137的 **47 个完整 source SHA**，另加上述 R305 三源与本次两运行源，共 **52**。旧137 helper／bridge 是明确算法与工程来源，不会作为140入口执行。完整52项以 request 的 `source_sha256` 为准，workflow 按 basename、完整 SHA 和集合相等核定；原 python 源只做语法编译，不在该身份步骤导入数值模块。
+[Original interface specification, lines 16–38](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request140-R305-operator-same-job-final128-interface.md?plain=1#L16-L38).
 
 ## 3. 输入与原 source closure
 
-唯一恢复的历史数值输入是 actual91 完整公开包，仍使用冻结运输 helper：
-
-项|固定值
--|-
-run|`43672150224`
-source|`b78f0dd1471a118d2ed21467602509d188c2ab67`
-artifact ID|`14145200674`
-artifact name|`visible-mainline-modelresponse-43672150224-1`
-ZIP bytes / SHA|`10267458` / `78b8ae3da20890c5726f7f53228ffeeb8a7fae41eb2c12477139089860aea2b6`
-original result SHA|`0b7200064336361ecb36b0627495fca298b7af758ed37d34d6ae6b1a1898db04`
-original binding SHA|`0119e12bfc7f98732189b76b3fdfa23ae05229937a8ea998c9aa38890ff11d0a`
-原失败初猜 state SHA|`f6abeb044a692342f2e3184776bacb34ddb2cf499517fecbc41fb36e7e279ad6`
-
-重新执行原 source factory、完整 J 和 R273；不读取旧113／122／133／137 packet 或旧 delta 作本次科学输入。原91的 H／target／sigma／far 与原 context 全部保留。所谓“失败父态”只表示明确初猜，不能冒接受锚或 native cache。
-
-原 `prepare_public_source` 恢复 `source-dependencies.json` 所列78文件。物理组件另需当前 `numerical-tail-slope-jacobian.mjs`，SHA `206d82d3b41e6b9ce24b26447a2026c19c1c7126765107c23d58e55da25639e2`；新桥把78文件放入 `original78/`，额外 slope 放 `current-adapters/`，逐 bytes／SHA 绑定。不能把原78集合冒成已经含这第79个文本。
-
-两份原 geometry ready 输入从历史 commit `8bd267107cc8710d371f3b62c02986655ac965b0` 暂时恢复，只使用原 client 已支持的环境槽：
-
-环境槽|bytes|SHA256
--|-:|-
-`VISIBLE_FLEX_FROZEN_LEDGER_READY`|109004|`563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6`
-`VISIBLE_FLEX_FROZEN_STORED_READY`|29774|`c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d`
-
-对应 Git blobs 为 `4fa8a8a7ae5d482cd0eaf35790db85201bbac4a3`、`b6c44fe237750f13c8b10366f15525b481a74e09`；完整 paths 在 request 中，恢复不改变 science checkout。它们是几何输入，不是当前 native 解。没有混入 small-core 四输入或其他未消费的历史材料。
+[Original interface specification, lines 40–66](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request140-R305-operator-same-job-final128-interface.md?plain=1#L40-L66).
 
 ## 4. 准确原 owner、当前状态及清理前 handoff
 
-原 owner Python `767a4c4b329779fd200e6ec6f674ab62db9f6a65984628299d1f2241f83dd322` 与 C++ `7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd` 不改。默认 `matched-trace=none`、旧 owner 的 `final-stage-columns=0`，避免在独立新组件前重复224列工作。shooting 仍是 **fixed fresh64 chord 预条件的持久128算法**；旧64 J 不被标为当前128的精确导数。
-
-每轮 R273 真接当前128完整残差的明确64投影，解出的 z64 与原 sigma64 提升后在128中形成 delta；状态与所有接受更新保存在 owner 的128数组，未回写 Float64 原 worker。原 root 30×20、stop literal64 `8e-14`／fallback `5e-12` 的精确提升、原32×10、全129248行、577罚项／全部常数、eta1、strict下降及 `2e-9` 均保留。
-
-原 owner 的唯一清理前回调插在 `seal_tree(out, ...)` 之前；另一只读修改只在原 fallback 字段表保留 `post_owner_components`。两处精确逆变换须恢复完整原源，派生 owner 为 43500 B／`b26db088e577be75ee06025a6dcb905a3a31a84360bd6eaf74b7600986eb501b`。新 helper 的入口分派在这份 owner 外部，未改其数值循环。
-
-此时 owner 子进程已返回真实 `owner_final`，`solve/final-state.f128` 仍在。若没有完整真实末态，四组件逐项记 not_started；若有，写此刻实际 owner result 的临时投影 `precleanup-owner-summary.json`，绑定其 bytes／SHA、当前 raw state、packet、当前 source 与同一次 GitHub run/attempt/commit。binder 不要求把失败态先冒作成功态；也不接受仅从 SHA 重造的数据。
-
-接线保五重同现场身份：原 primal packet/binding、owner完整临时 handoff、owner当前完整f128 state、当前实际owner源及C++身份、同配置physical packet/binding。后继实际消费完成后，原 owner 继续原 seal／短报告／清理；bridge 在 guard 回执到达后清理自己拥有的临时根。
+[Original interface specification, lines 68–78](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request140-R305-operator-same-job-final128-interface.md?plain=1#L68-L78).
 
 ## 5. 137 入口缺陷的最小明确修正
 

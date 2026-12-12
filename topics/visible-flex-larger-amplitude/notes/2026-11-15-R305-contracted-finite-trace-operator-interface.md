@@ -189,42 +189,13 @@ boundary另传physical两文件/各SHA/原source-root、`--stage-output` 与新s
 
 ## 11. 读回、清理及退出码
 
-launcher输出marker为 `NATIVE_OPERATOR_FINAL128 `。完整原科学summary和所有临时文件生成path/size/SHA manifest；短view保总统计与全部576stage的完成/未完行表，完整每stage的细root统计留原临时报告及其SHA，不冒作短日志中已逐项展开。
-
-bounded JSON上限90000bytes。若超限，科学状态不改，但明确 `summary_complete=false/transport_complete=false/transport_exit_code=70`；缩略view不得把缺失细节写0或猜未访索引。第二次仍超限时只发小错误身份及原full summarySHA，仍exit70，不用删除字段后exit0掩盖传输不完整。
-
-- 0：所请求组件范围真实完整返回，短传输完整；仍非native/fullDN接受。
-- 2：科学范围不完整、资源partial或实际工程/输入错误；报告保真实区别。
-- 70：短传输不完整；不覆盖实际scientific completion。
-
-依根规则15，不写artifact/Release/Git的可重算raw、完整数值报告或日志。父caller必须在仍有真实文件时消费下游，最后清理。新loader不会下载旧run，也不会以旧SHA拼一个状态。目录外的owner输入不由本launcher删除，仍由原owner/同job总控负责清理。
+[Original interface specification, lines 191–201](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-R305-contracted-finite-trace-operator-interface.md?plain=1#L191-L201).
 
 ## 12. 固定来源闭包
 
-新launcher直接硬锁前述新header/newstage及 `ddbe` 原组件模块；该模块的原12源 closure仍完整核对。它们是来源/绑定与可能消费者的闭包，不意味着stage-only调用执行了所有组件。实际执行范围由 `component`、完整compiler/scientific命令及lifecycle记录给出。
-
-原源|固定SHA-256
--|-
-`geometry_20261115_native_final128_components.py`|`ddbe1a49cb18cf363c5e1144d3b49484225b0cc8756154a1cfbdec8a18443045`
-`geometry_20261115_native_shared_trace128.hpp`|`bcca73719ffb98d5d0aed5bc4c88c789343be048475aae22a3b495097f345c6b`
-`geometry_20261115_native_batched_stage128.cpp`|`7c59da157746292d89c0857e7a0fa44bb590de1ae1a2e1b9cbea8ff18e006eab`
-`geometry_20261115_native_boundary128.cpp`|`c218f12850e513cc58151e679c26de038f37b105dd187696e6f785ec4667fe96`
-`geometry_20261115_native_final128_packet.mjs`|`824b7440d2604e828df4326b1cef1b1bf332d203eeb7e81968704d2febdcd7c2`
-`geometry_20261115_native_physical128.hpp`|`4b0569a245147e346149d462d974a80cac853bcf9d5abf13700b743acd33af35`
-`geometry_20261115_native_physical_final128.cpp`|`a0904ea0ea632da9e9c58f7b75b5ce2440a89e7b54916f44bfc84a27905b8415`
-`geometry_20261115_native_trace_variation128.cpp`|`8c40b4c7ed214a16afd06cd0157bf861822cb217a72bd0117bbed7f2c954204d`
-`geometry_20261115_native_trace_variation128.py`|`8229212bb6804db7eee99ea661a490d3cced756e8a98471c09e22ad74cdb8b76`
-`geometry_20261115_native_trace_variation128_bridge.mjs`|`61e21ded03f1569c7d05742d3059553d1f3830c52a62643fd64883bc821c83a7`
-`geometry_20261115_native_primal128.cpp`|`1b59cd1059c147f3fedf28a663fed25049c80a42d782838506aba4a7b7df591d`
-`geometry_20261115_native_primal128_bridge.mjs`|`3655c81a5771deaa26a0d22b8fc4bbbead0302cd06983ddd4f5d12eded44ebe8`
-`geometry_20261115_native_persistent128.cpp`|`7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd`
-
-R283完整prefix为31738bytes / `fd676b38fbc83abeccf85ca6956b325d15b26425f9147e3d52d2283cd1ae4956`。本新source集合不改变前缀、原四133源、七个R302科学源、原137bridge/request/workflow或任何原容差。
+[Original interface specification, lines 203–223](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-R305-contracted-finite-trace-operator-interface.md?plain=1#L203-L223).
 
 ## 13. 当前验证范围及下一实际请求
 
-已做：完整源码阅读、Python AST、新文件及固定baseline SHA、stage相对R302完整diff。没有import科学模块、没有编译或执行C++、没有局部矩阵/范数/误差试算。新Cpp首次编译/科学结果必须由公开Actions原日志给出；编译或API错误若出现只修具体接口，不把静态未发现问题当真实成功。
+[Original interface specification, lines 225–230](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-R305-contracted-finite-trace-operator-interface.md?plain=1#L225-L230).
 
-原stage派生的完整diff为临时 `stage-relative-to-R302.diff`。新header/newlauncher是独立新增文件，其完整内容就是差异；静态receipt及frozen-file表均可从脚本字节重得，不必作为数值数据保存。
-
-root预留request140供该独立实现，当前无伪造run或结果。真实137已经独立运行，其成功、partial或代价仍按原输出读取，不被本优化源提前覆盖。下一请求的实际来源、完整全局预算、编译与各组件剩余量由caller明确安排；无新的审查、fixture或数学通过门。

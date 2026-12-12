@@ -100,15 +100,7 @@ ev = dn.tail.evaluate(trial, target, false, scales);
 
 ## 6. 原 source 观察的可逆范围
 
-三个独立 source-only 观察都有完整原/新 source SHA 和精确剔除还原，不伪装或覆盖 `Function.toString`。
-
-1. 原 worker 只替换请求循环，保原 constructor、ready 和冻结编译主体。协议收到已核 spec SHA 后执行本 probe 一次并退出。
-2. 原 evaluate 的唯一 `cellFlow(n,states[n+1],withJac)` 前后增加 stage 观察回调。原 residual、cut/far、norm、guard catch 和算式一字不变。还原后的原 evaluate function SHA 为 `9725a6c9af466913eb2ef25d7ba094b9d04937d7921295a7cc79b99ba51ad0e9`。
-3. 原 `78718-tail-fourier-root-momentum.mjs` 只在两个原成功 return 处观察该次真实返回对象；保原 root Newton、回溯、`8e-14`/`5e-12` 策略和所有算术。正常 return 不替换原对象；fallback 仍创建原同一字面对象，只给它局部名称以先观察再返回。原磁盘 SHA 为 `cbf753894f32e3460e646725757cbaed1f227b166f9693dda54829ee46ecfc88`。
-
-root 观察不再次调用 root/RHS/geometry/profile，也不改任何返回数组。每个实际成功 root return 记录 profile index、原 x、输入 full-state 长度/SHA、err/scale/iterations/fallback、L 和 moments 的原数组 SHA、原 `g` 所有数值字段以及原 minA/minD/minS/maxQuad。数值使用 `numberRecord` 保存 value/classification/原 f64 bits。每个 stage 独立 gzip；不会为一个大 JSON 累积整次运行。
-
-原 guard 在 root 完成之前抛错时，不编造缺少的成功 root 返回；保存已经得到的记录和实际 error 的 stage/rawCell/rawSegment。观察 I/O 错误在回调内部单列为 `observer_io_failure`，不转成原科学 guard。失败与部分输出都保留，既不截断原字段，也不冒完整返回。
+[Original interface specification, lines 102–112](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual73-realized-trial-probe-interface.md?plain=1#L102-L112).
 
 ## 7. 输出数组、残差与 argmax
 
@@ -138,16 +130,7 @@ name|shape|来源
 
 ## 8. 机器读取合同
 
-- `result.json`：schema `actual73-iteration2-realized-noJ-trial-probe-result-v1`。
-- `summary.json`：schema `actual73-iteration2-realized-noJ-trial-probe-summary-v1`。
-- `input-binding.json.gz`：schema `actual73-iteration2-realized-noJ-trial-input-binding-v1`。
-- `realized-trial-spec.json.gz`：schema `actual73-iteration2-realized-noJ-trial-probe-spec-v1`。
-
-result 的 `summary`、`array_manifest`、`input_binding` 均为真实文件 descriptor。其 `completed` 只指一次原调用和完整记录成功；`evaluation_returned` 明确原调用是否返回；`original_noJ_evaluate_calls` 记录实际次数。`native_accepted` 和 `task_completed` 始终 false。
-
-summary 的实际原范数字段是 `actual_original_noJ_norm`，argmax 字段是 `actual_noJ_residual_readback`。`actual_original_noJ_norm_equals_saved_trial_bits` 只报告本次与原 73 标量是否相同，不要求相同；独立精确消费者不得把这个诊断变为门。`original_evaluation_error` 与 `observer_io_failure` 分开保留。
-
-完整来源 binding 包含原 context、九份原 snapshot 数组描述、完整保存 J descriptor、原方向 binding/完整 delta descriptor/checkpoint 身份、原 selected-trial 记录、真实 alpha。未把机器绝对路径写入这个便携 binding；内部 spec 可有本次读取路径。
+[Original interface specification, lines 140–151](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual73-realized-trial-probe-interface.md?plain=1#L140-L151).
 
 ## 9. CLI 与后续精确分解
 
@@ -181,12 +164,5 @@ python computations/geometry_20261115_native_realized_trial_probe.py \
 
 ## 10. 预算、失败保全与静态验证范围
 
-本次原科学量严格为一次完整 576-stage no-J；不是十次试步，不是 baseline+trial 两次。可沿 69 单 no-J 的 35 分钟 step / 80 分钟 job 初始预算；精确消费者在其独立阶段有显式 1,800 秒预算。若同 job 合并两者，workflow 必须给两阶段真实总量留余量，不以时间截段替代完整原对象。
+[Original interface specification, lines 183–192](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual73-realized-trial-probe-interface.md?plain=1#L183-L192).
 
-原 ZIP 必须完整下载核 SHA，但只保需要的约一轮 J/输入/方向/既有 e 账；没有原 32 轮因子空间需求。原件、完整新 raw、root gzip packets、源观察 receipt 和失败日志均保 artifact。publisher 的 Git 小件路由不得把 `large-arrays/` 原文件误当需要入库的文本。
-
-本地已做三份源码 Python AST / Node syntax，以及 22 项纯 source-string 检查：三处观察可逆、原 worker loop 可逆、原 trial 表达式唯一、evaluate 次数为一、生成的观察模块语法有效、原源码 SHA 保留。`check_source_only.mjs` 只提取文本变换函数，在隔离上下文对原 source 文本操作；没有导入/构造任何科学 engine，没有设置假 Actions 环境，没有运行 root、RHS、ODE、J、trial 或精确点积。
-
-静态验证不是本次科学结果。当前没有 probe result SHA、范数、argmax 或原 root 读数可报告；这些只在公开 Actions 完成后按真实输出登记。
-
-主控完整读三源/接口，源码SHA不变；合并[83接线](2026-11-15-request83-workflow-handoff.md)使用120分钟job。22项源码文本检查见[原静态回执](2026-11-15-request83-source-roundtrip-static.json)，无本地科学执行。

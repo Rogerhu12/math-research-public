@@ -6,28 +6,7 @@
 
 ## 1. 文件、原source闭包和依据
 
-三个Python文件与request放在本课题computations，workflow在根.github/workflows，本接口在notes。三源都是独立新文件，新增全文即完整差异；原155运行源码保持原字节。
-
-文件|UTF8字节|SHA256
--|-:|-
-`geometry_20261115_R334_thirty_seven_return_capture.py`|19914|`01a2638409893b60711c3af0ab4d14c6f9bc4272058f2e7577dd41b2db33c59d`
-`exact_20261115_R334_thirty_seven_candidate_diagnostic.py`|51043|`3ed6fbc5bed4023197afd8441287fe6ae5655c769e3cb8f2b417fbf1a02d8047`
-`geometry_20261115_R334_thirty_seven_same_job.py`|22608|`92d1adb0e5a43f132356d0dba2310545bd01cd85235011a759f01362c7edf392`
-`public-thirty-seven-R334-diagnostic-request.json`|23824|`2d678acda0e17dcd716c5d42574496e586046a7add0802729aaf95ed4d677428`
-`visible-larger-public-thirty-seven-R334-diagnostic.yml`|9652|`110ba1af40a834e1c0d6236ceeec3fb4df30edd41c199c996e28f18f92a13b4d`
-
-数学/编排基线为main提交 `0aa9dca2d8029721cd1e820948699206a7da4388`。原37 recipe全部90个source pins保留，加原batch worker一件、本次三源，合计94件。参数三件是原source-dependencies.json、原35 recipe、原37 recipe；旧35 recipe是来源，绝非当前warm。实际78脚本仍由冻结public_resume和原清单恢复。
-
-原37 domain/warm/FD/observer的完整SHA依次为：
-
-- `2e189fbf48ddeb5bb2ffba60047ee544bc39b22c6fe5073a91dad6bb2a1074e3`；
-- `293045c6e52ef7760f3e3f275aa6d7ec63f9d38ef070178932dcb9022e717ef4`；
-- `b87385e38108cbb405bcdec00fb1bc55fd241428f5ca42464679aef18f6210da`；
-- `2f70133e81f235af4439a1d2b173be835532ae5e8521e3be5216ed2750bd8778`。
-
-原helper为 `f5d598cdde4c46d2904eea2ef0d20b6009e8eb284ee9a2f6f18d20cbdfc582b7`，原batch worker为 `0e5ded8435cd31b7dbedb31dc15a36239ca946f80a346c0c5104cb703f86a89d`，原37 recipe为 `f8a382475b48cd322b4f44c6a34047fe0552b14ee38832c99924edd08c5156ea`。新入口直接用原worker的model_command/run_batch/print_batch，不调用八批main或自动清理上下文。
-
-依据为已发表 [R334](../results/R334-exact-domain-clearance-polynomial-and-Hermite-defect-transfer.md)，13395 B / `2fd386b8410de271142187cd8911ceb073673665faa0baf96bc8d2b7822b6602`。本请求不预写未来run、实际候选或证书结果。
+[Original interface specification, lines 8–31](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request158-thirty-seven-complete-R334-post-model-interface.md?plain=1#L8-L31).
 
 ## 2. 唯一父对和原模型责任
 
@@ -166,30 +145,9 @@ job135分钟、science step110分钟、always readback15分钟。原内部科学
 
 ## 8. 全范围读回与清理
 
-`post-model-diagnostic/result.json`为完整语义结果，summary.json只是小索引。完整结果保：
-
-- 全17原trial slots与原scalar记录；
-- 全37 query、左右chunk/call、输入/方向/形成词完整身份；
-- 每alpha的75776行支付数、严格/反证/未决数及全部行区间；
-- 每个actual query的normal/cross非正/非有限角范围、原最小词和exact P见证；
-- 每个完整/部分Hermite query的453计数、非零/未访分量范围；
-- 活动cursor、未访affine行、actual query对及尚未存在的原调用全范围；
-- 所有消费NPZ文件/数组身份与临时exact账字节/SHA/写入数。
-
-沿原helper.stream_complete_json；legacy事件名request155保留，label显式request158。它是传输协议复用，不重标本次科学。所有JSON成员递归分段，大scalar按12000字节与两层ASCII JSON完整读回，单event≤88000B。错误log同样逐字可恢复，没有70KB截尾。
-
-大NPZ、坐标/方向raw和逐行整数账不入日志或长期存储。日志保要求的完整计数、全部不通过/未决范围与精确见证。可由源码、参数、实际输入tuple、未来真实run及SHA重算。没有upload-artifact、Release或Git原数据发布。
+[Original interface specification, lines 168–182](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request158-thirty-seven-complete-R334-post-model-interface.md?plain=1#L168-L182).
 
 ## 9. CLI、规则与当前状态
 
-主命令为：
+[Original interface specification, lines 184–195](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request158-thirty-seven-complete-R334-post-model-interface.md?plain=1#L184-L195).
 
-`python -u computations/geometry_20261115_R334_thirty_seven_same_job.py --repo-root REPO --request computations/public-thirty-seven-R334-diagnostic-request.json --work RUNNER_TEMP/visible-R334-158`
-
-同一入口`--mode readback`只读现有JSON/字节；`--mode cleanup`只处理本run准确owned marker对应目录。consumer直接命令为：
-
-`python -u computations/exact_20261115_R334_thirty_seven_candidate_diagnostic.py --capture WORK/batch-000/thirty-seven-condensed-warm/R334-return-capture --model-directory WORK/batch-000/thirty-seven-condensed-warm --code-directory COMPUTATIONS --seconds 1800 --max-ledger-bytes 8589934592 --out WORK/post-model-diagnostic`
-
-原3b8规则runner仍2700秒真实pull/rebase、双README差异停止。workflow只把BASELINES设为已读根21bd547f/题bff8aea，科学checkout保持触发SHA；contents写权限仅供原H规则同步。没有独立ref操作，PAT不交connector。
-
-本稿无实际158结果。本地执行环境不可用，未声称AST、bash-n、数值import或科学执行通过。完整源码、嵌入pin、原来源和普通Actions语法步骤已经备齐；不另设fixture或数学审批。各项未付均按原实际字段报告，不将其它步骤成功标签移给它。

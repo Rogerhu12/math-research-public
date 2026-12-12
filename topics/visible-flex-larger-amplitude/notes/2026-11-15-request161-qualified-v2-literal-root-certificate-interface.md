@@ -12,27 +12,7 @@
 
 ## 2. 文件、公开基线与完整来源
 
-四件独立运行/接线文件如下。前三件目标目录为topics/visible-flex-larger-amplitude/computations；workflow目标为.github/workflows。
-
-文件|字节|SHA256
--|-:|-
-geometry_20261115_literal_root_certificate_v2_same_job.py|40299|804421565b5dc1e46126133207006e3c02f8e3a7a5fa8359b6cecc06e694999a
-geometry_20261115_literal_root_certificate_v2_bridge.mjs|17806|9e5d351095557f12fa6551664d0b5f429b69f94feedd38c978aee619316bd786
-public-native-literal-root-certificate-v2-request.json|36856|0af82d3e294ac39e19b5712bf7bdf629c8a8abee747dd35f886dba790d8cceb4
-visible-larger-public-native-literal-root-certificate-v2.yml|25756|0e637dafcd44b8f57f27e76460e825edf6cbcc5e27d4fcd39322951053df4478
-
-共用新入口geometry_20261115_native128_qualified_json_components_v2.py为17484字节，SHA2565e68f581d75f3a9fe61acadd016f8c7b6f3bcec245fb39b342a3fecdd0b267bf；其完整接口见[native128资格化v2](2026-11-15-native128-qualified-json-statistics-v2-interface.md)。旧共用e609入口保留为来源，本轮不执行它。
-
-四件派生基线全是实际150触发提交d1d4c01a283d20a1d20131ece43cdcfb05ce757d中的真实文件：
-
-原件|字节 / SHA256
--|-
-geometry_20261115_literal_root_certificate_same_job.py|40195 / 44f888683fc1b0c0e61da33e7a011e77782e6f5d717e4f4608dcbcdab2916e9a
-geometry_20261115_literal_root_certificate_bridge.mjs|17751 / 476c8f789395ef1c0630c6bbb86f2e1fbd3adcf9af241b90442adcfc796bb5c2
-public-native-literal-root-certificate-request.json|32920 / f6171df844a9688d3674c4bdb9f31885aae512e8440bb4118b13ff2a9a4906d2
-visible-larger-public-native-literal-root-certificate.yml|25462 / 102770152cdb3956ea3cdef2896e81fabe48ba6b30d4d4b0dbda875c9b47bc59
-
-request列61份source pin：actual150原58份全部原值保留，再加本次runtime、bridge、共用v2三件。旧run source并不因此成为本轮执行的代码别名。原source-dependencies.json恢复的78份历史原源另外逐件保持；61与78不是互相替代的计数。workflow直接绑定完整61名称集合、所有原bytes SHA、Python语法及Node语法，再沿原科学程序正常执行，不导入本地科学。
+[Original interface specification, lines 14–36](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request161-qualified-v2-literal-root-certificate-interface.md?plain=1#L14-L36).
 
 ## 3. 本次两份临时C++及确切修复
 
@@ -57,11 +37,7 @@ actual150中已达到shooting阈值的末态及独立回放只作历史证据；
 
 ## 5. 持久owner、当前右端和清理前交接
 
-原owner源码767a4c4b329779fd200e6ec6f674ab62db9f6a65984628299d1f2241f83dd322、CPP7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd及fresh probe2683e8e13a8d73d6c08500e9d3716d5bac5dc2e66648a17c8e1d75d246c62107原字节保留。总入口沿原source factory在内存插入同job清理前hook并记录完整逆向身份；原数值正文保持。
-
-原64 J只是固定近似chord。每轮R273的右端取当前完整128残差，只有用于近似QR的副本转64；128原状态/残差不被替换。解出的z64与原sigma在128中相乘形成完整577×224方向。原32上限、每方向十alpha、原strict sigma-scaled norm下降与原2e-9不改。matched-trace=none；原重复224列loop仍关闭；独立full226 replay仍实际执行或如实partial。
-
-后置消费者必须收到本job实际存在的五项receipt：packet、packet-binding、当前owner-source、precleanup-owner-summary、final-state.f128。它不要求shooting/natively accepted先为true，但不能在原末态缺失时捏造输入。无真实完整末态则明确not-started。原full226 replay与几何审计不同，不能互相填flags。
+[Original interface specification, lines 59–65](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request161-qualified-v2-literal-root-certificate-interface.md?plain=1#L59-L65).
 
 ## 6. 严格对象与全部230列
 
@@ -106,10 +82,5 @@ science step / compute job|330 / 350分钟
 
 ## 9. workflow、规则与静态范围
 
-独立trigger为computations/public-native-literal-root-certificate-v2-request.json，concurrency为visible-larger-public-native-literal-root-certificate-v2，cancel-in-progress=false。它不更动其他正在运行的请求。固定science checkout、原历史恢复、运行时包、Node/Python、原g++flags、环境及分离report job均沿150。
+[Original interface specification, lines 108–115](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request161-qualified-v2-literal-root-certificate-interface.md?plain=1#L108-L115).
 
-根规则pin为21bd547f56590b7f2dd279d0297efb289a9b2783，topic为bff8aea253a9e6a7a4fac28d810ac454c5499fec；3b8b6dd5eb5df373ffa14525f02e1a0376bafc2da91ce564631f771752e2afde原runner每45分钟独立镜像真实pull/rebase/H规则行同步，变化立即照原逻辑停止science。原token只供规则Git/取件，科学child环境移除；setup merge.stat=false保留。当前源码交付不宣称有新真实pull。
-
-本地环境不可用。已实际完成的是公开基线全文读取、原58pin保持比较、61名称集合/互相sourceSHA比对、runtime和bridge全部替换按逆序恢复原完整文本、UTF8 size/SHA及完整四diff；未声称本地AST、Node语法、bash-n、C++编译或数值fixture。Actions原前置语法检查与正常实际编译负责真实执行，不新增独立审查门。
-
-完整四diff为40778字节，SHA256 ec2f6ad7d57edf2815c7370d1ad165f8ad1d3968a566013878315def422127a6；其内容为可由公开基线与新小源重得的临时审读材料。无未来run/通过值/接受锚预填。root唯一负责发布与调度。

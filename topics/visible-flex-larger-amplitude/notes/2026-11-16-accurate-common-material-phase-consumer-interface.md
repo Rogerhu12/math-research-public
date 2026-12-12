@@ -30,43 +30,11 @@ family|实际 accurate bundle schema|cut / saved-prefix / shared 源 SHA256
 
 ## 3. 首图输入：读正文，不由 hash 恢复
 
-首图取 R437 已真实生成的 `first-material-transport.json`，其 source 必须是
-
-`geometry_20261116_current_C_ten450_closed_parameter_policy.py`
-
-SHA256 `d7d01460f5a22f4fa2ca75ad36475688d65a465ba488d9caff65cb5ef13fb871`。
-
-该实际记录的 schema 是 `R437-current-ten450-explicit-closed-parameter-policy-v1-actual-material-transport-record-v1`；要求 `initial_capture` 与 `definition_capture_complete` 为真。完整原 `complete112_material_definition` 含全部 112 little-endian binary64 词、准确二进有理词、频率 2..224、准确 density/sine 系数；helper 逐项按同一原有理解释核这些定义资料。原负零字词保留在来源，准确实函数中的正零／负零都表示同一个零，二者责任分开。
-
-另外实际读取首 `plan.json` 和 `assembly.json`，分别与该记录的 `actual_shared_expression_files.plan/assembly` 按 bytes/SHA 绑定。允许调用者提供其当前真实路径，但内容必须就是原文件。不能从旧 SHA 造正文。
-
-首 assembly 的 `large_core_prefix` 必须属于原 `1c7a2e1c...` saved-prefix，其 `complete_accepted_checkpoint` 对应首记录，原 `global_rho_lower_exact` 和 `material_circle_diffeomorphism_source` 给已付完整 R237 材料正性来源。首完整 registration、inlet normalization、mean/gauge 及 phase 与原记录逐 canonical 资料一致。
-
-helper 不重读首 raw checkpoint、全部 B 节点或所有原 FFT 数组；这些原文件的身份仍在首记录中，未读项清楚标为 identity。它没有把首 A/B、首归一化或旧有限数值场换入当前场。当前实际完整 field 数据仍由已经执行的 R416/R441 loader 负责。
+[Original interface specification, lines 32–46](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-accurate-common-material-phase-consumer-interface.md?plain=1#L32-L46).
 
 ## 4. 当前对象与同目标绑定
 
-公开入口：
-
-```python
-common = Common.bind_loaded_common_material(
-    current,
-    first_material_transport=actual_first_material_path,
-    first_material_sha256=actual_first_material_sha256,
-    first_plan=actual_first_plan_path,
-    first_assembly=actual_first_assembly_path,
-    budget_check=existing_owner.check,
-)
-definition = common.describe()
-```
-
-`current` 是已真实绑定的 R416 或 R441 `AccurateCutBundle`，含原 `source_bundle/field/target/model/Active/Background/binding`。helper 保留该七元组与实际对象关系，核真实 current cut/saved/shared/675 源；没有重新载入另一个同名对象。
-
-本分支严格支持同 job：首记录和当前 checkpoint 的 run/source 都是当前环境的实际值。它沿现有 R437/R441 的同一 `current_target_identity` 和全部十 binary64 词；允许当前 core 不同，却不允许借坐标变化偷换准确 C/标量目标。若未来两个不同来源的 C 包围需用 R383 语义等价跨身份连接，应写独立来源分支；当前不把不同 `target_identity` 默认为相同，也不把来源不兼容标成 BVP 数学拒绝。
-
-构造绑定逐词保首 W/H、所有 marker、原 cuff，包括中心、半径、幅值、所在侧、顺序和负零。源保持原完整相位词及两反射／原转轴。两份 registration 和两份 core 的差异只记录；不要求相等，不改变原 native/FD/fullDN/450 接受。
-
-`describe()` 输出独立 schema `R447-current-C-accurate-common-material-phase-v1-definition`，包含真实源／输入身份、准确逆定义、caps 恒等、原接缝前提、强连续性范围、原完整证书条件转述及可选六 jet 已完成调用计数。它不消费一份原完整 metric/reach/held 结果，也不因此生成这些 passed 标志。
+[Original interface specification, lines 48–70](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-accurate-common-material-phase-consumer-interface.md?plain=1#L48-L70).
 
 ## 5. 准确相位与固定帽
 

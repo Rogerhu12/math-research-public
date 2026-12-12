@@ -119,11 +119,7 @@ runner 将同一 monotonic absolute deadline 传给 child；本实际 Linux Pyth
 
 ## 8. 进程所有权和清理先后
 
-runner创建科学child时使用 start_new_session=True，并记录同次boot_id、PID、start_ticks、PGID、SID；wrapper自身也记录启动身份。原3b8父组是共享group，不能据其PGID粗暴杀组。本wrapper接SIGTERM/SIGINT只记信号，在主循环向已确认own child group转TERM，再按实际存活同身份成员KILL并wait。返回码与原科学接受状态分列。
-
-always reader 在读取可能被写入的科学文件前，先核上述原receipt。仍在运行的本request wrapper只按准确PID/start/命令及目录核对后停止；独立child组按同boot、同leader start、同session/uid和成员启动范围确认，才可终止。PID重用、/proc读不全、来源不清、wrapper/child仍存活均不声称静止，读回70且保raw到runner销毁。
-
-reader只在读前/读后均静止、所选原JSON/JSONL/必要错误字段均完成、单份摘要完整时写 readback-complete.json。workflow清理前再核marker的request/recipe/reader/summary字节、run/source、namespace、当前own quiet、原rules parent启动身份已消失及scalarstep success；只删本request整个临时namespace。失败或未知任何一项则打印skip原因，不删除未读/仍写原件。这个生命周期判断不是新的 native 数学门。
+[Original interface specification, lines 121–127](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request195-original64-finite-trace-r273-complete112-interface.md?plain=1#L121-L127).
 
 ## 9. 单份必要原输出合同
 
@@ -151,28 +147,7 @@ hash口径是紧凑ASCII JSON body，不含分隔LF；临时scalar-summary.json�
 
 ## 10. 实际 CLI 与文件路径
 
-科学wrapper由原rules runner启动：
-
-    python -u root_20261115_six_control_finite_trace_r273_run.py
-      --request public-six-control-finite-trace-r273-request.json
-      --recipe actual119-batch3-finite-trace195-lambda0p001-recipe.json
-      --inputs-directory <owned mathematical-inputs>
-      --source-topic <fresh original-public-source topic>
-      --out <RUNNER_TEMP>/visible-original64-finite-trace195/execution
-
-新full112 driver收到新 --tail-client 与其明确SHA；参数、旧core入口及原四inputs不默取默认值。runtime原record仍在 science/full-DN/true-tail_*，新R273子目录为 science/full-DN/true-tail-finite-trace-r273，call-XXXX/iteration-XXXX保持原一次请求/迭代身份。source manifest和每call finite-trace-native-return.json不与旧145同schema混用。
-
-always必要读回：
-
-    python root_20261115_six_control_finite_trace_r273_scalar_readout.py
-      --directory <owned namespace>/execution
-      --request <fixed request>
-      --recipe <fixed recipe>
-      --rules-directory <owned namespace>/rule-sync
-      --compute-outcome <original step outcome>
-      --out <fresh owned namespace>/scalar-readout
-
-未运行前没有actual run/job、原H、当前J、首次接受或最终native/fullDN结果可填。实际195结论预留R412，不以源码交付代表科学成功。
+[Original interface specification, lines 153–176](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request195-original64-finite-trace-r273-complete112-interface.md?plain=1#L153-L176).
 
 ## 11. 来源差异与静态范围
 
@@ -184,25 +159,5 @@ runner完整diff相对已真实172的442ab034，未带172的额外secant科学�
 
 ## 12. 最终发布映射
 
-除workflow进 .github/workflows/ 外，下表全部源与配方/request进 topics/visible-flex-larger-amplitude/computations/。七旧预览或带多余末LF版本均由表中精确bytes/SHA替代；表中的blob只创建对象，不移动ref。
+[Original interface specification, lines 186–208](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request195-original64-finite-trace-r273-complete112-interface.md?plain=1#L186-L208).
 
-文件|Bytes|SHA256|Git blob
--|-:|-|-
-geometry_20261115_original64_finite_trace_variation.mjs|11427|742ab15a2168084167eeab9879a074ee1cd586d33f324e837223134a8cbf9705|74f63fd0b40e095508de840700ad3bbc002ef7b6
-geometry_20261115_original64_finite_trace_flow.mjs|9248|a7a90668a7d2f4df93e0bd03d665f439dab2fb2461bedf544725cd01c2a7b470|91552a0e5820bb0fa98d1effac0a5cd258ba2ecf
-geometry_20261115_original64_finite_trace_loader.mjs|10180|55b2a4a344ae2eb7d78f26b7954b20f9cbe4e4969588bf3a236e7828d6f299ae|a8b8bf2cf0af4fa16ebf414bcd10e9041b7a42bd
-exact_20261115_original64_finite_trace_tail_base.py|19972|4f22690b9b72c8b2eaee919200b5329cd74342a9394ec8aaa49c0e8e10e18999|79a06327478ace5cc78d51edc3218f97982fd815
-geometry_20261115_finite_trace_r273_tail_client_hook.mjs|53723|53d614393600affd5e4778c4966b94de0cf3dde14883d4b9bb616e33d604e123|6da913352c5a26403144d7e38f44ee5fdacdea7f
-geometry_20261115_finite_trace_r273_tail_client.py|20168|b5dd4d8171e1f7452eba036d0c6518b76176bcc4420ba84c4e8d7357a143a2c8|56906451cdce14de4b77e987ad44bd3cff26a647
-exact_20261115_finite_trace_r273_current576_system.py|29153|e78b220aa620c45fbc6c4719915a89af61e8afeb3599b272575e999de374d27c|f21a310bc8abad5dbf30051cce7a87caf2aea041
-exact_20261115_finite_trace_r273_current576_chain_qr.py|21967|c0997c9eee50ca96f2e50785251dec966cb5560a541dfc15c9fedd423911d309|0b90bfae3b855acd46e23bee054ab8e63141f5b2
-geometry_20261115_finite_trace_r273_height_path.py|23915|1194400acb9060e913e1fd8746b8fefa631b4e5cdd17c030564cafa1166d55af|523807f0ccb8ffc1ab985956abd5f55f52a125d0
-geometry_20261115_six_control_finite_trace_r273_full112.py|48523|b468c64860272c35f523bcfc52e36ada0833e003a586eeb1e21ae574fe95df48|3ee795dff597d0a5bba3925a88d934c35afc6ef1
-root_20261115_six_control_finite_trace_r273_run.py|14387|55acd82e3f0585ffce63911851fe4b5e65cb537de8b7c0baf7a32e150789d8e4|682c3f860daa33ae3c294c83a0496e077bb32c2b
-root_20261115_six_control_finite_trace_r273_scalar_readout.py|38967|b6d22546b7258e0dc23f016238d7e0ed4769fa35f602d3db503f49f6ca45bbd9|7fef7ee139c709d7e47c3a1a0a04b4b684207d29
-actual119-batch3-finite-trace195-lambda0p001-recipe.json|7985|70145aca5431029987f5c79d9fcd9830e5a4112c1e17d5626a9a2a139e93f124|b9d828ef68c520e48a710e8cdcd360f337bc72eb
-public-six-control-finite-trace-r273-request.json|33381|fd65aeff4517f481f1a78ad23c2b3514c9df6ec58c433d693788de5df000787b|fb5b27de14e7dab1ab6d3803d227d30122b67563
-visible-larger-public-six-control-finite-trace-r273.yml|29958|0a18de732a08670b8a65c4ab61436655396066081aa7fba057fbddc9c507e4c2|f6503b0a2335c1449810e89238097c9135c791d2
-
-
-本接口的存放路径为 notes/2026-11-15-request195-original64-finite-trace-r273-complete112-interface.md。源/配方/workflow是可重算工作的可执行定义；本接口不保存raw、不给未来成功回执，也不要求另一个fixture或独立审核门才能执行已授权195。

@@ -16,26 +16,7 @@
 
 ## 2. 六运行件和精确身份
 
-路径（相对topic；workflow相对repo）|B|SHA-256|Git blob
--|-:|-|-
-computations/geometry_20261115_completed_ten_predictor_normal_resume.py|47259|295c375b016a16bbdd7bffe68db7ffcdd3f715c33eee7a20147e9b5c379d0f8a|7632e130d97091a8ecff4537967d22585713224c
-computations/root_20261115_completed_ten_predictor_normal_resume_readout.py|46481|cfebee555d55d6937541b360c189d0f6e0e89219f045e0f53d3d929a88287b1f|ab24e03c5eefc8cbadaee71b9cbc392403e265ba
-computations/geometry_20261115_completed_ten_predictor_normal_resume_temporary.py|22789|527926ca8b51d1196d4762dc46602574962725c0cfc87a58cdeb285c3293d831|d32d142f26f35cb764365774dc0cc743c9968010
-computations/completed-ten-predictor-normal-resume-actual185-parameters.json|14570|e3c28f12454c654a828ad35c2c118eba2f63db98904e2341f502b7cf62f7902e|3474e5b5591ea181c6a6adcd5470f0ac674819b9
-computations/public-completed-ten-predictor-normal-resume-request.json|62318|252dfa6c4cf60a17377ab24ec9c1be67a91851b2baf94638a3b826b64e913a19|f9059ea3c1c71d33d9c97323dfd5ad9a1f7cb81b
-.github/workflows/visible-larger-public-completed-ten-predictor-normal-resume.yml|31215|2c2ef4d4fc143b636d248e8e54853c4f9983e9390f4e292b47254dfe8fbf7a38|1496a2890180b60fc146b9292b88b59c3190df2e
-
-本完整接口最终作为 `notes/2026-11-15-request189-persistent-ten-full3-normal-continuation-interface.md` 保存。与185各对应件的完整unified diff、最后reader去重差异和源文本回执只放共享临时目录 `/tmp/visible-ten-normal-resume189/`，不提交可重算static/diff数据。
-
-原数学helper保持：
-
-- `geometry_20261115_fixed_power_ten_predictor_normal.py`，25610 B / 3bec3b7b07c0cb45bef27067c9b00f69e8930b296e1fa7006f716d3a7e6e4066；
-- [R392](../results/R392-complete-three-residual-normal-correction-on-ten-parameter-predictors.md)，13940 B / c34e8e87b8a9d0d0ab673810d31bf823f4c218819ced96efb8f2cee22f6af2fa；
-- 原完整minimum-norm/Cauchy方向、固定尺度函数6b55a6d223f0103bb0396a578d89cfd06c6b4888d38dbb4d518eaa3ecb6f2861；
-- 原十family09240b33b82be3f595e82df05d93b309baefd6eeb74f1c34ba3a095cb2548016；
-- 原十literal模型8cb8352b76be0770ab565de3b24907faa302a86a75660b9f5ffaa9a23cc6a9b7。
-
-没有改上述 helper、方向、family、模型、原半径链或全112方程。新producer仅增加实际185父身份与有界多块编排，metadata reader/temporary wrapper/recipe/workflow独立命名。
+[Original interface specification, lines 18–39](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request189-persistent-ten-full3-normal-continuation-interface.md?plain=1#L18-L39).
 
 ## 3. 唯一真父与初始化合同
 
@@ -75,33 +56,7 @@ computations/public-completed-ten-predictor-normal-resume-request.json|62318|252
 
 ## 4. 全来源和原输入
 
-source request保全部185原117源pin，增加本producer与新metadata wrapper，共119。support保185原12件，再加新必要reader，共13。119/13均由workflow逐字核SHA并在Actions AST/compile前置读取；它们不是119次科学调用。
-
-真正producer闭包为185原48件加本producer，49件：
-
-- 41件原九族setup/实际方程来源；
-- 0924 family、8cb8 ten model、6b55 direction、原178 producer身份、183 producer身份、3bec normal helper、185 producer身份；
-- 本189 producer。
-
-原178/183/185的main不调用；旧source作为来源/被复用函数闭包存在。请求中 `origin_producer` 为完整48map、`current_producer` 为完整49map、`new_current_consumed_names` 只本producer；wrapper与reader都精确核该关系。
-
-四数学输入保持：
-
-key|SHA-256
--|-
-accepted|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff
-prepared|0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714
-tail_anchor|e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51
-tail_config|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5
-
-输入文件原路径和原长度逐项复制185 request；从历史commit8bd267107cc8710d371f3b62c02986655ac965b0的原Git对象恢复到本run临时目录，核原bytes/SHA。原78公共源码恢复一次。没有读取已清除的185raw来制造新父status。
-
-当前完整literal绑定仍固定：
-
-- 九base规范binding cc10a080eafa19e282ca22cefa62af57dadaf0ab19e54b0a4e6f7e7188ec32d3；
-- 十binding 065b11752c4b72422df2d9564748f2418f0a277401877c00c359d72171eefcbd；
-- 原699节点、698半径cell、完整112端点、全部原3低方程；
-- 十字面表仍由原binary64样本作Decimal exact lift，未偷换成新准确连续C或新的区间表。
+[Original interface specification, lines 77–105](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request189-persistent-ten-full3-normal-continuation-interface.md?plain=1#L77-L105).
 
 ## 5. 原方向、normal与owner的数学行为不变
 
@@ -194,19 +149,7 @@ global initial/final均使用真正当前owner，原Decimal50和独立binary64�
 
 ## 10. 日志、规则与条件清理
 
-科学stdout留临时原文件，只返回整bytes/SHA；必要科学数值只从原status生成上述一份结论。producer/reader stderr每件≤12000B时返回完整UTF-8-surrogateescape文本；超过时保整身份与明确first/last6000B摘录，错误读取step非零且主动清理不合格，不隐瞒中段未读。
-
-原3b8规则runner保2700秒真实pull/rebase/diff和规则变化停止；从当前已审根/题README原字节构成现场baseline。其认证token只属于规则父进程，child_environment删除token、askpass、GIT_CONFIG及GITHUB_OUTPUT等；科学child无消息/发布权限。parent wrapper保原owned-PID等待与reap回执，report-only不重跑或续算science。
-
-cleanup保原185顺序与条件：
-
-1. 必要summary step成功；
-2. 必要原错误文本step成功；
-3. report与reader receipt的实际run/source/bytes/SHA一致，schema为本189正常必要schema；
-4. 所有wrapper child已wait/reap、owner quiescent，真实源SHA匹配；
-5. 才删除本189 experiment、四输入和本189恢复source三个自有临时树。
-
-科学未接受不妨碍一次**完整实际partial读回**；但缺summary、未返回/error未读、超90K、活child或不一致时不主动删。此处保留仅指当前ephemeral runner，不承诺runner结束后的持久化。无artifact、Release或Git raw上传；不新增字节审计科学门。
+[Original interface specification, lines 196–210](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request189-persistent-ten-full3-normal-continuation-interface.md?plain=1#L196-L210).
 
 ## 11. 准确可启动入口
 

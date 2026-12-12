@@ -132,20 +132,7 @@ FD继续原真正零H T112 Jacobian的明确 affine路径，重算原全部方�
 
 ## 6. 完整试探与异常日志传输
 
-新 helper 同时保留：
-
-1. 原 model.trials 每个完整已解析 JSON对象，原顺序不变；
-2. 原 status.iterations 中每条真实 trials 列表，保原 iteration索引；不以两个副本的全文件哈希相同为要求；
-3. 原 compact domain/selected-query/RMS/midpoint/argmax、QP后验、FD、standalone/scientific-field关系及实际 source/文件SHA；
-4. 每个非零退出 child 的完整原 stdout/stderr 合并日志字节，不只末4096字节摘要。
-
-批摘要不超过90000 bytes时用 BEGIN/END_THIRTY_SEVEN_BATCH_SCALAR_SUMMARY 输出完整单帧。超过该界时不删试探/failed-query字段，改为 request155_complete_JSON_member/container/scalar_bytes/stream_end 的完整语义流。每条事件≤88000 bytes：记录原 document 的 canonical bytes/SHA、JSON_path、对象/数组成员数、完整子值或完整 scalar token字节。canonical严格指 sorted ASCII compact parsed JSON加一个LF，不冒原文件 byte SHA。原文件原压缩/JSON SHA另外保留。
-
-异常原字节以12000-byte片保留，先 UTF8 surrogateescape 解码、再内层 JSON ASCII字符串；外层再 JSON ASCII。byte_offset/chunk_index/原file及chunk SHA足以逐字重建，不用base64、尾截断或只hash代替正文。这里是原日志传输，非拆分大数据入Git/Release。非有限 JSON token 仍由原 read() 显式保存 token名称，不能当成普通数值。
-
-完整 print_batch 返回后才执行 move_pair 及其原文件身份检查，之后才删除该 batch payload和已消费父对；打印异常时原 status/trials 仍在 batch 目录。异常时新 owned_namespace 不自动删尚未读回目录；workflow always 的 --readback-only 扫描本请求 RUNNER_TEMP 名字空间，读取真实尚存 model/status/QP/FD及日志，并读取每个 parent-after-*/driver-status.json 内原 iterations/trials。搬移或身份检查异常可能使原 status 已位于 parent-after 目录；该补读不推断 model/FD成功或父对交接完成，允许与先前已完整打印的记录重复。选择/解析异常时逐字输出实际报告文件，不能用空 trial列表冒完整数学失败。没有 surviving file只说明现场没有相应文件，不说明科学成功。随后 always cleanup只移除该请求目录，所有raw均仅临时。
-
-每批完成后原 raw按根规则15删除；末场因此不能凭输出SHA跨job续接。未来若要从其末场继续，必须在同一job有真实原件，或明确重做原同序工作；本请求没有外部raw checkpoint、artifact、Release或Git数据发布。
+[Original interface specification, lines 134–149](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request155-thirty-seven-complete-support-and-trial-readback-interface.md?plain=1#L134-L149).
 
 ## 7. 接线、资源与规则同步
 
@@ -175,22 +162,5 @@ Runner环境 ubuntu-24.04、Python3.12.14、numpy2.3.5/scipy1.17.0、BLAS线程1
 
 ## 8. 冻结文件及完整差异
 
-以下为九个运行文件。除workflow目标在.github/workflows，其他目标均在本课题computations。旧文件均不修改，所有来源的明确baseline commit是a7ce55798404fec8fb3638c0fbf083250c5363b2。
+[Original interface specification, lines 177–196](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request155-thirty-seven-complete-support-and-trial-readback-interface.md?plain=1#L177-L196).
 
-文件|bytes|SHA256|Git blob
--|-:|-|-
-geometry_20261115_thirty_seven_query_domain_operator.py|35648|2e189fbf48ddeb5bb2ffba60047ee544bc39b22c6fe5073a91dad6bb2a1074e3|82033da4ed72668fcbed3b03b2302093131d3904
-geometry_20261115_thirty_seven_query_condensed_warm.py|50236|293045c6e52ef7760f3e3f275aa6d7ec63f9d38ef070178932dcb9022e717ef4|8ccb5e727a742a1e0529fa5c34f64d6b947b3318
-geometry_20261115_thirty_seven_query_condensed_response.py|2625|b87385e38108cbb405bcdec00fb1bc55fd241428f5ca42464679aef18f6210da|d5d5c562860c1cb1529c432eb3554d3b84e3b925
-geometry_20261115_thirty_seven_query_collocation_observer_warm.py|16736|2f70133e81f235af4439a1d2b173be835532ae5e8521e3be5216ed2750bd8778|801cecbd63fe9ccd4782a1291237abc99ebdaad5
-root_20261115_thirty_seven_temporary_readout.py|26989|f5d598cdde4c46d2904eea2ef0d20b6009e8eb284ee9a2f6f18d20cbdfc582b7|411d351eae14e52d17acc486f82d6cc63a95efa1
-geometry_20261115_thirty_seven_temporary_batches.py|27012|0e5ded8435cd31b7dbedb31dc15a36239ca946f80a346c0c5104cb703f86a89d|cf10373b6b933cb026d159470dc09072ab9f1242
-public-thirty-seven-model-recipe.json|27755|f8a382475b48cd322b4f44c6a34047fe0552b14ee38832c99924edd08c5156ea|110f2cb1e6891efe19ddc2adeca3a0d52fdf7caa
-public-thirty-seven-batch-request.json|7901|4349e1b343bb655b18a233cb68a0f2a8a59bcfd929b06b3ac49e073ccaa2e295|675c2a88cbdbf3c40cfc8fe9da17c3757112bd93
-visible-larger-public-thirty-seven-batches.yml|9038|b0393ce72cc8b7d4204ec114bf4c053f802d7180d5971827ce8b2af8cea3b245|ba6a139fccdea9588c6988dbd26d5feea610121e
-
-四科学源分别对该commit的同名thirty_five版本；helper/worker亦对应旧thirty_five basename。完整精确字符串替换清单及各文件unified diff可重建，六源码已逆变换逐字恢复公开baseline SHA。原85pin集合与原数学flags/parent tuple逐字段等同；最终workflow原shell/inline接线只加独立名字、当前pins和完整always-readback。
-
-本地环境在最后纯传输修正前断开。最终这些身份完成了纯字符串全逆变换、source/pin/参数一致性检查；没有声称最终版本在本地已经 ast.parse、bash -n或科学运行。断线前原型AST不能替代最后新身份的语法结论。公开workflow仍按原方式逐源SHA与Python AST解析后实际执行；不新增科学fixture或等待审查门。
-
-本接口、脚本和参数按根规则公开；diff/纯静态回执只是临时可重现审读材料。没有155未来run、输出SHA、候选或接受结果被预填。

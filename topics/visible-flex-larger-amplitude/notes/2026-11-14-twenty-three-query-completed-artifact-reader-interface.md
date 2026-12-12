@@ -6,33 +6,7 @@
 
 ## 1. 唯一变化与冻结身份
 
-本入口供真实完成的23-query计算原件使用，不运行新的数学计算。它在
-冻结22读取器基础上保留完整运输、父场/producer绑定、原报告提取和
-逐文件/数组字节核验，仅严格适配当前23-schema、四源pin、typed行序、
-47104行维数和新增原collocation midpoint484的说明。原22读取器不改。
-
-文件|字节数|SHA256
--|-:|-
-`root_20261114_read_completed_twenty_three_prefix.py`|50265|`528e5024d875a476fb5761db9d4adb6991d6e252d010117e273c1f35b93eba60`
-`root_20261114_read_completed_twenty_three_prefix.py.diff`|7862|`21945be1e4fa3f347cd703bc72ee6b8c69bade349f99ebd1da537707474dc037`
-`twenty-three-completed-reader-static-check.json`|3146|`03beb3808d3d571cd768ffc9b1904c6e23cf2fa050f963b592f911050681be5f`
-
-文件目录为`/tmp/visible-larger-twenty-three-readback/`。完整diff相对
-`root_20261114_read_completed_twenty_two_prefix.py`，后者49975B、SHA
-`f3a3570daaac6909f22990abddd70faab9677be6f77a3a2c37dd3c17a08668db`。
-33个非`audit_domain`函数的AST逐项相同；`audit_domain`仅更新所核
-typed集合、行数和当前范围说明。语法编译、原源SHA、四新pin和整数
-布局检查通过，没有导入科学模块、构造数值fixture或执行读取器。
-
-当前四科学源精确pin为：
-
-- domain：`755d9bf2a01c5c417b28bfd265ee76712bba54a9fdeddf34ea56c4668abefe98`；
-- warm：`1fe5b698e452112583ee82a81ab7890095c7f3f31de05cdfb60c79e35039721c`；
-- FD：`1eb07544b30abdce43599d3297c5f7732c3d19f4c74bf5aedd15ae008fa87e8a`；
-- collocation observer：`06ed3a98c48cbb2feffbc319f08c6509012f5ab9f7a460a5af3d6f74e73fc697`。
-
-这些源的完整名称和计算契约见
-[23-query实现接口](2026-11-14-twenty-three-query-condensed-interface.md)。
+[Original interface specification, lines 8–36](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-14-twenty-three-query-completed-artifact-reader-interface.md?plain=1#L8-L36).
 
 ## 2. 严格输入及运输
 
@@ -60,33 +34,7 @@ RHS、Jacobian、ODE、边界、矩阵动作、范数、内积、QR、QP或FD调
 
 ## 3. 当前typed B与字节审计范围
 
-```text
-LEFT = (466,467,468,469,470,471,472,473,475,477,479,480,481,482,484)
-MID  = (473,475,477,480,481,482,484,485)
-```
-
-15个left-RMS及8个原中点，每组2048角，总B为47104×236036；完整
-local B为47104×7101。left分数`0.17267316464601146`，mid分数0.5。
-新增mid484与原left484分别保留kind/query_index/fraction，mid485
-当前索引后移。每个manifest block、query、Gamma/Pi和NPZ分块都核
-相同typed身份、站点、完整global/local列映射。
-
-声明局部nodes466–486及3个control共7101列，实际B列并集同为7101；
-所有声明列均实际使用，zero-layout为空。node484已在父22有真实B列，
-本次新增中点不新增端点捕获。读取器核原整数映射及保存数组的完整
-字节，既不据此重新计算B，也不因旧父历史曾有zero484而删除该历史。
-
-完整审计依次保留：domain所有NPZ/NPY及B/Gamma/Pi/全beta拼接身份；
-原base、mesh、状态、RHS及全局尺度；原mid输入和原端点J/P；condensed
-完整数组/分块引用；局部root/affine/recovery的原raw文件；原中点和
-collocation observer描述器；当前四源及实际checkout中存在的全部
-历史源SHA。当前四源缺失会报身份错误；未出现在读取checkout中的
-其他历史源码只能保留producer声明并单列，不能冒独立文件核验。
-
-完整chain QR因子仍未由原producer导出时，报告明确
-`full_factor_files_independently_audited=False`。原Actions打印的残差、
-dot/complex检查等只复制已保存值，不在这里重新执行，不将浮点后验
-变成严格认证，也不把字节检查增加为原科学接受门。
+[Original interface specification, lines 62–90](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-14-twenty-three-query-completed-artifact-reader-interface.md?plain=1#L62-L90).
 
 ## 4. CLI、输出及错误保全
 

@@ -32,20 +32,7 @@ visible-current-C-actual-source-bound-refinement230.yml|86918|3cae42ef9f7137b9b5
 
 ## 3. 新展开的六个调用源
 
-以下全部由完整六视图plan，在实际Actions、真实computations中通过原R496 literal engine形成。表中内容是预声明的输出字节合同；真正存在和完成仍以本次生成receipt为准。
-
-role|实际新 basename|bytes|SHA256
--|-|-:|-
-owner|geometry_20261116_request230_owned_roles.py|25734|cca79077948bd22cf4ede943b45682ae1bf981fc780211d2b68abe45c71955f4
-runner|geometry_20261116_request230_joint_refinement.py|48824|4eaf68ca42d5f744c683afa1c26616b24da3425a60048c1f5a3ee943f5ded203
-reader|root_20261116_request230_refinement_necessary.py|44534|1cb8c6c540ef5c4e4b0db9c610aaf07d0675ab632de4fdc342ca19ab46826085
-same_composer|root_20261116_request230_same_C_composition.py|29444|306e1f561b52af0451fc1fdd5f0533ba2e22004867829766c2d8262fbcd6593d
-same_runner|geometry_20261116_request230_same_C_refinement.py|45658|5302b22d8b445f5daa98898283e2e313d76f69df45c90058070f2b6779821bf8
-same_reader|root_20261116_request230_same_C_necessary.py|35746|6dec7feacaa08bc077fa0d45be88d4e0106bb3cab3ac84fdf0e3f0f24433892e
-
-新owner/runner/reader来自原220三个真实公开caller；same-C composer/runner/reader来自原217三个真实公开caller。原文件完全保留。每个patch有完整before/after与准确次数，全部输出逐完整bytes/SHA绑定；没有改变callee的路径检查或在import之后替换全局。
-
-同C composer的prepare只注册此前真实R544生成的八件source。它不再对这八个已存在目标执行第二次create。same-C runner的Binding也走当前composer.binding，实际从同一entry receipt读取当前inner的全文身份，避免继续使用静态祖先2d1。
+[Original interface specification, lines 34–49](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request230-current-source-complete-chain-interface.md?plain=1#L34-L49).
 
 ## 4. 真实同 C 八源
 
@@ -128,32 +115,7 @@ request_number为230。entry、R544全plan、metadata6全plan、原217全plan、
 
 ## 6. 完整来源构造顺序
 
-实际声明集合：
-
-分类|数量
--|-:
-完整公开来源|293
-原六层生成来源|179
-原217八个完整生成来源|8
-R544当前生成来源|49
-当前metadata调用源|6
-总实际生成来源|242
-全部声明来源|535
-
-原217473项祖先全部保留，不替换其SHA。新公开14项与原222279项构成293项，生成文件与公开文件名不交叉。所有计划是普通明确JSON source，不能因其扩展名把它传入只允许Python/JS的required_public_sources列表。
-
-八个实际generation specification依次是原R46415、R4835、R48713、R49649、gzip/rules51、R50346、R54457、metadata6。R54457由原217八源和当前49源组成。所有fullplan被源绑定，所需notes plan在实际computations中作真实同字节copy；这不是把生成源误当Git文件下载。
-
-两个新增generation receipt目录：
-
-    source-views-binding230/result.json
-    source-views-metadata230/result.json
-
-完整八层事务：
-
-    source-materialization230/result.json
-
-新H.prepare保留内部source-preparation220/result.json路径，但写新的request230 owner source/schema与真实293/242/535范围。generation失败、未写角色、未确认后缀和source错误都记录实际状态，不补齐期望计数。只有原完整source语法与绑定实际完成后才进入科学。
+[Original interface specification, lines 130–157](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request230-current-source-complete-chain-interface.md?plain=1#L130-L157).
 
 ## 7. 入口命令与真实HERE
 
@@ -237,27 +199,7 @@ same-C successors槽|对真level1/2分别metric/measure，再同源compare
 
 ## 10. 参数与容量
 
-当前入口不选择新科学参数。原same_C_work逐对象与冻结217相等；完整execution/refinement_work逐对象与repaired222相等。核心值列出供实际读者定位：
-
-工作|原合同
--|-
-namespace science/readback|18900 / 2700 秒
-job|360 分钟
-startup free space|34359738368 bytes
-live reserve|2147483648 bytes
-首sampling未来BVP预留|3600 秒
-完整BVP process cap|7200 秒
-head完整phase|1800 秒：1650 head、120 cut readout、30 shutdown
-单metric cap|240 秒
-单measure cap|300 秒
-compare cap|120 秒
-末measurement/close预留|900 秒
-同C measurement t subdivisions|4、8、16
-actual all-three-level inverse depth|2，原value32/1M work不变
-
-M/sampling各原phase cap及原因子、max_nodes完整保在原refinement_work；没有为新source准备重新加总cap。所有实际stage cap裁同一个deadline剩余。原32GiB门不调低，gzip流和其stored/decoded双身份照原实际source使用；没有无依据承诺磁盘足够。
-
-当前13,850或其他历史sample点数不能直接填到新run。原圈角、mesh、模式、root、native rows、场mean与FD末门的维度以实际source和result为准。
+[Original interface specification, lines 239–261](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request230-current-source-complete-chain-interface.md?plain=1#L239-L261).
 
 ## 11. 必要帧、marker与失败范围
 
@@ -281,11 +223,7 @@ same-C八个stage本身仍返回原各自必要head/metric/measure/compare body�
 
 ### 11.1 无损source关系的边界
 
-R544关系只压完整exact_member_changes中的合格source-addition行。每行原index、filename、完整SHA、键presence和原order都可恢复；未知或额外形状仍是原完整literal。只在完整candidate严格较小时采用；不是按expectedsourcecount人为补值。
-
-refinement reader固定表只作用 actual_source_view_scope.actual_source_identities。原生产者确有 map[file] record且record.file与key相同、record恰含file/bytes/sha256时，可将重复fileword共享为三列表。表头保original_row_keys，rows保原map顺序；逆恢复每行原record和原key。未知shape和非一致row-key顺序原样返回，不截断字段。
-
-两个格式化过程都不重算科学值，不调用数据依赖的第二次诊断，不增加inverse验收。源表列来自实际metadata，不能拿某组旧日志的未返科学内容来猜当前正文。
+[Original interface specification, lines 283–289](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request230-current-source-complete-chain-interface.md?plain=1#L283-L289).
 
 ### 11.2 超限/准备失败
 

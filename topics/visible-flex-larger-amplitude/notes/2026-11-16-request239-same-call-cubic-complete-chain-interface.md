@@ -68,27 +68,7 @@ actual computations 必须等于当前已加载文件的 HERE，proof directory 
 
 ## 3　全部来源集合与生成顺序
 
-实际集合为：
-
-范围|原238|新增|本次完整
--|-:|-:|-:
-public|302|5|307
-generated|255|56|311
-合计|557|61|618
-
-新增public是 R569原库、新桥、新composer、新entry和新plan。原557逐名称/完整SHA保留；旧已知 syntax-only历史排除仍只有原两个owner，当前调用不引用它们。
-
-十一层输出数量依次为：
-
-`15 / 5 / 13 / 49 / 51 / 46 / 57 / 6 / 6 / 7 / 56`。
-
-前十层完全沿原已刊输入。新 plan 由原已刊 `root_20261116_current_C_zero_linear_source_views.py`（11895 B / `4d4c507e…`）消费。所有 required_public_sources 都是真 Python 源；不把 JSON政策塞进 source-only 列。新 JSON plan 仍在完整public字节绑定中。
-
-新输出只在全部baseline已真实存在后创建，新basename须不存在；不覆盖旧输出、不把尚未生成的SHA当实际文件。每个新 output 的完整 literal applications、count、baseline和output身份在71KB plan内。只有源码文本形成，无作者环境 Python执行。
-
-当前 same-C八角色由 R544→R567→R570三条真实creator receipt分责：原R544是原七核及原evidence的来源，R567是前一evidence旁诊断的来源，R570才是当前八件实际输出的creator。登记函数不得以旧receipt代替新的source创建。
-
-独立 same-C runtime集合为19件：原四个public C helper、R553/R521、R569/新桥、三个当前metadatacaller以及八个当前同C角色。它与618完整运行源allowlist不是同一个计数。
+[Original interface specification, lines 70–92](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request239-same-call-cubic-complete-chain-interface.md?plain=1#L70-L92).
 
 ## 4　三个 driver 的实际 capture 合同
 
@@ -228,35 +208,7 @@ R569.bind_loaded_cubic_quintic(
 
 ## 7　真正必要读回及传输边界
 
-三个新phase reader实际调用 `phase_capture_necessary`，均在原quiet后：
-
-reader责任|实际phase位置|新必要键
--|-|-
-first|launch/full-BVP/design453、frozen450|`actual_same_call_cubic_phases`
-refined112|owner/refined-BVP/refined450|`actual_same_call_literal_cubic`
-incrementalM|owner/refined-BVP/refined-M|`actual_same_call_literal_cubic`
-
-此API只用标准库完整读取JSON/流式核成员bytes/SHA；不 import R569数值函数、不重算PPoly、RHS或Bernstein。完整status/result原值及所有成员identity直接保留，未知文件身份也保。原reader先前的另一个scope错误不自动跳过这项独立quiet读回。
-
-refined112的原phase API是R441 `448c35c3…`；union的phase API是原真实 `68c90724…` 的当前来源派生。两者原 `phase_documents` 都不能替这项完整新scope。新总refinement reader的 `solve_view` 明确透传 `actual_same_call_literal_cubic`，不依赖一般 `small`。
-
-完整数组只留同job原件，不进入必要正文。真正新比对失败和所有未付terminal不按成功计数删去。当前各body仍90000 B，超过70，原完整raw保；618-source规模与任意失败数量不保证必fit。
-
-关键frames：
-
-scope|BEGIN/END中间固定名称
--|-
-当前source entry|`REQUEST239_ACTUAL_SOURCE_BINDING_NECESSARY`
-十一代完整generation|`REQUEST239_COMPLETE_SOURCE_GENERATION_NECESSARY`
-当前source composition|`REQUEST239_SOURCE_COMPOSITION_NECESSARY`
-完整refinement|`REQUEST239_REFINEMENT_NECESSARY`
-same-C source composition|`REQUEST239_SAME_C_SOURCE_COMPOSITION_NECESSARY`
-同次cubic measurement/compare|`REQUEST239_SAME_CALL_CUBIC_COMPLETE_METRIC_EVIDENCE`
-same-C合并必要|`REQUEST239_SAME_C_COMPLETE_NECESSARY`
-
-first原R505与successor原R496算法family frame保留，实际producer source descriptor改为本plan真实新文件，报告会包含新scope。其原字段、原errors及原markers不删。same-C首head/三个metric仍其原request230算法schema/frame，真实来源文件已在56表独立登记；不因basename含239就编造新的数值算法schema。
-
-report仍只转发原bounded正文及新增身份/step outcomes；不会把所有full几何raw复制为job outputs。
+[Original interface specification, lines 230–260](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request239-same-call-cubic-complete-chain-interface.md?plain=1#L230-L260).
 
 ## 8　完整外层CLI与真实时钟
 
@@ -330,12 +282,7 @@ R570比较给出的prefix gap也不是原solver tolerance的量纲转换。欲�
 
 ## 11　实际56生成输出的完整身份
 
-以下全部是在公开Actions通过固定plan形成的新源码；不会在作者机器导入或执行。算法schema未改的条目仍保旧格式，而实际source身份以此表和真实generation receipt为准。
-
-<!-- ended-admin-table 0 -->
-56 行行政来源身份与完整原计划共用：[r570-same-call-cubic-complete-source-plan.json](r570-same-call-cubic-complete-source-plan.json)；[逐字恢复原表及全文](../scripts/restore_ended_admin_markdown_tables.mjs)。
-
-56行中的metadata调用者并非靠改receipt标签生效：原entry先形成完整current source合同，原generation实际写出全部新名，随后真实owner/runner/reader导入这些新路径与其准确SHA。三driver新增参数确由真正launcher传入；所有current CP/Saved/geometry pin都跟随同一实际链。
+[Original interface specification, lines 332–339](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request239-same-call-cubic-complete-chain-interface.md?plain=1#L332-L339).
 
 ## 12　完整性边界与作者阶段
 

@@ -19,22 +19,7 @@ R402的准确实等价对象限定为这些记录系数与名义因子的线性�
 
 ## 2. 冻结发布文件
 
-以下六源码、request、workflow保持给出的完整字节；完整源码文本均小于100KB。接口自身另给最终身份。
-
-文件|bytes|SHA256|Git blob
--|-:|-|-
-geometry_20261115_native_preassembled_operator_trace128.hpp|24706|b16fac2b38cc873da63a759f505fde7ccf5b3b6fd9bd0f709647b65be78a7dc8|f23f8978622a0fae4391777e0e766de8345a1297
-geometry_20261115_native_preassembled_operator_stage128.cpp|11481|1742969b92a4141e216c61e2dae0a3a627e6c88d5810f8c5fdb00b125bc0d480|2d34f8253a71a74222211bfd5bdd55585b28aede
-geometry_20261115_native_preassembled_operator_final128.py|28086|9d8a6cb469f9b7c91e5562b658ea384ebf753adc59a112e4993d628d3823771d|338ec5b079cf9d78b153910aa1fed5bb261983b7
-geometry_20261115_native_preassembled_operator_final128_same_job.py|38364|df6763a5b701467b5dbc7d8856d9df2c6fdf7ea2156c9121ecfc3e362c48656f|e1ff8f2fed90014dec6ababd117c36545a9d1e59
-geometry_20261115_native_preassembled_operator_final128_bridge.mjs|15781|e10ff24462d71709a700b320a2ee93bb4f77f4e8a221a46c1028c505939cb342|8053ce280f666c5f5254476c4a989c01fd08767a
-root_20261115_native_preassembled128_necessary.py|36489|a21a16d68b5c84db47e1dd014877a381ff3c6d9e94567f9ddc7d8c5272f2f4d9|63953e6ec7b2409feb47629681a64096a1777c94
-public-native-preassembled-final128-request.json|48335|a7dfae0668d992f89131b993b1e40915fe977f38191acc26129b319ab18a96cf|089fa2f5b0900f253b218a3b1fb1ed23f16b5a80
-visible-larger-public-native-preassembled-final128.yml|29040|b92e1ddc4f8fa13714a7db287175db2e4f761ffef74611c29c03f9a8a8d82329|717c6f67c56d548c3b8cc4736fc20130b0419a4d
-
-六运行源码与request入 topics/visible-flex-larger-amplitude/computations；workflow入根 .github/workflows。发布说明入topic notes。原64 source pins逐项不变，再加入实际6个独立源，共70。旧186 header是实际被include的共享primal/PointOperator程序；旧186其余stage、launcher、helper、bridge、reader仅作为完整来源基线，不被新入口误执行。
-
-没有新的科学fixture、孤立benchmark、rank/非零列验收门。所有科学执行仍只在本仓库公开Actions，root唯一负责发布与调度。
+[Original interface specification, lines 21–38](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request190-preassembled-recorded-final128-interface.md?plain=1#L21-L38).
 
 ## 3. 新数学header及完整stage
 
@@ -70,9 +55,7 @@ assemble_flux消费最后一次实际PointOperator.flux四个局部系数，生�
 
 ### 3.4 矩阵身份与存储
 
-每个完成的A_m/A_L/F_m/F_L在临时trace中记录shape、字节数、IEEE754-binary128-little-endian/C-order和原内存字节SHA256。header内的SHA256只处理metadata，不作科学接受条件；不把矩阵转成decimal再当原binary128身份。
-
-这些中间矩阵在真实field内存中使用，不逐份长期落盘，不向Git/Release/artifact输出，不通过stdout编码传送。原最终stage映射/均值/残差的临时文件及其原SHA责任继续。完整形成计数不等于误差界或性能证据。
+[Original interface specification, lines 72–76](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request190-preassembled-recorded-final128-interface.md?plain=1#L72-L76).
 
 ## 4. compiler-view的明确include闭包
 
@@ -144,28 +127,11 @@ science step / job|330 / 350分钟
 
 ## 7. 原owner/probe工程边界与静默清理
 
-原owner767a、probe2683仍是数学源。新helper继续186的可逆source-view：在原owner最终清理前插入四组件；仅最终metadata传输/清理尾改为保留本次临时完整summary与owner journal，probe保存完整metadata并把最终删除交给always reader。
-
-原native方向、trial、QR、replay算术没有因190改写；这些内部每次已消费临时payload的原退休规则仍保留。helper/bridge采用新独立source身份与preassembled命名，不偷换旧producer SHA。
-
-本次实际fresh child退出并wait/reap后写native190-child-close.json。必要reader读取actual owner/result/summary.json、actual四component summary及preassembled-probe-status.json；只在原完整必要读回、transport完成、真实child-reaped和owned-quiet观测都具备时允许最终清理。workflow还会再次扫描本请求目录引用，再只删三个本请求named临时树。
-
-raw缺失、metadata超限、child未reap或quiet不明，记录cleanup skipped，不主动删除必要现场；没有raw上传，runner teardown最终回收。摘要cleanup_allowed表示允许条件，不冒后续删除已发生。科学partial/failed与元数据完整是不同责任；只要完整读回且静默，failed science的已消费raw也可清理。
+[Original interface specification, lines 146–154](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request190-preassembled-recorded-final128-interface.md?plain=1#L146-L154).
 
 ## 8. 单份必要读回及未返回范围
 
-reader保原186必要范围并新增本次实现语义字段：
-
-- 当前owner所有实际evaluation/trial、原norm/root统计、所有终态/未访列表；相同完整evaluation才能共享正文，缺键与null通过原key-set分别保。
-- 当前所有四component的实际compile/exit/resource/error/scientific flags、各自完整原scalar report。
-- 每个实际stage/input/output地址、原complete/partial/atomic/query后缀与真实错误；只有选中的非地址原字段全同才共享一份正文。不能凭count猜stage或suffix。
-- 所有成功root/column大表及本次预装配矩阵只完整身份/count；完整原临时报告在Actions读取，主控不声称逐值读了所有矩阵。
-- 新preassembly started/completed、全N形成行数、gram行数、矩阵条目检查、实际map动作、完整C方向残差计数、真实装配时间和原source/schema。
-- 工程stderr/compiler stdout返回必要原错误行、完整file bytes/SHA及真实未返回范围；科学大stdout不作为错误分包转运。
-
-只有一份ASCII JSON，marker为BEGIN_VISIBLE190_NECESSARY_SUMMARY / END_VISIBLE190_NECESSARY_SUMMARY，schema为native-preassembled128-complete-chain-necessary-readback-v1。hard bound仍90000B；实际payload超限/缺项/身份错误就返回明确protocol70与summary_complete=false，不扩大上限或编码拆片。
-
-原 scientific process70、source/IPC错误、资源partial和metadata protocol70分开。没有为了省摘要而少算任何stage、列、root或trial。未来最坏32×10失败记录是否在90K内仍未实测，不作容量保证。
+[Original interface specification, lines 156–169](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request190-preassembled-recorded-final128-interface.md?plain=1#L156-L169).
 
 ## 9. 性能、精度和下一数学责任
 

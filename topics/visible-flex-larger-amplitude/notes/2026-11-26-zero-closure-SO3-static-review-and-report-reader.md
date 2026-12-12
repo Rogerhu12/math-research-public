@@ -4,21 +4,7 @@
 
 ## 1. 本记录精确绑定的完整源码
 
-角色|完整文件|字节数|SHA256
--|-|-:|-
-固定直接参考|`scripts/resume_20261126/so3_axisymmetric_reference.py`|46198|`4e65577dc6b17ff4cd8256583eb9adf8b32d31deb84beb8b7ccc400e626205b3`
-直接完整基底算子|`scripts/resume_20261126/so3_axisymmetric_meridian_operator.py`|38974|`7f26ff35d115d6bfd748a7382e7b3eb159221cd0b12823bee8fa867dee123aaf`
-新完整隐式闭合算子|`scripts/resume_20261126/so3_zero_closure_endpoint_operator.py`|49540|`5b4c3921a0f56a9ac3acc12c03e788b3b648b15817b2e89e155a18feb2b24c46`
-新完整几何接口|`scripts/resume_20261126/so3_zero_closure_geometry.py`|45504|`7698fd89e1b739391e2139c6c88dacd0c3b3d8be614fd65e435508420326b385`
-新完整求解器|`scripts/resume_20261126/fullclosed_zero_closure_so3_qp.py`|53929|`b4d71ade8082d99dfef6eefc0e26aed83eeda507aa2e9656864bf2c596977d4b`
-新启动器|`scripts/resume_20261126/launch_zero_closure_so3_actions.py`|11595|`27414140270a0fb1a9533a21a0bd28a46988c55aecd9952c38e7c05512b64166`
-本记录的新完整纯读取器|`scripts/resume_20261126/read_zero_closure_so3_report.py`|26123|`b25e5a5f370e69fe8164d835a608b1845db926d2488939dc9bafaa3bba0a6857`
-
-直接基底的科学定义仍是它自己的 `hΔ` 完整定义；零闭合算子通过明确的 `base_complete_model` 保存该真实来源，另立自己的新场与完整源身份。没有把旧算子的 source 标签贴在新函数上。读取器由完整 `read_axisymmetric_so3_report.py`（16133 字节，`0c44ed4962fa6812f91c888d869d50ab089a70438fc933d0fc5589a53a23700c`）作纯源码派生；旧文件未改。
-
-本修订接入实际导入失败后的最小来源修复。[03 实际分卷](2026-11-26-public-actions-45811843606-1-part-001.md) 中，旧 `e3fb...` 准备在 5.938221273 秒以 exit 1 返回，未产生 reference/report；实际 traceback 随后的纯日志读取确认，它在加载未使用的 `hold` 模块时遇到 `ModuleNotFoundError: No module named 'parallel_20261117_profile'`。新 `4e65...` 继续核全部 7 个依赖路径与 SHA，只执行 4 个确实消费的模块；`FullHold` 仍按原真实路径自行加载 integer，并核 hold 文件身份。没有更改 scalar 定义或科学求值函数。
-
-本修订的 zero endpoint 与 geometry 两完整文件逐字未变；driver/launcher 只更新完整来源常数。新读取器也只把旧 `6666...` 的 driver pin 改为 `b4d7...`，与旧 `ef042...` 全部函数/类的 AST 相同。旧锁定稿及旧来源未被修改。实际后继准备/根/方向是否成功，仍须读取公开运行的独立返回。
+[Original interface specification, lines 6–22](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-26-zero-closure-SO3-static-review-and-report-reader.md?plain=1#L6-L22).
 
 ## 2. 实际静态审查范围
 
@@ -65,24 +51,7 @@ $$
 
 ## 5. 新纯读取器的合同
 
-读取器只使用 stdlib；绑定完整 driver SHA，再从其字面 `SOURCE_PINS` 核每一实际完整源与报告角色。它逐层核对 zero model、`base_complete_model`、完整 axisymmetric reference 的 canonical identity 和固定 g；不通过改 schema、改标签或只取某个旧函数名来接父报告。
-
-它保留每个 metric/restoration 方向的真实阻尼、QP 状态与 advances、末面 Pg/tolerance、工作行数与缓存成本、slack 与真实非线性违反值、已接受 bundle、所有原 trial。新增每个 trial 的真实 statistics、domain、完整 geometry 和 root 读数，避免把未作的检查填成通过。
-
-根诊断分为三个清楚的范围：当前字段对应的 literal 全量点与当前 cache；全部尝试字段累计的成功根/逆图范围；全部尝试累计的调用与失败次数。`current_all_grid_angle_roots_available` 只表示数值 cache 存在，不表示连续角度分支存在。base 共享计数的 scope 原样输出。
-
-完整预算和初始失败均可读取。若 `complete=True`，须有末场 statistics、末场几何、完整方向计数和真实端点 metadata；`--verify-final-bundle` 还逐字核 runner 上实际末 bundle SHA。初始失败不能同时携带“已完成”或末 bundle。只有同一报告中新初值到新末值的同 p/epsilon/scale/normalization Phi 才相减。
-
-用法为：
-
-```text
-python read_zero_closure_so3_report.py --repo REPO \
-  --report WORK/FRESH_ZERO_RUN/report.json \
-  --output WORK/FRESH_ZERO_RUN/actual-readout.json \
-  --verify-final-bundle
-```
-
-输出必须是新文件。读取器不会创建科学数组、重算 F/J、补跑方向或补做根验证。未返回的真实方向、初始根失败及迭代预算到限都不成为成功。
+[Original interface specification, lines 67–86](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-26-zero-closure-SO3-static-review-and-report-reader.md?plain=1#L67-L86).
 
 ## 6. 实际检查与尚未支付的责任
 

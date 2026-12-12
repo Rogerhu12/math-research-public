@@ -39,24 +39,7 @@ R446文件21458 B／96d5775cc6aaf0c5a5ad1b0be3d55b27b1975690fd4c56ca651f70438f78
 
 ## 3. 活动科学来源逐字保持
 
-以下四件是当前215真正调用的冻结204活动来源，不是改名复制的新变体：
-
-角色|basename|SHA256
--|-|-
-stage translation unit|geometry_20261116_native_simd_stats_qualified_stage128.cpp|eca87efc267d692e401d2ed49904d3d8e73cc16cad12eb3ae24042328f81025e
-component launcher|geometry_20261116_native_simd_stats_qualified_final128.py|e5c85e6bf5e864de39b0675f997c716466ead0dd158a6c22b73c714257e7433f
-same-job helper|geometry_20261116_native_simd_stats_qualified_final128_same_job.py|8855ef79037bf552f44bd926e92ff5b2874fa17e8e35e1773c6344b71fd2c37c
-Node bridge|geometry_20261116_native_simd_stats_qualified_final128_bridge.mjs|718f1c475b4722eaddeae9eb5bf610c438f2a0c221a7e26e10850fbf00126471
-
-完整request仍保f82三调用限定header、R445单Stats类型限定stage、R405／R414全部bit与SIMD核，以及原noJ／root／QR／RK／boundary／endpoint／audit源。没有改名义L与原C关系、没有三角恒等式替代literal表、没有删224列或两mean、没有改原误差／finite失败路径。
-
-原stage／component／samejob科学schema保持：
-
-- native-persistent128-complete-simd-dyadic-recorded-stage-maps-v1；
-- native-persistent128-simd-digit-stats-qualified-final-components-launch-v1；
-- native-persistent128-simd-digit-stats-qualified-same-job-final-components-procedure-v1。
-
-原helper的native204事件、native204-child-close.json以及native-simd_stats_qualified_digit-final128-owned-work内部目录名是冻结producer协议。它们在215本job原样生成；实际GITHUB_RUN_ID／GITHUB_SHA取215job，不能把名字中的204当成旧run。新workflow自身的request／capacity／restoration／cleanup事件使用native215；两种来源有明确分界。
+[Original interface specification, lines 41–60](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request215-shared-necessary-metadata-interface.md?plain=1#L41-L60).
 
 ## 4. 新reader的实际CLI、输入与返回
 
@@ -135,21 +118,7 @@ post_owner_component_lifecycle.actual_packet_binding|owner.original_selected_fie
 
 ## 7. 新request／workflow身份与三个独占目录
 
-当前request schema为public-native-persistent128-shared-metadata-final-components-request-v1，number215，lanes仅nativesimdsharedmetadatafinal128。触发文件为computations/public-native-simd-shared-metadata-final128-request.json；独立workflow／concurrency名均为visible-larger-public-native-simd-shared-metadata-final128。
-
-三个RUNNER_TEMP子目录：
-
-用途|新basename
--|-
-VISIBLE_OUT|visible-native-simd-shared-metadata-final215
-VISIBLE_PARENT91|actual91-shared-metadata-final215-parent
-原78source恢复树|native-simd-shared-metadata-final215-public-original-source
-
-活动helper仍把本次原科学工作放在VISIBLE_OUT/native-simd_stats_qualified_digit-final128-owned-work；probe放native-work；close在VISIBLE_OUT/native204-child-close.json。此处同一个新VISIBLE_OUT的父子路径由原helper构造，不指向旧204目录。
-
-Bind步骤明确95个basename集合与每个完整SHA，原94一项不删；原Python编译／Node syntax步骤仍只在Actions依原workflow运行，不增本地验证或独立科学门。原78source与两个ready输入仍沿既定临时恢复，实际checkout不因恢复旧输入改变。
-
-report job只消费本次necessary step的单body、bytes、SHA，核新schema与90000；原compute_result另字段保留，不以report success改写compute science或readback状态。
+[Original interface specification, lines 137–153](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request215-shared-necessary-metadata-interface.md?plain=1#L137-L153).
 
 ## 8. 科学调用与原预算不变
 
@@ -196,17 +165,7 @@ science step／job上限|330／350 min
 
 ## 9. quiet、清理与超限
 
-原samejob helper不由本次改写，它仍完成自身owned子进程wait/reap，保存native204-child-close；always reader在它结束后运行。reader的cleanup_allowed先按原summary_complete与owned_quiet形成，之后才作固定表示共享，故新表示不放宽quiet或complete条件。
-
-workflow清理仍同时要求：
-
-1. 当前215必要schema、summary_complete=true、transport_complete=true、cleanup_allowed=true；
-2. 冻结helper实际child-close里的child_reaped=true；
-3. 三个本次215目录的同用户process扫描没有仍存／不可读的匹配者。
-
-无完整readback／无close／非quiet或未知匹配者即明确skip；不主动删除，runner最终回收与raw上传分别表述。same-uid只读actual91 archive目录权限恢复函数原样，禁symlink／越出RUNNER_TEMP。没有操作其他请求目录。
-
-90000 B硬限制、两次最终framing判定、真实70、attempted bytes／SHA和错误体保持。新函数不会因为快到上限选择删科学字段。若仍超限，只返回同样明确失败，不再编码、拆包或改摘要容量。每次既有16KB工程错误选择也不扩大。
+[Original interface specification, lines 198–210](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request215-shared-necessary-metadata-interface.md?plain=1#L198-L210).
 
 ## 10. 差异与本次已做工作
 

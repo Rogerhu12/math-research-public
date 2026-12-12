@@ -42,25 +42,7 @@ source生成只写以下六个真正新basename到原comp。它们的全文由pl
 
 ## 3. schema 与来源环境
 
-合同层|当前准确值
--|-
-request number|228
-request schema|thirty_nine-real-pair-semantic-relation-continuation-request-v1
-recipe schema|actual98-thirty-nine-model-and-FD-semantic-relation-recipe-v1
-generator schema|request228-original206-explicit-semantic-relation-source-views-v1
-plan schema|request228-original206-necessary-semantic-relation-source-plan-v1
-worker schema|thirty_nine-real-pair-semantic-relation-batches-v1
-helper schema|actual98-thirty-nine-semantic-relation-necessary-source-and-scalar-support-v1
-新关系模块schema|R533-complete39-lossless-necessary-semantic-relations-v1
-新关系whole-chain format|R533-one-complete39-necessary-whole-chain-v1
-保原表示时的whole-chain format|request223-one-necessary-whole-chain-contexts-v1
-科学/owner前缀|RUNNER_TEMP/visible-thirty-nine-228-
-rules目录|RUNNER_TEMP/visible-thirty-nine-228-rules
-来源回执目录|RUNNER_TEMP/visible-source-views-thirty-nine-228
-
-两个whole-chain format都合法。原f793的format字符串带223，本次保其真实源码；若新关系没有使整个对象严格缩小就保这份原格式。body内request=228、当前run/source/源SHA仍来自本次真实调用，不由format标签推旧223执行。不存在为了“格式必须更新”删值或拒绝原合法表示的条件。
-
-GITHUB_WORKSPACE始终是真正当前checkout。COMP=GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations。生成器__file__.parent必须等于真实COMP，request也必须在这个目录；没有新私有源码目录或伪造恢复root。VISIBLE_COMPUTATIONS由PYPINS写入GITHUB_ENV给后续实际命令。原大科学source恢复仍沿exact_20261114_public_resume.py自己的原source目录、原3b8 rules和既有输入合同。
+[Original interface specification, lines 44–64](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request228-complete39-lossless-semantic-relations-interface.md?plain=1#L44-L64).
 
 ## 4. 明确执行入口和依赖顺序
 
@@ -81,9 +63,7 @@ python -u "$COMP/root_20261116_thirty_nine_semantic_relation_source_views.py" \
 
 ### 4.2 原来源、参数和正常语法绑定
 
-workflow在6件真实生成后核当前recipe119pins、当前worker、plan及source receipt、原191/200/206/213/223全部保留来源。加入actual223旧recipe的完整bytes/SHA比对和各原数学字段等值比较；旧四级比较仍保。检查的是声明的来源合同，不做科学对拍。
-
-原model_flags、query_specs、完整query endpoint、原父三件、gap condensation、完整B支持、domain/FD/producer入口与原parameter_sha256均逐字段保。原正常Actions Python AST检查仍在；本件作者侧只作文本和身份处理，没有local AST/import/compile或fixture。
+[Original interface specification, lines 83–87](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request228-complete39-lossless-semantic-relations-interface.md?plain=1#L83-L87).
 
 ### 4.3 原完整科学调用
 
@@ -180,15 +160,7 @@ transport_breakdown返回10个固定根角色中实际存在者、25个固定sca
 
 ## 8. 进程和清理的精确责任
 
-owner在真正worker恢复/科学之前登记，绑定本次request/worker/helper的SHA与run/attempt/source、boot id、pid/pgid/sid/start_ticks；不读token环境作为科学数据。原子model/FD子进程继承该session，各真实pid/start记录保留。
-
-always仅能对原明确own组按原15秒SIGTERM和5秒SIGKILL等待处理；每次signal前仍核真实start anchor和成员身份。未知所有权、PID复用、必要stat不可读、缺记录或可疑范围保持unknown/partial，禁止任意signal、可变读取和删除。worker正常同步退出与always后的fresh quiet是不同责任，均照原代码。
-
-原大batch退休顺序仍是：原model/FD结束→必要batch记录durable保存→实际eligible pair移动→批大raw和前父退休。最终whole-chain overflow不能复生这些已删文件；只能保存尚在的necessary记录、原错误与当前parent到always或runner销毁。
-
-正常worker在finish_chain发布完整body后可删自己的work。always workflow只有source generation/necessary/rules三个outcome均success，再从真实helper核fresh non-signalling quiet，才逐项删除当前228前缀安全路径。规则结果缺失或异常是否构成原科学未付仍按原body报告，不由step名称补成完成。
-
-本次唯一额外工程修复为cleanup stdin Python在importlib载同目录helper前加入真实COMP到sys.path。原223该支因摘要超限被skip，没有实际import错误证据；这里是已读source明确需要的同目录依赖接线。它不改变helper的owner/PID/source检查、不改权限或科学条件。
+[Original interface specification, lines 182–192](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request228-complete39-lossless-semantic-relations-interface.md?plain=1#L182-L192).
 
 ## 9. 失败阶段如何保留真实范围
 

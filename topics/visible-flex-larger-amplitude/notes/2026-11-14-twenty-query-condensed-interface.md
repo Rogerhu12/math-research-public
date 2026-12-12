@@ -31,43 +31,7 @@ The original real-domain and actual-merit backtracking remains decisive.
 
 ## 2. Independent sources and schemas
 
-All four nineteen-query sources and every earlier mathematical source
-remain unchanged. The new files in `computations/` are:
-
-File|Bytes|SHA256
--|-:|-
-geometry_20261114_twenty_query_domain_operator.py|32067|16157412cbb4af0d01ade0cb3e373413fda175059186ccf17ef3b1d727d27ce1
-geometry_20261114_twenty_query_condensed_warm.py|41368|9d750fcba45624f23dbae19ca44fded0437f1f5dc15943879cbf046064fe22ee
-geometry_20261114_twenty_query_condensed_response.py|2607|6890d58c28ea697bf025de85f0d276e351041ea8928afdb325d1162dadcece17
-geometry_20261114_twenty_query_collocation_observer_warm.py|16712|4b2c875a58c9dfb43581922bfec983188c763b2014fc438cc918b178a50d6a05
-
-The implementation-origin domain is the frozen nineteen-query source,
-SHA 945114799a2cf564c59b463e1429b55119d4ad421bc5f3414c7143333e43d35e.
-The parent warm source is
-63ec6bd0da782933ad01628c686499d6325fa10df2c624f97c6f131a233e8d39.
-The recursive SOURCE_NAMES/FROZEN ledger retains the complete preceding
-sources. The observer pins the new warm SHA, and the FD entry consumes
-the new producer schema and its complete actual source ledger.
-
-The mathematical schema is
-`exact-constraint-twenty-query-condensed-complete-H-warm-v1`.
-The domain schema is
-`captured-twenty-query-original-RMS-and-collocation-midpoint-domain-v1`.
-Output identities name the current twenty-query entry, while the full
-old nineteen-query producer subtree remains verbatim in the parent
-chain. This is an independent implementation; the original module's
-constants are not globally changed to relabel its results.
-
-Seven complete mathematical function ASTs are identical to the frozen
-nineteen-query implementation: query_value, selected_actual_angles,
-evidence, the C projection bridge, the complete-H selection function,
-and the captured linearization constructor and operator. Twelve separate
-observer functions are also identical. The complete domain constructor
-is intentionally changed only in query declarations and local-layout
-assembly/identity; its original midpoint derivative assignments were
-compared by AST and remain identical. Source parsing, literal index
-checks and byte hashing were local; no mathematical source was imported
-or numerically executed locally.
+[Original interface specification, lines 33–71](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-14-twenty-query-condensed-interface.md?plain=1#L33-L71).
 
 ## 3. Typed queries and two different support descriptions
 
@@ -198,29 +162,7 @@ all-row slack and same-objective selection before real backtracking.
 
 ## 6. Exact parent pair and later own-schema continuation
 
-The initial parent is completed request64 run43648987661, source
-d625bb293e07541b4bf717524e14a45392be03aa. Its public directory is
-`notes/public-actions-43648987661-1-condensedqp/`.
-
-Original parent file|Bytes|SHA256
--|-:|-
-nineteen-condensed-warm/warm-001.json.gz|4809173|3b25ea84dfababece99e1dc098d56cdcebd94737e428e509140e818d48e8eb1e
-nineteen-condensed-warm/driver-status.json, original decoded bytes|1798797|037fb9eeaeb196f74976188efb9515736396f2c86a44fde4e93251e92ca01466
-
-The workflow copies the compressed warm bytes exactly. It accepts the
-published status JSON or its gzip alias, decompresses an alias and
-checks the original decoded JSON SHA before writing the parent copy.
-It does not parse and reserialize status to manufacture matching bytes.
-If both aliases are present, their decoded bytes must agree.
-
-A nineteen-query parent must be this exact actual64 pair. A future
-twenty-query parent may be supplied only after an actual completed step,
-with its explicit warm/status SHA pair. The inherited validator retains
-the complete producer/source ledger, frozen scalar identity, field and
-mesh identity, constant-state conditions, status identity and real
-optimization progress checks. The previous nineteen-query producer
-subtree is preserved. An optimization warm remains unaccepted as a
-complete BVP.
+[Original interface specification, lines 200–224](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-14-twenty-query-condensed-interface.md?plain=1#L200-L224).
 
 ## 7. Preserved budgets, observers and original checks
 

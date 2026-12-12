@@ -14,18 +14,7 @@
 
 ## 2. 最终文件与身份
 
-文件|字节数|SHA256
--|-:|-
-`geometry_20261115_small_core_nine_control_carried_radius_recipe.py`|56710|`ed78684f93c76cf1695a3a54f04d28528b5505fccf115b6fd6afddc7a657cd50`
-`root_20261115_small_core_nine_control_carried_radius_scalar_readout.py`|31218|`24c5ff04203965bf49ab3a559eaaaa5b90ecccd16a58cc87eb148676cf885cd2`
-`geometry_20261115_nine_control_carried_radius_temporary_batches.py`|53016|`df856e9ecf9d9bbd52c7c515d75aed0a50efbfd0f54126ec9dd07eed48521209`
-`actual134-final-batch-nine-control-carried-radius-recipe.json`|2407|`494f73d108669feb547e26dabef6c71ef589cfae149611163453a86b98c45151`
-`public-nine-control-carried-radius-request.json`|46066|`a68b9556148dcab3cf03e9a1ced32f31560ed2a7c149ac9bf2569d71347ca376`
-`visible-larger-public-nine-control-carried-radius.yml`|20027|`06ef869693dddcf26819a691a975c2dca767a1ecab054daf8c081d0899e35996`
-
-前三源、recipe、request 位于本课题 `computations/`；workflow 位于仓库 `.github/workflows/`。接口本身不参与科学来源的循环自引用。
-
-独立 push trigger 只认 `topics/visible-flex-larger-amplitude/computations/public-nine-control-carried-radius-request.json`。旧134 workflow、request、三个冻结基线源均不修改，不并行触发旧请求。
+[Original interface specification, lines 16–29](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-nine-control-carried-radius-thirty-two-batch-interface.md?plain=1#L16-L29).
 
 ## 3. 真实首父与短配方
 
@@ -54,42 +43,11 @@
 
 ## 4. Producer：保完整数值主体，仅独立初始化与来源
 
-新 producer 是公开824c文件的完整独立副本。下列六个数值函数正文逐字保留：
-
-`norm`、`full3_trust_direction`、`next_radius`、`full_column_qr_solve`、`curve_frame`、`curved_candidate`。
-
-整个 `for iteration in range(args.candidate_steps)` 方向循环，以及 `original-final-diagnostics` 起的完整 final、except、finally 尾部，也逐字保留。完整文本差异说明每一个替换，未创建数值 fixture。
-
-当前 finite 公式保持完整3×9响应、12×9正则 QR、9×2法向和9×7切向。所有九个控制都保留；没有正规方程、奇值截断或新的最小奇值门。相对坐标仍是 `d=S z, S_j=max(1,abs(p_j))`，最大半径仍为1。法向校正不保证实际完整参数改变量落在预测方向的信赖球内，这一原范围未改变。
-
-新增 `--initial-relative-radius` 是必填字面算法状态。它必须与当前 recipe 的半径具有同一 binary64 word。合法输入范围为有限 `0<=radius<=1`，不把真实零半径修复为正值；若原方向函数随后因零半径而停止，保留原停止责任。此输入身份约束不是新的非线性接受条件。
-
-新 recipe schema 为：
-
-```
-R259-explicit-nine-control-parameters-and-radius-recipe-v1
-```
-
-顶层六个字段严格为 `schema, origin, literal_parameters, algorithm_state, input_sha256, family`。九参数必须有限、顺序完整；来源接受已冻结的旧九 producer 或本新 producer，不能把旧六维来源重标为九维，也不能把来源缺失补成未来成功。
-
-新 status schema 和文件名为：
-
-```
-R259-nine-control-full-three-two-normal-carried-radius-trust-recipe-v1
-nine-control-carried-radius-status.json
-```
-
-原字段增加明确的算法说明：`incoming_actual_final_radius`、`carry_original_final_relative_trust_radius=true`、`radius_reset_at_child_start=false`、`original_eight_direction_numeric_loop_unchanged=true`。完整实际 final 半径仍从原循环真实变量写出；没有另用最后一次接受记录推算半径。
+[Original interface specification, lines 56–83](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-nine-control-carried-radius-thirty-two-batch-interface.md?plain=1#L56-L83).
 
 ## 5. 来源闭包与旧基线职责
 
-原134的85个源码 pin 全部保留；只增加新 producer 和新 wrapper，共87个 `source_sha256`。原两个 workflow support pin 全部保留，再增加新 reader，共3个。科学 family 的冻结 SHA 仍是 `086572f9a9fc172d671f050e9b343b66c4a57c5c88867537a1e8a3daa5ab9629`。
-
-首父原 producer 闭包为26源；当前 producer 闭包为27源，即这26源加本新 producer。首次来源仍明确是824c；后续来源是实际新 status 的本新 producer，使用完整27源身份。原26源无一被移除或修改。
-
-旧824c、旧f57 reader、旧fd5 reset32 wrapper，以及更早b15八批 wrapper 仅按声明保留来源或 hash 基线。新 wrapper 实际执行新 producer 和新 reader；旧 wrapper 的 main 不执行。旧824c作为完整数值文本的来源被 hash，但其 main 不运行。原117/119/121等历史来源保留历史意义，不冒称这次重新计算了它们。
-
-每批仍允许原 zero-added-quadratic 反事实读回。当前真实三个 eta 非零，不能把该反事实改称当前点 eta 为零；反事实异常仍按原 setup 异常处理，不增加新接受门，也不增加旧六维 J 比对调用。
+[Original interface specification, lines 85–93](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-nine-control-carried-radius-thirty-two-batch-interface.md?plain=1#L85-L93).
 
 ## 6. 每批生命周期与完整半径继承
 
@@ -121,17 +79,7 @@ wrapper 不导入科学模型。它只执行固定子进程、读取完整 JSON�
 
 ## 8. 紧凑而完整的读回与90KB责任
 
-reader保留f57的原字段选择、逐方向 trial 列和具名分段机制，仅换实际 producer/schema/status身份并增加上述半径原字段。新主 schema 为：
-
-```
-nine-control-carried-radius-full3-curved-trust-segmented-scalar-readback-no-raw-retention-v1
-```
-
-完整 view schema 为 `nine-control-carried-radius-full3-curved-trust-scalar-view-v1`；方向段 schema 为 `nine-control-carried-radius-complete-direction-scalar-segment-v1`。每份输出的 UTF-8 原 JSON 字节和 SHA 都有责任。stdout prefix 为 `VISIBLE_NINE_CARRIED_RADIUS_`；workflow 不能只保存其 hash 而丢掉原段正文。
-
-每批 primary 与所有方向段直接进入 compute 原日志，并有批次外框。report job只接紧凑 chain，不把32份 primary 合并成巨型 GITHUB_OUTPUT。chain 保留32行、所有真实失败文本、状态、原预算、初末参数/半径、原旗标和未运行后缀。
-
-90000字节仍是硬上限。超限时保留原计数和显式 incomplete/overflow 责任，诚实退出；不删字段、截失败文本、丢后缀或把部分 chain 标成 complete。科学结果和运输失败分开，不能由 cleanup 成功推科学成功。
+[Original interface specification, lines 123–135](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-nine-control-carried-radius-thirty-two-batch-interface.md?plain=1#L123-L135).
 
 ## 9. Actions 实际接线和资源范围
 

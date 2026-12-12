@@ -12,44 +12,11 @@
 
 ## 2. 四件冻结文件
 
-目标路径|字节 / SHA256|Git blob
--|-|-
-computations/root_20261115_read_actual160_native128_necessary.py|77510 / `1536a01102f2c6620adbb43c0b8e1708bd57e194961079f0aa3016a152629c28`|`546459ea55109dc51366e955cebc5d0273964b91`
-computations/public-actual160-native128-necessary-readback-request.json|12054 / `378d9707f46e03d2247eff9294fd3a9b0ae25abd1ea2389c12ba73719fc1fc0c`|`a30871cc96c30da337c43c0d8987ecee72ff3ff7`
-.github/workflows/visible-larger-public-actual160-native128-necessary-readback.yml|8336 / `d6bf649a6e46bdaed4c07a18f7dfaec18fe2f89756ab1b8b6d7ada88ebf46ca6`|`f6f15b5f856c5f28bacb2e047949539782c8bab6`
-notes/2026-11-15-request182-original160-native128-necessary-readback-interface.md|本完整接口|交付回执给出
-
-前序纯日志读回实现为 request176r2，发布 source `48e55d2e0f6f07405c216b5417ef97844654124e`。本次复用其官方 API／HTTPS redirect／只在环境中传递 token／原数值 JSON token 按字面保存的路径，改为真实160 owner 与四组件协议；不是将165结果改标签。
-
-新入口仅标准库：
-
-```text
-python -u root_20261115_read_actual160_native128_necessary.py
-  --request public-actual160-native128-necessary-readback-request.json
-  --code-directory <checkout>/topics/visible-flex-larger-amplitude/computations
-  --out <RUNNER_TEMP>/visible-actual160-necessary-182
-```
+[Original interface specification, lines 14–32](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request182-original160-native128-necessary-readback-interface.md?plain=1#L14-L32).
 
 ## 3. 来源闭合与官方传输
 
-入口固定 repository/run/job/source；先调用官方 run 和 job metadata，要求原 run 已完成、head 等于上述 source、原 job 属于该 run 且结论为 failure。这里 failure 是原工作流事实，不是本读回器新作的数学分类。随后只调用一次原 job logs 端点；若官方返回 HTTPS signed redirect，新请求不携带 bearer token，signed URL 不输出。
-
-新 request 明列八个原小文本，全部从原160 source 亲读并核 SHA。工作流稀疏恢复新 source/request 加这八件；Actions 预检与入口分别核其 bytes/SHA，原七个程序又与原160 request 的 source map 逐项相等。它们只被读作来源证据，不被导入或编译：
-
-原文本|字节 / SHA256
--|-
-`geometry_20261115_native_operator_qualified_v2_final128_same_job.py`|41364 / `024a3c67ada93c908d86c68c4ba0326270d81d314a9c154439f5fc42266b8d2d`
-`geometry_20261115_native_persistent128.py`|43371 / `767a4c4b329779fd200e6ec6f674ab62db9f6a65984628299d1f2241f83dd322`
-`geometry_20261115_native_persistent128_probe.py`|17879 / `2683e8e13a8d73d6c08500e9d3716d5bac5dc2e66648a17c8e1d75d246c62107`
-`geometry_20261115_native128_qualified_json_components_v2.py`|17484 / `5e68f581d75f3a9fe61acadd016f8c7b6f3bcec245fb39b342a3fecdd0b267bf`
-`geometry_20261115_native_operator_final128.py`|21548 / `a2ee773ccc553f8e77567efc1e4f43f7f6aae3ebea6d06833e1f4a4554306fef`
-`geometry_20261115_native_persistent128.cpp`|22364 / `7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd`
-`geometry_20261115_native_trace122_probe.py`|26740 / `05ad668da4bec72cedb0fa2f14d4c59a7ab99a280c47b137c94a5fafcf99105f`
-`public-native-operator-qualified-v2-final128-request.json`|37592 / `cfa6fe343d227a98a3a755263ea7302ad7f3437f71adc82effd5a639d88ee697`
-
-每个官方日志原字节在解析前加入完整 SHA256；统计真实 bytes、物理行数、是否到达 EOF，以及若有 Content-Length 的全字节相等。只在解析视图中去掉每个物理行开头的一个 UTF8 BOM、时间戳和已有 `NATIVE_PERSISTENT128 ` marker。原 SHA 不去 BOM、不改 LF；原 watcher 的 `marker/record` 嵌套对象同样识别。Actions 的青色命令回显不被当作已执行错误文本。
-
-JSON 数值使用原 token 保存。这里仅计算文件身份、JSON索引/计数与相等关系，不把原科学数值转成新浮点结果，不重新求 residual/norm/J/区间/域不等式。
+[Original interface specification, lines 34–53](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request182-original160-native128-necessary-readback-interface.md?plain=1#L34-L53).
 
 ## 4. 原 owner 与完整试步
 
@@ -103,13 +70,7 @@ reader0表示现存原日志到EOF、直接必要协议/来源与owner试步核�
 
 ## 8. 工作流、规则与清理
 
-独立 push trigger 只监听本182 request；独立concurrency不取消原科学。checkout 与 Python action 均沿176的已固定提交，Python3.12.14；只有新metadata源码在 Actions ast.parse，不导入旧science。全job35分钟，扫描step25分钟；因此不会跨原每小时/45分钟规则同步周期。起步亲读双README原字节与固定Git blob（根21bd、题bff），不冒 root 的真实 pull。
-
-仅scan step获得只读 actions token；contents/actions权限均read。不使用 artifact、Release或新增原始数据Git提交。官方原日志从未落盘。新小结果只写独占 `RUNNER_TEMP/visible-actual160-necessary-182`。
-
-always步骤只读取这份≤90KB summary；如果相同 bytes/SHA 的 stdout marker已存在，不重复全文。清理只在原读回step与retained读回step均success、summary的readback/transport flags都真、stdout marker与实际summary字节相等时删除该唯一目录。没有原科学子程；同步step结束即本reader已join。任何失败、未读或超限范围不被主动删除为成功，临时文件随runner销毁。
-
-本地本次仅源码读取/文本编辑/哈希/原JSON元数据查看，未运行 Python AST、import、编译、科学函数或额外fixture。r2标准库编译仍只在公开Actions执行；本接口没有运行新增Python定义，也没有假称r2实际输出已缩到90KB。原首次182实际身份和这次表示修订见下一节。
+[Original interface specification, lines 105–113](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request182-original160-native128-necessary-readback-interface.md?plain=1#L105-L113).
 
 ## 9. 首次182的真实体积失败与r2最小表示修订
 

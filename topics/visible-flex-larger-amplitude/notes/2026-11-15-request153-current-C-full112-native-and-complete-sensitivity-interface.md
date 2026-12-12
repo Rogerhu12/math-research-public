@@ -67,21 +67,7 @@ R331-current-C-zero-seed-general-Robin-and-complete-sensitivity.md|24156|044ae2a
 
 ## 3. 原输入、模型身份及实际来源
 
-三原始数学输入只恢复一次，逐字取自原历史公开提交8bd267107cc8710d371f3b62c02986655ac965b0：
-
-角色|临时 basename|字节|SHA256
--|-|-:|-
-config|tail-config.json|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5
-calibration_ledger|ledger-ready.json|109004|563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6
-stored_reference|stored-ready.json|29774|c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d
-
-其确切仓库路径、Git blob（适用时）、历史提交和角色保存在 public-current-C-full112-native-request.json，恢复后文件只在本请求自有 RUNNER_TEMP 目录。没有把旧ready包中的原逐点表、48步 selector 或旧 graph 当作新模型 C 的连续几何。
-
-模型 schema 固定为 R286-original-stored-continuous-model-convention-C-v1。C 生产器仍是 f12f7470… v3，全部160×9原片及六个 A、B、sqrtE_A、sqrtE_B、w_A、w_B primitive 保留。深端 n≥160 原准确根族及其包围保留；没有选择并认证一个可计算单根族，也没有引入 R26 的另一个数值对象。
-
-原查询文件 original-stored-continuous-E144-queries.json 仍先处理 config 的原 binary64 cut=0.3闭点，再处理整个自然径向域。没有把 cut 重归一到名义值或用某个 Rout 中点。真实 natural Rout、源片、闭点覆盖、全部未付叶与未访后缀由本次实际结果决定。
-
-f12f 的预算仍显式3600秒，区别于首次148上游1800秒；该公开资源变更沿156已声明版本。precision256、全部积分/工作宽度/细分/面板约束及原目标表达不改。查询达到工作宽度与闭覆盖有效性是不同字段；粗而有效的包含不因工作宽度不足变成几何失败。
+[Original interface specification, lines 69–85](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request153-current-C-full112-native-and-complete-sensitivity-interface.md?plain=1#L69-L85).
 
 ## 4. 精确包围、数值代表与不能合并的责任
 
@@ -244,29 +230,11 @@ launcher用独占新进程组启动client，worker和同步QR子程继承它。�
 
 ## 12. 完整读回、90KB分段与坏文件责任
 
-原C标量、独立cut两jet、全部deep112原行三块沿已有156接线保留。原156独立cut-DN第四步在153中换成sampler/native这条新第四族，不能把它们的schema混用。原C生产器、cut读出及deep source都未因本请求改数学。
-
-新reader只用标准库读取实际文件、JSON、原行与字节SHA；不重新算norm、积分、J、原BVP或线性作用。每个实际非线性iteration输出完整原baseline和全部原trial记录，保接受/拒绝/guard/真实norm及所有原字段。若终止时最终native JSON不存在或未解析，已有trace/trials JSONL逐原行仍读出；未完尾行或坏文件保完整原字节和明确unparsed记录，不猜其未返回科学值。
-
-每块上限90000B是传输分段界。若一个完整JSON超过界，reader按原成员路径递归分段：对象/数组保类型、全部成员数、原canonical字节/SHA、每个完整成员；超大单标量按其完整canonical JSON字节分段。**没有用hash替换超限记录后丢弃原内容**。原完整索引本身超界也同法输出；GITHUB_OUTPUT只放一个短primary，指向原完整索引的分段范围和SHA，不把大段拼回小primary。
-
-Python launcher/client、Node worker和每个linear子程的stdout/stderr全部按12000原字节分段。段内容以UTF-8 surrogateescape编码到JSON，记录原offset、bytes、SHA及完整原文件身份；按顺序重编码并拼接可恢复每个原字节，不只保尾部。分段跨UTF-8字符也由surrogateescape保字节。坏JSON与坏JSONL行沿同协议保全。实际stdout中BEGIN/END/bytes/SHA都由对应reader产生，root以后读取所有段，不能只看最后primary。
-
-大factor、snapshot/J和科学数组不序列化到日志；读回逐原descriptor完整hash核到实际文件。全部输出manifest、原输入数组、方向全行账、每RHS数值最大残差、完整factor metadata身份与已付/未付节点保留。338×112响应JSON、全577checkpoint/state及负零关联按实际文件完整读并给身份，不宣称未导出的字段被审过。
-
-sampler的112 general_far_row原小行另逐完整行打印，包含实际物理两坐标和误差，便于后续使用真实边界读数。保原geometry是否ready，不能因行数112就假定field采样完成。
-
-如果读取失败，reader保原错误、能读的所有原包和不可解析字节；这种读回错误不转成native科学接受/拒绝。Actions report允许正常primary或完整索引已分段的schema，依原bytes/SHA重印，不重科学。
+[Original interface specification, lines 246–260](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request153-current-C-full112-native-and-complete-sensitivity-interface.md?plain=1#L246-L260).
 
 ## 13. 规则、发布、清理与失败语义
 
-唯一触发文件是 computations/public-current-C-full112-native-request.json；工作流是 .github/workflows/visible-larger-public-current-C-full112-native.yml，独立concurrency不取消已运行计算。没有手工伪造未来run/artifact/result SHA。
-
-根README基线21bd547f56590b7f2dd279d0297efb289a9b2783，题README基线bff8aea253a9e6a7a4fac28d810ac454c5499fec。冻结rules runner3b8b6dd5…包裹C、deep、sampling和native，2700秒规则同步范围保持。GitHub token只交规则父进程/原恢复阶段，bootstrap进入科学child前移除GH_TOKEN/GITHUB_TOKEN/MR_TOKEN，launcher与同步QR再移除一次；worker协议不携带凭证。
-
-所有readout使用always()。清理最后运行，只删本请求BASE并确认其严格位于RUNNER_TEMP、非symlink、非父目录，且实际native组已停止。成功与失败均读回后清理；无upload-artifact、Release或raw Git发布。科学输出可由已提交源/全部参数/run/输出SHA重算，按规则15保留这份来源与紧凑结论。
-
-C不完整、deep不完整、sampler未付、native原guard/line-search失败、QR实际失败、敏感度失败、audit失败、资源停止、reader失败和规则同步失败各用原阶段字段表达，不能互相换标签。原source resultSHA只在运行时计算后向下传递；过去139/143/144/148/156等结果仅说明动机，不作为本次缺失包的替补。
+[Original interface specification, lines 262–270](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request153-current-C-full112-native-and-complete-sensitivity-interface.md?plain=1#L262-L270).
 
 ## 14. 发布件与本次后续
 

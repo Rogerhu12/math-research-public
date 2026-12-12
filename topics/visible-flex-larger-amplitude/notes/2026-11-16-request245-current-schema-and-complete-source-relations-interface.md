@@ -216,26 +216,7 @@ request245_complete_generation_transport_relationship事件分别记录原whole/
 
 ## 9. 必要scope、frame、marker与返回码
 
-原所有C/cut/factory/deep/sampler/BVP/rules/closed/refinement/evidence/display scope保持；本件新metadata层如下。BEGIN/END表示一对完整literal marker。
-
-scope|实际caller|当前frame
--|-|-
-完整13层generation|root_20261116_request245_sampling_refinement_composition.py generation-readback|BEGIN/END_REQUEST245_COMPLETE_SOURCE_GENERATION_NECESSARY
-source composition关系|同composer readback，原R544关系|BEGIN/END_REQUEST245_SOURCE_COMPOSITION_NECESSARY
-原主refinement必要|root_20261116_request245_refinement_necessary.py readback|BEGIN/END_REQUEST245_REFINEMENT_NECESSARY
-唯一起点/真实source副本|root_20261116_request245_actual_source_entry.py readback|BEGIN/END_REQUEST245_ACTUAL_SOURCE_BINDING_NECESSARY
-same-C来源组合|root_20261116_request245_same_C_composition.py readback|BEGIN/END_REQUEST245_SAME_C_SOURCE_COMPOSITION_NECESSARY
-same-C完整8角色|root_20261116_request245_same_C_necessary.py|BEGIN/END_REQUEST245_SAME_C_COMPLETE_NECESSARY
-
-generation summary为source-generation245-readback/summary.json，marker为同目录readback-complete.json，schema是request245-current-C-actual-source-composition-v1-generation-readback-complete-v1。entry必要marker为request245-source-binding-readback-complete.json，schema为request245-current-C-source-binding-entry-v1-readback-complete-v1。same-C marker为same-C245-readback/readback-complete.json，schema为request245-complete-same-C-consumer-readback-marker-v1。
-
-generation完整单body仍限90000。实际最终body超限时返回70，不打印body、不拆分、不写complete marker；未超限但原read_errors或各层errors存在时返回2且不建marker。科学生成本身失败可以有完整必要读取：成功读完一个真实失败结果不被错误地设成科学成功门。最外层report复述同一精确body/bytes/SHA，不另生成摘要，保顶层complete_necessary_readback/source_generation_completed分责。
-
-source composition仍沿原R544完整具名关系；source generation的新表示并不替代composition，也不移除原九scope。其他原数学scope的非zero/70由各自原reader控制，不能概称每条异常都返回70。
-
-same-C readerCLI仍含--request、--request-sha256、--base、--computations、--prepare-outcome、--first-outcome、--successors-outcome。八stage为head_recompute、level0_metric、level0_measure、level1_metric、level1_measure、level2_metric、level2_measure、compare。每个独立数学body依原scope返回，不把一个大body拆成多段。whole orchestration保完整来源、原错误、未起、clock和所有ownership。
-
-首BVP必要reader仍为root_20261116_current_C_parallel234_first_reader.py，31353/5c819dc7e22716862f24b5c5bd14f233fb36e0daa0224f647330686b21d4e982，schema仍R557-actual202-two-worker-complete-ten-two-phase-necessary-readback-v1。其BASE reader与R55714KB scope helper保持原字节。当前metadata caller号245不改这条既有科学必要协议。
+[Original interface specification, lines 218–239](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request245-current-schema-and-complete-source-relations-interface.md?plain=1#L218-L239).
 
 ## 10. 两worker成功、未提交与owned范围
 
@@ -249,13 +230,7 @@ R557原24列task表、失败/未commit/未reap/unknown完整metadata及原point_
 
 ## 11. 正常与失败清理
 
-正式workflow先完成generation必要scope，再通过公开entry.guard-cleanup。它真实核当前generation marker、source/request/body身份，然后调用当前same-C composer的cleanup护栏；随后当前entry的source marker和原refinement reader九scope/outcome/quiet条件继续执行。九原scope为C、cut、construction、far、BVP、rules、closed、refinement、composition。
-
-source generation完成与必要读取完成是两件事；必要读取完成与owned quiet也是两件事。本件不允许由任一count或metadata flag推导活跃科学进程已静止。原PID/startticks、确认own/suspected-own、unknown、信号和完整原树观察仍按原owner判断；疑似own不可读或未reap继续禁止读删。
-
-初始化失败时，entry已有真实namespace-start/result/error则只按实际读回；未形成当前env/inner不能伪造SHA。生成中断时保实际current-generation、原generator/engine错误、所有声明输出地址；新formatter若无法识别metadata形状整体literal保留。超90K、缺任何原marker或无法证quiet都保原cleanup skip，实际generated cleanup未调用与raw_deleted=false必须据事实返回。
-
-R556内部spool退休与namespace清理不同。只有真实最终cleanup事件才能说明现场删除；源码条件和report绿灯都不能代替这一事件。根15仍禁止把大科学raw/necessary body存公开Git或另建编码证据包。
+[Original interface specification, lines 251–259](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request245-current-schema-and-complete-source-relations-interface.md?plain=1#L251-L259).
 
 ## 12. 发表、差异、容量和实际待付
 

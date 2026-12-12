@@ -96,31 +96,11 @@ R273 L2、gradient、exact 线性缺陷以及额外单行 ULP 报告均不是新
 
 ## 6. 新 snapshot 与方向 schema
 
-每次真正进入 correction 的 iteration 单独目录保存：
-
-- snapshot result：`noj-primal-current-native576-withJ-snapshot-result-v1`。
-- context：`noj-primal-current-native576-current-point-context-v1`。
-- array manifest：`noj-primal-current-native576-snapshot-arrays-v1`。
-- current model binding：`noj-primal-current-native576-complete-linear-system-binding-v1`。
-- QR result：`complete-native-noj-primal-current576-damped-square-root-direction-v1`。
-- δ checkpoint：`complete-native-noj-primal-current576-damped-direction-v1`。
-- QR array manifest：`complete-native-noj-primal-current576-damped-direction-arrays-v1`。
-
-snapshot 保存上述 9 原阵加当轮完整 `[576,224,224] stage-jacobians`，原 9 项 physical `rawNode=[0,72,144,216,288,360,432,504,576]`、576 stage profiles/ports/mu、graphs/gains/far、当前 norm/minA/minD 和全部原返回 meanHeight/guard scalar。minA/minD 的真实 NaN/±Infinity 数值记录不额外成为 finite 门；当前完成 norm 与输入求解数组仍须符合既有有限契约。
-
-`primal-flow-installation.json` 以原 bytes 复制到每轮 snapshot 根，receipt 仅是相对 `{file,bytes,sha256}`。因此 child 不借父目录逃逸，也不重新安装流。context 明确 `original_evaluate_and_flow_source_not_instrumented=false`、`original_evaluate_source_not_instrumented=true`、`same_original_noJ_primal_contract=true`。
-
-首轮 base raw 必须为真实失败61的 b34…，后轮只绑定其本轮实际状态。每个方向返回前后都核当前 states/target/σ raw 和原数学对象及新 flow 引用未变。不存在把父 norm 或父 J 作为新缓存的分支。
+[Original interface specification, lines 98–114](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-noJ-primal-current576-native-continuation-interface.md?plain=1#L98-L114).
 
 ## 7. 完成范围、失败保全与资源
 
-这次入口执行完整原循环，没有一轮后计划 STOP。仅真正原 TailClient 完整响应返回、worker 正常退出且无实际错误时，顶层 `native_accepted=true`。这仍不是完整 prefix 联解接受、同 g 精化完成或闭曲面几何通过，`task_completed` 保持 false。
-
-最终 endpoint sensitivity/heightJetJacobian/audit 仍是原函数与原方程，不用 eta 正则化。它们可使用新 primal-matched flow 形成的 tangent；这是新实现身份的真实范围。源码中 audit 不再调用第二次 native solve，heightJetJacobian/actualSlopeJacobian 也不调用 core nonlinear correction；所以当前单协议请求 `native_call=1` 合同准确。如果最终这些原阶段失败，原 worker catch/trace/last progress 和 launcher 原响应留存，不把之前下降或小 residual 误报完整成功。
-
-每次进入 correction 的 freshwithJ 完整快照和 QR 输出均保留在 `iteration-NNN/snapshot/large-arrays`、`iteration-NNN/qr/large-arrays`，artifact-only。这里不声称每次内部 withJ 调用都导出一份；例如已达容差的最终 evaluate 不进入 correction。每个 noJ 试探沿原 retainTrial/trace/progress 保存，未新增全 noJ residual 阵观察器，不能把未导出的逐试探数组冒作已核。
-
-保留原 32 轮上限。单请求各轮完整 J/factor/ledger 会占大量空间，工作流须保原 32GiB 级资源规划及实际 df/RSS/elapsed。资源失败保留 partial，不截断模式、stage 或原迭代数来冒科学成功。这是本单请求的预算，不能外推为 19 个 live fullDN 请求的总预算。
+[Original interface specification, lines 116–124](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-noJ-primal-current576-native-continuation-interface.md?plain=1#L116-L124).
 
 ## 8. 本地静态检查与相对 61 的差异
 

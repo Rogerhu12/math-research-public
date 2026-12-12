@@ -20,26 +20,7 @@
 
 ## 2. 冻结文件与独立身份
 
-五件运行/参数文件如下。前三件和request位于`topics/visible-flex-larger-amplitude/computations/`，workflow位于`.github/workflows/`。完整blob仅保存小源码/参数文本，不含原数组或新科学结果。
-
-文件|字节|SHA256|Git blob
--|-:|-|-
-geometry_20261115_R354_thirty_seven_literal_endpoint_capture.py|24543|74fc383db1b00c564ccab9709b1de5f500674914a5efef83997960c867950c4c|6490fab8afd4d903b9e678d0ca4d2e1544f2206d
-exact_20261115_R354_thirty_seven_endpoint_remainder.py|75046|84af1e250b8a52d9b1691dd5dbeea4ff674ee79949fd72737e16c3f1b2fa018a|4b1a7507b591ebd6fe378b8e3b64f3302051d48c
-geometry_20261115_R354_thirty_seven_same_job.py|23697|46f85ccec569533d8d7652d94b059dc9c8d49e926408f68dd131002ef5c71cbd|ae85013ee007cda390c04ad2ad5b9b20831cc625
-public-thirty-seven-R354-reference-diagnostic-request.json|30406|4206610b365bd01e1ce2833c3cc78f3c4dd7ad15725b45db1486dc6c4d81f8cd|56061593310ab3f05d298501523c4e603c59f682
-visible-larger-public-thirty-seven-R354-reference.yml|9856|2334bce68a2f0e926e57eb86c6a1bd123bd2ce0e9b0d9a82bf196f314408c521|135fa63d812b9f22c2b7e0c05a79145a464f3c9d
-
-本接口目标路径为`notes/2026-11-15-request170-complete-R354-endpoint-reference-interface.md`。源文件、参数和接口是可复现定义；完整diff只供对已发表166的源码差异读回，不另作为科学门。
-
-新schema分别为：
-
-- 观察：`R354-original37-endpoint-literal-cache-capture-v1`。
-- 新科学结果：`R354-original37-finite-endpoint-and-Hermite-enclosures-v1`。
-- 同job编排：`actual98-original37-one-model-FD-then-R354-reference-diagnostic-v1`。
-- 独立请求：`actual98-original37-R354-reference-post-model-request-v1`。
-
-没有把新来源改称166。原37 producer/observer/FD及完整原模型schema保留自己的实际身份。
+[Original interface specification, lines 22–43](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request170-complete-R354-endpoint-reference-interface.md?plain=1#L22-L43).
 
 ## 3. 全来源和真正父输入
 
@@ -205,18 +186,7 @@ Arb工作精度384bits，仅用于准确有理π角的sin/cos。取其严格lowe
 
 ## 10. 停止、输出和清理
 
-`scientific_completed`只表示本次声明的独立计算序列全部访问完，不表示域界、IEEE执行或native成功。结果另列全部准确Hermite界是否可用。
-
-- 原输入/源码/程序异常：consumer exit2，完整exception/traceback保留。
-- wall或ledger cap：exit3、resource_partial=true，保已完成前缀及未付后缀。
-- 所有计算访问完但准确域/参考界仍未决：scientific_completed=true，exit3；这不是原模型数学失败。
-- 全部声明准确参考Hermite界可用：exit0；原IEEE闭段、query角域/native/fullDN flags仍按未付保持false。
-
-`result.json`保存完整标量、元数据、所有未决/未访scope，`summary.json`保存有界主读数与真实原件SHA。完整453向量及每角多项式/二阶表在临时ledger，不冒已全部公开。同job always readback读取原主结果、诊断result/summary、capture全部实际控制/端点来源、原rule-runner结果及每个异常child日志。错误字节沿冻结155 helper的12000-byte surrogateescape/ASCII双层JSON传输，无70KB尾截断。
-
-只有实际`complete_readback.outcome == success`才执行workflow清理；runtime还要求自己的readback-complete原记录。若读回解析、超时或中断，未读数据保留到runner自然销毁，明确不能据此宣称完整读回。SIGKILL、平台中止或硬资源故障不被伪装成某个准确域反证。
-
-输出仅脚本、参数、run/source、输入/输出SHA和紧凑结论。科学raw不进Git/Release/artifact，且没有未来170 run/result/accepted身份写入本包。
+[Original interface specification, lines 207–220](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request170-complete-R354-endpoint-reference-interface.md?plain=1#L207-L220).
 
 ## 11. Actions入口和差异范围
 

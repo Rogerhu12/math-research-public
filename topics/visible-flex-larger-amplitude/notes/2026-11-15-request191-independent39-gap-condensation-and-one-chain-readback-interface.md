@@ -12,33 +12,7 @@ R361 已记录 actual171 最后六个38阶段的最近拒绝均指向未选 RIGH
 
 ## 2. 冻结文件与完整来源数
 
-下表文件除workflow外均放 `topics/visible-flex-larger-amplitude/computations/`；workflow放 `.github/workflows/`。本接口放 `notes/2026-11-15-request191-independent39-gap-condensation-and-one-chain-readback-interface.md`。
-
-文件|bytes|SHA256
--|-:|-
-`geometry_20261115_thirty_nine_query_domain_operator.py`|38705|`0dc60f8a43da0eed700e9e70235759b42890c038121c1f5a973fc6a417bf038d`
-`geometry_20261115_thirty_nine_query_condensed_warm.py`|50914|`568d1f22ef9de4fe31d1a9e570ed66b3b91fb51525fc5dd5eb27f99c4901d3a9`
-`geometry_20261115_thirty_nine_query_condensed_response.py`|2622|`fc92e7d900b0ccc24f6d6a162443112122f0e724c1e6b235914d23c593b4754c`
-`geometry_20261115_thirty_nine_query_collocation_observer_warm.py`|16732|`59fa547d08f01f43b9000f8f58bb2c3eb03cc06a3a6f92dbeeedf728b08b19ea`
-`root_20261115_noncontiguous_local_qp_condensation.py`|13361|`b7a5f7e6d699a2ed9c9d4068c3f831d633b76a1df457630ca536fd5207186ce4`
-`root_20261115_thirty_nine_temporary_readout.py`|52090|`f10cb06439daef0be952a465bf75790703265bd6565f39274d7fea8ce94fc4b1`
-`geometry_20261115_thirty_nine_temporary_batches.py`|28049|`9631f34cb0a0ccbcc08666e9ea8476174edaf3cfaf9bf544304cff4cdec8468b`
-`public-thirty-nine-model-recipe.json`|29930|`bf443e95b3f49438b45b81212485bae2261056238f20e5d9cec85b596c46dd0e`
-`public-thirty-nine-batch-request.json`|11027|`941dd0cda2dff96f6889a3b327c86aee2df3f0a3484d96f12344e55801962b11`
-`visible-larger-public-thirty-nine-batches.yml`|13045|`90e51773a675b6d0576ae8d1ff5dd3df0ce4183e1a40ccd89ab964d917762c3e`
-
-R407 adapter 已单独发表在 `94c9eac2461e2b7285413b56639104a4765ea540`，本请求逐原字节引用，没有复制成旧8479同名文件，也不改其科学正文。
-
-完整身份链是：
-
-- actual171 recipe 的96份源逐键保留；
-- 加其原 same-job worker `geometry_20261115_thirty_eight_same_job_batches.py`，SHA `2564be712a79aae29b5c2ce99518a8508e10f581e8a204a2162aec7b20859866`，共97份原来源；
-- 新四份 query/model/FD/observer、已刊 R407 adapter 和新必要reader，形成 recipe 中103份完整映射；
-- 新八批 worker 独立再pin，总显式104源。
-
-旧96份recipe来源是 `public-thirty-eight-same-job-recipe.json`，24111 B/`947ace5169e6d3037ba61c561ed92a4be554f3e37b133966dd897c321e3fc890`，actual171 source `298c7dbebc28b5fa94bea030b4efe1426b21bf67`。没有用 pre-run cache替代实际发布身份。
-
-原 `source-dependencies.json` SHA `7de25376ab0ec10277840ccdca8ec6b46b41bee6add97acd9d38c06bbc8cd941` 不变；其原public-source恢复协议仍由 `exact_20261114_public_resume.py` 承担。recipe、batch request、该原参数manifest是三份不同的参数文本，不把recipe的103源冒称worker自己的104源。
+[Original interface specification, lines 14–42](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request191-independent39-gap-condensation-and-one-chain-readback-interface.md?plain=1#L14-L42).
 
 ## 3. 当前唯一父场与四数学输入
 
@@ -262,17 +236,7 @@ job|195分钟，包含setup、science、读回、cleanup
 
 ## 11. Workflow、权限与规则同步
 
-独立trigger：
-`topics/visible-flex-larger-amplitude/computations/public-thirty-nine-batch-request.json`。
-
-独立concurrency：
-`visible-larger-thirty-nine-real-pair-batches`，`cancel-in-progress:false`，不取消旧171或其他run。runtime沿ubuntu24.04/Python3.12.14/numpy2.3.5/scipy1.17.0；BLAS/OMP/MKL/numexpr线程1，原jac_workers2。
-
-权限沿原 `contents:write,actions:read`。token只process env/原Git CLI；transport官方redirect不把认证带去外部地址，绝不存token文件或科学日志。科学child环境删除GH_TOKEN/GITHUB_TOKEN/MR_TOKEN。
-
-原3b8 rules runner SHA `3b8b6dd5eb5df373ffa14525f02e1a0376bafc2da91ce564631f771752e2afde` 不改。上述own组登记与always静止检查在新helper/worker及workflow外围实现，补的是独立session生命周期，不把旧runner描述成已有SIGTERM/finally回收器。真实checkout双README须分别匹配根 `21bd547f56590b7f2dd279d0297efb289a9b2783`、题 `bff8aea253a9e6a7a4fac28d810ac454c5499fec`，以这些实际原字节建立显式baseline，原2700秒pull/rebase/diff停止协议保留，固定科学checkout不变。Git merge.stat关闭以免清理后的旧raw diffstat触发无谓blob获取。HANDOFF原规则同步行仍由原runner检查；未绕过。
-
-Actions的正常source阶段逐完整103+worker pin、原参数manifest、原171来源96+worker1与原模型flags/父artifact/queryprefix进行文本绑定，并对实际Python做正常语法解析；这不导入科学，也不作新增数学验收。此接口不声称已在本地完成AST或bash检查。
+[Original interface specification, lines 264–276](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request191-independent39-gap-condensation-and-one-chain-readback-interface.md?plain=1#L264-L276).
 
 ## 12. 完整差异与本次检查范围
 

@@ -12,57 +12,15 @@
 
 ## 2. 固定来源与55件闭包
 
-原140四份接线基线：
-
-角色|原文件|原字节|原SHA256
--|-|-:|-
-同job helper|geometry_20261115_native_operator_final128_same_job.py|30043|f0ca0d4300252a7db2cb95da4ea6991605b59cea2132fa2526faafb58e120141
-bridge|geometry_20261115_native_operator_final128_bridge.mjs|16367|00f1a43b95295cb29bec930b06a6418e7b5245cfb06d122fd9c1314cfa68dfd1
-请求|public-native-operator-final128-request.json|28483|1eb108e7834b4e3c8644dc346ae1965d376fb0c93cc662f63d28a2b9ec9f3d40
-workflow|visible-larger-public-native-operator-final128.yml|24807|bd511de4fc1e578641aa4a4e2d2a8e49d847b5ea595740f98c50b2054d56aca8
-
-新请求逐值保留原52个source pins，另外加入两个新运行源和共享shim，总数55。原140 helper/bridge仍属于历史来源闭包，不再作为活动entry执行。原R305 launcher `geometry_20261115_native_operator_final128.py` 的a2ee773ccc553f8e77567efc1e4f43f7f6aae3ebea6d06833e1f4a4554306fef仍由共享shim显式载入并执行原main；完整数值consumer和binder的原身份仍保留。
-
-共享shim为公开commit `62120ebe8dbdcd9d06693267d950add2bf494340` 的 `geometry_20261115_native128_qualified_json_components.py`，15058 B / SHA256 `e609fb0aeae3142fcdb779004ddc0966e86c87c437da0984f50ffa814fb40d36`。本请求仅使用 `--operator-components`；不会执行或要求strict-field-certificate分支的三份额外源码。
-
-在本入口实际触及的临时编译副本中，共享shim严格核原源SHA、预先声明的替换次数、派生全文SHA、整篇逆变换，以及唯一被改的CPP命令参数；stage另复制其operator header。数值源的Git文件不被修改。
-
-编译文件|替换次数|执行副本SHA256
--|-:|-
-geometry_20261115_native_operator_trace128.hpp|12|046fafc0421ebf22a68437abab62594a525acbec815a660719f91a2c18cd0a0e
-geometry_20261115_native_operator_stage128.cpp|9|ad61daf7f86f46bac20102764e65d4448f23a725a7db4917235ea789cf7075bd
-geometry_20261115_native_boundary128.cpp|4|994c0b8b52f1f5d7bc18db0fc5430d962bafcb6060bb61b276a50f8bddceb8ed
-geometry_20261115_native_physical_final128.cpp|49|05a4a97c41e0e53347b51fc6eb9936eba62a73e224e267e3c3e14c6e5b74014f
-
-同shim中列出的field exporter两处限定属于150使用范围，不由152执行。完整来源说明见已发表的共享shim接口。
+[Original interface specification, lines 14–38](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request152-qualified-JSON-complete-final128-interface.md?plain=1#L14-L38).
 
 ## 3. 两个新运行源及实际身份
 
-新活动文件|字节|SHA256
--|-:|-
-geometry_20261115_native_operator_qualified_final128_same_job.py|41293|7c6b02680f4159e4666bf5111438b9fcaaf043b4994cd258bad43a2ab397c4f6
-geometry_20261115_native_operator_qualified_final128_bridge.mjs|17193|0ccbc8241740b830b3eed0ba2b0e257a21ce93922848c88ad5b500ac5e5e9258
-
-顶层实际schema为 `native-persistent128-qualified-JSON-same-job-final-components-procedure-v1`。每个stage/boundary/endpoint/audit的launcher摘要必须来自 `native-persistent128-qualified-JSON-contracted-trace-components-launch-v1` 和共享shim的真实SHA。stage数值报告仍为原 `native-persistent128-shared-angular-contracted-trace-stage-maps-v1`，其数学实现未改。
-
-桥接没有循环source hash：helper固定新bridge SHA；bridge从实际同job环境读取并核helper SHA。现场packet和所有原78来源、追加的原解析slope adapter，以及同一fresh snapshot的完整绑定仍按原140执行。共享shim验证后继prior时核新schema、同一实际entry及完整来源集合，旧摘要不能改标签后充当本次prior。
-
-原owner的两处内存源码变换保持原文：在唯一清理anchor之前调用post-owner组件，原有限输出fallback额外保留post-owner字段。原probe的两处纯元数据反向变换也保持：明确原64最终责任未执行，以及桥返回的运输完整性进入原报告。没有移动hook到原状态清理之后，没有把binary128状态回写到原64 native worker。
+[Original interface specification, lines 40–51](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request152-qualified-JSON-complete-final128-interface.md?plain=1#L40-L51).
 
 ## 4. 完整阶段与列读回
 
-原helper的 `scientific_projection` 是有限索引，省去了完整 `stages` 和 `column_records`。新helper保留该原索引，另在每个实际组件进程返回后、任何owner清理之前读取完整 `summary.json`，逐字段无损输出：
-
-- 每个object记录完整key集合，每个array记录长度；子项以字符串key/整数index的类型化JSON路径定位。
-- 完整stage集合和column集合按原顺序保留，每行的所有字段均进入分段；不只保失败行，也不只保数量或hash。
-- 其余小值直接保留；过大的object/list递归分段，过长字符串按明确字符区间完整分段。每个事件JSON最多90000字节；常规值使用72000字节软上限留足wrapper开销。
-- 每一段有真实index、类型化路径、原值或容器声明、该段canonical字节数/SHA；整组有canonical全文字节数/SHA、段数与段metadata序列SHA。
-- 对Python原canonical summary，重组后按相同sorted compact encoder可逐字恢复原文件。如果某实际JSON文件的原序列化不同，还额外输出其全部原始文本字节分段；不把重序列化摘要冒成原文件SHA。
-- JSON不完整或解析失败时仍保其原字节和实际异常；此时 `parsed_fields_complete=false`，不制造空stage、零column或猜测未访问后缀。
-
-主要事件为 `qualified_same_job_scalar_tree_part` 和 `qualified_same_job_scalar_tree_complete`；每组label形如 `stages-complete-component-summary`。这些事件沿既有 `NATIVE_PERSISTENT128 ` marker进入原fresh watcher，全部保留在compute原日志。
-
-完整summary的原科学flags、实际returncode、resource_partial、各阶段未访问suffix、实际输入/输出身份和编译进程信息都在完整树中。原有限report只承担索引；它若仍超限，必须按原协议诚实报告transport incomplete，不据此补齐科学结果或改returncode。
+[Original interface specification, lines 53–66](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request152-qualified-JSON-complete-final128-interface.md?plain=1#L53-L66).
 
 ## 5. 错误正文与日志生命周期
 

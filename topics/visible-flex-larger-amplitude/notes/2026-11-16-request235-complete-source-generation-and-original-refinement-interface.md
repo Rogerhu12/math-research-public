@@ -65,38 +65,7 @@ entry先记录 `source-binding235/namespace-start.json`，再读取/复制/形�
 
 ## 4. 完整来源545项及生成顺序
 
-原535项逐值保留：原293public＋242generated。新增4public＋6generated后，当前297public＋248generated＝545。没有用新name覆盖旧pin，也没有把历史生成输出冒成Git公开文件。新JSON计划只是有明确用途的公开元数据，仍按原source-only分类，不交给源码专用解析器。
-
-九层依赖顺序如下；前六层和其179个输出均原字不变：
-
-索引|来源层|输出|receipt目录
--:|-|-:|-
-0|R464 union-M原完整来源|15|source-views
-1|R483完整coast range|5|source-views-coast483
-2|R487完整三级coast消费|13|source-views-coast216
-3|R496 zero-linear native|49|source-views-native496
-4|R498完整gzip|51|source-views-gzip218
-5|R503完整coast-base政策，保原222分类修正|46|source-views-coast-base220
-6|新R559真实引擎，历史217八件＋当前R544四十九件|57|source-views-binding235
-7|原230六个metadata输出|6|source-views-metadata230
-8|本次235六个metadata输出|6|source-views-metadata235
-
-当前source准备父目录为 `source-materialization235`。索引6的真实producer为公开新生成器，schema `R559-complete-current-C-binding-source-generation-v1`；它仍消费原R544完整49view plan及原historical217完整plan。历史R544生成器留在public闭包作祖先，本次不再调用其缺失属性接口。
-
-所有literal基线、出现次数、目标bytes/SHA、schema和真实输出位置都检查；对新输出只独占创建，不覆盖旧源。现有Actions源码语法检查保留。这里没有在本地运行导入、AST、编译或科学求值，也没有新增数值对拍门。
-
-本次新metadata输出如下。它们真实写在同一 `VISIBLE_COMPUTATIONS`，不公开展开副本：
-
-角色|生成basename|字节|SHA256
--|-|-:|-
-owner|geometry_20261116_request235_owned_roles.py|25728|20f0d82f0fa576292a1ae9d3ddbae889f806d210aa7b42d7c541514996f609c0
-runner|geometry_20261116_request235_joint_refinement.py|48824|4f467b928ae8ef11c50f56884a858c8769409a2805ca52cdbdea7b5d6c73b75a
-reader|root_20261116_request235_refinement_necessary.py|44534|53254693871d728d04efd7d20500e3d633f77e230281d76c3c8631021cec5afb
-same_composer|root_20261116_request235_same_C_composition.py|29444|6ff55739b0c0855dea5af1f3f5deed4983c050ab06242cf666a1b107a749fb29
-same_runner|geometry_20261116_request235_same_C_refinement.py|45658|694826d1927ad70d1f6c908f1c7640cd8f4dafe7321e4fe28c7e2470ffadd07d
-same_reader|root_20261116_request235_same_C_necessary.py|35746|8608d163d22a28ee5381f68b837fc41dcae4deeb3cced7bc43b44160ca830f51
-
-这些调用者相对于原230版本的更改仅是实际235producer/schema/pin/路径、生成必要scope接线及当前读回/清理接口。原科学阶段体、参数和成功谓词保持。原230六件也由其固定计划真实生成和绑定，因此新的六件不是省略祖先后假称原535完整。
+[Original interface specification, lines 67–100](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request235-complete-source-generation-and-original-refinement-interface.md?plain=1#L67-L100).
 
 ## 5. 八个same-C数学角色保持冻结来源
 
@@ -247,15 +216,7 @@ marker schema是 `request235-current-C-actual-source-composition-v1-generation-r
 
 ## 9. 所有旧必要范围和原始正文身份
 
-原五primary语义body保持：C、cut twojet、deep far、construction、BVP两阶段。旧完整closed geometry/held、rules、refinement、composition、source-entry与same-C各自scope保持，当前只是追加来源生成这一有独立语义的body，不是拆分一个原>90KB科学对象。
-
-旧composition使用已刊 `root_20261116_complete_source_composition_relations.py`，8567B/7bc351fe46ce6c8bf94ba067b106a0a21bd89950277910fe46006c502815b163。完整原object所有必要成员沿原具名关系合同保持；只有严格更小时选关系表示。超过90000仍70且无marker。原文件大小和实际被选择必要body大小分别记录，不能把R546原composition文件110653B直接当未返回必要body大小。
-
-same-C reader保主完整8stage汇总，并调用原head、3metric及3measure/compare各自已经定义的必要scope；每个语义body各≤90000，不能把其中超限对象人为再分片。原科学exit2仍可以有完整必要body；科学成功不成为读回的新门。反之，body溢出、缺source、读取错误或ownedunknown仍阻止相应完整marker。旧reader的既有通用选择边界不由本接口扩大成“全部科学原树已返”。
-
-本次公开generation reader不同于composition的完整关系：前者只对必要来源状态和完整输出地址作选择，五具名重复provenance保身份；后者对原已选完整composition object作可逆关系。两者不能都笼统叫“原完整result已回传”。
-
-report job对generation body只做实际bytes/SHA校验并重复compute同一正文。缺body明确unavailable/exit2，不能从本地文件SHA恢复。原refinement正文仍只一份，same-C新正文的完整各scope在compute log；report只给它们真实identity/outcomes。job的success/failure不是任何科学通过判据。
+[Original interface specification, lines 249–259](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request235-complete-source-generation-and-original-refinement-interface.md?plain=1#L249-L259).
 
 ## 10. 清理、ownership与实际失败路径
 

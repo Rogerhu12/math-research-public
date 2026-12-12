@@ -118,15 +118,7 @@ active仍[0,1,2]，frozen仍[3,4,5,6,7,8]；全部九准确有理词/零投影�
 
 ### 4.2 源码身份
 
-运行request有84项：已发184全部74 pins逐键逐值保留，再加10个独立source。旧文件只为原来源，不拿旧provider输出贴新标签。
-
-新driver当前闭包55项、native当前闭包29项。相对184原53/27，三个当前provider名称换为新far/worker/client；原181继续保来源，再加positive helper/kernel。原nonlinear runtime、general Robin chain、338/112完整响应及physical audit数学源码不变。
-
-原e5ab先真实生成原179协议selected recipe。新pipeline随后创建独立187 provider recipe，保原文件及receipt。原179 native闭包的三个provider槽显式替换，新加原181/newkernel/helper三项，最终与29项闭包相等。所有九词、parameter_origin、active/frozen、native/full453/FD和资源值逐字段保护。
-
-owner/launcher/pipeline/workflow统一namespace：
-`visible-selected-coast-positive-current-C-full453187`。
-driver/recipe/readback schema皆有positive-endpoint身份。Node操作协议仍原schema，但严格验证新sampler schema和本次source SHA，不复用旧科学对象。
+[Original interface specification, lines 120–130](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request187-positive-endpoint-Pruefer-selected-coast-full453-interface.md?plain=1#L120-L130).
 
 ## 5. 完整同job顺序
 
@@ -165,35 +157,9 @@ namespace计划在恢复/C前真实开始；前序组件没有一个普适强制
 
 ## 7. 必要读回和真实cleanup
 
-新reader保所有模式complete/error/last-source-coordinate/unpaid stack、所有候选/行计数、当前112行必要区间和数值词、所有native call结局及各call最后一轮全部原trial、原FD/fullBVP/final flags。详细正端点/tube/矩阵/commit见证只在Actions内按原成员bytes/SHA/rows处理，不要求大表回传或独立本地重算。
-
-新helper/kernel身份保在runtime/sampler与reader source ledger。失败保实际异常/位置，不由错误字符串补造准确分母值。未产生的成功候选不补齐。
-
-每个独立必要摘要单份≤90000 B；无multipart/base64/大科学表语义拆传。超限/读取错误返回非零且不给cleanup marker，hash不冒完整读回。C/cut、deep、construction、BVP、rules各scope身份分别保；最终清理检查原六step outcome、同源marker和quiescence。未开始科学明确未付，绿色report不代接受。
-
-compute明确 `contents:write` 和 `actions:read`；前者仅原规则同步，后者为原180/165官方日志恢复。token只环境与原CLI，不写文件/科学输入。原2700秒真实规则runner pull/rebase保持；双README变更按原停止语义保日志，不假称同步。
+[Original interface specification, lines 167–175](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request187-positive-endpoint-Pruefer-selected-coast-full453-interface.md?plain=1#L167-L175).
 
 ## 8. 最终文件与纯源码核对范围
 
-除workflow外，下表运行文件放 `topics/visible-flex-larger-amplitude/computations/`；本接口放notes。blob为完整小文本对象，不是ref更新或原科学数据。
+[Original interface specification, lines 177–199](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request187-positive-endpoint-Pruefer-selected-coast-full453-interface.md?plain=1#L177-L199).
 
-文件|字节|SHA256|blob
--|-:|-|-
-`geometry_20261115_pruefer_positive_endpoints.py`|6165|`91dd207bc20a87a36e2d4bc13e1b88a14333b67cf47ec048f85e8d46500822ff`|`b9170e092d7e65ad69cb09babd3459eb1d2983f2`
-`geometry_20261115_stored_C_finite_head_pruefer_positive.py`|95773|`c2f515aa276890da63871fe0e9e1440775950d4985465457e9d6025976d914c8`|`61a429016073b6ee31fdbf613b9bb9f24248dd05`
-`geometry_20261115_current_C_pruefer_positive_radial_sampling.py`|64168|`965c277c5aad5a3b5c8c817600d4c435186d9ce1b267b0b59f6e7a8fa69de390`|`649020a12565ad368806f662797eb2f49d2923fa`
-`geometry_20261115_current_C_pruefer_positive_native_worker.mjs`|18318|`a33f681ea235812752a16651bed4a7ebb6725229b12713052d064867ea30a7e1`|`6ea2cf4bb9dbe54ab5ad1ddac742f8dbdb58329a`
-`geometry_20261115_current_C_pruefer_positive_tail_client.py`|23118|`acb8b67b8e44dbfae9b0d166bfc75910f2c48a6aca238571db44d20520a0a1f9`|`944bae8a73f0053ac84056e63b237f5d3e12d55f`
-`geometry_20261115_current_C_pruefer_positive_full453_physical_dn.py`|63965|`ff66783d6491d56fd3b5b64f7be00849f744f08441811bf764608ae79619e248`|`df0327cb5596143e6db6d4b46d035c9179c224ca`
-`geometry_20261115_current_C_pruefer_positive_full453_launch.py`|19281|`847bd309b5fac867e8ab20adf4d307c199eece10eccdcdca431d419e9c9527f5`|`d305217d8c52e353a8fe72f5dbc5c902c25b2fcc`
-`root_20261115_current_C_pruefer_positive_full453_necessary_readout.py`|51108|`34b49f026338b90b691cbd170d6d6303c7ec3549f2329ba0f4457a2cfeab75c9`|`488747c9e9db2862b7bba39a97b6391cf72684dc`
-`geometry_20261115_selected_coast_positive_owned_process.py`|14004|`ff9ef5d0a5512a1ce6d6bb78a087f6a2a97c6c23defddcba3c901eca747c6be8`|`47f19cd72b1dd5a298a137c1287999af7e067b6c`
-`geometry_20261115_selected_coast_positive_current_C_pipeline.py`|41592|`1738fbb7fe1ca5211fb09442d14e740b2363c7d6c5d5daa14dd26c5f60a60d9b`|`1ea2271360da67dcf16c01605297857442b862d7`
-`public-selected-coast-current-C-pruefer-positive-full453-request.json`|66816|`075a0327b2f5c0ac7c684bf888276d65fbbbcaa9f66c5c3b5628934f10a85465`|`90ccb513a1e8472449cfa70b772db759ff2e9884`
-`.github/workflows/visible-larger-public-selected-coast-positive-current-C-full453.yml`|80728|`589f0c50044d60c6b9b806bb3b751027be1e53708e38a7f3a2c2f36c88f5bccb`|`67533677acd1b8bcae6c01be4ac33c56f979c13e`
-
-实际基线为184 commit `cd4598157eaeae933a3c04cbef986c146c902908` 及181原 `250474d7...`。不在运行时隐式改旧科学源。
-
-已做纯文本：显式replacement次数与原位置逆向恢复各基线全文；原74 pins逐键逐值保留；原三输入/query/科学参数/模板recipe/actual180/630c/ba8/e5ab完整对象不变；新84/55/29闭包吻合。workflow新schema、request SHA、helper/reader字节数与SHA、namespace和权限同步。
-
-本地终端不可用，未声称AST、bash -n、Node或科学执行。Actions正常前置语法解析后直接实际科学；不另添fixture、审批或数值预验门。完整源码diff为可重构临时工作，不是新数据审核门。R396仅为实际187结果预留，不是预定成功。

@@ -41,29 +41,7 @@ client|geometry_20261116_current_C_incremental_M_tail_client.py|23746|d9db5098b8
 
 ## 2. 十五份有自己身份的源码视图
 
-下面全部是**新 basename**，不是待覆盖的旧文件。生成器包含每份完整基线 basename/bytes/SHA、所有有序字面替换及精确出现次数、新 bytes/SHA。完整替换表就是公开生成源码的正文；`source-view-map.json` 是同表的交接形式。
-
-role|新 basename|bytes|新 SHA256
--|-|-:|-
-saved|geometry_20261116_continuous_ten_incremental_M_saved_prefix.py|19270|959b1a2b54fd0da8be14c2228d91ca1d1ef312966d6f4ba40be4bbeff4247ce9
-radial|geometry_20261116_current_C_incremental_M_radial_readout.mjs|24141|513494eb4569905d45e02326e388fec65e2e42b211ce8e30de31522618295bb9
-shared|geometry_20261116_current_C_incremental_M_shared_field.py|49511|55a1fb95b574651bac6458034b5f85c46180172189d7a8010758e786087a4c04
-prefix|geometry_20261116_continuous_ten_incremental_M_prefix_metric.py|32810|fd74b6ad9dc1b6069b016dd7fce14e0c35215bc76b045682172e3e10522a7402
-atlas|geometry_20261116_current_C_incremental_M_original_cuff_atlas.py|29440|14f79dcc67488e9bda3c654ca308a59c3d8142eaaf6d350cc3c9277f8bc7b2e5
-cut|geometry_20261116_current_C_incremental_M_accurate_cut_patch.py|26131|8105c8148d221b5ba10bc332631c88764d620dc59d30936bbe1067b6a54228e2
-caps|geometry_20261116_current_C_incremental_M_fixed_cap_balls.py|23668|3f43b4bf5e3d4e3134904a772abbf36483e1470174a1df9a3657edf03fbfe811
-metric|geometry_20261116_current_C_incremental_M_live_query_complete_metric.py|55099|2592d09e9dc471679d4e6d8588a409c3a180132b3b478fc47fbeb1a9d91886f8
-reach|geometry_20261116_current_C_incremental_M_complete_reach_cover.py|60498|710719dca6ff474c3c73f378b9bba04fad3c5621c86487147d4fe715a47f6f61
-block|geometry_20261116_current_C_incremental_M_complete_block_reach_cover.py|45633|afa18a5d303806e1a644186ce326644110f0e6a262b878d988b07b5712606ebe
-heldconsumer|geometry_20261116_current_C_incremental_M_held_and_rigidity_inputs.py|53822|6d3e56b2f8ab636d03d829c7d9bd244cfd7bbf1db0e4cdda6c9329b064440cba
-nativeapi|root_20261116_current_C_incremental_M_native_necessary_api.py|52328|4f1c2861a63ba50b6cc6bf3eed4ab2cc1b5fc0a3b7c7de6197b00fd0a810fdf4
-phaseapi|root_20261116_continuous_ten_incremental_M_phase_readout.py|19706|dfda82d609716948994fae95089e8915027a1b0bb1ea59eb1290c213ec9480e6
-evidence|geometry_20261116_incremental_M_fixed_target_metric_evidence.py|62333|0eb5d8171664db099824698a8319e91a0324344b8d915032ebab932c29707f2b
-display|geometry_20261116_current_C_incremental_M_multitime_display.py|41727|e0b47bbfd355032bb433302425d09a4e6be0413107e20ac3d96e7c52586e88cf
-
-前十一份原科学函数、数值式、循环与接受门保持原源，改变实际 CP/loader/source/schema 绑定及必要说明；native API/phase API 另加 union metadata 来源；最后 evidence/display 只加实际新 family 和材料来源，旧 family 保留。它们仍是新源码身份，不声称原 source byte 相同。
-
-生成器按依赖顺序形成 SavedPrefix→radial/shared→prefix/atlas→cut/caps→metric/reach/held 及必要 API、evidence/display。实际科学执行时，各模块按自己的精确依赖 pin 再加载真实文件；生成器不执行这些模块。
+[Original interface specification, lines 43–67](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-incremental-M-owned-source-views-and-geometry-interface.md?plain=1#L43-L67).
 
 ### 2.1 两阶段来源绑定顺序
 
@@ -146,9 +124,7 @@ R462 sample 收实际新 deep 的 `--far-directory/--far-result-sha256`，同时
 
 ### 3.3 resources 六字段和总钟
 
-`deep_process_budget_seconds`、`sampling_process_budget_seconds`、`refinement_process_budget_seconds`、`child_shutdown_reserve_seconds` 为正有限数；`minimum_free_bytes_at_start`、`free_bytes_resource_stop` 为正整数，后者小于前者。
-
-每子过程在原实际 `namespace_created_unix_seconds+18900` 截止内裁剪，原 2700 readback reserve 不成为新增 science。configure 从 sampling 上限减实际已用耗时取得剩余；不是额外一整份采样预算。所有 cap 是上限，不作完成承诺。未分配 M=128 或某时长的默认实际请求；这些由后续显式 outer recipe 选定。
+[Original interface specification, lines 148–152](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-incremental-M-owned-source-views-and-geometry-interface.md?plain=1#L148-L152).
 
 ## 4. R463 的真实调用与来源登记
 

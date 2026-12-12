@@ -35,34 +35,7 @@ frame 列的值分别加 `BEGIN_` 与 `END_` 才是 stdout 中的完整 marker�
 
 ## 3. 完整来源与生成顺序
 
-role|原 baseline 文件|bytes / 完整 SHA256
--|-|-
-`fixed_original112`|`geometry_20261115_current_C_ten_complete_relative_metric.py`|49975 / `28b7245a134d3556085bc1884cd2edf6b0cdaf4976c58e3dc6d5327ce19a7590`
-`live_original112`|`geometry_20261115_current_C_ten_live_query_complete_metric.py`|55040 / `77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892`
-`live_resolution112`|`geometry_20261116_current_C_resolution_live_query_complete_metric.py`|55053 / `fd263af28a7d55a7246a49283d367e420786f48f16556dd5a7d61406b1c8459b`
-`live_completeM`|`geometry_20261116_current_C_M_live_query_complete_metric.py`|55048 / `fc35c6408aacbf2131a89fbac37ca4ae98c1665d9fbdc4ba78a50a43ca7f3a47`
-`live_incrementalM`|`geometry_20261116_current_C_incremental_M_live_query_complete_metric.py`|55099 / `2592d09e9dc471679d4e6d8588a409c3a180132b3b478fc47fbeb1a9d91886f8`
-`evidence`|`geometry_20261116_incremental_M_fixed_target_metric_evidence.py`|62333 / `0eb5d8171664db099824698a8319e91a0324344b8d915032ebab932c29707f2b`
-
-
-桥的另外两项原依赖是：
-
-- `geometry_20261116_same_C_refined_leaf_target_and_cut.py`，35549 B，SHA `a7b1bd9d64db43986b5718d664dc6209227cd89a0cd9fb490e8dc6f9f4482aa7`；
-- `geometry_20261116_complete_coast_bernstein_enclosures.py`，完整 bytes/SHA 见 plan `helpers`，SHA `3730c62b5c1a40fb594c9a2d9ed95a523a9134f12eb0b8def59c764d79e3edae`。
-
-R492 继续实际绑定 R489 `geometry_20261116_same_C_full_head_refinement.py`，42246 B，SHA `0ce2f7ab8d1cfc95097ac8089c41ecc1f888343c8432255bd91b1d6cc5d3f8f8`，并重读原/新 f12f C、完整 cut、实际 input-binding/launcher/deadline。它不只读三盒。原 72c 工厂、675 六 jet、a601 四 Loewner/闭 DFS、f12f、原 Cuff/Cap 与各家族 CP/Saved/radial/shared 的完整递归源合同仍由其原加载器执行；上述表不替代全部祖先源。
-
-具体顺序：
-
-1. 当前 job 先具备实际要调用家族的完整已发布科学源与原 source-topic。原库文件不能用新近但不同 SHA 的同名文件替代。
-2. 如果选择 `live_incrementalM` 或 `evidence` 的 R464 baseline/相应 incremental 家族，先按 R464 已付合同实际运行 `geometry_20261116_incremental_M_source_views.py`（42983 B / `68ae7071a4e41beedc1dbaea65f14f60e5e0fe0793a1b7f2daaacfd73f9b7bf7`），在真实 `HERE` 形成其明确15个新名，并保实际 source-view receipt。不能拿暂存 `expanded-source-views` 当运行时来源。
-3. 在相同 computations 中放置本次桥、R492、R483 helper 与本生成器，绑定完整 plan 后创建选中 R495 views。
-4. 只有生成完成、实际输出 bytes/SHA 与 plan 相符后，才能调用对应新入口。
-5. 各科学入口仍先运行其原准确场 loader，再运行新叶桥。源码生成成功不代表存在 field，也不代表任何闭域检查成功。
-
-可只生成一个必要 role，不要求无关 M 场或其它 role 先成功。`evidence` 直接读取其选中家族的原 metric 模块函数；它不强制生成其余四个新 metric 视图。它的四个原 family 条目也不等于要求同一次 measure 拥有四个 checkpoint。
-
-R489 当前真实 clock 来源仍只注册 actual202205 的 driver56cb/launcher227e/deadline205。原112、resolution112、completeM、incrementalM 是实际 field loader 的登记，不扩大 R489 clock/输入的来源许可；调用者必须提供它确实支持的同语义原件。
+[Original interface specification, lines 37–66](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-same-C-refined-leaf-complete-metric-consumers-interface.md?plain=1#L37-L66).
 
 ## 4. 标准库 source generator CLI 与产物
 

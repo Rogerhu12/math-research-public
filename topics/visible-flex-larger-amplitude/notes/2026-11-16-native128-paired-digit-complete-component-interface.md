@@ -6,15 +6,7 @@
 
 ## 1. 本次五份文件
 
-topic内路径|B / SHA256
--|-
-computations/geometry_20261116_native_paired_exact_digit128.hpp|8729 / 480b1b9a197659722dfa19f8f3e491939b13b414fc60e63f9265b30aa20b1d47
-computations/root_20261116_native128_paired_digit_source_views.py|10717 / 1554a5e5fb80f382c382aa6530b19b1bfc7b065371e96d66847195ecc396dfce
-notes/r522-native128-paired-digit-source-plan.json|16347 / 724e46e0d70aefd70309e03d77d4719666058e56001c7a78f7544bada76b9ce7
-results/R522-complete-dyadic-matrix-pairs-and-shared-integer-plane-loads.md|14577 / 12db5415ef190e70c9683c3517df652b72744173006274b6e944487a0d006702
-本接口|发布清单给真实完整身份，不在自身嵌入自身SHA
-
-三份展开view合计75913B，仅在未来Actions中生成，不额外保存到Git/Release/artifact。原数组、root tape、原科学现场没有新增永久副本。
+[Original interface specification, lines 8–18](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-native128-paired-digit-complete-component-interface.md?plain=1#L8-L18).
 
 ## 2. 实际新kernel与范围
 
@@ -95,38 +87,7 @@ paired_digit_source_receipt_sha256=<实际生成receipt的完整SHA>
 
 ## 5. 实际组件CLI保留
 
-生成组件仍是原真实可执行主流程，参数与原R515/R493 complete component相同。为避免伪造不存在的状态，真实参数由原caller从当前同call现场形成；本页不提供空的packet/state/parent冒“可运行实例”。
-
-原实际 argparse 合同逐项保留：
-
-参数|实际责任
--|-
---component|必填；stages、boundary、endpoint、audit
---packet / --expected-packet-sha256|原当前literal packet和真实完整SHA
---packet-binding / --expected-packet-binding-sha256|原packet绑定
---owner-summary / --expected-owner-summary-sha256|原实际owner summary
---owner-source / --expected-owner-source-sha256|原实际owner源码
---state / --expected-state-sha256|原同call完整binary128末state
---physical-packet / --expected-physical-packet-sha256|原物理packet，按原component适用
---physical-binding / --expected-physical-binding-sha256|对应完整binding
---original-source-root|原可选源码根合同
---stage-output / --expected-stage-summary-sha256|boundary消费同source真实完整stage
---boundary-output / --expected-boundary-summary-sha256|endpoint消费同source真实完整boundary
---seconds|必填；含绑定/编译的原component总wall allowance
---scientific-seconds-cap|原主C++的可选独立上限，不增加总clock
---absolute-deadline-monotonic|原同host父绝对clock；实际入口继续明确传入
---threads|必填，原1至4范围
---first-stage / --stages|原默认0/576；完整入口继续全576
---first-column / --columns|原默认0/224；完整入口继续全224
---reference-columns|原默认none；仅原显式诊断，不新增门
---retain-temporary-for-same-job|原完整caller必须继续传入，直到必要读回及quiet
---out|必填，真实原RUNNER_TEMP下fresh输出
-
-原source允许由wrapper前置--operator-components，仍按原分支弹出该标志。原参数范围、原错误、当前stage/column矩形校验和原component deadline形成完全未改。命令参数名不能用binding/owner等同义名替代。
-
-所有固定输入/packet/schema/range绑定仍由原base.bind_inputs执行；本组件没有创建或恢复另一H。原full112 caller仍请求576段、全部224列和原226局部行，不能因CLI本来允许rectangle便缩小实际科学范围。
-
-本条没有发布request或owner/pipeline替换件。R518实际owner的COMPONENTS名称/SHA/schema、assembly的对应tuple和reader尚指其原0a7f。后继完整入口必须同步真实新tuple和三view生成次序；原221或215不会自动使用本条文件。这个来源注册责任不构成原运行的新接受门。
+[Original interface specification, lines 97–130](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-native128-paired-digit-complete-component-interface.md?plain=1#L97-L130).
 
 ## 6. 真实编译及准备收据
 
@@ -150,13 +111,7 @@ R515物理编译仍使用其physical-radial-mode-cache-source-binding.json与liv
 
 ## 7. 原必要读回与后继责任
 
-当前component本地bounded_view仍只是owner到parent的索引，真正scientific_report、全stage-accounting、所有四component、source/compile/lifecycle、temporary manifest都在完整原summary。单90KB的原超限处理不放宽。
-
-后继完整necessary reader应消费真实新component/source/schema并正向选择stage的paired-digit-source-binding和实际返回行；它仍须保原FD/fullDN/全部trial/错误/partial/未访及原source范围。不能因为R518 reader已经认识R515 physical receipt就假定它认识本条新stage key。当前发表没有静默替换reader。
-
-统计沿原Stats逐实际输出计数；新增operator标记明确pair实现、原one-row reservation、zero/wide/odd-tail后备和每pair至多两个原2048项block。乘法数与两份逻辑partial保持各自意义；shared load没有让224列变112列。
-
-Source identity、compile return、四component complete、FD与fullDN accepted继续分别由原实际字段支付。内核的字等价不补严格continuous derivative、不改变原mixed-J合同、不减少两mean或独立audit。必要未返的原raw不能用SHA恢复内容。
+[Original interface specification, lines 152–160](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-native128-paired-digit-complete-component-interface.md?plain=1#L152-L160).
 
 ## 8. 时间、所有权和清理
 

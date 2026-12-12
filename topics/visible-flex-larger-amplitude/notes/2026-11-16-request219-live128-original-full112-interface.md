@@ -23,35 +23,7 @@
 
 ## 2. 公开执行件及精确字节
 
-所有16运行源均小于100KB，合计376388B；数学C++展开、source diff与交接manifest不是额外Git发表件。334项完整pin位于request的 `source_sha256`，包括原组件、原full112消费者与actual63完整producer/import祖先。历史pin不表示该历史实验入口被执行。
-
-#|文件|bytes|SHA-256|实际作用
--:|-|-:|-|-
-1|[exact_20261116_binary128_live_response_projection.py](../computations/exact_20261116_binary128_live_response_projection.py)|19902|b2336bcf56ba294efd1ba19e02b5d9acaedebb6eb669489fa1d869be7259626e|准确 binary128 word/hex → binary64，一次 RN-even
-2|[geometry_20261116_native128_live_scalar_source.py](../computations/geometry_20261116_native128_live_scalar_source.py)|15897|06a257765276863a487c1b2db6a13990c0dd6ec7dca4bc5422eda4af63d3bb2b|委托原 qualified C++，增加13/9 raw scalar出口
-3|[geometry_20261116_live128_actual91_seed.py](../computations/geometry_20261116_live128_actual91_seed.py)|9131|219f5f8b26af05c17e596a1534e1fe5390c72ecb895de3b5606505525b8e429a|全 actual91 failed73 artifact绑定，仅初猜
-4|[geometry_20261116_live128_final_components.py](../computations/geometry_20261116_live128_final_components.py)|32027|2369787d7454c4f3d0e9f91cbf4f82327f73046bc637c6180361bff877d0b866|同call四组件launcher独立来源view
-5|[geometry_20261116_live128_response_assembly.py](../computations/geometry_20261116_live128_response_assembly.py)|28584|08d48b55934e5306258d70a26aa8f8f57c89f71b45f6175b777ab46405cd43eb|完整组件与投影 → 原 normal response
-6|[geometry_20261116_live128_same_call_owner.py](../computations/geometry_20261116_live128_same_call_owner.py)|18850|5c1d4908fe6cca3917ef8ad6ed6269251e29b99efbb81e54b91b4f43391fc3b5|原持久128 owner工程view、same-call/deadline
-7|[exact_20261116_live128_current576_system.py](../computations/exact_20261116_live128_current576_system.py)|28975|e37b13457b9dd9cbd0e918a2bf98988b5027b49fad5c54ffd824016dd2efa7c2|当前完整withJ十数组与R273来源绑定
-8|[exact_20261116_live128_current576_chain_qr.py](../computations/exact_20261116_live128_current576_chain_qr.py)|21830|faac8b013b9151ba92760962d4303c847301a9057834e7230ab37ea6d0c04b49|原完整R273 chain QR数学体
-9|[geometry_20261116_live128_current_call.mjs](../computations/geometry_20261116_live128_current_call.mjs)|34356|c20af799243d35a045c9c5be7900fbd19bb8b391acb9efb26fe9c5265566cd21|每次真实H捕获、literal/physical packet及同步call
-10|[geometry_20261116_live128_call_pipeline.py](../computations/geometry_20261116_live128_call_pipeline.py)|19240|137cc95996dca1d876640fb81e4fd3290d41e32e9b23027cb29d103b5cb0eda8|clock/factor/solve-response三真实phase
-11|[geometry_20261116_live128_worker.mjs](../computations/geometry_20261116_live128_worker.mjs)|8167|8cc51b3e1a1c232c8b5769ef1cfc39261deb7aba84d0b8365b62cbf88c270b72|原36cf协议view、原warm与verbatim响应
-12|[geometry_20261116_live128_owned_process.py](../computations/geometry_20261116_live128_owned_process.py)|9068|1516306f3ead5a5e8b54f389da172ef9544298b13ccf659c390cb874d26ed6a7|pid/start-time/session/group及真实quiet
-13|[geometry_20261116_live128_tail_client.py](../computations/geometry_20261116_live128_tail_client.py)|30316|9f32e5ddd376016e51f678d9f0328727e63d8aacb5c4583046dc705949cc1894|原1cdf solve正文、newlive构造/close
-14|[geometry_20261116_live128_original_full_dn.py](../computations/geometry_20261116_live128_original_full_dn.py)|35318|63bbbefcfda8ae5761be314da743afc5291ad1a83749cf6d554003d429f5508e|原7ba actual63→FD→fullDN数学体
-15|[geometry_20261116_live128_original_fullDN_owned_run.py](../computations/geometry_20261116_live128_original_fullDN_owned_run.py)|29477|64126513260ad2790b9a5561a6536f43a1eadfde3313b0f20e19236bcb8c13a7|恢复原输入、一个19200钟、原rules与owned生命周期
-16|[root_20261116_live128_original_fullDN_necessary.py](../computations/root_20261116_live128_original_fullDN_necessary.py)|35250|a585f94bede489a1849e4776cac6909c6d0aad248102a1ac1fcccd8e56563888|单90KB必要返回、完整错误/未付范围
-
-入口：
-
-文件|bytes|SHA-256
--|-:|-
-[public-live128-original-full112-FD-fullDN-request.json](../computations/public-live128-original-full112-FD-fullDN-request.json)|52615|1c9400110f65f5930f833142a85a48ce389df7f652c385fd2435676c369b251b
-[.github/workflows/visible-larger-public-live128-original-fullDN.yml](../../../.github/workflows/visible-larger-public-live128-original-fullDN.yml)|13262|a32461ef6a9da97213391eebfa63ae1250573c5ee2909471b5281506ade133e5
-
-相对原7ba模板的变化均是本条明确的真实来源、live响应、预算共享、生命周期和必要读回。原fullDN的profile/physical boundary/FD/full_argv数学体保留。没有把原context的source字符串改成旧源SHA后仍执行新函数。
+[Original interface specification, lines 25–55](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request219-live128-original-full112-interface.md?plain=1#L25-L55).
 
 ## 3. 原始输入与恢复
 

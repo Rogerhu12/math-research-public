@@ -20,23 +20,7 @@
 
 ## 2. 完整文件身份
 
-每件都是一个正常UTF-8小文本；没有数据分片、base64载荷、raw上传、tree/commit/ref修改。下表Gitblob仅用于主控集中发布。
-
-文件|Bytes|SHA256|Gitblob
--|-:|-|-
-`geometry_20261115_original_tail_height_path.py`|23078|`e830a1679908cdc0cdd8c1ecd5663bbf6b82b24a3d52e44cf678aedc227eee48`|`2af3d9c7bc801a1c2d0371e082005bc4504d16bf`
-`geometry_20261115_six_control_height_continuation_full112.py`|45097|`557f3aab83116c1d8eef83e4c83306e8058749ccdb56b2ec8808effd2e16bf21`|`63daafb270571dae55e1020cd7d06cc87675f71c`
-`root_20261115_six_control_height_path_run.py`|9677|`0836ed339974d5f21cdbd110f1a78ba5fb9232f5ee4f22c74849b2ee16d133dc`|`18c8ed5d1029916fde5c5063ca5f564f12e1f442`
-`root_20261115_six_control_height_path_scalar_readout.py`|26540|`4a0ab4a7ad8fbd62dd5fced0f15431498934d000af2681e137dc237b8ebaf5be`|`4618ee385777f1afef2fc6c1bc5552c81ac47407`
-`actual119-batch3-height-path124-lambda0p001-recipe.json`|4057|`b590eb0c33d55ff13a1b6ec3722d5dfe9f316a774207a1b8dda7925e6f159416`|`876cd8ff6f75805b31fbb0bedf8156bc5ade9572`
-`public-six-control-height-path-request.json`|22159|`b76f94ada5b146f79c868af219662fdb39b98c9cd9b00b9d8667f34e7f337ab1`|`a00ee387df4ed121078d74af8e6855a11060d32b`
-`visible-larger-public-six-control-height-path.yml`|16958|`7a4b1c05a60ac11ad7a4da639e829f72eba5825e96181fb4893da2bba79e309a`|`8f8ff42fb8e5c55da058d683682254004de332da`
-
-数学基线是actual120发布的 geometry_20261115_six_control_full112.py：42683B/SHA807f6a35e0d66aee7a2f324e4573bd2b9e9be8feab1972e4b073aa8ee91ed7a2/Gitblob32b8dbb61153a97bb937f2868578373148b2b57d。
-
-新request保留原120全部99个source pin，再加本次helper、adapter、process wrapper、reader四件，合计103。旧807f、120wrapper/reader和22e publisher只保来源，不作为124入口执行。原78公开源恢复责任没有减少。新adapter的完整runtime来源另随实际binding保存，不把103个调度pin全冒为同一层数值模块。
-
-完整可逆文字差异为 request124-exact-source-replacements.json，30097B/SHA81beeacd57d413efcc2723f03de084b0d5b66d6b9abd3fb4a00db5437a1b3731/Gitblob6f7aa4829ce0b4b0bd7fb8ff8adb2d7a20a7b807。它列出四个旧base的ref/path/Gitblob、每一处old/new全文及次数；主控可从actual120 ref重建新文件并核完整SHA，不能把replacement字符串交给会解释美元特殊串的替换机制。
+[Original interface specification, lines 22–40](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request124-original-full-height-continuation-interface.md?plain=1#L22-L40).
 
 ## 3. H路径、参数和同一owner
 
@@ -128,24 +112,7 @@ Python原request可逐词绑定；worker JSON会把负零写为正零，所以�
 
 ## 8. 执行接口、来源恢复和预算
 
-底层独立adapter CLI沿807f保留：
-
-    python geometry_20261115_six_control_height_continuation_full112.py \
-      --recipe RECIPE --expected-recipe-sha256 SHA \
-      --accepted ACCEPTED --prepared PREPARED --tail-anchor ZERO_ANCHOR \
-      --tail-config ORIGINAL_T112 \
-      --tail-client exact_20261114_true_tail_client.py \
-      --expected-tail-client-sha256 1cdf0e14ae3f71dd57a8c0ab3036f11943929860296153ca7886e20e7b445a09 \
-      --tail-source-root RESTORED_TOPIC/repro/source-root \
-      --out TEMP/science --work TEMP/factors \
-      --jac-workers 2 --max-nodes 1200 --material-angles 4096 \
-      --physical-angles 4096 --node-heap 1536 --outer-iterations 8
-
-实际workflow经新的stdlib process wrapper启动，并由wrapper设置同一18000秒monotonic总deadline。外部3b8规则runner原2700秒真实pull/rebase/规则变化stop保持；子science checkout仍是触发SHA。规则异常/信号不被归入数学拒绝。原350min compute、330min science step留出真实规则同步、终止与读回余量，不扩大每次原数值预算。
-
-四输入仍从真实公开历史8bd267107cc8710d371f3b62c02986655ac965b0逐blob/size/SHA恢复：accepted b4d2b98a…、prepared0f94dd88…、zero tail anchor e788a28d…、原T112config01930f3b…。两ready原env槽逐真实SHA恢复；其完整tuple在request中。原T112没有initialCheckpoint，不从95/103或其他失败native状态启动。
-
-workflow新trigger为computations/public-six-control-height-path-request.json，独立concurrency visible-larger-public-six-control-height-path。原source恢复、runtime版本、输入和原完整维数保持。按第15条没有upload-artifact、Release或Git raw输出；只发布小脚本/recipe/request/来源SHA/紧凑结论。旧publisher22e不执行。
+[Original interface specification, lines 130–149](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request124-original-full-height-continuation-interface.md?plain=1#L130-L149).
 
 ## 9. 静态事实与尚未执行范围
 

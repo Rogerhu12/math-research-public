@@ -6,29 +6,7 @@
 
 ## 1. 本条四份公开文件
 
-路径（topic内）|B|完整SHA256
--|-:|-
-computations/root_20261116_live128_cached_radial_source_views.py|17055|c694b2b937d8953169fb62c869e4ebe7acdf421eae12ea1393b7faee9e4d9f69
-notes/r518-live128-cached-radial-complete-source-plan.json|48391|4f2097053bddff0bf07a18f09ffa846bd64eb2fa6dd3d9707ab7f24f3ef62f6b
-results/R518-live128-radial-cache-complete-source-composition.md|15739|8f8819d69cef31d113c87b4f7a53bcd4ce9a0e6fb557d7ac1516e6dd312ac7f6
-本接口|由最终交接manifest记录|不将自己的SHA嵌入自己
-
-交接manifest仅供发布者取文件，不是新增数学输入，不进Git。12份展开source、engineering view、compiler生成CPP和任何实际科学raw均不在本条Git清单中。
-
-原基线提交 `8b352f90b97f7c340a2fbebbb11c19080d9a5e08`；原请求实际路径：
-
-`topics/visible-flex-larger-amplitude/computations/public-live128-scoped-original-full112-FD-fullDN-request.json`，
-
-54884 B/`0fa9fe29153913252fd569cb2b99711c85b0afe72d8bc576adf629bd3e3f789e`。
-
-R515已发表提交 `02320c3a035d03c31c4e1fada1d19d9661bf7179`。本条不复制它的两个公开代码：
-
-R515已有文件|B / SHA256
--|-
-geometry_20261116_native_physical_radial_mode_cache128.hpp|5253 / 959d43bffc27665f30dffe4e98bb00fc007ee10fc3f3e519589c0c3d854fcd51
-geometry_20261116_native128_physical_radial_cache_source.py|13235 / 22e64c73005918527815269930f94ad4413bbc129120cb9dd5686a78a58873c6
-
-另完整绑定R515来源JSON：8662 B/`5950052fac0d9c23e96f29421c03df79f4748828b2d7a6e9a4ed7f40bd090666`。其完整kernel/component literal合同保留，本条component输出仍0a7f原字。
+[Original interface specification, lines 8–32](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-live128-radial-cache-complete-source-interface.md?plain=1#L8-L32).
 
 ## 2. 明确集合和真实HERE
 
@@ -116,34 +94,7 @@ results, publication
 
 ## 5. 12个实际source view
 
-文件名均在plan的 `views[].output.file` 与 `roles` 中完整给出。下列全部输出身份均由纯字面操作形成；尚无运行结果。
-
-role|原完整SHA|新B / 完整SHA
--|-|-
-components|2369787d7454c4f3d0e9f91cbf4f82327f73046bc637c6180361bff877d0b866|32429 / 0a7f47213789bc4779a6241b121f636d2356302b9f258fdf7a94b3dec4b02f8b
-owner|5c1d4908fe6cca3917ef8ad6ed6269251e29b99efbb81e54b91b4f43391fc3b5|18902 / 561c1db5122086abab05aa968db4597b46fad77ab887bd7c5faac985a6bdd3ae
-assembly|08d48b55934e5306258d70a26aa8f8f57c89f71b45f6175b777ab46405cd43eb|28615 / 2807377e96e127af2aee6ca3257bafbd8f6b884a5c80e0959d985e8b4d35bffc
-system|e37b13457b9dd9cbd0e918a2bf98988b5027b49fad5c54ffd824016dd2efa7c2|29003 / 1cf6338e47541cb3af65d507de462dd6143f35aea7661575e8bc45c07fb5c86b
-qr|faac8b013b9151ba92760962d4303c847301a9057834e7230ab37ea6d0c04b49|21844 / 9c2cf83ec714f1e225071228320c169416a6ff86eddce0c717163a323a3a83dd
-pipeline|137cc95996dca1d876640fb81e4fd3290d41e32e9b23027cb29d103b5cb0eda8|19348 / 436db54132702cf448169e93a1d6d6d1327a63d5fbce1de1c4dd30ec87912fcd
-call|c20af799243d35a045c9c5be7900fbd19bb8b391acb9efb26fe9c5265566cd21|34383 / e9978c3a4692cee5ab7c27339272a45c18ffe5108fd32e8e3531cc4044b29296
-worker|8cc51b3e1a1c232c8b5769ef1cfc39261deb7aba84d0b8365b62cbf88c270b72|8181 / 16dd7cb9f1ee91c43d06620aebc3cdf2e67fe75d416caf3c1d118aff9f3e39ae
-client|9f32e5ddd376016e51f678d9f0328727e63d8aacb5c4583046dc705949cc1894|31726 / d4b9a1cae39c744e1b579faa4d3559a5fe2ad3e33a052324cb3099d3c26f56aa
-fulldn|63bbbefcfda8ae5761be314da743afc5291ad1a83749cf6d554003d429f5508e|36808 / 9799a1b33ae52d1e5137ac51207bf48b01d41753732ec67225f738e17f764f91
-runner|6f211144ec8411f60981d699841e18c75d7f3f8000ee8ba8fe5d500322ad8dde|39021 / 86e416fb5d905bc85864931953d2fbc978f0585f117269b295c5bab3de0cefbe
-reader|687168ef5ec3414c79667deda4df40c233e60265c1b12605c40a891964f709a7|38722 / c186444eacb89add6e75ff6730851978ad8ba581f99dd447154fd5c258b15c2a
-
-全部12个展开源合计338982 B，仅未来Actions内部生成。计划不保存它们作为base64、压缩源码或分块数据；只保存完整明示literal差异，旧source全文pin和最终输出SHA。这里不是规避科学raw输出预算。
-
-每个file单独的 `view.baseline` 给真实原名/bytes/SHA；`patches` 给id/before/after/count；`output` 给新名/bytes/SHA。12个role共71个明确literal替换项，不对运行输出作字符串编码。
-
-尤其：
-
-- owner完整embedded VIEW_PLAN仍以8855原wrapper为baseline；它的完整derived engineering文本为39154 B/`ce39e94d07b279bf136bd2af007e3f0f664015e37be3a8ea2197b7cd392696b7`。
-- system的 `SNAPSHOT_LAUNCHER/SNAPSHOT_HOOK` 真指向新client/call；QR指向新system，pipeline/client对应实际pin。
-- client旧18 pin原样保留，再加8下层view和2R515源码成为28；fullDN旧所有pin同样保，并加入新client和新下层。
-- component仍R515原0a7f，stage/precision/RK/226双mean/所有224列没有新视图数学变更。
-- response assembler仍实读同call全部实际component和末128、packet、原H身份，不能只拿sourceSHA造响应。
+[Original interface specification, lines 118–147](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-live128-radial-cache-complete-source-interface.md?plain=1#L118-L147).
 
 ## 6. 原完整执行CLI与实际生命周期
 

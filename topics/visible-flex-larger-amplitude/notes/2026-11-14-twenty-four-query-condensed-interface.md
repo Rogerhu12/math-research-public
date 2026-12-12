@@ -31,36 +31,7 @@ $\beta^2$最小值`-0.00928897249979821`，物理角
 
 ## 2. 四份独立源码及冻结身份
 
-新独立文件|字节数|SHA256
--|-:|-
-`geometry_20261114_twenty_four_query_domain_operator.py`|32451|`06933e9341664d63b5a9eaeb00998daa1be7b1c1d143a60f1ae2ef05efa9db36`
-`geometry_20261114_twenty_four_query_condensed_warm.py`|42798|`b453b53d4ae759e0bc50d5d789beb04e53c18903adaf427c2a28c0382827d452`
-`geometry_20261114_twenty_four_query_condensed_response.py`|2622|`87261854684d5844c97d59b328db2aa070b015b565baf46dfb7e811808b3bb87`
-`geometry_20261114_twenty_four_query_collocation_observer_warm.py`|16732|`f6639751ea97bd857ad05ad0a36d38d11024dac25f6ecc0610fef2d9fe90cf35`
-
-四源位于`/tmp/visible-larger-twenty-four-source/`。旁置各`.py.diff`
-保留相对冻结23源的完整差异，旧23四源不改。
-新domain钉住原23domain
-`755d9bf2a01c5c417b28bfd265ee76712bba54a9fdeddf34ea56c4668abefe98`；
-新warm钉住原23warm
-`1fe5b698e452112583ee82a81ab7890095c7f3f31de05cdfb60c79e35039721c`，
-并递归保留原`SOURCE_NAMES/FROZEN`及完整父producer。
-
-原R270库保持
-`84792d912120058c19c90097c5de7ded6f82ffea8aba61a8ac34c3eb961cac0b`；
-局部QP保持
-`ea93b88df867bd2d365bb783963ad4455d652057252384c2eecba899433e2173`；
-完整QR保持
-`596356c06f710869b3bc26931ddaa87d66fe892bcf7920a25b42453b66bfa722`。
-完整原A/J、边界、标量profile、338维物理场、112维core/tail及3个
-全局control不改，C投影、完整R270、QP与warm引擎的公式不改。
-
-`twenty-four-source-static-check.json`为4614B，SHA
-`f4a2cc6f3bf83d1ac48f51ee781bafc84440547ceac8b9abbd2bf9e74646c6ca`。
-19个原核心/只读observer函数AST、原mid导数赋值AST与23相同，FD
-全文仅名称和身份替换可逆；当前16LEFT/8MID行序、双source pin、
-实际74父pair文件SHA均静态核过。这里只做源码、字节及整数布局检查，
-没有导入科学模块或执行任何数值模型。
+[Original interface specification, lines 33–64](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-14-twenty-four-query-condensed-interface.md?plain=1#L33-L64).
 
 ## 3. Typed行序与保持不变的完整支持
 
@@ -173,34 +144,7 @@ R270路径使用全部7101局部未知量并保持原$g=A^Tb$、pure-global/core
 
 ## 6. 首次真实父pair与同schema续接
 
-首次输入严格为实际74的新warm/status：
-
-字段|原身份
--|-
-science run/source|`43659610548` / `145d7a53ec05a64d39d0a36ac3e441e3475cb9bf`
-parent schema|`exact-constraint-twenty-three-query-condensed-complete-H-warm-v1`
-原压缩warm|4849039B，`204b208393218923f8abf9a36b6f03d29306409155447f561b2c2f4c373001a3`
-原JSON status|2532904B，`09d944723fb6be152e90ba283fc44d33d455f1a52bc73787a329fcdc7d97ea73`
-公开status gzip|291640B，`b481c6154bb0359cb4e5e92144728f95acef4e82f0212045965e636d380dc608`
-
-公开目录是
-`notes/public-actions-43659610548-1-condensedqp/twenty-three-condensed-warm/`。
-工作流透明解压status并核原JSON字节SHA，不重新序列化；warm使用原
-压缩字节。原JSON与gzip同时存在时，解压字节也必须相同。
-原大status仅通过正常终端或公开Actions读取，不经小文本connector
-整取或机械拆块搬运。
-
-新schema为
-`exact-constraint-twenty-four-query-condensed-complete-H-warm-v1`。
-首次23-schema父必须匹配实际74双SHA；未来真正完成的24-schema
-warm/status可用显式新双SHA再进行一次模型调用。原完整producer子树、
-mesh、scalar及常值core/control继续由原validator核验。当前独立执行
-observer身份与数学24warm身份分别记账，历史23子树不改名。
-不把prepared、pending或未接受trial当完成父场。
-
-父场与新warm仍明确`success=False`和
-`new_coupled_finite_acceptance=False`；实际优化下降不等于完整DN、
-闭面或同g精化成功。
+[Original interface specification, lines 175–204](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-14-twenty-four-query-condensed-interface.md?plain=1#L175-L204).
 
 ## 7. 精确CLI与原预算
 
@@ -246,29 +190,5 @@ native解。此warm入口没有新增native调用、全DN联解或闭面审计�
 
 ## 8. 原件保全与唯一工作流责任
 
-输出保留原model/trials、typed角读数、原mid及collocation只读observer、
-B/Gamma/Pi/原端点捕获、R270局部root/affine/recovery、QP数组、同模型
-C/H比较、完整原残差后验、新warm与FD身份。observer只读取原evaluate
-返回值与原一次weights，不新增科学调用；观察异常仅记报告，不改原
-finite、merit、返回值或决定。
+[Original interface specification, lines 248–274](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-14-twenty-four-query-condensed-interface.md?plain=1#L248-L274).
 
-geometry独占`/tmp/visible-larger-request76/`中的唯一workflow/request
-草稿；root负责普通Git、真实pull/README检查、推送及唯一实际调度。
-本接口不创建第二个dispatch。工作流仍使用原condensed触发路径
-`topics/visible-flex-larger-amplitude/computations/public-condensed-qp-request.json`，
-父74透明gzip恢复、原环境和全部预算/门沿用，publisher当前冻结为
-`22e640bb764936215e0bf0d2a4cefcb69808e27b2c81cf0c6b94a751a1e5b9ca`。
-已交付的唯一草稿及原字节身份为：
-
-geometry草稿|字节数|SHA256
--|-:|-
-`visible-larger-public-condensed-qp.yml`|24481|`96660ef6f2d7c193341857d268824c87e4389f788ddf53bc31807530e1c2ecbc`
-`public-condensed-qp-request.json`|14151|`ea45ed8054693e21694d07720ee5c519d28863a721f492ab638b7e2f2f8e94ee`
-`static-check.json`|13919|`162801918d7f881f9a5163d800e162d049f09027d9811a73f26500f77b8eafec`
-
-旁置workflow/request完整diff；该静态回执核51个源pin、11段bash
-语法及6段内联Python AST。这里的SHA由实际文件字节核对，未运行科学。
-
-本次只交付新源和静态检查，尚无request76科学读数。实际完成后先读
-全部原试步、最近拒绝阶段、新父pair及FD，再记录完整byte reader的
-真实范围；附加字节读取不成为暂停主线的新科学门。

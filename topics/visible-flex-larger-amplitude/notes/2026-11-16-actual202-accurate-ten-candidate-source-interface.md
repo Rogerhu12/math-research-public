@@ -103,31 +103,7 @@ coast center 诊断只在 Actions 用当前 factory 原完整 `coast_length` hul
 
 ## 6. 独立 driver 的完整参数与来源
 
-```bash
-python computations/geometry_20261116_actual202_accurate_ten_full453_frozen450.py \
-  --recipe <candidate-bind/actual202-accurate-ten-full453-frozen450-recipe.json> \
-  --recipe-sha256 <实际最终recipe SHA> \
-  --candidate-binding <candidate-bind/adapter-result.json> \
-  --candidate-binding-sha256 <实际adapter-result SHA> \
-  --accepted <真实原accepted96> --accepted-sha256 <原b4d2完整SHA> \
-  --complete-seed <真实原699乘453初猜文件> \
-  --factory-directory <当前72c输出> --factory-result-sha256 <实际SHA> \
-  --tail-config <当前joint config> --tail-config-sha256 <实际SHA> \
-  --tail-source-root <当前临时恢复的原source-root> \
-  --tail-client <computations/geometry_20261115_current_C_pruefer_joint_tail_client.py> \
-  --jac-workers 2 --node-heap 6144 \
-  --out <当前owned完整科学输出目录> --work <当前owned临时work目录>
-```
-
-driver schema `R449-actual202-projected-accurate-ten-joint-full453-to-frozen450-physical-DN-v1`；recipe schema `R449-explicit-actual202-projected-accurate-ten-joint-full453-to-frozen450-recipe-v1`；helper schema `R449-actual202-new-accurate-ten-candidate-adapter-v1`；参数文件 schema `R449-actual202-original-ten-word-candidate-input-v1`。
-
-driver 相对已刊5400只改独立身份、helper/原5400基线 pin、非零xi的新候选校验及输入/事件元数据。`PhaseLease`、`prepare_design`、`prepare_frozen`、`run_phase` 完整文本不变。新 `recipe_input` 调用 `read_bound_candidate`，按当前 helper/driver实际文件身份、当前生成recipe/factory/config receipts及全部十个 binary64 words 绑定，不接受给旧180点换一个 origin 名字。
-
-直接 source 闭包保原 c71d joint driver、3bc profile、43f checkpoint、62010 live hooks、72c factory、7ded numeric、a248 augmented，并明确新增 helper 和原5400 baseline。运行时继续合并原 c71d 的真实递归 closure；这里不把九个直接 PINS 误称完整全部 runtime，也不把原5400作为当前执行入口。未改的 hook 用实际传入 `driver_source` 记录当前身份，不硬锁旧5400。
-
-第一阶段 `design453` 真实执行新族七shape固定、三active的完整453方程；原 actual-H FD、全部 native 32×10/tol2e−9、完整338×112与原 final audit、fullDN/collocation/BC 均保。只有原453完整接受且43f实际 capture 后，第二阶段才从该实际十词和场产生 fresh450 seed；它独立重新形成全450 RHS、preflight、current-H、FD/native/fullJ/final audit。第二阶段不是删除三个方程后重标原453结果。
-
-两个阶段共享同一真实 raw client；lease的 `close` 仅释放本phase引用，实际 owner 只在 driver `finally` 关闭。原成功/异常/native关闭字段和每phase未访后缀保留。`adapter-status.json` 的 `actual_final_checkpoint` / `actual_final_checkpoint_directory` 仅在实际当前450成功后有值，43f checkpoint中 `actual_driver_source` 是本新driver，不伪造旧203来源。
+[Original interface specification, lines 105–131](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-actual202-accurate-ten-candidate-source-interface.md?plain=1#L105-L131).
 
 ## 7. 下一完整入口和真实原钟
 
@@ -139,11 +115,7 @@ driver 相对已刊5400只改独立身份、helper/原5400基线 pin、非零xi�
 
 ## 8. 读回、失败和清理范围
 
-adapter每phase只输出一个必要JSON：`BEGIN_R449_CANDIDATE_NECESSARY` / `END_R449_CANDIDATE_NECESSARY`。`adapter-result.json` 是相同 canonical ASCII JSON含末LF；完整body限90000字节。超限保实际临时文件与身份，输出明确 `complete_necessary_readback=false` 并返回70；不编码、切块或截字段骗过限制。正常退出0，实际异常2，运输超限70；科学producer/native自己的失败不能借这些数字改称成功。
-
-adapter异常保 `repr(error)` 与 traceback 于该临时小报告，若因完整异常造成超限也诚实70。driver的原异常/phase/native调用和原大科学表继续由未来必要reader按已声明范围读，不在此重复搬运。所有文件落在严格 `RUNNER_TEMP` 子目录，adapter要求fresh目录；本源自身不删除/上传raw、不建立artifact，不给过去已删raw造恢复文件。
-
-来源不匹配和真实科学域失败分开：前者是参数/程序绑定错误；原严格结构条件保原factory含义；原domain证书未完成不等价BVP新增拒绝；center诊断不控制dispatch。新的准确点能否满足全域、112 far/native、453/450、全闭metric/reach/held都留待真实公开计算。没有以有限维投影、函数独立或浮点秩当准确证书。
+[Original interface specification, lines 141–147](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-actual202-accurate-ten-candidate-source-interface.md?plain=1#L141-L147).
 
 ## 9. 已完成的静态工作与未完成责任
 

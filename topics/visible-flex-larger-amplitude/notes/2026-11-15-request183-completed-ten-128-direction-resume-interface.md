@@ -90,55 +90,13 @@ $S_j=0.01\max(1,|p^{157}_j|)$，$0\le j<9$，$S_9=0.01$。这里0.01为冻结搜
 
 ## 7. 全局资源、规则同步与清理
 
-层|固定责任
--|-
-producer|原2400秒科学clock，只建立一次，不在16块重置；包含初始、实际搜索和可到达的final消费者
-wrapper child|原2400秒墙钟，含导入/setup；SIGTERM请求原partial checkpoint
-退出宽限|原90秒，随后才能kill；必须wait/reap所有本wrapper启动的child
-元数据reader|300秒，30秒退出宽限
-science step / job|50分钟 / 65分钟
-原规则runner|原3b8源，2700秒真实pull/rebase/read规则；只更新已核README baseline
-
-外层child时钟比producer开始更早，可能先达到deadline；这种实际资源partial不把未执行的final重标为通过。初末FD或Arb较长时同样可能未付，不临时缩预算或降门。规则变更导致停止与数学全拒分开。
-
-独立workflow设置 `merge.stat false` 避免历史大数据删除的diffstat读取；原真实pull逻辑不改。科学checkout/source始终绑定当前实际push，规则runner自己的原baseline/改写H责任保留。子进程不继承GitHub输出及显式凭据变量，规则同步所需权限仍由原外层负责。
-
-只有必要摘要完整且≤90000、三份receipt逐字核对、实际owner静止且所有children已wait/reap后，才显式删除本request拥有的临时科学树、四输入和78源缓存。读回失败/超限时不主动删同job现场，但runner销毁后不存在长期恢复承诺。没有原数据入Git/Release/artifact，输入Git对象缓存也只是临时runner存储。
+[Original interface specification, lines 92–107](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request183-completed-ten-128-direction-resume-interface.md?plain=1#L92-L107).
 
 ## 8. 源闭包和独立身份
 
-- 全source表从原178r3的112件保留全部字节，再增加新producer与新wrapper，合计114。
-- 支撑表保原10件，再增加新reader，合计11。原728ac作为纯元数据帮助源被实际import；旧wrapper不执行。
-- 新producer直接 consumed closure 为46：原九祖先41 +冻结family0924/model8cb8/search6b55 +旧178producer3e5只hash基线 +当前producer。
-- 与原178的45件闭包相比只追加当前独立producer，原45个摘要都保留；旧3e5 main不运行，不能称本次仍由旧schema生产。
-- 新producer schema `R259-completed-ten-persistent-scaled-Newton-continuation-v1`。
-- 新配方 schema `R259-completed-ten-persistent-Newton-resume-recipe-v1`。
-- 新wrapper schema `request183-one-persistent-completed-ten-continuation-v1`。
-- 新必要reader schema `request183-complete-ten-continuation-necessary-readback-v1`。
-
-配方允许两种明确来源：本次硬锁的真实178r3末十词；或将来本producer own-schema的真实已完成、至少一次接受的十点。后者必须提供真实run/source/status/summary身份、producer一致及完整十字符串；当前请求没有填入任何未来对象。未来更换父配方/请求的来源绑定仍须完整说明，不能仅替旧origin标签。基础表、固定S、形状与原policy保持。
-
-四输入逐原size/SHA从同历史commit恢复。原accepted配置、prepared完整mesh、零尾anchor、T112-config仅承担原有限对象输入责任，零尾anchor不冒本次当前非零native锚。
+[Original interface specification, lines 109–122](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request183-completed-ten-128-direction-resume-interface.md?plain=1#L109-L122).
 
 ## 9. 冻结文件、实际入口和完整差异
 
-文件|bytes|SHA256
--|-:|-
-`geometry_20261115_completed_ten_joint_newton_resume.py`|41433|`57569d4734ec10f64db71416ab2e61a37db2b724addad64413938c16d803f1d6`
-`root_20261115_completed_ten_joint_newton_resume_readout.py`|23326|`eed7c6a5de9c83bf7bd6ecffa034bb8e0e57f00dac0c26651d3b6429a404e91d`
-`geometry_20261115_completed_ten_joint_newton_resume_temporary.py`|22267|`8b9d994b749bdbfc1d2435aeb60f75fe2362aaa19ae4050e988b56abf1e2ca50`
-`completed-ten-joint-newton-actual178r3-parameters.json`|11689|`ea0aa4ea67fb5a1dbc883cd5b641bc230414516a8a1fa79bf55fd3d1e38cf2bb`
-`public-completed-ten-joint-newton-resume-request.json`|49751|`6a5ef150715a4ee2256a8bb23e5db8be69f158ca531f1440dada39fb787e8fd9`
-`visible-larger-public-completed-ten-joint-newton-resume.yml`|27272|`a14fc2eb08e97afed669d4aefac253dd281f95a48806e7ac2e87103d3ae7b721`
+[Original interface specification, lines 124–144](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request183-completed-ten-128-direction-resume-interface.md?plain=1#L124-L144).
 
-科学入口通过wrapper实际传入 `--directions 128 --backtracks 20 --decimal-digits 50 --interval-bits 160 --interval-depth 14 --wall-seconds 2400`，其余四原输入与参数配方由请求路径及真实SHA提供。wrapper一次启动一个科学child，不启动16个重新初始化的owner。
-
-唯一push触发文件为
-`topics/visible-flex-larger-amplitude/computations/public-completed-ten-joint-newton-resume-request.json`；
-新工作流为 `.github/workflows/visible-larger-public-completed-ten-joint-newton-resume.yml`。本稿不触发运行，不含实际183run。
-临时输出 `completed-ten-joint-newton-resume-temporary/science/completed-ten-joint-newton-resume-status.json`；summary原帧
-`BEGIN_VISIBLE183_COMPACT_SUMMARY` / `END_VISIBLE183_COMPACT_SUMMARY`，SHA不含日志分隔LF。实际目录细节以冻结wrapper的 `science` 路径为准。
-
-完整文本差异分为producer相对3e5、reader相对728ac、wrapper相对960507、recipe相对原8891 B、request/workflow相对178r3六份；另给文字replacement来源表。producer numerical6b55文件保持原15144 B / `6b55a6d223f0103bb0396a578d89cfd06c6b4888d38dbb4d518eaa3ecb6f2861`，family0924/model8cb8均不改。只做源文本、JSON及字节检查；未在本地导入或执行科学，未增加独立fixture、精度验收或审批流程。所有实际语法/依赖检查仍沿Actions已有前置。
-
-下游真正全三非线性校正的185是另一独立算法责任，不在183中暗接，也不借其未来结果说明183可收敛。

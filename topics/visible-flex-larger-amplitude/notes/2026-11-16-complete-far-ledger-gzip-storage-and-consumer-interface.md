@@ -23,15 +23,7 @@ source-plan的schema为R498-complete-temporary-gzip-core-source-view-contract-v1
 
 ## 3. 实际来源层级和必须级联的差异
 
-完整顺序为：
-
-1. 原冻结公开源与祖先生成计划按原入口恢复、核身份；
-2. R496的49个实际新source先按其原完整合同生成并绑定；
-3. 对原32b0与47d7，以及刚实际生成的R496 same/union，应用本plan四处准确差异，输出独立新basename；
-4. 对218自己的worker/client/driver/CP/owner/pipeline/readers/postsolve来源闭包作真实新名和SHA级联；
-5. 在真实computations/HERE下核最终全部实际字节，再调用原相应CLI。
-
-第4步由218完整入口负责。没有用“原tuple数学相同”绕过任何实际source检查。plan的output身份是**第3步的精确预览**，不是第4步完成后的218最终身份；若第4步还需改变来源常量，则最终文件必须另记真实bytes/SHA，不能继续引用预览SHA。
+[Original interface specification, lines 25–35](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-complete-far-ledger-gzip-storage-and-consumer-interface.md?plain=1#L25-L35).
 
 ### 四个实际基线
 
@@ -107,30 +99,7 @@ storage.gzip_mtime|0
 
 ### 4.3 完整绑定 reader
 
-精确签名保持原bound_stream调用位置：
-
-~~~python
-chosen, identity = bound_stream(
-    directory, descriptor, budget,
-    selected=None, visit=None, progress=None)
-~~~
-
-budget是原caller当前对象，不是新预算。gzip路径先完整核stored bytes/SHA，再用gzip.open以二进制逐原行读取，核完整decoded bytes/SHA/rows。两个pass都在原budget.check下。没有把解压后的全文件写回盘。
-
-selected/visit与5f14原接口完全同义。prepared/commit仍可selected=False，但它们的每字节、每行、完整双身份仍真核；far modes和anchor leaves保原选择和原科学检查。
-
-返回值保原：
-
-- directory及完整descriptor；
-- actual_full_bytes_read/actual_full_rows_read/actual_sha256，此三项明确为解码后的完整原逻辑流；
-- 另给actual_stored_bytes_read/actual_stored_sha256；
-- actual_decoded_identity；
-- original_stream_fully_verified；
-- complete_plaintext_ledger_materialized=false。
-
-progress新增stored与decoded的声明/实读范围及当前行地址。预算或解码中断时，complete_original_scope_returned=false，保当前阶段和原异常类型。外层仍负责原剩余ledger列表、全部unpaid和总体terminal记录。helper不吞ResourceStop，不重新分类为数学失败。
-
-旧未压缩descriptor保持原bytes/rows/SHA。带.gz而没有本storage合同的文件不被当成已登记新流；有storage却不完整时也不伪通过。
+[Original interface specification, lines 109–134](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-complete-far-ledger-gzip-storage-and-consumer-interface.md?plain=1#L109-L134).
 
 ### 4.4 原必要 reader上的补充
 
@@ -185,22 +154,7 @@ R464外围M必要|真正调用新union的原readback；保存actual_new_sampling
 
 ## 7. 实际CLI、目录与资源
 
-本helper没有科学CLI，没有独立新run，也不创建后台任务。四处视图沿原各CLI：first使用原sampler完整参数，same和union保sample/configure/readback，BASE保原metadata argv。没有增加一个科学门或独立审核步骤。
-
-level1是公开source中明确的存储工作选择。首入口depth2、32bit work-only目标、全部field plan/原13,850等只作为R478实际事实，未来数量必须由新的实际plan决定。不得把R478旧words或旧C盒当作218的新结果。
-
-原namespace 18900秒科学计划、末2700秒必要读取、每个原OwnedChild、TERM→KILL/reap/quiet、同actual deadline和所有remaining clip沿218真实组合。编码/解码耗时实际落在各原调用中；不偷偷重开钟。存储helper没有seconds参数。
-
-每个原resource free观察仍是真实disk_usage；BVP启动仍34359738368，原free-stop/2GiB等按对应入口既有参数，不能因逻辑文件大或压缩已启就无条件放行。
-
-caller仍须完成：
-
-- 源的完整实际生成与身份绑定；
-- 原同job field/geometry/accepted父来源；
-- 所有实际必要readback与其原90KB限制；
-- 进程确已quiet后，按原总workflow的真实marker与scope判断最终清理。
-
-本helper从不删原文件、缓存或生成目录，也不上传raw。单份必要仍可能因过多失败/未决超限70，本次不承诺必低于90KB。
+[Original interface specification, lines 187–204](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-complete-far-ledger-gzip-storage-and-consumer-interface.md?plain=1#L187-L204).
 
 ## 8. 218级联的最低清单
 

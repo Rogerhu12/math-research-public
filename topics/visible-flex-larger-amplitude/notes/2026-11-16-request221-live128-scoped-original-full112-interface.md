@@ -6,20 +6,7 @@
 
 ## 1. 当前发布文件和精确身份
 
-路径相对仓库根；下表的 workflow 位于 .github，其余位于主题。所有文件单件小于100000 B。
-
-当前文件路径|bytes|SHA256
--|-:|-
-topics/visible-flex-larger-amplitude/computations/geometry_20261116_live128_scoped_original_fullDN_owned_run.py|38924|6f211144ec8411f60981d699841e18c75d7f3f8000ee8ba8fe5d500322ad8dde
-topics/visible-flex-larger-amplitude/computations/root_20261116_live128_scoped_original_fullDN_necessary.py|35283|687168ef5ec3414c79667deda4df40c233e60265c1b12605c40a891964f709a7
-topics/visible-flex-larger-amplitude/computations/public-live128-scoped-original-full112-FD-fullDN-request.json|54884|0fa9fe29153913252fd569cb2b99711c85b0afe72d8bc576adf629bd3e3f789e
-.github/workflows/visible-larger-public-live128-scoped-original-fullDN.yml|13301|83849e83d91baffa78ee2cde101a11e8474ce808d191f9dc44cf8c321ebd90ef
-
-完整条件说明为 results/R508-live128-scoped-ownership-and-original-input-repair.md，12168 B / a28c1cec4acd4c2ff461b649193a208cb71856eebbed5e845bb43cc64acf083d。本接口、完整原 baseline diff 和小 publication manifest 供精确交接；后两者无需作为重复主题数据发表。
-
-当前 request schema 是 public-live128-scoped-original-full112-FD-fullDN-request-v1；request_number=221；namespace 是 RUNNER_TEMP/visible-live128-scoped-original-fullDN221。
-
-outer schema 是 R508-live128-scoped-original-full112-owned-procedure-v1。必要 reader schema 是 R508-live128-scoped-original-full112-necessary-v1。两者都核实际当前 run/source/request，而不是在原219目录上换标签。
+[Original interface specification, lines 8–23](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request221-live128-scoped-original-full112-interface.md?plain=1#L8-L23).
 
 ## 2. 原数据与实际父链
 
@@ -96,27 +83,7 @@ run 自己调用 rules/science。原3b8 rule monitor源码不变；按实际核�
 
 ## 5. 唯一原 clock 和容量
 
-run 首次建立 R493-original-full112-live128-job-deadline-v1：总科学19200秒，在实际原输入恢复完成之后、第一次原rule sync和native factory之前开始。新的 H 或组件不重启 clock；全部每 call cap裁实际剩余。
-
-参数|原值保持
--|-:
-workflow job timeout|350分钟
-science step timeout|320分钟
-原科学秒数|19200
-末读回/清理reserve|120秒
-node heap|6144
-Jacobian workers|2
-max_nodes|1200
-material_angles / physical_angles|4096 / 4096
-outer_iterations|8
-extension_step / taper_fraction|0.005 / 0.4
-native eta|字符串1
-exact workers / factor bytes cap|2 / 2147483648
-owner / replay caps|6000 / 1200秒
-stage / boundary / endpoint / audit caps|8000 / 600 / 600 / 1800秒
-最少起始空闲 / 运行reserve|68719476736 / 2147483648 B
-
-原数学最多18个 uncached protocol call只是控制流上限，不保证资源足以全部完成。临时容量不足、绝对钟或实际错误按原记录保留。没有借用另一条连续 C 链的18900/2700钟。
+[Original interface specification, lines 98–120](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request221-live128-scoped-original-full112-interface.md?plain=1#L98-L120).
 
 ## 6. Scoped quiet 的真实权限范围
 
@@ -130,20 +97,7 @@ stage / boundary / endpoint / audit caps|8000 / 600 / 600 / 1800秒
 
 ## 7. 必要读回、原退出和真正清理
 
-新reader的原数学/结果选择器逐字保留。它先核request/source/run/ownership并实际quiet，未付时不读科学文件；已付后才读实际preparation、execution、每call原trial/方向/未访、原FD、fullDN、规则和错误。原必要选中字段不从SHA恢复，也不从空文件推成功。
-
-唯一帧：
-
-~~~text
-BEGIN_REQUEST221_SCOPED_LIVE128_ORIGINAL_FULLDN_NECESSARY_SUMMARY
-END_REQUEST221_SCOPED_LIVE128_ORIGINAL_FULLDN_NECESSARY_SUMMARY
-~~~
-
-唯一ASCII JSON含末LF，最大90000 B。reader正常返回0；metadata读取错误2；quiet未证3；超限70；各实际原因独立。超限只留下原完整本地对象receipt，不能拆包、截断为成功或编码搬大科学树。report只逐字转发这个对象，绿色report不替换其科学字段。
-
-清理仅在完整必要对象与实际source/run/request一致且再次quiet后执行本namespace的rmtree。科学失败若必要范围完整仍可清；读回失败、未知owned或仍执行的子进程不能清。workflow的保留分支改用单行Python -c，无PYSKIP heredoc；将来真实执行才有removed=false记录，不能从源代码提前声称已发生。
-
-必要对象放在namespace外的RUNNER_TEMP根下，原raw不上传Git或artifact。程序保留后的runner最终销毁不等于本程序已返回逐项删除receipt。该边界与R502记录一致。
+[Original interface specification, lines 132–147](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request221-live128-scoped-original-full112-interface.md?plain=1#L132-L147).
 
 ## 8. 最小改动与未来实际登记
 

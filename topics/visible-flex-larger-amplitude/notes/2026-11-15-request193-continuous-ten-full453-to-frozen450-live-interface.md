@@ -12,26 +12,7 @@
 
 ## 2. 唯一请求及九件发布清单
 
-源码和请求均落在题目 computations；工作流落在仓库 .github/workflows；本文落在题目 notes。完整字节身份如下。
-
-角色|文件|bytes|SHA256
--|-|-:|-
-hooks|`geometry_20261115_continuous_ten_full453_frozen450_live_hooks.py`|10762|`bedb6ca2e926cb2dd689246bc3ca47f561c5a5055d2e8c24237daf98bda88812`
-driver|`geometry_20261115_continuous_ten_full453_frozen450_physical_dn.py`|33794|`11dd72f42ce955d341852dcc3637e1164e488810eff98c9204843109ba7c3db8`
-pipeline|`geometry_20261115_selected_coast_continuous_ten_pipeline.py`|28580|`be5b2bbf2b8f032c7e690753ce9df4ae737d2ecec37d8c3a1e1129a6a7dc42f3`
-launcher|`geometry_20261115_continuous_ten_full453_frozen450_launch.py`|19366|`6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66`
-owner|`geometry_20261115_continuous_ten_two_phase_owned_process.py`|14019|`138ea16a6a8d3ff1b39bbb934e2837810bff218a6aecba19ed08a46fb4af278c`
-reader|`root_20261115_continuous_ten_two_phase_necessary_readout.py`|25701|`622f4f3c8255a4980e931457f912cca1ee00d25af965da18f39aecc6860c8d72`
-request|`public-continuous-ten-current-C-full453-frozen450-request.json`|79920|`052c4fb1ad153e93578826d3e8270e8e2c3a06b486f62409def0386518184780`
-workflow|`visible-larger-public-continuous-ten-full453-frozen450.yml`|83716|`e4bab919f784a3933e4ac76f2bd32d7c6cc148cf38f2fc663ff0886319c311c0`
-
-本文自身身份由同目录 publication-files.json 列出，避免自引用 hash。该清单和完整差异供源文本审阅，不是新增科学验收件，不要求提交其本地回执。所有新正式文件均小于100KB，没有把可重算数据编码或拆分入库。
-
-请求 schema 为 `public-continuous-ten-current-C-full453-frozen450-request-v1`，request_number=193。工作流只监听这个新的请求路径：
-
-`topics/visible-flex-larger-amplitude/computations/public-continuous-ten-current-C-full453-frozen450-request.json`。
-
-独立临时 namespace 是 `visible-continuous-ten-current-C-full453-frozen450193`，不修改187的请求、工作流、目录或真实运行。触发前本合同不宣称已存在193 run。
+[Original interface specification, lines 14–35](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request193-continuous-ten-full453-to-frozen450-live-interface.md?plain=1#L14-L35).
 
 ## 3. 实际来源、准确点与十族
 
@@ -156,23 +137,7 @@ owner保原pid/start_ticks/pgid/sid身份、隔离science组、信号转发、wa
 
 ## 10. 单份必要读回与清理
 
-新的metadata reader以冻结187 reader为原文解析工具，不import科学模块，也不重新算科学maxima、矩阵、域或解。每份语义summary仍为单份ASCII JSON、含LF、≤90000B；没有把大科学树编码/切段传输。
-
-193 BVP necessary返回：
-
-- 本作业launcher真实启动/退出/资源/静止记录，两阶段全部状态及异常/未访后缀。
-- 实际sampler各已存在mode/未付范围及原错误；成功112far完整区间表只整体identity，Actions内仍读取原件。
-- 每阶段原FD全部已存在方向、三误差层、两个Richardson层、两个收缩比和原flags；表只合并列名，另保原key-set以区别absent与null，不删失败。
-- 每阶段原fullDN必要状态、原终审计与cut量；checkpoint成员按原SHA全核。成功场大数组只身份，不经工具传输。
-- 同一个实际native目录只读一次。全部原trace/trial/linear-child原记录在Actions内parse；每个call的最后实际iteration trial标量全部返回，较早native trial及成功factor大表只identity。
-- 全部失败/未完成linear-child与首末实际child保必要字段，成功每RHS大maxima表只identity；不声称root逐值读过这些未输出的大表。
-- 所有实际owned file总字节scope、原日志错误索引、读错及省略索引identity。原目录缺失按未开始/失败说明，不以空目录冒完整科学。
-
-单份上限若实际超出，输出诚实over-budget小失败，exit70，complete=false，不写成功cleanup marker；不抬90K、不伪complete、不改科学acceptance。容量是实际结果属性，本源未以本地科学或假fixture预测保证其一定足够。
-
-各不同语义原C、cut、far、construction、BVP必要摘要沿原report job接口分开保存；这不是为重建一棵大数据树拆包。R400完整成功成员留在本次临时目录直到全部必要读回完成。
-
-读回成功不代表科学成功。只有原所有必要readback结果和marker按SHA/当前run/source一致、owner静止且原cleanup合同满足，才删本请求可重生目录。科学失败但必要记录完整可以依原合同清；必要读回失败/超限主动skip，静止原件只随runner生命周期消失。活跃process、未静止partial、别的请求目录不删。
+[Original interface specification, lines 158–176](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request193-continuous-ten-full453-to-frozen450-live-interface.md?plain=1#L158-L176).
 
 ## 11. R409、SavedPrefix与未来同场消费者尚未执行
 

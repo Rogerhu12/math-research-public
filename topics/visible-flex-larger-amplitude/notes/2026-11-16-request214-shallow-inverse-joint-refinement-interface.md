@@ -37,23 +37,7 @@ composer逐件核这六份完整字节，并检查原209的全部执行参数、
 
 ## 3. 四新源与真实schema
 
-职责|实际basename|schema
--|-|-
-composition/初始化|`root_20261116_request214_sampling_refinement_composition.py`|`request214-original205-and209-explicit-shallow-refinement-composition-v1`
-来源+拥有进程|`geometry_20261116_request214_owned_roles.py`|`R482-request214-owned-nested-role-v1`
-完整续链|`geometry_20261116_request214_joint_refinement.py`|`R482-actual205-contract-incremental-M-refinement-evidence-and-displays-v1`
-必要读取/清理|`root_20261116_request214_refinement_necessary.py`|`R482-joint-refinement-one-necessary-readback-v1`
-
-独立外层schema为 `public-actual202-shallow-inverse-incremental-M-joint-refinement-and-displays-request-v1`，`request_number=214`。其实际workflow是 `.github/workflows/visible-current-C-actual202-shallow-inverse-incremental-M-refinement214.yml`。
-
-原组件仍要求的内层schema为 `public-actual202-accurate-ten450-closed-geometry-request-v1`、`request_number=205`。这只保API，不等于原205完整字节没改。内层实际文件 `request214-derived205-dispatch.json` 与随后完全相同的 `dispatch-request.json` 有新的现场SHA；`explicit214_composition`和独立receipt明确实际214/current run/source。任何验证实际dispatch的分支均读这个现场身份，原06ae仅作为被核对的原基线。
-
-首BVP实际reader为已刊R477：
-
-- `root_20261116_current_C_sampling_scope_necessary_readout.py`，55606/`47d7ec771331f417dffb783a79e02d1ae9720e9ad0a699a72c37cf3031718cb2`。
-- `root_20261116_actual202_sampling_scope_two_phase_necessary_readout.py`，30114/`6e40dc6365246113d8abc07110582a030b4930195070a71ba08e9872a11bb1e7`。
-
-外reader真实schema `actual202-complete-sampling-scope-ten-two-phase-necessary-readback-v1`；frame `BEGIN_ACTUAL202_COMPLETE_SAMPLING_SCOPE_TEN_TWO_PHASE_NECESSARY`/对应END。它实际加载新BASE，旧80c2与19878只保祖先身份，不能只改receipt标签却调用旧选择器。工作流后检和最终清理也使用这个新schema。
+[Original interface specification, lines 39–57](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request214-shallow-inverse-joint-refinement-interface.md?plain=1#L39-L57).
 
 ## 4. composition白名单与唯一namespace初始化
 
@@ -177,13 +161,7 @@ composition frame为 `BEGIN_REQUEST214_SOURCE_COMPOSITION_NECESSARY`/对应END�
 
 ## 10. marker与唯一末端清理
 
-清理读取实际九个step outcome：`C_READBACK_OUTCOME`、`CUT_READBACK_OUTCOME`、`CONSTRUCTION_READBACK_OUTCOME`、`FAR_READBACK_OUTCOME`、`BVP_READBACK_OUTCOME`、`RULES_READBACK_OUTCOME`、`CLOSED_READBACK_OUTCOME`、`REFINEMENT_READBACK_OUTCOME`、`COMPOSITION_READBACK_OUTCOME`，均须success。
-
-然后逐原件核：BVP新schema完整scope与summary bytes/SHA；rules complete+quiet；closed205同run/source marker与summary；construction marker与summary；composition当前外层、实际deriveddispatch和完整receipt；新214精化marker/summary/source；原f779 owner.observe；actual BVP-owned group；全部新214 run/role/readback拥有进程与未知namespace范围。现有七scope条件一项不删。
-
-新增composition marker：`request214-composition-readback-complete.json`，schema `request214-original205-and209-explicit-shallow-refinement-composition-v1-readback-complete`，字段repository/run_id/source_commit/complete/necessary_summary/derived_dispatch/outer_request。
-
-新增精化marker：`refinement214-readback-complete.json`，schema `request214-refinement-necessary-readback-complete-v1`，真实source、同run/source、complete/quiescent、necessary_summary、actual_refinement_result。缺失不推填。只在全部条件后删 `BASE`；没有上传raw/artifact、提交临时数组或从另job搬运完整field。
+[Original interface specification, lines 179–187](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request214-shallow-inverse-joint-refinement-interface.md?plain=1#L179-L187).
 
 ## 11. 工作流、边界与发表清单
 
@@ -195,15 +173,5 @@ composition frame为 `BEGIN_REQUEST214_SOURCE_COMPOSITION_NECESSARY`/对应END�
 
 ## 12. 最终完整字节身份
 
-文件|bytes|SHA256
--|-:|-
-`root_20261116_request214_sampling_refinement_composition.py`|25592|`7ca365978dfa491c64dd94554b0e7470d2785e1d99fa249d847f2e76bf4c8949`
-`geometry_20261116_request214_owned_roles.py`|25558|`5b9e90394a363b1a93e07a167676be8b764a049e08a07057f9f877bd9dd3ebb7`
-`geometry_20261116_request214_joint_refinement.py`|48849|`39f1d36cf2f50fad633963130530ff430d5324e578ee068df52db0b9ed09313c`
-`root_20261116_request214_refinement_necessary.py`|42106|`b4106f39d1ecd0fa74f1412afb5b25d34e80892c406e50ccdb71c1bbcb424eff`
-`current-C-actual202-shallow-inverse-incremental-M-refinement214-request.json`|42062|`c81530feca5c61e9a901937abf2e5c2704562f6eeaff0cbb70b817ec48519fe1`
-`visible-current-C-actual202-shallow-inverse-incremental-M-refinement214.yml`|97252|`9ce8515103cae3388330bcabad08164a52a7d22d5e34ead248db5f26bba8565e`
-`R482-shallow-inverse-and-same-job-incremental-refinement-composition.md`|16368|`6ad857f474e95149a6051c91ce941b5eb1fc11d49dfbd97ad132f64791ece8b9`
-
-四新运行源均各有完整baseline unified diff；小请求及工作流各有相对已刊209完整diff。本接口自身identity由交接manifest列出，避免自包含hash。实际recipe、派生dispatch和未来结果的SHA只能由本次真实Actions产生，不在此表预填。
+[Original interface specification, lines 197–209](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request214-shallow-inverse-joint-refinement-interface.md?plain=1#L197-L209).
 

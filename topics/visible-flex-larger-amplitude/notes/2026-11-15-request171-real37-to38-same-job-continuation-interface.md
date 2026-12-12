@@ -53,30 +53,7 @@ LEFT fraction 保留字面 binary64 `0.17267316464601146`；MID fraction 保留 
 
 ## 3. 真实父输入和两阶段来源
 
-唯一初始科学父件来自：
-
-- actual98 run `43677587785`，source `918fdb11dbb7a424b6149b405e2c7fab3cc0c737`；
-- artifact `14147700690`，`visible-followup-condensedqp-43677587785-1`；
-- 完整 ZIP 809042943 bytes，SHA256 `9917774d965e86b0a8d46677a1f54c0fb23fc8fa61a67cbab998e7493d33151a`；
-- 原 `warm-001.json.gz` 4927052 bytes，SHA256 `b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67`；
-- 原 `driver-status.json` 3379453 bytes，SHA256 `b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff`。
-
-复用原 request155 helper 和512247运输：核官方metadata/source、完整ZIP size/SHA、安全central-directory路径，唯独提取以上两个原成员并核各自CRC、size/SHA。未提取成员不冒完整解压/CRC审计。然后删除临时ZIP。
-
-四数学输入保持原155字节及历史恢复路径：
-
-临时名|SHA256
--|-
-accepted.json.gz|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`
-prepared.json.gz|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`
-tail-anchor.json.gz|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`
-tail-config.json|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`
-
-由原冻结 `exact_20261114_public_resume.py` 恢复其所需原public source；工作流只 fetch 已指名历史 commit，不切换 scientific checkout。原155 `public-thirty-seven-model-recipe.json` 完整27755 bytes / `f8a382475b48cd322b4f44c6a34047fe0552b14ee38832c99924edd08c5156ea` 在171中作为真正的第一阶段原子协议读取和核对。
-
-第一阶段 `batch-000`…`batch-007`调用已冻结37 observer/producer/domain/FD。这四原源完全未修改，也没有调用旧155 batch worker的 `main`。新协调器复用其实际单批调用/原pair验证/移动/读回逻辑，以便在第八批后保留现场。
-
-第二阶段 `batch-008`…`batch-015`调用四新38源。batch8实际开始前写入 `phase-handoff.json` 并完整输出：run/source、八个真实前缀pair已付、原carrier路径、原两文件bytes/SHA、原37 status schema、真实optimization/acceptance flags、最后37摘要身份和接收方38入口。`new38_model_not_yet_executed=true` 在这份交接收据中故意保留：它只是启动前原件绑定，后续实际模型/FD报告另付。
+[Original interface specification, lines 55–80](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request171-real37-to38-same-job-continuation-interface.md?plain=1#L55-L80).
 
 ## 4. 新38 parent validator：动态SHA不等于伪造status
 
@@ -173,21 +150,7 @@ python -u geometry_20261115_thirty_eight_same_job_batches.py \
 
 ## 9. 最终文件与完整原基线
 
-除workflow在 `.github/workflows/` 外，新源与两JSON在本课题 `computations/`。全部对象是小UTF8源码/参数，不含raw科学数据。正式基线是原155发布commit `0aa9dca2d8029721cd1e820948699206a7da4388`；四数学source各对应同suffix的 `geometry_20261115_thirty_seven_query_*.py`，newhelper对应原 `root_20261115_thirty_seven_temporary_readout.py`，newworker对应原 `geometry_20261115_thirty_seven_temporary_batches.py`，workflow对应原 `visible-larger-public-thirty-seven-batches.yml`。新recipe和request显式是新的完整协议。
-
-路径|bytes|SHA256|Git blob
--|-:|-|-
-`topics/visible-flex-larger-amplitude/computations/geometry_20261115_thirty_eight_query_domain_operator.py`|35653|`f1684f4b23d1b50d97779ae79bb90554307a524c0a8932de6af824ca1fa98e17`|`a26f5462fa97bae4b22bc019c9a066ed6c4fda09`
-`topics/visible-flex-larger-amplitude/computations/geometry_20261115_thirty_eight_query_condensed_warm.py`|49683|`4e93c558c09fcf9e86525834fc09fe206cd36e2df88af4b968f64ae6aaeccc50`|`f5710b23fdb2b5aedab87f07feb9fd45e474d70d`
-`topics/visible-flex-larger-amplitude/computations/geometry_20261115_thirty_eight_query_condensed_response.py`|2625|`ccc2c242b3806cdea83e05ce9b756a01dc6cf875e12bd2f45e8f2fe7994906ad`|`3f65e28f088c5cc9aa60eaf55ef60b48ae8b3d41`
-`topics/visible-flex-larger-amplitude/computations/geometry_20261115_thirty_eight_query_collocation_observer_warm.py`|16736|`96ed2b5d5b98c4d9b18afcd0616046c02874c6d6b569dbc0cd34d2e8918bf920`|`d96236cb600294b8002c76cc9864c42573090aa8`
-`topics/visible-flex-larger-amplitude/computations/root_20261115_thirty_eight_temporary_readout.py`|15387|`32c2bca1cb068143dd01d99ef0eced97550fd24331a49684b66c7dad2743b80d`|`a4ccbf181f2b3f9bba101bbc1ea36f5917135aeb`
-`topics/visible-flex-larger-amplitude/computations/geometry_20261115_thirty_eight_same_job_batches.py`|34840|`2564be712a79aae29b5c2ce99518a8508e10f581e8a204a2162aec7b20859866`|`f73a3a84a29621df8623b72a5fc57cc3a4965785`
-`topics/visible-flex-larger-amplitude/computations/public-thirty-eight-same-job-recipe.json`|24111|`947ace5169e6d3037ba61c561ed92a4be554f3e37b133966dd897c321e3fc890`|`c5bee9685b8b1c8abd975a03d35a3c9f2dcf38a3`
-`topics/visible-flex-larger-amplitude/computations/public-thirty-eight-same-job-batch-request.json`|6853|`06d3b8c9f207ebcc9ee58cce3e78f59d48b689a193822569bf8e697034d8b748`|`954ee25403452d17aec418084327b996bfa9c299`
-`.github/workflows/visible-larger-public-thirty-eight-same-job-batches.yml`|10684|`2895b50da5c2d00a0d003679f21ae0154cdafdba9b01db6b4f847d70b1408636`|`bb0dfd6d8e9ad8c35722e96fc54e21c2c1c818ef`
-
-这些SHA不含未来171输出身份，实际执行时由各原件形成runtime receipt。
+[Original interface specification, lines 175–191](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request171-real37-to38-same-job-continuation-interface.md?plain=1#L175-L191).
 
 ## 10. 完整差异与本地执行范围
 

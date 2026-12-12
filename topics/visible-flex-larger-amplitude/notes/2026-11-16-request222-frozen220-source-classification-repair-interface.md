@@ -8,22 +8,7 @@
 
 ## 1. 发布文件与实际身份
 
-只发布下列六件；交接 manifest 是临时传递清单，不作为第七个 Git 文件。
-不提交完整派生 99330-byte 请求、复制目录索引、生成的 46 源、展开 diff 或科学 raw。
-
-仓库相对路径（均属本题，工作流除外）|bytes|SHA-256
--|-:|-
-computations/root_20261116_request222_source_classification_repair.py|28224|`20360bb001f3849b3468071b4ca6f7b4017d5aa2bb7fb476791316d1a96a432f`
-notes/request222-coast-base-source-only-repair-plan.json|66182|`7a74a8e65b7283bfe9acb36a27a38dbef01e8ee0507eff0ac4c3548015288ddf`
-notes/current-C-coast-base-source-classification-repair222-request.json|9442|`37f0b3b767eb233d2e714a143b4055e47dfc4629f2963e046b0511e05ba63672`
-.github/workflows/visible-current-C-coast-base-source-classification-repair222.yml|99393|`312005867b9a144c04e2cc47afb7620de2d43b1ecb3f9f9ad2a509f8746458d3`
-results/R510-frozen220-source-list-repair-and-single-clock-composition.md|14224|`98ab0a653dc31f86fc89b0f80bea2cc01a2de8db6bb54a0d3c097e791cb9a3ec`
-notes/2026-11-16-request222-frozen220-source-classification-repair-interface.md|本文|以交接清单与实际 Git blob 为准
-
-小请求的 schema 为
-`public-frozen220-source-classification-repair-request-v1`，
-request_number 为 222。entry schema 为
-`request222-frozen220-source-classification-repair-v1`。
+[Original interface specification, lines 10–27](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request222-frozen220-source-classification-repair-interface.md?plain=1#L10-L27).
 
 ## 2. 直接原件与变换范围
 
@@ -190,35 +175,7 @@ python -u "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations/r
 
 ## 7. 来源 receipts 的实际字段
 
-`source-preparation222/result.json` 使用 entry SCHEMA，明确包含：
-
-字段|真正含义
--|-
-source|新 entry 实际全文 receipt
-actual_entry_request|小222请求的实际路径/bytes/SHA
-primary_checkout / actual_working_view|原 checkout 与实际新工作视图分别记录
-original_frozen_request|原 checkout f6ca 原件的真实 receipt
-original_frozen_workflow|原 c1cb 原工作流完整 receipt
-actual_derived_request|视图固定220路径中的99330/2d1c实际 receipt
-original_plan / actual_repaired_plan|原14970与新7a74全文 receipt
-explicit_policy_JSON|完整R503 JSON真实 receipt，未冒成可执行源码
-source_copy|实际复制数量/bytes/完整临时索引身份
-unchanged_outer_sources|四原outer在实际HERE的完整字节身份
-actual_derived205|本次原composer真实形成的运行合同 receipt
-actual_composition|本次原composer真实来源 receipt
-actual_job_deadline|原schema、真derived205、唯一时钟 receipt
-actual_environment_script|真实env脚本完整 receipt
-completed / error|实际来源准备状态与完整异常
-scientific_computation_started|entry自身没有科学求值，不代后续工作流状态
-
-失败的初始化保实际已形成字段和原错误；没有生成的值保持 null。
-“完整读取来源元数据”不把 source preparation failure 升格成 completed。
-派生全文若未实际形成，不得由预设 expected SHA 冒称已经读取。
-
-`namespace-start.json` 是最早原起点 receipt；
-`frozen220-request.json` 与 `frozen220-source-plan.json` 保原全文。
-复用者绑定祖先时读这些实际原件或 primary_checkout，不能把视图同路径中的
-派生请求拿来通过 f6ca 断言。
+[Original interface specification, lines 192–222](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request222-frozen220-source-classification-repair-interface.md?plain=1#L192-L222).
 
 ## 8. 既存科学与资源合同
 
@@ -263,34 +220,7 @@ M后继|M128、原四factor1、真实父steps继承、原112完整far与新增16
 
 ## 10. 必要读回与清理
 
-原 scalar/cut/construction/far/BVP/rules/closed/composition/refinement 必要范围保留，
-各原大表仍按原选定字段和完整身份分责。原未知进程、未生成结果与不足scope
-不能被新的metadata成功掩盖。
-
-新增 frame：
-
-~~~text
-BEGIN_REQUEST222_SOURCE_CLASSIFICATION_REPAIR_NECESSARY
-[一份完整实际来源摘要]
-END_REQUEST222_SOURCE_CLASSIFICATION_REPAIR_NECESSARY
-~~~
-
-新增 summary：
-`namespace/request222-repair-readback/summary.json`。
-
-新增 marker：
-`namespace/request222-repair-readback-complete.json`，
-schema
-`request222-frozen220-source-classification-repair-v1-readback-complete-v1`。
-
-marker 绑定当前 repository/run/source、entry、实际小请求、完整summary bytes/SHA。
-摘要单份上限90000；超过返回70，保原件，不拆分或编码运输。
-该标记只支付不可变来源读取，不声明科学成功或进程静止。
-
-cleanup 委托保持全部原九范围 outcome 和原实际 marker/quiet 条件；
-缺任何原责任仍不删 raw。entry 原始源码副本/metadata视图保留到runner结束；
-科学raw在原规则真实条件满足后由原reader清理，未满足则原样保留至runner销毁。
-无artifact上传，无历史raw恢复，无可重算大表入Git。
+[Original interface specification, lines 265–294](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request222-frozen220-source-classification-repair-interface.md?plain=1#L265-L294).
 
 ## 11. 给后继217的可复用接口
 

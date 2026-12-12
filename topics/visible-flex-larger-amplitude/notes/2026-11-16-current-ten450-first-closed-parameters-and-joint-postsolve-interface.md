@@ -6,19 +6,7 @@
 
 ## 1. 发布件与实际角色
 
-文件|bytes|SHA256
--|-:|-
-`geometry_20261116_current_C_ten450_closed_parameter_policy.py`|37392|`d7d01460f5a22f4fa2ca75ad36475688d65a465ba488d9caff65cb5ef13fb871`
-`geometry_20261116_current_C_ten450_parameter_block_postsolve.py`|26427|`0f03ad496c8df7f148cf1fe532785a9a90d4b1e4827115f639223762e03d743f`
-`root_20261116_current_C_ten450_parameter_block_postsolve_necessary.py`|10414|`f6176dbad15934153cd69c0b5c98a943aa76e423e4ce5627714eb1480c9acf65`
-`geometry_20261116_current_C_ten450_parameter_block_postsolve_held.py`|5450|`28b48f0cc5c281353db3812c4950e4f0b4516c2bae81342108658ae6f49b7ff4`
-`current-ten450-first-closed-parameter-policy.json`|2198|`fe932b50f25bd8d77709be1efd26da8c24a7d87f9ad1423bd6a9ebc34c1d0a41`
-`current-ten450-first-closed-work-choices.json`|3356|`8a03c854c93194f6bb3f2f75f06c20bf8397e5b85451ce6a1e7247f0a95c7d08`
-`R437-first-current-closed-construction-and-material-definition-freeze.md`|14508|`11b99358b63eccb0bc96e4c159eff9f5b6fcc450d2ed7dd2ee3e36cc07308e46`
-
-四运行件均小于100KB。`parameter-policy` 是实际被 helper 校核的几何定义选择；`work-choices` 是总体入口复制到各实际runtime spec的明确资源/常数，不包含虚构路径、accepted checkpoint或未来SHA。完整diff及publication manifest是交付审读材料，不作为科学门，不需入Git。
-
-源码实施的工作只发生在 `GITHUB_ACTIONS=true`、`GITHUB_REPOSITORY=Rogerhu12/math-research-public` 中。本地仅作源文字、JSON、字节/SHA与diff处理，未导入项目、未做AST、未编译、未运行科学或独立fixture。代码中的 `compile/exec` 是未来Actions加载冻结源码视图的实施，不是本地已经执行。
+[Original interface specification, lines 8–22](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-current-ten450-first-closed-parameters-and-joint-postsolve-interface.md?plain=1#L8-L22).
 
 ## 2. 明确的来源合同与 closure
 
@@ -88,26 +76,7 @@ python -u computations/geometry_20261116_current_C_ten450_parameter_block_postso
 
 ## 4. 径向CLI完全不需要未知H
 
-原R438 `run` 的径向body逐字保留。它在真实binding后写`radial-input.json`，字段恰为：
-
-```text
-schema = current-C-ten450-complete-radial-Cartesian-readout-v1-input-v1
-computations, source_topic
-checkpoint_directory, checkpoint_sha256
-geometry_directory
-out, budget_seconds, free_bytes_reserve
-```
-
-实际command为：
-
-```sh
-node --max-old-space-size=ACTUAL_HEAP_MIB \
-  --import computations/exact_20261114_tail_capacity_loader.mjs \
-  computations/geometry_20261115_current_C_ten450_radial_readout.mjs \
-  ACTUAL_RADIAL_INPUT_JSON
-```
-
-没有H、W、markers参数。只有原radial实际完整返回，R437的`invoke`才执行`construction_parameters`；随后原`run`正文才从新形成的`self.spec["construction"]`写原cuff construction。没有在真实共享输入之前假造新schema/accepted字段。
+[Original interface specification, lines 90–111](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-current-ten450-first-closed-parameters-and-joint-postsolve-interface.md?plain=1#L90-L111).
 
 ## 5. 参数helper的三操作与真实产物
 
@@ -169,31 +138,7 @@ held全部8键|active2；positiondepth20；radiusgoal=`1/1000000`；interval256/
 
 ## 7. 独立held与必要reader
 
-新的held source schema：`R437-current-ten450-parameter-block-same-job-held-after-shared-v1`。输入schema加`-input-v1`。原held命令与全部8个科学/work键保：
-
-```sh
-python -u computations/geometry_20261116_current_C_ten450_parameter_block_postsolve_held.py run \
-  --input ACTUAL_HELD_INPUT_JSON --input-sha256 ACTUAL_HELD_INPUT_SHA256
-python -u computations/geometry_20261116_current_C_ten450_parameter_block_postsolve_held.py readback \
-  --directory ACTUAL_HELD_OUT --computations ACTUAL_COMPUTATIONS --out ACTUAL_HELD_NECESSARY_JSON
-```
-
-held input只有原R438十项：schema、postsolve_directory、postsolve_procedure_sha256、postsolve_input、postsolve_input_sha256、witness_plan、witness_plan_sha256、held、resources、out。以上以原`set(spec)`字面为准，不增加source伪门。新registry只接受本次新R437runner准确源/两schema，Read绑定新reader以同时核原五stage和两参数组静止。
-
-三个依赖仍仅radial、atlas、shared；metric/reach的negative、partial或error不是held前门。只有实际witness文件在正确同场中存在才能给其原CLI。不存在时总体入口如实记未启动，而不造点坐标。
-
-新postsolve必要reader schema `R437-current-ten450-parameter-block-postsolve-one-necessary-conclusion-v1`，原CLI保持：
-
-```sh
-python -u computations/root_20261116_current_C_ten450_parameter_block_postsolve_necessary.py \
-  --directory ACTUAL_POSTSOLVE_OUT --out ACTUAL_POSTSOLVE_NECESSARY_JSON
-```
-
-帧是 `BEGIN_R437_PARAMETER_BLOCK_POSTSOLVE_NECESSARY` / `END_R437_PARAMETER_BLOCK_POSTSOLVE_NECESSARY`；helper帧 `BEGIN_R437_CLOSED_PARAMETER_NECESSARY`；held帧 `BEGIN_R437_CURRENT_TEN_PARAMETER_BLOCK_HELD_NECESSARY`，各有对应END。
-
-原reader返回文件/结构身份、五阶段必要原字段、全部真实未访/错误，附完整实际W/H/markers、两参数动作和四witness，材料大正文只receipt。各单份硬90000B；超限70/必要读回未完成，不拆分、编码或用仅SHA冒读完。第一次实际执行前不保证摘要一定有余量。
-
-原R438选择的异常/日志是既定必要范围，未被扩大成完整原始stderr的保证；新helper error含其实际traceback，仍受整体硬限。若owner在status前中断，原生命周期/文件缺失/未访责任保持，不能把空字段变成成功。
+[Original interface specification, lines 171–197](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-current-ten450-first-closed-parameters-and-joint-postsolve-interface.md?plain=1#L171-L197).
 
 ## 8. first A/B、原C与完整raw生命周期
 

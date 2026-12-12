@@ -4,27 +4,11 @@
 
 ## 文件
 
-`computations/geometry_20261115_nine_control_same_trace_full_merit_candidate.py`，19265字节，SHA256 `d4c9cd448b81e3c506984a273cb0e050cf806ebc109ad4d2b140cec9fa8d2cbf`。
-
-组件包含原 `require_actions`、`norm`、`full_column_qr_solve` 的逐字正文，以及对原 `curved_candidate` 的五处明确局部改动。相对原函数的完整diff为8887字节，SHA256 `6b62dda0412f4ea9f6391e76f2d2ea38ef36542c752f9b0688e1d3c6a165a604`。它不是旧824c或新135 producer；没有把原producer动态改写后仍报告旧SHA。
+[Original interface specification, lines 6–10](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-same-normal-trace-full-merit-selector-interface.md?plain=1#L6-L10).
 
 ## 最小可调用API
 
-```python
-source_receipt = selection.source_identity(computations_directory)
-
-candidate = selection.curved_candidate(
-    np, qr, solve_triangular,
-    model, baseline, trace,
-    parameters, state, direction, action, frame,
-    alpha, args, normal_record, label)
-```
-
-位置参数签名与原函数相同。np/scipy原QR和triangular solve由正式producer按原运行环境提供；组件不导入或构造另一个科学模型。`model` 必须是该新producer原先真实构造的九控制family实例，`baseline` 提供原3169的 `original_merit`。实际model/输入/来源绑定由独立producer完整负责，不能只凭helper文件名就推断传入模型正确。
-
-`source_identity` 只核原824c及原0865 family的文件字节和helper自身SHA，不评价方程、不作数值fixture，也不替代新producer的完整来源闭包。真正 `curved_candidate` 执行保原本仓库 Actions guard。没有独立CLI main；只执行此helper文件不能冒称已做候选搜索。
-
-实际原参数预算由producer保留：8个完整方向、每方向20档外回溯、每调用12×20 normal。函数读取原args，不把任何预算静默扩大；半径沿实际父状态续接，不引入0.1重置。
+[Original interface specification, lines 12–28](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-same-normal-trace-full-merit-selector-interface.md?plain=1#L12-L28).
 
 ## 保留原工作轨迹
 
@@ -59,21 +43,7 @@ alpha=0路径保持原直接返回原点、无评价/无normal校正；不虚构
 
 ## 独立producer与reader必须显式接合
 
-后继producer应有新basename、schema、status和source closure；它沿真实父参数/半径重新构造原family，然后把原外循环调用明确接到此helper。其余五个原数值助手、完整外循环、半径更新及final/except/finally可保原正文。旧135的参数/半径格式可以按声明消费，但不得改其来源标签。
-
-如果采用实际135作为父并保其完整27源闭包，则当前闭包须另外加入新helper和新producer，不得丢掉真实父producer。实际源表应按新实现生成；本文不预填任何尚未指定的父run、p、radius或未来SHA。
-
-外层一旦接受所选点，下一方向仍调用原 `model.jacobian` 在实际所选参数处形成新完整J。不能保留工作末点J作为已选点J。原完整初末九列FD、Arb、453圆和全部final职责不改，没有新inner-target/秩/奇值门。
-
-旧135 reader只存部分inner细节示例，不足以完成本新实验的完整选择责任。组件提供：
-
-```python
-whole_normal_trace = selection.complete_scalar_trace(normal_record)
-```
-
-它返回完整scalar record的副本，无新模型动作。新独立reader必须为每个原outer trial输出该完整normal trace的具名分段组，并保所有原失败、每个候选样本、原工作末点、所选末点和实际outer结论。不能只留首尾失败例子或只报“最小值”。
-
-沿原f57/24c结构分段协议，每片≤90000字节、每组有canonical bytes/SHA和完整part-index；超过单片限制按JSON路径/list范围分段，不丢字段。primary只保索引。完整三项和原全112信息在原final读回继续保留；大state快照只在本次调用内存，不形成新raw归档。
+[Original interface specification, lines 61–77](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-same-normal-trace-full-merit-selector-interface.md?plain=1#L61-L77).
 
 ## 批次与停止范围
 
@@ -83,6 +53,5 @@ whole_normal_trace = selection.complete_scalar_trace(normal_record)
 
 ## 当前验证范围
 
-只读原小源、文本替换、完整diff、纯JSON来源与SHA。两个数值helper及Actions guard原正文相同；删除五项新增段可逆恢复原curved_candidate完整文本。终端不可用，未声称执行本地AST/编译，更未运行模型或新fixture。
+[Original interface specification, lines 85–88](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-same-normal-trace-full-merit-selector-interface.md?plain=1#L85-L88).
 
-本组件与R299可直接作为独立源码/数学结果发布；后继真正求解必须先有明确的新producer及其真实接线，不能把一个requestless helper的保存冒成实际算法已运行。

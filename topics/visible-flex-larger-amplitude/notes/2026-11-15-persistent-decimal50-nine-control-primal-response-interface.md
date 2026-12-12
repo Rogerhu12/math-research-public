@@ -6,49 +6,11 @@
 
 ## 1. 文件、身份与唯一触发
 
-文件|UTF-8 bytes|SHA256
--|-:|-
-geometry_20261115_nine_control_decimal_literal_model.py|23719|2422be0c2e30d10c38b56ff7b68412c5397d37ed36451676bb16acbdc142ef75
-geometry_20261115_nine_control_decimal_curved_search.py|29697|433d5ddd2587efa581fb28ea151ddf3cec5b6a63eb5017340375d1f19b6d98d0
-geometry_20261115_small_core_nine_control_decimal_recipe.py|24656|66906f121c52f6dc57894efa368299990eea45f2f1d4fc5e6ce4af2fc5b9536e
-root_20261115_nine_control_decimal_scalar_readout.py|17169|18583ca2f78b19976ce2d68b999556ff1139f07e0d842a575d1c9188bbd8b5dc
-geometry_20261115_nine_control_decimal_temporary_batch.py|20767|4f5ca501a1253cf3cbfe6fd0b4543e550ad312850bac334b99b2f2503de50943
-public-nine-control-decimal-parameter-recipe.json|2452|c9f5908efe8254d785ac56a77e664522e3b36ffdedb3e40c3a744745846a0123
-public-nine-control-decimal-request.json|37538|9d42de67627f5d51228b653e9e1bf4bc8f190a6295cd832c0cead1b0c9c568ea
-visible-larger-public-nine-control-decimal.yml|19650|dc5a32467afa016fddc2adc669852c7c43ad2d26812ab3d4e2535e1ddd600599
-
-前七项位于题目 computations/，工作流位于仓库 .github/workflows/。只有 computations/public-nine-control-decimal-request.json 的main push触发。没有预填未来149 run、artifact或接受结果；只允许一个原8方向child。
-
-146请求的原96源pin完整保留，再增加模型、求解、producer、wrapper四件，共100；原六个workflow support再加新reader，共7。实际producer来源闭包为原146的33件加当前模型、求解和producer，共36。wrapper/reader是单列工程角色，不伪列成数学producer。历史824c及旧wrapper/reader/normal helper的main不运行。146 producer只复用load_baseline、recipe_input等输入与来源函数；原0865 family生成原有限系数表并执行后述原投影消费者。
-
-旧冻结源均不修改。提供完整文本diff：0865 family→新模型、146 normal helper→新求解、146 producer→新producer，以及146 reader/wrapper/recipe/request/workflow→各新件。新求解同时含独立外方向移植；与旧normal helper的diff不能被当成“只改两行数学”。
+[Original interface specification, lines 8–25](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-persistent-decimal50-nine-control-primal-response-interface.md?plain=1#L8-L25).
 
 ## 2. 真实初猜与来源
 
-实际父是146末点，绝非非零场：
-
-- run 43716274591，source 69765fcd81ca84819cdeb09c4fe14c55fdb5fb80；
-- 原producer c717bafb95854bef7b60048a8194b9949a30fbff29bc5e1eee8a0dbb25cf233b；
-- 原status：2741264 B，252a9ceabf63305cdab40312b104e397acb7a8deb52ea513d4ecc038104d80e5；
-- 原primary：73169 B，befc5446223c3f45bc96f4d53aeae6e0115f2fe3214051bc4219f2465fefe1e9；
-- 完整view：1329928 B，9593cb0a813caba9a1d43fc59fa7ef6ad2859968fb9804e189ef69bedc623233。
-
-只转录原final.parameters与final_relative_trust_radius：
-
-~~~json
-{
-  "parameters": [
-    0.3055213835477326, 0.21645013203050154, 0.34270051957744246,
-    -0.06322334619266512, -0.01747451701873286, 0.9376115689625685,
-    1.0751306255033548, 0.6886900390922872, 0.9385431607625546
-  ],
-  "radius": 4.76837158203125e-8
-}
-~~~
-
-父配方保原R259-explicit-nine-control-parameters-and-radius-recipe-v1，origin仍是146。九值及radius先按原JSON恢复实际binary64 word，再以Decimal.from_float精确提升，不把显示十进制字符串替成另一初值。半径不重置、不设下限、不夹紧。每次evaluate/description重新执行；父residual/J/merit/FD/normal轨迹都不复用。
-
-父status/log SHA是来源声明，本次不要求读取已清理raw，也不伪称重新核过其payload。跨run重新形成的原binary64表不预称逐字相同：149将自身原模型实际生成的同一组表同时用于原64对照和高精度模型，并保存各表原字节SHA。这个内部共享模型的身份与“父点真实来源”是不同责任。
+[Original interface specification, lines 27–52](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-persistent-decimal50-nine-control-primal-response-interface.md?plain=1#L27-L52).
 
 ## 3. 四原输入与完整112范围
 

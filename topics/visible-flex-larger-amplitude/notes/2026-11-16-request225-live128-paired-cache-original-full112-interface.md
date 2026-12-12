@@ -7,41 +7,11 @@
 
 ## 1. 六份发布件与来源
 
-topic前缀是 `topics/visible-flex-larger-amplitude/`。只发布下列正常源码、计划、请求和文档；展开view、完整diff和交接manifest不入Git。
-
-路径|B|完整SHA256
--|-:|-
-computations/root_20261116_live128_paired_cache225_source_views.py|22915|b30d418965454b63d5a0e8f6bc50277e38849e959e24ec92552bc722ec83a3ce
-notes/r527-live128-paired-cache225-complete-source-plan.json|55391|6e8109e64bafb6e78428298ccc25a5b4d71df29c0b224b0ea20076da006dd1c6
-computations/public-live128-paired-cache-original-full112-FD-fullDN-request.json|64734|42fe3eff48338d540707c690d6aadd0cfdfeaa278a1145b1db885bea9df37285
-根路径 .github/workflows/visible-larger-public-live128-paired-cache-original-fullDN.yml|18518|5ed7a2c3fd2fdab0d2fe02aeb050a07e3bfe8f3344b23ba3bd16f7573b274d53
-results/R527-live128-paired-stage-and-radial-cache-complete-chain.md（同日行序勘误后）|18998|2028212ff18f560383c6bc4f71fb17a2ea66898d8d5d3d50a903cfe31f166b52
-本接口|最终manifest给真实完整身份|不在自身嵌入自身SHA
-
-固定原221请求54884 B / `0fa9fe29153913252fd569cb2b99711c85b0afe72d8bc576adf629bd3e3f789e`，来源 `8b352f90b97f7c340a2fbebbb11c19080d9a5e08`。R515发布 `02320c3a035d03c31c4e1fada1d19d9661bf7179`；R518发布 `bfe02a5249db7c01665fef163034d436d66ebdbd`；R522发布 `3514dfb8333ec3d42cf62ba6165c0f799dd3bf6f`。
-
-R522正式component是33416 B/`93ecdd83…`，不是旧33207 B draft。原R518的32429 B/`0a7f4721…`只是本次内存重建的组件祖先，不作为实际current component安装。
+[Original interface specification, lines 9–24](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request225-live128-paired-cache-original-full112-interface.md?plain=1#L9-L24).
 
 ## 2. 当前 schema、目录和计数
 
-对象|当前准确值
--|-
-请求schema|`public-live128-paired-cache-original-full112-FD-fullDN-request-v1`
-request_number|225
-科学namespace|`RUNNER_TEMP/visible-live128-paired-cache225`
-源准备metadata目录|`RUNNER_TEMP/request225-source-preparation`
-源准备schema|`R527-live128-paired-cache-source-view-preparation-v1`
-来源计划schema|`R527-live128-paired-cache-complete-source-plan-v1`
-client policy|`R527-current-H-live128-paired-cache-client-policy-v1`
-owned runtime|`R527-live128-paired-cache-original-full112-owned-procedure-v1`
-科学necessary schema|`R527-live128-paired-cache-original-full112-necessary-v1`
-原唯一deadline schema|`R493-original-full112-live128-job-deadline-v1`，由当前真实225源写
-科学necessary文件|`RUNNER_TEMP/visible-live128-paired-cache225-necessary.json`
-源necessary文件|`RUNNER_TEMP/request225-source-necessary.json`
-
-原336public项逐值保留；6新增public形成342；实际3个R522与11个R527输出形成14；最终source map356。`generated_source_sha256` 仅列14个实际输出。原request内旧source_contract作为 `inherited_frozen221_source_contract` 完整保留，历史336/219/221说明不是当前文件计数。
-
-三个独立metadata计划仍是原R515 8662/5950052f、R518 48391/4f209705、R522 16347/724e46e0。新R527计划在其外给所有实际连接，不把JSON计划混入只允许可执行源码的子列表，也不把旧view当作公开文件下载。
+[Original interface specification, lines 26–45](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request225-live128-paired-cache-original-full112-interface.md?plain=1#L26-L45).
 
 ## 3. 源生成的真实CLI与失败语义
 
@@ -150,25 +120,7 @@ component33416/93ec实际调用R522配对stage和R515 physical qualifier。原bo
 
 ## 7. 算术身份与原门
 
-R522在原完整dyadic输入上计算两条独立准确整数和，分别经原RN113一次舍入；同left plane只共享载入/移位。非packed、wide或全零条件沿原两次完整dot fallback，原nonfinite检查继续。完整已返回点积与原R414字等价，不能推出旧whole-run trace、资源停止顺序、FD结果或速度相同。
-
-R515缓存只在单次原physical调用有效，不跨state、H或query；非有限词按原位置重算，不以缓存绕过原错误。原R493组装的projection仍RN-even且signed zero保，原hex residual/mean和worker正文直通不变。
-
-原阈值与迭代：
-
-项目|原值/范围
--|-
-field/tail modes|112 / 112，spacing2
-原native迭代和档位|32次 × 10档
-原solve tolerance|2e-9
-FD分组与方向|direct_boundary、separated_boundary，各10
-FD层|原3step、2Richardson、全部原适用contraction
-FD相对阈值|5e-5
-prefix内层档位|17
-prefix RMS / boundary|1e-6 / 1e-11
-最终责任|原完整物理RMS/domain、同当前H fresh audit、原fullDN判据
-
-没有新全解析338J、shadow对拍、benchmark或fixture门。现有mixed J仍合法，但需原实际FD/fullDN自行返回。source complete、compiler return、component complete、normal response、FD pass和fullDN accepted严格分层。
+[Original interface specification, lines 152–172](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request225-live128-paired-cache-original-full112-interface.md?plain=1#L152-L172).
 
 ## 8. 原资源与单钟
 

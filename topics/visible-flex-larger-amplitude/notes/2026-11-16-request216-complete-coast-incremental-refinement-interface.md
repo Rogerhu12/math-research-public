@@ -115,37 +115,7 @@ receipt目录为 `source-views-coast483`。其中 original、resolution、modes 
 
 ## 5. 初始化、生成、原正常源码步骤与科学启动
 
-workflow保持原唯一namespace：
-`visible-current-C-actual202-ten450-closed-geometry205`。
-
-deadline schema仍是：
-`request205-owned-job-science-deadline-v1`。
-
-其中205是冻结子合同和真实目录角色，不是声称新job属于历史205 run。当前run/source来自实际 Actions 环境；所有回执分别记录当前outer216与原205/214文件身份。
-
-实际顺序：
-
-1. composer `initialize` 绑定outer216、正式214及原205/209/212合同，建立本次唯一原namespace/owner/clock。生成 `request216-derived205-dispatch.json` 与 `request216-composition.json`，新字节与祖先身份分列。
-2. 原Python/Node环境安装、数值包安装、临时容量记录保持原流程。
-3. composer `materialize` 在原时钟内先绑定全部260公开源，再依次调用R46415、R4835、R48713三个真实metadata生成器。不会在本地运行这些步骤。
-4. 三次实际生成的stdout/stderr、退出值、来源和进度写到 `source-materialization216/result.json`。完整成功后进一步核全部33个实际目标文件及各生成receipt。
-5. 原派生dispatch的源码绑定和正常Actions语法步骤看到195个实际source文件；之后新owner.prepare绑定全293项，保原additional-source正常Actions语法操作。
-6. owner.prepare将实际结果写在 `source-preparation216/result.json`；新reader.generation读取同一路径。此前草稿遗留的214目录已经修正，并级联更新本接口中的reader/request/workflow身份。
-7. 原科学步骤和新后置caller才按原控制流启动。缺source或准备失败不伪造科学完成。
-
-composer CLI沿同一标准库入口：
-`initialize | materialize | prepare | verify | readback`，各自显式 `--request --request-sha256 --base --computations`；实际所需附加参数以已冻parser和workflow为准。通常无需用户手填这些命令，workflow已经逐步绑定。
-
-新generator CLI：
-
-```text
---computations ACTUAL_CHECKOUT_COMPUTATIONS
---plan ACTUAL_REQUEST216_PLAN
---plan-sha256 2f6e33df0ffd858f925cff2b2484ec00f06c2da7e456fef14f55dc432a06f676
---out FRESH_NAMESPACE_SOURCE_VIEW_RECEIPT_DIRECTORY
-```
-
-公开生成器只读取源码文本、执行确定替换和核byte/hash，不导入目标科学模块。原Actions普通AST/node语法操作只在未来运行实际文件后执行；作者没有在本地执行/import/AST/compile/fixture。这是原启动合同的正常来源/语法步骤，不是新数学接受门或额外审计job。
+[Original interface specification, lines 117–149](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request216-complete-coast-incremental-refinement-interface.md?plain=1#L117-L149).
 
 ## 6. 原205派生合同的精确差异
 
@@ -248,25 +218,7 @@ measurement width/reference eta|1/100000000 / 1/1000000
 
 ## 11. 单份必要读回、源准备失败与quiet
 
-链摘要仍单对象≤90000 B；超限真实exit70，不拆分、不压成字段编码规避、不截断后称complete。科学完成、transport完成、actual owner静止三者独立。
-
-独立source composition纯metadata readback沿原214的require(len(record)<=90000)；该scope超限是ValueError/exit1，并非70。原其余scope保其本来退出逻辑，本接口不把全部必要scope统称70。任一必要读回失败均不能生成相应完整marker或授权最终清理。
-
-当前source-generation aggregate保current_generation/generations/error、实际receipt与公开源码SHA。prepare实际目录已修为source-preparation216，reader按同目录读。source生成中断、未写receipt或原语法失败时，原always读回仍可记缺失/错误；不能仅凭预期33项构造完整receipt。
-
-first-chain当前R477读者保原8个采样point/stack字段。chain读者保各actual process、source/context、全部原必要native/FD/trial与未返范围、geometry/held/evidence/display的实际必要对象。大ledger仍仅原身份，不能把它表述为所有科学行正文已经返回。新元数据增加不提高90K限，未知实际错误体可能导致运输partial，不能在派发前承诺必合限。
-
-source composition是一个独立纯metadata necessary帧，chain引用其identity，不再复制该完整body。reader引用同一来源身份只在canonical严格一致时，不拼造科学值。generator stdout/stderr原文件保身份与实际错误，未确认的生成后缀保持未确认。
-
-最终清理需要原所有必要readback步骤、composition、首closed和新chain的实际完整marker，以及原/新所有owned role真正quiet。实际PID、start-time、process-group/session与已reap子记录继续原政策。不能确认quiet或必要读回失败则不删；明确removed=false及缺口。源生成失败不产生清理授权，不能把文件不存在当已正确完成。
-
-当前新增必要帧：
-`BEGIN_REQUEST216_REFINEMENT_NECESSARY` / `END_REQUEST216_REFINEMENT_NECESSARY`。
-composition帧：
-`BEGIN_REQUEST216_SOURCE_COMPOSITION_NECESSARY` / `END_REQUEST216_SOURCE_COMPOSITION_NECESSARY`。
-首closed的新marker：
-`request216-coast-closed-postsolve-readback-complete-v1`。
-workflow report与reader使用相同实际帧；各原初始科学必要scope保持本来的帧与严格区分。
+[Original interface specification, lines 250–270](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request216-complete-coast-incremental-refinement-interface.md?plain=1#L250-L270).
 
 ## 12. 完整差异与最终交付
 

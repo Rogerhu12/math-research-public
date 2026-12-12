@@ -120,21 +120,7 @@ R427 用 shellFalse、新 session 启动；child 环境移除 token 项。stdout
 
 ## 7. 原输出路径与返回含义
 
-本次 owned 路径|来源与含义
--|-
-`result.json`|新 launcher 独立 schema；原 source／run／deadline／parent／child／quiet／resource receipts
-`actual-mesh-recipe.json`|本次实际父生成的小 recipe，非预填参数
-`mesh.stdout.log`、`mesh.stderr.log`|原 child 完整临时文本，必要 reader 只选明确错误范围
-`refined-BVP/adapter-status.json`|原70a570 status，不改 schema／source 标签
-`refined-BVP/refined450/initial-guess/`|原 nested seed、mesh plan、preflight 等
-`refined-BVP/refined450/actual-H-response/`|本次真实 current-H／FD／cut 比较
-`refined-BVP/refined450/full-DN/`|原450 full-DN；其 `true-tail` 是本次新 native owner 的真实 ledger
-`refined-BVP/refined450/accepted-checkpoint/`|仅原新接受后由原 R400 writer 实际写出
-`banded-work/`|原线性／数值临时工作目录
-
-`actual_adapter_scope` 保存实际科学状态；`current_refined450_accepted` 只有实际原接受、child clean return、静止且无 resource／external stop 才给真。可消费后继还检查 launcher已返回、source、parent、deadline及原writer，不能仅取一个 bool。`completed_driver_return` 不替代原科学 accepted；`complete_necessary_summary_produced` 在 launcher 固定为 false，只有独立 reader 才能完成必要记录。
-
-原 full-DN 接受之后捕获的新 manifest 指向实际70a570 producer；parent为实际原 manifest。新 field 不冒成原193，也不冒成任何旧 mesh 场。所有十词含负零完整保存，准确 dyadic另列，不经过caller浮点重写。
+[Original interface specification, lines 122–138](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-current-C-frozen450-mesh-owned-launch-and-necessary-readback-interface.md?plain=1#L122-L138).
 
 ## 8. 必要 reader、单份上限与未返回大表
 
@@ -177,15 +163,7 @@ END_R431_FROZEN450_MESH_NECESSARY
 
 ## 9. 清理与后续真实分支
 
-两个新源均不upload、写Git、删除raw或替调用者做namespace清理。必要 reader只有在实际quiet、原读取无错且单份summary未超限时才写 `readback-complete.json`。它明确还要求所有原readbacks及清理时的当前quiet；它本身不是通行删除整个namespace的授权。
-
-未来同job工作流的最小顺序是：原193真实两阶段与原必要记录 → 本入口实际mesh child → wait/reap → 新必要reader → 已明确接入的下游消费者 → 所有原与新必要记录成功且当前owned进程静止后统一清理。若必要reader失败／超限／unknown quiet，不主动删除raw；runner销毁后不把仅存SHA冒充可恢复场。
-
-原 continuous-E 的四metadata与 `large-arrays/complete-source-radial-panels.jsonl`、`large-arrays/source-piece-index.json` 要保到实际已接metric／provider结束。原factory／definition／numeric geometry、source-topic、真实450checkpoint也须留到它们最后一个现场消费者结束。R431不重C、不调用R426、不预选其precision或新增几何条件。
-
-已刊R429只接受原193两阶段producer。若几何要消费这个新mesh field，必须独立明确增加真实R431/70a570/R400来源分支，再付新的R409径向、R413 atlas和原shared／metric／reach；不能把本result换schema送给旧R429，不能把父几何凭同十词转移。R433／R434的其它独立槽也不会被本入口隐式执行。
-
-目前R431没有workflow／request、没有max_nodes与资源数值、没有实际accepted父或新field。完整接线需要未来参数声明和原source闭包；此源交付不添加批准、短跑、fixture或独立数值比对前门，也不承诺mesh／谱收敛、准确连续误差、metric、reach、held或刚性已付。
+[Original interface specification, lines 179–189](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-current-C-frozen450-mesh-owned-launch-and-necessary-readback-interface.md?plain=1#L179-L189).
 
 ## 10. 相对先读草稿的变化与交付范围
 

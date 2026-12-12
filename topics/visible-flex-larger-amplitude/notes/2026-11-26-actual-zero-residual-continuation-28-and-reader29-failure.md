@@ -4,39 +4,11 @@
 
 ## 1. 真实28来源与未成功的最终方程
 
-完整六源/全部参数/条件推导见[残差延拓入口](2026-11-26-same-endpoint-residual-continuation.md)。实际launcher e57eb3d7f85a0abb44fb75ea56e918a9cd254025a718936bc163b82131f774d9、driver 9649ed99b614c468258646145948d7c06feb356c72806c73727728ea498ed88e、endpoint 3f37789f1624b97cb7f83b1795ac5fe96be3b3026d4078115078f12e8fd4e34a，source checkout **75a24f53a68572ff8e735420e52352363fce1c3f**。
-
-同一reference/自由初点/原H和18字05dc保持。实际固定g为6ffc1f7fc1e6196318dc27da22b6c9ffda3ee64e81223a4c815f6348cf5baebb，新model为73a9fb65ca3399c628bafa406c9a796ee5b2f16291bbf33544eb489d2290872f。原1333370自由量、45324288 metric行是完整模型的维数；初场读取失败不意味着已经完成这些行的数值计算。
-
-五份完整地点输入含实际26的cfe87积分报告，实际已被消费；没有发生因该前序文件不存在而跳过历史的情况。Q未重算，旧球/场证书未继承。数值policy仍是原开球0.75、root tolerance 2e-12、每阶段Newton24/回溯18，以及明确的辅助初步长0.25、最小步长1/65536、最多64次阶段尝试、predictor=true。
-
-实际返回|值
--|-
-控制器状态 / exit|failed / 1
-实际子进程秒数|41.35794009900201
-report complete|false
-stop_reason|actual_initial_zero_closure_field_read_failed
-最后batch最小已完成lambda|0.8342783749103546
-最后batch最大已完成lambda|0.8343435525894165
-已记录拒绝阶段合计|149
-最终原C是否独立读取验收|false
-
-没有达到lambda=1。这里的中间值只属于辅助残差方程；没有任何一条被返回为原闭合初场、QP接受场或物理弯曲族成员。当前公开首摘要未包含具体失败角、当前Cz、最后残差和阶段失败原因；不能把旧15/19的角5或其奇异值复制过来，也不能把batch min/max猜成每角完整轨迹。
-
-runner真实输出|字节|SHA256
--|-:|-
-zero-closure-frozen-moment-Q-continuation-first/report.json|366286|a2442ccad906f5fbc473376c5bd1644328235ae484ba8bebfcd8e4fa3019d335
-zero-closure-frozen-moment-Q-continuation-first-command.json|14792|849c5880b536c27a80d2acbc256369adba60ba96dae2505e0c292691ec9a32b5
-
-完整报告仍在runner，只保上述身份和紧凑结论。28 summary_errors和missing_outputs均为空，意味着已声明的报告/命令确实产生；它不把complete=false改为成功。没有新的initial/final字段文件、Phi或完整方向结果可宣称。
+[Original interface specification, lines 6–32](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-26-actual-zero-residual-continuation-28-and-reader29-failure.md?plain=1#L6-L32).
 
 ## 2. 真实29纯reader的独立失败
 
-原a0c927aa9d7608a16ad7c051861903ebb533be3602325c2aada60ed6b1ccae61完整reader在source checkout **6c1b569ad6c6fadeba7edfd73f5db4efa9ef5ad1** 运行，实际6.034860249998019秒、failed/1，没有产生postprocess/zero-closure-frozen-moment-Q-continuation-first-readout.json。
-
-因此29的metrics为空、outputs为空；summary_errors一项和missing_outputs一项均报告这同一个不存在的readout。只根据这个缺文件还不能断言具体Python异常，尤其不能据此改写28的科学原因。
-
-源码静态审已经定位一个需要核实的接口不一致：9649的endpoint_readout是未添加延拓三字段的有限snapshot，而a0c的endpoint_roots使用value[key]读取continuation policy/counts/last summary。完整latest_operator_metadata实际另有这些字段。这个静态事实尚不等同于实际29的首个traceback；须读取其真实child log确认，并保持snapshot与完整metadata的来源/时点区分。修复不得凭别处字段回填一份未产出的snapshot或给缺项补零。
+[Original interface specification, lines 34–40](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-26-actual-zero-residual-continuation-28-and-reader29-failure.md?plain=1#L34-L40).
 
 ## 3. 已排完整纯诊断及继续方向
 

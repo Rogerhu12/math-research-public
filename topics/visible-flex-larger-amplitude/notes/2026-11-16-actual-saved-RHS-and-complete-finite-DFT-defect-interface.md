@@ -10,52 +10,7 @@
 
 ## 1　交付与实际入口
 
-源码：
-
-- computations/geometry_20261116_actual_saved_RHS_reference_defect.py
-- 56627 bytes；
-- SHA256：8a242686845844df64d248b7b9fd47096ff2c7a8c2044346c85fc9b7425afb3f；
-- authored source blob：af9a17fbd7d8fd17d13a72a4a262f934fa8b51d7；
-- schema：R596-actual-saved-RHS-complete-finite-DFT-and-cell-defect-v1。
-
-本库没有 CLI，不启动 subprocess，不读取一个 future recipe 来制造当前场。唯一公开构造函数为：
-
-~~~python
-observer = R596.bind_loaded_saved_RHS_defect(
-    actual_R575,
-    original_job_deadline=actual_deadline_receipt,
-)
-~~~
-
-actual_R575 必须是原已加载 R575 的真实 BoundProjectionDefect 对象。它已经连接当前 R553、完整系数 owner、准确 target、675 有限表达式、实际 CP、原 M/N 和原 Budget callback。参数不是一组可任意填写的系数上界，也不是只有路径和名字的 descriptor。
-
-其余方法：
-
-~~~python
-binding = observer.describe()
-
-cell_record = observer.inspect(
-    original_cell,
-    actual_same_R553_return,
-)
-
-retirement = observer.commit_original_retirement(
-    original_cell,
-    cell_record,
-    split=original_already_decided_split,
-)
-
-necessary = observer.summary(
-    original_coverage=actual_original_coverage,
-    complete_cell_ledger=actual_closed_ledger_receipt,
-    original_error=actual_original_error,
-    original_stop=actual_original_stop,
-    close_errors=actual_original_close_errors,
-    actual_projection_summary=actual_R575_summary_or_None,
-)
-~~~
-
-这些是本次已实现的方法。不存在另一个自动 runner、接受门、独立 clock、隐式 source 注册或 cleanup。
+[Original interface specification, lines 12–59](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-actual-saved-RHS-and-complete-finite-DFT-defect-interface.md?plain=1#L12-L59).
 
 ## 2　真实数学来源与完整依赖
 
@@ -107,57 +62,11 @@ geometry_20261114_full_dn_solve.py|c6a1f4d8025508ee49fe9324b3401440a2de88329d0b7
 
 ## 4　原绝对钟与调用条件
 
-original_job_deadline 是实际文件 receipt，至少包含 file、bytes、sha256。库完整读取、核 bytes/SHA，并要求当前 repository/run_id/source_commit 与实际 CP 相同。当前明确接受的原 schema 为：
-
-- request193-owned-job-science-deadline-v1；
-- request203-owned-job-science-deadline-v1；
-- request205-owned-job-science-deadline-v1。
-
-这些是已存在的绝对 deadline 语义，不由本库重写。未来新 caller 使用现行 R576 的原 request205 deadline 即可，不另造一个 R596 起点。
-
-实际预算检查函数直接取 actual_R575.budget_check。网格/频率/全部残差行/真实多项式平移/参考合成均在该 callback 下。源码没有自己的 seconds、reserve、max_nodes、M、N 或 tolerance CLI。实际 sqrt_bits 和 interval precision 也沿当前已加载对象。
-
-构造或观察期间的原 ResourceStop、信号及 MemoryError 不被普通异常降格。本库 ORDINARY 仅为 ArithmeticError、ValueError、TypeError、KeyError、IndexError、AttributeError、OSError。当前真实 Budget.check 的 ResourceStop 继承 RuntimeError，因而穿透至原 owner。未来 caller 不得用宽 BaseException catch 把它变成“诊断成功”。
+[Original interface specification, lines 109–121](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-actual-saved-RHS-and-complete-finite-DFT-defect-interface.md?plain=1#L109-L121).
 
 ## 5　原数组与同次 PPoly 的来源合同
 
-库读取 CP arrays 中六件完整原数组，逐件核 shape、float64 类型、有限性、little-endian raw SHA、arrays.array_identity 和 manifest.complete_arrays：
-
-CP arrays 键|原 complete_arrays 键|全部 shape
--|-|-
-mesh|mesh|[nodes]
-physical|physical_states|[nodes,3M+2]
-physical_rhs|physical_rhs|[nodes,3M+2]
-augmented|augmented_states|[nodes,4M+2]
-augmented_rhs|augmented_rhs|[nodes,4M+2]
-core|core|[M]
-
-所有节点的物理 Y 字必须与 U 的物理块逐字相同。675 nodal[0]、nodal[1] 的全部字必须与 Y、DY 相同。全部 mesh 字的准确提升必须等于原 field.x。
-
-库**不要求 DY 与 DU 相同**。它保真实逐字相等真假、准确物理 DY−DU 最大差以及整个 DU 的 constant/core 块身份。k=0 只说明 active-control 列为空，不能把两次浮点调用的输出合成一个来源。
-
-同次 cubic 从以下原目录读取：
-
-~~~text
-actual phase/
-  accepted-checkpoint/checkpoint.json
-  same-call-cubic-status.json
-  same-call-cubic/result.json
-  same-call-cubic/<全部原数组成员>
-~~~
-
-这里的 phase 是实际 cp.directory.parent；文件名是原 R570 合同，并不靠搜索其他 phase 的成功文件替代。
-
-绑定顺序：
-
-1. 核原 bridge 源身份；
-2. 读取真实 status，要求原 phase-capture schema、当前 run 四元组、source_capture_available、实际 source 和原 deadline；
-3. 按 status.capture_result 核完整 result bytes/SHA；
-4. 核 capture.source_scope.actual_clock 与当前原 deadline 相同；
-5. 调原 R569.bind_loaded_cubic_quintic，保它的完整 current field、原 fullDN、driver、Y/DY/U/mesh、完整 PPoly 原字绑定；
-6. 额外要求 captured recomputed_augmented_rhs 的全部字恰为当前 CP DU。
-
-capture 缺失或普通绑定错误仅使 actual_same_call_cubic.available=false，并保存完整异常。原 Q 的完整 residual 与原节点直接差仍可独立执行；不能因此声明 literal cubic 已付。
+[Original interface specification, lines 123–161](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-actual-saved-RHS-and-complete-finite-DFT-defect-interface.md?plain=1#L123-L161).
 
 ## 6　准确有限参考究竟是什么
 
@@ -286,13 +195,7 @@ C_M 包含两个 mean。原平方根上界在初始化时受预算计算并保�
 
 ## 11　必要读回、raw 与输出上限
 
-库不自行发 stdout frame、写 GITHUB_OUTPUT 或创建 cleanup marker。它只返回字典；实际 caller 必须把新 cell record 写入原完整临时 cell ledger，并把新 summary 纳入正常、compare 与 recovery 的真实必要选择。
-
-原数组、PPoly、全参考行和 cell records 留同 job 临时空间，不放 Git、artifact、detached raw blob 或 report 大副本。summary 的完整 ledger identity 不等于所有 ledger 行已经回传，这一点在源码中显式记录。
-
-后继 caller 保原单必要正文 90000 字节和 honest 70。不能分包、编码整个 raw、删全部失败、用 identity 代替已经规定必须返的未付值，也不能声称本库任意失败数量下必然 fit。当前没有执行该运输层，所以本次不预填它的 bytes、exit 或 marker。
-
-本库不会删除任何原文件。原 owned process quiet、现有每一必要 marker、完整 raw 生命周期和 cleanup 条件仍由真实外层负责。
+[Original interface specification, lines 288–296](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-actual-saved-RHS-and-complete-finite-DFT-defect-interface.md?plain=1#L288-L296).
 
 ## 12　异常、预算与未访责任表
 

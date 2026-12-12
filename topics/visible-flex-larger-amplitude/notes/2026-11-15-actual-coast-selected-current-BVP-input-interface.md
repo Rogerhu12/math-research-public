@@ -118,49 +118,7 @@ c0bda bind_definition 和76c51 bind_current_native 中原强绑定仍逐字不�
 
 ## 8. 输入、CLI和输出
 
-适配器不联网，只读实际文件和明确SHA：
-
-输入|原责任
--|-
-selection summary及SHA|实际180必要摘要、原完整419/全根族范围及selected point
-selection source及SHA|当次实际producer源码，未来request明确pin
-selected recipe/definition|原selected记录绑定的完整实际文件
-factory目录/result SHA|当前job用相同recipe真实运行原0d893后的完整结果
-原179 BVP模板|固定d926cecf，完整原算法/初猜/资源合同
-code目录|原4个直接依赖源码字节核对；不冒完整科学闭包已经运行
-后继请求号|CLI明确给定，不用179/180冒未来run
-
-原CLI保持：
-
-    python geometry_20261115_accurate_coast_selected_bvp_inputs.py
-      --selection-summary ACTUAL_SELECTION_SUMMARY
-      --selection-summary-sha256 ACTUAL_SELECTION_SUMMARY_SHA256
-      --selection-source PINNED_ACTUAL_SELECTION_SOURCE
-      --selection-source-sha256 PINNED_ACTUAL_SELECTION_SOURCE_SHA256
-      --selected-recipe ACTUAL_SELECTED_RECIPE
-      --selected-definition ACTUAL_SELECTED_DEFINITION
-      --factory-directory ACTUAL_ORIGINAL_FACTORY_OUTPUT
-      --factory-result-sha256 ACTUAL_ORIGINAL_FACTORY_RESULT_SHA256
-      --template-bvp-recipe ORIGINAL179_TEMPLATE
-      --code-directory CURRENT_PINNED_COMPUTATIONS
-      --bvp-request-number EXPLICIT_ACTUAL_NEXT_REQUEST_NUMBER
-      --out NEW_OWNED_TEMPORARY_DIRECTORY
-
-大写词只是参数位置。入口仍要求 GITHUB_ACTIONS=true 和原公开 repository。实际factory的run_id/source_commit必须为当前job，输出目录全新且不能拥有任一输入。
-
-输出 current-coast-selected-BVP-recipe.json 与独立result.json。report新增 accurate_initial_domain_certificate_transfer，准确记录：
-
-- 相同原C全根族、准确core/cut/windows/DAG/支撑和初始九点。
-- 旧真实完整419片域断言保留，可传给这个语义族。
-- 旧/新run证据分别绑定；无需盒相等或互含。
-- 新独立盒的全部点未获证。
-- 新数值shadow/J/FD/metric及后续active p未继承，实际BVP/native接受未创建。
-
-原schema仍为 actual-accurate-coast-selected-words-to-original-current-BVP-inputs-v1；新增嵌套语义传递schema为 R383-same-accurate-family-initial-point-domain-transfer-v1，不改变selection schema或原179 recipe schema。
-
-只改原模板的request_number、initial_nine_parameters、initial_parameter_origin，并新增actual_selected_coast_input_binding。其他键逐JSON值不变，包括lambda=.001、完整699×453源初猜及历史来源、112模态/338物理/112core/3活动、341左/112右边界、原outer/inner/FD阈值、native32×10/2e−9/严格下降、eta1修正与eta0全112敏感度、R375/R357 true-far/真实mu/全部候选、live client及原fresh audit。初猜仍只是初猜。
-
-单份必要summary≤90000B；大完整对象只留原身份，不拆包。退出0仅为输入绑定与新配方完成；3为没有实际selected或不能准确保点；2为原来源/字段/读取不符；70为摘要超限未完整返回。任何码都不是BVP科学接受或拒绝。适配器没有native/J/科学调用，也不清理上游数据。
+[Original interface specification, lines 120–164](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual-coast-selected-current-BVP-input-interface.md?plain=1#L120-L164).
 
 ## 9. 修改范围和未执行项
 

@@ -5,26 +5,7 @@
 
 ## 1. 正式文件与逐字基线
 
-新运行源位于 `topics/visible-flex-larger-amplitude/computations/`：
-
-文件|字节|SHA256
--|-:|-
-geometry_20261116_request207_owned_roles.py|17026|304eaa41b3b9c0e1eab4e71678720f336cbd1a5e7f47ceb9ef1b6e8d2b0ddc5f
-geometry_20261116_request207_joint_refinement.py|44927|76881ec3ad75c7d33ef2ea70cafbf12cf73dcb9273f137187f73a975368f4ea8
-root_20261116_request207_refinement_necessary.py|33942|7902848f2aac3abb880ae604aa81f7f87bdd68b7b25f6a39dd0ffa92152dde24
-
-新入口：
-
-位置|字节|SHA256
--|-:|-
-notes/current-C-actual202-joint-refinement207-request.json|21956|c798f376a63d552c12ff56b51fba8f11ed46bba4d858ec95df2838cfe3575015
-.github/workflows/visible-current-C-actual202-joint-refinement207.yml|98422|37f426a26c97f637fae74cdcf185fb3ef5fc5025114a7b852613f9417673627e
-
-工作流基线为正式 request205 的 `visible-current-C-actual202-accurate-ten-closed-geometry205.yml`，95760 B / `726d97e1aada5d34ddfa949753ce59c6909122d3de8c39bd5a2160fdb8712c36`。原子子请求为正式 `notes/current-C-actual202-accurate-ten-closed-geometry205-request.json`，97406 B / `06ae0670329d38b77448ef43f54021da3c5eb2575e9e7a290cec6b2968c1f6c4`。不使用目录中的早期205草稿。
-
-原子请求保持全部154 source pins；新外请求另列75 source pins，总229项，逐项不覆盖旧键的值。来源包括已发表 R441、R442、R448、R451、R456、R457、R459 及本件三个源。新请求自身为小普通 JSON，不把原97406 B对象换编码或拆包嵌入。它引用原对象的实际路径、字节数与SHA。原子请求在新作业内仍叫205，外层真实实验号为207；实际 `GITHUB_RUN_ID/GITHUB_SHA` 一律来自新作业，不能冒充旧205运行。
-
-来源提交：R441 `f2c5653000abedf08622e5e703dffd314aac662a`；R442 `22a454e3a4705fef552a1938beef655a8bd1ac53`；R448 `4af72dc1cc28c5eb6485ac8f829b544630db3b31`；R451 `7a1a30ef879197237e063dae5380b047ba4de957`；R456 `49feeaf392e6c992ae91879c36423e24c652369e`；R457 `5064208b7a5c46d7b18c55f86c097a81192ba931`；R459 `1f8213c7bd64ed064f959eca10c0ab5d4c973a0c`。
+[Original interface specification, lines 7–28](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request207-same-job-joint-refinement-and-evidence-interface.md?plain=1#L7-L28).
 
 ## 2. 真正执行的有限顺序
 
@@ -118,44 +99,11 @@ compare只消费已返回measure result。严格真实sup下降的区间分离�
 
 ## 8. 必要读回的精确范围
 
-新reader生成**一份**整个新增链的必要摘要，硬上限90000 B。各冻结metadata reader只在Actions内部生成原必要对象；这些中间对象、所有完整result、raw ledger仍临时，不上传、不语义拆包、不编码科学树。
-
-保留：
-
-- 十二角色实际启动/返回/退出、原绝对剩余和实际裁剪、原未访后缀；
-- 两次原完整solve必要阶段、FD所选原误差与实际native调用、真实mesh/source/checkpoint及错误；
-- 每场五stage原必要结论/待办范围、独立held原必要字段；
-- 每measurement的 `actual_job_deadline`、`fixed_closed_target_signature`、实际CP/resolution/mesh、全域opnorm上下界和完整/未付、t query地址、必要coverage、原tolerance证据及 `members`；
-- R459 `members.complete_coverage_and_pending` 等原完整账本身份。已退休未付叶的全部正文仍只在Actions，不冒已经从compact scope读回每个节点；
-- series完整**原必要对象**，包括 `level_count,actual_common_target,actual_common_original_clock,fixed_closed_target_signature,levels,consecutive_comparisons,all_complete_upper_envelopes_strictly_decrease,all_real_sup_strict_decreases_proved` 与所有原限定字段；
-- 原规则真实receipt必要时间/源/returncode/README改变/所有原错误，原stderr完整可逆字符串；相同实际错误字节只展示一次并列全部原路径，不以hash代正文。
-
-R459的early bind异常可以不产result；外层保原exit/stderr、角色未付，不造compare成员。原冻结reader因自己的>90KB输出返回70时，如果其完整必要JSON仍在现场，本新reader可按既定selector读取它，但明确保child70；本链是否完整独立决定，不把child70改成科学成功。没有读取到原字段则不补零/null以伪造范围。
-
-新摘要超过90000 B，存临时attempted对象并只返回小overflow身份和section bytes，退出70、complete/transport=false、不产生清理marker；不拆包、不加大上限。原科学退出、控制性过程结束、单摘要完整、PID静止和整体科学任务完成相互独立。
+[Original interface specification, lines 120–136](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request207-same-job-joint-refinement-and-evidence-interface.md?plain=1#L120-L136).
 
 ## 9. 输出目录、marker及清理
 
-原基目录内新增：
-
-路径|实际用途
--|-
-refinement207-request.json|原新外请求完整字节
-refinement207-rule-owner/|rules父启动和实际返回
-refinement207-run-owner/|实际独占run PID/session/start-time
-refinement207-rules/|原3b8规则元数据
-request207-entry.stdout.log / stderr.log|实际新entry完整原流
-refinement207/result.json|十二角色与原来源的实际编排记录
-refinement207/levelN-solve/|真R456或M owner及新CP
-refinement207/levelN-geometry/|本场5stage输出
-refinement207/levelN-witness/、levelN-held/|本场真实witness及独立held
-refinement207/levelN-measurement/、comparison/|原R459结果和必要summary
-refinement207-readback/|metadata子读者、单attempted/body、原错误
-refinement207-readback-complete.json|仅实际完整读回且quiet后写
-
-原205清理正文被搬为新reader `cleanup` 正常CLI，保原C、cut、construction、far、BVP、rules、closed七个实际outcome/marker和原BVP静止；再加新读回outcome、同run/source的新marker、同一摘要身份以及三处新owner最终quiet。只删除该唯一临时namespace。任何缺件、未知scope、读回失败或溢出都明确skip，raw仅留到runner销毁，不冒可跨run续接。
-
-report job仅复现各原205独立必要scope和新增这一份精确body，核原bytes/SHA；不再取大raw，也不由job颜色推数学完成。
+[Original interface specification, lines 138–159](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request207-same-job-joint-refinement-and-evidence-interface.md?plain=1#L138-L159).
 
 ## 10. 与正式205工作流的完整差异
 

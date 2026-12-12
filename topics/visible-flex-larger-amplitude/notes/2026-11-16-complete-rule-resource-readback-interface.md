@@ -4,16 +4,7 @@
 
 ## 1. 文件与实际来源
 
-文件|字节|SHA256
--|-:|-
-computations/root_20261116_complete_rule_resource_readback.py|17117|b42e80ebe4a97e5e739a086b944d18106efa8fd9397167a24866134ecf62d103
-results/R499-complete-rule-resource-semantic-tables-and-single-readback.md|10761|aba63ec30d455bd62889757583a91f57f8dbfaf03ada8f7471914dfe9c95ae2a
-
-实际祖先选择块6000B/600b0723b03546f416daffa40a9d9e55b3cb9c7a54dc93ee5f70184d0174b6c5，在原212工作流9a9dbfa8/d1022e74与正式216/634c4c85/bcb85d73中逐字相同。新文件只复制这段metadata选择代码，没有复制任何数值数学核。
-
-原实际metadata loader仍为computations/root_20261115_current_C_pruefer_positive_full453_necessary_readout.py，51108B/34b49f026338b90b691cbd170d6d6303c7ec3549f2329ba0f4457a2cfeab75c9。原私有owner文件仍为实际VISIBLE_BASE/request205_owned_process.py，完整f779c6a296b8579469dffb27c46642d5d5aaffc08d53a027537d2ddb23ee9357。本冻结reader只注册这组实际源，不把后继不同owner假称旧字节。
-
-若后继如218使用新的R496/存储owner，应生成独立reader source view，明确新basename、实际owner SHA及对应来源receipt；固定语义表与原选择/quiet/90K/marker仍需保留。原R499源不覆盖，不把新owner塞进旧pin。该实际连接是新入口的工作，本件没有声称已完成218。
+[Original interface specification, lines 6–17](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-complete-rule-resource-readback-interface.md?plain=1#L6-L17).
 
 ## 2. 真实调用
 
@@ -59,30 +50,11 @@ representation还包含实际新reader身份、6000B祖先块、51108B原metadat
 
 ## 5. 字符、数字与单份传输
 
-新canonical使用完整UTF-8 JSON、sort_keys=True、原紧凑分隔符、allow_nan=False和一个末LF。普通Unicode无需变成六字节escape；孤立surrogate如存在则明确保为JSON Unicode escape。数字仍由同一原JSON数值编码规则输出，不降精度、不换成hex编码、不抹负零。
-
-原已选大日志仍只按原log_view给首两/末条必要错误；此来源和全部原错误细节没有再缩。这里没有压缩、分包或任意raw字典，也不输出可重新生成的数组或整个原payload。所有所选必要信息都在一个可直接读取的JSON正文内。
-
-实际frame继续为：
-
-    BEGIN_REQUEST205_NECESSARY_RULE_RESOURCE_SUMMARY
-    <本次完整R499 JSON，含末LF>
-    END_REQUEST205_NECESSARY_RULE_RESOURCE_SUMMARY
-
-原identity事件仍名request205_necessary_rule_identity，其bytes/SHA指实际新packed UTF-8 JSON含LF。原over-budget事件仍名request205_necessary_rule_summary_over_budget，记录实际新bytes/SHA；超过90000即70、BEGIN前停止、无部分传输/cleanup marker。是否fit必须看真实执行，不借212旧未返正文推算成功。
+[Original interface specification, lines 61–73](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-complete-rule-resource-readback-interface.md?plain=1#L61-L73).
 
 ## 6. 状态、marker与清理
 
-实际情况|返回/输出责任
--|-
-packed超过90000B|原70，完整body不输出，marker不写，原raw保留
-packed未超限但原complete_necessary_scope=false|先完整单份输出，再原2，marker不写
-packed未超限且原scope完整|完整输出及identity后写原marker，正常返回
-原环境/源/owner或文件读取异常|沿真实错误位置返回，不补任何完成状态
-
-marker路径仍为VISIBLE_BASE/rule-readback-complete.json，schema仍为request205-complete-rule-resource-readback-v1。原repository/run/source、complete、quiescent与large_text_omission_scope_explicit含义不变；necessary_summary指新body真实bytes/SHA。它没有声称新body是旧物理布局，实际body的新schema/source清楚分列。
-
-marker仍排在完整输出和原complete检查之后，以xb新建、flush/fsync；原owner静止与所有其他scope的清理条件保持。reader自身没有cleanup动作，不因表格变短删早期记录。新entry必须让原cleanup实际看全部必要outcome/marker，而不是看某step的success标签替代这些事实。
+[Original interface specification, lines 75–86](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-complete-rule-resource-readback-interface.md?plain=1#L75-L86).
 
 ## 7. 当前范围
 

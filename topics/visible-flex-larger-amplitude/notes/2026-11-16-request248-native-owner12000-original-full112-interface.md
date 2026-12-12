@@ -9,17 +9,7 @@
 
 ## 1. 完整变化与不可混用的来源层
 
-当前 small outer 绑定的原完整request是：
-
-- 正式来源 commit：f70acbf1886f0f363c3c1d6b60760438f59e545c；
-- computations/public-live128-named-necessary-original-full112-FD-fullDN-request.json；
-- 98952 B / SHA256 5c48bf2add2def97a6f1d86dc85d6159822e035ce50d61ca42e2179dc3a924b0；
-- 原 request_number=246；
-- 原 schema=public-live128-named-necessary-original-full112-FD-fullDN-request-v1。
-
-新request248不把246标号当实际运行，也不需要读取246运行日志或等其数值结果。该父文件是完整源码/参数合同，不是已接受科学父。Actions仍真实恢复原63完整prefix pair、原78 source subset和原91尾状态初猜，重新执行每个当前H及全部原门。
-
-唯一改变的原资源地址为 /live_call_resources/owner/owner_seconds_cap，从6000改为12000。所有原科学源码、原prefix和尾初猜、原H形成、原R273配置、原FD/fullDN消费者保持。新runtime/reader分别改为明确248身份；reader额外返回真正已有的owner分配记录。没有新增数值预检、独立审计或比较fixture。
+[Original interface specification, lines 11–23](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request248-native-owner12000-original-full112-interface.md?plain=1#L11-L23).
 
 ## 2. 正式发表件与实际生成件
 
@@ -60,42 +50,11 @@ $454=363\text{个公开源}+91\text{个真实生成源}$。
 
 ## 3. Schema、目录与实际身份
 
-对象|精确值
--|-
-外层request schema|public-live128-extended-owner-budget-composition-request-v1
-外层request number|248
-实际临时fullrequest schema|public-live128-extended-owner-budget-original-full112-FD-fullDN-request-v1
-source plan schema|R593-live128-extended-owner-budget-complete-source-plan-v1
-source preparation schema|R593-live128-extended-owner-budget-complete-source-preparation-v1
-owned procedure schema|R593-live128-extended-owner-budget-original-full112-owned-procedure-v1
-scientific necessary schema|R593-live128-extended-owner-budget-original-full112-necessary-v1
-唯一science namespace|visible-live128-extended-owner-budget248
-source-preparation目录|request248-source-preparation
-原绝对clock schema|R493-original-full112-live128-job-deadline-v1
-
-当前source-preparation目录位于RUNNER_TEMP，独立于科学namespace。实际完整current request为其中的current-request248.json；它是本job元数据，不入Git。真实 bytes/SHA记录在source-views.json的current_request，并写入：
-
-- VISIBLE_CURRENT_REQUEST；
-- VISIBLE_CURRENT_REQUEST_SHA256。
-
-compute还把该实际SHA作为job output交给report。所有后续runtime、reader和cleanup都消费这一实际文件与其SHA，report也使用同一返回值，不把public outer SHA或父246 SHA冒成actual fullrequest SHA。
-
-generator保留GITHUB_WORKSPACE真实checkout，要求HERE恰为该checkout的topic/computations。没有另建私有scientific source目录，没有修改checkout中的父request，也没有改原fullDN传入的source-root语义。
+[Original interface specification, lines 62–84](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request248-native-owner12000-original-full112-interface.md?plain=1#L62-L84).
 
 ## 4. 真实source preparation及原合同继承
 
-source generator先完整核outer、plan、父request及父generator。父generator仍为 root_20261116_live128_named_necessary_source_views.py，26794 B / 80e74595d24b0aa8d1de2a95ec77cfe0d37e25288d36f277718c66149edbed0a；父plan仍为 notes/r589-live128-named-necessary-complete-source-plan.json，20112 B / e615b290d30f00867cb106906548491b84b7a02e7ba3f260a96cc261b9e352a9。
-
-正常顺序为：
-
-1. 建立新source receipt，完整记录actual run、source、outer、plan、phase与未生成角色。
-2. 调用原R589 prepare一次；后者按原真实顺序准备R573及全部祖先、当前source-only必要组织。
-3. 要求原R589真实returned、actual_exit0、complete且无error；逐一读取原451实际源并核原SHA。
-4. 从刚形成的两个R589 baseline做完整字面view；每个最终source核完整bytes/SHA后写fresh文件，并记录真实source。
-5. 构造454完整map与91generated map；深复制原98952B request的完整JSON对象。
-6. 写真实current-request248.json和完整source map；只有成功后登记实际requestSHA到环境和compute output。
-
-本次source-only过程没有科学clock。其失败原stderr全文、stdout身份、phase和未生成后缀照实保存；失败前未形成的currentrequest不被虚构。后续原科学因此未起时，cleanup只能明确removed=false。
+[Original interface specification, lines 86–99](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request248-native-owner12000-original-full112-interface.md?plain=1#L86-L99).
 
 ### 4.1 完整typed contract的精确变化
 

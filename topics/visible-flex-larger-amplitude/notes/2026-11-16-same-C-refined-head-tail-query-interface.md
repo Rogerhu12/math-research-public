@@ -63,71 +63,15 @@ output必须属于R489已绑定的同一namespace和RUNNER_TEMP；large-arrays�
 
 ## 3. args、资源和不变的原CLI字段
 
-必需args：
-
-字段|来源/含义
--|-
-computations|实际原完整计算源目录，也是本helper HERE
-continuous_e_result|**旧**准确场definition所绑的真实原 C result
-continuous_e_result_sha256|上一字段真实SHA
-budget_seconds|原完整metric/measurement阶段allowance
-c_query_precision_bits|原R426 query算术精度
-c_query_integral_absolute_bits|原子积分绝对工作目标
-c_query_integral_relative_bits|原子积分相对工作目标
-c_query_analytic_guard_bits|原解析分支工作guard
-c_query_integral_evaluation_limit|原积分evaluation工作预算
-c_query_value_width_bits|原值宽工作目标
-c_query_integral_max_depth|原积分最大细分深度
-c_query_inverse_max_depth|原逆像最大细分深度
-c_query_max_panels|原实际panel预算
-c_query_max_nodes|原实际query node预算
-c_query_budget_seconds|原累计active query秒数
-
-这11个c_query字段直接由原R426.parameter_record读取和原范围检查，不创建新的取值、容差或科学门。value-width等仍是工作目标，不能改变原完整粗界合法性。
-
-metric_started必须是caller在本阶段开始时记录的原monotonic值，不能在helper调用前重新取一个更晚时刻。budget_check若提供必须是caller的原实际budget。新LiveQueryTarget只有一个，它内部持有一个原ActiveBudget；wrapper只转发其读写计数并附上已有R492绝对job截止检查。
-
-调用原外层CLI时，所有旧CLI参数保留；本组件没有额外seconds参数。原R489工作参数是先前重算的真实记录，不能用当前c_query参数倒填为其历史值。
+[Original interface specification, lines 65–91](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-same-C-refined-head-tail-query-interface.md?plain=1#L65-L91).
 
 ## 4. 旧四件先绑定，新四件另有真实身份
 
-输入continuous_e_result始终指旧field的实际原result，而不是让调用者偷偷把路径换成R489 result。helper先真实调用：
-
-~~~python
-Metric.ActualCompleteCTarget(
-    C, current, args.continuous_e_result,
-    args.continuous_e_result_sha256)
-~~~
-
-原source/factory/input/query/物理域/完整根族核对原样执行。然后helper从已经绑定的provider.directory读取refined-C/result.json，按实际receipt读取input-binding、query-plan、query-results，并再次比较R489.semantic_bindings。
-
-新查询视图的名字是FixedRefinedQueries。它是独立对象，不是伪造的新factory结果。它保存：
-
-- 旧实际factory C result；
-- 新真实四成员及各bytes/SHA；
-- 完整原非工作语义比较；
-- 全query计划、实际返回序列和完整未访；
-- 原natural radius、full head/root/join条件；
-- 每条query原flags、原E盒、实际工作目标是否达到。
-
-新query不需要whole-request全部成功才使用某条已经合法完整的粗界；每条可用范围仍须支付自己的原complete/domain/root条件。旧源/新源都不支付的域保持None。
+[Original interface specification, lines 93–114](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-same-C-refined-head-tail-query-interface.md?plain=1#L93-L114).
 
 ## 5. 唯一live oracle真正从新source建模
 
-helper只复制args容器用于指向真实refined-C/result.json；不改调用者args或任何模块全局。原R426.LiveQueryTarget以新FixedRefinedQueries为baseline，仍在原output下建立同名live-C-queries目录和四条原journal。
-
-其prepare实读的是新result描述的：
-
-- source_piece_index；
-- source_radial_panels全流；
-- 新真实累计radius_left/right；
-- 原同C全部160浅层行和lambda；
-- 原全部1440片闭参数分区；
-- 同一个全根族deep_cover。
-
-原R426逐行bytes/rows/SHA和分区连续性检查仍实际执行。不会因为query摘要存在就省这一步。新source raw缺失时，只能记录该live责任未付；不能用旧source-index或SHA伪补新累计半径。
-
-原SixPrimitiveIntegrator仍只在live query里计算其真实新子积分。本组件本身不重跑1440完整头部；那部分由实际R489先前result负责。它也不从cut叶推导非平凡tail闭区间。
+[Original interface specification, lines 116–131](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-same-C-refined-head-tail-query-interface.md?plain=1#L116-L131).
 
 ## 6. 可调用方法和返回范围
 

@@ -18,43 +18,11 @@
 
 ## 2. 冻结来源
 
-文件|字节数|SHA256
--|-:|-
-`geometry_20261114_native_original576_damped_trial_replay.py`|28,401|`c337d880c29aaa865b6516fd679ffffe9410d30c893ff2f8e0cc4092f6adbec7`
-`geometry_20261114_native_original576_damped_trial_replay_hook.mjs`|68,273|`c104ff11b356cb3993ffd5ae97988259b2f27c91e492c7736d7a96a9ad450e36`
-`exact_20261114_original576_damped_system.py`|10,616|`c78dfc6a5ef64a9de8bbbc857a927c6cd1078bbfb2281be62be4eb942014b207`
-`exact_20261114_original576_damped_chain_qr.py`|27,828|`e1a35bd82433cfe6525047cb3ceb3d0c434c1ebaa62680cb0f1fdab0e76cfaec`
-借用的 `exact_20261114_native_damped_chain_qr.py`|42,340|`9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33`
-
-新 producer 顶层、原生方向 checkpoint 的 source 是 `e1a35…`；其 `factor_engine_source_sha256` 保留真实借用的 `9b951…`。两种身份不能混淆。
-
-actual28 原 `result.json` 固定为 `ff53d954de378571eac8d4b22e55c1b0a4595c0a0ab567d0760e1f3d427fded7`。本次方向 `result.json.gz` 必须实际生产后计算 SHA，由 CLI 传入；本接口不预填未来值。
+[Original interface specification, lines 20–32](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-14-original576-damped-native-trial-and-readonly-residual-interface.md?plain=1#L20-L32).
 
 ## 3. 完整方向身份
 
-Python 只构造 `Original576System(capture_directory)` 作已保存文件、分块、原字节和完整输入身份核对。它不调用 QR、原 native、RHS、J、ODE 或新残差计算。原 576 个 J 块仍需流读核完整来源，不能只拿一份小摘要冒完整输入身份。
-
-新绑定 schema 是：
-
-```text
-actual28-original576-complete-linear-system-binding-v1
-```
-
-其中保存原 `CapturedArrays.binding`、原 9 个非 J 数组、完整 576 块清单、全 J 流身份、原边界/尺度以及新的 canonical matrix identity。`old_to_new` 是 `0..576` 恒等映射，不是 1372 段布局。
-
-方向输出 schema：
-
-```text
-complete-native-original576-damped-square-root-direction-v1
-complete-native-original576-damped-direction-arrays-v1
-complete-native-original576-damped-direction-v1
-```
-
-依次用于 `result.json.gz`、`output-array-manifest.json.gz` 和 `native-direction-checkpoint.json.gz`。实际所用方向描述器是 `native_delta`，数组名 `complete-original-coordinate-delta`，shape `[577,224]`。checkpoint 保 `M=112,K=224,depth=original_depth=576`、恒等映射、完整 rows、每行 `negative_zero_columns`、原坐标 f64 SHA、eta 与 model scope；**没有 step_depth，也没有 restriction checkpoint**。
-
-Python 和 Node 都将负零 sidecar 恢复后，与 raw 577×224 方向逐字节核对。完整 manifest 的所有描述器绑定在文件 SHA 中；真正重读的数值 payload 只有这一完整方向，不重新读取 QR 因子，也不声称已独立审过这些因子。factor inventory 的 129248 行、129248 列、258496 augmented rows、576 stages、577 nodes、577 个 penalty block 和129248个纯常数行只核完整生产者合同。
-
-eta 由上游明确选取；本次工作流选择 `--eta 1`。trial CLI 不重选 eta，也没有 `--expected-eta`。它绑定实际 `eta_cli_text`、binary64 值/位和 checkpoint/spec 中的同一记录。L2/model gradient、exact linear defect、triangular diagonal 等数值都不作为新增试探门。
+[Original interface specification, lines 34–58](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-14-original576-damped-native-trial-and-readonly-residual-interface.md?plain=1#L34-L58).
 
 ## 4. 原始调用及完整只读观察
 
@@ -99,27 +67,7 @@ cut residual|`[1,112]`|原函数未保留 cut 数组；返回后只读重写同�
 
 ## 5. 真实源码身份：不伪装 Function.toString
 
-实际 public `tail.solve` 仍是原 split-adapter wrapper。实际 public `evaluate` **确实含两个只读插入**，其 `Function.toString()`、源全文和 SHA 单独保存并与实际 compiled source slice 核对。
-
-另存恰好去掉两观察插入后恢复的原 evaluate 源，并把它作为与 actual23/28 旧 identity 的显式比较视图。新文件名是：
-
-```text
-restored-original-mathematical-identity-before-seed.json
-actual-replay-method-identities.json
-core-instrumentation.json
-```
-
-第一件只表示恢复后的原数学来源比较，不谎称 actual evaluate.toString 未改。后两件保实际 instrumented 源、原参考源、全部插入/替换、精确逆变换和来源 SHA。没有覆写函数的 `toString`。
-
-已完成的纯文本验证将原 frozen engine 两处既有 source replacement 应用在原 core 文本上；重建 runtime core SHA 为 `f29dc9c7f992fd773f96ca57ec1822f3e28365f653473ee424743801f1e6a96f`，与 actual57 保存的原 runtime core 相同。再对新插入做精确往返：
-
-范围|SHA256
--|-
-原十 trial 正文（新入口逐字保持）|`603924d1d9c038596d41850b28bb80a9e70d69ccc882af518bfba4bb83444f99`
-去观察后的原 evaluate|`9725a6c9af466913eb2ef25d7ba094b9d04937d7921295a7cc79b99ba51ad0e9`
-实际待编译的 observed evaluate|`cff3bf72887e95ead5623a60c4d04875ed7787cb5ec200dad6cf542fe5371606`
-
-这些检查只操作源字符串和语法。没有导入原数学模块、运行 constructor/native/RHS/J/ODE/solver、读新方向数据计算范数或生成候选。
+[Original interface specification, lines 101–123](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-14-original576-damped-native-trial-and-readonly-residual-interface.md?plain=1#L101-L123).
 
 ## 6. CLI 与工作流合同
 

@@ -95,36 +95,9 @@ jac workers|2
 
 ## 7. 读回、生命周期与规则监控
 
-worker把科学child stdout/stderr留在自己的临时日志，child退出后记录命令、exit、原日志size/SHA；失败保末4096B原文本。helper只作标准库原字段读回，不导入科学producer做重算。
-
-每批先读取完整model/status/QP/FD及原warm身份。summary保全部原trial顺序、alpha/接受/原因/实际merit、节点/中点/RMS执行与坏点、完整35组selected角摘要、nearest拒绝、原QP/FD及7组standalone/nested模型字段关系。未执行RMS或merit没有从selected结果补算。
-
-stdout使用BEGIN_THIRTY_FIVE_BATCH_SCALAR_SUMMARY和END_THIRTY_FIVE_BATCH_SCALAR_SUMMARY，每帧≤90000B且有含LF的bytes/SHA。超限时另输出明确incomplete的较小选择和原完整summary身份；不拆大payload、不称全读回、不改变原科学接受。链末只列各批身份/退出/同批W读数，不合并八份大摘要。
-
-原FD消费完成后，唯一新warm/status原bytes移到下一父目录；随后删该批其余临时数据和已消费旧父。完整链退出时TemporaryDirectory删除最后父、恢复输入、源副本及工作目录。workflow另有always清理，仅匹配RUNNER_TEMP下visible-thirty-five-141-*，拒符号链接和越界，处理资源中断遗留。Actions临时Git对象缓存不由worker擦除，runner结束后消失；无新raw artifact、Release或Git数据发布。最终场不能由其SHA恢复。
-
-原规则runner保持2700秒真实pull/rebase/diff/变化停止语义，读取本次明确基线：根21bd547f56590b7f2dd279d0297efb289a9b2783，题bff8aea253a9e6a7a4fac28d810ac454c5499fec。固定科学checkout和后续规则pull来源分别记录；不是仅改变量便冒真实pull。merge.stat关闭只控制历史删除blob的工程输出，不改科学。
+[Original interface specification, lines 97–107](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request141-thirty-five-query-complete-support-interface.md?plain=1#L97-L107).
 
 ## 8. 唯一入口与冻结身份
 
-唯一push trigger为computations/public-thirty-five-batch-request.json；工作流visible-larger-public-thirty-five-batches.yml、独立concurrency且cancel-in-progress=false。主入口：
+[Original interface specification, lines 109–130](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request141-thirty-five-query-complete-support-interface.md?plain=1#L109-L130).
 
-    python geometry_20261115_thirty_five_temporary_batches.py \
-      --repo-root ACTUAL_CHECKOUT \
-      --request ACTUAL_CHECKOUT/topics/visible-flex-larger-amplitude/computations/public-thirty-five-batch-request.json
-
-model recipe绑定85源码及1份参数manifest；worker再单独绑定，合计86源码。前80份冻结依赖和原source/input恢复保持，新增4科学薄入口+1readout；旧33仅来源核而不执行其search。全部完整pin以recipe为准，不靠文件名替代身份。
-
-本次文件|bytes|SHA256
--|-:|-
-geometry_20261115_thirty_five_query_domain_operator.py|35086|31b41de105bdfabbdc4bb1df2f562643249e8dd4baabf40aed5280c502369cbf
-geometry_20261115_thirty_five_query_condensed_warm.py|49005|18796ca062c4e68f4e15f975cb2617161a675ef2fa547a9a44ae8d340793a0ff
-geometry_20261115_thirty_five_query_condensed_response.py|2622|2df69f7f0d01870792458b9587ab0fb7b62e8c1cce9103fc0a5f6d106d3b7d92
-geometry_20261115_thirty_five_query_collocation_observer_warm.py|16732|4867364d1f1bbbf0185b1dafa769d58e6bd14d1271b4e41c5b29716c39ed28c5
-root_20261115_thirty_five_temporary_readout.py|16955|7a58bf11cb169548c6df50a8b75831bafe023f79478bf7251cf2b03798d54e5d
-public-thirty-five-model-recipe.json|26893|c190e447b35e073db54ad5b06d10d6e85c94931280164093fd79b0a42b2f1f93
-geometry_20261115_thirty_five_temporary_batches.py|27150|99e8a10fee51ac9eaf4569783734d306f8be4380a20db4364bcff244d9371a0d
-public-thirty-five-batch-request.json|8330|a6d0f90fa83ca5c3d8011f446beec79e676c27ce8c9198792238539f8a6f1e95
-visible-larger-public-thirty-five-batches.yml|7995|826017b25b9b6076d116ff0065ac953fcd1ca29349c8beba69dd98c5af39ddb9
-
-本接口只据原R309及这些实际源码/metadata编写，没有执行producer、J、方向、试探或FD。没有实际本次输出前，不能填写接受alpha、域已修好、QP最优或任何最终完成标志。

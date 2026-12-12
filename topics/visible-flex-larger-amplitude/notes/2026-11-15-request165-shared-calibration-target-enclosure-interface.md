@@ -141,13 +141,7 @@ $$
 
 ## 8. 原完整cover和失败保全
 
-原先419片全部coarse、之后两子原子替换的代码保持，只将当前调用的区间表示换成上述新类。两子都完成才删父；中断时父仍在cover，已完成但未提交的子另记。每个可能未访问片、待细分节点、深度上限、错误或中断的闭u范围都完整保存。
-
-每叶仍输出a/as/ass、u导数、准确与literal两目标系数、d0/d1、中心差/直接差/相交差、rho、两相对误差、共同δ、域与工作目标flags及reasons。新增全部可能branch-pair的piece/support/window、完整Bernstein差与导数差，并保原比较盒。完整当前cover、全部pending/frontier及所有事务记录在清理前逐字段输出；不是只保计数和hash。
-
-原科学exit与传输结果分离：正常完整、严格域反证、资源未决、源/区间错误有原独立状态；summary超过90KB时保完整result分段输出并明确exit70/transport_complete=false，不能删字段后冒完整成功。各段12000字符，ASCII JSON无损；hash口径包括canonical末LF。
-
-原readback-only仅重放已经记录的字面节点、区间端点和事务，不重新做新多项式或区间运算。尚无primary summary时，依真实临时日志恢复完整cover与未访问范围；缺原definition/plan则明确不补造。原粗cover若因实际预算未全部完成，也不声称全u完成。
+[Original interface specification, lines 143–151](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request165-shared-calibration-target-enclosure-interface.md?plain=1#L143-L151).
 
 ## 9. 明确资源与运行顺序
 
@@ -163,25 +157,5 @@ workflow job150分钟，C step75分钟，原construction20分钟，target20分�
 
 ## 10. CLI、来源与验证范围
 
-唯一新增科学入口接受与原151相同的显式路径参数：
+[Original interface specification, lines 165–187](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request165-shared-calibration-target-enclosure-interface.md?plain=1#L165-L187).
 
-~~~text
-python -u root_20261115_continuous_nine_shared_target_enclosures.py
- --request <computations>/public-continuous-nine-shared-target-enclosures-request.json
- --original-request <computations>/public-continuous-nine-v3-construction-request.json
- --inputs-directory <same-job inputs>
- --tail-cover-directory <same-job actual C>
- --cut-twojet-readout <same-job actual complete cut JSON>
- --construction-directory <same-job actual147 atomic construction>
- --code-directory <pinned computations>
- --repository-directory <fixed scientific checkout>
- --out <fresh RUNNER_TEMP/visible-continuous-nine-165/target-enclosures>
-~~~
-
-同source的--readback-only --out用于原值重放。报告job使用BEGIN_REQUEST165_COMMON_U_TARGET_SUMMARY/END_REQUEST165_COMMON_U_TARGET_SUMMARY，SHA针对ASCII canonical bytes包括末LF；原147 C/cut/construction报告保原schema与marker，因为它们确实是原子子程序的实际输出。
-
-已做完整源码字符串与SHA、基线差异、全部旧20 pins保留、三个新文件身份和数学责任逐段源级核对。终端不可用；没有本地Python导入、AST/CPP编译、数值fixture或科学计算。工作流的普通Actions语法解析先行，然后直接做已授权科学；没有新增待审批或成功前置门。
-
-源码、参数与当前run/source身份、紧凑结论、完整scope与输出SHA是持久记录。全部可重算原输入副本、大节点/cover/frontier数据只在本job临时目录；四个实际读回步骤均成功后才清理，读回失败时明确保留未读范围而不声称完整log。完整差异可从上述151基线和本次新源码重得，不必另外入库可重算raw。
-
-本请求能支付的是同一准确目标与其字面参考的严格有限区间责任。它既不把R352的表示恒等式当数值成功，也不把字面参考误差界当真实IEEE误差或已接受场的同metric证书。后续选择仍以实际165完整结果和真实未决范围为准。

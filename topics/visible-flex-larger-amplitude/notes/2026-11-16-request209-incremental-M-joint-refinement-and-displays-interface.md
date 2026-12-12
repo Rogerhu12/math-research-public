@@ -163,11 +163,7 @@ compare保实际结果：`U_new<L_old`可证明严格下降；只有上界减小
 
 ## 8. 三组有限显示和文件范围
 
-三个level全部调用同一新 display view `e0b47bbf…`，mode为 `physical-angle-image`，实际时间集合依次为 `{0,1/2,1}`、`{0,1/4,1/2,3/4,1}`、`{0,1/8,1/4,3/8,1/2,5/8,3/4,7/8,1}`，共计划3/5/9frame，严格嵌套。它们不同于上一节的metric time-subdivision点查询。
-
-每级原显示grid参数为 prefix8、tail8、cap4、angle32，interval256/sqrt128/inverse80，cap120秒。真实定义中的全部模态、所有piece与帽仍在；这些只是显示采样分辨率，不裁掉科学模态。physical-image使用当前准确角逆，first B缺失不需伪造共同材料标签；顶点不因此被说成跨level同一首q的对应点。
-
-每个实际顶点的外向坐标误差保存在同job临时原件，实际frame有原PLY及gzip字节身份与各自严格小于5,000,000字节的限制。大小限制原样保，不升限；不保证所有计划frame能完成。必要摘要保每frame文件身份、状态、完整当前未完范围、点误差极值及其地址，不把完整顶点/三角数组回传到chat或job output。显示不能认证面内、全t嵌入、reach或度量；没有上传raw artifact或提交显示大件。
+[Original interface specification, lines 165–171](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request209-incremental-M-joint-refinement-and-displays-interface.md?plain=1#L165-L171).
 
 ## 9. 一个原始期限、明确资源上限
 
@@ -194,31 +190,11 @@ max_nodes|2400，完整seed不够容量即partial，不丢点
 
 ## 10. 必要读回：一份新增90KB，原七范围不变
 
-`BASE/refinement209/result.json` 保存实际编排状态。新reader先核完整source preparation和实际十五源receipt，再停止或确认本链旧子进程quiet，调用原对应frozen必要reader，最后核所有读取子进程quiet。原205七份必要读取保持；新增整链只形成一份≤90000字节的必要摘要。
-
-新增摘要保存以下真实范围：
-
-- 全部15角色的实际source/input/output身份、started/status/exit、cap与剩余、异常、未开始原因、当前作用域和未访后缀。
-- source prepare和generator的完整结果状态、15实际文件身份、current target、unconfirmed尾缀、原错误及actualcomp。仅当两处实际列表canonical全等，才把prepare里的重复列表改成指向摘要内完整列表的明确引用；不相等或异常时保原文。
-- 两个求解owner的原完整necessary范围，包括全部原终门/FD/新J/BVP接受或未返、sampling/deep与子程错误及未开始阶段，绝不把scope hash变成假完成。
-- R464的 `actual_new_sampling` 保真实嵌套对象：`actual_original_R462_readback_exit`、`original_result_identity`、`original_necessary_identity`、`complete_original_necessary_scope` 等；不能按旧sampler的 `.original` 假扁平筛选。原112绑定、全新m状态/误差/后缀、真实μ/far字词与完整raw身份按R462原necessary保存。
-- 每级五几何/held实际结果与所有明确partial责任；measurement和compare真实上下界、目标签名、source、时间查询/未付与错误。
-- display的 `necessary-summary.json`，所有已返frame、`current_frame`、原文件身份、点误差max及地址；完整成功网格正文仅身份。
-- 原新规则metadata、父rules返回、ownedquiet、读取进程return/timeout/错误。必要stderr按原UTF8-surrogateescape完整保；只有实际bytes相等才一次正文加多个来源路径。
-
-大型成功系数/列/因子/曲面ledger/逐顶点数组只在RUNNER_TEMP，回传的是原身份与原必要scope，不宣称逐值独核。尚在原大ledger里的每条成功见证并未因为读回摘要就变成chat已读正文。若某原错误文本本身超过90KB，明确标未回传byte-range，不能只返回SHA却称完整。
-
-实际尝试正文先写 `BASE/refinement209-readback/attempted-necessary-summary.json`；若超限，`summary.json` 只写原attempted身份、section字节数与范围，不分包、不编码、不提高90KB，返回70并保raw。任意极端失败列表可能超限，未声称预先必能适配。否则 `summary.json` 是完整必要对象；complete返回0，缺scope/error返回2。
-
-完整frame为 `BEGIN_REQUEST209_REFINEMENT_NECESSARY` / `END_REQUEST209_REFINEMENT_NECESSARY`；step outputs 为 `refinement_summary`、`refinement_summary_bytes`、`refinement_summary_sha256`。新report只重复这份原必要对象及其身份；原205五份report正文仍照旧。第一次closed/held/combined三体仍只在compute，不再把它们全复制进report挤近1MB。
+[Original interface specification, lines 196–214](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request209-incremental-M-joint-refinement-and-displays-interface.md?plain=1#L196-L214).
 
 ## 11. 原条件全部保留的清理
 
-只有新reader实际complete且quiet才写 `BASE/refinement209-readback-complete.json`，schema为 `request209-refinement-necessary-readback-complete-v1`；字段保repository/run/source、reader真实身份、`complete=true`、`quiescent=true`、必要summary真实receipt以及原refinement result。
-
-最终cleanup需八个实际step outcomes全部success：C、cut、construction、far、BVP、rules、closed和新增refinement。还逐一核原BVP必要marker/summary、rules marker、construction marker、closed marker及各实际文件SHA，新marker/summary和reader身份，以及原205owner与全部新增owner/读取子进程的quiet。不以step绿色替文件范围，也不让新marker代替原七条件。
-
-科学partial可以已完整读回；这时允许按原约定清掉本job所有者的临时raw。source生成失败、必要scope未知、summary70、marker缺失或process不quiet则明确 `request209_cleanup_skipped`，raw只留到runner销毁；不得主动删除未读输出。成功事件为 `request209_original205_and_refinement_raw_removed`。没有把临时raw上传artifact、切块入Git或留下虚假的可恢复checkpoint。
+[Original interface specification, lines 216–222](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request209-incremental-M-joint-refinement-and-displays-interface.md?plain=1#L216-L222).
 
 ## 12. 差异、规则同步和当前未付
 

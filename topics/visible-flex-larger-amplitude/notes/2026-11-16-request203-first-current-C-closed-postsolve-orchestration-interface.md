@@ -65,31 +65,7 @@ python -u "$COMPUTATIONS/geometry_20261116_request203_current_C_closed_postsolve
 
 ## 3. `request.closed_postsolve` 的八个字段
 
-每个字段均是 `{file, bytes, sha256}`。源 `file` 可用准确 basename，或对应的 `topics/visible-flex-larger-amplitude/computations/...` 仓库相对路径；真正加载地址始终是 CLI 给定 `computations` 中该 basename，且逐 bytes/SHA 匹配。
-
-| 字段 | 文件 | bytes | SHA256 |
-|---|---|---:|---|
-| `orchestrator` | `geometry_20261116_request203_current_C_closed_postsolve.py` | 47013 | `4094224ec470e7690899bc5b4cc67790796a75c962337654ca6e5f6fbe2bca6b` |
-| `runner` | `geometry_20261116_current_C_ten450_parameter_block_postsolve.py` | 26427 | `0f03ad496c8df7f148cf1fe532785a9a90d4b1e4827115f639223762e03d743f` |
-| `reader` | `root_20261116_current_C_ten450_parameter_block_postsolve_necessary.py` | 10414 | `f6176dbad15934153cd69c0b5c98a943aa76e423e4ce5627714eb1480c9acf65` |
-| `held` | `geometry_20261116_current_C_ten450_parameter_block_postsolve_held.py` | 5450 | `28b48f0cc5c281353db3812c4950e4f0b4516c2bae81342108658ae6f49b7ff4` |
-| `helper` | `geometry_20261116_current_C_ten450_closed_parameter_policy.py` | 37392 | `d7d01460f5a22f4fa2ca75ad36475688d65a465ba488d9caff65cb5ef13fb871` |
-| `owner` | `geometry_20261116_current_C_joint_closed_owned_process.py` | 14345 | `58302e119057a9703d4b4714de2c3afa4c1c0ebcc6de0b89d6ddb30ea3fa2ebe` |
-| `parameter_policy` | `topics/visible-flex-larger-amplitude/notes/current-ten450-first-closed-parameter-policy.json` | 2198 | `fe932b50f25bd8d77709be1efd26da8c24a7d87f9ad1423bd6a9ebc34c1d0a41` |
-| `work_choices` | `topics/visible-flex-larger-amplitude/notes/current-ten450-first-closed-work-choices.json` | 3356 | `8a03c854c93194f6bb3f2f75f06c20bf8397e5b85451ce6a1e7247f0a95c7d08` |
-
-最后两项必须采用表中完整仓库相对路径。本源从 `Path(os.environ['GITHUB_WORKSPACE']) / file` 读取，复制完整原 bytes 到自有临时目录，不猜 `computations.parent` 层数，不改变 key 顺序、数值或说明。它只为真实 runtime input 添加路径和实际输出 SHA，不改这两份冻结参数 JSON。
-
-`owner` 与 request 原 `execution.owned_process_helper` 的三项身份应相同。根负责将原 owner 的 `ROLES` 加入 `postsolve -> postsolve-rule-sync`、原到期许可加入 postsolve，并把 sampling 后续 BVP 预留显式记录为 3600；该 owner 是新独立身份，不能宣称与旧 R444 owner 字节不变。本件只读取其源码与真实回执。
-
-本件额外直接使用两份冻结源：
-
-| 功能 | basename | bytes | SHA256 |
-|---|---|---:|---|
-| 实际 outer `OwnedChild`、PID/starttime、exclusive PGID 观察 | `geometry_20261116_current_C_ten450_original_or_refined_block_postsolve.py` | 66873 | `5bb2ee1d9526a10ec707d1106763e4ebe94599d7e5152f726864a6812ba8af95` |
-| 新规则角色的原必要 metadata 选择器 | `root_20261115_current_C_pruefer_positive_full453_necessary_readout.py` | 51108 | `34b49f026338b90b691cbd170d6d6303c7ec3549f2329ba0f4457a2cfeab75c9` |
-
-该表只列本件的直接 pin，不替代原 R437/R438/R425 的完整依赖声明。至少还须恢复原 R438 reader `57413c73...`、held wrapper `119ec38c...`、原 R425 `c87b3a9b...`，以及原 R437 `PINS` 中的完整 R409/R413/R416/R417/R426/R435/R422、43f writer、原 193/mesh 来源和 joint203 来源。它们继续由冻结原加载器逐字核；不删去“本次 joint 分支没有执行”的已有来源 pin 来改变旧加载合同。
+[Original interface specification, lines 67–93](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request203-first-current-C-closed-postsolve-orchestration-interface.md?plain=1#L67-L93).
 
 ## 4. 真实父来源与实际 R437 input
 
@@ -183,18 +159,7 @@ out = BASE/closed-held
 
 ## 7. 总会执行的原必要读回
 
-根工作流在 science 的任何结局之后调用本件 `readback`。读回只做标准库 metadata，不启动科学；其外层执行时间由根保留的 readback/job 硬限负责，不另起科学钟。
-
-若原文件存在且 owners 已真实静止：
-
-1. 原 R437 reader 以 `--directory BASE/closed-postsolve --out BASE/closed-postsolve-readback/postsolve-necessary.json` 执行。
-2. 原 R437 held 的 `readback --directory BASE/closed-held --computations ... --out BASE/closed-postsolve-readback/held-necessary.json` 独立执行。
-
-每份仍执行其原单文档 90000-byte 界与完整必要选择。它们保原 `BEGIN/END` frames，直接打印在 compute stdout。调用期间仅暂移除 `GITHUB_OUTPUT`，避免两份几何正文被再次塞入 joboutputs/report。没有把一个大原件编码、拆片或重构运输。
-
-如果一个角色真正未启动且没有对应原输出目录，其原 `not-started` 原因完整返回，不能捏造原 procedure。如果已启动而 procedure 未返回、源不符、owner 未静止、原 reader 失败或超限，则记录具体未付范围，组合 `necessary_readback_complete=false`，raw 保留。外层异常和原 reader 异常分别记录，不把工程错误归为几何拒绝。
-
-原 scientific stdout/stderr 保全 bytes/SHA、总行数及原 34b 必要错误选择范围，不完整传送大日志；相关原 producer 的完整必要错误/未访仍由原几何 reader 选择。若原 reader 无法返回，则本件不会用日志 hash 补造它的科学状态。
+[Original interface specification, lines 185–198](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request203-first-current-C-closed-postsolve-orchestration-interface.md?plain=1#L185-L198).
 
 ## 8. 新 postsolve 规则角色和 seven-owner quiet
 
@@ -216,62 +181,11 @@ out = BASE/closed-held
 
 ## 9. 组合摘要、exit 与清理 marker
 
-本件组合 schema：
-
-`request203-actual-joint450-first-closed-postsolve-orchestration-v1-necessary-v1`
-
-组合文件：`BASE/closed-postsolve-readback/summary.json`。
-
-compute frame：
-
-```text
-BEGIN_REQUEST203_CLOSED_POSTSOLVE_METADATA
-<one original necessary JSON>
-END_REQUEST203_CLOSED_POSTSOLVE_METADATA
-```
-
-本 helper 可写出的 step outputs：
-
-```text
-closed_postsolve_summary
-closed_postsolve_summary_bytes
-closed_postsolve_summary_sha256
-closed_postsolve_readback_complete
-```
-
-组合正文也严格单份不超过 90000 bytes；若确实超限，只回原 attempted bytes/SHA、读回状态及身份，exit70，不抬限、不删必要失败/地址后冒完整，不分块。因为真实错误/未访可任意多，本件不承诺任何场景必小于90K。
-
-只有两原必要角色均完整（或确证未启动）、全部规则原件必要范围完整、所有实际 owner quiet、无未知范围和 metadata 解析错误、组合正文未超限，才创建：
-
-```json
-{
-  "schema": "request203-closed-postsolve-readback-complete-v1",
-  "repository": "Rogerhu12/math-research-public",
-  "run_id": "<actual>",
-  "source_commit": "<actual>",
-  "complete": true,
-  "quiescent": true,
-  "necessary_summary": {"bytes": "<actual integer>", "sha256": "<actual>"},
-  "raw_cleanup_performed": false,
-  "not_a_scientific_acceptance_certificate": true
-}
-```
-
-这里示意的角括号不进入真实文件；源码写实际环境和值。marker 与摘要当前完整 identity 供根 workflow 比对。根 cleanup 还须原六个条件均已成立；本件只是新增第七条件，绝不替代已有必要读回。marker 缺失、unknown、原 reader 未返或任何未静止都不得 cleanup。
-
-`run` 返回：原两外层调用状态0、原依赖未具备3、实际资源停止124、外部信号128+signum、源/工程错误2。0只说明编排正常返回，不能推出所有八项科学成功。`readback` 仅在完整必要范围及 quiet 都成立时 exit0；否则70。所有 raw 保留，本源没有 `rmtree`、Git、发布或上传。
+[Original interface specification, lines 218–263](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request203-first-current-C-closed-postsolve-orchestration-interface.md?plain=1#L218-L263).
 
 ## 10. 对 root workflow 的明确交接
 
-根需要做的接线为：
-
-1. request 增加本节八字段，恢复两份原 notes JSON 和原完整 R437/held 闭包。
-2. 新 owner 添加 postsolve 角色，仍由原2700秒规则同步 runner 包裹 `run`；到期也让此 role 进入本件记录实际未启动。原 BVP 和全部原门保持。
-3. science 后 always 执行原六必要读回及本件 `readback`。原规则 loop 排除新 `postsolve-rule-sync`，它由本件原34b选择器负责；owner.observe 仍观察七角色。
-4. 总 workflow 的 report 只转发组合摘要的 bytes/SHA 身份和实际 step 退出状态，不把本 helper 的组合正文提升为大 job output；组合正文和两个原几何必要 frames 均在 compute。这样保留原五份必要正文的传输余量，后续唯一读回应各按原 marker 完整读取。
-5. cleanup 加本件 step success、上述 marker 与实际 summary identity/quiet，保原六条件，不提前删除 C ledgers、checkpoint、shared、witness、parameter freeze 或任何原报告。
-
-本件没有写、修改或派发 root 的 request/workflow，也没有把待刊源编译成功、真实450、geometry/held通过等未来结果预填进接口。
+[Original interface specification, lines 265–275](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request203-first-current-C-closed-postsolve-orchestration-interface.md?plain=1#L265-L275).
 
 ## 11. 交付与验证边界
 

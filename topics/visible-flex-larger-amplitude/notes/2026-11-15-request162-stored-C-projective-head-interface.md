@@ -137,25 +137,11 @@ accepted_panels文件名沿原协议，但其row先写、cut rows再写、最后
 
 ## 8. 完整只读标量传输、错误与清理
 
-新metadata reader只用标准库与已冻结原153 semantic helper；不导入科学driver，不做区间符号、DN、矩阵、残差或接受重算。完整result原JSON逐成员/必要长标量无损分段；每块至多90000B，原error字节按12000B段。上述四类小行ledger全部逐原行读取，不保top-N；大coefficient/prepared/factor提交流只全身份与行数，明确没有逐值独核。
-
-input-binding与required-source-panel-index核完整bytes/SHA后保原身份；原定义/大coefficient数值不重复冒成此reader已独立证实。全部112 mode顺序/索引为纯元数据检查，原partial字段不改写。仅在producer真实提供完整DN文件时，reader才按真实descriptor读取该原文件；缺件不生成代替值。
-
-原C/cut/far的小读回和原规则runner记录仍保留。各科学步骤使用原2700秒真实pull规则同步父进程，科学checkout固定GITHUB_SHA，科学子进程剥离凭据。规则clone在其他专属临时目录，reader只读本namespace内已净化的rule-sync原文件。root/API读取不是本地git pull，HANDOFF继续分别记录。
-
-reader的summary schema为request162-actual-finite-head-complete-scope-readout-v1；job输出键保finite_head_summary、finite_head_summary_bytes、finite_head_summary_sha256。完整结果不塞进单个巨型GITHUB_OUTPUT；小report引用原index及完整已输出范围。
-
-若final result真正不存在，reader只枚举实际残存原文件的bytes/SHA和错误，不编造最后栈或已完成mode。这个“已完整读取缺失范围”的读回成功也不支付科学成功。任何已记录读取/解析/身份/记录错误使reader exit2且不写complete marker。
-
-进程收据按原PID/start_ticks确认父进程；父进程可共享job进程组，不要求该共享组为空。科学子进程保原runner的start_new_session专属PGID，另核同组存活成员。若原owner仍活或身份未明，停止读取科学账本，完整传输已观测规则/错误字节前缀并明确其未来尾部未读，exit2且无complete marker。只有C、cut、deep、projective四个实际读回步骤全部成功、readback-complete.json与同run/source吻合且当前原科学/规则进程确认停止，才删除独占临时输入与输出。读不全则不主动删除，随runner最终销毁；既有Actions日志仍保原错误。marker只标传输范围，不把原科学失败改成成功。不上传artifact、不建Release、不向Git保存可重算raw或证书输出。
+[Original interface specification, lines 139–151](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request162-stored-C-projective-head-interface.md?plain=1#L139-L151).
 
 ## 9. 验证范围与继续责任
 
-root已读新driver相对原R324完整差异、原reader全文及具体workflow来源/执行/清理差异；geometry逐定义核保留40项原实现并负责科学源。原source与请求逐字pin检查、源码解析及真实运行均由本次Actions完成，入口不预填其结果。
-
-达到此子题的空间覆盖或DN隔零仍不付：有效选择唯一准确深根、无限非线性DN、共同准确C与数值代表误差、当前完整非零112场、全九冻结450、同g闭合、全phase六jet/曲率/reach/held/反射欧氏差/整闭面D及metric≤1e−6。原README标准和冻结后精化责任不变。
-
-任何actual162结论须以真实run、完整原结果、模式/cut/叶/未付范围和明确的巨大账本未独核边界成文后立即提交；部分资源结束后继续open下一项，不能停在本接口或阶段报告。
+[Original interface specification, lines 153–159](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request162-stored-C-projective-head-interface.md?plain=1#L153-L159).
 
 ## 10. 首跑实际argv错误与仅接线重发
 

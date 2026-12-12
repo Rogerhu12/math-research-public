@@ -12,20 +12,7 @@
 
 ## 2. 最终文件与身份
 
-本次新增发布九件；下表 SHA256 均为完整 UTF-8 原文，文件带其实际末 LF。所有路径除 workflow 外均在 topics/visible-flex-larger-amplitude 下。
-
-角色 / 路径|bytes|SHA256
--|-:|-
-computations/geometry_20261115_native_simd_digit_operator_trace128.hpp|29035|b183eeecf4f3009bf202dd0f465c8d4fdb17d8cc0ce14bb90d1ed5e6ecf485ac
-computations/geometry_20261115_native_simd_digit_operator_stage128.cpp|12670|b6537c6ce86754a6a2a75eb928e543a7083fa2311eb70a4764066f2a70dda91a
-computations/geometry_20261115_native_simd_digit_operator_final128.py|29167|9a860d42f47881d23bd8a19042aa6614f596363c7a4ac39ffd4e301907fecbab
-computations/geometry_20261115_native_simd_digit_operator_final128_same_job.py|38340|a3a879a1a57a36f278941dd06a513a46d66a2b7ef61b30d0730b30cc99c537f7
-computations/geometry_20261115_native_simd_digit_operator_final128_bridge.mjs|15787|cb6ae99b241f2f2d3e5640364287378dc61ff174432a75deb5fa9edc840e2344
-computations/root_20261115_native_simd_digit128_necessary.py|37020|a1106a6a3f6530d149ee21a38e90a6b271f55ee3738b4548bac3017b4c8995dd
-computations/public-native-simd-digit-final128-request.json|61089|cf914ce6affdeb5fa457113c9e28e62868398bd002577bfa3f6bb992c140c080
-.github/workflows/visible-larger-public-native-simd-digit-final128.yml|29968|fd48ee6c5524d83ac2dd5af35dc706a655bb795690e5a00808a3513b9559bfe8
-
-第九件是本接口。与请求192逐文件完整差异同时交付；它们是源码差异，不是科学输出或本地数值检验。
+[Original interface specification, lines 14–29](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request196-SIMD-complete-final128-interface.md?plain=1#L14-L29).
 
 ### 2.1 已刊 R414 与原 R405
 
@@ -59,18 +46,7 @@ request196.source_sha256 完整保留那 77 个 basename/SHA 对，未替换任�
 
 ## 3. 唯一触发、schema 与当前对象
 
-新 workflow 只在 main 的新 computations/public-native-simd-digit-final128-request.json 变化时由 push 触发。job key 为 nativesimddigitfinal128，独立 concurrency group，cancel-in-progress=false。没有 dispatch、PR或未来run号写入配方。
-
-对象|独立 schema
--|-
-request|public-native-persistent128-simd-digit-final-components-request-v1
-same-job helper|native-persistent128-simd-digit-same-job-final-components-procedure-v1
-component launcher|native-persistent128-simd-digit-contracted-trace-final-components-launch-v1
-stage report|native-persistent128-complete-simd-dyadic-recorded-stage-maps-v1
-必要摘要|native-simd-digit128-complete-chain-necessary-readback-v1
-临时编译绑定|native128-simd_digit-operator-compiler-input-v1
-
-request 的 exact_digit_implementation 结构键保留，表示仍然执行完整 R405 exact-digit 政策；其实际 entry/header/stage/reader、各schema已明确为新196，新增 SIMD_kernel 与 complete_signed_partial_implementation，不混用旧source标签。
+[Original interface specification, lines 61–74](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request196-SIMD-complete-final128-interface.md?plain=1#L61-L74).
 
 ## 4. 完整同 job 链路
 
@@ -191,20 +167,7 @@ GITHUB_OUTPUT仍为scalar_summary、scalar_summary_sha256、scalar_summary_bytes
 
 ## 8. 静止后清理与规则同步
 
-新必要reader在原科学child结束后运行。主动删除条件仍同时包括：
-
-1. 实际necessary summary/transport完整；
-2. 实际close record确认child_reaped；
-3. reader观察owned quiet并给cleanup_allowed；
-4. workflow再次检查本请求独立临时目录对应的存活进程。
-
-未付条件就明确skip主动删除，保当前runner现场直到平台销毁，不上传或改成持久数据。旧readonly actual91输入目录只在本job属主、真实目录及contained路径成立时恢复属主写/遍历权限后删，不修改其科学原bytes。
-
-request196自己的根目录为 RUNNER_TEMP/visible-native-simd_digit-final196；内部owner work为 native-simd_digit-final128-owned-work，close为native196-child-close.json。公开原78临时源和actual91临时父目录也有196独立名字。原186/190/192/193不被此cleanup匹配。
-
-原3b8规则runner未改；只用触发checkout实际已读的README全文更新其原baseline字典，保2700s真实pull/rebase/diff与遇新规则停整科学进程组。当前reviewed根/题blob分别21bd547f56590b7f2dd279d0297efb289a9b2783和bff8aea253a9e6a7a4fac28d810ac454c5499fec。科学checkout不由规则工作树更新替换。
-
-原GITHUB_TOKEN仅恢复输入/规则调度必要步骤使用；科学bootstrap清除原声明的token环境键。没有把PAT放源码/参数，未增加网络数据归档。
+[Original interface specification, lines 193–208](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request196-SIMD-complete-final128-interface.md?plain=1#L193-L208).
 
 ## 9. 差异阅读顺序与完成边界
 

@@ -15,32 +15,11 @@
 
 ## 2. 唯一触发与文件定位
 
-最终建议写入原有两个仓库位置：
-
-- `.github/workflows/visible-larger-public-small-core-resonance.yml`
-- `topics/visible-flex-larger-amplitude/computations/public-small-core-resonance-request.json`
-
-工作流仍只由第二条路径在 `main` 的 push 触发。没有新增并发工作流或第二个请求路径；同一个 `smallcoreresonance` job、concurrency group、artifact 名及 publisher lane 均保留。
-
-新入口必须另存 `computations/geometry_20261115_small_core_damped_search.py`，13733 B，SHA256 `1691c7d9aad782f9f1a6308ca16fa9630a44988a1b99decdca594a412cdb1728`。原 `geometry_20261114_small_core_resonance.py` 保持 SHA256 `3b9c45abed425a92be662c3547d088a3074ebcc5923c23ac2ef7aaf003124bd5`，留在同目录供新入口按真实 SHA 导入。请求中的 `source_pair` 分别标识这两个对象。
-
-源清单为原68项逐值不动，再加新入口一项，共69项。publisher 仍为 `22e640bb764936215e0bf0d2a4cefcb69808e27b2c81cf0c6b94a751a1e5b9ca`；不需要修改 publisher 或增加 lane。原 source-dependencies、公用恢复入口及恢复后原78源的核验均保留。
+[Original interface specification, lines 17–28](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request80-workflow-interface.md?plain=1#L17-L28).
 
 ## 3. 真实父输入
 
-新增且唯一替换旧父状态的 sparse 路径是：
-
-`topics/visible-flex-larger-amplitude/notes/public-actions-43662193286-1-smallcoreresonance/resonance/resonance-status.json`
-
-完整原件50438 B，SHA256 `09031496410951afc018b223b921db111a43b3e0852592b87aafd5351b4f0c40`。草稿和新入口均核整文件；`final.parameters` 按原值读取：
-
-```json
-[0.09365081258727412, -0.13201200770909496, -0.12389206129693811]
-```
-
-没有重新优化或推算这一三元组，也没有把第78轮零核心圆参考作为非零解输入。第78轮的 `diagnostic_completed=true`、`success=false` 与 `native_nonlinear_solver_called=false` 的范围保持。
-
-四个原数学输入的路径、字节数和 SHA 与第78轮逐字相同：accepted96、prepared112、真实完整 T112 零响应及原 T112 配置。工作流实际起步会读四个全文件并核其字节；本地草稿检查仅把它们与第78轮已存描述器交叉绑定，没有声称本次又下载或重审四个大型原件。
+[Original interface specification, lines 30–44](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request80-workflow-interface.md?plain=1#L30-L44).
 
 ## 4. 命令与预算
 
@@ -70,18 +49,9 @@ python -u "$VISIBLE_COMPUTATIONS/geometry_20261115_small_core_damped_search.py" 
 
 ## 5. 输出和失败保全
 
-新状态文件是 `small-core-damped-search/damped-search-status.json`，schema 为 `R259-original-three-equation-column-scaled-LM-candidate-v1`。完整父状态原字节既由绑定 step 保存在 `prior-candidate/`，也由新入口保存在自己的输出目录内。
-
-最终 Arb、完整圆参考、全部候选方向和原试步记录均由入口原样写入独立输出。工作流的 `always()` 读者只复制已存在字段，明确新增方向、阻尼、父状态和两源身份；不存在状态时保留真实 log／partial 文件。读者不会填造候选值或把 workflow success 当科学完成。完整 artifact step 上传整个原 lane 目录，保留所有原件和失败，不只上传小 summary。超过90000 B 的复制摘要才转到 artifact 的 `large-arrays/`，原科学状态、Arb、圆参考文件不删除或截断。
-
-上传与 publisher 的 action／命令、artifact 保留期、普通 pull/rebase/README 检查均与第78轮逐字相同。科学 step 未提供 token 环境变量；仅原 publisher step 沿用 token。
+[Original interface specification, lines 72–78](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request80-workflow-interface.md?plain=1#L72-L78).
 
 ## 6. 本地静态证据与交付
 
-`2026-11-15-request80-static-check.json` 记录21项核对全部通过：69个源完整 SHA、Python 源 AST、7个 shell block 的 `bash -n`、4段内嵌 Python AST、唯一正确 trigger、checkout仅替父状态、原 runtime／预算／权限／artifact／publisher 保持、真实父状态原字节及参数三元组、源对身份和新 CLI。
+[Original interface specification, lines 80–87](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request80-workflow-interface.md?plain=1#L80-L87).
 
-本地未导入科学 producer，未计算模型、FD、Arb、范数、SVD、Jacobian 或新圆参考。两个差异文件包含基线到草稿的完整文本 diff；不是只列摘要。
-
-交付包括工作流草稿、request、`workflow-from-actual78.diff`、`request-from-actual78.diff`、静态证据和本接口。`build_request80.py` 是元数据草稿生成器，含生成时刻；冻结后不要为了核验而重跑它，应运行只读的 `check_request80.py`。
-
-算法细节、正阻尼方向的条件下降恒等式、尺度单位、非有限与 rank 范围见 [独立阻尼候选接口](2026-11-15-small-core-damped-search-interface.md)。第78轮原实际数值与身份见 [第78轮正式结论](2026-11-15-actual78-small-core-eight-tiny-Newton-steps.md)。

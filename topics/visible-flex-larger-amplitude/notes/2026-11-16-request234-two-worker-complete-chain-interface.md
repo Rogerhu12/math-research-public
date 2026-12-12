@@ -16,21 +16,7 @@
 
 ## 2. 发表文件与固定身份
 
-以下路径除workflow外均相对topics/visible-flex-larger-amplitude。生成view不作为Git独立文件保存；计划中的完整baseline/output才是其来源。
-
-角色|实际公开路径|bytes|SHA-256
--|-|-:|-
-readoutHelper|computations/root_20261116_current_C_two_worker_necessary_scope.py|14198|0130048a2914a81a5c4d2ec745c86f264f0ce58c3c3ec21c4e62c500872a331c
-composer|computations/root_20261116_request234_sampling_refinement_composition.py|72408|5e479b163fdcea7c7af1b70c69541af4bac48223dde05201342930c20eab77b2
-entry|computations/root_20261116_request234_actual_source_entry.py|35666|2adeaa1bb3a0467505a411e9110924aac85d10cf68be3c4f54090716abe2f7a3
-consumerPlan|notes/r557-current-C-two-worker-complete-consumer-source-plan.json|81824|1c0bf991e80212dd902dc68e83bfe73be460c36e029f6e66fad22d76bae83a77
-metadataPlan|notes/request234-complete-two-worker-metadata-source-plan.json|12594|c946d8308732e35458bd49c91c83af64aef16c8e53bf2a2bb503b5749646ba14
-outer|notes/current-C-two-worker-complete-refinement234-request.json|50294|9f98873fccd2557e282266998c0d9aa5d390f0a8124439e43560ac928c54bd15
-workflow|.github/workflows/visible-current-C-two-worker-complete-refinement234.yml|91702|b564699b028e280f6f27154b61b4e34b97a18fed5f86a906f6fdd81ef4183e47
-
-另依赖已经公开的R556 helper50793/563022ef9b22ef547ebb800d0689ef4530345f5a728216f47b2239cb1c3eb5c8、plan9553/2373f6d3e574f8730a751b84cba2c83c73ff98b8100e0c114414c1adc8e7b9a8及原R496 generator11895/4d4c507edd571b67655fd2e66fb4bcfa173b1239928443831a81a925c4869ec4。全部源单件小于100000B，workflow全文91702B；原Actions语法步骤在新job执行，本文没有执行AST/import/compile或科学fixture。
-
-当前outer schema为public-current-C-same-semantic-head-parallel234-request-v1。现场inner schema为public-current-C-parallel234-coast-base-source-closure-request-v1，number234；dispatch仍使用原205产品协议schema和旧内部路径，它的完整bytes/SHA属于本次实际形成，绝不是旧205或旧220运行。
+[Original interface specification, lines 18–34](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request234-two-worker-complete-chain-interface.md?plain=1#L18-L34).
 
 ## 3. 完整来源数量与生成顺序
 
@@ -217,34 +203,11 @@ outer sampler result缺失时，recover只读真实helper result。如果该完�
 
 ## 11. 全部必要CLI、frame及marker
 
-首完整BVP readout仍由dispatch.current_BVP_readout实际调用，参数--launch-directory、--sampler-directory、--candidate-binding、--computations、--out，sampler result存在才传--sampler-result-sha256。workflow核新的R557 two-phase schema和原complete marker，不再核旧R505 reader schema。
-
-其他新增metadata正常和恢复读回：
-
-scope|实际入口|当前frame或marker
--|-|-
-完整12层source generation|公开composer generation-readback|BEGIN/END_REQUEST234_COMPLETE_SOURCE_GENERATION_NECESSARY
-完整source composition关系|公开composer readback|BEGIN/END_REQUEST234_SOURCE_COMPOSITION_NECESSARY
-原精化链必要|当前root_…request234_refinement_necessary.py readback|BEGIN/END_REQUEST234_REFINEMENT_NECESSARY
-唯一起点/source副本|公开entry readback|BEGIN/END_REQUEST234_ACTUAL_SOURCE_BINDING_NECESSARY
-same-C来源组合|当前same_C_composer readback|BEGIN/END_REQUEST234_SAME_C_SOURCE_COMPOSITION_NECESSARY
-same-C完整8role|当前same_C_reader|BEGIN/END_REQUEST234_SAME_C_COMPLETE_NECESSARY
-
-source generation summary位于source-generation234-readback/summary.json；marker为同目录readback-complete.json，schema request234-current-C-actual-source-composition-v1-generation-readback-complete-v1。source preparation marker为request234-source-binding-readback-complete.json。same-C marker为same-C234-readback/readback-complete.json，schema request234-complete-same-C-consumer-readback-marker-v1。
-
-same-C reader还接--prepare-outcome、--first-outcome、--successors-outcome；8role为head_recompute、level0_metric、level0_measure、level1_metric、level1_measure、level2_metric、level2_measure、compare。每个原独立数学scope依原语义单独返回，不把一个大scope拆成多包。whole orchestration同时保来源、原错误、真实未起和clock，不以count充全部正文。
-
-每个完整必要body限90000B；超限保真实bytes/SHA和transport partial，没有完整body或cleanup marker。新metadata层的显式overflow分支返回70；被调用的原scope沿其自身非zero/70分责，不能统称所有scope都返回70。未来新增112 task元数据是否与复杂旧失败scope一起fit，必须由真实运行判断，不能预填。现有各reader本身的非zero/70分责原样；metadata读取成功不等同科学成功，科学partial可以有完整必要正文。
+[Original interface specification, lines 219–238](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request234-two-worker-complete-chain-interface.md?plain=1#L219-L238).
 
 ## 12. quiet、失败恢复与清理
 
-R556 worker不另起session，继承实际sampling owned group；每个PID/startticks/PGID/SID另由R556登记，父终止、reap和未知状态必须真实返回。原owner/规则runner进程和namespace作用域不改变。原外层BVP-readback先观察真实sampling/BVP所有权，quiet为false则不能读取活动可变账本而声称完整。
-
-新helper的process_quiet是该helper真实历史返回的一部分，不替代外层当前/proc观察。source-generation readback只读取不可变来源metadata，不借它声称科学进程quiet。异常missing/unknown都保原错误，不把外部同uid进程普遍当own或普遍忽略疑似own。
-
-cleanup实际次序为公开entry.guard-cleanup核当前generation marker，再调用当前same-C composer的cleanup护栏，随后当前entry的原source marker及原精化reader九outcome/marker/quiet条件。九原scope为C、cut、construction、far、BVP、rules、closed、refinement、composition。新same-C/readback与source-generation scope追加，不替代它们。
-
-如果source准备失败，公开entry本身仍可读其实际namespace-start/result/error；若生成文件未形成，guard-cleanup明确实际generated cleanup未调用、raw_deleted=false。不能为得到清理成功伪造receipt或恢复未知请求SHA。实际错误和stderr保原范围；单body溢出不拆包，raw留至原runner销毁。
+[Original interface specification, lines 240–248](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-16-request234-two-worker-complete-chain-interface.md?plain=1#L240-L248).
 
 ## 13. 完整字段保持与当前范围边界
 

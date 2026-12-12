@@ -85,43 +85,11 @@ ScalarExpression重建完整冻结函数，把所有新支撑端点与旧breakpo
 
 ## 7. 生命周期与读回
 
-独立producer只允许本公开仓库Actions。原whole-child2400s包含导入/setup/所有最终消费者；producer自身2400s自完成来源setup后计时。90s终止宽限、reader300s、科学step50min/job65min不变，原同进程组及2700s规则同步保持。预算或规则退出按实际partial记录，不解释为域拒绝或不存在下降方向。
-
-所有状态、weights、完整score/shape表、FD扰动和scalar/圆raw只在request-owned临时目录。完整小结和实际错误在清理前输出。没有artifact、Release或可重算raw入Git。
-
-reader输出单份真正结论，原硬90000B不变；实际字节尚待Actions，不能保证低于该上限，也不再预报40–60KB。它保：
-
-- 完整来源、父、literal状态/输入/shape账身份和实际规则记录；
-- catalogue实际覆盖、重复逻辑变量范围、skipped/未访问范围及真实异常；
-- 冻结形状piece/sign计数、形成组合三响应/score及整体身份；
-- 组合R351实际三响应、local-forward三响应、逐分量差与完整112身份；
-- 原九伴随对照、初末完整3×10响应/J、12层FD原max/flags/120列覆盖及所有真实异常；
-- 所有20档已执行原alpha/merit/F3/slope/Armijo/域/理由/xi和完整未访问计划；
-- 原scalar/453圆小门、所有final flags及未付责任。
-
-本次只加一种实际逐字重复引用：先完整解析原status、全部120列/12层FD及全部异常，再比较完整规范编码字节；覆盖不完整时不启用引用。fresh旧九forward、旧九伴随比较中的原reference-forward矩阵，只有确实逐字等于保留的initial完整3×10前九列，才能改为明确同摘要reference、列区间0:9与原value identity；完整伴随实际矩阵及所有差值不因“接近”省略。原final或final_binary64_projection完整对象只有确实逐字等于对应initial、且本对象无真实异常/失败，才以明确reference和原完整/紧凑identity表示；否则完整保留。不比较浮点近似相等，不用SHA相同代替原字节比较，不把未来接受后末态假定等于初态。
-
-这一修订只减重复metadata。初始完整3×10和新列、全部20试探、所有差值、FD实际失败原文、Arb/圆门和未访责任保持。被引用末态的所有FD仍已经真实读取、统计；对partial明确记录覆盖不完整，不声称120已付。新reader schema为request174-fixed-all-station-odd-signsum-original-compact-word-reference-v2；引用schema为same-summary-byte-identical-reference-v1，使用同摘要JSON pointer，没有跨文件数据依赖。
-
-实际r3基准的单份89762B已接近硬限；其中六候选9509B、20trial22983B、initial/final各6409B、两个binary投影各4263B、旧九伴随比较4455B。174删去六候选而新增站目录/固定函数摘要，因此这些旧字节不是174总大小预测。旧r3保留的两份重复旧九forward与initial前九列逐字同，初末保留描述也逐字同；这只说明新规则有实际重复可减，不能为未来174承诺总字节。
-
-大weight/shape/score表和完整FD扰动表只给真实身份。固定旧九参数不逐trial重复；若某条记录偏离固定原词，完整异常参数保留。相应科学大表不被描述为root逐值审过。超限或字段缺失仍诚实fallback，没有数据编码、字典压缩或拆份绕过工具限制。
-
-空目录/全零分数等可能没有完整十维final消费者，这种原情况会明确no-direction/未付；wrapper不把它冒成成功的完整科学诊断。即使Armijo接受一个点，本请求的success/nonzero/native flags也不被伪改成true。
+[Original interface specification, lines 87–111](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request174-fixed-all-station-odd-signsum-interface.md?plain=1#L87-L111).
 
 ## 8. 来源闭包与独立调度
 
-保原actual157的107个scientific pins与9个support pins。新增当前family/model/producer、R351、173及wrapper共6个science条目，得到113；加当前纯读回reader得到10个support。真正producer消费原41加family/model/R351/173/producer，得到46。wrapper和reader不冒成producer内数学调用。
-
-164源仅为本次文本差异基线，不导入或执行；它们不混入当前46消费表。旧157优化main和旧polynomial optimizer不运行。本次原setup/完整方程通过冻结来源闭包正常导入。
-
-唯一push触发：
-topics/visible-flex-larger-amplitude/computations/public-local-odd-signsum-ten-control-request.json。
-
-独立workflow：
-.github/workflows/visible-larger-public-local-odd-signsum-ten-control.yml。
-
-与164的workflow、并发组、输出根、status/schema全部分开。没有未来run数值，没有从164失败或未读点继承。
+[Original interface specification, lines 113–125](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request174-fixed-all-station-odd-signsum-interface.md?plain=1#L113-L125).
 
 ## 9. 可执行接口
 

@@ -14,37 +14,11 @@
 
 ## 2. 四个独立运行文件
 
-安装至本课题 `computations/`，旧源码保持原字节：
-
-文件|字节数|SHA256
--|-:|-
-`geometry_20261115_native_persistent128.cpp`|22364|`7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd`
-`geometry_20261115_native_persistent128.py`|43371|`767a4c4b329779fd200e6ec6f674ab62db9f6a65984628299d1f2241f83dd322`
-`geometry_20261115_native_persistent128_bridge.mjs`|7672|`2657ddeece61edcf608d8ff3a14e941acabd7eead86b17d2fdb666d6c4c76111`
-`geometry_20261115_native_persistent128_probe.py`|17879|`2683e8e13a8d73d6c08500e9d3716d5bac5dc2e66648a17c8e1d75d246c62107`
-
-`public-native-persistent128-request.json` 列原 122 的 33 个来源 pin 加这 4 个新 pin，共 37 项。原 122 coordinator 保留为来源身份，不在此入口执行两 policy 实验。真实运行闭包包括原 78 源恢复、原 95/103/113/122 的可逆源码构造、packet writer、R273 和字节 I/O；不能只复制这四件后漏掉其原依赖。
-
-原 binary128 primal 为 `1b59cd1059c147f3fedf28a663fed25049c80a42d782838506aba4a7b7df591d`；R283 C++ 为 `8c40b4c7ed214a16afd06cd0157bf861822cb217a72bd0117bbed7f2c954204d`；R273 为 `9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33`。这些不是新源的别名。
+[Original interface specification, lines 16–29](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-native-persistent128-original-stop-chord-interface.md?plain=1#L16-L29).
 
 ## 3. 唯一初猜及真正 fresh 来源
 
-输入是实际 91 公开包：run `43672150224`、source `b78f0dd1471a118d2ed21467602509d188c2ab67`、artifact `14145200674`，名称 `visible-mainline-modelresponse-43672150224-1`，10267458 B，完整 ZIP SHA `78b8ae3da20890c5726f7f53228ffeeb8a7fae41eb2c12477139089860aea2b6`。原 result SHA 为 `0b7200064336361ecb36b0627495fca298b7af758ed37d34d6ae6b1a1898db04`，binding SHA 为 `0119e12bfc7f98732189b76b3fdfa23ae05229937a8ea998c9aa38890ff11d0a`。
-
-其中初猜是实际 73 call 1、iteration 2、sequence 2 的失败 BASE，原完整状态 SHA 为 `f6abeb044a692342f2e3184776bacb34ddb2cf499517fecbc41fb36e7e279ad6`。它不是 83 被拒试步，不是接受锚，也不是已删除的 113 packet。实际 H、target、σ、far、cells、profile/config 和全部来源仍由原 binding 提供。
-
-两份历史 ready 仅供原几何构造器使用，从 commit `8bd267107cc8710d371f3b62c02986655ac965b0` 恢复到原环境槽：
-
-环境槽|原文件|字节与 SHA256
--|-|-
-`VISIBLE_FLEX_FROZEN_LEDGER_READY`|`notes/2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json`|109004；`563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6`
-`VISIBLE_FLEX_FROZEN_STORED_READY`|`notes/2026-11-13-strong-m28-recovered-full-audit-r1-ready.json`|29774；`c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d`
-
-原 78 源按已锁定恢复器取回。本实验不消费 small-core 的四数学输入，也不为无关 provenance 多造输入门。
-
-probe 先生成独立命名的原始 driver/hook/system/QR 视图，逐字记录构造源、派生源和执行 driver 的 SHA。原首次 correction 处确实 fresh evaluate(withJ)，保全十个 snapshot 数组和第一次完整 R273/原行读回，再调用新 bridge。packet 带首次真实 snapshot result SHA、全部数组 SHA、原 schedule 和所有字面表格。新 128 owner 的第一方向仍根据其自己的当前 128 残差重解；首次旧 64 δ只作为 packet/来源身份，不能充作新当前 RHS 的解。
-
-原 64 worker 随后以明确字符串 `PERSISTENT128_CONTROLLED_ORIGINAL64_STOP_AFTER_INDEPENDENT_OWNER` 结束。原 64 十 trial 正文仍在来源中，但本入口不执行它。这个受控协议退出不是原域错误或原非线性线搜索失败，也不能替独立 128 数学结果下结论。
+[Original interface specification, lines 31–48](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-native-persistent128-original-stop-chord-interface.md?plain=1#L31-L48).
 
 ## 4. 固定有限模型与完整维数
 
@@ -136,22 +110,7 @@ Rule15下最终128 raw删除后，SHA不能还原状态。若后续要继续该�
 
 ## 10. 来源、标量输出和规则15
 
-四层schema为：
-
-层|schema
--|-
-C++ owner|`native-persistent128-original-stop-chord-state-v1`
-launcher|`native-persistent128-chord-launch-summary-v1`
-bridge|`native-persistent128-independent-owner-return-v1`
-probe|`native-persistent128-fresh-source-procedure-summary-v1`
-
-临时文件保存完整current128/r128/full226、全R273因子/常数、所有实际trial数组，实际读取并生成完整路径/大小/SHA清单。公开事件只保清单本身的计数/总bytes/SHA、输入与输出身份、原标量和参数；不上传可重算raw到artifact/Release/Git。每次ACK后删除已封闭trial/iteration目录；不在子进程尚未关闭时清除其现场。guard完成回执缺失则记录cleanup deferred。
-
-launcher及probe的最终scalar摘要上限为90000 UTF-8字节。正常标量摘要不重复完整原事件，原事件在compute日志逐条保留。任何因超限而删字段的fallback均明确 `summary_complete=false`、`transport_complete=false`、exit70；最终仍超限则打印失败收据并退出70。fallback保实际末态/范数/未访问后缀、fresh replay、stage-J与尚未付endpoint/audit标志，不把传输错误变成科学成功。
-
-`procedure_complete` 只说明受控来源调用返回；数学 `stop_reason`、worker/guard退出码、source错误和transport状态分别报告。launcher无工程错误时可以受控返回0，即使数学结果为资源partial或十档拒绝；独立owner实际退出码/stop reason仍完整保留。因此绿色job不能解读为native成功。
-
-最终probe写 `GITHUB_OUTPUT` 的 `scalar_summary`、`scalar_summary_bytes`、`scalar_summary_sha256`。bytes/SHA仅覆盖JSON payload，不含多行分隔LF。root可用独立report job只打印该小JSON，无raw上传；若科学step失败也应尝试报告已形成的真实小输出。
+[Original interface specification, lines 138–155](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-native-persistent128-original-stop-chord-interface.md?plain=1#L138-L155).
 
 ## 11. 公开 Actions 接线
 

@@ -12,68 +12,11 @@ actual138 原32批均完成，256方向均各有一次原外接受，但原 meri
 
 ## 2. 真实初始来源：不是已接受非零场
 
-短配方只读取以下已经发表的原字段，不恢复、重造或冒用已删除的原 status/J/状态数组：
-
-- repository：`Rogerhu12/math-research-public`；
-- run：`43710284131`；source：`0be175792723e0663809146e3922e7052e906c09`；
-- compute/report jobs：`132800138064`、`132801971383`；
-- 原 producer：`geometry_20261115_small_core_nine_control_same_trace_merit_recipe.py`；
-- 原 producer SHA256：`e8704af6daa13eac4d0301a6ef1debdca4c9cb0b10a806544644a2e1d162329a`；
-- 原 schema：`R259-nine-control-full-three-two-normal-same-trace-merit-carried-radius-trust-recipe-v1`；
-- 第32原 status：973393 B，SHA256 `42df80cf0bdfd42a107b20d2ab994d92be64b8ab148ef54b915008a8a938e134`；
-- 第32原 primary：67945 B，SHA256 `2dab4f53ee03392f7888ff3386b56b8ea6253a8d90897d560f53f076e7aca409`；
-- 原 complete view：294395 B，SHA256 `ee50d014b20bf667c145249ab0c1685cc269e7f15aea3b85c3d382b0cd4b76d4`。
-
-原字段为 `final.parameters` 与 `final_relative_trust_radius`。完整初猜为：
-
-```json
-{
-  "parameters": [
-    0.3055213765780896,
-    0.21645017443068498,
-    0.34270035782290403,
-    -0.06322330093655137,
-    -0.017474512907261836,
-    0.9376116549666047,
-    1.0751305682653982,
-    0.6886902199638585,
-    0.9385448548742756
-  ],
-  "relative_trust_radius": 3.814697265625e-7
-}
-```
-
-这是原同一九族的有限初猜，原 native、unit、full112、nonzero 和 success 并未被本配方改为通过。新 entry 必须 fresh evaluate、fresh description、fresh 原九轴 J；父 merit、J、FD、Arb 和圆检查均不复用。跨运行同一点不承诺有限数组逐位复现。
-
-配方有独立文件字节身份，不能把它称为原 status：`actual138-final-nine-control-directional-response-recipe.json`，2449 B / `29bf38f8a91063cbe0a6982bc015684e512fbdbbb65ac97dcb8703f9ce5ea1ac`。它携原半径，不重置为0.1、不取下界、不修复零值。若以后显式 own-schema 原配方的半径为0，原正半径方向要求按真实结果停止。
+[Original interface specification, lines 14–49](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request142-complete-nine-directional-response-interface.md?plain=1#L14-L49).
 
 ## 3. 文件和来源身份
 
-六运行文件都小于100KB。Git blob 仅保全独立小文本对象，没有更新 ref、分支、PR 或 dispatch。
-
-角色|文件|UTF-8 B|SHA256|Git blob
--|-|-:|-|-
-producer|`geometry_20261115_small_core_nine_control_directional_response_recipe.py`|50186|`5acf5b029a756a356a3de3d598211eaa89df4a7670fc703f2d3567488e09bae4`|`23fded0d61e03a1a149b3de677495b8c9ebd4139`
-reader|`root_20261115_small_core_nine_control_directional_response_scalar_readout.py`|33152|`f3a236a3b1a18ad8eacaafe32e166cb8c5d7c96d1cd9a7a6573f0105156073f6`|`eb8581b23dbf960d5149106c892d4d70f51163e3`
-wrapper|`geometry_20261115_nine_control_directional_response_temporary_batch.py`|57190|`5c482ac3504686b32c945d6ec0b589e5f986f07accce158e6a61712b37f77f4d`|`43702c507d2a87fde442a675c5de674dd023b17c`
-recipe|`actual138-final-nine-control-directional-response-recipe.json`|2449|`29bf38f8a91063cbe0a6982bc015684e512fbdbbb65ac97dcb8703f9ce5ea1ac`|`6d15db3678f84426a6f6ae20c0ed0a43d8e59686`
-request|`public-nine-control-directional-response-request.json`|53230|`84f03b2e8e9a19b8be1141d5903aef095a3aeb9a7535b577190777cd02d3d394`|`2f5c7327464a0083f2c29ffe1bcdf4e862e2762f`
-workflow|`visible-larger-public-nine-control-directional-response.yml`|22475|`f6a49341e26bc97f9cb7f76fece6c564982d4ed39b94a7c03a02bcab19e7db94`|`4d51bb322d92ea88fe27acd5272a55b1ec1c78ee`
-
-发布位置：
-
-- 三 Python 入口、短 recipe 和 request：`topics/visible-flex-larger-amplitude/computations/`；
-- workflow：`.github/workflows/visible-larger-public-nine-control-directional-response.yml`；
-- 本接口：`topics/visible-flex-larger-amplitude/notes/2026-11-15-request142-complete-nine-directional-response-interface.md`。
-
-已发表 helper 不另改写：
-
-- R310：`geometry_20261115_nine_control_directional_complex_response.py`，20172 B / `50044473f14b34c9451360debaa1ec9189f0a7924957098cafc37df3f849643f`。
-- R299：`geometry_20261115_nine_control_same_trace_full_merit_candidate.py`，19265 B / `d4c9cd448b81e3c506984a273cb0e050cf806ebc109ad4d2b140cec9fa8d2cbf`。
-- 原九 family：`geometry_20261115_small_core_nine_control_family.py`，SHA256 `086572f9a9fc172d671f050e9b343b66c4a57c5c88867537a1e8a3daa5ab9629`。
-- 原九算法祖先824c、原 carried-radius ed786 和 actual138 e870 均保原来源身份，不调用其 main 冒本入口。
-
-request 保留 actual138 全90项 source pin、全部4项 support pin，再增加 R310 helper、新 producer、新 wrapper 和新 reader，成为93+5。原参数来源 producer 完整29项闭包逐项保留；当前 producer 增加 helper 与自身，成为31项。历史原九26项仍是明确的子闭包。wrapper 和 workflow 均逐文件核实际 SHA；这些都是已有来源责任，不是额外数学精度门。
+[Original interface specification, lines 51–77](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request142-complete-nine-directional-response-interface.md?plain=1#L51-L77).
 
 ## 4. 完整外方向及保留的原 metric
 

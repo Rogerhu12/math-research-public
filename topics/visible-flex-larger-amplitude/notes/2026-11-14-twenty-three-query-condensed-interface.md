@@ -31,35 +31,7 @@ left466、left484、mid485。因此不能把全部回溯限制归因于同一个
 
 ## 2. 四份独立源码及冻结身份
 
-新独立文件|字节数|SHA256
--|-:|-
-`geometry_20261114_twenty_three_query_domain_operator.py`|32291|`755d9bf2a01c5c417b28bfd265ee76712bba54a9fdeddf34ea56c4668abefe98`
-`geometry_20261114_twenty_three_query_condensed_warm.py`|42436|`1fe5b698e452112583ee82a81ab7890095c7f3f31de05cdfb60c79e35039721c`
-`geometry_20261114_twenty_three_query_condensed_response.py`|2625|`1eb07544b30abdce43599d3297c5f7732c3d19f4c74bf5aedd15ae008fa87e8a`
-`geometry_20261114_twenty_three_query_collocation_observer_warm.py`|16736|`06ed3a98c48cbb2feffbc319f08c6509012f5ab9f7a460a5af3d6f74e73fc697`
-
-四源位于`/tmp/visible-larger-twenty-three-source/`，每个文件旁的
-`.py.diff`保留相对冻结22源的完整差异。冻结22四源没有修改。
-新domain钉住原22domain
-`083abbf5e7f6dfede4f717d059192011e2ca4f895ff2f57e2d3760f49d06feb0`；
-新warm钉住原22warm
-`2b01d4384f312a435b4e00feb9296c93a15aebe063a29fe9c588ac230aaf867a`，
-并递归保留原`SOURCE_NAMES/FROZEN`来源。
-
-原R270凝聚库保持
-`84792d912120058c19c90097c5de7ded6f82ffea8aba61a8ac34c3eb961cac0b`；
-局部QP保持
-`ea93b88df867bd2d365bb783963ad4455d652057252384c2eecba899433e2173`；
-完整QR保持
-`596356c06f710869b3bc26931ddaa87d66fe892bcf7920a25b42453b66bfa722`。
-原完整A/J、边界、标量profile、原338维物理场、112维core/tail、3个
-全局control以及C投影和warm引擎的计算公式不改。
-
-源检查回执`twenty-three-source-static-check.json`为4517B，SHA
-`b48240702e03fa22a124487096364ef84da104f91bdab893b71cd6cd34eee1c1`。
-它逐项核实7个核心计算函数及12个只读observer函数的AST与22一致，
-原中点导数赋值AST一致，FD全文仅名称和身份替换可逆。源AST、编译语法、
-字节SHA及整数索引检查通过；没有导入科学模块或执行数值模型。
+[Original interface specification, lines 33–63](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-14-twenty-three-query-condensed-interface.md?plain=1#L33-L63).
 
 ## 3. Typed行序、完整支持及不变的局部布局
 
@@ -167,32 +139,7 @@ slack和R267浮点后验。后验读数不替代原实际域或BVP验收，也�
 
 ## 6. 首次真实父pair与own-schema续接
 
-首次父场严格为实际72新warm/status：
-
-字段|原身份
--|-
-science run/source|`43656584956` / `eff90c141df410e83e273d568e4b707903bf8df2`
-parent schema|`exact-constraint-twenty-two-query-condensed-complete-H-warm-v1`
-原压缩warm|4837630B，`f59e8c64399a9fed392a8f8c3976209aaa3fa662c5c6ea65d864342cca697213`
-原JSON status|2213797B，`73a0c0148f6166608ce47ecd4831b6e09a013e50907bfe7aae7468b687ce857f`
-公开status gzip|265087B，`ca0d071817362575517592e703b15e37f7394e2a40876d5ccbe273bea946ede7`
-
-公开目录为
-`notes/public-actions-43656584956-1-condensedqp/twenty-two-condensed-warm/`。
-工作流透明解压status并核原JSON字节SHA，不重新序列化；warm直接保留
-原压缩字节。若原JSON和gzip同时存在，解码字节必须一致。大原status
-通过正常终端/Actions读取，不能经小文本connector整取或分块搬运。
-
-原完整父`optimization_warm`子树、源账、标量、mesh及常数core/control
-按原validator保留。父场及当前新warm仍明确`success=False`、
-`new_coupled_finite_acceptance=False`；优化下降不是完整DN或闭面验收。
-
-新schema为
-`exact-constraint-twenty-three-query-condensed-complete-H-warm-v1`。
-首次22-schema父必须匹配上述实际72双SHA；未来真实完成的23-schema
-warm/status可用明确的新双SHA进行一次模型调用，仍核完整原producer。
-不把prepared、pending或未完成试步当作完成父场。observer的独立
-执行源身份进入当前账，数学producer是新23warm；历史22子树不改名。
+[Original interface specification, lines 169–196](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-14-twenty-three-query-condensed-interface.md?plain=1#L169-L196).
 
 ## 7. 精确CLI及原预算
 
@@ -238,30 +185,5 @@ native响应。此次优化入口没有新增native求解、完整DN联解或最
 
 ## 8. 输出与唯一调度草稿
 
-输出保留完整原model/trials、typed角读数、原中点及collocation只读
-observer、B/Gamma/Pi/原端点捕获、R270局部root/affine/recovery、QP
-数组、C/H同模型比较、完整原残差后验、新warm与实际FD身份。observer
-只读取原evaluate返回值和原一次权重，不新增科学调用；观察异常只记
-报告，不改原finite、merit、返回值或决定。
+[Original interface specification, lines 240–267](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-14-twenty-three-query-condensed-interface.md?plain=1#L240-L267).
 
-geometry负责的唯一工作流草稿已独立交付root，本接口不创建第二个
-dispatch。草稿目录`/tmp/visible-larger-request74/`：
-
-- `visible-larger-public-condensed-qp.yml`，23792B，SHA
-  `40ca08e5ab84b13dcb4670830301127af0720b5f39548aa62960b21cd4662f43`。
-- `public-condensed-qp-request.json`，13319B，SHA
-  `d3bc7e4adbf0b1036864a2f8c5344b413b5eca1043b7d2b1ef9bbfd7fc977920`。
-- `workflow-relative-to-actual72.diff`与`request-relative-to-actual72.diff`
-  保存相对真实72工作流/请求的完整差异。
-- `static-check.json`，9279B，SHA
-  `9d1bce391fe11de0cb3545ca5dae88fd15ceffb3ae94d4417de18b35e4613f7d`。
-
-47个源pin逐字核对，包括原43项和新四源；publisher钉住
-`5a0216d00c8ca732b03886904ca232bc9453bc12d47a697d9384e4871c594de9`。
-11段bash语法和6段内联Python AST通过；原trigger、selector、并发、
-环境、预算及阈值保持。父22与当前23的schema分别验证，没有递归修改
-历史父字段。以上仅为源码和字节检查，不是74实际计算回执。
-
-root负责普通Git、真实pull/README检查、推送及唯一调度。运行后先读
-全部原试步、最近拒绝的真实阶段与新父pair；完成字节读取可另记范围，
-不把追加审计变成停止主线的门。

@@ -6,75 +6,15 @@
 
 ## 1. 为什么需要独立 26 reader
 
-已亲读冻结 shared25 reader `root_20261114_read_completed_twenty_five_prefix.py`：50,404 B，SHA256 `9239b31016fde72f55961bc33e36dd014d8cf051df8aaca1fb3f475f8494e8cb`。其传输和绝大多数数组检查已通用，但不能把它直接标为 26-query reader：`audit_domain` 明写 51,200 行、三个 `range(25)`、八个 MID、25 schema/source pins，以及“新增 LEFT465/endpoint465”的来源说明。
-
-新独立文件为 `root_20261114_read_completed_twenty_six_prefix.py`：50,510 B，SHA256 `36743c90d689525b975cec0acc66cdfa8051588ff8ce38f61e52120ad94c8527`。新文件只改下列来源或有限布局元数据：
-
-项目|冻结 25 reader|本独立 26 reader
--|-|-
-warm 目录|`twenty-five-condensed-warm`|`twenty-six-condensed-warm`
-reader schema|`completed-twenty-five-prefix-artifact-readback-and-byte-audit-v1`|`completed-twenty-six-prefix-artifact-readback-and-byte-audit-v1`
-数学 producer schema|`exact-constraint-twenty-five-query-condensed-complete-H-warm-v1`|`exact-constraint-twenty-six-query-condensed-complete-H-warm-v1`
-全角行数|51,200|53,248
-typed groups|25|26
-MID 列表|八组|在原顺序中加入 MID479，九组
-全局/局部列数|236,036 / 7,439|原值保留，仍须实际 payload 核对
-捕获节点|465…486|同一节点集合；不增加 endpoint
-reader 来源|shared24|完整绑定上述 shared25 SHA
-
-35 个顶层类/函数定义中，34 个 AST 与冻结 shared25 原样相同。唯一变化的定义是 `audit_domain`；全部文本差异可精确反向还原成原 50,404 字节。`readout`、`source_audit`、NPZ 解码/拼块、condensed 检查、14 raw 检查、observer 检查、下载器接线和 `main` 均保持原 AST。完整 diff 与源级检查随稿，不导入新 reader 来作该比较。
+[Original interface specification, lines 8–26](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual89-complete-prefix-byte-reader-interface.md?plain=1#L8-L26).
 
 ## 2. 绑定的唯一实际大 artifact
 
-本请求只允许 actual89 这一份完整 artifact：
-
-字段|实际值
--|-
-repository|`Rogerhu12/math-research-public`
-original request|`89`
-run|`43671882961`
-source commit|`032c513ab5db8aff98a6efca2070375418846098`
-job（来源记录）|`132683564697`
-artifact|`14145231618`
-artifact name|`visible-followup-condensedqp-43671882961-1`
-ZIP bytes|`687750414`
-ZIP SHA256|`e2859210d8baf814f4b6f88fbea5a0157ebbfce55c4c6a02429d4c64848c3583`
-
-这组值来自 root 已核的官方 metadata，并与已有 actual89 primary identity JSON 逐字段相等。本地仅核既有小 JSON 和源文本，没有取得该 ZIP。artifact 名称沿 actual89 原 condensed 工作流的 first-attempt 上传约定；运行时仍由冻结下载器核官方名称、run、id、size、SHA 和 head SHA。
-
-实际父件从**同一 actual89 extraction 内的 `parent86/`**读取，不再次请求 actual86 或任何更旧 artifact：
-
-原父件|绑定
--|-
-`parent86/warm-001.json.gz`|`d38c6968225535cb26c46c9dc3f9892603ef0c94942d9c571356fa016bccf69e`
-`parent86/driver-status.json` 的原 decoded bytes；兼容透明 `.gz`|`7d6e7fa1fa3e92397d353f1e9b7c2a9c12d750f9714c2e79b1cfdfc40862a235`
-
-reader 核父 warm/status 成对关系、完整 `resume_producer`、actual89 新 warm/status producer，以及 FD 的 prepared SHA 和完整 producer。它不会把 parent86 改名为 parent84，也不会把历史 zero-tail provenance 改写成本轮真实非零 native 响应。
+[Original interface specification, lines 28–53](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual89-complete-prefix-byte-reader-interface.md?plain=1#L28-L53).
 
 ## 3. 26 个 typed queries 与来源
 
-行序必须等于原 producer 保存的顺序：先全部 LEFT，再全部 MID；各组仍为原完整 2,048 个物理角。查询列表如下。
-
-```
-LEFT = (465, 466, 467, 468, 469, 470, 471, 472, 473,
-        475, 477, 479, 480, 481, 482, 484, 485)
-MID  = (473, 475, 477, 479, 480, 481, 482, 484, 485)
-```
-
-LEFT 的原 fraction 为 `0.17267316464601146`；MID 的原 fraction 为 `0.5`。这是身份声明，入口不会重新计算查询状态、Hermite 中点、角度、曲率或 beta。已作纯 JSON 核对：上述 26 项与 actual89 原 `model-000.json`、原 status 和原 `domain_operator_export.query_specs` 逐字相同。MID479 在本轮内，MID487 不在本轮内。
-
-`audit_domain` 检查每个 block、query、gradient 和其每个 NPZ part 的 index/kind/interval/fraction/station；完整 rows、Gamma、Pi 分块按原顺序核 SHA，再核全部 beta 字节串。实际列映射必须为原 465…486 节点与三个 global-p 列；每一 block 的 global-to-local 整数映射、实际列并集和显式空 zero layout 均从保存整数数组核对。已有 `unchanged_left_component_model_sha256` 字段保持原名和原 canonical 规则；这里不冒用 request94 的新布局或新字段。
-
-四个 actual26 数学/observer 入口来源独立锁为：
-
-原 basename|SHA256
--|-
-`geometry_20261114_twenty_six_query_domain_operator.py`|`b5b72fde97ece27c034a5f1ae3c81f0c0288b4092050f63e96296f764e7068c8`
-`geometry_20261114_twenty_six_query_condensed_warm.py`|`b9954eb5caffca7e3e001e66b07b0628a8275a22139ca3000cf527e258023197`
-`geometry_20261114_twenty_six_query_condensed_response.py`|`17908d4cb301f2073ce6539a8fcdc218a434529586722f013202c69378933b01`
-`geometry_20261114_twenty_six_query_collocation_observer_warm.py`|`e10055b6e6d5604d247ecfbe637f8ca01b2b1337a7a528da8e25cbe48e6b8b25`
-
-`source_audit` 还遍历原 status/FD 中的全部嵌套 Python/MJS SHA 声明，逐一核 checkout 中实际文件；同 basename 的冲突声明明确失败。未在本次 checkout 中出现的历史文件明确记为未独立文件核，不冒全部通过；四个本轮入口必须存在且逐 SHA 相同。完整 source count 由本次真实输出产生，不把 primary 的 62 数学 producer、66 FD source 数误当成包括所有历史/observer 声明的恒定数目。
+[Original interface specification, lines 55–78](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-actual89-complete-prefix-byte-reader-interface.md?plain=1#L55-L78).
 
 ## 4. 原件字节检查和导出范围
 

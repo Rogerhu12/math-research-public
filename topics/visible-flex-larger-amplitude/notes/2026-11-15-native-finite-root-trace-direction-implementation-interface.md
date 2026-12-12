@@ -198,36 +198,11 @@ runNativeTraceVariation128(
 
 ## 6. 输出、完整性与错误保全
 
-C++完整或部分报告schema为`native-finite-root-trace-direction-binary128-v1`；launcher摘要为`native-finite-root-trace-direction-launch-summary-v1`。主要原子输出：
-
-原临时文件|完整形状|解释
--|-|-
-`current-states.f128`|577×224|本次实际形成的128当前点
-`input-direction.f128`|577×224|原完整delta的逐词提升
-`primal-residual.f128`|129248×1|原行序的新128primal残差
-`directional-residual.f128`|129248×1|所有cut/stage/far方向
-`stage-full-output.f128`|576×226|port前完整段输出，含两均值
-`stage-full-direction.f128`|576×226|对应完整方向，含两均值
-
-每个实际启动的stage另有`root-trace-stage-n.jsonl`。每条root记录含stage/RK步/field地址、每个实际迭代残差与scale、所有实际回溯的返回或域拒绝、被选alpha索引、正常/fallback/失败、接受更新数、原primal是否已选择返回以及方向是否完整返回。没有预定实际迭代数、没有裁掉大于某序号的root或高模。
-
-`root_statistics`是原primal计数；`variation_statistics`单列F/C/factor/两次代回计数、n=0返回、0..29成功更新数直方图、0..19接受backtrack直方图、所有shadow字比较。未有已返回root的minD/S/A写null，不把初始哨兵当作观测值。
-
-只有全部576stage及规范化读回完成，`complete`才为true。若全部行已形成、但规范化scalar溢出，保全部数组并单独写`all_stage_rows_computed=true`与`scalar_readback_error`。未完成stage的数组保NaN占位，必须连同`rows_completed`/stage错误解释；不能以数组文件存在冒全行有效。
-
-成功完整报告还提供：原sigma下primal范数、方向范数、一次`r+a`的单位步affine范数；每个的实际最坏行；历史watch行2539/2536/2762/2128的原residual/action/sigma及规范化字面读数；两均值总和与方向。**`r+a`只是固定轨迹模型读出，不是实际非线性trial，也不决定接受。** 此处所有新乘除/范数都仅由Actions中的C++产生，launcher不重算。
-
-正常退出0表示这一个独立方向计算完整；显式资源预算导致部分结果退出3；其他独立实现或原分支错误退出2。预算耗尽、原root失域、无fallback回溯失败、30轮耗尽、SPD失败、shadow不一致和非有限方向分别保原错误，不合并成“数学不存在”或“native失败”。若外部超时导致最后一条JSONL不完整，launcher仍逐件hash现有临时文件，明确没有完成语义解析。
+[Original interface specification, lines 200–221](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-native-finite-root-trace-direction-implementation-interface.md?plain=1#L200-L221).
 
 ## 7. Rule15生命周期与读回
 
-所有新执行只允许`GITHUB_ACTIONS=true`且repo为`Rogerhu12/math-research-public`。新out必须位于实际RUNNER_TEMP下且尚不存在。launcher只删除自己新建的work/build目录；不会删除调用者提供的packet。
-
-新桥的同步封装则拥有更外一层临时目录。它等消费者结束、核返回binding及原数组未变后，删除自己拥有的packet、结果和日志副本。没有upload-artifact、Release上传、Git写或token读取。原native输入数组与方向保留在调用进程中，不被删除或重写。
-
-清除前，launcher形成每个完整或部分输出的路径、bytes、SHA与完整raw形状，保临时manifest和完整报告SHA；stdout以`NATIVE_TRACE_VARIATION`标记输出紧凑原scalar与身份，最大90000 bytes。若全部576段的纯metadata过长，只从stdout去掉段metadata表，保完整summary bytes/SHA及原汇总；不能补零或改称完整数据已公开保存。再次超限时给明确fallback及SHA，原source可重算。所有删除都只影响可重算临时输出，不销毁输入来源或宣称上传成功。
-
-短报告属于独立新科学结果；packet byte-map、输出SHA及JSON结构核属于随后字节处理，二者标签分开。
+[Original interface specification, lines 223–231](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-native-finite-root-trace-direction-implementation-interface.md?plain=1#L223-L231).
 
 ## 8. 资源结构与剩余风险
 

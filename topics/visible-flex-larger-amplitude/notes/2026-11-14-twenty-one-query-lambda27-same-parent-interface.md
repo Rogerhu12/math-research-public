@@ -21,29 +21,11 @@ This one-off wrapper accepts only those two files and that parent schema. It exp
 
 ## 2. Three independent frozen sources
 
-File in `computations/`|Bytes|SHA256
--|-:|-
-`geometry_20261114_twenty_one_query_lambda27_condensed_warm.py`|15297|`a8dd293b4b10ab45a2e69dd1e3e37a2032e4af3eb4d5f21eefa556277cb0d64c`
-`geometry_20261114_twenty_one_query_lambda27_condensed_response.py`|2636|`270797569ecff1e3b895d8bb5482c6c9f3c2a4e11d29ebc980c3cfd8bcd88bb0`
-`geometry_20261114_twenty_one_query_lambda27_collocation_observer_warm.py`|16764|`12437f6887b7fb6a7d5ea91214b95227056238054cd73e6db8c123f2aa49e881`
-
-The mathematical warm source imports and binds the unchanged request68 warm implementation `geometry_20261114_twenty_one_query_condensed_warm.py`, SHA256 `b7956525ce484c4ed17724c2d84c04b6080688e2d0afc8367c5ba46cbf8626f2`. Its unchanged typed operator is `geometry_20261114_twenty_one_query_domain_operator.py`, SHA256 `0007a3dd345cb60172c75ef6490fa3f0bbcfdc178be90e532120302fc6c15a65`.
-
-The original full-angle trial engine is explicitly bound to SHA256 `7d75a44a2e5a736c68e440ffc1a55533f9ea7aa6bbed4430980dc0ad974b0152`. The complete square-root QR, R270 condensation and local-QP algorithms keep their existing frozen identities. No old scientific source file is edited.
-
-The public aliases required by the thin FD and observer are retained: `SCHEMA`, `FROZEN`, `SOURCE_NAMES`, `domain`, `square_root`, `original`, `engine`, `observed`, and `main`. All current source identities appear in the producer ledger; the complete parent producer subtree retains its original historical identities.
+[Original interface specification, lines 23–35](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-14-twenty-one-query-lambda27-same-parent-interface.md?plain=1#L23-L35).
 
 ## 3. Exact scope of the source adaptation
 
-The adapter extracts all seven top-level functions of the frozen twenty-one-query warm source into a private globals mapping. Five complete function texts are unchanged. In `_run_engine` and `main`, the two misleading lambda-unchanged metadata declarations are replaced with explicit damping-change declarations and the new contract. The original mathematical statements in those functions are not rewritten.
-
-It then extracts the original full-angle `main` and makes exactly four reversible textual changes: the damping parser default, the requested-experiment check, its corresponding error message, and the intent description. The declared value becomes 27. The complete original trial and residual logic stays in the same original function body and observes its original live callback globals. The temporary `engine.main` assignment is restored in `finally`.
-
-The source-only check parses every extracted function, verifies the frozen source digests and unique replacement sites, and reverses each declared edit back to the exact original source bytes. This is source transformation, not a local scientific import or computation. Its receipt is `twenty-one-lambda27-source-static-receipt.json`; the complete relative difference from the already fixed request67r2 wrapper is `geometry_20261114_twenty_one_query_lambda27_condensed_warm.py.diff`.
-
-The fresh-output ordering fix from request67r2 is preserved. The independent wrapper does not create the output directory or write a binding before the original private `main`. On its normal return it writes `single-damping-source-binding.json` into the directory created by the original implementation. It always restores the original engine entry. The original fresh-directory guard is retained.
-
-The FD uses the original complete boundary derivative procedure on the newly produced warm. The read-only observer preserves all twelve original observer functions and the single original residual evaluation. Its only changes are import/current identity/docstring and the exact new warm source pin. Neither adapter appends a scientific evaluation or acceptance condition.
+[Original interface specification, lines 37–47](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-14-twenty-one-query-lambda27-same-parent-interface.md?plain=1#L37-L47).
 
 ## 4. Scientific objects that stay fixed and objects rebuilt at lambda27
 
@@ -102,10 +84,5 @@ The independent schema is `exact-constraint-twenty-one-query-lambda27-condensed-
 
 ## 6. Workflow and output contract
 
-The supplied request70 draft derives from the exact request68 workflow. It preserves public-source restoration of all 78 original files, accepted M96/preparation112/boundary/config/true-T112-anchor bytes, Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, one-thread BLAS settings, action version pins, the actual66 pair restoration, artifact upload and ordinary pull/rebase publisher.
+[Original interface specification, lines 104–111](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-14-twenty-one-query-lambda27-same-parent-interface.md?plain=1#L104-L111).
 
-Only the three new source pins/compilation entries, current schema/output basename, invoked observer/FD, the explicit damping argument and explanatory labels change. The original full-angle source pin is also stated explicitly. The draft contains 43 actual source pins, eleven shell blocks and six inline Python blocks; shell syntax and Python AST were checked without running their actions. Publisher SHA256 is `627393d1ba77b5e13dcf34da64204d0554a7c009770a2d80a1353c3f16b007fe`.
-
-The artifact retains complete available domain, condensed and root payloads; large-array policy and original failure preservation remain as in request68. The root-owned request path is `computations/public-condensed-qp-request.json`, and the lane is still `condensedqp`. The draft files do not modify a branch or dispatch a job.
-
-The meaningful subsequent comparison is the actual fixed-W nonlinear merit, physical/boundary residuals, original domain failure locations, original full-model stationarity/feasibility and recover precision, together with actual input identities. Damped objectives at 27 and 270 differ. A finite-budget QP result must not be relabeled as an accurate constrained optimum, and no response of the original nonlinear trial is promised.

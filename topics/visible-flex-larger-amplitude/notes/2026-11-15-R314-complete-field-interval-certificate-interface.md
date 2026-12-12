@@ -47,19 +47,7 @@ fd676b38fbc83abeccf85ca6956b325d15b26425f9147e3d52d2283cd1ae4956。
 
 ## 4. 真现场输入与无接受门绑定
 
-launcher 接收以下五组 path/SHA：
-
-1. 原 QPR11301 packet；
-2. 原 packet-binding；
-3. 实际执行 owner 的 source；
-4. 同 job 实际 owner summary；
-5. 仍存在的全部577×224 binary128 state。
-
-原 binder 核同一 GITHUB_REPOSITORY/RUN_ID/RUN_ATTEMPT/SHA、原 call identity、packet/binding、owner原 source及固定CPP、末state原 bytes、state没有回写binary64等。原 owner 可为容差达到、预算停止或其它诚实末点；绑定不要求 native 接受。
-
-必须在 owner 原清理前调用。已经删除的 state 只有 SHA 时不能使用本入口；另一个 run 的 raw 也不能伪装为本 job 现场。若后继请求重新执行原 fresh64→R273→persistent128，则该新 owner 的实际末点与新 run 身份重新绑定。
-
-严格 consumer 在输入阶段再次核全部临时 manifest 与五输入 bytes/SHA；保原 state/packet/owner关系，并精确比较每一个 frequency/cos/sin/225Gram 的 binary64→binary128 lift。它还从完整 packet 找到所选 stage/step 的实际几何5字、mu/ratio/h，逐字核入当前 constants。原 policy 的stop/fallback字必须仍是原常量字。
+[Original interface specification, lines 49–63](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-R314-complete-field-interval-certificate-interface.md?plain=1#L49-L63).
 
 ## 5. 导出器选择与真实记录
 
@@ -91,32 +79,7 @@ POLICY 为 original 或 refined。COLUMNS 为 state224 或 state224-plus-environ
 
 ## 6. 临时数据与输出schema
 
-导出 schema：
-
-- literal-root-field-tape-v1；
-- literal-root-field-export-result-v1；
-- literal-root-field-evidence-binding-v1；
-- literal-root-field-temporary-files-v1。
-
-主要原 arrays 全为 little-endian binary128：
-
-- frequency112、cosine N×113、sine N×112、独立Gram N×225；
-- constants17：sq2/sq12/floor/outertol/原stop/原fallback/orientation，当前r/dr/w/w2/E/mu/ratio/h，选定policy的stop/fallback；
-- field输入226、名义target113、返回e113/L113/F113、名义RHS226与flux112；
-- 每个成功update的e113/F113/C113²/Lc113²/forward113/solve113与实际backtrack；
-- 每列完整seed226/env6、每update的target/de/dF/225beta/dC-action/rhs/dsolve与末L方向113、RHS方向226。
-
-root-trace.jsonl 保重放前缀与所选field实际root事件。manifest遍历完整已写文件，不假称某未写方向可从hash恢复。
-
-严格证书主schema：
-
-literal-root-fixed-trace-field-interval-certificate-v1。
-
-launcher主schema：
-
-literal-root-field-certificate-launch-v1。
-
-large-arrays 仅为同job临时区间、nominal字与证书细目，不上传artifact/Release/Git。公开保源、参数、实际run/source、输入/outputSHA及紧凑原结论。若显式 retain-temporary-for-same-job，原调用者仍负责本job末清理。
+[Original interface specification, lines 93–120](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-R314-complete-field-interval-certificate-interface.md?plain=1#L93-L120).
 
 ## 7. 严格算术及数学范围
 
@@ -161,30 +124,7 @@ dynamic_branch_stability_proved、actual_equation_root_enclosure_proved、comple
 
 ## 9. 可直接执行的launcher CLI
 
-    python geometry_20261115_literal_root_field_certificate.py \
-      --packet ACTUAL_PACKET --expected-packet-sha256 ACTUAL_SHA \
-      --packet-binding ACTUAL_BINDING --expected-packet-binding-sha256 ACTUAL_SHA \
-      --owner-source ACTUAL_OWNER_SOURCE --expected-owner-source-sha256 ACTUAL_SHA \
-      --owner-summary ACTUAL_OWNER_SUMMARY --expected-owner-summary-sha256 ACTUAL_SHA \
-      --state ACTUAL_CURRENT_F128 --expected-state-sha256 ACTUAL_SHA \
-      --stage DECLARED_STAGE --RK-step DECLARED_STEP --field DECLARED_FIELD \
-      --policy original --columns 230 --bits 320 \
-      --export-seconds EXPLICIT_CAP --certificate-seconds EXPLICIT_CAP \
-      --certificate-reserve-seconds EXPLICIT_RESERVE \
-      --total-seconds EXPLICIT_COMPONENT_TOTAL \
-      --absolute-deadline-unix ACTUAL_GLOBAL_DEADLINE \
-      --out FRESH_RUNNER_TEMP_DIRECTORY
-
-这些 ACTUAL 值必须从同job原件形成，不能在请求中填未来SHA。stage/step/field选择是本次诊断参数，完整native的最坏行不由本消费者重新挑选。
-
-可直接调用严格consumer：
-
-    python exact_20261115_literal_root_field_certificate.py \
-      --tape-directory ACTUAL_TAPE --binding-sha256 ACTUAL_SHA \
-      --bits 320 --seconds EXPLICIT_CAP --first-column 0 --columns 230 \
-      --out FRESH_CERTIFICATE_DIRECTORY
-
-它会自行检查GITHUB_ACTIONS/公开仓库及同jobowner绑定。不是可以在本地运行的byte-only入口。
+[Original interface specification, lines 163–188](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-R314-complete-field-interval-certificate-interface.md?plain=1#L163-L188).
 
 ## 10. 生命周期与预算
 

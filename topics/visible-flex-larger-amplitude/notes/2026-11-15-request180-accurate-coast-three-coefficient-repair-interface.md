@@ -30,48 +30,7 @@ $[p_1,p_2,p_3,\theta_1,\theta_2,\theta_3,\eta_1,\eta_2,\eta_3]$，原词为：
 
 ## 2. 原165恢复与来源责任
 
-官方实际源 tuple：
-
-项|固定实际值
--|-
-run|43736208020
-source commit|1f2ec637430e5c6b27b1a93720e106539281a156
-compute job|132879253906
-原完整log bytes|1486048285
-原完整log SHA256|`4ab8c6d688a27869353bb428288d467502c7aed6ad8cd96140a6cfaea508aea2`
-
-恢复器用官方 `GET /repos/Rogerhu12/math-research-public/actions/runs/...`、
-`actions/jobs/...` 和 `actions/jobs/.../logs`。
-先核 completed/source/job-run tuple，原compute是否success不作前提：
-原165有严格反证，不能因此拒绝读取真实原记录。日志只流式读一次，不写1.486 GB临时副本。
-
-官方API只从环境继承token；日志API返回的HTTPS重定向另发无token请求，
-不记录带签名URL。每物理行仅在解析视图去一个行首BOM与一个锚定GitHub时间戳；
-完整原流SHA仍包括所有这些原bytes。全部所选原分段按原index重建，并核原group/成员完整bytes/SHA，
-不是从哈希“恢复”正文。只保存下列3个完整必要原成员到当次RUNNER_TEMP：
-
-原成员|bytes（含原LF）|SHA256
--|-:|-
-original-input-binding.json|62398|`996593f3a615c3694596463c949990a4967cc5c5a1bf48b100fbc4e149e73e48`
-original-target-result.json|105512|`e5ec825f39c2f57aa6f04b46c56371b6876670a04ac7c5c9129bdcc80af2c619`
-original-construction-summary.json|27207|`6ff7fb33455be8dbc4eef1eb819a8f7b90329c8575c442dc810c83db13117fb8`
-
-其中input保存原cut完整E/E_r/E_rr球、原C实际binding、全部定义字段SHA；
-construction的 `actual_recipe` 保存原完整recipe。definition正文没有假定存在于旧小摘要中。
-
-另从公开历史 `8bd267107cc8710d371f3b62c02986655ac965b0` 精准取两个原输入：
-完整accepted M96 core 2614352 B / `b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`，
-T112-config 2161 B / `01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`。
-不恢复旧tail状态，不把原core叫作新目标的已接受场。
-
-科学源实际调用原 `0d89370d…` factory 与 `a9a25d96…` 精确core constructor，
-从完整core geometry、原recipe及cut语义叶重新 `build_expression`。
-以原256-bit sqrt外包形成原 construction_conditions，并按原input中每个字段canonical SHA、
-完整definition bytes/SHA核回实际来源。此项是来源绑定，不是新增数学接受门。
-
-原21源全部字节仍核同，另加恢复/科学2源共23。
-原165/151/147科学入口、numeric shadow、fullDN和C solver均不在本次执行；
-3b8规则runner只是metadata。没有为“重建绑定”偷偷再付旧C或旧大差额网格。
+[Original interface specification, lines 32–75](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request180-accurate-coast-three-coefficient-repair-interface.md?plain=1#L32-L75).
 
 ## 3. 实际参数算法
 
@@ -176,46 +135,11 @@ $Q(\operatorname{binary64}(p_i))-p_i$；`binary64_word` 为小端double的16个h
 
 ## 6. 资源、真实规则与失败读回
 
-阶段|明确资源
--|-
-官方旧log流式恢复|600 s，完整1486048285 B；workflow15 min
-新科学总clock|900 s，从源/定义重建开始
-其余418片|最多300 s、65536节点
-每个coast候选|最多8192节点；共用科学剩余clock
-二分深度|28
-sqrt外包|原256bits
-science workflow step / job|25 min / 55 min
-always必要读回 / report|8 min / 10 min
-
-clock在受控节点/阶段检查，不能保证单次大有理运算恰在截止瞬间中断。
-workflow还有独立墙钟上限；外部取消或规则停止后只按实际留存progress返回partial，
-不能将预算未付写成数学否定。600s网络预算与900s新科学预算分开。
-
-原3b8规则runner不改。startup从固定checkout核真实已读README blobs及完整正文，
-只将其BASELINES换成当前已读版；原2700s真实pull、唯一HANDOFF规则行、
-普通rebase/push和规则变动停止原进程组均保留。
-metadata父保token；新science child移除四个GitHub token键及GITHUB_OUTPUT，
-不接网络、不碰Git。新科学结果由always metadata读回独立导出。
-
-未安装numpy/flint/其它包；原factory/core所调用路径是标准库精确有理/区间表达式。
-原21源身份范围不等于这21件全被执行。
-
-恢复、rule runner与science的stdout/stderr直接继承到原compute日志；
-startup/导入/源码错误不会先只hash再删。已有进度、result与summary都属同一run/source。
-必要报告重新选择/JSON编码不执行新的界/科学量。一个报告硬上限90000 B；
-超限返回显式错误与未读身份，不把大表编码/分片塞工具，不假称complete。
-真实错误与异常可能使报告超限，未实际运行前不保证字节结果。
+[Original interface specification, lines 178–208](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request180-accurate-coast-three-coefficient-repair-interface.md?plain=1#L178-L208).
 
 ## 7. 清理与公布
 
-只有必要摘要complete、实际rule child.wait返回收据存在，且摘要/原source-summary/
-runner-result的实际bytes/SHA重新核同，才清本次owned临时树。
-必要读回失败或owner状态未确认时明确skip，不主动删除该现场；
-runner结束后的销毁不等于仍有可恢复raw。
-
-无artifact/Release上传，无raw入Git；只公布源、请求、说明、实际run及必要原值/输出SHA。
-history对象的Git临时缓存仍是Actions checkout自己的原仓对象，未新归档科学数据。
-本地只作文本、原字段接线及字节工作，未执行科学，也未为本次增加额外本地测试。
+[Original interface specification, lines 210–219](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-request180-accurate-coast-three-coefficient-repair-interface.md?plain=1#L210-L219).
 
 ## 8. CLI 与完整冻结
 

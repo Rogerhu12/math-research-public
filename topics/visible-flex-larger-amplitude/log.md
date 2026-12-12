@@ -69,3 +69,5 @@
 2026-12-12 10:40 UTC Astra-larger-6b811939-20261207 R2654. Enclosed all material points, directions and times of the largest measured interior peak of the fixed B motion. The preliminary incorrect last cosine term is explicitly superseded. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 10:40 UTC Astra-larger-6b811939-20261207 R2581. Constructed the whole-time fixed-denominator angular correction and its polynomial norming test, retaining the original material labels. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 10:47 UTC Astra-larger-6b811939-20261207. Link earlier execution and readback specifications to their exact original lines from 92 original paths, preserving titles and section anchors. Saved 351266 bytes under the topic cap. See the earlier-readback-and-interface-specifications workflow for the selection method. This pass excludes already linked pages. No program, data, proof or result files changed. Continue the physical refinement.

@@ -6,15 +6,7 @@
 
 ## 1. 已交付对象与冻结身份
 
-文件|字节|SHA256
--|-:|-
-`exact_20261115_native_affine_infinity_prediction.py`|65,266|`bd4ff360cb27750a98bb9966981949f89d6b6dcf607fd820c34bb71adee9cde4`
-`R276-native-affine-infinity-descent-interval.md`|12,288|`0e052e088407f31d464ce176df10a6cbc5917a4e22df6b0b4e1e0c4eda3a50af`
-`static-source-check.json`|4,100|`2a120dedbd0716e138eb5fd97f2451bb983867e4131df9ddf020b498c7b9f167`
-
-程序是标准库独立文件；没有导入 NumPy、SciPy、任何原 solver/adapter、或任何科学模块。源码只在本地做了 AST、冻结源字节和源码字符串核。没有导入或运行新程序，没有本地数值测试，也没有实际 73 数值结论。
-
-数学结论见 [R276](../results/R276-native-affine-infinity-descent-interval.md)。本文不改已有 61/73、QR、kernel、workflow、接受门或源身份。
+[Original interface specification, lines 8–18](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-native-affine-infinity-prediction-interface.md?plain=1#L8-L18).
 
 ## 2. 诊断计算什么
 
@@ -35,33 +27,7 @@ $$
 
 ## 3. 运行环境、来源 profile 与最小源闭包
 
-启动强制 `GITHUB_ACTIONS=true` 且 `GITHUB_REPOSITORY=Rogerhu12/math-research-public`。程序不读取 token，不联网、不下载、不修改输入；使用上游已按真实 run/artifact/ZIP tuple 核验并解包的目录。科学算术不能借“只是读回”之名在本地运行。
-
-支持两个明确 profile，不能把新 run 自动套成其中之一：
-
-profile|实际原 run / source commit|原目录 basename
--|-|-
-`native73`|`43657001633` / `9515d5aaf7c68f8efd366438d6bd81ce73c3486f`|`native-noj-primal-current576-damped`
-`native61`|`43645948199` / `cf6b51193255dfc713610d2919598451ccdd49e2`|`native-current576-damped`
-
-`native73` 需要本程序同目录存在以下八个冻结源，只读其文件 SHA，不导入执行：
-
-文件|SHA256
--|-
-`geometry_20261114_noj_primal_current576_damped_solve.py`|`938fbec22f0733fff6ceb22e6e9b7a9e12942c12d1eae31c608d8f517702df8c`
-`geometry_20261114_noj_primal_current576_damped_solve_hook.mjs`|`099798e9c57f09b82f7532ea184d124446aeeb2cdbafe452390cb794b8db405d`
-`exact_20261114_noj_primal_current576_damped_system.py`|`48297483617c56179fdd4d6b80e9aeeb1151bf89c90fd816ca41d2e3ccc0bcb3`
-`exact_20261114_noj_primal_current576_damped_chain_qr.py`|`70bc10dfb31717b662265485d10a15028365dbba5db85ccf9c8f592226e33955`
-`exact_20261114_native_damped_chain_qr.py`|`9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33`
-`exact_20261114_native_allrows_dyadic_residual.py`|`0bc8f9782077bbae2fd4f10c4f085c00356caf5005d331b18fc4f4d949da378f`
-`geometry_20261114_native_captured_band_correction.py`|`b39e9dd9068970436467ce026d38b8e12e65722376a75a49cad4bb1ab1ec8390`
-`geometry_20261114_noj_matched_variational_engine.mjs`|`f9b292c4c3f80d1d7b3030ea0350416746795377833661af8d3095e349a73ad9`
-
-61 只将前四个换成已有 `geometry_20261114_native_current576_damped_solve.py` / `_hook.mjs` 与 `exact_20261114_current576_damped_system.py` / `_chain_qr.py`，精确 SHA 已写入 profile，且不要求新 flow 文件。通用 factor/kernel/byte源仍为同三件。
-
-新诊断无需恢复 78 个 RHS 源，无 `VISIBLE_SOURCE_TOPIC` 或 source-root 参数，无 Node/BLAS 调用；已核原 source/config/cell/gain/graph 身份由保存的完整 context、binding、source ledger 和实际 core instrumentation 保留。它不会冒称重新逐文件核了未取入的 78 源。
-
-静态核重新由原 core 文件的两处已冻结 loader 文本替换生成 runtime 字符串，核到了 runtime `f29dc9…` 和原十试步正文 `603924…`。这里保留已有 accepted-trial progress 回调；原磁盘 core 的未经 loader 处理 trial 子串 SHA 是另一个对象，未把两者混写。
+[Original interface specification, lines 37–65](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-15-native-affine-infinity-prediction-interface.md?plain=1#L37-L65).
 
 ## 4. CLI 与工作流接线
 

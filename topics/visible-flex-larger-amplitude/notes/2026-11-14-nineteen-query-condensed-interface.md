@@ -30,39 +30,7 @@ equal the matrices or weights of request63.
 
 ## 2. Four independent frozen sources
 
-All four old eighteen-query files remain unchanged. The new files are:
-
-File in computations|Bytes|SHA256
--|-:|-
-geometry_20261114_nineteen_query_domain_operator.py|29481|945114799a2cf564c59b463e1429b55119d4ad421bc5f3414c7143333e43d35e
-geometry_20261114_nineteen_query_condensed_warm.py|40216|63ec6bd0da782933ad01628c686499d6325fa10df2c624f97c6f131a233e8d39
-geometry_20261114_nineteen_query_condensed_response.py|2613|6b497ddec4dbf9a307f5501b352fc520d115f08a9eb7d5e8b6cb8dd03cf965bb
-geometry_20261114_nineteen_query_collocation_observer_warm.py|16720|7fee2874557ca6681743bc5607a2ea59a72c2b3f474bc9fc701898569bb62282
-
-The domain source pins its implementation origin to the original
-eighteen-query domain SHA
-ec43c049542f523e1c4f2b1956c07a9216497eb066a8f6f22ceddd8f11e2c051.
-The warm imports the frozen eighteen-query warm as its parent, with SHA
-b9f7d9150c57cff485f5f891881870095fc91f7a58fd40f63544e6bb9c3ef335.
-Its recursive SOURCE_NAMES/FROZEN ledger retains all preceding sources.
-The read-only execution wrapper pins the new warm SHA, and the new FD
-entry consumes the new producer schema and its complete actual ledger.
-
-The current mathematical schema is
-`exact-constraint-nineteen-query-condensed-complete-H-warm-v1`.
-The domain schema is
-`captured-nineteen-query-original-RMS-and-collocation-midpoint-domain-v1`.
-Current metadata names the nineteenth-query source. The complete old
-eighteen-query and earlier producer subtrees are preserved verbatim.
-
-Eight complete mathematical function ASTs were compared against the
-frozen eighteen-query implementation: query_value,
-selected_actual_angles, the domain constructor, evidence, the original
-C projection bridge, the complete-H selection function, and the captured
-linearization constructor/operator. All eight are identical. Twelve
-separate observer functions are also identical. Comments, current source
-identities, the declared query tuple, parent pins and descriptive output
-fields change; no old mathematical source was edited or executed locally.
+[Original interface specification, lines 32–66](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-14-nineteen-query-condensed-interface.md?plain=1#L32-L66).
 
 ## 3. Query order and unchanged complete support
 
@@ -154,34 +122,7 @@ the declared query set does not relabel the old eighteen-query output.
 
 ## 5. Exact first parent and later own-schema continuation
 
-The initial parent is the completed public request63 run43646179305,
-source db6d728f30ee2d0c9ea62c96c622d8d85d2354b2:
-
-Original file|Bytes|SHA256
--|-:|-
-eighteen-condensed-warm/warm-001.json.gz|4799943|6934054f06c42ab20bc0401133d91bffe9cf90ca4b8f42c14524091d15f82b0a
-eighteen-condensed-warm/driver-status.json, original decoded bytes|1810333|8785231faf9785c29dffc37bf4415d235d4dbb78d249a06f7cdbe658aef76f46
-
-The published directory is
-`notes/public-actions-43646179305-1-condensedqp/`.
-The workflow preserves the compressed warm bytes. It accepts either
-public original status JSON or its gzip alias, decompresses an alias and
-checks the **original JSON byte SHA** before writing the parent copy.
-It does not parse and reserialize the status to manufacture matching
-bytes. If both aliases exist, their decoded bytes must agree.
-
-The independent warm validates the pair again. An eighteen-query parent
-must be this exact actual63 pair. After a real nineteenth-query step is
-saved, an own-schema parent may be supplied with its own explicit actual
-warm and status SHA values. The original producer/source set, frozen
-scalar identity, complete mesh and field representation, constant-state
-conditions, status identity and progress assertions remain checked by
-the original validator. The old twelve-query main is not called; its
-validator is bound explicitly to the current and parent schemas.
-
-One invocation requests exactly one model. This interface does not
-silently increase iterations, treat a warm as an accepted BVP, or approve
-a future parent that has not yet been produced.
+[Original interface specification, lines 156–185](https://github.com/Rogerhu12/math-research-public/blob/ccb79efd0c7231db9f93cc32baaeac9c2d1bce84/topics/visible-flex-larger-amplitude/notes/2026-11-14-nineteen-query-condensed-interface.md?plain=1#L156-L185).
 
 ## 6. Unchanged optimization and scientific checks
 
