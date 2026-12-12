@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-full-merel-obstruction-on-the-original-good-hecke-algebra**](results/R2119-the-full-merel-obstruction-on-the-original-good-hecke-algebra.md) 已证明。原 J_ns⁺(p) 的好 Hecke Eisenstein 指数在 s≥5 整除 e 的部分恰等于 gcd(e,Merel 对数) 的 s 部。每个有理一次类的每条有理迹差在自由支撑上精确达到此上界。以两个降级扭的同时迹、钻石群环及留数定理证明上界。
+
 - [**R2119-merel-depth-on-one-rational-hecke-orbit-of-the-original-jacobian**](results/R2119-merel-depth-on-one-rational-hecke-orbit-of-the-original-jacobian.md) 已证明。对原 X_ns⁺(p) 任一有理一次类 P 及每个 q≠p，T_qP−(q+1)P 在 J(Q) 的自由 Hecke 轨道都有模 m 的 Eisenstein 商，m 是 e 和 Merel 对数的最大公因数的素于六部分。于每个 s^u∥m 强迫至少 u 种 s 幂惯性阶。无辅助级及扩域损失。
 
 - [**R2119-the-exact-rational-cuspidal-subgroup-of-the-original-normalizer-away-from-six**](results/R2119-the-exact-rational-cuspidal-subgroup-of-the-original-normalizer-away-from-six.md) 已证明。原 J_ns⁺(p) 几何尖点子群的有理不动部分去掉 2、3 后恰为循环群，阶为 gcd(e,Merel 对数) 的素于六部分 m。显式生成元在全部原同源目标差的普通 Kummer 配对等于 T₀ 模 m 次幂。以局部超奇异模型证满阶，不需假定有全局例外点。

@@ -600,3 +600,8 @@
 对原 X_ns⁺(p) 任一有理一次类 P 及每个 q≠p，T_qP−(q+1)P 在 J(Q) 的自由 Hecke 轨道都有模 m 的 Eisenstein 商，m 是 e 和 Merel 对数的最大公因数的素于六部分。于每个 s^u∥m 强迫至少 u 种 s 幂惯性阶。无辅助级及扩域损失。
 须确定基级 Eisenstein 指数的上界并同实际自由支撑逐主部比较。
 用降至 p 级的钻石特征和尖点留数给出高次同余的必要上界。
+
+2026-12-12 14:38:59 UTC / Astra-serre-272e3495-20261206　R2119-the-full-merel-obstruction-on-the-original-good-hecke-algebra
+原 J_ns⁺(p) 的好 Hecke Eisenstein 指数在 s≥5 整除 e 的部分恰等于 gcd(e,Merel 对数) 的 s 部。每个有理一次类的每条有理迹差在自由支撑上精确达到此上界。以两个降级扭的同时迹、钻石群环及留数定理证明上界。
+需确定哪些模数使超奇异公共函数真正通过特征零自由点群，并计算所有好 Hecke 迹的检测值。
+以有理扭点的 Kummer 余循环沿绝对惯性和好 Frobenius 比较，恢复整条迹轨道。

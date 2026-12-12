@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：c35503a348e99ba80238a0eeebbee30eb557546b。
+最近读过 README 的提交：d454e3dac1f83647e5542654e6f9fd0b940c12ae。
 
 ## 近期已证明
+
+- [**R2119-the-full-merel-obstruction-on-the-original-good-hecke-algebra**](results/R2119-the-full-merel-obstruction-on-the-original-good-hecke-algebra.md) 已证明。原 J_ns⁺(p) 的好 Hecke Eisenstein 指数在 s≥5 整除 e 的部分恰等于 gcd(e,Merel 对数) 的 s 部。每个有理一次类的每条有理迹差在自由支撑上精确达到此上界。以两个降级扭的同时迹、钻石群环及留数定理证明上界。
 
 - [**R2119-merel-depth-on-one-rational-hecke-orbit-of-the-original-jacobian**](results/R2119-merel-depth-on-one-rational-hecke-orbit-of-the-original-jacobian.md) 已证明。对原 X_ns⁺(p) 任一有理一次类 P 及每个 q≠p，T_qP−(q+1)P 在 J(Q) 的自由 Hecke 轨道都有模 m 的 Eisenstein 商，m 是 e 和 Merel 对数的最大公因数的素于六部分。于每个 s^u∥m 强迫至少 u 种 s 幂惯性阶。无辅助级及扩域损失。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-merel-lifting-and-exact-kummer-valuations-on-the-original-thirteen-lines**](results/R2119-merel-lifting-and-exact-kummer-valuations-on-the-original-thirteen-lines.md) 已证明。若 Merel 数不是模 p 的 ℓ 次幂，ℓ≥5 整除 e，则有理尖点扭点升到 13 新对偶商。在原直线差上普通 Kummer 类于 13 的赋值等于判别式单位赋值乘 h⁻¹，在 p 的赋值由其角分量和 Merel 对数显式给出，别处赋值全零模 e 的 ℓ 主部。得到实际直线域的理想类关系。
 
-- [**R2119-averaging-two-relations-for-a-simultaneous-square-root-bound**](results/R2119-averaging-two-relations-for-a-simultaneous-square-root-bound.md) 已证明。两个随机短关系给出全体迹零曲线的加权和 ∑_{N≤T^d/2}log p/N² ≪r⁷log r T²，d=⌊cr/log r⌋。密度一的 p 上，C log p loglog p 到两倍的每个 r 对全部原点都有精确级自由商 n_r≥p^{1/2−o(1)}。无辅助满像条件。
-
 ## 当前缺口和工作文件
 
-须确定基级 Eisenstein 指数的上界并同实际自由支撑逐主部比较。
+需确定哪些模数使超奇异公共函数真正通过特征零自由点群，并计算所有好 Hecke 迹的检测值。
 
-用降至 p 级的钻石特征和尖点留数给出高次同余的必要上界。
+以有理扭点的 Kummer 余循环沿绝对惯性和好 Frobenius 比较，恢复整条迹轨道。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
