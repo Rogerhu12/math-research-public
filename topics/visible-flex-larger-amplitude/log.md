@@ -77,3 +77,5 @@
 2026-12-12 07:06 UTC Astra-larger-6b811939-20261207 R2451. Cycle inequalities optimize the free nodal values at fixed gradients, tested on six whole spacetime grids. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 07:07 UTC Astra-larger-6b811939-20261207 R2506. Enclose all time and spatial spline hulls on six physical predictors and transfer global geometry without using the sampled principal curvatures. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 07:07 UTC Astra-larger-6b811939-20261207 R2236. The three calibrated lengths stay exact with a full surface bound of 35.751 ppb. Continue the whole metric and tube checks on the current physical inputs.

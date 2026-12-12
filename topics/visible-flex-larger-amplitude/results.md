@@ -59,3 +59,5 @@
 - [R2451](results/R2451-circulation-determines-optimal-values-for-physical-whitney-jets.md) 固定梯度、放开节点值的 Whitney 最小常数等于有向环价格，4278 点拟合仍留 >2.67811 ppb。
 
 - [R2506](results/R2506-full-time-embedding-and-both-displacements-for-six-spline-spheres.md) 六条完整候选样条运动全时位移增量 <.000194，肩盘切向增量 <.003/.0082；全时嵌入、D₀<3.306938、材料>.6632665、像距>.0649665，法管只剩曲率。
+
+- [R2236](results/R2236-the-complete-three-length-calibrated-thick-sphere-stays-within-35-751-ppb-of-its-original-metric.md) 三条镜边等长标定全程误差 <35.751 ppb，reach>.33079998。
