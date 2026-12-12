@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2390（Full symmetric point fields of prescribed degree and polynomial root discriminant for every usual Selmer lift）**。固定原 $\mathbf Q/K$ 上每个通常升或单同源类均有全 $S_d$ 非挠点代表，恰度 $d=n$ 或 $n^2$，$\log\mathrm{rd}(D)\le(5/2)\log d+O_E(1)$。多标记可共取线性无交正规闭包。继续取全除点后中心与两份通常类群对偶。[完整证明](results/R2390-full-symmetric-point-fields-of-prescribed-degree-and-polynomial-root-discriminant-for-every-usual-selmer-lift.md)。
+
 - **R2389（The minimum degree of the genuine joint toric period equals the full original Selmer dimension）**。密度一研究素数处，全部正则辅助的真环类元最小增广次数 $\kappa$ 恰等于固定原曲线的通常 Selmer 维数 $s_r$。对任一短辅助加至多 $s_r/2$ 个正则分裂素，在保留原周期非零的同时使整个一阶提升障碍可逆。所得顶层点和通常 Selmer 均无残余新增，整个有限范数核主群恰为原 Selmer 群。[完整证明](results/R2389-the-minimum-degree-of-the-genuine-joint-toric-period-equals-the-full-original-selmer-dimension.md)。
 
 - **R2388（Smallest simply connected centers realizing the original CM strict groups by congruence points）**。原 CM 槽进入单连通半单中心的最小维数为各 $\varphi(p^b)(p^{2b}-1)/2$ 之和。原严格群是算术同余点群的商，容许任意加深同余。最小环面的自同源以原槽为整个主核，严格类由有理点实现并给环面类群真下界。[完整证明](results/R2388-smallest-simply-connected-centers-realizing-the-original-cm-strict-groups-by-congruence-points.md)。
