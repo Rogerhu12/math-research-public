@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-a-faithful-character-and-a-fourth-power-bound-in-the-odd-ordinary-progressions",
+  "summary": "对 p≡3 mod 4、v₂(J)=0、B 平方，若无分裂方向则唯一有效特征轨道必忠实且自逆，实际 a₀²=7 或 1/7，ord_s(2)≫(log p)²/loglog p，s=(p−1)/2 无满足 p>(4k)^{2k} 的非平凡因子 k。因此充分大 p≡7 mod 12 的全部奇整点均有 H≪p⁴。另给 p≡1 mod 4 小二部时单轨的忠实性和阶下界。",
+  "gap": "小素因子和短二进关系已消去，但 s 可为大素数且 2 在其上有大偶阶。仍须在这些素数构造分裂方向或直接排除原点，并压缩所有分支的高度窗口。",
+  "more": "继续利用忠实单轨将阶条件和偶权关系写成实际标记与素数的限制。",
+  "msg": "force a faithful ordinary orbit and bound all odd integral points for primes seven modulo twelve"
+ }
+]
