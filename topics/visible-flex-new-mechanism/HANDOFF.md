@@ -2,13 +2,13 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：249d518fc172a0633e4fa9235a7eaca3e6de1ba3。
+最近已读公开根与本题 README 的提交：70c6bfc08a4a379ffc8d02c153217d53f6e139ea。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　整盘真实共同度量
 
-[固定五姿中心相向续解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#opposite-continuations-at-a-fixed-middle-metric) 同首谐的两处相遇仍差.1113/.0378，过渡独谱.06696、焦1.140。改行相邻时间联解。
+[九段邻时联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-single-moving-central-metric-and-a-coupled-clock-across-both-shoulders) 289时谱.00341760，焦1.371降至1.0571仍越界，初半径过。按全函数细分加内点。
 
 [五姿态高模实盘](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#an-exact-lift-of-the-five-positions-before-adding-new-physical-waves) 4613→8653维，末独谱.00039133、焦.98589，非固定g收敛；改用腰内标记。
 

@@ -143,3 +143,23 @@ The following are finite samples. Here a block is the work between two penalty c
 On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.985160000, 0.753950610, 0.444444444)$. The minimum divided vertical speed is 0.0889375676, the minimum divided area is 0.426063058 and the minimum sampled cylinder margin is 0.137479416. 
 The maximum over the local best relative directional differences is 6.69782e-7. The last finite free-comparison window is 0.00219234188 to 0.00219236188, with active pair sampled at 0.000000 and 1.000000. 
 The focal ratio misses the target even at one of the control times. Interpolation between times cannot repair this. The correction has to include the physical controls around the pole, including the annulus between .984 and .987. The physical endpoints and the central comparison have all moved in this run. Neither the free-comparison estimate nor the larger space gives a refinement series for a fixed metric.
+
+## A single moving central metric and a coupled clock across both shoulders
+
+**Numerical evidence.** [script](https://github.com/Rogerhu12/math-research-public/blob/ff4820888d8642e9c5ea9dd66636f2d98ecae39c/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/ff4820888d8642e9c5ea9dd66636f2d98ecae39c/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48904368467. Start from the full set of 37 linked disks. Their ordinary body and waist-angle coefficients, polar height and log anisotropy give a cubic spline in time after enforcing the exact quarter-shift rule for the right half. Add continuous piecewise affine corrections on the first nine equal intervals of the half-clock. At the center constrain each correction by the quarter-turn action and extend the result by reflection. Reconstruct the waist by integrating its new unit tangent at each time and recompute the nonlinear polar curvatures and seam data. The five nonconstant multiples of four in the common waist Gauss curvature are free along with its mean and the common logarithmic scale at the pole. The same middle disk defines the comparison for every time in each trial.
+
+Each time sample contributes to the central disk and at most two adjacent affine corrections. Form the full normal equations for the sum of squared residuals with damping. Fold the last correction into the central block by its signed expansion, eliminate ordinary blocks in clock order and back substitute. The marked constraint here is on the waist half-chord difference.
+
+Input annulus/half-1.npz SHA-256 a433bb77041ca313834fc5ceb8d53c0d099c0a3fa6a27c45c46683f60c797ebf from archive 16580679748 SHA-256 adb69c4367dbaa7eaa31469b1451b80722b5d97c7fbe331212299050db0937a7. Output archive 16586734547 SHA-256 1fc71bf9702cd303e4cd32a5fad05a9ae911e06121d52261313b41f74bc60e41. clock-0.npz SHA-256 aa94dd4d2d98f51e9a2c940b08b976b54c036c5daf49492f3536fb89ac11e731. clock-1.npz SHA-256 1d92a55d17335ca45a70db16b90a79403689793e0096bb0c43972f5614b851fc.
+
+The solve has 17473 variables. The maximum over the per-block best relative directional errors for the half sum of squares is 5.8074654e-9. The focal column uses radius 0.29866. Radius is tested on the initial pose. The clock count includes the reflected half.
+
+|stage|times|relative tensor|focal ratio|cylindrical margin|vertical ratio|initial radius|marked gap|
+|---|---:|---:|---:|---:|---:|---:|---:|
+|input|289|0.0032856154|1.3707495|0.021688329|0.010354222|1.4928315|0.89816501|
+|training 0|55|0.0039834767|1.0414942|0.10874360|0.058790190|1.4940521|0.89737249|
+|test 0|289|0.0040287707|1.1223944|0.090628795|0.048180636|1.4941111|0.89737249|
+|training 1|73|0.0033471922|1.0411728|0.090175324|0.057703500|1.4946267|0.89709542|
+|test 1|289|0.0034175927|1.0570525|0.040202608|0.024597037|1.4945922|0.89709542|
+
+The last independent tensor maximum sample has $(v,\phi,t)=(0.062079339, 0.20028253, 0.0000000)$ and the focal maximum sample has $(v,\phi,t)=(0.0027549091, 0.79982311, 0.15972222)$. The six common Gauss data at the waist and the common log polar curvature in that order are -0.37493779, 0.35590631, -0.16161066, 0.23049385, -0.071471104, 0.076493562, -1.5999010. The final independent relative tensor peak is worse than the input. The near-pole curvature peak was reduced, but the new limiting ratio at the waist exceeds one and $5R$ is below the observed radius. Subdivision is being carried out on the corrections, with the whole cubic function held as a base. Changes to the central disk make this a design search.
