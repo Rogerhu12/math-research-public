@@ -301,7 +301,28 @@ function fitHuTransitionMinmax(t,where,partials,K,params={}){
  return {t,c,init,last:v.max,log,sites:n};
 }
 
-module.exports={priceHuSectionAt,evaluateHuWholeProtectedOpening,makeHuExplicitTerminalChart,buildHuTerminalChange,buildHuCompressedTerminalChange,prependHuTerminalChange,computeHuTransitionFieldBasis,fitHuTransitionWorld,applyHuTransitionWorld,fitHuTransitionMinmax};
+function selectHuOpeningCoefficients(world, options){
+ const {base,seed,initial,frame,gauge,J}=world;
+ const {endControls,ns=3,nv=10,radial=97,longitude=13,extent=.62}=options;
+ const sample=[0,.12,.32,.5,.65,.8,.9,1],amps=[0,.25,.5,.75,1,1.25];
+ const stage=[];
+ for(const clock of sample){
+  const t=Math.min(1,clock/.8),fixed=(s,v)=>gauge(s,v,t);
+  const original=evaluateHuWholeProtectedOpening(base,initial,frame,gauge,clock,{outer:.44,compression:.085});
+  const candidates=[];
+  for(const gain of (clock===0?[0]:(clock===1?[1]:amps))){
+   const F=gain===0?original:applyHuTransitionWorld(base,original,fixed,J.bernsteinJets,{ns,nv,extent},endControls.map(c=>gain*c));
+   const price=priceHuSectionAt(base,seed,F,gauge,t,radial,longitude);
+   const score=Math.max(.75*price.metric[0],price.regular[0]-.9,price.ordinary[0]-.9);
+   candidates.push({gain,score,price});
+  }
+  const selected=candidates.reduce((u,v)=>v.score<u.score?v:u);
+  stage.push({clock,t,selected,candidates});
+ }
+ return stage;
+}
+
+module.exports={selectHuOpeningCoefficients,priceHuSectionAt,evaluateHuWholeProtectedOpening,makeHuExplicitTerminalChart,buildHuTerminalChange,buildHuCompressedTerminalChange,prependHuTerminalChange,computeHuTransitionFieldBasis,fitHuTransitionWorld,applyHuTransitionWorld,fitHuTransitionMinmax};
 if(require.main===module){
  const fs=require('fs');
  const nominal=require('./r940_fit_both_transition_profiles_around_the_complete_exact_ruled_Hu_face.js').loadHuTransitionWorld();
@@ -317,7 +338,16 @@ if(require.main===module){
  if(first.c.length!==120||second.c.length!==120)throw Error('wrong transition control dimension');
  const changed=applyHuTransitionWorld(base,end,fixed,J.bernsteinJets,options,second.c);
  const independent={parent:priceHuSectionAt(base,seed,end,gauge,1),changed:priceHuSectionAt(base,seed,changed,gauge,1)};
- const result={leastSquares:first,minmax:second,independent};
+ const spots=[...sites,independent.changed.metric.slice(2,4),independent.changed.regular.slice(2,4),independent.changed.ordinary.slice(2,4),independent.changed.ordinary.slice(4,6)];
+ const outerOptions={ns:3,nv:11,extent:.91,radial:109,longitude:15,steps:16,mu:10};
+ const wide=saved&&saved.wider?saved.wider.result:fitHuTransitionWorld(base,changed,fixed,J.bernsteinJets,fitHuTransitionMinmax,spots,{...outerOptions,parent:Array(144).fill(0)});
+ const wider={options:outerOptions,sites:spots,result:wide};
+ const widened=applyHuTransitionWorld(base,changed,fixed,J.bernsteinJets,outerOptions,wide.c);
+ const widerIndependent=priceHuSectionAt(base,seed,widened,gauge,1);
+ const result={leastSquares:first,minmax:second,independent,wider,widerIndependent};
+ if(process.argv.includes('--clock')){
+  result.moving=selectHuOpeningCoefficients(nominal,{endControls:second.c,radial:71,longitude:9});
+ }
  if(process.argv[2])fs.writeFileSync(process.argv[2],JSON.stringify(result));
  console.log(JSON.stringify({leastSquares:first.last,minmax:second.last}));
 }
