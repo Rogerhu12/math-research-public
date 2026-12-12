@@ -1,5 +1,7 @@
 # Original ternary integrality and height through square-root support
 
+**Scope.** The integrality conclusion here and in [the own-prime ramified application](R2119-integrality-from-the-actual-ternary-artin-quotient.md) was already known in a wider range by [the three-quarter conductor theorem](R2119-the-three-quarter-cubic-conductor-window-over-every-actual-cartan-field.md), with precisely $f=C$. The unconditional one-system height corollary here and in [the bounded Artin correspondence](R2119-short-correspondences-for-a-bounded-artin-component-and-the-original-ternary-height.md) is also subsumed by [R2070 (A)](R2070-nearly-linear-original-cubic-conductor-window-and-full-rational-height.md). We use this application to specify the translation from **each prescribed type**, including types of small fixed order in [the new moment](R2119-square-root-range-for-the-actual-ternary-rankin-moment.md), to the original marking. Only the multiplicity-dependent statement is needed for further bounds. These applications do not enlarge the known integrality window.
+
 **Theorem (proved).** Let $p$ be a sufficiently large nonsurjective prime of a non-CM $E/\mathbf Q$. Suppose
 $$
  J=j(E)\in\mathbf Q_3^{\times3}\setminus\mathbf Q^{\times3},\qquad
