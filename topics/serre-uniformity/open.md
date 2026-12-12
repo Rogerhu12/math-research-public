@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-nearly-quadratic-conductor-barriers-and-cancellation-of-all-odd-quartic-contacts**](results/R2119-nearly-quadratic-conductor-barriers-and-cancellation-of-all-odd-quartic-contacts.md) 已证明。二处惰性且有三次惯性、二挠符号未歧时，取 C 为 6p 外非三倍正接触与奇阶真极点的素数积，已无需满 p 惯性。二处分歧时分别有只计额外符号分歧或只计奇阶真极点的判据。在每个适用行 M=DC² 至少满足 MD²≥p^{2−o(1)}，且 M≤p^{2−ε} 时原 j 必整。计奇阶极点的两行因此还强迫整性范围内的奇极点积回到一。
+
+仍可能有很大的正接触支撑或奇极点支撑，也未覆盖所有二进类型。二处惰性但原三阶惯性消失时，符号型不再自动给出上述局部周期。 检验没有二处三阶惯性时能否借用原二挠域的三次角，尤其在与 Cartan 域无关时；同步检查变化二次域的判别式范围。
+
 [**R2119-double-fourier-rank-at-one-physical-cusp-with-missing-principal-series**](results/R2119-double-fourier-rank-at-one-physical-cusp-with-missing-principal-series.md) 已证明。固定同一真尖，在复数和每个合格剩余域上同时对乘法特征与原始旋转角作双 Fourier 检测。逆角配对后，首项矩阵秩至少 φ(d)/2−1。即使丢掉少于该数的任意主系列字符，仍有非零首项，在复数上至少为常数倍 1/p。循环置换定理因而只需高阶主系列。
 
 大角检测还需在实际局部字符中兼顾二处的条件与其余导子的上界，特别要检查 p 处的局部角是否还保持大阶。 以 d 接近 p+1 的角色替代单个三次角，重新计算二种二进型的可用导子范围及强制幂次。
