@@ -69,3 +69,5 @@
 - [R2463](results/R2463-four-common-characteristic-times-forced-by-the-native-tile-poses.md) R2246 第 3 组两处肩带材料线元均强制任意连续延拓至少四次成为渐近线元。
 
 - [R2240](results/R2240-the-exact-waist-circumference-and-its-transverse-second-length-variation-coexist-on-one-thick-closed-motion.md) 腰周度量和横向平行圈长度二阶变分同时精确，标定面全时 reach>.33077493。
+
+- [R2479](results/R2479-all-three-joined-ambient-motions-satisfy-one-ppm-throughout-time.md) R2439 三档世界坐标场全时整个物面误差上界依次 172.085、354.874、966.434 ppb。
