@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：72ecf2ec14c46da1eb8e2317a466b99f911896c4。
+最近读过 README 的提交：8cc298acf24529e7d7c92e3958bb73a0f9d96650。
 
 ## 近期已证明
+
+- [**R2119-dyadic-interpolation-at-all-depths-by-ring-class-units**](results/R2119-dyadic-interpolation-at-all-depths-by-ring-class-units.md) 已证明。在二处三阶惯性盘，导子整除 2^m 的 2^m 个 CM 值决定 V(P) 模 2^{k+m}，故给出同一个单位指数的任意高精度余数。用三组二次域类数与单位即能再测第三项，含二阶项为偶的分支。
 
 - [**R2119-the-conductor-four-cm-pair-and-the-second-dyadic-coefficient**](results/R2119-the-conductor-four-cm-pair-and-the-second-dyadic-coefficient.md) 已证明。p≡17 mod24 且 h(−4p) 被八整除时，判别式 −48 的一对 CM 值给出模单位在三阶惯性盘的二阶项奇偶性 ρ=(p−1)/8+[v₂(h(−4p))=3]。ρ 奇则 v₂(b_P)=k+1−v，偶则至少 k+2−v；由此排除部分整点距离并确定相应反射符号。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-finite-kummer-test-for-nonzero-wild-support-in-a-designated-residual-system**](results/R2119-a-finite-kummer-test-for-nonzero-wild-support-in-a-designated-residual-system.md) 已证明。浅极点 q 降层的 p 除点还有指定约化。分裂处由 (F−1)κ(F)、惰性处由 κ(F²) 非零可强制指定剩余系统上有非零野投影，即使相应 Euler 算子高度整除。用行列式奇偶拆开 Hecke 消去元，避免把交换分支的算子误作与野平移交换。
 
-- [**R2119-two-possible-pole-depths-for-one-marking-and-simultaneous-rank-growth-otherwise**](results/R2119-two-possible-pole-depths-for-one-marking-and-simultaneous-rank-growth-otherwise.md) 已证明。固定实际旋转商、反射和一个 Tate 尖点后，只要有一个匹配的野权点空间为一维，该处极点阶至多两种，深极点至多一种。阈值为 (3/4+o(1))p²，不依赖局部对数大小。超过两种就强制每个匹配系统两方向至少各两维，且相应复乘野差为主除子。
-
 ## 当前缺口和工作文件
 
-ρ 偶时二阶项不能给出全部精度；还要把任意深度的指数余数与不同素数的反射条件同时比较。
+二处插值已给出任意高精度，仍需将同一个指数与各处实际碰撞的余数联立，避免每个地方单独选择。
 
-由二幂导子的 CM 点恢复任意精度的单位，另在整点主线上消去首层反圆分商的类群选择。
+确定不同反射素数在高次条件下强制的单位余数，并把整点首层野商的单位下降用于全局计数。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
