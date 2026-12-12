@@ -72,10 +72,10 @@ class DiskBasis:
         c=coeff.reshape(-1,2)
         return np.stack([z@c for z in self.b],axis=1)
 
-def frame(K,d,t,q,B,W,x,order):
+def frame(K,d,t,q,B,W,x,order,scale2=1.):
     row=sum(w*x[j] for j,w in clock(t))/UNIT
     coeff=row[:NX].reshape(*SHAPE,2)
-    P=np.eye(3)+np.einsum('s,sab->ab',row[NX:],FORMS)
+    P=scale2*np.eye(3)+np.einsum('s,sab->ab',row[NX:],FORMS)
     u=B.jets(coeff)
     material=np.eye(2)+u[:,1:3]
     k=min(int(t),len(K)-2);z=t-k
@@ -84,20 +84,20 @@ def frame(K,d,t,q,B,W,x,order):
     lam,v=np.linalg.eigh(white@P@white.swapaxes(-1,-2))
     return lam,v,X,T,material,P
 
-def prices(K,d,x,q,W,times):
+def prices(K,d,x,q,W,times,scale2=1.):
     B=DiskBasis(q)
     lo=np.inf;hi=-np.inf;arg=[None,None]
     for t in times:
-        lam,*_=frame(K,d,t,q,B,W,x,1)
+        lam,*_=frame(K,d,t,q,B,W,x,1,scale2)
         i=int(np.argmin(lam[:,0]));j=int(np.argmax(lam[:,1]))
         if lam[i,0]<lo:lo=float(lam[i,0]);arg[0]=[float(t),i,q[i].tolist()]
         if lam[j,1]>hi:hi=float(lam[j,1]);arg[1]=[float(t),j,q[j].tolist()]
     return dict(lower=lo,upper=hi,peak=max(1-lo,hi-1),arg=arg)
 
-def equations(K,d,q,W,x,times):
+def equations(K,d,q,W,x,times,scale2=1.,release_scale=False):
     B=DiskBasis(q);blocks=[];rhs=[]
     for t in times:
-        ev,V,X,T,J,P=frame(K,d,t,q,B,W,x,2)
+        ev,V,X,T,J,P=frame(K,d,t,q,B,W,x,2,scale2)
         for side,sign in ((0,-1),(1,1)):
             error=sign*(ev[:,side]-1);ix=np.argsort(-error)[:20]
             v=np.einsum('bi,bij->bj',V[ix,:,side],W[ix]);s=np.einsum('bi,bij->bj',v,J[ix])
@@ -110,7 +110,8 @@ def equations(K,d,q,W,x,times):
             chart=2*(db[:,:,None]*fixed[:,None,:]+b[:,:,None]*shifts[:,None,:])
             image=np.einsum('qi,sij,qj->qs',y,FORMS,y)
             block=sign*np.column_stack([chart.reshape(len(ix),NX),image])
-            A=np.zeros((len(ix),len(NODES)*WIDTH+1))
+            A=np.zeros((len(ix),len(NODES)*WIDTH+1+int(release_scale)))
+            if release_scale:A[:,-2]=sign*np.sum(y*y,axis=1)
             for j,weight in clock(t):
                 A[:,j*WIDTH:(j+1)*WIDTH]+=weight*block
             A[:,-1]=-1;blocks.append(sparse.csr_matrix(A));rhs.extend(-error[ix])
