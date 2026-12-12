@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2300（A raw two-denominator upper bound for the genuine moving central orders）**。单方向 $a\le m^2$ 的整塔未经截断斜率总低读亏损至多 $(1/2+o(1))\theta(S)$，$T$ 层用两个真整数 $D$ 的商，任一固定下分位数可检验。$r$ 条真比的有理最小公倍数将预算压至 $(2^{-r}+o(1))\theta(S)$，$r+3$ 条短方向的普通最大公因数在全部深度的实际 Gauss 价值上两侧合计误差至多 $(2^{-r-1}+o(1))\theta(S)$。[完整证明](results/R2300-a-raw-two-denominator-upper-bound-for-the-genuine-moving-central-orders.md)。
+
 - **R2299（A growing range of vanishing ordinary and one-prime class groups in every CM division layer）**。相对密度一的分裂研究 $p$，两定向所有野层和 $2\le j\le\sqrt p/(\log p)^a$，$a>1/2$，普通类群和单个连通 $p$ 位分歧的最大阿贝尔 pro-$p$ 群在 $e_j$ 消失，真 Robert 单位生成整主单位格。固定 $j\ge2$ 只去有限个 $p$。并界更长区间的异常权比例和真三维联合域对齐层。[完整证明](results/R2299-a-growing-range-of-vanishing-ordinary-and-one-prime-class-groups-in-every-cm-division-layer.md)。
 
 - **R2298（The negative fixed subgroup of the reduced primary at every cyclic depth and every study prime）**。任意大 $p$、任意次数 $p^m$ 分裂导子循环域，约化主部负号不动群 $J$ 等于原正号紧格上一条混合行的核模紧范数。各本原重数一时 $\delta m\le\ell J\le(\delta+2)m$，次数 $p$ 的最小维数恰 $\delta$，不要求有新点。若新角色全为点，未约化不动群改用有理点格及点范数，并给两群差及全部层间映射。[完整证明](results/R2298-the-negative-fixed-subgroup-of-the-reduced-primary-at-every-cyclic-depth-and-every-study-prime.md)。
