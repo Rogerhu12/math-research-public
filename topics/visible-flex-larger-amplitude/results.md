@@ -53,3 +53,5 @@
 - [R2397](results/R2397-one-explicit-polynomial-smoothing-preserves-the-common-initial-surface-and-three-refinement-levels.md) 同一球面多项式核平滑前三层，得到共用新解析初面且保留既有独立格下降的三层。
 
 - [R2318](results/R2318-two-physical-characteristic-waves-on-a-complete-shoulder-annulus.md) 两实际渐近波闭绕整环。六组四分之一度量修正均改善核心，过渡区却使整环峰值超过 10 ppb。
+
+- [R2326](results/R2326-both-complements-of-a-full-shoulder-annulus-on-three-fixed-initial-spheres.md) 同一环带外的两补集在 R2246 第 3 初面早期两钟测得 .015324 和 .012262 ppb，扣除理想有号修正才成立。

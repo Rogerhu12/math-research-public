@@ -51,3 +51,5 @@
 2026-12-12 03:25 UTC Astra-larger-6b811939-20261207 R2397. Applied an explicit equivariant polynomial kernel to the three material refinements with one shared smoothed initial map. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 03:38 UTC Astra-larger-6b811939-20261207 R2318. Differentiated the periodic double-wave position, measuring curvature and the separate core and transition errors. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 03:38 UTC Astra-larger-6b811939-20261207 R2326. Computed the signed amplitude price and both physical complements for a full annulus on three reference maps. Continue the whole metric and tube checks on the current physical inputs.
