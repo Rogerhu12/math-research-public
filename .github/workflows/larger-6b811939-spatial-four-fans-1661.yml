@@ -7,13 +7,13 @@ permissions:
   contents: read
   actions: read
 jobs:
-  waist:
+  development:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 140
     strategy:
       fail-fast: false
       matrix:
-        slab: [0,1,2]
+        level: [0,1,2]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -33,137 +33,140 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: spline-signed-common
-          run-id: 48887082895
+          name: new-fit-input
+          run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - name: Enclose the two material speeds and the Gauss curvature of a fixed-metric waist continuation
+      - name: Develop seven physical phases outward from the complete original-metric waist and test the actual interpolated positions
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
-          old=0bcfb25d7ceb140a811cb9ac9b8d0cba7d3f8b5e
-          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$old"
-          git -C "$RUNNER_TEMP/readout-repo" show "$old":.github/workflows/larger-6b811939-spatial-four-fans-1661.yml > waist.yml
-          python - <<'RESTORE'
-          from pathlib import Path
-          s=Path('waist.yml').read_text()
-          for n,tag in [('fixed_local.py','PREVIOUS_FIXED'),('waist.py','WAIST_WORD')]:
-              text=s.split("          cat > "+n+" <<'"+tag+"'\n",1)[1].split('          '+tag+'\n',1)[0]
-              text=''.join(x[10:] if x.startswith(' '*10) else x for x in text.splitlines(keepends=True))
-              if n=='waist.py':
-                  a=text.index('    arr=np.array([[rounded(pc[i,j])')
-                  b=text.index('    return arr,den',a)+len('    return arr,den')
-                  text=text[:a]+'    return pc,dc'+text[b:]
-              Path(n).write_text(text)
-          RESTORE
-          cat > waistlaw.py <<'WAISTLAW'
-          """Enclose physical speed, signed turning, and Gauss-imposed transverse curvature on the entire normalized waist."""
-          from pathlib import Path
-          import json,hashlib,sys,math
-          import numpy as np
-          from flint import arb,arb_mat as AM,ctx
-          import waist as W
-          from functools import lru_cache
-          def ct(n):
-              cs=[(arb.pi()*j/n).cos() for j in range(2*n)]
-              return AM([[cs[k*j%(2*n)] for k in range(n+1)] for j in range(n+1)])
-          def dc(n):
-              C=ct(n)
-              return AM([[C[j,k]*2/n/(2 if j in (0,n) else 1)/(2 if k in (0,n) else 1) for j in range(n+1)] for k in range(n+1)])
-          def to_float(a):
-              v=float(a.mid());assert abs(a-W.ax(v))<arb('2e-15')*abs(a)+arb('1e-48')
-              return v
-          def matrix(a):
-              return np.array([[to_float(a[i,j]) for j in range(a.ncols())] for i in range(a.nrows())])
-          def evaluate(s):
-              ctx.prec=320;P,D=W.coefficients(s);M=W.M;d=137;n=2*d;m=57
-              from fixed_local import L0,zinit,d as lowd,k as lowk
-              old=W.old(0)[0];extra=W.projected(L0,zinit[None],lowd,lowk)[0];p0=[W.aq(a+b) for a,b in zip(old,extra)]
-              CT=ct(n);time=AM([[CT[j,k] for k in range(d+1)] for j in range(n+1)])
-              co=[(arb.pi()*j/(2*m)).cos() for j in range(4*m)]
-              si=[(arb.pi()*j/(2*m)).sin() for j in range(4*m)]
-              qmat=[AM([[v[(j*k)%(4*m)] for j in range(m+1)] for k in range(M)]) for v in (co,si)]
-              jets=[];initial=[]
-              for h in range(7):
-                  z=AM([[P[i,h*M+k] for k in range(M)] for i in range(d+1)]);g=qmat[int(W.SIN[h])]
-                  jets.append(time*z*g);initial.append(AM([[p0[h*M+k] for k in range(M)]])*g)
-              dd=time*D;Z=[[] for j in range(4)];I=[[] for j in range(4)];bad=None;maximum=(0.,None)
-              for j in range(m+1):
-                  a,b,c,l,e,g,h=[v[0,j] for v in initial]
-                  for arr,x in zip(I,[a*a,b*b+c*c,c*l-b*e,b*h-c*g]):arr.append(x)
-              for i in range(n+1):
-                  zz=[[] for _ in range(4)]
-                  for j in range(m+1):
-                      a,b,c,l,e,g,h=[v[i,j] for v in jets];aa=a*a;ss=b*b+c*c;N=b*h-c*g
-                      for arr,x in zip(zz,[aa-dd[i,0]**2*I[0][j],ss-dd[i,0]**2*I[1][j],ss,N]):arr.append(x)
-                      if N>0 or N<0:
-                          ratio=abs(I[2][j]*I[3][j])*ss/(I[0][j]*I[1][j]*I[1][j].sqrt()*abs(N))
-                          if float(ratio.mid())>maximum[0]:maximum=float(ratio.mid()),[i,j,str(ratio),str(N)]
-                          if ratio>arb('3.0229') and bad is None:bad=[i,j,str(ratio),str(N)]
-                  for w,a in zip(Z,zz):w.append(a)
-              ht,hq=dc(n),dc(m)
-              J=[matrix(ht*AM(z)*hq.transpose()) for z in Z]
-              I=[matrix(AM([z])*hq.transpose()) for z in I]
-              den=matrix(D).ravel()
-              return J,I,den,bad,maximum
-          @lru_cache(maxsize=80)
-          def cosines(n):
-              # cos(pi*j/(2n)) on exact multiples, used for centers and endpoints.
-              return np.array([W.rounded((arb.pi()*j/(2*n)).cos()) for j in range(4*n)])
-          def bounds(a,t,q,nt,nq):
-              # q is twice the physical longitude; each transformed angular polynomial is a cosine series.
-              n,m=a.shape;kt=np.arange(n);kq=np.arange(m)
-              T=cosines(nt)[np.outer(2*t+1,kt)%(4*nt)]
-              Q=cosines(nq)[np.outer(2*q+1,kq)%(4*nq)]
-              v=T@a@Q.T;ab=abs(a);ma=ab.sum()
-              e=(kt@ab.sum(1)*np.pi/(2*nt)+kq@ab.sum(0)*np.pi/(2*nq))*(1+1e-10)+1e-10*ma+1e-42
-              return v-e,v+e
-          def scan(J,I,bad):
-              nt=64;nq=32;todo=np.array([(i,j) for i in range(nt) for j in range(nq)],dtype=np.int64)
-              seen=0;minN=1e100;maxK=0.;logs=[]
-              for depth in range(9):
-                  later=[]
-                  # Batch by time rows to avoid materializing a fine full rectangle for sparse descendants.
-                  for i in np.unique(todo[:,0]):
-                      q=todo[todo[:,0]==i,1]
-                      def bb(a):return [w.ravel() for w in bounds(a,np.array([i]),q,nt,nq)]
-                      sl,sh=bb(J[2]);nl,nh=bb(J[3]);al,ah=bb(I[0]);bl,bh=bb(I[1]);xl,xh=bb(I[2]);yl,yh=bb(I[3])
-                      mag=np.maximum(nl,-nh);pos=(mag>1.e-12)&(al>1.e-12)&(bl>1.e-12)
-                      with np.errstate(divide='ignore',invalid='ignore'):
-                          k=np.maximum(abs(xl),abs(xh))*np.maximum(abs(yl),abs(yh))*sh/(al*bl*np.sqrt(np.maximum(0.,bl))*mag)*(1+1e-10)+1e-10
-                      # If the strict inherited gate already has a point counterexample, still certify nonzero turning everywhere.
-                      ok=pos if bad is not None else pos&(k<3.0229)
-                      if np.any(ok):minN=min(minN,float(np.min(mag[ok])));maxK=max(maxK,float(np.max(k[ok])))
-                      for h in q[~ok]:later.extend([(2*i+a,2*h+b) for a in (0,1) for b in (0,1)])
-                      seen+=len(q)
-                  logs.append([depth,seen,len(later)//4,minN,maxK]);print('CURVE_BOX',logs[-1],flush=True)
-                  if not later or len(later)>300000 or depth==8:break
-                  todo=np.array(later,dtype=np.int64);nt*=2;nq*=2
-              return logs
-          def run(s):
-              J,I,den,bad,worst=evaluate(s);n=8192;k=np.arange(len(den));co=cosines(n)
-              dm=float(np.min(co[np.outer(2*np.arange(n)+1,k)%(4*n)]@den))
-              dm-=float(np.dot(k,abs(den)))*np.pi/(2*n)*(1+1e-10)+1e-10*abs(den).sum()+1e-43
-              assert dm>0.
-              costs=[]
-              for v in J[:2]:
-                  hh=np.arange(v.shape[1])
-                  costs.append([float((np.sum(abs(v)*(2*hh)**j)*(1+1e-10)+1e-38)/dm**2)*(1+1e-10)+1e-36 for j in range(3)])
-              logs=scan(J,I,bad)
-              data=dict(slab=s,cost=costs,den=dm,bad=bad,worst=worst,boxes=logs)
-              p=Path('waist-law-%d.json'%s);p.write_text(json.dumps(data,allow_nan=False))
-              print('WAIST_LAW',s,costs,bad,worst,logs[-1],hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
-          if __name__=='__main__':run(int(sys.argv[1]))
-          WAISTLAW
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > develop.py <<'MARCH'
+          """Develop real R2151 waist Cauchy data across the shoulder on its frozen full initial metric."""
+          from pathlib import Path
+          import hashlib,json,sys
+          import numpy as np
+          import fixed_local as S
+          import three as T
+          
+          def dot(a,b):return np.sum(a*b,axis=-1)
+          def normalize(a):return a/np.sqrt(dot(a,a))[...,None]
+          
+          class Target:
+              def __init__(self):
+                  self.geom=T.geometry()
+                  self.co=[]
+                  for h,sl in enumerate(S.sep(S.L0)):
+                      at=0;words=[]
+                      for m in S.modes(S.L0,h):
+                          l=S.L0[m];n=l.shape[1];words.append((m,(l@S.zinit[sl][at:at+n])[:S.d+1]));at+=n
+                      assert at==len(S.zinit[sl]);self.co.append(words)
+              def jet(self,x,q):
+                  x=np.atleast_1d(x)
+                  z=S.basejet(x,np.array([1.]),q,0.)[:len(x)].copy();rad=S.basis_x(x,S.d)
+                  for h,word in enumerate(self.co):
+                      for m,a in word:
+                          cs=np.sin(m*q) if h==1 else np.cos(m*q);sn=m*np.cos(m*q) if h==1 else -m*np.sin(m*q)
+                          vals=rad@a
+                          for i,(k,v) in enumerate(((0,cs),(1,cs),(0,sn),(2,cs),(1,sn),(0,-m*m*cs))):
+                              z[:,:,i,h]+=vals[k,:,None]*v
+                  return z
+              def connection(self,x,q):
+                  F=self.jet(x,q);a,b,c,d,e=[F[:,:,i] for i in range(1,6)]
+                  n=normalize(np.cross(a,b));E=dot(a,a);G=dot(b,b);C=dot(a,b);D=E*G-C*C
+                  h=dot(a,c);k=dot(b,c)
+                  return np.stack(((G*h-C*k)/D,(E*k-C*h)/D,dot(n,c)*dot(n,e)-dot(n,d)**2),axis=-1)
+              def seed(self,t,q):
+                  L,curve,L4,path=self.geom
+                  G=S.operators((np.array([0.]),np.array([1.]),q),L,59,32)
+                  F=(G.baseline(t)+G.real(curve(t)))[0];P=self.jet([0.],q)[0]
+                  v=F[:,2];speed=np.sqrt(dot(P[:,2],P[:,2]));tangent=v*(speed/np.sqrt(dot(v,v)))[:,None]
+                  return tangent,P[:,1],F[:,0]
+          
+          class Fourier:
+              def __init__(self,n):
+                  self.n=n;self.m=np.arange(n//2+1);self.use=self.m<=n//3
+                  self.q=np.arange(n)*(2*np.pi/n)
+              def transform(self,x,power):
+                  c=np.fft.rfft(x,axis=0)
+                  factor=(1j*self.m)**power if power>=0 else np.r_[0.,1./(1j*self.m[1:])]
+                  return np.fft.irfft(c*(factor*self.use)[:,None],n=self.n,axis=0)
+              def at(self,q):
+                  m=np.arange(1,self.n//3+1)
+                  return [2.*np.exp(1j*q[:,None]*m)*(1j*m)**p for p in range(3)]
+              def evaluate(self,c,k,P):
+                  a=np.fft.rfft(c,axis=0)/self.n
+                  return (P[k]@a[1:self.n//3+1]).real+(a[0].real if k==0 else 0.)
+          
+          def rhs(state,g,F):
+              y,u=state;q=F.transform(y,1);qq=F.transform(y,2);uq=F.transform(u,1)
+              n=normalize(np.cross(u,q));N=dot(n,qq);mix=dot(n,uq)
+              if np.min(N)*np.max(N)<=0 or np.min(abs(N))<1.e-6 or not np.isfinite(n).all():raise ArithmeticError('characteristic')
+              L=(g[:,2]+mix*mix)/N;a=g[:,0,None]*u+g[:,1,None]*q+L[:,None]*n
+              if not np.isfinite(a).all() or abs(a).max()>100.:raise ArithmeticError('large jet')
+              return np.array((u,F.transform(a,0)))
+          
+          def hermite(s,h,low,high):
+              y,u,a=low;Y,U,A=high;k=h*u;l=.5*h*h*a;v=Y-y-k-l;b=h*U-k-2*l;c=.5*h*h*A-l
+              z=[y,k,l,10*v-4*b+c,-15*v+7*b-2*c,6*v-3*b+c]
+              return [sum(s**j*z[j] for j in range(6)),sum(j*s**(j-1)*z[j] for j in range(1,6))/h,
+                  sum(j*(j-1)*s**(j-2)*z[j] for j in range(2,6))/h**2]
+          
+          def audit(jet,target):
+              y,u,q,a,b,c=jet;pu,pq=target[:,1],target[:,2]
+              E=dot(pu,pu);C=dot(pu,pq);G=dot(pq,pq);den=G-C*C/E
+              f=u/np.sqrt(E)[:,None];g=(q-u*(C/E)[:,None])/np.sqrt(den)[:,None]
+              e=dot(f,f)-1;d=dot(g,g)-1;m=dot(f,g)
+              metric=float(np.max(.5*abs(e+d)+np.hypot(.5*(e-d),m)))
+              n=normalize(np.cross(u,q));E=dot(u,u);C=dot(u,q);G=dot(q,q);det=E*G-C*C
+              l=dot(a,n);m=dot(b,n);r=dot(c,n);tr=.5*(G*l-2*C*m+E*r)/det
+              k=float(np.max(abs(tr)+np.sqrt(np.maximum(0.,tr*tr-(l*r-m*m)/det))))
+              return [metric,k]
+          
+          def main(level):
+              n,steps=[(192,480),(288,800),(384,1280)][level];F=Fourier(n);P=Target();h=S.X/steps
+              qh=2*np.pi*(np.arange(n+17)+.419)/(n+17);proj=F.at(qh)
+              phases=[0.,7/512.,5/256.,.25,.5,.75,1.];states={};docs={}
+              for t in phases:
+                  v,u,base=P.seed(t,F.q);y=F.transform(v,-1);states[t]=np.array((y,F.transform(u,0)))
+                  docs[t]=dict(t=t,initial_position=float(np.max(np.linalg.norm(y-base,axis=1))),path=[],failed=None)
+              depths=[.0125,.025,.05,.1,.2,.4,.8,1.6,3.2];limit=[max(1,min(steps,int(np.ceil(x/h)))) for x in depths]
+              peaks={t:[0.,0.] for t in phases}
+              for j0 in range(0,steps,16):
+                  if not states:break
+                  count=min(16,steps-j0);gx=P.connection(h*(j0+np.arange(2*count+1)/2),F.q)
+                  check=P.jet(h*(j0+np.arange(count)+.371),qh)
+                  for j in range(count):
+                      for t in list(states):
+                          a=states[t]
+                          try:
+                              k1=rhs(a,gx[2*j],F);k2=rhs(a+h*k1/2,gx[2*j+1],F)
+                              k3=rhs(a+h*k2/2,gx[2*j+1],F);k4=rhs(a+h*k3,gx[2*j+2],F)
+                              b=a+h*(k1+2*k2+2*k3+k4)/6;k5=rhs(b,gx[2*j+2],F)
+                              vals=hermite(.371,h,(a[0],a[1],k1[1]),(b[0],b[1],k5[1]))
+                              jet=[F.evaluate(vals[i],d,proj) for i,d in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))]
+                              gram,K=audit(jet,check[j]);assert np.isfinite(gram) and np.isfinite(K)
+                          except (ArithmeticError,AssertionError) as err:
+                              docs[t]['failed']=[j0+j,h*(j0+j),str(err),peaks[t]];del states[t];continue
+                          states[t]=b;peaks[t]=[max(gram,peaks[t][0]),max(K,peaks[t][1])]
+                          if j0+j+1 in limit:
+                              row=[j0+j+1,h*(j0+j+1),*peaks[t]];docs[t]['path'].append(row)
+                              print('DEVELOPED',level,t,row,flush=True)
+              p=Path('waist-development-%d.json'%level)
+              p.write_text(json.dumps(dict(level=level,n=n,steps=steps,results=list(docs.values())),allow_nan=False))
+              for t in phases:print('DEVELOPED_END',level,t,docs[t]['failed'],docs[t]['path'][-1:],flush=True)
+              print('DEVELOPED_SHA',hashlib.sha256(p.read_bytes()).hexdigest())
+          if __name__=='__main__':main(int(sys.argv[1]))
+          MARCH
           export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3
-          python -u waistlaw.py ${{ matrix.slab }}
+          python -u develop.py ${{ matrix.level }}
       - uses: actions/upload-artifact@v4
         with:
-          name: waist-law-${{ matrix.slab }}
-          path: ${{ runner.temp }}/data/waist-law-*.json
+          name: waist-developed-${{ matrix.level }}
+          path: ${{ runner.temp }}/data/waist-development-*.json
   summary:
-    needs: waist
+    needs: development
     runs-on: ubuntu-latest
     steps:
       - name: Pull main and read the governing README differences
@@ -181,18 +184,18 @@ jobs:
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
       - uses: actions/download-artifact@v4
         with:
-          pattern: waist-law-*
+          pattern: waist-developed-*
           merge-multiple: true
           path: ${{ runner.temp }}/data
-      - name: Reconcile the actual waist laws on every physical slab
+      - name: Compare independent curved material audit fields at the three resolutions
         run: |
           cd "$RUNNER_TEMP/data"
-          python - <<'SUMMARY'
+          python - <<'REPORT'
+          import json,hashlib
           from pathlib import Path
-          import hashlib,json
-          p=sorted(Path('.').glob('waist-law-*.json'));assert len(p)==3
-          for j,f in enumerate(p):
-              v=json.loads(f.read_text());assert v['slab']==j
-              print('ALL_WAIST_LAWS',j,v['cost'],v['bad'],v['worst'],v['boxes'][-1])
-          print('WAIST_LAWS_HASH',hashlib.sha256(b''.join(f.read_bytes() for f in p)).hexdigest())
-          SUMMARY
+          p=sorted(Path('.').glob('waist-development-*.json'));assert len(p)==3
+          for i,f in enumerate(p):
+              v=json.loads(f.read_text());assert v['level']==i and len(v['results'])==7
+              for r in v['results']:print('WAIST_SECTIONS',i,r['t'],r['initial_position'],r['path'],r['failed'])
+          print('WAIST_SECTION_HASH',hashlib.sha256(b''.join(f.read_bytes() for f in p)).hexdigest())
+          REPORT
