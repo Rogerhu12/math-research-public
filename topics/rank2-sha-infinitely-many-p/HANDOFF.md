@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a332f79873a2a93762938675be60fba17a7bf8f4
+最近读过的提交：32b0ad6bf5f7687557c5a0144b4ee4ad51e9127c
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2646：A fixed inert ray detects the actual fundamental unit for a positive density subsequence of prime-discriminant real quadratic fields
-
-正上密度 $\gamma$ 的 $p\equiv1\bmod4$ 集，任意固定数目充分大的不同 $q_i\equiv2\bmod3$ 可同时惰且实际基本单位非立方，联合上密度下极限至少 $\gamma/3^t$。确定完整射线 $3$ 核。$C_{65}$ 三个混合对偶槽由 $\mathrm{Cl}_5(\mathbf Q(\sqrt p))$ 同时给出，小模五尚缺非立方。[完整证明](results/R2646-a-fixed-inert-ray-detects-the-actual-fundamental-unit-for-a-positive-density-subsequence-of-prime-discriminant-real-quadratic-fields.md)。
-
 ### R2647：The exact valuation of one native Robert derivative increment and a rank-one integral generator for the entire trace kernel
 
 原野塔迹核的整格由秩零参考一枚导数增量生成，原目标的轨道子格为 $(\zeta-1)^{2\lambda_p}M_n$。同余深度为 $2\lambda_p+\lceil2\lambda_p/(p-1)\rceil$，在 $n\ge2$ 即单个未经差分的 $A_{h,0}$ 的整数赋值。$\lambda_p=1$ 恰当 $w_2(A_{3,0})=3$。[完整证明](results/R2647-the-exact-valuation-of-one-native-robert-derivative-increment-and-a-rank-one-integral-generator-for-the-entire-trace-kernel.md)。
+
+### R2648：Two simple anticyclotomic factors and the exact quadratic-jet criterion for the original Katz function
+
+在旧稿原反圆高度与简单增长对基础上，写出原 CM Katz 全二变量二次型。原主部有限时恰为 $u(\det(C)X^2+a^2Y^2)$ 且 $a\ne0$，有正可除余秩时整个二次项为零。另给简单对的 Bockstein 证明。[完整证明](results/R2648-two-simple-anticyclotomic-factors-and-the-exact-quadratic-jet-criterion-for-the-original-katz-function.md)。

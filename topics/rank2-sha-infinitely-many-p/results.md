@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2648（Two simple anticyclotomic factors and the exact quadratic-jet criterion for the original Katz function）**。在旧稿原反圆高度与简单增长对基础上，写出原 CM Katz 全二变量二次型。原主部有限时恰为 $u(\det(C)X^2+a^2Y^2)$ 且 $a\ne0$，有正可除余秩时整个二次项为零。另给简单对的 Bockstein 证明。[完整证明](results/R2648-two-simple-anticyclotomic-factors-and-the-exact-quadratic-jet-criterion-for-the-original-katz-function.md)。
+
 - **R2647（The exact valuation of one native Robert derivative increment and a rank-one integral generator for the entire trace kernel）**。原野塔迹核的整格由秩零参考一枚导数增量生成，原目标的轨道子格为 $(\zeta-1)^{2\lambda_p}M_n$。同余深度为 $2\lambda_p+\lceil2\lambda_p/(p-1)\rceil$，在 $n\ge2$ 即单个未经差分的 $A_{h,0}$ 的整数赋值。$\lambda_p=1$ 恰当 $w_2(A_{3,0})=3$。[完整证明](results/R2647-the-exact-valuation-of-one-native-robert-derivative-increment-and-a-rank-one-integral-generator-for-the-entire-trace-kernel.md)。
 
 - **R2646（A fixed inert ray detects the actual fundamental unit for a positive density subsequence of prime-discriminant real quadratic fields）**。正上密度 $\gamma$ 的 $p\equiv1\bmod4$ 集，任意固定数目充分大的不同 $q_i\equiv2\bmod3$ 可同时惰且实际基本单位非立方，联合上密度下极限至少 $\gamma/3^t$。确定完整射线 $3$ 核。$C_{65}$ 三个混合对偶槽由 $\mathrm{Cl}_5(\mathbf Q(\sqrt p))$ 同时给出，小模五尚缺非立方。[完整证明](results/R2646-a-fixed-inert-ray-detects-the-actual-fundamental-unit-for-a-positive-density-subsequence-of-prime-discriminant-real-quadratic-fields.md)。
