@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2377（Uniform primitive nonvanishing above arbitrary regular tame layers and their exact primary orders）**。对密度一的 $r$ 各取一枚 R2359 辅助 $q$ 和阶 $w<r-1$。任意互素正则平方自由导子的 $r^m$ 阶环类角色 $\psi$，乘 $q$ 上 $r$ 阶角色的非零次幂后，至多 $w$ 个指数例外。其余所有原始共轭的两个单值皆非零，顶层范数核的整个通常 Sha 有限，$r$ 主部初等，维数同为偶数 $d\le r^{m-1}w$，不要求下层非零。[完整证明](results/R2377-uniform-primitive-nonvanishing-above-arbitrary-regular-tame-layers-and-their-exact-primary-orders.md)。
+
 - **R2376（A uniform half-length bound for every rational character block in the ordinary CM division class group）**。充分大分裂 $p$、每个 $d\mid p-1,d>1$，恰 $d$ 阶全部角色的通常类群总 $p$ 长度至多 $\varphi(d)[1/2+(\log(\varphi(d)/d)+O(\log\log p))/\log p]$。渐近至少半数分量全零，尚须压到指定分量。[完整证明](results/R2376-a-uniform-half-length-bound-for-every-rational-character-block-in-the-ordinary-cm-division-class-group.md)。
 
 - **R2375（Integral corestriction lifts of the full elliptic Selmer group to every prescribed finite precision in a ring class tower）**。任给精度 $m$，可选无限初等环类塔使全体 $a\le m$ 的通常 $\operatorname{Sel}_{r^a}$ 在各层为底层整系数诱导，保留全部有限因子、反射有理部分和固定范数核精确长度。群环过滤及有限平移差分给齐次选取。[完整证明](results/R2375-integral-corestriction-lifts-of-the-full-elliptic-selmer-group-to-every-prescribed-finite-precision-in-a-ring-class-tower.md)。
