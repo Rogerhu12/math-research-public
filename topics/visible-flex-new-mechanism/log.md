@@ -402,3 +402,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 17:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 [JT54加入定宽并逐时精确等面积](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md#the-108-span-sphere-after-a-fixed-insertion-and-exact-area-normalization)，整时同静靶<914.002 ppm，末两签>.3002197D₀、去标>1.86×10⁻⁷；全管>.29869545，余为其真实十分之一初径。另得[两个正镜宽的全时双矩数窗](results/R940-two-positive-mirror-widths-and-a-degree-45-schlafli-primitive-price-both-moments-on-the-whole-degree-eighteen-sphere.md)及T18的45次Schläfli时间原函数，连续余<.000170，55个钟尚待合证。
 
 [出平材纬的真实空间桥](results/R940-true-spatial-Hu-bridge-sections-leave-the-normal-circle-class-while-keeping-the-complete-rolling-and-endpoint-bounds.md)保整管>.26993053、两签>.30732437D₀、去标>.15041819D₀；四足混积>.0001676742。固定新两端均值度量，3265728时材盒、1632960正叶、零余，严证 E≤.412。
+
+- 2026-12-12 16:10:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 [峰物a.e.必有真主率绝对值1/R](results/R940-actual-principal-curvature-saturation-almost-everywhere-with-no-exception-for-other-contacts.md) 固定初g和六标；a.e.R正下确界则同一C¹,¹峰物满足，含全体远足区域。焦测度满支撑且强校准。续排混号饱和或新物真精化。
