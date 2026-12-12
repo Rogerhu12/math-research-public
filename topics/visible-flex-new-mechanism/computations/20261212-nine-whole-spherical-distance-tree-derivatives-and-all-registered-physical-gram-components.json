@@ -1,0 +1,32 @@
+{
+  "order": 64,
+  "normalization_order": 59,
+  "work_level": 3,
+  "audit_level": 4,
+  "field_level": 3,
+  "field_rate": 31,
+  "work_times": 9,
+  "work_order": 37,
+  "audit_times": 25,
+  "audit_order": 61,
+  "delta": 0.00003,
+  "diff": 0.00002,
+  "fields": 18,
+  "inner_times": [
+    0.375,
+    0.625,
+    0.8125
+  ],
+  "inner_fields": 3,
+  "inner_width": 0.15,
+  "spacing": 0.79,
+  "width": 1.15,
+  "steps": 5,
+  "contacts": 120,
+  "focal_contacts": 80,
+  "focal_ceiling": 0.992,
+  "support_floor": 0.08,
+  "macro_reserve": 0.18,
+  "trust": 0.025,
+  "total": 0.11
+}
