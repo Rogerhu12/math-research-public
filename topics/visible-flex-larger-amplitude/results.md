@@ -43,3 +43,5 @@
 - [R2806](results/R2806-joint-physical-costs-when-the-moving-waist-is-free.md) 21 钟同一初面在线性响应中放开运动腰点并消去慢方向，最大残差 RMS 由 1.21691 降到 .67767 个 10⁻¹¹ 量级，需复算实际曲面。
 
 - [R2810](results/R2810-eleven-true-spheres-on-the-modified-common-input.md) R2798 同一运动中 .856 和 .916 也严格低于 .01 ppb。共十一张整球过关，十三钟中尚余 .735 和 .951。
+
+- [R2814](results/R2814-two-further-full-sphere-time-slabs-with-the-required-thickness.md) R2742 同伦全时厚度的已证集合扩至 [0,.01953125] 及 [.951,.972]，覆盖四个整段。
