@@ -265,18 +265,45 @@ def main():
     cloud=np.load(next(root.rglob('exhaustive-newly-matched-physical-sphere-chords.npz')))
     third=list(root.rglob('actual-three-independent-physical-labels-after-the-rerouted-chord.npz'))
     fine=cloud['fine']
-    if third:
-        rows=np.load(third[0])['results']
-        row=max(rows,key=lambda z:z[10]+.25*z[0])
-        labels=row[1:7].astype(int).reshape(2,3);weights=row[7:10]
-    else:
-        labels=cKDTree(fine).query(prior['marks'])[1].reshape(2,2)
-        weights=np.ones(2)/2
     model=bank.old.Actual(root,cfg)
     quad=bank.old.lat.loop.joint.quad
     ad,aw=quad(cfg['normalization_order']);d,w=quad(cfg['work_order'])
     sq=[prior_normalization(model,prior,t,ad,aw) for t in [0.,1.]]
     base=[prior_points(model,prior,t,fine,sq[int(t)]) for t in [0.,1.]]
+    if third:
+        from scipy.optimize import minimize
+        rows=np.load(third[0])['results']
+        number=np.unique(rows[:,1:7].astype(int))
+        dense=bank.old.lat.loop.joint.sphere(cfg['level'])[0]
+        merged=np.vstack([fine[number],dense[cKDTree(fine[number]).query(dense)[0]>1e-7]])
+        surfaces=[prior_points(model,prior,t,merged,sq[int(t)]) for t in [0.,1.]]
+        aa,bb=farthest(surfaces[0][0]);refD=np.linalg.norm(surfaces[0][0][aa]-surfaces[0][0][bb])
+        fixed=[]
+        for row in rows:
+            labels0=row[1:7].astype(int).reshape(2,3);w0=row[7:10]
+            ids=np.searchsorted(number,labels0)
+            pts=[z[0][j] for z,j in zip(surfaces,ids)]
+            def objective(v):
+                ww=np.r_[v,1-np.sum(v)]
+                return -np.min(procrustes(*pts,ww))**2
+            fit=minimize(objective,w0[:2],method='SLSQP',bounds=[(0,1),(0,1)],
+                         constraints=[dict(type='ineq',fun=lambda v:1-v.sum())],
+                         options={'ftol':2e-14,'maxiter':100})
+            best=w0.copy()
+            if fit.success and objective(fit.x)<objective(w0[:2]):
+                best=np.r_[fit.x,1-fit.x.sum()];best=np.maximum(0,best);best/=best.sum()
+            amp=np.min(procrustes(*pts,best))
+            windows=[]
+            for (x,n),j in zip(surfaces,ids):
+                pp=path_graph(x,j,refD/10);windows.append(lower_upper(x,n,j,refD/10,pp))
+            g=min(np.min(stretch*windows[1][1]-windows[0][0]),np.min(stretch*windows[0][1]-windows[1][0]))
+            score=min(amp-.3*refD,.5*(g-cfg['path_reserve']))
+            print('INDEPENDENT PRE-STEP CONTINUOUS TRIANGLE WEIGHTS AND ALL SIX DISTANCE WINDOWS',row[0],labels0,best,amp,g,score,flush=True)
+            fixed.append((score,labels0,best))
+        _,labels,weights=max(fixed,key=lambda z:z[0])
+    else:
+        labels=cKDTree(fine).query(prior['marks'])[1].reshape(2,2)
+        weights=np.ones(2)/2
     cent=[]
     for k,(x,n) in enumerate(base):
         chosen=list(labels[k])
