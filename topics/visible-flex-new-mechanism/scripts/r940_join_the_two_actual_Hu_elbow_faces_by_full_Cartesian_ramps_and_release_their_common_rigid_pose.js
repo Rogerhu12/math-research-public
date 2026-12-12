@@ -181,14 +181,14 @@ function evaluateHuCartesianFilm(base,balanced,openScrew,build,seed,t){
    }};
  }};
 }
-function checkHuRampFilm(base,balanced,openScrew,build,seed,nt=17,nv=151,ns=13,chords=true){
+function checkHuRampFilm(base,balanced,openScrew,build,seed,nt=17,nv=151,ns=13,chords=true,evaluate=evaluateHuCartesianFilm){
  const rho=.270259,g=[0],f=[0],o=[0];let amin=Infinity,pc=0;
  const compare=(row,f,...coord)=>{if(row[0]<f)row.splice(0,row.length,f,...coord);};
  const ss=Array.from({length:ns},(_,i)=>.4*(2*i/(ns-1)-1));
  const vs=Array.from({length:nv},(_,j)=>base.period*(j+.30972)/nv);
  for(const q of [0,.15,.3,.46,.5,.7,.85,seed.options.cut,1])vs.push(base.straight+base.bend*q,base.period-base.bend*q);
  for(let k=0;k<nt;k++){
-  const time=k/(nt-1),field=evaluateHuCartesianFilm(base,balanced,openScrew,build,seed,time),pts=[];
+  const time=k/(nt-1),field=evaluate(base,balanced,openScrew,build,seed,time),pts=[];
   for(const v of vs){
     const obj=field.at(v);
     for(const s of ss){
