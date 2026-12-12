@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-least-degree-of-a-cm-contact-in-a-deep-dyadic-marked-disc**](results/R2119-the-least-degree-of-a-cm-contact-in-a-deep-dyadic-marked-disc.md) 已证明。二进深三倍数且有效稳定子平凡的盘中，模四接触的最低 CM 次数由一个二元格与二进同余刻画，几乎所有标记需 p^(1/2+o(1)) 次，定次数不足
+
+已知低度 CM 接触的精确障碍，需从高次数轨道中保留单个标记的信息，或改用半轨除子 考察 p≡7 mod 8 时非分裂标记给出的两半线集及在 J₀(p) 上的局部 Kummer 类
+
 [**R2119-vanishing-of-all-the-ramified-coefficients-of-a-first-lift-zagier-representative**](results/R2119-vanishing-of-all-the-ramified-coefficients-of-a-first-lift-zagier-representative.md) 已证明。惰性一阶核可取二阶多项式代表，使全部 p 倍判别式的 CM 迹模 p² 也为零，对应 Zagier 形式模 p 在全部超奇异点消失
 
 惰性与分歧处的同一代表均已消失，仍需控制其主部或推回原 f 为零 对除以 H 后的弱形式计算所有互补权的主部阻碍，追查 Shimura 提升的平方系数
