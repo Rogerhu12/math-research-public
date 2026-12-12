@@ -121,10 +121,11 @@ class Surface:
         self.q=Profile(cfg,v)
         P=np.polynomial.Polynomial
         e=P([1,0,0,-10,15,-6]);f=P([0,1,0,-6,8,-3]);g=P([0,0,.5,-1.5,1.5,-.5])
-        spl_t=np.r_[[0.]*5,cfg["knots"],[1.]*5]
+        edge=cfg["edge_knots"]
+        spl_t=np.r_[[0.]*5,edge,[1.]*5]
         bs=BSpline(spl_t,np.eye(len(spl_t)-6)[:,[2,-3]],5)
-        def short_left(i):return (bs(v,i)[:,0]/L**i)*(cfg["knots"][1]*cfg["knots"][2]/20)
-        def short_right(i):return (bs(v,i)[:,1]/L**i)*((1.-cfg["knots"][-2])*(1.-cfg["knots"][-3])/20)
+        def short_left(i):return (bs(v,i)[:,0]/L**i)*(edge[1]*edge[2]/20)
+        def short_right(i):return (bs(v,i)[:,1]/L**i)*((1.-edge[-2])*(1.-edge[-3])/20)
         self.sigma=np.sqrt(cfg["pole_curvature"])
         spl=spline(cfg,"knots",3,3)
         n=cfg["modes"];self.d=spl.c.shape[1]*(n+1)
@@ -785,18 +786,10 @@ def interpolation(size,t):
     return V@A
 
 
-def physical_nodes(cfg,rows,pose):
-    # Evaluate the old Cartesian interpolant at every refined node,
-    # then add the difference of two true nonlinear disk maps.
-    t=.5*(1.-np.cos(np.arange(len(rows))*np.pi/(len(rows)-1)))
-    base=cfg["_coarse"];other=cfg["_zero"]
-    pre=np.stack([pose(q) for q in base])
-    shape=pre.shape[1:]
-    P=(interpolation(len(base),t)@pre.reshape(len(base),-1)).reshape(len(t),*shape)
-    P[[0,len(rows)//2,-1]]=pre[[0,len(base)//2,-1]]
-    for i,row in enumerate(rows):
-        P[i]+=pose(row)-pose(other[i])
-    return P
+def old_center(cfg,K,v,phi):
+    o=Surface(dict(cfg,**cfg["source_space"]),v,phi,0.)
+    h=len(cfg["arclength_modes"]);q=cfg["_reference"]
+    return o.direct(np.r_[K,q[h:]],q[:h]-np.array(cfg["arclength_modes"]),False)
 
 def audit_ladder(cfg,K,rows,test,collocation):
     y=np.unique(np.r_[marks(cfg,test["off"]),.000031,.99995])
@@ -807,7 +800,7 @@ def audit_ladder(cfg,K,rows,test,collocation):
     f=material_series(rows)
     tmap=interpolation(len(rows),times)
     H=[];geo=[];marks_x=[];turns=[]
-    chord=physical_nodes(cfg,rows,lambda r:oval_points(dict(cfg,arclength_modes=r[:h]),0.,np.array([0.]))[0,:1])[:,0]
+    chord=np.array([oval_points(dict(cfg,arclength_modes=r[:h]),0.,np.array([0.]))[0,0] for r in rows])
     marks_x=tmap@chord
     for row in rows:
         c=dict(cfg,arclength_modes=row[:h])
@@ -815,7 +808,7 @@ def audit_ladder(cfg,K,rows,test,collocation):
     for radial in np.array_split(y,3):
         o=Surface(cfg,radial,phi,0.)
         def pose(q):return o.direct(np.r_[K,q[h:]],q[:h]-np.array(cfg["arclength_modes"]),False)
-        all_poses=physical_nodes(cfg,rows,pose)
+        all_poses=np.stack([pose(row) for row in rows])
         tables=[]
         for r,t in enumerate(times):
             X=np.einsum("i,iakn->akn",tmap[r],all_poses)
@@ -826,7 +819,8 @@ def audit_ladder(cfg,K,rows,test,collocation):
         H.append(np.stack(tables))
         del o,all_poses
     H=np.concatenate(H,axis=1)
-    lo,hi=price_field(H[len(times)//2],H)
+    fixed=np.vstack([gram(old_center(cfg,K,v,phi)).T for v in np.array_split(y,5)])
+    lo,hi=price_field(fixed,H)
     err=np.maximum(hi-1,1-lo)
     ti,jj=np.unravel_index(err.argmax(),err.shape)
     def worst(k):
@@ -834,7 +828,7 @@ def audit_ladder(cfg,K,rows,test,collocation):
     log("HALF_TEST",collocation=collocation,times=len(times),peak=float(err[ti,jj]),
         pos=[float(times[ti]),float(y[jj//len(phi)]),float(phi[jj%len(phi)])],
         gap=float(marks_x[0]-marks_x[-1]),near_gap=float(marks_x[0]-marks_x[-2]),
-        first=float(rows[0,0]),aux_near_first=float(tmap[-2]@rows[:,0]),turn=float(min(turns)),
+        first=float(rows[0,0]),near_first=float(tmap[-2]@rows[:,0]),turn=float(min(turns)),
         focal=worst("focus"),cylinder=worst("cylindrical"),radius=worst("radius"),
         min_z=min(z["min_z"] for z in geo),min_area=min(z["area"] for z in geo))
     log("HALF_PRICE",**time_price(H,times,y,phi,cfg))
@@ -937,8 +931,8 @@ def HermiteAudit(cfg,K,rows):
     for radial in np.array_split(v,24):
         o=Surface(cfg,radial,phi,0.)
         def pose(x):return o.direct(np.r_[K,x[h:]],x[:h]-np.array(cfg["arclength_modes"]),False)
-        P=physical_nodes(cfg,rows,pose)
-        G=tuple(gram(P[d//2]))
+        P=np.stack([pose(x) for x in rows])
+        G=tuple(gram(old_center(cfg,K,radial,phi)))
         H=np.empty((8,n+1,o.nodes))
         for i,row in enumerate(T):
             F,U,V,A,B,D=np.einsum("i,iakn->akn",row,P)
@@ -1031,12 +1025,9 @@ class Frozen:
         o=Surface(cfg,v,phi,0.)
         def geometry(r):
             return o.direct(np.r_[K,r[h:]],r[:h]-np.array(cfg["arclength_modes"]),False).reshape(6,3,len(v),len(phi))
-        Y=geometry(self.fields[-1])
+        Y=old_center(cfg,K,v,phi).reshape(6,3,len(v),len(phi))
         self.G=tuple(v[None] for v in [dot(Y[1],Y[1]),dot(Y[1],Y[2]),dot(Y[2],Y[2])])
-        old=np.stack([geometry(u) for u in rows])
-        basis=interpolation(len(rows),self.parameters)
-        controls=(basis@old.reshape(len(rows),-1)).reshape(m+1,*old.shape[1:])
-        controls[[0,-1]]=old[[0,half]]
+        controls=np.stack([geometry(u) for u in self.fields])
         positions=controls.copy()
         self.live=LiveJets(cfg,phi)
         self.active=np.stack(o.active)
@@ -1305,7 +1296,7 @@ class Frozen:
         return value,J*(value/(power*cost))
 def elevate(cfg,y):
     old=cfg["source_space"]
-    assert old["knots"][:4]==cfg["knots"][:4] and old["knots"][-4:]==cfg["knots"][-4:]
+    assert old["knots"]==cfg["edge_knots"] and set(old["knots"])<=set(cfg["knots"])
     head=len(cfg["arclength_modes"])+3
     count=len(old["knots"])-2
     fields=y[:,head:].reshape(len(y),3,-1)
@@ -1317,6 +1308,7 @@ def elevate(cfg,y):
         S=BSpline(np.r_[[0.]*5,old["knots"],[1.]*5],C,5)
         for r in cfg["knots"]:
             if r not in old["knots"]:S=S.insert_knot(r)
+        assert not np.any(S.c[:3]) and not np.any(S.c[-3:])
         D=np.pad(S.c[3:-3],[(0,0),(0,0),(0,0),(0,m-n)])
         parts.append(D.transpose(1,2,0,3).reshape(len(y),3,-1))
     return np.column_stack([y[:,:head],np.concatenate(parts,axis=-1).reshape(len(y),-1)])
@@ -1328,25 +1320,26 @@ def main():
     assert hashlib.sha256(raw.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
     data=np.load(raw,allow_pickle=False)
     cfg.update(cfg["schedule"][-1])
-    y=data["rows"];K=float(data["K"]);fixed=y[len(y)//2].copy()
-    assert len(cfg['frozen'])==1
-    cfg['_coarse']=y.copy()
+    cfg["_reference"]=data["rows"][len(data["rows"])//2].copy()
+    y=elevate(cfg,data["rows"]);K=float(data["K"]);fixed=y[len(y)//2].copy()
+    v=marks(cfg,[.042,.357,.84]);phi=np.linspace(0,np.pi/2,55)
+    H=len(cfg["arclength_modes"]);old=dict(cfg,**cfg["source_space"])
+    def geometry(o,r):return o.direct(np.r_[K,r[H:]],r[:H]-np.array(cfg["arclength_modes"]),False)
+    left=Surface(old,v,phi,0.);right=Surface(cfg,v,phi,0.)
+    change=np.max(np.array([np.max(abs(geometry(left,l)-geometry(right,r)),axis=(1,2)) for l,r in zip(data["rows"],y)]),axis=0)
+    log("JET_EXTENSION",before=list(data["rows"].shape),after=list(y.shape),errors=change.tolist())
+    assert np.max(change)<2.e-7
+    del left,right
     for j,stage in enumerate(cfg["frozen"]):
         obj=Frozen(cfg,y,K,stage)
         z=np.zeros(obj.size)
-        cfg['_zero']=obj.compose(z)
-        check=np.linspace(0.,1.,301)
-        fine=.5*(1.-np.cos(np.arange(2*obj.M+1)*np.pi/(2*obj.M)))
-        est=interpolation(2*obj.M+1,check)@interpolation(len(y),fine)-interpolation(len(y),check)
-        log('CARTESIAN_LIFT',n=[len(y),2*obj.M+1],size=obj.size,defect=float(np.max(abs(est))))
-        assert np.max(abs(est))<1.e-11
         assert np.max(abs(obj.compose(z)[obj.M]-fixed))<2.e-13
         start=time.monotonic()
         def save(z,name):
             path=out/(name+".npz")
             rows=obj.compose(z)
             assert np.max(abs(rows[obj.M]-fixed))<2.e-13
-            np.savez_compressed(path,K=K,rows=rows,short=True,chain=True,ladder=True,frozen=True,chebyshev_xyz=True,stage=j,coarse=cfg['_coarse'],zero=cfg['_zero'])
+            np.savez_compressed(path,K=K,rows=rows,short=True,chain=True,ladder=True,frozen=True,chebyshev_xyz=True,stage=j,reference=cfg["_reference"])
             return hashlib.sha256(path.read_bytes()).hexdigest()
         for count,*args in stage["prices"]:
             def fun(u):return obj.price(u,*args)
