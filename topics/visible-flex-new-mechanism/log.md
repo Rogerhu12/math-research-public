@@ -378,3 +378,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 17:38:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 [半数短三次全域161](results/R940-thirty-two-of-the-new-short-cubics-certified-at-161-ppm-on-the-seventeen-pose-metric.md) 36t∈[4,9]∪[14,22]∪[27,32]，同靶32段、490170199叶零余，管≥.298648。续其余32段。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 接入四分位、短三次和替换数组并分区核验。
 
 - 2026-12-12 17:46:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[联动中面](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#moving-the-central-embedding-with-all-other-independent-poses-at-seventeen-times) 17真姿连中面同移，复价95.445→84.496 ppm、训练71.977。新靶，须补足高误差点并重查面积。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 接中央联立求解。
+
+- 2026-12-12 17:48:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双分支无隙版](results/R940-two-Lipschitz-choices-force-roundness-even-at-double-curvature-and-fat-switch-sets.md) 两个局部Lipschitz候选形算子即迫整开片同球，含双饱和、重合和无内点正面积切换。续一般可测压力。

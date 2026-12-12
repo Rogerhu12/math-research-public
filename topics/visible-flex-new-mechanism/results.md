@@ -413,3 +413,5 @@
 - R940 已证明 [整时457六网格](results/R940-two-simultaneous-displacement-bounds-and-six-meshes-for-the-108-span-motion.md) 108段同刻两证，t≈.99956336 材料>.30000000991D₀、无标>.00004250726D₀，中央无标>.0145689253D₀。续改真像。
 
 - R940 已证明 [半数短三次全域161](results/R940-thirty-two-of-the-new-short-cubics-certified-at-161-ppm-on-the-seventeen-pose-metric.md) 36t∈[4,9]∪[14,22]∪[27,32]，同靶32段、490170199叶零余，管≥.298648。续其余32段。
+
+- R940 已证明 [双分支无隙版](results/R940-two-Lipschitz-choices-force-roundness-even-at-double-curvature-and-fat-switch-sets.md) 两个局部Lipschitz候选形算子即迫整开片同球，含双饱和、重合和无内点正面积切换。续一般可测压力。
