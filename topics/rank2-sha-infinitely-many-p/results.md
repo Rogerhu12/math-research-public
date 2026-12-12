@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2337（An exact index formula on two locally soluble genus-one curves and counting the maximal defects）**。两条处处局部可解的属一曲线 $T_\xi,T_\eta$，令 $d=\operatorname{ord}\xi$，$m=\operatorname{ord}(\eta\bmod\xi)$，$m\eta=a\xi$。在 $k(T_\xi)$ 上第二条的周期为 $m$，指标恰 $m\gcd(m,d)/\gcd(m,d,a)$。最大 $p$ 进缺口为原指数赋值的一半下整，分层计数精确恢复通常可除余秩。[完整证明](results/R2337-an-exact-index-formula-on-two-locally-soluble-genus-one-curves-and-counting-the-maximal-defects.md)。
+
 - **R2336（The same exceptional primes and local periods realize every detection thickness including zero）**。同样的 $d+1$ 个外素、局部全周期、全局周期指标 $n$ 和全部局部零常数群，可用 $e+1$ 条属一盖把整个通常 $\Sha[n]$ 的拉回逐档乘 $p^h$，从指定自由槽全忠实到全零。[完整证明](results/R2336-the-same-exceptional-primes-and-local-periods-realize-every-detection-thickness-including-zero.md)。
 
 - **R2335（The physical split-prime eigencharacters and two-sided growth of the original rational weight quotient on each fixed native row）**。实际 $C,V$ 的分裂本征值是 $1/\phi_c((\pi))$。真有理比每个固定六倍进度和有限赋值单元、每个大二进窗均有大于 $\log^A X$ 和小于 $\log^{-A}X$ 的绝对值，混合矩 $\ll(\log X)^{-s(1-s)}$。[完整证明](results/R2335-the-physical-split-prime-eigencharacters-and-two-sided-growth-of-the-original-rational-weight-quotient-on-each-fixed-native-row.md)。

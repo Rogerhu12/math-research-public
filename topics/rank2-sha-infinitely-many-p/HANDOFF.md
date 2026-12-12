@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：67c54f0ac35e08d49c1b6f0cba772067eaf9c115
+最近读过的提交：d0890da68495b30621b8a5d25357eca7231d287e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,6 @@
 
 ## 新增数学结论
 
-### R2334：One of two specified genuine Selmer ray classes survives full-order marking at every split study prime
-
-严格旧方向和固定点的两条反向射线在满阶标记塔由整除字符保留评价。两个 Bockstein 读出的单素分量之差处处非零，故每个研究素数有一型保留 $p^{m-O_p(1)}$ 阶的真实 Selmer 点射线，同型在无穷多处成立。[完整证明](results/R2334-one-of-two-specified-genuine-selmer-ray-classes-survives-full-order-marking-at-every-split-study-prime.md)。
-
 ### R2335：The physical split-prime eigencharacters and two-sided growth of the original rational weight quotient on each fixed native row
 
 实际 $C,V$ 的分裂本征值是 $1/\phi_c((\pi))$。真有理比每个固定六倍进度和有限赋值单元、每个大二进窗均有大于 $\log^A X$ 和小于 $\log^{-A}X$ 的绝对值，混合矩 $\ll(\log X)^{-s(1-s)}$。[完整证明](results/R2335-the-physical-split-prime-eigencharacters-and-two-sided-growth-of-the-original-rational-weight-quotient-on-each-fixed-native-row.md)。
@@ -42,3 +38,7 @@
 ### R2336：The same exceptional primes and local periods realize every detection thickness including zero
 
 同样的 $d+1$ 个外素、局部全周期、全局周期指标 $n$ 和全部局部零常数群，可用 $e+1$ 条属一盖把整个通常 $\Sha[n]$ 的拉回逐档乘 $p^h$，从指定自由槽全忠实到全零。[完整证明](results/R2336-the-same-exceptional-primes-and-local-periods-realize-every-detection-thickness-including-zero.md)。
+
+### R2337：An exact index formula on two locally soluble genus-one curves and counting the maximal defects
+
+两条处处局部可解的属一曲线 $T_\xi,T_\eta$，令 $d=\operatorname{ord}\xi$，$m=\operatorname{ord}(\eta\bmod\xi)$，$m\eta=a\xi$。在 $k(T_\xi)$ 上第二条的周期为 $m$，指标恰 $m\gcd(m,d)/\gcd(m,d,a)$。最大 $p$ 进缺口为原指数赋值的一半下整，分层计数精确恢复通常可除余秩。[完整证明](results/R2337-an-exact-index-formula-on-two-locally-soluble-genus-one-curves-and-counting-the-maximal-defects.md)。
