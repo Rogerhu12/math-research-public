@@ -2,200 +2,32 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2602,
-      "source": "notes/2026-12-12-the-whole-study-primary-ideal-class-group-vanishes-in-a-growing-quartic-radical-field-for-density-one-primes.md",
-      "result": "results/R2602-the-whole-study-primary-ideal-class-group-vanishes-in-a-growing-quartic-radical-field-for-density-one-primes.md",
-      "title": "The whole study-primary ideal class group vanishes in a growing quartic radical field for density-one primes",
-      "summary": "密度一的 $p$，$\\mathbf Q(i,p^{1/4},q^{1/4}:q\\le c\\log\\log p)$ 及每个子域的整个 $p$ 类群全零。用非实四次反射域、相对类数公式及全导子零密度。分裂研究素数合并野分域塔后，四次标记块中 $15/16$ 的分量每层整零，其余全局非平凡分量至多两生成元。"
+      "number": 2642,
+      "source": "notes/2026-12-12-all-nonidentity-shifts-in-arbitrarily-large-cubic-radical-extensions-vanish-for-one-fixed-rank-at-least-two-fermat-curve.md",
+      "result": "results/R2642-all-nonidentity-shifts-in-arbitrarily-large-cubic-radical-extensions-vanish-for-one-fixed-rank-at-least-two-fermat-curve.md",
+      "title": "All nonidentity shifts in arbitrarily large cubic radical extensions vanish for one fixed rank-at-least-two Fermat curve",
+      "summary": "固定秩至少二 Fermat 曲线和独立三次方向。每个 $t$ 的正上密度 $p$，$C_6(p)\\times C_3^t$ 所有非平凡扭解析秩零、全 $\\mathrm{Sel}_3$ 及 $K$ 上研究主 Selmer 零。以双向三次符号编程下降矩阵。固定无限三次塔点群不增，$\\ell\\ne3$ 的通常可除部分来自底层。"
     },
     {
-      "number": 2603,
-      "source": "notes/2026-12-12-minimal-analytic-rank-for-every-primitive-second-wild-layer-at-split-and-inert-primes.md",
-      "result": "results/R2603-minimal-analytic-rank-for-every-primitive-second-wild-layer-at-split-and-inert-primes.md",
-      "title": "Minimal analytic rank for every primitive second wild layer at split and inert primes",
-      "summary": "两型充分大 $p$，任意相容驯角及导子 $p^3$ 原始阶 $p^2$ 野角，真实自对偶 CM Hecke 函数在中心皆达符号最小阶零或一。带对数截断逆引入一枚标记素数，临界角格线筛掉除至多两枚外的小素因子，并逐素幂控制重数。"
+      "number": 2643,
+      "source": "notes/2026-12-12-the-totally-positive-cyclotomic-integer-of-the-cubed-conductor-and-three-integral-correlation-moments-deciding-first-wild-nonvanishing.md",
+      "result": "results/R2643-the-totally-positive-cyclotomic-integer-of-the-cubed-conductor-and-three-integral-correlation-moments-deciding-first-wild-nonvanishing.md",
+      "title": "The totally positive cyclotomic integer of the cubed conductor and three integral correlation moments deciding first wild nonvanishing",
+      "summary": "$x=-J^2 c_\\eta c_{\\eta^{-1}}/p^3$ 为全正实圆分整数，唯一 $p$ 素整数赋值 $2\\lambda_p$，第一层消失等价于 $(2-\\zeta_p-\\zeta_p^{-1})^2\\mid x$。真有理相关 $z_j$ 同一模 $p$ 行内差全被 $p^3$ 除。所得整坐标前三个二项式矩中有非零模 $p$ 恰判原第一层非零。"
     },
     {
-      "number": 2604,
-      "source": "notes/2026-12-12-a-nonzero-central-commutator-of-two-genuine-global-point-products-at-every-large-prime.md",
-      "result": "results/R2604-a-nonzero-central-commutator-of-two-genuine-global-point-products-at-every-large-prime.md",
-      "title": "A nonzero central commutator of two genuine global point products at every large prime",
-      "summary": "两类充分大 $p$，固定 Poincaré 1-motive 及独立有理源 $P,Q$，有限函数表中同一函数在两源的真辅助 Frobenius 积，其中心交换子阶恰 $p^{e-w_p(U)-w_p(V)+2}$。源交换取逆，相等则为一。存在一对真实支撑上的带权中心同样大，尚需回到原角矩。"
+      "number": 2644,
+      "source": "notes/2026-12-12-a-nonzero-anticyclotomic-height-of-two-independent-rational-cm-points-in-every-large-ordinary-characteristic.md",
+      "result": "results/R2644-a-nonzero-anticyclotomic-height-of-two-independent-rational-cm-points-in-every-large-ordinary-characteristic.md",
+      "title": "A nonzero anticyclotomic height of two independent rational CM points in every large ordinary characteristic",
+      "summary": "旧稿已有原反圆混合高度非零。这里以明确 Ribet 对数吸收单位根连接修正，证明 $H_{\\rm ac}(P,JQ)$ 不在代数点通常阿贝尔对数、代数乘法对数和常数的代数线性包。"
     },
     {
-      "number": 2605,
-      "source": "notes/2026-12-12-the-difference-of-two-actual-trace-indices-is-the-real-norm-kernel-length-without-a-companion-row-condition.md",
-      "result": "results/R2605-the-difference-of-two-actual-trace-indices-is-the-real-norm-kernel-length-without-a-companion-row-condition.md",
-      "title": "The difference of two actual trace indices is the real norm kernel length without a companion row condition",
-      "summary": "去掉 R2601 的伴点检测。令 $j_D$ 为 $D=A,C$ 两单迹在各 CM 槽的旋转含量之和（惯性计两次）。原迹非挠当且仅当交换迹非挠且实范数核通常 Selmer 余秩为 $p-1$，此时整个核主部长度 $j_A-j_C$。在短导子族等于两套真实剩余轨道长度之差（计两槽），相等即给原通常主部零。"
-    },
-    {
-      "number": 2606,
-      "source": "notes/2026-12-12-strict-primitive-class-number-bounds-in-the-original-split-and-inert-cm-division-fields.md",
-      "result": "results/R2606-strict-primitive-class-number-bounds-in-the-original-split-and-inert-cm-division-fields.md",
-      "title": "Strict primitive class-number bounds in the original split and inert CM division fields",
-      "summary": "自然密度一集合，固定两秩二 CM 曲线实际分裂和惯性除点域的 $d\\le\\log p/(\\log\\log p)^5$ 次子域，本原 $p$ 类长严格小于 $b\\varphi(d)/2$，$b=1,2$。分裂二、三、四、六次单边群零，惯性 $p\\equiv-1\\bmod d$ 时相应槽全野层零。高斯实际双轴四次域全 $p$ 类群至多 $(\\mathbf Z/p)^3$。"
-    },
-    {
-      "number": 2607,
-      "source": "notes/2026-12-12-integral-mordell-weil-stabilization-at-the-first-ordinary-anticyclotomic-layer-and-a-gap-for-every-exterior-selmer-corank.md",
-      "result": "results/R2607-integral-mordell-weil-stabilization-at-the-first-ordinary-anticyclotomic-layer-and-a-gap-for-every-exterior-selmer-corank.md",
-      "title": "Integral Mordell–Weil stabilization at the first ordinary anticyclotomic layer and a gap for every exterior Selmer corank",
-      "summary": "充分大普通 $p$，原 $E_{225}$ 在反圆分全塔的点群等于第一层，任一素数的离散 Selmer 与通常群的最大可除部分在各有限高层相同。若第一层原轨消失，各奇辅助 $\\ell$（含 $p$）的反射域新 Selmer 余秩至少 $2(p-1)$，在 $K_1$ 上加倍，$\\ell=2$ 界折半。"
-    },
-    {
-      "number": 2608,
-      "source": "notes/2026-12-12-arbitrary-abelian-markings-and-disjoint-supporting-prime-sets-for-genuine-two-source-centers.md",
-      "result": "results/R2608-arbitrary-abelian-markings-and-disjoint-supporting-prime-sets-for-genuine-two-source-centers.md",
-      "title": "Arbitrary abelian markings and disjoint supporting prime sets for genuine two-source centers",
-      "summary": "给有限阿贝尔 $M/K$ 及固定 $s$，两型大 $p$ 的每个 $e>d$ 有 $s$ 对互不交支撑素数集，均在 $M,E[p^{2e}]$ 全裂，真实带权中心阶至少 $p^{e-d}$。另有单一 adelic 对在 $G_{K^{ab}}$ 的中心交换子同时给各 $d_p$，所有经阿贝尔塔作用的原一阶上同调类及 Taylor 系数皆消于此中心。"
-    },
-    {
-      "number": 2609,
-      "source": "notes/2026-12-12-the-exact-minimum-and-the-law-of-the-first-nonzero-single-inert-trace-on-the-original-curve.md",
-      "result": "results/R2609-the-exact-minimum-and-the-law-of-the-first-nonzero-single-inert-trace-on-the-original-curve.md",
-      "title": "The exact minimum and the law of the first nonzero single inert trace on the original curve",
-      "summary": "各充分大 $p$，$s_p=2k$。任意单惯性 $q\\equiv-1\\bmod120p$ 的真实 $E_{225}$ 迹旋转含量至少 $k-1$，达到下界的精确比例 $(1-p^{-1})(1-p^{-2k})\\prod_{i=1}^{k-1}(1-p^{-2i-1})$，有限多 $p$ 独立。取等时实范数核主部恰 $(\\mathbf Z/p)^{s_p-2}$，真实迹饱和首线在整个原 Selmer 射影空间均匀。若 $k<p$，原 $k$ 次二项式导数本身给该线，低次全零。"
-    },
-    {
-      "number": 2610,
-      "source": "notes/2026-12-12-simultaneous-nonvanishing-of-two-moving-euler-or-bernoulli-residues-and-the-full-quartic-cyclotomic-class-group.md",
-      "result": "results/R2610-simultaneous-nonvanishing-of-two-moving-euler-or-bernoulli-residues-and-the-full-quartic-cyclotomic-class-group.md",
-      "title": "Simultaneous nonvanishing of two moving Euler or Bernoulli residues and the full quartic cyclotomic class group",
-      "summary": "任意固定多二次 $H$，正密度 $p\\equiv1\\bmod16$，$H$ 与第 $p$ 圆分域的四次子域之合成全 $p$ 类群为零，$E_{(p-1)/4},E_{3(p-1)/4}$ 同时模 $p$ 非零。另有正密度 $p\\equiv5\\bmod8$ 使 $B_{(p+3)/4},B_{(3p+1)/4}$ 同时非零。真高斯双轴四次底只可能为零或混合共轭 $(\\mathbf Z/p)^2$。"
-    },
-    {
-      "number": 2611,
-      "source": "notes/2026-12-12-first-wild-vanishing-forces-every-nontrivial-angular-character-in-a-fixed-exterior-unramified-class-group.md",
-      "result": "results/R2611-first-wild-vanishing-forces-every-nontrivial-angular-character-in-a-fixed-exterior-unramified-class-group.md",
-      "title": "First wild vanishing forces every nontrivial angular character in a fixed exterior unramified class group",
-      "summary": "原一次野轨若零，固定分裂 $\\ell\\ge7$，$M=K(E[\\lambda])$，$D/K$ 为导子 $p^2$ 次数 $p$ 原环类层。$\\mathrm{Cl}_S(MD)/\\ell$ 指定 CM 角包含 $C_p$ 整个增广表示，维至少 $p-1$，可令 $2,3,5,\\ell,p$ 上所有处全分裂。充分大失败 $p$ 的相应不分歧 $\\ell$ 塔无限。"
-    },
-    {
-      "number": 2612,
-      "source": "notes/2026-12-12-the-exact-old-eisenstein-function-and-its-robert-smoothing-in-a-nonzero-two-source-center.md",
-      "result": "results/R2612-the-exact-old-eisenstein-function-and-its-robert-smoothing-in-a-nonzero-two-source-center.md",
-      "title": "The exact old Eisenstein function and its Robert smoothing in a nonzero two-source center",
-      "summary": "对 $E_{225}$ 可直接取旧 $648$ 次 $G=B(1/x^3)$ 或其原 $(11)$ 平滑，保留完整 $90$ 标记，给两源中心精确阶。用单侧差消旧极点并主化两组留数。若两源均改为固定挠点，所有大 $p$ 的真实辅助积行全消。"
-    },
-    {
-      "number": 2613,
-      "source": "notes/2026-12-12-the-entire-real-norm-kernel-at-prime-power-depth-and-the-index-of-one-original-inert-orbit.md",
-      "result": "results/R2613-the-entire-real-norm-kernel-at-prime-power-depth-and-the-index-of-one-original-inert-orbit.md",
-      "title": "The entire real norm kernel at prime power depth and the index of one original inert orbit",
-      "summary": "$p^m\\mid q+1$，$q$ 检测固定伴点，原单源迹在各非平凡角色均非零时，实 $p^m$ 次域至有理域的整范数核 $V_m$ 点秩 $p^m-1$，整个通常主部有限。单 CM 槽上真迹轨道在饱和核的指数长度，恰等于所有次大 Pfaffian 的整商长度，均为 $\\log_p|\\Sha(V_m/\\mathbf Q)[p^\\infty]|$ 的一半，无分层归一误差。"
-    },
-    {
-      "number": 2614,
-      "source": "notes/2026-12-12-a-nonatomic-euler-product-forces-strict-half-length-and-density-one-nonvanishing-in-moving-cyclotomic-packets.md",
-      "result": "results/R2614-a-nonatomic-euler-product-forces-strict-half-length-and-density-one-nonvanishing-in-moving-cyclotomic-packets.md",
-      "title": "A nonatomic Euler product forces strict half-length and density-one nonvanishing in moving cyclotomic packets",
-      "summary": "固定阶 $d\\ge3$ 与固定二次扭，奇广义 Bernoulli 轨道总 $p$ 长在同余集相对密度一处严格小于 $\\varphi(d)/2$，坏素数至 $X$ 为 $O(X/(\\log X)^{11/10-\\epsilon})$。超过半数移动指标非零，$d=3,4,6$ 全非零，任意固定多二次域与这些圆分子域合成全 $p$ 类群为零。"
-    },
-    {
-      "number": 2615,
-      "source": "notes/2026-12-12-a-single-tate-module-quotient-of-the-exterior-unramified-iwasawa-module-from-failure-on-the-original-first-wild-orbit.md",
-      "result": "results/R2615-a-single-tate-module-quotient-of-the-exterior-unramified-iwasawa-module-from-failure-on-the-original-first-wild-orbit.md",
-      "title": "A single Tate-module quotient of the exterior unramified Iwasawa module from failure on the original first wild orbit",
-      "summary": "原一次野轨若消失，每个外分裂 $\\ell$ 的同一单侧 CM 塔有处处不分歧且指定处全分裂的相容商 $T_\\lambda A\\otimes I(C_p)$，各层得 $(\\mathbf Z/\\ell^j)^{p-1}$ 指定商。外特征理想含指定位根因子，几何特征空间维数至少 $p-1$。"
-    },
-    {
-      "number": 2616,
-      "source": "notes/2026-12-12-a-bounded-sixfold-nonzero-galois-trace-of-the-actual-original-kernel-source-coefficient.md",
-      "result": "results/R2616-a-bounded-sixfold-nonzero-galois-trace-of-the-actual-original-kernel-source-coefficient.md",
-      "title": "A bounded sixfold nonzero Galois trace of the actual original-kernel source coefficient",
-      "summary": "R2612 归一中心在固定相位为非零 $a_p\\in M_p$，次数素于 $p$，普通 $O(p)$、惯性 $O(p^2)$。存在六个真实共轭的积全迹非零，赋值普通 $O(p)$、惯性 $O(p^2/\\log p)$；若有阶与三互素或奇阶的支撑，分别二重或三重即够。"
-    },
-    {
-      "number": 2617,
-      "source": "notes/2026-12-12-the-exact-minimum-at-all-real-norm-depths-and-its-slope-for-the-original-divisible-primary.md",
-      "result": "results/R2617-the-exact-minimum-at-all-real-norm-depths-and-its-slope-for-the-original-divisible-primary.md",
-      "title": "The exact minimum at all real norm depths and its slope for the original divisible primary",
-      "summary": "原 Selmer 余秩 $2u$，有限余群成对正长度 $a_i$ 升序，$s_j=\\sum_{i\\le j}a_i$。检测两固定点的惯性辅助中，实 $p^m$ 全范数核单源轨道指数长度的最小值最终恰为 $m(u-1)+\\sum_j s_j$，给出浅层精确理想公式。任意长有限层窗均有正密度同一 $q$ 同时取等。故这些真有限主部半长的最小值斜率恰为原可除余秩的一半。"
-    },
-    {
-      "number": 2618,
-      "source": "notes/2026-12-12-a-square-root-logarithmic-saving-and-whole-cyclotomic-class-groups-over-growing-multiquadratic-fields.md",
-      "result": "results/R2618-a-square-root-logarithmic-saving-and-whole-cyclotomic-class-groups-over-growing-multiquadratic-fields.md",
-      "title": "A square-root logarithmic saving and whole cyclotomic class groups over growing multiquadratic fields",
-      "summary": "固定阶 $d$、二次导子 $f\\le(\\log X)^A$，整 Bernoulli 轨道坏素数 $O(X f^{\\varphi(d)/2}(\\log\\log X)^{O_d(1)}/\\log^{3/2}X)$。相对密度一处对任意 $c<1/2$，全部 $q\\le c\\log\\log p$ 平方根与原生三、四、六次圆分子域的合成全 $p$ 类群皆零。"
-    },
-    {
-      "number": 2619,
-      "source": "notes/2026-12-12-seventh-powers-of-robert-units-and-independent-supersingular-reduction-tests-for-the-original-first-wild-orbits.md",
-      "result": "results/R2619-seventh-powers-of-robert-units-and-independent-supersingular-reduction-tests-for-the-original-first-wild-orbits.md",
-      "title": "Seventh powers of Robert units and independent supersingular reduction tests for the original first wild orbits",
-      "summary": "原第一野中心消失迫使所有指定角向 Robert 单位差在真单位群为 $\\ell$ 次幂，可取 $\\ell=7$。对惯性 $t\\equiv-1\\bmod\\ell$，同一二次剩余域检验全零精确相对密度 $\\ell^{-r_p}$，各固定有限研究窗独立。$r_p$ 为无类群角分量剩余度总和，正即原第一层非零。"
-    },
-    {
-      "number": 2620,
-      "source": "notes/2026-12-12-one-fixed-nonzero-quadratic-trace-of-the-complete-old-kernel-at-both-study-types.md",
-      "result": "results/R2620-one-fixed-nonzero-quadratic-trace-of-the-complete-old-kernel-at-both-study-types.md",
-      "title": "One fixed nonzero quadratic trace of the complete old kernel at both study types",
-      "summary": "同一固定 $M,T,2T$ 和原旧核的完整二次迹 $D\\in\\sqrt{-3}\\mathbf Q^\\times$，在普通和惯性各一正密度由真实有理源的素于 $p$ 倍实现。$4D$ 的极化给有限个本处 Frobenius 中心带号积，深度 $e>d$ 阶恰 $p^{e-d}$。仍是非平辅助角色互逆收缩。"
-    },
-    {
-      "number": 2621,
-      "source": "notes/2026-12-12-the-actual-odd-single-inert-trace-is-a-unit-times-the-entire-pfaffian-vector.md",
-      "result": "results/R2621-the-actual-odd-single-inert-trace-is-a-unit-times-the-entire-pfaffian-vector.md",
-      "title": "The actual odd single inert trace is a unit times the entire Pfaffian vector",
-      "summary": "任一 $q\\equiv-1\\bmod120p^m$ 检测 $Q$，整范数商上的原单惯性迹恰是最小横截矩阵有符号次大 Pfaffian 向量的单位倍，含所有零分支，不假设原点行或角色非零。加入独立分裂切轴后，通用交替矩阵模剩余的核由 Pfaffian 向量生成，双惯性商在余轴的精确最低次证明乘子为单位。故真迹每个分支非零恰当该处核秩一，任意商上的坐标理想亦相同。"
-    },
-    {
-      "number": 2622,
-      "source": "notes/2026-12-12-the-full-sextic-radical-class-group-and-the-mixed-characters-of-a-rank-two-eisenstein-division-field.md",
-      "result": "results/R2622-the-full-sextic-radical-class-group-and-the-mixed-characters-of-a-rank-two-eisenstein-division-field.md",
-      "title": "The full sextic radical class group and the mixed characters of a rank-two Eisenstein division field",
-      "summary": "密度一素数 $p$ 上，$\\mathbf Q(\\sqrt{-3},p^{1/6},q^{1/6}:q\\le c\\log\\log p)$ 所有中间域通常 $p$ 类群皆零（$c<1$）。固定 $E_{225}$ 双轴六次商及增长多二次域中每标记至少 $27/35$ 非平凡权为零，整个 $p$ 类群被 $p$ 杀且偶秩每标记至多八。显式射线进展使至少 $23/35$ 权沿全野塔消失，余每权至多一生成元。"
-    },
-    {
-      "number": 2623,
-      "source": "notes/2026-12-12-one-full-conductor-robert-unit-for-all-first-wild-class-lengths-and-its-sharp-height-exponent.md",
-      "result": "results/R2623-one-full-conductor-robert-unit-for-all-first-wild-class-lengths-and-its-sharp-height-exponent.md",
-      "title": "One full-conductor Robert unit for all first wild class lengths and its sharp height exponent",
-      "summary": "固定平滑 $(11)$ 的单枚完整导子 Robert 范数在每个 $\\theta\\otimes\\eta$ 分量的整除深度等于通常类群长度。用两个同源函数范数之商给 $h(u)\\ll p\\log p$，绝对常数独立于外部 $\\ell$。固定 $\\ell$ 时由原始 $L'(0)$ 及函数方程得 $h(u),h(u^P)\\ge p^{1-o(1)}$。"
-    },
-    {
-      "number": 2624,
-      "source": "notes/2026-12-12-a-pure-anticyclotomic-fixed-quadratic-trace-and-the-two-copies-in-the-dual-artin-product.md",
-      "result": "results/R2624-a-pure-anticyclotomic-fixed-quadratic-trace-and-the-two-copies-in-the-dual-artin-product.md",
-      "title": "A pure anticyclotomic fixed quadratic trace and the two copies in the dual Artin product",
-      "summary": "在 R2620 以范数一元素把固定迹限于单一纯反圆分角色轨道，非零有理标量在正密度普通处由 Frobenius 中心实现。对偶二面体乘积两个 CM 补因子非零，但含原 $L(E)$ 两份。保持同一诱导而改用别域去掉一份受行列式阻碍。"
-    },
-    {
-      "number": 2625,
-      "source": "notes/2026-12-12-one-inert-conductor-with-split-variables-realizes-every-primitive-finite-selmer-vector-at-both-study-types.md",
-      "result": "results/R2625-one-inert-conductor-with-split-variables-realizes-every-primitive-finite-selmer-vector-at-both-study-types.md",
-      "title": "One inert conductor with split variables realizes every primitive finite Selmer vector at both study types",
-      "summary": "两型充分大 $p$、任意 $m$，同一惯性 $q$ 加 $s_p(s_p+1)/2$ 个正则分裂处，一条实际单惯性点轨道的不同 $p^m$ 次循环投影在饱和核逐个实现原 $\\operatorname{Sel}_{p^m}$ 全部原始向量。每条所选轴全谱，实范数核主部恰 $(\\mathbf Z/p^m)^{s_p}$，单槽指数长度 $ms_p/2$，同一轴所有下层相容。也可预先固定检测一条原行的 $q$，在严格子群得到指数 $m(s_p-2)/2$。"
-    },
-    {
-      "number": 2626,
-      "source": "notes/2026-12-12-eight-ninths-of-growing-cubic-radical-packets-vanish-at-the-actual-study-prime-of-a-fixed-rank-two-fermat-curve.md",
-      "result": "results/R2626-eight-ninths-of-growing-cubic-radical-packets-vanish-at-the-actual-study-prime-of-a-fixed-rank-two-fermat-curve.md",
-      "title": "Eight ninths of growing cubic radical packets vanish at the actual study prime of a fixed rank-two Fermat curve",
-      "summary": "固定秩二费马曲线 $C_{65}$，密度 $1/81$ 类中相对密度一处可取无界多三次根，$N=65p^b\\prod q_i^{a_i},A=\\sum a_i$，所有 $(A,b)\\ne0$ 标记全 $\\mathrm{Sel}_3=0$、解析秩零、研究 $\\mathrm{Sel}_{p^\\infty}/K=0$。其余全 $\\mathrm{Sel}_3$ 维数恰二。整研究群与通常主部由三次根域精确下降至度九下域，单辅助时与原 $K$ 同且点群不增。"
-    },
-    {
-      "number": 2627,
-      "source": "notes/2026-12-12-unconditional-faithful-class-free-old-characters-with-any-prescribed-fixed-part-of-the-original-cm-character-at-every-first-wild-angle.md",
-      "result": "results/R2627-unconditional-faithful-class-free-old-characters-with-any-prescribed-fixed-part-of-the-original-cm-character-at-every-first-wild-angle.md",
-      "title": "Unconditional faithful class-free old characters with any prescribed fixed part of the original CM character at every first wild angle",
-      "summary": "固定普通 $p$ 与 $(d,p)=1$，在指定无限外素进程中至少 $\\ell^{1/\\varphi(d)-o(1)}$ 个忠实旧 $\\theta^j$ 在 $H_d$ 精确保留原 $\\theta$，每个非平凡第一层角的通常 $\\ell$ 类群同时为零。$d=1,2$ 近线性多，$d=6$ 可留住原六次标记。"
-    },
-    {
-      "number": 2628,
-      "source": "notes/2026-12-12-one-fixed-galois-evaluation-for-the-fine-diagonal-class-and-the-trace-free-cm-adjoint.md",
-      "result": "results/R2628-one-fixed-galois-evaluation-for-the-fine-diagonal-class-and-the-trace-free-cm-adjoint.md",
-      "title": "One fixed Galois evaluation for the fine diagonal class and the trace-free CM adjoint",
-      "summary": "无迹伴随积剥出一次原曲线，另两个迹的大 $p$ 有理 Selmer 为零。同一普通 Chebotarev 集上固定 Castella 三重形式，两个区别条件相对比例 $(1-1/d_1)(1-1/d_2)$。固定 $h\\in G_{K^{ab}}$ 使 $\\kappa_p(h)$ 非零等价原通常主群有限，二次交换子在全部此类上消失。"
-    },
-    {
-      "number": 2629,
-      "source": "notes/2026-12-12-exact-rational-weil-chatelet-kernels-of-period-degree-and-simultaneous-classes-in-one-cm-orbit.md",
-      "result": "results/R2629-exact-rational-weil-chatelet-kernels-of-period-degree-and-simultaneous-classes-in-one-cm-orbit.md",
-      "title": "Exact rational Weil–Châtelet kernels of period degree and simultaneous classes in one CM orbit",
-      "summary": "两型任意充分大 $p$，每个通常阶 $p^m$ 的类都在次数恰 $p^m$ 的实反射域上消失，整个有理 Weil–Châtelet 限制核恰为所给循环群，真点范数亦精确。同一惯性处和分裂处支撑可为任意独立组取线性独立投影，次数为各阶之积，在同一饱和 CM 轨道实现。两个类时也达到单个普通点有理轨道的次数下界。"
+      "number": 2645,
+      "source": "notes/2026-12-12-successive-exact-minima-of-divided-inert-katz-degrees-recover-the-original-residual-anticyclotomic-module.md",
+      "result": "results/R2645-successive-exact-minima-of-divided-inert-katz-degrees-recover-the-original-residual-anticyclotomic-module.md",
+      "title": "Successive exact minima of divided inert Katz degrees recover the original residual anticyclotomic module",
+      "summary": "充分大 $p\\equiv1\\bmod360$，原反圆分模 $p$ 通常复形的 Smith 指数 $b_1\\ge\\cdots\\ge b_s$ 成对。任意偶数 $t$ 惯性处的全动 Katz 公共剩余次数 $d_S$ 最小值恰 $\\sum_{i>t} b_i$，可用同一有序列表在每个偶前缀同时实现。故从真实解析次数恢复整个原剩余反圆分模。另证全有限驯群环及野轴上的整 Katz 横截行列式恒等式。"
     }
   ],
   "read_results": []
