@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：6527ef43a5c4708ef7e7b8b5f03a46b30c18b34b。
+最近读过 README 的提交：1b16f73692e03d800d54e4500446753ac3f46459。
 
 ## 近期已证明
+
+- [**R2119-opposite-inertia-on-the-two-rational-bitangent-contacts-with-and-without-two-gluing**](results/R2119-opposite-inertia-on-the-two-rational-bitangent-contacts-with-and-without-two-gluing.md) 已证明。在实际 Cartan 域分歧 q>3 且图三维簇特殊纤维不可分解时，非二粘合 p 图的唯一有理双切接触二次代数在 q 不分歧，2p 图的必分歧。并精确标出全部四条惯性不变双切中哪一条的两个接触点分别固定。用对称 theta 线丛在八个固定二挠点上的作用算出。
 
 - [**R2119-the-exact-normal-closure-of-pole-inertia-in-the-entire-torsion-field**](results/R2119-the-exact-normal-closure-of-pole-inertia-in-the-entire-torsion-field.md) 已证明。真极点 q 的 pro-p 惯性 p^a 次幂在全部分点域的正规闭包恰为纯 p 位 SL₂ 主核 U_p(s+a) 与一个纯 q 位因子的直积，s 是极点阶的 p 赋值。给出同时约束所有 q 上位分歧指数的最大正规子域。特别不能用任意其他挠层抵消浅极点在第二层的贡献。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-three-eighths-for-every-enhanced-product-by-excluding-the-entire-common-ideal-fibre**](results/R2119-three-eighths-for-every-enhanced-product-by-excluding-the-entire-common-ideal-fibre.md) 已证明。对同一非主实际域任意全部异常层证明 P≪_ε D^{3/8+ε}，整 j 时 P₀≪_ε D^{3/16+ε}。更一般地，模数超过 D^{3/8+ε} 时，多项式角特征在范数 D^{1+o(1)} 上的一个固定小分母读数不能占据 D^{1/2−o(1)} 个类。用类群整张乘法表代替逐秩排除。
 
-- [**R2119-from-short-ideal-columns-to-the-full-class-multiplication-table**](results/R2119-from-short-ideal-columns-to-the-full-class-multiplication-table.md) 已证明。证明任意范数 ≤D^β、β>1/4、数量 D^{β−o(1)} 的小理想列与全部普通类行的乘法表，在 D^{-o(1)} 密度上已有任意固定阶非零子式。以类差二阶矩选取每个平移的一对列，线性消元恢复全类群两边的稠密秩分解，继而矛盾。
-
 ## 当前缺口和工作文件
 
-这排除了用多种辅助挠点相互抵消原极点 p 主惯性的办法。仍需在不消除这些惯性的情况下控制变化大导子，或用不在分点域内的点。
+要量化何时特殊纤维不可分解，并把所得二次域分歧和无挠接触差同时约束在原曲线的导子及高度内。
 
-结合多层射影之外的全局点及三维极化在判别式处的退化，寻找独立于导子的障碍。
+证明大分歧素数的统一不可分解性，再按二元型计数较小分歧素数的例外。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
