@@ -65,3 +65,5 @@
 - [R2527](results/R2527-all-directions-have-at-most-second-order-time-contact-throughout-the-movie.md) 指定材料片全时全方向的时间零点重数至多二，607 个时间盒无未决，局部空间增益提高到 1/8。
 
 - [R2505](results/R2505-certified-noncharacteristic-saddle-annulus-through-the-material-circle-x-1-354.md) 原面全时全角 .266872–1.521047 严格负曲率且整圆非特征，腰侧和外侧有正曲率反例。
+
+- [R2252](results/R2252-two-sided-metric-certificates-on-the-entire-physical-r2200-shoulder-at-four-clocks.md) R2200 第四层四时刻整肩双边验证，末时刻 .53 至 .892138 ppb。
