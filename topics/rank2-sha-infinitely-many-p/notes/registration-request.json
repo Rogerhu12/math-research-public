@@ -2,32 +2,32 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2390,
-      "source": "notes/2026-12-12-full-symmetric-point-fields-of-prescribed-degree-and-polynomial-root-discriminant-for-every-usual-selmer-lift.md",
-      "result": "results/R2390-full-symmetric-point-fields-of-prescribed-degree-and-polynomial-root-discriminant-for-every-usual-selmer-lift.md",
-      "title": "Full symmetric point fields of prescribed degree and polynomial root discriminant for every usual Selmer lift",
-      "summary": "固定原 $\\mathbf Q/K$ 上每个通常升或单同源类均有全 $S_d$ 非挠点代表，恰度 $d=n$ 或 $n^2$，$\\log\\mathrm{rd}(D)\\le(5/2)\\log d+O_E(1)$。多标记可共取线性无交正规闭包。继续取全除点后中心与两份通常类群对偶。"
+      "number": 2394,
+      "source": "notes/2026-12-12-squarefree-relative-discriminants-for-small-symmetric-fields-splitting-the-actual-isogeny-class.md",
+      "result": "results/R2394-squarefree-relative-discriminants-for-small-symmetric-fields-splitting-the-actual-isogeny-class.md",
+      "title": "Squarefree relative discriminants for small symmetric fields splitting the actual isogeny class",
+      "summary": "固定处处良底域上，单同源 $d=n$ 或全 $[n]$ 取 $d=n^2$，每个通常升均有满 $S_d$ 点域实现 Kummer，点高与对数根判别式之和 $O(\\log d)$，相对判别式无平方因子且与 $2n$ 互素。交错正规闭包在变动二次域上处处未分歧。"
     },
     {
-      "number": 2391,
-      "source": "notes/2026-12-12-a-rank-zero-converse-produces-single-prime-toric-periods-of-exact-selmer-order-without-a-prior-successful-direction.md",
-      "result": "results/R2391-a-rank-zero-converse-produces-single-prime-toric-periods-of-exact-selmer-order-without-a-prior-successful-direction.md",
-      "title": "A rank-zero converse produces single-prime toric periods of exact Selmer order without a prior successful direction",
-      "summary": "对所有充分大 $r$ 及任意正则原始方向，$D$ 可逆当且仅当真周期赋值为 $s_r$。用 Burungale–Tian 秩零逆定理，无需先验非零。正密度单素导子取到最小值。$s_r<r-1$ 时任意正则支撑均有 $H=c_r\\det D$。"
+      "number": 2395,
+      "source": "notes/2026-12-12-the-orthogonal-of-the-discrete-tame-image-is-the-original-divisible-selmer-subgroup-at-every-optimal-depth.md",
+      "result": "results/R2395-the-orthogonal-of-the-discrete-tame-image-is-the-original-divisible-selmer-subgroup-at-every-optimal-depth.md",
+      "title": "The orthogonal of the discrete tame image is the original divisible Selmer subgroup at every optimal depth",
+      "summary": "完整循环范数核给 $S_m[r^m]$ 完美交替配对，$(\\tau S_m)^\\perp$ 恰为原可除 Selmer 的 $r^m$ 截断。深度一配对与 $D_u$ 成比例。一非零旧点落在实际像的最优素条件频率为 $(r^{s-c}-1)/(r^{s-1}-1)$，精确读出原余秩。"
     },
     {
-      "number": 2392,
-      "source": "notes/2026-12-12-exact-rational-prime-support-and-reduction-order-cost-for-detecting-every-strict-cm-class.md",
-      "result": "results/R2392-exact-rational-prime-support-and-reduction-order-cost-for-detecting-every-strict-cm-class.md",
-      "title": "Exact rational prime support and reduction-order cost for detecting every strict CM class",
-      "summary": "检测各深度单侧严格群的最少有理素数为 $\\max\\lceil d_p/2\\rceil$，约化点数乘积各 $p$ 赋值同时最小为 $m_p d_p$，$d_p=1+s_p+h_p$。单侧线性域的 Minkowski 界内的全裂地方已足够。"
+      "number": 2396,
+      "source": "notes/2026-12-12-an-unconditional-linnik-bound-at-the-optimal-support-and-an-exact-minimum-abelian-base-for-the-strict-cm-tests.md",
+      "result": "results/R2396-an-unconditional-linnik-bound-at-the-optimal-support-and-an-exact-minimum-abelian-base-for-the-strict-cm-tests.md",
+      "title": "An unconditional Linnik bound at the optimal support and an exact minimum abelian base for the strict CM tests",
+      "summary": "最少检测素数及最小点数成本下，无条件有 $\\log\\ell_j\\ll_E n_j\\sum_p(a_{jp}m_p+2)\\log p$。$n_j=\\prod(p-1)^{a_{jp}}$ 是目标 Frobenius 类相交的交换子群最低指数，未知严格类只加未分歧字符。"
     },
     {
-      "number": 2393,
-      "source": "notes/2026-12-12-a-converse-to-the-first-obstruction-test-and-simultaneous-central-nonvanishing-at-all-liftable-tame-orders.md",
-      "result": "results/R2393-a-converse-to-the-first-obstruction-test-and-simultaneous-central-nonvanishing-at-all-liftable-tame-orders.md",
-      "title": "A converse to the first obstruction test and simultaneous central nonvanishing at all liftable tame orders",
-      "summary": "对密度一研究素数，任意正则导子上可升至 $r^2$ 阶的方向，第一提升障碍可逆当且仅当真实周期赋值为 $s=\\dim\\operatorname{Sel}_r(E/\\mathbf Q)$。此时其全部任意深度正则提升的各单值同时非零，所有周期赋值均为 $s$。每个给定深度有正密度单素导子同时通过，并可指定任意可逆交替矩阵至标量。"
+      "number": 2397,
+      "source": "notes/2026-12-12-sharp-pfaffian-rigidity-for-functions-supported-on-the-singular-alternating-locus.md",
+      "result": "results/R2397-sharp-pfaffian-rigidity-for-functions-supported-on-the-singular-alternating-locus.md",
+      "title": "Sharp Pfaffian rigidity for functions supported on the singular alternating locus",
+      "summary": "在 $\\mathbf F_r$ 的 $2k$ 阶交替矩阵上，支撑于奇异集的非零函数最低约化总次数恰为 $k(r-1)$，临界次只有奇异集示性函数的倍数，允许额外自由变量。由此当 $2k<r$ 时，每个与 Pfaffian 非零集相同的 $2k$ 次齐次式必为行列式的固定倍数。"
     }
   ],
   "read_results": []
