@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：bb138d8b156807d4c0898f906c00ab7e7002b6c9。
+最近读过 README 的提交：b755fd6c6787524b8b65c720029dd2a5b29dc734。
 
 ## 近期已证明
+
+- [**R2119-prescribing-the-full-prime-to-six-depth-on-polynomially-many-levels**](results/R2119-prescribing-the-full-prime-to-six-depth-on-polynomially-many-levels.md) 已证明。每个 r≡−1 mod p−1 且模 p 为原根的辅助素数，实际精确级自由商都满足 p−1|55296 n_r。每个 s≥5 整除 p−1 的全部 s 幂惯性阶在实际支撑同时出现，无辅助满像条件。任给 A 可在 p 的固定幂以内同时取至少 p^A 级。
 
 - [**R2119-merel-lifting-and-exact-kummer-valuations-on-the-original-thirteen-lines**](results/R2119-merel-lifting-and-exact-kummer-valuations-on-the-original-thirteen-lines.md) 已证明。若 Merel 数不是模 p 的 ℓ 次幂，ℓ≥5 整除 e，则有理尖点扭点升到 13 新对偶商。在原直线差上普通 Kummer 类于 13 的赋值等于判别式单位赋值乘 h⁻¹，在 p 的赋值由其角分量和 Merel 对数显式给出，别处赋值全零模 e 的 ℓ 主部。得到实际直线域的理想类关系。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-effective-orbit-product-bounds-at-moving-auxiliary-primes**](results/R2119-effective-orbit-product-bounds-at-moving-auxiliary-primes.md) 已证明。任意充分大 r 及 p>r²，在每条有限域迹零椭圆曲线上，r 直线 Frobenius 轨道乘积生成群的阶 N 满足 log p≪r⁷log r·N^{1/d}，d=⌊cr/log r⌋。故 r 在 (log p)^δ 到两倍之间，0<δ<1/7 时 log N≫_δ r。全标记范数重数同时控制元组域次数及高度。
 
-- [**R2119-a-uniform-small-order-count-for-every-supersingular-fibre-at-thirteen**](results/R2119-a-uniform-small-order-count-for-every-supersingular-fibre-at-thirteen.md) 已证明。在 (X,2X] 中存在任一超奇异曲线使十四条直线轨道乘积的联合阶 ≤B 的素数只有 O(B³/log X) 个。每个阶 m 对应一个对数大小 O(m²) 的非零整数。故密度一的 p 上实际 13 新负号自由模数 ≥p^{1/3−o(1)}。
-
 ## 当前缺口和工作文件
 
-须同时处理 Merel 对数为非单位的主部，并把理想类约束转成对原点的排除。
+能否迫使每一惯性阶还同时含全部旋转特征，即使辅助像不是满群。
 
-用除法函数的轨道乘积和循环下降，直接处理非单位主部及真极点。
+用原直线差的循环平移值在群环中的一阶项以及惯性整多项式分离各阶。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
