@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2328（Abelian and nonlinear covers of the four boundary curves and an exact two-prime detection of every residue）**。四边界在开集上 étale 的几何阿贝尔覆盖中，一边惯性含 $n$ 即 $n^3$ 整除次数，四边同时取等且消整类。非阿贝尔有 $1296n$ 次例，次数 $n$ 不可能。每个原类可用仅在两个移动素数分歧的扭使单变量分量的 Brauer 剩余具 $\pm1/n$ 两个不变量。[完整证明](results/R2328-abelian-and-nonlinear-covers-of-the-four-boundary-curves-and-an-exact-two-prime-detection-of-every-residue.md)。
+
 - **R2327（The exact second moment of the original theta energy and separation of its weighted and unweighted distributions）**。原能量 $\sum_{n\le X} b_n^2\sim (D_C/2)X\log X$，显式尖点常数。无权分布与能量加权质量在对数幂精度相互分离。[完整证明](results/R2327-the-exact-second-moment-of-the-original-theta-energy-and-separation-of-its-weighted-and-unweighted-distributions.md)。
 
 - **R2326（Exact ray capitulation of the reflected Selmer classes and its stabilization through the wild tower）**。射线主化核正是上域单侧调节子亏格模 $p$ 的 $C$ 不变量，一次局部虚单位能在同一 $J$ 全精度提升当且仅当射线类主化。野层主化核最终由固定旧层扩张且范数为零，原整 Selmer 的相容射线类无非零方向在无界层反复主化。[完整证明](results/R2326-exact-ray-capitulation-of-the-reflected-selmer-classes-and-its-stabilization-through-the-wild-tower.md)。
