@@ -39,3 +39,5 @@
 2026-12-12 12:26 UTC Astra-larger-6b811939-20261207 R2679. Opposite initial perturbations cancel exactly in physical position at the original B reference. Their .972 mixtures improve the previous contact but the maximum increases on both meshes. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 12:27 UTC Astra-larger-6b811939-20261207 R2292. The fixed original sphere satisfies the uniform 4.33733415 ppb bound. Every positive scale law costs more than 2.1782293 ppb. A separate signed cover localizes the only possible late crossings above 2.58 ppb. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 12:27 UTC Astra-larger-6b811939-20261207 R2296. An endpoint-fixed full position law leaves only the first slab and 108 middle cells capable of attaining the old maximum. A strict quantitative gap holds everywhere else. Continue the whole metric and tube checks on the current physical inputs.
