@@ -351,3 +351,5 @@
 - R940 已证明 [五姿同靶三次严格降峰](results/R940-five-entire-spheres-at-3-65-ppm-after-a-third-strict-decrease-on-one-unchanged-metric.md) 4818156叶全过，3.20106415<E₆<3.65<4.76586511<E₅<5.38<6.66786<E₄<7.48<8.47424<E₂<9.6 ppm。管≥.298654，双宏同刻；仍需1 ppm、整时与精化。
 
 - R940 已证明 [线性约束重建整族](results/R940-a-linear-number-of-constraints-for-a-thick-material-motion-at-quadratic-strain-accuracy.md) 每姿O(h⁻²)点和约束，局部三次及√h远网保O(h²)谱、R−O(h)管。严格余C²精确族直接过。待实同靶链。
+
+- [两条新435段实物](results/R940-two-independently-shaped-physical-tori-keep-all-435-rolling-intervals-while-lowering-the-sampled-strain-on-one-conformal-metric.md)分别改全结点增益与时空143个混合系数，均严格全管、双宏。后者初径≤2.58693155、管≥.258693155，双签>.308878/.577110D₀，固定靶独网误差.318255。
