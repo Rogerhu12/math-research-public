@@ -45,3 +45,5 @@
 - [R2394](results/R2394-sharp-rms-profile-for-curvature-limited-transport.md) 在 R2390 物面波形类，固定实际斜率与曲率预算后的锐常数为 √3，正弦为 2√2。用交替抛物段的光滑化逼近最优，过渡代价受加权斜率立方的差控制。
 
 - [R2382](results/R2382-freeing-the-waist-in-paired-complete-physical-solves.md) R2246 同一第三组初面上，三层五时刻逐对放开腰标位移。标点实际可动约 1.6 微单位，峰变动均小于 .000029 ppb，45/64 仍有 .226 ppb 以上 RMS。
+
+- [R2395](results/R2395-the-two-characteristic-marginals-of-the-real-finite-wave-metric-remainder.md) 七个真时刻、两环各六点。全强度 .375 窄环两条线平均占变换后 H 平方范数 75.88% 至近 100%，终时宽环则从 4.67% 到近 100%。
