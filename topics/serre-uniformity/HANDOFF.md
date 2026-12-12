@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：3051b05c2de285fec03bf4766530bd80c2fd11c5。
+最近读过 README 的提交：0c65072a5d821461be1febae440f813c86859ffb。
 
 ## 近期已证明
+
+- [**R2119-square-root-range-for-the-actual-ternary-rankin-moment**](results/R2119-square-root-range-for-the-actual-ternary-rankin-moment.md) 已证明。任意非立方 J 在三处为局部立方时，真实三次分歧支撑 C≤p^{1/2−δ} 即保证每个阶大于六的主系有指定尖系的四次张量中心非零。允许 p 分裂或不分歧。保留径向双 Bessel 界、平移后的公共范数约束和真实零频消失。
 
 - [**R2119-short-correspondences-for-a-bounded-artin-component-and-the-original-ternary-height**](results/R2119-short-correspondences-for-a-bounded-artin-component-and-the-original-ternary-height.md) 已证明。短整 Hecke 对应的高度界可用于任意有界阶的实际 Artin 商。在原三挠非平凡划分商上，若此前的 C≤p^{1/6−δ}、J 在三处局部立方且 p 处赋值非三倍，则 h(J)≪_ε p^{2+ε}。不限制 Cartan 域。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-rank-one-isogeny-denominator-quotient-at-the-joint-three-and-eight-marking**](results/R2119-a-rank-one-isogeny-denominator-quotient-at-the-joint-three-and-eight-marking.md) 已证明。若 J 是有理立方而原曲线有八阶非裂标记，则表示实际原点的固定曲线 Y²=X³+8 有秩恰一。它到 Y²=X³−216 的三同源使横坐标平方根分母之比恰为 |Z|^P，原 J 的分母是该比的 24 次幂，且 h(J)=48ĥ(Q)+O(1)。给出完整二下降及素数逐个的赋值。
 
-- [**R2119-a-dyadic-normalizer-at-eight-and-the-original-pole-equation**](results/R2119-a-dyadic-normalizer-at-eight-and-the-original-pole-equation.md) 已证明。在八阶非裂标记上保留任意有理分母，分母必为 z^{8P}，z 的素因子均为 ±1 mod8。每个大异常 Cartan 域的奇分歧只在 1,3 mod8，二处惰性。若有一个大异常素数为 1 mod3，则同一参数给出两个原始 (2,6,P) 方程之一。
-
 ## 当前缺口和工作文件
 
-一个指定型中的一项秩零只给近二次高度，还须增加匹配系统数或给更强的算术高度下界。
+分析范围仍受 C/√p 控制。要把这个范围转成原点高度，须排清局部和 CM 例外，并考虑三处根数为负时的补充标记。
 
-对 Eisenstein 整数 Poisson 和保留径向 Bessel 衰减与平移频率的公共范数约束，去掉在 p 处分歧的需要。
+在真实标记上应用改进的一阶矩，核对二处符号切换和三处野分歧。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。各素数塔在阿贝尔闭包上已完全分离，指数已归为实际非裂深度乘积的欧拉函数公式。须排除该乘积无界，尤其是单个大素数的情形。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本次断线期间的五项结论已逐项远程快进提交，现已恢复部分克隆并同步。
