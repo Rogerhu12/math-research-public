@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2692（Ordinary residually Eisenstein definite parents of the original curve with a nonzero reference and exact Katz content）**。充分大 $p\equiv1\bmod360$，惯性 $s\equiv-1\bmod p^a$，构造剩余 $1\oplus\varepsilon_K$ 的普通权二父形式，定四元判别式为 $s$，同族有尖点二面体权一端。任意有限分裂角族在每个充分深单侧扭 $\xi$ 上同一参照中心非零，Katz 值赋值 $1/\varphi(p^a)+\lambda_\chi/\varphi(\operatorname{ord}\xi)$。[完整证明](results/R2692-ordinary-residually-eisenstein-definite-parents-of-the-original-curve-with-a-nonzero-reference-and-exact-katz-content.md)。
+
 - **R2691（A double-logarithmic mean height for the complete angular lift by exact harmonic weight cancellation）**。原 $Z_q^2$ 和 $E_9$ 完整范一抬升在每个正相对密度回避族有 $\mathbf E h(W_q)\le8\,\mathbf E B_q\log\log X+O(X)$。水平带覆盖去除大筛幂损，伴随因子同 harmonic 权抵消，可用 $O(X)$ 代价回收 $X/\log^8 X$ 以下分裂素。[完整证明](results/R2691-a-double-logarithmic-mean-height-for-the-complete-angular-lift-by-exact-harmonic-weight-cancellation.md)。
 
 - **R2690（A density-one prime conductor supports a growing number of distinct successful study primes）**。最小控制群在行列式核上完满，仅简单商 $\operatorname{PSL}_2(\mathbf F_p)$，各 $p$ 在有限圆分底上独立。对密度一的 $q\le X$，$\log_3 X\le p\le(\log_2 X)^{1/9}$ 的所有 $p\mid q-1$ 都有点、逆极限旗标和全首型非退化，个数渐近 $\log_4 X$，所有级真实主群结论同时成立。仅取两真点则范围扩大到 $(\log X)^{1/40}$，个数渐近 $\log_3 X$。[完整证明](results/R2690-a-density-one-prime-conductor-supports-a-growing-number-of-distinct-successful-study-primes.md)。
