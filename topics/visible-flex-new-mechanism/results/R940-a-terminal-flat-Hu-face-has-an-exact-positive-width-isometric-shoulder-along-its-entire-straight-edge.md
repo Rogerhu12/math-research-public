@@ -41,3 +41,31 @@ For the actual Hu data, \(a(0)=k\binom{15}{8}/(.28 L_0^8)\), \(L_0=.12\pi\). The
  .31\sum_{j=0}^6\frac{\binom{2j}{j}}{4^j(1+5j/2)}>.40278550>.4 .
 \]
 Thus this symmetric trace stays strictly positive on the entire edge with room at each end. Its largest leading coefficient is approximately 834.505507. A positive affine trace with slopes of magnitude \(\alpha\) would require a maximum greater than \(.8\alpha\), approximately 2153.5626.
+
+### Independent analytic heights on the two longitudinal boundaries
+
+For the positive symmetric trace just constructed, each of the two endpoint height functions can be prescribed independently. In outward arclength \(v\), choose any two real analytic germs \(b_\pm(v)\) with \(b_\pm(0)=f_0(\pm L)\). There is a strictly positive width over the whole edge on which an exact isometric shoulder satisfies
+\[
+ H(-L,v)=v^{m+1}b_-(v),\qquad H(L,v)=v^{m+1}b_+(v).
+\]
+The full plane two-jet on the edge is preserved. These conditions fix the normal-coordinate heights of the two side curves. Their in-plane coordinates and longitudinal derivatives are outputs of the construction.
+
+Here is a proof with a uniform estimate in the transverse Taylor degree. Use the Darboux equation above multiplied by \(B\), with every term on the left. For perturbations of the trace \(f_0(s)\), the terms whose coefficients have transverse degree zero act diagonally on \(y(s)v^n\) by
+\[
+ L_n y=m(m+1)f_0y''-2(m+1)(m+n+1)f_0' y'
+             +(m+n)(m+n+1)f_0''y.
+\]
+The first integral of the centered trace gives \(f_0''=-p\alpha^2 f_0^{p-1}/(2F^p)\). On the closed edge, both \(f_0\) and \(-f_0''\) have strictly positive lower bounds. Write \(k=n+1\). For continuous real \(S\) and two endpoint values \(b_\pm\), the scalar Dirichlet problem \(L_n y=S\) has a unique solution. The maximum principle proves uniqueness and bounds \(k^2\|y\|_\infty\) by a constant times \(\|S\|_\infty+k^2\max|b_\pm|\). Existence follows by shooting the second-order linear equation, since a zero shooting determinant would give a nonzero homogeneous Dirichlet solution.
+
+For every point select a one-sided interval of length \(c/k\) inside the edge that contains the point, with \(0<c\le L\) fixed. At some point of the interval the mean-value theorem gives \(|y'|\le2k\|y\|_\infty/c\). Propagate the equation for \(y'\) from this point. Its coefficient has magnitude at most \(Ck\), its forcing at most \(C(\|S\|_\infty+k^2\|y\|_\infty)\), and the integrating factor on this short interval is bounded in both directions. Substitution back in the equation gives
+\[
+ k^2\|y\|_\infty+k\|y'\|_\infty+\|y''\|_\infty
+ \le C\big(\|S\|_\infty+k^2\max|b_\pm|\big)
+\]
+with one constant for every \(n\).
+
+Seek \(f=f_0+\sum_{n\ge1}y_n(s)v^n\). Give this last series the norm \(X_\rho\) obtained by multiplying the left side of the estimate by \(\rho^n\) and summing over \(n\ge1\). For the equation use the norm \(Y_\rho=\sum\rho^n\|S_n\|_\infty\). The latter space with constants included is a multiplication algebra. The operators \(E^2,E\partial_s,\partial_s^2\) and their lower derivatives map \(X_\rho\) boundedly into that algebra with bounds independent of small \(\rho\). The diagonal Dirichlet inverse just proved is uniformly bounded from equation and endpoint data to \(X_\rho\), with the endpoint norm \(\sum\rho^n k^2\max|b_{\pm,n}|\).
+
+The residual of \(f_0\) has zero constant coefficient by the trace equation and is \(O(\rho)\) in \(Y_\rho\). The terms linear in the perturbation left after subtracting \(L_n\) all have a scalar coefficient vanishing at \(v=0\), so their operator norm is \(O(\rho)\). Here \(m\ge2\), \(J'(v)=O(v^{2m+1})\), and all coefficients are analytic from the right. The remaining polynomial terms are quadratic with a uniformly bounded bilinear norm. The prescribed endpoint series after subtraction of the constants have norm tending to zero as \(\rho\downarrow0\). Apply the diagonal Dirichlet inverse to the negative residual and the endpoint data. For small \(\rho>0\) the resulting map takes a small ball of \(X_\rho\) into itself and is a strict contraction. This gives a convergent solution simultaneously on the entire closed longitudinal interval, with the two exact endpoint traces.
+
+The series is real on the real rectangle. On smaller transverse disks it permits arbitrary \(v\)-differentiation with \(C^2\) dependence on \(s\). Since the denominator \(B\) stays positive after shrinking the disk, the solved equation for \(f_{ss}\) then gives further longitudinal derivatives by differentiation on successively smaller disks. Development of \(g-dH^2\) and the common plane matching proceed as above. This construction applies to the actual convex-averaged Hu shoulder with \(m=4,L=.4,F=.31\alpha\). At this terminal time the two side profiles can therefore carry different analytic fifth-and-higher order height data, with their fifth-order coefficients fixed by the chosen trace. A continuous compact family of endpoint germs uniformly bounded on a common complex disk admits one common smaller width by the same contraction.
