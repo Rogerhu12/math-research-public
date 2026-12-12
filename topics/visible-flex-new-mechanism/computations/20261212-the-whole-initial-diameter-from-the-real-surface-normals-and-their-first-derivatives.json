@@ -1,0 +1,6 @@
+{
+  "start": 5,
+  "max_depth": 10,
+  "rounds": 16,
+  "diameter_goal": "7.128"
+}
