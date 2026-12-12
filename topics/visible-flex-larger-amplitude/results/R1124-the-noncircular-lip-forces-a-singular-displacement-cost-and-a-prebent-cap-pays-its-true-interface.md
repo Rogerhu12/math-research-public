@@ -14,10 +14,10 @@ Near the *old* R1121 lower horizontal face rim use the planar orthogonal project
 with signed planar distance $r>0$ outside the original face. There is a genuine one-to-one tubular chart of the planar boundary for this fixed small width. On the lip sufficiently close to its horizontal tangent the reference is a graph in these Cartesian coordinates $F^0=(X,z_f+z(r))$. Height is measured into the body, so $z=0$ for $r\le0,\ z'(r)>0,\ z''(r)>0$ for small $r>0$. This follows from the actual unmodified R1105 convex meridian turn in the lower cup of R1121: its true terminal tangent is horizontal, its neighboring curvature comes from the positive terminal part of the convolved radial clock, and the .228 exterior parallel preserves this sign. We use the positive-support compact kernel up to its actual endpoint, so there is no fictitious plateau between the face and this first rising part. The horizontal projection is regular near that endpoint even though the *axial* coordinate would not be regular. All finite derivatives of the original smooth compact rounding vanish at the planar interface. The formula does not replace the original noncircular angular coordinate by circular material arclength.
 
 Write any competing spatial field in the same original material coordinates as $F=F^0+V,\ V=(U_1,U_2,W)$, separating the physical vertical displacement $W$. Put $E=g_F-g^0$ in the fixed planar Cartesian chart, and use
-\[
- {\cal C}E=\partial_{22}E_{11}+\partial_{11}E_{22}
-                                      -2\partial_{12}E_{12}.
-\]
+$$
+{\cal C}E=\partial_{22}E_{11}+\partial_{11}E_{22}
+-2\partial_{12}E_{12}.
+$$
 The full Gram identity reads \(E=2\operatorname{sym} DU+
        dz\otimes dW+dW\otimes dz+\sum_{i=1}^3 dV_i\otimes dV_i\).
 Its exact scalar consequence is
@@ -50,10 +50,10 @@ $(\operatorname{cof}D^2z):D^2 W_1=0$ for the vertical component $W_1$ of $Z$. In
 This uses only positivity of $z''$ in the adjacent small collar, including arbitrarily flat positive onset. On the initially flat face itself a first tangent of any differentiable exact family has $\det D^2W_1=0$. For example differentiate the *second form* to first order: the base is planar, so $b_\tau/\tau$ tends, up to orientation sign, to $D^2W_1$, and its determinant vanishes for every phase at zero intrinsic curvature. For a two-dimensional symmetric matrix of determinant zero, vanishing of its quadratic form on the tangent implies it kills the tangent. Hence $D^2W_1\,t=0$ all along the boundary, and $\nabla W_1$ is a single constant vector there. This is the real noncircular version of the flat-floor mechanism also found for the separate circular R1116 input in R1123.
 
 For the specific R1121 hard disk take one peripheral cap with chord normal coordinate $x$, its smooth strictly increasing bend angle $\vartheta(x)$ on $x>0$, and vertical displacement $W=\int_0^x\sin(\tau\vartheta(v))dv$. There is a compact open rim subarc avoiding the vertices and its far chord-parallel tangency, where $x>0,\ |dx/ds|>0,\ \vartheta'(x)>0$. On this arc
-\[
+$$
           D_X^2W(t,t)=\tau\vartheta'(x)\cos(\tau\vartheta(x))
-                                        (t\cdot n_j)^2 .
-\]
+(t\cdot n_j)^2 .
+$$
 Choose a smooth nonnegative nonzero angular test $\psi$ supported there. For all sufficiently small positive $\tau$ this gives
 \[
  \int\psi(\theta)\{W_r(0,\theta)+\partial_\theta(W_\theta(0,\theta)/R)\}
@@ -63,11 +63,11 @@ Choose a smooth nonnegative nonzero angular test $\psi$ supported there. For all
 Thus (3) really fails for this prescribed hard rim, independently of the upper reset solution.
 
 There is a stronger conclusion without differentiating in phase. Let $M=\|V\|_{C^2}$ on a fixed planar-coordinate neighborhood of this test arc across the lip, in the frame fixed by the old lower polygon grip. All coordinate coefficients there are smooth and bounded. Choose a fixed smooth bump $\chi(v/r)$, equal to one for $|v|\le r/2$, zero for $|v|\ge r$, nonincreasing on $v>0$, where $0<r<r_0$ is a freely chosen physical distance. Set
-\[
- B_r=\int_0^r \chi(v/r)z''(v)\,dv
-   =\int_0^r[-\partial_v\chi(v/r)]z'(v)\,dv
-   \ge z'(r/2)>0 .
-\]
+$$
+B_r=\int_0^r \chi(v/r)z''(v)\,dv
+=\int_0^r[-\partial_v\chi(v/r)]z'(v)\,dv
+\ge z'(r/2)>0 .
+$$
 Test (2) against $\psi(\theta)\chi(v/r)$. On the first radial term integration by parts compares the resulting average of $W_r(v)$ with $B_r W_r(0)$ at cost $C B_r M r$. On the angular part integrate twice in $\theta$ before comparing depths. The test obtained is $\partial_\theta[\psi'/(R+v)]$; its difference from the $v=0$ test is $O(v)$ in the sup norm. The $C^0$ differences of $W(v)$ from $W(0)$ are at most $C M v$. Hence this comparison also costs $C B_r M r$, without taking a third derivative of $V$. Both main terms vanish on the original floor side $v<0$ since $z'=z''=0$. The three displacement determinants have absolute value $\le C M^2$ and cost at most $C r M^2$ before dividing by $B_r$. For relative Gram error at most $\varepsilon$, the Cartesian entries of $E$ have sup norm $\le C\varepsilon$ in the test neighborhood. In (1) place both derivatives on the fixed angular and rescaled radial tests; their Cartesian second derivative has $L^1$ norm at most $C/r$ by the smooth signed-distance chart, so the distributional error costs at most $C\varepsilon/r$. The test is compactly supported on both sides, with no unsupplied derivative of the error tensor on the marked edge. Combining with (4) yields
 \[
         c_0\tau\le C\left[Mr+\frac{M^2r}{z'(r/2)}
@@ -107,9 +107,9 @@ With vertical normal chosen towards the body, the second form of (6) is diagonal
 For example $X'_\lambda X_\lambda''=(1-\lambda^2)P'P''$ gives the first. The actual outward sign is their negative. All metric eigenvalues and coordinate speeds are uniformly bounded on the disk for $1\le\lambda\le2$, and at least one physical normal curvature has a positive absolute lower bound on the new rim uniformly over this full interval, since at least one of $P'',Q''$ equals the fixed $\gamma$. This is a rank-one or rank-two physical terminal interface from the beginning, not a claim of strict positive Gaussian curvature at the rank-one portions. At a boundary tangent parallel to a kernel direction the angular second form can still be zero, but (6) already solves an open two-dimensional collar there with its actual two-jets.
 
 The true compatibility check uses the new initial $Z_0=P+Q$. The vertical first variation is $P-Q$; hence
-\[
-       (\operatorname{cof}D^2Z_0):D^2(P-Q)=Q''P''-P''Q''=0
-\]
+$$
+(\operatorname{cof}D^2Z_0):D^2(P-Q)=Q''P''-P''Q''=0
+$$
 everywhere. For finite $\lambda$, $W=(\lambda-1)P+(\lambda^{-1}-1)Q$; each horizontal displacement has Hessian determinant zero, and the vertical determinant is $(\lambda-1)(\lambda^{-1}-1)P''Q''$. It cancels $(\lambda+\lambda^{-1}-2)P''Q''$ from the linear cofactor exactly. In particular the construction pays (1) and all the unsimplified Gram equations, and its spatial $C^2$ change is $O(\tau)$ even through the full rim. For instance on an $x$-active, $y$-flat portion the nonzero principal curvature changes from its initial value by the factor $\lambda/X_\lambda'>1$, so the finite range is genuinely nonrigid.
 
 ## 4. Coupling these actual endpoints to the retained whole sphere

@@ -6,10 +6,10 @@ The two coarse runs of the continuous whole-sphere joint metric design are conti
 
 For a proposed coefficient change write $\delta F$ for its induced physical displacement, including its first spatial derivatives. The new limiter on the training grid is
 $$
- q=\max\left\{1,\,
-   {\sup|\delta F|\over .15},\,
-   {\sup\sqrt{\operatorname{tr}(g_{\rm ref}^{-1}
-                      (d\delta F)^\top d\delta F)}\over .25}
+q=\max\left\{1,\,
+{\sup|\delta F|\over .15},\,
+{\sup\sqrt{\operatorname{tr}(g_{\rm ref}^{-1}
+(d\delta F)^\top d\delta F)}\over .25}
        \right\},\qquad \delta v\longmapsto\delta v/q .
 $$
 Here $g_{\rm ref}$ is the unchanged positive reference metric used in the joint solve. This is a step-selection device on the stated grid. It supplies no all-space or all-time certification. The analytic metric, principal-curvature, support and radius derivatives and the banded Gauss–Newton solve are the same as in the original joint run. The merit acceptance test is evaluated again on the new actual positions.
@@ -24,10 +24,10 @@ Thus the old cap of 1.8 on unscaled coefficients seriously suppressed admissible
 
 The validation uses 49 cosine-spaced times, 160 angles, seven points per meridian cell and 44 additional tail levels from 8.54 to 14.98. Every metric error below is measured against the actual initial metric of the returned movie. The columns are
 $$
- \sup {|E_t-E_0|\over E_0},\qquad
- \sup {|F_t-F_0|\over\sqrt{E_0G_0}},\qquad
- \sup {|G_t-G_0|\over G_0},\qquad
- \sup\max(|\kappa_1|,|\kappa_2|).
+\sup{|E_t-E_0|\over E_0},\qquad
+\sup{|F_t-F_0|\over\sqrt{E_0G_0}},\qquad
+\sup{|G_t-G_0|\over G_0},\qquad
+\sup\max(|\kappa_1|,|\kappa_2|).
 $$
 The validation nodes are independent of the training nodes. These remain sampled readings. The exact central two-jet extension and polar tails are those of R1814.
 

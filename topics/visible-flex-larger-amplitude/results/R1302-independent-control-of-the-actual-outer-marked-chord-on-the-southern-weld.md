@@ -47,8 +47,8 @@ It is invertible because $C\ne0$. The material curve and frame at the reference 
 
 Subtract an ambient rotation about $O$ so that the integral of the inverse fundamental matrix times $(t,r,c)$ is zero. This leaves $u$ and the marked chord variation unchanged. Applying the mean-zero primitive in $\ell$ to the conjugated ODE now gives
 $$
-   \|(t,r,c)\|_{H^{-s}}\le C_s\big(\|u\|_{H^{-s}}
-                                      +\|u_y\|_{H^{-1-s}}\big).
+\|(t,r,c)\|_{H^{-s}}\le C_s\big(\|u\|_{H^{-s}}
++\|u_y\|_{H^{-1-s}}\big).
 $$
 This uses only that the remaining source in (3) has smooth coefficients multiplying $u,u_\ell,u_y$. The first two rows then improve $t,r$ to $H^{1-s}$ with the same right-hand side, together with the low estimate just obtained. Since $s<1/2$, (2) implies $t,r=o(1)$ uniformly. In particular, with this harmless rotation normalization,
 $$

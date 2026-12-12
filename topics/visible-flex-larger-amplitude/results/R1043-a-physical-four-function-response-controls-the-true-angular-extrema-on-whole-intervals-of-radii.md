@@ -39,11 +39,11 @@ Let $h_i$ be four desired variations of the actual extremal values, flat at $c$,
                                                                             \tag{4}
 \]
 where $P_r$ differentiates its coefficients, and
-\[
- U_{i,4}=-2A_i^2\ell_{1,i},\qquad
- U_{i,3}=-2A_i^2(3\ell_{1,\psi}+\ell_0)_i
-                     -2(AA_\psi)_i\ell_{1,i}.
-\]
+$$
+U_{i,4}=-2A_i^2\ell_{1,i},\qquad
+U_{i,3}=-2A_i^2(3\ell_{1,\psi}+\ell_0)_i
+-2(AA_\psi)_i\ell_{1,i}.
+$$
 The final term is zero on these actual curves; the formula indicates its origin. Equation (4) uses the complete third and fourth angular jets of one actual scalar $z$. At the reference, taking the normal with body components $(-v e(\psi),1)/\sqrt{1+v^2}$, one gets $b=rv/\sqrt{1+v^2}$ and $c_1=v_\psi/\sqrt{1+v^2}$. At the maxima $b\ne0$. At the minima $\ell_1=0$, but $3\ell_{1,\psi}+\ell_0=-2v_\psi/r^2\ne0$. Compactness of $I$ gives
 \[
           \min_{i,r\in I} (U_{i,3}^2+U_{i,4}^2)^{1/2}>0.               \tag{5}
@@ -51,11 +51,11 @@ The final term is zero on these actual curves; the formula indicates its origin.
 Half this positive bound works throughout a fixed neighborhood. In particular a zero of the actual transverse normal curvature at a minimum costs no division by that curvature.
 
 Use four disjoint periodic bump charts centered at the true $q_i$. On the $i$-th use
-\[
- B_i(r,\psi)=\frac{\chi(\psi-q_i)}
-                    {U_{i,3}^2+U_{i,4}^2}
+$$
+B_i(r,\psi)=\frac{\chi(\psi-q_i)}
+{U_{i,3}^2+U_{i,4}^2}
        \left[U_{i,3}(\psi-q_i)^3/3!+U_{i,4}(\psi-q_i)^4/4!\right],
-\]
+$$
 using the local angular difference and a fixed cutoff identically one near zero. Take
 \[
  z=\sum_i B_i(h_i'-S_i y),\qquad

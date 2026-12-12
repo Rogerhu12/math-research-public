@@ -130,11 +130,11 @@ For verification write the three components of $\gamma$ as
 The latitude curvature density is
 $(k_t/2-f_q+f k_q/(2k))/\sqrt{ek-f^2}$.
 Substitution cancels both $\rho_{tq}$ terms; the remaining numerator is
-\[
- \frac R{\rho^2}
- \left[R'+R\rho_t\left(\frac{\rho_{qq}}{R^2-\rho_q^2}
-                         -\frac1\rho\right)\right],
-\]
+$$
+\frac R{\rho^2}
+\left[R'+R\rho_t\left(\frac{\rho_{qq}}{R^2-\rho_q^2}
+-\frac1\rho\right)\right],
+$$
 which proves (20). In particular no $R''$, $\rho_{tt}$, or derivative of a sampled second form occurs in this integral.
 
 Gauss–Bonnet on a thin annulus, with its two opposite boundary normals, gives
@@ -149,15 +149,15 @@ Choose $S(a)=-J(a)$ at the initial port and set $S'=\int\mu\,dq$. At a genuine m
 Thus $J+S=0$ enforces the exact **spherical-area-weighted** mean of $K_\gamma-1$, or equivalently the displayed weighted mean of $E$. It is not the unweighted mean of $E$.
 
 Since $d$ is independent of $R'$, define functions of $t,R$ alone:
-\[
- \begin{aligned}
- \mathcal A(t,R)&=\int\frac{dq}{A\sqrt d}>0,\\
- \mathcal B(t,R)&=\int
-   \frac{R\rho_t}{A\sqrt d}
+$$
+\begin{aligned}
+\mathcal A(t,R)&=\int\frac{dq}{A\sqrt d}>0,\\
+\mathcal B(t,R)&=\int
+\frac{R\rho_t}{A\sqrt d}
      \left(\frac{\rho_{qq}}{R^2-\rho_q^2}-\frac1\rho\right)dq,\\
- \mathcal V(t,R)&=\int\frac{AR\sqrt d}{\rho^2}\,dq .
- \end{aligned}
-\]
+\mathcal V(t,R)&=\int\frac{AR\sqrt d}{\rho^2}\,dq .
+\end{aligned}
+$$
 The exact mean equation is the explicit first-order system
 \[
  \boxed{\quad R'=\frac{-S-\mathcal B(t,R)}{\mathcal A(t,R)},

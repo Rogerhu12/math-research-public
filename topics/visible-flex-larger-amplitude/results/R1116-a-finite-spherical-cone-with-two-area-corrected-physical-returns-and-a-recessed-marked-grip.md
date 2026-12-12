@@ -22,11 +22,11 @@ The left side is strictly increasing in each positive semiaxis and tends to 1 as
 All subsequent $V$'s in reverse order only increase this bound at the fixed $U=1.76$. The direct $U<2$ bound, sufficient for curvature, follows already by the $V=0$ limit $4R\arctan(U/R)$ for the spherical perimeter.
 
 Reparametrize by the arclength $s$ of $C$, from $w=0$, period $2\pi$. Let $T=C_s$ and $N$ be the unit outer conormal in the sphere. Then
-\[
- n_s=T/2,\qquad N_s=k T,\qquad
- k=\frac{UV |(2,U\cos w,V\sin w)|^3}
- {[(UV)^2+4(V^2\cos^2w+U^2\sin^2w)]^{3/2}} .
-\]
+$$
+n_s=T/2,\qquad N_s=k T,\qquad
+k=\frac{UV |(2,U\cos w,V\sin w)|^3}
+{[(UV)^2+4(V^2\cos^2w+U^2\sin^2w)]^{3/2}}.
+$$
 The last expression interpolates monotonically between $U/V^2$ and $V/U^2$; in particular $.14\le k<6.38$. Both Bishop axes are periodic. At the initial circle $\beta_0=\pi/6,\ k_0=\sqrt3/2$, where $\beta$ denotes polar angle. The minimum polar angle at later phases is at least $\beta_m=\arctan(.56/2)$, and the maximum is at most $\arctan(1.76/2)$. The current marked cone is
 \[
                     F(p,s)=p n(s),\qquad 1.98\le p\le2.02 .               \tag{2}
@@ -74,10 +74,10 @@ Here the meridian integral runs over all wall pieces from the associated true ma
 At zero controls $0<C_o<5.49$ and $0<C_i<.12$. For the outer case use $P<2.242,\lambda_o<2.335$, and the positive part of $\int q\,dl$ is less than $.095\cdot .147$. For the inner case $\lambda_i<.512$; on a straight of length greater than 1.14 the value of $q$ is $-.13$, and $q\le0$ on this entire cap wall. Its total negative integral has magnitude less than $.13(1.98-.60+.06+.16)<.21$. Thus the zero-control deficits at a varied phase are at most $5.49(.302)$ and $.12(.302)$, respectively, and are nonnegative.
 
 For all $0\le d_o\le .16$, $\partial_{d_o}\mathcal A_o>11.15$. Here are bounds for the true derivative. The straight radial extension contributes $\pi(2.085+d_o)$. Translating the entire $S$-turn contributes $.162\pi$. Its integral of $q$ does not change. Translating the primary fillet, including its moving terminal parameter, contributes at least $\pi(.09\pi/2-.004)>.43$ to $\pi\int p\,dl$, since $|\tau'_o|\le .09/P^2$. Its moving endpoint increases the $-G\int q\,dl$ term. The uncut spherical face gives at least $2\lambda_o\lambda_o'(2\pi-G-\pi\sin\tau_o)>1.87$; the other term involving $\tau_o'<0$ is also positive. The removed polar disk has decreasing area as $\lambda_o$ grows, by writing its area as
-\[
- 2\pi z_c^2(\lambda_o/(\lambda_o-\rho))^2/
-       [1+\sqrt{1-z_c^2/(\lambda_o-\rho)^2}] .
-\]
+$$
+2\pi z_c^2(\lambda_o/(\lambda_o-\rho))^2/
+[1+\sqrt{1-z_c^2/(\lambda_o-\rho)^2}].
+$$
 The dish shaft area increases at rate $2\pi z_w x_c'>2.06$, and the moving upper limit of the dish elbow area $2\pi\rho\int_{-\pi/2}^{\phi_e}(z_c+\rho\sin v)\,dv$ can lose less than .03. These estimates give the stated derivative with room.
 
 For $0\le d_i\le .07$, extension of the shifted inner straight adds $\pi P_i+.13G>2.35$. The translated final fillet can lose at most $\pi\rho(\pi/2+.08)<.47$; its extra end arclength as $P_i$ decreases has positive area. The decrease of the sphere radius costs less than $2(.512)(2\pi-G_0\cos(.08)+\pi\sin(.08))<1.16$; decreasing $\tau_i<0$ enlarges its angular domain. Thus $\partial_{d_i}\mathcal A_i>.70$. These strict bounds persist with lower bounds 11.1 and .69 after the fixed small smoothing. The same is true with the given conservative upper bounds for $C_\pm$. On each cap (4) and monotonicity now give a unique nonnegative smooth scalar root taking its area to $\mathcal A_\pm(0,G_0)$, with
@@ -108,10 +108,10 @@ Until the main outer fillet starts $p\ge2.02,\ q\le0$. On that fillet $p>2.24,\ 
 A path returning to this rim before it reaches $T_h$ dominates the length of its model on the hemisphere, with latitude $bl$ and lifted longitude $a_+bs$, radius $1/b$. Clamp the lifted angle to the first signed antipode if its total displacement exceeds $\pi$ in the model, decreasing the length. Its cost is at least $\min(a_+d,\pi/b)$. A visit to $T_h$ costs at least $\pi/b$ on the round trip. Every actual same-rim chord is at most $a_+d$, and all chords of either rim together are less than $\pi/b$: their terminal polar angles are at most $\arctan(.88)$, and the largest chord in this sector with radii in $[1.98,2.02]$ is bounded by $2(2.02)\sin(\arctan(.88))<2.671<\pi/b$. For unequal radii compare the two equal-radius extremes and the mixed pair using the cosine law (at this largest aperture its cosine is less than .14). Thus both caps cover every returning excursion. A path between any two rim points decomposes into these excursions and pieces in the exact core. Replace each excursion by its actual current Euclidean chord and use the triangle inequality. For infinitely many components apply the same argument with summable lengths, passing to the continuous endpoints; equivalently the Euclidean-valued path on the closed set of visits to the core extends linearly on each excursion with no increase in total length. No use of one preferred meridian or no-winding restriction enters.
 
 Every path from either rim to any grip point must cross the entire outer collar, its sphere up to the recess, and then reach $x=x_d$. The last excursion from the outer rim suffices if it enters other charts earlier. Rotational initial meridian arclength is 1-Lipschitz there. Its cost exceeds
-\[
+$$
  .065+.162+.09(\pi/2)+\lambda_o(\pi/6-\tau_o-\phi_e)
-                         +(\lambda_o\cos\phi_e-1.40)>1.78 .
-\]
++(\lambda_o\cos\phi_e-1.40)>1.78 .
+$$
 For example at zero controls $\lambda_o>2.33,\tau_o<.041,\phi_e<.20$. The angular interval term alone exceeds .65; the axial drop exceeds .88. For a grip point with transverse radius $z<.232$, the squared true chord from any varied rim is at most
 \[
  P^2+1.40^2+.232^2-2P(1.40)\cos\beta+2P(.232)\sin\beta ,

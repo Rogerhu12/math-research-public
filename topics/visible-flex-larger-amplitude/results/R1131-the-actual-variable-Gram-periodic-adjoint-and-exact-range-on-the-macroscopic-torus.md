@@ -69,10 +69,10 @@ Thus $e,g,d$ are the variations of the actual entries $E,G,m$. Define the actual
  \end{split}                                                       \tag{1.4}
 \]
 Direct differentiation of the two by two inverse gives
-\[
- \delta(aX+bY)
-       =aV_x+bV_y+D_Ee+D_Gg+D_md.
-\]
+$$
+\delta(aX+bY)
+=aV_x+bV_y+D_Ee+D_Gg+D_md.
+$$
 Indeed, differentiating the linear system in (1.1) first gives
 \[
  \binom{\delta a}{\delta b}
@@ -109,12 +109,12 @@ There are two exact differential identities:
         Y\cdot{\cal L}V=\partial_x(Y\cdot V_y).                    \tag{1.7}
 \]
 To prove them without a cancellation assumption, let ${\cal R}(F,\sigma)$ be the left side of (1.1) minus its right side, including the tangential and normal vectors. For every nearby immersion,
-\[
- F_x\cdot{\cal R}
-       ={1\over2}\partial_y(|F_x|^2-E_*),\qquad
- F_y\cdot{\cal R}
-       ={1\over2}\partial_x(|F_y|^2-G_*).
-\]
+$$
+F_x\cdot{\cal R}
+={1\over2}\partial_y(|F_x|^2-E_*),\qquad
+F_y\cdot{\cal R}
+={1\over2}\partial_x(|F_y|^2-G_*).
+$$
 These follow from the defining Gram system, not from an imposed value of the current Gram matrix. Differentiate at ${\cal R}(F_0,\sigma_*)=0$, and note $X\cdot N=Y\cdot N=0$. This gives (1.7).
 
 Therefore solutions of (1.5) with zero diagonal variations on the entering diagonal have $e=g=0$ throughout the complete cut. Every characteristic through the cut meets that entering diagonal in the periodic lift. This statement includes the whole width $0\le y-x\le2\pi$. It does not assert that $d=0$.
@@ -147,10 +147,10 @@ Choose an open control region $\Omega$ whose closure is contained in the interio
 A specified moving entrance is treated by the affine construction in §5, rather than being silently set to zero.
 
 For completeness, a bound on the actual forward solution follows directly. Let $p=V_r,q=V_s$ and
-\[
- {\cal E}(r)={1\over2}\int_{\mathbb S^1_T}
-                (|p|^2+|q|^2+|V|^2)\,ds .
-\]
+$$
+{\cal E}(r)={1\over2}\int_{\mathbb S^1_T}
+(|p|^2+|q|^2+|V|^2)\,ds .
+$$
 The derivatives $p\cdot q_s+q\cdot p_s$ integrate to zero by the longitudinal period. Thus, with $f=-2hC$,
 \[
  {\cal E}'\le
@@ -204,15 +204,15 @@ Let the periodic adjoint state $(\xi,\zeta)$ solve backwards
 The natural state is $H^{-1}\oplus L^2$; in particular $\zeta\in L^2(D)$. These equations have the standard weak interpretation supplied by the dual of the bounded wave evolution in (2.5). This can also be constructed by smooth approximation of $\eta,\alpha,\beta$, with the dual energy bound. The derivative $(\eta S)_s$ belongs to $H^{-1}$, so (3.1) imposes no extra derivative on $\eta$.
 
 Here is the complete identity, including its signs and terminal terms. Pair the forward state $(V,p)$ with $(\xi,\zeta)$. For smooth fields, periodic integration by parts in $s$ gives
-\[
- \begin{split}
- {d\over dr}\int(\xi\cdot V+\zeta\cdot p)\,ds
- &=\langle \xi_r+\zeta_{ss}+(B^t\zeta)_s,V\rangle\\
- &\quad+\langle \xi+\zeta_r-A^t\zeta,p\rangle
-                       +\int\zeta\cdot f\,ds\\
- &=-\int\eta\,{\cal D}V\,ds+\int\zeta\cdot f\,ds .
- \end{split}
-\]
+$$
+\begin{split}
+{d\over dr}\int(\xi\cdot V+\zeta\cdot p)\,ds
+&=\langle \xi_r+\zeta_{ss}+(B^t\zeta)_s,V\rangle\\
+&\quad+\langle \xi+\zeta_r-A^t\zeta,p\rangle
++\int\zeta\cdot f\,ds\\
+&=-\int\eta\,{\cal D}V\,ds+\int\zeta\cdot f\,ds .
+\end{split}
+$$
 The second equality uses $\int(\eta S)_s\cdot V=-\int\eta S\cdot V_s$. Integrate from 0 to $W$, use (2.4), and extend by density to the weak spaces. The result is
 \[
  \int_D\eta\,{\cal D}V
@@ -249,10 +249,10 @@ Equations (3.4)–(3.5) are useful for classical calculations. Equation (3.1), n
 ## 4. Exact linear range and the distinction from a dense range
 
 Let $y=(y_m,y_0,y_1)\in{\cal Y}$ be a proposed mixed correction and complete terminal correction. Its dual pairing with $z$ is
-\[
- \langle y,z\rangle
-       =\int_D y_m\eta+\langle\alpha,y_0\rangle+\int y_1\cdot\beta .
-\]
+$$
+\langle y,z\rangle
+=\int_D y_m\eta+\langle\alpha,y_0\rangle+\int y_1\cdot\beta .
+$$
 There are two different, precise criteria.
 
 First, $y$ belongs to the closure of ${\rm Ran}{\cal A}$ if and only if
@@ -440,14 +440,14 @@ If a new physical field has the same two diagonal entries and mixed entry $m_0+d
 \]
 The eigenvalues of
 $g_0^{-1/2}(g_F-g_0)g_0^{-1/2}$ are the generalized eigenvalues. Their determinant equation is
-\[
-             (EG-m_0^2)\lambda^2+2m_0d\,\lambda-d^2=0.
-\]
+$$
+(EG-m_0^2)\lambda^2+2m_0d\,\lambda-d^2=0.
+$$
 Equivalently, using the two vectors with components $(\sqrt G,\pm\sqrt E)$, the eigenvalues are
-\[
-                  {d\over\sqrt{EG}+m_0},\qquad
-                 -{d\over\sqrt{EG}-m_0}.
-\]
+$$
+{d\over\sqrt{EG}+m_0},\qquad
+-{d\over\sqrt{EG}-m_0}.
+$$
 Both denominators are positive. Consequently the exact full operator norm is
 \[
        \left\|g_0^{-1/2}(g_F-g_0)g_0^{-1/2}\right\|_{\rm op}

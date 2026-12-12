@@ -38,8 +38,8 @@ On the high disk rim use $z\ge4.19$ and $p_{\rm belt}\le2.0402/1.52$ instead. Th
 
 Fix a material annular coordinate $0\le l\le L$, with $l=0$ at the upper belt. Continue the outer hard map by $Y=w+l$. Near the other end continue the upper disk by $r(L)=R$, $dr/dl=-1/\sqrt{1-k_0r^2}$. The material angles have their actual hard registrations at both ends. On sufficiently narrow full collars the preceding azimuth inverses exist, the supports are positive, and the corresponding slopes $p(l,\vartheta)$ have positive $p_l$ at fixed azimuth. Indeed for $F=r_h(\cos\vartheta,\sin\vartheta,p)$,
 $$
- F\cdot(F_q\times F_l)=r_h^3(\vartheta_qp_l\vert_q-\vartheta_l p_q)
-                       =r_h^3\vartheta_q\,p_l\vert_{\vartheta}.
+F\cdot(F_q\times F_l)=r_h^3(\vartheta_qp_l\vert_q-\vartheta_l p_q)
+=r_h^3\vartheta_q\,p_l\vert_{\vartheta}.
 $$
 The disk uses inward $l$, so that the displayed cross product has the upward orientation. For the belt it has the outward orientation already verified.
 
@@ -57,9 +57,9 @@ For the material azimuth, compress $l$ in the outer hard formula to $\epsilon\ta
 
 Use the same extended hard maps now at **fixed world azimuth**, and take the logarithms of their *Euclidean distances to the origin*. Interpolate the logarithms with the same weight to define $\log\rho(l,\vartheta)$. Finally set
 $$
- F(l,q)=\frac{\rho(l,\vartheta(l,q))}
-             {\sqrt{1+p(l,\vartheta(l,q))^2}}\,
-        (\cos\vartheta(l,q),\sin\vartheta(l,q),p(l,\vartheta(l,q))) .
+F(l,q)=\frac{\rho(l,\vartheta(l,q))}
+{\sqrt{1+p(l,\vartheta(l,q))^2}}\,
+(\cos\vartheta(l,q),\sin\vartheta(l,q),p(l,\vartheta(l,q))).
 $$
 The boundary identities in fixed world angle, followed by the two-jet angular composition, give all six material position jets, including the mixed derivative. At fixed $\vartheta$ the slope traverses the full interval between the distinct two hard boundaries exactly once. Thus this is an embedded positive radial graph. The belt's own slopes increase across its width by the same support identity; the hard polar disks cover the remaining directional caps. Joining both annuli by $J$ gives exactly one radial graph over the whole direction sphere, with a fixed material registration and strong spatial-$C^2$ dependence on time. The half turn of the upper annulus is inherited because each azimuth lift commutes with that turn and all the fixed-angle scalar data have period $\pi$.
 

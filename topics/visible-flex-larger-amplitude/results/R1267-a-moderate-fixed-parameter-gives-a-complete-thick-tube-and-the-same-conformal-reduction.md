@@ -19,11 +19,11 @@ $$
 $$
 Let
 $$
- J_B=\int_0^{\pi/2}\frac{du}{\sqrt{\sin^2u+B^2\cos^2u}},
- \qquad k=\frac{\pi}{2J_B},
- \qquad
- \alpha(u)=\frac{k}{2}\int_{\pi/2}^{u}
-       \frac{dw}{\sqrt{\sin^2w+B^2\cos^2w}} .
+J_B=\int_0^{\pi/2}\frac{du}{\sqrt{\sin^2u+B^2\cos^2u}},
+\qquad k=\frac{\pi}{2J_B},
+\qquad
+\alpha(u)=\frac{k}{2}\int_{\pi/2}^{u}
+       \frac{dw}{\sqrt{\sin^2w+B^2\cos^2w}}.
 $$
 Define
 $$
@@ -131,8 +131,8 @@ This estimate uses the integral of the heading weighted by $\sin u$. The heading
 
 The centered edge coordinate has a particularly small error. For $0\le u\le\pi/2$,
 $$
- x_B(u)-x_*(u)
-   =-\frac12\int_u^{\pi/2} f(w)\,dw .
+x_B(u)-x_*(u)
+=-\frac12\int_u^{\pi/2}f(w)\,dw .
 $$
 Any subinterval integral of $f$ has positive and negative parts bounded by $P$ and $L_0$. Thus
 $$
@@ -275,7 +275,7 @@ for every phase. In particular the reach exceeds one tenth of either the initial
 
 For the material displacement take the same eight actual labels
 $$
-                 (q_j,0),(q_j,\pi),\qquad q_j=j\pi/2,\quad0\le j<4 .
+(q_j,0),(q_j,\pi),\qquad q_j=j\pi/2,\quad0\le j<4 .
 $$
 Their two-point averages are the true center points $\Gamma_t(q_j)$, regardless of the Bishop frame. The four initial horizontal points form a quarter-rotation orbit and their alternating sum is zero. Their initial vertical heights also have zero alternating sum. The terminal alternating center average has vertical absolute value
 $$
@@ -283,8 +283,8 @@ $$
 $$
 One may check these claims directly from the global height primitive
 $$
- a\left[\frac12\sin(2\theta-t)
-       +\frac e{12}\sin(6\theta-t)+\frac e4\sin(2\theta+t)\right].
+a\left[\frac12\sin(2\theta-t)
++\frac e{12}\sin(6\theta-t)+\frac e4\sin(2\theta+t)\right].
 $$
 At $q_j$ one has $\theta_j=j\pi/2$. The displayed values are zero at $t=0$ and alternate as $-a(1-e/3)(-1)^j/2$ at $t=\pi/2$. Additive constants cancel in the alternating sum.
 
@@ -296,10 +296,10 @@ For example $a>1-B^2>.99998$ and $1-e/3>.99996$ suffice. This is larger than $.2
 
 The positive shape displacement also survives this change of $B$. The center bending integral is
 $$
- \int|\Gamma_t''|^2\,dq
- =\int_0^{2\pi}\frac{k^2+4\Phi(2\theta-t)}
-                         {1+e\cos4\theta}\,d\theta,\qquad
- \Phi(z)=\frac{a^2\sin^2z}{1-a^2\cos^2z}.
+\int|\Gamma_t''|^2\,dq
+=\int_0^{2\pi}\frac{k^2+4\Phi(2\theta-t)}
+{1+e\cos4\theta}\,d\theta,\qquad
+\Phi(z)=\frac{a^2\sin^2z}{1-a^2\cos^2z}.
 $$
 For every $0<B<1$, $\Phi$ decreases strictly with $\cos^2z$. Hence the difference
 $\Phi(2\theta)-\Phi(2\theta-\pi/2)$ has sign
@@ -327,7 +327,7 @@ $$
 The trial $x=q$ and the exact angular average of $1/h$ give $C<1.14r$. The longitudinal part of the minimizing energy is at least $r$ by Cauchy--Schwarz and $\langle h\rangle=1$. Hence
 $$
                        \left\langle x_v^2/r^2\right\rangle
-                           <.14/.534<.263 .
+<.14/.534<.263 .
 $$
 Differentiating the minimized energy, as in R1262, gives
 $$

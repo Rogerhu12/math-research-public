@@ -23,11 +23,11 @@ Fix $1\le\Lambda\le12$ and let $\lambda=1+(\Lambda-1)\sin^2 t$. Put $C=A-\sqrt{A
 The denominator and numerator are strictly positive for the full parameter range on the disk $r\le R$. The first R796 interpolation factor equals one on the left end because $p\ge0$. Also $\cos(v/\lambda)\ge\cos v$, so $Y\ge C-\lambda(A-\sqrt{A^2-r^2})\ge-11C>-.103$. This implies $p+Y>-.15$ and the second interpolation factor also equals one. Thus the bare end is exactly $(X,p+Y,W)$. At $\lambda=1$, $X=x,\ Y=h,\ W=z$.
 
 Set $u=\arcsin(z/A)$. The image $(X,Y,W)$ is a surface of revolution of radius $A\lambda\cos u$, azimuth $v/\lambda$, meridional arclength coordinate $Au$, and axial derivative $dW/du=A\sqrt{1-\lambda^2\sin^2u}$. Its metric is $A^2(du^2+\cos^2u\,dv^2)$, exactly the metric of $(x,h,z)$. This proves isometry on the whole disk and the full .006 collar at every phase. For a common normal sign the absolute principal curvatures there are
-\[
- \frac{\sqrt{1-\lambda^2\sin^2u}}{A\lambda\cos u},
- \qquad
- \frac{\lambda\cos u}{A\sqrt{1-\lambda^2\sin^2u}} .
-\]
+$$
+\frac{\sqrt{1-\lambda^2\sin^2u}}{A\lambda\cos u},
+\qquad
+\frac{\lambda\cos u}{A\sqrt{1-\lambda^2\sin^2u}}.
+$$
 They have the same sign. The square root exceeds .856 because $12R/A=.516$. Both principal magnitudes exceed .0071. In particular, on the circle $r=r_*$, $g_{ee}=(r_*/R)^2>.37$ and $|\mathrm{II}_{ee}|>.0026$, uniformly in $e,\lambda$.
 
 ## Periodic Cauchy continuation on a common positive width
@@ -40,12 +40,12 @@ Use $y=l-b$ toward the real roll. The last piece at $0\le y<m$ extends analytica
 In particular $p'=0,d'=1,p''=d''=0$ at the join, and $p'(l-y)>0$ for sufficiently small $y>0$. The original graph and its collar have equal position, first and second derivatives there. Their induced metric and its first derivatives agree at the join. The limiting Gauss curvature from the roll equals the cap curvature $1/A^2$ by the Gauss equation for the initial immersion, whose second jets agree. Computing $K$ on the interior uses the actual analytic roll metric $g$.
 
 Orient the cap by the continuous unit normal of its $(e,y)$ frame. Let $L,M,N$ denote the signed second form in that coordinate order, and use index $1=e,\ 2=y$. On the circle prescribe the cap's signed $L$ and $M$, its full position, and both actual first derivatives. The equal boundary metrics identify these first derivatives with an adapted initial frame. The noncharacteristic bound permits the analytic system
-\[
- N=\frac{M^2+K\det g}{L},\quad
- L_y=M_e+\Gamma^p_{12}h_{p1}-\Gamma^p_{11}h_{p2},\quad
- M_y=N_e+\Gamma^p_{22}h_{1p}-\Gamma^p_{12}h_{p2},
- \qquad (h_{11},h_{12},h_{22})=(L,M,N).
-\]
+$$
+N=\frac{M^2+K\det g}{L},\quad
+L_y=M_e+\Gamma^p_{12}h_{p1}-\Gamma^p_{11}h_{p2},\quad
+M_y=N_e+\Gamma^p_{22}h_{1p}-\Gamma^p_{12}h_{p2},
+\qquad(h_{11},h_{12},h_{22})=(L,M,N).
+$$
 Repeated $p$ is summed over $1,2$. Cauchy–Kowalevski gives the analytic local solution. In the second evolution equation differentiate the displayed algebraic formula for $N$ in $e$, which leaves an analytic right-hand side in the unknowns and their first $e$-derivatives. The same normal makes the resulting $N$ on the join equal to the cap's $N$ because the boundary $K,\det g$ agree. Reversing the normal changes the signs of all three second-form coefficients together.
 
 For uniformity, all the analytic functions on the last roll piece and all the cap data admit local complex extensions near each real pair $(e,\lambda)$. The square-root arguments, metric determinant and $L$ stay away from zero on smaller neighborhoods. Apply the analytic theorem with $\lambda$ as an additional tangential parameter with no parameter derivative on the right. Shrink the tangential neighborhoods so that each carries an interval of $y$ of positive uniform width. Compactness of the real boundary circle times $[1,12]$ supplies a finite subcover. Uniqueness of analytic germs on overlaps glues the solutions, after shrinking the common width if needed. Translation by $2\pi R$ preserves these data and coefficients, hence the solution on the lifted strip is periodic. The phase and maximum stretch occur through $\lambda$ and the already prescribed head motion.
@@ -65,12 +65,12 @@ Use $(\theta,y)$ with $\theta$ of period $2\pi$, and in this section use $L=\mat
  Q=K\det g=\frac{r H_y(r_yH_{yy}-H_y r_{yy})}{E}.
 \]
 The evolution reduces to
-\[
- N=(M^2+Q)/L,\quad
- L_y=M_\theta+(r_y/r)L+(rr_y/E)N,\qquad
- M_y=-(N/L)L_\theta+(2M/L)M_\theta+
-       (E_y/(2E)-r_y/r)M .
-\]
+$$
+N=(M^2+Q)/L,\quad
+L_y=M_\theta+(r_y/r)L+(rr_y/E)N,\qquad
+M_y=-(N/L)L_\theta+(2M/L)M_\theta+
+(E_y/(2E)-r_y/r)M .
+$$
 In particular $Q_\theta=0$.
 
 All bounds in the next two paragraphs are absolute values on complex disks or strips. For $|y|\le10^{-5}$, the displayed terminal polynomial gives $|\pi/2-\beta|<10^{-8}$, $|\partial_y(\pi/2-\beta)|<.00011$ by $|y/m|\le.01$. Since $r_y=\cos(\pi/2-\beta)$ and $p_y=-\sin(\pi/2-\beta)$,
@@ -141,10 +141,10 @@ These are one-sided analytic expansions. Thus the square bracket in the precedin
  -4\gamma(A^2-r_*^2)s^3/r_*+O(s^4).
 \]
 Fix a rim angle with $z_*=r_*\sin\theta\ne0$ and $\lambda>1$. At that angle $w w' z_*^3 k_*\ne0$. Write ${\cal D}_{r,\theta}$ for the same determinant expression in polar material coordinates. It equals $r^2{\cal D}_{x,z}$. The coefficient $B(\theta)$ of $s^3$ in ${\cal D}_{r,\theta}(W)$ is therefore nonzero, explicitly the product of
-\[
- \frac{r_*^2 w_* w'_* z_*^3 k_*}{D_* A^2r_*}
- \quad\hbox{and}\quad -\frac{4\gamma(A^2-r_*^2)}{r_*}.
-\]
+$$
+\frac{r_*^2 w_*w'_*z_*^3 k_*}{D_*A^2r_*}
+\quad\hbox{and}\quad-\frac{4\gamma(A^2-r_*^2)}{r_*}.
+$$
 At the rim $T=(\nabla_g^2 W)_{\theta\theta}\ne0$. Indeed it equals $(\nu\cdot e_Z)\mathrm{II}_{\theta\theta}$; the latter signed normal-curvature factor is uniformly definite and the surface-of-revolution normal has axial component of absolute value $\lambda|\sin u|=\lambda|z_*|/A$.
 
 Let $f$ be the analytic height on the continued strip and expand $f-W$ in $s$. Its constant and linear coefficients vanish by Cauchy matching. On any arc with $z_*\ne0$, if the coefficients of orders below $n$ vanish, the term $a_n(\theta)s^n$, $n\ge2$, changes ${\cal D}_{r,\theta}$ at order $s^{n-2}$ by $n(n-1)T a_n$. In fact the radial-radial Hessian is the only second derivative reaching this order; first derivatives and derivatives involving $\theta$ have at least one additional power. Products between two perturbation terms in the determinant are higher order as well. The coefficients at $n=2,3,4$ vanish successively. At $n=5$, $a_5=-B/(20T)\ne0$. Thus at every such angle the exact height agrees with $W$ through fourth transverse order and has a compulsory, nonzero fifth-order departure. The factorization remains valid on the equatorial generators $z=0$; this particular nonvanishing conclusion uses $z_*\ne0$.
@@ -158,10 +158,10 @@ Let $S_\lambda(r,\theta)=(X,p_*+Y,W)$ be the analytic continuation of the spindl
  (E_Y\cdot\nu_0)\frac{C_0}{C_\lambda}\,\nu_\lambda .
 \]
 In this combination flipping either of the normal conventions has no effect. The vector formula holds on the equatorial generators as well. In the common head frame the exact continuation satisfies
-\[
- F_c(r,\theta)=S_\lambda(r,\theta)
-                    +(p(b(r))-p_*)U_\lambda(\theta)+O(s^6).
-\]
+$$
+F_c(r,\theta)=S_\lambda(r,\theta)
++(p(b(r))-p_*)U_\lambda(\theta)+O(s^6).
+$$
 The remainder here is analytic on the turning side and uniform on the compact parameter set on a sufficiently small common neighborhood.
 
 To verify this without a scalar height division, consider adding $s^n V(\theta)$, $n\ge2$, to an expansion whose lower coefficients have already been fixed. The $rr,r\theta$ coefficients of its induced metric change at order $s^{n-1}$ by $2n\langle V,S_{\lambda,r}\rangle,\ n\langle V,S_{\lambda,\theta}\rangle$. Its extrinsic Gauss curvature changes at order $s^{n-2}$ by
@@ -177,11 +177,11 @@ In particular there is an explicit first corrected trial independent of the unkn
 ## No continuous ambient rigid symmetry of the adjoining exact annulus
 
 The metric itself distinguishes the real latitude on the turning side. For the initial radial graph its Gauss curvature is
-\[
- K(r)=\frac{H'H''}{r(1+H'^2)^2}
- =\frac1{A^2}
-   -\frac{4\gamma h'(r_*)}{r_*(1+h'(r_*)^2)^2}s^3+O(s^4).
-\]
+$$
+K(r)=\frac{H'H''}{r(1+H'^2)^2}
+=\frac1{A^2}
+-\frac{4\gamma h'(r_*)}{r_*(1+h'(r_*)^2)^2}s^3+O(s^4).
+$$
 Since $h'(r_*)<0$, one-sided analyticity gives $K'(r)>0$ on some full annulus $0<s<d$. Suppose an ambient Euclidean Killing field were tangent throughout such a periodic isometric annulus continued from this cap at $\lambda>1$. Its restriction is an intrinsic Killing field. Preservation of $K$ forces its radial component to vanish, so it is $q(r,\theta)\partial_\theta$. In the material metric $(1+H'^2)dr^2+r^2d\theta^2$, the $\theta\theta$ and $r\theta$ Killing equations force $q_\theta=q_r=0$. If $q=0$, the ambient field vanishes on an immersed two-dimensional patch and is identically zero. Otherwise its orbits traverse each complete latitude in a period $2\pi/|q|$. A Euclidean translation and a screw motion with nonzero pitch cannot have a nonconstant periodic orbit. A pure rotation has each orbit in a plane orthogonal to its fixed axis. By continuity the same generator traverses the prescribed rim as one such orbit.
 
 Four points of that rim exclude this possibility. In the rigid head frame their coordinates are

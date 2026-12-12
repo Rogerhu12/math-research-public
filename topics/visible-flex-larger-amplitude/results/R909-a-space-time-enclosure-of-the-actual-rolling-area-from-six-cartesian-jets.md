@@ -24,11 +24,11 @@ For a smooth pair of fields fix the source path and vary only the initial target
 \tag{1}
 \]
 They are the homogeneous target-state variation of the rolling equations of R900. For any constant $\lambda>0$ and $Z=(\zeta,b/\lambda)$, differentiating $|Z|^2$ gives
-\[
-  \big| (|Z|^2)' \big|
-    =2\big|a(\lambda-K_h/\lambda)\langle\zeta,J_h PT_0\rangle(b/\lambda)\big|
+$$
+\big|(|Z|^2)' \big|
+=2\big|a(\lambda-K_h/\lambda)\langle\zeta,J_h PT_0\rangle(b/\lambda)\big|
     \le a|\lambda-K_h/\lambda|\,|Z|^2.
-\]
+$$
 Thus the norm of the intrinsic derivative between any two ends of the path is at most
 \[
           E=\exp\{\tfrac12La_* (\lambda+K_*/\lambda)\},\qquad
@@ -43,18 +43,18 @@ For explicit chart constants fix $U,H,\beta>0$ such that, at every material poin
         |F_x\times F_q|\ge\beta.
 \]
 Bounds for each Cartesian vector are Euclidean. Let
-\[
- \ell=\beta/U,\quad \sigma=\beta/(\sqrt2 U),\quad
- O=\sqrt2 H/\ell,\quad D_* = U^2 .
-\]
+$$
+\ell=\beta/U,\quad \sigma=\beta/(\sqrt2 U),\quad
+O=\sqrt2 H/\ell,\quad D_*=U^2 .
+$$
 For either physical metric its radial speed, angular speed and transverse length are at least $\ell$; the least coordinate singular value of $dF$ is at least $\sigma$. One can always use $a_*=U,\ K_*=2H^2/\beta^2$; sharper certified actual bounds are advantageous. With $T=F_x/|F_x|$ at that physical point and $n=(F_x\times F_q)/|F_x\times F_q|$, the connection form is $\omega_i=F_{xi}\cdot(n\times T)/|F_x|$. Hence $|\omega_i|\le H/\ell,\ |\omega|_{\rm flat}\le O$ for the entire one-form. In this paragraph the last norm means the full pair of coordinate components.
 
 Write the full state as $(y,\theta)$ on a lift, with $\theta$ the angle of $PT_0$ in the target's adapted frame. In a variation of initial target state with fixed source and metrics the scalar in (1) is
 $b=\delta\theta+\omega_h(\delta y)$. Conversely, $\delta\theta=b-\omega_h(\delta y)$. The factors converting the Euclidean coordinate norm to the intrinsic scaled norm and back are bounded respectively by
-\[
-  C_{\rm in}=\sqrt2 U+(1+O)/\lambda,\qquad
-  C_{\rm out}=\lambda+(1+O)/\sigma .
-\]
+$$
+C_{\rm in}=\sqrt2 U+(1+O)/\lambda,\qquad
+C_{\rm out}=\lambda+(1+O)/\sigma .
+$$
 Indeed $|\zeta|_h\le\sqrt2 U|\delta y|$, $|\delta y|\le|\zeta|_h/\sigma$, and $|\omega_h(\delta y)|\le O|\delta y|$. Thus
 \[
                   C_{\rm flow}=C_{\rm out} E C_{\rm in}
@@ -102,10 +102,10 @@ Let $\nu_j(d,e)$ bound the Euclidean variation of each order-$j$ Cartesian deriv
 For example the first line follows by expanding the difference of cross products. Unit normalization costs at most twice the raw vector difference divided by the positive denominator floor. The matrix increment implies $\|\Delta L^{-1}\|\le {\cal L}/\sigma^2$. The unit angular components use $\sqrt{m^2+w^2}=|F_q|$; in comparing $(m,w)/|F_q|$ the denominator difference accordingly costs only $u_1/\ell$. The rim turn per unit $q$ is $k_{\rm rim}=F_{qq}\cdot(n\times F_q/|F_q|)/|F_q|$, with the same increment formula ${\cal O}$. The physical second form coefficients have differences at most $u_2+H{\cal N}$. Expand their determinant for $\Delta K$ and use the derivative bound $2/\beta^3$ for the reciprocal squared area density. Every expression in (6) vanishes for zero increments.
 
 At a fixed source ray compare $t,t'$, retaining the true reference source. In (4) at the *same chart state* put $u_j=\nu_j(0,e)$, $e=|t-t'|$. The change of $V$ is bounded by
-\[
+$$
         B_t=(1+O)a_*{\cal L}/\sigma^2
-                    + a_*\sqrt2{\cal O}/\sigma .
-\]
++a_*\sqrt2{\cal O}/\sigma .
+$$
 For the angular seed angle $\theta_0$ the target angular-unit components have positive second component. The difference of their angle in this upper half circle is bounded by $(\pi/2){\cal V}$ by the chord formula. The source contribution cancels; the target rim has the identical prescribed label at the two phases. Applying (5) with the two true metrics, by smooth approximation as above, gives the actual target positional and lifted-frame state drift
 \[
            \Lambda_t(e)= C_{\rm flow}
@@ -117,10 +117,10 @@ This comparison uses elapsed parameter distance only in the supplied two-jet mod
 ## The angular derivative and its closed space–time system
 
 In the raw target rolling frame $T=PT_0,\ J_hT$, let
-\[
-  A=Y_q-Pv=pT+zJ_hT,\qquad \nabla_qP=bJ_hP,\qquad
-  X=(p,z,b/\lambda),\qquad r=1+z/w .
-\]
+$$
+A=Y_q-Pv=pT+zJ_hT,\qquad \nabla_qP=bJ_hP,\qquad
+X=(p,z,b/\lambda),\qquad r=1+z/w .
+$$
 For smooth fields the true commutator system of R900 is
 \[
  p'=\omega z,\qquad z'= a\lambda X_3-\omega p,\qquad
@@ -154,10 +154,10 @@ Integral variation of constants in (8) gives $\sup|X|\le X_*$. One may insert sm
 Periodic angles are compared on appropriate lifts or by the shorter material path. If the bound exceeds the diameter of the target torus, the global two-jet oscillations still apply.
 
 Use superscripts $g,h,b$ on the functions of (6) to indicate their input increments
-\[
-  u_j^g=\nu_j(d_q,0),\qquad u_j^h=\nu_j(d_Y,e),\qquad
-  u_j^b=\nu_j(d_q,e).
-\]
+$$
+u_j^g=\nu_j(d_q,0),\qquad u_j^h=\nu_j(d_Y,e),\qquad
+u_j^b=\nu_j(d_q,e).
+$$
 These three estimates have different arguments: the reference source remains at its own label, the target curvature lies at the rolling label, and the target seed is at the unrolled material rim. The following quantities control seed, matrix and forcing differences:
 \[
 \begin{split}
@@ -259,12 +259,12 @@ For this unchanged reference the six-jet moduli can even be made elementary rath
  \le 90 W^{-7/2}+675 W^{-9/2}<2.1 .
 \]
 The ambient Frenet frame has $t_q=\kappa n,\ n_q=-\kappa t$, and $|t|=|n|=1$. Since $F_q=wt$,
-\[
- \begin{split}
+$$
+\begin{split}
  |F_{xxx}|&\le1/4,\quad |F_{xxq}|\le(1/4)(3/4),\\
- |F_{xqq}|&\le (1/4)[45/64+(3/4)^2],\\
- |F_{qqq}|&\le (1/4)(2.1)+ 2(1/4)(45/64)(3/4)
-                       +(19/16)[45/64+(3/4)^2]<2.35 .
- \end{split}
-\]
+ |F_{xqq}|&\le(1/4)[45/64+(3/4)^2],\\
+ |F_{qqq}|&\le(1/4)(2.1)+2(1/4)(45/64)(3/4)
++(19/16)[45/64+(3/4)^2]<2.35 .
+\end{split}
+$$
 Thus $\nu_1(d,0)=\sqrt2(1.1)d,\ \nu_2(d,0)=\sqrt2(2.35)d$ are legitimate Lipschitz majorants for this physical initial surface. At phase zero compared with itself the actual seed and all forcing in (8) vanish, so $X=0$ and $r=1$ exactly, including both rims. The nontrivial physical pulses of R906 instead have their own two-jet/time moduli, and calibration at finitely many masses still requires (15) and genuine collar and frame returns. For the two independent complete Run107 physical inputs neither this paper nor the ellipse computation assigns an unmeasured $\beta,\nu_j$ or a small rolling residual to their frozen words. Their same-initial-field Gram, curvature, normal pairs and whole-image evidence retain their actual separate status.

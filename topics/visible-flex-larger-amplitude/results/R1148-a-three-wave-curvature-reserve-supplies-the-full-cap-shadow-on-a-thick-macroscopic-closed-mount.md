@@ -20,7 +20,7 @@ $$
 $$
 Use the mirror lip below, and close by the horizontal disks at the two ends. Here $d_L=q_L=L/2$. In the meridian plane the tangent from rim toward disk is $(-h_v,1-h_v)$ in outward-horizontal and upward components; the outward unit normal has the components
 $$
-      (c_v,s_v)=(1-h_v,h_v)/\sqrt{(1-h_v)^2+h_v^2}.
+(c_v,s_v)=(1-h_v,h_v)/\sqrt{(1-h_v)^2+h_v^2}.
 $$
 The two components are smooth and well-defined at both ends, with zero first and second derivatives there. The horizontal support of the core at a fixed normal decreases with derivative $-h_v/(1-h_v)$ in increasing height, so is concave. The reflected lower half gives the corresponding concavity there. Thus the bounded enclosed core is convex, either by intersecting supporting half-spaces at all heights or by convexity of the horizontal sections and concavity of each directional support. The true profile radius $h+h''+.026-d_v$ is positive. The arcs and disks join as a $C^2$ embedded core with one continuous unit normal. Take its exterior parallel of radius $R_b=.24$. The two exterior caps have the exact positions
 $$
@@ -93,7 +93,7 @@ In particular every horizontal azimuth, with every vertical-to-horizontal slope 
 
 There is a direct comparison for the entire rigid cap family (6). For a unit direction with horizontal component $a n$, $a>0$, and $v_z<0$, the bare upper cap cannot have larger height than its upper proximal rim support, because every horizontal lip/face section is an inward parallel contained in the rim disk and its physical height is at least $Z_b-B_c$. The lower cap includes its own proximal rim support at height $-Z_b$. Thus if the maximum on the upper cap strictly exceeds the maximum on the lower one, then
 $$
-                        (2Z_b-B_c)|v_z|<a T_c n_y .
+(2Z_b-B_c)|v_z|<a T_c n_y .
 $$
 The reversed sign/cap case uses $-n_y$ at $v_z>0$. In particular all directions for which the cap shift can demand a supporting direction missing from the favored cap's outward hemisphere have
 $$
@@ -116,9 +116,9 @@ On the two complete rigid caps all three entries agree. Formula (9) is a finite 
 
 Both same-cap chord sets are preserved exactly. For opposite caps the change in squared chord for any two marks is at most
 $$
- T_c^2+1.148 T_c-12.52 B_c+B_c^2
- \le[1.148(1.7442)-12.52(.223)]d+
-          [(1.7442)^2+.656^2-12.52(.431)]d^2<0
+T_c^2+1.148 T_c-12.52 B_c+B_c^2
+\le[1.148(1.7442)-12.52(.223)]d+
+[(1.7442)^2+.656^2-12.52(.431)]d^2<0
 $$
 for $d>0$. Here both original horizontal $y$-coordinates have magnitude at most .287, and the original vertical separation of any such points is at least $2Z_b=6.26$. These are true Euclidean chord bounds, and consequently no pair on the two complete prescribed comparison caps violates an upper length bound coming from *any* original material path. No single-row repair or after-the-fact alignment of cap positions has been used.
 
@@ -181,9 +181,9 @@ The functions for $I_1,I_2$ are the exact piecewise polynomial primitives of the
 
 For clarity, a coefficient row is $(j,k_x,k_y,k_z,n,\text{mode},w)$, with a real coefficient $w$, Cartesian output $j=0,1,2$, integer spatial frequencies, nonnegative temporal degree $n$, and sine or cosine mode. The resulting complete position is
 $$
- F=F_{\rm comp}+d\,M(F_0)\sum w\,t^n
-  \begin{cases}\cos\\ \sin\end{cases}
-  \big(\pi[k_x F_{0,x}/2+k_y F_{0,y}+k_z F_{0,z}/4]\big)\,e_j .
+F=F_{\rm comp}+d\,M(F_0)\sum w\,t^n
+\begin{cases}\cos\\ \sin\end{cases}
+\big(\pi[k_x F_{0,x}/2+k_y F_{0,y}+k_z F_{0,z}/4]\big)\,e_j .
 $$
 Here $M$ is one minus the product of three fixed quintic plateau factors on the original physical grip box, with transitions explicitly in the source. It vanishes on the true open grip. Its zero box in $x,y$ lies in the interior of the lower face, since that face contains the whole original rectangle with additional positive padding. Thus this does not silently freeze any additional lip or whole rim. The factor $d=t^2$ keeps phase zero exact, while the endpoint $t=1$ remains free. The restrictions of these ambient periodic basis functions to the embedded material sphere are single-valued with common ambient two-jets. Therefore the physical corrections match at all chart joins after the true changes of material coordinates; they do not prescribe independent seams. All three components, both trigonometric phases, and the constant cosine mode can be varied. Enlarging the chosen frequency and temporal sets leaves $F_0,g_0$ unchanged. In particular the rigid comparison poses in (1),(6) can really move under the corrections on both caps, including nonrigid changes to their lips. Every nonzero choice must be tested on its own physical metric, two-jets, normal pairs, full image and grip/terminal observables. We have issued no scientific run or success receipt here.
 

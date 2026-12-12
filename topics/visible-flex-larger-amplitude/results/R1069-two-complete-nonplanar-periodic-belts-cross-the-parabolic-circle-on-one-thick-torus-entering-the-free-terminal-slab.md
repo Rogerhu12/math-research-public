@@ -70,11 +70,11 @@ Choose a small positive parameter $e$. Starting from the lift
 multiply by $\ell_r/{\rm length}(\widehat\gamma)$ and assign its arclength $s\bmod\ell_r$ from $\theta=0$. Translate vertically by $4-d_t$. This gives a unit-speed closed analytic space curve $\gamma$ on precisely the old circle of material marks. At $et=0$ it is the old loop translated vertically by $-d_t$, since $a(4)=0$. At every $et\ne0$ it is nonplanar: no linear combination of 1 and the two projected components has a fourth harmonic, and the projected curve is not a line. Neither scaling, translation nor arclength relabeling changes this conclusion. The integral defining the length and the initial arclength inverse have analytic dependence on $et$ near zero, with positive speed uniformly separated from zero. One may choose different phases of the fourth harmonic on the two walls; this is unnecessary here.
 
 We describe the complete Cauchy trace, since a closed curve alone does not determine the second spatial period. Put $T=\gamma_s$, $k=|\gamma_{ss}|$, $P_1=\gamma_{ss}/k$, $P_2=T\times P_1$. For (5) at the middle circle let $v=g_{sz}$, $d=\sqrt{g_{zz}-v^2}>0$. The oriented unit conormal in the surface, orthogonal to $F_s$ and toward increasing $z$, will be denoted $V$. The required geodesic curvature of this unit-speed material curve is fixed by the metric,
-\[
+$$
           k_g=\langle\nabla_s\partial_s,(\partial_z-v\partial_s)/d\rangle
-              =\frac{\partial_s v-\tfrac12\partial_zg_{ss}}d
-              =\frac{a'(4)b'(s)}d .
-\]
+=\frac{\partial_s v-\tfrac12\partial_zg_{ss}}d
+=\frac{a'(4)b'(s)}d .
+$$
 At $et=0$, $k^2-k_g^2=(b_{ss}^{\,0})^2$ is uniformly positive. For all sufficiently small $e$ choose the continuous square-root branch
 \[
      V=(k_g/k)P_1+\varsigma\sqrt{1-(k_g/k)^2}\,P_2,\quad
@@ -165,9 +165,9 @@ Suppose one exact embedded exterior wall for (5) has all its closed angular curv
 In body coordinates the velocity of a material curve is a Killing field $K(q)=p+\omega\times q$. At $z=2$, where $a'=0$, one has $|K(\gamma)|=1,\ K(\gamma)\cdot\gamma'=0$. If $\omega\ne0$, a translation of the screw axis writes its field as axial translation of speed $d$ and rotation of speed $|\omega|$. The constant length condition places $\gamma$ on a cylinder of fixed radius $\rho$. Radius zero would put the regular closed circle on a line. At positive radius use the angular lift $\phi$ and height $j$ along the axis. The unit tangent $(\rho\phi',j')$ is perpendicular to the constant vector $(|\omega|\rho,d)$. It therefore has only two possible opposite values and, by continuity, is constant. Closure requires $j'=0$; orthogonality would then give $\rho\phi'=0$, violating unit speed. Hence $\omega=0$ at this height and the whole curve lies in a plane normal to the single nonzero translation. All $\gamma$ can now be described in that body plane.
 
 At any height choose its body coordinates so $\gamma\subset\{q_3=0\}$, with $J_2$ the positive planar quarter turn. Integrate the mixed equation
-\[
-    (p_\parallel+\omega_3J_2\gamma)\cdot\gamma'=a'b(s)
-\]
+$$
+(p_\parallel+\omega_3J_2\gamma)\cdot\gamma'=a'b(s)
+$$
 around the entire loop. Both $\int\gamma'$ and $\int b$ vanish, whereas $\int(J_2\gamma)\cdot\gamma'$ is twice the nonzero signed area of the embedded plane Jordan curve. Thus $\omega_3=0$. The constant-speed equation then gives
 $(p_3+\omega_1\gamma_2-\omega_2\gamma_1)^2=1+a'^2-|p_\parallel|^2$. An affine function whose square is constant on a connected set is constant on it. The curve is not on a line, so $\omega_1=\omega_2=0$. It follows that $Q$ is constant along the height and $p_\parallel=a'd_1$ for a fixed planar vector $d_1$, first taking any nonzero $a'$ and then using that the plane tangents span the plane. In particular $d_1\cdot\gamma'=b(s)$.
 

@@ -37,11 +37,11 @@ We shall use the genuinely enclosed comparison box
 On this height range the raw wall and side sections contain the rectangle plus a disk of radius at least .245: use the support-error .0013, baseline radius .25 and slope cost $<.00077$, with $d\ge0$. The raw true lip starts at height $>.38+2.75-.019>3.11$; the actual upper change is $<.001$ and the lower change is confined to its far near-horizontal end. Hence the box lies a positive distance from each raw boundary throughout the fixed original terminal modifications. Tracking the bounded inside component along these small modifications preserves (4), or use directly its central interior point and the unchanged positive separation from the box's entire connected set. The same initial half-width in $x$ is $<1.282$.
 
 From $A_+$ to the upper true face rim at the same original horizontal normal mark the raw path length is bounded by
-\[
-  2.75(.258)\sqrt{1+(.225/2.75)^2}
-     +.228(.225/2.75)
-     +.007\pi/2+.0002+.228\pi/2 <1.102 .
-\]
+$$
+2.75(.258)\sqrt{1+(.225/2.75)^2}
++.228(.225/2.75)
++.007\pi/2+.0002+.228\pi/2<1.102 .
+$$
 The first two terms integrate the true parallel meridian element from $A_+$ to the proximal vertical lip edge, including the endpoint turning difference. The remaining terms are the full core convolution turn length plus its coating angle integral. Applying the upper projection estimate and the marked end connector gives a genuine path length $<1.115$, also for any intermediate original point. On the upper face itself the physical radial map $X\mapsto O+(X-O)/(1+\delta|X-O|)$ is contracting in the Euclidean metric (radial singular factor $(1+\delta|X-O|)^{-2}$, tangential factor $(1+\delta|X-O|)^{-1}$). Thus a line segment of the raw convex planar face still supplies a true path no longer than that segment between its marked images.
 
 On the lower side let $A_-$ be the last circle of the lower first negative component, $\alpha_1>.242$. From it to the lower old lip entrance at the same angular mark the unchanged material path costs
@@ -49,9 +49,9 @@ On the lower side let $A_-$ be the last circle of the lower first negative compo
           2.75(.758)\sqrt{1+(.225/2.75)^2}+.228(.225/2.75)<2.112.
 \]
 This portion of the lower reference really is unchanged in R1121/R1124. At fixed normal angle the raw lip inward horizontal spend and axial drop from the vertical entrance to its full face are each $<.228+.0072=.2352$. The lower reference keeps the whole horizontal projection. Its inward height on the altered part lies between the raw height and the value $P+Q$ from the original face plane, via a cutoff between zero and one. On the entire lip $P+Q<.05[(1.281-.89)+(.982-.45)]<.047$, and is nonnegative; both bounds are within the stated axial range from the face. At the actual face rim $P+Q$ is itself nonnegative and $<.023$. Therefore the true lip entrance and that marked lower face rim have each spatial coordinate expenditure bounded in horizontal norm and axial difference by .2352, and chord $<.333$. The same holds for each intermediate lip point relative to its own same-angle face rim: all their heights belong to the same interval of length .2352, even where the cutoff depends on $r$ very rapidly. Equation (2) supplies a genuine connecting path of length $<J(.334)<.623$ in the actual fixed $g^{\rm pre}$. This estimate uses no unrecorded cutoff derivative. Consequently at every point of the straight-protector portion between $A_-$ and the old lip entrance, the smaller of the two actual material routes to $A_-$ and to the lower face rim is at most
-\[
-                      (2.112+.623)/2 <1.368 .
-\]
+$$
+(2.112+.623)/2<1.368 .
+$$
 For a point of the curved or altered lower lip the second route alone costs $<.623$. On the entire lower original face the displacement of $D_\lambda$ from $D_1$ is $<.008$, *throughout* $1\le\lambda\le2$. The horizontal increments obey $|X_\lambda'-1|<.00377,\ |Y_\lambda'-1|<.00094$, and vanish respectively up to .89 and .45 in absolute coordinate. The vertical change has opposite signs in its two terms, with magnitude at most $\max(P,Q/2)<.007$ since $|x|<1.024,\ |y|<.724$ and $|P'|,|Q'|<.05$. These bounds include the marked face rim. Joining via a nearest of the two eligible true endpoints gives **each direction** of the lower-side Hausdorff estimate $m(1.368)+.010<1.379$. For old-to-new use the original path and the endpoint's displacement; for new-to-old use its actual $F$-image and the same marked endpoint. No pointwise material displacement bound of twice this radius was substituted for the image distance.
 
 ## The upper cup without any pose, normal or proximity hypothesis
@@ -106,11 +106,11 @@ On the actual bare lower moulding field write $X,Y$ for the full two components 
 The whole connected protector bridge is pointwise short on the same baseline $g^{\rm pre}$, not merely short for one chosen material chord. Its axial length is spent explicitly. The defect in the last row is real: at a station where $P_0'\ge1$ and $t=1$ take its rightmost normal mark, $X>1.24$. Then the bracket in (7) is $<1-(.48/1.74)(2.53)<.303$ and $z_u^2\ge1/(1+(.225/2.75)^2)>.993$, giving $1-g_{uu}^{\cal B}>.90$. This construction does not purport to absorb it into $10^{-6}$.
 
 At $t=1$, using $\sin a\ge a\sin(.48)/.48$ on this interval and $\int_{z_s}^{z_e}P_0\,dz=.87$, the arriving horizontal center at $z_e$ obeys
-\[
-   \Gamma_x(z_e)=\int_{z_s}^{z_e}\sin\phi\,dz
-                      -1.29(1-\cos .48)
+$$
+\Gamma_x(z_e)=\int_{z_s}^{z_e}\sin\phi\,dz
+-1.29(1-\cos .48)
        \ge .87\sin(.48)-1.29(1-\cos .48)>.254 .
-\]
+$$
 The rightmost original $A_+$ mark has $X>1.248$ from the padded support at its rightmost midpoint and $z_A>2.401$. Its new $x$ is $>.254+(2.401+1.16)\sin(.48)+1.248\cos(.48)>3.00$. The whole old surface has $x<1.282$. Thus this actual sleeve point alone gives held distance $>1.71>.20D_0$. It is a distance from the whole initial surface; this direction of the Hausdorff metric does not require an estimate on the free upper cup.
 
 One can use the nonrigid upstream marked data itself in mounting (6), rather than forcing the positive sleeve to remain a rigid copy of its initial geometry. For example take the already existing R1119/R1125 upper ring, full wall and lower passage through $A_-$ at its true small parameter $\sigma t$, with fixed positive $\sigma$ chosen so their unmounted spatial changes are $<.002$ and their lower end has $z>z_e$. This changes the physical phase trajectory used for the new attempt explicitly. Keep these actual fields and extend their small changes by smooth spatial cutoffs in collars of their previously solved sides, dying out strictly above the active mounting zone. At the lower side this is possible since the true $A_-$ end height is $>-.38-2.75(.25)-.019> -1.087$, with open space before $z_e=-1.16$. At the upper end preserve the original smooth comparison outside another collar, or use its earlier actual small-parameter disk and unconstrained connection. Apply the single common proper pose above $z_e$ to *all* of them. The resulting actual upstream field is exactly isometric on the previously determined sleeve, its physical $A_+$ mark retains the strict whole-image stroke just proved, and its moved lower $A_-$ position/frame are no longer within the excluded hard neighborhood. The supplied nonrigid angular data are those of one ring, not independently specified traces at the two wall rims. The middle protector on the active region of (6) remains precisely (7). On the lower disk retain $D_{1+t}$, with its proven nonzero, whole-circle phase changes, its original open grip $>1.99$, and the four exact angular sectors of R1125 if desired. These lie strictly below $z_s$. Extend this lower terminal motion by the prior true spatial cutoff away from its paid regions, keeping the central active bridge unchanged. Subdivision or phase reparametrization does not change the once frozen $F_0,g^{\rm pre}$. The smooth joins outside the paid regions are spatial joins, not metric certifications. Embeddedness of the base body under (6) follows from its ambient injectivity; choosing the already free small terminal changes in the earlier construction small in $C^1$, and the upper $\sigma$ small, its marked proper local seams and compact off-diagonal separation persist for the whole compact phase interval. Alternatively the two terminal neighborhoods may be intersected with transverse cuts on which their original open embeddings are stable, while the common mounting is rigid on those neighborhoods. The true endpoint $D_{1+t}$ itself is embedded at every phase independently by its positive horizontal derivatives.

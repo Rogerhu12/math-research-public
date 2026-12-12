@@ -55,11 +55,11 @@ Even with unequal periods, the *uncorrected* canonical comparison on any region 
 ## 3. The remaining scalar from the genuine curvature on the complete cylinder
 
 When (2) holds put \({\cal L}=\partial_y^2+\rho_0^{-2}\partial_\theta^2\) on \([0,1]\times S^1\). The conformal curvature identity in (1) gives
-\[
-                   -{\cal L}\omega_\alpha
-                       =(K_\alpha\circ{\cal C}_\alpha^{-1})\,e^{2\omega_\alpha}
-                        =:q_\alpha .
-\]
+$$
+-{\cal L}\omega_\alpha
+=(K_\alpha\circ{\cal C}_\alpha^{-1})\,e^{2\omega_\alpha}
+=:q_\alpha .
+$$
 The same formula gives \(q_0\) from the **actual** initial field. This equation remains valid distributionally if the curvature is continuous and the second derivatives of \(\omega\) are interpreted weakly; smooth pullbacks give its classical form. On both rims the difference \(\omega_\alpha-\omega_0\) vanishes by the shared collar. Consequently
 \[
                 \omega_\alpha-\omega_0=(-{\cal L}_D)^{-1}(q_\alpha-q_0).
@@ -90,12 +90,12 @@ With smooth coefficients this is a smooth diffeomorphism of the complete compact
 The trajectories of (5) from the region \(\chi(h_0)=1\) with \(h_0\) in the specified middle interval are exactly the canonical trajectories \({\cal C}_\eta^{-1}{\cal C}_0\): their harmonic level is constant and their velocity satisfies (5). Near either true rim the velocity is identically zero on a uniform material collar, by continuity on the compact family and the boundary values of \(h_\eta\). This leaves both real endpoint jets, the complete open held grip and the closed spatial images intact. On the transition regions the actual derivative \(D\Phi_\eta\), including the cutoff derivative, belongs in the measured metric. No simultaneous diagonalization formula there is asserted. If (2) happens to hold only at the endpoint of an auxiliary path, the full exact map of Section 2 is available; equality of the cutoff flow to that map over the whole annulus does not follow automatically.
 
 For explicit numerical evaluation, \(\dot h_\eta\) has zero boundary data and satisfies
-\[
- \int (\nabla z)^T B_\eta\nabla\dot h_\eta
-       =-\int(\nabla z)^T\dot B_\eta\nabla h_\eta,\quad
- \dot B=\sqrt{\det g}\left[\tfrac12\operatorname{tr}(g^{-1}\dot g)g^{-1}
-                                      -g^{-1}\dot g g^{-1}\right].
-\]
+$$
+\int(\nabla z)^T B_\eta\nabla\dot h_\eta
+=-\int(\nabla z)^T\dot B_\eta\nabla h_\eta,\quad
+\dot B=\sqrt{\det g}\left[\tfrac12\operatorname{tr}(g^{-1}\dot g)g^{-1}
+-g^{-1}\dot g g^{-1}\right].
+$$
 Differentiating both real components of the flux, its period and its base-point-normalized primitive gives the actual \(\dot\theta_\eta\); the period derivative must stay in the quotient. A finite projected closed-form residual and the physical boundary fluxes can independently measure these approximations.
 
 Finally the space derivatives of the registered field are exactly

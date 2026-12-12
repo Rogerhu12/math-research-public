@@ -22,11 +22,11 @@ Its derivative is at least $\pi-2$. At $R=.186$ the length is less than 1.122, s
 At $R=.220$ the length is at least $.89+(\pi-2).220>1.141$. Thus there is actual available curvature margin inside the prescribed finite physical length.
 
 Use the *actual* R846 soft clock on each arc, with $e=10^{-6}$. For turn angle $\omega$, use arclength $R\omega+e$, curvature $S_5(\min(w,R\omega+e-w)/e)/R$. The start and end pieces have length $e$, each turning by $e/(2R)$. On the interior the curve is an exact circle. In a reference oriented tangent plane let $u(\theta)=(\cos\theta,\sin\theta)$. Define the two components $a_1,a_2$ of the start-endpoint displacement correction by
-\[
- (a_1,a_2)=
- \int_0^e u\!\left(R^{-1}\int_0^w S_5(z/e)\,dz\right)\,dw
-                  -\int_0^{e/2}u(w/R)\,dw .
-\]
+$$
+(a_1,a_2)=
+\int_0^e u\!\left(R^{-1}\int_0^w S_5(z/e)\,dz\right)\,dw
+-\int_0^{e/2}u(w/R)\,dw .
+$$
 These depend on $R$ alone for fixed $e$. Their vector norm is at most $1.5e$, and the norm of its $R$-derivative is bounded by $2e^2/R^2$ on $[.186,.220]$. The end corrections of an arc with start tangent $v_i$, turn-normal $v_i'$, end tangent $v_f$, and turn-normal $v_f'$ are $a_1 v_i+a_2 v_i'$ at entry and $a_1 v_f-a_2 v_f'$ at exit. This follows by time reversal on the last soft end. For the two arcs the middle normal errors cancel, the two outer tangent errors cancel, and the combined displacement including the straight part is exactly
 \[
           (2R+2a_2)n_0 + [L-\pi R-2e+2a_1]v(\beta).                   \tag{1}
@@ -52,10 +52,10 @@ Here is a precise endpoint adjustment at the base, in the parameter $w\in[0,L]$ 
 At the positive end add $(w-L)\zeta((L-w)/\delta)K_{c,+}$ before normalizing. The supports are disjoint. The original derivative of $V$ vanishes at each terminal, $K_{c,\pm}$ are orthogonal to the corresponding unit tangent, and the sign in the positive correction gives the actual derivative there. These perturbations vanish wherever the base cap has zero acceleration, in particular on the unchanged regions and identically at $t=0$. On their supports the source softened curvature is bounded by $S_5(.1)/.186<.047$; the derivative of either additive correction is bounded by $5(.54)$. The normalization denominator is at least $1-.54\delta$, so even the full curvature there is less than 2.8. The unit tangents at both ends themselves are unchanged. The error of the integral of the normalized tangent is $O(\delta^2)$ uniformly, since amplitudes are $O(\delta)$ over length $\delta$. The constant is independent of the phase and of the true section label.
 
 A small three-parameter adjustment corrects the resulting *full spatial position* while fixing the end jets and total length. On interior turn subintervals choose a nonnegative smooth weight $\omega$ vanishing in neighborhoods of both boundary layers, positive for example in two interior angular subintervals of the first turning arc. For a current unit tangent field $V_1$ replace it by
-\[
+$$
          \frac{V_1+\omega(I-V_1V_1^\top)z}
-                    {|V_1+\omega(I-V_1V_1^\top)z|},\qquad  z\in\mathbb R^3 .
-\]
+{|V_1+\omega(I-V_1V_1^\top)z|},\qquad  z\in\mathbb R^3 .
+$$
 The derivative of its integral at zero is $\int\omega(I-V_1V_1^\top)$. A vector in its kernel must be parallel to every tangent on the weight's support. Those tangents vary on the first curved arc; hence it is zero. One may select the weight smoothly as a rescaled bump supported in the middle half of the first arc, which stays away from both ends uniformly. The matrix has a bounded inverse on the compact collection of all material labels and phases. The ordinary parameter-dependent inverse function theorem then matches the three prescribed components of the separation $P$ exactly, with $z\to0$ uniformly as $\delta\to0$. The controls and their curvewise derivatives remain small, so the strict $1/.1821$ curvature bound persists everywhere. Where no endpoint perturbation occurred and the prescribed position was already attained, the local selected control is identically zero. This works in the full three-dimensional frame, including an out-of-plane cap curvature vector.
 
 Concatenate the two actual cap lip curves, each of true length .006, namely its actual cap immersion of the original straight material segment from depth $d(L_0)$ to $d(T)$ with the appropriate traversal. This is an exact unit-speed cap curve, with spatial two-jet on both sides of the curved-to-flat junction equal by the construction. The entire cap-disk to cap-disk path therefore has length exactly $2(B+T)$. Its three fixed material subintervals have lengths $T,2B,T$: the first and last .006 already belong to the real flat lips. No artificial allocation of central or shoulder length is allowed or used; the location of the middle straight segment in the ideal generating clock need not coincide with the original central chart boundary.
@@ -65,25 +65,25 @@ Concatenate the two actual cap lip curves, each of true length .006, namely its 
 The base position just built is jointly $C^2$ in $(s,w)$, continuously in phase. The original section and its inward unit normal have sufficient derivatives here: the clipped-quintic profile is $C^3$, so $j$ is $C^2$, and the base cap pulse has smooth enough ramps for $D^2G(q+d(L_0)j)(j,j)$ to be $C^2$ in $s$. Equation (2), the normalized tangents and the small interior control have this parameter regularity by their defining equations. The clipped clocks have zero requisite derivatives at their joins. The variables $D,n_0$ are actual oriented unit vectors, so the two labels at a longitudinal tip use a single smooth arclength chart there. The radial clock uses $w$ itself, without an $s$-dependent change of material interval.
 
 For the small nonzero right pulse and right fan, extending a derivative of the cap curvature as though it were smooth in $s$ would be unwarranted. The actual cap immersions across their tangent-line extensions are $C^2$. Use the following position-level extension instead. Denote the complete base curve by $F^0(s,w)$ between curved-to-flat ends. At either endpoint $p(s)=q(s)+d(L_0)j(s)$, let $\Psi_\sigma$ denote the actual registered R856 cap map and $\Psi^0_\sigma$ its base map. Both maps extend $C^2$ locally on the Cartesian material plane, including across their fan seams. In a short endpoint collar form the spatial position correction
-\[
-  (\Psi_--\Psi_-^0)(p(s)-w j(s)),\qquad
-  (\Psi_+-\Psi_+^0)(p(s)-(L-w)j(s)),
-\]
+$$
+(\Psi_--\Psi_-^0)(p(s)-w j(s)),\qquad
+(\Psi_+-\Psi_+^0)(p(s)-(L-w)j(s)),
+$$
 respectively, using disjoint cutoffs equal to 1 near their corresponding endpoints. These are small jointly $C^2$ corrections to $F^0$ on the compact material domain. At $w=0,L$ they change exactly the full position and both first and all three second columns to their new prescribed physical values: the original flat source ray has velocity $\mp j$ or $j$ and zero second radial derivative there, and the base already has the true original cap two-jet. In particular this handles the fully spatial accelerations $D^2\Psi_\sigma(j,j)$, without needing a third derivative of either cap.
 
 Impose also the whole actual R856 meridian field on the paid upper angular interval and the rigid end collars. On the upper interval subtract $F^0$ and the preceding cap corrections from this desired field. The residual is a small $C^2$ function on that interval times $[0,L]$, with its full two-jet zero at the two $w$ boundaries. Extend a short distance beyond either angular endpoint by the explicit reflection extension $\sum_{k=1}^3 c_k E(s_*-kh,w)$ at $s_*+h$, where $\sum c_k(-k)^m=1$ for $m=0,1,2$. At a left endpoint reverse the sign of the angular variable. A cutoff supported in the extension neighborhood preserves all matching derivatives and the zero two-jets at the $w$ ends. This is an extension of a position difference in actual material arclength, not an assertion about continuing any isometry across that cut. The initial upper interval has compact separation from the outer rigid collars in angular label. On every angular label with any material point in a rigid end lobe, the entire meridian can be given the actual rigid pose: along one radial label the planar position varies by at most .212, smaller than the left and right tail clearances .415 and .420 from their respective pulse ends. Therefore the real cap and the specified central/roll parts on a neighborhood of all those labels already have the required common rigid pose. Impose the corresponding small rigid-minus-base positional correction on those intervals/collars, using the same extension and cutoffs. At a material tip it is simply the common rigid pose on an open part of the original section; no angular boundary is present there. The resulting single preliminary position $F^1$ is small in $C^2$ from the base, equals the actual upper fan and rigid meridians on the required sets, and has all the prescribed rim two-jets everywhere. The two initially chosen positive parameters may be decreased within the strict neighborhoods of R856.
 
 Now restore exact speed without losing these endpoint or angular data. First restore the total body length $L$ with one scalar interior control per angular label. In an interior part of the first turning arc of the base choose a smooth-in-$w$ compactly supported vector field $H(s,w)$ such that
-\[
-                    -\int_0^L F^0_{ww}\cdot H\,dw>c_0>0
-\]
+$$
+-\int_0^L F^0_{ww}\cdot H\,dw>c_0>0
+$$
 uniformly in $s,t$. One explicit choice is a nonnegative bump in the middle part of that arc times minus its original unit turn-normal from (1). On that support the ideal curvature is $1/R$; the preceding terminal layer is disjoint and its position controls are uniformly $C^1$-small there. Thus this choice works and is jointly $C^2$ as a vector field. The displayed integral is the first derivative of length under an interior variation about the unit-speed base. The actual preliminary curves have speeds close to one, so their length under $F^1+zH$ has positive derivative bounded away from zero. By the scalar implicit-function theorem a unique small $z$ restores length $L$. On every already exact upper or rigid curve this scalar is zero because the proposed curve already has that length. The choice also returns identically zero at phase zero, when the R846 original field is prescribed.
 
 For clarity the length functional here preserves the needed two angular derivatives even if the inputs are only $C^2$. If $X=X(s,w)$ is a $C^2$ regular curve field, $v=|X_w|$, $t=X_w/v$, and $I(s,w)=\int_0^w v(s,\xi)\,d\xi$, then
-\[
- I_{ss}=[t\cdot X_{ss}]_0^w-\int_0^w t_\xi\cdot X_{ss}\,d\xi
-             +\int_0^w \frac{|(I_3-tt^\top)X_{s\xi}|^2}{v}\,d\xi .
-\]
+$$
+I_{ss}=[t\cdot X_{ss}]_0^w-\int_0^w t_\xi\cdot X_{ss}\,d\xi
++\int_0^w \frac{|(I_3-tt^\top)X_{s\xi}|^2}{v}\,d\xi .
+$$
 For smooth fields differentiate twice and integrate the $X_{\xi ss}$ term by parts. Local mollification (or $C^2$ extension and smoothing on a rectangle) proves the same formula for $C^2$ fields, with uniform convergence of every term. Its mixed parameter version follows by polarization, also for the scalar control parameter. The other two $w$-derivatives follow directly from $I_w=v$. Thus $I$, and then the implicit correction $z(s,t)$, have the asserted $C^2$ spatial regularity and continuity in phase in this topology.
 
 Finally parameterize each corrected body by its own cumulative arclength from 0. Since the total is exactly $L$, this places every curve on the *same original material interval* $[0,L]$. The inverse of the strictly increasing $I(s,w)$ is jointly $C^2$, uniformly close to the identity. At both material endpoints the speed is one and its $w$ derivative is zero, because the true cap acceleration is perpendicular to its unit tangent. The inverse therefore has first $w$ derivative one and second $w$ derivative zero there. The endpoint values are constant $0,L$, and the endpoint speeds are identically one as functions of $s$; the corresponding angular and mixed reparametrization terms vanish. All the prescribed two-jets survive. On the paid upper and rigid angular pieces the inverse is exactly the identity. With sufficiently small fixed right pulse and nonzero fan parameters, the radial spatial curvatures of the corrected bodies stay strictly below $1/.1821$ by the uniform $C^2$ bounds at the base. The two real cap lips are concatenated using $\Psi_\sigma$ itself, and their curvatures stay below the same bound by R856. All curvature estimates are for the actual unit-speed spatial curves, including their near-terminal portions.

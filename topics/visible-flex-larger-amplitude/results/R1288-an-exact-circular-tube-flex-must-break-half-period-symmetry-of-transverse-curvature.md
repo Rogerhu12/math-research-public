@@ -8,8 +8,8 @@ This is an exact-motion result. It supplies neither a positive one-part-per-mill
 
 Let $\widehat C(q)=(\cos q,\sin q,\epsilon\sin(10q))$, $\epsilon=1/200$, and parameterize its closed center by its actual arclength $s$, of period $\ell$. Let $U_1,U_2$ be the periodic Bishop normal frame with $U_1(0)$ inward and $U_1\times U_2=C'(s)$. For reference, put $u=10\epsilon\cos(10q)$, $W=(1+u^2)^{1/2}$, $E=-e_r$, $D=C'(s)\times E$, and
 $$
- P(q)=\frac1{10}\arcsin\frac{10\epsilon\sin(10q)}
-                                     {\sqrt{1+(10\epsilon)^2}} .
+P(q)=\frac1{10}\arcsin\frac{10\epsilon\sin(10q)}
+{\sqrt{1+(10\epsilon)^2}}.
 $$
 The frame is $U_1=E\cos P-D\sin P$, $U_2=E\sin P+D\cos P$. The spin of $(E,D)$ per unit $q$ is $u/W=P'(q)$, which verifies the connection and the full period. Write $\gamma_i=C''(s)\cdot U_i$, $e(v)=(\cos v,\sin v)$ and $\rho=2/5$. Then
 $$
@@ -29,8 +29,8 @@ $$
 $$
 After the symmetric tangent part is subtracted, the two tangential components left form a skew matrix, and the remaining two normal components determine the two tangential coordinates of $Y$. Hence $Y$ is $C^1$ and $\dot n=Y\times n$. When differentiating $\mathrm{II}_{ij}$, the two pure $Y$ rotations cancel. Tracing and differentiating the inverse metric gives
 $$
- 2\dot H=-\operatorname{tr}(A\,g^{-1}\mathrm{II})
-                -d\langle Y,dF\rangle(e_1,e_2).
+2\dot H=-\operatorname{tr}(A\,g^{-1}\mathrm{II})
+-d\langle Y,dF\rangle(e_1,e_2).
 $$
 Indeed in an oriented orthonormal pair, the remaining trace of $(\partial_iY)\times dF(e_i)$ equals the negative of that exterior derivative. Also $\partial_t dA_g=(\operatorname{tr} A)dA_g$. Integrating over the closed surface proves
 $$
@@ -90,7 +90,7 @@ $$
 $$
 This initially only differentiates the combination on the left. For the two independent stations from (1), write $c(s,v)=1-h=\rho\gamma(s)\cdot e(v)$. Then the two functions $c(s_i,v)/p(v)$ are $C^1$ by (7). The station matrix is invertible, so both $\cos(v)/p$ and $\sin(v)/p$ are $C^1$. This gives $1/p\in C^1$ on the full circle. Equation (7) now says
 $$
-      (1/p-p)c_v - (p_v/p^2)c=0
+(1/p-p)c_v-(p_v/p^2)c=0
 $$
 at both stations. At every $v$, the two rows $(c_v,c)$ are independent, since $(e_v',e_v)$ is an orthonormal pair and the two $\gamma$ vectors are independent. It follows that $p=1$ everywhere. Formula (4) and the transverse and mixed components now give precisely the full initial second form as well as the same first form. The Gauss--Weingarten frame with matched initial position and orientation is unique along each material path; integrating position gives $F=\mathcal R X$ on the entire torus for a single Euclidean motion.
 

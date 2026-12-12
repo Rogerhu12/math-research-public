@@ -15,7 +15,7 @@ The work is specified below exclusively by boundary heights, their tangential de
 All norms, Hessians, divergences and measures use the fixed original metric $g$. Put $p=dw$, $Z=\sqrt{1-|p|_g^2}$, $A=\nabla^2w$ and
 
 $$
-  \Phi(w)=Z^{-3}\det_g A - K Z^{-1}.
+\Phi(w)=Z^{-3}\det_g A-K Z^{-1}.
 $$
 
 For a unit vertical direction and a height graph with $Z>0$, $\Phi(w)=0$ is the classical Darboux equation. The relation between the intrinsic Hessian and the positively oriented shape is $\nabla^2w=Z\,{\rm II}$ with our convex height convention. Background on the graph equation is given in [Khuri's article](https://www.math.stonybrook.edu/~khuri/Khuri_AIMS_Darboux.pdf).
@@ -42,10 +42,10 @@ Convexity of the unit cotangent ball gives $Z_t>0$ whenever both endpoint gradie
 Let $s$ now denote boundary arclength, $T$ its positively oriented tangent and $\nu$ the outward unit conormal. Write $f_i=w_i|_{\partial M}$, $p_i=f_{i,s}$ and $N_i=dw_i(\nu)$. The analogous symbols with subscript $t$ interpolate linearly. Use $\nabla_TT=-\kappa\nu$ and define
 
 $$
- \Theta_i=\frac{\kappa+N_i\,p_{i,s}/(1-p_i^2)}
-                  {\sqrt{1-p_i^2-N_i^2}},
- \qquad
- m(p,N)=\frac{N}{(1-p^2)\sqrt{1-p^2-N^2}} .
+\Theta_i=\frac{\kappa+N_i\,p_{i,s}/(1-p_i^2)}
+{\sqrt{1-p_i^2-N_i^2}},
+\qquad
+m(p,N)=\frac{N}{(1-p^2)\sqrt{1-p^2-N^2}}.
 $$
 
 For an actual Cartesian realization $\Theta_i$ is the turning rate, per unit *surface* arclength, of its horizontal boundary projection in the convex-height orientation. This follows by resolving the acceleration along the surface conormal and the unit normal. Equivalently, if the horizontal speed is $\sqrt{1-p_i^2}$, the surface boundary curvature and the vertical acceleration $p_{i,s}$ determine its horizontal oriented turning by the displayed expression. The sign can also be fixed at a horizontal disk boundary where $\Theta=\kappa/Z$.
@@ -60,8 +60,8 @@ $$
 In the orthonormal frame $(T,\nu)$ the conormal flux integrand before averaging in $t$ is
 
 $$
- Z_t^{-3}\{(p_{t,s}+\kappa N_t)\partial_t N_t
-             -(N_{t,s}-\kappa p_t)\partial_t p_t\}.
+Z_t^{-3}\{(p_{t,s}+\kappa N_t)\partial_t N_t
+-(N_{t,s}-\kappa p_t)\partial_t p_t\}.
 $$
 
 Here $\partial_Nm=Z^{-3}$. Therefore the flux is exactly

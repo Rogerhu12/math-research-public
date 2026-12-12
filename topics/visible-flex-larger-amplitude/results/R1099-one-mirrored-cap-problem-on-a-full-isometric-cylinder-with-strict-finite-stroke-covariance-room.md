@@ -11,17 +11,17 @@ Let $k=.28,\ e=\sqrt{1+k^2},\ d=\sqrt{1+2k^2}$, and $1\le\lambda\le1.62$. Put $p
  \tilde c_\lambda(x)=(f_\lambda(x),m_\lambda P(x)).
 \]
 All curves have the same actual speed $b(x)=\sqrt{1+p(x)^2/e^2}\in[1,1.036)$. Their tangent angle in the displayed plane is
-\[
+$$
              \phi_\lambda(p)=\arctan\frac{m_\lambda p}
-                                      {\sqrt{1+(1-\lambda^2)p^2}} .
-\]
+{\sqrt{1+(1-\lambda^2)p^2}}.
+$$
 In a single fixed physical cross-section plane rotate the initial curve so its positive saturated tangent is horizontal. Rotate the $\lambda$-curve by the initial rotation and the extra angle $\delta_\lambda=\phi_\lambda(k)-\phi_1(k)$, and translate its mark $x=0$ to the original mark. Call the resulting plane curve $c_\lambda$, and let $n_\lambda$ be the upward unit normal to its **positive saturated** tangent. On the negative-slope grip interval $p=-k$, its full marked affine segment is then pointwise fixed. Both far tails $p=k$ have turned through $2\delta_\lambda$. At $\lambda=1$ translate the common frame to make the height of the right saturated tile zero. The initial curve is nonincreasing in height from left to right: its initial tangent angle lies between $-2\phi_1(k)$ and 0. The entire height variation is $<3.20(1.036)\sin(2\phi_1(k))<1.69$. These definitions give one explicit smooth-in-phase family without any eigenvector or root-selection convention.
 
 Work in physical three-space as the orthogonal sum of this plane and a fixed unit axis $E$. In original material $(x,s,z)$, take the convex seed
-\[
- \sum_{q\in\{x-3.95,\,-2.00-x,\,s-2.10,\,-2.10-s\}}(q_+/.003)^6
-                 +((z+1.76)/.01)^2\le1 .
-\]
+$$
+\sum_{q\in\{x-3.95,\,-2.00-x,\,s-2.10,\,-2.10-s\}}(q_+/.003)^6
++((z+1.76)/.01)^2\le1 .
+$$
 Use its true exterior parallel of radius $R=1.75$, as in R1097. Apply to its actual boundary the single Cartesian map
 \[
                      F_\lambda(x,s,z)=c_\lambda(x)+s E+z n_\lambda.      \tag{1}
@@ -56,12 +56,12 @@ For the other term write $g=\overline{f_\lambda'}$. A rigid change of frame does
  n_\lambda\cdot\overline{c_\lambda'}=(\lambda h_k/d)(f_k\mu-kg).
 \]
 This uses $\sqrt{f_k^2+m_\lambda^2 k^2}=d/e$; its value at $\lambda=1$ is $(\mu-k)/d$. Since $1\le\lambda h_k<1.661,\ .933<f_k\le g\le1$,
-\[
-  \frac{|n_\lambda\cdot\overline{c_\lambda'}-n_1\cdot\overline{c_1'}|}
-          {m_\lambda}
- \le {e\over d}\{|\mu|\,|f_k-(\lambda h_k)^{-1}|
-                   + k |g-(\lambda h_k)^{-1}|\}<.116 .
-\]
+$$
+\frac{|n_\lambda\cdot\overline{c_\lambda'}-n_1\cdot\overline{c_1'}|}
+{m_\lambda}
+\le{e\over d}\{|\mu|\,|f_k-(\lambda h_k)^{-1}|
++k |g-(\lambda h_k)^{-1}|\}<.116 .
+$$
 Therefore (3) is greater than
 \[
          m_\lambda\big(\sqrt{(1.75\pi)^2-3.52^2}(.166)-3.52(.116)\big)
@@ -70,9 +70,9 @@ Therefore (3) is greater than
 Adding any extra saturated open lengths to either angular flank preserves strict feasibility: in the unnormalized version multiply (3) by the new width. The leading covariance budget in the angular variable is then the square root of $W\int |c_\lambda'|^2-|\int c_\lambda'|^2$; adding a segment of constant saturated tangent contributes its length times $\int|c_\lambda'-c_{\lambda,\mathrm{sat}}'|^2\ge0$ to the radicand. The normal projection difference of the added tangent is zero. This is a simultaneous finite-phase computation on the exact hard boundaries, and not a vanishing-width limit or a claim that all local metric equations follow from (4).
 
 The existing mixed discrepancy is substantial. At $x=0$, $p=-k$, and at the true outermost equator $|z_u|=1$. Its unnormalized magnitude is
-\[
-    (d/e)\,|\sin(2\phi_\lambda(k))-\sin(2\phi_1(k))| .
-\]
+$$
+(d/e)\,|\sin(2\phi_\lambda(k))-\sin(2\phi_1(k))| .
+$$
 At $\lambda=1.62$, $.477<\tan\phi_\lambda(k)<.481$, while $\tan\phi_1(k)=k/e<.270$. The double-angle sines differ by $>.26$. Since the original diagonal speeds are $1,d/e$, this already gives relative metric error $>.26$. Thus (4) has actually changed an integral obstacle without erasing the real pointwise problem.
 
 ## The complete two-sided tube, including the active caps
@@ -111,9 +111,9 @@ Take the negative horizontal direction of the initial section plane. The initial
  L(1.036)\,[1-\cos(2\phi_1(k))]<.226 .
 \]
 Indeed for $0\le x\le L$ the initial tangent's horizontal component is at least $b(x)\cos(2\phi_1(k))$, whereas the final one is at most $b(x)$. For $L\le x\le C$ the initial direction is horizontal and cannot increase its horizontal component. The positive-normal crown support point in the chosen direction therefore lies at distance greater than $10.8(.353)+.535-.553-.226>3.56$ from the **whole initial shaft and upper crown**. This point's height in the initial frame is at least
-\[
-       -2.85(1.036)+10.8\cos(2\delta_\lambda)-.553>6.4 .
-\]
+$$
+-2.85(1.036)+10.8\cos(2\delta_\lambda)-.553>6.4 .
+$$
 Here the center at $x=0$ was fixed and had nonnegative height, and $0<2\delta_\lambda<.40$ follows from the two bounds on the positive tangent angles. The entire initial housing has height $\le1.69$, and its planar-tile foot lies below height 1.63. Thus this very same support point has distance $>3.56$ from the *entire* initial surface.
 
 Four disjoint tiny marks with distinct Hessian Hölder exponents, in the true fixed narrow grip strip, identify four affinely independent fixed spatial points as in R1097. They can be arbitrarily small in $C^2$ and chosen away from the points approaching the full grip diameter. All other pieces are $C^{2,1}$ or better. A hypothetical congruence including reflection is then the identity, ruled out by the support gap. Compactness gives $\delta_E>0$; compact $C^2$ stability retains a genuine uniform signed normal strip .509 for the marked family. Thus the actual closed family has

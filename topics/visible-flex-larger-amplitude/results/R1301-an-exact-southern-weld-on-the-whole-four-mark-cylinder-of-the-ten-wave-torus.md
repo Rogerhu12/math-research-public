@@ -79,8 +79,8 @@ The reference weak map with far Dirichlet data released is onto. Its range conta
 
 At the reference the trial normal slopes at the two flat rims equal $(u_+-u_-)/(2d_{\rm flat})$, where $d_{\rm flat}=1/2048$, in the true original labels. Their tangential cross conormals vanish there and both normal conormal coefficients are strictly positive. The weak form therefore has a rim term
 $$
-   \int (u_+-u_-)
-       [A_+\psi_+-A_-\psi_-]/(2d_{\rm flat})\,dq,\qquad A_\pm>0 ,
+\int(u_+-u_-)
+[A_+\psi_+-A_-\psi_-]/(2d_{\rm flat})\,dq,\qquad A_\pm>0,
 $$
 up to an overall orientation sign. The independent $u_-$ variation forces the trace $\psi_+$ on the other rim to vanish, since $\psi_-$ and the first shoulder are zero. Then the independent $u_+$ variation forces the other conormal to vanish as well.
 
@@ -125,7 +125,7 @@ There is an explicit contradiction from R1299, and it concerns these very radial
 There is also a second independent observation giving a nonrigid material variation. The set of smooth far traces attained by the unrestricted homogeneous tangent space has finite codimension among smooth traces: solve the bordered problems with any smooth prescribed far trace, allowing the finitely many correcting columns. Intersecting with the single condition $d\mathcal H=0$ still leaves infinitely many far traces. Choose one such smooth homogeneous solution whose far trace lies outside the finite-dimensional restrictions of
 $$
                   \operatorname{span}\{1,(F_*-O)_1,(F_*-O)_2,
-                                               (F_*-O)_3\}.
+(F_*-O)_3\}.
 $$
 This is possible by the finite codimension argument and smooth regularity. Subtract its $L^2$ orthogonal projection onto that span and use the remaining smooth trace as an integration weight, taking its symmetry-sector projection if necessary. It is orthogonal to all four rigid restrictions and pairs nontrivially with the chosen trace. Denote its integral against the far trace of $P-P_*$ by $\mathcal B$. The two differentials $(d\mathcal H,d\mathcal B)$ have rank two on the genuine homogeneous kernel. The reference gauge and far boundary have not been reset when taking these integrals.
 

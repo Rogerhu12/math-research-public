@@ -43,11 +43,11 @@ $X_b(\xi)=x(\xi)+d(u_c)\sin\theta(\xi)$. Its derivative tends to $-\cos\beta$; h
 In estimates from now on $\xi$ denotes the *mouth* arclength at $X$, determined by $x(\xi)=X$. Its difference from the foot on (4) is $O(\xi^9)$, so the preceding leading constants are unchanged. Set $h=p_r(u_b(X))\asymp\xi^{9/4}$. On $0\le y\le h$ write $v=y/h$ and $W_0(v)=h^{-3}S_0(hv)$. With $c=a\sec\beta>0$ one has $W_0\longrightarrow(0,-c v^3)$ in $C^1[0,1]$. All limits involving $\tau$ will be uniform for $0\le\tau\le1$.
 
 On this outer support the physical R920 cap at fixed $X$ is unchanged. But the true mouth at that same $X$ has horizontal and vertical shifts $M(\tau,X)$ and $-A(\tau,X)$. Right normalization gives
-\[
- M=\int_X^{X_3}(1-\cos(\tau\psi))\,dq,\quad
- A=\int_X^{X_3}\left(\sqrt{\tan^2\theta+\sin^2(\tau\psi)}
-                                  -\tan\theta\right)dq .
-\]
+$$
+M=\int_X^{X_3}(1-\cos(\tau\psi))\,dq,\quad
+A=\int_X^{X_3}\left(\sqrt{\tan^2\theta+\sin^2(\tau\psi)}
+-\tan\theta\right)dq .
+$$
 Since $\tan\theta$ is bounded below here, Taylor expansion of these genuine integrands in (2) gives
 \[
  M=\tau^2 b^2\cos\beta\,\xi^9(1+O(\xi))/18,\quad
@@ -67,11 +67,11 @@ Indeed $I^2=(16/81)b^2 C\cot\beta\,\xi^9(1+O(\xi))$ and $d(u_b)/h^4\to a/4$. In 
 ## Paying both true transverse displacements and the exact original length
 
 Fix a smooth function $\chi$ on $[0,1]$, equal to one on $[.001,.999]$, strictly positive throughout $(0,1)$, and zero with its first two derivatives at both endpoints. For any scalar mean $\mu$ set
-\[
-   L_\mu(v)=(1-\chi(v))\,W_{0,n}(v)+\chi(v) k_\mu,\qquad
-   k_\mu=\frac{\mu-\int(1-\chi)W_{0,n}}{\int\chi},
-   \qquad D(v)=W_{0,n}(v)-L_{\overline W_{0,n}}(v).
-\]
+$$
+L_\mu(v)=(1-\chi(v))\,W_{0,n}(v)+\chi(v)k_\mu,\qquad
+k_\mu=\frac{\mu-\int(1-\chi)W_{0,n}}{\int\chi},
+\qquad D(v)=W_{0,n}(v)-L_{\overline W_{0,n}}(v).
+$$
 Here $D$ has zero integral. The two scaled Cartesian slopes actually used are
 \[
  W_e=W_{0,e}+\frac{\chi}{\int\chi}\,
@@ -120,10 +120,10 @@ The comparison also explains a defect of applying the unmodified R921 transfer o
 Here are details ensuring the new field can be used on the same closed material surface. On a sufficiently small overlapping angular slab $\delta<\xi<2\delta$, take the R921 actual unit tangent of each fixed-$X$ curve and the new unit tangent, in the same original arclength, and interpolate with a smooth angular cutoff before normalizing pointwise. Both are uniformly close to the original tangent as $\delta\downarrow0$. For the R921 tangent this also follows quantitatively: at any $X$ the zero-perturbation endpoints have moment solution $(a,\rho)=(0,1)$, independently of the original foot. Its integrated Hessian at the guard is positive definite since directions vary over the radial quarter. It remains uniformly invertible nearby. The actual endpoint perturbations are $O(\xi^9)$ from (5); differentiating the common smooth moment equation gives parameter changes $O(\xi^9)$ with $j\le2$ angular derivatives $O(\xi^{9-j})$. This estimate is relative to the true original as a function of $X$, so no assumption that original fixed-$X$ derivatives are constant is involved.
 
 Restore the three physical endpoint components after the interpolation. If $T_*$ is the normalized interpolant, select one smooth nonnegative fixed cutoff $b_0(u)$ compactly supported on an interior subinterval containing two different original tangent directions. Use the tangents
-\[
-   \frac{T_*+b_0(I-T_*T_*^{\mathsf T})v}
-        {|T_*+b_0(I-T_*T_*^{\mathsf T})v|},\qquad v\in\mathbb R^3 .
-\]
+$$
+\frac{T_*+b_0(I-T_*T_*^{\mathsf T})v}
+{|T_*+b_0(I-T_*T_*^{\mathsf T})v|},\qquad v\in\mathbb R^3 .
+$$
 At $v=0$ the derivative of the integrated displacement in the three parameters is $\int b_0(I-T_*T_*^{\mathsf T})\,d\ell_0$, uniformly positive definite near the end: a null vector would have to be parallel to every tangent on the selected interval, contrary to the strict radial turn. The target-minus-displacement tends uniformly to zero with $\delta$, while the second derivatives in $v$ are uniformly bounded. The inverse function theorem with these common bounds therefore gives a unique small correction, continuous in phase and with the two required angular derivatives. Where the interpolant is already either endpoint family this correction vanishes identically. The correction is supported away from the two radial ends; the original tangent jets there were the prescribed ones for both fields and persist under interpolation. Integrating the corrected unit tangent restores exactly both physical endpoints, original speed and both two-jets. All four reflected charts and the full central waist can thus be used on one closed sphere. This graft needs no vanishing-weight subcollar in the old R921 construction. It does not claim that the transition at $\delta<\xi<2\delta$ lies in the new exactly locked domain. The corresponding smaller corner and its actual rigid end do lie there as stated above.
 
 For the held-image test the modifications are confined to these physically interior abscissa slabs next to $\pm X_3$; their horizontal changes relative to their corresponding end pose tend uniformly to zero. The actual rigid longitudinal extremum lies at least $X_e-X_3=.012$ farther out on each side. At the reflected left use its genuine common translation $2D_m$. Taking the slabs small preserves the global extremum used in R920/R921. The caps, true unmarked angle witness and entire fixed open grip are unchanged. No monotonicity of the horizontal coordinate is necessary on the small interpolated slabs for this argument.

@@ -14,10 +14,10 @@ Use the actual middle phase $\tau=S_5(t/.9)$ with constant continuation outside 
                                                                \tag{1}
 \]
 There is one such $\lambda\in[0,1)$ for every $\tau$. To check the actual budgets, the two R915 ideal angular transitions have measure $dX_*=|d\sin\theta_0|+|d\psi|$; their total extra width from the clock is less than .0033. Thus
-\[
-  D_m(1)\le P(1-\cos\gamma)+2(\gamma-\sin\gamma)
-       +(\sin\beta+\sin p_i-\sin p_o)(1-\cos\gamma)+.0033<3.71.
-\]
+$$
+D_m(1)\le P(1-\cos\gamma)+2(\gamma-\sin\gamma)
++(\sin\beta+\sin p_i-\sin p_o)(1-\cos\gamma)+.0033<3.71.
+$$
 Also $D_m(1)>3.445$ from the actual full displacement in R915. On the new ramps $dX\ge d\eta$ and the plateau is genuine. At unit scale the left side of (1) is at least $P_c(1-\cos V)+2(V-\sin V)>3.72$. It is strictly increasing for positive scale. Its analytic function of $\lambda^2$ has strictly positive derivative on $[0,1]$, including at zero. The same representation applies on the right in $\tau^2$. Hence the nonnegative root is continuous at zero, with a smooth positive factor in $\lambda/\tau$ there, and no cap data can be adjusted independently at another phase.
 
 We record conservative phase-uniform bounds. From $\sin(\tau z/2)\ge\tau\sin(z/2)$ one has $D_m(\tau)\ge3.445\tau^2$. By contrast the left side of (1) is at most $\lambda^2\int\eta^2/2$. On each ramp the pushforward $dX-d\eta$ is nonnegative of mass $a-V<.000157$. Therefore $\int\eta^2/2\le P_c V^2/2+V^3/3+(a-V)V^2<4.50$; in particular $\lambda\ge .83\tau$. With $G(X)=\int_{|X|}^{X_e}\sin(\lambda\eta(q))\,dq$ on the main range and zero outside the outer support, put $G=G(0)$. Then
@@ -31,10 +31,10 @@ Let $A=J_\tau-J_0$ be the *actual waist depth increase of the original moving mi
 The strict decimal bounds here and below may be obtained from the alternating sine and cosine series through degrees 13 and 14 (and the next-term error) on the indicated arguments.
 
 On the positive half, right-normalized $f_c(X)=X+\int_X^{X_e}(1-\cos(\lambda\eta))\,dq$. The negative half is obtained by reflection about the moving waist plane $x=D_m$; outside the support the left chamber translates by $2D_m$ and the right is fixed. The two actual *complete disk maps*, on their original plane domains, are
-\[
-           (X,z)\longmapsto (f_c(X),\,\sigma[B+p-G(X)],\,z),
+$$
+(X,z)\longmapsto(f_c(X),\,\sigma[B+p-G(X)],\,z),
                           \quad \sigma=\pm1 .
-\]
+$$
 Their true first column has length one and their second is $e_z$, so each disk is exactly isometric and its nonzero curvature has magnitude at most one. At a shoulder label $s$ their argument is $E_L=x_0(s)+d\sin\theta_0(s)$, not $x_0(s)$. All four end poses and the complete middle waist horizontal pose match by (1). Within either disk the signed normal parallels for $|h|<1$ are disjoint: the generating arch is a graph with tangent angle of absolute value bounded by $V<\pi/2$; each offset has positive tangential multiplier and at fixed horizontal coordinate moves monotonically in its signed normal direction. Extend the graph horizontally through its constant tangent ends before restricting to the disk. The two disks stay apart in signed axial coordinates since $p-G>9.246-4.64>4.60$. Cap-to-middle normal-center or ball comparisons also follow by axial separation of their positions by more than 4.60, allowing the full unit offsets on both. Within-middle and initial closed-sphere comparisons remain the actual R915 ones.
 
 ## Where the true rigid end Cauchy data can reach
@@ -58,9 +58,9 @@ Here the exact input gives $q=C\sin\psi\cos\psi/[(1-C\sin^2\psi)\tan\theta]$ wit
 ## The physical all-pairs chord, including the opposite half
 
 Take any fixed right-wedge mark with world coordinates $(X_w,Y_w,Z_w)$. We just proved $X_w\ge X_2$; also $|Y_w|\le B+p$. The same inequalities apply to right rigid chamber marks. A cap material mark $(X,z)$ has original position $(X,\sigma(B+p),z)$. Marks with $X\ge X_2$ do not move. Otherwise put $a=X_2-X,\ F=f_c(X)-X$. The whole cap generator from $X$ to $X_2$ has true length $a$, including when it traverses the opposite pulse. Since $f_c'\le1$, $F\ge0$; its endpoint chord satisfies
-\[
-                       (a-F)^2+G(X)^2\le a^2 .
-\]
+$$
+(a-F)^2+G(X)^2\le a^2 .
+$$
 Consequently the difference of squared world distances from the given wedge point to the given cap point is
 \[
  [(a-F)^2+G(X)^2-a^2]-2(X_w-X_2)F

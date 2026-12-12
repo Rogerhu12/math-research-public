@@ -6,14 +6,14 @@ All six paths use the true original material sphere and metric of [R1600](R1600-
 
 Write $S=\sin2q$, $C=\cos2q$, $\phi=\pi(1-y)/2$, $w=S\cos\phi-\sigma C\sin\phi$. Use
 $$
-   W=1.5eaw,\quad Z=-2ebw,\quad
-   U_0=(ir-W)/\sqrt{r^2+W^2},\quad V_0=(\sqrt{r^2+W^2}+iZ)/\sqrt{r^2+W^2+Z^2}.
+W=1.5eaw,\quad Z=-2ebw,\quad
+U_0=(ir-W)/\sqrt{r^2+W^2},\quad V_0=(\sqrt{r^2+W^2}+iZ)/\sqrt{r^2+W^2+Z^2}.
 $$
 With the horizontal complex representation take the angular derivative
 $$
-  F_q=(e^{iq}U_0 e^{i\eta}\Re V,\Im V),\qquad
-  V=\sqrt{G_*}\,V_0 e^{i\zeta-i\theta},\quad
-  \theta=\arg\langle\sqrt{G_*}\,V_0e^{i\zeta}\rangle .
+F_q=(e^{iq}U_0 e^{i\eta}\Re V,\Im V),\qquad
+V=\sqrt{G_*}\,V_0 e^{i\zeta-i\theta},\quad
+\theta=\arg\langle\sqrt{G_*}\,V_0e^{i\zeta}\rangle .
 $$
 Here $G_*=r^2+e^2(9a^2/4+4b^2)S^2$ and the angular mean uses uniform $q$. Use the zero-mean primitive and vertical center with velocity $Lr^2(1+\mu)$ and height zero at $x=0$. The horizontal angular derivative is antiperiodic over a half-turn, the vertical derivative has zero mean, and $G=G_*$ everywhere that the mean correction is regular. The lower hemisphere uses the equatorial reflection.
 
@@ -29,14 +29,14 @@ Thus at each temporal endpoint the normalized factors exactly give the true tang
 
 Let $d_\infty=\lim b/r^2>0$ as in [R1609](R1609-exact-angular-metric-and-transverse-energy-on-every-ring-of-a-thick-closed-motion.md). At the north pole the average signed Hessian eigenvalue is a polynomial $H(y)$ from the center. Its trace-free pair in fixed physical horizontal coordinates is, up to a fixed orthogonal coordinate convention,
 $$
-                 (A(y),B(y))+2ed_\infty(\cos\phi,\sigma\sin\phi)
+(A(y),B(y))+2ed_\infty(\cos\phi,\sigma\sin\phi)
 $$
 with $A,B$ polynomials. Indeed in the vertical angular derivative the leading term is $-2ed_\infty r^2 w$ plus the frequency-two tilt coefficients times $r^2$. Both have zero mean at this order. Taking the primitive gives the stated Hessian in the $r\cos q,r\sin q$ chart. The higher angular modes do not enter.
 
 A common full metric would require
 $$
           H^2-(A+2ed_\infty\cos\phi)^2-(B+2ed_\infty\sigma\sin\phi)^2
-               =(L/B_{\rm ref})^2-4e^2d_\infty^2
+=(L/B_{\rm ref})^2-4e^2d_\infty^2
 $$
 where $B_{\rm ref}=.5704$. The functions $e^{ij\phi}$, $-2\le j\le2$, are independent over polynomials in $y$, by complex continuation and successive exponential dominance on an imaginary ray. The order-two coefficient requires $\sigma^2=1$. The first orders then give $A=B=0$ and the constant one forces $H$ to be the original constant. This uses only the finite time dependence of the leading free pole data. Independently [R1750](R1750-the-fourth-transverse-jet-of-the-dihedral-longitude.md) excludes the finite heading corrections at the moving waist for all the six clocks. In applying that result a common metric would force the waist center speed $L$ since the angular tangent has zero transverse derivative there and the endpoint sign is positive.
 

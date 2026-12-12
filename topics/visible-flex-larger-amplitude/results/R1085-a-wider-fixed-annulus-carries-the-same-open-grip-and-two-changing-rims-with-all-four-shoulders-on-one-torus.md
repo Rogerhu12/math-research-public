@@ -22,9 +22,9 @@ For reference take the R1072 full diagonal wall transport, with $d=z-4,\ D=\sqrt
 All primitives start at their lower reference values. On the upper and lower side of the twist use two separate balanced bumps $l_\pm$ supported in $2.291<\pm d<2.299$, each with open opposite unit plateaus and zero integral in **true $v$**, as in R1081. These supply independent signed anchor directions for each of the two ends. The three types of velocities are disjoint when the twist is active; both $Y,\Omega$ return to zero on the true end collars. The real terminal shooting condition here is $\int H_v\,dv=2.55$; then the complementary bare upper cap is translated to height 5.25. At $\gamma=.8$ the height is $>3.1$ for sufficiently small $\zeta$, and at .99 the plateaus of combined true $z$-length 4.06 give a height $<1.84$. Strict decrease gives a single true root for both walls, continuous as $\zeta\to0$. The full surface has rigid lower and translated upper complements *only at this reference stage*.
 
 Here are the true whole-image radius estimates for the widened input. At $\zeta=0$ each angular arclength shift is onto. The image is hence the global ambient shear $(x,y,w)\mapsto(x+\eta(y)+\bar a(w),y,w)$ of the bare widened torus with its straight vertical section shortened to the positive length $\int H_v\,dv$; $\bar a(H)=A$ and in the end neighborhoods it uses the original translated cap formulas. The planar profile is the $1.27$-parallel of a convex body, hence has both normal balls up to $1.27$ by convex projection outside and uniqueness of the ray to the core for inward distance $<1.27$. Rotating gives a normal tube of at least $\min(1.27,1.08)=1.08$, since the closest polar angle is unique off the axis and the axis is at distance at least 1.08. This covers the entire torus, including joins. Along the full image-height interval the uniform derivative bounds $|\bar a'|<.142,|\bar a''|<.545$ are the direct R1072 bounds: on the support of $W$ the translation $A$ is constant, elsewhere $H_z\ge1$, $|A_{zz}|<.112+.067(1.875)/.30<.531$ (on the $j$ taper $|a'|<.067$), and $|H_{zz}|<.092$. The Hessian norm of the total shear on the chord box is $<.545$; every derivative and every secant shear has both singular values between $1/1.095$ and $1.095$, using the transverse row bound $\sqrt{.108^2+.142^2}$. Taylor pairing of each true chord with the transported normal gives the reciprocal ordered-normal bound and thus
-\[
-       {\rm reach}\ \ge (1/1.095^2)/(1.095/1.08+.545)>.53 .
-\]
+$$
+{\rm reach}\ \ge(1/1.095^2)/(1.095/1.08+.545)>.53 .
+$$
 Indeed for a bare pair the quadratic normal term is bounded by $|\Delta P|^2/(2\cdot1.08)$; normalizing the transported normal costs at most $1.095$, adding the Taylor remainder costs at most $.545|\Delta P|^2/2$, and the new chord has length at least $|\Delta P|/1.095$. Multiple nearest points below the claimed radius would contradict this inequality. The compact-path strong-$C^2$ stability argument of R1081 then gives reach $>.52$ for a fixed sufficiently small $\zeta>0$, with both true transverse bumps and the re-shot terminal height.
 
 ## The entire held face with all its rims available
@@ -49,11 +49,11 @@ For the top face use the R1083 cylindrical isometry $(x,y,8)\mapsto(\sin(kx)/k,y
 ## All four full shoulder continuations, including the exact flat two-jets
 
 Use actual meridian arclength $u$ outward from its face on each branch and original $\theta\bmod2\pi$, $E=|F_{0,\theta}|,\,G=|F_{0,u}|$. On a true shoulder and a short continuation down or up the adjoining wall, reconstruct $F_\theta=ET,\ F_u=GU$ by the R1083 system
-\[
- U_\theta=\frac{E_u-G_\theta(T\cdot U)}{G[1-(T\cdot U)^2]}
-                   [T-(T\cdot U)U]+b T\times U,\qquad
- T_u=(G U_\theta+G_\theta U-E_u T)/E .
-\]
+$$
+U_\theta=\frac{E_u-G_\theta(T\cdot U)}{G[1-(T\cdot U)^2]}
+[T-(T\cdot U)U]+b T\times U,\qquad
+T_u=(G U_\theta+G_\theta U-E_u T)/E .
+$$
 At each $u$ the initial unit angular anchor $v=U(0,u)$ and scalar $b(\theta,u)$ are controls; the true sphere-valued end equation is $U(2\pi,u)=v$. All R1083 rank hypotheses hold here on each **new** branch. At nonflat stations $U_z=z_u/G\ne0$, $T_\theta=\nu JT,\nu>0$. Writing $V=G\,\delta U=Q T+(Q_\theta/\nu)JT+Z e_z$ enforces $V_\theta\cdot T=0$, and $V\cdot U=0$ determines $Z$. Cutting off backward homogeneous endpoint lifts gives both endpoint components with periodic scalar controls. On a flat station the true in-plane anchor multiplier is $\exp(-.0033\pi r^2/4)\ne1$ by the physical shear calculation (3) of R1083, valid also at $r=2.43,3.47$, and the second endpoint direction is supplied by one nonzero vertical $b$ variation. Hence a finite collection of angular trigonometric tests and real anchor rotations gives the full uniformly bounded finite return right inverse $M^t(MM^t)^{-1}$ on each new compact branch. The analytic finite-dimensional IFT followed by the $C^j$ ordinary $u$-equation without loss of unknown derivatives gives a solution throughout for all sufficiently small true controls. Here $j=3$ suffices; finite higher angular regularity can be retained. The integrability $(ET)_u=(GU)_\theta$ preserves the actual angular position period. Orientation of the bottom and top arcs may change the sign of $z_u$ or $r_u$; neither the nonzero-rank argument nor the flat multiplier changes.
 
 There is a real issue at the bottom flat joins: the polygonal face is piecewise analytic and must keep its original fixed grip and the supporting plane $z=0$. We describe controls ensuring both spatial matching and nonnegative true height. Define a smooth-enough extension of $P_k$ through each planar boundary by the *same sum* of the line bending formulas on a physical neighborhood; if two exterior lines become active outside the planar annulus, this extension is only a trial map. Its derivative still has rank two there by closeness to the planar identity. Let $n_k(X_h)$ be its upward unit normal, and use the trial ambient field
@@ -70,10 +70,10 @@ We record bounds for fitting the two speeds without losing that lower support. A
 with positive constants. In the original unoffset $\ell^8$ quadrant with horizontal excess $s$ its rise is $.08-(.08^8-s^8)^{1/8}=s^8/(8(.08)^7)+O(s^{16})$. The vertical correction from the Euclidean normal offset relative to its value at zero is $O(s^{14})$, the horizontal coordinate is $s+O(s^7)$, and the arclength parameter is asymptotic to $s$, with nonzero derivative there. This proves the bounds and gives an analytic one-sided extension of the meridian to the edge. There are analogous bounds for all finitely many one-sided derivatives used below.
 
 The trial planar tensor $dP_k^TdP_k-I$ is identically zero on the planar material annulus. In its smooth extension all its derivatives through order at least 20 vanish at each planar boundary. Those derivatives on a fixed neighborhood are $O(k)$, by the line formulas and compactness, for $k$ in a small fixed interval; the positive-part power 40 supplies ample derivatives. By Taylor along a segment from the nearest edge, outside at distance $O(u)$ this defect and its derivatives through order e.g. 6 are $O(k u^{10})$ or smaller (take the available extra derivatives). For $B_k$ the vertical derivative is $n_k$, perpendicular to $dP_k+z\,dn_k$, and the extra horizontal metric error is $O(kz)$ since $dn_k=O(k)$ in these norms. The original projected material position differs by $O(u)$ from its edge projection, with $\theta$ derivatives uniformly bounded. Thus, if $E_B,G_B$ are the trial angular and meridional speeds, uniformly in $C^j_\theta$
-\[
+$$
       E_B-E,\ G_B-G=O(k u^8),\qquad
-      (E_B-E)_u=O(k u^7),\qquad (G_B-G)_\theta=O(k u^8).
-\]
+(E_B-E)_u=O(k u^7),\qquad(G_B-G)_\theta=O(k u^8).
+$$
 This uses $E,G$ bounded below at the true edge; the normal-extension coordinates are physical Cartesian coordinates after the horizontal reference shear, not the undeformed polar coordinates.
 
 On the actual bent face calculate $b_B=(U_B)_\theta\cdot(T_B\times U_B)/(1-(T_B\cdot U_B)^2)$, $v_B=U_B(0,u)$ from that trial field, likewise on the curved side using its *own* unit tangents when defining trial data. To secure real analyticity in the open curved variable without analytical continuation through changing angular line-cut positions, one may use for the entire adjacent shoulder

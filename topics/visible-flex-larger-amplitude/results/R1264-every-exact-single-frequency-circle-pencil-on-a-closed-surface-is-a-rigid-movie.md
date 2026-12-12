@@ -85,7 +85,7 @@ In particular, wherever $Q\ne0$ the center differential has rank at most one. Th
 
 For completeness, there is an even shorter coordinate check for this immersion-center corollary. At a fixed point choose a material basis with $dX$ columns $e_1,e_2$. The two infinitesimal identities in (4) make the columns of $dW$ have the form
 $$
-                     (0,A,B),\qquad(-A,0,C),\qquad A,B,C\in\mathbb C .
+(0,A,B),\qquad(-A,0,C),\qquad A,B,C\in\mathbb C .
 $$
 Equation (5) gives
 $$
@@ -202,8 +202,8 @@ For example, take $h=n\cdot X$, subtract its perpendicular constant from $X$, an
 
 Substitution gives
 $$
- F_t=x_0+n h+y_0\cos t+z_0\sin t
-                   +P\cos t+(n\times P)\sin t .
+F_t=x_0+n h+y_0\cos t+z_0\sin t
++P\cos t+(n\times P)\sin t .
 $$
 Since $P\perp n$, its last two terms are $R_n(t)P$. Therefore
 $$

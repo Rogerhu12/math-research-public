@@ -30,13 +30,13 @@ For either component f of the actual periodic cubic interpolant, write
 
 The six required derivatives are
 
-\[
+$$
 \begin{array}{lll}
- C=\int Kf,& C_q=\int Kf',& C_w=\int zKf',\\
- C_{qq}=\int Kf'',& C_{qw}=\int zKf'',&
- C_{ww}=\int z^2Kf''.
+C=\int Kf,&C_q=\int Kf',&C_w=\int zKf',\\
+C_{qq}=\int Kf'',&C_{qw}=\int zKf'',&
+C_{ww}=\int z^2Kf''.
 \end{array}
-\]
+$$
 
 Each integral is split at the actual cubic-spline knots inside the angular window. On every resulting segment the integrands have degree at most nine. The same five-point Gauss rule therefore evaluates all six exactly for the finite interpolant, up to floating-point arithmetic. Moving internal knots introduce no extra derivative terms because the cubic interpolant is C2.
 
@@ -80,10 +80,10 @@ Thus
 \[
  \kappa_z=-\kappa(1-\kappa)H',
 \]
-\[
- \kappa_{zz}=\kappa(1-\kappa)
-       [(1-2\kappa)(H')^2-H''].
-\]
+$$
+\kappa_{zz}=\kappa(1-\kappa)
+[(1-2\kappa)(H')^2-H''].
+$$
 
 The signs and powers of epsilon needed for differentiation in the signed u coordinate are retained. The flat and cylindrical plateaus have their exact constant-curvature derivatives. Every mixed material derivative follows from the fixed linear change u=cX-sY.
 
@@ -172,10 +172,10 @@ The radial graph has
 \[
  I=\rho^2[\sigma+\cot^2(v)\,dv\otimes dv],
 \]
-\[
- II=\frac{\rho}{W}
-      [\sigma-dv\otimes dv+\cot(v)\operatorname{Hess}_\sigma v].
-\]
+$$
+II=\frac{\rho}{W}
+[\sigma-dv\otimes dv+\cot(v)\operatorname{Hess}_\sigma v].
+$$
 
 Here II uses the positive-sphere convention above. The support condition is exactly
 
@@ -190,10 +190,10 @@ The bound on both absolute principal curvatures is exactly the pair of matrix in
  \sigma-p\otimes p+\cot(v)\operatorname{Hess}_\sigma v
  \preceq Q,
 \]
-\[
- Q=\frac{W}{\sin v}
-        [\sigma+\cot^2(v)p\otimes p].
-\]
+$$
+Q=\frac{W}{\sin v}
+[\sigma+\cot^2(v)p\otimes p].
+$$
 
 These identities follow by writing log(rho)=log(r)-log(sin(v)) in the standard radial-graph first and second fundamental forms. They permit an independent local test of the physical curvature bound.
 
@@ -201,12 +201,12 @@ For a fixed v and p, the two matrix inequalities are affine constraints on the H
 
 In spherical latitude coordinates, a scalar function v(phi,theta) has orthonormal Hessian components
 
-\[
- H_{11}=v_{\phi\phi},\quad
- H_{12}=\frac{v_{\phi\theta}+\tan\phi\,v_\theta}{\cos\phi},
- \quad
- H_{22}=\frac{v_{\theta\theta}}{\cos^2\phi}-\tan\phi\,v_\phi.
-\]
+$$
+H_{11}=v_{\phi\phi},\quad
+H_{12}=\frac{v_{\phi\theta}+\tan\phi\,v_\theta}{\cos\phi},
+\quad
+H_{22}=\frac{v_{\theta\theta}}{\cos^2\phi}-\tan\phi\,v_\phi.
+$$
 
 The hard data determine the change from x to phi. Hence the analytic jets above also provide these components without altering the material or spatial input.
 

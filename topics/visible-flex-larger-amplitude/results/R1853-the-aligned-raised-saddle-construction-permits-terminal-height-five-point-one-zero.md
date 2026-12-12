@@ -7,11 +7,11 @@ Use the exact hard data and registered zero-yaw disks of R1879. Replace the uppe
 \[
  H(t)=4.35+.75 S(2t),
 \]
-\[
- S(v)=\frac{\exp(-1/v)}
-             {\exp(-1/v)+\exp(-1/(1-v))}
- \quad(0<v<1)
-\]
+$$
+S(v)=\frac{\exp(-1/v)}
+{\exp(-1/v)+\exp(-1/(1-v))}
+\quad(0<v<1)
+$$
 
 with the constant extensions 0 and 1. The lower disk is the registered J image. Thus the final height is 5.10. The same argument permits any higher final height on the same schedule.
 
@@ -132,11 +132,11 @@ For a high plate and lambda at most .6, use (2) and (4) to obtain
 
 For the remaining lambda the horizontal and vertical lower bounds are both positive, yielding
 
-\[
+$$
  |V-\lambda U|^2
- \ge(2.23+1.20h-1.044\lambda)^2
-   +[(4.01-.045h)\lambda-2.0001]^2.
-\]
+\ge(2.23+1.20h-1.044\lambda)^2
++[(4.01-.045h)\lambda-2.0001]^2.
+$$
 
 The right side is increasing in h. Half its derivative is bounded below by
 
@@ -150,20 +150,20 @@ For either low plate and lambda at most .49 use the horizontal bound 2.23-1.473 
 
 For a turn and lambda at most .6 the horizontal bound 3.05-1.473 lambda suffices. For lambda at least .6, (6) and the vertical bound give
 
-\[
+$$
  |V-\lambda U|^2
- \ge(3.05-1.473\lambda)^2
-                    +(3.94\lambda-2.0001)^2.
-\]
+\ge(3.05-1.473\lambda)^2
++(3.94\lambda-2.0001)^2.
+$$
 
 This also exceeds (1+lambda) squared.
 
 In both quadratic comparisons the coefficients in
 
-\[
- (a-b\lambda)^2+(d\lambda-c_0)^2-(1+\lambda)^2
-   =A\lambda^2-2B_1\lambda+C
-\]
+$$
+(a-b\lambda)^2+(d\lambda-c_0)^2-(1+\lambda)^2
+=A\lambda^2-2B_1\lambda+C
+$$
 
 are
 

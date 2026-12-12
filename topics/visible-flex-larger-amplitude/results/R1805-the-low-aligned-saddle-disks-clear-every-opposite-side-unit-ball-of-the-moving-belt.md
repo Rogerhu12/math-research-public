@@ -39,17 +39,17 @@ $$
 $$
 Indeed the second horizontal component of the inside center is
 $$
- y\left(\frac{{\cal A}_{\kappa+b^2}(y)}y
-                   -\frac{|b|A}{\sqrt Q}\right).
+y\left(\frac{{\cal A}_{\kappa+b^2}(y)}y
+-\frac{|b|A}{\sqrt Q}\right).
 $$
 The factor is positive because $B\ge\sqrt{8/9}$ and
 $|b|A/\sqrt Q<.227$. It is at most
 $1-\sqrt{8/9}/8<.883$. Also
 $$
- f\le\frac{2}{9}\frac{R^2-\eta^2}{2}
-              -\frac18\frac{\eta^2}{2}
-   =.16-\frac{25}{144}\eta^2
-   \le.16-.1735\eta^2 .
+f\le\frac{2}{9}\frac{R^2-\eta^2}{2}
+-\frac18\frac{\eta^2}{2}
+=.16-\frac{25}{144}\eta^2
+\le.16-.1735\eta^2 .
 $$
 Together with $n_z>.962$, this proves (3).
 
@@ -119,13 +119,13 @@ where $[v]_+=\max(v,0)$.
 
 For the horizontal part use (5) and (3). For the vertical part use
 $$
- \begin{split}
- Z+k+1.043h-C_z
- &\ge2k-hS(kc+1/\sqrt2)-.001h-.418\\
- &\hspace{1em}+(\sqrt2kc-1)m_0+d_0\eta^2\\
- &\ge2k-\sqrt2hS-.001h-.4181+d_0\eta^2\\
- &\ge D_h+d_0\eta^2 .
- \end{split}
+\begin{split}
+Z+k+1.043h-C_z
+&\ge2k-hS(kc+1/\sqrt2)-.001h-.418\\
+&\hspace{1em}+(\sqrt2kc-1)m_0+d_0\eta^2\\
+&\ge2k-\sqrt2hS-.001h-.4181+d_0\eta^2\\
+&\ge D_h+d_0\eta^2 .
+\end{split}
 $$
 The last step follows from
 $$
@@ -135,8 +135,8 @@ $$
 
 For fixed $h$, the expression (7) decreases on $0\le\eta\le1.2$. Its first term has negative derivative. Where the second term is active, the total derivative is negative by the rational comparison
 $$
- 2d_0(1.2)(1.5819+1.44d_0)
-       <\beta(2.227-1.2\beta).
+2d_0(1.2)(1.5819+1.44d_0)
+<\beta(2.227-1.2\beta).
 $$
 Here $D_h\le1.5819$ and $R_h\ge2.227$ were used. At inactive points only the negative first derivative remains. Therefore it suffices to set $\eta=1.2$.
 
@@ -231,8 +231,8 @@ $$
 The second difference is positive in the present range by (12). Since
 $2\cos B=\sqrt2h$ and $2\sin B\ge2-h^2$, the actual distance is at least
 $$
- \sqrt{(1.58+1.414h)^2+
-                (1.5819-3.244h-h^2)^2}-.0001 .
+\sqrt{(1.58+1.414h)^2+
+(1.5819-3.244h-h^2)^2}-.0001 .
 $$
 The polynomial under the square root has the uniform lower bound
 $$

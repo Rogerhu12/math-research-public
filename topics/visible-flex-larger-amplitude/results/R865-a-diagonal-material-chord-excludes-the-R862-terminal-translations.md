@@ -7,10 +7,10 @@ Take the actual R862 upper curved-to-flat junction \(u=L_0\) on the positive cap
 The large R862 left cap clock, in \(\ell=-x\), is supported in \([.205,1.31]\); the right one, in \(\ell=x\), in \([.345,1.31]\). Both have maximum .79, are nonnegative throughout, have two .165 ramps and zero terminal angle. The transverse signs of the axial displacements are opposite on the two modules. Independent rectifying controls restore the exact same desired translation on both cap signs of each end, and are supported only in the initial rising ramps. In particular the two true \(\ell=1.31\) exit points have precisely those original rigid endpoint positions plus the respective translations, for every admissible small nonzero fan. The common registration has no effect on this pair's separation.
 
 At the last phase the total loss of separation in the original \(x\) direction is at most
-\[
-        [(1.31-.205)+(1.31-.345)](1-\cos(.79))
-                       =2.07(1-\cos(.79)).
-\]
+$$
+[(1.31-.205)+(1.31-.345)](1-\cos(.79))
+=2.07(1-\cos(.79)).
+$$
 Indeed each loss is the actual integral of \(1-\cos h\) over its own support. The difference of the signed \(y\) translations is the sum of the two integrals of \(\sin h\). As in R862 each ramp has mean angle one half the peak and \(\sin(v\theta)\ge v\sin\theta\), so the sum is at least \(1.74\sin(.79)\). The left positive and right negative cap points already differ by \(2Y_0\ge .89\) in \(y\) at the reference phase. At corresponding opposite upper abscissae they also have the same actual transverse \(z\), by reflection of the reference section, and neither end translation changes \(z\). Their final Euclidean separation is therefore at least
 \[
        \sqrt{\,[2.62-2.07(1-\cos(.79))]^2+
@@ -27,9 +27,9 @@ Write \(z=f_c(x)\) for the upper R846 graph, let \(q(x)=(x,f_c(x))\), choose its
 The true outer-lip parallel is regular and strictly monotone in abscissa by R846. Its planar distance to the graph is at most .212, so \(x_0>1.098\). At \(x=1.25\) the left side is greater than 1.31: the explicit unmodified derivative \(f'=.70x(5-x^2)/(9\sqrt{1-x^2/9})\) there exceeds .36 and \(d(L_0)\ge.205\). Thus \(x_0<1.25\). Symmetry gives \(-x_0\) for the left endpoint.
 
 Parameterize the original material diagonal by the upper section coordinate \(-x_0\le x\le x_0\), with signed radial arclength \(w(x)=-Cx/x_0\). At the two ends these are exactly \(w=C,-C\), respectively, so the endpoints are the prescribed positive and negative cap junctions in (1). In the top central band \(|w|\le B\) put \(u_*=0\); on either true roll put \(u_*=|w|-B\). Write \(d=d(u_*)\). The exact induced line element on these three charts is
-\[
-     (1-\kappa(x)d)^2(1+f_c'(x)^2)\,dx^2+dw^2 .
-\]
+$$
+(1-\kappa(x)d)^2(1+f_c'(x)^2)\,dx^2+dw^2 .
+$$
 In the center \(d=0\); the interfaces have matching first derivatives in the signed coordinate. This formula keeps the real nonconstant angular metric of each signed roll, including both softened ends. Cauchy--Schwarz gives for the entire actual material path length \(L_{\rm diag}\)
 \[
   L_{\rm diag}^2\le (2x_0)^2\left\langle

@@ -79,7 +79,7 @@ $$
 Thus for $z=Y-a$ on the indicated ball,
 $$
                     |z-U_0|\le\frac1{200}+\frac1{1000}
-                                      +\frac1{100}=\frac2{125}=:d.
++\frac1{100}=\frac2{125}=:d.
 $$
 For any unit vector $u$ and $|z-u|\le d<1$, the normalization map
 $N(z)=z/|z|$ satisfies
@@ -225,9 +225,9 @@ For example, (24)'s second equation follows because $Q_v$ is perpendicular to $Q
 
 Thus a later solver is not free to prescribe $p$ and $b$ independently and ignore their periods. The initial position, its actual tangent, its actual curvature, and its full frame period have all been supplied together. At $Z=0$, (23) reduces to the complete R1261 formulas
 $$
- p=\sqrt{1+\eta^2\cos^4v},\qquad
- b=\frac{\eta\cos v\sin v(3+\eta^2\cos^4v)}
-                  {1+\eta^2\cos^4v}.
+p=\sqrt{1+\eta^2\cos^4v},\qquad
+b=\frac{\eta\cos v\sin v(3+\eta^2\cos^4v)}
+{1+\eta^2\cos^4v}.
 $$
 
 ## 6. Four actual world ports and the unchanged witness means
@@ -241,8 +241,8 @@ $$
 $$
 This formula permits either an initial-point anchor or a zero-mean center curve. When $\Gamma_t(0)=0$ it reduces to the former $d_t=\Gamma_t(\pi/2)$. The relevant backgrounds have the actual identities
 $$
- \Gamma_t(q+\pi/2)={\cal S}_t(\Gamma_t(q)),\qquad
-                         {\cal S}_t^4=\operatorname{id}.
+\Gamma_t(q+\pi/2)={\cal S}_t(\Gamma_t(q)),\qquad
+{\cal S}_t^4=\operatorname{id}.
 $$
 Let $R_0(t)$ be the actual first-port Bishop frame. Define the first world curve and all its copies by
 $$
@@ -304,7 +304,7 @@ Thus the zero and first Fourier modes of each of $\delta p,\delta b$ vanish. The
 
 Conversely, every smooth pair $\widetilde p,\widetilde b$ with precisely these six coefficients zero is realized by a variation of actual curves. Take the periodic zero-mean primitive $A$ of $\widetilde p$, and solve
 $$
-                         -(\partial_v^2+1)B=\widetilde b
+-(\partial_v^2+1)B=\widetilde b
 $$
 with zero mean and zero first harmonics. On frequency $m\ge2$, this is simply division by $m^2-1$. Equations (30) hold. Choose the actual raw path
 $Y_s=U_0+s(A N_0+B Q_0)$ and apply the nonlinear construction (4)--(15) for sufficiently small $s$. Its closure correction has derivative $a'(0)=0$, because (30) already makes the derivative of its complete mean zero. Hence its actual tangent variation is (29), and its actual curvature variations are the required pair by (31).
@@ -368,8 +368,8 @@ $$
 $$
 so its entries must use the newly generated $p,b$ and the actual background $H$. The mean-section identity is still
 $$
- 1-|C_q|^2=\frac12
-   \left\langle H(v)H(w)|Q(v)-Q(w)|^2\right\rangle_{v,w}
+1-|C_q|^2=\frac12
+\left\langle H(v)H(w)|Q(v)-Q(w)|^2\right\rangle_{v,w}
 $$
 when $\langle H\rangle=1$. It is strictly positive for a genuinely nonplanar regular section, because a constant binormal would put the whole curve in one plane. But no uniform $.15\eta^2$ lower bound is claimed for arbitrary free $Z$: the perturbation could cancel the seeded nonplanarity.
 

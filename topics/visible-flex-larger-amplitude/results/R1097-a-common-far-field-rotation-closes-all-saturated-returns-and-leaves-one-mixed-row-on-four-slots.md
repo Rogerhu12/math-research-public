@@ -19,11 +19,11 @@ Set $f_k=\sqrt{1+(1-\lambda^2)k^2},\ h_k=\sqrt{1+(1-\lambda^{-2})k^2}$, $d=\sqrt
 This is the true unit upward normal perpendicular to both outer tangents $a_\lambda=(f_k,0,\lambda k)$, $b_\lambda=(0,h_k,k/\lambda)$. They have the same mutual and individual inner products at every phase. Fix the proper orthogonal map $Q_\lambda$ sending $a_1,b_1,n_1$ to $a_\lambda,b_\lambda,n_\lambda$. Each remote affine tile of $A_\lambda+B_\lambda$ uses this **same rotation**. Its translation may depend on the tile. The old opposite sign at the negative tail would have produced several different rotations.
 
 Let the auxiliary core have the offset rectangle $[-2.8,4.75]^2$ as its top plateau. In $(x,y,z)$ take the convex seed
-\[
- \sum_{s\in\{x-4.75,\,-2.8-x,\,y-4.75,\,-2.8-y\}}
-             (s_+/.003)^6
-        + ((z+1.76)/.01)^2\le1.
-\]
+$$
+\sum_{s\in\{x-4.75,\,-2.8-x,\,y-4.75,\,-2.8-y\}}
+(s_+/.003)^6
++((z+1.76)/.01)^2\le1.
+$$
 Its boundary is regular $C^5$ by the nonzero vertical derivative off $z=-1.76$ or an active support with nonzero derivative there. Let the original material housing be the boundary of the true Euclidean $R=1.75$ exterior parallel of this seed, equipped with its actual smooth material charts. The top is $z=0$ and the bottom $z=-3.52$ over the plateau rectangle; all other points have $-3.52\le z\le0$. Use at all phases the one Cartesian map
 \[
          \Phi_\lambda(x,y,z)=A_\lambda(x)+B_\lambda(y)+z n_\lambda.       \tag{1}
@@ -63,10 +63,10 @@ In fact the two eigenvalues of the initial $2\times2$ block are $1\pm k/d$, and 
 ## Injectivity and uniform curvature on the actual moving sphere
 
 The ambient map (1) is injective. We give a global secant bound also used for normal pairs. At a point of the entire parameter box $J=D\Phi_\lambda=(A_\lambda',B_\lambda',n_\lambda)$. The last-column mixed vector has norm $<.652$. Indeed the individual components have magnitudes at most .596 and .261, respectively. For the first this follows from
-\[
- n_\lambda\cdot A_\lambda'(p)
-       =[-\lambda k h_k f_\lambda'(p)+ f_k h_k\lambda p]/d,
-\]
+$$
+n_\lambda\cdot A_\lambda'(p)
+=[-\lambda k h_k f_\lambda'(p)+f_k h_k\lambda p]/d,
+$$
 which increases from $-\lambda k h_k/d$ to zero. For the second replace the numerator by $-k f_k h_\lambda'(q)/\lambda+f_k h_k q/\lambda$. Its derivative in $q$ is strictly positive since $h_k>k(1-\lambda^{-2})q/h_\lambda'(q)$. These estimates hold regardless of the sign of the material derivative $p'$. At a point, the upper horizontal Gram block is at least $I$; hence $\sigma_{\min}(J)\ge\sqrt{1-.652}>.589$.
 
 On the straight segment connecting arbitrary parameter points the averaged columns $\bar A,\bar B$ still have horizontal components at least .835, 1 in their respective orthogonal coordinate directions, so their Gram block is at least $.835^2 I$. Their mixed vector against the constant $n_\lambda$ is the average of vectors of norm $<.652$. The smaller eigenvalue of the two-block scalar lower bound, with diagonal $(.835^2,1)$ and off-diagonal $-.652$, is $>1/2.37^2$. Thus every physical secant length is at least its original parameter length divided by 2.37. This applies to the full convex parameter box even though the housing itself is just its closed surface.
@@ -101,10 +101,10 @@ All phase maps and their two spatial derivatives are continuous on the compact m
 ## A joint initial diameter and a distance to the entire initial image
 
 At the initial phase the ambient formula is $\Phi_1=(x,y,P(x)+P(y))+z n_1$. Its Lipschitz constant is $<1.171$. In fact its Gram has upper block $I+ss^T$, mixed vector $(s-g)/d$, and last entry 1, with $s=(p(x),p(y)),\ g=(k,k)$. Put $u=|s|^2$; $|s-g|^2+u\le|g|^2=.1568$ since $0\le s_i\le k$. Thus the largest eigenvalue is at most
-\[
- 1+\tfrac12\{u+\sqrt{u^2+4(.1568-u)/d^2}\}
-   \le 1+\sqrt{.1568}/d <1.171^2 .
-\]
+$$
+1+\tfrac12\{u+\sqrt{u^2+4(.1568-u)/d^2}\}
+\le 1+\sqrt{.1568}/d<1.171^2 .
+$$
 The middle expression decreases on $0\le u\le.1568$, as follows by differentiating and using $1/d^2>.1568$. The actual seed is in $[-2.803,4.753]^2\times[-1.77,-1.75]$. Its diameter is $<10.69$ and the unsheared parallel adds at most 3.5; consequently the entire initial housing has diameter $<16.63$.
 
 For the mast cross-pairs, let $c_{\rm tip}=c_1+10.8n_1$; its two horizontal coordinates are $C-10.8k/d\in(.53,.55)$ and its vertical coordinate is $2P(C)+10.8/d<10.96$. Each mapped seed horizontal coordinate lies between $-2.803+1.75k/d$ and $4.753+1.77 k/d$, hence differs from the corresponding tip-center coordinate by at most 4.70. The seed height in this map is bounded below by $-2P(2.803)-1.77/d>-.605-1.647$, using $P(2.803)=.133+.28(.603)<.303$ (twice its exact value is .60368). Its upper bound is $2P(4.753)<1.70$. The tip-center distance to the entire seed image is therefore bounded by

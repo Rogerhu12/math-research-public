@@ -64,10 +64,10 @@ where $s_*$ is the outer limit of the chosen collar in the increasing $s$ direct
 For a smooth test $\psi(X,u)$ write $\psi^*(s,u)=\psi(X(s,u),u)$. By (2)
 $$
 \begin{split}
- \int P\,\psi_X(X(s,u),u)\,ds\,du
-   &=\int \big(m\partial_u\psi^*-rn\partial_s\psi^*
-                    -m\psi_u(X(s,u),u)\big)\,ds\,du\\
-   &=\int\big(p l\psi^*-m\psi_u(X(s,u),u)\big)\,ds\,du .
+\int P\,\psi_X(X(s,u),u)\,ds\,du
+&=\int \big(m\partial_u\psi^*-rn\partial_s\psi^*
+-m\psi_u(X(s,u),u)\big)\,ds\,du\\
+&=\int\big(p l\psi^*-m\psi_u(X(s,u),u)\big)\,ds\,du .
 \end{split}
 $$
 There is no starting boundary contribution since $n=0$. The first term uses $p l=(p/r)X_s$, so ordinary monotone substitution gives (4). In particular this calculation does not divide by $l$ or discard any possible singular part of the pushforward.
@@ -111,9 +111,9 @@ $$
 $$
 Thus $|D|\le\sqrt{2a_0\Phi}+\mathbf 1_{U<z}R$. The source difference is bounded by a constant times $|D|$ by (3). The right side of (5) is bounded above by
 $$
- C\sqrt{a_0}\,E + C\sqrt{E\,V(z)\langle R\rangle}
-               -z'\langle R\rangle
- \ \le\ C\left(\sqrt{a_0}+\frac{V(z)}{z'}\right)E .
+C\sqrt{a_0}\,E+C\sqrt{E\,V(z)\langle R\rangle}
+-z'\langle R\rangle
+\ \le\ C\left(\sqrt{a_0}+\frac{V(z)}{z'}\right)E .
 $$
 By concavity $a_0\le V(z)/z$. As $V(z)\to0$, the coefficient is $o(1/X)$, even for a start flat to all orders. In particular on a sufficiently short interval $E'\le E/X$. Integrate from $\epsilon$ to any $X$ in this interval and use $E(\epsilon)=O(\epsilon^2)$. This proves $E=0$. Strict increase of $V$ now gives $U=z$.
 

@@ -20,8 +20,8 @@ $$
 $$
 Identify the two sector rays after one boundary period. The cone angle at the tip is the integral in (1). Away from the tip the cone is flat. The tangent to the boundary has polar angle $\theta+\arccos h_s$, so its signed geodesic curvature toward the cone interior is
 $$
- k_C=\frac{\sqrt{1-h_s^2}}h-\frac{h_{ss}}{\sqrt{1-h_s^2}}
-     =\frac{1-f_{ss}}{\sqrt{2f-f_s^2}}.
+k_C=\frac{\sqrt{1-h_s^2}}h-\frac{h_{ss}}{\sqrt{1-h_s^2}}
+=\frac{1-f_{ss}}{\sqrt{2f-f_s^2}}.
 $$
 The cone is a disk since the angular speed is positive and the boundary distance from its apex is positive. It may be realized as a portion of a round cone with the same total sector angle in order to apply the classical gluing theorem for convex surfaces. This realization need not be the original spatial straight cone. The projected boundary need not be a circle.
 
@@ -37,7 +37,7 @@ For completeness, choose a sequence $t_n\to t$. The normalized convex bodies hav
 
 On the interior of the physical disk the limiting convex surface and each member carry the same smooth strictly positive metric. Pogorelov's local regularity of convex surfaces with regular metrics makes every such patch regular and strictly convex. Choose a small supporting-plane section strictly inside a larger regular patch of the limit. On a smaller section the nearby surfaces are convex graphs over a common planar disk, with uniformly bounded slopes by convexity and convergence to the regular limiting graph. The preimages of the graph charts in material coordinates are uniformly Lipschitz locally: the fixed material metric is uniformly equivalent to Euclidean coordinates and the graph maps have bounded slopes. The graph $v_n$ obeys
 $$
- \det D^2v_n = K(p_n)(1+|Dv_n|^2)^2 ,
+\det D^2v_n=K(p_n)(1+|Dv_n|^2)^2,
 $$
 where $p_n$ is inverse horizontal projection into the material chart. The right sides are bounded above and below by positive constants. Uniform convergence to the strictly convex limiting graph supplies nested interior sections with uniform normalization. The interior convex Monge--Ampère estimates give uniform $C^{1,\gamma}$, then $C^{2,\gamma'}$ estimates on a smaller section: $K(p_n)$ is uniformly Lipschitz and the gradient factor is now uniformly Hölder. In material coordinates the horizontal projection is an isometry to the graph metric. Its second derivatives obey the coordinate transformation equation for the two Levi-Civita connections. Uniform bounds on its first derivatives and on the graph derivatives therefore give precompactness in spatial $C^2$ of the material embeddings. The unique marked limit identifies every subsequential limit. A finite covering gives the claim on each prescribed compact subdisk. One can normalize every realization by the position and an oriented orthonormal material frame at a fixed regular pole. This gives one strongly continuous choice of actual spatial representatives.
 
@@ -55,21 +55,21 @@ A spatial rotation of order four preserving the original curve must fix its arcl
 
 Use the actual R1600 latitude $x=2$ and the axial cone vertex $P=0$. The northern portion has $II>0$, as shown in the last section. The material half-turn and two vertical mirrors reduce every angular test to $0\le q\le\pi/2$. On this interval the source obtains the original position, first derivatives and second angular derivative from the same directed Taylor transport for $G,G',\int G^{-2}$. Put $E=F_x^2$, $F=F_x\cdot F_q$, $G=F_q^2$ in the boundary metric formulas only. Then $ds=\sqrt G\,dq$ and
 $$
- k_M=\frac{\gamma_{qq}\cdot(F_x-F F_q/G)}
-            {G\sqrt{E-F^2/G}},\qquad
- f_{ss}=\frac{f_{qq}-(\gamma_q\cdot\gamma_{qq})f_q/G}{G}.
+k_M=\frac{\gamma_{qq}\cdot(F_x-F F_q/G)}
+{G\sqrt{E-F^2/G}},\qquad
+f_{ss}=\frac{f_{qq}-(\gamma_q\cdot\gamma_{qq})f_q/G}{G}.
 $$
 The shift of the physical curve by a quarter turn is the same, up to an ambient rotation, as changing the sign of $e$ at fixed $q$. Both signs of the physical curve are evaluated directly. The entire material cap has the same metric after this relabeling; the metric and the arclength density of the boundary are quarter-periodic. The half-turn and axis mirrors hold for both endpoint words and all their interpolations. A quarter shift exchanges $t$ and $1-t$, so $0\le t\le1/2$ covers all continuous time.
 
 The finest whole-rectangle check uses 1,024 closed angular cells and 48 closed time cells. Its outward-rounded inequalities, weakened to the displayed precision, are
 $$
- \begin{aligned}
-  C_z&>.46854,& \det(C_{xy},\gamma_{q,xy})&>1.13469,\\
-  C\cdot e_r&>.97725,&\det(C,\gamma_q,\gamma_{qq})&>.61479,\\
-  C\cdot N&>.29091,& 2f_t-f_{t,s}^2&>1.17455,\\
-  k_M+k_{C,t}&>.10784,&
-  (2\pi)^{-1}\oint\theta_t'\,ds&<.96415 .
- \end{aligned}
+\begin{aligned}
+C_z&>.46854,&\det(C_{xy},\gamma_{q,xy})&>1.13469,\\
+C\cdot e_r&>.97725,&\det(C,\gamma_q,\gamma_{qq})&>.61479,\\
+C\cdot N&>.29091,&2f_t-f_{t,s}^2&>1.17455,\\
+k_M+k_{C,t}&>.10784,&
+(2\pi)^{-1}\oint\theta_t'\,ds&<.96415 .
+\end{aligned}
 $$
 The positive radial component makes the total azimuthal turn one by homotopy to the original material unit radial field. Each spatial cone determinant above uses material $q$, which has positive speed in $s$. The original radius is in $(1.161108263,1.161108265)$. The two-point endpoint bound is $2ea(2)>.36770560$. Continuity of the original coefficients gives $2ea(2+\varepsilon)>.36770$ on a sufficiently small nonempty interval of positive $\varepsilon$. Thus a genuine closed subdisk of the strong path retains this material bound. Reflecting the entire construction in the horizontal plane gives the southern path.
 

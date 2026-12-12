@@ -81,8 +81,8 @@ This proves the local exterior radius-two inequality including every new cone. T
 
 In the x wall write $e_s=(-t_x,0,P)$, $n_x=(P,0,t_x)$. The circular edge has centre $C_0$ in that wall and expression $C_0-R(\sin\alpha\, e_s+\cos\alpha\, e_y)$. The fan of outward normals begins at $n_x$ and turns toward the circle centre. Adding these unit normals gives
 $$
- C_0-(R-\sin\theta)(\sin\alpha\,e_s+\cos\alpha\,e_y)
-       +\cos\theta\, n_x .
+C_0-(R-\sin\theta)(\sin\alpha\,e_s+\cos\alpha\,e_y)
++\cos\theta\, n_x .
 $$
 The available angle at zero is
 $$
@@ -109,17 +109,17 @@ $$
 $$
 The two new edges have length factor $\sqrt{1+v^2}$. The face curvature and edge angles give
 $$
- \Delta H_K=
- \int\left[2\sqrt{1+v^2}\psi(v)-E\sqrt{1+t^2}
-            +\frac{2P Wv'}{G(v)^2}\right]ds .
+\Delta H_K=
+\int\left[2\sqrt{1+v^2}\psi(v)-E\sqrt{1+t^2}
++\frac{2P Wv'}{G(v)^2}\right]ds .
 $$
 Integrating the last term by parts, using $W'=v-t$, gives
 $$
 \begin{split}
- \Delta H_K&=\int[\Psi(v)-\Psi(t)-\Psi'(t)(v-t)]ds,\\
- \Psi(v)&=2\sqrt{1+v^2}\psi(v)
- -\sqrt2(v-t)\arctan\frac{v+t}{\sqrt2 P},\\
- \Psi''(v)&=\frac{2(\psi(v)-\sin\psi(v)\cos\psi(v))}{(1+v^2)^{3/2}}>0.
+\Delta H_K&=\int[\Psi(v)-\Psi(t)-\Psi'(t)(v-t)]ds,\\
+\Psi(v)&=2\sqrt{1+v^2}\psi(v)
+-\sqrt2(v-t)\arctan\frac{v+t}{\sqrt2 P},\\
+\Psi''(v)&=\frac{2(\psi(v)-\sin\psi(v)\cos\psi(v))}{(1+v^2)^{3/2}}>0.
 \end{split}
 $$
 For the last identity $\psi'=P(v-t)/(\sqrt{1+v^2}G^2)$. Thus every nontrivial cut increases the integrated mean curvature of the unit parallel body. Its change in area is $\Delta A_K+\Delta H_K$.
@@ -143,8 +143,8 @@ $$
 $$
 Here $\pi(x)$ is the unique core foot, n the direction from that foot to x and V a velocity transporting the solid. For clarity, use the coordinates $u_1=X-x,\ u_2=Y-y$ in each affected rectangle. On rays of fixed $u_1/(u_1+u_2)$ the removed triangle ends at
 $$
- u_1+u_2=\left(\frac{u_1}{(u_1+u_2)W_y}
-                 +\frac{u_2}{(u_1+u_2)W}\right)^{-1}.
+u_1+u_2=\left(\frac{u_1}{(u_1+u_2)W_y}
++\frac{u_2}{(u_1+u_2)W}\right)^{-1}.
 $$
 Transport this radial value by its exact increment, cutting the shift off smoothly to zero in a fixed small excess over it. The axis margins make this possible uniformly and the map is increasing on each ray for nearby controls. At the two end heights the velocities tend uniformly to zero since both widths are linear in the distance to the end with strictly positive coefficients. Elsewhere the tangent arc joins give continuous control derivatives by equality of values and slopes. The construction thus transports the compact solid with continuous velocities, extended by zero elsewhere on the solid. Testing a distance minimum on the transported old minimizer and on the reverse image of the new one proves the derivative formula by the unique foot. Continuity holds also in k.
 

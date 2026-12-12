@@ -42,10 +42,10 @@ actual43 读取的是已经形成并保存为 binary64 的短 J，然后用 long
 
 $$
 \begin{aligned}
-z_1&=v,& k_1&=A_1z_1,\\
-z_2&=v+\tfrac h2k_1,& k_2&=A_2z_2,\\
-z_3&=v+\tfrac h2k_2,& k_3&=A_3z_3,\\
-z_4&=v+hk_3,& k_4&=A_4z_4,\\
+z_1&=v,&k_1&=A_1z_1,\\
+z_2&=v+\tfrac h2k_1,&k_2&=A_2z_2,\\
+z_3&=v+\tfrac h2k_2,&k_3&=A_3z_3,\\
+z_4&=v+hk_3,&k_4&=A_4z_4,\\
 \mathcal R[A_1,A_2,A_3,A_4]v
 &=v+\tfrac h6(k_1+2k_2+2k_3+k_4).
 \end{aligned}
@@ -103,16 +103,16 @@ $$
 
 $$
 R(hA)=I+hA+\frac{h^2A^2}{2}
-             +\frac{h^3A^3}{6}+\frac{h^4A^4}{24}.
++\frac{h^3A^3}{6}+\frac{h^4A^4}{24}.
 $$
 
 记 xi=h gamma sqrt(7m^2-16)。两特征值的模平方为
 
 $$
 |R(i\xi)|^2
- =\left(1-\frac{\xi^2}{2}+\frac{\xi^4}{24}\right)^2
-   +\left(\xi-\frac{\xi^3}{6}\right)^2
- =1-\frac{\xi^6}{72}+\frac{\xi^8}{576}.
+=\left(1-\frac{\xi^2}{2}+\frac{\xi^4}{24}\right)^2
++\left(\xi-\frac{\xi^3}{6}\right)^2
+=1-\frac{\xi^6}{72}+\frac{\xi^8}{576}.
 $$
 
 所以 xi非零时，该模超过1当且仅当 xi平方超过8。这个事实来自有限多项式恒等式，不是数值特征值估计。
@@ -132,7 +132,7 @@ $$
 
 $$
 \eta_i=G_iG_{\rm in}^{-1}\eta_{\rm in}
-       +h\sum_{j<i}a_{ij}G_iG_j^{-1}L_j,\qquad
++h\sum_{j<i}a_{ij}G_iG_j^{-1}L_j,\qquad
 L_i=G_iA_iG_i^{-1}\eta_i
 $$
 
@@ -156,10 +156,10 @@ $$
 
 $$
 H_mAH_m^{-1}
- =\gamma
- \begin{pmatrix}
- -4&\sqrt7\,m\\-\sqrt7\,m&4
- \end{pmatrix}.
+=\gamma
+\begin{pmatrix}
+-4&\sqrt7\,m\\-\sqrt7\,m&4
+\end{pmatrix}.
 $$
 
 证明只需先算
@@ -178,11 +178,11 @@ $$
 
 $$
 H_iH_j^{-1}
- =\left(\frac{r_i}{r_j}\right)^4
-  \begin{pmatrix}
-  1&0\\
-  \frac{m}{\sqrt7}(1-b_i/b_j)&b_i/b_j
-  \end{pmatrix}.
+=\left(\frac{r_i}{r_j}\right)^4
+\begin{pmatrix}
+1&0\\
+\frac{m}{\sqrt7}(1-b_i/b_j)&b_i/b_j
+\end{pmatrix}.
 $$
 
 它保留了跨级坐标变化；同 x 的第2/3级局部 A 仍可能因其实际状态不同而不同。实际新入口若采用此思路，所有模式耦合必须保留，不能将完整非零 A 替换为112个独立零参考块。节点还须唯一，不能对同一共享节点用两个略异的原 r/w 位值。端口只在原出口作用一次，四级内部用原 engine Pi 坐标。

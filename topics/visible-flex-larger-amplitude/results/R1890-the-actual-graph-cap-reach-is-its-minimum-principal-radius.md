@@ -12,7 +12,7 @@ Let $M$ be a compact $C^2$ regular graph over a convex planar domain with $C^2$ 
 
 First there is no off-diagonal local minimum of the ambient chord length on $M\times M$. Of two distinct points choose the one of smaller height, say $P=(p,f(p))$, and write $Q=(q,f(q))$, $d=q-p$, $a=f(q)-f(p)\ge0$. Move the first point along the actual graph above $p+sd$, $s\ge0$. Convexity of the plane domain allows this even from the rim. Concavity gives $df_p(d)\ge a$. The right derivative at zero of half the squared distance to $Q$ is
 $$
-                      -|d|^2-a\,df_p(d)\le-|d|^2-a^2<0 .
+-|d|^2-a\,df_p(d)\le-|d|^2-a^2<0 .
 $$
 This argument also covers the case of two boundary points without any assumption on the signs of their outward conormals.
 
@@ -38,16 +38,16 @@ $$
 $$
 in the disk interior and the actual maximal principal curvature at the rim is below $\Lambda$, then $C<\Lambda$. Indeed if $C\ge\Lambda$ is attained at an interior point, the eigenvalues there are $\lambda=C>\mu=K/\lambda$. Work in a normal orthonormal frame principal at that point with indices $1,2$. The larger eigenvalue is smooth locally. Its first derivatives there are $\nabla_i B_{11}=0$ and
 $$
- \nabla_{ii}\lambda=\nabla_{ii}B_{11}
-              +2(\nabla_iB_{12})^2/(\lambda-\mu).
+\nabla_{ii}\lambda=\nabla_{ii}B_{11}
++2(\nabla_iB_{12})^2/(\lambda-\mu).
 $$
 Codazzi gives $\nabla_1B_{12}=0$. Differentiating the determinant twice in direction one yields
 $K_{;11}=\mu\nabla_{11}B_{11}+\lambda\nabla_{11}B_{22}$.
 The commuted Codazzi identity used in R1878 gives $\nabla_{22}B_{11}=\nabla_{11}B_{22}+K(\lambda-\mu)$. Consequently at this maximum
 $$
- 0\ge\mu\lambda_{;11}+\lambda\lambda_{;22}
- =K_{;11}+K(\lambda^2-K)
-     +\frac{2\lambda}{\lambda-\mu}(\nabla_2B_{12})^2 .
+0\ge\mu\lambda_{;11}+\lambda\lambda_{;22}
+=K_{;11}+K(\lambda^2-K)
++\frac{2\lambda}{\lambda-\mu}(\nabla_2B_{12})^2 .
 $$
 This contradicts (1). The regularity through the pole follows from the R1878 coefficient bounds and elliptic bootstrap. The maximum argument applies to any smaller compact subdisk with its own boundary data as well.
 

@@ -32,11 +32,11 @@ For the first lower bound use $.975(6.10)\sin(.26)[1-.26^2/4]>1.50$ times $t^2$,
 On this interval $1-\cos a\,J_0(a)\ge .737a^2$, using $\cos a\le1-.497a^2,\ J_0(a)\le1-a^2/4+a^4/64$, and $1-\cos a\,J_0(a)\le.75a^2$. The first term is $>.303t^4$ and the loss from replacing the last factor by one is $<.0078t^6$. For the upper bound add $.020(2a)^2/2$ from the remaining positive measure and the full .1525 axial cost times $t^2$.
 
 The previous cap lemma about the inward convex-graph normal slab applies verbatim *within each cap*: the two true material maps are unchanged up to their common rigid motions. Across caps the original maximum $y$ separation is .576 and the axial gap exceeds 6.258. The new translation changes the squared chord by at most
-\[
-  T_c^2+1.152T_c-12.516B_c+B_c^2
- \le [1.152(1.597)-12.516(.1525)]t^2+
-       [1.597^2-12.516(.29)+.47^2]t^4<-.068t^2 .
-\]
+$$
+T_c^2+1.152T_c-12.516B_c+B_c^2
+\le[1.152(1.597)-12.516(.1525)]t^2+
+[1.597^2-12.516(.29)+.47^2]t^4<-.068t^2 .
+$$
 The actual initial-to-terminal changes in the two pre-bends increase the right side by less than $.01t^2$, as already required in R1134. Thus **any pair on the union of both entire prescribed caps** continues to obey every original material path upper bound. At full phase the original upper $+y$ proximal support exceeded .285 and the whole original image had $y<.288$. Formula (2) gives a held distance $>1.487>.20D_0$ since $D_0<7.12$. The same original open grip of diameter $>1.54$ is still fixed pointwise.
 
 ## The finite physical stretch is picked by whole area, and it changes volume
@@ -114,10 +114,10 @@ In particular neither the old exact raw angular row nor its former zero mixed ro
 \]
 
 Here are the estimates giving (9), including the useful sign in the compression. Put $\mu=t^2w,\ \xi=kY_0,\ |\xi|\le\mu x,\ x=.269(.021+.266y)$; it is legitimate to keep this common $\mu$ because both $k$ and $1-m$ contain $w$. The contribution of $A^2 z_v^2/h^2$ differs by less than $10^{-6}$ from
-\[
+$$
              \left(1+\frac{-.025\mu-(1-\lambda)\xi}
-                                      {1-\lambda\xi}\right)^2 .
-\]
+{1-\lambda\xi}\right)^2 .
+$$
 Dropping the numerator's square for a lower estimate gives $l_-< 2(.025+.78x)/(1-.22x)+10^{-6}<.061+.114y$. The largest *positive* value of the unsquared correction is at $\xi=-\mu x$; it is at most $\mu(.78x-.025)_+$. The additional positive rate from the two physical horizontal $z$ components in (8) is $<.0018$. Indeed $|q'X|\le .062(\pi/3.05)(1.267)s_\theta/2$, and $h>.9829$. On $0\le y\le1$, $2(.78x-.025)_++(.78x-.025)_+^2+.001801 <.002+.076y$ by checking the two endpoints and the positive-part breakpoint of this convex piecewise quadratic minus its linear bound. In particular $r^2<1.078$.
 
 Also $|C/h|/H(s,u)<.0441\,y s_\theta+10^{-7}$, and $|d_s|=.0572t^2\tau(1-c)$. This proves the mixed bound in (9), using $|H-1|<4\cdot10^{-9}$: the tighter factors $.0441$ and $1.078(.0572)(2)<.1234$ absorb the $10^{-7}$ error because $y+\tau\ge1$. For the angular diagonal use $q^2-1\le .128(1-c)/2$ and $|2C d_s/h|/H^2\le .0051y\tau s_\theta(1-c)+10^{-7}\le.005101$. Further $r^2d_s^2/H^2<.0142\tau^2$. The reference ratio $H(s,v)^2/H(s,u)^2$ differs from one by less than $10^{-8}$. This yields the two angular bounds in (9) with their indicated signs.
@@ -129,9 +129,9 @@ Finally test both signs of the actual symmetric $2$ by $2$ error matrix with $M=
  j^2\le .124^2-(.124^2-.045^2)y^2+.045(.124).
 \]
 The quadratic difference is positive: its constant is $>.01166$, its negative linear coefficient has magnitude $<.0240$, and its positive quadratic coefficient is $>.01335$; the minimum is at least $.01166-.0240^2/[4(.01335)]>.0008$. The estimate for $j^2$ used $y\tau\le1/2$, not an assumption that the horizontal and transverse components can both equal one. For its positive part use
-\[
-       (M-a_+)(M-l_+)>.138(.195-.115y^2).
-\]
+$$
+(M-a_+)(M-l_+)>.138(.195-.115y^2).
+$$
 After subtracting the same bound on $j^2$ this is positive at both endpoints in $y^2$, hence throughout. The separate diagonal margins are positive, so the two determinant tests show the operator norm is **strictly below .216**. On the two true distal cap charts and small physical extensions the previously fixed metric errors are arbitrarily small; before the short joins the raw map is already the actual rigid end pose. This proves the whole assertion, for the very same positive initial parameters and exact same original target as R1134.
 
 There remains a physical error at known original marks. At $t=1,\theta=\pi/2$, $w=1$, choose the $+y$ support mark. It has $Y_0>.285,\ X=0,\ T_y=0$ by symmetry. Thus $A\le.975-(.26)(\pi/3.05)(.285)<.899$, $h\ge1-.22(.269)(.288)>.9829$, and the tiny $p$ terms in (8) do not change $r^2<.838$. The radial error there exceeds .162. At midheight $\theta=\pi$, the $+x$ support mark has $T_y=1,\ Y_0=k=q'=0$ (the equality to zero here refers to these last three quantities). There $w=p=0,\ A=1,\ \phi=.52,\ H=1$; the true normalized mixed entry is $.22(.52)=.1144$. The new whole bound and the two nonzero evaluations concern one finite spatial family with both real caps, its own true two-jet and a common original metric; they do not imply convergence to $10^{-6}$ by evaluating it more finely.

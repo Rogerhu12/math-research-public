@@ -47,21 +47,21 @@ $$
 $$
 The unaveraged squared transverse speed divided by $s$ is
 $$
- d^2=(\rho+s a_1 c)^2+\tfrac14s^2a_1^2y+s(v+b_1 c)^2
-           -s^2\frac{y(C+Jc)^2}{1+ty}.
+d^2=(\rho+s a_1 c)^2+\tfrac14s^2a_1^2y+s(v+b_1 c)^2
+-s^2\frac{y(C+Jc)^2}{1+ty}.
 $$
 
 Thus $[d^2]=\rho^2+s(v_0+2v_1 v+v_2v^2)$ with
 $$
- v_0=s a_1^2(1-\tfrac34 V)+b_1^2(1-V)
-     -s(U C_0^2+YJ^2),\quad v_1=-sU C_0\,2\alpha b_*,
- \quad v_2=1-s U(2\alpha b_*)^2
+v_0=s a_1^2(1-\tfrac34 V)+b_1^2(1-V)
+-s(U C_0^2+YJ^2),\quad v_1=-sU C_0\,2\alpha b_*,
+\quad v_2=1-s U(2\alpha b_*)^2
 $$
 where $C_0=C|_{v=0}$. Use the larger root $v$ of this quadratic with right side $d_0^2+sf$, using the R1609 regularized difference $(u^2-\rho^2)/s$. Then
 $$
- \delta=f+2(\rho a_1+v b_1)c+
-    (\tfrac34s a_1^2+b_1^2)(V-y)
-    +s\left(UC^2+YJ^2-\frac{y(C+Jc)^2}{1+ty}\right).
+\delta=f+2(\rho a_1+v b_1)c+
+(\tfrac34s a_1^2+b_1^2)(V-y)
++s\left(UC^2+YJ^2-\frac{y(C+Jc)^2}{1+ty}\right).
 $$
 The code factors the first harmonic by
 $$
@@ -70,9 +70,9 @@ $$
 $$
 Consequently when $\alpha=e,v=L$ both this expression and $C$ vanish exactly. For the fixed-point test put $j=v_1+v_2v$ and use
 $$
- \partial_f\mathcal L=
- \left[\frac{s\delta}{d(d+d_0)}
- \frac{v+b_1c-2s\alpha b_* y(C+Jc)/(1+ty)}{j}\right].
+\partial_f\mathcal L=
+\left[\frac{s\delta}{d(d+d_0)}
+\frac{v+b_1c-2s\alpha b_*y(C+Jc)/(1+ty)}{j}\right].
 $$
 This follows by differentiating the rationalization, since $dv/df=1/(2j)$.
 

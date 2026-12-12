@@ -40,12 +40,12 @@ By cosine cancellation and the bound on the singular part in (1),
  r_{\rm hor}<.003+b+.0642<.912 .
 \]
 Here $r_{\rm hor}$ means world horizontal distance to the axis. For the initial top graph, $Z_0\le.064+.0001\pi+.709<.774$, and the inner cap top has $z<.839$. On the initial active part,
-\[
- R_0+Z_0
- \le b +\int_A^B(\sin\theta-\cos\theta)_+
-       [r+.0001/\sqrt{(\theta-A)(B-\theta)}+p_m]d\theta
- < b+.064(\sqrt2-1)+.0001\pi+.002 .
-\]
+$$
+R_0+Z_0
+\le b+\int_A^B(\sin\theta-\cos\theta)_+
+[r+.0001/\sqrt{(\theta-A)(B-\theta)}+p_m]d\theta
+<b+.064(\sqrt2-1)+.0001\pi+.002 .
+$$
 The bound on the middle packet follows from $|(\sin-\cos)'|\le\sqrt2$ and the given support. On the inner cap $r_{\rm hor}\le a+.003$. The outer turn and lower housing have $z\le0$. Together these give $r_{\rm hor}+\max(z,0)<.914$ on the initial closed shell. Place four disjoint arbitrarily small stationary marks on the interior left floor, away from the grip points below; the absolute height range may be enlarged to $[-.701,.839]$. All the other estimates just made remain strict for such marked sites. For two points with the upper height $z\ge0$, their squared distance is bounded by $(1.826-z)^2+(z+.701)^2$, a convex expression whose maximum on $[0,.839]$ occurs at an endpoint and is $<1.96^2$. If both heights are negative the same bound at zero applies. This proves $D_0<1.96$, using the true positions of the high small-radius stations and the true low outer contour.
 
 The upper original and terminal maxima occur on the horizontal inner cap. All angles on its outward subsequent graph are negative, and the outer turn, vertical wall and bottom assembly lie lower. Thus the original maximum exceeds the terminal maximum by exactly $h>.404>.20D_0$. The distance from any initially highest point to the entire final surface is at least this height difference. A closed small rectangle on the stationary left floor contains $(-.32,\pm.25,-.70)$; the floor has radius $>b-.0642>.70$ (using $C_m>.706$), so this grip has diameter at least .50. To distinguish congruences, the four small marks have different critical spatial Hölder exponents in their second derivative and four affinely independent centers. Concretely put a small smooth cutoff times $|p-p_i|^{2+\alpha_i}$ in the floor graph near each center, with distinct $0<\alpha_i<1$ and arbitrarily small smooth constant height offsets so the centers are affinely independent. All other sites are spatially $C^{2,1}$ at least. Any isometry between the two endpoint images, including a reflection, must fix these four centers, hence be the identity. Held excludes this identity. Compactness of orthogonal maps and boundedness of translations along any minimizing sequence give $\delta_E>0$.
@@ -94,18 +94,18 @@ The remaining terms, after subtracting the reference, are
 The term with $H_{vv,s}$ vanishes exactly for this physical $H$. Thus $Y_v=\mathcal A\,Y_s+B$. Finite products and the inverse bounds show $\|\mathcal A\|_\sigma\le M_0,\ \|B\|_\sigma\le M_1\|Y\|_\sigma$, for finite $M_0,M_1$ independent of $\sigma$ under the two provisional bounds. For instance $\|c\|_\sigma\le (p_0/4)^2(2/h_0)(2/p_0)+2\|H_{vv}\|/p_0$; for $c-c_0$ use $1/P-1/P_0=-(P-P_0)/(P P_0)$. The same products give locally uniform Lipschitz bounds for $\mathcal A,B$ in $Y$. All coefficients are continuous in $v$ even at the joins, with sufficient one-sided smoothness to give Lipschitz real second derivatives there. No estimates take $v$-derivatives of $H_{vv}$ through a type boundary.
 
 Take $M=M_0+1,\ \sigma_*=5+M|I^+|$, and now choose $0<\delta_K<.0002$ so small that $\delta_K e^{2\sigma_*}\le h_0/4$. This proves the two provisional bounds including that on $H_s$. The strictly noncircular $K$ is fixed here for all phases. In (4), $\|\eta_t-\beta_c\|_{\sigma_*}\le |d_t|+\epsilon e^{4\sigma_*}$. By the power series for sine, cosine and the inverse around $\beta_c$, choose one positive $\epsilon$ small enough that uniformly in $t$
-\[
- \|(\lambda\sin\eta_t-P_0(v_c),\partial_s\eta_t)\|_{\sigma_*}
-       <(p_0/8)\exp(-M_1|I^+|).
-\]
+$$
+\|(\lambda\sin\eta_t-P_0(v_c),\partial_s\eta_t)\|_{\sigma_*}
+<(p_0/8)\exp(-M_1|I^+|).
+$$
 The real shift $d_t\to0$ uniformly as $\epsilon\to0$. There is no demand that one fixed nonzero Fourier packet be analytic with a prescribed norm on arbitrarily many enlarged strips: every width and every amplitude in these choices is fixed once.
 
 For details of the full-interval estimate, truncate the equation for $Y$ to modes $|m|\le n$, evaluating the displayed analytic algebra expressions on the polynomial state before projecting the resulting right hand side. The finite ordinary equations are locally Lipschitz in the state. On either side of $v_c$ put $l=|v-v_c|,\ \sigma(l)=\sigma_*-Ml$. Along the ODE the upper right derivative of the weighted sum satisfies
-\[
- D^+\|Y_n\|_{\sigma(l)}
-   \le (-M+M_0)\|D Y_n\|_{\sigma(l)}
-       +M_1\|Y_n\|_{\sigma(l)} .
-\]
+$$
+D^+\|Y_n\|_{\sigma(l)}
+\le(-M+M_0)\|D Y_n\|_{\sigma(l)}
++M_1\|Y_n\|_{\sigma(l)}.
+$$
 This follows coefficient by coefficient, using the triangle inequality at zero coefficients, the sign of $\sigma'$, and the norm-one Fourier projection; reversing the time orientation does not affect the upper bound. Gronwall and the initial choice keep the norm below $p_0/8$ for the full interval, so the solution continues to both actual ends. On a strip narrower by one, the Fourier tail and any fixed first few angular derivatives are uniformly bounded and small for large modes, from the reserve in the exponential. The equation gives a uniform $v$-derivative bound on such narrower strips. Arzelà–Ascoli on individual coefficients and summation of the exponentially bounded tails give convergence of a subsequence and its angular derivatives on a still narrower strip, uniformly in $v$. Equivalently use the integral equations for each fixed mode: the algebra products and their inverses converge there and their integrated equations pass to the limit. The resulting solution obeys the same bound on the variable strip by lower semicontinuity of the nonnegative Fourier sum. It is $C^1$ in $v$ with angularly analytic coefficients.
 
 For uniqueness and phase dependence use for the difference a strip narrower by a further unit, with the same slope $-M$. The term $(\mathcal A(Y)-\mathcal A(\widetilde Y))\partial_s\widetilde Y$ is bounded by a constant times the difference norm there, because the derivative of $\widetilde Y$ is bounded by the preceding larger strip. The former energy inequality thus applies with a different zeroth-order constant. It gives uniqueness of this constructed analytic solution and continuous dependence on the phase there. It also gives convergence to the reference to arbitrary accuracy in the few fixed real derivatives used below as $\epsilon\to0$ (with the first-order bound directly proportional to the initial norm). These conclusions apply on all of $I^+$, regardless of which side of the two zero-curvature parallels the evaluation point lies.

@@ -63,11 +63,11 @@ all four moments, hence every $Q_s$, are constant. These are different fields on
 ## The complete finite radial row and both endpoint collars
 
 Set $b_1=|Y_{\phi_1,u}|^2,\ b_\theta=|Y_{\phi_\theta,u}|^2$. Choose one fixed pair of actual $u$-endpoints $u_-,u_+$ strictly containing all the supports over all stations and still interior to the band (allowing the ends of a slightly larger physical subband). For $a$ near 1 define
-\[
- J=\int_{u_-}^{u_+}\!
- \frac{b_1-a^2b_\theta}
-              {1+\sqrt{1+\epsilon^2(b_1-a^2b_\theta)}}\,du .
-\]
+$$
+J=\int_{u_-}^{u_+}\!
+\frac{b_1-a^2b_\theta}
+{1+\sqrt{1+\epsilon^2(b_1-a^2b_\theta)}}\,du .
+$$
 This is the actual axial displacement divided by $\epsilon^2$. At $\epsilon=0$, (4) gives $J=(1-a^2)Q_s/2$ and $J_a(1)=-Q_s<0$. The exact positive-radicand neighborhood and the nondegeneracy are uniform over the compact $(s,\theta)$ cylinder. The implicit function theorem and uniqueness on overlaps give one smooth positive periodic-in-$s$ solution $a(s,\theta,\epsilon)=1+O(\epsilon^2)$. The estimate holds with every fixed finite number of $s,\theta$ derivatives. At $\theta=0,\pi$, $a=1$ exactly. Now put
 \[
  c(s,u)=\int_{u_-}^{u}
@@ -75,11 +75,11 @@ This is the actual axial displacement divided by $\epsilon^2$. At $\epsilon=0$, 
  \qquad F_\theta=X+\epsilon aY_{\phi_\theta}+\epsilon^2 cN .    \tag{5}
 \]
 The integrand uses the actual variables at $u'$. Both $c$ and the transverse field are identically zero on the two open collars, including all their jets. In particular the actual position and the two jets close in both directions, and the whole angular period is paid. Directly,
-\[
- \partial_u F_\theta=\sqrt{1+\epsilon^2(b_1-a^2b_\theta)}\,N
-                         +\epsilon aY_{\phi_\theta,u},\qquad
+$$
+\partial_u F_\theta=\sqrt{1+\epsilon^2(b_1-a^2b_\theta)}\,N
++\epsilon aY_{\phi_\theta,u},\qquad
  |\partial_u F_\theta|^2=1+\epsilon^2b_1 .
-\]
+$$
 At the two endpoint phases the genuine maps are exactly $X+\epsilon Y_{\phi_1}$ and $X-\epsilon Y_{\phi_1}$. Uniform $C^k$ closeness for fixed $k$ gives a smooth family of embeddings for sufficiently small $\epsilon$ by openness about the fixed compact embedding $X$. It retains a common positive lower normal radius: use any radius strictly below the reference normal injectivity radius, compactness for separated parameters and the inverse function theorem for the nearby normal maps on a slightly larger tube. The two endpoint images have different enclosed volumes for all sufficiently small positive $\epsilon$: their difference is $2\epsilon\int\langle Y_{\phi_1},\nu\rangle dA+O(\epsilon^3)$, and the chosen three nonnegative translates have nonzero flux by the fixed-sign choice. The endpoint images are therefore incongruent under the full Euclidean group. Their quotient Hausdorff distance is positive: a realizing sequence with distance tending to zero has bounded translations and compact orthogonal parts and hence has a convergent subsequence to an actual congruence. The common exterior contains a fixed open grip. None of $0.03D_0$, the required grip diameter or the required held displacement is deduced from these qualitative assertions. All three entries of $I_{F_\theta}-g_\epsilon$ are $O(\epsilon^2)$ uniformly, with the radial entry identically zero. Indeed $Y_{\phi_\theta}$ is an infinitesimal bending of the same midpoint, the discrepancy $\epsilon(a-1)Y_{\phi_\theta}$ is $O(\epsilon^3)$ in every fixed norm, and $c$ is uniformly bounded there. Decreasing $\epsilon$ changes (3) and does not establish refinement to zero strain on a fixed nonzero input.
 
 ## A closed-characteristic right inverse including the missing period
@@ -105,10 +105,10 @@ Indeed, with $Z=P T+C N+Q B$ the radial row is $2C_u=D_{uu}$. The other rows are
  wP_s-uQ_s=D_{ss}/2+(\kappa w-u)C .
 \]
 Put $d=wP-uQ,\ m=\kappa P+Q$. Then $2m=D_{su}-C_s-d_u$, $P=(d+um)/v,\ Q=m-\kappa P$. Differentiating $d$ at fixed $u$ and using $w_s=v'-\kappa'u$ gives
-\[
- \dot d-\frac{v'-\kappa'u}{v}d
-   =D_{ss}/2+(\kappa w-u)C+\dot u(D_{su}-C_s).
-\]
+$$
+\dot d-\frac{v'-\kappa'u}{v}d
+=D_{ss}/2+(\kappa w-u)C+\dot u(D_{su}-C_s).
+$$
 The integrating factor is exactly $u^{-2}$, by (1). Thus the right side of (7) is the full change of $d/u^2$ on a closed characteristic. This proves necessity. Conversely take
 \[
  d(s,u(s,\xi))=u(s,\xi)^2
@@ -139,9 +139,9 @@ Even without assuming (9) there is an explicit family concentrating the entire s
             E_{ss}(s,u)=2u^2{\cal G}[\Delta](\xi(s,u))/L .
 \]
 It is smooth on the supported window and zero across the collars. Since ${\cal G}[E]={\cal G}[\Delta]$, take the closed physical family $X+\epsilon Y_{\phi_\theta}+\epsilon^2\sin^2\theta\,\mathcal R(\Delta-E)$. Its Gram error relative to (3) is
-\[
-                    -\epsilon^2\sin^2\theta\,E+O(\epsilon^3)
-\]
+$$
+-\epsilon^2\sin^2\theta\,E+O(\epsilon^3)
+$$
 in every fixed finite norm. Both endpoint maps and the exterior are unchanged. For a correction leaving only a longitudinal residual $E'_{ss}$ at $\theta=\pi/2$, (7) also gives the sharp bound
 \[
  \sup_s |E'_{ss}(s,u(s,\xi))/u(s,\xi)^2|

@@ -41,18 +41,18 @@ Write the upper translation as $T_c e_y-B_c e_3$. Uniformly for $0<d\le1$,
 Indeed $T_c\ge .939(6.10)\sin(.26)[1-.26^2/4]d>1.445d$, by the uniform $w\,dz$ mean, with the small end compensation outside the tilted region. The upper bound uses $6.10a+.020(2a)$ and the $10^{-7}d$ term in (2). For the vertical contraction, $1-m\ge [.839(.070)/(1+.902(.070))]db-10^{-7}d>.0552db-10^{-7}d$; also $1-m\le.902(.070)db+.0014d^2\sin^2\theta+10^{-7}d$. Its integral times $\cos\phi$ is bounded below by $(1-.136d^2)(.0552)(3.05)d-2\cdot10^{-6}d$; for the small negative allowance use its absolute bound separately. Add $\int(1-\cos\phi)\ge6.10(.737)(.26)^2d^2$, as in R1137. For the upper estimate use $\int b\le3.07,\ 1-\cos\phi\le.75a^2$ on angular average with residual $<.020(2a)^2/2$. These constants allow both quiet cap compensations.
 
 The raw fields on each end have the original Euclidean chord-nonexpansion property of $B_{\alpha_t}B_{\alpha_0}^{-1}$ on the whole cap normal slab (R1134 §3). Across the two caps the change in squared chords from translation alone is at most
-\[
- T_c^2+1.152T_c-12.516 B_c+B_c^2
- \le [1.152(1.60)-12.516(.166)]d+
-       [1.60^2-12.516(.275)+.52^2]d^2<-.23d .
-\]
+$$
+T_c^2+1.152T_c-12.516 B_c+B_c^2
+\le[1.152(1.60)-12.516(.166)]d+
+[1.60^2-12.516(.275)+.52^2]d^2<-.23d .
+$$
 The actual raw cap perturbations can cost $<.01d$ in squared distance. A distal positive $y$ support mark of the upper cap starts beyond .285, and the entire initial $y$ half-width is $<.288$. Thus the terminal stroke at $d=1$, and also for any terminal $d\in(.995,1)$, exceeds $1.43>.20D_0$. It is an image bound. The original fixed face grip has diameter $>1.54$.
 
 The physical volume changes by $\int|\Omega(z)|(mq-1)dz$ on the central side, as the $Y$-linear term is odd in each filled centered section. Estimate
-\[
- mq-1\ge {(.098)(.070)db\over1+.902(.070)}
-                -1.07(.0014)d^2\sin^2\theta-2\cdot10^{-7}d .
-\]
+$$
+mq-1\ge{(.098)(.070)db\over1+.902(.070)}
+-1.07(.0014)d^2\sin^2\theta-2\cdot10^{-7}d .
+$$
 Its integral is $>.010d$, by $\int b\ge3.05$ and $\int\sin^2\theta\le6.12$. The true section area differs by $<10^{-8}$ from the straight reference constant $>1$; the cap/compensation cost is arbitrarily small compared with $d$. The positive volume gap gives a positive whole-image quotient also under reflections. The ambient coordinate change is injective on the containing strip since $m-kY>0$, $q>0$ and the fixed-height horizontal derivative is positive.
 
 For completeness the moving planes still give a complete signed-product proof. Put $\widehat T=(qT_xe_x+T_yE)/S,\ \widehat n=(n_xe_x+qn_y E)/S$. Decompose the horizontal part of $G_z$, $(q'X+qp n_x)e_x+p n_yE=d_T\widehat T+d_n\widehat n$; let $D_n=\sqrt{A^2+d_n^2}$. Now $A>.861,\ |d_T|,|d_n|<.046,\ |q'|<.037,\ |q''|<.082,\ |m'|<.26$. The three physical curvature entries in the normal frame of R1137 obey
@@ -140,10 +140,10 @@ The unit-frame diagonal coefficient of $h_1$ in the first direction is $L_2\cos2
 For instance the raw $g_{\varphi\varphi}$ contributes $-D r^2 b\cos2\varphi$, the angular shift adds $4Kr^2\cos2\varphi$. The raw $g_{\varphi z}$ contributes $-D r^2 b'\sin2\varphi/2-D r b p\sin2\varphi$; the transported term adds $r^2K'\sin2\varphi$. This yields (10) after division by $rP$, without differentiating a fictitious flat initial row.
 
 Using $v$ with $dv=Pdz$, write a dot for $d/dv$ and $c=\dot r/r$. In the orthonormal $\varphi,v$ frame the two components of the divergence of this harmonic are
-\[
-    (-2L_2/r+2cQ+\dot Q)\sin2\varphi,\qquad
-                (2Q/r-2cL_2-\dot L_2)\cos2\varphi .
-\]
+$$
+(-2L_2/r+2cQ+\dot Q)\sin2\varphi,\qquad
+(2Q/r-2cL_2-\dot L_2)\cos2\varphi .
+$$
 Indeed $\nabla_1 e_1=-c e_2,\ \nabla_1e_2=c e_1,\ \nabla_2 e_i=0$. Take the exterior derivative of the resulting form $r(\operatorname{div}h_1)_1d\varphi+(\operatorname{div}h_1)_2dv$. At $\theta=\pi/2$, $p=0,\ P=1,\ P'=0$; the coefficient of $\sin2\varphi\,d\varphi\wedge dv$ is
 \[
                      Z=-4Q/r+4L_2'-rQ''-2p'Q .                       \tag{11}

@@ -57,11 +57,11 @@ Use $x_{\rm end}=l$ or $r$. For the extension of (5) into each neighboring bend 
 ## A single finite-amplitude strip, including the change of regime
 
 Where $q=Q=0$ the R966 comparison field through the entire stroke is
-\[
- R_a=(Z_a(x,y),\zeta(y)),\quad Z_a=\gamma_a(x)+yT_a(x),\quad
- (Z_a)_x=H_a U_a,\quad (Z_a)_y=T_a,\quad
- H_a=1+y\,\frac{a(-p_x)}{\sqrt{1-a^2p^2}},
-\]
+$$
+R_a=(Z_a(x,y),\zeta(y)),\quad Z_a=\gamma_a(x)+yT_a(x),\quad
+(Z_a)_x=H_a U_a,\quad(Z_a)_y=T_a,\quad
+H_a=1+y\,\frac{a(-p_x)}{\sqrt{1-a^2p^2}},
+$$
 where $p=-\sin\beta$, $U_a=(\sqrt{1-a^2p^2},ap),\ T_a=(-ap,\sqrt{1-a^2p^2})$ are planar unit vectors. These give $(I_{R_a})_{vv}=1,\ (I_{R_a})_{xv}=0,\ (I_{R_a})_{xx}=H_a^2$ exactly. In particular the original materials $x,v$ are already transverse geodesic coordinates for this explicit later field. Each $Z_a$ has a uniformly injective nonsingular horizontal chart on a small full-$x$ strip by the monotone curve and compactness argument of R976.
 
 Let $P_\rho$ now denote the small-phase field after (5) and the exact yaw shoot. Over a positive initial interval it is a graph with horizontal chart $Z_P$. Its physical height as a function of its own two Cartesian horizontal coordinates is $C^4$: in the original base $Z$ both its horizontal and vertical coordinates are $C^4$, and the horizontal differential is invertible near the identity. The R966 raw height as a function of $Z_a$ is likewise $C^4$ even at the longitudinal clock joins, because $\nabla_{Z_a}y=T_a(x)$, $T_a$ and the inverse chart are $C^3$. These two regularity statements apply up to a slightly larger transverse strip than the one used below. Both end prisms extend as straight extrusions a little past $l,r$. On a smaller closed strip one can therefore evaluate both graph functions on a common plane neighborhood in the initial small interval. The height functions converge in $C^4$ on smaller common neighborhoods as $\rho\to0$. For the raw field this follows directly by the gradient formula and $C^3$ convergence of the regular charts; for $P_\rho$ it follows from its finite polynomial and smooth finite-dimensional gauge in the original physical plane.
@@ -118,21 +118,21 @@ Use this closed section to form the true rectifying cylinder
 Since $(B_f+\eta t)'=\eta't$, the derivatives at fixed Euclidean material labels are $B_f,t$. In particular the complete metric is exactly $dX_b^2+dv_b^2$. For the whole finite axial range of the closed material and fixed slightly larger neighborhood, $\sup|X_b\eta'|<1/2$ follows by the preceding small-control construction. The implicit angular coordinate is therefore a degree-one diffeomorphism of the true entire period. The two genuine cylindrical overlaps with the bottom and the low strip have $\eta=0$, identical proper frame and position there, and hence consist of open agreements of the actual Cartesian fields. All these closed cylinder fields converge, after registration, to the zero-$\varepsilon$ raw cylinder in the full spatial $C^2$ norm uniformly as $\rho_*,\varepsilon\to0$; this follows by differentiating the finite frame ODE and the nonsingular period inverse. For the same reason their differences from the actual $R_a$ on their own true prism have $C^2$ norms tending to zero in this limit.
 
 Here is an explicit smooth placement on the other parts of the closed material. It ensures that the reach and macroscopic motion assertions refer to the very field with the certified strip and end periods. Let $\Gamma$ be the closed planar $(y,z)$ contour of the full, non-obliquely truncated original *material* cylinder, including its lower face, both rounded flanks and top. It is independent of $p,q$ and is $C^4$ or better from R966. The original material shell $S=\partial\Omega$ on each exact product prism is a subset of $\mathbb R_x\times\Gamma$. All bottom labels have $y=0,\ -.18\le z\le .30$, the corresponding lower side of $\Gamma$. In a small ordinary planar tubular neighborhood use its $C^2$ or better nearest projection $\pi_\Gamma$, with a smooth distance cutoff identically one on $\Gamma$ and zero before the tube ends. For each end extend the prism difference on the *whole* formal cylinder
-\[
- \Delta_{b,a}(x,\theta)
- ={\cal C}_{b,a}\big(x-x_b+p_bQ(z(\theta)),v_b(\theta)\big)
-                            -R^{\rm cyl}_{b,a}(x,\theta).
-\]
+$$
+\Delta_{b,a}(x,\theta)
+={\cal C}_{b,a}\big(x-x_b+p_bQ(z(\theta)),v_b(\theta)\big)
+-R^{\rm cyl}_{b,a}(x,\theta).
+$$
 Here $R^{\rm cyl}_{b,a}$ is the raw formula with the frozen longitudinal slope $p_b$ extruded from $x_b$, including its true $q,\ Q,\ yN_a$ and value at $x_b$; it equals the actual raw map at each original prism point. This difference is defined for a fixed slightly larger interval of $x$, is $C^2$-small uniformly in phase and vanishes identically on the bottom arc for every $x$. Multiply its extension via $\pi_\Gamma$ by a fixed axial cutoff equal to one on the entire appropriate flat end and zero before the middle of the bend, with disjoint left and right cutoffs. Add the two extended differences to $R_a$ on the whole genuine shell. The result $B_a$ is the exact prescribed cylinder at every actual flat product point, including partial sections along the oblique cuts. It preserves the entire true bottom polygon, including bottom labels outside the complete-product range: the planar projection fixes each such $(0,z)$, and the added cylinder differences vanish there.
 
 On a slightly larger low equator strip form $F^{\rm strip}-B_a$ at the same labels. This is identically zero on both flat subprisms. Use a smooth cutoff in the original transverse coordinate, supported in that larger strip and one on a smaller nonempty strip. Add its product with the difference to $B_a$ there, extending by zero. The addition is supported axially in the central bend, where the entire low flank chart exists with room on both sides. It vanishes on open intervals near $x=l,r$ and glues with full two-jets. The addition and all preceding extensions are uniformly $C^2$-small compared with $R_a$ for small $\varepsilon,\rho_*$: near the initial phase this follows from strong convergence on fixed smaller strips; later $F^{\rm strip}=R_a$ exactly and only the small cylinder extensions were present. Fixed spatial cutoffs, tubes, cylinder frames and arc widths can be chosen first. The full construction starts precisely at $R_1$. It supplies a single actual strong spatial $C^2$-continuous closed field, denoted $\widetilde F_a$.
 
 The R966 zero-$\varepsilon$ closed raw family has a true common normal radius $>.071$ and strict terminal volume and held-image margins, with the latter remaining $>.303$ for sufficiently small positive $\varepsilon$. The just constructed closed family converges uniformly in spatial $C^2$ to that comparison family in the stated joint limit. For clarity, thickness can be transferred using both signs and all pairs. The shape operators converge uniformly in a fixed finite system of surface charts and the speeds have a positive lower bound. For each nearby pair of labels joined by a short straight chart segment of length $h$, with initial speed $d_0\ge c$, one has
-\[
+$$
  |Q-P|^2\ge(d_0^2-O(h))h^2,\qquad
- 2|\langle n_P,Q-P\rangle|\le
-   (\|S_{\widetilde F}\|_\infty d_0^2+O(h))h^2 .
-\]
+2|\langle n_P,Q-P\rangle|\le
+(\|S_{\widetilde F}\|_\infty d_0^2+O(h))h^2 .
+$$
 Indeed integrate the normal component of acceleration twice, replacing its moving normal by $n_P$ at a cost $O(h)$ using the uniform shape and full chart Hessian bounds. Compact $C^2$ closeness gives uniform constants. The limiting raw shape bound is at most $1/.071$. Select a single positive material proximity bound for which the ratio is below 19 for all sufficiently close fields. Outside this neighborhood the raw pairs have a positive separation over all phases, and their true ratio is at most $1/.071$; uniform $C^1$ closeness makes it below 19 there also. The estimates give injectivity and a common normal radius at least $1/19>.05$, by expanding the squared distance to any other point after a normal displacement at $P$, followed by existence of nearest points. This includes pairs with a point on a filled slanted corner and a point on a new prism or equatorial strip.
 
 The original $D_0<1.50$ is unchanged, the fixed open grip belongs to the exact moving lower-face prescription of R966 and spans $>.42$. Terminal uniform proximity transfers the raw held margin to $>.300$. In the zero-$\varepsilon$ comparison the enclosed volume drops strictly because the volume Jacobian $1-y\kappa_a$ drops strictly on an open part of the solid bend; the strict gap persists by the $C^1$ surface volume formula. Therefore even after reflections the two terminal images are noncongruent, and compactness of rotations and boundedness of translations along a minimizing sequence give positive Euclidean quotient distance. These are conclusions for $\widetilde F_a$ itself. The full other curved sectors and the remaining longitudinal row still carry actual strain, including the explicit terminal deficit (7).

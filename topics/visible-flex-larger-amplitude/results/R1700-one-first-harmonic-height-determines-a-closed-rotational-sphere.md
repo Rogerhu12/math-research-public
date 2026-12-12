@@ -26,13 +26,13 @@ First suppose some latitude contains both signs of $w$. Then a whole open band h
 
 On this band $B=b-i c$ is a fixed nonzero complex multiple of $r$. In fact $h$ cannot be axial because otherwise $w$ is constant on each parallel. The angular offset of the spatial circles is fixed by $F_s\perp F_u$. With prime denoting $d/dx$ for $dx=ds/r$, the top harmonic integral of R1676, following the [complex integral in the R150 supplement](../../visible-flex-exact-nearby/results/R150-supplement-highest-harmonic-first-integral-and-turning-circle-seed.md), is
 $$
-                         [r^2(B'-pB)^2:B'^2-B^2].
+[r^2(B'-pB)^2:B'^2-B^2].
 $$
 On a component of $B\ne0$ the pair cannot vanish simultaneously since $|p|<1$. Its projective value is constant and is zero on the band. Hence $B/r$ is the same constant on the whole component. No interior endpoint is possible, so this holds on the whole regular meridian, lifting a torus to its cover when necessary.
 
 The first-order frequency of the height equation now gives
 $$
-          -(1-p^2)a_{ss}-p r_{ss} a_s=0,\qquad
+-(1-p^2)a_{ss}-p r_{ss}a_s=0,\qquad
                  a_s=d\sqrt{1-p^2}
 $$
 with a single constant $d$. This follows by polarizing $\det_g\nabla^2 f+K|\nabla f|^2=K$ between the radial term and $r e^{iu}$. Since the band is already a physical surface of revolution, its continuation with that same axis and signed axial speed $\pm\sqrt{1-p^2}$ has exactly this height everywhere.
@@ -60,9 +60,9 @@ $$
 $$
 we have $p(s_i)=O(\tau_i)$. Along a subsequence let $p(s_i)/\tau_i\to d_0$. At the same time
 $$
-   w^2/\tau_i^2 =
-    -2\sigma(e-\sigma)/\tau_i^2
-      -(e-\sigma)^2/\tau_i^2-t^2/\tau_i^2
+w^2/\tau_i^2=
+-2\sigma(e-\sigma)/\tau_i^2
+-(e-\sigma)^2/\tau_i^2-t^2/\tau_i^2
            \longrightarrow L(u)
 $$
 uniformly after subselection, because only the first term survives and it belongs to a bounded set of the three-dimensional space in (1). The limit is a nonnegative affine first harmonic of supremum one. Squaring the frame equation gives

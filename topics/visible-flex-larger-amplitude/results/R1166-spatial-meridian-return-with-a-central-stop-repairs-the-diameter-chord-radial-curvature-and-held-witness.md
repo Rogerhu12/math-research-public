@@ -8,9 +8,9 @@ The replacement uses a new pair of moving caps, a true stop of the angular clock
 
 Use R1164 notation: $Z=3.127$, $b=3.06$, $\Theta=.575t^2$, $\delta=\phi-\Theta/2$, $R_a=\sqrt{1+P^2\sin^2a}$, $\Psi=\delta+\arctan(P\sin a)$. The old body had the same original $X(a,\zeta)$ as its $x$ coordinate. Its other velocity was $R_a(\sin\omega,\cos\omega)$, $\omega=\phi+\arctan(P\sin a)+xq$, where $q=\sin(\pi\zeta/b)$ on $|\zeta|\le b$ and has the R1164 short odd $C^1$ extension to zero. The true projection gap was
 $$
- D(a)=\int (1.188+Y)k\cos\delta,\qquad
- M(x)=\int [A(1-\cos(xq))+B\sin(xq)],\quad
- A=\cos\delta-P\sin a\sin\delta,\quad B=\sin\delta+P\sin a\cos\delta .
+D(a)=\int(1.188+Y)k\cos\delta,\qquad
+M(x)=\int[A(1-\cos(xq))+B\sin(xq)],\quad
+A=\cos\delta-P\sin a\sin\delta,\quad B=\sin\delta+P\sin a\cos\delta .
 $$
 All integrals without limits in an endpoint equation are over $[-Z,Z]$. The two roots $x_-<0<x_+$ solve $M=D$.
 
@@ -57,17 +57,17 @@ Also $W_1$ has nonzero scalar product of constant sign with the outward planar c
 
 Start from the real R1155 rate $k_{\rm old}(\zeta,t)$ in its physical exterior height, whose total turn is $.575t^2$. Let $c$ be an even smooth cutoff equal to one for $|\zeta|\le .0001$, zero for $|\zeta|\ge .0002$, with $0\le c\le1$. For definiteness a monotone quintic smootherstep on each transition gives more regularity than needed. Put
 $$
-  k=\frac{.75t^2(1-c)k_{\rm old}}
-            {\int (1-c)k_{\rm old}},\qquad
-  \phi(\zeta)=\int_{-Z}^{\zeta} k,\qquad \Theta=.75t^2 .
+k=\frac{.75t^2(1-c)k_{\rm old}}
+{\int(1-c)k_{\rm old}},\qquad
+\phi(\zeta)=\int_{-Z}^{\zeta}k,\qquad \Theta=.75t^2 .
 $$
 Set $k=0$ at zero phase; cancelling $t^2$ in $k_{\rm old}$ proves the strong regular extension there. The old bound $k_{\rm old}<.093 t^2$ follows directly from the sine factor and the fixed positive polynomial norm in its rate formula. Removing mass at most $.0004(.093)t^2$ gives $0\le k<.122t^2$, and still $\phi(-\zeta)=\Theta-\phi(\zeta)$. On the untapered central section outside the notch, $k>.120 t^2$, since $k_{\rm old}>.0926t^2$ there by the polynomial rate bounds. The full core-end collars have $k=0$. Form the new cap maps using (4) of R1164 but with this new $U,E,\phi$ and $A_n'=U$. The ambient map for these caps still contracts every original Euclidean chord in the original slab, since $0<1-2.375(.122)\le1-(1.188+Y)k\le1$ at every original height.
 
 A marked point on the true moved upper cap by itself now proves the held requirement for *any* interior with those caps. At final time symmetry gives
 $$
- \int_{-3.125}^{3.125}\sin\phi
-   =\sin(.375)\int_{-3.125}^{3.125}\cos(\phi-.375)
- \ge 6.25\sin(.375)[1-.122^2(3.125)^2/6]>2.230 .
+\int_{-3.125}^{3.125}\sin\phi
+=\sin(.375)\int_{-3.125}^{3.125}\cos(\phi-.375)
+\ge 6.25\sin(.375)[1-.122^2(3.125)^2/6]>2.230 .
 $$
 The horizontal shift of the transported zero-transverse axis at the upper cut of the turn is this number minus $1.188(1-\cos .75)$. The original upper core rim at normal $e_y$ contributes $.221\cos(.75)$ and positive remaining axial advance in that direction. The true convex end exterior parallel adds $.95$ to the support in world $+y$. To verify the cap restriction, the maximizing core point of the closed convex straight extension with this normal lies on its upper curved end or its entrance: the direction has strictly positive local axial component $\sin .75$ and positive transverse component $\cos .75$, so the lower truncation and the vertical side below the actual start cannot maximize it. The corresponding unique outward ray at the smooth upper end is exactly world $+y$. Thus new upper cap support exceeds $2.230-1.188(1-\cos .75)+.221\cos .75+.95$. The original **whole** support is at most $1.187$. Subtraction gives $\delta_{\rm hold}>1.83>.2D_0$. The whole lower cap keeps the original open fixed grip.
 
@@ -75,8 +75,8 @@ Use a different odd excursion $q$ on $|\zeta|\le b$. Write $s=\pi\zeta/b$, take 
 
 Use the positive root $x=x(a,t)$ of the same R1164 time-scaled scalar equation $M(x)=D$ with these new clocks. We give finite constants. Now $A=\cos\delta-Pn_y\sin\delta>.915$, $|B|\le.122|\zeta|+.04$, $\delta=\phi-\Theta/2$. For $0\le x\le1.4$ the cosine Taylor lower bound in R1164, now with $1.4$, gives
 $$
- M''(x)>.915b[1-(1.4^2/2)(3/4)+(1.4^4/24)(5/8)-(1.4^6/720)(35/64)]
-     -.122 b^2/2-.040b-.004>.29 .
+M''(x)>.915b[1-(1.4^2/2)(3/4)+(1.4^4/24)(5/8)-(1.4^6/720)(35/64)]
+-.122 b^2/2-.040b-.004>.29 .
 $$
 The $.004$ pays the mask perturbation: for $|q-\sin s|\le .00006$ the mean-value bound on $q^2\cos(xq)$ is $(2.001+1.402)(.00006)$ and that on $q^2$ is $2.001(.00006)$, integrated over $2b$ with the above coefficients. There are no outer extra waves.
 

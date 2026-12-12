@@ -110,10 +110,10 @@ about the original axis. When the low-point height is below $z_g$, these points 
 
 Here are the full jets at (8). In the normal plane of $T$ use $N_0$ and $D=-qT_0+h e_z$, with $T\times N_0=D$. Then
 $$
- T_s=\mathcal A N_0+\mathcal B D,\quad
- \mathcal A=h\kappa_0,\quad \mathcal B=q_s/h,\quad
- \kappa=\sqrt{\mathcal A^2+\mathcal B^2},\quad
- \nu=\arg(\mathcal A+i\mathcal B).
+T_s=\mathcal A N_0+\mathcal B D,\quad
+\mathcal A=h\kappa_0,\quad \mathcal B=q_s/h,\quad
+\kappa=\sqrt{\mathcal A^2+\mathcal B^2},\quad
+\nu=\arg(\mathcal A+i\mathcal B).
 $$
 Set $N=\cos\nu\,N_0+\sin\nu\,D$, $B=T\times N$. The actual torsion is $\tau=\nu_s+\kappa_0 q$, since $(N_0)_s\cdot D=\kappa_0q$. The fixed geodesic curvature is $k=\kappa_0/\sqrt{1+v_0^2}$ from R1154 (1); it is a prescribed material function, not the Euclidean curvature of the later loop. Put
 $$
@@ -126,7 +126,7 @@ Then $T_s=kW+a n$ and $W_s=-kT+b n$ exactly. All the frame columns are themselve
 We include bounds on the whole operator. Here $.389<\kappa_0<.400$, $.277<v_0<.282$, $|(v_0)_s|<.00070$, and $\sqrt{-K}<.0002$ by R1154 §1. Differentiating its ellipse formula $\kappa_0=\det L_h/(r_*|L_he_\phi|^3)$ gives $|(\kappa_0)_s|<.0030$. For (8), $h>.9993$, $|q_s|<.042$, $|q_{ss}|<.050$, $|h_s|<.0015$. Consequently $\mathcal A>.388$, $|\mathcal A_s|<.0037$, $|\mathcal B|<.043$, $|\mathcal B_s|<.0503$, $|\nu_s|<.131$, and $|\tau|<.146$. Write $\Gamma=\kappa/\kappa_0$ and $c_0=k/\kappa_0$. The identity $\Gamma^2=1-q^2+(\mathcal B/\kappa_0)^2$ gives $.9993<\Gamma<1.007$ and $|\Gamma_s|<.017$. Moreover $|(c_0)_s|<.00019$, $\sqrt{\Gamma^2-c_0^2}>.26$, and
 $$
  |d_s|=\left|\frac{(c_0)_s-(c_0/\Gamma)\Gamma_s}
-                         {\sqrt{\Gamma^2-c_0^2}}\right|<.067 .
+{\sqrt{\Gamma^2-c_0^2}}\right|<.067 .
 $$
 In particular $.101<|a|<.121$ and $|b|<.214$. The real principal curvatures have opposite signs with product $-w^2=K$. Their maximum absolute value is bounded by $|a+c|+w$, and therefore by
 $$
@@ -140,9 +140,9 @@ For the family (8),(9) one can actually cover the whole interval $I=[.01,2.75]$ 
 
 For detail use a material orthonormal frame $e_1=H^{-1}\partial_\phi$ and $e_2$ in the direction of the $W$ in (9). Write $\partial_l=p_1e_1+p_2e_2$, where $H>0$ and $p_2$ has constant nonzero sign. These coefficients depend only on the one $g$. Writing $U=(a,b)$, eliminate $c=(K+b^2)/a$ in the two Codazzi equations. Their principal parts are $e_2(a,b)=(e_1 b,e_1 c)$, so the evolution in $l$ has principal matrix
 $$
-  U_l=\frac1H\left[p_1 I+p_2
-  \begin{pmatrix}0&1\\-(K+b^2)/a^2&2b/a\end{pmatrix}\right]
-  U_\phi+\mathcal S(l,\phi,U).
+U_l=\frac1H\left[p_1 I+p_2
+\begin{pmatrix}0&1\\-(K+b^2)/a^2&2b/a\end{pmatrix}\right]
+U_\phi+\mathcal S(l,\phi,U).
 $$
 The lower-order term includes the connection and $K_\phi/a$. The two speeds differ by $2|p_2|\sqrt{-K}/(H|a|)$ on the whole compact reference state. The matrix has a smooth uniformly positive symmetrizer on a sufficiently small neighborhood of this compact state, obtained from its two eigenprojections. The algebraic denominators are bounded away from zero there. This specifies a genuine angularly periodic evolution with the material meridional label as evolution variable. The former clipped angle was convolved; the resulting coefficients on this interval are continuously differentiable in $l$ as required for the symmetrizer energy and smooth to all orders in $\phi$. No assumption of analytic dependence at a support endpoint of the convolution is needed.
 

@@ -1,22 +1,22 @@
 # R1089. The isometric reciprocal lower disk of R1088 has only its original shape in an exact extension; the whole original lower wall remains available
 
 We keep the single material sphere and initial metric $g_*=F_1^*e$ of R1088, including its marked back. In this result the back itself is prescribed to have reciprocal parameter $\mu>0$. A common, freely chosen rigid motion of the entire back is allowed at every phase. On its unmarked part the prescribed map, before that rigid motion, is
-\[
- (x,y)\longmapsto
-       (f_\mu(x),h_\mu(y),\mu P(x)+P(y)/\mu-3.52).
-\]
+$$
+(x,y)\longmapsto
+(f_\mu(x),h_\mu(y),\mu P(x)+P(y)/\mu-3.52).
+$$
 Here \(f_\mu'=\sqrt{1+(1-\mu^2)p^2},\
 h_\mu'=\sqrt{1+(1-\mu^{-2})p^2}\) are both strictly positive on the disk, \(p=P'\), and the constants and the full marked disk are exactly those of R1088. An isometric \(C^2\) extension of the back into the entire original return forces \(\mu=1\). This is a constraint on the shape of this particular prescribed disk; the extension away from it can be an arbitrary spatial \(C^2\) immersion. No time derivative, symmetry of that immersion, thickness bound or choice of its other boundary is assumed. The original lower half of the entire closed wall, moving by the same rigid motion as this back, gives a genuine all-phase exact choice when \(\mu=1\). We also determine the direction and the finite optical width of its remaining negative-curvature shoulder.
 
 ## The real lower side in its original material coordinates
 
 Consider the side with positive $x$ support and take any open interval compactly inside $1.25<y<2.01$ on which $p'(y)>0$. We can and do use a positive even smoothing kernel on the interior of the .02 support in the R1088 definition of $J(p)$, so every such $y$ works. Write $B=5.95,\ \delta=.01,\ r=1.75,\ z_c=-1.76$. On that side the original convex seed's lower rim and parallel boundary have the parametrization
-\[
- z_s(\xi)=z_c-\delta\sqrt{1-[(\xi-B)/\delta]^6},\qquad
- x=\xi+\frac{r z_s'(\xi)}{\sqrt{1+z_s'(\xi)^2}},\qquad
- z_b=z_s(\xi)-\frac{r}{\sqrt{1+z_s'(\xi)^2}},
- \quad B<\xi<B+\delta .
-\]
+$$
+z_s(\xi)=z_c-\delta\sqrt{1-[(\xi-B)/\delta]^6},\qquad
+x=\xi+\frac{r z_s'(\xi)}{\sqrt{1+z_s'(\xi)^2}},\qquad
+z_b=z_s(\xi)-\frac{r}{\sqrt{1+z_s'(\xi)^2}},
+\quad B<\xi<B+\delta .
+$$
 The original $y$ is the actual horizontal coordinate also after taking the parallel. No diagonal seed constraint is active: even at the largest $\xi$ the sum with $y$ is at most $5.96+2.01<\sqrt2 B$. Moving to the outer parallel does not switch the supporting point of the convex seed. In particular these formulas describe the given physical material all the way from the lower flat octagon to the equatorial vertical tangent. The true derivative $dx/d\xi=1+r z_s''/(1+z_s'^2)^{3/2}>0$ and $dz_b/dx=z_s'$. On subtracting an irrelevant positional constant, the actual original face is the graph
 \[
  (x,y,W(x)+P(y)),\qquad W=P(x)+z_b(x),\qquad
@@ -58,10 +58,10 @@ Before straightening the common seam the transformed equation is
  \quad q=KH^2(1-p_1^2-Z_w^2/H^2).
 \]
 Here $H,K$ are evaluated at $(-Z_{p_1},w)$, and $q=\rho^4 a$ with $a>0$ of class $C^1$ with bounded first derivatives. Subtract the smooth known equation from the competitor, using the latter's leading coefficients, and straighten the seam. After the coefficient of the $tt$ derivative is normalized to one, their difference $V_0$ solves
-\[
- (V_0)_{tt}+2B_1(V_0)_{tX}+C_1(V_0)_{XX}
-                          =l_1(V_0)_t+l_2(V_0)_X ,
-\]
+$$
+(V_0)_{tt}+2B_1(V_0)_{tX}+C_1(V_0)_{XX}
+=l_1(V_0)_t+l_2(V_0)_X,
+$$
 where \(B_1=O(t^4),\ \nabla B_1=O(t^3),\ C_1\asymp t^4,\
 \nabla C_1=O(t^3),\ t(C_1)_t/C_1=4+o(1),\
 l_1=O(1),\ l_2=O(t^3)\). Indeed \(c_1,b_1\) have variation \(O(t^4)\) in their material first argument and \(q\) has variation \(O(t^3)\) there on the segment of the two first jets. Their variations in \(Z_w\) are respectively \(O(t^5)\) or better and \(O(t^4)\). The straightening is a fixed smooth change with nonzero normal derivative. These are precisely the coefficient bounds in R944, with actual exponent 4. In particular they include the tangential drift estimate.

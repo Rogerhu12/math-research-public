@@ -66,10 +66,10 @@ The backbone is planar and is parametrized by a single material arclength coordi
 Convolve on the circle with the positive smooth even unit kernel of R1126 supported in $(-10^{-6},10^{-6})$, obtaining $h_t$. Each moving packet has half-width $\arccos(.75/2.75)<1.296$, while the fixed one has half-width $\arccos(.70)<.796$. The least angular separation of their centers in this time interval exceeds $2.249$. Their supports, even after convolution, are disjoint. Hence the support is one constant plus a translate of a *fixed* moving function and a fixed second function. Their integral, the actual perimeter $L=\int h_t$, is the same for all phases. The curvature-radius measure before convolution is at least $.25\,d\theta$, since subtracting the support of a radius-.25 disk from each of the three disk supports still gives a support function and their maximum is again one. Thus $h_t+h_t''\ge.25$. The complete curve $h_te_\theta+h_t'Je_\theta$ is a smooth embedded strictly convex oval. Use its positive arclength coordinate $z$ of period $L$, with origin at the same stationary mark $\theta=2.90$; write it $\Gamma_t(z)$. This gives uniform smooth spatial bounds and smooth dependence on $t$, including its periodic frame. The whole normal-angle arc from 2.90 to 4.94 is fixed, with its arclength coordinates fixed. Its endpoints have $h=1,h'=0$, so their distance is $2\sin(1.02)>1.70$. The slightly shortened open interior still contains two marks with separation exceeding 1.69.
 
 The support error $\|h_t-h_t^0\|_\infty\le2.75\,10^{-6}$ follows from the displayed supports' Lipschitz bound. All ovals lie in radius 3. The initial-to-final loss in the support direction $e_0$ exceeds $1.99999$. The endpoint diameters are also different in a rigid-motion invariant quantity. For a convex hull of finitely many disks, its diameter is the largest of $|c_i-c_j|+r_i+r_j$, including $i=j$; use the maximal width or the Lipschitz convex combination of the individual squared-distance upper bounds. Here the two diameters before smoothing are
-\[
-   \max\{4,\ .55+\sqrt{8.5625-5.5\cos m}\},\qquad
-   \max\{4,\ .55+\sqrt{8.5625-5.5\sin m}\}.
-\]
+$$
+\max\{4,\ .55+\sqrt{8.5625-5.5\cos m}\},\qquad
+\max\{4,\ .55+\sqrt{8.5625-5.5\sin m}\}.
+$$
 The elementary enclosures $-.780<\cos3.82<-.777,\ -.629<\sin3.82<-.626$, for example by the alternating Taylor series at $3.82-\pi$, give initial diameter greater than 4.132 and final diameter less than 4.019. Smoothing changes either diameter by at most $5.5\,10^{-6}$. In particular the diameter decreases by more than .11. The sets in these facts can be taken to be just the oval boundaries: all support lines and diametral points touch the boundaries.
 
 ## 4. Exact SE(3) return of the entire marked curve, its jets, and both material periods
@@ -98,14 +98,14 @@ For the remaining cells take a window of $2M+5$ consecutive cells centered near 
 ## 5. Whole-image displacement, fixed open grip and the common metric
 
 Uniformly in phase, the Hausdorff distance between $F_t^N(M)$ and the center oval $R_N\Gamma_t$ is at most $K+h$. Every cell lies within $K$ of its station. Every oval point has arclength at most $h$ to a station, which is within $K$ of a point of its cell. The actual sphere group may include all reflections. For any bounded sets the diameter difference has absolute value at most twice their Hausdorff distance, and applying a rigid motion does not change diameter. Consequently
-\[
- \begin{split}
- D_0^N&\le 6R_N+2(K+h),\\
- d_H(F_0^N(M),F_{\pi/2}^N(M))&>1.99999R_N-2(K+h),\\
- \inf_{S\in E(3)}d_H(SF_0^N(M),F_{\pi/2}^N(M))
-                               &\ge .055R_N-2(K+h).
- \end{split}
-\]
+$$
+\begin{split}
+D_0^N&\le 6R_N+2(K+h),\\
+d_H(F_0^N(M),F_{\pi/2}^N(M))&>1.99999R_N-2(K+h),\\
+\inf_{S\in E(3)}d_H(SF_0^N(M),F_{\pi/2}^N(M))
+&\ge .055R_N-2(K+h).
+\end{split}
+$$
 The second line follows from the support loss in one fixed world direction. These are statements about entire images, not label displacements. The entire collection of consecutive open cell interiors with both stations in a slightly shortened fixed arc of §3 is stationary pointwise, as are the intervening seams and open collars. Both poses are fixed, so the unique section gives the same physical field. This contains a connected open grip, extending across the intermediate seams, with diameter greater than $1.68R_N-2K-O(h)$ for all sufficiently large $N$; approximate the two fixed marks of §3 by interior stationary stations at distance at most $h$ each. Therefore the normalized true held and grip distances exceed .2, and the full Euclidean quotient distance is positive, at one and the same sufficiently large $N$.
 
 The uniform Gram defect has an explicit dependence on which quantity is fixed. Put $m_b=A(x)\cdot B(y)$ for a single unposed reference cell and $\gamma_b=\min |A(x)\times B(y)|>0$. Since the lengths are invariant and rotations preserve scalar products, on each cell

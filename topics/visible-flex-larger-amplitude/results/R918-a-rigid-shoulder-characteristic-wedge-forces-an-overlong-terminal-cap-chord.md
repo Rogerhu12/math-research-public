@@ -48,13 +48,13 @@ The common starting Cauchy data give $V=V_\xi=V_p=0$ on the starting interval. M
 Integrating from zero gives $V_\xi=O(\xi^{m+1})$ uniformly on compact smaller intervals. This rate is supplied by the equation, without differentiating it in the material variables.
 
 Set $U={\cal D}V,\ W=\xi^{m/2}aV_p$. On $\xi>0$ their real equations have the symmetric principal part
-\[
- \begin{split}
- {\cal D}U-\xi^{m/2}a W_p&=O(1)U+O(1)W,\\
- {\cal D}W-\xi^{m/2}a U_p
-       &=\big[m/(2\xi)+({\cal D}a)/a-c_p\big]W .
- \end{split}
-\]
+$$
+\begin{split}
+{\cal D}U-\xi^{m/2}a W_p&=O(1)U+O(1)W,\\
+{\cal D}W-\xi^{m/2}a U_p
+&=\big[m/(2\xi)+({\cal D}a)/a-c_p\big]W .
+\end{split}
+$$
 In the first line the crucial lower-order term is
 $O(\xi^{m-1})V_p=O(\xi^{m/2-1})W$, bounded since $m\ge2$. The two coefficient speeds are $c\pm\xi^{m/2}a$. Choose a shrinking $p$-interval whose endpoints move strictly inward faster than the respective speeds on a small one-sided rectangle. Its lateral energy flux is nonpositive. Integrating the two equations against $U,W$ gives for $\mathcal E(\xi)=\int(U^2+W^2)\,dp$
 \[
@@ -101,11 +101,11 @@ For the angular integral Cauchy–Schwarz gives $S_*\le\sqrt{\Delta\theta(\Delta
 \]
 
 For the lower radial capacity first count the actual shallow section. Its radius parameter is $U_0=8.24$, $\epsilon=.008$, $L=U_0+1.02\pi/2+10^{-6}$. The term $\epsilon S_5(u/L)$ alone gives
-\[
-  \zeta(U_0)\ge
-  \sqrt{30\epsilon L}\left[\frac{(U_0/L)^2}{2}
-                              -\frac{(U_0/L)^3}{3}\right]>.23 .
-\]
+$$
+\zeta(U_0)\ge
+\sqrt{30\epsilon L}\left[\frac{(U_0/L)^2}{2}
+-\frac{(U_0/L)^3}{3}\right]>.23 .
+$$
 Everywhere $0<\alpha'\le1$ in the open interval, so changing variable to $\alpha$ gives $d\zeta\ge d\alpha/\sqrt{\cos\alpha}$. The endpoint slope bound gives $\alpha(L-.47)\ge\pi/2-.47>1.10$; also $\alpha(U_0)\le.008$. Since $-\log\cos z\ge z^2/2$ and $1/\sqrt{\cos z}\ge1+z^2/4$,
 \[
  \zeta(u_*)>.23+1.10-.008+(1.10^3-.008^3)/12>1.42 .

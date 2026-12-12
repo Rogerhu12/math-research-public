@@ -24,15 +24,15 @@ On the initial true cone the ellipse derivative has only $n=2$. Indeed different
 There are two monotone-$x$ arcs on either entire cap. On the outer one $x$ first increases from its core end, and has its only simple maximum strictly inside the upper .09 circle of the grip recess (its radius angle is zero there). It then decreases to the rigid floor, with a flat radial interval at the end. The initial outer $S$-turn has $x_l=\cos(\beta_0-\theta)>0$, including all $-.45\le\theta\le.45$. The outer primary round stays on this same side of a vertical tangent. On the inner cap $x$ first decreases, including throughout its two .10 arcs: in these arcs its axial derivative is $-\cos\beta_0\cos v-\sin\beta_0\sin v<0$ for $0\le v\le\arccos(.35)$. Its unique interior minimum occurs on the inner primary .09 circle, where $v=\pi/2-\beta_0$. Then $x$ increases on the concentric sphere towards its pole. Small smoothings at the finitely many joins may be chosen to preserve these signs, keeping the two simple critical points inside unaltered circular arcs. At the floor choose an even compact positive convolution kernel proportional to $(1-z^2)_+^6$ in the local radial graph, with the graph cutoff of R1116. At its newly shifted outer edge of the flat disk it has a finite power law $x'(r)=t^j B(t)$, $t=r-r_b$, $j\ge2,\ B(0)\ne0$ with smooth one-sided $B$. This follows by convolution of the original quadratic circular contact with the kernel's finite sixth-order endpoint. It is permissible to use a smooth cutoff kernel elsewhere. This is a $C^2$ or better fixed input; the small smoothing is chosen before doing Sturm tuning.
 
 The original upper return fails (1). Write $z=f/k$ while $k>0$, choosing the above sign. On the entire original $S$-turn take $\alpha=\beta_0-\theta$; $x_l=\cos\alpha,\ r_l=\sin\alpha,\ r>1.04$. Equation (1) gives
-\[
- z_l=-{2\cos\alpha\over r}
-           (z-2\tan\alpha)(z-\tfrac32\tan\alpha).
-\]
+$$
+z_l=-{2\cos\alpha\over r}
+(z-2\tan\alpha)(z-\tfrac32\tan\alpha).
+$$
 Starting from $2/\sqrt3$, $z$ stays in $(.88,1.19)$. For explicit bounds its positive derivative is at most $\cos\alpha\,\tan^2\alpha/(8r)$, so its increase is less than .029 over length .162. For the negative derivative use $2\cos\alpha\max_{z=.88,1.19}(z-1.75\tan\alpha)^2/r$. Divide $[\pi/6-.45,\pi/6+.45]$ into six equal .15 intervals. Upper bounds on the squared factors are $1.14,.64,.27,.29,1.06,2.92$, respectively (use the monotone tangent at the endpoints). Upper cosine bounds are $1,.976,.932,.867,.782,.681$. Each interval is traversed twice with $dl=.09|d\alpha|$, so the total decrease is less than
-\[
- { .054\over1.04}(1.14+.64(.976)+.27(.932)+.29(.867)
-                           +1.06(.782)+2.92(.681))<.265 .
-\]
+$$
+{.054\over1.04}(1.14+.64(.976)+.27(.932)+.29(.867)
++1.06(.782)+2.92(.681))<.265 .
+$$
 A first-exit argument for $z$, and the exponential scalar equation for $k$ while the ratio is bounded, justify the calculation throughout. At the end $z>.88>1.5\tan\beta_0$. Thus $k,k_x$ are both positive. On the following entire primary fillet, outer spherical portion and upper recess fillet before its maximum, $x_l>0,\ r_{xx}\le0$: their physical tangent turns clockwise in $(x,r)$. Equation (2) keeps $k,k_x>0$. In particular $k$ cannot tend to zero at the fold. For the chosen fixed small smoothing, continuation to the interior of the last unmodified circle depends continuously on the positions and tangents: use the first-order (1) with $x_l$ bounded away from zero on this compact portion. From there to the simple fold itself $r_{xx}<0$ exactly. This proves the original incompatibility for a differentiable branch with that incident first derivative, without an estimate on the rate of an arbitrary continuous change.
 
 ## The complete regular solution through each real fold
@@ -50,10 +50,10 @@ Indeed $nW'f=r k_r+m k$ follows from (1); its derivative, using the first equati
 The notation $B(tv)$ uses the translated local variable. This continuous Volterra equation followed by one integration has a unique solution near the origin by contraction on a short interval, and iterated differentiation gives all the available one-sided derivatives. At the simple fold its two sides with the same $f_b$ are restrictions of the same smooth solution. At the floor $f_r(r_b)=n^2 f_b/r_b$. Integrating (3) gives $k=O(t^{j+1})$, $k_x\to n f_b/r_b$. The undifferentiated relation above has zero integration constant at $t=0$. Thus at each simple fold matching the single value $f_b$ for the two **regular** branches gives their actual position and all first and second material derivatives, even though the $x$ chart itself turns there.
 
 At the regular spherical pole of the inner cap stop the Sturm computation at any positive radius in that sphere. On $r=\sqrt{\lambda_i^2-x^2}$ the regular outgoing mode is
-\[
+$$
             k=r\,e^{-n\operatorname{arctanh}(x/\lambda_i)}
-                =r^{n+1}/(\lambda_i+x)^n .
-\]
+=r^{n+1}/(\lambda_i+x)^n .
+$$
 Substitution into (2) gives its equation. The growing exponential is singular at $x=\lambda_i$. For $n=2$ the two transverse Cartesian harmonics have orders $n-1,n+1$ with common factor $r^3$ times a smooth function of $r^2$. The axial harmonic obtained from (2) has order $r^2$ times a smooth function of $r^2$; thus this is a genuine smooth Cartesian pole. Its logarithmic derivative at the cutoff gives an ordinary separated boundary condition. On the cone ends the nonzero incident $k$ supplies the analogous true Robin conditions, with its actual value to be restored by scaling.
 
 ## The spectrum, a real bounded-curvature lens, and all four independent returns
@@ -95,9 +95,9 @@ There is a first necessary nonlinear condition even after that joint full linear
 everywhere on the physical floor, through its outer boundary by continuity. This uses spatial $C^2$ convergence of the difference quotients and the exact Gauss equation only. It is stronger than merely having the linear bending equation.
 
 On the actual floor circle let $T$ be its unit angular tangent. Equation (4) gives $f_r(r_b)=n^2 f_b/r_b$, hence the true polar-Cartesian Hessian satisfies
-\[
-   D^2w(T,T)= f_r\cos(ns)/r_b -n^2 f_b\cos(ns)/r_b^2=0 .
-\]
+$$
+D^2w(T,T)=f_r\cos(ns)/r_b-n^2 f_b\cos(ns)/r_b^2=0 .
+$$
 By (7) the mixed entry must also vanish. But that entry is
 \[
    D^2w(T,e_r)=-n(f_r/r_b-f_b/r_b^2)\sin(ns).

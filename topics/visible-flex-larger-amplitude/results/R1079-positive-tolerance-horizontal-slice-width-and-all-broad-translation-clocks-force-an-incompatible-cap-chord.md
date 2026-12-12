@@ -96,10 +96,10 @@ At both endpoints $\psi<.071$ by their actual $a'$. There is a point with $c<.60
  \qquad B_i<.071 .                                                  \tag{9}
 \]
 If the core attained $c=.86$, going from .60 to .86 and back would alone require
-\[
- 2r_*[\sqrt{1-.60^2}-\sqrt{1-.86^2}
-                  -c_0(\arccos(.60)-\arccos(.86))]>.073 ,
-\]
+$$
+2r_*[\sqrt{1-.60^2}-\sqrt{1-.86^2}
+-c_0(\arccos(.60)-\arccos(.86))]>.073,
+$$
 which exceeds its budget. Thus $c\le.86$ on the core. In particular its azimuth is defined, and (7), (9) bound its total azimuthal variation by
 \[
  \frac{.86+.454}{.329(1-.86^2)^{3/2}}\,(.071)<2.15 .
@@ -122,10 +122,10 @@ are nonnegative. Apply the same endpoint passage bound to each instead of droppi
 These inequalities use $B_o\le.2938,\ b_o>.223$. The fact that the endpoint angles may be *smaller* than $\psi_e$ does not invalidate (10); the nonnegative quantities just displayed were only charged over the subpassages $[\psi_e,\psi_t]$.
 
 For the sharper horizontal estimate put $x=B_i$. Direct evaluation in (9) gives $b_o>.2235$, so $x<.0703$. If the core reaches $c=.75$, its two passages through $[.60,.75]$ use more than .0298 of budget; the same integral as (9) gives $2r_*[\sqrt{1-.60^2}-\sqrt{1-.75^2}-c_0(\arccos .60-\arccos .75)]>.0298$. If it reaches .81, the two passages through $[.75,.81]$ use more than .0200, by the identical endpoint formula. On $c\le.75,\ c\le.81,\ c\le.86$ the multiplier of $c-c_0$ on the right of (7) is at most $12.7,19.1,30.1$, respectively. Consequently the core azimuthal range is bounded by
-\[
- 12.7\min(x,.0298)+19.1\min((x-.0298)_+,.0200)
-                                      +30.1(x-.0498)_+ .
-\]
+$$
+12.7\min(x,.0298)+19.1\min((x-.0298)_+,.0200)
++30.1(x-.0498)_+.
+$$
 Indeed reaching each next band requires spending the stated first portion of the budget at the lower multiplier; when a band is never reached one uses the preceding smaller multiplier throughout its remaining budget instead. Thus the azimuthal range is $<.78$ when $x\le.05$ and always $<1.38$.
 
 The horizontal speed on the core is at least $.890-.95(c-.454)$ by concavity of $\sqrt{1-c^2}$ and evaluation at .454 and .86. For $x\le.05$ the core has length $>4.20$ by (10). Its horizontal displacement in the midpoint direction is at least $\cos(.39)[(.890)(4.20)-(.95)(.05)]$; subtracting the entire exterior horizontal travel .654 leaves more than 2.75. For $.05<x<.0703$ one has $B_o-b_o<.0203$. Equation (10) gives exterior time below $.611+.0203/.146<.751$ and horizontal travel below $.264+.8(.0203)/.146<.376$. Projecting the resulting core travel onto its midpoint direction gives the uniform bound
@@ -142,10 +142,10 @@ Suppose the upper and lower complete caps undergo their marked translations, so 
 Take the true original arclength increment $l=5.80$, less than the full circumference. For each possible midpoint $s$, the chord from $s-l/2$ to $s+l/2$ has its component along $T(s)$ at least $2\sin(k_o l/2)/k_o>5.14$. Indeed each arclength angle changes by at most $k_o |q|$ at distance $q$ along this arc, and $k_o l/2<\pi/2$; integrate those tangent projections. Moreover this chord direction maps the full circle onto the circle of directions with degree one. To verify degree without any selection assumption, scale $l$ from $5.80$ down to zero, dividing the chord by its length at each positive scale; the same positive-projection estimate prevents zeros, and its direction at scale zero is the true positive tangent of the strictly convex loop. There is therefore a midpoint whose chord points along the actual vector $w$.
 
 Consider the lower seam with mark $s-l/2$ and upper one with mark $s+l/2$. Their true terminal squared separation, if these actual cap data are imposed, exceeds $(5.14+2.65)^2+2.70^2>67.97$. On the original wall take the marked material route $s(z)=s-l/2+l(z-z_l)/5.30$, using a single periodic lift. From the true metric of §1 (with the exterior radius), Cauchy–Schwarz gives its squared length at most
-\[
- 5.30^2+l^2+5.30\int a'^2\,dz+2l\int|a'|\,dz
-     < 28.09+33.64+.57+2(5.80)(.412)<67.1 .
-\]
+$$
+5.30^2+l^2+5.30\int a'^2\,dz+2l\int|a'|\,dz
+<28.09+33.64+.57+2(5.80)(.412)<67.1 .
+$$
 Here the total variation of the true sine on the wall is \( .36+.36[1-\sin(1.35\pi/4)]<.412\). The two cap positions incorporate their actual original first-coordinate center values: the original exterior curve is \(\beta_o(s)+a(z)e_x\), and the terminal end centers are those of the translated caps at the two marked heights, separated by \(w\). No identification of \(w\) with a translation *correction relative to the initial two different centers* was made. For a completion whose relative metric error is at most \(10^{-6}\), the squared length of this same path can increase by a factor at most \(1+10^{-6}\), still strictly less than the squared terminal Euclidean chord. This is impossible for any ambient Cartesian completion with those boundary values. The assumption of a translating inner wall served only to select hard cap poses satisfying (11); the path exclusion itself concerns every three-dimensional completion of any such poses.
 
 This calculation also distinguishes necessary tests that had already been passed by other, smaller cap displacements. If an upper cap is translated downward by 2.60 and horizontally by a vector of length at most 1 *relative to its original pose*, while the lower cap is fixed, every original upper-to-lower Euclidean chord is nonincreasing: its vertical squared saving is at least $2(2.60)(5.30)-2.60^2=20.80$, whereas the horizontal squared cost is at most $2[8.9(1.052)+.36]+1<20.46$. Same-cap Euclidean chords are unchanged. The new exterior diagonal uses the real material metric and the actual separation $w$ of the two terminal wall centers; mere satisfaction of a different necessary cap comparison would not solve it.

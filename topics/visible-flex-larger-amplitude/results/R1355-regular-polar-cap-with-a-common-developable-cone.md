@@ -10,12 +10,12 @@ Local 9e4fd8b8|$4.71640317519\,10^{-7}$|$4.31758522629\,10^{-7}$|<.091182|>.7329
 ## A common physical circle
 
 Use the actual height $z$ of the R1350 Fourier–quintic field. In the annulus define $s=z_r,\ \tau=z_\theta/r,\ \ell=(1-\tau^2)^{1/2},\ L=r\ell,\ a=-s\tau/\ell,\ b=(E-s^2/\ell^2)^{1/2}$. The radial coefficient of the metric is $E$. Write $T=(\cos\phi,\sin\phi), U=(\sin\phi,-\cos\phi)$. As in R1347,
-\[
- \omega=\frac{1+s z_{\theta\theta}/(r\ell^2)}
-                  {\sqrt{E\ell^2-s^2}},\qquad
- c=(a\omega-b_\theta)/L,\qquad
- \phi_r=c,\quad P_r=aT+bU .
-\]
+$$
+\omega=\frac{1+s z_{\theta\theta}/(r\ell^2)}
+{\sqrt{E\ell^2-s^2}},\qquad
+c=(a\omega-b_\theta)/L,\qquad
+\phi_r=c,\quad P_r=aT+bU .
+$$
 Keep the Cartesian center and the inner-seeded annulus $X_i=(P_i,z)$ of R1350. Define a second, inward-integrated chart $X_*=(P_*,z)$ from the true endpoint $R$. Start with
 \[
  \phi_*(R,\theta)=\tfrac\pi2+\theta+
@@ -44,10 +44,10 @@ Then $\gamma''\cdot A_c=p_*$ exactly. Set $m=A_c'\cdot n_c,\ N=C'\cdot n_c=n_t/R
  S r e^{i\theta/S}= e^{i\theta_0/S}(SR+t(1+i\beta)).
 \]
 Indeed $C'=-A_c/S+N n_c,\ A_c'=C/S+m n_c$ and $m+\beta N=0$. Comparing the two pairs of derivatives gives identical metrics. At prescribed $r$ use the positive quadratic root for $t$, then $\theta=\theta_0+S\arctan(\beta t/(SR+t))$. With $u=R/r,\ g=1-u^2,\ B=\sqrt{1+g\beta^2}$,
-\[
- J=\frac{\partial\theta}{\partial\theta_0}\bigg|_r
-   =1+S\beta'\frac{g}{B(B+u)} .
-\]
+$$
+J=\frac{\partial\theta}{\partial\theta_0}\bigg|_r
+=1+S\beta'\frac{g}{B(B+u)}.
+$$
 The nonnegative factor is $(1-u/B)/(1+\beta^2)$, increasing with $r$ for fixed $\beta$ and bounded by one. The angular map has degree one and positive derivative throughout. The nonzero curvature magnitude is $|N|(1+\beta^2)/[R+t((1+\beta^2)/S+\beta')]$. The lower bound for $\beta'$ in both runs exceeds $-1/S$, giving the pure ruling curvature bounds in the table.
 
 Define $e_j=\partial_r^j(X_*-Y)(R,\theta)$ for $j=1,2$. Differentiating the exact common position also matches the two purely angular jets. The cone radial acceleration is $Y_{rr}=S^2m^2 n_c/n_t$ at $R$ by the rank-one second form and the constant radial speed. Put $h=1/8192,\ d=r-R,\ \chi(v)=1-10v^3+15v^4-6v^5$ for $0\le v\le1$. On the joining collar take
@@ -55,10 +55,10 @@ Define $e_j=\partial_r^j(X_*-Y)(R,\theta)$ for $j=1,2$. Differentiating the exac
  Z=Y+\chi(d/h)(d\,e_1+\tfrac12d^2e_2).
 \]
 Use $Y$ outside. At $R$ this matches $X_*$ through all six jets, including the mixed jet by differentiation of $e_1$. At $R+h$ it matches $Y$ through order two. The sum of the two normalized first-derivative changes is bounded by
-\[
- d_1=\tfrac{23}{8}\|e_1\|+\tfrac{31}{16}h\|e_2\|
-       +(h\|e_1'\|+h^2\|e_2'\|/2)/R .
-\]
+$$
+d_1=\tfrac{23}{8}\|e_1\|+\tfrac{31}{16}h\|e_2\|
++(h\|e_1'\|+h^2\|e_2'\|/2)/R .
+$$
 The relative spectral defect is at most $2d_1+d_1^2$. On a3fb the directed maxima for $\|e_1\|,\|e_1'\|,\|e_2\|,\|e_2'\|$ are respectively $7.43365\,10^{-13},5.19377\,10^{-13},.001208357940147236,.006743819823764769$.
 
 For projection, the orthonormal pair at $(r,\theta)$ of the pure ruling is the initial pair $(A_c,C)$ rotated by $\delta=\arctan(\beta t/(SR+t))$. Their material azimuths differ by $S\delta$. Changing from the old projected radial column to $A_c$, comparing the two planar rotations, converting back to the material radial column and adding the correction costs at most $2(S-1)+\|e_1\|+(S-1)\pi/2+d_1$ beyond the switched-disk bound. Thus $\|DP-I\|<1$ on the entire disk of any larger radius, including the joined collar. Integrating on each straight material chord gives global injectivity. The curvature bound in the table pertains to the pure ruling. The interpolation and polar cap require separate second-derivative bounds for a whole-body reach proof.

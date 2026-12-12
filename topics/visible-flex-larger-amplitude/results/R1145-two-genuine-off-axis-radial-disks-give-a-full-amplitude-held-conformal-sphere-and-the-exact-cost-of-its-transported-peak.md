@@ -64,13 +64,13 @@ For the major disk use the actual tangent $(\cos\beta,-\sin\beta)$ in outward ra
 
 At signed upward normal level $h$ on the full upper disk extended to its surrounding plane, the actual meridian point is
 $$
-        (r_h,z_h)=(r+h\sin\beta,\ z+h\cos\beta),\qquad
-        (r_h',z_h')=(1+h\beta')(\cos\beta,-\sin\beta).
+(r_h,z_h)=(r+h\sin\beta,\ z+h\cos\beta),\qquad
+(r_h',z_h')=(1+h\beta')(\cos\beta,-\sin\beta).
 $$
 For $|h|\le.195$ the prefactor is strictly positive and $r_h>0$ away from the pole. The angular Jacobian is nonzero, with the proper regular polar limits from the smooth graph and its bounded curvature. We verify joint injectivity for different $h$, including the vertical shaft. In the two coordinates $x=(r_h-z_h)/\sqrt2,\ y=(r_h+z_h)/\sqrt2$, $x$ strictly increases along each fixed-$h$ meridian. At any common $x$,
 $$
                  \left.\frac{\partial y}{\partial h}\right|_x
-                       =\frac{\sqrt2}{\cos\beta+\sin\beta}>0 .
+=\frac{\sqrt2}{\cos\beta+\sin\beta}>0 .
 $$
 This follows by the two-by-two Jacobian determinant $1+h\beta'$. For a given $x$, the allowed $h$'s form an interval: at the pole $x=-(H+h)/\sqrt2$ and the continuation of the exterior plane reaches unbounded $x$. Thus two normal levels cannot meet. Positive $r_h$ identifies the genuine angular ray uniquely off the axis. The only points on the axis arise at the pole, where $z_h=H+h$ gives the unique level. Since $r_h$ is nondecreasing throughout and is exactly $A$ at the foot, all the deformed disk's normal levels stay in the footprint of radius $A$ up to that junction, however far the level extends horizontally on the surrounding flat plane. Reflecting the proof gives the entire lower disk product.
 
@@ -96,8 +96,8 @@ It is attained at the new center at the final phase; there can also be other att
 
 The entire area of the closed sphere is exactly independent of phase since the replaced disk and the installed hill have the same respective areas at every center. The active hill has excess over its planar foot
 $$
-  2\pi\int_0^{\ell_f}r\,d\ell-\pi A^2
-        =2\pi\int_0^{\ell_f}r(1-r')\,d\ell .
+2\pi\int_0^{\ell_f}r\,d\ell-\pi A^2
+=2\pi\int_0^{\ell_f}r(1-r')\,d\ell .
 $$
 The vertical shaft contributes at least $2\pi(.14+.22-.001\pi)(1.048)>2.3$ to this excess. This is the same actual area that is transported without a change of its total. The principal curvatures on the major turned parts in the upward normal convention have product $K=\beta'\sin\beta/r$. The turn up to $\pi/2$ covers the entire upper hemisphere in normal direction and contributes $+2\pi$ of signed curvature, while the reverse bend returns through all these normals and contributes $-2\pi$. Convolution preserves monotonicity on each separated turn and the exact plateau value. The vertical interval covers the horizontal normal circle while its Gaussian curvature is zero. The small graph on its plateau adds a separate positive and negative balance given by $2\pi\int\beta'\sin\beta\,d\ell=0$ since its two endpoint slopes are zero. In the downward orientation the lower hill has the corresponding balance in the lower hemisphere. Thus the active hill needs no supply of its upward normals from a hidden zero-curvature side wall. The permanent convex carrier retains the side support for the global closed body. For the particular held direction, §3 already checked the distance to *all* points on the final surface, including the protrusion, the whole housing and the stationary hill.
 

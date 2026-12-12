@@ -41,36 +41,36 @@ For the straight side, $2\phi/\pi\le1-t\le\phi$. Indeed $1-t$ is concave on this
 Use the negative sign of $z_0$, $A\le1.1\phi$, and $(1-t)|z_0|\le.101\phi$. This proves $R_y>t(\ell+R_z)$, including at zero by the already proved strict sign.
 
 For the remaining $1.1\pi/2\le G<6.119$, the path reaches $\phi=\pi/2$. Now $\ell=L-3\pi/2>5.129$ and $R_y=p-G-3>.127$. The only other condition is
-\[
-       (p-G-3)^2+(A-d-1)^2<\ell^2.
-\]
+$$
+(p-G-3)^2+(A-d-1)^2<\ell^2.
+$$
 Since the squared expression is convex in $A$, use $A=0,G$ as its two upper test cases. Both resulting expressions are convex in $G$, so it suffices to use the endpoints $1.1\pi/2,6.119$. At the first, $|R_y|<4.54,\ |R_z|<2.101$. At the second, $|R_y|<.143,\ |R_z|<4.119$. Both squared sums are less than $5.129^2$. This finishes the strict physical length-and-frame budget at every phase.
 
 ## A single continuously deforming unit-speed curve
 
 For $\phi>0$ choose $b=\min(L/4,\sqrt{\phi})$, in the fixed length units here. On the auxiliary parameter $v\in[0,L]$ define
-\[
- \Theta(v)=
- \begin{cases}
-   \phi S_5(v/b),&0\le v\le b,\\[2mm]
-   \displaystyle\phi-(1+2\phi/\pi)\,
-          \alpha\!\left(\frac{L(v-b)}{L-b}\right),& b\le v\le L .
- \end{cases}
-\]
+$$
+\Theta(v)=
+\begin{cases}
+\phi S_5(v/b),&0\le v\le b,\\[2mm]
+\displaystyle\phi-(1+2\phi/\pi)\,
+          \alpha\!\left(\frac{L(v-b)}{L-b}\right),&b\le v\le L .
+\end{cases}
+$$
 For $\phi=0$ set $\Theta=-\alpha$. The two values and first derivatives agree at $b$, since the true $\alpha'(0)=0$. At both physical edges the first derivative vanishes. As $\phi\downarrow0$, the first branch shrinks to zero length and its derivative has norm $O(\phi/b)$. On the other branch the argument and its derivative converge uniformly to the identity and 1. Since $\alpha'$ is continuous and $\alpha'(0)=0$, $\Theta\to-\alpha$ in $C^1[0,L]$. Its exact total variation and integrated unit directions are the $S,M$ above. Put $T(v)=(\cos\Theta(v),\sin\Theta(v))$.
 
 Let $w_0(v)=1-\alpha'(v)>0$; its integral is $\ell_0$. Determine $a\in\mathbb R^2$ by minimizing
-\[
+$$
        \log\int_0^L w_0(v)e^{a\cdot T(v)}\,dv
-                         -a\cdot R/\ell .
-\]
+-a\cdot R/\ell .
+$$
 The support of the pushforward includes the entire stated circular arc. For every unit $b_1$, the maximum of $b_1\cdot (T-R/\ell)$ is positive since the target is in the strict interior. The strict gap has a positive minimum over the compact unit circle. Along any diverging sequence of parameters a convergent subsequence of directions retains half this gap on a fixed positive-measure subinterval; the objective then diverges. Therefore a minimizer exists. Its Hessian is the covariance of $T$ under the strictly positive tilted measure. A variance in a nonzero direction could vanish only if all support lay in an affine line, which the arc does not. This proves uniqueness and the desired two physical moment identities. Continuity in the phase, including $\phi=0$ and the saturation of $\phi$, follows from the same local uniform coercivity and uniqueness, or from the positive definite Hessian and continuous parameter dependence. At zero $a=0$ exactly by the original displacement identity with weight $w_0$.
 
 Define actual material arclength by
-\[
- U(v)=\int_0^v \left[|\Theta'(w)|
-           +\ell\frac{w_0(w)e^{a\cdot T(w)}}{\int w_0 e^{a\cdot T}}\right]dw.
-\]
+$$
+U(v)=\int_0^v \left[|\Theta'(w)|
++\ell\frac{w_0(w)e^{a\cdot T(w)}}{\int w_0 e^{a\cdot T}}\right]dw.
+$$
 It increases strictly from 0 to $L$; its derivative is continuous and exceeds $|\Theta'|$. The parameters range over a compact interval, so its extra positive density has a common positive lower bound. Its inverse, and the derivative of the inverse, are continuous in the phase and in $U$. At zero $U(v)=v$. Integrate $T(v(U))$ in the physical parameter $U$ from the prescribed starting point. This gives the true displacement $M+R=D$, exact unit speed, the correct two end tangents and zero end curvature. Its signed curvature is $\Theta'(v)/U'(v)$, of absolute value strictly below 1, uniformly over the compact space-time domain. The curve recovers the *actual* original shoulder, not just another curve with the same endpoint data. Uniform continuity of these first and second derivatives gives the required strong spatial $C^2$ continuity. No differentiability in time of the chosen peak or its saturation is required.
 
 ## The closed transverse loop, signed balls and whole waist strip
@@ -92,9 +92,9 @@ In R915's positive three-dimensional moment construction keep the original longi
 Here $v(u)$ is the new inverse arclength above and $u$ is the actual original transverse material coordinate, which is ordinary radial arclength in this straight guard. At the two radial seams the extra angle and its $u$-derivative vanish, so the prescribed first and second boundary jets persist. The rotation leaves the seed norm unchanged. **Inside the cutoff support** $|b_0|/\chi=1/h'(u)$. This quantity has no atoms: $h'=\delta(u/L)^3\cos\alpha(u)$ is positive and piecewise real analytic on the open radial interval. It is nonconstant on every analytic piece. Indeed $\alpha$ equals a polynomial there, including on the softened pieces, and an identity $u^3\cos P(u)=C>0$ on an interval would analytically continue to $u=0$, impossible. Thus each level set has zero length. The rotated vector $b_0/\chi$ still has that same norm and still has no atoms. **Outside** the cutoff the original R915 strict-monotonicity argument applies.
 
 The true endpoints and original slanted lengths are unaltered. The same strict convex minimization has its unique positive-$\rho_s$ solution across all original labels. The rotated seed is $C^1$ in $u$, smooth to the required second order in $X_b$, and varies continuously in the time phase with these derivatives. Differentiating the regular normalized moment equation twice in $X_b$ and using its positive Hessian gives the required angular jets of the integral field; the first $u$-derivative of its tangent supplies the second radial jet. Thus all its spatial two-jets are jointly continuous. In the central core $c=1$, the unrenormalized slanted derivative is exactly
-\[
-       (h'(u),\ \sigma\cos\Theta(v(u)),\ {\rm arm}\sin\Theta(v(u))) .
-\]
+$$
+(h'(u),\ \sigma\cos\Theta(v(u)),\ {\rm arm}\sin\Theta(v(u))).
+$$
 It already has the original slanted speed and the correct full endpoint integral. By uniqueness the three shooting parameters are exactly $(1,0,0)$ there. Outside the support the old R915 transverse field is recovered with the same two rigid end overlaps, cap disks and closed middle.
 
 In particular on the fixed original slab $-.003\le X\le.003$ every fiber has $|X_b|\le.004$. Its actual position is the translated longitudinal coordinate times the constructed full meridian, and its original metric is $dX^2+du^2$ on each genuine shoulder. The middle and caps complete the closed product exactly. The width .006 is common to every time, to both arms and both signed shoulders. The global field retains exact slanted transverse speed elsewhere, the same whole-image longitudinal witness and the same fixed grip. The other two Gram components off this slab, normal comparisons involving the other shoulder points, and global embedding remain open. The tube of the infinite waist product is only used for the waist subdomain. The R918 terminal material-length obstruction applies to a shoulder point outside this closed waist on the prescribed R915 input. It excludes exact global completion of that input and leaves this exact closed product, its signed normal tube and the global single-Gram extension intact. Computation 113 retained its complete prepared design without a run, job or worker. R920 and R921 use different actual cap maps for their later full transverse construction.

@@ -26,7 +26,7 @@ for one fixed patch point $P_*$ and variable patch point $P$, is dense in $C^\in
 
 Indeed its closure contains spatial derivatives of positive order on either open side and all their one-sided limits at the inlet. This follows from finite differences and the separate analytic extensions, with convergence in every fixed phase derivative norm. Translate the material $u$ origin to an interior point of the inlet if necessary, absorbing a constant positive factor in $\epsilon$ and adjusting the ambient poses. The incoming pure $s$ derivatives at zero of orders $2j$ and $2j+1$, $j\ge1$, supply respectively nonzero constant multiples of
 $$
-                  (h^{2j},0,0),\qquad (0,h^{2j+1},0).
+(h^{2j},0,0),\qquad(0,h^{2j+1},0).
 $$
 These span densely in both horizontal components since $h^2$ is a smooth coordinate and $h$ is bounded away from zero. Smooth polynomial approximation here and below follows by approximating a high derivative uniformly and integrating with the correct initial derivatives, followed by a diagonal choice. Consequently we may subtract arbitrary smooth horizontal components of the other trajectories in the closed span.
 
@@ -39,7 +39,7 @@ $$
 $$
 Thus the linear coefficient in the polynomial for $[s^{4+j}]Z$, $j\ge0$, is $h^2/a$ times a polynomial of degree $j$ in $b$, with leading coefficient
 $$
-                   {(-1)^j\,3!\,L^3\over (4+j)!}.
+{(-1)^j\,3!\,L^3\over(4+j)!}.
 $$
 The one-dimensional polynomial basis is triangular with all diagonal entries nonzero. Since $b$ is a smooth coordinate and the prefactor never vanishes, we obtain every smooth axial function in the closure. This proves the density assertion for the actual motion. The use of the linear term here does not discard the higher terms in the physical strip. Polynomial interpolation at the inlet separates them at the same positive amplitude.
 
@@ -58,7 +58,7 @@ $$
 up to constants. The direction $e_\theta$ is fixed by its trace on the cylinder, with the chosen signs. Write $S_\theta$ for the second forms with coherently chosen normals. Then
 $$
        \nabla^2 H_\theta=(N_\theta\cdot e_\theta)S_\theta,\qquad
-       (N_\theta\cdot e_\theta)^2=1-|dH_\theta|_g^2 .
+(N_\theta\cdot e_\theta)^2=1-|dH_\theta|_g^2 .
 $$
 Consider the open locus $\Omega$ where the $S_\theta$ span all symmetric forms at the point. It contains the circular patch since distinct kernel directions give a full span of rank-one forms. On $\Omega$, necessarily $1-|dH_\theta|_g^2$ is identically zero as a function of phase. Otherwise it is nonzero on a dense set of phases and the second forms there lie in the span of the two Hessians. Continuity extends that span constraint to all phases. It follows that $dU,dV$ are an orthonormal coframe on $\Omega$.
 

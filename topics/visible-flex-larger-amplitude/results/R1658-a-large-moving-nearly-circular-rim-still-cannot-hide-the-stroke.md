@@ -2,7 +2,7 @@
 
 Fix a lower bound $\rho$ on the reach of the entire connected closed surface in every configuration. In units of $\rho$, in a simultaneous choice of frames, suppose the same material circle stays sufficiently close in $C^1$ to
 $$
-                      (R\cos u,R\sin u,0),\qquad 1\le R\le R_*<\sqrt3 .
+(R\cos u,R\sin u,0),\qquad 1\le R\le R_*<\sqrt3 .
 $$
 It bounds a material disk whose tangent planes at the rim are close to horizontal and whose inward conormal points into the projected interior. Assume lengths of material curves on the whole surface compare both ways with the initial state within factor $1.01$.
 
@@ -16,7 +16,7 @@ Choose the unit normal pointing up at the rim. For any two feet the open tangent
 
 On the sheet over $\overline\Omega$ starting at the rim and satisfying $q>0$, $|z|<1$, neither equality can occur even as a limit. Indeed compare the center on the side of the point **towards** the horizontal plane, namely
 $$
-              (x-\sigma n,z-\sigma q),\qquad \sigma=\operatorname{sign}z,
+(x-\sigma n,z-\sigma q),\qquad \sigma=\operatorname{sign}z,
 $$
 using either sign at zero, with the opposite center from the rim in direction $x-\sigma n$ (arbitrary when zero). Then
 $$
@@ -30,10 +30,10 @@ More explicitly take the open part of the disk over $\Omega$ with $q>0$ and $|z|
 
 Put $h=|z|$. The same argument in (1) gives a uniform positive gap below one for $h$. For $h\ge1/2$, pass first to exact limiting inequalities. Since $1+q-h\le1.5$, the horizontal distance term required in (1) is greater than one. The alternative $|x-\sigma n|\ge R+\sqrt{4-(1+q-h)^2}$ is excluded. Thus
 $$
- \begin{split}
- 1+q-h &\ge\sqrt{4-R^2}>1,\\
+\begin{split}
+1+q-h&\ge\sqrt{4-R^2}>1,\\
  |x|&\le R-\sqrt{4-(1+q-h)^2}+\sqrt{1-q^2}.
- \end{split}
+\end{split}
 $$
 In particular $q\ge h$. On this range the right side of the second line decreases with $q$, since $(1+q-h)/2\le q$ and $t/\sqrt{1-t^2}$ increases on $[0,1)$. Consequently
 $$

@@ -7,12 +7,12 @@ Fix the actual R960 initial $g=F_1^*e$ and the terminal lower face $C_{.08}$. An
 Use $x_0=.33$ and material $x$ in the straight-clock part of the lower face, and the negative-$z$ end of its transverse interval. For all the $x$ used below the reference solid has precisely the constant product cross-section of R960. On this entire real neighborhood $q=Q=0$, exactly, for the fixed positive parameter of R960. Let $v$ be arclength along the actual rounded transverse profile away from its lower flat face, with $v=0$ at $y=0,z=-.18$. Write its material functions $y(v),z(v)$. Thus $y'^2+z'^2=1,\ y'(0)=0,\ z'(0)=-1$.
 
 In the core transverse plane use $h=(-.18-z_c)/.002$ on the lower flank, $0\le h\le h_*=.17$, and let $s=.002h$ for this paragraph only. Relative to the flat lower core face its height is $f(s)=.005(1-\sqrt{1-h^6})$, with
-\[
- f'={7.5h^5\over\sqrt{1-h^6}},\qquad
- f''={7.5\over.002}
- \left\{ {5h^4\over\sqrt{1-h^6}}+
-             {3h^{10}\over(1-h^6)^{3/2}}\right\}.
-\]
+$$
+f'={7.5h^5\over\sqrt{1-h^6}},\qquad
+f''={7.5\over.002}
+\left\{{5h^4\over\sqrt{1-h^6}}+
+{3h^{10}\over(1-h^6)^{3/2}}\right\}.
+$$
 The actual lower transverse profile on the material sphere is the outward radius-.10 parallel of this core graph, followed by translation. Its tangent angle above the outward horizontal is $\alpha=\arctan f'$. If $k_c=f''/(1+f'^2)^{3/2}$, then
 \[
  v(h)=\int_0^{.002h}\sqrt{1+f'(s)^2}\,ds+.10\alpha,\quad
@@ -32,10 +32,10 @@ As in R960 put $p=P'=-.62E((x-.26)/.19)$; $p$ is exactly linear on the full clos
                         H(x,v)=1-c(x)y(v) .
 \]
 The original immersion is $(\gamma_1(x)+y(v)n_1(x),z(v))$, where $x$ is true unit-speed spine arclength, $n_1$ is the upward profile normal and $c$ the signed spine curvature. Its fixed first form is exactly
-\[
+$$
                       g=H(x,v)^2dx^2+dv^2,\quad K=-H_{vv}/H
-                             =c\,y''/H<0\quad (v>0).
-\]
+=c\,y''/H<0\quad(v>0).
+$$
 On the actual lower face the prescribed terminal field is $(\gamma_a(x),z)$. At $v=0$ orient the normal upward in the spine plane, giving its actual longitudinal curvature $c_a$, zero mixed curvature and zero transverse curvature. No remote upper or lateral boundary condition is used.
 
 ## A bounded analytic solution on the entire real target strip
@@ -86,9 +86,9 @@ Gauss-Codazzi compatibility on this simply connected strip reconstructs the actu
 The incoming Cauchy curve has $II_{xx}=c_a\ne0$ on the whole starting interval, even though $K$ vanishes at the edge. By (1) the initial one-sided $K$ is $-v^4$ times a strictly positive analytic factor, and $v$ is the true geodesic distance from the edge in these orthogonal arclength coordinates. R944/R948's noncharacteristic, one-sided hyperbolic comparison for $C^2$ immersions applies for this finite order. To recall the relevant regularity, one develops the osculating flat metric at the seam, uses its true curved-boundary normal coordinates, and performs the partial Legendre transform in a height direction with nonzero tangential Hessian. The coefficients of the difference's principal part are $C^1$ at $C^2$ immersion regularity. The hyperbolic energy at order $\nu$ loses $\nu/v$ in its logarithmic coefficient; equality of the two-jets and the normal-form integral estimate give the higher vanishing order required in R948. The order here is $\nu=4$; no analyticity of the competing field or infinite-order equality is being used. In the present coordinates $H(x,0)=1,\ H_v(x,0)=0,\ H-1=O(v^6)$; the osculating metric is exactly $dx^2+dv^2$, so the boundary itself creates no angular endpoint correction. The comparison gives equality of the actual reconstructed frame and position on an open band about each strictly interior starting mark. By compactness it gives a common positive initial width across any smaller closed real interval.
 
 We also check the finite domain of influence rather than using a local germ at $v=0$ to assert equality at $v_*$. On the analytic reference, for $v>0$ the two material asymptotic slopes obey
-\[
-        {dx\over dv}={-B\ \pm\sqrt{-c y''/H}\over A}.
-\]
+$$
+{dx\over dv}={-B\ \pm\sqrt{-c y''/H}\over A}.
+$$
 This is the quadratic $HA(dx/dv)^2+2HB(dx/dv)+k=0$ for the true second form and is also the characteristic quadratic for the height equation. At real marks $H\ge1,\ |A|\ge|c_a|-.04>.22,\ |B|\le .70,\ |c|<3.65,\ y''<6.2$. Therefore both speeds are below $25$ in absolute value. For $v>0$ this is a strictly hyperbolic region. Start with the closed interval $|x-x_0|\le .031$ inside the available .038 spatial disk. The contracting cone
 \[
                 |x-x_0|\le .031-26v,\qquad 0\le v\le v_*

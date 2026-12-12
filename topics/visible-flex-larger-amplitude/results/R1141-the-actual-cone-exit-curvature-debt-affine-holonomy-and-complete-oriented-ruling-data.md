@@ -256,8 +256,8 @@ No new phase-dependent choice of the input is made.
 For any angular correspondence whatsoever, (4.2) would now imply
 $$
                    \ell(s)\,d_+(s)\cdot e_z
-                       =[\gamma_-(\psi(s))-\gamma_+(s)]\cdot e_z
-                                              <-.48 .
+=[\gamma_-(\psi(s))-\gamma_+(s)]\cdot e_z
+<-.48 .
 $$
 Since $0<d_+\cdot e_z\le1$, it would require $\ell(s)<-.48$, contrary to $\ell>0$. Thus these actual outward ruling half-lines cannot connect the two exits by a regular outward ruling-covered annulus. The statement is uniform in the entire macroscopic oval phase range. It does not depend on matching only selected material stations.
 

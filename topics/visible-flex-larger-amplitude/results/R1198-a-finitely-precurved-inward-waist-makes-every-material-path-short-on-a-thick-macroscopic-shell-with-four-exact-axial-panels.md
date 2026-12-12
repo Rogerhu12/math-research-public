@@ -28,9 +28,9 @@ $$
 $$
 Hence $r_t(s)>1.22$ throughout the whole waist. The drop of the two halves together satisfies
 $$
- 2[Z_0(L)-Z_1(L)]\ge
- 2\left(3.49[1-\sin(1.48)/1.48]-3.50(1.48)(.000574)
-                    -3.50(.10)^2/2\right)>2.24 .
+2[Z_0(L)-Z_1(L)]\ge
+2\left(3.49[1-\sin(1.48)/1.48]-3.50(1.48)(.000574)
+-3.50(.10)^2/2\right)>2.24 .
 $$
 Here the last term bounds the possible loss of initial height relative to $L$. The actual reference $D_0$ estimate below leaves a strict macroscopic margin.
 
@@ -93,8 +93,8 @@ The new radius is positive, and $(r_\ell',Z_\ell')=(1-\ell\alpha')(\sin\alpha,\c
 For distinct signed offsets, the vertical interval has endpoints $-Z_t(S)-\ell$ and $Z_t(S)+\ell$ in centered coordinates, and strictly increases by inclusion with $\ell$. At fixed physical height in the common open range,
 $$
         \left.\partial_\ell r_\ell\right|_{Z_\ell}
-            =\cos\alpha+\frac{\sin^2\alpha}{\cos\alpha}
-            =\frac1{\cos\alpha}>0 .
+=\cos\alpha+\frac{\sin^2\alpha}{\cos\alpha}
+=\frac1{\cos\alpha}>0 .
 $$
 It follows that the two distinct regular sections have strictly ordered distance to $K$ and do not meet. At a height where the inner offset ends in its entire polar disk, take the one-sided limit of the section and note that the derivative above is at least one on the range of larger offsets. The outside parallel at that height has radius strictly greater than the inner disk boundary radius, so cannot meet any point of the filled disk either. This proves injectivity of the full signed normal parametrization, as well as regularity of each offset. For a compact embedded closed surface a point at distance less than this tube radius has a nearest point and its nearest segment is normal there; injectivity gives uniqueness. Hence reach is at least $1.10>.1D_0$ for every phase, including the deepest physical waist.
 
@@ -105,7 +105,7 @@ The two polar planes are identifiable in the image without material marks. They 
 The initial body has actual negative Gaussian curvature. For (4) the identity $K_{\rm surf}=-(1+\kappa r)_{ss}/(1+\kappa r)=-\kappa r''/(1+\kappa r)$ gives
 $$
        \int(-K_{\rm surf})_+\,dA=2\pi\int_{-S}^S(r'')_+\,ds
-                               =4\pi\sin(a\,\max f).
+=4\pi\sin(a\,\max f).
 $$
 In the last equality the increasing part of the upper waist supplies the positive variation of $\sin(af)$ from zero to its maximum, the reflection supplies the other half, and $r''=-\psi'\cos\psi\le0$ on the returns. The flat disks add zero. At the initial phase $a=.10$ the integral exceeds $1.25$. This is a fixed nonzero budget of the target metric. At the terminal phase the specified physical field has a different value; equality of the whole metric on this fixed image would fail.
 

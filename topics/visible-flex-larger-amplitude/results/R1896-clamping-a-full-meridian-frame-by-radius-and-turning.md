@@ -10,23 +10,23 @@ $$
 $$
 Use the matrix $[a]_\times v=a\times v$. There is a scalar $w$ such that
 $$
-   \dot R=R[(0,A,w)]_\times,\qquad A=\beta/\rho,\qquad
-   \dot X=\dot\rho n+\beta e_1,\qquad w=\ddot X\cdot b/\beta .
+\dot R=R[(0,A,w)]_\times,\qquad A=\beta/\rho,\qquad
+\dot X=\dot\rho n+\beta e_1,\qquad w=\ddot X\cdot b/\beta .
 $$
 Conversely this initial value equation and $X=\rho n$ give the specified unit speed exactly for any such $\rho,w$. All constructions may use a different arclength coordinate along each material meridian, through $ds=\sqrt E\,dx$. This change leaves the material angle fixed and is undone when computing the angular and mixed metric entries.
 
 Fix an open interval $I$ strictly within the meridian. Change $\rho$ by $\eta$ and $w$ by $\xi$, compactly supported in $I$. The infinitesimal terminal rotation in spatial coordinates, meaning the axial vector of $\delta R(L)R(L)^T$, is
 $$
     \mathcal L(\eta,\xi)
-       =\int_I(n\,\xi+b\,\delta A)\,ds,\qquad
+=\int_I(n\,\xi+b\,\delta A)\,ds,\qquad
     \delta A=-\frac{\beta}{\rho^2}\eta
-             -\frac{\dot\rho}{\rho\beta}\dot\eta .
+-\frac{\dot\rho}{\rho\beta}\dot\eta .
 $$
 Indeed differentiating $(\delta R)R^T$ cancels the terms containing the unperturbed skew matrix. Integration by parts therefore gives
 $$
     \mathcal L(\eta,\xi)=\int_I(z\,\eta+n\,\xi)\,ds,\qquad
     z=\left(b\frac{\dot\rho}{\rho\beta}\right)^{\!\boldsymbol\cdot}
-                  -b\frac{\beta}{\rho^2}.
+-b\frac{\beta}{\rho^2}.
 $$
 
 The range is all of $\mathbb R^3$ unless $X(I)$ is a straight segment. If a nonzero constant vector annihilates the range, testing $\xi$ forces $n(s)$ into its fixed orthogonal plane throughout $I$. Since $\dot n=(\beta/\rho)e_1$ never vanishes, $b$ is the constant unit normal to that plane, and it is parallel to the proposed annihilator. Testing $\eta$ now gives
@@ -109,11 +109,11 @@ $$
 $$
 and with $\beta_x=(E_x/2-\rho_x\rho_{xx})/\beta$ one has
 $$
- \begin{aligned}
- \widehat X_{xx}={}&(\rho_{xx}-\beta A)\hat n+
-       (\rho_x A+\beta_x)\hat e_1+\beta w\hat b\\
- &+2\chi_1' m\times U_0+\chi_1''m\times\widehat X+
-                   (\chi_1')^2m\times(m\times\widehat X).
- \end{aligned}
+\begin{aligned}
+\widehat X_{xx}={}&(\rho_{xx}-\beta A)\hat n+
+(\rho_x A+\beta_x)\hat e_1+\beta w\hat b\\
+&+2\chi_1' m\times U_0+\chi_1''m\times\widehat X+
+(\chi_1')^2m\times(m\times\widehat X).
+\end{aligned}
 $$
 At the two rims all cutoff derivatives vanish. Thus matching the material cap radii, frames and spins matches the actual position and its meridional derivatives there; periodic angular differentiation gives the other three entries. Within the cutoff region the correction changes $E$, and its actual contribution must be measured. The exact local right inverse instead supplies $M=0$ when its stated smallness and regularity conditions apply. The formula distinguishes both constructions and lets an approximate solver measure its three errors on one actual joined position.

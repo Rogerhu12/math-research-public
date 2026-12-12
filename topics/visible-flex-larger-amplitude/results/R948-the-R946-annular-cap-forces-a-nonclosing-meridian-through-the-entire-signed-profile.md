@@ -17,9 +17,9 @@ Use the actual axial cap frame of R946. Its derivatives on this arm are $T'=-k(U
  r'=\cos\varphi,\quad q'=\sin\varphi,\quad r(0)=q(0)=0 .
 \]
 The real branch is fixed by $\varphi=0$ on the initial annular-cap interval. It is regular throughout the full lift since $m\ge7$. Taking the linear combination of these two actual derivatives gives $r+m q=r_0$, while the orthogonal coordinate satisfies
-\[
-                    (-mr+q)'=-\sqrt{m^2+\sin^2\beta}=:-b(u)<0 .
-\]
+$$
+(-mr+q)'=-\sqrt{m^2+\sin^2\beta}=:-b(u)<0 .
+$$
 As an open-strip comparison, $X_*=\gamma_t+rU+qN$ is a genuine exact isometry for the entire length $P$. Its material columns are $HT$ and $\cos\varphi U+\sin\varphi N$. Choose its normal $-\sin\varphi U+\cos\varphi N$. Its true second form is
 \[
  II_{ss}=-kHb,\qquad II_{su}=0,\qquad
@@ -50,11 +50,11 @@ For the negative side put $D=\partial_t+B\partial_x,\ h=(B^2-C)^{1/2},\ U=DV,\ W
 The spatial boundary flux is nonpositive, and every spatial derivative of a principal speed is already included above. The common initial jets and $C^2$ regularity give $V_x=O(t)$. Equation (1) gives $|V_{tt}|\le C_4|V_t|+C_4t^\nu$ and hence $V_t=O(t^{\nu+1})$. Thus $E(\eta)=O(\eta^{\nu+2})$, sufficient to let the lower limit decrease to zero in Gronwall. The energy calculation only differentiates $U,W$ at $t>0$.
 
 For the elliptic side use the symmetric divergence-form matrix $D_0=\left(\begin{smallmatrix}1&B\\B&C\end{smallmatrix}\right)$ and the weight $\phi=t-Mt^2+\eta x^2$, $0<\eta<1$. We explain why the simple zero has no unresolved off-diagonal sign. For fixed $M$ first restrict to small $t,|x|$, put $L_0=D_0\nabla\phi,\ Q=\nabla\phi\cdot L_0$. The R944 exact integration by parts for $v=e^{-\lambda\phi}f$ gives the principal lower terms
-\[
- 2\lambda\int [(\operatorname{div}L_0)D_0+(L_0\cdot\nabla)D_0
-     -D_0(DL_0)^T-(DL_0)D_0]_{ij}v_i v_j
-       -2\lambda^3\int\operatorname{div}(QL_0)v^2 .
-\]
+$$
+2\lambda\int[(\operatorname{div}L_0)D_0+(L_0\cdot\nabla)D_0
+-D_0(DL_0)^T-(DL_0)D_0]_{ij}v_i v_j
+-2\lambda^3\int\operatorname{div}(QL_0)v^2 .
+$$
 All weak coefficients here are $C^1$. For $\nu=1$, $C_t$ is bounded below by a positive constant on a smaller half-rectangle. At the central base point $D_0=\operatorname{diag}(1,0),\,L_0=(1,0)$; $B=C=0,\ B_x=C_x=0$ there, and $\phi_x=0$. Substitution gives the gradient matrix diagonal entries $2M,\ C_t$, and its mixed entry is bounded by $2|B_t|+1$, independently of $M$ (in fact the $B_t$ terms cancel at that point). Also $-\operatorname{div}(QL_0)=6M$ there. Choose $M>1+4(2\sup |B_t|+1)^2/\inf C_t$, then use continuity to shrink the rectangle: the gradient matrix uniformly controls $|v_t|^2+|v_x|^2$, and the zero-order term controls $\lambda^3|v|^2$. This is the $\nu=1$ version of the R944 control $\lambda(|v_t|^2+t^{\nu-1}|v_x|^2)+\lambda^3|v|^2$ for $\nu\ge2$. The bounded $\lambda\operatorname{div}L_0$ error and the first-order terms of (1) are absorbed for large $\lambda$; their angular coefficient after passage to divergence form is $O(t^{\nu-1})$. Apply the inequality to a cutoff of $V$ with equal zero value and gradient on the base. No base term survives. Arrange all other cutoff errors where $\phi>\delta_0>0$; on a smaller neighborhood where $\phi<\delta_0/2$, sending $\lambda\to\infty$ gives equality. For higher orders this is exactly the calculation in R944, with $\nu$ substituted in its derivative bounds; its mixed term squared divided by $t^{\nu-1}$ tends to zero. Inverting the true heights for the three directions gives equality of the spatial immersions. This proves local one-sided Cauchy continuation for every order used below.
 
 ## All material flat and curved pieces, and the remaining width
@@ -76,8 +76,8 @@ In the positive-$k$ sector **one** of the large semicircles has $K<0$ and the ot
 Start with angular half-width $2.10$ inside the genuine $4.28$-long constant-rate arc, centered at its midpoint. The strict inward speed margin $.005$ over the full $P$ costs less than $.039$. Allow another total $.025$ per side for taking compact initial/final subarcs across the finitely many joins. The overall half-width remains $> .087$. No replenishment of the angle budget by the positive components is needed, though their interior open-set rigidity allows it. The propagation therefore forces agreement of the competing map with $X_*$ all the way up to $P$ at the original central angular mark. This estimate covers every phase with $m\ge7$, in particular the terminal $m=\sqrt{63}$.
 
 At that fixed material $s$, the physical points labeled $u=0$ and $u=P$ are identical in the torus. In the forced comparison the measurable displacement in its fixed orthonormal section plane has component along $(-mU+N)/A$ equal to
-\[
-                -A^{-1}\int_0^P \sqrt{m^2+\sin^2\beta}\,du
-                          \le -mP/\sqrt{1+m^2}<0 .
-\]
+$$
+-A^{-1}\int_0^P \sqrt{m^2+\sin^2\beta}\,du
+                          \le-mP/\sqrt{1+m^2}<0 .
+$$
 The named cap frame is fixed by the original annular cap at this $s$; there is no free rigid translation between the two occurrences of the same point. The incompatible material period proves the claim. In particular merely letting the outer meridians leave all center-curve normal planes cannot complete this *prescribed* R946 cap. A different cap motion chosen jointly with the material period or a different initial metric changes the Cauchy problem. The comparison-field reach and held-image estimates of R946 involve that actual closed comparison and are not contradicted by the exact obstruction. The present argument compares Cauchy propagation for the exact given Gauss curvature; it does not bound the effects of only a $C^0$ relative Gram error.

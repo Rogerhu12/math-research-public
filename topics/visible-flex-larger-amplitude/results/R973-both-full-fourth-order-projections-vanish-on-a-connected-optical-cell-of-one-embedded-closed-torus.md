@@ -82,10 +82,10 @@ Choose a larger finite interval $I=(a,b)$ whose interior contains all pieces and
 ## Returning the two real projections to an invertible fourth-order physical correction
 
 The order of the common displacements is important. On $I$ let $U_2/u=b_2 B_{\rm frame}$ be the **second-order common field** constructed from this now fixed $w$ by R967 (1)–(4). Take $d>0$ on the interior with the same eighth and second endpoint powers as there. These formulas give the actual operator
-\[
-     {\cal T}f=2{\cal G}[S(U_2,Y_f)],\qquad
-        ({\cal T}f)'''=Q^*Qf,\quad Qf=dw[(f/w)''+k^2f/w].
-\]
+$$
+{\cal T}f=2{\cal G}[S(U_2,Y_f)],\qquad
+({\cal T}f)'''=Q^*Qf,\quad Qf=dw[(f/w)''+k^2f/w].
+$$
 Its two clamped null modes are $f_1,f_2$ because $w>0$ throughout the interior and their Wronskian is $kw^2$. The common field vanishes to order fifteen at the left edge, with the polynomial right continuation and short cutoff of R967. It is odd under $J_{\rm sp}$. The full station ${\cal A}S(U_2,Y_{f_i})=0$ follows from its true zero angular tail by R967 (1). The finite smoothness in the interior is ample: the coefficients are formed by finitely many differentiations of $w$ of order at most four and finite primitives, and $w$ is analytic in endpoint neighborhoods.
 
 Put a **first-order** reserve $U_{\rm R}$ strictly to the right of this cutoff. Use only the even station Fourier modes (constant and cosines) and the six even complementary cells of R965 (3)–(6). Its fixed station projection commutes with reflection because all six weights are even. Thus it supplies every sufficiently regular even station function orthogonal to the three $p_i$, with identically zero full angular response. The physical $U_{\rm R}$ is odd under $J_{\rm sp}$. Use spectral weights $(1+n)^{-400}$ on widths proportional to $(1+n)^{-2}$; R965's same proof gives a $C^{199}$ coefficient and the corresponding inverse with loss $400+2j$ station derivatives for $j$ optical derivatives. To the left of the whole main cell put a disjoint first-order $U_{\rm L}$ with all modes and the six complementary cells, using the original exponent $32$. It supplies every sufficiently regular full station function satisfying the three necessary moments. Both are fixed once before choosing any phase corrections. Extra blank intervals and the two real outer collars remain in the straight band.
@@ -108,10 +108,10 @@ We list the remaining orders explicitly, since moving $U_2$ from first to second
 
 * The order-two displacement will be $P_2=U_2+R_\theta+Y_{h_\theta}+Y_{k_\theta}$, where $k_\theta$ lies in the right reserve. Its two profile terms are infinitesimal bendings of $X$, so the entire second-order Gram tensor equals that of (5).
 * In the third-order equation ${\cal L}P_3=S(W_0,U_2)-S(W_\theta,P_2)$, the odd part is precisely $-S(Y_{f_\theta},R_\theta)$, already solved by $V_\theta^{o}$. The other terms are
-\[
- -S(Y_{f_\theta}-Y_{f_1},U_2)-S(Y_{f_\theta},Y_{h_\theta})
-                                      -S(U_{\rm R},Y_{k_\theta}).
-\]
+$$
+-S(Y_{f_\theta}-Y_{f_1},U_2)-S(Y_{f_\theta},Y_{h_\theta})
+-S(U_{\rm R},Y_{k_\theta}).
+$$
 They are even. The first has both ranges zero by the two true null modes. The second has zero full angular response by polarization of $K=0$; its entire ruling function divided by $r$ satisfies all three $p_i$ moments by the left angular polynomial identity of R965. Choose $k_\theta$ by the even right reserve to pay this entire station function with the indicated sign. These first two terms have arbitrarily many station derivatives at fixed $x$: their coefficients are smooth in $s$ while the fixed profiles depend on $x$ alone, and the finite integral formulas for ${\cal A}$ use only finitely many optical derivatives. Thus the strong $400+2j$ inverse requirements are met. The resulting even periodic solution $V_\theta^e$ from (2) is supported between the main cell and the right edge of that reserve, and vanishes on the whole left reserve. Both global range equations now hold exactly at third order. We take $P_3=V_\theta^{o}+V_\theta^e+Y_{l_\theta}$, with $l_\theta$ to be chosen on the left.
 * At fourth order the required tensor for ${\cal L}P_4$ is
 \[

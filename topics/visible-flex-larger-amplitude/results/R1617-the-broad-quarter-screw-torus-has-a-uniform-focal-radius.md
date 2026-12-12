@@ -13,17 +13,17 @@ Write $q$ for the original arclength parameter on the Frenet core, $r$ for the p
 
 Here are explicit details of the shape certificate. Denote by $R(q)$ the bending radius, by $d$ the original ramp width, by $e$ the density amplitude, by $L=\pi R+d+.16/(1+e)$ the local half-coordinate scale and by $x=Lr-.08/(1+e)$. The original turning angle $\beta$ runs from zero to $\pi$. On its initial ramp $R\beta=dP(x/d)$ with $P(v)=5v^4/2-3v^5+v^6$. On the middle turning part $R\beta=x-d/2$. The last ramp is the reflected first ramp. For the initial ramp, with $v=x/d$, differentiation gives
 $$
- R\beta_q=P'(v)x_q-\beta R_q,\qquad
- R\beta_{qq}=P''(v)x_q^2/d+P'(v)x_{qq}
-                 -\beta R_{qq}-2\beta_qR_q,\qquad
- R\beta_r=P'(v)L .
+R\beta_q=P'(v)x_q-\beta R_q,\qquad
+R\beta_{qq}=P''(v)x_q^2/d+P'(v)x_{qq}
+-\beta R_{qq}-2\beta_qR_q,\qquad
+R\beta_r=P'(v)L .
 $$
 Use the reflected coordinate $\pi R+d-x$ on the final ramp. The derivative $P'$ increases from zero to one and $P''=30v^2(1-v)^2$ attains its maximum $15/8$ at $1/2$. The implementation intersects each angular expression with its true piece domain and encloses every applicable one-sided jet at a shared endpoint.
 
 Let $\eta(q)$ and $f(q,h)$ be the original tilt and rotation factor in the material word. Put $v=f\sin^3\beta$ and $w=L(1+e\cos^{2m}\beta)$. The velocity used in the proof is
 $$
- p=w\big(-\sin\beta(\eta\cos v-\sin v),
-           -\sin\beta(\eta\sin v+\cos v),\cos\beta\big).
+p=w\big(-\sin\beta(\eta\cos v-\sin v),
+-\sin\beta(\eta\sin v+\cos v),\cos\beta\big).
 $$
 Two $q$ derivatives and one $r$ derivative are evaluated in interval arithmetic. With $\Omega(x,y,z)=(-\kappa y,\kappa x-\tau z,\tau y)$, the five spatial jets in the moving frame are
 $$

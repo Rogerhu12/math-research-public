@@ -105,12 +105,12 @@ Use either sign of y by reflection. Put $W=(1+D^2\lambda'^2)^{1/2}$. The graph h
 $(-D\lambda'/\cos\alpha,-\tan\alpha)$.
 Its negative Hessian is the sum of
 
-\[
- \frac{(\lambda'(t-\sin\alpha),1)^{\otimes2}}
-      {\lambda\cos^3\alpha},
- \qquad
- \frac{D\lambda''}{\cos\alpha}\,e_x^{\otimes2}.
-\]
+$$
+\frac{(\lambda'(t-\sin\alpha),1)^{\otimes2}}
+{\lambda\cos^3\alpha},
+\qquad
+\frac{D\lambda''}{\cos\alpha}\,e_x^{\otimes2}.
+$$
 
 In the first-form normalization the corresponding two rank-one curvature terms have traces
 
@@ -225,10 +225,10 @@ At fixed x, (1) replaces a circular arc of radius one by radius $\lambda$, short
 \]
 
 The x derivative adds the nonnegative amount
-\[
- 4\int_{\mathbb R}\lambda\int_0^\theta
-     [\sqrt{1+D^2\lambda'^2}-1]\,d\alpha\,dx .
-\]
+$$
+4\int_{\mathbb R}\lambda\int_0^\theta
+[\sqrt{1+D^2\lambda'^2}-1]\,d\alpha\,dx .
+$$
 
 The upper bound on this amount is $2J\int\lambda\lambda'^2dx$, where
 $J=\int_0^\theta D^2d\alpha=(3+t^2)\theta/2-3t$.
@@ -255,14 +255,14 @@ which follows from $m\le (R-y_0)_+ u/\rho$ and $R\le\rho+y_0$ when the nonflat f
 The following phase functions are fixed. Write $[x]_0^1=\max(0,\min(1,x))$ and adopt the positive constant branch in the minimum when $t=0$.
 
 Use $p=.004$, total area target 206.400 and
-\[
- \begin{split}
- a_1&=[(q-.575)/.065]_0^1,\qquad
- a_2=[(q-.640)/.030]_0^1,\\
- R_i&=1.005+.360a_1,\qquad R_o=1.005+.029a_1,\\
- U^2&=a_2^2\min(3.2,\ \max(0,2qcS/t-.022)).
- \end{split}
-\]
+$$
+\begin{split}
+a_1&=[(q-.575)/.065]_0^1,\qquad
+a_2=[(q-.640)/.030]_0^1,\\
+R_i&=1.005+.360a_1,\qquad R_o=1.005+.029a_1,\\
+U^2&=a_2^2\min(3.2,\ \max(0,2qcS/t-.022)).
+\end{split}
+$$
 The maximum full footprint $p+R_i+R_o$ is 2.403.
 
 For each closed q interval the bounds for the convex and transverse area above give the base before raising the central tower. Its upper bound stays below the target by more than .005. Use its lower bound to find an *upper* sufficient tower gain, taking the target plus .010 for strict margin. If the full arcs do not suffice, take $S_*=1$ and use the required extra shaft length from (6). Otherwise bisect the slope parameter outwards, retaining an upper endpoint whose lower bound on (6) still meets this amount. All intermediate shapes then fit within these maxima.
@@ -273,12 +273,12 @@ The proof uses
  tU\{\tfrac12(1-\tfrac1{12}+\tfrac1{320})+
  \tfrac23(7/8)^3\}\big],
 \]
-\[
- t\int_0^\infty\lambda\lambda'^2\,dx
- = U^3\left[\tfrac12(I_2+U^2 I_4)
-       +2\{(7/8)^3/3+U^2(7/8)^5/5\}\right],
- \quad I_j=\int_0^1 v^2(1-v^2/8)^j\,dv.
-\]
+$$
+t\int_0^\infty\lambda\lambda'^2\,dx
+=U^3\left[\tfrac12(I_2+U^2 I_4)
++2\{(7/8)^3/3+U^2(7/8)^5/5\}\right],
+\quad I_j=\int_0^1 v^2(1-v^2/8)^j\,dv.
+$$
 These expressions follow by substituting each part of (2).
 
 For the second check, the shape inequalities cover the entire crown and outer turn through vertical slope. On the inner arc $r=p+R_i s$. On the outer arc, permitting every slope amplitude up to the upper bound $\bar s$, use
@@ -347,11 +347,11 @@ For each phase choose the parameter $S_*$, followed if needed by b in (4), to gi
 
 The radial functions of this compact family have uniformly bounded spatial second derivatives almost everywhere. One can see this directly from the radial graph formulas for the metric and second form on the unit sphere with metric $\sigma$. For radial function R and positive sphere curvature convention they are
 
-\[
- G_R=R^2\sigma+dR\otimes dR,\qquad
- H_R=\frac{R^2\sigma+2dR\otimes dR-R\nabla^2R}
-                 {\sqrt{R^2+|dR|^2}}.
-\]
+$$
+G_R=R^2\sigma+dR\otimes dR,\qquad
+H_R=\frac{R^2\sigma+2dR\otimes dR-R\nabla^2R}
+{\sqrt{R^2+|dR|^2}}.
+$$
 
 The support lower bound and the bounded radii give a uniform first-derivative bound, and the a.e. form bounds then control the Hessians. Here the unchanged convex parallel boundary has principal curvatures between zero and one a.e. by its supporting planes and unit interior balls. The finitely many joins add no distributional derivative mass to the Hessian since the gradients agree.
 
@@ -369,10 +369,10 @@ Register the belt and disk directions as in R1781. For merely continuous heights
 
 Each complementary material annulus now has the same area for every time by the exact total, J symmetry and the common metrics of the protected pieces. The area forms already agree on the end collars. For completeness write their difference from time zero in fixed cylinder coordinates as $f(s,\phi)\,ds\wedge d\phi$. Put $F(\phi)=\int f(s,\phi)\,ds$, take a periodic primitive G of F by the zero total and a smooth interior cutoff $\chi(s)$ of integral one. A compactly supported primitive of the two-form difference is
 
-\[
- \left(\int_0^s(f(v,\phi)-\chi(v)F(\phi))\,dv\right)d\phi
-    -\chi(s)G(\phi)\,ds .
-\]
+$$
+\left(\int_0^s(f(v,\phi)-\chi(v)F(\phi))\,dv\right)d\phi
+-\chi(s)G(\phi)\,ds .
+$$
 
 Contract the convex interpolation of the area forms with the vector field giving minus this primitive. Its flow pulls the new area form back to the initial one by differentiation. It fixes the collars and depends continuously on the phase in all required spatial norms.
 
@@ -399,14 +399,14 @@ and allow the convex enclosure error bounded by .001 times the original ideal pa
  4(t-\theta/2)\int_{\mathbb R}(\lambda^2-1)\,dx .
 \]
 This is the difference of the two circular corner cuts at fixed x, using the same extended tangent lines. The two towers add
-\[
- \begin{split}
- 2\pi\big[&(R_i p^2+R_o R^2)(1-\cos\Theta)\\
-  &+(R_i^2p-R_o^2R)(\Theta-\sin\Theta\cos\Theta)\\
-  &+(R_i^3+R_o^3)(2/3-\cos\Theta+\cos^3\Theta/3)
-       +(p+R_i)^2 b\big].
- \end{split}
-\]
+$$
+\begin{split}
+2\pi\big[&(R_i p^2+R_o R^2)(1-\cos\Theta)\\
+&+(R_i^2p-R_o^2R)(\Theta-\sin\Theta\cos\Theta)\\
+&+(R_i^3+R_o^3)(2/3-\cos\Theta+\cos^3\Theta/3)
++(p+R_i)^2 b\big].
+\end{split}
+$$
 Integration by parts gives this from $2\pi\int r^2|f'(r)|\,dr$ and the cylindrical increment. It is independent of the foundation. The verification bounds the subtracted integral by $2A(\rho^2-1)$, and the positive contribution by the largest permitted tower. The small polar changes, smoothing and final area correction can all be included within the quoted convex error allowance.
 
 

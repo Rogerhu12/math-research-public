@@ -10,9 +10,9 @@ Use the same compact convex $C^5$ core $K$ in $(x,y_0,z)$ as R960. Explicitly $e
  z\le .02+3.5(x-.10),\quad z\le .02+1.4(.90-x).
 \]
 Their common polygon is $D$. This convex level has nonzero gradient on its boundary because the minimum is zero in the interior. Add, by Minkowski sum, the solid centered ellipsoid $\mathcal E$ with coordinate semiaxes
-\[
-                       (.010,.018,.062)
-\]
+$$
+(.010,.018,.062)
+$$
 and then the entire ordinary ball of radius $R=.10$. Translate vertically by $e+.018+R=.123$. Denote the resulting solid by $\Omega$ in material coordinates $(x,y,z)$, and $S=\partial\Omega$. Thus every actual point of the solid lies in
 \[
     -.012\le x\le1.012,\qquad 0\le y\le .246,\qquad -.344\le z\le .464.     \tag{1}
@@ -28,10 +28,10 @@ The same product argument in fact holds on $.182\le x\le .697$: the oblique boun
 ## Actual whole comparison, support and all phases
 
 Retain the $C^3$ easing $E$ of R960 (the integral of the two symmetric .005 endpoint tapers). Fix
-\[
-  p=P'=-.80 E((x-.26)/.14),\qquad q=Q'=\varepsilon E((z-.278)/.015),
-  \qquad a=1-.60 S_5(t),\quad 0\le t\le1 .
-\]
+$$
+p=P'=-.80 E((x-.26)/.14),\qquad q=Q'=\varepsilon E((z-.278)/.015),
+\qquad a=1-.60 S_5(t),\quad 0\le t\le1 .
+$$
 Set the two primitives to zero before their ramps, and fix one sufficiently small $\varepsilon>0$ for the entire proof. Use exactly the Cartesian formulas
 \[
  \begin{split}
@@ -55,20 +55,20 @@ At $\varepsilon=0$ the initial horizontal range is at most
  .412+.612(.60)+.246(.80),
 \]
 from the constant terminal horizontal slope and $0\le n_x\le.80$. Its vertical range is at most $.246+.80(1.012-.33)$ and its transverse range at most .808. The norm of these three ranges is below 1.495, hence $D_0<1.50$ at sufficiently small fixed positive $\varepsilon$. For a whole-image held witness take the original mark $(x,y,z)=(.885,0,0)$ with height $-.80(.885-.33)=-.444$. In the terminal image all marks with $x\le .40$ have height at least $-.40\cdot.80\cdot .07=-.0224$, since $Q\ge0,\ N_y>0$. For $x\ge.40$ at $\varepsilon=0$ the entire terminal solid lies on the upper side of the actual supporting line of its terminal straight spine, whose upward unit normal is $n_f=(.32,\sqrt{1-.32^2})$. The normal separation of the original witness below that line is
-\[
- n_f\cdot\int_0^{.885}(T_{.40}(x)-T_1(x))\,dx
- \ \ge\ .485\,[.80\sqrt{1-.32^2}-.32(.60)]
-       +\sqrt{1-.32^2}\,(.60)(.80)(.07)>.306 .
-\]
+$$
+n_f\cdot\int_0^{.885}(T_{.40}(x)-T_1(x))\,dx
+\ \ge\ .485\,[.80\sqrt{1-.32^2}-.32(.60)]
++\sqrt{1-.32^2}\,(.60)(.80)(.07)>.306 .
+$$
 The first term is the true final-straight-arm contribution; on the ramp the horizontal tangent gain is nonnegative and the vertical gain integrates to the second term by the mean of the easing. The terminal physical curve is on that supporting line after .40 and its whole nonnegative transverse $y$ range is on its upper side. The two bounds cover every terminal material label. Uniform perturbation gives actual held distance greater than .303 for small $\varepsilon>0$. The terminal enclosed volume is strictly smaller in the limit comparison because its Jacobian $1-y\kappa_a$ shrinks strictly on an open solid subset of the ramp. This strict difference persists by $C^1$ continuity of enclosed volume, yielding positive Euclidean quotient distance by compactness modulo bounded translations. Thus the new exact boundary and short whole field use one fixed diameter and one full set of strict margins.
 
 ## The actual ellipsoidal lip through a specified material depth
 
 At the lower low-$z$ part of the constant section, take $h=(-.18-z_c)/.002$, $s=.002h$, and $f(s)=.005(1-\sqrt{1-h^6})$ for the true bottom core just as in R964. Use the true physical transverse arclength $v$ of the rounded original material section from the lower face. The core tangent angle above the outward horizontal is $\alpha=\arctan f'$; $f'=7.5 h^5/\sqrt{1-h^6}$ and $k_c=f''/(1+f'^2)^{3/2}$. In the $y,z$ plane the radius of curvature of the added ellipse at outward normal at angle $\alpha$ from the lower vertical is exactly
-\[
- \rho_{\mathcal E}(\alpha)
-   ={.018^2 .062^2\over (.018^2\cos^2\alpha+.062^2\sin^2\alpha)^{3/2}}.
-\]
+$$
+\rho_{\mathcal E}(\alpha)
+={.018^2 .062^2\over(.018^2\cos^2\alpha+.062^2\sin^2\alpha)^{3/2}}.
+$$
 For example differentiate its support function $h_{\mathcal E}(\alpha)=\sqrt{.018^2\cos^2\alpha+.062^2\sin^2\alpha}$; the plane support radius is $h_{\mathcal E}+h_{\mathcal E}''$, which gives the formula. The Minkowski sums add the derivatives of the support points, with the very same material exterior normal. Therefore
 \[
  v(h)=\int_0^{.002h}\sqrt{1+f'(s)^2}\,ds+
@@ -136,11 +136,11 @@ It applies in either order of the marks and supplies both radius-.05 tangent-bal
 For two face points R960's normal-coordinate calculation applied to the new complete raw comparison above already gives the stronger radius .07. Compare a patch mark with its raw position and normal at the same label. At the mouth they coincide, including $F_v$ and normal. The exact $F_{vv}=kn$ since $\partial_v$ is a unit geodesic; the raw $v$ curve is the unit-speed transverse profile in its actual normal-z plane at fixed $x$ with curvature below 3.21 by (4). Thus the position error is at most $(15.63+3.21)v_*^2/2<.00015$. The exact normal derivative in $v$ has norm $\sqrt{k^2+B^2}$ and the raw normal at fixed $x$ rotates by at most the transverse curvature, so the normal difference is below $(\sqrt{15.63^2+.85^2}+3.21)v_*<.075$. Use a common choice of normal orientation at the seam. All raw normals obey the full radius-.07 bound, including comparisons with other material labels.
 
 For a patch-face pair of physical distance $d>.035$, the corresponding raw distance is at most $d+.00015$. Taking the larger allowance for either orientation, the two-sided normal expression divided by $d^2$ is bounded by
-\[
- { (1+.00015/.035)^2\over .07}
- + {2(.075)(1+.00015/.035)\over .035}
- + {2(.00015)\over .035^2}<19.1 .
-\]
+$$
+{(1+.00015/.035)^2\over .07}
++{2(.075)(1+.00015/.035)\over .035}
++{2(.00015)\over .035^2}<19.1 .
+$$
 Here the expression being bounded is $2|\langle n_P,Q-P\rangle|/d^2$. The last term pays the physical position difference, not just a difference of normal directions.
 
 For a closer patch-face pair, the face mark necessarily has \(q=Q=0\) in its neighborhood: its world \(Z\) lies within .035 of the low-\(z\) lip, whereas \(h_a(z)=z\) up to .278 and increases thereafter. Write that face mark as \((x',v')\) with \(v'=-(z'+.18)\le0\), interpreting the actual face as the extension \(F=(\gamma_a(x'),-.18-v')\). Within the patch \(F(x,v)\) differs in position from \(F(x,0)-v e_Z\) by at most \(15.63 v^2/2<.00013\) since \(F_v(x,0)=-e_Z\). The unit spine tangents through the whole face stay in an angle interval of length at most \(\arcsin(.80)\); projecting onto its bisecting direction bounds every plane spine chord below by \(\cos(\arcsin(.80)/2)|x'-x|>.893 |x'-x|\). We obtain \(|x'-x|<.0394,\ |v'-v|<.0352\), whence \(|x'-.33|<.0424\). The straight material segment from the face mark to the patch mark lies inside the actual lower face wherever \(v\le0\) (the relevant transverse \(z\)'s are near \(-.18\) and the displayed polygon inequalities hold), and inside the calculated Cauchy field wherever \(v>0\). Indeed at its crossing of \(v=0\) the real half-width is less than .046. At its positive end the half-width is at most .003. The interval bound \(|x-.33|<.046-6v\) has straight sides and contains the entire positive segment. Two patch marks can use their own straight material segment inside the same computed region. Its material Euclidean coordinate length is less than .008 in that case, and less than .054 in the near mixed case. The immersed branches agree through their actual two-jets at the seam.

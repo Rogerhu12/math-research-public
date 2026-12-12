@@ -40,12 +40,12 @@ Revolve the oriented meridian about the vertical axis, using the same material $
 
 To bound the radial coordinate notice the variation identity $\sin a-a\cos a=\int_0^a x\sin x\,dx\le a^3/3$. For the unclipped linear transition between its constant ends,
 $$
-  \int_{\mathbb R}(\cos\Theta_0(x)-\cos a)\,dx
-         =2R_c(\sin a-a\cos a).
+\int_{\mathbb R}(\cos\Theta_0(x)-\cos a)\,dx
+=2R_c(\sin a-a\cos a).
 $$
 The smoothed transition has a nonnegative integrand as well. Since the original angle has total variation $2a$, the convolution changes it in $L^1(\mathbb R)$ by at most $2a\eta$; the Lipschitz constant of cosine on this angle interval is $\sin a$. Consequently the integral of the smoothed nonnegative radial surplus is at most
 $$
-              (2/3)R_c a^3+2a\eta\sin a .
+(2/3)R_c a^3+2a\eta\sin a .
 $$
 For $\delta=0$ the radial difference of any two corresponding partial integrals at two phases is no larger than this one total surplus. This applies to terminal *tail* integrals as well as initial partial integrals; the inward radius at its mark is $A+\int_0^{S-l}\cos\alpha_t(v)dv$. Restoring the single fixed $\delta b$ changes each such integral by at most $\delta S\sin(a+\delta)$ at each phase. Thus throughout the channels and at $B_t$
 $$
@@ -94,7 +94,7 @@ To check the quotient under *all* Euclidean rigid motions, including reflections
 Work first in the unaltered world of revolution. Use the oriented unit tangent $(r_l,z_l)$, and push along the normal $(-z_l,r_l)$ in the meridian by signed distance $h$, $|h|\le r_*=.037$. The new meridian coordinates are
 $$
         r_h=r-hz_l,\quad z_h=z+hr_l,\quad
-        (r_h,z_h)_l=(1-hk)(r_l,z_l).
+(r_h,z_h)_l=(1-hk)(r_l,z_l).
 $$
 Here $k$ is signed planar curvature. Its magnitude on the moving channels is at most $1/.038+3.75\delta/S<1/.037$, on the turns at most $1/.052$, and on the unmarked portion of each cap at most $1.875\tan\omega/.0041<25.3$. The disjoint marked graph pieces have both Hessian eigenvalues at most $30(10^{-8})/.012^2<.003$ in absolute value. The angular curvature is bounded away from focality as well. Every turn has radius at least $A-R_h(1+\sin\omega)-d_s>.0696$; the channels have radius at least $A$. For the caps on $r\ge A-q$ use $|z_l|/r\le\tan\omega/(A-q)$; near the two poles use the actual graph Hessian bound. Thus $1-hk>0$ and the offset radius is positive except at the poles, including over the full signed interval.
 

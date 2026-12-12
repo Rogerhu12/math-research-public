@@ -16,10 +16,10 @@ First retain the *fixed* noncircular spherical entrance from R1129, $C=2n,\ |n|=
                    X(s,s)=A_b(s),\quad Z(s,s)=n(s).                  \tag{1}
 \]
 It is regular as an integral equation at $b=0$. Both lengths are preserved, $|X|=\sqrt{1+b^2}$, $|Z|=1$. To extend the shooting operator of R1129 to $b=0$, use the actual outputs
-\[
-   U_b=(X_{\rm out}-A_b)/b,\qquad V_b=Z_{\rm out}-n,\qquad
-   D_b=[F(0,T)-C(0)-b d_0]/b,\quad d_0=\int_0^T n .
-\]
+$$
+U_b=(X_{\rm out}-A_b)/b,\qquad V_b=Z_{\rm out}-n,\qquad
+D_b=[F(0,T)-C(0)-b d_0]/b,\quad d_0=\int_0^T n .
+$$
 The first and last quotients have removable singularities, by integrating (1) and $F_y=bZ$. In particular $U_b=\int \sigma X\times Z\,dy,\ D_b=\int_0^T(Z(0,y)-n(y))\,dy$. For finite $b$ and through its limit, the actual target constraints are
 \[
     2A_b\cdot U_b+b|U_b|^2=0,\quad 2n\cdot V_b+|V_b|^2=0,\quad
@@ -42,10 +42,10 @@ This follows by rescaling both axes to unit length and diagonalizing the two com
 ## 2. Two physical lower bounds on the original scanned ring
 
 Because the actual R1129 section uses zero control on two open collars, its genuine physical $uu$ normal curvature at a point of one collar is
-\[
+$$
              b^{-1}\frac{n'(y)\cdot(A_b(x)\times n(y))}
-                                 {|A_b(x)\times n(y)|}.
-\]
+{|A_b(x)\times n(y)|}.
+$$
 Take $y=x+v_0$ with a small fixed $0<v_0<\delta$ and both arguments inside the protected centered small-circle subarc. At $b=0$ the numerator, up to sign, is $(\cos\beta/2)\sin(\theta(y)-\theta(x))\ne0$, where $n=(\cos\beta,\sin\beta e_\theta)$ and $n'=T_C/2$. Hence the physical reach, if the ring is embedded, is at most $C b$. This estimate does not shrink the allowed control neighborhood and concerns the *actual unchanged collar*. In the scaled ring, stations are still a definite physical distance apart on the scale of the entire backbone even though neighbors now have spacing $O(b)$: the diameter stays bounded below for sufficiently large fixed $b_0$, since the station centers span $R\Gamma_0$, the local cells have bounded size, and $R$ is proportional to $b_0$. The normalized reach upper bound is $C/N$ there.
 
 There is an independent true mixed-metric floor when these particular rigid station poses are retained. It does not require convergence of the curvature or second derivatives. In $(s,u)$ the transverse period is $b_0 T$. Write $z=Lu/(b_0T)$, let $Q_t(z)$ be the actual periodic planar frame of R1129, and put
@@ -72,10 +72,10 @@ The factors are truly nonzero at $t=\pi/2$. Pointwise equal curvature in the sam
 For completeness the scaled R1129 rings really can be embedded and still fail thickness. Take $b_0$ sufficiently large and fixed. The limiting rigid sweep $P_t$ is an embedding. To see this, parametrize the scaled backbone by its arclength. Its osculating frame changes by $O(1/R)$ on any fixed-length window. After unposing, the sweep is $C^2$-close on that window to $C(s)+v\widehat d_0$, with $v$ true backbone arclength. The latter is a proper embedding: the angular chords and their tangent limits are not parallel to $\widehat d_0$, which is inside the spherical cone, by R1126 §5. For distant stations the uniform lower chord-to-arclength ratio of the unit-scale ovals, minus twice $\max|C|$, gives separation. A fixed long window handles the remaining pairs by local inverse boxes and compact separation, as in R1129. This proof uses the physical curvature of the *scaled* backbone.
 
 Along $P_t$ the oblique vector $\mathcal N=Q_t(T_C\times n)$ is transverse. Indeed the determinant for $P_{t,s}$, the tangent with respect to *backbone arclength*, and $\mathcal N$ equals $\widehat d_0\cdot n(s)+O(1/R)>0$; here the common sign uses the order $T_C,\widehat d_0,T_C\times n$. The actual spherical link has angular diameter less than 1.409, and $\widehat d_0$ is the normalized positive integral of its directions. Compactness therefore gives a genuine oblique tubular chart about $P_t$, with projection along $\mathcal N$, uniformly at this fixed $b_0$ for all phases. For large $N$ the whole scaled solution lies in this chart by uniform position convergence. Its actual tangent vectors in the same unposed frame are $T_C(s)+O(b+1/N)$ and $n(y-jT)+O(1/b_0+1/N)$; the first bound also uses $X_y=b\sigma X\times Z$. Their determinant with the oblique direction at the true foot is positive because
-\[
-      (T_C(s)\times n(y-jT))\cdot (T_C(s)\times n(s))
-                         = n(y-jT)\cdot n(s)\ge \cos(1.409)>0 .
-\]
+$$
+(T_C(s)\times n(y-jT))\cdot(T_C(s)\times n(s))
+=n(y-jT)\cdot n(s)\ge \cos(1.409)>0 .
+$$
 The foot tends uniformly to the correct material point of $P_t$, using its tubular chart and uniform convergence. Taking $b_0$ large and then $N$ large absorbs the small tangent errors. Hence the oblique projection of the scaled field gives a local diffeomorphism on the entire material torus, uniformly close to its identity in $P_t$ coordinates. Its degree is 1 by this closeness (use a short intrinsic geodesic homotopy on the compact base). A degree-one local diffeomorphism between the two closed connected oriented tori is bijective. This proves global embedding of the scaled fields. They also have the actual large fixed arc, held distance and change of diameter by the backbone estimates of R1129, since $R$ is a sufficiently large *fixed* number and the cells have uniformly bounded size. In particular the preceding thickness contradiction concerns actual embedded closed surfaces.
 
 ## 3. Spherical incidence produces a half-turn even with no zero-forcing collar or rigid exit

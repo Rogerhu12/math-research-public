@@ -43,9 +43,9 @@ full unprojected gradient norm|344.96458987991326
 原模型可等价写为
 
 $$
- \phi_\lambda(z)=\tfrac12\|b+Az\|_2^2
-                 +\tfrac12\lambda^2\|z\|_2^2,
- \qquad z\in V.
+\phi_\lambda(z)=\tfrac12\|b+Az\|_2^2
++\tfrac12\lambda^2\|z\|_2^2,
+\qquad z\in V.
 $$
 
 源码使用正对角
@@ -100,8 +100,8 @@ RMS 或 BC 容差直接比较。全 $\gamma$ 还含约束乘子方向；受限�
 把 `istop=2` 解释为满足其 least-squares 停止条件。对应测试是
 
 $$
- \frac{\mathrm{normar}}
-      {\mathrm{normA}\,\mathrm{normr}}\le\mathrm{atol}.
+\frac{\mathrm{normar}}
+{\mathrm{normA}\,\mathrm{normr}}\le\mathrm{atol}.
 $$
 
 本次三个内部记录为
@@ -143,10 +143,10 @@ $$
 $h=z-z_*$，由 $H_V\succeq\lambda^2I$ 有第一式；又因二次函数
 
 $$
- \phi_\lambda(z)-\phi_\lambda(z_*)
- =\tfrac12h^TH_Vh
- =\tfrac12r^TH_V^{-1}r
- \le\frac{\|r\|^2}{2\lambda^2}.
+\phi_\lambda(z)-\phi_\lambda(z_*)
+=\tfrac12h^TH_Vh
+=\tfrac12r^TH_V^{-1}r
+\le\frac{\|r\|^2}{2\lambda^2}.
 $$
 
 相应的模型作用误差也有
@@ -178,9 +178,9 @@ $$
 $E_\lambda\le\eta\Delta$，则
 
 $$
- \frac{\phi_\lambda(0)-\phi_\lambda(z)}
-      {\phi_\lambda(0)-\phi_\lambda(z_*)}
- \ge\frac1{1+\eta}.
+\frac{\phi_\lambda(0)-\phi_\lambda(z)}
+{\phi_\lambda(0)-\phi_\lambda(z_*)}
+\ge\frac1{1+\eta}.
 $$
 
 这来自 $\Delta\le\Delta_*\le\Delta+E_\lambda$，是目标明确的内层后验
@@ -199,8 +199,8 @@ $\|\widehat r\|+\varepsilon_r$。若实际向量只近似可行，先按声明�
 对可行 $z$，严格有
 
 $$
- d=b^TAz+\|Az\|^2+\lambda^2\|z\|^2
-   =z^T\gamma=z^Tr.
+d=b^TAz+\|Az\|^2+\lambda^2\|z\|^2
+=z^T\gamma=z^Tr.
 $$
 
 所以本次 `−5.2391596283563047e−8` 只约束梯度在当前 $z$ 上的一个

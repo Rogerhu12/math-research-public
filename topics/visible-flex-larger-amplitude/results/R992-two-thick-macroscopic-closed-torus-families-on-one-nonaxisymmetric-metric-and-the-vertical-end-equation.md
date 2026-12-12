@@ -21,10 +21,10 @@ The true initial torus and its entire metric are
            g_0=(r(\sigma)+x_0(u))^2d\sigma^2+du^2 .                  \tag{1}
 \]
 This is genuinely nonaxisymmetric for the noncircular centre. Both variables are complete periodic material variables. The open left flat collar is fixed and contains circles of diameter near $2(R-b)=0.60$. The entire right flat collar will be translated by $t h e_z$, $h=1.22,\ 0\le t\le1$. For the limiting circular centre and ellipse profile the initial image is contained in the sphere of radius
-\[
- \max_{-1\le q\le1}\sqrt{(R+bq)^2+1-q^2}
-                  =\sqrt{1+R^2/(1-b^2)} .
-\]
+$$
+\max_{-1\le q\le1}\sqrt{(R+bq)^2+1-q^2}
+=\sqrt{1+R^2/(1-b^2)}.
+$$
 Twice this is $<2.52$. For the actual small smooth changes arrange $D_0<2.53$ and grip diameter $>0.58$, so the open grip exceeds $0.2D_0$.
 
 For any station labels in the two actual open rigid collars and any phase, the Euclidean chord between those material points is $<1.88$: the two horizontal radii sum to at most $2R+o(1)$, and the vertical distance is at most $h+2d_*$, giving $\sqrt{1.4^2+1.22^2}<1.86$ in the small-data limit. Every material path between those same points has initial length at least $L>2.24$, because (1) bounds its length below by the total variation of $u$, and it must traverse a full one of the two joining arcs. This remains true when the path winds longitudinally or meridionally. Thus the near-straight endpoint mechanism in R989 has genuinely been removed at the stated macroscopic motion, with a strict margin over all cross angles.
@@ -90,9 +90,9 @@ For revolution around the circular centre the world normal at every station lies
 The complete first metric has at least one genuine angular variation through $r(\sigma)$, and both rigid flat collars have zero Gauss curvature. The new meridional material is not the straight interval of R989. Even so, merely asking one family above to tune its vertical height or its planar curves more freely cannot solve the joint problem.
 
 In fact suppose an exact immersion of (1) with the prescribed two collars has each station circle contained in a horizontal plane, with height $z(u)$; its horizontal shape and its horizontal parametrization at each $u$ are free. Write $h_0=r(\sigma)+x_0(u)>0,\ T_F=F_\sigma/h_0,\ V=F_u$. Exact metric gives $|T_F|=|V|=1,\ T_F\cdot V=0$, and
-\[
-                   (T_F)_\sigma\cdot V=-\partial_u h_0=-x_0'(u).
-\]
+$$
+(T_F)_\sigma\cdot V=-\partial_u h_0=-x_0'(u).
+$$
 At any interior arc label with $x_0'\ne0$, $T_F$ is horizontal, and the horizontal component of $V$ is a normal to it of magnitude $\sqrt{1-z'^2}>0$. Its sign against the positive horizontal normal is constant in $\sigma$ by continuity. Thus the angular derivative of the planar tangent angle has constant sign and absolute value $|x_0'|/\sqrt{1-z'^2}$. Its total signed turning is $2\pi$ up to the common orientation: the tangent is horizontal and nonzero everywhere and is homotopic through $u$ to the tangent of the prescribed lower simple strictly convex parallel curve. Integrating around the true full station circle proves
 \[
         \sqrt{1-z'(u)^2}=|x_0'(u)|,\qquad z'(u)^2=z_0'(u)^2 .

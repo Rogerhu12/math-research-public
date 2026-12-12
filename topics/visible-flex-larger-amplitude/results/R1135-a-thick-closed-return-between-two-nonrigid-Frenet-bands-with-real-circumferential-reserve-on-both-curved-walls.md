@@ -13,11 +13,11 @@ For a new single smooth three-dimensional input add the height
 Here $j$ is an even smooth bump, supported at circular distance less than .015, nonzero at zero, for example the rescaled standard exponential bump. Both supports and neighboring open planar subarcs are strictly inside the corresponding pure-disk regions. Choose $\epsilon>0$ sufficiently small as specified in §4, then keep it fixed throughout the whole comparison. The packets are physically nonplanar even at that fixed positive size: a neighborhood containing a nontrivial planar circular subarc and a point of nonzero height cannot be contained in a plane. In particular the moving packet, as well as the stationary one, contains actual variation of its Frenet binormal. Use the common positively oriented arclength coordinate $s$ of period $L$, with the origin at the fixed material mark of angle 2.90. The length is independent of $t$. Indeed the smooth density in normal-angle labels is the constant circle density plus two modifications supported on disjoint packets, each a rigid translate as an angular function. Its integral is independent of their locations. This argument applies also to the integral of every Euclidean-motion-invariant local scalar of the curve against arclength. These facts do not assert that curvature is fixed at each arclength mark.
 
 Call the true curve $C_t(s)$, and use the Frenet frame $T,N,B$, curvature $\kappa$, signed torsion $\tau$, and $\eta=\tau/\kappa$. Curvature stays positive on the compact parameter set by closeness to the true regular positively curved planar ovals. Put
-\[
-  K_t(\xi)=\int_0^\xi\kappa_t(v)\,dv,\qquad
-  J_t(\xi)=\int_0^\xi\tau_t(v)\,dv,\qquad
-  \bar k=L^{-1}\int_0^L\kappa_t(v)\,dv .
-\]
+$$
+K_t(\xi)=\int_0^\xi\kappa_t(v)\,dv,\qquad
+J_t(\xi)=\int_0^\xi\tau_t(v)\,dv,\qquad
+\bar k=L^{-1}\int_0^L\kappa_t(v)\,dv .
+$$
 The last quantity is time independent by the packet argument. Also $\int_0^L\tau_t=0$ *exactly*. Outside the two bumps torsion vanishes. Each raised packet at its own center is symmetric under reflection in the vertical plane containing that center's radius; signed torsion changes sign under this spatial reflection, and is unchanged by reversing the curve parameter. Thus the contributions cancel separately. It follows that $K_t(\xi+L)=K_t(\xi)+L\bar k,\ J_t(\xi+L)=J_t(\xi)$. On the fixed arc all these functions coincide in the same arclength labels with their phase-zero values. All maps and their needed derivatives are continuous through the entire compact phase range. As $\epsilon\to0$, they converge smoothly to the planar ones in fixed normal-angle or equivalently rescaled arclength charts; positive speed and the inverse function formula justify the latter comparison even when the common perimeter itself changes between different design choices of $\epsilon$.
 
 ## 2. The complete normal and rectifying coordinates
@@ -46,9 +46,9 @@ At fixed $V,q$ its derivative is
 At the planar reference below $q\ge-.344,\ \kappa\le1/.65$; hence $H>.47$. The same positive lower bound with a small fixed decrease applies uniformly for sufficiently small physical perturbations on an open neighborhood of the compact set of values used below. More explicitly $J_t,\eta,\eta'$ tend uniformly to zero with $\epsilon$; $r=V+qJ_t$ stays uniformly bounded, independent of the lift of $\xi$, since $J_t$ is periodic. The scalar function of $\xi$ is strictly increasing and changes by $L(1+q\bar k)$ over a period, proving existence, uniqueness and smooth parameter dependence for every point used here. The deck in $(S,V)$ at that level is precisely $(L(1+q\bar k),0)$, not the original $L$ on every face.
 
 Here is the entire fixed physical transverse section $(p(l),q(l))$, parametrized by its Euclidean arclength $l\bmod L_p$. Build a tiny smooth convex seed with horizontal top segment $-.015\le p\le.015,\ q=0$. At the right end turn clockwise through $\pi$ in arclength .004 by the tangent angle $-\pi S(v)$, $0\le v\le1$, where $S(v)$ is the normalized integral of the smooth positive bump on $(0,1)$ symmetric about $1/2$. The mean horizontal displacement of this turn is zero, the vertical drop is strictly between 0 and .004, and the largest positive horizontal excursion beyond .015 is at most .002. Follow the horizontal bottom segment in reverse and the reflected other turn to close. This is a smooth convex oval with two genuine straight sides: the clockwise turning angle is monotone, reaches exactly $2\pi$ in absolute value, and the two arcs close by symmetry. Take its outer parallel at distance .170, and translate it in $q$ so that its top side is again $q=0$. Then
-\[
-     -.344<q\le0,\qquad |p|<.188,\qquad p'^2+q'^2=1 .
-\]
+$$
+-.344<q\le0,\qquad |p|<.188,\qquad p'^2+q'^2=1 .
+$$
 Its bottom side has the constant $q=-d$, $.340<d<.344$. On each of the two open rounded connecting parts $q'\ne0$. Its full two-sided planar normal map stays regular and one-to-one up to either sign .157: the signed level is an outer parallel of the original convex seed at a positive distance between .013 and .327, giving both regularity and uniqueness of the seed projection. This construction fixes a true physical section, not a separate rounded line at each phase.
 
 With $n=2$ and some fixed sufficiently small $\delta>0$, prescribe the *actual* level curves for the new shell by
@@ -86,9 +86,9 @@ Although $S_l$ and $K_t$ can both change under an angular deck, their combinatio
 Here $\xi_S=H^{-1},\,\xi_V=-\eta H^{-1}$; the formulas use the actual level's $\xi,r,q$. They apply also at both face boundaries by continuity. The joins involve no interpolation: the same smooth world map extends across all four physical transition circles. Both complete sets of nonrigid output data, including the material position rather than just a choice of frame, are present in this closed comparison.
 
 These two annuli are joined by *curved* material, not a pair of flat enlargements. Before the two small positive perturbations, the return surface in the raw angular label is a normal tube about the planar oval, with intrinsic metric $dl^2+(1+\kappa_t(s)q(l))^2 ds^2$. Its Gaussian curvature on the rounded segments is
-\[
-                    -\frac{\kappa_t(s)q''(l)}{1+\kappa_t(s)q(l)} .
-\]
+$$
+-\frac{\kappa_t(s)q''(l)}{1+\kappa_t(s)q(l)}.
+$$
 On each such segment $q'$ starts and ends at zero and is nonzero in between, so it has both strictly positive and strictly negative second derivative on open subsets. More precisely a smooth function $q'$ with those endpoint and interior values has derivative $q''$ of each sign somewhere, hence on neighborhoods there. Thus there are open patches of each sign on each real return. Strict signs at selected interior points persist for sufficiently small positive $\epsilon,\delta$ by the true $C^2$ perturbation of the position field. We do not infer uniqueness, global continuation or a right inverse across the parabolic set from these signs.
 
 ## 4. The diameter, the fixed open grip, the entire images and both sides of the normal tube

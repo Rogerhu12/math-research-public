@@ -29,8 +29,8 @@ The weak angle and endpoint correction cost below $.000001$ in the second formul
 
 With $\widehat r'=C$ and $g'=0$ the multiplier in (1) is $n_e=(1+\beta s^2)^{1/2}$, $|\beta|=|\cos^2\phi/k_x^2+\sin^2\phi/k_y^2-1|<.0061$. Thus $|n_e-1|<.00031$, $|\partial_\alpha n_e|<.00194$. When $g'$ is included, $|n-1|<.00034$ and at fixed $g'$ the additional angle derivative costs below $.00005$: differentiate the length of $(C,s\cos\phi/k_x,s\sin\phi/k_y-Cg')$ with $|g'|<.000022$ and length $>.996$. The product rule and the unit-vector derivative give the displayed bound. The resulting angle variation in $\partial_c\int\widehat r(n-1)$ costs below $4.11(2a)(.00199)$. The undifferentiated multiplier times $\partial_c\widehat r$ costs below $S(.052)(.00034)$. The sharp spatial strips contribute through
 $$
- \int |\partial_c g'(V)|\,dl \le
-       (.052/.948)\int |g''| < .00000121 ,
+\int |\partial_c g'(V)|\,dl \le
+(.052/.948)\int |g''|<.00000121,
 $$
 by changing to the monotone $V$ on a ray; the zero-sine case follows by continuity. Here $|\partial_{g'}n|<.321$. The endpoint-velocity adjustment adds below $.000004$ on the differentiated integral: $\int|\partial_c(\widehat r'-C)|\le2a\delta$, and differentiating the coefficient of that increment costs at most $3(2a+.000002)\sup|\widehat r'-C|$ before multiplication by $4.11$. The costs together are below $.0055$. Including $k_xk_y=.999991$, (1),(2) now give the angular and global inequalities
 $$
@@ -78,8 +78,8 @@ $$
 $$
 Both components are compactly supported in the rectangle and $\partial_xU^x+\partial_yU^y=d$. The one-form $U^x dy-U^y dx$, extended by zero, has derivative $d(x,y)dx\wedge dy$. Summing gives one $C^2$ form $\beta_t$ supported off the fixed neighborhood of the grip, depending continuously in $C^2$ on $t$, with $d\beta_t=\omega_t-\omega_*$. For $0\le s\le1$ use the strictly positive $\omega_{s,t}=(1-s)\omega_*+s\omega_t$. The vector field $W_{s,t}$ defined by $\iota_{W_{s,t}}\omega_{s,t}=-\beta_t$ has a complete $C^2$ flow $\Phi_{s,t}$ on the compact sphere, equal to the identity near the grip. Cartan's formula gives
 $$
- \partial_s\Phi_{s,t}^*\omega_{s,t}
-     =\Phi_{s,t}^*(\omega_t-\omega_* -d\beta_t)=0.
+\partial_s\Phi_{s,t}^*\omega_{s,t}
+=\Phi_{s,t}^*(\omega_t-\omega_*-d\beta_t)=0.
 $$
 Thus the *same* complete three-dimensional output
 $$
@@ -118,8 +118,8 @@ The pole estimate of §2 loses less than $.0002$ from the additional perturbatio
 
 For a local physical correction the full first variation of the root and the compensated metric can also be given without finite differences. At a baseline of already correct total area write $v$ for a world velocity and
 $$
- p(v)=\operatorname{tr}_{q}\langle dF,dv\rangle
-         =\operatorname{div}_{q}v^{\top}-2H v^\perp
+p(v)=\operatorname{tr}_{q}\langle dF,dv\rangle
+=\operatorname{div}_{q}v^{\top}-2H v^\perp
 $$
 in the convention $\langle \nabla_i n,F_j\rangle=-II_{ij}$. Let $P$ be orthogonal projection onto the transverse $V,Z$ plane and $b$ any fixed point on the long axis. The derivative of the auxiliary physical stretch is
 $$
@@ -130,6 +130,6 @@ Indeed the tangential trace of $P$ is $1+n_X^2$, and the denominator exceeds $20
 $$
     2\operatorname{sym}\langle dF,dv_2\rangle+\mathcal L_Wq,
       \qquad \operatorname{tr}_{q}
-       [2\operatorname{sym}\langle dF,dv_2\rangle+\mathcal L_Wq]=0 .
+[2\operatorname{sym}\langle dF,dv_2\rangle+\mathcal L_Wq]=0 .
 $$
 The volume in this argument is material two-dimensional area, with no enclosed three-dimensional volume target. Formula (8) retains the shared true initial metric, and the denominator has a uniform actual positive bound, including on the two active ends. It gives spatial and area-preserving material directions for reducing the remaining shear in (5); it does not establish a two-component right inverse on the entire sphere. The complete determinant and geometric ratios, and the open spatial correction domain above, are the claims for this fixed input.

@@ -1,10 +1,10 @@
 # R975. Two metric rows close nonlinearly on the whole ruled band, with both rims fixed
 
 On the R973 material torus and its one fixed initial metric $g_\epsilon$, for every sufficiently small positive fixed $\epsilon$ there is a strong spatial $C^2$-continuous family of embeddings beginning at the prescribed initial map, with
-\[
-  (I_{F_\theta})_{uu}=(g_\epsilon)_{uu},\qquad
-  (I_{F_\theta})_{su}=(g_\epsilon)_{su}
-\]
+$$
+(I_{F_\theta})_{uu}=(g_\epsilon)_{uu},\qquad
+(I_{F_\theta})_{su}=(g_\epsilon)_{su}
+$$
 on the entire ruled band, and the entire original field on its exterior. The $ss$ error remains $O(\epsilon^5)$, uniformly at the true material labels. The two displayed equalities are exact at fixed $\epsilon$. The construction uses a full periodic station equation, fixed open collars, and a convergent finite-regularity inverse theorem. It also keeps the positive held and reflection-allowed shape separation of R973. We do not obtain an exact third row, or the three normalized macroscopic inequalities.
 
 Use the symbols $X,W_\theta,U_2,P_2,P_3,P_4,g_\epsilon$ of R973, with $S(A,B)=dA^TdB+dB^TdA$. On the main interval $W_\theta=Y=Y_{f_\theta}$; the two disjoint outer common reserves are part of that same $W_\theta$. All powers $32,400$, the positive connected envelope and the two original outer collars stay fixed. We first prepare the order-five *two-row* error, then give a nonlinear correction on the same compact cylinder.
@@ -16,10 +16,10 @@ The uncorrected fifth-order coefficient is $J=S(W_\theta,P_4)+S(P_2,P_3)$, since
 Add a compact main profile $Y_m$ to $P_3$, and another profile in the right even reserve to the same coefficient. The change in the order-four equation is minus the product with $W_\theta$. The two terms are even. On the main interval $S(Y_{f_\theta},Y_m)$ has zero angular response by the polynomial obstruction $K=0$. Its ruling function satisfies the three left-tail moments and is smooth in the station label. The right even reserve pays it exactly, without angular cost. Solving the resulting even tensor by the R961 gauge adds to $P_4$ an even $\delta P_4$ supported between the main cell and that right reserve. The full fourth-order metric match persists. At order five the resulting change in the *complete* angular response of $J$ is just ${\cal T}m/2={\cal G}[S(U_2,Y_m)]$. Indeed $S(W_\theta,\delta P_4)$ is odd wherever they meet, $S(R_\theta,Y_m)$ is odd there, and the products of pairs of homogeneous profiles in the main cell and in the right reserve have zero angular response by polarization and $K=0$. Left-reserve supports do not meet any new field in this step.
 
 The three coefficients of the left quadratic tail of ${\cal T}m$ have rank three as $m$ ranges over compact smooth profiles strictly inside the main interval. To verify, pair $({\cal T}m)'''=Q^*Qm$ against an arbitrary quadratic polynomial $\ell$ on that entire interval. The boundary evaluation of three integrations is the nondegenerate Wronskian pairing $\ell h''-\ell'h'+\ell''h$ with its left tail, up to the common sign, because $h={\cal T}m$ vanishes at the right. At the same time its value is $\int m Q^*Q\ell$, by compact support of $m$. No nonzero quadratic $\ell$ belongs to this latter kernel. At the left edge $t=x-a$, $w=\mathrm{const}\,t^{50}, d=\mathrm{const}\,t^8$; if $\ell$ starts at degree $j\le2$, the leading coefficient of $Q^*Q\ell$ contains
-\[
-                    (j-50)(j-51)(2q+50+j-2)(2q+50+j-3),
+$$
+(j-50)(j-51)(2q+50+j-2)(2q+50+j-3),
                                \qquad q=8,
-\]
+$$
 with a nonzero positive multiplier from $d$. This follows from $Qh=dw[(h/w)''+k^2h/w]$ and $Q^*v=[(dwv)''+k^2dwv]/w$. Thus fix three interior profiles of full tail rank, and choose $m$ in their span to cancel the entire original left tail of ${\cal G}J$, at every phase. These choices change no input in $F_0$ and vanish at phase zero.
 
 For the amended $J$ its ruling function now obeys R965 (1). The complete original left reserve provides a profile $n$ to add to $P_4$, paying the entire ruling function of $J+S(W_\theta,Y_n)$ with zero angular price. Its remaining angular response is compactly supported. Mask just that response in the $ss$ row by R965 (7) and use the true periodic R957 reconstruction to solve the remaining full tensor for $P_5$. This gives a polynomial seed $P=P(\epsilon,\theta)$, equal to $F_0$ initially, with the complete two-row error $O(\epsilon^6)$ and longitudinal error $O(\epsilon^5)$. All operations are on a fixed material surface, including the off-diagonal $su$ row.
@@ -61,10 +61,10 @@ where $D>0$ is a sufficiently large fixed constant. We seek the right inverse of
        \mu=(g_u-\gamma h_u)/d .
 \]
 The material first integral $\sigma$ solves $(\partial_u+\alpha\partial_s)\sigma=0,\ \sigma(s,u_-)=s$, with degree-one lift in $s$. Smooth finite-time station flow gives $\sigma_s>0$, bounded above and below. Below, $a'$ differentiates this incoming station label. Subtracting $\gamma$ times the mixed row from the $uu$ row eliminates $c_N$ exactly:
-\[
- (\partial_u+\alpha\partial_s)b+\mu b=
-      [\epsilon(j_1-\gamma j_2)-A_0 a(\sigma)-A_1 a'(\sigma)]/d,
-\]
+$$
+(\partial_u+\alpha\partial_s)b+\mu b=
+[\epsilon(j_1-\gamma j_2)-A_0 a(\sigma)-A_1 a'(\sigma)]/d,
+$$
 \[
  A_0=({\cal L}_F Z_0)_{uu}-\gamma({\cal L}_F Z_0)_{su},\qquad
  A_1={\gamma^2\sigma_s\over d}
@@ -126,19 +126,19 @@ Here we verify a finite inverse theorem with constants uniform in the small para
 All data in (8) are the normalized data of (3), so that ${\cal L}_FZ=\epsilon j$. For zero-extended data the same estimate holds on the doubled periodic cylinder after zero extension of $Z$. To avoid relying on equivalence of extension norms with a constant blowing up at a half integer, the zero-extension bound can also be obtained by extending all fixed coefficients and the flow a finite distance past both ends, extending $j$ by its given global zero extension, and continuing the formulas with $Y,\chi$ zero in these exterior collars. In each such collar the equation for $b$ has zero source and zero value on its bounding end, hence $b=c_N=0$ there. The estimates on these slightly enlarged rectangles applied to the globally supported $j$ give (8) for the zero extension, uniformly over the compact interval of indices.
 
 We spell out the derivative counting and tame bounds in (8). At fixed low norm (1), algebra products and smooth functions of bounded coefficients with denominators bounded away from zero satisfy the ordinary Sobolev tame estimate, linear in the one high norm. Composition with a degree-one change $(s,u)\mapsto(\sigma(s,u),u)$ of uniformly bounded Lipschitz norm and inverse Lipschitz norm satisfies the corresponding estimate
-\[
- \|z\circ\Psi\|_{H^j}\le C_j(\|z\|_{H^j}
-                      +\|z\|_{C^1}\|\Psi-\mathrm{id}\|_{H^j})
-\]
+$$
+\|z\circ\Psi\|_{H^j}\le C_j(\|z\|_{H^j}
++\|z\|_{C^1}\|\Psi-\mathrm{id}\|_{H^j})
+$$
 for the orders used here, with uniform low smooth norms for the changes. These estimates follow for integer orders by the product rule, change of variables and derivative interpolation in the intermediate products; for a remaining exponent $0<\lambda<1$ take the difference quotient of the last derivative, use bi-Lipschitz change of variables in its fractional kernel and the same interpolation on the factors. One can use $H^{4.25}$ in place of the low norm of the data in all the applications below. This norm controls three continuous derivatives in the two-dimensional chart.
 
 The coefficients of $d,\mu,\alpha,\gamma/\epsilon$ through $H^j$ cost at most $j+2$ derivatives of $v$ and of the fixed seed coefficients. For $\gamma/\epsilon$, use $F_{uu}=\epsilon W_{uu}+O(\epsilon^2)$ before division; the bounded multiplier and all its high derivatives obey the same tame estimate. Similarly $A_0/\epsilon$ costs $j+2$, by the pointwise cancellations on the actual supports used in (6). No high norm of an uncancelled $g_s/\epsilon$ on an active first-order reserve is used. The first integral $\sigma$, its inverse, and the integrating factor $E$, through $H^j$, cost at most $j+2$ derivatives of $v$. The same estimate holds in the pure station $H^j$ norm of their restrictions to an endpoint. In fact for transport on this fixed finite cylinder, differentiating the equation in the station variable, integrating the leading $\alpha\partial_s$ by parts and using the commutator product estimate gives a bound in $L^\infty_uH_s^j$ by the $L^1_uH_s^j$ coefficient and source norms plus a low-Lipschitz Gronwall factor. The high coefficient enters linearly multiplied by a first derivative of the low solution. For $\sigma-s$ the low first derivative is uniformly bounded by the ordinary characteristic flow; for $E$ it is bounded by its same finite integral and the derivative of that flow. For fractional station order the identical commutator estimate is $\|[\Lambda^j,\alpha]z_s\|_2\le C_j(\|\alpha_s\|_\infty\|z\|_{H^j}+\|\alpha\|_{H^j}\|z_s\|_\infty)$, with $\Lambda=(1-\partial_s^2)^{1/2}$. It follows also by the dyadic frequency product decomposition, placing the differentiated lower-frequency factor in $L^\infty$ and using Cauchy–Schwarz on the comparable-frequency terms. Interior mixed derivatives follow from the transport equation itself: its $u$ derivative costs the source and $\alpha z_s$ through one lower order. In the full $H^{j-1}$ norm of $z_s$ use $\|z_s\|_{H^{j-1}}\le C_\delta\|z\|_{L^2_uH_s^j}+\delta\|z\|_{H^j}$, by the elementary frequency inequality, absorbing the latter with fixed small $\delta$. The same reasoning controls a cumulative integral of any source along the characteristics, with its endpoint in $H^j_s$, without a half-derivative trace loss: it is the *integrated* data, for which the $L^1_u H^j_s$ bound applies. In characteristic coordinates this also follows by integrating the composed source at fixed incoming label.
 
 In particular $J_{0t}/\epsilon$ and $H_t/\epsilon$ have tame $H^j$ estimates with coefficient loss at most two. For $J_{1t}/\epsilon^2$ the extra $\sigma_s$ in (3) costs at most **three** coefficient derivatives. Their endpoint versions have the same respective bounds by integration in $u$, not by an unrestricted Sobolev trace. The uniform low bounds needed to divide by their endpoint values in (6) apply to every $v$ in (1). Therefore $h_*,\rho/\epsilon$ obey the same estimates, with the data high norm appearing only for $h_*$. For (5) we have, for each finite station index $j\le 12$ needed here,
-\[
- \|a\|_{H^j_s}\le C_j(\|h_*\|_{H^j_s}
-                     +\|\rho\|_{H^j_s}\|h_*\|_{C^1_s})
-\]
+$$
+\|a\|_{H^j_s}\le C_j(\|h_*\|_{H^j_s}
++\|\rho\|_{H^j_s}\|h_*\|_{C^1_s})
+$$
 once $C_j\|\rho'\|_\infty<1/4$. Indeed the explicit exponential flow gives the low $C^1$ estimate, since $|\phi_{-z}'|\le e^{z\|\rho'\|_\infty}$. In the order-$j$ energy of $a+\rho a'=h_*$, integrate the principal term by parts and use the preceding one-dimensional commutator estimate, absorbing its low coefficient. This also justifies the estimate by smooth approximation or by the damped flow truncated at finite time and passage to the limit. The finite upper choice of $j$ is fixed prior to restricting $\epsilon$.
 
 For (7), $J_{1t}/J_1$ uses only these bounded, fully scaled three-derivative-cost coefficients. Calculating $b$ in the original coordinates costs the high data norm of that order and the high coefficient norm with at most three extra derivatives, multiplied by the low data norm. Use it at order $n+1$ for (4); use $a$ at order $n+1$ as well. This gives exactly the coefficient loss at most four and data loss at most one in (8). The $H^{n+4}$ norms of the seed and the fixed leading functions available above suffice since $n+4\le14.25$. No product of two high norms is needed: every expression after fixing (1) is linear in the data and the high coefficient estimates use the tame product/composition bounds. The flow, integration and periodic resolvent formulas are continuous at these finite orders (or one lower order for continuous convergence) as the seed, perturbation and data vary.

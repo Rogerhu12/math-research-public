@@ -7,9 +7,9 @@ For any prescribed finite number of joints we then install identical rescaled co
 ## A short downward connector with complete high-frequency spectral control
 
 Use $y=\log r$ and $p=h_r>0$. For a linear height $u(r)\cos js$, put $f=r^{-j^2}u,\ P_j=p r^{2j^2-1},\ K_j=j^2(j^2-1)$. Then
-\[
-              (P_j f_y)_y+K_jP_j f=0.
-\]
+$$
+(P_j f_y)_y+K_jP_j f=0.
+$$
 This is R1020 (1). The obstacle to putting an ideal mass/spring chain in a very short annulus is that passage from high $p$ to low $p$ necessarily crosses a hyperbolic region of its subsequent height equation. A positive interpolation on the increasing passages is free of this problem. We now build the decreasing passages from intervals with known spectral gaps at **all** integer angular numbers, even though their low-mode mass and compliance are negligible.
 
 Take a large nonsquare integer $d$, $A=(d^{-1/2}+2d^{-9/2})^2,\ B=d^{-9}$ and $\rho=A(e^{-X}-e^{-2X})-B$. Its two zeros are $X_L,X_R$, with $X_R=O(\log(1/A))$. Use the actual increasing solution $r_{XX}=-\rho r,\ r(X_R)=1,\ r_X(X_R)=\epsilon_R A^5$ of Hu Lemma 5.1, and $p=\lambda r_X$. Only retain
@@ -38,9 +38,9 @@ Attach the two real Morse tails of R1021, with their larger all-integer band sel
 On each mass-to-compliance descent use one copy of (1) starting at slope, say, twice the outgoing mass slope (times a fixed small radius adjustment). Reach this value from the mass pad by a short upward join; choose $A$ so the outgoing Morse slope is below half the target spring slope, and bridge up to the spring. Spring-to-mass is a single short upward passage. At the left endpoint scale the tail slope to a small $\varepsilon_L>0$ then bridge up directly to the first mass. At the right end one further connector (1) takes the last mass below half the amplitude-scaled right tail entrance slope $\varepsilon_R>0$, followed by an upward join. Dilation of each independent piece positions the germs exactly at successively increasing radii. All pad, model and join widths are chosen independent of the two shooting parameters: for a fixed bounded parameter set the requirements on positive log gaps, cutoff supports, and the two inequalities (2) are uniform. Circle radii are thus independent of the shooting variables as well. The minor use of $r$ in pad slopes produces $1+O_j(\delta)$ factors, since all log radii are $O(\delta)$ after fixing the inner radius one.
 
 Here is the order and the convergence needed for shooting. Once $\delta$ and the tails are chosen, scale their amplitudes so small that for both natural lines on each true end of the short heads the admittances in the state
-\[
-                   (f,Q),\qquad Q=P_j f_y/(K_4\delta)
-\]
+$$
+(f,Q),\qquad Q=P_j f_y/(K_4\delta)
+$$
 satisfy $|Q/f|<\delta$. The four finite unscaled logarithmic derivatives exist by the nonzeros just chosen. Radial dilations in the fixed $O(\delta)$ window only multiply the admittances by bounded explicit powers $r^{2j^2-1}$. On all three descents choose small Morse $A$ after these two amplitudes and the pad ranges are known. In addition to the required drops ensure $\int P_j\,dy/\delta+\delta\int P_j^{-1}dy<\delta$ there for each $j=4,5$; (2) guarantees this. Do the same on the arbitrarily narrow joins with the same bounds for the first parameter derivatives. Choose all extra finite widths other than the pads to sum to less than $3\delta$, including the heads. The natural tails themselves have total width less than $2\delta$. The constructions fit in $10\delta$; take $10\delta<w_0$.
 
 In the pad parameter $v=y/\delta$ (with each local origin subtracted), the equations are $f_v=K_4\delta^2 P_j^{-1}Q,\ Q_v=-(K_j/K_4)P_j f$. The three mass transfers converge to the flux shears of strengths $a_i K_j/K_4$; the springs converge to the height shears of strengths $b_i$. Every finite join or negative connector tends to the identity for these two fixed modes by its preceding actual physical integral bound. For all these transfers the convergence is $C^1$ in the two spectral parameters, by differentiating the first-order matrix integral equation with uniformly bounded $L^1$ coefficients and $L^1$ derivatives. The two starting and ending line slopes are $O(\delta)$ and do not depend on those parameters. Normalize the initial $f$ to one. The two final values $Q-s_{j,R}f$ at $j=4,5$, with $s_{j,R}$ the true right natural slope, therefore converge in $C^1$ to the two limiting Neumann fluxes. At the reference spectral point their derivative is invertible by the three-mass eigenproblem, and the first-to-last mass height ratios are $-1/4,1/4$, so the final two height values are nonzero near it. On a sufficiently small fixed ball subtract the inverse limiting Jacobian times the true two residuals. For sufficiently small $\delta$ this maps the ball into itself with derivative norm less than $1/2$. One of the actual finite profiles thus joins both genuine natural end lines simultaneously. The construction for any upper budget $w_0$ uses one such fixed small $\delta$; none of the later nonlinear refinements repeat this choice.
@@ -82,9 +82,9 @@ In the original outer frame rotate the whole static active region by $Q_\phi$ ab
 In the initial phase the greatest height of the whole sphere is zero. This statement also holds for the nonzero static $q$ just chosen: on the outermost joint's right side the denominator estimates of R1025 give $|q(U_R)_r|<p_q/2$ on the closed untilted tail (division on interior and extension by limit); on any rest of that same right interval the bound follows by compact positivity of $p_q$ and smallness. Consequently $Z_R(r,s)$ increases strictly to the actual terminal height zero. At and below the other end of this positive-length right interval the nested **radial** reference is uniformly below the upper plane: the integral of the positive reference slope from its cut to the outer end is strictly positive. Compactness, and then a smaller $q$, keeps the rest of the nested active region below zero. The exterior achieves the upper support at $(L,0,0)$. This establishes the initial support against the entire image.
 
 Use the sign convention $R_y^\Theta e_x=(\cos\Theta,0,\sin\Theta)$ and orient the actual joint by a rotation through $\pi$ about the vertical if necessary, so that $\Theta>0$. At phase $\pi$, $S_\pi=(R_y^{-\Theta},(-u,0,v))$. The old exterior point $(L,0,0)$ thus has final registered height
-\[
-              (L+u)\sin(2\Theta)+v(1-\cos(2\Theta)).
-\]
+$$
+(L+u)\sin(2\Theta)+v(1-\cos(2\Theta)).
+$$
 Since $|\tan\Theta|<.203$, this exceeds $(7-.01-.06\cdot.203)\sin(2\Theta)$. Its distance to the *entire* initial surface is at least that positive height. We have proved for the actual finite static solution the quantitative bound
 \[
                     \frac{\delta_{\rm hold}}{D_0}

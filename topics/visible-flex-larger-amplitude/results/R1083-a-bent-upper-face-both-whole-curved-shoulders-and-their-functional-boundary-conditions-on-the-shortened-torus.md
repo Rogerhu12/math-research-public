@@ -47,10 +47,10 @@ The limit at $z_u=0$ requires a different calculation. At a horizontal station p
  G=|V|,\quad X_1=P\cdot V,\quad \det(V,P)=1 .
 \]
 The real original directions are $T=P/|P|,\ U=\epsilon V/G$, and $b_0=0$. For an in-plane change of the anchor the angular ODE with $b=0$ remains in the horizontal plane. Let $\varphi,\tau$ be actual arguments of $U,T$. Since $T\cdot(GU)_\theta=E_u$,
-\[
-  \varphi_\theta=\frac{E_u-G_\theta\cos(\tau-\varphi)}
-                         {G\sin(\tau-\varphi)} .
-\]
+$$
+\varphi_\theta=\frac{E_u-G_\theta\cos(\tau-\varphi)}
+{G\sin(\tau-\varphi)}.
+$$
 The coefficient on $\delta\varphi$ is
 $\varphi_\theta\cot(\tau-\varphi)-G_\theta/G$. Both $\varphi_\theta$ and the cotangent are unchanged when $U$ is replaced by $-U$, so either material meridian orientation has the same multiplier. At the stated real solution,
 \[
@@ -72,10 +72,10 @@ The derivative of *terminal minus initial* in this real direction therefore diff
 For a uniform solve one must give more than an isolated multiplier. Keep a compact meridional interval extending a short way into the horizontal face and, after traversing its whole curved shoulder, a short way into the adjacent genuine vertical wall. Use all three Cartesian anchor-rotation directions (their infinitesimal actions are $d\times v$); for scalar angular controls use finitely many fixed trigonometric polynomial tests. Such a finite list suffices: at each nonflat station the smooth controls from the preceding construction have independent endpoint values, preserved under uniform approximation there by trigonometric polynomials; at a flat station use the anchor change and one approximated vertical forcing. By continuity their rank persists in a neighborhood of each station. A finite subcover of the *original* compact intervals for both branches yields one list. The matrix of all these derivatives $M(u)$ into $v_0(u)^\perp$ has a positive uniformly bounded smallest singular value. Express them in a smoothly varying orthonormal frame on this plane; one can take the normalized projection of $T(0,u)$ onto $U(0,u)^\perp$ and its cross product with $U(0,u)$. These are smooth and real analytic on each analytic meridian branch, since the original angle is uniformly transverse. Use the right inverse $M^t(MM^t)^{-1}$ to parameterize a two-dimensional correcting subspace of the complete finite list, including variations of the true anchor. A normalized anchor change and the projection of the terminal-minus-initial vector onto the original $v_0^\perp$ give the nonlinear end equation. Near the original returned unit vector its vanishing implies equality of the two unit vectors, since both lie on the same graph over that plane. Thus two finite real coefficients solve it locally by the implicit function theorem, uniformly and continuously over the physical compact meridian. This is a nonzero multiplier and genuine second direction at an actual flat station. It does not claim that one scalar direction and one specified fixed anchor direction are independent everywhere on the curved shoulders.
 
 We give trial inputs, to make the initial face join and the subsequent smoothness precise. In a neighborhood of the full upper cap use, for $k\ne0$ small, the smooth ambient map with
-\[
- R=1/k,\quad \rho=R+z-8,\quad
-       {\cal B}_k(x,y,z)=(\rho\sin(x/\rho),\,y,\,8-R+\rho\cos(x/\rho)).
-\]
+$$
+R=1/k,\quad \rho=R+z-8,\quad
+{\cal B}_k(x,y,z)=(\rho\sin(x/\rho),\,y,\,8-R+\rho\cos(x/\rho)).
+$$
 It has a smooth limit equal to the identity, as follows by the power series in $k/(1+k(z-8))$. It agrees with (1) on the flat face. Use the unit tangent pair $T_b,U_b$ of ${\cal B}_k X_0$ to set the trial angular coefficient $b_{\rm tr}= (U_b)_\theta\cdot(T_b\times U_b)/(1-(T_b\cdot U_b)^2)$ and anchor $v_{\rm tr}=U_b(0,u)$. At the unbent input these are the true reference data. On the flat face (1) is already isometric, so these are exactly the angular inputs for (2) there. On a curved shoulder they serve as controls, and their underlying ambient image is not used as a solution: in the orthonormal rotated frame $t=(\cos(x/\rho),0,-\sin(x/\rho))$, $e_y$ and $n=(\sin(x/\rho),0,\cos(x/\rho))$, one has $({\cal B}_k)_x=t,({\cal B}_k)_z=n-(x/\rho)t$. Its true raw metric defect is $-2(x/\rho)dx\,dz+(x/\rho)^2 dz^2$.
 
 At each $u$ take the trial controls plus the two solved corrections just described, as functionals of $T(\cdot,u)$ and the parameters. In the angular ODE the coefficient is a smooth expression in $T,U$ and prescribed functions with denominator uniformly away from zero in a sufficiently small neighborhood of the real base. Its integral equation gives smooth dependence in $C^j(S^1)$ for a fixed $j\ge3$, by ordinary integral inequalities and their angular derivatives. Terminal values are finite evaluations. On the meridional right side of (2) substitute the angular equation for $U_\theta$. Thus the resulting evolution is an ODE in that same $C^j$, without differentiating an unknown $T$. On the compact fixed meridian interval the actual base solution has a tube where this right-hand side has a uniform Lipschitz constant and is continuous in trial inputs. Grönwall gives existence all the way to the other end and $C^j$ closeness for one fixed sufficiently small amplitude; the smallness constant can depend on the real inverse from (3). Differentiation of the reconstruction equations supplies true spatial second jets. All controls and the evaluated coefficients depend smoothly enough on the meridian for this conclusion.

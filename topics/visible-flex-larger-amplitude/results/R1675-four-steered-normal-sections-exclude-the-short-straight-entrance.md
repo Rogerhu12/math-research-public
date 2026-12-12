@@ -58,7 +58,7 @@ $$
 Indeed the ball inequality uses the rotated initial direction with component $A_1\le q_i$, and $\sin^2s+B^2=2B$. At $X_i$ take the unit ball **on the opposite side** of the surface, with centre $D_i$. Its interior cannot intersect the first ball. By the parallelogram law,
 $$
       |D_i-(2X_i-C_i)|^2
-          =2+2|C_i-X_i|^2-|D_i-C_i|^2\le4\Delta_i .
+=2+2|C_i-X_i|^2-|D_i-C_i|^2\le4\Delta_i .
 $$
 By coherence the two balls with centres $D_i,D_{i+1}$ are also on opposite sides of the whole surface. In particular their centres must be at least two apart.
 
@@ -101,7 +101,7 @@ $++++$|1.805
 Here is the certificate for a corner. For integer-grid trial vectors $z_i$ and weights $w_i\ge\kappa+.05$, subtract $\sum_i w_i(|h_i|^2-1)$ from the sum inside (3). Its quadratic part in the deviations from $z$ is at most $-.05\sum_i|h_i-z_i|^2$ by the two-neighbor inequality. The value is thus bounded by its value at $z$ plus
 $$
         5\sum_i|D'_i+\kappa(\sigma_i z_{i-1}+\sigma_{i+1}z_{i+1})
-                         -2w_i z_i|^2.
+-2w_i z_i|^2.
 $$
 The iterates merely supply trial vectors. After rounding $z,w$ to thousandths and the chord components to the millionth grid, this upper bound is evaluated in signed 64-bit integers on scale $10^{12}$. The explicit checks bound each coordinate of $z$ by one, $w$ by three, and each component in the last norm by eleven. Even the bound $5(12)(11^2)10^{12}$ leaves ample space for all remaining terms. Two rounded transverse coordinates per position cost at most $2\sqrt{2}\,10^{-6}$ on the right of (3). On angular intervals of length $.01$ interpolate the scalar objective at fixed directions and fixed corner. The second derivative is at most $2\,\mathrm{up}(B)<1$ in absolute value, so the interpolation cost is at most $.01^2/8$. The corresponding raw grid maxima were below $1.92042,1.97065,1.97510,2.02920,1.92539,1.80485$, respectively. Thus all patterns except the alternating one are excluded.
 
@@ -154,14 +154,14 @@ In detail the cycle Laplacian has eigenvalues $0,2,2,4$ on the constant vector, 
 
 The $J$ positions have radial entries $a-2\sin s-2x_i$ and signed normal entries $-\delta(.012+2d_i)$. The common leading radius lies between $.649$ and $.706$. Consequently by (5),
 $$
- \begin{split}
+\begin{split}
  |U_J|^2+|V_J|^2
- &\le 2(.706)^2-3.76n
-       +2(.530)(.184^2+.172^2)+4(.476)(.092)^2\\
- &<1.081-3.76n,\\
- 4|Z_J|^2
- &\le 4(.476)(.184)^2+4(2n+.729(.092))^2<.083+2.28 n .
- \end{split}
+&\le 2(.706)^2-3.76n
++2(.530)(.184^2+.172^2)+4(.476)(.092)^2\\
+&<1.081-3.76n,\\
+4|Z_J|^2
+&\le 4(.476)(.184)^2+4(2n+.729(.092))^2<.083+2.28 n .
+\end{split}
 $$
 The radial loss in the first line uses $8(.649-.178)>3.76$. For the normal entries their absolute means on even and odd positions have overall mean at most $.012+2m<.184$ and half difference at most $2m<.172$. The two half differences within the groups have absolute sum $2Q$. Also $|\xi_e|+|\xi_o|\le2n$. This proves the estimates, including the cross terms in the last line. The right side of (8) is therefore below
 $$

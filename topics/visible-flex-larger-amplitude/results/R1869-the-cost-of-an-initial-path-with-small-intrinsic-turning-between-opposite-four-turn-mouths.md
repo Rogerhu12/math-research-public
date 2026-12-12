@@ -51,12 +51,12 @@ The function \(x-\sin x\) is increasing and 2-Lipschitz on \([0,\pi]\). Hence th
 ## A quantitative consequence
 
 For either fixed-end case the inequality also implies
-\[
- \begin{split}
- r^2\int k_g^2\,ds&\ge D+2\pi r-L,\\
- 2r\int |k_g|\,ds&\ge D+2\pi r-L .
- \end{split}
-\]
+$$
+\begin{split}
+r^2\int k_g^2\,ds&\ge D+2\pi r-L,\\
+2r\int |k_g|\,ds&\ge D+2\pi r-L .
+\end{split}
+$$
 These follow from \(\sqrt{1+x^2}-1\le\min(x^2/2,|x|)\). Even a short path whose geodesic curvature is small in an integral norm can therefore be incompatible with the intended hard motion.
 
 For \(d=6.855,\ w=1.015,\ r>.98\), a length below 12.7 requires
@@ -81,23 +81,23 @@ These follow from R1849 by adding \((6.855-6.54)/2+.7(1.04-1.015)\) to its initi
 
 Let \(z^+\) be the maximum height on the upper chosen path and \(z^-\) the minimum on the lower path. Use the following nonnegative quantity V, where TV denotes ordinary total variation of a coordinate along the given path.
 
-\[
- \begin{split}
- V={}&(\mathrm{TV}_+ x-2x_i)+\mathrm{TV}_+ y+
-        [\mathrm{TV}_+ z-2(z^+-z_i)]\\
-   &+(\mathrm{TV}_- y-2x_i)+\mathrm{TV}_- x+
-        [\mathrm{TV}_- z-2(-z_i-z^-)] .
- \end{split}
-\]
+$$
+\begin{split}
+V={}&(\mathrm{TV}_+x-2x_i)+\mathrm{TV}_+y+
+[\mathrm{TV}_+z-2(z^+-z_i)]\\
+&+(\mathrm{TV}_-y-2x_i)+\mathrm{TV}_-x+
+[\mathrm{TV}_-z-2(-z_i-z^-)].
+\end{split}
+$$
 
 The sum of the two lengths is at most the sum of all these coordinate variations before subtraction. Because \(z^+-z^-\le D_0=10r\), the sum is at most
 \(4x_i+20r-4z_i+V\).
 Apply (1) twice to obtain
-\[
- V+2\int_{\rm two\ paths}
-       (\sqrt{1+r^2 k_g^2}-1)\,ds
- \ \ge\ 4(x_f-x_i+z_i)-(20-4\pi)r\ >2.17 .
-\]
+$$
+V+2\int_{\rm two\ paths}
+(\sqrt{1+r^2 k_g^2}-1)\,ds
+\ \ge\ 4(x_f-x_i+z_i)-(20-4\pi)r\ >2.17 .
+$$
 The last comparison uses only \(r\le1\). The same angular endpoint corrections apply to nonregistered path directions.
 
 In particular a planar initial upper geodesic in the xz plane and lower geodesic in the yz plane cannot both have monotone horizontal coordinates and one rise and fall of the upper height and one fall and rise of the lower height. These conditions give \(V=0\), and both turning integrals vanish. This argument does not impose a common polar height, global reflection, J symmetry, or monotone polar angle. The two geodesics can lie on unequal shoulders. It also quantifies the combined variation and intrinsic bending needed when using general paths.

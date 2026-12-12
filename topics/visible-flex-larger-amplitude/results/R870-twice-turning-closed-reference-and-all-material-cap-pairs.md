@@ -60,9 +60,9 @@ For same-sheet pairs the identical proof gives $d_g^2\ge(x-x')^2+(z-z')^2$. It i
 Write a unit-speed planar graph along the original longitudinal coordinate $x$ as $G'(x)=(\cos h,\sin h)$ in the $xy$ plane, extended straight outside the two support intervals. Fix its arbitrary integration constant for each phase, then register the final whole surface by the right-tail translation at that phase. Use the R856 near-linear increasing step $S$ on $[0,1]$, the normalized integral of $S_5(v/.02)S_5((1-v)/.02)$. Its integral denominator is .98, $S(0)=0,S(1)=1,\ S(1-v)=1-S(v)$, $|S'|\le1/.98$, and $|S(v)-v|\le.021$. The last estimate follows directly on the two .02 end intervals and from $S(v)=(v-.01)/.98$ in their complement. In each interval of length $l=1.85$, use the shape $P$ which rises with $S$ over length $d=.22$, stays at one for length $l-2d=1.41$, and decreases symmetrically over the last .22.
 
 On the two material intervals $[-1.85,0]$, $[0,1.85]$, set $h=a_L P$, $h=-a_R P$, respectively. For $0\le t\le.45$ take $a_L=a_R=S_5(t/.45)$; for $.45\le t\le.9$ keep $a_L=1$ and take $a_R=1-S_5((t-.45)/.45)$. On the two entire cap/lip sheets define their true isometries in the original planar coordinates by
-\[
-                         (x,z,\sigma)\longmapsto (G(x)+\sigma Y e_y,\ z),
-\]
+$$
+(x,z,\sigma)\longmapsto(G(x)+\sigma Y e_y,\ z),
+$$
 where the last coordinate is the physical $z$. These two maps act on the same two real disks throughout all phases and agree with the initial positions at $t=0$. The bending support meets only concave-side rim labels, as also follows from the entire rigid-collar estimates below.
 
 Write $H(a)=\int\sin(aP)\,dx$ and $D_x(a)=\int(1-\cos(aP))\,dx$ over one support interval. The relative longitudinal shortening is $\delta=D_x(a_L)+D_x(a_R)$; the final right tail relative to the left has axial translation $H_{\rm net}=H(a_L)-H(a_R)$. In the first stage $H_{\rm net}=0$ for all amplitudes. In the second it is nonnegative. At the final phase,
@@ -72,10 +72,10 @@ Write $H(a)=\int\sin(aP)\,dx$ and $D_x(a)=\int(1-\cos(aP))\,dx$ over one support
 For all phases the *entire common cap graph* has axial oscillation at most $H(1)<1.40$: along it the ordinate rises by $H(a_L)$ then decreases by $H(a_R)\le H(a_L)$. Indeed $\int_0^1\sin S(v)\,dv\le1-\cos1+.021$, giving $H(1)\le1.41\sin1+.44(1-\cos1+.021)<1.40$. Also $D_x(1)>.708$, since $\int_0^1(1-\cos S(v))\,dv\ge1-\sin1-.021$ and $1.41(1-\cos1)+.44(1-\sin1-.021)>.708$.
 
 Each cap map is the restriction of a global isometric cylinder development of the whole Cartesian plane, so any two points on the *same* sheet have Euclidean chord bounded by their original planar distance. For an opposite-sheet pair their squared physical separation at any phase is bounded by
-\[
-       (x-x')^2+(z-z')^2+4Y^2+4Y\,\operatorname{osc}G_y
+$$
+(x-x')^2+(z-z')^2+4Y^2+4Y\,\operatorname{osc}G_y
                         \ \le\ (x-x')^2+(z-z')^2+4Y^2+4Y(1.40).
-\]
+$$
 This uses the actual unit-speed planar curve $G$ and both signs of the cross term, regardless of which cap point is further along the curve. Since $Y<.4024,\ Y+2E>.9373$, we have $4Y^2+4Y(1.40)<2.91<3.51<4(Y+2E)^2$. Equation (1) therefore strictly bounds all these true opposite-cap chords by actual material distances with a uniform *squared-distance* margin $>.60$. This includes the mixed angular/radial pair that eliminated R862 and all of its alternatives on the true caps. The statement compares spatial chords to intrinsic distances, as required for the necessary tests; it does not prescribe positions on the rest of the surface.
 
 Use on all original central and rolled material with $|q_x|\ge2.27$ the corresponding original left or right translation. This includes both complete geometric section end sectors, their elliptic portions and section inflections, with an open collar inside the central-section end. (On the middle cylinder, or where $\alpha'$ switches sign, the curvature follows the actual new metric. The entire chosen end *section sectors* are rigid regardless of that sign.) On this material every projected original end coordinate has magnitude at least 2.27: for each actual depth $0\le v\le d(T)$ use the monotonic parallel and the true comparison at $q_x=2.27$, where $j_x\ge0$ on the positive side. The mirror argument applies on the negative side. The cap sheets are already exact rigid translations at every such cap overlap, matching positions, ordered tangent frames and second jets on open sets. The right end can be held by the common registration throughout. It contains open patches around original central points with $q_x=2.28$ on the upper and lower graph and $y=0$, whose distance is greater than $2(.69)=1.38>.2D$. The left rigid region contains an actual negative axial peak $y=-M$ over the left tip label at the end of the first outward quarter. Its final registered $y$ is $-M-H(1)$, and $-M$ is the minimum of the *whole* original sphere. Hence the point is farther than $1.37>.2D$ from the entire initial image.

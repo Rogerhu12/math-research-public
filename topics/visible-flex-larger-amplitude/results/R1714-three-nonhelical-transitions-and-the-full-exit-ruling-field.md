@@ -67,9 +67,9 @@ $$
 $$
 at the exit. In the mixed $D,B$ entry the normal variation acting on the base mixed derivative contributes zero. Thus
 $$
-   \delta II(D,B)=\kappa DQ_1+BDW_1
-        ={h^2\over\kappa a^4}
-                        (\partial_u^3+\kappa^2 a^2\partial_u) I_f .
+\delta II(D,B)=\kappa DQ_1+BDW_1
+={h^2\over\kappa a^4}
+(\partial_u^3+\kappa^2 a^2\partial_u)I_f .
 $$
 The null direction changes from $D$ toward $B$ by $-\delta II(D,B)/\kappa$, and the slope of $D+\alpha B$ has derivative $-1/a^2$ at $\alpha=0$. Consequently
 $$

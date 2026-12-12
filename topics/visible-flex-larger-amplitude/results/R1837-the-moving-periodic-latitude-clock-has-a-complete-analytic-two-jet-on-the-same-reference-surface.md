@@ -31,18 +31,18 @@ Let A_i(y) be the cumulative sampled integral of a up to a fixed dense angle nod
 
 Their derivatives are
 
-\[
- (\alpha_i)_y
- =2\pi\left(\frac{(A_i)_y}{T}
-                 -\frac{A_iT_y}{T^2}\right),
-\]
-\[
- (\alpha_i)_{yy}
- =2\pi\left(
- \frac{(A_i)_{yy}}T
- -\frac{2(A_i)_yT_y+A_iT_{yy}}{T^2}
- +\frac{2A_iT_y^2}{T^3}\right).
-\]
+$$
+(\alpha_i)_y
+=2\pi\left(\frac{(A_i)_y}{T}
+-\frac{A_iT_y}{T^2}\right),
+$$
+$$
+(\alpha_i)_{yy}
+=2\pi\left(
+\frac{(A_i)_{yy}}T
+-\frac{2(A_i)_yT_y+A_iT_{yy}}{T^2}
++\frac{2A_iT_y^2}{T^3}\right).
+$$
 
 The quadrature rule and all of its nodes remain fixed. These expressions differentiate its actual finite definition.
 
@@ -85,11 +85,11 @@ All matrix entries are linear combinations of the h_i. The right-hand side deriv
  (d_i)_y
  =\frac{(f_{i+1}-f_i)_y-d_i(h_i)_y}{h_i},
 \]
-\[
- (d_i)_{yy}
- =\frac{(f_{i+1}-f_i)_{yy}
-           -2(d_i)_y(h_i)_y-d_i(h_i)_{yy}}{h_i}.
-\]
+$$
+(d_i)_{yy}
+=\frac{(f_{i+1}-f_i)_{yy}
+-2(d_i)_y(h_i)_y-d_i(h_i)_{yy}}{h_i}.
+$$
 
 No difference quotient of two separate inverse-spline constructions is needed.
 
@@ -109,19 +109,19 @@ Denote this coefficient polynomial by P_i(y,xi). Ordinary differentiation of the
 \[
  s_y=(P_i)_y-(\alpha_i)_y(P_i)_\xi,
 \]
-\[
- s_{yy}=(P_i)_{yy}
- -2(\alpha_i)_y(P_i)_{y\xi}
- -(\alpha_i)_{yy}(P_i)_\xi
- +(\alpha_i)_y^2(P_i)_{\xi\xi},
-\]
-\[
- s_{yq}=(P_i)_{y\xi}
-             -(\alpha_i)_y(P_i)_{\xi\xi},
- \qquad
- s_q=(P_i)_\xi,\qquad
- s_{qq}=(P_i)_{\xi\xi}.
-\]
+$$
+s_{yy}=(P_i)_{yy}
+-2(\alpha_i)_y(P_i)_{y\xi}
+-(\alpha_i)_{yy}(P_i)_\xi
++(\alpha_i)_y^2(P_i)_{\xi\xi},
+$$
+$$
+s_{yq}=(P_i)_{y\xi}
+-(\alpha_i)_y(P_i)_{\xi\xi},
+\qquad
+s_q=(P_i)_\xi,\qquad
+s_{qq}=(P_i)_{\xi\xi}.
+$$
 
 These identities include the motion of the interval origin. Omitting that motion would change the transverse derivative.
 
@@ -193,10 +193,10 @@ For literal finite Fourier differentiation, the derivative of the primitive is t
 
 The reference-preserving position and its derivatives are finally
 
-\[
- F_{\rm actual}+F_{\rm reconstruction}(x)
-                     -F_{\rm reconstruction}(0),
-\]
+$$
+F_{\rm actual}+F_{\rm reconstruction}(x)
+-F_{\rm reconstruction}(0),
+$$
 
 with the same subtraction applied through order two. Hence the zero state retains the exact physical reference, and the perturbation keeps the true mouth jets.
 

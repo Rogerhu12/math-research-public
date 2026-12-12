@@ -107,8 +107,8 @@ on every subinterval, the second estimate using positivity of the leading integr
 
 One further derivative is needed to obtain a global angular diffeomorphism with controlled cost. For any fixed $J\subset I^+$, integration by parts gives the exact identity
 $$
- L_{J,qA}=\int_J \frac{P'_{q}\cdot (I-TT^t)P'_{A}}{v}\,dl
-               +[T\cdot P_{qA}]_{\partial J}-\int_J T'\cdot P_{qA}\,dl .
+L_{J,qA}=\int_J \frac{P'_{q}\cdot(I-TT^t)P'_{A}}{v}\,dl
++[T\cdot P_{qA}]_{\partial J}-\int_J T'\cdot P_{qA}\,dl .
 $$
 For these parameter ranges $|P'_q|<3.6$, $|P'_A|<21.2$, $|P_{qA}|<3.8$; this uses $P_A=\chi P_q$, $P_{qA}=\chi P_{qq}$, $|V_\phi|\le1.857$, $|V'|<1.8$ and $|g''|\le.54$. The integrand involving $A$ vanishes outside $I$. The previous acceleration bound and the two endpoint terms now give $|L_{J,qA}|<112$. In particular no sup bound on a third derivative of the sharp pre-bend enters this estimate.
 
@@ -146,20 +146,20 @@ Outside $I^+$ both the old and new addresses avoid $I$. Below $I^+$ this follows
 
 In the frame $(\partial_l,r_0^{-1}\partial_\phi)$ the reference metric has least eigenvalue greater than $.992$: apply the least stretch $.997$ of the ellipse followed by the shear of norm below $.000022$ to the orthonormal pre-affine basis. Its largest eigenvalue is below $1.007$. The first diagonal of (10) vanishes outside $I^+$ by (9). At matched addresses $|\widehat r_c-r_0|<.0231$: the total excess of each unperturbed cosine above $\cos a$ is bounded by $2Ra^3/3+2a\eta$, and both partial integrals lie between zero and that same number. Add $2S\delta+|E|$. Allowing $\lambda-l$ gives the bound $.0236$. The normalized natural angular difference, including the angle-dependent vertical shear, is therefore at most
 $$
-  1.007\left[2(.0236)/1.37+(.0236/1.37)^2\right]+2(.000022)^2
-                                                     <.0351 .
+1.007\left[2(.0236)/1.37+(.0236/1.37)^2\right]+2(.000022)^2
+<.0351 .
 $$
 The additional $2\widehat g_{l\phi}\lambda_\phi+\widehat g_{ll}\lambda_\phi^2$ in this diagonal, divided by $r_0^2$, costs below $.00002$. Indeed $|\widehat g_{l\phi}|/\widehat r_c\le .0061$ by (1). For the normalized mixed difference, the raw expression is
 $$
- (k_y^2-k_x^2)\sin\phi\cos\phi\,\widehat r_c\widehat r_c'
-  -(s_c-\gamma\widehat r_c')g'(V) k_y\widehat r_c\cos\phi .
+(k_y^2-k_x^2)\sin\phi\cos\phi\,\widehat r_c\widehat r_c'
+-(s_c-\gamma\widehat r_c')g'(V)k_y\widehat r_c\cos\phi .
 $$
 Use $|\widehat r_c'(\lambda)-r_0'(l)|<.052$, the radius difference bound above and $|g'|<.000022$ for its raw difference divided by $r_0$. This costs below $.00046$. The factors $\lambda_l$ and the additional $\widehat g_{ll}\lambda_l\lambda_\phi/r_0$ bring the mixed cost below $.0016$. The symmetric matrix row-sum bound and the least reference eigenvalue give relative operator below $.038$ on this complement.
 
 Inside $I^+$ the two physical raw surfaces coincide, up to a constant translation, on a still larger neighborhood. The only error comes from their true material differential. There $|\lambda-l|<.00014$: at a common label the difference of prefixes is at most $|A-A_0|\int_I |P_A'|\,dl$ with the sharper integral bound $\int_I|P_A'|\le 2\sup|P_q|+.44\sup|P'_q|<5.4$. Extend this assertion by the zero cost below the window and by the equal raw fields on its enlargement. Positivity of speed gives the stated position bound. For the angle derivative at fixed $l$ in leaf coordinates, use the implicit differentiation of the two prefixes. The difference of their fixed-root $q$ derivatives on the equal interval costs at most $112(.000023)$. The upper-limit shift contributes at most $3.6(.00014)$. The coefficient of $A_q$ from the prefix can be bounded by $L_A+.08$ using (6) for every prefix (including the two possible slightly shifted endpoints). Using (7) yields
 $$
  |\lambda_q|\le\frac{112(.000023)+3.6(.00014)
-                +(1+.08/1.18)(.0012+112(.000023))}{.945}<.0077 .
++(1+.08/1.18)(.0012+112(.000023))}{.945}<.0077 .
 $$
 On this enlarged constant-raw zone, still in leaf coordinates,
 $$

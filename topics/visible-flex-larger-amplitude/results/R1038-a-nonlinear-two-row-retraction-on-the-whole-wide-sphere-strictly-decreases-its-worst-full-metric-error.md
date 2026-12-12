@@ -13,10 +13,10 @@ Use the unheld exterior frame first. On the central physical region prescribe th
 ## Exact propagation from the held disk
 
 Let $k(r)$ be the horizontal two-vector of $\omega\times e_z$, zero outside $[a,b]$. For a body vector $(X,Z)$ the contribution from its rotating frame is $(Zk,-k\cdot X)$. Put
-\[
-  e=\sqrt{r^2-Z_\psi^2},\quad n=(\cos\varphi,\sin\varphi),\quad
-  t=(-\sin\varphi,\cos\varphi),\qquad X_\psi=e t .
-\]
+$$
+e=\sqrt{r^2-Z_\psi^2},\quad n=(\cos\varphi,\sin\varphi),\quad
+t=(-\sin\varphi,\cos\varphi),\qquad X_\psi=e t .
+$$
 The angular speed condition is then exact. With $\lambda=Z_r-k\cdot X$, define
 \[
  A=-\lambda Z_\psi/e,\qquad
@@ -59,20 +59,20 @@ where $V$ is a smooth Cartesian section supported in $[c,d]$, $\chi=0$ on the le
 The difference is supported in $[c,d]$, for all arguments, whether or not $\Lambda$ is exact on the left. This is needed to have a genuine open-domain map, not just a formula on compatible data.
 
 We construct a right inverse for the derivative in the last two variables at **every nearby state**. At the true field $F$ use the dual frame $B_*,C_*,D_*$ to $F_r,F_\psi,F_{\psi\psi}$, so $F_r\cdot B_*=1$, etc. This matrix is invertible: on $G$ its determinant in absolute value is $|p|r^2$, and the whole compact interval $I$ stays separated from zero on a fixed $C^2$ neighborhood. For desired true variations $h_1,h_2$ of $\mathcal G$, supported in $[c,d]$, prescribe
-\[
- Y=B_* b+C_* l+D_* d_0,\qquad \langle b(r,\cdot)\rangle=0,\quad
- l=l(r),\quad d_0=-h_1/2.
-\]
+$$
+Y=B_*b+C_*l+D_*d_0,\qquad \langle b(r,\cdot)\rangle=0,\quad
+l=l(r),\quad d_0=-h_1/2.
+$$
 Then $2F_\psi\cdot Y_\psi=h_1$ identically. The second equation is just
 \[
  b_\psi-(2B_*\cdot F_{r\psi})b+l'
      =h_2+2(C_*\cdot F_{r\psi})l+2(D_*\cdot F_{r\psi})d_0.           \tag{5}
 \]
 For a fixed $r,l$ solve (5) for the periodic mean-zero $b$ and the single constant $l'$. The augmented first-order periodic problem is uniformly invertible near this actual cone. Indeed at the cone the coefficient of $b$ is zero, since $F_{r\psi}=F_\psi/r$ and $B_*\cdot F_\psi=0$. For a nearby coefficient $A$, the general solution of $b_\psi-Ab=f-\lambda$ is
-\[
- b=e^{\int_0^\psi A}
-       [\,b(0)+\int_0^\psi e^{-\int_0^u A}(f(u)-\lambda)\,du\,].
-\]
+$$
+b=e^{\int_0^\psi A}
+[\,b(0)+\int_0^\psi e^{-\int_0^u A}(f(u)-\lambda)\,du\,].
+$$
 Periodicity and $\int b=0$ give two ordinary linear equations for $b(0),\lambda$; their determinant at $A=0$ is nonzero and hence uniformly bounded away from zero on the fixed small neighborhood. In fact uniqueness for any real $A$ follows since a nonzero constant forcing in the homogeneous augmented problem would make every zero of a mean-zero periodic solution a crossing with the same sign. The near-cone bound suffices here. The resulting $\lambda$ is affine in $l,h$, giving an ordinary scalar radial IVP $l'=\lambda,\ l(\inf I)=0$. Its coefficients are smooth and bounded. This fixes all constants and all angular period conditions at once.
 
 On the left collar $h=0$; the zero IVP gives $Y=0$ identically, even for general incoming $\Lambda$. On the right $F=Q_\beta G$ and $h=0$, so $b=0,\ l'=2l/r,\ Y=(l/r^2)F_\psi$. The coefficient $\dot\beta=l/r^2$ is constant there. Therefore $Y-\chi\dot\beta\,(\partial_\beta Q_\beta)G$ is a genuine smooth variation supported in $[c,d]$, extending through both ends with all its jets. These are exactly the tangent variables in (4). For a desired first-component variation $\dot\Lambda$ use it and subtract its known contribution to the second component before solving (5); that contribution belongs to the same support space. No zero-monodromy assumption on an unaugmented equation or unaccounted-for matching of angular origins appears.
@@ -84,10 +84,10 @@ For precision about regularity, use the ordinary smooth seminorms on the cylinde
 The sum at $z=1$ equals one and at $z=2^j,\ j\ge1$ equals zero. Thus $\sum a_k b_k^j=1$ for every $j\ge0$, matching all boundary jets. The absolute sums $\sum |a_k||b_k|^j$ are finite by entire convergence, giving the seminorm bounds with angular derivatives as well. Local cutoffs allow the extension to fit into the given strips. The kernels of the exterior restrictions are therefore tame direct summands of the ordinary smooth cylinder spaces; one-sided support for $\Lambda$ is handled the same way. Compact cylinders themselves are tame by extension to a doubled torus and restriction. This also explains why no boundary smoothing incompatible with the actual sewn jets is being used.
 
 All operations in the displayed right inverse are finite-dimensional matrix operations with denominators bounded away from zero, products, ordinary primitives on fixed compact intervals, angular mean, and exponentials on bounded arguments. The radial IVP uses the ordinary integrating factor with those same operations. Consequently for instance
-\[
- \|Y\|_{C^j}+|\dot\beta|\le C_j\big[\|h\|_{C^j}
-              +(1+\|F\|_{C^{j+2}})\|h\|_{C^0}\big]
-\]
+$$
+\|Y\|_{C^j}+|\dot\beta|\le C_j\big[\|h\|_{C^j}
++(1+\|F\|_{C^{j+2}})\|h\|_{C^0}\big]
+$$
 on a common fixed low-norm neighborhood; constants may depend on its fixed $p\ne0$. The usual tame product inequalities, or differentiation of the displayed finite primitives and reciprocals, give the same type of estimates for all parameter derivatives, with two derivatives of each state increment and linear highest-norm dependence. Thus (4) is smooth tame and its derivative has a smooth tame family of right inverses, with an explicit state loss of order two; pointwise invertibility alone was insufficient. Apply Hamilton, *The inverse function theorem of Nash and Moser*, Bull. Amer. Math. Soc. 7 (1982), Part III, Theorem 1.1.3, p.172, DOI 10.1090/S0273-0979-1982-15004-2. The theorem gives a local smooth tame right section through the reference point under exactly this derivative-surjectivity hypothesis.
 
 For the actual path use the section at

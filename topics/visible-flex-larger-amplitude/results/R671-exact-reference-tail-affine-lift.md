@@ -177,7 +177,7 @@ $$
 
 $$
 f_\lambda''=f''+\lambda[\eta''(a-f)+2\eta'(b-f')
-                         +\eta(-\kappa c-f'')],
++\eta(-\kappa c-f'')],
 $$
 
 $$
@@ -186,7 +186,7 @@ $$
 
 $$
 h_\lambda''=\chi''+\lambda[\eta''(1-\chi)
-                                  -2\eta'\chi'-\eta\chi''],
+-2\eta'\chi'-\eta\chi''],
 $$
 
 $$

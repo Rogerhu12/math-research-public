@@ -60,9 +60,9 @@ $$
 and
 
 $$
- L(x,\mu)
- =f(x)-\mu^T(Bx+c)
-  -\frac{\|r(x,\mu)\|_2^2}{2\lambda^2}.
+L(x,\mu)
+=f(x)-\mu^T(Bx+c)
+-\frac{\|r(x,\mu)\|_2^2}{2\lambda^2}.
 $$
 
 Then
@@ -86,15 +86,15 @@ Its Hessian is the same $H\succeq\lambda^2I$ as that of $f$, and its
 gradient at $x$ is $r(x,\mu)$. Thus, for every $v\in\mathbb R^n$,
 
 $$
- \begin{aligned}
- \mathcal L_\mu(v)
- &\ge \mathcal L_\mu(x)
-     +r(x,\mu)^T(v-x)+\frac{\lambda^2}{2}\|v-x\|_2^2\\
- &=\mathcal L_\mu(x)-\frac{\|r(x,\mu)\|_2^2}{2\lambda^2}
-   +\frac{\lambda^2}{2}
+\begin{aligned}
+\mathcal L_\mu(v)
+&\ge \mathcal L_\mu(x)
++r(x,\mu)^T(v-x)+\frac{\lambda^2}{2}\|v-x\|_2^2\\
+&=\mathcal L_\mu(x)-\frac{\|r(x,\mu)\|_2^2}{2\lambda^2}
++\frac{\lambda^2}{2}
       \left\|v-x+\frac{r(x,\mu)}{\lambda^2}\right\|_2^2\\
- &\ge L(x,\mu).
- \end{aligned}
+&\ge L(x,\mu).
+\end{aligned}
 $$
 
 For a feasible $v$, nonnegativity of $\mu$ gives
@@ -169,9 +169,9 @@ Minimality of $u_*$ implies the one-sided derivative condition
 $g(u_*)^T(z-u_*)\ge0$. Strong convexity then gives
 
 $$
- f(z)\ge f(u_*)+g(u_*)^T(z-u_*)
-             +\frac{\lambda^2}{2}\|z-u_*\|_2^2
- \ge f_*+\frac{\lambda^2}{2}\|z-u_*\|_2^2.
+f(z)\ge f(u_*)+g(u_*)^T(z-u_*)
++\frac{\lambda^2}{2}\|z-u_*\|_2^2
+\ge f_*+\frac{\lambda^2}{2}\|z-u_*\|_2^2.
 $$
 
 Apply (267.1) and take the nonnegative square root to obtain (267.2).
@@ -272,9 +272,9 @@ $0\le\alpha\le1$. To assess that scaled model direction instead, the
 numerator must be replaced by
 
 $$
- \Delta(\alpha z)
- =-\alpha b^TAz
-   -\frac{\alpha^2}{2}
+\Delta(\alpha z)
+=-\alpha b^TAz
+-\frac{\alpha^2}{2}
        \bigl(\|Az\|_2^2+\lambda^2\|z\|_2^2\bigr),
 $$
 

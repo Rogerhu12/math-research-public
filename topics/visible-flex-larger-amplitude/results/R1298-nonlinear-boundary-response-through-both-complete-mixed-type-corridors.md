@@ -56,9 +56,9 @@ $$
 $$
 Changing $\cot x$ to $\cot\beta$ costs less than $.036$. The resulting expression is bounded below by $1+3c^2+sc-\tfrac12|s^2+3sc|$; here $1+3c^2+sc>0$ and $W\ge1$. The two possible expressions after removing the absolute value are $\tfrac12+3.5c^2-.5sc$ and $1.5+2.5c^2+2.5sc$. Each exceeds $.48$, by $0<s\le1$ and completing the square. Finally in the north
 $$
- \lambda_x=-\frac{W^2}{\sigma}
-      (\gamma\cdot i e^{i\theta})
-                  (1-\gamma\cdot d_0-2\sigma\gamma\cdot e^{i\theta}) .
+\lambda_x=-\frac{W^2}{\sigma}
+(\gamma\cdot i e^{i\theta})
+(1-\gamma\cdot d_0-2\sigma\gamma\cdot e^{i\theta}).
 $$
 On the south the derivative changes sign, giving the same estimate with the positive sine of the reflected angle. The first signed factor in absolute size is at least $.994(.70)-.506(.72)>.33$ throughout both domains, with the required sign. The second exceeds $1-1.119(1.1\,10^{-5}+.802)>.102$. These prove (6). In particular the third inequality concerns *the whole normalized principal coefficient*, not just its slope at individual parabolic points.
 
@@ -115,7 +115,7 @@ We describe the end treatment in detail. Choose two small fixed strict-sign coll
 The viscous systems have uniform bounds of all required orders on a compactly contained strictly elliptic collar, including the terms involving a falling cutoff. Here is a direct interior argument. After division by $g_1$ the first-order matrices in (8) remain symmetric and the viscosity is the scalar $-\varepsilon\Delta$. On a strictly elliptic subdomain the real symmetric symbol $S(\xi)$ of that first-order system satisfies $|S(\xi)a|\ge c|\xi||a|$, since its determinant is $-(\xi_q^2+2d_1\xi_q\xi_x+\lambda\xi_x^2)$ with $\lambda-d_1^2>0$ there. At a fixed coefficient point,
 $$
  |(iS(\xi)+\varepsilon|\xi|^2 I)a|^2
-                =|S(\xi)a|^2+\varepsilon^2|\xi|^4|a|^2 .
+=|S(\xi)a|^2+\varepsilon^2|\xi|^4|a|^2 .
 $$
 Freezing the first-order coefficients in a small interior disk and using Plancherel thus controls $\|\nabla V\|_2+\varepsilon\|\nabla^2 V\|_2$ for a compactly supported $V$ there by the operator applied to $V$ and its $L^2$ norm. A small oscillation times $\|\nabla V\|_2$ absorbs the freezing error. The second-order coefficient is constant. Apply the estimate on nested cutoffs and differentiate: the first commutator with the viscosity needs only $\varepsilon\|\nabla U\|$ from (9); later ones use the $\varepsilon$-weighted next derivative from the preceding estimate. Products with differentiated first-order coefficients are of lower solution order. This gives for every fixed $j$ the needed local $H^j$ and $\varepsilon H^{j+1}$ bounds independent of $\varepsilon$. No viscosity estimate up to the physical positive boundary is invoked in this argument.
 

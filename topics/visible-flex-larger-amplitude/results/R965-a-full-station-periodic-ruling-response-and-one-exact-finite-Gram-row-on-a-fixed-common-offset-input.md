@@ -5,11 +5,11 @@ We add one phase-independent Cartesian field to the R963 surface before fixing i
 ## Three necessary moments from the left edge of the whole characteristic equation
 
 Maintain the R961–R963 symbols. Let ${\cal A}D(s)=\int D_{uu}(s,u)\,du$, $C(s,u)=\frac12\int_{u_-}^uD_{uu}(s,v)\,dv$, and $P_x/p=\sum_{i=0}^2 p_i(s)x^i$, where $p=1/r$. For any symmetric tensor $D$ supported on an interior optical window, integration about one full orbit in R957 (7) gives
-\[
- {\cal G}[D](x)=\frac12\oint
- \frac{D_{ss}+2\dot u D_{su}+\dot u^2D_{uu}}{u^2}\,ds
-                              +\oint P_x C(s,u(s,x))\,ds .
-\]
+$$
+{\cal G}[D](x)=\frac12\oint
+\frac{D_{ss}+2\dot u D_{su}+\dot u^2D_{uu}}{u^2}\,ds
++\oint P_x C(s,u(s,x))\,ds .
+$$
 This identity needs no preliminary zero radial integral. On any open interval immediately to the left of the optical support, $D=0$ and $C={\cal A}D/2$, since optical $x$ decreases with increasing $u$. Therefore vanishing of the complete angular response implies exactly the three tail conditions
 \[
             \oint p_i(s)\,\frac{{\cal A}D(s)}{r(s)}\,ds=0,
@@ -86,10 +86,10 @@ also vanishes on the reserve. It is measured on the actual fixed $g_\epsilon$ ab
 The station function $g(s,\theta)=-{\cal A}J_\theta/r$ lies in the domain of (5) for every finite $j,k$. Here is why the high station regularity used for this *particular* source is available even with the finite-order cell bump of R963. Use fixed optical coordinates on the compact main window, where all profile endpoints and all cell boundaries are fixed independently of $s$. The two previously used right inverses, their finite integrals and derivatives, and the Cartesian quadratic sources express their coefficients as finite sums of smooth station functions times optical profiles or their fixed integrals and derivatives. Alternatively one can differentiate the formulas at fixed $x$ any number of times in $s$: no such derivative differentiates $f_0(x-b)$. A conversion of a finite jet to physical $\partial_s|_u$ introduces only a finite number of optical derivatives, already covered by $m=40$. Station primitives at fixed $x$ and optical integrals with fixed endpoints preserve all these fixed-$x$ station differentiabilities. Integration in $du$ contributes the smooth weight $r/(x+\omega)^2$ on a compact nonsingular interval. Phase dependence is a finite polynomial in the original phase sine and cosine before the scalar adjustment below. All derivatives claimed in (5) for this $g$ are therefore finite. No such smoothness assumption on arbitrary future unknown residuals follows merely from the $C^{15}$ input (3).
 
 Use the full inverse (4) and the finite complementary cells to obtain $h_\theta$ with
-\[
-                {\cal A}S(W_\theta,Y_{h_\theta})
-                                         =-{\cal A}J_\theta .
-\]
+$$
+{\cal A}S(W_\theta,Y_{h_\theta})
+=-{\cal A}J_\theta .
+$$
 Indeed the two fields meet only in the reserve, where the only leading field is $U_R$, so (2) is their complete radial response. At the initial phase $g=0$ and $h_0=0$. The angular contribution is exactly that of the three specified finite cells with the computed coefficients; it vanishes entirely whenever $g$ already satisfies (1). The field $V_\theta+Y_{h_\theta}$ keeps the entire lower-order solution since ${\cal L}Y_{h_\theta}=0$.
 
 Write $D_\theta=-J_\theta-S(W_\theta,Y_{h_\theta})$. This compact physical tensor has zero ruling integral on every station. On the full optical window define $E_\theta$ by
@@ -115,10 +115,10 @@ On the band split $P_\theta-X=B_\parallel N+Z_\perp$, where $Z_\perp\perp N(s)$;
                                                                     \tag{8}
 \]
 The radicand is uniformly near 1 for bounded $a$ and small $\epsilon$. Since $P_\theta$ already matches the radial metric through degree four and $\int B_{\parallel,u}=0$, rationalizing the two positive square roots gives $\chi(0)=O(\epsilon^5)$. The derivative of $\chi$ at $a=0$ divided by $\epsilon^2$ tends to
-\[
-                  -\int W_{\theta,u}\cdot Y_{\theta,u}\,du
-                                 =-\int |Y_{\theta,u}|^2\,du .
-\]
+$$
+-\int W_{\theta,u}\cdot Y_{\theta,u}\,du
+=-\int |Y_{\theta,u}|^2\,du .
+$$
 The orthogonality of the cross integral follows from the true full $s$-dependent cancellation for $U_c$ in R963 and the disjoint support of $U_R$. All the $W_\theta$ and $Y_\theta$ are perpendicular to $N$. The pure integral is the common strictly positive ruling energy of the two leading profiles, bounded away from zero on the compact station circle. Division of (8) by $\epsilon^2$ extends smoothly in $\epsilon$ near zero, for example by Taylor expansion of the positive square root with its integral remainder. Uniform implicit inversion now gives one periodic $a=O(\epsilon^3)$, with the finite station and phase derivatives needed for the embedding and Gram claims here. At $\theta=0$ the root is zero.
 
 Put $\widehat Z=Z_\perp+\epsilon aY_\theta$, and $\widehat B(s,u)$ equal to the lower-edge primitive, from $u_-$ to $u$, of the integrand in (8). Then

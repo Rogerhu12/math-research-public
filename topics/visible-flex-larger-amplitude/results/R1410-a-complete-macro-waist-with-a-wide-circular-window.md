@@ -10,10 +10,10 @@ Put $R=22/25$, $C=17/5$, $K_*=20561/10000$, $\epsilon=1/125$, $d=3/20$, $L=\pi/2
 \]
 Let $\eta(v)=0$ for $v\le-1$, $1$ for $v\ge1$, and
 $\eta(v)=(1+\exp(-2v/(1-v^2)))^{-1}$ inside. Define the radius of curvature on one normal-angle quadrant by
-\[
- \rho(\phi)=l+(u-l)\{(1-\epsilon)\eta((\phi-\mu)/\delta)
-                  +\epsilon\eta(2\phi/H-1)\},\qquad 0\le\phi\le L.
-\]
+$$
+\rho(\phi)=l+(u-l)\{(1-\epsilon)\eta((\phi-\mu)/\delta)
++\epsilon\eta(2\phi/H-1)\},\qquad 0\le\phi\le L.
+$$
 The rational certificate verifies $0<\delta<\mu<H<L$. Since each CDF has a symmetric density, its mean is respectively $\mu,H/2$; their mixture has mean exactly $\theta$. Fubini therefore gives $\int_0^L\rho\,d\phi=uL-(u-l)\theta=RL$. The clock $dq=\rho\,d\phi/R$ maps this quadrant exactly to $0\le q\le L$.
 
 Integrate the tangent $(-\sin\phi,\cos\phi)$ with $ds=\rho\,d\phi$, then reflect across both planar axes. The endpoint flatness of $\eta$ makes this a smooth closed strictly convex two-axis symmetric curve with constant material speed $R$. The second CDF is strictly increasing throughout $0<\phi<H$, eliminating an unwanted positive-width low-radius plateau. There is an exact high-radius circular arc for $H\le\phi\le L$. The two opposing arcs have full material width
@@ -69,10 +69,10 @@ Let $\beta(x)=e^{-1/x}$ for $x>0$, zero otherwise, and $S(x)=\beta(x)/[\beta(x)+
  e^{-(q-c)^2/(2\sigma^2)}S((w-|q-c|)/(w/5)).
 \]
 This is an exact smooth density supported on $[c-w,c+w]$, symmetric about $c$. On the whole material quadrant set
-\[
- n(q)=c_-+\Delta\{1-(1-\epsilon)F_{\mu,b,\sigma}(q)
-                       -\epsilon F_{H/2,H/2,H/5}(q)\}.
-\]
+$$
+n(q)=c_-+\Delta\{1-(1-\epsilon)F_{\mu,b,\sigma}(q)
+-\epsilon F_{H/2,H/2,H/5}(q)\}.
+$$
 The rational kernel verifies $0<b<\mu<H<L$ for every row below. If $V$ has this mixed distribution then $\mathbb EV=A$, and the tangent angle is
 \[
  \phi(q)=R[c_+q-\Delta\mathbb E(q-V)_+],\qquad \phi(L)=L .
@@ -89,14 +89,14 @@ Let $\phi_*$ be the sharp-step angle obtained by taking $V=A$. Jensen gives $\ph
  \int_0^L(\phi_*-\phi)\,dq=R\Delta\operatorname{Var}(V)/2 .
 \]
 The function $\sin x-\cos x$ is $\sqrt2$-Lipschitz. Therefore, with $\theta=Rc_+A$, the actual semiaxes obey
-\[
- a-b\ge(1/c_--1/c_+)(\cos\theta+\sin\theta-1)
-              -R^2\Delta V_*/\sqrt2 ,
-\]
-\[
- a\ge(1-\cos\theta)/c_++\cos\theta/c_-
-              -R^2\Delta V_*/2 .
-\]
+$$
+a-b\ge(1/c_--1/c_+)(\cos\theta+\sin\theta-1)
+-R^2\Delta V_*/\sqrt2,
+$$
+$$
+a\ge(1-\cos\theta)/c_++\cos\theta/c_-
+-R^2\Delta V_*/2 .
+$$
 These are bounds on the entire analytic curve, independent of quadrature resolution.
 
 $c_-$ and physical waist input|$\sigma$|rigorous $a-b$ lower bound|rigorous $W$ lower bound|$5(a-b)$ lower bound

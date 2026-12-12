@@ -78,10 +78,10 @@ The squared chord change from $D_0=(0,p,-d_X)$, here using $D_0$ locally only fo
 It is below 1.1 at all phases. For $A<0$ its second term is below .036 and for $G_c<0$ the last term is below .187. If $A\ge0,G_c\ge0$, combine $A^2\le(G_c+.437)^2$ with $G_c+.437<p$; if $A\ge0,G_c<0$ simply use $A\le.437$. For the original fixed-$X$ physical curve on $0\le u\le U$ the absolute vertical component of the unit tangent is below $\tan(.008)\sec(.72)<.011$. On the last .45 of the curve it exceeds .89 since $\alpha(L-z)\ge\pi/2-z$ and $\sec\theta\ge1$. The original arclength density is at least one. Integrating the squared difference of these two tangents over the two disjoint ranges gives $\ell^2-|D_0|^2>6.7(.45)(.89-.011)^2>2.32$. This proves a strict length margin for both endpoint components and the third horizontal one at every fixed $X,\tau$.
 
 Use the clamped three-dimensional physical shooting of R921 with this actual margin and these actual data. In original arclength write the original direction as $(b,c)$, $b=(0,b_z)$ transverse to the axial direction, and choose $w=c h(u)$ with smooth $0<h\le1$ in the interior, $h=1$ away from the first/last .025 and $h=h'=0$ at both ends. Normalize $(b+w a,\ c-w+\rho w)$. The convex integral of its norm difference divided by $w$, minus $(a,\rho)\cdot D$, is coercive by $\ell>|D|$. Its minimizing axial parameter is strictly positive. Here are the actual bounds for that last point. On the shallow bulk through $U+.50$ the original ratio $b_z/c=-\tan\alpha\sec\theta_{\rm foot}$ is strictly decreasing wherever the bulk weight is one. The logarithmic derivative is at least $\alpha'/(\sin\alpha\cos\alpha)-|\theta_s|\sin\alpha\tan^2\theta/H$, from the true fixed-$X$ inverse. On $u\le U+e_0$, $H>.95,\ \sin\alpha<.00801$, so the second term is below .006. The first is greater than .03: use the shallow $S_5$, $S_5'/S_5=30(1-v)^2/[v(10-15v+6v^2)]$ with $u/L<.81$, retaining the positive term from the easing. For example on $v\le.6$ the bound after division by $L$ exceeds .09 by $10-15v+6v^2\le10$, and on $.6\le v\le.81$ use $10-15v+6v^2\le3.16$ to obtain a lower bound above .05. The initial easing changes the shallow angle by less than $10^{-6}$ there. On $U+e_0\le u\le U+.50$ one has $\alpha'>.97,\ \sin\alpha<.50,\ d<.306,\ H>.73$, so the second term is below .47, the first exceeds .97. The original arclength outside this non-atomic bulk is at most
-\[
+$$
  .025\sec(.72)+[\,7.74-6.7\cos(.008)-.50\cos(.51)\,]
-                   +1.09\sec(.72)<2.11< p-G_c .
-\]
++1.09\sec(.72)<2.11<p-G_c .
+$$
 At $\rho=0$ the one-sided axial derivative of the integrated norm is zero on the bulk except at possible vector zeroes, which have measure zero by this strict ratio monotonicity. Elsewhere it is at most one per arclength. Thus the objective's right derivative in $\rho$ there is strictly negative for every fixed $a$, proving the claim. At $\rho>0$ the normalized direction is regular, and its integrated Hessian is positive definite since the varying shallow directions cannot all be parallel. The unique minimizer and its two required longitudinal derivatives depend continuously on the true data and the phase, also at zero when $(a,\rho)=(0,1)$. This is precisely the finite-dimensional strictly convex argument of R921, now with these endpoints. It supplies all three genuine endpoint displacements and exactly the original fixed-$X$ speed. It uses $w=w_u=0$ at the two radial ends for the true transverse jets; the common endpoint positions and the given velocity there give the angular and mixed jets as in R921. The two signed sides, lower reflection and rigid end chambers therefore form one $C^2$-continuous family of maps of this fixed sphere.
 
 Since the horizontal velocity in each shot is of the sign of $a_x$, every such curve stays between its real longitudinal endpoints, for either sign of $f_c-f_m$. Both boundary maps are increasing, both left and right chambers have their actual common translations, and the leftmost original point is in the left chamber. Its terminal distance from the entire moved image is at least (3), giving the required held displacement on this field. Unmarked shape separation follows from two actual terminal cap planes at unoriented angle 1.40, supplied by a cap plateau and a rigid cap patch. All open plane directions on the original surface have normals among the three coordinate lines: the middle has only the true straight guards and vertical spines, the caps are planar, and the other open pieces have at least one curved direction. In particular the angular peak intervals have genuinely varying $\theta$. This set has no pair with that angle. Equality of images even after reflection is impossible; compactness modulo bounded translations gives strictly positive shape distance. The entire new shoulder reach and the other two interior Grams of this shooting field are independent questions.
@@ -89,9 +89,9 @@ Since the horizontal velocity in each shot is of the sign of $a_x$, every such c
 ## A normal map paying the whole signed Gauss area
 
 Work on the upper positive-side shoulder with increasing original $s$, $T=F_u,\ E_f=F_s/H,\ N=E_f\times T$; $E_f$ denotes a unit frame vector distinct from the cap abscissa $E(x)$. Its original true normal is
-\[
-         (-\sin\theta\cos\alpha,\ \sin\alpha,\ \cos\theta\cos\alpha).
-\]
+$$
+(-\sin\theta\cos\alpha,\ \sin\alpha,\ \cos\theta\cos\alpha).
+$$
 The required original signed spherical-area density is $-H_{uu}=-\theta_s\cos\alpha\,\alpha'$, with respect to $ds\,du$, for this orientation. The signed measure changes sign on real open patches of each S-shaped arm. On every side the genuine middle and cap require normals
 \[
   N(s,0)=(-\sin\theta_\tau,0,\cos\theta_\tau),\qquad
@@ -114,15 +114,15 @@ The integral follows by integrating $X_0$ first: $\int X_0\,dw=\arcsin(\sin q)=q
 $\sin\theta_\tau\,\theta_\tau'=\sin q\cos(\tau P)+\tau\cos q\sin(\tau P)P'>0$; $\theta_\tau'(0)=1$. Reflection proves the negative side. Both functions are odd in $q$ and $x_m'(0)=1,\ x_c'(0)=0$.
 
 Take fixed smooth cutoffs $b_0,b_1$ between zero and one, supported in short disjoint $w$-intervals at the two ends and equal to one near their respective endpoints. Define
-\[
- d(q,w)=d_0(q,w)\,[b_0(w)x_m'(q)/\cos q+(1-b_0(w))\,c(q)]
-                           +b_1(w)x_c'(q),
-\]
+$$
+d(q,w)=d_0(q,w)\,[b_0(w)x_m'(q)/\cos q+(1-b_0(w))\,c(q)]
++b_1(w)x_c'(q),
+$$
 where the scalar $c(q)$ is chosen so that $\int d\,dw=1$. Explicitly
-\[
- c(q)=\frac{1-(x_m'/\cos q)\int b_0d_0-x_c'\int b_1}
-                   {1-\int b_0d_0}.
-\]
+$$
+c(q)=\frac{1-(x_m'/\cos q)\int b_0d_0-x_c'\int b_1}
+{1-\int b_0d_0}.
+$$
 The same cutoffs may be used for all lobes. Since all displayed data and their angular derivatives are bounded and $|q|\le.72$, choosing the two widths sufficiently small gives $c=1+O(\text{width})>0$ uniformly in phase. Set $X_*(q,w)=\int_0^q d(q',w)dq'$. Its endpoints are exactly $x_m(q),x_c(q)$. Everywhere $|X_*|<1$ with a uniform margin: in the bottom window it is a convex combination of $x_m$ and $\sin q$ up to a uniform $O(\text{width})$, since $d_0/\cos q=1+O(w^2)$ there; in the upper window it is $b_1 x_c+O(\text{width})$; elsewhere it differs from $X_0$ by $O(\text{width})$. The maxima $\sup|x_m|,\sup|x_c|,\sup|\sin q|$ are each strictly below one. These fixed choices and any specified such smooth windows give the claimed construction; the original material metric does not depend on this auxiliary choice. At time zero $d=d_0$ everywhere. At $q=0$, $d(0,w)=\cos w$ at all phases.
 
 Determine $w$ from $\int_0^w d(q,y)\,dy=\sin\alpha(u)$. There is a unique $0<w<\pi/2$ in the open radial interval because $d>0$ there. The resulting $N^0={\cal N}(X_*(\theta,w),w)$ has exactly the two values (5), and its oriented Jacobian is

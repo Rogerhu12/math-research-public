@@ -86,11 +86,11 @@ $$
 $$
 直接计算：
 $$
- \begin{aligned}
- B(0)&=c_0,&B'(0)&=c_1,&B''(0)&=c_2,\\
- B'(L)&=0,&B''(L)&=0,&
- B(L)&=c_0+\tfrac12Lc_1+\tfrac1{12}L^2c_2.
- \end{aligned}
+\begin{aligned}
+B(0)&=c_0,&B'(0)&=c_1,&B''(0)&=c_2,\\
+B'(L)&=0,&B''(L)&=0,&
+B(L)&=c_0+\tfrac12Lc_1+\tfrac1{12}L^2c_2.
+\end{aligned}
 $$
 
 令
@@ -256,12 +256,12 @@ $$
 $$
 由 (R27.8)、$r\geq R_*$，可取
 $$
- \begin{aligned}
- C_\times&=\frac{D+\rho_1A}{R_*}
-              +\frac{C+\rho_1B}{R_*^2},\\
- T&=\frac{E+2\rho_1D+\rho_1^2A+\rho_2B}{R_*^2}
-              +\frac B{R_*}.
- \end{aligned}
+\begin{aligned}
+C_\times&=\frac{D+\rho_1A}{R_*}
++\frac{C+\rho_1B}{R_*^2},\\
+T&=\frac{E+2\rho_1D+\rho_1^2A+\rho_2B}{R_*^2}
++\frac B{R_*}.
+\end{aligned}
 $$
 于是
 $$
@@ -293,11 +293,11 @@ $$
 
 取
 $$
- \begin{gathered}
- R_*\geq0.29,\quad L=0.1,\quad
- \rho_1\leq0.001,\quad\rho_2\leq0.01,\\
- c_1\in[0.079,0.081],\qquad c_2\in[-1.9,-1.83],
- \end{gathered}
+\begin{gathered}
+R_*\geq0.29,\quad L=0.1,\quad
+\rho_1\leq0.001,\quad\rho_2\leq0.01,\\
+c_1\in[0.079,0.081],\qquad c_2\in[-1.9,-1.83],
+\end{gathered}
 $$
 并要求下列全角范数上界：
 

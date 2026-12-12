@@ -18,10 +18,10 @@ $$
 \begin{aligned}
 e_{\rm cut,i}&=\delta_{0,Q,i}+\widehat r_{\rm cut,i},\\
 e_{n,i}&=\sum_{j=0}^{K-1}\widehat J_{n,i,j}\delta_{n+1,j}
-             -\delta_{n,i}+\widehat r_{n,i},
-             &&0\le n<D,\\
+-\delta_{n,i}+\widehat r_{n,i},
+&&0\le n<D,\\
 e_{\rm far,i}&=\delta_{D,\Pi,i}-\widehat G_{D,i}\delta_{D,Q,i}
-             +\widehat r_{\rm far,i}.
++\widehat r_{\rm far,i}.
 \end{aligned}
 $$
 

@@ -42,13 +42,13 @@ $$
 In particular $m>.672$ and $\ell>.665$ (minimize the decreasing quadratics up to $e=1/\sqrt2$). For every number $b$, the norm of the oscillatory angular part of $H-bH_0$ is at most
 $\rho\kappa\sqrt{(1-b)^2+4bc^2e^2}$ for $b>0$. Therefore
 $$
- H-.31H_0\ \ge .69-.619e+.20736e^2
-       -.3003\sqrt{.69^2+4(.31)c^2e^2}>0.
+H-.31H_0\ \ge .69-.619e+.20736e^2
+-.3003\sqrt{.69^2+4(.31)c^2e^2}>0.
 $$
 The right side is decreasing and positive at $1/\sqrt2$ (greater than $.010$ using $.707<1/\sqrt2<.708$). In the other direction,
 $$
- 1.32H_0-H\ \ge .32+.601e-.20736e^2
-      -.3003\sqrt{.32^2+4(1.32)c^2e^2}>0.
+1.32H_0-H\ \ge .32+.601e-.20736e^2
+-.3003\sqrt{.32^2+4(1.32)c^2e^2}>0.
 $$
 This right side is concave and positive at both endpoints (greater than $.06$). We obtained
 $$
@@ -88,9 +88,9 @@ $$
 $$
 Coefficients below are phase dependent, with integrations in $\phi$ over $[0,2\pi]$:
 $$
- A=\int I l/a_1,\quad A_1=\int (I l/a_1)j,\quad
- C_0=-\int I\omega_\phi,\quad C_1=-\int I(Bj_\phi+\omega_\phi j),
- \quad G=\int I(g/a_1-Bf).
+A=\int I l/a_1,\quad A_1=\int(I l/a_1)j,\quad
+C_0=-\int I\omega_\phi,\quad C_1=-\int I(Bj_\phi+\omega_\phi j),
+\quad G=\int I(g/a_1-Bf).
 $$
 The angular endpoint condition is the exact longitudinal ODE
 $A p'+A_1d_1'+C_0p+C_1d_1=G$. Write $\mu=A_1/A$, $u=p+\mu d_1$,
@@ -147,14 +147,14 @@ $$
 $$
 with $\mathcal P(X_\eta)=\mathcal P(X_*)$. Here $\eta$ is a scalar and the unknown $Z$ is an unrestricted Cartesian field on both space circles and the extended time circle. Define a rescaled operator $\Psi(\eta,Z)$ by removing $\eta^2e^2$ from the difference in these four outputs. It extends smoothly, even where $\eta e=0$: its two metric outputs are exactly
 $$
- D\Phi_{X_*}Z+
- \bigl(|(W_0+\eta eZ)_\phi|^2,\
-             (W_0+\eta eZ)_s\cdot(W_0+\eta eZ)_\phi\bigr)
+D\Phi_{X_*}Z+
+\bigl(|(W_0+\eta eZ)_\phi|^2,\
+(W_0+\eta eZ)_s\cdot(W_0+\eta eZ)_\phi\bigr)
 $$
 and its mark outputs are $Z(P_i)$. The derivative in $Z$ on its entire nearby open domain is $D\mathcal P_{X_*+\eta eW_0+\eta^2e^2Z}$, including at zeros of $e$. This calculation uses that $e$ has no $s$ or $\phi$ derivative. At $\eta=0$ choose
 $$
- Z_*=-\mathcal R_{X_*}\bigl(|(W_0)_\phi|^2,
-                   (W_0)_s\cdot(W_0)_\phi,0,0\bigr).
+Z_*=-\mathcal R_{X_*}\bigl(|(W_0)_\phi|^2,
+(W_0)_s\cdot(W_0)_\phi,0,0\bigr).
 $$
 Then $\Psi(0,Z_*)=0$. For the map $(\eta,Z)\mapsto(\eta,\Psi(\eta,Z))$ a smooth tame right inverse of its derivative first copies the scalar input $\dot\eta$, then applies $\mathcal R_{X_*+\eta eW_0+\eta^2e^2Z}$ to the remaining source minus $\partial_\eta\Psi\,\dot\eta$. The linear family thus exists on an open neighborhood in the full nonlinear domain. Hamilton's surjective Nash–Moser theorem III.1.1.3 gives a smooth local right section. For $|\eta|$ sufficiently small take the section at $(\eta,0)$, obtaining bounded smooth $Z_\eta$ and (9) on all original phases. This argument needs neither a smooth section prescribed in advance on a constraint manifold nor estimates obtained solely at a single linearization. At $t=0$ formula (9) leaves the whole initial immersion exactly unchanged.
 

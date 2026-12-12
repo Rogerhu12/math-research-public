@@ -34,7 +34,7 @@ Consequently the entire marked metrics coincide exactly if and only if $t,A$ and
 For two actual states let $a=|\log(A_1/A_0)|$, $d=|\log(t_1/t_0)|$ and
 $$
 E=\sum_{p\ne0}\left|\frac{\hat\mu_1(p)}{\lambda_{t_1}(p)}
-                -\frac{\hat\mu_0(p)}{\lambda_{t_0}(p)}\right|.
+-\frac{\hat\mu_0(p)}{\lambda_{t_0}(p)}\right|.
 $$
 The sum converges by Parseval and the square summability of $\lambda_t^{-1}$. In the common clocks set $w=u_1-u_0+\tfrac12\log(t_1/t_0)$. Its difference from its flat mean is bounded by $E$. Its exponential $e^{2w}$ has mean $A_1/A_0$ against the normalized initial area. Hence $\inf w\le\tfrac12\log(A_1/A_0)\le\sup w$, and $|2w-\log(A_1/A_0)|\le4E$ everywhere. The actual relative metric eigenvalues are $e^{2w}t_1/t_0$ and $e^{2w}t_0/t_1$. The spectral error, and therefore each of the three Gram errors in any initial orthonormal frame, are bounded above by
 $$
@@ -55,7 +55,7 @@ Indeed subtract the two fractions by first subtracting the densities at denomina
 A local control for a genuine change of shape can also be read on a true material mirror. Let $n$ be a unit normal, $S=-dn$ the shape operator, and displace the immersion with normal velocity $fn$. The marked form $\alpha$ minimizes its Dirichlet energy at each shape. Its exact first variation is
 $$
 t'=\int f\,[2\,II(\alpha^\sharp,\alpha^\sharp)
-                    -\operatorname{tr}(S)|\alpha|^2]\,dA.
+-\operatorname{tr}(S)|\alpha|^2]\,dA.
 $$
 This follows by differentiating $g'=-2 f II$. Variation of $\alpha$ is exact, and its cross term with the initial harmonic form integrates to zero. On a reflected meridian, $\alpha^\sharp$ is a nonzero tangent and the reflection makes the tangent and conormal principal directions. The bracket there equals $|\alpha|^2(\kappa_{\rm mer}-\kappa_{\rm trans})$. If the true curvatures there differ at a single point, the sign persists on an open set. A smooth even bump of the corresponding sign gives $t'\ne0$; one may add its disjoint symmetry translates. For the original ordered quarter-sector reflection family these translates must preserve the marked cohomology line, as they do for the material reflections of R1631. Thus this normal change and uniform scaling give independent local controls of the rectangular modulus and total area on such an actual input. The statement does not assert the size of the available modulus range or that a shape trajectory can solve the full curvature equation.
 

@@ -25,12 +25,12 @@ The connection obeys, with the last equality interpreted in distributions,
 Indeed \(V_l=U_\psi=s_\psi T+sT_\psi\). Differentiating \(m\) and \(W\) gives the first two equalities. For the third, \(v_l-k_\psi=T_\psi\cdot E_l-T_l\cdot E_\psi\). In the normal direction, the components of \(T_l,T_\psi,E_l,E_\psi\) are \(A/s,M/s,(M-mA/s)/W,(C-mM/s)/W\). Their products give the stated determinant. For \(C^2\) immersions this cancellation follows also by smooth approximation on compact coordinate strips, periodic in \(\psi\). Normals, frames and all quantities on the right converge uniformly on compact sets with a positive metric lower bound. Distributional differentiation of the continuous connection gives (1) with no third derivatives of \(F\).
 
 Use \(\delta X=X-X_0,\ j=k-k_0\) and from an actual real starting end, temporarily denoted \(l=0\), put
-\[
- \Phi(l,\psi)=\int_0^l j\,du,\qquad
- \Theta(l,\psi)=\int_0^l(s-s_0)\,du,\qquad
- I(l,\psi)=\int_0^l{q-q_0\over W}\,du,\qquad
- B={q_0\over W_0W}.
-\]
+$$
+\Phi(l,\psi)=\int_0^l j\,du,\qquad
+\Theta(l,\psi)=\int_0^l(s-s_0)\,du,\qquad
+I(l,\psi)=\int_0^l{q-q_0\over W}\,du,\qquad
+B={q_0\over W_0W}.
+$$
 The choice of the *current* \(W\) in \(I\) is important. Subtracting (1) gives exactly
 \[
  \begin{split}
@@ -45,19 +45,19 @@ The last line can be read as an identity of periodic distributions for every \(l
 ## 2. An explicit whole-interval estimate
 
 Work up to \(l=h\le L\). All constants in this section are suprema on the same physical strip and phase (or common suprema over phases). Let
-\[
- \begin{array}{ll}
- P=\|\Phi\|_\infty,\quad R=\|\Theta\|_\infty,\quad U_I=\|I\|_\infty,
-       &D_s=\|\delta s\|_\infty,\\
- S=\|s_0\|_\infty,\quad S_\psi=\|(s_0)_\psi\|_\infty,\quad
- V_*=\|v\|_\infty, & k_*=\|k_0\|_\infty,\quad B_*=\|B\|_\infty,\\
- M_*=\max(\|m\|_\infty,\|W\|_\infty),&
- M'_*=\max(\|m_l\|_\infty,\|W_l\|_\infty),\\
- C_1=\max(\|(\delta m)_\psi\|_\infty,\|(\delta W)_\psi\|_\infty),&
- E_0=\|(\delta m(0),\delta W(0))\|_{\infty,\max}
-                             +hS\|\delta v(0)\|_\infty .
- \end{array}
-\]
+$$
+\begin{array}{ll}
+P=\|\Phi\|_\infty,\quad R=\|\Theta\|_\infty,\quad U_I=\|I\|_\infty,
+&D_s=\|\delta s\|_\infty,\\
+S=\|s_0\|_\infty,\quad S_\psi=\|(s_0)_\psi\|_\infty,\quad
+V_*=\|v\|_\infty,&k_*=\|k_0\|_\infty,\quad B_*=\|B\|_\infty,\\
+M_*=\max(\|m\|_\infty,\|W\|_\infty),&
+M'_*=\max(\|m_l\|_\infty,\|W_l\|_\infty),\\
+C_1=\max(\|(\delta m)_\psi\|_\infty,\|(\delta W)_\psi\|_\infty),&
+E_0=\|(\delta m(0),\delta W(0))\|_{\infty,\max}
++hS\|\delta v(0)\|_\infty .
+\end{array}
+$$
 Here the two-vector norm is its maximum coordinate absolute value, also maximized over the circle. Uniform positive lower bounds for \(s,W,s_0,W_0\) are assumed. Every listed constant can be obtained from the two Cartesian two-jets or their physical integrals. For instance,
 \[
  m_\psi=T_\psi\cdot V+T\cdot F_{\psi\psi},\qquad
@@ -80,10 +80,10 @@ To prove it write \(\mathcal A_\eta f=(2\eta)^{-1}\int_{-\eta}^{\eta} f(\psi+x)\
 \(\|f-\mathcal A_\eta f\|_\infty\le\eta\|f_\psi\|_\infty/2\). For continuous \(p\), \(\|\partial_\psi\mathcal A_\eta p\|_\infty\le\|p\|_\infty/\eta\), by the endpoint difference. Both statements extend through the periodic cut.
 
 Integrate the first two lines of (2) and insert the third into the second. The terms \(\int jW,\int jm\) become \(\Phi(l)W(l)-\int\Phi W_l\) and \(\Phi(l)m(l)-\int\Phi m_l\). Each costs at most \((M_*+hM'_*)P\). The first equation contains \(\Theta_\psi(l)\). In the second one the only remaining angular differentiation of a primitive occurs in
-\[
- \int_0^l s_0\Phi_\psi\,du
-          =\partial_\psi\int_0^l s_0\Phi\,du-\int_0^l(s_0)_\psi\Phi\,du .
-\]
+$$
+\int_0^l s_0\Phi_\psi\,du
+=\partial_\psi\int_0^l s_0\Phi\,du-\int_0^l(s_0)_\psi\Phi\,du .
+$$
 Consequently their **averaged** costs are at most \(R/\eta\) and \(hSP/\eta+hS_\psi P\), respectively. The remaining direct integrals have costs \(hS U_I\) and \(h V_*D_s\). Let \(Z(l)=\max_\psi\max(|\delta m(l,\psi)|,|\delta W(l,\psi)|)\). The averaged integral terms containing the unknowns cost at most
 \[
  k_*\int_0^l Z(u)\,du+

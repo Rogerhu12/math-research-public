@@ -5,10 +5,10 @@ There is a new macroscopic moving director whose geodesic curvature remains stri
 ## 1. A positive spherical-curvature packet with one moving support
 
 Let $f=\tan\beta,\ u=(\cos\beta\,e_r(\tau),\sin\beta)$, with $\tau$ the actual spherical longitude. Use the circular support function
-\[
- m(x)=\max\{.10,.90\cos x\},\quad K(x)={315\over256(.25)}
-           (1-(x/.25)^2)_+^4\quad (|x|\le .25),
-\]
+$$
+m(x)=\max\{.10,.90\cos x\},\quad K(x)={315\over256(.25)}
+(1-(x/.25)^2)_+^4\quad(|x|\le .25),
+$$
 and set $K=0$ outside this interval (then use its periodization). Its integral is one. Take
 \[
  f_\alpha(\tau)=.04+(K*m)(\tau-c_\alpha)+b_1(\tau)+b_2(\tau),\quad
@@ -63,10 +63,10 @@ The $h' u$ term has zero normal component. The lower bound is uniform in actual 
 The two signed spherical offsets $\cos b\,u+\sin b\,N$, $|b|\le.20$, have derivative $(\cos b-\kappa\sin b)u_\psi$, a positive multiple by (2). They avoid the axis, since the horizontal radial component exceeds $p\cos(.20)-\sin(.20)>.51$. Their longitude derivative has the sign of $p^2\cos b/v-z\sin b>0$, using $p>.728,v<1.375$. Each is a degree-one longitude graph, continuously deformed from $u$. At fixed longitude the latitude is strictly increasing with $b$: the $b$-tangent is the unit spherical normal to the offset, and the positive longitude tangent has that normal with positive northward component. Thus all signed offsets are disjoint and the spherical normal tube has radius at least .20. If a point lies within Euclidean distance $\sin(.20)$ of the truncated unskewed cone, its direction differs from a closest ruling by less than .20. Optimizing the radius on $[1,2]$ reduces to maximizing that spherical dot product, whose nearest direction in this tube is unique. This gives the full unskewed Euclidean reach including both boundaries.
 
 For clarity the small skew perturbation can use R834's actual normal-cone comparison. In its notation the lower chord constant may now be taken .24 in coordinates \((r,\psi)\): \( |ru-r'u'|^2=(r-r')^2+rr'|u-u'|^2\), and the longitude projection bound \(2(.728)/\pi\), divided by the maximal arclength-map ratio \(1.375/.728\), is greater than .24. The unskewed Hessian bound is \(<21\) since \(\lambda<1.375\) and \(|u_{\psi\psi}|=\lambda^2\sqrt{1+\kappa^2}<9\). The skew comparison has \(\zeta<10^{-8}/.24\), normal perturbation \(\omega=(|d|+\|h\|_\infty)/\lambda<3\,10^{-8}\), and \(H_P<10^{-7}\). The actual variable \(h'\) is already included in \(H_P\); the pointwise first-derivative identity in R834 uses only \(h,d\). Its resulting inverse normal-ball bound is
-\[
- (1-\zeta)^{-2}\left[(\sin .20)^{-1}
-             +{21\omega+H_P\over .24^2}\right]<5.04 .
-\]
+$$
+(1-\zeta)^{-2}\left[(\sin .20)^{-1}
++{21\omega+H_P\over .24^2}\right]<5.04 .
+$$
 Hence each complete closed core annulus has reach $>.198$.
 
 The unskewed cone is the graph $Z=R f(\tau)$ over its whole horizontal plane, with $f+f''>0$ and Lipschitz norm $\sup|(f,f')|<.942$; the graph extends across the origin by homogeneity. The two shifted graphs have separation at least $.50/\sqrt{1+.942^2}$. The real $P$ costs at most $2\pi10^{-8}$ between two points, using periodicity and $|P|\le\pi10^{-8}$. Thus the two actual cores are separated by $>.363$, giving reach $>.1815$ for their union. These are full continuous normal-ball bounds, not only principal curvature estimates.
@@ -93,11 +93,11 @@ With quadratic true-end polar clocks, each of the four actual core/lip seams has
 ## 5. The positive rim gives a genuine all-angle exact continuation
 
 Here take the nonzero $d$ from Section 2. From either initial rim $a=1,2$, in its outward material arclength $l$, prescribe a new **single** metric
-\[
- dl^2+2e h(\psi)\,dl\,d\psi+
-       [h(\psi)^2+D(l)^2]d\psi^2,\quad
- D(l)=\sqrt{\lambda^2(a+e l)^2+d^2}+\gamma l^3,\qquad \gamma>0 .
-\]
+$$
+dl^2+2e h(\psi)\,dl\,d\psi+
+[h(\psi)^2+D(l)^2]d\psi^2,\quad
+D(l)=\sqrt{\lambda^2(a+e l)^2+d^2}+\gamma l^3,\qquad \gamma>0 .
+$$
 At $l=0$ its two-jet agrees with the ruled metric and $D,D_{ll}>0$ on a positive common interval. The coframe $dl+e h d\psi,Dd\psi$ gives $K=-D_{ll}/D$. Write the second fundamental form as $(A,B,C)=(b_{ll},b_{l\psi},b_{\psi\psi})$. With $\Delta=-K\det g=D D_{ll}>0$, Gauss gives $A=(B^2-\Delta)/C$. The two Codazzi equations are
 \[
  \partial_l B=\partial_\psi A+\text{Christoffel terms},\quad

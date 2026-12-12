@@ -35,10 +35,10 @@ We need a complex profile $\Phi=w(x)e^{i kx}$ on one interval $I=(a,b)$, with $w
 These are four complex bilinear, unmodulated moment equations. We give a finite construction. Choose $I$ inside an interval on which the real volume-flux weight ${\cal W}$ in R961 has one strict sign, and take $k>0$ sufficiently large for the following finite collection of disjoint cells to fit well inside it. For real nonnegative even smooth compact bumps $p_\delta(y)=p_*(y/\delta)$, set $P_\delta=p_\delta(y)e^{iky}$. Let $A_0,A_1,A_2,N$ denote its four complex moments as in (3). The quantities $A_0,N$ are real by reflection in $y$, and positive for $k\delta$ sufficiently small: $\delta^3 A_0\to\int(p_*'')^2$, $\delta N\to\int(p_*')^2$. In particular use two sufficiently unequal small widths giving distinct real ratios $N/A_0$. This follows directly by scaling with fixed $k$ and choosing the second sufficiently smaller after fixing the first.
 
 A translated identical bump in the **real** envelope, centered at $t$ with positive amplitude $c_t$, contributes to (3) the vector
-\[
- c_t^2 e^{2ikt}
-     (A_0,\ tA_0+A_1,\ t^2A_0+2tA_1+A_2,\ N).
-\]
+$$
+c_t^2 e^{2ikt}
+(A_0,\ tA_0+A_1,\ t^2A_0+2tA_1+A_2,\ N).
+$$
 Use a cluster of four equally spaced centers $t_0+j\pi/(2k)$, $0\le j\le3$, with $c_t=\sqrt{\binom3j}$. Their sum is zero by the third finite difference. For each of the two widths choose two such disjoint clusters, with $e^{2ikt_0}=1,i$ respectively, translating by whole periods when needed. Narrow supports give genuinely disjoint bumps. Independently varying their positive amplitudes gives real derivative rank eight. In fact for the first width the real span from one four-point cluster is the span of the three coefficients in the displayed vector polynomial in $t$, since its centers include three distinct values. The cluster with prefactor $i$ supplies $i$ times that same real span; changes in the real shift of the sample centers do not change the span of the polynomial coefficients. The complex span is the full three-dimensional subspace $N_{\rm total}=(N/A_0)(M_0)_{\rm total}$, by its triangular entries in degrees $0,1,2$. The second width has a different ratio and its two clusters give the two missing real directions. Thus eight amplitude coordinates with invertible derivative can be chosen at this exact, strictly positive-amplitude root.
 
 Add $\eta W(x)$ to the real envelope, where $W>0$ in $I$, equals a positive constant times $(x-a)^m$ near $a$ and a positive constant times $(b-x)^m$ near $b$, and extends by zero outside $I$. Here $m=50$. The finite moment map in the amplitudes and $\eta$ is smooth, because its integrals are quadratic polynomials of these parameters. The finite implicit function theorem keeps all eight real moments zero for small strictly positive fixed $\eta$. The amended amplitudes remain positive. This gives $w>0$ throughout $I$, with the specified finite high-order edge behavior. Put $f_1=\Re\Phi,\ f_2=\Im\Phi$. Their Wronskian $f_1 f_2'-f_1'f_2=k w^2$ is strictly positive everywhere in $I$. Equation (3) supplies genuine equality and zero polarization of all four R957 ruling moments, not only a mean over stations.
@@ -88,9 +88,9 @@ Fix all components of the following one true common field before any residual is
 Write $U_{\rm all}$ for the sum, $Y_\theta=Y_{f_1}\cos\theta+Y_{f_2}\sin\theta,\ W_\theta=U_{\rm all}+Y_\theta$, and $g_\epsilon=I_{X+\epsilon W_0}$. Conditions (1), (3), and $K\equiv0$ give both R957 range equations for $D_2=I_{W_0}-I_{W_\theta}$. This tensor is supported in the main cell. Its actual periodic Cartesian solution $R_\theta$ vanishes on **both** sides of that cell. Use the R961 gauge and average to give $R_\theta$ even mirror parity. The quadratic source in the main cell is even, since there $W_\theta$ is odd. Outside the main cell the static fields cancel identically from $D_2$.
 
 The source $-S(W_\theta,R_\theta)$ of order three is confined to the main cell, is odd, and has identically zero angular response. Its full ruling integral divided by $r$ is an odd smooth function of $s$. At this order all active coefficients are analytic in $x$ near the main edges and smooth in $s$ at fixed $x$; the finitely many physical $u,s$ derivatives only use finitely many optical derivatives. Thus the actual station function has all the station derivatives needed for the fixed sine-reserve inverse, just as in R965. Let $j_\theta$ be the resulting reserve profile chosen so that
-\[
-        {\cal A}S(W_\theta,Y_{j_\theta})=-{\cal A}S(W_\theta,R_\theta) .
-\]
+$$
+{\cal A}S(W_\theta,Y_{j_\theta})=-{\cal A}S(W_\theta,R_\theta).
+$$
 The added cross source has zero angular response by invisibility. It is odd, being the pairing of the **even** common displacement and the odd profile on this sine reserve. Thus $R_\theta+Y_{j_\theta}$ is a valid order-two correction, and the complete order-three source now has both range functions zero. Choose its true clamped solution $V_\theta$ odd by mirror averaging. This solution can live in the whole interval between its sine reserve and the main cell. It is zero before reaching the farther-left reserve and on the right exterior of the main cell. The right common-field cutoff therefore creates no cubic or quartic source.
 
 Consider the genuine fourth-order tensor
@@ -119,10 +119,10 @@ There is an unconditional two-function bound on the remaining fourth-order tenso
 After adding this homogeneous profile to $V_\theta$, the remaining angular response is compactly supported in the main cell. The **entire** radial station function to be cancelled consequently obeys the three moment conditions R965 (1). Pay it using the farther-left invisible reserve. It is in the stated domain of the fixed inverse: the main data have arbitrarily many fixed-$x$ station derivatives, the incoming cubic profile was formed from a smooth odd function with the sine inverse, and the true $m_n^{-400}$ common field and its finitely many needed optical derivatives have more than 100 uniform station derivatives. The main correction is $C^{10}$ in the optical variable and independent of station as a profile. Differentiating the finite integrals at fixed $x$ does not consume arbitrary additional optical derivatives. These bounds provide, for example, $H_s^{60}$ and the finite phase derivatives required in R965 (5) for an optical correction through order ten. The added reserve profiles leave the actual residual angular function unchanged.
 
 Finally mask that explicitly known scalar in the $ss$ row by R965 (7) and invert the remaining full Cartesian tensor with R957. With the specified sign convention, the target at order four before the longitudinal masking is $D=-J_4-S(W_\theta,Y_h)$, where $h$ denotes the two added profiles together; ${\cal G}[D]=\sum_j c_jB_j/2$. The actual error after masking is the negative of that fourth-order tensor, with the following uniform remainder:
-\[
- I_{F_\theta}-g_\epsilon =
-       -\epsilon^4\,\frac{u^2}{2S}
+$$
+I_{F_\theta}-g_\epsilon=
+-\epsilon^4\,\frac{u^2}{2S}
            \left[\sum_{j=1}^2c_j(\theta)B_j(x)\right]\,ds^2
-                                               +O(\epsilon^5).
-\]
++O(\epsilon^5).
+$$
 All formulas refer to a single frozen initial $g_\epsilon=I_{X+\epsilon W_0}$. All correction fields can be chosen zero at the initial phase, and the actual maps are strong-$C^2$ embedded for sufficiently small positive $\epsilon$, with a common unchanged exterior. The first volume difference persists by the choice of flux above. The two explicit functions (7) have not here been shown to vanish on every phase. Nor do finite-order compensation or a qualitative positive normal radius establish exact nonlinear convergence, or the requested normalized grip, displacement and reach. R965's finite scalar radial closure can also be applied, with its stated additional longitudinal term; it is not included in the displayed two-profile fourth-order formula.

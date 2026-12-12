@@ -14,12 +14,12 @@ Fix S<0<1<T, L=T-S and eta>0. Put
  u=\eta+t-S,\quad J=A-B/u-u .
 \]
 Then A²-4B=L² and uJ=(t-S)(T-t)>0 throughout 0<=t<=1. On r²>eta+L, q real, choose the negative radial branch
-\[
- k^2=A-\frac{2B}{r^2}
-       -\frac{2\sqrt{B(r^2-\eta)(r^2-\eta-L)}}{r^2}
- =\frac{L^2}{A-2B/r^2+2\sqrt{B(r^2-\eta)(r^2-\eta-L)}/r^2},
- \qquad G'=\frac{k^2-A}{2\sqrt B}.
-\]
+$$
+k^2=A-\frac{2B}{r^2}
+-\frac{2\sqrt{B(r^2-\eta)(r^2-\eta-L)}}{r^2}
+=\frac{L^2}{A-2B/r^2+2\sqrt{B(r^2-\eta)(r^2-\eta-L)}/r^2},
+\qquad G'=\frac{k^2-A}{2\sqrt B}.
+$$
 The identities
 \[
  (G')^2+k^2/r^2=1,\qquad k^2=A+2\sqrt B\,G',
@@ -27,13 +27,13 @@ The identities
  k'=\frac{2Bk}{r^3(k^2-A+2B/r^2)}<0
 \]
 follow directly by squaring the defining quadratic root. Integrate G and, independently for each time, define
-\[
- Y=q+G(r),\qquad
- \psi_r=-\frac{\sqrt B+uG'}{\sqrt J(r^2-u)},\quad
- \rho=\sqrt{J(r^2-u)},\quad
- \phi=q/\sqrt J+\psi,\quad
- Z=\sqrt u\,Y+\frac{\sqrt B\,r}{\sqrt u}.
-\]
+$$
+Y=q+G(r),\qquad
+\psi_r=-\frac{\sqrt B+uG'}{\sqrt J(r^2-u)},\quad
+\rho=\sqrt{J(r^2-u)},\quad
+\phi=q/\sqrt J+\psi,\quad
+Z=\sqrt u\,Y+\frac{\sqrt B\,r}{\sqrt u}.
+$$
 Fixed integration constants choose the material and spatial phases. The actual map is
 \[
  F_t(r,q)=(\rho\cos\phi,\rho\sin\phi,Z).
@@ -66,12 +66,12 @@ Expanding the displayed physical map proves
 In the original chord notation w_t=|F_t|²/2, w_0=W+z²/2, hence w_t=w_0+tz+t²/2.
 
 Here is a regular normal and frame, including the sonic line a=0. Let d=sqrt(r²-u), b0=sqrt(u), and use the cylindrical unit vectors e_r,e_phi,e_z at phi. Put
-\[
- T_q=\frac d r e_\phi+\frac{b_0}{r}e_z,\quad
- H=-\frac{b_0}{r}e_\phi+\frac d r e_z,\quad
- c_p=\frac{\sqrt J\,r}{dk},\quad
- s_p=\frac{(\sqrt B+uG')r}{b_0dk}.
-\]
+$$
+T_q=\frac d r e_\phi+\frac{b_0}{r}e_z,\quad
+H=-\frac{b_0}{r}e_\phi+\frac d r e_z,\quad
+c_p=\frac{\sqrt J\,r}{dk},\quad
+s_p=\frac{(\sqrt B+uG')r}{b_0dk}.
+$$
 The same radial identities give c_p²+s_p²=1. Therefore U=c_p e_r+s_p H=F_r/k, T_q=F_q/r and N=-s_p e_r+c_p H form a unit frame, with
 \[
  F_t.N=\sqrt{uJ}\,a .
@@ -79,13 +79,13 @@ The same radial identities give c_p²+s_p²=1. Therefore U=c_p e_r+s_p H=F_r/k, 
 Its support changes sign across a=0 without a coordinate singularity or a failure of the actual isometry.
 
 For the shape convention -dN, in the basis (U,T_q),
-\[
- n=\frac{\sqrt B+uG'}{k\sqrt{uJ}\,r},\quad
- m=-\frac{\sqrt u}{\sqrt J\,r^2},\quad
- \ell=\frac{\sqrt u}{k(r^2-u)}
- \left[\frac{\sqrt J\,G''r^2}{k^2}
-       +\frac{\sqrt B+uG'}{r\sqrt J}\right].
-\]
+$$
+n=\frac{\sqrt B+uG'}{k\sqrt{uJ}\,r},\quad
+m=-\frac{\sqrt u}{\sqrt J\,r^2},\quad
+\ell=\frac{\sqrt u}{k(r^2-u)}
+\left[\frac{\sqrt J\,G''r^2}{k^2}
++\frac{\sqrt B+uG'}{r\sqrt J}\right].
+$$
 Differentiating the actual N yields these three entries; substitution gives ell*n-m²=K. In particular no division by n is needed when that entry vanishes.
 
 At fixed r, dq=k da, so
@@ -107,12 +107,12 @@ Away from D=Y-rG'=0, the actual flat metric is
  V=r^2Y-2\int r^2G'(r)\,dr-Y^3/3.
 \]
 Indeed dV=2rD dr+(r²-Y²)dY, which gives the identity by expansion. Products denote quadratic differential forms. In flat coordinates X=(Y+V)/2, Q=(V-Y)/2, this is dX²-dQ². Write p=grad_flat z, with dot product diag(1,-1). The native p has the explicit inverse
-\[
- D=\frac1{p_1-p_0},\quad
- k^2=D(p_0+p_1)-D^2,\quad
- G'=\frac{k^2-A}{2\sqrt B},\quad
- r=\frac{k}{\sqrt{1-(G')^2}},\quad Y=D+rG'.
-\]
+$$
+D=\frac1{p_1-p_0},\quad
+k^2=D(p_0+p_1)-D^2,\quad
+G'=\frac{k^2-A}{2\sqrt B},\quad
+r=\frac{k}{\sqrt{1-(G')^2}},\quad Y=D+rG'.
+$$
 Thus (r,Y) and the native p are smooth local coordinates on the selected branch. Flat chart translations are immaterial here; they are fixed when the physical donors are joined.
 
 For any radius-chord donor in this chart put
@@ -152,12 +152,12 @@ These solve both equations exactly. The nonzero square roots will also prove the
 ## 3. The specified positive physical disk
 
 Use the same centered positive disk P_c=0, Q_c=M=sqrt(4/3). The following formulas specify its complete input without a fitted state. Let c=sqrt(8/9), lambda=(t-.5)/c, a0=sqrt((1+lambda)/(1-lambda)), b0=1/a0, sigma=a0+b0. For Cartesian disk variables x,y put d0=x²+y², H0=a0 x²+b0 y² and V0=1-sigma H0. Its actual position is
-\[
- F_t^+=\left(
- x(2-2d_0/3-4a_0H_0/3),\
- y(2-2d_0/3-4b_0H_0/3)-M(1+\lambda),\
- \frac{4V_0^{3/2}}{3\sigma}\right).
-\]
+$$
+F_t^+=\left(
+x(2-2d_0/3-4a_0H_0/3),\
+y(2-2d_0/3-4b_0H_0/3)-M(1+\lambda),\
+\frac{4V_0^{3/2}}{3\sigma}\right).
+$$
 On the common positive domain V0>0 for every time its metric and Gaussian curvature are
 \[
  g^+=4(1-d_0)^2(dx^2+dy^2),\qquad K^+=(1-d_0)^{-4}.
@@ -248,13 +248,13 @@ The orthonormal hoop entry of Hess_g z on the negative receiver is G'D/(rk²)>0,
 All these are actual donor derivatives. No positive price is assigned from an unrelated receiver.
 
 Choose one smooth step equal to zero and one on open neighborhoods of the two ends of a unit diagonal. Interpolate the donor direction fields and the two positive prices; set alpha=1-2step. On a neighborhood of the contact all fields stay smooth, P>0, det(A_c,B_c)>0 and k1,k2>0. Recover X' from X'.A_c=k1, X'.B_c=-k2. With a small real width epsilon, solve the normalized diagonal equations
-\[
- p'=\varepsilon(\alpha A_c+B_c),\quad
- b'=\varepsilon(X'-eV),\quad
- e'=\varepsilon\, b.V,\quad
- z'=\varepsilon\,p.X',\qquad
- V=(\alpha A_c-B_c)/\sqrt P .
-\]
+$$
+p'=\varepsilon(\alpha A_c+B_c),\quad
+b'=\varepsilon(X'-eV),\quad
+e'=\varepsilon\, b.V,\quad
+z'=\varepsilon\,p.X',\qquad
+V=(\alpha A_c-B_c)/\sqrt P .
+$$
 The positive initial state is fixed. For epsilon nonzero, evaluate the target donor state at the evolved terminal p; its explicit inverse p chart makes this dependence smooth. At epsilon=0 the diagonal is constant, so the derivative of the four terminal residuals with respect to the four negative donor parameters is the invertible contact derivative proved in §4. Smooth dependence of this ODE and the implicit function theorem therefore give an exact matched negative donor for all sufficiently small epsilon. Choose one fixed epsilon>0.
 
 Strict prices, determinant, P, and S<0<1<T persist uniformly. The step is constant on open end windows and its fields there are the true donors, so forward and backward ODE uniqueness identify the complete donor data on those windows. Apply the normalized noncharacteristic construction of R1444 §1 to this fixed smooth diagonal, including both end windows. Its contraction on a sufficiently narrow transverse strip involves no division by alpha. The reconstructed flat coordinate determinant has the sign of k1*k2/det(A_c,B_c), hence is nonzero, also when alpha crosses zero. It produces one actual two-dimensional strip and one common metric with the exact radius chord for every physical time. Noncharacteristic uniqueness gives genuine open overlap with each donor.

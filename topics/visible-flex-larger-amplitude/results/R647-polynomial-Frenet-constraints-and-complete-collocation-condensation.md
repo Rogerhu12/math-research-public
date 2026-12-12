@@ -8,12 +8,12 @@
 
 令实际空间映射为$F(s,\phi)$，独立速度为$V$。在旋转正交架中，仍用R624的准确连接导数
 
-\[
- d=F_\phi,\quad e=F_{\phi\phi},\quad
- Q=d\cdot d,\quad W=|d\times e|^2,
- \quad k=a'/a,
- \quad H=W-k^2Q^3.
-\]
+$$
+d=F_\phi,\quad e=F_{\phi\phi},\quad
+Q=d\cdot d,\quad W=|d\times e|^2,
+\quad k=a'/a,
+\quad H=W-k^2Q^3.
+$$
 
 定义三个多项式残差
 
@@ -44,11 +44,11 @@
 
 若$F_s=V$，则精确微分给
 
-\[
- Q_s=2d\cdot V_\phi
-     =2\partial_\phi r_0-2V\cdot e
-     =2kQ+2(\partial_\phi r_0-r_1).
-\]
+$$
+Q_s=2d\cdot V_\phi
+=2\partial_\phi r_0-2V\cdot e
+=2kQ+2(\partial_\phi r_0-r_1).
+$$
 
 因此
 
@@ -136,14 +136,14 @@ $\eta_0=Q(s_0)/(a(s_0)^2\rho^2)-1$。实际相对Gram三分量准确为
  L_i\delta Y_i+R_i\delta Y_{i+1}=q_i,          \tag{10}
 \]
 
-\[
- L_i=P(\tfrac12I+\tfrac h8A_i)
-        +Q_m(-\tfrac{3}{2h}I-\tfrac14A_i),
-\]
-\[
- R_i=P(\tfrac12I-\tfrac h8A_{i+1})
-        +Q_m(\tfrac{3}{2h}I-\tfrac14A_{i+1}),
-\]
+$$
+L_i=P(\tfrac12I+\tfrac h8A_i)
++Q_m(-\tfrac{3}{2h}I-\tfrac14A_i),
+$$
+$$
+R_i=P(\tfrac12I-\tfrac h8A_{i+1})
++Q_m(\tfrac{3}{2h}I-\tfrac14A_{i+1}),
+$$
 \[
  q_i=-c_m-P{h\over8}(b_i-b_{i+1})
                   +Q_m{b_i+b_{i+1}\over4}.                \tag{11}
@@ -209,13 +209,13 @@ M160/N2048 的实际核心满足 R0=1、全部 Z 系数准确为零，固定标�
 
 若先令理想 T_j=−ν_jR_j、U=e_z，则 d=ρe_φ、e=−ρe_R+ρ′e_φ。按未知量顺序 (δU_T,δU_R,δU_Z)，C_U 是
 
-\[
- C_{U,0}=\begin{pmatrix}
- P_s\rho&0&0\\
- P_c\rho'&-P_c\rho&0\\
- 0&0&2I
- \end{pmatrix}.
-\]
+$$
+C_{U,0}=\begin{pmatrix}
+P_s\rho&0&0\\
+P_c\rho'&-P_c\rho&0\\
+0&0&2I
+\end{pmatrix}.
+$$
 
 P_s、P_c 为保留 sine/cosine 空间的正交 L² 投影；这里矩阵项表示相应乘法算子后投影。两个乘 ρ 的方块均至少为 ρ_*I。令
 
@@ -315,18 +315,18 @@ PYTHONDONTWRITEBYTECODE=1 python "$T/scripts/parallel_20261117_implicit_core_rat
 
 这里导数包含旋转坐标架导数，与冻结 `Frenet.jet` 完全相同。用原角投影 `P_r` 定义
 
-\[
- j=P_r\begin{pmatrix}
- \dot V\cdot d+V\cdot\dot d\\
- \dot V\cdot e+V\cdot\dot e+2k\,d\cdot\dot d\\
- 2V\cdot\dot V
- \end{pmatrix},\qquad
- q=P_r\begin{pmatrix}
- \dot V\cdot\dot d\\
- \dot V\cdot\dot e+k|\dot d|^2\\
+$$
+j=P_r\begin{pmatrix}
+\dot V\cdot d+V\cdot\dot d\\
+\dot V\cdot e+V\cdot\dot e+2k\,d\cdot\dot d\\
+2V\cdot\dot V
+\end{pmatrix},\qquad
+q=P_r\begin{pmatrix}
+\dot V\cdot\dot d\\
+\dot V\cdot\dot e+k|\dot d|^2\\
  |\dot V|^2
- \end{pmatrix}.
-\]
+\end{pmatrix}.
+$$
 
 中点方向必须用完整公共三次式
 
@@ -461,10 +461,10 @@ source guard 检查冻结 Problem/warm/多项式/标量/角基源；report 另�
 
 记 `V=S_Y U`、`d=D_phi F`、`e=D_phi^2 F`。旋转架的真实角导为 `D_phi=partial_phi+Omega`，其中 `Omega^T=-Omega`，因此在周期角均值下 `D_phi^*=-D_phi`、`(D_phi^2)^*=D_phi^2`。由上一附节的完整方向式逐项分部，原系数 Jacobian 的准确转置为
 
-\[
+$$
 g_Y=D_Y^{-1}P_Y\{-D_\phi(\eta_0V+2k\eta_1d)
-                         +D_\phi^2(\eta_1V)\},
-\]
++D_\phi^2(\eta_1V)\},
+$$
 \[
 g_U=D_Y^{-1}P_Y\{\eta_0d+\eta_1e+2\eta_2V\}.
 \]
@@ -551,11 +551,11 @@ M160、602节点时，未知量仍为580328；行数变为：
 
 前一FFT附节的推导保持，但`S_C,D_C`属于2M标量模式输出，`S_Y,D_Y`仍属于M向量模式输入。给定完整权w，使用`eta=S_C D_C w`，仍有
 
-\[
+$$
 g_Y=D_Y^{-1}P_Y\{-D_\phi(\eta_0V+2k\eta_1d)
-                         +D_\phi^2(\eta_1V)\},\qquad
++D_\phi^2(\eta_1V)\},\qquad
 g_U=D_Y^{-1}P_Y\{\eta_0d+\eta_1e+2\eta_2V\}.
-\]
+$$
 
 权场最高频率4M，乘V/d/e后最高6M。因此源对这种直接全乘积FFT实现要求 **N>12M**：当前2048>1920，最大960低于Nyquist1024。最后仍只取输入空间的频率；不能把输出权先截回M。分部恒等式中的三因子配对最高频率8M=1280，小于2048，准确离散均值与对应角积分一致。原中点四块的转置及BA/BB转置不变，只是输入残差块由482行扩为962行。
 
