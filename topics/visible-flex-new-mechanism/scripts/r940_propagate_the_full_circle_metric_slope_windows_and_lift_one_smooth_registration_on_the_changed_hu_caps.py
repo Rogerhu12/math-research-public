@@ -58,16 +58,22 @@ def construction(c,parent,make):
     mix=json.loads(next(parent.rglob('radial-and-angular-physical-hu-averages-of-the-returned-paired-caps.json')).read_text())
     row=min(mix['independent'],key=lambda x:avg.merit(x['sections']))
     co=np.array(row['coefficients']);orbit=tuple(hist['material_clock'])
+    def anchored(n,nu,r,times):
+        # The recovered parent constructs its true physical collars from both
+        # endpoint templates and its original sixteen material disk centers.
+        needed=np.unique(np.r_[r,[tag[0] for tag in tags],np.asarray(c['Plate'].SPANS).ravel()])
+        physical,rs=phys(n,nu,needed,np.unique(np.r_[0.,times,1.]))
+        return {float(t):physical[float(t)] for t in times},rs
     def bank(sites,nu,n,times):
         if not np.any(co):
-            raw,rs=phys(n,nu,sites,times);points=avg.repair.cartesian(rs,nu)
+            raw,rs=anchored(n,nu,sites,times);points=avg.repair.cartesian(rs,nu)
             ids=avg.true_indices(rs,sites);sections={}
             for t,y in raw.items():
                 changed=avg.repair.change(y,points,hist['fields'],t,mix['reference_end'],mix['reference_gain'])
                 z=changed.reshape(6,len(rs),nu,3)[:,ids].reshape(6,-1,3)
                 sections[t]=(z,jackson(z,nu))
             return sections
-        raw=avg.make_bank(c,phys,hist['fields'],mix['reference_gain'],mix['reference_end'],sites,nu,n,times,(0,.3,1.035))
+        raw=avg.make_bank(c,anchored,hist['fields'],mix['reference_gain'],mix['reference_end'],sites,nu,n,times,(0,.3,1.035))
         obj={}
         for t in times:
             z,ref=avg.changed(raw,t,co);obj[t]=(z,jackson(z,nu))
