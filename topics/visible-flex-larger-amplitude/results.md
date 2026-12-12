@@ -23,3 +23,5 @@
 - [R2222](results/R2222-time-interpolation-of-395-independent-spatial-solves-on-the-fixed-sphere.md) 同一 R2151 初面，57、113、225 节点的谱峰 .930290、.851672、1.085746 ppb。745 钟的三种连续插值均反升，中层多项式和三次样条超过一 ppm。
 
 - [R2341](results/R2341-active-material-tangent-cuts-in-two-physical-spline-sections.md) 交换 120 条材料切向约束，两个物理时刻的独立谱峰降至 .992462 和 .929449 ppb。
+
+- [R2345](results/R2345-continuous-selection-of-the-new-spline-positions-on-the-whole-fixed-time-interval.md) 507 钟连续位置选择从 1.46836204 降至 1.35806787 ppb。三层新场在新峰 7/512 均取零。
