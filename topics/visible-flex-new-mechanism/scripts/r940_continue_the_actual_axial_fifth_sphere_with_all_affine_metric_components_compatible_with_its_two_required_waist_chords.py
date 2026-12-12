@@ -19,7 +19,10 @@ def restore(world,first,middle,axis,score):
     def price(row):
         p=row['rows']
         return max(v['gram'] for v in p)+1.6*max(0.,max(max(v['focal'],v['ordinary'],v['cylinder']) for v in p)-1)+3*max(0.,max(v['all_angle_deficit'] for v in p))
-    chosen=min(obj['independent'],key=price)
+    nonzero=[v for v in obj['independent'] if v['rows'] and v['rows'][-1]['t']==1. and
+             np.max(abs(np.asarray(v['squared_scales'])-1.))>1e-9]
+    if not nonzero:raise ValueError('a completed physically changed axial parent is required')
+    chosen=min(nonzero,key=price)
     if not chosen['rows'] or chosen['rows'][-1]['t']!=1.:raise ValueError('complete actual axial world required')
     knots=np.array(chosen['knots']);c=np.array(chosen['squared_scales'])
     def shape(t,p):
