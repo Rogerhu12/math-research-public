@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2358（The full original prime Selmer group as the polarization kernel on a finite usual Tate–Shafarevich group at density-one primes）**。密度一的原研究素数 $r$ 有众多普通辅助 $p$，反射域范数核 $B$ 解析秩零且整个通常 Sha 有限。原 $\mathrm{Sel}_r(E_{225}/\mathbf Q)$ 恰为 $\Sha(B)\to\Sha(B^\vee)$ 自然极化的核。若核仅 $r^2$ 即原通常 $r$ 主部为零。另得全普通反圆分野塔点群等式。[完整证明](results/R2358-the-full-original-prime-selmer-group-as-the-polarization-kernel-on-a-finite-usual-tate-shafarevich-group-at-density-one-primes.md)。
+
 - **R2357（Polynomial rotations with exact native gcd and pairwise disjoint quadratic exterior denominators）**。用 $O(\log N\log\log N)$ 个多项式大小的旋转，所有前缀同时保留第一格两型精确公分母、普通二次逆与惯性一次逆。各方向在 $N^8$ 以上的分母两两互素，且几乎达到全部圆分因子的总高度 $\sim B N^2\log N/(2\pi^2)$。显示单个巨大分母可完全落在互不相交的外素数上。[完整证明](results/R2357-polynomial-rotations-with-exact-native-gcd-and-pairwise-disjoint-quadratic-exterior-denominators.md)。
 
 - **R2356（One-place torsors of unbounded period are exactly eventual principal relations in the single CM ray tower）**。精确导子上塔恰乘 $p$，理想延伸满足 $jN=p$。标记单侧分裂素的周期 $p^e$ 可由全局周期至多 $p^{e+c}$ 的单处 torsor 实现，等价于延伸理想在第 $e+c$ 层满足显式射线主关系，不需标记继续分裂。完全松弛的相对主化率为 $p^{-es}$，相邻等待深度比例恢复有限 Sha 初等因子重数。[完整证明](results/R2356-one-place-torsors-of-unbounded-period-are-exactly-eventual-principal-relations-in-the-single-cm-ray-tower.md)。
