@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2410（The exact change of the original compact torsion length at a complementary pair of CM places）**。两型研究素数均可。好分裂 $q$ 一侧严格、另一侧放宽后，增广整 Selmer 核在原核中指数长度为严格侧局部像长度 $e$，二次群挠长精确为 $t+2(b-e)$，$b$ 为该侧局部群长度。残余维数为 $s$ 或 $s+2$，由真实残余局部化判断。[完整证明](results/R2410-the-exact-change-of-the-original-compact-torsion-length-at-a-complementary-pair-of-cm-places.md)。
+
 - **R2409（All tame depths on one optimal prime and a canonical free summand measuring the original Selmer corank）**。所有充分大 $r$，任意正则 $r^m$ 阶原始角周期赋值至少 $s_r$，等号恰为底层一阶障碍可逆。整塔每层同样取等。顶层通常 $\operatorname{Sel}_{r^m}$ 自由秩 $s_r$，整个离散 Selmer 在有理旋转算子下的像是其自由直和项，商自由秩精确为原 Selmer 余秩。任意有限批 $r$ 同一辅助素可取，独立比例与深度无关。[完整证明](results/R2409-all-tame-depths-on-one-optimal-prime-and-a-canonical-free-summand-measuring-the-original-selmer-corank.md)。
 
 - **R2408（A pure mixed ray extension of the permanent point field with exact unit residues and relative root discriminant）**。永久点域的单位在指定未分歧地方残域范数恰为同一 $\mu_6$ 的各约化。射线核满射至 $(\prod\mathbf F_p^\times)/\mu_6$。乘入真实纯射线域的相对根判别式对数为 $\tfrac12\sum(1-1/(p-1))\log(p)/p^{1+s_p}$。[完整证明](results/R2408-a-pure-mixed-ray-extension-of-the-permanent-point-field-with-exact-unit-residues-and-relative-root-discriminant.md)。
