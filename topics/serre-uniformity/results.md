@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-sharp-elliptic-degree-distribution-and-a-plane-quartic-equivalence-for-uniformity**](results/R2119-the-sharp-elliptic-degree-distribution-and-a-plane-quartic-equivalence-for-uniformity.md) 已证明。对每个实际异常素数 p，上述全部有理平面四次曲线的最小几何椭圆映射次数除以 √p 后按模曲面标准区域上 √2/y 的分布趋近，最大值趋于 √(8/3)。Jacobian 上原椭圆曲线的全部几何同态的求值核指数恰为 p。Serre 一致性等价于对几何 Jacobian 同源于一个有理非 CM 椭圆曲线三次幂、恰一条有理双切线且几何自同构平凡的有理平面四次曲线给出统一椭圆次数界，甚至只需对该指数平方根的系数严格低于 √(8/3)，允许绝对加项。
+
 - [**R2119-one-rational-bitangent-and-the-full-bitangent-field-on-every-actual-quartic**](results/R2119-one-rational-bitangent-and-the-full-bitangent-field-on-every-actual-quartic.md) 已证明。上条三维簇产生的每条曲线都是光滑平面四次曲线，恰一条有理双切线，故有次数至多二的闭点。所有曲线的 28 条双切线作为 Galois 集完全相同，分裂域恰为原二挠域与 Cartan 域之合成。给出两种交域情形的轨道表。最小几何椭圆次数 r 可在有理数域上以次数至多 4r 实现为到某个椭圆曲线的映射。
 
 - [**R2119-the-exact-genus-three-jacobian-spectrum-from-the-actual-two-p-graph**](results/R2119-the-exact-genus-three-jacobian-spectrum-from-the-actual-two-p-graph.md) 已证明。每个实际异常素数 p>37 给出同一个有理三维簇，其全部有理主极化按有理同构计恰有 h(−8p)/4+(1−(2/p))/4 个，在代数闭包上仍互异，全部是光滑三亏格曲线的几何 Jacobian。各曲线都有有理模型，Jacobian 允许二次扭曲。给出每条曲线到任意椭圆曲线的最小几何次数，除至多两个极化外几何极化自同构群仅正负一。
