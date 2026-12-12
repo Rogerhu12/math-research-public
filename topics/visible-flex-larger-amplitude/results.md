@@ -41,3 +41,5 @@
 - [R2435](results/R2435-complete-ambient-position-fields-and-convex-certificates-for-the-actual-global-Gram.md) 在同一固定球上用带旋度的三维世界场可全时 C² 逼近任意位置校正。给出真实有限 Gram 的凸充分条件、全局厚度预算和 10⁻¹¹ 所需的显式小量条件，系数存在性仍待求。
 
 - [R2415](results/R2415-burgers-characteristic-waveforms-on-the-real-height-rings.md) 两种真实环四时刻实测，在曲率小于 3.02 的候选中，Burgers 波形在 .375 宽环从 1.087582990 降至 1.087582436 ppb，.51953125 窄环和 .8125 宽环未改善。
+
+- [R2437](results/R2437-joint-material-displacements-and-two-saddle-loads-on-three-sections-with-one-initial-surface.md) 同一 R2333 初面三钟共解，计两根理想载荷后实测 .759489、.657275、.786902 ppb，裸位置分别达 2.789006、6.831220、9.392244。放开初形的两步均未入选。
