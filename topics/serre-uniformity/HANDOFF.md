@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：2b9c63ea575aba72627eeed3e4332faacb084634。
+最近读过 README 的提交：c92b18c75070147e2a199826ef09b3d57507bd26。
 
 ## 近期已证明
+
+- [**R2119-two-dyadic-power-exclusions-without-a-common-quadratic-field**](results/R2119-two-dyadic-power-exclusions-without-a-common-quadratic-field.md) 已证明。无需二挠与 Cartan 共用二次域。令 W 为 2p 外二挠符号分歧而 Cartan 域未歧的素数积。二处 Cartan 域分歧且符号限制到该域未歧时取 C=W，对全部 p 成立。二处惰性、二挠符号未歧且有三阶惯性、p 处满惯性时取 C=W 乘 6p 外非三倍正接触的素数积。两支 M=DC² 均有 MD² log⁸(2D) log²(2M) ≫ p/log⁴ p，M≤c₀p/log²p 时原 j 整。
 
 - [**R2119-the-two-residue-characters-and-ramified-cm-embeddings-on-the-hurwitz-order**](results/R2119-the-two-residue-characters-and-ramified-cm-embeddings-on-the-hurwitz-order.md) 已证明。对任意阶环类角，若二处惰性且该处为非平凡温三次，或二处分歧且该处未歧，在 Hurwitz 序上同时保留 F₄× 与全部 p 标记。每个正则主系列的准确层 4p² 二处符号型非零中心值数 ≫ (p/M)^{1/4}/√log(2M)，M=Dc² 只取 2p 外环导子 c。在该下界趋于无穷时成立。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-rank-zero-with-common-ramification-in-the-actual-cubic-principal-series**](results/R2119-rank-zero-with-common-ramification-in-the-actual-cubic-principal-series.md) 已证明。对 2p² 层 p 处正则主系列和在 p 分歧的实际三次环类特征，逐项核对已发表的秩零定理。一次中心值非零即消去整个简单商上两个三次特征的有理点分量。允许二处 Steinberg，且共同分歧 p 无需互素推论。
 
-- [**R2119-power-growth-after-cancellation-of-full-cubic-inertia-by-the-binary-marking**](results/R2119-power-growth-after-cancellation-of-full-cubic-inertia-by-the-binary-marking.md) 已证明。二挠符号域等于 Cartan 域、p 挠旋转三商与二挠三商在 p 均分歧时，用唯一抵消方向得 M³D log³(2D) ≫ p/log³ p，整点有 MD log⁴(2D) ≫ p/log² p。3 恰除 p+1 时，右端所需导子支撑只来自同向相加的非三倍正接触。包括两个三商独立的满惯性。
-
 ## 当前缺口和工作文件
 
-还要把同一原点的二挠符号与 p 旋转合并，在所有共轭角上同时计算导子。二处分裂时此代数不含所需虚二次域。
+二处分裂或其余局部字符组合尚未得到这个估计。即使二进逐支通过，仍须处理高判别式和任意大的实际导子。
 
-分别计算二进分歧、二进惰性两支中可以消去的实际接触集合，代入循环置换定理。
+在二挠三次域本身上取周期，容许它与 Cartan 域不同，比较平凡旋转角的相反取向；另考察全主系列上的二阶矩。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
