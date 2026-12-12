@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：15383075aaeb32f08e5b4635c6740a3f5341b9a2。
+最近读过 README 的提交：6f656643ea972b8004967fd02f81d9fa0b3f8f8b。
 
 ## 近期已证明
+
+- [**R2119-every-matched-wild-type-detects-a-true-pole-on-the-original-rational-quotient**](results/R2119-every-matched-wild-type-detects-a-true-pole-on-the-original-rational-quotient.md) 已证明。在任意实际 Cartan 深度 n，原点一旦有真极点，每个 p 处匹配的野超尖点新形式在指定联合嵌入的实际角特征中都有非零 Mordell–Weil 分量。适用 p^{4n} 及 4p^{4n} 二挠符号型，不限判别式、极点素数和分母深度。靠有限型互异、最优商饱和与分点域无挠处理 q=2p^n+1 的边界。
 
 - [**R2119-no-true-pole-torsion-in-a-wild-supercuspidal-quotient-over-the-original-marking-field**](results/R2119-no-true-pole-torsion-in-a-wild-supercuspidal-quotient-over-the-original-marking-field.md) 已证明。对任意实际 Cartan 深度 n、任意真极点 q，原 2p^{2n} 分点域不含 q 次单位根域。由 p 处野超尖点惯性在模 q 下保持绝对不可约，所有匹配深度新形式的有理商在该分点域上均无 q 阶挠。包括 q=2p^n+1 且极点深度恰为 p^n 的边界。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-an-exponentially-rare-true-pole-is-required-at-many-inert-levels-with-no-congruence-exception**](results/R2119-an-exponentially-rare-true-pole-is-required-at-many-inert-levels-with-no-congruence-exception.md) 已证明。任取 η<1/8，在每个充分大二倍区间有 ≫X/log²X 个 p≡3 模四的素数层，使固定二处分歧域、二挠符号与旋转在二处相消的实际异常对必须有奇深真极点，且某个此类素数落在相对任意可解 Frobenius 条件密度 ≤exp(−p^η) 的集合。无 q 模 p 同余例外。可预设 p+1 含任意固定二三幂。
 
-- [**R2119-deleting-a-moving-product-of-small-conductor-primes-at-a-single-principal-label**](results/R2119-deleting-a-moving-product-of-small-conductor-primes-at-a-single-principal-label.md) 已证明。非整 j、固定二处分歧域和 p≡3 模四，在阶 ≥p^ε 的单一主系列标号上，可任选乘积 Q≤p^{ε/(10⁵h_K)} 的奇二次导子因子先行排除。其余因子仍须使 ≫K p/Q⁵ 条线失效，双有限和条件下其中至多一条模二可约。特别可排除三，或任意固定有限集合。
-
 ## 当前缺口和工作文件
 
-还要把单个联合嵌入的零秩扩展为有理最优商上的实际消失，不能默认 Hecke 幂等元在 q 处整。
+真实匹配特征在浅极点本身有 p 幂导子。要在同一匹配型上无条件给出一个零秩系统，且仍需处理整原点。
 
-用有限层诱导型的互异性分离其余共轭，在有理最优商的切空间比较原标记及尖点。
+将野超尖点匹配的有理非零分量传到每个联合 Rankin 中心值，继而在定四元数上做全标记碰撞估计。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
