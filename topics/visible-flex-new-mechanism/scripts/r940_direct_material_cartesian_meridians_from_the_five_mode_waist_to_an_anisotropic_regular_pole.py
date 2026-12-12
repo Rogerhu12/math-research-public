@@ -152,11 +152,14 @@ class Nodes:
             cyl=(dot(F[:2],N[:2])-R*dot(N[:2],N[:2]))/self.radial**2
             return dict(peak=worst(d),rms=float(np.sqrt(np.mean(d**2))),focus=worst(np.maximum(kh,-kl)),
                 height=worst(-vert),cylinder=worst(-cyl),radius=worst(rad),area=float(np.min(np.sqrt(det))))
-        def pos(z):return np.where(z.real>0,z,0.)
+        def pos(z,h=None):
+            if h is None:h=self.smoothing
+            d=.5*(z+np.sqrt(z*z+h*h))
+            return d
         t=self.threshold;spec=self.spec
-        r=[e-1.,f,g-1.,spec*pos(hi-1.-t),spec*pos(1.-lo-t)] if not center else []
+        r=[e-1.,f,g-1.,spec*pos(hi-1.-t,.038*t),spec*pos(1.-lo-t,.038*t)] if not center else []
         r.extend([self.guard_w*pos(kh-self.guard),self.guard_w*pos(-kl-self.guard),.7*pos(.057-vert)])
-        if initial:r.append(5.*pos(rad-self.cfg["outer"]))
+        if initial:r.append(9.*pos(rad-self.cfg["outer"],.00011))
         return np.stack(r)
     def deriv(self,A,Y,initial,center=False):
         r=self.residual(A,Y,initial,center)
@@ -250,8 +253,8 @@ class Image:
         G[:,N.ns:N.ns+8]=np.column_stack([N.turn[:,lo],N.turn[:,hi]]).T
         G=G[:,self.h]
         if self.end and gap<N.cfg["gap"]:
-            r=np.r_[r,45.*(gap-N.cfg["gap"])]
-            if der:G=np.vstack([G,45.*np.array(dg)])
+            r=np.r_[r,85.*(gap-N.cfg["gap"])]
+            if der:G=np.vstack([G,85.*np.array(dg)])
         self.r=r;self.dg=G
         self.Y=np.stack(Y)
         if der:self.Z=np.stack(Z)
@@ -295,7 +298,7 @@ def addlocal(c,o,der,H,b,mu):
         D=np.zeros((cols,cols));e=np.zeros(cols)
         for j,x in enumerate(v):
             metric=not core and j<5
-            mask=np.ones_like(x[rr],dtype=bool) if metric and j<3 else x[rr]!=0
+            mask=np.ones_like(x[rr],dtype=bool) if metric and j<3 else x[rr]>1.e-9
             if not mask.any():continue
             t,u=np.nonzero(mask)
             J=o.jac(s,j,d,t,u,j1,int(metric or not o.end),3 if metric else 6)
@@ -377,8 +380,8 @@ class Joint:
         return v,g,dx
     def solve(self,x,stage):
         start=time.monotonic()
-        for order,(steps,mu,t,spec,guard,gw) in enumerate(stage['prices']):
-            self.N.threshold=t;self.N.spec=spec;self.N.guard=guard;self.N.guard_w=gw
+        for order,(steps,mu,t,spec,guard,gw,sm) in enumerate(stage['prices']):
+            self.N.threshold=t;self.N.spec=spec;self.N.guard=guard;self.N.guard_w=gw;self.N.smoothing=sm
             for j in range(steps):
                 try:v,g,dx=self.linear(x,mu)
                 except np.linalg.LinAlgError:
@@ -408,8 +411,8 @@ class Joint:
                     a=self.audit(x)
                     log("PIVOT_STEP",stage=order,index=j,alpha=alpha,cost=w,mu=mu,ratio=ratio,elapsed=time.monotonic()-start,
                         peak=[p["peak"][0] for p in a],focus=max(p["focus"][0] for p in a),radius=a[1]["radius"][0],gap=a[1]["gap"])
-                if alpha<.9 or ratio<.57:mu=min(.003,mu*2.8)
-                elif ratio>.87:mu=max(2.e-12,mu*.35)
+                if alpha<.9 or ratio<.4:mu=min(.00024,mu*1.84)
+                elif ratio>.81:mu=max(2.e-12,mu*.52)
                 else:mu=max(2.e-12,mu*.92)
         return x
 def main():
@@ -420,7 +423,7 @@ def main():
     K=float(prev["K"]);rows=prev["rows"]
     assert len(rows)==37
     test=Joint(cfg,cfg["check"],rows,K)
-    x=test.x.copy()
+    x=prev['x'].copy() if 'x' in prev else test.x.copy()
     log("PIVOT_START",n=len(x),positions=test.audit(x),shared=x[:test.N.ns].tolist())
     start=time.monotonic()
     for j,st in enumerate(cfg["fit"]):
