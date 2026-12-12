@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-quarter-power-separation-simultaneously-from-all-rational-supersingular-sources**](results/R2119-quarter-power-separation-simultaneously-from-all-rational-supersingular-sources.md) 已证明。同时允许任意多个不同有理超奇异约化点，原有理 Jacobian 的自由秩下界提高到 ≫_ε k p^{1/4−ε}/log p。若要求每个起点同一整段素数均可用（留一素数），可取指数 1/6−ε。用 Frobenius 反交换格从碰撞同源恢复源核。
+
 - [**R2119-square-root-many-independent-rational-hecke-traces-at-a-bounded-set**](results/R2119-square-root-many-independent-rational-hecke-traces-at-a-bounded-set.md) 已证明。固定 k 个不同超奇异约化的有理点，同时独立的有理 Hecke 迹素数个数提高到 ≫_k √p/log²p，且包含 k−1 个点差；Hom 四元格最短二平面内用二次型表示数，平面外用三阶 Gram 行列式整除 p。
 
 - [**R2119-realizing-the-entire-component-hecke-algebra-in-every-deep-division-layer**](results/R2119-realizing-the-entire-component-hecke-algebra-in-every-deep-division-layer.md) 已证明。实际非 CM 点的每个满辅助 r≥5 的深层循环除法靶点差，自由 Hecke 作用整满射到全分量商作用，含全部剩余素级次数系统以外的系统。每层在一条 rⁿ 线定义域中贡献秩至少 g(X₀(p))，r=13 对所有充分大实际 p 可用。

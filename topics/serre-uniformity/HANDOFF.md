@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：a80bf447d260b6f71451e4ecaf3ac32d7bae72a9。
+最近读过 README 的提交：9c70a8f99f8feb8c4f9413c236b0b2d75b0d9c13。
 
 ## 近期已证明
+
+- [**R2119-quarter-power-separation-simultaneously-from-all-rational-supersingular-sources**](results/R2119-quarter-power-separation-simultaneously-from-all-rational-supersingular-sources.md) 已证明。同时允许任意多个不同有理超奇异约化点，原有理 Jacobian 的自由秩下界提高到 ≫_ε k p^{1/4−ε}/log p。若要求每个起点同一整段素数均可用（留一素数），可取指数 1/6−ε。用 Frobenius 反交换格从碰撞同源恢复源核。
 
 - [**R2119-square-root-many-independent-rational-hecke-traces-at-a-bounded-set**](results/R2119-square-root-many-independent-rational-hecke-traces-at-a-bounded-set.md) 已证明。固定 k 个不同超奇异约化的有理点，同时独立的有理 Hecke 迹素数个数提高到 ≫_k √p/log²p，且包含 k−1 个点差；Hom 四元格最短二平面内用二次型表示数，平面外用三阶 Gram 行列式整除 p。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-excluding-positive-r-new-eisenstein-systems-in-characteristic-p**](results/R2119-excluding-positive-r-new-eisenstein-systems-in-characteristic-p.md) 已证明。任意辅助 r≥5、r≠p，正号 r-new 的 r 与 rp² 权二新形式均无剩余特征 p 的次数系统。由中间尖点严格分母界和 Hasse 除法推得；从而对偶新核正号在 6 外全部有理挠阶恰为 gcd(e,r+1)′。
 
-- [**R2119-exact-positive-dual-new-torsion-away-from-six-p**](results/R2119-exact-positive-dual-new-torsion-away-from-six-p.md) 已证明。所有辅助素数 r≥5、r≠p 的对偶新核正号有理挠除 6p 外恰由 D_b 生成，阶为 gcd((p−1)/2,r+1) 去 6 部。把惯性迹关系搬到满射影基上的对数微分，经 (t−1)e_U 单射到 Borel 不变微分；r 部用两分支模型排除。
-
 ## 当前缺口和工作文件
 
-k 依赖尚不能用于全体有理超奇异点，尤其是 k 随 p 增长时。所得秩尚小于环境维数。
+仍不能分辨 p 处同一超奇异分量内的有理点，也未限制可能提供这些自由点的全部有理本征因子。
 
-把碰撞同源与 Frobenius 共轭合成，计数反交换二元格中偏离最短直线的向量，消去起点数损失。
+比较除法塔强制的全部特征零本征因子与原有理迹所支持的那部分。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
