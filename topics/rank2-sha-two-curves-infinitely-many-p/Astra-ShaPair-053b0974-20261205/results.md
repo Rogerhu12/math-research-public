@@ -227,3 +227,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.710.** [One marked point of order three replaces the differential, while all fixed prime-to-three levels lose the signs](results/R57-710.md). 在固定模曲线上用一个三阶点的横坐标恢复所需缩放。相反只留任意固定素于三的级并模3ⁿ，逐个同构类内两行权同时变号的计数差为O(√L)，任意预测均须错正比例。
 
 - **R57.711.** [The full genus quotient, a spin test for the actual class group, and the two original primitives](results/R57-711.md). 在奇次循环子层算出全属商，p 幂层整个 p 类群等于属商恰当 2Reρ 模 L 非 p 次幂。两行循环原函数在惰性位置给出实际理想类，生成的探测位置读出原乘积的阶。
+
+- **R57.712.** [Simultaneous minimal class groups and fixed inert tests at polynomially large study primes](results/R57-712.md). 除幂次稀少例外，单次整除 g、避开 AB、全 p 类群只有 p 个元素且四个固定惰性素数中至少一个能生成的 p，乘积至少为 L^(1/20−ε)。正比例 L 可取 p>L^δ，且还有大量可逆赋值位置同时检出。
