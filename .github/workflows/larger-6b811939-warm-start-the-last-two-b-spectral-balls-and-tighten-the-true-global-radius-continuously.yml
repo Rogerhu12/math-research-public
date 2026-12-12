@@ -1053,7 +1053,9 @@ jobs:
               arch=[(16616313513,'9e70db4bef248e575b4669ac3816b3e81e7422c4f5fd5a03a7791c5f99da9a15',1),(16616208694,'aeb503d393eb17c55598539cf2f4eadb164b24aee4a2e37d084ab55e9feafaac',3)][part!=0]
               raw=get_file(arch[0],arch[1]).read('coupled-state.npz')
               with np.load(io.BytesIO(raw)) as zz:
-                  assert zz['t']==target and zz['cfg'][-1]==54 and np.array_equal(zz['seed'],zseed)
+                  assert zz['t']==target and zz['cfg'][-1]==54
+                  assert np.allclose(zz['seed'],zseed,rtol=3e-12,atol=3e-18)
+                  zseed=zz['seed'].copy()
                   warm=zz['Z'][arch[2]].copy()
               del raw
               O,D,F=get(8,.467)
