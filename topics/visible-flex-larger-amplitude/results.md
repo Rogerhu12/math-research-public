@@ -49,3 +49,5 @@
 - [R2227](results/R2227-angular-metric-control-and-true-reregistration-of-the-fixed-images.md) bounds the initial angular metric variation in both charts. Over 48 times re-registering the R2195 images changes the peak from 1.635641229 to 1.633156613 ppb.
 
 - [R2211](results/R2211-a-second-order-material-net-for-nonlinear-corrections-to-the-complete-fixed-sphere.md) proves a whole-movie bound below .998 ppm. Four spatial resolutions give 1.572715496, 1.527682981, 1.490169659 and 1.426946485 ppb on the same 263 times.
+
+- [R2202](results/R2202-one-affine-matrix-test-for-every-curvature-direction.md) gives a convex test for both Gram bounds, every normal curvature and the full tube near R2151. The lost curvature reserve is quadratic in the first and second derivative changes.
